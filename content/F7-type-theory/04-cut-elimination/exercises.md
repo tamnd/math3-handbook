@@ -83,7 +83,7 @@ In the proof of @lem:cutel-cut, write out these cases in full, and in each new c
 :::
 
 ::: exercise exr:cutel-gentzen1935 {level=4 source=gentzen1935}
-Gentzen's LJ has contraction as a rule. He did not prove the admissibility of the cut directly, but of a rule that he called *mix*: from $\Gamma \Rightarrow D$ and $\Delta \Rightarrow C$, where $D$ occurs in $\Delta$, the mix gives $\Gamma, \Delta^* \Rightarrow C$, where $\Delta^*$ is $\Delta$ with every copy of $D$ removed.
+Gentzen's LJ has contraction as a rule. He did not prove the admissibility of the cut directly, but of a rule that he called *mix*. From $\Gamma \Rightarrow D$ and $\Delta \Rightarrow C$, where $D$ occurs in $\Delta$, the mix gives $\Gamma, \Delta^* \Rightarrow C$, where $\Delta^*$ is $\Delta$ with every copy of $D$ removed.
 
 1. In a calculus with contraction as a rule, let the right premise of a cut end with a contraction of two copies of $D$. Push the cut above the contraction, and show that the measure of @lem:cutel-cut does not go down.
 2. Show that the mix has no such problem: a mix whose right premise ends with a contraction of $D$ becomes a mix with a lower right premise.

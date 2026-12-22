@@ -28,7 +28,7 @@ $$ \mathbf{c}(u, v) = \big( \mathbf{w} \cdot \mathbf{e}_1, \ \mathbf{w} \cdot \m
 from $U$ to $\mathbb{R}^2$, which is $\mathbf{0}$ exactly at the zeros of $\mathbf{w}$.
 
 ::: definition def:ggb-index (Index of a zero)
-Let $\mathbf{p}$ be an isolated zero of a vector field $\mathbf{w}$ on an oriented surface, let $\mathbf{x} \colon U \to S$ be a positive chart with $\mathbf{x}(\mathbf{q}) = \mathbf{p}$, and let $r > 0$ be so small that the closed disc of radius $r$ around $\mathbf{q}$ lies in $U$ and contains no other zero. Let $\boldsymbol{\beta}_r(t) = \mathbf{q} + r(\cos t, \sin t)$ for $0 \le t \le 2\pi$. The **index** of $\mathbf{w}$ at $\mathbf{p}$ is the winding number
+Let $\mathbf{p}$ be an isolated zero of a vector field $\mathbf{w}$ on an oriented surface, and let $\mathbf{x} \colon U \to S$ be a positive chart with $\mathbf{x}(\mathbf{q}) = \mathbf{p}$. Let $r > 0$ be so small that the closed disc of radius $r$ around $\mathbf{q}$ lies in $U$ and contains no other zero. Let $\boldsymbol{\beta}_r(t) = \mathbf{q} + r(\cos t, \sin t)$ for $0 \le t \le 2\pi$. The **index** of $\mathbf{w}$ at $\mathbf{p}$ is the winding number
 $$ I_{\mathbf{p}}(\mathbf{w}) = w(\mathbf{c} \circ \boldsymbol{\beta}_r, \mathbf{0}) . $$ {#eq:ggb-index}
 :::
 

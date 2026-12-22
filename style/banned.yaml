@@ -186,6 +186,7 @@ entries:
     reason: Praise tells the reader how to feel; show the property instead.
     use: stable, reliable
     context: outside its technical sense, as in robust statistics
+    allow: [relatively robust]
   - phrase: seamless
     group: hype
     reason: Praise tells the reader how to feel; show the property instead.

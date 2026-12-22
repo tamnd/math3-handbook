@@ -1,7 +1,7 @@
 ---
 title: Tính chất Markov
 source: content/P1-probability/12-markov/01-markov-property.md
-source_hash: "58bed2d9"
+source_hash: "88f7fdf9"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Cùng cách xây dựng này chứng minh rằng mọi cặp $(\mu, P)$ đều c
 
 ## Đồ thị của một xích
 
-Một ma trận chuyển là một đồ thị có hướng có trọng số. Vẽ một chấm cho mỗi trạng thái và một mũi tên từ $i$ đến $j$ cho mỗi cặp với $P(i, j) > 0$, và viết $P(i, j)$ trên mũi tên. Một mũi tên từ $i$ đến $i$ là một khuyên. Hình này là **đồ thị chuyển** của xích. Các trọng số trên các mũi tên rời một trạng thái có tổng bằng 1, và xích di chuyển dọc theo các mũi tên như một quân cờ trong trò chơi bàn cờ. Ở mỗi nhịp nó rời trạng thái của mình theo một mũi tên, được chọn theo các trọng số.
+Một ma trận chuyển là một đồ thị có hướng có trọng số. Vẽ một chấm cho mỗi trạng thái và một mũi tên từ $i$ đến $j$ cho mỗi cặp với $P(i, j) > 0$, và viết $P(i, j)$ trên mũi tên. Một mũi tên từ $i$ đến $i$ là một khuyên. Hình này là **đồ thị chuyển** của xích. Các trọng số trên các mũi tên rời một trạng thái có tổng bằng 1. Xích di chuyển dọc theo các mũi tên như một quân cờ trong trò chơi bàn cờ: ở mỗi nhịp nó rời trạng thái của mình theo một mũi tên, được chọn theo các trọng số.
 
 ::: example ex:markov-three (Một xích trên ba trạng thái)
 Trên $S = \{1, 2, 3\}$ cho xích đi từ 1 đến 2 một cách chắc chắn, từ 2 đến 1 hoặc 3 với xác suất $\frac12$ mỗi trạng thái, và từ 3 đến mỗi trạng thái với xác suất $\frac13$. @fig:markov-chain-diagram cho thấy đồ thị của nó. Các phần tử 0 không có mũi tên, nên đồ thị có 6 mũi tên cho 9 phần tử. Đường đi $1, 2, 3, 3, 1$ từ điểm xuất phát 1 có xác suất
@@ -93,7 +93,7 @@ Một đường đi của xích là một [[walk|hành trình]] dọc theo các 
 ::: example ex:markov-weather (Xích thời tiết)
 Một thị trấn có ba loại ngày: nắng, nhiều mây và mưa. Một mô hình đơn giản nói rằng thời tiết ngày mai chỉ phụ thuộc vào thời tiết hôm nay, với các xác suất trong các hàng
 $$ \begin{array}{c|ccc} & \text{nắng} & \text{nhiều mây} & \text{mưa} \\ \hline \text{nắng} & 0.7 & 0.2 & 0.1 \\ \text{nhiều mây} & 0.3 & 0.4 & 0.3 \\ \text{mưa} & 0.2 & 0.3 & 0.5 \end{array} $$
-Một ngày nắng được theo sau bởi một ngày nắng với xác suất 0.7, nên các ngày nắng đến thành chuỗi. Độ dài một chuỗi ngày nắng có phân phối hình học (@def:geometric) với tham số $1 - 0.7 = 0.3$ và kỳ vọng $\frac{1}{0.3} \approx 3.3$ ngày. Lý do là mỗi ngày của chuỗi kết thúc nó với xác suất 0.3, độc lập với quá khứ. @fig:weather-chain cho thấy đồ thị và 60 ngày của xích, vẽ bằng @alg:markov-simulate.
+Một ngày nắng được theo sau bởi một ngày nắng với xác suất 0.7, nên các ngày nắng đến thành chuỗi. Mỗi ngày của một chuỗi ngày nắng kết thúc chuỗi với xác suất 0.3, độc lập với quá khứ. Vậy độ dài của chuỗi có phân phối hình học (@def:geometric) với tham số $1 - 0.7 = 0.3$ và kỳ vọng $\frac{1}{0.3} \approx 3.3$ ngày. @fig:weather-chain cho thấy đồ thị và 60 ngày của xích, vẽ bằng @alg:markov-simulate.
 :::
 
 ## Bốn xích sẽ quay lại

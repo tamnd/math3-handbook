@@ -72,7 +72,7 @@ The same construction proves that every pair $(\mu, P)$ has a Markov chain on so
 
 ## The graph of a chain
 
-A transition matrix is a weighted directed graph. Draw a dot for each state and an arrow from $i$ to $j$ for each pair with $P(i, j) > 0$, and write $P(i, j)$ on the arrow. An arrow from $i$ to $i$ is a loop. This picture is the **transition graph** of the chain. The weights on the arrows that leave a state add up to 1, and the chain moves along the arrows like a token in a board game. At each tick it leaves its state along one arrow, chosen with the weights.
+A transition matrix is a weighted directed graph. Draw a dot for each state and an arrow from $i$ to $j$ for each pair with $P(i, j) > 0$, and write $P(i, j)$ on the arrow. An arrow from $i$ to $i$ is a loop. This picture is the **transition graph** of the chain. The weights on the arrows that leave a state add up to 1. The chain moves along the arrows like a token in a board game: at each tick it leaves its state along one arrow, chosen with the weights.
 
 ::: example ex:markov-three (A chain on three states)
 On $S = \{1, 2, 3\}$ let the chain go from 1 to 2 for sure, from 2 to 1 or 3 with probability $\frac12$ each, and from 3 to each state with probability $\frac13$. @fig:markov-chain-diagram shows its graph. Entries 0 have no arrow, so the graph has 6 arrows for the 9 entries. The path $1, 2, 3, 3, 1$ from the start 1 has the probability
@@ -89,7 +89,7 @@ A path of the chain is a [[walk]] along the arrows of the graph, in the sense of
 ::: example ex:markov-weather (The weather chain)
 A town has three kinds of days: sunny, cloudy and rainy. A simple model says that the weather of tomorrow depends only on the weather of today, with the probabilities in the rows
 $$ \begin{array}{c|ccc} & \text{sunny} & \text{cloudy} & \text{rainy} \\ \hline \text{sunny} & 0.7 & 0.2 & 0.1 \\ \text{cloudy} & 0.3 & 0.4 & 0.3 \\ \text{rainy} & 0.2 & 0.3 & 0.5 \end{array} $$
-A sunny day is followed by a sunny day with probability 0.7, so sunny days come in runs. The length of a run of sunny days is geometric (@def:geometric) with the parameter $1 - 0.7 = 0.3$ and the mean $\frac{1}{0.3} \approx 3.3$ days. The reason is that each day of the run ends it with probability 0.3, independently of the past. @fig:weather-chain shows the graph and 60 days of the chain, drawn with @alg:markov-simulate.
+A sunny day is followed by a sunny day with probability 0.7, so sunny days come in runs. Each day of a run of sunny days ends the run with probability 0.3, independently of the past. So the length of the run is geometric (@def:geometric) with the parameter $1 - 0.7 = 0.3$ and the mean $\frac{1}{0.3} \approx 3.3$ days. @fig:weather-chain shows the graph and 60 days of the chain, drawn with @alg:markov-simulate.
 :::
 
 ## Four chains that come back

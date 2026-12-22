@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/A6-modules/00-front/01-a6-how-to-use.md
-source_hash: "e7de10df"
+source_hash: "951defbf"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Mười bốn chương của cuốn sách này trong năm phần, với tên rú
 
 ## Vì sao nên đọc
 
-Môđun là ngôn ngữ chung của đại số. Một biểu diễn của một nhóm là một môđun trên đại số nhóm của nó, một iđêan của một vành là một môđun trên vành đó, và một hệ phương trình tuyến tính với hệ số nguyên là một ánh xạ giữa các $\mathbb{Z}$-môđun tự do. Dãy khớp và bổ đề con rắn là những bước đầu tiên của đại số đồng điều và của tôpô đại số. Tích tensor biến một không gian vectơ thực thành một không gian vectơ phức, nhân hai trường với nhau, và xây dựng đại số ngoài của A2 trên một vành bất kỳ. Định lý Artin-Wedderburn là nền móng của lý thuyết đặc trưng của các nhóm hữu hạn, còn các đại số quaternion và nhóm Brauer dẫn tới lý thuyết số. Mỗi ý tưởng này cũng là một phép tính mà bạn có thể làm bằng tay trên một trường hợp nhỏ, và cuốn sách chỉ cho bạn cách làm.
+Môđun là ngôn ngữ chung của đại số. Một biểu diễn của một nhóm là một môđun trên đại số nhóm của nó, và một iđêan của một vành là một môđun trên vành đó. Một hệ phương trình tuyến tính với hệ số nguyên là một ánh xạ giữa các $\mathbb{Z}$-môđun tự do. Dãy khớp và bổ đề con rắn là những bước đầu tiên của đại số đồng điều và của tôpô đại số. Tích tensor biến một không gian vectơ thực thành một không gian vectơ phức, nhân hai trường với nhau, và xây dựng đại số ngoài của A2 trên một vành bất kỳ. Định lý Artin-Wedderburn là nền móng của lý thuyết đặc trưng của các nhóm hữu hạn, còn các đại số quaternion và nhóm Brauer dẫn tới lý thuyết số. Mỗi ý tưởng này cũng là một phép tính mà bạn có thể làm bằng tay trên một trường hợp nhỏ, và cuốn sách chỉ cho bạn cách làm.
 
 Khi đọc xong cuốn sách, bạn có thể:
 
@@ -36,7 +36,7 @@ Khi đọc xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho sinh viên năm thứ ba đại học đã học xong A2 Đại số tuyến tính nâng cao và A4 Vành. Nó cũng dành cho người lớn tự học nó, với bút chì và máy tính, và thường cùng một nhóm học. Đây là một trong các cuốn sách đại số của năm thứ ba, bên cạnh A5 Lý thuyết Galois và A8 Biểu diễn nhóm hữu hạn. A8 bắt đầu từ cuốn sách này, và A7 Đại số giao hoán, A9 Đại số Lie, A10 Đại số đồng điều và A18 Vành không giao hoán cũng vậy.
 
-Bạn cần các Chương 1, 2, 3, 4, 7, 8, 9, 10 và 11 của A4. Các chương này gồm vành, iđêan và vành thương, vành các thương, miền iđêan chính, định lý phần dư Trung Hoa, môđun trên một vành giao hoán, dạng chuẩn Smith và định lý cấu trúc, dạng hữu tỉ và dạng Jordan, và các điều kiện dây chuyền. Cuốn sách này nhắc lại các kết quả đó bằng tên và nhãn của chúng, và không chứng minh lại. Bạn cần các Chương 2, 7, 11 và 12 của A2, về không gian thương, dạng Jordan, tích tensor của các không gian vectơ và lũy thừa ngoài. Bạn cần phương trình lớp và định lý Jordan-Hölder cho nhóm từ A3, các Chương 4 và 9. Hãy làm bài kiểm tra @sec:a6-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án ghi tên mục của A2, A3 hoặc A4 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn cần các Chương 1, 2, 3, 4, 7, 8, 9, 10 và 11 của A4. Các chương này gồm vành, iđêan và vành thương, vành các thương, miền iđêan chính, định lý phần dư Trung Hoa, và môđun trên một vành giao hoán. Chúng cũng gồm dạng chuẩn Smith và định lý cấu trúc, dạng hữu tỉ và dạng Jordan, và các điều kiện dây chuyền. Cuốn sách này nhắc lại các kết quả đó bằng tên và nhãn của chúng, và không chứng minh lại. Bạn cần các Chương 2, 7, 11 và 12 của A2, về không gian thương, dạng Jordan, tích tensor của các không gian vectơ và lũy thừa ngoài. Bạn cần phương trình lớp và định lý Jordan-Hölder cho nhóm từ A3, các Chương 4 và 9. Hãy làm bài kiểm tra @sec:a6-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án ghi tên mục của A2, A3 hoặc A4 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 
@@ -46,7 +46,7 @@ Mỗi chương có cùng các phần.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Mỗi mục mở đầu bằng một môđun mà bạn có thể tính toán trong đó bằng tay, chẳng hạn một nhóm abel hữu hạn, một không gian vectơ cùng một ma trận, hoặc một môđun trên một vành các ma trận $2 \times 2$. Sau đó mục đưa ra các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một chứng minh dài bắt đầu bằng kế hoạch của nó trong các bước đánh số và một sơ đồ của chứng minh. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
-5. Thuật toán. Một số mục đưa ra một thuật toán, với một chương trình viết bằng ngôn ngữ Go. Các chương trình nằm trong thư mục `examples/A6` của mã nguồn cuốn sách, cùng các phép thử kiểm tra chúng. Chúng tính dạng chuẩn Smith và dạng chuẩn Hermite, đồng điều của các phức gồm các $\mathbb{Z}$-môđun tự do, nhóm tới hạn của các đồ thị, tích tensor và nhóm đồng cấu của các nhóm abel hữu hạn, tích trong các đại số Clifford, sự phân tích các đại số nhóm, căn Jacobson và các đại số quaternion. Mỗi chương trình in ra các số mà bạn có thể kiểm tra bằng tay trên một trường hợp nhỏ.
+5. Thuật toán. Một số mục đưa ra một thuật toán, với một chương trình viết bằng ngôn ngữ Go. Các chương trình nằm trong thư mục `examples/A6` của mã nguồn cuốn sách, cùng các phép thử kiểm tra chúng. Chúng tính dạng chuẩn Smith và dạng chuẩn Hermite, đồng điều của các phức gồm các $\mathbb{Z}$-môđun tự do, nhóm tới hạn của các đồ thị, cùng tích tensor và nhóm đồng cấu của các nhóm abel hữu hạn. Chúng cũng tính tích trong các đại số Clifford, sự phân tích các đại số nhóm, căn Jacobson và các đại số quaternion. Mỗi chương trình in ra các số mà bạn có thể kiểm tra bằng tay trên một trường hợp nhỏ.
 6. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 7. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 8. Một bản tóm tắt.
@@ -58,7 +58,7 @@ Cuốn sách này không có khung nào chứa mã Lean. Nhiều định lý c�
 
 Chứng minh là nội dung chính của cuốn sách này. Hãy đọc mỗi chứng minh với một cây bút chì. Trước khi đọc một chứng minh, hãy tự tìm ý tưởng trong vài phút. Sau khi đọc, hãy gấp sách lại và viết lại chứng minh bằng lời của chính bạn.
 
-Bốn loại môđun trở lại trong mọi chương: các $\mathbb{Z}$-môđun, tức là các nhóm abel; các $k[x]$-môđun, tức là các không gian vectơ cùng một ma trận; các môđun trên vành ma trận $M_2(k)$; và các môđun trên đại số nhóm $k[C_n]$ của một nhóm cyclic. Trước khi đọc một định lý tổng quát, hãy kiểm tra nó trên một trong bốn loại đó. Trước khi đọc một chứng minh có biểu đồ, hãy chép lại biểu đồ và lần theo một phần tử qua nó. Phần lớn các biểu đồ của cuốn sách là các hình vuông và các hàng ánh xạ, và một phần tử mà bạn lần theo bằng ngón tay cho thấy vì sao chứng minh đúng.
+Bốn loại môđun trở lại trong mọi chương. Hai loại đầu là các $\mathbb{Z}$-môđun, tức là các nhóm abel, và các $k[x]$-môđun, tức là các không gian vectơ cùng một ma trận. Hai loại kia là các môđun trên vành ma trận $M_2(k)$ và các môđun trên đại số nhóm $k[C_n]$ của một nhóm cyclic. Trước khi đọc một định lý tổng quát, hãy kiểm tra nó trên một trong bốn loại đó. Trước khi đọc một chứng minh có biểu đồ, hãy chép lại biểu đồ và lần theo một phần tử qua nó. Phần lớn các biểu đồ của cuốn sách là các hình vuông và các hàng ánh xạ, và một phần tử mà bạn lần theo bằng ngón tay cho thấy vì sao chứng minh đúng.
 
 Máy tính có ích cho các ma trận lớn hơn $3 \times 3$ và cho các đại số nhóm có số chiều lớn hơn 6, và các chương trình Go của cuốn sách làm những việc này. Hãy làm các trường hợp nhỏ bằng tay trước. Dạng chuẩn Smith của một ma trận nguyên $3 \times 3$ và sự phân tích của $\mathbb{Q}[C_6]$ chỉ mất vài phút với bút chì, và chúng dạy bạn nhiều hơn chương trình.
 
@@ -70,7 +70,7 @@ $M_n(R)$ là vành các ma trận $n \times n$ trên $R$, và $T_n(k)$ là vành
 
 ## Năm phần
 
-Phần I, các Chương 1 đến 4, đưa ra ngôn ngữ: môđun trên một vành bất kỳ, song môđun và vành tự đồng cấu, dãy khớp với bổ đề năm và bổ đề con rắn, môđun tự do và môđun xạ ảnh, và định lý cấu trúc của A4 khi áp dụng vào các hệ tuyến tính nguyên, nhóm tới hạn của đồ thị và dạng chuẩn của ma trận. Phần II, các Chương 5 đến 8, xây dựng hai hàm tử của chủ đề này, tích tensor và Hom, chứng minh phép liên hợp giữa chúng, và dùng nó cho môđun nội xạ và môđun phẳng, cho phép địa phương hóa, và cho đại số tensor, đại số đối xứng, đại số ngoài và đại số Clifford. Phần III, Chương 9, đo các môđun bằng độ dài của chúng và chứng minh các định lý Jordan-Hölder và Krull-Schmidt. Phần IV, các Chương 10 đến 12, nghiên cứu môđun và vành nửa đơn, chứng minh định lý Artin-Wedderburn, và dùng căn Jacobson để nghiên cứu các vành không nửa đơn. Phần V, các Chương 13 và 14, nghiên cứu các đại số đơn tâm, các đại số quaternion và nhóm Brauer, và kết thúc với tương đương Morita, khái niệm cho biết khi nào hai vành có cùng các môđun.
+Phần I, các Chương 1 đến 4, đưa ra ngôn ngữ: môđun trên một vành bất kỳ, song môđun và vành tự đồng cấu, dãy khớp với bổ đề năm và bổ đề con rắn, và môđun tự do và môđun xạ ảnh. Chương cuối của phần này áp dụng định lý cấu trúc của A4 vào các hệ tuyến tính nguyên, nhóm tới hạn của đồ thị và dạng chuẩn của ma trận. Phần II, các Chương 5 đến 8, xây dựng hai hàm tử của chủ đề này, tích tensor và Hom, và chứng minh phép liên hợp giữa chúng. Phần này dùng phép liên hợp cho môđun nội xạ và môđun phẳng, cho phép địa phương hóa, và cho đại số tensor, đại số đối xứng, đại số ngoài và đại số Clifford. Phần III, Chương 9, đo các môđun bằng độ dài của chúng và chứng minh các định lý Jordan-Hölder và Krull-Schmidt. Phần IV, các Chương 10 đến 12, nghiên cứu môđun và vành nửa đơn, chứng minh định lý Artin-Wedderburn, và dùng căn Jacobson để nghiên cứu các vành không nửa đơn. Phần V, các Chương 13 và 14, nghiên cứu các đại số đơn tâm, các đại số quaternion và nhóm Brauer, và kết thúc với tương đương Morita, khái niệm cho biết khi nào hai vành có cùng các môđun.
 
 ## Các lộ trình đọc
 

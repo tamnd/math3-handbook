@@ -1,7 +1,7 @@
 ---
 title: Logic cổ điển và điều khiển
 source: content/F7-type-theory/03-curry-howard/07-cuho-classical.md
-source_hash: "cae8a6d6"
+source_hash: "80f8b12a"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,11 +76,11 @@ Mệnh đề nhúng logic cổ điển vào logic trực giác: một định l�
 
 ## Chứng minh cổ điển là điều khiển
 
-Một hạng thức chứng minh của $\neg\neg A \to A$ sẽ biến một hàm $k$ có kiểu $\neg A \to \bot$ thành một chứng minh của $A$. Trong phép tính λ không có hạng thức nào như thế, nhưng các ngôn ngữ lập trình có một phép toán thuộc loại này. Trong Scheme, `call/cc f` gọi $f$ với phần tiếp diễn hiện tại, tức là phần còn lại của tính toán, làm một đối số $k$; nếu $f$ gọi $k$ với một giá trị $a$, tính toán nhảy ngược lại và đi tiếp như thể `call/cc f` đã trả về $a$. Griffin nhận thấy rằng trong một ngôn ngữ có kiểu với phép toán này, các kiểu của các toán tử điều khiển là các luật cổ điển: `call/cc` có kiểu $((A \to B) \to A) \to A$ của luật Peirce, và toán tử $\mathcal{C}$ của Felleisen có kiểu $\neg\neg A \to A$ [@griffin1990].
+Một hạng thức chứng minh của $\neg\neg A \to A$ sẽ biến một hàm $k$ có kiểu $\neg A \to \bot$ thành một chứng minh của $A$. Trong phép tính λ không có hạng thức nào như thế, nhưng các ngôn ngữ lập trình có một phép toán thuộc loại này. Trong Scheme, `call/cc f` gọi $f$ với phần tiếp diễn hiện tại, tức là phần còn lại của tính toán, làm một đối số $k$. Nếu $f$ gọi $k$ với một giá trị $a$, tính toán nhảy ngược lại và đi tiếp như thể `call/cc f` đã trả về $a$. Griffin nhận thấy rằng trong một ngôn ngữ có kiểu với phép toán này, các kiểu của các toán tử điều khiển là các luật cổ điển. Toán tử `call/cc` có kiểu $((A \to B) \to A) \to A$ của luật Peirce, và toán tử $\mathcal{C}$ của Felleisen có kiểu $\neg\neg A \to A$ [@griffin1990].
 
 ## Lean làm gì
 
-Logic của Lean là cổ điển, nhưng lý thuyết kiểu của nó không được thay đổi để cho các chứng minh cổ điển một cách tính toán. Luật bài trung là `Classical.em : ∀ (p : Prop), p ∨ ¬p`, một định lý mà Lean chứng minh từ tiên đề `Classical.choice` cùng với `propext` và `Quot.sound`, bằng lập luận của Diaconescu (@prop:tac-em-from-choice); Chương 12 cho chứng minh. Quy tắc RAA là `Classical.byContradiction : (¬p → False) → p`, mà Lean chứng minh từ cùng các tiên đề đó. Các hạng thức này không tính toán. Một tiên đề là một hằng có một kiểu và không có định nghĩa, và một hạng thức dùng nó bị kẹt khi Lean rút gọn nó: không có bước nào cho `Classical.choice`, như không có bước nào cho $\operatorname{abort}$ áp dụng cho một biến.
+Logic của Lean là cổ điển, nhưng lý thuyết kiểu của nó không được thay đổi để cho các chứng minh cổ điển một cách tính toán. Luật bài trung là `Classical.em : ∀ (p : Prop), p ∨ ¬p`, một định lý mà Lean chứng minh từ tiên đề `Classical.choice` cùng với `propext` và `Quot.sound`, bằng lập luận của Diaconescu (@prop:tac-em-from-choice); Chương 12 cho chứng minh. Quy tắc RAA là `Classical.byContradiction : (¬p → False) → p`, mà Lean chứng minh từ cùng các tiên đề đó. Các hạng thức này không tính toán. Một tiên đề là một hằng có một kiểu và không có định nghĩa. Một hạng thức dùng nó bị kẹt khi Lean rút gọn nó: không có bước nào cho `Classical.choice`, như không có bước nào cho $\operatorname{abort}$ áp dụng cho một biến.
 
 Lean theo dõi điều này. Với chứng minh của luật Peirce bằng cách xét các trường hợp của `Classical.em`,
 

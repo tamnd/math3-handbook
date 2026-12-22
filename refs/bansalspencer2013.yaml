@@ -1,0 +1,12 @@
+key: bansalspencer2013
+type: article
+authors: [Nikhil Bansal, Joel Spencer]
+title: Deterministic Discrepancy Minimization
+venue: Algorithmica
+volume: "67"
+issue: "4"
+pages: 451-471
+year: 2013
+doi: 10.1007/s00453-012-9728-1
+open: false
+note: Derandomizes the random walk algorithm of Bansal, and so gives a deterministic polynomial-time algorithm for colorings of low discrepancy.

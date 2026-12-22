@@ -1,7 +1,7 @@
 ---
 title: Hồi quy và tạm thời
 source: content/P1-probability/12-markov/05-markov-recurrence.md
-source_hash: "ea12c67b"
+source_hash: "37dedf46"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Chiều 2. Xoay mặt phẳng một góc $45°$: với vị trí $(x, y)$ cho $u
 $$ P^{2n}(0, 0) = a_n^2 \ge \frac{1}{4n} . $$
 Chuỗi điều hòa phân kỳ, nên 0 hồi quy.
 
-Chiều 3, phác thảo. Một bước ngẫu nhiên $2n$ bước quay lại 0 khi các bước của nó dọc theo mỗi trục triệt tiêu nhau. Vậy nó có $i$ bước theo mỗi hướng của trục thứ nhất, $j$ theo mỗi hướng của trục thứ hai và $k$ theo mỗi hướng của trục thứ ba, với $i + j + k = n$. Đếm các bước ngẫu nhiên này bằng các hệ số đa thức:
+Chiều 3, phác thảo. Một bước ngẫu nhiên $2n$ bước quay lại 0 khi nó có $i$ bước theo mỗi hướng của trục thứ nhất, $j$ theo mỗi hướng của trục thứ hai và $k$ theo mỗi hướng của trục thứ ba. Ở đây $i + j + k = n$. Đếm các bước ngẫu nhiên này bằng các hệ số đa thức:
 $$ P^{2n}(0, 0) = \sum_{i + j + k = n} \frac{(2n)!}{(i! \, j! \, k!)^2} \, 6^{-2n} = a_n \sum_{i + j + k = n} \left( \frac{n!}{i! \, j! \, k!} 3^{-n} \right)^2 . $$
 Các số $q_{ijk} = \frac{n!}{i! j! k!} 3^{-n}$ là các xác suất của một phân phối, phân phối của số quả bóng khi ném $n$ quả bóng vào 3 hộp, nên chúng có tổng bằng 1. Do đó tổng bình phương của chúng không vượt quá giá trị lớn nhất $Q_n$ của chúng. Theo công thức Stirling, giá trị lớn nhất ở gần $i = j = k = \frac{n}{3}$, và $Q_n \le \frac{c}{n}$ với một hằng số $c$. Vậy $P^{2n}(0, 0) \le a_n \frac{c}{n} \le \frac{c}{n^{3/2}}$, và chuỗi hội tụ theo @prop:p-series. Vậy 0 tạm thời.
 :::

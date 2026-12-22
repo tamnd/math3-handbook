@@ -93,7 +93,7 @@ example : Module.Projective ℤ (ℤ × ℤ) := by
 :::
 
 ::: exercise exr:proj-dual-basis {level=3}
-Show that a left $R$-module $P$ is projective exactly when there are elements $x_j \in P$ and homomorphisms $f_j: P \to R$, for $j$ in a set $J$, such that for each $x \in P$ only finitely many $f_j(x)$ are nonzero and $x = \sum_j f_j(x)x_j$. Find such $x_1$, $x_2$, $f_1$, $f_2$ for the ideal $I$ of @sec:proj-ideal.
+Show that a left $R$-module $P$ is projective exactly when there are elements $x_j \in P$ and homomorphisms $f_j: P \to R$, for $j$ in a set $J$, with the following property. For each $x \in P$ only finitely many $f_j(x)$ are nonzero, and $x = \sum_j f_j(x)x_j$. Find such $x_1$, $x_2$, $f_1$, $f_2$ for the ideal $I$ of @sec:proj-ideal.
 :::
 
 ::: exercise exr:proj-ideal-three {level=3}

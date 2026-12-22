@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ Hénon
 source: content/N10-dynamical-systems/09-horseshoe/05-hors-henon.md
-source_hash: "e519db4f"
+source_hash: "ccade7d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Thuật toán thứ hai tìm chính $\Lambda_F$, sai khác một dung sai, bằn
 1. Bắt đầu với hộp $Q$.
 2. Biến một hộp tới và lùi $n$ lần bằng số học khoảng, dùng @eq:hors-henon-f với mỗi phép toán được thay bằng giá trị của nó trên các khoảng. Nếu một ảnh nào đó không cắt $Q$, bỏ hộp đi.
 3. Ghi lại các dấu của các tọa độ thứ nhất của các ảnh làm mã $s_{-n} \ldots s_{n-1}$, với một dấu đánh dấu ở chỗ một khoảng chứa $0$.
-4. Nếu hộp lớn hơn dung sai, hoặc mã của nó có một dấu đánh dấu và hộp lớn hơn một phần sáu mươi tư của dung sai, cắt nó làm đôi theo cạnh dài hơn và trở lại bước 2 với mỗi nửa. Nếu không, xuất nó ra.
+4. Nếu hộp lớn hơn dung sai, cắt nó làm đôi theo cạnh dài hơn và trở lại bước 2 với mỗi nửa. Làm như vậy cả khi mã của hộp có một dấu đánh dấu và hộp lớn hơn một phần sáu mươi tư của dung sai. Nếu không, xuất nó ra.
 
 ```go file=examples/N10/horseshoe/horseshoe.go region=boxes
 var visit func(B Box)

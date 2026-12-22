@@ -89,7 +89,7 @@ Biết $Y_0 = a$ và $Y_1 = a$, xích đã có $X_0 = 1$ và $X_1 = 2$, vì $2 \
 ::: solution exr:markov-patterns
 1. Cho trạng thái là 0 (chưa có tiến triển) hoặc 1 (lần tung cuối là ngửa). Một lần ngửa từ 0 chuyển đến 1. Từ 1, một lần ngửa giữ trạng thái 1, và một lần sấp kết thúc việc chờ. Vậy $k_0 = 1 + \frac12 k_1 + \frac12 k_0$ và $k_1 = 1 + \frac12 k_1$. Khi đó $k_1 = 2$ và $k_0 = 2 + k_1 = 4$.
 2. Các phương trình của @chk:markov-hitting cho $k_0 = 2 + k_1$, $k_1 = \frac32 + \frac34 k_0$, nên $k_0 = \frac72 + \frac34 k_0$ và $k_0 = 14$.
-3. Mỗi mẫu xuất hiện tại một cặp thời điểm cho trước với xác suất $\frac14$, nên về lâu dài mỗi mẫu xuất hiện trung bình một lần trong 4 cặp. Các lần xuất hiện của HH có thể chồng lên nhau: các lần tung HHH chứa hai lần. Vậy HH đến thành cụm, và các khoảng trống giữa các cụm trung bình dài hơn 4. Các lần xuất hiện của HT không thể chồng lên nhau. Trong xích, một lần thất bại của HT tại trạng thái 1 là một lần ngửa, giữ bước ngẫu nhiên ở 1. Một lần thất bại của HH tại trạng thái 1 là một lần sấp, đưa nó về 0.
+3. Mỗi mẫu xuất hiện tại một cặp thời điểm cho trước với xác suất $\frac14$, nên về lâu dài mỗi mẫu xuất hiện trung bình một lần trong 4 cặp. Các lần xuất hiện của HH có thể chồng lên nhau: các lần tung HHH chứa hai lần. Vậy HH đến thành cụm, và các khoảng trống giữa các cụm trung bình dài hơn 4. Các lần xuất hiện của HT không thể chồng lên nhau. Trong xích, một lần thất bại của HT tại trạng thái 1 là một lần ngửa, giữ bước ngẫu nhiên ở 1. Còn một lần thất bại của HH tại trạng thái 1 là một lần sấp, đưa nó về 0.
 :::
 
 ::: solution exr:markov-reflecting-walk

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/exercises.md
-source_hash: "4abce25f"
+source_hash: "19c9ca06"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,18 +84,18 @@ Dùng mặt xuyến $\mathbf{x}(u, v) = ((2 + \cos v)\cos u, \ (2 + \cos v)\sin 
 :::
 
 ::: exercise exr:lgb-gauss1827 {level=4 source=gauss1827}
-Trong Mục 20 của cuốn Disquisitiones năm 1827 [@gauss1827], Gauss chứng minh rằng trong một tam giác tạo bởi các đường ngắn nhất trên một mặt cong, phần vượt của tổng các góc so với hai góc vuông bằng độ cong toàn phần của tam giác. Độ cong toàn phần của một miền theo ông là diện tích ảnh của miền đó trên mặt cầu phụ qua ánh xạ Gauss, có kèm dấu.
+Trong Mục 20 của cuốn Disquisitiones năm 1827 [@gauss1827], Gauss nghiên cứu một tam giác tạo bởi các đường ngắn nhất trên một mặt cong. Ông chứng minh rằng phần vượt của tổng các góc so với hai góc vuông bằng độ cong toàn phần của tam giác. Độ cong toàn phần của một miền theo ông là diện tích ảnh của miền đó trên mặt cầu phụ qua ánh xạ Gauss, có kèm dấu.
 
 1. Chứng minh rằng độ cong toàn phần của ông là $\iint K\,dA$, theo @thm:gcv-area-ratio.
 2. Phát biểu định lý của ông bằng ngôn ngữ của @thm:lgb-angle-sum.
-3. Trong các Mục 26 đến 29 Gauss so sánh một tam giác trắc địa nhỏ với tam giác phẳng có cùng các cạnh, như trong @thm:lgb-legendre. Trên mặt cầu bán kính $r$, chứng minh rằng số dư của một tam giác có các cạnh dài khoảng $\ell$ có cỡ $\ell^2/r^2$, và tìm số dư của một tam giác có ba cạnh dài $100$ km trên một mặt cầu bán kính $6371$ km.
+3. Trong các Mục 26 đến 29 Gauss so sánh một tam giác trắc địa nhỏ với tam giác phẳng có cùng các cạnh, như trong @thm:lgb-legendre. Trên mặt cầu bán kính $r$, chứng minh rằng số dư của một tam giác có các cạnh dài khoảng $\ell$ có cỡ $\ell^2/r^2$. Tìm số dư của một tam giác có ba cạnh dài $100$ km trên một mặt cầu bán kính $6371$ km.
 :::
 
 ::: exercise exr:lgb-bonnet1848 {level=4 source=bonnet1848}
 Trong công trình năm 1848 [@bonnet1848], Bonnet định nghĩa độ cong trắc địa của một đường cong trên một mặt. Lấy một phần của một mặt có hình học của một đĩa, được bao bởi một đường cong đóng không có góc. Bonnet chứng minh rằng tích phân của độ cong trắc địa dọc theo biên và độ cong toàn phần của phần đó cộng lại bằng $2\pi$.
 
 1. Chứng minh rằng đây là @thm:lgb-gauss-bonnet cho một miền đơn có biên trơn.
-2. Chứng minh rằng định lý cho một tam giác trắc địa (@thm:lgb-angle-sum) suy ra từ phát biểu của Bonnet, nếu các góc của tam giác được làm tròn bằng các cung tròn nhỏ trong một bản đồ và các cung co lại về các góc.
+2. Chứng minh rằng định lý cho một tam giác trắc địa (@thm:lgb-angle-sum) suy ra từ phát biểu của Bonnet. Hãy làm tròn các góc của tam giác bằng các cung tròn nhỏ trong một bản đồ, và cho các cung co lại về các góc.
 3. Giải thích vì sao phát biểu của Bonnet cần điều kiện về hình học của phần mặt, bằng ví dụ một đới của mặt cầu từ @exr:lgb-annulus.
 :::
 

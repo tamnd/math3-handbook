@@ -1,7 +1,7 @@
 ---
 title: "Chỉ số của một đường cong đóng"
 source: content/N4-ordinary-differential-equations/11-phase-plane/05-phpl-index.md
-source_hash: "0d1658fa"
+source_hash: "b6a84434"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Trong dạng cuối, $df$ và $dg$ là các vi phân của $f$ và $g$ trên $W$
 
 ## Tính bất biến
 
-Hãy nghĩ tới một người đi quanh một cái cây với một con chó buộc dây: nếu sợi dây ngắn hơn khoảng cách từ người đó tới cái cây, con chó đi quanh cái cây cùng số lần với người.
+Hãy nghĩ tới một người đi quanh một cái cây với một con chó buộc dây. Nếu sợi dây ngắn hơn khoảng cách từ người đó tới cái cây, con chó đi quanh cái cây cùng số lần với người.
 
 ::: lemma lem:phpl-dog (Con chó buộc dây)
 Cho $\alpha$ và $\beta$ là các đường cong đóng trong $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ với $\lVert \beta(s) - \alpha(s) \rVert < \lVert \alpha(s) \rVert$ với mọi $s$. Khi đó $\alpha$ và $\beta$ có cùng số vòng quấn quanh $\mathbf{0}$.

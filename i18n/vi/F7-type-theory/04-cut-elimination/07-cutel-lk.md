@@ -1,7 +1,7 @@
 ---
 title: Dãy suy diễn cổ điển
 source: content/F7-type-theory/04-cut-elimination/07-cutel-lk.md
-source_hash: "b83d1611"
+source_hash: "4f38b16e"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ R→   ⇒ ¬¬p → p
 
 ## Tìm kiếm quyết định chân lý cổ điển
 
-Mọi quy tắc của LK có một tính chất mà LJ không có: một phép gán chân trị bác bỏ kết luận khi và chỉ khi nó bác bỏ một tiền đề nào đó. Với $\mathrm{L}{\to}$, kết luận sai dưới $v$ nếu mọi công thức của $\Gamma$ và $A \to B$ đều đúng và mọi công thức của $\Delta$ đều sai; khi đó $A$ sai hoặc $B$ đúng, và do đó tiền đề trái hoặc tiền đề phải sai. Các quy tắc khác được kiểm tra theo cùng cách. Vì vậy thứ tự của các quy tắc không quan trọng, và một phép tìm kiếm không bao giờ phải quay lui.
+Mọi quy tắc của LK có một tính chất mà LJ không có: một phép gán chân trị bác bỏ kết luận khi và chỉ khi nó bác bỏ một tiền đề nào đó. Với $\mathrm{L}{\to}$, kết luận sai dưới $v$ nếu mọi công thức của $\Gamma$ và $A \to B$ đều đúng và mọi công thức của $\Delta$ đều sai. Khi đó $A$ sai hoặc $B$ đúng, và do đó tiền đề trái hoặc tiền đề phải sai. Các quy tắc khác được kiểm tra theo cùng cách. Vì vậy thứ tự của các quy tắc không quan trọng, và một phép tìm kiếm không bao giờ phải quay lui.
 
 ::: algorithm alg:cutel-lk (Tìm kiếm trong LK)
 Đầu vào: một dãy suy diễn $\Gamma \Rightarrow \Delta$. Đầu ra: một phép suy dẫn trong LK, hoặc một phép gán chân trị bác bỏ dãy suy diễn.
@@ -81,7 +81,7 @@ Một dãy suy diễn $\Gamma \Rightarrow \Delta$ suy dẫn được trong LK kh
 :::
 
 ::: proof
-Mỗi tiền đề của một quy tắc có ít hơn kết luận của nó một phép nối, nên phép tìm kiếm dừng. Mỗi quy tắc đều đúng đắn, vì một phép bác bỏ kết luận cũng bác bỏ một tiền đề, nên một dãy suy diễn suy dẫn được đúng dưới mọi phép gán. Nếu phép tìm kiếm kết thúc tại một dãy suy diễn gồm các nguyên tử ở bước 3 thì phép gán bác bỏ dãy suy diễn đó: nó làm mọi nguyên tử ở bên trái đúng và mọi nguyên tử ở bên phải sai, và $\bot$ không nằm ở bên trái. Một phép bác bỏ một tiền đề là một phép bác bỏ kết luận, nên phép gán đi xuống theo nhánh tới $\Gamma \Rightarrow \Delta$. Vậy nếu dãy suy diễn đúng dưới mọi phép gán thì phép tìm kiếm không thể trả về phép gán nào, và nó trả về một phép suy dẫn.
+Mỗi tiền đề của một quy tắc có ít hơn kết luận của nó một phép nối, nên phép tìm kiếm dừng. Mỗi quy tắc đều đúng đắn, vì một phép bác bỏ kết luận cũng bác bỏ một tiền đề, nên một dãy suy diễn suy dẫn được đúng dưới mọi phép gán. Nếu phép tìm kiếm kết thúc tại một dãy suy diễn gồm các nguyên tử ở bước 3 thì phép gán bác bỏ dãy suy diễn đó. Nó làm mọi nguyên tử ở bên trái đúng và mọi nguyên tử ở bên phải sai, và $\bot$ không nằm ở bên trái. Một phép bác bỏ một tiền đề là một phép bác bỏ kết luận, nên phép gán đi xuống theo nhánh tới $\Gamma \Rightarrow \Delta$. Vậy nếu dãy suy diễn đúng dưới mọi phép gán thì phép tìm kiếm không thể trả về phép gán nào, và nó trả về một phép suy dẫn.
 :::
 
 Phép kiểm thử `TestLK` chạy phép tìm kiếm trên $2000$ công thức ngẫu nhiên và kiểm tra rằng nó suy dẫn được đúng các hằng đúng của bảng chân trị. Trên $p \to q$, nó in ra `no derivation; refuted by p = 1, q = 0`.

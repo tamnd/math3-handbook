@@ -1,0 +1,14 @@
+key: levyramadasrothvoss2017
+type: inproceedings
+authors: [Avi Levy, Harishchandra Ramadas, Thomas Rothvoss]
+title: Deterministic Discrepancy Minimization via the Multiplicative Weight Update Method
+booktitle: Integer Programming and Combinatorial Optimization (IPCO 2017)
+publisher: Springer
+series: Lecture Notes in Computer Science
+volume: 10328
+pages: 380-391
+year: 2017
+doi: 10.1007/978-3-319-59250-3_31
+isbn: 978-3-319-59250-3
+open: false
+note: Gives a deterministic polynomial-time algorithm that colors n points with discrepancy O(sqrt n) for n sets, the bound of Spencer, by a pessimistic estimator built from multiplicative weights.

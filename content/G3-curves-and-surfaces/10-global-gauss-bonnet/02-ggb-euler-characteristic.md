@@ -37,8 +37,8 @@ Three moves that refine a triangulation. Left: a new vertex inside a triangle, j
 Let $\mathcal{T}$ be a triangulation of a regular region $R$, and let $\mathcal{T}'$ be a triangulation of $R$ obtained from $\mathcal{T}$ by one of these moves:
 
 1. choose a point $\mathbf{p}$ inside a triangle $T$, and replace $T$ by three triangles, each bounded by one edge of $T$ and two new edges from $\mathbf{p}$ to the ends of that edge;
-2. choose a point $\mathbf{p}$ inside an edge $e$ that lies in two triangles $T_1$ and $T_2$, and replace each $T_i$ by two triangles, cut by a new edge from $\mathbf{p}$ to the vertex of $T_i$ that is not on $e$;
-3. choose a point $\mathbf{p}$ inside an edge $e$ on the boundary of $R$, in the triangle $T$, and replace $T$ by two triangles, cut by a new edge from $\mathbf{p}$ to the vertex of $T$ that is not on $e$.
+2. choose a point $\mathbf{p}$ inside an edge $e$ that lies in two triangles $T_1$ and $T_2$, and cut each $T_i$ in two by a new edge from $\mathbf{p}$ to its vertex off $e$;
+3. choose a point $\mathbf{p}$ inside an edge $e$ on the boundary of $R$, in the triangle $T$, and cut $T$ in two by a new edge from $\mathbf{p}$ to its vertex off $e$.
 
 Then $\chi(\mathcal{T}') = \chi(\mathcal{T})$. So each triangulation obtained from $\mathcal{T}$ by finitely many moves has the Euler characteristic of $\mathcal{T}$.
 :::
@@ -70,11 +70,11 @@ $$ V - E + F = 2 . $$ {#eq:ggb-euler-polyhedra}
 :::
 
 ::: proof
-Move $P$ so that the origin is an interior point of $P$. Let $\pi(\mathbf{p}) = \mathbf{p}/\lVert \mathbf{p} \rVert$ be the radial projection onto the unit sphere $S^2$. Each ray from the origin meets the boundary of $P$ in exactly one point: it leaves the bounded set $P$ at some point, and each point of the open segment from an interior point to a point of a convex set is an interior point. So $\pi$ maps the boundary of $P$ one to one onto $S^2$.
+Move $P$ so that the origin is an interior point of $P$. Let $\pi(\mathbf{p}) = \mathbf{p}/\lVert \mathbf{p} \rVert$ be the radial projection onto the unit sphere $S^2$. Each ray from the origin meets the boundary of $P$ in exactly one point. Indeed it leaves the bounded set $P$ at some point, and each point of the open segment from an interior point to a point of a convex set is an interior point. So $\pi$ maps the boundary of $P$ one to one onto $S^2$.
 
 Let $f$ be a face with $n_f$ sides. It lies in a plane $\mathbf{n} \cdot \mathbf{p} = c$ with $c > 0$, since the origin lies inside $P$ and so not on this plane. An edge of $f$ lies in a plane through the origin, so $\pi$ maps it onto an arc of a great circle, a geodesic of $S^2$. Cut $f$ into $n_f - 2$ triangles by the diagonals from one of its vertices. They lie in $f$, since $f$ is convex. The image of each of these triangles is a geodesic triangle of $S^2$, and it lies in the open hemisphere $\mathbf{n} \cdot \mathbf{p} > 0$. On this hemisphere the central projection to the plane of $f$ is a chart in which the image is a triangle with straight sides, so the image is a simple region. On the unit sphere $K = 1$, and @thm:lgb-angle-sum says that the interior angles of a geodesic triangle $\Delta$ add up to $\pi + \iint_{\Delta} K\,dA = \pi + \operatorname{area}(\Delta)$. The angles of the $n_f - 2$ triangles add up to the angles of $\pi(f)$, since the angles at the common vertex add up to the angle of $\pi(f)$ there. So
 $$ \operatorname{area}(\pi(f)) = (\text{sum of the interior angles of } \pi(f)) - (n_f - 2)\pi . $$
-Now add over all faces. The images of the faces cover $S^2$ and overlap only along arcs, which have area $0$, so the areas add up to $4\pi$. At each vertex $\mathbf{v}$ of $P$ the faces with the vertex $\mathbf{v}$ cover a neighbourhood of $\mathbf{v}$ in the boundary of $P$, so their images cover a neighbourhood of $\pi(\mathbf{v})$, and their angles at $\pi(\mathbf{v})$ add up to $2\pi$. So the sum of all interior angles is $2\pi V$. Each edge is a side of exactly two faces, so $\sum_f n_f = 2E$. Hence
+Now add over all faces. The images of the faces cover $S^2$ and overlap only along arcs, which have area $0$, so the areas add up to $4\pi$. At each vertex $\mathbf{v}$ of $P$ the faces with the vertex $\mathbf{v}$ cover a neighbourhood of $\mathbf{v}$ in the boundary of $P$. So their images cover a neighbourhood of $\pi(\mathbf{v})$, and their angles at $\pi(\mathbf{v})$ add up to $2\pi$. So the sum of all interior angles is $2\pi V$. Each edge is a side of exactly two faces, so $\sum_f n_f = 2E$. Hence
 $$ 4\pi = 2\pi V - \pi \sum_f n_f + 2\pi F = 2\pi V - 2\pi E + 2\pi F , $$
 and $V - E + F = 2$.
 :::

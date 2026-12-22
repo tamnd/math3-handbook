@@ -25,7 +25,7 @@ A face with $n_f$ sides is a convex polygon, so its angles add up to $(n_f - 2)\
 
 The theorem is older than Euler's formula: it is in a manuscript of Descartes from about 1630 [@federico1982]. @exr:ggb-euler-from-descartes runs the proof backward: a direct proof of Descartes's theorem gives a proof of Euler's formula.
 
-The defects need not be positive. A polyhedron that is not convex can have a corner where the faces have more than $2\pi$ of angle, a saddle corner with a negative defect, like the corners on the inside of the hole of a picture frame. Each convex corner of a convex polyhedron has a positive defect, since the face angles at a convex corner add up to less than $2\pi$.
+The defects need not be positive. A polyhedron that is not convex can have a corner where the faces have more than $2\pi$ of angle. This is a saddle corner with a negative defect, like the corners on the inside of the hole of a picture frame. Each convex corner of a convex polyhedron has a positive defect, since the face angles at a convex corner add up to less than $2\pi$.
 
 ## The discrete Gauss-Bonnet theorem
 

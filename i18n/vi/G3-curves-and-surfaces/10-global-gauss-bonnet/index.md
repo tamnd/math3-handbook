@@ -1,7 +1,7 @@
 ---
 title: "Phép tam giác phân, đặc trưng Euler và định lý Gauss-Bonnet toàn cục"
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/index.md
-source_hash: "9aa45ed5"
+source_hash: "ad44ed7f"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,4 +28,4 @@ Sau chương này bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần định lý Gauss-Bonnet địa phương (@thm:lgb-gauss-bonnet) với các miền đơn (@def:lgb-simple-region), các đa giác cong (@def:lgb-curvilinear-polygon) và các góc ngoài của chúng (@def:lgb-exterior-angle) từ Chương 9, và bổ đề hệ khung (@lem:lgb-frame). Từ Chương 8 bạn cần đạo hàm hiệp biến dọc một đường cong, độ cong trắc địa và các đường trắc địa. Từ Chương 6 bạn cần độ cong Gauss (@def:gcv-gauss-curvature), độ cong toàn phần (@def:gcv-total-curvature) của mặt cầu và mặt xuyến (@prop:gcv-torus-total), điểm eliptic của một mặt compact (@thm:gcv-compact-elliptic) và khuyết góc của một lưới (@def:gcv-angle-defect). Từ Chương 3 bạn cần các mặt định hướng được (@def:rsf-orientable). Từ cuốn N2 bạn cần định lý Green (@thm:green-general) và số vòng quấn của một đường cong phẳng (@def:winding-number).
+Bạn cần định lý Gauss-Bonnet địa phương (@thm:lgb-gauss-bonnet) với các miền đơn (@def:lgb-simple-region), các đa giác cong (@def:lgb-curvilinear-polygon) và các góc ngoài của chúng (@def:lgb-exterior-angle) từ Chương 9, và bổ đề hệ khung (@lem:lgb-frame). Từ Chương 8 bạn cần đạo hàm hiệp biến dọc một đường cong, độ cong trắc địa và các đường trắc địa. Từ Chương 6 bạn cần độ cong Gauss (@def:gcv-gauss-curvature), và độ cong toàn phần (@def:gcv-total-curvature) của mặt cầu và mặt xuyến (@prop:gcv-torus-total). Bạn cũng cần điểm eliptic của một mặt compact (@thm:gcv-compact-elliptic) và khuyết góc của một lưới (@def:gcv-angle-defect). Từ Chương 3 bạn cần các mặt định hướng được (@def:rsf-orientable). Từ cuốn N2 bạn cần định lý Green (@thm:green-general) và số vòng quấn của một đường cong phẳng (@def:winding-number).

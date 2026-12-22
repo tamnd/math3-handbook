@@ -1,7 +1,7 @@
 ---
 title: Môđun tự do và môđun xạ ảnh
 source: content/A6-modules/03-projective-modules/index.md
-source_hash: "95aedaae"
+source_hash: "f2cc349b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một ánh xạ đi ra từ một môđun tự do có thể gửi cơ sở đế
 Trái: một môđun $P$ là xạ ảnh khi mọi ánh xạ $f: P \to N$ nâng được qua mọi toàn ánh $p: M \to N$, tức là có $g: P \to M$ với $pg = f$. Phải: $\mathbb{Z}/2$ không xạ ảnh trên $\mathbb{Z}$. Ánh xạ đồng nhất của $\mathbb{Z}/2$ không có ánh xạ nâng qua phép rút gọn $\mathbb{Z} \to \mathbb{Z}/2$, vì mọi đồng cấu $\mathbb{Z}/2 \to \mathbb{Z}$ đều bằng $0$.
 :::
 
-Môđun xạ ảnh chính là các hạng tử trực tiếp của môđun tự do. Trên một miền iđêan chính, các môđun xạ ảnh hữu hạn sinh đều tự do, nên A4 không cần đến chúng. Trên các vành khác, có nhiều môđun xạ ảnh hơn hẳn. Chương này tìm thấy chúng ở bốn nơi: trong một tích các vành như $\mathbb{Z}/6$, trong vành ma trận $M_2(k)$, trong vành $\mathbb{Z}[\sqrt{-5}]$, nơi một iđêan không phải iđêan chính lại là xạ ảnh, và trong vành các hàm đa thức trên mặt cầu, nơi các trường vectơ tiếp xúc cho một môđun không tự do nhưng trở thành tự do sau khi cộng thêm một bản sao của vành. Các ma trận lũy đẳng mô tả được tất cả chúng. Mục cuối dùng môđun tự do để dựng giải thức cho một môđun, và đó là điểm khởi đầu của đại số đồng điều. Gói Go của chương kiểm tra các ma trận lũy đẳng trên $\mathbb{Z}$, $\mathbb{Q}$ và $\mathbb{Z}[\sqrt{-5}]$, và tính các giải thức tự do trên $\mathbb{Z}$ và $k[x]$.
+Môđun xạ ảnh chính là các hạng tử trực tiếp của môđun tự do. Trên một miền iđêan chính, các môđun xạ ảnh hữu hạn sinh đều tự do, nên A4 không cần đến chúng. Trên các vành khác, có nhiều môđun xạ ảnh hơn hẳn. Chương này tìm thấy chúng ở bốn nơi. Hai nơi đầu là một tích các vành như $\mathbb{Z}/6$ và vành ma trận $M_2(k)$. Nơi thứ ba là vành $\mathbb{Z}[\sqrt{-5}]$, ở đó một iđêan không phải iđêan chính lại là xạ ảnh. Nơi thứ tư là vành các hàm đa thức trên mặt cầu. Ở đó các trường vectơ tiếp xúc cho một môđun không tự do nhưng trở thành tự do sau khi cộng thêm một bản sao của vành. Các ma trận lũy đẳng mô tả được tất cả chúng. Mục cuối dùng môđun tự do để dựng giải thức cho một môđun, và đó là điểm khởi đầu của đại số đồng điều. Gói Go của chương kiểm tra các ma trận lũy đẳng trên $\mathbb{Z}$, $\mathbb{Q}$ và $\mathbb{Z}[\sqrt{-5}]$, và tính các giải thức tự do trên $\mathbb{Z}$ và $k[x]$.
 
 ## Mục tiêu
 

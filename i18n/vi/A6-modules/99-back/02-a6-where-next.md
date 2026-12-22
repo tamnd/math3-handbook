@@ -1,12 +1,12 @@
 ---
 title: Đi tiếp từ đây
 source: content/A6-modules/99-back/02-a6-where-next.md
-source_hash: "244f014e"
+source_hash: "9148e500"
 translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn có thể làm việc với môđun trên một vành bất kỳ, săn biểu đồ và dùng bổ đề con rắn. Bạn có thể quyết định xem một môđun có là tự do, xạ ảnh, nội xạ hay phẳng hay không, và tính tích tensor, nhóm đồng cấu và phép địa phương hóa. Bạn có thể đưa một ma trận nguyên về dạng chuẩn Smith hoặc dạng chuẩn Hermite và đọc ra các nhóm abel, các nghiệm nguyên và nhóm tới hạn của đồ thị. Bạn có thể đo một môđun bằng độ dài của nó và tách nó thành các mảnh không phân tích được. Bạn có thể phân tích một vành nửa đơn thành các vành ma trận nhờ định lý Artin-Wedderburn, dùng căn Jacobson và bổ đề Nakayama, tính toán với các đại số quaternion và nhóm Brauer, và nhận biết khi nào hai vành có cùng các môđun. Các kỹ năng này mở ra nhiều con đường.
+Giờ bạn có thể làm việc với môđun trên một vành bất kỳ, săn biểu đồ và dùng bổ đề con rắn. Bạn có thể quyết định xem một môđun có là tự do, xạ ảnh, nội xạ hay phẳng hay không, và tính tích tensor, nhóm đồng cấu và phép địa phương hóa. Bạn có thể đưa một ma trận nguyên về dạng chuẩn Smith hoặc dạng chuẩn Hermite và đọc ra các nhóm abel, các nghiệm nguyên và nhóm tới hạn của đồ thị. Bạn có thể đo một môđun bằng độ dài của nó và tách nó thành các mảnh không phân tích được. Bạn có thể phân tích một vành nửa đơn thành các vành ma trận nhờ định lý Artin-Wedderburn, và dùng căn Jacobson và bổ đề Nakayama. Bạn có thể tính toán với các đại số quaternion và nhóm Brauer, và nhận biết khi nào hai vành có cùng các môđun. Các kỹ năng này mở ra nhiều con đường.
 
 ## A8 Biểu diễn nhóm hữu hạn
 
@@ -18,7 +18,7 @@ Chương 7 đã địa phương hóa các môđun và Chương 12 đã chứng m
 
 ## A9 Đại số Lie
 
-Một đại số Lie tác động lên một môđun, và các môđun của nó là các môđun của một vành, đại số bao phổ dụng của nó, vốn là một thương của đại số tensor của Chương 8. A9 chứng minh định lý Weyl rằng mọi môđun hữu hạn chiều của một đại số Lie nửa đơn trên $\mathbb{C}$ đều nửa đơn, theo nghĩa của Chương 10. Nó chứng minh định lý của Poincaré, Birkhoff và Witt, định lý cho một cơ sở của đại số bao như Chương 8 đã cho một cơ sở của đại số đối xứng, và nó phân loại các môđun đơn theo trọng số cao nhất của chúng.
+Một đại số Lie tác động lên một môđun, và các môđun của nó là các môđun của một vành, đại số bao phổ dụng của nó, vốn là một thương của đại số tensor của Chương 8. A9 chứng minh định lý Weyl rằng mọi môđun hữu hạn chiều của một đại số Lie nửa đơn trên $\mathbb{C}$ đều nửa đơn, theo nghĩa của Chương 10. Nó chứng minh định lý của Poincaré, Birkhoff và Witt, định lý cho một cơ sở của đại số bao như Chương 8 đã cho một cơ sở của đại số đối xứng. Nó cũng phân loại các môđun đơn theo trọng số cao nhất của chúng.
 
 ## A10 Đại số đồng điều
 
@@ -26,7 +26,7 @@ Chương 3 đã xây dựng các giải thức tự do và giải thức xạ �
 
 ## A18 Vành không giao hoán
 
-Các Chương 11 đến 14 đã nghiên cứu các vành gần với vành nửa đơn. A18 đi tới các vành xa vành nửa đơn: đại số Weyl của các toán tử vi phân, các vành các thương của Ore và định lý của Goldie, định lý trù mật của Jacobson, và các vành thỏa mãn một đồng nhất thức đa thức. Nó xây dựng các đại số cyclic và các tích chéo. Các đại số quaternion của Chương 13 là các đại số cyclic bậc 2, và mọi đại số đơn tâm trên một trường số là một đại số cyclic. Đây là một cuốn sách cho học viên sau đại học.
+Các Chương 11 đến 14 đã nghiên cứu các vành gần với vành nửa đơn. A18 đi tới các vành xa vành nửa đơn. Các chủ đề của nó là đại số Weyl của các toán tử vi phân, các vành các thương của Ore, định lý của Goldie, định lý trù mật của Jacobson, và các vành thỏa mãn một đồng nhất thức đa thức. Nó xây dựng các đại số cyclic và các tích chéo. Các đại số quaternion của Chương 13 là các đại số cyclic bậc 2, và mọi đại số đơn tâm trên một trường số là một đại số cyclic. Đây là một cuốn sách cho học viên sau đại học.
 
 ## Bên cạnh cuốn sách này
 
