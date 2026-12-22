@@ -93,6 +93,9 @@ $$|U| > c(S, T) = |U \setminus X| + |W \cap S| \ge |U| - |X| + |N(X)|,$$
 and $|N(X)| < |X|$.
 :::
 
+::: lean prop:flw-hall
+:::
+
 In @fig:flw-matching the set $X = \{u_2, u_4\}$ has $N(X) = \{v_1\}$, so no matching covers all five left vertices, and the largest matching has size 4. @sec:flw-lean states Hall's theorem in the form of Mathlib.
 
 ## Faster matching

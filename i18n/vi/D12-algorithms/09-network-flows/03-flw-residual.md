@@ -1,7 +1,7 @@
 ---
 title: "Mạng thặng dư và đường tăng"
 source: content/D12-algorithms/09-network-flows/03-flw-residual.md
-source_hash: "f169f169"
+source_hash: "94d94cc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cách chữa là cho phép một đường đi hủy bớt luồng. Gửi một 
 Cho $f$ là một luồng trong $N$. Khả năng thông qua thặng dư của một cặp đỉnh là
 $$c_f(u, v) = c(u, v) - f(u, v) + f(v, u).$$
 **Mạng thặng dư** $N_f$ có tập đỉnh $V$ và một cung $(u, v)$ cho mỗi cặp có $c_f(u, v) > 0$, với khả năng thông qua $c_f(u, v)$. Một đường tăng của $f$ là một đường đi từ $s$ tới $t$ trong $N_f$, và khả năng thông qua thặng dư $\delta$ của nó là khả năng thông qua thặng dư nhỏ nhất của các cung của nó.
+:::
+
+::: lean def:flw-residual
 :::
 
 Khả năng thông qua thặng dư có hai phần. Phần $c(u, v) - f(u, v)$ là phần còn trống trên cung $(u, v)$, và $f(v, u)$ là luồng trên cung ngược mà ta có thể hủy. Một cung của $N_f$ là một cung thuận khi $f(u, v) < c(u, v)$, và là một cung nghịch khi nó chỉ ngược chiều một cung có luồng dương. Nếu cả hai cung $(u, v)$ và $(v, u)$ đều có mặt, hai phần cộng lại. Mạng thặng dư có nhiều nhất $2m$ cung, vì mỗi cung $(u, v)$ của $N$ cho nhiều nhất các cặp $(u, v)$ và $(v, u)$.

@@ -1,7 +1,7 @@
 ---
 title: Định lý Cauchy trong một đĩa
 source: content/N5-complex-analysis/03-cauchy-theorem/05-cint-disc.md
-source_hash: "3cd7b4a4"
+source_hash: "1aa7f040"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Nếu $f$ chỉnh hình, tích phân bằng $0$.
 Viết $f = u + iv$. Theo @eq:cint-real-parts và định lý Green,
 $$ \oint_{\partial D} f \, dz = \iint_D \big( -v_x - u_y \big) \, dA + i \iint_D \big( u_x - v_y \big) \, dA . $$
 Hàm dưới dấu tích phân ở vế phải là $i(u_x - v_y) - (v_x + u_y) = i \big( (u_x + i v_x) + i (u_y + i v_y) \big) = i (f_x + i f_y)$. Đó là $2i \, \partial f / \partial \bar z$. Với $f$ chỉnh hình, các phương trình Cauchy-Riemann $u_x = v_y$ và $u_y = -v_x$ đúng (@thm:hol-cauchy-riemann), nên $\partial f / \partial \bar z = 0$.
+:::
+
+::: lean prop:cint-green
 :::
 
 Với $f(z) = \bar z$ ta có $\partial f / \partial \bar z = 1$, và @eq:cint-green cho $\oint_{\partial D} \bar z \, dz = 2i \operatorname{area}(D)$. Với đĩa đơn vị đây là giá trị $2\pi i$ của @ex:cint-path-dependence.

@@ -12,6 +12,9 @@ $$ D(f \,\|\, g) = E_f \Big[ \ln \frac{f(X)}{g(X)} \Big] = \int f(x) \ln \frac{f
 where $X$ has the law $f$, the integral runs over the set where $f > 0$, and $D(f \,\|\, g) = \infty$ when $g = 0$ on a set of positive $f$-probability.
 :::
 
+::: lean def:mle-kl
+:::
+
 The divergence is not a distance in the sense of geometry. In general $D(f \,\|\, g) \neq D(g \,\|\, f)$, and it fails the triangle inequality. Solomon Kullback and Richard Leibler studied it in 1951, in a paper titled "On information and sufficiency" [@kullback1951]. Its first property is the one we need.
 
 ::: theorem thm:mle-gibbs (Gibbs' inequality)
@@ -24,6 +27,9 @@ $$ E_f Y = \int_{\{f > 0\}} f(x) \frac{g(x)}{f(x)} \, dx = \int_{\{f > 0\}} g(x)
 The logarithm is concave, so Jensen's inequality (@thm:jensen) gives
 $$ -D(f \,\|\, g) = E_f \ln Y \le \ln E_f Y \le \ln 1 = 0 . $$
 The logarithm is strictly concave, so the first inequality is an equality only when $Y$ is constant, $Y = c$ with probability 1. The second is an equality only when $E_f Y = 1$, which forces $c = 1$. So $D = 0$ implies $g = f$ where $f > 0$, except on a set of $f$-probability 0. The converse is clear.
+:::
+
+::: lean thm:mle-gibbs
 :::
 
 ::: example ex:mle-kl-exponential

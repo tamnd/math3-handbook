@@ -86,7 +86,7 @@ In Lean with Mathlib, prove that the shock speed @eq:pcs-speed for $f(u) = \frac
 
 ## Talk about it
 
-- Watch a queue at a traffic light. Where does the density jump, and where does it change slowly? Which of the two moves with a car?
+- Watch a queue at a traffic light. Where does the density jump, and where does it change slowly? Does the jump move with a car, or does the car pass through it?
 - The equation without viscosity is simpler, and yet it needs a rule from the equation with viscosity. What information is lost when $\varepsilon$ is set to $0$?
 - Two friends compute the same shock with two schemes. Both results are sharp, but the shocks are at different places. How can they find out who is right without the exact solution?
 - Project: film the cars at a green light from a bridge. Draw their paths in the $(x, t)$ plane, and compare them with @exr:pcs-green-light.

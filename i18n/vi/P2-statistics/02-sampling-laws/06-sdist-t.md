@@ -1,7 +1,7 @@
 ---
 title: Phân phối t của Student
 source: content/P2-statistics/02-sampling-laws/06-sdist-t.md
-source_hash: "a32bb217"
+source_hash: "d16474f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Với một mẫu chuẩn, $\frac{\sqrt n(\overline{X} - \mu)}{\sigma}$ có phâ
 Cho $Z$ và $V$ độc lập, với $Z \sim \mathcal{N}(0, 1)$ và $V \sim \chi^2(k)$. Phân phối của
 $$ T = \frac{Z}{\sqrt{V / k}} $$
 là **phân phối t** với $k$ bậc tự do, còn gọi là phân phối $t$ của Student. Ta viết $T \sim t(k)$.
+:::
+
+::: lean def:sdist-t
 :::
 
 Mẫu số $\sqrt{V/k}$ có trung bình bình phương $\mathbb{E}[\frac{V}{k}] = 1$, và nó gần 1 khi $k$ lớn. Khi $k$ nhỏ, nó thường nhỏ, và khi đó $T$ lớn.

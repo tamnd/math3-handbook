@@ -1,7 +1,7 @@
 ---
 title: Ngưỡng của các đồ thị con
 source: content/D4-probabilistic-method/04-random-graphs/03-gnp-subgraphs.md
-source_hash: "63b470b5"
+source_hash: "8b83c767"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $H$ là một đồ thị với $v_H \ge 1$. *Mật độ* của nó là $d(
 $$ m(H) = \max \Big\{ \frac{e_{H'}}{v_{H'}} : H' \subseteq H, \ v_{H'} \ge 1 \Big\} . $$ {#eq:gnp-max-density}
 :::
 
+::: lean def:gnp-max-density
+:::
+
 Vậy $m(H) \ge d(H)$, và $m(H)$ là giá trị lớn nhất của $e_H(S)/\lvert S \rvert$ trên các tập đỉnh khác rỗng $S$, trong đó $e_H(S)$ là số cạnh nằm trong $S$.
 
 ::: definition def:gnp-balanced (Đồ thị cân bằng và đồ thị cân bằng chặt)
@@ -24,6 +27,9 @@ Cho $H$ là một đồ thị có ít nhất một cạnh.
 
 1. $H$ là một **đồ thị cân bằng** nếu $m(H) = d(H)$, tức là không có đồ thị con nào đặc hơn $H$.
 2. $H$ là một **đồ thị cân bằng chặt** nếu $d(H') < d(H)$ với mọi đồ thị con $H' \ne H$ có $v_{H'} \ge 1$.
+:::
+
+::: lean def:gnp-balanced
 :::
 
 ::: example ex:gnp-balanced-families (Cây, chu trình và đồ thị đầy đủ)

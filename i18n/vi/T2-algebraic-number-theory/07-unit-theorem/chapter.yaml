@@ -1,0 +1,9 @@
+title: "Định lý Dirichlet về các phần tử khả nghịch"
+budget: 31
+concepts: [logarithmic-embedding, unit-lattice, dirichlet-unit-theorem, fundamental-units, regulator-number-field, cm-field, s-unit, s-unit-equation]
+figures: [t2-unth-opening, t2-unth-table, t2-unth-boxes, t2-unth-lattice, t2-unth-regulator, t2-unth-cubic, t2-unth-cm, t2-unth-s-units, t2-unth-norm-equation]
+sources: [dirichlet1846, kronecker1857, minkowski1896, siegel1921a, mahler1933, parry1950, artin1959, remak1952, evertsegyory2013, elstrodt2007, lenstra2002, stewarttall2015, marcus2018, neukirch1999, cohen1993, mathlib2026]
+source: content/T2-algebraic-number-theory/07-unit-theorem/chapter.yaml
+source_hash: "b069e479"
+translator: agent
+reviewed_by: ""

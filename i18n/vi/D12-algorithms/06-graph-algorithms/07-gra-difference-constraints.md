@@ -1,7 +1,7 @@
 ---
 title: "Ràng buộc hiệu"
 source: content/D12-algorithms/06-graph-algorithms/07-gra-difference-constraints.md
-source_hash: "bbbc2c84"
+source_hash: "0af4b0b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một hệ ràng buộc hiệu có nghiệm khi và chỉ khi đồ thị ràng 
 Giả sử không có chu trình âm. Đỉnh $v_0$ tới được mọi đỉnh, nên mỗi $\delta(v_0, v_i)$ hữu hạn. Với mỗi ràng buộc $x_j - x_i \le b$, một đường đi ngắn nhất tới $v_i$ tiếp theo bởi cung $(v_i, v_j)$ là một hành trình tới $v_j$, nên $\delta(v_0, v_j) \le \delta(v_0, v_i) + b$. Vậy $x_i = \delta(v_0, v_i)$ thỏa mãn mọi ràng buộc.
 
 Cho $C = (v_{i_0}, v_{i_1}, \dots, v_{i_k} = v_{i_0})$ là một chu trình âm. Nó không đi qua $v_0$, vì không cung nào đi vào $v_0$. Mỗi cung của nó là một ràng buộc $x_{i_t} - x_{i_{t-1}} \le b_t$. Cộng $k$ bất đẳng thức này với $x$ bất kỳ. Các vế trái có tổng bằng 0, và các vế phải có tổng bằng $w(C) < 0$. Vậy không $x$ nào thỏa mãn tất cả chúng. Đồ thị ràng buộc có $n + 1$ đỉnh và $m + n$ cung, nên @thm:gra-bellman-ford cho cận đó.
+:::
+
+::: lean prop:gra-difference-constraints
 :::
 
 @fig:gra-difference-constraints cho thấy năm ràng buộc với bốn ẩn. Thuật toán Bellman-Ford cho $x = (-3, 0, -2, -3)$, và mọi ràng buộc đều đúng, bốn trong số đó xảy ra dấu bằng. Nếu cận cuối cùng $-3$ được hạ xuống $-4$, thì chu trình $v_1, v_2, v_4, v_1$ có trọng số $3 - 4 + 0 = -1$. Thật vậy, tổng của $x_2 - x_1 \le 3$, $x_4 - x_2 \le -4$ và $x_1 - x_4 \le 0$ cho $0 \le -1$, nên hệ đó không có nghiệm. Hàm `SolveDifference` của gói Go dựng đồ thị và chạy `BellmanFord`. Phép thử của nó kiểm tra mọi ràng buộc của nghiệm và so sánh kết luận với Floyd-Warshall trên các hệ ngẫu nhiên.

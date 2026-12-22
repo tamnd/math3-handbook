@@ -14,6 +14,9 @@ An event $A$ is *mutually independent* of a family $(B_j)_{j \in J}$ of events w
 Let $A_1, \dots, A_n$ be events of a probability space. A graph $D$ on the vertex set $[n]$ is a **dependency graph of events** for $A_1, \dots, A_n$ when each $A_i$ is mutually independent of the family $(A_j)_{j \in J_i}$. Here $J_i$ is the set of the $j \ne i$ that are not adjacent to $i$ in $D$. We write $\Gamma(i)$ for the set of the neighbors of $i$ in $D$.
 :::
 
+::: lean def:lll-dependency-graph
+:::
+
 The complete graph on $[n]$ is a dependency graph of events for any events, since then each $J_i$ is empty. Adding edges to a dependency graph gives another one. The graph with no edges is one exactly when the events are mutually independent (@chk:lll-opening). The lemma needs a dependency graph with small degrees.
 
 In the uses of this chapter each event depends on some of a family of independent variables, and the graph joins two events that share a variable.

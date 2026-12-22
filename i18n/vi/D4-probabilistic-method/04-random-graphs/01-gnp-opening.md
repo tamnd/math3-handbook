@@ -1,7 +1,7 @@
 ---
 title: Hai mô hình đồ thị ngẫu nhiên
 source: content/D4-probabilistic-method/04-random-graphs/01-gnp-opening.md
-source_hash: "8506a726"
+source_hash: "5e6993a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $n \ge 1$ và $N = \binom{n}{2}$.
 2. Cho $m$ là một số nguyên với $0 \le m \le N$. **Đồ thị ngẫu nhiên đều** $G(n, m)$ là một đồ thị được chọn một cách đều từ $\binom{N}{m}$ đồ thị trên $[n]$ có $m$ cạnh.
 
 Một tính chất của các đồ thị trên $[n]$ là một tập $Q$ gồm các đồ thị có tập đỉnh $[n]$. Ta viết $\mathbb{P}_p(Q) = \mathbb{P}(G(n, p) \in Q)$.
+:::
+
+::: lean def:gnp-model
 :::
 
 Mô hình nhị thức thuộc về E. N. Gilbert, còn mô hình đều thuộc về P. Erdős và A. Rényi. Tên gọi [đồ thị ngẫu nhiên Erdős-Rényi]{.idx} thường chỉ mô hình thứ nhất, trong đó các cặp độc lập.

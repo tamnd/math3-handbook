@@ -1,7 +1,7 @@
 ---
 title: Biểu đồ tần số ghép nhóm và ước lượng mật độ hạt nhân
 source: content/P2-statistics/01-descriptive-statistics/06-desc-density.md
-source_hash: "0937c890"
+source_hash: "8c63edfc"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Cho $K$ là một hàm mật độ xác suất trên $\mathbb{R}$ và $h > 0$. *
 $$ \hat{f}_h(x) = \frac{1}{nh} \sum_{i=1}^n K\Bigl( \frac{x - X_i}{h} \Bigr) , \qquad x \in \mathbb{R} . $$
 :::
 
+::: lean def:desc-kde
+:::
+
 Hạt nhân thường dùng là hàm mật độ chuẩn tắc $K(u) = \frac{1}{\sqrt{2\pi}} e^{-u^2/2}$. Khi đó mỗi bướu là một hàm mật độ chuẩn với kỳ vọng $X_i$ và độ lệch chuẩn $h$, và ước lượng là trung bình của chúng. Murray Rosenblatt và Emanuel Parzen đưa ra các ước lượng này và chứng minh các tính chất đầu tiên của chúng [@rosenblatt1956; @parzen1962].
 
 ::: proposition prop:desc-kde-density (Một ước lượng hạt nhân là một hàm mật độ)
@@ -46,6 +49,9 @@ $$ \mathbb{E}[\hat{f}_h(x)] = \int_{\mathbb{R}} K(u) \, f(x - hu) \, du . $$
 Mỗi số hạng không âm, nên $\hat{f}_h \ge 0$. Với một số hạng, phép đổi biến $u = \frac{x - X_i}{h}$, $dx = h \, du$ cho $\int \frac1h K(\frac{x - X_i}{h}) \, dx = \int K(u) \, du = 1$. Trung bình của $n$ tích phân như vậy bằng 1. Với kỳ vọng, mọi số hạng có cùng phân phối, nên
 $$ \mathbb{E}[\hat{f}_h(x)] = \frac1h \int K\Bigl(\frac{x - y}{h}\Bigr) f(y) \, dy = \int K(u) \, f(x - hu) \, du , $$
 với phép đổi biến $y = x - hu$.
+:::
+
+::: lean prop:desc-kde-density
 :::
 
 Kỳ vọng là một trung bình có trọng số của $f$ gần $x$, trên một cửa sổ có độ rộng khoảng $h$. Vậy ước lượng hạt nhân có cùng sự đánh đổi như biểu đồ tần số ghép nhóm. Cho $K$ đối xứng với $\int u^2 K(u) \, du = 1$, như hạt nhân chuẩn, và cho $f$ có đạo hàm cấp hai bị chặn. Khai triển Taylor của $f(x - hu)$ đến cấp hai cho một độ chệch xấp xỉ $\frac{h^2}{2} f''(x)$; số hạng cấp một triệt tiêu vì $K$ đối xứng. Phương sai xấp xỉ $\frac{f(x)}{nh} \int K^2$. Sai số bình phương trung bình xấp xỉ $C_1 h^4 + \frac{C_2}{nh}$, nhỏ nhất khi $h$ có cỡ $n^{-1/5}$.
