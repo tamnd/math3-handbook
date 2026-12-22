@@ -1,7 +1,7 @@
 ---
 title: "Không gian Hilbert hạch tái sinh"
 source: content/C5-data-analysis/11-kernel-methods/03-krn-rkhs.md
-source_hash: "f9ed29d8"
+source_hash: "8ba94a20"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Cho $\mathcal{H}$ là một không gian vectơ gồm các hàm $\mathcal{X} \to 
 Một không gian có hạch tái sinh là một **không gian Hilbert hạch tái sinh**, hay RKHS. Quy tắc 2 là **tính chất tái sinh**.
 :::
 
+::: lean def:krn-rkhs
+:::
+
 Áp dụng quy tắc 2 cho $f = k(\cdot, y)$ ta được $k(x, y) = \langle k(\cdot, y), k(\cdot, x) \rangle_{\mathcal{H}}$. Vậy $k$ là một hạch xác định dương, theo phần 1 của @prop:krn-closure, với ánh xạ đặc trưng $\varphi(x) = k(\cdot, x)$ vào $\mathcal{H}$.
 
 Với hạch tuyến tính $\langle x, y \rangle$ trên $\mathbb{R}^p$, không gian này là tập các hàm tuyến tính $f_w(x) = \langle w, x \rangle$ với $\langle f_w, f_v \rangle_{\mathcal{H}} = \langle w, v \rangle$. Nó đầy đủ vì $\mathbb{R}^p$ đầy đủ, nó chứa $k(\cdot, x) = f_x$, và $\langle f_w, f_x \rangle_{\mathcal{H}} = \langle w, x \rangle = f_w(x)$. Vậy chuẩn của một hàm tuyến tính là độ dài của vectơ trọng số của nó, chính là đại lượng mà máy vectơ hỗ trợ của C4 cực tiểu hóa.
@@ -35,6 +38,9 @@ Do đó nếu $\lVert f_m - f \rVert_{\mathcal{H}} \to 0$ thì $f_m(x) \to f(x)$
 
 ::: proof
 Theo tính chất tái sinh và bất đẳng thức Cauchy-Schwarz (@thm:orth-cauchy-schwarz), $|f(x)| = |\langle f, k(\cdot, x) \rangle_{\mathcal{H}}| \le \lVert f \rVert_{\mathcal{H}} \lVert k(\cdot, x) \rVert_{\mathcal{H}}$, và $\lVert k(\cdot, x) \rVert_{\mathcal{H}}^2 = k(x, x)$. Tương tự, $f(x) - f(y) = \langle f, k(\cdot, x) - k(\cdot, y) \rangle_{\mathcal{H}}$, và bình phương chuẩn của $k(\cdot, x) - k(\cdot, y)$ là $k(x, x) + k(y, y) - 2 k(x, y)$. Khẳng định cuối cùng là cận thứ nhất áp dụng cho $f_m - f$.
+:::
+
+::: lean prop:krn-evaluation
 :::
 
 Với hạch Gauss, cận thứ hai có dạng $|f(x) - f(y)| \le \lVert f \rVert_{\mathcal{H}} \sqrt{2 - 2 k(x, y)}$. Một hàm có chuẩn nhỏ thay đổi ít giữa hai điểm có khoảng cách nhỏ hơn nhiều so với $\sigma$. Do đó một mức phạt trên chuẩn là một mức phạt trên độ gồ ghề ở thang $\sigma$, và @sec:krn-representer dùng nó theo cách đó.
@@ -61,6 +67,9 @@ Giới hạn không phụ thuộc vào các đại diện: nếu $(f'_m)$ ở tr
 *Tính duy nhất.* Cho $\mathcal{G}$ là một RKHS với hạch $k$. Nó chứa $\mathcal{H}_0$, với $\langle k(\cdot, x), k(\cdot, y) \rangle_{\mathcal{G}} = k(x, y)$, nên với tích trong $\langle \cdot, \cdot \rangle_0$. Một dãy Cauchy của $\mathcal{H}_0$ hội tụ trong $\mathcal{G}$, và theo @prop:krn-evaluation giới hạn của nó trong $\mathcal{G}$ là giới hạn theo từng điểm của nó. Vậy $\mathcal{G}$ chứa $\mathcal{H}_k$ với cùng tích trong, và $\mathcal{H}_k$ đóng trong $\mathcal{G}$ vì nó đầy đủ. Cho $g \in \mathcal{G}$, gọi $d$ là khoảng cách từ nó tới $\mathcal{H}_k$, và lấy $h_m \in \mathcal{H}_k$ với $\lVert g - h_m \rVert_{\mathcal{G}} \to d$. Luật hình bình hành cho
 $$ \tfrac14 \lVert h_m - h_l \rVert^2 = \tfrac12 \lVert g - h_m \rVert^2 + \tfrac12 \lVert g - h_l \rVert^2 - \big\lVert g - \tfrac12 (h_m + h_l) \big\rVert^2 \le \tfrac12 \lVert g - h_m \rVert^2 + \tfrac12 \lVert g - h_l \rVert^2 - d^2 , $$
 và vế phải tiến tới 0. Vậy $h_m$ hội tụ tới một $h \in \mathcal{H}_k$ nào đó với $\lVert g - h \rVert = d$. Với $u \in \mathcal{H}_k$ và $t$ thực, $\lVert g - h - t u \rVert^2 \ge d^2$, nên $\langle g - h, u \rangle_{\mathcal{G}} = 0$. Với $u = k(\cdot, x)$, điều này cho $(g - h)(x) = 0$ với mỗi $x$. Vậy $g = h \in \mathcal{H}_k$, và $\mathcal{G} = \mathcal{H}_k$.
+:::
+
+::: lean thm:krn-moore-aronszajn
 :::
 
 Định lý này trả lời câu hỏi của @sec:krn-opening. Một hàm $k$ là tích trong của một ánh xạ đặc trưng nào đó khi và chỉ khi nó là một hạch xác định dương, và $\varphi(x) = k(\cdot, x) \in \mathcal{H}_k$ là một ánh xạ đặc trưng cho nó.

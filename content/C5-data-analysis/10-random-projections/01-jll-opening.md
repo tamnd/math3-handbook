@@ -12,6 +12,9 @@ k-means in Chapter 7, the similarity graphs of Chapter 9 and classification by n
 Let $k$ and $d$ be positive integers, and let $G$ be a $k \times d$ matrix whose $kd$ entries are independent standard normal random variables. The linear map $f : \mathbb{R}^d \to \mathbb{R}^k$, $f(x) = Gx/\sqrt{k}$, is a Gaussian **random projection**. When the entries of $G$ are independent signs, $+1$ or $-1$ with probability $\frac12$ each, $f$ is a sign projection.
 :::
 
+::: lean def:jll-random-projection
+:::
+
 The name is old and not exact: $f$ is not a projection in the sense of A1.
 
 @sec:jll-norm shows that each entry of $Gx$ is normal with the mean 0 and the variance $\lVert x \rVert^2$. So $\operatorname{E} \lVert f(x) \rVert^2 = \lVert x \rVert^2$. Since $f(x) - f(y) = f(x - y)$, $f$ keeps each squared distance on average. The question is how far one ratio, and the worst of many ratios, can move from the mean.
