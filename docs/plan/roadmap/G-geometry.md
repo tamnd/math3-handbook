@@ -13,7 +13,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G5 | Algebraic Topology | undergraduate | 3 | G1, A4 | 500 |
 | G6 | Riemann Surfaces | undergraduate | 4 | N5, G4, G5 | 400 |
 | G7 | Algebraic Varieties | undergraduate | 4 | A7, G1 | 450 |
-| G8 | Riemannian Geometry | graduate | | G3, G4 | 450 |
+| G8 | Riemannian Geometry | graduate | | G3, G4, G5 | 450 |
 | G9 | Differential Topology | graduate | | G4, G5 | 400 |
 | G10 | Homotopy Theory | graduate | | G5, A10 | 450 |
 | G11 | Characteristic Classes | graduate | | G5, G8 | 400 |
@@ -266,10 +266,10 @@ code: G8
 title: Riemannian Geometry
 slug: riemannian-geometry
 level: graduate
-prereqs: [G3, G4]
+prereqs: [G3, G4, G5]
 pages: 450
 msc: [53C]
-status: planned
+status: writing
 ```
 
 **Why read it.** Riemannian geometry measures lengths and angles on a manifold, and from them curvature. This volume shows you how curvature controls the shape of a space: positive Ricci curvature forces a complete manifold to close up, and nonpositive sectional curvature makes its universal cover a copy of R^n.
@@ -282,7 +282,7 @@ status: planned
 
 **Sources.** do Carmo, Riemannian Geometry (1992); Petersen, Riemannian Geometry (2016); Lee, Introduction to Riemannian Manifolds (2018).
 
-**Mathlib.** `Mathlib/Geometry/Manifold/Riemannian` (`Basic.lean`, `PathELength.lean`), `Mathlib/Geometry/Manifold/VectorBundle` (`Riemannian.lean`, `CovariantDerivative`). There is no Levi-Civita connection and no curvature tensor yet.
+**Mathlib.** `Mathlib/Geometry/Manifold/Riemannian` (`Basic.lean`, `PathELength.lean`), `Mathlib/Geometry/Manifold/VectorBundle` (`Riemannian.lean`, `CovariantDerivative`). `CovariantDerivative/LeviCivita.lean` constructs the Levi-Civita connection. There is no curvature tensor yet.
 
 ### G9 Differential Topology
 
@@ -1202,7 +1202,7 @@ Class 22 is shared with shelf A, which covers representation theory of Lie group
 - G2 Classical Geometry: the classical theorems on triangles and circles (old chapter 3) move to G24, and convex polytopes and Euler's formula (old chapter 10) move to G26. New chapters on the finite subgroups of SO(3), frieze and wallpaper groups, and the hyperboloid model. G24 is a new prerequisite, for inversion and the cross ratio. A2 is a new prerequisite too ([29_g2.md](../29_g2.md)), for the signature of a form, Sylvester's law of inertia and the Lorentz form of the hyperboloid model.
 - G3 Curves and Surfaces: old chapters 1 and 2 merge into one chapter that recalls the curvature and Frenet frame of N2 (chapter 3), where they have their home now.
 - G4 Manifolds: N2 is a new prerequisite ([32_g4.md](../32_g4.md)), because the change of variables, the forms on open sets of R^n and Stokes' theorem for cubes, on which G4 builds, have their home in N2. Chapters 3 and 4 swap, since the Whitney embedding theorem needs immersions and Sard's theorem; chapter 7 adds Riemannian metrics.
-- G8 Riemannian Geometry: the Gauss-Bonnet-Chern theorem moves to G11, after Chern-Weil theory; the first look at the Ricci flow moves to G20; Bochner's method comes from old G20; the second variation gets its own chapter, with the Bonnet-Myers theorem as the milestone.
+- G8 Riemannian Geometry: the Gauss-Bonnet-Chern theorem moves to G11, after Chern-Weil theory; the first look at the Ricci flow moves to G20; Bochner's method comes from old G20; the second variation gets its own chapter, with the Bonnet-Myers theorem as the milestone. G5 is a new prerequisite ([62_g8.md](../62_g8.md)), because the fundamental group, covering maps and the universal cover have their home there, and the milestone is about a fundamental group.
 - G11 Characteristic Classes: chapter 6 adds the Gauss-Bonnet-Chern theorem.
 - G12 Lie Groups: chapter 12 stops at first examples of lattices and Mahler's criterion; the theory of lattices is G30.
 - G16 Symplectic Geometry: Hamiltonian and Lagrangian Floer homology (old chapters 10 and 11) move to the new G36. New chapters on capacities and the Hofer metric, on the convexity theorem, and on generating functions with the Arnold conjecture for the torus.
