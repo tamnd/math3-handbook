@@ -1,7 +1,7 @@
 ---
 title: Hai mô hình đồ thị ngẫu nhiên
 source: content/D4-probabilistic-method/04-random-graphs/01-gnp-opening.md
-source_hash: "84dbeb0c"
+source_hash: "8506a726"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Số cạnh $e(G(n, p))$ là một tổng của $N$ biến chỉ thị độc l�
 $$ \mathbb{E}\, e(G(n, p)) = pN , \qquad \operatorname{Var} e(G(n, p)) = N p (1 - p) . $$ {#eq:gnp-edges}
 Khi $pN$ lớn, độ lệch chuẩn nhỏ so với trung bình, và $G(n, p)$ trông giống $G(n, m)$ với $m$ gần $pN$.
 
-::: lemma lem:gnp-conditional (Mô hình nhị thức khi biết số cạnh)
+::: lemma lem:gnp-conditional (Mô hình nhị thức khi biết số cạnh) {lean="none: conditional laws of `G(n, p)`; Mathlib has no API for them"}
 Với $0 < p < 1$ và $0 \le m \le N$, phân phối của $G(n, p)$ với điều kiện $e(G(n, p)) = m$ là phân phối của $G(n, m)$.
 :::
 
@@ -45,7 +45,7 @@ Các định lý nói về $n \to \infty$, với $p = p(n)$ và $m = m(n)$. Mộ
 
 Hai mô hình có thể không khớp nhau: “có đúng $m$ cạnh” đúng trong $G(n, m)$ với xác suất 1, và trong $G(n, p)$ với $pN = m$ với xác suất khoảng $1 / \sqrt{2 \pi m (1 - p)}$. Chúng khớp nhau với các tính chất $Q$ tăng: thêm cạnh vào một đồ thị trong $Q$ cho một đồ thị trong $Q$.
 
-::: lemma lem:gnp-process (Thêm một cạnh)
+::: lemma lem:gnp-process (Thêm một cạnh) {lean="none: the random graph process is not modeled"}
 Cho $0 \le m < N$, và cho $G'$ là $G(n, m)$ cộng thêm một cạnh, được chọn một cách đều từ $N - m$ cặp không phải là cạnh. Khi đó $G'$ có phân phối của $G(n, m + 1)$. Do đó $\mathbb{P}(G(n, m) \in Q) \le \mathbb{P}(G(n, m + 1) \in Q)$ với mọi tính chất tăng $Q$.
 :::
 
@@ -57,7 +57,7 @@ như nhau với mọi $F$. Vì $G'$ chứa $G(n, m)$, nên với $Q$ tăng, $G(n
 
 Chứng minh này đặt $G(n, m)$ bên trong $G(n, m + 1)$ trên cùng một không gian xác suất, tức một [[coupling|phép ghép cặp]] (@def:coupling).
 
-::: proposition prop:gnp-models (Từ mô hình này sang mô hình kia)
+::: proposition prop:gnp-models (Từ mô hình này sang mô hình kia) {lean="none: asymptotic comparison of the two models; the proof is long"}
 Cho $\omega = \omega(n) \to \infty$, và cho $Q = (Q_n)$ là một dãy các tính chất.
 
 1. Cho $0 < p < 1$ phụ thuộc vào $n$. Nếu $\mathbb{P}(G(n, k) \in Q_n) \to 1$ đều theo các số nguyên $k$ với $\lvert k - pN \rvert \le \omega \sqrt{pN}$ thì $\mathbb{P}_p(Q_n) \to 1$.

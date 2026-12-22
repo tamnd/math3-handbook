@@ -1,7 +1,7 @@
 ---
 title: Tập con không chứa tổng
 source: content/D4-probabilistic-method/01-first-moment/06-fmm-sum-free.md
-source_hash: "e8532412"
+source_hash: "4c1f8263"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Tập $C$ chứa $k + 1$ trong $3k + 1$ thặng dư khác không, nhiều hơn m
 
 ## Định lý
 
-::: theorem thm:fmm-sum-free (Erdős)
+::: theorem thm:fmm-sum-free (Erdős) {lean="none: the proof embeds the set in `ℤ/p` for a prime `p ≡ 2 (mod 3)` and averages; the proof is long"}
 Mọi tập $B$ gồm $n$ số nguyên khác không đều chứa một tập con không chứa tổng có nhiều hơn $n/3$ phần tử.
 :::
 

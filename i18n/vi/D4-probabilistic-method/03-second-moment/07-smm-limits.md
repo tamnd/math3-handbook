@@ -1,7 +1,7 @@
 ---
 title: Khi mômen bậc hai thất bại
 source: content/D4-probabilistic-method/03-second-moment/07-smm-limits.md
-source_hash: "ee353834"
+source_hash: "0f6440c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $H$ là $K_4$ trên các đỉnh 1, 2, 3, 4, cùng với một đỉnh 5 n�
 (a) Đồ thị $H$: một $K_4$ trên các đỉnh 1 đến 4, vẽ đậm, và một cạnh treo tới đỉnh 5. Nó có $7/5$ cạnh trên mỗi đỉnh, và $K_4$ của nó có $3/2$. (b) Với $p = n^{-a}$, số mũ $5 - 7a$ của $n$ trong $\mathbb{E} X_H$ và số mũ $4 - 6a$ trong $\mathbb{E} X_{K_4}$, với $0.6 \le a \le 0.8$. Trong dải $2/3 < a < 5/7$ số mũ thứ nhất dương và số mũ thứ hai âm.
 :::
 
-::: proposition prop:smm-unbalanced (Trung bình lớn mà không có bản sao nào)
+::: proposition prop:smm-unbalanced (Trung bình lớn mà không có bản sao nào) {lean="none: copies of a fixed graph in `G(n, p)` and asymptotics; the proof is long"}
 Cho $H$ là đồ thị ở trên, và cho $p = n^{-a}$ với $2/3 < a < 5/7$. Gọi $X_H$ là số bản sao của $H$ trong $G(n, p)$. Khi đó
 $$ \mathbb{E} X_H \to \infty , \qquad \mathbb{P}(X_H > 0) \to 0 , \qquad \frac{\operatorname{Var} X_H}{(\mathbb{E} X_H)^2} \to \infty . $$
 :::

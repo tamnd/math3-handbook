@@ -1,7 +1,7 @@
 ---
 title: Tô màu theo danh sách và chu trình trong đồ thị có hướng
 source: content/D4-probabilistic-method/05-local-lemma/05-lll-colorings.md
-source_hash: "2ad1fa26"
+source_hash: "65739557"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trong mục này, lựa chọn ngẫu nhiên là một màu cho mỗi đỉnh. C
 
 Nhắc lại từ D3 rằng một phép gán danh sách $L$ cho mỗi đỉnh $v$ của một đồ thị một tập màu $L(v)$. Một $L$-tô màu là một cách tô màu đúng với $c(v) \in L(v)$ cho mỗi $v$ (@def:lcol-list-assignment). Nếu một màu của $L(v)$ chỉ xuất hiện trong danh sách của ít đỉnh kề với $v$ thì một lựa chọn ngẫu nhiên từ các danh sách hiếm khi xung đột.
 
-::: theorem thm:lll-list-coloring (Danh sách ít xung đột)
+::: theorem thm:lll-list-coloring (Danh sách ít xung đột) {lean="none: rests on the local lemma, and list colorings are not in Mathlib"}
 Cho $G$ là một đồ thị hữu hạn, $d \ge 1$ là một số nguyên và $L$ là một phép gán danh sách cho $G$ với $|L(v)| \ge 2ed$ cho mỗi đỉnh $v$. Giả sử với mỗi đỉnh $v$ và mỗi màu $c \in L(v)$, có không quá $d$ đỉnh $u$ kề với $v$ có $c \in L(u)$. Khi đó $G$ có một [[list-coloring|$L$-tô màu]].
 :::
 
@@ -38,7 +38,7 @@ Cho $G = K_{3,3}$ với hai phần $\{u_1, u_2, u_3\}$ và $\{v_1, v_2, v_3\}$. 
 
 Một [[directed-graph|đồ thị có hướng]] trong đó mỗi đỉnh có bậc ra ít nhất 1 thì có một chu trình có hướng: đi theo các cung cho đến khi một đỉnh lặp lại. N. Alon và N. Linial dùng bổ đề địa phương để tìm một chu trình có độ dài chẵn khi các bậc ra lớn và các bậc vào không lớn hơn nhiều [@alonlinial1989].
 
-::: proposition prop:lll-even-cycle (Chu trình chẵn)
+::: proposition prop:lll-even-cycle (Chu trình chẵn) {lean="none: rests on the local lemma"}
 Cho $D$ là một đồ thị có hướng hữu hạn trong đó mỗi đỉnh có [[out-degree|bậc ra]] ít nhất $\delta \ge 1$ và bậc vào không quá $\Delta$. Nếu
 $$ e \, (\Delta \delta + 1) \, 2^{-\delta} \le 1 , $$ {#eq:lll-even-cycle}
 thì $D$ có một chu trình có hướng độ dài chẵn.

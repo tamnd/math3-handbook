@@ -1,14 +1,14 @@
 ---
 title: "Sáu độ lệch chuẩn"
 source: content/D4-probabilistic-method/10-discrepancy/04-dsc-spencer.md
-source_hash: "fceb92b6"
+source_hash: "a1a8f45c"
 translator: agent
 reviewed_by: ""
 ---
 
 @thm:dsc-partial-coloring tô màu một phần mười số điểm và giữ mọi tổng ở cỡ $\sqrt{n}$ khi $m = n$. Ta áp dụng nó một lần nữa cho các điểm còn lại, rồi lại một lần nữa. Các vòng co lại nhanh, nên các cận của các vòng có tổng hữu hạn cỡ $\sqrt{n}$.
 
-::: theorem thm:dsc-spencer (Spencer)
+::: theorem thm:dsc-spencer (Spencer) {lean="none: rests on thm:dsc-partial-coloring"}
 Cho $m \ge n \ge 1$, và cho $\mathcal{S}$ là một hệ gồm $m$ tập trên $[n]$. Khi đó
 $$ \operatorname{disc}(\mathcal{S}) < 120 \sqrt{n} + 78 \sqrt{n \ln(m/n)} . $$ {#eq:dsc-spencer-bound}
 Nói riêng, $n$ tập trên $n$ điểm có độ lệch nhỏ hơn $120 \sqrt{n}$.

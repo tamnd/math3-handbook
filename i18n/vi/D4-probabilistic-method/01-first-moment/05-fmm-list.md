@@ -1,7 +1,7 @@
 ---
 title: Chia màu ngẫu nhiên
 source: content/D4-probabilistic-method/01-first-moment/05-fmm-list.md
-source_hash: "a979518f"
+source_hash: "9d3363db"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trong một phép [[list-coloring|tô màu theo danh sách]], mỗi đỉnh $v$ 
 
 Trong $K_{n,n}$, mọi đỉnh bên trái kề với mọi đỉnh bên phải. Vậy một cách tô là đúng khi và chỉ khi không màu nào được dùng ở cả hai phía. Điều này gợi ý rằng trước hết ta quyết định những màu nào có thể sang trái và những màu nào có thể sang phải.
 
-::: theorem thm:fmm-list-knn (Erdős, Rubin và Taylor)
+::: theorem thm:fmm-list-knn (Erdős, Rubin và Taylor) {lean="none: list colorings are not in Mathlib, and the proof needs a random split of the colors"}
 Cho $k \ge 1$ và $n < 2^{k-1}$. Khi đó $K_{n,n}$ là [[k-choosable-graph|k-chọn được]]. Do đó $\operatorname{ch}(K_{n,n}) \le \log_2 n + 2$ với mọi $n \ge 1$.
 :::
 
@@ -38,7 +38,7 @@ Một cách chia màu ngẫu nhiên cho $K_{4,4}$, với các danh sách 3 màu 
 
 Một siêu đồ thị không có tính chất B cho các danh sách đánh bại mọi cách chia.
 
-::: proposition prop:fmm-list-lower (Danh sách từ một siêu đồ thị)
+::: proposition prop:fmm-list-lower (Danh sách từ một siêu đồ thị) {lean="none: needs list colorings, which are not in Mathlib"}
 Cho $H$ là một siêu đồ thị $k$-đều có $m$ cạnh và không có tính chất B. Khi đó $K_{m,m}$ không $k$-chọn được. Do đó $\operatorname{ch}(K_{n,n}) > k$ với mọi $n \ge m(k)$.
 :::
 
