@@ -440,6 +440,8 @@ symbols:
     local:
       - scope: N11/02-sobolev-embeddings
         meaning: the Hölder seminorm of u with the exponent gamma
+      - scope: N11/06-schauder-estimates
+        meaning: the Hölder seminorm of u with the exponent gamma
   - latex: '\det .'
     meaning: the determinant of a square matrix
     concept: determinant
@@ -667,6 +669,8 @@ symbols:
         meaning: a lattice in $\mathbb{R}^n$
       - scope: T2/06-class-group
         meaning: the group of all relations among generators of a class group
+      - scope: N11/06-schauder-estimates
+        meaning: a bound for the norms of the coefficients of an operator in a Hölder space
       - scope: G8
         meaning: a lattice in \mathbb{R}^n, the integer combinations of a basis
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
@@ -2014,8 +2018,6 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
-      - scope: G13/02-spectrum-of-a-ring
-        meaning: the set of the elements of a ring A that have no zero on a basic open set U of Spec A, as S(U)
       - scope: F5/02-turing-machines
         meaning: the most steps that a machine with n states takes before halting
       - scope: D1
@@ -2036,6 +2038,8 @@ symbols:
         meaning: a Steiner system, as S(t, k, v)
       - scope: A7/13-groebner-bases
         meaning: the S-polynomial of two nonzero polynomials f and g, as S(f, g)
+      - scope: G13/02-spectrum-of-a-ring
+        meaning: the set of the elements of a ring A that have no zero on a basic open set U of Spec A, as S(U)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -3957,6 +3961,8 @@ symbols:
         meaning: the Jacobi sum of two characters chi and psi of the group of units of F_p, as J(chi, psi)
       - scope: N11/03-weak-solutions
         meaning: the energy of v, whose minimum is the weak solution, as J(v)
+      - scope: N11/06-schauder-estimates
+        meaning: the integral over E of the squared distance of g to its mean, as J(g, E)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -5523,6 +5529,9 @@ symbols:
     meaning: the observed information of a sample of size n, minus the second derivative of the log-likelihood
     concept: observed-information
     volume: P2
+    local:
+      - scope: N11/06-schauder-estimates
+        meaning: the least integral over E of the squared distance of g to a multiple of the last unit vector, as J_n(g, E)
   - latex: 'D(.)'
     meaning: the Kullback-Leibler divergence D(f \| g) of a density or mass function g from f
     concept: kullback-leibler-divergence
@@ -5647,10 +5656,10 @@ symbols:
         scope: P3/03-independence-zero-one
       - scope: C8/10-liouville-arnold
         meaning: a regular component of a common level set of the integrals
-      - scope: G13/01-locally-ringed-spaces
-        meaning: the twisted form of the constant sheaf Z on a circle
       - scope: N11/03-weak-solutions
         meaning: a triangulation of a polygon
+      - scope: G13/01-locally-ringed-spaces
+        meaning: the twisted form of the constant sheaf Z on a circle
   - latex: '\mathbb{R}_{\ell}'
     meaning: the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis
     concept: sorgenfrey-line
@@ -7145,8 +7154,6 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
-      - scope: G13/02-spectrum-of-a-ring
-        meaning: the class of x in the ring R[x]/(x^2) of dual numbers
       - scope: A8/08-symmetric-group
         meaning: the sign character of S_n
       - scope: C4/12-nonconvex
@@ -7165,6 +7172,8 @@ symbols:
         meaning: the small parameter
       - scope: T2/08-quadratic-fields
         meaning: the fundamental unit of a real quadratic field, the least unit greater than 1
+      - scope: G13/02-spectrum-of-a-ring
+        meaning: the class of x in the ring R[x]/(x^2) of dual numbers
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -10780,6 +10789,8 @@ symbols:
     local:
       - scope: D5/10-macwilliams
         meaning: the sum K_0 + ... + K_t of Krawtchouk polynomials
+      - scope: N11/06-schauder-estimates
+        meaning: the operator (1 - t) L_0 + t L_1 between two operators
   - latex: 'u_n'
     meaning: the probability that n is a renewal time
     volume: P4
@@ -11885,6 +11896,16 @@ symbols:
     meaning: the functions with m derivatives, those of order m Hölder continuous
     concept: holder-continuous
     volume: N11
+  # N11 Elliptic Equations, Chapter 3
+  - latex: 'H^{-1}(.)'
+    meaning: the dual space of H_0^1(U), the bounded linear functionals on it
+    concept: negative-sobolev-space
+    volume: N11
+  # N11 Elliptic Equations, Chapter 4
+  - latex: 'D_{.}^{.} .'
+    meaning: the difference quotient of a function in the direction k with the step h, as D_k^h u
+    concept: difference-quotient-sobolev
+    volume: N11
   # G8 Riemannian Geometry, Chapter 2
   - latex: '\nabla_X s'
     meaning: the covariant derivative of a section s along a vector field X
@@ -11967,7 +11988,6 @@ symbols:
     meaning: the weak L^p space
     concept: weak-lp-space
     volume: N13
-
   # G13 Schemes, Chapter 2
   - latex: 'u_X'
     meaning: 'the canonical morphism from a locally ringed space X to Spec \Gamma(X, \mathcal{O}_X)'
@@ -11978,16 +11998,6 @@ symbols:
     meaning: the Lorentz space
     concept: lorentz-space
     volume: N13
-  # N11 Elliptic Equations, Chapter 3
-  - latex: 'H^{-1}(.)'
-    meaning: the dual space of H_0^1(U), the bounded linear functionals on it
-    concept: negative-sobolev-space
-    volume: N11
-  # N11 Elliptic Equations, Chapter 4
-  - latex: 'D_{.}^{.} .'
-    meaning: the difference quotient of a function in the direction k with the step h, as D_k^h u
-    concept: difference-quotient-sobolev
-    volume: N11
   # N11 Elliptic Equations, Chapter 5
   - latex: 'L_0'
     meaning: the operator L without its last term cu, as L_0
