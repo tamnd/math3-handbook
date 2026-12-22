@@ -2983,6 +2983,8 @@ symbols:
         scope: D5/01-codes-channel
       - scope: A7/09-hilbert-samuel
         meaning: the degree of the Hilbert-Samuel polynomial of a module M
+      - scope: G7/10-grassmannians
+        meaning: 'the dimension of the Schubert cell C_I, the number of the pairs (i, j) with i in I, j not in I and i < j, as d(I)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -11257,10 +11259,6 @@ symbols:
   - latex: '\mathrm{Fl}(.)'
     meaning: the variety of the chains of subspaces of given dimensions, as \mathrm{Fl}(1, 2; 4)
     concept: flag-variety
-    volume: G7
-  - latex: 'd(I)'
-    meaning: the dimension of the Schubert cell C_I, the number of the pairs (i, j) with i in I, j not in I and i < j
-    concept: schubert-cell
     volume: G7
   - latex: 'X_I'
     meaning: the Schubert variety of a set I of pivot columns, the closure of the cell C_I

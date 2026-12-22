@@ -1,7 +1,9 @@
 package grassmannian
 
 import (
+	"fmt"
 	"math"
+	"math/bits"
 	"math/rand/v2"
 	"slices"
 	"testing"
@@ -32,7 +34,7 @@ func TestJoinAndLine(t *testing.T) {
 // All points of P^5 over F_p on the quadric Q = 0 are lines, and Line and Join
 // are inverse to each other.
 func TestNumberOfLines(t *testing.T) {
-	for p, want := range map[int]int{2: 35, 3: 130, 5: 806} {
+	for p, want := range map[int]int{2: 35, 3: 130, 5: 806, 7: 2850} {
 		lines := Lines(p)
 		if len(lines) != want || want != (p*p+1)*(p*p+p+1) {
 			t.Errorf("p = %d: %d lines, want %d", p, len(lines), want)
@@ -57,6 +59,55 @@ func TestNumberOfLines(t *testing.T) {
 		if zeros != want*(p-1) {
 			t.Errorf("p = %d: %d zeros of Q", p, zeros)
 		}
+	}
+}
+
+// The sum of q^d(I) over the Schubert cells is the product formula for the
+// number of the r-dimensional subspaces of F_q^n.
+func TestCells(t *testing.T) {
+	pow := func(q, e int) int {
+		s := 1
+		for range e {
+			s *= q
+		}
+		return s
+	}
+	for _, c := range []struct{ r, n, q, want int }{
+		{2, 4, 2, 35}, {2, 4, 3, 130}, {2, 4, 4, 357}, {2, 4, 5, 806}, {2, 4, 7, 2850}, {2, 5, 2, 155},
+	} {
+		sum := 0
+		for set := range 1 << c.n {
+			if bits.OnesCount(uint(set)) != c.r {
+				continue
+			}
+			d := 0 // the pairs i < j with i in the set and j not in it
+			for j := range c.n {
+				if set>>j&1 == 0 {
+					d += bits.OnesCount(uint(set & (1<<j - 1)))
+				}
+			}
+			sum += pow(c.q, d)
+		}
+		num, den := 1, 1
+		for i := range c.r {
+			num *= pow(c.q, c.n) - pow(c.q, i)
+			den *= pow(c.q, c.r) - pow(c.q, i)
+		}
+		if sum != c.want || num != c.want*den {
+			t.Errorf("Gr(%d, %d) over F_%d: %d by cells, %d/%d by bases, want %d", c.r, c.n, c.q, sum, num, den, c.want)
+		}
+	}
+	// A plane of F_2^5 is a set {u, v, u+v} of three vectors that are not 0.
+	planes := map[[3]int]bool{}
+	for u := 1; u < 32; u++ {
+		for v := 1; v < u; v++ {
+			w := [3]int{u, v, u ^ v}
+			slices.Sort(w[:])
+			planes[w] = true
+		}
+	}
+	if len(planes) != 155 {
+		t.Errorf("%d planes in F_2^5, want 155", len(planes))
 	}
 }
 
@@ -130,7 +181,20 @@ func TestShares(t *testing.T) {
 			t.Errorf("p = %d: %+v, want %+v", p, got, want)
 		}
 	}
-	for _, p := range []int{2, 3, 11, 101} {
-		t.Logf("p = %d: %+v", p, Random(100000, p, rand.New(rand.NewPCG(10, uint64(p)))))
+	// The table of shares in the solution of the exercise, in percent: none,
+	// one, two, infinitely many. The seeds are fixed.
+	for p, want := range map[int]string{
+		2:   "0.5 6.6 36.2 56.7",
+		3:   "3.2 12.7 55.7 28.4",
+		11:  "27.5 8.4 63.0 1.0",
+		101: "47.1 0.9 52.0 0.0",
+	} {
+		const trials = 100000
+		c := Random(trials, p, rand.New(rand.NewPCG(10, uint64(p))))
+		share := func(n int) float64 { return 100 * float64(n) / trials }
+		got := fmt.Sprintf("%.1f %.1f %.1f %.1f", share(c.None), share(c.One), share(c.Two), share(c.Infinite))
+		if got != want {
+			t.Errorf("p = %d: the shares are %s, want %s", p, got, want)
+		}
 	}
 }
