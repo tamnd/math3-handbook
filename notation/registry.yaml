@@ -3929,6 +3929,8 @@ symbols:
         meaning: a Brownian motion, with the value B_t at the time t
       - scope: G7/10-grassmannians
         meaning: 'the symmetric bilinear form of the Klein quadric, which is 0 for two lines that meet'
+      - scope: T3/02-zeta-critical-strip
+        meaning: the constant in the product of Riemann's xi function over its zeros, about -0.0231
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -7757,6 +7759,9 @@ symbols:
     meaning: "Kleene's T predicate: s codes the halting run of the program e on the k arguments x"
     concept: kleene-t-predicate
     volume: F5
+    local:
+      - scope: T3/02-zeta-critical-strip
+        meaning: the correction term with index k in the Euler-Maclaurin formula for zeta(s) with the cut N, as T_k(s, N)
   # F5 Computability, Chapter 5
   - latex: '. \to_\beta .'
     meaning: one step of β-reduction
@@ -11004,6 +11009,8 @@ symbols:
         meaning: the modular curves X(Gamma) of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
       - scope: C6
         meaning: 'the z-transform of the signal x, as X(z)'
+      - scope: T3/02-zeta-critical-strip
+        meaning: the factor of the functional equation of zeta, with zeta(s) = X(s) zeta(1 - s)
   - latex: '\varphi^*'
     meaning: the pullback of functions along a polynomial map \varphi of varieties, g to g after \varphi
     concept: pullback-of-functions
@@ -11611,16 +11618,8 @@ symbols:
     concept: picard-group-variety
     volume: G7
   # T3 Analytic Number Theory, Chapter 2
-  - latex: 'X(.)'
-    meaning: the factor of the functional equation, with zeta(s) = X(s) zeta(1 - s)
-    concept: riemann-zeta-function
-    volume: T3
   - latex: '\tilde B_{.}(.)'
     meaning: the periodic Bernoulli function, the Bernoulli polynomial B_k at the fractional part of x
-    concept: periodic-bernoulli-function
-    volume: T3
-  - latex: 'T_{.}(., .)'
-    meaning: the correction term with index k in the Euler-Maclaurin formula for zeta(s) with the cut N, as T_k(s, N)
     concept: periodic-bernoulli-function
     volume: T3
   - latex: '\xi(.)'
@@ -11628,6 +11627,6 @@ symbols:
     concept: riemann-xi-function
     volume: T3
   - latex: '\vartheta(.)'
-    meaning: the angle of pi^{-s/2} Gamma(s/2) on the critical line, as vartheta(t) for s = 1/2 + it
+    meaning: the angle of the Hardy function, the argument of pi^{-s/2} Gamma(s/2) at s = 1/2 + it
     concept: critical-line-zeta
     volume: T3

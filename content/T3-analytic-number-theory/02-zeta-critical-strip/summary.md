@@ -25,4 +25,5 @@ title: Summary
 | $\log\Gamma(z)$ | the logarithm that is real for $z > 0$ | 2.4 |
 | $\xi(s)$ | Riemann's xi function | 2.6 |
 | $B$ | constant in the product, $-0.0230957\ldots$ | 2.6 |
-| $Z(t)$, $\vartheta(t)$ | Hardy's function and its angle | 2.8 |
+| $Z(t)$ | the Hardy function | 2.8 |
+| $\vartheta(t)$ | the angle of the Hardy function | 2.8 |
