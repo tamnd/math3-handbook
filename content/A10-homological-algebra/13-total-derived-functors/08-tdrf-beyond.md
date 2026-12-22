@@ -24,7 +24,7 @@ On each arc $\varepsilon$ is $0$ for a reason, namely a homotopy, and the derive
 
 ## Enhancements
 
-The information is still there in the complexes $\operatorname{Hom}^\bullet(A, B)$. A **dg category** $\mathcal{C}$ has objects, a complex $\operatorname{Hom}_{\mathcal{C}}(A, B)$ for each two objects, and associative compositions that are morphisms of complexes $\operatorname{Hom}_{\mathcal{C}}(B, C) \otimes \operatorname{Hom}_{\mathcal{C}}(A, B) \to \operatorname{Hom}_{\mathcal{C}}(A, C)$, with identities. Its homotopy category $H^0(\mathcal{C})$ has the same objects and the groups $H^0(\operatorname{Hom}_{\mathcal{C}}(A, B))$ as morphisms. If $\mathcal{C}$ has shifts and cones, then $H^0(\mathcal{C})$ is a triangulated category.
+The information is still there in the complexes $\operatorname{Hom}^\bullet(A, B)$. A *dg category* $\mathcal{C}$ has objects, a complex $\operatorname{Hom}_{\mathcal{C}}(A, B)$ for each two objects, and associative compositions that are morphisms of complexes $\operatorname{Hom}_{\mathcal{C}}(B, C) \otimes \operatorname{Hom}_{\mathcal{C}}(A, B) \to \operatorname{Hom}_{\mathcal{C}}(A, C)$, with identities. Its homotopy category $H^0(\mathcal{C})$ has the same objects and the groups $H^0(\operatorname{Hom}_{\mathcal{C}}(A, B))$ as morphisms. If $\mathcal{C}$ has shifts and cones, then $H^0(\mathcal{C})$ is a triangulated category.
 
 ::: definition def:tdrf-enhancement (Enhancement)
 A **dg enhancement** of a triangulated category $\mathcal{T}$ is a dg category $\mathcal{C}$ with shifts and cones, together with an equivalence $H^0(\mathcal{C}) \simeq \mathcal{T}$ of triangulated categories.

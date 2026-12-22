@@ -40,6 +40,8 @@ The value @eq:lieh-casimir-value on $V(m)$ is in @fig:lieh-casimir. The formulas
 The scalar $\tfrac12m(m + 2)$ of the Casimir element on $V(m)$. It is $0$ only for the trivial module $V(0)$, so only this module has cohomology.
 :::
 
+The two zeros in the degrees $1$ and $2$ of the next theorem are **Whitehead's lemmas**.
+
 ::: theorem thm:lieh-whitehead (Whitehead's lemmas for $\mathfrak{sl}_2$)
 Let $M$ be an $\mathfrak{sl}_2$-module of finite dimension over a field of characteristic $0$. Then $H^1(\mathfrak{sl}_2, M) = 0$ and $H^2(\mathfrak{sl}_2, M) = 0$. If $M$ is simple and not trivial, then $H^q(\mathfrak{sl}_2, M) = 0$ for all $q$.
 :::
