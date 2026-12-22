@@ -12,7 +12,7 @@ The denominator is the square of the area of the parallelogram of $u$ and $v$. A
 For $n = 2$ there is one plane at each point, and $K$ is a function on $M$. We call it the Gauss curvature also when $M$ does not lie in $\mathbb{R}^3$. For a surface in $\mathbb{R}^3$ it is the [[gauss-curvature|Gauss curvature]] of G3, as we saw after @eq:rcur-chart. In an orthonormal frame @ex:lcc-warped-frame gives $K = -f''/f$ for the metric $dr^2 + f(r)^2 d\theta^2$.
 
 ::: example ex:rcur-spheroid (A spheroid)
-Rotate the ellipse with the half axes $1$ and $c$ around the axis of length $c$. The point $(\sin\varphi \cos\theta, \sin\varphi \sin\theta, c \cos\varphi)$ gives the metric $w^2 d\varphi^2 + \sin^2\varphi \, d\theta^2$ with $w^2 = \cos^2\varphi + c^2 \sin^2\varphi$. The arc length $r$ of the profile has $dr = w \, d\varphi$. With $f = \sin\varphi$ we get $\frac{df}{dr} = \frac{\cos\varphi}{w}$. Since $w^2 + (c^2 - 1) \cos^2\varphi = c^2$, the second derivative is $-\frac{c^2 \sin\varphi}{w^4}$, and $K = \frac{c^2}{w^4}$. At the poles $K = c^2$, and on the equator $K = 1/c^2$.
+Rotate the ellipse with the half axes $1$ and $c$ around the axis with the half length $c$. The point $(\sin\varphi \cos\theta, \sin\varphi \sin\theta, c \cos\varphi)$ gives the metric $w^2 d\varphi^2 + \sin^2\varphi \, d\theta^2$ with $w^2 = \cos^2\varphi + c^2 \sin^2\varphi$. The arc length $r$ of the profile has $dr = w \, d\varphi$. With $f = \sin\varphi$ we get $\frac{df}{dr} = \frac{\cos\varphi}{w}$. Since $w^2 + (c^2 - 1) \cos^2\varphi = c^2$, the second derivative is $-\frac{c^2 \sin\varphi}{w^4}$, and $K = \frac{c^2}{w^4}$. At the poles $K = c^2$, and on the equator $K = 1/c^2$.
 :::
 
 ## The planes determine the tensor

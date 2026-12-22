@@ -48,7 +48,7 @@ $$ \langle R(\bar{X}, \bar{Y}) \bar{Y}, \bar{X} \rangle = \langle \nabla_{\bar{X
 we use the lemma. The first term is $\langle \nabla_X \nabla_Y Y, X \rangle$, since $[\bar{Y}, \bar{Y}] = 0$. In the second term $\nabla_{\bar{X}} \bar{Y} = \overline{\nabla_X Y} + \frac{1}{2} A$, and $\langle \nabla_{\bar{Y}} A, \bar{X} \rangle = -\langle A, \nabla_{\bar{Y}} \bar{X} \rangle = \frac{1}{2} |A|^2$. So the second term is $-\langle \nabla_Y \nabla_X Y, X \rangle - \frac{1}{4} |A|^2$. In the third term $\nabla_A \bar{Y} = \nabla_{\bar{Y}} A + [A, \bar{Y}]$, and the bracket is vertical. So this term is $-\frac{1}{2} |A|^2$. The sum is $K_M(\bar{x}, \bar{y}) = K_N(x, y) - \frac{3}{4} |A|^2$.
 :::
 
-This is **O'Neill's formula** [@oneill1966]. A Riemannian submersion never lowers the curvature of a horizontal plane. In particular, the quotient of a compact Lie group with a bi-invariant metric by a closed subgroup has $K \ge 0$.
+This is **O'Neill's formula** [@oneill1966]. A Riemannian submersion never lowers the curvature of a horizontal plane. In particular, let $G$ be a compact Lie group with a bi-invariant metric, and let $G \to N$ be a surjective Riemannian submersion. Then $N$ has $K \ge 0$ by @prop:rcur-biinvariant. Chapter 11 has many such quotients.
 
 ## Complex projective space
 

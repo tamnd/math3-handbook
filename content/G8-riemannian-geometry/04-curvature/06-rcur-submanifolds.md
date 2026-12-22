@@ -19,7 +19,7 @@ $$ \langle S_\nu X, Y \rangle = \langle \mathrm{II}(X, Y), \nu \rangle . $$ {#eq
 So $S_\nu$ is a symmetric linear map of $T_pM$, and it depends only on $\nu(p)$. @fig:rcur-second-form shows both parts of a derivative.
 
 ::: figure fig:rcur-second-form {fig=g8-rcur-second-form width=1.0}
-The paraboloid $z = \frac{1}{2}(x^2 + y^2)$ in $\mathbb{R}^3$ and the field $\partial_x + x \partial_z$ along the curve $y = 0$. (a) The derivative $\bar{\nabla}_X X$ (accent) at a point, with its tangent part $\nabla_X X$ and its normal part $\mathrm{II}(X, X)$. (b) The unit normal $\nu$ along the same curve. It turns, and the tangent vector $S_\nu X = -\bar{\nabla}_X \nu$ measures the turn.
+The paraboloid $z = \frac{1}{2}(x^2 + y^2)$ in $\mathbb{R}^3$ and the field $\partial_x + x \partial_z$ along the curve $y = 0$. (a) The derivative $\bar{\nabla}_X X$ (accent) at a point, with its tangent part $\nabla_X X$ and its normal part $\mathrm{II}(X, X)$. (b) The unit normal $\nu$ along the same curve. It turns, and the tangent vector $S_\nu X = -\bar{\nabla}_X \nu$ measures the turn. The arrows in (b) are drawn shorter.
 :::
 
 For a surface in $\mathbb{R}^3$ with a unit normal $\nu$ the number $\langle \mathrm{II}(X, Y), \nu \rangle$ is the [[second-fundamental-form|second fundamental form]] of G3. The mean curvature of @def:gcv-mean-curvature is $\frac{1}{2} \langle \vec{H}, \nu \rangle$, since it is an average, and $\vec{H}$ is a sum.
@@ -44,7 +44,7 @@ $$ \bar{\nabla}_X \bar{\nabla}_Y Z = \nabla_X \nabla_Y Z + \mathrm{II}(X, \nabla
 Subtract the same formula with $X$ and $Y$ exchanged, and subtract $\bar{\nabla}_{[X, Y]} Z = \nabla_{[X, Y]} Z + \mathrm{II}([X, Y], Z)$. The tangential part of $\bar{R}(X, Y) Z$ is $R(X, Y) Z - S_{\mathrm{II}(Y, Z)} X + S_{\mathrm{II}(X, Z)} Y$. The product with $W$ and @eq:rcur-shape give @eq:rcur-gauss. With $[X, Y] = \nabla_X Y - \nabla_Y X$ the normal part is the right side of @eq:rcur-codazzi. For the last formula put $X = W = u$ and $Y = Z = v$ in @eq:rcur-gauss.
 :::
 
-For a surface in $\mathbb{R}^3$ these are the equations of G3 (@thm:egr-gauss-equation, @thm:egr-codazzi), and @eq:rcur-gauss-sectional says that $K$ is the determinant of the second fundamental form.
+For a surface in $\mathbb{R}^3$ these are the equations of G3 (@thm:egr-gauss-equation, @thm:egr-codazzi), and @eq:rcur-gauss-sectional says that $K$ is the determinant of the second fundamental form in an orthonormal basis of the tangent plane.
 
 ::: example ex:rcur-hypersurface (Hypersurfaces of $\mathbb{R}^{n+1}$)
 Let $M$ have dimension $n$ and a unit normal field $\nu$, and let $e_1, \dots, e_n$ be an orthonormal basis of eigenvectors of $S_\nu$ with the eigenvalues $\kappa_1, \dots, \kappa_n$. Then $\mathrm{II}(e_i, e_j) = \kappa_i \delta_{ij} \nu$, and

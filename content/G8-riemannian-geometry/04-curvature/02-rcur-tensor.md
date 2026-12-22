@@ -76,7 +76,7 @@ The theorem is local. The flat tori of Section 1.5 have $R = 0$, and they are co
 Take a chart around $p$, and go around the square with the sides $s \, \partial_1$ and $t \, \partial_2$, first along $\partial_1$. By @exr:lcc-small-square the transport around it is $P_{s,t} = 1 - st \, R(\partial_1, \partial_2) + {}$ terms of order $3$ in $(s, t)$. So $-R(\partial_1, \partial_2) w$ is the limit of $\frac{1}{st} (P_{s,t} w - w)$. @fig:rcur-loop shows this on the unit sphere, with $s = t = h$ in the coordinates of latitude and longitude.
 
 ::: figure fig:rcur-loop {fig=g8-rcur-loop width=1.0}
-Transport around a small square on the unit sphere. (a) The vector $w$ goes around the square and comes back as $P w$ (accent), turned by an angle. (b) The length of the difference between $\frac{1}{h^2}(Pw - w)$ and $-R(\partial_1, \partial_2)w$ for squares of side $h$. It goes to $0$ in proportion to $h$.
+Transport around a small square on the unit sphere. (a) The vector $w$ goes around the square and comes back as $P w$ (accent), turned by an angle. (b) The length of the difference between $\frac{1}{h^2}(Pw - w)$ and $-R(\partial_1, \partial_2)w$ for squares of side $h$ in the coordinates. It goes to $0$ in proportion to $h$.
 :::
 
 ::: check chk:rcur-tensor

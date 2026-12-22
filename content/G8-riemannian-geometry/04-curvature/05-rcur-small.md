@@ -27,7 +27,7 @@ So the quadratic part of $g_{ij}$ is $\frac{1}{2} a = -\frac{1}{3} R_{iklj} x^k 
 *The determinant.* For a small matrix $A$, $\sqrt{\det(1 + A)} = 1 + \frac{1}{2} \operatorname{tr} A + O(|A|^2)$. Here $\operatorname{tr} A = -\frac{1}{3} \sum_i R_{ikli} x^k x^l + O(|x|^3)$, and $\sum_i R_{ikli} = \operatorname{Ric}_{kl}$.
 :::
 
-So $R$ at $p$ gives all second derivatives of the metric in normal coordinates, as Section 4.1 promised. In the direction of a unit vector $v$ the volume density at the distance $t$ is $1 - \frac{1}{6} \operatorname{Ric}(v, v) t^2 + O(t^3)$.
+So $R$ at $p$ gives all second derivatives of the metric in normal coordinates, and no other numbers are left. In the direction of a unit vector $v$ the volume density at the distance $t$ is $1 - \frac{1}{6} \operatorname{Ric}(v, v) t^2 + O(t^3)$.
 
 ## Volume and length
 

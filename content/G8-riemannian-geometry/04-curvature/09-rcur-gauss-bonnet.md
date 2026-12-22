@@ -2,7 +2,7 @@
 title: Gauss and Bonnet for every metric
 ---
 
-Let $M$ be a compact surface with a Riemannian metric, connected or not. Let $dA$ be its area measure and $\chi(M) = V - E + F$, computed from a smooth triangulation (@thm:pou-triangulation). G3 proved $\int K \, dA = 2\pi \chi$ for surfaces in $\mathbb{R}^3$. The proof here uses a vector field, which is only continuous. The index of an isolated zero is the winding number of @def:ggb-index.
+Let $M$ be a compact surface with a Riemannian metric, connected or not. Let $dA$ be its area measure and $\chi(M) = V - E + F$, computed from a smooth triangulation (@thm:pou-triangulation). G4 states the existence of triangulations without proof. G3 proved $\int K \, dA = 2\pi \chi$ for surfaces in $\mathbb{R}^3$. The proof here uses a vector field, which is only continuous. The index of an isolated zero is the winding number of @def:ggb-index.
 
 ## The indices of a field
 
@@ -18,7 +18,7 @@ On $M'$ let $e_1 = Y/|Y|$, and let $e_2$ make $(e_1, e_2)$ a positive orthonorma
 $$ \int_{M'} K \, dA = -\int_{\partial M'} \alpha = \sum_j \int_{\partial D_j} \alpha , $$ {#eq:rcur-outside}
 where $\partial D_j$ is oriented as the boundary of $D_j$.
 
-On a neighbourhood of $D_j$ take a positive orthonormal frame $(f_1, f_2)$ with the form $\beta = \langle \nabla f_1, f_2 \rangle$. Along $\partial D_j$ write $e_1 = \cos\psi \, f_1 + \sin\psi \, f_2$. Then $\nabla e_1 = (d\psi + \beta) e_2$, so $\alpha = \beta + d\psi$. Once around, $\psi$ grows by $2\pi \operatorname{ind}_{p_j}(X)$. The index is defined with the frame of the chart, but the steps of Gram and Schmidt deform this frame to $(f_1, f_2)$ through frames. And $\int_{\partial D_j} \beta = \int_{D_j} d\beta = -\int_{D_j} K \, dA$. So the right side of @eq:rcur-outside is $\sum_j \big( 2\pi \operatorname{ind}_{p_j}(X) - \int_{D_j} K \, dA \big)$. Bring the integrals over $D_j$ to the left side.
+On a neighbourhood of $D_j$ let $(f_1, f_2)$ be the positive orthonormal frame that the steps of Gram and Schmidt make from the frame of the chart. Let $\beta = \langle \nabla f_1, f_2 \rangle$. Along $\partial D_j$ write $e_1 = \cos\psi \, f_1 + \sin\psi \, f_2$. Then $\nabla e_1 = (d\psi + \beta) e_2$, so $\alpha = \beta + d\psi$. Once around, $\psi$ grows by $2\pi \operatorname{ind}_{p_j}(X)$. The index is defined with the frame of the chart, but these steps deform that frame to $(f_1, f_2)$ through frames. And $\int_{\partial D_j} \beta = \int_{D_j} d\beta = -\int_{D_j} K \, dA$. So the right side of @eq:rcur-outside is $\sum_j \big( 2\pi \operatorname{ind}_{p_j}(X) - \int_{D_j} K \, dA \big)$. Bring the integrals over $D_j$ to the left side.
 :::
 
 The left side does not contain $X$, and the right side does not contain the metric. So one good field gives the value for all metrics.
@@ -63,11 +63,11 @@ So $V - E + F$ is the same for all triangulations, and $\int K \, dA$ is the sam
 ::: example ex:rcur-torus (A torus that is not a surface in $\mathbb{R}^3$)
 On the torus $\mathbb{R}^2 / (2\pi \mathbb{Z})^2$ let $g = e^{2u} (dx^2 + dy^2)$ with $u = \frac{1}{4} \cos x \cos y$. By @prop:rcur-conformal $K \, dA = -\Delta u \, dx \, dy = \frac{1}{2} \cos x \cos y \, dx \, dy$, with the Laplacian of the flat metric. The integral of $|\cos|$ over a period is $4$, so the integral of $|K|$ is $8$. The parts with $K > 0$ and $K < 0$ give $+4$ and $-4$ (@fig:rcur-gauss-bonnet).
 
-A compact surface in $\mathbb{R}^3$ has $\int K \, dA \ge 4\pi = 12.566$ over its part with $K > 0$. In fact each unit vector $v$ is the outer normal at the point where $\langle x, v \rangle$ is greatest, and $K \ge 0$ there. So the normals at the points with $K \ge 0$ fill $S^2$. The integral of $K$ is at least the area of the image under the normal map, and the points with $K = 0$ give the area $0$ by @thm:pou-sard. So our torus is not isometric to any surface in $\mathbb{R}^3$.
+A compact connected surface in $\mathbb{R}^3$ has an outer unit normal (@thm:stk-jordan-brouwer), and $\int K \, dA \ge 4\pi = 12.566$ over its part with $K > 0$. In fact let $\langle x, v \rangle$ be greatest at $x$ for a unit vector $v$. The points $x + sv$ with $s > 0$ are outside, so $v$ is the outer normal at $x$, and $K \ge 0$ there. So the normals at the points with $K \ge 0$ fill $S^2$. The integral of $K$ is at least the area of the image under the normal map, and the points with $K = 0$ give the area $0$ by @thm:pou-sard. So our torus is not isometric to any smooth surface in $\mathbb{R}^3$.
 :::
 
 ::: figure fig:rcur-gauss-bonnet {fig=g8-rcur-gauss-bonnet width=1.0}
-The torus of @ex:rcur-torus. (a) The curvature $K$ on the square of side $2\pi$, positive in the dark parts and negative in the light ones. (b) The integral of $K$ over the part with $K > 0$, over the part with $K < 0$, and the sum $0$. The dashed line is $4\pi$, the least value of the first one for a surface in $\mathbb{R}^3$.
+The torus of @ex:rcur-torus. (a) The curvature $K$ on the square of side $2\pi$, positive in the dark parts and negative in the light ones. (b) The integral of $K$ over the part with $K > 0$, over the part with $K < 0$, and the sum $0$. The dashed line is $4\pi$, the least value of the first one for a smooth compact surface in $\mathbb{R}^3$.
 :::
 
 ::: algorithm alg:rcur-gauss-bonnet (The integral of $K$)

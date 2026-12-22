@@ -16,7 +16,7 @@ A new chart $y$ has $x^i = a^i_k y^k + \frac{1}{2} b^i_{kl} y^k y^l + \frac{1}{6
 
 There are $\frac{1}{2} n(n+1) \cdot \frac{1}{2} n(n+1)$ second derivatives $\partial_k \partial_l g_{ij}(0)$. To keep what we have, we may only use the coefficients $c^i_{klm}$. There are $n \cdot \binom{n+2}{3}$ of them. The difference is
 $$ \frac{n^2 (n+1)^2}{4} - \frac{n^2 (n+1)(n+2)}{6} = \frac{n^2 (n+1)}{12} \big( 3(n+1) - 2(n+2) \big) = \frac{n^2(n^2 - 1)}{12} . $$ {#eq:rcur-count}
-So at least this many numbers survive each choice of coordinates. For $n = 1$ it is $0$: each curve has a parameter of unit speed, and all curves of the same length are isometric. For $n = 2, 3, 4$ it is $1$, $6$ and $20$.
+So at least this many numbers survive each choice of coordinates. For $n = 1$ it is $0$: each curve has a parameter of unit speed, so it is locally isometric to the line. For $n = 2, 3, 4$ it is $1$, $6$ and $20$.
 
 For $n = 2$ you know the number. By @thm:egr-theorema-egregium the Gauss curvature of a surface in $\mathbb{R}^3$ depends only on the metric. In a chart with $g_{ij} = \delta_{ij}$ and $\partial_k g_{ij} = 0$ at $p$, Brioschi's formula (@thm:egr-brioschi) reads
 $$ K(p) = \partial_1 \partial_2 g_{12} - \tfrac{1}{2} \, \partial_1 \partial_1 g_{22} - \tfrac{1}{2} \, \partial_2 \partial_2 g_{11} . $$ {#eq:rcur-brioschi}

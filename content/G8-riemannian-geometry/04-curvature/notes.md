@@ -10,7 +10,7 @@ Chern proved the theorem of Gauss and Bonnet for closed oriented Riemannian mani
 
 ## Where it goes
 
-Chapter 5 measures how geodesics spread, with $R$ in the equation of Jacobi. Chapter 6 finds all complete manifolds of constant curvature. Chapter 10 compares volumes under a bound for $\operatorname{Ric}$, and Chapter 11 computes the curvature of symmetric spaces. G11 proves the theorem of Gauss, Bonnet and Chern in even dimensions.
+Chapter 5 measures how geodesics spread, with $R$ in the equation of Jacobi, and bounds the volume density by $\operatorname{Ric}$. Chapter 7 bounds the diameter of a complete manifold when $\operatorname{Ric}$ has a positive lower bound. Chapter 10 finds all complete manifolds of constant curvature, and Chapter 11 computes the curvature of symmetric spaces. G11 proves the theorem of Gauss, Bonnet and Chern in even dimensions.
 
 ## Other books
 
