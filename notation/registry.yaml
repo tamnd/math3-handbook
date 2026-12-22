@@ -507,6 +507,8 @@ symbols:
         meaning: the long line, a copy of [0, 1) for each countable ordinal
       - meaning: the mean number in the system
         scope: P3/12-markov-processes
+      - scope: C8/02-lagrangian-mechanics
+        meaning: a Lagrangian, a function on the tangent bundle TQ, as T - U
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -599,6 +601,8 @@ symbols:
         meaning: an orthogonal matrix whose columns are eigenvectors
       - meaning: the Q-matrix of a Markov chain in continuous time, the matrix of its jump rates
         scope: P3/12-markov-processes
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the configuration space of a mechanical system
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -612,6 +616,8 @@ symbols:
         scope: P3/08-large-deviations
       - scope: C5/01-data-as-matrices
         meaning: the sample correlation matrix D_s^(-1) S D_s^(-1) of a data matrix
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the radius of the hoop on which a bead slides
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1496,6 +1502,8 @@ symbols:
         meaning: the eccentricity of a conic, the ratio PF / dist(P, d) of the distances to the focus and to the directrix
       - scope: A8
         meaning: the averaging element (1/|G|) sum_g g of the group algebra k[G]
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the electric charge of a point
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -1578,6 +1586,8 @@ symbols:
         meaning: the output function, the content of R_0 in the last configuration coded in s
       - scope: G4/12-lie-groups
         meaning: the unitary group of n \times n complex matrices, as U(2)
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the potential energy U(q) of a mechanical system
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -1807,6 +1817,8 @@ symbols:
         meaning: Chaitin's Omega, the halting probability of the universal prefix-free machine V
       - scope: C5/12-matrix-completion
         meaning: the set of observed positions of a matrix
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the rate of a turning frame
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -2034,6 +2046,8 @@ symbols:
         scope: P2/06-hypothesis-tests
       - scope: T4/04-mordell
         meaning: the 2-isogeny from y^2 = x^3 + ax^2 + bx to y^2 = x^3 - 2ax^2 + (a^2 - 4b)x
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the electric potential
   - latex: '\psi'
     meaning: the conjugate (1 - \sqrt{5})/2 of the golden ratio, the other root of x^2 - x - 1
     concept: golden-ratio
@@ -2596,6 +2610,8 @@ symbols:
         meaning: the sum of P(A_i and A_j) over the ordered pairs (i, j) with i \sim j
       - scope: D4/09-janson
         meaning: the sum of P(A_i and A_j) over the ordered pairs (i, j) of Janson's setting with i \sim j
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the difference theta_1 - theta_2 of the angles of a double pendulum
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -2707,6 +2723,9 @@ symbols:
     meaning: the angle field (-y, x)/(x^2 + y^2) on the plane without the origin
     concept: angle-field
     volume: N2
+    local:
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the vector potential of a magnetic field
   - latex: 'w(., .)'
     meaning: the winding number of a closed curve around a point
     concept: winding-number
@@ -4148,6 +4167,8 @@ symbols:
     local:
       - scope: C4/07-acceleration
         meaning: the momentum coefficient beta of the heavy ball method and of Nesterov's method with constant momentum
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the latitude of a place on the Earth
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -4159,6 +4180,8 @@ symbols:
     local:
       - scope: T4/04-mordell
         meaning: the point (0, 0) of order 2 on y^2 = x^3 + ax^2 + bx
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the kinetic energy of a mechanical system
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -4166,6 +4189,8 @@ symbols:
     local:
       - scope: N7/01-banach-spaces
         meaning: the space of the convergent real sequences, with the sup norm
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the frequency eB/m of a charge in a constant magnetic field
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -4224,6 +4249,8 @@ symbols:
         scope: C5/11-kernel-methods
       - scope: C5/04-ridge-lasso
         meaning: the weight of the penalty of ridge regression, of the lasso and of the elastic net
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the multipliers lambda_1, ..., lambda_k of the constraint force
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -4806,6 +4833,8 @@ symbols:
         meaning: 'the ratio $L/\mu$ with the constant $L$ of the terms'
       - scope: C5/04-ridge-lasso
         meaning: the constant of the restricted eigenvalue condition of the lasso
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the constant sin^2(theta) phi' of the spherical pendulum
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -5293,6 +5322,9 @@ symbols:
     meaning: a global environment of axioms, definitions and inductive declarations
     concept: typing-environment
     volume: F7
+    local:
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the components of the covector d/dt dL/dv - dL/dq along a curve
   - latex: '. ; . \vdash . : .'
     meaning: the judgement that a term has a type in a global environment and a context
     volume: F7
@@ -6490,6 +6522,8 @@ symbols:
         meaning: the one-hot encoding of a categorical variable
       - scope: C5/09-spectral-clustering
         meaning: the Laplacian of the weights between the groups, the perturbation of the block Laplacian
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the energy function of a Lagrangian, the sum of v^i dL/dv^i minus L
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -7344,6 +7378,8 @@ symbols:
         meaning: the matrix of the weights w_ij of a similarity graph
       - meaning: the Wiener algebra of the absolutely convergent Fourier series
         scope: N7/11-banach-algebras
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the matrix of the second derivatives of a Lagrangian in the velocities
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -7364,6 +7400,8 @@ symbols:
         meaning: the number e^(2 pi i tau)
       - scope: T4/12-bsd-modularity
         meaning: the number e^(2 pi i tau)
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the generalized coordinates q = (q^1, ..., q^n) of a configuration space
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -7413,6 +7451,8 @@ symbols:
     local:
       - meaning: the mean number of children
         scope: P3/11-martingale-convergence
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the mass of a point, or the diagonal matrix of the masses
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -7474,6 +7514,9 @@ symbols:
     meaning: the standardized data X_c D_s^(-1)
     concept: standardized-data
     volume: C5
+    local:
+      - scope: C8/02-lagrangian-mechanics
+        meaning: the vector field on TQ whose integral curves are the lifts of the motions
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -8005,3 +8048,16 @@ symbols:
     meaning: the linear discrepancy of a set system, the worst error of rounding a vector in [-1, 1]^n to signs
     concept: hereditary-discrepancy
     volume: D4
+  # C8 Classical Mechanics, Chapter 2
+  - latex: '\boldsymbol{\Omega}'
+    meaning: the vector Omega n of a turning frame, with the axis n and the rate Omega
+    concept: coriolis-force
+    volume: C8
+  - latex: '\mathbf{X}'
+    meaning: the position as a function of the generalized coordinates, X(q) or X(q, t)
+    concept: generalized-coordinates
+    volume: C8
+  - latex: '\mathbf{R}'
+    meaning: the constraint force m x'' - F along a motion
+    concept: constraint-force
+    volume: C8
