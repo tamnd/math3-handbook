@@ -1,0 +1,12 @@
+key: hormander1960
+type: article
+authors: [Lars Hörmander]
+title: Estimates for translation invariant operators in L^p spaces
+journal: Acta Mathematica
+volume: 104
+number: 1-2
+year: 1960
+pages: 93-140
+doi: 10.1007/BF02547187
+open: false
+note: Studies the bounded operators between L^p spaces that commute with translations, and proves weak and strong bounds for convolutions under an integral condition on the differences of the kernel.

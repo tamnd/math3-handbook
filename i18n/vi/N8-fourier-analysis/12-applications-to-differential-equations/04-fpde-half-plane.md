@@ -1,7 +1,7 @@
 ---
 title: "Phương trình Laplace trong một nửa mặt phẳng"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/04-fpde-half-plane.md
-source_hash: "9eb09ff6"
+source_hash: "ac155b05"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ N5 viết $Q_y$ cho nhân này. Ta có $P_y > 0$, $\int P_y = \hat P_y(0) = 1$ v
 Nhân Poisson cho nửa mặt phẳng tại các độ cao $y = 0.1$, $0.5$ và $1$. Các giá trị tại $x = 0$ là $\frac{1}{\pi y} = 3.183$, $0.637$ và $0.318$, và mỗi diện tích là $1$.
 :::
 
-::: theorem thm:fpde-half-plane (Bài toán Dirichlet trong nửa mặt phẳng)
+::: theorem thm:fpde-half-plane (Bài toán Dirichlet trong nửa mặt phẳng) {lean="none: Mathlib has no Poisson integral for the half-plane"}
 1. Cho $f$ bị chặn và liên tục trên $\mathbb{R}$. Khi đó $u(x, y) = (P_y * f)(x)$ điều hòa trên $U$ với $|u| \le \sup |f|$, và $u(x, y) \to f(x_0)$ khi $(x, y) \to (x_0, 0)$. Nó là hàm điều hòa bị chặn duy nhất trên $U$ với các giá trị biên này.
 2. Cho $f \in L^p(\mathbb{R})$ với $1 \le p < \infty$. Khi đó $u(x, y) = (P_y * f)(x)$ điều hòa trên $U$, $\lVert u(\cdot, y) \rVert_p \le \lVert f \rVert_p$, và $u(\cdot, y) \to f$ trong $L^p$ khi $y \to 0$.
 3. Với $f \in L^2(\mathbb{R})$ ta có $\mathcal{F} u(\cdot, y) = e^{-2\pi y|\xi|} \mathcal{F} f$.
@@ -50,7 +50,7 @@ Một hàm điều hòa vẫn điều hòa sau một phép đổi biến chỉnh
 Trên $U$ một hàm điều hòa thực $u$ là phần thực của một hàm chỉnh hình $u + iv$. Các giá trị biên của $v$ là gì? Cho
 $$ \tilde P_y(x) = \frac1\pi \, \frac{x}{x^2 + y^2} , \qquad \text{sao cho} \qquad P_y(x) + i \tilde P_y(x) = \frac{i}{\pi z} , \quad z = x + iy . $$
 
-::: proposition prop:fpde-conjugate (Biến đổi Hilbert như một giá trị biên)
+::: proposition prop:fpde-conjugate (Biến đổi Hilbert như một giá trị biên) {lean="none: Mathlib has no Hilbert transform and no conjugate Poisson kernel"}
 Cho $f \in L^2(\mathbb{R})$ thực, $u(\cdot, y) = P_y * f$ và $v(\cdot, y) = \tilde P_y * f$. Khi đó $u + iv$ chỉnh hình trên $U$, $v(\cdot, y) = P_y * (Hf)$, và $v(\cdot, y) \to Hf$ trong $L^2$ khi $y \to 0$.
 :::
 

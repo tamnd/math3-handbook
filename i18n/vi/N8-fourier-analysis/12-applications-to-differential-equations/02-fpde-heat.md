@@ -1,7 +1,7 @@
 ---
 title: "Phương trình truyền nhiệt trên cả không gian"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/02-fpde-heat.md
-source_hash: "0e377e77"
+source_hash: "5aafafe3"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Nhân nhiệt trên $\mathbb{R}$ tại các thời điểm $t = 0.01$, $0.1$ và
 
 Bổ đề tiếp theo mở rộng @prop:lsp-mollify cho các nhân không có giá compact. Ở đây nó được dùng với $K = K_1$ và $\varepsilon = \sqrt t$, vì $K_t(x) = \varepsilon^{-n} K_1(x/\varepsilon)$.
 
-::: lemma lem:fpde-means (Lấy trung bình với một nhân dương)
+::: lemma lem:fpde-means (Lấy trung bình với một nhân dương) {lean="none: Mathlib has no Lp and uniform convergence of means with a general positive kernel"}
 Cho $K \ge 0$ trên $\mathbb{R}^n$ với $\int K = 1$, và cho $K_\varepsilon(x) = \varepsilon^{-n} K(x/\varepsilon)$ với $\varepsilon > 0$.
 
 1. Cho $f \in L^p(\mathbb{R}^n)$ với $1 \le p < \infty$. Khi đó $\lVert K_\varepsilon * f \rVert_p \le \lVert f \rVert_p$, và $K_\varepsilon * f \to f$ trong $L^p$ khi $\varepsilon \to 0$.
@@ -49,7 +49,7 @@ Phần 2. Ta có $|(K_\varepsilon * f)(x) - f(x_0)| \le \int K(z) \, |f(x - \var
 
 Với $f \in \mathcal{S}'(\mathbb{R}^n)$ tích chập $K_t * f$ là hàm $x \mapsto f(K_t(x - \cdot))$ của Chương 8. Nếu $f \in L^p$, nó là tích phân $\int K_t(x - y) f(y) \, dy$.
 
-::: theorem thm:fpde-heat (Phương trình truyền nhiệt trên cả không gian)
+::: theorem thm:fpde-heat (Phương trình truyền nhiệt trên cả không gian) {lean="none: Mathlib has no heat equation and no convolution of a tempered distribution with the heat kernel"}
 Cho $f \in \mathcal{S}'(\mathbb{R}^n)$ và $u(\cdot, t) = K_t * f$ với $t > 0$.
 
 1. Hàm $u$ có đạo hàm mọi cấp trên $\mathbb{R}^n \times (0, \infty)$, $u_t = \Delta u$, và $u(\cdot, t)$ có biến đổi $e^{-4\pi^2 t |\xi|^2} \hat f$.
@@ -70,7 +70,7 @@ Các phần 3 và 4 là @lem:fpde-means với $K = K_1$ và $\varepsilon = \sqrt
 
 Phần 3 sai với $p = \infty$. Mọi $u(\cdot, t)$ đều liên tục, và giới hạn đều của các hàm liên tục là liên tục. Vậy hàm chỉ thị của $[-1, 1]$ không phải là giới hạn của $u(\cdot, t)$ của nó trong $L^\infty$.
 
-::: corollary cor:fpde-heat-smoothing (Tính làm trơn)
+::: corollary cor:fpde-heat-smoothing (Tính làm trơn) {lean="none: Mathlib has no convolution of a tempered distribution with the heat kernel"}
 Cho $t > 0$.
 
 1. Với mọi $f \in \mathcal{S}'(\mathbb{R}^n)$, $K_t * f$ là một hàm tăng ôn hòa, có đạo hàm mọi cấp.
@@ -94,7 +94,7 @@ Nhiệt độ bắt đầu là hàm chỉ thị của $[-1, 1]$ (nét mảnh), t
 
 ## Tính duy nhất
 
-::: proposition prop:fpde-heat-uniqueness (Tính duy nhất với độ tăng đa thức)
+::: proposition prop:fpde-heat-uniqueness (Tính duy nhất với độ tăng đa thức) {lean="none: Mathlib has no heat equation and no uniqueness for it"}
 Cho $T > 0$, và cho $u$ liên tục trên $\mathbb{R}^n \times [0, T]$. Cho $u_t$ và các đạo hàm của $u$ theo $x$ đến cấp $2$ liên tục trên $\mathbb{R}^n \times (0, T)$, với $u_t = \Delta u$ ở đó. Giả sử
 $$ |u(x, t)| \le C (1 + |x|)^N \qquad \text{với mọi } x \in \mathbb{R}^n , \ 0 \le t \le T . $$ {#eq:fpde-growth}
 Khi đó $u(\cdot, t) = K_t * f$ với $0 < t \le T$, trong đó $f = u(\cdot, 0)$.

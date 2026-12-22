@@ -1,0 +1,12 @@
+key: evens1961
+type: article
+authors: [Leonard Evens]
+title: The cohomology ring of a finite group
+journal: Transactions of the American Mathematical Society
+volume: 101
+number: 2
+year: 1961
+pages: 224-239
+doi: 10.1090/S0002-9947-1961-0137742-1
+open: true
+note: Proves that the cohomology ring of a finite group is finitely generated.

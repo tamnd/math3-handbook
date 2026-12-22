@@ -1,0 +1,10 @@
+key: kato1966
+type: book
+authors: [Tosio Kato]
+title: Perturbation Theory for Linear Operators
+publisher: Springer
+series: Grundlehren der mathematischen Wissenschaften 132
+year: 1966
+doi: 10.1007/978-3-642-53393-8
+open: false
+note: The standard reference on the perturbation of eigenvalues and of operators. Chapter III treats closed operators in Banach spaces, Section III.5 closed and closable operators, and Section III.6 resolvents and spectra.

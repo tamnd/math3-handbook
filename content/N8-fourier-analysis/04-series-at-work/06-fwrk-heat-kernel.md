@@ -23,7 +23,7 @@ The peak $H_1(0) = \sum_n e^{-n^2} = 1.7726372$ is close to $\sqrt\pi = 1.772453
 
 ## A good kernel
 
-::: proposition prop:fwrk-heat-kernel-good (The heat kernel on the circle is a good kernel)
+::: proposition prop:fwrk-heat-kernel-good (The heat kernel on the circle is a good kernel) {lean="none: Mathlib has no heat kernel on the circle and no good kernels"}
 The family $(H_t)_{t > 0}$ is a family of good kernels as $t \to 0$, in the sense of @def:fejr-good-kernel with $t \to 0$ in place of $n \to \infty$. More precisely, for every $t > 0$:
 
 1. $\frac{1}{2\pi} \int_{-\pi}^{\pi} H_t = 1$;

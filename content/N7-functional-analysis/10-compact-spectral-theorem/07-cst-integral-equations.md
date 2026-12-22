@@ -6,7 +6,7 @@ Chapter 9 solved $f - \lambda T f = g$ for compact $T$ by the Fredholm alternati
 
 ## The Hilbert-Schmidt theorem
 
-::: theorem thm:cst-hilbert-schmidt-solution (The Hilbert-Schmidt theorem)
+::: theorem thm:cst-hilbert-schmidt-solution (The Hilbert-Schmidt theorem) {lean="none: Mathlib has no integral operators with a kernel on L2 and no uniform expansion of their values in eigenfunctions"}
 Let $k$ be continuous on $[a, b]^2$ with $k(y, x) = \overline{k(x, y)}$, let $T = T_k$ on $L^2[a, b]$, and let $\mu_n$ and $e_n$ be as in @thm:cst-spectral, with $e_n$ continuous.
 
 1. For each $f \in L^2[a, b]$ the series $T f = \sum_n \mu_n \langle e_n, f \rangle e_n$ converges absolutely and uniformly on $[a, b]$.
