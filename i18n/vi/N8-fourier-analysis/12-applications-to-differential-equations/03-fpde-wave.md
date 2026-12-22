@@ -1,7 +1,7 @@
 ---
 title: "Phương trình sóng"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/03-fpde-wave.md
-source_hash: "d9d08ef7"
+source_hash: "1b8d7119"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Hàm $|\xi|$ không có đạo hàm tại $0$, nhưng $C_t$ và $S_t$ có đạo
 $$ C_t(\xi) = \sum_{j \ge 0} \frac{(-1)^j (2\pi t)^{2j}}{(2j)!} \, |\xi|^{2j} , \qquad S_t(\xi) = \sum_{j \ge 0} \frac{(-1)^j (2\pi)^{2j} t^{2j + 1}}{(2j + 1)!} \, |\xi|^{2j} . $$
 Chúng chỉ chứa các lũy thừa chẵn của $|\xi|$, và $|\xi|^2 = \xi_1^2 + \dots + \xi_n^2$ là một đa thức. Với $|\xi| \ge 1$ mỗi đạo hàm của $|\xi|$ có cấp ít nhất $1$ bị chặn. Vậy mỗi đạo hàm của $C_t$ và $S_t$ theo $\xi$ bị chặn, đều với $|t| \le T$. Do đó $C_t$ và $S_t$ là các hàm tăng ôn hòa và tác động trên $\mathcal{S}'(\mathbb{R}^n)$.
 
-::: theorem thm:fpde-wave (Phương trình sóng)
+::: theorem thm:fpde-wave (Phương trình sóng) {lean="none: Mathlib has no wave equation for tempered distributions"}
 Cho $f, g \in \mathcal{S}'(\mathbb{R}^n)$.
 
 1. Có đúng một họ $u(t) \in \mathcal{S}'(\mathbb{R}^n)$, $t \in \mathbb{R}$, với $u''(t) = \Delta u(t)$, $u(0) = f$ và $u'(0) = g$, sao cho $u(t)$ và $u'(t)$ là các họ bị chặn trên mỗi khoảng $[-T, T]$. Nó được cho bởi $\hat u(t) = C_t \hat f + S_t \hat g$.
@@ -34,7 +34,7 @@ Phần 2. Bây giờ $\hat u(\cdot, t) \in \mathcal{S}(\mathbb{R}^n)$, nên $u(\
 
 ## Một chiều
 
-::: proposition prop:fpde-dalembert (Công thức d’Alembert)
+::: proposition prop:fpde-dalembert (Công thức d’Alembert) {lean="none: Mathlib has no d'Alembert formula for the wave equation"}
 Cho $n = 1$, cho $f$ thuộc lớp $C^2$ và $g$ thuộc lớp $C^1$ trên $\mathbb{R}$. Khi đó
 $$ u(x, t) = \frac{f(x + t) + f(x - t)}{2} + \frac12 \int_{x - t}^{x + t} g(y) \, dy $$ {#eq:fpde-dalembert}
 thuộc lớp $C^2$, và nó là nghiệm $C^2$ duy nhất của $u_{tt} = u_{xx}$ trên $\mathbb{R}^2$ với $u(x, 0) = f(x)$ và $u_t(x, 0) = g(x)$. Với $f, g \in \mathcal{S}(\mathbb{R})$ nó là nghiệm của @thm:fpde-wave.
@@ -56,7 +56,7 @@ Với $t > 0$ giá trị $u(x, t)$ chỉ phụ thuộc vào dữ kiện trong $[
 
 ## Năng lượng
 
-::: proposition prop:fpde-wave-energy (Năng lượng không đổi)
+::: proposition prop:fpde-wave-energy (Năng lượng không đổi) {lean="none: Mathlib has no wave equation and no conservation of energy"}
 Cho $f \in H^1(\mathbb{R}^n)$, $g \in L^2(\mathbb{R}^n)$, và cho $u$ là nghiệm của @thm:fpde-wave. Khi đó $u(t) \in H^1(\mathbb{R}^n)$ và $u'(t) \in L^2(\mathbb{R}^n)$ với mỗi $t$, và năng lượng
 $$ E(t) = \frac12 \int_{\mathbb{R}^n} \big( |u'(t)|^2 + |\nabla u(t)|^2 \big) \, dx $$
 không phụ thuộc vào $t$.

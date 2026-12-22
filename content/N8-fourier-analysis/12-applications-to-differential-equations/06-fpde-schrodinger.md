@@ -6,7 +6,7 @@ In quantum mechanics a particle at the time $t$ is described by a complex functi
 $$ i u_t + \Delta u = 0 . $$ {#eq:fpde-schrodinger}
 By the table of @sec:fpde-examples the multiplier is $h_t(\xi) = e^{-4\pi^2 i t |\xi|^2}$. It is the factor of the heat equation at the imaginary time $it$. Now $|h_t| = 1$, and $t$ may be negative.
 
-::: theorem thm:fpde-schrodinger (The free Schrödinger equation)
+::: theorem thm:fpde-schrodinger (The free Schrödinger equation) {lean="none: Mathlib has no Schrödinger equation for tempered distributions"}
 Let $f \in \mathcal{S}'(\mathbb{R}^n)$.
 
 1. There is exactly one family $u(t) \in \mathcal{S}'(\mathbb{R}^n)$, $t \in \mathbb{R}$, that is bounded on each interval $[-T, T]$, with $u'(t) = i \Delta u(t)$ and $u(0) = f$. It is $u(t) = T_{h_t} f$.
@@ -29,7 +29,7 @@ The operator $T_{h_{-t}}$ undoes $T_{h_t}$. The heat equation cannot be undone l
 For the heat equation at a complex time $z$ with $\operatorname{Re} z > 0$ let
 $$ g_z(x) = \frac{1}{(4\pi z)^{n/2}} \, e^{-|x|^2/(4z)} , \qquad (4\pi z)^{-n/2} = |4\pi z|^{-n/2} e^{-i n \arg(z)/2} , \quad |\arg z| < \frac\pi2 . $$
 
-::: proposition prop:fpde-dispersion (The kernel and the dispersive bound)
+::: proposition prop:fpde-dispersion (The kernel and the dispersive bound) {lean="none: Mathlib has no Schrödinger kernel and no dispersive bound"}
 Let $f \in L^1(\mathbb{R}^n)$ and $t \ne 0$. The solution $u(t)$ of @thm:fpde-schrodinger is the function
 $$ u(x, t) = \frac{1}{(4\pi i t)^{n/2}} \int_{\mathbb{R}^n} e^{i|x - y|^2/(4t)} \, f(y) \, dy , \qquad \frac{1}{(4\pi i t)^{n/2}} = \frac{e^{-i\pi n \operatorname{sgn}(t)/4}}{(4\pi|t|)^{n/2}} , $$ {#eq:fpde-schrodinger-kernel}
 and $|u(x, t)| \le (4\pi|t|)^{-n/2} \, \lVert f \rVert_1$ for all $x$.

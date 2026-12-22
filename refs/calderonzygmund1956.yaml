@@ -1,0 +1,12 @@
+key: calderonzygmund1956
+type: article
+authors: [A. P. Calderón, A. Zygmund]
+title: On singular integrals
+journal: American Journal of Mathematics
+volume: 78
+number: 2
+year: 1956
+pages: 289-309
+doi: 10.2307/2372517
+open: false
+note: Treats homogeneous kernels with no smoothness by the method of rotations. Odd kernels need only be integrable on the sphere, and even kernels are reduced to odd ones by the Riesz transforms, under the condition L log L.

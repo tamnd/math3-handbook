@@ -1,7 +1,7 @@
 ---
 title: Không gian Sobolev trên $\mathbb{R}^n$
 source: content/N8-fourier-analysis/08-tempered-distributions/07-tdis-sobolev.md
-source_hash: "bd7801f9"
+source_hash: "8efd4775"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Nhân tử $(1 + |\xi|^2)^{s/2}$ là hàm tăng ôn hòa. Vậy $J_s T$, biến 
 Các trọng số $(1 + \xi^2)^s$ trên $[-2, 2]$ với $s = -1, 0, 1, 2$. Tại $\xi = 1$ chúng là $\frac12, 1, 2, 4$.
 :::
 
-::: proposition prop:tdis-sobolev-integer (Cấp nguyên)
+::: proposition prop:tdis-sobolev-integer (Cấp nguyên) {lean="none: Mathlib has Sobolev spaces by the Bessel potential and the derivatives of Sobolev functions, but not the characterization of integer order by derivatives in L2"}
 Cho $m \ge 0$ là một số nguyên và $T \in \mathcal{S}'(\mathbb{R}^n)$. Khi đó $T \in H^m(\mathbb{R}^n)$ khi và chỉ khi $\partial^\beta T \in L^2(\mathbb{R}^n)$ với mọi $|\beta| \le m$.
 :::
 
@@ -29,7 +29,7 @@ Cho $m \ge 0$ là một số nguyên và $T \in \mathcal{S}'(\mathbb{R}^n)$. Khi
 Theo @thm:tdis-l2-restriction và @prop:tdis-rules, $\partial^\beta T \in L^2$ khi và chỉ khi $(2\pi \xi)^\beta \hat T \in L^2$. Đa thức $\sum_{|\beta| \le m} (2\pi \xi)^{2\beta}$ chứa các số hạng $1$ và $(2\pi \xi_j)^{2m}$, nên nó nằm giữa $c (1 + |\xi|^2)^m$ và $C (1 + |\xi|^2)^m$ với các hằng số $c, C > 0$.
 :::
 
-::: proposition prop:tdis-delta-sobolev (Delta)
+::: proposition prop:tdis-delta-sobolev (Delta) {lean="none: Mathlib has no computation of the Sobolev order of the delta"}
 Cho $a \in \mathbb{R}^n$. Khi đó $\delta_a \in H^s(\mathbb{R}^n)$ khi và chỉ khi $s < -\frac n2$.
 :::
 
@@ -39,7 +39,7 @@ $|\hat \delta_a| = |e^{-2\pi i a \cdot \xi}| = 1$. Trong tọa độ cực (@thm
 
 Hàm hộp $\mathbf{1}_{[-1/2, 1/2]}$ trên $\mathbb{R}$ có $|\hat f(\xi)|^2 = \big( \frac{\sin \pi \xi}{\pi \xi} \big)^2$, nên nó nằm trong $H^s(\mathbb{R})$ khi và chỉ khi $s < \frac12$. Đây là ngưỡng của sóng vuông trong Mục 3.4. Đạo hàm $\delta_{-1/2} - \delta_{1/2}$ của nó nằm trong $H^{s-1}$, thấp hơn một cấp.
 
-::: theorem thm:tdis-sobolev-embedding (Phép nhúng Sobolev)
+::: theorem thm:tdis-sobolev-embedding (Phép nhúng Sobolev) {lean="none: Mathlib proves that the transform of a Sobolev function of order s greater than n/2 is in L1, but not that the function is of class Ck with these bounds"}
 Cho $s > \frac n2 + k$ với một số nguyên $k \ge 0$, và cho $T \in H^s(\mathbb{R}^n)$. Khi đó $T$ là một hàm $f$ khả vi liên tục $k$ lần. Với $|\beta| \le k$, $\partial^\beta f(x) \to 0$ khi $|x| \to \infty$, và
 $$ \sup_x |\partial^\beta f(x)| \le C \lVert f \rVert_{H^s} , \qquad C^2 = (2\pi)^{2|\beta|} \int_{\mathbb{R}^n} (1 + |\xi|^2)^{|\beta| - s} \, d\xi < \infty . $$ {#eq:tdis-embedding}
 :::

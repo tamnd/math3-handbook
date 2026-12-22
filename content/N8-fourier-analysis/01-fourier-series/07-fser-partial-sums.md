@@ -4,7 +4,7 @@ title: Uniqueness and absolute convergence
 
 ## Uniqueness
 
-::: theorem thm:fser-uniqueness (Uniqueness of coefficients)
+::: theorem thm:fser-uniqueness (Uniqueness of coefficients) {lean="none: Mathlib has uniqueness of coefficients in L2 by the Hilbert basis but not in L1"}
 Let $f \in L^1(\mathbb{T})$ with $\hat f(n) = 0$ for all $n \in \mathbb{Z}$. Then $f = 0$ almost everywhere. So two functions of $L^1(\mathbb{T})$ with the same coefficients are equal almost everywhere.
 :::
 
@@ -32,7 +32,7 @@ $$ \hat g(m) = \lim_{N \to \infty} \frac{1}{2\pi} \int_{-\pi}^{\pi} S_N f(\theta
 By @thm:fser-uniqueness, $f = g$ almost everywhere. If $f$ is continuous, then $f - g$ is continuous and $0$ almost everywhere, so $f = g$ everywhere.
 :::
 
-::: corollary cor:fser-c2-convergence (Convergence for a smooth function)
+::: corollary cor:fser-c2-convergence (Convergence for a smooth function) {lean="none: a rate of uniform convergence of partial sums; Mathlib has no such bound"}
 Let $f \in C^1(\mathbb{T})$ with $f'$ piecewise $C^1$. Then for $N \ge 1$
 $$ \sup_{\theta} |f(\theta) - S_N f(\theta)| \le \frac{2 \lVert f'' \rVert_1}{N} . $$
 :::
