@@ -25,7 +25,7 @@ Tổng này hữu hạn, vì cả $r_p$ lẫn $\omega$ đều chỉnh hình tạ
 
 Có một họ được dùng đi dùng lại. Cho $\omega \neq 0$, đặt $k = \operatorname{ord}_p \omega$, và cho $z$ là một bản đồ có tâm tại $p$. *Họ thử* của $\omega$ tại $p$ có mầm $z^{-k - 1}$ tại $p$ và bằng $0$ ở những nơi khác. Vì $\omega = (a z^k + \cdots) \, dz$ với $a \neq 0$, phép ghép cặp của họ này với $\omega$ bằng $a \neq 0$.
 
-::: example ex:rroc-pairing (Phép ghép cặp tại vô cùng ở giống 2)
+::: example ex:rroc-pairing (Phép ghép cặp ở vô cực ở giống 2)
 Trên $y^2 = x^5 - 1$, dùng bản đồ $v$ tại $\infty$ với $x = 1/u$, $y = v/u^3$ và $v^2 = u - u^6$. Khi đó $u = v^2 + O(v^{12})$, và
 $$ \frac{dx}{y} = - \frac{u \, du}{v} = - 2 v^2 \big( 1 + O(v^{10}) \big) \, dv , \qquad \frac{x \, dx}{y} = - \frac{du}{v} = - 2 \big( 1 + O(v^{10}) \big) \, dv . $$
 @fig:rroc-pairing cho các giá trị ghép cặp với các họ có mầm $v^{-n}$ tại $\infty$ và bằng $0$ ở những nơi khác, với $n = 1, \dots, 5$. Chỉ có hai giá trị khác $0$. Vậy $v^{-1}$ và $v^{-3}$ biểu diễn một cơ sở của $H^1(0)$. Các lớp của $v^{-2}$, $v^{-4}$ và $v^{-5}$ bằng $0$, và quả thật $x$, $x^2$ và $y$ có các phần chính này tại $\infty$.

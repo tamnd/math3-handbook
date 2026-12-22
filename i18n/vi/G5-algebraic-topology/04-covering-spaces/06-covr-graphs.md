@@ -21,7 +21,7 @@ Mỗi không gian phủ liên thông đường của $X_k$ đẳng cấu với m
 :::
 
 ::: proof
-Ánh xạ $p$ liên tục, vì nó liên tục trên mỗi cạnh đóng. Cho $U$ là sao mở của $x_0$: các điểm có khoảng cách nhỏ hơn $\frac12$ tới $x_0$ dọc theo các đường tròn. Tại mỗi đỉnh của $\Sigma_H$ có đúng một mũi tên của mỗi nhãn bắt đầu và đúng một mũi tên kết thúc, như A3 đã nhận xét, vì phép nhân phải với $a_i$ là một song ánh trên các lớp kề. Vậy $p$ biến sao mở của mỗi đỉnh đồng phôi lên $U$. Tạo ảnh $p^{-1}(U)$ là hợp rời của các sao mở này. Với một điểm bên trong đường tròn $a_i$, một cung mở của đường tròn không chứa $x_0$ được phủ đều, với một cung mở bên trong mỗi mũi tên mang nhãn $a_i$ làm một lá. Vậy $p$ là một ánh xạ phủ.
+Ánh xạ $p$ liên tục, vì nó liên tục trên mỗi cạnh đóng. Cho $U$ là sao mở của $x_0$: các điểm có khoảng cách nhỏ hơn $\frac12$ tới $x_0$ dọc theo các đường tròn. Tại mỗi đỉnh của $\Sigma_H$ có đúng một mũi tên của mỗi nhãn bắt đầu và đúng một mũi tên kết thúc, như A3 đã nhận xét, vì phép nhân phải với $a_i$ là một song ánh trên các lớp kề. Vậy $p$ biến sao mở của mỗi đỉnh đồng phôi lên $U$. Nghịch ảnh $p^{-1}(U)$ là hợp rời của các sao mở này. Với một điểm bên trong đường tròn $a_i$, một cung mở của đường tròn không chứa $x_0$ được phủ đều, với một cung mở bên trong mỗi mũi tên mang nhãn $a_i$ làm một lá. Vậy $p$ là một ánh xạ phủ.
 
 Phép nâng của vòng $\varphi_w$ từ đỉnh $H$ chạy qua các mũi tên mà các chữ của $w$ gọi tên, đi xuôi với $a_i$ và đi ngược với $a_i^{-1}$. Đây là đường đi của $w$ từ $H$ trong A3, và nó kết thúc tại đỉnh $H w$. Vậy đồ thị liên thông, và phép nâng là một vòng đúng khi $H w = H$, tức là khi $w \in H$. Theo @prop:covr-injective, điều này chứng minh @eq:covr-schreier-subgroup. Bó đường tròn liên thông đường, liên thông đường địa phương và nửa địa phương đơn liên, vì nó là một đồ thị. Vậy theo @prop:covr-isomorphic, một không gian phủ liên thông đường với nhóm con $H$ đẳng cấu với $\Sigma_H$, và theo @prop:covr-sheets số lá của nó là chỉ số của $H$.
 :::
@@ -54,7 +54,7 @@ Mỗi nhóm con $H$ của một nhóm tự do $F(S)$ là tự do. Nếu $S$ có 
 Đặt $X = \bigvee_S S^1$, để $\pi_1(X, x_0) = F(S)$. Bó đường tròn là một đồ thị, nên nó liên thông đường, liên thông đường địa phương và nửa địa phương đơn liên. Theo @thm:covr-classification có một không gian phủ liên thông đường $p \colon (X_H, \tilde{x}_H) \to (X, x_0)$ với $p_* \pi_1(X_H, \tilde{x}_H) = H$. Chứng minh của @prop:covr-schreier đúng với mọi tập $S$, nên $X_H$ là đồ thị Schreier của $H$, một đồ thị liên thông. Theo @thm:svk-graph-free nhóm của nó là tự do, và $p_*$ biến nó đẳng cấu lên $H$ (@prop:covr-injective). Nếu $|S| = k$ và chỉ số là $n$, thì $X_H$ có $n$ đỉnh, và $n k$ cạnh, vì mỗi đỉnh là điểm đầu của một mũi tên của mỗi nhãn. Theo @cor:svk-graph-rank nhóm của nó tự do với hạng $n k - n + 1 = n (k - 1) + 1$.
 :::
 
-Đây là @thm:pres-nielsen-schreier của A3, giờ đúng cả cho các nhóm con có chỉ số vô hạn. Chẳng hạn, không gian phủ của nhóm con giao hoán tử của $F_2$ là lưới nguyên trong mặt phẳng. Vô hạn cạnh của nó nằm ngoài một cây cực đại, nên nhóm con này tự do với hạng vô hạn.
+Đây là @thm:pres-nielsen-schreier của A3, giờ đúng cả cho các nhóm con có chỉ số vô hạn. Chẳng hạn, không gian phủ của nhóm con hoán tử của $F_2$ là lưới nguyên trong mặt phẳng. Vô hạn cạnh của nó nằm ngoài một cây tối đại, nên nhóm con này tự do với hạng vô hạn.
 
 ## Phép gấp
 

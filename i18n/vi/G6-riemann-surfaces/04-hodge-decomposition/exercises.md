@@ -41,7 +41,7 @@ Cho $\omega$ là một vi phân điều hòa thực trên một mặt Riemann $X
 :::
 
 ::: exercise exr:hodg-parallelogram {level=2}
-1. Chứng minh luật hình bình hành @eq:hodg-parallelogram trong một không gian tích trong trên $\mathbb{C}$.
+1. Chứng minh đẳng thức hình bình hành @eq:hodg-parallelogram trong một không gian tích trong trên $\mathbb{C}$.
 2. Chứng minh rằng chuẩn $\max(|x|, |y|)$ trên $\mathbb{R}^2$ không thỏa luật này, và theo chuẩn này điểm $(0, 1)$ có nhiều hơn một điểm gần nhất trên đường thẳng $y = 0$.
 :::
 

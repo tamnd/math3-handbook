@@ -52,14 +52,14 @@ Mặt cầu của định lý là mặt cầu Meusnier tại $\mathbf{p}$ theo p
 
 ## Các thiết diện pháp tuyến
 
-Đường cong với $\theta = 0$ là đường cong bị cắt ra bởi mặt phẳng chứa $\mathbf{N}$. Với mỗi vectơ đơn vị $\mathbf{T} \in T_{\mathbf{p}}S$, mặt phẳng qua $\mathbf{p}$ sinh bởi $\mathbf{T}$ và $\mathbf{N}(\mathbf{p})$ là [mặt phẳng pháp tuyến]{.idx} theo phương $\mathbf{T}$, và đường cong của nó trên $S$ là [thiết diện pháp tuyến]{.idx}.
+Đường cong với $\theta = 0$ là đường cong bị cắt ra bởi mặt phẳng chứa $\mathbf{N}$. Với mỗi vectơ đơn vị $\mathbf{T} \in T_{\mathbf{p}}S$, mặt phẳng qua $\mathbf{p}$ sinh bởi $\mathbf{T}$ và $\mathbf{N}(\mathbf{p})$ là [mặt phẳng pháp]{.idx} theo phương $\mathbf{T}$, và đường cong của nó trên $S$ là [thiết diện pháp tuyến]{.idx}.
 
 ::: proposition prop:gmap-normal-sections (Các thiết diện pháp tuyến)
-Gần $\mathbf{p}$, mặt phẳng pháp tuyến theo phương $\mathbf{T}$ cắt $S$ theo một đường cong chính quy đi qua $\mathbf{p}$ với tiếp tuyến $\mathbf{T}$. Độ cong của nó tại $\mathbf{p}$ là $\lvert II_{\mathbf{p}}(\mathbf{T}) \rvert$, và khi $II_{\mathbf{p}}(\mathbf{T}) \ne 0$, đường cong uốn về phía $\mathbf{N}$ nếu $II_{\mathbf{p}}(\mathbf{T}) > 0$ và uốn ra xa $\mathbf{N}$ nếu $II_{\mathbf{p}}(\mathbf{T}) < 0$.
+Gần $\mathbf{p}$, mặt phẳng pháp theo phương $\mathbf{T}$ cắt $S$ theo một đường cong chính quy đi qua $\mathbf{p}$ với tiếp tuyến $\mathbf{T}$. Độ cong của nó tại $\mathbf{p}$ là $\lvert II_{\mathbf{p}}(\mathbf{T}) \rvert$, và khi $II_{\mathbf{p}}(\mathbf{T}) \ne 0$, đường cong uốn về phía $\mathbf{N}$ nếu $II_{\mathbf{p}}(\mathbf{T}) > 0$ và uốn ra xa $\mathbf{N}$ nếu $II_{\mathbf{p}}(\mathbf{T}) < 0$.
 :::
 
 ::: proof
-Dùng tọa độ của @prop:gmap-height, với $S$ là đồ thị của $h$ gần $\mathbf{p} = \mathbf{0}$, và viết $\mathbf{T} = (\cos\phi, \sin\phi, 0)$. Mặt phẳng pháp tuyến là tập các điểm $(t\cos\phi, t\sin\phi, z)$. Một điểm của đồ thị nằm trong nó khi và chỉ khi nó có dạng
+Dùng tọa độ của @prop:gmap-height, với $S$ là đồ thị của $h$ gần $\mathbf{p} = \mathbf{0}$, và viết $\mathbf{T} = (\cos\phi, \sin\phi, 0)$. Mặt phẳng pháp là tập các điểm $(t\cos\phi, t\sin\phi, z)$. Một điểm của đồ thị nằm trong nó khi và chỉ khi nó có dạng
 $$ \boldsymbol{\beta}(t) = \big( t\cos\phi, \ t\sin\phi, \ h(t\cos\phi, t\sin\phi) \big) , $$
 với $t$ gần $0$, và $\boldsymbol{\beta}$ là một đường cong chính quy. Tại $t = 0$ nó có $\boldsymbol{\beta}'(0) = \mathbf{T}$, một vectơ đơn vị, và $\boldsymbol{\beta}''(0) = (0, 0, II_{\mathbf{p}}(\mathbf{T}))$ theo @eq:gmap-height. Vậy $\boldsymbol{\beta}''(0) \times \boldsymbol{\beta}'(0)$ có độ dài $\lvert II_{\mathbf{p}}(\mathbf{T}) \rvert$, chính là độ cong tại $t = 0$ (@thm:scv-any-parameter). Gia tốc hướng theo $+\mathbf{N}$ hoặc $-\mathbf{N}$ tùy theo dấu của $II_{\mathbf{p}}(\mathbf{T})$.
 :::

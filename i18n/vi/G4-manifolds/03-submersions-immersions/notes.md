@@ -16,7 +16,7 @@ Hopf tìm ra ánh xạ $S^3 \to S^2$ năm 1931, để chứng tỏ rằng một 
 
 ## Đi tiếp từ đây
 
-Chương 4 chứng minh định lý Sard: các giá trị tới hạn của một ánh xạ trơn có độ đo không, nên hầu hết mọi giá trị là chính quy, và @thm:sie-regular-level-set áp dụng được cho hầu hết mọi tập mức. Sau đó nó chứng minh định lý nhúng Whitney ở dạng dễ: mỗi đa tạp vi phôi với một đa tạp con nhúng của một $\mathbb{R}^N$ nào đó. Chương 6 dựng các phân thớ vectơ, mà phép chiếu của chúng là các phép ngập có dạng địa phương của @cor:sie-local-forms. Chương 12 chứng minh rằng các nhóm ma trận của @sec:sie-level-sets là nhóm Lie, và dùng không gian tiếp xúc tại $I$, mà với $O(n)$ là không gian các ma trận phản xứng, làm đại số Lie.
+Chương 4 chứng minh định lý Sard: các giá trị tới hạn của một ánh xạ trơn có độ đo không, nên hầu hết mọi giá trị là chính quy, và @thm:sie-regular-level-set áp dụng được cho hầu hết mọi tập mức. Sau đó nó chứng minh định lý nhúng Whitney ở dạng dễ: mỗi đa tạp vi phôi với một đa tạp con nhúng của một $\mathbb{R}^N$ nào đó. Chương 6 dựng các phân thớ vectơ, mà phép chiếu của chúng là các phép ngập có dạng địa phương của @cor:sie-local-forms. Chương 12 chứng minh rằng các nhóm ma trận của @sec:sie-level-sets là nhóm Lie, và dùng không gian tiếp xúc tại $I$, mà với $O(n)$ là không gian các ma trận phản đối xứng, làm đại số Lie.
 
 ## Sách khác
 

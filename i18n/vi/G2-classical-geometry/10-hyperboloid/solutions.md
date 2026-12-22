@@ -77,7 +77,7 @@ $B_t x = (\sinh t \cosh y, \sinh y, \cosh t \cosh y)$, nên $-\langle x, B_t x \
 :::
 
 ::: solution exr:hyb-pythagoras-compare
-Theo @thm:hyb-pythagoras, $f(c^2) = f(a^2) + f(b^2)$. Vì $f'(u) = \tanh(\sqrt{u}) / (2 \sqrt{u})$ giảm, $f$ lõm chặt với $f(0) = 0$. Do đó $f(u + v) < f(u) + f(v)$ với $u, v > 0$. Vậy $f(a^2 + b^2) < f(c^2)$, và $f$ tăng.
+Theo @thm:hyb-pythagoras, $f(c^2) = f(a^2) + f(b^2)$. Vì $f'(u) = \tanh(\sqrt{u}) / (2 \sqrt{u})$ giảm, $f$ lõm ngặt với $f(0) = 0$. Do đó $f(u + v) < f(u) + f(v)$ với $u, v > 0$. Vậy $f(a^2 + b^2) < f(c^2)$, và $f$ tăng.
 :::
 
 ::: solution exr:hyb-equilateral

@@ -48,7 +48,7 @@ Cho $C = \{ x^2 + y^2 = 1 \} \subset \mathbb{C}^2$.
 ::: exercise exr:rsurf-fermat {level=2}
 Cho $C$ là đường cong Fermat $x^d + y^d = z^d$ với $d \ge 2$, và $\zeta = e^{2 \pi i/d}$.
 
-1. Tìm trực tiếp các điểm kỳ dị của nó, và $d$ điểm tại vô cùng của nó.
+1. Tìm trực tiếp các điểm kỳ dị của nó, và $d$ điểm ở vô cực của nó.
 2. Chứng tỏ rằng phía trên mỗi $x$ với $x^d \neq 1$, đường cong afin có $d$ điểm $(x, \zeta^k y)$.
 3. Thác triển $y$ dọc một đường đóng nhỏ quanh $x = 1$, và chứng tỏ rằng nó trở về thành $\zeta y$. Suy ra rằng $C$ liên thông.
 :::
@@ -72,7 +72,7 @@ Cho $F \colon X \to Y$ là một ánh xạ chỉnh hình, với $X$ compact.
 ::: exercise exr:rsurf-klein-points {level=2}
 Cho $C$ là đường bậc bốn Klein $x^3 y + y^3 z + z^3 x = 0$.
 
-1. Tìm các điểm của nó trên đường thẳng tại vô cùng $z = 0$ và trên các đường thẳng $x = 0$ và $y = 0$.
+1. Tìm các điểm của nó trên đường thẳng ở vô cực $z = 0$ và trên các đường thẳng $x = 0$ và $y = 0$.
 2. Đếm bằng tay các điểm của nó trên $\mathbb{F}_2$ và $\mathbb{F}_3$, và so sánh với @alg:rsurf-singular.
 3. Chứng tỏ rằng $(x : y : z) \mapsto (y : z : x)$ biến $C$ lên chính nó.
 :::
@@ -104,7 +104,7 @@ Cho $F = x^3 y + y^3 z + z^3 x$, và cho $p$ là một số nguyên tố.
 ::: exercise exr:rsurf-aut-c {level=3}
 Bài tập này tìm $\operatorname{Aut}(\mathbb{C})$ theo một cách thứ hai. Cho $F$ là một tự đẳng cấu của $\mathbb{C}$.
 
-1. Chứng tỏ rằng $|F(z)| \to \infty$ khi $|z| \to \infty$. Dùng tính compact của tạo ảnh $F^{-1}$ của một đĩa đóng.
+1. Chứng tỏ rằng $|F(z)| \to \infty$ khi $|z| \to \infty$. Dùng tính compact của nghịch ảnh $F^{-1}$ của một đĩa đóng.
 2. Dùng @thm:laur-riemann-removable, áp dụng cho $1/F(1/w)$, suy ra rằng $F$ mở rộng thành một ánh xạ chỉnh hình $\mathbb{P}^1 \to \mathbb{P}^1$ với $F(\infty) = \infty$.
 3. Chứng tỏ rằng $F$ là một đa thức, theo @prop:rsurf-meromorphic-maps và @prop:rsurf-sphere-functions. Kết luận bằng @thm:rsurf-local-normal-form rằng $F(z) = a z + b$ với $a \neq 0$.
 :::
@@ -120,7 +120,7 @@ Cho $X$ là một mặt Riemann compact.
 ::: exercise exr:rsurf-rado {level=4 source=rado1925}
 Bài tập này phác thảo định lý Radó: mỗi mặt Riemann $X$ có một cơ sở đếm được.
 
-1. Cho $Y$ là một không gian Hausdorff liên thông, đồng phôi địa phương với $\mathbb{R}^2$, và $f \colon Y \to \mathbb{C}$ là một ánh xạ liên tục có các thớ rời rạc. Chứng tỏ rằng $Y$ có một cơ sở đếm được. Hãy lấy họ các thành phần có cơ sở đếm được của tạo ảnh của các đĩa hữu tỉ, và chứng tỏ rằng họ này đếm được.
+1. Cho $Y$ là một không gian Hausdorff liên thông, đồng phôi địa phương với $\mathbb{R}^2$, và $f \colon Y \to \mathbb{C}$ là một ánh xạ liên tục có các thớ rời rạc. Chứng tỏ rằng $Y$ có một cơ sở đếm được. Hãy lấy họ các thành phần có cơ sở đếm được của nghịch ảnh của các đĩa hữu tỉ, và chứng tỏ rằng họ này đếm được.
 2. Cho $D \subset X$ là một đĩa tọa độ đóng. Thừa nhận một hàm điều hòa khác hằng $u$ trên $X \setminus D$, có từ phương pháp Perron của Chương 9.
 3. Dạng $\partial u$ là một vi phân chỉnh hình. Tích phân nó trên phủ phổ dụng của $X \setminus D$ để được một hàm chỉnh hình, và áp dụng phần 1. Suy ra rằng $X$ có một cơ sở đếm được.
 :::
@@ -129,7 +129,7 @@ Bài tập này phác thảo định lý Radó: mỗi mặt Riemann $X$ có mộ
 Cho $P$ là một đa thức bậc $n \ge 2$, và cho $X$ là đường cong $P(w) = z$ trong $\mathbb{C}^2$.
 
 1. Chứng tỏ rằng $X$ trơn và $(z, w) \mapsto w$ là một ánh xạ song chỉnh hình $X \to \mathbb{C}$. Trên $X$, ánh xạ ngược của $P$ là hàm $w$.
-2. Chứng tỏ rằng ánh xạ $(z, w) \mapsto z$ có $n$ tạo ảnh phía trên mỗi $z$ không phải là một giá trị tới hạn $P(w_0)$ với $P'(w_0) = 0$.
+2. Chứng tỏ rằng ánh xạ $(z, w) \mapsto z$ có $n$ nghịch ảnh phía trên mỗi $z$ không phải là một giá trị tới hạn $P(w_0)$ với $P'(w_0) = 0$.
 3. Cho $P'$ có một không điểm cấp $k - 1$ tại $w_0$. Chứng tỏ rằng gần $(P(w_0), w_0)$, hiệu $w - w_0$ là một chuỗi lũy thừa theo $(z - P(w_0))^{1/k}$.
 4. Với $P(w) = w^3 - 3 w$, tìm các giá trị tới hạn, và chứng tỏ rằng một đường đóng quanh một trong các giá trị đó đổi chỗ hai trong ba giá trị của $w$.
 :::
@@ -139,7 +139,7 @@ Dùng gói Go `continuation`, hoặc một chương trình của riêng bạn th
 
 1. Bắt đầu tại $x = 1/2$ với $y_0 = i \sqrt{31/32}$. Đi theo $y$ một vòng quanh đường tròn $|x - 1| = 1/2$, và cho biết nó trở về $y_0$ hay về $- y_0$.
 2. Bắt đầu tại $x = 2$ với $y_0 = \sqrt{31}$, và đi theo $y$ một vòng quanh đường tròn $|x| = 2$, đường tròn này bao quanh cả năm nghiệm.
-3. Giải thích cả hai câu trả lời bằng các điểm rẽ nhánh của Mục 1.6 và điểm tại vô cùng của Mục 1.7.
+3. Giải thích cả hai câu trả lời bằng các điểm rẽ nhánh của Mục 1.6 và điểm ở vô cực của Mục 1.7.
 :::
 
 ::: exercise exr:rsurf-lean {level=2 lean=true}

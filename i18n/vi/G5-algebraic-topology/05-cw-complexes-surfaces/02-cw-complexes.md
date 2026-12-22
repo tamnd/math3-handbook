@@ -33,7 +33,7 @@ Theo @lem:cw-attach, ánh xạ $\Phi_\alpha$ gửi $\operatorname{int} D^n$ đ�
 ::: lemma lem:cw-topology (Tôpô của một phức CW)
 Cho $X$ là một phức CW.
 
-1. Mỗi khung $X^n$ là một tập con đóng của $X$, và tôpô của $X^n$ là tôpô không gian con của nó.
+1. Mỗi khung $X^n$ là một tập con đóng của $X$, và tôpô của $X^n$ là tôpô con của nó.
 2. $X$ là hợp rời của các ô mở của nó, thuộc mọi chiều.
 3. Một tập $F \subseteq X$ là đóng khi và chỉ khi $\Phi_\alpha^{-1}(F)$ đóng trong $D^n$ với mỗi ô $\alpha$, thuộc mỗi chiều $n$. Vậy $X$ mang tôpô cuối của các ánh xạ đặc trưng của nó (@def:tmap-final), và một ánh xạ $f$ từ $X$ vào một không gian là liên tục khi và chỉ khi mỗi $f \Phi_\alpha$ liên tục.
 :::
@@ -65,11 +65,11 @@ Mỗi khung $X^n$ là một phức con, theo @lem:cw-topology. Trong cấu trúc
 Cho $A$ là một phức con và cho $e_\alpha \subseteq A$ là một ô $n$ chiều mở. Ô đóng $\Phi_\alpha(D^n)$ nằm trong bao đóng của $e_\alpha$, mà bao đóng này nằm trong $A$ vì $A$ đóng. Đặc biệt, ánh xạ dán $\varphi_\alpha$ nhận giá trị trong $A^{n-1} = A \cap X^{n-1}$. Vậy các ô của $A$ được dán vào các ô của $A$. Kết quả tiếp theo nói rằng bản thân $A$ là một phức CW.
 
 ::: proposition prop:cw-subcomplex-complex (Một phức con là một phức CW)
-Cho $A$ là một phức con của một phức CW $X$, và đặt $A^n = A \cap X^n$. Khi đó $A$, với các khung $A^n$, các ô của $X$ nằm trong $A$ và các ánh xạ dán của chúng, là một phức CW. Tôpô của nó như một phức là tôpô không gian con cảm sinh từ $X$.
+Cho $A$ là một phức con của một phức CW $X$, và đặt $A^n = A \cap X^n$. Khi đó $A$, với các khung $A^n$, các ô của $X$ nằm trong $A$ và các ánh xạ dán của chúng, là một phức CW. Tôpô của nó như một phức là tôpô con cảm sinh từ $X$.
 :::
 
 ::: proof
-Tập $A^0$ rời rạc vì là một tập con của $X^0$. Cho $n \ge 1$, và cho $J'_n \subseteq J_n$ là tập các ô $n$ chiều nằm trong $A$. Ánh xạ thương $q \colon X^{n-1} \sqcup \bigsqcup_{J_n} D^n_\alpha \to X^n$ gửi $A^{n-1} \sqcup \bigsqcup_{J'_n} D^n_\alpha$ lên $A^n$, theo đoạn văn trước. Trên tập con này, nó dán đúng những điểm mà phép dán các ô $J'_n$ vào $A^{n-1}$ dán. Còn lại là so sánh các tôpô. Cho $F \subseteq A^n$ gặp $A^{n-1}$ và mỗi $D^n_\alpha$ với $\alpha \in J'_n$ theo các tập đóng. Bằng quy nạp theo $n$, tập $A^{n-1}$ mang tôpô không gian con và đóng trong $X^{n-1}$, nên $F \cap A^{n-1}$ đóng trong $X^{n-1}$. Với $\beta \in J_n \setminus J'_n$, ô mở $e_\beta$ không gặp $A$. Vậy nghịch ảnh của $F$ trong $D^n_\beta$ nằm trong $S^{n-1}$, nơi nó là $\varphi_\beta^{-1}(F \cap A^{n-1})$, một tập đóng. Theo phần 3 của @lem:cw-attach, $F$ đóng trong $X^n$. Do đó $A^n$ là không gian dán, với tôpô không gian con, và nó đóng trong $X^n$.
+Tập $A^0$ rời rạc vì là một tập con của $X^0$. Cho $n \ge 1$, và cho $J'_n \subseteq J_n$ là tập các ô $n$ chiều nằm trong $A$. Ánh xạ thương $q \colon X^{n-1} \sqcup \bigsqcup_{J_n} D^n_\alpha \to X^n$ gửi $A^{n-1} \sqcup \bigsqcup_{J'_n} D^n_\alpha$ lên $A^n$, theo đoạn văn trước. Trên tập con này, nó dán đúng những điểm mà phép dán các ô $J'_n$ vào $A^{n-1}$ dán. Còn lại là so sánh các tôpô. Cho $F \subseteq A^n$ gặp $A^{n-1}$ và mỗi $D^n_\alpha$ với $\alpha \in J'_n$ theo các tập đóng. Bằng quy nạp theo $n$, tập $A^{n-1}$ mang tôpô con và đóng trong $X^{n-1}$, nên $F \cap A^{n-1}$ đóng trong $X^{n-1}$. Với $\beta \in J_n \setminus J'_n$, ô mở $e_\beta$ không gặp $A$. Vậy nghịch ảnh của $F$ trong $D^n_\beta$ nằm trong $S^{n-1}$, nơi nó là $\varphi_\beta^{-1}(F \cap A^{n-1})$, một tập đóng. Theo phần 3 của @lem:cw-attach, $F$ đóng trong $X^n$. Do đó $A^n$ là không gian dán, với tôpô con, và nó đóng trong $X^n$.
 
 Với tôpô yếu, cho $F \subseteq A$ gặp mỗi $A^n$ theo một tập đóng của $A^n$. Vì $A^n$ đóng trong $X^n$, tập $F \cap X^n = F \cap A^n$ đóng trong $X^n$. Vậy $F$ đóng trong $X$.
 :::

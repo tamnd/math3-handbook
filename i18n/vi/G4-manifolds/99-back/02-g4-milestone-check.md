@@ -17,7 +17,7 @@ Bài kiểm tra này kiểm tra cột mốc của cuốn sách: định lý Stok
 ## Trường và phân thớ
 
 4. Trên $\mathbb{R}^2$, cho $X = -y \, \partial_x + x \, \partial_y$ và $Y = \partial_x$. Tìm các dòng của $X$ và $Y$, và tính $[X, Y]$. Hai dòng có giao hoán không? Kiểm tra câu trả lời của bạn tại gốc tọa độ, với dòng của $Y$ trong thời gian $1$ và dòng của $X$ trong thời gian $\pi/2$, theo cả hai thứ tự.
-5. Chứng minh rằng phân thớ tiếp xúc của $S^3$ là tầm thường. Định lý nào nói rằng $TS^2$ không tầm thường? Chứng minh rằng tổng của $TS^2$ và một phân thớ đường thẳng tầm thường là tầm thường, và giải thích vì sao điều này không mâu thuẫn với định lý đó.
+5. Chứng minh rằng phân thớ tiếp xúc của $S^3$ là tầm thường. Định lý nào nói rằng $TS^2$ không tầm thường? Chứng minh rằng tổng của $TS^2$ và một phân thớ đường tầm thường là tầm thường, và giải thích vì sao điều này không mâu thuẫn với định lý đó.
 6. Cho $X$ là trường của Câu 4 và $Z = x \, \partial_x - y \, \partial_y$. Tính các đạo hàm Lie dọc theo $X$ và dọc theo $Z$ của $1$-dạng $dx$, của dạng diện tích $dx \wedge dy$ và của mêtric $g = dx^2 + dy^2$. Trường nào trong hai trường bảo toàn diện tích? Trường nào là trường Killing?
 
 ## Dạng vi phân và tích phân
@@ -36,7 +36,7 @@ Bài kiểm tra này kiểm tra cột mốc của cuốn sách: định lý Stok
 
 13. Cho $\eta = z \, dx \wedge dy$ trên $\mathbb{R}^3$. Tìm $\int_{S^2} \eta$, với định hướng hướng ra ngoài, từ hai bán cầu xem như các đồ thị, và tính lại bằng định lý Stokes trên quả cầu đơn vị đóng. Sau đó cho $T$ là mặt xuyến $\psi(u, v) = ((2 + \cos v)\cos u, (2 + \cos v)\sin u, \sin v)$ với định hướng hướng ra ngoài. Tìm $\int_T \eta$ từ $\psi$, và tính lại bằng định lý Stokes trên xuyến đặc. Thu hẹp của $\eta$ lên $T$ có khớp không?
 14. Cho $U$ và $V$ là mặt xuyến $T^2$ bỏ đi đường tròn $\varphi = 0$ và bỏ đi đường tròn $\varphi = \pi$, theo các góc $(\theta, \varphi)$. Tìm các nhóm de Rham của $U$, $V$ và $U \cap V$. Dùng dãy Mayer-Vietoris của phủ này, cùng với hạng của mỗi ánh xạ, để tính $H^0(T^2)$, $H^1(T^2)$ và $H^2(T^2)$. Kết luận rằng $T^2$ và $S^2$ không vi phôi, và thậm chí không tương đương đồng luân.
-15. Cho $F \colon S^2 \to S^2$ là ánh xạ $F(z) = z^3 - 3z$ trong bản đồ chiếu nổi, với $F(\infty) = \infty$. Tìm các điểm tới hạn của $F$, kể cả điểm $\infty$, và các giá trị tới hạn. Tính $\deg F$ từ các tạo ảnh của $0$, và kiểm tra lại bằng các tạo ảnh của $1$. Ánh xạ $F$ có đồng luân trơn với ánh xạ đồng nhất, với ánh xạ xuyên tâm đối hay với một ánh xạ hằng không?
+15. Cho $F \colon S^2 \to S^2$ là ánh xạ $F(z) = z^3 - 3z$ trong bản đồ chiếu nổi, với $F(\infty) = \infty$. Tìm các điểm tới hạn của $F$, kể cả điểm $\infty$, và các giá trị tới hạn. Tính $\deg F$ từ các nghịch ảnh của $0$, và kiểm tra lại bằng các nghịch ảnh của $1$. Ánh xạ $F$ có đồng luân trơn với ánh xạ đồng nhất, với ánh xạ xuyên tâm đối hay với một ánh xạ hằng không?
 
 ## Bắt đầu từ đâu
 

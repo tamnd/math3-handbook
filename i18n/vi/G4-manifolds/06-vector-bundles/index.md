@@ -26,7 +26,7 @@ Sau chương này, bạn có thể:
 - lập các phân thớ con, tổng Whitney, phân thớ đối ngẫu, tích tensor, phân thớ Hom và phân thớ kéo lùi, và tính các hàm chuyển của chúng;
 - mô tả phân thớ pháp của một đa tạp con của $\mathbb{R}^n$, và chứng minh định lý lân cận ống cho các đa tạp con compact;
 - dựng các phân thớ trên $S^2$ bằng phép dán, và chứng minh bằng số vòng quấn của hàm dán rằng $TS^2$ không tầm thường;
-- phân loại các phân thớ đường thẳng trên đường tròn;
+- phân loại các phân thớ đường trên đường tròn;
 - kiểm tra điều kiện đối chu trình và tính bậc của một phép dán bằng một chương trình.
 
 ## Kiến thức cần có

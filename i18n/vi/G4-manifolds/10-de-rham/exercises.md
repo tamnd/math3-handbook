@@ -15,7 +15,7 @@ Cho $\gamma(t) = (\cos 2t, \sin 2t)$ với $t \in [0, 2\pi]$, một vòng trong 
 :::
 
 ::: exercise exr:drc-circle-cube {level=1}
-Cho $F(z) = z^3$ trên đường tròn đơn vị. Hãy tìm $\deg F$ theo hai cách: bằng @eq:drc-degree với $\omega = d\theta$, và bằng cách đếm các tạo ảnh của $1$ cùng với dấu của chúng.
+Cho $F(z) = z^3$ trên đường tròn đơn vị. Hãy tìm $\deg F$ theo hai cách: bằng @eq:drc-degree với $\omega = d\theta$, và bằng cách đếm các nghịch ảnh của $1$ cùng với dấu của chúng.
 :::
 
 ::: exercise exr:drc-punctured-plane {level=2}
@@ -103,8 +103,8 @@ Gói `examples/G4/cohomology` tính các số Betti bằng @alg:drc-betti.
 ::: exercise exr:drc-compute-degree {level=2 compute=true}
 Hãy dùng `Degree` của @alg:drc-degree.
 
-1. Hãy tính bậc của $z \mapsto z^2 \bar{z}$ và của $z \mapsto (z^3 - 1)/(z^2 + 4)$ tại hai giá trị chính quy, và liệt kê các tạo ảnh cùng với dấu của chúng.
-2. Cho $F(z) = z + 0.1 / \bar{z}$, một ánh xạ trơn của $S^2$ với $F(0) = \infty$. Hãy tính phép đếm có dấu tại $w = 3$, $w = 1 + 2i$ và $w = 0.5i$. Hãy giải thích ba kết quả bằng các tạo ảnh của $\infty$.
+1. Hãy tính bậc của $z \mapsto z^2 \bar{z}$ và của $z \mapsto (z^3 - 1)/(z^2 + 4)$ tại hai giá trị chính quy, và liệt kê các nghịch ảnh cùng với dấu của chúng.
+2. Cho $F(z) = z + 0.1 / \bar{z}$, một ánh xạ trơn của $S^2$ với $F(0) = \infty$. Hãy tính phép đếm có dấu tại $w = 3$, $w = 1 + 2i$ và $w = 0.5i$. Hãy giải thích ba kết quả bằng các nghịch ảnh của $\infty$.
 :::
 
 ::: exercise exr:drc-lean {level=2 lean=true}

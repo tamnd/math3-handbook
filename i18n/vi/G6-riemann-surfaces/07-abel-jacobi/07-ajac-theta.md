@@ -41,7 +41,7 @@ nếu $r < 1$. Thật vậy, các thương $t(m+1)/t(m)$ giảm dần, nên $\su
 
 Với $Z = i$, $z = 0$ và $N = 3$, hàm `Theta` của gói `periodmatrix` cho $\theta(0, i) = 1 + 2 e^{-\pi} + 2 e^{-4\pi} + 2 e^{-9\pi} + \cdots = 1.0864348112\ldots$ với một cận dưới $10^{-21}$ cho các số hạng bị bỏ đi. Giá trị chính xác là $\pi^{1/4}/\Gamma(3/4)$. Ta không chứng minh điều này, nhưng phép kiểm thử của gói so sánh hai số đó.
 
-## Dáng điệu dưới tác động của lưới
+## Dáng điệu dưới tác động của dàn
 
 ::: proposition prop:ajac-theta-periodicity (Tính tựa tuần hoàn)
 Với $m \in \mathbb{Z}^g$ và $z \in \mathbb{C}^g$, ta có $\theta(-z, Z) = \theta(z, Z)$, $\theta(z + m, Z) = \theta(z, Z)$ và

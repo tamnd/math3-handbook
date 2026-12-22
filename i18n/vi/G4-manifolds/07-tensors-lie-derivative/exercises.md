@@ -103,7 +103,7 @@ Cho $X$ và $Y$ là các trường vectơ trơn và $A$ là một trường tens
 :::
 
 ::: exercise exr:tlie-killing {level=4 source=killing1892}
-Đọc các phần trong *Ueber die Grundlagen der Geometrie* của Killing [@killing1892] về các chuyển động của một không gian có phần tử độ dài toàn phương. Các chuyển động vô cùng bé thỏa mãn hệ phương trình nào, và hệ đó liên hệ thế nào với @eq:tlie-killing-equation? Sau đó chứng minh chặn sau. Trên một $n$-đa tạp Riemann liên thông, chứng minh rằng một trường Killing $X$ với $X(p) = 0$ và $DX(p) = 0$ trong một bản đồ tại $p$ thì bằng $0$. Kết luận rằng các trường Killing tạo thành một không gian có số chiều không quá $n(n + 1)/2$. Làm theo chứng minh của @prop:tlie-killing-plane: các đạo hàm cấp hai của $X$ được xác định bởi $X$ và $DX$.
+Đọc các phần trong *Ueber die Grundlagen der Geometrie* của Killing [@killing1892] về các chuyển động của một không gian có phần tử độ dài toàn phương. Các chuyển động vô cùng bé thỏa mãn hệ phương trình nào, và hệ đó liên hệ thế nào với @eq:tlie-killing-equation? Sau đó chứng minh cận sau. Trên một $n$-đa tạp Riemann liên thông, chứng minh rằng một trường Killing $X$ với $X(p) = 0$ và $DX(p) = 0$ trong một bản đồ tại $p$ thì bằng $0$. Kết luận rằng các trường Killing tạo thành một không gian có số chiều không quá $n(n + 1)/2$. Làm theo chứng minh của @prop:tlie-killing-plane: các đạo hàm cấp hai của $X$ được xác định bởi $X$ và $DX$.
 :::
 
 ::: exercise exr:tlie-compute {level=2 compute=true}

@@ -25,11 +25,11 @@ Một vi phôi địa phương không nhất thiết là đơn ánh. Ánh xạ $
 ## Phủ kép của mặt phẳng xạ ảnh
 
 ::: proposition prop:tgt-double-cover (Mặt cầu phủ mặt phẳng xạ ảnh hai lần)
-Ánh xạ thương $\pi \colon S^2 \to \mathbb{R}P^2$ là một vi phôi địa phương. Mỗi điểm $[\mathbf{x}]$ có đúng hai tạo ảnh $\pm\mathbf{x}/\lVert \mathbf{x} \rVert$. Mỗi miền bản đồ afin $U_i = \{ x^i \ne 0 \}$ có tạo ảnh $\{ x^i > 0 \} \cup \{ x^i < 0 \}$ gồm hai bán cầu mở, và $\pi$ biến mỗi bán cầu một cách vi phôi lên $U_i$.
+Ánh xạ thương $\pi \colon S^2 \to \mathbb{R}P^2$ là một vi phôi địa phương. Mỗi điểm $[\mathbf{x}]$ có đúng hai nghịch ảnh $\pm\mathbf{x}/\lVert \mathbf{x} \rVert$. Mỗi miền bản đồ afin $U_i = \{ x^i \ne 0 \}$ có nghịch ảnh $\{ x^i > 0 \} \cup \{ x^i < 0 \}$ gồm hai bán cầu mở, và $\pi$ biến mỗi bán cầu một cách vi phôi lên $U_i$.
 :::
 
 ::: proof
-Hai tạo ảnh đến từ @def:smf-real-projective-space. Lấy $i = 3$, nên $U_3 = \{ z \ne 0 \}$ với bản đồ $\varphi_3[x : y : z] = (x/z, y/z)$. Trên bán cầu trên mở $H_+ = \{ z > 0 \}$, ánh xạ $\varphi_3 \circ \pi$ là $(x, y, z) \mapsto (x/z, y/z)$, một ánh xạ trơn. Ánh xạ ngược của nó là $\mathbf{a} \mapsto (\mathbf{a}, 1)/\sqrt{1 + \lVert \mathbf{a} \rVert^2}$, điểm của $H_+$ nằm trên đường thẳng qua $(\mathbf{a}, 1)$. Ánh xạ ngược này trơn khi xem là ánh xạ vào $\mathbb{R}^3$, do đó trơn khi xem là ánh xạ vào $S^2$ trong mỗi bản đồ chiếu nổi. Vậy $\pi|_{H_+} \colon H_+ \to U_3$ là một vi phôi. Điều tương tự đúng cho $H_- = \{ z < 0 \}$, với ánh xạ ngược $\mathbf{a} \mapsto -(\mathbf{a}, 1)/\sqrt{1 + \lVert \mathbf{a} \rVert^2}$. Các bản đồ afin khác cũng làm như vậy, và sáu bán cầu mở phủ $S^2$.
+Hai nghịch ảnh đến từ @def:smf-real-projective-space. Lấy $i = 3$, nên $U_3 = \{ z \ne 0 \}$ với bản đồ $\varphi_3[x : y : z] = (x/z, y/z)$. Trên bán cầu trên mở $H_+ = \{ z > 0 \}$, ánh xạ $\varphi_3 \circ \pi$ là $(x, y, z) \mapsto (x/z, y/z)$, một ánh xạ trơn. Ánh xạ ngược của nó là $\mathbf{a} \mapsto (\mathbf{a}, 1)/\sqrt{1 + \lVert \mathbf{a} \rVert^2}$, điểm của $H_+$ nằm trên đường thẳng qua $(\mathbf{a}, 1)$. Ánh xạ ngược này trơn khi xem là ánh xạ vào $\mathbb{R}^3$, do đó trơn khi xem là ánh xạ vào $S^2$ trong mỗi bản đồ chiếu nổi. Vậy $\pi|_{H_+} \colon H_+ \to U_3$ là một vi phôi. Điều tương tự đúng cho $H_- = \{ z < 0 \}$, với ánh xạ ngược $\mathbf{a} \mapsto -(\mathbf{a}, 1)/\sqrt{1 + \lVert \mathbf{a} \rVert^2}$. Các bản đồ afin khác cũng làm như vậy, và sáu bán cầu mở phủ $S^2$.
 :::
 
 Ta cũng có thể thấy điều này qua biểu diễn địa phương @eq:tgt-quotient-local, $\hat{\pi}(\mathbf{u}) = 2\mathbf{u}/(s - 1)$ với $s = \lVert \mathbf{u} \rVert^2$. Ma trận Jacobi của nó là
@@ -63,6 +63,6 @@ Với đa tạp tôpô, cả hai khẳng định cũng đúng, nhưng khi đó k
 
 ::: check chk:tgt-inverse
 1. Tại những điểm nào thì $F(x, y) = (e^x \cos y, e^x \sin y)$ là một vi phôi địa phương của $\mathbb{R}^2$? Nó có phải là một vi phôi lên ảnh của nó không?
-2. Chứng minh rằng ánh xạ $S^1 \to S^1$, $z \mapsto z^2$ trong ký hiệu số phức, là một vi phôi địa phương, và đếm số tạo ảnh của mỗi điểm.
+2. Chứng minh rằng ánh xạ $S^1 \to S^1$, $z \mapsto z^2$ trong ký hiệu số phức, là một vi phôi địa phương, và đếm số nghịch ảnh của mỗi điểm.
 3. Phần 1 của @thm:tgt-invariance nói về vi phôi. Tại sao chứng minh của nó không dùng được cho các phép đồng phôi giữa các tập mở của $\mathbb{R}^m$ và $\mathbb{R}^n$?
 :::

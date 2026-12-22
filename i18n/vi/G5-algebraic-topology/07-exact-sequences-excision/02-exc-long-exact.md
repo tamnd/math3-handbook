@@ -19,7 +19,7 @@ $$ \partial [c] = [a] \in H_{n-1}(A_\bullet) , \quad \text{where } j(b) = c \tex
 Đồng cấu nối. Ba cột chứa các phức $A_\bullet$, $B_\bullet$ và $C_\bullet$, với các ánh xạ biên đi xuống. Đường đi bắt đầu tại chu trình $c$ trong $C_n$, đi ngược theo $j$ về $b$, đi xuống theo $\partial$ tới $\partial b$ trong $B_{n-1}$, và đi ngược theo $i$ về $a$ trong $A_{n-1}$.
 :::
 
-Lớp $[a]$ không phụ thuộc vào các lựa chọn. Một tạo ảnh thứ hai $b'$ của $c$ có $j(b' - b) = 0$, nên $b' = b + i(a')$ với một $a' \in A_n$ nào đó. Khi đó $\partial b' = i(a + \partial a')$, điều này làm $a$ thay đổi một biên. Nếu thay $c$ bởi $c + \partial c''$, hãy viết $c'' = j(b'')$. Khi đó $b + \partial b''$ là một tạo ảnh của $c + \partial c''$ có cùng biên $\partial b$. Vậy @eq:exc-connecting định nghĩa một ánh xạ $\partial \colon H_n(C_\bullet) \to H_{n-1}(A_\bullet)$. Nó là một đồng cấu, vì tổng của hai bộ lựa chọn là một bộ lựa chọn cho tổng. Nó là *đồng cấu nối* của dãy.
+Lớp $[a]$ không phụ thuộc vào các lựa chọn. Một nghịch ảnh thứ hai $b'$ của $c$ có $j(b' - b) = 0$, nên $b' = b + i(a')$ với một $a' \in A_n$ nào đó. Khi đó $\partial b' = i(a + \partial a')$, điều này làm $a$ thay đổi một biên. Nếu thay $c$ bởi $c + \partial c''$, hãy viết $c'' = j(b'')$. Khi đó $b + \partial b''$ là một nghịch ảnh của $c + \partial c''$ có cùng biên $\partial b$. Vậy @eq:exc-connecting định nghĩa một ánh xạ $\partial \colon H_n(C_\bullet) \to H_{n-1}(A_\bullet)$. Nó là một đồng cấu, vì tổng của hai bộ lựa chọn là một bộ lựa chọn cho tổng. Nó là *đồng cấu nối* của dãy.
 
 ::: theorem thm:exc-long-exact (Dãy khớp dài trong đồng điều)
 Cho $0 \to A_\bullet \xrightarrow{i} B_\bullet \xrightarrow{j} C_\bullet \to 0$ là một dãy khớp ngắn các phức xích.
@@ -80,7 +80,7 @@ Cho $A \subseteq X$, với phép nhúng $i \colon A \to X$ và ánh xạ xích t
 :::
 
 ::: proof
-1. Áp dụng @thm:exc-long-exact cho $0 \to C_\bullet(A) \to C_\bullet(X) \to C_\bullet(X, A) \to 0$. Một chu trình tương đối $z$ là một tạo ảnh của chính lớp của nó, và $\partial z$ nằm trong $C_{n-1}(A)$, nên @eq:exc-connecting cho $\partial [z] = [\partial z]$. Dãy kết thúc bằng $H_0(X, A) \to 0$, vì $C_{-1}(A) = 0$.
+1. Áp dụng @thm:exc-long-exact cho $0 \to C_\bullet(A) \to C_\bullet(X) \to C_\bullet(X, A) \to 0$. Một chu trình tương đối $z$ là một nghịch ảnh của chính lớp của nó, và $\partial z$ nằm trong $C_{n-1}(A)$, nên @eq:exc-connecting cho $\partial [z] = [\partial z]$. Dãy kết thúc bằng $H_0(X, A) \to 0$, vì $C_{-1}(A) = 0$.
 2. Dùng các phức tăng cường của @def:shom-reduced, với $\mathbb{Z}$ ở bậc $-1$ cho cả $A$ và $X$. Ánh xạ tăng cường của $X$ thu hẹp thành ánh xạ tăng cường của $A$, nên phức thương vẫn là $C_\bullet(X, A)$, với $0$ ở bậc $-1$.
 3. Các dãy $0 \to C_n(A) / C_n(B) \to C_n(X) / C_n(B) \to C_n(X) / C_n(A) \to 0$ là khớp, theo định lý đẳng cấu thứ ba.
 4. Đây là ý 2 của @thm:exc-long-exact.

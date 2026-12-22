@@ -10,7 +10,7 @@ Chương 5 mô tả các ước chính trên một xuyến bằng luật nhóm. 
 
 ## Điểm như tích phân
 
-Cho $\Lambda \subset \mathbb{C}$ là một lưới và $X = \mathbb{C}/\Lambda$. Cố định một điểm gốc $p_0 = [z_0]$. Cho $\gamma$ là một đường đi từ $p_0$ đến một điểm $p$. Phép nâng của nó lên $\mathbb{C}$ với điểm đầu $z_0$ có điểm cuối là một $z$ nào đó với $[z] = p$, và $\int_\gamma dz = z - z_0$. Một đường đi khác từ $p_0$ đến $p$ cho một phép nâng có điểm cuối khác, và hai điểm cuối sai khác một phần tử của $\Lambda$. Vậy lớp
+Cho $\Lambda \subset \mathbb{C}$ là một dàn và $X = \mathbb{C}/\Lambda$. Cố định một điểm gốc $p_0 = [z_0]$. Cho $\gamma$ là một đường đi từ $p_0$ đến một điểm $p$. Phép nâng của nó lên $\mathbb{C}$ với điểm đầu $z_0$ có điểm cuối là một $z$ nào đó với $[z] = p$, và $\int_\gamma dz = z - z_0$. Một đường đi khác từ $p_0$ đến $p$ cho một phép nâng có điểm cuối khác, và hai điểm cuối sai khác một phần tử của $\Lambda$. Vậy lớp
 $$ A(p) = \int_{p_0}^p dz \bmod \Lambda $$ {#eq:ajac-torus-map}
 không phụ thuộc vào đường đi, và $A(p) = p - p_0$ trong nhóm $\mathbb{C}/\Lambda$. Với $p_0 = [0]$, ánh xạ $A$ là ánh xạ đồng nhất của $X$.
 
@@ -22,9 +22,9 @@ $$ \sum_i n_i \int_{p_0}^{[a_i]} dz \in \Lambda . $$ {#eq:ajac-torus-abel}
 
 Cho $X$ là một mặt Riemann compact giống $g$, và cho $\omega_1, \dots, \omega_g$ là một cơ sở của $\Omega(X)$ (@thm:hodg-dimension). Với một đường đi $\gamma$, ta lấy vectơ $\big( \int_\gamma \omega_1 , \dots , \int_\gamma \omega_g \big) \in \mathbb{C}^g$. Hai đường đi có cùng hai đầu cho hai vectơ sai khác vectơ của một đường đi kín. Theo @thm:sdf-period-map, vectơ của một đường đi kín chỉ phụ thuộc vào lớp của nó trong $H_1(X, \mathbb{Z}) \cong \mathbb{Z}^{2g}$. Từ đó có ba câu hỏi.
 
-1. Các vectơ của các đường đi kín cần lập thành một lưới trong $\mathbb{C}^g = \mathbb{R}^{2g}$. Các Mục 7.2 đến 7.4 chứng minh điều này.
-2. Một ước bậc $0$ cần là ước chính đúng khi tổng các vectơ tương ứng nằm trong lưới này. Đây là định lý Abel trong Mục 7.5.
-3. Mỗi vectơ trong $\mathbb{C}^g$, modulo lưới, cần là vectơ của một ước bậc $0$. Đây là bài toán nghịch đảo Jacobi, và Mục 7.6 giải nó.
+1. Các vectơ của các đường đi kín cần lập thành một dàn trong $\mathbb{C}^g = \mathbb{R}^{2g}$. Các Mục 7.2 đến 7.4 chứng minh điều này.
+2. Một ước bậc $0$ cần là ước chính đúng khi tổng các vectơ tương ứng nằm trong dàn này. Đây là định lý Abel trong Mục 7.5.
+3. Mỗi vectơ trong $\mathbb{C}^g$, modulo dàn, cần là vectơ của một ước bậc $0$. Đây là bài toán nghịch đảo Jacobi, và Mục 7.6 giải nó.
 
 Khi $g = 0$, không có vi phân chỉnh hình khác không, $\mathbb{C}^0$ là một điểm, và mọi điều kiện đều rỗng. Trên $\mathbb{P}^1$, mỗi ước bậc $0$ là ước chính (@prop:divl-sphere-classes), đúng như câu hỏi thứ hai dự đoán.
 

@@ -52,7 +52,7 @@ Vậy $v$ đơn điệu trên mỗi khoảng mà $r > \lvert c \rvert$, và ở 
 $$ \frac{du}{dv} = \pm \frac{c\,\sqrt{G}}{\varphi\,\sqrt{\varphi^2 - c^2}} . $$ {#eq:geo-clairaut-quadrature}
 Tại một điểm mà $\varphi(v_1) = \lvert c \rvert \ne 0$ và $\varphi'(v_1) \ne 0$ ta có $v' = 0$, và phương trình thứ hai của @eq:geo-equations cho
 $$ v'' = \frac{\varphi\varphi'}{G}\,u'^2 = \frac{c^2\,\varphi'}{\varphi^3\,G} \ne 0 . $$ {#eq:geo-turning}
-Vậy $v$ có một cực tiểu hoặc cực đại chặt tại đó, và đường trắc địa chạm vào vĩ tuyến $r = \lvert c \rvert$ rồi quay lại. Dấu của $v''$ là dấu của $\varphi'$, nên đường trắc địa quay lại về phía phần rộng hơn của mặt.
+Vậy $v$ có một cực tiểu hoặc cực đại ngặt tại đó, và đường trắc địa chạm vào vĩ tuyến $r = \lvert c \rvert$ rồi quay lại. Dấu của $v''$ là dấu của $\varphi'$, nên đường trắc địa quay lại về phía phần rộng hơn của mặt.
 
 ## Mặt xuyến
 

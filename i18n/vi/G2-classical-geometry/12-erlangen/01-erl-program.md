@@ -41,7 +41,7 @@ Nhóm càng lớn thì càng ít bất biến. Bảng dưới đây tập hợp 
 | eliptic | $\mathbb{RP}^2$ | $\mathrm{O}(3) / \{\pm I\}$ | khoảng cách eliptic, góc |
 | hyperbolic | $\mathbf{H}^2$ | $\mathrm{O}^+(2,1)$ | khoảng cách hyperbolic, góc, diện tích |
 
-Ở đây $\mathrm{Sim}(2)$ là nhóm các phép đồng dạng của mặt phẳng. Một bất biến cũng có thể phân biệt các hình học. Trong mỗi mặt phẳng trong ba mặt phẳng metric, tổng các góc của một tam giác là một bất biến, vì các phép đẳng cự giữ góc. Trong $\mathrm{E}^2$ nó bằng $\pi$ với mọi tam giác, trên $S^2$ nó lớn hơn $\pi$ (@thm:sph-girard), và trong $\mathbf{H}^2$ nó nhỏ hơn $\pi$ (@thm:hyb-angle-sum). @fig:erl-three-geometries vẽ ba trường hợp.
+Ở đây $\mathrm{Sim}(2)$ là nhóm các phép đồng dạng của mặt phẳng. Một bất biến cũng có thể phân biệt các hình học. Trong mỗi mặt phẳng trong ba mặt phẳng mêtric, tổng các góc của một tam giác là một bất biến, vì các phép đẳng cự giữ góc. Trong $\mathrm{E}^2$ nó bằng $\pi$ với mọi tam giác, trên $S^2$ nó lớn hơn $\pi$ (@thm:sph-girard), và trong $\mathbf{H}^2$ nó nhỏ hơn $\pi$ (@thm:hyb-angle-sum). @fig:erl-three-geometries vẽ ba trường hợp.
 
 ::: figure fig:erl-three-geometries {fig=g2-erl-three-geometries width=1.0}
 Ba tam giác có độ dài các cạnh $1$, $1$ và $1.2$. Trái: trên mặt cầu đơn vị tổng các góc là $3.70 > \pi$. Giữa: trong mặt phẳng nó là $\pi$. Phải: trong $\mathbf{H}^2$, vẽ trong mô hình Klein của @sec:erl-cayley-klein, nó là $2.72 < \pi$.

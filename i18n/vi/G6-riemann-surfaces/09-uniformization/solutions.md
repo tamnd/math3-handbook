@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:unfm-models
 1. Ánh xạ $z \mapsto e^z$ biến dải lên $H$. Vậy $z \mapsto \frac{e^z - i}{e^z + i}$ là một ánh xạ như vậy.
-2. Một ánh xạ chỉnh hình $\mathbb{C} \setminus \{ 0 \} \to \mathbb{D}$ bị chặn, nên nó có một điểm bất thường bỏ được tại $0$ và thác triển thành một hàm nguyên bị chặn. Vậy nó là hằng.
+2. Một ánh xạ chỉnh hình $\mathbb{C} \setminus \{ 0 \} \to \mathbb{D}$ bị chặn, nên nó có một điểm kỳ dị bỏ được tại $0$ và thác triển thành một hàm nguyên bị chặn. Vậy nó là hằng.
 3. Ánh xạ $z + 1$ không có điểm bất động. Ánh xạ $- 1/z$ cố định đúng các điểm có $z^2 = -1$, và chỉ $i$ nằm trong $H$.
 :::
 
@@ -144,8 +144,8 @@ Vậy $\lambda \leq \lambda_r$ tại $z_0$, và do đó trên $|z| < r$. Cho $r 
 
 ::: solution exr:unfm-algebraic-functions
 1. Cho $\pi \colon M \to X$ và $\Gamma$ như trong @thm:unfm-quotients. Cho $x(t)$ và $y(t)$ là hợp thành của các hàm phân hình $x$ và $y$ trên $X$ với $\pi$. Chúng thỏa mãn $F = 0$, và chúng bất biến vì $\pi \circ g = \pi$ với $g \in \Gamma$.
-2. Với giống $0$ ta có $M = X = \mathbb{P}^1$, nên $x(t)$ và $y(t)$ là các hàm hữu tỉ (@prop:rsurf-sphere-functions). Với giống $1$ ta có $M = \mathbb{C}$ và một lưới $\Gamma$, nên chúng là các hàm eliptic.
-3. Giả sử $x(t)$ khác hằng. Với $t$ nằm ngoài một tập $E$ không có điểm tụ trong $\mathbb{C}$, $(x(t), y(t))$ là một điểm của tập mở $X_0 \subset X$ của @thm:brc-algebraic-function, trên đó $x$ là một tọa độ địa phương. Điều này cho một ánh xạ $\varphi \colon \mathbb{C} \setminus E \to X$. Ánh xạ này chỉnh hình, vì $x \circ \varphi = x(t)$ chỉnh hình ở đó. Cho $t_0 \in E$. Khi $t \to t_0$, $x(t)$ dần tới một điểm $x_0 \in \mathbb{P}^1$. Nghịch ảnh trong $X$ của một đĩa nhỏ quanh $x_0$ là một hợp hữu hạn các đĩa tọa độ rời nhau. Vậy $\varphi$ ánh xạ một đĩa thủng quanh $t_0$ vào một trong các đĩa đó. Trong tọa độ của đĩa đó, $\varphi$ bị chặn, nên điểm bất thường tại $t_0$ bỏ được. Vậy $\varphi$ thác triển thành một ánh xạ chỉnh hình $\mathbb{C} \to X$. Vì $X$ hyperbolic nên $\varphi$ có một phép nâng $\mathbb{C} \to \mathbb{D}$ và là hằng. Khi đó $x(t)$ là hằng, mâu thuẫn với giả thiết. Vậy $x(t)$ là một hằng số $c$. Đa thức $F(c, y)$ khác $0$, vì $F$ bất khả quy có bậc dương theo $y$ và $x - c$ không chia hết nó. Vậy $y(t)$ chỉ có hữu hạn giá trị, và nó là hằng.
+2. Với giống $0$ ta có $M = X = \mathbb{P}^1$, nên $x(t)$ và $y(t)$ là các hàm hữu tỉ (@prop:rsurf-sphere-functions). Với giống $1$ ta có $M = \mathbb{C}$ và một dàn $\Gamma$, nên chúng là các hàm eliptic.
+3. Giả sử $x(t)$ khác hằng. Với $t$ nằm ngoài một tập $E$ không có điểm tụ trong $\mathbb{C}$, $(x(t), y(t))$ là một điểm của tập mở $X_0 \subset X$ của @thm:brc-algebraic-function, trên đó $x$ là một tọa độ địa phương. Điều này cho một ánh xạ $\varphi \colon \mathbb{C} \setminus E \to X$. Ánh xạ này chỉnh hình, vì $x \circ \varphi = x(t)$ chỉnh hình ở đó. Cho $t_0 \in E$. Khi $t \to t_0$, $x(t)$ dần tới một điểm $x_0 \in \mathbb{P}^1$. Nghịch ảnh trong $X$ của một đĩa nhỏ quanh $x_0$ là một hợp hữu hạn các đĩa tọa độ rời nhau. Vậy $\varphi$ ánh xạ một đĩa thủng quanh $t_0$ vào một trong các đĩa đó. Trong tọa độ của đĩa đó, $\varphi$ bị chặn, nên điểm kỳ dị tại $t_0$ bỏ được. Vậy $\varphi$ thác triển thành một ánh xạ chỉnh hình $\mathbb{C} \to X$. Vì $X$ hyperbolic nên $\varphi$ có một phép nâng $\mathbb{C} \to \mathbb{D}$ và là hằng. Khi đó $x(t)$ là hằng, mâu thuẫn với giả thiết. Vậy $x(t)$ là một hằng số $c$. Đa thức $F(c, y)$ khác $0$, vì $F$ bất khả quy có bậc dương theo $y$ và $x - c$ không chia hết nó. Vậy $y(t)$ chỉ có hữu hạn giá trị, và nó là hằng.
 :::
 
 ::: solution exr:unfm-compute

@@ -80,7 +80,7 @@ Cho một nhóm $G$ tác động lên một không gian $Y$ bằng một tác đ
 :::
 
 ::: proof
-1. Ánh xạ $q$ liên tục và mở (@prop:spq-orbit-open). Cho $y \in Y$, cho $V$ như trong @def:covr-action, và cho $U = q(V)$, một tập mở. Tạo ảnh $q^{-1}(U)$ của nó là hợp của các tập $g V$, các tập này mở và đôi một rời nhau. Ánh xạ $q$ liên tục và mở trên $g V$, và nó ánh xạ $g V$ lên $U$. Nó đơn ánh trên $g V$: nếu $q(g v) = q(g v')$ với $v, v' \in V$, thì $g v' = h g v$ với một $h \in G$ nào đó, nên $g v'$ nằm trong $g V \cap h g V$, và do đó $h g = g$ và $v = v'$. Vậy $q$ ánh xạ mỗi $g V$ đồng phôi lên $U$, và $U$ được phủ đều.
+1. Ánh xạ $q$ liên tục và mở (@prop:spq-orbit-open). Cho $y \in Y$, cho $V$ như trong @def:covr-action, và cho $U = q(V)$, một tập mở. Nghịch ảnh $q^{-1}(U)$ của nó là hợp của các tập $g V$, các tập này mở và đôi một rời nhau. Ánh xạ $q$ liên tục và mở trên $g V$, và nó ánh xạ $g V$ lên $U$. Nó đơn ánh trên $g V$: nếu $q(g v) = q(g v')$ với $v, v' \in V$, thì $g v' = h g v$ với một $h \in G$ nào đó, nên $g v'$ nằm trong $g V \cap h g V$, và do đó $h g = g$ và $v = v'$. Vậy $q$ ánh xạ mỗi $g V$ đồng phôi lên $U$, và $U$ được phủ đều.
 
 Mỗi $g \in G$ là một phép đồng phôi của $Y$ với $q \circ g = q$, nên là một phép biến đổi phủ. Các thớ của $q$ là các quỹ đạo, nên $G$ tác động bắc cầu lên mỗi thớ, và $q$ chuẩn tắc. Cho $Y$ liên thông đường và cho $\varphi$ là một phép biến đổi phủ. Cố định $y_0 \in Y$. Khi đó $\varphi(y_0)$ nằm trong quỹ đạo của $y_0$, nên $\varphi(y_0) = g y_0$ với một $g$ nào đó. Các phép biến đổi phủ $\varphi$ và $g$ trùng nhau tại $y_0$, nên $\varphi = g$. Tác động là tự do, nên các phần tử khác nhau của $G$ cho các phép biến đổi phủ khác nhau, và $G = \operatorname{Deck}(Y)$.
 

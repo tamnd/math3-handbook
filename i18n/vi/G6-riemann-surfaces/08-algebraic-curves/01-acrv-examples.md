@@ -17,7 +17,7 @@ có cực điểm cấp nhiều nhất $6$ tại $0$ và không có cực điể
 ::: example ex:acrv-genus-two (Một mặt giống 2)
 Cho $X$ là mặt compact của $y^2 = x^5 - 1$, với bản đồ thứ hai $v^2 = u - u^6$ của @eq:rsurf-second-chart, trong đó $u = 1/x$ và $v = y/x^3$. Tại $\infty$, các hàm $x$ và $y$ có cực điểm cấp $2$ và $5$. Mười hàm
 $$ 1, \ x, \ x^2, \ y, \ x^3, \ xy, \ x^4, \ x^2 y, \ x^5, \ y^2 $$ {#eq:acrv-ten}
-nằm trong $L(10 \infty)$, không gian có số chiều $9$ theo @prop:divl-hyperelliptic-basis. Lại có một hệ thức tuyến tính, đó là $y^2 - x^5 + 1 = 0$. Bao đóng xạ ảnh của đường cong trong $\mathbb{P}^2$ kỳ dị tại điểm vô cùng của nó. Nhưng $(1 : x : x^2 : y)$ nhúng $X$ vào $\mathbb{P}^3$ (@ex:divl-genus-two-map).
+nằm trong $L(10 \infty)$, không gian có số chiều $9$ theo @prop:divl-hyperelliptic-basis. Lại có một hệ thức tuyến tính, đó là $y^2 - x^5 + 1 = 0$. Bao đóng xạ ảnh của đường cong trong $\mathbb{P}^2$ kỳ dị tại điểm ở vô cực của nó. Nhưng $(1 : x : x^2 : y)$ nhúng $X$ vào $\mathbb{P}^3$ (@ex:divl-genus-two-map).
 :::
 
 ::: example ex:acrv-klein (Đường bậc bốn Klein)

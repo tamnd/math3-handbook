@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Mặt cầu, mặt xuyến, mặt phẳng xạ ảnh và nhóm các phép quay đều cần nhiều hơn một bản đồ. Nơi hai bản đồ chồng lên nhau, ánh xạ chuyển $\varphi_\beta \circ \varphi_\alpha^{-1}$ so sánh chúng. Với hai bản đồ chiếu nổi của $S^2$, nó là phép nghịch đảo $\mathbf{u} \mapsto \mathbf{u}/\lVert \mathbf{u} \rVert^2$, với định thức Jacobi $-1/\lVert \mathbf{u} \rVert^4$ (@prop:smf-stereographic-transition).
-- Hai bản đồ tương thích trơn khi cả hai ánh xạ chuyển đều trơn. Một tập bản đồ trơn là một họ các bản đồ tương thích phủ một đa tạp tôpô. Mỗi tập bản đồ trơn nằm trong đúng một tập bản đồ cực đại (@thm:smf-maximal-atlas), và một đa tạp trơn là một đa tạp tôpô cùng với một tập bản đồ cực đại, gọi là cấu trúc trơn của nó (@def:smf-smooth-manifold).
+- Hai bản đồ tương thích trơn khi cả hai ánh xạ chuyển đều trơn. Một tập bản đồ trơn là một họ các bản đồ tương thích phủ một đa tạp tôpô. Mỗi tập bản đồ trơn nằm trong đúng một tập bản đồ tối đại (@thm:smf-maximal-atlas), và một đa tạp trơn là một đa tạp tôpô cùng với một tập bản đồ tối đại, gọi là cấu trúc trơn của nó (@def:smf-smooth-manifold).
 - Bản đồ $t \mapsto t^3$ của $\mathbb{R}$ không tương thích với ánh xạ đồng nhất, nên nó cho một cấu trúc trơn thứ hai (@prop:smf-cube-root). Đường thẳng có hai gốc thỏa mọi điều kiện trừ tính Hausdorff (@prop:smf-two-origins).
 - Bổ đề bản đồ cho đa tạp trơn dựng một đa tạp từ một tập hợp và các ánh xạ có ảnh mở, các ánh xạ chuyển trơn, một phủ đếm được và một điều kiện tách (@thm:smf-chart-lemma).
 - Các tập con mở, như $\mathrm{GL}_n(\mathbb{R})$, đồ thị của các ánh xạ trơn và tích của các đa tạp đều là đa tạp. Mặt cầu $S^n$ có hai bản đồ chiếu nổi và $2n + 2$ bản đồ đồ thị, và chúng cho cùng một cấu trúc trơn (@thm:smf-sphere).

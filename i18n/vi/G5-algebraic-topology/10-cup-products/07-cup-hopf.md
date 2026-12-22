@@ -40,7 +40,7 @@ $$ h \colon S^3 \to \mathbb{C}P^1 , \qquad h(z_1, z_2) = [z_1 : z_2] . $$ {#eq:c
 Thớ của $h$ trên một điểm là đường tròn $\{ (\lambda z_1, \lambda z_2) : |\lambda| = 1 \}$. Hai thớ bất kỳ là hai đường tròn móc vào nhau trong $S^3$, như @fig:cup-hopf-linking cho thấy sau một phép chiếu nổi xuống $\mathbb{R}^3$.
 
 ::: figure fig:cup-hopf-linking {fig=g5-cup-hopf-linking width=0.85}
-Các thớ của $h \colon S^3 \to S^2$, vẽ trong $\mathbb{R}^3$ bằng phép chiếu nổi từ một điểm của $S^3$. Mỗi thớ là một đường tròn, thớ đi qua điểm ở vô cùng là trục thẳng đứng, và hai thớ bất kỳ móc vào nhau một lần.
+Các thớ của $h \colon S^3 \to S^2$, vẽ trong $\mathbb{R}^3$ bằng phép chiếu nổi từ một điểm của $S^3$. Mỗi thớ là một đường tròn, thớ đi qua điểm ở vô cực là trục thẳng đứng, và hai thớ bất kỳ móc vào nhau một lần.
 :::
 
 ::: theorem thm:cup-hopf-map (Ánh xạ Hopf)
@@ -51,7 +51,7 @@ Không gian $C_h$ là $\mathbb{C}P^2$, và $H(h) = \pm 1$. Vậy $h$ không đ�
 Theo phần 2 của @prop:cw-projective, $\mathbb{C}P^2$ là $\mathbb{C}P^1$ với một ô $4$ chiều được dán bằng ánh xạ thương $S^3 \to \mathbb{C}P^1$, chính là $h$. Ánh xạ đặc trưng của nó gửi $w \in D^4 \subseteq \mathbb{C}^2$ tới $[w_1 : w_2 : \sqrt{1 - |w|^2}]$. Vậy $C_h = \mathbb{C}P^2$. Theo @thm:cup-projective, $\alpha \smile \alpha$ sinh ra $H^4(\mathbb{C}P^2)$ với phần tử sinh $\alpha$ của $H^2$. Vậy $H(h) = \pm 1$, và $h$ không đồng luân không theo @prop:cup-hopf-basic.
 :::
 
-Mỗi ánh xạ $S^3 \to S^2$ cảm sinh $0$ trên mọi nhóm $\tilde{H}_k$, nên đồng điều không thể phát hiện ra $h$. Bất biến ban đầu của Hopf là số móc nối của các tạo ảnh của hai điểm, và số này bằng $1$ với $h$ (@exr:cup-hopf1931).
+Mỗi ánh xạ $S^3 \to S^2$ cảm sinh $0$ trên mọi nhóm $\tilde{H}_k$, nên đồng điều không thể phát hiện ra $h$. Bất biến ban đầu của Hopf là số móc nối của các nghịch ảnh của hai điểm, và số này bằng $1$ với $h$ (@exr:cup-hopf1931).
 
 ## Định lý Adams
 

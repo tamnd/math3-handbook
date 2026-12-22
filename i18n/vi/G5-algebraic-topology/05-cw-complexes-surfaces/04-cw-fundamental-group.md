@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chương 3 đã tìm ra nhóm của một đồ thị (@thm:svk-graph-free), tác động của việc dán các đĩa (@thm:svk-attach-cell), và sự kiện rằng các ô có số chiều từ $3$ trở lên không thay đổi gì (@prop:svk-higher-cells). Với một phức CW, ba kết quả này khớp vào nhau. Nhóm chỉ phụ thuộc vào khung $2$ chiều, và các ô cho một phép trình bày: một phần tử sinh cho mỗi cạnh nằm ngoài một cây cực đại, và một quan hệ cho mỗi ô $2$ chiều.
+Chương 3 đã tìm ra nhóm của một đồ thị (@thm:svk-graph-free), tác động của việc dán các đĩa (@thm:svk-attach-cell), và sự kiện rằng các ô có số chiều từ $3$ trở lên không thay đổi gì (@prop:svk-higher-cells). Với một phức CW, ba kết quả này khớp vào nhau. Nhóm chỉ phụ thuộc vào khung $2$ chiều, và các ô cho một phép trình bày: một phần tử sinh cho mỗi cạnh nằm ngoài một cây tối đại, và một quan hệ cho mỗi ô $2$ chiều.
 
 ## Các phức liên thông
 
@@ -23,7 +23,7 @@ Một không gian liên thông đường thì liên thông, nên 2 suy ra 1.
 
 Giả sử có 3. Ta chứng tỏ rằng mỗi điểm $x$ của $X$ được nối với một ô $0$ chiều bởi một đường, bằng quy nạp theo số chiều $n$ của ô mở chứa $x$. Với $n = 0$ thì không có gì phải chứng minh. Với $n \ge 1$, viết $x = \Phi_\alpha(y)$. Một đoạn thẳng trong $D^n$ nối $y$ với một điểm $z$ của $S^{n-1}$, nên $\Phi_\alpha$ gửi nó tới một đường từ $x$ tới $\varphi_\alpha(z)$. Điểm $\varphi_\alpha(z)$ nằm trong một ô có số chiều thấp hơn. Vì $X^1$ liên thông, hai ô $0$ chiều bất kỳ được nối với nhau bởi một đường trong $X^1$. Vậy 3 suy ra 2.
 
-Giả sử có 1. Đồ thị $X^1$ là hợp rời của các thành phần của nó, là các đồ thị con vừa mở vừa đóng (@sec:svk-graphs). Với mỗi thành phần $c$, ta dựng các tập vừa mở vừa đóng $X^n_c \subseteq X^n$, rời nhau với các $c$ khác nhau, có hợp là $X^n$ và có $X^n_c \cap X^{n-1} = X^{n-1}_c$. Đặt $X^1_c = c$. Với $n \ge 2$, mặt cầu $S^{n-1}$ liên thông, nên ảnh của mỗi ánh xạ dán $\varphi_\alpha$ nằm trong một trong các tập vừa mở vừa đóng $X^{n-1}_c$. Đặt $X^n_c$ là $X^{n-1}_c$ cùng với các ô mở $n$ chiều được dán vào nó. Tạo ảnh của nó trong $X^{n-1}$ là $X^{n-1}_c$, và nghịch ảnh của nó trong mỗi quả cầu $D^n_\alpha$ là cả quả cầu hoặc là rỗng. Vậy theo phần 3 của @lem:cw-attach, $X^n_c$ là đóng, và phần bù của nó, tức hợp của các tập $X^n_{c'}$ khác, cũng vậy. Đặt $X_c$ là hợp của các tập $X^n_c$. Theo điều kiện 3 của @def:cw-complex, $X_c$ và phần bù của nó đóng trong $X$. Vì $X$ liên thông nên chỉ có một thành phần $c$, đó chính là 3.
+Giả sử có 1. Đồ thị $X^1$ là hợp rời của các thành phần của nó, là các đồ thị con vừa mở vừa đóng (@sec:svk-graphs). Với mỗi thành phần $c$, ta dựng các tập vừa mở vừa đóng $X^n_c \subseteq X^n$, rời nhau với các $c$ khác nhau, có hợp là $X^n$ và có $X^n_c \cap X^{n-1} = X^{n-1}_c$. Đặt $X^1_c = c$. Với $n \ge 2$, mặt cầu $S^{n-1}$ liên thông, nên ảnh của mỗi ánh xạ dán $\varphi_\alpha$ nằm trong một trong các tập vừa mở vừa đóng $X^{n-1}_c$. Đặt $X^n_c$ là $X^{n-1}_c$ cùng với các ô mở $n$ chiều được dán vào nó. Nghịch ảnh của nó trong $X^{n-1}$ là $X^{n-1}_c$, và nghịch ảnh của nó trong mỗi quả cầu $D^n_\alpha$ là cả quả cầu hoặc là rỗng. Vậy theo phần 3 của @lem:cw-attach, $X^n_c$ là đóng, và phần bù của nó, tức hợp của các tập $X^n_{c'}$ khác, cũng vậy. Đặt $X_c$ là hợp của các tập $X^n_c$. Theo điều kiện 3 của @def:cw-complex, $X_c$ và phần bù của nó đóng trong $X$. Vì $X$ liên thông nên chỉ có một thành phần $c$, đó chính là 3.
 :::
 
 ## Khung 2 chiều
@@ -42,7 +42,7 @@ Tính compact của các vòng và các phép đồng luân là điểm mấu ch
 
 ## Một phép trình bày từ các ô
 
-Cho $X$ là một phức CW liên thông, và cho $T$ là một cây cực đại của đồ thị $X^1$ (@lem:svk-maximal-tree). Cố định một ô $0$ chiều $x_0$. Với một đỉnh $v$, cho $p_v$ là một đường trong $T$ từ $x_0$ tới $v$. Với một cạnh $e$ từ $v$ tới $w$, vòng $\gamma_e = p_v \cdot e \cdot \bar{p}_w$ là vòng của @thm:svk-graph-free. Với một ô $2$ chiều $\beta$, chọn một đường $h_\beta$ trong $X^1$ từ $x_0$ tới $\varphi_\beta(1)$. Lớp của $h_\beta \cdot \varphi_\beta \cdot \bar{h}_\beta$ trong $\pi_1(X^1, x_0)$ là một từ $r_\beta$ theo các lớp $[\gamma_e]$, với các cạnh $e$ nằm ngoài $T$.
+Cho $X$ là một phức CW liên thông, và cho $T$ là một cây tối đại của đồ thị $X^1$ (@lem:svk-maximal-tree). Cố định một ô $0$ chiều $x_0$. Với một đỉnh $v$, cho $p_v$ là một đường trong $T$ từ $x_0$ tới $v$. Với một cạnh $e$ từ $v$ tới $w$, vòng $\gamma_e = p_v \cdot e \cdot \bar{p}_w$ là vòng của @thm:svk-graph-free. Với một ô $2$ chiều $\beta$, chọn một đường $h_\beta$ trong $X^1$ từ $x_0$ tới $\varphi_\beta(1)$. Lớp của $h_\beta \cdot \varphi_\beta \cdot \bar{h}_\beta$ trong $\pi_1(X^1, x_0)$ là một từ $r_\beta$ theo các lớp $[\gamma_e]$, với các cạnh $e$ nằm ngoài $T$.
 
 ::: proposition prop:cw-presentation (Một phép trình bày từ các ô)
 Với các ký hiệu này, $\pi_1(X, x_0)$ có phép trình bày với một phần tử sinh cho mỗi cạnh $e$ nằm ngoài $T$ và một quan hệ $r_\beta$ cho mỗi ô $2$ chiều $\beta$.
@@ -71,7 +71,7 @@ Ba quan hệ đầu cho $h_{01} = 1$, $h_{11} = h_{10}$ và $u_{11} = u_{01}$. V
 Một phức CW có số chiều không quá $1$ là một đồ thị. Tính chất mở rộng đồng luân của @thm:cw-hep giờ đây bao gồm cả các đồ thị vô hạn. Mệnh đề tiếp theo cũng dùng @exr:svk-tree-contractible đã được giải của Chương 3: mỗi cây đều co rút được.
 
 ::: proposition prop:cw-graph-bouquet (Sai khác đồng luân, một đồ thị là một bó đường tròn)
-Cho $X$ là một phức CW liên thông có số chiều không quá $1$, và cho $T$ là một cây cực đại. Khi đó $X$ có kiểu đồng luân của bó đường tròn được đánh chỉ số bởi các cạnh nằm ngoài $T$ (@def:svk-bouquet).
+Cho $X$ là một phức CW liên thông có số chiều không quá $1$, và cho $T$ là một cây tối đại. Khi đó $X$ có kiểu đồng luân của bó đường tròn được đánh chỉ số bởi các cạnh nằm ngoài $T$ (@def:svk-bouquet).
 :::
 
 ::: proof

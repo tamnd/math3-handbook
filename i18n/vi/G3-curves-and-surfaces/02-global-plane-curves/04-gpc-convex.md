@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một đường elip luôn uốn về cùng một phía. Một đường cong hình quả thận uốn sang trái trên phần lớn độ dài của nó nhưng uốn sang phải ở chỗ lõm. Mục này chứng minh rằng dấu của $\kappa_s$ cho biết một đường cong đóng đơn thuộc loại nào trong hai loại đó. Sau đó mục này cộng độ cong tuyệt đối dọc theo một đường cong đóng. Trong mặt phẳng tổng này ít nhất là $2\pi$, và định lý Fenchel chứng minh cùng chặn đó cho các đường cong đóng trong không gian.
+Một đường elip luôn uốn về cùng một phía. Một đường cong hình quả thận uốn sang trái trên phần lớn độ dài của nó nhưng uốn sang phải ở chỗ lõm. Mục này chứng minh rằng dấu của $\kappa_s$ cho biết một đường cong đóng đơn thuộc loại nào trong hai loại đó. Sau đó mục này cộng độ cong tuyệt đối dọc theo một đường cong đóng. Trong mặt phẳng tổng này ít nhất là $2\pi$, và định lý Fenchel chứng minh cùng cận đó cho các đường cong đóng trong không gian.
 
 ## Đường cong lồi
 
@@ -60,7 +60,7 @@ Theo @eq:gpc-index-integral, $2\pi\lvert n \rvert = \lvert \int_0^L \kappa_s\,ds
 
 ## Chỉ đồ tiếp tuyến và định lý Fenchel
 
-Với một đường cong trong không gian, độ cong không có dấu và chỉ số quay không có nghĩa. Độ cong toàn phần vẫn có nghĩa, và chặn $2\pi$ của nó vẫn đúng. Chứng minh xem vectơ tiếp tuyến đơn vị như một đường cong trên mặt cầu.
+Với một đường cong trong không gian, độ cong không có dấu và chỉ số quay không có nghĩa. Độ cong toàn phần vẫn có nghĩa, và cận $2\pi$ của nó vẫn đúng. Chứng minh xem vectơ tiếp tuyến đơn vị như một đường cong trên mặt cầu.
 
 ::: definition def:gpc-tangent-indicatrix (Chỉ đồ tiếp tuyến)
 **Chỉ đồ tiếp tuyến** của một đường cong tốc độ đơn vị $\boldsymbol{\beta}$ trong $\mathbb{R}^3$ là đường cong $\mathbf{T} = \boldsymbol{\beta}'$ trên mặt cầu đơn vị $S^2$. @fig:gpc-indicatrix cho một ví dụ.
@@ -99,7 +99,7 @@ Một đường cong đóng chính quy thuộc lớp $C^2$ trong $\mathbb{R}^3$ 
 Cho $\boldsymbol{\beta}$ có tốc độ đơn vị và độ dài $L$. Vì $\boldsymbol{\beta}$ đóng, $\int_0^L \mathbf{T}\,ds = \boldsymbol{\beta}(L) - \boldsymbol{\beta}(0) = \mathbf{0}$. Giả sử độ cong toàn phần, tức độ dài của chỉ đồ, nhỏ hơn $2\pi$. Theo @lem:gpc-hemisphere có một vectơ đơn vị $\mathbf{m}$ với $\mathbf{T} \cdot \mathbf{m} > 0$ ở mọi nơi. Khi đó $\int_0^L \mathbf{T} \cdot \mathbf{m}\,ds > 0$, mâu thuẫn với $\int_0^L \mathbf{T}\,ds = \mathbf{0}$. Khẳng định thứ hai là @cor:gpc-plane-total.
 :::
 
-Fenchel chứng minh nhiều hơn: độ cong toàn phần đúng bằng $2\pi$ chỉ với các đường cong lồi phẳng [@fenchel1929]. Ta không chứng minh phần này. Hai mươi năm sau, Fáry và Milnor tìm ra chặn tiếp theo, cho các nút. Một đường cong đóng trong không gian không tự cắt là bị thắt nút nếu không có phép biến dạng nào qua các đường cong như vậy đưa nó về một đường tròn. Một phát biểu chính xác cần ngôn ngữ của tôpô.
+Fenchel chứng minh nhiều hơn: độ cong toàn phần đúng bằng $2\pi$ chỉ với các đường cong lồi phẳng [@fenchel1929]. Ta không chứng minh phần này. Hai mươi năm sau, Fáry và Milnor tìm ra cận tiếp theo, cho các nút. Một đường cong đóng trong không gian không tự cắt là bị thắt nút nếu không có phép biến dạng nào qua các đường cong như vậy đưa nó về một đường tròn. Một phát biểu chính xác cần ngôn ngữ của tôpô.
 
 ::: theorem thm:gpc-fary-milnor (Fáry-Milnor)
 Một đường cong đóng bị thắt nút trong $\mathbb{R}^3$ có độ cong toàn phần lớn hơn $4\pi$ [@fary1949; @milnor1950].

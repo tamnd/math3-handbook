@@ -90,7 +90,7 @@ Tính paracompact trong @thm:metz-smirnov là cần thiết. Cho $L = [0, \omega
 ::: proof
 Cho $p < q$ trong $L$. Nếu có một $r$ nằm giữa chúng thì các tia dưới $r$ và trên $r$ tách $p$ và $q$; nếu không, các tia dưới $q$ và trên $p$ tách chúng. Vậy $L$ là Hausdorff. Mỗi điểm nằm trong tập mở gồm các điểm dưới một điểm $(\alpha + 1, 0)$ nào đó, và @exr:metz-long-line chỉ ra rằng tập này đồng phôi với $[0, 1)$. Vậy $L$ khả mêtric địa phương.
 
-Tập $S$ các điểm $(\alpha, 0)$ là đóng: phần bù của nó là hợp của các khoảng mở giữa $(\alpha, 0)$ và $(\alpha + 1, 0)$. Với tôpô không gian con, $S$ đồng phôi với $[0, \omega_1)$, qua ánh xạ $(\alpha, 0) \mapsto \alpha$. Không gian $[0, \omega_1)$ không khả mêtric (Mục 1), nên $S$ không khả mêtric, và $L$ cũng vậy. Theo @thm:metz-smirnov, $L$ không paracompact.
+Tập $S$ các điểm $(\alpha, 0)$ là đóng: phần bù của nó là hợp của các khoảng mở giữa $(\alpha, 0)$ và $(\alpha + 1, 0)$. Với tôpô con, $S$ đồng phôi với $[0, \omega_1)$, qua ánh xạ $(\alpha, 0) \mapsto \alpha$. Không gian $[0, \omega_1)$ không khả mêtric (Mục 1), nên $S$ không khả mêtric, và $L$ cũng vậy. Theo @thm:metz-smirnov, $L$ không paracompact.
 :::
 
 Cùng lập luận đó cho thấy $[0, \omega_1)$ không paracompact. Mỗi khoảng $[0, \alpha]$ với $\alpha$ đếm được là mở, compact và Hausdorff. Nó đếm được và thỏa tiên đề đếm được thứ nhất (@exr:sax-well-ordered-1c), nên các cơ sở lân cận của các điểm của nó gộp lại thành một cơ sở đếm được, và nó khả mêtric theo @exr:metz-compact. Vậy $[0, \omega_1)$ khả mêtric địa phương và không khả mêtric. Đường thẳng dài là ví dụ chuẩn về một không gian trông giống một khoảng của $\mathbb{R}$ gần mỗi điểm mà vẫn không khả mêtric. Tiên đề đếm được thứ hai trong định nghĩa đa tạp (@def:ury-manifold) loại nó ra.

@@ -47,7 +47,7 @@ Cho $X = \{ x_1, x_2, \dots \}$. Mỗi điểm là đóng, vì $X$ là một kh�
 ::: lean prop:cplt-countable-lch
 :::
 
-Vậy $\mathbb{Q}$, vốn không có điểm cô lập, không compact địa phương, và nhóm $\mathbb{Q}/\mathbb{Z}$ với tôpô không gian con của đường tròn không compact địa phương. Không gian $\mathbb{Q}$ cũng không phải là không gian Baire: chứng minh trên áp dụng nguyên văn cho nó.
+Vậy $\mathbb{Q}$, vốn không có điểm cô lập, không compact địa phương, và nhóm $\mathbb{Q}/\mathbb{Z}$ với tôpô con của đường tròn không compact địa phương. Không gian $\mathbb{Q}$ cũng không phải là không gian Baire: chứng minh trên áp dụng nguyên văn cho nó.
 
 ::: check chk:cplt-baire
 1. Không gian $[0, \omega_1)$ có phải là một không gian Baire không? (Mỗi khoảng $[0, \alpha]$ với $\alpha < \omega_1$ là compact và mở.)

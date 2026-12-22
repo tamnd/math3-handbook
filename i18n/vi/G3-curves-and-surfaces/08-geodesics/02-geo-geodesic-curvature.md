@@ -40,7 +40,7 @@ Với khẳng định cuối, công thức thứ hai cho $\kappa_g = \langle D\b
 
 Vậy vectơ độ cong $\kappa\,\mathbf{n}$ của một đường cong trên $S$ có một phần cắt ngang mặt và một phần nằm dọc theo mặt. Phần thứ nhất như nhau cho mọi đường cong có cùng tiếp tuyến, theo @thm:gmap-meusnier. Phần thứ hai là sự rẽ mà một con bọ trên mặt cảm nhận được, và chỉ phần thứ hai là nội tại.
 
-Trên mặt cầu đơn vị với pháp tuyến ngoài $\mathbf{N}(\mathbf{p}) = \mathbf{p}$, mọi đường cong có $k_n = -1$ theo @eq:gmap-kn-second, vì $d\mathbf{N}_{\mathbf{p}}$ là ánh xạ đồng nhất. Vĩ tuyến $v = v_0$ có bán kính $\cos v_0$ và do đó $\kappa = 1/\cos v_0$. Theo @eq:geo-split, $\kappa_g^2 = \kappa^2 - 1 = \tan^2 v_0$. Độ cong trắc địa bằng $0$ trên xích đạo và lớn ở gần cực, nơi đường tròn nhỏ và rẽ nhanh khi nhìn từ mặt cầu.
+Trên mặt cầu đơn vị với pháp tuyến hướng ra ngoài $\mathbf{N}(\mathbf{p}) = \mathbf{p}$, mọi đường cong có $k_n = -1$ theo @eq:gmap-kn-second, vì $d\mathbf{N}_{\mathbf{p}}$ là ánh xạ đồng nhất. Vĩ tuyến $v = v_0$ có bán kính $\cos v_0$ và do đó $\kappa = 1/\cos v_0$. Theo @eq:geo-split, $\kappa_g^2 = \kappa^2 - 1 = \tan^2 v_0$. Độ cong trắc địa bằng $0$ trên xích đạo và lớn ở gần cực, nơi đường tròn nhỏ và rẽ nhanh khi nhìn từ mặt cầu.
 
 ## Công thức Liouville
 
@@ -70,7 +70,7 @@ Chương 9 chứng minh cùng công thức này trong mọi bản đồ dương,
 
 Công thức một lần nữa cho thấy $\kappa_g$ là nội tại. Trên các đường tọa độ của bản đồ nó có dạng ngắn gọn. Một đường $u$, với $v$ không đổi và tốc độ $u' = 1/\sqrt{E}$, có $\theta = 0$, và một đường $v$ có $\theta = \pi/2$ và $v' = 1/\sqrt{G}$. Vậy
 $$ \kappa_g(u\text{-đường}) = -\frac{E_v}{2E\sqrt{G}} , \qquad \kappa_g(v\text{-đường}) = \frac{G_u}{2G\sqrt{E}} . $$ {#eq:geo-kg-lines}
-Trên một [[surface-of-revolution|mặt tròn xoay]] $\mathbf{x}(u, v) = (\varphi(v)\cos u, \varphi(v)\sin u, \psi(v))$ với $\varphi > 0$, ta có $E = \varphi^2$, $F = 0$ và $G = \varphi'^2 + \psi'^2$. Các kinh tuyến, tức là các đường $v$, có $\kappa_g = 0$ vì $G_u = 0$. Các vĩ tuyến, tức là các đường $u$, có $\kappa_g = -\varphi'/(\varphi\sqrt{G})$. Trên mặt cầu của @ex:geo-transport-latitude, $\varphi = \cos v$ và $G = 1$, nên $\kappa_g = \tan v$ với pháp tuyến bản đồ, ở đây là pháp tuyến ngoài. Một vĩ tuyến có $\kappa_g = 0$ đúng tại nơi $\varphi' = 0$, ở chỗ rộng nhất hoặc hẹp nhất của mặt.
+Trên một [[surface-of-revolution|mặt tròn xoay]] $\mathbf{x}(u, v) = (\varphi(v)\cos u, \varphi(v)\sin u, \psi(v))$ với $\varphi > 0$, ta có $E = \varphi^2$, $F = 0$ và $G = \varphi'^2 + \psi'^2$. Các kinh tuyến, tức là các đường $v$, có $\kappa_g = 0$ vì $G_u = 0$. Các vĩ tuyến, tức là các đường $u$, có $\kappa_g = -\varphi'/(\varphi\sqrt{G})$. Trên mặt cầu của @ex:geo-transport-latitude, $\varphi = \cos v$ và $G = 1$, nên $\kappa_g = \tan v$ với pháp tuyến bản đồ, ở đây là pháp tuyến hướng ra ngoài. Một vĩ tuyến có $\kappa_g = 0$ đúng tại nơi $\varphi' = 0$, ở chỗ rộng nhất hoặc hẹp nhất của mặt.
 
 ::: check chk:geo-geodesic-curvature
 1. Tìm $k_n$ và $\kappa_g$ của một đường tròn bán kính $r$ trong mặt phẳng $z = 0$, với pháp tuyến $(0, 0, 1)$.

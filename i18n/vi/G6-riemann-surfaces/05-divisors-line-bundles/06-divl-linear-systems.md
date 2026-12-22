@@ -47,10 +47,10 @@ Nếu $p$ là một điểm cơ sở của $|D|$ thì $L(D - p) = L(D)$ và $\va
 
 ## Các ví dụ
 
-::: example ex:divl-rational-normal-curve (Các đường cong chuẩn tắc hữu tỉ)
+::: example ex:divl-rational-normal-curve (Các đường cong hữu tỉ chuẩn tắc)
 Trên $\mathbb{P}^1$, cơ sở $1, z, \dots, z^n$ của $L(n \infty)$ với $n \geq 1$ cho
 $$ \varphi(z) = (1 : z : z^2 : \dots : z^n) , \qquad \varphi(\infty) = (0 : \dots : 0 : 1) , $$ {#eq:divl-rational-normal-curve}
-vì gần $\infty$ ánh xạ có dạng $(w^n : \dots : w : 1)$ với $w = 1/z$. Thương của hai tọa độ đầu là $z$, và thương của hai tọa độ cuối tại $\infty$ là $w$. Vậy $\varphi$ là một phép nhúng. Ảnh là *đường cong chuẩn tắc hữu tỉ* bậc $n$: một siêu phẳng cắt nó tại $n$ không điểm của một đa thức bậc không quá $n$, trong đó các không điểm bị thiếu nằm tại $\infty$. Với $n = 2$, đó là đường cônic $X_0 X_2 = X_1^2$, và với $n = 3$, đó là *đường bậc ba xoắn* trong $\mathbb{P}^3$ (@fig:divl-twisted-cubic).
+vì gần $\infty$ ánh xạ có dạng $(w^n : \dots : w : 1)$ với $w = 1/z$. Thương của hai tọa độ đầu là $z$, và thương của hai tọa độ cuối tại $\infty$ là $w$. Vậy $\varphi$ là một phép nhúng. Ảnh là *đường cong hữu tỉ chuẩn tắc* bậc $n$: một siêu phẳng cắt nó tại $n$ không điểm của một đa thức bậc không quá $n$, trong đó các không điểm bị thiếu nằm tại $\infty$. Với $n = 2$, đó là đường cônic $X_0 X_2 = X_1^2$, và với $n = 3$, đó là *đường bậc ba xoắn* trong $\mathbb{P}^3$ (@fig:divl-twisted-cubic).
 :::
 
 ::: figure fig:divl-twisted-cubic {fig=g6-divl-twisted-cubic width=0.62}
@@ -86,7 +86,7 @@ $$ \varphi(z) = \Big( \frac{\wp}{\wp'} : 1 : \frac{1}{\wp'} \Big) , \qquad \frac
 Ở đây các siêu phẳng là các đường thẳng. Theo phần 3 của @thm:divl-linear-system-map, đường thẳng $\alpha X + \beta Y + \gamma Z = 0$ cắt $E$ tại ba điểm của một ước hữu hiệu $[a] + [b] + [c] \sim 3 [0]$, các điểm có thể lặp lại. Theo @prop:divl-torus-classes, điều này nghĩa là $a + b + c = 0$. Vậy ba điểm của $E$ nằm trên một đường thẳng khi và chỉ khi tổng của chúng trên xuyến bằng $0$ (@fig:divl-cubic). Đây là phép dựng bằng dây cung cho luật nhóm trong N5, giờ được đọc ra từ một hệ tuyến tính. Một đường thẳng qua $(0 : 1 : 0)$ khác $Z = 0$ là đường thẳng đứng, và đó là trường hợp $c = 0$, $b = -a$. Đường thẳng $Z = 0$ là trường hợp $a = b = c = 0$.
 
 ::: figure fig:divl-cubic {fig=g6-divl-cubic width=0.62}
-Các điểm thực của đường bậc ba $y^2 = 4x^3 - 4x$ trong bản đồ $Z = 1$. Đường liền cắt nó tại ảnh của ba điểm $a$, $b$, $c$ của xuyến với $a + b + c = 0$. Đường thẳng đứng nét đứt cắt nó tại ảnh của $c$ và $-c$, và tại điểm $(0 : 1 : 0)$ ở vô cùng, là ảnh của $0$.
+Các điểm thực của đường bậc ba $y^2 = 4x^3 - 4x$ trong bản đồ $Z = 1$. Đường liền cắt nó tại ảnh của ba điểm $a$, $b$, $c$ của xuyến với $a + b + c = 0$. Đường thẳng đứng nét đứt cắt nó tại ảnh của $c$ và $-c$, và tại điểm $(0 : 1 : 0)$ ở vô cực, là ảnh của $0$.
 :::
 
 ::: check chk:divl-linear-systems

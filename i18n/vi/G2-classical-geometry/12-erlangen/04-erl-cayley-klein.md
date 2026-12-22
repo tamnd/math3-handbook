@@ -22,7 +22,7 @@ $$d_K(P, Q) = \tfrac12 \left| \log (A, B; P, Q) \right|,$$
 và $d_K(P, P) = 0$.
 :::
 
-Đổi chỗ $A$ và $B$ thì tỉ số kép được nghịch đảo (@thm:pmap-six-values), điều này chỉ đổi dấu của logarit, nên $d_K$ không phụ thuộc vào cách đặt tên hai đầu mút. Nếu $A, P, Q, B$ nằm theo thứ tự này với các tọa độ $a < p < q < b$ dọc theo đường thẳng, thì theo @lem:pmap-cross-ratio-coordinates
+Đổi chỗ $A$ và $B$ thì tỉ số kép được nghịch đảo (@thm:pmap-six-values), điều này chỉ đổi dấu của lôgarit, nên $d_K$ không phụ thuộc vào cách đặt tên hai đầu mút. Nếu $A, P, Q, B$ nằm theo thứ tự này với các tọa độ $a < p < q < b$ dọc theo đường thẳng, thì theo @lem:pmap-cross-ratio-coordinates
 $$(A, B; P, Q) = \frac{(p - a)(b - q)}{(b - p)(q - a)},$$
 một số nằm giữa $0$ và $1$. Khi $Q$ tiến về $B$, thừa số $b - q$ dần tới $0$, và khoảng cách tăng không bị chặn.
 
@@ -78,7 +78,7 @@ $$(A, B; P, Q) = \frac{(0 - i)(\tan \theta + i)}{(0 + i)(\tan \theta - i)} = -\f
 Với $\theta = \pi/2$, các thừa số chứa $\infty$ bị bỏ đi và giá trị là $(0 - i)/(0 + i) = -1 = e^{-i\pi}$. Đổi chỗ $A$ và $B$ cho $e^{2 i \theta}$.
 :::
 
-Cayley viết hai trường hợp thành một công thức. Khoảng cách là một hằng số nhân với logarit của một tỉ số kép với cái tuyệt đối, với hệ số $\tfrac12$ cho mặt phẳng hyperbolic và $\tfrac{1}{2i}$ cho mặt phẳng eliptic. Mặt phẳng Euclid khớp với sơ đồ này như một giới hạn, khi cái tuyệt đối lùi ra vô cực.
+Cayley viết hai trường hợp thành một công thức. Khoảng cách là một hằng số nhân với lôgarit của một tỉ số kép với cái tuyệt đối, với hệ số $\tfrac12$ cho mặt phẳng hyperbolic và $\tfrac{1}{2i}$ cho mặt phẳng eliptic. Mặt phẳng Euclid khớp với sơ đồ này như một giới hạn, khi cái tuyệt đối lùi ra vô cực.
 
 ::: proposition prop:erl-euclidean-limit (Mặt phẳng Euclid như một giới hạn)
 Với $R > 0$, đặt $d_R(P, Q) = \tfrac{R}{2} \left| \log (A, B; P, Q) \right|$, trong đó $A$ và $B$ là hai đầu mút của dây cung $PQ$ trên đường tròn $|u| = R$. Với các điểm cố định $P$ và $Q$ của $\mathbb{R}^2$, $d_R(P, Q) \to |PQ|$ khi $R \to \infty$.

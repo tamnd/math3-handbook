@@ -14,17 +14,17 @@ Cho $M$ là một đa tạp trơn và $k \ge 0$ là một số nguyên. Một **
 1. mỗi thớ $E_p = \pi^{-1}(p)$ là một không gian vectơ thực có số chiều $k$;
 2. mỗi điểm của $M$ có một lân cận mở $U$ với một vi phôi $\Phi \colon \pi^{-1}(U) \to U \times \mathbb{R}^k$ biến mỗi thớ $E_p$, $p \in U$, lên $\{ p \} \times \mathbb{R}^k$ bằng một đẳng cấu tuyến tính.
 
-Đa tạp $E$ là không gian toàn phần, $M$ là không gian đáy và $\pi$ là phép chiếu. Một phân thớ hạng $1$ là một phân thớ đường thẳng.
+Đa tạp $E$ là không gian toàn phần, $M$ là không gian đáy và $\pi$ là phép chiếu. Một phân thớ hạng $1$ là một phân thớ đường.
 :::
 
 ::: definition def:vbd-trivialization (Tầm thường hóa địa phương)
 Một ánh xạ $\Phi$ như trong điều kiện 2 của @def:vbd-vector-bundle là một **tầm thường hóa địa phương** của $E$ trên $U$. Ta viết $\Phi(\xi) = (\pi(\xi), \Phi_p(\xi))$ với $\xi \in E_p$, để $\Phi_p \colon E_p \to \mathbb{R}^k$ là một đẳng cấu tuyến tính. Một tầm thường hóa địa phương trên toàn bộ $M$ là một tầm thường hóa toàn cục.
 :::
 
-@fig:vbd-trivialization vẽ hai tầm thường hóa địa phương của cùng một phân thớ đường thẳng trên hai khoảng giao nhau.
+@fig:vbd-trivialization vẽ hai tầm thường hóa địa phương của cùng một phân thớ đường trên hai khoảng giao nhau.
 
 ::: figure fig:vbd-trivialization {fig=g4-vbd-trivialization width=1.0}
-Một phân thớ đường thẳng trên một khoảng $U_\alpha \cup U_\beta$, được vẽ thành một dải các đường thẳng. (a) Tầm thường hóa $\Phi_\alpha$ trên $U_\alpha$ làm cho các đường thẳng trên $U_\alpha$ thẳng đứng và đánh dấu các độ cao $\pm 1$. (b) Tầm thường hóa $\Phi_\beta$ trên $U_\beta$ làm điều tương tự với các vạch đánh dấu khác. (c) Trên phần giao, độ cao theo $\Phi_\alpha$ bằng $g_{\alpha\beta}(p)$ nhân với độ cao theo $\Phi_\beta$, và thừa số $g_{\alpha\beta}(p)$ thay đổi theo $p$.
+Một phân thớ đường trên một khoảng $U_\alpha \cup U_\beta$, được vẽ thành một dải các đường thẳng. (a) Tầm thường hóa $\Phi_\alpha$ trên $U_\alpha$ làm cho các đường thẳng trên $U_\alpha$ thẳng đứng và đánh dấu các độ cao $\pm 1$. (b) Tầm thường hóa $\Phi_\beta$ trên $U_\beta$ làm điều tương tự với các vạch đánh dấu khác. (c) Trên phần giao, độ cao theo $\Phi_\alpha$ bằng $g_{\alpha\beta}(p)$ nhân với độ cao theo $\Phi_\beta$, và thừa số $g_{\alpha\beta}(p)$ thay đổi theo $p$.
 :::
 
 ## Các ví dụ đầu tiên
@@ -278,7 +278,7 @@ Dải Möbius từ đối chu trình @eq:vbd-mobius-cocycle. (a) Các dải $U_1
 :::
 
 ::: check chk:vbd-definition
-1. Cho $\Phi_\alpha$ và $\Phi_\beta$ là các tầm thường hóa của một phân thớ đường thẳng trên $U$ với $\Phi_\beta = 2\Phi_\alpha$ trên mỗi thớ. Hỏi $g_{\alpha\beta}$ bằng bao nhiêu?
+1. Cho $\Phi_\alpha$ và $\Phi_\beta$ là các tầm thường hóa của một phân thớ đường trên $U$ với $\Phi_\beta = 2\Phi_\alpha$ trên mỗi thớ. Hỏi $g_{\alpha\beta}$ bằng bao nhiêu?
 2. Tìm $g_{SN}$ của @eq:vbd-ts2-transition tại $\mathbf{u} = (2, 0)$, và kiểm tra rằng định thức của nó bằng $-1/\lVert \mathbf{u} \rVert^4$.
 3. Trên phủ của @prop:vbd-mobius, đặt $g_{12} = -1$ trên $A$ và $g_{12} = 1$ trên $B$. Đây là phân thớ nào?
 :::

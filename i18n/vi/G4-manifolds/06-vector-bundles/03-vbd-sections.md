@@ -34,7 +34,7 @@ Cho $E$ là một phân thớ vectơ hạng $k$ trên $M$, và $U \subseteq M$ l
 Cho $F \colon U \times \mathbb{R}^k \to \pi^{-1}(U)$ là ánh xạ $F(p, c) = \sum_i c^i s_i(p)$. Nó tuyến tính trên mỗi thớ và là một song ánh, vì các $s_i(p)$ là một cơ sở của $E_p$. Nó trơn: trong một tầm thường hóa địa phương $\Psi$ trên một tập $V \subseteq U$, với $\Psi(s_i(p)) = (p, \sigma_i(p))$, nó có dạng $(p, c) \mapsto (p, S(p) c)$, trong đó $S(p)$ là ma trận có các cột $\sigma_i(p)$. Vậy $F$ là một đồng cấu phân thớ trên $U$, là đẳng cấu trên mỗi thớ, và theo @lem:vbd-fibrewise-iso nó là một đẳng cấu phân thớ. Nghịch đảo $\Phi = F^{-1}$ của nó là một tầm thường hóa địa phương với $\Phi(s_i(p)) = (p, \mathbf{e}_i)$, và điều kiện này xác định $\Phi$ trên mỗi thớ nhờ tính tuyến tính. Ngược lại, một tầm thường hóa toàn cục $\Phi$ cho khung toàn cục $\Phi^{-1}(p, \mathbf{e}_i)$ của @ex:vbd-coordinate-frame.
 :::
 
-Vậy một phân thớ đường thẳng là tầm thường đúng khi nó có một lát cắt trơn không có không điểm. Theo @ex:vbd-mobius-section, dải Möbius không có lát cắt như vậy, và nó không tầm thường.
+Vậy một phân thớ đường là tầm thường đúng khi nó có một lát cắt trơn không có không điểm. Theo @ex:vbd-mobius-section, dải Möbius không có lát cắt như vậy, và nó không tầm thường.
 
 ## Đa tạp khả song
 

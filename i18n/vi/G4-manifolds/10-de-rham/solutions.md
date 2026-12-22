@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:drc-degree
 1. Trên $S^1$, $\bar{z} = z^{-1}$, nên ánh xạ là $z \mapsto z^{-1}$, với phép nâng $\theta \mapsto -\theta$. Bậc bằng $-1$.
-2. Nếu $w$ không thuộc ảnh, thì $w$ là một giá trị chính quy không có tạo ảnh nào, và @prop:drc-degree-count cho $\deg F = 0$. Trên $S^1$, ánh xạ có phép nâng $\theta \mapsto 2\pi \sin\theta$ có bậc $0$, vì phép nâng tuần hoàn. Nó là toàn ánh, vì phép nâng nhận mọi giá trị trong $[-2\pi, 2\pi]$.
+2. Nếu $w$ không thuộc ảnh, thì $w$ là một giá trị chính quy không có nghịch ảnh nào, và @prop:drc-degree-count cho $\deg F = 0$. Trên $S^1$, ánh xạ có phép nâng $\theta \mapsto 2\pi \sin\theta$ có bậc $0$, vì phép nâng tuần hoàn. Nó là toàn ánh, vì phép nâng nhận mọi giá trị trong $[-2\pi, 2\pi]$.
 3. Với mặt cầu đơn vị, $N$ là ánh xạ đồng nhất, có bậc $1$. Để kiểm tra, $K = 1$ và $\int K \, dA = 4\pi = \operatorname{Vol}(S^2)$.
 :::
 
@@ -67,7 +67,7 @@ Về mặt địa phương $\theta \circ \gamma(t) = 2t + c$, nên $\gamma^* d\t
 :::
 
 ::: solution exr:drc-circle-cube
-Phép nâng của $F$ là $\theta \mapsto 3\theta$, nên $F^*d\theta = 3 \, d\theta$ và $\int_{S^1} F^*d\theta = 6\pi = 3 \int_{S^1} d\theta$. Vậy $\deg F = 3$. Các tạo ảnh của $1$ là ba căn bậc ba của đơn vị. Tại mỗi điểm, đạo hàm của phép nâng bằng $3 > 0$, nên mỗi điểm được đếm là $+1$, và tổng bằng $3$.
+Phép nâng của $F$ là $\theta \mapsto 3\theta$, nên $F^*d\theta = 3 \, d\theta$ và $\int_{S^1} F^*d\theta = 6\pi = 3 \int_{S^1} d\theta$. Vậy $\deg F = 3$. Các nghịch ảnh của $1$ là ba căn bậc ba của đơn vị. Tại mỗi điểm, đạo hàm của phép nâng bằng $3 > 0$, nên mỗi điểm được đếm là $+1$, và tổng bằng $3$.
 :::
 
 ::: solution exr:drc-punctured-plane
@@ -78,7 +78,7 @@ Phép nâng của $F$ là $\theta \mapsto 3\theta$, nên $F^*d\theta = 3 \, d\th
 
 ::: solution exr:drc-antipodal-s2
 1. Như trong @chk:drc-projective, $a^*\sigma = -\sigma$. Dạng $\sigma$ là dạng diện tích của $S^2$, với $\int_{S^2} \sigma = 4\pi \ne 0$. Vậy $\int a^*\sigma = -\int \sigma$ và $\deg a = -1$.
-2. Tạo ảnh duy nhất của $(0, 0, 1)$ là $p = (0, 0, -1)$, và $da_p = -\mathrm{id}$. Một cơ sở $(u, v)$ của $T_pS^2$ là dương khi $(n(p), u, v)$ dương trong $\mathbb{R}^3$, với $n$ là pháp tuyến hướng ra ngoài. Ta có $n(-p) = -n(p)$, nên bộ ba $\big(n(-p), -u, -v\big)$ là $-\mathrm{id}_{\mathbb{R}^3}$ áp dụng vào $(n(p), u, v)$. Định thức của nó có dấu $(-1)^3 = -1$. Vậy $a$ đảo ngược định hướng tại $p$, và $\deg a = -1$.
+2. Nghịch ảnh duy nhất của $(0, 0, 1)$ là $p = (0, 0, -1)$, và $da_p = -\mathrm{id}$. Một cơ sở $(u, v)$ của $T_pS^2$ là dương khi $(n(p), u, v)$ dương trong $\mathbb{R}^3$, với $n$ là pháp tuyến hướng ra ngoài. Ta có $n(-p) = -n(p)$, nên bộ ba $\big(n(-p), -u, -v\big)$ là $-\mathrm{id}_{\mathbb{R}^3}$ áp dụng vào $(n(p), u, v)$. Định thức của nó có dấu $(-1)^3 = -1$. Vậy $a$ đảo ngược định hướng tại $p$, và $\deg a = -1$.
 :::
 
 ::: solution exr:drc-torus-mv
@@ -133,8 +133,8 @@ Cả bốn tập $U$, $V$ và hai phần của $U \cap V$ đều là các hình 
 :::
 
 ::: solution exr:drc-compute-degree
-1. Với $z^2\bar{z} = |z|^2 z$, `Degree` tìm được một tạo ảnh với dấu dương: $3^{1/3} \approx 1.4422$ với $w = 3$, và $\approx 0.5848 + 1.1696i$ với $w = 1 + 2i$. Ánh xạ kéo giãn mỗi tia, nên bậc bằng $1$. Với $(z^3 - 1)/(z^2 + 4)$ nó tìm được ba tạo ảnh với dấu dương, chẳng hạn $3.8686$ và $-0.4343 \pm 1.7809i$ với $w = 3$. Với $w = 1 + 2i$ chúng là $2.1975 + 1.6563i$, $-1.0099 + 1.9157i$ và $-0.1876 - 1.5719i$. Ánh xạ này chỉnh hình, nên $\det dF = |F'|^2 > 0$, và bậc bằng $3$.
-2. $F(z) = z(1 + 0.1/|z|^2)$ ánh xạ mỗi tia vào chính nó, với $r \mapsto r + 0.1/r$. Với $w = 3$ các tạo ảnh là $0.0337$ với dấu $-1$ và $2.9663$ với dấu $+1$. Với $w = 1 + 2i$ chúng là $0.0204 + 0.0408i$ và $0.9796 + 1.9592i$, lại là $-1$ và $+1$. Với $w = 0.5i$ không có tạo ảnh nào, vì $r + 0.1/r \ge 2\sqrt{0.1} \approx 0.632$. Mỗi lần đếm đều cho $0$. Các tạo ảnh của $\infty$ là $0$ và $\infty$. Gần $0$, $F$ gần với $0.1/\bar{z}$, ánh xạ này đảo ngược định hướng, và gần $\infty$ nó gần với $z$. Vậy $\deg F = 0$.
+1. Với $z^2\bar{z} = |z|^2 z$, `Degree` tìm được một nghịch ảnh với dấu dương: $3^{1/3} \approx 1.4422$ với $w = 3$, và $\approx 0.5848 + 1.1696i$ với $w = 1 + 2i$. Ánh xạ kéo giãn mỗi tia, nên bậc bằng $1$. Với $(z^3 - 1)/(z^2 + 4)$ nó tìm được ba nghịch ảnh với dấu dương, chẳng hạn $3.8686$ và $-0.4343 \pm 1.7809i$ với $w = 3$. Với $w = 1 + 2i$ chúng là $2.1975 + 1.6563i$, $-1.0099 + 1.9157i$ và $-0.1876 - 1.5719i$. Ánh xạ này chỉnh hình, nên $\det dF = |F'|^2 > 0$, và bậc bằng $3$.
+2. $F(z) = z(1 + 0.1/|z|^2)$ ánh xạ mỗi tia vào chính nó, với $r \mapsto r + 0.1/r$. Với $w = 3$ các nghịch ảnh là $0.0337$ với dấu $-1$ và $2.9663$ với dấu $+1$. Với $w = 1 + 2i$ chúng là $0.0204 + 0.0408i$ và $0.9796 + 1.9592i$, lại là $-1$ và $+1$. Với $w = 0.5i$ không có nghịch ảnh nào, vì $r + 0.1/r \ge 2\sqrt{0.1} \approx 0.632$. Mỗi lần đếm đều cho $0$. Các nghịch ảnh của $\infty$ là $0$ và $\infty$. Gần $0$, $F$ gần với $0.1/\bar{z}$, ánh xạ này đảo ngược định hướng, và gần $\infty$ nó gần với $z$. Vậy $\deg F = 0$.
 :::
 
 ::: solution exr:drc-lean

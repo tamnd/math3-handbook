@@ -68,7 +68,7 @@ Với mỗi $i$, bước 4 giải một đồng dư $b j \equiv c$ theo modulo $
 
 ## Số Nielsen
 
-Định lý chỉ cho một chặn dưới khi $L(f) \neq 0$, và khi đó chỉ là chặn $1$. Nielsen định nghĩa một số sắc hơn $N(f)$, gọi là **số Nielsen** của $f$. Ông chia các điểm bất động của $f$ thành các lớp: hai điểm bất động thuộc cùng một lớp khi có một đường đi giữa chúng đồng luân với ảnh của nó qua $f$, với các đầu mút cố định. Mỗi lớp có một chỉ số, và $N(f)$ đếm các lớp có chỉ số khác không. Số Nielsen là một bất biến đồng luân, và mỗi ánh xạ đồng luân với $f$ có ít nhất $N(f)$ điểm bất động. Với các ánh xạ tuyến tính của mặt xuyến có $\det(I - A) \neq 0$, mỗi điểm bất động tự nó là một lớp, và $N(f_A) = |\det(I - A)|$. Vậy không ánh xạ nào đồng luân với $f_A$ có ít điểm bất động hơn $f_A$. Ta không chứng minh các sự kiện này.
+Định lý chỉ cho một cận dưới khi $L(f) \neq 0$, và khi đó chỉ là cận $1$. Nielsen định nghĩa một số sắc hơn $N(f)$, gọi là **số Nielsen** của $f$. Ông chia các điểm bất động của $f$ thành các lớp: hai điểm bất động thuộc cùng một lớp khi có một đường đi giữa chúng đồng luân với ảnh của nó qua $f$, với các đầu mút cố định. Mỗi lớp có một chỉ số, và $N(f)$ đếm các lớp có chỉ số khác không. Số Nielsen là một bất biến đồng luân, và mỗi ánh xạ đồng luân với $f$ có ít nhất $N(f)$ điểm bất động. Với các ánh xạ tuyến tính của mặt xuyến có $\det(I - A) \neq 0$, mỗi điểm bất động tự nó là một lớp, và $N(f_A) = |\det(I - A)|$. Vậy không ánh xạ nào đồng luân với $f_A$ có ít điểm bất động hơn $f_A$. Ta không chứng minh các sự kiện này.
 
 ::: check chk:lef-tori
 1. Hãy tính $L(f_A)$ với $A = -I$ trên $T^2$, và liệt kê các điểm bất động.

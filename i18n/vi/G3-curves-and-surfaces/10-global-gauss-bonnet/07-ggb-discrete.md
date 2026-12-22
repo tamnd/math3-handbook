@@ -109,7 +109,7 @@ func (m Mesh) DefectSum() float64 {
 }
 ```
 
-Để có các lưới kiểm thử cho mỗi giống, ta lấy mặt của một khối đặc làm từ các hình lập phương đơn vị. Khối đặc có ba hàng, mỗi hàng $2g + 1$ hình lập phương, và hàng giữa cứ cách một lại thiếu một hình lập phương, để lại $g$ lỗ vuông. Mỗi hình vuông trên mặt trở thành hai tam giác, được định hướng theo pháp tuyến ngoài.
+Để có các lưới kiểm thử cho mỗi giống, ta lấy mặt của một khối đặc làm từ các hình lập phương đơn vị. Khối đặc có ba hàng, mỗi hàng $2g + 1$ hình lập phương, và hàng giữa cứ cách một lại thiếu một hình lập phương, để lại $g$ lỗ vuông. Mỗi hình vuông trên mặt trở thành hai tam giác, được định hướng theo pháp tuyến hướng ra ngoài.
 
 ```go file=examples/G3/mesh/topology.go region=genus
 // Slab returns the closed mesh of the boundary of a solid made of unit cubes: the cells (i, j, 0) with

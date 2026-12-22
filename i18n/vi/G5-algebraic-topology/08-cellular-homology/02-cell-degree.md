@@ -84,7 +84,7 @@ Gần $N$, trường hằng của mặt phẳng trở thành một trường qua
 
 ## Các bậc địa phương
 
-Một ánh xạ phủ một điểm nhiều lần có bậc cộng dồn phần đóng góp của các tạo ảnh. Cho $f \colon S^n \to S^n$ với $n \ge 1$, và cho $y$ là một điểm có tạo ảnh là một tập hữu hạn $\{ x_1, \ldots, x_m \}$. Chọn một tập mở $V$ chứa $y$, và các tập mở rời nhau $U_i$ với $x_i \in U_i$ và $f(U_i) \subseteq V$. Khi đó $f$ ánh xạ cặp $(U_i, U_i \setminus x_i)$ vào $(V, V \setminus y)$.
+Một ánh xạ phủ một điểm nhiều lần có bậc cộng dồn phần đóng góp của các nghịch ảnh. Cho $f \colon S^n \to S^n$ với $n \ge 1$, và cho $y$ là một điểm có nghịch ảnh là một tập hữu hạn $\{ x_1, \ldots, x_m \}$. Chọn một tập mở $V$ chứa $y$, và các tập mở rời nhau $U_i$ với $x_i \in U_i$ và $f(U_i) \subseteq V$. Khi đó $f$ ánh xạ cặp $(U_i, U_i \setminus x_i)$ vào $(V, V \setminus y)$.
 
 Với mỗi điểm $x$ của một tập mở $U$ của $S^n$, các ánh xạ
 $$ H_n(S^n) \xrightarrow{j} H_n(S^n, S^n \setminus x) \xleftarrow{k} H_n(U, U \setminus x) $$ {#eq:cell-local-groups}
@@ -108,10 +108,10 @@ trong đó các ánh xạ dọc đến từ các phép nhúng cặp. Biểu đ�
 Gọi $\gamma$ là phần tử sinh đã chọn của $H_n(S^n)$. Phép nhúng $(S^n, S^n \setminus F)$ vào $(S^n, S^n \setminus x_i)$ triệt tiêu các hạng tử có chỉ số $\ne i$ và ánh xạ hạng tử thứ $i$ bởi $k$. Vậy ảnh của $\gamma$ trong nhóm dưới bên trái là $\alpha_1 + \cdots + \alpha_m$, theo định nghĩa của các $\alpha_i$. Ảnh của nó trong $H_n(V, V \setminus y)$ là $\sum_i (\deg f |_{x_i}) \, \beta$ theo hàng dưới và $(\deg f) \, \beta$ theo hàng trên.
 :::
 
-Ánh xạ $f(z) = z^k$ của đường tròn, với $k \ge 1$, cho thấy điều này vận hành ra sao. Điểm $1$ có $k$ tạo ảnh $e^{2 \pi i j / k}$ (@fig:cell-local-degree). Gần mỗi tạo ảnh, $f$ ánh xạ một cung nhỏ lên một cung quanh $1$ và giữ chiều ngược chiều kim đồng hồ. Ở đó nó trùng với một phép đồng phôi của đường tròn giữ nguyên chiều. Một phép đồng phôi như vậy có một phép nâng tăng thêm $2 \pi$, nên bậc của nó là $1$. Vậy mỗi bậc địa phương bằng $1$, và $\deg f = k$, như ở Chương 2.
+Ánh xạ $f(z) = z^k$ của đường tròn, với $k \ge 1$, cho thấy điều này vận hành ra sao. Điểm $1$ có $k$ nghịch ảnh $e^{2 \pi i j / k}$ (@fig:cell-local-degree). Gần mỗi nghịch ảnh, $f$ ánh xạ một cung nhỏ lên một cung quanh $1$ và giữ chiều ngược chiều kim đồng hồ. Ở đó nó trùng với một phép đồng phôi của đường tròn giữ nguyên chiều. Một phép đồng phôi như vậy có một phép nâng tăng thêm $2 \pi$, nên bậc của nó là $1$. Vậy mỗi bậc địa phương bằng $1$, và $\deg f = k$, như ở Chương 2.
 
 ::: figure fig:cell-local-degree {fig=g5-cell-local-degree width=0.8}
-Ánh xạ $f(z) = z^3$ của đường tròn. Ba tạo ảnh của điểm $1$ là các căn bậc ba của đơn vị. Một cung nhỏ quanh mỗi tạo ảnh đi đúng một lần lên một cung nhỏ quanh $1$, theo chiều ngược chiều kim đồng hồ, nên mỗi bậc địa phương bằng $1$, và $\deg f = 1 + 1 + 1 = 3$.
+Ánh xạ $f(z) = z^3$ của đường tròn. Ba nghịch ảnh của điểm $1$ là các căn bậc ba của đơn vị. Một cung nhỏ quanh mỗi nghịch ảnh đi đúng một lần lên một cung nhỏ quanh $1$, theo chiều ngược chiều kim đồng hồ, nên mỗi bậc địa phương bằng $1$, và $\deg f = 1 + 1 + 1 = 3$.
 :::
 
 Ánh xạ $z \mapsto \bar{z}^k$ có bậc $-k$, và ánh xạ hằng có bậc $0$. Theo phần 5 của @thm:cell-degree-properties, phép treo của các ánh xạ này có cùng bậc trong mọi số chiều. Vậy với mỗi $n \ge 1$ và mỗi số nguyên $k$, có một ánh xạ $S^n \to S^n$ bậc $k$. Một định lý của Hopf, không được chứng minh trong tập này, nói rằng bậc phân loại các ánh xạ này: hai ánh xạ $S^n \to S^n$ đồng luân với nhau đúng khi bậc của chúng bằng nhau.
@@ -122,6 +122,6 @@ Phần 2 của @def:cell-degree cho bậc của một ánh xạ giữa hai mặt
 
 ::: check chk:cell-degree
 1. Hãy tìm bậc của ánh xạ xuyên tâm đối trên $S^1$, $S^2$ và $S^3$. Ánh xạ nào trong ba ánh xạ này đồng luân với ánh xạ đồng nhất?
-2. Cho $f(x_0, x_1, x_2) = (x_0, x_1, |x_2|)$ trên $S^2$. Hãy tìm các tạo ảnh của cực bắc $(0, 0, 1)$ và các bậc địa phương của chúng, và kiểm tra @lem:cell-local-sum.
+2. Cho $f(x_0, x_1, x_2) = (x_0, x_1, |x_2|)$ trên $S^2$. Hãy tìm các nghịch ảnh của cực bắc $(0, 0, 1)$ và các bậc địa phương của chúng, và kiểm tra @lem:cell-local-sum.
 3. Hãy chứng tỏ rằng một ánh xạ $S^2 \to S^2$ bậc $0$ có một điểm bất động và một điểm $x$ với $f(x) = -x$.
 :::
