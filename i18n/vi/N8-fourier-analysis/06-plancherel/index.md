@@ -22,7 +22,7 @@ Sau chương này, bạn có thể:
 - mở rộng phép biến đổi thành một toán tử unita của $L^2(\mathbb{R}^n)$, và tính nó như một giới hạn của các tích phân trên các hình cầu;
 - tính các tích phân như $\int (\sin x / x)^4 \, dx$ từ chuẩn của một hàm hoặc của hàm tự tương quan của nó;
 - tìm các trị riêng của phép biến đổi bằng các hàm Hermite, và chứng minh rằng các hàm này tạo thành một hệ trực chuẩn đầy đủ;
-- định nghĩa biến đổi Hilbert bằng hàm nhân của nó, và viết nó như một giá trị chính;
+- định nghĩa biến đổi Hilbert bằng nhân tử của nó, và viết nó như một giá trị chính;
 - phát biểu bất đẳng thức Hausdorff-Young, và nói vì sao các số mũ $p > 2$ cần Chương 8.
 
 ## Kiến thức cần có
