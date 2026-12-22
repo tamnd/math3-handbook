@@ -577,6 +577,8 @@ symbols:
         scope: G2/12-erlangen
       - scope: A8
         meaning: the inner product of two class functions of G, the mean of f(g) times the conjugate of h(g), linear in the first slot
+      - scope: G6
+        meaning: the inner product of two smooth 1-forms with compact support, the integral of omega wedge star of the conjugate of eta, linear in the first slot
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -1695,6 +1697,8 @@ symbols:
         meaning: the degree of an isogeny phi, the degree of the rational function x(phi(P)) of x(P)
       - scope: G6/02-branched-coverings
         meaning: the degree of a nonconstant holomorphic map f of compact Riemann surfaces, the sum of the multiplicities over a point
+      - scope: G6/03-differential-forms
+        meaning: the degree of a meromorphic differential on a compact surface, the sum of its orders; also the degree of a holomorphic map
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -1787,6 +1791,8 @@ symbols:
         meaning: the number of the prime factors of n, counted with their multiplicity
       - scope: A8/09-young-tableaux
         meaning: the limit shape of a random Young diagram under the Plancherel measure, as Omega(u)
+      - scope: G6
+        meaning: the complex vector space of the holomorphic differentials on a Riemann surface X, as Omega(X)
   - latex: '\Theta(.)'
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
     concept: big-theta-notation
@@ -2918,6 +2924,9 @@ symbols:
     meaning: the Hodge star of a k-vector
     concept: hodge-star
     volume: A2
+    local:
+      - scope: G6
+        meaning: the star operator on 1-forms of a Riemann surface, which takes P dx + Q dy to -Q dx + P dy
   - latex: 'S^{.} .'
     meaning: the k-th symmetric power of a vector space, as S^k V
     concept: symmetric-power
@@ -7844,6 +7853,30 @@ symbols:
   - latex: '\operatorname{ord}_{.} .'
     meaning: the order of a meromorphic function f at a point p, as ord_p f
     concept: meromorphic-function-surface
+    volume: G6
+    local:
+      - scope: G6/03-differential-forms
+        meaning: the order of a meromorphic differential omega at a point p, as ord_p omega
+  # G6 Riemann Surfaces, Chapter 3
+  - latex: '\partial .'
+    meaning: the part of type (1, 0) of the exterior derivative on a Riemann surface, as partial f and partial omega
+    concept: dolbeault-operator
+    volume: G6
+  - latex: '\bar{\partial} .'
+    meaning: the Dolbeault operator, the part of type (0, 1) of the exterior derivative on a Riemann surface
+    concept: dolbeault-operator
+    volume: G6
+  - latex: '.^{1,0}'
+    meaning: the part of type (1, 0) of a 1-form omega; the part of type (0, 1) is omega^{0,1}
+    concept: type-of-one-form
+    volume: G6
+  - latex: '\operatorname{Res}_{.} .'
+    meaning: the residue of a meromorphic differential omega at a point p, as Res_p omega
+    concept: residue-of-differential
+    volume: G6
+  - latex: '\operatorname{per}_{.}'
+    meaning: the period map of a closed 1-form omega, from H_1(X, Z) to C, as per_omega
+    concept: period-of-closed-form
     volume: G6
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'

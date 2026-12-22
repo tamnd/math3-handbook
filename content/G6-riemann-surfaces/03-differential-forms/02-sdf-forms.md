@@ -20,7 +20,7 @@ $$ dw = w' \, dz , \qquad d\bar{w} = \overline{w'} \, d\bar{z} , \qquad dw \wedg
 So a multiple of $dz$ is a multiple of $dw$, and a multiple of $d\bar{z}$ is a multiple of $d\bar{w}$. For a transition map that is only smooth this would be false.
 
 ::: definition def:sdf-type (Type of a 1-form)
-A $1$-form $\omega$ on $X$ has **type (1, 0)** if in each chart it is $f \, dz$ with a smooth function $f$, and **type (0, 1)** if in each chart it is $f \, d\bar{z}$. By @eq:sdf-chart-change it is enough to check the charts of one atlas.
+A $1$-form $\omega$ on $X$ is a **form of type (1, 0)** if in each chart it is $f \, dz$ with a smooth function $f$, and a **form of type (0, 1)** if in each chart it is $f \, d\bar{z}$. We also say that $\omega$ has type $(1, 0)$ or $(0, 1)$. By @eq:sdf-chart-change it is enough to check the charts of one atlas.
 :::
 
 By @eq:sdf-type-split each $1$-form is $\omega = \omega^{1,0} + \omega^{0,1}$ with parts of the two types. The parts are unique, since $dz$ and $d\bar{z}$ are linearly independent over $\mathbb{C}$ at each point. So they do not depend on the chart. If $\omega$ has type $(1, 0)$, then $\bar{\omega}$ has type $(0, 1)$. If $\omega$ and $\eta$ have the same type, then $\omega \wedge \eta = 0$, since $dz \wedge dz = 0$.
