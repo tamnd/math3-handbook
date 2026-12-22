@@ -51,5 +51,5 @@ def triangle(c):
     names = ("X", "Y", "Z")
     for k in range(STEPS + 1):
         s = k // 3
-        c.point(on(k), names[k % 3] + (f"[{s}]" if s else ""), pos="above" if k % 3 == 0 else "below", r=1.8,
+        c.point(on(k), names[k % 3] + (f"[{s}]" if s else ""), pos=(90, 215, 325)[k % 3], r=1.8,
                 size="small")
