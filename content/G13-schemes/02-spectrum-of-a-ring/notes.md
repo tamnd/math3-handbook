@@ -10,7 +10,7 @@ Grothendieck took all prime ideals of any commutative ring as points, and added 
 
 ## Where it goes
 
-Chapter 3 glues affine schemes to schemes. Chapter 4 makes the fibre of @prop:aff-fibre a fibre product, and defines closed subschemes in general. Chapter 8 turns @thm:aff-exact into a sheaf for each module, and Chapter 10 studies the tangent vectors that $\operatorname{Spec} k[\varepsilon]$ carries. G14 measures by cohomology why the punctured plane is not affine. The comparison with varieties starts in G7 (@sec:vspc-link-g13).
+Chapter 3 glues affine schemes to schemes. Chapter 4 makes the fibre of @prop:aff-fibre a fibre product, and defines closed subschemes in general. Chapter 8 turns @thm:aff-exact into a sheaf for each module, and Chapter 10 studies the tangent vectors that $\operatorname{Spec} k[\varepsilon]$ carries. G14 explains by cohomology why the punctured plane is not affine. The comparison with varieties starts in G7 (@sec:vspc-link-g13).
 
 In Mathlib [@mathlib2026] the spectrum as a scheme is `AlgebraicGeometry.Spec`, and $D(f)$ is `PrimeSpectrum.basicOpen`. The adjunction of @thm:aff-adjunction is `AlgebraicGeometry.ΓSpec.locallyRingedSpaceAdjunction`, and the duality of @cor:aff-duality is `AlgebraicGeometry.AffineScheme.equivCommRingCat`. The isomorphism $u_X$ of an affine scheme is `AlgebraicGeometry.Scheme.isoSpec`.
 

@@ -25,4 +25,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need Chapter 1 of this book. From A7 you need Chapters 1 and 2: the spectrum with its topology, and [[ring-localization|localization]]. From A6 you need the [[tensor-product-algebras|tensor product]] of algebras, and from F6 the [[equivalence-of-categories|equivalence of categories]]. @sec:g13-recall lists these facts with their labels. Section 2.7 uses that a finite-dimensional algebra over a field is a product of [[local-ring|local rings]].
+You need Chapter 1 of this book. From A7 you need Chapters 1 and 2: the spectrum with its topology, and [[ring-localization|localization]]. From A6 you need the [[tensor-product-algebras|tensor product]] of algebras, and from F6 the [[equivalence-of-categories|equivalence of categories]]. @sec:g13-recall lists these facts with their labels. @sec:aff-fibres uses that a finite-dimensional algebra over a field is a product of [[local-ring|local rings]].
