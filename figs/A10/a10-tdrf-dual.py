@@ -26,7 +26,8 @@ W, H = 2.7, 1.55
 
 @figure("a10-tdrf-dual", size=(0.85 * FULL, 1.95), alt=ALT)
 def dual_complex(c):
-    c.segment((0, -0.75), (0, H + 0.8), color="muted", dash="dashed", width=0.8)
+    for y0, y1 in ((-0.75, -0.25), (0.25, H - 0.3), (H + 0.3, H + 0.8)):
+        c.segment((0, y0), (0, y1), color="muted", dash="dashed", width=0.8)
     for i in (-1, 0, 1):
         c.label((i * W, H + 0.85), str(i), pos="above", color="muted", size="small")
     c.segment((-W + 0.25, H - 0.17), (W - 0.27, 0.17), color="light", width=0.8)
@@ -35,7 +36,7 @@ def dual_complex(c):
         c.region([(b - 0.3, y - 0.3), (b + 0.3, y - 0.3), (b + 0.3, y + 0.3), (b - 0.3, y + 0.3)], color="accent",
                  k=0.85, edge="accent", width=0.8)
         for x in (a, b):
-            c.label((x, y), r"\mathbb{Z}", pos="center", halo=x == 0 and y == 0)
+            c.label((x, y), r"\mathbb{Z}", pos="center")
         c.arrow((a + 0.3, y), (b - 0.4, y), width=1.0)
         c.label(((a + b) / 2, y), n, pos="above" if y else "below")
         c.label((b + 0.3, y), r"\mathbb{Z}/n", pos="right", color="accent", size="small", gap=4)
