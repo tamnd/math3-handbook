@@ -21,3 +21,4 @@ title: Summary
 | $\tilde P_y$ | the conjugate kernel for the half-plane | @sec:fpde-half-plane |
 | $T_m$ | the operator with the multiplier m | @sec:fpde-multipliers |
 | $h_t$ | the multiplier of the free Schrödinger equation | @sec:fpde-schrodinger |
+| $g_z$ | the heat kernel at a complex time z | @sec:fpde-schrodinger |

@@ -4,7 +4,7 @@ title: The free Schrödinger equation
 
 In quantum mechanics a particle at the time $t$ is described by a complex function $u(\cdot, t)$ with $\int |u|^2 = 1$, and $|u(x, t)|^2$ is the density of the probability to find it at $x$. Without forces, and in suitable units, it obeys the **free Schrödinger equation**
 $$ i u_t + \Delta u = 0 . $$ {#eq:fpde-schrodinger}
-At the frequency $\xi$ this is $\hat u_t = -4\pi^2 i |\xi|^2 \hat u$. The multiplier is $h_t(\xi) = e^{-4\pi^2 i t |\xi|^2}$. It is the factor of the heat equation at the imaginary time $it$. Now $|h_t| = 1$, and $t$ may be negative.
+By the table of Section 12.1 the multiplier is $h_t(\xi) = e^{-4\pi^2 i t |\xi|^2}$. It is the factor of the heat equation at the imaginary time $it$. Now $|h_t| = 1$, and $t$ may be negative.
 
 ::: theorem thm:fpde-schrodinger (The free Schrödinger equation)
 Let $f \in \mathcal{S}'(\mathbb{R}^n)$.
@@ -42,10 +42,10 @@ For $z > 0$ we have $\hat g_z(\xi) = e^{-4\pi^2 z|\xi|^2}$ by @eq:fpde-heat-kern
 
 Let $z = \varepsilon + it$ with $\varepsilon > 0$. The function $g_z * f$ has the transform $e^{-4\pi^2 (\varepsilon + it)|\xi|^2} \hat f(\xi)$. As $\varepsilon \to 0$ this tends to $h_t \hat f$ at each $\xi$, and it is at most $\lVert f \rVert_1$ in size. So it tends to $h_t \hat f$ in $\mathcal{S}'(\mathbb{R}^n)$ by dominated convergence, and $g_z * f \to u(t)$ in $\mathcal{S}'(\mathbb{R}^n)$.
 
-On the other side, $|e^{-|x|^2/(4z)}| = e^{-\varepsilon|x|^2/(4|z|^2)} \le 1$, so $|g_z| \le (4\pi|z|)^{-n/2} \le (4\pi|t|)^{-n/2}$. As $\varepsilon \to 0$, $\arg z \to \frac\pi2 \operatorname{sgn}(t)$. By dominated convergence $(g_z * f)(x)$ tends to the right side of @eq:fpde-schrodinger-kernel for each $x$, and all these functions are at most $(4\pi|t|)^{-n/2} \lVert f \rVert_1$. So the limit in $\mathcal{S}'(\mathbb{R}^n)$ is this function too.
+Now $|e^{-|x|^2/(4z)}| = e^{-\varepsilon|x|^2/(4|z|^2)} \le 1$, so $|g_z| \le (4\pi|z|)^{-n/2} \le (4\pi|t|)^{-n/2}$. As $\varepsilon \to 0$, $\arg z \to \frac\pi2 \operatorname{sgn}(t)$. By dominated convergence $(g_z * f)(x)$ tends to the right side of @eq:fpde-schrodinger-kernel for each $x$, and all these functions are at most $(4\pi|t|)^{-n/2} \lVert f \rVert_1$. So the limit in $\mathcal{S}'(\mathbb{R}^n)$ is this function too.
 :::
 
-The kernel has a constant absolute value, so it is not in $L^1(\mathbb{R}^n)$, and @thm:ftr-convolution does not apply to it. For $f \in L^1 \cap L^2$ the two facts stand side by side: $\int |u|^2$ is constant, and $\sup |u|$ falls like $|t|^{-n/2}$. So the solution must spread. Different frequencies travel at different speeds, and this is called *dispersion*.
+The kernel has a constant absolute value, so it is not in $L^1(\mathbb{R}^n)$, and @thm:ftr-convolution does not apply to it. For $f \in L^1 \cap L^2$ the integral $\int |u|^2$ is constant, and $\sup |u|$ falls like $|t|^{-n/2}$. So the solution must spread. Different frequencies travel at different speeds, and this is called *dispersion*.
 
 ## A wave packet
 
@@ -69,6 +69,12 @@ The density $|u(x, t)|^2$ of the wave packet with $k = 1$ at $t = 0$, $0.1$ and 
 :::
 
 ```go file=examples/N8/pde/pde.go region=schrodinger
+c := Forward(f)
+for k := range c {
+    xi := Freq(k, len(c), length)
+    c[k] *= cmplx.Exp(complex(0, -4*math.Pi*math.Pi*t*xi*xi))
+}
+u := Backward(c)
 ```
 
 In our tests the norm $\big( \frac LN \sum_j |u_j|^2 \big)^{1/2} = 2^{-1/4}$ of the packet stays constant to $12$ digits.

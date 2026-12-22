@@ -20,13 +20,13 @@ $$ K_t(x) = \frac{1}{(4\pi t)^{n/2}} \, e^{-|x|^2/(4t)} , \qquad t > 0 , \qquad 
 The integral is $\hat K_t(0) = 1$. In part 2 the substitution $x = \sqrt t \, z$ gives $\int_{|z| \ge \delta/\sqrt t} K_1(z) \, dz$, the tail of an integrable function. For part 3, both sides have the transform $e^{-4\pi^2 (s + t) |\xi|^2}$ by @thm:ftr-convolution, and @cor:ftr-injective applies. For part 4, $\partial_j^2 K_t = \big( \frac{x_j^2}{4t^2} - \frac{1}{2t} \big) K_t$, and the sum over $j$ is $\big( \frac{|x|^2}{4t^2} - \frac{n}{2t} \big) K_t = \partial_t K_t$.
 :::
 
-@fig:fpde-heat shows the kernel on the line. The width grows like $\sqrt t$: in a time $4t$ heat spreads only twice as far as in the time $t$.
+@fig:fpde-heat shows the kernel on the line. The width grows like $\sqrt t$.
 
 ::: figure fig:fpde-heat {fig=n8-fpde-heat width=0.8}
 The heat kernel on $\mathbb{R}$ at the times $t = 0.01$, $0.1$ and $1$. The heights at $0$ are $2.821$, $0.892$ and $0.282$, and each area is $1$.
 :::
 
-The next lemma extends @prop:lsp-mollify to kernels without compact support. It serves here with $K = K_1$ and $\varepsilon = \sqrt t$, since $K_t(x) = \varepsilon^{-n} K_1(x/\varepsilon)$. Section 12.4 uses it again.
+The next lemma extends @prop:lsp-mollify to kernels without compact support. It serves here with $K = K_1$ and $\varepsilon = \sqrt t$, since $K_t(x) = \varepsilon^{-n} K_1(x/\varepsilon)$.
 
 ::: lemma lem:fpde-means (Means with a positive kernel)
 Let $K \ge 0$ on $\mathbb{R}^n$ with $\int K = 1$, and let $K_\varepsilon(x) = \varepsilon^{-n} K(x/\varepsilon)$ for $\varepsilon > 0$.
@@ -118,6 +118,12 @@ On a computer we use a large interval $[-\frac L2, \frac L2)$ and $N$ samples. T
 :::
 
 ```go file=examples/N8/pde/pde.go region=heat
+c := Forward(f)
+for k := range c {
+    xi := Freq(k, len(c), length)
+    c[k] *= complex(math.Exp(-4*math.Pi*math.Pi*t*xi*xi), 0)
+}
+u := Backward(c)
 ```
 
 The program solves the equation for the periodic function $\sum_m f(x + mL)$. So its error is the heat that comes in from the copies next door. @exr:fpde-heat-compute measures it.

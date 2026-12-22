@@ -1,0 +1,11 @@
+key: tychonoff1935b
+type: article
+authors: [Andrey Tychonoff]
+title: Théorèmes d'unicité pour l'équation de la chaleur
+journal: Matematicheskii Sbornik
+volume: 42
+number: 2
+year: 1935
+pages: 199-216
+open: true
+note: In French. Shows that a solution of the heat equation on the line with a bound C e^{a x^2} is determined by its initial values, and gives a nonzero solution with the initial values 0 that grows faster. Zbl 0012.35501. It is not the paper of 1935 on function spaces.

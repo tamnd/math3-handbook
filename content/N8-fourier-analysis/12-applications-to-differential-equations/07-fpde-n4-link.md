@@ -12,7 +12,7 @@ The line has the same structure. The function $e^{2\pi i x \xi}$ is an eigenfunc
 
 If we extend $f$ to an odd function of period $2$, the sine series is its Fourier series. The convergence that N4 assumes is proved in Sections 2.3 (at a point), 2.5 (for means) and 3.3 (in $L^2$). Section 4.5 solves the heat equation there with the kernel $H_t$, and Poisson's summation formula ties the two kernels together: $H_t(\theta) = 2\pi \sum_{k \in \mathbb{Z}} K_t(\theta + 2\pi k)$. Heat on a circle is heat on the line that has wrapped around, and this is also the error of @alg:fpde-heat.
 
-N9 continues from here to domains, sources and energy methods. N23 looks at the Laplacian as an operator, for which the transform is the diagonal form.
+N9 continues from here to domains, sources and energy methods.
 
 ::: check chk:fpde-link-n4
 1. A string on $[0, 1]$ with fixed ends has $u_{tt} = u_{xx}$. Show that every solution of the form of a sine series has the period $2$ in $t$.

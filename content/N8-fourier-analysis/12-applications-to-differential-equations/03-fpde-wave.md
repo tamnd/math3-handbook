@@ -86,9 +86,19 @@ The front is not sharp in every dimension. For $n = 1$ the velocity term of @eq:
 :::
 
 ```go file=examples/N8/pde/pde.go region=wave
+c, d := Forward(f), Forward(g)
+for k := range c {
+    w := 2 * math.Pi * math.Abs(Freq(k, len(c), length))
+    s := t
+    if w > 0 {
+        s = math.Sin(w*t) / w
+    }
+    c[k] = complex(math.Cos(w*t), 0)*c[k] + complex(s, 0)*d[k]
+}
+u := Backward(c)
 ```
 
-The answer is right as long as no wave from a copy next door has arrived. There is no error in $t$: one step reaches any time.
+The answer is right as long as no wave from a copy next door has arrived. One step reaches any time $t$.
 
 ::: check chk:fpde-wave
 1. Let $n = 1$, $f = 0$, and let $g$ be the indicator of $[-1, 1]$. Find $u(0, t)$ for $t > 0$.

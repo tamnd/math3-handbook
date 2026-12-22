@@ -2,7 +2,7 @@
 title: Equations that become algebra
 ---
 
-The transform turns $\partial_j$ into the multiplication by $2\pi i \xi_j$ (@prop:tdis-rules). So it turns the Laplacian $\Delta = \partial_1^2 + \dots + \partial_n^2$ into the multiplication by $\sum_j (2\pi i \xi_j)^2 = -4\pi^2 |\xi|^2$. This holds for every tempered distribution.
+The transform turns $\partial_j$ into the multiplication by $2\pi i \xi_j$ (@prop:tdis-rules). So it turns the Laplacian $\Delta = \partial_1^2 + \dots + \partial_n^2$ into the multiplication by $\sum_j (2\pi i \xi_j)^2 = -4\pi^2 |\xi|^2$.
 
 ## Four equations
 
@@ -35,7 +35,7 @@ $$ \frac{v(t)(\varphi_t) - v(s)(\varphi_s)}{t - s} = v(t) \Big( \frac{\varphi_t 
 The first term is at most $C q_N(\cdot)$ of a function that tends to $0$ in $\mathcal{S}(\mathbb{R}^n)$. The second tends to $v(s)(\varphi_s')$ by continuity, and the third to $v'(s)(\varphi_s)$.
 :::
 
-We use the lemma in the same way for each equation. We test $\hat u(t)$ with a function $\varphi_t$ that solves the equation backwards at each frequency. Then the derivative is $0$, and $\hat u(t)$ is determined by the data.
+For each equation we test $\hat u(t)$ with a function $\varphi_t$ that solves the equation backwards at each frequency. Then the derivative is $0$, and the data determine $\hat u(t)$.
 
 ::: check chk:fpde-examples
 1. Find the factor of $\hat f(\xi)$ for $u_t = u_{xxx}$ on the line. What is its absolute value?

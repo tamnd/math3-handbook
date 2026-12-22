@@ -9,7 +9,7 @@ The **Poisson kernel for the half-plane** is the family of functions
 $$ P_y(x) = \frac{1}{\pi} \, \frac{y}{x^2 + y^2} , \qquad y > 0 , \qquad \text{with } \hat P_y(\xi) = e^{-2\pi y |\xi|} . $$ {#eq:fpde-half-plane-kernel}
 :::
 
-N5 wrote $Q_y$ for this kernel. We have $P_y > 0$, $\int P_y = \hat P_y(0) = 1$ and $P_y(x) = y^{-1} P_1(x/y)$. So @lem:fpde-means applies with $\varepsilon = y$. The product of the factors gives $P_y * P_{y'} = P_{y + y'}$. With $z = x + iy$ we have $P_y(x) = -\frac1\pi \operatorname{Im} \frac1z$, which is harmonic on $U$. @fig:fpde-half-plane shows the kernel. It falls only like $x^{-2}$.
+N5 wrote $Q_y$ for this kernel. We have $P_y > 0$, $\int P_y = \hat P_y(0) = 1$ and $P_y(x) = y^{-1} P_1(x/y)$. So @lem:fpde-means applies with $\varepsilon = y$. The product of the factors gives $P_y * P_{y'} = P_{y + y'}$. With $z = x + iy$ we have $P_y(x) = -\frac1\pi \operatorname{Im} \frac1z$, which is harmonic on $U$. The kernel falls only like $x^{-2}$ (@fig:fpde-half-plane).
 
 ::: figure fig:fpde-half-plane {fig=n8-fpde-half-plane width=0.8}
 The Poisson kernel for the half-plane at the heights $y = 0.1$, $0.5$ and $1$. The values at $x = 0$ are $\frac{1}{\pi y} = 3.183$, $0.637$ and $0.318$, and each area is $1$.
@@ -39,7 +39,7 @@ The function $e^{-2\pi y|\xi|}$ has a corner at $\xi = 0$, so it is not of tempe
 
 N5 found harmonic functions in the unit disc by @thm:harm-poisson-formula. The map $\phi(z) = \frac{z - i}{z + i}$ takes $U$ onto the disc, $i$ to $0$, and the line onto the circle without the point $1$. A point $s$ of the line goes to $e^{i\theta} = \phi(s)$, with $\frac{d\theta}{ds} = \frac{\phi'(s)}{i \, \phi(s)} = \frac{2}{(s + i)(s - i)} = \frac{2}{1 + s^2}$. For $z \in U$ we have $1 - |\phi(z)|^2 = \frac{4y}{|z + i|^2}$ and $|\phi(s) - \phi(z)|^2 = \frac{4 |s - z|^2}{(1 + s^2) |z + i|^2}$. So the kernel of the disc turns into ours:
 $$ \frac{1}{2\pi} \, \frac{1 - |\phi(z)|^2}{|\phi(s) - \phi(z)|^2} \, d\theta = \frac1\pi \, \frac{y}{|s - z|^2} \, ds = P_y(x - s) \, ds . $$
-A harmonic function stays harmonic after a holomorphic change of variable. This is why the two formulas are one.
+A harmonic function stays harmonic after a holomorphic change of variable.
 
 ## The conjugate function
 

@@ -2,7 +2,7 @@
 title: Fourier multipliers and elliptic equations
 ---
 
-Every solution so far multiplies the transform by a fixed function of $\xi$. We now give this operation a name.
+Every solution so far multiplies the transform by a function of $\xi$.
 
 ::: definition def:fpde-multiplier (Fourier multiplier)
 Let $m$ be a function on $\mathbb{R}^n$. The operator $T_m$ takes $u$ to the inverse transform of $m \hat u$. It is defined in two cases.
@@ -13,7 +13,7 @@ Let $m$ be a function on $\mathbb{R}^n$. The operator $T_m$ takes $u$ to the inv
 The function $m$ is a **Fourier multiplier**, and $T_m$ is the operator with the multiplier $m$.
 :::
 
-If both cases apply to $m$, they agree on $L^2(\mathbb{R}^n)$ by @thm:tdis-l2-restriction. In both cases $T_m T_k = T_{mk}$, so operators with multipliers commute with each other. In the second case Plancherel's theorem gives $\lVert T_m f \rVert_2 \le \lVert m \rVert_\infty \lVert f \rVert_2$, and @exr:fpde-multiplier-norm shows that $\lVert m \rVert_\infty$ is the norm of $T_m$.
+If both cases apply to $m$, they agree on $L^2(\mathbb{R}^n)$ by @thm:tdis-l2-restriction. In both cases $T_m T_k = T_{mk}$, so these operators commute. In the second case Plancherel's theorem gives $\lVert T_m f \rVert_2 \le \lVert m \rVert_\infty \lVert f \rVert_2$, and @exr:fpde-multiplier-norm shows that $\lVert m \rVert_\infty$ is the norm of $T_m$.
 
 The heat, wave and Schrödinger factors are in case 1. The factor $e^{-2\pi y|\xi|}$ of the half-plane and the multiplier $-i \operatorname{sgn}(\xi)$ of the Hilbert transform are only in case 2. @fig:fpde-multiplier compares three of them.
 
@@ -32,7 +32,7 @@ Part 2 is the rule for derivatives (@prop:tdis-rules), and part 1 is the case $\
 
 ## An elliptic equation
 
-To solve $u - \Delta u = f$ we divide by $1 + 4\pi^2 |\xi|^2$, which has no zero. An operator like $1 - \Delta$, whose multiplier is at least a constant times $|\xi|^2$ for large $|\xi|$, is called *elliptic*. The next theorem says that nothing is lost: $u$ has two derivatives more than $f$, in every direction.
+To solve $u - \Delta u = f$ we divide by $1 + 4\pi^2 |\xi|^2$, which has no zero. An operator like $1 - \Delta$, whose multiplier is at least a constant times $|\xi|^2$ for large $|\xi|$, is called *elliptic*. The next theorem gives $u$ two derivatives more than $f$.
 
 ::: theorem thm:fpde-elliptic (Two derivatives gained)
 Let $f \in \mathcal{S}'(\mathbb{R}^n)$. There is exactly one $u \in \mathcal{S}'(\mathbb{R}^n)$ with $u - \Delta u = f$. It is given by $\hat u = \frac{\hat f}{1 + 4\pi^2 |\xi|^2}$. If $f \in H^s(\mathbb{R}^n)$ for some $s \in \mathbb{R}$, then $u \in H^{s + 2}(\mathbb{R}^n)$ and
@@ -44,7 +44,7 @@ If $f \in \mathcal{S}(\mathbb{R}^n)$, then $u \in \mathcal{S}(\mathbb{R}^n)$.
 The equation is equivalent to $(1 + 4\pi^2 |\xi|^2) \hat u = \hat f$. The functions $1 + 4\pi^2 |\xi|^2$ and $m = \frac{1}{1 + 4\pi^2 |\xi|^2}$ are both of temperate growth, and their product is $1$. So the equation is equivalent to $\hat u = m \hat f$, which gives existence and uniqueness, and $u = T_m f \in \mathcal{S}(\mathbb{R}^n)$ for $f \in \mathcal{S}(\mathbb{R}^n)$. If $\hat f$ is a function, then so is $\hat u$, and $1 + |\xi|^2 \le 1 + 4\pi^2 |\xi|^2 \le 4\pi^2 (1 + |\xi|^2)$ gives $(1 + |\xi|^2) |\hat u| \le |\hat f| \le 4\pi^2 (1 + |\xi|^2) |\hat u|$. We square, multiply by $(1 + |\xi|^2)^s$ and integrate.
 :::
 
-By the Sobolev embedding (@thm:tdis-sobolev-embedding) $u$ is of class $C^k$ as soon as $s + 2 > \frac n2 + k$. If $f$ is in $H^s$ for every $s$, then $u$ has derivatives of all orders.
+By the Sobolev embedding (@thm:tdis-sobolev-embedding) $u$ is of class $C^k$ as soon as $s + 2 > \frac n2 + k$.
 
 ::: example ex:fpde-elliptic-box (A right side with jumps)
 Let $n = 1$ and $f = \mathbf{1}_{[-1, 1]}$. The kernel is $\frac12 e^{-|x|}$ (@ex:ftr-four), so $u(x) = \frac12 \int_{-1}^1 e^{-|x - y|} \, dy$, which is
@@ -56,7 +56,7 @@ At $x = \pm 1$ both $u$ and $u'$ are continuous, and $u'' = u - f$ jumps where $
 Left: $f = \mathbf{1}_{[-1, 1]}$ (thin) and the solution $u$ of $u - u'' = f$, with $u(0) = 0.632$ and $u(1) = 0.432$. Right: $\hat f(\xi) = \frac{\sin 2\pi\xi}{\pi \xi}$ (thin) and $\hat u(\xi) = \frac{\hat f(\xi)}{1 + 4\pi^2 \xi^2}$.
 :::
 
-The same division solves equations with a convolution, which are not differential equations.
+The same division solves equations with a convolution.
 
 ::: example ex:fpde-integral-equation (An integral equation of convolution type)
 Let $f \in L^2(\mathbb{R})$, and look for $u \in L^2(\mathbb{R})$ with
@@ -68,7 +68,7 @@ This is the only solution in $L^2(\mathbb{R})$, because the factor in front of $
 
 ## The Laplacian itself
 
-For $-\Delta u = f$ the factor $4\pi^2 |\xi|^2$ vanishes at $\xi = 0$. Uniqueness fails: the solutions of $\Delta u = 0$ in $\mathcal{S}'(\mathbb{R}^n)$ are the harmonic polynomials (@exr:tdis-liouville). A solution of $-\Delta \Phi = \delta$ on $\mathbb{R}^3$ is $\Phi(x) = \frac{1}{4\pi|x|}$, by @eq:tdis-newton. The heat kernel finds it again. For $\xi \ne 0$ we have $\int_0^\infty e^{-4\pi^2 t|\xi|^2} \, dt = \frac{1}{4\pi^2 |\xi|^2}$. On the other side, the substitution $s = \frac{|x|^2}{4t}$ gives for $n = 3$
+For $-\Delta u = f$ the factor $4\pi^2 |\xi|^2$ vanishes at $\xi = 0$. Uniqueness fails: the solutions of $\Delta u = 0$ in $\mathcal{S}'(\mathbb{R}^n)$ are the harmonic polynomials (@exr:tdis-liouville). A solution of $-\Delta \Phi = \delta$ on $\mathbb{R}^3$ is $\Phi(x) = \frac{1}{4\pi|x|}$, by @eq:tdis-newton. The heat kernel finds it again. For $\xi \ne 0$ we have $\int_0^\infty e^{-4\pi^2 t|\xi|^2} \, dt = \frac{1}{4\pi^2 |\xi|^2}$. The substitution $s = \frac{|x|^2}{4t}$ gives for $n = 3$
 $$ \int_0^\infty K_t(x) \, dt = \frac{1}{4 \pi^{3/2} |x|} \int_0^\infty s^{-1/2} e^{-s} \, ds = \frac{1}{4\pi|x|} , $$ {#eq:fpde-heat-newton}
 since the last integral is $\sqrt\pi$. So $\Phi$ is the temperature at $x$ added up over all times, after a unit of heat at $0$. For $n = 1$ and $n = 2$ the integral over large $t$ diverges, because $t^{-n/2}$ is not integrable there.
 
