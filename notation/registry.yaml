@@ -887,6 +887,8 @@ symbols:
         meaning: the solution of the homological equation
       - scope: G6/10-fuchsian-groups
         meaning: the map z -> -1/z of the upper half-plane
+      - scope: C6/01-lti-systems
+        meaning: 'the shift of a signal by one step to the right, (Sx)[n] = x[n-1]'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -2161,6 +2163,8 @@ symbols:
         meaning: the L^p norm of a function on R^n named by its subscript, as \lVert f \rVert_1 and \lVert f \rVert_2
       - scope: C6
         meaning: the p-norm of a vector or a signal with p, the max norm with \infty, and the number of nonzero entries with 0
+      - scope: C6/01-lti-systems
+        meaning: 'the p-norm of a signal, named by its subscript, with the supremum for \infty'
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -2805,6 +2809,8 @@ symbols:
         meaning: the convolution of two functions on a finite abelian group G, the mean of f(x - y) g(y) over y in G
       - scope: N8/10-pontryagin-duality
         meaning: the convolution of two functions on a locally compact abelian group G, the integral of f(x - y) g(y) dy over G for a Haar measure
+      - scope: C6/01-lti-systems
+        meaning: 'the convolution of two sequences, the sum of x[k] h[n-k] over k'
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -2972,6 +2978,8 @@ symbols:
         meaning: the check polynomial (x^n - 1)/g of a cyclic code
       - scope: N9/02-transport-characteristics
         meaning: the step in space of a scheme on a grid
+      - scope: C6/01-lti-systems
+        meaning: 'the impulse response of a linear time-invariant system'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -3075,6 +3083,8 @@ symbols:
         meaning: the type with type variables of a pure term M, from which its type equations start
       - scope: D4/05-local-lemma
         meaning: the witness tree of the step t of a run of the resampling algorithm, as tau(t)
+      - scope: C6/01-lti-systems
+        meaning: 'the group delay of a filter at the frequency omega, in samples'
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -3137,6 +3147,8 @@ symbols:
         meaning: the difference theta_1 - theta_2 of the angles of a double pendulum
       - scope: A9
         meaning: a base of a root system, the set of the simple roots
+      - scope: C6/02-sampling
+        meaning: the step of a uniform quantizer
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -3812,6 +3824,8 @@ symbols:
     local:
       - scope: N8/03-l2-theory
         meaning: the complex two-sided sequences with the sum of |c_n|^p finite, used here for p = 2 as \ell^2(Z)
+      - scope: C6/01-lti-systems
+        meaning: 'the complex two-sided signals x[n] with the sum of |x[n]|^p finite, and the bounded signals for p = \infty'
   - latex: 'd_H(u, v)'
     meaning: the Hamming distance of two words of the same length, the number of places where they differ
     concept: hamming-distance
@@ -4024,6 +4038,8 @@ symbols:
         meaning: an angle function of the unit tangent of a plane curve
       - scope: G6/07-abel-jacobi
         meaning: the Riemann theta function
+      - scope: C6/01-lti-systems
+        meaning: 'the phase of a filter, the angle of its frequency response at omega'
   - latex: '\psi(.)'
     meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
     concept: chebyshev-function
@@ -5042,6 +5058,8 @@ symbols:
         meaning: the rate of an Ornstein-Uhlenbeck process
       - scope: N9/06-wave-equation
         meaning: the Courant number c tau / delta of the leapfrog scheme
+      - scope: C6/02-sampling
+        meaning: the factor of oversampling, the sampling rate divided by the Nyquist rate
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5115,6 +5133,8 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: C5/08-mixture-models
         meaning: the expected complete-data log-likelihood Q(theta | theta') of the E step of EM
+      - scope: C6/02-sampling
+        meaning: the uniform quantizer, the nearest multiple of the step Δ to x
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -5482,6 +5502,9 @@ symbols:
     meaning: the point x with the coordinate 1 added, as (x_1, x_2, 1)
     concept: conic-matrix
     volume: G2
+    local:
+      - scope: C6/01-lti-systems
+        meaning: 'the transform of a signal, the sum of x[n] e^{-in omega} over n, as hat x(omega)'
   # P2 Statistics, Chapter 6
   - latex: 'H_1'
     meaning: the alternative hypothesis of a test, the statement that the parameter lies in the set Theta_1
@@ -5658,6 +5681,8 @@ symbols:
         meaning: the primal residual r_k = A x_k + B z_k - c of ADMM
       - scope: D5/12-expander-codes
         meaning: the rate of the inner code, as r_0
+      - scope: C6/01-lti-systems
+        meaning: 'the cross-correlation r_{xy} of two signals, and the autocorrelation r_x of a signal x'
   - latex: '\mathrm{O}^+(2,1)'
     meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
     concept: lorentz-group
@@ -5990,6 +6015,10 @@ symbols:
         meaning: 'the designed distance of a BCH code'
       - scope: N9/06-wave-equation
         meaning: the step in space of a grid on the line
+      - scope: C6/01-lti-systems
+        meaning: 'the unit impulse, with delta[0] = 1 and delta[n] = 0 for the other n'
+      - scope: C6/02-sampling
+        meaning: the largest gap between two samples that follow each other
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -7933,6 +7962,8 @@ symbols:
         meaning: the distribution function of the gaps
       - scope: N9/02-transport-characteristics
         meaning: the speed a(g(x)) of the value that starts at x
+      - scope: C6/02-sampling
+        meaning: the sampling rate, the number of samples per unit of time
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -8626,6 +8657,8 @@ symbols:
         meaning: the Weyl group of a root system
       - scope: P4/08-branching-processes
         meaning: the limit of the ratios Z_n/m^n of a branching process
+      - scope: C6/02-sampling
+        meaning: the width of the band [-W/2, W/2] of a band-limited function
       - scope: N9/11-fourier-fundamental
         meaning: the forward fundamental solution of the wave operator
   # P3 Probability Theory, Chapter 9, symbol tables
@@ -10376,6 +10409,9 @@ symbols:
     meaning: a radius up to which v(x) is at most the mean of v
     concept: subharmonic-function
     volume: N9
+    local:
+      - scope: C6/01-lti-systems
+        meaning: 'the cross-correlation r_{xy} of two signals, and the autocorrelation r_x of a signal x'
   - latex: '\Delta_h'
     meaning: the five-point Laplacian on a grid with the step h
     volume: N9
@@ -10805,6 +10841,35 @@ symbols:
   - latex: '\operatorname{supp} x'
     meaning: the set of the indices where a vector x is not 0
     concept: sparse-vector
+    volume: C6
+  # C6 Signal Processing, Chapter 1
+  - latex: '\tilde s'
+    meaning: the reversed signal with conjugate values, tilde s[n] = conj(s[-n]), the impulse response of the matched filter for s
+    concept: matched-filter
+    volume: C6
+  # C6 Signal Processing, Chapter 2
+  - latex: '\mathcal{B}_F'
+    meaning: the space of the functions in L^2(R) that are band-limited to [-F/2, F/2]
+    concept: band-limited-function
+    volume: C6
+  - latex: 'P_F'
+    meaning: the ideal filter, which keeps the frequencies in [-F/2, F/2] and removes the others
+    concept: anti-aliasing-filter
+    volume: C6
+  - latex: 'Hx'
+    meaning: the zero-order hold of a signal x, which keeps each sample until the next one
+    concept: zero-order-hold
+    volume: C6
+  - latex: 'Lx'
+    meaning: the function that joins the samples of a signal x by lines
+    volume: C6
+  - latex: '\downarrow_M .'
+    meaning: downsampling, which keeps the values of a signal x at the multiples of M
+    concept: downsampling
+    volume: C6
+  - latex: '\uparrow_M .'
+    meaning: upsampling, which puts M - 1 zeros after each value of a signal x
+    concept: upsampling
     volume: C6
   # N9 Partial Differential Equations, Chapter 11
   - latex: '\Box'

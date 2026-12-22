@@ -5031,6 +5031,242 @@
     vi: [các rôto bị kích]
   home: C8/11-perturbation-kam/06-kam-standard-map
   prerequisites: [hamiltonian-function]
+
+# C6 Chapter 1 Linear time-invariant systems
+- id: linear-time-invariant-system
+  term:
+    en: linear time-invariant system
+    vi: hệ tuyến tính bất biến theo thời gian
+  forms:
+    en: [LTI system, LTI systems, linear time-invariant systems]
+    vi: [hệ LTI]
+  home: C6/01-lti-systems/01-ltis-opening
+  prerequisites: [linear-map, sequence-space]
+- id: unit-impulse
+  term:
+    en: unit impulse
+    vi: xung đơn vị
+  forms:
+    en: [unit impulses]
+    vi: [các xung đơn vị]
+  home: C6/01-lti-systems/02-ltis-impulse
+  prerequisites: [linear-time-invariant-system]
+- id: impulse-response
+  term:
+    en: impulse response
+    vi: đáp ứng xung
+  forms:
+    en: [impulse responses]
+    vi: [các đáp ứng xung]
+  home: C6/01-lti-systems/02-ltis-impulse
+  prerequisites: [unit-impulse, linear-time-invariant-system]
+- id: convolution-of-sequences
+  term:
+    en: convolution of sequences
+    vi: tích chập của dãy
+  forms:
+    en: [convolutions of sequences]
+    vi: [tích chập các dãy]
+  home: C6/01-lti-systems/03-ltis-convolution
+  prerequisites: [impulse-response, convolution-of-functions]
+- id: causal-system
+  term:
+    en: causal system
+    vi: hệ nhân quả
+  forms:
+    en: [causal systems, causal filter, causal filters]
+    vi: [bộ lọc nhân quả]
+  home: C6/01-lti-systems/03-ltis-convolution
+  prerequisites: [linear-time-invariant-system]
+- id: finite-impulse-response
+  term:
+    en: finite impulse response
+    vi: đáp ứng xung hữu hạn
+  forms:
+    en: [FIR filter, FIR filters]
+    vi: [bộ lọc FIR]
+  home: C6/01-lti-systems/03-ltis-convolution
+  prerequisites: [impulse-response]
+- id: infinite-impulse-response
+  term:
+    en: infinite impulse response
+    vi: đáp ứng xung vô hạn
+  forms:
+    en: [IIR filter, IIR filters]
+    vi: [bộ lọc IIR]
+  home: C6/01-lti-systems/03-ltis-convolution
+  prerequisites: [impulse-response]
+- id: bibo-stability
+  term:
+    en: bounded-input bounded-output stable
+    vi: ổn định đầu vào bị chặn đầu ra bị chặn
+  forms:
+    en: [BIBO stable, BIBO stability]
+    vi: [ổn định BIBO]
+  home: C6/01-lti-systems/04-ltis-stability
+  prerequisites: [convolution-of-sequences]
+- id: frequency-response
+  term:
+    en: frequency response
+    vi: đáp ứng tần số
+  forms:
+    en: [frequency responses]
+    vi: [các đáp ứng tần số]
+  home: C6/01-lti-systems/05-ltis-frequency
+  prerequisites: [impulse-response, fourier-coefficient]
+- id: group-delay
+  term:
+    en: group delay
+    vi: trễ nhóm
+  forms:
+    en: [group delays]
+    vi: [độ trễ nhóm]
+  home: C6/01-lti-systems/06-ltis-delay
+  prerequisites: [frequency-response]
+- id: cross-correlation
+  term:
+    en: cross-correlation
+    vi: tương quan chéo
+  forms:
+    en: [cross-correlations]
+    vi: [hàm tương quan chéo]
+  home: C6/01-lti-systems/07-ltis-matched
+  prerequisites: [convolution-of-sequences]
+- id: autocorrelation
+  term:
+    en: autocorrelation
+    vi: tự tương quan
+  forms:
+    en: [autocorrelations]
+    vi: [hàm tự tương quan]
+  home: C6/01-lti-systems/07-ltis-matched
+  prerequisites: [cross-correlation]
+- id: white-noise
+  term:
+    en: white noise
+    vi: nhiễu trắng
+  home: C6/01-lti-systems/07-ltis-matched
+  prerequisites: [uncorrelated]
+- id: matched-filter
+  term:
+    en: matched filter
+    vi: bộ lọc phối hợp
+  forms:
+    en: [matched filters]
+    vi: [các bộ lọc phối hợp]
+  home: C6/01-lti-systems/07-ltis-matched
+  prerequisites: [autocorrelation, white-noise]
+
+# C6 Chapter 2 The sampling theorem
+- id: folding-frequency
+  term:
+    en: folding frequency
+    vi: tần số gấp
+  forms:
+    en: [folding frequencies]
+    vi: [các tần số gấp]
+  home: C6/02-sampling/01-smpl-opening
+  prerequisites: [aliasing]
+- id: anti-aliasing-filter
+  term:
+    en: anti-aliasing filter
+    vi: bộ lọc chống chồng phổ
+  forms:
+    en: [anti-aliasing filters]
+    vi: [các bộ lọc chống chồng phổ]
+  home: C6/02-sampling/03-smpl-space
+  prerequisites: [aliasing, folding-frequency, fourier-transform]
+- id: oversampling
+  term:
+    en: oversampling
+    vi: lấy mẫu vượt mức
+  forms:
+    en: [oversampled]
+    vi: [lấy mẫu dư]
+  home: C6/02-sampling/04-smpl-oversampling
+  prerequisites: [nyquist-rate, band-limited-function]
+- id: zero-order-hold
+  term:
+    en: zero-order hold
+    vi: khâu giữ bậc không
+  forms:
+    en: [zero-order holds]
+    vi: [các khâu giữ bậc không]
+  home: C6/02-sampling/05-smpl-hold
+  prerequisites: [fourier-transform]
+- id: uniform-quantizer
+  term:
+    en: uniform quantizer
+    vi: bộ lượng tử hóa đều
+  forms:
+    en: [uniform quantizers, quantization]
+    vi: [lượng tử hóa]
+  home: C6/02-sampling/06-smpl-quantization
+  prerequisites: [floor-function]
+- id: quantization-error
+  term:
+    en: quantization error
+    vi: sai số lượng tử hóa
+  forms:
+    en: [quantization errors]
+    vi: [các sai số lượng tử hóa]
+  home: C6/02-sampling/06-smpl-quantization
+  prerequisites: [uniform-quantizer]
+- id: dither
+  term:
+    en: dither
+    vi: nhiễu rung
+  forms:
+    en: [dithered]
+    vi: [nhiễu dither]
+  home: C6/02-sampling/06-smpl-quantization
+  prerequisites: [quantization-error, independent-random-variables]
+- id: sigma-delta-modulation
+  term:
+    en: sigma-delta modulation
+    vi: điều chế sigma-delta
+  forms:
+    en: [sigma-delta converter, sigma-delta converters]
+    vi: [bộ chuyển đổi sigma-delta]
+  home: C6/02-sampling/07-smpl-sigma-delta
+  prerequisites: [oversampling, uniform-quantizer]
+- id: bandpass-sampling
+  term:
+    en: bandpass sampling
+    vi: lấy mẫu thông dải
+  forms:
+    en: [bandpass-sampled]
+    vi: [lấy mẫu tín hiệu thông dải]
+  home: C6/02-sampling/08-smpl-irregular
+  prerequisites: [shannon-sampling-theorem]
+- id: irregular-sampling
+  term:
+    en: irregular sampling
+    vi: lấy mẫu không đều
+  forms:
+    en: [irregular samples]
+    vi: [các mẫu không đều]
+  home: C6/02-sampling/08-smpl-irregular
+  prerequisites: [band-limited-function, wirtinger-inequality]
+- id: downsampling
+  term:
+    en: downsampling
+    vi: giảm mẫu
+  forms:
+    en: [downsampled]
+    vi: [hạ tần số lấy mẫu]
+  home: C6/02-sampling/09-smpl-rate
+  prerequisites: [aliasing]
+- id: upsampling
+  term:
+    en: upsampling
+    vi: tăng mẫu
+  forms:
+    en: [upsampled]
+    vi: [nâng tần số lấy mẫu]
+  home: C6/02-sampling/09-smpl-rate
+  prerequisites: [linear-map]
+
 # C6 Signal Processing, Chapter 9: Sparse representations.
 - id: sparse-vector
   term:
