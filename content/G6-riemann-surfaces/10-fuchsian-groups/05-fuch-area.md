@@ -18,7 +18,7 @@ Add to $P$ its vertices at infinity and glue the sides. The result is a closed s
 Let $\Gamma$ have a fundamental polygon $P$. The **signature of the Fuchsian group** $\Gamma$ is $(g; m_1, \dots, m_r; s)$, where $g$ is the genus of the closed surface above. The $m_i$ are the numbers $|\Gamma_v| \geq 2$ for the vertex cycles in $H$, and $s$ is the number of cycles of vertices at infinity. If $s = 0$, we write $(g; m_1, \dots, m_r)$.
 :::
 
-The surface without the $s$ points is $H/\Gamma$, and the $m_i$ are the orders of the elliptic points in $H/\Gamma$. So the signature belongs to $\Gamma$, not to $P$.
+The $m_i$ are the orders of the elliptic points in $H/\Gamma$. If $P$ is compact, the closed surface is $H/\Gamma$, since a continuous bijection from a compact space onto a Hausdorff space is a homeomorphism. In general it is $H/\Gamma$ together with $s$ points, one for each orbit of cusps. We state this without proof and do not use it. So the signature belongs to $\Gamma$, not to $P$.
 
 ## The area
 

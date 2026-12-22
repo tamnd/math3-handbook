@@ -2,7 +2,7 @@
 title: Moduli
 ---
 
-A compact surface of genus $g \geq 1$ is not determined by $g$. How many surfaces of genus $g$ are there? For $g = 1$ we have a full answer.
+A compact surface of genus $g \geq 1$ is not determined by $g$. This section asks how many surfaces of genus $g$ there are. For $g = 1$ we have a full answer.
 
 ## The tori
 
