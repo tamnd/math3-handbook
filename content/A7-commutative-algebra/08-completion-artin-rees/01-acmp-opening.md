@@ -19,10 +19,10 @@ The same construction works for polynomials. In $k[x]$ the element $1 - x$ has n
 $$ (1 - x)(1 + x + x^2 + \dots + x^{n-1}) = 1 - x^n $$
 is $1$ modulo $x^n$. The compatible sequence of these sums is the power series $1 + x + x^2 + \cdots$ in $k[[x]]$. The ideal $(x)$ takes the place of $(5)$.
 
-This chapter does this for any ring $A$, any ideal $I$ and any module $M$. @sec:acmp-topology makes "close modulo a high power of $I$" into a topology, and @sec:acmp-completion adds the missing limits. For Noetherian rings the construction behaves well, and the reason is the Artin-Rees lemma of @sec:acmp-artin-rees. From it we get that completion keeps exact sequences (@sec:acmp-exact) and Noetherian rings (@sec:acmp-noetherian). We also find which elements are lost on the way (@sec:acmp-krull-intersection). @sec:acmp-hensel lifts roots by Newton's method, as we did here by hand. @fig:acmp-map shows how the results depend on one another.
+This chapter does this for any ring $A$, any ideal $I$ and any module $M$. @sec:acmp-topology makes "close modulo a high power of $I$" into a topology, and @sec:acmp-completion adds the missing limits. For Noetherian rings the construction behaves well. The Artin-Rees lemma of @sec:acmp-artin-rees shows that completion keeps exact sequences (@sec:acmp-exact), and which elements are lost on the way (@sec:acmp-krull-intersection). The completion is again a Noetherian ring (@sec:acmp-noetherian). @sec:acmp-hensel lifts roots by Newton's method, as we did here by hand. @fig:acmp-map shows how the results depend on one another.
 
 ::: figure fig:acmp-map {fig=a7-acmp-map width=0.85}
-The steps of the chapter. Most of the arrows start at the Artin-Rees lemma, which needs a Noetherian ring and finitely generated modules.
+The steps of the chapter. The Artin-Rees lemma, for finitely generated modules over a Noetherian ring, gives exactness and the Krull intersection theorem.
 :::
 
 ::: check chk:acmp-opening
