@@ -7559,3 +7559,120 @@
     vi: công thức số chiều Weyl
   home: A9/12-weyl-character-formula/07-wchf-dimension
   prerequisites: [weyl-character-formula]
+- id: cochain-complex
+  term:
+    en: cochain complex
+    vi: phức đối xích
+  forms:
+    en: [cochain complexes]
+    vi: [các phức đối xích]
+  home: A10/01-chain-complexes/02-chcx-complexes
+  prerequisites: [additive-category, chain-complex]
+  mathlib: CochainComplex
+- id: morphism-of-complexes
+  term:
+    en: morphism of complexes
+    vi: cấu xạ phức
+  forms:
+    en: [morphisms of complexes]
+    vi: [các cấu xạ phức]
+  home: A10/01-chain-complexes/02-chcx-complexes
+  prerequisites: [cochain-complex]
+- id: acyclic-complex
+  term:
+    en: acyclic complex
+    vi: phức khớp hoàn toàn
+  forms:
+    en: [acyclic complexes]
+  home: A10/01-chain-complexes/02-chcx-complexes
+  prerequisites: [cochain-complex, exact-sequence]
+  mathlib: HomologicalComplex.Acyclic
+- id: homotopy-of-complexes
+  term:
+    en: homotopy between morphisms of complexes
+    vi: đồng luân giữa các cấu xạ phức
+  forms:
+    en: [homotopies between morphisms of complexes]
+  home: A10/01-chain-complexes/04-chcx-homotopy
+  prerequisites: [morphism-of-complexes]
+  mathlib: Homotopy
+- id: homotopy-category-complexes
+  term:
+    en: homotopy category of complexes
+    vi: phạm trù đồng luân các phức
+  home: A10/01-chain-complexes/04-chcx-homotopy
+  prerequisites: [homotopy-of-complexes]
+  mathlib: HomotopyCategory
+- id: contractible-complex
+  term:
+    en: contractible complex
+    vi: phức co rút được
+  forms:
+    en: [contractible complexes]
+  home: A10/01-chain-complexes/04-chcx-homotopy
+  prerequisites: [homotopy-of-complexes]
+- id: quasi-isomorphism
+  term:
+    en: quasi-isomorphism
+    vi: tựa đẳng cấu
+  forms:
+    en: [quasi-isomorphisms, quasi-isomorphic]
+    vi: [các tựa đẳng cấu]
+  home: A10/01-chain-complexes/05-chcx-quasi-isomorphisms
+  prerequisites: [morphism-of-complexes, homology-of-complex]
+  mathlib: QuasiIso
+- id: shift-of-complex
+  term:
+    en: shift of a complex
+    vi: phép dịch chuyển phức
+  forms:
+    en: [shifts of complexes]
+  home: A10/01-chain-complexes/06-chcx-shift
+  prerequisites: [cochain-complex]
+  mathlib: CochainComplex.shiftFunctor
+- id: truncation-of-complex
+  term:
+    en: truncation of a complex
+    vi: phép cắt cụt phức
+  forms:
+    en: [truncations of complexes]
+  home: A10/01-chain-complexes/06-chcx-shift
+  prerequisites: [cochain-complex]
+- id: hom-complex
+  term:
+    en: Hom complex
+    vi: phức Hom
+  forms:
+    en: [Hom complexes]
+    vi: [các phức Hom]
+  home: A10/01-chain-complexes/07-chcx-hom-tensor
+  prerequisites: [homotopy-of-complexes, shift-of-complex]
+  mathlib: CochainComplex.HomComplex
+- id: tensor-product-of-complexes
+  term:
+    en: tensor product of complexes
+    vi: tích tenxơ của các phức
+  forms:
+    en: [tensor products of complexes]
+  home: A10/01-chain-complexes/07-chcx-hom-tensor
+  prerequisites: [cochain-complex, tensor-product-modules]
+- id: double-complex-commuting
+  term:
+    en: double complex
+    vi: phức kép
+  forms:
+    en: [double complexes]
+    vi: [các phức kép]
+  home: A10/01-chain-complexes/08-chcx-double
+  prerequisites: [cochain-complex]
+  mathlib: HomologicalComplex₂
+- id: total-complex
+  term:
+    en: total complex
+    vi: phức toàn phần
+  forms:
+    en: [total complexes]
+    vi: [các phức toàn phần]
+  home: A10/01-chain-complexes/08-chcx-double
+  prerequisites: [double-complex-commuting]
+  mathlib: HomologicalComplex₂.total
