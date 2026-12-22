@@ -68,8 +68,6 @@ func CurvatureAlong(e jacobi.Ellipsoid, p [3]float64, a, h float64) func(t float
 	}
 }
 
-// region cut
-
 // Fan holds the points at the times h, 2h, ... of the geodesics from p in equally many directions between 0 and 2 pi.
 type Fan struct {
 	F Exp
@@ -87,6 +85,8 @@ func NewFan(f Exp, end float64, n, k int) Fan {
 	}
 	return fan
 }
+
+// region cut
 
 // Cut returns the cut distance c in the direction a, and the direction b of a second shortest geodesic to the cut point.
 // The points after the cut point, and only these, have a shorter geodesic. So a bisection over the times of the fan
@@ -108,6 +108,8 @@ func (f Fan) Cut(a float64) (c, b float64, ok bool) {
 	b, c, ok = solve(func(b, c float64) []float64 { return diff(f.F(a, c), f.F(b, c)) }, b, (s+t)/2)
 	return c, b, ok && c > 0 && c <= t && apart(a, b) > 1e-3
 }
+
+// endregion
 
 // shorter looks for a direction b and a time s < mH with F(b, s) = F(a, mH). It starts Newton's method at each point
 // of the fan that is nearer to F(a, mH) than its neighbours.
@@ -154,8 +156,6 @@ func solve(g func(x, y float64) []float64, x, y float64) (float64, float64, bool
 	}
 	return x, y, false
 }
-
-// endregion
 
 // apart returns the angle between the directions a and b, in [0, pi].
 func apart(a, b float64) float64 { return math.Abs(math.Remainder(a-b, 2*math.Pi)) }

@@ -48,6 +48,8 @@ func Index(r func(t float64) [][]float64, length float64, n int) (int, bool) {
 	return negative(a, 2*m, 1e-9/h)
 }
 
+// endregion
+
 // negative eliminates below the diagonal of a symmetric matrix with entries only for |i - j| < band, and counts the
 // negative pivots. By Sylvester's law this is the number of negative eigenvalues. A pivot below eps stops it.
 func negative(a [][]float64, band int, eps float64) (int, bool) {
@@ -69,8 +71,6 @@ func negative(a [][]float64, band int, eps float64) (int, bool) {
 	}
 	return count, true
 }
-
-// endregion
 
 // Along returns the matrices of R_c in the parallel frame along the geodesic with the point x and the unit velocity
 // v, for calls with growing times. One step of order 4 leads from each time to the next.
