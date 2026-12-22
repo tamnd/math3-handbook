@@ -7,12 +7,12 @@ reviewed_by: ""
 ---
 
 ::: definition def:hml-lp-multiplier (Nhân tử) {lean="none: Mathlib has multipliers on Schwartz functions and tempered distributions, not on Lp"}
-Cho $1 \le p \le \infty$. Một hàm $m \in L^\infty(\mathbb{R}^n)$ là một **nhân tử $L^p$** nếu có một hằng số $C$ với
+Cho $1 \le p \le \infty$. Một hàm $m \in L^\infty(\mathbb{R}^n)$ là một **nhân tử $L^p$** nếu có một hằng số $C$ sao cho
 $$ \lVert T_m f \rVert_p \le C \lVert f \rVert_p \qquad (f \in L^2(\mathbb{R}^n) \cap L^p(\mathbb{R}^n)) . $$ {#eq:hml-multiplier}
 Số $C$ nhỏ nhất là chuẩn $\lVert m \rVert_{\mathcal{M}_p}$, và $\mathcal{M}_p = \mathcal{M}_p(\mathbb{R}^n)$ là không gian các hàm $m$ như vậy. Các hàm bằng nhau hầu khắp nơi là cùng một phần tử của $\mathcal{M}_p$.
 :::
 
-Với $p < \infty$ không gian $L^2 \cap L^p$ trù mật trong $L^p$. Vậy $T_m$ có đúng một mở rộng thành một toán tử bị chặn trên $L^p$, với cùng chuẩn (@thm:cmpl-extension). Ta vẫn gọi nó là $T_m$. Chỉ cần thử các hàm Schwartz: với mỗi $f \in L^2 \cap L^p$ có các $f_k \in \mathcal{S}$ dần tới $f$ theo cả hai chuẩn. Với $p = \infty$ ta lấy $f_k \to f$ trong $L^2$ với $\lVert f_k \rVert_\infty \le \lVert f \rVert_\infty$. Khi đó $T_m f_k \to T_m f$ trong $L^2$, nên một dãy con hội tụ hầu khắp nơi. Theo bổ đề Fatou, cận cho các $f_k$ cho cận với $f$, và với $p = \infty$ cận đúng tại hầu hết mọi điểm.
+Với $p < \infty$ không gian $L^2 \cap L^p$ trù mật trong $L^p$. Vậy $T_m$ có đúng một mở rộng thành một toán tử bị chặn trên $L^p$, với cùng chuẩn (@thm:cmpl-extension). Ta vẫn gọi nó là $T_m$. Chỉ cần kiểm tra cận với các hàm Schwartz: với mỗi $f \in L^2 \cap L^p$ có các $f_k \in \mathcal{S}$ dần tới $f$ theo cả hai chuẩn. Với $p = \infty$ ta lấy $f_k \to f$ trong $L^2$ với $\lVert f_k \rVert_\infty \le \lVert f \rVert_\infty$. Khi đó $T_m f_k \to T_m f$ trong $L^2$, nên một dãy con hội tụ hầu khắp nơi. Theo bổ đề Fatou, cận cho các $f_k$ cho cận với $f$, và với $p = \infty$ cận đúng tại hầu hết mọi điểm.
 
 ::: proposition prop:hml-rules (Các quy tắc cho nhân tử) {lean="none: new; Mathlib has the product rule on Schwartz functions but no norm on Lp"}
 Cho $1 \le p \le \infty$.
@@ -29,12 +29,12 @@ Các chứng minh nằm trong hai bài tập (@exr:hml-rules và @exr:hml-betwee
 Quy tắc 2 là lý do vì sao @ex:hml-chirp cũng quyết định trường hợp $p > 2$. Toán tử liên hợp của $T_m$ có ký hiệu $\overline m$, và quy tắc 3 suy ra từ phép nội suy giữa $p$ và $p'$. Với $p = 2$ chuẩn là nhỏ nhất, và với $p = 1$ hoặc $p = \infty$ nó là lớn nhất. Trong trường hợp tận cùng này ta biết mọi nhân tử.
 
 ::: proposition prop:hml-one (Trường hợp $p = 1$) {lean="none: new; Mathlib has the transform of a measure but no multipliers on L1"}
-Một hàm $m$ thuộc $\mathcal{M}_1(\mathbb{R}^n)$ khi và chỉ khi nó bằng hầu khắp nơi biến đổi Fourier $\hat\mu(\xi) = \int e^{-2\pi i x \cdot \xi} d\mu(x)$ của một độ đo Borel phức $\mu$ trên $\mathbb{R}^n$. Khi đó $T_m f = f * \mu$ và $\lVert m \rVert_{\mathcal{M}_1} = |\mu|(\mathbb{R}^n)$.
+Một hàm $m$ thuộc $\mathcal{M}_1(\mathbb{R}^n)$ khi và chỉ khi nó hầu khắp nơi bằng biến đổi Fourier $\hat\mu(\xi) = \int e^{-2\pi i x \cdot \xi} d\mu(x)$ của một độ đo Borel phức $\mu$ trên $\mathbb{R}^n$. Khi đó $T_m f = f * \mu$ và $\lVert m \rVert_{\mathcal{M}_1} = |\mu|(\mathbb{R}^n)$.
 :::
 
-Nếu $m = \hat\mu$, thì định lý Tonelli cho $\lVert f * \mu \rVert_1 \le |\mu|(\mathbb{R}^n) \lVert f \rVert_1$. Theo chiều ngược lại, $\mu$ là một giới hạn của các hàm $T_m \varphi_\varepsilon$ với $\varphi_\varepsilon(x) = \varepsilon^{-n} e^{-\pi |x|^2 / \varepsilon^2}$. Chúng có chuẩn không quá $\lVert m \rVert_{\mathcal{M}_1}$ trong $L^1$, và tính compact yếu sao của các độ đo cho $\mu$. Lời giải của @exr:hml-one có các chi tiết.
+Nếu $m = \hat\mu$, thì định lý Tonelli cho $\lVert f * \mu \rVert_1 \le |\mu|(\mathbb{R}^n) \lVert f \rVert_1$. Theo chiều ngược lại, $\mu$ là một giới hạn của các hàm $T_m \varphi_\varepsilon$ với $\varphi_\varepsilon(x) = \varepsilon^{-n} e^{-\pi |x|^2 / \varepsilon^2}$. Chúng có chuẩn không quá $\lVert m \rVert_{\mathcal{M}_1}$ trong $L^1$, và tính compact yếu-sao của các độ đo cho $\mu$. Lời giải của @exr:hml-one có các chi tiết.
 
-Vậy một nhân tử với $p = 1$ bằng một hàm liên tục hầu khắp nơi. Các ký hiệu $\operatorname{sgn} \xi$ và $\xi_1^2 / |\xi|^2$, $n \ge 2$, không như vậy, nên chúng không thuộc $\mathcal{M}_1 = \mathcal{M}_\infty$. Đây là lý do vì sao các định lý của chương này có $1 < p < \infty$.
+Vậy một nhân tử với $p = 1$ hầu khắp nơi bằng một hàm liên tục. Các ký hiệu $\operatorname{sgn} \xi$ và $\xi_1^2 / |\xi|^2$, $n \ge 2$, không như vậy, nên chúng không thuộc $\mathcal{M}_1 = \mathcal{M}_\infty$. Đây là lý do vì sao các định lý của chương này có $1 < p < \infty$.
 
 ::: example ex:hml-positive (Nhân dương)
 Nếu $\mu \ge 0$, thì $\hat\mu(0) = \mu(\mathbb{R}^n)$. Vậy $\lVert \hat\mu \rVert_{\mathcal{M}_p} = \mu(\mathbb{R}^n)$ với mọi $p$, vì theo quy tắc 3 chuẩn nằm giữa $\sup |\hat\mu|$ và $\lVert \hat\mu \rVert_{\mathcal{M}_1}$. Các ký hiệu $e^{-4\pi^2 t|\xi|^2}$ và $e^{-2\pi t|\xi|}$ của nhân nhiệt và nhân Poisson có chuẩn $1$.

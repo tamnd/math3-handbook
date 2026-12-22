@@ -37,7 +37,7 @@ Trái: các tần số trong một nửa mặt phẳng. Chuẩn của phép cắ
 :::
 
 ::: pitfall
-Số cạnh thì có ảnh hưởng. Các đa giác đều có $k$ cạnh dần tới một hình tròn khi $k \to \infty$. Nhưng với $p \ne 2$ ta có $N_p > 1$, và cận của phần 3 tiến tới vô hạn. Vậy quy tắc 5 không cho điều gì về hình tròn.
+Số cạnh thì có ảnh hưởng. Các đa giác đều có $k$ cạnh dần tới một hình tròn khi $k \to \infty$. Nhưng với $p \ne 2$ ta có $N_p > 1$, và cận của phần 3 tiến tới vô cực. Vậy quy tắc 5 không cho điều gì về hình tròn.
 :::
 
 Trên đường thẳng ta có thể cộng các phép cắt thay vì nhân chúng. Với một hàm $m$ trên $\mathbb{R}$ gọi $V(m)$ là cận trên đúng của $\sum_{i=1}^N |m(t_i) - m(t_{i-1})|$ trên mọi danh sách hữu hạn $t_0 < \dots < t_N$ các số thực. Nếu $V(m) < \infty$, thì các giới hạn $m(-\infty)$ và $m(\infty)$ tồn tại. Trong trường hợp này phần thực và phần ảo của $m$ có biến phân bị chặn trên mỗi khoảng theo nghĩa của @def:bv-bounded-variation. Theo @thm:bv-jordan chúng là hiệu của các hàm đơn điệu, nên $m$ liên tục ở ngoài một tập đếm được.
@@ -62,7 +62,7 @@ Với một khoảng $V(m) = 2$, và các giới hạn là $0$. Vậy @eq:hml-bo
 ::: example ex:hml-wave (Ký hiệu của phương trình sóng)
 Cho $m(\xi) = e^{i|\xi|}$ và $\tau = \frac{1}{2\pi}$. Trên đường thẳng $m(\xi) = \cos \xi + i \operatorname{sgn} \xi \, \sin \xi$. Các ký hiệu $\cos \xi$ và $\sin \xi$ là $\frac12 (e^{2\pi i \tau \xi} + e^{-2\pi i \tau \xi})$ và $\frac{1}{2i} (e^{2\pi i \tau \xi} - e^{-2\pi i \tau \xi})$, còn $i \operatorname{sgn} \xi$ là $-1$ lần ký hiệu của $H$. Vậy
 $$ T_m f(x) = \tfrac12 \big( f(x + \tau) + f(x - \tau) \big) - \tfrac{1}{2i} \big( Hf(x + \tau) - Hf(x - \tau) \big) . $$ {#eq:hml-wave}
-Do đó $\lVert T_m f \rVert_p \le (1 + N_p) \lVert f \rVert_p$ với $1 < p < \infty$. Trong $\mathbb{R}^n$ với $n \ge 2$ ký hiệu $e^{i|\xi|}$ chỉ là một nhân tử với $p = 2$ [@peral1980]. Ta phát biểu điều này mà không chứng minh; bài báo của Peral tìm ra các số mũ chính xác cho phương trình sóng. Các sóng từ mọi điểm của một mặt cầu gặp nhau tại tâm của nó vào cùng một thời điểm, và ở đó nghiệm lớn.
+Do đó $\lVert T_m f \rVert_p \le (1 + N_p) \lVert f \rVert_p$ với $1 < p < \infty$. Trong $\mathbb{R}^n$ với $n \ge 2$ ký hiệu $e^{i|\xi|}$ là một nhân tử chỉ khi $p = 2$ [@peral1980]. Ta phát biểu điều này mà không chứng minh; bài báo của Peral tìm ra các số mũ chính xác cho phương trình sóng. Các sóng từ mọi điểm của một mặt cầu gặp nhau tại tâm của nó vào cùng một thời điểm, và ở đó nghiệm lớn.
 :::
 
 ::: check chk:hml-half-spaces

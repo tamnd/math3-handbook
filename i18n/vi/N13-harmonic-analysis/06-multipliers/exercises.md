@@ -66,7 +66,7 @@ $$ \lVert \partial_t u \rVert_p + \kappa \lVert \partial_i \partial_j u \rVert_p
 ::: exercise exr:hml-boxes {level=3}
 Cho $1 < p < \infty$ và $f \in L^p(\mathbb{T}^n)$.
 
-1. Với $N \in \mathbb{N}^n$ gọi $S_N f$ là tổng của $\hat f(k) e_k$ trên mọi $k$ với $|k_i| \le N_i$ với mọi $i$. Chứng minh rằng $S_N f \to f$ trong $L^p$ khi $\min_i N_i \to \infty$.
+1. Với $N \in \mathbb{N}^n$ gọi $S_N f$ là tổng của $\hat f(k) e_k$ trên mọi $k$ có $|k_i| \le N_i$ với mọi $i$. Chứng minh rằng $S_N f \to f$ trong $L^p$ khi $\min_i N_i \to \infty$.
 2. Cho $P$ là một đa giác lồi compact trong mặt phẳng có $0$ ở phần trong, và $n = 2$. Chứng minh rằng các tổng trên $k \in RP$ hội tụ tới $f$ trong $L^p$ khi $R \to \infty$.
 :::
 

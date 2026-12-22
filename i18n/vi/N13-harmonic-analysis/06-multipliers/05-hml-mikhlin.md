@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong $\mathbb{R}^n$ một quãng tám $2^j \le |\xi| < 2^{j+1}$ là một lớp vỏ, và một điều tương tự với biến phân cần các đạo hàm của $m$. Cần bao nhiêu đạo hàm? Ta cắt $m$ thành các mảnh, mỗi quãng tám một mảnh. Các nhân của các mảnh phải khả tích, với cùng một cận cho mọi quãng tám. Theo bất đẳng thức Cauchy-Schwarz, một hàm $K$ trên $\mathbb{R}^n$ khả tích ở vô hạn nếu $|x|^k K \in L^2$ với $k > \frac n2$. Theo định lý Plancherel điều này đòi hỏi $k$ đạo hàm của $m$ trong $L^2$. Số nguyên nhỏ nhất lớn hơn $\frac n2$ là $[\frac n2] + 1$.
+Trong $\mathbb{R}^n$ một quãng tám $2^j \le |\xi| < 2^{j+1}$ là một lớp vỏ, và một điều kiện tương tự như điều kiện về biến phân cần đến các đạo hàm của $m$. Cần bao nhiêu đạo hàm? Ta cắt $m$ thành các mảnh, mỗi quãng tám một mảnh. Các nhân của các mảnh phải khả tích, với cùng một cận cho mọi quãng tám. Theo bất đẳng thức Cauchy-Schwarz, một hàm $K$ trên $\mathbb{R}^n$ khả tích ở vô cực nếu $|x|^k K \in L^2$ với $k > \frac n2$. Theo định lý Plancherel điều này đòi hỏi $k$ đạo hàm của $m$ trong $L^2$. Số nguyên nhỏ nhất lớn hơn $\frac n2$ là $[\frac n2] + 1$.
 
 ::: theorem thm:hml-mikhlin (Mikhlin và Hörmander) {lean="none: new; Mathlib has no singular integrals"}
 Cho $k = [\frac n2] + 1$, cho $m$ có các đạo hàm liên tục đến cấp $k$ trên $\mathbb{R}^n \setminus \{0\}$, và cho $A \ge 0$. Giả sử $|m| \le A$ và
@@ -15,9 +15,9 @@ Khi đó với $1 < p < \infty$ ta có $m \in \mathcal{M}_p(\mathbb{R}^n)$ với
 $$ |\partial^\beta m(\xi)| \le A \, |\xi|^{-|\beta|} \qquad (\xi \ne 0, \; |\beta| \le k) . $$ {#eq:hml-mikhlin}
 :::
 
-Đây là **định lý nhân tử Mikhlin**. Mikhlin chứng minh một định lý với một điều kiện có dạng này vào năm 1956 [@mikhlin1956]. Dạng của Hörmander năm 1960 có cấp $[\frac n2] + 1$, và trung bình của bình phương trên mỗi quãng tám thay cho cận trên đúng [@hormander1960]. Lớp vỏ $R < |\xi| < 2R$ có độ đo cỡ $R^n$, nên @eq:hml-mikhlin kéo theo @eq:hml-octave-condition với $A$ được thay bởi $C_n A$. Cả hai điều kiện không thay đổi nếu ta thay $m(\xi)$ bởi $m(t\xi)$.
+Đây là **định lý nhân tử Mikhlin**. Mikhlin chứng minh một định lý với một điều kiện có dạng này vào năm 1956 [@mikhlin1956]. Dạng của Hörmander năm 1960 có cấp $[\frac n2] + 1$, và trung bình của bình phương trên mỗi quãng tám thay cho cận trên đúng [@hormander1960]. Lớp vỏ $R < |\xi| < 2R$ có độ đo cỡ $R^n$, nên @eq:hml-mikhlin kéo theo @eq:hml-octave-condition với $A$ được thay bởi $C_n A$. Cả hai điều kiện đều không thay đổi nếu ta thay $m(\xi)$ bởi $m(t\xi)$.
 
-Ý của chứng minh là chỉ ra rằng nhân của $T_m$ thỏa mãn điều kiện Hörmander @eq:hcz-hormander. Nhân của chính $m$ chỉ là một phân bố. Vậy ta cắt $m$ thành các mảnh trơn $m_j$, mỗi quãng tám một mảnh, và ước lượng từng nhân $K_j$ trong $L^1$.
+Ý tưởng của chứng minh là chỉ ra rằng nhân của $T_m$ thỏa mãn điều kiện Hörmander @eq:hcz-hormander. Nhân của chính $m$ chỉ là một phân bố. Vậy ta cắt $m$ thành các mảnh trơn $m_j$, mỗi quãng tám một mảnh, và ước lượng từng nhân $K_j$ trong $L^1$.
 
 ::: proof
 Gọi $\hat\psi$ là hàm của @eq:hlp-cutoff. Hàm này trơn, bằng $0$ ở ngoài $\frac12 \le |\xi| \le 2$, có các giá trị trong $[0, 1]$, và $\sum_{j \in \mathbb{Z}} \hat\psi(2^{-j} \xi) = 1$ với $\xi \ne 0$ theo @eq:hlp-telescope. Đặt $m_j(\xi) = m(\xi) \, \hat\psi(2^{-j} \xi)$, và gọi $K_j$ là biến đổi ngược của $m_j$.
@@ -36,9 +36,9 @@ Biến đổi của $\partial_l K_j$ là $2\pi i \xi_l m_j$. Trên giá của $m
 
 *Bước 3: điều kiện Hörmander.* Cho $J \ge 1$, $m^J = \sum_{|j| \le J} m_j$ và $K^J = \sum_{|j| \le J} K_j$. Khi đó $|m^J| \le |m| \le A$. Với $y \ne 0$ ta khẳng định
 $$ \int_{|x| > 2|y|} |K^J(x - y) - K^J(x)| \, dx \le C A , $$ {#eq:hml-hormander}
-với $C$ không phụ thuộc vào $J$ và $y$. Với một $j$ có hai cận. Nếu $|x| > 2|y|$, thì $|x - y| > |y|$, nên theo @eq:hml-kernel-tail tích phân của $|K_j(x - y) - K_j(x)|$ không quá $CA (2^j |y|)^{\frac n2 - k}$. Vì $K_j(x - y) - K_j(x) = -\int_0^1 y \cdot \nabla K_j(x - sy) \, ds$, tích phân đó cũng không quá $|y| \, \lVert \nabla K_j \rVert_1 \le CA \, 2^j |y|$. Ta dùng cận thứ hai với $2^j |y| \le 1$ và cận thứ nhất với $2^j |y| > 1$. Vì $\frac n2 - k \le -\frac12$, cả hai tổng theo $j$ bị trội bởi các chuỗi cấp số nhân, và @eq:hml-hormander được chứng minh.
+với $C$ không phụ thuộc vào $J$ và $y$. Với một $j$ có hai cận. Nếu $|x| > 2|y|$, thì $|x - y| > |y|$, nên theo @eq:hml-kernel-tail tích phân của $|K_j(x - y) - K_j(x)|$ không quá $CA (2^j |y|)^{\frac n2 - k}$. Vì $K_j(x - y) - K_j(x) = -\int_0^1 y \cdot \nabla K_j(x - sy) \, ds$, tích phân đó cũng không quá $|y| \, \lVert \nabla K_j \rVert_1 \le CA \, 2^j |y|$. Ta dùng cận thứ hai với $2^j |y| \le 1$ và cận thứ nhất với $2^j |y| > 1$. Vì $\frac n2 - k \le -\frac12$, cả hai tổng theo $j$ đều bị trội bởi các chuỗi cấp số nhân, và @eq:hml-hormander được chứng minh.
 
-*Bước 4: các cận.* Vì $K^J \in L^1 \cap L^2$, ta có $T_{m^J} f = f * K^J$ với $f \in L^2$, với nhân $K^J(x - y)$ và cận $A$ trên $L^2$. Sau một phép tịnh tiến, @eq:hml-hormander là điều kiện @eq:hcz-hormander. Nhân chuyển vị $K^J(y - x)$ thuộc về ký hiệu $m^J(-\xi)$, và ký hiệu này thỏa mãn cùng các giả thiết. Vậy @thm:hcz-weak cho cả hai khẳng định với $m^J$, với các hằng số không phụ thuộc vào $J$. Cuối cùng $m^J \to m$ với $\xi \ne 0$. Quy tắc 5 cho $\lVert m \rVert_{\mathcal{M}_p} \le C_n \max(p, p') A$. Với cận yếu cho $f \in L^1 \cap L^2$. Khi đó $T_{m^J} f \to T_m f$ trong $L^2$, và hầu khắp nơi với một dãy con. Vậy hàm chỉ thị của $\{|T_m f| > \alpha\}$ không quá giới hạn dưới của các hàm chỉ thị của $\{|T_{m^J} f| > \alpha\}$, và bổ đề Fatou cho cận.
+*Bước 4: các cận.* Vì $K^J \in L^1 \cap L^2$, ta có $T_{m^J} f = f * K^J$ với $f \in L^2$, với nhân $K^J(x - y)$ và cận $A$ trên $L^2$. Sau một phép tịnh tiến, @eq:hml-hormander là điều kiện @eq:hcz-hormander. Nhân chuyển vị $K^J(y - x)$ ứng với ký hiệu $m^J(-\xi)$, và ký hiệu này thỏa mãn cùng các giả thiết. Vậy @thm:hcz-weak cho cả hai khẳng định với $m^J$, với các hằng số không phụ thuộc vào $J$. Cuối cùng $m^J \to m$ với $\xi \ne 0$. Quy tắc 5 cho $\lVert m \rVert_{\mathcal{M}_p} \le C_n \max(p, p') A$. Để chứng minh cận yếu, cho $f \in L^1 \cap L^2$. Khi đó $T_{m^J} f \to T_m f$ trong $L^2$, và hầu khắp nơi với một dãy con. Vậy hàm chỉ thị của $\{|T_m f| > \alpha\}$ không quá giới hạn dưới của các hàm chỉ thị của $\{|T_{m^J} f| > \alpha\}$, và bổ đề Fatou cho cận.
 :::
 
 Các cấp $|\beta| \le k$ chỉ xuất hiện qua @eq:hml-pieces, và $2k > n$ xuất hiện hai lần: trong tích phân của $|x|^{-2k}$, và trong tổng theo các quãng tám với $2^j |y| > 1$. Với $n = 1$ ta có $k = 1$. Số đạo hàm không thể nhỏ hơn $\frac n2$, như @exr:hml-sharp cho thấy. Với $n = 1$ điều kiện @eq:hml-line-condition chính là @eq:hml-mikhlin.
@@ -51,7 +51,7 @@ Toán tử được viết là $(-\Delta)^{is/2}$, sai khác thừa số $(2\pi)
 :::
 
 ::: pitfall
-Điều kiện phải đúng ở gần $0$ và ở gần vô hạn với cùng một hằng số. Ký hiệu $\frac{\xi_1}{1 + |\xi|^2}$ trơn và thỏa mãn nó. Ký hiệu trơn $e^{i\xi_1}$ thì không: đạo hàm của nó không giảm khi $|\xi| \to \infty$. Nó là một nhân tử có chuẩn $1$ với mọi $p$, vì $T_m$ là một phép tịnh tiến, nhưng định lý không thấy điều này.
+Điều kiện phải đúng ở gần $0$ và ở gần vô cực với cùng một hằng số. Ký hiệu $\frac{\xi_1}{1 + |\xi|^2}$ trơn và thỏa mãn nó. Ký hiệu trơn $e^{i\xi_1}$ thì không: đạo hàm của nó không giảm khi $|\xi| \to \infty$. Nó là một nhân tử có chuẩn $1$ với mọi $p$, vì $T_m$ là một phép tịnh tiến, nhưng định lý không thấy điều này.
 :::
 
 ::: check chk:hml-mikhlin

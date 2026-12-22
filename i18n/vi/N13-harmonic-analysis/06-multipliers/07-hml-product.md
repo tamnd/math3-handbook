@@ -27,12 +27,12 @@ Trái: các quãng tám của mặt phẳng, với $1 \le |\xi| < 2$ được t�
 Ở đây một khoảng nhị phân là một tập $[2^j, 2^{j+1})$ hoặc $(-2^{j+1}, -2^j]$, $j \in \mathbb{Z}$, và một hình chữ nhật nhị phân là một tích $I_1 \times \dots \times I_n$ các khoảng nhị phân. Với $\beta \in \{0, 1\}^n$ đạo hàm $\partial^\beta$ có cấp nhiều nhất là một theo mỗi biến. Ta viết $d\xi_\beta$ cho tích của các $d\xi_i$ với $\beta_i = 1$, và $I_\beta$ cho tích của các $I_i$ với $\beta_i = 1$.
 
 ::: theorem thm:hml-product (Marcinkiewicz trong $\mathbb{R}^n$) {lean="none: new; Mathlib has no Littlewood-Paley theory"}
-Cho $1 < p < \infty$. Cho $m$ là một hàm trên $\mathbb{R}^n$ với $|m| \le A$. Giả sử trên tập mà mọi $\xi_i \ne 0$ các đạo hàm $\partial^\beta m$ tồn tại và liên tục với mọi $\beta \in \{0, 1\}^n$. Cũng giả sử với mọi $\beta \ne 0$ trong $\{0, 1\}^n$ và mọi hình chữ nhật nhị phân
+Cho $1 < p < \infty$. Cho $m$ là một hàm trên $\mathbb{R}^n$ với $|m| \le A$. Giả sử trên tập các điểm có mọi $\xi_i \ne 0$, các đạo hàm $\partial^\beta m$ tồn tại và liên tục với mọi $\beta \in \{0, 1\}^n$. Giả sử thêm rằng với mọi $\beta \ne 0$ trong $\{0, 1\}^n$ và mọi hình chữ nhật nhị phân
 $$ \int_{I_\beta} |\partial^\beta m(\xi)| \, d\xi_\beta \le A \qquad \text{với mọi } \xi_i \in I_i \text{ mà } \beta_i = 0 . $$ {#eq:hml-product-condition}
-Khi đó $m \in \mathcal{M}_p(\mathbb{R}^n)$ với $\lVert m \rVert_{\mathcal{M}_p} \le C_{p,n} A$. Điều này đúng với một $C_{p,n}$ khác nếu $|\xi^\beta \partial^\beta m(\xi)| \le A$ với mọi $\beta \in \{0, 1\}^n$ và mọi $\xi$ có mọi $\xi_i \ne 0$.
+Khi đó $m \in \mathcal{M}_p(\mathbb{R}^n)$ với $\lVert m \rVert_{\mathcal{M}_p} \le C_{p,n} A$. Điều này đúng với một $C_{p,n}$ khác nếu $|\xi^\beta \partial^\beta m(\xi)| \le A$ với mọi $\beta \in \{0, 1\}^n$ và mọi $\xi$ với tất cả các $\xi_i \ne 0$.
 :::
 
-Câu cuối đúng vì $\int_{I_i} |\xi_i|^{-1} d\xi_i = \log 2$. Chứng minh là chứng minh của @thm:hml-marcinkiewicz, với hai thay đổi. Hàm bình phương phải có một mảnh cho mỗi hình chữ nhật, và các bước nhảy đến từ một tích phân của các đạo hàm hỗn hợp. Với thay đổi thứ nhất ta áp dụng các mảnh một chiều theo từng biến, và dùng các tích của những dấu ngẫu nhiên.
+Câu cuối đúng vì $\int_{I_i} |\xi_i|^{-1} d\xi_i = \log 2$. Chứng minh giống chứng minh của @thm:hml-marcinkiewicz, với hai thay đổi. Hàm bình phương phải có một mảnh cho mỗi hình chữ nhật, và các bước nhảy đến từ một tích phân của các đạo hàm hỗn hợp. Với thay đổi thứ nhất ta áp dụng các mảnh một chiều theo từng biến, và dùng các tích của những dấu ngẫu nhiên.
 
 Với $j \in \mathbb{Z}^n$ gọi $D_j$ là toán tử có ký hiệu bằng $1$ trên tập $2^{j_i} \le |\xi_i| < 2^{j_i + 1}$, $i = 1, \dots, n$, và bằng $0$ ở mọi chỗ khác. Tập này gồm $2^n$ hình chữ nhật nhị phân.
 
@@ -50,7 +50,7 @@ và ta dùng quy nạp cho các $G_l$. Bây giờ bất đẳng thức Hölder c
 
 *Cận trên.* Cố định $J$. Với $1 \le i \le n$ và $s \in [0, 1)$ gọi $R^{(i)}_s$ là toán tử có ký hiệu $r_l(s)$ khi $2^l \le |\xi_i| < 2^{l+1}$, $|l| \le J$, và $0$ với mọi $\xi_i$ khác. Trên đường thẳng @thm:hlp-sharp cho
 $$ c_p \lVert R_s h \rVert_p \le \Big\lVert \Big( \sum_{|l| \le J} |r_l(s) D_l h|^2 \Big)^{1/2} \Big\rVert_p \le C_p \lVert h \rVert_p . $$
-Vậy theo quy tắc 4 toán tử $R^{(i)}_s$ có chuẩn không quá $E = C_p / c_p$ trên $L^p(\mathbb{R}^n)$. Tích $R^{(1)}_{t_1} \cdots R^{(n)}_{t_n}$ là $\sum_j r_j(t) D_j$, ở đó tổng lấy trên mọi $j$ với $|j_i| \le J$ với mỗi $i$. Theo @eq:hml-signs và bất đẳng thức Hölder theo $t$
+Vậy theo quy tắc 4 toán tử $R^{(i)}_s$ có chuẩn không quá $E = C_p / c_p$ trên $L^p(\mathbb{R}^n)$. Tích $R^{(1)}_{t_1} \cdots R^{(n)}_{t_n}$ là $\sum_j r_j(t) D_j$, ở đó tổng lấy trên mọi $j$ có $|j_i| \le J$ với mỗi $i$. Theo @eq:hml-signs và bất đẳng thức Hölder theo $t$
 $$ \int_{\mathbb{R}^n} \Big( \sum_j |D_j f|^2 \Big)^{p/2} dx \le B^p \int_{[0, 1)^n} \int_{\mathbb{R}^n} \Big| \sum_j r_j(t) D_j f(x) \Big|^p dx \, dt \le B^p E^{np} \lVert f \rVert_p^p . $$
 Cho $J \to \infty$, và dùng sự hội tụ đơn điệu.
 
@@ -60,11 +60,11 @@ Bất đẳng thức Hölder và cận trên với $p'$ và $h$ chặn đại l�
 :::
 
 ::: proof (Chứng minh của @thm:hml-product)
-*Chuẩn bị.* Hầu khắp nơi $m$ là tổng của các thu hẹp của nó trên $2^n$ góc tọa độ. Các phép phản xạ theo từng tọa độ không thay đổi chuẩn và các giả thiết. Vậy ta có thể giả sử $m = 0$ ở ngoài $(0, \infty)^n$. Với một hình chữ nhật $R$ gọi $S_R$ là toán tử có ký hiệu $1_R$. Ta cần @lem:hlp-intervals cho các hình chữ nhật bị chặn $R_1, \dots, R_N$ có các cạnh song song với các trục:
+*Chuẩn bị.* Hầu khắp nơi $m$ là tổng của các thu hẹp của nó lên $2^n$ góc tọa độ, mỗi góc ứng với một cách chọn dấu của các tọa độ. Các phép phản xạ theo từng tọa độ không làm thay đổi chuẩn và các giả thiết. Vậy ta có thể giả sử $m = 0$ ở ngoài $(0, \infty)^n$. Với một hình chữ nhật $R$ gọi $S_R$ là toán tử có ký hiệu $1_R$. Ta cần @lem:hlp-intervals cho các hình chữ nhật bị chặn $R_1, \dots, R_N$ có các cạnh song song với các trục:
 $$ \Big\lVert \Big( \sum_l |S_{R_l} f_l|^2 \Big)^{1/2} \Big\rVert_p \le C \, \Big\lVert \Big( \sum_l |f_l|^2 \Big)^{1/2} \Big\rVert_p , $$ {#eq:hml-rectangle-list}
 ở đó $C$ chỉ phụ thuộc vào $p$ và $n$. Điều này suy ra từ bổ đề áp dụng lần lượt cho từng biến, với các biến khác cố định, và từ định lý Tonelli.
 
-*Một hình chữ nhật.* Cho $R = I_1 \times \dots \times I_n$ với $I_i = [a_i, b_i)$, $a_i = 2^{j_i}$ và $b_i = 2a_i$. Trên bao đóng của $R$ các $\partial^\beta m$ liên tục. Định lý cơ bản của giải tích theo từng biến cho với $\xi \in R$
+*Một hình chữ nhật.* Cho $R = I_1 \times \dots \times I_n$ với $I_i = [a_i, b_i)$, $a_i = 2^{j_i}$ và $b_i = 2a_i$. Trên bao đóng của $R$ các $\partial^\beta m$ liên tục. Áp dụng định lý cơ bản của giải tích theo từng biến, với $\xi \in R$ ta được
 $$ m(\xi) = \sum_{\beta \in \{0, 1\}^n} \int_{\{\eta_\beta : \, a_i \le \eta_i \le \xi_i\}} \partial^\beta m(\eta_\beta, a) \, d\eta_\beta . $$ {#eq:hml-mixed}
 Ở đây $(\eta_\beta, a)$ có các tọa độ $\eta_i$ khi $\beta_i = 1$ và $a_i$ khi $\beta_i = 0$, và số hạng với $\beta = 0$ là $m(a)$. Số $\xi_i$ chỉ xuất hiện qua phép cắt $\eta_i \le \xi_i$. Vậy xét như một hàm của $\xi \in R$, số hạng ứng với $\beta$ là một tích phân theo $\eta_\beta$. Hàm dưới dấu tích phân là $\partial^\beta m(\eta_\beta, a)$ nhân với hàm chỉ thị của
 $$ R(\beta, \eta_\beta) = \{\xi \in R : \xi_i \ge \eta_i \text{ nếu } \beta_i = 1\} . $$
@@ -75,7 +75,7 @@ Công thức thứ hai đúng do cách chọn $\eta_Q$ và @eq:hml-product-condi
 
 *Mọi hình chữ nhật.* Trên mỗi $R$ ta có $m_k = \sum_l \delta_{R,l} 1_{R_l}$, với $R_l \subset R$ và $\sum_l |\delta_{R,l}| \le 2^n A$. Đây là @eq:hml-steps với $2^n A$ thay cho $2A$. Đặt $f_R = S_R f$ và $g_R = S_R T_{m_k} f$. Như trong @eq:hml-weights, bất đẳng thức Cauchy-Schwarz và @eq:hml-rectangle-list cho
 $$ \Big\lVert \Big( \sum_R |g_R|^2 \Big)^{1/2} \Big\rVert_p \le 2^n A C \, \Big\lVert \Big( \sum_R |f_R|^2 \Big)^{1/2} \Big\rVert_p . $$
-Cho $F$ có biến đổi $1_{(0, \infty)^n} \hat f$. Ký hiệu $m_k$ là một tổng hữu hạn các phép cắt, nên $T_{m_k} f \in L^2 \cap L^p$ theo @prop:hml-polygon. Với $R$ có các số $j$ ta có $D_j F = f_R$ và $D_j T_{m_k} f = g_R$. Mệnh đề đó cũng cho $\lVert F \rVert_p \le C \lVert f \rVert_p$. Vậy áp dụng @lem:hml-rectangles cho $T_{m_k} f$ và cho $F$ ta được $\lVert T_{m_k} f \rVert_p \le CA \lVert f \rVert_p$.
+Gọi $F$ là hàm có biến đổi $1_{(0, \infty)^n} \hat f$. Ký hiệu $m_k$ là một tổng hữu hạn các phép cắt, nên $T_{m_k} f \in L^2 \cap L^p$ theo @prop:hml-polygon. Với $R$ ứng với bộ số $j$ ta có $D_j F = f_R$ và $D_j T_{m_k} f = g_R$. Mệnh đề đó cũng cho $\lVert F \rVert_p \le C \lVert f \rVert_p$. Vậy áp dụng @lem:hml-rectangles cho $T_{m_k} f$ và cho $F$ ta được $\lVert T_{m_k} f \rVert_p \le CA \lVert f \rVert_p$.
 :::
 
 Với $n \le 2$ điều kiện @eq:hml-mikhlin kéo theo điều kiện cuối của @thm:hml-product, vì $|\xi_i| \le |\xi|$ và $[\frac n2] + 1 = n$. Với $n \ge 3$ không định lý nào chứa định lý kia. Định lý Mikhlin chỉ cần $[\frac n2] + 1$ đạo hàm, nhưng mỗi đạo hàm phải không quá một hằng số nhân với $|\xi|^{-|\beta|}$. Còn @thm:hml-product cần $n$ đạo hàm, mỗi biến một đạo hàm, nhưng chỉ cần $|\xi^\beta \partial^\beta m|$ bị chặn.

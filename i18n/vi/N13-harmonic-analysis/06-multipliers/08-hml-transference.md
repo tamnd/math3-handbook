@@ -21,9 +21,9 @@ Vậy với $p < \infty$ toán tử $\tilde T_m$ mở rộng được lên $L^p(
 ::: proof
 *Trường hợp $1 < p < \infty$.* Đặt $g_\varepsilon(x) = e^{-\pi \varepsilon |x|^2}$ với $\varepsilon > 0$. Ta chứng minh với mọi đa thức lượng giác $P$ và $Q$
 $$ \lim_{\varepsilon \to 0} \varepsilon^{n/2} \int_{\mathbb{R}^n} T_m (P g_{\varepsilon / p}) \; \overline{Q g_{\varepsilon / p'}} \, dx = \int_{\mathbb{T}^n} \tilde T_m P \; \overline Q \, dx . $$ {#eq:hml-transfer-limit}
-Cả hai vế tuyến tính theo $P$ và theo $\overline Q$, nên cho $P = e_k$ và $Q = e_l$. Theo @thm:ftr-gaussian biến đổi của $e_k g_{\varepsilon/p}$ là $(p/\varepsilon)^{n/2} e^{-\pi p |\xi - k|^2 / \varepsilon}$. Ta có $p p' = p + p'$. Vậy theo định lý Plancherel vế trái của @eq:hml-transfer-limit trước khi lấy giới hạn là
+Cả hai vế tuyến tính theo $P$ và theo $\overline Q$, nên ta có thể lấy $P = e_k$ và $Q = e_l$. Theo @thm:ftr-gaussian biến đổi của $e_k g_{\varepsilon/p}$ là $(p/\varepsilon)^{n/2} e^{-\pi p |\xi - k|^2 / \varepsilon}$. Ta có $p p' = p + p'$. Vậy theo định lý Plancherel vế trái của @eq:hml-transfer-limit trước khi lấy giới hạn là
 $$ \Big( \frac{p + p'}{\varepsilon} \Big)^{n/2} \int_{\mathbb{R}^n} m(\xi) \, e^{-\pi (p |\xi - k|^2 + p' |\xi - l|^2) / \varepsilon} \, d\xi . $$ {#eq:hml-transfer-integral}
-Với $k = l$ đây là trung bình của $m$ với một hàm Gauss quanh $k$ có tích phân $1$, và độ rộng của nó tiến tới $0$. Vì $m$ bị chặn và liên tục tại $k$, giới hạn là $m(k) = \int_{\mathbb{T}^n} m(k) e_k \overline{e_k} \, dx$. Cho $k \ne l$. Vì $p, p' > 1$ và $|\xi - k|^2 + |\xi - l|^2 \ge \frac12 |k - l|^2$, một nửa của số mũ không quá $-\frac{\pi}{4\varepsilon} |k - l|^2$. Nửa còn lại cho một tích phân có độ lớn $C \varepsilon^{n/2}$. Vậy @eq:hml-transfer-integral tiến tới $0$, và vế phải của @eq:hml-transfer-limit cũng là $0$.
+Với $k = l$ đây là trung bình của $m$ theo một hàm Gauss quanh $k$ có tích phân $1$, và độ rộng của nó tiến tới $0$. Vì $m$ bị chặn và liên tục tại $k$, giới hạn là $m(k) = \int_{\mathbb{T}^n} m(k) e_k \overline{e_k} \, dx$. Cho $k \ne l$. Vì $p, p' > 1$ và $|\xi - k|^2 + |\xi - l|^2 \ge \frac12 |k - l|^2$, một nửa của số mũ không quá $-\frac{\pi}{4\varepsilon} |k - l|^2$. Nửa còn lại cho một tích phân có độ lớn $C \varepsilon^{n/2}$. Vậy @eq:hml-transfer-integral tiến tới $0$, và vế phải của @eq:hml-transfer-limit cũng là $0$.
 
 Tiếp theo, với mỗi hàm liên tục $h$ trên $\mathbb{T}^n$, xem như một hàm tuần hoàn trên $\mathbb{R}^n$,
 $$ \lim_{\varepsilon \to 0} \varepsilon^{n/2} \int_{\mathbb{R}^n} h(x) \, e^{-\pi \varepsilon |x|^2} \, dx = \int_{\mathbb{T}^n} h \, dx . $$ {#eq:hml-gauss-mean}
@@ -33,11 +33,11 @@ Theo bất đẳng thức Hölder và cận cho $T_m$,
 $$ \Big| \varepsilon^{\frac n2} \int T_m (P g_{\varepsilon / p}) \; \overline{Q g_{\varepsilon / p'}} \, dx \Big| \le \lVert m \rVert_{\mathcal{M}_p} \Big( \varepsilon^{\frac n2} \int |P|^p g_\varepsilon \, dx \Big)^{\frac1p} \Big( \varepsilon^{\frac n2} \int |Q|^{p'} g_\varepsilon \, dx \Big)^{\frac{1}{p'}} . $$
 Cho $\varepsilon \to 0$. Theo @eq:hml-transfer-limit và @eq:hml-gauss-mean tích phân của $\tilde T_m P \, \overline Q$ trên $\mathbb{T}^n$ có giá trị tuyệt đối không quá $\lVert m \rVert_{\mathcal{M}_p} \lVert P \rVert_p \lVert Q \rVert_{p'}$. Các đa thức $Q$ trù mật trong $L^{p'}(\mathbb{T}^n)$. Điều này cho @eq:hml-transference.
 
-*Các trường hợp $p = 1$ và $p = \infty$.* Theo quy tắc 2 và quy tắc 3 của @prop:hml-rules $\lVert m \rVert_{\mathcal{M}_q} \le \lVert m \rVert_{\mathcal{M}_p}$ với $1 < q < \infty$. Vậy @eq:hml-transference đúng với $q$, với $\lVert m \rVert_{\mathcal{M}_p}$ ở vế phải. Khi $q \to p$ các chuẩn của các hàm bị chặn $P$ và $\tilde T_m P$ trong $L^q(\mathbb{T}^n)$ tiến tới các chuẩn trong $L^p(\mathbb{T}^n)$.
+*Các trường hợp $p = 1$ và $p = \infty$.* Theo quy tắc 2 và quy tắc 3 của @prop:hml-rules ta có $\lVert m \rVert_{\mathcal{M}_q} \le \lVert m \rVert_{\mathcal{M}_p}$ với $1 < q < \infty$. Vậy @eq:hml-transference đúng với $q$, với $\lVert m \rVert_{\mathcal{M}_p}$ ở vế phải. Khi $q \to p$ các chuẩn của các hàm bị chặn $P$ và $\tilde T_m P$ trong $L^q(\mathbb{T}^n)$ tiến tới các chuẩn trong $L^p(\mathbb{T}^n)$.
 :::
 
 ::: example ex:hml-partial-sums (Các tổng riêng trên đường tròn)
-Tổng riêng $S_N f = \sum_{|k| \le N} \hat f(k) e_k$ thuộc về các số $m(k) = 1$ với $|k| \le N$ và $m(k) = 0$ trong các trường hợp khác. Hàm chỉ thị của $(-N - \frac12, N + \frac12)$ có các giá trị này tại các số nguyên, và các bước nhảy của nó không nằm tại số nguyên. Theo @prop:hml-polygon và @thm:hml-transference
+Tổng riêng $S_N f = \sum_{|k| \le N} \hat f(k) e_k$ ứng với các số $m(k) = 1$ với $|k| \le N$ và $m(k) = 0$ trong các trường hợp khác. Hàm chỉ thị của $(-N - \frac12, N + \frac12)$ có các giá trị này tại các số nguyên, và các bước nhảy của nó không nằm tại số nguyên. Theo @prop:hml-polygon và @thm:hml-transference
 $$ \lVert S_N f \rVert_{L^p(\mathbb{T})} \le N_p \, \lVert f \rVert_{L^p(\mathbb{T})} \qquad (N \ge 0, \; 1 < p < \infty) . $$ {#eq:hml-partial-sums}
 Hằng số không phụ thuộc vào $N$. Với $p = 4$ nó là $\cot \frac\pi8 = 1 + \sqrt2 = 2.4142$, còn chứng minh của @thm:hht-partial-sums cho $B_4 + 1 = 2 \cot \frac\pi8 + 1 = 5.8284$.
 :::
@@ -50,7 +50,7 @@ Cho $1 < p < \infty$, và với $f \in L^p(\mathbb{T}^n)$ gọi $S_N f$ là tổ
 Hàm chỉ thị của hình lập phương $(-N - \frac12, N + \frac12)^n$ có chuẩn không quá $N_p^n$ theo phần 2 của @prop:hml-polygon. Nó liên tục tại các điểm nguyên, nên @thm:hml-transference cho cận với các đa thức. Cả hai vế liên tục trên $L^p(\mathbb{T}^n)$, nên cận đúng với mọi $f$. Nếu $P$ là một đa thức, thì $S_N P = P$ khi $N$ lớn. Do đó $\limsup \lVert S_N f - f \rVert_p \le (N_p^n + 1) \lVert f - P \rVert_p$, và có thể chọn $P$ gần $f$.
 :::
 
-Chứng minh này dùng được cho mọi hình mà các phép cắt có chuẩn bị chặn, chẳng hạn các hình được từ một đa giác bằng phép co giãn (@exr:hml-boxes). Với các hình tròn $|k| \le N$ nó sẽ cần chuẩn của hàm chỉ thị của một hình tròn trong $\mathcal{M}_p(\mathbb{R}^2)$. Trong @fig:hml-square-disc ta thấy hai tập tần số với $N = 8$.
+Chứng minh này dùng được cho mọi loại hình mà chuẩn của các phép cắt bị chặn đều, chẳng hạn các hình được từ một đa giác bằng phép co giãn (@exr:hml-boxes). Với các hình tròn $|k| \le N$ nó sẽ cần chuẩn của hàm chỉ thị của một hình tròn trong $\mathcal{M}_p(\mathbb{R}^2)$. Trong @fig:hml-square-disc ta thấy hai tập tần số với $N = 8$.
 
 ::: figure fig:hml-square-disc {fig=n13-hml-square-disc width=0.8}
 Các tần số của các tổng riêng trên một hình vuông và trên một hình tròn trong $\mathbb{Z}^2$ với $N = 8$. Hình vuông có $289$ điểm, và hình tròn có $197$ điểm.

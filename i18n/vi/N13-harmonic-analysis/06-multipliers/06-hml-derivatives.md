@@ -39,7 +39,7 @@ Có một hằng số $C$ chỉ phụ thuộc vào $k$, $p$ và $n$ sao cho vớ
 $$ \tfrac1C \lVert u \rVert_{H^{k,p}} \le \lVert u \rVert_p + \sum_{j=1}^n \lVert \partial_j^k u \rVert_p \le (n + 1) \lVert u \rVert_{W^{k,p}} \le C \lVert u \rVert_{H^{k,p}} . $$ {#eq:hml-bessel-equivalence}
 :::
 
-Vậy các đạo hàm cấp cao nhất theo riêng từng biến kiểm soát mọi đạo hàm hỗn hợp và mọi đạo hàm cấp trung gian. Chứng minh viết mỗi phép toán thành một nhân tử và thử điều kiện Mikhlin. Để tránh các đạo hàm dài, trước hết ta gom các ký hiệu có đạo hàm với độ lớn đúng.
+Vậy các đạo hàm cấp cao nhất theo riêng từng biến kiểm soát mọi đạo hàm hỗn hợp và mọi đạo hàm cấp trung gian. Chứng minh viết mỗi phép toán thành một nhân tử và thử điều kiện Mikhlin. Để tránh các đạo hàm dài, trước hết ta gom các ký hiệu mà các đạo hàm có độ lớn thích hợp.
 
 ::: proof
 *Cấp.* Ta nói rằng một hàm trơn $g$ trên $\mathbb{R}^n$ có cấp $r \in \mathbb{R}$ nếu $|\partial^\gamma g(\xi)| \le C_\gamma \langle \xi \rangle^{r - |\gamma|}$ với mọi $\xi$ và $\gamma$. Ta dùng bốn điều.
@@ -47,7 +47,7 @@ Vậy các đạo hàm cấp cao nhất theo riêng từng biến kiểm soát m
 - Một đa thức có bậc không quá $d$ có cấp $d$.
 - Nếu $g$ và $h$ có các cấp $r$ và $s$, thì $gh$ có cấp $r + s$, theo quy tắc đạo hàm của tích.
 - Cho $g > 0$ có cấp $r$ với $g \ge c \langle \xi \rangle^r$, $c > 0$, và cho $a \in \mathbb{R}$. Khi đó $g^a$ có cấp $ar$, vì $\partial^\gamma g^a$ là một tổng các số hạng $C g^{a - l} \, \partial^{\gamma_1} g \cdots \partial^{\gamma_l} g$ với $\gamma_1 + \dots + \gamma_l = \gamma$. Nói riêng, $\langle \xi \rangle^s = (1 + |\xi|^2)^{s/2}$ có cấp $s$.
-- Một hàm có cấp $r \le 0$ thỏa mãn @eq:hml-mikhlin, vì $\langle \xi \rangle^{r - |\gamma|} \le |\xi|^{-|\gamma|}$. Theo @thm:hml-mikhlin nó thuộc $\mathcal{M}_p$. Trên $\mathcal{S}$ các toán tử của hai trường hợp trong @def:fpde-multiplier trùng nhau. Cả hai liên tục từ $L^p$ vào $\mathcal{S}'$, nên chúng trùng nhau trên $L^p$.
+- Một hàm có cấp $r \le 0$ thỏa mãn @eq:hml-mikhlin, vì $\langle \xi \rangle^{r - |\gamma|} \le |\xi|^{-|\gamma|}$. Theo @thm:hml-mikhlin nó thuộc $\mathcal{M}_p$. Trên $\mathcal{S}$ các toán tử của hai trường hợp trong @def:fpde-multiplier trùng nhau. Cả hai đều liên tục từ $L^p$ vào $\mathcal{S}'$, nên chúng trùng nhau trên $L^p$.
 
 *Từ 1 đến 2.* Đặt $f = J_k u \in L^p$. Với $|\beta| \le k$ ta có $\partial^\beta u = T_a f$ với $a(\xi) = (2\pi i \xi)^\beta \langle \xi \rangle^{-k}$. Hàm này có cấp $|\beta| - k \le 0$. Vậy $\lVert \partial^\beta u \rVert_p \le C \lVert f \rVert_p$, và điều này cho bất đẳng thức cuối của @eq:hml-bessel-equivalence.
 
@@ -67,7 +67,7 @@ Với $p = 1$ và $p = \infty$ chứng minh không còn dùng được, vì nói
 Cùng lập luận đó dùng được cho các phương trình eliptic. Cho $P(\xi)$ là một đa thức bậc $k$ với $|P(\xi)| \ge c \langle \xi \rangle^k$. Khi đó $u = T_{1/P} f$ có mọi đạo hàm đến cấp $k$ trong $L^p$ khi $f \in L^p$. N11 mở rộng điều này cho các phương trình có hệ số biến thiên và cho các miền.
 
 ::: check chk:hml-derivatives
-1. Với những $p$ nào mà $1 < p < \infty$ thì $\delta_0 \in H^{-2,p}(\mathbb{R})$?
+1. Với những $p$ nào thỏa mãn $1 < p < \infty$ ta có $\delta_0 \in H^{-2,p}(\mathbb{R})$?
 2. Chứng minh rằng $\lVert \partial_1 u \rVert_p \le C (\lVert u \rVert_p + \lVert \Delta u \rVert_p)$ với $1 < p < \infty$ và $u \in \mathcal{S}(\mathbb{R}^n)$.
 3. Bước nào của chứng minh dùng việc $k$ là một số nguyên?
 :::

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Máy tính có thể cho một cận dưới của một chuẩn trong $\mathcal{M}_p$: mỗi hàm $f$ cho thương $\lVert T_m f \rVert_p / \lVert f \rVert_p$. Phương pháp lũy thừa (@alg:hip-norm) tìm các hàm có thương lớn. Ta chạy nó trên một lưới của hình xuyến với $M^n$ điểm $x = \frac jM$, ở đó chuẩn trong $L^p$ là chuẩn của trung bình trên lưới. Với $y \ne 0$ gọi $D_p(y)$ là hàm $u = c \, |y|^{p-2} y$ với $c > 0$ và $\lVert u \rVert_{p'} = 1$. Hàm này cho dấu bằng trong bất đẳng thức Hölder.
+Máy tính có thể cho một cận dưới của một chuẩn trong $\mathcal{M}_p$: mỗi hàm $f$ cho thương $\lVert T_m f \rVert_p / \lVert f \rVert_p$. Phương pháp lũy thừa (@alg:hip-norm) tìm các hàm có thương lớn. Ta chạy nó trên một lưới của hình xuyến với $M^n$ điểm $x = \frac jM$, ở đó chuẩn trong $L^p$ được tính theo trung bình trên lưới. Với $y \ne 0$ gọi $D_p(y)$ là hàm $u = c \, |y|^{p-2} y$ với $c > 0$ và $\lVert u \rVert_{p'} = 1$. Hàm này cho dấu bằng trong bất đẳng thức Hölder.
 
 ::: algorithm alg:hml-lower-bound (Cận dưới cho một chuẩn nhân tử)
 1. đầu vào: một số nguyên chẵn $p \ge 2$, các số $m(k)$ bằng $0$ trừ khi $|k_i| \le N$ với mọi $i$, một cỡ lưới $M > pN$, một hàm ban đầu $x$ trên lưới với $Tx \ne 0$, và số bước $s$
@@ -25,7 +25,7 @@ for s := 0; s < steps; s++ {
 }
 ```
 
-Con số này chặn cái gì? Các thương trong bước 3 là các cận dưới của chuẩn của $T$ trên lưới, và theo @prop:hip-power chúng không bao giờ giảm. Nhưng chuẩn trên lưới không phải là chuẩn trên hình xuyến, và có thể lớn hơn. Bước 4 và bước 5 sửa điều này.
+Con số này chặn cái gì? Các thương trong bước 3 là các cận dưới của chuẩn của $T$ trên lưới, và theo @prop:hip-power chúng không bao giờ giảm. Nhưng chuẩn trên lưới không phải là chuẩn trên hình xuyến, và có thể lớn hơn. Bước 4 và bước 5 khắc phục điều này.
 
 ::: proposition prop:hml-lower-bound (Kết quả là một cận dưới thật sự) {lean="none: new; Mathlib has no multipliers on Lp"}
 Cho $p$ là một số nguyên chẵn, và cho $P \ne 0$ là một đa thức lượng giác có các tần số $|k_i| \le D$, ở đó $pD < M$ và $N \le D$. Khi đó các trung bình của $|P|^p$ và $|\tilde T_m P|^p$ trên lưới là các tích phân của chúng trên $\mathbb{T}^n$. Vậy kết quả của @alg:hml-lower-bound không quá chuẩn của $\tilde T_m$ trên $L^p(\mathbb{T}^n)$. Giả sử các $m(k)$ là các giá trị của một hàm $m \in \mathcal{M}_p(\mathbb{R}^n)$ liên tục tại các điểm của $\mathbb{Z}^n$. Khi đó kết quả không quá $\lVert m \rVert_{\mathcal{M}_p(\mathbb{R}^n)}$.

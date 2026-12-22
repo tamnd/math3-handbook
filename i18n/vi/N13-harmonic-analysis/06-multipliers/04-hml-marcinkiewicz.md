@@ -9,7 +9,7 @@ reviewed_by: ""
 Một ký hiệu có biến phân vô hạn vẫn có thể là một nhân tử nếu biến phân được trải ra trên các quãng tám. Trong mỗi quãng tám ta dùng lập luận của mục trước, và các mảnh cắt sắc của Littlewood và Paley nối các quãng tám lại. Các mảnh gần như độc lập với nhau, nên các hằng số của các quãng tám không cộng dồn.
 
 ::: theorem thm:hml-marcinkiewicz (Marcinkiewicz) {lean="none: new; Mathlib has no Littlewood-Paley theory"}
-Cho $1 < p < \infty$. Cho $m$ là một hàm trên $\mathbb{R}$ và $A \ge 0$ sao cho $|m| \le A$, và sao cho biến phân của $m$ trên mỗi khoảng trong các khoảng $[2^j, 2^{j+1}]$ và $[-2^{j+1}, -2^j]$, $j \in \mathbb{Z}$, không quá $A$. Khi đó $m \in \mathcal{M}_p(\mathbb{R})$ và
+Cho $1 < p < \infty$. Cho $m$ là một hàm trên $\mathbb{R}$ và $A \ge 0$ sao cho $|m| \le A$, và sao cho biến phân của $m$ trên từng khoảng $[2^j, 2^{j+1}]$ và $[-2^{j+1}, -2^j]$, $j \in \mathbb{Z}$, không quá $A$. Khi đó $m \in \mathcal{M}_p(\mathbb{R})$ và
 $$ \lVert m \rVert_{\mathcal{M}_p} \le C_p A , $$ {#eq:hml-marcinkiewicz}
 ở đó $C_p$ chỉ phụ thuộc vào $p$.
 :::
@@ -21,7 +21,7 @@ Ký hiệu $m(\xi) = 2 - 2^{-j} \xi$ với $2^j \le \xi < 2^{j+1}$, $j \in \math
 :::
 
 ::: proof
-*Chuẩn bị.* Hàm $m$ là tổng của $m 1_{(0, \infty)}$ và $m 1_{(-\infty, 0)}$ hầu khắp nơi, và phép phản xạ $\xi \mapsto -\xi$ không thay đổi các chuẩn theo quy tắc 4. Vậy ta có thể giả sử $m(\xi) = 0$ với $\xi \le 0$. Với một khoảng $I$ gọi $S_I$ là toán tử có ký hiệu $1_I$. Đặt $I_j = [2^j, 2^{j+1})$.
+*Chuẩn bị.* Hàm $m$ là tổng của $m 1_{(0, \infty)}$ và $m 1_{(-\infty, 0)}$ hầu khắp nơi, và phép phản xạ $\xi \mapsto -\xi$ không làm thay đổi chuẩn theo quy tắc 4. Vậy ta có thể giả sử $m(\xi) = 0$ với $\xi \le 0$. Với một khoảng $I$ gọi $S_I$ là toán tử có ký hiệu $1_I$. Đặt $I_j = [2^j, 2^{j+1})$.
 
 *Các ký hiệu đơn giản.* Cho $k \ge 1$. Với $|j| \le k$ chia $I_j$ bằng các điểm $t_{j,i} = 2^j (1 + i 2^{-k})$, $0 \le i \le 2^k$, thành $2^k$ phần bằng nhau. Đặt $m_k(\xi) = m(t_{j,i})$ với $t_{j,i} \le \xi < t_{j,i+1}$, và $m_k = 0$ ở ngoài các $I_j$ này. Như trong chứng minh của @prop:hml-bounded-variation, $m_k \to m$ hầu khắp nơi. Theo quy tắc 5 chỉ cần chặn $\lVert m_k \rVert_{\mathcal{M}_p}$ bởi $C_p A$ với $C_p$ không phụ thuộc vào $k$.
 

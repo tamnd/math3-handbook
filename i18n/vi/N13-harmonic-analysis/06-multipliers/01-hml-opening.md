@@ -32,7 +32,7 @@ Cho $1 \le p \le \infty$ với $p \ne 2$, và cho $q \ne 0$ là một dạng to�
 
 Lời giải của @exr:hml-chirp cho chứng minh. Nghiệm của phương trình Schrödinger tại một thời điểm cố định $t \ne 0$ có một ký hiệu như vậy (@thm:fpde-schrodinger). Vậy dữ kiện trong $L^p$ không cho một nghiệm trong $L^p$ cùng với một cận, trừ khi $p = 2$.
 
-Có gì không ổn với $e^{i\xi^2}$? Hàm này có môđun $1$ và trơn, nhưng đạo hàm của nó tăng. Trên quãng tám $2^j \le \xi < 2^{j+1}$ nó quay quanh đường tròn khoảng $4^j / 2$ vòng. Hàm dấu chỉ có một bước nhảy. Các định lý của chương này làm cho sự khác nhau đó thành chính xác. Hàm chỉ thị của một hình tròn trong mặt phẳng có nhiều nhất hai bước nhảy trên mỗi đường thẳng, nên không định lý nào về đường thẳng loại trừ được nó. Mục 12.7 chứng minh rằng nó không phải là một nhân tử với $p \ne 2$.
+Có gì không ổn với $e^{i\xi^2}$? Hàm này có môđun $1$ và trơn, nhưng đạo hàm của nó tăng. Trên quãng tám $2^j \le \xi < 2^{j+1}$ nó quay quanh đường tròn khoảng $4^j / 2$ vòng. Hàm dấu chỉ có một bước nhảy. Các định lý của chương này diễn đạt chính xác sự khác nhau đó. Hàm chỉ thị của một hình tròn trong mặt phẳng có nhiều nhất hai bước nhảy trên mỗi đường thẳng, nên không định lý nào về đường thẳng loại trừ được nó. Mục 12.7 chứng minh rằng nó không phải là một nhân tử với $p \ne 2$.
 
 ::: check chk:hml-opening
 1. Với những $p$ nào ta có $\lVert T_m f \rVert_p \le \lVert f \rVert_p$ với mọi hàm Gauss $f$ trong @ex:hml-chirp?

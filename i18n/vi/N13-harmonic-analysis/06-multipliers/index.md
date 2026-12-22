@@ -24,7 +24,7 @@ Sau chương này bạn có thể:
 - viết các nửa đường thẳng, các khoảng và các đa giác theo biến đổi Hilbert, với các cận không phụ thuộc vào kích thước của chúng;
 - chứng minh định lý của Marcinkiewicz cho các ký hiệu có biến phân bị chặn trên mỗi quãng tám;
 - chứng minh định lý của Mikhlin và Hörmander, và nói định lý đó cần bao nhiêu đạo hàm;
-- chứng minh rằng có $k$ đạo hàm trong $L^p$ cũng là có $(I - \Delta)^{k/2} u \in L^p$, sai khác một phép đổi tỉ lệ;
+- chứng minh rằng việc có $k$ đạo hàm trong $L^p$ tương đương với $(I - \Delta)^{k/2} u \in L^p$, sai khác một phép đổi tỉ lệ;
 - xử lý các ký hiệu đổi tỉ lệ khác nhau theo từng biến, như ký hiệu của toán tử nhiệt;
 - đi từ đường thẳng sang chuỗi Fourier, và chặn các tổng riêng trên các hình vuông;
 - tính các cận dưới cho chuẩn của một nhân tử.

@@ -15,9 +15,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hml-rules
-1. Biến đổi của $\overline f$ là $\overline{\hat f(-\xi)}$. Vậy $\overline{T_m \overline f}$ có ký hiệu $\overline{m(-\xi)}$, và chuẩn của nó là chuẩn của $m$. Phép phản xạ $\xi \mapsto -\xi$ không thay đổi chuẩn theo quy tắc 4.
+1. Biến đổi của $\overline f$ là $\overline{\hat f(-\xi)}$. Vậy $\overline{T_m \overline f}$ có ký hiệu $\overline{m(-\xi)}$, và chuẩn của nó là chuẩn của $m$. Phép phản xạ $\xi \mapsto -\xi$ không làm thay đổi chuẩn theo quy tắc 4.
 2. Có. Không gian $\mathcal{M}_2$ gồm mọi hàm bị chặn, và $|1/m| \le 1/c$.
-3. Chỉ với $b = 0$, vì các phần tử của $\mathcal{M}_1$ bằng một hàm liên tục hầu khắp nơi.
+3. Chỉ với $b = 0$, vì mỗi phần tử của $\mathcal{M}_1$ hầu khắp nơi bằng một hàm liên tục.
 :::
 
 ::: answer chk:hml-half-spaces
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hml-marcinkiewicz
-1. Hàm thứ nhất thỏa mãn, vì $|\xi m'(\xi)| = |\cos(\log |\xi|)| \le 1$. Hàm thứ hai thì không: biến phân của nó trên $[2^j, 2^{j+1}]$ là khoảng $\frac2\pi 2^j$.
+1. Hàm thứ nhất thỏa mãn, vì $|\xi m'(\xi)| = |\cos(\log |\xi|)| \le 1$. Hàm thứ hai thì không: biến phân của nó trên $[2^j, 2^{j+1}]$ vào khoảng $\frac2\pi 2^j$.
 2. Trong @eq:hml-weights, ở đó các trọng số $|\delta_{j,i}|$ có tổng không quá $2A$, và trong @lem:hlp-intervals, là bổ đề có hằng số không phụ thuộc vào số các khoảng.
 3. Với $a \ge 0$. Khi đó $0 \le m \le 1$, và $m$ đơn điệu ở mỗi phía của $0$. Với $a < 0$ nó không bị chặn.
 :::
@@ -58,14 +58,14 @@ reviewed_by: ""
 
 ::: answer chk:hml-computing
 1. Với các $p$ khác hàm $|P|^p$ nói chung không phải là một đa thức lượng giác, và trung bình của nó trên lưới không phải là tích phân của nó. Điều kiện $pD < M$ nói rằng không tần số nào của $|P|^p$ ngoài $0$ chia hết cho $M$.
-2. Sai khác các thừa số, các bước áp dụng $T^* T$. Thương tiến tới số $|m(k)|$ lớn nhất trong các $k$ mà $c_k \ne 0$ ở hàm ban đầu. Nó nhỏ hơn $\sup |m(k)|$ nếu hàm ban đầu có hệ số $0$ tại mọi $k$ mà ở đó $|m(k)|$ lớn nhất.
+2. Không kể các thừa số, các bước áp dụng $T^* T$. Thương tiến tới số $|m(k)|$ lớn nhất trong các $k$ mà $c_k \ne 0$ ở hàm ban đầu. Nó nhỏ hơn $\sup |m(k)|$ nếu hàm ban đầu có hệ số $0$ tại mọi $k$ mà ở đó $|m(k)|$ lớn nhất.
 3. Mỗi bước có bốn phép biến đổi trên $M^n$ điểm. Số phép toán không quá $C_n M^n \log M$.
 :::
 
 ## Bài tập
 
 ::: solution exr:hml-symbols
-Ký hiệu thứ nhất, thứ hai và cuối cùng thỏa mãn điều kiện. Ký hiệu thứ nhất thuần nhất bậc $0$, và ký hiệu thứ hai có cấp $-2$ (theo nghĩa của @sec:hml-derivatives). Hàm $\cos(\log|\xi|) = \frac12 (|\xi|^i + |\xi|^{-i})$ thuộc trường hợp của @ex:hml-mikhlin. Hàm $\sin \xi_1$ có các đạo hàm không giảm, và $\operatorname{sgn} \xi_1$ không liên tục. Nhưng cả năm đều là nhân tử: $\sin \xi_1$ cho một tổ hợp của hai phép tịnh tiến, và $\operatorname{sgn} \xi_1$ có chuẩn $N_p$ của đường thẳng làm một cận.
+Ký hiệu thứ nhất, thứ hai và cuối cùng thỏa mãn điều kiện. Ký hiệu thứ nhất thuần nhất bậc $0$, và ký hiệu thứ hai có cấp $-2$ (theo nghĩa của @sec:hml-derivatives). Hàm $\cos(\log|\xi|) = \frac12 (|\xi|^i + |\xi|^{-i})$ thuộc trường hợp của @ex:hml-mikhlin. Hàm $\sin \xi_1$ có các đạo hàm không giảm, và $\operatorname{sgn} \xi_1$ không liên tục. Nhưng cả năm đều là nhân tử: $\sin \xi_1$ cho một tổ hợp của hai phép tịnh tiến, và $\operatorname{sgn} \xi_1$ có một cận là chuẩn $N_p$ trên đường thẳng.
 :::
 
 ::: solution exr:hml-translation
@@ -77,7 +77,7 @@ Với $S_N$ lấy hàm chỉ thị của $(-N - \frac12, N + \frac12)$, và nó 
 :::
 
 ::: solution exr:hml-resolvent
-Ký hiệu của $I - \Delta$ là $1 + 4\pi^2 |\xi|^2$. Vậy ký hiệu cần tìm là $m(\xi) = - \frac{4\pi^2 \xi_1 \xi_2}{1 + 4\pi^2 |\xi|^2}$. Ta có $|\xi_1 \xi_2| \le \frac12 |\xi|^2$, với dấu bằng khi $\xi_1 = \xi_2$ và mọi tọa độ khác bằng $0$. Vậy $\sup |m| = \frac12$, và đây là chuẩn với $p = 2$. Sau một phép co giãn $m$ là $-\xi_1 \xi_2 \langle \xi \rangle^{-2}$, có cấp $0$, nên nó là một nhân tử với $1 < p < \infty$. Với $p = 1$ và $p = \infty$ thì không. Theo quy tắc 4 và quy tắc 5 giới hạn $-\xi_1 \xi_2 |\xi|^{-2}$ của $m(t\xi)$ khi $t \to \infty$ cũng sẽ thuộc $\mathcal{M}_1$, nhưng nó không bằng một hàm liên tục nào hầu khắp nơi.
+Ký hiệu của $I - \Delta$ là $1 + 4\pi^2 |\xi|^2$. Vậy ký hiệu cần tìm là $m(\xi) = - \frac{4\pi^2 \xi_1 \xi_2}{1 + 4\pi^2 |\xi|^2}$. Ta có $|\xi_1 \xi_2| \le \frac12 |\xi|^2$, với dấu bằng khi $\xi_1 = \xi_2$ và mọi tọa độ khác bằng $0$. Vậy $\sup |m| = \frac12$, và đây là chuẩn với $p = 2$. Sau một phép co giãn $m$ là $-\xi_1 \xi_2 \langle \xi \rangle^{-2}$, có cấp $0$, nên nó là một nhân tử với $1 < p < \infty$. Với $p = 1$ và $p = \infty$ thì không. Theo quy tắc 4 và quy tắc 5 giới hạn $-\xi_1 \xi_2 |\xi|^{-2}$ của $m(t\xi)$ khi $t \to \infty$ cũng sẽ thuộc $\mathcal{M}_1$, nhưng không có hàm liên tục nào bằng nó hầu khắp nơi.
 :::
 
 ::: solution exr:hml-rules
@@ -87,7 +87,7 @@ Ký hiệu của $I - \Delta$ là $1 + 4\pi^2 |\xi|^2$. Vậy ký hiệu cần t
 $$ \int T_{\overline m} g \; \overline h \, dx = \int \overline m \, \hat g \, \overline{\hat h} \, d\xi = \int g \, \overline{T_m h} \, dx . $$
 Vậy giá trị tuyệt đối của nó không quá $\lVert g \rVert_{p'} \lVert m \rVert_{\mathcal{M}_p} \lVert h \rVert_p$. Theo @lem:hip-converse $\lVert T_{\overline m} g \rVert_{p'} \le \lVert m \rVert_{\mathcal{M}_p} \lVert g \rVert_{p'}$. Theo phần 1 của @chk:hml-rules $m$ và $\overline m$ có cùng chuẩn. Đổi chỗ $p$ và $p'$ để có bất đẳng thức kia.
 
-*Quy tắc 4.* Đặt $Vf(x) = f(L^T x)$. Biến đổi của $Vf$ là $|\det L|^{-1} \hat f(L^{-1} \xi)$. Vậy $V^{-1} T_m V$ nhân $\hat f(\xi)$ với $m(L\xi)$. Thừa số $|\det L|^{-1/p}$ giữa các chuẩn của $f$ và $Vf$ triệt tiêu. Tương tự $M_{-b} T_m M_b$ có ký hiệu $m(\xi + b)$, và $M_b$ không thay đổi chuẩn nào. Thừa số $e^{2\pi i a \cdot \xi}$ thêm một phép tịnh tiến. Bây giờ cho $m(\xi) = m_1(\xi_1)$ và $f \in \mathcal{S}(\mathbb{R}^n)$. Biến đổi riêng theo $x_1$ cho thấy $T_m f(\cdot, x') = T_{m_1} f(\cdot, x')$ với mỗi $x' \in \mathbb{R}^{n-1}$. Với $p < \infty$ ta lấy tích phân của $\int |T_{m_1} f(x_1, x')|^p dx_1 \le \lVert m_1 \rVert_{\mathcal{M}_p}^p \int |f(x_1, x')|^p dx_1$ theo $x'$. Với $p = \infty$ ta lấy cận trên đúng.
+*Quy tắc 4.* Đặt $Vf(x) = f(L^T x)$. Biến đổi của $Vf$ là $|\det L|^{-1} \hat f(L^{-1} \xi)$. Vậy $V^{-1} T_m V$ nhân $\hat f(\xi)$ với $m(L\xi)$. Thừa số $|\det L|^{-1/p}$ giữa các chuẩn của $f$ và $Vf$ triệt tiêu. Tương tự $M_{-b} T_m M_b$ có ký hiệu $m(\xi + b)$, và $M_b$ không thay đổi chuẩn nào. Thừa số $e^{2\pi i a \cdot \xi}$ thêm một phép tịnh tiến. Bây giờ cho $m(\xi) = m_1(\xi_1)$ và $f \in \mathcal{S}(\mathbb{R}^n)$. Phép biến đổi Fourier chỉ theo biến $x_1$ cho thấy $T_m f(\cdot, x') = T_{m_1} f(\cdot, x')$ với mỗi $x' \in \mathbb{R}^{n-1}$. Với $p < \infty$ ta lấy tích phân của $\int |T_{m_1} f(x_1, x')|^p dx_1 \le \lVert m_1 \rVert_{\mathcal{M}_p}^p \int |f(x_1, x')|^p dx_1$ theo $x'$. Với $p = \infty$ ta lấy cận trên đúng.
 
 *Quy tắc 5.* Theo quy tắc 3 $|m_k| \le C$ hầu khắp nơi. Cho $f \in L^2 \cap L^p$. Theo sự hội tụ bị trội $m_k \hat f \to m \hat f$ trong $L^2$, nên $T_{m_k} f \to T_m f$ trong $L^2$, và hầu khắp nơi với một dãy con. Bổ đề Fatou cho $\lVert T_m f \rVert_p \le C \lVert f \rVert_p$ với $p < \infty$. Với $p = \infty$ cận đúng tại hầu hết mọi điểm.
 :::
@@ -95,13 +95,13 @@ Vậy giá trị tuyệt đối của nó không quá $\lVert g \rVert_{p'} \lVe
 ::: solution exr:hml-between
 Theo quy tắc 2 cận $\lVert T_m f \rVert_r \le K \lVert f \rVert_r$ với $K = \lVert m \rVert_{\mathcal{M}_p}$ đúng với $r = p$ và $r = p'$ trên $L^2 \cap L^r$. Vậy nó đúng với các hàm đơn giản bằng $0$ ở ngoài một tập có độ đo hữu hạn. Theo @rem:hip-extension điều này là đủ cho @thm:hip-riesz-thorin, kể cả khi $p$ hoặc $p'$ là $\infty$. Các cận chuyển sang $L^2 \cap L^q$, vì các hàm đơn giản xấp xỉ theo cả hai chuẩn.
 
-Điểm $\frac12$ nằm chính giữa $\frac1p$ và $\frac{1}{p'}$. Vậy định lý cho $\lVert m \rVert_\infty = \lVert m \rVert_{\mathcal{M}_2} \le K$. Với $q = 2$ và $q = p$ hai vế của khẳng định bằng nhau. Với $q$ nằm thật sự giữa $p$ và $2$ ta có $\frac1q = \frac{1 - \theta}{2} + \frac\theta p$ với $\theta$ đã cho. Cùng định lý đó cho $L^2$ và $L^p$ cho khẳng định. Vế phải của nó không quá $K$, và $\lVert m \rVert_\infty \le \lVert m \rVert_{\mathcal{M}_q}$ là bước thứ nhất với $q$ thay cho $p$. Đây là quy tắc 3.
+Điểm $\frac12$ nằm chính giữa $\frac1p$ và $\frac{1}{p'}$. Vậy định lý cho $\lVert m \rVert_\infty = \lVert m \rVert_{\mathcal{M}_2} \le K$. Với $q = 2$ và $q = p$ hai vế của khẳng định bằng nhau. Với $q$ nằm hẳn giữa $p$ và $2$ ta có $\frac1q = \frac{1 - \theta}{2} + \frac\theta p$ với $\theta$ đã cho. Áp dụng cùng định lý đó cho $L^2$ và $L^p$ ta được khẳng định. Vế phải của nó không quá $K$, và $\lVert m \rVert_\infty \le \lVert m \rVert_{\mathcal{M}_q}$ là bước thứ nhất với $q$ thay cho $p$. Đây là quy tắc 3.
 :::
 
 ::: solution exr:hml-one
 *Một độ đo cho một nhân tử.* Cho $m = \hat\mu$. Với $f \in L^1 \cap L^2$ hàm $f * \mu(x) = \int f(x - y) \, d\mu(y)$ có biến đổi $\hat f \hat\mu$ theo định lý Fubini, nên $T_m f = f * \mu$, và $\lVert f * \mu \rVert_1 \le |\mu|(\mathbb{R}^n) \lVert f \rVert_1$.
 
-*Một nhân tử cho một độ đo.* Đặt $K = \lVert m \rVert_{\mathcal{M}_1}$ và $G_\varepsilon = T_m \varphi_\varepsilon$, nên $\lVert G_\varepsilon \rVert_1 \le K$ và $\hat G_\varepsilon = m e^{-\pi \varepsilon^2 |\xi|^2}$. Các phiếm hàm $h \mapsto \int G_\varepsilon h \, dx$ trên $C_0(\mathbb{R}^n)$ có chuẩn không quá $K$. Không gian này khả ly, nên theo @prop:wtop-sequential có các $\varepsilon_k \to 0$ sao cho chúng hội tụ tại mỗi $h$ tới một phiếm hàm $\Lambda$ có chuẩn không quá $K$. Theo @thm:rmk-dual cho phần thực và phần ảo, có một độ đo phức $\mu$ với $\Lambda(h) = \int h \, d\mu$. Các hàm liên tục có giá compact trù mật trong $L^1(|\mu|)$, nên $|\mu|(\mathbb{R}^n) = \lVert \Lambda \rVert \le K$.
+*Một nhân tử cho một độ đo.* Đặt $K = \lVert m \rVert_{\mathcal{M}_1}$ và $G_\varepsilon = T_m \varphi_\varepsilon$, nên $\lVert G_\varepsilon \rVert_1 \le K$ và $\hat G_\varepsilon = m e^{-\pi \varepsilon^2 |\xi|^2}$. Các phiếm hàm $h \mapsto \int G_\varepsilon h \, dx$ trên $C_0(\mathbb{R}^n)$ có chuẩn không quá $K$. Không gian này khả ly, nên theo @prop:wtop-sequential có các $\varepsilon_k \to 0$ sao cho các phiếm hàm này hội tụ tại mỗi $h$ tới một phiếm hàm $\Lambda$ có chuẩn không quá $K$. Theo @thm:rmk-dual cho phần thực và phần ảo, có một độ đo phức $\mu$ với $\Lambda(h) = \int h \, d\mu$. Các hàm liên tục có giá compact trù mật trong $L^1(|\mu|)$, nên $|\mu|(\mathbb{R}^n) = \lVert \Lambda \rVert \le K$.
 
 Cho $h \in \mathcal{S}$. Theo @thm:ftr-multiplication và sự hội tụ bị trội
 $$ \int G_{\varepsilon_k} \hat h \, dx = \int m \, e^{-\pi \varepsilon_k^2 |\xi|^2} h \, d\xi \to \int m h \, d\xi , \qquad \int G_{\varepsilon_k} \hat h \, dx \to \int \hat h \, d\mu = \int \hat\mu \, h \, d\xi . $$
@@ -115,7 +115,7 @@ Vậy $\partial_1 \partial_2 u = T_m (\partial_1^2 u + \partial_2^2 u)$, và b�
 :::
 
 ::: solution exr:hml-homogeneous
-Khẳng định thứ nhất là phần 1 của @ex:hml-mikhlin. Nếu $m \in \mathcal{M}_1$, thì theo @prop:hml-one $m$ bằng hầu khắp nơi một hàm $h$ liên tục trên $\mathbb{R}^n$. Cả hai liên tục ở ngoài $0$, nên chúng bằng nhau ở đó. Với $\xi \ne 0$ ta có $m(\xi) = m(t\xi) \to h(0)$ khi $t \to 0$. Vậy $m$ là hằng.
+Khẳng định thứ nhất là phần 1 của @ex:hml-mikhlin. Nếu $m \in \mathcal{M}_1$, thì theo @prop:hml-one hàm $m$ hầu khắp nơi bằng một hàm $h$ liên tục trên $\mathbb{R}^n$. Cả hai liên tục ở ngoài $0$, nên chúng bằng nhau ở đó. Với $\xi \ne 0$ ta có $m(\xi) = m(t\xi) \to h(0)$ khi $t \to 0$. Vậy $m$ là hằng.
 :::
 
 ::: solution exr:hml-chirp
@@ -123,7 +123,7 @@ Giả sử có một hằng số $C$ như vậy. Khi đó $m \in \mathcal{M}_p$,
 
 Cho $f(x) = e^{-\pi a x_1^2} \prod_{j \ge 2} e^{-\pi x_j^2}$. Ký hiệu là một tích các hàm của một tọa độ, nên $T_m f$ cũng là một tích. Với $j \ge 2$ các thừa số không phụ thuộc vào $a$, và khác $0$. Theo @eq:hml-chirp
 $$ \frac{\lVert T_m f \rVert_p}{\lVert f \rVert_p} = c_0 \Big( 1 + \frac{a^2}{\pi^2} \Big)^{\frac12 (\frac1p - \frac12)} $$
-với $c_0 > 0$ không phụ thuộc vào $a$. Khi $a \to \infty$ vế này tiến tới vô hạn, và đó là một mâu thuẫn.
+với $c_0 > 0$ không phụ thuộc vào $a$. Khi $a \to \infty$ vế này tiến tới vô cực, và đó là một mâu thuẫn.
 :::
 
 ::: solution exr:hml-imaginary
@@ -136,7 +136,7 @@ Biểu thức trong ngoặc thuần nhất bậc $j + 1$ theo $\xi$, và các h�
 ::: solution exr:hml-l1
 Giả sử có một $C$ như vậy, và đặt $m(\xi) = \xi_1^2 / |\xi|^2$. Ta chứng minh rằng $m \in \mathcal{M}_1$.
 
-Cho $\varphi \in \mathcal{S}$, và trước hết giả sử $\hat\varphi = 0$ ở gần $0$. Khi đó $-\hat\varphi / (4\pi^2 |\xi|^2)$ là biến đổi của một $u \in \mathcal{S}$. Ta có $\Delta u = \varphi$ và $\partial_1^2 u = T_m \varphi$, nên $\lVert T_m \varphi \rVert_1 \le C \lVert \varphi \rVert_1$. Với $\varphi \in \mathcal{S}$ tùy ý cho $\hat\chi$ trơn, có giá compact và bằng $1$ ở gần $0$. Cho $\varphi_\delta$ có biến đổi $(1 - \hat\chi(\xi / \delta)) \hat\varphi(\xi)$. Khi đó $\varphi_\delta = \varphi - \varphi * \chi_\delta$ với $\chi_\delta(x) = \delta^n \chi(\delta x)$. Vậy $\lVert \varphi_\delta \rVert_1 \le (1 + \lVert \chi \rVert_1) \lVert \varphi \rVert_1$. Khi $\delta \to 0$ ta có $T_m \varphi_\delta \to T_m \varphi$ trong $L^2$, và hầu khắp nơi với một dãy con. Theo bổ đề Fatou $\lVert T_m \varphi \rVert_1 \le C (1 + \lVert \chi \rVert_1) \lVert \varphi \rVert_1$.
+Cho $\varphi \in \mathcal{S}$, và trước hết giả sử $\hat\varphi = 0$ ở gần $0$. Khi đó $-\hat\varphi / (4\pi^2 |\xi|^2)$ là biến đổi của một hàm $u \in \mathcal{S}$ nào đó. Ta có $\Delta u = \varphi$ và $\partial_1^2 u = T_m \varphi$, nên $\lVert T_m \varphi \rVert_1 \le C \lVert \varphi \rVert_1$. Với $\varphi \in \mathcal{S}$ tùy ý cho $\hat\chi$ trơn, có giá compact và bằng $1$ ở gần $0$. Cho $\varphi_\delta$ có biến đổi $(1 - \hat\chi(\xi / \delta)) \hat\varphi(\xi)$. Khi đó $\varphi_\delta = \varphi - \varphi * \chi_\delta$ với $\chi_\delta(x) = \delta^n \chi(\delta x)$. Vậy $\lVert \varphi_\delta \rVert_1 \le (1 + \lVert \chi \rVert_1) \lVert \varphi \rVert_1$. Khi $\delta \to 0$ ta có $T_m \varphi_\delta \to T_m \varphi$ trong $L^2$, và hầu khắp nơi với một dãy con. Theo bổ đề Fatou $\lVert T_m \varphi \rVert_1 \le C (1 + \lVert \chi \rVert_1) \lVert \varphi \rVert_1$.
 
 Vậy $m \in \mathcal{M}_1$. Vì $m$ thuần nhất bậc $0$ và không phải là hằng, điều này mâu thuẫn với @exr:hml-homogeneous.
 :::
@@ -151,7 +151,7 @@ Với $\kappa$ tùy ý đặt $v(x, t) = u(\sqrt\kappa \, x, t)$. Khi đó $\Del
 
 ::: solution exr:hml-boxes
 1. Chứng minh của @cor:hml-square-sums dùng được, với hình hộp $|\xi_i| < N_i + \frac12$. Với một đa thức lượng giác $P$ ta có $S_N P = P$ khi $\min_i N_i$ lớn.
-2. Cho $P$ có $l$ cạnh. Với $R > 0$ tập $RP$ là giao của $l$ nửa mặt phẳng. Với $R' > R$ gần $R$ các tập $R'P$ và $RP$ chứa cùng các điểm của $\mathbb{Z}^2$, và không điểm nào trong số đó nằm trên biên của $R'P$. Vậy tổng trên $k \in RP$ thuộc về hàm chỉ thị của $R'P$. Hàm này liên tục tại các điểm nguyên, và chuẩn của nó trên $L^p$ không quá $\big( \frac12 (1 + N_p) \big)^l$. Mỗi $k \in \mathbb{Z}^2$ thuộc $RP$ khi $R$ lớn, vì $0$ là một điểm trong. Một lần nữa, tính trù mật của các đa thức lượng giác cho khẳng định.
+2. Cho $P$ có $l$ cạnh. Với $R > 0$ tập $RP$ là giao của $l$ nửa mặt phẳng. Với $R' > R$ gần $R$ các tập $R'P$ và $RP$ chứa cùng các điểm của $\mathbb{Z}^2$, và không điểm nào trong số đó nằm trên biên của $R'P$. Vậy tổng trên $k \in RP$ ứng với hàm chỉ thị của $R'P$. Hàm này liên tục tại các điểm nguyên, và chuẩn của nó trên $L^p$ không quá $\big( \frac12 (1 + N_p) \big)^l$. Mỗi $k \in \mathbb{Z}^2$ thuộc $RP$ khi $R$ lớn, vì $0$ là một điểm trong. Một lần nữa, tính trù mật của các đa thức lượng giác cho khẳng định.
 :::
 
 ::: solution exr:hml-sharp
@@ -169,7 +169,7 @@ Với hầu hết mọi $\xi$ trung bình ở trong tiến tới $m(\xi, 0)$, v�
 :::
 
 ::: solution exr:hml-compute
-Hàm `Room` của gói chương trình lấy cho $M$ lũy thừa nhỏ nhất của $2$ lớn hơn $2pN$, và cho $D$ số nguyên lớn nhất với $pD < M$. Hai hàm `Lower` và `Torus` cho các kết quả sau.
+Hàm `Room` của gói chương trình chọn $M$ là lũy thừa nhỏ nhất của $2$ lớn hơn $2pN$, và chọn $D$ là số nguyên lớn nhất với $pD < M$. Hai hàm `Lower` và `Torus` cho các kết quả sau.
 
 | $N$ | hình vuông, $p = 4$ | $p = 6$ | $p = 8$ | hình tròn, $p = 4$ | $p = 6$ | $p = 8$ |
 | --- | --- | --- | --- | --- | --- | --- |
