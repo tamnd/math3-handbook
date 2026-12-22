@@ -13,6 +13,9 @@ Let $A \in \mathbb{R}^{m \times n}$ have the singular values $\sigma_1 \ge \dots
 $$ \lVert A \rVert_* = \sum_{i=1}^\nu \sigma_i . $$
 :::
 
+::: lean def:mcp-nuclear
+:::
+
 It is the Schatten 1-norm of @def:cond-schatten, so it is a unitarily invariant norm, and @cor:eym-nuclear gives its best approximations of low rank. For $B$ with $\lVert B \rVert_2 \le 1$ the trace inequality @eq:cond-trace-inequality gives $|\langle B, A \rangle| \le \sum_i \sigma_i(A) \sigma_i(B) \le \lVert A \rVert_*$. If $A = U \Sigma V^{\mathsf T}$, the matrix $B = U V^{\mathsf T}$ reaches the bound. So, as in the duality of C3,
 $$ \lVert A \rVert_* = \max \{ \langle B, A \rangle : \lVert B \rVert_2 \le 1 \} , $$ {#eq:mcp-dual}
 and the nuclear norm is the dual norm (@def:cond-dual-norm) of the spectral norm. A positive semidefinite matrix has its eigenvalues as singular values, so its nuclear norm is its trace (@exr:mcp-psd-trace). This explains the second name.

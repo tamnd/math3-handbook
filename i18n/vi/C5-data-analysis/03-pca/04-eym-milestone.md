@@ -1,7 +1,7 @@
 ---
 title: Định lý Eckart-Young-Mirsky
 source: content/C5-data-analysis/03-pca/04-eym-milestone.md
-source_hash: "76848f36"
+source_hash: "510721c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $A$ là một ma trận thực $m \times n$, $\nu = \min(m, n)$, với các 
 
 ::: definition def:eym-symmetric-gauge (Hàm cỡ đối xứng)
 Một hàm $\Phi : \mathbb{R}^\nu \to \mathbb{R}$ là một **hàm cỡ đối xứng** nếu nó là một chuẩn và $\Phi(Px) = \Phi(x)$ và $\Phi(Dx) = \Phi(x)$ với mọi $x$, mọi ma trận hoán vị $P$ và mọi ma trận chéo $D$ có các phần tử chéo $\pm 1$.
+:::
+
+::: lean def:eym-symmetric-gauge
 :::
 
 Các chuẩn $p$ của vectơ là các hàm cỡ đối xứng, với $1 \le p \le \infty$. Tổng của $j$ giá trị $\lvert x_i \rvert$ lớn nhất cũng vậy. Chuẩn $\lvert x_1 \rvert + 2 \lvert x_2 \rvert$ trên $\mathbb{R}^2$ không phải là hàm cỡ đối xứng, vì việc đổi chỗ hai phần tử làm thay đổi nó. @fig:eym-gauge vẽ ba quả cầu đơn vị.
@@ -38,6 +41,9 @@ Tương tự, cho $D$ là ma trận chéo có các phần tử $\pm 1$, và $\ti
 Với chiều ngược lại, $\Phi(\sigma(A))$ không đổi khi nhân với các thừa số trực giao, vì chúng không làm thay đổi $\sigma(A)$. Nó dương với $A \ne 0$, và $\sigma(cA) = \lvert c \rvert \sigma(A)$. Bất đẳng thức tam giác là phần khó. Nó suy ra từ bất đẳng thức vết von Neumann @eq:cond-trace-inequality, và @exr:eym-mirsky-gauge đề nghị bạn chứng minh.
 :::
 
+::: lean prop:eym-ui-gauge
+:::
+
 Chiều ngược lại cho thấy mỗi hàm cỡ đối xứng cho một chuẩn. Với các chuẩn Ky Fan, C3 đã chứng minh trực tiếp bất đẳng thức tam giác [@fan1951]. Ta cần thêm hai sự kiện. Sự kiện thứ nhất là một hàm cỡ tăng theo các trị tuyệt đối của các phần tử của nó.
 
 ::: proposition prop:eym-gauge-monotone (Hàm cỡ đơn điệu)
@@ -48,6 +54,9 @@ Cho $\Phi$ là một hàm cỡ đối xứng trên $\mathbb{R}^\nu$. Nếu $\lve
 Việc đổi dấu không làm thay đổi $\Phi$, nên ta có thể giả sử $0 \le x_i \le y_i$ với mọi $i$. Ta thay đổi từng phần tử một. Cho $x$ và $y$ chỉ khác nhau ở phần tử $i$, với $0 \le x_i \le y_i$; khi $y_i = 0$ chúng bằng nhau. Đặt $t = x_i / y_i \in [0, 1]$, và cho $D_i$ đổi dấu phần tử $i$. Khi đó
 $$ x = \frac{1 + t}{2} \, y + \frac{1 - t}{2} \, D_i y , $$
 vì phần tử $i$ của vế phải là $\frac{1 + t}{2} y_i - \frac{1 - t}{2} y_i = t y_i$ và các phần tử khác là các phần tử của $y$. Bất đẳng thức tam giác cho $\Phi(x) \le \frac{1 + t}{2} \Phi(y) + \frac{1 - t}{2} \Phi(D_i y) = \Phi(y)$. Trong trường hợp tổng quát, đi từ $y$ đến $x$ qua $\nu$ bước như vậy, mỗi bước một phần tử, và $\Phi$ không tăng ở bước nào.
+:::
+
+::: lean prop:eym-gauge-monotone
 :::
 
 Hình hộp trong @fig:eym-gauge minh họa mệnh đề: mọi điểm có $\lvert x_i \rvert \le \lvert y_i \rvert$ đều nằm trong quả cầu chuẩn 2 có $y$ trên biên. Chứng minh chỉ dùng tính chất chuẩn và việc đổi dấu. Sự kiện thứ hai là một dạng của bất đẳng thức Weyl.
@@ -66,6 +75,9 @@ $$ \lVert A - B \rVert \ge \lVert A - A_k \rVert = \Phi(\sigma_{k+1}, \dots, \si
 ::: proof
 Ma trận $A - A_k = \sum_{j > k} \sigma_j u_j v_j^{\mathsf T}$ có các giá trị kỳ dị $\sigma_{k+1}, \dots, \sigma_\nu$ và $k$ số 0. Vậy @prop:eym-ui-gauge cho đẳng thức trong @eq:eym-mirsky. Bây giờ cho $\operatorname{rank} B \le k$. Theo @eq:eym-weyl-shift, $\sigma_i(A - B) \ge \sigma_{i+k}(A) \ge 0$ với $i = 1, \dots, \nu$, trong đó $\sigma_{i+k}(A) = 0$ khi $i + k > \nu$. Vậy các phần tử của $\sigma(A - B)$ ít nhất bằng các phần tử của $(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$. Theo @prop:eym-gauge-monotone và @prop:eym-ui-gauge,
 $$ \lVert A - B \rVert = \Phi(\sigma(A - B)) \ge \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0) = \lVert A - A_k \rVert . $$
+:::
+
+::: lean thm:eym-mirsky-approximation
 :::
 
 Đây là **định lý Eckart-Young-Mirsky**. C. Eckart và G. Young chứng minh trường hợp Frobenius năm 1936 [@eckart1936], và L. Mirsky chứng minh trường hợp tổng quát năm 1960 [@mirsky1960]. Nói bằng lời: xấp xỉ hạng $k$ tốt nhất theo mọi chuẩn bất biến unita là SVD cắt cụt, và sai số của nó là chuẩn của phần đuôi $(\sigma_{k+1}, \dots, \sigma_\nu)$ của các giá trị kỳ dị. Với chuẩn max của $\sigma$, đây là $\sigma_{k+1}$, và với chuẩn 2 của $\sigma$, nó là $(\sigma_{k+1}^2 + \dots + \sigma_\nu^2)^{1/2}$. Đây là hai trường hợp của @thm:eckart-young, mà A1 đã chứng minh bằng những cách khác.

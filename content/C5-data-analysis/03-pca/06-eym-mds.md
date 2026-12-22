@@ -12,6 +12,9 @@ Let $D$ be a symmetric $n \times n$ matrix with zero diagonal and entries $d_{ij
 The **double centring** of a symmetric $n \times n$ matrix $D$ is the matrix $B = -\frac12 J D J$.
 :::
 
+::: lean def:eym-double-centring
+:::
+
 Let $r_i = \frac1n \sum_l d_{il}$ be the row means of $D$ and $m = \frac{1}{n^2} \sum_{i, l} d_{il}$ its mean. Multiplying out $J D J$ gives
 $$ b_{ij} = -\tfrac12 \bigl( d_{ij} - r_i - r_j + m \bigr) . $$ {#eq:eym-double-centre}
 So double centring takes away the row and column means, and adds back the mean. Each row and column of $B$ sums to 0, since $B \mathbf{1} = -\frac12 J D J \mathbf{1} = 0$. Thus $B$ always has the eigenvalue 0 with the eigenvector $\mathbf{1}$.
@@ -28,6 +31,9 @@ $$ \lVert y_i - y_j \rVert^2 = b_{ii} + b_{jj} - 2 b_{ij} = -\tfrac12 \bigl( (-2
 So the rows of $Y$ are points in $\mathbb{R}^r$ with the squared distances $D$.
 :::
 
+::: lean thm:eym-torgerson
+:::
+
 W. Torgerson gave the method in 1952 [@torgerson1952]. The criterion is older: I. Schoenberg proved it in 1935 [@schoenberg1935], and G. Young and A. Householder stated it with $B$ in 1938 [@younghouseholder1938]. The theorem gives a test that is easy to run. Compute the eigenvalues of $B$, and look for negative ones.
 
 ## The best embedding
@@ -37,6 +43,9 @@ When $D$ is not Euclidean, or when we want few dimensions, we keep the largest e
 ::: definition def:eym-classical-mds (Classical multidimensional scaling)
 Let $D$ be a symmetric $n \times n$ matrix with zero diagonal and $B = -\frac12 J D J = Q \Lambda Q^{\mathsf T}$, with $\lambda_1 \ge \dots \ge \lambda_n$ and $\lambda_k > 0$. **Classical multidimensional scaling** in dimension $k$ places object $i$ at row $i$ of
 $$ Y_k = Q_k \Lambda_k^{1/2} \in \mathbb{R}^{n \times k} . $$ {#eq:eym-mds}
+:::
+
+::: lean def:eym-classical-mds
 :::
 
 The method is also called classical scaling or classical MDS. Its optimality is a case of @thm:eym-mirsky-approximation for the matrix $B$.

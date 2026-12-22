@@ -8996,6 +8996,67 @@
   home: N9/01-examples-classification/06-pcl-kovalevskaya
   prerequisites: [cauchy-problem, characteristic-surface, holomorphic-function]
   mathlib: none
+- id: finite-abelian-character
+  term:
+    en: character of a finite abelian group
+    vi: đặc trưng của nhóm abel hữu hạn
+  forms:
+    en: [characters of a finite abelian group]
+    vi: [các đặc trưng của nhóm abel hữu hạn]
+  home: N8/09-finite-abelian-groups/02-fagr-characters
+  prerequisites: [root-of-unity]
+  mathlib: AddChar
+- id: finite-dual-group
+  term:
+    en: dual of a finite abelian group
+    vi: nhóm đối ngẫu của nhóm abel hữu hạn
+  forms:
+    en: [duals of finite abelian groups, dual group of a finite abelian group, dual groups of finite abelian groups]
+    vi: [các nhóm đối ngẫu của nhóm abel hữu hạn]
+  home: N8/09-finite-abelian-groups/03-fagr-fourier
+  prerequisites: [finite-abelian-character]
+  mathlib: none
+- id: fourier-transform-finite-abelian
+  term:
+    en: Fourier transform on finite abelian groups
+    vi: biến đổi Fourier trên nhóm abel hữu hạn
+  forms:
+    en: [Fourier transform on a finite abelian group, Fourier transforms on finite abelian groups]
+    vi: [các biến đổi Fourier trên nhóm abel hữu hạn]
+  home: N8/09-finite-abelian-groups/03-fagr-fourier
+  prerequisites: [finite-abelian-character, finite-dual-group]
+  mathlib: none
+- id: dirichlet-character
+  term:
+    en: Dirichlet character
+    vi: đặc trưng Dirichlet
+  forms:
+    en: [Dirichlet characters]
+    vi: [các đặc trưng Dirichlet]
+  home: N8/09-finite-abelian-groups/04-fagr-dirichlet
+  prerequisites: [finite-abelian-character]
+  mathlib: DirichletCharacter
+- id: walsh-hadamard-transform
+  term:
+    en: Walsh-Hadamard transform
+    vi: biến đổi Walsh-Hadamard
+  forms:
+    en: [Walsh-Hadamard transforms]
+    vi: [các biến đổi Walsh-Hadamard]
+  home: N8/09-finite-abelian-groups/05-fagr-uses
+  prerequisites: [fourier-transform-finite-abelian]
+  mathlib: none
+- id: cooley-tukey-algorithm
+  term:
+    en: Cooley-Tukey algorithm
+    vi: thuật toán Cooley-Tukey
+  forms:
+    en: [Cooley-Tukey algorithms]
+    vi: [các thuật toán Cooley-Tukey]
+  home: N8/09-finite-abelian-groups/06-fagr-fft
+  prerequisites: [discrete-fourier-transform]
+  mathlib: none
+
 - id: seminorm
   term:
     en: seminorm
