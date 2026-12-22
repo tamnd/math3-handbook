@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.97pt" height="136.49pt" viewBox="0 0 374.97 136.49">
 <!-- figure p4-bmc-quadratic from figs/P4/p4-bmc-quadratic.py, function quadratic; fig:bmc-quadratic -->
-<metadata id="m3-figure">{"name": "p4-bmc-quadratic", "source": "figs/P4/p4-bmc-quadratic.py", "function": "quadratic", "labels": ["fig:bmc-quadratic"], "sha256": "57f5c0c98bebbe724e14dd21ab2ab4e8eadaaa062da871babcfb5770e34d284c", "alt": "Two panels. In the first one five broken lines start at different heights and come together near the dashed height 1 as n grows to 16. In the second one a staircase with 16 steps ends at the height 0.49, under the dashed line from 0 to 1, and a fine curve follows this line closely."}</metadata>
+<metadata id="m3-figure">{"name": "p4-bmc-quadratic", "source": "figs/P4/p4-bmc-quadratic.py", "function": "quadratic", "labels": ["fig:bmc-quadratic"], "sha256": "200579212c6718efd1de2a578390015b3269f1af08fcc21727667c40a787a6a4", "alt": "Two panels. In the first one five broken lines start at different heights and come together near the dashed height 1 as n grows to 16. In the second one a staircase with 16 steps ends at the height 0.49, under the dashed line from 0 to 1, and a fine curve follows this line closely."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

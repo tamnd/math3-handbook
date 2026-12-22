@@ -27,4 +27,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From P3 you need Brownian motion, Lévy's construction and the quadratic variation (Chapter 13), Gaussian vectors (Chapter 7) and the first Borel-Cantelli lemma. From Chapter 1 of this volume you need the extension theorem and the limits of the product σ-algebra. From N3 you need uniform convergence, the extension of uniformly continuous maps and the density of the trigonometric polynomials. @exr:bmc-chentsov1956 uses tightness and Prokhorov's theorem (P3, Chapter 5).
+From P1 you need the first Borel-Cantelli lemma (Chapter 2). From P3 you need Brownian motion, Lévy's construction and the quadratic variation (Chapter 13), and Gaussian vectors (Chapter 7). From Chapter 1 of this volume you need the extension theorem and the limits of the product σ-algebra. From N3 you need uniform convergence, the extension of uniformly continuous maps and the density of the trigonometric polynomials. @exr:bmc-chentsov1956 uses tightness and Prokhorov's theorem (P3, Chapter 5).

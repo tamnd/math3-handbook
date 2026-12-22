@@ -17,7 +17,7 @@ Let $f$ be continuous on $[0, 1]$ with $f(0) = f(1) = 0$. If $\int_0^1 f(t) \sin
 :::
 
 ::: proof
-Extend $f$ to an odd function on $[-1, 1]$ and then to $\mathbb{R}$ with the period $2$. The result is continuous, since $f(0) = f(1) = 0$. It is orthogonal on $[-1, 1]$ to each $\sin(k \pi t)$ by assumption, and to the constant and each $\cos(k \pi t)$ since it is odd. So $\int_{-1}^1 f p \, dt = 0$ for each trigonometric polynomial $p$ of period $2$. By N3, @cor:sw-trigonometric there are such real $p_n$ with $p_n \to f$ uniformly. Hence $\int_{-1}^1 f^2 \, dt = \lim_n \int_{-1}^1 f p_n \, dt = 0$, and $f = 0$.
+Extend $f$ to an odd function on $[-1, 1]$ and then to $\mathbb{R}$ with the period $2$. The result is continuous, since $f(0) = f(1) = 0$. It is orthogonal on $[-1, 1]$ to each $\sin(k \pi t)$ by assumption, and to the constant and each $\cos(k \pi t)$ since it is odd. So $\int_{-1}^1 f p \, dt = 0$ for each trigonometric polynomial $p$ of period $2$. By N3, @cor:sw-trigonometric with $\theta = \pi t$ there are such real $p_n$ with $p_n \to f$ uniformly. Hence $\int_{-1}^1 f^2 \, dt = \lim_n \int_{-1}^1 f p_n \, dt = 0$, and $f = 0$.
 :::
 
 ::: lemma lem:bmc-sine-covariance (The covariance as a sine series)
@@ -48,7 +48,7 @@ These numbers have a finite sum. By the first Borel-Cantelli lemma (P1, @thm:bor
 $$ \max_m \lVert P_{n,m} \rVert \le \max_m \max_{t \in G_n} \lvert P_{n,m}(t) \rvert + 4^{-n} R_n . $$
 Since $\mathbb{E} \lvert \xi_k \rvert \le 1$, $\mathbb{E}[4^{-n} R_n] \le \sqrt2 \cdot 2^{-n}$. So $\sum_n 4^{-n} R_n$ has a finite mean, and it is finite almost surely. With Step 2 this proves @eq:bmc-blocks.
 
-*Step 4: the law.* The set where the partial sums $S_n$ of the series converge uniformly is an event, since the supremum over $t$ of a continuous function is a supremum over the rational $t$. So $B_t$ is a random variable. Let $t_1, \ldots, t_l \in [0, 1]$ and $a_1, \ldots, a_l \in \mathbb{R}$. The variable $\sum_i a_i S_n(t_i)$ is normal or constant with the mean $0$, and its variance tends to $v = \sum_{i,j} a_i a_j \min(t_i, t_j)$ by @lem:bmc-sine-covariance. So its characteristic function at $u$ tends to $e^{-v u^2/2}$. It converges almost surely to $\sum_i a_i B_{t_i}$, which therefore has the law $N(0, v)$. By P3, @prop:lind-gaussian-linear the vector $(B_{t_1}, \ldots, B_{t_l})$ is Gaussian, and its covariance is $\min(t_i, t_j)$.
+*Step 4: the law.* The set where the partial sums $S_n$ of the series converge uniformly is an event, since the supremum over $t$ of a continuous function is a supremum over the rational $t$. So $B_t$ is a random variable. Let $t_1, \ldots, t_l \in [0, 1]$ and $a_1, \ldots, a_l \in \mathbb{R}$. The variable $\sum_i a_i S_n(t_i)$ is normal or constant with the mean $0$, and its variance tends to $v = \sum_{i,j} a_i a_j \min(t_i, t_j)$ by @lem:bmc-sine-covariance. So its characteristic function at $u$ tends to $e^{-v u^2/2}$. The variable itself converges almost surely to $\sum_i a_i B_{t_i}$, which therefore has the law $N(0, v)$. By P3, @prop:lind-gaussian-linear the vector $(B_{t_1}, \ldots, B_{t_l})$ is Gaussian, and its covariance is $\min(t_i, t_j)$.
 :::
 
 The proof used no theorem on the existence of Brownian motion. So this is a third construction, on $[0, 1]$. Independent copies, set one after the other, give the motion on $[0, \infty)$, as in P3.
@@ -86,7 +86,7 @@ func WienerPath(xi []float64, m int) []float64 {
 The partial sum with $n$ sines has the variance $t^2 + 2 \sum_{k \le n} \sin^2(k \pi t)/(k \pi)^2$ at the time $t$. At $t = \frac12$ only odd $k$ count, and the variance is $\frac14 + 2 \sum_{k \le n, \, k \text{ odd}} \frac{1}{k^2 \pi^2}$. The limit is $\operatorname{Var} B_{1/2} = \frac12$. For $n = 1$, $4$, $16$ and $256$ the values are $0.4526$, $0.4752$, $0.4937$ and $0.4996$. For large $n$ the missing part is about $1 / (n \pi^2)$. Over $10^5$ paths with $16$ sines, from seed $3$, the program finds $0.4961$.
 :::
 
-The coefficients can be read off the path. If $B$ is given, then $\xi_0 = B_1$ and $\xi_k = \sqrt2 \, k \pi \int_0^1 (B_t - t B_1) \sin(k \pi t) \, dt$, and @exr:bmc-coefficients shows that these are independent $N(0, 1)$ variables. So each Brownian motion on $[0, 1]$ is the sum of its own Wiener series. Chapter 9 of this volume finds the sines as the eigenfunctions of the covariance $\min(s, t) - st$ of the Brownian bridge.
+The coefficients can be read off the path. If $B$ is given, then $\xi_0 = B_1$ and $\xi_k = \sqrt2 \, k \pi \int_0^1 (B_t - t B_1) \sin(k \pi t) \, dt$, and @exr:bmc-coefficients shows that these are independent $N(0, 1)$ variables. So almost surely each Brownian motion on $[0, 1]$ is the sum of its own Wiener series. Chapter 9 of this volume finds the sines as the eigenfunctions of the covariance $\min(s, t) - st$ of the Brownian bridge.
 
 @fig:bmc-three-constructions compares the three constructions. In each one a finite stage is a random curve with finitely many normal variables.
 

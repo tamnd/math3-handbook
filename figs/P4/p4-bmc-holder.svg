@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.67pt" height="142.77pt" viewBox="0 0 374.67 142.77">
 <!-- figure p4-bmc-holder from figs/P4/p4-bmc-holder.py, function holder; fig:bmc-holder -->
-<metadata id="m3-figure">{"name": "p4-bmc-holder", "source": "figs/P4/p4-bmc-holder.py", "function": "holder", "labels": ["fig:bmc-holder"], "sha256": "d5d0b30509624c82b186c8e036e77c33257464ff1bb10a26ae7fc50aec418cd9", "alt": "Three rising step-like curves of dots against the level n from 0 to 20. The curve for the order 0.4 is flat near 2.4. The one for 0.5 rises slowly to 5.6. The one for 0.6 rises faster and faster to 22.4."}</metadata>
+<metadata id="m3-figure">{"name": "p4-bmc-holder", "source": "figs/P4/p4-bmc-holder.py", "function": "holder", "labels": ["fig:bmc-holder"], "sha256": "1fbb3409d6b211942b03ef34bfe98c36736a5a03d5c29240bfb464838386d17e", "alt": "Three curves of dots against the level n from 0 to 20. The curve for the order 0.4 rises to 2.4 at n = 3 and then stays flat. The one for 0.5 rises slowly to 5.6. The one for 0.6 rises faster and faster to 22.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

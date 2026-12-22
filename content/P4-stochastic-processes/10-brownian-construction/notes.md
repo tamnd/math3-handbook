@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-Louis Bachelier used independent normal increments for prices in 1900 [@bachelier1900], and Albert Einstein used them for particles in a liquid in 1905 [@einstein1905]. Norbert Wiener built the measure on the continuous paths in 1923 [@wiener1923]. The paper of Raymond Paley, Wiener and Antoni Zygmund of 1933 studies random Fourier series [@paley1933b], and Section 10.6 stands in this line. Paul Lévy's book of 1948 looks at the paths themselves [@levy1948].
+Louis Bachelier used independent normal increments for prices in 1900 [@bachelier1900], and Albert Einstein used them for particles in a liquid in 1905 [@einstein1905]. Norbert Wiener built the measure on the continuous paths in 1923 [@wiener1923]. Raymond Paley, Wiener and Antoni Zygmund proved in 1933 that almost no path has a derivative [@paley1933b], and @exr:bmc-paley1933 has a proof. Paul Lévy's book of 1948 looks at the paths themselves [@levy1948].
 
-The theorem of Section 10.3 carries the names of Andrey Kolmogorov and Nikolai Chentsov. Chentsov's paper of 1956 is on the convergence of processes in law [@chentsov1956], and @exr:bmc-chentsov1956 has a criterion of this kind.
+The theorem of Section 10.3 carries the names of Andrey Kolmogorov and Nikolai Chentsov. Chentsov's paper of 1956 is on the weak convergence of processes whose paths may have jumps [@chentsov1956]. @exr:bmc-chentsov1956 proves a moment criterion for continuous paths.
 
 ## Where it goes
 

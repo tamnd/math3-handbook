@@ -16,8 +16,8 @@ assert np.ptp(K[0.4][3:]) == 0 and abs(K[0.4][20] - 2.38) < 5e-3 and K[0.4][2] <
 assert abs(K[0.5][4] - 2.93) < 5e-3 and abs(K[0.5][20] - 5.59) < 5e-3
 assert abs(K[0.6][4] - 3.61) < 5e-3 and abs(K[0.6][20] - 22.38) < 5e-3
 
-ALT = ("Three rising step-like curves of dots against the level n from 0 to 20. The curve for the order 0.4 is flat near "
-       "2.4. The one for 0.5 rises slowly to 5.6. The one for 0.6 rises faster and faster to 22.4.")
+ALT = ("Three curves of dots against the level n from 0 to 20. The curve for the order 0.4 rises to 2.4 at n = 3 and then "
+       "stays flat. The one for 0.5 rises slowly to 5.6. The one for 0.6 rises faster and faster to 22.4.")
 
 
 @figure("p4-bmc-holder", size=(FULL, 2.1), aspect="auto", alt=ALT)

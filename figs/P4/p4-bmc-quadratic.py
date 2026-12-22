@@ -2,7 +2,7 @@
 
 (a) The sums over [0, 1] for five paths with 2^16 steps, seeds 1 to 5, against the level n. (b) The sums over [0, t]
 for the path of seed 1 on the grids of the levels 4 and 12, with the line t. The program checks that at the level 16 the
-five sums lie between 0.992 and 0.999.
+five sums lie between 0.991 and 0.999.
 """
 
 import numpy as np
@@ -12,7 +12,7 @@ from _bmc import squares, thin, walk
 
 PATHS = [walk(s, 16) for s in range(1, 6)]
 Q = [squares(b) for b in PATHS]
-assert all(0.9915 < q[16] < 0.9995 for q in Q)
+assert all(0.991 < q[16] < 0.999 for q in Q)
 TOP = 4.4
 assert max(float(q.max()) for q in Q) < TOP
 

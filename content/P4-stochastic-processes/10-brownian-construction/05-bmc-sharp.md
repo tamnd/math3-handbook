@@ -23,10 +23,10 @@ The event $\Omega_0$ was fixed before the interval, the order and the constant. 
 @fig:bmc-quadratic shows the two effects. The sums of squares settle near the length of the interval, although each square tends to $0$. A path of an order $\gamma > \frac12$ would pull them down to $0$.
 
 ::: figure fig:bmc-quadratic {fig=p4-bmc-quadratic width=1.0 panels=2}
-The sums of squared steps on dyadic grids. (a) The sums $Q_n$ over $[0, 1]$ for five simulated paths with $2^{16}$ steps, from the numpy seeds $1$ to $5$, against $n$. At $n = 16$ all five lie between $0.992$ and $0.999$. (b) The sums over $[0, t]$ as functions of $t$ for the path of seed $1$, on the grids with $n = 4$ and $n = 12$. The dashed line is $t$.
+The sums of squared steps on dyadic grids. (a) The sums $Q_n$ over $[0, 1]$ for five simulated paths with $2^{16}$ steps, from the numpy seeds $1$ to $5$, against $n$. At $n = 16$ all five lie between $0.991$ and $0.999$. (b) The sums over $[0, t]$ as functions of $t$ for the path of seed $1$, on the grids with $n = 4$ and $n = 12$. The dashed line is $t$.
 :::
 
-::: example ex:bmc-orders (Reading off the sharp order)
+::: example ex:bmc-orders (What the sum of squares does not see)
 Let $X_t = \int_0^t B_s \, ds$. Its paths have the continuous derivative $B$, so they are Lipschitz on each $[0, T]$. For the same reason they have the quadratic variation $0$. So the sum of squares sees the difference between $B$ and the smoother process $X$, but it does not tell $X$ from a constant.
 :::
 
@@ -40,7 +40,7 @@ Almost surely the path of $B$ is on no interval of positive length Hölder conti
 As above, one interval $[a, b]$ with rational ends is enough, and by the shift and the scaling of P3, @thm:brown-invariance we take $[0, 1]$. Let $L > 0$. The variables $Z_{n,k} = 2^{n/2} (B_{(k+1) 2^{-n}} - B_{k 2^{-n}})$, $0 \le k < 2^n$, are independent with the law $N(0, 1)$. Put $q = \mathbb{P}(\lvert Z_{n,k} \rvert \le L) < 1$. If the path is Hölder continuous of order $\frac12$ with the constant $L$, then $\lvert Z_{n,k} \rvert \le L$ for all $n$ and $k$. For each $n$ this has a probability of at most $q^{2^n}$, which tends to $0$. So it has the probability $0$, and the union over $L = 1, 2, \ldots$ is a null set.
 :::
 
-Both results are about whole intervals. At a single time a path can be better than on every interval around it. Chapter 11 finds the exact size of the largest step, and @exr:bmc-paley1933 shows that at no time at all is the path of an order above $\frac12$.
+Both results are about whole intervals and say nothing about a single time. Chapter 11 finds the exact size of the largest step, and @exr:bmc-paley1933 shows that at no time at all is the path of an order above $\frac12$.
 
 ::: check chk:bmc-sharp
 1. A path is Hölder continuous of order $\frac34$ on $[0, 1]$. Bound the sum of its squared steps on the grid $D_n$.
