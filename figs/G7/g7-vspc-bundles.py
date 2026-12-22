@@ -30,9 +30,9 @@ def bundles(*cs):
             c.segment((0, -Y), (0, Y), color="muted", width=0.4)
             pts = [(X0 + (X1 - X0) * i / 170, g(X0 + (X1 - X0) * i / 170)) for i in range(171)]
             c.curve([p for p in pts if abs(p[1]) <= Y])
-            c.label((1.35, 0.95), f"s_{k} = {name}", pos="center", size="footnotesize", halo=True)
+            c.label((1.35, 0.95 if k == 0 else -0.95), f"s_{k} = {name}", pos="center", size="footnotesize", halo=True)
             for z in (0, 1):
                 if g(z) == 0:
-                    c.point((z, 0), str(z), pos="below", color="ink", size="footnotesize", gap=5)
+                    c.point((z, 0), str(z), pos="below" if z else "below right", color="ink", size="footnotesize", gap=5)
             if k == 0:
                 c.label((X0 - 0.1, 0.9), rf"\mathcal{{O}}({d})", pos="left", size="footnotesize")
