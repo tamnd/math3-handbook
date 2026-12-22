@@ -39,7 +39,7 @@ which is the claim.
 If $u$ vanishes near $\partial U$, only the first integral remains, and the formula is @eq:pgn-delta again. If $u$ is harmonic, only the second one remains. Then $u$ is a sum of potentials of charges on the boundary and of their derivatives.
 
 ::: pitfall pit:pgn-too-many-data (The formula is not a solution)
-For harmonic $u$ the formula needs $u$ and $\partial_\nu u$ on the boundary. We are not free to choose both. By @cor:plp-uniqueness the values of $u$ alone determine $u$, and so they determine $\partial_\nu u$. If we put two functions that do not fit together into the right side, the result is harmonic in $U$, but it does not have these boundary values.
+For harmonic $u$ the formula needs $u$ and $\partial_\nu u$ on the boundary. We are not free to choose both. By @cor:plp-uniqueness the values of $u$ already determine $u$, and so they determine $\partial_\nu u$. If we put two functions that do not fit together into the right side, the result is harmonic in $U$, but it does not have these boundary values.
 :::
 
 ## The Green's function

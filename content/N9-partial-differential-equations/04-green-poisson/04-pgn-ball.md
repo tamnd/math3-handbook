@@ -52,7 +52,7 @@ The plan has four steps. Show that $K$ is harmonic in $x$, and that its integral
 
 *Step 1: $K$ is harmonic in $x$.* Fix $y$ with $|y| = r$ and let $z = x - y$. From $x = y + z$ we get $r^2 - |x|^2 = -2 y \cdot z - |z|^2$, and
 $$ n \omega_n r \, K(x, y) = -2 \sum_{i=1}^n y_i \, \frac{z_i}{|z|^n} - |z|^{2 - n} . $$ {#eq:pgn-kernel-split}
-The function $|z|^{2-n}$ is harmonic for $z \ne 0$, and it is constant if $n = 2$. By @eq:pgn-gradient, $\frac{z_i}{|z|^n}$ is a constant times $\partial_i \Phi(z)$, and derivatives of harmonic functions are harmonic. So $K$ is harmonic in $x$ on $B(0, r)$. Clearly $K > 0$.
+The function $|z|^{2-n}$ is harmonic for $z \ne 0$, and it is constant if $n = 2$. By @eq:pgn-gradient, $\frac{z_i}{|z|^n}$ is a constant times $\partial_i \Phi(z)$, and derivatives of harmonic functions are harmonic. So $K$ is harmonic in $x$ on $B(0, r)$. Moreover $K > 0$.
 
 *Step 2: the mass is $1$.* Let $m(x) = \int_{\partial B(0, r)} K(x, y) \, dS(y)$. For $|x| \le \rho < r$ and $|y| = r$ we have $|x - y| \ge r - \rho$. So $K$ and each of its derivatives in $x$ are bounded there, and the measure $dS$ is finite. By @thm:mct-parameter-derivative we may differentiate twice under the integral, and the derivatives are continuous. By step 1, $m$ is harmonic. If $R$ is an orthogonal matrix, then $K(Rx, Ry) = K(x, y)$, and $dS$ is invariant under $R$ (@thm:cvar-polar). So $m(Rx) = m(x)$, and $m$ is constant on each sphere around $0$. By the mean value property this constant is $m(0)$. Since $K(0, y) = \frac{1}{n\omega_n r^{n-1}}$, we have $m(0) = 1$.
 

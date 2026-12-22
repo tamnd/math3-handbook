@@ -6,7 +6,7 @@ title: The half-space
 
 Let $\mathbb{R}^n_+ = \{ x \in \mathbb{R}^n : x_n > 0 \}$. A charge sits at $x \in \mathbb{R}^n_+$, and the boundary plane is a conductor with the potential $0$. We look for a function that is harmonic in the half-space and equal to $\Phi(y - x)$ on the plane. Let
 $$ x^* = (x_1, \dots, x_{n-1}, -x_n) $$
-be the mirror image of $x$. A point $y$ of the plane has the same distance from $x$ and from $x^*$. So $\Phi(y - x^*)$ has the right values on the plane. Its singularity lies at $x^*$, outside the half-space. This is the **method of images**: replace the conductor by charges outside the region.
+be the mirror image of $x$. A point $y$ of the plane has the same distance from $x$ and from $x^*$. So $\Phi(y - x^*)$ has the right values on the plane. Its singularity lies at $x^*$, outside the half-space. This is the **method of images**: replace the conductor by charges outside the region (@fig:pgn-images).
 
 ::: figure fig:pgn-images {fig=n9-pgn-images width=0.95}
 (a) The charge $+1$ at $x$ and its image $-1$ at $x^*$, with the curves of equal potential in the upper half. On the plane the two potentials cancel. (b) The Poisson kernel of the half-plane against $y$, for points at the heights $1$, $\frac12$ and $\frac14$. Each curve has the area $1$ below it.

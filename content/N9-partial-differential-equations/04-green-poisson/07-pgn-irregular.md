@@ -4,7 +4,7 @@ title: When there is no solution
 
 ## A single point
 
-Not each bounded open set has only regular boundary points. The simplest example was found in the plane by Zaremba.
+Some bounded open sets have boundary points that are not regular. The simplest example is a ball without its center.
 
 ::: example ex:pgn-punctured-ball (The punctured ball)
 Let $U = \{ x \in \mathbb{R}^3 : 0 < |x| < 1 \}$. Its boundary is the unit sphere together with the point $0$. Let $g = 0$ on the sphere and $g(0) = 1$. This $g$ is continuous on $\partial U$, since $0$ is an isolated point of $\partial U$. We compute the Perron solution. The constant $0$ belongs to $S_g$, so $u_g \ge 0$.

@@ -15,6 +15,27 @@ Input: a function $g$ on the unit sphere, a point $x$ with $|x| < 1$, and a numb
 :::
 
 ```go file=examples/N9/green/green.go region=poisson
+
+// Poisson returns Poisson's integral of g over the unit sphere at the point
+// x with |x| < 1. It uses m heights in each half of the sphere and 2m angles.
+func Poisson(g func(Point) float64, x Point, m int) float64 {
+    heights, weights := gauss(m)
+    top := 1 - dist2(x, Point{})
+    sum := 0.0
+    for i, h := range heights {
+        for _, t := range []float64{h, -h} {
+            s := math.Sqrt(1 - t*t)
+            for j := range 2 * m {
+                a := math.Pi * (float64(j) + 0.5) / float64(m)
+                y := Point{s * math.Cos(a), s * math.Sin(a), t}
+                d := dist2(x, y)
+                sum += weights[i] * g(y) * top / (d * math.Sqrt(d))
+            }
+        }
+    }
+    return sum / float64(4*m)
+}
+
 ```
 
 @eq:pgn-hemisphere is a test. At the height $\frac12$ the exact value is $0.8291796$. At the height $0.95$ it is $0.9891$. The program finds:
@@ -43,6 +64,41 @@ Input: a bounded region $U \subset \mathbb{R}^3$, a function $g$ on $\partial U$
 :::
 
 ```go file=examples/N9/green/green.go region=charges
+
+// Fit returns the charges q at the points sources for which the sum of the
+// squares of the errors sum_j q[j] Phi(x, sources[j]) - g(x) over the
+// points x is smallest.
+func Fit(g func(Point) float64, points, sources []Point) []float64 {
+    a := make([][]float64, len(points)) // the last column is g
+    for i, x := range points {
+        a[i] = make([]float64, len(sources)+1)
+        for j, y := range sources {
+            a[i][j] = Phi(x, y)
+        }
+        a[i][len(sources)] = g(x)
+    }
+    return leastSquares(a)
+}
+
+// Potential returns the potential at x of the charges q at sources.
+func Potential(q []float64, sources []Point, x Point) float64 {
+    sum := 0.0
+    for j, y := range sources {
+        sum += q[j] * Phi(x, y)
+    }
+    return sum
+}
+
+// MaxError returns the largest |u - g| over the points, where u is the
+// potential of the charges.
+func MaxError(g func(Point) float64, q []float64, sources, points []Point) float64 {
+    worst := 0.0
+    for _, x := range points {
+        worst = math.Max(worst, math.Abs(Potential(q, sources, x)-g(x)))
+    }
+    return worst
+}
+
 ```
 
 The function `leastSquares` solves the problem by reflections. The columns of the matrix are nearly dependent, and the normal equations would lose half of the digits.
