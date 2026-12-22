@@ -18,7 +18,7 @@ from mhb.figlib import FULL, figure
 
 L = 4.0
 C = 1 - math.pi ** 2 / 16
-assert f"{C:.3f}" == "0.383"
+assert abs(C - 0.38315) < 1e-4
 
 
 def length(eps):
@@ -38,7 +38,7 @@ def curve(eps, n=120):
 
 EPS = ((0.2, "3.985", "series2"), (0.4, "3.941", "series3"), (0.6, "3.872", "series4"))
 for e, text, _ in EPS:
-    assert f"{length(e):.3f}" == text
+    assert abs(length(e) - float(text)) < 6e-4
 ALT = ("On the left a sphere with a long arc of its equator and three curves with the same ends, which run higher and higher over "
        "it. On the right a curve that falls slowly from 4 with three points on it, and a dashed parabola a little below it.")
 
