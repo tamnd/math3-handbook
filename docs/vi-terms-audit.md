@@ -2379,6 +2379,21 @@ A9 Chapter 5 (semisimple algebras and Weyl's theorem) chose these words. The reg
 | unitary trick; simply connected | thủ thuật unita; đơn liên |
 | hermitian inner product; skew-hermitian | tích trong Hermite; phản Hermite |
 
+A9 Chapter 10 (the universal enveloping algebra and the PBW theorem) chose these words. The registry gives đại số bao phổ dụng, đại số lọc, đại số phân bậc liên kết, định lý Poincaré-Birkhoff-Witt, cơ sở PBW and đại số Lie tự do.
+
+| English | Vietnamese |
+|---|---|
+| filtration; to filter | phép lọc; lọc |
+| ordered monomial; word; letter | đơn thức có thứ tự; từ; chữ cái |
+| leading term; homogeneous part | số hạng đầu; phần thuần nhất |
+| antiautomorphism; central element | phản tự đẳng cấu; phần tử nằm trong tâm |
+| rewriting; wrong pair | viết lại; cặp sai thứ tự |
+| generators and relations; presentation | phần tử sinh và hệ thức; phép trình bày |
+| primitive word; up to rotation | từ nguyên thủy; sai khác một phép dịch vòng |
+| Witt's formula; Hall basis | công thức Witt; cơ sở Hall |
+| resolution; cohomology of a Lie algebra | giải thức; đối đồng điều của đại số Lie |
+| defect of a path of swaps | độ lệch của một đường đi gồm các phép đổi chỗ |
+
 ### 5.14 Classical mechanics (C8)
 
 The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$, C8 Chapter 2) stays as it is, because "hàm Lagrange" is the Lagrange function of N2. "Tác động" is the action of a group, and "tác dụng" is the action integral.
