@@ -102,7 +102,7 @@ With $N = 40$ and $K = 10$ we get $\zeta(\frac12 + 100i) = 2.6926199 - 0.0203860
 For small $N$ a larger $K$ makes the result worse (@fig:anzf-em-error). The factor from $T_k$ to $T_{k + 1}$ is about $\big( \frac{|s| + 2k}{2\pi N} \big)^2$, so the terms fall only when $2\pi N$ is larger than $|s| + 2K$. Section 2.9 uses this to choose $N$ and $K$.
 
 ::: figure fig:anzf-em-error {fig=t3-anzf-em-error width=0.85}
-The error of the finite sum for $\zeta(\frac12 + 100i)$ against $N$, for $K = 1$ (solid), $K = 5$ (dashed) and $K = 10$ (dotted), on a logarithmic scale. The three curves fall only to the right of $N = 100/2\pi = 15.9$, the thin vertical line.
+The error of the finite sum for $\zeta(\frac12 + 100i)$ against $N$, for $K = 1$ (solid), $K = 5$ (dashed) and $K = 10$ (dotted). To the right of $N = 100/2\pi = 15.9$, the thin vertical line, a larger $K$ gives a smaller error.
 :::
 
 The same formula gives a first bound for the growth of $\zeta$.

@@ -2,7 +2,7 @@
 title: Poisson's formula for the theta function
 ---
 
-The sum $\theta(t) = \sum_{n \in \mathbb{Z}} e^{-\pi n^2 t}$ is easy for large $t$. At $t = 4$ three terms give $1.0000070$. At $t = \frac14$ we need nine terms, and we find $\theta(\frac14) = 1 + 2 (0.455938 + 0.043214 + 0.000851 + 0.000003) = 2.000012$. This is two times $\theta(4)$. N5 used the relation $\theta(\frac1t) = \sqrt t \, \theta(t)$ in its proof of the functional equation (@prop:gz-theta), and left its proof to Fourier analysis. Here it follows from a general formula of Poisson, which Chapter 4 uses again.
+The sum $\theta(t) = \sum_{n \in \mathbb{Z}} e^{-\pi n^2 t}$ is easy for large $t$. At $t = 4$ three terms give $1.0000070$. At $t = \frac14$ we need nine terms, and we find $\theta(\frac14) = 1 + 2 (0.4559381 + 0.0432139 + 0.0008514 + 0.0000035) = 2.000014$. This is two times $\theta(4)$. N5 used the relation $\theta(\frac1t) = \sqrt t \, \theta(t)$ in its proof of the functional equation (@prop:gz-theta), and left its proof to Fourier analysis. Here it follows from a general formula of Poisson, which Chapter 4 uses again.
 
 ## A sum of shifts
 

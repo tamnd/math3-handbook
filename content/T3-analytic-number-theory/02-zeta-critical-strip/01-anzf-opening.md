@@ -23,7 +23,7 @@ $$ X(s) = \pi^{s - 1/2} \, \frac{\Gamma\big( \frac{1 - s}{2} \big)}{\Gamma\big( 
 and it shows that $X(s) X(1 - s) = 1$.
 
 ::: example ex:anzf-minus-one (A value to the left)
-At $s = -1$ the factor is $X(-1) = 2 (2\pi)^{-2} \sin(-\frac\pi2) \, \Gamma(2) = -\frac{1}{2\pi^2}$. So $\zeta(-1) = -\frac{1}{2\pi^2} \cdot \frac{\pi^2}{6} = -\frac1{12}$. On the line $\sigma = -1$ the factor $|\zeta(2 - it)|$ stays between $0.65$ and $1.65$. So the third column of the table shows the size of $X(-1 + it)$. Section 2.4 proves that it is $(t/2\pi)^{3/2}$.
+At $s = -1$ the factor is $X(-1) = 2 (2\pi)^{-2} \sin(-\frac\pi2) \, \Gamma(2) = -\frac{1}{2\pi^2}$. So $\zeta(-1) = -\frac{1}{2\pi^2} \cdot \frac{\pi^2}{6} = -\frac1{12}$. On the line $\sigma = -1$ the factor $|\zeta(2 - it)|$ stays between $0.65$ and $1.65$. So the third column shows the size of $X(-1 + it)$. Section 2.4 proves that it is close to $(t/2\pi)^{3/2}$.
 :::
 
 So for $\sigma > 1$ we have the series, and for $\sigma < 0$ we have @eq:anzf-factor. In the strip between, both $s$ and $1 - s$ are outside the half-plane of the series.

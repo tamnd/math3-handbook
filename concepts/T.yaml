@@ -2382,7 +2382,7 @@
     en: [periodic Bernoulli functions]
     vi: [các hàm Bernoulli tuần hoàn]
   home: T3/02-zeta-critical-strip/03-anzf-euler-maclaurin
-  prerequisites: [bernoulli-number]
+  prerequisites: []
   mathlib: periodizedBernoulli
 - id: complex-stirling-formula
   term:

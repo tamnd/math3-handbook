@@ -21,7 +21,7 @@ The same holds for the half-strip $a \le \sigma \le b$, $t \ge t_0$, if $|f(s)| 
 This is the **Phragmén-Lindelöf theorem for a strip**. In the example $b - a = \pi$ and $c = 1$, so the condition on $c$ cannot be weakened.
 
 ::: proof
-We multiply $f$ by a function that is near $1$ and tends to $0$ faster than $f$ can grow. We may suppose $M > 0$. Let $m = \frac{a + b}{2}$, choose $d$ with $c < d < \frac{\pi}{b - a}$, and let $\varepsilon > 0$. Put $g(s) = f(s) \exp\big( -\varepsilon \cos(d(s - m)) \big)$. For $s$ in the strip, $|d(\sigma - m)| \le \frac{d(b - a)}{2} < \frac\pi2$. With $\kappa = \cos\frac{d(b - a)}{2} > 0$ we get $\operatorname{Re} \cos(d(s - m)) = \cos(d(\sigma - m)) \cosh(dt) \ge \kappa \cosh(dt) > 0$. So $|g| \le |f|$, and $|g(s)| \le \exp\big( C e^{c|t|} - \frac12 \varepsilon \kappa e^{d|t|} \big)$. Since $d > c$ this tends to $0$ as $|t| \to \infty$. Choose $T$ with $|g(s)| \le M$ for $|t| \ge T$. On the boundary of the rectangle $a \le \sigma \le b$, $|t| \le T$ we have $|g| \le M$, and by @thm:cif-maximum-modulus this holds inside too. So $|g(s)| \le M$ in the whole strip. For fixed $s$ let $\varepsilon \to 0$. Then $g(s) \to f(s)$, and $|f(s)| \le M$. In a half-strip, use the rectangle $t_0 \le t \le T$.
+We multiply $f$ by a function that is near $1$ and tends to $0$ faster than $f$ can grow. We may suppose $M > 0$. Let $m = \frac{a + b}{2}$, choose $d$ with $c < d < \frac{\pi}{b - a}$, and let $\varepsilon > 0$. Put $g(s) = f(s) \exp\big( -\varepsilon \cos(d(s - m)) \big)$. For $s$ in the strip, $|d(\sigma - m)| \le \frac{d(b - a)}{2} < \frac\pi2$. With $\kappa = \cos\frac{d(b - a)}{2} > 0$ we get $\operatorname{Re} \cos(d(s - m)) = \cos(d(\sigma - m)) \cosh(dt) \ge \kappa \cosh(dt) > 0$. So $|g| \le |f|$, and $|g(s)| \le \exp\big( C e^{c|t|} - \frac12 \varepsilon \kappa e^{d|t|} \big)$. Since $d > c$ this tends to $0$ as $|t| \to \infty$. Choose $T$ with $|g(s)| \le M$ for $|t| \ge T$. On the boundary of the rectangle $a \le \sigma \le b$, $|t| \le T$ we have $|g| \le M$, and by @cor:cif-maximum-boundary this holds inside too. So $|g(s)| \le M$ in the whole strip. For fixed $s$ let $\varepsilon \to 0$. Then $g(s) \to f(s)$, and $|f(s)| \le M$. In a half-strip, use the rectangle $t_0 \le t \le T$.
 :::
 
 ## The convexity bound
@@ -46,7 +46,7 @@ The exponent $\frac14$ on the critical line is called the **convexity bound**, b
 Exponents $a$ with $\zeta(\sigma + it) = O_\varepsilon(|t|^{a + \varepsilon})$. For $\sigma \ge 1$ and $\sigma \le 0$ the exponent is known (solid). Between them the convexity bound is the segment (dashed). The Lindelöf hypothesis gives the lowest possible curve (dotted). The point at $\sigma = \frac12$ is the value $\frac{13}{84}$.
 :::
 
-Three facts are stated here without proof. The exponent $\frac16$ on the critical line is due to Hardy, Littlewood and Weyl [@titchmarsh1986, Chapter 5]. The best exponent known today is $\frac{13}{84} = 0.1547\ldots$ [@bourgain2017]. The Lindelöf hypothesis says that the exponent is $0$, so that $\zeta(\frac12 + it) = O_\varepsilon(|t|^\varepsilon)$ [@lindelof1908]. It is not proved. Chapter 12 shows that it follows from the Riemann hypothesis. The maximum is not bounded, by @exr:anzf-unbounded.
+Three facts are stated here without proof. The exponent $\frac16$ on the critical line is due to Hardy, Littlewood and Weyl [@titchmarsh1986, Chapter 5]. The best exponent known in 2026 is $\frac{13}{84} = 0.1547\ldots$ [@bourgain2017]. The Lindelöf hypothesis says that the exponent is $0$, so that $\zeta(\frac12 + it) = O_\varepsilon(|t|^\varepsilon)$ [@lindelof1908]. It is not proved. Chapter 12 shows that it follows from the Riemann hypothesis. The maximum is not bounded, by @exr:anzf-unbounded.
 
 ## Near the line 1
 
@@ -60,7 +60,7 @@ $$ \zeta(\sigma + it) = O_A(\log |t|) , \qquad \zeta'(\sigma + it) = O_A(\log^2 
 ::: proof
 For $\sigma \ge 2$ both functions are bounded by their values at $2$. We prove the first bound for $\sigma \le 2$ in a wider region, with $\sigma \ge \frac18$ and $|t| \ge \frac32$. Take $x = |t|$ in @lem:anzf-approximation. For $n \le |t|$ we have $n^{-\sigma} \le n^{-1} n^{A/\log|t|} \le \frac{e^A}{n}$, so the sum is at most $e^A (1 + \log|t|)$. The next term is at most $\frac{|t|^{1 - \sigma}}{|t|} \le 1$, and the error is $O(1)$.
 
-For the derivative, let $\sigma \le 2$ and $r = \frac{1}{4 \log|t|} \le 0.37$. A point $s' = \sigma' + it'$ with $|s' - s| = r$ has $\sigma' \ge \frac18$ and $|t'| \ge \frac32$. Moreover $\log|t'| \le 2 \log|t|$, so $\sigma' \ge 1 - \frac{A + 1}{\log|t|} \ge 1 - \frac{2A + 2}{\log|t'|}$. So the first bound holds at $s'$ with $2A + 2$ in place of $A$. Cauchy's estimate on the circle gives $|\zeta'(s)| \le \frac1r O_A(\log|t|) = O_A(\log^2|t|)$.
+For the derivative, let $\sigma \le 2$ and $r = \frac{1}{4 \log|t|} \le 0.37$. A point $s' = \sigma' + it'$ with $|s' - s| = r$ has $\sigma' \ge \frac18$ and $|t'| \ge \frac32$. Moreover $\log|t'| \le 2 \log|t|$, so $\sigma' \ge 1 - \frac{A + 1}{\log|t|} \ge 1 - \frac{2A + 2}{\log|t'|}$. So the first bound holds at $s'$ with $2A + 2$ in place of $A$. Cauchy's estimate @eq:cif-estimates on the circle gives $|\zeta'(s)| \le \frac1r O_A(\log|t|) = O_A(\log^2|t|)$.
 :::
 
 ::: check chk:anzf-growth

@@ -65,7 +65,7 @@ The Hardy function $Z(t)$ for $0 \le t \le 50$, with $Z(0) = \zeta(\frac12) = -1
 
 With $h = 0.05$ on $[0, 50]$ the algorithm finds ten zeros:
 $$ \begin{array}{ccccc} 14.134725 & 21.022040 & 25.010858 & 30.424876 & 32.935062 \\ 37.586178 & 40.918719 & 43.327073 & 48.005151 & 49.773832 \end{array} $$
-A proof of these digits is short. At the two points $5 \cdot 10^{-7}$ to the left and to the right of each number, the values of $Z$ have opposite signs. With $N = 40$ and $K = 10$ the bounds for the errors are smaller than these values, and the program checks this. So each number is right to six places. Below $14$ there is no other zero by @prop:anzf-no-low-zero. That these ten are all up to $50$ needs a count, which comes in Section 7.2.
+A proof of these digits is short. At the two points $5 \cdot 10^{-7}$ to the left and to the right of each number, the values of $Z$ have opposite signs. With $N = 40$ and $K = 10$ the bounds for the errors are smaller than these values, and the program checks this. So each number is right to six places. Below $14$ there is no other zero by @prop:anzf-no-low-zero. That these ten are all up to $50$ needs a count, which comes in Section 7.3.
 
 ## The formula of Riemann and Siegel
 

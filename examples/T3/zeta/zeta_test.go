@@ -178,6 +178,7 @@ func TestTables(t *testing.T) {
 		}
 		return s
 	}
+	near(t, "θ(1/4)", theta(0.25), 2.000014, 5e-7)
 	t.Logf("θ(1) = %.10f θ(0.1) = %.10f θ(10)-1 = %.3g θ(4) = %.8f", theta(1), theta(0.1), theta(10)-1, theta(4))
 	v2, b2 := EulerMaclaurin(2, 2, 1)
 	t.Logf("ζ(2), N = 2, K = 1: %.7f error %.3g bound %.3g", real(v2), real(Zeta(2)-v2), b2)
@@ -207,6 +208,7 @@ func TestTables(t *testing.T) {
 			cmplx.Abs(Factor(complex(0.25, u)))/math.Pow(u/2/math.Pi, 0.25),
 			cmplx.Abs(Factor(complex(2, u)))/math.Pow(u/2/math.Pi, -1.5))
 	}
+	largest := map[float64]float64{10: 1.55, 100: 4.48, 1000: 9.41}
 	for _, T := range []float64{10, 100, 1000} {
 		best, at, one, at1 := 0.0, 0.0, 0.0, 0.0
 		for u := 1.0; u <= T; u += 0.02 {
@@ -217,9 +219,13 @@ func TestTables(t *testing.T) {
 				one, at1 = a, u
 			}
 		}
+		near(t, "max |ζ(1/2+it)|", best, largest[T], 5e-3)
 		t.Logf("max |ζ(1/2+it)| for 1 <= t <= %g: %.4f at %.2f, T^{1/4} = %.4f; on σ = 1, t >= 2: %.4f at %.2f, log T = %.4f",
 			T, best, at, math.Pow(T, 0.25), one, at1, math.Log(T))
 	}
+	near(t, "mean square on the critical line, T = 10", MeanSquare(0.5, 10, 0.02), 0.9711, 1e-4)
+	near(t, "mean square on the critical line, T = 100", MeanSquare(0.5, 100, 0.02), 2.9737, 1e-4)
+	near(t, "mean square on the critical line, T = 1000", MeanSquare(0.5, 1000, 0.02), 5.2165, 1e-4)
 	for _, sigma := range []float64{0.5, 0.75, 1, 2} {
 		for _, T := range []float64{10, 100, 1000} {
 			t.Logf("mean of |ζ(%g+it)|² to T = %g: %.4f, ζ(2σ) = %.4f, log T = %.3f", sigma, T, MeanSquare(sigma, T, 0.02),

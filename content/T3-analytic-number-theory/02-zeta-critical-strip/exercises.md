@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-::: exercise exr:anzf-zeta-half {level=1}
+::: exercise exr:anzf-zeta-half {level=2}
 The number $S = \sum_{n \ge 1} (-1)^{n + 1} n^{-1/2}$ is $(1 - \sqrt2) \, \zeta(\frac12)$ by @eq:gz-eta. For $j \ge 0$ put $a_j = (10 + j)^{-1/2}$, and let $\Delta a_j = a_j - a_{j + 1}$, $\Delta^2 a_j = \Delta a_j - \Delta a_{j + 1}$, and so on. All these differences are positive and decrease in $j$.
 
 1. Show that $a_0 - a_1 + a_2 - \cdots = \frac12 a_0 + \frac12 (\Delta a_0 - \Delta a_1 + \Delta a_2 - \cdots)$.
@@ -43,7 +43,7 @@ Let $f(s) = \exp(-i \exp(\pi i s))$.
 :::
 
 ::: exercise exr:anzf-no-zero-six {level=2}
-Prove without a computer that $\zeta$ has no nontrivial zero with $|\gamma_\rho| \le 6$. Use only the value of $B$ in @eq:anzf-b-value and @prop:anzf-zeros.
+Prove without a computer that $\zeta$ has no nontrivial zero with $|\gamma_\rho| \le 6$. Use only @eq:anzf-b-sum, @eq:anzf-b-value and @prop:anzf-zeros.
 :::
 
 ::: exercise exr:anzf-b-value {level=2}
