@@ -246,3 +246,38 @@ func TestTables(t *testing.T) {
 	t.Logf("B = %.12f, ζ(3/2) = %.6f, ζ(1/4) = %.6f, ζ(3/4) = %.6f, ζ'(0) = %.7f", math.Log(4*math.Pi)/2-1-euler/2,
 		real(Zeta(1.5)), real(Zeta(0.25)), real(Zeta(0.75)), -math.Log(2*math.Pi)/2)
 }
+
+// TestPrintedZeros proves the six printed places of the first ten zeros: the
+// sign of Z is certain on both sides of each printed number, and it changes.
+func TestPrintedZeros(t *testing.T) {
+	for _, g := range []float64{14.134725, 21.022040, 25.010858, 30.424876, 32.935062,
+		37.586178, 40.918719, 43.327073, 48.005151, 49.773832} {
+		left, right := SignZ(g-5e-7, 40, 10), SignZ(g+5e-7, 40, 10)
+		if left*right != -1 {
+			t.Errorf("zero near %g: signs %d and %d", g, left, right)
+		}
+	}
+}
+
+// TestLeastN checks the table of Section 2.9.
+func TestLeastN(t *testing.T) {
+	for K, want := range map[int]int{1: 14831, 2: 1125, 3: 347, 5: 115, 10: 45, 15: 33, 20: 28, 30: 24} {
+		if got := LeastN(0.5+100i, K, 1e-10); got != want {
+			t.Errorf("K = %d: least N = %d, want %d", K, got, want)
+		}
+	}
+	for K, want := range map[int]int{5: 1341, 10: 484, 20: 279} {
+		if got := LeastN(0.5+1000i, K, 5e-11); got != want {
+			t.Errorf("height 1000, K = %d: least N = %d, want %d", K, got, want)
+		}
+	}
+	v, bound := EulerMaclaurin(3, 10, 5)
+	near(t, "ζ(3)", real(v), 1.2020569031595942, 1e-14)
+	if bound > 2e-14 {
+		t.Errorf("bound for ζ(3) is %g", bound)
+	}
+	v, bound = EulerMaclaurin(3, 2, 1)
+	near(t, "ζ(3) from two terms", real(v), 1.203125, 1e-12)
+	t.Logf("ζ(3), N = 2, K = 1: bound %.6f", bound)
+	t.Logf("|Γ(3+100i)|: log10 = %.6f", real(LogGamma(3+100i))/math.Ln10)
+}
