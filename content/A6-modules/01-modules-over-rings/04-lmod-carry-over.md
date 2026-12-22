@@ -50,7 +50,7 @@ for len(queue) > 0 {
 }
 ```
 
-Every submodule is reached, since it is spanned by its elements, added one at a time. The tests of the package find $6$ submodules of $\mathbb{Z}/12$, $8$ of $\mathbb{Z}/4 \oplus \mathbb{Z}/2$, $5$ of $\mathbb{F}_2^2$ with no action, and $2$ of $\mathbb{F}_2^2$ as a module over $M_2(\mathbb{F}_2)$, where only $0$ and the whole space are closed under all matrices.
+Every submodule is reached, since it is spanned by its elements, added one at a time. The tests of the package find $6$ submodules of $\mathbb{Z}/12$, $8$ of $\mathbb{Z}/4 \oplus \mathbb{Z}/2$, and $5$ of $\mathbb{F}_2^2$ with no action. They find $2$ submodules of $\mathbb{F}_2^2$ as a module over $M_2(\mathbb{F}_2)$, where only $0$ and the whole space are closed under all matrices.
 
 ## The first change: homomorphisms are only a group
 

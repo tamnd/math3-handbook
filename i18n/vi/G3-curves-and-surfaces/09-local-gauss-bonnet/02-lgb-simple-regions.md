@@ -1,7 +1,7 @@
 ---
 title: Miền đơn
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/02-lgb-simple-regions.md
-source_hash: "ae29e5d3"
+source_hash: "234a485f"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Đa giác cong
 
 ::: definition def:lgb-curvilinear-polygon (Đa giác cong)
-Cho $S$ là một mặt định hướng. Một **đa giác cong** trên $S$ là một đường cong đóng liên tục $\boldsymbol{\alpha} \colon [0, \ell] \to S$ với $\boldsymbol{\alpha}(s) \ne \boldsymbol{\alpha}(s')$ khi $0 \le s < s' < \ell$, cùng với một phân hoạch $0 = s_0 < s_1 < \dots < s_k = \ell$ sao cho thu hẹp $\boldsymbol{\alpha}_i$ của $\boldsymbol{\alpha}$ lên $[s_{i-1}, s_i]$ thuộc lớp $C^2$ với $\lVert \boldsymbol{\alpha}_i' \rVert = 1$, với mọi $i$. Các điểm $\boldsymbol{\alpha}(s_i)$ là các [đỉnh]{.idx} của nó và các đường cong $\boldsymbol{\alpha}_i$ là các [cạnh]{.idx} của nó.
+Cho $S$ là một mặt định hướng. Một **đa giác cong** trên $S$ là một đường cong đóng liên tục $\boldsymbol{\alpha} \colon [0, \ell] \to S$ với $\boldsymbol{\alpha}(s) \ne \boldsymbol{\alpha}(s')$ khi $0 \le s < s' < \ell$, cùng với một phân hoạch $0 = s_0 < s_1 < \dots < s_k = \ell$. Thu hẹp $\boldsymbol{\alpha}_i$ của $\boldsymbol{\alpha}$ lên $[s_{i-1}, s_i]$ phải thuộc lớp $C^2$ với $\lVert \boldsymbol{\alpha}_i' \rVert = 1$, với mọi $i$. Các điểm $\boldsymbol{\alpha}(s_i)$ là các [đỉnh]{.idx} của nó và các đường cong $\boldsymbol{\alpha}_i$ là các [cạnh]{.idx} của nó.
 :::
 
 ::: lean def:lgb-curvilinear-polygon
@@ -57,11 +57,11 @@ $$ \sum_{i=1}^{k} \big( \varphi_i(s_i) - \varphi_i(s_{i-1}) \big) + \sum_{i=1}^{
 
 Với $0 \le \tau \le 1$ và $(u, v) \in U$ cho $g_\tau$ là tích trong trên $\mathbb{R}^2$ với ma trận
 $$ (1 - \tau) \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} + \tau \begin{pmatrix} E & F \\ F & G \end{pmatrix} . $$
-Nó xác định dương, vì cả hai ma trận đều xác định dương. Cho $\mathbf{f}_1$ là bội của $(1, 0)$ có độ dài $1$ theo $g_\tau$, và cho $\mathbf{f}_2$ là vectơ có độ dài $1$ theo $g_\tau$, trực giao với $\mathbf{f}_1$ theo $g_\tau$ và làm cho $\mathbf{f}_1$, $\mathbf{f}_2$ là một cơ sở dương của $\mathbb{R}^2$. Các vectơ này phụ thuộc liên tục vào $\tau$ và $(u, v)$. Đo vận tốc của $\boldsymbol{\beta}$ trong hệ khung này: trên cạnh $i$ đặt
+Nó xác định dương, vì cả hai ma trận đều xác định dương. Cho $\mathbf{f}_1$ là bội của $(1, 0)$ có độ dài $1$ theo $g_\tau$. Cho $\mathbf{f}_2$ là vectơ có độ dài $1$ theo $g_\tau$, trực giao với $\mathbf{f}_1$ theo $g_\tau$ và làm cho $\mathbf{f}_1$, $\mathbf{f}_2$ là một cơ sở dương của $\mathbb{R}^2$. Các vectơ này phụ thuộc liên tục vào $\tau$ và $(u, v)$. Đo vận tốc của $\boldsymbol{\beta}$ trong hệ khung này: trên cạnh $i$ đặt
 $$ \mathbf{c}_i(\tau, s) = \frac{\big( g_\tau(\boldsymbol{\beta}', \mathbf{f}_1), \ g_\tau(\boldsymbol{\beta}', \mathbf{f}_2) \big)}{\sqrt{g_\tau(\boldsymbol{\beta}', \boldsymbol{\beta}')}} \in S^1 , $$
-với $\mathbf{f}_1$, $\mathbf{f}_2$ và $g_\tau$ lấy tại $\boldsymbol{\beta}(s)$ và $\boldsymbol{\beta}' = \boldsymbol{\beta}_i'(s)$. Hàm này liên tục trên hình chữ nhật $[0, 1] \times [s_{i-1}, s_i]$, một tập compact và lồi. Theo @thm:gpc-lifting nó có một hàm góc liên tục $\varphi_i(\tau, s)$. Tại một đỉnh cho $\theta_i(\tau) \in (-\pi, \pi)$ là góc từ $\mathbf{c}_i(\tau, s_i)$ đến $\mathbf{c}_{i+1}(\tau, s_i)$. Góc này được xác định tốt, vì hai vectơ không bao giờ ngược hướng: chúng ngược hướng đúng khi $\boldsymbol{\beta}_{i+1}'(s_i)$ là một bội âm của $\boldsymbol{\beta}_i'(s_i)$, một điều kiện không liên quan đến $\tau$, và tại $\tau = 1$ điều đó sẽ làm đỉnh thành một điểm lùi. Góc của hai vectơ đơn vị không ngược hướng phụ thuộc liên tục vào chúng, nên $\theta_i$ liên tục. Đặt
+với $\mathbf{f}_1$, $\mathbf{f}_2$ và $g_\tau$ lấy tại $\boldsymbol{\beta}(s)$ và $\boldsymbol{\beta}' = \boldsymbol{\beta}_i'(s)$. Hàm này liên tục trên hình chữ nhật $[0, 1] \times [s_{i-1}, s_i]$, một tập compact và lồi. Theo @thm:gpc-lifting nó có một hàm góc liên tục $\varphi_i(\tau, s)$. Tại một đỉnh cho $\theta_i(\tau) \in (-\pi, \pi)$ là góc từ $\mathbf{c}_i(\tau, s_i)$ đến $\mathbf{c}_{i+1}(\tau, s_i)$. Góc này được xác định tốt, vì hai vectơ không bao giờ ngược hướng. Thật vậy, chúng ngược hướng đúng khi $\boldsymbol{\beta}_{i+1}'(s_i)$ là một bội âm của $\boldsymbol{\beta}_i'(s_i)$. Điều kiện này không liên quan đến $\tau$, và tại $\tau = 1$ nó sẽ làm đỉnh thành một điểm lùi. Góc của hai vectơ đơn vị không ngược hướng phụ thuộc liên tục vào chúng, nên $\theta_i$ liên tục. Đặt
 $$ I(\tau) = \sum_{i=1}^{k} \big( \varphi_i(\tau, s_i) - \varphi_i(\tau, s_{i-1}) \big) + \sum_{i=1}^{k} \theta_i(\tau) . $$
-Đây là một hàm liên tục của $\tau$. Nó là một bội của $2\pi$ với mọi $\tau$: số $\varphi_i(\tau, s_i) + \theta_i(\tau)$ là một góc của $\mathbf{c}_{i+1}(\tau, s_i)$, nên nó sai khác $\varphi_{i+1}(\tau, s_i)$ một bội của $2\pi$, và tổng rút gọn từ một góc của $\mathbf{c}_1(\tau, 0)$ đến một góc khác của cùng vectơ đó. Một hàm liên tục trên một khoảng với giá trị trong $2\pi\mathbb{Z}$ là hằng, nên $I(0) = I(1)$.
+Đây là một hàm liên tục của $\tau$. Nó là một bội của $2\pi$ với mọi $\tau$. Thật vậy, số $\varphi_i(\tau, s_i) + \theta_i(\tau)$ là một góc của $\mathbf{c}_{i+1}(\tau, s_i)$, nên nó sai khác $\varphi_{i+1}(\tau, s_i)$ một bội của $2\pi$. Tổng rút gọn từ một góc của $\mathbf{c}_1(\tau, 0)$ đến một góc khác của cùng vectơ đó. Một hàm liên tục trên một khoảng với giá trị trong $2\pi\mathbb{Z}$ là hằng, nên $I(0) = I(1)$.
 
 Tại $\tau = 0$ hệ khung là cơ sở chuẩn, $\mathbf{c}_i$ là tiếp tuyến đơn vị của $\boldsymbol{\beta}$ trong mặt phẳng, và $\theta_i(0)$ là góc ngoài của nó. Vậy $I(0)$ là vế trái của @eq:gpc-hopf-piecewise cho $\boldsymbol{\beta}$. Nó bằng $2\pi$, vì $\boldsymbol{\beta}$ chạy ngược chiều kim đồng hồ.
 

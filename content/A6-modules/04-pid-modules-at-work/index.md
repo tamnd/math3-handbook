@@ -2,7 +2,7 @@
 title: The structure theorem at work
 ---
 
-A4 proved that every finitely generated module over a principal ideal domain is a direct sum of cyclic modules, and that the Smith normal form finds the summands. This chapter uses the theorem. It works on integer and polynomial matrices by hand, on abelian groups given by relations, on subgroups of $\mathbb{Z}^n$ and integer systems, on the critical group of a graph, on the rational and Jordan forms, and on linear recurrences. The last section shows where the theorem stops. @fig:pidm-opening shows the first computation: six elementary moves take $\operatorname{diag}(2, 4, 6)$ to its Smith normal form.
+A4 proved that every finitely generated module over a principal ideal domain is a direct sum of cyclic modules, and that the Smith normal form finds the summands. This chapter uses the theorem. It works on integer and polynomial matrices by hand, on abelian groups given by relations, and on subgroups of $\mathbb{Z}^n$ and integer systems. It also works on the critical group of a graph, on the rational and Jordan forms, and on linear recurrences. The last section shows where the theorem stops. @fig:pidm-opening shows the first computation: six elementary moves take $\operatorname{diag}(2, 4, 6)$ to its Smith normal form.
 
 ::: figure fig:pidm-opening {fig=a6-pidm-opening width=0.95}
 The six moves that take $\operatorname{diag}(2, 4, 6)$ to its Smith normal form $\operatorname{diag}(2, 2, 12)$. Each arrow is labelled by its move: a move on rows multiplies on the left, a move on columns on the right. The gcd of the $2 \times 2$ minors is $4$ before and after, and the determinant changes only in sign.

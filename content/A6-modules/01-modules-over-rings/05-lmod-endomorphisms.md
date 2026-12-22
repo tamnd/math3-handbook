@@ -43,7 +43,7 @@ for _, a := range mats {
 vecs := NullSpace(f, eqs, n*n)
 ```
 
-The cost is one Gaussian elimination on $sn^2$ rows and $n^2$ columns. The tests of the package check the dimensions found in @sec:lmod-concrete: $4$ for the identity of size $2$, $2$ for a nilpotent $N \neq 0$ of size $2$, $5$ for $\operatorname{diag}(1, 1, 2)$, and $1$ for the pair $E_{12}$, $E_{21}$.
+The cost is one Gaussian elimination on $sn^2$ rows and $n^2$ columns. The tests of the package check the dimensions found in @sec:lmod-concrete. These are $4$ for the identity of size $2$, $2$ for a nilpotent $N \neq 0$ of size $2$, $5$ for $\operatorname{diag}(1, 1, 2)$, and $1$ for the pair $E_{12}$, $E_{21}$.
 
 ## The endomorphisms of the ring itself
 

@@ -15,11 +15,11 @@ If $d_1$ derives $\Gamma \Rightarrow D$ and $d_2$ derives $\Gamma, D \Rightarrow
 :::
 
 ::: proof
-Induction on the pair $(|D|, h(d_1) + h(d_2))$ in the lexicographic order: the claim may be used for a cut formula with fewer connectives and any heights, and for the same cut formula with a smaller sum of heights. There are three cases.
+Induction on the pair $(|D|, h(d_1) + h(d_2))$ in the lexicographic order. The claim may be used for a cut formula with fewer connectives and any heights, and for the same cut formula with a smaller sum of heights. There are three cases.
 
 *Case 1: $d_1$ ends with an axiom or a left rule.* Then $D$ plays no part in the last rule of $d_1$, and the cut moves up into $d_1$. If $d_1$ is the axiom $\Gamma', p \Rightarrow p$, then $D = p$ is in $\Gamma$, and contraction (@thm:cutel-admissible) turns $\Gamma, D \Rightarrow C$ into $\Gamma \Rightarrow C$. If $d_1$ is $\mathrm{L}{\bot}$, then $\bot$ is in $\Gamma$ and $\Gamma \Rightarrow C$ is an instance of $\mathrm{L}{\bot}$. If $d_1$ ends with $\mathrm{L}{\wedge}$ on $A \wedge B$, with $\Gamma = \Gamma', A \wedge B$, its premise derives $\Gamma', A, B \Rightarrow D$, and inversion (@prop:cutel-inversion) turns $d_2$ into a derivation of $\Gamma', A, B, D \Rightarrow C$ that is no higher. The induction hypothesis, with a smaller sum of heights, gives $\Gamma', A, B \Rightarrow C$, and $\mathrm{L}{\wedge}$ gives $\Gamma \Rightarrow C$. The rules $\mathrm{L}{\vee}$ and $\mathrm{L}{\to}$ go the same way: cut each premise whose right side is $D$ against $d_2$ inverted to match, and keep the left premise of $\mathrm{L}{\to}$ as it is.
 
-*Case 2: $d_1$ ends with a right rule, and $d_2$ does not end with a left rule that acts on $D$.* Now $D$ is compound, and the cut moves up into $d_2$. If $d_2$ is an axiom, its atom $C$ is in $\Gamma, D$ and is not $D$, so it is in $\Gamma$ and $\Gamma \Rightarrow C$ is an axiom; $\mathrm{L}{\bot}$ is the same. If $d_2$ ends with a right rule, cut $d_1$ against each premise, after weakening $d_1$ by $A$ for the premise $\Gamma, D, A \Rightarrow B$ of $\mathrm{R}{\to}$, and apply the rule. If $d_2$ ends with a left rule on a formula $E$ of $\Gamma$, each premise still has $D$ on the left; cut it against $d_1$ inverted to the left side of that premise (or $d_1$ itself, for the left premise of $\mathrm{L}{\to}$), and apply the rule. In each of these cuts the cut formula is $D$, the derivation from $d_1$ is no higher than $d_1$, and the premise of $d_2$ is lower than $d_2$.
+*Case 2: $d_1$ ends with a right rule, and $d_2$ does not end with a left rule that acts on $D$.* Now $D$ is compound, and the cut moves up into $d_2$. If $d_2$ is an axiom, its atom $C$ is in $\Gamma, D$ and is not $D$, so it is in $\Gamma$ and $\Gamma \Rightarrow C$ is an axiom; $\mathrm{L}{\bot}$ is the same. If $d_2$ ends with a right rule, cut $d_1$ against each premise, after weakening $d_1$ by $A$ for the premise $\Gamma, D, A \Rightarrow B$ of $\mathrm{R}{\to}$, and apply the rule. If $d_2$ ends with a left rule on a formula $E$ of $\Gamma$, each premise still has $D$ on the left. Cut it against $d_1$ inverted to the left side of that premise (or $d_1$ itself, for the left premise of $\mathrm{L}{\to}$), and apply the rule. In each of these cuts the cut formula is $D$, the derivation from $d_1$ is no higher than $d_1$, and the premise of $d_2$ is lower than $d_2$.
 
 *Case 3: $d_1$ ends with the right rule for $D$ and $d_2$ ends with the left rule for $D$.* The cut is *principal*, and we replace it by cuts on the parts of $D$.
 
@@ -39,7 +39,7 @@ The second and third cuts have premises of any height, which the induction allow
 @fig:cutel-principal draws the case of an implication. Like cases 1 and 2, it can make the derivation larger: the derivation $d_1$ is used twice, once in the first new cut and once, through its premise, in the second.
 
 ::: figure fig:cutel-principal {fig=f7-cutel-principal width=1.0}
-The principal cut on $A \to B$. Top, the cut: its left premise $d_1$ ends with $\mathrm{R}{\to}$ from a derivation $f_1$ of $\Gamma, A \Rightarrow B$, and its right premise $d_2$ ends with $\mathrm{L}{\to}$ from derivations $e_1$ of $\Gamma, A \to B \Rightarrow A$ and $e_2$ of $\Gamma, B \Rightarrow C$. Bottom, the three cuts of the proof of @lem:cutel-cut that replace it: the cut on $A \to B$ again, but against the lower premise $e_1$; then a cut on $A$ with $f_1$; then a cut on $B$ with $e_2$. Each cut has its cut formula next to its name.
+The principal cut on $A \to B$. Top, the cut: its left premise $d_1$ ends with $\mathrm{R}{\to}$ from a derivation $f_1$ of $\Gamma, A \Rightarrow B$, and its right premise $d_2$ ends with $\mathrm{L}{\to}$ from derivations $e_1$ of $\Gamma, A \to B \Rightarrow A$ and $e_2$ of $\Gamma, B \Rightarrow C$. Bottom, the three cuts of the proof of @lem:cutel-cut that replace it. First comes the cut on $A \to B$ again, but against the lower premise $e_1$; then a cut on $A$ with $f_1$; then a cut on $B$ with $e_2$. Each cut has its cut formula next to its name.
 :::
 
 ::: proof (of @thm:cutel-hauptsatz)
@@ -123,7 +123,7 @@ Input: a derivation $d$ in LJ + Cut. Output: a derivation in LJ of the same end 
 
 1. Replace the derivation of each premise of the last rule of $d$ by its result under this algorithm, so that the premises have no cut.
 2. If the last rule is not a cut, return $d$ with the new premises.
-3. If it is a cut, apply the procedure of @lem:cutel-cut (the function `elim`) to the two premises, record the cut formula, the sizes of the premises, the number of steps and the size of the result, and return the result.
+3. If it is a cut, apply the procedure of @lem:cutel-cut (the function `elim`) to the two premises. Record the cut formula, the sizes of the premises, the number of steps and the size of the result, and return the result.
 :::
 
 ```go file=examples/F7/seq/cut.go region=cutel-eliminate
@@ -179,7 +179,7 @@ The derivation $D_n$ has $n$ cuts and $12n + 1$ rules. The cut-free derivation t
 ::: proof
 Each lemma $L_i$ has $11$ rules: $\mathrm{L}{\vee}$ and two branches of $5$. With its cut, each level has $12$ rules, and the axiom at the top makes $12n + 1$.
 
-Let $r_i$ be the size of the cut-free derivation that the algorithm makes from the part of $D_n$ above the cut on $q_{i-1}$, the part that starts with the cut on $q_i$; so $r_{n+1} = 1$, for the top axiom, and the answer is $r_1$. The algorithm removes the upper cuts first, so the cut on $q_i$ is applied to $L_i$ and to a cut-free derivation $R$ of size $r_{i+1}$. No rule of $R$ acts on a formula of level $i$ or on $q_i$, so inversion on these formulas and contraction of $q_i$ change only the left sides of $R$ and not its size. Now $L_i$ ends with $\mathrm{L}{\vee}$, a left rule (case 1), so the cut moves into both branches, against two inverted copies of $R$. In each branch, the cut passes $\mathrm{L}{\to}$ twice, keeping the axiom of the left premise each time, and meets the axiom $q_i \Rightarrow q_i$, which becomes a contraction of $R$. Each branch gives $2 + 2 + r_{i+1}$ rules, and with $\mathrm{L}{\vee}$,
+Let $r_i$ be the size of the cut-free derivation that the algorithm makes from the part of $D_n$ above the cut on $q_{i-1}$, the part that starts with the cut on $q_i$. Thus $r_{n+1} = 1$, for the top axiom, and the answer is $r_1$. The algorithm removes the upper cuts first, so the cut on $q_i$ is applied to $L_i$ and to a cut-free derivation $R$ of size $r_{i+1}$. No rule of $R$ acts on a formula of level $i$ or on $q_i$, so inversion on these formulas and contraction of $q_i$ change only the left sides of $R$ and not its size. Now $L_i$ ends with $\mathrm{L}{\vee}$, a left rule (case 1), so the cut moves into both branches, against two inverted copies of $R$. In each branch, the cut passes $\mathrm{L}{\to}$ twice, keeping the axiom of the left premise each time, and meets the axiom $q_i \Rightarrow q_i$, which becomes a contraction of $R$. Each branch gives $2 + 2 + r_{i+1}$ rules, and with $\mathrm{L}{\vee}$,
 $$ r_i = 2 r_{i+1} + 9. $$
 So $r_i + 9 = 2 (r_{i+1} + 9)$, and $r_1 + 9 = 2^n (r_{n+1} + 9) = 10 \cdot 2^n$.
 :::
@@ -204,7 +204,7 @@ n  cuts  rules  cut-free  G4ip
 @fig:cutel-growth plots the three columns. The proposition is about the output of one algorithm. It does not say that every cut-free derivation of $\Gamma_n \Rightarrow q_n$ is large, and we do not prove that here. From $n = 3$ on, the derivations that G4ip finds are larger still, and the ratio to the cut-free column grows with $n$ (@exr:cutel-growth-g4ip), since the prover splits on the disjunctions without lemmas. Each cut in $D_n$ has an atom as its cut formula, so the growth comes from copying and not from the principal case. With compound cut formulas, and in predicate logic, the growth can be much larger; [@troelstra2000] gives the bounds.
 
 ::: figure fig:cutel-growth {fig=f7-cutel-growth width=0.8}
-The sizes of three derivations of $\Gamma_n \Rightarrow q_n$, on a logarithmic scale, for $n = 0, \ldots, 10$: the derivation $D_n$ with $n$ cuts ($12n + 1$ rules), the cut-free derivation made from it by @alg:cutel-eliminate ($10 \cdot 2^n - 9$ rules), and the derivation found by the prover G4ip. The values are those printed by `seq -growth 10`.
+The sizes of three derivations of $\Gamma_n \Rightarrow q_n$, on a logarithmic scale, for $n = 0, \ldots, 10$. They are the derivation $D_n$ with $n$ cuts ($12n + 1$ rules), the cut-free derivation made from it by @alg:cutel-eliminate ($10 \cdot 2^n - 9$ rules), and the derivation found by the prover G4ip. The values are those printed by `seq -growth 10`.
 :::
 
 ::: check chk:cutel-hauptsatz

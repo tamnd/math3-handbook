@@ -1,12 +1,12 @@
 ---
 title: Tam giác trắc địa
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/04-lgb-triangles.md
-source_hash: "6509eaef"
+source_hash: "e364affe"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong mặt phẳng các góc của một tam giác cộng lại bằng $\pi$. Vẽ một tam giác trên một quả bóng bằng ba cung đường tròn lớn, và tổng lớn hơn: tam giác có một đỉnh tại cực bắc và hai đỉnh trên xích đạo, cách nhau $90^\circ$ kinh độ, có ba góc vuông. Trên một mặt yên ngựa tổng nhỏ hơn. Định lý Gauss-Bonnet địa phương cho lượng chính xác, và @fig:lgb-triangles cho thấy ba trường hợp.
+Trong mặt phẳng các góc của một tam giác cộng lại bằng $\pi$. Vẽ một tam giác trên một quả bóng bằng ba cung đường tròn lớn, và tổng lớn hơn. Chẳng hạn, tam giác có một đỉnh tại cực bắc và hai đỉnh trên xích đạo, cách nhau $90^\circ$ kinh độ, có ba góc vuông. Trên một mặt yên ngựa tổng nhỏ hơn. Định lý Gauss-Bonnet địa phương cho lượng chính xác, và @fig:lgb-triangles cho thấy ba trường hợp.
 
 ## Tổng các góc
 
@@ -32,7 +32,7 @@ Các cạnh có $\kappa_g = 0$, nên @thm:lgb-gauss-bonnet cho $\iint_P K\,dA + 
 Vậy dấu của $K$ quyết định dấu của hiệu. Nơi $K > 0$ các góc của một tam giác trắc địa cộng lại lớn hơn $\pi$, nơi $K < 0$ thì nhỏ hơn, và trên một mặt với $K = 0$ thì đúng bằng $\pi$. Các góc và độ cong là nội tại, nên một người đo đạc đo các góc của những tam giác lớn trên mặt đất có thể tìm ra độ cong toàn phần của vùng đất bên trong chúng mà không cần rời khỏi nó.
 
 ::: figure fig:lgb-triangles {fig=g3-lgb-triangles width=1.0}
-Ba tam giác trắc địa. (a) Trên mặt cầu đơn vị, với các đỉnh tại cực bắc và tại các kinh độ $0^\circ$ và $70^\circ$ của xích đạo: các góc là $70^\circ$, $90^\circ$ và $90^\circ$, và tổng vượt $180^\circ$ một lượng $70^\circ$, chính là diện tích $7\pi/18$. (b) Trên một mặt trụ: các cạnh là hai đường xoắn ốc và một đường tròn, và tổng bằng $180^\circ$. (c) Trên mặt giả cầu, tam giác của @ex:lgb-pseudosphere-triangle: tổng là $164.9^\circ$, thiếu so với $180^\circ$ đúng bằng diện tích $0.264$.
+Ba tam giác trắc địa. (a) Trên mặt cầu đơn vị, với các đỉnh tại cực bắc và tại các kinh độ $0^\circ$ và $70^\circ$ của xích đạo. Các góc là $70^\circ$, $90^\circ$ và $90^\circ$, và tổng vượt $180^\circ$ một lượng $70^\circ$, chính là diện tích $7\pi/18$. (b) Trên một mặt trụ: các cạnh là hai đường xoắn ốc và một đường tròn, và tổng bằng $180^\circ$. (c) Trên mặt giả cầu, tam giác của @ex:lgb-pseudosphere-triangle: tổng là $164.9^\circ$, thiếu so với $180^\circ$ đúng bằng diện tích $0.264$.
 :::
 
 ::: example ex:lgb-cylinder-triangle (Một tam giác trên mặt trụ)
@@ -55,7 +55,7 @@ Theo @thm:lgb-angle-sum, $\alpha + \beta + \gamma - \pi = \iint_T r^{-2}\,dA = A
 ::: lean thm:lgb-girard
 :::
 
-Số $\alpha + \beta + \gamma - \pi$ là [số dư cầu]{.idx} của tam giác. Định lý có một chứng minh thứ hai hoàn toàn không dùng độ cong, và @fig:lgb-girard minh họa nó. Hai nửa đường tròn lớn đi từ một điểm $\mathbf{p}$ đến điểm đối diện $-\mathbf{p}$ cắt mặt cầu thành hai [múi cầu]{.idx}. Một múi cầu có góc $\alpha$ tại các góc của nó có diện tích $2\alpha r^2$: một phép quay quanh trục đi qua $\mathbf{p}$ biến các múi cầu thành các múi cầu có cùng góc, nên diện tích của một múi cầu tỉ lệ với $\alpha$, và với $\alpha = \pi$ múi cầu là một bán cầu, có diện tích $2\pi r^2$.
+Số $\alpha + \beta + \gamma - \pi$ là [số dư cầu]{.idx} của tam giác. Định lý có một chứng minh thứ hai hoàn toàn không dùng độ cong, và @fig:lgb-girard minh họa nó. Hai nửa đường tròn lớn đi từ một điểm $\mathbf{p}$ đến điểm đối diện $-\mathbf{p}$ cắt mặt cầu thành hai [múi cầu]{.idx}. Một múi cầu có góc $\alpha$ tại các góc của nó có diện tích $2\alpha r^2$. Thật vậy, một phép quay quanh trục đi qua $\mathbf{p}$ biến các múi cầu thành các múi cầu có cùng góc, nên diện tích của một múi cầu tỉ lệ với $\alpha$. Với $\alpha = \pi$ múi cầu là một bán cầu, có diện tích $2\pi r^2$.
 
 Bây giờ kéo dài ba cạnh của $T$ thành các đường tròn lớn. Mỗi cặp đường tròn này cắt mặt cầu thành bốn múi cầu. Tại đỉnh có góc $\alpha$ lấy múi cầu chứa $T$ và múi cầu đối diện, múi chứa tam giác xuyên tâm đối $-T$. Điều này cho hai múi cầu có góc $\alpha$, và tương tự hai múi có góc $\beta$ và hai múi có góc $\gamma$. Sáu múi cầu này phủ mặt cầu. Chúng phủ mỗi điểm của $T$ và của $-T$ ba lần, và mỗi điểm khác một lần, trừ các cung của ba đường tròn, vốn không có diện tích. Vậy
 $$ 2(2\alpha r^2 + 2\beta r^2 + 2\gamma r^2) = 4\pi r^2 + 2A(T) + 2A(-T) = 4\pi r^2 + 4A(T) , $$
@@ -71,7 +71,7 @@ Chiếu hai mươi mặt của một khối hai mươi mặt đều từ tâm c�
 
 ## Tam giác có độ cong âm
 
-Chương 12 chứng minh rằng mặt giả cầu có $K = -1$, và rằng miền $v > 1$ của nửa mặt phẳng trên với mêtric $(du^2 + dv^2)/v^2$ được biến lên nó bởi một phép đẳng cự địa phương (@ex:ccs-pseudosphere-map). Trong bản đồ này các đường trắc địa là các đường thẳng đứng và các nửa đường tròn có tâm trên trục $u$ (@thm:ccs-hyperbolic-geodesics), và các góc là các góc của mặt phẳng, vì mêtric là một bội của tích vô hướng.
+Chương 12 chứng minh rằng mặt giả cầu có $K = -1$, và rằng miền $v > 1$ của nửa mặt phẳng trên với mêtric $(du^2 + dv^2)/v^2$ được biến lên nó bởi một phép đẳng cự địa phương (@ex:ccs-pseudosphere-map). Trong bản đồ này các đường trắc địa là các đường thẳng đứng và các nửa đường tròn có tâm trên trục $u$ (@thm:ccs-hyperbolic-geodesics). Các góc là các góc của mặt phẳng, vì mêtric là một bội của tích vô hướng.
 
 ::: example ex:lgb-pseudosphere-triangle (Một tam giác trên mặt giả cầu)
 Lấy các điểm $A = (0, 1.5)$, $B = (0, 4)$ và $C = (1.5, 2.5)$ trong nửa mặt phẳng. Cạnh $AB$ nằm trên đường thẳng $u = 0$. Cạnh $AC$ nằm trên nửa đường tròn qua $A$ và $C$ có tâm trên trục $u$, tâm đó là điểm $(25/12, 0)$, và cạnh $BC$ nằm trên nửa đường tròn tâm $(-5/2, 0)$. Ba cung nằm trong $v > 1$, nên ảnh của chúng bao một tam giác trắc địa trên mặt giả cầu. Các góc giữa các tiếp tuyến của các cung tại các đỉnh xấp xỉ $35.75^\circ$, $57.99^\circ$ và $71.13^\circ$, với tổng $164.88^\circ$. Diện tích của tam giác là

@@ -1,7 +1,7 @@
 ---
 title: Các hệ quả của khử cắt
 source: content/F7-type-theory/04-cut-elimination/05-cutel-consequences.md
-source_hash: "c308410f"
+source_hash: "9e225c1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,14 +15,14 @@ Mọi công thức trong một phép suy dẫn trong LJ là một công thức c
 :::
 
 ::: proof
-Với mỗi quy tắc của LJ, mọi công thức của một tiền đề là một công thức con của một công thức của kết luận: các quy tắc phải và các quy tắc trái cho $\wedge$ và $\vee$ thay một công thức bằng các phần của nó, và các tiền đề của $\mathrm{L}{\to}$ có $A$ ở bên phải và $B$ ở bên trái, cả hai đều là phần của $A \to B$. Quy nạp theo chiều cao cho khẳng định với toàn bộ phép suy dẫn.
+Với mỗi quy tắc của LJ, mọi công thức của một tiền đề là một công thức con của một công thức của kết luận. Các quy tắc phải và các quy tắc trái cho $\wedge$ và $\vee$ thay một công thức bằng các phần của nó. Các tiền đề của $\mathrm{L}{\to}$ có $A$ ở bên phải và $B$ ở bên trái, cả hai đều là phần của $A \to B$. Quy nạp theo chiều cao cho khẳng định với toàn bộ phép suy dẫn.
 :::
 
 Cùng với @thm:cutel-hauptsatz, một dãy suy diễn suy dẫn được trong LJ + Cut có một phép suy dẫn trong đó mọi công thức là một công thức con của dãy suy diễn cuối.
 
 ## Tính phi mâu thuẫn và tính chất tuyển
 
-Dãy suy diễn $\Rightarrow \bot$ không suy dẫn được trong LJ + Cut. Theo @thm:cutel-hauptsatz, nếu suy dẫn được thì nó sẽ suy dẫn được trong LJ, và không quy tắc nào của LJ kết thúc bằng $\Rightarrow \bot$: một tiên đề và $\mathrm{L}{\bot}$ cần một công thức ở bên trái, một quy tắc trái cần một công thức để tác động lên, và một quy tắc phải tạo ra một công thức phức hợp ở bên phải. Vậy LJ + Cut phi mâu thuẫn, và theo @thm:cutel-translation, suy diễn tự nhiên trực giác cũng vậy.
+Dãy suy diễn $\Rightarrow \bot$ không suy dẫn được trong LJ + Cut. Theo @thm:cutel-hauptsatz, nếu suy dẫn được thì nó sẽ suy dẫn được trong LJ. Nhưng không quy tắc nào của LJ kết thúc bằng $\Rightarrow \bot$. Một tiên đề và $\mathrm{L}{\bot}$ cần một công thức ở bên trái, một quy tắc trái cần một công thức để tác động lên, và một quy tắc phải tạo ra một công thức phức hợp ở bên phải. Vậy LJ + Cut phi mâu thuẫn, và theo @thm:cutel-translation, suy diễn tự nhiên trực giác cũng vậy.
 
 ::: proposition prop:cutel-disjunction (Tính chất tuyển)
 Nếu $\Rightarrow A \vee B$ suy dẫn được trong LJ + Cut thì $\Rightarrow A$ hoặc $\Rightarrow B$ suy dẫn được.
@@ -47,14 +47,14 @@ Cố định một dãy suy diễn $S$, cho $\mathrm{Sub}$ là tập các công 
 
 Giá trị $h^*(\Gamma \Rightarrow C)$ chỉ phụ thuộc vào tập các công thức của $\Gamma$ và vào $C$, chứ không phụ thuộc vào số bản sao. Thật vậy, nếu $\Gamma$ và $\Gamma'$ có cùng các công thức thì phép co đưa $\Gamma$ về tập các công thức của nó và phép làm yếu đưa tập này tới $\Gamma'$, và cả hai đều giữ nguyên chiều cao (@lem:cutel-weaken, @thm:cutel-admissible).
 
-Bây giờ với mỗi dãy suy diễn suy dẫn được $T$, ta dựng một phép suy dẫn $e(T)$, bằng quy nạp theo $h^*(T)$: lấy một phép suy dẫn của $T$ có chiều cao nhỏ nhất, và thay phép suy dẫn của mỗi tiền đề $T'$ của quy tắc cuối cùng của nó bằng $e(T')$. Vì $h^*(T') \leq h^*(T) - 1$, quy nạp cho thấy $e(T)$ có chiều cao $h^*(T)$, và dọc theo mọi nhánh của $e(T)$, giá trị của $h^*$ giảm thực sự sau mỗi bước. Do đó hai dãy suy diễn trên một nhánh có các giá trị $h^*$ khác nhau, nên chúng khác nhau ở tập các công thức bên trái hoặc ở công thức bên phải. Có nhiều nhất $2^s$ tập và $s$ vế phải, nên một nhánh có nhiều nhất $s \cdot 2^s$ dãy suy diễn, và $h^*(S) \leq s \cdot 2^s$.
+Bây giờ với mỗi dãy suy diễn suy dẫn được $T$, ta dựng một phép suy dẫn $e(T)$, bằng quy nạp theo $h^*(T)$. Lấy một phép suy dẫn của $T$ có chiều cao nhỏ nhất, và thay phép suy dẫn của mỗi tiền đề $T'$ của quy tắc cuối cùng của nó bằng $e(T')$. Vì $h^*(T') \leq h^*(T) - 1$, quy nạp cho thấy $e(T)$ có chiều cao $h^*(T)$, và dọc theo mọi nhánh của $e(T)$, giá trị của $h^*$ giảm thực sự sau mỗi bước. Do đó hai dãy suy diễn trên một nhánh có các giá trị $h^*$ khác nhau, nên chúng khác nhau ở tập các công thức bên trái hoặc ở công thức bên phải. Có nhiều nhất $2^s$ tập và $s$ vế phải, nên một nhánh có nhiều nhất $s \cdot 2^s$ dãy suy diễn, và $h^*(S) \leq s \cdot 2^s$.
 
 Vậy $S$ suy dẫn được khi và chỉ khi nó có một phép suy dẫn có chiều cao không quá $s \cdot 2^s$. Mỗi dãy suy diễn là kết luận của hữu hạn thể hiện của các quy tắc, nên có hữu hạn phép suy dẫn như vậy, và một phép tìm kiếm qua tất cả chúng quyết định được câu hỏi.
 :::
 
 ## Nội suy
 
-Nếu $A \to B$ là một hằng đúng của logic cổ điển và $A$ và $B$ có chung một số nguyên tử thì có một công thức $I$ theo các nguyên tử chung sao cho $A \to I$ và $I \to B$ là các hằng đúng: lấy $I$ là công thức nói rằng “một phép gán nào đó cho các nguyên tử của $A$ nằm ngoài $B$ làm $A$ đúng”, viết bằng $\vee$ trên hữu hạn lựa chọn. Craig đã chứng minh định lý cho logic vị từ bằng một phép tính không có cắt [@craig1957]. Với logic trực giác, ta không có bảng chân trị, nhưng phép suy dẫn không có cắt cho ta công thức đó.
+Nếu $A \to B$ là một hằng đúng của logic cổ điển và $A$ và $B$ có chung một số nguyên tử thì có một công thức $I$ theo các nguyên tử chung sao cho $A \to I$ và $I \to B$ là các hằng đúng. Lấy $I$ là công thức nói rằng “một phép gán nào đó cho các nguyên tử của $A$ nằm ngoài $B$ làm $A$ đúng”, viết bằng $\vee$ trên hữu hạn lựa chọn. Craig đã chứng minh định lý cho logic vị từ bằng một phép tính không có cắt [@craig1957]. Với logic trực giác, ta không có bảng chân trị, nhưng phép suy dẫn không có cắt cho ta công thức đó.
 
 ::: theorem thm:cutel-interpolation (Nội suy Craig)
 Cho $\Gamma_1, \Gamma_2 \Rightarrow C$ suy dẫn được trong LJ. Khi đó có một công thức $I$ sao cho $\Gamma_1 \Rightarrow I$ và $\Gamma_2, I \Rightarrow C$ suy dẫn được trong LJ, và mọi nguyên tử của $I$ xuất hiện cả trong $\Gamma_1$ lẫn trong $\Gamma_2, C$. Đặc biệt, nếu $A \Rightarrow B$ suy dẫn được thì có một công thức $I$ với $A \Rightarrow I$ và $I \Rightarrow B$ suy dẫn được, mà các nguyên tử của nó xuất hiện trong cả $A$ lẫn $B$.
@@ -73,7 +73,7 @@ Quy nạp theo chiều cao của một phép suy dẫn $d$ trong LJ của $\Gamm
 
 *$\mathrm{L}{\to}$ trên $A \to B$ thuộc phần 2.* Tiền đề trái $\Gamma, A \to B \Rightarrow A$, với cùng cách chia, cho $J$ với $\Gamma_1 \Rightarrow J$ và $\Gamma_2, J \Rightarrow A$. Tiền đề phải, với $B$ thuộc phần 2, cho $K$ với $\Gamma_1 \Rightarrow K$ và $\Gamma_2', B, K \Rightarrow C$, trong đó $\Gamma_2 = \Gamma_2', A \to B$. Lấy $I = J \wedge K$. Khi đó $\Gamma_1 \Rightarrow J \wedge K$, và $\Gamma_2, J \wedge K \Rightarrow C$ suy ra bằng $\mathrm{L}{\wedge}$ và $\mathrm{L}{\to}$ trên $A \to B$ từ hai dãy suy diễn ở trên, sau khi làm yếu.
 
-*$\mathrm{L}{\to}$ trên $A \to B$ thuộc phần 1.* Ở đây tiền đề trái có $A$ ở bên phải, và $A$ đến từ phần 1, nên ta chia nó theo cách ngược lại: với $\Gamma_2$ là phần thứ nhất, nó cho $J$ với $\Gamma_2 \Rightarrow J$ và $\Gamma_1, J \Rightarrow A$. Tiền đề phải, với $B$ thuộc phần 1, cho $K$ với $\Gamma_1', B \Rightarrow K$ và $\Gamma_2, K \Rightarrow C$, trong đó $\Gamma_1 = \Gamma_1', A \to B$. Lấy $I = J \to K$. Để có $\Gamma_1 \Rightarrow J \to K$, áp dụng $\mathrm{R}{\to}$ rồi $\mathrm{L}{\to}$ trên $A \to B$ cho $\Gamma_1, J \Rightarrow A$ và cho $\Gamma_1', J, B \Rightarrow K$. Để có $\Gamma_2, J \to K \Rightarrow C$, áp dụng $\mathrm{L}{\to}$ trên $J \to K$ cho $\Gamma_2, J \to K \Rightarrow J$ (từ $\Gamma_2 \Rightarrow J$ bằng phép làm yếu) và cho $\Gamma_2, K \Rightarrow C$. Các nguyên tử của $J$ xuất hiện trong $\Gamma_2$ và trong $\Gamma_1, A$, nên trong $\Gamma_1$, và các nguyên tử của $K$ xuất hiện trong $\Gamma_1$ và trong $\Gamma_2, C$.
+*$\mathrm{L}{\to}$ trên $A \to B$ thuộc phần 1.* Ở đây tiền đề trái có $A$ ở bên phải, và $A$ đến từ phần 1, nên ta chia nó theo cách ngược lại. Với $\Gamma_2$ là phần thứ nhất, nó cho $J$ với $\Gamma_2 \Rightarrow J$ và $\Gamma_1, J \Rightarrow A$. Tiền đề phải, với $B$ thuộc phần 1, cho $K$ với $\Gamma_1', B \Rightarrow K$ và $\Gamma_2, K \Rightarrow C$, trong đó $\Gamma_1 = \Gamma_1', A \to B$. Lấy $I = J \to K$. Để có $\Gamma_1 \Rightarrow J \to K$, áp dụng $\mathrm{R}{\to}$ rồi $\mathrm{L}{\to}$ trên $A \to B$ cho $\Gamma_1, J \Rightarrow A$ và cho $\Gamma_1', J, B \Rightarrow K$. Để có $\Gamma_2, J \to K \Rightarrow C$, áp dụng $\mathrm{L}{\to}$ trên $J \to K$ cho $\Gamma_2, J \to K \Rightarrow J$ (từ $\Gamma_2 \Rightarrow J$ bằng phép làm yếu) và cho $\Gamma_2, K \Rightarrow C$. Các nguyên tử của $J$ xuất hiện trong $\Gamma_2$ và trong $\Gamma_1, A$, nên trong $\Gamma_1$, và các nguyên tử của $K$ xuất hiện trong $\Gamma_1$ và trong $\Gamma_2, C$.
 
 Với khẳng định cuối, lấy $\Gamma_1 = A$ và $\Gamma_2$ rỗng.
 :::

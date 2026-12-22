@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-You can now work with modules over any ring, chase diagrams, and use the snake lemma. You can decide whether a module is free, projective, injective or flat, and compute tensor products, groups of homomorphisms and localizations. You can put an integer matrix into Smith or Hermite normal form and read off abelian groups, integer solutions and critical groups of graphs. You can measure a module by its length and split it into indecomposable pieces. You can decompose a semisimple ring into matrix rings by the Artin-Wedderburn theorem, use the Jacobson radical and Nakayama's lemma, compute with quaternion algebras and the Brauer group, and tell when two rings have the same modules. These skills open several roads.
+You can now work with modules over any ring, chase diagrams, and use the snake lemma. You can decide whether a module is free, projective, injective or flat, and compute tensor products, groups of homomorphisms and localizations. You can put an integer matrix into Smith or Hermite normal form and read off abelian groups, integer solutions and critical groups of graphs. You can measure a module by its length and split it into indecomposable pieces. You can decompose a semisimple ring into matrix rings by the Artin-Wedderburn theorem, and use the Jacobson radical and Nakayama's lemma. You can compute with quaternion algebras and the Brauer group, and tell when two rings have the same modules. These skills open several roads.
 
 ## A8 Representations of Finite Groups
 
@@ -14,7 +14,7 @@ Chapter 7 localized modules and Chapter 12 proved Nakayama's lemma. A7 makes the
 
 ## A9 Lie Algebras
 
-A Lie algebra acts on a module, and its modules are the modules of a ring, its universal enveloping algebra, which is a quotient of the tensor algebra of Chapter 8. A9 proves Weyl's theorem that every finite-dimensional module of a semisimple Lie algebra over $\mathbb{C}$ is semisimple, in the sense of Chapter 10. It proves the theorem of Poincaré, Birkhoff and Witt, which gives a basis of the enveloping algebra as Chapter 8 gave one of the symmetric algebra, and it classifies the simple modules by their highest weights.
+A Lie algebra acts on a module, and its modules are the modules of a ring, its universal enveloping algebra, which is a quotient of the tensor algebra of Chapter 8. A9 proves Weyl's theorem that every finite-dimensional module of a semisimple Lie algebra over $\mathbb{C}$ is semisimple, in the sense of Chapter 10. It proves the theorem of Poincaré, Birkhoff and Witt, which gives a basis of the enveloping algebra as Chapter 8 gave one of the symmetric algebra. It also classifies the simple modules by their highest weights.
 
 ## A10 Homological Algebra
 
@@ -22,7 +22,7 @@ Chapter 3 built free and projective resolutions, Chapter 7 put every module insi
 
 ## A18 Noncommutative Rings
 
-Chapters 11 to 14 studied the rings that are close to semisimple. A18 goes to rings that are far from it: the Weyl algebra of differential operators, the rings of fractions of Ore and the theorem of Goldie, Jacobson's density theorem, and the rings that satisfy a polynomial identity. It builds the cyclic algebras and the crossed products. The quaternion algebras of Chapter 13 are the cyclic algebras of degree 2, and every central simple algebra over a number field is a cyclic algebra. It is a book for graduate students.
+Chapters 11 to 14 studied the rings that are close to semisimple. A18 goes to rings that are far from it. Its subjects are the Weyl algebra of differential operators, the rings of fractions of Ore, the theorem of Goldie, Jacobson's density theorem, and the rings that satisfy a polynomial identity. It builds the cyclic algebras and the crossed products. The quaternion algebras of Chapter 13 are the cyclic algebras of degree 2, and every central simple algebra over a number field is a cyclic algebra. It is a book for graduate students.
 
 ## Alongside this book
 

@@ -47,7 +47,7 @@ A walk on $\{0, 1, \dots, N\}$ moves from 0 to 1 with probability 1, and from $0
 :::
 
 ::: exercise exr:markov-period-gcd {level=2}
-A state $i$ lies on two cycles of the transition graph, of lengths 3 and 5, and the chain has no other ways to return to $i$ except by going round these cycles in some order. Find the period of $i$. Find the set $R(i)$, and the smallest $N$ with $n \in R(i)$ for each $n \ge N$. Compare with the bound $q^2$ of @exr:markov-large-returns.
+A state $i$ lies on two cycles of the transition graph, of lengths 3 and 5. The chain has no other ways to return to $i$ except by going round these cycles in some order. Find the period of $i$. Find the set $R(i)$, and the smallest $N$ with $n \in R(i)$ for each $n \ge N$. Compare with the bound $q^2$ of @exr:markov-large-returns.
 :::
 
 ::: exercise exr:markov-biased-walk {level=2}

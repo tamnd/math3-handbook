@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/04-cut-elimination/exercises.md
-source_hash: "43c29305"
+source_hash: "eff46002"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Trong chứng minh của @lem:cutel-cut, hãy viết đầy đủ các trường
 :::
 
 ::: exercise exr:cutel-gentzen1935 {level=4 source=gentzen1935}
-LJ của Gentzen có phép co là một quy tắc. Ông không chứng minh trực tiếp tính chấp nhận được của phép cắt, mà của một quy tắc ông gọi là *phép trộn* (mix): từ $\Gamma \Rightarrow D$ và $\Delta \Rightarrow C$, trong đó $D$ xuất hiện trong $\Delta$, phép trộn cho $\Gamma, \Delta^* \Rightarrow C$, trong đó $\Delta^*$ là $\Delta$ với mọi bản sao của $D$ bị bỏ đi.
+LJ của Gentzen có phép co là một quy tắc. Ông không chứng minh trực tiếp tính chấp nhận được của phép cắt, mà của một quy tắc ông gọi là *phép trộn* (mix). Từ $\Gamma \Rightarrow D$ và $\Delta \Rightarrow C$, trong đó $D$ xuất hiện trong $\Delta$, phép trộn cho $\Gamma, \Delta^* \Rightarrow C$, trong đó $\Delta^*$ là $\Delta$ với mọi bản sao của $D$ bị bỏ đi.
 
 1. Trong một phép tính có phép co là một quy tắc, cho tiền đề phải của một phép cắt kết thúc bằng một phép co hai bản sao của $D$. Đẩy phép cắt lên trên phép co, và chứng minh rằng độ đo của @lem:cutel-cut không giảm.
 2. Chứng minh rằng phép trộn không gặp vấn đề như vậy: một phép trộn có tiền đề phải kết thúc bằng một phép co của $D$ trở thành một phép trộn với tiền đề phải thấp hơn.

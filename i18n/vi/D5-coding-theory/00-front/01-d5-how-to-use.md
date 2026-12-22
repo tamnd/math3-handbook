@@ -16,12 +16,12 @@ Mười ba chương của cuốn sách này trong bốn phần, với tên ngắ
 
 Kênh truyền nào cũng gây lỗi. Tín hiệu vô tuyến từ một tàu thăm dò không gian thì yếu, một chiếc đĩa có vết xước, và một mã in trên giấy có vết nhòe. Cách chữa là gửi nhiều ký hiệu hơn mức thông điệp cần, theo một khuôn mẫu mà người nhận biết. Tập các khuôn mẫu được phép là một mã. Có ba yêu cầu kéo về ba phía khác nhau: một mã phải lãng phí ít ký hiệu, phải sửa được nhiều lỗi, và việc sửa phải nhanh.
 
-Năm 1948, Shannon chứng minh rằng mọi kênh có nhiễu đều có mã tốt, nhưng chứng minh của ông chọn mã một cách ngẫu nhiên. Vào khoảng cùng thời gian đó, Hamming và Golay viết ra những mã tốt đầu tiên. Từ đó đến nay, các công cụ tốt nhất đến từ đại số: không gian con của $\mathbb{F}_q^n$, iđêan trong vành đa thức và nghiệm trong trường hữu hạn. Cuốn sách kết thúc bằng thuật toán của Guruswami và Sudan (1999). Thuật toán này giải mã một mã Reed-Solomon có tốc độ $R$ trong thời gian đa thức khi tỉ lệ lỗi gần tới $1 - \sqrt{R}$. Giới hạn thông thường, một nửa khoảng cách nhỏ nhất, là một tỉ lệ khoảng $(1 - R)/2$. Với $R = 1/4$, các tỉ lệ này là 0.5 và 0.375.
+Năm 1948, Shannon chứng minh rằng mọi kênh có nhiễu đều có mã tốt, nhưng chứng minh của ông chọn mã một cách ngẫu nhiên. Vào khoảng cùng thời gian đó, Hamming và Golay viết ra những mã tốt đầu tiên. Từ đó đến nay, các công cụ tốt nhất đến từ đại số: không gian con của $\mathbb{F}_q^n$, iđêan trong vành đa thức và nghiệm trong trường hữu hạn. Cuốn sách kết thúc bằng thuật toán của Guruswami và Sudan (1999). Thuật toán này giải mã một mã Reed-Solomon có tốc độ $R$ trong thời gian đa thức khi tỉ lệ lỗi gần tới $1 - \sqrt{R}$. Giới hạn thông thường, một nửa khoảng cách tối thiểu, là một tỉ lệ khoảng $(1 - R)/2$. Với $R = 1/4$, các tỉ lệ này là 0.5 và 0.375.
 
 Học xong cuốn sách, bạn có thể:
 
-- tính độ dài, số chiều và khoảng cách nhỏ nhất của một mã tuyến tính từ một ma trận sinh hoặc một ma trận kiểm tra, và giải mã nó bằng hội chứng;
-- dựng các mã Hamming, Golay, Reed-Solomon, BCH và Reed-Muller, và chứng minh khoảng cách nhỏ nhất của chúng;
+- tính độ dài, số chiều và khoảng cách tối thiểu của một mã tuyến tính từ một ma trận sinh hoặc một ma trận kiểm tra, và giải mã nó bằng hội chứng;
+- dựng các mã Hamming, Golay, Reed-Solomon, BCH và Reed-Muller, và chứng minh khoảng cách tối thiểu của chúng;
 - chứng minh các chặn Singleton, Hamming, Plotkin và Gilbert-Varshamov, và đặt một họ mã lên mặt phẳng của tốc độ và khoảng cách tương đối;
 - xem một mã cyclic là một iđêan của $\mathbb{F}_q[x]/(x^n - 1)$, và đọc một chặn cho khoảng cách của nó từ các nghiệm của nó;
 - giải mã một mã Reed-Solomon tới một nửa khoảng cách bằng các thuật toán của Berlekamp và Welch, của Peterson, Gorenstein và Zierler, của Sugiyama, và của Berlekamp và Massey;
@@ -62,7 +62,7 @@ Lean là một chương trình máy tính kiểm tra từng bước của một 
 
 ## Cách đọc
 
-Hãy đọc mỗi chứng minh với một cây bút chì. Trước khi đọc một chứng minh, hãy lấy một mã nhỏ và viết ra các từ của nó. Rồi hỏi điều gì quyết định câu hỏi: một phép đếm hình cầu, một hạng, một nghiệm của đa thức hay một tổng các đặc trưng. Sau khi đọc một chứng minh, hãy gấp sách lại và viết lại chứng minh bằng lời của chính bạn.
+Hãy đọc mỗi chứng minh với một cây bút chì. Trước khi đọc một chứng minh, hãy lấy một mã nhỏ và viết ra các từ của nó. Rồi hỏi điều gì quyết định câu hỏi: một phép đếm quả cầu, một hạng, một nghiệm của đa thức hay một tổng các đặc trưng. Sau khi đọc một chứng minh, hãy gấp sách lại và viết lại chứng minh bằng lời của chính bạn.
 
 Cuốn sách giữ ba quy tắc.
 
@@ -70,7 +70,7 @@ Cuốn sách giữ ba quy tắc.
 - Mỗi bộ giải mã là một chương trình. Nó gửi các từ ngẫu nhiên qua một kênh, giải mã chúng, và in số lần thất bại bên cạnh chặn của định lý. Hạt giống được cố định, và văn bản cho biết hạt giống và số lần thử.
 - Mỗi chương có tám hình, và Chương 13 có mười. Một chương trình vẽ mỗi hình, và một gói Go trong `examples/D5` tính các số của chương, nên bạn có thể tính lại chúng.
 
-Bạn có thể kiểm tra một số con số của cuốn sách ngay bây giờ. Mã Hamming độ dài 7 có 16 từ: 1 từ trọng số 0, 7 từ trọng số 3, 7 từ trọng số 4 và 1 từ trọng số 7. Mã Golay nhị phân có $2^{12}$ từ độ dài 23, và các hình cầu bán kính 3 quanh chúng lấp đầy không gian mà không chồng lên nhau. Quả thật $2^{12}(1 + 23 + 253 + 1771) = 2^{23}$. Lấy một mã Reed-Solomon độ dài 32 và số chiều 4 trên $\mathbb{F}_{32}$. Giải mã duy nhất sửa được 14 lỗi, thuật toán Sudan 19 lỗi, và thuật toán Guruswami-Sudan 22 lỗi.
+Bạn có thể kiểm tra một số con số của cuốn sách ngay bây giờ. Mã Hamming độ dài 7 có 16 từ: 1 từ trọng số 0, 7 từ trọng số 3, 7 từ trọng số 4 và 1 từ trọng số 7. Mã Golay nhị phân có $2^{12}$ từ độ dài 23, và các quả cầu bán kính 3 quanh chúng lấp đầy không gian mà không chồng lên nhau. Quả thật $2^{12}(1 + 23 + 253 + 1771) = 2^{23}$. Lấy một mã Reed-Solomon độ dài 32 và số chiều 4 trên $\mathbb{F}_{32}$. Giải mã duy nhất sửa được 14 lỗi, thuật toán Sudan 19 lỗi, và thuật toán Guruswami-Sudan 22 lỗi.
 
 Hãy chạy chương trình của một chương sau khi bạn đã giải mã một từ bằng tay. Rồi thêm một lỗi quá mức định lý cho phép, và xem bộ giải mã trả lời gì.
 
@@ -78,7 +78,7 @@ Hãy chạy chương trình của một chương sau khi bạn đã giải mã m
 
 $\mathbb{F}_q$ là trường có $q$ phần tử, và $\mathbb{F}_q^n$ là không gian các từ độ dài $n$ trên trường đó. Trọng số $\operatorname{wt}(x)$ của một từ $x$ là số vị trí khác không của nó. Khoảng cách $d(x, y)$ của hai từ là số vị trí mà chúng khác nhau. $V_q(n, r)$ là số từ ở khoảng cách nhiều nhất $r$ tính từ một từ cố định.
 
-Một mã $(n, M, d)_q$ có $M$ từ độ dài $n$ trên một bảng chữ cái có $q$ ký hiệu, và $d$ là khoảng cách nhỏ nhất giữa hai từ của nó. Một mã $[n, k, d]_q$ là tuyến tính: một không gian con của $\mathbb{F}_q^n$ có số chiều $k$ với khoảng cách nhỏ nhất $d$. Chỉ số $q$ được bỏ đi khi $q = 2$, và $d$ được bỏ đi khi không cần đến. $R$ là tốc độ của một mã, bằng $k/n$ với một mã tuyến tính, và $\delta = d/n$ là khoảng cách tương đối của nó. $A_q(n, d)$ là số từ lớn nhất của một mã có độ dài $n$ và khoảng cách nhỏ nhất $d$. $C^\perp$ là mã đối ngẫu của $C$. $h$ và $h_q$ là các hàm entropy nhị phân và $q$-phân, và $\log_2$ là lôgarit cơ số 2.
+Một mã $(n, M, d)_q$ có $M$ từ độ dài $n$ trên một bảng chữ cái có $q$ ký hiệu, và $d$ là khoảng cách nhỏ nhất giữa hai từ của nó. Một mã $[n, k, d]_q$ là tuyến tính: một không gian con của $\mathbb{F}_q^n$ có số chiều $k$ với khoảng cách tối thiểu $d$. Chỉ số $q$ được bỏ đi khi $q = 2$, và $d$ được bỏ đi khi không cần đến. $R$ là tốc độ của một mã, bằng $k/n$ với một mã tuyến tính, và $\delta = d/n$ là khoảng cách tương đối của nó. $A_q(n, d)$ là số từ lớn nhất của một mã có độ dài $n$ và khoảng cách tối thiểu $d$. $C^\perp$ là mã đối ngẫu của $C$. $h$ và $h_q$ là các hàm entropy nhị phân và $q$-phân, và $\log_2$ là lôgarit cơ số 2.
 
 $R_n$ là vành $\mathbb{F}_q[x]/(x^n - 1)$, và chỉ số phân biệt nó với tốc độ $R$. $\operatorname{RS}_q[n, k]$ là một mã Reed-Solomon và $\operatorname{RM}(r, m)$ là một mã Reed-Muller. $W_C(x, y)$ là đa thức đếm trọng số của $C$, và $K_k$ là một đa thức Krawtchouk. $S(t, k, v)$ là một hệ Steiner, và $J_q(\delta)$ là bán kính Johnson của Chương 13.
 
@@ -86,7 +86,7 @@ Một tham chiếu như “A5, Mệnh đề 5.3” chỉ đến một kết qu�
 
 ## Bốn phần
 
-Phần I, Chương 1 đến 4, nói về mã và các giới hạn của chúng. Chương 1 định nghĩa mã, khoảng cách và kênh có nhiễu, và chứng minh định lý Shannon cho kênh đối xứng nhị phân. Chương 2 biến một mã thành một không gian con, cho bởi một ma trận sinh hoặc một ma trận kiểm tra, và giải mã nó bằng hội chứng. Chương 3 dựng các mã Hamming và Golay, có các hình cầu lấp đầy không gian mà không chồng lên nhau. Chương 4 chứng minh các chặn mà mọi mã đều tuân theo, và chặn Gilbert-Varshamov mà các mã tốt đạt tới.
+Phần I, Chương 1 đến 4, nói về mã và các giới hạn của chúng. Chương 1 định nghĩa mã, khoảng cách và kênh có nhiễu, và chứng minh định lý Shannon cho kênh đối xứng nhị phân. Chương 2 biến một mã thành một không gian con, cho bởi một ma trận sinh hoặc một ma trận kiểm tra, và giải mã nó bằng hội chứng. Chương 3 dựng các mã Hamming và Golay, có các quả cầu lấp đầy không gian mà không chồng lên nhau. Chương 4 chứng minh các chặn mà mọi mã đều tuân theo, và chặn Gilbert-Varshamov mà các mã tốt đạt tới.
 
 Phần II, Chương 5 đến 9, dựng mã từ đại số. Chương 5 chuẩn bị số học của trường hữu hạn và gói Go cho nó. Chương 6 chỉ ra rằng các mã cyclic là các iđêan. Chương 7 dựng các mã Reed-Solomon và BCH từ các giá trị và các nghiệm của đa thức. Chương 8 giải mã các mã Reed-Solomon tới một nửa khoảng cách bằng bốn thuật toán, và bắt đầu với thuật toán của Berlekamp và Welch. Chương 9 dùng đa thức nhiều biến cho các mã Reed-Muller, và giải mã chúng bằng bỏ phiếu.
 

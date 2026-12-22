@@ -69,7 +69,7 @@ $$ d_{TV}(\mu P^n, \pi) \le (1 - \varepsilon)^t \le \frac{1}{1 - \varepsilon} \b
 which is the claim with $C = \frac{1}{1 - \varepsilon}$ and $\alpha = (1 - \varepsilon)^{1/m}$. The constants $m$ and $\varepsilon$ of the lemma hold for each start of the pair chain, so $C$ and $\alpha$ do not depend on $\mu$. For $\mu$ the point mass at $i$, $|P^n(i, j) - \pi(j)| \le d_{TV}(\mu P^n, \pi) \to 0$.
 :::
 
-The proof gives more than convergence: $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ for any two starts. @exr:markov-coupling-glue builds the coupling of the lemma behind this inequality: a chain that follows $Y$ until the time $T$ and $X$ after it is again a chain from $\nu$, and it differs from $X_n$ only when $T > n$.
+The proof gives more than convergence: $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ for any two starts. @exr:markov-coupling-glue builds the coupling of the lemma behind this inequality. A chain that follows $Y$ until the time $T$ and $X$ after it is again a chain from $\nu$, and it differs from $X_n$ only when $T > n$.
 
 The function `CouplingTime` of the Go package runs the two copies until they meet.
 

@@ -1,7 +1,7 @@
 ---
 title: Khối đa diện và lưới tam giác
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/07-ggb-discrete.md
-source_hash: "751f99d9"
+source_hash: "1f8aef88"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Một mặt có $n_f$ cạnh là một đa giác lồi, nên các góc của nó
 
 Định lý này cổ hơn công thức Euler: nó nằm trong một bản thảo của Descartes từ khoảng năm 1630 [@federico1982]. @exr:ggb-euler-from-descartes chạy chứng minh theo chiều ngược lại: một chứng minh trực tiếp của định lý Descartes cho một chứng minh của công thức Euler.
 
-Các khuyết góc không nhất thiết dương. Một khối đa diện không lồi có thể có một góc tại đó các mặt có tổng góc lớn hơn $2\pi$, một góc yên ngựa với khuyết góc âm, như các góc ở mặt trong của lỗ của một khung tranh. Mỗi góc lồi của một khối đa diện lồi có khuyết góc dương, vì các góc của các mặt tại một góc lồi cộng lại nhỏ hơn $2\pi$.
+Các khuyết góc không nhất thiết dương. Một khối đa diện không lồi có thể có một góc tại đó các mặt có tổng góc lớn hơn $2\pi$. Đó là một góc yên ngựa với khuyết góc âm, như các góc ở mặt trong của lỗ của một khung tranh. Mỗi góc lồi của một khối đa diện lồi có khuyết góc dương, vì các góc của các mặt tại một góc lồi cộng lại nhỏ hơn $2\pi$.
 
 ## Định lý Gauss-Bonnet rời rạc
 

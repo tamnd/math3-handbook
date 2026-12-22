@@ -2,7 +2,7 @@
 title: Hitting times and returns
 ---
 
-Throughout the chapter $S$ is a countable set and $P$ is a transition matrix on $S$. P3 built the canonical chain on the space $S^{\mathbb{N}}$ of paths, with the coordinates $X_n$, the laws $\mathbb{P}_x$ of the chain from $x$, and the shifts $\theta_n$ (P3, @def:mkv-canonical). Its existence is the theorem of Ionescu Tulcea (P3, @thm:mkv-ionescu-tulcea), and Chapter 1, Section 1.7 proves it again for general state spaces. For a law $\mu$ on $S$ we write $\mathbb{P}_\mu = \sum_x \mu(x) \, \mathbb{P}_x$, and $\mathcal{F}_n$ is the $\sigma$-algebra of $X_0, \ldots, X_n$.
+Throughout the chapter $S$ is a countable set and $P$ is a transition matrix on $S$. P3 built the canonical chain on the space $S^{\mathbb{N}}$ of paths, with the coordinates $X_n$, the laws $\mathbb{P}_x$ of the chain from $x$, and the shifts $\theta_n$ (P3, @def:mkv-canonical). Its existence is the theorem of Ionescu Tulcea (P3, @thm:mkv-ionescu-tulcea). @thm:kext-ionescu-tulcea proves it again for Polish state spaces, and a countable set with the discrete topology is one. For a law $\mu$ on $S$ we write $\mathbb{P}_\mu = \sum_x \mu(x) \, \mathbb{P}_x$, and $\mathcal{F}_n$ is the $\sigma$-algebra of $X_0, \ldots, X_n$.
 
 ## Hitting and return times
 

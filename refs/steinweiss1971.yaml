@@ -1,0 +1,11 @@
+key: steinweiss1971
+type: book
+authors: [Elias M. Stein, Guido Weiss]
+title: Introduction to Fourier Analysis on Euclidean Spaces
+series: Princeton Mathematical Series 32
+publisher: Princeton University Press
+address: Princeton
+year: 1971
+isbn: 0-691-08078-X
+open: false
+note: Chapter I treats the Fourier transform on L^1 and L^2 of R^n. Chapter IV studies how the transform acts on radial functions and on spherical harmonics, and writes the transform of a radial function with Bessel functions.

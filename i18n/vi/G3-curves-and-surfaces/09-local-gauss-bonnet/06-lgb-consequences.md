@@ -1,7 +1,7 @@
 ---
 title: Hệ quả
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/06-lgb-consequences.md
-source_hash: "8a710f65"
+source_hash: "7057c9ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ $$ K(\mathbf{p}) = \lim_{n \to \infty} \frac{\Delta_n}{A(R_n)} . $$ {#eq:lgb-sma
 Cho $m_n$ và $M_n$ là giá trị nhỏ nhất và lớn nhất của $K$ trên $R_n$, một tập compact. Khi đó $m_n A(R_n) \le \iint_{R_n} K\,dA \le M_n A(R_n)$, và $m_n$ và $M_n$ dần tới $K(\mathbf{p})$, vì $K$ liên tục. Các diện tích dần tới $0$, vì các miền nằm trong những mảnh ngày càng nhỏ của một bản đồ quanh $\mathbf{p}$. Vậy với $n$ lớn tích phân nằm trong $(-\pi, \pi)$. Theo @thm:lgb-holonomy nó sai khác $\Delta_n$ một bội của $2\pi$, và cả hai đều nằm trong $(-\pi, \pi]$, nên chúng bằng nhau. Khi đó $m_n \le \Delta_n/A(R_n) \le M_n$, và giới hạn được suy ra.
 :::
 
-Phép chuyển song song chỉ phụ thuộc vào dạng cơ bản thứ nhất, nên đây là thêm một chứng minh rằng $K$ là nội tại. Đây cũng là cách độ cong được định nghĩa trong số chiều cao hơn: trong hình học Riemann (G8) độ cong tại một điểm là góc quay của phép chuyển song song quanh các vòng nhỏ, trên một đơn vị diện tích, ứng với mỗi mặt phẳng các hướng.
+Phép chuyển song song chỉ phụ thuộc vào dạng cơ bản thứ nhất, nên đây là thêm một chứng minh rằng $K$ là nội tại. Đây cũng là cách độ cong được định nghĩa trong số chiều cao hơn. Trong hình học Riemann (G8) độ cong tại một điểm là góc quay của phép chuyển song song quanh các vòng nhỏ, trên một đơn vị diện tích, ứng với mỗi mặt phẳng các hướng.
 
 @fig:lgb-small-loop cho thấy giới hạn trên mặt xuyến của @sec:lgb-holonomy. Với các đường tròn bán kính $\rho$ quanh ba điểm trong mặt phẳng $(u, v)$, chương trình tìm góc quay của một trường song song quanh ảnh của đường tròn và chia nó cho diện tích. Ở đây $E = (2 + \cos v)^2$, $F = 0$ và $G = 1$, nên @eq:lgb-ab cho $a = \sin v$ và $b = 0$. Theo @eq:lgb-frame-derivative một trường song song có $\psi' = -u'\sin v$, và chương trình giải phương trình này quanh đường tròn. Các giá trị khớp với các giá trị của @alg:lgb-holonomy. Khi $\rho \to 0$ các thương dần tới các giá trị $K = \cos v/(2 + \cos v)$ tại ba tâm. Trên mặt cầu đơn vị thương bằng $1$ với mọi chỏm cầu, ngay lập tức, vì ở đó $\iint K\,dA$ là diện tích.
 

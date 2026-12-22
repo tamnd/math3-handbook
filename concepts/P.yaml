@@ -2963,3 +2963,68 @@
     vi: [định lý ergodic cho xích]
   home: P4/02-countable-chains/06-cmc-ergodic
   prerequisites: [chain-excursion, kolmogorov-strong-law, positive-recurrent-state]
+- id: stochastic-process
+  term:
+    en: stochastic process
+    vi: quá trình ngẫu nhiên
+  forms:
+    en: [stochastic processes, random process]
+    vi: [các quá trình ngẫu nhiên]
+  home: P4/01-kolmogorov-extension/02-kext-processes
+  prerequisites: [random-element, probability-space]
+- id: sample-path
+  term:
+    en: sample path
+    vi: quỹ đạo mẫu
+  forms:
+    en: [sample paths]
+    vi: [các quỹ đạo mẫu]
+  home: P4/01-kolmogorov-extension/02-kext-processes
+  prerequisites: [stochastic-process]
+- id: finite-dimensional-distributions
+  term:
+    en: finite-dimensional distributions
+    vi: các phân phối hữu hạn chiều
+  forms:
+    en: [finite-dimensional distribution, finite-dimensional laws]
+    vi: [phân phối hữu hạn chiều]
+  home: P4/01-kolmogorov-extension/02-kext-processes
+  prerequisites: [stochastic-process, random-element]
+- id: cylinder-sigma-algebra
+  term:
+    en: cylinder σ-algebra
+    vi: σ-đại số trụ
+  forms:
+    en: [cylinder σ-algebras, measurable cylinder, measurable cylinders]
+    vi: [trụ đo được]
+  home: P4/01-kolmogorov-extension/02-kext-processes
+  prerequisites: [product-sigma-algebra]
+- id: projective-measure-family
+  term:
+    en: projective family of measures
+    vi: họ độ đo xạ ảnh
+  forms:
+    en: [projective families of measures, consistent family of measures]
+    vi: [các họ độ đo xạ ảnh, họ độ đo tương thích]
+  home: P4/01-kolmogorov-extension/03-kext-projective
+  prerequisites: [finite-dimensional-distributions, product-sigma-algebra]
+  mathlib: MeasureTheory.IsProjectiveMeasureFamily
+- id: kolmogorov-extension-theorem
+  term:
+    en: Kolmogorov extension theorem
+    vi: định lý mở rộng Kolmogorov
+  forms:
+    en: [Kolmogorov's extension theorem, Daniell-Kolmogorov theorem]
+    vi: [định lý Daniell-Kolmogorov]
+  home: P4/01-kolmogorov-extension/04-kext-extension
+  prerequisites: [projective-measure-family, polish-space, premeasure]
+  mathlib: MeasureTheory.projectiveLimit
+- id: canonical-process
+  term:
+    en: canonical process
+    vi: quá trình chính tắc
+  forms:
+    en: [canonical processes, coordinate process]
+    vi: [các quá trình chính tắc, quá trình tọa độ]
+  home: P4/01-kolmogorov-extension/05-kext-canonical
+  prerequisites: [kolmogorov-extension-theorem, stochastic-process]

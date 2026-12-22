@@ -1,7 +1,7 @@
 ---
 title: Môđun trên một vành
 source: content/A6-modules/01-modules-over-rings/index.md
-source_hash: "37deaca8"
+source_hash: "a542c2af"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,4 +27,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ A4, bạn cần [[ring|vành]], [[ideal|iđêan]] và tâm của một vành (Chương 1), iđêan tối đại (Chương 2), và toàn bộ Chương 8 về [[module|môđun]] trên một vành giao hoán: [[submodule|môđun con]], [[quotient-module|môđun thương]], [[module-homomorphism|đồng cấu]], [[module-direct-sum|tổng trực tiếp]] và [[free-module|môđun tự do]]. Từ A4, Chương 10, hoặc A2, Chương 7, bạn cần môđun $V_A$ của một ma trận. Từ A3, bạn cần nhóm và tác động của nhóm (Chương 4). Từ A1, bạn cần ma trận, hạng và bổ đề trao đổi.
+Từ A4, bạn cần [[ring|vành]], [[ideal|iđêan]] và tâm của một vành (Chương 1), và iđêan tối đại (Chương 2). Bạn cũng cần toàn bộ Chương 8 về [[module|môđun]] trên một vành giao hoán: [[submodule|môđun con]], [[quotient-module|môđun thương]], [[module-homomorphism|đồng cấu]], [[module-direct-sum|tổng trực tiếp]] và [[free-module|môđun tự do]]. Từ A4, Chương 10, hoặc A2, Chương 7, bạn cần môđun $V_A$ của một ma trận. Từ A3, bạn cần nhóm và tác động của nhóm (Chương 4). Từ A1, bạn cần ma trận, hạng và bổ đề trao đổi.

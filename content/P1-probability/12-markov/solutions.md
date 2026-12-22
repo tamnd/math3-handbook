@@ -85,7 +85,7 @@ Given $Y_0 = a$ and $Y_1 = a$, the chain had $X_0 = 1$ and $X_1 = 2$, since $2 \
 ::: solution exr:markov-patterns
 1. Let the state be 0 (no progress) or 1 (the last toss was a head). A head from 0 moves to 1. From 1 a head keeps the state 1, and a tail ends the wait. So $k_0 = 1 + \frac12 k_1 + \frac12 k_0$ and $k_1 = 1 + \frac12 k_1$. Then $k_1 = 2$ and $k_0 = 2 + k_1 = 4$.
 2. The equations of @chk:markov-hitting give $k_0 = 2 + k_1$, $k_1 = \frac32 + \frac34 k_0$, so $k_0 = \frac72 + \frac34 k_0$ and $k_0 = 14$.
-3. Each pattern occurs at a given pair of times with probability $\frac14$, so in the long run each occurs once in 4 pairs on average. Occurrences of HH can overlap: the tosses HHH hold two of them. So HH comes in clumps, and the gaps between the clumps are longer than 4 on average. Occurrences of HT cannot overlap. In the chain, a failure of HT at the state 1 is a head, which keeps the walk at 1, while a failure of HH at the state 1 is a tail, which sends it back to 0.
+3. Each pattern occurs at a given pair of times with probability $\frac14$, so in the long run each occurs once in 4 pairs on average. Occurrences of HH can overlap: the tosses HHH hold two of them. So HH comes in clumps, and the gaps between the clumps are longer than 4 on average. Occurrences of HT cannot overlap. In the chain, a failure of HT at the state 1 is a head, which keeps the walk at 1. A failure of HH at the state 1 is a tail, which sends it back to 0.
 :::
 
 ::: solution exr:markov-reflecting-walk

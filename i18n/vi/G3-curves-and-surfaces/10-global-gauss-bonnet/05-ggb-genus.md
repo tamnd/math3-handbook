@@ -1,7 +1,7 @@
 ---
 title: Giống và sự phân loại các mặt
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/05-ggb-genus.md
-source_hash: "7bb35663"
+source_hash: "a288b59f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \chi(R) = \chi(R_1) + \chi(R_2) . $$ {#eq:ggb-gluing}
 :::
 
 ::: proof
-Gần một đường cong chung $C$, miền $R_1$ nằm ở một phía của $C$ và $R_2$ ở phía kia, nên $C$ nằm bên trong $R$, và các đường cong biên của $R$ là các đường cong biên còn lại của $R_1$ và của $R_2$. Vậy $R$ là một miền chính quy. Cộng @eq:ggb-gauss-bonnet-region cho $R_1$ và cho $R_2$. Mỗi miền nằm bên trái biên định hướng dương của nó, nên hai miền chạy qua $C$ theo hai hướng ngược nhau, và các tích phân của $\kappa_g$ dọc theo $C$ triệt tiêu nhau, như trong chứng minh của @thm:ggb-gauss-bonnet-region. Một đường cong trơn không có góc ngoài nào khác $0$. Các tích phân của $K$ trên $R_1$ và $R_2$ cộng lại bằng tích phân trên $R$, vì $C$ có diện tích $0$. Phần còn lại là @eq:ggb-gauss-bonnet-region cho $R$, với $2\pi(\chi(R_1) + \chi(R_2))$ ở vế phải. Theo @thm:ggb-chi-invariant, đại lượng này bằng $2\pi\chi(R)$.
+Gần một đường cong chung $C$, miền $R_1$ nằm ở một phía của $C$ và $R_2$ ở phía kia. Vậy $C$ nằm bên trong $R$, và các đường cong biên của $R$ là các đường cong biên còn lại của $R_1$ và của $R_2$. Vậy $R$ là một miền chính quy. Cộng @eq:ggb-gauss-bonnet-region cho $R_1$ và cho $R_2$. Mỗi miền nằm bên trái biên định hướng dương của nó, nên hai miền chạy qua $C$ theo hai hướng ngược nhau. Vậy các tích phân của $\kappa_g$ dọc theo $C$ triệt tiêu nhau, như trong chứng minh của @thm:ggb-gauss-bonnet-region. Một đường cong trơn không có góc ngoài nào khác $0$. Các tích phân của $K$ trên $R_1$ và $R_2$ cộng lại bằng tích phân trên $R$, vì $C$ có diện tích $0$. Phần còn lại là @eq:ggb-gauss-bonnet-region cho $R$, với $2\pi(\chi(R_1) + \chi(R_2))$ ở vế phải. Theo @thm:ggb-chi-invariant, đại lượng này bằng $2\pi\chi(R)$.
 :::
 
 Chẳng hạn, mặt cầu đơn vị là một dải giữa hai vĩ tuyến được dán với hai chỏm. Bổ đề cho $2 = \chi(\text{band}) + 1 + 1$, nên một dải có $\chi = 0$, như ta đã tìm thấy trong @ex:ggb-region-worked. Tương tự, cho $P_k$ là mặt cầu đơn vị bỏ đi phần trong của $k$ chỏm rời nhau. Khi đó $S^2$ là $P_k$ được dán với $k$ chỏm, nên
@@ -27,7 +27,7 @@ $$ \chi(P_k) = 2 - k . $$ {#eq:ggb-holes}
 ## Quai và giống
 
 ::: definition def:ggb-genus (Quai và giống)
-Cho $S$ là một mặt compact liên thông. Một **quai** của $S$ là một miền chính quy $H \subseteq S$ có hai đường cong biên trơn, sao cho một vi phôi từ một lân cận của $H$ lên một lân cận của dải $Z = \{ x^2 + y^2 = 1, \ 0 \le z \le 1 \}$ của mặt trụ ánh xạ $H$ lên $Z$. Mặt $S$ có **giống** $g$ nếu nó chứa $g$ quai rời nhau $H_1, \dots, H_g$ sao cho $S$ bỏ đi phần trong của các quai vi phôi, theo cùng nghĩa đó, với mặt cầu có $2g$ lỗ $P_{2g}$.
+Cho $S$ là một mặt compact liên thông. Một **quai** của $S$ là một miền chính quy $H \subseteq S$ có hai đường cong biên trơn và có tính chất sau. Một vi phôi từ một lân cận của $H$ lên một lân cận của dải $Z = \{ x^2 + y^2 = 1, \ 0 \le z \le 1 \}$ của mặt trụ ánh xạ $H$ lên $Z$. Mặt $S$ có **giống** $g$ nếu nó chứa $g$ quai rời nhau $H_1, \dots, H_g$ có tính chất sau. Khi bỏ đi phần trong của các quai, $S$ vi phôi, theo cùng nghĩa đó, với mặt cầu có $2g$ lỗ $P_{2g}$.
 :::
 
 Mặt cầu có giống $0$, không có quai nào. Mặt xuyến tròn xoay có giống $1$: nửa trong $\cos v \le 0$ của nó là một quai, và nửa ngoài $\cos v \ge 0$ của nó là một dải, vi phôi với $P_2$. Một hình lập phương bị khoan một lỗ vuông xuyên qua, với các cạnh được bo tròn, có giống $1$.

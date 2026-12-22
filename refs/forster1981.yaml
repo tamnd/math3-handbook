@@ -1,0 +1,12 @@
+key: forster1981
+type: book
+authors: [Otto Forster]
+title: Lectures on Riemann Surfaces
+publisher: Springer-Verlag
+address: New York
+series: Graduate Texts in Mathematics 81
+year: 1981
+isbn: 978-0-387-90617-1
+doi: 10.1007/978-1-4612-5961-9
+open: false
+note: Translated from the German by Bruce Gilligan. Builds Riemann surfaces as coverings of the plane and from analytic continuation, and proves the Riemann-Roch theorem by sheaf cohomology and the finiteness theorem.
