@@ -16,7 +16,7 @@ Let $R(\omega) = \sum_{k=-M}^{M} r_k e^{-ik\omega}$ be a [[trigonometric-polynom
 (c) If all $r_k$ are real, the $H$ of (b) can be chosen with real taps, and then it is unique up to the sign.
 :::
 
-If the coefficient $r_M$ vanishes, let $M$ be the largest index with $r_M \ne 0$. For $R = 0$ the factor is $H = 0$.
+To apply the **Fejér-Riesz theorem** when $r_M = 0$, let $M$ be the largest index with $r_M \ne 0$. For $R = 0$ the factor is $H = 0$.
 
 ::: proof
 We look at $R$ as a polynomial in $z = e^{i\omega}$, show that its zeros come in pairs, and give one zero of each pair to $H$.
@@ -73,7 +73,7 @@ For $n = M$ both sides are the mean of the squared gain. The rest follows from o
 $$ \sum_{k=0}^{n} |h_k|^2 - \sum_{k=0}^{n} |\tilde h_k|^2 = (1 - |\zeta|^2)\, |f_n|^2 \ge 0 , $$ {#eq:ztrf-energy-step}
 where $f_n$ are the taps of $F$. The other zeros may lie anywhere.
 
-Now let $G$ be a filter with the same gain. Write $G(z) = z^{-l} G_1(z)$, where $G_1$ has a first tap that is not $0$. The factor $z^{-l}$ only lowers the partial sums, so we may take $G = G_1$. By the uniqueness part of @thm:ztrf-fejer-riesz the zeros of $G$ are those of $H$, with some zeros inside the disc replaced by their mirror images, and the constant $c$ has the same modulus after the replacement. So $G$ comes from $H$ by finitely many steps @eq:ztrf-energy-step.
+Now let $G$ be a filter with the same gain. Write $G(z) = z^{-l} G_1(z)$, where $G_1$ has a first tap that is not $0$. The factor $z^{-l}$ only lowers the partial sums, so we may take $G = G_1$. By the uniqueness part of @thm:ztrf-fejer-riesz the zeros of $G$ are those of $H$, with some zeros inside the disc replaced by their mirror images. The constant $c$ has the same modulus. So $G$ comes from $H$ by finitely many steps @eq:ztrf-energy-step.
 :::
 
 For $5 + 4\cos\omega$ the partial sums are $4, 5$ for $(2, 1)$ and $1, 5$ for $(1, 2)$. In @fig:ztrf-factor the taps $(1, -1.3, 1.04, -0.32)$ hold $69$ percent of the energy in the first two. When all zeros are mirrored, the taps come in the opposite order, and the first two hold $31$ percent. The delay grows with each mirrored zero, because of the all-pass factor of @prop:ztrf-all-pass[(c)], and this explains the name.

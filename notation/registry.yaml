@@ -2119,6 +2119,8 @@ symbols:
         meaning: the form omega + dH wedge dt on the product of the time line and a phase space
       - scope: D5/08-berlekamp-welch
         meaning: 'the error evaluator polynomial'
+      - scope: C6/05-z-transform
+        meaning: 'the frequency in continuous time'
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -2895,6 +2897,8 @@ symbols:
         scope: N7
       - meaning: the number of integer points of x^2 + 2y^2 + 32z^2 = m, Tunnell's second count, as B(m)
         scope: T4/11-congruent-numbers
+      - scope: C6/05-z-transform
+        meaning: 'the numerator of the transfer function H, as B(z)'
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
@@ -3012,6 +3016,8 @@ symbols:
         meaning: the Hilbert class polynomial of D
       - scope: N8
         meaning: the heat kernel on the circle H_t(theta), the sum over n of e^{-n^2 t} e^{in theta}
+      - scope: C6/05-z-transform
+        meaning: 'the all-pass filter with the pole p, as H_p(z)'
   - latex: '\partial^{.}'
     meaning: the partial derivative of the multi-index alpha
     concept: multi-index
@@ -4027,6 +4033,8 @@ symbols:
         meaning: the Ackermann-Péter function, A(0, n) = n + 1, A(m + 1, 0) = A(m, 1), A(m + 1, n + 1) = A(m, A(m + 1, n))
       - meaning: the number of integer points of x^2 + 2y^2 + 8z^2 = m, Tunnell's first count, as A(m)
         scope: T4/11-congruent-numbers
+      - scope: C6/05-z-transform
+        meaning: 'the denominator of the transfer function H, as A(z)'
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -4334,6 +4342,8 @@ symbols:
         meaning: the number of crossings of Hill's drawings of K_n, (1/4) floor(n/2) floor((n-1)/2) floor((n-2)/2) floor((n-3)/2), as H(n)
       - scope: G5/10-cup-products
         meaning: the Hopf invariant of a map f from S^(2n-1) to S^n, as H(f)
+      - scope: C6/05-z-transform
+        meaning: 'the transfer function of a filter, as H(z)'
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -4674,6 +4684,8 @@ symbols:
         meaning: the entry gamma_k of the rotated beta e_1 in GMRES, with ||r_k|| = |gamma_{k+1}|
       - scope: C8/10-liouville-arnold
         meaning: the closed curve gamma_j on a torus on which only the angle phi_j varies, once around
+      - scope: C6/05-z-transform
+        meaning: 'the test numbers of Schur and Cohn'
   - latex: '\kappa_{.}(.)'
     meaning: the relative condition number kappa_f(x) of a function f at x
     concept: relative-condition-number
@@ -5268,6 +5280,9 @@ symbols:
     meaning: the probability under resampling from the data, given the data; E^{*} and \operatorname{Var}^{*} are its mean and variance
     concept: bootstrap-distribution
     volume: P2
+    local:
+      - scope: C6/05-z-transform
+        meaning: 'the reversed polynomial z^N conj(P(1/conj(z))) of a polynomial P of degree N, as P^*(z)'
   - latex: '\hat{\theta}^{*}'
     meaning: the statistic computed from a bootstrap sample; \hat{\theta}^{*}_b is the replicate from resample b
     concept: bootstrap-distribution
@@ -7466,6 +7481,9 @@ symbols:
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
     volume: F5
+    local:
+      - scope: C6/05-z-transform
+        meaning: 'the edge Omega_c of a filter in continuous time'
   # F5 Computability, Chapter 13
   - latex: 'x_{.}(.)'
     meaning: the Pell sequence x_n(a), with x_n(a) + y_n(a) sqrt(a^2 - 1) = (a + sqrt(a^2 - 1))^n
@@ -10251,4 +10269,9 @@ symbols:
   - latex: '\uparrow_M .'
     meaning: upsampling, which puts M - 1 zeros after each value of a signal x
     concept: upsampling
+    volume: C6
+  # C6 Signal Processing, Chapter 5
+  - latex: 'X(.)'
+    meaning: the z-transform of the signal x, as X(z)
+    concept: z-transform
     volume: C6

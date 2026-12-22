@@ -156,7 +156,7 @@ Here $E(p) = \sum_k e_k p^{N-k}$ and $S(p) = \prod_{j \ge 2} (p - p_j)$, so this
 ::: hint exr:ztrf-schur-algorithm
 1. The map $u \mapsto \frac{u - \gamma_0}{1 - \bar\gamma_0 u}$ takes the closed unit disc to itself. So $g = \frac{f - \gamma_0}{1 - \bar\gamma_0 f}$ has $|g| \le 1$ and $g(0) = 0$. Apply the maximum modulus theorem to $\frac{g(z)}{z}$ on the discs $|z| \le \rho$ and let $\rho \to 1$.
 2. Multiply by $P^*$: $f_1 = \frac{P - \gamma P^*}{z\, (P^* - \bar\gamma P)}$ with $\gamma = P(0)$. The numerator is $(1 - |\gamma|^2)\, z\, Q$. The denominator bracket is the numerator reversed with the degree $N$, and this is $(1 - |\gamma|^2)\, Q^*$.
-3. The process can only end at a number of modulus $1$. Look for the functions $f$ with this property, and compare with part 2.
+3. The process can only end at a value of modulus $1$. Look for the functions $f$ with this property, and compare with part 2.
 :::
 
 ::: hint exr:ztrf-fejer-bound

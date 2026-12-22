@@ -17,7 +17,7 @@ Indeed $s_k = i\Omega_c \cos(\theta_k - i\mu)$, and $\cos(8\theta_k - 8i\mu) = \
 ## Two forms of one filter
 
 ::: definition def:ztrf-sections (Direct form, second-order sections)
-The **direct form** of a recursion computes @eq:ztrf-recursion as it stands. A **second-order section** is a recursion with $M \le 2$, $N \le 2$ and real coefficients. A filter in sections sends the signal through several sections, one after the other.
+The *direct form* of a recursion computes @eq:ztrf-recursion as it stands. A **second-order section** is a recursion with $M \le 2$, $N \le 2$ and real coefficients. A filter in sections sends the signal through several sections, one after the other.
 :::
 
 By @prop:ztrf-rules[(e)] the transfer function of a chain is the product. Every real recursion can be written in this way, because the real polynomials $A$ and $B$ are products of real factors of degree at most 2.

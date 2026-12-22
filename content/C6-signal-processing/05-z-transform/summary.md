@@ -17,8 +17,10 @@ title: Summary
 | --- | --- | --- |
 | $X(z)$ | the z-transform of the signal $x$ | @sec:ztrf-transform |
 | $H(z)$ | the transfer function of a filter | @sec:ztrf-difference |
-| $A(z)$, $B(z)$ | the denominator and the numerator of $H$ | @sec:ztrf-difference |
+| $A(z)$ | the denominator of the transfer function H | @sec:ztrf-difference |
+| $B(z)$ | the numerator of the transfer function H | @sec:ztrf-difference |
 | $P^*(z)$ | the reversed polynomial $z^N\, \overline{P(1/\bar z)}$ | @sec:ztrf-stability |
 | $\gamma_n$ | the test numbers of Schur and Cohn | @sec:ztrf-stability |
 | $H_p(z)$ | the all-pass filter with the pole $p$ | @sec:ztrf-geometry |
-| $\Omega$, $\Omega_c$ | the frequency and the edge of a filter in continuous time | @sec:ztrf-bilinear |
+| $\Omega$ | the frequency in continuous time | @sec:ztrf-bilinear |
+| $\Omega_c$ | the edge of a filter in continuous time | @sec:ztrf-bilinear |
