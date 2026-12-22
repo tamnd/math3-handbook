@@ -179,7 +179,7 @@ Hàm `BestFactor` của gói cho các số sau.
 | $16$ | $1.68$ | $67$ | $491$ | $0.190$ | $0.195$ |
 | $32$ | $1.83$ | $135$ | $1820$ | $0.093$ | $0.098$ |
 
-Thừa số tốt nhất tiến về $2$ khi $N$ tăng. Với thừa số tốt nhất, số lượt quét tăng gấp đôi khi $N$ tăng gấp đôi, còn với $\omega = 1$ nó tăng theo một thừa số gần $4$. Hai cột cuối gần nhau, điều này gợi ý $\omega = \frac{2}{1 + \sin(\pi/N)}$. Đây là công thức của Young [@young1954]. Thừa số cần ít lượt quét nhất lớn hơn công thức một chút, vì quy tắc dừng chỉ thấy một số hữu hạn lượt quét.
+Thừa số tốt nhất tiến về $2$ khi $N$ tăng. Mỗi lần $N$ tăng gấp đôi, số lượt quét tăng gấp đôi với thừa số tốt nhất, còn với $\omega = 1$ nó tăng theo một thừa số gần $4$. Hai cột cuối gần nhau, điều này gợi ý $\omega = \frac{2}{1 + \sin(\pi/N)}$. Đây là công thức của Young [@young1954]. Thừa số cần ít lượt quét nhất lớn hơn công thức một chút, vì quy tắc dừng chỉ thấy một số hữu hạn lượt quét.
 :::
 
 ::: solution exr:plp-lean-add

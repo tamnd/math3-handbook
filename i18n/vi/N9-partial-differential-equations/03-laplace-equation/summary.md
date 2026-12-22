@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Một hàm lớp $C^2$ điều hòa khi và chỉ khi giá trị tại mỗi điểm bằng trung bình trên mỗi mặt cầu quanh điểm đó có quả cầu đóng nằm trong tập (@thm:plp-mean-value). Một hàm liên tục có tính chất này thì điều hòa, và nó có đạo hàm mọi cấp (@thm:plp-converse).
-- Các hàm điều hòa xuyên tâm là $A \log r + B$ khi $n = 2$ và $A r^{2-n} + B$ khi $n \ge 3$ (@prop:plp-radial). Các phép dời hình biến hàm điều hòa thành hàm điều hòa (@prop:plp-rotation).
+- Các hàm điều hòa xuyên tâm là $A \log r + B$ khi $n = 2$ và $A r^{2-n} + B$ khi $n \ge 3$ (@prop:plp-radial). Các phép dời hình và phép co giãn biến hàm điều hòa thành hàm điều hòa (@prop:plp-rotation).
 - Trên một tập mở liên thông, một hàm điều hòa có cực đại bên trong là hằng. Trên mỗi tập mở bị chặn, cực đại trên bao đóng nằm trên biên (@thm:plp-strong-maximum).
 - Bài toán Dirichlet trên một tập bị chặn có nhiều nhất một nghiệm, và một sai số trong các giá trị biên không tăng lên (@cor:plp-uniqueness). Các hàm bậc hai chặn các nghiệm của $-\Delta u = f$ (@prop:plp-bound).
 - Cho $u$ điều hòa, và cho một điểm biên có một quả cầu trong mà trên đó $u$ nhỏ hơn giá trị tại điểm này. Khi đó đạo hàm theo pháp tuyến ngoài tại điểm đó dương, nếu nó tồn tại (@thm:plp-hopf). Vậy nghiệm của bài toán Neumann trên một tập liên thông là duy nhất sai khác một hằng số (@cor:plp-neumann).

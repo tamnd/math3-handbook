@@ -48,7 +48,7 @@ Theo @eq:plp-radial-laplacian, khẳng định này là một khẳng định v�
 
 Toán tử Laplace không phân biệt cách chọn các trục trực giao. Đây là lý do mặt cầu là những tập tự nhiên để lấy trung bình.
 
-::: proposition prop:plp-rotation (Bất biến qua các phép dời hình)
+::: proposition prop:plp-rotation (Bất biến qua các phép dời hình và phép co giãn)
 Cho $R$ là một ma trận trực giao cấp $n \times n$, $b \in \mathbb{R}^n$, $\lambda > 0$, và cho $u$ lớp $C^2$ trên $U$. Đặt $v(x) = u(\lambda R x + b)$ trên tập mở gồm các điểm $x$ với $\lambda R x + b \in U$. Khi đó
 $$ \Delta v(x) = \lambda^2 (\Delta u)(\lambda R x + b) . $$ {#eq:plp-rotation}
 Đặc biệt, nếu $u$ điều hòa thì $v$ điều hòa.
