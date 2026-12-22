@@ -194,5 +194,23 @@ go test -count=1 -timeout 3h -v -run TestRaces ./T3/progressions -args -upto 100
 :::
 
 ::: solution exr:anpr-lean
-LEAN
+The condition $\gcd(a, q) = 1$ says that $a$ is a unit modulo $q$, and an infinite set of natural numbers has an element above each $n$. For the second part take $q = 4$ and $a = 1$. Mathlib has the theorem on two squares as `Nat.Prime.sq_add_sq`.
+
+```lean
+import Mathlib
+
+theorem prime_in_class {q : ℕ} [NeZero q] {a : ℕ} (ha : a.Coprime q) (n : ℕ) :
+    ∃ p > n, p.Prime ∧ p ≡ a [MOD q] := by
+  have hu : IsUnit (a : ZMod q) := (ZMod.isUnit_iff_coprime a q).mpr ha
+  obtain ⟨p, ⟨hp, hpa⟩, hn⟩ := (Nat.infinite_setOfPred_prime_and_eq_mod hu).exists_gt n
+  exact ⟨p, hn, hp, (ZMod.natCast_eq_natCast_iff p a q).mp hpa⟩
+
+theorem prime_sum_of_squares (n : ℕ) : ∃ p > n, p.Prime ∧ ∃ x y : ℕ, x ^ 2 + y ^ 2 = p := by
+  obtain ⟨p, hn, hp, h1⟩ := prime_in_class (q := 4) (a := 1) (by decide) n
+  have : Fact p.Prime := ⟨hp⟩
+  have h3 : p % 4 ≠ 3 := by
+    have : p % 4 = 1 % 4 := h1
+    omega
+  exact ⟨p, hn, hp, Nat.Prime.sq_add_sq h3⟩
+```
 :::
