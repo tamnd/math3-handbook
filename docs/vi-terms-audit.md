@@ -2905,6 +2905,17 @@ D5 Chapter 7 (Reed-Solomon and BCH codes) chose these words. The registry gives 
 | telemetry; compact disc; frame; delay | dữ liệu đo xa; đĩa compact; khung; độ trễ |
 | geometric sum; transform | tổng cấp số nhân; phép biến đổi |
 
+D5 Chapter 8 (decoding Reed-Solomon codes) chose these words. The registry gives giải mã khoảng cách giới hạn (bán kính giải mã duy nhất), thuật toán Berlekamp-Welch, đa thức định vị lỗi, đa thức định giá lỗi, phương trình khóa, độ phức tạp tuyến tính and thuật toán Berlekamp-Massey.
+
+| English | Vietnamese |
+|---|---|
+| location (of an error); discrepancy; Forney's formula | số định vị; độ lệch; công thức Forney |
+| linear feedback shift register; connection polynomial; feedback polynomial | thanh ghi dịch phản hồi tuyến tính; đa thức kết nối; đa thức phản hồi |
+| reversed polynomial; initial state; shortest register | đa thức đảo ngược; trạng thái đầu; thanh ghi ngắn nhất |
+| Hankel matrix; power sum; elementary symmetric polynomial | ma trận Hankel; tổng lũy thừa; đa thức đối xứng sơ cấp |
+| generalized minimum distance decoding; reliability | giải mã khoảng cách tối thiểu tổng quát; độ tin cậy |
+| report a failure; running example | báo thất bại; ví dụ xuyên suốt |
+
 D5 Chapter 9 (Reed-Muller codes) chose these words. The registry gives mã Reed-Muller, phép dựng (u | u + v), giải mã theo đa số and mã Hadamard. The order of an RM code is bậc, and the order of a Hadamard matrix is cấp. Polar codes are mã cực.
 
 | English | Vietnamese |
