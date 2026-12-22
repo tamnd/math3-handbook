@@ -20,6 +20,14 @@ For the steps $\pm 1$ this is P3, @eq:brown-walk-max-limit, which comes from an 
 
 The mean converges too. By Doob's $L^2$ inequality (P3, @thm:mart-doob-lp) $\mathbb{E}[\max_k S_k^2] \le 4 n \sigma^2$, so the scaled maxima are uniformly integrable, and $\mathbb{E}[\max_{k \le n} S_k] / (\sigma \sqrt n) \to \sqrt{2/\pi} = 0.7979$ (P3, @prop:wconv-ui-means).
 
+::: example ex:dnsk-passage (How long until the walk reaches a level)
+Let the steps have the variance $1$, and let $T$ be the first $k$ with $S_k \ge 10$. The events $\{T \le m\}$ and $\{\max_{k \le m} S_k \ge 10\}$ are the same. With $a = 10 / \sqrt m$ the proposition suggests
+$$ \mathbb{P}(T \le m) \approx 2 \big(1 - \Phi(10 / \sqrt m)\big) . $$
+For $m = 100$ this is $0.317$. It is $\frac12$ for $10 / \sqrt m = 0.6745$, that is, for $m \approx 220$. So about half of the walks need more than $220$ steps. The other end of the law is long: $\mathbb{P}(T > 10000) \approx 2 \Phi(0.1) - 1 = 0.080$.
+
+For the steps $\pm 1$ the exact values are $\mathbb{P}(T \le 100) = 0.320$, $\mathbb{P}(T \le 220) = 0.501$ and $\mathbb{P}(T > 10000) = 0.080$. The approximation uses only the variance of the steps. It is good if the level is large compared with the steps, since the walk jumps over the level by about one step.
+:::
+
 ::: example ex:dnsk-looks (A test with many looks)
 A test of the hypothesis "the mean is $0$" takes $n$ observations with the known variance $\sigma^2$, and rejects if $\lvert S_n \rvert \ge 1.96 \, \sigma \sqrt n$. For large $n$ the probability of a false rejection is $0.05$. Now suppose that the observer looks at $S_k$ after each observation, and rejects as soon as $\lvert S_k \rvert \ge 1.96 \, \sigma \sqrt n$ for some $k \le n$. The functional $\max_t \lvert x(t) \rvert$ is continuous, so the probability tends to $\mathbb{P}(\max_{t \le 1} \lvert B_t \rvert \ge a)$ with $a = 1.96$.
 

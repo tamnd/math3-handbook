@@ -100,9 +100,19 @@ Compute the largest distance over $a$ between $\mathbb{P}(\max_{k \le n} S_k \le
 :::
 
 ::: exercise exr:dnsk-lean {level=2 lean=true}
-Prove in Lean one half of Prokhorov's theorem for the laws on $C[0, 1]$: a tight set of laws has a compact closure. Mathlib has the general theorem.
+Prove in Lean Prokhorov's theorem for the laws on $C[0, 1]$: a set of laws is tight if and only if its closure is compact. Mathlib has the two directions for general spaces.
 
 ```lean
+import Mathlib.MeasureTheory.Measure.Prokhorov
+import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+import Mathlib.Topology.ContinuousMap.Compact
+open MeasureTheory
+
+example [MeasurableSpace C(unitInterval, ℝ)] [BorelSpace C(unitInterval, ℝ)]
+    (S : Set (ProbabilityMeasure C(unitInterval, ℝ))) :
+    IsTightMeasureSet {((μ : ProbabilityMeasure C(unitInterval, ℝ)) :
+      Measure C(unitInterval, ℝ)) | μ ∈ S} ↔ IsCompact (closure S) := by
+  sorry
 ```
 :::
 

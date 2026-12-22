@@ -61,7 +61,7 @@ $$ \mu\{\omega_x(\delta) \ge \varepsilon\} \le \sum_{j=1}^r \mu\Big\{ \max_{t_{j
 There are about $\frac1\delta$ blocks. So condition 2 holds if the oscillation in one block of the length $\delta$ exceeds $\frac\varepsilon3$ with a probability that is small compared with $\delta$.
 
 ::: figure fig:dnsk-modulus {fig=p4-dnsk-modulus width=0.72}
-The median of $\omega_x(\delta)$ over $400$ simulated paths from numpy seed $5$, on logarithmic scales. The rescaled walks with $n = 100$ and $n = 1600$ steps $\pm 1$ lie close together for the larger $\delta$. The walk with $1600$ steps divided by $10$ instead of $40$ is $4$ times as high.
+The median of $\omega_x(\delta)$ over $400$ simulated paths from numpy seed $5$, on logarithmic scales. For the rescaled walks with $n = 100$ and $n = 1600$ steps $\pm 1$ the points at $\delta \ge 0.08$ differ by less than $15$ percent. The walk with $1600$ steps divided by $10$ instead of $40$ is $4$ times as high.
 :::
 
 ## From points to paths
