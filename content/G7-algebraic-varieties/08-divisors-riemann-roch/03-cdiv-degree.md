@@ -132,41 +132,41 @@ Input: $h$, and a nonzero function $f = A(x) + B(x)y$ with coefficients in $\mat
 ```go file=examples/G7/divisors/divisors.go region=divisor
 // Order returns the order of f, not 0, at a point with coordinates in F_p.
 func (c Curve) Order(f Func, q Point) int {
-	m, a := c.split(f.A, q.X)
-	n, b := c.split(f.B, q.X)
-	if q.Y == 0 { // x - q.X has order 2, and y has order 1
-		return min(2*m, 2*n+1)
-	}
-	r := min(m, n) // the common power of x - q.X
-	if m != n || (c.Eval(a, q.X)+c.Eval(b, q.X)*q.Y)%c.P != 0 {
-		return r
-	}
-	n, _ = c.split(c.Norm(f), q.X)
-	return n - r
+    m, a := c.split(f.A, q.X)
+    n, b := c.split(f.B, q.X)
+    if q.Y == 0 { // x - q.X has order 2, and y has order 1
+        return min(2*m, 2*n+1)
+    }
+    r := min(m, n) // the common power of x - q.X
+    if m != n || (c.Eval(a, q.X)+c.Eval(b, q.X)*q.Y)%c.P != 0 {
+        return r
+    }
+    n, _ = c.split(c.Norm(f), q.X)
+    return n - r
 }
 
 // Div returns the divisor of f, not 0.
 func (c Curve) Div(f Func) Divisor {
-	d := Divisor{Orders: map[Point]int{}, AtO: 2 - 2*len(f.A)} // the degree of A is len(f.A)-1
-	if len(f.B) > 0 {
-		d.AtO = min(d.AtO, 3-2*len(f.B)-len(c.H))
-	}
-	norm := c.Norm(f)
-	for x := 0; x < c.P; x++ {
-		var n int
-		n, norm = c.split(norm, x)
-		if points := c.Over(x); len(points) == 0 {
-			d.Rest += n
-		} else {
-			for _, q := range points {
-				if o := c.Order(f, q); o != 0 {
-					d.Orders[q] = o
-				}
-			}
-		}
-	}
-	d.Rest += len(norm) - 1 // zeros over x outside F_p
-	return d
+    d := Divisor{Orders: map[Point]int{}, AtO: 2 - 2*len(f.A)} // the degree of A is len(f.A)-1
+    if len(f.B) > 0 {
+        d.AtO = min(d.AtO, 3-2*len(f.B)-len(c.H))
+    }
+    norm := c.Norm(f)
+    for x := 0; x < c.P; x++ {
+        var n int
+        n, norm = c.split(norm, x)
+        if points := c.Over(x); len(points) == 0 {
+            d.Rest += n
+        } else {
+            for _, q := range points {
+                if o := c.Order(f, q); o != 0 {
+                    d.Orders[q] = o
+                }
+            }
+        }
+    }
+    d.Rest += len(norm) - 1 // zeros over x outside F_p
+    return d
 }
 ```
 

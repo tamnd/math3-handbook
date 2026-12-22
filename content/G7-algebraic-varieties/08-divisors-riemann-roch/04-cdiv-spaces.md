@@ -67,14 +67,14 @@ type Monomial struct{ I, J, Pole int }
 // Basis returns a basis of L(nO) for y^2 = h(x) with deg h = e odd. The
 // functions are ordered by the order of their pole at O.
 func Basis(e, n int) []Monomial {
-	var r []Monomial
-	for j := 0; j <= 1; j++ {
-		for i := 0; 2*i+e*j <= n; i++ {
-			r = append(r, Monomial{i, j, 2*i + e*j})
-		}
-	}
-	sort.Slice(r, func(a, b int) bool { return r[a].Pole < r[b].Pole })
-	return r
+    var r []Monomial
+    for j := 0; j <= 1; j++ {
+        for i := 0; 2*i+e*j <= n; i++ {
+            r = append(r, Monomial{i, j, 2*i + e*j})
+        }
+    }
+    sort.Slice(r, func(a, b int) bool { return r[a].Pole < r[b].Pole })
+    return r
 }
 ```
 

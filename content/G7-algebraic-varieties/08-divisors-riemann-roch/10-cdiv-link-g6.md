@@ -4,7 +4,7 @@ title: "Link: compact Riemann surfaces"
 
 This section is for readers of G6. The later chapters do not depend on it.
 
-## Curves over the complex numbers {#sec:cdiv-link-g6 link=G6}
+## Curves over the complex numbers {#sec:cdiv-g6-link link=G6}
 
 Let $k = \mathbb{C}$. G6 Riemann Surfaces has the same theorem with the same letters (G6, @thm:rroc-riemann-roch). There $X$ is a compact Riemann surface, the functions are meromorphic, and $g$ is the number of the handles. Here $C$ is a set of zeros of polynomials, the functions are rational, and $g$ is a defect in Riemann's theorem. We first see that the objects are the same.
 
@@ -36,7 +36,7 @@ Both proofs have the same skeleton. We compare them step by step.
 
 *Finiteness.* In G6 the finiteness comes from the Hodge decomposition: a function with given polar parts is found as the solution of a Laplace equation (G6, @prop:rroc-h1-zero). Here it comes from a basis of $k(C)$ over $k(x)$. The algebraic proof works over every algebraically closed field. The analytic proof gives more over $\mathbb{C}$. It works for a surface that is not yet known to lie in a projective space, and it constructs the functions that put it there.
 
-*The residue.* In G6 the residue is an integral over a small circle, and the sum of the residues is $0$ by the theorem of Stokes (G6, @thm:sdf-residue-theorem). Here it is a coefficient, and the sum is $0$ by a calculation with traces. In both proofs the duality needs an argument with dimensions: two linear forms on the space of obstructions differ by a function (G6, @lem:rroc-functionals, and @prop:cdiv-dual). So the two proofs meet at the pairing $(r, \omega) \mapsto \sum_p\operatorname{res}_p(r_p\omega)$, which is the residue pairing of G6, @def:rroc-residue-pairing.
+*The residue.* In G6 the residue is an integral over a small circle, and the sum of the residues is $0$ by the theorem of Stokes (G6, @thm:sdf-residue-theorem). Here it is a coefficient, and the sum is $0$ by a calculation with traces. In both proofs the duality needs an argument with dimensions: two linear forms on the space of obstructions differ by a function (G6, @lem:rroc-functionals, and @prop:cdiv-dual). So the two proofs meet at the pairing $(r, \omega) \mapsto \sum_p\operatorname{Res}_p(r_p\omega)$, which is the residue pairing of G6, @def:rroc-residue-pairing.
 
 *What is lost and what is won.* Over a field of characteristic $p$ there are no handles, no circles and no harmonic forms. The divisors, the genus and the Riemann-Roch theorem remain. But over $\mathbb{C}$ the topology shows facts that this chapter cannot see, for example that the group $\operatorname{Cl}^0(C)$ is a complex torus of dimension $g$. G6 proves this in its Chapter 7.
 

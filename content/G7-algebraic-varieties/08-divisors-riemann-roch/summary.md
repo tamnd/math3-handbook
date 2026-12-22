@@ -21,16 +21,20 @@ title: Summary
 | --- | --- | --- |
 | $\operatorname{ord}_p f$ | the order of $f$ at the point $p$ | @sec:cdiv-curves |
 | $\operatorname{div} f$ | the divisor of the function $f$ | @sec:cdiv-degree |
-| $n_p(D)$, $\deg D$ | the coefficient of $p$ in $D$, and the sum of the coefficients | @sec:cdiv-degree |
-| $e_p$, $\deg\varphi$ | the ramification index at $p$, and the degree of the morphism $\varphi$ | @sec:cdiv-degree |
+| $n_p(D)$ | the coefficient of $p$ in the divisor $D$ | @sec:cdiv-degree |
+| $e_p$ | the ramification index at $p$ | @sec:cdiv-degree |
 | $D \sim E$ | $D - E$ is the divisor of a function | @sec:cdiv-degree |
-| $\operatorname{Cl}(C)$, $\operatorname{Cl}^0(C)$ | the group of the classes of divisors, and of the classes of degree $0$ | @sec:cdiv-degree |
-| $L(D)$, $l(D)$ | the functions $f$ with $\operatorname{div} f + D \ge 0$ together with $0$, and the dimension of this space | @sec:cdiv-spaces |
-| $\lvert D\rvert$, $\varphi_D$ | the linear system of $D$, and the map that a basis of $L(D)$ gives | @sec:cdiv-spaces |
+| $\operatorname{Cl}(C)$ | the group of the classes of divisors, with the part $\operatorname{Cl}^0(C)$ of degree $0$ | @sec:cdiv-degree |
+| $L(D)$ | the Riemann-Roch space: the functions $f$ with $\operatorname{div} f + D \ge 0$, and $0$ | @sec:cdiv-spaces |
+| $l(D)$ | the dimension of $L(D)$ | @sec:cdiv-spaces |
+| $\lvert D\rvert$ | the linear system of the effective divisors $E \sim D$ | @sec:cdiv-spaces |
+| $\varphi_D$ | the map to a projective space that a basis of $L(D)$ gives | @sec:cdiv-spaces |
 | $s(D)$ | the defect $\deg D + 1 - l(D)$ | @sec:cdiv-riemann |
 | $g$ | the genus | @sec:cdiv-riemann |
-| $\mathcal{R}$, $\mathcal{R}(D)$ | the repartitions, and those whose poles $D$ allows | @sec:cdiv-repartitions |
+| $\mathcal{R}$ | the repartitions | @sec:cdiv-repartitions |
+| $\mathcal{R}(D)$ | the repartitions whose poles $D$ allows | @sec:cdiv-repartitions |
 | $i(D)$ | the index of speciality | @sec:cdiv-repartitions |
-| $\Omega(D)$, $\Omega$ | the linear forms on repartitions that are $0$ on $k(C)$ and on $\mathcal{R}(D)$, and the union of these spaces | @sec:cdiv-repartitions |
+| $\Omega(D)$ | the linear forms on repartitions that are $0$ on $\mathcal{R}(D)$ and on $k(C)$ | @sec:cdiv-repartitions |
+| $\Omega$ | the union of the spaces $\Omega(D)$ | @sec:cdiv-repartitions |
 | $K$ | a canonical divisor | @sec:cdiv-repartitions |
-| $\operatorname{res}_p\omega$ | the residue of $\omega$ at $p$ | @sec:cdiv-differentials |
+| $\operatorname{Res}_p\omega$ | the residue of $\omega$ at $p$ | @sec:cdiv-differentials |

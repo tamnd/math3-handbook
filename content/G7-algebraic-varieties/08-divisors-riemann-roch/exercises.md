@@ -111,7 +111,7 @@ In this exercise you prove the residue theorem in every characteristic. Let $V$ 
 2. Let $A$ and $B$ be stable. Show that $A \cap B$ and $A + B$ are stable, and that $R_A + R_B = R_{A \cap B} + R_{A + B}$.
 3. Let $V = k(C)$, $A = \mathcal{O}_{C,p}$, and let $t$ be a uniformizer at $p$. Show that $R_A(f, g)$ is the coefficient of $t^{-1}$ in the Laurent series of $f \, dg/dt$. *Hint:* first treat $f = t^i$ and $g = t^j$.
 4. Deduce that the residue in @def:cdiv-residue does not depend on $t$ in every characteristic.
-5. Let $V = \mathcal{R}$, $A = \mathcal{R}(0)$ and $B = k(C)$. Prove $\sum_p\operatorname{res}_p\omega = 0$ for every rational differential $\omega$.
+5. Let $V = \mathcal{R}$, $A = \mathcal{R}(0)$ and $B = k(C)$. Prove $\sum_p\operatorname{Res}_p\omega = 0$ for every rational differential $\omega$.
 :::
 
 ::: exercise exr:cdiv-count-points {level=2 compute=true}

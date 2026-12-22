@@ -1033,6 +1033,8 @@ symbols:
         meaning: the ratio (1 - p)/p of a walk
       - scope: G6/06-riemann-roch
         meaning: a family r = (r_p) of germs of meromorphic functions, one at each point
+      - scope: G7/08-divisors-riemann-roch
+        meaning: a repartition, a family (r_p) of rational functions, one for each point of a curve
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -1285,6 +1287,8 @@ symbols:
         meaning: the Weyl denominator, the product of e^(alpha/2) - e^(-alpha/2) over the positive roots
       - scope: N8/11-uncertainty
         meaning: the annihilation operator x + (1/(2 pi)) d/dx of the harmonic oscillator
+      - scope: G7/08-divisors-riemann-roch
+        meaning: a divisor on a smooth projective curve
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1605,6 +1609,8 @@ symbols:
         meaning: two divisors are linearly equivalent, D - E is the divisor of a function
       - scope: G6/06-riemann-roch
         meaning: two divisors are linearly equivalent
+      - scope: G7/08-divisors-riemann-roch
+        meaning: two divisors on a curve are linearly equivalent, D - E is the divisor of a function
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -1851,6 +1857,8 @@ symbols:
         meaning: the irreducible quotient L(lambda) of the Verma module of highest weight lambda
       - scope: A9/09-dynkin-classification
         meaning: the Lie algebra L(C) with the generators e_i, f_i, h_i and the Serre relations of a Cartan matrix C
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the Riemann-Roch space L(D) of a divisor D on a curve, the rational functions f with div f + D >= 0, and 0
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -2110,6 +2118,8 @@ symbols:
         meaning: the complex vector space of the holomorphic differentials on a Riemann surface X, as Omega(X)
       - scope: G6/06-riemann-roch
         meaning: the meromorphic differentials with divisor at least D, and 0, for a divisor D, as Omega(D); Omega(X) is the space of the holomorphic differentials
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the linear forms on the repartitions that are 0 on R(D) and on the rational functions, for a divisor D
   - latex: '\Theta(.)'
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
     concept: big-theta-notation
@@ -2171,6 +2181,8 @@ symbols:
         meaning: the form omega + dH wedge dt on the product of the time line and a phase space
       - scope: D5/08-berlekamp-welch
         meaning: 'the error evaluator polynomial'
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the union of the spaces Omega(D) of linear forms on the repartitions of a curve
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -2915,6 +2927,8 @@ symbols:
         meaning: the map to a projective space given by a basis of L(D), as \varphi_D, and the canonical map \varphi_K, given by a basis of \Omega(X)
       - scope: N9/07-separation-eigenfunctions
         meaning: the eigenfunction for the Dirichlet eigenvalue number k, with norm 1, as \varphi_k
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the map of a curve to a projective space given by a basis of L(D), as varphi_D
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -2948,6 +2962,8 @@ symbols:
         meaning: the check polynomial (x^n - 1)/g of a cyclic code
       - scope: N9/02-transport-characteristics
         meaning: the step in space of a scheme on a grid
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the polynomial of a curve y^2 = h(x)
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -3720,6 +3736,8 @@ symbols:
         meaning: the silhouette of the point x_i in a partition
       - meaning: the syndrome of a word, as s(y) = H y^T
         scope: D5/02-linear-codes
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the defect s(D) = deg D + 1 - l(D) of a divisor D on a curve
   # D11 Olympiad Combinatorics, Chapter 10
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
@@ -4043,6 +4061,8 @@ symbols:
         meaning: the Cartan matrix of a base of a root system, with the pairing of alpha_i and alpha_j in place (i, j)
       - scope: N8/11-uncertainty
         meaning: the creation operator x - (1/(2 pi)) d/dx of the harmonic oscillator
+      - scope: G7/08-divisors-riemann-roch
+        meaning: a smooth projective curve
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -5901,6 +5921,8 @@ symbols:
         meaning: the normalized Hermite function, h_n divided by its L^2 norm, as e_n
       - scope: P4/09-gaussian-processes
         meaning: the k-th eigenfunction of a covariance function
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the ramification index e_p of a morphism of curves at the point p
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -6875,6 +6897,9 @@ symbols:
     meaning: the index of a map f, the order of its cokernel over the order of its kernel
     concept: index-of-map
     volume: A6
+    local:
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the index of speciality i(D) of a divisor D on a curve
   # F5 Computability, Chapter 2
   - latex: '\sqcup'
     meaning: the blank symbol of a tape
@@ -6994,6 +7019,8 @@ symbols:
         meaning: the space of the marks, and M_t a Poisson process of rate 1
       - scope: P4/08-branching-processes
         meaning: the mean matrix of a branching process with several types
+      - scope: G7/08-divisors-riemann-roch
+        meaning: a finitely generated field of transcendence degree 1 over k
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -7491,6 +7518,8 @@ symbols:
         meaning: a canonical divisor, the divisor of a nonzero meromorphic differential
       - scope: C8/11-perturbation-kam
         meaning: the kick strength of the rotor
+      - scope: G7/08-divisors-riemann-roch
+        meaning: a canonical divisor of a curve
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -8007,6 +8036,8 @@ symbols:
         meaning: the weight enumerator x^8 + 14x^4y^4 + y^8 of the extended Hamming code of length 8
       - scope: N9/05-heat-equation
         meaning: the flat function exp(-1/t^2) for t > 0 and 0 for t <= 0
+      - scope: G7/08-divisors-riemann-roch
+        meaning: a morphism of curves
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -9126,6 +9157,8 @@ symbols:
     local:
       - scope: A7/10-valuations-dedekind
         meaning: the ideal class group of a Dedekind domain A, the nonzero fractional ideals modulo the principal ones
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the group of the classes of divisors on a smooth projective curve C; Cl^0(C) is the part of degree 0
   - latex: 'l(.)'
     meaning: the dimension l(D) of the Riemann-Roch space L(D)
     concept: riemann-roch-space
@@ -9617,6 +9650,8 @@ symbols:
         meaning: 'the generator polynomial'
       - scope: N9/02-transport-characteristics
         meaning: the initial value of a transport equation
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the genus of a smooth projective curve
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -10146,10 +10181,16 @@ symbols:
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
     concept: laurent-tail-divisor
     volume: G6
+    local:
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the repartitions of a curve, the families (r_p) of rational functions, almost all regular at p
   - latex: '\mathcal{R}(.)'
     meaning: the families (r_p) in R of order at least -D(p) at each point p, for a divisor D
     concept: laurent-tail-divisor
     volume: G6
+    local:
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the repartitions in R(D), those whose poles the divisor D allows
   - latex: '\mathcal{T}(.)'
     meaning: the space T(D) of the Laurent tail divisors for a divisor D on a compact Riemann surface
     concept: laurent-tail-divisor
@@ -10655,3 +10696,9 @@ symbols:
     meaning: the number of roots of unity in a number field K
     concept: number-field
     volume: T2
+
+  # G7 Algebraic Varieties, Chapter 8
+  - latex: 'n_{.}(.)'
+    meaning: the coefficient n_p(D) of a point p in a divisor D on a curve
+    concept: divisor-on-curve
+    volume: G7

@@ -4,7 +4,7 @@ title: Zeros and poles
 
 ## Functions on the line
 
-Let $t$ be the coordinate of $\mathbb{A}^1 \subseteq \mathbb{P}^1$, and let $f \in k(t)$ be a nonzero [[rational-function|rational function]]. Over the algebraically closed field $k$ it is a constant times a product of factors $(t - a)^{n_a}$ with integers $n_a$. We call $n_a$ the order of $f$ at the point $a$. If $n_a > 0$, then $f$ has a zero of order $n_a$ at $a$. If $n_a < 0$, it has a pole of order $-n_a$. At the point $\infty = [1 : 0]$ we use the coordinate $u = 1/t$. Since $t - a = u^{-1}(1 - au)$, the order of $f$ at $\infty$ is $-\sum_a n_a$.
+Let $t$ be the coordinate of $\mathbb{A}^1 \subseteq \mathbb{P}^1$, and let $f \in k(t)$ be a nonzero rational function. Over the algebraically closed field $k$ it is a constant times a product of factors $(t - a)^{n_a}$ with integers $n_a$. We call $n_a$ the order of $f$ at the point $a$. If $n_a > 0$, then $f$ has a zero of order $n_a$ at $a$. If $n_a < 0$, it has a pole of order $-n_a$. At the point $\infty = [1 : 0]$ we use the coordinate $u = 1/t$. Since $t - a = u^{-1}(1 - au)$, the order of $f$ at $\infty$ is $-\sum_a n_a$.
 
 So the orders at all points of $\mathbb{P}^1$ have the sum $0$: a rational function has as many zeros as poles, when each is counted with its order. In the function of @fig:cdiv-opening the point $\infty$ is needed for the balance.
 

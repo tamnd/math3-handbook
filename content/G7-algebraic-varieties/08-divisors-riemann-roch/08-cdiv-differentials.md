@@ -52,7 +52,7 @@ On $y^2 = x^3 - x$ with $\operatorname{char} k \ne 2$ we have $2y \, dy = (3x^2 
 Let $\omega = h \, dt$ at $p$. If $h$ has a pole of order $N$ at $p$, then $t^Nh$ has a Taylor series. So $h$ has a Laurent series $\sum_{n \ge -N}a_nt^n$ with coefficients in $k$. For all $n \ne -1$ the term $t^ndt$ is a multiple of $d(t^{n + 1})$, if $\operatorname{char} k = 0$. The coefficient $a_{-1}$ remains.
 
 ::: definition def:cdiv-residue (Residue)
-Let $\operatorname{char} k = 0$. The **residue of a rational differential** $\omega = h \, dt$ at $p$ is $\operatorname{res}_p\omega = a_{-1}$, the coefficient of $t^{-1}$ in the Laurent series of $h$ in a uniformizer $t$ at $p$.
+Let $\operatorname{char} k = 0$. The **residue of a rational differential** $\omega = h \, dt$ at $p$ is $\operatorname{Res}_p\omega = a_{-1}$, the coefficient of $t^{-1}$ in the Laurent series of $h$ in a uniformizer $t$ at $p$.
 :::
 
 ::: lemma lem:cdiv-residue (The residue does not depend on $t$)
@@ -63,17 +63,17 @@ Let $\operatorname{char} k = 0$. Let $s = c_1t + c_2t^2 + \dots \in k[[t]]$ with
 The derivative of a Laurent series in $t$ has no term $t^{-1}$. For $n \ne -1$ we have $s^ns' = (s^{n + 1}/(n + 1))'$, so this series has no term $t^{-1}$. For $n = -1$ write $s = tv$, where $v$ is a power series with $v(0) = c_1$. Then $s'/s = 1/t + v'/v$, and $v'/v$ is a power series. So the coefficient is $1$. The terms with $n \ge 0$ together are a power series. Hence $a_{-1} = b_{-1}$.
 :::
 
-Let $s$ be another uniformizer in $\mathcal{O}_{C,p}$. By @lem:cdiv-uniformizer-differential $ds = s'dt$, so the lemma shows that $\operatorname{res}_p\omega$ is well defined. It is $0$ if $\omega$ is regular at $p$. The lemma also allows a series $s$ that is not a function on $C$. We need this in the next proof.
+Let $s$ be another uniformizer in $\mathcal{O}_{C,p}$. By @lem:cdiv-uniformizer-differential $ds = s'dt$, so the lemma shows that $\operatorname{Res}_p\omega$ is well defined. It is $0$ if $\omega$ is regular at $p$. The lemma also allows a series $s$ that is not a function on $C$. We need this in the next proof.
 
 ::: proposition prop:cdiv-residues (Residue theorem)
-Let $\operatorname{char} k = 0$. For every rational differential $\omega$ on a smooth projective curve $C$ we have $\sum_{p \in C}\operatorname{res}_p\omega = 0$.
+Let $\operatorname{char} k = 0$. For every rational differential $\omega$ on a smooth projective curve $C$ we have $\sum_{p \in C}\operatorname{Res}_p\omega = 0$.
 :::
 
 ::: proof
 *The line.* A function $f \in k(t)$ is a linear combination of the functions $t^j$ with $j \ge 0$ and $(t - a)^{-j}$ with $j \ge 1$. Except for $j = 1$ in the second family, $f \, dt = dF$ for a function $F$, and all residues are $0$. The differential $dt/(t - a)$ has the residue $1$ at $a$. At $\infty$ let $u = 1/t$. Then $dt = -u^{-2}du$, and $dt/(t - a) = -u^{-1}(1 - au)^{-1}du$ has the residue $-1$. It is regular elsewhere.
 
 *Reduction to the line.* Let $x \in k(C)$ be not constant, and consider it as a morphism $x : C \to \mathbb{P}^1$. Let $\omega = f \, dx$ and let $\operatorname{Tr}$ be the [[field-trace|trace]] of $k(C)$ over $k(x)$. We show for each $q \in \mathbb{P}^1$
-$$ \sum_{p \in x^{-1}(q)}\operatorname{res}_p(f \, dx) = \operatorname{res}_q(\operatorname{Tr}(f) \, dx) . $$ {#eq:cdiv-trace-residue}
+$$ \sum_{p \in x^{-1}(q)}\operatorname{Res}_p(f \, dx) = \operatorname{Res}_q(\operatorname{Tr}(f) \, dx) . $$ {#eq:cdiv-trace-residue}
 The sum over all $q$ is then $0$ by the first part. Let $s \in k(x)$ be a uniformizer at $q$. The differential $dx$ is a product of $ds$ and a function in $k(x)$, and $\operatorname{Tr}$ is linear over $k(x)$. So we may replace $f \, dx$ by $h \, ds$ in @eq:cdiv-trace-residue.
 
 *Local form of the trace.* Let $p \in x^{-1}(q)$ and $e = e_p$. A uniformizer $t$ at $p$ gives $s = t^ev$, where $v$ is a power series in $t$ with $v(0) \ne 0$. In characteristic $0$ such a series has an $e$-th root: $k$ is algebraically closed, and we find the coefficients of the root one after the other, dividing by $e$ each time. So there is a power series $\tau = \tau_p$ in $t$ of order $1$ with $\tau^e = s$. Let $h = \sum_jb_j\tau^j$ be the Laurent series of $h$ in $\tau$ at $p$. We claim
@@ -85,7 +85,7 @@ as Laurent series in $s$. Both sides are compatible with multiplication by power
 
 ::: proposition prop:cdiv-canonical (Differentials give the canonical class)
 Let $\operatorname{char} k = 0$, and let $\omega \ne 0$ be a rational differential on $C$. The map
-$$ r \mapsto \sum_{p \in C}\operatorname{res}_p(r_p \, \omega) $$ {#eq:cdiv-residue-pairing}
+$$ r \mapsto \sum_{p \in C}\operatorname{Res}_p(r_p \, \omega) $$ {#eq:cdiv-residue-pairing}
 is a nonzero element of $\Omega$, and its divisor in the sense of @lem:cdiv-form-divisor is $\operatorname{div}\omega$. So $\operatorname{div}\omega$ is a canonical divisor, and every canonical divisor is of this form.
 :::
 

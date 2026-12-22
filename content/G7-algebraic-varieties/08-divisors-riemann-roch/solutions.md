@@ -201,10 +201,10 @@ $$ R_A + R_B - R_{A \cap B} - R_{A + B} = c_{23} + c_{32} . $$
 
    *All functions.* Both sides are bilinear in $f$ and $g$. We split off finitely many terms of the Laurent series of $f$ and of $g$. The rest does not matter by the second case, and the first case finishes the proof.
 
-4. Let $\omega = h \, dt = h_1 \, ds$ with two uniformizers $t$ and $s$. Then $h_1 = h \, dt/ds$. We apply part 3 to $f = h$ and $g = t$, once with the uniformizer $t$ and once with $s$. The number $R_{\mathcal{O}}(h, t)$ is the coefficient of $t^{-1}$ in $h$, and it is the coefficient of $s^{-1}$ in $h \, dt/ds = h_1$. So the two residues agree. The same argument shows $\operatorname{res}_p(f \, dg) = R_{\mathcal{O}}(f, g)$ for all $f, g \in k(C)$.
+4. Let $\omega = h \, dt = h_1 \, ds$ with two uniformizers $t$ and $s$. Then $h_1 = h \, dt/ds$. We apply part 3 to $f = h$ and $g = t$, once with the uniformizer $t$ and once with $s$. The number $R_{\mathcal{O}}(h, t)$ is the coefficient of $t^{-1}$ in $h$, and it is the coefficient of $s^{-1}$ in $h \, dt/ds = h_1$. So the two residues agree. The same argument shows $\operatorname{Res}_p(f \, dg) = R_{\mathcal{O}}(f, g)$ for all $f, g \in k(C)$.
 
 5. *The local parts.* The space $A = \mathcal{R}(0)$ is stable, since $f\mathcal{R}(0) = \mathcal{R}(-\operatorname{div} f)$ and $\dim_k \mathcal{R}(E)/\mathcal{R}(D)$ is finite for $D \le E$. We use a projection $\pi_p : k(C) \to \mathcal{O}_{C,p}$ at every point, and these form a projection $\pi : \mathcal{R} \to \mathcal{R}(0)$. Then $T_f$ and $T_g$ act at each point separately. If $f$ and $g$ are regular at $p$, then their parts at $p$ commute. This holds for all but finitely many $p$. So
-$$ R_{\mathcal{R}(0)}(f, g) = \sum_{p \in C} R_{\mathcal{O}_{C,p}}(f, g) = \sum_{p \in C}\operatorname{res}_p(f \, dg) . $$ {#eq:cdiv-tate-sum}
+$$ R_{\mathcal{R}(0)}(f, g) = \sum_{p \in C} R_{\mathcal{O}_{C,p}}(f, g) = \sum_{p \in C}\operatorname{Res}_p(f \, dg) . $$ {#eq:cdiv-tate-sum}
 
    *The global part.* On $B = k(C)$ and on $V = \mathcal{R}$ the maps $T_f$ are multiplications. So $R_B = R_V = 0$. The space $A \cap B = L(0) = k$ has finite dimension, and by the finite change from the space $0$ we get $R_{A \cap B} = 0$. The space $A + B = \mathcal{R}(0) + k(C)$ has the codimension $i(0) = g$ in $\mathcal{R}$ by @prop:cdiv-index, so $R_{A + B} = R_V = 0$. By part 2, $R_A = 0$. With @eq:cdiv-tate-sum the sum of the residues of $f \, dg$ is $0$. Every rational differential is $f \, dx$ with a fixed $x$ with $dx \ne 0$.
 :::
@@ -216,20 +216,20 @@ $$ R_{\mathcal{R}(0)}(f, g) = \sum_{p \in C} R_{\mathcal{O}_{C,p}}(f, g) = \sum_
 // Counts returns, for all smooth cubics y^2 = x^3 + ax + b over F_p with
 // p > 3, how often each number of points occurs. The point O is counted.
 func Counts(p int) map[int]int {
-	r := map[int]int{}
-	for a := 0; a < p; a++ {
-		for b := 0; b < p; b++ {
-			if (4*a*a*a+27*b*b)%p == 0 {
-				continue // x^3 + ax + b has a double root
-			}
-			c, n := Curve{p, Poly{b, a, 0, 1}}, 1
-			for x := 0; x < p; x++ {
-				n += len(c.Over(x))
-			}
-			r[n]++
-		}
-	}
-	return r
+    r := map[int]int{}
+    for a := 0; a < p; a++ {
+        for b := 0; b < p; b++ {
+            if (4*a*a*a+27*b*b)%p == 0 {
+                continue // x^3 + ax + b has a double root
+            }
+            c, n := Curve{p, Poly{b, a, 0, 1}}, 1
+            for x := 0; x < p; x++ {
+                n += len(c.Over(x))
+            }
+            r[n]++
+        }
+    }
+    return r
 }
 ```
 
