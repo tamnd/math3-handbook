@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.36pt" height="190.8pt" viewBox="0 0 356.36 190.8">
 <!-- figure g8-jac-conjugate from figs/G8/g8-jac-conjugate.py, function picture; fig:jac-conjugate -->
-<metadata id="m3-figure">{"name": "g8-jac-conjugate", "source": "figs/G8/g8-jac-conjugate.py", "function": "picture", "labels": ["fig:jac-conjugate"], "sha256": "2ada39c5cdb238709308bce876dce333f854272c9f9df88ad7489abbc94ce087", "alt": "On the left an ellipsoid with many thin curves that come from its back over the edge and end on a thick closed curve with four tips. On the right a wave over the angle from 0 to a full turn with two maxima and two minima."}</metadata>
+<metadata id="m3-figure">{"name": "g8-jac-conjugate", "source": "figs/G8/g8-jac-conjugate.py", "function": "picture", "labels": ["fig:jac-conjugate"], "sha256": "531c789027567596ecbe3a3d869a8137519b0a98667ef186def55e30f76f9423", "alt": "On the left an ellipsoid with many thin curves that come from its back over the edge and end on a thick closed curve with four tips. On the right a wave over the angle from 0 to a full turn with two maxima and two minima."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
