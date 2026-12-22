@@ -26,7 +26,7 @@ Since $\chi$ is multiplicative, $r$ is multiplicative (@thm:ands-product). For a
 
 ## The lower bound
 
-If $L(1, \chi)$ were 0 or very small, then the numbers $r(n)$ would be small in the mean, since $r(n)$ has the mean value $L(1, \chi)$. But the squares give a positive contribution that no other term can cancel. To compare the two we use the weights $e^{-n/x}$. They cut the sum smoothly near $n = x$.
+If $L(1, \chi)$ were 0 or near 0, then the numbers $r(n)$ would be small in the mean, since $r(n)$ has the mean value $L(1, \chi)$. But the squares give a positive contribution that no other term can cancel. To compare the two we use the weights $e^{-n/x}$. They cut the sum smoothly near $n = x$.
 
 | | | $x = 10$ | $x = 100$ | $x = 1000$ |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ If $L(1, \chi)$ were 0 or very small, then the numbers $r(n)$ would be small in 
 | $\chi_{-163}$ | $\sum r(n) e^{-n/x}$ | $2.398$ | $24.107$ | $245.568$ |
 | | $x L(1, \chi)$ | $2.461$ | $24.607$ | $246.069$ |
 
-The two rows of each character differ by less than $1$ at each $x$. The squares alone need a sum of the size $\sqrt x$, as @fig:anpr-lower-bound shows.
+The two rows of each character differ by less than $1$ at each $x$. The squares force a sum of at least the size $\sqrt x$, as @fig:anpr-lower-bound shows.
 
 ::: theorem thm:anpr-lower-bound (A lower bound at the point 1)
 Let $\chi \ne \chi_0$ be a real character modulo $q$, primitive or not. Then

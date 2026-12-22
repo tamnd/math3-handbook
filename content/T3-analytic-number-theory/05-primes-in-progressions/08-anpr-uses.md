@@ -2,7 +2,7 @@
 title: Uses
 ---
 
-Look for a prime $p$ modulo which none of the numbers $-1$, $3$ and $5$ is a square. The first ones are $7$, $43$, $67$, $103$ and $127$. They are all $\equiv 7$ or $43 \pmod{60}$. Reciprocity turns a question about squares modulo $p$ into a question about the class of $p$, and then Dirichlet's theorem gives the primes.
+Look for a prime $p$ modulo which none of the numbers $-1$, $3$ and $5$ is a square. The first ones are $7$, $43$, $67$, $103$ and $127$. They are all $\equiv 7$ or $43 \pmod{60}$. Reciprocity turns a question about squares modulo $p$ into a question about the class of $p$, and then Dirichlet's theorem gives the primes. @fig:anpr-symbols shows the classes modulo 60.
 
 ## Prescribed symbols
 

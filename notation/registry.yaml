@@ -3199,6 +3199,8 @@ symbols:
         meaning: 'the numerator of the transfer function H, as B(z)'
       - scope: T3/04-characters-l-functions
         meaning: the constant in the product of \xi(s, \chi) over its zeros, as B(\chi)
+      - scope: T3/05-primes-in-progressions
+        meaning: the constant in the sum of 1/p over a class, as B(q, a)
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
@@ -5907,6 +5909,8 @@ symbols:
         meaning: the rank r(D) of the periods of the differentials of W(D), for an effective divisor D
       - scope: P4/09-gaussian-processes
         meaning: the covariance r(h) of a stationary process at the difference h
+      - scope: T3/05-primes-in-progressions
+        meaning: the sum of a real character over the divisors of n, as r(n)
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -6063,6 +6067,8 @@ symbols:
     local:
       - scope: G6/07-abel-jacobi
         meaning: the vector of the integrals of \omega_1, \dots, \omega_g over c
+      - scope: T3/05-primes-in-progressions
+        meaning: the prime powers in a class, with the weights 1/k, as \Pi(x; q, a)
   # G2 Classical Geometry, Chapter 11
   - latex: '\iota_{.}'
     meaning: the inversion in a generalized circle C, as \iota_C, or in the circle with the centre a and the radius r, as \iota_{a,r}

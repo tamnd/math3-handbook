@@ -23,7 +23,7 @@ We need an exact rule for "ahead". After each odd prime $p \le 10^6$ compare $\p
 The class 1 leads for the first time at $p = 26\,861$, with $1\,473$ primes against $1\,472$. The next prime $26\,863$ is its twin, in the class 3, so this lead lasts for one prime. The next time is at $616\,841$.
 :::
 
-Chebyshev noticed the advantage of the class 3 in 1853, and it has the name Chebyshev's bias. Other moduli show it too. Modulo 3 the class 2 is ahead at every prime from 2 to $10^6$. Modulo 8 the class 1 is never ahead alone up to $10^6$, and it is the last class at the end. Modulo 5 the classes 2 and 3 share all the leads. The classes that lose are 1 modulo 3, 1 modulo 4, 1 modulo 8, and 1 and 4 modulo 5. These are the classes that contain squares.
+Chebyshev noticed the advantage of the class 3 in 1853, and it has the name Chebyshev's bias. Other moduli show it too. Modulo 3 the class 2 is ahead at every prime from 2 to $10^6$. Modulo 8 the class 1 is never ahead up to $10^6$, and it is the last class at the end. Modulo 5 the classes 2 and 3 share all the leads. The classes that lose are 1 modulo 3, 1 modulo 4, 1 modulo 8, and 1 and 4 modulo 5. These are the classes that contain squares.
 
 ## The squares of primes
 
@@ -81,7 +81,7 @@ So the class 1 is ahead for a positive share of the time, but this share is smal
 | $1000$ | 400 | 13 921 | $1.38$ |
 | $10^4$ | 4 000 | 477 461 | $1.42$ |
 
-Linnik proved in 1944 that $P(q) \le C q^A$ for all $q$, with two absolute constants $A$ and $C$ [@linnik1944]. One can take $A = 5.5$ [@heathbrown1992], and also $A = 5.2$ [@xylouris2009]. The table suggests that the truth is much smaller. Theorem @thm:anpr-prime-number gives no bound of this kind, since it does not say from which $x$ on it is useful for a given $q$.
+Linnik proved in 1944 that $P(q) \le C q^A$ for all $q$, with two absolute constants $A$ and $C$ [@linnik1944]. One can take $A = 5.5$ [@heathbrown1992], and also $A = 5.2$ [@xylouris2009]. The table suggests that the truth is much smaller. Our result @thm:anpr-prime-number gives no bound of this kind, since it does not say from which $x$ on it is useful for a given $q$.
 
 ::: check chk:anpr-races
 1. Which classes modulo 12 contain squares of primes above 3? Which class do you expect to be the last one in the race modulo 12?

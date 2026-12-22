@@ -43,6 +43,22 @@ func Units(q int) []int {
 	return units
 }
 
+// LastFirstPrime returns the greatest of the least primes in the classes prime to q, or 0 if a class has no prime up to x.
+func LastFirstPrime(q, x int) int {
+	missing, last := len(Units(q)), 0
+	seen := make([]bool, q)
+	EachPrime(x, func(p int) {
+		if a := p % q; !seen[a] && characters.GCD(a, q) == 1 {
+			seen[a], last = true, p
+			missing--
+		}
+	})
+	if missing > 0 {
+		return 0
+	}
+	return last
+}
+
 // LogSums returns for each class a modulo q the sum of log p/p over the primes p <= x with p ≡ a.
 func LogSums(x, q int) []float64 {
 	sums := make([]float64, q)

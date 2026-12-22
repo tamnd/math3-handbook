@@ -46,7 +46,7 @@ $$ \sum_{p \equiv a \, (q)} \frac{1}{p^s} = \frac{1 - \chi_1(a)}{\varphi(q)} \lo
 Half of the classes have $\chi_1(a) = 1$, and their primes would be so rare that $\sum \frac1p$ over them converges. The other classes would have twice their share. Nothing in the first step of the proof excludes such a world. We must show that a real character cannot have $\chi_1(p) = -1$ for almost all primes.
 
 ::: remark rem:anpr-ghost
-In the case of @eq:anpr-ghost the character $\chi_1$ would imitate the Möbius function: $\chi_1(p) = -1 = \mu(p)$ for most primes. The next section shows that $L(1, \chi_1)$ is then still positive. Chapter 6 asks for the same effect near the point 1: can $L(\beta, \chi_1) = 0$ for a real $\beta < 1$ that is very close to 1?
+In the case of @eq:anpr-ghost the character $\chi_1$ would imitate the Möbius function: $\chi_1(p) = -1 = \mu(p)$ for most primes. The next section shows that $L(1, \chi_1)$ is then still positive. Chapter 6 asks for the same effect near the point 1: can $L(\beta, \chi_1) = 0$ for a real $\beta < 1$ that is near 1?
 :::
 
 ::: check chk:anpr-complex

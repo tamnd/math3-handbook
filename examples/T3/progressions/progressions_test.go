@@ -54,6 +54,10 @@ func TestClassCount(t *testing.T) {
 			t.Errorf("the classes modulo %d have %d primes, want %d", q, sum, want)
 		}
 	}
+	c = ClassCount(million, 12) // exr:anpr-three-square
+	if got, want := [4]int{c[1], c[5], c[7], c[11]}, [4]int{19564, 19611, 19667, 19654}; got != want {
+		t.Errorf("modulo 12: %v, want %v", got, want)
+	}
 	near(t, "li(10^6)/4", pnt.Li(million)/4, 19656.6, 0.05)
 }
 
@@ -71,6 +75,21 @@ func TestRaceFour(t *testing.T) {
 	}
 	if r.Count[1] != 39175 || r.Count[3] != 39322 {
 		t.Errorf("counts %v", r.Count)
+	}
+}
+
+// The first lead of the class 1 modulo 4, and the greatest least primes of the classes: Section 5.7.
+func TestFirstPrimes(t *testing.T) {
+	if c := ClassCount(26861, 4); c[1] != 1473 || c[3] != 1472 {
+		t.Errorf("counts at the first lead: %v", c)
+	}
+	for q, want := range map[int]int{10: 19, 100: 487, 1000: 13921, 10000: 477461} {
+		if got := LastFirstPrime(q, 500000); got != want {
+			t.Errorf("P(%d) = %d, want %d", q, got, want)
+		}
+	}
+	if c := ClassCount(101111, 10000); c[1111] != 1 { // exr:anpr-last-digits
+		t.Errorf("%d primes up to 101111 end with 1111", c[1111])
 	}
 }
 

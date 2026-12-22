@@ -32,10 +32,10 @@ Each prime factor is 5 or ends with 1. This holds for all $n$, because $f$ is th
 
 ## Where it stops
 
-Now take the class 2 modulo 5. A number $N \equiv 2 \pmod 5$ can be a product of primes from other classes, for example $57 = 3 \cdot 19$ or $77 = 7 \cdot 11$. So from $N$ alone we cannot conclude that a prime of the class 2 divides $N$. The class $2$ generates the group of units modulo 5, and each class is a product of other classes.
+Now take the class 2 modulo 5. A number $N \equiv 2 \pmod 5$ can be a product of primes from other classes, for example $57 = 3 \cdot 19$ or $77 = 7 \cdot 11$. So the class of $N$ does not tell us that a prime of the class 2 divides $N$. The class $2$ generates the group of units modulo 5, and each class is a product of other classes.
 
 ::: pitfall pit:anpr-euclid
-"A number of the class $a$ has a prime factor of the class $a$" is false in general. For the class 3 modulo 4 it is true, because the only other class of odd numbers is the class 1, and this class is closed under multiplication.
+It is false in general that each number of the class $a$ has a prime factor of the class $a$. For the class 3 modulo 4 it is true, because the only other class of odd numbers is the class 1, and this class is closed under multiplication.
 :::
 
 So we need a tool that sees a single class. The formula @eq:anch-class-sum is such a tool. It writes a sum over one class as a combination of $\varphi(q)$ sums over all $n$, with the characters as coefficients. These sums are products over the primes, and we can study them as functions of $s$. For $q = 4$ this was the first example of Chapter 4: @ex:anch-two-classes shows that both odd classes contain infinitely many primes, because $L(s, \chi_{-4})$ stays between $\frac23$ and $1$ for $s > 1$. The next section does the same for all $q$, and it finds what is still missing.

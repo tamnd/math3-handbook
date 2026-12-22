@@ -145,7 +145,7 @@ The least primes of a class have the greatest influence. The class 2 modulo 5 be
 
 ## All values at 1
 
-To find $L(1, \chi)$ for all characters modulo $q$, use @alg:anch-l-value at $s = 1$. Its sums for the numbers $\frac aq$ do not depend on $\chi$. So it is enough to compute $\varphi(q)$ of them, and then each $L(1, \chi)$ is one sum with $\varphi(q)$ terms. For $q = 5$ this gives $0.864806 \pm 0.204153 i$ and $0.430409$. Such a list shows $L(1, \chi) \ne 0$ for one $q$. The theorem @thm:anpr-nonvanishing shows it for all.
+To find $L(1, \chi)$ for all characters modulo $q$, use @alg:anch-l-value at $s = 1$. Its sums for the numbers $\frac aq$ do not depend on $\chi$. So it is enough to compute $\varphi(q)$ of them, and then each $L(1, \chi)$ is one sum with $\varphi(q)$ terms. For $q = 5$ this gives $0.864806 \pm 0.204153 i$ and $0.430409$. Such a list shows $L(1, \chi) \ne 0$ for one $q$. The proof of @thm:anpr-nonvanishing shows it for all.
 
 ::: check chk:anpr-computing
 1. Why does @alg:anpr-class-count find the prime 2 in the class 2 for $q = 4$, and why is it not in the race?
