@@ -1,7 +1,7 @@
 ---
 title: Bán kính hội tụ
 source: content/D2-combinatorics/11-coefficient-asymptotics/02-acf-radius.md
-source_hash: "fdd0485f"
+source_hash: "ee805a06"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Sự kiện thứ hai là điều bất ngờ. Chuỗi Taylor của $1/(1 + x^2)
 
 Với một chuỗi có các hệ số không âm, trục thực là đủ để định vị một điểm kỳ dị gần nhất.
 
-::: theorem thm:acf-pringsheim (Vivanti và Pringsheim)
+::: theorem thm:acf-pringsheim (Vivanti và Pringsheim) {lean="none: not in Mathlib; needs the Taylor expansion of the sum at an inner point"}
 Cho $a_n \ge 0$ với mọi $n$, và cho $\sum a_n z^n$ có bán kính $R$ với $0 < R < \infty$. Khi đó hàm $A(z)$ không thể mở rộng thành một hàm giải tích trên bất kỳ đĩa nào quanh điểm $z = R$.
 :::
 

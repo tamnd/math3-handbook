@@ -78,7 +78,7 @@ In 1918 G. H. Hardy and S. Ramanujan found a formula that gives $p(n)$ as a sum 
 
 Let $\sigma(n)$ be the sum of the positive divisors of $n$, so $\sigma(6) = 1 + 2 + 3 + 6 = 12$. This function comes from multiplication and $p(n)$ comes from addition, but Euler found that $\sigma(n)$ satisfies the recurrence of $p(n)$ with one change.
 
-::: theorem thm:ptid-sigma-recurrence (Euler's recurrence for the sum of divisors)
+::: theorem thm:ptid-sigma-recurrence (Euler's recurrence for the sum of divisors) {lean="none: needs the logarithmic derivative of the Euler product"}
 Put $\sigma(m) = 0$ for $m < 0$. For each $n \ge 1$,
 $$ \sigma(n) = \sum_{k \ge 1} (-1)^{k+1} \Bigl( \sigma\bigl(n - \tfrac{k(3k-1)}{2}\bigr) + \sigma\bigl(n - \tfrac{k(3k+1)}{2}\bigr) \Bigr) , $$ {#eq:ptid-sigma-recurrence}
 where a term $\sigma(0)$ is read as $n$.

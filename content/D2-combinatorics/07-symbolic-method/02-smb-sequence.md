@@ -16,7 +16,7 @@ $$ \operatorname{SEQ}(\mathcal{B}) = \mathcal{E} + \mathcal{B} + \mathcal{B} \ti
 
 The empty sequence, with $k = 0$, is the object of size 0. The condition $b_0 = 0$ is needed. If $\mathcal{B}$ had an object $\varepsilon$ of size 0, then the sequences $(\varepsilon)$, $(\varepsilon, \varepsilon)$, $(\varepsilon, \varepsilon, \varepsilon)$ and so on would all have the size 0, and $\operatorname{SEQ}(\mathcal{B})$ would not be a class.
 
-::: theorem thm:smb-sequence (The sequence construction)
+::: theorem thm:smb-sequence (The sequence construction) {lean="none: needs `Nat.card` of the fibers of lists of an infinite class, long"}
 Let $\mathcal{B}$ be a class with $b_0 = 0$. Then $\operatorname{SEQ}(\mathcal{B})$ is a class, and its generating function is
 $$ \operatorname{SEQ}(\mathcal{B})(x) = \frac{1}{1 - B(x)} . $$ {#eq:smb-sequence}
 :::
