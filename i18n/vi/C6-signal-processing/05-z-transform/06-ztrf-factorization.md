@@ -1,7 +1,7 @@
 ---
 title: "Phân tích một phổ công suất thành thừa số"
 source: content/C6-signal-processing/05-z-transform/06-ztrf-factorization.md
-source_hash: "00000000"
+source_hash: "17e9b533"
 translator: agent
 reviewed_by: ""
 ---

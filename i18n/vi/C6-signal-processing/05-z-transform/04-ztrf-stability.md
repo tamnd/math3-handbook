@@ -1,7 +1,7 @@
 ---
 title: "Xét tính ổn định mà không cần nghiệm"
 source: content/C6-signal-processing/05-z-transform/04-ztrf-stability.md
-source_hash: "00000000"
+source_hash: "5c7ec685"
 translator: agent
 reviewed_by: ""
 ---

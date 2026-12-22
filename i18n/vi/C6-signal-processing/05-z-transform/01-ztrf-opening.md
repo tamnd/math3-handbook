@@ -1,7 +1,7 @@
 ---
 title: "Xóa một tiếng vọng"
 source: content/C6-signal-processing/05-z-transform/01-ztrf-opening.md
-source_hash: "00000000"
+source_hash: "4805b388"
 translator: agent
 reviewed_by: ""
 ---

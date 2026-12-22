@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C6-signal-processing/05-z-transform/exercises.md
-source_hash: "00000000"
+source_hash: "713b870d"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Laplace"
 source: content/C6-signal-processing/05-z-transform/09-ztrf-laplace.md
-source_hash: "00000000"
+source_hash: "037ab918"
 translator: agent
 reviewed_by: ""
 ---

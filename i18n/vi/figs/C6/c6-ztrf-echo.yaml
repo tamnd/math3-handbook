@@ -1,0 +1,7 @@
+# The labels of figs/C6/c6-ztrf-echo.py in Vietnamese.
+# Alt: Ba đồ thị. Đồ thị thứ nhất có âm thanh ngắn ở trên và bản ghi ở dưới, trong đó một bản sao của âm thanh đến sau tại 40 với độ lớn 0.6. Đồ thị thứ hai có các thanh đứng tại 0, 40, 80, 120 và 160 với các chiều cao 1, -0.6, 0.36, -0.216 và 0.13. Đồ thị thứ ba có hai hàng: một đường nét đứt gồm âm thanh và một bản sao nhỏ tại 80, và một đường nét liền chỉ có âm thanh.
+"(a)~the sound and the record": "(a)~âm thanh và bản ghi"
+"(b)~the inverse filter": "(b)~bộ lọc nghịch đảo"
+"(c)~after the filter": "(c)~sau bộ lọc"
+"two taps": "hai hệ số"
+"all taps": "mọi hệ số"

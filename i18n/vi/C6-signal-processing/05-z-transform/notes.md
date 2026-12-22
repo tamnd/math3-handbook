@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/C6-signal-processing/05-z-transform/notes.md
-source_hash: "00000000"
+source_hash: "00810ef5"
 translator: agent
 reviewed_by: ""
 ---

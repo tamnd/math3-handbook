@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi z"
 source: content/C6-signal-processing/05-z-transform/index.md
-source_hash: "00000000"
+source_hash: "235fc6d9"
 translator: agent
 reviewed_by: ""
 ---

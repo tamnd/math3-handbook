@@ -1,7 +1,7 @@
 ---
 title: "Làm tròn các hệ số"
 source: content/C6-signal-processing/05-z-transform/08-ztrf-realization.md
-source_hash: "00000000"
+source_hash: "f1d4b253"
 translator: agent
 reviewed_by: ""
 ---

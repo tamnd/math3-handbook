@@ -1,7 +1,7 @@
 ---
 title: "Cực điểm, không điểm và hình dạng độ lợi"
 source: content/C6-signal-processing/05-z-transform/05-ztrf-geometry.md
-source_hash: "00000000"
+source_hash: "949423b0"
 translator: agent
 reviewed_by: ""
 ---

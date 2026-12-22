@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C6-signal-processing/05-z-transform/solutions.md
-source_hash: "00000000"
+source_hash: "4c02bcf6"
 translator: agent
 reviewed_by: ""
 ---
@@ -158,7 +158,7 @@ $$ \Big| \tilde p - p + \frac{E(p)}{S(p)} \Big| = \Big| \frac{E(p)}{S(p)} - \fra
 :::
 
 ::: hint exr:ztrf-schur-algorithm
-1. Ánh xạ $u \mapsto \frac{u - \gamma_0}{1 - \bar\gamma_0 u}$ đưa hình tròn đơn vị đóng vào chính nó. Vậy $g = \frac{f - \gamma_0}{1 - \bar\gamma_0 f}$ có $|g| \le 1$ và $g(0) = 0$. Áp dụng định lý môđun cực đại cho $\frac{g(z)}{z}$ trên các hình tròn $|z| \le \rho$ rồi cho $\rho \to 1$.
+1. Ánh xạ $u \mapsto \frac{u - \gamma_0}{1 - \bar\gamma_0 u}$ đưa hình tròn đơn vị đóng vào chính nó. Vậy $g = \frac{f - \gamma_0}{1 - \bar\gamma_0 f}$ có $|g| \le 1$ và $g(0) = 0$. Áp dụng nguyên lý môđun cực đại cho $\frac{g(z)}{z}$ trên các hình tròn $|z| \le \rho$ rồi cho $\rho \to 1$.
 2. Nhân với $P^*$: $f_1 = \frac{P - \gamma P^*}{z\, (P^* - \bar\gamma P)}$ với $\gamma = P(0)$. Tử là $(1 - |\gamma|^2)\, z\, Q$. Biểu thức trong ngoặc ở mẫu là tử viết theo thứ tự đảo ngược với bậc $N$, và đó là $(1 - |\gamma|^2)\, Q^*$.
 3. Quá trình chỉ có thể kết thúc tại một giá trị có môđun $1$. Hãy tìm các hàm $f$ có tính chất này, và so sánh với phần 2.
 :::

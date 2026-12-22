@@ -1,7 +1,7 @@
 ---
 title: "Từ mạch điện đến bộ lọc đệ quy"
 source: content/C6-signal-processing/05-z-transform/07-ztrf-bilinear.md
-source_hash: "00000000"
+source_hash: "32fdb9ed"
 translator: agent
 reviewed_by: ""
 ---
