@@ -8,7 +8,7 @@ The rules of @prop:ftr-rules for translation, modulation and conjugation hold on
 $$ \mathcal{F}\big(f(\cdot - h)\big)(\xi) = e^{-2\pi i h \cdot \xi} \mathcal{F} f(\xi) , \quad \mathcal{F}\big(e^{2\pi i x \cdot \eta} f\big)(\xi) = \mathcal{F} f(\xi - \eta) , \quad \mathcal{F} \overline{f}(\xi) = \overline{\mathcal{F} f(-\xi)} , $$ {#eq:plch-rules}
 almost everywhere. Indeed, by part 2 of @thm:plch-plancherel they hold on $L^1 \cap L^2$, which contains the dense set $\mathcal{S}(\mathbb{R}^n)$. Each side is a continuous function of $f$ with values in $L^2$, by part 1. So each rule extends to $L^2$.
 
-::: proposition prop:plch-product (Transform of a product)
+::: proposition prop:plch-product (Transform of a product) {lean="none: Mathlib has no transform of a product of two L2 functions as a convolution"}
 Let $f, g \in L^2(\mathbb{R}^n)$. Then $f g \in L^1(\mathbb{R}^n)$, the integral
 $$ (\mathcal{F} f * \mathcal{F} g)(\xi) = \int \mathcal{F} f(\zeta) \, \mathcal{F} g(\xi - \zeta) \, d\zeta $$
 converges absolutely for every $\xi$, and $\widehat{f g}(\xi) = (\mathcal{F} f * \mathcal{F} g)(\xi)$ for every $\xi$.
@@ -26,7 +26,7 @@ For $f \in L^2(\mathbb{R}^n)$, the autocorrelation of $f$ is
 $$ A_f(x) = \int \overline{f(y)} \, f(y + x) \, dy = \langle f, f(\cdot + x) \rangle . $$ {#eq:plch-autocorrelation}
 It measures how much $f$ looks like its own translate. By the Cauchy-Schwarz inequality it is defined for every $x$, with $|A_f(x)| \le A_f(0) = \lVert f \rVert_2^2$. It is continuous, by the continuity of translation in $L^2$ (@prop:lsp-translation).
 
-::: proposition prop:plch-autocorrelation (The autocorrelation and $|\hat f|^2$)
+::: proposition prop:plch-autocorrelation (The autocorrelation and $|\hat f|^2$) {lean="none: Mathlib has no autocorrelation of a function"}
 Let $f \in L^2(\mathbb{R}^n)$. Then $|\mathcal{F} f|^2 \in L^1(\mathbb{R}^n)$, and for every $x$
 $$ A_f(x) = \int |\mathcal{F} f(\xi)|^2 \, e^{2\pi i x \cdot \xi} \, d\xi . $$ {#eq:plch-autocorrelation-transform}
 If moreover $A_f \in L^1(\mathbb{R}^n)$, then $\hat A_f = |\mathcal{F} f|^2$ almost everywhere.

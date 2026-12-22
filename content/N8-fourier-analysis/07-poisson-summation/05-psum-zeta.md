@@ -22,7 +22,7 @@ The volume T1 on number theory defines, for an odd prime $p$, the Gauss sum with
 The partial sums of $G(p)$, joined by unit steps from $0$. (a) $p = 5$: the path ends at $\sqrt5 = 2.2361$ on the real axis. (b) $p = 13$: the path ends at $\sqrt{13} = 3.6056$. The steps for $n$ and $p - n$ are equal, so the second half of the path repeats the first half in the reverse order.
 :::
 
-::: proposition prop:psum-gauss-sum (The value of the Gauss sum)
+::: proposition prop:psum-gauss-sum (The value of the Gauss sum) {lean="none: Mathlib has the square of a Gauss sum but not the sign of the quadratic Gauss sum"}
 For every integer $N \ge 1$,
 $$ G(N) = \frac{(1 + i)(1 + i^{-N})}{2} \, \sqrt N . $$ {#eq:psum-gauss-sum}
 In particular, for an odd prime $p$, $G(p) = \sqrt p$ if $p \equiv 1 \pmod 4$ and $G(p) = i\sqrt p$ if $p \equiv 3 \pmod 4$.

@@ -1,14 +1,14 @@
 ---
 title: "Định lý Plancherel và công thức nghịch đảo"
 source: content/N8-fourier-analysis/10-pontryagin-duality/06-pont-plancherel.md
-source_hash: "c08e9994"
+source_hash: "47e0450f"
 translator: agent
 reviewed_by: ""
 ---
 
 Theo @prop:pont-gelfand nhóm $\hat G$ có một độ đo Haar, sai khác một thừa số. Công thức nghịch đảo cố định thừa số này.
 
-::: theorem thm:pont-inversion (Nghịch đảo trên $G$)
+::: theorem thm:pont-inversion (Nghịch đảo trên $G$) {lean="none: Mathlib has no Fourier inversion on a locally compact abelian group"}
 Cho $G$ là một nhóm LCA với độ đo Haar $dx$. Có đúng một độ đo Haar $d\chi$ trên $\hat G$ sao cho mọi $f \in L^1(G)$ với $\hat f \in L^1(\hat G)$ thỏa mãn
 $$ f(x) = \int_{\hat G} \hat f(\chi) \, \chi(x) \, d\chi $$ {#eq:pont-inversion}
 với hầu hết mọi $x \in G$, và với mọi $x$ nếu $f$ liên tục.
@@ -16,7 +16,7 @@ với hầu hết mọi $x \in G$, và với mọi $x$ nếu $f$ liên tục.
 
 Độ đo $d\chi$ là độ đo đối ngẫu của $dx$. Nếu ta thay $dx$ bằng $c \, dx$, thì $\hat f$ được nhân với $c$, nên $d\chi$ được thay bằng $c^{-1} d\chi$.
 
-::: theorem thm:pont-plancherel (Định lý Plancherel trên $G$)
+::: theorem thm:pont-plancherel (Định lý Plancherel trên $G$) {lean="none: Mathlib has no Plancherel theorem on a locally compact abelian group"}
 Cho $G$ là một nhóm LCA, và cho $\hat G$ mang độ đo đối ngẫu. Nếu $f \in L^1(G) \cap L^2(G)$, thì $\hat f \in L^2(\hat G)$ và
 $$ \int_G |f(x)|^2 \, dx = \int_{\hat G} |\hat f(\chi)|^2 \, d\chi . $$ {#eq:pont-plancherel}
 Ánh xạ $f \mapsto \hat f$ mở rộng theo đúng một cách thành một toán tử unita từ $L^2(G)$ lên $L^2(\hat G)$.

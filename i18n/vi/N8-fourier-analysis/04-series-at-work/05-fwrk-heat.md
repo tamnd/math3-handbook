@@ -1,7 +1,7 @@
 ---
 title: "Phương trình truyền nhiệt trên đường tròn"
 source: content/N8-fourier-analysis/04-series-at-work/05-fwrk-heat.md
-source_hash: "c7ec7aec"
+source_hash: "a69b33e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Fourier tìm các nghiệm có dạng $u = a(t) b(\theta)$. Khi đó $a' b = a b
 
 Định lý tiếp theo chứng minh rằng phỏng đoán này là một nghiệm, và là nghiệm duy nhất.
 
-::: theorem thm:fwrk-heat (Phương trình truyền nhiệt trên đường tròn)
+::: theorem thm:fwrk-heat (Phương trình truyền nhiệt trên đường tròn) {lean="none: Mathlib has no heat equation on the circle"}
 Cho $f$ liên tục trên $\mathbb{T}$ với $\sum_n |\hat f(n)| < \infty$. Định nghĩa $u$ bởi @eq:fwrk-heat-series với $t > 0$, và đặt $u(\theta, 0) = f(\theta)$.
 
 1. Hàm $u$ có đạo hàm riêng mọi cấp trên $\mathbb{T} \times (0, \infty)$, nhận được bằng cách lấy đạo hàm từng số hạng, và $u_t = u_{\theta\theta}$ ở đó.
