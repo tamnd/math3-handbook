@@ -15,7 +15,7 @@ Let $G$ be a graph with the vertices $1, \dots, n$, and take a variable $x_{ij}$
 
 The matrix is skew-symmetric: $T^{\mathsf T} = -T$. Its determinant is a polynomial in the variables $x_{ij}$, with integer coefficients. @exr:gmat-tutte-matrix asked for the following theorem of Tutte [@tutte1947]. We prove it here.
 
-::: theorem thm:gmx-tutte-matrix (Tutte's determinant theorem)
+::: theorem thm:gmx-tutte-matrix (Tutte's determinant theorem) {lean="none: the Tutte matrix is not in Mathlib; the expansion of its determinant is long"}
 The polynomial $\det T(G)$ is not zero if and only if $G$ has a perfect matching. For each perfect matching $M$, the monomial $\prod_{e \in M} x_e^2$ has the coefficient 1 in $\det T(G)$.
 :::
 
@@ -52,7 +52,7 @@ $$ \Pr[p = 0] \le \Pr[A] + \Pr[p = 0 \text{ and not } A] \le \frac{d - t}{\lvert
 ::: lean thm:gmx-schwartz-zippel
 :::
 
-::: corollary cor:gmx-random-matching-test (A random test for a perfect matching)
+::: corollary cor:gmx-random-matching-test (A random test for a perfect matching) {lean="none: rests on Tutte's determinant theorem"}
 Let $G$ have $n$ vertices and let $q$ be a prime. Give each variable of $T(G)$ a value from $\{0, 1, \dots, q - 1\}$, independently and uniformly, and compute the determinant modulo $q$. If $G$ has no perfect matching, the result is always 0. If $G$ has one, the result is 0 with probability at most $n/q$.
 :::
 
@@ -89,7 +89,7 @@ return RankModP(t) == n // the determinant is nonzero modulo P
 
 Gaussian elimination takes about $n^3$ operations. The rank also gives the size of a maximum matching, by a theorem of L. Lovász [@lovasz1979].
 
-::: theorem thm:gmx-lovasz-rank (The rank of the Tutte matrix)
+::: theorem thm:gmx-lovasz-rank (The rank of the Tutte matrix) {lean="none: rests on the Tutte matrix and the Tutte-Berge formula"}
 The rank of $T(G)$ over the field of rational functions in the variables $x_{ij}$ is $2\nu(G)$.
 :::
 
@@ -101,7 +101,7 @@ A domino covers two adjacent squares of a board. A tiling of an $m \times n$ boa
 
 For wider boards no such short recurrence is known. P. W. Kasteleyn, and independently H. N. V. Temperley and M. E. Fisher, found a product formula [@kasteleyn1961; @temperley1961].
 
-::: theorem thm:gmx-kasteleyn (Kasteleyn's formula)
+::: theorem thm:gmx-kasteleyn (Kasteleyn's formula) {lean="none: needs Pfaffians and plane graphs, which Mathlib does not have"}
 The number of domino tilings of an $m \times n$ board is
 $$ \prod_{j=1}^{\lceil m/2 \rceil} \prod_{k=1}^{\lceil n/2 \rceil} \left( 4\cos^2\frac{\pi j}{m+1} + 4\cos^2\frac{\pi k}{n+1} \right) . $$
 :::

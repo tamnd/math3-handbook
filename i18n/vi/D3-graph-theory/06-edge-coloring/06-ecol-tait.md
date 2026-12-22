@@ -1,7 +1,7 @@
 ---
 title: Tô màu Tait và định lý bốn màu
 source: content/D3-graph-theory/06-edge-coloring/06-ecol-tait.md
-source_hash: "ba4efa3d"
+source_hash: "a5f5efca"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Vậy ba cặp khác $00$ có thể dùng làm ba màu của một tô màu Tait
 
 Ta dùng một số sự kiện về đồ thị phẳng đã vẽ từ Chương 12. Trong một đồ thị phẳng đã vẽ, một cạnh nằm trên một chu trình có hai mặt khác nhau ở hai bên, theo định lý đường cong Jordan (@thm:col-jordan), còn một cầu có cùng một mặt ở cả hai bên. Mọi đồ thị phẳng đã vẽ đơn có ít nhất ba đỉnh đều là một đồ thị con bao trùm của một đồ thị tam giác phân phẳng, tức một đồ thị phẳng đã vẽ đơn trong đó mọi mặt được bao bởi một tam giác. Đồ thị đối ngẫu của một đồ thị phẳng đã vẽ có một đỉnh trong mỗi mặt và một cạnh cắt ngang mỗi cạnh, và nó là một đa đồ thị phẳng đã vẽ. Đồ thị đối ngẫu của một đồ thị tam giác phân có ít nhất bốn đỉnh là đồ thị bậc ba và không có cầu.
 
-::: theorem thm:ecol-tait (Định lý Tait)
+::: theorem thm:ecol-tait (Định lý Tait) {lean="none: needs plane graphs and the four color theorem, which Mathlib does not have"}
 Định lý bốn màu đúng khi và chỉ khi mọi đồ thị phẳng đã vẽ bậc ba không có cầu đều có một tô màu Tait.
 :::
 
