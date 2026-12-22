@@ -18,7 +18,7 @@ The shift is an automorphism of $\mathsf{Ch}(\mathcal{A})$ with $C[n][m] = C[n+m
 A complex and its shift. The term $C^i$ stands in degree $i - 1$ in $C[1]$, and every differential has changed its sign.
 :::
 
-Without the sign we would get a complex $C'$ that is isomorphic to $C[1]$, by $(-1)^i$ in degree $i$. The sign is still the right choice. The rule of signs of @sec:chcx-hom-tensor produces it, and Chapter 2 needs it: there $A[1]$ is a quotient of the cone of a morphism $A \to B$, and the differential of the cone is $-d_A$ on this quotient.
+Without the sign we would get a complex $C'$ that is isomorphic to $C[1]$, by $(-1)^i$ in degree $i$. The sign is still the right choice. The rule of signs of @sec:chcx-hom-tensor produces it. And in Chapter 2 the complex $A[1]$ is a quotient of the cone of a morphism $A \to B$, with the differential $-d_A$.
 
 ## Truncation
 
@@ -33,7 +33,7 @@ $$ \tau^{\ge n} C\colon \ \cdots \to 0 \to C^n/B^n(C) \to C^{n+1} \to C^{n+2} \t
 There are canonical morphisms $\tau^{\le n}C \to C \to \tau^{\ge n}C$. The first is an isomorphism on $H^i$ for $i \leq n$, and $H^i(\tau^{\le n}C) = 0$ for $i > n$. The second is an isomorphism on $H^i$ for $i \geq n$, and $H^i(\tau^{\ge n}C) = 0$ for $i < n$. @fig:chcx-truncation shows both.
 
 ::: figure fig:chcx-truncation {fig=a10-chcx-truncation width=0.95}
-A complex and its truncations at $n = 1$. The coloured dots mark the degrees in which the cohomology may be nonzero. In $\tau^{\le 1}C$ the last term is $Z^1$, and in $\tau^{\ge 1}C$ the first term is $C^1/B^1$. Both keep $H^1$.
+A complex and its truncations at $n = 1$. The colored dots mark the degrees in which the cohomology may be nonzero. In $\tau^{\le 1}C$ the last term is $Z^1$, and in $\tau^{\ge 1}C$ the first term is $C^1/B^1$. Both keep $H^1$.
 :::
 
 ::: proposition prop:chcx-truncation (Truncations and the quotient)

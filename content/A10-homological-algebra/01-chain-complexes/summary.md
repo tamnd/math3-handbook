@@ -15,7 +15,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathsf{Ch}(\mathcal{A})$, $\mathsf{K}(\mathcal{A})$ | complexes in 𝒜 with morphisms of complexes, and with homotopy classes | @sec:chcx-complexes, @sec:chcx-homotopy |
+| $\mathsf{Ch}(\mathcal{A})$ | the category of the complexes in an abelian category | @sec:chcx-complexes |
+| $\mathsf{K}(\mathcal{A})$ | the homotopy category of the complexes in an abelian category | @sec:chcx-homotopy |
 | $Z^i(C)$, $B^i(C)$, $H^i(C)$ | cocycles, coboundaries, cohomology | @sec:chcx-complexes |
 | $C[n]$ | the shift by n | @sec:chcx-shift |
 | $\tau^{\le n}C$, $\tau^{\ge n}C$ | the truncations at n | @sec:chcx-shift |

@@ -28,7 +28,7 @@ So $C$ is acyclic exactly when it is an exact sequence. For a chain complex, $H_
 $$ 0 \to Z^i(C) \to C^i \to B^{i+1}(C) \to 0, \qquad 0 \to B^i(C) \to Z^i(C) \to H^i(C) \to 0 . $$ {#eq:chcx-two-sequences}
 
 ::: figure fig:chcx-anatomy {fig=a10-chcx-anatomy width=0.95}
-Three terms of a complex. Each bar is an object $C^i$. The coboundaries $B^i$ lie inside the cocycles $Z^i$, and the coloured part between them is the cohomology $H^i$. The differential kills $Z^i$ and sends the rest of $C^i$ onto $B^{i+1}$.
+Three terms of a complex. Each bar is an object $C^i$. The coboundaries $B^i$ lie inside the cocycles $Z^i$, and the colored part between them is the cohomology $H^i$. The differential kills $Z^i$ and sends the rest of $C^i$ onto $B^{i+1}$.
 :::
 
 The cohomology is also a kernel. The differential induces a morphism $C^i/B^i(C) \to Z^{i+1}(C)$, and the sequence
@@ -76,14 +76,14 @@ Input: a bounded complex with $C^i = \mathbb{Z}^{n_i}$ and integer matrices $d^i
 h := make(map[int]Group)
 rank, torsion := 0, []int64(nil) // of the differential into degree i
 for i := c.Low; i <= c.High(); i++ {
-	r, t := smithData(c.D(i))
-	h[i] = Group{Rank: c.Dim(i) - r - rank, Torsion: torsion}
-	rank, torsion = r, t
+    r, t := smithData(c.D(i))
+    h[i] = Group{Rank: c.Dim(i) - r - rank, Torsion: torsion}
+    rank, torsion = r, t
 }
 ```
 
 ::: check chk:chcx-complexes
 1. A chain complex has $C_2 = \mathbb{Z}$, $C_1 = \mathbb{Z}^2$ and $C_0 = \mathbb{Z}$. In which degrees do these groups lie when we read it as a cochain complex?
-2. A complex of vector spaces has the terms $k^2 \to k^3 \to k^2$ in the degrees $0, 1, 2$, and $H^0 = H^2 = 0$. What is the dimension of $H^1$?
+2. A complex of vector spaces has the terms $k^2 \to k^5 \to k^2$ in the degrees $0, 1, 2$, and $H^0 = H^2 = 0$. What is the dimension of $H^1$?
 3. Why is $H^i(C)$ a quotient of $Z^i(C)$ and a subobject of $C^i/B^i(C)$?
 :::

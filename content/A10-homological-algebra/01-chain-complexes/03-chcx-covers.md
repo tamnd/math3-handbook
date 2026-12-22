@@ -86,7 +86,7 @@ is exact. If $f$ is mono, so is $\ker a \to \ker b$. If $g'$ is epi, so is $\ope
 
 *The rule.* Let $x, p_1, y_1, w_1$ be as in @eq:chcx-snake-rule. After a cover $x p_1 = p t$ for some $t$, since $p$ is epi. Then $g(y_1 - yt) = \kappa(xp_1 - pt) = 0$, so after a cover $y_1 - yt = fv$. As before $w_1 - wt = av$, so $\pi w_1 = \pi wt = \delta pt = \delta x p_1$. The rule with $x = 1$ determines $\delta$.
 
-*Exactness.* The composites of two neighbours are $0$. For the two with $\delta$ this follows from the rule. If $x$ comes from $\ker b$, take $w = 0$. And $\pi w$ goes to the class of $f'w = by$ in $\operatorname{coker} b$, which is $0$. Now we use @prop:chcx-exact-covers.
+*Exactness.* The composites of two neighbors are $0$. For the two with $\delta$ this follows from the rule. If $x$ comes from $\ker b$, take $w = 0$. And $\pi w$ goes to the class of $f'w = by$ in $\operatorname{coker} b$, which is $0$. Now we use @prop:chcx-exact-covers.
 
 - At $\ker b$: let $x\colon X \to B$ satisfy $bx = 0$ and $gx = 0$. After a cover $x = fv$. Then $f'av = bfv = 0$, so $av = 0$, and $v$ factors through $\ker a$.
 - At $\ker c$: let $\delta x = 0$, and choose $y$ and $w$ after a cover as in the rule. Then $\pi w = 0$, so after a cover $w = av$. So $b(y - fv) = f'w - f'av = 0$, and $y - fv$ factors through $\ker b$ and goes to $gy = \kappa x$.

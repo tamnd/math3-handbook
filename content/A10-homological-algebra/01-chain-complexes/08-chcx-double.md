@@ -35,12 +35,12 @@ Input: a bounded double complex of free groups, with the matrices of $d_I$ and $
 
 ```go file=examples/A10/chcx/total.go region=total
 for _, s := range at[n] { // the blocks (p, q) with p + q = n
-	if t, ok := offset[[2]int{s.p + 1, s.q}]; ok {
-		put(d, t, s.offset, 1, c.DI(s.p, s.q))
-	}
-	if t, ok := offset[[2]int{s.p, s.q + 1}]; ok {
-		put(d, t, s.offset, sign(s.p), c.DII(s.p, s.q))
-	}
+    if t, ok := offset[[2]int{s.p + 1, s.q}]; ok {
+        put(d, t, s.offset, 1, c.DI(s.p, s.q))
+    }
+    if t, ok := offset[[2]int{s.p, s.q + 1}]; ok {
+        put(d, t, s.offset, sign(s.p), c.DII(s.p, s.q))
+    }
 }
 ```
 
@@ -55,7 +55,7 @@ Let $C$ be a double complex in an abelian category, and suppose that there are $
 :::
 
 ::: proof
-Let $x\colon X \to \operatorname{Tot}(C)^n$ satisfy $Dx = 0$. Write $x^p$ for its component in $C^{p, n-p}$. The component of $Dx$ in $C^{p+1, n-p}$ is
+@fig:chcx-staircase shows the steps. Let $x\colon X \to \operatorname{Tot}(C)^n$ satisfy $Dx = 0$. Write $x^p$ for its component in $C^{p, n-p}$. The component of $Dx$ in $C^{p+1, n-p}$ is
 $$ d_I x^p + (-1)^{p+1} d_{II} x^{p+1} = 0 . $$ {#eq:chcx-staircase}
 Only the $p$ with $p_0 \leq p \leq n - q_0$ occur. Let $P$ be the largest $p$ with $x^p \neq 0$. By @eq:chcx-staircase, $d_I x^P = 0$. The row is exact, so after a cover $x^P = d_I y$ with $y$ into $C^{P-1, n-P}$. Then $x - Dy$ is again killed by $D$, and its components are $0$ for $p \geq P$, since $Dy$ has the components $d_I y$ and $\pm d_{II} y$ in the columns $P$ and $P - 1$. We repeat this. The largest column decreases, and after finitely many steps no component is left. So $x$ is $D$ of a sum of the $y$, after a cover. By @prop:chcx-exact-covers, $\operatorname{Tot}(C)$ is exact.
 
@@ -66,7 +66,7 @@ For columns, exchange $p$ and $q$. The new total differential is $d_{II} + (-1)^
 The staircase in the proof, for $p_0 = q_0 = 0$ and $n = 3$. The cocycle $x$ has one component on each point of the diagonal. The chase starts at the bottom right, where $d_I x^3 = 0$. Each $y$ removes the last component and changes the one before it.
 :::
 
-@fig:chcx-staircase shows the chase. In the first column the exactness of a row says that $d_I$ is mono, and there the last component is $0$ by itself. The hypothesis on the zeros is needed, because the staircase must end (@exr:chcx-two-totals).
+In the first column the exactness of a row says that $d_I$ is mono, and there the last component is $0$ by itself. The hypothesis on the zeros is needed, because the staircase must end (@exr:chcx-two-totals).
 
 We turn the theorem into a comparison. For this we put a morphism of complexes into one complex that is exact when the morphism is a quasi-isomorphism.
 

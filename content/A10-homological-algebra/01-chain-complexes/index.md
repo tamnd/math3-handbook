@@ -5,7 +5,7 @@ title: Chain complexes and homology
 Take the derivative as a linear map on the polynomials in one variable. Over the rational numbers every polynomial is a derivative, and only the constants have the derivative $0$. Over the field $\mathbb{F}_3$ with three elements the derivative of $x^3$ is $3x^2 = 0$, and no polynomial has the derivative $x^2$. @fig:chcx-derivative shows both cases. What does a map between two spaces remember, once we forget the names of the elements?
 
 ::: figure fig:chcx-derivative {fig=a10-chcx-derivative width=0.95}
-The derivative $x^n \mapsto n x^{n-1}\,dx$ on the monomials. Left: over $\mathbb{Q}$ only the constant $1$ goes to $0$, and every monomial on the right is reached. Right: over $\mathbb{F}_3$ the monomials $1, x^3, x^6, \dots$ go to $0$, and $x^2\,dx$, $x^5\,dx$, $x^8\,dx$, … are not reached. The coloured dots are the cohomology.
+The derivative $x^n \mapsto n x^{n-1}\,dx$ on the monomials. Left: over $\mathbb{Q}$ only the constant $1$ goes to $0$, and every monomial on the right is reached. Right: over $\mathbb{F}_3$ the monomials $1, x^3, x^6, \dots$ go to $0$, and $x^2\,dx$, $x^5\,dx$, $x^8\,dx$ and so on are not reached. The colored dots are the cohomology.
 :::
 
 A complex is a sequence of maps in which two steps in a row give $0$. This chapter builds the category of complexes in any abelian category, and the two ways to say that a morphism of complexes loses nothing. One is a homotopy, which every additive functor keeps. The other is an isomorphism on cohomology, which many functors destroy. The gap between the two is the subject of the book: derived functors exist because of it. The chapter also fixes the signs of the book, and it ends with a table of them.
