@@ -1,0 +1,6 @@
+title: Path properties of Brownian motion
+budget: 28
+concepts: [blumenthal-zero-one-law, levy-modulus-theorem, point-of-increase, brownian-zero-set]
+figures: [p4-bpth-opening, p4-bpth-map, p4-bpth-blumenthal, p4-bpth-modulus, p4-bpth-lil, p4-bpth-inversion, p4-bpth-local-maxima, p4-bpth-increase, p4-bpth-zeros, p4-bpth-variation]
+sources: [khinchin1924, paley1933b, levy1937, levy1948, blumenthal1957, dvoretzky1961, morters2010, durrett2019, mathlib2026]
+code: P4

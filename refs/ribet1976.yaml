@@ -1,0 +1,11 @@
+key: ribet1976
+type: article
+authors: [Kenneth A. Ribet]
+title: A modular construction of unramified p-extensions of Q(μ_p)
+journal: Inventiones Mathematicae
+volume: 34
+year: 1976
+pages: 151-162
+doi: 10.1007/BF01403065
+open: false
+note: Proves the converse of Herbrand's theorem. If p divides the numerator of a Bernoulli number B_k with k even and 2 ≤ k ≤ p - 3, then the matching part of the p-part of the class group of the p-th cyclotomic field is not trivial.

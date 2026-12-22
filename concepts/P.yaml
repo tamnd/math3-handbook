@@ -3647,6 +3647,108 @@
     vi: [hồi quy bằng quá trình Gauss]
   home: P4/09-gaussian-processes/07-gpr-regression
   prerequisites: [covariance-function, gaussian-random-vector]
+
+- id: blumenthal-zero-one-law
+  term:
+    en: Blumenthal's 0-1 law
+    vi: luật 0-1 Blumenthal
+  forms:
+    en: [Blumenthal 0-1 law]
+    vi: [luật 0-1 của Blumenthal]
+  home: P4/11-brownian-paths/02-bpth-blumenthal
+  prerequisites: [brownian-motion, filtration, kolmogorov-zero-one-law]
+- id: levy-modulus-theorem
+  term:
+    en: Lévy's modulus of continuity theorem
+    vi: định lý môđun liên tục Lévy
+  forms:
+    en: [Lévy modulus of continuity]
+    vi: [môđun liên tục Lévy]
+  home: P4/11-brownian-paths/03-bpth-modulus
+  prerequisites: [brownian-motion, modulus-of-continuity]
+- id: point-of-increase
+  term:
+    en: point of increase
+    vi: điểm tăng
+  forms:
+    en: [points of increase]
+    vi: [các điểm tăng]
+  home: P4/11-brownian-paths/06-bpth-increase
+  prerequisites: [brownian-motion]
+- id: brownian-zero-set
+  term:
+    en: zero set of Brownian motion
+    vi: tập không điểm của chuyển động Brown
+  forms:
+    en: [Brownian zero set]
+    vi: [tập không điểm Brown]
+  home: P4/11-brownian-paths/07-bpth-zeros
+  prerequisites: [brownian-motion, measure-zero]
+
+- id: continuous-time-martingale
+  term:
+    en: martingale in continuous time
+    vi: martingale thời gian liên tục
+  forms:
+    en: [continuous-time martingale, continuous-time martingales, martingales in continuous time]
+    vi: [martingale với thời gian liên tục]
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [martingale, right-continuous-filtration]
+- id: right-continuous-filtration
+  term:
+    en: right-continuous filtration
+    vi: bộ lọc liên tục phải
+  forms:
+    en: [right-continuous filtrations]
+    vi: []
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [filtration]
+- id: usual-conditions
+  term:
+    en: usual conditions
+    vi: các điều kiện thông thường
+  forms:
+    en: []
+    vi: []
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [right-continuous-filtration]
+- id: cadlag-path
+  term:
+    en: càdlàg path
+    vi: quỹ đạo càdlàg
+  forms:
+    en: [càdlàg paths, càdlàg, cadlag]
+    vi: [càdlàg]
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [stochastic-process]
+- id: brownian-reflection-principle
+  term:
+    en: reflection principle for Brownian motion
+    vi: nguyên lý phản xạ cho chuyển động Brown
+  forms:
+    en: []
+    vi: []
+  home: P4/12-continuous-martingales/06-ctm-reflection
+  prerequisites: [brownian-motion, strong-markov-property]
+- id: arcsine-law
+  term:
+    en: arcsine law
+    vi: luật arcsin
+  forms:
+    en: [arcsine laws, Lévy's arcsine law]
+    vi: [luật arcsin của Lévy]
+  home: P4/12-continuous-martingales/06-ctm-reflection
+  prerequisites: [brownian-motion]
+- id: dynkin-formula
+  term:
+    en: Dynkin's formula
+    vi: công thức Dynkin
+  forms:
+    en: [Dynkin formula]
+    vi: []
+  home: P4/12-continuous-martingales/07-ctm-dynkin
+  prerequisites: [brownian-motion, continuous-time-martingale]
+
 - id: donsker-invariance-principle
   term:
     en: Donsker's invariance principle

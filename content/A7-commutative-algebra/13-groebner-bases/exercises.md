@@ -25,7 +25,7 @@ Let $I = (y - x^2, z - x^3)$. Find the leading terms of the two generators in le
 Fix a monomial order and an ideal $I$ of $P$, and let $W$ be the $k$-span of the standard monomials.
 
 1. Show that $P = I \oplus W$, and that the remainder modulo $I$ is the projection of $P$ to $W$. So it is $k$-linear in $f$. Show also that $fg$ and the product of the remainders of $f$ and $g$ have the same remainder.
-2. Let $G$ be a finite set of nonzero elements of $I$. Suppose that every $f \in I$ has the remainder $0$ on division by $G$, for some order of $G$. Show that $G$ is a Gröbner basis of $I$.
+2. Let $G$ be a finite set of nonzero elements of $I$. Suppose that every $f \in I$ has the remainder $0$ on division by $G$, for some order of $G$, which may depend on $f$. Show that $G$ is a Gröbner basis of $I$.
 :::
 
 ::: exercise exr:grob-s-pair {level=2}
