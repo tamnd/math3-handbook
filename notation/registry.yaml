@@ -2020,6 +2020,8 @@ symbols:
         meaning: the number of words in {0,1}^n at Hamming distance at most r from a fixed word, the volume of a Hamming ball, as V(n, r)
       - scope: A7/01-prime-spectrum
         meaning: the set of the prime ideals of a ring that contain an ideal I, a closed set of the spectrum, as V(I)
+      - scope: A9
+        meaning: the irreducible module of sl_2 of dimension m + 1
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -4237,6 +4239,8 @@ symbols:
     local:
       - scope: N7/01-banach-spaces
         meaning: the space of the convergent real sequences, with the sup norm
+      - scope: A9/02-sl2-representations
+        meaning: the operator ef + fe + h^2/2 on a module of sl_2, which commutes with e, h and f
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -6066,6 +6070,8 @@ symbols:
         meaning: the Voronoi cell of the centre m_j, the points with no nearer centre
       - scope: A8
         meaning: the isotypic component of type W of a representation V, as V_W
+      - scope: A9
+        meaning: the eigenspace of h for the eigenvalue lambda in a module V of sl_2, the weight space of lambda
       - scope: C4/10-proximal-methods
         meaning: the energy V_k of the convergence proof of ADMM
   - latex: '\tilde{H}_{.}'
