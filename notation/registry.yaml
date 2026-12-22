@@ -9235,6 +9235,8 @@ symbols:
         meaning: the frequency vector of a quasi-periodic motion
       - scope: P4/05-poisson-processes
         meaning: the Lévy measure of a Lévy process, and a law of marks
+      - scope: N9
+        meaning: the outward unit normal of a boundary, or the unit normal of a surface
   - latex: '\chi'
     meaning: the function whose gradient changes the vector potential of a magnetic field
     volume: C8
