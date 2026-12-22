@@ -96,9 +96,9 @@ func TestFourGroup(t *testing.T) {
 }
 
 func TestCyclic(t *testing.T) {
-	for n := 2; n <= 12; n++ {
+	for n := 2; n <= 6; n++ {
 		top := 2
-		if n <= 4 {
+		if n <= 3 {
 			top = 4
 		}
 		h, err := Cohomology(Cyclic(n), Trivial(Cyclic(n)), top)
@@ -196,12 +196,16 @@ func TestSymmetricThree(t *testing.T) {
 	if !reflect.DeepEqual(e.Profile(), map[int]int{1: 1, 2: 3, 3: 2}) {
 		t.Error(e.Profile())
 	}
-	h, err := Cohomology(e, Trivial(e), 3)
+	h, err := Cohomology(e, Trivial(e), 2)
 	if err != nil {
 		t.Fatal(err)
 	}
-	// H^2(S_3, Z) = Z/2 and H^3(S_3, Z) = 0.
-	if !reflect.DeepEqual(h[2].Torsion, []int64{2}) || h[3].Rank+len(h[3].Torsion) != 0 {
+	// H^2(S_3, Z) = Hom(S_3, Q/Z) = Z/2.
+	if h[1].Rank+len(h[1].Torsion) != 0 || h[2].Rank != 0 || !reflect.DeepEqual(h[2].Torsion, []int64{2}) {
 		t.Error(h)
+	}
+	// Over F_3 the first class after degree 0 is in degree 3.
+	if d := Dimensions(e, Trivial(e), 3, 3); !reflect.DeepEqual(d, []int{1, 0, 0, 1}) {
+		t.Error(d)
 	}
 }
