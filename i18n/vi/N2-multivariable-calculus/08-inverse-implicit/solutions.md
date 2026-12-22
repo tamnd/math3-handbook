@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:inv-newton
 1. $\mathbf{F}(1, 0) = (-3, -1)$ và $D\mathbf{F}(1, 0) = \begin{bmatrix} 2 & 0 \\ 0 & 1 \end{bmatrix}$. Bước lặp giải $2s_1 = 3$, $s_2 = 1$, nên $\mathbf{x}_1 = (2.5, 1)$.
-2. Một bước. Xấp xỉ affine của $A\mathbf{x} - \mathbf{b}$ chính là ánh xạ đó, nên bước thứ nhất rơi đúng vào nghiệm $A^{-1}\mathbf{b}$.
+2. Một bước. Xấp xỉ afin của $A\mathbf{x} - \mathbf{b}$ chính là ánh xạ đó, nên bước thứ nhất rơi đúng vào nghiệm $A^{-1}\mathbf{b}$.
 :::
 
 ## Bài tập
@@ -71,7 +71,7 @@ reviewed_by: ""
 
 ::: solution exr:inv-newton-one-step
 1. $\mathbf{F}(2, 0) = (0, -1)$ và $D\mathbf{F}(2, 0) = \begin{bmatrix} 4 & 0 \\ 0 & 2 \end{bmatrix}$, nên $\mathbf{s} = (0, 0.5)$ và $\mathbf{x}_1 = (2, 0.5)$, cùng điểm như khi xuất phát từ $(2, 1)$ trong @ex:inv-newton-circle.
-2. $D\mathbf{F}(1, 1) = \begin{bmatrix} 2 & 2 \\ 1 & 1 \end{bmatrix}$ suy biến, nên hệ tuyến tính của @alg:newton-rn không có nghiệm duy nhất. Trên đường thẳng $y = x$, các gradient $(2x, 2y)$ và $(y, x)$ của hai thành phần song song với nhau. Vậy tại mỗi điểm của đường thẳng này, đường tròn $x^2 + y^2 = r^2$ và hypebol $xy = c$ đi qua điểm đó tiếp xúc với nhau, và các đường không điểm của hai xấp xỉ affine song song với nhau. Chúng không gặp nhau ở đâu cả hoặc trùng nhau hoàn toàn. Đường tròn bán kính $2$ và hypebol $xy = 1$ cắt đường thẳng $y = x$ tại hai điểm khác nhau $(\sqrt2, \sqrt2)$ và $(1, 1)$, và bốn điểm chung của chúng nằm ngoài đường thẳng này, thành từng cặp đối xứng qua nó.
+2. $D\mathbf{F}(1, 1) = \begin{bmatrix} 2 & 2 \\ 1 & 1 \end{bmatrix}$ suy biến, nên hệ tuyến tính của @alg:newton-rn không có nghiệm duy nhất. Trên đường thẳng $y = x$, các gradient $(2x, 2y)$ và $(y, x)$ của hai thành phần song song với nhau. Vậy tại mỗi điểm của đường thẳng này, đường tròn $x^2 + y^2 = r^2$ và hypebol $xy = c$ đi qua điểm đó tiếp xúc với nhau, và các đường không điểm của hai xấp xỉ afin song song với nhau. Chúng không gặp nhau ở đâu cả hoặc trùng nhau hoàn toàn. Đường tròn bán kính $2$ và hypebol $xy = 1$ cắt đường thẳng $y = x$ tại hai điểm khác nhau $(\sqrt2, \sqrt2)$ và $(1, 1)$, và bốn điểm chung của chúng nằm ngoài đường thẳng này, thành từng cặp đối xứng qua nó.
 :::
 
 ::: solution exr:inv-second-derivative

@@ -21,7 +21,7 @@ Cho $k$ là một trường vô hạn và $X \subseteq k^2$ là parabol $y = x^2
 ::: exercise exr:nlst-residue-fields {level=2}
 Chứng minh @prop:nlst-residue-fields theo từng bước.
 
-1. Cho $B$ là đại số affine trên $k$ và $\mathfrak{n}$ là iđêan tối đại. Chứng minh rằng $B/\mathfrak{n}$ là một đại số affine, và suy ra rằng nó là một mở rộng hữu hạn của $k$.
+1. Cho $B$ là đại số afin trên $k$ và $\mathfrak{n}$ là iđêan tối đại. Chứng minh rằng $B/\mathfrak{n}$ là một đại số afin, và suy ra rằng nó là một mở rộng hữu hạn của $k$.
 2. Cho $\varphi : A \to B$ là một đồng cấu $k$-đại số. Chứng minh rằng $A/\varphi^{-1}(\mathfrak{n})$ là một miền nguyên và là một không gian vectơ hữu hạn chiều trên $k$. Bằng phép nhân với một phần tử khác không, hãy chứng minh trực tiếp rằng một miền nguyên như vậy là một trường.
 3. Hãy tìm $\varphi^{-1}(\mathfrak{n})$ cho phép nhúng $\mathbb{R}[x] \to \mathbb{R}[x, y]$ và $\mathfrak{n} = (x^2 + 1, y)$, rồi so sánh các trường thặng dư.
 :::

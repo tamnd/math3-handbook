@@ -10,7 +10,7 @@ Giờ bạn có thể vẽ phổ của một vành, địa phương hóa tại m
 
 ## G7 Đa tạp đại số
 
-Chương 6 đã chứng minh rằng các iđêan căn của $k[x_1, \dots, x_n]$ là các iđêan của các đa tạp, và các Chương 7, 9 và 11 đã đo số chiều và các điểm trơn của chúng. G7 biến các vành này thành hình học. Nó xét các đa tạp affine và xạ ảnh, các cấu xạ và ánh xạ hữu tỉ, số chiều của một đa tạp, các không gian tiếp xúc và các điểm trơn. Nó nghiên cứu các đường cong phẳng với định lý Bézout, các ước trên đường cong, phép nổ và các đa tạp Grassmann. Cột mốc của nó là định lý rằng mọi mặt bậc ba trơn trong không gian xạ ảnh phức chứa đúng 27 đường thẳng. Nó cũng cần G1 Tôpô.
+Chương 6 đã chứng minh rằng các iđêan căn của $k[x_1, \dots, x_n]$ là các iđêan của các đa tạp, và các Chương 7, 9 và 11 đã đo số chiều và các điểm trơn của chúng. G7 biến các vành này thành hình học. Nó xét các đa tạp afin và xạ ảnh, các cấu xạ và ánh xạ hữu tỉ, số chiều của một đa tạp, các không gian tiếp xúc và các điểm trơn. Nó nghiên cứu các đường cong phẳng với định lý Bézout, các ước trên đường cong, phép nổ và các đa tạp Grassmann. Cột mốc của nó là định lý rằng mọi mặt bậc ba trơn trong không gian xạ ảnh phức chứa đúng 27 đường thẳng. Nó cũng cần G1 Tôpô.
 
 ## T2 Lý thuyết số đại số
 
@@ -18,7 +18,7 @@ Các Chương 5 và 10 đã dựng bao đóng nguyên, các miền Dedekind, s�
 
 ## G13 Lược đồ
 
-Chương 1 đã dựng phổ với tôpô Zariski của nó, Chương 2 các địa phương hóa tại các phần tử, và Chương 12 các ánh xạ phẳng và phẳng trung thành. G13 biến phổ thành một không gian với một bó vành, một lược đồ affine, và dán các lược đồ affine thành các lược đồ. Nó xét các cấu xạ lược đồ, các bó tựa nhất quán, các phân thớ đường và các cấu xạ phẳng. Cột mốc của nó là các cấu xạ xạ ảnh là riêng, theo tiêu chuẩn định giá, tiêu chuẩn này dùng các vành định giá của Chương 10. Nó đến với A7 qua G7, và nó cũng cần F6 Lý thuyết phạm trù.
+Chương 1 đã dựng phổ với tôpô Zariski của nó, Chương 2 các địa phương hóa tại các phần tử, và Chương 12 các ánh xạ phẳng và phẳng trung thành. G13 biến phổ thành một không gian với một bó vành, một lược đồ afin, và dán các lược đồ afin thành các lược đồ. Nó xét các cấu xạ lược đồ, các bó tựa nhất quán, các phân thớ đường và các cấu xạ phẳng. Cột mốc của nó là các cấu xạ xạ ảnh là riêng, theo tiêu chuẩn định giá, tiêu chuẩn này dùng các vành định giá của Chương 10. Nó đến với A7 qua G7, và nó cũng cần F6 Lý thuyết phạm trù.
 
 ## A16 Vành Cohen-Macaulay
 

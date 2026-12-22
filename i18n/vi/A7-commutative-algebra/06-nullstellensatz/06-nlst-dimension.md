@@ -1,17 +1,17 @@
 ---
-title: "Số chiều của một đại số affine"
+title: "Số chiều của một đại số afin"
 source: content/A7-commutative-algebra/06-nullstellensatz/06-nlst-dimension.md
 source_hash: "22ef5fb2"
 translator: agent
 reviewed_by: ""
 ---
 
-Với một miền affine, số chiều tính bằng các xích iđêan nguyên tố (Chương 1) bằng bậc siêu việt của trường các thương của nó (A5). Trong mục này $A = k[a_1, \dots, a_n]$ là một miền affine trên một trường $k$, và $K = k(a_1, \dots, a_n)$ là trường các thương của nó. Theo A5, @thm:aclo-degree-invariant, một số phần tử $a_i$ tạo thành một cơ sở siêu việt của $K$ trên $k$. Vậy $d = \operatorname{trdeg}_k K$ không vượt quá $n$.
+Với một miền afin, số chiều tính bằng các xích iđêan nguyên tố (Chương 1) bằng bậc siêu việt của trường các thương của nó (A5). Trong mục này $A = k[a_1, \dots, a_n]$ là một miền afin trên một trường $k$, và $K = k(a_1, \dots, a_n)$ là trường các thương của nó. Theo A5, @thm:aclo-degree-invariant, một số phần tử $a_i$ tạo thành một cơ sở siêu việt của $K$ trên $k$. Vậy $d = \operatorname{trdeg}_k K$ không vượt quá $n$.
 
 ## Hai bổ đề
 
 ::: lemma lem:nlst-dimension-drop (Bậc siêu việt giảm xuống)
-Cho $A$ là một miền affine trên $k$ và $\mathfrak{p} \neq (0)$ là một iđêan nguyên tố của $A$. Trường các thương của $A/\mathfrak{p}$ có bậc siêu việt trên $k$ nhỏ hơn bậc siêu việt của trường các thương của $A$.
+Cho $A$ là một miền afin trên $k$ và $\mathfrak{p} \neq (0)$ là một iđêan nguyên tố của $A$. Trường các thương của $A/\mathfrak{p}$ có bậc siêu việt trên $k$ nhỏ hơn bậc siêu việt của trường các thương của $A$.
 :::
 
 ::: proof
@@ -23,7 +23,7 @@ với $c_s \neq 0$. Chọn một quan hệ như vậy với $s$ nhỏ nhất có
 :::
 
 ::: lemma lem:nlst-height-one (Iđêan nguyên tố có độ cao một)
-Cho $A$ là một miền affine trên $k$ mà trường các thương có bậc siêu việt $d$ trên $k$. Cho $\mathfrak{p}$ là một iđêan nguyên tố có độ cao $1$. Khi đó trường các thương của $A/\mathfrak{p}$ có bậc siêu việt $d - 1$ trên $k$.
+Cho $A$ là một miền afin trên $k$ mà trường các thương có bậc siêu việt $d$ trên $k$. Cho $\mathfrak{p}$ là một iđêan nguyên tố có độ cao $1$. Khi đó trường các thương của $A/\mathfrak{p}$ có bậc siêu việt $d - 1$ trên $k$.
 :::
 
 ::: proof
@@ -38,16 +38,16 @@ Iđêan nguyên tố $\mathfrak{q}$ chứa một đa thức khác không, do đ�
 
 Một xích iđêan nguyên tố là tối đại nếu không thể thêm vào nó một iđêan nguyên tố nào, dù ở giữa hay ở một đầu. Trong một miền nguyên, một xích tối đại bắt đầu bằng $(0)$ và kết thúc bằng một iđêan tối đại.
 
-::: theorem thm:nlst-dimension (Số chiều của một miền affine)
-Cho $A$ là một miền affine trên một trường $k$ với trường các thương $K$. Khi đó
+::: theorem thm:nlst-dimension (Số chiều của một miền afin)
+Cho $A$ là một miền afin trên một trường $k$ với trường các thương $K$. Khi đó
 $$ \dim A = \operatorname{trdeg}_k K , $$
 và mọi xích tối đại các iđêan nguyên tố của $A$ đều có độ dài này.
 :::
 
 ::: proof
-Đặt $d = \operatorname{trdeg}_k K$, và cho $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_m$ là một xích iđêan nguyên tố của $A$. Theo @lem:nlst-dimension-drop, áp dụng cho các miền affine $A/\mathfrak{p}_i$, các bậc siêu việt ứng với $A/\mathfrak{p}_0, \dots, A/\mathfrak{p}_m$ giảm ngặt. Chúng là các số nguyên nằm giữa $0$ và $d$. Vậy $m \leq d$. Đặc biệt, mọi xích đều mở rộng được thành một xích tối đại.
+Đặt $d = \operatorname{trdeg}_k K$, và cho $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_m$ là một xích iđêan nguyên tố của $A$. Theo @lem:nlst-dimension-drop, áp dụng cho các miền afin $A/\mathfrak{p}_i$, các bậc siêu việt ứng với $A/\mathfrak{p}_0, \dots, A/\mathfrak{p}_m$ giảm ngặt. Chúng là các số nguyên nằm giữa $0$ và $d$. Vậy $m \leq d$. Đặc biệt, mọi xích đều mở rộng được thành một xích tối đại.
 
-Giả sử xích là tối đại. Ta chứng minh $m = d$ bằng quy nạp theo $d$. Nếu $d = 0$ thì $A$ đại số, do đó nguyên, trên trường $k$. Vậy $A$ là một trường theo @prop:intx-field, và $m = 0$. Cho $d \geq 1$. Ta có $\mathfrak{p}_0 = (0)$. Nếu $m = 0$ thì $(0)$ là một iđêan tối đại và $A$ là một trường. Theo @thm:nlst-zariski, nó là một mở rộng hữu hạn của $k$, nên $d = 0$, mâu thuẫn. Vậy $m \geq 1$, và $\mathfrak{p}_1$ có độ cao $1$, vì không có iđêan nguyên tố nào nằm ngặt giữa $(0)$ và $\mathfrak{p}_1$. Theo @lem:nlst-height-one, miền affine $A/\mathfrak{p}_1$ có bậc siêu việt $d - 1$. Các iđêan nguyên tố $\mathfrak{p}_1/\mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_m/\mathfrak{p}_1$ tạo thành một xích tối đại trong miền này. Theo giả thiết quy nạp, $m - 1 = d - 1$.
+Giả sử xích là tối đại. Ta chứng minh $m = d$ bằng quy nạp theo $d$. Nếu $d = 0$ thì $A$ đại số, do đó nguyên, trên trường $k$. Vậy $A$ là một trường theo @prop:intx-field, và $m = 0$. Cho $d \geq 1$. Ta có $\mathfrak{p}_0 = (0)$. Nếu $m = 0$ thì $(0)$ là một iđêan tối đại và $A$ là một trường. Theo @thm:nlst-zariski, nó là một mở rộng hữu hạn của $k$, nên $d = 0$, mâu thuẫn. Vậy $m \geq 1$, và $\mathfrak{p}_1$ có độ cao $1$, vì không có iđêan nguyên tố nào nằm ngặt giữa $(0)$ và $\mathfrak{p}_1$. Theo @lem:nlst-height-one, miền afin $A/\mathfrak{p}_1$ có bậc siêu việt $d - 1$. Các iđêan nguyên tố $\mathfrak{p}_1/\mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_m/\mathfrak{p}_1$ tạo thành một xích tối đại trong miền này. Theo giả thiết quy nạp, $m - 1 = d - 1$.
 :::
 
 Với một đa tạp bất khả quy $X$ trên một trường đóng đại số, $\dim k[X]$ là số lớn nhất các hàm độc lập đại số trên $X$.
@@ -57,7 +57,7 @@ Cho $k$ là một trường và $P = k[x_1, \dots, x_n]$.
 
 1. Ta có $\dim P = n$, và mọi iđêan tối đại của $P$ đều có độ cao $n$.
 2. Các iđêan nguyên tố có độ cao $1$ trong $P$ là các iđêan $(f)$ với $f$ bất khả quy, và $\dim P/(f) = n - 1$ với mọi $f$ như vậy.
-3. Nếu một đại số affine $A \neq 0$ trên $k$ hữu hạn trên một vành đa thức $k[y_1, \dots, y_d]$ thì $\dim A = d$. Đặc biệt, $d$ chỉ phụ thuộc vào $A$, và $\dim A \leq n$ nếu $A$ được sinh bởi $n$ phần tử.
+3. Nếu một đại số afin $A \neq 0$ trên $k$ hữu hạn trên một vành đa thức $k[y_1, \dots, y_d]$ thì $\dim A = d$. Đặc biệt, $d$ chỉ phụ thuộc vào $A$, và $\dim A \leq n$ nếu $A$ được sinh bởi $n$ phần tử.
 :::
 
 ::: proof
@@ -78,8 +78,8 @@ Theo hệ quả, một iđêan nguyên tố của $k[x, y]$ có độ cao $0$, $
 
 ## Xích giữa hai iđêan nguyên tố
 
-::: proposition prop:nlst-catenary (Xích trong một miền affine)
-Cho $A$ là một miền affine trên một trường.
+::: proposition prop:nlst-catenary (Xích trong một miền afin)
+Cho $A$ là một miền afin trên một trường.
 
 1. Với mọi iđêan nguyên tố $\mathfrak{p}$ của $A$,
 $$ \operatorname{ht}\mathfrak{p} + \dim A/\mathfrak{p} = \dim A . $$ {#eq:nlst-height-dim}
@@ -92,14 +92,14 @@ Ta chứng minh phần 2 trước. Cho $s$ là độ dài của một xích như
 Với phần 1, lấy một xích từ $(0)$ tới $\mathfrak{p}$ có độ dài $\operatorname{ht}\mathfrak{p}$. Không thể thêm một iđêan nguyên tố nào vào xích này, nên phần 2 cho $\operatorname{ht}\mathfrak{p} = \dim A - \dim A/\mathfrak{p}$.
 :::
 
-Một vành mà trong đó mọi xích như vậy giữa hai iđêan nguyên tố cho trước đều có cùng một độ dài hữu hạn được gọi là vành *catenary*. Mệnh đề trên biến bất đẳng thức @eq:prsp-height-dim thành một đẳng thức cho các miền affine.
+Một vành mà trong đó mọi xích như vậy giữa hai iđêan nguyên tố cho trước đều có cùng một độ dài hữu hạn được gọi là vành *catenary*. Mệnh đề trên biến bất đẳng thức @eq:prsp-height-dim thành một đẳng thức cho các miền afin.
 
 Điều kiện miền nguyên là cần thiết. Vành $k[x, y, z]/(xy, xz)$ của một mặt phẳng và một đường thẳng có các xích tối đại với độ dài $2$ và $1$, và @eq:nlst-height-dim sai tại các điểm của đường thẳng nằm ngoài mặt phẳng (@exr:nlst-plane-line).
 
-Với một iđêan $I$ của một đại số affine $A$, ta có $\dim A/I \leq \dim A$, vì các iđêan nguyên tố của $A/I$ là các iđêan nguyên tố của $A$. Theo phần 3 của hệ quả, một đại số affine $A \neq 0$ có số chiều $0$ đúng khi nó là một đại số hữu hạn trên $k$.
+Với một iđêan $I$ của một đại số afin $A$, ta có $\dim A/I \leq \dim A$, vì các iđêan nguyên tố của $A/I$ là các iđêan nguyên tố của $A$. Theo phần 3 của hệ quả, một đại số afin $A \neq 0$ có số chiều $0$ đúng khi nó là một đại số hữu hạn trên $k$.
 
 ::: check chk:nlst-dimension
 1. Số chiều của $k[x, y, z]/(xz - y^2)$ là bao nhiêu? Hãy chỉ ra một xích tối đại các iđêan nguyên tố trong vành này bắt đầu bằng $(0)$ và chứa lớp của $(x, y)$.
 2. Cho $X \subseteq \mathbb{C}^3$ là một đa tạp bất khả quy với $\dim \mathbb{C}[X] = 0$. Đa tạp $X$ là gì?
-3. Cho $A$ là một miền affine có số chiều $5$ và $\mathfrak{p}$ là một iđêan nguyên tố có độ cao $2$. Một xích tối đại các iđêan nguyên tố của $A/\mathfrak{p}$ dài bao nhiêu?
+3. Cho $A$ là một miền afin có số chiều $5$ và $\mathfrak{p}$ là một iđêan nguyên tố có độ cao $2$. Một xích tối đại các iđêan nguyên tố của $A/\mathfrak{p}$ dài bao nhiêu?
 :::

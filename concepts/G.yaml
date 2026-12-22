@@ -6907,7 +6907,7 @@
     vi: không gian afin n chiều
   forms:
     en: [affine $n$-space, affine n-spaces]
-    vi: [các không gian afin n chiều]
+    vi: [không gian afin $n$ chiều, các không gian afin n chiều]
   home: G7/01-affine-varieties/02-avar-topology
   prerequisites: [multivariate-polynomial-ring, field]
   mathlib: none

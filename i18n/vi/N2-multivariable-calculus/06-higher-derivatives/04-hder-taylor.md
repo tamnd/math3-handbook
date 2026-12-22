@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Đạo hàm cho xấp xỉ affine tốt nhất $f(\mathbf{a}) + \nabla f(\mathbf{a}) \cdot \mathbf{h}$ của $f(\mathbf{a} + \mathbf{h})$. Bước tiếp theo thêm một số hạng bậc hai. Phương pháp là phương pháp của @sec:chain-mvt: thu hẹp $f$ lên đoạn thẳng từ $\mathbf{a}$ đến $\mathbf{a} + \mathbf{h}$, và dùng định lý Taylor của N1 cho hàm một biến nhận được. @fig:hder-taylor-segment minh họa ý tưởng này cho một hàm.
+Đạo hàm cho xấp xỉ afin tốt nhất $f(\mathbf{a}) + \nabla f(\mathbf{a}) \cdot \mathbf{h}$ của $f(\mathbf{a} + \mathbf{h})$. Bước tiếp theo thêm một số hạng bậc hai. Phương pháp là phương pháp của @sec:chain-mvt: thu hẹp $f$ lên đoạn thẳng từ $\mathbf{a}$ đến $\mathbf{a} + \mathbf{h}$, và dùng định lý Taylor của N1 cho hàm một biến nhận được. @fig:hder-taylor-segment minh họa ý tưởng này cho một hàm.
 
 ::: figure fig:hder-taylor-segment {fig=n2-taylor-segment width=0.95}
 Công thức Taylor dọc theo một đoạn thẳng, cho $f(x, y) = e^x \cos y$, $\mathbf{a} = (0, 0)$ và $\mathbf{h} = (1, 0.8)$. (a) Các đường mức của $f$ và đoạn thẳng từ $\mathbf{a}$ đến $\mathbf{a} + \mathbf{h}$. (b) Hàm $\varphi(t) = f(\mathbf{a} + t\mathbf{h})$ trên $[0, 1]$ và đa thức Taylor của nó $\varphi(0) + \varphi'(0) t + \tfrac12 \varphi''(0) t^2 = 1 + t + 0.18 \, t^2$.
@@ -49,7 +49,7 @@ trong đó mọi đạo hàm đều tính tại $\mathbf{a}$.
 ::: example ex:hder-taylor-exp-cos (Một xấp xỉ bậc hai)
 Cho $f(x, y) = e^x \cos y$ và $\mathbf{a} = (0, 0)$. Khi đó $f = f_x = f_{xx} = 1$, $f_y = f_{xy} = 0$ và $f_{yy} = -1$ tại gốc tọa độ, nên
 $$ e^x \cos y \approx T_2(x, y) = 1 + x + \tfrac12 (x^2 - y^2) . $$
-Tại $(0.1, 0.2)$ hàm có giá trị $1.083141$ và đa thức cho $1.085$. Sai số $0.0019$ là nhỏ so với $\lVert \mathbf{h} \rVert^2 = 0.05$, đúng như phần 2 của định lý khẳng định. Xấp xỉ affine $1 + x = 1.1$ có sai số $0.017$. @fig:hder-quadratic-approx vẽ đồ thị của $f$ và đồ thị của $T_2$ gần gốc tọa độ.
+Tại $(0.1, 0.2)$ hàm có giá trị $1.083141$ và đa thức cho $1.085$. Sai số $0.0019$ là nhỏ so với $\lVert \mathbf{h} \rVert^2 = 0.05$, đúng như phần 2 của định lý khẳng định. Xấp xỉ afin $1 + x = 1.1$ có sai số $0.017$. @fig:hder-quadratic-approx vẽ đồ thị của $f$ và đồ thị của $T_2$ gần gốc tọa độ.
 :::
 
 ::: figure fig:hder-quadratic-approx {fig=n2-quadratic-approx width=0.7}

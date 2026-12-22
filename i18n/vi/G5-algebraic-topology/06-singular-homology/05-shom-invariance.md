@@ -12,7 +12,7 @@ Nhóm cơ bản không thay đổi qua đồng luân (@thm:fgrp-homotopy-invaria
 
 Cho $F \colon X \times I \to Y$ là một phép đồng luân từ $f$ tới $g$, sao cho $F(x, 0) = f(x)$ và $F(x, 1) = g(x)$. Một đơn hình kỳ dị $\sigma \colon \Delta^n \to X$ cho ánh xạ $F \circ (\sigma \times \mathrm{id}) \colon \Delta^n \times I \to Y$. Đáy của nó là $f \circ \sigma$ và đỉnh trên của nó là $g \circ \sigma$. Lăng trụ $\Delta^n \times I$ không phải là một đơn hình, nhưng nó là hợp của $n + 1$ đơn hình $n + 1$ chiều (@fig:shom-prism).
 
-Đặt $v_i = (e_i, 0)$ và $w_i = (e_i, 1)$ trong $\mathbb{R}^{n+1} \times \mathbb{R}$, là các đỉnh của đáy và của mặt trên. Với $0 \le i \le n$, ánh xạ affine $[v_0, \ldots, v_i, w_i, \ldots, w_n] \colon \Delta^{n+1} \to \Delta^n \times I$ leo từ đáy lên mặt trên dọc theo cạnh thẳng đứng phía trên $e_i$. Ảnh của nó nằm trong lăng trụ, vì lăng trụ lồi.
+Đặt $v_i = (e_i, 0)$ và $w_i = (e_i, 1)$ trong $\mathbb{R}^{n+1} \times \mathbb{R}$, là các đỉnh của đáy và của mặt trên. Với $0 \le i \le n$, ánh xạ afin $[v_0, \ldots, v_i, w_i, \ldots, w_n] \colon \Delta^{n+1} \to \Delta^n \times I$ leo từ đáy lên mặt trên dọc theo cạnh thẳng đứng phía trên $e_i$. Ảnh của nó nằm trong lăng trụ, vì lăng trụ lồi.
 
 ::: figure fig:shom-prism {fig=g5-shom-prism width=0.9}
 Các lăng trụ $\Delta^1 \times I$ và $\Delta^2 \times I$ được cắt thành các đơn hình. Bên trái là hai tam giác $[v_0, w_0, w_1]$ và $[v_0, v_1, w_1]$. Bên phải là ba tứ diện $[v_0, w_0, w_1, w_2]$, $[v_0, v_1, w_1, w_2]$ và $[v_0, v_1, v_2, w_2]$, mỗi tứ diện được tô bóng trong một bản sao riêng của lăng trụ.
