@@ -10,7 +10,7 @@ title: Summary
 - Multiplicity $r$ at a point is $r(r + 1)/2$ linear conditions. If $rt > D$, then a polynomial with $t$ agreements gives a factor (@prop:ldec-hasse-conditions, @thm:ldec-multiplicity).
 - The Guruswami-Sudan algorithm corrects every number $e < n - \sqrt{n(k - 1)}$ of errors, with a multiplicity $r \le n(k - 1)$, in polynomial time (@thm:ldec-guruswami-sudan).
 - The algorithm of Roth and Ruckenstein finds the factors $y - f(x)$ coefficient by coefficient (@thm:ldec-roth-ruckenstein).
-- Folded Reed-Solomon codes reach the capacity $1 - R$ for large alphabets (@prop:ldec-folded).
+- Folded Reed-Solomon codes come arbitrarily close to the capacity $1 - R$, with large alphabets (@prop:ldec-folded).
 
 ## Symbols
 
