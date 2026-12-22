@@ -9635,6 +9635,159 @@
   home: N9/04-green-poisson/06-pgn-perron
   prerequisites: [perron-method]
   mathlib: none
+- id: dalembert-formula
+  term:
+    en: "d'Alembert's formula"
+    vi: "công thức d'Alembert"
+  forms:
+    en: ["d'Alembert formula"]
+    vi: ["công thức của d'Alembert"]
+  home: N9/06-wave-equation/02-pwv-dalembert
+  prerequisites: [cauchy-problem, transport-equation]
+  mathlib: none
+- id: domain-of-dependence
+  term:
+    en: domain of dependence
+    vi: miền phụ thuộc
+  forms:
+    en: [domains of dependence]
+    vi: [các miền phụ thuộc]
+  home: N9/06-wave-equation/02-pwv-dalembert
+  prerequisites: [dalembert-formula]
+  mathlib: none
+- id: range-of-influence
+  term:
+    en: range of influence
+    vi: miền ảnh hưởng
+  forms:
+    en: [ranges of influence]
+    vi: [các miền ảnh hưởng]
+  home: N9/06-wave-equation/02-pwv-dalembert
+  prerequisites: [domain-of-dependence]
+  mathlib: none
+- id: kirchhoff-formula
+  term:
+    en: "Kirchhoff's formula"
+    vi: công thức Kirchhoff
+  forms:
+    en: [Kirchhoff formula]
+    vi: [công thức của Kirchhoff]
+  home: N9/06-wave-equation/05-pwv-kirchhoff
+  prerequisites: [dalembert-formula, spherical-mean]
+  mathlib: none
+- id: poisson-formula-wave
+  term:
+    en: "Poisson's formula for the wave equation"
+    vi: công thức Poisson cho phương trình sóng
+  forms:
+    en: [Poisson formula for the wave equation]
+    vi: [công thức của Poisson cho phương trình sóng]
+  home: N9/06-wave-equation/06-pwv-poisson
+  prerequisites: [kirchhoff-formula, method-of-descent]
+  mathlib: none
+- id: method-of-descent
+  term:
+    en: method of descent
+    vi: phương pháp hạ chiều
+  forms:
+    en: [Hadamard descent]
+    vi: [hạ chiều]
+  home: N9/06-wave-equation/06-pwv-poisson
+  prerequisites: [kirchhoff-formula]
+  mathlib: none
+- id: huygens-principle
+  term:
+    en: "Huygens' principle"
+    vi: nguyên lý Huygens
+  forms:
+    en: ["Huygens's principle"]
+    vi: [nguyên lý của Huygens]
+  home: N9/06-wave-equation/06-pwv-poisson
+  prerequisites: [kirchhoff-formula, poisson-formula-wave, domain-of-dependence]
+  mathlib: none
+- id: retarded-potential
+  term:
+    en: retarded potential
+    vi: thế trễ
+  forms:
+    en: [retarded potentials]
+    vi: [các thế trễ]
+  home: N9/06-wave-equation/08-pwv-sources
+  prerequisites: [kirchhoff-formula, duhamel-principle]
+  mathlib: none
+
+# N9 Partial Differential Equations, Chapter 8: Energy methods and uniqueness.
+- id: energy-method
+  term:
+    en: energy method
+    vi: phương pháp năng lượng
+  forms:
+    en: [energy methods]
+    vi: [các phương pháp năng lượng]
+  home: N9/08-energy-methods/01-pne-opening
+  prerequisites: [divergence-theorem]
+  mathlib: none
+- id: dirichlet-integral
+  term:
+    en: Dirichlet integral
+    vi: tích phân Dirichlet
+  forms:
+    en: [Dirichlet integrals]
+    vi: [các tích phân Dirichlet]
+  home: N9/08-energy-methods/02-pne-laplace
+  prerequisites: [gradient]
+  mathlib: none
+- id: dirichlet-principle-laplacian
+  term:
+    en: "Dirichlet's principle for the Laplace equation"
+    vi: nguyên lý Dirichlet cho phương trình Laplace
+  home: N9/08-energy-methods/02-pne-laplace
+  prerequisites: [dirichlet-integral, harmonic-function]
+  mathlib: none
+- id: wave-energy
+  term:
+    en: energy of a wave
+    vi: năng lượng của sóng
+  forms:
+    en: [energy of the wave]
+    vi: [năng lượng của một sóng]
+  home: N9/08-energy-methods/04-pne-waves
+  prerequisites: [wave-equation]
+  mathlib: none
+- id: finite-propagation-speed
+  term:
+    en: finite speed of propagation
+    vi: tốc độ lan truyền hữu hạn
+  forms:
+    en: [finite propagation speed]
+    vi: [vận tốc lan truyền hữu hạn]
+  home: N9/08-energy-methods/05-pne-cone
+  prerequisites: [wave-energy]
+  mathlib: none
+- id: backward-uniqueness
+  term:
+    en: backward uniqueness
+    vi: tính duy nhất ngược thời gian
+  home: N9/08-energy-methods/07-pne-backward
+  prerequisites: [heat-equation]
+  mathlib: none
+- id: equipartition-of-energy
+  term:
+    en: equipartition of energy
+    vi: sự chia đều năng lượng
+  home: N9/08-energy-methods/08-pne-damping
+  prerequisites: [wave-energy]
+  mathlib: none
+- id: crank-nicolson-scheme
+  term:
+    en: Crank-Nicolson scheme
+    vi: lược đồ Crank-Nicolson
+  forms:
+    en: [Crank-Nicolson schemes]
+    vi: [các lược đồ Crank-Nicolson]
+  home: N9/08-energy-methods/09-pne-schemes
+  prerequisites: [heat-equation]
+  mathlib: none
 
 # N8 Fourier Analysis, Chapter 12: First applications to differential equations.
 - id: heat-kernel
@@ -9674,3 +9827,85 @@
     vi: phương trình Schrödinger tự do
   home: N8/12-applications-to-differential-equations/06-fpde-schrodinger
   prerequisites: [laplacian, fourier-multiplier]
+
+# N9 Partial Differential Equations, Chapter 7: Separation of variables and eigenfunction expansions.
+- id: separation-of-variables-pde
+  term:
+    en: separation of variables
+    vi: phương pháp tách biến
+  forms:
+    en: [separate the variables, separated solution, separated solutions]
+    vi: [tách biến, nghiệm tách biến]
+  home: N9/07-separation-eigenfunctions/01-psv-rod
+  prerequisites: [heat-equation, wave-equation, sturm-liouville-problem]
+  mathlib: none
+- id: nodal-set
+  term:
+    en: nodal set
+    vi: tập nút
+  forms:
+    en: [nodal sets]
+    vi: [các tập nút]
+  home: N9/07-separation-eigenfunctions/02-psv-rectangles
+  prerequisites: [separation-of-variables-pde, laplacian]
+  mathlib: none
+- id: spherical-harmonic
+  term:
+    en: spherical harmonic
+    vi: hàm điều hòa cầu
+  forms:
+    en: [spherical harmonics]
+    vi: [các hàm điều hòa cầu]
+  home: N9/07-separation-eigenfunctions/04-psv-sphere
+  prerequisites: [harmonic-function, homogeneous-function, legendre-polynomial-ode]
+  mathlib: none
+- id: energy-space
+  term:
+    en: energy space
+    vi: không gian năng lượng
+  forms:
+    en: [energy spaces]
+    vi: [các không gian năng lượng]
+  home: N9/07-separation-eigenfunctions/05-psv-general
+  prerequisites: [hilbert-space, test-function-space, mollifier]
+  mathlib: none
+- id: poincare-inequality-zero
+  term:
+    en: "Poincaré's inequality for zero boundary values"
+    vi: bất đẳng thức Poincaré với giá trị biên bằng không
+  forms:
+    en: ["Poincaré's inequality"]
+    vi: [bất đẳng thức Poincaré]
+  home: N9/07-separation-eigenfunctions/05-psv-general
+  prerequisites: [energy-space]
+  mathlib: none
+- id: dirichlet-eigenvalue
+  term:
+    en: Dirichlet eigenvalue
+    vi: giá trị riêng Dirichlet
+  forms:
+    en: [Dirichlet eigenvalues]
+    vi: [các giá trị riêng Dirichlet]
+  home: N9/07-separation-eigenfunctions/05-psv-general
+  prerequisites: [energy-space, poincare-inequality-zero, compact-operator, complete-orthonormal-system]
+  mathlib: none
+- id: domain-monotonicity
+  term:
+    en: domain monotonicity
+    vi: tính đơn điệu theo miền
+  forms:
+    en: [monotonicity in the domain]
+    vi: [đơn điệu theo miền]
+  home: N9/07-separation-eigenfunctions/07-psv-minmax
+  prerequisites: [dirichlet-eigenvalue, min-max-principle-compact, rayleigh-quotient]
+  mathlib: none
+- id: weyl-law
+  term:
+    en: "Weyl's law"
+    vi: luật Weyl
+  forms:
+    en: ["Weyl law"]
+    vi: [định luật Weyl]
+  home: N9/07-separation-eigenfunctions/08-psv-weyl
+  prerequisites: [domain-monotonicity, dirichlet-eigenvalue]
+  mathlib: none
