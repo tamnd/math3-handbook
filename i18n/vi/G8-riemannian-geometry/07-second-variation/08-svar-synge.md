@@ -1,7 +1,7 @@
 ---
 title: "Độ cong thiết diện dương"
 source: content/G8-riemannian-geometry/07-second-variation/08-svar-synge.md
-source_hash: "05443f25"
+source_hash: "5d508577"
 translator: agent
 reviewed_by: ""
 ---

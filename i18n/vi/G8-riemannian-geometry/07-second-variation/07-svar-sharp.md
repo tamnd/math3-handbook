@@ -1,7 +1,7 @@
 ---
 title: "Cận này có chặt không?"
 source: content/G8-riemannian-geometry/07-second-variation/07-svar-sharp.md
-source_hash: "854aa8ec"
+source_hash: "b32d7b0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Với một mêtric Einstein có $\operatorname{Ric} = \lambda g$, cận là $\p
 Cận $\pi/\sqrt{k}$ của @thm:svar-bonnet-myers (vòng tròn rỗng) và đường kính (vòng tròn đặc) của năm không gian.
 :::
 
-Với $S^m \times S^m$, tỉ số giữa đường kính và cận là $\sqrt{\frac{2m - 2}{2m - 1}}$. Nó tiến đến $1$ khi $m \to \infty$, nhưng không bao giờ bằng $1$. Cheng đã chứng minh rằng đẳng thức chỉ xảy ra với mặt cầu. Nếu $M$ đầy đủ và liên thông với $\operatorname{Ric} \ge (n-1)k > 0$ và $\operatorname{diam} M = \pi/\sqrt{k}$, thì $M$ đẳng cự với mặt cầu bán kính $1/\sqrt{k}$ [@cheng1975]. Cuốn G41, đang được lên kế hoạch, sẽ trình bày chứng minh. Với các thương của mặt cầu, xem @exr:svar-quotients.
+Với $S^m \times S^m$ và $m \ge 2$, tỉ số giữa đường kính và cận là $\sqrt{\frac{2m - 2}{2m - 1}}$. Nó tiến đến $1$ khi $m \to \infty$, nhưng không bao giờ bằng $1$. Cheng đã chứng minh rằng đẳng thức chỉ xảy ra với mặt cầu. Nếu $M$ đầy đủ và liên thông với $\operatorname{Ric} \ge (n-1)k > 0$ và $\operatorname{diam} M = \pi/\sqrt{k}$, thì $M$ đẳng cự với mặt cầu bán kính $1/\sqrt{k}$ [@cheng1975]. Cuốn G41, đang được lên kế hoạch, sẽ trình bày chứng minh. Với các thương của mặt cầu, xem @exr:svar-quotients.
 
 ## Các nhóm Lie compact
 
