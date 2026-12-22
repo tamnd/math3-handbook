@@ -2767,6 +2767,25 @@ N8 Chapter 9 chose these words. The registry gives đặc trưng của nhóm abe
 | carry (in a multiplication) | nhớ, số nhớ |
 | double dual | đối ngẫu lần hai, đối ngẫu của đối ngẫu |
 
+N8 Chapter 10 chose these words. The registry gives nhóm abel compact địa phương, nhóm đường tròn, đối ngẫu Pontryagin, biến đổi Fourier trên nhóm abel compact địa phương, hàm xác định dương and định lý đối ngẫu Pontryagin.
+
+| English | Vietnamese |
+|---|---|
+| LCA group | nhóm LCA; in full nhóm abel compact địa phương |
+| character; trivial character | đặc trưng; đặc trưng tầm thường |
+| dual measure; mass of a point | độ đo đối ngẫu; khối lượng của một điểm |
+| translate; translation-invariant | tịnh tiến; bất biến qua phép tịnh tiến |
+| vanishes at infinity | triệt tiêu tại vô cùng |
+| positive definite (function) | xác định dương |
+| multiplication formula; inversion formula | công thức nhân; công thức nghịch đảo |
+| tent function; box function | hàm lều; hàm hộp |
+| annihilator; coset | linh hóa tử; lớp kề |
+| lattice; dual lattice | dàn; dàn đối ngẫu |
+| tube lemma; partition of unity | bổ đề ống; phân hoạch đơn vị |
+| mixed radix | hệ cơ số hỗn hợp |
+| law (of a random variable); characteristic function | phân phối; hàm đặc trưng |
+| p-adic number | số p-adic |
+
 ### 5.16 Coding theory (D5)
 
 Chapters 1 and 2 of D5 chose these words. The registered concepts are in `concepts/D.yaml`.

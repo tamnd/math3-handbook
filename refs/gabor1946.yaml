@@ -1,0 +1,12 @@
+key: gabor1946
+type: article
+authors: [Dennis Gabor]
+title: "Theory of communication. Part 1: The analysis of information"
+journal: "Journal of the Institution of Electrical Engineers. Part III: Radio and Communication Engineering"
+volume: 93
+number: 26
+year: 1946
+pages: 429-441
+doi: 10.1049/ji-3-2.1946.0074
+open: false
+note: Proposes to expand a signal in Gaussian elementary signals on a lattice of cells in the plane of time and frequency.

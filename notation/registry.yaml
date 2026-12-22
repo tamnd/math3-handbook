@@ -250,6 +250,8 @@ symbols:
         meaning: the hyperplane P_alpha orthogonal to a root alpha
       - scope: N9/01-examples-classification
         meaning: the polydisc of radius r about 0 in C^n, as P_r
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the Poisson kernel for the half-plane, P_y(x) = y/(pi (x^2 + y^2))
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -454,6 +456,8 @@ symbols:
         meaning: the column group C_t of a tableau t, the permutations that keep each column of t as a set
       - scope: A9
         meaning: the root system of rank n of sp(2n)
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the function cos(2 pi t|xi|) of xi, the factor of the position in the wave equation, as C_t
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -1243,6 +1247,8 @@ symbols:
         meaning: a divisor on a compact Riemann surface
       - scope: A9/12-weyl-character-formula
         meaning: the Weyl denominator, the product of e^(alpha/2) - e^(-alpha/2) over the positive roots
+      - scope: N8/11-uncertainty
+        meaning: the annihilation operator x + (1/(2 pi)) d/dx of the harmonic oscillator
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1418,6 +1424,9 @@ symbols:
     meaning: the graph of a function
     concept: graph-of-function
     volume: F1
+    local:
+      - scope: N9/05-heat-equation
+        meaning: the parabolic boundary of the cylinder U_T, as Gamma_T
   - latex: '. \circ .'
     meaning: the composite of two functions, first the right one and then the left one
     concept: composition
@@ -2074,6 +2083,8 @@ symbols:
         meaning: a norm of a function on the circle named by its subscript, the L^p norm with p, the uniform norm with \infty and the Sobolev norm with H^s
       - scope: N8/08-tempered-distributions
         meaning: a norm or seminorm of a function named by its subscript, the L^2 norm with 2, the Sobolev norm with H^s and the Schwartz seminorm with alpha, beta
+      - scope: N8/11-uncertainty
+        meaning: the L^p norm of a function on R^n named by its subscript, as \lVert f \rVert_1 and \lVert f \rVert_2
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -2279,6 +2290,10 @@ symbols:
         meaning: the canonical bundle K_X of a Riemann surface X, with the holomorphic differentials as its sections
       - scope: C8/08-canonical-transformations
         meaning: the kick of a splitting method, as K_a
+      - scope: N9
+        meaning: the heat kernel on R^n at the time t, as K_t
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the heat kernel on R^n, K_t(x) = (4 pi t)^(-n/2) e^(-|x|^2/(4t))
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -2326,6 +2341,8 @@ symbols:
         meaning: the Dirichlet energy of a function u, the integral of u_x^2 + u_y^2, as E(u)
       - scope: C8/10-liouville-arnold
         meaning: the energy as a function of the actions, H = E(I)
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the energy of a solution of the wave equation at the time t
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -2346,6 +2363,8 @@ symbols:
         scope: N7/11-banach-algebras
       - scope: C9
         meaning: the total variation distance of two laws, Delta(X, Y)
+      - scope: N8/11-uncertainty
+        meaning: the spread of a function f in L^2(R), the standard deviation of the density |f|^2/||f||^2, as \Delta(f)
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -2461,6 +2480,10 @@ symbols:
         meaning: the de la Vallee Poussin kernel T_N = 2F_{2N+1} - F_N
       - scope: N7/10-compact-spectral-theorem
         meaning: the Green operator T_G f(t) = integral of G(t, s) f(s) w(s) ds of a Sturm-Liouville problem
+      - scope: N9/05-heat-equation
+        meaning: the time 1/(4a) up to which data with the growth constant a have a solution, as T_a
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the operator with the Fourier multiplier m, u -> F^{-1}(m hat u), as T_m
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -2746,6 +2769,8 @@ symbols:
         meaning: the regularized incomplete gamma function P(a, x)
       - meaning: a Markov kernel, as P(x, A), the probability to go from x into the set A in one step
         scope: P3/12-markov-processes
+      - scope: N9/04-green-poisson
+        meaning: the Poisson kernel of the half-space, as P(x, y)
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -3763,6 +3788,8 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: C5/12-matrix-completion
         meaning: the coherence of a subspace
+      - scope: N8/11-uncertainty
+        meaning: the mean of the density |f|^2/||f||^2 of a function f in L^2(R), as \mu(f)
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
@@ -3912,6 +3939,8 @@ symbols:
         meaning: the fundamental chamber of a base of a root system
       - scope: A9/09-dynkin-classification
         meaning: the Cartan matrix of a base of a root system, with the pairing of alpha_i and alpha_j in place (i, j)
+      - scope: N8/11-uncertainty
+        meaning: the creation operator x - (1/(2 pi)) d/dx of the harmonic oscillator
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -4675,6 +4704,8 @@ symbols:
         meaning: the birth rate as a function of the age
       - scope: D5/10-macwilliams
         meaning: the polynomial of a certificate for a linear programming bound
+      - scope: N9/04-green-poisson
+        meaning: a barrier at a boundary point, a superharmonic function that is 0 there and positive elsewhere
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -4829,6 +4860,8 @@ symbols:
         meaning: the arrival rate of a queue; in the section on chains 1 - a - b for the two-state chain
       - scope: N9/02-transport-characteristics
         meaning: the Courant number b tau / h of an explicit scheme
+      - scope: N9/05-heat-equation
+        meaning: the ratio tau / h^2 of a scheme for the heat equation; also the factor of a change of scale
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5055,6 +5088,8 @@ symbols:
         meaning: the complete elliptic integral of the first kind with the modulus kappa
       - scope: P4/07-renewal-theory
         meaning: the generating function of the number of arrivals during a service
+      - scope: N9/04-green-poisson
+        meaning: the Poisson kernel of a ball of R^n, as K(x, y)
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -5316,6 +5351,9 @@ symbols:
     meaning: the support of a function f, the closure of the set where f is not 0
     concept: function-support
     volume: G1
+    local:
+      - scope: N8/11-uncertainty
+        meaning: the set of the points of Z/NZ where a function f is not 0
   # G1 Topology, Chapter 9
   - latex: '\beta X'
     meaning: the Stone-Cech compactification of a completely regular space X
@@ -5355,6 +5393,10 @@ symbols:
         meaning: the Fourier transform of a function f on a finite abelian group G, the mean of f(x) times the conjugate of chi(x), as \hat f(\chi)
       - scope: N8/10-pontryagin-duality
         meaning: the Fourier transform of f in L^1(G) for a locally compact abelian group G, the integral of f times the conjugate of the character chi, as \hat f(\chi)
+      - scope: N8/11-uncertainty
+        meaning: the Fourier transform of f in L^1(R) or in L^2(R), as \hat f(\xi), and in Section 11.6 the discrete transform on Z/NZ, as \hat f(k)
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the Fourier transform of a function or of a tempered distribution f on R^n
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -5687,6 +5729,8 @@ symbols:
         meaning: the normalized Hermite function, h_n divided by its L^2 norm, as e_n
       - scope: N8/10-pontryagin-duality
         meaning: the evaluation chi -> chi(x) at a point x of G, a character of the dual group, as e_x; on the circle also the wave e_n(theta) = e^{i n theta}
+      - scope: N8/11-uncertainty
+        meaning: the normalized Hermite function, h_n divided by its L^2 norm, as e_n
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -6147,6 +6191,8 @@ symbols:
     local:
       - scope: N8/08-tempered-distributions
         meaning: the convolution of functions on R^n, and the convolution T * phi of a tempered distribution T with a Schwartz function phi, the function x -> T(phi(x - .))
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the convolution of functions on R^n, or of a tempered distribution with a Schwartz function
   - latex: '\square'
     meaning: the sort of the kinds in a pure type system
     concept: pure-type-system
@@ -6240,6 +6286,8 @@ symbols:
         meaning: the quadratic Gauss sum, the sum of e^{2 pi i n^2/N} over n mod N
       - scope: P4/07-renewal-theory
         meaning: the generating function of the stationary law of the embedded chain; in exercises the distribution function of the stationary residual life
+      - scope: N9/04-green-poisson
+        meaning: the Green's function of the Laplacian for a region, as G(x, y) with the pole x
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -6702,6 +6750,8 @@ symbols:
         meaning: the energy V_k of the convergence proof of ADMM
       - scope: A9/06-root-space-decomposition
         meaning: the weight space of mu in a module V, for a toral subalgebra H
+      - scope: N8/11-uncertainty
+        meaning: the short-time Fourier transform with the window g, as V_g f(x, \xi)
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -7381,6 +7431,8 @@ symbols:
         meaning: the dual group of a finite abelian group G, its characters under multiplication, as \hat G
       - scope: N8/10-pontryagin-duality
         meaning: the dual group of a locally compact abelian group G, as \hat G
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the Fourier transform of a function or of a tempered distribution, in the space variable x only when there is also a time
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -7593,6 +7645,8 @@ symbols:
         meaning: 'one step of the Störmer-Verlet method with the step h, as S_h'
       - scope: D5/08-berlekamp-welch
         meaning: 'a syndrome'
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the function sin(2 pi t|xi|)/(2 pi|xi|) of xi, the factor of the velocity in the wave equation, as S_t
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -7636,6 +7690,9 @@ symbols:
     meaning: the snapshot of SVRG
     concept: svrg
     volume: C4
+    local:
+      - scope: N9/04-green-poisson
+        meaning: the image point of x in a sphere of radius r around 0, the point r^2 x/|x|^2
   - latex: 'G_{k,j}'
     meaning: the sum of the squares of the entries j of the first k + 1 stochastic gradients, in AdaGrad
     concept: adagrad
@@ -7750,6 +7807,8 @@ symbols:
         meaning: a linear functional on H^1(D); or the map of a surface of genus 1 to the projective plane
       - scope: D5/10-macwilliams
         meaning: the weight enumerator x^8 + 14x^4y^4 + y^8 of the extended Hamming code of length 8
+      - scope: N9/05-heat-equation
+        meaning: the flat function exp(-1/t^2) for t > 0 and 0 for t <= 0
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -8149,6 +8208,10 @@ symbols:
         meaning: a root system in a Euclidean space E
       - scope: N9/02-transport-characteristics
         meaning: the map xi -> xi + t F(xi) from the start of a characteristic line to its point at the time t, written Phi_t
+      - scope: N9/04-green-poisson
+        meaning: the fundamental solution of the Laplacian, the potential of a point charge 1 at the origin
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the fundamental solution 1/(4 pi|x|) of -Delta on R^3
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -8418,6 +8481,8 @@ symbols:
         meaning: the infimum of the derivative of the speed F
       - scope: P4/08-branching-processes
         meaning: the mean number of children
+      - scope: N8/12-applications-to-differential-equations
+        meaning: a Fourier multiplier, a function on R^n
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -8912,6 +8977,9 @@ symbols:
     meaning: the weighted character table, with the entry chi(g_C) sqrt(|C|/|G|) in row chi and column C
     concept: column-orthogonality
     volume: A8
+    local:
+      - scope: N9/05-heat-equation
+        meaning: the space-time cylinder U x (0, T] over an open set U, as U_T
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
@@ -9153,6 +9221,8 @@ symbols:
         meaning: the coroot of a root alpha, the multiple of t_alpha with alpha(h_alpha) = 2
       - scope: A9/08-weyl-group
         meaning: the Coxeter number of an irreducible root system, the order of the product of all simple reflections
+      - scope: N8/12-applications-to-differential-equations
+        meaning: the multiplier e^(-4 pi^2 i t|xi|^2) of the free Schrödinger equation, as h_t
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -9751,7 +9821,6 @@ symbols:
     concept: symmetric-cipher
     volume: C9
   - latex: '. \leftarrow .'
-    macro: '\leftarrow'
     meaning: a random choice, uniform from a finite set S in x <- S, by the law D in x <- D
     concept: security-game
     volume: C9
@@ -9761,7 +9830,6 @@ symbols:
     concept: security-game
     volume: C9
   - latex: '\Pr[.]'
-    macro: '\Pr'
     meaning: the probability of an event in a security game
     concept: security-game
     volume: C9
@@ -10075,3 +10143,47 @@ symbols:
     meaning: the class of a nonzero fractional ideal I in the ideal class group
     concept: ideal-class-group
     volume: A7
+  # N9 Partial Differential Equations, Chapter 4
+  - latex: '\mathbb{R}^n_+'
+    meaning: the open half-space of the points of R^n whose last coordinate is positive
+    volume: N9
+  - latex: 'x^*'
+    meaning: the mirror image of the point x of R^n in the plane where the last coordinate is 0
+    concept: method-of-images
+    volume: N9
+  - latex: '\mathcal{K} .'
+    meaning: the Kelvin transform of a function
+    concept: kelvin-transform
+    volume: N9
+  - latex: 'S_g'
+    meaning: the subharmonic functions on a bounded open set that are continuous on the closure and at most g on the boundary
+    concept: perron-method
+    volume: N9
+  - latex: 'u_g'
+    meaning: the Perron solution for the boundary function g, the supremum of the family S_g
+    concept: perron-method
+    volume: N9
+  - latex: '\operatorname{cap}(.)'
+    meaning: the capacity of a compact set of R^n, the largest charge on it whose potential is at most 1
+    volume: N9
+  # N9 Partial Differential Equations, Chapter 5
+  - latex: '\operatorname{erf}'
+    meaning: the error function, 2/sqrt(pi) times the integral of exp(-s^2) from 0 to z
+    volume: N9
+  - latex: '\Phi_S'
+    meaning: the comparison function (S - t)^{-n/2} exp(|x|^2 / (4(S - t))) for the heat equation, which becomes infinite at the time S
+    concept: heat-equation
+    volume: N9
+  - latex: '\mathcal{E}_T'
+    meaning: the class of solutions on R^n x [0, T] with a bound |u(x, t)| <= B exp(b |x|^2)
+    concept: heat-equation
+    volume: N9
+  # N8 Fourier Analysis, Chapter 12
+  - latex: '\tilde P_y'
+    meaning: the conjugate kernel x/(pi (x^2 + y^2)) for the half-plane
+    concept: poisson-kernel-half-plane
+    volume: N8
+  - latex: 'g_z'
+    meaning: the heat kernel on R^n at a complex time z with positive real part
+    concept: heat-kernel
+    volume: N8
