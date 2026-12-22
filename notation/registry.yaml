@@ -1097,6 +1097,8 @@ symbols:
         scope: C3
       - meaning: the total variation measure \nu^+ + \nu^- of a signed measure, as \lvert \nu \rvert
         scope: N6/09-radon-nikodym
+      - meaning: the greatest absolute value of an entry of an integer vector z, as |z|
+        scope: C8/11-perturbation-kam
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -9318,9 +9320,6 @@ symbols:
     volume: C8
   - latex: 'h_z'
     meaning: the Fourier coefficient of h with the index z in Z^n
-    volume: C8
-  - latex: '\lvert z\rvert'
-    meaning: the greatest absolute value of an entry of an integer vector z
     volume: C8
   - latex: '\nu_*'
     meaning: the frequency vector of a torus
