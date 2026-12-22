@@ -165,7 +165,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N27](N-analysis.md#n27-smooth-dynamical-systems) | Smooth Dynamical Systems | N16, G4 | 450 |
 | [N28](N-analysis.md#n28-index-theory) | Index Theory | N19, G11 | 400 |
 | [N29](N-analysis.md#n29-geometric-function-theory) | Geometric Function Theory | N13 | 450 |
-| [G8](G-geometry.md#g8-riemannian-geometry) | Riemannian Geometry | G3, G4 | 450 |
+| [G8](G-geometry.md#g8-riemannian-geometry) | Riemannian Geometry | G3, G4, G5 | 450 |
 | [G9](G-geometry.md#g9-differential-topology) | Differential Topology | G4, G5 | 400 |
 | [G10](G-geometry.md#g10-homotopy-theory) | Homotopy Theory | G5, A10 | 450 |
 | [G11](G-geometry.md#g11-characteristic-classes) | Characteristic Classes | G5, G8 | 400 |

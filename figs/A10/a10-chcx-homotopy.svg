@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="109pt" viewBox="0 0 377.57 109">
 <!-- figure a10-chcx-homotopy from figs/A10/a10-chcx-homotopy.py, function homotopy; fig:chcx-homotopy -->
-<metadata id="m3-figure">{"name": "a10-chcx-homotopy", "source": "figs/A10/a10-chcx-homotopy.py", "function": "homotopy", "labels": ["fig:chcx-homotopy"], "sha256": "7eb570d1a2481a1890064613b47107936d5ed08c6fad1472ae685970f4bf440f", "alt": "Two rows of three terms joined by horizontal arrows d, the upper row for A and the lower row for B, in the degrees i minus 1, i and i plus 1. A vertical arrow in the middle is the difference of f and g. Two coloured diagonal arrows go down to the left: from A in degree i to B in degree i minus 1, and from A in degree i plus 1 to B in degree i."}</metadata>
+<metadata id="m3-figure">{"name": "a10-chcx-homotopy", "source": "figs/A10/a10-chcx-homotopy.py", "function": "homotopy", "labels": ["fig:chcx-homotopy"], "sha256": "4d0a523737e3a2169dbf417e79c078bfbe9086322ab2db5c016dae8b029ae7b4", "alt": "Two rows of three terms joined by horizontal arrows d, the upper row for A and the lower row for B, in the degrees i minus 1, i and i plus 1. A vertical arrow in the middle is the difference of f and g. Two colored diagonal arrows go down to the left: from A in degree i to B in degree i minus 1, and from A in degree i plus 1 to B in degree i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

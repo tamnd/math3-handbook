@@ -740,6 +740,8 @@ symbols:
         meaning: 'a linear map of R^(2n) or its matrix, tested by P^T J P = J'
       - scope: T2/05-geometry-of-numbers
         meaning: the cell of a basis of a lattice
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the part of a cubic form with degree 2 in x, y and degree 1 in z, w, for two skew lines'
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -794,6 +796,8 @@ symbols:
         meaning: 'the sum of the mean holding times along the jump chain; in Section 6.8 the routing matrix'
       - scope: C6/04-filters
         meaning: 'the covariance matrix of the last L input samples'
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the part of a cubic form with degree 1 in x, y and degree 2 in z, w, for two skew lines'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1022,6 +1026,8 @@ symbols:
         scope: T4/11-congruent-numbers
       - scope: P4/03-harmonic-drift
         meaning: the bounded term of a drift condition
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the symmetry of the 27 lines of a cubic surface that exchanges a_1 and c_{23}'
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -2606,6 +2612,8 @@ symbols:
         meaning: the slow angle at a resonance
       - scope: C6/07-wavelets
         meaning: the wavelet
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the rational map from P^1 x P^1 to a smooth cubic surface that two skew lines give'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -3291,6 +3299,8 @@ symbols:
         meaning: the step of a uniform quantizer
       - scope: G7/10-grassmannians
         meaning: 'the determinant that decides whether four lines in space have exactly two common transversals'
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the form of degree 5 whose zeros are the tritangent planes through a line of a cubic surface'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -8410,6 +8420,8 @@ symbols:
         meaning: a morphism of curves
       - scope: C6/07-wavelets
         meaning: the scaling function
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the morphism from a smooth cubic surface to P^1 x P^1 that two skew lines give'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -9006,6 +9018,8 @@ symbols:
         meaning: the forward fundamental solution of the wave operator
       - scope: C6/04-filters
         meaning: 'the weight of an error in the design of a filter'
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the space of the cubic forms in three variables that are 0 at six points of the plane'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
