@@ -71,7 +71,7 @@ Weyl's circles $\partial D_b$ for $z = i$ and the condition $u(0) = 0$. Left: $q
 For $\alpha \in [0, \pi)$ let $A_\alpha = \tau$ on the $u \in C^2[0, \infty)$ that vanish outside a bounded set and satisfy $\cos\alpha \, u(0) - \sin\alpha \, u'(0) = 0$. For two such functions $[v, u](0) = 0$, because $(u(0), u'(0))$ and $(v(0), v'(0))$ are both multiples of the real vector $(\sin\alpha, \cos\alpha)$. So @eq:sadj-green on a large interval shows that $A_\alpha$ is symmetric.
 
 ::: corollary cor:sadj-weyl-self-adjoint (Weyl's criterion)
-<!-- mhb:allow W002 the name of the property -->
+<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 $A_\alpha$ is essentially self-adjoint if and only if $\tau$ is in the limit point case at $\infty$. In the limit circle case $A_\alpha$ has the deficiency indices $(1, 1)$.
 :::
 
@@ -87,7 +87,7 @@ In the limit circle case the self-adjoint extensions of $A_\alpha$ form a circle
 If $q \ge -C$ on $[0, \infty)$ for a constant $C$, then $\tau$ is in the limit point case at $\infty$.
 :::
 
-<!-- mhb:allow W002 the name of the property -->
+<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 The proof is @exr:sadj-bounded-below: for real $\lambda < -C$, the solution of $\tau u = \lambda u$ with $u(0) = u'(0) = 1$ is convex while it is positive, so it never falls below $1$. For $q = 0$, $-\frac{d^2}{dx^2}$ on $C^2$ functions with compact support and a condition at $0$ is essentially self-adjoint.
 
 ## A particle that escapes
@@ -116,7 +116,7 @@ The proof is @exr:sadj-inverse-square. The equation $\tau u = 0$ has the solutio
 $$ a_\pm = \frac{1}{2} \pm \sqrt{\frac{1}{4} + c} , $$ {#eq:sadj-inverse-square-exponents}
 and $x^a \in L^2(0, 1)$ exactly when $a > -\frac{1}{2}$. The exponent $a_+ \ge \frac{1}{2}$ is always good, and $a_- > -\frac{1}{2}$ means $c < \frac{3}{4}$ (@fig:sadj-inverse-square). For $c = 0$ the end is regular and limit circle. For $c = \frac{3}{4}$ the exponents are $\frac{3}{2}$ and $-\frac{1}{2}$, and $x^{-1/2} \notin L^2(0, 1)$, so the end is limit point, at the border.
 
-<!-- mhb:allow W002 the name of the property -->
+<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 At $\infty$ the potential $\frac{c}{x^2}$ is bounded on $[1, \infty)$, so $\tau$ is in the limit point case there by @prop:sadj-bounded-below. By the version of @cor:sadj-weyl-self-adjoint for two singular ends [@teschl2014, Chapter 9], the minimal operator on $C_c^\infty(0, \infty)$ is essentially self-adjoint for $c \ge \frac{3}{4}$. For $c < \frac{3}{4}$ it needs one condition at $0$. For $c = l(l + 1)$ this is the radial part of $-\Delta$ in $\mathbb{R}^3$ on functions of angular momentum $l$, and only $l = 0$ needs a condition, the one behind @exr:sadj-punctured-laplacian.
 
 ::: figure fig:sadj-inverse-square {fig=n12-sadj-inverse-square width=0.85}

@@ -15,9 +15,9 @@ The tool is the adjoint of an operator with a dense domain. An operator is self-
 After this chapter you can:
 
 - compute the adjoint of an operator given by a formula and a domain, and use its graph to decide whether the operator is closable;
-<!-- mhb:allow W002 the name of the property -->
+<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 - decide whether a symmetric operator is self-adjoint or essentially self-adjoint by the ranges of $A \pm i$;
-<!-- mhb:allow W002 the name of the property -->
+<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 - prove that multiplication by a real function, $-i \frac{d}{dx}$ on $H^1(\mathbb{R})$, $-\Delta$ on $H^2(\mathbb{R}^n)$ and the oscillator on $C_c^\infty(\mathbb{R})$ are self-adjoint or essentially self-adjoint;
 - find the deficiency indices of a differential operator from the square integrable solutions of $A^* u = \pm i u$;
 - describe all self-adjoint extensions of a symmetric operator by von Neumann's theorem, as boundary conditions for differential operators;
