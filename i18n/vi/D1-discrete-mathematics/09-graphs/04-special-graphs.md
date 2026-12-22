@@ -1,7 +1,7 @@
 ---
 title: Các đồ thị đặc biệt
 source: content/D1-discrete-mathematics/09-graphs/04-special-graphs.md
-source_hash: "dda8a68e"
+source_hash: "d72f7891"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $n \ge 1$.
 3. Với $n \ge 3$, **đồ thị chu trình** $C_n$ là đồ thị đường đi $P_n$ thêm một cạnh nữa, $v_n v_1$.
 :::
 
+::: lean def:graph-complete-path-cycle
+:::
+
 Đồ thị $K_n$ có $\binom{n}{2}$ cạnh và là đồ thị $(n - 1)$-chính quy. Đồ thị đường đi $P_n$ có $n - 1$ cạnh; khi $n \ge 3$, hai đỉnh ở hai đầu có bậc 1 và các đỉnh còn lại có bậc 2. Đồ thị chu trình $C_n$ có $n$ cạnh và là đồ thị 2-chính quy. Một đồ thị chu trình cần $n \ge 3$: với hai đỉnh, cạnh $v_2 v_1$ sẽ là cạnh $v_1 v_2$ lặp lại lần thứ hai. Đồ thị có $n$ đỉnh và không có cạnh nào là [đồ thị rỗng]{.idx}.
 
 Một số sách đánh số đồ thị đường đi theo số cạnh và viết $P_n$ cho đồ thị đường đi có $n$ cạnh và $n + 1$ đỉnh. Trong tập sách này, chỉ số luôn là số đỉnh. Độ dài của một đường đi, tức là số cạnh của nó, sẽ được định nghĩa ở Chương 10.
@@ -32,10 +35,16 @@ Một số sách đánh số đồ thị đường đi theo số cạnh và vi�
 Một đồ thị $G = (V, E)$ là **đồ thị hai phía** khi $V$ là hợp của hai tập rời nhau $X$ và $Y$ sao cho mỗi cạnh có một đầu mút thuộc $X$ và một đầu mút thuộc $Y$. Cặp $(X, Y)$ là một [phân hoạch hai phía]{.idx} của $G$, và $X$, $Y$ là các [phía]{.idx} của nó.
 :::
 
+::: lean def:bipartite-graph
+:::
+
 Không cạnh nào của một đồ thị hai phía có cả hai đầu mút ở cùng một phía. Đồ thị người làm và công việc trong @sec:graphs-as-models là đồ thị hai phía, với những người làm ở một phía và các công việc ở phía kia. Đồ thị đường đi $P_n$ là đồ thị hai phía: đặt các đỉnh có chỉ số lẻ vào $X$ và các đỉnh có chỉ số chẵn vào $Y$. Đồ thị chu trình $C_n$ là đồ thị hai phía khi $n$ chẵn và không phải khi $n$ lẻ. Chương 10 chứng minh quy tắc tổng quát: một đồ thị là đồ thị hai phía khi và chỉ khi nó không có chu trình nào có độ dài lẻ.
 
 ::: definition def:graph-complete-bipartite (Đồ thị hai phía đầy đủ)
 Với $p, q \ge 1$, **đồ thị hai phía đầy đủ** $K_{p,q}$ có hai phía rời nhau, $X$ gồm $p$ đỉnh và $Y$ gồm $q$ đỉnh, và có tất cả $pq$ cặp $xy$ với $x \in X$ và $y \in Y$ làm cạnh.
+:::
+
+::: lean def:graph-complete-bipartite
 :::
 
 Các đỉnh của $X$ có bậc $q$ và các đỉnh của $Y$ có bậc $p$. Đồ thị $K_{1,q}$ là một [đồ thị hình sao]{.idx}. Đồ thị $K_{3,3}$ là đồ thị của một câu đố cổ: nối ba ngôi nhà với ba cái giếng, mỗi nhà với mỗi giếng, sao cho không có hai lối đi nào cắt nhau. Chương 13 chứng minh rằng không thể làm được điều này trên mặt phẳng.
@@ -59,10 +68,16 @@ Mỗi cạnh có đúng một đầu mút thuộc $X$. Vì vậy các cặp $(x,
 Với $d \ge 1$, **đồ thị siêu lập phương** $Q_d$ có các đỉnh là $2^d$ từ nhị phân độ dài $d$, và hai từ kề nhau khi chúng khác nhau ở đúng một vị trí.
 :::
 
+::: lean def:graph-hypercube
+:::
+
 Đồ thị lập phương $Q_3$ trong @fig:graph-gallery có các từ $000, 001, \dots, 111$ ở các đỉnh, mỗi vị trí trong từ ứng với một hướng trong không gian. Mỗi từ có đúng $d$ đỉnh kề, mỗi đỉnh kề ứng với một vị trí mà ta có thể thay đổi, nên $Q_d$ là $d$-chính quy, và theo @thm:handshake nó có $d \, 2^d / 2 = d \, 2^{d-1}$ cạnh. Đồ thị siêu lập phương là đồ thị hai phía: gọi $X$ là tập các từ có một số chẵn chữ số 1 và $Y$ là tập các từ có một số lẻ chữ số 1. Thay đổi một vị trí làm số chữ số 1 thay đổi đúng một đơn vị, nên mỗi cạnh nối $X$ với $Y$. Các máy tính trong một mạng đôi khi được nối với nhau như các đỉnh của $Q_d$, để mỗi máy chỉ có $d$ đường nối và mỗi thông điệp cần nhiều nhất $d$ bước.
 
 ::: definition def:graph-petersen (Đồ thị Petersen)
 **Đồ thị Petersen** có các đỉnh là các tập con 2 phần tử của $\{1, 2, 3, 4, 5\}$, và hai tập con kề nhau khi chúng rời nhau.
+:::
+
+::: lean def:graph-petersen
 :::
 
 Có $\binom{5}{2} = 10$ đỉnh. Một tập con 2 phần tử $\{a, b\}$ rời nhau với $\binom{3}{2} = 3$ tập con của ba phần tử còn lại, nên đồ thị này là 3-chính quy, với 15 cạnh. Hình vẽ trong @fig:graph-gallery biểu diễn nó gồm một chu trình ngoài có năm đỉnh, một ngôi sao bên trong có năm đỉnh, và năm nan hoa. Chẳng hạn chu trình ngoài có thể là $12, 34, 51, 23, 45$, mỗi đỉnh rời nhau với đỉnh tiếp theo. Các đỉnh bên trong là $35, 52, 24, 41, 13$, mỗi đỉnh nối với đỉnh bên ngoài rời nhau với nó. Đồ thị Petersen không có tam giác và không có chu trình độ dài 4. Nhiều giả thuyết về đồ thị bị bác bỏ trước tiên trên đồ thị này, và nó xuất hiện ở Chương 10 và Chương 13 như một phản ví dụ.

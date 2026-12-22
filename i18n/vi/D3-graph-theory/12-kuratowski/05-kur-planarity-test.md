@@ -1,7 +1,7 @@
 ---
 title: "Một phép kiểm tra tính phẳng"
 source: content/D3-graph-theory/12-kuratowski/05-kur-planarity-test.md
-source_hash: "c3891b8d"
+source_hash: "043aea8a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một **kiểm tra tính phẳng** là một thuật toán quyết định một
 
 ::: definition def:kur-fragment (Mảnh)
 Cho $H$ là một đồ thị con của $G$. Một **mảnh** của $G$ đối với $H$ thuộc một trong hai loại. Nó hoặc là một cạnh của $G$ không thuộc $H$ nhưng có cả hai đầu mút trong $H$, hoặc là một thành phần $D$ của $G - V(H)$ cùng với các cạnh từ $D$ tới $H$ và các đầu mút của chúng. Các đỉnh của một mảnh nằm trong $H$ là các **điểm gắn** của nó. Nếu $H$ đã được vẽ, một mặt của $H$ là [chấp nhận được]{.idx} với một mảnh khi mọi điểm gắn của mảnh nằm trên biên của mặt đó.
+:::
+
+::: lean def:kur-fragment
 :::
 
 Mỗi cạnh của $G$ nằm ngoài $H$ thuộc đúng một mảnh. Trong một hình vẽ của $G$ mở rộng hình vẽ của $H$, một mảnh $B$ chỉ gặp $H$ tại các điểm gắn của nó, nên $B$ nằm trong một mặt của $H$, và mặt này chấp nhận được với $B$. Hai mảnh trong cùng một mặt không được cản trở nhau. Cho $C$ là một chu trình. Hai mảnh đối với $C$ [chồng nhau]{.idx} nếu chúng có ba điểm gắn chung, hoặc nếu chúng có các điểm gắn xen kẽ. Trường hợp thứ hai nghĩa là có các điểm gắn $a_1, b_1$ của mảnh thứ nhất và $a_2, b_2$ của mảnh thứ hai, bốn đỉnh khác nhau, theo thứ tự $a_1, a_2, b_1, b_2$ quanh $C$.

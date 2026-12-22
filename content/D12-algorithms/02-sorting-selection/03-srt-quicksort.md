@@ -101,6 +101,9 @@ $$
 since for each $k$ there are $n - k + 1$ pairs with $j - i + 1 = k$. By @prop:harmonic-log, $H_n \le 1 + \ln n$, so $\mathbb{E}[X] \le 2n \ln n + 2 \ln n + 2 - 2n \le 2n \ln n$ for $n \ge 1$.
 :::
 
+::: lean thm:srt-quicksort-expected
+:::
+
 The proof never used the order of the input, only the random pivots, so the bound holds for each input. @fig:srt-quicksort-pairs shows the probabilities for $n = 10$. Neighbours in the sorted order are always compared, while $z_1$ and $z_{10}$ are compared only if one of them is the first pivot among all ten keys.
 
 ::: figure fig:srt-quicksort-pairs {fig=d12-srt-quicksort-pairs width=0.6}

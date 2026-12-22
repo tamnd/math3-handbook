@@ -18,6 +18,9 @@ Let $w \geq 1$ be an integer, the word size. The **word RAM** has a memory of wo
 An input of size $n$ fills $n$ words, and we assume $w \geq \log_2 n$. The cost of a run is its number of steps.
 :::
 
+::: lean def:amz-word-ram
+:::
+
 @fig:amz-ram shows the machine. An array $a[1..n]$ fills the words with consecutive addresses from a start address $b$ on, so $a[i]$ is at the address $b + i - 1$. One addition gives the address, and one read gives $a[i]$. This is the random access that gives the model its name: each word costs the same to read, wherever it is.
 
 ::: figure fig:amz-ram {fig=d12-amz-ram width=0.9}

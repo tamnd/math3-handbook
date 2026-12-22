@@ -1,7 +1,7 @@
 ---
 title: "Phân tích gộp"
 source: content/D12-algorithms/01-ram-amortized/04-amz-aggregate.md
-source_hash: "bd25f8f1"
+source_hash: "aa112ebd"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Một cấu trúc dữ liệu bắt đầu ở một trạng thái $D_0$, và m�
 ::: definition def:amz-amortized-cost (Chi phí khấu hao)
 Gán cho mỗi thao tác $i$ một số $\hat{c}_i$, tính từ loại của thao tác và trạng thái trước nó. Mỗi $\hat{c}_i$ được gọi là **chi phí khấu hao** của thao tác $i$ nếu mọi dãy các thao tác xuất phát từ $D_0$ đều thỏa, với mỗi $m$,
 $$ \sum_{i=1}^{m} c_i \le \sum_{i=1}^{m} \hat{c}_i . $$
+:::
+
+::: lean def:amz-amortized-cost
 :::
 
 Một chi phí khấu hao bằng 2 cho phép tăng là một lời hứa về mọi dãy: $m$ phép tăng tốn nhiều nhất $2m$. Một phép tăng riêng lẻ có thể tốn hơn 2, và khi đó một số phép tăng trước đó tốn ít hơn. Chi phí khấu hao là các cận trong trường hợp xấu nhất cho các dãy. Chúng không dùng xác suất.
@@ -45,6 +48,9 @@ Cho một bộ đếm nhị phân bắt đầu từ 0. Khi đó $n$ phép tăng 
 Phép tăng từ $i - 1$ lên $i$ lật các bit $0, 1, \dots, t$, trong đó $t$ là số chữ số một ở cuối của $i - 1$. Các chữ số một này trở thành chữ số không, và do đó $i$ kết thúc bằng đúng $t$ chữ số không. Vậy phép tăng lật bit $j$ đúng khi $2^j$ chia hết $i$. Trong các số $1, \dots, n$ có $\lfloor n/2^j \rfloor$ bội của $2^j$, nên tổng là $\sum_{j \geq 0} \lfloor n/2^j \rfloor$.
 
 Viết $n = \sum_t d_t 2^t$ với các chữ số nhị phân $d_t$. Khi đó $\lfloor n/2^j \rfloor = \sum_{t \geq j} d_t 2^{t-j}$. Trong tổng theo $j$, chữ số $d_t$ có thừa số $2^t + 2^{t-1} + \dots + 1 = 2^{t+1} - 1$. Vậy tổng là $\sum_t d_t (2^{t+1} - 1) = 2n - s(n)$. Vì $s(n) \geq 1$ với $n \geq 1$, tổng nhỏ hơn $2n$.
+:::
+
+::: lean thm:amz-counter
 :::
 
 Phương thức Go `Increment` làm theo @alg:amz-counter. Nó giữ các bit trong một slice, bit thấp nhất đứng đầu:
@@ -106,6 +112,9 @@ Bắt đầu với một mảng động rỗng. Khi đó $n$ phép thêm tốn �
 Khi chỉ có các phép thêm, sức chứa sau $i$ phép thêm là lũy thừa nhỏ nhất của 2 mà ít nhất bằng $i$. Vậy phép thêm thứ $i$ gặp khối đầy đúng khi $i - 1$ bằng 0 hoặc là một lũy thừa của 2, và khi đó nó chép $i - 1$ phần tử. Các lần chép của $n$ phép thêm tốn
 $$ \sum_{0 \le j \le \log_2 (n-1)} 2^j = 2^{\lfloor \log_2 (n - 1) \rfloor + 1} - 1 < 2(n - 1) $$
 bước với $n \geq 2$, và 0 bước với $n = 1$. Các lần ghi tốn $n$ bước. Tổng nhỏ hơn $3n$.
+:::
+
+::: lean thm:amz-dynamic-array
 :::
 
 @fig:amz-opening đã cho thấy 64 phép thêm: tổng là 127 bước, và trung bình của $i$ chi phí đầu tiên nhiều nhất là $32/11 \approx 2.91$, tại $i = 33$. Cận 3 không cần đến hệ số nhân đôi 2. Một hệ số $g > 1$ cho cận $(2g - 1)/(g - 1)$, như @exr:amz-growth-three-halves và @exr:amz-growth-compute chỉ ra. Các phép xóa cần cẩn thận hơn, và @sec:amz-potential xử lý chúng.

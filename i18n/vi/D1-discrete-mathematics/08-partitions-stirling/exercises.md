@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/08-partitions-stirling/exercises.md
-source_hash: "7eaccc18"
+source_hash: "95df497a"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ Trong Mathlib, một hoán vị của một kiểu hữu hạn `α` là `σ : Eq
 2. Chứng minh `(1 : Equiv.Perm (Fin 5)).cycleType = 0` bằng `Equiv.Perm.cycleType_one`, và nói nó có nghĩa là gì.
 3. Phát biểu @thm:stirling-second-recurrence trong Lean bằng `Nat.stirlingSecond_succ_succ`, và chứng minh `Nat.stirlingSecond 6 3 = 90` và `Nat.stirlingFirst 5 2 = 50`.
 4. Định lý `Equiv.Perm.isConj_iff_cycleType_eq` nói rằng $\sigma$ và $\tau$ có cùng kiểu chu trình khi và chỉ khi $\tau = \pi \sigma \pi^{-1}$ với một hoán vị $\pi$ nào đó. Chứng minh một chiều trên giấy: nếu $\tau = \pi \sigma \pi^{-1}$ và $(a_1 \; \cdots \; a_\ell)$ là một chu trình của $\sigma$, thì $(\pi(a_1) \; \cdots \; \pi(a_\ell))$ là một chu trình của $\tau$.
+:::
+
+::: lean exr:ptn-lean
 :::
 
 ::: exercise exr:ptn-stirling-binomial {level=3}

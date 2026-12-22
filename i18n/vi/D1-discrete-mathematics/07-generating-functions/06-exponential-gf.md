@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh mũ
 source: content/D1-discrete-mathematics/07-generating-functions/06-exponential-gf.md
-source_hash: "26176b06"
+source_hash: "bdc2a722"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Tích của các hàm sinh thường đếm các cặp đối tượng có tổn
 ::: definition def:exponential-generating-function (Hàm sinh mũ)
 **Hàm sinh mũ** của một dãy $(a_n)_{n \ge 0}$ là chuỗi lũy thừa hình thức
 $$ \hat{A}(x) = \sum_{n \ge 0} a_n \frac{x^n}{n!} = a_0 + a_1 x + a_2 \frac{x^2}{2} + a_3 \frac{x^3}{6} + \dots . $$
+:::
+
+::: lean def:exponential-generating-function
 :::
 
 Vậy $a_n$ bằng $n!$ nhân với hệ số của $x^n$. Vài ví dụ đầu tiên: dãy $1, 1, 1, \dots$ có hàm sinh mũ
@@ -44,6 +47,9 @@ Với mọi số $a$ và $b$, $E(ax) E(bx) = E((a + b) x)$. Đặc biệt $E(x) 
 Chuỗi $E(ax)$ là hàm sinh mũ của $a^n$. Theo @prop:gf-binomial-convolution, tích $E(ax)E(bx)$ là hàm sinh mũ của $\sum_k \binom{n}{k} a^k b^{n-k} = (a + b)^n$, theo định lý nhị thức (@prop:bin-expansion). Với $a = 1$ và $b = -1$, điều này cho $E(0 \cdot x) = 1$, và quy nạp theo $j$ cho $E(x)^j = E(jx)$.
 :::
 
+::: lean prop:gf-exp-add
+:::
+
 Với các số nguyên $j$, công thức cuối cũng có một chứng minh bằng đếm. Một hàm từ $[n]$ tới $[j]$ chia $[n]$ thành $j$ tập có nhãn $f^{-1}(1), \dots, f^{-1}(j)$, với một cấu trúc trên mỗi tập, nên $E(x)^j$ đếm các hàm, và có $j^n$ hàm như vậy theo @thm:count-functions.
 
 ## Lại hoán vị không điểm cố định
@@ -71,6 +77,9 @@ $$ \sum_{n \ge 0} \operatorname{Sur}(n, k) \, \frac{x^n}{n!} = \bigl( E(x) - 1 \
 
 ::: proof
 Theo ý nghĩa đếm của tích $k$ hàm sinh mũ, hệ số của $x^n/n!$ trong $(E(x) - 1)^k$ là số cách chia $[n]$ thành $k$ tập có nhãn $S_1, \dots, S_k$, mỗi tập khác rỗng. Các cách chia này tương ứng với các toàn ánh $f$ lên $[k]$, qua $S_i = f^{-1}(i)$ (@def:surjection-count).
+:::
+
+::: lean prop:gf-surjection-egf
 :::
 
 Khai triển lũy thừa bằng định lý nhị thức, và dùng $E(x)^{k-j} = E((k-j)x)$:
