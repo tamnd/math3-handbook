@@ -1,7 +1,7 @@
 ---
 title: "Nhiễu trong một phổ"
 source: content/C6-signal-processing/03-discrete-fourier-transform/08-fftp-periodogram.md
-source_hash: "172cbb0e"
+source_hash: "3326f0ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ là một cơ sở trực chuẩn của $\mathbb{R}^N$. Chẳng hạn, nếu vi�
 
 Cho $Q$ là ma trận trực giao có các hàng này, và $Z = \frac1\sigma Qx$. Theo @lem:fftp-rotation, các phần tử của $Z$ độc lập và có phân phối chuẩn tắc. Gọi chúng là $A_0$, $A_{N/2}$, $A_k$ và $B_k$ theo thứ tự của @eq:fftp-real-basis. Khi đó $X[0] = \sigma \sqrt N A_0$, $X[\frac N2] = \sigma \sqrt N A_{N/2}$ và $X[k] = \sigma \sqrt{\frac N2}\, (A_k - i B_k)$. Vậy
 $$ I[0] = \sigma^2 A_0^2 , \qquad I[\tfrac N2] = \sigma^2 A_{N/2}^2 , \qquad I[k] = \frac{\sigma^2}{2} \big( A_k^2 + B_k^2 \big) . $$ {#eq:fftp-ordinates}
-Các tung độ khác nhau dùng các phần tử khác nhau của $Z$, và các hàm của những nhóm rời nhau gồm các biến độc lập thì độc lập (@sec:salg-probability). Đó là (a). Tổng $A_k^2 + B_k^2$ có phân phối $\chi^2(2)$, chính là phân phối mũ với trung bình 2 (@def:cl-chi-squared). Một nửa của nó có trung bình 1. Điều này cho (b), với phương sai lấy từ @prop:cl-exponential-moments, và cho (c) với trung bình 1 và phương sai 2 của $\chi^2(1)$.
+Các tung độ khác nhau dùng các phần tử khác nhau của $Z$, và các hàm của những nhóm rời nhau gồm các biến độc lập có mật độ thì độc lập (@prop:jd-functions-independent, cùng nhận xét sau chứng minh của nó). Đó là (a). Tổng $A_k^2 + B_k^2$ có phân phối $\chi^2(2)$, chính là phân phối mũ với trung bình 2 (@def:cl-chi-squared). Một nửa của nó có trung bình 1. Điều này cho (b), với phương sai lấy từ @prop:cl-exponential-moments, và cho (c) với trung bình 1 và phương sai 2 của $\chi^2(1)$.
 :::
 
 Số $N$ không xuất hiện trong phân phối ở (b). Một bản ghi dài gấp 16 lần có số tung độ gấp 16 lần, và mỗi tung độ vẫn bất định như trước: độ lệch chuẩn của nó bằng trung bình của nó. Một bản ghi dài hơn không làm cho phổ của nhiễu trơn hơn (@fig:fftp-periodogram).
@@ -112,7 +112,7 @@ Bây giờ ta cộng thêm âm 440 Hz với biên độ $A = 0.3$. Trên đồ t
 Phép kiểm định mắc sai lầm thuộc cả hai loại. Trong các hạt giống từ 1 đến 8, nhiễu của hạt giống 4 có một tung độ $9.47$ mà không có âm nào, một báo động giả. Với hạt giống 6, bản ghi có âm chỉ đạt đến $9.02$, và ta bỏ sót âm đó.
 :::
 
-Nếu nhiễu không trắng thì trung bình của $I[k]$ phụ thuộc vào tần số, và dùng một mức chung cho mọi ngăn là sai. Chương 6 xét vấn đề này.
+Nếu nhiễu không trắng thì trung bình của $I[k]$ phụ thuộc vào tần số, và dùng một mức chung cho mọi ngăn là sai. Chương 4 xét vấn đề này.
 
 ::: check chk:fftp-periodogram
 1. Một bản ghi nhiễu có 2048 mẫu. Bạn cắt nó thành 8 đoạn rời nhau. Trung bình và độ lệch chuẩn của $P[k]$ là bao nhiêu với $\sigma = 1$, và còn lại bao nhiêu ngăn giữa $0$ và tần số gấp?

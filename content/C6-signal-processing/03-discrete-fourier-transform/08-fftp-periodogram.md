@@ -35,7 +35,7 @@ are an orthonormal basis of $\mathbb{R}^N$. For example, with $e_k$ for the vect
 
 Let $Q$ be the orthogonal matrix with these rows, and $Z = \frac1\sigma Qx$. By @lem:fftp-rotation the entries of $Z$ are independent and standard normal. Call them $A_0$, $A_{N/2}$, $A_k$ and $B_k$ in the order of @eq:fftp-real-basis. Then $X[0] = \sigma \sqrt N A_0$, $X[\frac N2] = \sigma \sqrt N A_{N/2}$ and $X[k] = \sigma \sqrt{\frac N2}\, (A_k - i B_k)$. So
 $$ I[0] = \sigma^2 A_0^2 , \qquad I[\tfrac N2] = \sigma^2 A_{N/2}^2 , \qquad I[k] = \frac{\sigma^2}{2} \big( A_k^2 + B_k^2 \big) . $$ {#eq:fftp-ordinates}
-Different ordinates use different entries of $Z$, and functions of separate groups of independent variables are independent (@sec:salg-probability). This is (a). The sum $A_k^2 + B_k^2$ has the law $\chi^2(2)$, which is the exponential law with the mean 2 (@def:cl-chi-squared). Half of it has the mean 1. This gives (b), with the variance from @prop:cl-exponential-moments, and (c) with the mean 1 and the variance 2 of $\chi^2(1)$.
+Different ordinates use different entries of $Z$, and functions of separate groups of independent variables with densities are independent (@prop:jd-functions-independent, with the remark after its proof). This is (a). The sum $A_k^2 + B_k^2$ has the law $\chi^2(2)$, which is the exponential law with the mean 2 (@def:cl-chi-squared). Half of it has the mean 1. This gives (b), with the variance from @prop:cl-exponential-moments, and (c) with the mean 1 and the variance 2 of $\chi^2(1)$.
 :::
 
 The number $N$ does not appear in the law of (b). A record that is 16 times longer has 16 times as many ordinates, and each of them is as uncertain as before: its standard deviation equals its mean. A longer record does not make the spectrum of noise smoother (@fig:fftp-periodogram).
@@ -108,7 +108,7 @@ Now we add the tone of 440 Hz with the amplitude $A = 0.3$. In a plot of the sam
 The test makes errors of both kinds. Among the seeds from 1 to 8, the noise of seed 4 has an ordinate of $9.47$ without any tone, a false alarm. With seed 6 the record with the tone reaches only $9.02$, and we miss the tone.
 :::
 
-If the noise is not white, the mean of $I[k]$ depends on the frequency, and one level for all bins is wrong. Chapter 6 takes this up.
+If the noise is not white, the mean of $I[k]$ depends on the frequency, and one level for all bins is wrong. Chapter 4 takes this up.
 
 ::: check chk:fftp-periodogram
 1. A record of noise has 2048 samples. You cut it into 8 separate segments. What are the mean and the standard deviation of $P[k]$ for $\sigma = 1$, and how many bins are left between $0$ and the folding frequency?

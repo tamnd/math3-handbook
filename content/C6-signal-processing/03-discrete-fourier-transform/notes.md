@@ -12,7 +12,7 @@ Strang proposed circulant preconditioners in 1986 [@strang1986]. Chan and Strang
 
 ## Where it goes
 
-Chapter 4 designs filters, and @alg:fftp-overlap-add runs them on long signals. Chapter 6 treats noise that is not white. Chapter 8 measures only a few numbers of a sparse signal, some of them entries of its transform.
+Chapter 4 designs filters, and @alg:fftp-overlap-add runs them on long signals. It also treats noise that is not white. Chapter 10 measures only a few numbers of a sparse signal, some of them entries of its transform.
 
 For the fast transform with uneven sample times (@sec:smpl-irregular) see the book of Plonka, Potts, Steidl and Tasche [@plonka2023].
 

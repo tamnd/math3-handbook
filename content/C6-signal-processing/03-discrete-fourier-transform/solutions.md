@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: answer chk:fftp-rounding
-1. By the factor 2, up to the small denominator.
+1. By the factor 2. The denominator is near 1, so its effect is small.
 2. The errors add to first order. The division by $N = 2^t$ is exact in binary arithmetic, so the bound is $2 \cdot 4.83\, u \log_2 N$.
 3. No. The norm of $X$ is $N = 65536$, so the theorem allows errors of up to $4.6 \cdot 10^{-6} \cdot 65536 = 0.30$ in the norm.
 :::

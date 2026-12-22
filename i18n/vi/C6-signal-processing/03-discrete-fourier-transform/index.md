@@ -25,7 +25,7 @@ Sau chương này, bạn có thể:
 - đọc các tần số và biên độ từ một biến đổi Fourier rời rạc, và chọn một cửa sổ cho một phép đo;
 - tính các biến đổi có độ dài bất kỳ với chi phí cỡ $N \log N$, kể cả khi $N$ nguyên tố, và đếm các phép toán;
 - lọc một tín hiệu dài theo từng khối, và chọn độ dài của các khối;
-- giải một hệ Toeplitz bằng phương pháp gradient liên hợp với một tiền điều kiện luân hoàn;
+- giải một hệ Toeplitz bằng phương pháp gradient liên hợp với một tiền điều kiện tuần hoàn;
 - chặn sai số làm tròn của biến đổi nhanh;
 - lấy trung bình các chu kỳ đồ, và kiểm định xem một đỉnh trong phổ là một âm hay là nhiễu.
 

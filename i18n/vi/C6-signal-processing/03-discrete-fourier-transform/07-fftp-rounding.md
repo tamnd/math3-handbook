@@ -1,7 +1,7 @@
 ---
 title: "Sai số làm tròn"
 source: content/C6-signal-processing/03-discrete-fourier-transform/07-fftp-rounding.md
-source_hash: "17ba192c"
+source_hash: "04af88a0"
 translator: agent
 reviewed_by: ""
 ---

@@ -15,7 +15,7 @@ Tính biến đổi của $(1, 1, 1, 1, 0, 0, 0, 0)$. Những phần tử nào b
 :::
 
 ::: exercise exr:fftp-circulant {level=1}
-Viết ma trận luân hoàn có cột đầu tiên $(4, 1, 0, 1)$. Tìm các trị riêng và định thức của nó.
+Viết ma trận tuần hoàn có cột đầu tiên $(4, 1, 0, 1)$. Tìm các trị riêng và định thức của nó.
 :::
 
 ::: exercise exr:fftp-counts {level=1}
@@ -59,7 +59,7 @@ Cho $x[n]$ là nhiễu trắng có phương sai $\sigma^2$, và cho $w$ là mộ
 :::
 
 ::: exercise exr:fftp-toeplitz-product {level=3}
-Chứng minh @prop:fftp-toeplitz-product. Sau đó chứng minh rằng mọi ma trận luân hoàn $N \times N$ giao hoán với nhau, và rằng nghịch đảo của một ma trận luân hoàn khả nghịch là luân hoàn.
+Chứng minh @prop:fftp-toeplitz-product. Sau đó chứng minh rằng mọi ma trận tuần hoàn $N \times N$ giao hoán với nhau, và rằng nghịch đảo của một ma trận tuần hoàn khả nghịch là tuần hoàn.
 :::
 
 ::: exercise exr:fftp-rotation {level=3}

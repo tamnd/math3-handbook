@@ -19,7 +19,7 @@ By @thm:fagr-fft the transform orders the entries of $x$ and then goes through $
 $$ \lvert a + wb \rvert^2 + \lvert a - wb \rvert^2 = 2 \lvert a \rvert^2 + 2 \lvert b \rvert^2 , $$ {#eq:fftp-butterfly}
 so a stage is $\sqrt2$ times a unitary map.
 
-*One product.* Let $\hat w = c + is$ and $b = f + ig$. The computed real part of $\hat w b$ is $cf(1 + \theta) - sg(1 + \theta')$ with $\lvert \theta \rvert, \lvert \theta' \rvert \le \gamma_2$, one rounding for the product and one for the sum. The imaginary part is similar. So the two errors are at most $\gamma_2 (\lvert cf \rvert + \lvert sg \rvert)$ and $\gamma_2 (\lvert cg \rvert + \lvert sf \rvert)$. The sum of their squares is
+*One product.* Let $\hat w = c + is$ and $b = f + ig$. The computed real part of $\hat w b$ is $cf(1 + \theta) - sg(1 + \theta')$ with $\lvert \theta \rvert, \lvert \theta' \rvert \le \gamma_2$, one rounding for the product and one for the sum. The imaginary part is similar. So the two errors are at most $\gamma_2 (\lvert cf \rvert + \lvert sg \rvert)$ and $\gamma_2 (\lvert cg \rvert + \lvert sf \rvert)$. The sum of the squares of the two bounds is
 $$ \gamma_2^2 \big( (c^2 + s^2)(f^2 + g^2) + 4 \lvert cfsg \rvert \big) \le 2 \gamma_2^2\, \lvert \hat w \rvert^2 \lvert b \rvert^2 , $$
 because $2 \lvert cs \rvert \le c^2 + s^2$ and $2 \lvert fg \rvert \le f^2 + g^2$. So the computed product $q$ satisfies $\lvert q - \hat w b \rvert \le \sqrt2\, \gamma_2 (1 + \mu) \lvert b \rvert$. With $\lvert \hat w b - wb \rvert \le \mu \lvert b \rvert$ we get $\lvert q - wb \rvert \le \zeta \lvert b \rvert$, where $1 + \zeta = (1 + \mu)(1 + \sqrt2\, \gamma_2)$.
 

@@ -1,29 +1,29 @@
 ---
 title: "Các hệ Toeplitz"
 source: content/C6-signal-processing/03-discrete-fourier-transform/06-fftp-toeplitz.md
-source_hash: "d28e5930"
+source_hash: "98b37010"
 translator: agent
 reviewed_by: ""
 ---
 
-Phép lọc là một tích ma trận, $y = Tx$, trong đó phần tử của $T$ ở hàng $j$ và cột $k$ là $h[j - k]$. Nếu biết $y$ và cần tìm $x$, ta phải giải một hệ. Những hệ như vậy xuất hiện khi ta hoàn tác một bộ lọc và khi ta dự đoán một tín hiệu từ quá khứ của nó (Chương 6). Phép khử tốn một số phép toán cỡ $N^3$ với $N$ ẩn. Ma trận chỉ có $2N - 1$ phần tử khác nhau, và ta có thể làm tốt hơn.
+Phép lọc là một tích ma trận, $y = Tx$, trong đó phần tử của $T$ ở hàng $j$ và cột $k$ là $h[j - k]$. Nếu biết $y$ và cần tìm $x$, ta phải giải một hệ. Những hệ như vậy xuất hiện khi ta hoàn tác một bộ lọc và khi ta dự đoán một tín hiệu từ quá khứ của nó (Chương 4). Phép khử tốn một số phép toán cỡ $N^3$ với $N$ ẩn. Ma trận chỉ có $2N - 1$ phần tử khác nhau, và ta có thể làm tốt hơn.
 
-::: definition def:fftp-toeplitz (Ma trận Toeplitz và ma trận luân hoàn)
-Các hàng và các cột của một ma trận $N \times N$ được đánh số từ $0$ đến $N - 1$. Một **ma trận Toeplitz** có các phần tử $T_{jk} = t[j - k]$ chỉ phụ thuộc vào $j - k$. Một **ma trận luân hoàn** có các phần tử $C_{jk} = c[(j - k) \bmod N]$ với một tín hiệu $c$ độ dài $N$, chính là cột đầu tiên của nó.
+::: definition def:fftp-toeplitz (Ma trận Toeplitz và ma trận tuần hoàn)
+Các hàng và các cột của một ma trận $N \times N$ được đánh số từ $0$ đến $N - 1$. Một **ma trận Toeplitz** có các phần tử $T_{jk} = t[j - k]$ chỉ phụ thuộc vào $j - k$. Một **ma trận tuần hoàn** có các phần tử $C_{jk} = c[(j - k) \bmod N]$ với một tín hiệu $c$ độ dài $N$, chính là cột đầu tiên của nó.
 :::
 
-Một ma trận Toeplitz không đổi dọc theo mỗi đường chéo. Trong một ma trận luân hoàn, mỗi cột là cột đứng trước nó dời xuống một chỗ theo vòng tròn. Với $N = 3$:
+Một ma trận Toeplitz không đổi dọc theo mỗi đường chéo. Trong một ma trận tuần hoàn, mỗi cột là cột đứng trước nó dời xuống một chỗ theo vòng tròn. Với $N = 3$:
 $$ T = \begin{pmatrix} t[0] & t[-1] & t[-2] \\ t[1] & t[0] & t[-1] \\ t[2] & t[1] & t[0] \end{pmatrix} , \qquad C = \begin{pmatrix} c[0] & c[2] & c[1] \\ c[1] & c[0] & c[2] \\ c[2] & c[1] & c[0] \end{pmatrix} . $$
 
 ::: proposition prop:fftp-toeplitz-product (Tích với ma trận Toeplitz)
-(a) Một ma trận luân hoàn có cột đầu tiên $c$ thỏa mãn $Cx = c \circledast x$. Với mỗi $k$, vectơ có các phần tử $e^{2\pi i jk/N}$, $0 \le j < N$, là một vectơ riêng của $C$, và trị riêng là phần tử $k$ của biến đổi của $c$.
+(a) Một ma trận tuần hoàn có cột đầu tiên $c$ thỏa mãn $Cx = c \circledast x$. Với mỗi $k$, vectơ có các phần tử $e^{2\pi i jk/N}$, $0 \le j < N$, là một vectơ riêng của $C$, và trị riêng là phần tử $k$ của biến đổi của $c$.
 
-(b) Cho $T$ là một ma trận Toeplitz có các phần tử $t[j - k]$, và cho $L \ge 2N - 1$. Đặt $c[n] = t[n]$ và $c[L - n] = t[-n]$ ở các chỗ $0 \le n < N$ và $1 \le n < N$, và $0$ ở các chỗ khác. Khi đó $T$ là khối $N \times N$ phía trên bên trái của ma trận luân hoàn của $c$, và $Tx$ gồm $N$ phần tử đầu tiên của $c \circledast (x, 0)$.
+(b) Cho $T$ là một ma trận Toeplitz có các phần tử $t[j - k]$, và cho $L \ge 2N - 1$. Đặt $c[n] = t[n]$ và $c[L - n] = t[-n]$ ở các chỗ $0 \le n < N$ và $1 \le n < N$, và $0$ ở các chỗ khác. Khi đó $T$ là khối $N \times N$ phía trên bên trái của ma trận tuần hoàn của $c$, và $Tx$ gồm $N$ phần tử đầu tiên của $c \circledast (x, 0)$.
 :::
 
 Chứng minh là @exr:fftp-toeplitz-product, và (a) cũng là một trường hợp của @prop:fagr-circulant. Vậy tích $Cx$ tốn hai phép biến đổi nếu các trị riêng được lưu sẵn, và nghiệm của $Cz = r$ cũng vậy: chia cho các trị riêng thay vì nhân. Với $Tx$, ta lấy một lũy thừa của 2 có $L \ge 2N - 1$. Một tích tốn một số phép toán cỡ $N \log N$, và ta không bao giờ phải lưu ma trận.
 
-## Một tiền điều kiện luân hoàn
+## Một tiền điều kiện tuần hoàn
 
 Cho $T$ đối xứng và [[positive-definite|xác định dương]]. Phương pháp gradient liên hợp cần một tích với $T$ ở mỗi bước. Nó cần bao nhiêu bước? Theo @cor:cgm-kappa-bound, một [[condition-number|số điều kiện]] nhỏ là đủ. Với các ma trận Toeplitz, ta có thể đọc các trị riêng từ một hàm.
 
@@ -31,16 +31,16 @@ Cho $t$ là một tín hiệu thực có $t[-k] = t[k]$ và $\sum_k \lvert t[k] 
 $$ x^* T_N\, x = \sum_{j,k} \overline{x[j]}\, t[j - k]\, x[k] = \frac{1}{2\pi} \int_{-\pi}^{\pi} \hat t(\omega)\, \lvert \hat x(\omega) \rvert^2 \, d\omega . $$ {#eq:fftp-toeplitz-form}
 Để thấy điều này, hãy thế chuỗi của $\hat t$, vốn hội tụ đều, và dùng việc $\frac{1}{2\pi} \int e^{-i\ell\omega} \, d\omega$ bằng 1 với $\ell = 0$ và bằng 0 với các số nguyên khác. Với $\hat t = 1$, công thức nói rằng trung bình của $\lvert \hat x \rvert^2$ là $\lVert x \rVert^2$. Vì thế tích phân nằm giữa $m \lVert x \rVert^2$ và $M \lVert x \rVert^2$. Vậy mọi trị riêng của $T_N$ nằm trong $[m, M]$ theo @thm:man-courant-fischer. Nếu $\hat t > 0$ thì mọi $T_N$ đều xác định dương với số điều kiện không quá $\frac Mm$.
 
-Số này có thể lớn. Năm 1986, Strang đề xuất dùng làm [[preconditioner|bộ tiền điều kiện]] ma trận luân hoàn có cùng các đường chéo ở giữa với $T_N$. Nó có cột đầu tiên
+Số này có thể lớn. Năm 1986, Strang đề xuất dùng làm [[preconditioner|bộ tiền điều kiện]] ma trận tuần hoàn có cùng các đường chéo ở giữa với $T_N$. Nó có cột đầu tiên
 $$ c_N[n] = \begin{cases} t[n] & \text{nếu } 0 \le n \le \frac N2 , \\ t[N - n] & \text{nếu } \frac N2 < n < N . \end{cases} $$ {#eq:fftp-strang}
-Một **tiền điều kiện luân hoàn** là một ma trận luân hoàn $C$ gần $T$ được dùng trong @alg:pcd-pcg. Khi đó mỗi bước tốn hai biến đổi độ dài $L \ge 2N - 1$ cho $T$, hai biến đổi độ dài $N$ cho $C$, và một số phép cộng. Định lý tiếp theo cho biết ma trận của Strang gần đến mức nào.
+Một **tiền điều kiện tuần hoàn** là một ma trận tuần hoàn $C$ gần $T$ được dùng trong @alg:pcd-pcg. Khi đó mỗi bước tốn hai biến đổi độ dài $L \ge 2N - 1$ cho $T$, hai biến đổi độ dài $N$ cho $C$, và một số phép cộng. Định lý tiếp theo cho biết ma trận của Strang gần đến mức nào.
 
 ::: theorem thm:fftp-circulant-preconditioner (Tiền điều kiện của Strang)
 Cho $t$ thực với $t[-k] = t[k]$, $\sum_k \lvert t[k] \rvert < \infty$ và $\hat t(\omega) > 0$ với mọi $\omega$. Cho $m$ và $M$ là giá trị nhỏ nhất và giá trị lớn nhất của $\hat t$. Cho $0 < \varepsilon \le \frac12$, và chọn $K$ đủ lớn để
 $$ \sum_{\lvert k \rvert > K} \lvert t[k] \rvert \le \varepsilon m . $$ {#eq:fftp-tail}
 Khi đó với mọi $N > 2K$:
 
-(a) Ma trận luân hoàn $C_N$ có cột đầu tiên @eq:fftp-strang đối xứng và xác định dương, với các trị riêng trong $[\frac m2, 2M]$.
+(a) Ma trận tuần hoàn $C_N$ có cột đầu tiên @eq:fftp-strang đối xứng và xác định dương, với các trị riêng trong $[\frac m2, 2M]$.
 
 (b) Mọi trị riêng của $C_N^{-1} T_N$ nằm trong $[\frac{m}{2M}, \frac{2M}{m}]$, và nhiều nhất $2K$ trị riêng trong số đó nằm ngoài $[1 - \varepsilon, 1 + \varepsilon]$.
 
@@ -95,11 +95,11 @@ Các trị riêng với $t[k] = 0.9^{\lvert k \rvert}$, mỗi trị riêng là m
 Định lý cần $\hat t > 0$ trên cả đường tròn. Nếu $\hat t$ có một không điểm thì số điều kiện của $T_N$ tăng theo $N$, và $C_N$ có thể suy biến. Tốc độ giảm của $t$ cũng quan trọng: @eq:fftp-strang bỏ đi các góc của $T_N$, nên các góc đó phải nhỏ.
 
 ::: remark rem:fftp-other-preconditioners (Một lựa chọn khác)
-T. F. Chan đề xuất ma trận luân hoàn gần $T_N$ nhất theo chuẩn Frobenius [@chan1988]. Nó có cột đầu tiên $\frac{(N - n)\, t[n] + n\, t[n - N]}{N}$, và nó xác định dương mỗi khi $T_N$ xác định dương.
+T. F. Chan đề xuất ma trận tuần hoàn gần $T_N$ nhất theo chuẩn Frobenius [@chan1988]. Nó có cột đầu tiên $\frac{(N - n)\, t[n] + n\, t[n - N]}{N}$, và nó xác định dương mỗi khi $T_N$ xác định dương.
 :::
 
 ::: check chk:fftp-toeplitz
-1. Có phải mọi ma trận luân hoàn đều là ma trận Toeplitz không? Tích của hai ma trận luân hoàn có luân hoàn không?
+1. Có phải mọi ma trận tuần hoàn đều là ma trận Toeplitz không? Tích của hai ma trận tuần hoàn có tuần hoàn không?
 2. Cho $t[0] = 2$, $t[\pm 1] = -1$ và $t[k] = 0$ trong mọi trường hợp khác. Tìm $\hat t$. Giả thiết nào của @thm:fftp-circulant-preconditioner không đúng, và $C_N \cdot (1, \dots, 1)$ là gì với $N \ge 3$?
 3. Cho $t$ như trong định lý, với $t[k] = 0$ khi $\lvert k \rvert > K$. Có bao nhiêu trị riêng của $C_N^{-1} T_N$ có thể khác 1, với $N > 2K$?
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C6-signal-processing/03-discrete-fourier-transform/solutions.md
-source_hash: "38d4cafb"
+source_hash: "2da1270c"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,13 +39,13 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fftp-toeplitz
-1. Có, $(j - k) \bmod N$ chỉ phụ thuộc vào $j - k$. Tích cũng luân hoàn: $C_c C_d x = c \circledast (d \circledast x) = (c \circledast d) \circledast x$.
+1. Có, $(j - k) \bmod N$ chỉ phụ thuộc vào $j - k$. Tích cũng tuần hoàn: $C_c C_d x = c \circledast (d \circledast x) = (c \circledast d) \circledast x$.
 2. $\hat t(\omega) = 2 - 2\cos \omega$, bằng $0$ tại $\omega = 0$. Vậy giả thiết $\hat t > 0$ không đúng. Các hàng của $C_N$ có tổng $2 - 1 - 1 = 0$, nên $C_N \cdot (1, \dots, 1) = 0$, và $C_N$ suy biến.
 3. Nhiều nhất $2K$. Phần đuôi @eq:fftp-tail bằng $0$, nên định lý đúng với mỗi $\varepsilon > 0$.
 :::
 
 ::: answer chk:fftp-rounding
-1. Theo thừa số 2, nếu bỏ qua ảnh hưởng nhỏ của mẫu số.
+1. Gấp đôi. Mẫu số gần bằng 1 nên ảnh hưởng của nó nhỏ.
 2. Các sai số cộng lại ở bậc nhất. Phép chia cho $N = 2^t$ là chính xác trong số học nhị phân, nên cận là $2 \cdot 4.83\, u \log_2 N$.
 3. Không. Chuẩn của $X$ là $N = 65536$, nên định lý cho phép các sai số lên đến $4.6 \cdot 10^{-6} \cdot 65536 = 0.30$ theo chuẩn.
 :::
@@ -124,9 +124,9 @@ Theo số phép nhân thực, đó là $4 \cdot 10.29 = 41.1$ khi mỗi phép bi
 ::: solution exr:fftp-toeplitz-product
 (a) $(Cx)[j] = \sum_k c[(j - k) \bmod N]\, x[k] = (c \circledast x)[j]$. Với vectơ $x[k] = e^{2\pi i k\ell/N}$, đặt $n = (j - k) \bmod N$. Khi $k$ chạy qua $0, \dots, N - 1$ thì $n$ cũng vậy, và $x[k] = e^{2\pi i (j - n)\ell/N}$. Vậy $(Cx)[j] = e^{2\pi i j\ell/N} \sum_n c[n]\, e^{-2\pi i n\ell/N}$, và tổng này là phần tử $\ell$ của biến đổi của $c$.
 
-(b) Các chỗ $0, \dots, N - 1$ và $L - N + 1, \dots, L - 1$ khác nhau vì $L - N + 1 \ge N$. Vậy $c$ được định nghĩa đúng đắn. Cho $0 \le j, k < N$. Nếu $j \ge k$ thì phần tử của ma trận luân hoàn là $c[j - k] = t[j - k]$. Nếu $j < k$ thì nó là $c[L - (k - j)] = t[-(k - j)] = t[j - k]$. Vậy khối đó là $T$. Trong tích với $(x, 0)$, chỉ $N$ cột đầu có vai trò, và $N$ hàng đầu cho $Tx$.
+(b) Các chỗ $0, \dots, N - 1$ và $L - N + 1, \dots, L - 1$ khác nhau vì $L - N + 1 \ge N$. Vậy $c$ được định nghĩa đúng đắn. Cho $0 \le j, k < N$. Nếu $j \ge k$ thì phần tử của ma trận tuần hoàn là $c[j - k] = t[j - k]$. Nếu $j < k$ thì nó là $c[L - (k - j)] = t[-(k - j)] = t[j - k]$. Vậy khối đó là $T$. Trong tích với $(x, 0)$, chỉ $N$ cột đầu có vai trò, và $N$ hàng đầu cho $Tx$.
 
-$N$ vectơ trong (a) là một cơ sở của $\mathbb{C}^N$ và không phụ thuộc vào $c$. Trong cơ sở này, mọi ma trận luân hoàn đều là ma trận chéo, và các ma trận chéo giao hoán với nhau. Nếu $C$ khả nghịch thì không trị riêng nào bằng $0$. Cho $d$ là tín hiệu mà các phần tử của biến đổi của nó là một chia cho các trị riêng. Trong cơ sở này, ma trận luân hoàn của $d$ là nghịch đảo, nên nó là $C^{-1}$.
+$N$ vectơ trong (a) là một cơ sở của $\mathbb{C}^N$ và không phụ thuộc vào $c$. Trong cơ sở này, mọi ma trận tuần hoàn đều là ma trận chéo, và các ma trận chéo giao hoán với nhau. Nếu $C$ khả nghịch thì không trị riêng nào bằng $0$. Cho $d$ là tín hiệu mà các phần tử của biến đổi của nó là một chia cho các trị riêng. Trong cơ sở này, ma trận tuần hoàn của $d$ là nghịch đảo, nên nó là $C^{-1}$.
 :::
 
 ::: solution exr:fftp-rotation

@@ -5334,19 +5334,19 @@
 - id: circulant-matrix
   term:
     en: circulant matrix
-    vi: ma trận luân hoàn
+    vi: ma trận tuần hoàn
   forms:
     en: [circulant matrices]
-    vi: [các ma trận luân hoàn]
+    vi: [các ma trận tuần hoàn]
   home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
   prerequisites: [toeplitz-matrix, circular-convolution]
 - id: circulant-preconditioner
   term:
     en: circulant preconditioner
-    vi: tiền điều kiện luân hoàn
+    vi: tiền điều kiện tuần hoàn
   forms:
     en: [circulant preconditioners]
-    vi: [các tiền điều kiện luân hoàn]
+    vi: [các tiền điều kiện tuần hoàn]
   home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
   prerequisites: [circulant-matrix, preconditioner, conjugate-gradient]
 - id: periodogram

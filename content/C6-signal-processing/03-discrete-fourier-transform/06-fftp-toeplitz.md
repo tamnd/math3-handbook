@@ -2,7 +2,7 @@
 title: Toeplitz systems
 ---
 
-Filtering is a matrix product, $y = Tx$, where the entry of $T$ in the row $j$ and the column $k$ is $h[j - k]$. If we know $y$ and look for $x$, we must solve a system. Such systems appear when we undo a filter and when we predict a signal from its past (Chapter 6). Elimination costs of the order of $N^3$ operations for $N$ unknowns. The matrix has only $2N - 1$ different entries, and we can do better.
+Filtering is a matrix product, $y = Tx$, where the entry of $T$ in the row $j$ and the column $k$ is $h[j - k]$. If we know $y$ and look for $x$, we must solve a system. Such systems appear when we undo a filter and when we predict a signal from its past (Chapter 4). Elimination costs of the order of $N^3$ operations for $N$ unknowns. The matrix has only $2N - 1$ different entries, and we can do better.
 
 ::: definition def:fftp-toeplitz (Toeplitz and circulant matrices)
 The rows and columns of an $N \times N$ matrix are numbered from $0$ to $N - 1$. A **Toeplitz matrix** has entries $T_{jk} = t[j - k]$ that depend only on $j - k$. A **circulant matrix** has entries $C_{jk} = c[(j - k) \bmod N]$ for a signal $c$ of length $N$, which is its first column.
