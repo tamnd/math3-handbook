@@ -69,7 +69,7 @@ The space $H^1(X; \mathbb{C})$ has dimension $2$. The form $a \, dx + b \, dy$ h
 Here $H^1(X; \mathbb{C})$ is the space of the closed complex $1$-forms modulo the forms $df$ with $f$ complex. A complex form is closed or exact when its real and imaginary parts are, so $\dim_{\mathbb{C}} H^1(X; \mathbb{C}) = \dim_{\mathbb{R}} H^1(X)$.
 
 ::: figure fig:hodg-harmonic-torus {fig=g6-hodg-harmonic-torus width=0.92}
-Three closed forms on the square torus, drawn as covector fields on the unit square. (a) The harmonic form $dx$. (b) The harmonic form $dy = \star dx$. (c) The form $dx + df$ with $f = \frac{1}{8} \sin(2 \pi x) \cos(2 \pi y)$. It has the same periods as $dx$, and a larger norm.
+Three closed forms on the square torus, drawn on the unit square. The arrow at a point has the components $P$ and $Q$ of $P \, dx + Q \, dy$. (a) The harmonic form $dx$. (b) The harmonic form $dy = \star dx$. (c) The form $dx + df$ with $f = \frac{1}{8} \sin(2 \pi x) \cos(2 \pi y)$. It has the same periods as $dx$, and a larger norm.
 :::
 
 ## The shortest form in a class

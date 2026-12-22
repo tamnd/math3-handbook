@@ -138,11 +138,11 @@ Let $u_\varepsilon(w) = \langle \xi, \rho_\varepsilon(z - w) \rangle$ for $w$ in
 A closed subspace of a complete space is complete, and then Mathlib finds the orthogonal projection onto $K$.
 
 ```lean
-import Mathlib.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 
 example {V : Type*} [NormedAddCommGroup V] [InnerProductSpace ℝ V] [CompleteSpace V]
     (K : Submodule ℝ V) (hK : IsClosed (K : Set V)) : K ⊔ Kᗮ = ⊤ := by
-  haveI : CompleteSpace K := hK.completeSpace_coe
+  have : CompleteSpace K := hK.completeSpace_coe
   exact Submodule.sup_orthogonal_of_hasOrthogonalProjection
 ```
 :::

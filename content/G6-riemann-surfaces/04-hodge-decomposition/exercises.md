@@ -115,7 +115,7 @@ On the unit square let $u = e^x \cos y$. Use the Go package `harmonic`, or a pro
 Prove in Lean that $K + K^\perp = V$ for a closed subspace $K$ of a complete real inner product space $V$, with `Submodule.sup_orthogonal_of_hasOrthogonalProjection`.
 
 ```lean
-import Mathlib.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 
 example {V : Type*} [NormedAddCommGroup V] [InnerProductSpace ℝ V] [CompleteSpace V]
     (K : Submodule ℝ V) (hK : IsClosed (K : Set V)) : K ⊔ Kᗮ = ⊤ := by
