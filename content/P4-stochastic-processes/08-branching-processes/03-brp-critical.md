@@ -43,7 +43,7 @@ By @lem:brp-iterates with $s = 0$, $\frac{1}{n \, \mathbb{P}(Z_n > 0)} = \frac{1
 The condition $m = 1$ with a finite variance is what the proof uses, and no third moment is needed. @fig:brp-critical shows two laws. For $p_0 = p_2 = \frac12$, with $\sigma^2 = 1$, the product $n \, \mathbb{P}(Z_n > 0)$ is $1.879$ at $n = 100$ and $1.983$ at $n = 1000$, on its way to 2.
 
 ::: figure fig:brp-critical {fig=p4-brp-critical width=1.0 panels=2}
-(a) The product $n \, \mathbb{P}(Z_n > 0)$ for two critical laws. It tends to $2/\sigma^2$, which is 1 for the geometric law and 2 for the law $p_0 = p_2 = \frac12$. (b) The law $p_0 = p_2 = \frac12$ in 20 000 simulated lines: the values $Z_{100}/50$ of the lines that are alive at $n = 100$, with the density $e^{-x}$.
+(a) The product $n \, \mathbb{P}(Z_n > 0)$ for two critical laws. It tends to $2/\sigma^2$, which is 1 for the geometric law and 2 for the law $p_0 = p_2 = \frac12$. (b) The law $p_0 = p_2 = \frac12$ in 20 000 simulated lines: the values $Z_{100}/50$ of the lines that are alive at $n = 100$, with the density $e^{-x}$. Six values between 5 and 7 lie outside the picture.
 :::
 
 In panel (b) $407$ of the 20 000 simulated lines are alive at $n = 100$. The exact probability $0.01879$ predicts $376$, with a standard deviation of $19$. Their mean size is $58.7$, and the exact mean is $1/0.01879 = 53.2$. So the whole population at $n = 100$ descends from about two percent of the founders.

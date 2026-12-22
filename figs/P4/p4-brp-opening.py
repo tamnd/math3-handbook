@@ -58,8 +58,8 @@ ALT = ("Two panels. (a) Eleven bars for 0 to 10 sons. The bar at 0 is almost one
 
 @figure("p4-brp-opening", size=(FULL, 2.4), panels=2, share=False, aspect="auto", ratios=(1.0, 1.25), alt=ALT)
 def opening(a, b):
-    a.axes(-0.7, 10.7, 0, 0.5, xlabel="k", ylabel="p_k", xticks=list(range(0, 11, 2)), yticks=[0.1, 0.2, 0.3, 0.4, 0.5],
-           over=0.3, origin=(-0.7, 0))
+    a.axes(-0.7, 11.1, 0, 0.5, xlabel="k", ylabel="p_k", xticks=list(range(0, 11, 2)), yticks=[0.1, 0.2, 0.3, 0.4, 0.5],
+           over=0.06, origin=(-0.7, 0))
     for k, p in enumerate(LAW):
         bar(a, k - 0.36, k + 0.36, float(p), "series1", k=0.5)
     a.caption = "fraction of boys with $k$ sons"

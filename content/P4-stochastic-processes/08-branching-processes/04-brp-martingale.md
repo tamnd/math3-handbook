@@ -7,7 +7,7 @@ A supercritical line that survives tends to infinity. Is its size at time $n$ of
 @fig:brp-martingale shows this for Lotka's law. If $\sigma^2 < \infty$, then $\mathbb{E}[W] = 1$ and $\operatorname{Var}(W) = \sigma^2/(m(m - 1))$ (P3, @exr:mconv-branching-l2). For Lotka's law the variance is $15.3$. A line survives with probability $0.1203$, so given survival the mean of $W$ is $1/0.1203 = 8.31$. A surviving name is on average eight times larger than $m^n$.
 
 ::: figure fig:brp-martingale {fig=p4-brp-martingale width=1.0}
-The ratios $W_n = Z_n / m^n$ for 60 simulated lines with Lotka's law. The lines that are alive after 60 generations are in colour, and the others in grey. The coloured paths move strongly in the first 20 generations and later become nearly level, each at its own height.
+The ratios $W_n = Z_n / m^n$ for 60 simulated lines with Lotka's law. The lines that are alive after 60 generations are in colour, and the others in grey. The coloured paths move strongly at first. After generation 40 each of them is nearly level, at its own height.
 :::
 
 For one family of laws the law of $W$ is known exactly.

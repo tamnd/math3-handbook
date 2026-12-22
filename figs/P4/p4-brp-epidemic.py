@@ -40,10 +40,12 @@ ALT = ("Two histograms of final sizes from 0 to 1000. (a) For R_0 = 0.8 the firs
 
 @figure("p4-brp-epidemic", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def epidemic(a, b):
+    # the x axis is T/1000, with labels for T
     for p, h, top, ticks, col, name in ((a, HISTS[0], 1.0, [0.5, 1], "series1", "$R_0 = 0.8$"),
-                                        (b, HISTS[1], 0.25, [0.1, 0.2], "series2", "$R_0 = 2$")):
-        p.axes(0, 1000, 0, top, xlabel="T", ylabel="", xticks=[250, 500, 750, 1000], yticks=ticks, over=40)
+                                        (b, HISTS[1], 0.22, [0.1, 0.2], "series2", "$R_0 = 2$")):
+        p.axes(0, 1.0, 0, top, xlabel="T", ylabel="", xticks=[0.25, 0.5, 0.75, 1], xticklabels=["250", "500", "750", "1000"],
+               yticks=ticks, over=0.1 if top == 1 else 0.05)
         for i, y in enumerate(h):
             if y > 0:
-                bar(p, WIDE * i, WIDE * (i + 1), float(y), col, k=0.5)
+                bar(p, WIDE * i / N, WIDE * (i + 1) / N, float(y), col, k=0.5)
         p.caption = name

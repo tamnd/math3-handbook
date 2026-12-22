@@ -37,12 +37,15 @@ for i, h in enumerate(BARS):
     p = math.exp(-WIDTH * i) - math.exp(-WIDTH * (i + 1))
     assert abs(h * WIDTH - p) < 4 * math.sqrt(p / len(ALIVE)) + 0.02, (i, h * WIDTH, p)
 
+assert np.count_nonzero(ALIVE > 5) == 6 and ALIVE.max() == 7
+
 if __name__ == "__main__":
     print("alive", len(ALIVE), "expected", round(expected, 1), "mean", ALIVE.mean(), "largest", ALIVE.max())
 
 ALT = ("Two panels. (a) Two rising curves of n P(Z_n > 0) for n from 1 to 1000 on a log scale. One comes close to the "
        "dashed level 1, the other to the dashed level 2. (b) Ten bars of width 0.5 for the scaled sizes from 0 to 5, "
-       "with the falling curve of the density e^{-x}. The bars follow the curve with small deviations.")
+       "with the falling curve of the density e^{-x}. The bars become low as the curve does. The first bar is lower than "
+       "the curve there, and the second one is higher.")
 
 
 @figure("p4-brp-critical", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)

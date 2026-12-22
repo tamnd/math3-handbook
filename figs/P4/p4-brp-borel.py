@@ -52,8 +52,8 @@ ALT = ("Two panels. (a) Eight bars of the Borel law for m = 0.5, from 0.607 at n
 
 @figure("p4-brp-borel", size=(FULL, 2.4), panels=2, share=False, aspect="auto", alt=ALT)
 def borel_law(a, b):
-    a.axes(0.4, 8.6, 0, 0.65, xlabel="n", ylabel=r"\mathbb{P}(N = n)", xticks=list(range(1, 9)), yticks=[0.2, 0.4, 0.6],
-           over=0.2, origin=(0.4, 0))
+    a.axes(0.4, 8.7, 0, 0.65, xlabel="n", ylabel=r"\mathbb{P}(N = n)", xticks=list(range(1, 9)), yticks=[0.2, 0.4, 0.6],
+           over=0.1, origin=(0.4, 0))
     for n in range(1, 9):
         bar(a, n - 0.36, n + 0.36, borel(0.5, n), "series1")
         a.point((n, float(SIM[n])), color="series2", r=1.7)
