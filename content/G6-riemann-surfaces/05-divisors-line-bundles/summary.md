@@ -18,8 +18,8 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\operatorname{Div}(X)$ | the group of the divisors on $X$ | @sec:divl-divisors |
-| $\deg D$ | the degree of the divisor $D$; $\deg L$ is the degree of a line bundle $L$ | @sec:divl-divisors |
-| $D \geq E$ | the divisor $D - E$ has no negative coefficient | @sec:divl-divisors |
+| $\deg(D)$ | the degree of the divisor $D$, also written $\deg D$; $\deg L$ is the degree of a line bundle $L$ | @sec:divl-divisors |
+| $D \ge E$ | the divisor $D - E$ has no negative coefficient | @sec:divl-divisors |
 | $\operatorname{div} f$ | the divisor of a function, a differential or a section of a line bundle | @sec:divl-divisors |
 | $D \sim E$ | $D$ and $E$ are linearly equivalent | @sec:divl-divisors |
 | $\operatorname{Cl}(X)$ | the divisor class group; $\operatorname{Cl}^0(X)$ is the part of degree $0$ | @sec:divl-divisors |

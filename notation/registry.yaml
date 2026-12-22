@@ -732,8 +732,6 @@ symbols:
         meaning: the smoother matrix of a linear fit, with y-hat = S y
       - scope: P4/02-countable-chains
         meaning: a countable state space
-      - scope: G6/05-divisors-line-bundles
-        meaning: the sum S(D) of the points of a divisor D on a torus C/Lambda, with their coefficients, an element of C/Lambda
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -1662,6 +1660,8 @@ symbols:
         meaning: the Sylvester matrix of two polynomials f and g, as S(f, g)
       - meaning: the sine integral \int_0^T \frac{\sin x}{x} \, dx
         scope: P3/06-characteristic-functions
+      - scope: G6/05-divisors-line-bundles
+        meaning: the sum S(D) of the points of a divisor D on a torus C/Lambda, with their coefficients, an element of C/Lambda
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh

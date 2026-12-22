@@ -4,7 +4,7 @@ title: "Link: divisors and sheaves"
 
 F6 built sheaves, stalks and exact sequences. This section restates $L(D)$ in that language. The later chapters do not depend on it.
 
-## The sheaf of a divisor {#sec:divl-link-f6 link=F6}
+## The sheaf of a divisor {#sec:divl-link-sheaf link=F6}
 
 Let $D$ be a divisor on the compact surface $X$. For an open set $U \subseteq X$ let $\mathcal{O}(D)(U)$ be the vector space of the meromorphic functions $f$ on $U$ with $\operatorname{ord}_p f \geq - D(p)$ for each $p \in U$, where the function that is $0$ near $p$ has the order $\infty$ there. The condition is local, so these spaces with the restriction maps form a sheaf (@def:shv-sheaf). By @thm:divl-bundle-divisor it is the sheaf of the holomorphic sections of the line bundle $O(D)$. For $D = 0$ it is the sheaf $\mathcal{O}$ of the holomorphic functions. Its sections over all of $X$ are $L(D)$.
 
