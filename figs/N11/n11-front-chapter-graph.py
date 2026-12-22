@@ -11,7 +11,7 @@ checks the drawing: no arrow runs through a box, and no two arrows cross.
 from mhb.figlib import FULL, figure, tint
 
 TITLES = {1: "Sobolev spaces", 2: "Embeddings", 3: "Weak solutions", 4: "Regularity", 5: "Maximum", 6: "Schauder",
-          7: "Calderón-Zygmund", 8: "Eigenvalues", 9: "De Giorgi", 10: "Krylov-Safonov", 11: "Quasilinear",
+          7: "$L^p$ estimates", 8: "Eigenvalues", 9: "De Giorgi", 10: "Krylov-Safonov", 11: "Quasilinear",
           12: "Systems"}
 PARTS = {"I": [1, 2], "II": [3, 4], "III": [5, 6, 7, 8], "IV": [9, 10], "V": [11, 12]}
 MILESTONE = {1, 2, 3, 4, 9}   # the chapters that hold the proof of the milestone
