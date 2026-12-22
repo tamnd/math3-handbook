@@ -60,12 +60,11 @@ def draw(one, two):
     one.label((0.03, 0), "x_0", pos="below right", size="footnotesize", gap=3)
     one.label((0, -0.4), r"\nu", pos="left", size="footnotesize", gap=3)
     one.label((-1.45, 1.75), "U", pos="center", size="footnotesize")
-    two.axes(0, 1, 0, 3, xlabel="|x|", ylabel="h", xticks=[0.5, 1], yticks=[1, 2, 3],
+    two.axes(0, 1, 0, 3, xlabel="|x|", ylabel="h", xticks=[0.5, 1], yticks=[1, 2],
              xticklabels=[r"\tfrac R2", "R"], over=0.06)
-    two.segment((0.5, 0), (0.5, 3), color="muted", width=0.5, dash="dotted")
+    two.segment((0.5, 0), (0.5, 1), color="muted", width=0.5, dash="dotted")
     for k, color, width in zip(KS, ("muted", "ink", "accent"), (1.2, 1.2, 1.5)):
         pts = [(i / 200, h(k, i / 200) / h(k, 0.5)) for i in range(201)]
         two.path([p for p in pts if p[1] <= 3], color=color, width=width)
-    for k, r in ((2, 0.14), (4, 0.2), (8, 0.36)):
-        two.label((r, h(k, r) / h(k, 0.5)), f"k = {k}", pos="right" if k == 8 else "below left" if k == 2 else "above right",
-                  size="footnotesize", gap=3)
+    for k, at, pos in ((2, (0.13, 1.45), "center"), (4, (0.11, 2.27), "center"), (8, (0.4, 2.2), "right")):
+        two.label(at, f"k = {k}", pos=pos, size="footnotesize", gap=3)

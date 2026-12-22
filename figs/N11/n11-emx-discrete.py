@@ -37,7 +37,10 @@ ALT = ("Two panels over the interval from 0.4 to 1, each with a thin curve that 
 def draw(one, two):
     for c, w in ((one, COARSE), (two, FINE)):
         n = len(w) - 1
-        c.axes(0.4, 1, -0.4, 1.05, xlabel="x", ylabel="u", xticks=[0.6, 0.8, 1], yticks=[0.5, 1], over=0.04)
+        c.axes(0.4, 1, -0.4, 1.05, xlabel="", ylabel="u", xticks=[0.6, 0.8, 1], yticks=[0.5, 1],
+               origin=(0.4, 0), over=0.04)
+        c.label((1.04, 0), "x", pos="right", gap=2)
+        c.label((0.4, 0), "0.4", pos="left", size="footnotesize", gap=3)
         c.path([(0.4 + 0.6 * i / 200, exact(0.4 + 0.6 * i / 200)) for i in range(201)], color="muted", width=1.2)
         pts = [(i / n, w[i]) for i in range(n + 1) if i / n > 0.399]
         c.path(pts, color="accent", width=0.9)

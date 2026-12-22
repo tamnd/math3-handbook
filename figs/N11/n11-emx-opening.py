@@ -35,6 +35,7 @@ def draw(one, two):
     one.path([(x, u(0, x)) for x in xs], color="ink", width=1.3)
     one.label((0.5, 0.677), r"\mu = 8", pos="above", size="footnotesize", gap=3)
     one.label((0.5, 0.125), r"\mu = 0", pos="above", size="footnotesize", gap=3)
-    two.axes(0, 1, -0.7, 0.1, xlabel="x", ylabel="u", xticks=[0.5, 1], yticks=[-0.6, -0.4, -0.2], over=0.05)
+    two.axes(0, 1, -0.7, 0.1, xlabel="", ylabel="u", xticks=[0.5, 1], yticks=[-0.6, -0.4, -0.2], over=0.05)
+    two.label((1.05, 0), "x", pos="right", gap=2)
     two.path([(x, u(12, x)) for x in xs], color="accent", width=1.5)
     two.label((0.5, -0.602), r"\mu = 12", pos="above", size="footnotesize", gap=5)

@@ -43,12 +43,13 @@ ALT = ("Two panels over the interval from 0 to 1 with a dashed arch of the heigh
 
 @figure("n11-emx-iteration", size=(FULL * 0.95, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def draw(one, two):
+    one.axes(0, 1, 0, 0.65, xlabel="x", ylabel="u", xticks=[0.5, 1], yticks=[0.2, 0.4, 0.6], over=0.04)
+    two.axes(0, 1, 0, 1.08, xlabel="x", ylabel="u", xticks=[0.5, 1], yticks=[0.5, 1], over=0.05)
     for c, us, ks in ((one, BELOW, (0, 2, 4, 6, 8)), (two, ABOVE, (0, 1, 2, 4, 8))):
-        c.axes(0, 1, 0, 1.08, xlabel="x", ylabel="u", xticks=[0.5, 1], yticks=[0.5, 1], over=0.05)
         c.path([(i / N, LIMIT[i]) for i in range(0, N + 1, 2)], color="ink", width=1.4, dash="dashed")
         for k in ks:
             c.path([(i / N, us[k][i]) for i in range(0, N + 1, 2)], color="accent", width=1.1)
-    one.label((0.5, BELOW[0][N // 2]), "k = 0", pos="below", size="footnotesize", gap=2)
-    one.label((0.5, BELOW[8][N // 2]), "8", pos="below", size="footnotesize", gap=1)
+    one.label((0.4, 0.048), "k = 0", pos="center", size="footnotesize")
+    one.label((0.5, BELOW[8][N // 2]), "8", pos="above", size="footnotesize", gap=2)
     two.label((0.5, 1), "k = 0", pos="above", size="footnotesize", gap=2)
     two.label((0.5, ABOVE[1][N // 2]), "1", pos="above", size="footnotesize", gap=2)

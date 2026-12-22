@@ -59,13 +59,45 @@ def crossings(u, c):
 
 
 def curves(u, c):
-    """The level line u = c as a list of closed curves."""
+    """The level line u = c for a solution above c in each direction: two closed curves."""
     at = crossings(u, c)
     here = [j for j in range(-NT // 2, NT // 2) if at[j % NT]]
     inner = [(at[j % NT][0], j * DT) for j in here]
     outer = [(at[j % NT][1], j * DT) for j in here]
-    parts = [inner + inner[:1], outer + outer[:1]] if len(here) == NT else [inner + outer[::-1] + inner[:1]]
+    parts = [inner + inner[:1], outer + outer[:1]]
     return [[(r * math.cos(t), r * math.sin(t)) for r, t in part] for part in parts]
+
+
+FINE = np.fft.irfft(np.fft.rfft(np.vstack([np.zeros(NT), PEAK, np.zeros(NT)]), axis=1) * 8, 8 * NT, axis=1)
+
+
+def value(x, y):
+    """The solution PEAK at a point of the ring, linear between the radii and between 2048 angles."""
+    s, t = (math.hypot(x, y) - 1) / H, (math.atan2(y, x) % (2 * math.pi)) / DT * 8
+    i, j = math.floor(s), math.floor(t)
+    if not 0 <= i < len(FINE) - 1:
+        return 0.0
+    a, b = s - i, t - j
+    row = [(1 - b) * FINE[m, j % (8 * NT)] + b * FINE[m, (j + 1) % (8 * NT)] for m in (i, i + 1)]
+    return (1 - a) * row[0] + a * row[1]
+
+
+def around(c):
+    """The level line PEAK = c, a closed curve around the maximum, found by bisection on 120 rays."""
+    i, j = np.unravel_index(PEAK.argmax(), PEAK.shape)
+    x, y = R[i] * math.cos(j * DT), R[i] * math.sin(j * DT)
+    out = []
+    for m in range(121):
+        dx, dy = math.cos(m * math.pi / 60), math.sin(m * math.pi / 60)
+        s = 0.0
+        while value(x + s * dx, y + s * dy) > c:
+            s += 0.01
+        lo, hi = s - 0.01, s
+        for _ in range(30):
+            mid = (lo + hi) / 2
+            lo, hi = (mid, hi) if value(x + mid * dx, y + mid * dy) > c else (lo, mid)
+        out.append((x + lo * dx, y + lo * dy))
+    return out
 
 
 ALT = ("Two copies of a ring between the circles with the radii 1 and 2. (a) The level lines are circles around the "
@@ -83,5 +115,6 @@ def draw(one, two):
         for s in (1, 2):
             c.path([(s * x, s * y) for x, y in circle], color="ink", width=1.2)
         for q in (0.2, 0.4, 0.6, 0.8):
-            for part in curves(u, q * float(u.max())):
+            level = q * float(u.max())
+            for part in curves(u, level) if u is RADIAL else [around(level)]:
                 c.path(part, color="accent", width=0.9)

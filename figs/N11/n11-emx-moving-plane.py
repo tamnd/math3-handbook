@@ -54,4 +54,4 @@ def draw(one, two):
         two.point((lam, 0), color=color, r=1.6)
     two.label((0.5, 0.24), r"\lambda = 0.2", pos="above left", size="footnotesize", gap=2)
     two.label((0.7, 0.48), r"0.4", pos="above left", size="footnotesize", gap=2)
-    two.label((0.86, 0.62), r"0.6", pos="below right", size="footnotesize", gap=2)
+    two.label((0.71, 0.264), r"0.6", pos="below right", size="footnotesize", gap=2)

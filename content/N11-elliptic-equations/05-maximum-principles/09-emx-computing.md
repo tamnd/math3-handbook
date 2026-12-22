@@ -66,7 +66,7 @@ Let $-u'' + 40 u' = 0$ on $(0, 1)$ with $u(0) = 0$ and $u(1) = 1$. The solution 
 :::
 
 ::: figure fig:emx-discrete {fig=n11-emx-discrete width=0.95}
-The solution of $-u'' + 40u' = 0$ with $u(0) = 0$ and $u(1) = 1$, thin, and the grid function of centered differences, points. (a) $h = \frac1{10}$, so $|b| h = 4 > 2$: the signs change from point to point. (b) $h = \frac1{40}$, so $|b| h = 1 < 2$: the values increase.
+The solution of $-u'' + 40u' = 0$ with $u(0) = 0$ and $u(1) = 1$, thin, and the grid function of centered differences, points, for $x \ge 0.4$. (a) $h = \frac1{10}$, so $|b| h = 4 > 2$: the signs change from point to point. (b) $h = \frac1{40}$, so $|b| h = 1 < 2$: the values increase.
 :::
 
 ## The iteration on a grid
