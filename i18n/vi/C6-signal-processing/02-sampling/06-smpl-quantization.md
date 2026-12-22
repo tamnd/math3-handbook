@@ -43,7 +43,7 @@ Cho $\Delta = 1$, và cho đầu vào là $0.4 \sin(2\pi \nu t)$. Mọi giá tr�
 Cách sửa thật bất ngờ: hãy cộng thêm nhiễu trước khi làm tròn.
 
 ::: definition def:smpl-dither (Nhiễu rung)
-Cho $D$ là một số ngẫu nhiên có phân phối đều trên $[-\frac\Delta2, \frac\Delta2)$ và độc lập với đầu vào $X$. Bộ lượng tử hóa có trừ **nhiễu rung** cho đầu ra $Y = Q(X + D) - D$.
+Cho $D$ là một số ngẫu nhiên có phân phối đều trên $[-\frac\Delta2, \frac\Delta2)$ và độc lập với đầu vào $X$. Bộ lượng tử hóa có trừ **nhiễu rung** (dither) cho đầu ra $Y = Q(X + D) - D$.
 :::
 
 Trong thực hành, $D$ đến từ một bộ sinh số ngẫu nhiên, và bên nhận chạy cùng bộ sinh đó với cùng hạt giống.
