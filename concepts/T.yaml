@@ -1940,3 +1940,67 @@
     vi: [các lớp lưỡng nghĩa]
   home: T2/08-quadratic-fields/07-qfld-genus
   prerequisites: [narrow-class-group]
+# T2 Algebraic Number Theory, Chapter 9
+- id: cyclotomic-integer
+  term:
+    en: cyclotomic integer
+    vi: số nguyên chia đường tròn
+  forms:
+    en: [cyclotomic integers]
+    vi: [các số nguyên chia đường tròn]
+  home: T2/09-cyclotomic-fields/01-cyfd-opening
+  prerequisites: [cyclotomic-field, ring-of-integers]
+- id: cyclotomic-unit
+  term:
+    en: cyclotomic unit
+    vi: đơn vị chia đường tròn
+  forms:
+    en: [cyclotomic units]
+    vi: [các đơn vị chia đường tròn]
+  home: T2/09-cyclotomic-fields/04-cyfd-units
+  prerequisites: [cyclotomic-integer, cyclotomic-field]
+- id: kummer-unit-lemma
+  term:
+    en: Kummer's lemma on units
+    vi: bổ đề Kummer về đơn vị
+  home: T2/09-cyclotomic-fields/04-cyfd-units
+  prerequisites: [cyclotomic-integer, cyclotomic-field]
+- id: regular-prime
+  term:
+    en: regular prime
+    vi: số nguyên tố chính quy
+  forms:
+    en: [regular primes, irregular prime, irregular primes]
+    vi: [các số nguyên tố chính quy, số nguyên tố không chính quy]
+  home: T2/09-cyclotomic-fields/05-cyfd-regular
+  prerequisites: [ideal-class-group, cyclotomic-field]
+- id: first-case-flt
+  term:
+    en: first case of Fermat's last theorem
+    vi: trường hợp thứ nhất của định lý lớn Fermat
+  forms:
+    en: [second case of Fermat's last theorem]
+    vi: [trường hợp thứ hai của định lý lớn Fermat]
+  home: T2/09-cyclotomic-fields/06-cyfd-first-case
+  prerequisites: [fermat-last-theorem, regular-prime, kummer-unit-lemma]
+- id: kummer-criterion
+  term:
+    en: Kummer's criterion
+    vi: tiêu chuẩn Kummer
+  home: T2/09-cyclotomic-fields/08-cyfd-criterion
+  prerequisites: [regular-prime]
+- id: jacobi-sum
+  term:
+    en: Jacobi sum
+    vi: tổng Jacobi
+  forms:
+    en: [Jacobi sums]
+    vi: [các tổng Jacobi]
+  home: T2/09-cyclotomic-fields/09-cyfd-jacobi
+  prerequisites: [gauss-sum, cyclotomic-integer]
+- id: stickelberger-theorem
+  term:
+    en: Stickelberger's theorem
+    vi: định lý Stickelberger
+  home: T2/09-cyclotomic-fields/10-cyfd-after
+  prerequisites: [jacobi-sum, ideal-class-group]

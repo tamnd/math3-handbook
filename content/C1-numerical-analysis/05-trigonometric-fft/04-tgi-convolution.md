@@ -15,6 +15,9 @@ The **circular convolution** of $a, b \in \mathbb{C}^{N}$ is the vector $a \circ
 $$ (a \circledast b)_j = \sum_{m = 0}^{N - 1} a_m \, b_{(j - m) \bmod N}, \qquad j = 0, \dots, N - 1 . $$
 :::
 
+::: lean def:tgi-circular-convolution
+:::
+
 The index of $b$ wraps around the end of the vector. For $N = 4$, $(a \circledast b)_0 = a_0 b_0 + a_1 b_3 + a_2 b_2 + a_3 b_1$. The product is commutative, since the substitution $m \mapsto j - m$ swaps the roles of $a$ and $b$. In matrix form $a \circledast b = C b$, where $C$ is the circulant matrix whose column $m$ is $a$ shifted down cyclically by $m$ places.
 
 We write $\hat{a}$ for the unscaled transform of $a$, as in @eq:tgi-coefficients.
@@ -27,6 +30,9 @@ $$ \widehat{a \circledast b}_k = \hat{a}_k \, \hat{b}_k, \qquad k = 0, \dots, N 
 ::: proof
 Put $l = (j - m) \bmod N$. As $j$ runs over $0, \dots, N - 1$ for a fixed $m$, so does $l$, and $\omega^{-jk} = \omega^{-mk} \omega^{-lk}$ because $j \equiv m + l \pmod N$. So
 $$ \widehat{a \circledast b}_k = \sum_{j} \sum_{m} a_m b_{(j - m) \bmod N} \, \omega^{-jk} = \sum_{m} a_m \omega^{-mk} \sum_{l} b_l \, \omega^{-lk} = \hat{a}_k \hat{b}_k . $$
+:::
+
+::: lean thm:tgi-convolution
 :::
 
 This result is the **convolution theorem**. With @prop:tgi-inverse it gives an algorithm: transform $a$ and $b$, multiply the transforms entrywise, and transform back. For $N = 2^{p}$ that is three FFTs and $N$ products, about $\frac{3}{2} N \log_2 N + N$ complex multiplications against $N^{2}$ for the sum. In the language of matrices, the Fourier basis diagonalizes every circulant matrix, and $\hat{a}$ lists its eigenvalues.

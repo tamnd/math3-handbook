@@ -1,0 +1,12 @@
+key: tropp2004
+type: article
+authors: [Joel A. Tropp]
+title: "Greed is good: algorithmic results for sparse approximation"
+journal: IEEE Transactions on Information Theory
+volume: 50
+number: 10
+year: 2004
+pages: 2231-2242
+doi: 10.1109/TIT.2004.834793
+open: false
+note: Gives the exact recovery condition for orthogonal matching pursuit and basis pursuit, and derives a condition on the coherence from it.

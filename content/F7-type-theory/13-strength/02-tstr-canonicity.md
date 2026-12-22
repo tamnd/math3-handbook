@@ -12,6 +12,9 @@ Write $\underline{k}$ for the numeral $\mathrm{Nat.succ}\,(\cdots(\mathrm{Nat.su
 A type theory has **canonicity** for `Nat` when each closed term $t : \mathrm{Nat}$ is definitionally equal to a numeral $\underline{k}$. More generally, it has canonicity for an inductive type $T$ when each closed term of type $T$ is definitionally equal to a constructor of $T$ applied to arguments.
 :::
 
+::: lean def:tstr-canonicity
+:::
+
 With canonicity, a function $f : \mathrm{Nat} \to \mathrm{Nat}$ is a program: reduction finds the numeral of $f\,\underline{k}$.
 
 ::: theorem thm:tstr-canonicity (Canonicity of the calculus of Chapter 9)

@@ -31,6 +31,9 @@ If the derivation has no cut, every elimination that this construction makes is 
 The last sentence of the theorem follows from parts 1 and 2 and @thm:cuho-curry-howard.
 :::
 
+::: lean thm:cutel-translation
+:::
+
 The first part is the function `FromTerm`, which checks the type of the term and calls `fromTerm`. The helper `left` of `fromTerm` builds the left rule for an elimination, as in the proof. When the major part is not a variable, a cut on its type comes first, and `left` weakens the derivations of the other parts by it:
 
 ```go file=examples/F7/seq/translate.go region=cutel-from-nd

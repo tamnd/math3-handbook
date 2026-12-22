@@ -1,7 +1,7 @@
 ---
 title: "Các họ quy nạp và các cấu trúc"
 source: content/F7-type-theory/08-inductive-types/06-indt-families.md
-source_hash: "fb47f9eb"
+source_hash: "0a65f41d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một vectơ ghi độ dài của nó trong kiểu của nó: `Vec α 3` là ki�
 
 ::: definition def:indt-family (Họ quy nạp)
 Một **họ quy nạp** là một khai báo `inductive T (p⃗ : P⃗) : (ı⃗ : I⃗) → Sort u` mà các hàm tạo trả về $T\,\vec{p}\,\vec{e}$ với các hạng thức chỉ số $\vec{e}$ có thể khác nhau từ hàm tạo này sang hàm tạo khác. Các tham số $\vec{p}$ giống nhau trong mọi hàm tạo và trong mọi đối số đệ quy. Các chỉ số $\vec{\imath}$ có thể nhận giá trị bất kỳ ở đó, và $T$ không xuất hiện trong chúng.
+:::
+
+::: lean def:indt-family
 :::
 
 Một tham số được cố định cho toàn bộ khai báo, còn một chỉ số là một phần của cái mà các hàm tạo dựng nên: trong `Vec α n` kiểu `α` là một tham số và `n` là một chỉ số. @def:indt-positive đã cho phép các chỉ số, và công thức của @def:indt-recursor thay đổi ở hai chỗ. Động cơ nhận các chỉ số, $\mathrm{motive} : (\vec{\imath} : \vec{I}) \to T\,\vec{p}\,\vec{\imath} \to \mathrm{Sort}\,v$, và mỗi trường hợp kết thúc bằng $\mathrm{motive}\,\vec{e}\,(c\,\vec{a})$, với các chỉ số mà hàm tạo cho. Với `Vec`, trường hợp của `cons` là `(a : α) → {n : Nat} → (v : Vec α n) → motive n v → motive (n + 1) (Vec.cons a v)`, cả trong chương trình lẫn trong `#check @Vec.rec`. @fig:indt-families vẽ họ này.
@@ -53,6 +56,9 @@ với động cơ $\lambda s.\,A_j[a_i := \mathrm{proj}_i\,s]$. Khi đó định
 
 ::: proof
 Bằng quy nạp theo $j$. Trường hợp $\lambda \vec{a}.\,a_j$ có kiểu $(\vec{a} : \vec{A}) \to A_j$, còn hàm đệ quy nguyên thủy đòi $(\vec{a} : \vec{A}) \to A_j[a_i := \mathrm{proj}_i\,(\mathrm{mk}\,\vec{a})]$. Với $i < j$, bước trước cho $\mathrm{proj}_i\,(\mathrm{mk}\,\vec{a}) \to_\iota a_i$, nên hai kiểu bằng nhau theo định nghĩa và $\mathrm{proj}_j$ có kiểu của nó. Bước ι của nó là $S.\mathrm{rec}\,(\lambda \vec{a}.\,a_j)\,(\mathrm{mk}\,\vec{a}) \to (\lambda \vec{a}.\,a_j)\,\vec{a} \to_\beta a_j$. Với khẳng định cuối, ta dùng hàm đệ quy nguyên thủy vào các mệnh đề với động cơ $\lambda s.\,\mathrm{mk}\,(\mathrm{proj}_1\,s) \cdots (\mathrm{proj}_m\,s) = s$. Tại $s = \mathrm{mk}\,\vec{a}$, vế trái rút gọn về $\mathrm{mk}\,\vec{a}$ bằng các bước ι, nên trường hợp này là một chứng minh của $\mathrm{mk}\,\vec{a} = \mathrm{mk}\,\vec{a}$ bằng tính phản xạ.
+:::
+
+::: lean prop:indt-projection
 :::
 
 Các kiểu cấu trúc của F4 ([[structure-type|kiểu cấu trúc]]) chính là các kiểu này. Lean làm cho các phép chiếu thành nguyên thủy: `#print Point.x` cho thấy `fun self => self.1`, và nhân rút gọn `(Point.mk x y).1` về `x`, như bước ι ở trên. Khẳng định cuối của @prop:indt-projection đúng trong Lean theo định nghĩa, một quy tắc gọi là quy tắc eta cho các cấu trúc:

@@ -16,6 +16,9 @@ $$ x = b - f(b) \frac{b - a}{f(b) - f(a)} = \frac{a f(b) - b f(a)}{f(b) - f(a)} 
 and replaces by $x$ the end at which $f$ has the sign of $f(x)$. It stops when $f(x) = 0$ or a test as below holds.
 :::
 
+::: lean def:nle-regula-falsi
+:::
+
 The new point lies in $(a, b)$, so the bracket stays a bracket. In Go:
 
 ```go file=examples/C1/roots/bracket.go region=regula-falsi
