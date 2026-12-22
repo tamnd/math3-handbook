@@ -10,8 +10,8 @@ HALVES = [x for x in range(0, 60, 30) if 2 * x % 60 == 0]             # the x/60
 assert HALVES == [0, 30]                                              # so Hom(Z/2, Q/Z) has two elements
 
 ALT = ("A triangle with the corner K on the upper left, T on the upper right and D below. The arrow F goes from K to "
-       "T, Q from K to D and RF from D to T. A curved arrow G also goes from D to T, further to the right. A double arrow "
-       "eta goes down from F into the triangle, and a double arrow with the name theta bar goes from RF to G.")
+       "T, Q from K to D and RF from D to T. A curved arrow G also goes from D to T, further to the right. A double "
+       "arrow eta goes down from F into the triangle, and a double arrow with the name theta bar goes from RF to G.")
 K, T, D = (0, 2.2), (6.4, 2.2), (3.2, 0)
 
 
