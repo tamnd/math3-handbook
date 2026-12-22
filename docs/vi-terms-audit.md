@@ -1001,10 +1001,10 @@ The P4 front and back matter chose these words. The registry gives phân phối 
 | transient, null recurrent, positive recurrent | tạm thời, hồi quy không, hồi quy dương (as P1) |
 | excursion, test function, superharmonic | chuyến đi (as P3), hàm thử, siêu điều hòa |
 | Foster's criterion, Foster-Lyapunov criteria | tiêu chuẩn Foster, các tiêu chuẩn Foster-Lyapunov |
-| mixing time, strong stationary time, separation distance | thời gian trộn, thời điểm cân bằng mạnh (not thời điểm dừng, which is a stopping time), khoảng cách tách |
+| mixing time, strong stationary time, separation distance | thời gian trộn, thời điểm đạt phân phối dừng mạnh (not thời điểm dừng mạnh, since thời điểm dừng is a stopping time; was thời điểm cân bằng mạnh until P4 Chapter 4), khoảng cách tách |
 | spectral gap, absolute spectral gap, relaxation time | khe phổ, khe phổ tuyệt đối, thời gian hồi phục |
 | conductance, flow from $A$ to $B$ | độ dẫn, luồng từ $A$ đến $B$ |
-| riffle shuffle, cutoff (phenomenon) | phép xáo bài kiểu riffle (as P1), hiện tượng ngưỡng |
+| riffle shuffle, cutoff (phenomenon) | xáo bài kiểu riffle (as P1; the registry said tráo until P4 Chapter 4), hiện tượng ngưỡng |
 | Poisson point process, intensity measure, mapping, thinning, marking | quá trình điểm Poisson, độ đo cường độ, phép ánh xạ, phép tỉa, phép đánh dấu |
 | Campbell's theorem, Poisson clocks | định lý Campbell, các đồng hồ Poisson |
 | explosion, explosion time; network (of queues) | sự bùng nổ, thời điểm bùng nổ; mạng hàng đợi |
@@ -1062,6 +1062,19 @@ P4 Chapter 3 (harmonic functions, martingales and Foster-Lyapunov criteria) chos
 | Doob's convergence theorem, deterministic chain | định lý hội tụ Doob, xích tất định |
 | homogeneous of degree, unit sphere, concave | thuần nhất bậc, mặt cầu đơn vị, lõm |
 | test function, Lyapunov function | hàm thử, hàm Lyapunov |
+
+P4 Chapter 4 (mixing, a first look) chose these words. The registry gives thời gian trộn, xích lười, thời điểm đạt phân phối dừng mạnh, khoảng cách tách, xáo bài kiểu riffle, khe phổ, thời gian hồi phục, độ dẫn của xích and bất đẳng thức Cheeger cho xích. Two registry terms change in this chapter, as the P4 lead agreed: a strong stationary time was thời điểm dừng mạnh, which reads as a strong stopping time, and a riffle shuffle was tráo bài kiểu riffle, while P1 to P4 say xáo. At the bold term, a half sentence in the Vietnamese only says that mạnh belongs to the time.
+
+| English | Vietnamese |
+|---|---|
+| rising sequence; break (in a deck) | dãy đi lên; chỗ ngắt |
+| top-to-random shuffle; inverse shuffle; packet | phép xáo từ trên xuống ngẫu nhiên; phép xáo ngược; xấp bài |
+| birthday problem; coupon collector | bài toán ngày sinh; người sưu tầm phiếu |
+| lazy version; lazy walk; bottleneck | phiên bản lười; bước đi lười; chỗ thắt cổ chai |
+| stationary flow; detailed balance | luồng dừng; cân bằng chi tiết |
+| target; proposal; mode (Metropolis); sampler | phân phối mục tiêu; phân phối đề xuất; mốt; bộ lấy mẫu |
+| submultiplicative; level set; sweep | dưới nhân tính; tập mức; phép quét |
+| normalized Laplacian; spectral clustering | ma trận Laplace chuẩn hóa; phân cụm phổ |
 
 ### 5.6 Category theory (F6)
 
