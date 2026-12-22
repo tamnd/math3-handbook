@@ -83,7 +83,7 @@ Let $C$ be a smooth projective curve of genus $g$.
 2. The divisor $0$ has degree $2g - 2 = 0$ and $l(0) = 1 = g$. So it is canonical (@lem:cdiv-canonical-test). Let $D = 3p$ for a point $p$. Since $3 = 2g + 1$, $\varphi_D$ embeds $C$ as a smooth curve $C' \subseteq \mathbb{P}^2$ whose line sections have degree $3$. The prime ideal $I(C')$ is not $0$, so it contains an irreducible form $F$. The set $V(F)$ is irreducible of dimension $1$ (@thm:vdim-hypersurface), and it contains $C'$. So $C' = V(F)$. By @prop:tspc-smooth-form $F$ is a smooth form. Its line sections have degree $\deg F$ (@thm:bzt-bezout), so $\deg F = 3$.
 :::
 
-By part 1 the curves of genus $0$ form one isomorphism class. For genus $1$ this is not so. There are infinitely many classes of smooth cubics, and Theme T4 classifies them. In Section 8.8 we shall see that, conversely, every smooth plane cubic has genus $1$. On a curve of genus $1$ with a chosen point $O$ the points correspond to the classes of degree $0$ by $p \mapsto p - O$ (@exr:cdiv-cubic-classes). So the points form a group.
+By part 1 the curves of genus $0$ form one isomorphism class. For genus $1$ this is not so. There are infinitely many classes of smooth cubics, and T4 Elliptic Curves studies them. In Section 8.8 we shall see that, conversely, every smooth plane cubic has genus $1$. On a curve of genus $1$ with a chosen point $O$ the points correspond to the classes of degree $0$ by $p \mapsto p - O$ (@exr:cdiv-cubic-classes). So the points form a group.
 
 | Genus | $\deg K$ | A model |
 | --- | --- | --- |
