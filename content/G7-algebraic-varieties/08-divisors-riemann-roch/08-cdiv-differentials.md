@@ -72,7 +72,7 @@ Let $\operatorname{char} k = 0$. For every rational differential $\omega$ on a s
 ::: proof
 *The line.* A function $f \in k(t)$ is a linear combination of the functions $t^j$ with $j \ge 0$ and $(t - a)^{-j}$ with $j \ge 1$. Except for $j = 1$ in the second family, $f \, dt = dF$ for a function $F$, and all residues are $0$. The differential $dt/(t - a)$ has the residue $1$ at $a$. At $\infty$ let $u = 1/t$. Then $dt = -u^{-2}du$, and $dt/(t - a) = -u^{-1}(1 - au)^{-1}du$ has the residue $-1$. It is regular elsewhere.
 
-*Reduction to the line.* Let $x \in k(C)$ be not constant, and consider it as a morphism $x : C \to \mathbb{P}^1$. Let $\omega = f \, dx$ and let $\operatorname{Tr}$ be the [[trace]] of $k(C)$ over $k(x)$. We show for each $q \in \mathbb{P}^1$
+*Reduction to the line.* Let $x \in k(C)$ be not constant, and consider it as a morphism $x : C \to \mathbb{P}^1$. Let $\omega = f \, dx$ and let $\operatorname{Tr}$ be the [[field-trace|trace]] of $k(C)$ over $k(x)$. We show for each $q \in \mathbb{P}^1$
 $$ \sum_{p \in x^{-1}(q)}\operatorname{res}_p(f \, dx) = \operatorname{res}_q(\operatorname{Tr}(f) \, dx) . $$ {#eq:cdiv-trace-residue}
 The sum over all $q$ is then $0$ by the first part. Let $s \in k(x)$ be a uniformizer at $q$. The differential $dx$ is a product of $ds$ and a function in $k(x)$, and $\operatorname{Tr}$ is linear over $k(x)$. So we may replace $f \, dx$ by $h \, ds$ in @eq:cdiv-trace-residue.
 
