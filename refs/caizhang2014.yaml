@@ -1,0 +1,12 @@
+key: caizhang2014
+type: article
+authors: [T. Tony Cai, Anru Zhang]
+title: "Sparse representation of a polytope and recovery of sparse signals and low-rank matrices"
+journal: "IEEE Transactions on Information Theory"
+volume: 60
+number: 1
+year: 2014
+pages: 122-132
+doi: 10.1109/TIT.2013.2288639
+open: false
+note: "Proves recovery for isometry constants of order 2k below 1 divided by the square root of 2, and shows that the bound is sharp."
