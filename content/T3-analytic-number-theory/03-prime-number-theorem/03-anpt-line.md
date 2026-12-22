@@ -20,7 +20,7 @@ Let $g(s) = (s - 1)\, \zeta(s) = 1 + (s - 1)\, h(s)$. This is holomorphic for $\
 On $U$ the function $\frac{g'(s)}{g(s)}$ is holomorphic, and for $s \ne 1$ it is $\frac{1}{s - 1} + \frac{\zeta'(s)}{\zeta(s)}$. At $s = 1$ it is $g'(1) = h(1) = \gamma$. The last claim follows, since $-\frac{\zeta'(s)}{\zeta(s)} - \zeta(s) = -\frac{g'(s)}{g(s)} - h(s)$.
 :::
 
-The proof gives no width for the part of $U$ to the left of the line. As $\lvert t \rvert$ grows, zeros of $\zeta(s)$ could come nearer and nearer to the line, as in @fig:anpt-line. Chapter 6 gives a width that depends on $t$, and this turns into an error term for $\psi(x)$.
+The proof gives no width for the part of $U$ to the left of the line. As $\lvert t \rvert$ grows, zeros of $\zeta(s)$ could come nearer and nearer to the line, as in @fig:anpt-line. Chapter 6 gives a width that depends on $t$, and Chapter 7 turns it into an error term for $\psi(x)$.
 
 ::: figure fig:anpt-line {fig=t3-anpt-line width=0.66}
 The function $\frac{\zeta'(s)}{\zeta(s)}$ has its poles at the crosses. For $\sigma > 1$ (dark) the series gives it. The lemma continues it across the line $\sigma = 1$ (thick) to an open set (light), whose left border (dashed) is only a sketch. The cross on the line is the pole at $s = 1$, and the other crosses are zeros of $\zeta(s)$.

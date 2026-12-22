@@ -23,7 +23,7 @@ Let $\psi(x) = x + O\big( \frac{x}{\log^2 x} \big)$ for $x \ge 2$. Show that $\p
 :::
 
 ::: exercise exr:anpt-minus-one {level=2}
-Chapter 6 shows more than $\pi(x) = \operatorname{li}(x) + O\big( \frac{x}{\log^3 x} \big)$. Suppose this here, and let $a$ be a real number.
+Chapter 7 shows more than $\pi(x) = \operatorname{li}(x) + O\big( \frac{x}{\log^3 x} \big)$. Suppose this here, and let $a$ be a real number.
 
 1. Show that $\pi(x) - \frac{x}{\log x - a} = (1 - a) \frac{x}{\log^2 x} + O_a\big( \frac{x}{\log^3 x} \big)$ for large $x$. Which $a$ is the best?
 2. Compare $a = 1$ with Legendre's value $a = 1.08366$ for $x = 10^6$ and $10^{12}$.

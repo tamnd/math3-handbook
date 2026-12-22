@@ -19,7 +19,7 @@ The **Mertens function** is $M(x) = \sum_{n \le x} \mu(n)$ for real $x \ge 1$.
 
 The fourth column seems to tend to 0, and the last one to a number near $-1.1544$. Compare it with $2\gamma = 1.154431\ldots$
 
-::: theorem thm:anpt-mobius (Three sums of the size zero)
+::: theorem thm:anpt-mobius (Three sums with $\mu$ and $\Lambda$)
 (a) $M(x) = o(x)$ for $x \to \infty$.
 
 (b) The series $\sum_{n = 1}^\infty \frac{\mu(n)}{n}$ converges, and its sum is 0.

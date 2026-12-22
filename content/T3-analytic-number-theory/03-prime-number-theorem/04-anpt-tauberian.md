@@ -60,13 +60,13 @@ By hypothesis the last function extends to an open set that contains all $z$ wit
 
 (b) Now $a_n \ge 0$, so $A$ does not decrease. Also $c = \lim_{\sigma \to 1} (\sigma - 1) F(\sigma) \ge 0$. Since the integral in (a) converges, the integral of $\frac{A(t) - ct}{t^2}$ over $[u, v]$ is as small as we like for all $v > u$, when $u$ is large.
 
-Suppose that $\limsup \frac{A(x)}{x} > c$. Then there is a $c' > c$ with $A(x) \ge c'x$ for arbitrarily large $x$. Choose $\mu > 1$ with $c\mu \le c'$. For such an $x$ and $x \le t \le \mu x$ we have $A(t) \ge A(x) \ge c'x$. With $t = xv$
-$$ \int_x^{\mu x} \frac{A(t) - ct}{t^2}\, dt \ge \int_x^{\mu x} \frac{c'x - ct}{t^2}\, dt = \int_1^\mu \frac{c' - cv}{v^2}\, dv . $$
-The last integral does not depend on $x$. It is positive, since $cv < c\mu \le c'$ for $v < \mu$ if $c > 0$, and $c' > 0$ if $c = 0$. This is a contradiction, because $x$ can be arbitrarily large.
+Suppose that $\limsup \frac{A(x)}{x} > c$. Then there is a $c' > c$ with $A(x) \ge c'x$ for arbitrarily large $x$. Choose $\kappa > 1$ with $c\kappa \le c'$. For such an $x$ and $x \le t \le \kappa x$ we have $A(t) \ge A(x) \ge c'x$. With $t = xv$
+$$ \int_x^{\kappa x} \frac{A(t) - ct}{t^2}\, dt \ge \int_x^{\kappa x} \frac{c'x - ct}{t^2}\, dt = \int_1^\kappa \frac{c' - cv}{v^2}\, dv . $$
+The last integral does not depend on $x$. It is positive, since $cv < c\kappa \le c'$ for $v < \kappa$ if $c > 0$, and $c' > 0$ if $c = 0$. This is a contradiction, because $x$ can be arbitrarily large.
 
-Suppose that $\liminf \frac{A(x)}{x} < c$. Then $c > 0$, because $A(x) \ge 0$. There is a $c'$ with $0 < c' < c$ and $A(x) \le c'x$ for arbitrarily large $x$. Let $\mu = \frac{c'}{c} < 1$. For $\mu x \le t \le x$ we have $A(t) \le A(x) \le c'x$, and so
-$$ \int_{\mu x}^x \frac{A(t) - ct}{t^2}\, dt \le \int_\mu^1 \frac{c' - cv}{v^2}\, dv < 0 , $$
-since $cv > c\mu = c'$ for $v > \mu$. Again the bound does not depend on $x$, and $\mu x$ can be arbitrarily large, a contradiction. So both limits are $c$.
+Suppose that $\liminf \frac{A(x)}{x} < c$. Then $c > 0$, because $A(x) \ge 0$. There is a $c'$ with $0 < c' < c$ and $A(x) \le c'x$ for arbitrarily large $x$. Let $\kappa = \frac{c'}{c} < 1$. For $\kappa x \le t \le x$ we have $A(t) \le A(x) \le c'x$, and so
+$$ \int_{\kappa x}^x \frac{A(t) - ct}{t^2}\, dt \le \int_\kappa^1 \frac{c' - cv}{v^2}\, dv < 0 , $$
+since $cv > c\kappa = c'$ for $v > \kappa$. Again the bound does not depend on $x$, and $\kappa x$ can be arbitrarily large, a contradiction. So both limits are $c$.
 :::
 
 ::: theorem thm:anpt-prime-number (Prime number theorem)
@@ -77,7 +77,7 @@ For $x \to \infty$ we have $\psi(x) \sim x$, $\theta(x) \sim x$, $\pi(x) \sim \f
 Take $a_n = \Lambda(n) \ge 0$ in @thm:anpt-tauberian. The sums are $\psi(x)$, and $\psi(x) \le 4x$ by @eq:anpt-psi-bound, a result of the bounds of Chebyshev (@thm:cheb-bounds). The function is $F(s) = -\frac{\zeta'(s)}{\zeta(s)}$. By @lem:anpt-log-derivative the function $F(s) - \frac{1}{s - 1}$ is holomorphic on an open set that contains all $s$ with $\sigma \ge 1$. So $c = 1$ and $\psi(x) \sim x$. The other statements follow by @prop:anpt-equivalents and @prop:anpt-li-expansion.
 :::
 
-The number 1 in $\psi(x) \sim x$ is the residue of $\zeta(s)$ at its pole. The proof gives no error term: at $10^6$ the difference is $\psi(x) - x = -413.40$, and the theorem says only that it is $o(x)$.
+The number 1 in $\psi(x) \sim x$ is the residue of $-\frac{\zeta'(s)}{\zeta(s)}$ at $s = 1$, which is the order of the pole of $\zeta(s)$. The proof gives no error term: at $10^6$ the difference is $\psi(x) - x = -413.40$, and the theorem says only that it is $o(x)$.
 
 ::: check chk:anpt-tauberian
 1. For which step of the proof of @thm:anpt-newman is the factor $1 + \frac{z^2}{R^2}$ needed? Which bound do you get on $C_+$ without it?

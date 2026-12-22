@@ -8,10 +8,10 @@ Legendre proposed $\frac{x}{\log x - 1.08366}$ for $\pi(x)$ in 1808 [@legendre18
 
 ## Where it goes
 
-Chapter 5 proves the theorem for the primes in arithmetic progressions with @thm:anpt-tauberian. Chapter 6 gives an error term, and Chapter 7 connects it with the zeros of $\zeta(s)$ and proves the theorem of Littlewood. Chapter 12 comes back to $M(x)$.
+Chapter 5 proves the theorem for the primes in arithmetic progressions with @thm:anpt-tauberian. Chapter 6 finds a region without zeros to the left of the line $\sigma = 1$. Chapter 7 turns it into an error term, connects the error with the zeros of $\zeta(s)$ and states the theorem of Littlewood. Chapter 12 comes back to $M(x)$.
 
 ## Other books
 
 [@korevaar1982] is a short account of Newman's method. [@montgomeryvaughan2007, Sections 8.1 to 8.3] has the forms of the theorem, an elementary proof and the theorem of Wiener and Ikehara. [@ingham1932, Chapters 1 and 2] is a classical text.
 
-Mathlib has the prime number theorem [@mathlib2026]: `Chebyshev.tendsto_psi_div_atTop`, `Chebyshev.isEquivalent_theta_id`, `Nat.isEquivalent_primeCounting` and `Nat.isEquivalent_nth_prime_succ`. The proof uses `WienerIkehara.tendsto_sum_div`. The step from $\theta$ to $\pi$ is `Chebyshev.primeCounting_eq_theta_div_log_add_integral`. We found no theorem of Newman and no formula of Selberg there. A Lean module for this chapter would be `Math3/T3/Ch03PrimeNumberTheorem.lean`.
+Mathlib has the prime number theorem [@mathlib2026]: `Chebyshev.tendsto_psi_div_atTop`, `Chebyshev.isEquivalent_theta_id` and `Nat.isEquivalent_primeCounting`. For the primes $p_n$ it has only $p_{n + 1} \sim p_n$, as `Nat.isEquivalent_nth_prime_succ`. The proof uses `WienerIkehara.tendsto_sum_div`. The step from $\theta$ to $\pi$ is `Chebyshev.primeCounting_eq_theta_div_log_add_integral`. We found no theorem of Newman and no formula of Selberg there. A Lean module for this chapter would be `Math3/T3/Ch03PrimeNumberTheorem.lean`.

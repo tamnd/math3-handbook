@@ -2,7 +2,7 @@
 title: Computing π(x)
 ---
 
-To find $\pi(10^{10})$ you could sieve all numbers up to $10^{10}$. But we want only the number of primes, not the list of them. Legendre found a formula that counts without a list. With one table it needs only about $x^{3/4}$ steps.
+To find $\pi(10^{10})$ you could sieve all numbers up to $10^{10}$. But we want only the number of primes, not the list of them. Legendre found a formula that counts without a list.
 
 ## The formula of Legendre
 
@@ -97,7 +97,7 @@ The terms after $k = K$ are small, because $\frac uk \le \frac13$ there. For $x 
 
 For $x = 10^{12}$ the number $\operatorname{li}(x)$ has the first six digits of $\pi(x)$ right. The difference is always positive in the table. With our $\operatorname{li}$, the program finds $\pi(x) < \operatorname{li}(x)$ for all $x$ with $8 \le x \le 10^6$.
 
-Is $\pi(x) < \operatorname{li}(x)$ for all $x \ge 8$? In 1914 Littlewood proved that the difference $\pi(x) - \operatorname{li}(x)$ changes its sign infinitely often [@littlewood1914]. So a table that looks clear up to $10^{12}$ gives the wrong picture. Chapter 7 explains the bias in the table and proves the theorem of Littlewood.
+Is $\pi(x) < \operatorname{li}(x)$ for all $x \ge 8$? In 1914 Littlewood proved that the difference $\pi(x) - \operatorname{li}(x)$ changes its sign infinitely often [@littlewood1914]. So a table that looks clear up to $10^{12}$ gives the wrong picture. Chapter 7 connects the error with the zeros of $\zeta(s)$ and comes back to the theorem of Littlewood.
 
 ::: check chk:anpt-computing
 1. Compute $\pi(30)$ by @eq:anpt-legendre.
