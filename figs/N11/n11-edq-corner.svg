@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.62pt" height="147.73pt" viewBox="0 0 351.62 147.73">
-<!-- figure n11-edq-corner from figs/N11/n11-edq-corner.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-edq-corner", "source": "figs/N11/n11-edq-corner.py", "function": "draw", "labels": [], "sha256": "235964d27afca94f32b1c156cf795f202e27e842e5b5adea75b474d54bce5920", "alt": "(a) Three quarters of a disc; the lower right quarter is missing. Nine level lines go around the inner corner, and they are close together near it. (b) Four curves over r from 0 to 1. Two of them, for the angles 3 pi / 2 and 2 pi, go up without a bound at r = 0. The other two, for pi / 2 and 2 pi / 3, are 0 there."}</metadata>
+<!-- figure n11-edq-corner from figs/N11/n11-edq-corner.py, function draw; fig:edq-corner -->
+<metadata id="m3-figure">{"name": "n11-edq-corner", "source": "figs/N11/n11-edq-corner.py", "function": "draw", "labels": ["fig:edq-corner"], "sha256": "63c772e159a32692da25d1510fb9a1278f65bd6c2d446dafeeb9bbf09de7a02d", "alt": "(a) Three quarters of a disc; the lower right quarter is missing. Nine level lines go around the inner corner, and they are close together near it. (b) Four curves over r from 0 to 1. Two of them, for the angles 3 pi / 2 and 2 pi, go up without a bound at r = 0. The other two, for pi / 2 and 2 pi / 3, are 0 there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -184,16 +184,16 @@
 <use xlink:href="#glyph-3-3" x="330.104" y="72.064"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="328.34" y="87.566"/>
-<use xlink:href="#glyph-3-2" x="331.115" y="87.566"/>
+<use xlink:href="#glyph-3-3" x="328.34" y="85.388"/>
+<use xlink:href="#glyph-3-2" x="331.115" y="85.388"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -79.89 71.73 L -73.58 71.73 " transform="matrix(0.998, 0, 0, -0.998, 408.082, 160.917)"/>
+<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -79.89 71.73 L -73.58 71.73 " transform="matrix(0.998, 0, 0, -0.998, 408.082, 158.739)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="330.104" y="95.204"/>
+<use xlink:href="#glyph-3-1" x="330.104" y="93.026"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="327.147" y="102.703"/>
-<use xlink:href="#glyph-0-8" x="330.846" y="102.703"/>
+<use xlink:href="#glyph-0-4" x="327.147" y="103.636"/>
+<use xlink:href="#glyph-0-8" x="330.846" y="103.636"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="248.179" y="140.333"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.49pt" height="122.65pt" viewBox="0 0 348.49 122.65">
-<!-- figure n11-edq-cutoff from figs/N11/n11-edq-cutoff.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-edq-cutoff", "source": "figs/N11/n11-edq-cutoff.py", "function": "draw", "labels": [], "sha256": "c2878c3fa116c38b38f24e435715e5914026ace780b1aac1d3caa0d8ec47ca2f", "alt": "(a) Two circles with one center. The ring between them is shaded, and the inner disc is white. (b) A curve that is 0 outside the interval from -R to R, 1 between -rho and rho, and falls smoothly in between; the two intervals where it falls are shaded."}</metadata>
+<!-- figure n11-edq-cutoff from figs/N11/n11-edq-cutoff.py, function draw; fig:edq-cutoff -->
+<metadata id="m3-figure">{"name": "n11-edq-cutoff", "source": "figs/N11/n11-edq-cutoff.py", "function": "draw", "labels": ["fig:edq-cutoff"], "sha256": "7b449e8ac4a040ea570e9aa3cea844841c51504df9be7dbc315065f7e607883e", "alt": "(a) Two circles with one center. The ring between them is shaded, and the inner disc is white. (b) A curve that is 0 outside the interval from -R to R, 1 between -rho and rho, and falls smoothly in between; the two intervals where it falls are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,7 +90,6 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 208.86 -87.65 L 208.86 -84.65 " transform="matrix(0.997, 0, 0, -0.997, -11.662, 2.455)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 290.47 -87.65 L 290.47 -84.65 " transform="matrix(0.997, 0, 0, -0.997, -11.662, 2.455)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 331.26 -87.65 L 331.26 -84.65 " transform="matrix(0.997, 0, 0, -0.997, -11.662, 2.455)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 248.15 -27.81 L 251.15 -27.81 " transform="matrix(0.997, 0, 0, -0.997, -11.662, 2.455)"/>
 <g clip-path="url(#clip-2)">
 <path fill="none" stroke-width="1.494" stroke="#962c6a" stroke-miterlimit="10" d="M 147.63 -86.15 L 168.04 -86.15 L 168.86 -86.09 L 169.68 -85.86 L 170.48 -85.55 L 171.3 -85.1 L 172.12 -84.5 L 172.94 -83.82 L 173.77 -83.03 L 174.56 -82.15 L 175.38 -81.16 L 176.2 -80.08 L 177.03 -78.92 L 177.85 -77.67 L 178.64 -76.37 L 179.46 -74.98 L 180.28 -73.56 L 181.11 -72.06 L 181.93 -70.5 L 182.73 -68.91 L 183.54 -67.27 L 184.37 -65.62 L 185.19 -63.92 L 185.98 -62.22 L 186.81 -60.46 L 187.63 -58.74 L 188.45 -56.98 L 189.27 -55.25 L 190.07 -53.49 L 190.89 -51.76 L 191.71 -50.03 L 193.35 -46.69 L 194.15 -45.04 L 194.97 -43.46 L 195.79 -41.93 L 196.61 -40.42 L 197.43 -38.98 L 198.23 -37.59 L 199.05 -36.28 L 199.87 -35.04 L 200.69 -33.88 L 201.49 -32.8 L 202.31 -31.83 L 203.13 -30.93 L 203.95 -30.13 L 204.78 -29.45 L 205.57 -28.88 L 206.39 -28.43 L 207.22 -28.09 L 208.04 -27.89 L 208.86 -27.81 L 290.47 -27.81 L 291.26 -27.89 L 292.09 -28.09 L 292.91 -28.43 L 293.73 -28.88 L 294.52 -29.45 L 295.35 -30.13 L 296.17 -30.93 L 296.99 -31.83 L 297.81 -32.8 L 298.61 -33.88 L 299.43 -35.04 L 300.25 -36.28 L 301.07 -37.59 L 301.89 -38.98 L 302.69 -40.42 L 303.51 -41.93 L 304.33 -43.46 L 305.15 -45.04 L 305.97 -46.69 L 306.77 -48.36 L 307.59 -50.03 L 308.41 -51.76 L 309.23 -53.49 L 310.03 -55.25 L 310.85 -56.98 L 311.67 -58.74 L 312.5 -60.46 L 313.32 -62.22 L 314.11 -63.92 L 314.93 -65.62 L 316.58 -68.91 L 317.4 -70.5 L 318.19 -72.06 L 319.02 -73.56 L 319.84 -74.98 L 320.66 -76.37 L 321.48 -77.67 L 322.27 -78.92 L 323.1 -80.08 L 323.92 -81.16 L 324.74 -82.15 L 325.53 -83.03 L 326.36 -83.82 L 327.18 -84.5 L 328 -85.1 L 328.82 -85.55 L 329.62 -85.86 L 330.44 -86.09 L 331.26 -86.15 L 351.67 -86.15 " transform="matrix(0.997, 0, 0, -0.997, -11.662, 2.455)"/>
 </g>
@@ -112,7 +111,7 @@
 <use xlink:href="#glyph-0-1" x="316.276" y="97.815"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="229.321" y="32.592"/>
+<use xlink:href="#glyph-0-4" x="241.087" y="26.388"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="235.635" y="115.181"/>
