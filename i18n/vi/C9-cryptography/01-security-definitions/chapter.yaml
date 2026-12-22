@@ -1,0 +1,9 @@
+title: "Định nghĩa an toàn và phép quy dẫn"
+budget: 28
+concepts: [symmetric-cipher, index-of-coincidence, kerckhoffs-principle, perfect-secrecy, one-time-pad, security-game, adversary-advantage, distinguisher, hybrid-argument, efficient-adversary, negligible-function, computational-indistinguishability, security-reduction, semantic-security]
+figures: [c9-secd-letters, c9-secd-vigenere, c9-secd-pad-table, c9-secd-game, c9-secd-tv, c9-secd-biased, c9-secd-hybrid, c9-secd-negligible, c9-secd-majority]
+sources: [katzlindell2020, bonehshoup2023, goldreich2001, kerckhoffs1883, vernam1926, shannon1949c, goldwassermicali1984, lewand2000]
+source: content/C9-cryptography/01-security-definitions/chapter.yaml
+source_hash: "e6939cd3"
+translator: agent
+reviewed_by: ""

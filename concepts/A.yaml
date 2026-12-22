@@ -6708,6 +6708,82 @@
     vi: [các dây nghiệm]
   home: A9/06-root-space-decomposition/07-rtsp-strings
   prerequisites: [lie-algebra-root, coroot]
+- id: root-system
+  term:
+    en: root system
+  forms:
+    en: [root systems]
+  home: A9/07-root-systems/02-rsys-axioms
+  prerequisites: [inner-product, householder-reflection]
+  mathlib: RootPairing.IsRootSystem
+- id: root-system-rank
+  term:
+    en: rank of a root system
+  forms:
+    en: [rank of the root system, ranks of root systems]
+  home: A9/07-root-systems/02-rsys-axioms
+  prerequisites: [root-system, dimension]
+- id: dual-root-system
+  term:
+    en: dual root system
+  forms:
+    en: [dual root systems, dual of a root system]
+  home: A9/07-root-systems/02-rsys-axioms
+  prerequisites: [root-system, coroot]
+  mathlib: RootPairing.flip
+- id: root-system-base
+  term:
+    en: base of a root system
+  forms:
+    en: [base of the root system, bases of a root system]
+  home: A9/07-root-systems/05-rsys-bases
+  prerequisites: [root-system, basis]
+  mathlib: RootPairing.Base
+- id: simple-root
+  term:
+    en: simple root
+  forms:
+    en: [simple roots]
+  home: A9/07-root-systems/05-rsys-bases
+  prerequisites: [root-system-base]
+- id: positive-root
+  term:
+    en: positive root
+  forms:
+    en: [positive roots, negative root, negative roots]
+  home: A9/07-root-systems/05-rsys-bases
+  prerequisites: [root-system-base]
+  mathlib: RootPairing.Base.IsPos
+- id: weyl-chamber
+  term:
+    en: Weyl chamber
+  forms:
+    en: [Weyl chambers, fundamental chamber]
+  home: A9/07-root-systems/06-rsys-chambers
+  prerequisites: [root-system, root-system-base, equivalence-relation]
+- id: root-height
+  term:
+    en: height of a root
+  forms:
+    en: [height of the root, heights of the roots]
+  home: A9/07-root-systems/07-rsys-heights
+  prerequisites: [root-system-base, positive-root]
+  mathlib: RootPairing.Base.height
+- id: root-lattice
+  term:
+    en: root lattice
+  forms:
+    en: [root lattices]
+  home: A9/07-root-systems/07-rsys-heights
+  prerequisites: [root-system-base]
+- id: irreducible-root-system
+  term:
+    en: irreducible root system
+  forms:
+    en: [irreducible root systems]
+  home: A9/07-root-systems/08-rsys-irreducible
+  prerequisites: [root-system]
+  mathlib: RootPairing.IsIrreducible
 # A9 Lie Algebras, Chapter 10: the universal enveloping algebra and the PBW theorem.
 - id: universal-enveloping-algebra
   term:

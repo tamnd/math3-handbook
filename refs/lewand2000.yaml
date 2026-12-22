@@ -1,0 +1,10 @@
+key: lewand2000
+type: book
+authors: [Robert Edward Lewand]
+title: Cryptological Mathematics
+publisher: Mathematical Association of America
+year: 2000
+isbn: 978-0-88385-719-9
+doi: 10.1090/clrm/016
+open: false
+note: Classical ciphers with modular arithmetic, with a table of the relative frequencies of the letters of English.
