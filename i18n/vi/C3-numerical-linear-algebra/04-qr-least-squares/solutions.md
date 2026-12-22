@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/solutions.md
-source_hash: "a078ef93"
+source_hash: "ccdd189e"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,7 +100,7 @@ Cho $K_\alpha (y, z) = 0$, tức là $\alpha y + A z = 0$ và $A^{\mathsf T} y =
 :::
 
 ::: solution exr:qrl-lean-rotation
-Sau `Matrix.mem_orthogonalGroup_iff`, mục tiêu là $A \cdot \operatorname{star} A = 1$. Các tactic `ext` và `fin_cases` tách nó thành bốn phần tử, và `simp` với `Matrix.mul_apply` và `Fin.sum_univ_two` viết mỗi phần tử thành tổng của hai tích; trên $\mathbb{R}$, star của một số là chính số đó. Các phần tử là $c^{2} + s^{2} = 1$, $c s - s c = 0$, $s c - c s = 0$ và $s^{2} + c^{2} = 1$. Các phần tử trên đường chéo suy ra từ giả thiết bằng `linear_combination h`, và các phần tử ngoài đường chéo bằng `ring`.
+Sau `Matrix.mem_orthogonalGroup_iff`, mục tiêu là $A \cdot \operatorname{star} A = 1$. Các tactic `ext` và `fin_cases` tách nó thành bốn phần tử, và `simp` với `Matrix.mul_apply` và `Fin.sum_univ_two` viết mỗi phần tử thành tổng của hai tích. Trên $\mathbb{R}$, star của một số là chính số đó. Các phần tử là $c^{2} + s^{2} = 1$, $c s - s c = 0$, $s c - c s = 0$ và $s^{2} + c^{2} = 1$. Các phần tử trên đường chéo suy ra từ giả thiết bằng `linear_combination h`, và các phần tử ngoài đường chéo bằng `ring`.
 
 ```lean
 import Mathlib
