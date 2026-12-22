@@ -6,56 +6,47 @@ title: Solutions
 
 ::: answer chk:smpl-opening
 1. They are the numbers $|1 - 8j|$ and $1 + 8j$ in kHz: $1, 7, 9, 15, 17, 23, 25$.
-2. The rest of $12000$ modulo $8000$ is $4000 = \frac F2$. The samples are $\sin(3\pi n) = 0$. The recorder stores silence.
-3. $49 - 2 \cdot 24 = 1$, and this is in $(-12, 12]$. The wheel seems to turn forward, once per second.
+2. $49 - 2 \cdot 24 = 1$, and this is in $(-12, 12]$. The wheel seems to turn forward, once per second.
 :::
 
 ::: answer chk:smpl-spectrum
 1. The copies moved by $\pm 5000$ reach from $5000 - 3000 = 2000$ outward. So the sum can be wrong for $2000 \le |\xi| \le 2500$.
-2. The copies have the width $W$ and the distance $2W$, so the gaps have the width $W$.
-3. $\sum_n (-1)^n e^{-\pi n^2} = \sum_k e^{-\pi(k + 1/2)^2}$. The value is $0.9136$. On the right two terms are enough, $2e^{-\pi/4} = 0.9119$, and the next two add $0.0017$.
+2. $\sum_n (-1)^n e^{-\pi n^2} = \sum_k e^{-\pi(k + 1/2)^2}$. The value is $0.9136$. On the right two terms are enough, $2e^{-\pi/4} = 0.9119$, and the next two add $0.0017$.
 :::
 
 ::: answer chk:smpl-space
 1. The functions $\operatorname{sinc}(t)$ and $\operatorname{sinc}(t - 3)$ are orthogonal, so the first integral is $0$. For $F = 2$ and $n = 0$ the norm of $\sqrt2 \operatorname{sinc}(2t)$ is $1$, so the second integral is $\frac12$.
-2. Yes, $\operatorname{sinc}(t)$. It is the only one, because the samples are the coefficients in a complete orthonormal system.
-3. Both are $0$. The two errors are equal here, although no filter was used.
+2. Both are $0$. The two errors are equal here, although no filter was used.
 :::
 
 ::: answer chk:smpl-oversampling
-1. For $\lambda = 4$ the factor is $\sqrt{4/3} = 1.155$. For $\lambda = \frac{10}{9}$ it is $\sqrt{10} = 3.16$.
-2. Yes. The sizes $|\operatorname{sinc}(\frac n2)| = \frac{2}{\pi|n|}$ over odd $n$ have an infinite sum. Errors of size $\varepsilon$ with the signs of $\operatorname{sinc}(\frac n2)$ add up without a bound. A smoother $\hat g$ in the proof of @thm:smpl-missing repairs this.
-3. For an infinite $E$ the function $V$ is no longer a polynomial up to a factor. It can be $0$ on the whole set $\frac\pi\lambda < |\omega| \le \pi$ without $v = 0$. For example, let $E$ be all integers and $v$ the samples of $f$.
+1. Yes. The sizes $|\operatorname{sinc}(\frac n2)| = \frac{2}{\pi|n|}$ over odd $n$ have an infinite sum. Errors of size $\varepsilon$ with the signs of $\operatorname{sinc}(\frac n2)$ add up without a bound. A smoother $\hat g$ in the proof of @thm:smpl-missing repairs this.
+2. For an infinite $E$ the function $V$ is no longer a polynomial up to a factor. It can be $0$ on the whole set $\frac\pi\lambda < |\omega| \le \pi$ without $v = 0$. For example, let $E$ be all integers and $v$ the samples of $f$.
 :::
 
 ::: answer chk:smpl-hold
 1. At the multiples $kF$ with $k \ne 0$. A constant stays the same constant, and all copies of its frequency $0$ fall on zeros of the factor.
-2. The loss is twice that of the hold in decibels, $2 \cdot 0.224 = 0.45$ dB.
-3. It is divided by $4$.
+2. It is divided by $4$.
 :::
 
 ::: answer chk:smpl-quantization
 1. The step is $\frac{2}{4096} = 0.000488$ volt, and the largest error is half of it, $0.000244$ volt.
-2. It loses $20 \log_{10} 2 = 6.02$ dB, because the error stays the same.
-3. Without dither the output is $0$, and the error is always $-0.3\, \Delta$. With subtracted dither the error is uniform on $(-\frac\Delta2, \frac\Delta2]$.
+2. Without dither the output is $0$, and the error is always $-0.3\, \Delta$. With subtracted dither the error is uniform on $(-\frac\Delta2, \frac\Delta2]$.
 :::
 
 ::: answer chk:smpl-sigma-delta
 1. The bits are $1, 1, -1, 1, 1, 1, -1, 1$ with the states $-\frac12, -1, \frac12, 0$ and then the same again. The mean is $\frac{6 - 2}{8} = \frac12$.
-2. $\frac{5.298}{\lambda} \le 0.01$ needs $\lambda \ge 529.8$. The real error is smaller at much lower rates.
-3. Each step adds $x[n] - q[n] \ge 1.1 - 1 = 0.1$ to the state. So the state grows without a bound. A bit cannot pay more than $1$ per step.
+2. Each step adds $x[n] - q[n] \ge 1.1 - 1 = 0.1$ to the state. So the state grows without a bound. A bit cannot pay more than $1$ per step.
 :::
 
 ::: answer chk:smpl-irregular
 1. $B = 10$ and $\frac aB = 3$ is an integer, so the rate is $20$ kHz. Since $33 - 40 = -7$, the tone folds to $7$ kHz.
-2. $W = 10$ and $\delta W = \frac12$. Since $2^{-10} = 0.00098$, ten steps are enough.
-3. The function $h - h(t_j)$ would be $0$ at the left end of an interval of length up to $\delta$. After the reflection the interval has the length $2\delta$, so the factor would be $2\delta W$. The method would need gaps below $\frac{1}{2W}$.
+2. The function $h - h(t_j)$ would be $0$ at the left end of an interval of length up to $\delta$. After the reflection the interval has the length $2\delta$, so the factor would be $2\delta W$. The method would need gaps below $\frac{1}{2W}$.
 :::
 
 ::: answer chk:smpl-rate
 1. $\cos(\frac{3\pi \cdot 2n}{4}) = \cos(\frac{3\pi n}{2}) = \cos(\frac{\pi n}{2})$. The tone folds, because $\frac{3\pi}{4} > \frac\pi2$.
 2. $\frac{32000}{48000} = \frac23$, so $L = 2$ and $M = 3$. The band ends at the smaller of $24000$ and $16000$ Hz, which is $16000$ Hz.
-3. The result is $1$ for even $n$ and $0$ for odd $n$. This is $\frac12 + \frac12 \cos(\pi n)$, a constant and the fastest tone.
 :::
 
 ## Solutions
@@ -104,7 +95,7 @@ because the product $(t - a)(b - t)$ is largest in the middle of the interval.
 :::
 
 ::: solution exr:smpl-lost-sample-three
-1. By @eq:smpl-one-lost, $f(0) = \frac12 \sum_{n \ne 0} \operatorname{sinc}(\frac n3) f(n)$. The factor is $0$ for the multiples of $3$.
+1. By @eq:smpl-one-lost, $f(0) = \frac12 \sum_{n \ne 0} \operatorname{sinc}(\frac n3) f(n)$. The factor is $0$ for the multiples of $3$, so these samples do not count.
 2. The function has the right band, because $\operatorname{sinc}(\frac t6)^2$ has a triangle on $[-\frac16, \frac16]$ as its transform. The values are
 
 | $n$ | 1 | 2 | 4 | 5 |
@@ -164,7 +155,7 @@ The $M$ pieces fold to the same place, and there their amplitudes add, not their
 :::
 
 ::: hint exr:smpl-landau
-Let $A$ be the operator that keeps the frequencies in $T$, then the times in an interval $I$ of length $R$, then the frequencies in $T$ again. Its trace is $|T|R$. Show that the sum of the squares of its eigenvalues is $|T|R$ minus a term that is small against $R$. So about $|T|R$ eigenvalues are close to $1$, and almost all the others are close to $0$. If there are fewer sample times near $I$ than eigenvalues close to $1$, a combination of the eigenfunctions is $0$ at all these times. Its energy is almost all in $I$, and its samples are very small. This contradicts stability.
+Let $A$ be the operator that keeps the frequencies in $T$, then the times in an interval $I$ of length $R$, then the frequencies in $T$ again. Its trace is $|T|R$. Show that the sum of the squares of its eigenvalues is $|T|R$ minus a term that is small against $R$. So about $|T|R$ eigenvalues are close to $1$, and almost all the others are close to $0$. If there are fewer sample times near $I$ than eigenvalues close to $1$, a combination of the eigenfunctions is $0$ at all these times. Its energy is almost all in $I$, and the sum of the squares of its samples is small. This contradicts stability.
 :::
 
 ::: solution exr:smpl-sigma-delta-run

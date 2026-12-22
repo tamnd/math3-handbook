@@ -2,7 +2,7 @@
 title: One bit is enough
 ---
 
-A quantizer with one bit knows only two values, $1$ and $-1$. Yet there are good converters with one bit per sample. They take many more samples than the Nyquist rate asks for, and they remember their mistakes.
+A quantizer with one bit knows only two values, $1$ and $-1$. Yet there are good converters with one bit per sample. They oversample by a large factor, and they remember their mistakes.
 
 ## Carry the error forward
 
@@ -18,7 +18,6 @@ Let $x[n] = 0.4$ for all $n$, with the state $u[0] = 0$. The first ten steps are
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $u[n-1] + x[n]$ | 0.4 | -0.2 | 1.2 | 0.6 | 0 | -0.6 | 0.8 | 0.2 | -0.4 | 1 |
 | $q[n]$ | 1 | -1 | 1 | 1 | 1 | -1 | 1 | 1 | -1 | 1 |
 | $u[n]$ | -0.6 | 0.8 | 0.2 | -0.4 | -1 | 0.4 | -0.2 | -0.8 | 0.6 | 0 |
 
@@ -34,7 +33,7 @@ Let $|x[n]| \le 1$ for all integers $n$, and let $|u[0]| \le 1$.
 2. There are bits $q[n]$ and states $u[n]$ for all $n \le 0$ too, with $|u[n]| \le 1$ and $u[n] = u[n-1] + x[n] - q[n]$.
 :::
 
-The idea is one line. If $0 \le u[n-1] + x[n] \le 2$, we subtract $1$, and if $-2 \le u[n-1] + x[n] < 0$, we add $1$. Both land in $[-1, 1]$. For part 2 we run the rule backward in time. @exr:smpl-sigma-delta-state asks for the proof.
+If $0 \le u[n-1] + x[n] \le 2$, we subtract $1$, and if $-2 \le u[n-1] + x[n] < 0$, we add $1$. Both land in $[-1, 1]$. For part 2 we run the rule backward in time. @exr:smpl-sigma-delta-state asks for the proof.
 
 ## Filtering the bits
 
@@ -42,22 +41,20 @@ Add the differences $x[n] - q[n] = u[n] - u[n-1]$ over a block of $L$ samples. T
 
 ::: theorem thm:smpl-sigma-delta (Error of the filtered bits)
 Let $g_1$ be a continuously differentiable function on $\mathbb{R}$ such that $g_1$ and $g_1'$ are integrable, $\hat g_1(\xi) = 1$ for $|\xi| \le \frac12$ and $\hat g_1(\xi) = 0$ for $|\xi| \ge \frac32$. Let $f$ be real, continuous and band-limited to $[-\frac W2, \frac W2]$, and let $F = \lambda W$ with $\lambda \ge 2$. Let the samples $x[n] = f(\frac nF)$ satisfy $|x[n]| \le 1$, with bits $q[n]$ and states $u[n]$ for all $n \in \mathbb{Z}$ as in @lem:smpl-sigma-delta-state. Then for every real $t$
-$$ \Big| f(t) - \frac1\lambda \sum_{n \in \mathbb{Z}} q[n]\, g_1\Big( Wt - \frac n\lambda \Big) \Big| \le \frac C\lambda \quad \text{with } C = \int_{-\infty}^{\infty} |g_1'(s)| \, ds . $$ {#eq:smpl-sigma-delta-error}
+$$ \Big| f(t) - \frac1\lambda \sum_n q[n]\, g_1\Big( Wt - \frac n\lambda \Big) \Big| \le \frac C\lambda \quad \text{with } C = \int_{-\infty}^{\infty} |g_1'(s)| \, ds . $$ {#eq:smpl-sigma-delta-error}
 :::
 
 ::: proof
 Let $g(t) = W g_1(Wt)$. Then $\hat g(\xi) = \hat g_1(\frac \xi W)$ is $1$ for $|\xi| \le \frac W2$ and $0$ for $|\xi| \ge \frac{3W}{2}$. Since $\lambda \ge 2$, $F - \frac W2 \ge \frac{3W}{2}$, so $g$ is a kernel for @prop:smpl-fast-kernel. Write $G_n = g_1(Wt - \frac n\lambda)$. Then @eq:smpl-kernel-series says that $f(t) = \frac1\lambda \sum_n x[n]\, G_n$.
 
-Let $I_n$ be the interval between $Wt - \frac{n+1}{\lambda}$ and $Wt - \frac n\lambda$. Compare $G_n$ with the mean of $g_1$ over $I_n$. This gives $\sum_n |G_n| \le \lambda \int |g_1| + \int |g_1'| < \infty$, so the series below converge absolutely. By @eq:smpl-sigma-delta,
-$$ f(t) - \frac1\lambda \sum_n q[n]\, G_n = \frac1\lambda \sum_n (u[n] - u[n-1])\, G_n = \frac1\lambda \sum_n u[n]\, (G_n - G_{n+1}) . $$
-In the last step we moved the index in the sum of $u[n-1]\, G_n$ by one. Now $|u[n]| \le 1$, and $|G_n - G_{n+1}|$ is at most the integral of $|g_1'|$ over $I_n$. These intervals cover the line one time, so the sum of the integrals is $C$.
+Let $I_n$ be the interval between $Wt - \frac{n+1}{\lambda}$ and $Wt - \frac n\lambda$. Compare $G_n$ with the mean of $g_1$ over $I_n$. This gives $\sum_n |G_n| \le \lambda \int |g_1| + \int |g_1'| < \infty$, so the series below converge absolutely. By @eq:smpl-sigma-delta the error is the size of $\frac1\lambda \sum_n (u[n] - u[n-1])\, G_n$. Move the index in the sum of $u[n-1]\, G_n$ by one. Then the error is the size of $\frac1\lambda \sum_n u[n]\, (G_n - G_{n+1})$. Now $|u[n]| \le 1$, and $|G_n - G_{n+1}|$ is at most the integral of $|g_1'|$ over $I_n$. These intervals cover the line one time, so the sum of the integrals is $C$.
 :::
 
-The constant depends on the kernel and on nothing else. It is the same for all signals and for all $\lambda \ge 2$. We use the kernel $g_1(s) = 2 \operatorname{sinc}(2s) \operatorname{sinc}(s)$, which is part 2 of @prop:smpl-fast-kernel for $W = 1$ and $F = 2$. Both $g_1$ and $g_1'$ fall like $\frac{1}{s^2}$, so they are integrable. A numerical integral gives $C = 5.298$.
+The constant depends on the kernel and on nothing else. We use the kernel $g_1(s) = 2 \operatorname{sinc}(2s) \operatorname{sinc}(s)$, which is part 2 of @prop:smpl-fast-kernel for $W = 1$ and $F = 2$. Both $g_1$ and $g_1'$ fall like $\frac{1}{s^2}$, so they are integrable. A numerical integral gives $C = 5.298$.
 
 ::: algorithm alg:smpl-sigma-delta (Conversion to bits and back)
 1. input: samples $x[n]$ with $|x[n]| \le 1$, taken at $\lambda \ge 2$ times the Nyquist rate, and a state $u$ with $|u| \le 1$.
-2. For each $n$ in order, compute $v = u + x[n]$. Set $q[n] = 1$ if $v \ge 0$ and $q[n] = -1$ if $v < 0$. Replace $u$ by $v - q[n]$.
+2. For each $n$ in order, compute $v = u + x[n]$, let $q[n]$ be its sign ($1$ for $v = 0$), and replace $u$ by $v - q[n]$.
 3. To get the signal at the time $t$, add the numbers $q[n]\, g_1(Wt - \frac n\lambda)$ and divide by $\lambda$.
 4. output: the bits, and values with an error of at most $\frac C\lambda$ plus the part of the sum that is left out.
 :::
@@ -85,18 +82,18 @@ return q, u
 | largest error | 0.2126 | 0.0832 | 0.0264 | 0.0081 | 0.0051 |
 | bound $C/\lambda$ | 0.6623 | 0.3311 | 0.1656 | 0.0828 | 0.0414 |
 
-The errors are well below the bound, because real states change their sign often and much of the error cancels.
+The errors are well below the bound, because the states change their sign often and much of the error cancels.
 
 ::: figure fig:smpl-sigma-delta {fig=c6-smpl-sigma-delta width=0.95}
-(a) The function $f(t) = 0.8 \operatorname{sinc}(t) - 0.5 \operatorname{sinc}(t - 2)$ and the bits of its samples at $\lambda = 16$, drawn as dots at $1$ and $-1$. (b) The same function (dashed) and the filtered bits (solid).
+(a) The function $f$ and the bits of its samples at $\lambda = 16$, drawn as dots at $1$ and $-1$. (b) The function (dashed) and the filtered bits (solid).
 :::
 
 ## What the memory gains
 
-White noise, as in @thm:smpl-dither, spreads its energy evenly over all frequencies up to $\frac F2$. A filter keeps the part $\frac1\lambda$ of them, so the amplitude of the noise falls like $\frac{1}{\sqrt\lambda}$. The sigma-delta converter reaches $\frac1\lambda$ with one bit. The spectrum of its error $u[n] - u[n-1]$ is that of $u$ times $1 - e^{-i\omega}$, and this factor is small at the low frequencies, where the signal is. This is called noise shaping. A second state gives the factor $(1 - e^{-i\omega})^2$ and an error of order $\lambda^{-2}$ (@exr:smpl-second-order).
+White noise, as in @thm:smpl-dither, spreads its energy evenly over all frequencies up to $\frac F2$. A filter keeps the part $\frac1\lambda$ of them, so the amplitude of the noise falls like $\frac{1}{\sqrt\lambda}$. The sigma-delta converter reaches $\frac1\lambda$ with one bit. The spectrum of its error $u[n] - u[n-1]$ is that of $u$ times $1 - e^{-i\omega}$, which is small at the low frequencies, where the signal is. A second state gives the factor $(1 - e^{-i\omega})^2$ and an error of order $\lambda^{-2}$ (@exr:smpl-second-order).
 
 ::: pitfall pit:smpl-idle-tones
-The error of a sigma-delta converter is not random. For the constant $0.4$ the bits repeat after $10$ steps, so they contain a tone at $\frac{F}{10}$. Other constants give long periods and weak tones at low frequencies, which the filter does not remove.
+The error of a sigma-delta converter is not random. For the constant $0.4$ the bits repeat after $10$ steps, so they contain a tone at $\frac{F}{10}$. Other constants give tones at low frequencies, which the filter does not remove.
 :::
 
 ::: check chk:smpl-sigma-delta

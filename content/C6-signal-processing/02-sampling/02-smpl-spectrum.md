@@ -8,15 +8,13 @@ Let $f(t) = e^{-\pi t^2}$, which is its own transform. Take two samples per seco
 
 ## Copies of a spectrum
 
-For a signal $x$ we write $\hat x(\omega) = \sum_n x[n]\, e^{-in\omega}$, a function of period $2\pi$. The numbers $x[n]$ belong to the times $\frac nF$, so the wave $e^{2\pi i \xi t}$ has the samples $e^{in\omega}$ with
-$$ \omega = \frac{2\pi \xi}{F} . $$ {#eq:smpl-omega}
-The folding frequency $\xi = \frac F2$ belongs to $\omega = \pi$.
+For a signal $x$ we write $\hat x(\omega) = \sum_n x[n]\, e^{-in\omega}$, a function of period $2\pi$. The numbers $x[n]$ belong to the times $\frac nF$, so the wave $e^{2\pi i \xi t}$ has the samples $e^{in\omega}$ with $\omega = \frac{2\pi \xi}{F}$. The folding frequency $\xi = \frac F2$ belongs to $\omega = \pi$.
 
 ::: theorem thm:smpl-spectrum (Spectrum of the samples)
 Let $F > 0$ and $x[n] = f(\frac nF)$.
 
 1. Let $f$ be continuous, and let $|f(t)|$ and $|\hat f(t)|$ both be at most $C(1 + |t|)^{-1-\eta}$ for some $C, \eta > 0$ and all real $t$. Then for every real $\omega$
-$$ \hat x(\omega) = F \sum_{k \in \mathbb{Z}} \hat f\Big( \frac{F\omega}{2\pi} + kF \Big) , $$ {#eq:smpl-spectrum}
+$$ \hat x(\omega) = F \sum_k \hat f\Big( \frac{F\omega}{2\pi} + kF \Big) , $$ {#eq:smpl-spectrum}
 and both sums converge absolutely.
 2. Let $f$ be band-limited to $[-\frac W2, \frac W2]$ with $W \le F$, and take $f$ continuous. Then $\sum_n |x[n]|^2$ is finite, the series $\hat x$ converges in $L^2$ of one period, and @eq:smpl-spectrum holds for almost every $\omega$. For almost every $\omega \in [-\pi, \pi]$ it reads $\hat x(\omega) = F \hat f(\frac{F\omega}{2\pi})$.
 :::
@@ -30,7 +28,7 @@ For part 2, $f$ is also band-limited to $[-\frac F2, \frac F2]$. The equations @
 So take the graph of $\hat f$, move copies of it by all multiples of $F$, and add them. @fig:smpl-copies shows two rates for one spectrum.
 
 ::: figure fig:smpl-copies {fig=c6-smpl-copies width=0.95}
-The copies of a spectrum that is $0$ for $|\xi| \ge 1$, so its Nyquist rate is $2$. (a) At the rate $2.6$ the copies are separate, and the band between the dashed lines at $\pm\frac F2$ holds the shaded one and nothing else. (b) At the rate $1.5$ the copies overlap. The samples know only the sum, drawn dashed, and near $\pm\frac F2$ it is not the spectrum of the function.
+The copies of a spectrum that is $0$ for $|\xi| \ge 1$. (a) At the rate $2.6$ the copies are separate, and the band between the dashed lines at $\pm\frac F2$ holds the shaded one and nothing else. (b) At the rate $1.5$ the copies overlap. The samples know only the sum, drawn dashed.
 :::
 
 Panel (a) shows the idea behind the [[shannon-sampling-theorem|sampling theorem]]. If $f$ is [[band-limited-function|band-limited]] to $[-\frac W2, \frac W2]$ and $F \ge W$, the copies do not overlap. Cut out the middle one with the box that is $\frac1F$ on $[-\frac F2, \frac F2]$ and $0$ outside. The box is the transform of $\operatorname{sinc}(Ft)$ with $\operatorname{sinc}(u) = \frac{\sin \pi u}{\pi u}$, and this gives the series $f(t) = \sum_n x[n] \operatorname{sinc}(Ft - n)$ of @thm:psum-sampling. The smallest possible $W$ is the [[nyquist-rate|Nyquist rate]] of $f$.
@@ -38,7 +36,7 @@ Panel (a) shows the idea behind the [[shannon-sampling-theorem|sampling theorem]
 In panel (b) the box cuts out a wrong spectrum. The series gives another function with the same samples. For $f$ as in part 1, @cor:psum-aliasing bounds its distance to $f$ by $2 \int_{|\xi| > F/2} |\hat f(\xi)| \, d\xi$ at every $t$.
 
 ::: remark rem:smpl-l2
-A function in $L^2(\mathbb{R})$ is known only up to a null set, so its samples have no meaning. A continuous one has samples, but they can be too large. Put a triangle of height $1$ and width $2^{-|n|}$ at each integer $n$. The sum is continuous and in $L^2(\mathbb{R})$, and all its samples at the rate $1$ are $1$. So the series $\hat x$ converges for no $\omega$. Part 2 avoids this, because the samples of a band-limited function have a finite sum of squares.
+A function in $L^2(\mathbb{R})$ is known only up to a null set, so its samples have no meaning. A continuous one has samples, but they can be too large. Put a triangle of height $1$ and width $2^{-|n|}$ at each integer $n$. The sum is continuous and in $L^2(\mathbb{R})$, and all its samples at the rate $1$ are $1$. So the series $\hat x$ converges for no $\omega$. Part 2 excludes such functions.
 :::
 
 ::: check chk:smpl-spectrum

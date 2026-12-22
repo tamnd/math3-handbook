@@ -89,8 +89,7 @@ Let $\psi$ be a smooth function that is $0$ outside $[-\frac12, \frac12]$ and no
 :::
 
 ::: exercise exr:smpl-second-order {level=4 source=daubechiesdevore2003}
-A second-order sigma-delta converter has two states:
-$$ u[n] = u[n-1] + x[n] - q[n] , \qquad v[n] = v[n-1] + u[n] . $$
+A second-order sigma-delta converter has two states, $u[n] = u[n-1] + x[n] - q[n]$ and $v[n] = v[n-1] + u[n]$.
 
 1. Show that $x[n] - q[n] = v[n] - 2v[n-1] + v[n-2]$.
 2. Let $|v[n]| \le K$ for all $n \in \mathbb{Z}$. Let $g_1$ be as in @thm:smpl-sigma-delta, twice continuously differentiable and with $g_1''$ integrable. Show that the filtered bits give $f$ with an error of at most $\frac{K}{\lambda^2} \int |g_1''|$.
@@ -102,7 +101,7 @@ Write a report on Landau's theorem in @sec:smpl-irregular. Explain the statement
 :::
 
 ::: exercise exr:smpl-sigma-delta-run {level=2 compute=true}
-Write a program for @alg:smpl-sigma-delta. Take $f(t) = 0.8 \operatorname{sinc}(t) - 0.5 \operatorname{sinc}(t - 2)$, the kernel $g_1(s) = 2 \operatorname{sinc}(2s) \operatorname{sinc}(s)$, the samples on $[-30, 30]$ and the start state $0$. Find the largest error on $[-4, 4]$ for $\lambda = 8, 16, 32, 64, 128$ and compare it with $\frac C\lambda$. What happens if $q[n]$ is the sign of $x[n]$?
+Write a program for @alg:smpl-sigma-delta. Take the function $f$ of @fig:smpl-sigma-delta, the kernel $g_1(s) = 2 \operatorname{sinc}(2s) \operatorname{sinc}(s)$, the samples on $[-30, 30]$ and the start state $0$. Find the largest error on $[-4, 4]$ for $\lambda = 8, 16, 32, 64, 128$ and compare it with $\frac C\lambda$. What happens if $q[n]$ is the sign of $x[n]$?
 :::
 
 ::: exercise exr:smpl-lean {level=2 lean=true}

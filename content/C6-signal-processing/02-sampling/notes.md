@@ -4,13 +4,13 @@ title: Notes
 
 ## History
 
-The sampling series was found several times. E. T. Whittaker studied it in 1915 as a way to put a smooth function through given values [@whittaker1915]. Kotelnikov proved the theorem for communication in 1933 [@kotelnikov1933], and Shannon's paper of 1949 made it known to engineers [@shannon1949b]. Shannon used it as we do in @sec:smpl-space, to turn a signal into a point in a space with many coordinates.
+The sampling series was found several times. E. T. Whittaker studied it in 1915 as a way to put a smooth function through given values [@whittaker1915]. Kotelnikov proved the theorem for communication in 1933 [@kotelnikov1933], and Shannon's paper of 1949 made it known to engineers [@shannon1949b].
 
 Bennett studied in 1948 the spectrum of the error that rounding makes [@bennett1948]. Landau proved in 1967 his theorem on the density of sample times for a spectrum in any given set [@landau1967]. A paper of Gröchenig of 1992 finds a band-limited function from uneven samples by an iteration, with estimates for its speed [@grochenig1992]. Daubechies and DeVore described in 2003 a family of sigma-delta converters of every order whose states stay bounded [@daubechiesdevore2003]. @thm:smpl-sigma-delta is the case of order one.
 
 ## Where it goes
 
-Chapter 3 cuts a signal to finitely many samples, and then the spectrum too becomes a list. Chapter 4 designs the filters that this chapter only asks for. Chapter 7 builds wavelets from filters, downsampling and upsampling, with the rules of @prop:smpl-resampling. The last two chapters replace the band by another kind of simplicity. There a signal is a sum of few known pieces, and few measurements are enough.
+Chapter 3 cuts a signal to finitely many samples, and then the spectrum too becomes a list. Chapter 4 designs the filters that this chapter only asks for. Chapter 7 builds wavelets from filters, downsampling and upsampling, with the rules of @prop:smpl-resampling. The last two chapters replace the band by another kind of simplicity.
 
 ## Other books
 

@@ -2,7 +2,7 @@
 title: The sampling theorem
 ---
 
-A recorder writes down 8000 numbers per second. You play a tone of 7000 Hz to it, and when it plays the numbers back, you hear 1000 Hz. As the played tone rises, the heard tone goes up and down in a zigzag, as @fig:smpl-folding shows. How can a list of numbers hold a sound at all?
+A recorder writes down 8000 numbers per second. You play a tone of 7000 Hz to it, and when it plays the numbers back, you hear 1000 Hz. As the played tone rises, the heard tone goes up and down (@fig:smpl-folding). How can a list of numbers hold a sound at all?
 
 ::: figure fig:smpl-folding {fig=c6-smpl-folding width=0.95}
 The heard frequency against the played frequency at $8000$ samples per second. A tone of $7$ kHz is heard as $1$ kHz.
@@ -12,7 +12,7 @@ N8 proved that a function without high frequencies can be found again from its s
 
 Each of these faults has a mathematical answer. A filter before the sampling is the best choice in the sense of least squares. A higher rate makes the samples depend on each other, so that a lost one can be found again. Noise added before the rounding makes the error independent of the signal. And with a memory, one bit per sample is enough.
 
-The programs are in `examples/C6/sampling/`, and the programs for the figures are in `figs/C6/`.
+The programs are in `examples/C6/sampling/`.
 
 ## Goals
 

@@ -2,7 +2,7 @@
 title: The wrong tone
 ---
 
-A program plays a tone of 7000 Hz, and a cheap recorder writes down 8000 numbers per second. When you play the numbers back, you hear 1000 Hz. The recorder has no fault. The numbers that it wrote are the correct numbers for 1000 Hz too.
+A program plays a tone of 7000 Hz, and a cheap recorder writes down 8000 numbers per second. When you play the numbers back, you hear 1000 Hz. The recorder has no fault. Its numbers are correct for 1000 Hz too.
 
 You can check this by hand. A sample of the tone is $\cos(2\pi \cdot 7000 \cdot \frac{n}{8000})$ for an integer $n$. Since $7000 = 8000 - 1000$, the angle is $2\pi n - 2\pi \cdot 1000 \cdot \frac{n}{8000}$. The cosine does not see the $2\pi n$, and it does not see the sign. So the sample equals $\cos(2\pi \cdot 1000 \cdot \frac{n}{8000})$, for every $n$.
 
@@ -39,7 +39,7 @@ return r, 1
 ```
 
 ::: example ex:smpl-chord (A chord with one tone too high)
-A chord has the frequencies $2000$, $3000$ and $4500$ Hz, in the ratio $4 : 6 : 9$. We sample it at $F = 8000$. The first two tones are below $4000$ Hz and stay as they are. For the third one $r = 4500 > 4000$, so $\nu_0 = 8000 - 4500 = 3500$. You hear $2000$, $3000$ and $3500$ Hz, in the ratio $4 : 6 : 7$. If the third tone is a sine, it also changes its sign. The ear does not notice that, but a program that adds signals does.
+A chord has the frequencies $2000$, $3000$ and $4500$ Hz, in the ratio $4 : 6 : 9$. We sample it at $F = 8000$. The first two tones are below $4000$ Hz and stay as they are. For the third one $r = 4500 > 4000$, so $\nu_0 = 8000 - 4500 = 3500$. You hear $2000$, $3000$ and $3500$ Hz, in the ratio $4 : 6 : 7$. If the third tone is a sine, it also changes its sign.
 :::
 
 The effect has the name [[aliasing]]: one list of samples has several frequencies behind it, and each is an alias of the others.

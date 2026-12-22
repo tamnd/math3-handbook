@@ -6,7 +6,7 @@ A loudspeaker needs a voltage at every moment, not a list. Each value of the sam
 
 ## Stairs and lines
 
-Take the samples $3$, $5$, $4$ at the times $0$, $1$, $2$. The staircase is $3$ on $[0, 1)$, $5$ on $[1, 2)$ and $4$ on $[2, 3)$. Joining the points by lines gives $4$ at the time $\frac12$ and $4.5$ at the time $\frac32$.
+Take the samples $3$, $5$, $4$ at the times $0$, $1$, $2$. The staircase is $3$ on $[0, 1)$ and $5$ on $[1, 2)$. Joining the points by lines gives $4$ at the time $\frac12$ and $4.5$ at the time $\frac32$.
 
 ::: definition def:smpl-hold (Zero-order hold)
 Let $x$ be a signal at the rate $F$. The **zero-order hold** of $x$ is the function $Hx$ with $Hx(t) = x[n]$ for $\frac nF \le t < \frac{n + 1}{F}$. The function $Lx$ is continuous, has the values $x[n]$ at the times $\frac nF$, and is linear between them.
@@ -20,9 +20,7 @@ If $x[n] = f(\frac nF)$ for a real function $f$ with a continuous second derivat
 
 The idea of the proof is that $Hx$ is a sum of boxes, one for each sample, and $Lx$ is a sum of triangles, and a triangle is the convolution of two boxes. @exr:smpl-hold asks for the details.
 
-If $f$ satisfies the hypotheses of @thm:smpl-spectrum and its samples have a finite sum of sizes, we can put @eq:smpl-spectrum into @eq:smpl-hold:
-$$ \widehat{Hx}(\xi) = e^{-\pi i \xi/F} \operatorname{sinc}\Big( \frac \xi F \Big) \sum_{k \in \mathbb{Z}} \hat f(\xi + kF) . $$ {#eq:smpl-hold-copies}
-So the staircase has three effects. The factor $e^{-\pi i \xi/F}$ is a delay by half a step. The factor $\operatorname{sinc}(\frac \xi F)$ weakens the high tones of the band. And the copies with $k \ne 0$ are smaller but still there. @fig:smpl-hold shows the factors.
+If $f$ satisfies the hypotheses in part 1 of @thm:smpl-spectrum and its samples have a finite sum of sizes, we can put @eq:smpl-spectrum into @eq:smpl-hold. Then $\widehat{Hx}(\xi) = e^{-\pi i \xi/F} \operatorname{sinc}(\frac \xi F) \sum_k \hat f(\xi + kF)$. So the staircase has three effects. The factor $e^{-\pi i \xi/F}$ is a delay by half a step. The factor $\operatorname{sinc}(\frac \xi F)$ weakens the high tones of the band. And the copies with $k \ne 0$ are smaller but still there. @fig:smpl-hold shows the factors.
 
 ::: figure fig:smpl-hold {fig=c6-smpl-hold width=0.95}
 (a) A function (thin), its samples, their zero-order hold (solid) and the lines between the samples (dashed), with $F = 1$. (b) The factors $|\operatorname{sinc}(\frac \xi F)|$ of the hold (solid) and $\operatorname{sinc}(\frac \xi F)^2$ of the lines (dashed).
@@ -32,8 +30,6 @@ In [[decibel|decibels]] a gain $g$ is $20 \log_{10} g$. At $\xi = \frac F2$ the 
 
 ::: example ex:smpl-hold (One tone after the hold)
 The tone $\cos(2\pi \cdot 1000\, t)$ is sampled at $8000$ samples per second and held. The band has the tone at $1000$ Hz with the gain $\operatorname{sinc}(\frac18) = 0.974$, a loss of $0.22$ dB. The copies of the tone are at $8000 - 1000 = 7000$ Hz with the gain $|\operatorname{sinc}(\frac78)| = 0.139$ and at $9000$ Hz with $|\operatorname{sinc}(\frac98)| = 0.108$, and then at $15000$ and $17000$ Hz and so on. They are the sharp corners of the staircase.
-
-For a tone of $440$ Hz at the same rate, $|f''| \le (2\pi \cdot 440)^2$. The lines miss the function by at most $\frac{(2\pi \cdot 440)^2}{8 \cdot 8000^2} = 0.015$.
 :::
 
 There are two repairs. A filter after the converter removes the copies, and a gain of $\frac{1}{\operatorname{sinc}(\xi/F)}$ in the band corrects the loss. The second repair is a higher rate. If $F$ is four times larger, the band of the music ends at $\frac{F}{8}$, where the hold loses only $0.22$ dB, and the first copy is far away. So converters first compute new samples between the old ones (@sec:smpl-rate) and then hold.
