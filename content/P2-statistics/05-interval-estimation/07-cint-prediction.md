@@ -9,6 +9,9 @@ Let $X_1, \ldots, X_n, X_{n+1}$ be i.i.d. with the law $P_\theta$, where $X_{n+1
 $$ P_\theta(L \le X_{n+1} \le U) \ge 1 - \alpha \quad \text{for every } \theta . $$
 :::
 
+::: lean def:cint-prediction-interval
+:::
+
 Both $[L, U]$ and $X_{n+1}$ are random. The probability counts two sources of error: the error in the estimates of the law, and the scatter of the new value about its mean.
 
 ::: proposition prop:cint-prediction (The normal prediction interval)
@@ -50,6 +53,9 @@ Before a study, we can choose $n$ so that the interval has a chosen half width $
 
 ::: proof
 Part 1 is the inequality $z_{\alpha/2} \frac{\sigma}{\sqrt n} \le E$, solved for $n$. For part 2, $\hat p(1 - \hat p) \le \frac14$ for every $\hat p \in [0, 1]$, with equality at $\frac12$, so the half width is at most $\frac{z_{\alpha/2}}{2\sqrt n}$, and part 1 with $\sigma = \frac12$ applies.
+:::
+
+::: lean prop:cint-sample-size
 :::
 
 ::: example ex:cint-poll (A poll and a battery test)

@@ -22,7 +22,7 @@ $$ \int_U u \, D_k^h v \, dx = -\int_U v \, D_k^{-h} u \, dx . $$ {#eq:edq-parts
 
 *Part 3.* Substitute $x \to x - h e_k$ in the integral of $u(x) \, v(x + h e_k)$. Then
 $$ \int \frac{u(x) \, v(x + h e_k) - u(x) \, v(x)}{h} \, dx = \int v(x) \, \frac{u(x - h e_k) - u(x)}{h} \, dx = -\int v \, D_k^{-h} u \, dx . $$
-In the first integral $v$ or $v^h$ is $0$ unless $x$ or $x + h e_k$ is in $K$, and both points are then in $U$.
+In the first integral both $v$ and $v^h$ are $0$ unless $x$ or $x + h e_k$ is in $K$, and both points are then in $U$.
 :::
 
 Rule 3 is integration by parts for difference quotients. Rule 1 differs from the product rule only by a shift.

@@ -1,7 +1,7 @@
 ---
 title: "Dự báo"
 source: content/P2-statistics/07-bayesian-inference/06-conj-predictive.md
-source_hash: "ed35f984"
+source_hash: "bc3d91f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Ta thường quan tâm đến các quan sát tiếp theo hơn là đến $\theta
 ::: definition def:conj-predictive (Phân phối dự báo hậu nghiệm)
 Cho $Y$ là một quan sát mới, độc lập với $X$ khi biết $\theta$, với hàm khối xác suất hoặc hàm mật độ $g(y \mid \theta)$. **Phân phối dự báo hậu nghiệm** của $Y$ có hàm khối xác suất hoặc hàm mật độ
 $$ p(y \mid x) = \int_\Theta g(y \mid \theta) \, \pi(\theta \mid x) \, d\theta . $$
+:::
+
+::: lean def:conj-predictive
 :::
 
 Đây là phân phối của $Y$ khi biết $X = x$ dưới phân phối đồng thời của $(\theta, X, Y)$. Quy tắc kế tiếp (@prop:conj-rule-of-succession) là trường hợp một phép thử Bernoulli.

@@ -24,6 +24,9 @@ For a nontrivial up-set it is $0$ at $p = 0$ and $1$ at $p = 1$. It is also stri
 Let $\mathcal{F}$ be a nontrivial up-set of subsets of a finite set $X$. The **critical probability** $p_c(\mathcal{F})$ is the unique $p \in (0, 1)$ with $\mu_p(\mathcal{F}) = 1/2$.
 :::
 
+::: lean def:kkc-critical
+:::
+
 The value $1/2$ is a convention. The theorem of Bollobás and Thomason (@thm:gnp-bollobas-thomason) holds for any up-set, with the same proof: $\mu_p(\mathcal{F}) \le (\ln 2)/k$ for $p \le p_c/\omega$, and $\mu_p(\mathcal{F}) \ge 1 - 2^{-k}$ for $\omega p_c \le p \le 1$, where $k = \lfloor \omega \rfloor$. So for a sequence of nontrivial up-sets, such as an increasing graph property for each $n$, the critical probability is a threshold function in the sense of @def:gnp-threshold. To find where a property appears up to a constant factor is to estimate $p_c$ up to a constant factor.
 
 ::: example ex:kkc-three-families (Three small up-sets)

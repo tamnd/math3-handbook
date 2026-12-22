@@ -14,6 +14,9 @@ At least one point of the circle is singular. If all points were regular, the ci
 The circle $|z - c| = R$ is the **natural boundary** of the series $f$ if every point of the circle is a singular point of $f$. More generally, let $f$ be holomorphic on a region $U$. The boundary of $U$ is the natural boundary of $f$ if no boundary point has a disc $E$ about it and a holomorphic $g$ on $E$ that agrees with $f$ on a component of $E \cap U$.
 :::
 
+::: lean def:gz-natural-boundary
+:::
+
 If the circle is the natural boundary, no continuation of $(f, D)$ along a path can leave the closed disc. So the series already gives the whole of the function.
 
 ## A series with gaps

@@ -168,8 +168,8 @@ Our proof of @eq:ands-mertens-first used an upper bound of Chebyshev. So the new
 :::
 
 ::: solution exr:ands-tau-size
-1. Write $n = \prod p^e$ over the primes that divide $n$, so $e \ge 1$. Then $\frac{\tau(n)}{n^\delta} = \prod \frac{e + 1}{p^{e\delta}}$. If $p^\delta \ge 2$, then $p^{e\delta} \ge 2^e \ge e + 1$, and the factor is at most 1. If $p^\delta < 2$, then $p < 2^{1/\delta}$, so there are fewer than $2^{1/\delta}$ such primes. For them
-$$ p^{e\delta} \ge 2^{e\delta} = e^{e\delta \log 2} \ge e \delta \log 2 , \qquad \frac{e + 1}{p^{e\delta}} \le \frac{e}{p^{e\delta}} + 1 \le \frac{1}{\delta \log 2} + 1 . $$
+1. Write $n = \prod p^k$ over the primes that divide $n$, so $k \ge 1$. Then $\frac{\tau(n)}{n^\delta} = \prod \frac{k + 1}{p^{k\delta}}$. If $p^\delta \ge 2$, then $p^{k\delta} \ge 2^k \ge k + 1$, and the factor is at most 1. If $p^\delta < 2$, then $p < 2^{1/\delta}$, so there are fewer than $2^{1/\delta}$ such primes. For them
+$$ p^{k\delta} \ge 2^{k\delta} = e^{k\delta \log 2} \ge k \delta \log 2 , \qquad \frac{k + 1}{p^{k\delta}} \le \frac{k}{p^{k\delta}} + 1 \le \frac{1}{\delta \log 2} + 1 . $$
 
 2. Let $\varepsilon > 0$, and take $\delta = \frac{(1 + \varepsilon) \log 2}{\log \log n}$ for large $n$. Then $2^{1/\delta} = (\log n)^{1/(1 + \varepsilon)}$. Part 1 gives
 $$ \log \tau(n) \le (1 + \varepsilon) \log 2 \cdot \frac{\log n}{\log \log n} + (\log n)^{1/(1 + \varepsilon)} \log \Big( 1 + \frac{\log \log n}{(1 + \varepsilon) \log^2 2} \Big) . $$

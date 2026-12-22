@@ -17,6 +17,9 @@ The family fails when at least one set misses. By the union bound (@thm:union-bo
 $$ P_\theta\Bigl(\bigcup_{j=1}^k \{\theta_j \notin C_j\}\Bigr) \le \sum_{j=1}^k P_\theta(\theta_j \notin C_j) \le k \cdot \frac\alpha k = \alpha . $$
 :::
 
+::: lean prop:cint-bonferroni
+:::
+
 S22 met this rule as a correction for many tests. The cost is width. For $k = 3$ normal intervals the point $z_{\alpha/2}$ grows from 1.96 to $z_{0.0083} = 2.39$, and for $k = 20$ to $z_{0.00125} = 3.02$. The bound is close to exact when the misses rarely happen together. When the sets are strongly dependent, as in the band below, better families exist.
 
 ## A band for a distribution function

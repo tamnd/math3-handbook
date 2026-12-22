@@ -1,7 +1,7 @@
 ---
 title: Chứng minh
 source: content/N5-complex-analysis/10-riemann-mapping/05-rmt-proof.md
-source_hash: "07f3a21e"
+source_hash: "eaef5949"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Họ $\mathcal{S}_a$ khác rỗng.
 Chọn $b \in \mathbb{C} \setminus U$. Hàm $z - b$ đơn ánh trên $U$ và không có không điểm ở đó. Theo @prop:rmt-square-root nó có một căn bậc hai đơn ánh $h$ trên $U$, và $h(U)$ không giao $-h(U)$. Tập $h(U)$ mở, nên nó chứa một đĩa $D(h(a), \rho)$ với $\rho > 0$. Khi đó $-h(U)$ chứa $D(-h(a), \rho)$, và $h(U)$ tránh đĩa này: $|h(z) + h(a)| \ge \rho$ với mọi $z \in U$. Vậy
 $$ g_0(z) = \frac{\rho}{h(z) + h(a)} $$
 chỉnh hình và đơn ánh trên $U$ với $|g_0| \le 1$. Nó không là hằng, nên $|g_0| < 1$ theo nguyên lý môđun cực đại. Ánh xạ $\varphi_{g_0(a)} \circ g_0$ thuộc $\mathcal{S}_a$, vì $\varphi_{g_0(a)}$ là một tự đẳng cấu của đĩa đưa $g_0(a)$ về $0$ (@prop:conf-phi).
+:::
+
+::: lean prop:rmt-nonempty
 :::
 
 ## Một đạo hàm lớn nhất

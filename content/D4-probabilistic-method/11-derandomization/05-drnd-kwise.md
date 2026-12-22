@@ -10,6 +10,9 @@ A second way to remove randomness is to search all outcomes. A uniform choice of
 Let $k \ge 1$ be an integer. Random variables $X_1, \dots, X_n$ on one probability space are **k-wise independent** if each subfamily of at most $k$ of them is a family of independent random variables, as in @def:independent-random-variables.
 :::
 
+::: lean def:drnd-k-wise
+:::
+
 For $k = 2$ this is pairwise independence, and for $k \ge n$ it is independence of the whole family. Pairwise independence does not give independence (@prop:pairwise-not-mutual).
 
 A proof needs only $k$-wise independence if each mean it uses involves at most $k$ of the variables. For example, with pairwise independent uniform sides each edge is still cut with probability $1/2$, and @eq:drnd-cut-mean-zero holds.

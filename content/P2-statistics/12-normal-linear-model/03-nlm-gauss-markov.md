@@ -24,6 +24,9 @@ $$ \operatorname{Cov}\tilde{\boldsymbol{\beta}} = \sigma^2 CC^{\mathsf T} = \sig
 The matrix $DD^{\mathsf T}$ is positive semidefinite, since $\mathbf{u}^{\mathsf T}DD^{\mathsf T}\mathbf{u} = \lVert D^{\mathsf T}\mathbf{u} \rVert^2 \ge 0$.
 :::
 
+::: lean thm:nlm-gauss-markov
+:::
+
 The two parts say the same thing. Part 2 gives $\mathbf{a}^{\mathsf T}(\operatorname{Cov}\tilde{\boldsymbol{\beta}} - \operatorname{Cov}\hat{\boldsymbol{\beta}})\mathbf{a} \ge 0$, which is part 1 for the estimator $\mathbf{a}^{\mathsf T}C\mathbf{Y}$. Conversely, part 1 for every $\mathbf{a}$ gives part 2, by @def:positive-semidefinite. The matrix form has more uses. It says that the trace of $\operatorname{Cov}\tilde{\boldsymbol{\beta}}$, the sum of the variances of the coordinates, is at least that of least squares. It also says that every ellipsoid of the form $\{\mathbf{b} : \mathbf{b}^{\mathsf T}\Sigma^{-1}\mathbf{b} \le k\}$ for $\hat{\boldsymbol{\beta}}$ lies inside the one for $\tilde{\boldsymbol{\beta}}$ (@exr:nlm-ellipsoid-order).
 
 The vector $\mathbf{c}_*$ is the shortest solution of $X^{\mathsf T}\mathbf{c} = \mathbf{a}$. The solutions form a translate of the [[orthogonal-complement|orthogonal complement]] of the [[column-space|column space]] of $X$, and the shortest one is the only solution in the column space. This is the picture of @ex:nlm-weighted-means in every dimension.
