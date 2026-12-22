@@ -718,6 +718,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: D5/03-hamming-golay
+        meaning: the 6 x 6 matrix of signs in the generator matrix [I | S] of the extended ternary Golay code
       - scope: C3/13-preconditioning
         meaning: 'the Schur complement $B A^{-1} B^{\mathsf T}$'
       - scope: C3/03-lu-cholesky
@@ -3256,6 +3258,8 @@ symbols:
     meaning: the number of lattice points on the boundary of a lattice polygon
     volume: D11
     local:
+      - scope: D5/03-hamming-golay
+        meaning: the 12 x 12 bordered circulant in the generator matrix [I | B] of the extended Golay code
       - scope: C3/05-singular-value-decomposition
         meaning: the upper bidiagonal matrix of the Golub-Kahan reduction
       - scope: C5/03-pca
@@ -8542,6 +8546,31 @@ symbols:
   - latex: '[n, k, d]_q'
     meaning: a linear code of length n, dimension k and minimum distance d over the field with q elements
     concept: linear-code
+    volume: D5
+  # D5 Coding Theory, Chapter 3
+  - latex: '\operatorname{Ham}(r, q)'
+    meaning: the Hamming code of redundancy r over the field with q elements
+    concept: hamming-code
+    volume: D5
+  - latex: '\widehat{C}'
+    meaning: the extended code of a linear code C, with one more letter that makes the sum of the letters 0
+    concept: extended-code
+    volume: D5
+  - latex: '\mathcal{G}_{24}'
+    meaning: the extended binary Golay code, of length 24
+    concept: golay-code
+    volume: D5
+  - latex: '\mathcal{G}_{23}'
+    meaning: the binary Golay code, of length 23
+    concept: golay-code
+    volume: D5
+  - latex: '\mathcal{G}_{12}'
+    meaning: the extended ternary Golay code, of length 12
+    concept: ternary-golay-code
+    volume: D5
+  - latex: '\mathcal{G}_{11}'
+    meaning: the ternary Golay code, of length 11
+    concept: ternary-golay-code
     volume: D5
   # A9 Lie Algebras, Chapter 5
   - latex: 'x_s'
