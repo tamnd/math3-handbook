@@ -129,7 +129,7 @@ Cho $X \subseteq \mathbb{P}^3$ là một mặt trơn có mọi thành phần đ�
 :::
 
 ::: solution exr:tspc-one-equation
-Cho $A = \mathcal{O}_{\mathbb{A}^n,p}$, với iđêan cực đại $\mathfrak{m}$, và đặt $I = I(X)A$. Khi đó $\mathcal{O}_{X,p} = A/I$, và $A$ là một vành địa phương chính quy có số chiều $n$ (A7, @prop:rlr-polynomial-local). Với một đa thức $f$ có $f(p) = 0$ ta có $f \in \mathfrak{m}^2$ khi và chỉ khi $d_pf = 0$, theo @thm:tspc-cotangent cho $\mathbb{A}^n$.
+Cho $A = \mathcal{O}_{\mathbb{A}^n,p}$, với iđêan tối đại $\mathfrak{m}$, và đặt $I = I(X)A$. Khi đó $\mathcal{O}_{X,p} = A/I$, và $A$ là một vành địa phương chính quy có số chiều $n$ (A7, @prop:rlr-polynomial-local). Với một đa thức $f$ có $f(p) = 0$ ta có $f \in \mathfrak{m}^2$ khi và chỉ khi $d_pf = 0$, theo @thm:tspc-cotangent cho $\mathbb{A}^n$.
 
 *Từ 2 suy ra 1.* Ta có $\mathcal{O}_{X,p} = A/(f)$ với $f \notin \mathfrak{m}^2$. Theo A7, @cor:rlr-hypersurface, vành này chính quy. Số chiều của nó là $n - 1$, vì $A$ là một miền nguyên và $f \ne 0$. Vậy $p$ là trơn và $\dim_p X = n - 1$.
 
@@ -143,13 +143,13 @@ Cho $A = \mathcal{O}_{\mathbb{A}^n,p}$, với iđêan cực đại $\mathfrak{m}
 :::
 
 ::: solution exr:tspc-finite-iso
-Phát biểu có tính địa phương trên $Y$. Vậy cho $Y$ là afin, $A = k[Y]$ và $B = k[X]$, một đại số hữu hạn trên $A$. Vì $\varphi$ là toàn ánh, $\varphi^* : A \to B$ là đơn ánh, và ta xem $A$ là một vành con của $B$. Ta chứng tỏ $A = B$. Cho $q \in Y$ với iđêan cực đại $\mathfrak{n} \subseteq A$, và cho $p$ là điểm nằm trên $q$.
+Phát biểu có tính địa phương trên $Y$. Vậy cho $Y$ là afin, $A = k[Y]$ và $B = k[X]$, một đại số hữu hạn trên $A$. Vì $\varphi$ là toàn ánh, $\varphi^* : A \to B$ là đơn ánh, và ta xem $A$ là một vành con của $B$. Ta chứng tỏ $A = B$. Cho $q \in Y$ với iđêan tối đại $\mathfrak{n} \subseteq A$, và cho $p$ là điểm nằm trên $q$.
 
-*Địa phương hóa của $B$.* Cho $B_{\mathfrak{n}}$ là vành $B$ với các mẫu số trong $A \setminus \mathfrak{n}$. Đó là một đại số hữu hạn trên vành địa phương $A_{\mathfrak{n}} = \mathcal{O}_{Y,q}$. Vậy mỗi iđêan cực đại của nó cắt $A_{\mathfrak{n}}$ theo iđêan cực đại (A7, @prop:intx-field). Các iđêan này ứng với các điểm của $X$ nằm trên $q$, và chỉ có $p$. Vậy $B_{\mathfrak{n}}$ là địa phương, và nó là $\mathcal{O}_{X,p}$.
+*Địa phương hóa của $B$.* Cho $B_{\mathfrak{n}}$ là vành $B$ với các mẫu số trong $A \setminus \mathfrak{n}$. Đó là một đại số hữu hạn trên vành địa phương $A_{\mathfrak{n}} = \mathcal{O}_{Y,q}$. Vậy mỗi iđêan tối đại của nó cắt $A_{\mathfrak{n}}$ theo iđêan tối đại (A7, @prop:intx-field). Các iđêan này ứng với các điểm của $X$ nằm trên $q$, và chỉ có $p$. Vậy $B_{\mathfrak{n}}$ là địa phương, và nó là $\mathcal{O}_{X,p}$.
 
 *Nakayama hai lần.* Vì $d_p\varphi$ là đơn ánh, ánh xạ đối ngẫu $\mathfrak{m}_q/\mathfrak{m}_q^2 \to \mathfrak{m}_p/\mathfrak{m}_p^2$ là toàn ánh. Vậy $\mathfrak{m}_p = \mathfrak{m}_q\mathcal{O}_{X,p} + \mathfrak{m}_p^2$. Theo bổ đề Nakayama (A6, @thm:jrad-nakayama) cho $\mathcal{O}_{X,p}$-môđun $\mathfrak{m}_p$ ta được $\mathfrak{m}_p = \mathfrak{m}_q\mathcal{O}_{X,p}$. Vì $\mathcal{O}_{X,p} = k + \mathfrak{m}_p$, điều này cho $\mathcal{O}_{X,p} = \mathcal{O}_{Y,q} + \mathfrak{m}_q\mathcal{O}_{X,p}$. Bây giờ $\mathcal{O}_{X,p}$ là một môđun hữu hạn sinh trên $\mathcal{O}_{Y,q}$. Dùng bổ đề Nakayama lần thứ hai ta được $\mathcal{O}_{X,p} = \mathcal{O}_{Y,q}$.
 
-Vậy phép nhúng $A \to B$ trở thành toàn ánh sau khi địa phương hóa tại mỗi iđêan cực đại của $A$. Theo A7, @prop:lclz-exact-local, nó là toàn ánh. Do đó $A = B$, và $\varphi$ là một đẳng cấu trên $Y$.
+Vậy phép nhúng $A \to B$ trở thành toàn ánh sau khi địa phương hóa tại mỗi iđêan tối đại của $A$. Theo A7, @prop:lclz-exact-local, nó là toàn ánh. Do đó $A = B$, và $\varphi$ là một đẳng cấu trên $Y$.
 
 Ánh xạ lên đường cong có điểm lùi là song ánh và hữu hạn, nhưng vi phân của nó tại $t = 0$ là $0$.
 :::

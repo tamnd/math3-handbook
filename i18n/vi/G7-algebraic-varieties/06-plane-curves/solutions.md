@@ -30,7 +30,7 @@ reviewed_by: ""
 ::: answer chk:pcrv-order
 1. Tiếp tuyến là $y = 0$ và $x$ là một phần tử đơn trị hóa. Trên parabol $y = x^2$, vậy $y$ có cấp $2$. Hàm $y - x = x(x - 1)$ có cấp $1$, và $y^3 - x^5 = x^5(x - 1)$ có cấp $5$.
 2. Cho $L$ là đường thẳng đi qua hai điểm bội ba. Vì $3 + 3 > 4$, $L$ là một thành phần theo phần thứ ba của @prop:pcrv-lines.
-3. Ở đây $f = y^2 - x^3$ nằm trong $\mathfrak{n}^2$, vậy lớp của nó trong $\mathfrak{n}/\mathfrak{n}^2$ là $0$. Iđêan cực đại của $R/(f)$ vẫn cần hai phần tử sinh, và $R/(f)$ không chính quy.
+3. Ở đây $f = y^2 - x^3$ nằm trong $\mathfrak{n}^2$, vậy lớp của nó trong $\mathfrak{n}/\mathfrak{n}^2$ là $0$. Iđêan tối đại của $R/(f)$ vẫn cần hai phần tử sinh, và $R/(f)$ không chính quy.
 :::
 
 ::: answer chk:pcrv-double
