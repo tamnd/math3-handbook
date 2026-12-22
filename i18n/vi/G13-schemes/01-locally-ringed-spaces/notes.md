@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Leray đưa ra các bó vào năm 1946, trong những bài báo ngắn về đồng điều của một ánh xạ liên tục [@leray1946]. Các bó của ông cho một môđun với mỗi tập đóng của một không gian. Trong một bài nói năm 1951, Cartan định nghĩa một bó bằng các thớ của nó. Đó là một không gian cùng với một phép chiếu xuống đáy, và phép chiếu này trên từng mảnh nhỏ là một phép đồng phôi. Ông cho rằng dạng này của định nghĩa là của Lazard [@cartan1951].
+Leray đưa ra các bó vào năm 1946, trong những bài báo ngắn về đồng điều của một ánh xạ liên tục [@leray1946]. Các bó của ông gán một môđun cho mỗi tập đóng của một không gian. Trong một bài báo cáo năm 1951, Cartan định nghĩa một bó bằng các thớ của nó. Đó là một không gian cùng với một phép chiếu xuống đáy, và phép chiếu này là một phép đồng phôi địa phương. Ông cho rằng dạng này của định nghĩa là của Lazard [@cartan1951].
 
-Serre đưa các bó vào hình học đại số vào năm 1955 [@serre1955]. Trong bài báo của ông, một đa tạp đại số là một không gian với một bó các hàm có giá trị trong một trường đóng đại số, được dán từ các mảnh afin. Grothendieck giữ lại không gian và bó, và bỏ đi điều kiện rằng các lát cắt là các hàm có giá trị trong một trường [@grothendieck1960]. Chương mở đầu của cuốn sách của ông có các bó trên một cơ sở, phép dán các bó và các không gian vành.
+Serre đưa các bó vào hình học đại số vào năm 1955 [@serre1955]. Trong bài báo của ông, một đa tạp đại số là một không gian với một bó các hàm có giá trị trong một trường đóng đại số, được dán từ các mảnh afin. Grothendieck giữ lại không gian và bó, và bỏ đi điều kiện rằng các lát cắt là các hàm có giá trị trong cùng một trường [@grothendieck1960]. Chương mở đầu của cuốn sách của ông có các bó trên một cơ sở, phép dán các bó và các không gian vành.
 
 Gelfand và Kolmogorov chứng minh vào năm 1939 rằng một không gian compact Hausdorff được xác định bởi vành các hàm liên tục của nó [@gelfandkolmogorov1939]. Bạn chứng minh điều này trong @exr:lrs-gelfand, ở đó các điểm trở lại dưới dạng các iđêan tối đại.
 

@@ -14,7 +14,7 @@ Parabol $y = x^2$ với các đường thẳng $y = 0$ và $y = 1$, trên một 
 
 Vậy ta muốn có một không gian với một điểm mà vành các hàm là $k[x]/(x^2)$. Hàm $x$ trên đó có giá trị $0$ tại điểm duy nhất, thế nhưng nó không phải là hàm $0$. Một không gian với các hàm là gì, khi một hàm không được xác định bởi các giá trị của nó?
 
-Chương này trả lời qua hai bước. Một bó vành cho một vành với mỗi tập mở, và ta học cách dựng các bó như vậy từ những mảnh nhỏ. Sau đó một điều kiện trả lại các giá trị: mỗi thớ của bó phải có đúng một iđêan tối đại. Kết quả là một không gian vành địa phương, và các lược đồ của Chương 3 thuộc loại này.
+Chương này trả lời qua hai bước. Một bó vành gán một vành cho mỗi tập mở, và ta học cách dựng các bó như vậy từ những mảnh nhỏ. Sau đó, một điều kiện trả lại cho ta các giá trị: mỗi thớ của bó phải có đúng một iđêan tối đại. Kết quả là một không gian vành địa phương, và các lược đồ của Chương 3 thuộc loại này.
 
 ## Mục tiêu
 
@@ -22,7 +22,7 @@ Sau chương này, bạn có thể:
 
 - dựng một bó từ các giá trị của nó trên một cơ sở của các tập mở, và dán các bó dọc theo một phủ mở;
 - tìm các thớ và các giá, và nói rõ ảnh trực tiếp và ảnh ngược làm gì với một dãy khớp;
-- phân biệt một cấu xạ các không gian vành địa phương với các cấu xạ khác giữa các không gian vành, và dán các không gian như vậy;
+- phân biệt một cấu xạ giữa các không gian vành địa phương với các cấu xạ khác giữa các không gian vành, và dán các không gian như vậy;
 - dùng giá trị của một hàm, tập mở $X_f$ và các hàm lũy đẳng;
 - tính các lát cắt của một bó trên một không gian hữu hạn dưới dạng hạt nhân của một ma trận.
 

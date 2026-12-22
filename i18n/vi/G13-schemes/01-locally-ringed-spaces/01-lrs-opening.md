@@ -10,16 +10,16 @@ reviewed_by: ""
 
 Cho $k$ là một trường và $c \in k$. Parabol $y = x^2$ có vành các hàm $k[x, y]/(y - x^2) \cong k[x]$, vì ta có thể viết $x^2$ thay cho $y$. Các điểm nằm trên đường thẳng $y = c$ thỏa mãn cả hai phương trình, nên vành tự nhiên cho chúng là
 $$ k[x, y]/(y - x^2, \ y - c) \cong k[x]/(x^2 - c) . $$ {#eq:lrs-parabola}
-Phép chia cho $x^2 - c$ để lại một số dư $a + bx$. Vậy các lớp của $1$ và $x$ là một cơ sở, và số chiều là $2$ với mọi $k$ và mọi $c$.
+Phép chia cho $x^2 - c$ để lại phần dư $a + bx$. Vậy các lớp của $1$ và $x$ là một cơ sở, và số chiều là $2$ với mọi $k$ và mọi $c$.
 
 ::: example ex:lrs-parabola (Bốn phép giao với một parabol)
-1. *Đường thẳng $y = 1$, với $1 + 1 \ne 0$ trong $k$.* Ở đây $x^2 - 1 = (x - 1)(x + 1)$ với hai nhân tử khác nhau. Theo định lý phần dư Trung Hoa (@thm:rcrt-crt), $p \mapsto (p(1), p(-1))$ cho một đẳng cấu đến $k \times k$. Có hai điểm, và một hàm là một cặp giá trị.
+1. *Đường thẳng $y = 1$, với $1 + 1 \ne 0$ trong $k$.* Ở đây $x^2 - 1 = (x - 1)(x + 1)$ với hai nhân tử khác nhau. Theo định lý phần dư Trung Hoa (@thm:rcrt-crt), ánh xạ $p \mapsto (p(1), p(-1))$ cho một đẳng cấu đến $k \times k$. Có hai điểm, và một hàm là một cặp giá trị.
 2. *Đường thẳng $y = 0$.* Vành là $k[x]/(x^2)$. Ta viết $\varepsilon$ cho lớp của $x$. Khi đó $\varepsilon \ne 0$ và $\varepsilon^2 = 0$. Có một điểm.
-3. *Đường thẳng $y = 1$, với $1 + 1 = 0$ trong $k$.* Bây giờ $x^2 - 1 = (x - 1)^2$, và với $u = x - 1$ vành là $k[u]/(u^2)$. Đường thẳng này là tiếp tuyến của parabol, và quả thật đạo hàm $2x$ bằng $0$ tại mọi điểm.
+3. *Đường thẳng $y = 1$, với $1 + 1 = 0$ trong $k$.* Bây giờ $x^2 - 1 = (x - 1)^2$, và với $u = x - 1$, vành là $k[u]/(u^2)$. Đường thẳng này là tiếp tuyến của parabol, và quả thật đạo hàm $2x$ bằng $0$ tại mọi điểm.
 4. *Đường thẳng $y = -1$ trên $k = \mathbb{R}$.* Vành là $\mathbb{R}[x]/(x^2 + 1) \cong \mathbb{C}$. Hình vẽ cho thấy một đường thẳng không cắt parabol. Nhưng vành này khác $0$, và số chiều của nó vẫn là $2$.
 :::
 
-G7 chỉ giữ lại tập các không điểm, và ở đó $k$ là đóng đại số. Nó thấy hai điểm trong trường hợp thứ nhất và một điểm trong các trường hợp thứ hai và thứ ba, còn trường hợp thứ tư thì nó không biết đến. Vành giữ được số $2$ trong mọi trường hợp.
+G7 chỉ giữ lại tập các không điểm, và ở đó $k$ đóng đại số. Nó thấy hai điểm trong trường hợp thứ nhất và một điểm trong các trường hợp thứ hai và thứ ba, còn trường hợp thứ tư thì nó không biết đến. Vành giữ được số $2$ trong mọi trường hợp.
 
 ## Một hàm có giá trị không ở khắp nơi
 

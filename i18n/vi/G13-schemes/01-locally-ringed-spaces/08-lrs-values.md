@@ -8,15 +8,15 @@ reviewed_by: ""
 
 ## Nơi một hàm khả nghịch
 
-Trong mục này, $f$ và $g$ là các hàm trên một không gian vành địa phương $X$, và $\varphi$ là một cấu xạ của các không gian. Các trường $\kappa(x)$ có thể khác nhau từ điểm này sang điểm khác, nên $f$ không phải là một ánh xạ đến một trường. Nhưng câu hỏi liệu $f(x) = 0$ hay không thì có nghĩa tại mọi điểm.
+Trong mục này, $f$ và $g$ là các hàm trên một không gian vành địa phương $X$, và $\varphi$ là một cấu xạ giữa các không gian. Các trường $\kappa(x)$ có thể khác nhau từ điểm này sang điểm khác, nên $f$ không phải là một ánh xạ đến cùng một trường. Nhưng câu hỏi liệu $f(x) = 0$ hay không thì có nghĩa tại mọi điểm.
 
 ::: proposition prop:lrs-invertible (Tập mà trên đó một hàm khả nghịch)
 Cho $X$ là một không gian vành địa phương và $f \in \Gamma(X, \mathcal{O}_X)$. Đặt $X_f = \{ x \in X : f(x) \ne 0 \}$.
 
 1. Ta có $x \in X_f$ khi và chỉ khi mầm $f_x$ là phần tử khả nghịch của $\mathcal{O}_{X,x}$.
-2. Tập $X_f$ là mở, và $f|_{X_f}$ là phần tử khả nghịch của $\mathcal{O}_X(X_f)$. Một tập mở $U$ chứa trong $X_f$ khi và chỉ khi $f|_U$ là phần tử khả nghịch của $\mathcal{O}_X(U)$.
+2. Tập $X_f$ là mở, và $f|_{X_f}$ là phần tử khả nghịch của $\mathcal{O}_X(X_f)$. Một tập mở $U$ nằm trong $X_f$ khi và chỉ khi $f|_U$ là phần tử khả nghịch của $\mathcal{O}_X(U)$.
 3. Ta có $X_{fg} = X_f \cap X_g$ với $f, g \in \Gamma(X, \mathcal{O}_X)$.
-4. Với một cấu xạ $\varphi : Y \to X$ của các không gian vành địa phương, $\varphi^{-1}(X_f) = Y_{\varphi^\flat(f)}$.
+4. Với một cấu xạ $\varphi : Y \to X$ giữa các không gian vành địa phương, $\varphi^{-1}(X_f) = Y_{\varphi^\flat(f)}$.
 :::
 
 ::: proof
@@ -42,7 +42,7 @@ Trái: một hàm liên tục $f$ trên một đường thẳng với ba không 
 
 ## Các phần tử lũy đẳng và không gian liên thông
 
-Tập hữu hạn có hai điểm có vành $k \times k$ với [[idempotent-element|phần tử lũy đẳng]] $e = (1, 0)$, tức là $e^2 = e$. Nó bằng $1$ trên một mảnh mở và bằng $0$ trên mảnh kia. Trên một không gian vành địa phương, mọi phần tử lũy đẳng có dạng này.
+Tập hữu hạn có hai điểm có vành $k \times k$ với [[idempotent-element|phần tử lũy đẳng]] $e = (1, 0)$, tức là $e^2 = e$. Nó bằng $1$ trên một mảnh mở và bằng $0$ trên mảnh kia. Trên một không gian vành địa phương, mọi phần tử lũy đẳng đều có dạng này.
 
 ::: proposition prop:lrs-idempotents (Các phần tử lũy đẳng là các tập vừa mở vừa đóng)
 Cho $X$ là một không gian vành địa phương. Ánh xạ $e \mapsto X_e$ là một song ánh từ các phần tử lũy đẳng của $\Gamma(X, \mathcal{O}_X)$ đến các tập con vừa mở vừa đóng của $X$. Ánh xạ ngược gửi $U$ đến hàm bằng $1$ trên $U$ và bằng $0$ trên $X \setminus U$.
@@ -68,7 +68,7 @@ Ta xét các vành của @ex:lrs-parabola.
 3. Vành $\mathbb{R}[x]/(x^2 + 1) \cong \mathbb{C}$ là một trường, nên nó là vành của một điểm, với $\kappa(x) = \mathbb{C}$. Một trường có hai phần tử lũy đẳng $0$ và $1$.
 :::
 
-Các vành địa phương là cần thiết trong @prop:lrs-idempotents: không gian vành có một điểm và vành $k \times k$ là liên thông, và vành của nó có bốn phần tử lũy đẳng.
+Điều kiện các thớ là vành địa phương là cần thiết trong @prop:lrs-idempotents: không gian vành có một điểm và vành $k \times k$ là liên thông, và vành của nó có bốn phần tử lũy đẳng.
 
 ::: check chk:lrs-values
 1. Trên $X = \{s, \eta\}$ với $R = \mathbb{Z}_{(5)}$ và $K = \mathbb{Q}$, tìm các giá trị của $f = 7/4$ và $g = 10$ tại cả hai điểm, và các tập $X_f$ và $X_g$.

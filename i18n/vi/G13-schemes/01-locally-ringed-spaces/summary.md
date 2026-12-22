@@ -7,11 +7,11 @@ reviewed_by: ""
 ---
 
 - Một đường thẳng cắt parabol $y = x^2$ theo một vành có số chiều $2$ trên $k$. Một tiếp tuyến cho $k[x]/(x^2)$, ở đó một hàm khác $0$ có thể chỉ có giá trị $0$ (@ex:lrs-parabola, @pit:lrs-values).
-- Một bó trên một cơ sở đóng đối với các giao hữu hạn mở rộng thành một bó, với cùng các thớ. Các cấu xạ cũng mở rộng được (@thm:lrs-basis).
+- Một bó trên một cơ sở đóng đối với các giao hữu hạn mở rộng thành đúng một bó, có cùng các thớ. Các cấu xạ cũng mở rộng được (@thm:lrs-basis).
 - Các bó trên các tập của một phủ mở dán được với nhau khi các đẳng cấu trên các phần giao thỏa mãn điều kiện đối chu trình (@thm:lrs-glue-sheaves). Hai bó đẳng cấu với nhau trên mỗi tập của một phủ không nhất thiết đẳng cấu với nhau (@ex:lrs-twisted).
 - Giá của một lát cắt là một tập đóng (@prop:lrs-support).
 - Thớ của $f^{-1}\mathcal{G}$ tại $x$ là $\mathcal{G}_{f(x)}$, nên $f^{-1}$ là khớp. Ảnh trực tiếp $f_\ast$ là khớp trái, và nó là khớp đối với phép bao hàm của một tập con đóng (@prop:lrs-exact).
-- Một không gian vành địa phương là một không gian với một bó vành mà các thớ là các vành địa phương. Kéo lùi qua một cấu xạ của một hàm có giá trị $0$ tại $f(x)$ là một hàm có giá trị $0$ tại $x$ (@prop:lrs-vanish).
+- Một không gian vành địa phương là một không gian với một bó vành mà các thớ đều là vành địa phương. Kéo lùi qua một cấu xạ của một hàm có giá trị $0$ tại $f(x)$ là một hàm có giá trị $0$ tại $x$ (@prop:lrs-vanish).
 - Các không gian vành địa phương và các cấu xạ của chúng dán được dọc theo các tập mở (@thm:lrs-glue-spaces, @prop:lrs-glue-morphisms).
 - Tập $X_f$ là tập mở lớn nhất mà trên đó $f$ có nghịch đảo (@prop:lrs-invertible).
 - Các phần tử lũy đẳng của $\Gamma(X, \mathcal{O}_X)$ ứng với các tập con vừa mở vừa đóng của $X$ (@prop:lrs-idempotents).

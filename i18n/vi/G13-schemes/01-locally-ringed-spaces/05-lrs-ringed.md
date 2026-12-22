@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: definition def:lrs-ringed (Không gian vành)
 Một **không gian vành** là một cặp $(X, \mathcal{O}_X)$ gồm một không gian tôpô $X$ và một bó vành $\mathcal{O}_X$ trên $X$. Bó $\mathcal{O}_X$ là **bó cấu trúc** của $X$. Các lát cắt của nó trên $U$ được gọi là các *hàm* trên $U$, và thớ của nó tại $x$ được viết là $\mathcal{O}_{X,x}$.
 
-Một *cấu xạ của các không gian vành* $(X, \mathcal{O}_X) \to (Y, \mathcal{O}_Y)$ là một cặp $(f, f^\flat)$ gồm một ánh xạ liên tục $f : X \to Y$ và một cấu xạ của các bó vành trên $Y$
+Một *cấu xạ giữa các không gian vành* $(X, \mathcal{O}_X) \to (Y, \mathcal{O}_Y)$ là một cặp $(f, f^\flat)$ gồm một ánh xạ liên tục $f : X \to Y$ và một cấu xạ giữa các bó vành trên $Y$
 $$ f^\flat : \mathcal{O}_Y \to f_\ast\mathcal{O}_X . $$
 :::
 
@@ -20,7 +20,7 @@ Vậy với mỗi tập mở $V \subseteq Y$ có một đồng cấu vành $f^\f
 Theo @eq:lrs-stalk-map, cấu xạ $f^\flat$ cho một đồng cấu vành trên các thớ với mỗi $x \in X$,
 $$ f^\flat_x : \mathcal{O}_{Y,f(x)} \to \mathcal{O}_{X,x} , \qquad h_{f(x)} \mapsto f^\flat(h)_x . $$ {#eq:lrs-stalk-ring}
 
-Hợp thành của $f : X \to Y$ và $g : Y \to Z$ có ánh xạ $g \circ f$ và các đồng cấu $\mathcal{O}_Z(V) \to \mathcal{O}_Y(g^{-1}(V)) \to \mathcal{O}_X(f^{-1}(g^{-1}(V)))$. Trên các thớ, đó là $(g \circ f)^\flat_x = f^\flat_x \circ g^\flat_{f(x)}$. Vậy các không gian vành lập thành một phạm trù. Một cấu xạ là đẳng cấu khi và chỉ khi $f$ là một phép đồng phôi và $f^\flat$ là một đẳng cấu của các bó. Ta thường viết $X$ thay cho $(X, \mathcal{O}_X)$ và $f$ thay cho $(f, f^\flat)$.
+Hợp thành của $f : X \to Y$ và $g : Y \to Z$ gồm ánh xạ $g \circ f$ và các đồng cấu $\mathcal{O}_Z(V) \to \mathcal{O}_Y(g^{-1}(V)) \to \mathcal{O}_X(f^{-1}(g^{-1}(V)))$. Trên các thớ, đó là $(g \circ f)^\flat_x = f^\flat_x \circ g^\flat_{f(x)}$. Vậy các không gian vành lập thành một phạm trù. Một cấu xạ là đẳng cấu khi và chỉ khi $f$ là một phép đồng phôi và $f^\flat$ là một đẳng cấu giữa các bó. Ta thường viết $X$ thay cho $(X, \mathcal{O}_X)$ và $f$ thay cho $(f, f^\flat)$.
 
 ## Ví dụ
 
@@ -40,7 +40,7 @@ Cho $P = (\{\ast\}, A)$ và cho $Y$ là một không gian vành. Một cấu x�
 
 ## Không gian với các hàm
 
-Trong một không gian với các hàm $X$ trên $k$, một mầm $h_x$ có giá trị $h(x) \in k$, và điều này cho một đồng cấu vành $\mathcal{O}_{X,x} \to k$. Nó là toàn ánh, nhờ có các hằng. Nếu $h(x) \ne 0$ thì theo điều kiện thứ ba của @def:vspc-space, $1/h$ là một hàm chính quy trên tập mở $D(h)$ quanh $x$, nên $h_x$ khả nghịch. Nếu $h(x) = 0$ thì $h_x$ không khả nghịch, vì $h_x g_x = 1$ sẽ cho $0 \cdot g(x) = 1$. Vậy các mầm có giá trị $0$ chính là các phần tử không khả nghịch.
+Trong một không gian với các hàm $X$ trên $k$, một mầm $h_x$ có giá trị $h(x) \in k$, và điều này cho một đồng cấu vành $\mathcal{O}_{X,x} \to k$. Nó là toàn ánh, nhờ có các hàm hằng. Nếu $h(x) \ne 0$ thì theo điều kiện thứ ba của @def:vspc-space, $1/h$ là một hàm chính quy trên tập mở $D(h)$ quanh $x$, nên $h_x$ khả nghịch. Nếu $h(x) = 0$ thì $h_x$ không khả nghịch, vì $h_x g_x = 1$ sẽ cho $0 \cdot g(x) = 1$. Vậy các mầm có giá trị $0$ chính là các phần tử không khả nghịch.
 
 Trong G7, một cấu xạ là một ánh xạ có một tính chất: các hợp thành $h \circ \varphi$ là chính quy. Với các không gian vành, đồng cấu $f^\flat$ là một dữ liệu thêm vào. Hai khái niệm này trùng nhau nếu $f^\flat$ là tuyến tính trên $k$.
 
@@ -51,14 +51,14 @@ Cho $k$ là một trường đóng đại số, và cho $X$ và $Y$ là các kh�
 2. Quy tắc $\varphi \mapsto (\varphi, \varphi^*)$, với $\varphi^*(h) = h \circ \varphi$, là một song ánh. Nó đi từ các cấu xạ $X \to Y$ của các không gian với các hàm đến các cấu xạ $(f, f^\flat) : X \to Y$ của các không gian vành mà mọi đồng cấu $f^\flat_V$ là $k$-tuyến tính.
 :::
 
-Chứng minh là @exr:lrs-functions.
+Phần chứng minh là @exr:lrs-functions.
 
 ::: remark rem:lrs-linear (Vì sao cần tính tuyến tính)
-Phép liên hợp phức là một tự đẳng cấu của trường $\mathbb{C}$. Cùng với ánh xạ đồng nhất, nó là một cấu xạ của các không gian vành từ điểm $(\{\ast\}, \mathbb{C})$ đến chính điểm đó. Nó không có dạng $(\varphi, \varphi^*)$, và nó không là $\mathbb{C}$-tuyến tính. Trong Chương 4, trường $k$ là một cơ sở, và tính tuyến tính trở thành điều kiện rằng cấu xạ tôn trọng cơ sở đó.
+Phép liên hợp phức là một tự đẳng cấu của trường $\mathbb{C}$. Cùng với ánh xạ đồng nhất, nó là một cấu xạ giữa các không gian vành từ điểm $(\{\ast\}, \mathbb{C})$ đến chính điểm đó. Nó không có dạng $(\varphi, \varphi^*)$, và nó không phải là $\mathbb{C}$-tuyến tính. Trong Chương 4, trường $k$ là một cơ sở, và tính tuyến tính trở thành điều kiện rằng cấu xạ tôn trọng cơ sở đó.
 :::
 
 ::: check chk:lrs-ringed
 1. Các cấu xạ từ $(\{\ast\}, \mathbb{Z})$ đến $(\{\ast\}, \mathbb{Q})$ là gì, và các cấu xạ theo chiều kia là gì?
 2. Cho $X$ là một tập hữu hạn với tôpô rời rạc và $\mathcal{O}_X = \underline{k}$. Vành $\mathcal{O}_{X,x}$ là gì?
-3. Hãy cho hai cấu xạ khác nhau của các không gian vành có cùng ánh xạ liên tục.
+3. Hãy nêu hai cấu xạ khác nhau giữa các không gian vành có cùng ánh xạ liên tục.
 :::

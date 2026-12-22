@@ -10,12 +10,12 @@ reviewed_by: ""
 
 Với một tập mở $U \subseteq X$, thu hẹp $\mathcal{F}|_U$ là bó trên $U$ có cùng các lát cắt, $\mathcal{F}|_U(W) = \mathcal{F}(W)$ với $W \subseteq U$ (@ex:shv-images).
 
-::: lemma lem:lrs-glue-maps (Các cấu xạ của các bó dán được với nhau)
-Cho $X = \bigcup_i U_i$ là một phủ mở, và cho $\mathcal{F}$ và $\mathcal{G}$ là các bó trên $X$. Cho $\varphi_i : \mathcal{F}|_{U_i} \to \mathcal{G}|_{U_i}$ là các cấu xạ trùng nhau trên mọi $U_i \cap U_j$. Khi đó có đúng một cấu xạ $\varphi : \mathcal{F} \to \mathcal{G}$ với $\varphi|_{U_i} = \varphi_i$ với mọi $i$. Nếu mọi $\varphi_i$ là đẳng cấu thì $\varphi$ cũng là đẳng cấu.
+::: lemma lem:lrs-glue-maps (Các cấu xạ giữa các bó dán được với nhau)
+Cho $X = \bigcup_i U_i$ là một phủ mở, và cho $\mathcal{F}$ và $\mathcal{G}$ là các bó trên $X$. Cho $\varphi_i : \mathcal{F}|_{U_i} \to \mathcal{G}|_{U_i}$ là các cấu xạ trùng nhau trên mọi $U_i \cap U_j$. Khi đó có đúng một cấu xạ $\varphi : \mathcal{F} \to \mathcal{G}$ sao cho $\varphi|_{U_i} = \varphi_i$ với mọi $i$. Nếu mọi $\varphi_i$ là đẳng cấu thì $\varphi$ cũng là đẳng cấu.
 :::
 
 ::: proof
-Cho $s \in \mathcal{F}(W)$. Các lát cắt $\varphi_i(s|_{W \cap U_i})$ trùng nhau trên các phần giao. Vậy có đúng một lát cắt $\varphi_W(s) \in \mathcal{G}(W)$ thu hẹp thành tất cả chúng, và không có cách chọn nào khác. Các lát cắt có các thu hẹp bằng nhau trên một phủ thì bằng nhau, nên các ánh xạ $\varphi_W$ giao hoán với các phép thu hẹp. Với nhóm và vành, chúng là các đồng cấu. Nếu các $\varphi_i$ là các đẳng cấu thì các nghịch đảo của chúng dán thành một nghịch đảo của $\varphi$.
+Cho $s \in \mathcal{F}(W)$. Các lát cắt $\varphi_i(s|_{W \cap U_i})$ trùng nhau trên các phần giao. Vậy có đúng một lát cắt $\varphi_W(s) \in \mathcal{G}(W)$ thu hẹp thành tất cả chúng, và không có cách chọn nào khác. Các lát cắt có các thu hẹp bằng nhau lên các tập của một phủ thì bằng nhau, nên các ánh xạ $\varphi_W$ giao hoán với các phép thu hẹp. Với nhóm và vành, chúng là các đồng cấu. Nếu các $\varphi_i$ là các đẳng cấu thì các nghịch đảo của chúng dán thành một nghịch đảo của $\varphi$.
 :::
 
 ## Dữ liệu dán
@@ -28,7 +28,7 @@ $$ \varphi_{il} = \varphi_{jl} \circ \varphi_{ij} \quad \text{trên } U_{ijl} $$
 với mọi $i, j, l \in I$, kể cả khi một số chỉ số bằng nhau. Đây là *điều kiện đối chu trình* (@fig:lrs-cocycle).
 :::
 
-Với $i = j = l$, điều kiện trở thành $\varphi_{ii} = \varphi_{ii} \circ \varphi_{ii}$. Vì $\varphi_{ii}$ là một đẳng cấu nên nó là cấu xạ đồng nhất. Với $l = i$, điều kiện khi đó nói rằng $\varphi_{ji} = \varphi_{ij}^{-1}$. Vậy với một phủ gồm hai tập, dữ liệu là một đẳng cấu $\varphi_{12}$, không kèm điều kiện nào. Điều kiện luôn đúng ở nơi $U_{ijl}$ là rỗng.
+Với $i = j = l$, điều kiện trở thành $\varphi_{ii} = \varphi_{ii} \circ \varphi_{ii}$. Vì $\varphi_{ii}$ là một đẳng cấu nên nó là cấu xạ đồng nhất. Với $l = i$, điều kiện khi đó nói rằng $\varphi_{ji} = \varphi_{ij}^{-1}$. Vậy với một phủ gồm hai tập, dữ liệu là một đẳng cấu $\varphi_{12}$, không kèm điều kiện nào. Điều kiện luôn đúng khi $U_{ijl}$ rỗng.
 
 ::: figure fig:lrs-cocycle {fig=g13-lrs-cocycle width=0.95}
 Điều kiện đối chu trình. Trái: ba tập mở có phần giao chung $U_{123}$. Phải: trên $U_{123}$, đường đi từ $\mathcal{F}_1$ đến $\mathcal{F}_3$ qua $\mathcal{F}_2$ phải cho cùng kết quả với đường đi thẳng.
@@ -37,8 +37,8 @@ Với $i = j = l$, điều kiện trở thành $\varphi_{ii} = \varphi_{ii} \cir
 ::: theorem thm:lrs-glue-sheaves (Phép dán các bó)
 Cho $(\mathcal{F}_i, \varphi_{ij})$ là một dữ liệu dán các bó tập hợp, bó nhóm abel hay bó vành trên phủ $X = \bigcup_i U_i$.
 
-1. Có một bó $\mathcal{F}$ trên $X$ và các đẳng cấu $\psi_i : \mathcal{F}|_{U_i} \to \mathcal{F}_i$ với $\psi_j = \varphi_{ij} \circ \psi_i$ trên $U_{ij}$ với mọi $i, j$.
-2. Nếu $(\mathcal{F}', \psi_i')$ là một cặp khác như vậy thì có đúng một đẳng cấu $\theta : \mathcal{F} \to \mathcal{F}'$ với $\psi_i' \circ \theta = \psi_i$ trên $U_i$ với mọi $i$.
+1. Có một bó $\mathcal{F}$ trên $X$ và các đẳng cấu $\psi_i : \mathcal{F}|_{U_i} \to \mathcal{F}_i$ sao cho $\psi_j = \varphi_{ij} \circ \psi_i$ trên $U_{ij}$ với mọi $i, j$.
+2. Nếu $(\mathcal{F}', \psi_i')$ là một cặp khác như vậy thì có đúng một đẳng cấu $\theta : \mathcal{F} \to \mathcal{F}'$ sao cho $\psi_i' \circ \theta = \psi_i$ trên $U_i$ với mọi $i$.
 :::
 
 ::: proof
@@ -50,12 +50,12 @@ với phép thu hẹp trong từng thành phần. Đối với nhóm hay vành, 
 
 *Các đẳng cấu $\psi_i$.* Cố định $i$, cho $W \subseteq U_i$, và cho $\psi_i$ gửi $(s_j)_j$ đến $s_i$. Ánh xạ này là đơn ánh, vì $W \cap U_j = W \cap U_{ij}$ và do đó $s_j = \varphi_{ij}(s_i|_{W \cap U_j})$ với mỗi $j$. Để thấy nó là toàn ánh, lấy $t \in \mathcal{F}_i(W)$ và đặt $s_j = \varphi_{ij}(t|_{W \cap U_j})$ với mỗi $j$. Khi đó $s_i = t$, vì $\varphi_{ii}$ là cấu xạ đồng nhất. Trên $W \cap U_{jl}$, một tập nằm trong $U_{ijl}$, theo @eq:lrs-cocycle ta có
 $$ \varphi_{jl}(s_j) = \varphi_{jl}(\varphi_{ij}(t)) = \varphi_{il}(t) = s_l . $$
-Vậy $(s_j)$ thuộc $\mathcal{F}(W)$, và $\psi_i$ là một đẳng cấu. Phương trình $\psi_j = \varphi_{ij} \circ \psi_i$ chính là điều kiện trong @eq:lrs-glued.
+Vậy $(s_j)$ thuộc $\mathcal{F}(W)$, và $\psi_i$ là một đẳng cấu. Đẳng thức $\psi_j = \varphi_{ij} \circ \psi_i$ chính là điều kiện trong @eq:lrs-glued.
 
 *Tính duy nhất.* Trên $U_i$, cấu xạ $\theta$ phải là $\theta_i = (\psi_i')^{-1} \circ \psi_i$. Trên $U_{ij}$ ta có $\theta_j = (\varphi_{ij} \circ \psi_i')^{-1} \circ (\varphi_{ij} \circ \psi_i) = \theta_i$. Theo @lem:lrs-glue-maps, các $\theta_i$ dán thành đúng một $\theta$, và nó là một đẳng cấu.
 :::
 
-Khi không có điều kiện đối chu trình, tập trong @eq:lrs-glued vẫn là một bó, nhưng các ánh xạ $\psi_i$ có thể không là toàn ánh. Để có trường hợp nhỏ nhất, cho $X$ là một điểm, $U_1 = U_2 = U_3 = X$ và $\mathcal{F}_i = \mathbb{Z}$, với $\varphi_{12} = \varphi_{23} = 1$ và $\varphi_{13} = -1$. Một họ phải có $s_1 = s_2 = s_3$ và $s_3 = -s_1$, nên chỉ còn lại $0$.
+Khi không có điều kiện đối chu trình, tập trong @eq:lrs-glued vẫn là một bó, nhưng các ánh xạ $\psi_i$ có thể không phải là toàn ánh. Xét trường hợp nhỏ nhất: cho $X$ là một điểm, $U_1 = U_2 = U_3 = X$ và $\mathcal{F}_i = \mathbb{Z}$, với $\varphi_{12} = \varphi_{23} = 1$ và $\varphi_{13} = -1$. Một họ phải có $s_1 = s_2 = s_3$ và $s_3 = -s_1$, nên chỉ còn lại $0$.
 
 ## Hai bó trên một đường tròn
 
@@ -63,7 +63,7 @@ Khi không có điều kiện đối chu trình, tập trong @eq:lrs-glued vẫn
 Phủ một đường tròn $X$ bằng hai cung mở $U_1$ và $U_2$. Giao của chúng có hai thành phần $P$ và $Q$. Trên mỗi cung, lấy bó hằng $\underline{\mathbb{Z}}$. Một đẳng cấu $\varphi_{12}$ trên $P \cup Q$ là một dấu trên $P$ và một dấu trên $Q$, vì $P$ và $Q$ liên thông, còn $1$ và $-1$ là các tự đẳng cấu của nhóm $\mathbb{Z}$. Hai trường hợp được vẽ trong @fig:lrs-twisted.
 
 1. Các dấu $+1$ và $+1$ cho bó hằng $\underline{\mathbb{Z}}$ trên đường tròn. Một lát cắt toàn cục là một cặp số nguyên $(m, n)$, với $m$ trên $U_1$ và $n$ trên $U_2$, sao cho $n = m$. Vậy $\Gamma(X, \underline{\mathbb{Z}}) \cong \mathbb{Z}$.
-2. Các dấu $+1$ trên $P$ và $-1$ trên $Q$ cho một bó $\mathcal{T}$. Một lát cắt toàn cục là một cặp $(m, n)$ với $n = m$ từ $P$ và $n = -m$ từ $Q$. Vậy $2m = 0$, và lát cắt toàn cục duy nhất của $\mathcal{T}$ là $0$.
+2. Các dấu $+1$ trên $P$ và $-1$ trên $Q$ cho một bó $\mathcal{T}$. Một lát cắt toàn cục là một cặp $(m, n)$ với $n = m$ trên $P$ và $n = -m$ trên $Q$. Vậy $2m = 0$, và lát cắt toàn cục duy nhất của $\mathcal{T}$ là $0$.
 
 Hai bó này đẳng cấu với nhau trên $U_1$ và trên $U_2$, và mọi thớ của chúng là $\mathbb{Z}$. Nhưng chúng không đẳng cấu với nhau, vì các lát cắt toàn cục của chúng khác nhau. Điều này không mâu thuẫn với @thm:shv-stalks-iso: không có cấu xạ $\underline{\mathbb{Z}} \to \mathcal{T}$ nào là song ánh trên mọi thớ.
 :::
@@ -86,7 +86,7 @@ Cho $\mathcal{F}$ là một bó nhóm abel trên $X$ và $s \in \mathcal{F}(U)$.
 Nếu $s_x = 0$ thì $s|_W = 0$ với một tập mở $W$ nào đó có $x \in W \subseteq U$, theo định nghĩa của mầm. Khi đó $s_y = 0$ với mọi $y \in W$, nên $U \setminus \operatorname{supp} s$ là mở. Mọi mầm của $s$ trên tập này bằng $0$, nên $s$ bằng $0$ ở đó theo @prop:shv-germs-equal. Nếu $s$ bằng $0$ trên một tập mở $V \subseteq U$ thì các mầm của nó tại các điểm của $V$ bằng $0$, nên $V$ không giao với giá.
 :::
 
-Giá không phải là tập mà trên đó một hàm có các giá trị khác không. Hàm $x$ trên $\mathbb{R}$ bằng $0$ tại gốc tọa độ, nhưng nó không bằng $0$ trên khoảng nào quanh đó. Vậy $\operatorname{supp} x = \mathbb{R}$.
+Giá không phải là tập mà trên đó một hàm có các giá trị khác không. Hàm $x$ trên $\mathbb{R}$ bằng $0$ tại gốc tọa độ, nhưng nó không bằng $0$ trên bất kỳ khoảng nào quanh đó. Vậy $\operatorname{supp} x = \mathbb{R}$.
 
 ::: check chk:lrs-gluing
 1. Phủ đường tròn bằng ba cung sao cho hai cung bất kỳ giao nhau theo một cung và không có điểm nào nằm trong cả ba. Với ba chỉ số khác nhau, @eq:lrs-cocycle cho bao nhiêu điều kiện? Khi nào một cách chọn ba dấu cho một bó đẳng cấu với $\underline{\mathbb{Z}}$?
