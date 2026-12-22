@@ -70,11 +70,11 @@ The focal points along $p + t\nu$ are the points $p + \frac{1}{\kappa_i} \nu$ wi
 For the circle of radius $r$ in the plane and the inner normal $\nu = -x/r$ we have $\kappa = \frac{1}{r}$ (compare @ex:rcur-hypersurface, where $\nu$ points out). So the centre is the only focal point. For the outer normal $\kappa = -\frac{1}{r}$, and there is no focal point.
 :::
 
+For a plane curve the focal points form its evolute (@prop:scv-evolute-centres), the envelope of the normals (@fig:jac-focal). As in @eq:jac-envelope, with $\rho = \frac{1}{\kappa}$ the evolute has the velocity $\rho' \nu$, and cusps where $\rho'$ changes its sign.
+
 ::: figure fig:jac-focal {fig=g8-jac-focal width=0.8}
 The normals of the ellipse with the half axes $2$ and $1.4$, drawn on the inner side up to the focal point. The focal points form the thick curve, the evolute of the ellipse. It has four cusps, which belong to the four vertices.
 :::
-
-For a plane curve the focal points form its evolute (@prop:scv-evolute-centres), the envelope of the normals (@fig:jac-focal). As in @eq:jac-envelope, with $\rho = \frac{1}{\kappa}$ the evolute has the velocity $\rho' \nu$, and cusps where $\rho'$ changes its sign.
 
 ::: check chk:jac-killing
 1. Which Jacobi field along the equator of $S^2$ comes from the rotation about the axis through the poles? Which one comes from a rotation about a point of the equator?

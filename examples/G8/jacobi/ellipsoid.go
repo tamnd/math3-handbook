@@ -10,10 +10,14 @@ func (e Ellipsoid) Point(p, q float64) [3]float64 {
 	return [3]float64{e[0] * math.Sin(p) * math.Cos(q), e[1] * math.Sin(p) * math.Sin(q), e[2] * math.Cos(p)}
 }
 
-// Direction returns the unit tangent vector at x with the angle a from the direction of growing q.
+// Direction returns the unit tangent vector at x with the angle a from the direction of growing q, or from the
+// direction of the x axis at the two points on the z axis.
 func (e Ellipsoid) Direction(x [3]float64, a float64) [3]float64 {
 	n := unit(e.gradient(x))
-	u := unit([3]float64{-n[1], n[0], 0})
+	u := [3]float64{1, 0, 0}
+	if n[0] != 0 || n[1] != 0 {
+		u = unit([3]float64{-n[1], n[0], 0})
+	}
 	w := [3]float64{n[1]*u[2] - n[2]*u[1], n[2]*u[0] - n[0]*u[2], n[0]*u[1] - n[1]*u[0]}
 	return add(add([3]float64{}, math.Cos(a), u), math.Sin(a), w)
 }

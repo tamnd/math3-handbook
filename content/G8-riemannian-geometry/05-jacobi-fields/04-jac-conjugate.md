@@ -58,7 +58,7 @@ On the spheroid with the half axes $1, 1, c$ the equator is a geodesic of length
 
 Let $n = 2$, and let $\gamma_\alpha$ be the geodesic of unit speed from $p$ with the angle $\alpha$ to a fixed direction. Then $J_\alpha = \partial_\alpha \gamma_\alpha(t)$ is a Jacobi field with $J_\alpha(0) = 0$ and $|J_\alpha'(0)| = 1$. Suppose that its first zero $\rho(\alpha) > 0$ exists for each $\alpha$. At a zero $J_\alpha' \ne 0$, so $\rho$ is smooth by the implicit function theorem. The conjugate locus is the curve $c(\alpha) = \gamma_\alpha(\rho(\alpha))$, and
 $$ c'(\alpha) = J_\alpha(\rho(\alpha)) + \rho'(\alpha) \, \gamma_\alpha'(\rho(\alpha)) = \rho'(\alpha) \, \gamma_\alpha'(\rho(\alpha)) . $$ {#eq:jac-envelope}
-So the conjugate locus touches each geodesic $\gamma_\alpha$: it is the envelope of the geodesics from $p$. Where $\rho'$ changes its sign, $c$ turns back and has a cusp. Hence the cusps belong to the directions in which $\rho$ is a strict maximum or minimum.
+So the conjugate locus touches each geodesic $\gamma_\alpha$: it is the envelope of the geodesics from $p$ (@fig:jac-conjugate). Where $\rho'$ changes its sign, $c$ turns back and has a cusp. Hence the cusps belong to the directions in which $\rho$ is a strict maximum or minimum.
 
 ::: figure fig:jac-conjugate {fig=g8-jac-conjugate width=1.0}
 Geodesics from a point of the ellipsoid with the half axes $1$, $1.2$ and $1.5$, seen from the opposite side. (a) Each geodesic is drawn up to its first conjugate point. The thick curve is the conjugate locus, with four cusps. (b) The length $\rho(\alpha)$ up to the conjugate point. It has two maxima and two minima.

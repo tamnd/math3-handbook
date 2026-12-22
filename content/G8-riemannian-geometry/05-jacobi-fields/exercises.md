@@ -72,7 +72,7 @@ Let $S \subset \mathbb{R}^n$ be a hypersurface with the unit normal $\nu$ at $p$
 Let $E$ be an ellipsoid with three different half axes and $p \in E$ a point that is not umbilic. Then the conjugate locus of $p$ has exactly four cusps [@itohkiyohara2004]. Here $\rho(\alpha)$ is the length of @eq:jac-envelope.
 
 1. Let $p$ be the end of an axis. Use the reflections of $E$ to find four directions with $\rho' = 0$.
-2. Count the cusps with the program for the three axes and for five other points of $E$.
+2. Count the cusps with the program for the three axes and for five other points of ellipsoids.
 3. What happens to $\rho$ when $p$ goes to an umbilic point?
 :::
 

@@ -132,8 +132,8 @@ because the normal part of $x''(0)$ is $\mathrm{II}(X, X)$. So $p$ is a critical
 1. Let $p$ be the end of the first axis, and measure $\alpha$ from the second axis. The reflections in the two coordinate planes through the first axis are isometries of $E$ that fix $p$. They carry geodesics to geodesics and conjugate points to conjugate points. So $\rho(-\alpha) = \rho(\alpha)$ and $\rho(\pi - \alpha) = \rho(\alpha)$. The derivative of the first equation at $0$ and $\pi$, and of the second at $\pm\frac{\pi}{2}$, gives $\rho' = 0$ there.
 
     Near each of these directions $\rho'$ is an odd function. The function $\rho$ is analytic and not constant, so $\rho'$ changes its sign there. By the theorem these are all the cusps.
-2. CUSPNUMBERS
-3. The interval of the values of $\rho$ shrinks to one point. NEARNUMBERS There are still four cusps, on a smaller and smaller curve. At the umbilic point all lengths are $3.96636$, and the curve is the opposite point.
+2. `TestCusps` finds four cusps in each case, with $180$ directions. For the half axes $1, 1.2, 1.5$ the values of $\rho$ go from $3.12016$ to $4.56143$ at $(1, 0, 0)$, from $2.88773$ to $4.75553$ at $(0, 1.2, 0)$ and from $3.57073$ to $4.41406$ at $(0, 0, 1.5)$. The other points are $(0.7821, 0.5127, 0.6804)$, $(-0.1621, 0.4249, 1.3816)$ and $(0.6442, 0, 1.1473)$ on this ellipsoid, and one point on each of the ellipsoids $2, 1.5, 1$ and $1, 1.1, 3$.
+3. The interval of the values of $\rho$ shrinks to one point. The umbilic point is $(0.59330, 0, 1.20748)$. At $(0.6442, 0, 1.1473)$ the values go from $3.76254$ to $4.03088$, and at the nearer point $(0.5972, 0.0072, 1.2031)$ from $3.94474$ to $3.97905$. There are still four cusps, on a smaller and smaller curve. At the umbilic point all lengths are $3.96636$, and the curve is the opposite point.
 :::
 
 ::: solution exr:jac-analytic
