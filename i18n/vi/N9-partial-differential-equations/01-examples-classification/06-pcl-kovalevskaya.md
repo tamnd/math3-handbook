@@ -1,7 +1,7 @@
 ---
 title: Dữ kiện giải tích
 source: content/N9-partial-differential-equations/01-examples-classification/06-pcl-kovalevskaya.md
-source_hash: "2efab579"
+source_hash: "596098a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ với $\zeta$ ở vị trí thứ $j$. Hàm dưới dấu tích phân liên tụ
 Cho $R > 0$. Cho $A_1, \dots, A_n$ và $B$ là các ma trận cỡ $N \times N$ có các phần tử là những hàm chỉnh hình bị chặn trên $P_R$. Đặt
 $$ Lv = \sum_{j=1}^{n} A_j(x) v_{x_j} + B(x) v . $$ {#eq:pcl-operator}
 
-::: theorem thm:pcl-kovalevskaya (Cauchy-Kovalevskaya, hệ tuyến tính)
+::: theorem thm:pcl-kovalevskaya (Cauchy-Kovalevskaya, hệ tuyến tính) {lean="none: Mathlib has no Cauchy-Kovalevskaya theorem and no majorant method for power series in several variables"}
 Cho $u_0 \colon P_R \to \mathbb{C}^N$ chỉnh hình và bị chặn, cho $0 < \delta < R$, và đặt
 $$ C = \sum_{j=1}^{n} \lVert A_j \rVert_R + \delta \lVert B \rVert_R , \qquad T = \frac{\delta}{eC} \quad (T = \infty \text{ nếu } C = 0) . $$
 
@@ -80,7 +80,7 @@ $$ W_t = -W_s + \sum_j A_j(s, x) W_{x_j} + B(s, x) W , \qquad W(0, s, x) = u_0(x
 Các hệ số của nó không chứa $t$. Khi đó $u(t, x) = W(t, t, x)$ thỏa mãn $u_t = W_t + W_s = \sum_j A_j(t, x) u_{x_j} + B(t, x) u$ và $u(0, x) = u_0(x)$. Một vế phải $f(t, x)$ cần thêm một ẩn hàm: ta viết nó thành $f \cdot u_{N+1}$, với phương trình $\partial_t u_{N+1} = 0$ và dữ kiện $u_{N+1} = 1$.
 :::
 
-::: corollary cor:pcl-second-order (Phương trình cấp hai)
+::: corollary cor:pcl-second-order (Phương trình cấp hai) {lean="none: follows from the Cauchy-Kovalevskaya theorem, which Mathlib does not have"}
 Cho $a_{ij}$, $b_i$, $e_i$, $d$, $g$ là các hàm chỉnh hình bị chặn trên $P_R$, và cho $u_0$, $u_1$ chỉnh hình trên $P_R$ với $u_0$, $\nabla u_0$ và $u_1$ bị chặn. Khi đó với mỗi $r < R$ có một $T > 0$ sao cho bài toán
 $$ u_{tt} = \sum_{i,j} a_{ij} u_{x_i x_j} + \sum_i e_i u_{t x_i} + \sum_i b_i u_{x_i} + d u_t + g u , \qquad u(0, x) = u_0 , \ u_t(0, x) = u_1 $$ {#eq:pcl-ck-second}
 có đúng một nghiệm chỉnh hình với $|t| < T$, $x \in P_r$.
