@@ -68,7 +68,7 @@ Cho $I \subset S$ là một iđêan thuần nhất với $Y = V(I) \ne \emptyset
 *Phần 3.* $\dim_k(S/I)_m$ là tổng của các số $\dim_k(S/P_i)_{m - a_i}$. Nếu $V(P_i) = \emptyset$ thì số này là $0$ với $m$ đủ lớn. Nếu không thì $P_i = I(W)$ với một $W \subseteq Y$ bất khả quy, và số này là $P_W(m - a_i)$. Theo @prop:bzt-hilbert-dimension nó có bậc $\dim W$. Số chiều $r$ chỉ xuất hiện nếu $W$ là một thành phần $Z$ có số chiều $r$. Khi đó hệ số cao nhất là $\deg Z/r!$, và theo phần 2 điều này xảy ra $\mu_Z$ lần.
 :::
 
-Với $I = I(X)$ mọi $\mu_Z$ là $1$, vì trong địa phương hóa tại một iđêan nguyên tố tối tiểu một iđêan căn trở thành iđêan cực đại. Vậy $\deg X$ là tổng các bậc của các thành phần có số chiều cao nhất.
+Với $I = I(X)$ mọi $\mu_Z$ là $1$, vì trong địa phương hóa tại một iđêan nguyên tố tối tiểu một iđêan căn trở thành iđêan tối đại. Vậy $\deg X$ là tổng các bậc của các thành phần có số chiều cao nhất.
 
 ::: definition def:bzt-component-multiplicity (Bội của một thành phần)
 Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh bất khả quy với $\dim X \ge 1$, và $F$ là một dạng bậc ít nhất $1$ không bằng $0$ trên $X$. Với một thành phần $Z$ của $X \cap V(F)$ cho $i_Z(X, F)$ là độ dài của địa phương hóa của $S/(I(X) + (F))$ tại $I(Z)$.
@@ -76,7 +76,7 @@ Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh bất khả quy v�
 
 Theo bổ đề nó là một số hữu hạn $\ge 1$. Để tính nó, chọn một điểm $p \in Z$ và một dạng tuyến tính $L$ với $L(p) \ne 0$. Một dạng $H$ bậc $h$ là $(H/L^h)L^h$, và $H/L^h$ là một hàm ở gần $p$. Vậy
 $$ S_{I(p)} \ \text{ là địa phương hóa của } \ \mathcal{O}_{\mathbb{P}^n, p}[L] \ \text{ tại iđêan nguyên tố } \ \mathfrak{m}\mathcal{O}_{\mathbb{P}^n, p}[L] , $$ {#eq:bzt-cone-ring}
-trong đó $\mathfrak{m}$ là iđêan cực đại của $\mathcal{O}_{\mathbb{P}^n, p}$. Iđêan này là nguyên tố vì thương theo nó là $k[L]$. Nó không chứa $L$, vậy $L$ trở thành khả nghịch.
+trong đó $\mathfrak{m}$ là iđêan tối đại của $\mathcal{O}_{\mathbb{P}^n, p}$. Iđêan này là nguyên tố vì thương theo nó là $k[L]$. Nó không chứa $L$, vậy $L$ trở thành khả nghịch.
 
 Trong mặt phẳng cho $X = V(F_1)$ với $F_1$ bất khả quy, và $Z = \{ p \}$. Trong $S_{I(p)}$ các dạng $F_1$ và $G$ chỉ sai khác các lũy thừa của phần tử khả nghịch $L$ so với các hàm ở gần $p$, và các hàm này sinh ra $(F_1, G)_p$. Vành $\mathcal{O}_p/(F_1, G)_p$ có một xích các iđêan với $i_p(F_1, G)$ thương đẳng cấu với $k$. Vì $\mathcal{O}_p[L]$ tự do trên $\mathcal{O}_p$, mỗi thương đó trở thành $k[L]$ trong $\mathcal{O}_p[L]/(F_1, G)_p$. Không đa thức khác không nào với hệ số trong $k$ nằm trong iđêan nguyên tố. Vậy tất cả chúng trở thành khả nghịch, và mỗi thương trở thành trường $k(L)$, có độ dài $1$. Do đó $i_Z(X, G) = i_p(F_1, G)$, và số mới mở rộng số cũ.
 

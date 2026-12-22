@@ -5319,7 +5319,7 @@
 - id: overlap-add-method
   term:
     en: overlap-add method
-    vi: phương pháp chồng và cộng
+    vi: phương pháp cộng chồng
   home: C6/03-discrete-fourier-transform/05-fftp-overlap
   prerequisites: [circular-convolution, zero-padding]
 - id: toeplitz-matrix

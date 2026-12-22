@@ -24,7 +24,7 @@ Its characteristic polynomial is $x^2 - x - 1$. Over $\mathbb{R}$ it has the two
 
 Other matrices give other answers. For
 $$ A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} $$
-the characteristic polynomial is $x^2 + 1$. Over $\mathbb{R}$ there is no transversal. Over $\mathbb{C}$ there are two, with the eigenvalues $i$ and $-i$. So a picture in real space can show no line at all where there are two. For a scalar matrix $A$ every vector is an eigenvector, and there are infinitely many transversals.
+the characteristic polynomial is $x^2 + 1$. Over $\mathbb{R}$ there is no transversal. Over $\mathbb{C}$ there are two, with the eigenvalues $i$ and $-i$. So a picture in real space can show no line at all where there are two. For a scalar matrix $A$ every nonzero vector is an eigenvector, and there are infinitely many transversals.
 
 ## A space of lines
 

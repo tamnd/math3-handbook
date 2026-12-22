@@ -46,14 +46,14 @@ Các đường mức gần $p$ trên một đường cong $X$ trong mặt phẳn
 Một *phép đạo hàm tại $p$* là một ánh xạ $k$-tuyến tính $D : \mathcal{O}_{X,p} \to k$ với $D(fg) = f(p)D(g) + g(p)D(f)$. Các phép đạo hàm tại $p$ lập thành một không gian vectơ. Một ví dụ là đạo hàm theo một hướng $v$.
 
 ::: theorem thm:tspc-cotangent (Vectơ tiếp xúc không cần tọa độ)
-Cho $X \subseteq \mathbb{A}^n$ là một đa tạp afin, $p \in X$, và cho $\mathfrak{m}_p$ là iđêan cực đại của $\mathcal{O}_{X,p}$.
+Cho $X \subseteq \mathbb{A}^n$ là một đa tạp afin, $p \in X$, và cho $\mathfrak{m}_p$ là iđêan tối đại của $\mathcal{O}_{X,p}$.
 
 1. Các phần tuyến tính xác định một đẳng cấu $\mathfrak{m}_p/\mathfrak{m}_p^2 \to (T_pX)^*$, $g/h \mapsto d_pg/h(p)$. Nói riêng $\dim T_pX = \dim \mathfrak{m}_p/\mathfrak{m}_p^2$, chiều nhúng $\operatorname{edim} \mathcal{O}_{X,p}$ của A7 (@def:rlr-edim).
 2. Với $v \in T_pX$ ánh xạ $D_v(g/h) = d_p g(v)/h(p) - g(p) \, d_ph(v)/h(p)^2$ là một phép đạo hàm tại $p$. Ánh xạ $v \mapsto D_v$ là một đẳng cấu từ $T_pX$ lên không gian các phép đạo hàm tại $p$.
 :::
 
 ::: proof
-Ở đây $g$ và $h$ là các đa thức với $h(p) \ne 0$, và $\mathcal{O}_{X,p}$ là địa phương hóa của $k[X]$ tại iđêan cực đại của $p$ (@prop:mrat-local-ring). Đặt $W = \{ d_pf : f \in I(X) \} \subseteq (k^n)^*$. Đó là một không gian con tuyến tính, và $T_pX$ là tập các không điểm chung của $W$.
+Ở đây $g$ và $h$ là các đa thức với $h(p) \ne 0$, và $\mathcal{O}_{X,p}$ là địa phương hóa của $k[X]$ tại iđêan tối đại của $p$ (@prop:mrat-local-ring). Đặt $W = \{ d_pf : f \in I(X) \} \subseteq (k^n)^*$. Đó là một không gian con tuyến tính, và $T_pX$ là tập các không điểm chung của $W$.
 
 *Phần 1, ánh xạ.* Cho $g/h = g'/h'$ trong $\mathcal{O}_{X,p}$ với $g(p) = g'(p) = 0$. Khi đó có một đa thức $e$ với $e(p) \ne 0$ và $e(gh' - g'h) \in I(X)$. Phần tuyến tính của đa thức này tại $p$ là $e(p)(h'(p) \, d_pg - h(p) \, d_pg')$, và nó triệt tiêu trên $T_pX$. Vậy $d_pg/h(p)$ và $d_pg'/h'(p)$ trùng nhau trên $T_pX$, và ánh xạ $\mathfrak{m}_p \to (T_pX)^*$ được xác định đúng đắn. Nó tuyến tính. Theo quy tắc tích nó bằng $0$ trên các tích của hai phần tử của $\mathfrak{m}_p$, vậy nó bằng $0$ trên $\mathfrak{m}_p^2$.
 
