@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Thớ có một vành
 
-Cho $\varphi : A \to B$ là một đồng cấu vành, và cho $f : \operatorname{Spec} B \to \operatorname{Spec} A$ là cấu xạ của nó. Những điểm nào nằm trên một điểm $y$ của $\operatorname{Spec} A$, và những hàm nào sống ở đó? Với $\mathbb{C}[t] \to \mathbb{C}[x]$, $t \mapsto x^2$, các điểm trên $t = c$ là các nghiệm của $x^2 = c$. Vành ứng với phương trình này là $\mathbb{C}[x]/(x^2 - c)$. Nó sinh ra từ $\mathbb{C}[x]$ khi ta đặt $t = c$. Nói cách khác, nó là tích tensor trên $\mathbb{C}[t]$ của $\mathbb{C}[x]$ với trường thặng dư tại $t = c$.
+Cho $\varphi : A \to B$ là một đồng cấu vành, và cho $f : \operatorname{Spec} B \to \operatorname{Spec} A$ là cấu xạ của nó. Những điểm nào nằm trên một điểm $y$ của $\operatorname{Spec} A$, và những hàm nào sống ở đó? Với $\mathbb{C}[t] \to \mathbb{C}[x]$, $t \mapsto x^2$, các điểm trên $t = c$ là các nghiệm của $x^2 = c$. Vành ứng với phương trình này là $\mathbb{C}[x]/(x^2 - c)$. Ta được nó từ $\mathbb{C}[x]$ khi đặt $t = c$. Nói cách khác, nó là tích tensor trên $\mathbb{C}[t]$ của $\mathbb{C}[x]$ với trường thặng dư tại $t = c$.
 
 ::: proposition prop:aff-fibre (Thớ trên một điểm)
 Cho $\varphi : A \to B$ là một đồng cấu vành, cho $f : \operatorname{Spec} B \to \operatorname{Spec} A$ là cấu xạ của nó, và cho $y \in \operatorname{Spec} A$ là một điểm với iđêan nguyên tố $\mathfrak{p}$. Đồng cấu $B \to B \otimes_A \kappa(y)$, $b \mapsto b \otimes 1$, cho một cấu xạ
@@ -17,7 +17,7 @@ và $i$ là một phép đồng phôi lên tập $f^{-1}(y)$ với tôpô con. N
 :::
 
 ::: proof
-Theo @thm:lclz-fibre, ánh xạ $i$ là một song ánh lên $f^{-1}(y)$. Ta phải so sánh các tôpô. Vành $F = B \otimes_A \kappa(y)$ sinh ra từ $B$ qua hai bước. Trường $\kappa(y)$ là địa phương hóa của $A/\mathfrak{p}$ tại các phần tử khác không. Vậy $F$ là địa phương hóa của $C = B/\mathfrak{p}B$ tại ảnh của $A \setminus \mathfrak{p}$. Theo @prop:prsp-functorial, $\operatorname{Spec} C \to \operatorname{Spec} B$ là một phép đồng phôi lên một tập con đóng. Với bước thứ hai, cho $j : \operatorname{Spec} F \to \operatorname{Spec} C$. Tập mở cơ bản $D(c/s)$ của $\operatorname{Spec} F$ là $D(c/1) = j^{-1}(D(c))$. Vậy mỗi tập mở của $\operatorname{Spec} F$ là nghịch ảnh của một tập mở, và ánh xạ liên tục đơn ánh $j$ là một phép đồng phôi lên ảnh của nó. Nếu $\mathfrak{p}$ là tối đại thì $\kappa(y) = A/\mathfrak{p}$ và $F = B/\mathfrak{p}B$.
+Theo @thm:lclz-fibre, ánh xạ $i$ là một song ánh lên $f^{-1}(y)$. Ta phải so sánh các tôpô. Vành $F = B \otimes_A \kappa(y)$ có được từ $B$ qua hai bước. Trường $\kappa(y)$ là địa phương hóa của $A/\mathfrak{p}$ tại các phần tử khác không. Vậy $F$ là địa phương hóa của $C = B/\mathfrak{p}B$ tại ảnh của $A \setminus \mathfrak{p}$. Theo @prop:prsp-functorial, $\operatorname{Spec} C \to \operatorname{Spec} B$ là một phép đồng phôi lên một tập con đóng. Với bước thứ hai, cho $j : \operatorname{Spec} F \to \operatorname{Spec} C$. Tập mở cơ bản $D(c/s)$ của $\operatorname{Spec} F$ là $D(c/1) = j^{-1}(D(c))$. Vậy mỗi tập mở của $\operatorname{Spec} F$ là nghịch ảnh của một tập mở, và ánh xạ liên tục đơn ánh $j$ là một phép đồng phôi lên ảnh của nó. Nếu $\mathfrak{p}$ là tối đại thì $\kappa(y) = A/\mathfrak{p}$ và $F = B/\mathfrak{p}B$.
 :::
 
 Trong chương này, *thớ* của $f$ trên $y$ là lược đồ afin $\operatorname{Spec}(B \otimes_A \kappa(y))$. Một điểm $x$ trong thớ có cùng một trường thặng dư trong thớ và trong $\operatorname{Spec} B$. Lý do là phép lấy thương theo một iđêan nằm trong $\mathfrak{p}_x$ và phép địa phương hóa tại các phần tử nằm ngoài $\mathfrak{p}_x$ không làm thay đổi $\kappa(x)$. Nhưng vành của thớ có thể có các phần tử lũy linh khác không ngay cả khi $B$ không có.
@@ -55,15 +55,15 @@ Với $\mathbb{Z}[i]$ ta có $n = 2$. Vậy một thớ thuộc một trong ba l
 
 ## Khi một thớ là rỗng
 
-Mệnh đề trên cần $B$ là tự do. Nếu không, số trong @eq:aff-degree có thể thay đổi từ thớ này sang thớ khác. Chương 11 nghiên cứu điều kiện về tính phẳng, điều kiện này cấm một số bước nhảy như vậy.
+Mệnh đề trên cần giả thiết $B$ tự do. Nếu không, số trong @eq:aff-degree có thể thay đổi từ thớ này sang thớ khác. Chương 11 nghiên cứu điều kiện về tính phẳng, điều kiện này cấm một số bước nhảy như vậy.
 
 ::: example ex:aff-half-fibres (Một đường cong bỏ lỡ một điểm)
-Cho $B = \mathbb{Z}[x]/(2x - 1)$. Vì $x$ là một nghịch đảo của $2$, vành này là $\mathbb{Z}[1/2]$ (@prop:lclz-away-quotient), và $\operatorname{Spec} B \to \operatorname{Spec}\mathbb{Z}$ là phép bao hàm của tập mở $D(2)$. Trên một số nguyên tố lẻ $p$, thớ có vành $\mathbb{F}_p$, tức là một điểm. Trên $2$ vành là $\mathbb{F}_2[x]/(-1) = 0$, nên thớ là lược đồ rỗng. Vậy $\operatorname{Spec} B$ là một tập con đóng của đường thẳng afin trên $\mathbb{Z}$, còn ảnh của nó trong $\operatorname{Spec}\mathbb{Z}$ thì không đóng.
+Cho $B = \mathbb{Z}[x]/(2x - 1)$. Vì $x$ là nghịch đảo của $2$, vành này là $\mathbb{Z}[1/2]$ (@prop:lclz-away-quotient), và $\operatorname{Spec} B \to \operatorname{Spec}\mathbb{Z}$ là phép bao hàm của tập mở $D(2)$. Trên một số nguyên tố lẻ $p$, thớ có vành $\mathbb{F}_p$, tức là một điểm. Trên $2$ vành là $\mathbb{F}_2[x]/(-1) = 0$, nên thớ là lược đồ rỗng. Vậy $\operatorname{Spec} B$ là một tập con đóng của đường thẳng afin trên $\mathbb{Z}$, còn ảnh của nó trong $\operatorname{Spec}\mathbb{Z}$ thì không đóng.
 :::
 
 ::: check chk:aff-fibres
 1. Tìm các thớ của $\operatorname{Spec}\mathbb{Z}[\sqrt{2}] \to \operatorname{Spec}\mathbb{Z}$ trên $2$, $3$ và $7$, cùng với các vành của chúng.
 2. Cho $k[t] \to k[x, y]/(xy - t)$ là phép bao hàm. Với những $c \in k$ nào thì vành của thớ trên $t = c$ là một miền nguyên?
 3. Tìm thớ của $\operatorname{Spec}\mathbb{Z}/12 \to \operatorname{Spec}\mathbb{Z}$ trên $2$, $3$, $5$ và trên $(0)$. Môđun $\mathbb{Z}/12$ có tự do trên $\mathbb{Z}$ không?
-4. Với những đồng cấu vành $A \to B$ nào thì mọi thớ của $\operatorname{Spec} B \to \operatorname{Spec} A$ là rỗng?
+4. Với những đồng cấu vành $A \to B$ nào thì mọi thớ của $\operatorname{Spec} B \to \operatorname{Spec} A$ đều rỗng?
 :::

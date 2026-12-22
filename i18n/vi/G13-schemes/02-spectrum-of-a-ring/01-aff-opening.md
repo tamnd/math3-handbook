@@ -1,5 +1,5 @@
 ---
-title: "Một số như một hàm"
+title: "Số như một hàm"
 source: content/G13-schemes/02-spectrum-of-a-ring/01-aff-opening.md
 source_hash: "67fe5410"
 translator: agent

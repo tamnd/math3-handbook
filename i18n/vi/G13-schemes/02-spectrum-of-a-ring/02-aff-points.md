@@ -30,7 +30,7 @@ Các iđêan nguyên tố của $\mathbb{Z}/12$ là $(2)$ và $(3)$. Cả hai đ
 
 Cho $k$ là một trường. Vành $k[x]$ là một miền iđêan chính. Vậy các iđêan nguyên tố của nó là $(0)$ và các iđêan $(f)$ với $f$ là một đa thức monic bất khả quy. Loại thứ hai là các điểm đóng, và trường thặng dư là $k[x]/(f)$, một mở rộng của $k$ có bậc $\deg f$. Điểm $\eta$ với iđêan nguyên tố $(0)$ là [[generic-point|điểm tổng quát]]. Bao đóng của nó là cả đường thẳng, và trường thặng dư của nó là $k(x)$. Giá trị của một đa thức tại $\eta$ là chính đa thức đó, xem như một phần tử của $k(x)$.
 
-Nếu $k$ đóng đại số thì các đa thức monic bất khả quy là các $x - a$ với $a \in k$. Vậy các điểm đóng là các phần tử của $k$, mọi trường thặng dư của các điểm đóng là $k$, và giá trị của $f$ tại $(x - a)$ là $f(a)$. Nếu không kể điểm $\eta$, đây là đường thẳng afin của G7.
+Nếu $k$ đóng đại số thì các đa thức monic bất khả quy là các $x - a$ với $a \in k$. Vậy các điểm đóng là các phần tử của $k$, mọi trường thặng dư của các điểm đóng đều là $k$, và giá trị của $f$ tại $(x - a)$ là $f(a)$. Nếu không kể điểm $\eta$, đây là đường thẳng afin của G7.
 
 Trên $\mathbb{R}$ có hai loại điểm đóng. Các iđêan $(x - a)$ với $a \in \mathbb{R}$ có trường thặng dư $\mathbb{R}$. Các iđêan $(x^2 + bx + c)$ với $b^2 < 4c$ có trường thặng dư $\mathbb{R}[x]/(x^2 + bx + c) \cong \mathbb{C}$. Một đa thức như vậy có hai nghiệm $z$ và $\bar z$ trong $\mathbb{C} \setminus \mathbb{R}$. Vậy các điểm đóng của $\operatorname{Spec}\mathbb{R}[x]$ là các quỹ đạo của phép liên hợp phức trên $\mathbb{C}$ (@exr:prsp-real-line), và ta có thể vẽ chúng thành một nửa mặt phẳng đóng. Đó là phía bên phải của @fig:aff-line.
 
@@ -54,15 +54,15 @@ Không gian $\operatorname{Spec}\mathbb{Z}[x]$ là **đường thẳng afin trê
 Phép bao hàm $\mathbb{Z} \to \mathbb{Z}[x]$ cho một ánh xạ $\operatorname{Spec}\mathbb{Z}[x] \to \operatorname{Spec}\mathbb{Z}$, và ánh xạ này gửi một iđêan nguyên tố $P$ đến $P \cap \mathbb{Z}$. Nằm trên điểm $(p)$ là các iđêan nguyên tố chứa $p$. Chúng là các điểm của đường thẳng afin trên $\mathbb{F}_p$. Nằm trên điểm $(0)$ là các iđêan nguyên tố $(0)$ và $(f)$, và chúng là các điểm của đường thẳng afin trên $\mathbb{Q}$. Vậy đường thẳng afin trên $\mathbb{Z}$ là họ các đường thẳng afin trên mọi trường nguyên tố. Một đa thức $F \in \mathbb{Z}[x]$ là một hàm trên họ này. Nếu $F$ là đa thức nguyên thủy có bậc dương thì các không điểm của nó tạo thành một đường cong cắt mọi thớ, trừ hữu hạn thớ. Trong @fig:aff-zx ta thấy đường cong $x^2 + 1 = 0$ và hàm $2x - 1$.
 
 ::: figure fig:aff-zx {fig=g13-aff-zx width=0.95}
-Không gian $\operatorname{Spec}\mathbb{Z}[x]$ với các thớ của nó trên $2$, $3$, $5$ và $7$. Một chương trình đã tìm ra các điểm. Điểm $(p, x - r)$ có độ cao $r/p$ trong thớ của nó. Các chấm trên đường cong: các điểm của $V(x^2 + 1)$. Trên $2$ có một điểm, được đếm hai lần. Trên $3$ và $7$ có một điểm với trường thặng dư bậc $2$, được vẽ rỗng. Trên $5$ có hai điểm. Các ô vuông: các không điểm của $2x - 1$. Trên $2$ không có không điểm nào. Giữa các thớ, đường cong chỉ là một nét vẽ. Các chỗ cắt nhau trên $3$ và $7$ không phải là các điểm kỳ dị.
+Không gian $\operatorname{Spec}\mathbb{Z}[x]$ với các thớ của nó trên $2$, $3$, $5$ và $7$. Một chương trình đã tìm ra các điểm. Điểm $(p, x - r)$ có độ cao $r/p$ trong thớ của nó. Các chấm trên đường cong: các điểm của $V(x^2 + 1)$. Trên $2$ có một điểm, được đếm hai lần. Trên $3$ và $7$ có một điểm với trường thặng dư bậc $2$, được vẽ bằng một chấm rỗng. Trên $5$ có hai điểm. Các ô vuông: các không điểm của $2x - 1$. Trên $2$ không có không điểm nào. Giữa các thớ, đường cong chỉ là một nét vẽ. Các chỗ cắt nhau trên $3$ và $7$ không phải là các điểm kỳ dị.
 :::
 
 ::: example ex:aff-gauss-points (Các điểm của $x^2 + 1 = 0$ trên $2$, $3$ và $5$)
 Các điểm $(p, g)$ của $V(x^2 + 1)$ trên $p$ được cho bởi các nhân tử bất khả quy $\bar g$ của $x^2 + 1$ trong $\mathbb{F}_p[x]$.
 
-1. $p = 2$: ở đây $x^2 + 1 = (x + 1)^2$. Điểm duy nhất là $(2, x + 1)$, với trường thặng dư $\mathbb{F}_2$.
-2. $p = 3$: các bình phương trong $\mathbb{F}_3$ là $0$ và $1$, nên $-1 = 2$ không phải là một bình phương, và $x^2 + 1$ là bất khả quy. Điểm duy nhất là $(3, x^2 + 1)$. Trường thặng dư của nó có $9$ phần tử.
-3. $p = 5$: $2^2 = 4 = -1$, nên $x^2 + 1 = (x - 2)(x - 3)$. Hai điểm là $(5, x - 2)$ và $(5, x - 3)$, với trường thặng dư $\mathbb{F}_5$.
+1. Với $p = 2$, ta có $x^2 + 1 = (x + 1)^2$. Điểm duy nhất là $(2, x + 1)$, với trường thặng dư $\mathbb{F}_2$.
+2. Với $p = 3$, các bình phương trong $\mathbb{F}_3$ là $0$ và $1$, nên $-1 = 2$ không phải là một bình phương, và $x^2 + 1$ là bất khả quy. Điểm duy nhất là $(3, x^2 + 1)$. Trường thặng dư của nó có $9$ phần tử.
+3. Với $p = 5$, ta có $2^2 = 4 = -1$, nên $x^2 + 1 = (x - 2)(x - 3)$. Hai điểm là $(5, x - 2)$ và $(5, x - 3)$, với trường thặng dư $\mathbb{F}_5$.
 
 Đường cong còn một điểm nữa, đó là chính iđêan nguyên tố $(x^2 + 1)$. Nó nằm trên $(0)$ và có trường thặng dư $\mathbb{Q}(i)$. Tất cả các điểm này gộp lại là tập đóng $V(x^2 + 1)$, một bản sao của $\operatorname{Spec}\mathbb{Z}[x]/(x^2 + 1) = \operatorname{Spec}\mathbb{Z}[i]$ theo @prop:prsp-functorial. Trong @sec:aff-fibres ta đếm chúng với mọi $p$.
 :::

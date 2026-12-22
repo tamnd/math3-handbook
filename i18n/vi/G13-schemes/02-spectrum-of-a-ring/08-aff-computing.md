@@ -18,7 +18,7 @@ Chứng minh của @thm:aff-exact là một thuật toán. Nó cần một vành
 3. Trả về $b = \sum_i c_ia_if_i^N$.
 :::
 
-Đây là @eq:aff-glued với $r = 1$. Trong bước 1, việc tìm kiếm là hữu hạn. Với $m = 0$ vành là một miền nguyên, nên $N \le 1$ là đủ, và chỉ cần $N = 1$ nếu có một $f_i$ bằng $0$. Với $m \ne 0$, gọi $e$ là số mũ lớn nhất trong phân tích của $m$. Với mỗi lũy thừa nguyên tố $q^s$ trong $m$, phần tử $f^e$ là $0$ modulo $q^s$ nếu $q$ chia hết $f$, và là một phần tử khả nghịch nếu không. Vậy nếu một lũy thừa nào đó của $f$ triệt tiêu một phần tử của $A$ thì $f^e$ cũng triệt tiêu nó, và $N \le e$ là đủ. Chương trình không phân tích $m$. Nó dừng ở một cận cố định `limit`, bằng $1$ với $m = 0$ và bằng $62$ với $m \ne 0$. Ta có $e \le 62$ với các số nguyên nhỏ hơn $2^{63}$ và với các đa thức có bậc nhiều nhất $62$. Trong chương trình, $d$ là ước chung lớn nhất của $m$ và các lũy thừa $f_i^{N + 1}$.
+Đây là @eq:aff-glued với $r = 1$. Trong bước 1, việc tìm kiếm là hữu hạn. Với $m = 0$ vành là một miền nguyên, nên $N \le 1$ là đủ, và $N = 1$ chỉ cần thiết khi có một $f_i$ bằng $0$. Với $m \ne 0$, gọi $e$ là số mũ lớn nhất trong phân tích của $m$. Với mỗi lũy thừa nguyên tố $q^s$ trong $m$, phần tử $f^e$ là $0$ modulo $q^s$ nếu $q$ chia hết $f$, và là một phần tử khả nghịch nếu không. Vậy nếu một lũy thừa nào đó của $f$ triệt tiêu một phần tử của $A$ thì $f^e$ cũng triệt tiêu nó, và $N \le e$ là đủ. Chương trình không phân tích $m$. Nó dừng ở một cận cố định `limit`, bằng $1$ với $m = 0$ và bằng $62$ với $m \ne 0$. Ta có $e \le 62$ với các số nguyên nhỏ hơn $2^{63}$ và với các đa thức có bậc nhiều nhất $62$. Trong chương trình, $d$ là ước chung lớn nhất của $m$ và các lũy thừa $f_i^{N + 1}$.
 
 ```go file=examples/G13/spec/spec.go region=glue
 for N = 0; !A.agree(a, f, N); N++ { // (f_i f_j)^N (a_i f_j - a_j f_i) = 0 for all i, j
@@ -88,7 +88,7 @@ Với $x^2 + 1$ và các số nguyên tố đến $29$, đầu ra có ba dạng.
 | $5$, $13$, $17$, $29$ | hai, với $p = 13$: $(13, x + 5)$ và $(13, x + 8)$ | $1$ | $1$ |
 | $3$, $7$, $11$, $19$, $23$ | một: $(p, x^2 + 1)$ | $2$ | $1$ |
 
-Với mọi $p < 100$, tổng của các tích bậc nhân bội là $2$, như @prop:aff-fibre-degree khẳng định, và các trường hợp đúng là những trường hợp mà các số nguyên tố Gauss cho trong @sec:aff-fibres.
+Với mọi $p < 100$, tổng các tích của bậc với bội là $2$, như @prop:aff-fibre-degree khẳng định, và các trường hợp đúng là những trường hợp mà các số nguyên tố Gauss cho trong @sec:aff-fibres.
 
 Với cả $x^2 + 1$ và $2x - 1$, chương trình tìm được điểm $(5, x - 3)$ và không tìm được điểm nào trên một số nguyên tố $p < 200$ khác. Điều này phù hợp với vành $\mathbb{Z}/5$ trong @sec:aff-nilpotents. Với $x^2 + 1$ và $x - 7$, nó tìm được các điểm trên $2$ và $5$, cả hai có bội $1$. Ở đây vành là $\mathbb{Z}[x]/(x^2 + 1, x - 7) = \mathbb{Z}/50$, vì $7^2 + 1 = 50$. Thớ của bó cấu trúc tại điểm trên $5$ là $\mathbb{Z}/25$. Vậy các đường cong tiếp xúc ở đó, và chương trình không thấy điều này: phép làm dày đi theo hướng của $\mathbb{Z}$, không theo hướng của thớ.
 

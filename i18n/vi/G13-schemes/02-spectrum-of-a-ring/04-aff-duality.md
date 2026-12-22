@@ -11,7 +11,7 @@ reviewed_by: ""
 Trong G7, một cấu xạ từ một đa tạp $X$ đến $\mathbb{A}^n$ cũng chính là $n$ hàm chính quy trên $X$ (@prop:mrat-to-affine). Ta tìm phát biểu tương ứng cho các lược đồ afin. Một đồng cấu $\varphi : A \to B$ cho ánh xạ liên tục $\mathfrak{q} \mapsto \varphi^{-1}(\mathfrak{q})$ từ $\operatorname{Spec} B$ đến $\operatorname{Spec} A$ (@prop:prsp-functorial). Trước hết ta xem một trường hợp.
 
 ::: example ex:aff-squaring (Ánh xạ bình phương)
-Cho $\varphi : \mathbb{C}[t] \to \mathbb{C}[x]$ là đồng cấu của các $\mathbb{C}$-đại số với $\varphi(t) = x^2$. Một đa thức $g(t)$ được gửi đến $g(x^2)$. Iđêan nguyên tố $(x - a)$ được gửi đến $\{ g : g(a^2) = 0 \} = (t - a^2)$. Vậy trên các điểm đóng, ánh xạ là $a \mapsto a^2$, và một hàm $g$ được kéo lùi về $g(x^2)$, hợp thành của nó với ánh xạ bình phương. Điểm tổng quát được gửi đến điểm tổng quát, vì $\varphi$ là đơn ánh.
+Cho $\varphi : \mathbb{C}[t] \to \mathbb{C}[x]$ là đồng cấu $\mathbb{C}$-đại số với $\varphi(t) = x^2$. Một đa thức $g(t)$ được gửi đến $g(x^2)$. Iđêan nguyên tố $(x - a)$ được gửi đến $\{ g : g(a^2) = 0 \} = (t - a^2)$. Vậy trên các điểm đóng, ánh xạ là $a \mapsto a^2$, và một hàm $g$ được kéo lùi thành $g(x^2)$, tức là hợp thành của nó với ánh xạ bình phương. Điểm tổng quát được gửi đến điểm tổng quát, vì $\varphi$ là đơn ánh.
 :::
 
 Theo chiều ngược lại, mỗi mũi tên giữa các vành cho một mũi tên giữa các không gian (@fig:aff-duality).
@@ -40,7 +40,7 @@ giao hoán. Theo tính chất phổ dụng (@thm:lclz-universal), đồng cấu 
 
 *Ánh xạ trên các điểm.* Cho trước $\varphi$. Với $x \in X$, gọi $\varphi_x : A \to \mathcal{O}_{X,x}$ là hợp thành của $\varphi$ với ánh xạ đến thớ. Vành $\mathcal{O}_{X,x}$ là vành địa phương, nên nó có iđêan nguyên tố $\mathfrak{m}_x$, và $\varphi_x^{-1}(\mathfrak{m}_x)$ là một iđêan nguyên tố của $A$. Gọi $f(x)$ là điểm này của $Y$. Đây là quy tắc @eq:aff-point-map. Với $a \in A$ ta có
 $$ f^{-1}(D(a)) = \{ x \in X : \varphi(a)(x) \ne 0 \} = X_{\varphi(a)} , $$ {#eq:aff-preimage}
-và tập này là mở theo @prop:lrs-invertible. Các tập $D(a)$ là một cơ sở, nên $f$ liên tục.
+và tập này mở theo @prop:lrs-invertible. Các tập $D(a)$ tạo thành một cơ sở, nên $f$ liên tục.
 
 *Ánh xạ giữa các bó.* Theo cùng mệnh đề đó, $\varphi(a)$ là một phần tử khả nghịch trên $X_{\varphi(a)}$. Vậy có đúng một đồng cấu
 $$ A_a \to \mathcal{O}_X(X_{\varphi(a)}) , \qquad b/a^n \mapsto \varphi(b) \varphi(a)^{-n} , $$ {#eq:aff-sheaf-map}
@@ -54,7 +54,7 @@ Với $s \notin \mathfrak{p}$, mầm $\varphi_x(s)$ không nằm trong $\mathfra
 Các vành địa phương được dùng ở hai chỗ. Việc $\mathcal{O}_{X,x}$ là một vành địa phương cho ta một iđêan nguyên tố, và do đó một điểm $f(x)$. Việc một cấu xạ là địa phương trên các thớ của bó buộc $f(x)$ phải là điểm này. Nếu thiếu điều kiện thứ hai thì định lý sai.
 
 ::: pitfall pit:aff-not-local (Các cấu xạ giữa các không gian vành không đến từ đồng cấu nào)
-Cho $R$ là một vành định giá rời rạc với trường các thương $K$. Không gian $\operatorname{Spec} R$ có điểm đóng $s$ của iđêan tối đại và điểm tổng quát $\eta$, với các thớ của bó cấu trúc là $R$ và $K$. Đó là không gian hai điểm của @ex:lrs-not-local. Có hai cấu xạ giữa các không gian vành từ $\operatorname{Spec} K$ đến $\operatorname{Spec} R$ cho phép bao hàm $R \to K$ trên các hàm toàn cục. Một cấu xạ đi đến $\eta$ và cấu xạ kia đi đến $s$. Theo @eq:aff-point-map, chỉ cấu xạ thứ nhất là một cấu xạ giữa các không gian vành địa phương, vì hạt nhân của $R \to K$ là $(0)$.
+Cho $R$ là một vành định giá rời rạc với trường các thương $K$. Không gian $\operatorname{Spec} R$ có điểm đóng $s$ của iđêan tối đại và điểm tổng quát $\eta$, với các thớ của bó cấu trúc là $R$ và $K$. Đó là không gian hai điểm của @ex:lrs-not-local. Có hai cấu xạ giữa các không gian vành từ $\operatorname{Spec} K$ đến $\operatorname{Spec} R$ cảm sinh phép bao hàm $R \to K$ trên các hàm toàn cục. Một cấu xạ đi đến $\eta$ và cấu xạ kia đi đến $s$. Theo @eq:aff-point-map, chỉ cấu xạ thứ nhất là một cấu xạ giữa các không gian vành địa phương, vì hạt nhân của $R \to K$ là $(0)$.
 :::
 
 Song ánh @eq:aff-adjunction tương thích với phép hợp thành. Với một cấu xạ $h : X' \to X$ ta có $(f \circ h)^\flat = h^\flat \circ f^\flat$ trên các hàm toàn cục. Với một đồng cấu $\psi : A' \to A$, hợp thành của $X \to \operatorname{Spec} A$ với $\operatorname{Spec} A \to \operatorname{Spec} A'$ ứng với $\varphi \circ \psi$. Vậy $\Gamma$ và $\operatorname{Spec}$ là các hàm tử liên hợp. Trong @exr:aff-unit-counit bạn tìm đơn vị và đối đơn vị của phép liên hợp này.
@@ -78,7 +78,7 @@ Cho $X$ là một không gian vành địa phương và $B = \Gamma(X, \mathcal{
 ::: proof
 Nếu $u_X$ là một đẳng cấu thì $X$ là afin theo định nghĩa. Ngược lại, cho $g : X \to \operatorname{Spec} A$ là một đẳng cấu. Khi đó $\varphi = g^\flat : A \to B$ là một đẳng cấu vành, và nó cho một đẳng cấu $h : \operatorname{Spec} B \to \operatorname{Spec} A$. Hợp thành $h \circ u_X$ ứng với $\varphi$, và $g$ cũng vậy. Vậy $h \circ u_X = g$, và $u_X = h^{-1} \circ g$ là một đẳng cấu.
 
-Từ $\mathbb{Z}$ có đúng một đồng cấu đến mỗi vành, nên có đúng một cấu xạ $X \to \operatorname{Spec}\mathbb{Z}$. Không gian rỗng có đúng một ánh xạ liên tục đến mỗi không gian $Y$, và $f^\flat$ chỉ có đích là vành không.
+Từ $\mathbb{Z}$ có đúng một đồng cấu đến mỗi vành, nên có đúng một cấu xạ $X \to \operatorname{Spec}\mathbb{Z}$. Không gian rỗng có đúng một ánh xạ liên tục đến mỗi không gian $Y$, và đích của $f^\flat$ chỉ có thể là vành không.
 :::
 
 Vậy mỗi không gian vành địa phương nằm trên $\operatorname{Spec}\mathbb{Z}$ theo đúng một cách. Một điểm $x$ được gửi đến iđêan nguyên tố $(p)$ với $p = \operatorname{char}\kappa(x)$, hoặc đến $(0)$ nếu đặc số là $0$. Với $\operatorname{Spec}\mathbb{Z}[x]$, đó là các thớ trong @fig:aff-zx.

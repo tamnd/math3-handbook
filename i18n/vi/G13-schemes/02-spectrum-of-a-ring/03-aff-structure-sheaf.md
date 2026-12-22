@@ -19,8 +19,8 @@ Với một vành tổng quát, không có trường nào chứa mọi phân th�
 ::: lemma lem:aff-basic-inclusion (Bao hàm giữa các tập mở cơ bản)
 Cho $f, g \in A$. Các điều sau tương đương.
 
-1. $D(f) \subseteq D(g)$.
-2. $f^n = bg$ với $n \ge 1$ và $b \in A$ nào đó.
+1. Ta có $D(f) \subseteq D(g)$.
+2. Ta có $f^n = bg$ với $n \ge 1$ và $b \in A$ nào đó.
 3. Ảnh của $g$ trong $A_f$ là một phần tử khả nghịch.
 :::
 
@@ -76,7 +76,7 @@ là khớp. Ở đây $\alpha(m) = (m/1)_i$, và $\beta$ gửi $(m_i)_i$ đến 
 *Các lũy thừa.* Với mỗi $N \ge 1$, các lũy thừa $f_1^N, \dots, f_n^N$ cũng sinh ra iđêan đơn vị. Nếu không thì có một iđêan tối đại chứa mọi $f_i^N$. Iđêan này nguyên tố, nên nó chứa mọi $f_i$, và điều đó không thể xảy ra. Vậy ta có một hệ thức
 $$ 1 = c_1 f_1^N + \dots + c_n f_n^N , \qquad c_i \in A . $$ {#eq:aff-relation}
 
-*Tính đơn ánh.* Cho $m \in M$ với $m/1 = 0$ trong $M_{f_i}$ với mọi $i$. Với mỗi $i$ có một số mũ $N_i$ với $f_i^{N_i} m = 0$. Lấy $N \ge 1$ không nhỏ hơn mọi $N_i$. Khi đó @eq:aff-relation cho $m = \sum_i c_i f_i^N m = 0$.
+*Tính đơn ánh.* Cho $m \in M$ với $m/1 = 0$ trong $M_{f_i}$ với mọi $i$. Với mỗi $i$ có một số mũ $N_i$ sao cho $f_i^{N_i} m = 0$. Lấy $N \ge 1$ không nhỏ hơn mọi $N_i$. Khi đó @eq:aff-relation cho $m = \sum_i c_i f_i^N m = 0$.
 
 *Hợp thành bằng không.* Các ảnh của $m/1$ trong $M_{f_i f_j}$, từ $M_{f_i}$ và từ $M_{f_j}$, đều là $m/1$.
 
@@ -97,7 +97,7 @@ Chứng minh này dùng ba lần việc chỉ có hữu hạn $f_i$. Số mũ $N
 Cho $A$ là một vành và $X = \operatorname{Spec} A$.
 
 1. Có một bó vành $\mathcal{O}_X$ trên $X$ với $\mathcal{O}_X(D(f)) = A_f$ với mọi $f \in A$, và với các ánh xạ thu hẹp giữa các vành này tương thích với các đồng cấu từ $A$. Bó này là duy nhất sai khác một đẳng cấu duy nhất. Nói riêng, $\Gamma(X, \mathcal{O}_X) = A$.
-2. Cho $x \in X$ là điểm của iđêan nguyên tố $\mathfrak{p}$. Thớ $\mathcal{O}_{X,x}$ của bó này là $A_{\mathfrak{p}}$. Vậy $(X, \mathcal{O}_X)$ là một không gian vành địa phương, và các trường thặng dư cùng các giá trị của nó là các trường và các giá trị trong @def:aff-residue-field.
+2. Cho $x \in X$ là điểm ứng với iđêan nguyên tố $\mathfrak{p}$. Thớ $\mathcal{O}_{X,x}$ của bó này là $A_{\mathfrak{p}}$. Vậy $(X, \mathcal{O}_X)$ là một không gian vành địa phương, và các trường thặng dư cùng các giá trị của nó là các trường và các giá trị trong @def:aff-residue-field.
 :::
 
 ::: proof
@@ -105,7 +105,7 @@ Cho $A$ là một vành và $X = \operatorname{Spec} A$.
 
 *Rút về các phủ hữu hạn.* Mỗi $D(f)$ là tựa compact. Vậy mỗi phủ của một phần tử của $\mathcal{B}$ bằng các phần tử của $\mathcal{B}$ có một phủ con hữu hạn, và theo @prop:lrs-finite-covers ta chỉ cần kiểm tra các phủ hữu hạn.
 
-*Các phủ hữu hạn.* Cho $D(f) = D(f_1) \cup \dots \cup D(f_n)$. Một iđêan nguyên tố chứa mọi $f_i$ thì chứa $f$. Vậy $f$ nằm trong căn của $(f_1, \dots, f_n)$ (@cor:prsp-radical-primes), và ta có $f^r = \sum_i d_i f_i$ với $r \ge 1$ và $d_i \in A$. Trong $A_f$ điều này cho $1 = \sum_i (d_i/f^r) f_i$, nên các ảnh của các $f_i$ sinh ra iđêan đơn vị của $A_f$. Ta áp dụng @thm:aff-exact cho vành $A_f$, cho $A_f$ như một môđun trên chính nó và cho các ảnh này. Địa phương hóa của $A_f$ tại $f_i$ là $A_{f f_i}$, và đó là $\mathcal{O}(D(f f_i)) = \mathcal{O}(D(f_i))$ vì $D(f_i) \subseteq D(f)$. Tương tự, địa phương hóa tại $f_i f_j$ là $\mathcal{O}(D(f_i) \cap D(f_j))$. Các phép đồng nhất này tương thích với các đồng cấu từ $A$, nên các ánh xạ trong dãy đến từ các ánh xạ thu hẹp. Vậy dãy khớp @eq:aff-exact nói điều sau: một họ các hàm $s_i \in \mathcal{O}(D(f_i))$ có các thu hẹp bằng nhau lên các phần giao thì đến từ đúng một hàm trong $\mathcal{O}(D(f))$. Đây là điều kiện của một bó trên $\mathcal{B}$. Trường hợp $n = 0$ là phủ rỗng của $D(f) = \varnothing$, khi đó $f$ lũy linh và $A_f = 0$ có một phần tử.
+*Các phủ hữu hạn.* Cho $D(f) = D(f_1) \cup \dots \cup D(f_n)$. Một iđêan nguyên tố chứa mọi $f_i$ thì chứa $f$. Vậy $f$ nằm trong căn của $(f_1, \dots, f_n)$ (@cor:prsp-radical-primes), và ta có $f^r = \sum_i d_i f_i$ với $r \ge 1$ và $d_i \in A$. Trong $A_f$ điều này cho $1 = \sum_i (d_i/f^r) f_i$, nên các ảnh của các $f_i$ sinh ra iđêan đơn vị của $A_f$. Ta áp dụng @thm:aff-exact cho vành $A_f$, cho $A_f$ như một môđun trên chính nó và cho các ảnh này. Địa phương hóa của $A_f$ tại $f_i$ là $A_{f f_i}$, và đó là $\mathcal{O}(D(f f_i)) = \mathcal{O}(D(f_i))$ vì $D(f_i) \subseteq D(f)$. Tương tự, địa phương hóa tại $f_i f_j$ là $\mathcal{O}(D(f_i) \cap D(f_j))$. Các phép đồng nhất hóa này tương thích với các đồng cấu từ $A$, nên các ánh xạ trong dãy đến từ các ánh xạ thu hẹp. Vậy dãy khớp @eq:aff-exact nói điều sau: một họ các hàm $s_i \in \mathcal{O}(D(f_i))$ có các thu hẹp lên các phần giao bằng nhau thì đến từ đúng một hàm trong $\mathcal{O}(D(f))$. Đây là điều kiện của một bó trên $\mathcal{B}$. Trường hợp $n = 0$ là phủ rỗng của $D(f) = \varnothing$, khi đó $f$ lũy linh và $A_f = 0$ có một phần tử.
 
 2. Theo @thm:lrs-basis, thớ tại $x$ là đối giới hạn của các vành $A_f$ với $f \notin \mathfrak{p}$. Mỗi $f$ như vậy là một phần tử khả nghịch trong $A_{\mathfrak{p}}$, nên có các đồng cấu $A_f \to A_{\mathfrak{p}}$ tương thích với các thu hẹp, và chúng cho một đồng cấu $\mathcal{O}_{X,x} \to A_{\mathfrak{p}}$. Nó là toàn ánh, vì $a/s$ với $s \notin \mathfrak{p}$ đến từ $A_s$. Nó là đơn ánh: nếu $a/f^n$ được gửi đến $0$ thì $sa = 0$ với một $s \notin \mathfrak{p}$ nào đó. Vậy $a/f^n$ là $0$ trong $A_{sf}$, và $D(sf)$ chứa $x$. Do đó mầm tại $x$ là $0$.
 
@@ -118,7 +118,7 @@ Cùng chứng minh đó dùng được cho một môđun. Khi thay $\mathcal{O}(
 Bó $\mathcal{O}_X$ của @thm:aff-structure-sheaf là **bó cấu trúc của một phổ** $X = \operatorname{Spec} A$. Từ đây $\operatorname{Spec} A$ có nghĩa là không gian vành địa phương $(\operatorname{Spec} A, \mathcal{O}_{\operatorname{Spec} A})$. Một **lược đồ afin** là một không gian vành địa phương đẳng cấu với $\operatorname{Spec} A$ với một vành $A$ nào đó. Một *cấu xạ giữa các lược đồ afin* là một cấu xạ giữa các không gian vành địa phương.
 :::
 
-Vành không cho không gian rỗng, với vành không là vành các hàm duy nhất của nó. Vậy không gian rỗng với vành này là một lược đồ afin, $\operatorname{Spec} 0 = \varnothing$. Một trường $k$ cho một điểm với vành $k$. Các trường đẳng cấu cho các lược đồ đẳng cấu, nhưng $\operatorname{Spec}\mathbb{Q}$ và $\operatorname{Spec}\mathbb{R}$ khác nhau, dù mỗi cái chỉ là một điểm.
+Với vành không, ta được không gian rỗng, và vành các hàm duy nhất của không gian này là vành không. Vậy không gian rỗng với vành này là một lược đồ afin, $\operatorname{Spec} 0 = \varnothing$. Một trường $k$ cho một điểm với vành $k$. Các trường đẳng cấu cho các lược đồ đẳng cấu, nhưng $\operatorname{Spec}\mathbb{Q}$ và $\operatorname{Spec}\mathbb{R}$ khác nhau, dù mỗi không gian chỉ là một điểm.
 
 ::: proposition prop:aff-basic-affine (Các tập mở cơ bản là afin)
 Cho $X = \operatorname{Spec} A$ và $f \in A$. Không gian con mở $(D(f), \mathcal{O}_X|_{D(f)})$ đẳng cấu với $\operatorname{Spec} A_f$.

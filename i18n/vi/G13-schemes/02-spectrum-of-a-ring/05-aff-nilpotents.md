@@ -23,7 +23,7 @@ Cho $I$ là một iđêan của $A$, cho $X = \operatorname{Spec} A$, $Z = \oper
 Phần 1 là phần 2 của @prop:prsp-functorial. Với phần 2, đồng cấu trên $D(a)$ là $A_a \to (A/I)_{\bar a}$ theo @cor:aff-duality, và $(A/I)_{\bar a} = A_a/IA_a$ theo @prop:lclz-operations. Nó là toàn ánh. Một cấu xạ các bó là toàn ánh trên mọi tập của một cơ sở thì là toàn ánh trên các thớ của bó. Với phần 3, ta dùng @thm:aff-adjunction cho $X$ và cho $Z$. Các cách phân tích $g$ qua $i$ là các cách phân tích $\varphi$ qua $A \to A/I$. Có một cách nếu $\varphi(I) = 0$, và không có cách nào trong trường hợp còn lại. Phần 4 là phần 3 với $T = \operatorname{Spec} A/J$, ở đó $\varphi : A \to A/J$ có hạt nhân $J$.
 :::
 
-Vậy các lược đồ con đóng của $\operatorname{Spec} A$ giữ lại iđêan, chứ không chỉ căn của nó. Iđêan càng lớn thì lược đồ con càng nhỏ. Trong mọi lược đồ con đóng có tập điểm $V(I)$ có một lược đồ con nhỏ nhất. Nó ứng với iđêan $\operatorname{rad}(I)$, và nó là lược đồ con duy nhất mà vành không có phần tử lũy linh nào ngoài $0$.
+Vậy các lược đồ con đóng của $\operatorname{Spec} A$ giữ lại iđêan, chứ không chỉ căn của nó. Iđêan càng lớn thì lược đồ con càng nhỏ. Trong số các lược đồ con đóng có tập điểm $V(I)$, có một lược đồ con nhỏ nhất. Nó ứng với iđêan $\operatorname{rad}(I)$, và nó là lược đồ con duy nhất có vành không chứa phần tử lũy linh nào ngoài $0$.
 
 ## Các điểm có hướng
 
@@ -33,7 +33,7 @@ Vành **các số đối ngẫu** trên một vành $R$ là $R[\varepsilon] = R[
 Cho $I$ là một iđêan lũy linh của một vành $A$, tức là $I^n = 0$ với một $n \ge 1$ nào đó. Khi đó $\operatorname{Spec} A$ là một **phép làm dày vô cùng bé** của lược đồ con đóng $\operatorname{Spec} A/I$ của nó. Nó là một phép làm dày *cấp một* nếu $I^2 = 0$.
 :::
 
-Một iđêan lũy linh nằm trong mỗi iđêan nguyên tố, nên $V(I) = \operatorname{Spec} A$. Một lược đồ con đóng và phép làm dày của nó có cùng các điểm và cùng các tập mở, và chúng chỉ khác nhau ở các hàm. Các lược đồ $\operatorname{Spec} k[\varepsilon]$ và $\operatorname{Spec}\mathbb{Z}/9$ là các phép làm dày cấp một của $\operatorname{Spec} k$ và $\operatorname{Spec}\mathbb{F}_3$, với các iđêan $(\varepsilon)$ và $(3)$. Vành $\mathbb{Z}/9$ không có dạng $k[\varepsilon]$. Nếu có thì trường $k$ là trường thặng dư $\mathbb{F}_3$, và khi đó $3 = 0$ trong $k[\varepsilon]$. Nhưng $3 \ne 0$ trong $\mathbb{Z}/9$.
+Một iđêan lũy linh nằm trong mỗi iđêan nguyên tố, nên $V(I) = \operatorname{Spec} A$. Một lược đồ con đóng và phép làm dày của nó có cùng các điểm và cùng các tập mở, và chúng chỉ khác nhau ở các hàm. Các lược đồ $\operatorname{Spec} k[\varepsilon]$ và $\operatorname{Spec}\mathbb{Z}/9$ là các phép làm dày cấp một của $\operatorname{Spec} k$ và $\operatorname{Spec}\mathbb{F}_3$, với các iđêan $(\varepsilon)$ và $(3)$. Vành $\mathbb{Z}/9$ không có dạng $k[\varepsilon]$. Nếu có thì trường $k$ phải là trường thặng dư $\mathbb{F}_3$, và khi đó $3 = 0$ trong $k[\varepsilon]$. Nhưng $3 \ne 0$ trong $\mathbb{Z}/9$.
 
 ::: example ex:aff-thickenings (Các phép làm dày của một điểm)
 1. *Trên đường thẳng.* Lược đồ con đóng $\operatorname{Spec} k[x]/(x^n)$ của đường thẳng có một điểm. Thu hẹp của một đa thức $c_0 + c_1x + c_2x^2 + \dots$ lên nó là $c_0 + \dots + c_{n - 1}x^{n - 1}$. Đây là đa thức Taylor có bậc nhiều nhất $n - 1$.
@@ -47,7 +47,7 @@ Phép làm dày này nhớ giá trị tại gốc tọa độ và mọi đạo h
 Trái: điểm $0$ trên đường thẳng và hai phép làm dày của nó, cùng với các vành. Phải: một điểm trong mặt phẳng, phép làm dày cấp một của nó, và ba lược đồ con đóng $\operatorname{Spec} k[\varepsilon]$ trong đó. Mọi lược đồ ở bên trái có cùng một không gian, nên kích thước của một thanh biểu thị vành.
 :::
 
-Vậy một cấu xạ từ $\operatorname{Spec} k[\varepsilon]$ đến một lược đồ phải là một điểm cùng với một vectơ tiếp xúc. Với đường thẳng afin trên một trường đóng đại số $k$, điều này được chứng tỏ trong @ex:lrs-tangent cho các cấu xạ $k$-tuyến tính.
+Vậy một cấu xạ từ $\operatorname{Spec} k[\varepsilon]$ đến một lược đồ chắc hẳn là một điểm cùng với một vectơ tiếp xúc. Với đường thẳng afin trên một trường đóng đại số $k$, điều này được chứng tỏ trong @ex:lrs-tangent cho các cấu xạ $k$-tuyến tính.
 
 ## Một đường thẳng với một điểm nhúng
 
@@ -56,20 +56,20 @@ Các hàm lũy linh có thể chỉ sống trên một phần của một không
 ::: example ex:aff-embedded (Ba iđêan với cùng một tập không điểm)
 Trong mặt phẳng trên $k$, xét các iđêan
 $$ (x^2) \subseteq (x^2, xy) \subseteq (x) . $$
-Một iđêan nguyên tố chứa $x^2$ thì chứa $x$, nên mỗi tập đóng trong ba tập đóng này là đường thẳng $x = 0$. Các lược đồ con đóng thì khác nhau (@fig:aff-embedded).
+Một iđêan nguyên tố chứa $x^2$ thì chứa $x$, nên cả ba tập đóng đều là đường thẳng $x = 0$. Các lược đồ con đóng thì khác nhau (@fig:aff-embedded).
 
 1. Vành $k[x, y]/(x) = k[y]$ là vành của đường thẳng.
 2. Vành $k[x, y]/(x^2)$ có cơ sở $y^j, xy^j$ với $j \ge 0$. Một hàm $F$ thu hẹp thành $F(0, y) + F_x(0, y) \, x$. Đây là một đường thẳng với một hướng tại mỗi điểm.
-3. Vành $A = k[x, y]/(x^2, xy)$ có cơ sở $x, 1, y, y^2, \dots$. Một hàm thu hẹp thành $F(0, y) + F_x(0, 0) \, x$. Vậy ta chỉ thấy hướng tại gốc tọa độ.
+3. Vành $A = k[x, y]/(x^2, xy)$ có cơ sở $x, 1, y, y^2, \dots$. Một hàm thu hẹp thành $F(0, y) + F_x(0, 0) \, x$. Vậy chỉ tại gốc tọa độ ta mới thấy hướng.
 
-Trong $A$ hàm $x$ khác $0$, nhưng $xy = 0$. Trên $D(y)$ phần tử $y$ là một phần tử khả nghịch, nên $x$ là $0$ trong $A_y$. Do đó $x$ là $0$ trên đường thẳng bỏ đi gốc tọa độ. Giá của $x$ (@prop:lrs-support) là gốc tọa độ, và $\operatorname{Spec} A$ là đường thẳng với một điểm được làm dày trên đó. Bên ngoài điểm này vành không có hàm lũy linh nào khác không: $A_y = k[y]_y$.
+Trong $A$ hàm $x$ khác $0$, nhưng $xy = 0$. Trên $D(y)$ phần tử $y$ là một phần tử khả nghịch, nên $x$ là $0$ trong $A_y$. Do đó $x$ là $0$ trên đường thẳng bỏ đi gốc tọa độ. Giá của $x$ (@prop:lrs-support) là gốc tọa độ, và $\operatorname{Spec} A$ là đường thẳng với một điểm được làm dày trên đó. Bên ngoài điểm này, mọi hàm lũy linh đều bằng không: $A_y = k[y]_y$.
 :::
 
 ::: figure fig:aff-embedded {fig=g13-aff-embedded width=0.95}
 Ba lược đồ con đóng của mặt phẳng có cùng các điểm, đó là đường thẳng $x = 0$. Trái: đường thẳng. Giữa: iđêan $(x^2, xy)$ cho đường thẳng với một điểm được làm dày. Phải: iđêan $(x^2)$ làm dày đường thẳng tại mọi điểm. Một mũi tên biểu thị một đạo hàm mà một hàm trên lược đồ con nhớ được.
 :::
 
-## Các giao nhớ sự tiếp xúc
+## Giao nhớ sự tiếp xúc
 
 Với hai tập đóng ta có $V(I) \cap V(J) = V(I + J)$. Vậy iđêan $I + J$ là ứng viên tự nhiên cho giao của hai lược đồ con đóng. Phần 3 của @prop:aff-closed khẳng định điều này. Một cấu xạ đến $X$ phân tích qua cả hai lược đồ con khi và chỉ khi $\varphi(I) = 0$ và $\varphi(J) = 0$, tức là khi $\varphi(I + J) = 0$. Ta gọi $\operatorname{Spec} A/(I + J)$ là *giao theo nghĩa lược đồ* của hai lược đồ con đó.
 
