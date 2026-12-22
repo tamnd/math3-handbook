@@ -27,7 +27,7 @@ Let $(a, b)$ be a bounded interval, $m \in \{1, 2\}$, and $g \in L^2(a, b)$ with
 :::
 
 ::: proof
-For $m = 1$ the hypothesis says that $\bar g$ has the weak derivative $0$ (@def:esb-weak-derivative), so $g$ is constant by @prop:esb-constant. Let $m = 2$, and fix $\psi_0 \in C_c^\infty(a, b)$ with $\int \psi_0 = 1$. For $\chi \in C_c^\infty(a, b)$ the function $\chi - (\int \chi) \psi_0$ has the integral $0$, so it is $\varphi'$ for $\varphi(x) = \int_a^x (\chi - (\int \chi) \psi_0)$, which lies in $C_c^\infty(a, b)$. The hypothesis for this $\varphi$ gives $\int \bar g \, \chi' = c \int \chi$ with $c = \int \bar g \, \psi_0'$. Since $\int x \chi' = - \int \chi$, the function $\bar g + c x$ has the weak derivative $0$, and the case $m = 1$ applies to it.
+Fix $\psi_0 \in C_c^\infty(a, b)$ with $\int \psi_0 = 1$. For $\chi \in C_c^\infty(a, b)$ the function $\chi - (\int \chi) \psi_0$ has the integral $0$, so it is $\varphi'$ for $\varphi(x) = \int_a^x (\chi - (\int \chi) \psi_0)$, which lies in $C_c^\infty(a, b)$. For $m = 1$ the hypothesis for this $\varphi$ gives $\int (\bar g - k) \chi = 0$ with $k = \int \bar g \, \psi_0$. Since $C_c^\infty(a, b)$ is dense in $L^2(a, b)$, $\bar g = k$ almost everywhere. For $m = 2$ the hypothesis for the same $\varphi$ gives $\int \bar g \, \chi' = c \int \chi$ with $c = \int \bar g \, \psi_0'$. Since $\int x \chi' = - \int \chi$, the function $\bar g + c x$ satisfies the hypothesis with $m = 1$, so it is constant.
 :::
 
 ::: example ex:sadj-momentum-adjoint (The adjoint of the minimal momentum)
