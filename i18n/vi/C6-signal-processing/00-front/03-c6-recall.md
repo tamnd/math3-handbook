@@ -1,7 +1,7 @@
 ---
 title: "Những gì C6 nhắc lại từ các cuốn trước"
 source: content/C6-signal-processing/00-front/03-c6-recall.md
-source_hash: "10be274a"
+source_hash: "3db335d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,9 @@ Cuốn sách này không định nghĩa lại những gì N8, C3, P1, C4 và ph�
 
 **Biến đổi Hilbert.** Trên $L^2(\mathbb{R})$, nó nhân biến đổi Fourier với $-i \operatorname{sgn}(\xi)$ (@def:plch-hilbert). Nó là một toán tử unita, và nó đưa hàm thực đến hàm thực (@thm:plch-hilbert-unitary). Chương 6 cộng $i$ lần biến đổi Hilbert vào một tín hiệu thực và đọc tần số tại mỗi thời điểm từ tổng đó.
 
-**Tính bất định.** N8, Chương 11 chứng minh bất đẳng thức Heisenberg: một hàm và biến đổi Fourier của nó không thể cùng tập trung gần một điểm. Mục 11.7 của nó định nghĩa biến đổi Fourier thời gian ngắn với một cửa sổ Gauss. Chương 6 bắt đầu từ cả hai.
+**Tính bất định.** Độ trải $\Delta(f)$ của một hàm $f \ne 0$ trong $L^2(\mathbb{R})$ là độ lệch chuẩn của mật độ $|f|^2/\|f\|^2$ (@def:uncp-spread). Bất đẳng thức Heisenberg nói rằng $\Delta(f)\, \Delta(\hat f) \ge \frac{1}{4\pi}$ (@thm:uncp-heisenberg). Đẳng thức xảy ra đúng khi hàm là một hàm Gauss được dời chỗ và nhân với một sóng thuần (@prop:uncp-equality).
+
+**Thời gian và tần số cùng lúc.** Biến đổi Fourier thời gian ngắn của $f$ với cửa sổ $g$ là $V_g f(x, \xi) = \int f(t)\, \overline{g(t - x)}\, e^{-2\pi i t\xi}\, dt$ (@def:uncp-stft). Với $f, g \in L^2(\mathbb{R})$, tích phân của $|V_g f|^2$ trên mặt phẳng là $\|f\|^2 \|g\|^2$ (@prop:uncp-stft-inversion). N8 chủ yếu làm việc với một cửa sổ Gauss, và Chương 6 lấy một cửa sổ tổng quát.
 
 ## Dùng từ Chương 7 trở đi
 

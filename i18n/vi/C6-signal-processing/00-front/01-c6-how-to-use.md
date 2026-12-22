@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C6-signal-processing/00-front/01-c6-how-to-use.md
-source_hash: "62a622cd"
+source_hash: "3a436083"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,16 +26,18 @@ Khi học xong cuốn sách, bạn có thể:
 - thiết kế một bộ lọc bằng một cửa sổ, bằng bình phương tối thiểu hoặc với sai số lớn nhất nhỏ nhất, và tính bộ lọc tuyến tính tốt nhất chống nhiễu;
 - chuyển qua lại giữa một phương trình sai phân, các cực điểm và không điểm của nó và đáp ứng tần số của nó, kiểm tra tính ổn định mà không tìm nghiệm, và phân tích một phổ công suất thành thừa số;
 - tính và nghịch đảo một biến đổi Fourier thời gian ngắn, làm việc với các khung, và chứng minh rằng không cơ sở trực chuẩn kiểu Gabor nào định vị tốt cả theo thời gian lẫn theo tần số;
-- dựng một cơ sở sóng con trực chuẩn từ một bộ lọc, tính toán với nó trong thời gian tuyến tính, và chứng minh rằng $p$ mômen triệt tiêu cần một bộ lọc có $2p$ hệ số và một bộ lọc như vậy tồn tại với mỗi $p$ (Daubechies);
+- dựng một cơ sở sóng con trực chuẩn từ một bộ lọc, và tính toán với nó trong thời gian tuyến tính;
+- chứng minh rằng $p$ mômen triệt tiêu cần một bộ lọc có $2p$ hệ số và một bộ lọc như vậy tồn tại với mỗi $p$ (Daubechies);
 - làm mờ, làm nét, phục hồi và nén một bức ảnh, và dựng lại một bức ảnh từ các hình chiếu của nó;
 - đo độ thưa của một tín hiệu, loại bỏ nhiễu bằng một ngưỡng, và chứng minh khi nào các phương pháp tham lam và phép cực tiểu hóa $\ell^1$ tìm ra cách biểu diễn thưa nhất;
-- chứng minh rằng phép cực tiểu hóa $\ell^1$ khôi phục mọi vectơ thưa khi ma trận có tính đẳng cự hạn chế với một hằng số đủ nhỏ, và chứng minh rằng các ma trận ngẫu nhiên có đủ nhiều hàng có tính chất này với xác suất cao.
+- chứng minh rằng phép cực tiểu hóa $\ell^1$ khôi phục mọi vectơ thưa khi ma trận có tính đẳng cự hạn chế với một hằng số đủ nhỏ;
+- chứng minh rằng các ma trận ngẫu nhiên có đủ nhiều hàng có tính chất này với xác suất cao.
 
 ## Cuốn sách này dành cho ai
 
 Cuốn sách dành cho sinh viên năm thứ tư đại học đã học xong N8 Giải tích Fourier, C3 Đại số tuyến tính số, P1 Xác suất và C4 Tối ưu hóa. Bạn không cần đã học kỹ thuật điện hay xử lý ảnh. Nó cũng dành cho các kỹ sư muốn có các chứng minh đằng sau công cụ của mình, và cho người lớn tự học. Bạn có thể học cùng bạn bè hay một lớp, cùng nghe các bộ lọc và so sánh các bức ảnh.
 
-Từ N8 bạn cần phần cốt lõi, tức các Chương 1, 2, 3, 5 và 6. Bạn cũng cần các Mục 4.2, 4.5, 4.6, 7.1 đến 7.3 và 7.6, Chương 9, và các Mục 11.1, 11.2, 11.6 và 11.7. Các phần này có chuỗi Fourier và biến đổi Fourier, định lý Plancherel, định lý lấy mẫu và phép biến đổi trên các nhóm hữu hạn. Chương 6 bắt đầu từ các Mục 11.1, 11.2 và 11.7, và Mục 9.5 dùng Mục 11.6. Lộ trình đến C6 trong N8 không nêu các Mục 4.2, 11.1, 11.2 và 11.6, nên hãy đọc cả bốn mục này.
+Từ N8 bạn cần phần cốt lõi, tức các Chương 1, 2, 3, 5 và 6. Bạn cũng cần các Mục 4.1, 4.2, 4.5, 4.6, 7.1 đến 7.3 và 7.6, Chương 9, và các Mục 11.1, 11.2, 11.6 và 11.7. Các phần này có chuỗi Fourier và biến đổi Fourier, định lý Plancherel, định lý lấy mẫu và phép biến đổi trên các nhóm hữu hạn. Chương 6 bắt đầu từ các Mục 11.1, 11.2 và 11.7, và Mục 9.5 dùng Mục 11.6. Lộ trình đến C6 trong N8 không nêu các Mục 4.2 và 11.6, nên hãy đọc cả hai mục này.
 
 Từ C3 bạn cần các Chương 1, 2, 4, 5, 12 và 13. Các chương này có số điều kiện, sai số làm tròn, bình phương tối thiểu, phân tích giá trị kỳ dị, gradient liên hợp và tiền điều kiện.
 

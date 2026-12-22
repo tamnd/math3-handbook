@@ -22,7 +22,8 @@ When you finish the book, you can:
 - design a filter by a window, by least squares or with the smallest largest error, and compute the best linear filter against noise;
 - pass between a difference equation, its poles and zeros and its frequency response, test stability without finding roots, and factor a power spectrum;
 - compute and invert a short-time Fourier transform, work with frames, and prove that no orthonormal basis of Gabor type is well located in both time and frequency;
-- build an orthonormal wavelet basis from a filter, compute with it in linear time, and prove that $p$ vanishing moments need a filter with $2p$ taps and that such a filter exists for each $p$ (Daubechies);
+- build an orthonormal wavelet basis from a filter, and compute with it in linear time;
+- prove that $p$ vanishing moments need a filter with $2p$ taps and that such a filter exists for each $p$ (Daubechies);
 - blur, sharpen, restore and compress an image, and reconstruct a picture from its projections;
 - measure how sparse a signal is, remove noise by a threshold, and prove when greedy methods and $\ell^1$ minimization find the sparsest representation;
 - prove that $\ell^1$ minimization recovers every sparse vector when the matrix has the restricted isometry property with a small enough constant;
@@ -32,7 +33,7 @@ When you finish the book, you can:
 
 The book is for students in the fourth year of university who have finished N8 Fourier Analysis, C3 Numerical Linear Algebra, P1 Probability and C4 Optimization. You need not have studied electrical engineering or image processing. It is also for engineers who want the proofs behind their tools, and for adults who learn on their own. You may study with friends or a class, listen to the filters together and compare the pictures.
 
-From N8 you need the core, which is Chapters 1, 2, 3, 5 and 6. You also need Sections 4.2, 4.5, 4.6, 7.1 to 7.3 and 7.6, Chapter 9, and Sections 11.1, 11.2, 11.6 and 11.7. They hold the Fourier series and the Fourier transform, Plancherel's theorem, the sampling theorem and the transform on finite groups. Chapter 6 starts from Sections 11.1, 11.2 and 11.7, and Section 9.5 uses Section 11.6. The path to C6 in N8 does not name Sections 4.2, 11.1, 11.2 and 11.6, so read these four too.
+From N8 you need the core, which is Chapters 1, 2, 3, 5 and 6. You also need Sections 4.1, 4.2, 4.5, 4.6, 7.1 to 7.3 and 7.6, Chapter 9, and Sections 11.1, 11.2, 11.6 and 11.7. They hold the Fourier series and the Fourier transform, Plancherel's theorem, the sampling theorem and the transform on finite groups. Chapter 6 starts from Sections 11.1, 11.2 and 11.7, and Section 9.5 uses Section 11.6. The path to C6 in N8 does not name Sections 4.2 and 11.6, so read these two as well.
 
 From C3 you need Chapters 1, 2, 4, 5, 12 and 13. They hold condition numbers, rounding errors, least squares, the singular value decomposition, conjugate gradients and preconditioning.
 

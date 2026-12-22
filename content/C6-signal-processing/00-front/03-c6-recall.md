@@ -80,7 +80,9 @@ This book does not define again what N8, C3, P1, C4 and the rest of its closure 
 
 **The Hilbert transform.** On $L^2(\mathbb{R})$ it multiplies the Fourier transform by $-i \operatorname{sgn}(\xi)$ (@def:plch-hilbert). It is unitary, and it sends real functions to real functions (@thm:plch-hilbert-unitary). Chapter 6 adds $i$ times the Hilbert transform to a real signal and reads the frequency at each instant from the sum.
 
-**Uncertainty.** N8, Chapter 11 proves Heisenberg's inequality: a function and its Fourier transform cannot both be concentrated near one point. Its Section 11.7 defines the short-time Fourier transform with a Gaussian window. Chapter 6 starts from both.
+**Uncertainty.** The spread $\Delta(f)$ of a function $f \ne 0$ in $L^2(\mathbb{R})$ is the standard deviation of the density $|f|^2/\|f\|^2$ (@def:uncp-spread). Heisenberg's inequality says that $\Delta(f)\, \Delta(\hat f) \ge \frac{1}{4\pi}$ (@thm:uncp-heisenberg). Equality holds exactly for the moved and modulated Gaussians (@prop:uncp-equality).
+
+**Time and frequency at once.** The short-time Fourier transform of $f$ with the window $g$ is $V_g f(x, \xi) = \int f(t)\, \overline{g(t - x)}\, e^{-2\pi i t\xi}\, dt$ (@def:uncp-stft). For $f, g \in L^2(\mathbb{R})$ the integral of $|V_g f|^2$ over the plane is $\|f\|^2 \|g\|^2$ (@prop:uncp-stft-inversion). N8 works mostly with a Gaussian window, and Chapter 6 takes a general one.
 
 ## Used from Chapter 7 on
 
