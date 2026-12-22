@@ -35,7 +35,7 @@ $$ \varphi_{ij}(U_{ij} \cap U_{il}) = U_{ji} \cap U_{jl} \quad \text{và} \quad 
 Cũng như đối với các bó, điều kiện thứ hai cho $\varphi_{ii} = \mathrm{id}$ và $\varphi_{ji} = \varphi_{ij}^{-1}$. Điều kiện thứ nhất làm cho hợp thành ở vế phải được xác định.
 
 ::: theorem thm:lrs-glue-spaces (Phép dán các không gian vành địa phương)
-Cho trước một dữ liệu dán $(X_i, U_{ij}, \varphi_{ij})$ thỏa mãn @eq:lrs-space-cocycle.
+Cho $(X_i, U_{ij}, \varphi_{ij})$ là một dữ liệu dán, trong đó @eq:lrs-space-cocycle đúng.
 
 1. Có một không gian vành địa phương $X$ và các cấu xạ $\psi_i : X_i \to X$ với các tính chất sau. Mỗi $\psi_i$ là một đẳng cấu từ $X_i$ đến một không gian con mở của $X$, các tập $\psi_i(X_i)$ phủ $X$, $\psi_i(U_{ij}) = \psi_i(X_i) \cap \psi_j(X_j)$, và $\psi_i = \psi_j \circ \varphi_{ij}$ trên $U_{ij}$.
 2. Cho $Y$ là một không gian vành địa phương, và cho $f_i : X_i \to Y$ là các cấu xạ với $f_i = f_j \circ \varphi_{ij}$ trên $U_{ij}$ với mọi $i, j$. Có đúng một cấu xạ $f : X \to Y$ với $f \circ \psi_i = f_i$ với mọi $i$.

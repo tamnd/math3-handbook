@@ -37,7 +37,7 @@ Trái: một hàm liên tục $f$ trên một đường thẳng với ba không 
 ::: example ex:lrs-values (Các giá trị trong những trường khác nhau)
 1. *Hai điểm với hai trường khác nhau.* Lấy $X = \{s, \eta\}$ với $R = \mathbb{Z}_{(3)}$ và $K = \mathbb{Q}$. Hàm $5/2$ có giá trị $5/2 \in \mathbb{Q}$ tại $\eta$ và giá trị $1 \in \mathbb{F}_3$ tại $s$, vì $5 = 2$ trong $\mathbb{F}_3$. Hàm $f = 6$ có giá trị $6 \ne 0$ tại $\eta$ và $0$ tại $s$. Vậy $X_f = \{\eta\}$, và nghịch đảo $1/6$ là một hàm trên $\{\eta\}$.
 2. *Các hàm lũy linh.* Nếu $f^n = 0$ với một $n$ nào đó thì $f(x)^n = 0$ trong mỗi trường $\kappa(x)$, nên mọi giá trị của $f$ bằng $0$ và $X_f = \varnothing$.
-3. *Một hàm có mọi giá trị bằng $0$ mà không lũy linh.* Trên không gian có một điểm và vành $\mathbb{Z}_{(3)}$, hàm $3$ có giá trị $0$, và không lũy thừa nào của nó bằng $0$. Với các lược đồ afin, Chương 2 chứng tỏ rằng các hàm có mọi giá trị bằng $0$ chính là các hàm lũy linh.
+3. *Một hàm có mọi giá trị bằng $0$ mà không lũy linh.* Xét không gian có một điểm và vành $\mathbb{Z}_{(3)}$. Ở đó hàm $3$ có giá trị $0$, và không lũy thừa nào của nó bằng $0$. Với các lược đồ afin, Chương 2 chứng tỏ rằng các hàm có mọi giá trị bằng $0$ chính là các hàm lũy linh.
 :::
 
 ## Các phần tử lũy đẳng và không gian liên thông
