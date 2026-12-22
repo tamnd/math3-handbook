@@ -1,7 +1,7 @@
 ---
 title: Cầu Brown và chuyển động Brown phân thứ
 source: content/P4-stochastic-processes/09-gaussian-processes/05-gpr-bridge.md
-source_hash: "1a940070"
+source_hash: "93257a17"
 translator: agent
 reviewed_by: ""
 ---

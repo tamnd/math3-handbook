@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P4-stochastic-processes/09-gaussian-processes/solutions.md
-source_hash: "16d97a20"
+source_hash: "3ba108d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Với $f$ liên tục, đặt $u(s) = \int_0^1 \min(s, t) f(t) \, dt = \int_0^s 
 ::: solution exr:gpr-herglotz
 Nếu $r$ có dạng tích phân thì $\sum a_j a_k r(j - k) = \int |\sum a_j e^{ijx}|^2 \mu_s(dx) \ge 0$, trong đó $\mu_s(A) = \frac12(\mu(A) + \mu(-A))$ là dạng đối xứng của $\mu$, có cùng các tích phân của các hàm cosin. Vì $r$ là hàm chẵn, @thm:gpr-existence cho quá trình cần tìm.
 
-Ngược lại, cho $r$ là một hiệp phương sai như vậy, với $r(0) > 0$. Nếu $r(0) = 0$ thì $r = 0$. Như trong chứng minh của @thm:gpr-spectral, $\sum r(j - k) z_j \overline{z_k} \ge 0$ với các số phức $z_j$, và $z_j = e^{-ijx}$ cho $f_N \ge 0$. Trong các cặp $(j, k)$ có $N - |n|$ cặp với $j - k = n$, nên
+Ngược lại, cho $r$ là một hiệp phương sai như vậy. Nếu $r(0) = 0$ thì $r = 0$, và $\mu = 0$ có dạng tích phân. Bây giờ cho $r(0) > 0$. Như trong chứng minh của @thm:gpr-spectral, $\sum r(j - k) z_j \overline{z_k} \ge 0$ với các số phức $z_j$, và $z_j = e^{-ijx}$ cho $f_N \ge 0$. Trong các cặp $(j, k)$ có $N - |n|$ cặp với $j - k = n$, nên
 $$ \int_{-\pi}^{\pi} e^{inx} f_N(x) \, dx = \Big( 1 - \frac{|n|}{N} \Big) r(n) \qquad (|n| < N) . $$
 Với $n = 0$, tích phân bằng $r(0)$. Vậy các $f_N(x) \, dx / r(0)$ là các phân phối trên tập compact $[-\pi, \pi]$, và họ này chặt. Theo @thm:wconv-prokhorov, một dãy con hội tụ yếu đến một phân phối $\nu$. Hàm $e^{inx}$ bị chặn và liên tục, nên $\int e^{inx} \nu(dx) = r(n)/r(0)$. Phần thực, với $\mu = r(0) \nu$, chính là khẳng định.
 :::

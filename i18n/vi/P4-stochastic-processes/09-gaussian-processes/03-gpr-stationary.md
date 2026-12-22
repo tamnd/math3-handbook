@@ -1,7 +1,7 @@
 ---
 title: Quá trình dừng
 source: content/P4-stochastic-processes/09-gaussian-processes/03-gpr-stationary.md
-source_hash: "d96cb8be"
+source_hash: "fb58d67a"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Phần đuôi của $\mu$ quyết định quá trình gồ ghề đến mức n�
 $$ \mathbb{E}\Big[ \Big( \frac{X_{t+h} - X_t}{h} \Big)^2 \Big] = \int_{\mathbb{R}} \frac{2 (1 - \cos(hx))}{h^2} \, \mu(dx) \to \int_{\mathbb{R}} x^2 \, \mu(dx) \qquad (h \to 0) . $$ {#eq:gpr-slope}
 Hàm dưới dấu tích phân không vượt quá $x^2$ và hội tụ đến $x^2$. Vậy giới hạn đúng theo định lý hội tụ bị trội nếu vế phải hữu hạn, và theo bổ đề Fatou nếu vế phải vô hạn. Với hiệp phương sai mũ bình phương, giới hạn là $1/\ell^2$. Với $e^{-\lambda |t|}$, giới hạn là vô hạn: các tỉ sai phân không có giới hạn theo trung bình bình phương.
 
-Một hiệp phương sai $r$ có độ đo phổ với mật độ dương trên một khoảng là xác định dương theo nghĩa ngặt. Thật vậy, một tổng $\sum_j a_j e^{i t_j x}$ với các $t_j$ khác nhau là hàm giải tích theo $x$, và nếu nó bằng $0$ trên một khoảng thì mọi $a_j$ bằng $0$. Vậy các ma trận của hai hiệp phương sai trong @fig:gpr-spectral khả nghịch với các thời điểm khác nhau.
+Một hiệp phương sai $r$ có độ đo phổ với mật độ dương trên một khoảng là xác định dương theo nghĩa ngặt. Lý do là một tổng $\sum_j a_j e^{i t_j x}$ với các $t_j$ khác nhau là hàm giải tích theo $x$, và nếu nó bằng $0$ trên một khoảng thì mọi $a_j$ bằng $0$. Vậy các ma trận của hai hiệp phương sai trong @fig:gpr-spectral khả nghịch với các thời điểm khác nhau.
 
 ::: pitfall pit:gpr-white-noise (Một hiệp phương sai dừng có thể không có độ đo phổ)
 Tính liên tục của $r$ là một giả thiết. Các biến chuẩn tắc độc lập $X_t$, $t \in \mathbb{R}$, tạo thành một quá trình Gauss dừng với $r(t) = \mathbf{1}\{t = 0\}$. Không độ đo $\mu$ nào thỏa mãn @eq:gpr-spectral với hàm $r$ này, vì vế phải liên tục theo $t$.
