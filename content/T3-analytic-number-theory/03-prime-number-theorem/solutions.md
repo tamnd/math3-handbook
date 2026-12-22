@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:anpt-opening
 1. About $\frac{1000}{\log 10^8} = 54.3$.
 2. At $x = 10$ the errors are $0.3$ and $1.1$, so $\frac{x}{\log x}$ is better. It is still better at $10^2$, with $3.3$ against $4.1$. From the line $10^3$ on $\operatorname{li}(x)$ is better.
-3. Six values do not decide a limit. Values above 1 that come down can have the limit 1, and from $10^2$ on these values do come down.
+3. Six values do not decide a limit. Values above 1 that come down can have the limit 1, and from $10^3$ on these values do come down.
 :::
 
 ::: answer chk:anpt-equivalents

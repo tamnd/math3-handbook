@@ -312,8 +312,8 @@ func TestNumbersInText(t *testing.T) {
 	}
 	near(t, "quotient at 10^6", 210035*log(1e6)/(1e6*log(log(1e6))), 1.105, 5.01e-4)
 	primes := arith.Primes(1000000)
-	if n := len(primes); primes[n-3] != 999959 || primes[n-2] != 999961 {
-		t.Errorf("the last primes: %v", primes[n-3:])
+	if n := len(primes); primes[n-4] != 999959 || primes[n-3] != 999961 {
+		t.Errorf("the last primes: %v", primes[n-4:])
 	}
 
 	// The integral of 1/log^2 is li(x) - x/log x + 2/log 2.
