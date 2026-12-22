@@ -9580,6 +9580,86 @@
   home: N9/04-green-poisson/06-pgn-perron
   prerequisites: [perron-method]
   mathlib: none
+- id: dalembert-formula
+  term:
+    en: "d'Alembert's formula"
+    vi: "công thức d'Alembert"
+  forms:
+    en: ["d'Alembert formula"]
+    vi: ["công thức của d'Alembert"]
+  home: N9/06-wave-equation/02-pwv-dalembert
+  prerequisites: [cauchy-problem, transport-equation]
+  mathlib: none
+- id: domain-of-dependence
+  term:
+    en: domain of dependence
+    vi: miền phụ thuộc
+  forms:
+    en: [domains of dependence]
+    vi: [các miền phụ thuộc]
+  home: N9/06-wave-equation/02-pwv-dalembert
+  prerequisites: [dalembert-formula]
+  mathlib: none
+- id: range-of-influence
+  term:
+    en: range of influence
+    vi: miền ảnh hưởng
+  forms:
+    en: [ranges of influence]
+    vi: [các miền ảnh hưởng]
+  home: N9/06-wave-equation/02-pwv-dalembert
+  prerequisites: [domain-of-dependence]
+  mathlib: none
+- id: kirchhoff-formula
+  term:
+    en: "Kirchhoff's formula"
+    vi: công thức Kirchhoff
+  forms:
+    en: [Kirchhoff formula]
+    vi: [công thức của Kirchhoff]
+  home: N9/06-wave-equation/05-pwv-kirchhoff
+  prerequisites: [dalembert-formula, spherical-mean]
+  mathlib: none
+- id: poisson-formula-wave
+  term:
+    en: "Poisson's formula for the wave equation"
+    vi: công thức Poisson cho phương trình sóng
+  forms:
+    en: [Poisson formula for the wave equation]
+    vi: [công thức của Poisson cho phương trình sóng]
+  home: N9/06-wave-equation/06-pwv-poisson
+  prerequisites: [kirchhoff-formula, method-of-descent]
+  mathlib: none
+- id: method-of-descent
+  term:
+    en: method of descent
+    vi: phương pháp hạ chiều
+  forms:
+    en: [Hadamard descent]
+    vi: [hạ chiều]
+  home: N9/06-wave-equation/06-pwv-poisson
+  prerequisites: [kirchhoff-formula]
+  mathlib: none
+- id: huygens-principle
+  term:
+    en: "Huygens' principle"
+    vi: nguyên lý Huygens
+  forms:
+    en: ["Huygens's principle"]
+    vi: [nguyên lý của Huygens]
+  home: N9/06-wave-equation/06-pwv-poisson
+  prerequisites: [kirchhoff-formula, poisson-formula-wave, domain-of-dependence]
+  mathlib: none
+- id: retarded-potential
+  term:
+    en: retarded potential
+    vi: thế trễ
+  forms:
+    en: [retarded potentials]
+    vi: [các thế trễ]
+  home: N9/06-wave-equation/08-pwv-sources
+  prerequisites: [kirchhoff-formula, duhamel-principle]
+  mathlib: none
 
 # N8 Fourier Analysis, Chapter 12: First applications to differential equations.
 - id: heat-kernel
