@@ -10739,7 +10739,7 @@
 - id: courant-nodal-theorem
   term:
     en: Courant's nodal domain theorem
-    vi: định lý miền nút Courant
+    vi: định lý Courant về miền nút
   home: N11/08-eigenvalue-problems/05-eei-nodal
   prerequisites: [nodal-domain, dirichlet-eigenvalue]
   mathlib: none
@@ -10815,7 +10815,7 @@
 - id: oscillation-decay
   term:
     en: decay of oscillation
-    vi: sự giảm dao động
+    vi: sự giảm dao độ
   forms:
     en: [oscillation decay]
     vi: [dao động giảm]
@@ -10855,20 +10855,20 @@
 - id: periodic-homogenization
   term:
     en: periodic homogenization
-    vi: đồng nhất hóa tuần hoàn
+    vi: thuần nhất hóa tuần hoàn
   forms:
     en: [homogenization of periodic coefficients]
-    vi: [đồng nhất hóa hệ số tuần hoàn]
+    vi: [thuần nhất hóa hệ số tuần hoàn]
   home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
   prerequisites: [weak-solution-elliptic, weak-convergence-normed]
   mathlib: none
 - id: homogenized-coefficient
   term:
     en: homogenized coefficient
-    vi: hệ số đồng nhất hóa
+    vi: hệ số thuần nhất hóa
   forms:
     en: [homogenized coefficients, homogenized matrix]
-    vi: [các hệ số đồng nhất hóa, ma trận đồng nhất hóa]
+    vi: [các hệ số thuần nhất hóa, ma trận thuần nhất hóa]
   home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
   prerequisites: [periodic-homogenization]
   mathlib: none
@@ -10910,10 +10910,10 @@
 - id: fully-nonlinear-elliptic-equation
   term:
     en: fully nonlinear elliptic equation
-    vi: phương trình elliptic phi tuyến hoàn toàn
+    vi: phương trình eliptic phi tuyến hoàn toàn
   forms:
     en: [fully nonlinear elliptic equations]
-    vi: [các phương trình elliptic phi tuyến hoàn toàn]
+    vi: [các phương trình eliptic phi tuyến hoàn toàn]
   home: N11/10-krylov-safonov/07-eks-nonlinear
   prerequisites: [nondivergence-form-operator, uniformly-elliptic-operator]
   mathlib: none
@@ -10979,10 +10979,10 @@
 - id: elliptic-system
   term:
     en: elliptic system
-    vi: hệ elliptic
+    vi: hệ eliptic
   forms:
     en: [elliptic systems]
-    vi: [các hệ elliptic]
+    vi: [các hệ eliptic]
   home: N11/12-elliptic-systems/01-esy-opening
   prerequisites: [uniformly-elliptic-operator, weak-solution-elliptic]
   mathlib: none
@@ -11479,4 +11479,215 @@
     vi: [các dãy thưa]
   home: N13/05-littlewood-paley/08-hlp-lacunary
   prerequisites: [fourier-series]
+  mathlib: none
+- id: lp-multiplier
+  term:
+    en: $L^p$ multiplier
+    vi: nhân tử $L^p$
+  forms:
+    en: [$L^p$ multipliers, $L^p$ Fourier multiplier]
+    vi: [các nhân tử $L^p$, nhân tử Fourier trên $L^p$]
+  home: N13/06-multipliers/02-hml-rules
+  prerequisites: [fourier-multiplier, lp-space]
+  mathlib: none
+- id: marcinkiewicz-multiplier-theorem
+  term:
+    en: Marcinkiewicz multiplier theorem
+    vi: định lý nhân tử Marcinkiewicz
+  forms:
+    en: [multiplier theorem of Marcinkiewicz]
+    vi: [định lý nhân tử của Marcinkiewicz]
+  home: N13/06-multipliers/04-hml-marcinkiewicz
+  prerequisites: [lp-multiplier, bounded-variation]
+  mathlib: none
+- id: mikhlin-multiplier-theorem
+  term:
+    en: Mikhlin multiplier theorem
+    vi: định lý nhân tử Mikhlin
+  forms:
+    en: [theorem of Mikhlin and Hörmander, Mikhlin's condition]
+    vi: [định lý Mikhlin-Hörmander, điều kiện Mikhlin]
+  home: N13/06-multipliers/05-hml-mikhlin
+  prerequisites: [lp-multiplier, hormander-condition]
+  mathlib: none
+- id: bessel-potential-space
+  term:
+    en: Bessel potential space
+    vi: không gian thế vị Bessel
+  forms:
+    en: [Bessel potential spaces]
+    vi: [các không gian thế vị Bessel]
+  home: N13/06-multipliers/06-hml-derivatives
+  prerequisites: [tempered-distribution, mikhlin-multiplier-theorem]
+  mathlib: none
+- id: transference-multipliers
+  term:
+    en: transference of multipliers
+    vi: chuyển nhân tử sang hình xuyến
+  forms:
+    en: [transference theorem of de Leeuw]
+    vi: [định lý chuyển nhân tử của de Leeuw]
+  home: N13/06-multipliers/08-hml-transference
+  prerequisites: [lp-multiplier, fourier-series]
+  mathlib: none
+- id: bmo-space
+  term:
+    en: bounded mean oscillation
+    vi: dao động trung bình bị chặn
+  forms:
+    en: [BMO, functions of bounded mean oscillation]
+    vi: [BMO, hàm có dao động trung bình bị chặn]
+  home: N13/07-bmo/02-hbm-space
+  prerequisites: [locally-integrable-function]
+  mathlib: none
+- id: john-nirenberg-inequality
+  term:
+    en: John-Nirenberg inequality
+    vi: bất đẳng thức John-Nirenberg
+  forms:
+    en: []
+    vi: []
+  home: N13/07-bmo/03-hbm-john-nirenberg
+  prerequisites: [bmo-space, dyadic-cube]
+  mathlib: none
+- id: sharp-maximal-function
+  term:
+    en: sharp maximal function
+    vi: hàm cực đại sharp
+  forms:
+    en: [sharp maximal functions]
+    vi: [các hàm cực đại sharp]
+  home: N13/07-bmo/05-hbm-sharp
+  prerequisites: [bmo-space, hardy-littlewood-maximal-function]
+  mathlib: none
+- id: good-lambda-inequality
+  term:
+    en: good lambda inequality
+    vi: bất đẳng thức lambda tốt
+  forms:
+    en: [good lambda inequalities]
+    vi: [các bất đẳng thức lambda tốt]
+  home: N13/07-bmo/05-hbm-sharp
+  prerequisites: [dyadic-maximal-function]
+  mathlib: none
+- id: carleson-measure
+  term:
+    en: Carleson measure
+    vi: độ đo Carleson
+  forms:
+    en: [Carleson measures]
+    vi: [các độ đo Carleson]
+  home: N13/07-bmo/06-hbm-carleson
+  prerequisites: [hardy-littlewood-maximal-function]
+  mathlib: none
+- id: paraproduct
+  term:
+    en: paraproduct
+    vi: tích para
+  forms:
+    en: [paraproducts]
+    vi: [các tích para]
+  home: N13/07-bmo/07-hbm-paraproduct
+  prerequisites: [littlewood-paley-decomposition, carleson-measure]
+  mathlib: none
+- id: commutator-with-function
+  term:
+    en: commutator with the function
+    vi: giao hoán tử với hàm
+  forms:
+    en: [commutator with a function, commutators with a function]
+    vi: [các giao hoán tử với hàm]
+  home: N13/07-bmo/08-hbm-commutator
+  prerequisites: [calderon-zygmund-operator, bmo-space]
+  mathlib: none
+- id: vmo-space
+  term:
+    en: vanishing mean oscillation
+    vi: dao động trung bình triệt tiêu
+  forms:
+    en: [VMO, functions of vanishing mean oscillation]
+    vi: [VMO, hàm có dao động trung bình triệt tiêu]
+  home: N13/07-bmo/08-hbm-commutator
+  prerequisites: [bmo-space]
+  mathlib: none
+- id: spectral-measure
+  term:
+    en: spectral measure
+    vi: độ đo phổ
+  forms:
+    en: [spectral measures]
+    vi: [các độ đo phổ]
+  home: N12/03-bounded-spectral-theorem/02-spbd-borel
+  prerequisites: [self-adjoint-operator, continuous-functional-calculus, riesz-markov-kakutani-theorem, radon-measure]
+  mathlib: none
+- id: borel-functional-calculus
+  term:
+    en: Borel functional calculus
+    vi: phép tính hàm Borel
+  forms:
+    en: [Borel calculus]
+    vi: [phép tính Borel]
+  home: N12/03-bounded-spectral-theorem/02-spbd-borel
+  prerequisites: [spectral-measure, borel-measurable-function, continuous-functional-calculus]
+  mathlib: none
+- id: projection-valued-measure
+  term:
+    en: projection-valued measure
+    vi: độ đo giá trị phép chiếu
+  forms:
+    en: [projection-valued measures, resolution of the identity]
+    vi: [các độ đo giá trị phép chiếu, phân tích đơn vị]
+  home: N12/03-bounded-spectral-theorem/03-spbd-pvm
+  prerequisites: [orthogonal-projection, borel-set]
+  mathlib: none
+# bounded-spectral-theorem generalizes compact-spectral-theorem (N7); the schema has no generalizes field, so compact-spectral-theorem is a prerequisite.
+- id: bounded-spectral-theorem
+  term:
+    en: spectral theorem for bounded self-adjoint operators
+    vi: định lý phổ cho toán tử tự liên hợp bị chặn
+  forms:
+    en: [spectral theorem for bounded operators]
+    vi: [định lý phổ cho toán tử bị chặn]
+  home: N12/03-bounded-spectral-theorem/04-spbd-theorem
+  prerequisites: [projection-valued-measure, borel-functional-calculus, compact-spectral-theorem, spectrum-of-operator]
+  mathlib: none
+- id: cyclic-vector-operator
+  term:
+    en: cyclic vector
+    vi: vectơ cyclic
+  forms:
+    en: [cyclic vectors]
+    vi: [các vectơ cyclic]
+  home: N12/03-bounded-spectral-theorem/05-spbd-multiplication
+  prerequisites: [cyclic-subspace, self-adjoint-operator, dense-subset]
+  mathlib: none
+- id: pure-point-spectrum
+  term:
+    en: pure point spectrum
+    vi: phổ điểm thuần túy
+  forms:
+    en: [pure point spectra]
+    vi: [các phổ điểm thuần túy]
+  home: N12/03-bounded-spectral-theorem/06-spbd-types
+  prerequisites: [spectral-measure, lebesgue-decomposition, point-spectrum]
+  mathlib: none
+- id: absolutely-continuous-spectrum
+  term:
+    en: absolutely continuous spectrum
+    vi: phổ liên tục tuyệt đối
+  forms:
+    en: [absolutely continuous spectra]
+    vi: [các phổ liên tục tuyệt đối]
+  home: N12/03-bounded-spectral-theorem/06-spbd-types
+  prerequisites: [spectral-measure, lebesgue-decomposition, absolutely-continuous-measure]
+  mathlib: none
+- id: singular-continuous-spectrum
+  term:
+    en: singular continuous spectrum
+    vi: phổ kỳ dị liên tục
+  forms:
+    en: [singular continuous spectra]
+    vi: [các phổ kỳ dị liên tục]
+  home: N12/03-bounded-spectral-theorem/06-spbd-types
+  prerequisites: [spectral-measure, lebesgue-decomposition, singular-continuous-measure]
   mathlib: none

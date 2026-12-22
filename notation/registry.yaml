@@ -727,6 +727,8 @@ symbols:
         meaning: the curvature tensor as a 4-linear form, R(X, Y, Z, W) = <R(X, Y)Z, W>, and the operator R(X, Y) of the Levi-Civita connection
       - scope: N12
         meaning: the resolvent (z - A)^{-1}
+      - scope: N13/07-bmo
+        meaning: the diagonal part R(b, f) of a product, the sum of the products of the pieces with nearly equal frequencies
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -912,6 +914,8 @@ symbols:
         meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
       - scope: G7/10-grassmannians
         meaning: 'a condition on lines in space in the Schubert calculus, as \sigma_1 for "meets a given line"'
+      - scope: N12
+        meaning: the pure point, absolutely continuous and singular continuous spectra, as sigma_pp, sigma_ac, sigma_sc
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -1629,6 +1633,8 @@ symbols:
         scope: N7/11-banach-algebras
       - scope: T2/04-ramification
         meaning: the residue degree of a prime P of L over the prime p = P \cap K of K, as f(P/p)
+      - scope: N12/03-bounded-spectral-theorem
+        meaning: the Borel functional calculus of A applied to f
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -2653,6 +2659,8 @@ symbols:
         meaning: the set of the common zeros of an ideal J of polynomials or of polynomial functions on a variety, as V(J)
       - scope: N9/07-separation-eigenfunctions
         meaning: the energy space of the open set U, as V(U)
+      - scope: N13/06-multipliers
+        meaning: the variation of m over the line
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -2684,6 +2692,8 @@ symbols:
         meaning: the energy of the Allen-Cahn equation, as E(u)
       - scope: N11/12-elliptic-systems
         meaning: the scaled energy r^(2-n) times the integral of |grad u|^2 over the ball B_r(x), as E(x, r)
+      - scope: N12/03-bounded-spectral-theorem
+        meaning: the spectral projection E(Omega) of a Borel set Omega
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -4863,6 +4873,8 @@ symbols:
         meaning: 'the weights of Lagrange''s formula on the reference, one over the product of the differences'
       - scope: N11/08-eigenvalue-problems
         meaning: the Neumann eigenvalue number k, in increasing order with repetition, as \mu_k
+      - scope: N12
+        meaning: the spectral measure of the vector x, as mu_x
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -7041,6 +7053,8 @@ symbols:
         meaning: the ideal of the x with xa in P, for an ideal P and a ring element a
       - scope: A7/04-primary-decomposition
         meaning: 'the ideal quotient (I : x), the a with ax in I'
+      - scope: G13/07-proj
+        meaning: 'the ideal of the F with x_i^N F in I for some N, as (I : x_i^\infty)'
   # F7 Type Theory, Chapter 10
   - latex: '\triangle'
     meaning: 'the third sort of the system λU⁻ of Hurkens, with the axiom □ : △'
@@ -8828,6 +8842,9 @@ symbols:
     meaning: the quadratic twist dy^2 = x^3 + ax + b of an elliptic curve E by d, as E^{(d)}
     concept: quadratic-twist
     volume: T4
+    local:
+      - scope: G13/07-proj
+        meaning: 'the graded ring with the part of degree nd of S in degree n, as S_\bullet^{(d)}'
   # T4 Elliptic Curves, Chapter 12
   - latex: 'N'
     meaning: the conductor of an elliptic curve over Q
@@ -9105,6 +9122,9 @@ symbols:
     meaning: the space of test functions on an open set Omega
     concept: test-function-space
     volume: N7
+    local:
+      - scope: N13/07-bmo
+        meaning: the family of the dyadic cubes of a cube Q, as D(Q), with Q, its children, their children and so on
   - latex: "\\mathcal{D}'(\\Omega)"
     meaning: the space of the distributions on an open set Omega
     concept: schwartz-distribution
@@ -10194,6 +10214,8 @@ symbols:
     local:
       - scope: N9/07-separation-eigenfunctions
         meaning: the harmonic homogeneous polynomials of degree l on R^3, as \mathcal{H}_l
+      - scope: N12
+        meaning: the cyclic subspace of x, as H_x, and the pure point, absolutely continuous and singular continuous subspaces, as H_pp, H_ac, H_sc
   - latex: 'z(.)'
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
@@ -11128,6 +11150,9 @@ symbols:
     meaning: the space T(D) of the Laurent tail divisors for a divisor D on a compact Riemann surface
     concept: laurent-tail-divisor
     volume: G6
+    local:
+      - scope: N13/07-bmo
+        meaning: the tent over an open set O, the points (y, t) of the half-space whose ball of radius t around y lies in O
   - latex: 'h^{.}(.)'
     meaning: the dimension h^1(D) of the first cohomology H^1(D) of a divisor D
     concept: first-cohomology-divisor
@@ -12452,6 +12477,42 @@ symbols:
   - latex: '\Gamma_\ast(\mathcal{F})'
     meaning: the direct sum of the global sections of all twists of a sheaf on projective space
     volume: G13
+  # G13 Schemes, Chapter 7
+  - latex: 'S_\bullet'
+    meaning: a graded ring with the parts S_n in the degrees n >= 0
+    volume: G13
+  - latex: 'S_{(f)}'
+    meaning: the part of degree 0 of the localization of a graded ring at a homogeneous element f
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: 'D_+(f)'
+    meaning: the set of the points of Proj whose homogeneous prime does not contain f
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: 'V_+(I)'
+    meaning: the closed subset, or the closed subscheme, of Proj of a homogeneous ideal I
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: '\operatorname{Proj} S_\bullet'
+    meaning: the scheme of the homogeneous primes of a graded ring S that do not contain the irrelevant ideal
+    concept: proj-of-graded-ring
+    volume: G13
+  - latex: '\mathbb{P}_A(a_0, \dots, a_n)'
+    meaning: the weighted projective space over a ring A, Proj of a polynomial ring with the degrees a_0, ..., a_n
+    concept: weighted-projective-space
+    volume: G13
+  - latex: 'I^{\mathrm{sat}}'
+    meaning: the saturation of a homogeneous ideal I
+    concept: saturation-of-ideal
+    volume: G13
+  - latex: '\operatorname{Bl}_Z X'
+    meaning: the blow-up of a scheme X in a closed subscheme Z
+    concept: blow-up-of-subscheme
+    volume: G13
+  - latex: 'A[I/f]'
+    meaning: the subring of A_f that A and the fractions a/f with a in I generate
+    concept: blow-up-of-subscheme
+    volume: G13
   # N13 Harmonic Analysis, Chapter 2
   - latex: 'L^{p,q}(\mu)'
     meaning: the Lorentz space
@@ -12748,6 +12809,9 @@ symbols:
     meaning: the mean of f over the cube Q
     concept: stopping-cubes
     volume: N11
+    local:
+      - scope: N13/07-bmo
+        meaning: the mean of f over the cube Q, as f_Q
   # N11 Elliptic Equations, Chapter 8
   - latex: '\langle ., . \rangle_\rho'
     meaning: the integral of the product of two functions with the density rho
@@ -12816,3 +12880,57 @@ symbols:
     meaning: the number of the primitive characters modulo q
     concept: primitive-dirichlet-character
     volume: T3
+  # N13 Harmonic Analysis, Chapter 6
+  - latex: '\mathcal{M}_p'
+    meaning: the space of the multipliers on L^p, with their norm
+    concept: lp-multiplier
+    volume: N13
+  - latex: 'J_s'
+    meaning: the operator with the symbol (1 + abs(xi)^2)^{s/2}
+    concept: bessel-potential-space
+    volume: N13
+  - latex: 'H^{s,p}'
+    meaning: the Bessel potential space of the u with J_s u in L^p
+    concept: bessel-potential-space
+    volume: N13
+  - latex: 'W^{k,p}'
+    meaning: the functions with derivatives up to the order k in L^p
+    concept: bessel-potential-space
+    volume: N13
+  - latex: '\tilde T_m'
+    meaning: the operator on the torus with the multipliers m(k)
+    concept: transference-multipliers
+    volume: N13
+  # N13 Harmonic Analysis, Chapter 7
+  - latex: '\mathrm{BMO}'
+    meaning: the space of the functions of bounded mean oscillation
+    concept: bmo-space
+    volume: N13
+  - latex: '\mathrm{VMO}'
+    meaning: the closure of the test functions in BMO
+    concept: vmo-space
+    volume: N13
+  - latex: 'f^\#'
+    meaning: the sharp maximal function of f
+    concept: sharp-maximal-function
+    volume: N13
+  - latex: '\Pi_b f'
+    meaning: the paraproduct of b with f
+    concept: paraproduct
+    volume: N13
+  - latex: 'Q^*'
+    meaning: the cube with the center of the cube Q and 2 sqrt(n) times its side
+    concept: bmo-space
+    volume: N13
+  - latex: 'NF'
+    meaning: the nontangential maximal function of a function F on the half-space
+    concept: carleson-measure
+    volume: N13
+  # N12 Spectral Theory, Chapter 3
+  - latex: '\int . \, dE'
+    meaning: the integral of a bounded Borel function against a projection-valued measure E
+    concept: projection-valued-measure
+    volume: N12
+  - latex: 'J_N'
+    meaning: the N x N Jacobi matrix of N steps of the Lanczos process
+    volume: N12
