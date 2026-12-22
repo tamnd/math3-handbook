@@ -4324,3 +4324,131 @@
     vi: lực Coriolis
   home: C8/02-lagrangian-mechanics/06-lagm-rotating
   prerequisites: [lagrange-equations, cross-product]
+- id: brachistochrone
+  term:
+    en: brachistochrone
+    vi: đường đoản thời
+  forms:
+    en: [brachistochrones, brachistochrone problem, curve of fastest descent]
+    vi: [bài toán đường đoản thời, brachistochrone]
+  home: C8/03-variational-principles/01-varp-opening
+  prerequisites: [cycloid]
+- id: variation-fixed-ends
+  term:
+    en: variation with fixed ends
+    vi: biến phân với hai đầu cố định
+  forms:
+    en: [variations with fixed ends]
+    vi: [các biến phân với hai đầu cố định]
+  home: C8/03-variational-principles/02-varp-first-variation
+  prerequisites: [partial-derivative]
+- id: stationary-curve
+  term:
+    en: stationary curve
+    vi: đường cong dừng
+  forms:
+    en: [stationary curves, extremal, extremals]
+    vi: [các đường cong dừng]
+  home: C8/03-variational-principles/02-varp-first-variation
+  prerequisites: [variation-fixed-ends, critical-point]
+- id: euler-lagrange-equation
+  term:
+    en: Euler-Lagrange equation
+    vi: phương trình Euler-Lagrange
+  forms:
+    en: [Euler-Lagrange equations]
+    vi: [các phương trình Euler-Lagrange]
+  home: C8/03-variational-principles/03-varp-euler-lagrange
+  prerequisites: [stationary-curve]
+- id: action-functional
+  term:
+    en: action functional
+    vi: phiếm hàm tác dụng
+  forms:
+    en: [action integral]
+    vi: [tích phân tác dụng]
+  home: C8/03-variational-principles/04-varp-hamilton
+  prerequisites: [stationary-curve]
+- id: hamiltons-principle
+  term:
+    en: Hamilton's principle
+    vi: nguyên lý Hamilton
+  forms:
+    en: [principle of stationary action]
+    vi: [nguyên lý tác dụng dừng]
+  home: C8/03-variational-principles/04-varp-hamilton
+  prerequisites: [action-functional, euler-lagrange-equation]
+- id: jacobi-metric
+  term:
+    en: Jacobi metric
+    vi: mêtric Jacobi
+  forms:
+    en: [Jacobi metrics]
+    vi: [các mêtric Jacobi]
+  home: C8/03-variational-principles/06-varp-geodesics
+  prerequisites: [riemannian-metric, hamiltons-principle]
+- id: maupertuis-principle
+  term:
+    en: Maupertuis's principle
+    vi: nguyên lý Maupertuis
+  forms:
+    en: [principle of Maupertuis]
+    vi: [nguyên lý của Maupertuis]
+  home: C8/03-variational-principles/07-varp-maupertuis
+  prerequisites: [hamiltons-principle, first-integral]
+- id: lagrange-dirichlet-theorem
+  term:
+    en: Lagrange-Dirichlet theorem
+    vi: định lý Lagrange-Dirichlet
+  home: C8/04-small-oscillations/01-sosc-opening
+  prerequisites: [natural-mechanical-system, lyapunov-function]
+- id: normal-mode
+  term:
+    en: normal mode
+    vi: dao động chuẩn
+  forms:
+    en: [normal modes]
+  home: C8/04-small-oscillations/03-sosc-normal-modes
+  prerequisites: [linearization, quadratic-form, positive-definite]
+- id: normal-frequency
+  term:
+    en: normal frequency
+    vi: tần số chuẩn
+  forms:
+    en: [normal frequencies, characteristic frequency, characteristic frequencies]
+  home: C8/04-small-oscillations/03-sosc-normal-modes
+  prerequisites: [normal-mode]
+- id: zero-mode
+  term:
+    en: zero mode
+    vi: dao động không
+  forms:
+    en: [zero modes]
+  home: C8/04-small-oscillations/03-sosc-normal-modes
+  prerequisites: [normal-mode]
+- id: coupled-oscillators
+  term:
+    en: coupled oscillators
+    vi: các dao động tử ghép
+  forms:
+    en: [coupled oscillator]
+  home: C8/04-small-oscillations/04-sosc-examples
+  prerequisites: [normal-mode]
+- id: beats
+  term:
+    en: beats
+    vi: hiện tượng phách
+  home: C8/04-small-oscillations/04-sosc-examples
+  prerequisites: [coupled-oscillators]
+- id: parametric-resonance
+  term:
+    en: parametric resonance
+    vi: cộng hưởng tham số
+  home: C8/04-small-oscillations/07-sosc-parametric
+  prerequisites: [resonance, hill-equation, monodromy-matrix]
+- id: kapitza-pendulum
+  term:
+    en: Kapitza pendulum
+    vi: con lắc Kapitza
+  home: C8/04-small-oscillations/07-sosc-parametric
+  prerequisites: [parametric-resonance, floquet-multiplier]

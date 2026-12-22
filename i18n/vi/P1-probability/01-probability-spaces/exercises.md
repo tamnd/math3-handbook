@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/01-probability-spaces/exercises.md
-source_hash: "13774197"
+source_hash: "e551fd61"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,6 +98,9 @@ example {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure
 ```
 
 Ở đây `⋃ n, A n` là hợp của dãy, và `∑' n` là tổng của một chuỗi. Hãy so sánh phát biểu này với @thm:union-bound. Phát biểu Lean không cần giả thiết nào của định lý?
+:::
+
+::: lean exr:ps-lean-union-bound
 :::
 
 ::: exercise exr:ps-buffon-simulation {level=2 compute=true}

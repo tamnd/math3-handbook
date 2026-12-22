@@ -75,6 +75,9 @@ Input: the number $n$ of rows and the number $m$ of balls. Output: the counts $c
 6. return $c_0, \ldots, c_n$
 :::
 
+::: lean alg:galton-board
+:::
+
 The Go function `Board` of `examples/P1/galton` is the algorithm. A call `rng.IntN(2)` is a fair coin.
 
 ```go file=examples/P1/galton/galton.go region=board

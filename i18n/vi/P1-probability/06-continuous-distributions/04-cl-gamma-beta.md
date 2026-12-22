@@ -1,7 +1,7 @@
 ---
 title: Phân phối gamma và phân phối beta
 source: content/P1-probability/06-continuous-distributions/04-cl-gamma-beta.md
-source_hash: "7045e80b"
+source_hash: "4f86ec32"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ trong đó số hạng thứ hai không có mặt khi $k = 0$. Vậy $1 - Q$ là
 Cho $\alpha > 0$ và $\lambda > 0$. Một biến ngẫu nhiên $X$ có **phân phối gamma** với hình dạng $\alpha$ và cường độ $\lambda$ nếu nó có mật độ
 $$ f(x) = \begin{cases} \dfrac{\lambda^\alpha}{\Gamma(\alpha)} \, x^{\alpha - 1} e^{-\lambda x} , & x > 0 , \\[1ex] 0 , & x \le 0 . \end{cases} $$
 Ta viết $X \sim \operatorname{Gamma}(\alpha, \lambda)$.
+:::
+
+::: lean def:gamma-law
 :::
 
 Phép đổi biến $t = \lambda x$ biến $\int_0^\infty \lambda^\alpha x^{\alpha - 1} e^{-\lambda x} \, dx$ thành $\int_0^\infty t^{\alpha - 1} e^{-t} \, dt = \Gamma(\alpha)$, nên $f$ là một mật độ. Phân phối $\operatorname{Gamma}(1, \lambda)$ chính là $\operatorname{Exp}(\lambda)$. Với $\alpha = r$ nguyên, phân phối này là phân phối giới hạn của thời gian chờ biến cố thứ $r$ mà ta tìm được ở trên. Chương 7 chứng minh rằng tổng của $r$ biến $\operatorname{Exp}(\lambda)$ độc lập có phân phối $\operatorname{Gamma}(r, \lambda)$, bản liên tục của @prop:dl-negative-binomial-sum.
@@ -83,6 +86,9 @@ Khi $c \to 0$ và $d \to 1$, biểu thức trong ngoặc vuông tiến tới 0, 
 3. Với $m = 1$, $\mathrm{B}(1, n) = \int_0^1 (1 - x)^{n - 1} \, dx = \frac1n = \frac{(n - 1)!}{n!}$. Nếu công thức đúng với $m$ thì phần 2 cho $\mathrm{B}(m + 1, n) = \frac{m}{m + n} \cdot \frac{(m - 1)! (n - 1)!}{(m + n - 1)!} = \frac{m! \, (n - 1)!}{(m + n)!}$, đó là công thức với $m + 1$.
 :::
 
+::: lean prop:cl-beta-function
+:::
+
 Phần 3 gợi ý đẳng thức tổng quát
 $$ \mathrm{B}(\alpha, \beta) = \frac{\Gamma(\alpha) \, \Gamma(\beta)}{\Gamma(\alpha + \beta)} , $$ {#eq:cl-beta-gamma}
 đẳng thức này đúng với mọi $\alpha, \beta > 0$. Chứng minh của nó viết $\Gamma(\alpha)\Gamma(\beta)$ thành một tích phân trên một phần tư mặt phẳng rồi đổi biến. Chương 7 trình bày chứng minh này, cùng với các mật độ đồng thời mà nó cần.
@@ -91,6 +97,9 @@ $$ \mathrm{B}(\alpha, \beta) = \frac{\Gamma(\alpha) \, \Gamma(\beta)}{\Gamma(\al
 Cho $\alpha > 0$ và $\beta > 0$. Một biến ngẫu nhiên $X$ có **phân phối beta** với các tham số $\alpha$ và $\beta$ nếu nó có mật độ
 $$ f(x) = \begin{cases} \dfrac{x^{\alpha - 1} (1 - x)^{\beta - 1}}{\mathrm{B}(\alpha, \beta)} , & 0 < x < 1 , \\[1ex] 0 , & \text{trường hợp khác.} \end{cases} $$
 Ta viết $X \sim \operatorname{Beta}(\alpha, \beta)$.
+:::
+
+::: lean def:beta-law
 :::
 
 Phân phối $\operatorname{Beta}(1, 1)$ chính là $\operatorname{Unif}(0, 1)$. Giá trị lớn nhất của $n$ số ngẫu nhiên đều độc lập có phân phối $\operatorname{Beta}(n, 1)$, vì $\mathrm{B}(n, 1) = \frac1n$. Nếu $X \sim \operatorname{Beta}(\alpha, \beta)$ thì $1 - X \sim \operatorname{Beta}(\beta, \alpha)$, theo @thm:density-transform và phần 1 của @prop:cl-beta-function. @fig:cl-beta cho thấy các dáng của mật độ. Với $\alpha = \beta$, mật độ đối xứng qua $\frac12$. Nó có hình chữ U khi cả hai tham số nhỏ hơn 1, và có một bướu khi cả hai lớn hơn 1.
@@ -108,6 +117,9 @@ $$ \mathbb{E}[X] = \frac{\alpha}{\alpha + \beta} , \qquad \operatorname{Var}(X) 
 Theo @thm:lotus, $\mathbb{E}[X] = \mathrm{B}(\alpha + 1, \beta) / \mathrm{B}(\alpha, \beta) = \frac{\alpha}{\alpha + \beta}$, theo phần 2 của @prop:cl-beta-function. Áp dụng phần 2 hai lần: $\mathbb{E}[X^2] = \mathrm{B}(\alpha + 2, \beta) / \mathrm{B}(\alpha, \beta) = \frac{(\alpha + 1) \alpha}{(\alpha + \beta + 1)(\alpha + \beta)}$. Khi đó
 $$ \operatorname{Var}(X) = \frac{\alpha (\alpha + 1)}{(\alpha + \beta)(\alpha + \beta + 1)} - \frac{\alpha^2}{(\alpha + \beta)^2} = \frac{\alpha \big( (\alpha + 1)(\alpha + \beta) - \alpha (\alpha + \beta + 1) \big)}{(\alpha + \beta)^2 (\alpha + \beta + 1)} , $$
 và biểu thức trong ngoặc ở tử số bằng $\beta$.
+:::
+
+::: lean prop:cl-beta-moments
 :::
 
 Kỳ vọng của $\operatorname{Beta}(\alpha, \beta)$ là phần của $\alpha$ trong $\alpha + \beta$. Khi cả hai tham số cùng tăng với một tỉ số cố định, phương sai tiến tới 0 và phân phối tập trung gần kỳ vọng.

@@ -1,0 +1,11 @@
+key: rayleigh1877
+type: book
+authors: ["John William Strutt, Baron Rayleigh"]
+title: The Theory of Sound
+volume: 1
+publisher: Macmillan
+address: London
+year: 1877
+url: https://archive.org/details/theorysound06raylgoog
+open: true
+note: The first volume treats vibrating systems, strings, bars, membranes and plates. Sections 88, 89 and 112 state that the period is stationary for the normal types of vibration, bound the lowest frequency of a string from the type 1 - (2x/l)^n, and say how changes of mass, stiffness and constraint move the periods. A footnote names a paper of June 1873.

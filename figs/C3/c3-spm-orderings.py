@@ -3,7 +3,7 @@ in four orders.
 
 The program builds the natural, reverse Cuthill-McKee, minimum degree and nested dissection orders with the rules
 of examples/C3/sparse, finds the column counts of L from the elimination tree, and checks them against the
-nonzeros of numpy's Cholesky factor of the reordered matrix. The picture draws each 3 by 3 block that holds a
+nonzeros of numpy's Cholesky factor of the reordered matrix. The picture draws each 5 by 5 block that holds a
 nonzero as one square. The counts are 27,029 = k^3 + k - 1, 19,315, 10,351
 and 13,699 for n = 900; the lower triangle of A has 2,640 entries."""
 
@@ -31,7 +31,7 @@ COUNTS = [len(d[1]) for d in DATA]
 assert COUNTS == [27029, 19315, 10351, 13699] and COUNTS[0] == K**3 + K - 1
 assert len(lower(G)) == 2640
 
-ALT = ("Four square spy plots of the lower triangle of L for the 30 by 30 grid, n = 900, each square a 3 by 3 block. Natural order: a full "
+ALT = ("Four square spy plots of the lower triangle of L for the 30 by 30 grid, n = 900, each square a 5 by 5 block. Natural order: a full "
        "band along the diagonal, 27029 entries. Reverse Cuthill-McKee: a band that is narrow at both ends and wide "
        "in the middle, 19315 entries. Minimum degree: scattered entries with a dense block at the bottom right, "
        "10351 entries. Nested dissection: small blocks along the diagonal, stripes of rows for the separators and "
@@ -43,5 +43,5 @@ SHORT = ["natural", "RCM", "minimum degree", "nested dissection"]
 @figure("c3-spm-orderings", size=(WIDE, 3.6), panels=4, cols=2, alt=ALT)
 def orderings(*cs):
     for c, (name, ent, fill), short in zip(cs, DATA, SHORT):
-        spy(c, ent, N, size=N, block=3)
+        spy(c, ent, N, size=N, block=5)
         c.caption = f"{short}, {len(ent)}"

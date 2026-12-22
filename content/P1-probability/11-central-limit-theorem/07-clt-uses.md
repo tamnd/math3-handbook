@@ -51,6 +51,9 @@ which converges to $\sigma$ almost surely by the strong law (@exr:clt-sample-sd)
 Let $\theta$ be an unknown number, and let $L$ and $U$ be random variables, computed from data, with $L \le U$. The interval $[L, U]$ is a **confidence interval** for $\theta$ with the level $1 - \alpha$ when $\mathbb{P}(L \le \theta \le U) \ge 1 - \alpha$. A sequence of intervals $[L_n, U_n]$ has the asymptotic level $1 - \alpha$ when $\mathbb{P}(L_n \le \theta \le U_n) \to 1 - \alpha$.
 :::
 
+::: lean def:confidence-interval
+:::
+
 For i.i.d. data with a finite variance, the interval
 $$ \overline{X}_n \pm 1.96 \, \frac{s_n}{\sqrt n} $$ {#eq:clt-interval}
 has the asymptotic level $0.95$. With $\sigma$ in place of $s_n$, this is the computation above. The change from $\sigma$ to $s_n$ is a version of @prop:clt-affine in which the factor $\frac{\sigma}{s_n}$ is random. It is Slutsky's theorem, which Volume P3 proves. For other levels replace $1.96$ by the number $z$ with $\Phi(z) = 1 - \frac\alpha2$, such as $z = 1.645$ for 90 percent and $z = 2.576$ for 99 percent.

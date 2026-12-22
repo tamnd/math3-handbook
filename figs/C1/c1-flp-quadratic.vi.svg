@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.45pt" height="151.1pt" viewBox="0 0 374.45 151.1">
 <!-- figure c1-flp-quadratic from figs/C1/c1-flp-quadratic.py, function quadratic; fig:flp-quadratic -->
-<metadata id="m3-figure">{"name": "c1-flp-quadratic", "source": "figs/C1/c1-flp-quadratic.py", "function": "quadratic", "labels": ["fig:flp-quadratic"], "sha256": "9ec97f6f89d4521ceedda8edd37a885d91c835ddb3aeeff599a122a6b09a5341", "alt": "A plot of the relative error of the small root against b from 10 to 10^9, both on scales of powers of ten. The school formula (dots) climbs from about 10^-16 at b = 10 to 1 near b = 10^8, close to a dashed line of slope 2. The stable formula (accent) stays at the bottom of the plot, below 10^-16, for every b."}</metadata>
+<metadata id="m3-figure">{"name": "c1-flp-quadratic", "source": "figs/C1/c1-flp-quadratic.py", "function": "quadratic", "labels": ["fig:flp-quadratic"], "sha256": "50e8d86e3c2672238d5d7b56c84c680cea319c670ed15e76d73e928dfb5f3b81", "alt": "A plot of the relative error of the small root against b from 10 to 10^9, both on scales of powers of ten. The school formula (dots) climbs from about 10^-16 at b = 10 to 1 near b = 10^8, close to a dashed line of slope 2. The stable formula (accent) stays at the bottom of the plot, below 10^-16, for every b."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -311,6 +311,7 @@
 <use xlink:href="#glyph-3-2" x="176.723" y="19.659"/>
 <use xlink:href="#glyph-3-3" x="181.017" y="19.659"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 218.8 116.51 L 158.86 116.51 C 158.32 116.51 157.88 116.95 157.88 117.5 L 157.88 126.35 C 157.88 126.89 158.32 127.34 158.86 127.34 L 218.8 127.34 C 219.35 127.34 219.79 126.89 219.79 126.35 L 219.79 117.5 C 219.79 116.95 219.35 116.51 218.8 116.51 Z M 218.8 116.51 "/>
 <g fill="#422c96">
 <use xlink:href="#glyph-3-0" x="159.36" y="123.968"/>
 <use xlink:href="#glyph-3-1" x="162.751" y="123.968"/>

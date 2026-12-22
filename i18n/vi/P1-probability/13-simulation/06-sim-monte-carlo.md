@@ -1,7 +1,7 @@
 ---
 title: Ước lượng Monte Carlo và sai số của chúng
 source: content/P1-probability/13-simulation/06-sim-monte-carlo.md
-source_hash: "6a1c785a"
+source_hash: "898d72dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một mô phỏng thường kết thúc bằng một con số: một kỳ vọng
 Cho $X_1, X_2, \dots$ độc lập với phân phối của $X$, và cho $h$ là một hàm với $\mathbb{E}[h(X)^2] < \infty$. **Ước lượng Monte Carlo** của $\theta = \mathbb{E}[h(X)]$ từ $n$ mẫu là
 $$ \hat\theta_n = \frac1n \sum_{k=1}^{n} h(X_k) . $$
 Với phương sai mẫu $s_n^2 = \frac{1}{n - 1} \sum_{k=1}^{n} \big( h(X_k) - \hat\theta_n \big)^2$, số $s_n / \sqrt n$ là [sai số chuẩn]{.idx} của ước lượng.
+:::
+
+::: lean def:monte-carlo-estimator
 :::
 
 Ước lượng này bao quát nhiều trường hợp. Một xác suất $\mathbb{P}(X \in A)$ là kỳ vọng của $h = \mathbf{1}_A$. Một tích phân $\int_0^1 h(u) \, du$ là $\mathbb{E}[h(U)]$ với một biến đều $U$.
@@ -29,6 +32,9 @@ $$ \mathbb{P}\Big( |\hat\theta_n - \theta| \le z \frac{\sigma}{\sqrt n} \Big) \t
 
 ::: proof
 Các biến $Y_k = h(X_k)$ độc lập với phân phối của $h(X)$ (@prop:jd-functions-independent), với kỳ vọng $\theta$ và phương sai $\sigma^2$. Phần 1 là tính tuyến tính của kỳ vọng và @thm:variance-of-sum cho các biến độc lập: $\operatorname{Var}(\hat\theta_n) = \frac{1}{n^2} \cdot n \sigma^2$. Phần 2 là luật mạnh số lớn (@thm:strong-law) cho các $Y_k$. Với phần 3, tổng chuẩn hóa $Z_n = \sqrt n (\hat\theta_n - \theta) / \sigma$ hội tụ theo phân phối đến $\mathcal N(0, 1)$ theo @thm:clt. Vì $\Phi$ liên tục, $\mathbb{P}(-z \le Z_n \le z) \to \Phi(z) - \Phi(-z) = 2\Phi(z) - 1$.
+:::
+
+::: lean thm:monte-carlo-error
 :::
 
 Trong thực hành $\sigma$ chưa biết, và chương trình dùng $s_n$ thay cho nó. Khi đó khoảng $\hat\theta_n \pm 1.96 \, s_n / \sqrt n$ có mức tiệm cận $0.95$, như @def:confidence-interval và nhận xét sau nó đã nói.
@@ -79,6 +85,9 @@ Nếu $h$ đơn điệu, thì $\rho \le 0$, nên $\operatorname{Var}(A) \le \fra
 Các biến $h(U)$ và $h(1 - U)$ có cùng phân phối, nên có cùng phương sai $\sigma^2$. Theo @thm:variance-of-sum,
 $$ \operatorname{Var}(A) = \frac14 \big( \sigma^2 + \sigma^2 + 2 \rho \sigma^2 \big) = \frac{\sigma^2}{2} (1 + \rho) . $$
 Chứng minh $\rho \le 0$ khi $h$ đơn điệu được để lại cho @exr:sim-antithetic-monotone.
+:::
+
+::: lean prop:sim-antithetic
 :::
 
 Một cặp tốn hai lần tính $h$. Phép so sánh công bằng là với trung bình của hai mẫu độc lập, có phương sai $\frac{\sigma^2}{2}$. Vậy các cặp đối nghịch giảm phương sai theo thừa số $1 + \rho$, và chúng có ích đúng khi $\rho < 0$. Với một hàm $h$ khác xa một hàm đơn điệu, phương pháp có thể thua: với $h(u) = (u - \frac12)^2$, $h(1 - u) = h(u)$, và $\rho = 1$.

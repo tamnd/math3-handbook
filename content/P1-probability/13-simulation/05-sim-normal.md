@@ -12,6 +12,9 @@ $$ R = \sqrt{-2 \ln U_1} , \qquad \Theta = 2\pi U_2 , \qquad Z_1 = R \cos\Theta 
 Then $Z_1$ and $Z_2$ are independent, and each is standard normal.
 :::
 
+::: lean thm:box-muller
+:::
+
 We leave the proof to @exr:sim-box-muller-full. It computes the density of $(Z_1, Z_2)$ as in @ex:jd-polar-normal, and it takes @thm:jd-change-of-variables from Chapter 7, whose proof rests on N2. That theorem says that if $T$ is a smooth bijection between open sets of the plane with a smooth inverse $S$, then $T(X, Y)$ has the density $f(S(u, v)) \, |J_S(u, v)|$. Here $f$ is the density of $(X, Y)$, and $J_S$ is the Jacobian of $S$.
 
 ::: algorithm alg:box-muller (The Box-Muller transform)
@@ -20,6 +23,9 @@ Input: a source of uniform numbers. Output: two independent standard normal samp
 1. Draw $U_1$ uniform on $(0, 1]$ and $U_2$ uniform on $[0, 1)$.
 2. Set $R = \sqrt{-2 \ln U_1}$ and $\Theta = 2\pi U_2$.
 3. Return $R \cos\Theta$ and $R \sin\Theta$.
+:::
+
+::: lean alg:box-muller
 :::
 
 @fig:box-muller shows what the map does. The strip $u_1 < e^{-2} \approx 0.135$ goes to the outside of the circle of the radius 2, and this is the probability $\mathbb{P}(Z_1^2 + Z_2^2 > 4) = e^{-2}$.

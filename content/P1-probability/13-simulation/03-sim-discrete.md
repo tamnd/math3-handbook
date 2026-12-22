@@ -20,10 +20,16 @@ $$ q(j) = \frac1n \Big( \mathrm{Prob}(j) + \sum_{i \,:\, \mathrm{Alias}(i) = j} 
 The table is an alias table for the law $p$ if $q = p$.
 :::
 
+::: lean def:alias-table
+:::
+
 The sampler draws a column $I$ uniform on $\{0, \dots, n - 1\}$ and a uniform $V$ on $[0, 1)$, independent. It returns $I$ if $V < \mathrm{Prob}(I)$ and $\mathrm{Alias}(I)$ otherwise. The value $j$ comes out in two ways. The column $j$ keeps its own value with the probability $\frac1n \mathrm{Prob}(j)$. And each column $i$ with the alias $j$ gives $j$ with the probability $\frac1n (1 - \mathrm{Prob}(i))$. The total is $q(j)$ of @eq:sim-alias-law. So the sampler draws from $q$, and from $p$ when the table is an alias table for $p$.
 
 ::: proposition prop:alias-correct (Every law has an alias table)
 Let $p$ be a law on $\{0, \dots, n - 1\}$. Then $p$ has an alias table, and the levelling below builds one in $O(n)$ steps. At most $n - 1$ columns of the table have $\mathrm{Prob}(i) < 1$.
+:::
+
+::: lean prop:alias-correct
 :::
 
 We leave the proof to @exr:sim-alias-split. Its plan is to show that the heights of the columns that are not yet finished always add up to their number. The algorithm below is the levelling in the form of Michael Vose (1991), who keeps the low and the high values in two lists [@walker1977; @vose1991].
@@ -37,6 +43,9 @@ Input: a law $p$ on $\{0, \dots, n - 1\}$. Output: an alias table, and one sampl
 4. | Set $h(l) = h(l) - (1 - h(s))$. If $h(l) < 1$, move $l$ from Large to Small.
 5. For each $i$ left in Small or Large, set $\mathrm{Prob}(i) = 1$ and $\mathrm{Alias}(i) = i$.
 6. To sample: draw $I$ uniform on $\{0, \dots, n - 1\}$ and $V$ uniform on $[0, 1)$. Return $I$ if $V < \mathrm{Prob}(I)$, else $\mathrm{Alias}(I)$.
+:::
+
+::: lean alg:alias-method
 :::
 
 The sampler uses one call of `IntN` and one of `Float64`.

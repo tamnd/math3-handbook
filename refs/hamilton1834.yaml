@@ -1,0 +1,11 @@
+key: hamilton1834
+type: article
+authors: [William Rowan Hamilton]
+title: On a general method in dynamics; by which the study of the motions of all free systems of attracting or repelling points is reduced to the search and differentiation of one central relation, or characteristic function
+journal: Philosophical Transactions of the Royal Society of London
+volume: 124
+year: 1834
+pages: 247-308
+doi: 10.1098/rstl.1834.0017
+open: true
+note: The first essay. Hamilton describes the motions of a system by its characteristic function, the integral of the living force as a function of the ends and the energy.

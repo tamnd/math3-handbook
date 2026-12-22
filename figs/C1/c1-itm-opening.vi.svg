@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="156.54pt" viewBox="0 0 299.29 156.54">
 <!-- figure c1-itm-opening from figs/C1/c1-itm-opening.py, function opening; fig:itm-opening -->
-<metadata id="m3-figure">{"name": "c1-itm-opening", "source": "figs/C1/c1-itm-opening.py", "function": "opening", "labels": ["fig:itm-opening"], "sha256": "63e77880d09efc8894ad53abab42a4e7bc7a9c67428a3c7c97a7dc773dd9afd8", "alt": "A plot of the relative residual against the step, 0 to 300, on a scale of powers of ten from 1 down to 10^-12. The Jacobi and the Gauss-Seidel curves are nearly flat and end near 0.6 and 0.4. The SOR curve falls steadily and passes 10^-8 near step 250. The conjugate gradient curve, in the accent colour, first rises a little above 1, then falls fastest and passes 10^-8 near step 120."}</metadata>
+<metadata id="m3-figure">{"name": "c1-itm-opening", "source": "figs/C1/c1-itm-opening.py", "function": "opening", "labels": ["fig:itm-opening"], "sha256": "04dba0490b943075cb37673500a360c0054d35a0f319d2c8b933d178a6a3e6ff", "alt": "A plot of the relative residual against the step, 0 to 300, on a scale of powers of ten from 1 down to 10^-12. The Jacobi and the Gauss-Seidel curves are nearly flat and end near 0.6 and 0.4. The SOR curve falls steadily and passes 10^-8 near step 250. The conjugate gradient curve, in the accent colour, first rises a little above 1, then falls fastest and passes 10^-8 near step 120."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -197,6 +197,7 @@
 <use xlink:href="#glyph-3-11" x="240.842" y="24.994"/>
 <use xlink:href="#glyph-3-13" x="244.394" y="24.994"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 199.05 66.18 L 183.96 66.18 C 183.41 66.18 182.97 66.63 182.97 67.18 L 182.97 73.48 C 182.97 74.03 183.41 74.47 183.96 74.47 L 199.05 74.47 C 199.6 74.47 200.05 74.03 200.05 73.48 L 200.05 67.18 C 200.05 66.63 199.6 66.18 199.05 66.18 Z M 199.05 66.18 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-10" x="184.458" y="72.903"/>
 <use xlink:href="#glyph-3-14" x="188.312" y="72.903"/>

@@ -14,6 +14,9 @@ $$ \mathbb{P}(T = n) = (1 - p)^{n - 1} p , \qquad n = 1, 2, 3, \ldots $$
 We write $T \sim \operatorname{Geom}(p)$.
 :::
 
+::: lean def:geometric
+:::
+
 The probabilities form a geometric sequence with the ratio $1 - p$, hence the name. Their sum is $p / (1 - (1 - p)) = 1$ by the geometric series @eq:ser-geometric. The tail has a simple form too: $T > n$ means that the first $n$ trials all fail, so
 $$ \mathbb{P}(T > n) = (1 - p)^n , \qquad n = 0, 1, 2, \ldots $$ {#eq:dl-geometric-tail}
 
@@ -44,6 +47,9 @@ $$ \mathbb{P}(T > m + n \mid T > m) = \mathbb{P}(T > n) $$
 for all integers $m, n \ge 0$ with $\mathbb{P}(T > m) > 0$.
 :::
 
+::: lean def:memoryless
+:::
+
 ::: theorem thm:geometric-memoryless (The geometric law has no memory)
 If $T \sim \operatorname{Geom}(p)$ with $0 < p < 1$, then $T$ is memoryless. Moreover, for $m \ge 0$, the conditional law of $T - m$ given $T > m$ is again $\operatorname{Geom}(p)$.
 :::
@@ -52,6 +58,9 @@ If $T \sim \operatorname{Geom}(p)$ with $0 < p < 1$, then $T$ is memoryless. Mor
 Let $q = 1 - p$. The event $\{T > m + n\}$ is contained in $\{T > m\}$, so by @eq:dl-geometric-tail
 $$ \mathbb{P}(T > m + n \mid T > m) = \frac{\mathbb{P}(T > m + n)}{\mathbb{P}(T > m)} = \frac{q^{m+n}}{q^m} = q^n = \mathbb{P}(T > n) . $$
 For the second claim, take $k \ge 1$. Then $\mathbb{P}(T - m = k \mid T > m) = \mathbb{P}(T = m + k) / \mathbb{P}(T > m) = q^{m+k-1} p / q^m = q^{k-1} p$.
+:::
+
+::: lean thm:geometric-memoryless
 :::
 
 So after six rolls with no six, the chance of no six in the next six rolls is $(\frac56)^6 \approx 0.33$, the same as at the start. The die has no memory, and the wait starts afresh after each failure. @fig:dl-geometric shows this as a picture: cut off the first $m$ bars, move the rest $m$ places to the left and stretch them by the factor $1 / \mathbb{P}(T > m)$. The result is the original law. Among the laws on $\{1, 2, 3, \ldots\}$ only the geometric laws have this property (@exr:dl-memoryless-characterization).
@@ -73,6 +82,9 @@ $$ \mathbb{P}(N = n) = \binom{n - 1}{r - 1} p^r (1 - p)^{n - r} , \qquad n = r, 
 We write $N \sim \operatorname{NegBin}(r, p)$.
 :::
 
+::: lean def:negative-binomial
+:::
+
 Why do these numbers add up to 1? The events $\{N_r = n\}$ for $n \ge r$ are disjoint, and their union is the event that at least $r$ successes happen. The successes $H_1, H_2, \ldots$ are independent with $\sum_n \mathbb{P}(H_n) = \infty$. So by the second lemma of Borel and Cantelli (@thm:borel-cantelli-second) infinitely many successes happen with probability 1, and the union has the probability 1. The name comes from a series: the identity $\sum_{n \ge r} \binom{n-1}{r-1} q^{n-r} = (1 - q)^{-r}$ is the binomial series of @thm:binomial-series with the negative exponent $-r$.
 
 ::: proposition prop:dl-negative-binomial-sum (The r-th success is a sum of r waits)
@@ -81,6 +93,9 @@ Let $G_1 = N_1$ and $G_j = N_j - N_{j-1}$ for $j \ge 2$ be the waits between suc
 
 ::: proof
 Let $j \ge 2$, $m \ge 1$ and $k \ge 1$. The event $\{N_{j-1} = m\}$ depends on the trials $1, \ldots, m$. Given it, $G_j = k$ means failures at the trials $m + 1, \ldots, m + k - 1$ and a success at trial $m + k$, an event that depends on other trials. By independence, $\mathbb{P}(N_{j-1} = m, \, G_j = k) = \mathbb{P}(N_{j-1} = m) \, q^{k-1} p$, with $q = 1 - p$. Sum over $m$; the events $\{N_{j-1} = m\}$ have the total probability 1, so $\mathbb{P}(G_j = k) = q^{k-1} p$. The sum $N_r = G_1 + \cdots + G_r$ telescopes, and linearity with @prop:dl-geometric-mean-variance gives $\mathbb{E}[N_r] = r/p$.
+:::
+
+::: lean prop:dl-negative-binomial-sum
 :::
 
 The same argument shows that the waits $G_1, \ldots, G_r$ are independent random variables. Chapter 7 makes this precise, and shows that variances of independent variables add. Then $\operatorname{Var}(N_r) = r (1 - p) / p^2$. @fig:dl-negative-binomial shows the law for three values of $r$. As $r$ grows, the sum of $r$ waits spreads out and takes the shape of a bell, as the binomial law did.
