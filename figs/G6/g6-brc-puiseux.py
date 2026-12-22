@@ -34,11 +34,13 @@ ALT = ("Three curves over the interval from 0 to 2 pi, the imaginary parts of th
 
 @figure("g6-brc-puiseux", size=(FULL * 0.7, 1.9), aspect="auto", alt=ALT)
 def plot(ax):
-    ax.axes(0, 2 * math.pi, -1.15, 1.15, xlabel=r"\theta", ylabel=r"\operatorname{Im} y",
+    ax.axes(0, 2 * math.pi, -1.15, 1.15, xlabel="", ylabel=r"\operatorname{Im} y",
             xticks=[math.pi, 2 * math.pi], xticklabels=[r"\pi", r"2\pi"], yticks=[-1, 1], over=0.35)
+    ax.label((2 * math.pi + 0.35, 0), r"\theta", pos="right", gap=3)       # past the tip, apart from 2 pi
     for k, col in enumerate(("series1", "series2", "series3")):
         ax.curve([(t, y(k, t).imag) for t in TH], color=col, width=1.1)
         ax.point((0, y(k, 0).imag), color=col, r=1.9)
         ax.point((2 * math.pi, y(k, 2 * math.pi).imag), color=col, r=1.9, hollow=True)
-        ax.label((0.12, y(k, 0.12).imag), f"y_{k + 1}", pos="above right" if k else "below right", size="footnotesize",
-                 color=col, halo=True)
+        t = 0.12 if k else 0.5                                          # y_1 above its curve, off the axis
+        ax.label((t, y(k, t).imag), f"y_{k + 1}", pos="above right" if k else "above left", size="footnotesize",
+                 color=col, halo=k > 0)
