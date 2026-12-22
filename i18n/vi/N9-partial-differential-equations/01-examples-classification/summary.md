@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Nghiệm của một phương trình đạo hàm riêng chứa các hàm tự do. Các số hạng cấp cao nhất cho cấp và lớp của phương trình (@def:pcl-order-linear).
+- Nghiệm của một phương trình đạo hàm riêng chứa các hàm tự do. Các số hạng cấp cao nhất cho cấp của phương trình và quyết định nó có tựa tuyến tính hay không (@def:pcl-order-linear).
 - Một định luật cân bằng là phương trình $u_t + \operatorname{div} \mathbf{F} = f$ (@prop:pcl-balance). Cùng với một định luật cho thông lượng, nó cho các phương trình vận chuyển, truyền nhiệt, sóng và Laplace.
 - Với hai biến, dấu của $b^2 - ac$ cho loại, và loại không phụ thuộc vào tọa độ (@def:pcl-types, @prop:pcl-invariant). Gần một điểm mà loại không đổi, có các dạng chính tắc: $v_{\xi\eta}$, $v_{\eta\eta}$ hoặc $v_{\xi\xi} + v_{\eta\eta}$ cộng các số hạng cấp thấp (@thm:pcl-canonical).
 - Với $n$ biến, loại đến từ dấu của các trị riêng của ký hiệu chính (@def:pcl-symbol, @def:pcl-types-n, @prop:pcl-sylvester).
