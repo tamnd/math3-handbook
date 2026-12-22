@@ -33,7 +33,7 @@ The sequences $0 \to Z^i(C) \to C^i \to Z^{i+1}(C) \to 0$ are exact. For small $
 :::
 
 ::: theorem thm:drvf-acyclic (Acyclic resolutions compute derived functors)
-Let $F$ be left exact and let $\mathcal{A}$ have enough injectives. Let $A \to Q$ be a resolution of $A$ by $F$-acyclic objects, and let $A \to I$ be an injective resolution. Each lift $\varphi\colon Q \to I$ of $1_A$ induces isomorphisms $H^i(F(Q)) \cong H^i(F(I)) = R^iF(A)$ for all $i$, and these do not depend on $\varphi$.
+Let $F$ be left exact and let $\mathcal{A}$ have enough injectives. Let $A \to Q$ be a resolution of $A$ by $F$-acyclic objects, that is, a quasi-isomorphism with $Q^i = 0$ for $i < 0$ and all $Q^i$ $F$-acyclic. Let $A \to I$ be an injective resolution. Each lift $\varphi\colon Q \to I$ of $1_A$ induces isomorphisms $H^i(F(Q)) \cong H^i(F(I)) = R^iF(A)$ for all $i$, and these do not depend on $\varphi$.
 :::
 
 ::: proof

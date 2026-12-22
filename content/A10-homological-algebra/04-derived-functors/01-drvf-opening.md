@@ -24,7 +24,7 @@ With the trivial action, $s = 1$ on $\mathbb{Z}$, the group $T^1(\mathbb{Z})$ is
 
 The group $T^1(A)$ is a cocycle group modulo a coboundary group. Its complex is
 $$ A \xrightarrow{\ s - 1\ } A \xrightarrow{\ s + 1\ } A \xrightarrow{\ s - 1\ } A \xrightarrow{\ s + 1\ } \cdots $$ {#eq:drvf-c2-complex}
-with the first term in degree $0$. The composites are $s^2 - 1 = 0$. The cohomology in degree $0$ is $A^{C_2}$, and in degree $1$ it is $T^1(A)$. So the lost elements come from a long exact sequence of complexes. The complex continues, and we may expect groups $T^2, T^3, \dots$ as well.
+with the first term in degree $0$. The composites are $s^2 - 1 = 0$. The cohomology in degree $0$ is $A^{C_2}$, and in degree $1$ it is $T^1(A)$. So the lost elements come from the long exact cohomology sequence of a short exact sequence of complexes. The complex continues, and we may expect groups $T^2, T^3, \dots$ as well.
 
 For this one functor we had luck: a formula with $s$. The questions of the chapter are about every left exact functor $F$.
 

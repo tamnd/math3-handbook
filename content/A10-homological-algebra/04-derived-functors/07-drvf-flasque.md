@@ -10,7 +10,7 @@ To compute $H^i(X, \mathcal{F})$ we need acyclic sheaves that we can recognize o
 A sheaf $\mathcal{F}$ on $X$ is a **flasque sheaf** when the restriction $\mathcal{F}(X) \to \mathcal{F}(U)$ is onto for every open set $U \subseteq X$.
 :::
 
-If $\mathcal{F}$ is flasque, then so is $\mathcal{F}|_U$ for each open set $U$: a section on $V \subseteq U$ extends to $X$, and so to $U$. Every sheaf is contained in a flasque one. The sheaf $\prod_{x \in X} x_\ast\mathcal{F}_x$ has the sections $\prod_{x \in U} \mathcal{F}_x$ on $U$, and a section over $U$ extends by $0$. The germs give a mono from $\mathcal{F}$ into it. So every sheaf has a flasque resolution. The name is French for "slack".
+If $\mathcal{F}$ is flasque, then so is $\mathcal{F}|_U$ for each open set $U$: a section on $V \subseteq U$ extends to $X$, and so to $U$. Every sheaf is contained in a flasque one. The sheaf $\prod_{x \in X} x_\ast\mathcal{F}_x$ has the sections $\prod_{x \in U} \mathcal{F}_x$ on $U$, and a section over $U$ extends by $0$. The germs give a mono from $\mathcal{F}$ into it. So every sheaf has a flasque resolution, that is, a resolution as in @thm:drvf-acyclic whose terms are flasque sheaves. The name is French for "slack".
 
 ::: lemma lem:drvf-flasque-sequence (Flasque kernels)
 Let $0 \to \mathcal{F} \to \mathcal{G} \xrightarrow{p} \mathcal{H} \to 0$ be an exact sequence of sheaves on $X$ with $\mathcal{F}$ flasque.
@@ -40,7 +40,7 @@ Extending a lift in two steps. Left: the lift $g$ on $V$ and the local lift $g'$
 ::: proof
 *Part 1.* Let $0 \to \mathcal{F} \to \mathcal{I} \to \mathcal{Q} \to 0$ be exact with $\mathcal{I}$ injective. By @lem:drvf-flasque-sequence, $\mathcal{I}$ and $\mathcal{Q}$ are flasque, and $\mathcal{I}(X) \to \mathcal{Q}(X)$ is onto. So $H^1(X, \mathcal{F}) = 0$ by @eq:drvf-sheaf-long, and $H^{i+1}(X, \mathcal{F}) \cong H^i(X, \mathcal{Q})$ for $i \geq 1$. This is $0$ by induction, since $\mathcal{Q}$ is flasque.
 
-*Part 2.* The sheaves $\mathcal{G}^n|_U$ are flasque, so they are acyclic by part 1. They form a resolution of $\mathcal{F}|_U$, and @thm:drvf-acyclic gives the isomorphism. For the restriction we may take $V = X$. The functor $\mathcal{F} \mapsto \mathcal{F}|_U$ is exact, and it sends injective sheaves to flasque ones. By @prop:drvf-exact-composite the functors $\mathcal{F} \mapsto H^i(U, \mathcal{F})$ are the derived functors of $\mathcal{F} \mapsto \mathcal{F}(U)$ on $\mathsf{Sh}(X, \mathsf{Ab})$. The natural transformation $\mathcal{F}(X) \to \mathcal{F}(U)$ induces maps between the derived functors. On an injective resolution $\mathcal{I}$ of $\mathcal{F}$ these are the maps $H^i(\mathcal{I}(X)) \to H^i(\mathcal{I}(U))$, and they commute with $\delta$. By the uniqueness in @prop:drvf-pullback they are the maps $\alpha \mapsto \alpha|_U$. A lift $\mathcal{G} \to \mathcal{I}$ of the identity of $\mathcal{F}$ commutes with restriction, so the claim holds for $\mathcal{G}$ as well.
+*Part 2.* The sheaves $\mathcal{G}^n|_U$ are flasque, so they are acyclic by part 1. They form a resolution of $\mathcal{F}|_U$, and @thm:drvf-acyclic gives the isomorphism. For the restriction we may take $V = X$. The functor $\mathcal{F} \mapsto \mathcal{F}|_U$ is exact, and it sends injective sheaves to flasque ones. By @prop:drvf-exact-composite the functors $\mathcal{F} \mapsto H^i(U, \mathcal{F})$ are the derived functors of $\mathcal{F} \mapsto \mathcal{F}(U)$ on $\mathsf{Sh}(X, \mathsf{Ab})$. The natural transformation $\mathcal{F}(X) \to \mathcal{F}(U)$ induces maps between the derived functors. On an injective resolution $\mathcal{I}$ of $\mathcal{F}$ these are the maps $H^i(\mathcal{I}(X)) \to H^i(\mathcal{I}(U))$, and they commute with $\delta$. By the uniqueness in @prop:drvf-pullback they are the maps $\alpha \mapsto \alpha|_U$. The isomorphisms $H^i(\mathcal{I}(U)) \cong H^i(U, \mathcal{F})$ of @thm:drvf-acyclic are natural in $\mathcal{F}$, commute with $\delta$, and are the identity in degree $0$. So they are the isomorphisms of @prop:drvf-exact-composite. A lift $\mathcal{G} \to \mathcal{I}$ of the identity of $\mathcal{F}$ commutes with restriction, so the claim holds for $\mathcal{G}$ as well.
 :::
 
 ## Two open sets
@@ -84,14 +84,14 @@ with the same formulas for the maps as in @thm:drvf-mayer-vietoris.
 :::
 
 ::: proof
-For a closed set $Z$ with the inclusion $i$ put $\mathcal{F}_Z = i_\ast(\mathcal{F}|_Z)$, and let $D = Z_1 \cap Z_2$. The restrictions form a sequence
+For a closed set $Z$ with the inclusion $e\colon Z \to X$ put $\mathcal{F}_Z = e_\ast(\mathcal{F}|_Z)$, and let $D = Z_1 \cap Z_2$. The restrictions form a sequence
 $$ 0 \to \mathcal{F} \to \mathcal{F}_{Z_1} \oplus \mathcal{F}_{Z_2} \to \mathcal{F}_D \to 0 $$
-with a difference as the second map. On the stalk at $x \in D$ it is $0 \to \mathcal{F}_x \to \mathcal{F}_x \oplus \mathcal{F}_x \to \mathcal{F}_x \to 0$ with $s \mapsto (s, s)$ and $(s, t) \mapsto s - t$. At a point of only one of the two sets it is $0 \to \mathcal{F}_x \to \mathcal{F}_x \to 0 \to 0$. So it is exact. Its long exact sequence with the isomorphisms of @prop:drvf-closed is the claim.
+with a difference as the second map. On the stalk at $x \in D$ it is $0 \to \mathcal{F}_x \to \mathcal{F}_x \oplus \mathcal{F}_x \to \mathcal{F}_x \to 0$ with $s \mapsto (s, s)$ and $(s, t) \mapsto s - t$. At a point of only one of the two sets it is $0 \to \mathcal{F}_x \to \mathcal{F}_x \to 0 \to 0$. So it is exact. Its long exact sequence with the isomorphisms of @prop:drvf-closed is the claim. The first map consists of restrictions, by the same proposition. The map $H^i(Z_k, \mathcal{F}) \to H^i(D, \mathcal{F})$ from the sequence is natural in $\mathcal{F}|_{Z_k}$, commutes with $\delta$, and is the restriction in degree $0$. So it is $\beta \mapsto \beta|_D$, by @prop:drvf-pullback.
 :::
 
 ## Finite spaces
 
-On a finite space all this can be computed. Let $X$ be finite, and assume that different points $x$ have different smallest open neighborhoods $U_x$. We write $y < x$ when $y \in U_x$ and $y \neq x$. By @prop:shv-finite a sheaf $\mathcal{F}$ is a family of groups $\mathcal{F}_x = \mathcal{F}(U_x)$ with restriction maps $\mathcal{F}_x \to \mathcal{F}_y$ for $y < x$. Let
+On a finite space all this can be computed. Let $X$ be finite, and assume that different points $x$ have different smallest open neighborhoods $U_x$. We write $y < x$ when $y \in U_x$ and $y \neq x$. By @prop:shv-finite a sheaf $\mathcal{F}$ is a family of groups $\mathcal{F}_x = \mathcal{F}(U_x)$ with restriction maps $\mathcal{F}_x \to \mathcal{F}_y$ for $y < x$. For $z < y < x$ the composite $\mathcal{F}_x \to \mathcal{F}_y \to \mathcal{F}_z$ is the restriction $\mathcal{F}_x \to \mathcal{F}_z$. Let
 $$ C^n(X, \mathcal{F}) = \prod_{x_0 > x_1 > \cdots > x_n} \mathcal{F}_{x_n} , $$ {#eq:drvf-finite-complex}
 $$ (dc)(x_0 > \cdots > x_{n+1}) = \sum_{j=0}^{n} (-1)^j c(\cdots > \widehat{x_j} > \cdots) + (-1)^{n+1} c(x_0 > \cdots > x_n)|_{x_{n+1}} , $$
 where the hat removes a point.
@@ -101,13 +101,13 @@ Let $X$ be a finite space as above. Then $H^n(X, \mathcal{F}) \cong H^n(C(X, \ma
 :::
 
 ::: proof
-Each value of $ddc$ is a sum over the pairs of removed points. Each pair occurs twice, with opposite signs, so $dd = 0$. The groups $\mathcal{G}^n(U) = C^n(U, \mathcal{F}|_U)$ form a sheaf on $X$. It is the product, over all chains, of the skyscraper sheaves at $x_0$ with the group $\mathcal{F}_{x_n}$, because $x_0 \in U$ implies that the whole chain is in $U$. So $\mathcal{G}^n$ is flasque, and $\mathcal{G}^n(X) = C^n(X, \mathcal{F})$. We show that $\mathcal{F} \to \mathcal{G}$, $s \mapsto (s|_{x_0})$, is a resolution. The stalk at $x$ is the complex of $U_x$, with $\mathcal{F}_x$ in front of it. For a cochain $c$ of degree $n$ let
+Each value of $ddc$ is a sum over the pairs of removed points. Each pair occurs twice, with opposite signs, so $dd = 0$. For the last two points this uses that restrictions compose. The groups $\mathcal{G}^n(U) = C^n(U, \mathcal{F}|_U)$ form a sheaf on $X$. It is the product, over all chains, of the skyscraper sheaves at $x_0$ with the group $\mathcal{F}_{x_n}$, because $x_0 \in U$ implies that the whole chain is in $U$. So $\mathcal{G}^n$ is flasque, and $\mathcal{G}^n(X) = C^n(X, \mathcal{F})$. We show that $\mathcal{F} \to \mathcal{G}$, $s \mapsto (s|_{x_0})$, is a resolution. The stalk at $x$ is the complex of $U_x$, with $\mathcal{F}_x$ in front of it. For a cochain $c$ of degree $n$ let
 $$ (hc)(x_0 > \cdots > x_{n-1}) = \begin{cases} c(x > x_0 > \cdots > x_{n-1}) & \text{if } x_0 \neq x, \\ 0 & \text{if } x_0 = x, \end{cases} $$
 and $hc = c(x) \in \mathcal{F}_x$ if $n = 0$. We check $dh + hd = 1$. For a chain with $x_0 \neq x$, the first term of $(dc)(x > x_0 > \cdots)$ is $c(x_0 > \cdots)$, and its other terms are those of $-(dhc)(x_0 > \cdots)$. For $x_0 = x$ the value of $hdc$ is $0$. In $dhc$ only the term without $x_0$ is left, and it is $c(x > x_1 > \cdots)$, or $c(x)$ if $n = 0$. So the stalks are exact, and @thm:drvf-flasque gives the claim.
 :::
 
 ::: algorithm alg:drvf-finite-space (Cohomology of a sheaf on a finite space)
-Input: a finite partial order, and a sheaf of finite dimensional vector spaces over $\mathbb{F}_p$, given by matrices $\mathcal{F}_x \to \mathcal{F}_y$ for $y < x$. Output: the dimensions of all $H^n(X, \mathcal{F})$.
+Input: a finite partial order, and a sheaf of finite dimensional vector spaces over $\mathbb{F}_p$, given by matrices $\mathcal{F}_x \to \mathcal{F}_y$ for $y < x$ that are compatible with composition. Output: the dimensions of all $H^n(X, \mathcal{F})$.
 
 1. List the chains $x_0 > \cdots > x_n$ for each $n$, and give each chain a block of $\dim \mathcal{F}_{x_n}$ coordinates.
 2. Write the matrix of $d\colon C^n \to C^{n+1}$ of @eq:drvf-finite-complex, block by block, and find its rank $r_n$ over $\mathbb{F}_p$.

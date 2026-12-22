@@ -53,7 +53,7 @@ Let $\mathcal{A}$ have enough injectives and let $F\colon \mathcal{A} \to \mathc
 Both delta functors are universal by @thm:drvf-universal. So the isomorphism $T^0 \cong F$ and its inverse extend to morphisms, and their composites extend the identities. By uniqueness the composites are the identities.
 :::
 
-In short, two theories that agree in degree $0$ agree. This is the way to recognize a derived functor that comes from elsewhere.
+In short, two delta functors agree if they agree in degree $0$ and both are effaceable in positive degrees. This is the way to recognize a derived functor that comes from elsewhere.
 
 ::: example ex:drvf-c2 (The derived functors of the invariants)
 Let $T^i(A)$ be the cohomology of the complex @eq:drvf-c2-complex. A short exact sequence of modules over $\mathbb{Z}[C_2]$ gives a short exact sequence of these complexes, so $T$ is a delta functor by @thm:lexh-long-exact, and $T^0(A) = A^{C_2}$.
