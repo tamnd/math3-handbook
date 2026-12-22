@@ -15,20 +15,18 @@ Then $M$ is compact and $\operatorname{diam} M \le \dfrac{\pi}{\sqrt{k}}$.
 This is the **Bonnet-Myers theorem**.
 
 ::: proof
-*Plan: push a shortest geodesic in $n - 1$ orthogonal directions, as in Section 7.1. The sum of the second variations contains the Ricci curvature.*
+*Plan: push a shortest geodesic in $n - 1$ orthogonal directions. The sum of the second variations contains the Ricci curvature.*
 
-Let $p, q \in M$ with $L = d(p, q) > 0$. By @thm:hori-hopf-rinow there is a geodesic $\gamma \colon [0, L] \to M$ of unit speed from $p$ to $q$ that is a shortest curve. Let $E_2, \dots, E_n$ be parallel fields along $\gamma$ that form an orthonormal basis of $\gamma'(t)^\perp$ for each $t$, and let
-$$ V_i(t) = \sin\frac{\pi t}{L} \, E_i(t) . $$ {#eq:svar-myers-fields}
-These fields are $0$ at both ends (@fig:svar-field). By @eq:rcur-averages $\sum_i K(E_i, \gamma') = \operatorname{Ric}(\gamma', \gamma')$. So
+Let $p, q \in M$ with $L = d(p, q) > 0$. By @thm:hori-hopf-rinow there is a geodesic $\gamma \colon [0, L] \to M$ of unit speed from $p$ to $q$ that is a shortest curve. Let $E_2, \dots, E_n$ be parallel fields along $\gamma$ that form an orthonormal basis of $\gamma'(t)^\perp$ for each $t$. The fields $V_i(t) = \sin\frac{\pi t}{L} E_i(t)$ are $0$ at both ends (@fig:svar-field). By @eq:rcur-averages $\sum_i K(E_i, \gamma') = \operatorname{Ric}(\gamma', \gamma')$. So
 $$ \begin{aligned} \sum_{i=2}^{n} I(V_i, V_i) &= \int_0^L \Big( (n - 1) \frac{\pi^2}{L^2} \cos^2\frac{\pi t}{L} - \operatorname{Ric}(\gamma', \gamma') \sin^2\frac{\pi t}{L} \Big) dt \\ &\le (n - 1) \frac{L}{2} \Big( \frac{\pi^2}{L^2} - k \Big) . \end{aligned} $$ {#eq:svar-myers-sum}
 Since $\gamma$ is shortest, each $I(V_i, V_i) \ge 0$ by @cor:svar-minimum. Hence $\frac{\pi^2}{L^2} \ge k$, that is $L \le \frac{\pi}{\sqrt{k}}$. This holds for all $p$ and $q$. So $M$ is bounded, and by @thm:hori-hopf-rinow it is compact.
 :::
 
 ::: figure fig:svar-field {fig=g8-svar-field width=0.95}
-The field $\sin\frac{\pi t}{L} E(t)$ along a geodesic of length $L$, for a parallel unit field $E$. It is $0$ at the ends and longest in the middle. The broken line is the curve $\exp(sV)$ for a small $s$.
+The field $V = \sin\frac{\pi t}{L} E(t)$ along a geodesic of length $L$, for a parallel unit field $E$. The dashed line is the curve $\exp(sV)$ for a small $s$.
 :::
 
-The bound must be one positive number for all of $M$. The condition $\operatorname{Ric} > 0$ is not enough for a manifold that is not compact, as @sec:svar-sharp shows. The proof uses the bound only along one geodesic, and Myers's paper goes further in this direction (@exr:svar-myers-ricci).
+The bound must be one positive number for all of $M$: the condition $\operatorname{Ric} > 0$ is not enough (@sec:svar-sharp). The proof uses the bound only along shortest geodesics (@exr:svar-myers-ricci).
 
 ## The fundamental group
 
@@ -52,7 +50,7 @@ The unit vectors of $TM$ form a compact set. So $\operatorname{Ric}$ has a posit
 The groups $\pi_1(S^1 \times S^{n-1})$, $n \ge 2$, and $\pi_1(T^n) = \mathbb{Z}^n$ are infinite (@prop:fgrp-product). So these compact manifolds have no metric with $\operatorname{Ric} > 0$. The same holds for $S^1 \times N$ with any compact connected $N$. For a surface $\operatorname{Ric} = Kg$. So a compact connected surface with $K > 0$ has a finite fundamental group, and by the list of surfaces (@thm:cw-classification, @prop:cw-surface-groups) it is $S^2$ or $\mathbb{R}P^2$.
 :::
 
-The first Betti number has a second proof by differential forms. Chapter 12 gives it, and it also treats $\operatorname{Ric} \ge 0$.
+Chapter 12 proves $b_1(M) = 0$ with differential forms, and it also treats $\operatorname{Ric} \ge 0$.
 
 ::: check chk:svar-bonnet-myers
 1. A complete connected manifold of dimension $4$ has $\operatorname{Ric} \ge 12$ on unit vectors. Bound its diameter.

@@ -17,5 +17,6 @@ title: Summary
 | $\mathcal{V}$ | the normal fields along $\gamma$ that are $0$ at the ends | @sec:svar-second |
 | $i(\gamma)$ | the index of a geodesic | @sec:svar-index |
 | $c(\xi)$ | the cut distance in the direction $\xi$ | @sec:svar-cut |
-| $\operatorname{Cut}(p)$, $\Omega_p$ | the cut locus, and the domain inside it in $T_pM$ | @sec:svar-cut |
+| $\operatorname{Cut}(p)$ | the cut locus of $p$ | @sec:svar-cut |
+| $\Omega_p$ | the domain inside the cut locus in $T_pM$ | @sec:svar-cut |
 | $\operatorname{diam} M$ | the diameter | @sec:svar-bonnet-myers |

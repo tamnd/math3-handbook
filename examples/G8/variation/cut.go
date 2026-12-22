@@ -86,8 +86,6 @@ func NewFan(f Exp, end float64, n, k int) Fan {
 	return fan
 }
 
-// region cut
-
 // Cut returns the cut distance c in the direction a, and the direction b of a second shortest geodesic to the cut point.
 // The points after the cut point, and only these, have a shorter geodesic. So a bisection over the times of the fan
 // finds a time soon after the cut point. Then c and b solve F(a, c) = F(b, c).
@@ -108,8 +106,6 @@ func (f Fan) Cut(a float64) (c, b float64, ok bool) {
 	b, c, ok = solve(func(b, c float64) []float64 { return diff(f.F(a, c), f.F(b, c)) }, b, (s+t)/2)
 	return c, b, ok && c > 0 && c <= t && apart(a, b) > 1e-3
 }
-
-// endregion
 
 // shorter looks for a direction b and a time s < mH with F(b, s) = F(a, mH). It starts Newton's method at each point
 // of the fan that is nearer to F(a, mH) than its neighbours.

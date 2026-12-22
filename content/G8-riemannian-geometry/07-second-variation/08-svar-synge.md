@@ -2,7 +2,7 @@
 title: Positive sectional curvature
 ---
 
-In the proof of @thm:svar-bonnet-myers the push must be $0$ at the ends, and this costs $\frac{\pi^2}{L^2}$. A closed geodesic has no ends. There a parallel field costs nothing.
+In @thm:svar-bonnet-myers the push must be $0$ at the ends, and this has a cost. On a closed geodesic a parallel field costs nothing.
 
 ## Synge's theorem
 
@@ -16,7 +16,7 @@ $$ \frac{d^2}{ds^2} E(c_s) \Big|_{s=0} = I(E, E) = -\int_0^L K(E, \gamma') \, dt
 So $E(c_s) < E(\gamma)$ for small $s \ne 0$, and $L(c_s)^2 \le 2L \, E(c_s) < 2L \, E(\gamma) = L^2$.
 :::
 
-On a sphere the loops are the parallels beside the equator. @fig:svar-synge shows them on a spheroid.
+@fig:svar-synge shows such loops on a spheroid.
 
 ::: figure fig:svar-synge {fig=g8-svar-synge width=1.0}
 (a) The equator of the spheroid with the half axes $1$, $1$, $0.6$ and the loops $\exp(sE)$ for $s = \pm 0.2$ and $\pm 0.4$, where $E$ points north. (b) The length of the loops. It is $6.283$ for $s = 0$, $5.957$ for $s = 0.2$ and $5.153$ for $s = 0.4$. The dashed parabola has the second derivative $-2\pi K = -17.45$, with $K = \frac{1}{0.36}$ on the equator.
@@ -32,7 +32,7 @@ Let $M$ be a compact connected Riemannian manifold of dimension $n$ with positiv
 This is **Synge's theorem**.
 
 ::: proof
-*Plan: if the claim is false, there is a class of loops with a shortest loop. The parity of $n$ gives a parallel field that closes, and then the loop is not shortest.*
+*Plan: if the claim is false, there is a class of loops with a shortest loop. The parity of $n$ gives a parallel field that closes, so the loop is not shortest.*
 
 *Transport and orientation.* Along a loop $c$, parallel transport is an orthogonal map of $T_{c(0)}M$. We say that $c$ reverses the orientation if its determinant is $-1$. An orientation that is transported along $c$ is a lift of $c$ to the orientation double cover (@prop:stk-double-cover), and $c$ reverses the orientation exactly if this lift does not close. By the lifting of homotopies this depends only on the free homotopy class of $c$. If no loop reverses the orientation, then transport from one point gives an orientation of $M$.
 
@@ -54,12 +54,12 @@ If $M$ is not orientable, its orientation cover $\tilde{M} \to M$ is connected, 
 ::: example ex:svar-projective-product (Projective spaces and their products)
 For even $n$ the space $\mathbb{R}P^n$ has two elements in its group and is not orientable. For odd $n$ it is orientable (@prop:stk-projective), as part 2 demands. Part 1 needs even dimension: $\mathbb{R}P^3$ has $K = 1$, is orientable and is not simply connected.
 
-The manifold $\mathbb{R}P^2 \times \mathbb{R}P^2$ has a fundamental group with four elements (@cor:covr-rpn, @prop:fgrp-product). So by @cor:svar-even it has no metric with positive sectional curvature. The theorem of Bonnet and Myers cannot show this, since the product metric has $\operatorname{Ric} > 0$. On $S^2 \times S^2$ Synge's theorem says nothing. Hopf asked whether this manifold has a metric with positive sectional curvature. The question is open [@ziller2014].
+The manifold $\mathbb{R}P^2 \times \mathbb{R}P^2$ has a fundamental group with four elements (@cor:covr-rpn, @prop:fgrp-product). So by @cor:svar-even it has no metric with positive sectional curvature, although the product metric has $\operatorname{Ric} > 0$. On $S^2 \times S^2$ Synge's theorem says nothing. Hopf asked whether this manifold has a metric with positive sectional curvature. The question is open [@ziller2014].
 :::
 
 ## Frankel's theorem
 
-Two different great circles on $S^2$ meet. In general, large totally geodesic submanifolds cannot avoid each other if $K > 0$.
+Two great circles on $S^2$ always meet. This has a general form.
 
 ::: theorem thm:svar-frankel (Frankel)
 Let $M$ be a complete connected Riemannian manifold of dimension $n$ with positive sectional curvature. Let $A, B \subseteq M$ be compact embedded [[totally-geodesic-submanifold|totally geodesic submanifolds]], not empty, with $\dim A + \dim B \ge n$. Then $A \cap B \ne \emptyset$.
@@ -76,7 +76,7 @@ Let $c_s(t) = \exp(sE(t))$. Since $A$ and $B$ are totally geodesic, $c_s(0) \in 
 :::
 
 ::: example ex:svar-frankel (Projective subspaces)
-In $\mathbb{C}P^n$ the subspaces $\mathbb{C}P^a$ and $\mathbb{C}P^b$ are totally geodesic, since they are sets of fixed points of isometries (@prop:rgeo-fixed-set). They meet if $a + b \ge n$, as we know from linear algebra. In $S^2 \times S^2$ with the product metric $S^2 \times \{x\}$ and $S^2 \times \{y\}$ are disjoint for $x \ne y$, and the dimensions add up to $4$. There $K$ has zeros. So in a metric with $K > 0$ on $S^2 \times S^2$ these two spheres cannot both be totally geodesic.
+In $\mathbb{C}P^n$ the subspaces $\mathbb{C}P^a$ and $\mathbb{C}P^b$ are sets of fixed points of isometries, so they are totally geodesic (@prop:rgeo-fixed-set). They meet if $a + b \ge n$, as linear algebra also shows. In $S^2 \times S^2$ with the product metric $S^2 \times \{x\}$ and $S^2 \times \{y\}$ are disjoint for $x \ne y$, and the dimensions add up to $4$. There $K$ has zeros. So in a metric with $K > 0$ on $S^2 \times S^2$ these two spheres cannot both be totally geodesic.
 :::
 
 ::: check chk:svar-synge

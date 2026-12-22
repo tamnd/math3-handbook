@@ -1,0 +1,11 @@
+key: synge1926
+type: article
+authors: [J. L. Synge]
+title: The First and Second Variations of the Length-Integral in Riemannian Space
+journal: Proceedings of the London Mathematical Society
+volume: s2-25
+year: 1926
+pages: 247-264
+doi: 10.1112/plms/s2-25.1.247
+open: false
+note: Computes the second variation of the length of a geodesic in a Riemannian space of any dimension.

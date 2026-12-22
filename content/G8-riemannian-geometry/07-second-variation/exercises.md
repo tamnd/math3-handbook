@@ -7,7 +7,7 @@ An arc of length $4$ on $S^2$ is pushed by $0.1 \sin\frac{\pi t}{4}$. Compute th
 :::
 
 ::: exercise exr:svar-sphere-radius {level=1}
-Which bound does @thm:svar-bonnet-myers give for the sphere of radius $r$ in $\mathbb{R}^{n+1}$? Compare it with the diameter.
+Compare the bound of @thm:svar-bonnet-myers with the diameter for the sphere of radius $r$ in $\mathbb{R}^{n+1}$.
 :::
 
 ::: exercise exr:svar-index-seven {level=1}
