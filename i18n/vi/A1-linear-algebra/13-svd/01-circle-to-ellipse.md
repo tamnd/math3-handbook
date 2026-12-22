@@ -1,7 +1,7 @@
 ---
 title: Đường tròn và elip
 source: content/A1-linear-algebra/13-svd/01-circle-to-ellipse.md
-source_hash: "054c3566"
+source_hash: "5f4117cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ trong đó $z_1, \dots, z_n$ là các tọa độ trong cơ sở $\mathbf{u}_1, 
 :::
 
 ::: proof
-Theo định lý phổ @thm:spectral-real, ma trận đối xứng $A^{\mathsf T}A$ có một cơ sở trực chuẩn gồm các vectơ riêng $\mathbf{v}_1, \dots, \mathbf{v}_n$ với các trị riêng $\sigma_1^2 \ge \dots \ge \sigma_n^2$. Nếu có $\sigma_i$ bằng 0 thì $\lVert A\mathbf{v}_i \rVert = 0$ theo @eq:svd-images-orthogonal, và $A$ không khả nghịch. Vậy mọi $\sigma_i > 0$, và theo @eq:svd-images-orthogonal, các vectơ $\mathbf{u}_i = A\mathbf{v}_i/\sigma_i$ là $n$ vectơ trực chuẩn, tức là một cơ sở của $\mathbb{R}^n$.
+Theo định lý phổ (@thm:spectral-real), ma trận đối xứng $A^{\mathsf T}A$ có một cơ sở trực chuẩn gồm các vectơ riêng $\mathbf{v}_1, \dots, \mathbf{v}_n$ với các trị riêng $\sigma_1^2 \ge \dots \ge \sigma_n^2$. Nếu có $\sigma_i$ bằng 0 thì $\lVert A\mathbf{v}_i \rVert = 0$ theo @eq:svd-images-orthogonal, và $A$ không khả nghịch. Vậy mọi $\sigma_i > 0$, và theo @eq:svd-images-orthogonal, các vectơ $\mathbf{u}_i = A\mathbf{v}_i/\sigma_i$ là $n$ vectơ trực chuẩn, tức là một cơ sở của $\mathbb{R}^n$.
 
 Theo @prop:orth-parseval, một vectơ đơn vị có dạng $\mathbf{x} = y_1\mathbf{v}_1 + \dots + y_n\mathbf{v}_n$ với $y_1^2 + \dots + y_n^2 = 1$. Ảnh của nó là
 $$ A\mathbf{x} = y_1\sigma_1\mathbf{u}_1 + \dots + y_n\sigma_n\mathbf{u}_n , $$

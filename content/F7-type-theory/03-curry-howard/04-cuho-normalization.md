@@ -28,7 +28,7 @@ A step $M \to M'$ replaces one detour in $M$ by its reduct. A proof term is *nor
 
 The steps of the third kind are the *commuting conversions*. A derivation with ${\vee}\mathrm{E}$ derives $C$ twice, once in each branch, and then eliminates $C$ below the rule. The conversion moves the elimination up into the two branches, where it may meet the introduction of $C$ and form a detour of the first kind. Without these steps, a normal term could still introduce a connective in a branch of a case and eliminate it below the case, and the subformula property below would fail.
 
-Each step keeps the type. For the first kind the proof is that of @thm:stlc-subject-reduction with the substitution lemma @prop:stlc-substitution. For the other two kinds the reduct is typed by the same rules as the term, in the other order. So, by @thm:cuho-curry-howard, a step turns a derivation of $A$ into another derivation of $A$ from the same open assumptions or fewer.
+Each step keeps the type. For the first kind the proof is that of @thm:stlc-subject-reduction with the substitution lemma (@prop:stlc-substitution). For the other two kinds the reduct is typed by the same rules as the term, in the other order. So, by @thm:cuho-curry-howard, a step turns a derivation of $A$ into another derivation of $A$ from the same open assumptions or fewer.
 
 @fig:cuho-detour shows a detour of the kind $\wedge$. The derivation forms the pair $\langle \operatorname{snd} x_1, \operatorname{fst} x_1 \rangle$ of $q \wedge p$ and takes its first half, which is $\operatorname{snd} x_1$. The normal derivation takes the second half of $x_1$ at once.
 

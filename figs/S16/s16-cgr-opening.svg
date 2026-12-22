@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.87pt" height="72.99pt" viewBox="0 0 291.87 72.99">
 <!-- figure s16-cgr-opening from figs/S16/s16-cgr-tests.py, function opening; fig:cgr-opening -->
-<metadata id="m3-figure">{"name": "s16-cgr-opening", "source": "figs/S16/s16-cgr-tests.py", "function": "opening", "labels": ["fig:cgr-opening"], "sha256": "94c152ef3882b5e826dff85c964153910ad8e24ee3925f960540e1a399715d2f"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-opening", "source": "figs/S16/s16-cgr-tests.py", "function": "opening", "labels": ["fig:cgr-opening"], "sha256": "88bf8b4adf787e4f48347dd424f4053592b74c20c35ca5364da76614228535bb", "alt": "(a) A shaded triangle of three thick rods, with a dot at each joint. (b) A dashed square with a dot at each corner, and beside it a shaded rhombus of four rods, leaning right, with an angle of about 60 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

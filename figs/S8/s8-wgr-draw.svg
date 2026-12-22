@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.64pt" height="131.6pt" viewBox="0 0 377.64 131.6">
 <!-- figure s8-wgr-draw from figs/S8/s8-wgr-pies.py, function drawing; fig:wgr-draw -->
-<metadata id="m3-figure">{"name": "s8-wgr-draw", "source": "figs/S8/s8-wgr-pies.py", "function": "drawing", "labels": ["fig:wgr-draw"], "sha256": "b7e66040f18b81797d3cd4999fe5cf81cc8b021edce42179580ff14209bb8beb"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-draw", "source": "figs/S8/s8-wgr-pies.py", "function": "drawing", "labels": ["fig:wgr-draw"], "sha256": "cef09f13a1c7ba1282d2073ad967d3a22c2f9cc259d38762c36674861450f43e", "alt": "Three circles. (a) An empty circle with a line from the centre straight up to the edge. (b) The right half is shaded, with an arc at the centre marked 180 degrees; below it reads walk: 12 times 15 degrees = 180 degrees. (c) The whole pie with slices of 180, 90, 60 and 30 degrees, going round from the right half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

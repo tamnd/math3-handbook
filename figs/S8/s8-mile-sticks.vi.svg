@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="207.13pt" height="65.97pt" viewBox="0 0 207.13 65.97">
 <!-- figure s8-mile-sticks from figs/S8/s8-mile.py, function pattern; fig:s8-mile-sticks -->
-<metadata id="m3-figure">{"name": "s8-mile-sticks", "source": "figs/S8/s8-mile.py", "function": "pattern", "labels": ["fig:s8-mile-sticks"], "sha256": "5ae010decf53b4bff331c7ce2a9cc737e2e0f3c60e450be7d0198043aa08a73a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mile-sticks", "source": "figs/S8/s8-mile.py", "function": "pattern", "labels": ["fig:s8-mile-sticks"], "sha256": "d2dc386e7c99e43276596b0a54d713b58c47549f9a338e7a796144234634b023", "alt": "Ba hình xếp bằng que đặt cạnh nhau. (a) Bước 1: 2 ô vuông, ô này chồng lên ô kia. (b) Bước 2: 2 hàng, mỗi hàng 2 ô vuông. (c) Bước 3: 2 hàng, mỗi hàng 3 ô vuông. Các ô vuông kề nhau dùng chung một que."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

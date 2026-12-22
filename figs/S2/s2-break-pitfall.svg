@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="228.42pt" height="111.38pt" viewBox="0 0 228.42 111.38">
 <!-- figure s2-break-pitfall from figs/S2/s2-break-pitfall.py, function pitfall; fig:break-pitfall -->
-<metadata id="m3-figure">{"name": "s2-break-pitfall", "source": "figs/S2/s2-break-pitfall.py", "function": "pitfall", "labels": ["fig:break-pitfall"], "sha256": "9fb9f1b4611b1843558853b1fd7fd74c45f5ab3d6869dac36999d1f74a879bf4"}</metadata>
+<metadata id="m3-figure">{"name": "s2-break-pitfall", "source": "figs/S2/s2-break-pitfall.py", "function": "pitfall", "labels": ["fig:break-pitfall"], "sha256": "388e9d5c7de4d7fcd3759c0b26805f769f808c86ef20bf32292ee2ccd13af100", "alt": "(a) Ben's answer: 52 minus 17 in columns, with 45 under the line. (b) Add back: 45 plus 17 in columns, with a small carried 1 over the tens and 62 under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -18,7 +18,11 @@ def crayon(c, x, y, w=0.22, h=0.62):
     c.polygon([(x - w / 2, y + h), (x + w / 2, y + h), (x, y + h + 0.2)], color="ink", width=THIN, fill="white")
 
 
-@figure("s3-trn-opening", size=(WIDE, 2.2))
+ALT = ("A box of 21 crayons standing in 3 rows of 7, points up. Lan stands below the box, facing its long side, and "
+       "Ben stands to the right of the box, at its short end.")
+
+
+@figure("s3-trn-opening", size=(WIDE, 2.2), alt=ALT)
 def opening(c):
     kid(c)
     n = 0

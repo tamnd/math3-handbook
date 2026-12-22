@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="34.85pt" viewBox="0 0 377.76 34.85">
 <!-- figure s16-prf-ruler from figs/S16/s16-prf-axioms.py, function ruler; fig:prf-ruler -->
-<metadata id="m3-figure">{"name": "s16-prf-ruler", "source": "figs/S16/s16-prf-axioms.py", "function": "ruler", "labels": ["fig:prf-ruler"], "sha256": "f08ae7add9998ab99edeeb9295de21d084bfb65aa00517e1e86563f13b745481"}</metadata>
+<metadata id="m3-figure">{"name": "s16-prf-ruler", "source": "figs/S16/s16-prf-axioms.py", "function": "ruler", "labels": ["fig:prf-ruler"], "sha256": "5c5b27d3ed3d71c1b302aea589aab597690236d08ad3366c275f5c53e2432639", "alt": "A number line with ticks numbered from minus 3 to 6. Dots mark A at minus 1, B halfway between 1 and 2, and C at 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

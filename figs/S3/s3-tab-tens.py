@@ -11,7 +11,11 @@ U = 0.16
 RODS = (1, 2, 4)
 
 
-@figure("s3-tab-tens", size=(FULL, 2.2), panels=3, ratios=(1, 1.3, 2))
+ALT = ("Three panels of upright rods of ten, each rod made of 10 small squares. (a) 1 rod, with 1 times 10 equals "
+       "10 under it. (b) 2 rods, with 2 times 10 equals 20. (c) 4 rods, with 4 times 10 equals 40.")
+
+
+@figure("s3-tab-tens", size=(FULL, 2.2), panels=3, ratios=(1, 1.3, 2), alt=ALT)
 def tens(*panels):
     for p, n in zip(panels, RODS):
         kid(p)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.26pt" height="54.62pt" viewBox="0 0 377.26 54.62">
 <!-- figure s8-grw-sticks from figs/S8/s8-grw-sticks.py, function sticks; fig:grw-sticks -->
-<metadata id="m3-figure">{"name": "s8-grw-sticks", "source": "figs/S8/s8-grw-sticks.py", "function": "sticks", "labels": ["fig:grw-sticks"], "sha256": "f4c81f1987c7a13b163722ef9882425d79600f897bbb73407db23ff2104016bc"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-sticks", "source": "figs/S8/s8-grw-sticks.py", "function": "sticks", "labels": ["fig:grw-sticks"], "sha256": "8c754a5a8d4488869dd93e080fcf03fd650afb643b055813f561222f93fc5e73", "alt": "Four rows of matchstick squares side by side, labelled step 1 to step 4. Step 1 is 1 square, step 2 is 2 squares in a row, step 3 is 3 and step 4 is 4. Neighbouring squares share the stick between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

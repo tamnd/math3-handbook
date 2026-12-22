@@ -5,3 +5,6 @@
 'step 10': 'bước 10'
 'dark: stays': 'sẫm: giữ nguyên'
 'light: grows': 'nhạt: lớn thêm'
+alt:
+  s8-grw-opening: Ba hình chữ thập bằng gạch vuông, ghi bước 1, bước 2 và bước 3. Mỗi hình có một viên gạch ở giữa và bốn nhánh, dài 1, 2 và 3 viên. Bên phải, một khung trống nét đứt có dấu chấm hỏi, ghi bước 10.
+  s8-grw-stays: 'Ba hình chữ thập của bước 1, 2 và 3, mỗi hình có viên gạch ở giữa màu sẫm và các nhánh màu nhạt. Bên dưới ghi: 1 + 4 nhân 1 = 5, 1 + 4 nhân 2 = 9 và 1 + 4 nhân 3 = 13. Chú thích bên phải ghi sẫm: giữ nguyên, nhạt: lớn thêm.'

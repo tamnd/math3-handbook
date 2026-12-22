@@ -10,7 +10,12 @@ from s3kit import check, group, hop, line_with_ticks
 GROUPS, EACH = 6, 5
 
 
-@figure("s3-eqg-skip", size=(FULL, 2.0), panels=2, ratios=(1.0, 1.35))
+ALT = ("(a) 6 plates of 5 counters in 2 rows of 3 plates, with 5, 10, 15 under the top row and 20, 25, 30 under the "
+       "bottom row. (b) A number line from 0 to 30 with a small tick at each number and 0, 5, 10 and so on up to 30 "
+       "written; 6 equal hops go from 0 to 30, each from one written number to the next.")
+
+
+@figure("s3-eqg-skip", size=(FULL, 2.0), panels=2, ratios=(1.0, 1.35), alt=ALT)
 def skip(a, b):
     kid(a)
     kid(b)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.21pt" height="99.5pt" viewBox="0 0 368.21 99.5">
 <!-- figure s3-rem-game from figs/S3/s3-rem-game.py, function game; fig:rem-game -->
-<metadata id="m3-figure">{"name": "s3-rem-game", "source": "figs/S3/s3-rem-game.py", "function": "game", "labels": ["fig:rem-game"], "sha256": "1ab0ab488fdf702fd3eb49cb699548e374b38db025f7921f7b2b7b4b97ec6284"}</metadata>
+<metadata id="m3-figure">{"name": "s3-rem-game", "source": "figs/S3/s3-rem-game.py", "function": "game", "labels": ["fig:rem-game"], "sha256": "df1f0c474c474788c044b17c6a41df02c81fad567280545118c9dcda9aa58304", "alt": "(a) lượt chơi: một tấm thẻ ghi 23 và một con xúc xắc 4 chấm, bên dưới ghi 23 chia 4 bằng 5 r 3. (b) đường đua: một hàng 16 ô đánh số từ 0 đến 15; một bước nhảy ghi 3 đi từ ô 4 đến ô 7, nơi có một quân cờ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

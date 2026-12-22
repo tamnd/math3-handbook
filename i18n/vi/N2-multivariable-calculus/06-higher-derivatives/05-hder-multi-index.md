@@ -1,7 +1,7 @@
 ---
 title: Công thức Taylor cấp cao
 source: content/N2-multivariable-calculus/06-higher-derivatives/05-hder-multi-index.md
-source_hash: "9e417538"
+source_hash: "6fda049c"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ $$ f(\mathbf{a} + \mathbf{h}) = \sum_{|\alpha| \le k} \frac{\partial^\alpha f(\m
 1. Hàm $\varphi(t) = f(\mathbf{a} + t\mathbf{h})$ khả vi $k + 1$ lần trên một khoảng mở chứa $[0, 1]$. Theo @thm:taylor-lagrange tồn tại $\tau \in (0, 1)$ sao cho
 $$ \varphi(1) = \sum_{m=0}^{k} \frac{\varphi^{(m)}(0)}{m!} + \frac{\varphi^{(k+1)}(\tau)}{(k+1)!} . $$
 Thay mỗi số hạng bằng @eq:hder-phi-m, và đặt $\mathbf{c} = \mathbf{a} + \tau\mathbf{h}$.
-2. Lấy một quả cầu $B(\mathbf{a}, r) \subseteq U$ và $\lVert \mathbf{h} \rVert < r$. Phần 1 với $k - 1$ thay cho $k$ (với $k = 1$ đây là định lý giá trị trung bình @prop:chain-mvt-scalar) cho một điểm $\mathbf{c}$ trên đoạn thẳng sao cho
+2. Lấy một quả cầu $B(\mathbf{a}, r) \subseteq U$ và $\lVert \mathbf{h} \rVert < r$. Phần 1 với $k - 1$ thay cho $k$ (với $k = 1$ đây là định lý giá trị trung bình (@prop:chain-mvt-scalar)) cho một điểm $\mathbf{c}$ trên đoạn thẳng sao cho
 $$ f(\mathbf{a} + \mathbf{h}) = \sum_{|\alpha| \le k} \frac{\partial^\alpha f(\mathbf{a})}{\alpha!} \, \mathbf{h}^\alpha + \sum_{|\alpha| = k} \frac{\partial^\alpha f(\mathbf{c}) - \partial^\alpha f(\mathbf{a})}{\alpha!} \, \mathbf{h}^\alpha . $$
 Mỗi tọa độ thỏa mãn $|h_i| \le \lVert \mathbf{h} \rVert$, nên $|\mathbf{h}^\alpha| \le \lVert \mathbf{h} \rVert^k$ với $|\alpha| = k$. Vì $\alpha! \ge 1$, tổng cuối cùng không vượt quá $\lVert \mathbf{h} \rVert^k$ nhân với $\sum_{|\alpha| = k} |\partial^\alpha f(\mathbf{c}) - \partial^\alpha f(\mathbf{a})|$, và tổng hữu hạn số hạng này dần tới 0 khi $\mathbf{h} \to \mathbf{0}$, do tính liên tục của các đạo hàm cấp $k$ tại $\mathbf{a}$.
 :::

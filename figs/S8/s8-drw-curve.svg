@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.11pt" height="201.35pt" viewBox="0 0 268.11 201.35">
 <!-- figure s8-drw-curve from figs/S8/s8-drw-graphs.py, function curve; fig:drw-curve -->
-<metadata id="m3-figure">{"name": "s8-drw-curve", "source": "figs/S8/s8-drw-graphs.py", "function": "curve", "labels": ["fig:drw-curve"], "sha256": "ef7fb3e43999e1f77127a6ec38947e6201f6f94dac546477e785c2c939f34214"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-curve", "source": "figs/S8/s8-drw-graphs.py", "function": "curve", "labels": ["fig:drw-curve"], "sha256": "9968e835de0edbf11b7ce4a3442c44b8d9991b1680210a600b79ee7d23e72714", "alt": "A grid with input 0 to 5 across and output 0 to 25 up. Filled dots for 3n + 1, from (0, 1) to (5, 16), lie on a solid straight line. Rings for n times n, at (1, 1), (2, 4), (3, 9), (4, 16) and (5, 25), lie on a dashed curve that bends up and crosses the line between 3 and 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

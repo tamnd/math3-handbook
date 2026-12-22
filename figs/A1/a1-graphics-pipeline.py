@@ -67,7 +67,12 @@ def edges():
                 yield k, tuple(1 if i == j else k[i] for i in range(3))
 
 
-@figure("a1-graphics-pipeline", size=(FULL, 2.0), panels=3, view=VIEW, share=False, ratios=(0.85, 1.3, 0.75))
+ALT = ("(a) A wire cube on axes x, y, z, hidden edges dotted. (b) A dot labelled camera with axes x, y and minus z; "
+       "thin rays join it to the corners of the cube, and the face nearest it is shaded. (c) The cube in "
+       "perspective, the shaded near face large and the far face small.")
+
+
+@figure("a1-graphics-pipeline", size=(FULL, 2.0), panels=3, view=VIEW, share=False, ratios=(0.85, 1.3, 0.75), alt=ALT)
 def pipeline(a, b, c):
     a.axes3(length=1.6, labels=("x", "y", "z"))
     box(a, (1, 0, 0), (0, 1, 0), (0, 0, 1), VIEW, skip_origin=True)

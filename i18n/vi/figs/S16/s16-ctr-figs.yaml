@@ -3,3 +3,12 @@
 '(b)~right': '(b)~tam giác vuông'
 '(c)~obtuse': '(c)~tam giác tù'
 '(b)~obtuse': '(b)~tam giác tù'
+alt:
+  s16-ctr-opening: 'Hai tam giác giấy tô màu với các nếp gấp nét đứt. (a) Tam giác nhọn: các nếp gấp cắt nhau tại H bên trong. (b) Tam giác tù, dài và hẹp: các đoạn chấm chấm kéo dài hai cạnh ngắn, và các nếp gấp gặp nhau tại H ở xa phía trên tam giác.'
+  s16-ctr-cevians: Tam giác ABC, A ở trên, B ở dưới bên trái, C ở dưới bên phải. Điểm D nằm trên AC và E nằm trên AB. Hai đoạn thẳng BD và CE, vẽ bằng hai màu, cắt nhau tại I bên trong tam giác.
+  s16-ctr-circumcentre: Ba tam giác nằm trong đường tròn của chúng, với các đường trung trực nét đứt cùng đi qua O. (a) O ở bên trong. (b) AB là đường kính nằm ngang, C trên cung phía trên, O trên AB. (c) AB là dây nằm ngang, C ở dưới, O ở trên AB.
+  s16-ctr-incentre: Tam giác ABC; các tia phân giác nét đứt cùng đi qua I, có cung đánh dấu hai nửa bằng nhau tại B và C. Các đoạn từ I vuông góc với BC tại X, CA tại Y và AB tại Z; đường tròn tâm I đi qua ba điểm đó.
+  s16-ctr-centroid: ABC với các trung điểm D của BC, E của CA và F của AB; một, hai và ba vạch đánh dấu các nửa của AB, CA và BC. Các trung tuyến gặp nhau tại G; FE được vẽ; GFE ở trên G và GBC ở dưới được tô màu.
+  s16-ctr-orthocentre: Một tam giác lớn A'B'C', C'B' ở trên, A' ở dưới, chứa ABC với A trên C'B', B trên C'A', C trên B'A'; một, hai và ba vạch đánh dấu các nửa bằng nhau. Các đường cao nét đứt, có dấu góc vuông tại A, B và C, gặp nhau tại H bên trong ABC.
+  s16-ctr-euler: ABC với D trên BC và AD được vẽ. Hai đường nét đứt dựng vuông góc trên BC, một đường lên A, một đường lên từ D. Một đường thẳng đi qua H trên đường thứ nhất, G trên AD và O trên đường thứ hai; AGH và DGO được tô màu.
+  s16-ctr-nine-point: 'Tam giác ABC, A ở trên, B và C ở dưới. Các đường cao nét đứt cắt nhau tại H. Đoạn thẳng HO có trung điểm N. Một đường tròn tâm N đi qua 9 chấm: xanh dương tại trung điểm các cạnh, cam tại chân các đường cao, xanh lục ở giữa H và mỗi đỉnh.'

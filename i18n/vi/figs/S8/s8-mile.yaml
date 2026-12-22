@@ -6,3 +6,7 @@
 '(a)~step 1': '(a)~bước 1'
 '(b)~step 2': '(b)~bước 2'
 '(c)~step 3': '(c)~bước 3'
+alt:
+  s8-mile-sticks: 'Ba hình xếp bằng que đặt cạnh nhau. (a) Bước 1: 2 ô vuông, ô này chồng lên ô kia. (b) Bước 2: 2 hàng, mỗi hàng 2 ô vuông. (c) Bước 3: 2 hàng, mỗi hàng 3 ô vuông. Các ô vuông kề nhau dùng chung một que.'
+  s8-mile-grid: Một lưới ô vuông đánh số từ 0 đến 6 theo chiều ngang và từ 0 đến 5 theo chiều đứng, có ba chấm. A ở ngang 1, lên 1. B ở ngang 5, lên 1. C ở ngang 5, lên 4.
+  s8-mile-pie: Một biểu đồ hình quạt tròn có bốn hình quạt, không ghi số. Bóng đá chiếm nửa bên phải. Bơi là phần tư phía dưới bên trái. Quần vợt và chạy chia đôi phần tư phía trên bên trái, mỗi môn một phần tám.

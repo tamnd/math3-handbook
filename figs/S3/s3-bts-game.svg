@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.87pt" height="90.18pt" viewBox="0 0 321.87 90.18">
 <!-- figure s3-bts-game from figs/S3/s3-bts-game.py, function game; fig:bts-game -->
-<metadata id="m3-figure">{"name": "s3-bts-game", "source": "figs/S3/s3-bts-game.py", "function": "game", "labels": ["fig:bts-game"], "sha256": "7a47cd3d5dd2d1ac1afe561986f1715df3d4b7243bc809e94c5649a03d0ac938"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bts-game", "source": "figs/S3/s3-bts-game.py", "function": "game", "labels": ["fig:bts-game"], "sha256": "95fdd922628d8e16e5956212acd9a4fef1f0e3d7d315375128df7ace8ae5b197", "alt": "Two panels of number cards. (a) A card 3, a times sign, then the cards 2 and 6 touching to make 26, with equals 78 under them. (b) A card 2, a times sign, then the cards 6 and 3 touching to make 63, with equals 126 under them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

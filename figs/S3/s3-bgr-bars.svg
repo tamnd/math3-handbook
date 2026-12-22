@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.13pt" height="159.82pt" viewBox="0 0 226.13 159.82">
 <!-- figure s3-bgr-bars from figs/S3/s3-bgr-bars.py, function bars; fig:bgr-bars -->
-<metadata id="m3-figure">{"name": "s3-bgr-bars", "source": "figs/S3/s3-bgr-bars.py", "function": "bars", "labels": ["fig:bgr-bars"], "sha256": "254f30be92fc704d6d45aa7722c5988776fa662367df5c68d686189c6973db4e"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bgr-bars", "source": "figs/S3/s3-bgr-bars.py", "function": "bars", "labels": ["fig:bgr-bars"], "sha256": "4b8297f898fecd211a1f7b8609ef82e355af8a950b4c2e726b5c2363a3fbbba8", "alt": "A bar graph titled Our party fruit. The scale on the left goes from 0 to 10 in ones, with a line across at each number. Four bars stand on the bottom line: apple reaches 6, banana 9, mango 4 and orange 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

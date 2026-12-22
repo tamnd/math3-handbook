@@ -27,7 +27,7 @@ then the two circles have a common point on each side of the line $AB$.
 The condition says that the three numbers $d$, $r$ and $s$ satisfy the triangle inequality: each is less than the sum of the other two. Indeed, $|r - s| < d$ means that $r < s + d$ and $s < r + d$. @fig:cns-two-circles shows the axiom and the two ways in which it can fail.
 
 ::: figure fig:cns-two-circles {fig=s16-cns-two-circles width=0.95}
-Two circles with the centres $A$ and $B$, the radii $r$ and $s$, and $d = AB$. (a) The circles are too far apart. (b) The axiom gives the common points $P$ and $Q$, one on each side of $AB$. (c) One circle lies inside the other.
+Two circles with the centres $A$ and $B$, the radii $r$ and $s$, and $d = AB$. (a) The circles are too far apart: $d > r + s$. (b) Here $|r - s| < d < r + s$, and the axiom gives the common points $P$ and $Q$, one on each side of $AB$. (c) One circle lies inside the other: $d < |r - s|$.
 :::
 
 ::: proposition prop:cns-two-circles (When two circles meet)

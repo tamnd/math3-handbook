@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-carry-opening.py in Vietnamese.
 '(a)~6 bundles, 13 loose sticks': '(a)~6 bó, 13 que rời'
 '(b)~7 bundles, 3 loose sticks': '(b)~7 bó, 3 que rời'
+alt:
+  s2-carry-opening: (a) 6 bó mười que, mỗi bó có dây buộc, và 13 que rời. (b) 7 bó, bó cuối màu trắng, và 3 que rời.

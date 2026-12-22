@@ -4,3 +4,5 @@
 'ones': 'đơn vị'
 '(a)~after the carry': '(a)~sau khi nhớ'
 '(b)~in columns': '(b)~theo cột'
+alt:
+  s2-carry-written: '(a) Một bảng giá trị theo hàng có các cột trăm, chục và đơn vị: cột trăm để trống, cột chục có 7 thanh, thanh cuối màu trắng, cột đơn vị có 3 khối nhỏ; bên dưới ghi 7 và 3. (b) 47 cộng 26 theo cột, có số 1 nhớ nhỏ ở trên hàng chục, dưới gạch ngang là 73.'

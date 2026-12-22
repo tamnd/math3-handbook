@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="46.13pt" viewBox="0 0 377.47 46.13">
 <!-- figure s8-nxt-hops from figs/S8/s8-nxt-lists.py, function hops; fig:nxt-hops -->
-<metadata id="m3-figure">{"name": "s8-nxt-hops", "source": "figs/S8/s8-nxt-lists.py", "function": "hops", "labels": ["fig:nxt-hops"], "sha256": "3ffff1aec1d6fea2119fe69eb5f3558af96f86777ffe6a47bb626fd93d03c7ea"}</metadata>
+<metadata id="m3-figure">{"name": "s8-nxt-hops", "source": "figs/S8/s8-nxt-lists.py", "function": "hops", "labels": ["fig:nxt-hops"], "sha256": "c3d3449383d1bcc9dddee5159e5396e074324e879602f8e45cb376eed74dfa93", "alt": "Một tia số từ 0 đến 20. Bốn bước nhảy, mỗi bước ghi +3, đi từ 5 đến 8, từ 8 đến 11, từ 11 đến 14 và từ 14 đến 17, có các chấm ở 5, 8, 11, 14 và 17."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -11,7 +11,11 @@ LONG = [(0, j) for j in range(5)] + [(1, j) for j in range(1, 5)]
 CORNER = [(i, j) for i in range(3) for j in range(2)] + [(3, j) for j in range(4)]
 
 
-@figure("s3-csq-cover", size=(FULL, 1.6), panels=2)
+ALT = ("Two shapes of equal square tiles. (a) A row of 5 tiles over a row of 4, lined up at the right, so one tile "
+       "sticks out at the top left. (b) An L: 3 rows of 2 tiles standing on a row of 4, lined up at the left.")
+
+
+@figure("s3-csq-cover", size=(FULL, 1.6), panels=2, alt=ALT)
 def cover(a, b):
     kid(a)
     kid(b)

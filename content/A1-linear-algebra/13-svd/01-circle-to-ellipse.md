@@ -43,7 +43,7 @@ where $z_1, \dots, z_n$ are the coordinates in the basis $\mathbf{u}_1, \dots, \
 :::
 
 ::: proof
-By the spectral theorem @thm:spectral-real, the symmetric matrix $A^{\mathsf T}A$ has an orthonormal basis of eigenvectors $\mathbf{v}_1, \dots, \mathbf{v}_n$ with the eigenvalues $\sigma_1^2 \ge \dots \ge \sigma_n^2$. If some $\sigma_i$ were 0, then $\lVert A\mathbf{v}_i \rVert = 0$ by @eq:svd-images-orthogonal, and $A$ would not be invertible. So every $\sigma_i > 0$, and $\mathbf{u}_i = A\mathbf{v}_i/\sigma_i$ are $n$ orthonormal vectors by @eq:svd-images-orthogonal, a basis of $\mathbb{R}^n$.
+By the spectral theorem (@thm:spectral-real), the symmetric matrix $A^{\mathsf T}A$ has an orthonormal basis of eigenvectors $\mathbf{v}_1, \dots, \mathbf{v}_n$ with the eigenvalues $\sigma_1^2 \ge \dots \ge \sigma_n^2$. If some $\sigma_i$ were 0, then $\lVert A\mathbf{v}_i \rVert = 0$ by @eq:svd-images-orthogonal, and $A$ would not be invertible. So every $\sigma_i > 0$, and $\mathbf{u}_i = A\mathbf{v}_i/\sigma_i$ are $n$ orthonormal vectors by @eq:svd-images-orthogonal, a basis of $\mathbb{R}^n$.
 
 A unit vector is $\mathbf{x} = y_1\mathbf{v}_1 + \dots + y_n\mathbf{v}_n$ with $y_1^2 + \dots + y_n^2 = 1$, by @prop:orth-parseval. Its image is
 $$ A\mathbf{x} = y_1\sigma_1\mathbf{u}_1 + \dots + y_n\sigma_n\mathbf{u}_n , $$

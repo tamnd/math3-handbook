@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.34pt" height="45.03pt" viewBox="0 0 377.34 45.03">
 <!-- figure s2-count-ten-more from figs/S2/s2-count-ten-more.py, function more; fig:count-ten-more -->
-<metadata id="m3-figure">{"name": "s2-count-ten-more", "source": "figs/S2/s2-count-ten-more.py", "function": "more", "labels": ["fig:count-ten-more"], "sha256": "8fdd55aa516cd6a4a250f409e70586b67c7e30c404002b75c2a56daa6c254f57"}</metadata>
+<metadata id="m3-figure">{"name": "s2-count-ten-more", "source": "figs/S2/s2-count-ten-more.py", "function": "more", "labels": ["fig:count-ten-more"], "sha256": "b3931f92b7b33a64435dfcd9c19621af688a924bce151ed5907417765d997cc1", "alt": "Ba nhóm khối đặt cạnh nhau. (a) 246: 2 tấm, 4 thanh và 6 khối nhỏ. (b) Thêm mười, 256: thêm một thanh màu trắng. (c) Thêm một trăm, 346: thêm một tấm màu trắng, cùng 4 thanh và 6 khối nhỏ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

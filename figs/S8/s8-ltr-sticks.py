@@ -16,7 +16,12 @@ from s8kit_ltr import check, garden, stick_squares, stick_triangles
 S = 0.6
 
 
-@figure("s8-ltr-opening", size=(FULL, 1.5))
+ALT_LTR_OPENING = ("A row of squares made of lolly sticks: 4 squares, then three dots for a gap, then 2 more "
+                   "squares. A brace under the whole row says 100 squares, and sticks with a question mark is "
+                   "written on the right.")
+
+
+@figure("s8-ltr-opening", size=(FULL, 1.5), alt=ALT_LTR_OPENING)
 def opening(c):
     kid(c)
     stick_squares(c, 4, at=(0, 0), s=S)
@@ -30,7 +35,11 @@ def opening(c):
     c.text((x2 + 2 * S + 0.3, S / 2), "sticks?", pos="right", size="normalsize")
 
 
-@figure("s8-ltr-words", size=(FULL, 2.9))
+ALT_LTR_WORDS = ("Three rows of stick squares, one above the other, with 1, 2 and 3 squares. Beside them: 1 times 3 "
+                 "+ 1 = 4, 2 times 3 + 1 = 7 and 3 times 3 + 1 = 10.")
+
+
+@figure("s8-ltr-words", size=(FULL, 2.9), alt=ALT_LTR_WORDS)
 def words(c):
     kid(c)
     for k, n in enumerate((1, 2, 3)):
@@ -40,7 +49,13 @@ def words(c):
         c.label((2.4, y + S / 2), rf"{n} \times 3 + 1 = {got}", pos="right", size="large")
 
 
-@figure("s8-ltr-practice", size=(FULL, 2.6))
+ALT_LTR_PRACTICE = ("(a) Rows of 1, 2 and 3 triangles made of sticks, pointing up and down in turn, with neighbours "
+                    "sharing a stick. (b) Gardens labelled 1 bed, 2 beds and 3 beds: a row of dark beds in the "
+                    "middle, with one ring of light paving stones all round. The gardens are 3, 4 and 5 squares "
+                    "long and 3 squares high.")
+
+
+@figure("s8-ltr-practice", size=(FULL, 2.6), alt=ALT_LTR_PRACTICE)
 def practice(c):
     kid(c)
     c.text((-0.35, 1.75), "(a)", pos="center", size="normalsize")

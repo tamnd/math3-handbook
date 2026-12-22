@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-col-zero-blocks.py in Vietnamese.
 '(b)~break a hundred: 3 hundreds, 10 tens, 3 ones': '(b)~tách một trăm: 3 trăm, 10 chục, 3 đơn vị'
 '(c)~break a ten: 3 hundreds, 9 tens, 13 ones': '(c)~tách một chục: 3 trăm, 9 chục, 13 đơn vị'
+alt:
+  s2-col-zero-blocks: 'Ba hàng khối. (a) 403: 4 tấm và 3 khối nhỏ, không có thanh nào. (b) Tách một trăm: 3 tấm, 10 thanh màu trắng và 3 khối nhỏ. (c) Tách một chục: 3 tấm, 9 thanh và 13 khối nhỏ, trong đó 10 khối màu trắng.'

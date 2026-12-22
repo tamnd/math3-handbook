@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.53pt" height="120.7pt" viewBox="0 0 376.53 120.7">
 <!-- figure s8-wgr-cut from figs/S8/s8-wgr-graphs.py, function cut; fig:wgr-cut -->
-<metadata id="m3-figure">{"name": "s8-wgr-cut", "source": "figs/S8/s8-wgr-graphs.py", "function": "cut", "labels": ["fig:wgr-cut"], "sha256": "97dc4b70ff056534c4c63b34274de0007212c1339978d40948d96f7b42e23014"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-cut", "source": "figs/S8/s8-wgr-graphs.py", "function": "cut", "labels": ["fig:wgr-cut"], "sha256": "4721408fe9e8e3426c68f9363a1e613620e8dcbaf569c9d094aa27d07085445a", "alt": "Two bar graphs of the same votes for Kim, Ben and Mai: 48, 50 and 52. (a) The scale goes from 0 to 60 and the three bars look almost the same height. (b) The scale goes from 46 to 52, so Kim's bar is short and Mai's bar looks much taller."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

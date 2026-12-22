@@ -8,7 +8,11 @@ from mhb.figlib.school import kid
 from s3kit import check, plate
 
 
-@figure("s3-shr-sign", size=(WIDE, 1.5))
+ALT = ("3 plates in a row, each with 4 strawberries in 2 rows of 2. Under them is written 3 plates, 4 on each, and "
+       "below that, 12 divided by 3 equals 4.")
+
+
+@figure("s3-shr-sign", size=(WIDE, 1.5), alt=ALT)
 def sign(c):
     kid(c)
     n = sum(plate(c, (k * 1.3, 0.0), 4) for k in range(3))

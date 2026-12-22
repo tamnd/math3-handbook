@@ -185,7 +185,7 @@ Now fix $N \Rightarrow N'$ and induct on the rules of $M \Rightarrow M'$. By the
 1. $M = M'$ is a variable. If it is $x$, then $M[x := N] = N \Rightarrow N' = M'[x := N']$. Otherwise both sides are the variable, and rule 1 applies.
 2. $M = \lambda y.P \Rightarrow \lambda y.P'$. Then $M[x := N] = \lambda y.P[x := N]$, and the induction hypothesis and rule 2 give $\lambda y.P[x := N] \Rightarrow \lambda y.P'[x := N'] = M'[x := N']$.
 3. $M = P Q \Rightarrow P' Q'$. The induction hypothesis for both parts and rule 3.
-4. $M = (\lambda y.P) Q \Rightarrow P'[y := Q']$, with $P \Rightarrow P'$ and $Q \Rightarrow Q'$. Then $M[x := N] = (\lambda y.P[x := N])\, Q[x := N]$, and rule 4 with the induction hypotheses gives $M[x := N] \Rightarrow P'[x := N'][y := Q'[x := N']]$. The substitution lemma @thm:ulc-substitution-lemma, with the variables $y \neq x$ and the condition $y \notin \operatorname{FV}(N')$, says that this term is $P'[y := Q'][x := N'] = M'[x := N']$.
+4. $M = (\lambda y.P) Q \Rightarrow P'[y := Q']$, with $P \Rightarrow P'$ and $Q \Rightarrow Q'$. Then $M[x := N] = (\lambda y.P[x := N])\, Q[x := N]$, and rule 4 with the induction hypotheses gives $M[x := N] \Rightarrow P'[x := N'][y := Q'[x := N']]$. The substitution lemma (@thm:ulc-substitution-lemma), with the variables $y \neq x$ and the condition $y \notin \operatorname{FV}(N')$, says that this term is $P'[y := Q'][x := N'] = M'[x := N']$.
 :::
 
 ::: solution exr:ulc-church-rosser-proof

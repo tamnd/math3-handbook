@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.09pt" height="111.63pt" viewBox="0 0 299.09 111.63">
 <!-- figure s2-break-enough from figs/S2/s2-break-enough.py, function enough; fig:break-enough -->
-<metadata id="m3-figure">{"name": "s2-break-enough", "source": "figs/S2/s2-break-enough.py", "function": "enough", "labels": ["fig:break-enough"], "sha256": "17136f495574c842d3cb83b8c989c6fa04c67907e005914b8e55ce744af17540"}</metadata>
+<metadata id="m3-figure">{"name": "s2-break-enough", "source": "figs/S2/s2-break-enough.py", "function": "enough", "labels": ["fig:break-enough"], "sha256": "2528784b44c0183d32dac8e57df3b82cf9666881964b6d77d43ca4e6788e3788", "alt": "(a) Base ten blocks: 5 rods and 8 small cubes, with the last 2 rods and 3 of the small cubes crossed out; the label says take away 2 tens and 3 ones. (b) The subtraction in columns: 58 minus 23, with the answer 35 under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

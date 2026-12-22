@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.13pt" height="110.39pt" viewBox="0 0 374.13 110.39">
 <!-- figure s8-pzr-trick from figs/S8/s8-pzr-rules.py, function trick; fig:pzr-trick -->
-<metadata id="m3-figure">{"name": "s8-pzr-trick", "source": "figs/S8/s8-pzr-rules.py", "function": "trick", "labels": ["fig:pzr-trick"], "sha256": "55cc9f46aba0a7bb8ab1d006f50621b44c613a537539d83ac40096be6f959f33"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pzr-trick", "source": "figs/S8/s8-pzr-rules.py", "function": "trick", "labels": ["fig:pzr-trick"], "sha256": "a8881cb31e3339020c1fc0047589b3ece17b5b55b030b147cfde5691c6048acf", "alt": "A table of six steps, showing boxes n and dots, a letter form, and Kim's 7. Think of a number: 1 box, n, 7. Add 5: 1 box, 5 dots, n + 5, 12. Double it: 2 boxes, 10 dots, 2 times n + 10, 24. Take away 4: 2 boxes, 6 dots, 2 times n + 6, 20. Halve it: 1 box, 3 dots, n + 3, 10. Take away your number: 3 dots, 3, 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

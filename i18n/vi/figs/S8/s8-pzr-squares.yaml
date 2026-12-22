@@ -3,3 +3,7 @@
 '(b)~use 2 to 10': '(b)~dùng 2 đến 10'
 '(a)~each line adds up to 15': '(a)~mỗi đường có tổng 15'
 '(b)~the two ends of each line through the middle': '(b)~hai đầu của mỗi đường qua ô giữa'
+alt:
+  s8-pzr-opening: Bên trái là một hình vuông 3 nhân 3 gồm 9 ô trống. Bên phải là 9 thẻ số từ 1 đến 9, xếp thành ba hàng, mỗi hàng ba thẻ.
+  s8-pzr-square: (a) Một hình vuông 3 nhân 3 với các hàng 4 9 2, 3 5 7 và 8 1 6, và các mũi tên ghi 15 chỉ ra từ mỗi hàng, mỗi cột và mỗi đường chéo, tổng cộng 8 mũi tên. (b) Cùng hình vuông đó, số 5 màu xám ở giữa, và các cặp cùng màu 4 và 6, 9 và 1, 2 và 8, 3 và 7. Bảng chú thích cho thấy mỗi cặp có tổng bằng 10.
+  s8-pzr-practice: 'Hai hình vuông 3 nhân 3 có một số ô trống. (a) Dùng 1 đến 9: 8 ở góc trên bên trái, 6 ở góc trên bên phải, 5 ở giữa, 2 ở góc dưới bên phải; 5 ô còn lại để trống. (b) Dùng 2 đến 10: 9 ở góc trên bên trái, 7 ở góc trên bên phải, 6 ở giữa, 3 ở góc dưới bên phải; 5 ô còn lại để trống.'

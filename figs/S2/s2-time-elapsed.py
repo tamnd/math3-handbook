@@ -11,7 +11,12 @@ SCALE = 0.075
 NAMES = {30: "3:30", 40: "3:40", 60: "4:00", 75: "4:15"}
 
 
-@figure("s2-time-elapsed", size=(WIDE, 1.5))
+ALT = ("A time line from 3:30 to past 4:15 with a tick at every 5 minutes, and the times 3:30, 3:40, 4:00 and 4:15 "
+       "under it. Dots mark 3:40 and 4:15; a hop of 20 min goes from 3:40 to 4:00, then a hop of 15 min from 4:00 "
+       "to 4:15.")
+
+
+@figure("s2-time-elapsed", size=(WIDE, 1.5), alt=ALT)
 def elapsed(c):
     kid(c)
     check("minutes", (60 - 40) + (75 - 60), 35)

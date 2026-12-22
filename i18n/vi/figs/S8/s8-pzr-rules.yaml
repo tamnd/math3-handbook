@@ -19,3 +19,9 @@
 'the secret number in a box': 'số bí mật trong hộp'
 'with a letter': 'bằng chữ cái'
 'Kim: 7': 'Kim: 7'
+alt:
+  s8-pzr-hands: Bốn ô hình, mỗi người là một chấm tròn, và mỗi cặp người được nối bằng một đoạn thẳng. (a) 2 người, 1 đoạn. (b) 3 người thành hình tam giác, 3 đoạn. (c) 4 người thành hình thoi, 6 đoạn kể cả hai đường chéo. (d) 5 người thành hình ngũ giác, 10 đoạn tạo thành ngôi sao bên trong.
+  s8-pzr-trick: 'Một bảng sáu bước, có hộp n và chấm, cách viết bằng chữ cái, và số 7 của Kim. Nghĩ một số: 1 hộp, n, 7. Cộng 5: 1 hộp, 5 chấm, n + 5, 12. Nhân đôi: 2 hộp, 10 chấm, 2 nhân n + 10, 24. Trừ đi 4: 2 hộp, 6 chấm, 2 nhân n + 6, 20. Chia đôi: 1 hộp, 3 chấm, n + 3, 10. Trừ đi số của cậu: 3 chấm, 3, 3.'
+  s8-pzr-two: 'Bốn ô hình, mỗi ô có ba cọc A, B và C trên một đế. (a) Lúc đầu: một đĩa nhỏ nằm trên một đĩa lớn ở cọc A. (b) Lần chuyển 1: đĩa lớn ở A, đĩa nhỏ ở B. (c) Lần chuyển 2: đĩa nhỏ ở B, đĩa lớn ở C. (d) Lần chuyển 3: cả hai đĩa ở C, đĩa nhỏ ở trên.'
+  s8-pzr-three: 'Bốn ô hình, mỗi ô có các cọc A, B, C và ba đĩa: nhỏ, vừa và lớn. (a) Lúc đầu: cả ba ở A, đĩa nhỏ nhất ở trên. (b) Sau 3 lần chuyển: đĩa lớn ở A, đĩa vừa và đĩa nhỏ ở B. (c) Sau 4 lần chuyển: đĩa vừa và đĩa nhỏ ở B, đĩa lớn ở C. (d) Sau 7 lần chuyển: cả ba ở C.'
+  s8-pzr-track: Một hàng 21 ô đánh số từ 1 đến 21. Các ô 1, 5, 9, 13, 17 và 21 được tô màu, và các mũi tên cong ghi +4 nhảy từ mỗi ô tô màu sang ô tô màu tiếp theo.

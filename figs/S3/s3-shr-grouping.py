@@ -8,7 +8,11 @@ from mhb.figlib.school import kid
 from s3kit import bag, check, plate
 
 
-@figure("s3-shr-grouping", size=(FULL, 1.4), panels=2)
+ALT = ("(a) 3 plates: 3 round plates in a row, each with 4 strawberries in 2 rows of 2. (b) bags of 4: 3 paper bags "
+       "in a row, each with 4 strawberries in 2 rows of 2.")
+
+
+@figure("s3-shr-grouping", size=(FULL, 1.4), panels=2, alt=ALT)
 def grouping(a, b):
     kid(a)
     kid(b)

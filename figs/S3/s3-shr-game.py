@@ -10,7 +10,11 @@ from s3kit import check, fact_triangle
 CARDS = ((32, 4, 8, "top"), (42, 6, 7, "right"))
 
 
-@figure("s3-shr-game", size=(FULL, 1.5), panels=2)
+ALT = ("Two triangles. (a) 4 and 8 at the bottom corners; the top corner is covered by a coloured thumb. (b) 42 at "
+       "the top and 6 at the bottom left; the bottom right corner is covered by a thumb.")
+
+
+@figure("s3-shr-game", size=(FULL, 1.5), panels=2, alt=ALT)
 def game(a, b):
     for p, (top, left, right, hide) in zip((a, b), CARDS):
         kid(p)

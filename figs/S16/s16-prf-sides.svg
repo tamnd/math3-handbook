@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="154pt" height="106.01pt" viewBox="0 0 154 106.01">
 <!-- figure s16-prf-sides from figs/S16/s16-prf-axioms.py, function sides; fig:prf-sides -->
-<metadata id="m3-figure">{"name": "s16-prf-sides", "source": "figs/S16/s16-prf-axioms.py", "function": "sides", "labels": ["fig:prf-sides"], "sha256": "f08ae7add9998ab99edeeb9295de21d084bfb65aa00517e1e86563f13b745481"}</metadata>
+<metadata id="m3-figure">{"name": "s16-prf-sides", "source": "figs/S16/s16-prf-axioms.py", "function": "sides", "labels": ["fig:prf-sides"], "sha256": "5c5b27d3ed3d71c1b302aea589aab597690236d08ad3366c275f5c53e2432639", "alt": "A horizontal line l. The region above it is shaded and labelled side 1; the region below is labelled side 2. P and Q are above l, joined by a segment. R is below l; the segment PR crosses l at X."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

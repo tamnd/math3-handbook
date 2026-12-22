@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.62pt" height="136.87pt" viewBox="0 0 278.62 136.87">
 <!-- figure s16-pyt-special from figs/S16/s16-pyt-uses.py, function special; fig:pyt-special -->
-<metadata id="m3-figure">{"name": "s16-pyt-special", "source": "figs/S16/s16-pyt-uses.py", "function": "special", "labels": ["fig:pyt-special"], "sha256": "3049557248572b21c631d8a92ae3b4d8d4c1ba30507de83d2e806263105aa355"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pyt-special", "source": "figs/S16/s16-pyt-uses.py", "function": "special", "labels": ["fig:pyt-special"], "sha256": "c3e314c27c9e46687e2b8f115e9d02453470348368b2977621244ff797ade7c5", "alt": "(a) A square with its rising diagonal, the lower triangle shaded; sides s, diagonal s root 2, 45 degrees at both ends of it. (b) Shaded right triangle ABC: 60 degrees at B, bottom left, the right angle at C, 30 degrees at A, top. BC is s, AB 2s, AC s root 3. Its dashed mirror image ACD is on the right, CD s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

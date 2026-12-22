@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="55.92pt" viewBox="0 0 377.76 55.92">
 <!-- figure s3-rem-cars from figs/S3/s3-rem-cars.py, function cars; fig:rem-cars -->
-<metadata id="m3-figure">{"name": "s3-rem-cars", "source": "figs/S3/s3-rem-cars.py", "function": "cars", "labels": ["fig:rem-cars"], "sha256": "22196063566dfbaa5c3994ceb7a1f978646e66d7c15a59f4714134229c914b51"}</metadata>
+<metadata id="m3-figure">{"name": "s3-rem-cars", "source": "figs/S3/s3-rem-cars.py", "function": "cars", "labels": ["fig:rem-cars"], "sha256": "51e818eadb8f444d9f86fe71f3a3a514da8b68628f6064df7a7f54bc7e72617a", "alt": "4 cars in a row, each with 4 windows. In the first 3 cars a child's head shows in every window. In the fourth car the first 2 windows have a head and the last 2 are empty."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.15 12 L 98 12 L 98 55.84 L 0.15 55.84 Z M 0.15 12 "/>
@@ -19,7 +19,7 @@
 <path clip-rule="nonzero" d="M 87 12 L 194 12 L 194 55.84 L 87 55.84 Z M 87 12 "/>
 </clipPath>
 <clipPath id="clip-5">
-<path clip-rule="nonzero" d="M 99 27 L 137 27 L 137 55.84 L 99 55.84 Z M 99 27 "/>
+<path clip-rule="nonzero" d="M 99 27 L 136 27 L 136 55.84 L 99 55.84 Z M 99 27 "/>
 </clipPath>
 <clipPath id="clip-6">
 <path clip-rule="nonzero" d="M 145 27 L 183 27 L 183 55.84 L 145 55.84 Z M 145 27 "/>

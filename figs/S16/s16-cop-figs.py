@@ -54,7 +54,11 @@ def centres(a, b, c):
     return Aa, B, C, O, G, H
 
 
-@figure("s16-cop-opening", size=(2.8, 2.6))
+ALT_COP_OPENING = ("Grid: x-axis minus 3 to 3, y-axis minus 1 to 6. Shaded triangle with A at 6 on the y-axis, B at "
+                   "minus 2 and C at 3 on the x-axis. H at 1 on the y-axis, G and O on a dashed line rising right.")
+
+
+@figure("s16-cop-opening", size=(2.8, 2.6), alt=ALT_COP_OPENING)
 def opening(c):
     Aa, B, C, O, G, H = centres(6, -2, 3)
     check(np.allclose(O, (0.5, 2.5)) and np.allclose(H, (0, 1)) and np.allclose(G, (1 / 3, 2)), "numbers")
@@ -70,7 +74,11 @@ def opening(c):
     c.point(H, "H", pos="below right", color="series2")
 
 
-@figure("s16-cop-axes", size=(2.6, 1.9))
+ALT_COP_AXES = ("Axes meeting at O, and P up and to the right. Dashed segments from P meet the x-axis at X and the "
+                "y-axis at Y with right-angle marks. OX is marked x and OY is marked y.")
+
+
+@figure("s16-cop-axes", size=(2.6, 1.9), alt=ALT_COP_AXES)
 def axes(c):
     P = A((3, 2))
     X, Y, O = A((3, 0)), A((0, 2)), A((0, 0))
@@ -88,7 +96,11 @@ def axes(c):
     c.label(mid(O, Y), "y", pos="left")
 
 
-@figure("s16-cop-section", size=(3.2, 2.0))
+ALT_COP_SECTION = ("Axes x and y. A segment rises from A(x1, y1) to B(x2, y2) through P(x, y), AP marked m and PB "
+                   "marked n. Dashed verticals drop from A, P and B to x1, x and x2 on the x-axis.")
+
+
+@figure("s16-cop-section", size=(3.2, 2.0), alt=ALT_COP_SECTION)
 def section(c):
     Aa, B = A((1, 1)), A((7, 4))
     t = 1 / 3
@@ -108,7 +120,12 @@ def section(c):
     c.label(mid(P, B), "n", pos="below right")
 
 
-@figure("s16-cop-slopes", size=(4.6, 2.0), panels=2)
+ALT_COP_SLOPES = ("(a) Two parallel rising lines, each with a dashed slope triangle marked 2 across, 1 up. (b) "
+                  "Rising and falling lines perpendicular at P. Shaded PQR, Q above R, QR marked m1 minus m2; a "
+                  "dashed horizontal joins P to QR.")
+
+
+@figure("s16-cop-slopes", size=(4.6, 2.0), panels=2, alt=ALT_COP_SLOPES)
 def slopes(a, b):
     # (a) two parallel lines with the slope 1/2
     m = 0.5
@@ -141,7 +158,12 @@ def slopes(a, b):
     b.label(mid(Q, R), "m_1 - m_2", pos="right", size="footnotesize")
 
 
-@figure("s16-cop-placing", size=(4.8, 1.9), panels=2)
+ALT_COP_PLACING = ("(a) The shaded parallelogram A(0, 0), B(a, 0), C(a + b, c), D(b, c); dashed diagonals cross at "
+                   "a marked point. (b) The shaded triangle B(0, 0), C(2c, 0), A(2a, 2b); MN joins M(a, b) on AB "
+                   "and N(a + c, b) on AC.")
+
+
+@figure("s16-cop-placing", size=(4.8, 1.9), panels=2, alt=ALT_COP_PLACING)
 def placing(a, b):
     pa, pb, pc = 3.0, 1.0, 2.0
     Aa, B, D = A((0, 0)), A((pa, 0)), A((pb, pc))
@@ -182,7 +204,12 @@ def varignon_panel(c, pts, xr, yr):
     return Aa, B, C, D, P, Q, R, S
 
 
-@figure("s16-cop-varignon", size=(4.6, 2.0), panels=2)
+ALT_COP_VARIGNON = ("(a) The dart ABCD, C inside near the middle. (b) The crossed ABCD, D and B on top, A and C "
+                    "below, AB crossing CD. Each has the shaded PQRS through the midpoints P of AB, Q of BC, R of "
+                    "CD and S of DA.")
+
+
+@figure("s16-cop-varignon", size=(4.6, 2.0), panels=2, alt=ALT_COP_VARIGNON)
 def varignon(a, b):
     Aa, B, C, D, P, Q, R, S = varignon_panel(a, [(0.3, 0.3), (5, 1), (2.2, 2), (1, 4.6)], (-0.3, 5.3), (-0.3, 5))
     # the dart: the angle at C is a reflex angle
@@ -215,7 +242,12 @@ def centres_panel(c, a, b, cc, xr, yr, full=True):
     return Aa, B, C
 
 
-@figure("s16-cop-centres", size=(4.8, 2.3), panels=2)
+ALT_COP_CENTRES = ("Two shaded triangles on axes, each with a dashed line through H, G, O. (a) A(0, a), B(b, 0), "
+                   "C(c, 0); H, G, O inside. (b) A on the y-axis, B just right of the origin, C further; H on the "
+                   "y-axis below, G inside, O above.")
+
+
+@figure("s16-cop-centres", size=(4.8, 2.3), panels=2, alt=ALT_COP_CENTRES)
 def centres_fig(a, b):
     Aa, B, C = centres_panel(a, 4, -2, 5, (-2.8, 6.4), (-0.5, 4.6))
     for v, p, q in ((Aa, B, C), (B, C, Aa), (C, Aa, B)):
@@ -225,7 +257,12 @@ def centres_fig(a, b):
     b.segment(B, (0, 0), dash="dashed", color="muted")
 
 
-@figure("s16-cop-circle", size=(4.6, 2.1), panels=2)
+ALT_COP_CIRCLE = ("(a) Circle about O; radius OP to P(p, q); tangent at P with a right-angle mark; dashed OQ to Q "
+                  "on the tangent. (b) Circle about O, A(minus r, 0), B(r, 0); P(x, y) above joined to A and B, "
+                  "right-angle mark at P.")
+
+
+@figure("s16-cop-circle", size=(4.6, 2.1), panels=2, alt=ALT_COP_CIRCLE)
 def circle(a, b):
     r = 2.0
     O = A((0, 0))

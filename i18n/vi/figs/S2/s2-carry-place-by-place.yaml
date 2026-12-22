@@ -1,2 +1,4 @@
 # The labels of figs/S2/s2-carry-place-by-place.py in Vietnamese.
 '(c)~together: 59': '(c)~gộp lại: 59'
+alt:
+  s2-carry-place-by-place: 'Ba nhóm khối đặt cạnh nhau. (a) 34: 3 thanh và 4 khối nhỏ. (b) 25: 2 thanh và 5 khối nhỏ, tất cả màu trắng. (c) Gộp lại: 59, gồm 5 thanh và 9 khối nhỏ, các khối của 25 màu trắng.'

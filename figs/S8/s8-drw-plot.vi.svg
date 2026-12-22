@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="153.07pt" viewBox="0 0 377.47 153.07">
 <!-- figure s8-drw-plot from figs/S8/s8-drw-graphs.py, function plot; fig:drw-plot -->
-<metadata id="m3-figure">{"name": "s8-drw-plot", "source": "figs/S8/s8-drw-graphs.py", "function": "plot", "labels": ["fig:drw-plot"], "sha256": "ef7fb3e43999e1f77127a6ec38947e6201f6f94dac546477e785c2c939f34214"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-plot", "source": "figs/S8/s8-drw-graphs.py", "function": "plot", "labels": ["fig:drw-plot"], "sha256": "9968e835de0edbf11b7ce4a3442c44b8d9991b1680210a600b79ee7d23e72714", "alt": "Bên trái: một bảng có hình vuông 1 đến 5 và que 4, 7, 10, 13 và 16; cột 3 và 10 được tô màu. Một mũi tên đi từ cột đó sang lưới ô vuông bên phải, trục ngang là hình vuông, trục đứng là que. Ở đó điểm (3, 10) được vẽ to, có đường nét đứt xuống 3 và sang 10. Bốn chấm nhỏ ứng với các cột còn lại."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

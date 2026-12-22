@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.3pt" height="127.73pt" viewBox="0 0 303.3 127.73">
 <!-- figure s16-cir-chord from figs/S16/s16-cir-figs.py, function chord; fig:cir-chord -->
-<metadata id="m3-figure">{"name": "s16-cir-chord", "source": "figs/S16/s16-cir-figs.py", "function": "chord", "labels": ["fig:cir-chord"], "sha256": "cda10c46342c2fd641db6dade8e534d85f8aa735dbe76e4c21f063958d5f7410"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cir-chord", "source": "figs/S16/s16-cir-figs.py", "function": "chord", "labels": ["fig:cir-chord"], "sha256": "daa010fb641088867b0abba7d405004cc6e8e43eb875195849efc1960ae77b29", "alt": "(a) Dây AB dưới tâm O; OA, OB, cung tại O; nét đứt OM vuông góc với AB tại M, AM và MB mỗi đoạn một vạch. (b) AB kéo dài qua B đến Y ở ngoài; X trên AB; nét đứt OX, OY."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,7 +90,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 0 0.01 L 121 0.01 L 121 117 L 0 117 Z M 0 0.01 "/>
+<path clip-rule="nonzero" d="M 0 0.01 L 120 0.01 L 120 117 L 0 117 Z M 0 0.01 "/>
 </clipPath>
 <clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 150 0.01 L 275 0.01 L 275 115 L 150 115 Z M 150 0.01 "/>

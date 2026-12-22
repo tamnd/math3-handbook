@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.31pt" height="65.91pt" viewBox="0 0 379.31 65.91">
 <!-- figure s8-mbx-story from figs/S8/s8-mbx-solve.py, function story; fig:mbx-story -->
-<metadata id="m3-figure">{"name": "s8-mbx-story", "source": "figs/S8/s8-mbx-solve.py", "function": "story", "labels": ["fig:mbx-story"], "sha256": "1d505442ec6c18ee9f0bf9890d242c220a55c982eb071c7b762a51186ab90e04"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-story", "source": "figs/S8/s8-mbx-solve.py", "function": "story", "labels": ["fig:mbx-story"], "sha256": "7e22b6bc57c71d80d225d57ff9b7e8af245755adeefeeeb21cc4614fd3819d10", "alt": "Một đoạn thẳng gồm bốn phần dưới dấu ngoặc ghi tất cả 11. Ba phần đầu là các phần ô trống nét đứt bằng nhau, mỗi phần ghi bút. Phần cuối ngắn hơn là 2, ghi vở. Bên phải: 3 nhân ô trống + 2 = 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

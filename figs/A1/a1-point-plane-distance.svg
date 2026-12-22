@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.59pt" height="161.62pt" viewBox="0 0 254.59 161.62">
 <!-- figure a1-point-plane-distance from figs/A1/a1-point-plane-distance.py, function distance; fig:point-plane-distance -->
-<metadata id="m3-figure">{"name": "a1-point-plane-distance", "source": "figs/A1/a1-point-plane-distance.py", "function": "distance", "labels": ["fig:point-plane-distance"], "sha256": "1065bc6164c261ea05af3c526116022fb5f9ec9d2049a3f0129a97206011dc88"}</metadata>
+<metadata id="m3-figure">{"name": "a1-point-plane-distance", "source": "figs/A1/a1-point-plane-distance.py", "function": "distance", "labels": ["fig:point-plane-distance"], "sha256": "72cc3e3c06d14dd34c115b7ab801cb0de6e47ae63d9c96ab39ef2ec1991ec73a", "alt": "Axes x, y, z and a shaded triangle with corners p = P, Q and R on the axes. Above it is q = (1, 1, 1). An arrow q minus p runs from P to q, and a bold segment marked 5/7 drops from q to a dot on the plane, with a right-angle mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

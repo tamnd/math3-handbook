@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377pt" height="56.57pt" viewBox="0 0 377 56.57">
 <!-- figure s3-rem-line from figs/S3/s3-rem-line.py, function line; fig:rem-line -->
-<metadata id="m3-figure">{"name": "s3-rem-line", "source": "figs/S3/s3-rem-line.py", "function": "line", "labels": ["fig:rem-line"], "sha256": "4c72df91bbfd9e3a8408120c87f94f308a26547622ecf97bf96f4ab4a240969f"}</metadata>
+<metadata id="m3-figure">{"name": "s3-rem-line", "source": "figs/S3/s3-rem-line.py", "function": "line", "labels": ["fig:rem-line"], "sha256": "862b1fe74a0cbad7aa0aecd0df8c3dba7f1c95d02e97228566f54290ac6d8ffb", "alt": "A number line from 0 to 30 with a small tick at each number; 0, 6, 12, 18, 24 and 30 are written under it, and 29 above it. Four hops above the line, each labelled 6, go from 0 to 24. A short hop below the line, labelled 5, goes from 24 to 29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

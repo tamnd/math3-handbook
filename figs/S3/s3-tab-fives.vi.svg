@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.19pt" height="160.32pt" viewBox="0 0 357.19 160.32">
 <!-- figure s3-tab-fives from figs/S3/s3-tab-fives.py, function fives; fig:tab-fives -->
-<metadata id="m3-figure">{"name": "s3-tab-fives", "source": "figs/S3/s3-tab-fives.py", "function": "fives", "labels": ["fig:tab-fives"], "sha256": "782ba1878f0ddf2163daebce2d2ae23c612495bf705dcbf8e06888eef9982c79"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-fives", "source": "figs/S3/s3-tab-fives.py", "function": "fives", "labels": ["fig:tab-fives"], "sha256": "7f752e77b1556a3885b9816b3d52f3f3bbda85153e07110ee30dbdbc4199bfd2", "alt": "(a) phút: một đồng hồ có các số từ 1 đến 12; bên ngoài ghi số phút bằng màu: 5, 10, 15, cứ thế đến 60 ở số 12. Kim dài chỉ vào số 4, kim ngắn vừa qua số 3 một chút. (b) 6 lần 5, 3 chục: 3 dải 10 ô, mỗi dải có 5 ô tô màu và 5 ô trắng, cuối mỗi dải ghi 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

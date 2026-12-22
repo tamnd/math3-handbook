@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.98pt" height="129.25pt" viewBox="0 0 223.98 129.25">
 <!-- figure s8-wgr-game from figs/S8/s8-wgr-graphs.py, function game; fig:wgr-game -->
-<metadata id="m3-figure">{"name": "s8-wgr-game", "source": "figs/S8/s8-wgr-graphs.py", "function": "game", "labels": ["fig:wgr-game"], "sha256": "97dc4b70ff056534c4c63b34274de0007212c1339978d40948d96f7b42e23014"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-game", "source": "figs/S8/s8-wgr-graphs.py", "function": "game", "labels": ["fig:wgr-game"], "sha256": "4721408fe9e8e3426c68f9363a1e613620e8dcbaf569c9d094aa27d07085445a", "alt": "Một biểu đồ cột về số ô tô, với các cột đỏ, xanh lam và xanh lá. Các vạch thang đo 0, 5, 10, 50 và 100 cách đều nhau. Cột đỏ cao tới 10, cột xanh lam tới 50 và cột xanh lá tới 100. Mỗi cột được tô đúng màu mà nó ghi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -59,8 +59,8 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 38.1 -31.44 L 42.21 -31.44 " transform="matrix(0.994, 0, 0, -0.994, -3.696, -0.818)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 42.21 -117.24 L 42.21 -18.65 " transform="matrix(0.994, 0, 0, -0.994, -3.696, -0.818)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 42.21 -117.24 L 226.09 -117.24 " transform="matrix(0.994, 0, 0, -0.994, -3.696, -0.818)"/>
-<path fill="#99afed" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 65.17 -117.24 L 95.84 -117.24 L 95.84 -74.32 L 65.17 -74.32 Z M 65.17 -117.24 " transform="matrix(0.994, 0, 0, -0.994, -3.696, -0.818)"/>
-<path fill="#ddb290" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 118.83 -117.24 L 149.47 -117.24 L 149.47 -52.9 L 118.83 -52.9 Z M 118.83 -117.24 " transform="matrix(0.994, 0, 0, -0.994, -3.696, -0.818)"/>
+<path fill="#e294a7" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 65.17 -117.24 L 95.84 -117.24 L 95.84 -74.32 L 65.17 -74.32 Z M 65.17 -117.24 " transform="matrix(0.994, 0, 0, -0.994, -3.696, -0.818)"/>
+<path fill="#99afed" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 118.83 -117.24 L 149.47 -117.24 L 149.47 -52.9 L 118.83 -52.9 Z M 118.83 -117.24 " transform="matrix(0.994, 0, 0, -0.994, -3.696, -0.818)"/>
 <path fill="#92cfc9" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 172.46 -117.24 L 203.11 -117.24 L 203.11 -31.44 L 172.46 -31.44 Z M 172.46 -117.24 " transform="matrix(0.994, 0, 0, -0.994, -3.696, -0.818)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="27.235" y="118.126"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.22pt" height="133.38pt" viewBox="0 0 313.22 133.38">
 <!-- figure s2-break-written from figs/S2/s2-break-written.py, function written; fig:break-written -->
-<metadata id="m3-figure">{"name": "s2-break-written", "source": "figs/S2/s2-break-written.py", "function": "written", "labels": ["fig:break-written"], "sha256": "c1f371553c8f24d725adef037b8de440e524486db6f2da9a9429c58377451b32"}</metadata>
+<metadata id="m3-figure">{"name": "s2-break-written", "source": "figs/S2/s2-break-written.py", "function": "written", "labels": ["fig:break-written"], "sha256": "73fabf9688a2e87e934884999de71b41ead8c37fd50c4da701adbfd7fa6d054c", "alt": "(a) A place value chart with the columns hundreds, tens and ones: the hundreds are empty, the tens hold 4 rods and the ones hold 12 small cubes, 10 of them white; under it are the digits 4 and 12. (b) 52 minus 17 in columns, with the 5 crossed out to 4, the 2 crossed out to 12, and 35 under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

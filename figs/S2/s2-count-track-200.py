@@ -8,7 +8,10 @@ from mhb.figlib.school import kid, number_track
 from s2kit import check
 
 
-@figure("s2-count-track-200", size=(FULL, 0.62))
+ALT = ("A number track of 13 squares in a row, from 194 to 206. The square of 200 is shaded.")
+
+
+@figure("s2-count-track-200", size=(FULL, 0.62), alt=ALT)
 def track(c):
     kid(c)
     sq = number_track(c, 194, 206, cell=0.98, marked={200}, size="normalsize")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194.4pt" height="177.87pt" viewBox="0 0 194.4 177.87">
 <!-- figure s8-chc-table from figs/S8/s8-chc-dice.py, function table; fig:chc-table -->
-<metadata id="m3-figure">{"name": "s8-chc-table", "source": "figs/S8/s8-chc-dice.py", "function": "table", "labels": ["fig:chc-table"], "sha256": "cf462268d99c40a31439447dd391b6ed57288c10c4a37ca057b0fc08b95983a2"}</metadata>
+<metadata id="m3-figure">{"name": "s8-chc-table", "source": "figs/S8/s8-chc-dice.py", "function": "table", "labels": ["fig:chc-table"], "sha256": "f74bc3383064fd47570f982f1068802a743d6b5ec1e7dcf75978919f577b126d", "alt": "An addition table: the first die, 1 to 6, down the left, and the second die, 1 to 6, across the top. Each cell holds the sum, from 2 at the top left to 12 at the bottom right. The six cells with 7 lie on a slant from the top right to the bottom left and are filled blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

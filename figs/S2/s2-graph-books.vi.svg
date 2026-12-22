@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.65pt" height="182.36pt" viewBox="0 0 307.65 182.36">
 <!-- figure s2-graph-books from figs/S2/s2-graph-books.py, function books; fig:pic-books -->
-<metadata id="m3-figure">{"name": "s2-graph-books", "source": "figs/S2/s2-graph-books.py", "function": "books", "labels": ["fig:pic-books"], "sha256": "7695c5a501c0f64cca28dc03c79c97799c3de2395991e5b818363af63194764c"}</metadata>
+<metadata id="m3-figure">{"name": "s2-graph-books", "source": "figs/S2/s2-graph-books.py", "function": "books", "labels": ["fig:pic-books"], "sha256": "63482e4fe9a34ba5daf3b0dc0c5b991c25823d4f1b44d384218302befabd46ae", "alt": "Một biểu đồ tranh có tiêu đề Sách chúng mình đọc tuần này, mỗi ngày một hàng, mỗi quyển sách là một hình quyển sách nhỏ: Thứ Hai 4 quyển, Thứ Ba 6, Thứ Tư 3, Thứ Năm 7 và Thứ Sáu 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

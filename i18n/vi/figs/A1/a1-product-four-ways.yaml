@@ -3,3 +3,5 @@
 (b)~by columns: (b)~theo cột
 (c)~by rows: (c)~theo hàng
 (d)~by outer products: (d)~theo tích ngoài
+alt:
+  a1-product-four-ways: Mỗi hình cho A, các hàng 1 2 và 3 4, nhân B, các hàng 2 0 và 1 3, với các ô tô màu. (a) Hàng 1 của A, cột 1 của B, và số 4 trong AB, các hàng 4 6 và 10 12. (b) Cột 2 của B và của AB. (c) Hàng 2 của A và của AB. (d) Cột 1 của A và hàng 1 của B cho ma trận tô màu 2 0, 6 0, cộng với 2 6, 4 12.

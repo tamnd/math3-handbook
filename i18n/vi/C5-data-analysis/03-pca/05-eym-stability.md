@@ -1,7 +1,7 @@
 ---
 title: "Tính ổn định của các thành phần chính"
 source: content/C5-data-analysis/03-pca/05-eym-stability.md
-source_hash: "8ce4df78"
+source_hash: "f5f1b986"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Gọi $\lambda_j(\Sigma)$ và $\lambda_j(S)$ là các trị riêng theo thứ t�
 
 ## Trị riêng và không gian con
 
-Các trị riêng thì ổn định. Theo định lý Weyl @cor:man-weyl, $\lvert \lambda_j(S) - \lambda_j(\Sigma) \rvert \le \lVert E \rVert_2$ với mọi $j$. Các hướng thì là chuyện khác, như C3 đã chỉ ra. Nếu $\lambda_1(\Sigma) = \lambda_2(\Sigma)$, mọi vectơ đơn vị trong mặt phẳng của $\gamma_1$ và $\gamma_2$ đều là một hướng thứ nhất. Khi đó một $E$ nhỏ có thể xoay $v_1$ đến bất kỳ đâu trong mặt phẳng đó. Thứ mà một nhiễu loạn giữ lại được là một không gian con có các trị riêng tách khỏi phần còn lại.
+Các trị riêng thì ổn định. Theo định lý Weyl (@cor:man-weyl), $\lvert \lambda_j(S) - \lambda_j(\Sigma) \rvert \le \lVert E \rVert_2$ với mọi $j$. Các hướng thì là chuyện khác, như C3 đã chỉ ra. Nếu $\lambda_1(\Sigma) = \lambda_2(\Sigma)$, mọi vectơ đơn vị trong mặt phẳng của $\gamma_1$ và $\gamma_2$ đều là một hướng thứ nhất. Khi đó một $E$ nhỏ có thể xoay $v_1$ đến bất kỳ đâu trong mặt phẳng đó. Thứ mà một nhiễu loạn giữ lại được là một không gian con có các trị riêng tách khỏi phần còn lại.
 
 C3 đo khoảng cách giữa hai không gian con cùng số chiều bằng [[canonical-angles|các góc chính tắc]] $\theta_1, \dots, \theta_k$ của chúng (@def:ept-canonical-angles). Ma trận $\sin \Theta$ là ma trận chéo với các phần tử $\sin \theta_i$, và $\lVert \sin \Theta(\Gamma_k, V_k) \rVert_2 = \sin \theta_{\max}$ (@eq:ept-sin-theta). Với $k = 1$ góc này là góc giữa các đường thẳng của $\gamma_1$ và $v_1$, nằm trong $[0, \pi/2]$. Ta so sánh các đường thẳng chứ không so sánh các vectơ, vì dấu của một vectơ tải là tùy ý.
 

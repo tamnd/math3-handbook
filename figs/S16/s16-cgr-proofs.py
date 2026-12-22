@@ -18,7 +18,12 @@ from mhb.figlib import FULL, figure
 from s16kit_cgr import FILL, FILL2, ang, check, dist, names, tri
 
 
-@figure("s16-cgr-base-angles", size=(3.6, 1.6), panels=2)
+ALT_CGR_BASE_ANGLES = ("The same triangle twice, A at the top, one tick on each slanted side and one arc at each "
+                       "base angle. (a) B at the bottom left, C at the bottom right. (b) C at the left, B at the "
+                       "right.")
+
+
+@figure("s16-cgr-base-angles", size=(3.6, 1.6), panels=2, alt=ALT_CGR_BASE_ANGLES)
 def base_angles(a, b):
     A, B, C = (0.8, 1.5), (0.0, 0.0), (1.6, 0.0)
     for c, nm, fill in ((a, ("A", "B", "C"), FILL), (b, ("A", "C", "B"), FILL2)):
@@ -33,16 +38,21 @@ def base_angles(a, b):
     check("AB = AC", dist(A, B), dist(A, C))
 
 
-@figure("s16-cgr-asa", size=(4.6, 1.6), panels=2)
+ALT_CGR_ASA = ("(a) The shaded triangle ABC; AB has one tick, the angle at A one arc, the angle at B two. (b) The "
+               "shaded triangle DEF, DE with one tick; DF runs on, dashed, past F to C', and a dashed segment joins "
+               "C' to E.")
+
+
+@figure("s16-cgr-asa", size=(4.6, 1.6), panels=2, alt=ALT_CGR_ASA)
 def asa(a, b):
     A, B, C = np.array((0.0, 0.0)), np.array((2.0, 0.0)), np.array((0.7, 1.2))
     tri(a, A, B, C, fill=FILL)
+    tri(b, A, B, C, fill=FILL2)
     for c, X, Y, Z in ((a, A, B, C), (b, A, B, C)):
         c.equal_marks(X, Y, 1)
         ang(c, X, Y, Z, 1, color="series3")
         ang(c, Y, X, Z, 2, color="series3")
     names(a, {"A": A, "B": B, "C": C})
-    tri(b, A, B, C, fill=FILL2)
     names(b, {"D": A, "E": B, "F": C})
     Cp = A + 1.35 * (C - A)
     b.segment(C, Cp, color="muted", dash="dashed")
@@ -79,7 +89,12 @@ def sss_case(c, Cx: float, Cy: float, h_label: str | None):
     check("BG = BC", dist(B, G), dist(B, C))
 
 
-@figure("s16-cgr-sss", size=(FULL, 1.9), panels=3)
+ALT_CGR_SSS = ("Each panel: A and B on a horizontal line, shaded ABC above, mirror image ABG below; one tick on AC, "
+               "AG, two on BC, BG; CG dashed, vertical. (b) C and G directly above and below A. (c) C and G left of "
+               "A.")
+
+
+@figure("s16-cgr-sss", size=(FULL, 1.9), panels=3, alt=ALT_CGR_SSS)
 def sss(a, b, c):
     sss_case(a, 1.15, 1.0, "H")
     sss_case(b, 0.0, 1.0, None)

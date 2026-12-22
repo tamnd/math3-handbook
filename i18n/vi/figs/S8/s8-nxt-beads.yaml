@@ -1,2 +1,6 @@
 # The labels of figs/S8/s8-nxt-beads.py in Vietnamese.
 'core': 'phần lặp'
+alt:
+  s8-nxt-opening: Một sợi dây có 11 hạt xếp thành hàng, theo thứ tự tím, tím, trắng, cứ lặp lại như thế, cuối cùng là hai hạt tím. Sau đó là một vòng tròn nét đứt có dấu chấm hỏi, và sợi dây tiếp tục bằng một đường nét đứt.
+  s8-nxt-core: 12 hạt trên một sợi dây, theo thứ tự tím, tím, trắng, lặp lại bốn lần. Dưới mỗi nhóm 3 hạt có một dấu ngoặc ghi phần lặp.
+  s8-nxt-groups: 20 hạt trên một sợi dây, bên dưới đánh số từ 1 đến 20. Các hạt nằm trong các khung 3 hạt, mỗi khung là tím, tím, trắng; khung cuối chỉ có hạt 19 và hạt 20, cả hai đều tím. Hạt 20 được khoanh tròn.

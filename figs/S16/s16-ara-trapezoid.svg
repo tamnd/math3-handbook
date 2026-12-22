@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165.58pt" height="84.29pt" viewBox="0 0 165.58 84.29">
 <!-- figure s16-ara-trapezoid from figs/S16/s16-ara-basics.py, function trapezoid; fig:ara-trapezoid -->
-<metadata id="m3-figure">{"name": "s16-ara-trapezoid", "source": "figs/S16/s16-ara-basics.py", "function": "trapezoid", "labels": ["fig:ara-trapezoid"], "sha256": "3493543f680edb07c65bef3eefc33058f883fb65090914c6f4cb4982cdc487cf"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-trapezoid", "source": "figs/S16/s16-ara-basics.py", "function": "trapezoid", "labels": ["fig:ara-trapezoid"], "sha256": "02b9227f5cbe555417e830e48a9b99dabfda2b5e5b31c6e2ea76bba63b89e1dd", "alt": "The trapezoid ABCD, AB at the bottom marked a, DC at the top marked c, split by AC into two shaded triangles. A dashed height h drops from C to AB with a right-angle mark; another rises at A to a dotted extension of DC."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

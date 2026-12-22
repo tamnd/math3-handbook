@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-time-elapsed.py in Vietnamese.
 '$20$ min': '$20$ phút'
 '$15$ min': '$15$ phút'
+alt:
+  s2-time-elapsed: Một trục thời gian từ 3:30 đến quá 4:15, có một vạch ở mỗi 5 phút, bên dưới ghi 3:30, 3:40, 4:00 và 4:15. Các chấm đánh dấu 3:40 và 4:15; một bước nhảy 20 phút từ 3:40 đến 4:00, rồi một bước nhảy 15 phút từ 4:00 đến 4:15.

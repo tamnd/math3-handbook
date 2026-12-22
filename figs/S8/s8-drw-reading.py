@@ -19,7 +19,12 @@ def fare(k):
     return 2 * k + 3
 
 
-@figure("s8-drw-read", size=(4.4, 3.0))
+ALT_DRW_READ = ("A line graph with km 0 to 8 across and fare 0 to 20 up. Dots on the line go from (0, 3) to (8, "
+                "19), 2 higher for each km. A solid guide goes up from 6 km to the line and across to 15. A dashed "
+                "guide goes from 11 across to the line and down to 4 km.")
+
+
+@figure("s8-drw-read", size=(4.4, 3.0), alt=ALT_DRW_READ)
 def read(c):
     kid(c)
     ch = Chart(c, 8, 20, ystep=2, ux=0.6, uy=0.24, xname="km", yname="fare")
@@ -31,7 +36,12 @@ def read(c):
     ch.guide(4, 11, dash="dashed", back=True, color="ink")
 
 
-@figure("s8-drw-two", size=(4.0, 3.0))
+ALT_DRW_TWO = ("Two lines on one grid, km 0 to 5 across and fare 0 to 16 up. Line A, k + 5, has rings from 5 to 10 "
+               "and rises slowly. Line B, 3k + 1, has filled dots from 1 to 16 and rises steeply. They cross at the "
+               "point labelled (2, 7).")
+
+
+@figure("s8-drw-two", size=(4.0, 3.0), alt=ALT_DRW_TWO)
 def two(c):
     kid(c)
     A = lambda k: k + 5
@@ -48,7 +58,13 @@ def two(c):
     c.label(ch.P(2, 7), "(2, 7)", pos="above left", size="normalsize", gap=4)
 
 
-@figure("s8-drw-join", size=(FULL, 2.5), panels=2)
+ALT_DRW_JOIN = ("(a) A grid with squares 1 to 5 across and sticks up: five separate dots at 4, 7, 10, 13 and 16, "
+                "not joined. (b) A grid with hours 0 to 10 across and cm 0 to 20 up: dots from 20 down to 0, 2 "
+                "lower each hour, joined by a line. Beside it, two candles, 20 cm and 10 cm tall, labelled 0 h and "
+                "5 h.")
+
+
+@figure("s8-drw-join", size=(FULL, 2.5), panels=2, alt=ALT_DRW_JOIN)
 def join(a, b):
     kid(a)
     ch = Chart(a, 5, 16, ystep=2, ux=0.6, uy=0.24, xname="squares", yname="sticks")
@@ -66,7 +82,12 @@ def join(a, b):
     b.caption = "join the points"
 
 
-@figure("s8-drw-game", size=(3.6, 3.0))
+ALT_DRW_GAME = ("A grid with 0 to 6 across and 0 to 20 up. A straight line starts at a dot on the line going up, "
+                "labelled 3, and climbs to the right. A second dot on it is labelled (4, 15), with dashed guides "
+                "down to 4 and across to 15.")
+
+
+@figure("s8-drw-game", size=(3.6, 3.0), alt=ALT_DRW_GAME)
 def game(c):
     kid(c)
     f = lambda n: 3 * n + 3
@@ -79,7 +100,12 @@ def game(c):
     c.label(ch.P(4, 15), "(4, 15)", pos="below right", size="normalsize", color="accent", gap=4)
 
 
-@figure("s8-drw-practice", size=(FULL, 2.7), panels=2)
+ALT_DRW_PRACTICE = ("(a) A grid with input 0 to 6 and output 0 to 20: a line through dots at 2, 5, 8, 11, 14, 17 "
+                    "and 20. (b) A grid with input 1 to 5: P is filled purple dots at 2, 4, 6, 8, 10; Q is rings at "
+                    "1, 2, 4, 7, 11; R is small black dots at 4, 7, 10, 13, 16.")
+
+
+@figure("s8-drw-practice", size=(FULL, 2.7), panels=2, alt=ALT_DRW_PRACTICE)
 def practice(a, b):
     kid(a)
     f = lambda n: 3 * n + 2

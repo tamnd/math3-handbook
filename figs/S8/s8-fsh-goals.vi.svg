@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.06pt" height="109.06pt" viewBox="0 0 283.06 109.06">
 <!-- figure s8-fsh-goals from figs/S8/s8-fsh-level.py, function goals; fig:fsh-goals -->
-<metadata id="m3-figure">{"name": "s8-fsh-goals", "source": "figs/S8/s8-fsh-level.py", "function": "goals", "labels": ["fig:fsh-goals"], "sha256": "e5ec21b0140413245455c7b25087c353bea4226e68078eff90864c190f0546ab"}</metadata>
+<metadata id="m3-figure">{"name": "s8-fsh-goals", "source": "figs/S8/s8-fsh-level.py", "function": "goals", "labels": ["fig:fsh-goals"], "sha256": "c64066aa5219bf54a835437c98ae461992427f339e3f2911656349b284de0311", "alt": "Năm vị trí trên một đường kẻ, ghi trận 1 đến trận 5, với các tháp 2, 0, 3, 1 và 4 khối, số được ghi phía trên mỗi tháp. Trận 2 chỉ có số 0, không có khối nào. Một đường nét đứt, ghi trung bình cộng 2, chạy ngang ở độ cao 2 khối."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

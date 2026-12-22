@@ -19,7 +19,12 @@ BAGS, LOOSE, TOTAL = 3, 2, 14
 PER_BAG = (TOTAL - LOOSE) // BAGS
 
 
-@figure("s8-mbx-opening", size=(FULL, 2.3))
+ALT_MBX_OPENING = ("A level balance. The left pan holds a bag with a question mark and 7 cubes. The right pan holds "
+                   "15 cubes in 3 rows of 5. Beside it, a card reads box + 7 = 15, with the words level: both sides "
+                   "weigh the same.")
+
+
+@figure("s8-mbx-opening", size=(FULL, 2.3), alt=ALT_MBX_OPENING)
 def opening(c):
     kid(c)
     box = 15 - 7
@@ -29,7 +34,13 @@ def opening(c):
     c.text((5.4, 0.75), "level: both sides weigh the same", size="normalsize")
 
 
-@figure("s8-mbx-box", size=(FULL, 2.6), panels=4, cols=2)
+ALT_MBX_BOX = ("Four bar models. (a) Box + 7 = 15: a dashed box part and a part 7, with a brace 15 over both. (b) "
+               "Box minus 4 = 9: parts 9 and 4, with a brace marked box over both. (c) 4 times box = 28: four equal "
+               "dashed box parts under a brace 28. (d) Box divided by 3 = 6: three parts of 6 under a brace marked "
+               "box.")
+
+
+@figure("s8-mbx-box", size=(FULL, 2.6), panels=4, cols=2, alt=ALT_MBX_BOX)
 def box(a, b, cc, d):
     u = 0.28
     for cv in (a, b, cc, d):
@@ -52,7 +63,12 @@ def box(a, b, cc, d):
     d.caption = r"$\mdlgwhtsquare \div 3 = 6$"
 
 
-@figure("s8-mbx-equal", size=(3.6, 1.6))
+ALT_MBX_EQUAL = ("Two bars of the same length, one above the other, with a brace 12 on the right. Top, 8 + 4: parts "
+                 "8 and 4. Bottom, box + 5: a dashed box part and a part 5. The box part is shorter than the 8 part "
+                 "above it.")
+
+
+@figure("s8-mbx-equal", size=(3.6, 1.6), alt=ALT_MBX_EQUAL)
 def equal(c):
     kid(c)
     u = 0.42
@@ -65,7 +81,13 @@ def equal(c):
     c.brace((left * u + 0.1, 1.6), (left * u + 0.1, 0), "12", size="large")
 
 
-@figure("s8-mbx-balance", size=(FULL, 3.0))
+ALT_MBX_BALANCE = ("Three level balances, one under the other. (a) 3 times box + 2 = 14: 3 bags with question marks "
+                   "and 2 cubes on the left, 14 cubes on the right. (b) 3 times box = 12: the 2 cubes on the left "
+                   "and 2 on the right are now dashed empty places. (c) Box = 4: 1 bag on the left, 4 cubes on the "
+                   "right.")
+
+
+@figure("s8-mbx-balance", size=(FULL, 3.0), alt=ALT_MBX_BALANCE)
 def steps(c):
     check("bags", BAGS * PER_BAG + LOOSE, TOTAL)
     check("take off", BAGS * PER_BAG, TOTAL - LOOSE)
@@ -84,7 +106,11 @@ def steps(c):
         c.text((5.0, y + 0.55), notes[k], pos="right", size="normalsize")
 
 
-@figure("s8-mbx-tip", size=(3.0, 1.9))
+ALT_MBX_TIP = ("A balance that tips: the right pan hangs lower. The left pan holds 3 bags with question marks and 2 "
+               "dashed empty places where the cubes were. The right pan still holds 14 cubes.")
+
+
+@figure("s8-mbx-tip", size=(3.0, 1.9), alt=ALT_MBX_TIP)
 def tip(c):
     kid(c, "normalsize")
     balance(c, (BAGS, LOOSE, LOOSE), (0, TOTAL), s=0.8, u=0.32, per_row=5, tilt=-10)

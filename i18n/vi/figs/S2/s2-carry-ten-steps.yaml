@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-carry-ten-steps.py in Vietnamese.
 '(a)~6 tens, 13 ones': '(a)~6 chục, 13 đơn vị'
 '(b)~7 tens, 3 ones': '(b)~7 chục, 3 đơn vị'
+alt:
+  s2-carry-ten-steps: '(a) 6 chục, 13 đơn vị: 6 thanh và 13 khối nhỏ, có một đường nét đứt bao quanh 10 khối nhỏ. (b) 7 chục, 3 đơn vị: 7 thanh, thanh cuối màu trắng, và 3 khối nhỏ.'

@@ -5,7 +5,7 @@ title: Length, angle and the dot product
 How long is the arrow $(3, 4)$? It is the long side of a right triangle with legs 3 and 4, so by the theorem of Pythagoras its length is $\sqrt{3^2 + 4^2} = 5$. In space we use the theorem twice. The arrow $\mathbf{a} = (1, 2, 2)$ in @fig:arrow-in-space is the diagonal of a box with edges 1, 2 and 2. The diagonal of the floor of the box has square $1^2 + 2^2 = 5$, and it meets the vertical edge at a right angle. So the length of $\mathbf{a}$ is $\sqrt{5 + 2^2} = 3$.
 
 ::: figure fig:arrow-in-space {fig=a1-arrow-in-space width=0.6}
-The arrow $\mathbf{a} = (1, 2, 2)$ is the diagonal of a box with edges 1, 2 and 2. Two uses of the theorem of Pythagoras give its length 3.
+The arrow $\mathbf{a} = (1, 2, 2)$ is the diagonal of a box with edges 1, 2 and 2. The dashed lines show the floor of the box, a rectangle with the sides 1 and 2, the diagonal of the floor, and the vertical edge 2 up to the tip of $\mathbf{a}$. Two uses of the theorem of Pythagoras give its length 3.
 :::
 
 In each case the square of the length is the sum of the squares of the entries. That sum is the case $\mathbf{u} = \mathbf{v}$ of a product of two vectors that this section is about.

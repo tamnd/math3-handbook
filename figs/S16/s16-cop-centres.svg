@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.46pt" height="135.03pt" viewBox="0 0 313.46 135.03">
 <!-- figure s16-cop-centres from figs/S16/s16-cop-figs.py, function centres_fig; fig:cop-centres -->
-<metadata id="m3-figure">{"name": "s16-cop-centres", "source": "figs/S16/s16-cop-figs.py", "function": "centres_fig", "labels": ["fig:cop-centres"], "sha256": "47e9f2a9e43729e18e9b7ff5d0fb3a0607945c3365c477dff0dd52ab076b4038"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-centres", "source": "figs/S16/s16-cop-figs.py", "function": "centres_fig", "labels": ["fig:cop-centres"], "sha256": "fdeadbc882420dddd824c8a44523e3253b4435a651f0ed30b47be63fa69e56bb", "alt": "Two shaded triangles on axes, each with a dashed line through H, G, O. (a) A(0, a), B(b, 0), C(c, 0); H, G, O inside. (b) A on the y-axis, B just right of the origin, C further; H on the y-axis below, G inside, O above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

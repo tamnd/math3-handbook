@@ -2,3 +2,5 @@
 'hundreds': 'trăm'
 'tens': 'chục'
 'ones': 'đơn vị'
+alt:
+  s2-chart-246: 'Một bảng giá trị theo hàng có ba cột: trăm, chục và đơn vị. Cột trăm có 2 tấm, cột chục có 4 thanh, cột đơn vị có 6 khối nhỏ, bên dưới các cột ghi 2, 4 và 6.'

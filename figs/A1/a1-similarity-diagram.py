@@ -22,7 +22,12 @@ TEXT = {"vB": r"[\mathbf{v}]_{\mathcal{B}}", "TvB": r"[T\mathbf{v}]_{\mathcal{B}
         "vB2": r"[\mathbf{v}]_{\mathcal{B}'}", "TvB2": r"[T\mathbf{v}]_{\mathcal{B}'}"}
 
 
-@figure("a1-similarity-diagram", size=(3.0, 1.55))
+ALT = ("Four labels at the corners of a square. Top: [v] in B, an arrow A = [T] in B, then [T v] in B. Bottom: [v] "
+       "in B prime, an arrow A prime = [T] in B prime, then [T v] in B prime. An arrow P goes up the left side, P "
+       "inverse down the right.")
+
+
+@figure("a1-similarity-diagram", size=(3.0, 1.55), alt=ALT)
 def similarity(c):
     for k, p in NODES.items():
         c.label(p, TEXT[k], pos="center")

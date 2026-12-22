@@ -76,7 +76,7 @@ structure IsPullback {P X Y Z : C} (fst : P ⟶ X) (snd : P ⟶ Y) (f : X ⟶ Z)
   isLimit' : Nonempty (IsLimit (PullbackCone.mk _ _ w))
 ```
 
-The statement `IsPullback fst snd f g` says that the square commutes, by `CommSq`, and that its cone is a limit. The field `isLimit'` wraps the data `IsLimit` in `Nonempty`, so that `IsPullback` is a proposition. Such a statement can be passed around and combined, as in the pasting lemma @prop:lim-pasting, without the choices that the data carry.
+The statement `IsPullback fst snd f g` says that the square commutes, by `CommSq`, and that its cone is a limit. The field `isLimit'` wraps the data `IsLimit` in `Nonempty`, so that `IsPullback` is a proposition. Such a statement can be passed around and combined, as in the pasting lemma (@prop:lim-pasting), without the choices that the data carry.
 
 ::: check chk:ctml-limits
 1. Which of `IsLimit t`, `HasLimit F` and `IsPullback fst snd f g` are propositions?

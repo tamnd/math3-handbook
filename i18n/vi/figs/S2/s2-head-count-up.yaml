@@ -1,0 +1,3 @@
+# The alt texts of the figures of figs/S2/s2-head-count-up.py in Vietnamese.
+alt:
+  s2-head-count-up: 'Một tia số trống có các vạch 28, 30, 60 và 63. Ba bước nhảy sang phải: +2 từ 28 đến 30, bước lớn +30 từ 30 đến 60, và +3 từ 60 đến 63. Một dấu ngoặc dưới tia số từ 28 đến 63 ghi 2 + 30 + 3 = 35.'

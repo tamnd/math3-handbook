@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.26pt" height="61.27pt" viewBox="0 0 275.26 61.27">
 <!-- figure s16-smr-not-similar from figs/S16/s16-smr-similar.py, function not_similar; fig:smr-not-similar -->
-<metadata id="m3-figure">{"name": "s16-smr-not-similar", "source": "figs/S16/s16-smr-similar.py", "function": "not_similar", "labels": ["fig:smr-not-similar"], "sha256": "67dc2a586150a899229d37476cd7a1eb0273f92cf04790b9c531d1049a6c3f32"}</metadata>
+<metadata id="m3-figure">{"name": "s16-smr-not-similar", "source": "figs/S16/s16-smr-similar.py", "function": "not_similar", "labels": ["fig:smr-not-similar"], "sha256": "618cb93e637a478c309ffc948a9985871ddd812c60b489380e4029dbffe9c61a", "alt": "(a) same angles: a square and a wider rectangle, each with right-angle marks at all four corners. (b) equal sides: a square and a slanted rhombus, with one tick on each side of both shapes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

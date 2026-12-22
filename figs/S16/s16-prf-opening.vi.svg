@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="80.24pt" viewBox="0 0 377.76 80.24">
 <!-- figure s16-prf-opening from figs/S16/s16-prf-regions.py, function opening; fig:prf-opening -->
-<metadata id="m3-figure">{"name": "s16-prf-opening", "source": "figs/S16/s16-prf-regions.py", "function": "opening", "labels": ["fig:prf-opening"], "sha256": "e652a618507fa2ea6ec9449a549bcfab9131c418b576abb2197d6aeed3e7eed0"}</metadata>
+<metadata id="m3-figure">{"name": "s16-prf-opening", "source": "figs/S16/s16-prf-regions.py", "function": "opening", "labels": ["fig:prf-opening"], "sha256": "80ed64d75dfb991d4321a25e777e3bc02d185a1f66144cd8a8dbf7884cbf26fc", "alt": "Năm đường tròn xếp thành một hàng, trên đó lần lượt có 1, 2, 3, 4 và 5 chấm, các đường thẳng nối mọi cặp chấm. Dòng chữ bên dưới: (a) 1 miền, (b) 2 miền, (c) 4 miền, (d) 8 miền, (e) 16 miền. Ở (e) các đường tạo thành một ngôi sao trong một ngũ giác."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

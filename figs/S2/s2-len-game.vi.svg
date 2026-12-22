@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.44pt" height="48.23pt" viewBox="0 0 301.44 48.23">
 <!-- figure s2-len-game from figs/S2/s2-len-game.py, function game; fig:len-game -->
-<metadata id="m3-figure">{"name": "s2-len-game", "source": "figs/S2/s2-len-game.py", "function": "game", "labels": ["fig:len-game"], "sha256": "170623de84f19925652a9d248f691e4210c8b517f0eb93e0f52220cdcd9ed1cd"}</metadata>
+<metadata id="m3-figure">{"name": "s2-len-game", "source": "figs/S2/s2-len-game.py", "function": "game", "labels": ["fig:len-game"], "sha256": "b0b1686fb3021985c2ce6e9b6fc1286a63405b600c6d590fc0ace5fe7e19851b", "alt": "Một vạch đo từ 0 đến 20, có một vạch ở mỗi xăng-ti-mét và các số 0, 5, 10, 15, 20. Các chấm màu ở trên đánh dấu Lan: 12 và Ben: 16, và một chấm đậm ở 14, bên dưới ghi 14 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

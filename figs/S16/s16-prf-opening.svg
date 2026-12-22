@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="80.54pt" viewBox="0 0 377.76 80.54">
 <!-- figure s16-prf-opening from figs/S16/s16-prf-regions.py, function opening; fig:prf-opening -->
-<metadata id="m3-figure">{"name": "s16-prf-opening", "source": "figs/S16/s16-prf-regions.py", "function": "opening", "labels": ["fig:prf-opening"], "sha256": "e652a618507fa2ea6ec9449a549bcfab9131c418b576abb2197d6aeed3e7eed0"}</metadata>
+<metadata id="m3-figure">{"name": "s16-prf-opening", "source": "figs/S16/s16-prf-regions.py", "function": "opening", "labels": ["fig:prf-opening"], "sha256": "80ed64d75dfb991d4321a25e777e3bc02d185a1f66144cd8a8dbf7884cbf26fc", "alt": "Five circles in a row, with 1, 2, 3, 4 and 5 dots on them, and lines joining every pair of dots. Labels below: (a) 1 region, (b) 2 regions, (c) 4 regions, (d) 8 regions, (e) 16 regions. In (e) the lines form a star inside a pentagon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

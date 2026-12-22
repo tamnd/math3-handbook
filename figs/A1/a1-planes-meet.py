@@ -19,7 +19,12 @@ EDGES = ("accent", "muted", "ink")              # the outline of each plane, as 
 VIEW = best_view([r[:3] for _, _, rows in CASES for r in rows])
 
 
-@figure("a1-planes-meet", size=(FULL, 2.0), panels=3, view=VIEW)
+ALT = ("Three boxes of three planes, one tinted. (a) The planes cross in lines that meet at one dot. (b) A level "
+       "tinted plane, an upright plane and a slanted plane share one bold line. (c) The slanted plane is moved; the "
+       "planes meet in pairs along three parallel lines.")
+
+
+@figure("a1-planes-meet", size=(FULL, 2.0), panels=3, view=VIEW, alt=ALT)
 def planes(*panels):
     for c, (kind, words, rows) in zip(panels, CASES, strict=True):
         assert planes_meet(c, rows, half=1.5, center=(1, 2, 3), edges=EDGES) == kind

@@ -8,7 +8,10 @@ from mhb.figlib.school import kid
 from s3kit import LINE, berry, check, plate
 
 
-@figure("s3-shr-opening", size=(WIDE, 1.3))
+ALT = ("On the left, a box of 12 strawberries in 3 rows of 4. On the right, 3 empty plates in a row.")
+
+
+@figure("s3-shr-opening", size=(WIDE, 1.3), alt=ALT)
 def opening(c):
     kid(c)
     n = 0

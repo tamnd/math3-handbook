@@ -13,7 +13,12 @@ WIDTH = max(blocks_width(*n, u=U, gap=G) for n, _ in STEPS)
 CAPTIONS = ("199 and one more", "ten ones make a ten", "ten tens make a hundred")
 
 
-@figure("s2-count-199-to-200", size=(FULL, 1.25), panels=3)
+ALT = ("Three groups of blocks side by side. (a) 199 and one more: 1 flat, 9 rods and 10 small cubes, the last cube "
+       "white. (b) Ten ones make a ten: 1 flat and 10 rods, the last rod white. (c) Ten tens make a hundred: 2 "
+       "flats, the second one white.")
+
+
+@figure("s2-count-199-to-200", size=(FULL, 1.25), panels=3, alt=ALT)
 def steps(a, b, c):
     for p, (n, new), cap in zip((a, b, c), STEPS, CAPTIONS):
         kid(p)

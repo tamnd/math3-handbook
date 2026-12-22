@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-arr-count.py in Vietnamese.
 '(a)~by rows': '(a)~theo hàng'
 '(b)~by columns': '(b)~theo cột'
+alt:
+  s3-arr-count: 'Cùng một mảng 3 hàng, mỗi hàng 5 vật để đếm, vẽ hai lần. (a) theo hàng: mỗi hàng có một vòng bao quanh, bên phải các hàng ghi 5, 10 và 15. (b) theo cột: mỗi cột trong 5 cột có một vòng bao quanh, bên dưới ghi 3, 6, 9, 12 và 15.'

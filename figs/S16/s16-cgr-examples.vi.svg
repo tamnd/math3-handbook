@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.63pt" height="115.57pt" viewBox="0 0 290.63 115.57">
 <!-- figure s16-cgr-examples from figs/S16/s16-cgr-uses.py, function examples; fig:cgr-examples -->
-<metadata id="m3-figure">{"name": "s16-cgr-examples", "source": "figs/S16/s16-cgr-uses.py", "function": "examples", "labels": ["fig:cgr-examples"], "sha256": "5c92cc92e4627e21343e8de8538f5d46157bcd4f31ad5a60d2bd501087c1eaca"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-examples", "source": "figs/S16/s16-cgr-uses.py", "function": "examples", "labels": ["fig:cgr-examples"], "sha256": "f6da56bc62c7fd1001557937c1d07e767e53a5a58d7a26cc30465b10aadbd673", "alt": "(a) Hình cánh diều ABCD, A bên trái, C bên phải; AB, AD một vạch, CB, CD hai vạch. (b) Tam giác tô màu ABC, A ở trên; AD, AE một vạch, DB, EC hai vạch; BE và CD cắt nhau bên trong."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

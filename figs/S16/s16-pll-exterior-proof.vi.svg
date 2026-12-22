@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227.44pt" height="122.39pt" viewBox="0 0 227.44 122.39">
 <!-- figure s16-pll-exterior-proof from figs/S16/s16-pll-neutral.py, function exterior_proof; fig:pll-exterior-proof -->
-<metadata id="m3-figure">{"name": "s16-pll-exterior-proof", "source": "figs/S16/s16-pll-neutral.py", "function": "exterior_proof", "labels": ["fig:pll-exterior-proof"], "sha256": "e2dd07ea419bbc468bea0f6953f7213383932d031a5f2b2dca06312707aa4332"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pll-exterior-proof", "source": "figs/S16/s16-pll-neutral.py", "function": "exterior_proof", "labels": ["fig:pll-exterior-proof"], "sha256": "4b83c438fd440915083d9b1707f66897c1102ea133c513f80a488d8dd7869421", "alt": "Tam giác ABC, A ở trên, B ở dưới bên trái; BC kéo dài đến D bên phải. M nằm trên AC, AM và MC có một gạch. Đoạn BM kéo dài đến E ở trên bên phải, BM và ME có hai gạch. Đoạn thẳng CE. Góc BAC và góc ACE được tô màu; một cung không tô đánh dấu góc ACD."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -43,7 +43,12 @@ def check(ok: bool, what: str):
 TOPS = {"Hohenhagen": (0.0, 70.7), "Brocken": (51.4, 105.5), "Inselsberg": (40.6, 0.0)}
 
 
-@figure("s16-pll-opening", size=(2.6, 2.2))
+ALT_PLL_OPENING = ("A long, narrow shaded triangle with a mountain name at each corner: Brocken at the top right, "
+                   "Hohenhagen at the left, Inselsberg at the bottom. An arc marks each of the three angles; the "
+                   "one at Hohenhagen is the widest.")
+
+
+@figure("s16-pll-opening", size=(2.6, 2.2), alt=ALT_PLL_OPENING)
 def opening(c):
     H, B, I = (np.array(TOPS[k]) for k in ("Hohenhagen", "Brocken", "Inselsberg"))
     c.region([H, B, I], color="accent", k=0.88)
@@ -57,7 +62,12 @@ def opening(c):
     check(abs(ang(H, B, I) + ang(B, H, I) + ang(I, H, B) - 180) < 1e-9, "the angles of a plane triangle")
 
 
-@figure("s16-pll-exterior-proof", size=(3.2, 1.9))
+ALT_PLL_EXTERIOR_PROOF = ("Triangle ABC, A at the top, B at the bottom left; BC runs on to D at the right. M is on "
+                          "AC, one tick on AM and MC. Segment BM goes on to E at the top right, two ticks on BM and "
+                          "ME. Segment CE. Angle BAC and angle ACE are shaded; a plain arc marks angle ACD.")
+
+
+@figure("s16-pll-exterior-proof", size=(3.2, 1.9), alt=ALT_PLL_EXTERIOR_PROOF)
 def exterior_proof(c):
     B, C, D, A = (np.array(p) for p in ((0.0, 0.0), (3.0, 0.0), (4.4, 0.0), (1.0, 2.0)))
     M = (A + C) / 2
@@ -90,7 +100,13 @@ def two_lines():
     return P0, Q0, l, m, P, Q
 
 
-@figure("s16-pll-angle-names", size=(4.8, 1.75), panels=2)
+ALT_PLL_ANGLE_NAMES = ("Two panels, each with a horizontal line l, a line m above it, tilted slightly, and a "
+                       "transversal t crossing l at P and m at Q. At P, the angle above l on the right of t is "
+                       "shaded. At Q, (a) the angle below m on the left of t, (b) the angle above m on the right of "
+                       "t.")
+
+
+@figure("s16-pll-angle-names", size=(4.8, 1.75), panels=2, alt=ALT_PLL_ANGLE_NAMES)
 def angle_names(a, b):
     for cv, kind in ((a, "alternate"), (b, "corresponding")):
         P0, Q0, l, m, P, Q = two_lines()
@@ -112,7 +128,12 @@ def angle_names(a, b):
             cv.caption = "corresponding angles"
 
 
-@figure("s16-pll-alternate-proof", size=(3.0, 1.55))
+ALT_PLL_ALTERNATE_PROOF = ("Lines m and l meet at R at the far right; m passes through S at the top left and Q, and "
+                           "l through P, lower down. A transversal joins P and Q, and triangle PQR is shaded. "
+                           "Shaded arcs mark angle SQP, outside the triangle, and angle QPR, inside it.")
+
+
+@figure("s16-pll-alternate-proof", size=(3.0, 1.55), alt=ALT_PLL_ALTERNATE_PROOF)
 def alternate_proof(c):
     P, Q, R = np.array((0.0, 0.0)), np.array((0.5, 1.5)), np.array((4.0, 0.55))
     S = Q + 0.35 * (Q - R)
@@ -131,7 +152,12 @@ def alternate_proof(c):
     check(ang(Q, S, P) > ang(P, R, Q), "the exterior angle at Q is larger than the angle at P")
 
 
-@figure("s16-pll-perpendicular", size=(2.6, 1.9))
+ALT_PLL_PERPENDICULAR = ("A horizontal line l with A, F and B from left to right. P is above F and Q below; segment "
+                         "PQ crosses l at F at a right angle. AP and AQ have one tick each, and equal arcs mark "
+                         "angle PAB and angle QAB.")
+
+
+@figure("s16-pll-perpendicular", size=(2.6, 1.9), alt=ALT_PLL_PERPENDICULAR)
 def perpendicular(c):
     A, B = np.array((0.0, 0.0)), np.array((3.0, 0.0))
     P = np.array((1.6, 1.3))

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.7pt" height="208.41pt" viewBox="0 0 266.7 208.41">
 <!-- figure s8-pog-move from figs/S8/s8-pog-shapes.py, function move; fig:pog-move -->
-<metadata id="m3-figure">{"name": "s8-pog-move", "source": "figs/S8/s8-pog-shapes.py", "function": "move", "labels": ["fig:pog-move"], "sha256": "5cca7606838404bc33962434355373f3e3268fb9e8be975ba30e7982f71c8d68"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pog-move", "source": "figs/S8/s8-pog-shapes.py", "function": "move", "labels": ["fig:pog-move"], "sha256": "ff956160fc9cac4ca5b1abf2c041569e5c3b93b40da00c3ffea14ea6406df32b", "alt": "Một lưới ô vuông, ngang từ 0 đến 8 và lên từ 0 đến 6. Một hình tam giác màu xám có các đỉnh (1, 1), (3, 1) và (1, 4). Ba mũi tên nét đứt giống hệt nhau đi từ các đỉnh đó tới các đỉnh (5, 2), (7, 2) và (5, 5) của một hình tam giác màu tím có cùng hình dạng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

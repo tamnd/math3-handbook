@@ -1,0 +1,7 @@
+# The alt texts of the figures of figs/S16/s16-pyt-uses.py in Vietnamese.
+alt:
+  s16-pyt-converse: (a) Tam giác ABC, A ở trên bên trái, C ở dưới, B bên phải; CB là a, CA là b, AB là c; không có góc nào được đánh dấu. (b) Tam giác DEF, D ở trên, góc vuông tại F ở dưới bên trái, E bên phải; FE là a, FD là b, DE là c.
+  s16-pyt-acute-obtuse: Hai tam giác ABC, A ở trên, B bên phải; AB là c, CA là b. (a) C ở dưới bên trái; đường cao nét đứt y từ A xuống H trên CB, có kí hiệu góc vuông; dấu ngoặc đánh dấu x trên CH và a trên CB. (b) H nằm bên trái C, trên phần kéo dài của BC; AH nét đứt là y, HC nét đứt là x, góc vuông tại H; CB là a.
+  s16-pyt-special: '(a) Một hình vuông với đường chéo đi lên, tam giác phía dưới được tô màu; các cạnh là s, đường chéo s căn 2, 45 độ ở cả hai đầu đường chéo. (b) Tam giác vuông ABC được tô màu: 60 độ tại B, dưới bên trái, góc vuông tại C, 30 độ tại A, ở trên. BC là s, AB là 2s, AC là s căn 3. Ảnh đối xứng nét đứt ACD ở bên phải, CD là s.'
+  s16-pyt-distance: Hai trục x và y. P(x1, y1) ở dưới bên trái, R(x2, y1) bên phải P, Q(x2, y2) ngay trên R. Tam giác vuông PRQ có kí hiệu góc vuông tại R; PR ghi giá trị tuyệt đối của x2 trừ x1, RQ ghi giá trị tuyệt đối của y2 trừ y1.
+  s16-pyt-box: Một hình hộp vẽ phối cảnh, các cạnh khuất vẽ nét đứt. P là đỉnh dưới bên trái phía trước. Cạnh đáy phía trước là a, cạnh đáy bên phải đi về phía sau là b, cạnh đứng bên trái phía trước là c. R là đỉnh dưới bên phải phía sau, S ngay trên R. Đường chéo PR đi ngang mặt đáy; PS đi xuyên qua hình hộp.

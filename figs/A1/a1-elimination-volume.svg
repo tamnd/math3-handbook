@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.23pt" height="125.32pt" viewBox="0 0 354.23 125.32">
 <!-- figure a1-elimination-volume from figs/A1/a1-elimination-volume.py, function elimination; fig:elimination-volume -->
-<metadata id="m3-figure">{"name": "a1-elimination-volume", "source": "figs/A1/a1-elimination-volume.py", "function": "elimination", "labels": ["fig:elimination-volume"], "sha256": "ba8fe204896fc9b116a525c98877067aac78e3970ae5b3b719ac40cf5cc81f03"}</metadata>
+<metadata id="m3-figure">{"name": "a1-elimination-volume", "source": "figs/A1/a1-elimination-volume.py", "function": "elimination", "labels": ["fig:elimination-volume"], "sha256": "f45eb687fb7ddebf99199d94105cb6b2de7523f5e8b3f78d37821ca1fb22bdc2", "alt": "Each panel shows a shaded shape marked 5 on arrows r1 and r2. (a) A parallelogram. (b) r2 now points straight up; an arrow shows its tip sliding parallel to r1, the old shape dashed. (c) A rectangle, r1 flat and r2 upright; an arrow shows the tip of r1 sliding down, the old shape dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -25,7 +25,12 @@ def try_cards(c, small, tens, ones, product):
     c.label(((3 * W + 0.8) / 2, -0.45), f"= {product}", pos="center", size="Large")
 
 
-@figure("s3-bts-game", size=(FULL, 1.3), panels=2)
+ALT = ("Two panels of number cards. (a) A card 3, a times sign, then the cards 2 and 6 touching to make 26, with "
+       "equals 78 under them. (b) A card 2, a times sign, then the cards 6 and 3 touching to make 63, with equals "
+       "126 under them.")
+
+
+@figure("s3-bts-game", size=(FULL, 1.3), panels=2, alt=ALT)
 def game(a, b):
     kid(a)
     kid(b)

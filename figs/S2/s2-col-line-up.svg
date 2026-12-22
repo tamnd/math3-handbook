@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.32pt" height="127.45pt" viewBox="0 0 224.32 127.45">
 <!-- figure s2-col-line-up from figs/S2/s2-col-line-up.py, function line_up; fig:col-line-up -->
-<metadata id="m3-figure">{"name": "s2-col-line-up", "source": "figs/S2/s2-col-line-up.py", "function": "line_up", "labels": ["fig:col-line-up"], "sha256": "601dc49aaa7e8f69500c68a61c90c037d56a6804838c98299279b61d3d6c2219"}</metadata>
+<metadata id="m3-figure">{"name": "s2-col-line-up", "source": "figs/S2/s2-col-line-up.py", "function": "line_up", "labels": ["fig:col-line-up"], "sha256": "6830c138ec86dbfa76ac3110115dff1effaaa4fb3f2ce463728773733f7c6b7a", "alt": "(a) Wrong: 307 with 46 written under its 3 and 0, and 767 under the line. (b) Right: 307 with 46 written under its 0 and 7, a small carried 1 over the tens, and 353 under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

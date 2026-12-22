@@ -13,7 +13,12 @@ U, V = (3, 1), (1, 2)
 assert det2(U, V) == 5 and det2(V, U) == -5
 
 
-@figure("a1-signed-area", size=(4.5, 2.0), panels=2)
+ALT = ("Two copies of a shaded parallelogram on arrows u, the flatter, and v. (a) u is labelled u first; a curved "
+       "arrow turns from u to v; inside is 5. (b) v is labelled v first; a curved arrow turns from v to u; inside "
+       "is minus 5.")
+
+
+@figure("a1-signed-area", size=(4.5, 2.0), panels=2, alt=ALT)
 def signed_area(a, b):
     for c, first, second, names, val in ((a, U, V, (r"\mathbf{u}", r"\mathbf{v}"), 5),
                                         (b, V, U, (r"\mathbf{v}", r"\mathbf{u}"), -5)):

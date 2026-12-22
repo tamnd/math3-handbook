@@ -23,7 +23,12 @@ def twice(n):
     return n * n + n
 
 
-@figure("s8-mbx-wrap", size=(FULL, 2.0))
+ALT_MBX_WRAP = ("Left: three nested squares. The inner one is an empty box, the middle layer is marked times 3, the "
+                "outer layer +4, and = 19 is written beside them. Right: 19, an arrow minus 4 (undo + 4) to 15, "
+                "then an arrow divided by 3 (undo times 3) to a tinted 5.")
+
+
+@figure("s8-mbx-wrap", size=(FULL, 2.0), alt=ALT_MBX_WRAP)
 def wrap(c):
     kid(c)
     check("wrap", 5 * 3 + 4, 19)
@@ -41,7 +46,12 @@ def wrap(c):
                color="muted")
 
 
-@figure("s8-mbx-guess", size=(FULL, 2.3), panels=2, ratios=(1.0, 1.25), share=False)
+ALT_MBX_GUESS = ("(a) A table with columns guess and result: 5, 30, too small; 10, 110, too big; 8, 72, too small; "
+                 "9, 90, right, on a tinted row. (b) A number line from 3 to 11 with guesses numbered 1 to 4 above "
+                 "5, 10, 8 and 9, and arrows from each guess to the next; 9 is a filled dot.")
+
+
+@figure("s8-mbx-guess", size=(FULL, 2.3), panels=2, ratios=(1.0, 1.25), share=False, alt=ALT_MBX_GUESS)
 def guess(a, b):
     kid(a)
     kid(b)
@@ -89,7 +99,11 @@ def guess(a, b):
     b.caption = "each guess comes closer"
 
 
-@figure("s8-mbx-card", size=(FULL, 1.9), panels=3, ratios=(4 + 7, 6 + 9, 5 + 8))
+ALT_MBX_CARD = ("Three rectangles drawn on a grid of 1 cm squares. (a) 4 cm by 7 cm, with 4 times 7 = 28 under it. "
+                "(b) 6 cm by 9 cm, with 6 times 9 = 54. (c) 5 cm by 8 cm, shaded darker, with 5 times 8 = 40.")
+
+
+@figure("s8-mbx-card", size=(FULL, 1.9), panels=3, ratios=(4 + 7, 6 + 9, 5 + 8), alt=ALT_MBX_CARD)
 def card_area(a, b, cc):
     for cv, w in ((a, 4), (b, 6), (cc, 5)):
         kid(cv, "normalsize")
@@ -108,7 +122,12 @@ def card_area(a, b, cc):
     check("card", [w * (w + 3) for w in (4, 6, 5)], [28, 54, 40])
 
 
-@figure("s8-mbx-story", size=(FULL, 1.6))
+ALT_MBX_STORY = ("A bar of four parts under a brace marked 11 in all. The first three are equal dashed box parts, "
+                 "each labelled pen. The last, shorter part is 2, labelled notebook. On the right: 3 times box + 2 "
+                 "= 11.")
+
+
+@figure("s8-mbx-story", size=(FULL, 1.6), alt=ALT_MBX_STORY)
 def story(c):
     kid(c)
     price, note, total = 3, 2, 11
@@ -122,7 +141,12 @@ def story(c):
     c.label((end + 0.3, 0.35), r"3 \times \mdlgwhtsquare + 2 = 11", pos="right", size="Large")
 
 
-@figure("s8-mbx-game", size=(FULL, 2.2))
+ALT_MBX_GAME = ("Top row, left to right: I think of a number, a card with a question mark; I double it, times 2; I "
+                "add 5, +5; I get 31, a card 31. Bottom row, Ben undoes, from right to left: 31, an arrow minus 5 "
+                "to 26, an arrow divided by 2 to 13.")
+
+
+@figure("s8-mbx-game", size=(FULL, 2.2), alt=ALT_MBX_GAME)
 def game(c):
     kid(c)
     n, steps = 13, [("*", 2), ("+", 5)]
@@ -153,7 +177,12 @@ def game(c):
         c.label(((bx[k] + bx[k + 1]) / 2, yb + 0.05), op, pos="above", color="accent", size="normalsize", gap=1.5)
 
 
-@figure("s8-mbx-practice", size=(FULL, 2.7))
+ALT_MBX_PRACTICE = ("Three level balances, (a) to (c), each bag with a question mark. (a) Left: 2 bags and 3 cubes; "
+                    "right: 11 cubes. (b) Left: 4 bags and 2 cubes; right: 1 bag and 17 cubes. (c) Left: 3 bags and "
+                    "5 cubes; right: 2 bags and 11 cubes.")
+
+
+@figure("s8-mbx-practice", size=(FULL, 2.7), alt=ALT_MBX_PRACTICE)
 def practice(c):
     kid(c)
     # (bags left, cubes left), (bags right, cubes right), the answer

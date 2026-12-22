@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="64.55pt" viewBox="0 0 377.67 64.55">
 <!-- figure s2-head-back-line from figs/S2/s2-head-back-line.py, function back; fig:head-back-line -->
-<metadata id="m3-figure">{"name": "s2-head-back-line", "source": "figs/S2/s2-head-back-line.py", "function": "back", "labels": ["fig:head-back-line"], "sha256": "bc8e35e62b7d037d21ae671023bd516edb911ca668e1d4468312a84df1e122df"}</metadata>
+<metadata id="m3-figure">{"name": "s2-head-back-line", "source": "figs/S2/s2-head-back-line.py", "function": "back", "labels": ["fig:head-back-line"], "sha256": "065dce68483e1a8129e6d099ebdcc1dae23a818a01e41d258fc17f56ec88d065", "alt": "An empty number line with marks at 35, 40, 43 and 63. Three hops go to the left: a big hop −20 from 63 to 43, a small hop −3 from 43 to 40, and a hop −5 from 40 to 35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

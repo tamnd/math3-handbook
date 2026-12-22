@@ -21,3 +21,9 @@
 'football': 'bóng đá'
 '(a)~Kim''s class: 30 children': '(a)~lớp Kim: 30 bạn'
 '(b)~the school: 400 children': '(b)~cả trường: 400 bạn'
+alt:
+  s8-wgr-opening: '(a) Một biểu đồ cột về số bạn, thang đo từ 0 đến 12: đi bộ 12, xe buýt 6, ô tô 4, xe đạp 2. (b) Một biểu đồ hình quạt tròn của cùng số liệu: đi bộ chiếm nửa bên phải, xe buýt chiếm một phần tư phía dưới bên trái, ô tô là một hình quạt nhỏ hơn ở trên đó, và xe đạp là hình quạt nhỏ nhất ở trên cùng.'
+  s8-wgr-pie: 'Một biểu đồ hình quạt tròn có bốn hình quạt. Đi bộ: 12 là nửa bên phải, ghi 1/2. Xe buýt: 6 là một phần tư phía dưới bên trái, ghi 1/4. Ô tô: 4 là hình quạt tiếp theo, ghi 1/6. Xe đạp: 2 là hình quạt nhỏ nhất ở trên cùng, ghi 1/12.'
+  s8-wgr-draw: 'Ba hình tròn. (a) Một hình tròn trống có một đoạn thẳng từ tâm thẳng lên mép. (b) Nửa bên phải được tô màu, có một cung ở tâm ghi 180 độ; bên dưới ghi đi bộ: 12 nhân 15 độ = 180 độ. (c) Cả biểu đồ với các hình quạt 180, 90, 60 và 30 độ, đi vòng từ nửa bên phải.'
+  s8-wgr-two-pies: 'Hai biểu đồ hình quạt tròn cùng cỡ. (a) Lớp Kim: 30 bạn. Bóng đá chiếm nửa bên phải, các môn khác chiếm nửa bên trái. (b) Cả trường: 400 bạn. Bóng đá là một phần tư phía trên bên phải, các môn khác chiếm phần còn lại.'
+  s8-wgr-day: 'Một biểu đồ hình quạt tròn về một ngày, gồm năm hình quạt, mỗi hình quạt ghi số giờ. Đi vòng từ trên cùng: ngủ 9 giờ, ở trường 6 giờ, chơi 3 giờ, ăn uống 2 giờ và việc khác 4 giờ.'

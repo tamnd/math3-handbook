@@ -1,8 +1,9 @@
 """A1, Chapter 1, fig:arrow-in-space.
 
-The vector a = (1, 2, 2) in R^3 as an arrow, with the box whose edges are its three entries.
+The vector a = (1, 2, 2) in R^3 as an arrow. Dashed lines under it show the floor of its box, a rectangle with the
+sides 1 and 2, the diagonal of the floor from O, and the vertical edge 2 from the far corner of the floor to the tip.
 
-The method: the path from O along the axes has edges 1, 2, 2; the program checks that the length of a is 3.
+The method: the path from O along the floor and up has edges 1, 2, 2; the program checks that the length of a is 3.
 """
 
 import math
@@ -13,7 +14,12 @@ A = (1, 2, 2)
 assert math.sqrt(sum(x * x for x in A)) == 3
 
 
-@figure("a1-arrow-in-space", size=(3.2, 2.3), view=(48, 20))
+ALT = ("Axes x, y, z from O and a bold arrow a = (1, 2, 2). Dashed lines under it: a floor rectangle with the side "
+       "1 on the x axis and the side 2 along the y axis, its diagonal from O, and an upright edge marked 2 from its "
+       "far corner to the tip.")
+
+
+@figure("a1-arrow-in-space", size=(3.2, 2.3), view=(48, 20), alt=ALT)
 def arrow_in_space(c):
     x, y, z = A
     c.axes3((2.2, 3.0, 2.7))

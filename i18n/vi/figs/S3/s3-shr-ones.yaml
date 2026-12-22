@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-shr-ones.py in Vietnamese.
 '(a)~1 plate': '(a)~1 đĩa'
 '(b)~5 plates': '(b)~5 đĩa'
+alt:
+  s3-shr-ones: '(a) 1 đĩa: một cái đĩa lớn có 5 quả táo, 3 quả ở trên, 2 quả ở dưới. (b) 5 đĩa: 5 cái đĩa nhỏ hơn xếp thành hàng, mỗi đĩa 1 quả táo.'

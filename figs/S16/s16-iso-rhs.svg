@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.44pt" height="122.37pt" viewBox="0 0 272.44 122.37">
 <!-- figure s16-iso-rhs from figs/S16/s16-iso-figs.py, function rhs; fig:iso-rhs -->
-<metadata id="m3-figure">{"name": "s16-iso-rhs", "source": "figs/S16/s16-iso-figs.py", "function": "rhs", "labels": ["fig:iso-rhs"], "sha256": "5a836462d04dc1eb2ccfc41eb5cd55a4ec79ab2406c77e1c78d4d3579436006d"}</metadata>
+<metadata id="m3-figure">{"name": "s16-iso-rhs", "source": "figs/S16/s16-iso-figs.py", "function": "rhs", "labels": ["fig:iso-rhs"], "sha256": "70b9f42d4eefd04f903fdde1999653606886749c9a1900d9d11ac4fb039acfdf", "alt": "(a) Right triangle ABC: A at the top, the right angle at C at the bottom left, B at the bottom right; AC has two ticks, AB one. (b) Right triangle DEF the same way round: DF has two ticks, DE one. G is left of F on the line EF; dashed segments GF and GD, with one tick on GD."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

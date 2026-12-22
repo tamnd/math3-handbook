@@ -8,7 +8,12 @@ from mhb.figlib.school import kid
 from s2kit import check, columns, place_chart
 
 
-@figure("s2-break-written", size=(FULL, 1.9), panels=2, ratios=(1.3, 0.6))
+ALT = ("(a) A place value chart with the columns hundreds, tens and ones: the hundreds are empty, the tens hold 4 "
+       "rods and the ones hold 12 small cubes, 10 of them white; under it are the digits 4 and 12. (b) 52 minus 17 "
+       "in columns, with the 5 crossed out to 4, the 2 crossed out to 12, and 35 under the line.")
+
+
+@figure("s2-break-written", size=(FULL, 1.9), panels=2, ratios=(1.3, 0.6), alt=ALT)
 def written(a, b):
     kid(a)
     kid(b)

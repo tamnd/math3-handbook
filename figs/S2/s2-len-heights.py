@@ -11,7 +11,12 @@ BEN, KIM = 131, 118
 U = 0.02
 
 
-@figure("s2-len-heights", size=(HALF, 2.4))
+ALT = ("Ben, in a cap, and Kim, with a bow, stand side by side on the floor, with Ben 131 cm and Kim 118 cm written "
+       "under them. Ben is taller; dashed lines go across from the top of each head, and a brace with a question "
+       "mark on Ben's left marks the gap between them.")
+
+
+@figure("s2-len-heights", size=(HALF, 2.4), alt=ALT)
 def heights(c):
     kid(c)
     check("difference", BEN - KIM, 13)

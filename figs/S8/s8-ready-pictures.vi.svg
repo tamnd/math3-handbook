@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.27pt" height="134.95pt" viewBox="0 0 376.27 134.95">
 <!-- figure s8-ready-pictures from figs/S8/s8-ready-pictures.py, function ready; fig:s8-ready -->
-<metadata id="m3-figure">{"name": "s8-ready-pictures", "source": "figs/S8/s8-ready-pictures.py", "function": "ready", "labels": ["fig:s8-ready"], "sha256": "8b32b19fe5e2886a48021dcae5d5d41b16ced43a4ab9358b13c421e990d8bca5"}</metadata>
+<metadata id="m3-figure">{"name": "s8-ready-pictures", "source": "figs/S8/s8-ready-pictures.py", "function": "ready", "labels": ["fig:s8-ready"], "sha256": "ee9ed99392f8605fd2c14d1327eb741a9c74adbc763033776493ad7bf0871142", "alt": "Ba ô hình. (a) Một biểu đồ cột, thang đo từ 0 đến 10: chó 8, mèo 6, cá 3, chim 5. (b) Một biểu đồ đoạn thẳng, chiều cao tính bằng cm từ 0 đến 12, theo ngày từ 0 đến 8: các chấm ở ngày 0, 1 cm; ngày 2, 3 cm; ngày 4, 5 cm; ngày 6, 9 cm; ngày 8, 11 cm. (c) Một hình chữ nhật được tô màu trên giấy kẻ ô vuông, dài 6 ô và cao 4 ô."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

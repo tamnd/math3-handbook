@@ -1,7 +1,7 @@
 ---
 title: Phân thớ tiếp xúc
 source: content/G4-manifolds/02-tangent-spaces/05-tgt-tangent-bundle.md
-source_hash: "0f753c00"
+source_hash: "5ac22154"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Cho $M$ là một đa tạp trơn $n$ chiều. Khi đó $TM$ có đúng một t�
 :::
 
 ::: proof
-Ta kiểm tra các điều kiện của bổ đề bản đồ @thm:smf-chart-lemma cho các bản đồ tự nhiên của mọi bản đồ trơn của $M$.
+Ta kiểm tra các điều kiện của bổ đề bản đồ (@thm:smf-chart-lemma) cho các bản đồ tự nhiên của mọi bản đồ trơn của $M$.
 
 1. Mỗi $\tilde{\varphi}$ là đơn ánh, với ảnh mở $\varphi(U) \times \mathbb{R}^n$ trong $\mathbb{R}^{2n}$.
 2. Với hai bản đồ, $\tilde{\varphi}\big( \pi^{-1}(U) \cap \pi^{-1}(V) \big) = \varphi(U \cap V) \times \mathbb{R}^n$, là một tập mở.

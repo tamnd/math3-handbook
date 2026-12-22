@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.11pt" height="137.15pt" viewBox="0 0 370.11 137.15">
 <!-- figure a1-product-rule from figs/A1/a1-product-rule.py, function product; fig:product-rule -->
-<metadata id="m3-figure">{"name": "a1-product-rule", "source": "figs/A1/a1-product-rule.py", "function": "product", "labels": ["fig:product-rule"], "sha256": "2597229cdf109a7cd04de458b3a2d3d0d533ab5209bfcf88e5e89587674daadd"}</metadata>
+<metadata id="m3-figure">{"name": "a1-product-rule", "source": "figs/A1/a1-product-rule.py", "function": "product", "labels": ["fig:product-rule"], "sha256": "4ed7edcd3eb5abdffe6c1455fc5a733a0e61c45be6aba7f73ad631e0f8cdede9", "alt": "Three grids from the origin. (a) The shaded unit square, marked 1. (b) A parallelogram leaning right, base 1 and height 2, marked 2. (c) A larger slanted parallelogram, marked 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

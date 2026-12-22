@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="50.32pt" viewBox="0 0 302.16 50.32">
 <!-- figure s2-len-add from figs/S2/s2-len-add.py, function add; fig:len-add -->
-<metadata id="m3-figure">{"name": "s2-len-add", "source": "figs/S2/s2-len-add.py", "function": "add", "labels": ["fig:len-add"], "sha256": "93346c2d1bf63485ad3c45b00c348b179fbfbac493270cf5542752cb1b4de84a"}</metadata>
+<metadata id="m3-figure">{"name": "s2-len-add", "source": "figs/S2/s2-len-add.py", "function": "add", "labels": ["fig:len-add"], "sha256": "105f91866a004eafafbaa0d15b2c80f660d10bf48a21ddc673e12bc693899443", "alt": "Một đoạn thẳng chia thành hai phần: phần tô màu 245 cm bên trái và phần ngắn hơn 130 cm bên phải. Dấu ngoặc ở trên cả đoạn ghi ? cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

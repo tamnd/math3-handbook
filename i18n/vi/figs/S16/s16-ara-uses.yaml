@@ -3,3 +3,7 @@
 '(b)~a common angle': '(b)~một góc chung'
 '(a)~a convex hexagon': '(a)~một lục giác lồi'
 '(b)~a polygon with dents': '(b)~một đa giác có chỗ lõm'
+alt:
+  s16-ara-median: '(a) ABC; M trên BC, mỗi nửa một vạch; AM chia tam giác thành hai phần tô màu. (b) ABC, D trên AB, E trên AC, ADE tô màu, EB nét đứt. (c) Tam giác đều ABC; các đường vuông góc x, y, z từ P đến BC, CA, AB. Nhãn: x cộng y cộng z bằng h.'
+  s16-ara-polygon: (a) Một lục giác lồi A1 đến A6, A1 ở dưới bên trái; các đường chéo A1A3, A1A4 và A1A5 cắt nó thành 4 tam giác tô màu. (b) Một đa giác 7 đỉnh, phía trên có hai chỗ lõm nằm giữa ba đỉnh nhọn; bốn đường chéo cắt nó thành 5 tam giác tô màu.
+  s16-ara-coordinates: Một hình vuông trên lưới ô đơn vị chứa một ngũ giác có các đỉnh ghi (1, 0) và (5, 1) ở dưới, (6, 4) bên phải, (3, 6) ở trên và (0, 3) bên trái. Các đoạn kẻ từ (5, 1) cắt ra một hình vuông nhỏ ở góc.

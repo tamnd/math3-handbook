@@ -3,3 +3,5 @@ billions of operations per second: tỉ phép tính mỗi giây
 by rows: theo hàng
 tiled, $t = 64$: theo ô, $t = 64$
 by entries: theo phần tử
+alt:
+  a1-blocked-speed: 'Ba đường theo n = 128, 256, 512 và 1024, trên thang từ 0 đến 1. Theo ô, t = 64: từ 0.86 giảm xuống 0.56. Theo hàng: từ 0.85 xuống 0.5. Theo phần tử, nét đứt và thấp nhất: 0.64, 0.31, 0.26 và 0.11.'

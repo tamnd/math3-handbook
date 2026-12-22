@@ -17,7 +17,11 @@ from s8kit_chc import FILL, bag, check, spinner, sums
 ROLLS = [9, 11, 10, 8, 12, 10]
 
 
-@figure("s8-chc-tally", size=(3.6, 2.0))
+ALT_CHC_TALLY = ("A bar graph. Across: the number on the die, 1 to 6. Up: times, from 0 to 14. The bars are 9, 11, "
+                 "10, 8, 12 and 10 high, with the number written in each bar. A red dashed line runs across at 10.")
+
+
+@figure("s8-chc-tally", size=(3.6, 2.0), alt=ALT_CHC_TALLY)
 def tally_graph(c):
     kid(c, "normalsize")
     check("rolls", sum(ROLLS), 60)
@@ -42,7 +46,12 @@ def tally_graph(c):
     c.text((-0.3, top * uy + 0.25), "times", pos="above", size="footnotesize")
 
 
-@figure("s8-chc-table", size=(2.9, 2.9))
+ALT_CHC_TABLE = ("An addition table: the first die, 1 to 6, down the left, and the second die, 1 to 6, across the "
+                 "top. Each cell holds the sum, from 2 at the top left to 12 at the bottom right. The six cells "
+                 "with 7 lie on a slant from the top right to the bottom left and are filled blue.")
+
+
+@figure("s8-chc-table", size=(2.9, 2.9), alt=ALT_CHC_TABLE)
 def table(c):
     kid(c, "normalsize")
     count = sums(c, u=0.42, marked=(7,), size="footnotesize")
@@ -57,7 +66,12 @@ def table(c):
 STEPS = {2: 0, 3: 1, 4: 1, 5: 2, 6: 3, 7: 4, 8: 3, 9: 2, 10: 1, 11: 1, 12: 0}
 
 
-@figure("s8-chc-race", size=(4.0, 2.9))
+ALT_CHC_RACE = ("A race grid with 11 rows for the sums 2 to 12, 5 columns, and a red finish line on the right. A "
+                "counter marks each horse: 3, 4, 10 and 11 in column 1, 5 and 9 in column 2, 6 and 8 in column 3, "
+                "and 7 in column 4. Rows 2 and 12 have no counter.")
+
+
+@figure("s8-chc-race", size=(4.0, 2.9), alt=ALT_CHC_RACE)
 def race(c):
     kid(c, "normalsize")
     u, n = 0.27, 5
@@ -78,7 +92,12 @@ def race(c):
     check("leader", max(STEPS, key=STEPS.get), 7)
 
 
-@figure("s8-chc-practice", size=(FULL, 1.9), panels=2)
+ALT_CHC_PRACTICE = ("(a) A spinner of 8 equal slices, with an arrow pointing into the green slice. Going round from "
+                    "the top: blue, red, blue, orange, blue, red, blue, green. (b) A bag with two rows of counters: "
+                    "on top 4 red and 2 blue, below 4 blue and 2 green.")
+
+
+@figure("s8-chc-practice", size=(FULL, 1.9), panels=2, alt=ALT_CHC_PRACTICE)
 def practice(a, b):
     cols = ["blue", "red", "blue", "orange", "blue", "red", "blue", "green"]
     check("blue", cols.count("blue"), 4)

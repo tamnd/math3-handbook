@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="98.97pt" height="118.17pt" viewBox="0 0 98.97 118.17">
 <!-- figure s16-smr-bisector from figs/S16/s16-smr-similar.py, function bisector; fig:smr-bisector -->
-<metadata id="m3-figure">{"name": "s16-smr-bisector", "source": "figs/S16/s16-smr-similar.py", "function": "bisector", "labels": ["fig:smr-bisector"], "sha256": "67dc2a586150a899229d37476cd7a1eb0273f92cf04790b9c531d1049a6c3f32"}</metadata>
+<metadata id="m3-figure">{"name": "s16-smr-bisector", "source": "figs/S16/s16-smr-similar.py", "function": "bisector", "labels": ["fig:smr-bisector"], "sha256": "618cb93e637a478c309ffc948a9985871ddd812c60b489380e4029dbffe9c61a", "alt": "Triangle ABC, A at the top, B bottom left, C bottom right. AD goes to D on BC, with equal arcs at A on both sides of it. BA is extended by a dashed segment past A to E; AE and AC have two ticks each. A dashed segment CE."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

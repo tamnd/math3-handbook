@@ -8,3 +8,5 @@
 'cm': 'cm'
 '(b)~height of a plant': '(b)~chiều cao của một cái cây'
 '(c)~a rectangle': '(c)~một hình chữ nhật'
+alt:
+  s8-ready-pictures: 'Ba ô hình. (a) Một biểu đồ cột, thang đo từ 0 đến 10: chó 8, mèo 6, cá 3, chim 5. (b) Một biểu đồ đoạn thẳng, chiều cao tính bằng cm từ 0 đến 12, theo ngày từ 0 đến 8: các chấm ở ngày 0, 1 cm; ngày 2, 3 cm; ngày 4, 5 cm; ngày 6, 9 cm; ngày 8, 11 cm. (c) Một hình chữ nhật được tô màu trên giấy kẻ ô vuông, dài 6 ô và cao 4 ô.'

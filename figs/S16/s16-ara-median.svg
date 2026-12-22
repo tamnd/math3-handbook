@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.31pt" height="104.85pt" viewBox="0 0 361.31 104.85">
 <!-- figure s16-ara-median from figs/S16/s16-ara-uses.py, function median; fig:ara-median -->
-<metadata id="m3-figure">{"name": "s16-ara-median", "source": "figs/S16/s16-ara-uses.py", "function": "median", "labels": ["fig:ara-median"], "sha256": "849e989810b8c5090c1452fe5bed843312ad4c4a741c1043403aa359f5aad3b7"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-median", "source": "figs/S16/s16-ara-uses.py", "function": "median", "labels": ["fig:ara-median"], "sha256": "2a8e1b784a978dd700782470df695b98c4717522ec576e374ca155f202875412", "alt": "(a) ABC; M on BC, one tick on each half; AM splits it into two shaded parts. (b) ABC, D on AB, E on AC, ADE shaded, EB dashed. (c) Equilateral ABC; perpendiculars x, y, z from P to BC, CA, AB. Label: x plus y plus z equals h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -84,7 +84,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 128 0.02 L 240 0.02 L 240 83 L 128 83 Z M 128 0.02 "/>
+<path clip-rule="nonzero" d="M 129 0.02 L 240 0.02 L 240 83 L 129 83 Z M 129 0.02 "/>
 </clipPath>
 <clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 268 0.02 L 360.62 0.02 L 360.62 86 L 268 86 Z M 268 0.02 "/>

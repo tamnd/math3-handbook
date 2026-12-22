@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="104.83pt" viewBox="0 0 377.62 104.83">
 <!-- figure s3-arr-game from figs/S3/s3-arr-game.py, function game; fig:arr-game -->
-<metadata id="m3-figure">{"name": "s3-arr-game", "source": "figs/S3/s3-arr-game.py", "function": "game", "labels": ["fig:arr-game"], "sha256": "3c505b1ef84347cb492c28a333ca1febcccedf86b496c0ea499305a84a6610e7"}</metadata>
+<metadata id="m3-figure">{"name": "s3-arr-game", "source": "figs/S3/s3-arr-game.py", "function": "game", "labels": ["fig:arr-game"], "sha256": "cb55f0eb5047e60f7ec4e980d274af11efe11e51b87b107c02eac61ddefae9a8", "alt": "Hai phần, mỗi phần có hai con xúc xắc xếp chồng lên nhau ở bên trái một lưới 4 hàng, mỗi hàng 6 ô vuông. (a) Xúc xắc của Lan ra 3 và 4; 3 hàng, mỗi hàng 4 ô được tô màu ở góc trên bên trái. (b) Xúc xắc của Ben ra 2 và 5; 2 hàng, mỗi hàng 5 ô được tô màu ở góc trên bên trái."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

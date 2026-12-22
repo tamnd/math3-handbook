@@ -15,7 +15,12 @@ by_columns = tuple(X[0] * A[i][0] + X[1] * A[i][1] for i in range(2))
 assert by_rows == by_columns == (5, 5)
 
 
-@figure("a1-columns-image", size=(FULL, 2.5), panels=2, ratios=(1, 1.6))
+ALT = ("(a) Square grid: arrows e1, e2 and x from the origin 0, x reaching (1, 2), a dashed line from the tip of e1 "
+       "up to it. (b) Slanted grid: arrows a1, a2 and a long arrow to Ax = (5, 5), a dashed line from the tip of a1 "
+       "parallel to a2.")
+
+
+@figure("a1-columns-image", size=(FULL, 2.5), panels=2, ratios=(1, 1.6), alt=ALT)
 def columns_image(a, b):
     a.view(-0.6, 2.6, -0.6, 3.4)
     combination(a, (1, 0), (0, 1), *X, grid=(-1, 3, -1, 4), labels=(r"\mathbf{e}_1", r"\mathbf{e}_2"),

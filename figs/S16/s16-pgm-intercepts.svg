@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.2pt" height="134.2pt" viewBox="0 0 179.2 134.2">
 <!-- figure s16-pgm-intercepts from figs/S16/s16-pgm-midpoints.py, function intercepts; fig:pgm-intercepts -->
-<metadata id="m3-figure">{"name": "s16-pgm-intercepts", "source": "figs/S16/s16-pgm-midpoints.py", "function": "intercepts", "labels": ["fig:pgm-intercepts"], "sha256": "e6ccf49178b36e8bf3941ca7b418fa76d07f27cf2ef0e0dacd8e462f38ea54ce"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pgm-intercepts", "source": "figs/S16/s16-pgm-midpoints.py", "function": "intercepts", "labels": ["fig:pgm-intercepts"], "sha256": "f6b2d86853263f140c62f2364ac3b09321db23e447f15bbac94d8f406079f4ac", "alt": "Three parallel lines l1, l2, l3, one above the other. Line t at the left crosses them at A1, A2, A3, one tick on each piece. Line s at the right crosses them at B1, B2, B3, two ticks on each piece. Segment A1B3 crosses l2 at X."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

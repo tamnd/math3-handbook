@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165pt" height="96.71pt" viewBox="0 0 165 96.71">
 <!-- figure s16-pll-zigzag from figs/S16/s16-pll-sum.py, function zigzag; fig:pll-zigzag -->
-<metadata id="m3-figure">{"name": "s16-pll-zigzag", "source": "figs/S16/s16-pll-sum.py", "function": "zigzag", "labels": ["fig:pll-zigzag"], "sha256": "944a0733e06e4ba725523c44d53448be3a98664cfee2a70025aa7bb631aab441"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pll-zigzag", "source": "figs/S16/s16-pll-sum.py", "function": "zigzag", "labels": ["fig:pll-zigzag"], "sha256": "f04d6ae04dd4ce0e5e7ed456740ed87a3c4e55a320fa9dea06344e0e291725c5", "alt": "Two horizontal parallel lines, U on the top one, V on the bottom one. Segments go from U down to X, between the lines on the right, and from X down to V. Angle a is marked at U and angle b at V, each against its line; the angle at X is marked x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

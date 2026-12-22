@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.39pt" height="151.44pt" viewBox="0 0 164.39 151.44">
 <!-- figure s16-iso-perp-bisector from figs/S16/s16-iso-figs.py, function perp_bisector; fig:iso-perp-bisector -->
-<metadata id="m3-figure">{"name": "s16-iso-perp-bisector", "source": "figs/S16/s16-iso-figs.py", "function": "perp_bisector", "labels": ["fig:iso-perp-bisector"], "sha256": "5a836462d04dc1eb2ccfc41eb5cd55a4ec79ab2406c77e1c78d4d3579436006d"}</metadata>
+<metadata id="m3-figure">{"name": "s16-iso-perp-bisector", "source": "figs/S16/s16-iso-figs.py", "function": "perp_bisector", "labels": ["fig:iso-perp-bisector"], "sha256": "70b9f42d4eefd04f903fdde1999653606886749c9a1900d9d11ac4fb039acfdf", "alt": "Một đoạn thẳng nằm ngang AB với M ở chính giữa; AM và MB mỗi đoạn có một gạch. Một đường thẳng đứng m đi qua M, có kí hiệu góc vuông. P nằm trên m, phía trên M. PA và PB mỗi đoạn có hai gạch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

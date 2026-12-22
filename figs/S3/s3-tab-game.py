@@ -11,7 +11,12 @@ CARD = ((4, 15, 30), (18, 45, 70), (12, 25, 100))
 U = 0.8
 
 
-@figure("s3-tab-game", size=(FULL, 1.9), panels=2, ratios=(1, 1.1))
+ALT = ("(a) the roll: a die with 3 dots, with steps under it, and a die with 5 dots, with table of 10 under it; "
+       "below them, 3 times 10 equals 30. (b) Lan's card: 3 rows of 3 numbers, 4, 15, 30; 18, 45, 70; 12, 25, 100; "
+       "the 30 is crossed out.")
+
+
+@figure("s3-tab-game", size=(FULL, 1.9), panels=2, ratios=(1, 1.1), alt=ALT)
 def game(a, b):
     kid(a)
     kid(b)

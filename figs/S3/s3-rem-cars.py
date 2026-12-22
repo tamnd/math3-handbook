@@ -25,7 +25,11 @@ def car(c, x, kids):
     return kids
 
 
-@figure("s3-rem-cars", size=(FULL, 0.9))
+ALT = ("4 cars in a row, each with 4 windows. In the first 3 cars a child's head shows in every window. In the "
+       "fourth car the first 2 windows have a head and the last 2 are empty.")
+
+
+@figure("s3-rem-cars", size=(FULL, 0.9), alt=ALT)
 def cars(c):
     kid(c)
     loads = [SEATS] * (CHILDREN // SEATS) + [CHILDREN % SEATS]

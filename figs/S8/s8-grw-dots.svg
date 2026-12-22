@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.91pt" height="113.63pt" viewBox="0 0 376.91 113.63">
 <!-- figure s8-grw-dots from figs/S8/s8-grw-dotpats.py, function dots; fig:grw-dots -->
-<metadata id="m3-figure">{"name": "s8-grw-dots", "source": "figs/S8/s8-grw-dotpats.py", "function": "dots", "labels": ["fig:grw-dots"], "sha256": "03861d813700c575ce78f7bd10ed7450218b53f77782c5020fb2042c090658a2"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-dots", "source": "figs/S8/s8-grw-dotpats.py", "function": "dots", "labels": ["fig:grw-dots"], "sha256": "7c9ec2028afc9df141318b7584f4345b2b236bfb5bdbacb6e757874cb0b287bf", "alt": "Four L shapes of dots, labelled step 1 to step 4. Each has a purple corner dot at the bottom left, a black arm going up and a black arm going right. The arms are 1, 2, 3 and 4 dots long, so the steps have 3, 5, 7 and 9 dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

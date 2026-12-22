@@ -88,7 +88,7 @@ If $P \to_\beta P'$, then $P[x := N] \to_\beta P'[x := N]$ for every term $N$ an
 :::
 
 ::: proof
-By induction on the definition of $\to_\beta$. For a step at the root, $P = (\lambda y.Q) R$ and $P' = Q[y := R]$, with $y$ renamed so that $y \ne x$ and $y \notin \operatorname{FV}(N)$. Then $P[x := N] = (\lambda y.Q[x := N])(R[x := N])$, which steps to $Q[x := N][y := R[x := N]]$, and this is $Q[y := R][x := N] = P'[x := N]$ by the substitution lemma @thm:ulc-substitution-lemma. A step inside a part of $P$ becomes a step inside the same part of $P[x := N]$, by the induction hypothesis.
+By induction on the definition of $\to_\beta$. For a step at the root, $P = (\lambda y.Q) R$ and $P' = Q[y := R]$, with $y$ renamed so that $y \ne x$ and $y \notin \operatorname{FV}(N)$. Then $P[x := N] = (\lambda y.Q[x := N])(R[x := N])$, which steps to $Q[x := N][y := R[x := N]]$, and this is $Q[y := R][x := N] = P'[x := N]$ by the substitution lemma (@thm:ulc-substitution-lemma). A step inside a part of $P$ becomes a step inside the same part of $P[x := N]$, by the induction hypothesis.
 :::
 
 ::: lean lem:stlc-subst-step

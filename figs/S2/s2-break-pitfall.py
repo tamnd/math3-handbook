@@ -8,7 +8,11 @@ from mhb.figlib.school import kid
 from s2kit import check, columns
 
 
-@figure("s2-break-pitfall", size=(WIDE, 1.6), panels=2)
+ALT = ("(a) Ben's answer: 52 minus 17 in columns, with 45 under the line. (b) Add back: 45 plus 17 in columns, with "
+       "a small carried 1 over the tens and 62 under the line.")
+
+
+@figure("s2-break-pitfall", size=(WIDE, 1.6), panels=2, alt=ALT)
 def pitfall(a, b):
     kid(a)
     kid(b)

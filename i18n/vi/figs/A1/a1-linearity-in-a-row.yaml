@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-linearity-in-a-row.py in Vietnamese.
 (a)~areas $3$ and $4.5$: (a)~diện tích $3$ và $4.5$
 (b)~area $3 + 4.5 = 7.5$: (b)~diện tích $3 + 4.5 = 7.5$
+alt:
+  a1-linearity-in-a-row: (a) Mũi tên u trên đường đáy, v từ gốc của u, w từ ngọn của v. Hình bình hành xám dựng trên u, v ghi 3; hình tô màu dựng trên u, w ở phía trên ghi 4.5. Thước bên cạnh chỉ các chiều cao 1 và 1.5. (b) Một hình bình hành dựng trên u và v + w, ghi 7.5, cùng thước ấy.

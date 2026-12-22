@@ -2,3 +2,5 @@
 'price': 'giá'
 'paid': 'đã trả'
 'change: 27': 'tiền thừa: 27'
+alt:
+  s2-money-game: 'Ba nhóm từ trái sang phải: giá, một nhãn ghi 23; đã trả, một tờ tiền 50; và tiền thừa: 27, gồm một tờ tiền 20 và các đồng xu 5 và 2.'

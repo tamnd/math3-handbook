@@ -6,3 +6,6 @@
 '(e)~16 regions': '(e)~16 miền'
 '(a)~31 regions': '(a)~31 miền'
 '(b)~30 regions': '(b)~30 miền'
+alt:
+  s16-prf-opening: 'Năm đường tròn xếp thành một hàng, trên đó lần lượt có 1, 2, 3, 4 và 5 chấm, các đường thẳng nối mọi cặp chấm. Dòng chữ bên dưới: (a) 1 miền, (b) 2 miền, (c) 4 miền, (d) 8 miền, (e) 16 miền. Ở (e) các đường tạo thành một ngôi sao trong một ngũ giác.'
+  s16-prf-six-points: 'Hai đường tròn, mỗi đường có 6 chấm được nối từng cặp bằng các đường thẳng. (a) 31 miền: các chấm cách nhau không đều. (b) 30 miền: các chấm cách đều nhau, và ba đường dài nhất đi qua một chấm màu ở tâm.'

@@ -11,7 +11,11 @@ from s2len import pencil
 A, B = 3, 8
 
 
-@figure("s2-len-not-zero", size=(WIDE, 1.7))
+ALT = ("A ruler from 0 to 10 with a short pencil on it; the pencil's end is at the 3 and its tip at the 8. Above "
+       "the pencil, 5 small hops numbered 1 to 5 go from one centimetre to the next, from 3 to 8.")
+
+
+@figure("s2-len-not-zero", size=(WIDE, 1.7), alt=ALT)
 def not_zero(c):
     kid(c)
     X = ruler(c, 10, h=1.1, size="normalsize")

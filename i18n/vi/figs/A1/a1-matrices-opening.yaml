@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-matrices-opening.py in Vietnamese.
 (a)~before: (a)~trước
 (b)~after $(x, y) \mapsto (2x - y,\, x + y)$: (b)~sau $(x, y) \mapsto (2x - y,\, x + y)$
+alt:
+  a1-matrices-opening: (a) Lưới ô vuông và hình vuông đơn vị tô màu dựng trên các mũi tên e1 và e2. (b) Lưới xiên và hình bình hành tô màu dựng trên các mũi tên A e1, chếch lên bên phải, và A e2, chếch lên bên trái.

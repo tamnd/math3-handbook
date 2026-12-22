@@ -16,7 +16,12 @@ def rule(n):
     return 3 * n + 1
 
 
-@figure("s8-front-three", size=(FULL, 2.3), panels=3, ratios=(1.15, 1.1, 1.0), share=False)
+ALT = ("(a) The pattern: step 1, step 2 and step 3, rows of 1, 2 and 3 squares of matchsticks. (b) The table: step "
+       "1, 2, 3, 4 above sticks 4, 7, 10, 13. (c) The points: a grid 0 to 5 across and 0 to 16 up, with dots at 4, "
+       "7, 10 and 13 above 1 to 4.")
+
+
+@figure("s8-front-three", size=(FULL, 2.3), panels=3, ratios=(1.15, 1.1, 1.0), share=False, alt=ALT)
 def front_three(pat, tab, grid):
     kid(pat)
     for k, n in enumerate([1, 2, 3]):

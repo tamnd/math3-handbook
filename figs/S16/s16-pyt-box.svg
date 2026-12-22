@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.37pt" height="117.5pt" viewBox="0 0 184.37 117.5">
 <!-- figure s16-pyt-box from figs/S16/s16-pyt-uses.py, function box; fig:pyt-box -->
-<metadata id="m3-figure">{"name": "s16-pyt-box", "source": "figs/S16/s16-pyt-uses.py", "function": "box", "labels": ["fig:pyt-box"], "sha256": "3049557248572b21c631d8a92ae3b4d8d4c1ba30507de83d2e806263105aa355"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pyt-box", "source": "figs/S16/s16-pyt-uses.py", "function": "box", "labels": ["fig:pyt-box"], "sha256": "c3e314c27c9e46687e2b8f115e9d02453470348368b2977621244ff797ade7c5", "alt": "A box in perspective, hidden edges dashed. P is the front bottom left corner. The front bottom edge is a, the right bottom edge going back b, the front left upright c. R is the back bottom right corner, S just above it. Diagonal PR crosses the floor; PS goes through the box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

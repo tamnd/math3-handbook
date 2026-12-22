@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.23pt" height="108.52pt" viewBox="0 0 364.23 108.52">
 <!-- figure s16-cir-power from figs/S16/s16-cir-figs.py, function power; fig:cir-power -->
-<metadata id="m3-figure">{"name": "s16-cir-power", "source": "figs/S16/s16-cir-figs.py", "function": "power", "labels": ["fig:cir-power"], "sha256": "cda10c46342c2fd641db6dade8e534d85f8aa735dbe76e4c21f063958d5f7410"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cir-power", "source": "figs/S16/s16-cir-figs.py", "function": "power", "labels": ["fig:cir-power"], "sha256": "daa010fb641088867b0abba7d405004cc6e8e43eb875195849efc1960ae77b29", "alt": "(a) Hai dây AB và CD cắt nhau tại P; nét đứt AC, DB; cung tại A và D. (b) Các đường thẳng từ P nằm ngoài cắt đường tròn tại C, D và A, B; nét đứt AD và CB cắt nhau. (c) PT tiếp xúc tại T; một đường từ P cắt tại A, B; nét đứt TA, TB."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

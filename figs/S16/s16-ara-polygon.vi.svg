@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.54pt" height="110.31pt" viewBox="0 0 282.54 110.31">
 <!-- figure s16-ara-polygon from figs/S16/s16-ara-uses.py, function polygon; fig:ara-polygon -->
-<metadata id="m3-figure">{"name": "s16-ara-polygon", "source": "figs/S16/s16-ara-uses.py", "function": "polygon", "labels": ["fig:ara-polygon"], "sha256": "849e989810b8c5090c1452fe5bed843312ad4c4a741c1043403aa359f5aad3b7"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-polygon", "source": "figs/S16/s16-ara-uses.py", "function": "polygon", "labels": ["fig:ara-polygon"], "sha256": "2a8e1b784a978dd700782470df695b98c4717522ec576e374ca155f202875412", "alt": "(a) Một lục giác lồi A1 đến A6, A1 ở dưới bên trái; các đường chéo A1A3, A1A4 và A1A5 cắt nó thành 4 tam giác tô màu. (b) Một đa giác 7 đỉnh, phía trên có hai chỗ lõm nằm giữa ba đỉnh nhọn; bốn đường chéo cắt nó thành 5 tam giác tô màu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.52pt" height="166.44pt" viewBox="0 0 271.52 166.44">
 <!-- figure s8-nxt-calendar from figs/S8/s8-nxt-grids.py, function month; fig:nxt-calendar -->
-<metadata id="m3-figure">{"name": "s8-nxt-calendar", "source": "figs/S8/s8-nxt-grids.py", "function": "month", "labels": ["fig:nxt-calendar"], "sha256": "e4cbd5ed1c75fe6e195162ef13fb1ecf7737d8692bbfb792d8b74c8013b6880e"}</metadata>
+<metadata id="m3-figure">{"name": "s8-nxt-calendar", "source": "figs/S8/s8-nxt-grids.py", "function": "month", "labels": ["fig:nxt-calendar"], "sha256": "7f291eff66a244689eb3acc195011bd4092e24dd7e47cc301452cce8c9857359", "alt": "Một tờ lịch có các cột từ T2 đến CN. Ngày 1 là thứ Tư. Các hàng là 1 đến 5, 6 đến 12, 13 đến 19, 20 đến 26, và 27 đến 31, kết thúc vào thứ Sáu. Một khung bao quanh 4 ngày 9, 10, 16 và 17, nằm dưới cột thứ Năm và thứ Sáu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

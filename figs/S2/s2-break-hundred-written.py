@@ -8,7 +8,11 @@ from mhb.figlib.school import kid
 from s2kit import check, columns
 
 
-@figure("s2-break-hundred-written", size=(HALF, 1.6))
+ALT = ("325 minus 172 written in columns, with the answer 153. The 3 in the hundreds is crossed out with a small 2 "
+       "above it, and the 2 in the tens is crossed out with a small 12 above it.")
+
+
+@figure("s2-break-hundred-written", size=(HALF, 1.6), alt=ALT)
 def written(c):
     kid(c)
     check("ones", 5 - 2, 3)

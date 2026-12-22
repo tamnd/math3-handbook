@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="46.25pt" viewBox="0 0 302.16 46.25">
 <!-- figure s3-tab-opening from figs/S3/s3-tab-opening.py, function opening; fig:tab-opening -->
-<metadata id="m3-figure">{"name": "s3-tab-opening", "source": "figs/S3/s3-tab-opening.py", "function": "opening", "labels": ["fig:tab-opening"], "sha256": "79c8f63b5684b99af7f7874cf7ab8919458941cb89a615dda052f019a096ec8e"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-opening", "source": "figs/S3/s3-tab-opening.py", "function": "opening", "labels": ["fig:tab-opening"], "sha256": "13bdbdfe74b812e40fdae2b86a4f347ae23fd37888e6a7f15aa236e982bffb59", "alt": "6 pairs of shoes in a row, seen from above. In each pair the two shoes stand close together, and each shoe has two lace lines."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2 0 L 33 0 L 33 45.51 L 2 45.51 Z M 2 0 "/>

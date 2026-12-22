@@ -21,7 +21,12 @@ def dist(p, q):
     return math.hypot(p[0] - q[0], p[1] - q[1])
 
 
-@figure("s16-mile-figures", size=(3.2, 1.45), panels=2)
+ALT = ("(a) question 2: a kite shape, A at the left, B at the top, C at the right, D at the bottom; one tick on AB "
+       "and AD, two on CB and CD; dashed diagonal AC. (b) question 12: a trapezoid, long side AB at the bottom, "
+       "short side DC at the top, diagonals crossing at O.")
+
+
+@figure("s16-mile-figures", size=(3.2, 1.45), panels=2, alt=ALT)
 def figures(a, b):
     P = {"A": (0.0, 0.0), "B": (1.0, 1.0), "C": (3.0, 0.0), "D": (1.0, -1.0)}
     check("AB = AD", abs(dist(P["A"], P["B"]) - dist(P["A"], P["D"])) < 1e-9)

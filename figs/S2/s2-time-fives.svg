@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="167.17pt" height="164.73pt" viewBox="0 0 167.17 164.73">
 <!-- figure s2-time-fives from figs/S2/s2-time-fives.py, function five_minutes; fig:time-fives -->
-<metadata id="m3-figure">{"name": "s2-time-fives", "source": "figs/S2/s2-time-fives.py", "function": "five_minutes", "labels": ["fig:time-fives"], "sha256": "d25f590a38a50686b1737293a411e5aad1a01cbbbe9ab88af228c63da0f04ef5"}</metadata>
+<metadata id="m3-figure">{"name": "s2-time-fives", "source": "figs/S2/s2-time-fives.py", "function": "five_minutes", "labels": ["fig:time-fives"], "sha256": "d3c441b242cc4c4847367d83462127a90a79018675449cafa06c7ec56fe6f9ce", "alt": "A big clock face with the numbers 1 to 12, and outside it the minutes 0 at the 12, then 5, 10, 15 and so on up to 55 at the 11. The long hand points to the 4, next to 20 outside, and the short hand is just past the 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

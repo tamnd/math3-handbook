@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.49pt" height="101.25pt" viewBox="0 0 303.49 101.25">
 <!-- figure s16-ara-triangle from figs/S16/s16-ara-basics.py, function triangle; fig:ara-triangle -->
-<metadata id="m3-figure">{"name": "s16-ara-triangle", "source": "figs/S16/s16-ara-basics.py", "function": "triangle", "labels": ["fig:ara-triangle"], "sha256": "3493543f680edb07c65bef3eefc33058f883fb65090914c6f4cb4982cdc487cf"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-triangle", "source": "figs/S16/s16-ara-basics.py", "function": "triangle", "labels": ["fig:ara-triangle"], "sha256": "02b9227f5cbe555417e830e48a9b99dabfda2b5e5b31c6e2ea76bba63b89e1dd", "alt": "(a) Shaded ABC, C above A, dashed CD and BD; diagonals AD and BC cross at M, one tick on each half of AD, two on each half of BC. (b) Shaded ABC, AB marked b; dashed height CH, marked h, perpendicular to AB extended."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

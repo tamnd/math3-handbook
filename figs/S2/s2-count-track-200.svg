@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="33.17pt" viewBox="0 0 377.47 33.17">
 <!-- figure s2-count-track-200 from figs/S2/s2-count-track-200.py, function track; fig:count-track-200 -->
-<metadata id="m3-figure">{"name": "s2-count-track-200", "source": "figs/S2/s2-count-track-200.py", "function": "track", "labels": ["fig:count-track-200"], "sha256": "febe0314b40801b6e6b4c8bdb528c4375aacebb3b76ea3f162d965e8af1d5004"}</metadata>
+<metadata id="m3-figure">{"name": "s2-count-track-200", "source": "figs/S2/s2-count-track-200.py", "function": "track", "labels": ["fig:count-track-200"], "sha256": "d5f0297b35c754343391c7e3f08e3a1d754562acf5158bfda87a854f8fbe8c3d", "alt": "A number track of 13 squares in a row, from 194 to 206. The square of 200 is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

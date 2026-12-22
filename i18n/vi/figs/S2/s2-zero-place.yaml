@@ -2,3 +2,5 @@
 'hundreds': 'trăm'
 'tens': 'chục'
 'ones': 'đơn vị'
+alt:
+  s2-zero-place: 'Ba bảng giá trị theo hàng có các cột trăm, chục và đơn vị. (a) 305: 3 tấm, cột chục để trống và 5 khối nhỏ, dưới các cột ghi 3, 0 và 5. (b) 350: 3 tấm, 5 thanh và cột đơn vị để trống, bên dưới ghi 3, 5 và 0. (c) 35: cột trăm để trống, 3 thanh và 5 khối nhỏ, bên dưới chỉ ghi 3 và 5.'

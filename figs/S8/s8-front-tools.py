@@ -11,7 +11,11 @@ from mhb.figlib.school import coin, counter, die, kid
 from s8kit_front import FILL, LIGHT, check, matchstick
 
 
-@figure("s8-front-tools", size=(FULL, 1.55))
+ALT = ("From left to right: 4 square tiles, 4 round counters, 3 matchsticks, a sheet of square paper, two dice "
+       "showing 5 and 3, a coin marked 10, and a spinner of 4 equal parts with a pointer at the centre.")
+
+
+@figure("s8-front-tools", size=(FULL, 1.55), alt=ALT)
 def front_tools(c):
     kid(c)
     # square tiles: an L of 4 tiles

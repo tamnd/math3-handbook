@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.27pt" height="98.28pt" viewBox="0 0 377.27 98.28">
 <!-- figure s8-mbx-card from figs/S8/s8-mbx-solve.py, function card_area; fig:mbx-card -->
-<metadata id="m3-figure">{"name": "s8-mbx-card", "source": "figs/S8/s8-mbx-solve.py", "function": "card_area", "labels": ["fig:mbx-card"], "sha256": "1d505442ec6c18ee9f0bf9890d242c220a55c982eb071c7b762a51186ab90e04"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-card", "source": "figs/S8/s8-mbx-solve.py", "function": "card_area", "labels": ["fig:mbx-card"], "sha256": "7e22b6bc57c71d80d225d57ff9b7e8af245755adeefeeeb21cc4614fd3819d10", "alt": "Three rectangles drawn on a grid of 1 cm squares. (a) 4 cm by 7 cm, with 4 times 7 = 28 under it. (b) 6 cm by 9 cm, with 6 times 9 = 54. (c) 5 cm by 8 cm, shaded darker, with 5 times 8 = 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

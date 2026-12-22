@@ -14,7 +14,11 @@ def sock(c, x, y):
     c.segment((x, y - 0.12), (x + 0.3, y - 0.12), color="ink", width=0.4)
 
 
-@figure("s3-shr-practice", size=(FULL, 2.6), panels=4, cols=2)
+ALT = ("Four panels in two rows. (a) 5 plates with 3 counters each. (b) 4 pairs of socks in a row. (c) 4 plates "
+       "with 5 counters each, 3 over 2. (d) An array of counters in a frame, 3 rows of 6.")
+
+
+@figure("s3-shr-practice", size=(FULL, 2.6), panels=4, cols=2, alt=ALT)
 def practice(a, b, c, d):
     for p in (a, b, c, d):
         kid(p)

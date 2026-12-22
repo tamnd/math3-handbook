@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.54pt" height="111.78pt" viewBox="0 0 370.54 111.78">
 <!-- figure s3-arr-grid from figs/S3/s3-arr-grid.py, function grid; fig:arr-grid -->
-<metadata id="m3-figure">{"name": "s3-arr-grid", "source": "figs/S3/s3-arr-grid.py", "function": "grid", "labels": ["fig:arr-grid"], "sha256": "bf55cc934fde8e3a6851096b343b1c05498056628627c7f65c7a6bda1baf91c3"}</metadata>
+<metadata id="m3-figure">{"name": "s3-arr-grid", "source": "figs/S3/s3-arr-grid.py", "function": "grid", "labels": ["fig:arr-grid"], "sha256": "622b815adeaad1a70f65e37ab0918e6bdcb30d8a35396905ac316072bda0a75e", "alt": "Ba khối ô vuông đặt cạnh nhau. (a) Một khối nằm ngang, 2 hàng, mỗi hàng 5 ô. (b) Một khối đứng, 4 hàng, mỗi hàng 3 ô. (c) Một thanh sô-cô-la màu sẫm, 3 hàng, mỗi hàng 6 miếng, mỗi miếng có một ô vuông nhỏ nổi lên."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

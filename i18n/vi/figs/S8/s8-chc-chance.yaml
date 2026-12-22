@@ -14,3 +14,9 @@
 'blue': 'xanh lam'
 'red': 'đỏ'
 'orange': 'cam'
+alt:
+  s8-chc-opening: Sáu mặt xúc xắc xếp thành một hàng, có từ 1 đến 6 chấm. Một dấu ngoặc phía trên năm mặt đầu ghi Ben thắng, và một dấu ngoặc ngắn phía trên mặt cuối, mặt 6, ghi Kim thắng.
+  s8-chc-line: 'Một đường thẳng từ không thể ở đầu bên trái đến chắc chắn ở đầu bên phải, ở giữa có các vạch ít khả năng, khả năng ngang bằng và nhiều khả năng. Năm chấm có ghi chữ ở trên: A ở không thể, B ở trước ít khả năng, C ở khả năng ngang bằng, D ngay sau nhiều khả năng và E ở chắc chắn.'
+  s8-chc-spinners: 'Ba vòng quay hình tròn đặt cạnh nhau, mỗi vòng có một mũi tên từ tâm. (a) Chia đôi: một nửa xanh lam, nửa kia đỏ. (b) Chia thành 4 phần tư: 1 phần xanh lam và 3 phần đỏ. (c) Chia thành 6 phần bằng nhau: 2 phần xanh lam, 3 phần đỏ và 1 phần cam.'
+  s8-chc-unequal: Một vòng quay có mũi tên từ tâm chỉ vào phần xanh lam. Nửa bên phải ghi xanh lam, phần tư phía trên bên trái ghi cam, và phần tư phía dưới bên trái ghi đỏ.
+  s8-chc-bags: 'Hai túi thẻ đếm hình tròn đặt cạnh nhau. (a) Túi A: một hàng gồm 2 thẻ đỏ và 3 thẻ xanh lam. (b) Túi B: hai hàng, mỗi hàng 5 thẻ, hàng trên có 3 thẻ đỏ và 2 thẻ xanh lam, hàng dưới có 5 thẻ xanh lam.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.69pt" height="103.34pt" viewBox="0 0 305.69 103.34">
 <!-- figure s2-est-round-hundred from figs/S2/s2-est-round-hundred.py, function round_hundred; fig:est-round-hundred -->
-<metadata id="m3-figure">{"name": "s2-est-round-hundred", "source": "figs/S2/s2-est-round-hundred.py", "function": "round_hundred", "labels": ["fig:est-round-hundred"], "sha256": "ad117cb85acfba5306cc790ebad698b55dcafad4e432d100e4cb214d942f55b6"}</metadata>
+<metadata id="m3-figure">{"name": "s2-est-round-hundred", "source": "figs/S2/s2-est-round-hundred.py", "function": "round_hundred", "labels": ["fig:est-round-hundred"], "sha256": "41be9fc0ff449ce8f82e7d5345a00a010e57a570409519ded2eeab8635b3afb1", "alt": "A number line from 300 to 400 with a tick at each ten and the numbers 300, 350 and 400; a dashed line goes up from 350. A dot at 324 has an arrow back to 300, and a dot at 368 has an arrow on to 400."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

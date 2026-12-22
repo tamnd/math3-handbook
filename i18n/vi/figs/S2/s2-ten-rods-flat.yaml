@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-ten-rods-flat.py in Vietnamese.
 '(a)~ten tens': '(a)~mười chục'
 '(b)~a hundred': '(b)~một trăm'
+alt:
+  s2-ten-rods-flat: '(a) Mười chục: 10 thanh đứng cạnh nhau, có khoảng trống ở giữa. (b) Một trăm: cũng 10 thanh đó đặt sát nhau, tạo thành một tấm vuông.'

@@ -11,7 +11,12 @@ U, GAP, ROW = 0.24, 0.3, 0.75
 X0 = 2.6
 
 
-@figure("s3-mt-eights", size=(FULL, 1.3))
+ALT = ("Three rows of square strips, each with its multiplication at the left. Top: 3 times 2 equals 6, with 3 "
+       "strips of 2 squares. Middle: 3 times 4 equals 12, with 3 strips of 4. Bottom: 3 times 8 equals 24, with 3 "
+       "strips of 8. Each strip is twice as long as the one above.")
+
+
+@figure("s3-mt-eights", size=(FULL, 1.3), alt=ALT)
 def eights(c):
     kid(c)
     for i, n in enumerate((2, 4, 8)):

@@ -10,7 +10,11 @@ from s3kit import check, group
 PICTURES = ((6, 4), (4, 6), (3, 9), (5, 7))
 
 
-@figure("s3-mt-practice", size=(FULL, 2.2), panels=4, cols=2)
+ALT = ("Four sets of plates with counters, in two rows of panels. (a) top left: 6 plates with 4 each. (b) top "
+       "right: 4 plates with 6 each. (c) bottom left: 3 plates with 9 each. (d) bottom right: 5 plates with 7 each.")
+
+
+@figure("s3-mt-practice", size=(FULL, 2.2), panels=4, cols=2, alt=ALT)
 def practice(*panels):
     for p, (plates, n) in zip(panels, PICTURES):
         kid(p)

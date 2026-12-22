@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-shr-grouping.py in Vietnamese.
 '(a)~3 plates': '(a)~3 đĩa'
 '(b)~bags of 4': '(b)~mỗi túi 4'
+alt:
+  s3-shr-grouping: '(a) 3 đĩa: 3 cái đĩa tròn xếp thành hàng, mỗi đĩa 4 quả dâu tây xếp 2 hàng, mỗi hàng 2. (b) mỗi túi 4: 3 cái túi giấy xếp thành hàng, mỗi túi 4 quả dâu tây xếp 2 hàng, mỗi hàng 2.'

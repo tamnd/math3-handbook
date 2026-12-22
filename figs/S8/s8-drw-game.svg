@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.14pt" height="180.59pt" viewBox="0 0 254.14 180.59">
 <!-- figure s8-drw-game from figs/S8/s8-drw-reading.py, function game; fig:drw-game -->
-<metadata id="m3-figure">{"name": "s8-drw-game", "source": "figs/S8/s8-drw-reading.py", "function": "game", "labels": ["fig:drw-game"], "sha256": "c183082a95024c878fa87f722f5f43a8344a4868c8b2762fa76f9387a44f1d4a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-game", "source": "figs/S8/s8-drw-reading.py", "function": "game", "labels": ["fig:drw-game"], "sha256": "9a675a226d3ad352b122d514a2e98755f7505c0ffcf3eece0511a40874b57c82", "alt": "A grid with 0 to 6 across and 0 to 20 up. A straight line starts at a dot on the line going up, labelled 3, and climbs to the right. A second dot on it is labelled (4, 15), with dashed guides down to 4 and across to 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -54,7 +54,7 @@
 <path clip-rule="nonzero" d="M 240 159 L 253.28 159 L 253.28 176 L 240 176 Z M 240 159 "/>
 </clipPath>
 <clipPath id="clip-1">
-<path clip-rule="nonzero" d="M 6 0.1 L 23 0.1 L 23 13 L 6 13 Z M 6 0.1 "/>
+<path clip-rule="nonzero" d="M 7 0.1 L 23 0.1 L 23 13 L 7 13 Z M 7 0.1 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 18 -165.83 L 18 -23.7 " transform="matrix(0.997, 0, 0, -0.997, -2.988, 2.337)"/>

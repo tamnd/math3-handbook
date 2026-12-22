@@ -51,10 +51,9 @@ assert np.abs(speed - 1).max() < 1e-9 and np.abs(R * COS - R[0] * COS[0]).max() 
 CONST = R[0] * COS[0]
 M = len(ys) // 2
 ys[:, 0] += -1.2 - ys[M, 0]        # turn the surface so that the middle of the geodesic faces the eye
-ALT = ("Two panels. Left: a vase-shaped surface, wide at the bottom, narrow in the middle and wide again near the "
-       "top, with one curve climbing round it; at one point the angle between the curve and the level circle is "
-       "marked. Right: three graphs against arc length: the radius goes down and up, the cosine of the angle goes "
-       "up and down, and their product is a level line.")
+ALT = ("(a) A vase-like surface, narrow below the middle and widest above it, with a curve winding from bottom to "
+       "top; at a dot on it, an arrow along the parallel marks theta. (b) Against s: r waves between about 0.65 and "
+       "1.35, cos theta between about 0.33 and 0.65, and r cos theta is flat near 0.44.")
 VIEW = {"view": (-65, 12), "alt": ALT}
 
 

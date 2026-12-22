@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.33pt" height="124.13pt" viewBox="0 0 252.33 124.13">
 <!-- figure s8-chc-tally from figs/S8/s8-chc-dice.py, function tally_graph; fig:chc-tally -->
-<metadata id="m3-figure">{"name": "s8-chc-tally", "source": "figs/S8/s8-chc-dice.py", "function": "tally_graph", "labels": ["fig:chc-tally"], "sha256": "cf462268d99c40a31439447dd391b6ed57288c10c4a37ca057b0fc08b95983a2"}</metadata>
+<metadata id="m3-figure">{"name": "s8-chc-tally", "source": "figs/S8/s8-chc-dice.py", "function": "tally_graph", "labels": ["fig:chc-tally"], "sha256": "f74bc3383064fd47570f982f1068802a743d6b5ec1e7dcf75978919f577b126d", "alt": "A bar graph. Across: the number on the die, 1 to 6. Up: times, from 0 to 14. The bars are 9, 11, 10, 8, 12 and 10 high, with the number written in each bar. A red dashed line runs across at 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

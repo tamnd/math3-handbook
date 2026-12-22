@@ -11,7 +11,11 @@ from s2kit import check
 STOPS = (46, 66, 70, 73)
 
 
-@figure("s2-head-open-line", size=(FULL, 1.2))
+ALT = ("An empty number line with marks at 46, 66, 70 and 73. Three hops go to the right: a big hop +20 from 46 to "
+       "66, a hop +4 from 66 to 70, and a hop +3 from 70 to 73.")
+
+
+@figure("s2-head-open-line", size=(FULL, 1.2), alt=ALT)
 def openline(c):
     kid(c)
     check("hops", STOPS[-1] - STOPS[0], 27)

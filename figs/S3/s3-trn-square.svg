@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.14pt" height="241.14pt" viewBox="0 0 241.14 241.14">
 <!-- figure s3-trn-square from figs/S3/s3-trn-square.py, function square; fig:trn-square -->
-<metadata id="m3-figure">{"name": "s3-trn-square", "source": "figs/S3/s3-trn-square.py", "function": "square", "labels": ["fig:trn-square"], "sha256": "98455840f6572f122c58f26d3b4512ba5d73170f61b36a086daf9083796b211f"}</metadata>
+<metadata id="m3-figure">{"name": "s3-trn-square", "source": "figs/S3/s3-trn-square.py", "function": "square", "labels": ["fig:trn-square"], "sha256": "a0405f60cd033f448a9457295965623a296e32a1d684e8d2825742c683ca5a41", "alt": "A grid with a times sign in the top left corner, the numbers 1 to 10 along the top and down the left side, and in each cell the product of its row and column. The rows and columns of 2, 5 and 10 are dark. A thick outline runs down the diagonal: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="44pt" viewBox="0 0 377.47 44">
 <!-- figure s8-pzr-track from figs/S8/s8-pzr-rules.py, function track; fig:pzr-track -->
-<metadata id="m3-figure">{"name": "s8-pzr-track", "source": "figs/S8/s8-pzr-rules.py", "function": "track", "labels": ["fig:pzr-track"], "sha256": "55cc9f46aba0a7bb8ab1d006f50621b44c613a537539d83ac40096be6f959f33"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pzr-track", "source": "figs/S8/s8-pzr-rules.py", "function": "track", "labels": ["fig:pzr-track"], "sha256": "a8881cb31e3339020c1fc0047589b3ece17b5b55b030b147cfde5691c6048acf", "alt": "Một hàng 21 ô đánh số từ 1 đến 21. Các ô 1, 5, 9, 13, 17 và 21 được tô màu, và các mũi tên cong ghi +4 nhảy từ mỗi ô tô màu sang ô tô màu tiếp theo."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

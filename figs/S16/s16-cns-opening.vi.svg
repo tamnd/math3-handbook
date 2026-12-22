@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.51pt" height="133.56pt" viewBox="0 0 291.51 133.56">
 <!-- figure s16-cns-opening from figs/S16/s16-cns-figs.py, function opening; fig:cns-opening -->
-<metadata id="m3-figure">{"name": "s16-cns-opening", "source": "figs/S16/s16-cns-figs.py", "function": "opening", "labels": ["fig:cns-opening"], "sha256": "d2ebb0e6c0bd89fcede17a9031131637af8a96881bc4bfac47e9cf36c0d57170"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cns-opening", "source": "figs/S16/s16-cns-figs.py", "function": "opening", "labels": ["fig:cns-opening"], "sha256": "b0f043d78f254487473b280e44151afaa028304e5f25adcbabed4aaf1f21d4ba", "alt": "(a) Góc tại A; một cung tâm A cắt hai cạnh tại B và C, các cung nhỏ cắt nhau tại D, nét đứt AD chia đôi góc, mỗi nửa một cung. Nhãn: chia đôi: dễ. (b) Góc tại O ghi 60 độ; hai tia nét đứt kết thúc bằng dấu chấm hỏi. Nhãn: chia ba: dấu chấm hỏi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

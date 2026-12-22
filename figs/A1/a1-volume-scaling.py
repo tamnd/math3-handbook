@@ -27,7 +27,11 @@ assert math.isclose(area(ELLIPSE), 2.5 * area(CIRCLE)) and abs(area(ELLIPSE) - 2
 WINDOW = (-3.4, 3.4, -2.4, 2.4)
 
 
-@figure("a1-volume-scaling", size=(FULL, 2.3), panels=2)
+ALT = ("(a) A square grid, the shaded unit disk at the origin, and a grey unit square marked 1 in its upper right "
+       "quarter. (b) A slanted grid, a shaded tilted ellipse at the origin, and a grey parallelogram marked 2.5.")
+
+
+@figure("a1-volume-scaling", size=(FULL, 2.3), panels=2, alt=ALT)
 def scaling(a, b):
     plane(a, window=WINDOW, r=4)
     plane(b, A, window=WINDOW, r=4)

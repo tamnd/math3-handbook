@@ -32,10 +32,10 @@ Add them and cancel $\angle CAD + \angle BAD$. The result is $0 = 2 \angle BAC$.
 By Axiom 3 (b) the segment $BD$ meets the line $AC$ at a point $O$, and the segment $AC$ meets the line $BD$ at a point $O'$. The lines $AC$ and $BD$ are different, so by @thm:prf-lines-meet-once they meet at one point only. Both $O$ and $O'$ are on both lines, so $O = O'$. This point is on both diagonals. It is not a vertex, since no vertex lies on the other diagonal's line.
 :::
 
-The lemma is false for a quadrilateral with a dent, as in @fig:pgm-diagonals (b). There the diagonal $BD$ lies outside the quadrilateral, and $A$ and $C$ are on the same side of the line $BD$. In the proof, the step that fails is "$C$ is in the interior of $\angle BAD$": this used convexity.
+The lemma is false for a quadrilateral with a dent, as in @fig:pgm-diagonals (b). There the diagonal $AC$ lies outside the quadrilateral, and $B$ and $D$ are on the same side of the line $AC$. In the proof, the steps that fail are "$B$ is in the interior of $\angle CAD$" and "$C$ is in the interior of $\angle BAD$": both used convexity. Here $D$ is in the interior of $\angle BAC$ instead.
 
 ::: figure fig:pgm-diagonals {fig=s16-pgm-diagonals width=0.68}
-(a) In a convex quadrilateral the diagonals cross at a point $O$ inside both. (b) In a quadrilateral with a dent at $D$, the diagonal $BD$ lies outside, and the segments $AC$ and $BD$ do not meet.
+(a) In a convex quadrilateral the diagonals cross at a point $O$ inside both. (b) In a quadrilateral with a dent at $D$, the diagonal $BD$ lies inside and the diagonal $AC$ (dashed) lies outside. The segments $AC$ and $BD$ do not meet.
 :::
 
 ## Three properties

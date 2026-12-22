@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.63pt" height="120.88pt" viewBox="0 0 297.63 120.88">
 <!-- figure s16-cns-copy-angle from figs/S16/s16-cns-figs.py, function copy_angle; fig:cns-copy-angle -->
-<metadata id="m3-figure">{"name": "s16-cns-copy-angle", "source": "figs/S16/s16-cns-figs.py", "function": "copy_angle", "labels": ["fig:cns-copy-angle"], "sha256": "d2ebb0e6c0bd89fcede17a9031131637af8a96881bc4bfac47e9cf36c0d57170"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cns-copy-angle", "source": "figs/S16/s16-cns-figs.py", "function": "copy_angle", "labels": ["fig:cns-copy-angle"], "sha256": "b0f043d78f254487473b280e44151afaa028304e5f25adcbabed4aaf1f21d4ba", "alt": "(a) Góc ABC; một cung tâm B cắt hai cạnh tại P và Q; nét đứt PQ. (b) Tia ED có X nằm trên; các cung tâm E và tâm X cắt nhau tại Y; tia EY và nét đứt XY."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

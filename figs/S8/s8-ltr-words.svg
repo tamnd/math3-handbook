@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.6pt" height="204.49pt" viewBox="0 0 258.6 204.49">
 <!-- figure s8-ltr-words from figs/S8/s8-ltr-sticks.py, function words; fig:ltr-words -->
-<metadata id="m3-figure">{"name": "s8-ltr-words", "source": "figs/S8/s8-ltr-sticks.py", "function": "words", "labels": ["fig:ltr-words"], "sha256": "9053305f61f0a2c69d162516478151645914da656d684f4e5b600d308186aead"}</metadata>
+<metadata id="m3-figure">{"name": "s8-ltr-words", "source": "figs/S8/s8-ltr-sticks.py", "function": "words", "labels": ["fig:ltr-words"], "sha256": "13ec42cdf34e525d841c6fb54cdf32e5b7ef6ab06006be8a208cfee53f91accf", "alt": "Three rows of stick squares, one above the other, with 1, 2 and 3 squares. Beside them: 1 times 3 + 1 = 4, 2 times 3 + 1 = 7 and 3 times 3 + 1 = 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

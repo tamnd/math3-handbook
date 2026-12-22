@@ -11,7 +11,11 @@ from s2money import money_row, tag, toy_car
 COINS = (10, 10, 5, 5, 2, 2, 1)
 
 
-@figure("s2-money-opening", size=(FULL, 1.5))
+ALT = ("On the left, Ben's coins in a row: 10, 10, 5, 5, 2, 2 and 1. On the right, the toy car with a price tag of "
+       "35.")
+
+
+@figure("s2-money-opening", size=(FULL, 1.5), alt=ALT)
 def opening(c):
     kid(c)
     check("coins", sum(COINS), 35)

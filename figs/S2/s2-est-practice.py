@@ -11,7 +11,12 @@ SCALE = 0.0048
 POINTS = (("A", 120, 100), ("B", 480, 500), ("C", 650, 700), ("D", 910, 900))
 
 
-@figure("s2-est-practice", size=(FULL, 1.1))
+ALT = ("A number line from 0 to 1000 with a number at each hundred and a short tick at each fifty. Four dots with "
+       "letters: A a little after 100, B a little before 500, C on the tick half way between 600 and 700, and D a "
+       "little after 900.")
+
+
+@figure("s2-est-practice", size=(FULL, 1.1), alt=ALT)
 def practice(c):
     kid(c)
     X = line_with_ticks(c, 0, 1000, SCALE, 100, small=50, size="footnotesize")

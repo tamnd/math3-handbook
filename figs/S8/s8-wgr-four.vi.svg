@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.84pt" height="98.81pt" viewBox="0 0 378.84 98.81">
 <!-- figure s8-wgr-four from figs/S8/s8-wgr-graphs.py, function four; fig:wgr-four -->
-<metadata id="m3-figure">{"name": "s8-wgr-four", "source": "figs/S8/s8-wgr-graphs.py", "function": "four", "labels": ["fig:wgr-four"], "sha256": "97dc4b70ff056534c4c63b34274de0007212c1339978d40948d96f7b42e23014"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-four", "source": "figs/S8/s8-wgr-graphs.py", "function": "four", "labels": ["fig:wgr-four"], "sha256": "4721408fe9e8e3426c68f9363a1e613620e8dcbaf569c9d094aa27d07085445a", "alt": "Bốn biểu đồ nhỏ. (a) Một biểu đồ cột, thang đo từ 0 đến 8: táo 8, lê 5, mận 3. (b) Một biểu đồ đoạn thẳng, trục ngang là giờ từ 8 đến 16, trục đứng từ 12 đến 22: 14, 17, 20, 21, rồi giảm xuống 19. (c) Một biểu đồ hình quạt tròn không ghi chữ: một nửa, một phần tư và hai hình quạt nhỏ hơn. (d) Năm chấm ở 0 đến 4 theo chiều ngang, mỗi chấm cao hơn chấm trước một bậc, nằm trên một đường thẳng."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

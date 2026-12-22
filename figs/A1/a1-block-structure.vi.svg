@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.43pt" height="82.16pt" viewBox="0 0 351.43 82.16">
 <!-- figure a1-block-structure from figs/A1/a1-block-structure.py, function block_structure; fig:block-structure -->
-<metadata id="m3-figure">{"name": "a1-block-structure", "source": "figs/A1/a1-block-structure.py", "function": "block_structure", "labels": ["fig:block-structure"], "sha256": "bdb415087d42c85689c05f233a5f9e2ce133d5b1114dd982d9b6041356d21fed"}</metadata>
+<metadata id="m3-figure">{"name": "a1-block-structure", "source": "figs/A1/a1-block-structure.py", "function": "block_structure", "labels": ["fig:block-structure"], "sha256": "2e662844d4cb57f0bfbc6bb5d1003245b4c5cf6d1fe9e4dbc762d4e61719ee99", "alt": "(a) Lưới A, 5 x 4, cắt sau hàng 2 và cột 3, phía trên ghi 3 và 1; lưới B, 4 x 4, cắt sau hàng 3 và cột 3, bên trái ghi 3 và 1; lưới AB cắt như A. Các khối góc trên bên trái A11, B11 và (AB)11 được tô màu. (b) (AB)11 tô màu, 2 x 3, = A11, 2 x 3, nhân B11, 3 x 3, + A12, 2 x 1, nhân B21, 1 x 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

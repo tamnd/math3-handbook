@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.54pt" height="102.24pt" viewBox="0 0 377.54 102.24">
 <!-- figure s2-bar-game from figs/S2/s2-bar-game.py, function game; fig:bar-game -->
-<metadata id="m3-figure">{"name": "s2-bar-game", "source": "figs/S2/s2-bar-game.py", "function": "game", "labels": ["fig:bar-game"], "sha256": "90858e0d43a3c66323785cb2fd3f6bdbb88170fb036c2fddb6b56eca3b4919c0"}</metadata>
+<metadata id="m3-figure">{"name": "s2-bar-game", "source": "figs/S2/s2-bar-game.py", "function": "game", "labels": ["fig:bar-game"], "sha256": "9161f5eee9e683245260b1b6820beead2fc5a3cd061e8e3119ce1eeda7ee1d2a", "alt": "Three cards side by side. (a) A bar with 90 over a brace, cut into 35 and a question mark. (b) A bar of 70 over a shorter bar of 45, whose dashed end has a brace and a question mark. (c) A bar with 60 over a brace, cut into a question mark and 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -11,7 +11,13 @@ U = 0.17
 H = 0.6
 
 
-@figure("s3-tws-practice", size=(FULL, 3.4), panels=4, cols=2)
+ALT = ("Four bar models. (a) 4 equal parts, each 9, with a brace and a question mark over the whole. (b) 6 equal "
+       "parts, each with a question mark, and 42 over the whole. (c) Ben: a bar of 8; Kim, under it: 4 parts of 8, "
+       "with a brace and a question mark under Kim's bar. (d) 3 parts of 7 and a shorter part of 5, with a question "
+       "mark over the whole.")
+
+
+@figure("s3-tws-practice", size=(FULL, 3.4), panels=4, cols=2, alt=ALT)
 def practice(a, b, c, d):
     for p in (a, b, c, d):
         kid(p)

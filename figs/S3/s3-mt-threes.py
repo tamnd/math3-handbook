@@ -20,7 +20,12 @@ def grid(c, rows, cols, full_cols, gap_after=None):
     return n
 
 
-@figure("s3-mt-threes", size=(FULL, 1.9), panels=2, ratios=(1, 1.7))
+ALT = ("(a) 5 rows of 3 counters: the first 2 columns are solid coloured and the third column is white rings with a "
+       "dot. (b) 5 rows of 6 counters with a gap in the middle: 3 columns of solid counters on the left and 3 "
+       "columns of rings on the right.")
+
+
+@figure("s3-mt-threes", size=(FULL, 1.9), panels=2, ratios=(1, 1.7), alt=ALT)
 def threes(a, b):
     kid(a)
     kid(b)

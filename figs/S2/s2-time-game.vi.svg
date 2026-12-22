@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.65pt" height="123.36pt" viewBox="0 0 334.65 123.36">
 <!-- figure s2-time-game from figs/S2/s2-time-game.py, function later; fig:time-game -->
-<metadata id="m3-figure">{"name": "s2-time-game", "source": "figs/S2/s2-time-game.py", "function": "later", "labels": ["fig:time-game"], "sha256": "663fd97e2bde77a8f170338158770dd80f22c585bd6b2a09e00a17a36bcf7d06"}</metadata>
+<metadata id="m3-figure">{"name": "s2-time-game", "source": "figs/S2/s2-time-game.py", "function": "later", "labels": ["fig:time-game"], "sha256": "6af0c1f48f15e63f37055eea88c702854697f423ff2da8bdef04e2813b0b1673", "alt": "Bên trái là một đồng hồ chỉ 2:45, kim dài ở số 9, kim ngắn gần số 3. Một mũi tên bên dưới tấm thẻ ghi 30 phút sau chỉ sang đồng hồ thứ hai bên phải, có kim dài ở số 3, kim ngắn vừa qua số 3 một chút, bên dưới là một dấu chấm hỏi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

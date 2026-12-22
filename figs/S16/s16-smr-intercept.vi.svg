@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.51pt" height="115.57pt" viewBox="0 0 281.51 115.57">
 <!-- figure s16-smr-intercept from figs/S16/s16-smr-intercept.py, function intercept; fig:smr-intercept -->
-<metadata id="m3-figure">{"name": "s16-smr-intercept", "source": "figs/S16/s16-smr-intercept.py", "function": "intercept", "labels": ["fig:smr-intercept"], "sha256": "8d7ed56c315517426bfa39d1ec884b28dbac10d652afd313f2c979ff638778b0"}</metadata>
+<metadata id="m3-figure">{"name": "s16-smr-intercept", "source": "figs/S16/s16-smr-intercept.py", "function": "intercept", "labels": ["fig:smr-intercept"], "sha256": "5550696d111cf165e79f7198cefd97a691de77881bcfeac318aa3b873320fd17", "alt": "Tam giác ABC vẽ hai lần, A ở trên, B dưới bên trái, C dưới bên phải, D trên AB, E trên AC. (a) một đường cắt song song: đoạn thẳng DE, nằm ngang như BC. (b) hai tam giác chung một đáy: hai đoạn BE và CD cắt nhau; tam giác BDE và CDE chồng lên nhau, tô hai màu, trên đáy DE."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

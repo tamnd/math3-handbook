@@ -9,7 +9,11 @@ from s2kit import check, hop
 from s2time import DAYS, week
 
 
-@figure("s2-time-week", size=(FULL, 1.6))
+ALT = ("A strip of 14 boxes for two weeks, Mon to Sun twice. The first Tue is shaded and marked today; a hop of 7 "
+       "days goes from it to the next Tue, and a hop of 3 days goes on to Fri, marked birthday.")
+
+
+@figure("s2-time-week", size=(FULL, 1.6), alt=ALT)
 def two_weeks(c):
     kid(c)
     check("days", 7 + 3, 10)

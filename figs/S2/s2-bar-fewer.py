@@ -12,7 +12,11 @@ BEN = KIM + FEWER
 U = 0.07
 
 
-@figure("s2-bar-fewer", size=(WIDE, 1.6))
+ALT = ("Two bars that start at the same place on the left. Ben's bar, on top, is longer and has a question mark in "
+       "it. Kim's bar, below, shows 60, and after it a dashed box with a brace under it shows 25.")
+
+
+@figure("s2-bar-fewer", size=(WIDE, 1.6), alt=ALT)
 def fewer(c):
     kid(c)
     check("Ben", BEN, 85)

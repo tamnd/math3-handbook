@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.19pt" height="160.06pt" viewBox="0 0 357.19 160.06">
 <!-- figure s3-tab-fives from figs/S3/s3-tab-fives.py, function fives; fig:tab-fives -->
-<metadata id="m3-figure">{"name": "s3-tab-fives", "source": "figs/S3/s3-tab-fives.py", "function": "fives", "labels": ["fig:tab-fives"], "sha256": "782ba1878f0ddf2163daebce2d2ae23c612495bf705dcbf8e06888eef9982c79"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-fives", "source": "figs/S3/s3-tab-fives.py", "function": "fives", "labels": ["fig:tab-fives"], "sha256": "7f752e77b1556a3885b9816b3d52f3f3bbda85153e07110ee30dbdbc4199bfd2", "alt": "(a) minutes: a clock with the numbers 1 to 12; outside it, in colour, the minutes 5, 10, 15 and so on up to 60 at the 12. The long hand points to the 4 and the short hand is just past the 3. (b) 6 fives, 3 tens: 3 strips of 10 squares, each with 5 coloured and 5 white, and 10 at the end of each strip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

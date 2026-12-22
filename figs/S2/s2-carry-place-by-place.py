@@ -11,7 +11,11 @@ U = 0.15
 W = blocks_width(0, 5, 9, u=U)
 
 
-@figure("s2-carry-place-by-place", size=(FULL, 1.6), panels=3)
+ALT = ("Three groups of blocks side by side. (a) 34: 3 rods and 4 small cubes. (b) 25: 2 rods and 5 small cubes, "
+       "all white. (c) Together, 59: 5 rods and 9 small cubes, with the blocks of 25 white.")
+
+
+@figure("s2-carry-place-by-place", size=(FULL, 1.6), panels=3, alt=ALT)
 def place_by_place(a, b, c):
     for p, (t, o), new, cap in ((a, (3, 4), (0, 0, 0), "34"), (b, (2, 5), (0, 0, 0), "25"),
                                 (c, (5, 9), (0, 2, 5), "together: 59")):

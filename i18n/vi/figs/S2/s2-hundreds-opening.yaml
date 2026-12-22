@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-hundreds-opening.py in Vietnamese.
 '(a)~a heap of sticks': '(a)~một đống que tính'
 '(b)~in bundles': '(b)~buộc thành bó'
+alt:
+  s2-hundreds-opening: '(a) Một đống que tính: rất nhiều que nằm lộn xộn theo mọi hướng. (b) Buộc thành bó: 2 bó lớn một trăm que, mỗi bó có hai dây buộc, 4 bó mười que và 6 que rời.'

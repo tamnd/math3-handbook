@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.42pt" height="110.24pt" viewBox="0 0 301.42 110.24">
 <!-- figure s3-tab-twos from figs/S3/s3-tab-twos.py, function twos; fig:tab-twos -->
-<metadata id="m3-figure">{"name": "s3-tab-twos", "source": "figs/S3/s3-tab-twos.py", "function": "twos", "labels": ["fig:tab-twos"], "sha256": "bd2dd8b08b28a2229e14b2614ac5b92d126137a3d1accd06c80ca7e7c74472da"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-twos", "source": "figs/S3/s3-tab-twos.py", "function": "twos", "labels": ["fig:tab-twos"], "sha256": "7625196f6e702aceea21fa5f21c771ffbba9a08c962c231f5c7bb607e90c208b", "alt": "Ten lines in two columns of five. Each line has a multiplication and then pairs of dots, each pair one dot over the other: 1 times 2 equals 2 with 1 pair, 2 times 2 equals 4 with 2 pairs, and so on to 10 times 2 equals 20 with 10 pairs. The left column goes from 1 to 5 pairs, the right from 6 to 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

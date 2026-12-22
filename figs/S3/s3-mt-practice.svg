@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.94pt" height="102.62pt" viewBox="0 0 362.94 102.62">
 <!-- figure s3-mt-practice from figs/S3/s3-mt-practice.py, function practice; fig:mt-practice -->
-<metadata id="m3-figure">{"name": "s3-mt-practice", "source": "figs/S3/s3-mt-practice.py", "function": "practice", "labels": ["fig:mt-practice"], "sha256": "9d1c4be0997a02db8c9c1bd68f308490ff335ae145ce1b22317fd74524def551"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mt-practice", "source": "figs/S3/s3-mt-practice.py", "function": "practice", "labels": ["fig:mt-practice"], "sha256": "853bace1a450e12f042bd317f3c781e23d85fa1e8fd13702371cd77fd5d3c64f", "alt": "Four sets of plates with counters, in two rows of panels. (a) top left: 6 plates with 4 each. (b) top right: 4 plates with 6 each. (c) bottom left: 3 plates with 9 each. (d) bottom right: 5 plates with 7 each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

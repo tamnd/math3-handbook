@@ -11,7 +11,11 @@ EQUAL = (3, 3, 3)
 UNEQUAL = (2, 4, 3)
 
 
-@figure("s3-eqg-equal", size=(WIDE, 1.3), panels=2)
+ALT = ("Two sets of 3 plates of the same size with round cakes on them. (a) equal groups, on the left: 3 cakes on "
+       "each plate. (b) not equal, on the right: 2 cakes, then 4, then 3.")
+
+
+@figure("s3-eqg-equal", size=(WIDE, 1.3), panels=2, alt=ALT)
 def equal(a, b):
     for p, counts in ((a, EQUAL), (b, UNEQUAL)):
         kid(p)

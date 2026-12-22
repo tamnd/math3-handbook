@@ -11,7 +11,11 @@ PARTS = (245, 130)
 U = 0.022
 
 
-@figure("s2-len-add", size=(WIDE, 1.2))
+ALT = ("One bar cut into two parts: a shaded part 245 cm on the left and a shorter part 130 cm on the right. A "
+       "brace over the whole bar reads ? cm.")
+
+
+@figure("s2-len-add", size=(WIDE, 1.2), alt=ALT)
 def add(c):
     kid(c)
     check("whole", sum(PARTS), 375)

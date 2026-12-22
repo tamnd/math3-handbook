@@ -18,7 +18,12 @@ PLACES = {"treasure": (4, 3), "pond": (1, 5), "bench": (6, 2)}
 check("treasure", PLACES["treasure"], (4, 3))
 
 
-@figure("s8-pog-opening", size=(4.6, 3.4))
+ALT_POG_OPENING = ("A grid 0 to 7 across and 0 to 6 up. The gate is at 0, and the fence runs along the bottom. A "
+                   "path goes 4 across along the fence, then 3 up, to the treasure box under an apple tree. A pond "
+                   "is at 1 across, 5 up, and a bench at 6 across, 2 up.")
+
+
+@figure("s8-pog-opening", size=(4.6, 3.4), alt=ALT_POG_OPENING)
 def opening(c):
     kid(c)
     board(c, 7, 6)
@@ -37,7 +42,12 @@ def opening(c):
     c.text((3.7, 2.75), "treasure", pos="left", size="footnotesize")
 
 
-@figure("s8-pog-across", size=(3.6, 2.7))
+ALT_POG_ACROSS = ("A grid 0 to 5 across and 0 to 4 up, with 0 at the corner labelled origin. An arrow marked 3 "
+                  "across runs along the bottom from 0 to 3, and an arrow marked 2 up goes from there to a dot "
+                  "labelled (3, 2).")
+
+
+@figure("s8-pog-across", size=(3.6, 2.7), alt=ALT_POG_ACROSS)
 def across(c):
     kid(c)
     board(c, 5, 4)
@@ -46,7 +56,11 @@ def across(c):
     c.text((0, -0.15), "origin", pos="below right", size="footnotesize", gap=9)  # below the tick numbers
 
 
-@figure("s8-pog-swap", size=(3.6, 3.0))
+ALT_POG_SWAP = ("A grid 0 to 5 across and 0 to 5 up. A purple route goes 1 across, then 4 up, to the point (1, 4). "
+                "A grey route goes 4 across, then 1 up, to the point (4, 1).")
+
+
+@figure("s8-pog-swap", size=(3.6, 3.0), alt=ALT_POG_SWAP)
 def swap(c):
     kid(c)
     board(c, 5, 5)
@@ -56,7 +70,11 @@ def swap(c):
     spot(c, (1, 4), "(1, 4)", pos="above right", size="large")
 
 
-@figure("s8-pog-edges", size=(3.6, 2.7))
+ALT_POG_EDGES = ("A grid 0 to 5 across and 0 to 4 up, with three dots. (0, 0) is at the corner, (4, 0) is on the "
+                 "bottom line at 4, and (0, 3) is on the left line at 3.")
+
+
+@figure("s8-pog-edges", size=(3.6, 2.7), alt=ALT_POG_EDGES)
 def edges(c):
     kid(c)
     board(c, 5, 4)

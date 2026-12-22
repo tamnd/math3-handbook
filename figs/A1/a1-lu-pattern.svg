@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="98.31pt" viewBox="0 0 377.47 98.31">
 <!-- figure a1-lu-pattern from figs/A1/a1-lu-pattern.py, function lu_pattern; fig:lu-pattern -->
-<metadata id="m3-figure">{"name": "a1-lu-pattern", "source": "figs/A1/a1-lu-pattern.py", "function": "lu_pattern", "labels": ["fig:lu-pattern"], "sha256": "aaa033c94c1f116379be97389056a13d52eb75a1814812f6e651adee4588c6f9"}</metadata>
+<metadata id="m3-figure">{"name": "a1-lu-pattern", "source": "figs/A1/a1-lu-pattern.py", "function": "lu_pattern", "labels": ["fig:lu-pattern"], "sha256": "f7b2cfa1e21b5dea54ab7ca042408a39ec7de13b628d850ecb58f28f9b35066b", "alt": "Four 10 by 10 squares, with the nonzero entries as filled cells. (a) K: a band of three diagonals. (b) L: the main diagonal and the one below it. (c) U: the main diagonal and the one above it. (d) K inverse: every cell filled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

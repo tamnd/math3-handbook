@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.21pt" height="98.06pt" viewBox="0 0 297.21 98.06">
 <!-- figure s2-money-change from figs/S2/s2-money-change.py, function change; fig:money-change -->
-<metadata id="m3-figure">{"name": "s2-money-change", "source": "figs/S2/s2-money-change.py", "function": "change", "labels": ["fig:money-change"], "sha256": "d5d693af8eb5413d350252ab85d8288ab46769583e311fca7749c63051a8758c"}</metadata>
+<metadata id="m3-figure">{"name": "s2-money-change", "source": "figs/S2/s2-money-change.py", "function": "change", "labels": ["fig:money-change"], "sha256": "4cddfa4a8b0dfd151cef6e164c5a59b50111b5028440f409741aea139b609ec4", "alt": "A number line from 30 to past 50 with a tick at each one and the numbers 30, 40 and 50. A dot at 36 is labelled price 36 and a dot at 50 is labelled paid 50; a hop of 4 goes from 36 to 40, then a hop of 10 from 40 to 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

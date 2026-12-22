@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="90.92pt" viewBox="0 0 377.67 90.92">
 <!-- figure s2-head-count-up from figs/S2/s2-head-count-up.py, function countup; fig:head-count-up -->
-<metadata id="m3-figure">{"name": "s2-head-count-up", "source": "figs/S2/s2-head-count-up.py", "function": "countup", "labels": ["fig:head-count-up"], "sha256": "4d2fe422e1ec372e669022e533b3f11bbf0f4439cea06b79f47db078bc5a9117"}</metadata>
+<metadata id="m3-figure">{"name": "s2-head-count-up", "source": "figs/S2/s2-head-count-up.py", "function": "countup", "labels": ["fig:head-count-up"], "sha256": "4c0cac76c3b027bd12aad9aca4a3253d5901de82e21c07e15f4f9f621104f7e8", "alt": "An empty number line with marks at 28, 30, 60 and 63. Three hops go to the right: +2 from 28 to 30, a big hop +30 from 30 to 60, and +3 from 60 to 63. A brace under the line from 28 to 63 reads 2 + 30 + 3 = 35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

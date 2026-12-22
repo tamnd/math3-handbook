@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.34pt" height="97.28pt" viewBox="0 0 377.34 97.28">
 <!-- figure s2-break-ten-steps from figs/S2/s2-break-ten-steps.py, function steps; fig:break-ten-steps -->
-<metadata id="m3-figure">{"name": "s2-break-ten-steps", "source": "figs/S2/s2-break-ten-steps.py", "function": "steps", "labels": ["fig:break-ten-steps"], "sha256": "d095458e8d05e4c2a3a9e0089028de0748039671be765a875b30011cb2c40efa"}</metadata>
+<metadata id="m3-figure">{"name": "s2-break-ten-steps", "source": "figs/S2/s2-break-ten-steps.py", "function": "steps", "labels": ["fig:break-ten-steps"], "sha256": "5524c9a0909298e606687f24af50ba43ea95527e8fb561e5396593afdf8984ec", "alt": "Ba nhóm khối đặt cạnh nhau. (a) 52: 5 thanh và 2 khối nhỏ. (b) 4 chục, 12 đơn vị: 4 thanh và 12 khối nhỏ, trong đó 10 khối màu trắng. (c) Lấy đi 17: cũng các khối đó, với 1 thanh và 7 khối nhỏ bị gạch chéo."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

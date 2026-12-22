@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-count-ten-more.py in Vietnamese.
 '(b)~ten more: 256': '(b)~thêm mười: 256'
 '(c)~a hundred more: 346': '(c)~thêm một trăm: 346'
+alt:
+  s2-count-ten-more: 'Ba nhóm khối đặt cạnh nhau. (a) 246: 2 tấm, 4 thanh và 6 khối nhỏ. (b) Thêm mười, 256: thêm một thanh màu trắng. (c) Thêm một trăm, 346: thêm một tấm màu trắng, cùng 4 thanh và 6 khối nhỏ.'

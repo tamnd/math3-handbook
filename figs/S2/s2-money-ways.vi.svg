@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.48pt" height="168.94pt" viewBox="0 0 366.48 168.94">
 <!-- figure s2-money-ways from figs/S2/s2-money-ways.py, function ways; fig:money-ways -->
-<metadata id="m3-figure">{"name": "s2-money-ways", "source": "figs/S2/s2-money-ways.py", "function": "ways", "labels": ["fig:money-ways"], "sha256": "0df01e8f29e6bb07db76050bf5e60846f7b680e19e1aee9028c4abb82c72539f"}</metadata>
+<metadata id="m3-figure">{"name": "s2-money-ways", "source": "figs/S2/s2-money-ways.py", "function": "ways", "labels": ["fig:money-ways"], "sha256": "f6ac359219ff389922349a7ae6dfdcb21ba9c787c9ee5d3b11e3005a827bcac3", "alt": "Ba hàng tiền, bên phải mỗi hàng ghi số đồng tiền. (a) Các đồng xu 10, 10 và 5: 3 đồng tiền. (b) Một tờ tiền 20 và một đồng xu 5: 2 đồng tiền, chữ được tô màu. (c) Năm đồng xu 5: 5 đồng tiền."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

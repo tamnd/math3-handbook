@@ -1,3 +1,5 @@
 # The labels of figs/N6/n6-salg-opening.py in Vietnamese.
 '(a)~$X$ in three cells': '(a)~$X$ chia thành ba ô'
 '(b)~the unions of cells': '(b)~các hợp của các ô'
+alt:
+  n6-salg-opening: '(a) Các khung bo tròn A chứa các điểm 1, 2, 3, B chứa 4, 5, và C chứa 6, 7, 8. (b) Một sơ đồ hình lập phương: tập rỗng ở dưới cùng, trên đó là A, B, C, rồi A hợp B, A hợp C, B hợp C, và X ở trên cùng, nối với nhau bằng các đoạn thẳng.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.05pt" height="122.56pt" viewBox="0 0 374.05 122.56">
 <!-- figure a1-linearity-in-a-row from figs/A1/a1-linearity-in-a-row.py, function linearity; fig:linearity-in-a-row -->
-<metadata id="m3-figure">{"name": "a1-linearity-in-a-row", "source": "figs/A1/a1-linearity-in-a-row.py", "function": "linearity", "labels": ["fig:linearity-in-a-row"], "sha256": "54310cce50ebcc57fd3d762c43bae8e5d1ac9665dfec0df6c40f8faf6f55e4f0"}</metadata>
+<metadata id="m3-figure">{"name": "a1-linearity-in-a-row", "source": "figs/A1/a1-linearity-in-a-row.py", "function": "linearity", "labels": ["fig:linearity-in-a-row"], "sha256": "8cd1f21c29fd7a540fa848e68fd00508e392b65ec52c6581b02ba947f416ed61", "alt": "(a) Mũi tên u trên đường đáy, v từ gốc của u, w từ ngọn của v. Hình bình hành xám dựng trên u, v ghi 3; hình tô màu dựng trên u, w ở phía trên ghi 4.5. Thước bên cạnh chỉ các chiều cao 1 và 1.5. (b) Một hình bình hành dựng trên u và v + w, ghi 7.5, cùng thước ấy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

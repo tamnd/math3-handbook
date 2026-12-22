@@ -4,3 +4,7 @@
 '1 bed': '1 luống'
 '2 beds': '2 luống'
 '3 beds': '3 luống'
+alt:
+  s8-ltr-opening: 'Một hàng hình vuông xếp bằng que kem: 4 hình vuông, rồi ba dấu chấm cho phần bỏ qua, rồi thêm 2 hình vuông. Một dấu ngoặc dưới cả hàng ghi 100 hình vuông, và bên phải ghi bao nhiêu que?'
+  s8-ltr-words: 'Ba hàng hình vuông bằng que, hàng này dưới hàng kia, có 1, 2 và 3 hình vuông. Bên cạnh ghi: 1 nhân 3 + 1 = 4, 2 nhân 3 + 1 = 7 và 3 nhân 3 + 1 = 10.'
+  s8-ltr-practice: '(a) Các hàng 1, 2 và 3 hình tam giác xếp bằng que, lần lượt chĩa lên và chĩa xuống, hai hình cạnh nhau dùng chung một que. (b) Các khu vườn ghi 1 luống, 2 luống và 3 luống: một hàng luống màu sẫm ở giữa, có một vòng đá lát màu nhạt bao quanh. Các khu vườn dài 3, 4 và 5 ô và cao 3 ô.'

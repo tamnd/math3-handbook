@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="72.8pt" viewBox="0 0 377.76 72.8">
 <!-- figure s3-trn-game from figs/S3/s3-trn-game.py, function game; fig:trn-game -->
-<metadata id="m3-figure">{"name": "s3-trn-game", "source": "figs/S3/s3-trn-game.py", "function": "game", "labels": ["fig:trn-game"], "sha256": "7577d062b0f0fdd2e6fae6e6753b4ca5b26213ee7c5fd16c06a6a097b2d23251"}</metadata>
+<metadata id="m3-figure">{"name": "s3-trn-game", "source": "figs/S3/s3-trn-game.py", "function": "game", "labels": ["fig:trn-game"], "sha256": "80da73b0cba8e895e09c3f2d8fa9a2179f5fb7772e46317231f0b4324360b89a", "alt": "Bốn tấm thẻ trắng xếp thành hàng, mỗi thẻ ghi một phép nhân. (a) sinh đôi: 3 nhân 4 và 4 nhân 3. (b) không sinh đôi: 2 nhân 5 và 5 nhân 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

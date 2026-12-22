@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.91pt" height="152.96pt" viewBox="0 0 333.91 152.96">
 <!-- figure n6-salg-opening from figs/N6/n6-salg-opening.py, function opening; fig:salg-opening -->
-<metadata id="m3-figure">{"name": "n6-salg-opening", "source": "figs/N6/n6-salg-opening.py", "function": "opening", "labels": ["fig:salg-opening"], "sha256": "f0c34c35fee3891f05a4db1f170fa305809be2f399afc5db6b4a2f71cd89fd86", "alt": "Left: eight numbered dots in three shaded groups A, B and C. Right: a diagram of eight sets joined by lines, from the empty set at the bottom through A, B, C and their unions in pairs to the whole set at the top."}</metadata>
+<metadata id="m3-figure">{"name": "n6-salg-opening", "source": "figs/N6/n6-salg-opening.py", "function": "opening", "labels": ["fig:salg-opening"], "sha256": "ff96c35859574b2ebc817c7e57737c3592b73284afe6129fe1c9dc23a118a5b1"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

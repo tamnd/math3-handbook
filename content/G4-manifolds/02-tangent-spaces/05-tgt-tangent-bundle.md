@@ -21,7 +21,7 @@ Let $M$ be a smooth $n$-manifold. Then $TM$ has exactly one topology and smooth 
 :::
 
 ::: proof
-We check the conditions of the chart lemma @thm:smf-chart-lemma for the natural charts of all smooth charts of $M$.
+We check the conditions of the chart lemma (@thm:smf-chart-lemma) for the natural charts of all smooth charts of $M$.
 
 1. Each $\tilde{\varphi}$ is one to one, with the open image $\varphi(U) \times \mathbb{R}^n$ in $\mathbb{R}^{2n}$.
 2. For two charts, $\tilde{\varphi}\big( \pi^{-1}(U) \cap \pi^{-1}(V) \big) = \varphi(U \cap V) \times \mathbb{R}^n$, which is open.

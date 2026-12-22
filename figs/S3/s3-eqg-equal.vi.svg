@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.19pt" height="63.16pt" viewBox="0 0 302.19 63.16">
 <!-- figure s3-eqg-equal from figs/S3/s3-eqg-equal.py, function equal; fig:eqg-equal -->
-<metadata id="m3-figure">{"name": "s3-eqg-equal", "source": "figs/S3/s3-eqg-equal.py", "function": "equal", "labels": ["fig:eqg-equal"], "sha256": "7438c9c1a12b370aedceaab1d5254748b96eefc8a476e7ffe06a6ad29e5233ba"}</metadata>
+<metadata id="m3-figure">{"name": "s3-eqg-equal", "source": "figs/S3/s3-eqg-equal.py", "function": "equal", "labels": ["fig:eqg-equal"], "sha256": "d1bd8c1008f692ebe154fef9fb90e2d94e7e14da1c74516896361a19ebdd5df2", "alt": "Hai nhóm, mỗi nhóm 3 cái đĩa cùng cỡ có bánh tròn ở trên. (a) các nhóm bằng nhau, bên trái: mỗi đĩa 3 cái bánh. (b) không bằng nhau, bên phải: lần lượt 2, 4 và 3 cái bánh."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

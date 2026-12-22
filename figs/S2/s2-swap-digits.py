@@ -10,7 +10,11 @@ from s2kit import blocks, check
 U = 0.09
 
 
-@figure("s2-swap-digits", size=(FULL, 1.25), panels=2, ratios=(0.75, 1.25))
+ALT = ("Two groups of blocks side by side. (a) 246: 2 flats, 4 rods and 6 small cubes. (b) 642: 6 flats, 4 rods and "
+       "2 small cubes, a much longer row.")
+
+
+@figure("s2-swap-digits", size=(FULL, 1.25), panels=2, ratios=(0.75, 1.25), alt=ALT)
 def swap(a, b):
     for p, n in ((a, 246), (b, 642)):
         kid(p)

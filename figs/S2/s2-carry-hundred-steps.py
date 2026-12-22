@@ -13,7 +13,11 @@ G = 0.2
 W = blocks_width(3, 12, 6, u=U, gap=G)
 
 
-@figure("s2-carry-hundred-steps", size=(FULL, 2.6), panels=2, cols=1)
+ALT = ("(a) 3 flats, 12 rods and 6 small cubes, with a dashed line round 10 of the rods. (b) 4 flats, the last one "
+       "white, 2 rods and 6 small cubes.")
+
+
+@figure("s2-carry-hundred-steps", size=(FULL, 2.6), panels=2, cols=1, alt=ALT)
 def steps(a, b):
     kid(a)
     kid(b)

@@ -2,3 +2,5 @@
 'morning': 'buổi sáng'
 'afternoon': 'buổi chiều'
 'left': 'còn lại'
+alt:
+  s2-bar-two-steps: 'Một đoạn thẳng có số 400 trên dấu ngoặc ở trên, chia thành ba phần: 125, bên dưới ghi buổi sáng; 168, bên dưới ghi buổi chiều; và một dấu chấm hỏi, bên dưới ghi còn lại.'

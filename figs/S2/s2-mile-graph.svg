@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.57pt" height="138.89pt" viewBox="0 0 212.57 138.89">
 <!-- figure s2-mile-graph from figs/S2/s2-mile-graph.py, function graph; fig:s2-mile-graph -->
-<metadata id="m3-figure">{"name": "s2-mile-graph", "source": "figs/S2/s2-mile-graph.py", "function": "graph", "labels": ["fig:s2-mile-graph"], "sha256": "09386615a1da7ce3bcb0f042cc4e054ee15a2db2ba49aed615be4d9f56d7dd6e"}</metadata>
+<metadata id="m3-figure">{"name": "s2-mile-graph", "source": "figs/S2/s2-mile-graph.py", "function": "graph", "labels": ["fig:s2-mile-graph"], "sha256": "72eaa72892a19cb2bbb60fc8bda0bcc2606d3679109dccbd6cf13995f167bfd8", "alt": "A picture graph titled Apples we picked, with a row of apples for each day: Monday 3 apples, Tuesday 4 apples and a half apple, Wednesday 2 apples. Under the graph, a key shows one apple = 2 apples."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.54pt" height="104.58pt" viewBox="0 0 297.54 104.58">
 <!-- figure s3-shr-game from figs/S3/s3-shr-game.py, function game; fig:shr-game -->
-<metadata id="m3-figure">{"name": "s3-shr-game", "source": "figs/S3/s3-shr-game.py", "function": "game", "labels": ["fig:shr-game"], "sha256": "6f93d8bc1c919d2f80ea27c9a161b2f436c4494c6d39f135d6cc2a2afdd1f805"}</metadata>
+<metadata id="m3-figure">{"name": "s3-shr-game", "source": "figs/S3/s3-shr-game.py", "function": "game", "labels": ["fig:shr-game"], "sha256": "61e8af18d47c13241cd13ca75e7abe11b06beca679d7f99e7e1a1d829cd5ba8f", "alt": "Two triangles. (a) 4 and 8 at the bottom corners; the top corner is covered by a coloured thumb. (b) 42 at the top and 6 at the bottom left; the bottom right corner is covered by a thumb."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

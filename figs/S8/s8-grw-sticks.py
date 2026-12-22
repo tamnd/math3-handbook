@@ -21,7 +21,12 @@ def rule(n):
     return 3 * n + 1
 
 
-@figure("s8-grw-sticks", size=(FULL, 1.5))
+ALT_GRW_STICKS = ("Four rows of matchstick squares side by side, labelled step 1 to step 4. Step 1 is 1 square, "
+                  "step 2 is 2 squares in a row, step 3 is 3 and step 4 is 4. Neighbouring squares share the stick "
+                  "between them.")
+
+
+@figure("s8-grw-sticks", size=(FULL, 1.5), alt=ALT_GRW_STICKS)
 def sticks(c):
     kid(c)
     x = 0.0
@@ -32,7 +37,13 @@ def sticks(c):
         x += n * S + 0.6
 
 
-@figure("s8-grw-two-ways", size=(FULL, 1.8), panels=2)
+ALT_GRW_TWO_WAYS = ("Two copies of a row of 4 matchstick squares. (a) Lan's way: the 4 sticks of the first square "
+                    "are dark, and the other sticks come in groups of 3, one group for each other square. Under it: "
+                    "4 + 3 times 3 = 13. (b) Ben's way: only the left stick is dark, and the rest come in 4 groups "
+                    "of 3. Under it: 1 + 3 times 4 = 13.")
+
+
+@figure("s8-grw-two-ways", size=(FULL, 1.8), panels=2, alt=ALT_GRW_TWO_WAYS)
 def two_ways(a, b):
     n = 4
     kid(a)
@@ -60,7 +71,12 @@ def two_ways(a, b):
     b.caption = "Ben's way"
 
 
-@figure("s8-grw-double", size=(FULL, 2.4))
+ALT_GRW_DOUBLE = ("Top: two rows of 5 matchstick squares with a plus sign between them, and 32 at the right. "
+                  "Bottom: one row of 10 squares, with 31 at the right. The stick in the middle of it is dark, and "
+                  "an arrow points to it with the words one stick for both rows.")
+
+
+@figure("s8-grw-double", size=(FULL, 2.4), alt=ALT_GRW_DOUBLE)
 def double(c):
     kid(c)
     s = 0.42

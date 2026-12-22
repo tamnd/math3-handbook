@@ -1,0 +1,3 @@
+# The alt texts of the figures of figs/S2/s2-graph-game.py in Vietnamese.
+alt:
+  s2-graph-game: Sáu hàng, mỗi hàng một mặt xúc xắc từ 1 đến 6, bên phải là các vạch đếm. Mặt 1 có 3 vạch, mặt 2 có 4 vạch, mặt 3 có 2 vạch, mặt 4 có 4 vạch với một vạch thứ năm gạch chéo qua, mặt 5 có 3 vạch và mặt 6 có 3 vạch.

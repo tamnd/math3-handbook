@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160.96pt" height="86.84pt" viewBox="0 0 160.96 86.84">
 <!-- figure s2-meet-friends from figs/S2/s2-meet-friends.py, function meet; fig:three-friends -->
-<metadata id="m3-figure">{"name": "s2-meet-friends", "source": "figs/S2/s2-meet-friends.py", "function": "meet", "labels": ["fig:three-friends"], "sha256": "33d6487c258377b396525d396ce74e3f9161f9553c555a43ccde7f960a676118"}</metadata>
+<metadata id="m3-figure">{"name": "s2-meet-friends", "source": "figs/S2/s2-meet-friends.py", "function": "meet", "labels": ["fig:three-friends"], "sha256": "b065388209217696930741f9dc7d20dc53370f47d714c65ef68ad090f23d9347", "alt": "Ba bạn nhỏ đứng cạnh nhau, tên ghi bên dưới: Lan buộc hai búi tóc, Ben đội mũ lưỡi trai, và Kim cài nơ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -7,3 +7,8 @@
 'first die': 'xúc xắc thứ nhất'
 'the number on the die': 'số trên xúc xắc'
 'times': 'số lần'
+alt:
+  s8-chc-tally: 'Một biểu đồ cột. Trục ngang: số trên xúc xắc, từ 1 đến 6. Trục đứng: số lần, từ 0 đến 14. Các cột cao 9, 11, 10, 8, 12 và 10, số được ghi trong mỗi cột. Một đường nét đứt màu đỏ chạy ngang ở mức 10.'
+  s8-chc-table: 'Một bảng cộng: xúc xắc thứ nhất, từ 1 đến 6, ghi dọc bên trái, và xúc xắc thứ hai, từ 1 đến 6, ghi ngang phía trên. Mỗi ô ghi tổng, từ 2 ở góc trên bên trái đến 12 ở góc dưới bên phải. Sáu ô có số 7 nằm chéo từ góc trên bên phải xuống góc dưới bên trái và được tô màu xanh lam.'
+  s8-chc-race: 'Một bảng đua có 11 hàng cho các tổng từ 2 đến 12, 5 cột, và vạch đích màu đỏ ở bên phải. Mỗi con ngựa là một thẻ tròn: 3, 4, 10 và 11 ở cột 1, 5 và 9 ở cột 2, 6 và 8 ở cột 3, và 7 ở cột 4. Hàng 2 và hàng 12 không có thẻ nào.'
+  s8-chc-practice: '(a) Một vòng quay có 8 phần bằng nhau, mũi tên chỉ vào phần xanh lá. Đi vòng từ trên xuống: xanh lam, đỏ, xanh lam, cam, xanh lam, đỏ, xanh lam, xanh lá. (b) Một túi có hai hàng thẻ đếm: hàng trên 4 thẻ đỏ và 2 thẻ xanh lam, hàng dưới 4 thẻ xanh lam và 2 thẻ xanh lá.'

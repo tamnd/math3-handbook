@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.3pt" height="168.94pt" viewBox="0 0 358.3 168.94">
 <!-- figure s2-money-ways from figs/S2/s2-money-ways.py, function ways; fig:money-ways -->
-<metadata id="m3-figure">{"name": "s2-money-ways", "source": "figs/S2/s2-money-ways.py", "function": "ways", "labels": ["fig:money-ways"], "sha256": "0df01e8f29e6bb07db76050bf5e60846f7b680e19e1aee9028c4abb82c72539f"}</metadata>
+<metadata id="m3-figure">{"name": "s2-money-ways", "source": "figs/S2/s2-money-ways.py", "function": "ways", "labels": ["fig:money-ways"], "sha256": "f6ac359219ff389922349a7ae6dfdcb21ba9c787c9ee5d3b11e3005a827bcac3", "alt": "Three rows of money, each with the count on the right. (a) The coins 10, 10 and 5: 3 pieces. (b) A 20 note and a 5 coin: 2 pieces, in colour. (c) Five coins of 5: 5 pieces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -60,7 +60,7 @@
 <path clip-rule="nonzero" d="M 22 110 L 90 110 L 90 168.75 L 22 168.75 Z M 22 110 "/>
 </clipPath>
 <clipPath id="clip-4">
-<path clip-rule="nonzero" d="M 75 110 L 143 110 L 143 168.75 L 75 168.75 Z M 75 110 "/>
+<path clip-rule="nonzero" d="M 76 110 L 143 110 L 143 168.75 L 76 168.75 Z M 76 110 "/>
 </clipPath>
 <clipPath id="clip-5">
 <path clip-rule="nonzero" d="M 129 110 L 197 110 L 197 168.75 L 129 168.75 Z M 129 110 "/>
@@ -69,7 +69,7 @@
 <path clip-rule="nonzero" d="M 183 110 L 251 110 L 251 168.75 L 183 168.75 Z M 183 110 "/>
 </clipPath>
 <clipPath id="clip-7">
-<path clip-rule="nonzero" d="M 236 110 L 304 110 L 304 168.75 L 236 168.75 Z M 236 110 "/>
+<path clip-rule="nonzero" d="M 237 110 L 304 110 L 304 168.75 L 237 168.75 Z M 237 110 "/>
 </clipPath>
 </defs>
 <path fill="#caa0d0" d="M 81.62 26.54 C 81.62 13.28 70.87 2.52 57.61 2.52 C 44.34 2.52 33.59 13.28 33.59 26.54 C 33.59 39.81 44.34 50.56 57.61 50.56 C 70.87 50.56 81.62 39.81 81.62 26.54 Z M 81.62 26.54 "/>

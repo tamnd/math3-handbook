@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="150.33pt" height="126.85pt" viewBox="0 0 150.33 126.85">
 <!-- figure s3-bgr-school from figs/S3/s3-bgr-school.py, function school; fig:bgr-school -->
-<metadata id="m3-figure">{"name": "s3-bgr-school", "source": "figs/S3/s3-bgr-school.py", "function": "school", "labels": ["fig:bgr-school"], "sha256": "ff57a18af7464e3e1ed09142ae7d3c5c30863e0cd6243c86f386e00fcaf88af3"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bgr-school", "source": "figs/S3/s3-bgr-school.py", "function": "school", "labels": ["fig:bgr-school"], "sha256": "2fe35ab01de34ea7d24ab2e19ff1553d9ed83946bfa52c0255c204d750374bb4", "alt": "A bar graph lying on its side, titled How we come to school. The ways are listed down the left: walk, bus, car and bike. The scale along the bottom goes from 0 to 10 in ones. The bars reach 8, 5, 3 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

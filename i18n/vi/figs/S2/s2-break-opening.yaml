@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-break-opening.py in Vietnamese.
 '(a)~52 sticks': '(a)~52 que tính'
 '(b)~one bundle opened': '(b)~mở một bó'
+alt:
+  s2-break-opening: '(a) 52 que tính: 5 bó mười que, mỗi bó có dây buộc, và 2 que rời. (b) Mở một bó: 4 bó và 12 que rời, trong đó 10 que màu trắng.'

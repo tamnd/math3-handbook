@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.06pt" height="114.37pt" viewBox="0 0 188.06 114.37">
 <!-- figure s16-iso-larger-side from figs/S16/s16-iso-figs.py, function larger_side; fig:iso-larger-side -->
-<metadata id="m3-figure">{"name": "s16-iso-larger-side", "source": "figs/S16/s16-iso-figs.py", "function": "larger_side", "labels": ["fig:iso-larger-side"], "sha256": "5a836462d04dc1eb2ccfc41eb5cd55a4ec79ab2406c77e1c78d4d3579436006d"}</metadata>
+<metadata id="m3-figure">{"name": "s16-iso-larger-side", "source": "figs/S16/s16-iso-figs.py", "function": "larger_side", "labels": ["fig:iso-larger-side"], "sha256": "70b9f42d4eefd04f903fdde1999653606886749c9a1900d9d11ac4fb039acfdf", "alt": "Tam giác ABC: A ở trên bên trái, B ở dưới bên trái, C ở dưới bên phải. D nằm trên AC, gần C; AB và AD mỗi đoạn có một gạch. Một đoạn nét đứt BD. Các cung giống nhau đánh dấu góc ABD và góc ADB; một cung khác đánh dấu góc tại C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

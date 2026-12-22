@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.85pt" height="216.19pt" viewBox="0 0 374.85 216.19">
 <!-- figure s8-grw-practice from figs/S8/s8-grw-play.py, function practice; fig:grw-practice -->
-<metadata id="m3-figure">{"name": "s8-grw-practice", "source": "figs/S8/s8-grw-play.py", "function": "practice", "labels": ["fig:grw-practice"], "sha256": "2d3b9d3311431a99c643cab440cfe3c45fe51d345344d0ba720443e1b5601911"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-practice", "source": "figs/S8/s8-grw-play.py", "function": "practice", "labels": ["fig:grw-practice"], "sha256": "46c41e058db493f9edd7e324fc03d206cd2cbec6c03df696897cc032b97b1f63", "alt": "(a) Bước 1 đến bước 3: các khung vuông bằng gạch bao quanh một lỗ trống. Lỗ trống là 1 ô, rồi 2 nhân 2 ô, rồi 3 nhân 3 ô, và khung rộng một viên gạch. (b) Bước 1 đến bước 3: các hàng 1, 2 và 3 ngôi nhà bằng que diêm, mỗi nhà là một hình vuông có mái hình tam giác; hai nhà cạnh nhau dùng chung một bức tường."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

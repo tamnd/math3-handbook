@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-carry-pitfall.py in Vietnamese.
 '(a)~Ben: 613': '(a)~Ben: 613'
 '(b)~Kim: 63': '(b)~Kim: 63'
+alt:
+  s2-carry-pitfall: 'Hai lần phép tính 47 cộng 26 theo cột, đặt cạnh nhau. (a) Ben: dưới gạch ngang là 613. (b) Kim: dưới gạch ngang là 63.'

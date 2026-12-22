@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.58pt" height="48.71pt" viewBox="0 0 361.58 48.71">
 <!-- figure s2-swap-digits from figs/S2/s2-swap-digits.py, function swap; fig:swap-digits -->
-<metadata id="m3-figure">{"name": "s2-swap-digits", "source": "figs/S2/s2-swap-digits.py", "function": "swap", "labels": ["fig:swap-digits"], "sha256": "bbb0a2b277c116c01ba15dee52a4d5c620e928da792c3eff35fe87a90fb80cec"}</metadata>
+<metadata id="m3-figure">{"name": "s2-swap-digits", "source": "figs/S2/s2-swap-digits.py", "function": "swap", "labels": ["fig:swap-digits"], "sha256": "20096bc636d0f15ff5c2a4fcf9d1277fb6e37b326126093e229d5583549b2749", "alt": "Two groups of blocks side by side. (a) 246: 2 flats, 4 rods and 6 small cubes. (b) 642: 6 flats, 4 rods and 2 small cubes, a much longer row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

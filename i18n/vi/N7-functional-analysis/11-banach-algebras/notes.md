@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N7-functional-analysis/11-banach-algebras/notes.md
-source_hash: "2df30f1f"
+source_hash: "4bc638ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,4 +18,4 @@ N12 chứng minh định lý phổ cho các toán tử tự liên hợp bị ch�
 
 ## Sách khác
 
-Mathlib có các phần tử khả nghịch của một đại số Banach như một tập mở, `Units.isOpen`, với chuỗi `NormedRing.inverse_one_sub` [@mathlib2026]. Phổ là `spectrum`, với `spectrum.nonempty`, `spectrum.isCompact` và công thức Gelfand `spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius`. Định lý Gelfand-Mazur là `NormedRing.algEquivComplexOfComplete`. Không gian đặc trưng là `WeakDual.characterSpace`, với một instance `CompactSpace`, và biến đổi là `WeakDual.gelfandTransform`. Các C*-đại số là `CStarRing`, với `CStarRing.norm_star_mul_self`. Với một C*-đại số giao hoán, `gelfandTransform_isometry` và `gelfandTransform_bijective` cho @thm:gelf-naimark, và `gelfandStarTransform` là đẳng cấu. `IsSelfAdjoint.mem_spectrum_eq_re` và `IsStarNormal.spectralRadius_eq_nnNorm` là @prop:gelf-self-adjoint-real. Phép tính hàm liên tục là `cfc`, với định lý ánh xạ phổ `cfc_map_spectrum`. Mathlib không có dạng nào của bổ đề Wiener @thm:gelf-wiener.
+Mathlib có các phần tử khả nghịch của một đại số Banach như một tập mở, `Units.isOpen`, với chuỗi `NormedRing.inverse_one_sub` [@mathlib2026]. Phổ là `spectrum`, với `spectrum.nonempty`, `spectrum.isCompact` và công thức Gelfand `spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius`. Định lý Gelfand-Mazur là `NormedRing.algEquivComplexOfComplete`. Không gian đặc trưng là `WeakDual.characterSpace`, với một instance `CompactSpace`, và biến đổi là `WeakDual.gelfandTransform`. Các C*-đại số là `CStarRing`, với `CStarRing.norm_star_mul_self`. Với một C*-đại số giao hoán, `gelfandTransform_isometry` và `gelfandTransform_bijective` cho @thm:gelf-naimark, và `gelfandStarTransform` là đẳng cấu. `IsSelfAdjoint.mem_spectrum_eq_re` và `IsStarNormal.spectralRadius_eq_nnNorm` là @prop:gelf-self-adjoint-real. Phép tính hàm liên tục là `cfc`, với định lý ánh xạ phổ `cfc_map_spectrum`. Mathlib không có dạng nào của bổ đề Wiener (@thm:gelf-wiener).

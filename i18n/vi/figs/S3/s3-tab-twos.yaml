@@ -1,0 +1,3 @@
+# The alt texts of the figures of figs/S3/s3-tab-twos.py in Vietnamese.
+alt:
+  s3-tab-twos: 'Mười dòng xếp thành hai cột, mỗi cột năm dòng. Mỗi dòng có một phép nhân rồi đến các cặp chấm, mỗi cặp một chấm trên một chấm dưới: 1 nhân 2 bằng 2 với 1 cặp, 2 nhân 2 bằng 4 với 2 cặp, cứ thế đến 10 nhân 2 bằng 20 với 10 cặp. Cột trái từ 1 đến 5 cặp, cột phải từ 6 đến 10 cặp.'

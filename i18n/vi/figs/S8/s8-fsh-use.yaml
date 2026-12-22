@@ -14,3 +14,9 @@
 'test 4': 'bài 4'
 '(a)~four towers': '(a)~bốn tháp'
 '(b)~five towers': '(b)~năm tháp'
+alt:
+  s8-fsh-missing: Các tháp khối ghi bài 1 đến bài 4. Bài 1 có 6 khối, bài 2 có 8 khối và bài 3 có 5 khối, số được ghi phía trên mỗi tháp. Bài 4 là một tháp cao gồm các chỗ trống nét đứt, trên đỉnh có dấu chấm hỏi. Một đường nét đứt ghi trung bình cộng 7 chạy ngang.
+  s8-fsh-jumps: 'Hai tia số từ 90 đến 120 cm, cái này ở trên cái kia. Kim, 3 lần nhảy: các chấm ở 105, 110 và 115, và một cái nêm ghi trung bình cộng 110 ở trên 110. Ben, 4 lần nhảy: các chấm ở 95, 100, 110 và 115, và một cái nêm ghi trung bình cộng 105 ở trên 105.'
+  s8-fsh-pocket: Năm cột cho các bạn A đến E, trên đỉnh ghi số tiền 2, 2, 3, 3 và 40. Bốn cột đầu rất thấp, còn cột E rất cao. Một đường nét đứt ghi trung bình cộng 10 chạy ngang, cao hơn hẳn bốn cột thấp.
+  s8-fsh-game: 'Bên trái: một con xúc xắc ra 6, ghi số đích. Ở giữa: năm thẻ xếp thành hàng, 2, 9, 5, 10 và 4, ghi thẻ trên tay: chọn 3 thẻ; các thẻ 9, 5 và 4 được khoanh. Bên phải: (9 + 5 + 4) chia 3 = 6.'
+  s8-fsh-practice: 'Các tháp khối đứng trên một đường kẻ, số khối được ghi phía trên mỗi tháp. (a) Bốn tháp: A 5, B 9, C 2 và D 8. (b) Năm tháp: P 3, Q 7, R 5, S 6 và T 4.'

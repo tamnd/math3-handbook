@@ -66,7 +66,12 @@ def names(c, pts):
         c.point(p, n, pos=pos)
 
 
-@figure("s16-ara-opening", size=(3.2, 1.5), panels=2)
+ALT_ARA_OPENING = ("(a) An L of three shaded unit squares, two side by side and one on top of the left one, with "
+                   "dashed lines between them; one bottom edge is marked 1. (b) A larger shaded square with a "
+                   "question mark inside, its side marked square root of 3.")
+
+
+@figure("s16-ara-opening", size=(3.2, 1.5), panels=2, alt=ALT_ARA_OPENING)
 def opening(a, b):
     L = [P(0, 0), P(2, 0), P(2, 1), P(1, 1), P(1, 2), P(0, 2)]
     assert abs(area(*L) - 3) < TOL
@@ -87,7 +92,12 @@ def opening(a, b):
 HEX = [P(0, 0), P(4, 0), P(4, 2.2), P(2.2, 1.2), P(1.2, 2.6), P(0, 2)]
 
 
-@figure("s16-ara-regions", size=(3.7, 1.4), panels=2)
+ALT_ARA_REGIONS = ("A six-sided region dented at the top, drawn twice. (a) Cuts from the bottom left corner to the "
+                   "peak and the dent, and from the dent to the bottom right corner and a base point. (b) Cuts from "
+                   "the dent to the top left, bottom left and bottom right corners.")
+
+
+@figure("s16-ara-regions", size=(3.7, 1.4), panels=2, alt=ALT_ARA_REGIONS)
 def regions(a, b):
     V = HEX
     M = P(2, 0)
@@ -103,7 +113,12 @@ def regions(a, b):
     b.caption = "four triangles"
 
 
-@figure("s16-ara-rectangle", size=(3.3, 1.5), panels=2)
+ALT_ARA_RECTANGLE = ("(a) A rectangle marked 3 and 2, ruled into unit squares. (b) A square marked 1 on two sides, "
+                     "ruled into 9 small squares, with 2 at the bottom left shaded. Label: 2/3 times 1/3 equals "
+                     "2/9.")
+
+
+@figure("s16-ara-rectangle", size=(3.3, 1.5), panels=2, alt=ALT_ARA_RECTANGLE)
 def rectangle(a, b):
     a.polygon([P(0, 0), P(3, 0), P(3, 2), P(0, 2)], fill=tint("series1", 0.82))
     for x in (1, 2):
@@ -150,7 +165,12 @@ def parallelogram_panel(c, Aa, B, D, overlap=False):
               (D1, "D'", "below"), (C1, "C'", "below right")])
 
 
-@figure("s16-ara-parallelogram", size=(4.8, 1.5), panels=2, ratios=(1.0, 1.05))
+ALT_ARA_PARALLELOGRAM = ("Two parallelograms ABCD on base AB. Dashed heights with right-angle marks: DD', marked h, "
+                         "and CC' to AB extended. (a) D' between A and B; AD'D and BC'C shaded. (b) D' on the base "
+                         "of shaded BC'C.")
+
+
+@figure("s16-ara-parallelogram", size=(4.8, 1.5), panels=2, ratios=(1.0, 1.05), alt=ALT_ARA_PARALLELOGRAM)
 def parallelogram(a, b):
     parallelogram_panel(a, P(0, 0), P(4, 0), P(1.3, 2))
     a.caption = "$D'$ between $A$ and $B$"
@@ -160,7 +180,12 @@ def parallelogram(a, b):
     b.caption = "$D'$ beyond $B$"
 
 
-@figure("s16-ara-triangle", size=(4.5, 1.5), panels=2)
+ALT_ARA_TRIANGLE = ("(a) Shaded ABC, C above A, dashed CD and BD; diagonals AD and BC cross at M, one tick on each "
+                    "half of AD, two on each half of BC. (b) Shaded ABC, AB marked b; dashed height CH, marked h, "
+                    "perpendicular to AB extended.")
+
+
+@figure("s16-ara-triangle", size=(4.5, 1.5), panels=2, alt=ALT_ARA_TRIANGLE)
 def triangle(a, b):
     Aa, B, C = P(0, 0), P(4, 0), P(1.3, 2.2)
     M = mid(B, C)
@@ -190,7 +215,12 @@ def triangle(a, b):
     b.caption = "the height outside"
 
 
-@figure("s16-ara-trapezoid", size=(2.6, 1.4))
+ALT_ARA_TRAPEZOID = ("The trapezoid ABCD, AB at the bottom marked a, DC at the top marked c, split by AC into two "
+                     "shaded triangles. A dashed height h drops from C to AB with a right-angle mark; another rises "
+                     "at A to a dotted extension of DC.")
+
+
+@figure("s16-ara-trapezoid", size=(2.6, 1.4), alt=ALT_ARA_TRAPEZOID)
 def trapezoid(c):
     Aa, B, C, D = P(0, 0), P(5, 0), P(3.8, 2), P(1, 2)
     h = 2.0
@@ -210,7 +240,12 @@ def trapezoid(c):
     names(c, [(Aa, "A", "below left"), (B, "B", "below right"), (C, "C", "above right"), (D, "D", "above")])
 
 
-@figure("s16-ara-same-base", size=(4.8, 1.6), panels=2)
+ALT_ARA_SAME_BASE = ("(a) AB and, above it, a line m through P, Q and R; the triangles ABP, ABQ and ABR are in "
+                     "three colours. (b) The quadrilateral ABCD with AB extended to E, dashed BD and CE, and AED "
+                     "shaded. Label: CE parallel to BD.")
+
+
+@figure("s16-ara-same-base", size=(4.8, 1.6), panels=2, alt=ALT_ARA_SAME_BASE)
 def same_base(a, b):
     Aa, B = P(0, 0), P(3, 0)
     tops = [P(0.6, 1.8), P(2.2, 1.8), P(4.4, 1.8)]

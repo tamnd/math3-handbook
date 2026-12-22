@@ -6,3 +6,7 @@
 'one stick for both rows': 'một que cho cả hai hàng'
 '(a)~Lan''s way': '(a)~cách của Lan'
 '(b)~Ben''s way': '(b)~cách của Ben'
+alt:
+  s8-grw-sticks: Bốn hàng hình vuông bằng que diêm đặt cạnh nhau, ghi bước 1 đến bước 4. Bước 1 là 1 hình vuông, bước 2 là 2 hình vuông thành hàng, bước 3 là 3 và bước 4 là 4. Hai hình vuông cạnh nhau dùng chung que ở giữa.
+  s8-grw-two-ways: 'Hai bản của một hàng 4 hình vuông bằng que diêm. (a) Cách của Lan: 4 que của hình vuông đầu tiên màu sẫm, các que còn lại chia thành nhóm 3 que, mỗi hình vuông còn lại một nhóm. Bên dưới: 4 + 3 nhân 3 = 13. (b) Cách của Ben: chỉ que bên trái màu sẫm, phần còn lại là 4 nhóm 3 que. Bên dưới: 1 + 3 nhân 4 = 13.'
+  s8-grw-double: 'Ở trên: hai hàng 5 hình vuông bằng que diêm, giữa hai hàng là dấu cộng, bên phải ghi 32. Ở dưới: một hàng 10 hình vuông, bên phải ghi 31. Que ở giữa hàng này màu sẫm, có mũi tên chỉ vào với dòng chữ một que cho cả hai hàng.'

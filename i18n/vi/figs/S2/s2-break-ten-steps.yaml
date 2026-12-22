@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-break-ten-steps.py in Vietnamese.
 '(b)~4 tens, 12 ones': '(b)~4 chục, 12 đơn vị'
 '(c)~take away 17': '(c)~lấy đi 17'
+alt:
+  s2-break-ten-steps: 'Ba nhóm khối đặt cạnh nhau. (a) 52: 5 thanh và 2 khối nhỏ. (b) 4 chục, 12 đơn vị: 4 thanh và 12 khối nhỏ, trong đó 10 khối màu trắng. (c) Lấy đi 17: cũng các khối đó, với 1 thanh và 7 khối nhỏ bị gạch chéo.'

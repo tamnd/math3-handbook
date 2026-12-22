@@ -27,3 +27,9 @@
 '(a)~the pets of 40 children': '(a)~vật nuôi của 40 bạn'
 'cm': 'cm'
 '(b)~the heights of three plants': '(b)~chiều cao của ba cái cây'
+alt:
+  s8-wgr-four: 'Bốn biểu đồ nhỏ. (a) Một biểu đồ cột, thang đo từ 0 đến 8: táo 8, lê 5, mận 3. (b) Một biểu đồ đoạn thẳng, trục ngang là giờ từ 8 đến 16, trục đứng từ 12 đến 22: 14, 17, 20, 21, rồi giảm xuống 19. (c) Một biểu đồ hình quạt tròn không ghi chữ: một nửa, một phần tư và hai hình quạt nhỏ hơn. (d) Năm chấm ở 0 đến 4 theo chiều ngang, mỗi chấm cao hơn chấm trước một bậc, nằm trên một đường thẳng.'
+  s8-wgr-cut: 'Hai biểu đồ cột về cùng các số phiếu của Kim, Ben và Mai: 48, 50 và 52. (a) Thang đo đi từ 0 đến 60, và ba cột trông gần như cao bằng nhau. (b) Thang đo đi từ 46 đến 52, nên cột của Kim ngắn còn cột của Mai trông cao hơn nhiều.'
+  s8-wgr-picture: '(a) Mẹo đánh lừa: một hộp nhỏ ghi Ben: 10 kg bên cạnh một hộp lớn ghi Mai: 20 kg, cao gấp đôi và rộng gấp đôi. (b) Công bằng: Ben có 1 hộp và Mai có 2 hộp cùng cỡ, với chú thích một hộp = 10 kg.'
+  s8-wgr-game: Một biểu đồ cột về số ô tô, với các cột đỏ, xanh lam và xanh lá. Các vạch thang đo 0, 5, 10, 50 và 100 cách đều nhau. Cột đỏ cao tới 10, cột xanh lam tới 50 và cột xanh lá tới 100. Mỗi cột được tô đúng màu mà nó ghi.
+  s8-wgr-practice: '(a) Một biểu đồ hình quạt tròn về vật nuôi của 40 bạn, không ghi số: chó chiếm nửa bên phải, mèo chiếm một phần tư phía dưới bên trái, còn cá và thỏ chia đều một phần tư phía trên bên trái thành hai hình quạt. (b) Một biểu đồ cột về chiều cao của ba cái cây tính bằng cm, thang đo từ 90 đến 100: A 92, B 95, C 98.'

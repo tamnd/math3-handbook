@@ -22,7 +22,11 @@ def bus(c, x, y):
     return SEATS
 
 
-@figure("s3-bts-opening", size=(FULL, 1.1))
+ALT = ("Three buses side by side, each with a row of 5 windows, a door at the front, two wheels, and the number 32 "
+       "on its side.")
+
+
+@figure("s3-bts-opening", size=(FULL, 1.1), alt=ALT)
 def opening(c):
     kid(c)
     seats = sum(bus(c, k * 3.7, 0.0) for k in range(3))

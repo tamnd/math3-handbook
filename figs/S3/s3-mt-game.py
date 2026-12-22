@@ -19,7 +19,12 @@ def wins(taken):
     return any(all(BOARD[i][j] in taken for i, j in line) for line in lines)
 
 
-@figure("s3-mt-game", size=(2.6, 2.6))
+ALT = ("A board of 4 rows of 4 squares. Top row: 24, a dark counter, 45, 32. Second row: a white counter, 54, 21, "
+       "28. Third row: 18, two dark counters, 15. Bottom row: two white counters, 36, 48. The counters hide the "
+       "numbers under them.")
+
+
+@figure("s3-mt-game", size=(2.6, 2.6), alt=ALT)
 def game(c):
     kid(c)
     products = {a * b for a in range(3, 10) for b in range(3, 10)}

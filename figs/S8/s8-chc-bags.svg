@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.91pt" height="112.08pt" viewBox="0 0 279.91 112.08">
 <!-- figure s8-chc-bags from figs/S8/s8-chc-chance.py, function bags; fig:chc-bags -->
-<metadata id="m3-figure">{"name": "s8-chc-bags", "source": "figs/S8/s8-chc-chance.py", "function": "bags", "labels": ["fig:chc-bags"], "sha256": "47c8bbf430a80eb79685098273ea520ec3579b35d3446b6f95fd7e5369b7a426"}</metadata>
+<metadata id="m3-figure">{"name": "s8-chc-bags", "source": "figs/S8/s8-chc-chance.py", "function": "bags", "labels": ["fig:chc-bags"], "sha256": "cf9a6d8c99dae7b00718caa20987bef4c2d03b6e1152ee13799b9a9d83b06db6", "alt": "Two bags of round counters side by side. (a) Bag A: one row of 2 red and 3 blue counters. (b) Bag B: two rows of 5 counters, the top row 3 red and 2 blue, the bottom row 5 blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

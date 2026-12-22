@@ -1,6 +1,6 @@
 """S3, Chapter 3, fig:tab-opening. The opening story: 6 pairs of shoes by the classroom door.
 
-Method: a shoe is seen from above: a rounded sole (a polygon from an oval and a narrower heel) with a lace line; a left shoe is the mirror of a right shoe, and the two shoes of a pair stand close together. The code counts the shoes it draws and checks 12.
+Method: a shoe is seen from above: a rounded sole (a polygon from an oval and a narrower heel) with two lace lines; a left shoe is the mirror of a right shoe, and the two shoes of a pair stand close together. The code counts the shoes it draws and checks 12.
 """
 import numpy as np
 
@@ -24,7 +24,11 @@ def shoe(c, x, y, left):
     c.segment((x - 0.07, y - 0.08), (x + 0.07, y - 0.08), color="ink", width=THIN)
 
 
-@figure("s3-tab-opening", size=(WIDE, 1.1))
+ALT = ("6 pairs of shoes in a row, seen from above. In each pair the two shoes stand close together, and each shoe "
+       "has two lace lines.")
+
+
+@figure("s3-tab-opening", size=(WIDE, 1.1), alt=ALT)
 def opening(c):
     kid(c)
     n = 0

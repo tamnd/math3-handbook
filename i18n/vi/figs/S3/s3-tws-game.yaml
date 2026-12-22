@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-tws-game.py in Vietnamese.
 'pencil': 'bút chì'
 'rubber': 'cục tẩy'
+alt:
+  s3-tws-game: 'Từ trái sang phải: một cái bút chì, trên có nhãn giá 4, dưới ghi bút chì; một cục tẩy có nhãn giá 3, dưới ghi cục tẩy; và hai con xúc xắc ra 3 và 5.'

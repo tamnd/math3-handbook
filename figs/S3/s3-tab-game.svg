@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.27pt" height="133.38pt" viewBox="0 0 318.27 133.38">
 <!-- figure s3-tab-game from figs/S3/s3-tab-game.py, function game; fig:tab-game -->
-<metadata id="m3-figure">{"name": "s3-tab-game", "source": "figs/S3/s3-tab-game.py", "function": "game", "labels": ["fig:tab-game"], "sha256": "2b98b95dd35ed23ecb4e9892ecc2d21b2e7c71260e030ad99e2b291b40d68b78"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-game", "source": "figs/S3/s3-tab-game.py", "function": "game", "labels": ["fig:tab-game"], "sha256": "0891d37aaf0c17c266d8c8578baaf320b7b07000a8fed156846ecd9201c352a5", "alt": "(a) the roll: a die with 3 dots, with steps under it, and a die with 5 dots, with table of 10 under it; below them, 3 times 10 equals 30. (b) Lan's card: 3 rows of 3 numbers, 4, 15, 30; 18, 45, 70; 12, 25, 100; the 30 is crossed out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

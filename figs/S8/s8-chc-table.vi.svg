@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.88pt" height="178.22pt" viewBox="0 0 223.88 178.22">
 <!-- figure s8-chc-table from figs/S8/s8-chc-dice.py, function table; fig:chc-table -->
-<metadata id="m3-figure">{"name": "s8-chc-table", "source": "figs/S8/s8-chc-dice.py", "function": "table", "labels": ["fig:chc-table"], "sha256": "cf462268d99c40a31439447dd391b6ed57288c10c4a37ca057b0fc08b95983a2"}</metadata>
+<metadata id="m3-figure">{"name": "s8-chc-table", "source": "figs/S8/s8-chc-dice.py", "function": "table", "labels": ["fig:chc-table"], "sha256": "f74bc3383064fd47570f982f1068802a743d6b5ec1e7dcf75978919f577b126d", "alt": "Một bảng cộng: xúc xắc thứ nhất, từ 1 đến 6, ghi dọc bên trái, và xúc xắc thứ hai, từ 1 đến 6, ghi ngang phía trên. Mỗi ô ghi tổng, từ 2 ở góc trên bên trái đến 12 ở góc dưới bên phải. Sáu ô có số 7 nằm chéo từ góc trên bên phải xuống góc dưới bên trái và được tô màu xanh lam."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

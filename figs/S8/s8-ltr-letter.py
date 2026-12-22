@@ -17,7 +17,12 @@ from s8kit_ltr import card, check, cup, table_legs
 check("step 100", 3 * 100 + 1, 301)
 
 
-@figure("s8-ltr-swap", size=(4.6, 1.9))
+ALT_LTR_SWAP = ("The rule 3 times, a card with n, +1. An arrow takes the n card out to a dashed place at the top "
+                "left, and another arrow brings a card 100 down into its place. On the right: = 3 times 100 + 1 = "
+                "301.")
+
+
+@figure("s8-ltr-swap", size=(4.6, 1.9), alt=ALT_LTR_SWAP)
 def swap(c):
     kid(c)
     x = 1.1
@@ -32,13 +37,21 @@ def swap(c):
     c.arrow((x - 0.3, 0.32), (x - 0.85, 0.9), width=0.6, color="muted")
 
 
-@figure("s8-ltr-order", size=(FULL, 1.7))
+ALT_LTR_ORDER = ("Two machines in a row, times 3 then +1. Over the arrows are n going in, 3n between the machines "
+                 "and 3n + 1 coming out. Under them are the numbers 100, 300 and 301.")
+
+
+@figure("s8-ltr-order", size=(FULL, 1.7), alt=ALT_LTR_ORDER)
 def order(c):
     kid(c)
     machine(c, [r"\times 3", "+ 1"], ["n", "3n", "3n + 1"], under=["100", "300", "301"], w=1.2, gap=1.25)
 
 
-@figure("s8-ltr-cups", size=(FULL, 1.9), panels=3, ratios=(1.1, 1, 1))
+ALT_LTR_CUPS = ("Three panels, each with 3 cups and 1 counter beside them. (a) 3n + 1: each cup is marked n. (b) n "
+                "= 2: 7, with 2 counters in each cup. (c) n = 5: 16, with 5 counters in each cup.")
+
+
+@figure("s8-ltr-cups", size=(FULL, 1.9), panels=3, ratios=(1.1, 1, 1), alt=ALT_LTR_CUPS)
 def cups(a, b, d):
     for cv, n, cap in ((a, None, r"$3n + 1$"), (b, 2, r"$n = 2$: 7"), (d, 5, r"$n = 5$: 16")):
         kid(cv)
@@ -56,7 +69,11 @@ def cups(a, b, d):
         cv.caption = cap
 
 
-@figure("s8-ltr-legs", size=(FULL, 1.8))
+ALT_LTR_LEGS = ("Tables drawn side by side in three groups, labelled 1 table: 4 legs, 2 tables: 8 legs and 3 "
+                "tables: 12 legs. Each table is a flat top on 4 legs.")
+
+
+@figure("s8-ltr-legs", size=(FULL, 1.8), alt=ALT_LTR_LEGS)
 def legs(c):
     kid(c)
     x = 0.0
@@ -71,7 +88,12 @@ def legs(c):
         x += t * 1.35 + 0.35
 
 
-@figure("s8-ltr-back", size=(FULL, 1.6))
+ALT_LTR_BACK = ("A number line with 0, 4, 7, 10, 13 and 16 marked. Dots at 7, 10, 13 and 16 are joined by hops of "
+                "+3 above the line. A grey hop of minus 3 below the line goes back from 7 to a ring at 4, labelled "
+                "step 0.")
+
+
+@figure("s8-ltr-back", size=(FULL, 1.6), alt=ALT_LTR_BACK)
 def back(c):
     kid(c)
     u = 0.28

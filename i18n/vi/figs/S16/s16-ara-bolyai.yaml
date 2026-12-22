@@ -6,3 +6,7 @@
 '(b)~a chain of steps': '(b)~một chuỗi các bước'
 '(a)~three pieces': '(a)~ba mảnh'
 '(b)~the same pieces': '(b)~cùng các mảnh đó'
+alt:
+  s16-ara-triangle-rectangle: (a) Tam giác ABC được MN và CP, vuông góc với MN tại P, cắt thành ba mảnh tô màu. (b) Hình chữ nhật ABN'M', M và N nằm trên cạnh trên, có dấu góc vuông tại M' và N'. Một đường viền chấm chấm cho thấy phần đỉnh cũ.
+  s16-ara-shear: (a) ABCD nét liền và ABEF nét đứt trên AB, các điểm D, F, C, E theo thứ tự đó trên cạnh trên. (b) Một hình chữ nhật tô màu trên AB, dưới đường thẳng m, một hình dài và hẹp ABCD có D và C ở xa bên phải trên m, và các hình bình hành nét đứt ở giữa.
+  s16-ara-given-side: (a) Hai nửa hình chữ nhật tô màu, đặt chồng lên nhau, rồi đặt cạnh nhau. (b) Hình chữ nhật ABCD và hình bình hành nét đứt ABEF, F trên DC, E ở ngoài C, AF ghi c. (c) ABEF với AF ghi c, và một hình chữ nhật nằm nghiêng dựng trên AF, ở phía dưới, có dấu góc vuông tại A.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.94pt" height="114.96pt" viewBox="0 0 213.94 114.96">
 <!-- figure s16-cns-divide from figs/S16/s16-cns-figs.py, function divide; fig:cns-divide -->
-<metadata id="m3-figure">{"name": "s16-cns-divide", "source": "figs/S16/s16-cns-figs.py", "function": "divide", "labels": ["fig:cns-divide"], "sha256": "d2ebb0e6c0bd89fcede17a9031131637af8a96881bc4bfac47e9cf36c0d57170"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cns-divide", "source": "figs/S16/s16-cns-figs.py", "function": "divide", "labels": ["fig:cns-divide"], "sha256": "b0f043d78f254487473b280e44151afaa028304e5f25adcbabed4aaf1f21d4ba", "alt": "AB along the bottom and a ray from A rising to the right, with A1 to A5 at equal steps. A5B is drawn, and dashed lines from A1 to A4, parallel to A5B, meet AB at B1, B2, B3 and B4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

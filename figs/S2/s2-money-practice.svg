@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.59pt" height="142.97pt" viewBox="0 0 374.59 142.97">
 <!-- figure s2-money-practice from figs/S2/s2-money-practice.py, function practice; fig:money-practice -->
-<metadata id="m3-figure">{"name": "s2-money-practice", "source": "figs/S2/s2-money-practice.py", "function": "practice", "labels": ["fig:money-practice"], "sha256": "8684258010dc128cbb2ec1498d99b468321bfb94e7f00aabd95e20b2eafda424"}</metadata>
+<metadata id="m3-figure">{"name": "s2-money-practice", "source": "figs/S2/s2-money-practice.py", "function": "practice", "labels": ["fig:money-practice"], "sha256": "be33f61baea55c4964abb821faaa10dce675bc676d618bd543e641a26102b924", "alt": "Three rows of money. (a) The coins 10, 10, 10, 5 and 1. (b) A 50 note, a 20 note and the coins 2, 2 and 2. (c) The notes 100, 50 and 20 and the coins 10, 5 and 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

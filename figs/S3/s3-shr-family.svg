@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.7pt" height="109.04pt" viewBox="0 0 238.7 109.04">
 <!-- figure s3-shr-family from figs/S3/s3-shr-family.py, function family; fig:shr-family -->
-<metadata id="m3-figure">{"name": "s3-shr-family", "source": "figs/S3/s3-shr-family.py", "function": "family", "labels": ["fig:shr-family"], "sha256": "d876a08742a8f0ae4b414fbd6ecd2e2f71f8d49ef7f79498e5073fcb13c96e8a"}</metadata>
+<metadata id="m3-figure">{"name": "s3-shr-family", "source": "figs/S3/s3-shr-family.py", "function": "family", "labels": ["fig:shr-family"], "sha256": "23ac129a713a87a64b46e30e99d823022ab46311ab4e63221cb64152dcc1b33f", "alt": "On the left, a large triangle with 24 near the top corner, 4 near the bottom left corner and 6 near the bottom right corner. On the right, four lines: 6 times 4 equals 24, 4 times 6 equals 24, 24 divided by 6 equals 4, 24 divided by 4 equals 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

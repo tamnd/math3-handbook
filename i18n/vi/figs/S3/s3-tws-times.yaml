@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-tws-times.py in Vietnamese.
 'Ben': 'Ben'
 'Kim': 'Kim'
+alt:
+  s3-tws-times: 'Hai đoạn, tên ghi ở bên trái. Ben: một phần ghi 5. Kim, ở dưới: 3 phần ghi 5, mỗi phần dài bằng đoạn của Ben, dưới cả đoạn có dấu ngoặc và dấu chấm hỏi.'

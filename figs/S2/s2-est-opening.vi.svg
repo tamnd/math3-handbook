@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.26pt" height="96.07pt" viewBox="0 0 320.26 96.07">
 <!-- figure s2-est-opening from figs/S2/s2-est-opening.py, function opening; fig:est-opening -->
-<metadata id="m3-figure">{"name": "s2-est-opening", "source": "figs/S2/s2-est-opening.py", "function": "opening", "labels": ["fig:est-opening"], "sha256": "21d82c8721a3a4b8f226e2bcf59ed4b627c268d49f4638f5736aa9b9fcc9446e"}</metadata>
+<metadata id="m3-figure">{"name": "s2-est-opening", "source": "figs/S2/s2-est-opening.py", "function": "opening", "labels": ["fig:est-opening"], "sha256": "f5fe9d969ab1d4b8472479c1b634d51553a3ba669e31c60941444e63637b3739", "alt": "(a) Bài làm của Ben: 286 cộng 315 theo cột, không có số nhớ, dưới gạch ngang là 5911. (b) Phép ước lượng của Lan: một tia số từ 0 đến 1000 có một vạch ở mỗi trăm, với hai bước nhảy +300, từ 0 đến 300 và từ 300 đến một chấm ở 600."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

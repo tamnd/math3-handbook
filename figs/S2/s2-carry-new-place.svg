@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.32pt" height="127.14pt" viewBox="0 0 224.32 127.14">
 <!-- figure s2-carry-new-place from figs/S2/s2-carry-new-place.py, function new_place; fig:carry-new-place -->
-<metadata id="m3-figure">{"name": "s2-carry-new-place", "source": "figs/S2/s2-carry-new-place.py", "function": "new_place", "labels": ["fig:carry-new-place"], "sha256": "a293ddb94557054ae8389d5fc395704ceecb4910d7ce09ecf2cb0d84518f1255"}</metadata>
+<metadata id="m3-figure">{"name": "s2-carry-new-place", "source": "figs/S2/s2-carry-new-place.py", "function": "new_place", "labels": ["fig:carry-new-place"], "sha256": "db12ab6b13e5127dcc19891e5830fb491935d13fcc60c6fc54d11584609e544b", "alt": "Two sums in columns, side by side, each with a small carried 1 over the tens and over the hundreds. (a) 85 plus 47, with 132 under the line. (b) 365 plus 35, with 400 under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

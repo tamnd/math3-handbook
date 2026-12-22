@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.79pt" height="75.61pt" viewBox="0 0 370.79 75.61">
 <!-- figure s2-ready-pictures from figs/S2/s2-ready-pictures.py, function ready; fig:ready-pictures -->
-<metadata id="m3-figure">{"name": "s2-ready-pictures", "source": "figs/S2/s2-ready-pictures.py", "function": "ready", "labels": ["fig:ready-pictures"], "sha256": "e253b50b21e074be49fdeb30f80461abee7db3785c63cf723a35766679db4a4b"}</metadata>
+<metadata id="m3-figure">{"name": "s2-ready-pictures", "source": "figs/S2/s2-ready-pictures.py", "function": "ready", "labels": ["fig:ready-pictures"], "sha256": "7d639fe2685194f97b27f8ae79c42bea2e5ff5ca7eb07c8c03dc16c646ddb4d8", "alt": "Three pictures side by side. (a) Sticks: 3 bundles of ten and 6 loose sticks. (b) A clock: the long hand points to the 6 and the short hand is half way between the 4 and the 5. (c) A pencil and clips: a pencil over a row of 5 paper clips end to end, as long as the row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

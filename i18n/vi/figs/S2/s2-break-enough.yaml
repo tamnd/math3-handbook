@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-break-enough.py in Vietnamese.
 '(a)~take away 2 tens and 3 ones': '(a)~lấy đi 2 chục và 3 đơn vị'
 '(b)~in columns': '(b)~theo cột'
+alt:
+  s2-break-enough: '(a) Các khối: 5 thanh và 8 khối nhỏ, trong đó 2 thanh cuối và 3 khối nhỏ bị gạch chéo; dòng chữ ghi lấy đi 2 chục và 3 đơn vị. (b) Phép trừ theo cột: 58 trừ 23, dưới gạch ngang là kết quả 35.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="137.62pt" height="174.96pt" viewBox="0 0 137.62 174.96">
 <!-- figure a1-cross-area from figs/A1/a1-cross-area.py, function cross_area; fig:cross-area -->
-<metadata id="m3-figure">{"name": "a1-cross-area", "source": "figs/A1/a1-cross-area.py", "function": "cross_area", "labels": ["fig:cross-area"], "sha256": "c1a349f0ae1e3b3911cc0caaf33377b675d0e5a29ce9c9826b947bb32e823aa1"}</metadata>
+<metadata id="m3-figure">{"name": "a1-cross-area", "source": "figs/A1/a1-cross-area.py", "function": "cross_area", "labels": ["fig:cross-area"], "sha256": "afebf61065714b2e7f9d7e541b41de64ff808d40a025645168793ddad435dad9", "alt": "Axes x, y, z. Arrows u along the x axis and v in the floor span a shaded parallelogram marked area 3. The arrow u cross v = (0, 0, 3) rises along the z axis, with a right-angle mark at its foot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

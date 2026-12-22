@@ -26,7 +26,12 @@ assert N @ EYE > 0          # the eye is on the side of e3, so e3 stands in fron
 PLANE = [s * W1 + t * W2 for s, t in [(-0.6, -0.6), (1.45, -0.6), (1.45, 1.45), (-0.6, 1.45)]]
 
 
-@figure("a1-three-vectors", size=(4.25, 2.1), panels=2, view=VIEW)
+ALT = ("Both panels show axes x, y, z and a shaded slanted plane with arrows w1 and w2. (a) A bold arrow w3 to the "
+       "far corner of the dashed parallelogram on w1 and w2. (b) A bold arrow e3 up the z axis, with a dashed "
+       "segment from its tip to a dot on the plane.")
+
+
+@figure("a1-three-vectors", size=(4.25, 2.1), panels=2, view=VIEW, alt=ALT)
 def third(a, b):
     for c in (a, b):
         c.axes3((2.0, 3.0, 2.6))
