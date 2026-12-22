@@ -547,6 +547,8 @@ symbols:
         meaning: the Lagrangian of a rigid body, T - U
       - scope: C8/07-hamiltonian-mechanics
         meaning: a Lagrangian on TQ
+      - scope: P4/07-renewal-theory
+        meaning: the mean number in a system
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -924,6 +926,8 @@ symbols:
         meaning: the number mgl/I_3 of Kovalevskaya's top
       - scope: P4/06-chains-queues
         meaning: 'the service rate'
+      - scope: P4/07-renewal-theory
+        meaning: the mean gap of a renewal process
 
   # S22 Chapter 5
   - latex: 'z'
@@ -933,6 +937,8 @@ symbols:
     local:
       - scope: C8/04-small-oscillations
         meaning: the height of the moving pivot of a pendulum
+      - scope: P4/07-renewal-theory
+        meaning: the given function of a renewal equation
   - latex: 'z_p'
     meaning: the pth percentile of the standard normal curve
     concept: normal-percentile
@@ -1750,6 +1756,8 @@ symbols:
         meaning: the universal enveloping algebra of a Lie algebra L
       - scope: C8/05-symmetry-noether
         meaning: the potential energy
+      - scope: P4/07-renewal-theory
+        meaning: the renewal function E[N_t]
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -2162,6 +2170,8 @@ symbols:
         meaning: the Dirichlet kernel of order n, the sum of e^{ikt} over |k| <= n
       - scope: A9
         meaning: the root system of rank n of so(2n)
+      - scope: P4/07-renewal-theory
+        meaning: the number of customers that customer n leaves behind
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
@@ -2214,6 +2224,8 @@ symbols:
         meaning: the irreducible module of sl_2 of dimension m + 1
       - scope: A7/06-nullstellensatz
         meaning: the set of the common zeros in k^n of the polynomials in an ideal J, an affine variety, as V(J)
+      - scope: P4/07-renewal-theory
+        meaning: the drift function V(j) = j; in exercises the mean number of renewals of the stationary renewal process
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -3307,6 +3319,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: P4/06-chains-queues
         meaning: 'the holding times'
+      - scope: P4/07-renewal-theory
+        meaning: the renewal times
       - scope: P4/08-branching-processes
         meaning: the number of children of the first n individuals, a sum of i.i.d. variables
   - latex: '\operatorname{ord}(.)'
@@ -3482,6 +3496,8 @@ symbols:
         meaning: the upper bidiagonal matrix of the Golub-Kahan reduction
       - scope: C5/03-pca
         meaning: the double centred matrix -JDJ/2 of a matrix D of squared distances
+      - scope: P4/07-renewal-theory
+        meaning: the service time of a customer
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -3993,6 +4009,8 @@ symbols:
         meaning: the power sum x_1^k + ... + x_n^k
       - scope: N7/04-hahn-banach
         meaning: the Minkowski functional of a set C, p_C(x) = inf of the t > 0 with x in tC
+      - scope: P4/08-branching-processes
+        meaning: the probability that an individual has k children
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -4617,6 +4635,8 @@ symbols:
         meaning: the least within-cluster sum of squares over the partitions into at most k clusters
       - scope: N8/09-finite-abelian-groups
         meaning: the Walsh-Hadamard matrix of order 2^n with the entries (-1)^{a.x}, as W_n
+      - scope: P4/08-branching-processes
+        meaning: the ratio Z_n/m^n of the size of generation n to its mean, a martingale
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -4659,6 +4679,8 @@ symbols:
         meaning: the security parameter, which every algorithm gets as the word 1^lambda
       - scope: P4/06-chains-queues
         meaning: 'the arrival rate'
+      - scope: P4/07-renewal-theory
+        meaning: the arrival rate of a queue; in the section on chains 1 - a - b for the two-state chain
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -4883,6 +4905,8 @@ symbols:
         meaning: the complete elliptic integral of the first kind, as K(k)
       - scope: C8/10-liouville-arnold
         meaning: the complete elliptic integral of the first kind with the modulus kappa
+      - scope: P4/07-renewal-theory
+        meaning: the generating function of the number of arrivals during a service
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -5226,6 +5250,8 @@ symbols:
         meaning: the weight space of alpha in the adjoint module, the root space when alpha is a root
       - scope: C8/08-canonical-transformations
         meaning: 'the drift of a splitting method, the flow of the kinetic energy, as L_a'
+      - scope: P4/08-branching-processes
+        meaning: the number of open individuals on the list after j steps
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -6051,6 +6077,8 @@ symbols:
         meaning: the binomial random graph G(n, p) on [n], each pair an edge with probability p independently; with an integer m in place of p, the uniform random graph G(n, m)
       - scope: N8/07-poisson-summation
         meaning: the quadratic Gauss sum, the sum of e^{2 pi i n^2/N} over n mod N
+      - scope: P4/07-renewal-theory
+        meaning: the generating function of the stationary law of the embedded chain; in exercises the distribution function of the stationary residual life
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -7417,6 +7445,8 @@ symbols:
         meaning: a set of states, finite in the criteria, outside which a drift condition holds
       - scope: C8/10-liouville-arnold
         meaning: the n integrals (F_1, ..., F_n) in involution, as a map to R^n
+      - scope: P4/07-renewal-theory
+        meaning: the distribution function of the gaps
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -7729,6 +7759,8 @@ symbols:
         meaning: the matrix with the rows (0, I) and (-I, 0), so that x' = J grad H
       - scope: C8/08-canonical-transformations
         meaning: 'the 2n by 2n matrix with the blocks 0, I, -I, 0, of the standard symplectic form'
+      - scope: P4/07-renewal-theory
+        meaning: the number of arrivals during one service
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -7966,6 +7998,8 @@ symbols:
         scope: P3/04-strong-law
       - scope: P4/06-chains-queues
         meaning: 'the Yule process'
+      - scope: P4/07-renewal-theory
+        meaning: the number of renewals up to t
   # P3 Probability Theory, Chapter 13
   - latex: '\mathbb{W}'
     meaning: the Wiener measure on the space of continuous paths
@@ -8059,6 +8093,8 @@ symbols:
         meaning: the matrix of the second derivatives of L in the velocities
       - scope: C8/09-hamilton-jacobi
         meaning: 'the characteristic function W(q, E) of Hamilton'
+      - scope: P4/07-renewal-theory
+        meaning: the mean time in a system
       - scope: P4/08-branching-processes
         meaning: the limit of the ratios Z_n/m^n of a branching process
   # P3 Probability Theory, Chapter 9, symbol tables
@@ -8120,6 +8156,8 @@ symbols:
         meaning: the jump law of a compound Poisson process
       - scope: P4/06-chains-queues
         meaning: 'the load a/c of a server'
+      - scope: P4/07-renewal-theory
+        meaning: the load of a queue
       - scope: P4/08-branching-processes
         meaning: the largest eigenvalue of the mean matrix
   - latex: 'k_i'
@@ -8290,6 +8328,8 @@ symbols:
         meaning: the vector field on TQ whose integral curves are the lifts of the motions
       - scope: C8/05-symmetry-noether
         meaning: the vector field on TQ whose integral curves are the motions
+      - scope: P4/07-renewal-theory
+        meaning: the solution of a renewal equation
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -9510,26 +9550,31 @@ symbols:
     meaning: the maximal ideal (x_1 - a_1, ..., x_n - a_n) of the polynomials that vanish at a point a of k^n
     concept: hilbert-nullstellensatz
     volume: A7
-  # P4 Stochastic Processes, Chapter 8
-  - latex: 'p_k'
-    meaning: the probability that an individual has k children
-    concept: offspring-distribution
+  # P4 Chapter 7
+  - latex: 'R_t'
+    meaning: the residual life at the time t
     volume: P4
+    local:
+      - scope: A8/09-young-tableaux
+        meaning: the row group of a tableau t
+  - latex: 'L_t'
+    meaning: the length of the gap that covers t
+    volume: P4
+  - latex: 'u_n'
+    meaning: the probability that n is a renewal time
+    volume: P4
+  - latex: 'Q_t'
+    meaning: a regenerative process, or the number in a system at the time t
+    concept: regenerative-process
+    volume: P4
+  # P4 Stochastic Processes, Chapter 8
   - latex: 'f_n'
     meaning: the n-th iterate of the generating function f of the offspring distribution
     concept: offspring-distribution
     volume: P4
-  - latex: 'W_n'
-    meaning: the ratio Z_n/m^n of the size of generation n to its mean, a martingale
-    concept: branching-process
-    volume: P4
   - latex: '\hat p_k'
     meaning: the size-biased law k p_k / m of the offspring distribution
     concept: size-biased-law
-    volume: P4
-  - latex: 'L_j'
-    meaning: the number of open individuals on the list after j steps
-    concept: total-progeny
     volume: P4
   - latex: 'R_0'
     meaning: the basic reproduction number of an epidemic

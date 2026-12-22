@@ -1076,6 +1076,20 @@ P4 Chapter 4 (mixing, a first look) chose these words. The registry gives thời
 | submultiplicative; level set; sweep | dưới nhân tính; tập mức; phép quét |
 | normalized Laplacian; spectral clustering | ma trận Laplace chuẩn hóa; phân cụm phổ |
 
+P4 Chapter 5 (Poisson point processes) chose these words. The registry gives độ đo đếm, hàm log hợp lý and kiểm định độ phù hợp, and the mapping theorem is always định lý ánh xạ cho quá trình Poisson. A rate function of a Poisson process is hàm cường độ, since the registry rate of a Poisson process is cường độ; the hàm tốc độ of large deviations is another concept.
+
+| English | Vietnamese |
+|---|---|
+| Laplace functional; random counting measure; unit point mass | phiếm hàm Laplace; độ đo đếm ngẫu nhiên; khối lượng điểm đơn vị |
+| rate function (of a Poisson process); time change | hàm cường độ; phép đổi thời gian |
+| two-level rate; change time | cường độ hai mức; thời điểm thay đổi |
+| shot noise; electrode; current | nhiễu bắn; điện cực; dòng điện |
+| jump law; Lévy measure; Lévy-Khintchine formula | phân phối bước nhảy; độ đo Lévy; công thức Lévy-Khintchine |
+| gamma process; Brownian part; stationary increments | quá trình gamma; phần Brown; số gia dừng |
+| adjustment coefficient | hệ số điều chỉnh |
+| aftershocks; horse kicks; corps-year | dư chấn; bị ngựa đá; quân đoàn-năm |
+| monotone class argument | lập luận lớp đơn điệu |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
@@ -2607,6 +2621,21 @@ The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$
 | energy function; residual; drift | hàm năng lượng; phần dư; sự trôi |
 | electric / magnetic field; charge; electric potential | điện trường / từ trường; điện tích; thế điện |
 | pulley; cart; cheek (of a pendulum clock) | ròng rọc; xe; má |
+| curve of fastest descent; cycloid (Chapter 3) | đường đoản thời; đường xicloit |
+| variation with fixed ends; stationary curve | biến phân với hai đầu cố định; đường cong dừng |
+| action functional; conjugate point | phiếm hàm tác dụng; điểm liên hợp |
+| normal mode; normal frequency; zero mode (Chapter 4) | dao động chuẩn; tần số chuẩn; dao động không |
+| coupled oscillators; beats; stiffness (of a spring) | các dao động tử ghép; hiện tượng phách; độ cứng |
+| parametric resonance; monodromy matrix | cộng hưởng tham số; ma trận đơn đạo |
+| cyclic coordinate; tangent lift (Chapter 5) | tọa độ cyclic; nâng tiếp xúc |
+| momentum map; Routh's function; mechanical similarity | ánh xạ động lượng; hàm Routh; đồng dạng cơ học |
+| body frame; space frame (Chapter 6) | hệ quy chiếu gắn với vật; hệ quy chiếu không gian |
+| inertia tensor; principal moment of inertia | tensor quán tính; mômen quán tính chính |
+| heavy top; Lagrange top; sleeping top | con quay nặng; con quay Lagrange; con quay ngủ |
+| precession; regular precession; nutation; cusp (of a path) | tiến động; tiến động đều; chương động; điểm lùi |
+| polhode; herpolhode; flip (of a thrown book) | đường polhode; đường herpolhode; lần lật |
+
+"Inertia tensor" is tensor quán tính, not tenxơ quán tính, because all other tensor terms of the registry use the spelling "tensor".
 
 ### 5.15 Fourier analysis (N8)
 
@@ -2726,3 +2755,44 @@ D5 Chapter 4 (bounds) chose these words. The registry gives cận Singleton, mã
 | explicit good codes; algebraic curve | các mã tốt tường minh; đường cong đại số |
 | short words (of a random code, small weight) | các từ có trọng số nhỏ |
 | storage system; preprint | hệ thống lưu trữ; bản thảo |
+
+D5 Chapter 5 (finite fields for coding) chose these words. The registry gives đa thức nguyên thủy trên trường hữu hạn, lôgarit Zech, lớp kề chia đường tròn, cơ sở đối ngẫu theo vết, biến đổi Fourier trên trường hữu hạn and tìm kiếm Chien. The primitive polynomial of A4 (content 1) stays đa thức nguyên bản, apart from the finite-field sense đa thức nguyên thủy.
+
+| English | Vietnamese |
+|---|---|
+| repeated squaring; linear complexity | phép bình phương liên tiếp; độ phức tạp tuyến tính |
+| normal basis; trace; dual basis | cơ sở chuẩn tắc; vết; cơ sở đối ngẫu |
+| addition and subtraction logarithms | lôgarit cộng và lôgarit trừ |
+| Blahut's theorem; Delsarte's theorem | định lý Blahut; định lý Delsarte |
+| closed under rotation; reversed polynomial | đóng với phép quay; đa thức đảo ngược |
+| convolution becomes a product; inverse transform | tích chập trở thành tích; phép biến đổi ngược |
+| leading term | số hạng cao nhất |
+| state; period; cycle (of a shift register) | trạng thái; chu kỳ; chu trình |
+| package; tests; unitary | gói; phép thử; unita |
+
+### 5.17 Partial differential equations (N9)
+
+The N9 front matter chose these words. The registry has no N9 concepts yet; it gives phương trình truyền nhiệt, toán tử Laplace, hàm Green, tính chất giá trị trung bình, phân bố ôn hòa, hàm làm trơn and định lý divergence, and the front matter follows it. When the N9 chapters make some of the words below registry concepts, the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| partial differential equation; model equation | phương trình đạo hàm riêng; phương trình mẫu |
+| wave equation; Laplace equation | phương trình sóng; phương trình Laplace |
+| elliptic, parabolic, hyperbolic | eliptic, parabolic, hyperbolic |
+| characteristic curve; method of characteristics | đường cong đặc trưng (đường đặc trưng); phương pháp đặc trưng |
+| maximum principle; energy method | nguyên lý cực đại; phương pháp năng lượng |
+| heat kernel; fundamental solution | nhân nhiệt; nghiệm cơ bản |
+| Poisson's formula; Kirchhoff's formula; Hopf-Lax formula | công thức Poisson; công thức Kirchhoff; công thức Hopf-Lax |
+| Perron's method; Cauchy-Kovalevskaya theorem | phương pháp Perron; định lý Cauchy-Kovalevskaya |
+| Weyl's law; Weyl's lemma | định luật Weyl, as in N4; bổ đề Weyl |
+| finite speed of propagation | tốc độ lan truyền hữu hạn |
+| scalar conservation law; shock; entropy condition | luật bảo toàn vô hướng; sóng xung kích; điều kiện entropy |
+| upwind scheme; Godunov's scheme; relaxation | lược đồ ngược gió; lược đồ Godunov; phương pháp giảm dư, as in C1 |
+| balance law | định luật cân bằng |
+| parabolic boundary; outward unit normal; half-space | biên parabolic; pháp tuyến đơn vị hướng ra ngoài; nửa không gian |
+| spherical harmonics | hàm điều hòa cầu |
+| Newtonian potential; viscosity solution; weak solution | thế Newton; nghiệm nhớt; nghiệm yếu |
+| well posed; free boundary; traveling front | đặt chỉnh, as C1 says đặt không chỉnh; biên tự do; sóng lan truyền |
+| Pitfall box; Link section | khung “Lỗi hay gặp”; mục “Liên kết”, as in the other volumes |
+| closure (of a volume) | các cuốn sách mà cuốn sách này dựa vào, trực tiếp hay gián tiếp |
+| Evolution Equations (N22) | Phương trình tiến hóa |
