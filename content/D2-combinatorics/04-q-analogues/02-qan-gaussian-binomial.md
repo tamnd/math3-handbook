@@ -127,7 +127,7 @@ The coefficients of $\binom{8}{4}_q$, from $q^0$ to $q^{16}$. They add up to $\b
 
 A sequence $a_0, a_1, \dots, a_m$ is [unimodal]{.idx} when it rises to a maximum and then falls: there is a $j$ with $a_0 \le a_1 \le \dots \le a_j \ge a_{j+1} \ge \dots \ge a_m$. Rows of binomial coefficients are unimodal, by the ratio $\binom{n}{k+1} / \binom{n}{k} = (n - k)/(k + 1)$. No such ratio exists for the coefficients of a Gaussian binomial, and the known proofs of their unimodality are long.
 
-::: theorem thm:qan-unimodal (Sylvester's theorem)
+::: theorem thm:qan-unimodal (Sylvester's theorem) {lean="none: Sylvester's theorem needs sl2 representations or O'Hara's proof, long"}
 For $0 \le k \le n$, the coefficients of $\binom{n}{k}_q$ form a unimodal sequence.
 :::
 

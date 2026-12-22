@@ -1,21 +1,21 @@
 ---
 title: Công thức nghịch đảo Lagrange
 source: content/D2-combinatorics/12-lagrange-inversion/02-lgi-formula.md
-source_hash: "d0ffea00"
+source_hash: "c1bf2c53"
 translator: agent
 reviewed_by: ""
 ---
 
 Mục này phát biểu công thức của Lagrange cho các hệ số của $T$ và của các lũy thừa của nó, và chứng minh nó bằng chuỗi Laurent hình thức. Chứng minh ngắn, nhưng không gợi ý gì về lý do thừa số $1/n$ xuất hiện. Chứng minh bằng cây trong @sec:lgi-plane-trees giải thích điều đó.
 
-::: theorem thm:lgi-lagrange-inversion (Công thức nghịch đảo Lagrange)
+::: theorem thm:lgi-lagrange-inversion (Công thức nghịch đảo Lagrange) {lean="none: needs residues of formal Laurent series, not in Mathlib"}
 Cho $\phi$ là một chuỗi lũy thừa hình thức, và cho $T$ là nghiệm của $T = x \, \phi(T)$ với $T(0) = 0$. Khi đó với $n \ge 1$,
 $$ [x^n] \, T = \frac{1}{n} [w^{n-1}] \, \phi(w)^n . $$ {#eq:lgi-lagrange}
 :::
 
 Đẳng thức này cho mỗi hệ số của $T$ từ các hệ số của một lũy thừa của chuỗi đã biết $\phi$. Đây là **công thức nghịch đảo Lagrange**. Các lũy thừa của $T$ có một công thức cùng loại.
 
-::: theorem thm:lgi-lagrange-powers (Nghịch đảo Lagrange cho các lũy thừa)
+::: theorem thm:lgi-lagrange-powers (Nghịch đảo Lagrange cho các lũy thừa) {lean="none: rests on Lagrange inversion"}
 Với $\phi$ và $T$ như trong @thm:lgi-lagrange-inversion, với $k \ge 1$ và $n \ge 1$,
 $$ [x^n] \, T^k = \frac{k}{n} [w^{n-k}] \, \phi(w)^n . $$ {#eq:lgi-powers}
 Với $n < k$, cả hai vế đều bằng 0.
@@ -39,7 +39,7 @@ Một [chuỗi Laurent hình thức]{.idx} theo $w$ là một chuỗi $F = \sum_
 
 Hệ số $[w^{-1}] F$ là [thặng dư hình thức]{.idx} của $F$. Hai sự kiện về nó là nền tảng của chứng minh.
 
-::: proposition prop:lgi-residue (Hai thặng dư)
+::: proposition prop:lgi-residue (Hai thặng dư) {lean="none: needs the derivative of formal Laurent series, not in Mathlib"}
 1. Với mỗi chuỗi Laurent hình thức $F$, $[w^{-1}] \, F' = 0$.
 2. Nếu $F = w^m U(w)$ với một số nguyên $m$ và một chuỗi lũy thừa $U$ có $U(0) \ne 0$, thì $[w^{-1}] \, F'/F = m$.
 :::

@@ -6,7 +6,7 @@ The counts of the last section were coefficients of $T$ and of its powers. Many 
 
 ## The Lagrange-Bürmann formula
 
-::: theorem thm:lgi-burmann (The Lagrange-Bürmann formula)
+::: theorem thm:lgi-burmann (The Lagrange-Bürmann formula) {lean="none: rests on Lagrange inversion"}
 Let $\phi$ be a formal power series with $\phi(0) \ne 0$, let $T = x \, \phi(T)$ with $T(0) = 0$, and let $H$ be a formal power series.
 
 1. For $n \ge 1$,
@@ -37,7 +37,7 @@ For $m = 3$ and $k = 2$ the pairs of ternary trees with $n = 1, 2, 3$ internal n
 
 ## Mappings and Abel's identity
 
-::: corollary cor:lgi-mappings (Mappings)
+::: corollary cor:lgi-mappings (Mappings) {lean="none: rests on Lagrange-Bürmann"}
 Let $T = x \, e^T$. Then
 $$ \frac{1}{1 - T} = \sum_{n \ge 0} n^n \frac{x^n}{n!} , \qquad e^{bT} = \sum_{n \ge 0} b \, (b + n)^{n-1} \frac{x^n}{n!} , \qquad \frac{e^{bT}}{1 - T} = \sum_{n \ge 0} (b + n)^n \frac{x^n}{n!} $$
 for each number $b$, where the term $n = 0$ of the second sum is 1.
@@ -55,7 +55,7 @@ $$ n! \, [x^n] \, C = (n - 1)! \, [w^{n-1}] \, \frac{e^{nw}}{1 - w} = (n - 1)! \
 For $n = 1, 2, 3, 4$ this is $1, 3, 17, 142$.
 :::
 
-::: theorem thm:lgi-abel (Abel's identity)
+::: theorem thm:lgi-abel (Abel's identity) {lean="none: rests on Lagrange-Bürmann"}
 For all numbers $a, b$ and $n \ge 0$,
 $$ \sum_{k=0}^{n} \binom{n}{k} \, a \, (a + k)^{k-1} \, (b + n - k)^{n-k} = (a + b + n)^n , $$ {#eq:lgi-abel}
 where the term $k = 0$ is $(b + n)^n$.
@@ -71,7 +71,7 @@ For $n = 2$ the left side is $(b + 2)^2 + 2a \, (b + 1) + a \, (a + 2)$, which i
 
 The series $T$ of the rooted labelled trees is the compositional inverse of $w \, e^{-w}$. The inverse of $w \, e^{w}$ is the same series with two signs changed.
 
-::: proposition prop:lgi-lambert (The Lambert W function)
+::: proposition prop:lgi-lambert (The Lambert W function) {lean="none: rests on Lagrange inversion"}
 The series
 $$ W(x) = -T(-x) = \sum_{n \ge 1} (-n)^{n-1} \frac{x^n}{n!} = x - x^2 + \frac{3}{2} x^3 - \frac{8}{3} x^4 + \dots $$ {#eq:lgi-lambert}
 is the compositional inverse of $w \, e^w$: it satisfies $W(x) \, e^{W(x)} = x$.

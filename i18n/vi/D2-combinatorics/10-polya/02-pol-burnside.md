@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Burnside
 source: content/D2-combinatorics/10-polya/02-pol-burnside.md
-source_hash: "fc630490"
+source_hash: "ead0b44b"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Một cách tô màu các vị trí là một từ độ dài $n$, nên một v�
 6 phép xoay các vị trí của một vòng cổ 6 hạt. Trong mỗi hình lục giác, các mũi tên nối $i$ với $i + r$, và mỗi chu trình của $\rho^r$ có màu riêng. Bên dưới mỗi hình lục giác là số chu trình $\gcd(r, 6)$ và số từ nhị phân $2^{\gcd(r, 6)}$ mà $\rho^r$ giữ cố định. Trung bình của $64, 2, 4, 8, 4, 2$ là $84/6 = 14$.
 :::
 
-::: theorem thm:pol-necklaces (Đếm các vòng cổ)
+::: theorem thm:pol-necklaces (Đếm các vòng cổ) {lean="none: needs the count `k^gcd(r,n)` of colourings fixed by a rotation, which needs the cycles of rotations of `ZMod n`"}
 Số các vòng cổ gồm $n$ hạt với $k$ màu là
 $$ N_k(n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, k^{n/d} . $$ {#eq:pol-necklaces}
 :::
@@ -103,7 +103,7 @@ Mỗi vòng tay là một vòng cổ hoặc hợp của hai vòng cổ là ảnh
 Các từ $001011$ và $001101$ nằm trong hai vòng cổ khác nhau: không phép xoay nào đưa từ này thành từ kia. Một phép phản xạ làm được điều đó, nên chúng là một vòng tay. Đường tròn bên phải là ảnh gương của đường tròn bên trái qua đường nét đứt, và mỗi từ được đọc theo chiều kim đồng hồ từ hạt có dấu tô màu.
 :::
 
-::: theorem thm:pol-bracelets (Đếm các vòng tay)
+::: theorem thm:pol-bracelets (Đếm các vòng tay) {lean="none: rests on necklaces and the reflections"}
 Số các vòng tay gồm $n$ hạt với $k$ màu là
 $$ \frac{1}{2} N_k(n) + \begin{cases} \tfrac{1}{2} k^{(n+1)/2} & n \text{ lẻ} , \\ \tfrac{1}{4} \bigl( k^{n/2} + k^{n/2 + 1} \bigr) & n \text{ chẵn} . \end{cases} $$ {#eq:pol-bracelets}
 :::

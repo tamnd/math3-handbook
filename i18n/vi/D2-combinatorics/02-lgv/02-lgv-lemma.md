@@ -1,7 +1,7 @@
 ---
 title: Bổ đề
 source: content/D2-combinatorics/02-lgv/02-lgv-lemma.md
-source_hash: "53e98024"
+source_hash: "e6a6d6e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ tổng lấy trên mọi họ đường đi. Theo ngôn ngữ của Chương 1, 
 
 ## Phép tráo đuôi
 
-::: theorem thm:lgv-lemma (Bổ đề Lindström-Gessel-Viennot)
+::: theorem thm:lgv-lemma (Bổ đề Lindström-Gessel-Viennot) {lean="none: the sign-reversing tail-swap involution on path families is long"}
 Cho $G$ là một đồ thị có hướng hữu hạn không có chu trình với các trọng số trong một vành giao hoán, với các nguồn $a_1, \dots, a_k$, các đích $b_1, \dots, b_k$ và ma trận đường đi $M$. Khi đó
 $$ \det M = \sum_{(\sigma, \mathbf{P}) \text{ không giao nhau}} \operatorname{sgn} \sigma \; w(\mathbf{P}) , $$ {#eq:lgv-lemma}
 tổng lấy trên các họ đường đi không giao nhau.

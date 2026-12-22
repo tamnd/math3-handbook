@@ -1,0 +1,5 @@
+title: Projective varieties
+budget: 29
+concepts: [projective-space-over-field, standard-affine-piece, projective-variety, projective-hypersurface, affine-cone, projective-nullstellensatz, homogenization, projective-closure, twisted-cubic, points-general-position-projective]
+figures: [g7-pvar-opening, g7-pvar-parallel, g7-pvar-pieces, g7-pvar-cone, g7-pvar-cubic-infinity, g7-pvar-ranks, g7-pvar-twisted, g7-pvar-two-quadrics, g7-pvar-five, g7-pvar-fano]
+sources: [poncelet1822, mobius1827, plucker1835, plucker1865, hartshorne1967, reid1988, fulton1969, harris1992, shafarevich2013, coxlittleoshea2015, mathlib2026]
