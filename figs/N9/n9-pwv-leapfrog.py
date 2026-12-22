@@ -1,6 +1,6 @@
 """N9, Chapter 6, fig:pwv-leapfrog. The leapfrog scheme after 18 steps with the Courant numbers 1 and 1.05.
 
-The step in space is 0.1, c = 1, the start is max(0, 1 - x^2)^3 from rest with the Taylor start eq:pwv-leapfrog-start. The
+The step in space is 0.1, c = 1, the start is max(0, 1 - x^2)^3 from rest with the start eq:pwv-leapfrog-start. The
 program checks that the first row is exact up to rounding, and that the second one runs from -3.00 to 3.02.
 """
 
@@ -32,9 +32,10 @@ assert max(abs(v - exact(x, 1.8)) for x, v in zip(XS, GOOD)) < 1e-12
 assert f"{min(BAD):.2f} {max(BAD):.2f}" == "-3.00 3.02"
 assert abs(STEPS * 1.05 * DELTA - 1.89) < 1e-12
 
-ALT = ("Two panels over x from -3.2 to 3.2. (a) The dots lie on a curve with two humps of the height 0.5 at x = -1.8 and "
-       "x = 1.8. (b) The dots, joined by thin lines, jump up and down from point to point between -3 and 3 in the "
-       "whole middle part, and the exact curve with its two low humps is hardly visible against them.")
+ALT = ("Two panels over x from -3.2 to 3.2. (a) The dots lie on a curve with two humps of the height 0.5 at x = "
+       "-1.8 and x = 1.8. (b) The dots, joined by thin lines, jump up and down from point to point between -3 "
+       "and 3 in the whole middle part, and the exact curve with its two low humps is hardly visible against "
+       "them.")
 
 
 @figure("n9-pwv-leapfrog", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

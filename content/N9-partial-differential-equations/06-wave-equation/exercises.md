@@ -65,7 +65,7 @@ Prove @prop:pwv-decay.
 The voltage $u$ in a long cable obeys the telegraph equation $u_{tt} + 2u_t + u = u_{xx}$, when time and length are measured in suitable units and the cable is balanced.
 
 1. Show that $v = e^t u$ solves the wave equation, and find $u$ for $u(x, 0) = g(x) \in C^2(\mathbb{R})$ and $u_t(x, 0) = h(x) \in C^1(\mathbb{R})$.
-2. For which $h$ is $u$ a sum of two pulses that keep their shape? What does the damping do to a message?
+2. Let $g$ and $h$ be $0$ outside a bounded interval. For which $h$ is $e^t u$ a sum of two pulses that run apart, each $0$ outside a bounded interval? For which $h$ are they copies of $g$? What does the damping do to a message?
 :::
 
 ::: exercise exr:pwv-five {level=3}

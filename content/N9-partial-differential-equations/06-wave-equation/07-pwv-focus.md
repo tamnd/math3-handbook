@@ -7,7 +7,7 @@ title: Focus and decay
 Let $n = 3$, $c = 1$, and let $g$ and $h$ depend only on $|x|$. We write $g(x) = \gamma(|x|)$ and $h(x) = \eta(|x|)$ with even functions $\gamma$ and $\eta$ on $\mathbb{R}$. They are $\gamma(s) = g(se_1)$ and $\eta(s) = h(se_1)$, so they are as smooth as $g$ and $h$. If $R$ is a rotation, $u(Rx, t)$ is a solution with the same data. So $u$ is radial too, and for $r = |x|$ the mean of $u(\cdot, t)$ over $\partial B(0, r)$ is $u(x, t)$. @cor:pwv-string and d'Alembert's formula give for $r = |x| > 0$
 $$ u(x, t) = \frac{(r + t) \gamma(r + t) + (r - t) \gamma(r - t)}{2r} + \frac{1}{2r} \int_{r - t}^{r + t} s \, \eta(s) \, ds . $$ {#eq:pwv-radial}
 
-At a distance of the origin this is a sum of two waves with the factor $\frac1r$. The wave that runs to the center grows like $\frac1r$. The question is what happens at the center itself.
+At a distance of the origin this is a sum of two waves with the factor $\frac1r$. The wave that runs to the center grows like $\frac1r$.
 
 ::: proposition prop:pwv-focus (Loss of one derivative at a focus)
 Consider $u_{tt} = \Delta u$ in $\mathbb{R}^3$ with radial data.

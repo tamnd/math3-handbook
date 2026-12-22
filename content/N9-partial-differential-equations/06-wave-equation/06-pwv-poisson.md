@@ -33,21 +33,24 @@ The disc $B(x, t)$ in the plane and the upper half of the sphere above it. The s
 
 ## Huygens' principle
 
-The two formulas differ in one point. In $\mathbb{R}^3$ the integral is over a sphere, and in $\mathbb{R}^2$ it is over the whole disc. **Huygens' principle** is the statement that $u(x, t)$ depends only on the values of $g$, $\nabla g$ and $h$ at the points at distance exactly $ct$ from $x$. It is also called the sharp or strong form of the principle, since Huygens himself said less.
+The two formulas differ in one point. In $\mathbb{R}^3$ the integral is over a sphere, and in $\mathbb{R}^2$ it is over the whole disc. **Huygens' principle** is the statement that $u(x, t)$ depends only on the values of $g$, $\nabla g$ and $h$ at the points at distance exactly $ct$ from $x$.
 
-::: proposition prop:pwv-huygens (Huygens' principle)
+::: proposition prop:pwv-huygens (Huygens' principle and finite speed)
 Let $c = 1$, and let $u$ be the solution of class $C^2$ for the data $g$ of class $C^3$ and $h$ of class $C^2$.
 
 1. In $\mathbb{R}^3$ let $t > 0$. If $g$ and $h$ are $0$ in an open set that contains the sphere $\partial B(x, t)$, then $u(x, t) = 0$. In particular, if $g$ and $h$ are $0$ outside $B(0, a)$, then $u(x, t) = 0$ for $t \ge |x| + a$ and for $0 \le t \le |x| - a$.
 2. In $\mathbb{R}^2$ let $g = 0$, and let $h \ge 0$ be $0$ outside $B(0, a)$ but not everywhere. Let $I = \int_{\mathbb{R}^2} h \, dy$. Then for all $x$ and all $t > |x| + a$
 $$ 0 < \frac{I}{2\pi t} \le u(x, t) \le \frac{I}{2\pi \sqrt{t^2 - (|x| + a)^2}} . $$ {#eq:pwv-tail}
 So Huygens' principle holds in $\mathbb{R}^3$ and fails in $\mathbb{R}^2$.
+3. In both dimensions let $t > 0$. If $g$ and $h$ are $0$ in $B(x, t)$, then $u(x, t) = 0$. So no signal is faster than $1$.
 :::
 
 ::: proof
 *Part 1.* On the sphere $g$, $\nabla g$ and $h$ are $0$, and @eq:pwv-kirchhoff-surface gives $u(x, t) = 0$. For the second claim let $y \in \partial B(x, t)$. If $t > |x| + a$, then $|y| \ge t - |x| > a$. If $0 < t < |x| - a$, then $|y| \ge |x| - t > a$. In both cases the sphere lies in the open set $|y| > a$. The equality signs follow since $u$ is continuous.
 
 *Part 2.* For $t > |x| + a$ the disc $B(x, t)$ contains $B(0, a)$. For $|y| < a$ we have $0 \le |y - x| \le |x| + a$, so the weight $\frac{1}{\sqrt{t^2 - |y - x|^2}}$ lies between $\frac1t$ and $\frac{1}{\sqrt{t^2 - (|x| + a)^2}}$. Multiply by $h \ge 0$ and integrate. We have $I > 0$, since $h$ is continuous, $\ge 0$ and not $0$. The circle $\partial B(x, t)$ meets no point with $h \ne 0$, but $u(x, t) \ne 0$.
+
+*Part 3.* By continuity $g$, $\nabla g$ and $h$ are $0$ on the closed ball. So the integrals in @eq:pwv-kirchhoff-surface and @eq:pwv-poisson-disc are $0$.
 :::
 
 ::: example ex:pwv-flat-sound (The same sound in the plane)

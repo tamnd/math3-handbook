@@ -4,7 +4,7 @@ title: "Kirchhoff's formula"
 
 ## The formula
 
-Let $n = 3$ and $c = 1$. By @cor:pwv-string the function $v = rM_u$ moves like a string with the data $rM_g$ and $rM_h$. d'Alembert's formula gives $v$, and $v_r(0, t)$ is $u(x, t)$. This tells us what $u$ must be. The theorem says that the result is a solution.
+Let $n = 3$ and $c = 1$. By @cor:pwv-string the function $v = rM_u$ moves like a string with the data $rM_g$ and $rM_h$. d'Alembert's formula gives $v$, and $v_r(0, t)$ is $u(x, t)$. This tells us what $u$ must be. The theorem says that the result is a solution. N8 states the formula without a proof (@eq:fpde-kirchhoff).
 
 ::: theorem thm:pwv-kirchhoff (Kirchhoff's formula)
 Let $g \in C^3(\mathbb{R}^3)$ and $h \in C^2(\mathbb{R}^3)$. For $x \in \mathbb{R}^3$ and $t \ge 0$ put

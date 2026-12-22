@@ -19,9 +19,9 @@ for r in RADII + (4.0,):
     rule = sum(math.cos(r * (-1 + (2 * i + 1) / 4000)) for i in range(4000)) / 4000
     assert abs(rule - mean(r)) < 1e-6 and mean(r) == mean(-r)
 
-ALT = ("Two panels. (a) A point x and three circles around it with the radii 0.5, 1 and 1.5; an arrow of the length r goes "
-       "from x to the outer one. (b) A curve against r from -6.5 to 6.5, symmetric about the vertical axis, with the top 1 at "
-       "r = 0, the value 0 at r = -pi and pi, and small negative values beyond.")
+ALT = ("Two panels. (a) A point x and three circles around it with the radii 0.5, 1 and 1.5; an arrow of the "
+       "length r goes from x to the outer one. (b) A curve against r from -6.5 to 6.5, symmetric about the "
+       "vertical axis, with the top 1 at r = 0, the value 0 at r = -pi and pi, and small negative values beyond.")
 
 
 @figure("n9-pwv-spherical-means", size=(FULL * 0.95, 1.9), panels=2, share=False, aspect="auto", alt=ALT)

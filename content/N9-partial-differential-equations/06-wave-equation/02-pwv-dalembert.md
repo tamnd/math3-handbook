@@ -16,7 +16,7 @@ $$ u(x, t) = \frac{g(x + ct) + g(x - ct)}{2} + \frac{1}{2c} \int_{x - ct}^{x + c
 $$ |u(x, t) - \tilde u(x, t)| \le \sup_{\mathbb{R}} |g - \tilde g| + T \sup_{\mathbb{R}} |h - \tilde h| . $$ {#eq:pwv-stability}
 :::
 
-@eq:pwv-dalembert is **d'Alembert's formula**.
+@eq:pwv-dalembert is **d'Alembert's formula**. N8 has the formula for $c = 1$ (@prop:fpde-dalembert). New here are the estimate on $[0, T]$ and, below, data that are only continuous.
 
 ::: proof
 *Part 1.* The functions $F$ and $G$ above are of class $C^2$, since $H' = h$ is of class $C^1$. So $u = F(x + ct) + G(x - ct)$ is of class $C^2$ and solves the equation. At $t = 0$ we have $u = F + G = g$ and $u_t = c(F' - G') = H' = h$.
@@ -38,7 +38,7 @@ For instance $u(3, 2) = 0$, $u(3, 3) = \frac12$ and $u(3, 4) = 1$. The string at
 
 ## Data that are not smooth
 
-The speed $h$ in this example jumps, and the shape of a plucked string has a corner. The theorem does not cover such data, but the formula has a sense for them. We need to say in which sense it is a solution.
+The speed $h$ in this example jumps, and the shape of a plucked string has a corner. The theorem does not cover such data. In which sense does the formula give a solution for them?
 
 ::: proposition prop:pwv-generalized (Continuous data)
 Let $g$ and $h$ be continuous on $\mathbb{R}$, and let $u$ be given by @eq:pwv-dalembert for $t \ge 0$.
@@ -59,7 +59,7 @@ So $u$ is a limit of solutions, and it does not depend on how the data are made 
 Let $t > 0$. The **domain of dependence** of the point $(x, t)$ is the interval $[x - ct, x + ct]$ of the line $t = 0$. The **range of influence** of a set $K \subseteq \mathbb{R}$ of the line $t = 0$ is the set of all $(x, t)$ with $t \ge 0$ and $|x - y| \le ct$ for some $y \in K$.
 :::
 
-@fig:pwv-domains shows both. The value $u(x, t)$ depends only on the data in the domain of dependence. If $g$ and $h$ are $0$ outside $K$, then $u = 0$ outside the range of influence of $K$. So no signal is faster than $c$. The heat equation is different: there a source is felt at once at every distance.
+@fig:pwv-domains shows both. The value $u(x, t)$ depends only on the data in the domain of dependence. If $g$ and $h$ are $0$ outside $K$, then $u = 0$ outside the range of influence of $K$. So no signal is faster than $c$.
 
 ::: figure fig:pwv-domains {fig=n9-pwv-domains width=0.95}
 The speed is $c = 1$. (a) The domain of dependence of $(3, 2)$ is $[1, 5]$. (b) The range of influence of $[1, 2]$ lies between the lines $x = 1 - t$ and $x = 2 + t$.

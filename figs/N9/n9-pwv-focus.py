@@ -18,19 +18,21 @@ def u(r, t):
 
 assert abs(u(1.5, 1.5) - 1) < 1e-12 and f"{u(0, 2.667):.2f}" == "5.62" and f"{u(0, 3.414):.2f}" == "-5.96"
 assert abs(u(2, 5) + 0.75) < 1e-12 and abs(u(8, 5) - 0.1875) < 1e-12
-RANGE = {t: (min(u(i / 100, t) for i in range(1000)), max(u(i / 100, t) for i in range(1000))) for t in (1.5, 2.667, 5.0)}
+RS = [i / 100 for i in range(1000)]
+RANGE = {t: (min(u(r, t) for r in RS), max(u(r, t) for r in RS)) for t in (1.5, 2.667, 5.0)}
 assert [f"{a:.2f} {b:.2f}" for a, b in RANGE.values()] == ["0.00 1.01", "0.00 5.62", "-0.78 0.19"]
 
-ALT = ("Three panels of u against r from 0 to 9.5. (a) At time 1.5 there are two humps, one of height 1 near r = 1.5 and one "
-       "of height 0.33 near r = 4.5, and the dashed start is a hump of height 1 at r = 3. (b) Near the focus the value "
-       "at r = 0 is 5.6 and falls to 0 at r = 1.3. (c) After the focus there is a negative hump, -0.78 near r = 1.9, and a small "
-       "positive one, 0.19 near r = 8.")
+ALT = ("Three panels of u against r from 0 to 9.5. (a) At time 1.5 there are two humps, one of height 1 near r = 1.5 "
+       "and one of height 0.33 near r = 4.5, and the dashed start is a hump of height 1 at r = 3. (b) Near the focus "
+       "the value at r = 0 is 5.6 and falls to 0 at r = 1.3. (c) After the focus there is a negative hump, -0.78 "
+       "near r = 1.9, and a small positive one, 0.19 near r = 8.")
 
 
 @figure("n9-pwv-focus", size=(FULL * 0.95, 1.8), panels=3, share=False, aspect="auto", alt=ALT)
 def draw(*panels):
-    for c, t, lo, hi, ticks, name in zip(panels, RANGE, (0, 0, -0.9), (1.2, 6.2, 0.45), ([1], [2, 4, 5.62], [-0.75, 0.19]),
-                                         ("(a) $t = 1.5$", "(b) $t = 2.667$", "(c) $t = 5$")):
+    parts = ((0, 1.2, [1], "(a) $t = 1.5$"), (0, 6.2, [2, 4, 5.62], "(b) $t = 2.667$"),
+             (-0.9, 0.45, [-0.75, 0.19], "(c) $t = 5$"))
+    for c, t, (lo, hi, ticks, name) in zip(panels, RANGE, parts):
         c.axes(0, 9.6, lo, hi, xlabel="r", ylabel="", xticks=[2, 5, 8], yticks=ticks, over=0.05 * (hi - lo), zero="")
         if lo == 0 and hi < 2:
             c.function(g, 1.9, 4.1, n=120, color="muted", width=0.6, dash="dashed")

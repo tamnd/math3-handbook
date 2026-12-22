@@ -8,7 +8,7 @@ A string lies along the $x$-axis under the tension $\tau$ and has the mass $\rho
 $$ \rho \ell \, u_{tt} \approx \tau u_x(x + \ell, t) - \tau u_x(x, t) . $$
 Divide by $\ell$ and let $\ell \to 0$. The result is the wave equation in one dimension, as in @eq:pcl-wave:
 $$ u_{tt} = c^2 u_{xx} , \qquad c = \sqrt{\tau / \rho} . $$ {#eq:pwv-string}
-A force is an amount of $\mathrm{kg \, m / s^2}$, so $\tau/\rho$ has the unit $\mathrm{m^2/s^2}$, and $c$ is a speed.
+The quotient $\tau/\rho$ has the unit $\mathrm{m^2/s^2}$, so $c$ is a speed.
 
 The equation has two derivatives in $t$. So we give two functions at the start, the shape $g$ and the speed $h$:
 $$ u(x, 0) = g(x) , \qquad u_t(x, 0) = h(x) . $$ {#eq:pwv-data}
