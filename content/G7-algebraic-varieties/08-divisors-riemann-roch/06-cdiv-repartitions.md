@@ -38,7 +38,7 @@ $$ \dim_k \frac{\mathcal{R}(E) + k(C)}{\mathcal{R}(D) + k(C)} = i(D) - i(E) . $$
 First, $\dim_k \mathcal{R}(E)/\mathcal{R}(D) = \deg E - \deg D$. Only the finitely many points with $n_p(D) < n_p(E)$ matter. At such a point the functions $t^{-j}$ with $n_p(D) < j \le n_p(E)$ and a uniformizer $t$ give a basis.
 
 The map from $\mathcal{R}(E)/\mathcal{R}(D)$ to the quotient in @eq:cdiv-index-step is surjective. Its kernel consists of the classes of the $r \in \mathcal{R}(E)$ of the form $r = r' + f$ with $r' \in \mathcal{R}(D)$ and $f \in k(C)$. Then $f = r - r'$ lies in $\mathcal{R}(E) \cap k(C) = L(E)$. So the kernel is $(\mathcal{R}(D) + L(E))/\mathcal{R}(D) \cong L(E)/L(D)$. The dimension in question is
-$$ (\deg E - \deg D) - (l(E) - l(D)) = i(D) - i(E) . \qquad $$
+$$ (\deg E - \deg D) - (l(E) - l(D)) = i(D) - i(E) . $$
 :::
 
 ::: proposition prop:cdiv-index (The index is a dimension)

@@ -50,7 +50,7 @@ Let $C$ be the curve $y^2 = x^3 - x$, with $\operatorname{char} k \ne 2$. By Sec
 The seven monomials $1, x, y, x^2, xy, x^3, y^2$ all lie in $L(6O)$. This space has dimension $6$, so there is a linear relation between them. It is the equation $y^2 = x^3 - x$ of the curve.
 :::
 
-In @exr:cdiv-genus-one-cubic we turn this around: from the dimensions $l(nO) = n$ alone we find the equation of a cubic. The same count works for all curves $y^2 = h(x)$ of @ex:cdiv-hyperelliptic-model with $\deg h = 2m + 1$.
+In @exr:cdiv-genus-one-cubic we turn this around: from the dimensions $l(nO) = n$ we find the equation of a cubic. The same count works for all curves $y^2 = h(x)$ of @ex:cdiv-hyperelliptic-model with $\deg h = 2m + 1$.
 
 ::: algorithm alg:cdiv-rr-basis (Basis of $L(nO)$ for $y^2 = h(x)$)
 Input: the odd degree $e = 2m + 1$ of a polynomial $h$ with only simple roots, and $n \ge 0$. Output: a basis of $L(nO)$, ordered by the pole order at $O$.
