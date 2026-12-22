@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một chiếc máy ghi âm của một âm thuần 8000 lần mỗi giây và lưu các con số. Âm đó có tần số 7000 Hz. Phát lại các con số, bạn nghe thấy một âm 1000 Hz. Không có gì hỏng cả: các giá trị của $\cos(2\pi \cdot 7000\, t)$ và $\cos(2\pi \cdot 1000\, t)$ trùng nhau tại mọi thời điểm $t = n/8000$. Vậy hai âm cho cùng một danh sách số, và sau đó không chương trình nào phân biệt được chúng. Một chiếc máy phải làm gì trước khi lấy mẫu để danh sách vẫn giữ được âm thanh? Và khi đã có danh sách, làm sao ta làm sạch nó, rút ngắn nó, hoặc tìm một âm ẩn trong nhiễu? N8 đã chứng minh các định lý về biến đổi Fourier trả lời câu hỏi thứ nhất. Cuốn sách này biến các định lý như vậy thành những bộ lọc, chương trình và chặn sai số cho âm thanh và hình ảnh. @fig:c6-chapter-graph cho thấy mười chương của cuốn sách và cách chúng phụ thuộc vào nhau.
+Một chiếc máy ghi âm của một âm thuần 8000 lần mỗi giây và lưu các con số. Âm đó có tần số 7000 Hz. Phát lại các con số, bạn nghe thấy một âm 1000 Hz. Không có gì hỏng cả: các giá trị của $\cos(2\pi \cdot 7000\, t)$ và $\cos(2\pi \cdot 1000\, t)$ trùng nhau tại mọi thời điểm $t = n/8000$. Vậy hai âm cho cùng một danh sách số, và sau đó không chương trình nào phân biệt được chúng. Một chiếc máy phải làm gì trước khi lấy mẫu để danh sách vẫn giữ được âm thanh? Và khi đã có danh sách, làm sao ta làm sạch nó, rút ngắn nó, hoặc tìm một âm ẩn trong nhiễu? N8 đã chứng minh các định lý về biến đổi Fourier trả lời câu hỏi thứ nhất. Cuốn sách này biến các định lý như vậy thành những bộ lọc, chương trình và cận sai số cho âm thanh và hình ảnh. @fig:c6-chapter-graph cho thấy mười chương của cuốn sách và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:c6-chapter-graph {fig=c6-front-chapter-graph width=0.95}
 Mười chương của cuốn sách này trong bốn phần, với tên rút gọn. Các hộp của mỗi phần có cùng một màu. Một mũi tên liền nét từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mọi chương mà từ đó có một đường đi theo các mũi tên liền nét đến nó. Một mũi tên đứt nét nói rằng chỉ một số mục cần dùng đến chương kia, hoặc chỉ một số mục được dùng, và dòng chữ bên cạnh nêu tên các mục đó. Chẳng hạn, “5.6 trong 7.7” nói rằng Mục 7.7 dùng Mục 5.6. Hai chỗ dùng không được vẽ: các Chương 9 và 10 dùng Mục 1.1, và Mục 9.3 dùng Mục 1.7.
@@ -41,7 +41,7 @@ Từ N8 bạn cần phần cốt lõi, tức các Chương 1, 2, 3, 5 và 6. B�
 
 Từ C3 bạn cần các Chương 1, 2, 4, 5, 12 và 13. Các chương này có số điều kiện, sai số làm tròn, bình phương tối thiểu, phân tích giá trị kỳ dị, gradient liên hợp và tiền điều kiện.
 
-Từ P1 bạn cần các Chương 1 đến 7, 9 và 10. Các chương này có kỳ vọng, phương sai, phân phối chuẩn, tính độc lập, hàm sinh mômen và các chặn đuôi dạng mũ. Các Chương 1 đến 4 và 8 dùng chúng cho nhiễu và các tín hiệu ngẫu nhiên, Chương 9 cho số lớn nhất trong nhiều số có nhiễu, và Chương 10 cho các ma trận ngẫu nhiên.
+Từ P1 bạn cần các Chương 1 đến 7, 9 và 10. Các chương này có kỳ vọng, phương sai, phân phối chuẩn, tính độc lập, hàm sinh mômen và các cận đuôi dạng mũ. Các Chương 1 đến 4 và 8 dùng chúng cho nhiễu và các tín hiệu ngẫu nhiên, Chương 9 cho số lớn nhất trong nhiều số có nhiễu, và Chương 10 cho các ma trận ngẫu nhiên.
 
 Từ C4 bạn cần các Chương 1 đến 7, 10 và 11. Các chương này có hàm lồi, quy hoạch tuyến tính, đối ngẫu và các phương pháp gần kề. Chương 4 dùng phương pháp gradient ngẫu nhiên, và các Chương 8 đến 10 dùng phần còn lại.
 
@@ -67,12 +67,12 @@ Lean là một chương trình máy tính kiểm tra mọi bước của một c
 
 ## Cách đọc
 
-Hãy đọc với một cây bút chì, và với một chương trình vẽ được đồ thị. Khi một mục mô tả một bộ lọc, hãy tìm các hệ số của nó, tức các số của đáp ứng xung. Hãy tìm độ lợi của nó, tức thừa số nhân vào biên độ của một âm thuần, tại các tần số 0 và $\pi$, và việc nó làm với một bước nhảy. Khi mục phát biểu một chặn, hãy so sánh chặn đó với ví dụ đi sau. Sau khi đọc một chứng minh, hãy gấp sách lại và viết lại nó bằng lời của bạn.
+Hãy đọc với một cây bút chì, và với một chương trình vẽ được đồ thị. Khi một mục mô tả một bộ lọc, hãy tìm các hệ số của nó, tức các số của đáp ứng xung. Hãy tìm độ lợi của nó, tức thừa số nhân vào biên độ của một âm thuần, tại các tần số 0 và $\pi$, và việc nó làm với một bước nhảy. Khi mục phát biểu một cận, hãy so sánh cận đó với ví dụ đi sau. Sau khi đọc một chứng minh, hãy gấp sách lại và viết lại nó bằng lời của bạn.
 
 Cuốn sách giữ bốn quy tắc.
 
 - Cùng một nhóm ví dụ nhỏ đi suốt cuốn sách, và một chương có dùng ví dụ nào thì gặp ví dụ đó trước khi gặp một định lý. Có bốn tín hiệu: một âm thuần 440 Hz, một tín hiệu khối gồm tám số, một bản ghi có nhiễu và một vectơ có 8 phần tử khác không. Ví dụ thứ năm là một bộ lọc đệ quy. @sec:c6-recall mô tả từng ví dụ.
-- Một âm thanh, một bức ảnh hoặc một phép tính đến trước mỗi định nghĩa. Sau mỗi phương pháp thiết kế là một bộ lọc cùng các sai số đo được của nó, và sau mỗi chặn là một trường hợp mà bạn so sánh được chặn với giá trị thật.
+- Một âm thanh, một bức ảnh hoặc một phép tính đến trước mỗi định nghĩa. Sau mỗi phương pháp thiết kế là một bộ lọc cùng các sai số đo được của nó, và sau mỗi cận là một trường hợp mà bạn so sánh được cận với giá trị thật.
 - Mọi con số in trong sách đều được một chương trình Go tính lại, nên bạn cũng có thể tính lại nó.
 - Mỗi chương có 9 hoặc 10 hình, mỗi hình được một chương trình trong thư mục `figs/C6` vẽ ra. Một chương trình vẽ hình cho thấy một sự kiện tính được thì kiểm tra sự kiện đó, chẳng hạn một độ suy giảm, một năng lượng hay một số vectơ khôi phục được.
 
@@ -92,7 +92,7 @@ Trong Chương 7, bộ lọc thông thấp $h$ có tổng $\sqrt 2$, hàm tỷ l
 
 ## Bốn phần
 
-Phần I, các Chương 1 đến 3, nói về các hệ và việc lấy mẫu. Chương 1 tìm các hệ giao hoán với phép dời, định nghĩa đáp ứng xung và đáp ứng tần số của chúng, và tìm một hình dạng đã biết trong nhiễu. Chương 2 lấy mẫu một tín hiệu, làm tròn các mẫu và dựng lại tín hiệu, với một chặn cho mỗi sai số. Chương 3 nghiên cứu biến đổi Fourier rời rạc trong thực hành: các cửa sổ, các phương pháp nhanh cho mọi độ dài, các hệ Toeplitz, sai số làm tròn và các phổ có nhiễu.
+Phần I, các Chương 1 đến 3, nói về các hệ và việc lấy mẫu. Chương 1 tìm các hệ giao hoán với phép dời, định nghĩa đáp ứng xung và đáp ứng tần số của chúng, và tìm một hình dạng đã biết trong nhiễu. Chương 2 lấy mẫu một tín hiệu, làm tròn các mẫu và dựng lại tín hiệu, với một cận cho mỗi sai số. Chương 3 nghiên cứu biến đổi Fourier rời rạc trong thực hành: các cửa sổ, các phương pháp nhanh cho mọi độ dài, các hệ Toeplitz, sai số làm tròn và các phổ có nhiễu.
 
 Phần II, các Chương 4 và 5, nói về các bộ lọc. Chương 4 thiết kế các bộ lọc có hữu hạn hệ số bằng ba phương pháp, tìm bộ lọc tuyến tính tốt nhất chống nhiễu, và để một bộ lọc tự học. Chương 5 nghiên cứu các bộ lọc đệ quy qua các cực điểm và không điểm của biến đổi z, với một phép thử tính ổn định và phép phân tích thành thừa số của Fejér và Riesz.
 

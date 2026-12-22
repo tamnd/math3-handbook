@@ -1,0 +1,11 @@
+key: nagell1961
+type: article
+authors: [Trygve Nagell]
+title: "The Diophantine equation x^2 + 7 = 2^n"
+journal: Arkiv för Matematik
+volume: 4
+year: 1961
+pages: 185-187
+doi: 10.1007/BF02592006
+open: false
+note: Proves in English what the author had published in Norwegian in 1948, that x^2 + 7 is a power of 2 only for x = 1, 3, 5, 11 and 181 among the positive integers. The proof works in the field of the square root of -7.

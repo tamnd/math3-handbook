@@ -6,15 +6,15 @@ title: Blichfeldt's lemma and Minkowski's theorem
 
 In this chapter volume is the volume $v(S)$ of N2, which is a Riemann integral. A set $S \subseteq \mathbb{R}^n$ *has a volume* when it is bounded and its boundary has content zero (N2, @def:jordan-measurable). We use four rules.
 
-1. If $S$ and $T$ have a volume, then $S \cup T$ and $S \cap T$ have one. If $S$ and $T$ are disjoint, then $v(S \cup T) = v(S) + v(T)$ (N2, @prop:volume-additive). If $S \subseteq T$, then $v(S) \leq v(T)$.
+1. If $S$ and $T$ have a volume, then $S \cup T$ and $S \cap T$ have one. If $S$ and $T$ are disjoint, then $v(S \cup T) = v(S) + v(T)$ (N2, @prop:volume-additive). If $S \subseteq T$, then $T \setminus S$ has a volume too, so $v(S) \leq v(T)$.
 2. A translation does not change the volume.
 3. If $A$ is an invertible matrix, then $v(AS) = \lvert\det A\rvert\,v(S)$ (N2, @thm:linear-change-volume). In particular $v(tS) = t^nv(S)$ for $t > 0$.
 4. A bounded convex set has a volume.
 
-Rule 1 holds for unions and intersections because their boundaries lie in the union of the two boundaries. Rule 2 holds because a translation moves boxes to boxes with the same sides. Rule 4 needs a proof. Recall that a set $C$ is [[convex-set|convex]] when it contains the segment between any two of its points.
+Rule 1 holds for unions, intersections and differences because their boundaries lie in the union of the two boundaries. Rule 2 holds because a translation moves boxes to boxes with the same sides. Rule 4 needs a proof. Recall that a set $C$ is [[convex-set|convex]] when it contains the segment between any two of its points.
 
 ::: proof
-Proof of rule 4. Let $C$ be bounded and convex. If $C$ lies in a hyperplane, then $C$ and its boundary are in a bounded part of the graph of a linear function of $n - 1$ coordinates. So the boundary has content zero (N2, @prop:content-zero-graph). Otherwise $C$ contains $n + 1$ points that do not lie in one hyperplane, and so it contains the simplex that they span. This simplex has interior points. After a translation the ball with center $0$ and radius $\rho > 0$ is in $C$.
+Proof of rule 4. Let $C$ be bounded and convex. For $n = 1$ the set $C$ is empty, a point or an interval. Let $n \geq 2$. If $C$ lies in a hyperplane, then $C$ and its boundary are in a bounded part of the graph of a linear function of $n - 1$ coordinates. So the boundary has content zero (N2, @prop:content-zero-graph). Otherwise $C$ contains $n + 1$ points that do not lie in one hyperplane, and so it contains the simplex that they span. This simplex has interior points. After a translation the ball with center $0$ and radius $\rho > 0$ is in $C$.
 
 Let $\bar C$ be the closure and $C^\circ$ the interior of $C$, and let $\lambda > 1$. We claim that $\lambda^{-1}\bar C \subseteq C^\circ$. Let $x \in \bar C$, and choose $x' \in C$ with $\lvert x - x' \rvert < \frac12(\lambda - 1)\rho$. For a vector $h$ with $\lvert h \rvert < \frac12(1 - \lambda^{-1})\rho$ we have
 $$ \lambda^{-1}x + h = \lambda^{-1}x' + (1 - \lambda^{-1})u, \qquad u = \frac{\lambda^{-1}(x - x') + h}{1 - \lambda^{-1}}, \quad \lvert u \rvert < \rho . $$

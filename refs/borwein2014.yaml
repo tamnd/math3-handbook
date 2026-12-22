@@ -1,0 +1,12 @@
+key: borwein2014
+type: article
+authors: [Peter Borwein, Michael J. Mossinghoff]
+title: "Wieferich pairs and Barker sequences, II"
+journal: LMS Journal of Computation and Mathematics
+volume: 17
+year: 2014
+pages: 24-32
+doi: 10.1112/S1461157013000223
+arxiv: "1306.0045"
+open: true
+note: Lists the known Barker sequences and shows that the length of a further one is a number of 34 digits or larger than 4 times 10 to the power 33.

@@ -10,7 +10,7 @@ We call @thm:unfm-uniformization the **uniformization theorem**. The proof fills
 
 ## Surfaces with a Green's function
 
-Let $X$ be simply connected with Green's functions $G_p$, for all $p \in X$. The proof has three steps.
+Let $X$ be simply connected with Green's functions $G_p$, for all $p \in X$. The proof of this case takes Steps 1 to 3.
 
 *Step 1: A map from the potential.* We look for a holomorphic function $f_p \colon X \to \mathbb{D}$ with
 $$ |f_p| = e^{- G_p} \ \text{ on } X \setminus \{ p \} , \qquad f_p(p) = 0 . $$ {#eq:unfm-green-map}
@@ -57,7 +57,7 @@ $$ \int_{X \setminus D} \chi \, \gamma'(u) \, du \wedge \star du = - \int_{X \se
 By part 1 the last norm is finite. Let $\varepsilon \to 0$. The integral of $\gamma'(u) \, du \wedge \star du$ over $K \setminus D$ is $0$, for each compact $K$. So $du = 0$ on the open set $\{ u > M + \delta \} \setminus D$. If this set were not empty, $f_p$ would be constant near one of its points, and constant by @prop:rsurf-identity. But $f_p$ has a pole. So $u \leq M + \delta$ on $X \setminus D$ for each $\delta > 0$. The four choices of $u$ give the claim.
 :::
 
-A bounded energy and small cutoffs replace the boundary at which $f_p$ could be large. Let $X$ now be simply connected with small cutoffs.
+A bounded energy and small cutoffs replace the boundary at which $f_p$ could be large. Let $X$ now be simply connected with small cutoffs. Steps 4 and 5 treat this case, and Step 6 ends the proof of the theorem.
 
 *Step 4: The dipole function is injective.* Let $p \neq q$ be points of $X$, and take functions $f_p$ and $f_q$ as in @prop:unfm-dipole. Put $a = f_p(q)$ and $b = f_q(p)$, and
 $$ P = (f_p - a)(f_q - b) . $$ {#eq:unfm-dipole-product}

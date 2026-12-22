@@ -98,7 +98,7 @@ func Short(r ideals.Ring, a ideals.Ideal) (v, w ideals.Elem) {
 ```
 :::
 
-Each step replaces $w$ by $w - qv$, where $q$ is an integer nearest to $\operatorname{Re}(v\bar w)/\lvert v \rvert^2$. So $v, w$ stays a basis. When $q = 0$, both conditions of the lemma hold. The program ends, because $\operatorname{N}(w)$ is a positive integer that becomes smaller in each step, with one exception. If the quotient is exactly $\frac12$, then $\operatorname{N}(w)$ stays the same, the next quotient is $-\frac12$, and the program stops there.
+Each step replaces $w$ by $w - qv$, where $q$ is an integer nearest to $\operatorname{Re}(v\bar w)/\lvert v \rvert^2$. So $v, w$ stays a basis. When $q = 0$, both conditions of the lemma hold. The program ends, because $\operatorname{N}(v) + \operatorname{N}(w)$ is a positive integer that becomes smaller in each step, with one exception. If the quotient is exactly $\frac12$, then $\operatorname{N}(w)$ stays the same, the next quotient is $-\frac12$, and the program stops there.
 
 ::: example ex:geon-short (An ideal of norm $103$)
 Let $\omega = \sqrt{-5}$ and $\mathfrak{a} = (103, 43 + \omega)$, with $43^2 + 5 = 18 \cdot 103$. The longer of the two basis elements is $103$. Subtract twice $43 + \omega$, which leaves $17 - 2\omega$ of norm $309$. Subtract this twice from $43 + \omega$, which leaves $9 + 5\omega$ of norm $206$. Then $v = 9 + 5\omega$ and $17 - 2\omega$ have the inner product $153 - 50 = 103 = \frac12\operatorname{N}(v)$, so the basis is reduced. The smallest norm in $\mathfrak{a}$ is $206 = 2 \cdot 103$, and $\mathfrak{a}$ is not principal.

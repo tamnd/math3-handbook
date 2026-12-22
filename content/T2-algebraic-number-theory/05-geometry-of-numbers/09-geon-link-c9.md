@@ -14,7 +14,7 @@ If the basis is given, the way to $v$ depends on the basis. The lattice of @fig:
 $$ \frac{\lvert v_1 \rvert \cdots \lvert v_n \rvert}{\operatorname{covol}(\Lambda)} \geq 1 $$
 measures this. It is $1$ exactly when the vectors are orthogonal. For the two bases of the example it is $1$ and $\sqrt{65} = 8.06\ldots$.
 
-In the plane @alg:geon-short turns each basis into a good one, with a quotient of at most $\frac2{\sqrt3}$ (@exr:geon-good-basis). It is Euclid's algorithm in two dimensions, and it is fast. For large $n$ there is no longer one simple rule that says which vector to subtract from which. The known methods either need a time that grows exponentially with $n$, or they find a vector that can be longer than the shortest one by a factor that grows with $n$ [@miccianciogoldwasser2002].
+In the plane the steps of @alg:geon-short turn each basis into a good one, with a quotient of at most $\frac2{\sqrt3}$ (@exr:geon-good-basis). It is Euclid's algorithm in two dimensions, and it is fast. For large $n$ there is no longer one simple rule that says which vector to subtract from which. The known methods either need a time that grows exponentially with $n$, or they find a vector that can be longer than the shortest one by a factor that grows with $n$ [@miccianciogoldwasser2002].
 
 Cryptography uses the difference between the two kinds of bases. The person who builds a lattice from a good basis knows short vectors. The person who sees only a bad basis must search for them. For $n$ of several hundred no fast method for this search is known, also not for a quantum computer [@peikert2016]. The security of the systems is a belief that rests on this experience, and not a theorem.
 
