@@ -15,7 +15,7 @@ The **circle group** $\mathbb{T}$ is the group $\mathbb{R}/2\pi\mathbb{Z}$ with 
 ::: example ex:pont-groups (Examples)
 1. The groups $\mathbb{R}^n$, $\mathbb{T}$ and $\mathbb{Z}$ are LCA groups. So is every abelian group with the discrete topology, for example a finite one.
 2. If $G$ and $H$ are LCA groups, so is $G \times H$. One example is the torus $\mathbb{T}^m$.
-3. Any product of compact groups, such as $\mathbb{T}^{\mathbb{N}}$, is a compact group by Tychonoff's theorem (@thm:tych-tychonoff).
+3. Any product of compact abelian groups, such as $\mathbb{T}^{\mathbb{N}}$, is a compact abelian group by Tychonoff's theorem (@thm:tych-tychonoff).
 4. The groups $\mathbb{R}^{\mathbb{N}}$ and $\mathbb{Q}$ with their usual topologies are not locally compact. With the discrete topology $\mathbb{Q}$ is an LCA group.
 5. For each prime $p$ number theory uses the field $\mathbb{Q}_p$ of the $p$-adic numbers. Its additive group is an LCA group. Nothing here depends on it.
 :::
@@ -60,7 +60,7 @@ $$ \Big\lVert f * g - \sum_{j=1}^m c_j \, \tau_{y_j} f \Big\rVert_1 \le \varepsi
 ::: proof
 Let $A$ and $B$ be the supports of $f$ and $g$, and let $\delta > 0$. Take $U$ from part 1 of @lem:pont-translation for $f$ and $\delta$. Then $|f(x - h - y) - f(x - y)| < \delta$ for $h \in U$, so $f * g$ is continuous. It vanishes outside the compact set $A + B$. Let $W$ be a compact neighbourhood of $0$ inside $U \cap V$. Finitely many of the interiors of $y + W$, $y \in B$, cover $B$, and @prop:rmk-partition-unity gives functions $h_j$ with sum $1$ on $B$ and support in $y_j + W$. For $y \in y_j + W$ we have $|f(x - y) - f(x - y_j)| < \delta$. Hence
 $$ \Big| (f * g)(x) - \sum_j c_j f(x - y_j) \Big| \le \sum_j \int_G |f(x - y) - f(x - y_j)| \, |g(y)| \, h_j(y) \, dy \le \delta \lVert g \rVert_1 $$
-for every $x$. Both functions on the left vanish outside the compact set $A + B + W_0$, where $W_0$ is a fixed compact neighbourhood of $0$ that contains $W$. So the norm in @eq:pont-sums is at most $\delta \lVert g \rVert_1 \, \mu(A + B + W_0)$, and we choose $\delta$ small.
+for every $x$. Both functions on the left vanish outside $A + B$, since $y_j \in B$. So the norm in @eq:pont-sums is at most $\delta \lVert g \rVert_1 \, \mu(A + B)$, and we choose $\delta$ small.
 :::
 
 ::: proposition prop:pont-l1-algebra (The algebra $L^1(G)$)

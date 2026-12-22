@@ -8,7 +8,7 @@ title: The dual group
 A character of an LCA group $G$ is a continuous homomorphism $\chi \colon G \to \mathbb{T}$. As a function with complex values it is continuous and satisfies @eq:pont-wave.
 :::
 
-On a finite group every homomorphism is continuous, and these are the [[character-of-group|characters]] of A5 and of Chapter 9. The group $\mathbb{R}$ also has homomorphisms into $\mathbb{T}$ that are not continuous (@exr:pont-dual-examples).
+On a finite group every homomorphism is continuous, and these are the characters of A5 and of Chapter 9. The group $\mathbb{R}$ also has homomorphisms into $\mathbb{T}$ that are not continuous (@exr:pont-dual-examples).
 
 The product $(\chi \psi)(x) = \chi(x) \psi(x)$ of two characters is a character. The constant function $1$ is the neutral element, and the inverse of $\chi$ is $\overline{\chi}$. So the characters form an abelian group, and we give it a topology. For a compact set $K \subseteq G$ and $\varepsilon > 0$ let
 $$ W(K, \varepsilon) = \{ \chi : |\chi(x) - 1| < \varepsilon \text{ for all } x \in K \} . $$ {#eq:pont-neighbourhood}
@@ -63,7 +63,7 @@ For $\ell^1(\mathbb{Z})$ N7 found that the characters of the Banach algebra are 
 ::: proof
 Part 1. We have $|\varphi_\chi(f)| \le \lVert f \rVert_1$. Let $f, g \in C_c(G)$. Since $\varphi_\chi(\tau_y f) = \overline{\chi(y)} \, \varphi_\chi(f)$, @eq:pont-sums gives $\varphi_\chi(f * g)$ as the limit of the sums $\sum_j c_j \overline{\chi(y_j)} \, \varphi_\chi(f)$. Here $\sum_j c_j \overline{\chi(y_j)} = \int g \sum_j h_j \overline{\chi(y_j)}$. If $|\chi - 1| < \varepsilon$ on $V$, this differs from $\int g \overline{\chi} = \varphi_\chi(g)$ by at most $\varepsilon \lVert g \rVert_1$. So
 $$ \varphi_\chi(f * g) = \varphi_\chi(f) \varphi_\chi(g) , $$ {#eq:pont-multiplicative}
-and by density this holds on $L^1(G)$. If $\varphi_\chi = \varphi_\psi$, then $\int f (\overline{\chi} - \overline{\psi}) = 0$ for all $f \in C_c(G)$, and $\chi = \psi$.
+and by density this holds on $L^1(G)$. The functional is not $0$, since $\varphi_\chi(g\chi) = \int g > 0$ for some $g \ge 0$ in $C_c(G)$. If $\varphi_\chi = \varphi_\psi$, then $\int f (\overline{\chi} - \overline{\psi}) = 0$ for all $f \in C_c(G)$, and $\chi = \psi$.
 
 Let $\varphi$ be a character of $L^1(G)$. Then $|\varphi(f)| \le \lVert f \rVert_1$. Otherwise some $f$ has $\lVert f \rVert_1 < 1$ and $\varphi(f) = 1$. The sum $g$ of the powers $f, f * f, \dots$ converges and satisfies $g = f + f * g$, so $\varphi(g) = 1 + \varphi(g)$, which is impossible. Choose $f \in C_c(G)$ with $\varphi(f) \ne 0$, and define $\chi$ by $\overline{\chi(y)} = \varphi(\tau_y f) / \varphi(f)$. It is continuous by @lem:pont-translation. From $\tau_y f * g = f * \tau_y g$ we get $\varphi(\tau_y f) \varphi(g) = \varphi(f) \varphi(\tau_y g)$, so
 $$ \varphi(\tau_y g) = \overline{\chi(y)} \, \varphi(g) \qquad \text{for all } g \in L^1(G) . $$ {#eq:pont-translate-character}

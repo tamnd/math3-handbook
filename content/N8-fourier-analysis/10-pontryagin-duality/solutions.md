@@ -100,7 +100,7 @@ So $\varphi\psi$ is positive definite, and so is every power $\varphi^n$. The pa
 :::
 
 ::: hint exr:pont-dual-examples
-In part 1 some $a > 0$ has $\int_0^a \chi \ne 0$, since otherwise $\chi = 0$ almost everywhere. Then use the first formula in the proof of @thm:pont-dual-examples. In part 2 take a basis of $\mathbb{R}$ as a vector space over $\mathbb{Q}$. It gives a $\mathbb{Q}$-linear $g \colon \mathbb{R} \to \mathbb{R}$ with $g(1) = 0$ and $g \ne 0$. Then $\chi = e^{2\pi i g}$ is $1$ on $\mathbb{Q}$. If it were continuous, it would be $1$ everywhere, but $g(x) = \frac12$ for some $x$.
+In part 1 some $a > 0$ has $\int_0^a \chi \ne 0$, since otherwise $\chi = 0$ almost everywhere. Then use the first formula in the proof of @thm:pont-dual-examples. In part 2 take a basis of $\mathbb{R}$ over $\mathbb{Q}$ that contains $1$. It gives a $\mathbb{Q}$-linear $g \colon \mathbb{R} \to \mathbb{Q}$ with $g(1) = 0$ and $g \ne 0$, so $g$ is onto. Then $\chi = e^{2\pi i g}$ is $1$ on $\mathbb{Q}$. If it were continuous, it would be $1$ everywhere, but $g(x) = \frac12$ for some $x$.
 :::
 
 ::: hint exr:pont-compact-discrete
@@ -112,7 +112,7 @@ The finite linear combinations of characters form an algebra that contains the c
 :::
 
 ::: hint exr:pont-duality
-Let $C = \hat{\hat G}$. It is compact, and $x \mapsto e_x$ is a homeomorphism from $G$ onto a closed subgroup $A$ of $C$. For $\gamma \in \hat G$ let $E_\gamma(\omega) = \omega(\gamma)$ on $C$. The functions $E_\gamma$ separate the points of $C$, so their linear combinations are dense in $C(C)$. For $\gamma \ne 1$ the integral of $E_\gamma$ is $0$ for the Haar measure of $C$, and also for that of $A$. So the two measures of mass $1$ agree. If $A \ne C$, a continuous function $g \ge 0$ with $g = 0$ on $A$ and $g \ne 0$ gives a contradiction.
+Let $K = \hat{\hat G}$. It is compact, and $x \mapsto e_x$ is a homeomorphism from $G$ onto a closed subgroup $A$ of $K$. For $\gamma \in \hat G$ let $E_\gamma(\omega) = \omega(\gamma)$ on $K$. The functions $E_\gamma$ separate the points of $K$, so their linear combinations are dense in $C(K)$. For $\gamma \ne 1$ the integral of $E_\gamma$ is $0$ for the Haar measure of $K$, and also for that of $A$. So the two measures of mass $1$ agree. If $A \ne K$, a continuous function $g \ge 0$ with $g = 0$ on $A$ and $g \ne 0$ gives a contradiction.
 :::
 
 ::: hint exr:pont-krein

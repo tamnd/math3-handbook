@@ -47,7 +47,7 @@ The measure is unique, and $\nu(\mathbb{R}^n) = \varphi(0)$.
 :::
 
 ::: proof
-Integrals without limits are over $\mathbb{R}^n$, and $\mathcal{S}$, $C_0$, $C_c$ are spaces of functions on $\mathbb{R}^n$. One direction is @prop:pont-positive-measure. Let $\varphi$ be continuous and positive definite. If $\varphi(0) = 0$, then $\varphi = 0$, so we may assume $\varphi(0) = 1$. For $\varepsilon > 0$ let $\varphi_\varepsilon(x) = \varphi(x) e^{-\pi \varepsilon |x|^2}$. This function is continuous and integrable.
+We multiply $\varphi$ by a Gaussian, invert, take a weak-star limit, and check that no mass is lost. Integrals without limits are over $\mathbb{R}^n$, and $\mathcal{S}$, $C_0$, $C_c$ are spaces of functions on $\mathbb{R}^n$. One direction is @prop:pont-positive-measure. Let $\varphi$ be continuous and positive definite. If $\varphi(0) = 0$, then $\varphi = 0$, so we may assume $\varphi(0) = 1$. For $\varepsilon > 0$ let $\varphi_\varepsilon(x) = \varphi(x) e^{-\pi \varepsilon |x|^2}$. This function is continuous and integrable.
 
 Step 1: $\varphi_\varepsilon$ is positive definite. By @thm:ftr-gaussian, $e^{-\pi\varepsilon|x|^2} = \int g(\xi) e^{2\pi i x \cdot \xi} \, d\xi$ with a function $g > 0$. So the sum in @eq:pont-positive-definite for $\varphi_\varepsilon$ is the integral over $\xi$ of $g(\xi)$ times the sum for $\varphi$ with the numbers $z_j e^{2\pi i x_j \cdot \xi}$. These sums are at least $0$.
 
@@ -72,7 +72,7 @@ Step 6: no mass escapes. Step 4 gives only $\nu(\mathbb{R}^n) \le 1$. But $\varp
 If two measures represent $\varphi$, then @eq:pont-test shows that they give the same integral to $\check f$ for every $f \in \mathcal{S}$. These functions are all of $\mathcal{S}$, and they are dense in $C_0$. So the measures agree by @thm:rmk-riesz.
 :::
 
-Continuity is needed. Let $\varphi(0) = 1$ and $\varphi(x) = 0$ for $x \ne 0$. For distinct points the matrix in @eq:pont-positive-definite is the identity, so $\varphi$ is positive definite. Step 5 gives $\psi = 0$, so all the mass is lost.
+Continuity is needed. Let $\varphi(0) = 1$ and $\varphi(x) = 0$ for $x \ne 0$. For distinct points the matrix in @eq:pont-positive-definite is the identity, so $\varphi$ is positive definite. It is not continuous, so by @prop:pont-positive-measure no measure represents it.
 
 The theorem holds for every LCA group $G$. A continuous function is positive definite if and only if it has the form @eq:pont-measure for a finite positive Radon measure $\nu$ on $\hat G$, and $\nu$ is unique. Weil proves it in [@weil1940], and we do not.
 

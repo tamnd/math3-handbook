@@ -9,7 +9,7 @@ $$ \hat f(\chi) = \int_G f(x) \, \overline{\chi(x)} \, dx , \qquad \chi \in \hat
 
 With the coordinates of @thm:pont-dual-examples this is the last column of the table in Section 10.1. We write $\hat f(\xi)$ or $\hat f(n)$ for the value at the character with that coordinate. By @prop:pont-gelfand, $\hat f(\chi) = \varphi_\chi(f)$. So $f \mapsto \hat f$ is the [[gelfand-transform|Gelfand transform]] of $L^1(G)$ (@def:gelf-transform), and its algebraic properties hold for every group:
 $$ \widehat{f * g} = \hat f \, \hat g , \qquad \widehat{\tau_h f}(\chi) = \overline{\chi(h)} \, \hat f(\chi) , \qquad \widehat{\psi f}(\chi) = \hat f(\chi \overline{\psi}) , \qquad \widehat{f^*} = \overline{\hat f} , $$ {#eq:pont-rules}
-where $\psi \in \hat G$ and $f^*(x) = \overline{f(-x)}$. The first is @eq:pont-multiplicative, and the others follow from the invariance of the measure.
+where $\psi \in \hat G$ and $f^*(x) = \overline{f(-x)}$. The first is @eq:pont-multiplicative, and the others follow from the definition and the invariance of the measure.
 
 ::: proposition prop:pont-riemann-lebesgue (Riemann-Lebesgue lemma on $G$)
 Let $f \in L^1(G)$. Then $\hat f$ is continuous on $\hat G$ with $|\hat f| \le \lVert f \rVert_1$, and it vanishes at infinity: for each $\varepsilon > 0$ the set $\{ \chi : |\hat f(\chi)| \ge \varepsilon \}$ is compact.
@@ -19,9 +19,9 @@ Let $f \in L^1(G)$. Then $\hat f$ is continuous on $\hat G$ with $|\hat f| \le \
 The bound holds since $|\chi| = 1$, and continuity is part 2 of @prop:pont-gelfand. Let $D = \hat G \cup \{0\}$ be the weak-star compact set in the proof of part 3. On it $\varphi \mapsto \varphi(f)$ is continuous, with the value $0$ at $\varphi = 0$. So $\{\varphi \in D : |\varphi(f)| \ge \varepsilon\}$ is closed in $D$, hence compact, and it lies in $\hat G$.
 :::
 
-On $\mathbb{R}^n$ and on $\mathbb{T}$ this is the lemma of Chapters 5 and 1, and it is proved here without an approximation by smooth functions. On $\mathbb{Z}$ it says only that $\hat f$ is continuous, since $\hat{\mathbb{Z}}$ is compact.
+On $\mathbb{R}^n$ and on $\mathbb{T}$ this is the lemma of Chapters 5 and 1, proved here without smooth functions. On $\mathbb{Z}$ it says only that $\hat f$ is continuous, since $\hat{\mathbb{Z}}$ is compact.
 
-The transforms $\hat f$ form a subalgebra of the space $C_0(\hat G)$ of the continuous functions that vanish at infinity. By @eq:pont-rules it contains $\overline{\hat f}$ with $\hat f$. It separates the points of $\hat G$, and no $\chi$ is a common zero. So by the theorem of Stone and Weierstrass (@lem:gelf-complex-sw), applied on $D$, the transforms are dense in $C_0(\hat G)$.
+The transforms $\hat f$ form a subalgebra of the space $C_0(\hat G)$ of the continuous functions that vanish at infinity. By @eq:pont-rules it contains $\overline{\hat f}$ with $\hat f$. It separates the points of $\hat G$, and no $\chi$ is a common zero. So by the theorem of Stone and Weierstrass (@lem:gelf-complex-sw), applied on $D$ with the constants added, the transforms are dense in $C_0(\hat G)$.
 
 ## Compact and discrete groups
 

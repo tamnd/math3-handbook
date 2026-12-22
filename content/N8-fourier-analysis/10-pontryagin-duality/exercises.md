@@ -83,7 +83,7 @@ Let $H$ be a closed subgroup of an LCA group $G$.
 :::
 
 ::: exercise exr:pont-scaling-compute {level=2 compute=true}
-Apply @alg:pont-scaling to $e^{-\pi x^2}$ and to $e^{-|x|}$ for $N = 16, 64, 256, 1024$. Compare the largest errors at the points $\xi_k$. Explain why the first error falls below rounding at once, while the second behaves like $\frac{0.297}{N}$ for large $N$.
+Apply @alg:pont-scaling to $e^{-\pi x^2}$ and to $e^{-|x|}$ for $N = 16, 64, 256, 1024$. Compare the largest errors at the points $\xi_k$. Explain why the first error falls below rounding already at $N = 64$, while the second behaves like $\frac{0.297}{N}$ for large $N$.
 :::
 
 ::: exercise exr:pont-lean {level=2 lean=true}

@@ -21,14 +21,14 @@ The map $f \mapsto \hat f$ extends in exactly one way to a unitary operator from
 We prove both theorems for the four groups of Section 10.1. For general $G$ we only state them, with the source [@weil1940].
 
 ::: proof (The four groups)
-We show existence and Plancherel's theorem group by group.
+First we show existence and Plancherel's theorem.
 
 - $G = \mathbb{R}^n$ with $dx$. The dual measure is $d\xi$, by @thm:ftr-inversion and @thm:plch-plancherel.
 - $G = \mathbb{T}$ with $\frac{d\theta}{2\pi}$. The dual measure is counting measure on $\mathbb{Z}$. If $\sum |\hat f(n)| < \infty$, then $f(\theta) = \sum_n \hat f(n) e^{in\theta}$ by @thm:fser-absolute-convergence. Plancherel's theorem is Parseval's identity with the theorem of Riesz and Fischer (@thm:ltwo-riesz-fischer).
 - $G = \mathbb{Z}$ with counting measure. The dual measure is $\frac{d\theta}{2\pi}$. For $f \in \ell^1(\mathbb{Z})$ the series $\hat f(\theta) = \sum_n f(n) e^{-in\theta}$ converges uniformly, and integration term by term gives $f(m) = \frac{1}{2\pi} \int_{-\pi}^{\pi} \hat f(\theta) e^{im\theta} \, d\theta$. The function $\hat f(-\theta)$ has the coefficients $f(n)$, so $\lVert \hat f \rVert_2 = \lVert f \rVert_2$ by Parseval's identity. The operator $f \mapsto \hat f$ on $\ell^2(\mathbb{Z})$ is the inverse of the unitary operator of @thm:ltwo-riesz-fischer, followed by $\theta \mapsto -\theta$. So it is unitary and onto.
 - $G = \mathbb{Z}/N\mathbb{Z}$ with counting measure. The dual measure has the mass $\frac1N$ at each point. Indeed $\sum_{k=0}^{N-1} e^{2\pi i (j - l) k/N}$ is $N$ for $j = l$ and $0$ otherwise, so $\frac1N \sum_k \hat f(k) e^{2\pi i jk/N} = f(j)$. The same relation gives $\frac1N \sum_k |\hat f(k)|^2 = \sum_j |f(j)|^2$.
 
-The dual measure is unique. Any other Haar measure on $\hat G$ is $c \, d\chi$, and @eq:pont-inversion for it and one $f \ne 0$ gives $c = 1$. The extension is unique since $L^1(G) \cap L^2(G)$ is dense in $L^2(G)$.
+The dual measure is unique. Any other Haar measure on $\hat G$ is $c \, d\chi$, and @eq:pont-inversion for it and one $f \ne 0$ with $\hat f$ integrable gives $c = 1$. The extension is unique since $L^1(G) \cap L^2(G)$ is dense in $L^2(G)$.
 :::
 
 In general one starts from Bochner's theorem on $G$. For $f \in C_c(G)$ it gives a finite measure $\nu_f$ on $\hat G$ for the positive definite function $f * f^*$, whose transform is $|\hat f|^2$. One shows that $d\nu_f = |\hat f|^2 \, d\chi$ with one Haar measure $d\chi$ for all $f$. Then @eq:pont-measure at $x = 0$ is @eq:pont-plancherel.

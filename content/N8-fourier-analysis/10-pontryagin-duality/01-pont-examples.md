@@ -16,7 +16,7 @@ Each transform integrates $f$ against the conjugate of a wave:
 The integral or sum in the last column does not change when $f$ is replaced by a translate $f(\cdot - h)$. The factor in front is a choice. With $\frac{1}{2\pi}$ the whole circle has measure $1$. In the last row we count the points, while Chapter 9 takes the mean.
 
 ::: example ex:pont-decay (One function on four groups)
-Take a function that decays from its peak at $0$ at a constant rate.
+Take a function with a peak at $0$.
 
 1. On $\mathbb{R}$ let $f(x) = e^{-|x|}$. Then $\hat f(\xi) = \frac{1}{1 + 2\pi i \xi} + \frac{1}{1 - 2\pi i \xi} = \frac{2}{1 + 4\pi^2 \xi^2}$.
 2. On $\mathbb{Z}$ let $f(n) = 2^{-|n|}$. Two geometric series give
