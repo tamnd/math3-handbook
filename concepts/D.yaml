@@ -5468,3 +5468,52 @@
     vi: [cận quy hoạch tuyến tính của Delsarte, các cận quy hoạch tuyến tính]
   home: D5/10-macwilliams/06-macw-lp
   prerequisites: [krawtchouk-polynomial]
+# D5 Coding Theory, Chapter 11
+- id: codeword-support
+  term:
+    en: support of a codeword
+    vi: giá của một từ mã
+  forms:
+    en: [supports of codewords]
+    vi: [giá của các từ mã]
+  home: D5/11-assmus-mattson/01-asm-opening
+  prerequisites: [linear-code, hamming-weight]
+- id: t-design
+  term:
+    en: t-design
+    vi: t-thiết kế
+  forms:
+    en: [t-designs, "t-(v, k, λ) design", blocks of a design]
+    vi: [các t-thiết kế, "thiết kế t-(v, k, λ)", các khối của một thiết kế]
+  home: D5/11-assmus-mattson/02-asm-designs
+  prerequisites: [double-counting]
+- id: steiner-system
+  term:
+    en: Steiner system
+    vi: hệ Steiner
+  forms:
+    en: [Steiner systems]
+    vi: [các hệ Steiner]
+  home: D5/11-assmus-mattson/02-asm-designs
+  prerequisites: [t-design]
+- id: fisher-inequality
+  term:
+    en: Fisher's inequality
+    vi: bất đẳng thức Fisher
+  home: D5/11-assmus-mattson/02-asm-designs
+  prerequisites: [t-design, rank-of-matrix]
+- id: assmus-mattson-theorem
+  term:
+    en: Assmus-Mattson theorem
+    vi: định lý Assmus-Mattson
+  home: D5/11-assmus-mattson/04-asm-theorem
+  prerequisites: [t-design, codeword-support, macwilliams-identity, dual-code]
+- id: witt-design
+  term:
+    en: Witt design
+    vi: thiết kế Witt
+  forms:
+    en: [Witt designs]
+    vi: [các thiết kế Witt]
+  home: D5/11-assmus-mattson/06-asm-witt
+  prerequisites: [steiner-system, golay-code, ternary-golay-code]

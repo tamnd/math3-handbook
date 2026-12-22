@@ -1859,6 +1859,8 @@ symbols:
         meaning: 'the polynomial of the syndromes'
       - scope: N9/02-transport-characteristics
         meaning: the part of the newborn that reaches the age a, as S(a)
+      - scope: D5/11-assmus-mattson
+        meaning: a Steiner system, as S(t, k, v)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -4293,6 +4295,8 @@ symbols:
         meaning: 'the left unitor of a monoidal category, from $I \otimes A$ to $A$'
       - scope: C5/09-spectral-clustering
         meaning: the j-th smallest eigenvalue of a graph Laplacian, as lambda_j
+      - scope: D5/11-assmus-mattson
+        meaning: the number of blocks through s given points, as lambda_s
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -9087,6 +9091,8 @@ symbols:
         meaning: a basis vector v_j of the stabilizer, a discrete subgroup of R^n
       - scope: A9
         meaning: the vector 1 \otimes 1 that generates the Verma module M(lambda), as v_lambda
+      - scope: D5/11-assmus-mattson
+        meaning: the largest weight for which equal supports mean multiples, as v_0
   # D4 Probabilistic Method, Chapter 12
   - latex: 'p_c(.)'
     meaning: the critical probability of an up-set F, the p with mu_p(F) = 1/2, as p_c(F)
@@ -10321,3 +10327,18 @@ symbols:
   - latex: '\mathfrak{M}'
     meaning: the maximal ideal of the local ring of k[x_1, ..., x_r] at the origin
     volume: A7
+  # D5 Coding Theory, Chapter 11
+  - latex: '\operatorname{supp}(c)'
+    meaning: the support of the codeword c
+    concept: codeword-support
+    volume: D5
+  - latex: 't\text{-}(v, k, \lambda)'
+    meaning: the parameters of a design
+    concept: t-design
+    volume: D5
+  - latex: 'C^T'
+    meaning: the code C punctured on T
+    volume: D5
+  - latex: 'D_T'
+    meaning: the dual of the code C punctured on T, the dual code of C shortened on T
+    volume: D5
