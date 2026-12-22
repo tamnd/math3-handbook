@@ -61,6 +61,20 @@ Input: the multiplication table of a finite group $G$, matrices for its action o
 3. Take the cohomology of the complex, over $\mathbb{Z}$ by the Smith normal form as in @alg:chcx-cohomology, and over $\mathbb{F}_p$ by the ranks.
 :::
 
+Step 2 is this part of the program, for one tuple `x` with $n + 1$ entries. The function `add` adds a multiple of a block to the row of `x`, in the columns of a shorter tuple, and it does nothing if an entry is $1$. The table `g` has the products, and `m.Act` has the matrices of the action.
+
+```go file=examples/A10/grco/grco.go region=differential
+add(row, x[1:], 1, m.Act[x[0]])
+sign := int64(1)
+for i := range n {
+    sign = -sign
+    y := append([]int(nil), x[:i]...)
+    y = append(y, g[x[i]][x[i+1]])
+    add(row, append(y, x[i+2:]...), sign, id)
+}
+add(row, x[:n], -sign, id)
+```
+
 The matrices have $(\lvert G \rvert - 1)^i r$ rows, so this is a tool for small groups and small degrees. The next section has better resolutions.
 
 ## Low degrees

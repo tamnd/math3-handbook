@@ -1443,6 +1443,9 @@ symbols:
     meaning: the union of two sets
     concept: union
     volume: F1
+    local:
+      - scope: A10/06-group-cohomology
+        meaning: 'the cup product of two cochains or classes'
   - latex: '. \setminus .'
     meaning: the difference of two sets, the elements of the first that are not in the second
     concept: set-difference
@@ -1921,6 +1924,8 @@ symbols:
     local:
       - scope: G5/09-cohomology
         meaning: the group of singular n-cochains C^n(X; G) of a space X with values in G
+      - scope: A10/06-group-cohomology
+        meaning: 'the group of the cochains of degree n, the functions from G^n to A, as C^n(G, A)'
   # N1 Calculus, Chapter 10
   - latex: 'L(.)'
     meaning: the lower sum L(f, P) of a bounded function f for a partition P; with f only, the lower integral L(f), the supremum of the lower sums
@@ -8497,6 +8502,8 @@ symbols:
         meaning: the total progeny of a branching process
       - scope: P4/12-continuous-martingales
         meaning: 'a constant bound of a stopping time, or the regular modification of a martingale'
+      - scope: A10/06-group-cohomology
+        meaning: 'the norm element of a finite group, the sum of its elements'
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -11768,4 +11775,25 @@ symbols:
     volume: A10
   - latex: 'j_!(.)'
     meaning: 'the sheaf on X with the stalks of a sheaf on an open set U at the points of U, and 0 elsewhere'
+    volume: A10
+  # A10 Homological Algebra, Chapter 6
+  - latex: 'I_G'
+    meaning: 'the augmentation ideal of the group ring of G'
+    concept: group-cohomology
+    volume: A10
+  - latex: '\operatorname{res}'
+    meaning: 'the restriction of a class of a group to a subgroup'
+    concept: restriction-group-cohomology
+    volume: A10
+  - latex: '\operatorname{cor}'
+    meaning: 'the corestriction from a subgroup of finite index to the group'
+    concept: corestriction
+    volume: A10
+  - latex: '\operatorname{Coind}_{.}^{.} .'
+    meaning: 'the module that is coinduced from a module B over a subgroup H of G'
+    concept: coinduced-module
+    volume: A10
+  - latex: '\operatorname{Br}(./.)'
+    meaning: 'the group of the Brauer classes of k that L splits'
+    concept: crossed-product-algebra
     volume: A10

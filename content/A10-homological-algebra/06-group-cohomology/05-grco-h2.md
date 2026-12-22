@@ -80,6 +80,18 @@ Input: a normalized cocycle $f$ on a finite group $G$ with values in a finite $G
 3. Count the elements of each order.
 :::
 
+The table takes a few lines. The pair $(a, g)$ has the number $a + \lvert A \rvert g$, and `k` holds the addition of $A$ and the action.
+
+```go file=examples/A10/grco/grco.go region=product
+for x := range e {
+    for y := range e {
+        a, s, b, t := x%n, x/n, y%n, y/n
+        c := k.Add[k.Add[a][k.Act[s][b]]][f(s, t)]
+        e[x][y] = c + n*g[s][t]
+    }
+}
+```
+
 The order profile decides the isomorphism class of a group of order at most $15$ (@prop:cls-profiles-differ). So for these orders the algorithm names the group. For order $16$ it does not, even with the size of the center: $C_4 \rtimes C_4$ and $Q_8 \times C_2$ agree in both.
 
 ## When all extensions split
@@ -108,7 +120,7 @@ Let $E$ be a finite group with an abelian normal subgroup $A$ whose order and in
 Let $G = E/A$. It acts on $A$ by conjugation, and $\lvert G \rvert$ is coprime to $\lvert A \rvert$. So multiplication by $\lvert G \rvert$ is bijective on $A$, and $H^2(G, A) = 0$ and $H^1(G, A) = 0$. By @thm:grco-extensions the extension splits, so $E \cong A \rtimes G$. By @thm:grco-complements all complements are conjugate.
 :::
 
-A3 proves that there is a complement also when the kernel is not abelian (@thm:sdp-schur-zassenhaus). The new part is that the complements are conjugate, and that both parts come from one mean value. @exr:grco-coprime goes from the abelian case to all kernels.
+A3 proves that there is a complement also when the kernel is not abelian (@thm:sdp-schur-zassenhaus). The new part is that the complements are conjugate, and that both parts come from one mean value. @exr:grco-coprime goes from the abelian case to all kernels for the complement, and to solvable kernels for the conjugacy.
 
 ::: check chk:grco-h2
 1. Find $H^2(C_2, \mathbb{Z}/2)$ and its extensions.

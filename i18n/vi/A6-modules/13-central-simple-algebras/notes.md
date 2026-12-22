@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A6-modules/13-central-simple-algebras/notes.md
-source_hash: "5f559998"
+source_hash: "713fcb38"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Năm 1927, Skolem chứng minh @thm:csa-skolem-noether [@skolem1927], và năm 1
 
 ## Đi tiếp từ đây
 
-A10 tính $\operatorname{Br}(L/k) \cong H^2(G, L^\times)$ bằng đối đồng điều Galois, và tìm các nhóm Brauer của các trường địa phương và các trường toàn cục. A8 dùng @thm:csa-little-wedderburn và @thm:csa-skolem-noether cho các biểu diễn trên những trường không đóng đại số. Chương 14 chỉ ra rằng tương đương Brauer là tương đương Morita: $A$ và $M_n(A)$ có cùng các môđun.
+A10 tính $\operatorname{Br}(L/k) \cong H^2(G, L^\times)$ bằng đối đồng điều Galois, và T6 tìm các nhóm Brauer của các trường địa phương và các trường toàn cục. A8 dùng @thm:csa-little-wedderburn và @thm:csa-skolem-noether cho các biểu diễn trên những trường không đóng đại số. Chương 14 chỉ ra rằng tương đương Brauer là tương đương Morita: $A$ và $M_n(A)$ có cùng các môđun.
 
 Trong Mathlib [@mathlib2026], `QuaternionAlgebra R a b c` có $i^2 = a + bi$ và $j^2 = c$, nên $(a, b)_k$ là `ℍ[k, a, 0, b]`, viết gọn là `ℍ[k, a, b]`. `Quaternion.normSq` là chuẩn của `ℍ[R]`, tức trường hợp $a = b = -1$ của @eq:csa-norm, và `Quaternion.instDivisionRing` làm cho `ℍ[R]` thành một vành chia trên một trường được sắp. `Algebra.IsCentral` và `IsSimpleRing` cho @def:csa-central-simple, và `Subalgebra.centralizer` là @def:csa-centralizer. `IsBrauerEquivalent` là @def:csa-brauer-equivalence, và `BrauerGroup K` là tập các lớp, nhưng vẫn chưa có luật nhóm của @thm:csa-brauer-group. Thể hiện `littleWedderburn` là @thm:csa-little-wedderburn. Tìm trong Mathlib, ta không thấy định lý Skolem-Noether, định lý tâm hóa tử kép hay định lý Frobenius nào.
 
