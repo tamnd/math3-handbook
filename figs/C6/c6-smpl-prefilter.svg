@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.89pt" height="140.73pt" viewBox="0 0 356.89 140.73">
-<!-- figure c6-smpl-prefilter from figs/C6/c6-smpl-prefilter.py, function prefilter; no label -->
-<metadata id="m3-figure">{"name": "c6-smpl-prefilter", "source": "figs/C6/c6-smpl-prefilter.py", "function": "prefilter", "labels": [], "sha256": "6c05c2df282b7226dba7225eedb64b03dc8da53c410b4e10ba077339e0b7ee26", "alt": "Two panels for times from -2.5 to 2.5. Left: a thin line for f, a slow wave with a fast ripple, the smooth function that the ideal filter keeps, and the function made from the samples of f, which passes through the marked samples but has a different shape. Right: the two errors. Without the filter the error is larger."}</metadata>
+<!-- figure c6-smpl-prefilter from figs/C6/c6-smpl-prefilter.py, function prefilter; fig:smpl-prefilter -->
+<metadata id="m3-figure">{"name": "c6-smpl-prefilter", "source": "figs/C6/c6-smpl-prefilter.py", "function": "prefilter", "labels": ["fig:smpl-prefilter"], "sha256": "6c05c2df282b7226dba7225eedb64b03dc8da53c410b4e10ba077339e0b7ee26", "alt": "Two panels for times from -2.5 to 2.5. Left: a thin line for f, a slow wave with a fast ripple, the smooth function that the ideal filter keeps, and the function made from the samples of f, which passes through the marked samples but has a different shape. Right: the two errors. Without the filter the error is larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

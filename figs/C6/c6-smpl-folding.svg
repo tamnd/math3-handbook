@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.31pt" height="120.77pt" viewBox="0 0 323.31 120.77">
-<!-- figure c6-smpl-folding from figs/C6/c6-smpl-folding.py, function folding; no label -->
-<metadata id="m3-figure">{"name": "c6-smpl-folding", "source": "figs/C6/c6-smpl-folding.py", "function": "folding", "labels": [], "sha256": "b0738f0982187da1fff8d0de7dd2b7ee1312aa9d621e340aa704de07aa904817", "alt": "A graph with the played frequency from 0 to 16 kilohertz across and the heard frequency from 0 to 4 kilohertz up. The line is a zigzag: it goes up from 0 to 4 at 4, down to 0 at 8, up to 4 at 12 and down to 0 at 16. The point at 7 across and 1 up is marked."}</metadata>
+<!-- figure c6-smpl-folding from figs/C6/c6-smpl-folding.py, function folding; fig:smpl-folding -->
+<metadata id="m3-figure">{"name": "c6-smpl-folding", "source": "figs/C6/c6-smpl-folding.py", "function": "folding", "labels": ["fig:smpl-folding"], "sha256": "b0738f0982187da1fff8d0de7dd2b7ee1312aa9d621e340aa704de07aa904817", "alt": "A graph with the played frequency from 0 to 16 kilohertz across and the heard frequency from 0 to 4 kilohertz up. The line is a zigzag: it goes up from 0 to 4 at 4, down to 0 at 8, up to 4 at 12 and down to 0 at 16. The point at 7 across and 1 up is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.06pt" height="118.83pt" viewBox="0 0 359.06 118.83">
-<!-- figure c6-smpl-copies from figs/C6/c6-smpl-copies.py, function copies_figure; no label -->
-<metadata id="m3-figure">{"name": "c6-smpl-copies", "source": "figs/C6/c6-smpl-copies.py", "function": "copies_figure", "labels": [], "sha256": "531492d8fd5ce2f46802f80d9dcbaf9a200a0a4b8b1cf5edbaac6ff2b7158a3e", "alt": "Two panels. Left, above the Nyquist rate: three separate copies of the same spectrum, centred at -F, 0 and F, with gaps between them. The middle one is shaded. Right, below the Nyquist rate: five copies that overlap. Near F/2 and -F/2 the thick line of the sum lies above the single copies."}</metadata>
+<!-- figure c6-smpl-copies from figs/C6/c6-smpl-copies.py, function copies_figure; fig:smpl-copies -->
+<metadata id="m3-figure">{"name": "c6-smpl-copies", "source": "figs/C6/c6-smpl-copies.py", "function": "copies_figure", "labels": ["fig:smpl-copies"], "sha256": "531492d8fd5ce2f46802f80d9dcbaf9a200a0a4b8b1cf5edbaac6ff2b7158a3e", "alt": "Two panels. Left, above the Nyquist rate: three separate copies of the same spectrum, centred at -F, 0 and F, with gaps between them. The middle one is shaded. Right, below the Nyquist rate: five copies that overlap. Near F/2 and -F/2 the thick line of the sum lies above the single copies."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

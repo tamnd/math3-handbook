@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.21pt" height="130.13pt" viewBox="0 0 358.21 130.13">
-<!-- figure c6-smpl-dither from figs/C6/c6-smpl-dither.py, function dither; no label -->
-<metadata id="m3-figure">{"name": "c6-smpl-dither", "source": "figs/C6/c6-smpl-dither.py", "function": "dither", "labels": [], "sha256": "67f5aee407ce9a40885279f19897cd79e15dda0037cc6e1aea89ecffa99e2d68", "alt": "Two panels with the frequency from 0 to F/2 across and levels from -50 to 0 decibels up. Left, without dither: the line of the tone and many lines at other frequencies, the highest near -10 decibels. Right, with dither: the line of the tone over a flat floor near -32 decibels."}</metadata>
+<!-- figure c6-smpl-dither from figs/C6/c6-smpl-dither.py, function dither; fig:smpl-dither -->
+<metadata id="m3-figure">{"name": "c6-smpl-dither", "source": "figs/C6/c6-smpl-dither.py", "function": "dither", "labels": ["fig:smpl-dither"], "sha256": "67f5aee407ce9a40885279f19897cd79e15dda0037cc6e1aea89ecffa99e2d68", "alt": "Two panels with the frequency from 0 to F/2 across and levels from -50 to 0 decibels up. Left, without dither: the line of the tone and many lines at other frequencies, the highest near -10 decibels. Right, with dither: the line of the tone over a flat floor near -32 decibels."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
