@@ -35,7 +35,7 @@ The pair $(x, z)$ is a system of parameters. The quotient $A/(x, z)$ is $k[y]/(y
 The pair $(x, y)$ is not a system of parameters. The quotient $A/(x, y)$ is $k[z]_{(z)}$, of dimension $1$. Geometrically, the plane $x = 0$ touches the cone along the line $x = y = 0$, on which $y$ vanishes already, so the second equation cuts nothing away. The plane $z = 0$ meets that line only in the vertex (@fig:hsam-parameters).
 
 ::: figure fig:hsam-parameters {fig=a7-hsam-parameters width=0.55}
-The cone $xz = y^2$ with the two lines that the planes $x = 0$ and $z = 0$ cut out of it. The lines meet in the vertex. The equations $x = z = 0$ leave the ring $k[y]/(y^2)$ of length $2$, a fat point, marked by the ring around the vertex.
+The cone $xz = y^2$ with the two lines that the planes $x = 0$ and $z = 0$ cut out of it. The lines meet in the vertex. The equations $x = z = 0$ leave the ring $k[y]/(y^2)$ of length $2$, a fat point, marked by the circle around the vertex.
 :::
 
 ::: check chk:hsam-parameters

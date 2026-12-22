@@ -16,6 +16,8 @@ For an ideal $\mathfrak{q} \subseteq \mathfrak{m}$ the following are equivalent.
 
 If $\mathfrak{m}^N \subseteq \mathfrak{q}$, a prime over $\mathfrak{q}$ contains $\mathfrak{m}^N$, so it contains $\mathfrak{m}$. The radical is the intersection of the primes over $\mathfrak{q}$ (@cor:prsp-radical-primes), so 1 gives 2. In 2 a power of $\mathfrak{m}$ lies in $\mathfrak{q}$ by @prop:nart-radical-power. Also, 2 says that the Noetherian ring $A/\mathfrak{q} \ne 0$ has dimension $0$, which is 3 by @thm:nart-akizuki.
 
+For example, $\mathfrak{q} = (x^2, y^2)$ is an ideal of definition of $A = k[x, y]_{(x, y)}$, since $\mathfrak{m}^3 \subseteq \mathfrak{q}$. Its lengths are $\ell(A/\mathfrak{q}^n) = 2n(n + 1)$ (@exr:hsam-independent).
+
 ## Lengths are polynomials
 
 ::: theorem thm:hsam-samuel (Samuel's theorem)
@@ -34,7 +36,7 @@ So this length is finite, and its difference from $n$ to $n + 1$ is $H(n)$. By @
 In the situation of @thm:hsam-samuel, the function $n \mapsto \ell(M/\mathfrak{q}^nM)$ is the **Hilbert-Samuel function** of $M$ with respect to $\mathfrak{q}$, and $\chi_{\mathfrak{q}, M}$ is the **Hilbert-Samuel polynomial**. For $M = A$ and $\mathfrak{q} = \mathfrak{m}$ we speak of the function and the polynomial of $A$.
 :::
 
-Two functions are now in play. The Hilbert function of $\operatorname{gr}_{\mathfrak{m}}(A)$ gives the size of each layer. The Hilbert-Samuel function adds the layers up, so its degree is one higher when the layers do not vanish. A polynomial identity for large $n$ need not hold at $n = 0$, where the length is always $0$.
+Two functions are now in play. The Hilbert function of $\operatorname{gr}_{\mathfrak{m}}(A)$ gives the size of each layer. The Hilbert-Samuel function adds the layers up, so its degree is one higher when the layers do not vanish for large $n$. A polynomial identity for large $n$ need not hold at $n = 0$, where the length is always $0$.
 
 ::: proposition prop:hsam-independent (The degree does not depend on the ideal)
 Let $M$ be a finitely generated $A$-module. The degree of $\chi_{\mathfrak{q}, M}$ is the same for all ideals of definition $\mathfrak{q}$ of $A$. If $M \ne 0$, it is at least $0$.
@@ -89,7 +91,7 @@ func Order(f Curve) int {
 }
 
 // Samuel returns the length of A/m^n for the local ring A of the curve
-// f = 0 at the origin, for f(0, 0) = 0.
+// f = 0 at the origin, for f not zero with f(0, 0) = 0.
 func Samuel(f Curve, n int) int {
     s, total := Order(f), 0
     for i := 0; i < n; i++ {

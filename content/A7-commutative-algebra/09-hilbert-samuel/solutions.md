@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:hsam-opening
-1. $x^2, xz, z^2, xy, yz$, with images $s^4, s^2t^2, t^4, s^3t, st^3$. These are the five monomials of degree $4$ in $s, t$.
+1. $x^2, xz, z^2, xy, yz$, with images $u^4, u^2v^2, v^4, u^3v, uv^3$. These are the five monomials of degree $4$ in $u, v$.
 2. The plane has the ring $k[x, y]$ and $n + 1$ forms. The line has $k[x]$ and one form in each degree.
 3. The monomials outside $(xy)$ are $x^n$ and $y^n$. So there is $1$ form for $n = 0$ and there are $2$ for each $n \ge 1$.
 :::
@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:hsam-parameters
 1. For all of them. In $A/(x^a, z^b)$ the classes of $x$ and $z$ are nilpotent, and $y^2 = xz$, so $y$ is nilpotent too.
-2. All three, one at a time, since $\dim A = 1$. The quotients are $k[y]/(y^2)$ by $x$, $k[x]/(x^2)$ by $y$ and $k[x]/(x^3)$ by $y - x$. For the last two note that $1 + x$ is a unit.
+2. All three, one at a time, since $\dim A = 1$. The quotients are $k[y]/(y^2)$ by $x$, $k[x]/(x^2)$ by $y$ and $k[x]/(x^3)$ by $y - x$. For $y$ note that $1 + x$ is a unit.
 3. The pair $x + y, z$. The quotient is $k[x]/(x^2)$, and the dimension is $2$.
 :::
 
@@ -69,7 +69,7 @@ A monomial $x^ay^b$ lies outside $(x^2, xy)$ when $a = 0$, or $a = 1$ and $b = 0
 ::: solution exr:hsam-cone
 Multiplication by $f = xz - y^2$ on $k[x, y, z]$ is injective and raises degrees by $2$. So $H(n) = \binom{n + 2}{2} - \binom{n}{2} = 2n + 1$.
 
-For $(y^2)$ the recursion starts with the numerator $1$ of the zero ideal, and $(0 : y^2) = 0$. So $N = 1 - t^2$, and the series is $(1 - t^2)/(1 - t)^3 = (1 + t)/(1 - t)^2$, with the coefficients $(n + 1) + n$. In a monomial order with $y^2 > xz$, such as the lexicographic order with $y$ first, the leading monomial of $gf$ is that of $g$ times $y^2$. So the leading monomials of $(f)$ generate $(y^2)$. By A4, @prop:noeth-standard-basis, the monomials outside $(y^2)$ give a basis of both quotients.
+For $(y^2)$ the recursion starts with the numerator $1$ of the zero ideal, and $(0 : y^2) = 0$. So $N = 1 - t^2$, and the series is $(1 - t^2)/(1 - t)^3 = (1 + t)/(1 - t)^2$, with the coefficients $(n + 1) + n$. In a monomial order with $y^2 > xz$, such as the lexicographic order with $y$ first, the leading monomial of $gf$ is that of $g$ times $y^2$. So the leading monomials of $(f)$ generate $(y^2)$. By the argument after @alg:hsam-monomial, the monomials outside $(y^2)$ give a basis of both quotients.
 :::
 
 ::: solution exr:hsam-node-cusp
@@ -99,21 +99,21 @@ For large $n$, $\chi_{\mathfrak{q}^a, M}(n) = \ell(M/\mathfrak{q}^{an}M) = \chi_
 ::: solution exr:hsam-hilbert
 For $r = 0$ the function is $0$ for large $n$. Let $r \ge 1$, let $x$ be the last generator, and let $K$ and $L$ be the kernel and the cokernel of $x$ on $M$. They are finitely generated graded modules over $S/xS$, which $r - 1$ elements generate. By induction $H_K$ and $H_L$ are polynomials of degree at most $r - 2$ for large $n$, or zero. By @eq:hsam-difference so is $H_M(n + 1) - H_M(n)$. Now @lem:hsam-difference shows that $H_M$ is a polynomial for large $n$, of degree at most $r - 1$.
 
-The degree $1$ of $x$ makes the left side a difference of neighbours. If $x$ has degree $c$, we only control $H_M(n + c) - H_M(n)$. For $k[x, y]$ with degrees $1$ and $2$, the monomials $x^{n - 2b}y^b$ give $H(n) = \lfloor n/2 \rfloor + 1$. This is $(n + 2)/2$ for even $n$ and $(n + 1)/2$ for odd $n$, a different polynomial on each class modulo $2$.
+The degree $1$ of $x$ makes the left side a difference of neighbours. If $x$ has degree $s$, we only control $H_M(n + s) - H_M(n)$. For $k[x, y]$ with degrees $1$ and $2$, the monomials $x^{n - 2b}y^b$ give $H(n) = \lfloor n/2 \rfloor + 1$. This is $(n + 2)/2$ for even $n$ and $(n + 1)/2$ for odd $n$, a different polynomial on each class modulo $2$.
 :::
 
 ::: solution exr:hsam-dim-le-d
 Let $\mathfrak{p}$ be a nonzero prime of the domain $A$ with $d(A) = 1$, and let $0 \ne x \in \mathfrak{p}$. By @cor:hsam-drop, $d(A/xA) \le 0$. So $\ell(A/(\mathfrak{m}^n + xA))$ is constant for large $n$. Then two neighbouring powers of the maximal ideal of $A/xA$ agree, and by Nakayama's lemma they are $0$. So $\mathfrak{m}^n \subseteq xA \subseteq \mathfrak{p}$ for some $n$, and $\mathfrak{p} = \mathfrak{m}$.
 
-The general step is the one in the text: a chain $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_r$ of $A$ gives a chain of length $r - 1$ in $C = A/(\mathfrak{p}_0 + xA)$ with $x \in \mathfrak{p}_1 \setminus \mathfrak{p}_0$, and $d(C) \le d(A) - 1$.
+The general step is the one in the text: a chain $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_l$ of $A$ gives a chain of length $l - 1$ in $C = A/(\mathfrak{p}_0 + xA)$ with $x \in \mathfrak{p}_1 \setminus \mathfrak{p}_0$, and $d(C) \le d(A) - 1$.
 
-In $A$ itself $x$ may be a zero divisor, and then the growth need not drop. In the local ring of $k[x, y]/(x^2, xy)$ at the origin, $d(A) = 1$ and $A/xA = k[y]_{(y)}$ has $d = 1$ too.
+In $A$ itself $x$ may be a zero divisor, and then the growth need not drop. Let $A$ be the local ring of $k[x, y, z]/(xy, xz)$ at the origin, $\mathfrak{p}_0 = (y, z)$ and $\mathfrak{p}_1 = \mathfrak{m}$. The element $x$ lies in $\mathfrak{p}_1$ and not in $\mathfrak{p}_0$. But $d(A) = 2$, and $A/xA = k[y, z]_{(y, z)}$ has $d = 2$ too. In $A/\mathfrak{p}_0 = k[x]_{(x)}$ the growth drops from $1$ to $0$.
 :::
 
 ::: solution exr:hsam-dimension
-The two propositions give $\dim A \le d(A) \le \delta(A)$. Let $n = \dim A = \operatorname{ht}(\mathfrak{m})$. By @thm:kpit-converse $\mathfrak{m}$ is minimal over an ideal $\mathfrak{q}$ with $n$ generators. It is then the only prime over $\mathfrak{q}$, so $\operatorname{rad}(\mathfrak{q}) = \mathfrak{m}$ and $\delta(A) \le n$. By contrast, @thm:kpit-height gives $\dim A \le \delta(A)$ again, which is not the inequality that is missing.
+The two propositions give $\dim A \le d(A) \le \delta(A)$. Let $d = \dim A = \operatorname{ht}(\mathfrak{m})$. By @thm:kpit-converse $\mathfrak{m}$ is minimal over an ideal $\mathfrak{q}$ with $d$ generators. It is then the only prime over $\mathfrak{q}$, so $\operatorname{rad}(\mathfrak{q}) = \mathfrak{m}$ and $\delta(A) \le d$. By contrast, @thm:kpit-height gives $\dim A \le \delta(A)$ again, which is not the inequality that is missing.
 
-For the second part let $\mathfrak{p}$ be minimal over $I = (a_1, \dots, a_n)$ in $B$. In the Noetherian local ring $B_{\mathfrak{p}}$ the primes over $IB_{\mathfrak{p}}$ correspond to the primes of $B$ between $I$ and $\mathfrak{p}$ (@thm:lclz-prime-correspondence). Only $\mathfrak{p}$ is left, so $IB_{\mathfrak{p}}$ is an ideal of definition. Hence $\operatorname{ht}(\mathfrak{p}) = \dim B_{\mathfrak{p}} = \delta(B_{\mathfrak{p}}) \le n$, with @prop:lclz-height for the first equality.
+For the second part let $\mathfrak{p}$ be minimal over $I = (a_1, \dots, a_n)$ in $B$. In the Noetherian local ring $B_{\mathfrak{p}}$ the primes over $IB_{\mathfrak{p}}$ correspond to the primes of $B$ between $I$ and $\mathfrak{p}$ (@thm:lclz-prime-correspondence). Only $\mathfrak{p}$ is left, so $IB_{\mathfrak{p}}$ is an ideal of definition. Hence $\operatorname{ht}(\mathfrak{p}) = \dim B_{\mathfrak{p}} \le \delta(B_{\mathfrak{p}}) \le n$, with @prop:lclz-height for the equality. This uses only $\dim \le d \le \delta$ from @sec:hsam-three, and not @thm:kpit-converse. So it is a new proof of the height theorem, and there is no circle.
 :::
 
 ::: solution exr:hsam-order
@@ -121,7 +121,7 @@ The cokernel of $f \colon R \to R/\mathfrak{M}^n$ is $R/(fR + \mathfrak{M}^n) = 
 :::
 
 ::: solution exr:hsam-associativity
-Let $0 = M_0 \subsetneq \dots \subsetneq M_q = M$ with $M_i/M_{i - 1} \cong A/\mathfrak{p}_i$. By part 2 of @prop:hsam-multiplicity-rules, $e(\mathfrak{q}, M) = \sum_i e(\mathfrak{q}, A/\mathfrak{p}_i)$. By part 1 and @cor:hsam-module-dimension only the $i$ with $\dim A/\mathfrak{p}_i = d$ contribute.
+Let $0 = M_0 \subsetneq \dots \subsetneq M_s = M$ with $M_i/M_{i - 1} \cong A/\mathfrak{p}_i$. By part 2 of @prop:hsam-multiplicity-rules, $e(\mathfrak{q}, M) = \sum_i e(\mathfrak{q}, A/\mathfrak{p}_i)$. By part 1 and @cor:hsam-module-dimension only the $i$ with $\dim A/\mathfrak{p}_i = d$ contribute.
 
 Let $\mathfrak{p}$ be a prime with $\dim A/\mathfrak{p} = d$. It is a minimal prime, and there are finitely many of these. Localize the chain at $\mathfrak{p}$. The factor $(A/\mathfrak{p}_i)_{\mathfrak{p}}$ is zero unless $\mathfrak{p}_i \subseteq \mathfrak{p}$, that is, unless $\mathfrak{p}_i = \mathfrak{p}$. In that case it is the residue field of $A_{\mathfrak{p}}$, of length $1$. So $\ell_{A_{\mathfrak{p}}}(M_{\mathfrak{p}})$ is the number of $i$ with $\mathfrak{p}_i = \mathfrak{p}$, and the formula follows.
 
@@ -129,7 +129,7 @@ For $k[x, y]/(x^2y)$ the primes are $(x)$ and $(y)$, with lengths $2$ and $1$, a
 :::
 
 ::: solution exr:hsam-samuel-theory
-A guide. An example is the parameter $x$ on the node, with $e((x), A) = \ell(k[y]/(y^2)) = 2$. For a plane curve $f = 0$ of order $s$ over an infinite field, choose $c \in k$ with $f_s(1, c) \ne 0$. This is possible: $f_s(1, T)$ is a nonzero polynomial, since $f_s$ is a nonzero form, so it has finitely many roots. With $u = y - cx$ the quotient $A/(u)$ has length $s$. In particular $u$ does not divide $f$ in $R$, and $u$ generates a prime of $R$. If $uh \in fR$, write $uh = fg$. Then $u$ divides $g$, and $h \in fR$. So $u$ is a nonzerodivisor on $A$, and @eq:hsam-one-parameter gives $e((u), A) = s = e(A)$. Samuel's result for a general Noetherian local ring with an infinite residue field gives a system of parameters that generates an ideal with the same multiplicity as $\mathfrak{m}$.
+A guide. An example is the parameter $x$ on the node, with $e((x), A) = \ell(k[y]/(y^2)) = 2$. For a plane curve $f = 0$ of order $s$ over an infinite field, choose $a \in k$ with $f_s(1, a) \ne 0$. This is possible: $f_s(1, T)$ is a nonzero polynomial, since $f_s$ is a nonzero form, so it has finitely many roots. With $u = y - ax$ the quotient $A/(u)$ has length $s$. In particular $u$ does not divide $f$ in $R$, and $u$ generates a prime of $R$. If $uh \in fR$, write $uh = fg$. Then $u$ divides $g$, and $h \in fR$. So $u$ is a nonzerodivisor on $A$, and @eq:hsam-one-parameter gives $e((u), A) = s = e(A)$. Samuel's result for a general Noetherian local ring with an infinite residue field gives a system of parameters that generates an ideal with the same multiplicity as $\mathfrak{m}$.
 :::
 
 ::: solution exr:hsam-serre

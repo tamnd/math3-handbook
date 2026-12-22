@@ -8,7 +8,7 @@ The degree of the Hilbert-Samuel polynomial is the dimension. Its leading coeffi
 Let $(A, \mathfrak{m}, k)$ be a Noetherian local ring of dimension $d$, $\mathfrak{q}$ an ideal of definition and $M$ a finitely generated $A$-module. The multiplicity $e(\mathfrak{q}, M)$ is $d!$ times the coefficient of $n^d$ in $\chi_{\mathfrak{q}, M}(n)$. The number $e(A) = e(\mathfrak{m}, A)$ is the **multiplicity of a local ring** $A$.
 :::
 
-So $e(\mathfrak{q}, M) = \lim_{n \to \infty} d!\,\ell(M/\mathfrak{q}^nM)/n^d$, where the limit exists because $d(M) \le d$ by @cor:hsam-module-dimension. The factor uses $d = \dim A$ and not $d(M)$, and this makes the number additive.
+So $e(\mathfrak{q}, M) = \lim_{n \to \infty} d!\,\ell(M/\mathfrak{q}^nM)/n^d$, where the limit exists because $d(M) \le d$ by @cor:hsam-module-dimension. The factor uses $d = \dim A$ and not $d(M)$, and this makes the number additive. By @cor:hsam-completion, $e(\hat{A}) = e(A)$.
 
 ::: proposition prop:hsam-multiplicity-rules (Rules for the multiplicity)
 Let $A$, $\mathfrak{q}$, $M$ and $d$ be as in @def:hsam-multiplicity.
@@ -19,12 +19,12 @@ Let $A$, $\mathfrak{q}$, $M$ and $d$ be as in @def:hsam-multiplicity.
 :::
 
 ::: proof
-1. Taking the difference $h(n + 1) - h(n)$ of a polynomial with the term $bn^c$ of degree at most $c \ge 1$ gives one with the term $cbn^{c - 1}$. After $d$ steps $\chi_{\mathfrak{q}, M}$ becomes the constant $e(\mathfrak{q}, M)$. For large $n$ all values are integers, so the constant is one. The polynomial is not negative for large $n$, so its coefficient of $n^d$ is not negative, and it is nonzero exactly when the degree is $d$.
+1. Taking the difference $h(n + 1) - h(n)$ of a polynomial of degree at most $j \ge 1$ with the term $bn^j$ gives one of degree at most $j - 1$ with the term $jbn^{j - 1}$. After $d$ steps $\chi_{\mathfrak{q}, M}$ becomes the constant $e(\mathfrak{q}, M)$. For large $n$ all values are integers, so the constant is one. The polynomial is not negative for large $n$, so its coefficient of $n^d$ is not negative, and it is nonzero exactly when the degree is $d$.
 2. If $N = 0$ there is nothing to prove. Otherwise, in @lem:hsam-additive the polynomial $\rho$ has degree less than $d(N) \le d$, so it does not change the coefficient of $n^d$.
 3. Here $\mathfrak{q}^nM \subseteq \mathfrak{q}'^nM$, so $\ell(M/\mathfrak{q}^nM) \ge \ell(M/\mathfrak{q}'^nM)$. Divide by $n^d$ and let $n$ grow.
 :::
 
-In dimension $0$ the polynomial is the constant $\ell(M)$, since $\mathfrak{q}^n = 0$ for large $n$. So $e(A) = \ell(A)$ for an Artinian local ring. This is the case that A6 met in its chapter on length. The local ring of $k[x]/(f)$ at a root $a$ of $f$ is $k[x]/((x - a)^m)$ for the multiplicity $m$ of the root, and its length is $m$.
+In dimension $0$ the polynomial is the constant $\ell(M)$, since $\mathfrak{q}^n = 0$ for large $n$. So $e(A) = \ell(A)$ for an Artinian local ring. This is the case that A6 met in its chapter on length. The local ring of $k[x]/(f)$ at a root $\alpha$ of $f$ is $k[x]/((x - \alpha)^m)$ for the multiplicity $m$ of the root, and its length is $m$.
 
 ## Hypersurfaces and plane curves
 
@@ -44,21 +44,23 @@ A cone can be read in the same way from its Hilbert polynomial. Let $S$ and $A$ 
 
 ## Lines through the point
 
-The multiplicity counts intersections with a general line. Let $A$ be the local ring at the origin of a plane curve $f = 0$ of order $s$, and let $u = y - cx$ with $c \in k$. The quotient $A/(u)$ is the local ring of $k[x]/(f(x, cx))$ at $x = 0$, and
-$$ f(x, cx) = x^s f_s(1, c) + (\text{terms of higher degree}) . $$
-So $\ell(A/(u)) \ge s$, with equality exactly when $f_s(1, c) \ne 0$, that is, when the line $y = cx$ is not in the tangent cone. If $f(x, cx) = 0$, the line lies in the curve and the length is infinite. For the node $f(x, cx) = x^2(c^2 - 1 - x)$. The line meets the curve twice at the origin if $c \ne \pm 1$, and three times if $c = \pm 1$. Every other line through the origin has one more point on the node, at $x = c^2 - 1$ (@fig:hsam-multiplicity). If the lowest form is divisible by every linear form over $k$, no line over $k$ is general. The curve $xy(x + y) = x^4$ over the field with two elements is an example. Over an infinite field all but finitely many lines through the origin are general.
+The multiplicity counts intersections with a general line. Let $A$ be the local ring at the origin of a plane curve $f = 0$ of order $s$, and let $u = y - ax$ with $a \in k$. The quotient $A/(u)$ is the local ring of $k[x]/(f(x, ax))$ at $x = 0$, and
+$$ f(x, ax) = x^s f_s(1, a) + (\text{terms of higher degree}) . $$
+So $\ell(A/(u)) \ge s$, with equality exactly when $f_s(1, a) \ne 0$, that is, when the line $y = ax$ is not in the tangent cone. If $f(x, ax) = 0$, the line lies in the curve and the length is infinite. For the node $f(x, ax) = x^2(a^2 - 1 - x)$. The line meets the curve twice at the origin if $a \ne \pm 1$, and three times if $a = \pm 1$. The line $y = ax$ with $a$ not $1$ or $-1$ has one more point on the node, at $x = a^2 - 1$ (@fig:hsam-multiplicity). The line $x = 0$ meets the node only at the origin, twice. If the lowest form is divisible by every linear form over $k$, no line over $k$ is general. The curve $xy(x + y) = x^4$ over the field with two elements is an example. Over an infinite field all but finitely many lines through the origin are general.
 
 ::: figure fig:hsam-multiplicity {fig=a7-hsam-multiplicity width=0.6}
-A line $y = cx$ through the node of $y^2 = x^2 + x^3$. It meets the curve twice at the origin, once for each branch, and once more at $x = c^2 - 1$.
+A line $y = ax$ through the node of $y^2 = x^2 + x^3$. It meets the curve twice at the origin, once for each branch, and once more at $x = a^2 - 1$.
 :::
 
-This explains the lengths through parameters. Let $\dim A = 1$ and let $u \in \mathfrak{m}$ be a nonzerodivisor. Multiplication by $u^i$ gives $A/(u) \cong u^iA/u^{i + 1}A$, so
+This explains the lengths through parameters. Let $\dim A = 1$ and let $u \in \mathfrak{m}$ be a nonzerodivisor. By part 3 of @prop:hsam-hypersurface, $\dim A/(u) = 0$, so $(u)$ is an ideal of definition. Multiplication by $u^i$ gives $A/(u) \cong u^iA/u^{i + 1}A$, so
 $$ \ell(A/u^nA) = n\,\ell(A/(u)) , \qquad e((u), A) = \ell(A/(u)) \ge e(A) . $$ {#eq:hsam-one-parameter}
 On the node the parameter $x$ gives $2 = e(A)$, and the tangent $y - x$ gives $3$.
 
 *What the multiplicity misses.* The local ring of $k[x, y]/(x^2, xy)$ at the origin has the layers $1, 2, 1, 1, \dots$, so $\ell(A/\mathfrak{m}^n) = n + 1$ for $n \ge 2$. Its dimension is $1$ and $e(A) = 1$, though the ring is not a domain. The extra element $x$ changes the constant term only.
 
-@fig:hsam-map shows how the results of the chapter depend on one another. The multiplicity of a system of parameters returns in the study of regular and Cohen-Macaulay rings, in Chapters 11 and 13.
+*A plane and a line.* Let $A$ be the local ring of $k[x, y, z]/(xy, xz)$ at the origin, a plane and a line that meet in a point. The monomials of degree $n \ge 1$ outside $(xy, xz)$ are $x^n$ and the $n + 1$ monomials in $y, z$. By @lem:hsam-vertex the layers are $1, 3, 4, 5, \dots$, and $\ell(A/\mathfrak{m}^n) = \binom{n + 1}{2} + n - 1$ for $n \ge 1$. The dimension is $2$ and $e(A) = 1$. The line changes only the lower terms.
+
+@fig:hsam-map shows how the results of the chapter depend on one another. Systems of parameters return for regular rings in Chapter 11, and their multiplicity returns for Cohen-Macaulay rings in A16.
 
 ::: figure fig:hsam-map {fig=a7-hsam-map width=0.85}
 The chapter in one diagram. Counting leads from graded rings to the Hilbert-Samuel polynomial. Its degree is the dimension, and its leading coefficient is the multiplicity.

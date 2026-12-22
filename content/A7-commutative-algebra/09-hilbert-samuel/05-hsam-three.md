@@ -8,7 +8,7 @@ Let $(A, \mathfrak{m}, k)$ be a Noetherian local ring. Three numbers now measure
 2. $d(A)$, the degree of the Hilbert-Samuel polynomial, which any ideal of definition computes (@prop:hsam-independent).
 3. $\delta(A)$, the least number of elements that generate an ideal of definition of $A$.
 
-The first asks for chains, the second for a count, and the third for equations. The last number is finite, because $\mathfrak{m}$ is finitely generated. It is $0$ exactly when the zero ideal is an ideal of definition, that is, when $A$ is Artinian. The node has $\dim A = 1$ and $d(A) = 1$ by @eq:hsam-curve-length. It has $\delta(A) = 1$, since $x$ generates an ideal of definition: modulo $x$ the equation becomes $y^2 = 0$.
+The first asks for chains, the second for a count, and the third for equations. The last number is finite, because $\mathfrak{m}$ is finitely generated. It is $0$ exactly when the zero ideal is an ideal of definition, that is, when $A$ is Artinian. The node has $d(A) = 1$ by @eq:hsam-curve-length, and the dimension theorem will give $\dim A = 1$. It has $\delta(A) = 1$, since $x$ generates an ideal of definition: modulo $x$ the equation becomes $y^2 = 0$.
 
 We shall go around the triangle $\delta \ge d \ge \dim \ge \delta$ of @fig:hsam-three. This section proves the first two inequalities.
 
@@ -51,6 +51,8 @@ Multiplication by $x$ is an isomorphism from $M$ to $N = xM$, so $\chi_{\mathfra
 
 ## Chains are bounded by growth
 
+Let $C \ne 0$ be a quotient ring of $A$. The number $d(C)$ may be computed over $C$ or over $A$, because the powers of the two maximal ideals act on $C$ in the same way.
+
 ::: proposition prop:hsam-dim-le-d (The dimension is at most the growth)
 For a Noetherian local ring $A$, $\dim A \le d(A)$. In particular $\dim A$ is finite.
 :::
@@ -58,12 +60,10 @@ For a Noetherian local ring $A$, $\dim A \le d(A)$. In particular $\dim A$ is fi
 ::: proof
 We use induction on $d(A) \ge 0$. If $d(A) = 0$, then $\ell(A/\mathfrak{m}^n)$ is constant for large $n$, so $\mathfrak{m}^n = \mathfrak{m}^{n + 1}$ for some $n$. By Nakayama's lemma $\mathfrak{m}^n = 0$. Then $\mathfrak{m}$ is the only prime of $A$, and $\dim A = 0$.
 
-Let $d(A) \ge 1$, and let $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_r$ be a chain of primes. We must show that $r \le d(A)$, and we may assume that $r \ge 1$. The domain $B = A/\mathfrak{p}_0$ is a Noetherian local ring. The maximal ideal of $B$ is the image of $\mathfrak{m}$, so $B/\mathfrak{m}^nB$ is a quotient of $A/\mathfrak{m}^n$. Hence $d(B) \le d(A)$.
+Let $d(A) \ge 1$, and let $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_l$ be a chain of primes. We must show that $l \le d(A)$, and we may assume that $l \ge 1$. The domain $B = A/\mathfrak{p}_0$ is a Noetherian local ring. The maximal ideal of $B$ is the image of $\mathfrak{m}$, so $B/\mathfrak{m}^nB$ is a quotient of $A/\mathfrak{m}^n$. Hence $d(B) \le d(A)$.
 
-Choose $x \in \mathfrak{p}_1$ outside $\mathfrak{p}_0$. Its image in the domain $B$ is not zero, so it is a nonzerodivisor, and it is not a unit. Put $C = B/xB$, a nonzero Noetherian local ring. By @cor:hsam-drop, $d(C) \le d(B) - 1 \le d(A) - 1$. By induction $\dim C \le d(C)$. The primes $\mathfrak{p}_1, \dots, \mathfrak{p}_r$ all contain $\mathfrak{p}_0$ and $x$, so they give a chain of length $r - 1$ in $C$. Therefore $r - 1 \le \dim C \le d(A) - 1$.
+Choose $x \in \mathfrak{p}_1$ outside $\mathfrak{p}_0$. Its image in the domain $B$ is not zero, so it is a nonzerodivisor, and it is not a unit. Put $C = B/xB$, a nonzero Noetherian local ring. By @cor:hsam-drop, $d(C) \le d(B) - 1 \le d(A) - 1$. By induction $\dim C \le d(C)$. The primes $\mathfrak{p}_1, \dots, \mathfrak{p}_l$ all contain $\mathfrak{p}_0$ and $x$, so they give a chain of length $l - 1$ in $C$. Therefore $l - 1 \le \dim C \le d(A) - 1$.
 :::
-
-The number $d$ of the ring $C$ may be computed over $C$, over $B$ or over $A$, because the powers of the three maximal ideals act on $C$ in the same way.
 
 ::: check chk:hsam-three
 1. Find $\dim A$, $d(A)$ and $\delta(A)$ for $A = k[x, y]_{(x, y)}$ and for $A = k[x]/(x^3)$.

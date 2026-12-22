@@ -38,7 +38,7 @@ assert [p for p in LINE_X if p in LINE_Z] == [(0.0, 0, 0.0)] or (0, 0, 0) in [tu
 
 ALT = ("A double cone with a vertical axis. Two rulings are thick: one, marked x = 0, runs from the lower right to the upper "
        "left, and the other, marked z = 0, runs from the lower left to the upper right. They cross at the vertex, and a "
-       "ring around the vertex marks the fat point.")
+       "circle around the vertex marks the fat point.")
 COL = "accent"
 
 

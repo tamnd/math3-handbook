@@ -18,8 +18,8 @@ func divides(a, b Monomial) bool {
 	return true
 }
 
-// Function counts the monomials of degree n in r >= 1 variables that no
-// generator divides.
+// Function counts the monomials of degree n >= 0 in r >= 1 variables that
+// no generator divides.
 func Function(r int, gens []Monomial, n int) int {
 	m, count := make(Monomial, r), 0
 	var fill func(i, left int)
@@ -93,7 +93,7 @@ func Order(f Curve) int {
 }
 
 // Samuel returns the length of A/m^n for the local ring A of the curve
-// f = 0 at the origin, for f(0, 0) = 0.
+// f = 0 at the origin, for f not zero with f(0, 0) = 0.
 func Samuel(f Curve, n int) int {
 	s, total := Order(f), 0
 	for i := 0; i < n; i++ {

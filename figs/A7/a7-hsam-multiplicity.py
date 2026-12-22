@@ -1,7 +1,7 @@
-"""A7, Chapter 9, fig:hsam-multiplicity. A line y = cx through the node of y^2 = x^2 + x^3.
+"""A7, Chapter 9, fig:hsam-multiplicity. A line y = ax through the node of y^2 = x^2 + x^3.
 
-On the line the equation becomes x^2 (c^2 - 1 - x) = 0: a double root at 0 and one more at x = c^2 - 1. The program
-checks this for the drawn slope c = 1/2 and checks the parameter form (t^2 - 1, t^3 - t) of the curve.
+On the line the equation becomes x^2 (a^2 - 1 - x) = 0: a double root at 0 and one more at x = a^2 - 1. The program
+checks this for the drawn slope a = 1/2 and checks the parameter form (t^2 - 1, t^3 - t) of the curve.
 """
 
 from mhb.figlib import WIDE, figure
@@ -28,5 +28,5 @@ def multiplicity(c):
     c.point(P, color="ink", hollow=True, r=2.2)
     c.label((0, 0), "2", pos="above", size="footnotesize", gap=9)
     c.label(P, "1", pos="below", size="footnotesize", gap=7)
-    c.label((1.2, 1.2 * C), "y = cx", pos="right", size="footnotesize")
+    c.label((1.2, 1.2 * C), "y = ax", pos="right", size="footnotesize")
     c.label((1.0, -1.42), "y^2 = x^2 + x^3", pos="right", size="footnotesize")

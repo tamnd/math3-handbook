@@ -12,7 +12,7 @@ Now restrict the forms in $x, y, z$ to the cone $xz = y^2$ of @fig:hsam-opening.
 
 The relation $y^2 = xz$ removes every square of $y$. So each class of degree $n$ is a combination of the monomials
 $$ x^a z^b \ (a + b = n), \qquad x^a y z^b \ (a + b = n - 1) , $$ {#eq:hsam-cone-basis}
-which are $n + 1$ and $n$ in number. To see that they are independent, send $x \mapsto s^2$, $y \mapsto st$, $z \mapsto t^2$. This respects the relation, so it defines a ring map $S \to k[s, t]$. The monomials of @eq:hsam-cone-basis go to $s^{2a}t^{2b}$ and $s^{2a + 1}t^{2b + 1}$, which are the $2n + 1$ different monomials of degree $2n$ in $s, t$. So the forms of degree $n$ on the cone have dimension exactly $2n + 1$, for every $n \ge 0$.
+which are $n + 1$ and $n$ in number. To see that they are independent, send $x \mapsto u^2$, $y \mapsto uv$, $z \mapsto v^2$. This respects the relation, so it defines a ring map $S \to k[u, v]$. The monomials of @eq:hsam-cone-basis go to $u^{2a}v^{2b}$ and $u^{2a + 1}v^{2b + 1}$, which are the $2n + 1$ different monomials of degree $2n$ in $u, v$. So the forms of degree $n$ on the cone have dimension exactly $2n + 1$, for every $n \ge 0$.
 
 The growth is linear, as for the plane, though the cone has more forms than the plane in each degree $n \ge 1$. The degree of the growth sees the dimension $2$ of the surface. The coefficient $2$ sees something else: the equation has degree $2$, and over an algebraically closed field a general line of the space meets the cone in two points.
 
@@ -23,7 +23,7 @@ The growth is linear, as for the plane, though the cone has more forms than the 
 All rings are commutative with $1$. We write $\ell(M)$ for the length of a module, and $\ell_A(M)$ when the ring $A$ needs a name.
 
 ::: check chk:hsam-opening
-1. List the monomials of @eq:hsam-cone-basis for $n = 2$, with their images in $k[s, t]$.
+1. List the monomials of @eq:hsam-cone-basis for $n = 2$, with their images in $k[u, v]$.
 2. How many independent forms of degree $n$ are there on the plane $z = 0$ in space, and on the line $y = z = 0$?
 3. The union of the two lines $xy = 0$ in the plane has the ring $k[x, y]/(xy)$. Count its forms of degree $n$.
 :::
