@@ -32,10 +32,6 @@ $$ m(\xi) = -\cos 2\psi \int_{-\pi}^\pi \cos 2t \, \log |\cos t| \, dt = -\cos 2
 If a kernel is turned, its symbol turns with it. A turn by $45$ degrees changes $x_1^2 - x_2^2$ to $2 x_1 x_2$, so $\frac{x_1 x_2}{|x|^4}$ has the symbol $-\pi \frac{\xi_1 \xi_2}{|\xi|^2}$. This proves that $T_{12}$ has the kernel of @eq:hcz-mixed-kernel. Also $\frac{\xi_1^2}{|\xi|^2} = \frac12 + \frac12 \cdot \frac{\xi_1^2 - \xi_2^2}{|\xi|^2}$, so $T_{11}$ is $\frac12 I$ plus the singular integral with the kernel $-\frac{1}{2\pi} K$.
 :::
 
-In $\mathbb{R}^n$, $n \ge 2$, let $M(\omega)$ be the matrix with the entries $\int \theta_i \theta_j \log \frac{1}{|\omega \cdot \theta|} \, d\sigma$. It commutes with each orthogonal map that fixes $\omega$, so $M(\omega) = a I + b \, \omega \omega^{\mathsf T}$. So for $i \ne j$ the kernel $x_i x_j |x|^{-n-2}$ has the symbol $b \, \xi_i \xi_j / |\xi|^2$. For $\omega = e_1$ we get $b = M_{11} - M_{22}$. We exchange $\theta_1$ and $\theta_2$ and take the mean of both forms:
-$$ b = \int \big( \theta_1^2 - \theta_2^2 \big) \log \frac{1}{|\theta_1|} \, d\sigma = \frac12 \int \big( \theta_1^2 - \theta_2^2 \big) \log \frac{|\theta_2|}{|\theta_1|} \, d\sigma < 0 . $$
-So the kernel of $T_{ij}$ is a multiple of $x_i x_j |x|^{-n-2}$, as Section 4.1 said.
-
 ## Odd kernels
 
 For an odd $\Omega$ there is a proof of the bound on $L^p$ that uses no smoothness at all. In polar coordinates the integral over the ray in the direction $\theta$ and the one over the ray in the direction $-\theta$ make together a Hilbert transform on a line. @fig:hcz-rotations shows how the lines of one direction fill the plane.

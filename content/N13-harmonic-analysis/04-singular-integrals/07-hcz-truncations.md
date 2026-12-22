@@ -51,7 +51,7 @@ $$ |\{\Lambda f > 2\alpha\}| \le \Big( \frac{C}{\alpha} \lVert f - h \rVert_p \B
 where $C$ does not depend on $h$. Such $h$ are dense in $L^p$, so $\{\Lambda f > 2\alpha\}$ is a null set for each $\alpha > 0$.
 :::
 
-So for a Riesz transform the limit in @eq:hcz-riesz-transform exists at almost every $x$, also for $f \in L^1$. For $n = 1$ this is @cor:hht-pointwise. A Calderón-Zygmund operator that is not a convolution has the bounds @eq:hcz-maximal-bounds too, but its truncations need not converge. By @ex:hcz-imaginary-power this can fail even for a convolution, if the integrals of $K$ over $\varepsilon < |x| < 1$ have no limit.
+So for a Riesz transform the limit in @eq:hcz-riesz-transform exists at almost every $x$, also for $f \in L^1$. For $n = 1$ this is @cor:hht-pointwise. A Calderón-Zygmund operator that is not a convolution has the bounds @eq:hcz-maximal-bounds too, but its truncations need not converge.
 
 ::: check chk:hcz-truncations
 1. What are $T_\varepsilon$ and $T^*$ for the identity $T = I$?

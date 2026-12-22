@@ -10,7 +10,7 @@ Let $T_{ij}$ be the operator on $L^2(\mathbb{R}^n)$ with the [[fourier-multiplie
 
 In the plane, let $f \in \mathcal{S}(\mathbb{R}^2)$. The function $N(x) = \frac{1}{2\pi} \log |x|$ satisfies $\Delta (N * f) = f$ (N9 proves this in its Chapter 4). If we move both derivatives of $\partial_1 \partial_2 (N * f)$ to $N$, we get formally the convolution of $f$ with
 $$ \partial_1 \partial_2 N(x) = - \frac1\pi \cdot \frac{x_1 x_2}{|x|^4} . $$ {#eq:hcz-mixed-kernel}
-In $\mathbb{R}^n$ the kernel of $T_{ij}$, $i \ne j$, is a multiple of $x_i x_j / |x|^{n+2}$. Section 4.5 proves these formulas. @fig:hcz-kernel shows the kernel without its factor $-\frac1\pi$.
+Section 4.5 proves that $T_{12}$ has this kernel. @fig:hcz-kernel shows the kernel without its factor $-\frac1\pi$.
 
 ::: figure fig:hcz-kernel {fig=n13-hcz-kernel width=0.72}
 The kernel $K(x) = \frac{x_1 x_2}{|x|^4}$ in the plane, positive in the blue quadrants and negative in the red ones. The color changes at the heights $\pm\frac14, \pm1, \pm4, \pm16$. The curves of one height have the same shape, because $K(rx) = r^{-2} K(x)$. On each circle around $0$ the mean of $K$ is $0$.

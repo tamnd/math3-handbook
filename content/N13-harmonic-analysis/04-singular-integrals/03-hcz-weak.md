@@ -38,7 +38,7 @@ If $K$ is a Calderón-Zygmund kernel with the constants $A$ and $\delta$, and $\
 :::
 
 ::: pitfall
-The kernel does not determine $T$. The identity $I$ has the kernel $K = 0$ off the diagonal, and so has the multiplication by any bounded function. Also, @eq:hcz-off-diagonal says nothing about $Tf(x)$ at points $x \in E$, where the integral need not converge. The bound on $L^2$ is a separate hypothesis, and it does not follow from conditions 1 to 3: see @ex:hcz-no-cancellation.
+The kernel does not determine $T$. The identity $I$ has the kernel $K = 0$ off the diagonal, and so has the multiplication by any bounded function. The bound on $L^2$ is a separate hypothesis, and it does not follow from conditions 1 to 3: see @ex:hcz-no-cancellation.
 :::
 
 ## From $L^2$ to $L^1$

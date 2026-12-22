@@ -152,10 +152,15 @@ func Center(f []complex128) []complex128 {
 	return g
 }
 
-// Ratio returns the ratio of the norms of the mixed derivative of u and of
-// the Laplacian of u in L^p, where f is the Laplacian of u.
-func Ratio(f []complex128, n int, p float64) float64 {
-	return Norm(Riesz(Riesz(f, n, 1), n, 2), p) / Norm(f, p)
+// Ratios returns the ratios of the norms of the mixed derivative of u and of
+// the Laplacian of u in L^p for each p, where f is the Laplacian of u.
+func Ratios(f []complex128, n int, ps ...float64) []float64 {
+	d := Riesz(Riesz(f, n, 1), n, 2)
+	r := make([]float64, len(ps))
+	for i, p := range ps {
+		r[i] = Norm(d, p) / Norm(f, p)
+	}
+	return r
 }
 
 // Point returns the family f_e = (e^2 + s)^{-2} minus its mean, and Corner

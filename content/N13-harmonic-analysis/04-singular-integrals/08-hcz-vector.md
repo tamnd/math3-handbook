@@ -29,7 +29,7 @@ So @lem:hip-converse gives the bound for $|Tf|$. For $\frac32 < p < 3$ we interp
 ::: example ex:hcz-many-functions (Many functions at once)
 Let $T$ be an operator as in @thm:hcz-weak, with both conditions of Hörmander. Let $\mathcal{H}_1 = \mathcal{H}_2 = \mathbb{C}^N$, and let $T$ act on each component of $(f_1, \dots, f_N)$. The kernel is $K(x, y)$ times the unit matrix, with the norm $|K(x, y)|$, and the norm on $L^2$ is the same as for one component. So
 $$ \Big\lVert \Big( \sum_{j=1}^N |T f_j|^2 \Big)^{1/2} \Big\rVert_p \le C_n A \max(p, p') \, \Big\lVert \Big( \sum_{j=1}^N |f_j|^2 \Big)^{1/2} \Big\rVert_p $$ {#eq:hcz-sequence}
-for all $N$, with one constant. By monotone convergence the same holds for infinite sequences. This is the reason why we need constants that do not depend on the dimensions.
+for all $N$, with one constant. By monotone convergence the same holds for infinite sequences.
 :::
 
 ## The end points

@@ -104,7 +104,7 @@ func TestExamples(t *testing.T) {
 	}
 	// exr:hcz-block: the cube [0, 4) is larger than the table.
 	g, stop = Decompose([]float64{1}, 2, 0.125)
-	equal(t, g, []float64{0.25, 0.25, 0.25, 0.25})
+	equal(t, g, []float64{0.25, 0.25, 0.25, 0.25, 0, 0, 0, 0})
 	if len(stop) != 1 || stop[0] != (Run{0, 4}) {
 		t.Error(stop)
 	}
@@ -174,12 +174,23 @@ func TestSecondDerivative(t *testing.T) {
 	}
 }
 
+// The table in the solution of exr:hcz-compute. The grid of 256^2 points there
+// is slow in a test, so half the number is used here.
 func TestRatios(t *testing.T) {
-	for _, e := range []float64{0.4, 0.2, 0.1, 0.05} {
-		for _, p := range []float64{1.1, 2, 8} {
-			for _, n := range []int{256, 512} {
-				t.Logf("e=%v p=%v n=%v point %.4f corner %.4f", e, p, n, Ratio(Point(n, e), n, p), Ratio(Corner(n, e), n, p))
-			}
+	const n = 128
+	for _, c := range []struct {
+		e             float64
+		point, corner [3]float64
+	}{
+		{0.4, [3]float64{0.406, 0.310, 0.158}, [3]float64{0.486, 0.487, 0.625}},
+		{0.2, [3]float64{0.567, 0.342, 0.157}, [3]float64{0.477, 0.481, 0.732}},
+		{0.1, [3]float64{0.728, 0.351, 0.157}, [3]float64{0.470, 0.477, 0.838}},
+	} {
+		p := Ratios(Point(n, c.e), n, 1.1, 2, 8)
+		q := Ratios(Corner(n, c.e), n, 1.1, 2, 8)
+		for i := range p {
+			near(t, "point", p[i], c.point[i], 3e-3)
+			near(t, "corner", q[i], c.corner[i], 1e-3)
 		}
 	}
 }
