@@ -4592,6 +4592,7 @@
     vi: con quay nặng
   forms:
     en: [heavy tops, Lagrange top, Lagrange tops]
+    vi: [các con quay nặng, con quay Lagrange, các con quay Lagrange]
   home: C8/06-rigid-bodies/07-rigb-top
   prerequisites: [rigid-body, principal-moments-of-inertia]
 - id: phase-space
