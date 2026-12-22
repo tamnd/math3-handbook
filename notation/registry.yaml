@@ -8572,6 +8572,19 @@ symbols:
     meaning: the ternary Golay code, of length 11
     concept: ternary-golay-code
     volume: D5
+  # D5 Coding Theory, Chapter 5
+  - latex: 'Z(i)'
+    meaning: the Zech logarithm of i for a generator g of a finite field, g^Z(i) = 1 + g^i
+    concept: zech-logarithm
+    volume: D5
+  - latex: 'K_s'
+    meaning: the cyclotomic coset of q modulo n that contains s
+    concept: cyclotomic-coset
+    volume: D5
+  - latex: 'V_j'
+    meaning: the entry j of the Fourier transform V of a word v over a finite field, V_j = v(alpha^j)
+    concept: finite-field-fourier-transform
+    volume: D5
   # A9 Lie Algebras, Chapter 5
   - latex: 'x_s'
     meaning: the semisimple part of an element x of a semisimple Lie algebra

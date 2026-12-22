@@ -64,7 +64,7 @@ Let $q = 2$ and $\alpha$ as in @ex:ffld-f16. The word $v$ of length 15 with $v(x
 :::
 
 ::: figure fig:ffc-fourier {fig=d5-ffc-fourier width=1}
-A word over $\mathbb{F}_2$ of length 15 (top) and its transform over $\mathbb{F}_{16}$ (bottom). The lines join the indices of one cyclotomic coset. Along each line the next value is the square of the one before.
+A word over $\mathbb{F}_2$ of length 15 (top) and its transform over $\mathbb{F}_{16}$ (bottom). Each line below joins the indices of one cyclotomic coset. The value at $2j$ is the square of the value at $j$.
 :::
 
 The transform also measures the weight. Continue $V$ to a periodic sequence with $V_{j+n} = V_j$ for all integers $j$. Its linear complexity is the least $L \ge 0$ for which constants $c_1, \dots, c_L \in F$ exist with $V_j = c_1 V_{j-1} + \dots + c_L V_{j-L}$ for all integers $j$.
