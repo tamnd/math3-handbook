@@ -7,7 +7,7 @@ How long does a random path stay between two levels, and which level does it rea
 Most of the theory passes from P3 to continuous time by a limit over dyadic grids. The new work is in the conditions. The paths must be right-continuous, and we must decide whether the instant after $t$ belongs to the past at $t$.
 
 ::: figure fig:ctm-map {fig=p4-ctm-map width=1.0}
-The plan of the chapter. The upper row has the tools and the lower row the results on Brownian motion. An arrow means "is used for".
+The plan of the chapter. The upper row has the tools and the lower row the results on Brownian motion. An arrow means "is used for". The strong Markov property needs from the other tools only the stopping times of @sec:ctm-filtrations.
 :::
 
 The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy.

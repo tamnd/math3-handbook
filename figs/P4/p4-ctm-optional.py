@@ -53,18 +53,20 @@ BEST = float(M[int(np.argmax(T))])
 assert abs(BEST + 0.23) < 5e-3 and abs(max(T) - 2.0782) < 5e-5 and abs(prob(-0.5) - 0.3348) < 5e-5
 
 ALT = ("Two panels over the drift from -2 to 2. In panel a a curve rises in the form of an S from near 0 to near 1, "
-       "and seven dots lie on it. An open dot is at the drift minus one half and a height of about one third. In "
-       "panel b a curve has a peak of about 2.1 a little to the left of 0 and falls on both sides, and seven dots lie "
-       "on it.")
+       "and seven dots lie on it. One of them is open, at the drift minus one half and a height of about one third. "
+       "In panel b a curve has a peak of about 2.1 a little to the left of 0 and falls on both sides, and seven dots "
+       "lie on it.")
 
 
 @figure("p4-ctm-optional", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def optional(a, b):
     grid = [-2 + k / 25 for k in range(101)]
-    a.axes(-2, 2, 0, 1, xlabel=r"\mu", ylabel=r"\mathbb{P}(X_\tau = 1)", xticks=[-2, -1, 1, 2], yticks=[0.5, 1],
+    a.axes(-2, 2, 0, 1, xlabel=r"\mu", ylabel=r"\mathbb{P}(X_\tau = 1)",
+           origin=(-2, 0), xticks=[-2, -1, 0, 1, 2], yticks=[0.5, 1],
            over=0.1, zero="")
-    b.axes(-2, 2, 0, 2.2, xlabel=r"\mu", ylabel=r"\mathbb{E}[\tau]", xticks=[-2, -1, 1, 2], yticks=[1, 2], over=0.2,
-           zero="", halo=True)
+    b.axes(-2, 2, 0, 2.2, xlabel=r"\mu", ylabel=r"\mathbb{E}[\tau]",
+           origin=(-2, 0), xticks=[-2, -1, 0, 1, 2], yticks=[1, 2], over=0.2,
+           zero="")
     a.curve([(m, prob(m)) for m in grid], color="series1", width=1.0)
     b.curve([(m, mean(m)) for m in grid], color="series1", width=1.0)
     for m, p, t in DOTS:

@@ -56,7 +56,7 @@ and the supremum has the exponential law with the rate $2 \lvert \mu \rvert$. Fo
 :::
 
 ::: figure fig:ctm-optional {fig=p4-ctm-optional width=1.0 panels=2}
-Exit from $(-2, 1)$ as a function of the drift $\mu$. The curves are the formulas of @prop:ctm-wald, and each dot comes from $4000$ simulated exits with the bridge step of @alg:ctm-exit, mesh $\frac{1}{50}$ and numpy seed $12$. (a) The probability of the exit at $1$. The open point is the firm. (b) The mean exit time. It is largest at $\mu \approx -0.23$, a drift away from the near end $1$.
+Exit from $(-2, 1)$ as a function of the drift $\mu$. The curves are the formulas of @prop:ctm-wald, and each full dot comes from $4000$ simulated exits with the bridge step of @alg:ctm-exit, mesh $\frac{1}{50}$ and numpy seed $12$. (a) The probability of the exit at $1$. The open point is the value of the formula for the firm. (b) The mean exit time. It is largest at $\mu \approx -0.23$, a drift away from the near end $1$.
 :::
 
 The whole law of the exit time can be found in the same way. A function with the same value at both ends turns the unknown place of the exit into a constant.

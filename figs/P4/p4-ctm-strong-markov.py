@@ -26,7 +26,9 @@ ALT = ("Two panels. In panel a a ragged path starts at 0 and comes to the height
 def strong(a, b):
     t1 = K * H
     a.axes(0, 1.35, -0.7, 2.4, xlabel="t", ylabel="B_t", xticks=[1], yticks=[1, 2], over=0.08, zero="", halo=True)
-    b.axes(0, 0.85, -1.7, 1.4, xlabel="t", ylabel="W_t", xticks=[0.5], yticks=[-1, 1], over=0.05, zero="", halo=True)
+    b.axes(0, 0.85, -1.7, 1.4, xlabel="t", ylabel="W_t", xticks=[0.5], yticks=[-1, 0, 1], over=0.05, zero="",
+           origin=(0, -1.7))
+    b.path([(0, 0), (0.85, 0)], color="muted", width=0.4)
     a.path([(0, 1), (1.35, 1)], color="muted", width=0.4)
     a.path([(t1, 0), (t1, 1)], color="muted", width=0.5, dash="dashed")
     a.curve(thin(H * np.arange(K + 1), np.minimum(B[:K + 1], 1), 220), color="ink", width=0.6)

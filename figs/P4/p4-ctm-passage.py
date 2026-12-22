@@ -43,8 +43,9 @@ ALT = ("Two panels. In panel a a curve rises steeply from 0 to a peak near the t
 
 @figure("p4-ctm-passage", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def passage(a, b):
-    a.axes(0, 6, 0, 0.5, xlabel="t", ylabel="", xticks=[1, 3, 4, 5], yticks=[0.2, 0.4], over=0.2)
-    a.curve([(0, 0)] + [(k / 40, density(k / 40)) for k in range(1, 81)] + [(2 + k / 10, density(2 + k / 10)) for k in range(1, 41)],
+    a.axes(0, 6, 0, 0.35, xlabel="t", ylabel="", xticks=[1, 3, 4, 5], yticks=[0.2, 0.4], over=0.2)
+    a.curve([(0, 0)] + [(k / 40, density(k / 40)) for k in range(1, 81)] +
+            [(2 + k / 10, density(2 + k / 10)) for k in range(1, 41)],
             color="series1", width=1.0)
     a.path([(MED, 0), (MED, 0.4)], color="ink", width=0.7, dash="dashed")
     a.label((MED, 0), "2.198", pos="below", size="footnotesize")
