@@ -12,6 +12,9 @@ $$ W(\mathcal{C}, M) = \sum_{j=1}^{k} \sum_{i \in C_j} \lVert x_i - m_j \rVert^2
 The **k-means problem** asks for a partition into at most $k$ clusters with the least value $W_k$ of $W(\mathcal{C})$.
 :::
 
+::: lean def:kmc-objective
+:::
+
 We allow empty clusters so that labels $\ell_i \in \{1, \dots, k\}$ always give a partition. This does not change $W_k$, since splitting a cluster never raises $W$, as we see below.
 
 ## The mean is the best centre
@@ -26,6 +29,9 @@ So $c = \bar y$ is the only point where the sum on the left is least.
 Write $y_i - c = (y_i - \bar y) + (\bar y - c)$ and expand the square:
 $$ \lVert y_i - c \rVert^2 = \lVert y_i - \bar y \rVert^2 + 2 (\bar y - c)^{\mathsf T} (y_i - \bar y) + \lVert \bar y - c \rVert^2 . $$
 Sum over $i$. The middle terms give $2 (\bar y - c)^{\mathsf T} \sum_i (y_i - \bar y) = 0$, since $\sum_i y_i = m \bar y$. This is @eq:kmc-mean. Its last term is positive for $c \ne \bar y$.
+:::
+
+::: lean prop:kmc-mean
 :::
 
 This is the identity of the variance, $E(Y - c)^2 = \operatorname{Var} Y + (EY - c)^2$, for the uniform law on the points. It has three uses in this chapter.
@@ -49,6 +55,9 @@ The **Voronoi partition** of the points for $M$ puts $x_i$ in the cluster $C_j$ 
 $$ \varphi(M) = \sum_{i=1}^{n} \min_{1 \le j \le k} \lVert x_i - m_j \rVert^2 . $$ {#eq:kmc-phi}
 :::
 
+::: lean def:kmc-voronoi
+:::
+
 The inequality $\lVert x - m_j \rVert^2 \le \lVert x - m_l \rVert^2$ reads $2 (m_l - m_j)^{\mathsf T} x \le \lVert m_l \rVert^2 - \lVert m_j \rVert^2$. For $m_l \ne m_j$ this is a closed half-space, bounded by the hyperplane of the points at the same distance from $m_j$ and $m_l$. So $V_j$ is an intersection of at most $k - 1$ half-spaces, a convex polyhedron. In the plane the borders of the cells lie on the perpendicular bisectors of the pairs of centres, as in @fig:kmc-voronoi.
 
 ::: figure fig:kmc-voronoi {fig=c5-kmc-voronoi width=0.8}
@@ -68,6 +77,9 @@ For part 1, compare the terms for one point. If $x_i$ lies in $C_j$, its term in
 For part 2, let $\mathcal{C}$ be any partition and let $M$ hold the means of its clusters, with any point for an empty cluster. Then $W(\mathcal{C}) = W(\mathcal{C}, M) \ge \varphi(M)$ by part 1. So for an optimal partition $W_k \ge \varphi(M)$. Now let $M$ be any centres and $\mathcal{V}$ their Voronoi partition. By part 1 and @prop:kmc-mean, applied to each cluster,
 $$ \varphi(M) = W(\mathcal{V}, M) \ge W(\mathcal{V}) \ge W_k . $$
 Both inequalities together give $\min_M \varphi(M) = W_k$, attained at the means of an optimal partition.
+:::
+
+::: lean prop:kmc-voronoi
 :::
 
 In @fig:kmc-voronoi the centres are not the means of their cells, and moving them to the means lowers the cost from 89.59 to 81.07. The new centres have new cells, and some points change cells. @sec:kmc-lloyd repeats the two steps until nothing changes.

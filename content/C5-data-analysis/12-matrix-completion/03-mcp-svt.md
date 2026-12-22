@@ -11,6 +11,9 @@ Let $A = U \operatorname{diag}(\sigma_1, \dots, \sigma_\nu) V^{\mathsf T}$ be an
 $$ \mathcal{D}_\lambda(A) = U \operatorname{diag}\big( S_\lambda(\sigma_1), \dots, S_\lambda(\sigma_\nu) \big) V^{\mathsf T} , \qquad S_\lambda(\sigma) = \max(\sigma - \lambda, 0) . $$
 :::
 
+::: lean def:mcp-svt
+:::
+
 If $\sigma_i = \sigma_{i+1}$, the SVD is not unique, but both values move by the same amount, so $\mathcal{D}_\lambda(A)$ does not depend on the choice. Its rank is the number of the $\sigma_i$ above $\lambda$, and $\mathcal{D}_\lambda(A) = 0$ when $\lambda \ge \lVert A \rVert_2$.
 
 ::: theorem thm:mcp-svt (The proximal operator of the nuclear norm)

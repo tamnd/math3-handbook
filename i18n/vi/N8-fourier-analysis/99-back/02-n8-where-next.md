@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giờ đây bạn có thể tính hệ số Fourier và biến đổi Fourier, và quyết định khi nào một chuỗi Fourier hội tụ và hội tụ theo nghĩa nào. Bạn có thể lấy tổng một chuỗi bằng các nhân của Fejér và Poisson, và bạn có thể dùng đẳng thức Parseval và định lý Plancherel. Bạn có thể chứng minh công thức tổng Poisson và tính biến đổi của một phân bố tăng chậm. Bạn đã gặp biến đổi trên các nhóm abel hữu hạn cùng với biến đổi Fourier nhanh, đối ngẫu Pontryagin, các nguyên lý bất định, và những ứng dụng đầu tiên của biến đổi vào phương trình vi phân. Những kỹ năng này mở ra nhiều con đường.
+Giờ đây bạn có thể tính hệ số Fourier và biến đổi Fourier, và quyết định khi nào một chuỗi Fourier hội tụ và hội tụ theo nghĩa nào. Bạn có thể lấy tổng một chuỗi bằng các nhân của Fejér và Poisson, và bạn có thể dùng đẳng thức Parseval và định lý Plancherel. Bạn có thể chứng minh công thức tổng Poisson và tính biến đổi của một phân bố ôn hòa. Bạn đã gặp biến đổi trên các nhóm abel hữu hạn cùng với biến đổi Fourier nhanh, đối ngẫu Pontryagin, các nguyên lý bất định, và những ứng dụng đầu tiên của biến đổi vào phương trình vi phân. Những kỹ năng này mở ra nhiều con đường.
 
 ## N9 Phương trình đạo hàm riêng và N11 Phương trình eliptic
 

@@ -9128,6 +9128,67 @@
   home: N9/01-examples-classification/06-pcl-kovalevskaya
   prerequisites: [cauchy-problem, characteristic-surface, holomorphic-function]
   mathlib: none
+- id: finite-abelian-character
+  term:
+    en: character of a finite abelian group
+    vi: đặc trưng của nhóm abel hữu hạn
+  forms:
+    en: [characters of a finite abelian group]
+    vi: [các đặc trưng của nhóm abel hữu hạn]
+  home: N8/09-finite-abelian-groups/02-fagr-characters
+  prerequisites: [root-of-unity]
+  mathlib: AddChar
+- id: finite-dual-group
+  term:
+    en: dual of a finite abelian group
+    vi: nhóm đối ngẫu của nhóm abel hữu hạn
+  forms:
+    en: [duals of finite abelian groups, dual group of a finite abelian group, dual groups of finite abelian groups]
+    vi: [các nhóm đối ngẫu của nhóm abel hữu hạn]
+  home: N8/09-finite-abelian-groups/03-fagr-fourier
+  prerequisites: [finite-abelian-character]
+  mathlib: none
+- id: fourier-transform-finite-abelian
+  term:
+    en: Fourier transform on finite abelian groups
+    vi: biến đổi Fourier trên nhóm abel hữu hạn
+  forms:
+    en: [Fourier transform on a finite abelian group, Fourier transforms on finite abelian groups]
+    vi: [các biến đổi Fourier trên nhóm abel hữu hạn]
+  home: N8/09-finite-abelian-groups/03-fagr-fourier
+  prerequisites: [finite-abelian-character, finite-dual-group]
+  mathlib: none
+- id: dirichlet-character
+  term:
+    en: Dirichlet character
+    vi: đặc trưng Dirichlet
+  forms:
+    en: [Dirichlet characters]
+    vi: [các đặc trưng Dirichlet]
+  home: N8/09-finite-abelian-groups/04-fagr-dirichlet
+  prerequisites: [finite-abelian-character]
+  mathlib: DirichletCharacter
+- id: walsh-hadamard-transform
+  term:
+    en: Walsh-Hadamard transform
+    vi: biến đổi Walsh-Hadamard
+  forms:
+    en: [Walsh-Hadamard transforms]
+    vi: [các biến đổi Walsh-Hadamard]
+  home: N8/09-finite-abelian-groups/05-fagr-uses
+  prerequisites: [fourier-transform-finite-abelian]
+  mathlib: none
+- id: cooley-tukey-algorithm
+  term:
+    en: Cooley-Tukey algorithm
+    vi: thuật toán Cooley-Tukey
+  forms:
+    en: [Cooley-Tukey algorithms]
+    vi: [các thuật toán Cooley-Tukey]
+  home: N8/09-finite-abelian-groups/06-fagr-fft
+  prerequisites: [discrete-fourier-transform]
+  mathlib: none
+
 - id: seminorm
   term:
     en: seminorm
@@ -9325,4 +9386,85 @@
     vi: [các hiệu ứng làm trơn]
   home: N9/05-heat-equation/08-pht-smoothing
   prerequisites: [heat-equation]
+  mathlib: none
+# N9 Partial Differential Equations, Chapter 4
+- id: newtonian-potential
+  term:
+    en: Newtonian potential
+    vi: thế vị Newton
+  forms:
+    en: [Newtonian potentials]
+    vi: [các thế vị Newton]
+  home: N9/04-green-poisson/01-pgn-opening
+  prerequisites: [locally-integrable-function, laplacian]
+  mathlib: none
+- id: poisson-equation
+  term:
+    en: "Poisson's equation"
+    vi: phương trình Poisson
+  forms:
+    en: [Poisson equation]
+    vi: [phương trình của Poisson]
+  home: N9/04-green-poisson/01-pgn-opening
+  prerequisites: [laplacian]
+  mathlib: none
+- id: greens-function-laplacian
+  term:
+    en: "Green's function of the Laplacian"
+    vi: hàm Green của toán tử Laplace
+  forms:
+    en: ["Green's functions of the Laplacian"]
+    vi: [các hàm Green của toán tử Laplace]
+  home: N9/04-green-poisson/02-pgn-representation
+  prerequisites: [dirichlet-problem, harmonic-function]
+  mathlib: none
+- id: method-of-images
+  term:
+    en: method of images
+    vi: phương pháp ảnh
+  forms:
+    en: [image method]
+    vi: [phương pháp ảnh điện]
+  home: N9/04-green-poisson/03-pgn-half-space
+  prerequisites: [greens-function-laplacian]
+  mathlib: none
+- id: poisson-kernel-ball
+  term:
+    en: Poisson kernel for the ball
+    vi: nhân Poisson của hình cầu
+  forms:
+    en: [Poisson kernels for balls]
+    vi: [các nhân Poisson của hình cầu]
+  home: N9/04-green-poisson/04-pgn-ball
+  prerequisites: [greens-function-laplacian, dirichlet-problem]
+  mathlib: none
+- id: kelvin-transform
+  term:
+    en: Kelvin transform
+    vi: biến đổi Kelvin
+  forms:
+    en: [Kelvin transforms]
+    vi: [phép biến đổi Kelvin]
+  home: N9/04-green-poisson/05-pgn-consequences
+  prerequisites: [harmonic-function]
+  mathlib: none
+- id: perron-method
+  term:
+    en: "Perron's method"
+    vi: phương pháp Perron
+  forms:
+    en: [Perron method]
+    vi: [phương pháp của Perron]
+  home: N9/04-green-poisson/06-pgn-perron
+  prerequisites: [dirichlet-problem, poisson-kernel-ball]
+  mathlib: none
+- id: regular-boundary-point
+  term:
+    en: regular boundary point
+    vi: điểm biên chính quy
+  forms:
+    en: [regular boundary points]
+    vi: [các điểm biên chính quy]
+  home: N9/04-green-poisson/06-pgn-perron
+  prerequisites: [perron-method]
   mathlib: none

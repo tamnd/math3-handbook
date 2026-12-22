@@ -20,7 +20,7 @@ Hai tích địa phương được dán với nhau bằng các ma trận khả n
 
 Sau chương này, bạn có thể:
 
-- định nghĩa một phân thớ vectơ trơn bằng các tầm thường hóa địa phương, và nhận ra $TM$, $T^*M$, dải Möbius và các phân thớ chính tắc là những ví dụ;
+- định nghĩa một phân thớ vectơ trơn bằng các tầm thường hóa địa phương, và nhận ra $TM$, $T^*M$, dải Möbius và các phân thớ tự nhiên là những ví dụ;
 - tính các hàm chuyển, kiểm tra điều kiện đối chu trình, và dựng một phân thớ từ một đối chu trình;
 - quyết định xem một phân thớ có tầm thường không bằng một khung toàn cục, và chứng minh rằng $TS^1$, $TT^2$ và $TS^3$ là tầm thường;
 - lập các phân thớ con, tổng Whitney, phân thớ đối ngẫu, tích tensor, phân thớ Hom và phân thớ kéo lùi, và tính các hàm chuyển của chúng;

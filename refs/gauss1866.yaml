@@ -1,0 +1,11 @@
+key: gauss1866
+type: incollection
+authors: [Carl Friedrich Gauss]
+title: Theoria interpolationis methodo nova tractata
+booktitle: Carl Friedrich Gauss Werke, Band III
+publisher: Königliche Gesellschaft der Wissenschaften
+address: Göttingen
+year: 1866
+pages: 265-327
+open: true
+note: In Latin, from the papers that Gauss left. Interpolation by finite sums of cosines and sines, with a fast way to compute the coefficients when the number of points is a product. Written about 1805.
