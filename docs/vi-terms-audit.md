@@ -2304,6 +2304,24 @@ A7 Chapter 3 (Noetherian and Artinian rings) chose these words. Chains are xích
 | filtration; subquotient | dãy lọc; thương của môđun con |
 | Euclidean algorithm; the tests (of a program) | thuật toán Euclid; các bài kiểm thử |
 
+G6 Chapter 1 (Riemann surfaces and holomorphic maps) chose these words. The running surfaces of the book are the mặt xuyên suốt, as in the front matter. From Chapter 2 on, a ramification point (on the upper surface) is điểm phân nhánh and a branch point (on the lower surface) stays điểm rẽ nhánh; the ramification index is chỉ số phân nhánh.
+
+| English | Vietnamese |
+|---|---|
+| cut; principal branch | vết cắt; nhánh chính |
+| helicoid; univalent | mặt đinh ốc; đơn diệp |
+| maximal atlas; local biholomorphism | tập bản đồ cực đại; song chỉnh hình địa phương |
+| Möbius band; Prüfer surface | dải Möbius; mặt Prüfer |
+| node; punctured plane | điểm nút; mặt phẳng thủng |
+| essential singularity; Cayley map | điểm bất thường cốt yếu; ánh xạ Cayley |
+| line at infinity; affine part | đường thẳng tại vô cùng; phần afin |
+| conic; cubic; oval | đường cônic; đường bậc ba; ôvan |
+| resultant; cellular chain complex; alternating sum | kết thức; phức xích tế bào; tổng đan dấu |
+| $j$-invariant; Weierstrass representation; uniformization | bất biến $j$; biểu diễn Weierstrass; đều hóa |
+| Perron's method; holomorphic differential | phương pháp Perron; vi phân chỉnh hình |
+| relatively compact; critical value; half period | compact tương đối; giá trị tới hạn; nửa chu kỳ |
+| Euler's identity; parking garage | đồng nhất thức Euler; bãi đỗ xe nhiều tầng |
+
 ### 5.13 Lie algebras (A9)
 
 A9 Chapter 1 (Lie algebras and examples) chose these words. The registry gives đại số Lie trên một trường, hằng số cấu trúc, đại số Lie abel, đại số Lie tuyến tính tổng quát, đại số Lie tuyến tính đặc biệt, đại số Lie trực giao, đại số Lie symplectic, đại số Lie Heisenberg, đại số Lie con, iđêan Lie, đại số Lie thương, tâm của đại số Lie, đại số dẫn xuất, đại số Lie đơn, đồng cấu đại số Lie, phép suy dẫn của đại số Lie, phép suy dẫn trong, biểu diễn phụ hợp, biểu diễn của đại số Lie, môđun Lie and môđun Lie bất khả quy.
