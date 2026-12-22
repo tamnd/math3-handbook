@@ -1,7 +1,7 @@
 ---
 title: "Định lý Weyl"
 source: content/A9-lie-algebras/05-semisimple-weyl/05-ssla-weyl.md
-source_hash: "f7dc93dd"
+source_hash: "cf7e0cba"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Ta muốn có một phần bù cho mọi môđun con. Phần tử Casimir cho m�
 
 Một đại số nửa đơn tác động bằng $0$ lên mọi môđun có số chiều $1$. Thật vậy $L = [L, L]$ (@cor:kill-ideals), và các móc tác động bằng $0$, vì $\mathfrak{gl}_1$ abel. Vậy với một môđun con $W$ có đối chiều $1$ thương $V/W$ luôn tầm thường, tức là $LV \subseteq W$.
 
-::: lemma lem:ssla-codim-one (Các môđun con có đối chiều một)
+::: lemma lem:ssla-codim-one (Các môđun con có đối chiều một) {lean="none: a step in the proof of Weyl's theorem that uses the Casimir element; Mathlib has neither"}
 Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$. Cho $V$ là một môđun hữu hạn chiều trên $L$, và cho $W$ là một môđun con với $\dim V/W = 1$. Khi đó có một môđun con tầm thường $X$ có số chiều $1$ với $V = W \oplus X$.
 :::
 
@@ -48,7 +48,7 @@ Hai số hạng giữa gộp lại không đổi khi ta đổi chỗ $x$ và $y$
 
 Theo @eq:ssla-hom-action, $x\varphi = 0$ với mọi $x \in L$ khi và chỉ khi $\varphi$ là một đồng cấu môđun trên $L$. Chứng minh tìm một $\varphi$ như vậy bằng bổ đề, trong không gian ở bên trái của @fig:ssla-hom-trick.
 
-::: theorem thm:ssla-weyl (Định lý Weyl)
+::: theorem thm:ssla-weyl (Định lý Weyl) {lean="none: Mathlib has no Weyl theorem on complete reducibility in v4.36.0"}
 Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$, và cho $V$ là một môđun hữu hạn chiều trên $L$. Khi đó mọi môđun con $W$ của $V$ có một phần bù. Vậy $V$ là một tổng trực tiếp của các môđun con bất khả quy.
 :::
 

@@ -14,7 +14,7 @@ Let $A$ be an algebra over a field of characteristic $p$, and let $x, u \in A$. 
 The map $\operatorname{ad} x$ is the difference $\lambda - \rho$ of the left multiplication $\lambda$ and the right multiplication $\rho$ by $x$. These two maps commute, so the binomial theorem applies. For $0 < i < p$ the coefficient $\binom pi$ is divisible by $p$. So $(\lambda - \rho)^p = \lambda^p + (-1)^p\rho^p = \lambda^p - \rho^p$. For $p = 2$ the last step uses $1 = -1$.
 :::
 
-::: proposition prop:pbw-char-p (New central elements)
+::: proposition prop:pbw-char-p (New central elements) {lean="none: needs the PBW theorem to show the elements are new, which Mathlib does not have"}
 Let $k$ have characteristic $p$, where $p = 2$ is allowed.
 
 1. The elements $e^p$, $f^p$ and $h^p - h$ lie in the center of $U(\mathfrak{sl}_2)$.

@@ -1,7 +1,7 @@
 ---
 title: "Từ hệ nghiệm đến đại số Lie"
 source: content/A9-lie-algebras/09-dynkin-classification/07-dynk-isomorphism.md
-source_hash: "69d660a9"
+source_hash: "c2a00b73"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Ta viết $L(C)$ cho đại số Lie trên $\mathbb{C}$ với các phần tử s
 
 Ở đây $c_{ji} = \langle\alpha_j, \alpha_i\rangle \leq 0$ với $i \neq j$, nên số mũ $1 - c_{ji}$ là $1$, $2$, $3$ hoặc $4$. Với $c_{ji} = 0$ hệ thức (S4) nói rằng $[e_i, e_j] = 0$. Tổng quát, nó nói rằng dây của $\alpha_j$ dọc theo $\alpha_i$ kết thúc ở $\alpha_j - c_{ji}\alpha_i$.
 
-::: proposition prop:dynk-serre-hold (Các hệ thức đúng trong $L$)
+::: proposition prop:dynk-serre-hold (Các hệ thức đúng trong $L$) {lean="none: needs the standard generators of a semisimple Lie algebra; Mathlib has the relations only in its own construction"}
 Các phần tử $e_i, f_i, h_i$ của $L$ thỏa mãn các hệ thức Serre của ma trận Cartan của $\Phi$, và chúng sinh ra đại số Lie $L$.
 :::
 
@@ -52,7 +52,7 @@ Cùng thứ tự ấy xuất hiện trong (S4). Ta có $[e_1, e_2] = E_{14} + E_
 
 Theo @prop:pbw-free-universal có một đồng cấu từ đại số Lie tự do trên $3n$ phần tử sinh đến $L$ gửi các phần tử sinh đến các phần tử $e_i, f_i, h_i$ của $L$. Các phần tử này thỏa mãn các hệ thức và sinh ra $L$, nên ta được một toàn cấu $L(C) \to L$. Nó có là một đẳng cấu không? Đại số $L(C)$ là một thương của một đại số Lie tự do, và nó có thể lớn hơn $L$. Nó thậm chí có thể có số chiều vô hạn. Định lý sau nói rằng điều này không xảy ra, và nó hoàn toàn không cần đến đại số $L$. Đó là **định lý Serre về phần tử sinh và hệ thức**, và ta phát biểu nó mà không chứng minh.
 
-::: theorem thm:dynk-serre (Định lý Serre, không chứng minh)
+::: theorem thm:dynk-serre (Định lý Serre, không chứng minh) {lean="none: Mathlib does not prove Serre's theorem, and the book gives no proof"}
 Cho $\Phi$ là một hệ nghiệm với một cơ sở nghiệm $\alpha_1, \dots, \alpha_n$ và ma trận Cartan $C$. Khi đó $L(C)$ là một đại số Lie nửa đơn hữu hạn chiều. Các phần tử $h_1, \dots, h_n$ tạo thành một cơ sở của một đại số con xuyến tối đại $H$ của $L(C)$. Cho $\alpha'_j \in H^*$ là hàm tuyến tính với $\alpha'_j(h_i) = c_{ji}$. Khi đó $\alpha'_1, \dots, \alpha'_n$ là một cơ sở nghiệm của hệ nghiệm của $L(C)$ đối với $H$, với ma trận Cartan $C$. Vậy hệ nghiệm này đẳng cấu với $\Phi$.
 :::
 
@@ -64,7 +64,7 @@ Với $C = (2)$ các hệ thức là các hệ thức của $\mathfrak{sl}_2$, v
 
 ## Các hệ nghiệm đẳng cấu cho các đại số đẳng cấu
 
-::: theorem thm:dynk-isomorphism (Định lý đẳng cấu)
+::: theorem thm:dynk-isomorphism (Định lý đẳng cấu) {lean="none: Mathlib has no isomorphism theorem for semisimple Lie algebras"}
 Cho $L$ và $L'$ là các đại số Lie nửa đơn trên $\mathbb{C}$ với các đại số con xuyến tối đại $H$ và $H'$ và các hệ nghiệm $\Phi$ và $\Phi'$. Cho $\varphi$ là một đẳng cấu từ $\Phi$ đến $\Phi'$. Khi đó có một đẳng cấu $g \colon L \to L'$ của các đại số Lie với $g(H) = H'$ và $g(L_\beta) = L'_{\varphi(\beta)}$ với mọi $\beta \in \Phi$.
 :::
 

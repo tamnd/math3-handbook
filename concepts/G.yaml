@@ -7906,3 +7906,103 @@
   home: G7/11-cubic-surfaces/08-cubs-real
   prerequisites: [twenty-seven-lines]
   mathlib: none
+- id: space-with-functions
+  term:
+    en: space with functions
+    vi: không gian với các hàm
+  forms:
+    en: [spaces with functions]
+    vi: [các không gian với các hàm]
+  home: G7/12-spaces-with-functions/02-vspc-spaces
+  prerequisites: [regular-function-variety, topological-space]
+  mathlib: none
+- id: prevariety
+  term:
+    en: prevariety
+    vi: tiền đa tạp
+  forms:
+    en: [prevarieties]
+    vi: [các tiền đa tạp]
+  home: G7/12-spaces-with-functions/04-vspc-gluing
+  prerequisites: [space-with-functions, affine-variety]
+  mathlib: none
+- id: gluing-varieties
+  term:
+    en: gluing of varieties
+    vi: phép dán các đa tạp
+  forms:
+    en: [gluings of varieties]
+    vi: [các phép dán đa tạp]
+  home: G7/12-spaces-with-functions/04-vspc-gluing
+  prerequisites: [prevariety]
+  mathlib: none
+- id: separated-prevariety
+  term:
+    en: separated prevariety
+    vi: tiền đa tạp tách
+  forms:
+    en: [separated prevarieties]
+    vi: [các tiền đa tạp tách]
+  home: G7/12-spaces-with-functions/04-vspc-gluing
+  prerequisites: [prevariety]
+  mathlib: none
+- id: abstract-variety
+  term:
+    en: abstract variety
+    vi: đa tạp đại số trừu tượng
+  forms:
+    en: [abstract varieties]
+    vi: [các đa tạp đại số trừu tượng, đa tạp trừu tượng, các đa tạp trừu tượng]
+  home: G7/12-spaces-with-functions/04-vspc-gluing
+  prerequisites: [separated-prevariety]
+  mathlib: none
+- id: normal-variety
+  term:
+    en: normal variety
+    vi: đa tạp chuẩn tắc
+  forms:
+    en: [normal varieties]
+    vi: [các đa tạp chuẩn tắc]
+  home: G7/12-spaces-with-functions/06-vspc-normal
+  prerequisites: [abstract-variety, integrally-closed-domain]
+  mathlib: none
+- id: normalization-of-variety
+  term:
+    en: normalization of a variety
+    vi: phép chuẩn hóa của một đa tạp
+  forms:
+    en: [normalizations of varieties]
+    vi: [phép chuẩn hóa của các đa tạp]
+  home: G7/12-spaces-with-functions/06-vspc-normal
+  prerequisites: [normal-variety, finite-morphism, integral-closure]
+  mathlib: none
+- id: quotient-variety
+  term:
+    en: quotient by a finite group
+    vi: thương theo một nhóm hữu hạn
+  forms:
+    en: [quotients by finite groups]
+    vi: [thương theo các nhóm hữu hạn, thương của đa tạp theo một nhóm hữu hạn]
+  home: G7/12-spaces-with-functions/07-vspc-quotients
+  prerequisites: [abstract-variety, group-action, finite-morphism]
+  mathlib: none
+- id: algebraic-line-bundle
+  term:
+    en: algebraic line bundle
+    vi: phân thớ đường đại số
+  forms:
+    en: [algebraic line bundles]
+    vi: [các phân thớ đường đại số]
+  home: G7/12-spaces-with-functions/08-vspc-line-bundles
+  prerequisites: [abstract-variety, gluing-varieties]
+  mathlib: none
+- id: picard-group-variety
+  term:
+    en: Picard group of a variety
+    vi: nhóm Picard của một đa tạp
+  forms:
+    en: [Picard groups of varieties]
+    vi: [nhóm Picard của các đa tạp]
+  home: G7/12-spaces-with-functions/08-vspc-line-bundles
+  prerequisites: [algebraic-line-bundle]
+  mathlib: none

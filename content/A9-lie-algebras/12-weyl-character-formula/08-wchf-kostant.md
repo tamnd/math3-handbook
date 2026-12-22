@@ -6,7 +6,7 @@ Freudenthal's formula needs the multiplicities of all higher weights. Kostant's 
 
 ## The formula
 
-::: proposition prop:wchf-kostant (Kostant's multiplicity formula)
+::: proposition prop:wchf-kostant (Kostant's multiplicity formula) {lean="none: needs the Weyl character formula and the partition function; Mathlib does not have the formula"}
 Let $\lambda \in \Lambda^+$ and $\mu \in \Lambda$. Then
 $$ m_\lambda(\mu) = \sum_{w \in W} \varepsilon(w)\, p\bigl(w(\lambda + \rho) - (\mu + \rho)\bigr) . $$ {#eq:wchf-kostant}
 :::

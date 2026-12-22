@@ -4,7 +4,7 @@ title: The Weyl dimension formula
 
 The dimension of $L(\lambda)$ is the sum of the coefficients of its character. So we want to put $e^\mu = 1$ for all $\mu$ in the character formula. But then both alternating sums become $0$, because $W$ has as many elements with the sign $+$ as with the sign $-$. We approach this point along the direction of $\rho$.
 
-::: theorem thm:wchf-dimension (Weyl dimension formula)
+::: theorem thm:wchf-dimension (Weyl dimension formula) {lean="none: needs the Weyl character formula, which Mathlib does not have"}
 Let $\lambda \in \Lambda^+$. Then
 $$ \dim L(\lambda) = \prod_{\alpha \in \Phi^+} \frac{(\lambda + \rho, \alpha)}{(\rho, \alpha)} = \prod_{\alpha \in \Phi^+} \frac{\langle\lambda + \rho, \alpha\rangle}{\langle\rho, \alpha\rangle} . $$ {#eq:wchf-dimension}
 :::

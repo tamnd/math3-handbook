@@ -34,7 +34,7 @@ The three steps of the proof. Left: inside $L$, a maximal subalgebra $K$ and an 
 Take $L = \mathfrak{n}_3$ acting on $V = k^3$. The span $K$ of $E_{23}$ and $E_{13}$ is a subalgebra of dimension $2$, so it is maximal. It is an ideal, since $[E_{12}, E_{23}] = E_{13}$ and $[E_{12}, E_{13}] = 0$. A vector $w = (w_1, w_2, w_3)$ has $E_{23} w = w_3 e_2$ and $E_{13} w = w_3 e_1$. So $W$ is the plane $w_3 = 0$, spanned by $e_1$ and $e_2$. The element $y = E_{12}$ maps $W$ into $W$, by $e_1 \mapsto 0$ and $e_2 \mapsto e_1$. Its kernel in $W$ is $k e_1$. So $v = e_1$ is killed by all of $\mathfrak{n}_3$.
 :::
 
-::: corollary cor:nsol-strict-triangular (A flag moved down by nilpotent operators)
+::: corollary cor:nsol-strict-triangular (A flag moved down by nilpotent operators) {lean="none: the flag form of Engel's theorem; Mathlib states nilpotency, not a flag of subspaces"}
 Let $V$ have dimension $n \ge 1$ and let $L \subseteq \mathfrak{gl}(V)$ be as in @thm:nsol-engel-common. Then there is a flag $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ (A2, @def:inv-flag) with $x V_i \subseteq V_{i-1}$ for every $x \in L$ and every $i \ge 1$. In a basis $v_1, \dots, v_n$ with $V_i = \operatorname{span}(v_1, \dots, v_i)$, every element of $L$ has a strictly upper triangular matrix. In particular $L$ is a nilpotent Lie algebra.
 :::
 

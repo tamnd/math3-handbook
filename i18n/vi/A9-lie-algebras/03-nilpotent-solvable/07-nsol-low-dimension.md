@@ -1,14 +1,14 @@
 ---
 title: "Các đại số Lie ba chiều"
 source: content/A9-lie-algebras/03-nilpotent-solvable/07-nsol-low-dimension.md
-source_hash: "516441d9"
+source_hash: "1188a9bb"
 translator: agent
 reviewed_by: ""
 ---
 
 Chương 1 đã tìm ra hai đại số Lie có số chiều $2$: đại số abel và đại số với $[x, y] = y$. Cả hai đều giải được. Với số chiều $3$ trên $\mathbb{C}$ các định lý của chương này phân loại mọi đại số Lie theo số chiều của $[L, L]$ (@fig:nsol-dim-three). Trong danh sách, các móc của các vectơ cơ sở không được ghi ra là $0$, ngoài quy tắc $[u, v] = -[v, u]$.
 
-::: proposition prop:nsol-dim-three (Các đại số Lie ba chiều)
+::: proposition prop:nsol-dim-three (Các đại số Lie ba chiều) {lean="none: a classification up to isomorphism; Mathlib has no classification of Lie algebras of dimension three"}
 Cho $L$ là một đại số Lie có số chiều $3$ trên $\mathbb{C}$. Khi đó $L$ đẳng cấu với đúng một trong các đại số sau, mỗi đại số có một cơ sở $x, y, z$.
 
 1. $\dim [L, L] = 0$: đại số abel.

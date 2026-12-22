@@ -1,7 +1,7 @@
 ---
 title: "Công thức Freudenthal"
 source: content/A9-lie-algebras/12-weyl-character-formula/05-wchf-freudenthal.md
-source_hash: "69786303"
+source_hash: "33b7a65c"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ c = \sum_{i=1}^{\ell} h_ih'_i + \sum_{\alpha \in \Phi^+} (x_\alpha y_\alpha +
 
 Tổng thứ nhất tác động lên một vectơ có trọng $\mu$ như $\sum_i \mu(h_i)\mu(h'_i)$. Số này là $(\mu, \mu)$. Thật vậy, $\mu(h) = \kappa(t_\mu, h)$, và $t_\mu = \sum_i \kappa(t_\mu, h'_i)h_i$, nên $\kappa(t_\mu, t_\mu) = \sum_i \kappa(t_\mu, h'_i)\kappa(h_i, t_\mu)$.
 
-::: proposition prop:wchf-casimir-value (Giá trị trên một môđun trọng cao nhất)
+::: proposition prop:wchf-casimir-value (Giá trị trên một môđun trọng cao nhất) {lean="none: Mathlib has no Casimir element of a semisimple Lie algebra"}
 Cho $\lambda \in H^*$. Phần tử Casimir $c$ của dạng Killing tác động lên mọi môđun trọng cao nhất có trọng cao nhất $\lambda$ như số
 $$ \chi_\lambda(c) = (\lambda, \lambda + 2\rho) = (\lambda + \rho, \lambda + \rho) - (\rho, \rho) . $$
 :::
@@ -38,7 +38,7 @@ Trên $L(1, 0)$, $L(1, 1)$ và $L(2, 0)$ giá trị này là $\tfrac83$, $6$ và
 
 ## Chuẩn giảm
 
-::: lemma lem:wchf-norm (Trọng cao nhất ở xa điểm $-\rho$ nhất)
+::: lemma lem:wchf-norm (Trọng cao nhất ở xa điểm $-\rho$ nhất) {lean="none: needs the theorem of the highest weight and the Weyl group action on weights; Mathlib has neither"}
 Cho $\lambda \in \Lambda^+$, và cho $\mu \neq \lambda$ là một trọng của $L(\lambda)$. Khi đó $\lvert\mu + \rho\rvert < \lvert\lambda + \rho\rvert$.
 :::
 
@@ -48,7 +48,7 @@ Cho $\mu'$ là trọng trội trong quỹ đạo của $\mu$. Nó là một tr�
 
 ## Công thức
 
-::: theorem thm:wchf-freudenthal (Công thức Freudenthal)
+::: theorem thm:wchf-freudenthal (Công thức Freudenthal) {lean="none: needs the Casimir element and the theorem of the highest weight, which Mathlib does not have"}
 Cho $\lambda \in \Lambda^+$ và $\mu \in \Lambda$, và viết $m(\mu) = \dim L(\lambda)_\mu$. Khi đó
 $$ \bigl(\lvert\lambda + \rho\rvert^2 - \lvert\mu + \rho\rvert^2\bigr)\, m(\mu) = 2\sum_{\alpha \in \Phi^+}\sum_{k \geq 1} (\mu + k\alpha, \alpha)\, m(\mu + k\alpha) . $$ {#eq:wchf-freudenthal}
 :::

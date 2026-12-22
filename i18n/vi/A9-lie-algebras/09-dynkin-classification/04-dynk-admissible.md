@@ -1,7 +1,7 @@
 ---
 title: "Tập chấp nhận được"
 source: content/A9-lie-algebras/09-dynkin-classification/04-dynk-admissible.md
-source_hash: "31db8997"
+source_hash: "80e0e423"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Vậy hai đỉnh được nối bằng $0$, $1$, $2$ hoặc $3$ cạnh. Cho $\a
 
 Những đồ thị nào thuộc về các tập chấp nhận được? Các vectơ độc lập, nên mọi tổ hợp của chúng có một hệ số khác không đều có độ dài dương. Nếu một đồ thị có quá nhiều cạnh, ta có thể tìm một tổ hợp mà độ dài của nó sẽ bằng không hoặc là số ảo. Các quy tắc dưới đây đến từ những cách chọn tổ hợp thích hợp.
 
-::: lemma lem:dynk-admissible-rules (Các quy tắc cho tập chấp nhận được)
+::: lemma lem:dynk-admissible-rules (Các quy tắc cho tập chấp nhận được) {lean="none: a geometric argument on admissible sets with long case work; Mathlib does not state it"}
 Cho $U$ là một tập chấp nhận được có $n \geq 1$ phần tử và đồ thị $\Gamma$.
 
 1. Mọi tập con của $U$ đều chấp nhận được. Đồ thị của nó là phần của $\Gamma$ trên các đỉnh này.
