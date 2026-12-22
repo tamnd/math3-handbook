@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng hình thức"
 source: content/A9-lie-algebras/12-weyl-character-formula/02-wchf-characters.md
-source_hash: "6f97e537"
+source_hash: "46a454c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Với $\lambda \in \Lambda^+$ và $\mu \in \Lambda$ ta viết $m_\lambda(\mu) = 
 
 Theo @prop:hwm-weights-integral mọi trọng của $V$ đều thuộc $\Lambda$, nên không trọng nào bị mất. Tổng các hệ số của $\operatorname{ch} V$ là $\dim V$.
 
-::: proposition prop:wchf-character-ring (Các quy tắc cho đặc trưng)
+::: proposition prop:wchf-character-ring (Các quy tắc cho đặc trưng) {lean="none: needs characters of modules of finite dimension, which Mathlib does not have for Lie algebras"}
 Cho $V$ và $V'$ là các $\mathfrak{g}$-môđun hữu hạn chiều, và cho $w \in W$.
 
 1. $\operatorname{ch}(V \oplus V') = \operatorname{ch} V + \operatorname{ch} V'$. Nếu $U$ là một môđun con của $V$, thì $\operatorname{ch} V = \operatorname{ch} U + \operatorname{ch}(V/U)$.
@@ -50,7 +50,7 @@ $$ \operatorname{ch}(V \otimes V') = \sum_{i,j} e^{\mu_i + \nu_j} = \Bigl(\sum_i
 4. Trong cơ sở của $V^*$ đối ngẫu với $(v_i)$, phần tử $h$ tác động lên vectơ thứ $i$ như $-\mu_i(h)$.
 :::
 
-::: proposition prop:wchf-character-determines (Đặc trưng xác định môđun)
+::: proposition prop:wchf-character-determines (Đặc trưng xác định môđun) {lean="none: needs Weyl's theorem and the theorem of the highest weight, which Mathlib does not have"}
 Cho $V$ và $V'$ là các $\mathfrak{g}$-môđun hữu hạn chiều. Nếu $\operatorname{ch} V = \operatorname{ch} V'$, thì $V \cong V'$.
 :::
 

@@ -37,7 +37,7 @@ Let $x_1, \dots, x_n$ be a basis of a Lie algebra $L$. The **structure constants
 
 By bilinearity the constants fix the bracket. Rule 1 gives $c_{ii}^{k} = 0$ and $c_{ji}^{k} = -c_{ij}^{k}$, and rule 2 is a system of equations of degree $2$ in them. The cross product has $c_{12}^{3} = c_{23}^{1} = c_{31}^{2} = 1$, the negatives for the swapped pairs, and $0$ for the rest.
 
-::: proposition prop:lalg-jacobi-basis (The Jacobi identity on a basis)
+::: proposition prop:lalg-jacobi-basis (The Jacobi identity on a basis) {lean="none: a check on structure constants in a chosen basis; Mathlib has no structure constants for Lie algebras"}
 Let $L$ be a vector space with basis $x_1, \dots, x_n$, and with a bilinear map $[\,\cdot\,, \cdot\,]$ such that $[x, x] = 0$ for all $x \in L$. If the Jacobi identity holds for $x_i$, $x_j$, $x_k$ whenever $i < j < k$, then it holds for all $x, y, z \in L$, and $L$ is a Lie algebra. In particular, if $n \le 2$, then $L$ is a Lie algebra.
 :::
 
@@ -106,7 +106,7 @@ The Weyl algebra $A_1(k)$ of @def:lmod-weyl-algebra gives one of infinite dimens
 
 ## Dimension two
 
-::: proposition prop:lalg-dim-two (The Lie algebras of dimension 2)
+::: proposition prop:lalg-dim-two (The Lie algebras of dimension 2) {lean="none: a classification up to isomorphism; Mathlib has no classification of Lie algebras of small dimension"}
 Let $L$ be a Lie algebra of dimension $2$ over $k$. Either $L$ is abelian, or $L$ has a basis $x, y$ with $[x, y] = y$. Two Lie algebras of the second kind are [[lie-algebra-homomorphism>|isomorphic]], and neither is isomorphic to the abelian one.
 :::
 

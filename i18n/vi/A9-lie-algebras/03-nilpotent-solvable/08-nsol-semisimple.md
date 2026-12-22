@@ -1,7 +1,7 @@
 ---
 title: "Căn và các đại số nửa đơn"
 source: content/A9-lie-algebras/03-nilpotent-solvable/08-nsol-semisimple.md
-source_hash: "375fdc54"
+source_hash: "568db765"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Một đại số Lie hữu hạn chiều $L$ là một **đại số Lie nửa 
 Giả thiết về đặc số ở mục 1 là cần thiết. Nếu $k$ có đặc số $2$, thì $[h, e] = 2e = 0$ và $[h, f] = -2f = 0$ trong $\mathfrak{sl}_2$, và $[e, f] = h$. Vậy $h$ nằm trong tâm, và $\mathfrak{sl}_2$ là đại số Heisenberg. Nó lũy linh, và $\operatorname{Rad} \mathfrak{sl}_2 = \mathfrak{sl}_2$.
 :::
 
-::: proposition prop:nsol-quotient-semisimple (Thương theo căn)
+::: proposition prop:nsol-quotient-semisimple (Thương theo căn) {lean="none: Mathlib has the radical but does not state that the quotient by it is semisimple"}
 Cho $L$ là một đại số Lie hữu hạn chiều không giải được. Khi đó $L/\operatorname{Rad} L$ nửa đơn.
 :::
 

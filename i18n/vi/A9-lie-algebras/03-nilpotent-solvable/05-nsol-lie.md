@@ -1,7 +1,7 @@
 ---
 title: "Định lý Lie"
 source: content/A9-lie-algebras/03-nilpotent-solvable/05-nsol-lie.md
-source_hash: "9036e299"
+source_hash: "eb4f4269"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mỗi $x \in \mathfrak{b}_n$ có $x e_1 = x_{11} e_1$, nên $e_1$ là một vect
 
 Bước chính của chứng minh là bổ đề sau, và đặc số $0$ được dùng ở dòng cuối cùng của nó.
 
-::: lemma lem:nsol-invariance (Bổ đề bất biến)
+::: lemma lem:nsol-invariance (Bổ đề bất biến) {lean="none: Mathlib uses the invariance lemma only inside its proof of Lie's theorem, in a private form"}
 Cho $k$ là một trường đặc số $0$, cho $L$ là một đại số con của $\mathfrak{gl}(V)$, cho $I$ là một iđêan của $L$, và cho $\lambda \colon I \to k$ tuyến tính. Khi đó không gian
 
 $$
@@ -105,7 +105,7 @@ for _, x := range ws { // the invariance lemma
 return eigenvectorIn(z, ws)
 ```
 
-::: corollary cor:nsol-triangular (Đại số giải được là tam giác)
+::: corollary cor:nsol-triangular (Đại số giải được là tam giác) {lean="none: the flag form of Lie's theorem; Mathlib gives a common eigenvector, not a full flag"}
 Cho $V$ có số chiều $n \ge 1$ trên $\mathbb{C}$.
 
 1. Nếu $L \subseteq \mathfrak{gl}(V)$ giải được, thì có một cờ $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ với $x V_i \subseteq V_i$ cho mọi $x \in L$ và mọi $i$. Trong một cơ sở thích ứng với cờ, mọi phần tử của $L$ là tam giác trên.
@@ -119,7 +119,7 @@ Cho $V$ có số chiều $n \ge 1$ trên $\mathbb{C}$.
 
 Hai toán tử giao hoán $S$ và $T$ sinh ra một đại số Lie abel, do đó giải được. Với nó @thm:nsol-lie và @cor:nsol-triangular cho A2, @prop:inv-common-eigenvector và @prop:inv-simultaneous-triangular trên $\mathbb{C}$. Ở đây bổ đề là sự kiện $T$ chuyển mỗi không gian riêng của $S$ vào chính nó.
 
-::: corollary cor:nsol-derived-nilpotent (Đại số dẫn xuất lũy linh)
+::: corollary cor:nsol-derived-nilpotent (Đại số dẫn xuất lũy linh) {lean="none: needs the flag form of Lie's theorem, which Mathlib does not state"}
 Cho $L$ là một đại số Lie giải được hữu hạn chiều trên $\mathbb{C}$. Khi đó $[L, L]$ lũy linh.
 :::
 
@@ -129,7 +129,7 @@ Theo @cor:nsol-triangular, phần 1, áp dụng cho đại số giải được 
 
 Chẳng hạn $[\mathfrak{b}_n, \mathfrak{b}_n] = \mathfrak{n}_n$ lũy linh. Chiều ngược lại đúng trên mọi trường. Nếu $[L, L]$ lũy linh, nó giải được theo @prop:nsol-nilpotent-solvable. Ngoài ra $L/[L, L]$ là abel, nên $L$ giải được theo @prop:nsol-solvable-closed.
 
-::: corollary cor:nsol-irreducible-one (Môđun bất khả quy của đại số giải được)
+::: corollary cor:nsol-irreducible-one (Môđun bất khả quy của đại số giải được) {lean="none: needs Lie's theorem over an algebraically closed field in the form of irreducible modules; Mathlib does not state it"}
 Cho $L$ là một đại số Lie giải được trên $\mathbb{C}$, và cho $V$ là một $L$-môđun bất khả quy hữu hạn chiều. Khi đó $\dim V = 1$.
 :::
 

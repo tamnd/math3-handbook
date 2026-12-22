@@ -1,7 +1,7 @@
 ---
 title: "Vectơ Weyl và mẫu thức"
 source: content/A9-lie-algebras/12-weyl-character-formula/03-wchf-denominator.md
-source_hash: "e70ffb33"
+source_hash: "b90ac226"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \rho = \tfrac12\sum_{\alpha \in \Phi^+} \alpha . $$
 
 Ta đã gặp nó trong @eq:hwm-rho. Một nửa của một tổng các nghiệm không nhất thiết là một trọng, nên khẳng định tiếp theo không hiển nhiên.
 
-::: proposition prop:wchf-rho (Vectơ Weyl theo các trọng cơ bản)
+::: proposition prop:wchf-rho (Vectơ Weyl theo các trọng cơ bản) {lean="none: needs the existence of the fundamental weights, which Mathlib does not give"}
 $\rho = \omega_1 + \dots + \omega_\ell$. Nói riêng, $\rho \in \Lambda$, và $\langle\rho, \alpha_i\rangle = 1$ với mọi $i$.
 :::
 
@@ -43,7 +43,7 @@ Ta gọi $f \in \mathbb{Z}[\Lambda]$ là phản đối xứng nếu $w(f) = \var
 $$ A_\nu = \sum_{w \in W} \varepsilon(w)\, e^{w\nu} . $$ {#eq:wchf-alternating}
 Phần tử này phản đối xứng: $u(A_\nu) = \sum_w \varepsilon(w)e^{uw\nu} = \varepsilon(u)A_\nu$, khi ta thay $w$ bằng $u^{-1}w$.
 
-::: lemma lem:wchf-alternating (Các phần tử phản đối xứng)
+::: lemma lem:wchf-alternating (Các phần tử phản đối xứng) {lean="none: needs the action of the Weyl group on the group ring and the sign of its elements; Mathlib has neither"}
 Mọi phần tử phản đối xứng $f = \sum_\nu f_\nu e^\nu$ trong $\mathbb{Z}[\Lambda]$ là
 $$ f = \sum_{\nu} f_\nu A_\nu , $$
 trong đó tổng lấy trên các $\nu \in \Lambda$ trội ngặt.
@@ -66,7 +66,7 @@ Ta có thể viết nó dưới một dạng đối xứng hơn. Các vectơ $\t
 $$ D = \prod_{\alpha \in \Phi^+} (e^{\alpha/2} - e^{-\alpha/2}) , $$ {#eq:wchf-denominator-half}
 vì $e^{\alpha/2}(1 - e^{-\alpha}) = e^{\alpha/2} - e^{-\alpha/2}$ và tích của các $e^{\alpha/2}$ là $e^\rho$. Các thừa số riêng lẻ cần dàn lớn hơn. Tích thì không, vì $\rho \in \Lambda$.
 
-::: proposition prop:wchf-denominator (Đồng nhất thức mẫu thức)
+::: proposition prop:wchf-denominator (Đồng nhất thức mẫu thức) {lean="none: needs alternating elements and the longest element, which Mathlib does not have"}
 $$ \prod_{\alpha \in \Phi^+} (e^{\alpha/2} - e^{-\alpha/2}) = \sum_{w \in W} \varepsilon(w)\, e^{w\rho} . $$ {#eq:wchf-identity}
 :::
 

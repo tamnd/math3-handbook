@@ -365,7 +365,7 @@ level: graduate
 prereqs: [N8]
 pages: 450
 msc: [42B, 42A]
-status: planned
+status: writing
 ```
 
 **Why read it.** Many estimates in PDE, geometry and number theory reduce to bounds for a few operators: maximal functions, singular integrals and Fourier multipliers. This volume proves those bounds and introduces the open problems of restriction and Kakeya, where the field is now most active.

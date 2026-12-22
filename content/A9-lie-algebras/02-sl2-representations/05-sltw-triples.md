@@ -26,7 +26,7 @@ Indeed $[t', E_{12}] = (2 - 0)E_{12}$ and $[t', E_{23}] = (0 + 2)E_{23}$, so $[t
 
 The two triples act on the natural module $\mathbb{C}^3$ in different ways. Under @eq:sltw-root-triple, $t$ has the eigenvalues $1, -1, 0$, and $\mathbb{C}^3 = V(1) \oplus V(0)$, with the summands $\langle \mathbf{e}_1, \mathbf{e}_2 \rangle$ and $\langle \mathbf{e}_3 \rangle$. Under @eq:sltw-principal-triple, $t'$ has the eigenvalues $2, 0, -2$. The vector $\mathbf{e}_1$ is primitive of weight $2$, so it generates a copy of $V(2)$, and that is all of $\mathbb{C}^3$.
 
-::: proposition prop:sltw-sl3-restrictions (The adjoint module of $\mathfrak{sl}_3$ under two triples)
+::: proposition prop:sltw-sl3-restrictions (The adjoint module of $\mathfrak{sl}_3$ under two triples) {lean="none: a computation with explicit matrices of sl3 and two triples; Mathlib has no such example"}
 As a module over $\mathfrak{sl}_2$, the adjoint module of $\mathfrak{sl}_3(\mathbb{C})$ is isomorphic to
 
 1. $V(2) \oplus V(1) \oplus V(1) \oplus V(0)$ under the triple @eq:sltw-root-triple;

@@ -38,7 +38,7 @@ return c
 
 ## It commutes with the action
 
-::: proposition prop:ssla-casimir-commutes (The Casimir element commutes with $L$)
+::: proposition prop:ssla-casimir-commutes (The Casimir element commutes with $L$) {lean="none: Mathlib has no Casimir element of a module of a semisimple Lie algebra"}
 Let $L$ and $\beta$ be as in @def:ssla-casimir, over a field $k$. Then $x_Wc_\beta = c_\beta x_W$ for every $L$-module $W$ and every $x \in L$.
 :::
 
@@ -50,7 +50,7 @@ When we exchange the names $i$ and $j$ in the second sum, it becomes the first. 
 
 So $c_\beta$ is a homomorphism of $L$-modules from $W$ to $W$. Its kernel, its image and its eigenspaces are submodules.
 
-::: proposition prop:ssla-casimir-scalar (The scalar of the Casimir element)
+::: proposition prop:ssla-casimir-scalar (The scalar of the Casimir element) {lean="none: Mathlib has no Casimir element of a module of a semisimple Lie algebra"}
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$, and let $V$ be a faithful $L$-module of finite dimension.
 
 1. The trace of $c_V$ on $V$ is $\dim L$.

@@ -10,7 +10,7 @@ For $\mathfrak{sl}_3$ we have $\omega_1 = \varepsilon_1$ and $\omega_2 = \vareps
 
 For larger $n$ the fundamental weights belong to the exterior powers (@def:wedge-exterior-power). The algebra $\mathfrak{sl}_n$ acts on $\Lambda^k\mathbb{C}^n$ by $x(v_1 \wedge \dots \wedge v_k) = \sum_i v_1 \wedge \dots \wedge xv_i \wedge \dots \wedge v_k$.
 
-::: proposition prop:hwm-sl-n-fundamental (Fundamental modules of $\mathfrak{sl}_n$)
+::: proposition prop:hwm-sl-n-fundamental (Fundamental modules of $\mathfrak{sl}_n$) {lean="none: needs exterior powers as modules of sl n and the theorem of the highest weight; Mathlib has neither"}
 Let $n \geq 2$ and $1 \leq k \leq n - 1$. Then $L(\omega_k) \cong \Lambda^k\mathbb{C}^n$ as $\mathfrak{sl}_n$-modules. Its dimension is $\binom{n}{k}$, all multiplicities are $1$, and $W = S_n$ permutes the weights transitively.
 :::
 
@@ -59,7 +59,7 @@ The natural module $\mathbb{C}^5$ has the highest weight $\varepsilon_1$. The we
 
 Let $w_0$ be the [[longest-element|longest element]] of $W$, with $w_0(\Phi^+) = \Phi^-$.
 
-::: proposition prop:hwm-dual (Duals)
+::: proposition prop:hwm-dual (Duals) {lean="none: needs the theorem of the highest weight and the longest element, which Mathlib does not have"}
 Let $\lambda \in \Lambda^+$. Then $L(\lambda)^* \cong L(-w_0\lambda)$. For $\mathfrak{sl}_3$ this is $L(a, b)^* \cong L(b, a)$.
 :::
 

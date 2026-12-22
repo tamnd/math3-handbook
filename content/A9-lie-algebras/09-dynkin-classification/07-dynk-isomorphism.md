@@ -23,7 +23,7 @@ We write $L(C)$ for the Lie algebra over $\mathbb{C}$ with the generators $e_i, 
 
 Here $c_{ji} = \langle\alpha_j, \alpha_i\rangle \leq 0$ for $i \neq j$, so the exponent $1 - c_{ji}$ is $1$, $2$, $3$ or $4$. For $c_{ji} = 0$ the relation (S4) says $[e_i, e_j] = 0$. In general it says that the string of $\alpha_j$ along $\alpha_i$ ends at $\alpha_j - c_{ji}\alpha_i$.
 
-::: proposition prop:dynk-serre-hold (The relations hold in $L$)
+::: proposition prop:dynk-serre-hold (The relations hold in $L$) {lean="none: needs the standard generators of a semisimple Lie algebra; Mathlib has the relations only in its own construction"}
 The elements $e_i, f_i, h_i$ of $L$ satisfy the Serre relations of the Cartan matrix of $\Phi$, and they generate the Lie algebra $L$.
 :::
 
@@ -47,7 +47,7 @@ The same order appears in (S4). We have $[e_1, e_2] = E_{14} + E_{23}$ and $[e_1
 
 By @prop:pbw-free-universal there is a homomorphism from the free Lie algebra on $3n$ generators to $L$ that sends the generators to the elements $e_i, f_i, h_i$ of $L$. These satisfy the relations and generate $L$, so we get a surjective homomorphism $L(C) \to L$. Is it an isomorphism? The algebra $L(C)$ is a quotient of a free Lie algebra, and it could be larger than $L$. It could even have infinite dimension. The following theorem says that this does not happen, and it does not need the algebra $L$ at all. It is **Serre's theorem on generators and relations**, and we state it without proof.
 
-::: theorem thm:dynk-serre (Serre's theorem, without proof)
+::: theorem thm:dynk-serre (Serre's theorem, without proof) {lean="none: Mathlib does not prove Serre's theorem, and the book gives no proof"}
 Let $\Phi$ be a root system with a base $\alpha_1, \dots, \alpha_n$ and the Cartan matrix $C$. Then $L(C)$ is a semisimple Lie algebra of finite dimension. The elements $h_1, \dots, h_n$ form a basis of a maximal toral subalgebra $H$ of $L(C)$. Let $\alpha'_j \in H^*$ be the linear function with $\alpha'_j(h_i) = c_{ji}$. Then $\alpha'_1, \dots, \alpha'_n$ is a base of the root system of $L(C)$ with respect to $H$, with the Cartan matrix $C$. So this root system is isomorphic to $\Phi$.
 :::
 
@@ -59,7 +59,7 @@ The theorem fails for matrices that are not of finite type. For the matrix with 
 
 ## Isomorphic root systems give isomorphic algebras
 
-::: theorem thm:dynk-isomorphism (The isomorphism theorem)
+::: theorem thm:dynk-isomorphism (The isomorphism theorem) {lean="none: Mathlib has no isomorphism theorem for semisimple Lie algebras"}
 Let $L$ and $L'$ be semisimple Lie algebras over $\mathbb{C}$ with maximal toral subalgebras $H$ and $H'$ and root systems $\Phi$ and $\Phi'$. Let $\varphi$ be an isomorphism from $\Phi$ to $\Phi'$. Then there is an isomorphism $g \colon L \to L'$ of Lie algebras with $g(H) = H'$ and $g(L_\beta) = L'_{\varphi(\beta)}$ for every $\beta \in \Phi$.
 :::
 

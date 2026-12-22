@@ -1,7 +1,7 @@
 ---
 title: "Phân tích Jordan trừu tượng"
 source: content/A9-lie-algebras/05-semisimple-weyl/02-ssla-jordan.md
-source_hash: "40f4c01b"
+source_hash: "a455c6aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một đại số Lie nửa đơn $L$ đi kèm với một môđun không cần 
 
 ## Các phần của một phép suy dẫn
 
-::: lemma lem:ssla-derivation-parts (Các phần của một phép suy dẫn)
+::: lemma lem:ssla-derivation-parts (Các phần của một phép suy dẫn) {lean="none: needs the Jordan decomposition of a derivation as derivations; Mathlib does not state it"}
 Cho $L$ là một đại số Lie hữu hạn chiều trên $\mathbb{C}$, và cho $D$ là một phép suy dẫn của $L$. Gọi $D = D_s + D_n$ là phân tích Jordan-Chevalley của nó như một toán tử trên $L$. Khi đó $D_s$ và $D_n$ là các phép suy dẫn của $L$.
 :::
 
@@ -28,7 +28,7 @@ Cả hai vế song tuyến tính theo $x$ và $y$, và các không gian $L_a$ si
 
 ## Phân tích trong $L$
 
-::: theorem thm:ssla-abstract-jordan (Phân tích Jordan trừu tượng)
+::: theorem thm:ssla-abstract-jordan (Phân tích Jordan trừu tượng) {lean="none: Mathlib has no abstract Jordan decomposition in a semisimple Lie algebra"}
 Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$, và cho $x \in L$. Có các phần tử duy nhất $x_s$ và $x_n$ trong $L$ với
 
 1. $x = x_s + x_n$;
@@ -48,7 +48,7 @@ Với tính duy nhất, cho $x = s + n$ có ba tính chất. Khi đó $\operator
 Cuối cùng, cho $[x, y] = 0$. Khi đó $Dy = 0$, nên $y \in L_0$, và $D_s$ bằng $0$ trên $L_0$. Vậy $[x_s, y] = D_sy = 0$ và $[x_n, y] = Dy - D_sy = 0$.
 :::
 
-::: definition def:ssla-abstract-jordan (Phân tích Jordan trừu tượng)
+::: definition def:ssla-abstract-jordan (Phân tích Jordan trừu tượng) {lean="none: Mathlib has no abstract Jordan decomposition in a semisimple Lie algebra"}
 Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$ và $x \in L$. Đẳng thức $x = x_s + x_n$ của @thm:ssla-abstract-jordan là **phân tích Jordan trừu tượng** của $x$. Ta gọi $x_s$ là phần nửa đơn và $x_n$ là phần lũy linh của $x$.
 :::
 

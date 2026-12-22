@@ -1,7 +1,7 @@
 ---
 title: "Một phép trình bày"
 source: content/A9-lie-algebras/08-weyl-group/07-wgrp-presentation.md
-source_hash: "2b029e47"
+source_hash: "11ce29e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Giá trị $m_{ij} = 6$ chỉ xuất hiện khi $\alpha_i$ và $\alpha_j$ là c�
 
 ## Định lý
 
-::: theorem thm:wgrp-presentation (Một phép trình bày của nhóm Weyl)
+::: theorem thm:wgrp-presentation (Một phép trình bày của nhóm Weyl) {lean="none: Mathlib does not show that the Weyl group of a root system is a Coxeter group"}
 Cho $s_1, \dots, s_\ell$ là các phép phản xạ đơn của một cơ sở nghiệm của $\Phi$. Khi đó $W$ có phép trình bày
 $$ W \cong \langle x_1, \dots, x_\ell \mid (x_ix_j)^{m_{ij}} \text{ với } 1 \leq i \leq j \leq \ell \rangle , $$ {#eq:wgrp-presentation}
 và $x_i$ tương ứng với $s_i$. Các số là $m_{ii} = 1$, và với $i \neq j$ số $m_{ij}$ là $2$, $3$, $4$ hoặc $6$ khi $\langle\alpha_i, \alpha_j\rangle\langle\alpha_j, \alpha_i\rangle$ là $0$, $1$, $2$ hoặc $3$.

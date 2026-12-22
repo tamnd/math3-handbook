@@ -22,7 +22,7 @@ For the chambers this means the following. Let $\gamma \in C$. For a positive ro
 
 ## The simple reflections generate $W$
 
-::: theorem thm:wgrp-generated (Generation by simple reflections)
+::: theorem thm:wgrp-generated (Generation by simple reflections) {lean="none: Mathlib does not prove that the simple reflections of a base generate the Weyl group"}
 Let $\Delta$ be a base of $\Phi$.
 
 1. For every root $\beta$ there are $\alpha_i \in \Delta$ and a product $w$ of simple reflections with $\beta = w\alpha_i$.
