@@ -1,0 +1,11 @@
+key: friedrichs1934
+type: article
+authors: [Kurt Friedrichs]
+title: "Spektraltheorie halbbeschränkter Operatoren und Anwendung auf die Spektralzerlegung von Differentialoperatoren"
+journal: Mathematische Annalen
+volume: 109
+year: 1934
+pages: 465-487
+doi: 10.1007/bf01449150
+open: false
+note: Constructs a self-adjoint extension of a semibounded symmetric operator with the same lower bound, now called the Friedrichs extension, and applies it to differential operators. The second part appeared in the same volume, pages 685-713 (doi 10.1007/bf01449164).

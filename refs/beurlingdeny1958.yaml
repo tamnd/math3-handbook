@@ -1,0 +1,11 @@
+key: beurlingdeny1958
+type: article
+authors: [Arne Beurling, Jacques Deny]
+title: "Espaces de Dirichlet. I. Le cas élémentaire"
+journal: Acta Mathematica
+volume: 99
+year: 1958
+pages: 203-224
+doi: 10.1007/bf02392426
+open: false
+note: Introduces Dirichlet spaces, Hilbert spaces of functions on which the normal contractions act. The contraction property of the norm is the source of the positivity criterion for forms.
