@@ -1,7 +1,7 @@
 ---
 title: "Số chiều"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/index.md
-source_hash: "00000000"
+source_hash: "2e6c0c32"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Số chiều của thớ"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/05-vdim-fibres.md
-source_hash: "00000000"
+source_hash: "42e318f1"
 translator: agent
 reviewed_by: ""
 ---

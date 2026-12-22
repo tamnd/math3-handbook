@@ -3235,6 +3235,18 @@ G7 Chapters 1 to 4 chose these words. The volume writes afin, as P3 Chapter 8 do
 | quadric; vertex; double line; twisted cubic | mặt bậc hai; đỉnh; đường thẳng kép; đường bậc ba xoắn |
 | points in general linear position | các điểm ở vị trí tổng quát tuyến tính |
 | rational normal curve; division ring; Fano plane | đường cong hữu tỉ chuẩn tắc; vành chia; mặt phẳng Fano |
+| quasi-projective variety; complete variety | đa tạp tựa xạ ảnh; đa tạp đầy đủ |
+| regular function; morphism; inclusion or embedding | hàm chính quy; cấu xạ; phép nhúng |
+| punctured plane | mặt phẳng bỏ đi gốc tọa độ |
+| Segre and Veronese embedding; bihomogeneous | phép nhúng Segre, phép nhúng Veronese; song thuần nhất |
+| hyperplane section; binary form | thiết diện siêu phẳng; dạng hai biến |
+| rational map; rational function; domain (of a rational map) | ánh xạ hữu tỉ; hàm hữu tỉ; miền xác định |
+| birational; rational variety; unirational | song hữu tỉ; đa tạp hữu tỉ; đơn hữu tỉ |
+| function field; purely transcendental extension | trường hàm; mở rộng siêu việt thuần túy |
+| quadratic Cremona transformation; corner (of its triangle) | phép biến đổi Cremona bậc hai; đỉnh |
+| Fermat's descent; pencil; gluing | phép xuống thang; chùm; dán lại |
+| cubic hypersurface; smooth | siêu mặt bậc ba; trơn |
+| proper (morphism); spectrum (of a ring) | riêng; phổ |
 | dimension of a variety; pure dimension; codimension | số chiều của đa tạp; số chiều thuần; đối chiều |
 | chain; maximal chain | xích; xích cực đại |
 | finite morphism; with finite fibres | cấu xạ hữu hạn; "có các thớ hữu hạn" |

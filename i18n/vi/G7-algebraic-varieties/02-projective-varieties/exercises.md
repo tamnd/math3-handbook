@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G7-algebraic-varieties/02-projective-varieties/exercises.md
-source_hash: "747c1b3f"
+source_hash: "51b86bfb"
 translator: agent
 reviewed_by: ""
 ---

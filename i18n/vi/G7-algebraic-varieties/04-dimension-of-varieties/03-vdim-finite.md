@@ -1,7 +1,7 @@
 ---
 title: "Cấu xạ hữu hạn"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/03-vdim-finite.md
-source_hash: "00000000"
+source_hash: "6a89f556"
 translator: agent
 reviewed_by: ""
 ---

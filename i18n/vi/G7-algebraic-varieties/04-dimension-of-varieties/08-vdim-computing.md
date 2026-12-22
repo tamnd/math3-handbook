@@ -1,7 +1,7 @@
 ---
 title: "Giao đầy đủ và phép đếm"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/08-vdim-computing.md
-source_hash: "00000000"
+source_hash: "e9ccb002"
 translator: agent
 reviewed_by: ""
 ---

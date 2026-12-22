@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/summary.md
-source_hash: "00000000"
+source_hash: "ebc44e9d"
 translator: agent
 reviewed_by: ""
 ---

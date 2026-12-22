@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G7-algebraic-varieties/01-affine-varieties/exercises.md
-source_hash: "b683a1d4"
+source_hash: "9b6cdfeb"
 translator: agent
 reviewed_by: ""
 ---

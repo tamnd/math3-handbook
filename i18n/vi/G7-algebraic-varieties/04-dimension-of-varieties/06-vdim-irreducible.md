@@ -1,7 +1,7 @@
 ---
 title: "Một phép thử cho tính bất khả quy"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/06-vdim-irreducible.md
-source_hash: "00000000"
+source_hash: "3dd134c4"
 translator: agent
 reviewed_by: ""
 ---

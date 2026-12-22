@@ -1,7 +1,7 @@
 ---
 title: "Số chiều của một đa tạp"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/02-vdim-definition.md
-source_hash: "00000000"
+source_hash: "8ebe2ffb"
 translator: agent
 reviewed_by: ""
 ---

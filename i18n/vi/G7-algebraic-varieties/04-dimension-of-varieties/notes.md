@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/notes.md
-source_hash: "00000000"
+source_hash: "8d4b3a55"
 translator: agent
 reviewed_by: ""
 ---

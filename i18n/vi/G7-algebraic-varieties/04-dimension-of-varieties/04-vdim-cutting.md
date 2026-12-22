@@ -1,7 +1,7 @@
 ---
 title: "Cắt bằng một siêu mặt"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/04-vdim-cutting.md
-source_hash: "00000000"
+source_hash: "1b8e15b7"
 translator: agent
 reviewed_by: ""
 ---

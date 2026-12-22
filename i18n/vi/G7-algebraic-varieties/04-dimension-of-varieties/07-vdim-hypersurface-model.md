@@ -1,7 +1,7 @@
 ---
 title: "Các siêu mặt là đủ"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/07-vdim-hypersurface-model.md
-source_hash: "00000000"
+source_hash: "1c13d5e2"
 translator: agent
 reviewed_by: ""
 ---
