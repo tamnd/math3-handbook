@@ -57,7 +57,7 @@ Một đường bao chậm trên một sóng mang, trước và sau một bộ l
 
 Cho $h$ là một bộ lọc FIR thực với các hệ số $h[0], \dots, h[M]$ và $h[n] = h[M - n]$. Ghép hệ số thứ $n$ với hệ số thứ $M - n$:
 $$ \hat h(\omega) = e^{-i\omega M/2} A(\omega), \qquad A(\omega) = \sum_{n=0}^M h[n] \cos\big( \omega (n - \tfrac{M}{2}) \big) . $$ {#eq:ltis-linear-phase}
-Hàm $A$ là thực. Tại những chỗ $A(\omega) \ne 0$, pha là $-\frac{\omega M}{2}$, hoặc số này cộng $\pi$. Vậy trễ nhóm là đúng $\frac{M}{2}$ mẫu. Một bộ lọc như vậy có [pha tuyến tính]{.idx}.
+Hàm $A$ là thực. Tại những chỗ $A(\omega) \ne 0$, pha là $-\frac{\omega M}{2}$, hoặc số này cộng $\pi$. Vậy trễ nhóm bằng đúng $\frac{M}{2}$ mẫu. Một bộ lọc như vậy có [pha tuyến tính]{.idx}.
 
 ::: check chk:ltis-delay
 1. Một bộ lọc có độ lợi $0.5$ tại một tần số nào đó. Đó là bao nhiêu đêxiben? Độ lợi ứng với $-40$ dB là bao nhiêu?

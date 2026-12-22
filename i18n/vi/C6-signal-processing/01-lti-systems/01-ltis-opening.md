@@ -14,7 +14,7 @@ Một [tín hiệu]{.idx} theo thời gian rời rạc là một hàm $x \colon 
 
 Trong cuốn sách này $\ell^p$ nghĩa là $\ell^p(\mathbb{Z})$ với giá trị phức, trừ khi một chương nói khác. Đó là không gian $L^p$ của độ đo đếm trên $\mathbb{Z}$. Vậy các bất đẳng thức Hölder và Minkowski đúng, và $\ell^p$ là một [[banach-space]]. Các tín hiệu có năng lượng hữu hạn là các tín hiệu trong $\ell^2$, một không gian Hilbert với $\langle x, y \rangle = \sum_n \overline{x[n]}\, y[n]$.
 
-Một tổng lấy theo mọi $n \in \mathbb{Z}$, nếu không nói gì thêm, thì hội tụ tuyệt đối, nên thứ tự các số hạng không quan trọng. Một bản ghi bắt đầu từ thời điểm $0$ trở thành một tín hiệu trên $\mathbb{Z}$ với $x[n] = 0$ khi $n < 0$. Các bản ghi là thực, nhưng $e^{i\omega n} = \cos \omega n + i \sin \omega n$ dễ tính toán hơn hai phần của nó.
+Một tổng lấy theo mọi $n \in \mathbb{Z}$, nếu không nói gì thêm, thì hội tụ tuyệt đối, nên thứ tự các số hạng không quan trọng. Một bản ghi bắt đầu từ thời điểm $0$ trở thành một tín hiệu trên $\mathbb{Z}$ với $x[n] = 0$ khi $n < 0$. Các bản ghi là thực, nhưng tính toán với $e^{i\omega n} = \cos \omega n + i \sin \omega n$ dễ hơn tính toán với riêng từng phần của nó.
 
 ## Một âm đi vào, chính âm đó đi ra
 
@@ -30,7 +30,7 @@ Trung bình cộng của ba số kề nhau cho số $\frac13(1 + 2\cos\omega)$. 
 
 Với bộ lọc đệ quy, ta thử $y[n] = c\, e^{i\omega n}$. Phương trình đòi hỏi $c = 0.9\, c\, e^{-i\omega} + 0.1$, nên
 $$ c = \frac{0.1}{1 - 0.9\, e^{-i\omega}} . $$ {#eq:ltis-recursion-factor}
-Số này bằng $1$ tại $\omega = 0$ và bằng $\frac{0.1}{1.9} = \frac{1}{19}$ tại $\omega = \pi$. Ở khoảng giữa nó không phải số thực. Độ lớn $\lvert c \rvert$ cho biết âm đi ra lớn đến đâu, còn góc của $c$ cho biết âm trễ bao nhiêu.
+Số này bằng $1$ tại $\omega = 0$ và bằng $\frac{0.1}{1.9} = \frac{1}{19}$ tại $\omega = \pi$. Ở khoảng giữa nó không phải số thực. Độ lớn $\lvert c \rvert$ cho biết âm đi ra lớn đến đâu, còn góc của nó cho biết âm trễ bao nhiêu.
 
 ::: example ex:ltis-smoothers (Ba bộ làm trơn trên một bản ghi)
 Bản ghi của @fig:ltis-smoothers là $x[n] = \cos \frac{2\pi n}{100} + w[n]$. Các $w[n]$ là các số ngẫu nhiên độc lập, có phân phối chuẩn với trung bình $0$ và độ lệch chuẩn $0.4$. Ta so sánh các đầu ra với côsin trên 300 mẫu $100 \le n < 400$. Căn bậc hai của trung bình bình phương sai số của bản ghi là $0.386$. Trung bình cộng của ba số kề nhau giảm nó xuống $0.217$, và các trọng số $\frac14, \frac12, \frac14$ giảm nó xuống $0.229$. Bộ lọc đệ quy cho $0.350$. Nhưng phần lớn sai số này là do trễ: so với côsin dời đi 8 mẫu thì sai số là $0.128$.

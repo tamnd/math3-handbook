@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ltis-impulse
-1. $h = \delta - S\delta$, tức là $h[0] = 1$ và $h[1] = -1$. Phép làm trễ ba bước có $h = S^3 \delta$, với một mẫu duy nhất khác $0$ là $h[3] = 1$.
+1. $h = \delta - S\delta$, tức là $h[0] = 1$ và $h[1] = -1$. Phép làm trễ ba bước có $h = S^3 \delta$, với một mẫu duy nhất là $h[3] = 1$.
 2. Đầu ra là $2h + 5 S^2 h = (2, 2, 0, 0) + (0, 0, 5, 5) = (2, 2, 5, 5)$ tại các thời điểm $0, 1, 2, 3$.
 3. Dãy $x[1], x[2], \dots$ hội tụ đến $3$, và một giới hạn Banach bằng giới hạn của dãy khi dãy hội tụ. Vậy $Tx$ là tín hiệu hằng $3$. Với $h = 0$, tổng cho $0$.
 :::
@@ -108,7 +108,7 @@ Với $a = 0.9$ và $\omega = 0.5$, độ lợi là $0.979$. Bộ lọc của (a
 :::
 
 ::: solution exr:ltis-delay-at-zero
-Đáp ứng xung là $h[n] = a^n$ với $n \ge 0$, và $\sum_n n\, a^n e^{-in\omega} = \frac{a e^{-i\omega}}{(1 - a e^{-i\omega})^2}$. Chia cho $\hat h$ ta được $\tau(\omega) = \operatorname{Re} \frac{a e^{-i\omega}}{1 - a e^{-i\omega}}$. Tại $\omega = 0$ nó bằng $\frac{a}{1-a}$. Tại $\omega = \pi$ nó bằng $\frac{-a}{1+a}$, một số âm khi $a > 0$. Khi $a < 0$, hai đầu đổi vai trò cho nhau: bộ lọc cho các âm nhanh đi qua, và nó làm trễ các âm ấy.
+Đáp ứng xung là $h[n] = a^n$ với $n \ge 0$, và $\sum_n n\, a^n e^{-in\omega} = \frac{a e^{-i\omega}}{(1 - a e^{-i\omega})^2}$. Chia cho $\hat h$ ta được $\tau(\omega) = \operatorname{Re} \frac{a e^{-i\omega}}{1 - a e^{-i\omega}}$. Tại $\omega = 0$ nó bằng $\frac{a}{1-a}$. Tại $\omega = \pi$ nó bằng $\frac{-a}{1+a}$, một số âm khi $a > 0$. Khi $a < 0$, hai đầu của dải tần số đổi vai trò cho nhau: bộ lọc cho các âm nhanh đi qua, và nó làm trễ các âm ấy.
 :::
 
 ::: solution exr:ltis-noise-gain
@@ -140,7 +140,7 @@ Tổng $\sum_n \lvert h[n] \rvert = \frac4\pi \big( 1 + \frac13 + \frac15 + \dot
 ::: solution exr:ltis-unbounded
 Với $h, x \in \ell^2$, bất đẳng thức Cauchy-Schwarz cho $\sum_k \lvert x[k]\, h[n-k] \rvert \le \lVert x \rVert_2 \lVert h \rVert_2$. Vậy $x * h$ tồn tại và bị chặn.
 
-Lấy $h[n] = \frac1n$ với $n \ge 1$ và $h[n] = 0$ với các $n$ khác. Với $N \ge 2$, cho $x[k] = 1$ khi $1 \le k \le 2N$ và $x[k] = 0$ với các $k$ khác, nên $\lVert x \rVert_2^2 = 2N$. Với $N < n \le 2N$, đầu ra là $\sum_{j=1}^{n-1} \frac1j \ge \sum_{j=1}^{N} \frac1j \ge \log N$. Vậy $\lVert x * h \rVert_2^2 \ge N (\log N)^2$, và $\lVert x * h \rVert_2 / \lVert x \rVert_2 \ge \frac{1}{\sqrt2} \log N$. Không hằng số nào chặn được số này với mọi $N$.
+Lấy $h[n] = \frac1n$ với $n \ge 1$ và $h[n] = 0$ trong trường hợp còn lại. Với $N \ge 2$, cho $x[k] = 1$ khi $1 \le k \le 2N$ và $x[k] = 0$ trong trường hợp còn lại, nên $\lVert x \rVert_2^2 = 2N$. Với $N < n \le 2N$, đầu ra là $\sum_{j=1}^{n-1} \frac1j \ge \sum_{j=1}^{N} \frac1j \ge \log N$. Vậy $\lVert x * h \rVert_2^2 \ge N (\log N)^2$, và $\lVert x * h \rVert_2 / \lVert x \rVert_2 \ge \frac{1}{\sqrt2} \log N$. Không hằng số nào chặn được số này với mọi $N$.
 
 Tổng quát, giả sử $x \mapsto x * h$ là một ánh xạ bị chặn từ $\ell^2$ vào $\ell^2$. Nó là LTI, nên theo @thm:ltis-multiplier, $\hat h$ nằm trong $L^\infty$. Vậy mỗi $h \in \ell^2$ có biến đổi không bị chặn ở ngoài mọi tập có độ đo không là một ví dụ, và đó là tất cả các ví dụ: với $\hat h \in L^\infty$, hệ $T_{\hat h}$ bị chặn và bằng tích chập theo @thm:ltis-convolution. Chẳng hạn, $h$ có $\hat h(\omega) = \lvert \omega \rvert^{-1/4}$ trên $[-\pi, \pi]$ nằm trong $\ell^2$, vì $\lvert \omega \rvert^{-1/2}$ khả tích.
 :::

@@ -80,7 +80,7 @@ Một máy phát có công suất đỉnh bị giới hạn, nên năng lượng
 (a) Mã Barker độ dài 13. (b) Tự tương quan của nó, với đỉnh $13$ và mọi giá trị khác bằng $0$ hoặc $1$. Các đường chấm là $13 - \lvert k \rvert$, tự tương quan của một xung gồm 13 mẫu bằng nhau. (c) Một bản ghi với nhiễu trắng có độ lệch chuẩn $1$, chứa mã tại thời điểm $90$. (d) Tương quan của bản ghi với mã. Giá trị lớn nhất của nó là $16.2$ tại thời điểm $90$.
 :::
 
-Một xung chỉ có một mẫu với cùng chiều cao có năng lượng $1$. Vậy theo @thm:ltis-matched-filter, trong tỉ số tốt nhất mã được lợi thừa số $13$, tức $10 \log_{10} 13 = 11.14$ [[decibel|đêxiben]].
+Một xung chỉ có một mẫu với cùng chiều cao có năng lượng $1$. Vậy theo @thm:ltis-matched-filter, tỉ số tốt nhất của mã lớn gấp $13$ lần, tức là được lợi $10 \log_{10} 13 = 11.14$ [[decibel|đêxiben]].
 
 ::: example ex:ltis-barker (Một mã Barker trong nhiễu)
 Bản ghi của @fig:ltis-barker có 200 mẫu nhiễu phân phối chuẩn với $\sigma = 1$, và mã với chiều cao $1$ bắt đầu tại thời điểm $90$. Tương quan có giá trị lớn nhất $16.23$ tại $k = 90$, và giá trị lớn thứ hai là $9.42$. Thuật toán trả về độ lớn $16.23/13 = 1.25$, còn độ lớn thật là $1$.

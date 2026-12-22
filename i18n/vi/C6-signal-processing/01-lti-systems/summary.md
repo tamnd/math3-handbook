@@ -23,7 +23,7 @@ reviewed_by: ""
 | $S$ | phép dời, $(Sx)[n] = x[n-1]$ | @sec:ltis-opening |
 | $\ell^p$, $\lVert x \rVert_p$ | các tín hiệu $x$ có tổng các $\lvert x[n] \rvert^p$ hữu hạn, và chuẩn | @sec:ltis-opening |
 | $e_\omega$ | âm $e_\omega[n] = e^{i\omega n}$ | @sec:ltis-opening |
-| $\delta$ | xung đơn vị, $\delta[0] = 1$ và $\delta[n] = 0$ với các $n$ khác | @sec:ltis-impulse |
+| $\delta$ | xung đơn vị, $\delta[0] = 1$ và $\delta[n] = 0$ tại mọi thời điểm khác | @sec:ltis-impulse |
 | $h$ | đáp ứng xung của một hệ | @sec:ltis-impulse |
 | $x * h$ | tích chập của dãy, $\sum_k x[k]\, h[n-k]$ | @sec:ltis-convolution |
 | $\hat x(\omega)$ | biến đổi $\sum_n x[n]\, e^{-in\omega}$ | @sec:ltis-frequency |

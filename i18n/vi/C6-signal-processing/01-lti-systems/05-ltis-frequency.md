@@ -45,7 +45,7 @@ Với $h[n] = 0.1 \cdot 0.9^n$, $n \ge 0$, chuỗi hình học có công bội $
 
 Tổng quát, cho bộ lọc của @alg:ltis-filter có $h \in \ell^1$. Lấy biến đổi của $h[n] = \sum_k b_k\, \delta[n-k] + \sum_j a_j\, h[n-j]$ ta được
 $$ \hat h(\omega) = \frac{\sum_{k=0}^M b_k\, e^{-ik\omega}}{1 - \sum_{j=1}^N a_j\, e^{-ij\omega}} , $$ {#eq:ltis-rational}
-tại mọi $\omega$ mà mẫu số khác $0$.
+tại những chỗ mẫu số khác $0$.
 :::
 
 ## Mọi hệ bị chặn trên $\ell^2$
@@ -61,13 +61,13 @@ Một bộ lọc ổn định nhân $\hat x$ với một hàm liên tục. Có t
 ::: proof
 (a) Nếu $\hat x \in L^2$ thì $m \hat x \in L^2$, nên $T_m x$ tồn tại theo @thm:ltwo-riesz-fischer. Ánh xạ này tuyến tính. Nó giao hoán với $S$, vì $m(\omega) e^{-i\omega} \hat x(\omega) = e^{-i\omega} m(\omega) \hat x(\omega)$. Theo @eq:ltis-inversion, $\lVert T_m x \rVert_2 = \lVert m \hat x \rVert_2 \le \lVert m \rVert_\infty \lVert x \rVert_2$.
 
-Chặn này không thể cải thiện. Cho $0 < \varepsilon < \lVert m \rVert_\infty$. Tập $E$ gồm các $\omega \in [-\pi, \pi]$ với $\lvert m(\omega) \rvert > \lVert m \rVert_\infty - \varepsilon$ có độ đo dương. Cho $x$ là tín hiệu có biến đổi bằng $1$ trên $E$ và bằng $0$ ở ngoài $E$. Khi đó $x \ne 0$ và $\lVert T_m x \rVert_2 \ge (\lVert m \rVert_\infty - \varepsilon) \lVert x \rVert_2$.
+Chặn này không thể cải thiện. Cho $0 < \varepsilon < \lVert m \rVert_\infty$. Tập $E$ gồm các $\omega \in [-\pi, \pi]$ với $\lvert m(\omega) \rvert > \lVert m \rVert_\infty - \varepsilon$ có độ đo dương. Cho $x$ là tín hiệu có biến đổi bằng $1$ trên $E$ và bằng $0$ ở ngoài tập đó. Khi đó $x \ne 0$ và $\lVert T_m x \rVert_2 \ge (\lVert m \rVert_\infty - \varepsilon) \lVert x \rVert_2$.
 
 (b) Đặt $h = T\delta \in \ell^2$ và $m = \hat h \in L^2$. Với $x$ hữu hạn ta có $Tx = \sum_k x[k]\, S^k h$. Vậy biến đổi của $Tx$ là $\sum_k x[k]\, e^{-ik\omega}\, m(\omega) = \hat x(\omega)\, m(\omega)$.
 
 *Hàm $m$ bị chặn.* Đặt $C = \lVert T \rVert$ và $g = C^2 - \lvert m \rvert^2$, một hàm khả tích. Với mỗi $x$ hữu hạn, $\lVert Tx \rVert_2^2 \le C^2 \lVert x \rVert_2^2$ nói rằng
 $$ \frac{1}{2\pi} \int_{-\pi}^{\pi} g(\omega)\, \lvert \hat x(\omega) \rvert^2\, d\omega \ge 0 . $$ {#eq:ltis-positive-mean}
-Cố định $\omega_0$ và lấy $x[k] = e^{ik\omega_0} / \sqrt{N+1}$ với $0 \le k \le N$ và $x[k] = 0$ với các $k$ khác. Khi đó $\lvert \hat x(\omega) \rvert^2 = \frac{1}{N+1} \big\lvert \sum_{k=0}^N e^{-ik(\omega - \omega_0)} \big\rvert^2$ là nhân Fejér $F_N(\omega_0 - \omega)$, theo phần 3 của @prop:fejr-fejer-formula. Vậy @eq:ltis-positive-mean nói rằng trung bình Fejér $\sigma_N g(\omega_0)$ ít nhất là $0$, với mọi $N$ và mọi $\omega_0$. Theo phần 2 của @thm:fejr-fejer, $\sigma_N g \to g$ trong $L^1$. Một dãy con hội tụ hầu khắp nơi (@thm:lsp-riesz-fischer), nên $g \ge 0$ hầu khắp nơi. Do đó $\lvert m \rvert \le C$ hầu khắp nơi, và $m \in L^\infty$.
+Cố định $\omega_0$ và lấy $x[k] = e^{ik\omega_0} / \sqrt{N+1}$ với $0 \le k \le N$ và $x[k] = 0$ trong trường hợp còn lại. Khi đó $\lvert \hat x(\omega) \rvert^2 = \frac{1}{N+1} \big\lvert \sum_{k=0}^N e^{-ik(\omega - \omega_0)} \big\rvert^2$ là nhân Fejér $F_N(\omega_0 - \omega)$, theo phần 3 của @prop:fejr-fejer-formula. Vậy @eq:ltis-positive-mean nói rằng trung bình Fejér $\sigma_N g(\omega_0)$ ít nhất là $0$, với mọi $N$ và mọi $\omega_0$. Theo phần 2 của @thm:fejr-fejer, $\sigma_N g \to g$ trong $L^1$. Một dãy con hội tụ hầu khắp nơi (@thm:lsp-riesz-fischer), nên $g \ge 0$ hầu khắp nơi. Do đó $\lvert m \rvert \le C$ hầu khắp nơi, và $m \in L^\infty$.
 
 *Hai hệ trùng nhau.* $T$ và $T_m$ bị chặn trên $\ell^2$, và chúng bằng nhau trên các tín hiệu hữu hạn, mà các tín hiệu này trù mật trong $\ell^2$. Vậy $T = T_m$. Nếu cũng có $T = T_{m'}$ thì $m' = m' \hat\delta$ là biến đổi của $T\delta$, nên $m' = m$.
 :::

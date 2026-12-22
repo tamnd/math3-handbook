@@ -14,7 +14,7 @@ Một tụ điện có điện dung $C$ và điện áp $v$ giữ điện tích 
 $$ RC\, v'(t) + v(t) = u(t) . $$ {#eq:ltis-rc}
 Tích $RC$ là một khoảng thời gian.
 
-Trong thời gian liên tục, một tín hiệu là một hàm $f(t)$, và tích chập là tích phân $\int h(s)\, u(t - s)\, ds$ của @def:fub-convolution, ở đây với $h$ khả tích và $u$ bị chặn.
+Với thời gian liên tục, một tín hiệu là một hàm $f(t)$, và tích chập là tích phân $\int h(s)\, u(t - s)\, ds$ của @def:fub-convolution, ở đây với $h$ khả tích và $u$ bị chặn.
 
 ::: figure fig:ltis-rc {fig=c6-ltis-rc width=1}
 (a) Mạch gồm một điện trở và một tụ điện. (b) Đáp ứng của nó khi đầu vào nhảy từ $0$ lên $1$ tại thời điểm $0$, với $RC = 1$ ms, và các giá trị của hệ thức truy hồi @eq:ltis-rc-recursion ở tốc độ $8000$ mẫu mỗi giây. Các chấm nằm trên đường cong.
