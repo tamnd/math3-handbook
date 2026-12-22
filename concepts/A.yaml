@@ -7581,7 +7581,7 @@
 - id: acyclic-complex
   term:
     en: acyclic complex
-    vi: phức khớp hoàn toàn
+    vi: phức acyclic
   forms:
     en: [acyclic complexes]
   home: A10/01-chain-complexes/02-chcx-complexes
@@ -7651,7 +7651,7 @@
 - id: tensor-product-of-complexes
   term:
     en: tensor product of complexes
-    vi: tích tenxơ của các phức
+    vi: tích tensor của các phức
   forms:
     en: [tensor products of complexes]
   home: A10/01-chain-complexes/07-chcx-hom-tensor
