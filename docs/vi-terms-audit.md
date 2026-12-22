@@ -1159,6 +1159,18 @@ P4 Chapter 12 (martingales in continuous time) chose these words. The registry g
 | transience (of Brownian motion); annulus | tính tạm thời; hình vành khăn |
 | exit point; regular boundary point | điểm thoát; điểm biên chính quy |
 
+P4 Chapter 13 (Donsker's invariance principle) chose these words. The registry gives nguyên lý bất biến Donsker, phép nhúng Skorokhod and luật logarit lặp. The mapping theorem of weak convergence is định lý ánh xạ liên tục; the mapping theorem of Chapter 5, on Poisson processes, is định lý ánh xạ. A logarithmic scale is thang lôgarit, as in the other volumes.
+
+| English | Vietnamese |
+|---|---|
+| rescaled walk; polygon; edge (of its graph) | bước ngẫu nhiên co giãn; đường gấp khúc; đoạn |
+| functional; uniformly small modulus | phiếm hàm; môđun nhỏ đều |
+| rise (of a walk); look (at the data) | đoạn đi lên; lần nhìn |
+| empirical process; confidence band | quá trình thực nghiệm; dải tin cậy |
+| jointly normal; invariant under rotations; sector | có phân phối chuẩn đồng thời; bất biến dưới các phép quay; hình quạt |
+| absolutely continuous path; trapezoid rule | quỹ đạo liên tục tuyệt đối; quy tắc hình thang |
+| behind (in a game); reading task | bị dẫn; bài tập đọc tài liệu |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
