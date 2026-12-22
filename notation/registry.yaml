@@ -4250,6 +4250,8 @@ symbols:
         meaning: the space of the convergent real sequences, with the sup norm
       - scope: A9/02-sl2-representations
         meaning: the operator ef + fe + h^2/2 on a module of sl_2, which commutes with e, h and f
+      - scope: A9/05-semisimple-weyl
+        meaning: the Casimir element of the form in use; for sl_2 with the form tr(xy) it is ef + h^2/2 + fe
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -8369,3 +8371,20 @@ symbols:
     meaning: a linear code of length n, dimension k and minimum distance d over the field with q elements
     concept: linear-code
     volume: D5
+  # A9 Lie Algebras, Chapter 5
+  - latex: 'x_s'
+    meaning: the semisimple part of an element x of a semisimple Lie algebra
+    concept: abstract-jordan-decomposition
+    volume: A9
+  - latex: 'x_n'
+    meaning: the nilpotent part of an element x of a semisimple Lie algebra
+    concept: abstract-jordan-decomposition
+    volume: A9
+  - latex: 'c_\beta'
+    meaning: the Casimir element of a nondegenerate symmetric invariant form beta on a Lie algebra, the sum of x_i y_i over dual bases
+    concept: casimir-element
+    volume: A9
+  - latex: 'c_V'
+    meaning: the Casimir element of the trace form of a faithful module V
+    concept: casimir-element
+    volume: A9
