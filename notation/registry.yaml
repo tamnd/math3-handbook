@@ -5150,6 +5150,8 @@ symbols:
     concept: givens-rotation
     volume: C3
     local:
+      - scope: A10/07-lie-hochschild
+        meaning: 'the Casimir element of sl_2, ef + fe + h^2/2'
       - scope: N7/01-banach-spaces
         meaning: the space of the convergent real sequences, with the sup norm
       - scope: P4/03-harmonic-drift
@@ -11776,4 +11778,23 @@ symbols:
   # A10 Homological Algebra, Chapter 5
   - latex: '\beta_{ij}'
     meaning: 'the graded Betti number of a graded module M, the number of generators of degree j in term i of the minimal graded free resolution'
+    volume: A10
+  # A10 Homological Algebra, Chapter 7
+  - latex: '\mathfrak{b}'
+    meaning: 'the Lie algebra with the basis x, y and the bracket [x, y] = y'
+    volume: A10
+  - latex: '\mathfrak{h}'
+    meaning: 'the Heisenberg Lie algebra with the basis x, y, z, where [x, y] = z is central'
+    volume: A10
+  - latex: '\mathfrak{sl}_2'
+    meaning: 'the Lie algebra of the 2 x 2 matrices of trace 0'
+    volume: A10
+  - latex: 'A^e'
+    meaning: 'the enveloping algebra of an associative algebra A, the tensor product of A and its opposite algebra'
+    volume: A10
+  - latex: 'A[t]/(t^2)'
+    meaning: 'the module of a first order deformation of an algebra A, with t^2 = 0'
+    volume: A10
+  - latex: 'm_1'
+    meaning: 'the coefficient of t in a deformation of the product of an algebra'
     volume: A10
