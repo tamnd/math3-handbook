@@ -108,7 +108,7 @@ Over a root $a$ of $x^4 = 1$, $x^4 - 1$ has a simple zero, so $F_x \ne 0$ at $(a
 1. $C$ is not all of $\mathbb{P}^2$, so there is a point $O \notin C$; move it to $(0 : 1 : 0)$. The map $\pi$ has finitely many branch points, so a linear change of $(x, z)$, which fixes $O$, moves a value that is not a branch point to $(1 : 0)$.
 2. $F_y$ and $z^{d-1}$ are homogeneous of the same degree $d - 1$, so their quotient is a well defined meromorphic function on $C$. A point of $C$ with $z = 0$ is not $O$, so it has $x \ne 0$ and lies over $(1 : 0)$; it is $(1 : t : 0)$ with $t$ a simple root of $F(1, t, 0)$, so $F_y(1, t, 0) \ne 0$. Since $\pi$ is not ramified there, $z / x$ is a chart with a simple zero, and $G$ has a pole of order $d - 1$.
 3. Where $z \ne 0$, put $z = 1$; then $G = f_y$, and @eq:brc-polar gives the order $e_p - 1$.
-4. $G \colon C \to \mathbb{P}^1$ is nonconstant, since it has poles. By @thm:brc-degree, the multiplicities over $0$ and over $\infty$ both add to $\deg G$, and they are the orders of the zeros and of the poles.
+4. For $d = 1$, $G$ is a nonzero constant with no zeros or poles. For $d \ge 2$, $G \colon C \to \mathbb{P}^1$ is nonconstant, since it has poles. By @thm:brc-degree, the multiplicities over $0$ and over $\infty$ both add to $\deg G$, and they are the orders of the zeros and of the poles.
 :::
 
 ::: solution exr:brc-genus-two

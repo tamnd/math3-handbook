@@ -2,7 +2,7 @@
 title: The Riemann surface of an algebraic function
 ---
 
-An equation $F(x, y) = 0$ makes $y$ a many-valued function of $x$. N5 continued function elements along paths and pictured the result as a surface over the plane (@sec:gz-monodromy). This section builds that surface for an algebraic function, and closes it up to a compact Riemann surface on which $x$ and $y$ are meromorphic.
+An equation $F(x, y) = 0$ makes $y$ a many-valued function of $x$. N5 continued function elements along paths and pictured the result as a surface over the plane (@sec:gz-monodromy). This section builds that surface for an algebraic function, and closes it up to a compact Riemann surface on which $x$ and $y$ are meromorphic. It then shows that a smooth plane curve is connected, and finds its genus.
 
 ## The covering over the good points
 
@@ -27,11 +27,11 @@ Let $F$ be as in @eq:brc-algebraic, irreducible. There is a compact Riemann surf
 :::
 
 ::: proof
-*Connectedness.* Let $X_1$ be a component of $X_0$. It is open and closed, so $x$ restricts to a covering $X_1 \to \mathbb{C} \setminus S$, with some number $k$ of sheets (@lem:covr-sheets-constant). Let $c_1, \dots, c_k$ be the elementary symmetric functions of the $k$ values of $y$ over $x$ in $X_1$. They are holomorphic on $\mathbb{C} \setminus S$, since locally they are polynomials in $k$ of the functions $y_j$. A root of $F(x, y)$ with $|y| \ge 1$ satisfies $|y| \le \sum_i |a_i(x) / a_0(x)|$, from dividing @eq:brc-algebraic by $a_0 y^{n-1}$. So each root grows at most like a power of $|x - s|^{-1}$ near $s \in S$, and like a power of $|x|$ near $\infty$, and so do the $c_j$. By @thm:laur-riemann-removable, applied to $(x - s)^N c_j$, the $c_j$ are meromorphic on $\mathbb{P}^1$, so they are rational (@thm:laur-rational). The polynomial $P = y^k - c_1 y^{k-1} + \dots \pm c_k$ in $\mathbb{C}(x)[y]$ has $k$ distinct roots for each $x \notin S$, all of them roots of $F$. So the remainder of $F$ on division by $P$ vanishes, and $P$ divides $F$ in $\mathbb{C}(x)[y]$. Since $F$ is irreducible there, $k = n$ and $X_1 = X_0$.
+*Connectedness.* Let $X_1$ be a component of $X_0$. It is open and closed, so $x$ restricts to a covering $X_1 \to \mathbb{C} \setminus S$, with some number $k$ of sheets (@lem:covr-sheets-constant). Let $c_1, \dots, c_k$ be the elementary symmetric functions of the $k$ values of $y$ over $x$ in $X_1$. They are holomorphic on $\mathbb{C} \setminus S$, since locally they are polynomials in $k$ of the functions $y_j$. A root of $F(x, y)$ with $|y| \ge 1$ satisfies $|y| \le \sum_{i \ge 1} |a_i(x) / a_0(x)|$, from dividing @eq:brc-algebraic by $a_0 y^{n-1}$. So each root grows at most like a power of $|x - s|^{-1}$ near $s \in S$, and like a power of $|x|$ near $\infty$, and so do the $c_j$. By @thm:laur-riemann-removable, applied to $(x - s)^N c_j$, the $c_j$ are meromorphic on $\mathbb{P}^1$, so they are rational (@thm:laur-rational). The polynomial $P = y^k - c_1 y^{k-1} + \dots \pm c_k$ in $\mathbb{C}(x)[y]$ has $k$ distinct roots for each $x \notin S$, all of them roots of $F$. So the remainder of $F$ on division by $P$ vanishes, and $P$ divides $F$ in $\mathbb{C}(x)[y]$. Since $F$ is irreducible there, $k = n$ and $X_1 = X_0$.
 
-*Charts at the new points.* Let $s \in S \cup \{ \infty \}$, let $w = x - s$, or $w = 1/x$ if $s = \infty$, and let $D^\ast$ be a punctured disc $0 < |w| < \delta$ with no point of $S$. The preimage of $D^\ast$ in $X_0$ is a covering with $n$ sheets, so it has finitely many components, with $k_1, \dots, k_r$ sheets and $k_1 + \dots + k_r = n$. By that fact, each component has a holomorphic coordinate $t$ with $w = t^{k_i}$ and $0 < |t| < \delta^{1/k_i}$. Add one point to each component, at $t = 0$, with the chart $t$. Do this for each $s$. The result $X$ is a Hausdorff space with a holomorphic atlas, since the new charts agree with the old ones away from $t = 0$.
+*Charts at the new points.* Let $s \in S \cup \{ \infty \}$, let $w = x - s$, or $w = 1/x$ if $s = \infty$, and let $D^\ast$ be a punctured disc $0 < |w| < \delta$ with no point of $S$. The preimage of $D^\ast$ in $X_0$ is a covering with $n$ sheets, so it has finitely many components, with $k_1, \dots, k_r$ sheets and $k_1 + \dots + k_r = n$. By that fact, each component has a holomorphic coordinate $t$ with $w = t^{k_i}$ and $0 < |t| < \delta^{1/k_i}$. Add one point to each component, at $t = 0$, with the chart $t$. Do this for each $s$. The result $X$ has a holomorphic atlas, since the new charts agree with the old ones away from $t = 0$. It is Hausdorff: the continuous map $x$ separates points with different values of $x$, and two new points over one $s$ lie in disjoint components.
 
-*Compactness.* Remove from $\mathbb{P}^1$ open discs round the points of $S \cup \{ \infty \}$, and call the rest $K$. Then $K$ is compact and is covered by finitely many evenly covered discs, so $x^{-1}(K)$ is compact. The rest of $X$ lies in finitely many closed discs $|t| \le r$. So $X$ is compact, and it is connected because $X_0$ is dense in it.
+*Compactness.* Remove from $\mathbb{P}^1$ open discs round the points of $S \cup \{ \infty \}$, and call the rest $K$. Then $K$ is covered by finitely many closed discs, each inside an evenly covered disc, so $x^{-1}(K)$ is a finite union of closed discs and is compact. The rest of $X$ lies in finitely many closed discs $|t| \le r$. So $X$ is compact, and it is connected because $X_0$ is dense in it.
 
 *The functions.* In the chart $t$ at a new point, $x = s + t^{k_i}$, or $x = t^{-k_i}$ if $s = \infty$, so $x$ is meromorphic with $e = k_i$. The bound on the roots gives $|y| \le C |t|^{-M}$ near $t = 0$ for some $C$ and $M$, so $t^M y$ is bounded and $y$ has at most a pole at $t = 0$ (@thm:laur-riemann-removable). The meromorphic function $F(x, y)$ vanishes on the dense set $X_0$, so it is $0$. Over $\mathbb{C} \setminus S$ the fibres of $x$ have $n$ points with $e = 1$, so $\deg x = n$.
 :::
@@ -55,6 +55,26 @@ For $F = y^3 - x^2$ the coefficient $a_0$ is $1$, and $F = F_y = 0$ only at $(0,
 ::: figure fig:brc-puiseux {fig=g6-brc-puiseux width=0.7}
 The three branches of $y = x^{2/3}$ over the circle $|x| = 1$: the imaginary parts of the three values, drawn against the angle $\theta$ of $x$ from $0$ to $2 \pi$. Each branch ends where the next one starts, so one turn of $x$ permutes them cyclically.
 :::
+
+## Plane curves
+
+::: proposition prop:brc-plane-curve-genus (Genus of a plane curve)
+A smooth plane curve $C \subset \mathbb{P}^2$ of degree $d \ge 1$ is connected, and it has genus $(d - 1)(d - 2)/2$.
+:::
+
+::: proof
+Let $F$ be the homogeneous polynomial of $C$. A linear change of coordinates is an automorphism of $\mathbb{P}^2$, and it maps $C$ biholomorphically onto a smooth plane curve of the same degree. So we may take a point $O \notin C$ to be $(0 : 1 : 0)$, and then the coefficient $F(0, 1, 0)$ of $y^d$ is not $0$. The map $\pi(x : y : z) = (x : z)$ is defined on $C$, since $O \notin C$, and it is holomorphic as in Section 2.1.
+
+*Connectedness.* By an exercise of Chapter 1, $F$ is irreducible. Since $F(0, 1, 0) \ne 0$, $z$ does not divide $F$, so $f(x, y) = F(x, y, 1)$ is irreducible, of degree $d$ in $y$ with a constant leading coefficient. By the connectedness step of the proof of @thm:brc-algebraic-function, the points of $C$ over $\mathbb{C} \setminus S$ form a connected set $X_0$. The rest of $C$ is finitely many finite fibres of $\pi$, and $C$ has no isolated points. So $X_0$ is dense, and $C$ is connected.
+
+*Local form.* In the chart $z = 1$, let $p = (x_0, y_0)$ lie on $C$. Where $f_y(p) \ne 0$, $x$ is a chart and $e_p = 1$. Where $f_y(p) = 0$, smoothness gives $f_x(p) \ne 0$, so $y$ is a chart, and $x = x_0 + \varphi(y)$ with $e_p = \operatorname{ord}_{y_0} \varphi$. Differentiating $f(x_0 + \varphi(y), y) = 0$ gives
+$$ f_y = -f_x \, \varphi'(y) \quad \text{on } C \text{ near } p . $$ {#eq:brc-polar}
+So in both cases $f_y$, as a function on $C$, has a zero of order $e_p - 1$ at $p$. In particular $p$ is not a ramification point exactly when $y_0$ is a simple root of $f(x_0, t)$. The chart $x = 1$ gives the same with $z$ in place of $x$.
+
+*Counting.* Since $\pi$ has finitely many branch points, we may change the coordinates $x, z$ so that $(1 : 0)$ is not a branch point. Then $F(1, t, 0)$, a polynomial of degree $d$ in $t$, has $d$ simple roots, so the fibre over $(1 : 0)$ has $d$ points and $\deg \pi = d$. At each of them $F_y \ne 0$, and $z$ is a chart with a simple zero. The function $G = F_y(x, y, z) / z^{d - 1}$ is meromorphic on $C$. It equals $f_y$ where $z \ne 0$, and it has a pole of order $d - 1$ at each of the $d$ points over $(1 : 0)$. So $G$ has $d(d - 1)$ poles. For $d \ge 2$ it is nonconstant, so it has as many zeros by Section 2.2; for $d = 1$ it is a nonzero constant, with no zeros or poles. Since all ramification points lie where $z \ne 0$, they give $\sum_p (e_p - 1) = d(d - 1)$. Now @eq:brc-riemann-hurwitz gives $2g - 2 = -2d + d(d - 1)$. @exr:brc-plane-curve asks for the details.
+:::
+
+For the Fermat curve $C_d$, Section 2.1 found $n = d$ and $d$ ramification points with $e = d$, so $2g - 2 = d(-2) + d(d - 1)$, as the proposition says. The cubic has genus $1$ and the quartic genus $3$, and so has the Klein quartic $x^3 y + y^3 z + z^3 x = 0$ of Section 1.7. Since no plane degree gives genus $2$, the surface of $y^2 = x^5 - 1$ is not a smooth plane curve.
 
 ::: check chk:brc-algebraic-functions
 1. Find $S$ for $F = y^2 - x(x - 1)$, and the points of the surface over $\infty$.
