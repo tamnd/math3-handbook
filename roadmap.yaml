@@ -1351,9 +1351,9 @@ volumes:
     shelf: G
     level: graduate
     budget: 450
-    prerequisites: [G3, G4]
+    prerequisites: [G3, G4, G5]
     msc: ["53C"]
-    status: planned
+    status: writing
   - code: G9
     title: Differential Topology
     slug: differential-topology

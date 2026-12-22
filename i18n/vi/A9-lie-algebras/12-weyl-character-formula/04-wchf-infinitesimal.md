@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng vô cùng bé"
 source: content/A9-lie-algebras/12-weyl-character-formula/04-wchf-infinitesimal.md
-source_hash: "a031a432"
+source_hash: "e7ec6003"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $Z(\mathfrak{g})$ là tâm của vành $U(\mathfrak{g})$, tập các $z$ sao
 
 Vì $\mathfrak{g}$ sinh ra $U(\mathfrak{g})$, một phần tử giao hoán với mọi $x \in \mathfrak{g}$ thuộc $Z(\mathfrak{g})$. Chứng minh của @prop:ssla-casimir-commutes đúng trong $U(\mathfrak{g})$ với các tích $x_iy_i$ của $U(\mathfrak{g})$. Vậy phần tử Casimir của một dạng đối xứng bất biến không suy biến là một phần tử của $Z(\mathfrak{g})$.
 
-::: proposition prop:wchf-center-scalar (Tâm trên một môđun trọng cao nhất)
+::: proposition prop:wchf-center-scalar (Tâm trên một môđun trọng cao nhất) {lean="none: needs the center of the enveloping algebra acting on highest weight modules; Mathlib does not have it"}
 Cho $\lambda \in H^*$. Có đúng một đồng cấu đại số $\chi_\lambda : Z(\mathfrak{g}) \to \mathbb{C}$ sao cho mỗi $z \in Z(\mathfrak{g})$ tác động lên mọi môđun trọng cao nhất có trọng cao nhất $\lambda$ như số $\chi_\lambda(z)$.
 :::
 
@@ -22,7 +22,7 @@ Cho $\lambda \in H^*$. Có đúng một đồng cấu đại số $\chi_\lambda 
 Cho $z \in Z(\mathfrak{g})$, và cho $v_\lambda$ là phần tử sinh của $M(\lambda)$. Với $h \in H$ ta có $hzv_\lambda = zhv_\lambda = \lambda(h)zv_\lambda$. Vậy $zv_\lambda \in M(\lambda)_\lambda = \mathbb{C}v_\lambda$ (@thm:hwm-structure), và $zv_\lambda = \chi_\lambda(z)v_\lambda$ với một số $\chi_\lambda(z)$. Với $u \in U(\mathfrak{g})$, $zuv_\lambda = uzv_\lambda = \chi_\lambda(z)uv_\lambda$. Vậy $z$ tác động lên $M(\lambda)$ như $\chi_\lambda(z)$. Một môđun trọng cao nhất có trọng cao nhất $\lambda$ đẳng cấu với một thương của $M(\lambda)$ (@prop:hwm-verma-universal), nên $z$ tác động lên nó như cùng một số. Tích $zz'$ tác động như $\chi_\lambda(z)\chi_\lambda(z')$, và các tổng và các bội cũng như vậy. Vậy $\chi_\lambda$ là một đồng cấu. Nó là duy nhất, vì $M(\lambda) \neq 0$.
 :::
 
-::: definition def:wchf-infinitesimal (Đặc trưng vô cùng bé)
+::: definition def:wchf-infinitesimal (Đặc trưng vô cùng bé) {lean="none: needs highest weight modules and the center of the enveloping algebra, which Mathlib does not have"}
 Đồng cấu $\chi_\lambda : Z(\mathfrak{g}) \to \mathbb{C}$ của @prop:wchf-center-scalar là **đặc trưng vô cùng bé** của $M(\lambda)$, của $L(\lambda)$, và của mọi môđun trọng cao nhất khác có trọng cao nhất $\lambda$.
 :::
 
@@ -44,7 +44,7 @@ Phần tử $c$ là phần tử Casimir của dạng $\operatorname{tr}(xy)$ c�
 
 ## Định lý Harish-Chandra
 
-::: theorem thm:wchf-harish-chandra (Định lý Harish-Chandra, không chứng minh)
+::: theorem thm:wchf-harish-chandra (Định lý Harish-Chandra, không chứng minh) {lean="none: Mathlib has no theorem of Harish Chandra, and the book gives no proof"}
 Cho $\mathfrak{g}$ là một đại số Lie nửa đơn hữu hạn chiều trên $\mathbb{C}$, và cho $\lambda, \mu \in H^*$. Khi đó $\chi_\lambda = \chi_\mu$ khi và chỉ khi
 $$ \mu + \rho = w(\lambda + \rho) \quad \text{với một } w \in W . $$
 :::

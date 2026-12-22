@@ -47,7 +47,7 @@ In both cases $\alpha \neq -\beta$. Suppose that $(\alpha, \beta) > 0$. By @cor:
 
 Vectors in one open half-space that form no acute angle are independent. This is a fact of Euclidean geometry, and it needs no axiom of root systems.
 
-::: lemma lem:rsys-independent (Obtuse vectors in a half-space)
+::: lemma lem:rsys-independent (Obtuse vectors in a half-space) {lean="none: a lemma on obtuse vectors in a Euclidean space; Mathlib does not state it"}
 Let $\gamma \in E$, and let $S \subseteq E$ be a finite set with $(\alpha, \gamma) > 0$ for all $\alpha \in S$ and $(\alpha, \beta) \leq 0$ for all $\alpha \neq \beta$ in $S$. Then $S$ is linearly independent.
 :::
 

@@ -14,7 +14,7 @@ For integers $p, q, r \geq 1$ let $T_{p,q,r}$ be the tree with three arms of sin
 
 ## The theorem
 
-::: theorem thm:dynk-diagrams (The connected Dynkin diagrams)
+::: theorem thm:dynk-diagrams (The connected Dynkin diagrams) {lean="none: the classification of Dynkin diagrams; Mathlib does not have it in v4.36.0"}
 The Dynkin diagram of every base of an irreducible root system is one of the diagrams
 $$ A_n \ (n \geq 1), \quad B_n \ (n \geq 2), \quad C_n \ (n \geq 3), \quad D_n \ (n \geq 4), \quad E_6, \quad E_7, \quad E_8, \quad F_4, \quad G_2 $$
 of @fig:dynk-opening, and no two of these diagrams are the same.

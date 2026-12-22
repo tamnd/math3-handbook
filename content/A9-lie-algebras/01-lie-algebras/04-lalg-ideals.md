@@ -38,7 +38,7 @@ Both are ideals, since $[x, z] = 0 \in Z(L)$ and every bracket lies in $[L, L]$.
 
 In the algebra with $[x, y] = y$, the derived algebra is $ky$. In $\mathfrak{sl}_2$ the brackets $2e$, $-2f$ and $h$ show that the derived algebra is $\mathfrak{sl}_2$ outside characteristic $2$.
 
-::: proposition prop:lalg-derived-gl (The derived algebra and the center of $\mathfrak{gl}_n$)
+::: proposition prop:lalg-derived-gl (The derived algebra and the center of $\mathfrak{gl}_n$) {lean="none: a computation with matrix units; Mathlib does not state the derived algebra or the center of gl n"}
 For $n \ge 1$ and every field $k$, $[\mathfrak{gl}_n, \mathfrak{gl}_n] = \mathfrak{sl}_n$, and $Z(\mathfrak{gl}_n)$ is the line $kI$ of scalar matrices.
 :::
 
@@ -58,7 +58,7 @@ A Lie algebra $L$ is a **simple Lie algebra** if it is not abelian and its only 
 
 A simple algebra has $Z(L) = 0$ and $[L, L] = L$, since both are ideals and the other choice would make $L$ abelian. The condition "not abelian" leaves out the algebra of dimension $1$.
 
-::: theorem thm:lalg-sl2-simple ($\mathfrak{sl}_2$ is simple)
+::: theorem thm:lalg-sl2-simple ($\mathfrak{sl}_2$ is simple) {lean="none: Mathlib does not prove that sl2 over a field is simple; the proof is a computation in the standard basis"}
 If the characteristic of $k$ is not $2$, then $\mathfrak{sl}_2$ is a simple Lie algebra. In characteristic $2$, the line $kh$ is an ideal of $\mathfrak{sl}_2$.
 :::
 

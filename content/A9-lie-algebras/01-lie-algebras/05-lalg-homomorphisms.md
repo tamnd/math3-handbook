@@ -47,7 +47,7 @@ For $a \ne b$ put $M_{ab} = E_{ba} - E_{ab} = -M_{ba}$. For distinct $a$, $b$, $
 $$ [M_{ab}, M_{bc}] = M_{ca} \quad (a, b, c \text{ distinct}), \qquad [M_{ab}, M_{cd}] = 0 \quad (\{a, b\} \cap \{c, d\} = \emptyset) . $$ {#eq:lalg-so-rule}
 The $M_{ab}$ with $a < b$ form a basis of $\mathfrak{so}_n$ outside characteristic $2$.
 
-::: proposition prop:lalg-so4 ($\mathfrak{so}_3$ and $\mathfrak{so}_4$ over the complex numbers)
+::: proposition prop:lalg-so4 ($\mathfrak{so}_3$ and $\mathfrak{so}_4$ over the complex numbers) {lean="none: isomorphisms of matrix Lie algebras over ℂ that Mathlib does not have; the proof is a long computation"}
 Over $\mathbb{C}$, $\mathfrak{so}_3 \cong \mathfrak{sl}_2$ and $\mathfrak{so}_4 \cong \mathfrak{sl}_2 \times \mathfrak{sl}_2$.
 :::
 
