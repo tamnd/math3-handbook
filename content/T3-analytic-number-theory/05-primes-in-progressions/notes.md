@@ -10,7 +10,7 @@ Chebyshev noticed the bias in the race modulo 4 in 1853. J. E. Littlewood proved
 
 ## Where it goes
 
-Chapter 6 uses @thm:anpr-lower-bound to keep a real zero away from the point 1. Chapter 7 writes $\psi(x; q, a)$ with the zeros of the functions $L(s, \chi)$. Chapter 8 lets $q$ grow with $x$, and there the real characters are the hard case again. The volume A5 proves the theorem of Chebotarev.
+Chapter 6 uses @thm:anpr-lower-bound to keep a real zero away from the point 1. Chapter 7 writes $\psi(x; q, a)$ with the zeros of the functions $L(s, \chi)$. Chapter 8 lets $q$ grow with $x$, and there the real characters are the hard case again. The volume A5 states the theorem of Chebotarev without proof.
 
 ## Other books
 

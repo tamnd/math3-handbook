@@ -53,7 +53,7 @@ For a product of polynomials the corollary is false: $(X^2 + 1)(X^2 - 2)(X^2 + 2
 
 ## A larger theorem
 
-Take any polynomial $f$ with integer coefficients, and ask for how many primes it splits into linear factors modulo $p$. For $X^2 - n$ the answer depends on the class of $p$ modulo $4n$, but for $X^3 - 2$ no modulus decides it. The theorem of Chebotarev answers the question for every $f$, and Dirichlet's theorem is the case of the polynomial $X^q - 1$. The volume A5 proves it.
+Take any polynomial $f$ with integer coefficients, and ask for how many primes it splits into linear factors modulo $p$. For $X^2 - n$ the answer depends on the class of $p$ modulo $4n$, but for $X^3 - 2$ no modulus decides it. The theorem of Chebotarev answers the question for every $f$, and for $X^q - 1$ the primes are those with $p \equiv 1 \pmod q$. The volume A5 states it without proof.
 
 ::: check chk:anpr-uses
 1. Find the least prime $p$ with $\big( \frac{-1}{p} \big) = 1$, $\big( \frac 2p \big) = -1$ and $\big( \frac 3p \big) = -1$.

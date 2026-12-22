@@ -28,7 +28,7 @@ The class 1 modulo $q$ needs another idea. Take the polynomial $f(n) = n^4 + n^3
 
 ## Where it stops
 
-Now take the class 2 modulo 5. A number $N \equiv 2 \pmod 5$ can be a product of primes from other classes, for example $57 = 3 \cdot 19$ or $77 = 7 \cdot 11$. So the class of $N$ does not tell us that a prime of the class 2 divides $N$.
+Now take the class 2 modulo 5. A number $N \equiv 2 \pmod 5$ can be a product of primes from other classes, for example $57 = 3 \cdot 19$ or $87 = 3 \cdot 29$. So the class of $N$ does not tell us that a prime of the class 2 divides $N$.
 
 ::: pitfall pit:anpr-euclid
 It is false in general that each number of the class $a$ has a prime factor of the class $a$. For the class 3 modulo 4 it is true, because the only other odd class is closed under multiplication.

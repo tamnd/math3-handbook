@@ -12,7 +12,7 @@ The classes 1, 3, 5 and 7 have 15, 20, 22 and 20 primes below 400. Up to $10^6$ 
 
 Dirichlet proved in 1837 that no such list ends. His proof moves the question to one point: each character $\chi \ne \chi_0$ of Chapter 4 has a function $L(s, \chi)$, and one must show that $L(1, \chi) \ne 0$. For real characters this needs a new idea, and we prove an explicit lower bound for $L(1, \chi)$.
 
-Then we count. The classes prime to $q$ have the same share of the primes in the limit. But the small differences between them are not random: classes that contain no squares are ahead most of the time.
+Then we count. The classes prime to $q$ have the same share of the primes in the limit. But the small differences between them are not random: in our tables classes that contain no squares are ahead most of the time.
 
 ## Goals
 

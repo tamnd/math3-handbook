@@ -39,9 +39,9 @@ $$ \Pi(x; q, a) - \pi(x; q, a) = \frac{N_q(a)}{\varphi(q)} \cdot \frac{\sqrt x}{
 The left side is the sum of $\frac1k$ over the powers $p^k \le x$ with $k \ge 2$ and $p^k \equiv a$. For $k = 2$ these are the primes $p \le \sqrt x$ with $p^2 \equiv a$, that is, the primes in the $N_q(a)$ classes $b$ with $b^2 \equiv a$. Each such $b$ is prime to $q$. By @thm:anpr-prime-number they contribute $\frac12 \sum_{b^2 \equiv a} \pi(\sqrt x; q, b) = \frac{N_q(a)}{2 \varphi(q)} \cdot \frac{\sqrt x}{\log \sqrt x} \, (1 + o_q(1))$, and $\log \sqrt x = \frac12 \log x$. For a fixed $k \ge 3$ there are at most $x^{1/k} \le x^{1/3}$ powers, and only the $k \le \frac{\log x}{\log 2}$ occur. So these terms add at most $\frac{x^{1/3} \log x}{\log 2}$, which is $o\big( \frac{\sqrt x}{\log x} \big)$.
 :::
 
-Modulo 4 we have $N_4(1) = 2$ and $N_4(3) = 0$. So the squares of primes put $\frac{\sqrt x}{\log x}$ more into the class 1, and nothing into the class 3. In general the sum of $N_q(a)$ over the classes is $\varphi(q)$, so the mean is 1. A class of squares has $N_q(a) \ge 2$ for $q \ge 3$, and the other classes have 0.
+Modulo 4 we have $N_4(1) = 2$ and $N_4(3) = 0$. So the squares of primes put $\frac{\sqrt x}{\log x}$ more into the class 1, and nothing into the class 3. In general the sum of $N_q(a)$ over the classes prime to $q$ is $\varphi(q)$, so the mean is 1. A class of squares has $N_q(a) \ge 2$ for $q \ge 3$, and the other classes have 0.
 
-Why is this a reason for the bias? Chapter 7 will write $\Pi(x; q, a)$ with the zeros of the functions $L(s, \chi)$. There the classes 1 and 3 play equal parts, apart from terms that change their signs. So one expects that $\Pi(x; 4, 1)$ and $\Pi(x; 4, 3)$ lead in turns. Then $\pi(x; 4, 1)$ is behind by about $\frac{\sqrt x}{\log x}$. The table compares.
+Why is this a reason for the bias? Chapter 7 will write $\psi(x; q, a)$ with the zeros of the functions $L(s, \chi)$, and $\Pi(x; q, a)$ follows by partial summation. There the classes 1 and 3 play equal parts, apart from terms that change their signs. So one expects that $\Pi(x; 4, 1)$ and $\Pi(x; 4, 3)$ lead in turns. Then $\pi(x; 4, 1)$ is behind by about $\frac{\sqrt x}{\log x}$. The table compares.
 
 | $x$ | $\pi(x; 4, 3) - \pi(x; 4, 1)$ | $\frac{\sqrt x}{\log x}$ | $\Pi(x; 4, 3) - \Pi(x; 4, 1)$ |
 | --- | --- | --- | --- |

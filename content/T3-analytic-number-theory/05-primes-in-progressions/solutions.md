@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:anpr-complex
 1. The residue of $L(s, \chi_0)$ at 1 is $\frac45$. The limit is $\frac45 \cdot (0.8648^2 + 0.2042^2) \cdot 0.4304 = 0.2719$. The last row gives $0.001 \cdot 272.44 = 0.2724$.
-2. For example $q = 3, 4, 8$: every unit has the square 1. (The complete list is 3, 4, 6, 8, 12, 24.) At most one of the characters $\chi \ne \chi_0$ has a zero at 1. For $q = 3$ and $q = 4$ there is only one such character, and the proposition says nothing.
+2. For example $q = 3, 4, 8$: every unit has the square 1. (The complete list is 3, 4, 6, 8, 12, 24.) At most one of the characters $\chi \ne \chi_0$ has a zero at 1. For $q = 3$ and $q = 4$ there is only one such character, and the proposition only says that a zero is simple.
 3. Under this hypothesis $P(s) \to \infty$ for $s \to 1$, because of the pole of $L(s, \chi_0)$. With finitely many prime powers $p^k \equiv 1$ the sum in @eq:anpr-product would stay bounded. But $p^{\varphi(q)} \equiv 1$ for every $p \nmid q$, so there are infinitely many of them in any case.
 :::
 
@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:anpr-dirichlet
-1. Step 3, the division. The equation @eq:anpr-times-l stays true, but its left side is 0. All other steps stay true. By @eq:anpr-ghost one then expects $-\log x + O_q(1)$ for the sum with this $\chi$.
+1. Step 3, the division. The equation @eq:anpr-times-l stays true, but its left side is 0. Steps 1, 2 and 4 stay true, and Step 5 has no input. By @eq:anpr-ghost one then expects $-\log x + O_q(1)$ for the sum with this $\chi$.
 2. Subtract @eq:anpr-mertens for the two classes. The terms $\frac12 \log\log x$ cancel, and the limit is $B(4, 1) - B(4, 3) = -0.334981\ldots$
 3. If $d = \gcd(a, q) > 1$, then $d$ divides all numbers in the class. So the class contains at most one prime, and the sum stays bounded.
 :::
@@ -135,7 +135,7 @@ and the absolute value is at most $\frac{3C}{\log x}$. So the series converges b
 
 ::: solution exr:anpr-local-root
 1. For $p = 2$ take $X = 0$. For odd $p$ the product of the symbols of $-1$, $2$ and $-2$ is $\big( \frac 4p \big) = 1$. So they are not all $-1$, and one of the three factors has a root. The real roots of $f$ are $\pm \sqrt 2$, and they are not rational. Modulo 8 a square is 0, 1 or 4. For $X^2 \equiv 0, 1, 4$ the values of $f$ are $\equiv 4, 2, 4 \pmod 8$. So $f$ has no root modulo 8.
-2. By the Chinese remainder theorem it is enough to find a root modulo each prime power $p^k$. For $p = 2$ we have $17 \equiv 1 \pmod 8$, so 17 is a square modulo $2^k$. For $p = 13$ we have $17 \equiv 2^2$, and for $p = 17$ we have $13 \equiv 8^2$. For the other $p$ the product of the symbols of 13, 17 and $221 = 13 \cdot 17$ is 1, so one of the three numbers is a square modulo $p$. For odd $p$ a root modulo $p$ of $X^2 - n$ with $p \nmid n$ lifts to a root modulo $p^k$ (@thm:zn-hensel). None of the three numbers is a square, so $g$ has no rational root.
+2. By the Chinese remainder theorem it is enough to find a root modulo each prime power $p^k$. For $p = 2$ we have $17 \equiv 1 \pmod 8$, so 17 is a square modulo $2^k$ (@prop:qres-mod-2k). For $p = 13$ we have $17 \equiv 2^2$, and for $p = 17$ we have $13 \equiv 8^2$. For the other $p$ the product of the symbols of 13, 17 and $221 = 13 \cdot 17$ is 1, so one of the three numbers is a square modulo $p$. For odd $p$ a root modulo $p$ of $X^2 - n$ with $p \nmid n$ lifts to a root modulo $p^k$ (@thm:zn-hensel). None of the three numbers is a square, so $g$ has no rational root.
 3. For $X^2 - n$ this is @cor:anpr-squares. Let $n$ and $m$ be integers that are not squares. Write both as in the proof of that corollary, with a common list of primes $\ell_1, \dots, \ell_r$. Then $\big( \frac np \big)$ is the product of the $\varepsilon_i$ with $i$ in a set $I$, and $\big( \frac mp \big)$ is the product with $i$ in a set $J$. Both sets are not empty. We want signs for which both products are $-1$. If there is an $i \in I \cap J$, set $\varepsilon_i = -1$ and all other signs to 1. If not, set $\varepsilon_i = \varepsilon_j = -1$ for one $i \in I$ and one $j \in J$. By @prop:anpr-prescribed-symbols there are infinitely many primes with these signs, and modulo such a $p$ the product $(X^2 - n)(X^2 - m)$ has no root.
 :::
 

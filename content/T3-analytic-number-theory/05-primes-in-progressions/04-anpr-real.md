@@ -15,7 +15,7 @@ Let $\chi$ be a real character modulo $q$, primitive or not. Then $r(n) \ge 0$ f
 :::
 
 ::: proof
-Since $\chi$ is multiplicative, $r$ is multiplicative (@thm:ands-product). For a prime power $r(p^k) = 1 + \chi(p) + \cdots + \chi(p)^k$. This is $k + 1$ if $\chi(p) = 1$. It is 1 if $\chi(p) = 0$, which is the case of the primes $p \mid q$. If $\chi(p) = -1$, it is 1 for even $k$ and 0 for odd $k$. So $r(p^k) \ge 0$ always, and $r(p^k) \ge 1$ for even $k$. A square has only even exponents.
+Since $\chi$ is multiplicative, $r$ is multiplicative (@thm:arf-multiplicative-sum). For a prime power $r(p^k) = 1 + \chi(p) + \cdots + \chi(p)^k$. This is $k + 1$ if $\chi(p) = 1$. It is 1 if $\chi(p) = 0$, which is the case of the primes $p \mid q$. If $\chi(p) = -1$, it is 1 for even $k$ and 0 for odd $k$. So $r(p^k) \ge 0$ always, and $r(p^k) \ge 1$ for even $k$. A square has only even exponents.
 :::
 
 ## The lower bound
