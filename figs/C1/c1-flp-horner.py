@@ -45,8 +45,12 @@ def horner_fig(c):
            yticks=[-1, -0.5, 0, 0.5, 1], yticklabels=["-10^{-10}", "", "0", "", "10^{-10}"], origin=(1.92, -1.45), zero="",
            grid=True, over=0.004, halo=True)
     c.segment((1.92, 0), (2.08, 0), color="muted", width=style.CONSTR)
-    for x, (p, _) in zip(XS[::2], VAL[::2]):
-        c.point((x, p * S), r=0.35, color="ink")
+    seen = set()
+    for x, (p, _) in zip(XS, VAL):
+        k = (round(x / 1e-4), round(p * S / 5e-3))  # one dot in each cell about a quarter of a point wide
+        if k not in seen:
+            seen.add(k)
+            c.point((x, p * S), r=0.35, color="ink")
     c.polyline([(x, (t + b) * S) for x, t, (_, b) in zip(XS[::20], TRUE[::20], VAL[::20])], color="muted",
                width=style.CONSTR)
     c.polyline([(x, (t - b) * S) for x, t, (_, b) in zip(XS[::20], TRUE[::20], VAL[::20])], color="muted",
