@@ -48,7 +48,7 @@ $$ \mathbb{P}(N = n) \sim \frac{1}{\sigma \sqrt{2\pi}} \, n^{-3/2} . $$ {#eq:lgi
 Vì $\sum_n n \cdot n^{-3/2}$ phân kỳ, kỳ vọng $\mathbb{E}[N]$ là vô hạn, dù $N$ hữu hạn với xác suất 1. Điều này khớp với $\mathbb{E}[Z_n] = 1$ cho mỗi thế hệ của P1.
 
 ::: figure fig:lgi-progeny {fig=d2-lgi-progeny width=0.9}
-Phân phối của tổng số con cháu với phân phối số con Poisson có kỳ vọng 1, các giá trị $\mathbb{P}(N = n) = n^{n-1} e^{-n}/n!$ trên thang logarit, với $n = 1, \dots, 10$ và với khoảng 30 giá trị $n$ lớn hơn đến 200. Đường nét đứt là $n^{-3/2}/\sqrt{2\pi}$. Các điểm tiến dần đến đường thẳng, và tỉ số là $0.92$ với $n = 1$ và trên $0.999$ với $n = 200$.
+Phân phối của tổng số con cháu với phân phối số con Poisson có kỳ vọng 1, các giá trị $\mathbb{P}(N = n) = n^{n-1} e^{-n}/n!$ trên thang lôgarit, với $n = 1, \dots, 10$ và với khoảng 30 giá trị $n$ lớn hơn đến 200. Đường nét đứt là $n^{-3/2}/\sqrt{2\pi}$. Các điểm tiến dần đến đường thẳng, và tỉ số là $0.92$ với $n = 1$ và trên $0.999$ với $n = 200$.
 :::
 
 ## Cây ngẫu nhiên đều

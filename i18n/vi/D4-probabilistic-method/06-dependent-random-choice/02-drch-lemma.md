@@ -44,7 +44,7 @@ Hai cặp $S = \{u, v\}$ phía trên một tập 12 đỉnh, các đỉnh kề c
 Số hạng thứ nhất của @eq:drch-condition là $n (d/n)^t$, và nó giảm chậm theo $t$ khi $d$ là một phần cố định của $n$. Số hạng thứ hai giảm như $(m/n)^t$, nhanh hơn nhiều khi $m$ nhỏ. Vậy $t$ nhỏ thì còn quá nhiều tập xấu, và $t$ lớn thì còn quá ít đỉnh. @fig:drch-lemma vẽ hai số hạng cho một đồ thị.
 
 ::: figure fig:drch-lemma {fig=d4-drch-lemma width=1}
-Hai số hạng của @eq:drch-condition với $n = 1000$, $d = 300$, $r = 2$ và $m = 20$, theo $t$, trên thang logarit. Hiệu âm khi $t = 1$ và $t = 2$. Hiệu lớn nhất tại $t = 3$, khi nó bằng $27 - 3.996 = 23.004$.
+Hai số hạng của @eq:drch-condition với $n = 1000$, $d = 300$, $r = 2$ và $m = 20$, theo $t$, trên thang lôgarit. Hiệu âm khi $t = 1$ và $t = 2$. Hiệu lớn nhất tại $t = 3$, khi nó bằng $27 - 3.996 = 23.004$.
 :::
 
 ::: example ex:drch-million (Một đồ thị có một triệu đỉnh)

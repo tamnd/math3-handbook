@@ -98,7 +98,7 @@ Tổng $\sum_v \binom{\deg v}{2}$ đếm các cặp $\{a, b\}$ có một láng g
 :::
 
 ::: solution exr:tur-erdos-stone-paper
-Bài báo tìm được các phần có kích thước tăng như một hàm logarit lặp của $n$. Phép quy nạp theo $r$ của nó lấy một đồ thị $r$-phần đầy đủ lớn và tìm nhiều đỉnh được nối với những mảnh lớn của mọi phần của nó. Các công trình sau này nâng kích thước lên bậc $\log n$.
+Bài báo tìm được các phần có kích thước tăng như một hàm lôgarit lặp của $n$. Phép quy nạp theo $r$ của nó lấy một đồ thị $r$-phần đầy đủ lớn và tìm nhiều đỉnh được nối với những mảnh lớn của mọi phần của nó. Các công trình sau này nâng kích thước lên bậc $\log n$.
 :::
 
 ::: solution exr:tur-andrasfai-paper

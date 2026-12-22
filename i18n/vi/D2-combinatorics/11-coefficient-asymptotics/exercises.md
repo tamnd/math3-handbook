@@ -124,7 +124,7 @@ Bài báo của Hayman mở rộng công thức Stirling cho một lớp hàm.
 ::: exercise exr:acf-erdos {level=4 source=erdos1942}
 Erdős đưa ra một chứng minh sơ cấp của @thm:acf-partition-log.
 
-1. Chứng minh $n \, p(n) = \sum_{k=1}^n \sigma(k) \, p(n - k)$ bằng cách lấy đạo hàm logarit của tích cho $P(x)$.
+1. Chứng minh $n \, p(n) = \sum_{k=1}^n \sigma(k) \, p(n - k)$ bằng cách lấy đạo hàm lôgarit của tích cho $P(x)$.
 2. Theo phép quy nạp của ông để chứng minh $p(n) \ge e^{(c - \varepsilon)\sqrt n}$ với $n$ lớn, với $c = \pi \sqrt{2/3}$.
 3. Erdős cũng chứng minh $p(n) \sim a \, e^{c\sqrt n}/n$ với một hằng số $a$ chưa biết. Hardy và Ramanujan đã tìm ra hằng số nào?
 :::

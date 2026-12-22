@@ -46,7 +46,7 @@ Theo @thm:lgi-unique-solution, một chuỗi $F$ với $F(0) = 0$ có nghịch �
 ::: example ex:lgi-inverse-plane-trees (Hai nghịch đảo)
 Các cây phẳng thỏa mãn $P = x/(1 - P)$, tức là $P - P^2 = x$. Vậy $P$ là nghịch đảo hợp của $\psi(w) = w - w^2$, và $\phi(w) = 1/(1 - w)$. Công thức nghiệm của phương trình bậc hai, với dấu cho $P(0) = 0$, cho $P = \bigl(1 - \sqrt{1 - 4x}\bigr)/2$, chuỗi của D1 cho các số Catalan, $P = x + x^2 + 2x^3 + 5x^4 + \dots$.
 
-Các cây có gốc được gán nhãn thỏa mãn $T e^{-T} = x$. Vậy $T$ là nghịch đảo hợp của $\psi(w) = w \, e^{-w}$. Không có công thức nào với căn hay logarit cho ra $T$. Các hệ số của nó đến từ công thức Lagrange trong @sec:lgi-cayley.
+Các cây có gốc được gán nhãn thỏa mãn $T e^{-T} = x$. Vậy $T$ là nghịch đảo hợp của $\psi(w) = w \, e^{-w}$. Không có công thức nào với căn hay lôgarit cho ra $T$. Các hệ số của nó đến từ công thức Lagrange trong @sec:lgi-cayley.
 :::
 
 ## Phép lặp

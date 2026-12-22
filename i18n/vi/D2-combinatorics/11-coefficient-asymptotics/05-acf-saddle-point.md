@@ -79,10 +79,10 @@ Các [[involution|phép đối hợp]] của $[n]$ có hàm sinh mũ $e^{z + z^2
 3. lặp cho tới khi $\lvert \log a(e^s) - \log n \rvert < 10^{-14}$:
 4. | $s \gets s - \bigl(\log a(e^s) - \log n\bigr) \, a(e^s) / b(e^s)$
 5. $r \gets e^s$
-6. trả về $\log A(r) - n \log r - \tfrac12 \log\bigl(2\pi b(r)\bigr)$, logarit của @eq:acf-saddle-estimate
+6. trả về $\log A(r) - n \log r - \tfrac12 \log\bigl(2\pi b(r)\bigr)$, lôgarit của @eq:acf-saddle-estimate
 :::
 
-Hàm `SaddleLog` trong `examples/D2/asymptotics` chạy thuật toán này. Nó làm việc với logarit, vì $r^n$ tràn số `float64` với các số Bell khi vượt quá $n = 464$:
+Hàm `SaddleLog` trong `examples/D2/asymptotics` chạy thuật toán này. Nó làm việc với lôgarit, vì $r^n$ tràn số `float64` với các số Bell khi vượt quá $n = 464$:
 
 ```go file=examples/D2/asymptotics/saddle.go region=saddle
 s, logn := s0, math.Log(float64(n))

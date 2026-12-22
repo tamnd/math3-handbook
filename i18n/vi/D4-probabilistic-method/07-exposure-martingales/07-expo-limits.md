@@ -10,7 +10,7 @@ Bất đẳng thức hiệu bị chặn chặn độ phân tán của một hàm
 
 Một giới hạn thứ hai là hằng số Lipschitz trong trường hợp xấu nhất. Số tam giác thay đổi $n - 2$ khi một cạnh thay đổi, nhưng trong một đồ thị thưa, một cạnh điển hình chỉ nằm trong ít tam giác. Kim và Vu [@kimvu2000] chứng minh sự tập trung cho các đa thức của những biến độc lập theo ảnh hưởng trung bình của các biến. Cận của họ áp dụng được cho số đồ thị con trong các đồ thị ngẫu nhiên thưa.
 
-Chương này không bàn đến phương pháp entropy, các bất đẳng thức Efron-Stein và Poincaré, các bất đẳng thức Sobolev logarit, hay sự tập trung Gauss. Tập P8, Xác suất nhiều chiều, trình bày những chủ đề này, cùng với bất đẳng thức Talagrand trên một không gian tích tổng quát [@talagrand1995].
+Chương này không bàn đến phương pháp entropy, các bất đẳng thức Efron-Stein và Poincaré, các bất đẳng thức Sobolev lôgarit, hay sự tập trung Gauss. Tập P8, Xác suất nhiều chiều, trình bày những chủ đề này, cùng với bất đẳng thức Talagrand trên một không gian tích tổng quát [@talagrand1995].
 
 ::: check chk:expo-limits
 1. Với $n = 10^6$, hãy so sánh nửa độ rộng $\sqrt{n}$ của cửa sổ cho $\chi(G(n, 1/2))$ với $n/(2 \log_2 n)$.

@@ -130,7 +130,7 @@ Một lần chạy với bộ sinh PCG của Go, khởi tạo bằng hạt giố
 ::: solution exr:drnd-three-wise
 Cho $S, T, U$ là các tập phân biệt chứa 1. Với một phần khác rỗng của $\{S, T, U\}$, tổng theo môđun 2 các bit của nó là $Y_R$, trong đó $R$ là tập các chỉ số thuộc một số lẻ thành viên của nó. Một tập cho $R = S$. Hai tập phân biệt cho một $R$ khác rỗng. Cả ba tập cho $R \ni 1$. Vậy $R$ không bao giờ rỗng, và $Y_R$ có phân phối đều theo chứng minh của @prop:drnd-pairwise-bits.
 
-Ánh xạ từ $(B_1, \dots, B_{b+1})$ tới $(Y_S, Y_T, Y_U)$ là tuyến tính trên $\mathbb{F}_2$. Nếu ảnh của nó không phải toàn bộ $\mathbb{F}_2^3$, nó sẽ nằm trong một không gian con số chiều 2, và có một $c \in \mathbb{F}_2^3$ khác không với $c_1 Y_S + c_2 Y_T + c_3 Y_U = 0$ luôn luôn. Tổng này là một $Y_R$ như trên, và nó không luôn bằng 0. Vậy ánh xạ là toàn ánh, và mỗi giá trị có $2^{b+1-3}$ tạo ảnh. Do đó $(Y_S, Y_T, Y_U)$ có phân phối đều trên $\{0, 1\}^3$, và ba bit này độc lập.
+Ánh xạ từ $(B_1, \dots, B_{b+1})$ tới $(Y_S, Y_T, Y_U)$ là tuyến tính trên $\mathbb{F}_2$. Nếu ảnh của nó không phải toàn bộ $\mathbb{F}_2^3$, nó sẽ nằm trong một không gian con số chiều 2, và có một $c \in \mathbb{F}_2^3$ khác không với $c_1 Y_S + c_2 Y_T + c_3 Y_U = 0$ luôn luôn. Tổng này là một $Y_R$ như trên, và nó không luôn bằng 0. Vậy ánh xạ là toàn ánh, và mỗi giá trị có $2^{b+1-3}$ nghịch ảnh. Do đó $(Y_S, Y_T, Y_U)$ có phân phối đều trên $\{0, 1\}^3$, và ba bit này độc lập.
 
 Có $n = 2^b$ bit trên $2^{b+1} = 2n$ điểm, và cận với $k = 3$ là $1 + n$.
 :::

@@ -71,7 +71,7 @@ $$ (1 - z/\log 2) A(z) = \frac{-(z - \log 2)/\log 2}{2 - e^z} \to \frac{1}{2 \lo
 @fig:acf-surjections cho thấy công thức tốt tới mức nào. Sai số tương đối của nó giảm khoảng $\log 2 / 6.32 \approx 0.11$ lần sau mỗi bước, như các cực điểm tiếp theo dự đoán. Tại $n = 10$ công thức lệch $5 \cdot 10^{-11}$ giá trị, và làm tròn nó cho đúng $a_n$ với mọi $n \le 16$.
 
 ::: figure fig:acf-surjections {fig=d2-acf-surjections width=0.9}
-Sai số tương đối của $n!/\bigl(2 (\log 2)^{n+1}\bigr)$ khi xấp xỉ số các phân hoạch tập hợp có thứ tự của $[n]$, trên thang logarit, với $n$ từ 1 tới 20. Các điểm nằm trên một đường thẳng tô màu có hệ số góc khoảng $\log_{10} 0.1097 \approx -0.96$, mà cặp cực điểm $\log 2 \pm 2 \pi i$ dự đoán. Dấu của sai số theo mẫu $+, +, -, -$ với chu kỳ khoảng $4.3$, khi các đóng góp của hai cực điểm phức này xoay vòng.
+Sai số tương đối của $n!/\bigl(2 (\log 2)^{n+1}\bigr)$ khi xấp xỉ số các phân hoạch tập hợp có thứ tự của $[n]$, trên thang lôgarit, với $n$ từ 1 tới 20. Các điểm nằm trên một đường thẳng tô màu có hệ số góc khoảng $\log_{10} 0.1097 \approx -0.96$, mà cặp cực điểm $\log 2 \pm 2 \pi i$ dự đoán. Dấu của sai số theo mẫu $+, +, -, -$ với chu kỳ khoảng $4.3$, khi các đóng góp của hai cực điểm phức này xoay vòng.
 :::
 
 ::: proposition prop:acf-derangements (Hoán vị không điểm bất động)

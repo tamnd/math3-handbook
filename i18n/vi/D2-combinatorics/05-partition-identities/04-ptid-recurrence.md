@@ -30,7 +30,7 @@ $$ p(30) = p(29) + p(28) - p(25) - p(23) + p(18) + p(15) - p(8) - p(4) . $$
 Với các giá trị $4565, 3718, 1958, 1255, 385, 176, 22, 5$, tổng này bằng $5604$. @fig:ptid-recurrence đánh dấu tám số hạng này trên đồ thị của $p(n)$.
 
 ::: figure fig:ptid-recurrence {fig=d2-ptid-recurrence width=0.95}
-Các số phân hoạch $p(n)$ với $n \le 60$, trên thang logarit. Tám số hạng của @eq:ptid-euler-recurrence cho $p(30) = 5604$ được tô màu: tô đầy với các số hạng mang dấu $+$ và rỗng với các số hạng mang dấu $-$. Các số hạng lớn nhất đến từ các số ngũ giác nhỏ nhất.
+Các số phân hoạch $p(n)$ với $n \le 60$, trên thang lôgarit. Tám số hạng của @eq:ptid-euler-recurrence cho $p(30) = 5604$ được tô màu: tô đầy với các số hạng mang dấu $+$ và rỗng với các số hạng mang dấu $-$. Các số hạng lớn nhất đến từ các số ngũ giác nhỏ nhất.
 :::
 
 Các số hạng có $p$ lớn đến trước, và tổng của hai số hạng đầu đã vượt quá $p(n)$. Các dấu đi theo cặp, $+ + - - + + \dots$, làm các tổng riêng dao động lên trên và xuống dưới $p(n)$, với biên độ nhỏ dần mỗi lần. Điều này không chứng minh gì, nhưng nó cho thấy các số hạng triệt tiêu nhau thế nào.
@@ -101,7 +101,7 @@ vì $e_0 = 1$. Số hạng $-n e_n$ chỉ khác không khi $n = k(3k \mp 1)/2$, 
 
 Với $n = 12$, hệ thức truy hồi cho
 $$ \sigma(12) = \sigma(11) + \sigma(10) - \sigma(7) - \sigma(5) + 12 = 12 + 18 - 8 - 6 + 12 = 28 , $$
-và quả thật $1 + 2 + 3 + 4 + 6 + 12 = 28$. Euler gọi kết quả này là một quy luật phi thường nhất của các con số. Chứng minh cho thấy vì sao nó đúng: $\sigma(n)$ đi vào qua đạo hàm logarit của $(q; q)_\infty$, và định lý số ngũ giác làm cho tích đó thưa. T1 nghiên cứu $\sigma(n)$ bằng các công cụ của lý thuyết số.
+và quả thật $1 + 2 + 3 + 4 + 6 + 12 = 28$. Euler gọi kết quả này là một quy luật phi thường nhất của các con số. Chứng minh cho thấy vì sao nó đúng: $\sigma(n)$ đi vào qua đạo hàm lôgarit của $(q; q)_\infty$, và định lý số ngũ giác làm cho tích đó thưa. T1 nghiên cứu $\sigma(n)$ bằng các công cụ của lý thuyết số.
 
 ::: check chk:ptid-recurrence
 1. Tính $p(13)$ từ các giá trị $p(0), \dots, p(12)$ của D1 Chương 7.

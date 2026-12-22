@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:bij-same-size
 1. Có $\binom{4}{2} = 6$ hợp thành. Các hợp thành $3 + 1 + 1$, $1 + 3 + 1$, $1 + 1 + 3$, $2 + 2 + 1$, $2 + 1 + 2$ và $1 + 2 + 2$ cho các tập khe $\{3, 4\}$, $\{1, 4\}$, $\{1, 2\}$, $\{2, 4\}$, $\{2, 3\}$ và $\{1, 3\}$.
 2. Với các đèn 1 và 2, các dãy được đếm bởi $N$ đổi trạng thái đèn 1 một số lẻ lần và đèn 2 một số chẵn lần: $1, 1, 1$ và $1, 2, 2$ và $2, 1, 2$ và $2, 2, 1$. Dãy duy nhất được đếm bởi $M$ là $1, 1, 1$. Vậy $N = 4 = 2^{3-1} M$.
-3. Trong dãy $1, 1, 1, 2$, đèn 2 được đổi trạng thái một lần, ở bước 4. Một tạo ảnh đổi trạng thái đèn 4 thay cho nó tại các bước của một tập con chẵn của $\{4\}$. Tập con chẵn duy nhất là tập rỗng, nên bước 4 đổi trạng thái đèn 2.
+3. Trong dãy $1, 1, 1, 2$, đèn 2 được đổi trạng thái một lần, ở bước 4. Một nghịch ảnh đổi trạng thái đèn 4 thay cho nó tại các bước của một tập con chẵn của $\{4\}$. Tập con chẵn duy nhất là tập rỗng, nên bước 4 đổi trạng thái đèn 2.
 :::
 
 ::: answer chk:bij-catalan

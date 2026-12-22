@@ -20,7 +20,7 @@ Mọi số hạng của $A(r)$ đều không âm, nên mỗi số hạng không 
 ::: lean thm:acf-saddle-bound
 :::
 
-Cận đúng với mọi $r$, và cận tốt nhất làm cực tiểu $A(r)/r^n$, hay logarit của nó $\log A(r) - n \log r$. Tại điểm cực tiểu đạo hàm bằng 0, và điều này cho phương trình
+Cận đúng với mọi $r$, và cận tốt nhất làm cực tiểu $A(r)/r^n$, hay lôgarit của nó $\log A(r) - n \log r$. Tại điểm cực tiểu đạo hàm bằng 0, và điều này cho phương trình
 $$ a(r) = n , \qquad\text{trong đó}\quad a(r) = \frac{r A'(r)}{A(r)} . $$ {#eq:acf-saddle-equation}
 
 ::: definition def:acf-saddle-point (Điểm yên ngựa)
@@ -39,7 +39,7 @@ Với $A(r) = e^r$, cận nói rằng $1/n! \le e^r / r^n$ với mọi $r > 0$. 
 :::
 
 ::: figure fig:acf-saddle-bound {fig=d2-acf-saddle-bound width=0.9}
-Cận $e^r / r^5$ cho $1/5! = 1/120$ như một hàm của $r$, trên thang logarit. Mỗi $r > 0$ cho một cận trên, và cận tốt nhất nằm tại điểm yên ngựa $r = 5$, được tô màu. Đường nét đứt là giá trị thật $1/120$.
+Cận $e^r / r^5$ cho $1/5! = 1/120$ như một hàm của $r$, trên thang lôgarit. Mỗi $r > 0$ cho một cận trên, và cận tốt nhất nằm tại điểm yên ngựa $r = 5$, được tô màu. Đường nét đứt là giá trị thật $1/120$.
 :::
 
 Cận điểm yên ngựa không cần điểm kỳ dị, nên nó áp dụng được cho các hàm sinh mũ của những số đếm tăng nhanh.
@@ -58,7 +58,7 @@ Với $n = 10$, $r_{10} \approx 1.7455$, và cận gấp khoảng $13.5$ lần $
 
 ## Các số phân hoạch
 
-Hàm sinh của các phân hoạch, $P(x) = \prod_{m \ge 1} 1/(1 - x^m)$ trong @eq:ptid-euler-product, hội tụ với $0 \le r < 1$ và có các hệ số không âm. Logarit của nó là một tổng các số hạng đơn giản:
+Hàm sinh của các phân hoạch, $P(x) = \prod_{m \ge 1} 1/(1 - x^m)$ trong @eq:ptid-euler-product, hội tụ với $0 \le r < 1$ và có các hệ số không âm. Lôgarit của nó là một tổng các số hạng đơn giản:
 $$ \log P(r) = \sum_{m \ge 1} \log \frac{1}{1 - r^m} = \sum_{m \ge 1} \sum_{k \ge 1} \frac{r^{mk}}{k} = \sum_{k \ge 1} \frac{1}{k} \, \frac{r^k}{1 - r^k} . $$ {#eq:acf-log-partitions}
 Tổng kép có các số hạng không âm, nên thứ tự lấy tổng không quan trọng.
 
