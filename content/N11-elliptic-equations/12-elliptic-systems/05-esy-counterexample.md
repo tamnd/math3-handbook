@@ -49,7 +49,7 @@ The table has $\gamma$, the room $n - 2\gamma$ that is left in the energy, and t
 | $4$ | $1.6712$ | $0.6576$ | $49$ |
 | $5$ | $2.1899$ | $0.6202$ | $101$ |
 
-For $n = 3$ the length $|u| = |x|^{-0.1362}$ grows slowly. It is $2.56$ for $|x| = 10^{-3}$ and $6.56$ for $|x| = 10^{-6}$. For large $n$ it grows as fast as finite energy allows, up to a power $r^{1/4}$: the number $n - 2\gamma = n / \sqrt{(2n-2)^2 + 1}$ goes to $\frac12$ (@fig:esy-exponent).
+For $n = 3$ the length $|u| = |x|^{-0.1362}$ grows slowly (@fig:esy-de-giorgi). It is $2.56$ for $|x| = 10^{-3}$ and $6.56$ for $|x| = 10^{-6}$. For large $n$ it grows as fast as finite energy allows, up to a power $r^{1/4}$: the number $n - 2\gamma = n / \sqrt{(2n-2)^2 + 1}$ goes to $\frac12$ (@fig:esy-exponent).
 :::
 
 ::: figure fig:esy-de-giorgi {fig=n11-esy-de-giorgi width=0.95}
@@ -64,20 +64,16 @@ The exponent $\gamma$ of @eq:esy-dg-exponent for $n = 2, \dots, 8$. The upper li
 
 On the sphere $\partial B_1$ we have $u(x) = x$. The form of $A$ is symmetric and positive, and the proof of @prop:ewk-minimum goes through for such systems. So $u$ is the only minimizer of
 $$ \int_{B_1} \Big( |\nabla v|^2 + (B(x) : \nabla v)^2 \Big) dx \qquad \text{over all } v \in H^1(B_1; \mathbb{R}^n) \text{ with } v - x \in H_0^1(B_1; \mathbb{R}^n) . $$ {#eq:esy-dg-energy}
-The integrand is a convex quadratic form of $\nabla v$, and the boundary values are as smooth as possible. There is no other solution to choose. The minimizer is infinite at one point.
+The integrand is a convex quadratic form of $\nabla v$, and the boundary values are as smooth as possible. The minimizer is infinite at one point.
 
 ::: remark rem:esy-where (Where the proofs of Chapter 9 break)
 Both proofs test the equation with functions such as $\zeta^2 (u - k)_+$. For a system we can test with $\varphi = \zeta^2 (u^1 - k)_+ e_1$, which has only the first component. Then $A \nabla u : \nabla \varphi$ is
 $$ \sum_i (A \nabla u)_i^1 \, \partial_i \varphi^1 = \sum_i \Big( \sum_j A_{ij}^{11} \, \partial_j u^1 + \sum_{\beta \ge 2} \sum_j A_{ij}^{1\beta} \, \partial_j u^\beta \Big) \, \partial_i \varphi^1 . $$
-The first sum is what we had for one equation. The second one contains the gradients of the other components on the set $\{ u^1 > k \}$, where nothing says that they are small. The test with $\zeta^2 (u - m)$ was harmless, since it used all components together. It gives Caccioppoli's inequality for balls, but not for level sets.
+The first sum is what we had for one equation. The second one contains the gradients of the other components on the set $\{ u^1 > k \}$, where nothing says that they are small. The test with $\zeta^2 (u - m)$ uses all components together. It gives Caccioppoli's inequality for balls, but not for level sets.
 :::
 
-If the coupling is weak, there is no problem. The next remark makes this precise, and it shows once more how useful constant coefficients are.
-
 ::: remark rem:esy-close (Coefficients close to a constant)
-Let $a > 0$, $0 < \gamma < 1$, and let $|A(x) \xi - a \xi| \le \varepsilon a |\xi|$ for all $\xi$ and almost all $x \in U$. If $\varepsilon$ is small, depending only on $n$, $N$ and $\gamma$, then every weak solution of $\operatorname{div}(A \nabla u) = 0$ is Hölder continuous with the exponent $\gamma$ on compact sets. To see this, write $-\operatorname{div}(a \nabla u) = -\operatorname{div} F$ with $F = a \nabla u - A \nabla u$. By @eq:esy-comparison-size, after division by $a$,
-$$ \int_{B_r} |\nabla u|^2 \, dx \le C \Big( \Big( \frac rR \Big)^n + \varepsilon^2 \Big) \int_{B_R} |\nabla u|^2 \, dx . $$
-Now @lem:esc-iteration with $b = n - 2 + 2\gamma$ bounds the left side by $C' r^{n - 2 + 2\gamma}$, and Poincaré's inequality and @thm:esc-campanato give the claim. So in every example like De Giorgi's the ratio $\frac{a_1}{a_0}$ has to be away from $1$.
+Weak coupling does no harm. Let $a > 0$, $0 < \gamma < 1$, and let $|A(x) \xi - a \xi| \le \varepsilon a |\xi|$ for all $\xi$ and almost all $x$. If $\varepsilon$ is small, depending only on $n$, $N$ and $\gamma$, then every weak solution of $\operatorname{div}(A \nabla u) = 0$ is Hölder continuous with the exponent $\gamma$ on compact sets. For the proof compare $u$ with solutions for $a \nabla$, as in Step 1 of the proof of @thm:esy-linear, with $\varepsilon^2$ in place of $R_0^{2\gamma}$ and $b = n - 2 + 2\gamma$. Then use Poincaré's inequality and @thm:esc-campanato. So in every example like De Giorgi's the ratio $\frac{a_1}{a_0}$ is away from $1$.
 :::
 
 For $n = 2$ the formula gives $\gamma = 0.5528 < 1$. Then $|u| = |x|^{0.4472}$ is Hölder continuous. This is no accident, as we will see in @sec:esy-plane.

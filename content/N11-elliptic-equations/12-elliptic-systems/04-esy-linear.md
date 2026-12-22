@@ -50,7 +50,7 @@ $$ \int_{B_R} |\nabla h|^2 \, dx \le C \, J(F, B_R) + C R^2 \int_{B_R} |g|^2 \, 
 Part 1 applies to $v = w - h$. Then use $J(\nabla w, B_r) \le 2 J(\nabla v, B_r) + 2 \int_{B_R} |\nabla h|^2 \, dx$ and the same with $v$ and $w$ exchanged for the radius $R$, by the rules @eq:esc-oscillation-rules. The second inequality follows in the same way.
 :::
 
-These are the statements of @lem:esc-decay and @lem:esc-comparison, now for the gradients of vector functions. In Chapter 6 the first one came from the theory of one equation. Here it came from the energy.
+These are the statements of @lem:esc-decay and @lem:esc-comparison, now for the gradients of vector functions.
 
 ## Two theorems at once
 
@@ -86,11 +86,7 @@ Let $\delta = \frac\gamma4$. For $R_0$ small enough @lem:esc-iteration applies w
 *Step 3.* Let $x_0 \in B_{1/2}$. Now $\varphi(R) \le C K^2 R^n$ for $R \le R_0$, and the right side of @eq:esy-frozen-error is at most $C K^2 R^{n + 2\gamma}$. Repeat Step 2 with $\delta = 0$: $\psi(r) \le C K^2 r^{n + 2\gamma}$. By @thm:esc-campanato $|\nabla u(x) - \nabla u(y)| \le C K |x - y|^\gamma$ for $x, y \in B_{1/2}$ with $|x - y| \le \frac12 R_0$. For larger distances the bound of $|\nabla u|$ is enough. The bound of $|u|$ follows from the bounds of $\nabla u$ and of $\lVert u \rVert_{L^2(B_1)}$.
 :::
 
-Other estimates of Chapters 4, 6 and 7 go over in the same way. For smooth $A$, $f$ and $F$ the solution is smooth, since part 1 can be used for the derivatives. The estimates in $L^p$ hold for continuous coefficients, because they come from an integral operator with a matrix as its kernel. We do not need them.
-
-::: example ex:esy-biharmonic (A body without load inside)
-Let $u$ satisfy @eq:esy-elasticity in $B_1$ with constant $\lambda$, $\mu$ and $f = 0$, where $\mu > 0$ and $\lambda + 2\mu > 0$. By part 1 of @lem:esy-decay $u$ is smooth. Take the divergence: $(\lambda + 2\mu) \, \Delta \operatorname{div} u = 0$. So $\operatorname{div} u$ is harmonic, and then $\mu \, \Delta u = -(\lambda + \mu) \nabla \operatorname{div} u$ is harmonic too. Every component satisfies $\Delta^2 u^\alpha = 0$. The components themselves need not be harmonic. For $\lambda + \mu \ne 0$ an example is $u(x) = x_1^2 \, e_1 - \beta \, x_1 (0, x_2, \dots, x_n)$ with $\beta = \frac{2 (\lambda + 2\mu)}{(n - 1)(\lambda + \mu)}$. Here $\Delta u = 2 e_1$, and $\operatorname{div} u = -\frac{2\mu}{\lambda + \mu} x_1$.
-:::
+Other estimates of Chapters 4, 6 and 7 go over in the same way. For smooth $A$, $f$ and $F$ the solution is smooth, since part 1 can be used for the derivatives. The estimates in $L^p$ hold for continuous coefficients, because they come from an integral operator with a matrix as its kernel.
 
 ::: check chk:esy-linear
 1. Where does the proof of @lem:esy-caccioppoli use that $\zeta w$ has zero boundary values, in the cases (a) and (b)?

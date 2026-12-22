@@ -14,7 +14,7 @@ Let $n = N = 3$, and let $A$ be a linear map of the $3 \times 3$ matrices.
 
 ::: exercise exr:esy-rotation-part {level=1}
 1. Let $w \in \mathbb{R}^3$ and $u(x) = w \times x$. Find $\nabla u$, $e(u)$ and $\sigma(u)$.
-2. Let $u(x) = R x - x$ in the plane, where $R$ is the rotation by the angle $\theta$. Find $e(u)$. How large is it for $\theta = 0.01$ and for $\theta = \frac\pi2$? What does the second value say about @eq:esy-strain?
+2. Let $u(x) = R x - x$ in the plane, where $R$ is the rotation by the angle $\theta$. Find $e(u)$. What does the value for $\theta = \frac\pi2$ say about @eq:esy-strain?
 :::
 
 ::: exercise exr:esy-rank-one {level=1}
@@ -72,7 +72,6 @@ Let $n = N \ge 3$, $u(x) = \omega$ and $B = p I + q \, \omega \otimes \omega$ wi
 
 1. Compute the flux $\nabla u + (B : \nabla u) B$ and its divergence for $x \ne 0$. Derive @eq:esy-gm-condition.
 2. Prove @prop:esy-giusti-miranda.
-3. Among all $p$ and $q$ with @eq:esy-gm-condition, find the least value of $|B|^2$ for $n = 3$. Which bound $a_1$ does the system then have along this solution?
 :::
 
 ::: exercise exr:esy-plancherel {level=3}
@@ -80,7 +79,6 @@ Let $A$ be constant.
 
 1. Let $U$ be nonempty, and let @eq:esy-garding-constant hold for all $u \in C_c^\infty(U; \mathbb{R}^N)$. Show that $A$ satisfies the Legendre-Hadamard condition with $a_0$. Test with $u(x) = \zeta(x) \, p \cos(k q \cdot x)$ and $k \to \infty$.
 2. Let $A$ be the map @eq:esy-lame-coefficients of elasticity. Compute $\int A \nabla u : \nabla u \, dx$ for $u \in C_c^\infty(\mathbb{R}^n; \mathbb{R}^n)$ with Plancherel's theorem. Show without @thm:esy-garding that it is at least $\min(\mu, \lambda + 2\mu) \int |\nabla u|^2 \, dx$.
-3. Let $A$ satisfy the Legendre-Hadamard condition with $a_0$. Show that $a_0 \lVert D^2 u \rVert \le \lVert \operatorname{div}(A \nabla u) \rVert$ for all $u \in C_c^\infty(\mathbb{R}^n; \mathbb{R}^N)$.
 :::
 
 ::: exercise exr:esy-no-maximum {level=3}
@@ -140,6 +138,6 @@ Prove in Lean that the number $\gamma = \frac n2 \big( 1 - \frac1s \big)$ with $
 
 1. The equations of elasticity do not satisfy the Legendre condition, and they describe real bodies. Which condition is the right definition of "elliptic" for you, and for which purpose?
 2. A theorem says that a solution is smooth outside a set of measure zero. Is this enough for an engineer who computes the stress in a machine part? What else would you want to know about the set?
-3. De Giorgi first proved a theorem and then found the example that shows its limit. Which theorem of this book would you test in this way next?
+3. De Giorgi first proved a theorem and then found the example that shows its limit. Which theorem would you test in this way next?
 
 Project: use the program for the elastic plate with one free side. Leave the nodes of the right side free, put a constant force on them, and draw the deformed plate as in @fig:esy-opening. Compare the thickness in the middle with Poisson's ratio of the plane problem.

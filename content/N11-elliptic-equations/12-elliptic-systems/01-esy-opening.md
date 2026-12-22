@@ -48,5 +48,4 @@ Which tools of this book still work if we write $\mathbb{R}^N$ in place of $\mat
 1. Write @eq:esy-elasticity for the plane, $n = N = 2$, as two equations.
 2. What are the strain and the stress of a shift $u(x) = b$? What are they for $u(x) = \varepsilon x$?
 3. For $N = 2$ let $A \xi = \xi$. Which two equations does the system consist of?
-4. Which $\varphi$ in @eq:esy-weak gives the equation number $\alpha$ alone?
 :::

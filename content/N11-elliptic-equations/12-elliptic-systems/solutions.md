@@ -8,21 +8,18 @@ title: Solutions
 1. $-\mu \, \Delta u^1 - (\lambda + \mu) \, \partial_1 (\partial_1 u^1 + \partial_2 u^2) = f^1$ and $-\mu \, \Delta u^2 - (\lambda + \mu) \, \partial_2 (\partial_1 u^1 + \partial_2 u^2) = f^2$.
 2. For the shift both are $0$. For $u = \varepsilon x$ we have $e(u) = \varepsilon I$ and $\sigma(u) = (3\lambda + 2\mu) \, \varepsilon I$, a pressure or a pull that is the same in all directions.
 3. $-\Delta u^1 = f^1 - \operatorname{div} F^1$ and $-\Delta u^2 = f^2 - \operatorname{div} F^2$. The two are not coupled.
-4. $\varphi = \psi e_\alpha$ with $\psi \in H_0^1(U)$: all other components are $0$.
 :::
 
 ::: answer chk:esy-ellipticity
 1. For $|t| < 4$. On $p \otimes q$ the second term is $t \, p^1 q_1 p^2 q_2$, and $|p^1 p^2| \le \frac12 |p|^2$, $|q_1 q_2| \le \frac12 |q|^2$. The Legendre condition needs $|t| < 2$. With the determinant the condition of Legendre and Hadamard holds for all $t$.
 2. In $\sum_k |\nabla (\zeta_k u)|^2$ the mixed terms contain $\sum_k \zeta_k \nabla \zeta_k$, half the gradient of $\sum_k \zeta_k^2$. It is $0$.
-3. Step 2. In every ball around a jump there are points $x$ and $y$ where $|A(x) - A(y)|$ is not small.
-4. No. For $u = (x_1, -x_2)$ and $t = 3$ the form is $2 - 3 = -1$ at each point. The boundary values are essential.
+3. No. For $u = (x_1, -x_2)$ and $t = 3$ the form is $2 - 3 = -1$ at each point. The boundary values are essential.
 :::
 
 ::: answer chk:esy-elasticity
 1. $\nabla u = D^2 \psi$ is symmetric, so $e(u) = \nabla u$. The identity says that $\int |D^2 \psi|^2 \, dx$ is equal to $\frac12 \int |D^2 \psi|^2 \, dx + \frac12 \int (\Delta \psi)^2 \, dx$. The ratio is $1$.
 2. The boundary values are not zero.
 3. $\nu = \frac14$ and $E = \frac52 \mu$ for $\lambda = \mu$. For $\lambda = 0$ we get $\nu = 0$ and $E = 2\mu$: the bar does not become thinner.
-4. $2\mu + 2\lambda \ge m_0 > 0$, so $\lambda > -\mu$.
 :::
 
 ::: answer chk:esy-linear
@@ -43,7 +40,6 @@ title: Solutions
 1. $|\nabla u|^2 = \frac{1}{r^2} |I - \omega \otimes \omega|^2 = \frac{n-1}{r^2}$. The integral $\int_0^1 r^{n-3} \, dr$ is finite for $n \ge 3$.
 2. $p = 1$ and $q = \frac{2}{n-2}$: both sides are $2$.
 3. $|B(z)| \le \sqrt n + \frac{4}{n-2}$, since $\frac{|z \otimes z|}{1 + |z|^2} \le 1$. So $a_1 = 1 + \big( \sqrt n + \frac{4}{n-2} \big)^2$.
-4. $x \mapsto A(u(x))$ is not continuous at $0$. On each closed ball without $0$ the theorem applies, and $u$ is smooth there.
 :::
 
 ::: answer chk:esy-partial
@@ -57,14 +53,12 @@ title: Solutions
 1. $|u| = r^{1 - \gamma} = r^{0.4472}$, so the exponent is $0.4472$. Here $\nabla u \in L^p$ for $p < \frac2\gamma = 3.62$, and $1 - \frac2p$ goes to $1 - \gamma$ for $p \to \frac2\gamma$.
 2. $\Delta u = \Delta v \, (-\sin v, \cos v) - |\nabla v|^2 \, u$, and $|\nabla u|^2 = |\nabla v|^2$. So $-\Delta u = |\nabla u|^2 u$ if and only if $\Delta v = 0$.
 3. It is a multiple of $r^{2 - 2\gamma}$, so it decreases. The formula holds for minimizers of $\int |\nabla u|^2 \, dx$ with $|u| = 1$. De Giorgi's field minimizes another energy, and its coefficients depend on $x$.
-4. $|\nabla u|^2 = \frac{1}{r^2}$, and $\int_{B_1} \frac{dx}{r^2} = \infty$ in the plane.
 :::
 
 ::: answer chk:esy-computing
 1. The derivatives of $u$ grow near $0$: each one brings a factor $\frac{1}{|x|}$. With $h = 10^{-3} |x|$ the relative error is the same for all $x$, and the points of the rule stay away from $0$.
 2. For $n = 3$ the derivative of $4 (3 - 2p)^2 - p (3 - p)$ in $p$ is $-16 (3 - 2p) - (3 - 2p) = -17 \, (3 - 2p)$. At $\gamma$ this is $-17 \cdot 0.7276 = -12.37$. The table has $\frac{0.2542 + 0.2406}{0.04} = 12.37$.
 3. The factor is $2^{2\gamma - 2} = 2^{0.2724} = 1.208$, and $1.208 \cdot 61.43 = 74.2$.
-4. The strain is $0$ on each triangle, so all forces are $0$. The matrix is not invertible without boundary conditions.
 :::
 
 ## Solutions to the exercises
@@ -147,8 +141,6 @@ $$ -a + (n - 2) b = (n - 1) \big( (n - 2) pq - p^2 - 1 \big) . $$
 It is $0$ if and only if @eq:esy-gm-condition holds.
 
 *Part 2.* The entries of $\frac{z \otimes z}{1 + |z|^2}$ are smooth and at most $1$ in absolute value, so the coefficients are smooth and bounded. The form is $|\xi|^2 + (B(z) : \xi)^2 \ge |\xi|^2$. At $z = u(x)$ we have $p = 1$ and $q = \frac{2}{n-2}$, and part 1 gives $\operatorname{div}(A(u) \nabla u) = 0$ for $x \ne 0$. By @exr:esy-hedgehog-power and @prop:esb-powers $u$ is in $H^1(B_1; \mathbb{R}^n)$. The point $0$ is treated as in the proof of @thm:esy-de-giorgi: test functions that are $0$ near $0$ are dense in $H_0^1(B_1; \mathbb{R}^n)$.
-
-*Part 3.* $|B|^2 = n p^2 + 2pq + q^2$. For $n = 3$ the condition is $q = \frac{1 + p^2}{p}$, and so $|B|^2 = 6 p^2 + 4 + \frac{1}{p^2}$. The least value is $4 + 2\sqrt6 = 8.899$, for $p^2 = \frac{1}{\sqrt6}$. Along the solution $a_1 = 1 + |B|^2 = 5 + 2\sqrt6 = 9.899$. The choice $p = 1$, $q = 2$ has $a_1 = 12$.
 :::
 
 ::: solution exr:esy-plancherel
@@ -159,9 +151,6 @@ Insert this into @eq:esy-garding-constant, divide by $k^2$ and let $k \to \infty
 *Part 2.* From $\widehat{\partial_j u^\beta} = 2\pi i \xi_j \hat u^\beta$ and $A \nabla u : \nabla u = \lambda (\operatorname{div} u)^2 + 2\mu |e(u)|^2$ we get
 $$ \int A \nabla u : \nabla u \, dx = 4\pi^2 \int \big( \mu |\xi|^2 |\hat u|^2 + (\lambda + \mu) |\xi \cdot \hat u|^2 \big) \, d\xi , $$
 since $2 |\operatorname{sym}(\hat u \otimes \xi)|^2 = |\hat u|^2 |\xi|^2 + |\xi \cdot \hat u|^2$, also for complex $\hat u$. By the inequality of Cauchy and Schwarz $|\xi \cdot \hat u|^2 \le |\xi|^2 |\hat u|^2$. So the bracket is at least $\min(\mu, \lambda + 2\mu) \, |\xi|^2 |\hat u|^2$, and $4\pi^2 \int |\xi|^2 |\hat u|^2 \, d\xi = \int |\nabla u|^2 \, dx$.
-
-*Part 3.* With $M(\xi)$ from the proof of @thm:esy-garding the transform of $\operatorname{div}(A \nabla u)$ is $-4\pi^2 M(\xi) \hat u(\xi)$. For $z \in \mathbb{C}^N$ we saw $\operatorname{Re} (M z \cdot \bar z) \ge a_0 |\xi|^2 |z|^2$, and so $|Mz| \ge a_0 |\xi|^2 |z|$. By Plancherel's theorem
-$$ \lVert \operatorname{div}(A \nabla u) \rVert^2 \ge 16 \pi^4 a_0^2 \int |\xi|^4 |\hat u|^2 \, d\xi = a_0^2 \, \lVert D^2 u \rVert^2 . $$
 :::
 
 ::: solution exr:esy-no-maximum
@@ -182,9 +171,9 @@ The form $|w|_a^2 = a w \cdot w$ is the square of a norm. So $|\nabla v|_a \le \
 
 *Part 2.* For $\varepsilon \to 0$ we have $v \to |u|$ in $L^2$, and $|\nabla v|$ is bounded in $L^2$. So $\nabla v \to \nabla |u|$ weakly along a sequence, and the inequality stays true in the limit. The bound is @thm:edg-bounded for the subsolution $|u|$. It is a statement about one function, so $C$ depends only on $n$, $a_0$ and $a_1$.
 
-*Part 3.* This is @thm:emx-weak-solutions for the subsolution $|u|$ and $k_0 = K$. The values of $u$ cannot leave the ball of radius $K$, although each equation alone gives only $|u^\alpha| \le K$.
+*Part 3.* This is @thm:emx-weak-solutions for the subsolution $|u|$ and $k_0 = K$. The values of $u$ cannot leave the ball of radius $K$, although each single equation gives only $|u^\alpha| \le K$.
 
-*Part 4.* In the sum: $\sum_\alpha t^\alpha a \nabla u^\alpha = a \nabla v$. With different matrices $a^\alpha$ the first integral does not depend on $\nabla v$ alone. Each component is still bounded, by @thm:edg-bounded, but $|u|$ need not have a maximum principle.
+*Part 4.* In the sum: $\sum_\alpha t^\alpha a \nabla u^\alpha = a \nabla v$. With different matrices $a^\alpha$ the first integral depends on more than $\nabla v$. Each component is still bounded, by @thm:edg-bounded, but $|u|$ need not have a maximum principle.
 :::
 
 ::: solution exr:esy-harmonic-map

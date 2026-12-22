@@ -29,14 +29,14 @@ Let $n = N = 2$ and $t \in \mathbb{R}$, and let $A_t$ be the constant symmetric 
 The form $|\xi|^2 + t \det \xi = x^2 + y^2 + t \, xy$ on the matrices with the diagonal entries $x$ and $y$ and zeros elsewhere. The two thick lines are the matrices of rank $1$. (a) For $t = 1$ all level sets are ellipses. (b) For $t = 3$ the form is negative in the shaded region. The lines of rank $1$ lie outside of it.
 :::
 
-Part 3 says that the energy does not see the determinant if the boundary values are zero. For $t = 3$ the integrand is negative for some matrices, and the integral is still at least $\int |\nabla u|^2$. For systems a good integral does not need a good integrand.
+Part 3 says that the energy does not see the determinant if the boundary values are zero. For $t = 3$ the integrand is negative for some matrices, and the integral is still at least $\int |\nabla u|^2$.
 
 ::: example ex:esy-determinant (Three systems that are one)
 Write $A_t$ out. The entries of $A_t \xi$ are
 $$ (A_t \xi)_1^1 = \xi_1^1 + \tfrac t2 \xi_2^2 , \quad (A_t \xi)_2^1 = \xi_2^1 - \tfrac t2 \xi_1^2 , \quad (A_t \xi)_1^2 = \xi_1^2 - \tfrac t2 \xi_2^1 , \quad (A_t \xi)_2^2 = \xi_2^2 + \tfrac t2 \xi_1^1 . $$
 For smooth $u$ the first equation is $-\Delta u^1 - \frac t2 (\partial_1 \partial_2 u^2 - \partial_2 \partial_1 u^2) = -\Delta u^1$. So the system is $-\Delta u = f$ for all $t$. The coefficients of a system are not determined by the differential equations.
 
-For $t = 1$ the least value of the form on unit matrices is $\frac12$. For $t = 3$ it is $-\frac12$, at $\xi = \frac{1}{\sqrt2} \operatorname{diag}(1, -1)$. For $p \otimes q$ with $|p| = |q| = 1$ the value is $1$ in both cases. With the Legendre condition we would not see that $t = 3$ is as good as $t = 0$.
+For $t = 1$ the least value of the form on unit matrices is $\frac12$. For $t = 3$ it is $-\frac12$, at $\xi = \frac{1}{\sqrt2} \operatorname{diag}(1, -1)$. With the Legendre condition we would not see that $t = 3$ is as good as $t = 0$.
 :::
 
 ## Gårding's inequality
@@ -73,7 +73,7 @@ $$ \int A \nabla u : \nabla u \, dx = \sum_k \int A (G_k - Q_k) : (G_k - Q_k) \,
 By Step 2 for $v = \zeta_k u$, and since $2 a_1 |G_k| |Q_k| \le \frac{a_0}{4} |G_k|^2 + \frac{4 a_1^2}{a_0} |Q_k|^2$, the right side is at least $\frac{a_0}{2} \sum_k \int |G_k|^2 \, dx - C \sum_k \int |Q_k|^2 \, dx$. By @eq:esy-partition and $\sum_k |Q_k|^2 \le C |u|^2$ this is at least the right side of @eq:esy-garding.
 :::
 
-The proof uses the Fourier transform at one place only, for a constant matrix. The last term cannot be omitted for variable coefficients. In the plane take $A_{t(x)}$ from @prop:esy-separate with $t(x) = k \, \tau(x)$. If $\tau$ is not constant, then $\int \tau \det \nabla u \, dx \ne 0$ for some $u \in C_c^\infty(U; \mathbb{R}^2)$, and with $k$ of the right sign and large the energy of this $u$ is negative. The condition @eq:esy-hadamard is also necessary: @exr:esy-plancherel derives it from @eq:esy-garding-constant.
+The last term cannot be omitted for variable coefficients. In the plane take $A_{t(x)}$ from @prop:esy-separate with $t(x) = k \, \tau(x)$. If $\tau$ is not constant, then $\int \tau \det \nabla u \, dx \ne 0$ for some $u \in C_c^\infty(U; \mathbb{R}^2)$, and with $k$ of the right sign and large the energy of this $u$ is negative. The condition @eq:esy-hadamard is also necessary: @exr:esy-plancherel derives it from @eq:esy-garding-constant.
 
 ::: corollary cor:esy-existence (Existence for zero boundary values)
 Let $U$ be bounded with the diameter $d$, let $f \in L^2(U; \mathbb{R}^N)$ and $F \in L^2(U; \mathbb{R}^{N \times n})$. Let $A$ satisfy the Legendre condition, or be constant and satisfy the Legendre-Hadamard condition, with $a_0$. Then $-\operatorname{div}(A \nabla u) = f - \operatorname{div} F$ has exactly one weak solution $u \in H_0^1(U; \mathbb{R}^N)$, and
@@ -84,11 +84,10 @@ $$ \lVert \nabla u \rVert \le \frac{1}{a_0} \Big( \lVert F \rVert + \frac d\pi \
 In both cases the form $a(u, v) = \int A \nabla u : \nabla v \, dx$ satisfies $a(u, u) \ge a_0 \lVert \nabla u \rVert^2$, by @eq:esy-legendre or by @eq:esy-garding-constant. By @prop:psv-poincare $\lVert u \rVert \le \frac d\pi \lVert \nabla u \rVert$, so the form is coercive on $H_0^1(U; \mathbb{R}^N)$, and @thm:hilb-lax-milgram applies. Test with $u$: $a_0 \lVert \nabla u \rVert^2 \le \lVert F \rVert \lVert \nabla u \rVert + \lVert f \rVert \frac d\pi \lVert \nabla u \rVert$.
 :::
 
-For continuous $A$ and the Legendre-Hadamard condition Gårding's inequality gives the same for $-\operatorname{div}(A \nabla u) + mu$ if $m > C$. For $m = 0$ the proof of @thm:ewk-fredholm goes through: it needs only @eq:esy-garding and the compactness of $H_0^1(U; \mathbb{R}^N) \to L^2(U; \mathbb{R}^N)$. So either the problem has exactly one solution for all data, or the problem without data has a solution $u \ne 0$.
+For continuous $A$ and the Legendre-Hadamard condition Gårding's inequality gives the same for $-\operatorname{div}(A \nabla u) + mu$ if $m > C$. For $m = 0$ the alternative of @thm:ewk-fredholm holds, with the same proof.
 
 ::: check chk:esy-ellipticity
 1. For which $t$ does $|\xi|^2 + t \, \xi_1^1 \xi_2^2$ satisfy the condition of Legendre and Hadamard in the plane? Compare with $|\xi|^2 + t \det \xi$.
 2. In Step 3, why is $\sum_k \zeta_k^2 = 1$ a better choice than $\sum_k \zeta_k = 1$?
-3. Which step in the proof of @thm:esy-garding fails if $A$ has a jump?
-4. Does @eq:esy-garding-constant hold for all $u \in H^1(U; \mathbb{R}^N)$? Test $A_3$ of @prop:esy-separate with a linear function.
+3. Does @eq:esy-garding-constant hold for all $u \in H^1(U; \mathbb{R}^N)$? Test $A_3$ of @prop:esy-separate with a linear function.
 :::

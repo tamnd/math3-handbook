@@ -172,32 +172,37 @@ type Body struct {
 
 // region elastic
 
+// element adds the forces of one triangle to w. Its nodes are k, v is the
+// displacement, and g has the gradients of the three hat functions times h.
+func (p Body) element(w, v [][2]float64, k [3]int, g [3][2]float64) {
+	var d [2][2]float64
+	for c := 0; c < 3; c++ {
+		for a := 0; a < 2; a++ {
+			d[a][0] += v[k[c]][a] * g[c][0]
+			d[a][1] += v[k[c]][a] * g[c][1]
+		}
+	}
+	tr, sh := p.Lambda*(d[0][0]+d[1][1]), p.Mu*(d[0][1]+d[1][0])
+	s := [2][2]float64{{tr + 2*p.Mu*d[0][0], sh}, {sh, tr + 2*p.Mu*d[1][1]}}
+	for c := 0; c < 3; c++ {
+		for a := 0; a < 2; a++ { // the area is h^2/2, the factors h cancel
+			w[k[c]][a] += (s[a][0]*g[c][0] + s[a][1]*g[c][1]) / 2
+		}
+	}
+}
+
+// endregion
+
 // Forces applies the matrix of plane elasticity: v[k] is the displacement of
 // the node k, and the result has the integral of stress : strain for the hat
 // functions. No matrix is stored.
 func (p Body) Forces(v [][2]float64) [][2]float64 {
 	w, m := make([][2]float64, len(v)), p.N+1
-	add := func(k [3]int, g [3][2]float64) { // one triangle, g = h grad(hat)
-		var d [2][2]float64
-		for c := 0; c < 3; c++ {
-			for a := 0; a < 2; a++ {
-				d[a][0] += v[k[c]][a] * g[c][0]
-				d[a][1] += v[k[c]][a] * g[c][1]
-			}
-		}
-		tr, sh := p.Lambda*(d[0][0]+d[1][1]), p.Mu*(d[0][1]+d[1][0])
-		s := [2][2]float64{{tr + 2*p.Mu*d[0][0], sh}, {sh, tr + 2*p.Mu*d[1][1]}}
-		for c := 0; c < 3; c++ {
-			for a := 0; a < 2; a++ { // the area is h^2/2, the factors h cancel
-				w[k[c]][a] += (s[a][0]*g[c][0] + s[a][1]*g[c][1]) / 2
-			}
-		}
-	}
 	for j := 0; j < p.N; j++ {
 		for i := 0; i < p.N; i++ {
 			k := j*m + i
-			add([3]int{k, k + 1, k + m}, [3][2]float64{{-1, -1}, {1, 0}, {0, 1}})
-			add([3]int{k + m + 1, k + m, k + 1}, [3][2]float64{{1, 1}, {-1, 0}, {0, -1}})
+			p.element(w, v, [3]int{k, k + 1, k + m}, [3][2]float64{{-1, -1}, {1, 0}, {0, 1}})
+			p.element(w, v, [3]int{k + m + 1, k + m, k + 1}, [3][2]float64{{1, 1}, {-1, 0}, {0, -1}})
 		}
 	}
 	for k := range w {
@@ -207,8 +212,6 @@ func (p Body) Forces(v [][2]float64) [][2]float64 {
 	}
 	return w
 }
-
-// endregion
 
 // Solve gives the displacement of the body, clamped on its whole boundary, for
 // the load f, by conjugate gradients.

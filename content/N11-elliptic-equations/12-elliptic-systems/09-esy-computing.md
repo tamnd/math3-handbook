@@ -93,55 +93,38 @@ For the hedgehog $\frac{x}{|x|}$ at $0$, for the hedgehog at a point $e$ with $|
 | $\frac14$ | $25.13$ | $0.530$ | $50.86$ |
 | $\frac18$ | $25.13$ | $0.131$ | $61.43$ |
 
-The computed values agree with the first two columns to three digits. In the second column the energy falls by the factor $4$ if the radius is halved, as $r^2$ does. By @lem:esy-small-energy we could stop at the first radius where the energy is below $\varepsilon$. In the first column no radius helps. In the last column we have $E(0, r) = 4\pi \, \frac{2 + (1 - \gamma)^2}{3 - 2\gamma} \, r^{2 - 2\gamma}$, which goes to infinity.
+The computed values agree with the first two columns to three digits. In the second column the energy falls by the factor $4$ if the radius is halved, as $r^2$ does. In the last column we have $E(0, r) = 4\pi \, \frac{2 + (1 - \gamma)^2}{3 - 2\gamma} \, r^{2 - 2\gamma}$, which goes to infinity.
 :::
 
 ## An elastic plate
 
-For linear elasticity in the plane we use linear elements, as in Chapter 3 for one equation. The unknowns are the two components of the displacement at each node. The matrix has the form @eq:esy-elastic-weak for the hat functions, and @thm:esy-korn shows that it is positive.
+For linear elasticity in the plane we use linear elements, as in Chapter 3. The unknowns are the two components of the displacement at each node, and @thm:esy-korn shows that the matrix is positive.
 
 ::: algorithm alg:esy-elastic (Plane elasticity with linear elements)
 Input: the numbers $\lambda$ and $\mu$, a load $f$, and $N$. The unit square is divided into $N^2$ squares of side $h = \frac1N$, and each square into two triangles. Output: the displacement at the nodes, if the boundary is clamped.
 1. For each triangle compute the constant gradient of $u$ from its three nodes, then the strain and the stress $\sigma = \lambda (\operatorname{div} u) I + 2\mu e(u)$.
 2. The force at the node $k$ is the sum over the triangles at $k$ of $|T| \, \sigma \nabla \psi_k$, where $\psi_k$ is the hat function. At the boundary set it to $0$.
-3. Solve forces $=$ loads $h^2 f$ by conjugate gradients. Each step needs only the forces of step 2, and no matrix is stored.
+3. Solve forces $=$ loads $h^2 f$ by conjugate gradients. Each step needs only the forces of step 2.
 :::
 
 ```go file=examples/N11/systems/systems.go region=elastic
-// Forces applies the matrix of plane elasticity: v[k] is the displacement of
-// the node k, and the result has the integral of stress : strain for the hat
-// functions. No matrix is stored.
-func (p Body) Forces(v [][2]float64) [][2]float64 {
-    w, m := make([][2]float64, len(v)), p.N+1
-    add := func(k [3]int, g [3][2]float64) { // one triangle, g = h grad(hat)
-        var d [2][2]float64
-        for c := 0; c < 3; c++ {
-            for a := 0; a < 2; a++ {
-                d[a][0] += v[k[c]][a] * g[c][0]
-                d[a][1] += v[k[c]][a] * g[c][1]
-            }
-        }
-        tr, sh := p.Lambda*(d[0][0]+d[1][1]), p.Mu*(d[0][1]+d[1][0])
-        s := [2][2]float64{{tr + 2*p.Mu*d[0][0], sh}, {sh, tr + 2*p.Mu*d[1][1]}}
-        for c := 0; c < 3; c++ {
-            for a := 0; a < 2; a++ { // the area is h^2/2, the factors h cancel
-                w[k[c]][a] += (s[a][0]*g[c][0] + s[a][1]*g[c][1]) / 2
-            }
+// element adds the forces of one triangle to w. Its nodes are k, v is the
+// displacement, and g has the gradients of the three hat functions times h.
+func (p Body) element(w, v [][2]float64, k [3]int, g [3][2]float64) {
+    var d [2][2]float64
+    for c := 0; c < 3; c++ {
+        for a := 0; a < 2; a++ {
+            d[a][0] += v[k[c]][a] * g[c][0]
+            d[a][1] += v[k[c]][a] * g[c][1]
         }
     }
-    for j := 0; j < p.N; j++ {
-        for i := 0; i < p.N; i++ {
-            k := j*m + i
-            add([3]int{k, k + 1, k + m}, [3][2]float64{{-1, -1}, {1, 0}, {0, 1}})
-            add([3]int{k + m + 1, k + m, k + 1}, [3][2]float64{{1, 1}, {-1, 0}, {0, -1}})
+    tr, sh := p.Lambda*(d[0][0]+d[1][1]), p.Mu*(d[0][1]+d[1][0])
+    s := [2][2]float64{{tr + 2*p.Mu*d[0][0], sh}, {sh, tr + 2*p.Mu*d[1][1]}}
+    for c := 0; c < 3; c++ {
+        for a := 0; a < 2; a++ { // the area is h^2/2, the factors h cancel
+            w[k[c]][a] += (s[a][0]*g[c][0] + s[a][1]*g[c][1]) / 2
         }
     }
-    for k := range w {
-        if i, j := k%m, k/m; i == 0 || j == 0 || i == p.N || j == p.N {
-            w[k] = [2]float64{} // clamped
-        }
-    }
-    return w
 }
 ```
 
@@ -154,12 +137,11 @@ A force in the second direction is needed, although nothing moves in this direct
 | --- | --- | --- | --- | --- |
 | error | $0.0250$ | $0.00627$ | $0.00157$ | $0.00039$ |
 
-It falls by the factor $4$ with each step, as for one equation with a smooth solution. A test with random displacements at the inner nodes shows Korn's inequality for the elements: the energy $\int |\nabla v|^2 \, dx$ is never more than $2 \int |e(v)|^2 \, dx$. It cannot be, because these $v$ are functions in $H_0^1$.
+It falls by the factor $4$ with each step, as for one equation with a smooth solution. A test with random displacements at the inner nodes shows Korn's inequality for the elements: the energy $\int |\nabla v|^2 \, dx$ is never more than $2 \int |e(v)|^2 \, dx$.
 :::
 
 ::: check chk:esy-computing
 1. Why does the step $h$ in @ex:esy-residual-table grow with $|x|$?
 2. Derive the slope of the residual at $t = 0$ from @eq:esy-residual for $n = 3$, and compare with the table.
 3. Compute $E(0, \frac{1}{16})$ for De Giorgi's field from the value at $\frac18$.
-4. What does the matrix of @alg:esy-elastic do to a rigid motion, if the boundary is not clamped?
 :::

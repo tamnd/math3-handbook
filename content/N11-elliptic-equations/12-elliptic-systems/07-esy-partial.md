@@ -8,7 +8,7 @@ Let $u \in H^1(U; \mathbb{R}^N)$ and $B_r(x) \subset U$. We measure the energy i
 $$ E(x, r) = r^{2 - n} \int_{B_r(x)} |\nabla u|^2 \, dy . $$ {#eq:esy-scaled-energy}
 This number does not depend on the unit of length: for $v(y) = u(x + ry)$ it is $\int_{B_1} |\nabla v|^2 \, dy$. By Poincaré's inequality it bounds the mean square of $u - u_{x,r}$, where $u_{x,r}$ is the mean of $u$ over $B_r(x)$:
 $$ \frac{1}{|B_r|} \int_{B_r(x)} |u - u_{x,r}|^2 \, dy \le C_P \, E(x, r) , \qquad C_P = C_P(n) . $$ {#eq:esy-poincare}
-For the hedgehog $E(0, r) = 8\pi$ for all $r$. At all other points $E(x, r) \to 0$. We will show that this is the general picture. If $E(x, r)$ is small for *one* radius, then it goes to $0$ like a power of the radius. And it can stay away from $0$ only on a small set.
+For the hedgehog $E(0, r) = 8\pi$ for all $r$. At all other points $E(x, r) \to 0$. This is the general picture. If $E(x, r)$ is small for *one* radius, then it goes to $0$ like a power of the radius, and it can stay away from $0$ only on a small set.
 
 In this section $A(x, z)$ depends on $x \in U$ and $z \in \mathbb{R}^N$. We assume the Legendre condition with $a_0$, the bound $a_1$, and that the coefficients are uniformly continuous on $U \times \mathbb{R}^N$. Then there is an increasing concave function $\chi \colon [0, \infty) \to [0, 2 a_1]$ with $\chi(t) \to 0$ as $t \to 0$ and
 $$ |A(x, z) - A(y, w)| \le \chi \big( |x - y|^2 + |z - w|^2 \big) . $$ {#eq:esy-modulus}
@@ -83,13 +83,13 @@ $$ \int_{B_r(y)} |u - u_{y,r}|^2 \, dx \le \omega_n r^n \, C_P \, E(y, r) \le C 
 This is the hypothesis of @thm:esc-campanato for each component, with $V = B_\rho(x_0)$. So $u$ is Hölder continuous with the exponent $\gamma$ near $x_0$. A compact subset of $U \setminus S$ is covered by finitely many such balls.
 :::
 
-This kind of result is called **partial regularity**: the solution is regular outside of a closed set that is small. The set $S$ is the **singular set** of $u$. It is also the set of the points that have no neighborhood where $u$ is continuous. Indeed, if $u$ is continuous near $x$, then @lem:esy-caccioppoli (a) with $m = u(x)$ gives $E(x, r) \le C \sup_{B_{2r}(x)} |u - u(x)|^2 \to 0$.
+This kind of result is called **partial regularity**: the solution is regular outside of a closed set that is small. The set $S$ is the **singular set** of $u$. It is also the set of the points that have no neighborhood where $u$ is continuous. Indeed, if $u$ is continuous near $x$, then @lem:esy-caccioppoli (a) with $m = u(x)$ gives $E(x, r) \le C \sup_{B_{2r}(x)} |u - u(x)|^2 \to 0$. @fig:esy-density compares regular and singular points.
 
 ::: figure fig:esy-density {fig=n11-esy-density width=0.95}
 The scaled energy for $n = 3$ on logarithmic axes. (a) The hedgehog $\frac{x}{|x|}$: at the singular point $E(0, r) = 8\pi$ for all $r$, and at a point $x$ with $|x| = 1$ it falls like $r^2$. (b) De Giorgi's field $x |x|^{-\gamma}$ at $0$: here $E(0, r) = 34.86 \, r^{2 - 2\gamma}$ grows as $r \to 0$.
 :::
 
-What does the theorem say about the examples? For the hedgehog $S = \{0\}$, and $\mathcal{H}^{n-2}(\{0\}) = 0$ for $n \ge 3$. In De Giorgi's example $S = \{0\}$ too. But this linear system is not covered by the theorem, since $A(x)$ is not continuous. For a linear system with continuous coefficients there is no term with $u$ in $g$, the smallness of $\kappa$ is a condition on $R$ only, and $S$ is empty.
+For the hedgehog $S = \{0\}$, and $\mathcal{H}^{n-2}(\{0\}) = 0$ for $n \ge 3$. De Giorgi's field has $S = \{0\}$ too, but the theorem does not cover its system, since $A(x)$ is not continuous. For a linear system with continuous coefficients there is no term with $u$ in $g$, the smallness of $\kappa$ is a condition on $R$ only, and $S$ is empty.
 
 ::: remark rem:esy-partial-better (Refinements)
 1. If $u$ is bounded, then it is enough that $A$ is continuous on $\bar U \times \mathbb{R}^N$ with bounded $U$. The values of $A$ for large $|z|$ play no role.

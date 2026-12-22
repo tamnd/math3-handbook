@@ -12,7 +12,7 @@ A square under three linear displacements. (a) The shear $u(x) = (s x_2, 0)$ wit
 
 We have $|\operatorname{sym}(p \otimes q)|^2 = \frac12 |p|^2 |q|^2 + \frac12 (p \cdot q)^2$ and $\operatorname{tr}(p \otimes q) = p \cdot q$, and so
 $$ A (p \otimes q) : (p \otimes q) = \mu \, |p|^2 |q|^2 + (\lambda + \mu) (p \cdot q)^2 . $$ {#eq:esy-lame-hadamard}
-With $s = (p \cdot q)^2 / (|p|^2 |q|^2) \in [0, 1]$ the least value for $|p| = |q| = 1$ is at $s = 0$ or at $s = 1$. So the Legendre-Hadamard condition holds if and only if $\mu > 0$ and $\lambda + 2\mu > 0$, with the constant $a_0 = \min(\mu, \lambda + 2\mu)$. These two numbers have a meaning. Divided by the density of the material, they are the squares of the speeds of the two kinds of waves in the body, with a displacement across the direction of the wave and along it.
+With $s = (p \cdot q)^2 / (|p|^2 |q|^2) \in [0, 1]$ the least value for $|p| = |q| = 1$ is at $s = 0$ or at $s = 1$. So the Legendre-Hadamard condition holds if and only if $\mu > 0$ and $\lambda + 2\mu > 0$, with the constant $a_0 = \min(\mu, \lambda + 2\mu)$. Divided by the density of the material, $\mu$ and $\lambda + 2\mu$ are the squares of the speeds of the two kinds of waves in the body, with a displacement across the direction of the wave and along it.
 
 For constant $\lambda$ and $\mu$ the existence of solutions now follows from @cor:esy-existence. But a machine part consists of several materials, and then $\lambda$ and $\mu$ jump. Neither @cor:esy-existence nor Gårding's inequality applies. The energy bounds the strain, and we need a bound of the gradient by the strain.
 
@@ -48,7 +48,7 @@ $$ a(u, u) \ge m_0 \int_U |e(u)|^2 \, dx \ge \frac{m_0}{2} \, \lVert \nabla u \r
 With $\lVert u \rVert \le \frac d\pi \lVert \nabla u \rVert$ (@prop:psv-poincare) the form is coercive, and @thm:hilb-lax-milgram gives $u$. Test with $u$ for the bound. The form is symmetric. For $v = u + w$ the energy is the energy of $u$ plus $\frac12 a(w, w)$, and this is positive for $w \ne 0$.
 :::
 
-Which conditions on $\lambda$ and $\mu$ are natural? The Legendre-Hadamard condition allows $\lambda > -2\mu$, and the corollary needs $\lambda > -\frac2n \mu$. Between the two, a clamped body with constant $\lambda$ and $\mu$ is stable, but a free piece of it is not. The energy density is negative for $u(x) = x$.
+The Legendre-Hadamard condition allows $\lambda > -2\mu$, and the corollary needs $\lambda > -\frac2n \mu$. Between the two the energy density of $u(x) = x$ is negative. A clamped body with constant $\lambda$ and $\mu$ is then stable, but a free piece of it is not.
 
 ## A bar under tension
 
@@ -57,14 +57,14 @@ A bar $0 < x_1 < \ell$ has any cross section in the variables $x_2$, $x_3$. It i
 
 The strain is $\varepsilon \operatorname{diag}(1, -\nu, -\nu)$, and the stress is constant and diagonal, so $\operatorname{div} \sigma = 0$. The sides are free if $\sigma_{22} = \sigma_{33} = 0$, that is $\lambda (1 - 2\nu) = 2\mu\nu$. So
 $$ \nu = \frac{\lambda}{2 (\lambda + \mu)} , \qquad T = \sigma_{11} = E \varepsilon , \quad E = \lambda (1 - 2\nu) + 2\mu = \frac{\mu (3\lambda + 2\mu)}{\lambda + \mu} . $$ {#eq:esy-young}
-The number $E$ is *Young's modulus*, and $\nu$ is *Poisson's ratio*. They can be measured with this experiment, and then $\lambda$ and $\mu$ are known.
+The number $E$ is *Young's modulus*, and $\nu$ is *Poisson's ratio*.
 
 For a steel with $\lambda = 121$ GPa and $\mu = 81$ GPa we get $\nu = 0.2995$ and $E = 210.5$ GPa. A pull of $0.1$ GPa, which is the weight of about one ton on each square centimeter, makes a bar of $1$ m longer by $0.1 / 210.5$ m, which is $0.475$ mm. A bar $1$ cm thick becomes thinner by $1.4$ millionths of a meter.
 :::
 
 The conditions of the corollary for $n = 3$ are $\mu > 0$ and $3\lambda + 2\mu > 0$. They hold if and only if $E > 0$ and $-1 < \nu < \frac12$. For $\nu \to \frac12$ we have $\lambda \to \infty$, and in the limit the body keeps its volume, as rubber almost does.
 
-The bar in the example is not clamped on its whole boundary. For such problems Korn's inequality must hold without zero boundary values, and then it needs another form.
+The bar is not clamped on its whole boundary. For such problems Korn's inequality needs another form.
 
 ::: remark rem:esy-korn-second (Korn's inequality without boundary values)
 Let $U$ be a bounded and connected Lipschitz domain. There is a constant $C$ that depends only on $U$ such that for all $u \in H^1(U; \mathbb{R}^n)$
@@ -76,5 +76,4 @@ where $W$ is the antisymmetric part of the mean value of $\nabla u$ over $U$. So
 1. Compute both sides of @eq:esy-korn-identity for $u = \nabla \psi$ with $\psi \in C_c^\infty(U)$. How large is $\int |\nabla u|^2 / \int |e(u)|^2$?
 2. Let $u(x) = Wx$ with an antisymmetric matrix $W \ne 0$. Which hypothesis of @thm:esy-korn fails?
 3. Compute $\nu$ and $E$ for $\lambda = \mu$ and for $\lambda = 0$.
-4. Which bound on $\lambda$ does @cor:esy-elasticity need for $n = 2$?
 :::
