@@ -77,5 +77,5 @@ You can read the book in order. The paths below are shorter, and each one leads 
 - The core path, for one semester: Chapters 1 to 5 and 7 to 9, and Sections 10.1 to 10.4.
 - The short path to the milestone: Chapters 1 and 2, Sections 3.1 to 3.5, 4.1 to 4.3, 7.1 and 7.2, and Chapters 8 to 10.
 - The Lie group path, toward G12 Lie Groups and the volumes on physics: Chapters 1 to 3, 5 and 12, and Section 7.3.
-- The path toward G8 Riemannian Geometry: Chapters 1 to 7 and Section 9.7.
+- The path toward G8 Riemannian Geometry: Chapters 1 to 10, Sections 11.1 to 11.4, and Chapter 12.
 - The computing path: the sections of each chapter that carry Go programs, each after the sections before it in its chapter, with the Compute exercises.

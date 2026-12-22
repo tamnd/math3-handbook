@@ -1,0 +1,13 @@
+key: gallot2004
+type: book
+authors: [Sylvestre Gallot, Dominique Hulin, Jacques Lafontaine]
+title: Riemannian Geometry
+edition: 3
+series: Universitext
+publisher: Springer
+address: Berlin
+year: 2004
+isbn: 978-3-540-20493-0
+doi: 10.1007/978-3-642-18855-8
+open: false
+note: A graduate text with many exercises and solutions. Chapter 2 treats Riemannian metrics with their examples, geodesics and the first facts on completeness.
