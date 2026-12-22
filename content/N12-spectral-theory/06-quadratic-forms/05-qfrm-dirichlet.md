@@ -80,6 +80,6 @@ Let $R$ be the box of @ex:qfrm-box and, for $k_j \ge 0$, $c_k(x) = \prod_j \nu_{
 The proof is @exr:qfrm-neumann-box. The domain of $-\Delta_R^N$ is not written with a boundary condition, yet its functions satisfy $\partial_\nu u = 0$ on the faces: the condition comes out of the form instead of being put in. Such a condition is called natural.
 
 ::: check chk:qfrm-dirichlet
-1. Let $v = \chi w$ on the L-shape as in @sec:qfrm-opening. Show that $v \in Q_U$: the functions $\chi G_\varepsilon(w)$ of @lem:qfrm-lattice are smooth with compact support in $U$, and their gradients converge in $L^2$.
+1. Let $v = \chi w$ on the L-shape as in @sec:qfrm-opening. Show that $v \in Q_U$: the functions $\chi G_\varepsilon(w)$, with $G_\varepsilon$ as before @lem:qfrm-lattice, are $C^1$ with compact support in $U$, and their gradients converge in $L^2$.
 2. Show that $\lambda_1$ of the L-shape lies between $\pi^2 / 2$ and $5\pi^2 / 4$, by @prop:qfrm-domain-inclusion with the rectangle $(-1, 1) \times (0, 1)$ inside it and the square $(-1, 1)^2$ around it.
 :::
