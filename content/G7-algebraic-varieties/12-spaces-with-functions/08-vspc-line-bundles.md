@@ -60,10 +60,22 @@ We can count the sections a second time, without the proposition. Let the page $
 
 ::: algorithm alg:vspc-sections (Sections from the transition function)
 Input: $d$, a bound $M$ and a prime $p$. Write one equation over $\mathbb{F}_p$ for each power of $t$ that occurs. Return the dimension $2(M + 1) - r$ of the space of the solutions, where $r$ is the rank of the system.
+:::
 
 ```go file=examples/G7/gluing/gluing.go region=sections
+var rows [][]int
+for e := min(0, d-M); e <= max(M, d); e++ { // the power t^e
+    row := make([]int, 2*(M+1))
+    if 0 <= e && e <= M {
+        row[e] = 1 // the coefficient p_e
+    }
+    if i := d - e; 0 <= i && i <= M {
+        row[M+1+i] = p - 1 // minus the coefficient q_i
+    }
+    rows = append(rows, row)
+}
+return 2*(M+1) - rank(rows, p)
 ```
-:::
 
 With $M = 10$ and $p = 7$ the program returns $1, 2, 3, 4, 5, 6, 7$ for $d = 0, 1, \dots, 6$, and $0$ for negative $d$. This agrees with $\dim S_d = d + 1$.
 

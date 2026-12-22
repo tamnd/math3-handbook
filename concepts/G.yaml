@@ -7543,11 +7543,11 @@
   mathlib: none
 - id: quotient-variety
   term:
-    en: quotient of a variety by a finite group
-    vi: thương của một đa tạp theo một nhóm hữu hạn
+    en: quotient by a finite group
+    vi: thương theo một nhóm hữu hạn
   forms:
-    en: [quotients of varieties by finite groups]
-    vi: [thương của các đa tạp theo các nhóm hữu hạn]
+    en: [quotients by finite groups]
+    vi: [thương theo các nhóm hữu hạn]
   home: G7/12-spaces-with-functions/07-vspc-quotients
   prerequisites: [abstract-variety, group-action, finite-morphism]
   mathlib: none

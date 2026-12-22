@@ -6,7 +6,7 @@ This section is for readers who go on to G13 Schemes. It has no proofs, and noth
 
 ## Three things that a variety does not see {#sec:vspc-g13-link}
 
-The language of this chapter has two standard names. The rule that gives to each open set $U$ the ring $\mathcal{O}_X(U)$, with the conditions on restriction and on local pieces, is a [[sheaf]] of functions on $X$. F6 Category Theory defines sheaves in general, and their elements need not be functions. A *scheme*, the subject of G13, is a space with a sheaf of rings that is glued from affine pieces. The pieces are the spectra $\operatorname{Spec} A$ of rings, with the topology that we know from A7 (@def:prsp-spectrum). There are three differences from a variety.
+The language of this chapter has two standard names. The rule that gives to each open set $U$ the ring $\mathcal{O}_X(U)$, with the conditions on restriction and on local pieces, is a *sheaf* of functions on $X$. F6 Category Theory defines sheaves in general, and their elements need not be functions. A *scheme*, the subject of G13, is a space with a sheaf of rings that is glued from affine pieces. The pieces are the spectra $\operatorname{Spec} A$ of rings, with the topology that we know from A7 (@def:prsp-spectrum). There are three differences from a variety.
 
 *More points.* The points of $\operatorname{Spec} A$ are all prime ideals of $A$. The points of a variety are the maximal ones (@prop:avar-closed-points). A curve in a surface is then a point of the surface as well, and an irreducible variety has one point whose closure is the whole variety.
 
