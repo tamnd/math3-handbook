@@ -1,0 +1,9 @@
+title: "Mặt bậc ba và 27 đường thẳng trên nó"
+budget: 34
+concepts: [cubic-surface, eckardt-point, tritangent-plane, twenty-seven-lines, points-general-position-cubic, double-six, clebsch-diagonal-surface]
+figures: [g7-cubs-clebsch, g7-cubs-opening, g7-cubs-point, g7-cubs-five-planes, g7-cubs-count, g7-cubs-skew, g7-cubs-six-points, g7-cubs-incidence, g7-cubs-double-six, g7-cubs-real, g7-cubs-cayley]
+sources: [reid1988, shafarevich2013, beauville1996, dolgachev2012, hartshorne1977]
+source: content/G7-algebraic-varieties/11-cubic-surfaces/chapter.yaml
+source_hash: "ff862089"
+translator: agent
+reviewed_by: ""
