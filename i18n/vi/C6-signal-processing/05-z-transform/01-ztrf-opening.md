@@ -19,7 +19,7 @@ $$ x[n] = y[n] - a\, x[n-D] . $$ {#eq:ztrf-echo-inverse}
 Vế phải dùng một giá trị của $x$ đã biết. Vậy đây là một bộ lọc đệ quy (@alg:ltis-filter) với đầu vào $y$.
 
 Bộ lọc đệ quy này làm gì với một sai số trong $y$? Xung đơn vị cho $1$ tại thời điểm $0$. Sau $D$ bước nó trở lại với thừa số $-a$, và sau $2D$ bước với thừa số $(-a)^2$. Vậy đáp ứng xung $g$ là
-$$ g[kD] = (-a)^k \quad (k \ge 0), \qquad g[n] = 0 \ \text{với mọi } n \text{ khác} , \qquad \lVert g \rVert_1 = \sum_{k \ge 0} |a|^k . $$ {#eq:ztrf-echo-taps}
+$$ g[kD] = (-a)^k \quad (k \ge 0), \qquad g[n] = 0 \ \text{với mọi chỉ số khác } n , \qquad \lVert g \rVert_1 = \sum_{k \ge 0} |a|^k . $$ {#eq:ztrf-echo-taps}
 Với $|a| < 1$ tổng này là $\frac{1}{1 - |a|}$. Theo @thm:ltis-stability bộ lọc nghịch đảo ổn định, và một sai số có độ lớn không quá $\varepsilon$ trong mỗi $y[n]$ gây ra một sai số không quá $\frac{\varepsilon}{1 - |a|}$ trong mỗi $x[n]$. Với $a = 0.6$ thừa số này là $2.5$. Xem @fig:ztrf-echo.
 
 ## Tiếng vọng to hơn giọng nói
