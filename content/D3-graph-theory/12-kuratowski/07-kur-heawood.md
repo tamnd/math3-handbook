@@ -69,6 +69,9 @@ If $d$ and $d'$ lie in two different face walks, these two walks join into one, 
 The **genus** of a rotation system of a connected graph is $g = (2 - n + m - f)/2$. The genus $\gamma(G)$ of a connected graph $G$ is the least genus of its rotation systems.
 :::
 
+::: lean def:kur-genus
+:::
+
 Glue a polygon onto each face walk of a rotation system of genus $g$. The result is a closed surface, a sphere with $g$ handles, and the graph lies on it without crossings. Rotation systems of genus 0 are the drawings in the plane, and a connected graph is planar if and only if $\gamma(G) = 0$. We do not prove these facts from topology. G. Gonthier's formal proof of the four color theorem takes the equation $n - m + f = 2$ itself as the definition of a plane map [@gonthier2008], and Section 8 returns to this.
 
 The rotation system of $K_4$ with increasing orders has $g = (2 - 4 + 6 - 2)/2 = 1$, so it lies on the torus. The tests in `examples/D3/planarity` try all rotation systems of $K_5$, $K_{3,3}$ and the Petersen graph, and find genus 1 for each.

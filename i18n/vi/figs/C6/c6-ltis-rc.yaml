@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-ltis-rc.py in Vietnamese.
+# Alt: Bên trái là một mạch điện: một nguồn với điện áp u ở bên trái, một điện trở R trên dây phía trên, và một tụ điện C ở bên phải với điện áp v giữa hai bản của nó. Bên phải là một đường cong đi lên từ 0 về phía 1, lúc đầu nhanh rồi sau đó chậm. Sau 1 mili giây nó ở mức 0.632. Các chấm cách nhau một phần tám mili giây nằm trên đường cong.
+"(a)~the circuit": "(a)~mạch điện"
+"(b)~the answer to a step": "(b)~đáp ứng với một bước nhảy"

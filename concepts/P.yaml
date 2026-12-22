@@ -3354,7 +3354,7 @@
 - id: elementary-renewal-theorem
   term:
     en: elementary renewal theorem
-    vi: định lí đổi mới sơ cấp
+    vi: định lý đổi mới sơ cấp
   home: P4/07-renewal-theory/03-renw-elementary
   prerequisites: [renewal-function, stopping-time]
 - id: renewal-equation
@@ -3369,10 +3369,10 @@
 - id: blackwell-renewal-theorem
   term:
     en: Blackwell's renewal theorem
-    vi: định lí đổi mới Blackwell
+    vi: định lý đổi mới Blackwell
   forms:
     en: [Blackwell renewal theorem]
-    vi: [định lí Blackwell về đổi mới]
+    vi: [định lý Blackwell về đổi mới]
   home: P4/07-renewal-theory/04-renw-key
   prerequisites: [renewal-function, positive-recurrent-state]
 - id: directly-riemann-integrable
@@ -3387,13 +3387,13 @@
 - id: key-renewal-theorem
   term:
     en: key renewal theorem
-    vi: định lí đổi mới then chốt
+    vi: định lý đổi mới then chốt
   home: P4/07-renewal-theory/04-renw-key
   prerequisites: [renewal-equation, blackwell-renewal-theorem, directly-riemann-integrable]
 - id: renewal-reward-theorem
   term:
     en: renewal reward theorem
-    vi: định lí đổi mới có thưởng
+    vi: định lý đổi mới có thưởng
   home: P4/07-renewal-theory/06-renw-reward
   prerequisites: [elementary-renewal-theorem]
 - id: regenerative-process
@@ -3426,7 +3426,7 @@
 - id: markov-chain-clt
   term:
     en: central limit theorem for Markov chains
-    vi: định lí giới hạn trung tâm cho xích Markov
+    vi: định lý giới hạn trung tâm cho xích Markov
   home: P4/07-renewal-theory/08-renw-chain-clt
   prerequisites: [positive-recurrent-state, standardized-sum]
 
@@ -3436,7 +3436,7 @@
     vi: phân phối số con
   forms:
     en: [offspring distributions, offspring law, offspring laws]
-    vi: [luật số con]
+    vi: [phân phối của số con]
   home: P4/08-branching-processes/02-brp-criticality
   prerequisites: [branching-process, probability-generating-function]
 - id: subcritical-branching-process
@@ -3469,10 +3469,10 @@
 - id: size-biased-law
   term:
     en: size-biased law
-    vi: luật lệch theo kích thước
+    vi: phân phối thiên lệch theo kích thước
   forms:
     en: [size-biased laws, size-biased distribution]
-    vi: [phân phối lệch theo kích thước]
+    vi: [các phân phối thiên lệch theo kích thước]
   home: P4/08-branching-processes/04-brp-martingale
   prerequisites: [offspring-distribution]
 - id: kesten-stigum-theorem
@@ -3565,6 +3565,89 @@
     vi: [chuyển động Brown nhiều chiều]
   home: P4/10-brownian-construction/07-bmc-dimensions
   prerequisites: [brownian-motion, random-vector]
+
+- id: covariance-function
+  term:
+    en: covariance function
+    vi: hàm hiệp phương sai
+  forms:
+    en: [covariance functions]
+    vi: [hàm tự hiệp phương sai]
+  home: P4/09-gaussian-processes/02-gpr-covariance
+  prerequisites: [gaussian-process, gaussian-random-vector]
+- id: stationary-process
+  term:
+    en: stationary process
+    vi: quá trình dừng
+  forms:
+    en: [stationary processes, strictly stationary process, strictly stationary processes]
+    vi: [quá trình dừng mạnh]
+  home: P4/09-gaussian-processes/03-gpr-stationary
+  prerequisites: [gaussian-process]
+- id: weakly-stationary-process
+  term:
+    en: weakly stationary process
+    vi: quá trình dừng yếu
+  forms:
+    en: [weakly stationary processes, second-order stationary process]
+    vi: [quá trình dừng bậc hai]
+  home: P4/09-gaussian-processes/03-gpr-stationary
+  prerequisites: [stationary-process, covariance-function]
+- id: spectral-measure-process
+  term:
+    en: spectral measure of a stationary process
+    vi: độ đo phổ của quá trình dừng
+  forms:
+    en: [spectral density of a stationary process]
+    vi: [mật độ phổ của quá trình dừng]
+  home: P4/09-gaussian-processes/03-gpr-stationary
+  prerequisites: [weakly-stationary-process, bochner-theorem]
+- id: ornstein-uhlenbeck-process
+  term:
+    en: Ornstein-Uhlenbeck process
+    vi: quá trình Ornstein-Uhlenbeck
+  forms:
+    en: [Ornstein-Uhlenbeck processes]
+    vi: [quá trình Ornstein-Uhlenbeck dừng]
+  home: P4/09-gaussian-processes/04-gpr-ou
+  prerequisites: [stationary-process, brownian-motion, markov-property]
+- id: brownian-bridge
+  term:
+    en: Brownian bridge
+    vi: cầu Brown
+  forms:
+    en: [Brownian bridges]
+    vi: [cầu chuyển động Brown]
+  home: P4/09-gaussian-processes/05-gpr-bridge
+  prerequisites: [brownian-motion, covariance-function]
+- id: fractional-brownian-motion
+  term:
+    en: fractional Brownian motion
+    vi: chuyển động Brown phân thứ
+  forms:
+    en: [fractional Brownian motions]
+    vi: [chuyển động Brown phân số]
+  home: P4/09-gaussian-processes/05-gpr-bridge
+  prerequisites: [brownian-motion, covariance-function]
+- id: karhunen-loeve-expansion
+  term:
+    en: Karhunen-Loève expansion
+    vi: khai triển Karhunen-Loève
+  forms:
+    en: [Karhunen-Loève theorem, Karhunen-Loève expansions]
+    vi: [định lý Karhunen-Loève]
+  home: P4/09-gaussian-processes/06-gpr-karhunen
+  prerequisites: [covariance-function]
+- id: gaussian-process-regression
+  term:
+    en: Gaussian process regression
+    vi: hồi quy quá trình Gauss
+  forms:
+    en: [regression with a Gaussian process]
+    vi: [hồi quy bằng quá trình Gauss]
+  home: P4/09-gaussian-processes/07-gpr-regression
+  prerequisites: [covariance-function, gaussian-random-vector]
+
 - id: blumenthal-zero-one-law
   term:
     en: Blumenthal's 0-1 law

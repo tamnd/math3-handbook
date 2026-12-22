@@ -22,6 +22,9 @@ For five colors the plan fails only when $v$ has five neighbours with five diffe
 Let $c$ be a coloring of a graph $G$, and let $i \ne j$ be two colors. Let $G_{ij}$ be the subgraph of $G$ induced by the vertices of color $i$ or $j$. A **Kempe chain** in the colors $i$ and $j$ is a connected component of $G_{ij}$. For a vertex $u$ of color $i$ or $j$, the Kempe chain of $u$ is the component of $G_{ij}$ that contains $u$.
 :::
 
+::: lean def:col-kempe-chain
+:::
+
 ::: lemma lem:col-kempe-swap (Swapping the colors on a chain)
 Let $c$ be a coloring of $G$, and let $K$ be a Kempe chain in the colors $i$ and $j$. Exchange the colors $i$ and $j$ on the vertices of $K$, and keep all other colors. The result is a coloring of $G$.
 :::

@@ -43,6 +43,9 @@ $$ \lvert A \cup B \cup C \rvert = \lvert A \cup B \rvert + \lvert C \rvert - \l
 The first term is $\lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert$ by @eq:ie-two. The intersection $(A \cup B) \cap C$ is the union of $A \cap C$ and $B \cap C$, and the intersection of these two is $A \cap B \cap C$. So @eq:ie-two gives $\lvert (A \cup B) \cap C \rvert = \lvert A \cap C \rvert + \lvert B \cap C \rvert - \lvert A \cap B \cap C \rvert$. Put the two results together.
 :::
 
+::: lean prop:ie-three-sets
+:::
+
 A second proof looks at the regions of the picture, as in @fig:ie-venn-three. Each element of $A \cup B \cup C$ lies in exactly one of seven regions, and the right side of @eq:ie-three counts the elements of each region exactly once.
 
 ::: figure fig:ie-venn-three {fig=d1-venn-three width=0.7}

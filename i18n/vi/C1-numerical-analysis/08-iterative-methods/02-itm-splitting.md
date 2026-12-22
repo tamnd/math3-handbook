@@ -1,7 +1,7 @@
 ---
 title: Phép tách và sự hội tụ
 source: content/C1-numerical-analysis/08-iterative-methods/02-itm-splitting.md
-source_hash: "7829afaa"
+source_hash: "49b08fa7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Giả sử ta có một phỏng đoán $x$ cho nghiệm của $Ax = b$, và mộ
 Một **phép tách** của một ma trận vuông $A$ là một cách viết $A = M - N$ với $M$ khả nghịch. Phép lặp của phép tách là
 $$ M x_{k + 1} = N x_k + b , \qquad \text{tức là,} \qquad x_{k + 1} = x_k + M^{-1}(b - A x_k) , $$ {#eq:itm-splitting}
 và $G = M^{-1} N = I - M^{-1} A$ là [ma trận lặp]{.idx} của nó.
+:::
+
+::: lean def:itm-splitting
 :::
 
 Hai dạng trong @eq:itm-splitting trùng nhau vì $N = M - A$. Nếu $Ax^{*} = b$ thì $M x^{*} = N x^{*} + b$, nên nghiệm là một điểm bất động. Trừ hai phương trình cho nhau để được sai số $e_k = x^{*} - x_k$:

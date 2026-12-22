@@ -12,7 +12,7 @@ Cuốn sách năm 1932 của Bochner cho các hàm có độ tăng đa thức nh
 
 ## Đi tiếp từ đây
 
-Các Chương 9 và 10 mở rộng phép biến đổi cho các nhóm, nơi nhóm đối ngẫu thay cho các tần số. Tập N13 chứng minh các cận $L^p$ cho các hàm nhân và các tích phân kỳ dị, mà $\operatorname{pv} \frac1x$ là ví dụ đầu tiên. Các không gian Sobolev và các nghiệm cơ bản là những công cụ chính cho phương trình đạo hàm riêng, và lược trở lại trong lý thuyết số cùng với các hàm theta.
+Các Chương 9 và 10 mở rộng phép biến đổi cho các nhóm, nơi nhóm đối ngẫu thay cho các tần số. Tập N13 chứng minh các cận $L^p$ cho các nhân tử và các tích phân kỳ dị, mà $\operatorname{pv} \frac1x$ là ví dụ đầu tiên. Các không gian Sobolev và các nghiệm cơ bản là những công cụ chính cho phương trình đạo hàm riêng, và lược trở lại trong lý thuyết số cùng với các hàm theta.
 
 ## Sách khác
 

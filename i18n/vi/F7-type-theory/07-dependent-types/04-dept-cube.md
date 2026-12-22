@@ -1,7 +1,7 @@
 ---
 title: "Khối lập phương λ"
 source: content/F7-type-theory/07-dependent-types/04-dept-cube.md
-source_hash: "762454e6"
+source_hash: "5e1cdf24"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \dfrac{}{\vdash s_1 : s_2}\ \mathrm{axiom}\ (s_1 : s_2 \in \mathcal{A}) \qqua
 $$ \dfrac{\Gamma \vdash A : s_1 \quad \Gamma, x : A \vdash B : s_2}{\Gamma \vdash \Pi x{:}A.B : s_3}\ \mathrm{product}\ ((s_1, s_2, s_3) \in \mathcal{R}) \qquad \dfrac{\Gamma, x : A \vdash b : B \quad \Gamma \vdash \Pi x{:}A.B : s}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \mathrm{abstraction} $$
 $$ \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \mathrm{application} \qquad \dfrac{\Gamma \vdash t : A \quad \Gamma \vdash B : s \quad A =_\beta B}{\Gamma \vdash t : B}\ \mathrm{conversion} $$
 trong đó $s, s_1, s_2, s_3 \in \mathcal{S}$, và trong các quy tắc khởi đầu và làm yếu biến $x$ chưa được khai báo trong $\Gamma$. Một quy tắc $(s_1, s_2)$ là cách viết tắt của $(s_1, s_2, s_2)$.
+:::
+
+::: lean def:dept-pts
 :::
 
 Quy tắc chuyển đổi chính là quy tắc mà @sec:dept-pi đã ngầm thừa nhận. **Khối lập phương λ** là họ gồm tám hệ kiểu thuần với $\mathcal{S} = \{*, \square\}$, tiên đề $* : \square$, quy tắc $(*, *)$, và một tập con bất kỳ của $(\square, *)$, $(*, \square)$ và $(\square, \square)$. Quy tắc $(*, *)$ tạo ra các kiểu $A \to B$ của phép tính định kiểu đơn giản, và $(\square, *)$ tạo ra các kiểu $\Pi X{:}*.A$ của Hệ F. Quy tắc $(*, \square)$ tạo ra kind (kiểu của một kiểu) $\mathrm{Nat} \to *$ của một họ như $\mathrm{Vec}$, và $(\square, \square)$ tạo ra kind $* \to *$ của các toán tử kiểu. @fig:dept-cube vẽ tám đỉnh.
@@ -49,6 +52,9 @@ Với phần 3, quy nạp theo phép suy dẫn. Trong trường hợp áp dụng
 Với phần 4, định lý Church-Rosser (@thm:ulc-church-rosser) đúng với cùng chứng minh, vì $\Pi$ chỉ là thêm một phép buộc biến. Một phép rút gọn của $\Pi x{:}A.B$ nằm bên trong $A$ và $B$, nên kết quả rút gọn chung là $\Pi x{:}A_2.B_2$ với $A \twoheadrightarrow_\beta A_2$, $A' \twoheadrightarrow_\beta A_2$, $B \twoheadrightarrow_\beta B_2$ và $B' \twoheadrightarrow_\beta B_2$.
 :::
 
+::: lean lem:dept-pts-basic
+:::
+
 ::: theorem thm:dept-subject-reduction (Tính bảo toàn kiểu qua rút gọn)
 Trong mọi hệ kiểu thuần, nếu $\Gamma \vdash t : C$ và $t \to_\beta t'$, thì $\Gamma \vdash t' : C$.
 :::
@@ -68,6 +74,9 @@ Trường hợp còn lại là quy tắc áp dụng khi $t = (\lambda x{:}A.b)\,
 Phần 1 đúng vì một phép suy dẫn với $\mathcal{R}$ chỉ dùng các quy tắc của $\mathcal{R}'$. Với phần 2 ta xét hạng thức đầu tiên; hai hạng thức còn lại tương tự. Với $(\square, *)$ hạng thức có kiểu $\Pi B{:}*.\,B \to B$, vì $(*, *)$ cho $B \to B : *$ trong ngữ cảnh $A : *, B : *$.
 
 Ngược lại, giả sử $A : * \vdash \lambda B{:}*.\,\lambda x{:}B.x : C$. Bổ đề sinh cho một kiểu $D$ của $\lambda x{:}B.x$ trong $\Gamma = A : *, B : *$ với $A : * \vdash \Pi B{:}*.D : s$, rồi $A : * \vdash * : s_1$, $\Gamma \vdash D : s_2$ và một quy tắc $(s_1, s_2, s_3)$. Bổ đề sinh cho $*$ cho $s_1 =_\beta \square$, nên $s_1 = \square$, vì các hạng thức chuẩn tắc khác nhau thì không bằng β. Bổ đề sinh cho λ bên trong cho $D =_\beta B \to B$, và theo Church-Rosser và tính bảo toàn kiểu qua rút gọn, $\Gamma \vdash B \to B : s_2$. Cả hai phần của $B \to B$ đều có loại $*$, và quy tắc duy nhất của khối lập phương bắt đầu bằng $(*, *)$ là $(*, *, *)$, nên $s_2 = *$. Vậy quy tắc $(\square, *)$ thuộc hệ.
+:::
+
+::: lean thm:dept-cube
 :::
 
 ::: algorithm alg:dept-pts (Suy luận kiểu cho một hệ kiểu thuần)

@@ -1,0 +1,9 @@
+title: "Quá trình Gauss"
+budget: 28
+concepts: [covariance-function, stationary-process, weakly-stationary-process, spectral-measure-process, ornstein-uhlenbeck-process, brownian-bridge, fractional-brownian-motion, karhunen-loeve-expansion, gaussian-process-regression]
+figures: [p4-gpr-opening, p4-gpr-map, p4-gpr-kernels, p4-gpr-spectral, p4-gpr-ou, p4-gpr-bridge, p4-gpr-fbm, p4-gpr-karhunen, p4-gpr-posterior, p4-gpr-mauna-loa]
+sources: [wiener1923, uhlenbeckornstein1930, mercer1909, doob1953, mandelbrotvanness1968, rasmussenwilliams2006, noaagml2026, mathlib2026]
+source: content/P4-stochastic-processes/09-gaussian-processes/chapter.yaml
+source_hash: "585b0a1d"
+translator: agent
+reviewed_by: ""

@@ -14,6 +14,9 @@ A **global environment** $\mathcal{E}$ is a finite list of declarations, each of
 A name is declared at most once, and each declaration uses only the constants declared before it. The environment is well formed when, for each declaration, $A$ is a type and $t : A$ in the environment before it, and each inductive declaration satisfies @def:cic-inductive there.
 :::
 
+::: lean def:cic-environment
+:::
+
 The constants of an environment have closed types, so a constant can be used in each context. A definition $c : A := t$ gives the δ-step $c \to_\delta t$.
 
 ::: definition def:cic-judgement (The rules)
@@ -29,6 +32,9 @@ where $\mathcal{E}$ is well formed, $\Gamma$ is a well-formed context in $\mathc
 2. the δ-steps $c \to_\delta t$ for each definition $c : A := t$ of $\mathcal{E}$;
 3. the ι-steps of the recursors of $\mathcal{E}$, as in @def:indt-recursor;
 4. the η-equations $\lambda x{:}A.f\,x \equiv f$, where $x$ is not free in $f$.
+:::
+
+::: lean def:cic-judgement
 :::
 
 The rules for sorts, Π, λ and application are those of the pure type system with the sorts $\mathrm{Sort}\,u$, the axioms $\mathrm{Sort}\,u : \mathrm{Sort}\,(u+1)$ and the rules $(u, v, \mathrm{imax}(u, v))$. The rule for Π has two cases. If $B$ is a proposition, then $v = 0$ and $\Pi x{:}A.B$ is a proposition, whatever the sort of $A$: this is the impredicativity of `Prop`, the rule $(\square, *)$ of the calculus of constructions. Otherwise the level is the maximum, and the hierarchy above `Prop` is predicative: $\Pi x{:}\mathrm{Type}.\,x$ has the type $\mathrm{Type}\,1$, not $\mathrm{Type}$. The axiom $\mathrm{Sort}\,u : \mathrm{Sort}\,u$ would give the paradox of Girard, which Chapter 10 builds.

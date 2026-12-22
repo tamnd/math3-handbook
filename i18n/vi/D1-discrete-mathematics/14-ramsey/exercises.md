@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/14-ramsey/exercises.md
-source_hash: "efed6eb9"
+source_hash: "096ca407"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ Các cách tô màu hữu hạn có thể được kiểm tra bằng máy tính,
 1. Định nghĩa cách tô màu của @ex:ram-k5 thành một hàm `pent : Fin 5 → Fin 5 → Bool`, trong đó `true` nghĩa là đỏ. Chứng minh bằng `decide` rằng không có ba đỉnh phân biệt nào tạo thành một tam giác đơn sắc.
 2. Định nghĩa cách tô màu của @fig:schur-coloring thành một hàm trên các số tự nhiên. Chứng minh bằng `decide` rằng không có $x, y \ge 1$ nào với $x + y \le 13$ mà $x$, $y$ và $x + y$ cùng một màu.
 3. Vì sao trong thực tế cùng phương pháp đó không thể chứng minh $R(4, 5) \le 25$?
+:::
+
+::: lean exr:ram-lean
 :::
 
 ::: exercise exr:ram-infinite-monotone {level=2}

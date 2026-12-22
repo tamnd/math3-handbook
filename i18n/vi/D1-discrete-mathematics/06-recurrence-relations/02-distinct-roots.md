@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi tuyến tính và nghiệm phân biệt
 source: content/D1-discrete-mathematics/06-recurrence-relations/02-distinct-roots.md
-source_hash: "da7a0101"
+source_hash: "7f1668c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các hệ thức truy hồi $T_n = 2T_{n-1} + 1$, $L_n = L_{n-1} + n$ và $F_n =
 Cho $k \ge 1$, cho $c_1, \dots, c_k$ là các số với $c_k \ne 0$, và cho $(f(n))_{n \ge k}$ là một dãy. Quy tắc
 $$ a_n = c_1 a_{n-1} + c_2 a_{n-2} + \dots + c_k a_{n-k} + f(n) \qquad \text{với } n \ge k $$ {#eq:rec-linear}
 là một **hệ thức truy hồi tuyến tính** cấp $k$ với hệ số hằng. Nó thuần nhất khi $f(n) = 0$ với mọi $n$. Một nghiệm là một [[sequence]] $(a_n)_{n \ge 0}$ tuân theo quy tắc với mọi $n \ge k$.
+:::
+
+::: lean def:linear-recurrence
 :::
 
 Quy tắc Fibonacci thuần nhất cấp 2 với $c_1 = c_2 = 1$. Quy tắc tháp Hà Nội có cấp 1, với $c_1 = 2$ và $f(n) = 1$. Quy tắc $D_n = n D_{n-1} + (-1)^n$ của Chương 5 là tuyến tính, nhưng hệ số $n$ của nó không phải hằng số, nên các phương pháp của chương này không áp dụng cho nó. Quy tắc $a_n = a_{n-1}^2$ không tuyến tính. Điều kiện $c_k \ne 0$ nói rằng quy tắc lùi lại đúng $k$ vị trí.
@@ -45,6 +48,9 @@ Biểu thức này bằng không với mọi $n \ge k$ khi và chỉ khi đa th�
 $$ p(x) = x^k - c_1 x^{k-1} - c_2 x^{k-2} - \dots - c_{k-1} x - c_k . $$
 :::
 
+::: lean def:recurrence-characteristic-polynomial
+:::
+
 Hệ số tự do của $p$ là $-c_k \ne 0$, nên 0 không là nghiệm của $p$. Quy tắc $F_n = F_{n-1} + F_{n-2}$ có đa thức đặc trưng $x^2 - x - 1$, và $a_n = 5a_{n-1} - 6a_{n-2}$ có đa thức đặc trưng $x^2 - 5x + 6 = (x - 2)(x - 3)$. Để viết ra $p$, chuyển mọi số hạng của quy tắc sang vế trái, và thay $a_{n-i}$ bằng $x^{k-i}$.
 
 ::: proposition prop:rec-geometric-solution (Nghiệm cấp số nhân)
@@ -53,6 +59,9 @@ Cho $r \ne 0$. Dãy $(r^n)$ là nghiệm của hệ thức truy hồi thuần nh
 
 ::: proof
 Theo phép tính ở trên, quy tắc sai lệch tại $n$ một lượng $r^{n-k} p(r)$, và $r^{n-k} \ne 0$.
+:::
+
+::: lean prop:rec-geometric-solution
 :::
 
 Vậy $2^n$ và $3^n$ là nghiệm của $a_n = 5a_{n-1} - 6a_{n-2}$, và theo @prop:rec-solutions, $b_1 2^n + b_2 3^n$ cũng vậy với mọi số $b_1$ và $b_2$. Đây có phải là tất cả các nghiệm không? Đúng vậy, và lý do là có đủ nhiều nghiệm như thế để khớp với hai giá trị ban đầu bất kỳ.
@@ -70,6 +79,9 @@ Các dãy có dạng này là nghiệm, theo @prop:rec-geometric-solution và ph
 Cho $k = 2$, với các nghiệm $r_1 \ne r_2$, và cho $(a_n)$ là một nghiệm. Ta tìm $b_1$ và $b_2$ với
 $$ b_1 + b_2 = a_0 , \qquad b_1 r_1 + b_2 r_2 = a_1 . $$
 Lấy phương trình thứ hai trừ đi $r_1$ lần phương trình thứ nhất: $b_2 (r_2 - r_1) = a_1 - r_1 a_0$. Vì $r_2 \ne r_1$, điều này cho $b_2$, và khi đó $b_1 = a_0 - b_2$. Với các số này, dãy $b_1 r_1^n + b_2 r_2^n$ là một nghiệm có cùng hai số hạng đầu với $(a_n)$. Theo phần 1 của @prop:rec-solutions, hai dãy bằng nhau.
+:::
+
+::: lean thm:distinct-roots-solution
 :::
 
 Chứng minh cũng chính là phương pháp. Để giải một hệ thức truy hồi thuần nhất:

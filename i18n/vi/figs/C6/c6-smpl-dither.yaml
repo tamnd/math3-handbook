@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-smpl-dither.py in Vietnamese.
+# Alt: Hai đồ thị với tần số từ 0 đến F/2 theo chiều ngang và mức từ -50 đến 0 đêxiben theo chiều dọc. Bên trái, không có nhiễu rung: vạch của âm và nhiều vạch ở các tần số khác, vạch cao nhất gần -10 đêxiben. Bên phải, có nhiễu rung: vạch của âm trên một nền phẳng gần -32 đêxiben.
+"(a)~without dither": "(a)~không có nhiễu rung"
+"(b)~with dither": "(b)~có nhiễu rung"

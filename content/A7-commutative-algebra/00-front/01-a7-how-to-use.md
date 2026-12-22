@@ -58,7 +58,7 @@ Each chapter has the same parts.
 
 A few theorems are stated without proof, because their proofs need more than this book can hold. Hochster's theorem on the spaces that are spectra in Chapter 1 and Cohen's structure theorem for complete local rings in Chapter 8 are among them. So are Serre's theorem that a localization of a regular local ring is regular in Chapter 11, and the theorem that a flat family of projective varieties keeps its Hilbert polynomial in Chapter 12. The text marks each of them, says where to find its proof, and checks it on the rings of the book.
 
-Lean is a computer program that checks every step of a proof, and F1, Chapter 12 teaches how to read it. The library of the series has a module for each chapter of this book. The Lean library Mathlib has the prime spectrum with its topology, localization, Noetherian and Artinian rings, and the Lasker-Noether theorem. It has integral closure with going up and going down, the Nullstellensatz, Noether normalization, and Krull's principal ideal and height theorems. It has the Artin-Rees lemma, the Krull intersection theorem, adic completion, valuation rings, Dedekind domains with the class group, regular local rings, flatness and the division algorithm for monomial orders. It has no dimension theorem for a Noetherian local ring, no Hilbert-Samuel function, no Jacobian criterion and no Buchberger algorithm, so these results have no Lean proof yet.
+Lean is a computer program that checks every step of a proof, and F1, Chapter 12 teaches how to read it. The Lean library Mathlib has the prime spectrum with its topology, localization, Noetherian and Artinian rings, and the Lasker-Noether theorem. It has integral closure with going up and going down, the Nullstellensatz, Noether normalization, and Krull's principal ideal and height theorems. It has the Artin-Rees lemma, the Krull intersection theorem, adic completion, valuation rings, Dedekind domains with the class group, regular local rings, flatness and the division algorithm for monomial orders. It has no dimension theorem for a Noetherian local ring, no Hilbert-Samuel function, no Jacobian criterion and no Buchberger algorithm, so these results have no Lean proof yet.
 
 ## How to read
 
@@ -101,12 +101,12 @@ Part VI, Chapters 12 and 13, is flatness and computation. Chapter 12 tests flatn
 
 ## Reading paths
 
-You can read the book in order. The paths below are shorter, and each one leads to a group of later books. The program of @fig:a7-chapter-graph checks that each path holds every chapter that its chapters use.
+You can read the book in order. The paths below are shorter, and each one leads to a group of later books. The program of @fig:a7-chapter-graph checks that each path holds every chapter that the main theorems of its chapters use. A few examples use more, and the paths below name them.
 
 - The core, for every reader: Chapters 1 to 4.
-- The path to the milestone: the core, then Chapters 7, 8 and 9.
+- The path to the milestone: the core, then Chapters 7, 8 and 9. Some examples in Chapter 7 use the dimension of an affine algebra from Section 6.6 and the strong Nullstellensatz of Section 6.4. You can take these two results as given.
 - The path to G7 Algebraic Varieties: the core, then Chapters 5 to 9, Sections 10.1 to 10.3, and Chapter 11.
 - The path to T2 Algebraic Number Theory: the core, then Chapters 5 and 10.
-- The path to G13 Schemes: the core, then Chapters 5, 7 and 8, Sections 10.1 to 10.4, and Chapter 12.
+- The path to G13 Schemes: the core, then Chapters 5, 7 and 8, Sections 10.1 to 10.4, and Chapter 12. For the examples in Chapter 7, see the path to the milestone. The end of Section 12.8 uses the Hilbert polynomial, so read Sections 9.2 and 9.3 before it.
 - The path to A16 Cohen-Macaulay Rings: Chapters 1 to 9, Sections 10.1 to 10.3, and Chapters 11 and 12. One proposition of Section 12.2 uses the Dedekind domains of Section 10.4, and you can skip it.
 - A course of one semester: Chapters 1 to 7.

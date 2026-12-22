@@ -42,6 +42,9 @@ $$ \mathbb{E}[W_n] = \sum_{k=0}^{n} (1 - q)^k = \frac{1 - (1 - q)^{n+1}}{q} . $$
 At each outcome, $Y = \sum_{k=0}^{m-1} \chi_{\{Y > k\}}$, since exactly $Y$ of the indicators are 1: those with $k < Y$. Take the expectation by linearity. For $W_n$, with $m = n + 1$, the event $\{W_n > k\}$ is "the first $k$ trials fail" for $k \le n$, and the geometric sum gives the closed form.
 :::
 
+::: lean prop:dp-tail-sum
+:::
+
 As $n$ grows, $\mathbb{E}[W_n]$ increases to $1/q$. So in the long run you wait $1/q$ trials for a success with the probability $q$: 6 rolls of a die for a 6, on average. A space with infinitely many outcomes holds the whole sequence of trials and gives $\mathbb{E}[W] = 1/q$ exactly. P1 builds such spaces, and we use the value $1/q$ below.
 
 ## The birthday problem
@@ -56,6 +59,9 @@ The expected number of pairs of people with the same birthday is $\binom{n}{2} /
 
 ::: proof
 The words with $n$ different letters are the injections from $n$ people into $N$ days, and there are $N^{\underline{n}}$ of them by @thm:count-injections. Divide by $N^n$. For the bound, use $1 - x \le e^{-x}$ for each factor, and $0 + 1 + \dots + (n - 1) = n(n - 1)/2$. For the pairs, let $A_{ij}$ be the event that persons $i$ and $j$ share a birthday. Its probability is $1/N$, and @eq:dp-count-mean adds up $\binom{n}{2}$ such terms.
+:::
+
+::: lean prop:birthday
 :::
 
 For $N = 365$ the probability $1 - q_n$ of a shared birthday passes $1/2$ at $n = 23$, where it is about $0.507$. With 23 people there are $\binom{23}{2} = 253$ pairs, and each pair matches with the probability $1/365$, so $0.69$ pairs match on average. @fig:birthday-curve shows the whole curve, which rises fast: for 50 people a shared birthday is almost sure. The bound shows the reason. A collision becomes likely once $n^2$ is comparable with $N$, so after about $\sqrt{N}$ draws, not $N$.
@@ -89,6 +95,9 @@ The expected number of boxes is $\mathbb{E}[T] = n H_n$.
 ::: proof
 Split the boxes into stages. Stage $i$, for $i = 0, 1, \dots, n - 1$, starts when you hold $i$ kinds and ends with the box that brings a new kind. Let $T_i$ be the number of boxes in stage $i$, so $T = T_0 + T_1 + \dots + T_{n-1}$. In stage $i$ each box brings a new kind with the probability $(n - i)/n$, independently of the earlier boxes. So $T_i$ is a waiting time for a success with this probability, and its mean is $n/(n - i)$. By linearity,
 $$ \mathbb{E}[T] = \sum_{i=0}^{n-1} \frac{n}{n - i} = n \Bigl(\frac{1}{n} + \frac{1}{n - 1} + \dots + \frac{1}{1}\Bigr) = n H_n . $$
+:::
+
+::: lean prop:coupon-collector
 :::
 
 The last stages are the slow ones: the last kind by itself takes $n$ boxes on average. Chapter 16 shows that $H_n$ lies between $\ln n$ and $\ln n + 1$, so $\mathbb{E}[T]$ is close to $n \ln n$. For $n = 50$ kinds, $\mathbb{E}[T] = 50 H_{50} \approx 225$. @fig:coupon-collector compares the formula with a simulation.

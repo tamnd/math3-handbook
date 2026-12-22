@@ -1,7 +1,7 @@
 ---
 title: "Đống và sắp xếp vun đống"
 source: content/D12-algorithms/02-sorting-selection/02-srt-heapsort.md
-source_hash: "32d5fe43"
+source_hash: "31dc695b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$
 a_{\lfloor (i-1)/2 \rfloor} \ge a_i \quad \text{với } 1 \le i < n .
 $$
 [Chiều cao của một nút]{.idx} là số cạnh trên đường đi dài nhất từ nút đó xuống một lá, và chiều cao của đống là chiều cao của gốc.
+:::
+
+::: lean def:srt-heap
 :::
 
 Đây là một đống max. Một đống min có thứ tự ngược lại, và mọi điều dưới đây đúng với nó khi đảo ngược thứ tự. @fig:srt-heap cho thấy một đống gồm mười khóa dưới dạng một cây và dưới dạng một mảng. Dọc theo mỗi đường đi từ gốc xuống, các khóa giảm hoặc giữ nguyên, nên gốc $a_0$ giữ khóa lớn nhất. Ngoài điều này, thứ tự khá lỏng: 90 ở vị trí 2 và 85 ở vị trí 6, trong khi 80 ở vị trí 1.

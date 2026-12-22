@@ -1,0 +1,9 @@
+title: "Phương trình Laplace: giá trị trung bình và nguyên lý cực đại"
+budget: 35
+concepts: [spherical-mean, strong-maximum-principle-harmonic, hopf-boundary-lemma, neumann-problem-laplace, weyl-lemma-laplacian, subharmonic-function, harmonic-lift]
+figures: [n9-plp-opening, n9-plp-polynomials, n9-plp-mean-value, n9-plp-shell, n9-plp-maximum, n9-plp-hopf, n9-plp-harnack, n9-plp-mollify, n9-plp-lift, n9-plp-relax]
+sources: [evans2010, john1982, gilbargtrudinger2001, laplace1785, gauss1840, harnack1887, weyl1940, hopf1952, newton1687, perron1923, young1954, mathlib2026]
+source: content/N9-partial-differential-equations/03-laplace-equation/chapter.yaml
+source_hash: "3ae43843"
+translator: agent
+reviewed_by: ""

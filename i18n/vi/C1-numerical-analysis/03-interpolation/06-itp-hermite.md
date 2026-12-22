@@ -1,7 +1,7 @@
 ---
 title: Nội suy Hermite
 source: content/C1-numerical-analysis/03-interpolation/06-itp-hermite.md
-source_hash: "7092e347"
+source_hash: "c8176453"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một chiếc xe đi qua hai cột mốc. Tại mỗi cột mốc, ta biết v�
 ::: definition def:itp-hermite (Nội suy Hermite)
 Cho $x_0, \dots, x_n$ phân biệt và cho $f_j$ và $f'_j$ là các số đã cho. **Nội suy Hermite** tìm $p \in \mathcal{P}_{2n + 1}$ với
 $$ p(x_j) = f_j \quad \text{và} \quad p'(x_j) = f'_j , \qquad j = 0, \dots, n . $$ {#eq:itp-hermite}
+:::
+
+::: lean def:itp-hermite
 :::
 
 Có $2n + 2$ điều kiện và $\dim \mathcal{P}_{2n + 1} = 2n + 2$. Định lý sau cho sự tồn tại, tính duy nhất và sai số cùng một lúc.

@@ -1,7 +1,7 @@
 ---
 title: Đường đi trên lưới và bài toán lá phiếu
 source: content/D1-discrete-mathematics/03-binomial/05-lattice-paths.md
-source_hash: "731baad4"
+source_hash: "908899e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Chương 2 đã đếm các đường đi trên lưới xuất phát từ $(0, 0
 
 ::: definition def:lattice-path (Đường đi trên lưới)
 Cho $(a, b)$ và $(c, d)$ là các điểm có tọa độ nguyên, với $a \le c$ và $b \le d$. Một **đường đi trên lưới** từ $(a, b)$ tới $(c, d)$ là một dãy điểm $P_0 = (a, b), P_1, \dots, P_r = (c, d)$ trong đó mỗi bước $P_i - P_{i-1}$ là $(1, 0)$, một bước E, hoặc $(0, 1)$, một bước N. Đường đi chạm một đường thẳng $L$ nếu có một điểm $P_i$ nằm trên $L$.
+:::
+
+::: lean def:lattice-path
 :::
 
 Số bước là $r = (c - a) + (d - b)$, vì mỗi bước cộng thêm 1 vào một tọa độ. Phép tịnh tiến theo $(-a, -b)$ biến các đường đi từ $(a, b)$ tới $(c, d)$ một đối một lên các đường đi từ $(0, 0)$ tới $(c - a, d - b)$. Vậy theo @prop:sel-lattice-paths, số đường đi trên lưới từ $(a, b)$ tới $(c, d)$ là
@@ -54,6 +57,9 @@ $$ \binom{m+n}{n} - \binom{m+n}{n-1} = \frac{m - n + 1}{m + 1} \binom{m+n}{n} . 
 Một điểm có tọa độ nguyên có $y > x$ khi và chỉ khi $y \ge x + 1$, và một đường đi chứa một điểm như thế thì chạm đường thẳng $L$: $y = x + 1$. Lý do là $y - x$ thay đổi từng bước 1 đơn vị, bắt đầu từ giá trị 0. Vậy các đường đi ta cần là tất cả các đường đi trừ đi những đường đi chạm $L$. Cả $(0, 0)$ và $(m, n)$ đều nằm phía dưới $L$. Theo @thm:reflection-principle, các đường đi chạm $L$ tương ứng với các đường đi từ $\sigma(0, 0) = (-1, 1)$ tới $(m, n)$, gồm $m + 1$ bước E và $n - 1$ bước N, và @eq:bin-paths-count cho số đường đi đó là $\binom{m+n}{n-1}$. Với dạng thứ hai, $\binom{m+n}{n-1} = \frac{n}{m+1}\binom{m+n}{n}$ theo @eq:bin-factorial-formula.
 :::
 
+::: lean cor:bin-paths-below
+:::
+
 Với $m = n$, hệ quả đếm các đường đi từ $(0, 0)$ tới $(n, n)$ không bao giờ đi lên phía trên đường chéo: có $\frac{1}{n+1}\binom{2n}{n}$ đường đi như thế. Đó là các số Catalan $1, 1, 2, 5, 14, 42, \dots$, chủ đề của Chương 7. @exr:bin-catalan-paths liệt kê năm đường đi với $n = 3$.
 
 ## Bài toán lá phiếu
@@ -70,6 +76,9 @@ Một thứ tự kiểm phiếu là một từ độ dài $a + b$ gồm $a$ ch�
 Một đường đi như thế phải bắt đầu bằng E, tới điểm $(1, 0)$. Sau đó nó là một đường đi từ $(1, 0)$ tới $(a, b)$ không chạm $L$. Cả hai điểm đều nằm phía dưới $L$, vì $b < a$. Theo @thm:reflection-principle với $t = 0$, các đường đi từ $(1, 0)$ tới $(a, b)$ chạm $L$ tương ứng với tất cả các đường đi từ $\sigma(1, 0) = (0, 1)$ tới $(a, b)$. Theo @eq:bin-paths-count, số cần tìm là
 $$ \binom{a + b - 1}{a - 1} - \binom{a + b - 1}{a} = \frac{a}{a+b}\binom{a+b}{a} - \frac{b}{a+b}\binom{a+b}{a} = \frac{a - b}{a + b}\binom{a+b}{a} , $$
 trong đó đẳng thức ở giữa dùng @eq:bin-factorial-formula.
+:::
+
+::: lean thm:ballot
 :::
 
 Khi mọi thứ tự kiểm phiếu đồng khả năng, xác suất để $A$ dẫn trước từ đầu đến cuối là $(a - b)/(a + b)$. Trong cuộc bầu cử ở đầu mục, xác suất này là $2/10 = 1/5$, và trong $\binom{10}{6} = 210$ thứ tự có 42 thứ tự giữ $A$ luôn dẫn trước. Đáp số chỉ phụ thuộc vào cách biệt tính theo tỉ lệ trên tổng số phiếu: 60 phần trăm so với 40 phần trăm cho $1/5$, dù có 10 cử tri hay mười triệu cử tri. @fig:ballot-paths vẽ năm thứ tự tốt với $a = 4$ và $b = 2$, khi đó $\frac{2}{6} \binom{6}{4} = 5$.

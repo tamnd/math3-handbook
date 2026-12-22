@@ -16,6 +16,9 @@ $$ Q^{\mathrm{CC}}_{n}(f) = \int_{-1}^{1} p_n(x) \, dx = \sum_{\substack{k = 0 \
 **Clenshaw-Curtis quadrature** is integration with these rules, on other intervals after a linear change of variable.
 :::
 
+::: lean def:qdr-clenshaw-curtis
+:::
+
 The coefficients $c_k$ come from one FFT of length $2n$, by @prop:tgi-chebyshev-dct, so the rule costs $O(n \log n)$ operations besides the $n + 1$ values of $f$. The Go function `ClenshawCurtis` calls `ChebCoeffsFFT` of Chapter 5 and adds the even terms. The rule is interpolatory with $n + 1$ nodes, so its degree of exactness is at least $n$, and it is $n + 1$ for even $n$ by symmetry.
 
 ## The weights

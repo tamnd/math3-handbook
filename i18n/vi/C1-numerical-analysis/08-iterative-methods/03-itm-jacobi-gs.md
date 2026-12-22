@@ -1,7 +1,7 @@
 ---
 title: Jacobi và Gauss-Seidel
 source: content/C1-numerical-analysis/08-iterative-methods/03-itm-jacobi-gs.md
-source_hash: "98d97f4e"
+source_hash: "3eb65040"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Viết $A = D - L - U$, trong đó $D$ là đường chéo của $A$, $-L$ là p
 Cho $A$ có đường chéo khác không. **Phép lặp Jacobi** là phép lặp của phép tách $M = D$, $N = L + U$:
 $$ x_{k + 1} = D^{-1} \bigl( (L + U) x_k + b \bigr) , \qquad (x_{k + 1})_i = \frac{1}{a_{ii}} \Bigl( b_i - \sum_{j \ne i} a_{ij} (x_k)_j \Bigr) . $$ {#eq:itm-jacobi}
 Ma trận lặp của nó là $G_J = D^{-1}(L + U) = I - D^{-1} A$.
+:::
+
+::: lean def:itm-jacobi
 :::
 
 Mỗi thành phần mới chỉ dùng vectơ cũ, nên mọi thành phần có thể được tính cùng lúc. Với bài toán mẫu, giá trị mới là trung bình của bốn giá trị lân cận cũ cộng với $h^{2} f_{ij}/4$:
@@ -62,6 +65,9 @@ $$ \lVert G_J \rVert_\infty = \max_i \sum_{j \ne i} \frac{\lvert a_{ij} \rvert}{
 theo tính chéo trội ngặt. Khi đó $\lVert e_k \rVert_\infty = \lVert G_J^{k} e_0 \rVert_\infty \le \lVert G_J \rVert_\infty^{k} \lVert e_0 \rVert_\infty$.
 :::
 
+::: lean thm:itm-jacobi-dominant
+:::
+
 ::: pitfall pit:itm-weak-dominance
 Bài toán mẫu không chéo trội ngặt. Tại một điểm có bốn điểm lân cận bên trong, $\lvert a_{ii} \rvert = 4/h^{2}$ bằng tổng của các phần tử còn lại, và định lý chỉ cho $\lVert G_J \rVert_\infty = 1$. Phép lặp Jacobi có hội tụ trên bài toán mẫu, nhưng ta cần các trị riêng để thấy điều đó. Nói chung, tính xác định dương cũng không giúp được: phép lặp Jacobi có thể phân kỳ với một ma trận đối xứng xác định dương (@exr:itm-jacobi-spd-diverges).
 :::
@@ -74,6 +80,9 @@ Vòng quét Jacobi bỏ phí thông tin. Khi nó đến ẩn $x_i$, nó đã tí
 Cho $A$ có đường chéo khác không. **Phép lặp Gauss-Seidel** là phép lặp của phép tách $M = D - L$, $N = U$:
 $$ (x_{k + 1})_i = \frac{1}{a_{ii}} \Bigl( b_i - \sum_{j < i} a_{ij} (x_{k + 1})_j - \sum_{j > i} a_{ij} (x_k)_j \Bigr) , \qquad i = 1, \dots, n . $$ {#eq:itm-gauss-seidel}
 Ma trận lặp của nó là $G_{GS} = (D - L)^{-1} U$.
+:::
+
+::: lean def:itm-gauss-seidel
 :::
 
 Dưới dạng ma trận, $(D - L) x_{k + 1} = U x_k + b$, một hệ tam giác dưới. Trong thực tế, ta ghi đè $x$ tại chỗ và chỉ cần một vectơ. Kết quả phụ thuộc vào thứ tự của các ẩn. Mã Go của mục tiếp theo với $\omega = 1$ là phép lặp Gauss-Seidel theo thứ tự từng hàng.

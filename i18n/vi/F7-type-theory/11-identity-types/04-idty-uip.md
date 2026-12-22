@@ -1,7 +1,7 @@
 ---
 title: UIP và tiên đề K
 source: content/F7-type-theory/11-identity-types/04-idty-uip.md
-source_hash: "7d727c64"
+source_hash: "e91f4607"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ \Pi x\,y{:}A.\,\Pi p\,q{:}\mathrm{Id}_A(x, y).\,\mathrm{Id}_{\mathrm{Id}_A(x,
 $$ C\,\mathrm{refl}_x \to \Pi p{:}\mathrm{Id}_A(x, x).\,C\,p. $$
 :::
 
+::: lean def:idty-uip
+:::
+
 Tiên đề K, do Streicher đưa ra, là một nguyên lý quy nạp cho các vòng: để chứng minh một tính chất của mọi vòng tại $x$, chỉ cần chứng minh nó cho $\mathrm{refl}_x$. Đó là quy tắc mà @fig:idty-j nói rằng J không cho, vì động cơ của K cố định cả hai đầu mút. UIP nói rằng kiểu đồng nhất của $A$ có nhiều nhất một phần tử sai khác một đường.
 
 ::: theorem thm:idty-k-uip (K và UIP tương đương)
@@ -25,6 +28,9 @@ Với mỗi kiểu $A$, tiên đề K cho $A$ đúng khi và chỉ khi UIP cho $
 Giả sử K đúng. Cố định $x$, ta chứng minh $\Pi p{:}\mathrm{Id}_A(x, y).\,\mathrm{Id}(p, q)$ với mỗi $y$ và $q : \mathrm{Id}_A(x, y)$, bằng quy nạp đường có gốc theo $q$ với điểm gốc $x$. Trường hợp cơ sở là $\Pi p{:}\mathrm{Id}_A(x, x).\,\mathrm{Id}(p, \mathrm{refl}_x)$. Đây là K cho họ $C\,p = \mathrm{Id}(p, \mathrm{refl}_x)$, mà trường hợp $C\,\mathrm{refl}_x$ của nó có hạng thức $\mathrm{refl}_{\mathrm{refl}_x}$.
 
 Giả sử UIP đúng, và cho $C$, $c : C\,\mathrm{refl}_x$ và $p : \mathrm{Id}_A(x, x)$. UIP cho một đường $u : \mathrm{Id}(\mathrm{refl}_x, p)$, và $\mathrm{transport}^C(u, c)$ là một hạng thức của $C\,p$. ∎
+:::
+
+::: lean thm:idty-k-uip
 :::
 
 Chứng minh của nửa thứ nhất dùng quy nạp đường theo $q$ và giữ cố định vòng $p$, và K làm phần việc mà J không làm được. Hedberg đã chứng minh rằng một kiểu có đẳng thức quyết định được thì thỏa mãn UIP, chỉ bằng các quy tắc của kiểu đồng nhất mà không thêm tiên đề nào [@hedberg1998]. Vậy `Nat` và `Bool` thỏa mãn UIP mà không cần tiên đề nào. Câu hỏi là về các kiểu khác, và đặc biệt là về một vũ trụ các kiểu.
@@ -57,6 +63,9 @@ Trong Lean, hai chứng minh bất kỳ `p q : a = b` đều bằng nhau, nhờ 
 
 ::: proof
 `Eq` nằm trong `Prop`, và `proof_irrel : ∀ {a : Prop} (h₁ h₂ : a), h₁ = h₂` là một định lý của Lean suy ra từ quy tắc tính không phân biệt chứng minh theo định nghĩa: hai hạng thức của cùng một mệnh đề thì bằng nhau theo định nghĩa. Vậy `p ≡ q`, và `rfl : p = p` có kiểu `p = q`. Với K, `p ≡ rfl`, nên `C p ≡ C rfl`, và `c : C rfl` có kiểu `C p` theo quy tắc chuyển đổi. ∎
+:::
+
+::: lean prop:idty-lean-uip
 :::
 
 Lean 4.36.0 chấp nhận cả hai hạng thức. Nó cũng chấp nhận `@Eq.rec α a (fun x _ => P x) c a h = c` bằng `rfl` với mỗi `c : P a` và `h : a = a`, một phép rút gọn của nhân kiểm tra coi mỗi `h` như vậy là `Eq.refl a`. @fig:idty-lean trong Mục 11.7 cho thấy điều này đặt `Eq` ở đâu.

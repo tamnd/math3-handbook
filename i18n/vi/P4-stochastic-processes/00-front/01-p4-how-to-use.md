@@ -26,7 +26,7 @@ Khi đọc xong cuốn sách, bạn có thể:
 - dựng các quá trình điểm Poisson trên các không gian tổng quát, ánh xạ và đánh dấu chúng, và tính toán với định lý Campbell;
 - dựng một xích thời gian liên tục từ ma trận Q của nó trên một tập đếm được, quyết định xem nó có bùng nổ không, và tìm phân phối dài hạn của nó, với các hàng đợi và các mạng hàng đợi làm ví dụ;
 - chứng minh các định lý đổi mới và dùng chúng cho tuổi của một quá trình, phần thưởng đổi mới, định luật Little và hàng đợi M/G/1;
-- phân loại một quá trình phân nhánh, tính xác suất tuyệt chủng và tổng số hậu duệ của nó, và xấp xỉ một dịch bệnh bằng một quá trình phân nhánh;
+- phân loại một quá trình phân nhánh, tính xác suất tuyệt chủng và tổng số con cháu của nó, và xấp xỉ một dịch bệnh bằng một quá trình phân nhánh;
 - dựng một quá trình Gauss từ hàm hiệp phương sai của nó, tìm độ đo phổ và khai triển Karhunen-Loève của nó, và dự báo bằng hồi quy quá trình Gauss;
 - dựng chuyển động Brown theo ba cách, và chứng minh định lý Kolmogorov-Chentsov;
 - chứng minh luật Blumenthal, môđun liên tục Lévy và luật logarit lặp cho chuyển động Brown;
@@ -85,7 +85,7 @@ Phần I, Chương 1, đặt nền móng. Nó định nghĩa một quá trình b
 
 Phần II, các Chương 2 đến 4, nghiên cứu các xích trên một tập đếm được. Chương 2 cắt một quỹ đạo thành các chuyến đi, dựng các độ đo bất biến từ chúng, và chứng minh định lý ergodic và sự hội tụ theo phân phối. Chương 3 quyết định tính hồi quy và tính tạm thời bằng các hàm điều hòa và siêu điều hòa, và chứng minh tiêu chuẩn Foster. Chương 4 hỏi một xích trộn nhanh đến mức nào, và trả lời bằng phép ghép cặp, các thời điểm đạt phân phối dừng mạnh, khe phổ và độ dẫn.
 
-Phần III, các Chương 5 đến 8, nghiên cứu các bước nhảy, các hàng đợi và các quần thể. Chương 5 dựng các quá trình điểm Poisson trên các không gian tổng quát, với phép ánh xạ, phép tỉa, phép đánh dấu và định lý Campbell. Chương 6 dựng các xích thời gian liên tục trên một tập đếm được từ ma trận Q của chúng, với sự bùng nổ, định lý ergodic, các hàng đợi nhiều người phục vụ và các mạng hàng đợi. Chương 7 chứng minh các định lý đổi mới và dùng chúng cho các hàng đợi và cho định lý giới hạn trung tâm cho xích. Chương 8 nghiên cứu các quá trình phân nhánh, tính tới hạn của chúng, tổng số hậu duệ, trường hợp nhiều kiểu và các dịch bệnh.
+Phần III, các Chương 5 đến 8, nghiên cứu các bước nhảy, các hàng đợi và các quần thể. Chương 5 dựng các quá trình điểm Poisson trên các không gian tổng quát, với phép ánh xạ, phép tỉa, phép đánh dấu và định lý Campbell. Chương 6 dựng các xích thời gian liên tục trên một tập đếm được từ ma trận Q của chúng, với sự bùng nổ, định lý ergodic, các hàng đợi nhiều người phục vụ và các mạng hàng đợi. Chương 7 chứng minh các định lý đổi mới và dùng chúng cho các hàng đợi và cho định lý giới hạn trung tâm cho xích. Chương 8 nghiên cứu các quá trình phân nhánh, tính tới hạn của chúng, tổng số con cháu, trường hợp nhiều loại và các dịch bệnh.
 
 Phần IV, các Chương 9 đến 12, nghiên cứu các quá trình Gauss và chuyển động Brown. Chương 9 dựng các quá trình Gauss từ các hàm hiệp phương sai, với quá trình Ornstein-Uhlenbeck, cầu Brown, khai triển Karhunen-Loève và hồi quy quá trình Gauss. Chương 10 dựng chuyển động Brown bằng định lý Kolmogorov-Chentsov và bằng chuỗi Wiener. Chương 11 chứng minh các tính chất quỹ đạo: luật Blumenthal, môđun Lévy, luật logarit lặp và tập không điểm. Chương 12 chứng minh phép dừng tùy chọn trong thời gian liên tục, tính Markov mạnh, nguyên lý phản xạ và công thức Dynkin.
 

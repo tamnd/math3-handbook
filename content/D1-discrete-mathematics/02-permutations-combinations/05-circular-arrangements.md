@@ -37,6 +37,9 @@ The $n \ge 1$ people can sit at a round table in $(n - 1)!$ ways, when two seati
 Fix a seating $s$. Its $n$ turns by $0, 1, \dots, n - 1$ places are different seatings, since they put a fixed person in $n$ different seats. Turning $n$ times is the same as not turning, so there are no other turns, and the class of $s$ has exactly $n$ elements. By @prop:sel-division-rule there are $n! / n = (n - 1)!$ classes.
 :::
 
+::: lean prop:sel-round-table
+:::
+
 A second proof seats a fixed person first. Since turns do not matter, we may turn the table so that this person sits in seat 0. The other $n - 1$ people fill the other seats in $(n - 1)!$ ways, and different fillings are not turns of each other.
 
 ::: example ex:sel-dinner (A dinner table)

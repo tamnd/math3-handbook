@@ -16,6 +16,9 @@ Let $M$ be a term of System F in the style of Church. If $|M|$ is strongly norma
 Let $\Lambda(M)$ be the number of the symbols $\Lambda$ in $M$. A $\beta\forall$-step $(\Lambda X.P)\,[B] \to_\beta P[X := B]$ removes one $\Lambda$ and adds none, since the substitution of a type for $X$ puts no term anywhere. So it lowers $\Lambda(M)$ by $1$, and it does not change the erasure. A $\beta$-step of $M$ gives a $\beta$-step of $|M|$ (@sec:sysf-rules). Suppose that $M$ has an infinite reduction. Between two $\beta$-steps there are at most finitely many $\beta\forall$-steps, since each lowers $\Lambda$, so the reduction has infinitely many $\beta$-steps. Their erasures form an infinite reduction of $|M|$, which is not possible.
 :::
 
+::: lean lem:girsn-erasure
+:::
+
 So it is enough to prove that every term that is typable in the style of Curry is in SN. In the rest of the chapter, "term" means a pure λ-term.
 
 ## The circle

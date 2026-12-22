@@ -1,7 +1,7 @@
 ---
 title: Hoán vị không điểm cố định
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/03-derangements.md
-source_hash: "2debd181"
+source_hash: "8f5ad0cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Tại một bữa tiệc, $n$ vị khách gửi mũ ở cửa. Khi tiệc tan, c
 
 ::: definition def:derangement (Hoán vị không điểm cố định)
 Cho $\sigma$ là một hoán vị của một tập hữu hạn $A$. Một điểm cố định của $\sigma$ là một phần tử $a \in A$ với $\sigma(a) = a$. Một **hoán vị không điểm cố định** của $A$ là một hoán vị của $A$ không có điểm cố định nào. Ta ký hiệu $D_n$ là số hoán vị không điểm cố định của $[n]$.
+:::
+
+::: lean def:derangement
 :::
 
 Hoán vị đồng nhất của $[n]$ không phải là hoán vị không điểm cố định khi $n \ge 1$, vì mọi phần tử đều là điểm cố định. Hoán vị $\sigma$ của $[4]$ với $\sigma(1), \sigma(2), \sigma(3), \sigma(4) = 2, 1, 4, 3$, mà ta viết thành từ 2143 như ở Chương 2, là một hoán vị không điểm cố định. Từ 2134 thì không, vì $\sigma(3) = 3$. Hoán vị duy nhất của $\varnothing$ là hàm rỗng, và nó không có điểm cố định nào, nên $D_0 = 1$. Ngoài ra $D_1 = 0$, $D_2 = 1$ (từ 21) và $D_3 = 2$ (các từ 231 và 312). @fig:ie-hats liệt kê các hoán vị không điểm cố định của $[4]$.
@@ -53,6 +56,9 @@ Với $n \ge 1$, $D_n = n D_{n-1} + (-1)^n$.
 Theo @eq:ie-derangements, $D_n$ là tổng của $(-1)^k n!/k!$ với $k = 0, \dots, n$. Các số hạng với $k \le n - 1$ bằng $n$ lần các số hạng của $D_{n-1}$, vì $n!/k! = n \cdot (n-1)!/k!$. Số hạng cuối cùng là $(-1)^n n!/n! = (-1)^n$.
 :::
 
+::: lean prop:ie-derangement-step
+:::
+
 Vậy $D_5 = 5 \cdot 9 - 1 = 44$ và $D_6 = 6 \cdot 44 + 1 = 265$. @exr:ie-derangement-recurrence chứng minh một hệ thức truy hồi thứ hai bằng phép đếm, không dùng công thức, và Chương 7 tìm lại công thức bằng một hàm sinh.
 
 ::: example ex:ie-fixed-points (Đúng $k$ điểm cố định)
@@ -87,6 +93,9 @@ và $D_n$ là số nguyên gần $n!/e$ nhất.
 
 ::: proof
 Chuỗi $\sum_k (-1)^k / k!$ là một [[alternating-series|chuỗi đan dấu]] có các số hạng $1/k!$ giảm dần tới 0. Theo tiêu chuẩn Leibniz cho chuỗi đan dấu (N1, @thm:alternating-series-test), khoảng cách từ tổng $1/e$ của chuỗi tới tổng riêng tính đến $k = n$ không vượt quá số hạng tiếp theo, $1/(n+1)!$. Nhân với $n!$: $\lvert D_n - n!/e \rvert \le 1/(n+1)$, và số này nhỏ hơn $1/2$ khi $n \ge 2$. Với $n = 1$, $D_1 = 0$ và $1/e < 1/2$. Vậy không có số nguyên nào khác $D_n$ gần $n!/e$ bằng nó.
+:::
+
+::: lean prop:ie-derangement-limit
 :::
 
 @fig:ie-ratio cho thấy tỉ lệ này ổn định nhanh đến mức nào. Chỉ với 6 vị khách, xác suất để không ai nhận lại mũ của mình đã là $265/720 = 0.3681$, và với một trăm vị khách thì nó trùng với giá trị giới hạn tới hơn một trăm chữ số thập phân. Đáp số hầu như không phụ thuộc vào số khách, và điều này làm phần lớn mọi người ngạc nhiên khi gặp nó lần đầu.

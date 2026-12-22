@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch phẳng và cách lát hình thoi
 source: content/D2-combinatorics/02-lgv/04-lgv-plane-partitions.md
-source_hash: "4f8d750e"
+source_hash: "4fc1c4a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Vẽ chồng khối lên mặt phẳng như mắt nhìn thấy nó từ rất xa
 
 ::: definition def:lgv-lozenge-tiling (Cách lát hình thoi)
 Các đường thẳng trên mặt phẳng song song với $e_1$, $e_2$ và $e_3$ đi qua các điểm $u e_1 + v e_2$ với $u, v \in \mathbb{Z}$ cắt mặt phẳng thành các tam giác đơn vị. Một hình thoi đơn vị là hợp của hai tam giác đơn vị có một cạnh chung. Một cách **lát hình thoi** một miền là một tập các hình thoi đơn vị phủ kín miền đó và không có điểm trong chung.
+:::
+
+::: lean def:lgv-lozenge-tiling
 :::
 
 Một hình thoi đơn vị có các cạnh song song với hai trong ba vectơ, nên có ba loại hình thoi. Để ý rằng $e_1 + e_2 + e_3 = 0$. Vậy đường chéo ngắn của một hình thoi song song với vectơ thứ ba, và mỗi tam giác đơn vị có một cạnh theo mỗi hướng trong ba hướng. Từ hướng $(1, 1, 1)$, mắt nhìn thấy đỉnh của mỗi chồng khối và các mặt hướng theo $+x$ và theo $+y$. Ở chỗ không có khối nào, nó nhìn thấy đáy hộp và hai thành phía sau. Các mặt này tạo thành một cách lát hình thoi của $H(a, b, c)$, như trong @fig:lgv-lozenges. Có $ab$ mặt đỉnh, $bc$ mặt hướng theo $+x$ và $ca$ mặt hướng theo $+y$.

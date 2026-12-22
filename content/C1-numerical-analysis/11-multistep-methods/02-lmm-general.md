@@ -14,6 +14,9 @@ $$ L[y, h](t) = \sum_{j = 0}^{k} \big( \alpha_j y(t + jh) - h \beta_j y'(t + jh)
 The [[local-truncation-error|local truncation error]] at step $n + k$ is $\tau_{n + k} = L[y, h](t_n)$, where $y$ solves @eq:osm-ivp.
 :::
 
+::: lean def:lmm-method
+:::
+
 The word linear refers to the values $f_{n + j}$, which enter linearly; $f$ itself may be nonlinear. The condition on $\alpha_0$ and $\beta_0$ says that the method has exactly $k$ steps. As in Chapter 10, $\tau_{n + k}$ is the amount by which the solution fails to satisfy the method. If the past values are exact and the method is explicit, it is the error $y(t_{n + k}) - y_{n + k}$ of the new value, because $\alpha_k = 1$. We say that the method has order $p$ if $\lvert \tau_{n + k} \rvert \le C h^{p + 1}$ for every $f$ with enough continuous derivatives, as in @def:osm-order.
 
 Some examples, with $\alpha$ and $\beta$ listed from $j = 0$ to $j = k$:
@@ -41,6 +44,9 @@ if b[k] != 0 {
 ::: definition def:lmm-characteristic (Characteristic polynomials)
 The **characteristic polynomials of a multistep method** @eq:lmm-method are the **first characteristic polynomial** and the **second characteristic polynomial**
 $$ \rho(\zeta) = \sum_{j = 0}^{k} \alpha_j \zeta^{j} , \qquad \sigma(\zeta) = \sum_{j = 0}^{k} \beta_j \zeta^{j} . $$ {#eq:lmm-rho-sigma}
+:::
+
+::: lean def:lmm-characteristic
 :::
 
 The pair $\rho, \sigma$ determines the method, so we can speak of the method $(\rho, \sigma)$. The $k$-step Adams methods have $\rho(\zeta) = \zeta^{k} - \zeta^{k - 1}$. The explicit midpoint rule and the Milne-Simpson method have $\rho(\zeta) = \zeta^{2} - 1$, and the method of @fig:lmm-opening has $\rho(\zeta) = \zeta^{2} + 4 \zeta - 5 = (\zeta - 1)(\zeta + 5)$. The second root, $-5$, will explain the explosion.
@@ -96,6 +102,9 @@ The constant $C_{p + 1}$ depends on the scale of the coefficients: the method $2
 
 ::: definition def:lmm-error-constant (Error constant)
 Let the method @eq:lmm-method have order $p \ge 1$. Its **error constant** is $C_{p + 1}/\sigma(1)$.
+:::
+
+::: lean def:lmm-error-constant
 :::
 
 We will see in @sec:lmm-consistency that $\sigma(1) \ne 0$ for every method of order at least 1 whose first characteristic polynomial has a simple root at 1. For the Adams methods $\sigma(1) = 1$, and the error constant is the constant $\gamma_p$ or $\gamma_p^{*}$ of @prop:lmm-adams-coefficients. Among methods of the same order, the one with the smaller error constant usually has the smaller global error [@hairer1993, Section III.2]. The table gives the error constants of the methods so far, as the program computes them.

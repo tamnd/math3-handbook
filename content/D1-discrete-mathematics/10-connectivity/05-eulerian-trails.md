@@ -10,6 +10,9 @@ Chapter 9 showed why no walk crosses each bridge of Königsberg exactly once: su
 An **Eulerian trail** in a multigraph $G$ is a trail that uses each edge of $G$ exactly once. A closed Eulerian trail is an **Eulerian circuit**.
 :::
 
+::: lean def:eulerian-trail
+:::
+
 The parity argument of @sec:graphs-as-models shows two facts. If $G$ has an Eulerian circuit, every vertex has an even degree. If $G$ has an Eulerian trail from $x$ to $y \ne x$, then $x$ and $y$ have odd degrees and all other vertices have even degrees. The theorem says that for connected multigraphs these conditions are also enough.
 
 ::: theorem thm:euler-trail (Euler's theorem)
@@ -45,6 +48,9 @@ The proof is an algorithm. Walk until you are stuck, then find a vertex on the c
 2. while some vertex $u$ of $C$ has an unused edge:
 3. $\quad$ walk from $u$ along unused edges until you are stuck, which happens at $u$
 4. $\quad$ put this closed trail into $C$ at $u$
+:::
+
+::: lean alg:hierholzer
 :::
 
 ::: figure fig:euler-circuit {fig=d1-euler-circuit width=0.95}

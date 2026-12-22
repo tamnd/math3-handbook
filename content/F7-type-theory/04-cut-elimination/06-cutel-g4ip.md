@@ -22,6 +22,9 @@ $$ \dfrac{\Gamma, p, E \Rightarrow C}{\Gamma, p, p \to E \Rightarrow C}\ \mathrm
 $$ \dfrac{\Gamma, A \to E, B \to E \Rightarrow C}{\Gamma, (A \vee B) \to E \Rightarrow C}\ \mathrm{L}{\vee}{\to} \qquad \dfrac{\Gamma, B \to E \Rightarrow A \to B \qquad \Gamma, E \Rightarrow C}{\Gamma, (A \to B) \to E \Rightarrow C}\ \mathrm{L}{\to}{\to} $$
 :::
 
+::: lean def:cutel-g4ip
+:::
+
 The calculus G4ip is a **contraction-free sequent calculus**: no premise of a rule has its principal formula again, so no rule has a hidden contraction. A formula $\bot \to E$ gets no rule; it is equivalent to $\top$, and it stays on the left without use. Each of the four rules is sound: the new left formulas of each premise follow from the left side of the conclusion in LJ, so the conclusion follows from the premises. In $\mathrm{L}0{\to}$, the atom $p$ and $p \to E$ give $E$; in $\mathrm{L}{\wedge}{\to}$ and $\mathrm{L}{\vee}{\to}$, the new formulas follow from the old one. In $\mathrm{L}{\to}{\to}$, the formula $B \to E$ follows from $(A \to B) \to E$, and if $A \to B$ follows from it, then so does $E$.
 
 The rule $\mathrm{L}{\to}{\to}$ is the one that removes the loop. It reads: to use $(A \to B) \to E$, prove $A \to B$, but with the weaker $B \to E$ in place of $(A \to B) \to E$. This is enough, since the assumption $(A \to B) \to E$ is only of use in a proof of $A \to B$ once $A$ is in hand, and then $A \to B$ is the same as $B$, so $B \to E$ does the same work.
@@ -44,6 +47,9 @@ The right rules lose $C$ and gain its parts, and $\mathrm{L}{\wedge}$ and $\math
 The relation $\prec$ is well-founded on the weights of sequents. All weights in a search from a sequent $S$ are at most the largest weight $n$ in $S$, since each gain is lighter than a loss. Map a multiset $M$ of numbers in $\{1, \ldots, n\}$ to the vector $(c_n, c_{n-1}, \ldots, c_1)$, where $c_k$ is the number of copies of $k$ in $M$. If $N \prec M$ and $k$ is the largest removed element, then $N$ has fewer copies of $k$ than $M$ and the same number of each larger element. Hence the vector of $N$ is smaller in the lexicographic order. The lexicographic order on vectors of $n$ natural numbers has no infinite descending chain, by induction on $n$. In such a chain the first entry never goes up, so from some point on it stays the same. From that point the other entries form an infinite descending chain of vectors of $n - 1$ numbers. So a branch has no infinite descending chain of weights.
 
 The search tree of a sequent branches finitely: at each node there are finitely many rules and principal formulas to try. Each branch is finite, so by König's lemma (@thm:psc-konig) the tree is finite, and the search stops.
+:::
+
+::: lean thm:cutel-g4ip-terminates
 :::
 
 ::: proposition prop:cutel-g4ip-equivalent (G4ip and LJ)

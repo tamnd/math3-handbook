@@ -13,6 +13,9 @@ Let $\lambda$ be a simple eigenvalue of $A$, with a right eigenvector $x$ and a 
 $$ \kappa(\lambda) = \frac{\lVert y \rVert_2 \, \lVert x \rVert_2}{\lvert y^{*} x \rvert} . $$ {#eq:evc-condition}
 :::
 
+::: lean def:evc-eigenvalue-condition
+:::
+
 The number does not change when $x$ or $y$ is scaled, and $\kappa(\lambda) \ge 1$ by the Cauchy-Schwarz inequality. The denominator is not zero. Since $\lambda$ is simple, $\mathbb{C}^{n}$ is the direct sum of the line of $x$ and the range of $A - \lambda I$. The row $y^{*}$ is zero on that range, because $y^{*}(A - \lambda I) = 0$. If also $y^{*} x = 0$, then $y^{*}$ is zero on all of $\mathbb{C}^{n}$, and $y = 0$.
 
 Example: for $A = \begin{pmatrix} 1 & a \\ 0 & 2 \end{pmatrix}$ and $\lambda = 1$, $x = (1, 0)$ and $y = (1, -a)$, so $y^{*} x = 1$ and $\kappa(1) = \sqrt{1 + a^{2}}$. For $a = 50$ the eigenvalue 1 is about 50 times more sensitive than the entries.
