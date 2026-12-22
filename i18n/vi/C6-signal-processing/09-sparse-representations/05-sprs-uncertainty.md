@@ -1,7 +1,7 @@
 ---
 title: "Tính bất định của hai cơ sở"
 source: content/C6-signal-processing/09-sparse-representations/05-sprs-uncertainty.md
-source_hash: "62f31a7b"
+source_hash: "2a975759"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Vì sao việc tìm kiếm là khó"
 source: content/C6-signal-processing/09-sparse-representations/06-sprs-hardness.md
-source_hash: "7888ccd2"
+source_hash: "115f5040"
 translator: agent
 reviewed_by: ""
 ---

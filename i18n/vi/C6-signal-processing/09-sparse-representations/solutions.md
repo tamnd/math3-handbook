@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C6-signal-processing/09-sparse-representations/solutions.md
-source_hash: "e42dde82"
+source_hash: "f685de85"
 translator: agent
 reviewed_by: ""
 ---

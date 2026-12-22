@@ -1,14 +1,14 @@
 ---
 title: "Loại bỏ nhiễu bằng một ngưỡng"
 source: content/C6-signal-processing/09-sparse-representations/03-sprs-denoising.md
-source_hash: "8ab5e189"
+source_hash: "b5cf182e"
 translator: agent
 reviewed_by: ""
 ---
 
 Một bộ lọc làm trơn loại bỏ được nhiễu, nhưng nó cũng làm mờ các bước nhảy. Bây giờ ta dùng một cơ sở mà trong đó tín hiệu có ít hệ số lớn. Còn nhiễu thì trải đều trên mọi hệ số.
 
-Cho $y = f + \sigma z$, trong đó $f \in \mathbb{R}^N$ là tín hiệu, $\sigma > 0$ và $z_1, \dots, z_N$ là các biến chuẩn tắc độc lập. Đây là nhiễu trắng theo nghĩa của Mục 1.7. Cho $g_1, \dots, g_N$ là một cơ sở trực chuẩn của $\mathbb{R}^N$, và cho $\theta_i = \langle g_i, f \rangle$. Các hệ số của $y$ là $c_i = \theta_i + \sigma w_i$ với $w_i = \langle g_i, z \rangle$. Mỗi $w_i$ là một tổng của các biến chuẩn độc lập, với phương sai $\sum_n g_i(n)^2 = 1$, nên nó cũng có phân phối chuẩn tắc (@ex:jd-normal-sum).
+Cho $y = f + \sigma z$, trong đó $f \in \mathbb{R}^N$ là tín hiệu, $\sigma > 0$ và $z_1, \dots, z_N$ là các biến chuẩn tắc độc lập. Đây là nhiễu trắng (@def:ltis-white-noise). Cho $g_1, \dots, g_N$ là một cơ sở trực chuẩn của $\mathbb{R}^N$, và cho $\theta_i = \langle g_i, f \rangle$. Các hệ số của $y$ là $c_i = \theta_i + \sigma w_i$ với $w_i = \langle g_i, z \rangle$. Mỗi $w_i$ là một tổng của các biến chuẩn độc lập, với phương sai $\sum_n g_i(n)^2 = 1$, nên nó cũng có phân phối chuẩn tắc (@ex:jd-normal-sum).
 
 Nếu biết một mức mà nhiễu hiếm khi vượt quá, ta có thể đặt bằng $0$ những gì nằm dưới mức đó.
 
@@ -50,7 +50,7 @@ Chẳng hạn, cho $N = 1024$, $\sigma = 1$, và cho $20$ hệ số bằng $8$ c
 
 ## Chương trình
 
-Trong thực tế ta không biết $\sigma$. Mức mịn nhất chứa một nửa số hệ số, và với một tín hiệu có ít bước nhảy thì hầu hết chúng gần như chỉ là nhiễu. Với một biến chuẩn có độ lệch chuẩn $\sigma$, trung vị của độ lớn là $0.6745\,\sigma$. Vậy [[median|trung vị]] của các độ lớn ở mức này, chia cho $0.6745$, là một ước lượng của $\sigma$.
+Trong thực tế ta không biết $\sigma$. Mức mịn nhất chứa một nửa số hệ số, và với một tín hiệu có ít bước nhảy thì hầu hết chúng gần như chỉ là nhiễu. Với một biến chuẩn có kỳ vọng $0$ và độ lệch chuẩn $\sigma$, trung vị của độ lớn là $0.6745\,\sigma$. Vậy [[median|trung vị]] của các độ lớn ở mức này, chia cho $0.6745$, là một ước lượng của $\sigma$.
 
 ::: algorithm alg:sprs-denoise (Lấy ngưỡng sóng con với mức được ước lượng)
 `Haar` trả về các hệ số trong cơ sở Haar của $\mathbb{R}^n$ với $n$ là một lũy thừa của $2$. Đầu tiên là hệ số của vectơ hằng, hệ số này không bị thay đổi, và mức mịn nhất chiếm nửa thứ hai.

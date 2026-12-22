@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C6-signal-processing/09-sparse-representations/summary.md
-source_hash: "416bf94d"
+source_hash: "4dc855c8"
 translator: agent
 reviewed_by: ""
 ---
