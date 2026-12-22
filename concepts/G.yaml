@@ -6561,3 +6561,63 @@
   home: G6/08-algebraic-curves/06-acrv-canonical
   prerequisites: [canonical-divisor, projective-algebraic-curve]
   mathlib: none
+- id: subharmonic-function-surface
+  term:
+    en: subharmonic function on a Riemann surface
+    vi: hàm điều hòa dưới trên một mặt Riemann
+  forms:
+    en: [subharmonic functions on a Riemann surface]
+    vi: [các hàm điều hòa dưới trên một mặt Riemann]
+  home: G6/09-uniformization/02-unfm-subharmonic
+  prerequisites: [harmonic-function, poisson-integral]
+  mathlib: none
+- id: perron-method-surface
+  term:
+    en: Perron family on a Riemann surface
+    vi: họ Perron trên một mặt Riemann
+  forms:
+    en: [Perron families on a Riemann surface, Perron's method on a Riemann surface]
+    vi: [phương pháp Perron trên một mặt Riemann]
+  home: G6/09-uniformization/03-unfm-perron
+  prerequisites: [subharmonic-function-surface, harnack-inequality]
+  mathlib: none
+- id: green-function-surface
+  term:
+    en: Green's function of a Riemann surface
+    vi: hàm Green của một mặt Riemann
+  forms:
+    en: [Green's functions of Riemann surfaces]
+    vi: [các hàm Green của mặt Riemann]
+  home: G6/09-uniformization/04-unfm-green
+  prerequisites: [perron-method-surface]
+  mathlib: none
+- id: uniformization-theorem
+  term:
+    en: uniformization theorem
+    vi: định lý đơn trị hóa
+  forms:
+    en: [uniformization theorem for Riemann surfaces]
+    vi: [định lý đơn trị hóa cho mặt Riemann]
+  home: G6/09-uniformization/05-unfm-theorem
+  prerequisites: [green-function-surface, riemann-mapping-theorem, simply-connected-space]
+  mathlib: none
+- id: hyperbolic-riemann-surface
+  term:
+    en: hyperbolic Riemann surface
+    vi: mặt Riemann hyperbolic
+  forms:
+    en: [hyperbolic Riemann surfaces]
+    vi: [các mặt Riemann hyperbolic]
+  home: G6/09-uniformization/06-unfm-quotients
+  prerequisites: [uniformization-theorem, universal-cover]
+  mathlib: none
+- id: conformal-metric
+  term:
+    en: conformal metric
+    vi: mêtric bảo giác
+  forms:
+    en: [conformal metrics]
+    vi: [các mêtric bảo giác]
+  home: G6/09-uniformization/07-unfm-metrics
+  prerequisites: [conformal-map]
+  mathlib: none

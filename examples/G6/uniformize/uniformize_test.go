@@ -40,8 +40,9 @@ func TestGreenDisc(t *testing.T) {
 		worst = max(worst, math.Abs(v[100+p[0]][100+p[1]]-math.Ln2))
 	}
 	t.Logf("sweeps %d, value at 1/2 %.6f, error %.6f", sweeps, v[150][100], worst)
-	if worst > 4e-3 || worst < 3e-3 {
-		t.Errorf("error %.6f at |z| = 1/2", worst)
+	near(t, "error", worst, 0.0032, 5e-5)
+	if sweeps != 28594 {
+		t.Errorf("%d sweeps, want 28594", sweeps)
 	}
 	for i := range v {
 		for j := range v[i] {
@@ -54,21 +55,20 @@ func TestGreenDisc(t *testing.T) {
 
 // The error at |z| = 1/2 goes down when the grid is refined.
 func TestGreenRefine(t *testing.T) {
-	last := math.Inf(1)
-	for _, n := range []int{20, 40, 80} {
+	want := []float64{0.0256, 0.0147, 0.0081}
+	for k, n := range []int{20, 40, 80} {
 		v, sweeps := Green(n, disc, 1e-9)
 		e := math.Abs(v[3*n/4][n/2] - math.Ln2)
 		t.Logf("n = %d: sweeps %d, value %.6f, error %.6f", n, sweeps, v[3*n/4][n/2], e)
-		if e >= last {
-			t.Errorf("n = %d: error %g is not smaller than %g", n, e, last)
-		}
-		last = e
+		near(t, "error", e, want[k], 5e-5)
 	}
 }
 
 func TestDistance(t *testing.T) {
 	near(t, "d(i, 2i)", Distance(1i, 2i), math.Ln2, 1e-14)
 	near(t, "d(i, 3+i)", Distance(1i, 3+1i), math.Acosh(5.5), 1e-14)
+	near(t, "d(i, 3+i)", Distance(1i, 3+1i), 2.3895, 5e-5)
+	near(t, "d(i, 1+2i)", Distance(1i, 1+2i), 0.9624, 5e-5)
 	for _, p := range [][2]complex128{{1i, 2i}, {1i, 3 + 1i}, {-2 + 0.5i, 1 + 3i}, {0.1i, 5 + 0.2i}} {
 		z, w := p[0], p[1]
 		d := Distance(z, w)
@@ -85,7 +85,33 @@ func TestSchwarzPick(t *testing.T) {
 	z, w := complex(0.2, 0.3), complex(-0.5, 0.4)
 	before, after := DiscDistance(z, w), DiscDistance(z*z, w*w)
 	t.Logf("before %.4f, after %.4f", before, after)
-	if after >= before {
-		t.Errorf("distance %g grew to %g", before, after)
+	near(t, "before", before, 1.744, 5e-4)
+	near(t, "after", after, 1.130, 5e-4)
+}
+
+// The square contains the disc, so its values are larger.
+func TestGreenSquare(t *testing.T) {
+	square := func(x, y float64) bool { return true }
+	d, _ := Green(80, disc, 1e-9)
+	s, _ := Green(80, square, 1e-9)
+	for i := range d {
+		for j := range d[i] {
+			if d[i][j] > s[i][j]+1e-6 {
+				t.Fatalf("value %g for the disc and %g for the square", d[i][j], s[i][j])
+			}
+		}
+	}
+	near(t, "disc", d[60][40], 0.7012, 5e-5)
+	near(t, "square", s[60][40], 0.7644, 5e-5)
+}
+
+// With the step as the unit of length the disc has the radius n/2. The value
+// four steps from the centre grows by about log 2 when n is doubled.
+func TestGreenPlane(t *testing.T) {
+	want := []float64{0.9446, 1.6296, 2.3168}
+	for k, n := range []int{20, 40, 80} {
+		v, _ := Green(n, disc, 1e-9)
+		near(t, "four steps from the centre", v[n/2+4][n/2], want[k], 5e-5)
+		near(t, "logarithm", v[n/2+4][n/2], math.Log(float64(n)/8), 0.03)
 	}
 }
