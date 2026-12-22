@@ -31,7 +31,7 @@ def balls(c):
         c.point(p, color="accent")
     c.label(C, "c", pos="above left", size="footnotesize")
     c.arrow(C, Y, color="ink", width=0.8)
-    c.point(Y, "y", pos="left", hollow=True, size="footnotesize")
+    c.point(Y, "y", pos="above", hollow=True, size="footnotesize")
     a, b = CODE[3], CODE[4]
     c.segment(a, b, color="muted", dash="dashed", width=0.6)
     c.label(((a[0] + b[0]) / 2, (a[1] + b[1]) / 2), r"\ge 2t + 1", pos="below", size="footnotesize")

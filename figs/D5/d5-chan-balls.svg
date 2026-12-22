@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.8pt" height="153.74pt" viewBox="0 0 257.8 153.74">
 <!-- figure d5-chan-balls from figs/D5/d5-chan-balls.py, function balls; fig:chan-balls -->
-<metadata id="m3-figure">{"name": "d5-chan-balls", "source": "figs/D5/d5-chan-balls.py", "function": "balls", "labels": ["fig:chan-balls"], "sha256": "2547027b7c1775930b080c99a49a92626c436e8f253a0d4f613b3d5fdba318e2", "alt": "A grey rectangle with five white discs of equal radius t inside it, far apart from each other. A dot at the center of each disc is a codeword. In the upper middle disc, a short arrow goes from the codeword c to a received word y that lies inside the same disc. A segment between two centers is marked as at least 2t + 1, and a radius of one disc is marked t."}</metadata>
+<metadata id="m3-figure">{"name": "d5-chan-balls", "source": "figs/D5/d5-chan-balls.py", "function": "balls", "labels": ["fig:chan-balls"], "sha256": "f2286243a3da2821a2c7a769aaaa89545234c1e204a1bad2ab421a7142de9841", "alt": "A grey rectangle with five white discs of equal radius t inside it, far apart from each other. A dot at the center of each disc is a codeword. In the upper middle disc, a short arrow goes from the codeword c to a received word y that lies inside the same disc. A segment between two centers is marked as at least 2t + 1, and a radius of one disc is marked t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -47,7 +47,7 @@
 <use xlink:href="#glyph-0-0" x="122.531" y="34.15"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="134.418" y="59.668"/>
+<use xlink:href="#glyph-0-1" x="140.605" y="45.328"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="115.867" y="123.485"/>
