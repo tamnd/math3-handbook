@@ -131,7 +131,7 @@ $$ \binom{d + 5}{5} - \binom{d + 3}{5} , $$
 :::
 
 ::: solution exr:grsm-quadric-conics
-1. By @exr:grsm-quadric-line there is a line in $X$, and we choose coordinates such that it is $x_0 = x_1 = 0$. Every monomial of $F$ then contains $x_0$ or $x_1$. So $F = x_0A + x_1B$ with linear forms $A$ and $B$. The derivatives of $F$ are combinations of $x_0, x_1, A, B$ with coefficients in $k$ or in the linear forms, and each term contains one of the four forms $x_0, x_1, A, B$. If these four linear forms were dependent, they would have a common zero in $\mathbb{P}^3$. There $F$ and all its derivatives would be $0$, but $F$ is a smooth form. So the four forms are independent, and we can take the new coordinates $u_0 = x_0$, $v_1 = A$, $u_1 = x_1$, $v_0 = -B$. Then $F = u_0v_1 - u_1v_0$.
+1. By @exr:grsm-quadric-line there is a line in $X$, and we choose coordinates such that it is $x_0 = x_1 = 0$. Every monomial of $F$ then contains $x_0$ or $x_1$. So $F = x_0A + x_1B$ with linear forms $A$ and $B$. The first derivatives of $F$ are linear combinations of $x_0, x_1, A, B$ with coefficients in $k$, and each term of $F$ contains one of these four forms. If these four linear forms were dependent, they would have a common zero in $\mathbb{P}^3$. There $F$ and all its derivatives would be $0$, but $F$ is a smooth form. So the four forms are independent, and we can take the new coordinates $u_0 = x_0$, $v_1 = A$, $u_1 = x_1$, $v_0 = -B$. Then $F = u_0v_1 - u_1v_0$.
 2. A point $[u : v]$ is on $X$ if and only if $u$ and $v$ are proportional, that is, $[u : v] = [sa : ta]$ with $a \in k^2$, $a \ne 0$ and $[s : t] \in \mathbb{P}^1$. So $X$ contains the lines
 $$ T_a = \{ [sa : ta] : [s : t] \in \mathbb{P}^1 \} , \qquad L_{[s : t]} = \{ [sb : tb] : b \in k^2 , \ b \ne 0 \} . $$
 
@@ -244,7 +244,7 @@ $$ \binom{2m}{m} - \binom{2m}{m + 1} = \binom{2m}{m}\Big( 1 - \frac{m}{m + 1} \B
 
 ::: solution exr:grsm-quintic
 1. The product has $d + 1 = 2n - 2 = 2(n - 1)$ factors, and this is the dimension of $\mathrm{Gr}(2, n + 1)$. In @ex:grsm-expected, with $n + 1$ in place of $n$, this says that the expected dimension of the family of the lines is $0$.
-2. The class $p = \sigma_{1, 1}$ belongs to $\dim A = n - 2$ and $\dim B = n - 1$. Every line in the hyperplane $B$ meets $A$. So the condition is "$L$ lies in the hyperplane $B$". It is enough to treat a product $f$ of $n - 2$ or more classes $s$ and $p$ of the total codimension $2(n - 2)$, since $f(s, p)$ is a sum of such products. The coefficient of the point in $p \cdot f(s, p)$ is the number of the lines in a hyperplane $H \cong \mathbb{P}^{n - 1}$ that satisfy the conditions of $f$ for general flags. A line in $H$ meets a subspace $K$ of codimension $2$ in $\mathbb{P}^n$ if and only if it meets $K \cap H$. This is a subspace of codimension $2$ in $H$. It lies in a hyperplane $H'$ if and only if it lies in $H \cap H'$. So these are the same conditions for $H$ in place of $\mathbb{P}^n$, and every general choice in $H$ arises in this way.
+2. The class $p = \sigma_{1, 1}$ belongs to $\dim A = n - 2$ and $\dim B = n - 1$. Every line in the hyperplane $B$ meets $A$. So the condition is "$L$ lies in the hyperplane $B$". It is enough to treat a product $f$ of $n - 2$ or more classes $s$ and $p$ of the total codimension $2(n - 2)$, since $f(s, p)$ is a sum of such products. The coefficient of the point in $p \cdot f(s, p)$ is the number of the lines in a hyperplane $H \cong \mathbb{P}^{n - 1}$ that satisfy the conditions of $f$ for general flags. A line in $H$ meets a subspace $K$ of codimension $2$ in $\mathbb{P}^n$ if and only if it meets $K \cap H$. The set $K \cap H$ is a subspace of codimension $2$ in $H$. The line lies in a hyperplane $H'$ if and only if it lies in $H \cap H'$. So these are the same conditions for $H$ in place of $\mathbb{P}^n$, and every general choice in $H$ arises in this way.
 3. For $n = 3$ and $d = 3$ the product is
 $$ 3\alpha(2\alpha + \beta)(\alpha + 2\beta)3\beta = 9\alpha\beta(2\alpha^2 + 5\alpha\beta + 2\beta^2) = 9p(2s^2 + p) . $$
    By part 2 we need the coefficient of the point in $2s^2 + p$ for the lines of $\mathbb{P}^2$. There $s$ means "contains a given point", since a subspace of codimension $2$ is a point. Exactly one line contains two given points, so $s^2$ gives $1$. The class $p$ means "is a given line", so it gives $1$. The number is $9(2 + 1) = 27$.
@@ -284,7 +284,7 @@ default:
 
    Over a small field, two of the four lines often meet or are equal, and then the special cases are frequent. For $p = 101$ the cases with two lines and with no line have almost the same share. This is what we expect: the discriminant $\Delta$ is a square in $\mathbb{F}_p$ for about half of its values.
 
-2. The lines $T_a$ over $\mathbb{F}_p$ that meet $L_4$ belong to the eigenlines of $A$ in $\mathbb{F}_p^2$. The group $\mathrm{GL}_2(\mathbb{F}_p)$ has $(p^2 - 1)(p^2 - p)$ elements.
+2. The lines $T_a$ over $\mathbb{F}_p$ that meet $L_4$ belong to the eigenlines of $A$ in $\mathbb{F}_p^2$.
 
    *Two lines.* Then $A$ has two different eigenvalues in $\mathbb{F}_p$. Such a matrix is given by a set of two different eigenvalues and by the two different eigenlines. There are $\binom{p}{2}$ sets and $(p + 1)p$ ordered pairs of eigenlines. So there are $\frac{1}{2}p(p - 1) \cdot p(p + 1) = \frac{1}{2}p^2(p^2 - 1)$ matrices.
 
