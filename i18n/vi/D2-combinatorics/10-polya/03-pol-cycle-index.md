@@ -1,7 +1,7 @@
 ---
 title: Chỉ số chu trình
 source: content/D2-combinatorics/10-polya/03-pol-cycle-index.md
-source_hash: "1cd239bb"
+source_hash: "b1aeccbf"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ và có $(16 + 4 + 12 + 16)/8 = 6$ cách tô các đỉnh bằng hai màu sai kh
 
 ## Nhóm cyclic và nhóm nhị diện
 
-::: proposition prop:pol-cyclic-cycle-index (Nhóm cyclic)
+::: proposition prop:pol-cyclic-cycle-index (Nhóm cyclic) {lean="none: needs the cycle type of a rotation of `ZMod n`"}
 $$ Z(C_n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, p_d^{n/d} . $$
 :::
 
@@ -36,7 +36,7 @@ $$ Z(C_n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, p_d^{n/d} . $$
 Theo chứng minh của @thm:pol-necklaces, $\rho^r$ có $\gcd(r, n)$ chu trình độ dài $n/\gcd(r, n)$, và có $\varphi(d)$ phép xoay với $\gcd(r, n) = n/d$.
 :::
 
-::: proposition prop:pol-dihedral-cycle-index (Nhóm nhị diện)
+::: proposition prop:pol-dihedral-cycle-index (Nhóm nhị diện) {lean="none: rests on the cyclic case and the reflections"}
 Với $n \ge 3$,
 $$ Z(D_n) = \frac{1}{2} Z(C_n) + \begin{cases} \tfrac{1}{2} \, p_1 \, p_2^{(n-1)/2} & n \text{ lẻ} , \\ \tfrac{1}{4} \bigl( p_2^{n/2} + p_1^2 \, p_2^{(n-2)/2} \bigr) & n \text{ chẵn} . \end{cases} $$
 :::
@@ -85,7 +85,7 @@ Năm loại phép quay của một hình lập phương, với một trục củ
 
 Các loại gồm $1 + 6 + 3 + 8 + 6 = 24$ phép quay, đúng bằng cấp đã tìm ở @sec:pol-groups. Vậy danh sách là đầy đủ.
 
-::: proposition prop:pol-cube (Các phép quay của hình lập phương)
+::: proposition prop:pol-cube (Các phép quay của hình lập phương) {lean="none: needs the rotation group of the cube as a permutation group"}
 Các chỉ số chu trình của nhóm các phép quay của một hình lập phương trên các mặt, các đỉnh và các cạnh của nó là
 $$ \begin{aligned} Z_{\text{mặt}} &= \tfrac{1}{24} \bigl( p_1^6 + 6 p_1^2 p_4 + 3 p_1^2 p_2^2 + 8 p_3^2 + 6 p_2^3 \bigr) , \\ Z_{\text{đỉnh}} &= \tfrac{1}{24} \bigl( p_1^8 + 6 p_4^2 + 3 p_2^4 + 8 p_1^2 p_3^2 + 6 p_2^4 \bigr) , \\ Z_{\text{cạnh}} &= \tfrac{1}{24} \bigl( p_1^{12} + 6 p_4^3 + 3 p_2^6 + 8 p_3^4 + 6 p_1^2 p_2^5 \bigr) . \end{aligned} $$ {#eq:pol-cube}
 :::

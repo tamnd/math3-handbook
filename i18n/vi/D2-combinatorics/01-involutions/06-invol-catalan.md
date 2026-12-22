@@ -1,7 +1,7 @@
 ---
 title: Các đối tượng Catalan và bổ đề vòng
 source: content/D2-combinatorics/01-involutions/06-invol-catalan.md
-source_hash: "7de2f2d8"
+source_hash: "e4b35c41"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Hàm `DyckToNC` trong `examples/D2/involution` là cách đọc bằng ngăn x�
 
 Chứng minh thứ ba của công thức Catalan đếm các từ theo các phép quay của chúng. Cho $x = (x_1, \dots, x_N)$ là một dãy số nguyên, gọi là các bước. Các [tổng riêng phần]{.idx} của nó là $s_j = x_1 + \dots + x_j$, với $s_0 = 0$. [Phép quay]{.idx} của $x$ đi $r$, với $0 \le r < N$, là $(x_{r+1}, \dots, x_N, x_1, \dots, x_r)$. Gọi một phép quay là tốt nếu mọi tổng riêng phần $s_1, \dots, s_N$ của nó đều dương. **Bổ đề vòng** đếm các phép quay tốt.
 
-::: theorem thm:invol-cycle-lemma (Bổ đề vòng)
+::: theorem thm:invol-cycle-lemma (Bổ đề vòng) {lean="none: a long combinatorial proof on rotations"}
 Cho $x_1, \dots, x_N$ là các số nguyên với $x_i \le 1$ với mỗi $i$ và có tổng $k = x_1 + \dots + x_N \ge 1$. Khi đó có đúng $k$ trong $N$ phép quay của $x$ là tốt.
 :::
 
@@ -152,7 +152,7 @@ Một từ tốt bắt đầu bằng $U$, và phần còn lại luôn ở độ 
 
 Cùng phép đếm đó với $a$ chữ $+1$ và $b$ chữ $-1$ lại cho [[ballot-problem|định lý lá phiếu]] của D1.
 
-::: corollary cor:invol-ballot (Định lý lá phiếu bằng bổ đề vòng)
+::: corollary cor:invol-ballot (Định lý lá phiếu bằng bổ đề vòng) {lean="none: rests on the cycle lemma"}
 Cho $a > b \ge 0$. Trong $\binom{a+b}{a}$ từ có $a$ chữ $+1$ và $b$ chữ $-1$, có đúng $\frac{a - b}{a + b}\binom{a+b}{a}$ từ có mọi tổng riêng phần đều dương.
 :::
 

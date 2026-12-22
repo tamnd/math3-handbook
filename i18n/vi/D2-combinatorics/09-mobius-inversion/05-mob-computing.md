@@ -1,7 +1,7 @@
 ---
 title: Tính các hàm Möbius
 source: content/D2-combinatorics/09-mobius-inversion/05-mob-computing.md
-source_hash: "5760feff"
+source_hash: "0bb4e30b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hệ thức truy hồi tìm được $\mu$ trên mọi tập sắp thứ tự h�
 
 ## Các ước
 
-::: theorem thm:mob-divisor (Hàm Möbius của các ước)
+::: theorem thm:mob-divisor (Hàm Möbius của các ước) {lean="none: needs the divisibility order as a locally finite poset type"}
 Sắp các số nguyên dương theo tính chia hết, và cho $a \mid b$. Khi đó $\mu(a, b) = \mu(b/a)$, trong đó $\mu(m) = (-1)^r$ khi $m$ là tích của $r$ số nguyên tố khác nhau, và $\mu(m) = 0$ khi bình phương của một số nguyên tố chia hết $m$.
 :::
 
@@ -41,7 +41,7 @@ Theo @eq:mob-classical với $f = \varphi$ và $g(n) = n$, $\varphi(n) = \sum_{d
 
 Trong $L_n(p)$, một đoạn $[U, W]$ với $\dim W - \dim U = k$ đẳng cấu với $L_k(p)$. Để thấy điều này, lấy một cơ sở của $U$ và mở rộng nó thành một cơ sở của $W$. $k$ vectơ mới sinh ra một không gian con $Y$ với $U \cap Y = \{\mathbf{0}\}$ và $U + Y = W$. Ánh xạ $Z \mapsto Z \cap Y$ đưa $[U, W]$ vào các không gian con của $Y$, và $X \mapsto U + X$ đi ngược lại. Cả hai đều giữ thứ tự, và $U + (Z \cap Y) = Z$ với mọi $Z \supseteq U$, vì một vectơ $z \in Z$ có dạng $u + y$ với $u \in U$, $y \in Y$, và khi đó $y = z - u \in Z$. Vậy $\mu(U, W)$ chỉ phụ thuộc vào $k$, và ta tính $\mu(\{\mathbf{0}\}, \mathbb{F}_p^k)$.
 
-::: theorem thm:mob-subspace (Hàm Möbius của các không gian con)
+::: theorem thm:mob-subspace (Hàm Möbius của các không gian con) {lean="none: needs the subspace lattice and Gaussian binomials, long"}
 Cho $U \subseteq W$ là các không gian con của $\mathbb{F}_p^n$ với $\dim W - \dim U = k$. Khi đó
 $$ \mu(U, W) = (-1)^k p^{\binom{k}{2}} . $$
 :::
@@ -60,7 +60,7 @@ Với $p = 2$ và $k = 3$, các giá trị $\mu(\{\mathbf{0}\}, W)$ trên @fig:m
 
 Cùng ý tưởng đó áp dụng được trên $\Pi_n$, với mọi ánh xạ thay cho các ánh xạ tuyến tính. Một ánh xạ $h : [n] \to [x]$ có một hạt nhân: phân hoạch tập hợp của $[n]$ có các khối là các tập khác rỗng $h^{-1}(c)$.
 
-::: theorem thm:mob-partition-lattice (Hàm Möbius của $\Pi_n$)
+::: theorem thm:mob-partition-lattice (Hàm Möbius của $\Pi_n$) {lean="none: rests on prop:mob-partition-intervals"}
 Trong $\Pi_n$, $\mu(\hat{0}, \hat{1}) = (-1)^{n-1} (n - 1)!$. Tổng quát hơn, cho $\sigma \le \tau$, và giả sử các khối của $\tau$ chứa $c_1, \dots, c_m$ khối của $\sigma$. Khi đó
 $$ \mu(\sigma, \tau) = \prod_{j=1}^{m} (-1)^{c_j - 1} (c_j - 1)! . $$ {#eq:mob-partition-mu}
 :::
@@ -81,7 +81,7 @@ Một đồ thị trên $[n]$ có một phân hoạch các đỉnh thành các t
 $$ a(\sigma) = \sum_{\tau \le \sigma} c(\tau) , \qquad a(\sigma) = \prod_{B \in \sigma} 2^{\binom{\lvert B \rvert}{2}} , $$
 vì các cạnh bên trong các khối là tự do.
 
-::: proposition prop:mob-connected-graphs (Đồ thị liên thông bằng nghịch đảo)
+::: proposition prop:mob-connected-graphs (Đồ thị liên thông bằng nghịch đảo) {lean="none: rests on the partition lattice"}
 Số các đồ thị liên thông trên $[n]$ là
 $$ c_n = \sum_{\tau \in \Pi_n} (-1)^{\lvert \tau \rvert - 1} (\lvert \tau \rvert - 1)! \prod_{B \in \tau} 2^{\binom{\lvert B \rvert}{2}} . $$ {#eq:mob-connected}
 :::

@@ -1,0 +1,12 @@
+key: bright2021
+type: article
+authors: [Curtis Bright, Kevin K. H. Cheung, Brett Stevens, Ilias Kotsireas, Vijay Ganesh]
+title: "A SAT-based Resolution of Lam's Problem"
+journal: Proceedings of the AAAI Conference on Artificial Intelligence
+volume: 35
+number: 5
+year: 2021
+pages: 3669-3676
+doi: 10.1609/aaai.v35i5.16483
+open: true
+note: "Repeats the main part of the search for a projective plane of order 10 with SAT solvers, which give certificates of nonexistence that another program can check."
