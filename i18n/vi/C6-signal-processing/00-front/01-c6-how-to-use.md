@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C6-signal-processing/00-front/01-c6-how-to-use.md
-source_hash: "a4c38f52"
+source_hash: "64792b95"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Từ P1 bạn cần các Chương 1 đến 7, 9 và 10. Các chương này có k
 
 Từ C4 bạn cần các Chương 1 đến 7, 10 và 11. Các chương này có hàm lồi, quy hoạch tuyến tính, đối ngẫu và các phương pháp gần kề. Chương 4 dùng phương pháp gradient ngẫu nhiên, và các Chương 8 đến 10 dùng phần còn lại.
 
-Bao đóng của cuốn sách này cũng chứa N1, N2, N3, N5, N6, N7, C1, A1, A2, D1, F1, F3, G1 và các cuốn sách phổ thông trừ S22. Từ N5 bạn cần định lý đồng nhất cho Chương 4, và chuỗi Laurent, thặng dư và định lý Rouché cho Chương 5. Từ N6 bạn cần các không gian $L^p$ và định lý Fubini, và từ N7 cần các không gian Hilbert, giới hạn Banach và đại số Wiener. Từ C1 bạn cần sai số làm tròn, phép nội suy, phép xấp xỉ tốt nhất bằng đa thức, biến đổi Fourier nhanh, bộ tiền điều kiện và phương trình sai phân tuyến tính. N4 Phương trình vi phân thường, C5 Phân tích dữ liệu và D12 Thuật toán không nằm trong bao đóng. Năm mục liên kết chỉ đến chúng: các Mục 1.9 và 5.9 đến N4, các Mục 8.9 và 9.10 đến D12, và Mục 10.9 đến C5. Bạn có thể bỏ qua các mục liên kết này. Hãy làm bài kiểm tra @sec:c6-are-you-ready trước. Hãy dành khoảng 45 phút cho bài kiểm tra. Mỗi đáp án nêu tên mục dạy kỹ năng đó. @sec:c6-recall liệt kê những gì cuốn sách nhắc lại từ các cuốn trước.
+Bao đóng của cuốn sách này cũng chứa N1, N2, N3, N5, N6, N7, C1, A1, A2, D1, F1, F3, G1 và các cuốn sách phổ thông trừ S22. Từ N5 bạn cần định lý đồng nhất cho Chương 4, và chuỗi Laurent, thặng dư và định lý Rouché cho Chương 5. Từ N3 bạn cần điều kiện Hölder cho Chương 7. Từ N6 bạn cần các không gian $L^p$, định lý Fubini, bổ đề Fatou và định lý hội tụ bị trội, và từ N7 cần các không gian Hilbert, giới hạn Banach và đại số Wiener. Từ C1 bạn cần sai số làm tròn, phép nội suy, phép xấp xỉ tốt nhất bằng đa thức, biến đổi Fourier nhanh, bộ tiền điều kiện và phương trình sai phân tuyến tính. N4 Phương trình vi phân thường, C5 Phân tích dữ liệu và D12 Thuật toán không nằm trong bao đóng. Năm mục liên kết chỉ đến chúng: các Mục 1.9 và 5.9 đến N4, các Mục 8.9 và 9.10 đến D12, và Mục 10.9 đến C5. Bạn có thể bỏ qua các mục liên kết này. Hãy làm bài kiểm tra @sec:c6-are-you-ready trước. Hãy dành khoảng 45 phút cho bài kiểm tra. Mỗi đáp án nêu tên mục dạy kỹ năng đó. @sec:c6-recall liệt kê những gì cuốn sách nhắc lại từ các cuốn trước.
 
 ## Một chương diễn ra thế nào
 

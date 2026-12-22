@@ -86,6 +86,10 @@ This book does not define again what N8, C3, P1, C4 and the rest of its closure 
 
 ## Used from Chapter 7 on
 
+**Limits under the integral sign.** Fatou's lemma says that for measurable $f_n \ge 0$ the integral of $\liminf f_n$ is at most the lim inf of the integrals (@thm:mct-fatou). If $f_n \to f$ almost everywhere and one integrable function bounds all $|f_n|$, then $\int f_n \to \int f$ (@thm:mct-dominated). Chapter 7 uses both when it builds a function from a filter as the limit of a product.
+
+**Derivatives and moments.** If $f$ and $x f$ are integrable on the line, $\hat f$ has the continuous derivative $\widehat{g}$ with $g(x) = -2\pi i x f(x)$ (@prop:ftr-derivative). An integrable function on the circle is determined almost everywhere by its Fourier coefficients (@thm:fser-uniqueness).
+
 **The Haar system.** The Haar functions form a complete orthonormal system of $L^2[0, 1]$, and a partial sum up to a fine scale gives the means over short intervals (@prop:hilb-haar-complete). Chapter 7 moves them to the whole line.
 
 **Hölder continuity.** A function is Hölder continuous with the exponent $\alpha \in (0, 1]$ when $|f(x) - f(y)| \le C|x - y|^\alpha$ for a constant $C$ and all $x, y$ (@def:mcont-holder). Chapter 7 proves that the wavelet coefficients of such a function decay at a rate that depends on $\alpha$, and it states a partial converse.
