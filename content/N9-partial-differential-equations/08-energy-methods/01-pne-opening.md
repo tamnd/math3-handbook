@@ -23,7 +23,7 @@ For uniqueness take the difference $w$ of two solutions with the same data. The 
 
 The energy sees less than the maximum principle: it bounds an integral of $w$, not the values. But it needs no comparison function, it treats normal derivatives as easily as values, and it works for waves, which have no maximum principle.
 
-::: example ex:pne-first (One shape, three energies)
+::: example ex:pne-first (One shape, two energies)
 Let $U = (0, 1)$. The function $e^{-\pi^2 t} \sin \pi x$ solves the heat equation, and $\frac12 \int_0^1 u^2 \, dx = \frac14 e^{-2\pi^2 t}$. The derivative of this number is $-\frac{\pi^2}{2} e^{-2\pi^2 t}$, and this is $-\int_0^1 u_x^2 \, dx$, as @eq:pne-heat-energy says. The function $\cos \pi t \, \sin \pi x$ solves the wave equation. Its energy is $\frac{\pi^2}{4} ( \sin^2 \pi t + \cos^2 \pi t ) = \frac{\pi^2}{4}$ at each time.
 :::
 
