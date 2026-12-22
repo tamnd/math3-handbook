@@ -1,7 +1,7 @@
 ---
 title: Tính tới hạn
 source: content/P4-stochastic-processes/08-branching-processes/02-brp-criticality.md
-source_hash: "39d04e95"
+source_hash: "b418eba3"
 translator: agent
 reviewed_by: ""
 ---
