@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N5-complex-analysis/07-argument-principle/exercises.md
-source_hash: "5896c6fc"
+source_hash: "61c7b5d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,4 +92,7 @@ Cho $f(z) = e^{z} - 5z^2$. Các không điểm có môđun dưới $20$ của n�
 
 ::: exercise exr:argp-lean {level=2 lean=true}
 Chứng minh trong Lean với Mathlib rằng một hàm nguyên khác hằng $f \colon \mathbb{C} \to \mathbb{C}$ có tập giá trị mở. Dùng `AnalyticOnNhd.is_constant_or_isOpen` trên `Set.univ`.
+:::
+
+::: lean exr:argp-lean
 :::

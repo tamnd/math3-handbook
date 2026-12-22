@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:murec-church-turing
 1. The direction "computable implies computable by an algorithm": a register program is an algorithm. The other direction compares the definition with the informal notion, and so cannot be proved.
-2. The row becomes $0\,0\,1\,1\,0\,0\,0$: the cell left of the $1$ sees $001$ and becomes $1$, the $1$ sees $010$ and stays $1$, the cell right of it sees $100$ and stays $0$, and every other cell sees $000$.
+2. The row becomes $0\,0\,1\,1\,0\,0\,0$: the cell left of the $1$ sees $001$ and becomes $1$, and the $1$ sees $010$ and stays $1$. The cell right of it sees $100$ and stays $0$, and every other cell sees $000$.
 3. Write the program, or a term, from the description, with the macros, the codings and the searches of Chapters 1 to 4.
 :::
 
@@ -126,13 +126,13 @@ a primitive recursive function. If the run halts, with the code $s$, then exactl
 :::
 
 ::: solution exr:murec-gandy1980
-1. In outline: a state of the machine is a finite structure built from finitely many labelled parts; the parts are nested to a bounded depth; a state is determined by its parts of bounded size and how they fit together; and the next state of each region of bounded size depends only on a bounded neighborhood of it in the present state [@gandy1980]. A cellular automaton on finite rows has these properties: a state is a finite row of labelled cells, of depth one, it is fixed by its windows of three cells, and the new value of a cell depends only on the three cells around it.
+1. In outline, a state of the machine is a finite structure built from finitely many labelled parts, and the parts are nested to a bounded depth. A state is determined by its parts of bounded size and how they fit together. The next state of each region of bounded size depends only on a bounded neighborhood of it in the present state [@gandy1980]. A cellular automaton on finite rows has these properties. A state is a finite row of labelled cells, of depth one, and it is fixed by its windows of three cells. The new value of a cell depends only on the three cells around it.
 2. It breaks the principle of local causation, and with it the bound on the parts that a step may depend on. Gandy's proof computes the next state from finitely many local updates, each given by a finite table, and so it is a computable map on codes. Without the bound, one step of the machine may depend on all of an unbounded state at once in a way that no finite table describes, and the proof gives nothing. The theorem then does not say whether the machine computes more than a Turing machine.
 :::
 
 ::: solution exr:murec-compute
 1. The test `TestSizes` prints the table of @sec:murec-to-machines, and `TestCompile` checks the compiled programs against `Eval` for small arguments.
-2. The calls are $21$, $21$ and $604$ for $\operatorname{mult}$, $\dot -$ and $\lfloor \sqrt{\cdot} \rfloor$. The ratio of steps to calls is about $116$, $76$ and $210$, so it is not fixed: each call of the compiled program clears and copies registers at every level of the term, and the deeper the nesting, the more each call costs.
+2. The calls are $21$, $21$ and $604$ for $\operatorname{mult}$, $\dot -$ and $\lfloor \sqrt{\cdot} \rfloor$. The ratio of steps to calls is about $116$, $76$ and $210$, so it is not fixed. Each call of the compiled program clears and copies registers at every level of the term, and the deeper the nesting, the more each call costs.
 3. $1\,490$ calls: with $1\,489$ the evaluator reports "undefined so far". The test `TestSizes` finds this number.
 :::
 

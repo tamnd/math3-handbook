@@ -1,7 +1,7 @@
 ---
 title: Cấu trúc có hạn chế
 source: content/D2-combinatorics/08-labelled-structures/04-lbl-restricted.md
-source_hash: "09056a0d"
+source_hash: "29c34cbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $$ D(x) = \exp \Bigl( \log \frac{1}{1 - x} - x \Bigr) = \frac{\exp(-x)}{1 - x} .
 Một hoán vị không điểm cố định là một hoán vị không có chu trình độ dài 1. Vậy $R = \{2, 3, \dots\}$, và tổng trong phần 1 của @prop:lbl-restricted-blocks là $\log \frac{1}{1 - x} - x$. Phần 1 của @lem:smb-exp-log tách hàm mũ thành một tích.
 :::
 
+::: lean cor:lbl-derangements-egf
+:::
+
 Đây là chuỗi @eq:gf-derangement-egf của D1, ở đó được tìm từ các điểm cố định. Ở đây nó đến từ các chu trình. Các chu trình lẻ cho một chuỗi có căn bậc hai, và một hệ thức truy hồi dễ dùng hơn chuỗi.
 
 ::: proposition prop:lbl-odd-cycles (Chu trình lẻ)
@@ -73,6 +76,9 @@ Hơn nữa, hệ số của $x^n/n!$ trong chuỗi thứ nhất là giai thừa 
 
 ::: proof
 Hai chuỗi là phần 4 của @thm:lbl-exponential-formula cho các chu trình của các hoán vị và cho các khối của các phân hoạch tập hợp. Gọi $F$ là chuỗi thứ nhất, và $f_n(u)$ là hệ số của $x^n/n!$. Theo phần 2 của @lem:smb-exp-log, $F' = \frac{u}{1 - x} F$, nên $(1 - x) F' = u F$. Các hệ số của $x^n/n!$ cho $f_{n+1} - n f_n = u f_n$, nên $f_{n+1} = (u + n) f_n$ với $f_0 = 1$, và $f_n = u^{\overline{n}}$.
+:::
+
+::: lean thm:lbl-stirling-bgf
 :::
 
 Khẳng định cuối là @eq:ptn-rising của D1, và hệ số của $u^k$ trong chuỗi thứ hai là chuỗi @eq:gf-stirling-egf của D1. Chuỗi hai biến cũng cho các trung bình. Số chu trình trung bình của một hoán vị của $[n]$ là đạo hàm của $u^{\overline{n}}$ theo $u$ tại $u = 1$, chia cho $n!$, như trong @thm:smb-mean-variance. Đây là số điều hòa $1 + \frac12 + \dots + \frac1n$, như @exr:lbl-mean-cycles yêu cầu bạn chứng minh.

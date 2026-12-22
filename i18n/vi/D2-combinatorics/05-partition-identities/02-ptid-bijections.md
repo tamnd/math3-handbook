@@ -1,7 +1,7 @@
 ---
 title: Các song ánh giữa các phân hoạch
 source: content/D2-combinatorics/05-partition-identities/02-ptid-bijections.md
-source_hash: "3afca531"
+source_hash: "d4b1dcb6"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Vậy với mỗi $n$, các phân hoạch của $n$ trong đó không phần nà
 
 ::: proof
 Tử số $(q^k; q^k)_\infty$ là tích của các thừa số $1 - q^m$ trên các bội $m$ của $k$. Chúng triệt tiêu các thừa số của $(q; q)_\infty$ với $k \mid j$, và các thừa số với $k \nmid j$ còn lại. Ở vế trái, mỗi thừa số là $(1 - q^{kj})/(1 - q^j) = 1 + q^j + \dots + q^{(k-1)j}$, cho phép phần $j$ xuất hiện $0, 1, \dots, k - 1$ lần. Ở vế phải, các phần là các số không chia hết cho $k$, không giới hạn số lần.
+:::
+
+::: lean prop:ptid-k-regular
 :::
 
 Ánh xạ của Glaisher viết số bản sao của một phần trong cơ số $k$. Mỗi số nguyên dương $b$ bằng $a k^i$ với đúng một $a$ thỏa $k \nmid a$ và một $i \ge 0$: chia $b$ cho $k$ chừng nào thương còn là số nguyên. Mỗi số $c \ge 0$ có đúng một khai triển $c = c_0 + c_1 k + c_2 k^2 + \dots$ với các chữ số $0 \le c_i < k$.
@@ -87,6 +90,9 @@ Mỗi ô nằm trong đúng một góc, nên $S(\lambda)$ là một phân hoạc
 Tiếp theo, $S$ là đơn ánh. Nếu $S(\lambda)$ có một phần $d_1$, thì $\lambda = 1 + \dots + 1$ với $d_1$ phần. Nếu không, $(d_3, d_4, \dots) = S(\lambda^-)$ xác định $\lambda^-$, theo quy nạp. Khi đó $m_1 = d_2 - (\ell_3 - 1)$, trong đó $\ell_3 - 1$ là số phần của $\lambda^-$, và $\lambda$ có $d_1 - d_2 - 1 = \ell - \ell_3$ phần bằng 1. Các số này xác định $\lambda$. Theo @thm:odd-equals-distinct, hai lớp là các tập hữu hạn có cùng kích thước, nên đơn ánh $S$ là một song ánh.
 
 Với các dãy liền, chú ý rằng $d_1 - d_2 - 1$ là số phần bằng 1 của $\lambda$, và $d_2 - d_3 - 1 = m_1 - m_2 = (\lambda_1 - \lambda_2)/2$. Vậy có một khoảng trống sau $d_1$ đúng khi 1 là một phần, và một khoảng trống sau $d_2$ đúng khi $\lambda_1 > \lambda_2$. Số dãy liền bằng 1 cộng số khoảng trống. Theo quy nạp, số dãy liền của $S(\lambda^-)$ bằng số phần khác nhau của $\lambda^-$, và các phần khác nhau của $\lambda^-$ là các phần khác nhau của $\lambda_2, \dots, \lambda_{\ell_3}$ trừ đi 2. Thêm hai khoảng trống thì đếm thêm phần 1 và phần $\lambda_1$ khi nó khác $\lambda_2$. Các trường hợp với $\ell_3 \le 1$ có nhiều nhất hai phần trong ảnh và được suy ra theo cùng cách.
+:::
+
+::: lean thm:ptid-sylvester
 :::
 
 Chứng minh tính đơn ánh dùng số đếm của @thm:odd-equals-distinct để có một song ánh. @exr:ptid-sylvester-bijection dựng trực tiếp ánh xạ ngược, nên định lý cho một chứng minh thứ hai của số đếm đó. Hàm `Sylvester` theo đúng mô tả đệ quy:

@@ -27,6 +27,9 @@ A **weighted set** is a set $A$ with a function $w: A \to \{0, 1, 2, \dots\}$, t
 $$ A(x) = \sum_{a \in A} x^{w(a)} = \sum_{m \ge 0} a_m x^m , \qquad a_m = \lvert \{ a \in A : w(a) = m \} \rvert . $$ {#eq:invol-weighted-gf}
 :::
 
+::: lean def:invol-weighted-set
+:::
+
 The condition makes each coefficient $a_m$ finite, so $A(x)$ is a [[formal-power-series|formal power series]] in the sense of D1. Here are three weighted sets that you know.
 
 1. The subsets of $[n]$, with the weight $\lvert S \rvert$. The generating function is $(1 + x)^n$, by @eq:bin-expansion.

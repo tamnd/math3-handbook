@@ -21,6 +21,9 @@ $$ \oint_{C(a, r)} \frac{f(\zeta)}{\zeta - z} \, d\zeta = f(z) \oint_{C(a, r)} \
 The index $n(C(a, r), z)$ is constant on the disc $D(a, r)$, which is connected and misses the circle (@thm:cint-index-integer). At the centre it is $1$ by @prop:cint-circle-powers. So it is $1$ at $z$, and the formula follows.
 :::
 
+::: lean thm:cif-integral-formula
+:::
+
 The formula @eq:cif-formula is **Cauchy's integral formula**. It is a statement with no analogue for real functions. A differentiable function on an interval is not fixed by its values at the two ends, but a holomorphic function on a disc is fixed by its values on the boundary circle. The weights that the formula gives to the values on the circle are the moduli $1/|\zeta - z|$ of @fig:cif-opening.
 
 For a point $z$ outside the closed disc the same integral is $0$. Then $\zeta \mapsto f(\zeta)/(\zeta - z)$ is holomorphic on the disc $D(a, R')$ with $R' = \min(R, |z - a|) > r$, and @thm:cint-cauchy-disc applies. On the circle itself the integral does not exist in general.
@@ -47,6 +50,9 @@ The same holds for the real part $u$ and the imaginary part $v$ of $f$.
 
 ::: proof
 Put $z = a$ in @eq:cif-formula and use $d\zeta = i(\zeta - a) \, dt$. The real and imaginary parts of an integral are the integrals of the real and imaginary parts.
+:::
+
+::: lean prop:cif-mean-value
 :::
 
 So the value at the centre of a circle is the mean of the values on the circle. @fig:cif-mean-value shows twelve values of $e^z$ on the unit circle. Their mean is a trapezoid sum for @eq:cif-mean-value, and it agrees with $e^0 = 1$ to eight digits. @sec:cif-computing explains why so few points give so many digits.

@@ -1,7 +1,7 @@
 ---
 title: Dãy
 source: content/D2-combinatorics/07-symbolic-method/02-smb-sequence.md
-source_hash: "2dff99ab"
+source_hash: "8eb8bc5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một từ là một dãy các chữ cái, một hợp thành là một dãy cá
 ::: definition def:smb-sequence (Phép dựng dãy)
 Cho $\mathcal{B}$ là một lớp không có đối tượng nào cỡ 0. **Phép dựng dãy** $\operatorname{SEQ}(\mathcal{B})$ là lớp các dãy hữu hạn $(\beta_1, \dots, \beta_k)$ với $k \ge 0$ và mỗi $\beta_i \in \mathcal{B}$, với kích thước $\lvert \beta_1 \rvert + \dots + \lvert \beta_k \rvert$. Vậy
 $$ \operatorname{SEQ}(\mathcal{B}) = \mathcal{E} + \mathcal{B} + \mathcal{B} \times \mathcal{B} + \mathcal{B} \times \mathcal{B} \times \mathcal{B} + \cdots . $$
+:::
+
+::: lean def:smb-sequence
 :::
 
 Dãy rỗng, với $k = 0$, là đối tượng cỡ 0. Điều kiện $b_0 = 0$ là cần thiết. Nếu $\mathcal{B}$ có một đối tượng $\varepsilon$ cỡ 0, thì các dãy $(\varepsilon)$, $(\varepsilon, \varepsilon)$, $(\varepsilon, \varepsilon, \varepsilon)$ và cứ thế đều có cỡ 0, và $\operatorname{SEQ}(\mathcal{B})$ sẽ không phải là một lớp.
@@ -34,6 +37,9 @@ Các từ trên một bảng chữ cái gồm $m$ chữ cái là $\operatorname{
 Một **hợp thành của một số nguyên** $n \ge 0$ là một dãy $(c_1, \dots, c_k)$ các số nguyên dương với $c_1 + \dots + c_k = n$. Các $c_i$ là các phần của nó, và $k$ là số phần.
 :::
 
+::: lean def:smb-composition
+:::
+
 Một [[integer-partition|phân hoạch]] là một hợp thành khi bỏ qua thứ tự của các phần. Các hợp thành của 3 là $3$, $2 + 1$, $1 + 2$ và $1 + 1 + 1$, trong khi 3 chỉ có ba phân hoạch. @fig:smb-compositions vẽ các hợp thành của 4.
 
 ::: figure fig:smb-compositions {fig=d2-smb-compositions width=0.85}
@@ -50,6 +56,9 @@ Với $S$ là tập tất cả các số nguyên dương, chuỗi là $(1 - x)/(
 Gọi $\mathcal{I}_S$ là lớp các số nguyên thuộc $S$, với $s$ có cỡ $s$. Hàm sinh của nó là $\sum_{s \in S} x^s$, và các hợp thành có các phần thuộc $S$ là $\operatorname{SEQ}(\mathcal{I}_S)$. Vậy @eq:smb-compositions chính là @eq:smb-sequence. Với tất cả các số nguyên dương, $\sum_{s \ge 1} x^s = x/(1 - x)$, và
 $$ \frac{1}{1 - \frac{x}{1 - x}} = \frac{1 - x}{1 - 2x} = 1 + \sum_{n \ge 1} 2^{n-1} x^n . $$
 Các hợp thành có $k$ phần là $\mathcal{I}^k$, với chuỗi $x^k/(1 - x)^k$, và hệ số của $x^n$ trong chuỗi này là $\binom{n-1}{k-1}$ theo @eq:gf-negative-powers.
+:::
+
+::: lean prop:smb-compositions
 :::
 
 Hình vẽ của @fig:smb-compositions cho cùng các số đếm mà không cần chuỗi. Một hợp thành của $n$ là một tập các nhát cắt trong $n - 1$ khe của một thanh, và một hợp thành có $k$ phần là một tập $k - 1$ nhát cắt. Chuỗi phát huy tác dụng khi các phần bị hạn chế.

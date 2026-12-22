@@ -10,6 +10,9 @@ The permutation $41532$ has the entries $1, 5, 3$ in places 2, 3 and 4, in the r
 Let $p \in S_k$ and $w \in S_n$. Then $w$ contains the pattern $p$ if there are places $i_1 < i_2 < \dots < i_k$ such that $w_{i_a} < w_{i_b}$ exactly when $p_a < p_b$, for all $a, b \in [k]$. Otherwise $w$ **avoids** $p$. We write $\operatorname{Av}_n(p)$ for the set of the $w \in S_n$ that avoid $p$.
 :::
 
+::: lean def:pst-pattern
+:::
+
 So $w$ contains $p$ when some $k$ entries of $w$ standardize to $p$, in the sense of @ex:pst-records. Every $w$ contains $1$, and $w$ avoids $21$ only if it is the identity. The function `Contains(w, p)` of `examples/D2/permstat` tests containment by search.
 
 Three maps of $S_n$ act on patterns. The reverse $w_n \cdots w_1$, the complement $(n + 1 - w_1) \cdots (n + 1 - w_n)$ and the inverse $w^{-1}$ each take the occurrences of $p$ in $w$ to the occurrences of the reverse, complement or inverse of $p$. So, for example, $|\operatorname{Av}_n(132)| = |\operatorname{Av}_n(231)|$, by the reverse. The six patterns of length 3 fall into two classes under these maps: $\{123, 321\}$ and $\{132, 231, 213, 312\}$.

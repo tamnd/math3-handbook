@@ -28,7 +28,7 @@ volumes:
     budget: 150
     prerequisites: []
     msc: ["97F"]
-    status: planned
+    status: released
   - code: S2
     title: Adding and Subtracting
     slug: adding-and-subtracting
@@ -38,7 +38,7 @@ volumes:
     budget: 170
     prerequisites: [S1]
     msc: ["97F"]
-    status: planned
+    status: released
   - code: S3
     title: Multiplying and Dividing
     slug: multiplying-and-dividing
@@ -48,7 +48,7 @@ volumes:
     budget: 200
     prerequisites: [S2]
     msc: ["97F"]
-    status: planned
+    status: released
   - code: S4
     title: Big Numbers
     slug: big-numbers
@@ -58,7 +58,7 @@ volumes:
     budget: 200
     prerequisites: [S3]
     msc: ["97F"]
-    status: planned
+    status: released
   - code: S5
     title: Fractions
     slug: fractions
@@ -68,7 +68,7 @@ volumes:
     budget: 220
     prerequisites: [S4]
     msc: ["97F"]
-    status: planned
+    status: released
   - code: S6
     title: Decimals and Percent
     slug: decimals-and-percent
@@ -78,7 +78,7 @@ volumes:
     budget: 200
     prerequisites: [S5]
     msc: ["97F"]
-    status: planned
+    status: released
   - code: S7
     title: Shapes, Area and Volume
     slug: shapes-area-and-volume
@@ -88,7 +88,7 @@ volumes:
     budget: 220
     prerequisites: [S6]
     msc: ["97G"]
-    status: planned
+    status: released
   - code: S8
     title: Patterns, Rules and Data
     slug: patterns-rules-and-data
@@ -98,7 +98,7 @@ volumes:
     budget: 180
     prerequisites: [S7]
     msc: ["97H", "97K"]
-    status: planned
+    status: released
   - code: S9
     title: Ratio and Rate
     slug: ratio-and-rate
@@ -108,7 +108,7 @@ volumes:
     budget: 260
     prerequisites: [S8]
     msc: ["97F", "97M"]
-    status: planned
+    status: released
   - code: S10
     title: Integers and Rational Numbers
     slug: integers-and-rational-numbers
@@ -118,7 +118,7 @@ volumes:
     budget: 240
     prerequisites: [S8]
     msc: ["97F"]
-    status: planned
+    status: released
   - code: S11
     title: Expressions and Equations
     slug: expressions-and-equations
@@ -128,7 +128,7 @@ volumes:
     budget: 300
     prerequisites: [S9, S10]
     msc: ["97H"]
-    status: planned
+    status: released
   - code: S12
     title: Geometry and Transformations
     slug: geometry-and-transformations
@@ -138,7 +138,7 @@ volumes:
     budget: 300
     prerequisites: [S11]
     msc: ["97G"]
-    status: planned
+    status: released
   - code: S13
     title: Data and Chance
     slug: data-and-chance
@@ -148,7 +148,7 @@ volumes:
     budget: 240
     prerequisites: [S9]
     msc: ["97K"]
-    status: planned
+    status: released
   - code: S14
     title: Linear Functions
     slug: linear-functions
@@ -158,7 +158,7 @@ volumes:
     budget: 300
     prerequisites: [S12, S13]
     msc: ["97H"]
-    status: planned
+    status: released
   - code: S15
     title: Polynomials and Quadratic Equations
     slug: polynomials-and-quadratic-equations
@@ -168,7 +168,7 @@ volumes:
     budget: 360
     prerequisites: [S14]
     msc: ["97H"]
-    status: planned
+    status: released
   - code: S16
     title: Euclidean Geometry
     slug: euclidean-geometry
@@ -178,7 +178,7 @@ volumes:
     budget: 380
     prerequisites: [S15]
     msc: ["97G"]
-    status: planned
+    status: released
   - code: S17
     title: Functions and Graphs
     slug: functions-and-graphs
@@ -188,7 +188,7 @@ volumes:
     budget: 340
     prerequisites: [S15]
     msc: ["97H", "97I"]
-    status: planned
+    status: released
   - code: S18
     title: Exponentials and Logarithms
     slug: exponentials-and-logarithms
@@ -198,7 +198,7 @@ volumes:
     budget: 280
     prerequisites: [S17]
     msc: ["97I"]
-    status: planned
+    status: released
   - code: S19
     title: Trigonometry
     slug: trigonometry
@@ -208,7 +208,7 @@ volumes:
     budget: 340
     prerequisites: [S16, S17]
     msc: ["97G", "97I"]
-    status: planned
+    status: released
   - code: S20
     title: Sequences and Series
     slug: sequences-and-series
@@ -218,7 +218,7 @@ volumes:
     budget: 280
     prerequisites: [S18]
     msc: ["97I"]
-    status: planned
+    status: released
   - code: S21
     title: Counting and Probability
     slug: counting-and-probability
@@ -228,7 +228,7 @@ volumes:
     budget: 320
     prerequisites: [S20]
     msc: ["97K"]
-    status: planned
+    status: released
   - code: S22
     title: Statistics
     slug: statistics
@@ -238,7 +238,7 @@ volumes:
     budget: 300
     prerequisites: [S21]
     msc: ["97K"]
-    status: planned
+    status: released
   - code: S23
     title: Vectors and Complex Numbers
     slug: vectors-and-complex-numbers
@@ -248,7 +248,7 @@ volumes:
     budget: 320
     prerequisites: [S19, S20]
     msc: ["97G", "97H"]
-    status: planned
+    status: released
   - code: S24
     title: Precalculus
     slug: precalculus
@@ -258,7 +258,7 @@ volumes:
     budget: 340
     prerequisites: [S21, S23]
     msc: ["97I", "97G"]
-    status: planned
+    status: released
   - code: F1
     title: Proofs
     slug: proofs
@@ -268,7 +268,7 @@ volumes:
     budget: 350
     prerequisites: [S24]
     msc: ["03B", "03E"]
-    status: planned
+    status: released
   - code: F2
     title: Logic
     slug: logic
@@ -278,7 +278,7 @@ volumes:
     budget: 400
     prerequisites: [F1]
     msc: ["03B", "03C"]
-    status: planned
+    status: released
   - code: F3
     title: Set Theory
     slug: set-theory
@@ -288,7 +288,7 @@ volumes:
     budget: 350
     prerequisites: [F1]
     msc: ["03E"]
-    status: planned
+    status: released
   - code: F4
     title: Formal Mathematics
     slug: formal-mathematics
@@ -298,7 +298,7 @@ volumes:
     budget: 350
     prerequisites: [F1, A1]
     msc: ["03B", "68V"]
-    status: planned
+    status: released
   - code: F5
     title: Computability
     slug: computability
@@ -308,7 +308,7 @@ volumes:
     budget: 400
     prerequisites: [F2]
     msc: ["03D", "68Q"]
-    status: planned
+    status: released
   - code: F6
     title: Category Theory
     slug: category-theory
@@ -318,7 +318,7 @@ volumes:
     budget: 450
     prerequisites: [A4, G1]
     msc: ["18A", "18C", "18E"]
-    status: planned
+    status: released
   - code: F7
     title: Type Theory
     slug: type-theory
@@ -328,7 +328,7 @@ volumes:
     budget: 400
     prerequisites: [F2, F4]
     msc: ["03B", "68N"]
-    status: planned
+    status: released
   - code: F8
     title: Model Theory
     slug: model-theory
@@ -500,7 +500,7 @@ volumes:
     budget: 500
     prerequisites: [S24]
     msc: ["15A"]
-    status: planned
+    status: released
   - code: A2
     title: Advanced Linear Algebra
     slug: advanced-linear-algebra
@@ -510,7 +510,7 @@ volumes:
     budget: 450
     prerequisites: [A1, N1]
     msc: ["15A"]
-    status: planned
+    status: released
   - code: A3
     title: Groups
     slug: groups
@@ -520,7 +520,7 @@ volumes:
     budget: 400
     prerequisites: [F1, A1]
     msc: ["20A", "20D", "20E", "20F", "20K"]
-    status: planned
+    status: released
   - code: A4
     title: Rings
     slug: rings
@@ -530,7 +530,7 @@ volumes:
     budget: 400
     prerequisites: [A2, A3]
     msc: ["13A", "13C", "13F"]
-    status: planned
+    status: released
   - code: A5
     title: Galois Theory
     slug: galois-theory
@@ -540,7 +540,7 @@ volumes:
     budget: 400
     prerequisites: [A4]
     msc: ["12F", "12E"]
-    status: planned
+    status: released
   - code: A6
     title: Modules
     slug: modules
@@ -550,7 +550,7 @@ volumes:
     budget: 400
     prerequisites: [A2, A4]
     msc: ["16D", "16K", "16N", "15A"]
-    status: planned
+    status: released
   - code: A7
     title: Commutative Algebra
     slug: commutative-algebra
@@ -560,7 +560,7 @@ volumes:
     budget: 450
     prerequisites: [A5, A6]
     msc: ["13A", "13B", "13C", "13E", "13H", "13P"]
-    status: planned
+    status: writing
   - code: A8
     title: Representations of Finite Groups
     slug: representations-of-finite-groups
@@ -570,7 +570,7 @@ volumes:
     budget: 350
     prerequisites: [A6]
     msc: ["20C"]
-    status: planned
+    status: released
   - code: A9
     title: Lie Algebras
     slug: lie-algebras
@@ -580,7 +580,7 @@ volumes:
     budget: 450
     prerequisites: [A6]
     msc: ["17B"]
-    status: planned
+    status: writing
   - code: A10
     title: Homological Algebra
     slug: homological-algebra
@@ -806,7 +806,7 @@ volumes:
     budget: 550
     prerequisites: [F1]
     msc: ["26A", "40A"]
-    status: planned
+    status: released
   - code: N2
     title: Multivariable Calculus
     slug: multivariable-calculus
@@ -816,7 +816,7 @@ volumes:
     budget: 500
     prerequisites: [N1, A1]
     msc: ["26B", "58A"]
-    status: planned
+    status: released
   - code: N3
     title: Real Analysis
     slug: real-analysis
@@ -826,7 +826,7 @@ volumes:
     budget: 450
     prerequisites: [N1]
     msc: ["26A", "54E", "46B"]
-    status: planned
+    status: released
   - code: N4
     title: Ordinary Differential Equations
     slug: ordinary-differential-equations
@@ -836,7 +836,7 @@ volumes:
     budget: 400
     prerequisites: [N2, N3, A2]
     msc: ["34A", "34B", "34C", "34D"]
-    status: planned
+    status: released
   - code: N5
     title: Complex Analysis
     slug: complex-analysis
@@ -846,7 +846,7 @@ volumes:
     budget: 450
     prerequisites: [N2, N3]
     msc: ["30A", "30B", "30C", "30D", "30E"]
-    status: planned
+    status: released
   - code: N6
     title: Measure
     slug: measure
@@ -856,7 +856,7 @@ volumes:
     budget: 450
     prerequisites: [N2, G1]
     msc: ["28A", "26A"]
-    status: planned
+    status: released
   - code: N7
     title: Functional Analysis
     slug: functional-analysis
@@ -866,7 +866,7 @@ volumes:
     budget: 450
     prerequisites: [N6, A2]
     msc: ["46A", "46B", "46C", "47A"]
-    status: planned
+    status: writing
   - code: N8
     title: Fourier Analysis
     slug: fourier-analysis
@@ -876,7 +876,7 @@ volumes:
     budget: 400
     prerequisites: [N5, N7]
     msc: ["42A", "42B", "43A"]
-    status: planned
+    status: writing
   - code: N9
     title: Partial Differential Equations
     slug: partial-differential-equations
@@ -896,7 +896,7 @@ volumes:
     budget: 400
     prerequisites: [N4, G1]
     msc: ["37B", "37C", "37E", "37G"]
-    status: planned
+    status: released
   - code: N11
     title: Elliptic Equations
     slug: elliptic-equations
@@ -1284,7 +1284,7 @@ volumes:
     budget: 400
     prerequisites: [N3, F3]
     msc: ["54A", "54B", "54C", "54D", "54E"]
-    status: planned
+    status: released
   - code: G2
     title: Classical Geometry
     slug: classical-geometry
@@ -1294,7 +1294,7 @@ volumes:
     budget: 350
     prerequisites: [A2, A3, G24]
     msc: ["51M", "51N"]
-    status: planned
+    status: released
   - code: G3
     title: Curves and Surfaces
     slug: curves-and-surfaces
@@ -1304,7 +1304,7 @@ volumes:
     budget: 400
     prerequisites: [N2, A2]
     msc: ["53A"]
-    status: planned
+    status: released
   - code: G4
     title: Manifolds
     slug: manifolds
@@ -1314,7 +1314,7 @@ volumes:
     budget: 500
     prerequisites: [G1, A2, N2]
     msc: ["58A", "57R"]
-    status: planned
+    status: released
   - code: G5
     title: Algebraic Topology
     slug: algebraic-topology
@@ -1324,7 +1324,7 @@ volumes:
     budget: 500
     prerequisites: [G1, A4]
     msc: ["55N", "55M", "55Q", "57M"]
-    status: planned
+    status: released
   - code: G6
     title: Riemann Surfaces
     slug: riemann-surfaces
@@ -1334,7 +1334,7 @@ volumes:
     budget: 400
     prerequisites: [N5, G4, G5]
     msc: ["30F", "14H"]
-    status: planned
+    status: writing
   - code: G7
     title: Algebraic Varieties
     slug: algebraic-varieties
@@ -1688,7 +1688,7 @@ volumes:
     budget: 350
     prerequisites: [F1]
     msc: ["11A", "11D", "11Y"]
-    status: planned
+    status: released
   - code: T2
     title: Algebraic Number Theory
     slug: algebraic-number-theory
@@ -1717,7 +1717,7 @@ volumes:
     budget: 400
     prerequisites: [T1, A5, N5]
     msc: ["11G", "14H"]
-    status: planned
+    status: released
   - code: T5
     title: Local Fields
     slug: local-fields
@@ -1889,7 +1889,7 @@ volumes:
     budget: 450
     prerequisites: [F1]
     msc: ["05A", "05C", "68R"]
-    status: planned
+    status: released
   - code: D2
     title: Combinatorics
     slug: combinatorics
@@ -1899,7 +1899,7 @@ volumes:
     budget: 400
     prerequisites: [D1, A1]
     msc: ["05A", "06A"]
-    status: planned
+    status: released
   - code: D3
     title: Graph Theory
     slug: graph-theory
@@ -1909,7 +1909,7 @@ volumes:
     budget: 400
     prerequisites: [D1, A1]
     msc: ["05C"]
-    status: planned
+    status: released
   - code: D4
     title: Probabilistic Method
     slug: probabilistic-method
@@ -1919,7 +1919,7 @@ volumes:
     budget: 400
     prerequisites: [D3, P3]
     msc: ["05D", "05C", "60C"]
-    status: planned
+    status: writing
   - code: D5
     title: Coding Theory
     slug: coding-theory
@@ -1929,7 +1929,7 @@ volumes:
     budget: 350
     prerequisites: [D2, A5]
     msc: ["94B", "05B"]
-    status: planned
+    status: writing
   - code: D6
     title: Algebraic Combinatorics
     slug: algebraic-combinatorics
@@ -1984,7 +1984,7 @@ volumes:
     budget: 350
     prerequisites: [D1]
     msc: ["05A", "05C", "91A"]
-    status: planned
+    status: released
   - code: D12
     title: Algorithms
     slug: algorithms
@@ -1994,7 +1994,7 @@ volumes:
     budget: 450
     prerequisites: [P1]
     msc: ["68W", "68Q", "05C"]
-    status: planned
+    status: released
   - code: D13
     title: Posets, Lattices and Matroids
     slug: posets-lattices-matroids
@@ -2130,7 +2130,7 @@ volumes:
     budget: 450
     prerequisites: [N1, D1]
     msc: ["60A", "60E", "60F", "60J"]
-    status: planned
+    status: released
   - code: P2
     title: Statistics
     slug: statistics
@@ -2140,7 +2140,7 @@ volumes:
     budget: 450
     prerequisites: [P1, N2, A2]
     msc: ["62F", "62J", "62G"]
-    status: planned
+    status: released
   - code: P3
     title: Probability Theory
     slug: probability-theory
@@ -2150,7 +2150,7 @@ volumes:
     budget: 450
     prerequisites: [P1, N6]
     msc: ["60A", "60F", "60G"]
-    status: planned
+    status: released
   - code: P4
     title: Stochastic Processes
     slug: stochastic-processes
@@ -2160,7 +2160,7 @@ volumes:
     budget: 450
     prerequisites: [P3]
     msc: ["60J", "60G", "60K"]
-    status: planned
+    status: writing
   - code: P5
     title: Information Theory
     slug: information-theory
@@ -2305,7 +2305,7 @@ volumes:
     budget: 400
     prerequisites: [N2, A2]
     msc: ["65D", "65F", "65G", "65H", "65L", "65T"]
-    status: planned
+    status: released
   - code: C3
     title: Numerical Linear Algebra
     slug: numerical-linear-algebra
@@ -2315,7 +2315,7 @@ volumes:
     budget: 400
     prerequisites: [C1]
     msc: ["65F", "15A"]
-    status: planned
+    status: released
   - code: C4
     title: Optimization
     slug: optimization
@@ -2325,7 +2325,7 @@ volumes:
     budget: 450
     prerequisites: [N2, N3, A2]
     msc: ["90C", "49K", "65K"]
-    status: planned
+    status: released
   - code: C5
     title: Data Analysis
     slug: data-analysis
@@ -2335,7 +2335,7 @@ volumes:
     budget: 400
     prerequisites: [P2, C3, C4, D3]
     msc: ["62H", "62J", "68T"]
-    status: planned
+    status: released
   - code: C6
     title: Signal Processing
     slug: signal-processing
@@ -2364,7 +2364,7 @@ volumes:
     budget: 400
     prerequisites: [N4, G4]
     msc: ["70H", "70E", "70F", "37J"]
-    status: planned
+    status: writing
   - code: C9
     title: Cryptography
     slug: cryptography

@@ -12,6 +12,9 @@ $$ M(r) \le e^{r^{\lambda}} \qquad \text{for all large } r . $$
 The lower bound $\rho$ of all such $\lambda$ is the **order of an entire function** $f$. If no $\lambda$ exists, $f$ has the order $\rho = \infty$.
 :::
 
+::: lean def:ent-order
+:::
+
 For $f$ not constant, $M(r) \to \infty$ by [[liouville-theorem]], and the order is
 $$ \rho = \limsup_{r \to \infty} \frac{\log \log M(r)}{\log r} . $$ {#eq:ent-order-limsup}
 Indeed, $M(r) \le e^{r^{\lambda}}$ says that $\log \log M(r) \le \lambda \log r$. So the order is the slope of $\log \log M(r)$ against $\log r$ for large $r$, as @fig:ent-order shows.
@@ -45,6 +48,9 @@ Jensen's formula bounds the zeros of a function of finite order.
 
 ::: definition def:ent-exponent-convergence (Exponent of convergence)
 Let $a_1, a_2, \dots$ be nonzero complex numbers with $|a_n| \to \infty$. The **exponent of convergence** $\lambda$ of the sequence is the lower bound of the numbers $s > 0$ with $\sum_n |a_n|^{-s} < \infty$. It is $\infty$ when there are no such $s$, and $0$ when the sequence is finite.
+:::
+
+::: lean def:ent-exponent-convergence
 :::
 
 The exponent of convergence of the zeros of $\sin z$, the points $k\pi$ with $k \ne 0$, is $1$. The zeros $((k + \frac{1}{2})\pi)^2$ of $\cos \sqrt{z}$ have the exponent $\frac{1}{2}$, since $\sum k^{-2s}$ converges exactly when $s > \frac{1}{2}$. The numbers $\log n$ have the exponent $\infty$.

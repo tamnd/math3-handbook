@@ -1,7 +1,7 @@
 ---
 title: Một tương đương giữ lại những gì
 source: content/F6-category-theory/03-equivalences/07-eqv-invariance.md
-source_hash: "83a9eefe"
+source_hash: "0e8f5c00"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Theo @thm:eqv-criterion, $F$ đầy đủ và trung thành và mỗi vật của
 1. Mọi hàm tử đều giữ đẳng cấu (@prop:fnt-preserves-iso), và $F$ phản ánh đẳng cấu theo @lem:eqv-reflect.
 2. Cho $F(f)$ là một đơn cấu, và giả sử $f \circ g = f \circ h$. Khi đó $F(f) \circ F(g) = F(f) \circ F(h)$, nên $F(g) = F(h)$, và $g = h$ vì $F$ trung thành. Tiếp theo, cho $f$ là một đơn cấu, và cho $u, v \colon Z \to F(X)$ thỏa $F(f) \circ u = F(f) \circ v$. Lấy một đẳng cấu $\varphi \colon F(W) \to Z$. Vì $F$ đầy, $u \circ \varphi = F(g)$ và $v \circ \varphi = F(h)$ với các $g, h \colon W \to X$ nào đó. Khi đó $F(f \circ g) = F(f \circ h)$, nên $f \circ g = f \circ h$ và $g = h$. Vậy $u \circ \varphi = v \circ \varphi$, và $u = v$ vì $\varphi$ là một đẳng cấu. Trường hợp toàn cấu suy ra từ nguyên lý đối ngẫu (@thm:cat-duality), vì $F$ cũng là một tương đương $\mathcal{C}^{\mathrm{op}} \to \mathcal{D}^{\mathrm{op}}$ (@exr:eqv-opposite-equivalence).
 3. Với mỗi $W$, ánh xạ $\mathcal{C}(X, W) \to \mathcal{D}(F(X), F(W))$ là một song ánh. Với mỗi vật $Z$ của $\mathcal{D}$ và mỗi đẳng cấu $\varphi \colon F(W) \to Z$, phép hợp thành với $\varphi$ là một song ánh $\mathcal{D}(F(X), F(W)) \to \mathcal{D}(F(X), Z)$. Vậy mọi tập hom này có một phần tử khi mọi tập $\mathcal{C}(X, W)$ có một phần tử, và chiều ngược lại cũng đúng. Trường hợp vật cuối suy ra từ tính đối ngẫu.
+:::
+
+::: lean prop:eqv-preserves
 :::
 
 Chứng minh của ý 2 dùng cả hai nửa của tiêu chuẩn: tính trung thành cho một chiều, còn tính đầy với các đẳng cấu $\varphi$, cùng với tính trung thành, cho chiều kia.

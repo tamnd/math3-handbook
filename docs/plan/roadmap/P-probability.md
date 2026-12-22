@@ -41,7 +41,7 @@ year: 1
 prereqs: [N1, D1]
 pages: 450
 msc: [60A, 60E, 60F, 60J]
-status: planned
+status: released
 ```
 
 **Why read it.** Probability is the mathematics of uncertainty, and every science uses it. This volume teaches you to build a probability model, to compute with random variables, their distributions and expectations, and to prove the two laws that make averages predictable: the law of large numbers and the central limit theorem. It also gives you Markov chains and simulation, so that you can test each answer on a computer.
@@ -65,7 +65,7 @@ year: 2
 prereqs: [P1, N2, A2]
 pages: 450
 msc: [62F, 62J, 62G]
-status: planned
+status: released
 ```
 
 **Why read it.** Statistics turns data into conclusions and says how far they can be trusted. This volume teaches the main methods (estimation, confidence intervals, tests, regression, Bayesian updating, the bootstrap) with the theorems that justify them, so that you know what a p-value or a confidence interval does and does not say.
@@ -89,7 +89,7 @@ year: 3
 prereqs: [P1, N6]
 pages: 450
 msc: [60A, 60F, 60G]
-status: planned
+status: released
 ```
 
 **Why read it.** P1 stated several theorems in general but proved them in two cases. With the Lebesgue integral of N6, this volume proves them all, and it adds the tools that the rest of probability rests on: weak convergence, characteristic functions, conditional expectation and martingales.
@@ -113,7 +113,7 @@ year: 4
 prereqs: [P3]
 pages: 450
 msc: [60J, 60G, 60K]
-status: planned
+status: writing
 ```
 
 **Why read it.** A stochastic process is a random quantity that changes in time: a queue, a population, a stock price, a particle in water. This volume builds the main processes (Markov chains in discrete and continuous time, Poisson and renewal processes, branching and Gaussian processes) and Brownian motion, the process that all random walks look like from far away.

@@ -11,6 +11,9 @@ A continuous function $u \colon U \to \mathbb{R}$ on an open set $U$ has the **m
 $$ u(a) = \frac{1}{2\pi} \int_0^{2\pi} u(a + re^{it}) \, dt \qquad \text{for } 0 < r < \rho_a . $$ {#eq:harm-mean}
 :::
 
+::: lean def:harm-mean-value-property
+:::
+
 The definition asks for the mean only on small circles. Harmonic functions have it on all circles that, with their insides, lie in $U$.
 
 ::: theorem thm:harm-mean-value (Mean value theorem for harmonic functions)
@@ -19,6 +22,9 @@ Let $u$ be harmonic on an open set $U$, and let $\bar D(a, r) \subseteq U$. Then
 
 ::: proof
 The closed disc is compact and $U$ is open, so $D(a, R) \subseteq U$ for some $R > r$. By @thm:harm-conjugate-exists there is a holomorphic $f$ on $D(a, R)$ with $\operatorname{Re} f = u$. Take real parts in @eq:cif-mean-value.
+:::
+
+::: lean thm:harm-mean-value
 :::
 
 @fig:harm-mean-value shows the values of a harmonic function on a circle. They lie above and below the value at the centre, and the areas above and below are equal.
@@ -52,6 +58,9 @@ The proof of part 1 shows more: a harmonic function on a region that is constant
 
 ::: definition def:harm-dirichlet-problem (Dirichlet problem)
 Let $U$ be a bounded region and $g \colon \partial U \to \mathbb{R}$ continuous. The **Dirichlet problem** for $U$ and $g$ asks for a function $u$ that is continuous on $\bar U$, harmonic on $U$, and equal to $g$ on $\partial U$.
+:::
+
+::: lean def:harm-dirichlet-problem
 :::
 
 In physics, $g$ is a temperature held fixed on the edge of a plate, and $u$ is the steady temperature inside. Or $g$ is the electric potential on the boundary of a region without charges, and $u$ is the potential inside. @sec:harm-physics returns to these models.

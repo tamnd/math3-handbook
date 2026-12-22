@@ -15,12 +15,18 @@ $$ \sum_{\max(|m|, |n|) > N} |m \omega_1 + n \omega_2|^{-s} \le \frac{8}{(s - 2)
 Group the lattice points into rings: ring $k \ge 1$ holds the $8k$ points $m \omega_1 + n \omega_2$ with $\max(|m|, |n|) = k$. On ring $k$ we have $|\omega| \ge h k$ by @lem:ell-lattice-bound, and $|\omega| \le k (|\omega_1| + |\omega_2|) = C k$. So ring $k$ contributes between $8k (C k)^{-s}$ and $8k (h k)^{-s}$. The sum of $k^{1 - s}$ converges exactly when $s > 2$. For the tail, $\sum_{k > N} k^{1-s} \le \int_N^\infty x^{1 - s} \, dx = \frac{N^{2 - s}}{s - 2}$, which gives @eq:ell-tail.
 :::
 
+::: lean prop:ell-lattice-sum
+:::
+
 ## The definition
 
 ::: definition def:ell-wp (Weierstrass function)
 The **Weierstrass ℘-function** of the lattice $\Lambda$ is
 $$ \wp(z) = \frac{1}{z^2} + {\sum_{\omega \in \Lambda}}' \left( \frac{1}{(z - \omega)^2} - \frac{1}{\omega^2} \right) . $$ {#eq:ell-wp}
 When the lattice matters we write $\wp(z; \Lambda)$.
+:::
+
+::: lean def:ell-wp
 :::
 
 The subtracted constants $1/\omega^2$ make the terms small. For $|\omega| \ge 2|z|$,
@@ -45,6 +51,9 @@ The map $\omega \mapsto \omega - \omega_1$ is a bijection of $\Lambda$, so @eq:e
 Then $\wp(z + \omega_1) - \wp(z)$ has derivative $0$ on the connected set $\mathbb{C} \setminus \Lambda$, so it is a constant $c$. At $z = -\omega_1/2$, which is not a lattice point, we get $c = \wp(\omega_1/2) - \wp(-\omega_1/2) = 0$, since $\wp$ is even. The same argument works for $\omega_2$. In each fundamental parallelogram $\wp$ has one double pole and $\wp'$ one triple pole, so their orders are $2$ and $3$.
 :::
 
+::: lean thm:ell-wp-elliptic
+:::
+
 @fig:ell-wp-real shows $\wp$ for the square lattice $\mathbb{Z} + \mathbb{Z} i$ on two horizontal lines. On the real axis $\wp$ is real, since the lattice is symmetric under complex conjugation and so $\wp(\bar z) = \overline{\wp(z)}$. On the line $\operatorname{Im} z = \frac12$ it is real too, since $\overline{\wp(x + \frac{i}{2})} = \wp(x - \frac{i}{2}) = \wp(x + \frac{i}{2})$ by periodicity.
 
 ::: figure fig:ell-wp-real {fig=n5-ell-wp-real width=1}
@@ -62,6 +71,9 @@ Level curves of $\log |\wp|$ for the lattice with basis $1$ and $0.4 + 1.1i$, on
 ::: definition def:ell-eisenstein (Eisenstein series)
 For an integer $k \ge 3$ the **Eisenstein series** of weight $k$ of the lattice $\Lambda$ is
 $$ G_k(\Lambda) = {\sum_{\omega \in \Lambda}}' \frac{1}{\omega^k} . $$ {#eq:ell-eisenstein}
+:::
+
+::: lean def:ell-eisenstein
 :::
 
 The series converges absolutely by @prop:ell-lattice-sum. For odd $k$ the terms of $\omega$ and $-\omega$ cancel, so $G_k = 0$. A change of scale multiplies the series by a power: $G_k(c\Lambda) = c^{-k} G_k(\Lambda)$ for $c \ne 0$.

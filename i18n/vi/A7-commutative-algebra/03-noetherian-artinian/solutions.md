@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A7-commutative-algebra/03-noetherian-artinian/solutions.md
-source_hash: "349a0adf"
+source_hash: "ba9ca548"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Vành $A$ là một thương của $k[x, y]$, nên nó là Noether. Một iđêa
 :::
 
 ::: solution exr:nart-square-zero
-Mọi phần tử của $A$ có dạng $c + u$ với $c \in k$ và $u \in \mathfrak{m}$, và $\mathfrak{m}^2 = 0$. Một iđêan khác $A$ không chứa phần tử khả nghịch nào, nên nó nằm trong $\mathfrak{m}$, và nó là một $k$-không gian con. Ngược lại, nếu $V \subseteq \mathfrak{m}$ là một không gian con và $v \in V$, thì $(c + u)v = cv \in V$. Với $k = \mathbb{F}_2$, không gian $\mathfrak{m}$ có bốn không gian con $0$, $(x)$, $(y)$, $(x + y)$ cùng với chính $\mathfrak{m}$, nên $A$ có sáu iđêan. Một dãy hợp thành là $0 \subseteq (x) \subseteq \mathfrak{m} \subseteq A$, có độ dài $3$.
+Mọi phần tử của $A$ có dạng $c + u$ với $c \in k$ và $u \in \mathfrak{m}$, và $\mathfrak{m}^2 = 0$. Một iđêan khác $A$ không chứa phần tử khả nghịch nào, nên nó nằm trong $\mathfrak{m}$, và nó là một $k$-không gian con. Ngược lại, nếu $V \subseteq \mathfrak{m}$ là một không gian con và $v \in V$, thì $(c + u)v = cv \in V$. Với $k = \mathbb{F}_2$, không gian $\mathfrak{m}$ có năm không gian con: $0$, $(x)$, $(y)$, $(x + y)$ và chính $\mathfrak{m}$. Thêm chính $A$, ta được sáu iđêan. Một dãy hợp thành là $0 \subseteq (x) \subseteq \mathfrak{m} \subseteq A$, có độ dài $3$.
 :::
 
 ::: solution exr:nart-product-primes

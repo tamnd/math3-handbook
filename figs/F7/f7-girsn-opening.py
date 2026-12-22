@@ -9,8 +9,8 @@ from mhb.figlib import FULL, figure
 
 BOXES = [
     ("candidates", r"\mathrm{CR}1, \mathrm{CR}2, \mathrm{CR}3", "6.2"),
-    ("interpretation", r"[\![A]\!]\rho \in \mathcal{C}", "6.3"),
-    ("adequacy", r"M \in [\![B]\!]\rho \subseteq \mathrm{SN}", "6.4"),
+    ("interpretation", r"\lBrack A\rBrack \rho \in \mathcal{C}", "6.3"),
+    ("adequacy", r"M \in \lBrack B\rBrack \rho \subseteq \mathrm{SN}", "6.4"),
     ("consistency", r"\text{no } M : \forall X.X", "6.5"),
     ("the price", r"\text{not in } \mathsf{PA}_2", "6.5"),
 ]

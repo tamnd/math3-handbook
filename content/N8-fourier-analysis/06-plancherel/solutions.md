@@ -61,7 +61,7 @@ With $y = \sqrt{2\pi} x$, $H_3(y) = 8y^3 - 12y = 4\sqrt{2\pi} \, (4\pi x^3 - 3x)
 :::
 
 ::: solution exr:plch-double
-For $f \in \mathcal{S}(\mathbb{R}^n)$, $\mathcal{F}(\hat f)(x) = \int \hat f(\xi) e^{2\pi i (-x) \cdot \xi} \, d\xi = f(-x)$ by the inversion theorem @thm:ftr-inversion. The maps $f \mapsto \mathcal{F} \mathcal{F} f$ and $f \mapsto f(-\cdot)$ are isometries of $L^2(\mathbb{R}^n)$, so they are continuous. They agree on the dense set $\mathcal{S}(\mathbb{R}^n)$, so they agree on $L^2(\mathbb{R}^n)$.
+For $f \in \mathcal{S}(\mathbb{R}^n)$, $\mathcal{F}(\hat f)(x) = \int \hat f(\xi) e^{2\pi i (-x) \cdot \xi} \, d\xi = f(-x)$ by @thm:ftr-inversion. The maps $f \mapsto \mathcal{F} \mathcal{F} f$ and $f \mapsto f(-\cdot)$ are isometries of $L^2(\mathbb{R}^n)$, so they are continuous. They agree on the dense set $\mathcal{S}(\mathbb{R}^n)$, so they agree on $L^2(\mathbb{R}^n)$.
 :::
 
 ::: solution exr:plch-oscillator
@@ -69,7 +69,7 @@ In the variable $y = \sqrt{2\pi} x$, $C = \frac{1}{\sqrt{2\pi}} (y - \frac{d}{dy
 :::
 
 ::: solution exr:plch-sinc-cube
-$\hat B(x) = \pi \int_{-1/(2\pi)}^{1/(2\pi)} e^{-2\pi i x \xi} \, d\xi = \frac{\sin x}{x}$. The convolution $B * B$ is the triangle $\pi^2 \max(\frac1\pi - |\xi|, 0)$, and its transform is $(\frac{\sin x}{x})^2$ by the convolution theorem @thm:ftr-convolution. All functions are real, so Plancherel's theorem gives
+$\hat B(x) = \pi \int_{-1/(2\pi)}^{1/(2\pi)} e^{-2\pi i x \xi} \, d\xi = \frac{\sin x}{x}$. The convolution $B * B$ is the triangle $\pi^2 \max(\frac1\pi - |\xi|, 0)$, and its transform is $(\frac{\sin x}{x})^2$ by @thm:ftr-convolution. All functions are real, so Plancherel's theorem gives
 $$ \int \Big( \frac{\sin x}{x} \Big)^3 dx = \langle \mathcal{F}(B * B), \mathcal{F} B \rangle = \langle B * B, B \rangle = \pi^3 \int_{-1/(2\pi)}^{1/(2\pi)} \Big( \frac1\pi - |\xi| \Big) d\xi = \pi^3 \cdot \frac{3}{4\pi^2} = \frac{3\pi}{4} . $$
 :::
 
@@ -94,7 +94,7 @@ $A_f = f^* * f$ with $f^*(x) = \overline{f(-x)}$, and the convolution of two Sch
 :::
 
 ::: hint exr:plch-gauss-proof
-$|A_f| \le |f^*| * |f|$ is integrable, and $A_f$ is continuous by @prop:lsp-translation. The multiplication formula @thm:ftr-multiplication moves the Gaussian to the other side. The kernels $\delta^{-n/2} e^{-\pi |x|^2 / \delta}$ form an approximate identity, so the right side tends to $A_f(0) = \lVert f \rVert_2^2$. The left side increases to $\int |\hat f|^2$ by monotone convergence.
+$|A_f| \le |f^*| * |f|$ is integrable, and $A_f$ is continuous by @prop:lsp-translation. The multiplication formula (@thm:ftr-multiplication) moves the Gaussian to the other side. The kernels $\delta^{-n/2} e^{-\pi |x|^2 / \delta}$ form an approximate identity, so the right side tends to $A_f(0) = \lVert f \rVert_2^2$. The left side increases to $\int |\hat f|^2$ by monotone convergence.
 :::
 
 ::: hint exr:plch-generating
@@ -114,7 +114,7 @@ The kernel is $\int_0^\xi e^{-2\pi i x \eta} \, d\eta$, the transform of $\mathb
 :::
 
 ::: hint exr:plch-wiener
-For part 2, $g = e^{-\pi a^2 / 2} \sum_n h_n \frac{t^n}{n!}$ with $t = \sqrt{\pi/2} \, a$, a series that converges in $L^2$, and the hint of @exr:plch-generating gives $W g = \hat g$. For part 3, the multiplication formula @thm:ftr-multiplication and @prop:plch-hermite-transform give $\int \hat f \, h_n = \int f \, \hat h_n = (-i)^n \int f \, h_n$, and this is $\int (W f) \, h_n$. So $\hat f - W f$ is the sum of a bounded function and a function in $L^2$, and it integrates to $0$ against every $h_n$. The proof of @thm:plch-hermite-basis needs only $\int |u(x)| e^{-\pi x^2 + 2\pi |x \xi|} \, dx < \infty$, which holds for such $u$. So $\hat f = W f$ almost everywhere.
+For part 2, $g = e^{-\pi a^2 / 2} \sum_n h_n \frac{t^n}{n!}$ with $t = \sqrt{\pi/2} \, a$, a series that converges in $L^2$, and the hint of @exr:plch-generating gives $W g = \hat g$. For part 3, the multiplication formula (@thm:ftr-multiplication) and @prop:plch-hermite-transform give $\int \hat f \, h_n = \int f \, \hat h_n = (-i)^n \int f \, h_n$, and this is $\int (W f) \, h_n$. So $\hat f - W f$ is the sum of a bounded function and a function in $L^2$, and it integrates to $0$ against every $h_n$. The proof of @thm:plch-hermite-basis needs only $\int |u(x)| e^{-\pi x^2 + 2\pi |x \xi|} \, dx < \infty$, which holds for such $u$. So $\hat f = W f$ almost everywhere.
 :::
 
 ::: solution exr:plch-hermite-compute

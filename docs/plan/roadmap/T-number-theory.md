@@ -44,7 +44,7 @@ year: 2
 prereqs: [F1]
 pages: 350
 msc: [11A, 11D, 11Y]
-status: planned
+status: released
 ```
 
 **Why read it.** F1 teaches congruences, Fermat's little theorem and the Chinese remainder theorem. This volume asks the next questions: which primes are sums of two squares, which numbers are squares modulo a prime, which equations have integer solutions, and how a computer tests a 600-digit number for primality. It needs only F1, so a strong high school student can read it, and its last chapter gives the methods of olympiad number theory.
@@ -92,7 +92,7 @@ year: 3
 prereqs: [T1, A5, N5]
 pages: 400
 msc: [11G, 14H]
-status: planned
+status: released
 ```
 
 **Why read it.** The rational points on a cubic curve form a group, and the chord-and-tangent rule makes it computable by hand. Elliptic curves are at the centre of the proof of Fermat's Last Theorem, of one of the Millennium Problems, and of the cryptography in your phone. This volume is the first meeting with all three.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D2-combinatorics/09-mobius-inversion/exercises.md
-source_hash: "e3ef9f18"
+source_hash: "bef48544"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Cho $A_1, \dots, A_n$ là các tập con của một tập hữu hạn $U$, và 
 1. Tính $\varphi(360)$ bằng @prop:mob-totient-sum.
 2. Chứng tỏ rằng $\sum_{d \mid n} \mu(d)^2 = 2^r$, trong đó $r$ là số thừa số nguyên tố của $n$.
 3. Cho $g(n) = \sum_{d \mid n} \mu(d) \, \varphi(d)$. Chứng tỏ rằng $g(p^a) = 2 - p$ với $a \ge 1$, và rằng $g(mn) = g(m) g(n)$ khi $\gcd(m, n) = 1$.
+:::
+
+::: lean exr:mob-totient
 :::
 
 ::: exercise exr:mob-lyndon-six {level=2 compute=true}

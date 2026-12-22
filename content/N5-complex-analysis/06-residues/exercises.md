@@ -131,3 +131,6 @@ Mathlib states @prop:res-basel as `hasSum_zeta_two : HasSum (fun n : ℕ => 1 / 
 2. Use the lemma to prove that `∑' n : ℕ, 1 / (n : ℝ) ^ 2 = π ^ 2 / 6`.
 3. Prove the form with $n + 1$ in place of $n$, which starts the sum at $1$.
 :::
+
+::: lean exr:res-lean
+:::

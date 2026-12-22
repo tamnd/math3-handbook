@@ -11,12 +11,18 @@ Let $a \in \mathbb{C}$ and $0 \le r < R \le \infty$. The **annulus** with centre
 $$ A(a; r, R) = \{ z \in \mathbb{C} : r < |z - a| < R \} . $$
 :::
 
+::: lean def:laur-annulus
+:::
+
 For $r = 0$ the annulus is the punctured disc $D'(a, R) = D(a, R) \setminus \{a\}$. For $R = \infty$ it is the outside of the closed disc $\bar D(a, r)$, and $A(a; 0, \infty)$ is the plane without the point $a$.
 
 ::: definition def:laur-laurent-series (Laurent series)
 A **Laurent series** with centre $a$ is a series
 $$ \sum_{n = -\infty}^{\infty} c_n (z - a)^n $$ {#eq:laur-series}
 with complex coefficients $c_n$, $n \in \mathbb{Z}$. It converges at $z$ when the two series $\sum_{n \ge 0} c_n (z - a)^n$ and $\sum_{n \ge 1} c_{-n} (z - a)^{-n}$ both converge, and then its sum is the sum of the two sums.
+:::
+
+::: lean def:laur-laurent-series
 :::
 
 The two parts are the nonnegative part and the negative part of the series. Let $1/R = \limsup |c_n|^{1/n}$ and $r = \limsup |c_{-n}|^{1/n}$, the limits taken over $n \to \infty$. By the formula of Cauchy and Hadamard (@thm:cps-cauchy-hadamard), the nonnegative part converges absolutely for $|z - a| < R$ and diverges for $|z - a| > R$. The negative part is the power series $\sum_{n \ge 1} c_{-n} w^n$ with $w = 1/(z - a)$, and its radius is $1/r$. So it converges absolutely for $|z - a| > r$ and diverges for $|z - a| < r$.
@@ -83,6 +89,9 @@ $$ |c_n| \le \frac{M(\rho)}{\rho^n} . $$ {#eq:laur-estimate}
 
 ::: proof
 The circle has the length $2\pi\rho$, and on it $|f(\zeta) (\zeta - a)^{-n-1}| \le M(\rho) \rho^{-n-1}$. Apply the length estimate @thm:cint-estimate to @eq:laur-coefficients.
+:::
+
+::: lean prop:laur-coefficients
 :::
 
 For $n < 0$ the bound is $M(\rho) \rho^{|n|}$, which is small when $\rho$ is small and $M(\rho)$ stays bounded. This is the idea of Riemann's theorem in @sec:laur-classification.

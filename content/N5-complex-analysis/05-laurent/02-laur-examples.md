@@ -60,6 +60,9 @@ Replace $z$ by $-z$ and multiply the top and the bottom of the fraction by $-e^z
 4. Put $z = 2iw$ in the even function of part 3. Since $e^{2iw} + 1 = 2 e^{iw} \cos w$ and $e^{2iw} - 1 = 2i e^{iw} \sin w$ (@eq:cps-sin-cos-exp), it becomes $iw \cos w / (i \sin w) = w \cot w$. Its series is $\sum_k B_{2k} (2iw)^{2k}/(2k)!$, for $|2iw| < 2\pi$, that is $|w| < \pi$. Divide by $w$.
 :::
 
+::: lean prop:laur-bernoulli
+:::
+
 Part 2 computes the numbers one by one. With $n = 2$ it gives $1 - \frac32 + 3B_2 = 0$, so $B_2 = \frac16$. With $n = 4$ it gives $B_4 = -\frac{1}{30}$, and then $B_6 = \frac{1}{42}$. The Laurent series @eq:laur-cot of $\cot z$ on the punctured disc $0 < |z| < \pi$ follows. In number theory the same numbers give the sums $1^m + 2^m + \dots + N^m$, and Chapter 12 finds the sums $\sum 1/n^{2k}$ from them.
 
 ## Coefficients from values on a circle

@@ -24,6 +24,9 @@ Use `Distribution` of `examples/D2/permstat` to print the distributions of $\ope
 Show that $\operatorname{inv}(w^{-1}) = \operatorname{inv}(w)$ for each permutation $w$, by a bijection between the inversions of $w$ and those of $w^{-1}$. What does $w \mapsto w^{-1}$ do to the plot of $w$ in @fig:pst-inversion-diagram?
 :::
 
+::: lean exr:pst-inverse-inversions
+:::
+
 ::: exercise exr:pst-average-inversions {level=2}
 Show in two ways that the average of $\operatorname{inv}(w)$ over $w \in S_n$ is $n (n - 1)/4$.
 
@@ -33,6 +36,9 @@ Show in two ways that the average of $\operatorname{inv}(w)$ over $w \in S_n$ is
 
 ::: exercise exr:pst-sign-sum {level=2 lean=true}
 Put $q = -1$ into @eq:pst-inversion-gf and @eq:pst-macmahon. Deduce that for $n \ge 2$ there are as many even as odd permutations of $[n]$, and as many permutations with even major index as with odd major index.
+:::
+
+::: lean exr:pst-sign-sum
 :::
 
 ::: exercise exr:pst-des-gf {level=2 compute=true}

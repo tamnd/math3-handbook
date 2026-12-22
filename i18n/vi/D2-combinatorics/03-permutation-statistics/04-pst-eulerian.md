@@ -1,7 +1,7 @@
 ---
 title: Số Euler của hoán vị
 source: content/D2-combinatorics/03-permutation-statistics/04-pst-eulerian.md
-source_hash: "a82316bb"
+source_hash: "24fe027f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Số điểm giảm không có cùng phân phối với số nghịch thế. Cá
 
 ::: definition def:pst-eulerian-number (Số Euler của hoán vị)
 Với $1 \le k \le n$, **số Euler của hoán vị** $A(n, k)$ là số hoán vị $w \in S_n$ với $\operatorname{des}(w) = k - 1$. [Đa thức Euler]{.idx} là $A_n(x) = \sum_{k=1}^{n} A(n, k) \, x^k$.
+:::
+
+::: lean def:pst-eulerian-number
 :::
 
 Vậy $A_n(x) = \sum_{w \in S_n} x^{\operatorname{des}(w) + 1}$, tức đa thức sinh của $\operatorname{des} + 1$. Việc dịch đi một làm các đẳng thức bên dưới gọn hơn. Ta theo Knuth [@knuth1998, Section 5.1.3]; các sách khác đếm theo $\operatorname{des}(w) = k$ và dịch chỉ số. Với $n = 3$, hoán vị $123$ không có điểm giảm nào, $132$, $213$, $231$ và $312$ có một, và $321$ có hai. Vậy $A(3, 1) = 1$, $A(3, 2) = 4$, $A(3, 3) = 1$.

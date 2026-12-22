@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị có hướng Euler và dãy de Bruijn"
 source: content/D3-graph-theory/09-directed-graphs/06-dig-de-bruijn.md
-source_hash: "23215e9a"
+source_hash: "ea18e66b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong mục này, một đồ thị có hướng có thể có [khuyên]{.idx}, 
 
 ::: definition def:dig-eulerian (Đồ thị có hướng Euler)
 Một [chu trình Euler]{.idx} của một đồ thị có hướng $D$ là một hành trình có hướng khép kín dùng mỗi cung của $D$ đúng một lần. Đồ thị $D$ là một **đồ thị có hướng Euler** nếu nó có một chu trình Euler.
+:::
+
+::: lean def:dig-eulerian
 :::
 
 [Đồ thị nền]{.idx} của $D$ quên đi hướng của các cung và bỏ các khuyên.
@@ -53,6 +56,9 @@ Cố định một bảng chữ cái gồm $k \ge 2$ chữ $0, 1, \dots, k - 1$,
 
 ::: definition def:dig-de-bruijn-graph (Đồ thị de Bruijn và dãy de Bruijn)
 Một **dãy de Bruijn** cho $k$ và $n$ là một dãy vòng gồm $k^n$ chữ trong đó mỗi từ độ dài $n$ xuất hiện đúng một lần dưới dạng $n$ chữ liên tiếp, khi đọc vòng qua điểm cuối. **Đồ thị de Bruijn** $B(k, n)$ có các đỉnh là $k^{n-1}$ từ độ dài $n - 1$. Với mỗi từ $a_1 a_2 \dots a_n$ độ dài $n$, nó có cung từ $a_1 \dots a_{n-1}$ tới $a_2 \dots a_n$.
+:::
+
+::: lean def:dig-de-bruijn-graph
 :::
 
 Vậy một cung bỏ chữ đầu tiên của đuôi của nó và thêm một chữ vào cuối. Mỗi đỉnh có bậc ra $k$, một cung cho mỗi chữ được thêm, và bậc vào $k$, một cung cho mỗi chữ bị bỏ. Đồ thị có $k^n$ cung, một cung cho mỗi từ độ dài $n$. Các từ $0 \dots 0$ và $(k-1) \dots (k-1)$ mang khuyên. @fig:dig-de-bruijn cho $B(2, 3)$.

@@ -50,7 +50,7 @@ for i, q := range rings.PrimePowers(n) {
         e++
     }
     m := n / q           // the product of the other prime powers
-    u := inverse(m%q, q) // m u = 1 modulo q, by the Chinese remainder theorem
+    u := inverse(m%q, q) // m u = 1 modulo q, by the Euclidean algorithm
     idem := m * u % n    // 1 modulo q and 0 modulo m
     fs = append(fs, Factor{P: ps[i], E: e, Q: q, Idem: idem})
 }

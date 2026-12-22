@@ -60,7 +60,7 @@ They are orthonormal by @eq:plch-hermite-norm. Let $f \in L^2(\mathbb{R})$ with 
 
 Fix $\xi$. The partial sums of $e^{-2\pi i x \xi} = \sum_k \frac{(-2\pi i x \xi)^k}{k!}$ are bounded by $e^{2\pi |x \xi|}$. By the Cauchy-Schwarz inequality,
 $$ \int |f(x)| e^{-\pi x^2 + 2\pi |x \xi|} \, dx \le \lVert f \rVert_2 \Big( \int e^{-2\pi x^2 + 4\pi |x \xi|} \, dx \Big)^{1/2} < \infty . $$
-So dominated convergence allows us to integrate the series term by term, and $\hat \varphi(\xi) = \sum_k \frac{(-2\pi i \xi)^k}{k!} \int x^k \varphi(x) \, dx = 0$. The function $\varphi$ is integrable, so $\varphi = 0$ almost everywhere by the uniqueness theorem @cor:ftr-injective. Hence $f = 0$ almost everywhere, and the system is complete by @def:hilb-complete-system.
+So dominated convergence allows us to integrate the series term by term, and $\hat \varphi(\xi) = \sum_k \frac{(-2\pi i \xi)^k}{k!} \int x^k \varphi(x) \, dx = 0$. The function $\varphi$ is integrable, so $\varphi = 0$ almost everywhere by @cor:ftr-injective. Hence $f = 0$ almost everywhere, and the system is complete by @def:hilb-complete-system.
 :::
 
 ::: corollary cor:plch-eigenvalues (The transform is diagonal)

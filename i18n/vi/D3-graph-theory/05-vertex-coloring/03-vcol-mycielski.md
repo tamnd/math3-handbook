@@ -1,7 +1,7 @@
 ---
 title: Đồ thị không có tam giác với sắc số lớn
 source: content/D3-graph-theory/05-vertex-coloring/03-vcol-mycielski.md
-source_hash: "ec359fce"
+source_hash: "b9740d6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cận clique $\chi(G) \ge \omega(G)$ là chính xác với nhiều đồ thị, 
 **Chu vi vòng** $g(G)$ của một đồ thị $G$ có chu trình là độ dài của một chu trình ngắn nhất của $G$. Một rừng có chu vi vòng $\infty$.
 :::
 
+::: lean def:vcol-girth
+:::
+
 Vậy một đồ thị không có tam giác khi và chỉ khi chu vi vòng của nó ít nhất là 4. Đồ thị Petersen có chu vi vòng 5, hình lập phương $Q_3$ và $K_{3,3}$ có chu vi vòng 4, và $K_n$ có chu vi vòng 3 với $n \ge 3$. Chương trình `Girth` trong `examples/D3/coloring` chạy một phép tìm kiếm theo chiều rộng từ mỗi đỉnh $s$. Một cạnh không thuộc cây $vw$ khép một chu trình có độ dài nhiều nhất $\operatorname{dist}(s, v) + \operatorname{dist}(s, w) + 1$, và giá trị nhỏ nhất trong các giá trị này trên mọi $s$ và $vw$ là chu vi vòng.
 
 ## Phép dựng Mycielski
@@ -20,6 +23,9 @@ Năm 1955 J. Mycielski tìm ra một phép dựng tăng sắc số lên một v�
 
 ::: definition def:vcol-mycielskian (Đồ thị Mycielski)
 Cho $G$ là một đồ thị với các đỉnh $v_1, \dots, v_n$. **Đồ thị Mycielski** $M(G)$ có các đỉnh $v_1, \dots, v_n$, các đỉnh mới $u_1, \dots, u_n$ và thêm một đỉnh $w$. Các cạnh của nó là các cạnh của $G$, một cạnh $u_i v_j$ với mỗi cạnh $v_i v_j$ của $G$, và các cạnh $u_i w$ với mọi $i$.
+:::
+
+::: lean def:vcol-mycielskian
 :::
 
 Đỉnh $u_i$ là một bản sao của $v_i$: nó có cùng các đỉnh kề trong số $v_1, \dots, v_n$ như $v_i$. Các bản sao đôi một không kề nhau, và đỉnh trung tâm $w$ kề với tất cả chúng. Vậy $M(G)$ có $2n + 1$ đỉnh và $3m + n$ cạnh. @fig:vcol-mycielski vẽ $M(C_5)$ thành ba tầng.

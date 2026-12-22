@@ -11,6 +11,9 @@ Let $\gamma$ be a closed piecewise smooth curve, and let $a \in \mathbb{C} \setm
 $$ n(\gamma, a) = \frac{1}{2\pi i} \oint_\gamma \frac{dz}{z - a} . $$ {#eq:cint-index}
 :::
 
+::: lean def:cint-index
+:::
+
 By @prop:cint-circle-powers, $n(C(a, r), a) = 1$. The curve $a + r e^{ikt}$ on $[0, 2\pi]$, for an integer $k$, has the index $k$ about $a$. The reversed curve has the opposite index, and the index of a joined closed curve is the sum of the indices, by @prop:cint-reparametrization.
 
 Write $z - a = X + iY$ along the curve. Then $\frac{dz}{z - a} = \frac{X \, dX + Y \, dY}{X^2 + Y^2} + i \, \frac{X \, dY - Y \, dX}{X^2 + Y^2}$. The real part is the gradient of $\log |z - a|$, so its integral along a closed curve is $0$ by @thm:gradient-theorem. The imaginary part is the angle field of N2 with the centre $a$ (@def:angle-field). Hence

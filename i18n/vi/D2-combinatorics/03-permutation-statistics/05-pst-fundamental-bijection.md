@@ -1,7 +1,7 @@
 ---
 title: Điểm vượt và song ánh cơ bản
 source: content/D2-combinatorics/03-permutation-statistics/05-pst-fundamental-bijection.md
-source_hash: "5c5a2390"
+source_hash: "f7596198"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các thống kê cho đến giờ đọc từ một dòng của $w$. Một đi�
 
 ::: definition def:pst-excedance (Điểm vượt)
 Một **điểm vượt** của $w \in S_n$ là một vị trí $i$ với $w_i > i$. Ta viết $\operatorname{exc}(w)$ cho số điểm vượt của $w$. Một vị trí $i$ với $w_i < i$ là một [điểm hụt]{.idx}.
+:::
+
+::: lean def:pst-excedance
 :::
 
 Trong các chu trình của $w$, một điểm vượt là một bước $i \to w(i)$ đi lên, và một điểm hụt là một bước đi xuống. Một chu trình độ dài $\ell \ge 2$ có ít nhất một bước đi lên và một bước đi xuống, còn một điểm bất động không có bước nào. Với $n = 3$, hoán vị đồng nhất không có điểm vượt nào, $132$, $213$, $321$ và $312$ có một, và $231$ có hai: $w_1 = 2 > 1$ và $w_2 = 3 > 2$. Vậy $\operatorname{exc}$ có phân phối $1, 4, 1$ trên $S_3$, đúng là hàng $A(3, k)$ của @sec:pst-eulerian. Ngoài ra, $i$ là một điểm hụt của $w$ đúng khi $w_i$ là một điểm vượt của $w^{-1}$, vì $w^{-1}(w_i) = i > w_i$. Vậy số điểm hụt của $w$ là $\operatorname{exc}(w^{-1})$.

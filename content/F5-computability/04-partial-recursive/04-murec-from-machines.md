@@ -2,7 +2,7 @@
 title: "Machines are recursive"
 ---
 
-The converse of @thm:murec-recursive-computable needs a way to talk about a run of a register program with recursive functions. The way is the one of F2, where Gödel numbered formulas and proofs: give each configuration a number, and each run a number. Then "$s$ is the number of a halting run of $P_e$ on $x$" is a primitive recursive predicate of $e$, $x$ and $s$, and the value of the run is a primitive recursive function of $s$. A single search over $s$ finds the run.
+The converse of @thm:murec-recursive-computable needs a way to talk about a run of a register program with recursive functions. The way is the one of F2, where Gödel numbered formulas and proofs: give each configuration a number, and each run a number. Then "$s$ is the number of a halting run of $P_e$ on $x$" is a primitive recursive predicate of $e$, $x$ and $s$. The value of the run is a primitive recursive function of $s$. A single search over $s$ finds the run.
 
 ## Configurations as numbers
 
@@ -146,7 +146,7 @@ A computable $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ is $\varphi^{(k)
 The right side of @eq:murec-normal-form is the **Kleene normal form** of $\varphi^{(k)}_e$. The search is the whole difference between the primitive recursive functions and the partial recursive ones. @fig:murec-normal-form draws the shape. The search is hopeless as a way to compute: to find the run of Add on $1, 0$ it would test every number below a number with $210$ digits. The theorem is about what can be defined, not about speed.
 
 ::: figure fig:murec-normal-form {fig=f5-murec-normal-form width=1.0}
-The normal form $U(\mu s \, [\, T_k(e, x, s) \,])$ as a pipeline. The search feeds $s = 0, 1, 2, \dots$ with the fixed $e$ and $x$ into the primitive recursive test $T_k$, stops at the first $s$ that passes, and hands it to the primitive recursive $U$, which reads off the value. Everything except the loop around $T_k$ is primitive recursive.
+The normal form $U(\mu s \, [\, T_k(e, x, s) \,])$ as a pipeline. The search feeds $s = 0, 1, 2, \dots$ with the fixed $e$ and $x$ into the primitive recursive test $T_k$. It stops at the first $s$ that passes, and hands it to the primitive recursive $U$, which reads off the value. Everything except the loop around $T_k$ is primitive recursive.
 :::
 
 ::: proposition prop:murec-one-mu (One search suffices)

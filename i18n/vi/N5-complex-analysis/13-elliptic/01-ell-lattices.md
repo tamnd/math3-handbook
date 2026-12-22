@@ -1,7 +1,7 @@
 ---
 title: Dàn và chu kỳ
 source: content/N5-complex-analysis/13-elliptic/01-ell-lattices.md
-source_hash: "7eb9cbe1"
+source_hash: "c5f85623"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một hàm $f$ trên $\mathbb{C}$ có chu kỳ $\omega$ nếu $f(z + \omega) = f
 Cho $\omega_1, \omega_2 \in \mathbb{C}$ độc lập tuyến tính trên $\mathbb{R}$, tức là $\omega_1 \ne 0$ và $\omega_2 / \omega_1 \notin \mathbb{R}$. **Dàn** sinh bởi $\omega_1$ và $\omega_2$ là tập
 $$ \Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2 = \{ m \omega_1 + n \omega_2 : m, n \in \mathbb{Z} \} . $$ {#eq:ell-lattice}
 Cặp $(\omega_1, \omega_2)$ là một cơ sở của $\Lambda$.
+:::
+
+::: lean def:ell-lattice
 :::
 
 Một dàn là một nhóm con của nhóm cộng $\mathbb{C}$. Điều kiện về $\omega_2 / \omega_1$ loại bỏ các tập như $\mathbb{Z} + \mathbb{Z} \sqrt2$, mà các điểm nằm trên đường thẳng thực và đến gần $0$ tùy ý. Ta viết
@@ -40,6 +43,9 @@ Dàn là các tập chu kỳ duy nhất theo hai hướng. Cho $f$ là một hà
 Cho $\Lambda$ là một dàn. Một **hàm eliptic** đối với $\Lambda$ là một hàm phân hình $f$ trên $\mathbb{C}$ với $f(z + \omega) = f(z)$ với mọi $z \in \mathbb{C}$ và mọi $\omega \in \Lambda$.
 :::
 
+::: lean def:ell-elliptic-function
+:::
+
 Chỉ cần kiểm tra hai chu kỳ $\omega_1$ và $\omega_2$ của một cơ sở, vì mọi điểm dàn là tổng của các chu kỳ này và các số đối của chúng. Tổng, tích và thương của các hàm eliptic đối với $\Lambda$ là hàm eliptic đối với $\Lambda$, miễn là mẫu số không phải hàm không. Vậy các hàm eliptic đối với $\Lambda$ tạo thành một trường, chứa các hằng số. Đạo hàm của một hàm eliptic là hàm eliptic: lấy đạo hàm $f(z + \omega) = f(z)$. Tên gọi hàm eliptic cũng được dùng cho [hàm tuần hoàn kép]{.idx} theo cùng nghĩa.
 
 Một phép đổi tỉ lệ chuyển các hàm eliptic từ một dàn sang một dàn khác. Nếu $f$ là hàm eliptic đối với $\Lambda$ và $c \ne 0$, thì $g(z) = f(z / c)$ là hàm eliptic đối với dàn $c \Lambda$, vì $g(z + c \omega) = f(z/c + \omega) = g(z)$.
@@ -53,6 +59,9 @@ Cho $(\omega_1, \omega_2)$ là một cơ sở của $\Lambda$ và $a \in \mathbb
 $$ P_a = \{ a + s \omega_1 + t \omega_2 : 0 \le s < 1 , \ 0 \le t < 1 \} . $$ {#eq:ell-parallelogram}
 :::
 
+::: lean def:ell-fundamental-parallelogram
+:::
+
 @fig:ell-opening cho thấy $P_0$ của một dàn có cơ sở xiên. Mỗi điểm $z$ của mặt phẳng viết được thành $z = a + s \omega_1 + t \omega_2$ với $s, t$ thực, vì $\omega_1$ và $\omega_2$ tạo thành một cơ sở của $\mathbb{C}$ trên $\mathbb{R}$. Với $m = \lfloor s \rfloor$ và $n = \lfloor t \rfloor$, điểm $z - m \omega_1 - n \omega_2$ nằm trong $P_a$. Nó là điểm duy nhất của $P_a$ sai khác $z$ một điểm dàn, vì hai điểm của $P_a$ sai khác nhau $s \omega_1 + t \omega_2$ với $|s|, |t| < 1$. Vậy các ảnh tịnh tiến $P_a + \omega$, $\omega \in \Lambda$, phủ mặt phẳng mà không chồng lên nhau.
 
 Vậy một hàm eliptic được xác định bởi các giá trị của nó trên một hình bình hành cơ bản. Các giá trị của nó trên bao đóng $\bar P_a$ chính là các giá trị trên $P_a$, vì một điểm trên biên của $\bar P_a$ không thuộc $P_a$ thì sai khác một điểm của $P_a$ một chu kỳ.
@@ -63,6 +72,9 @@ Hai điểm $z, w \in \mathbb{C}$ đồng dư modulo $\Lambda$, viết là $z \e
 
 ::: definition def:ell-torus (Xuyến phức)
 **Xuyến phức** của dàn $\Lambda$ là tập $\mathbb{C} / \Lambda$ các lớp đồng dư $[z] = z + \Lambda$. Ta trang bị cho nó mêtric $d([z], [w]) = \min_{\omega \in \Lambda} |z - w - \omega|$.
+:::
+
+::: lean def:ell-torus
 :::
 
 Giá trị nhỏ nhất tồn tại, vì theo @lem:ell-lattice-bound chỉ có hữu hạn $\omega$ đến gần $z - w$. Mỗi lớp gặp $P_a$ tại đúng một điểm, nên xuyến là hình bình hành đóng $\bar P_a$ với các cạnh đối diện được đồng nhất. Cạnh dưới được dán vào cạnh trên bằng phép tịnh tiến theo $\omega_2$, và cạnh trái được dán vào cạnh phải bằng phép tịnh tiến theo $\omega_1$. @fig:ell-torus cho thấy phép dán và mặt mà nó tạo ra.

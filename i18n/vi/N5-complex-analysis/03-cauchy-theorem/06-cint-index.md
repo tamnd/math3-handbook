@@ -1,7 +1,7 @@
 ---
 title: Chỉ số của một đường cong
 source: content/N5-complex-analysis/03-cauchy-theorem/06-cint-index.md
-source_hash: "84217759"
+source_hash: "d7c6fc27"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Tích phân của $1/(z - a)$ dọc một đường cong đóng bằng $2\pi i$ 
 ::: definition def:cint-index (Chỉ số của một đường cong đóng)
 Cho $\gamma$ là một đường cong đóng trơn từng khúc, và cho $a \in \mathbb{C} \setminus \gamma^*$. **Chỉ số của đường cong đóng** $\gamma$ đối với $a$ là
 $$ n(\gamma, a) = \frac{1}{2\pi i} \oint_\gamma \frac{dz}{z - a} . $$ {#eq:cint-index}
+:::
+
+::: lean def:cint-index
 :::
 
 Theo @prop:cint-circle-powers, $n(C(a, r), a) = 1$. Đường cong $a + r e^{ikt}$ trên $[0, 2\pi]$, với một số nguyên $k$, có chỉ số $k$ đối với $a$. Đường cong ngược có chỉ số đối, và chỉ số của một đường cong đóng nối bằng tổng các chỉ số, theo @prop:cint-reparametrization.

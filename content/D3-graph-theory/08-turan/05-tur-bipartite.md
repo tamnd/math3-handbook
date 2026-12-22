@@ -37,6 +37,9 @@ The [projective plane]{.idx} over $\mathbb{F}_p$ has as its points the lines thr
 Let $p$ be a prime. The **polarity graph** $\operatorname{ER}_p$ has the $p^2 + p + 1$ points of the projective plane over $\mathbb{F}_p$ as its vertices, and two different points $x$ and $y$ are adjacent when $x \cdot y = 0$.
 :::
 
+::: lean def:tur-polarity-graph
+:::
+
 A point $x$ with $x \cdot x = 0$ would be adjacent to itself, and we leave out these loops. Such points are called [absolute points]{.idx}. @fig:tur-polarity shows $\operatorname{ER}_3$.
 
 ::: figure fig:tur-polarity {fig=d3-tur-polarity width=0.48}

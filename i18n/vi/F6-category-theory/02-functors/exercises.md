@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/02-functors/exercises.md
-source_hash: "f0a9bed9"
+source_hash: "ad3fba72"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ example {C D : Type*} [Category C] [Category D] (F : C ⥤ D) {X Y : C} (f : X �
 ```
 
 Sau đó phát biểu và chứng minh nửa còn lại, với `F.map (inv f) ≫ F.map f`. Mathlib có toàn bộ mệnh đề dưới tên `Functor.map_isIso`.
+:::
+
+::: lean exr:fnt-lean-iso
 :::
 
 ::: exercise exr:fnt-no-dual-fields {level=3}

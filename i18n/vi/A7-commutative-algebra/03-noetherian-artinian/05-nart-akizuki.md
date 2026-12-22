@@ -1,7 +1,7 @@
 ---
 title: "Artin nghĩa là Noether có số chiều 0"
 source: content/A7-commutative-algebra/03-noetherian-artinian/05-nart-akizuki.md
-source_hash: "a90d5820"
+source_hash: "27fbeb39"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Ngược lại, cho $A \neq 0$ là Noether và mọi iđêan nguyên tố đều
 
 Điều này giữ đúng lời hứa của A4, @sec:noeth-artinian: một vành Artin là vành Noether. Với nửa đầu của chứng minh, ta cũng có thể dẫn định lý Hopkins-Levitzki của A6, định lý này đúng cả cho các vành không giao hoán (A6, @thm:jrad-hopkins-levitzki). Nó cho nhiều hơn: một vành Artin có độ dài hữu hạn như một môđun trên chính nó, và mọi môđun hữu hạn sinh trên nó cũng vậy.
 
-Nửa sau không đúng cho các vành không giao hoán. Đại số Weyl thứ nhất trên $\mathbb{Q}$ là Noether và đơn, nên $(0)$ là iđêan nguyên tố duy nhất của nó và là tối đại, nhưng đại số này không Artin. Nửa sau cũng là nửa cần đến điều kiện Noether. Vành $k[x_1, x_2, \dots]/(x_1^2, x_2^2, \dots)$ có số chiều $0$ và không Artin.
+Nửa sau không đúng cho các vành không giao hoán. Đại số Weyl thứ nhất trên $\mathbb{Q}$ là Noether và đơn, nên $(0)$ là iđêan nguyên tố duy nhất của nó và là tối đại, nhưng đại số này không Artin. Nửa sau cũng không đúng nếu thiếu điều kiện Noether. Vành $k[x_1, x_2, \dots]/(x_1^2, x_2^2, \dots)$ có số chiều $0$ và không Artin.
 
 ::: example ex:nart-akizuki-tests (Kiểm tra bằng định lý)
 1. Vành $k[x, y]/(x^2, xy)$ là Noether. Các iđêan nguyên tố của nó chứa $x$, nên chúng tương ứng với các iđêan nguyên tố của $k[y]$, và $(x) \subsetneq (x, y)$ là một xích có độ dài $1$. Vậy vành này không Artin. Đây là đường thẳng có điểm nhúng của @ex:prsp-embedded (@exr:nart-embedded).

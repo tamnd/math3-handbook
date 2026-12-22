@@ -1,7 +1,7 @@
 ---
 title: Không gian con trên một trường hữu hạn
 source: content/D2-combinatorics/04-q-analogues/04-qan-subspaces.md
-source_hash: "9798a31a"
+source_hash: "84cf3ec5"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ |\mathrm{GL}_n(\mathbb{F}_p)| = \prod_{i=0}^{n-1} (p^n - p^i) = p^{\binom{n}{
 Chọn từng vectơ một. Vectơ $\mathbf{v}_1$ có thể là bất kỳ vectơ khác không nào, có $p^n - 1$ cách. Giả sử $\mathbf{v}_1, \dots, \mathbf{v}_i$ độc lập. Bao tuyến tính của chúng có số chiều $i$, nên có $p^i$ vectơ theo @eq:qan-subspace-size. Dãy vẫn độc lập sau khi thêm $\mathbf{v}_{i+1}$ đúng khi $\mathbf{v}_{i+1}$ nằm ngoài bao tuyến tính: nếu nó nằm ngoài, dùng @prop:add-vector, còn nếu nó nằm trong, nó là một tổ hợp của các vectơ kia. Vậy có $p^n - p^i$ cách chọn $\mathbf{v}_{i+1}$, bất kể các lựa chọn trước đó. Nhân các số cách chọn với $i = 0, \dots, k - 1$.
 
 Một ma trận vuông khả nghịch đúng khi các cột của nó tạo thành một cơ sở, nên các ma trận khả nghịch tương ứng với các cơ sở có thứ tự, theo từng cột. Với dạng cuối của @eq:qan-gl-order, viết $p^n - p^i = p^i (p - 1) [n - i]_p$ và nhân theo $i$: các lũy thừa $p^i$ cho $p^{0 + 1 + \dots + (n - 1)}$, và các thừa số $[n - i]_p$ cho $[n]_p!$.
+:::
+
+::: lean thm:qan-gl-order
 :::
 
 Với $n = 2$ định lý cho $(p^2 - 1)(p^2 - p)$ ma trận khả nghịch, tức là $6$ khi $p = 2$ và $48$ khi $p = 3$. Tập các ma trận khả nghịch $n \times n$ trên một trường $F$, với phép nhân ma trận, là [nhóm tuyến tính tổng quát]{.idx} $\mathrm{GL}_n(F)$ của A3.

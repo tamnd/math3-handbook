@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh của các phân hoạch
 source: content/D2-combinatorics/05-partition-identities/01-ptid-generating-functions.md
-source_hash: "0c4b3dc9"
+source_hash: "04fd8d0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cùng lập luận đó cho một tích với mỗi điều kiện trên các ph
 Cho $a$ là một biến hoặc một đơn thức theo $q$ và các biến khác. Với số nguyên $n \ge 0$, **ký hiệu q-Pochhammer** là
 $$ (a; q)_n = (1 - a)(1 - aq)(1 - aq^2) \cdots (1 - aq^{n-1}) , $$ {#eq:ptid-q-pochhammer}
 với $(a; q)_0 = 1$. Tích vô hạn $(a; q)_\infty = \prod_{i \ge 0} (1 - a q^i)$ được định nghĩa khi mỗi lũy thừa của $q$ chỉ đến từ hữu hạn thừa số. Ta viết $(q)_n = (q; q)_n = (1 - q)(1 - q^2) \cdots (1 - q^n)$.
+:::
+
+::: lean def:ptid-q-pochhammer
 :::
 
 Ký hiệu $(q)_k$ là ký hiệu của Chương 4, nơi nó là mẫu số của @eq:qan-box-limit. $q$-giai thừa của @def:qan-q-factorial là $[n]_q! = (q)_n / (1 - q)^n$. Tích vô hạn $(a; q)_\infty$ được định nghĩa khi $a = \pm q^j$ với $j \ge 1$, và khi $a = x q^j$ với $j \ge 1$ và một biến thứ hai $x$. Nó không được định nghĩa với $a = 1$ hay $a = q^{-1}$, vì khi đó có một thừa số bằng 0 hoặc có lũy thừa âm.
@@ -46,6 +49,9 @@ Các phân hoạch có đúng $k$ phần có chuỗi $q^k / (q)_k$.
 Phép liên hợp là một song ánh trên các phân hoạch của $n$ biến số phần thành phần lớn nhất (@thm:conjugate-partition). Vậy hai số đếm bằng nhau, và chuỗi là chuỗi của @eq:gf-partitions-at-most với các phần nhiều nhất bằng $k$. Một phân hoạch có đúng $k$ phần có cột đầu tiên gồm $k$ ô. Bỏ cột đó đi, còn lại một phân hoạch của $n - k$ có nhiều nhất $k$ phần. Đây là một song ánh, và nó cho thừa số $q^k$.
 :::
 
+::: lean prop:ptid-at-most-k-parts
+:::
+
 Chương 4 tìm ra cùng chuỗi này như giới hạn của một hệ số nhị thức Gauss (@cor:qan-box-limit), và như một hệ số trong các tích của Euler (@thm:qan-euler-infinite). Các phân hoạch thành đúng $k$ phần phân biệt có chuỗi $q^{k(k+1)/2} / (q)_k$ (@eq:qan-distinct-by-parts): bỏ bậc thang $k, k - 1, \dots, 1$ khỏi các phần. Ta dùng cùng bước này với các bậc thang khác trong @sec:ptid-triple-product và @sec:ptid-rogers-ramanujan.
 
 ## Hình vuông Durfee
@@ -54,6 +60,9 @@ Biểu đồ Ferrers của một phân hoạch bắt đầu bằng một hình v
 
 ::: definition def:ptid-durfee-square (Hình vuông Durfee)
 Cho $\lambda = (\lambda_1, \dots, \lambda_\ell)$ là một phân hoạch. **Hình vuông Durfee** của nó là hình vuông $d \times d$ ô lớn nhất ở góc trên bên trái của biểu đồ Ferrers của nó. Cạnh $d$ của nó là $i$ lớn nhất với $\lambda_i \ge i$, và $d = 0$ với phân hoạch rỗng.
+:::
+
+::: lean def:ptid-durfee-square
 :::
 
 Hình vuông cạnh $i$ nằm vừa trong biểu đồ đúng khi $i$ hàng đầu tiên có ít nhất $i$ ô, tức là khi $\lambda_i \ge i$. Nếu $\lambda_i \ge i$, thì $\lambda_{i-1} \ge \lambda_i \ge i > i - 1$, nên các giá trị của $i$ với $\lambda_i \ge i$ tạo thành một khoảng $1, \dots, d$. Hình vuông Durfee của $\lambda'$ là ảnh đối xứng của hình vuông Durfee của $\lambda$, nên cả hai có cùng cạnh.

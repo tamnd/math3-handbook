@@ -1,7 +1,7 @@
 ---
 title: "Các đồ thị hai phía bị cấm"
 source: content/D3-graph-theory/08-turan/05-tur-bipartite.md
-source_hash: "74853368"
+source_hash: "d551e8a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Một cận dưới tốt cần một đồ thị trong đó hai đỉnh không 
 
 ::: definition def:tur-polarity-graph (Đồ thị cực)
 Cho $p$ là một số nguyên tố. **Đồ thị cực** $\operatorname{ER}_p$ có các đỉnh là $p^2 + p + 1$ điểm của mặt phẳng xạ ảnh trên $\mathbb{F}_p$, và hai điểm khác nhau $x$ và $y$ kề nhau khi $x \cdot y = 0$.
+:::
+
+::: lean def:tur-polarity-graph
 :::
 
 Một điểm $x$ với $x \cdot x = 0$ sẽ kề với chính nó, và ta bỏ đi các khuyên này. Những điểm như vậy được gọi là các [điểm tuyệt đối]{.idx}. @fig:tur-polarity cho $\operatorname{ER}_3$.

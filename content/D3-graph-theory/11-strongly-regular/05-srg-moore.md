@@ -24,6 +24,9 @@ The Petersen graph seen from the vertex $v$. Its 3 neighbours and their 6 other 
 A graph with diameter 2 and girth 5 is a **Moore graph**.
 :::
 
+::: lean def:srg-moore-graph
+:::
+
 ::: theorem thm:srg-moore-srg (Moore graphs are strongly regular)
 A Moore graph is $k$-regular for some $k \ge 2$. It has $k^2 + 1$ vertices and is strongly regular with the parameters $(k^2 + 1, k, 0, 1)$.
 :::

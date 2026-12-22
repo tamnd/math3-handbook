@@ -1,7 +1,7 @@
 ---
 title: Phạm trù mới từ phạm trù cũ
 source: content/F6-category-theory/01-categories/06-cat-constructions.md
-source_hash: "4440b0d2"
+source_hash: "17f9d9a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Nhóm có nhóm con, tích và thương, và mỗi cách dựng tạo ra nhóm m
 
 ::: definition def:cat-opposite (Phạm trù đối)
 Cho $\mathcal{C}$ là một phạm trù. **Phạm trù đối** $\mathcal{C}^{\mathrm{op}}$ có cùng các vật như $\mathcal{C}$ và có các tập hom $\mathcal{C}^{\mathrm{op}}(X, Y) = \mathcal{C}(Y, X)$. Ký hiệu $f^{\mathrm{op}} \colon Y \to X$ là cấu xạ của $\mathcal{C}^{\mathrm{op}}$ cho bởi $f \colon X \to Y$. Hợp thành là $f^{\mathrm{op}} \circ g^{\mathrm{op}} = (g \circ f)^{\mathrm{op}}$, và cấu xạ đồng nhất của $X$ là $1_X^{\mathrm{op}}$.
+:::
+
+::: lean def:cat-opposite
 :::
 
 Các tiên đề của $\mathcal{C}^{\mathrm{op}}$ là các tiên đề của $\mathcal{C}$ đọc theo chiều ngược lại. Chẳng hạn, tính kết hợp trong $\mathcal{C}^{\mathrm{op}}$ là
@@ -61,6 +64,9 @@ Nguyên lý chỉ áp dụng cho các phát biểu đúng trong mọi phạm tr�
 Cho $\mathcal{C}$ và $\mathcal{D}$ là các phạm trù. **Phạm trù tích** $\mathcal{C} \times \mathcal{D}$ có các vật là các cặp $(X, Y)$ với $X$ thuộc $\mathcal{C}$ và $Y$ thuộc $\mathcal{D}$, và có các cấu xạ $(X, Y) \to (X', Y')$ là các cặp $(f, g)$ với $f \colon X \to X'$ trong $\mathcal{C}$ và $g \colon Y \to Y'$ trong $\mathcal{D}$. Phép hợp thành và các cấu xạ đồng nhất được lấy theo từng tọa độ: $(f', g') \circ (f, g) = (f' \circ f, g' \circ g)$ và $1_{(X, Y)} = (1_X, 1_Y)$.
 :::
 
+::: lean def:cat-product-category
+:::
+
 ::: example ex:cat-product-category (Các phạm trù tích)
 1. Với các tiền thứ tự $P$ và $Q$, tích $P \times Q$ là phạm trù của tiền thứ tự với $(p, q) \le (p', q')$ khi $p \le p'$ và $q \le q'$.
 2. Phạm trù $\mathsf{2} \times \mathsf{2}$ có bốn vật, $(0, 0)$, $(0, 1)$, $(1, 0)$ và $(1, 1)$, và $9$ cấu xạ. Nó là một hình vuông giao hoán: hai đường đi từ $(0, 0)$ đến $(1, 1)$ cho cùng một cấu xạ. Vậy một hình vuông giao hoán trong một phạm trù $\mathcal{C}$ là một hình ảnh của $\mathsf{2} \times \mathsf{2}$ trong $\mathcal{C}$.
@@ -74,6 +80,9 @@ Một họ các tập đánh chỉ số bởi $X$ là một tập $A$ cùng vớ
 
 ::: definition def:cat-slice (Phạm trù lát cắt)
 Cho $X$ là một vật của một phạm trù $\mathcal{C}$. **Phạm trù lát cắt** $\mathcal{C}/X$ có các vật là các cấu xạ $p \colon A \to X$ của $\mathcal{C}$. Một cấu xạ từ $p \colon A \to X$ đến $q \colon B \to X$ là một cấu xạ $f \colon A \to B$ của $\mathcal{C}$ với $q \circ f = p$. Phép hợp thành và các cấu xạ đồng nhất là của $\mathcal{C}$.
+:::
+
+::: lean def:cat-slice
 :::
 
 Điều kiện $q \circ f = p$ nói rằng một tam giác giao hoán (@fig:cat-slice, hình (a)). Nếu $f$ và $f'$ là các cấu xạ của $\mathcal{C}/X$ từ $p$ đến $q$ và từ $q$ đến $r$, thì $r \circ (f' \circ f) = (r \circ f') \circ f = q \circ f = p$, nên hợp thành lại là một cấu xạ của $\mathcal{C}/X$.
@@ -95,6 +104,9 @@ Phạm trù lát cắt có vật $1_X \colon X \to X$, và mỗi vật $p \colon
 
 ::: definition def:cat-subcategory (Phạm trù con và phạm trù con đầy)
 Một **phạm trù con** $\mathcal{D}$ của một phạm trù $\mathcal{C}$ gồm một lớp các vật của $\mathcal{C}$ và, với mỗi hai vật trong đó, một tập con $\mathcal{D}(X, Y) \subseteq \mathcal{C}(X, Y)$. Chúng phải thỏa mãn một điều kiện: $\mathcal{D}$ chứa các cấu xạ đồng nhất của các vật của nó và các hợp thành của các cấu xạ hợp thành được của nó. Nó là một **phạm trù con đầy** khi $\mathcal{D}(X, Y) = \mathcal{C}(X, Y)$ với mọi vật $X$ và $Y$ của $\mathcal{D}$.
+:::
+
+::: lean def:cat-subcategory
 :::
 
 Một phạm trù con là một phạm trù với phép hợp thành của $\mathcal{C}$. Một phạm trù con đầy được xác định chỉ bởi các vật của nó.

@@ -16,6 +16,9 @@ for each closed piecewise smooth curve $\gamma$ in $U$.
 Let $T \subseteq U$ be a triangle with $c$ as one vertex. By @thm:cint-goursat, in either of its two forms, $\oint_{\partial T} f = 0$. So @cor:cint-primitive-star gives the primitive $F(z) = \int_{[c, z]} f(w) \, dw$. Then @eq:cint-cauchy follows from @thm:cint-primitive-integral.
 :::
 
+::: lean thm:cint-cauchy-disc
+:::
+
 This is **Cauchy's theorem** in its first form. @fig:cint-star shows a star-shaped set and the segments from its centre that define the primitive. A disc is star-shaped about its centre, and a convex set about each of its points.
 
 ::: figure fig:cint-star {fig=n5-cint-star width=0.45}

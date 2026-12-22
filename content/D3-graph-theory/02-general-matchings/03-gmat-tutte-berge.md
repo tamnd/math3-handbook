@@ -23,6 +23,9 @@ The **Tutte-Berge formula** @eq:gmat-tutte-berge contains Tutte's theorem: $G$ h
 A **barrier** of a graph $G$ is a set $S$ of vertices with $\operatorname{odd}(G - S) - \lvert S \rvert = \operatorname{def}(G)$.
 :::
 
+::: lean def:gmat-barrier
+:::
+
 A graph can have many barriers. If $G$ has a perfect matching, the empty set is a barrier. For an odd cycle the empty set is a barrier too, since it leaves one odd component and $\nu = (n - 1)/2$. @fig:gmat-barrier shows a barrier with three vertices.
 
 ::: figure fig:gmat-barrier {fig=d3-gmat-barrier width=0.75}

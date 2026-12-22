@@ -10,11 +10,17 @@ A function such as $\sin z / z$, $1/z^2$ or $e^{1/z}$ is holomorphic near $0$ bu
 Let $f$ be holomorphic on a punctured disc $D'(a, r) = \{ 0 < |z - a| < r \}$ with $r > 0$. Then $a$ is an **isolated singularity** of $f$. The function may be defined at $a$ or not, and its value there does not matter.
 :::
 
+::: lean def:laur-isolated
+:::
+
 By @thm:laur-laurent with the annulus $A(a; 0, r)$, the function has a Laurent series
 $$ f(z) = \sum_{n = -\infty}^{\infty} c_n (z - a)^n \quad (0 < |z - a| < r) . $$ {#eq:laur-punctured}
 
 ::: definition def:laur-principal-part (Principal part)
 The **principal part** of $f$ at the isolated singularity $a$ is the negative part $\sum_{n \ge 1} c_{-n} (z - a)^{-n}$ of the series @eq:laur-punctured.
+:::
+
+::: lean def:laur-principal-part
 :::
 
 The negative part of @eq:laur-punctured converges for $|z - a| > 0$, by the discussion after @def:laur-laurent-series with $r = 0$. So the principal part $P(z)$ is holomorphic on $\mathbb{C} \setminus \{a\}$, and $f - P$ is the sum of a power series on $D'(a, r)$. With the value $c_0$ at $a$, the function $f - P$ is holomorphic on the whole disc $D(a, r)$. The principal part carries all the bad behaviour of $f$ at $a$, and the three types below differ only in it.
@@ -23,12 +29,21 @@ The negative part of @eq:laur-punctured converges for $|z - a| > 0$, by the disc
 The isolated singularity $a$ of $f$ is a **removable singularity** when there is a function $g$, holomorphic on $D(a, r)$, with $g = f$ on $D'(a, r)$.
 :::
 
+::: lean def:laur-removable
+:::
+
 ::: definition def:laur-pole (Pole)
 The isolated singularity $a$ of $f$ is a **pole** when the principal part of $f$ at $a$ has at least one and only finitely many nonzero terms.
 :::
 
+::: lean def:laur-pole
+:::
+
 ::: definition def:laur-essential (Essential singularity)
 The isolated singularity $a$ of $f$ is an **essential singularity** when the principal part of $f$ at $a$ has infinitely many nonzero terms.
+:::
+
+::: lean def:laur-essential
 :::
 
 A singularity is removable exactly when its principal part is $0$. If the principal part is $0$, then $g = f - P$ with $g(a) = c_0$ is the extension. If an extension $g$ exists, its Taylor series about $a$ converges to $f$ on $D'(a, r)$, so by @prop:laur-uniqueness it is the Laurent series, and it has no negative powers. So each isolated singularity has exactly one of the three types.
@@ -57,6 +72,9 @@ Let $a$ be an isolated singularity of $f$. Suppose that $|f(z)| \le M$ for $0 < 
 We prove the general form. Let $M(\rho)$ be the largest value of $|f|$ on $C(a, \rho)$ for small $\rho > 0$. The hypothesis says that $\rho \, M(\rho) \to 0$ as $\rho \to 0$. For $n \ge 1$, @prop:laur-coefficients gives
 $$ |c_{-n}| \le M(\rho) \, \rho^{n} = \rho M(\rho) \cdot \rho^{n - 1} \le \rho M(\rho) \quad (\rho \le 1) . $$
 The right side tends to $0$, and $c_{-n}$ does not depend on $\rho$. So $c_{-n} = 0$ for each $n \ge 1$, and the principal part is $0$. A bounded function satisfies $|(z - a) f(z)| \le M |z - a| \to 0$.
+:::
+
+::: lean thm:laur-riemann-removable
 :::
 
 The theorem has a useful form. Let $f$ be holomorphic on $D'(a, r)$ and continuous at $a$, or only bounded near $a$. Then $f$ extends to a holomorphic function on $D(a, r)$, and the extension is analytic at $a$. No condition on derivatives at $a$ is needed.

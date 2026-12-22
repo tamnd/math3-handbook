@@ -16,6 +16,9 @@ $$ [n]_q = 1 + q + q^2 + \dots + q^{n-1} , $$ {#eq:qan-q-integer}
 with $[0]_q = 0$.
 :::
 
+::: lean def:qan-q-integer
+:::
+
 So $[1]_q = 1$, $[2]_q = 1 + q$ and $[3]_q = 1 + q + q^2$. At $q = 1$ each of the $n$ terms is 1, so $[n]_1 = n$. For $q \ne 1$ the sum of the geometric progression gives
 $$ [n]_q = \frac{1 - q^n}{1 - q} = \frac{q^n - 1}{q - 1} . $$ {#eq:qan-q-integer-quotient}
 The quotient has the form $0/0$ at $q = 1$, and the sum @eq:qan-q-integer has no problem there. That is why we define $[n]_q$ by the sum and use the quotient for $q \ne 1$.
@@ -32,6 +35,9 @@ At $q = 2$ the quotient @eq:qan-q-integer-quotient is $2^n - 1$, and at a prime 
 For an integer $n \ge 0$, the **q-factorial** is the product
 $$ [n]_q! = [1]_q \, [2]_q \cdots [n]_q , $$ {#eq:qan-q-factorial}
 with $[0]_q! = 1$.
+:::
+
+::: lean def:qan-q-factorial
 :::
 
 The first values are

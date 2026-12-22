@@ -67,6 +67,9 @@ The function $f(z) = 1/(1 - z - z^2)$ has the Taylor coefficients $a_n = F_{n + 
 Prove Liouville's theorem in Lean with Mathlib: an entire function $f \colon \mathbb{C} \to \mathbb{C}$ with $\|f(z)\| \le M$ for all $z$ is constant. Then state the fundamental theorem of algebra for a complex polynomial of positive degree and prove it with the Mathlib lemma `Complex.exists_root`.
 :::
 
+::: lean exr:cif-lean
+:::
+
 ::: exercise exr:cif-mean-square {level=3}
 Let $f(z) = \sum_n a_n z^n$ be holomorphic on $D(0, R)$, and let $0 < r < R$.
 

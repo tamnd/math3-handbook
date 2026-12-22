@@ -1,7 +1,7 @@
 ---
 title: "Hàm Ackermann-Péter"
 source: content/F5-computability/03-primitive-recursion/06-prec-ackermann.md
-source_hash: "a52cb1ab"
+source_hash: "b85a6da8"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Ngăn xếp của @alg:prec-ackermann trên đầu vào $2, 1$, một cột cho 
 2. $A$ toàn phần theo định nghĩa của nó. Một chương trình thanh ghi có thể giữ ngăn xếp $a_1, \dots, a_k$, với $a_k$ ở đỉnh, trong một thanh ghi dưới dạng số $\operatorname{code}(a_k, \dots, a_1)$ của @prop:prec-coding, với đỉnh đứng đầu. Khi đó việc lấy ra là $\operatorname{hd}$ và $\operatorname{tl}$, việc đẩy $a$ vào là $z \mapsto \operatorname{cons}(a, z)$, và phép thử cho hai số là $\operatorname{lh}(z) \ge 2$. Các hàm này tính được theo @prop:prec-coding và @thm:prec-computable. Vậy @alg:prec-ackermann là một chương trình macro với một vòng lặp, và @prop:rgm-macro biến nó thành một chương trình thanh ghi. Theo phần 1, nó tính $A$.
 :::
 
-Số lượt của vòng lặp của chương trình này không được biết trước, và nó tăng theo $A$: một bước tăng số lớn nhất trên ngăn xếp nhiều nhất $1$, nên lần chạy cần ít nhất $A(m, n) - \max(m, n)$ bước (@exr:prec-compute). Cho $N(m, n)$ là số bước. Theo chứng minh của phần 1,
+Số lượt của vòng lặp của chương trình này không được biết trước, và nó tăng theo $A$. Một bước tăng số lớn nhất trên ngăn xếp nhiều nhất $1$, nên lần chạy cần ít nhất $A(m, n) - \max(m, n)$ bước (@exr:prec-compute). Cho $N(m, n)$ là số bước. Theo chứng minh của phần 1,
 $$ N(0, n) = 1, \qquad N(m + 1, 0) = 1 + N(m, 1), \qquad N(m + 1, n + 1) = 1 + N(m + 1, n) + N(m, A(m + 1, n)). $$
 Vậy $N(1, n) = 2n + 2$, và các hàng $m = 2$ và $m = 3$ bắt đầu bằng
 

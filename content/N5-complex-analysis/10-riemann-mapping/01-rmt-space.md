@@ -10,6 +10,9 @@ Montel's theorem is a statement about compact sets of holomorphic functions, so 
 An *exhaustion* of the open set $U$ is a sequence of compact sets $K_1, K_2, \dots$ with union $U$ such that each $K_n$ lies in the interior of $K_{n+1}$.
 :::
 
+::: lean def:rmt-exhaustion
+:::
+
 Every open set $U \ne \mathbb{C}$ has an exhaustion. Put
 $$ K_n = \{ z \in \mathbb{C} : |z| \le n , \ \operatorname{dist}(z, \mathbb{C} \setminus U) \ge 1/n \} . $$ {#eq:rmt-exhaustion}
 The distance to the closed set $\mathbb{C} \setminus U$ is a continuous function of $z$, so $K_n$ is closed. It is bounded, so it is compact (@thm:cpt-heine-borel), and it lies in $U$. The set $\{ |z| < n + 1 , \ \operatorname{dist}(z, \mathbb{C} \setminus U) > 1/(n + 1) \}$ is open, contains $K_n$ and lies in $K_{n+1}$. Each $z \in U$ has a positive distance to $\mathbb{C} \setminus U$, so $z \in K_n$ for large $n$. For $U = \mathbb{C}$ take $K_n = \bar D(0, n)$. @fig:rmt-exhaustion shows the sets for the slit plane.

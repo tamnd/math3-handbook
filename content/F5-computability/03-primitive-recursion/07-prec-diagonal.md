@@ -17,7 +17,7 @@ Different terms get different codes, since a code determines its entries. Not ev
 $$ [\operatorname{zero}] = 1, \quad [\operatorname{succ}] = 2, \quad [\operatorname{proj}^1_1] = 76, \quad [\operatorname{zero} \circ \operatorname{zero}] = 88, $$
 followed by $150$, $297$ and $462$ for $\operatorname{succ} \circ \operatorname{zero}$, $\operatorname{zero} \circ \operatorname{succ}$ and $\operatorname{succ} \circ \operatorname{succ}$. The eighth is $\operatorname{proj}^1_1 \circ \operatorname{zero}$, with the code $4\,769\,413$. The codes grow fast with the depth of a term: the term $\operatorname{add}$ of @prop:prec-arithmetic has a code of $196$ digits.
 
-Let $f_0, f_1, f_2, \dots$ be the terms of arity $1$ in the order of their codes, and write $f_e$ also for the function of the term. Every unary primitive recursive function is $f_e$ for some $e$, in fact for infinitely many $e$, since it has a term $t$ of arity $1$ by @def:prec-primitive-recursive, and $\operatorname{proj}^1_1 \circ t$, $\operatorname{proj}^1_1 \circ (\operatorname{proj}^1_1 \circ t)$, $\dots$ are other terms for the same function.
+Let $f_0, f_1, f_2, \dots$ be the terms of arity $1$ in the order of their codes, and write $f_e$ also for the function of the term. Every unary primitive recursive function is $f_e$ for some $e$, in fact for infinitely many $e$. It has a term $t$ of arity $1$ by @def:prec-primitive-recursive, and $\operatorname{proj}^1_1 \circ t$, $\operatorname{proj}^1_1 \circ (\operatorname{proj}^1_1 \circ t)$, $\dots$ are other terms for the same function.
 
 ::: theorem thm:prec-diagonal (Diagonal function)
 The function $d(e) = f_e(e) + 1$ is total and computable, and it is not primitive recursive.

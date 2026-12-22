@@ -32,13 +32,13 @@ def post(c):
     c.view(-0.4, 12.2, -0.5, 2.3)
     for n in PI:
         y = n * DY
-        boxes = [(0.0, 1.6, rf"\Pi_{n}" if n else r"\text{decidable}"),
+        boxes = [(-0.25, 1.9, rf"\Pi_{n}" if n else r"\text{decidable}"),
                  (3.4, 6.2, rf"\text{{c.e. in }} {jump(n)}"), (8.0, 9.2, rf"\Sigma_{n + 1}")]
         for x0, x1, t in boxes:
             c.rounded_rect(x0, y - 0.24, x1, y + 0.24, 0.1, color="ink", width=0.5,
                            fill=tint("accent", 0.88) if x0 > 7 else "white")
             c.label(((x0 + x1) / 2, y), t, pos="center", size="scriptsize")
-        c.arrow((1.7, y), (3.3, y), width=0.5, label=r"\exists", pos="above", at=0.5)
+        c.arrow((2.0, y), (3.3, y), width=0.5, label=r"\exists", pos="above", at=0.5)
         c.arrow((6.3, y + 0.08), (7.9, y + 0.08), width=0.5, both=True)
         c.label((7.1, y + 0.08), r"\text{use}", pos="above", size="scriptsize", color="muted")
         c.label((9.4, y), rf"{jump(n + 1)} \text{{ complete}}", pos="right", size="scriptsize", color="accent")

@@ -14,6 +14,9 @@ An elliptic function without poles is constant.
 Let $f$ be elliptic without poles. Then $f$ is entire, and in particular continuous on the compact set $\bar P_0$, so $|f| \le C$ there. Every value of $f$ is a value on $P_0$, so $|f| \le C$ on $\mathbb{C}$. By Liouville's theorem (@thm:cif-liouville) $f$ is constant.
 :::
 
+::: lean thm:ell-liouville-constant
+:::
+
 ::: corollary cor:ell-same-poles (Equal principal parts)
 If two elliptic functions for $\Lambda$ have the same poles with the same principal parts, they differ by a constant.
 :::

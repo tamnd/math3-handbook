@@ -1,7 +1,7 @@
 ---
 title: Định lý Morera và giới hạn
 source: content/N5-complex-analysis/04-integral-formula/04-cif-morera.md
-source_hash: "755dc9f6"
+source_hash: "32e5785a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $U$ mở và $f \colon U \to \mathbb{C}$ liên tục. Giả sử $\oint_{\pa
 
 ::: proof
 Tính chỉnh hình là một tính chất tại từng điểm, nên chỉ cần chứng minh nó trên mỗi đĩa $D \subseteq U$. Một đĩa có hình sao đối với tâm của nó, nên theo @cor:cint-primitive-star hàm $f$ có một nguyên hàm $F$ trên $D$, với $F' = f$. Khi đó $F$ chỉnh hình trên $D$, và theo @cor:cif-smooth đạo hàm $f$ của nó cũng chỉnh hình.
+:::
+
+::: lean thm:cif-morera
 :::
 
 Đây là **định lý Morera**. Cùng với định lý Goursat, nó nói rằng một hàm liên tục là chỉnh hình khi và chỉ khi các tích phân của nó trên các tam giác nhỏ bằng không. Khác với tính khả vi phức, điều kiện này nói về tích phân, và tích phân ứng xử tốt khi qua giới hạn.
@@ -36,6 +39,9 @@ Sai số $x^n/(1 - x)$ của tổng riêng $1 + x + \dots + x^{n-1}$ của chu�
 Cho $U \subseteq \mathbb{C}$ mở, và cho $f_n$ và $f$ là các hàm trên $U$. Dãy $(f_n)$ **hội tụ đều địa phương** tới $f$ trên $U$ nếu nó hội tụ đều tới $f$ trên mỗi tập compact $K \subseteq U$ (@def:nsp-uniform-convergence). Một chuỗi hội tụ đều địa phương khi dãy tổng riêng của nó hội tụ đều địa phương.
 :::
 
+::: lean def:cif-locally-uniform
+:::
+
 Chỉ cần kiểm tra hội tụ đều trên một đĩa đóng quanh mỗi điểm. Một tập compact $K \subseteq U$ được phủ bởi các đĩa mở quanh các điểm của nó, có bao đóng nằm trong $U$ và trên đó dãy hội tụ đều. Hữu hạn đĩa trong số đó phủ $K$, và hội tụ đều trên hữu hạn tập là hội tụ đều trên hợp của chúng.
 
 ::: theorem thm:cif-weierstrass (Định lý Weierstrass về giới hạn)
@@ -52,6 +58,9 @@ $$ |f_n'(z) - f'(z)| \le \frac{\varepsilon_n}{\rho} \to 0 . $$
 Vậy $f_n' \to f'$ đều trên $\bar D(a, \rho)$, và do đó đều địa phương trên $U$. Áp dụng điều này cho $f_n'$ thay cho $f_n$ và dùng quy nạp theo $k$.
 :::
 
+::: lean thm:cif-weierstrass
+:::
+
 Định lý không có tương tự trên đường thẳng thực. Theo định lý Weierstrass trong N3 (@thm:sw-weierstrass), hàm $|x|$ trên $[-1, 1]$ là giới hạn đều của các đa thức, và nó không có đạo hàm tại $0$. Giới hạn đều của các hàm thực khả vi có thể không khả vi tại đâu cả. Với hàm chỉnh hình, giới hạn giữ nguyên mọi cấu trúc.
 
 ::: corollary cor:cif-series (Chuỗi các hàm chỉnh hình)
@@ -60,6 +69,9 @@ Cho $f_n$ chỉnh hình trên $U$, và giả sử mỗi điểm của $U$ có m�
 
 ::: proof
 Theo tiêu chuẩn M, chuỗi hội tụ đều trên mỗi đĩa như vậy, nên hội tụ đều địa phương. Áp dụng @thm:cif-weierstrass cho các tổng riêng.
+:::
+
+::: lean cor:cif-series
 :::
 
 ::: example ex:cif-zeta (Hàm zeta)

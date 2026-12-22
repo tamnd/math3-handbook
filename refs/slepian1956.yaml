@@ -1,0 +1,12 @@
+key: slepian1956
+type: article
+authors: [David Slepian]
+title: A class of binary signaling alphabets
+journal: Bell System Technical Journal
+volume: 35
+number: 1
+year: 1956
+pages: 203-234
+doi: 10.1002/j.1538-7305.1956.tb02379.x
+open: false
+note: Studies the binary codes that are subgroups, with the standard array, coset leaders and decoding by parity checks.

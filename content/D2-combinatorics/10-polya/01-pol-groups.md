@@ -12,6 +12,9 @@ As in D1, a [[permutation]] of a finite set $X$ is a bijection $X \to X$. We wri
 A **permutation group** on a finite set $X$ is a nonempty set $G$ of permutations of $X$ such that $g h \in G$ and $g^{-1} \in G$ for all $g, h \in G$.
 :::
 
+::: lean def:pol-permutation-group
+:::
+
 If $g \in G$, then $e = g g^{-1} \in G$. So each permutation group holds the identity. The number $\lvert G \rvert$ of its elements is its order. Four examples run through the chapter.
 
 1. The [cyclic group]{.idx} $C_n$ on the places $\{0, 1, \dots, n - 1\}$ holds the $n$ turns $\rho^r : i \mapsto i + r \pmod{n}$, for $0 \le r < n$. Since $\rho^r \rho^s = \rho^{r+s}$ and $(\rho^r)^{-1} = \rho^{n-r}$, it is a permutation group of order $n$.
@@ -50,6 +53,9 @@ $$ \lvert G \cdot y \rvert \cdot \lvert G_y \rvert = \lvert G \rvert . $$
 If $g \cdot y = y$ and $h \cdot y = y$, then $(g h) \cdot y = g \cdot y = y$, and $g^{-1} \cdot y = g^{-1} \cdot (g \cdot y) = y$. So $G_y$ is closed under products and inverses, and it holds $e$.
 
 Sort the elements of $G$ by the point $g \cdot y$ of the orbit. Fix $z = g_0 \cdot y$ in the orbit. If $g \cdot y = z$, then $(g_0^{-1} g) \cdot y = g_0^{-1} \cdot z = y$, so $g_0^{-1} g \in G_y$ and $g = g_0 h$ with $h \in G_y$. Conversely, $(g_0 h) \cdot y = g_0 \cdot y = z$ for each $h \in G_y$. The map $h \mapsto g_0 h$ is injective, so exactly $\lvert G_y \rvert$ elements of $G$ send $y$ to $z$. Each of the $\lvert G \cdot y \rvert$ points of the orbit gets this many, and every element of $G$ sends $y$ to one of them.
+:::
+
+::: lean thm:pol-orbit-stabilizer
 :::
 
 The theorem finds the order of the group of rotations of a cube. A rotation can take the top face to each of the 6 faces, so the orbit of the top face has 6 elements. A rotation that keeps the top face in place keeps the bottom face too, so it turns the cube about the vertical axis by $0$, $90$, $180$ or $270$ degrees. The stabilizer of the top face has 4 elements, and the group has $6 \cdot 4 = 24$.

@@ -10,6 +10,9 @@ Many disjoint routes between two towns force a large set of towns that separates
 Paths from a vertex $x$ to a vertex $y$ are **internally disjoint paths** when no two of them share a vertex other than $x$ and $y$. For sets $A, B \subseteq V(G)$, an [$A$-$B$ path]{.idx} is a path whose first vertex is its only vertex in $A$ and whose last vertex is its only vertex in $B$. A set $X$ of vertices [separates $A$ from $B$]{.idx} when every $A$-$B$ path has a vertex in $X$.
 :::
 
+::: lean def:kcon-disjoint-paths
+:::
+
 A single vertex of $A \cap B$ is an $A$-$B$ path of length 0. A walk from $A$ to $B$ contains an $A$-$B$ path: cut it to a path, then keep the part from its last vertex in $A$ to the next vertex in $B$.
 
 If $G$ has $k$ disjoint $A$-$B$ paths, a set that separates $A$ from $B$ has a different vertex on each, so it has at least $k$ vertices. @fig:kcon-menger shows a case where both numbers are 3.

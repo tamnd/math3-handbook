@@ -1,7 +1,7 @@
 ---
 title: Ma trận Tutte
 source: content/D3-graph-theory/10-graphs-and-matrices/04-gmx-tutte-matrix.md
-source_hash: "58b09487"
+source_hash: "7fdf420d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chương 2 đã tìm các cặp ghép cực đại bằng thuật toán bông ho
 
 ::: definition def:gmx-tutte-matrix (Ma trận Tutte)
 Cho $G$ là một đồ thị với các đỉnh $1, \dots, n$, và lấy một biến $x_{ij}$ cho mỗi cạnh $ij$ với $i < j$. **Ma trận Tutte** $T(G)$ là ma trận $n \times n$ có phần tử $x_{ij}$ tại $(i, j)$ và $-x_{ij}$ tại $(j, i)$ với mỗi cạnh $ij$ có $i < j$, và $0$ tại mọi vị trí khác.
+:::
+
+::: lean def:gmx-tutte-matrix
 :::
 
 Ma trận này phản đối xứng: $T^{\mathsf T} = -T$. Định thức của nó là một đa thức theo các biến $x_{ij}$, với hệ số nguyên. @exr:gmat-tutte-matrix đã yêu cầu định lý sau của Tutte [@tutte1947]. Ở đây ta chứng minh nó.
