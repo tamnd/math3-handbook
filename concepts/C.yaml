@@ -5411,7 +5411,7 @@
 - id: welch-bound
   term:
     en: Welch bound
-    vi: chặn Welch
+    vi: cận Welch
   home: C6/09-sparse-representations/04-sprs-dictionary
   prerequisites: [mutual-coherence, trace]
 - id: orthogonal-matching-pursuit
