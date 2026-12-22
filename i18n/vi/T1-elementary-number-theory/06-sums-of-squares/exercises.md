@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-elementary-number-theory/06-sums-of-squares/exercises.md
-source_hash: "62479b1f"
+source_hash: "3a6b12b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Chứng minh rằng $x^2 + y^2 + z^2 = 2xyz$ không có nghiệm nguyên nào kh
 :::
 
 ::: exercise exr:sqs-zagier {level=4 source=zagier1990}
-Chứng minh rằng ánh xạ $\iota$ của Zagier trong @prop:sqs-zagier-involution biến mỗi trường hợp trong ba trường hợp vào một trường hợp khác, và $\iota(\iota(s)) = s$ với mọi $s \in S$. Sau đó vẽ các cối xay gió của $S$ với $p = 29$ và tìm điểm bất động của phép đổi chỗ.
+Chứng minh rằng ánh xạ $\iota$ của Zagier trong @prop:sqs-zagier-involution biến trường hợp thứ nhất vào trường hợp thứ ba, trường hợp thứ ba vào trường hợp thứ nhất và trường hợp thứ hai vào chính nó, và $\iota(\iota(s)) = s$ với mọi $s \in S$. Sau đó vẽ các cối xay gió của $S$ với $p = 29$ và tìm điểm bất động của phép đổi chỗ.
 :::
 
 ::: exercise exr:sqs-liouville {level=4 source=hardy2008}

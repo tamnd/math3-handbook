@@ -166,7 +166,7 @@ example (n : ℕ) (x : Fin n → Bool) : hammingDist x x = 0 :=
 
 ::: hint exr:ms-sequence-ultrametric
 1. Let $m$ and $m'$ be the first places where $x, y$ and $y, z$ differ. Before the place $\min(m, m')$ all three sequences agree, so $d(x, z) \le 2^{-\min(m, m')} = \max(d(x, y), d(y, z))$.
-2. $d(x, y) \le 2^{-m}$ means that the first $m$ terms agree. The term $m + 1$ splits the ball into two balls of radius $2^{-m-1}$.
+2. $d(x, y) \le 2^{-m}$ means that $x$ and $y$ do not differ before the place $m$, so the first $m - 1$ terms agree. The term $m$ splits the ball into two balls of radius $2^{-m-1}$.
 3. If $m$ is the first place of difference, $f(x) - f(y) = \pm 2 \cdot 3^{-m} + \sum_{k > m} 2(x_k - y_k) 3^{-k}$, and the sum is at most $3^{-m}$ in absolute value.
 4. Two different 0-1 sequences differ by 1 at some place and by at most 1 at each place.
 :::
