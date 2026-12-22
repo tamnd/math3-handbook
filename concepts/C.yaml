@@ -4324,3 +4324,75 @@
     vi: lực Coriolis
   home: C8/02-lagrangian-mechanics/06-lagm-rotating
   prerequisites: [lagrange-equations, cross-product]
+- id: integrals-in-involution
+  term:
+    en: integrals in involution
+    vi: các tích phân đầu giao hoán Poisson
+  forms:
+    en: [integral in involution]
+    vi: [tích phân đầu giao hoán Poisson]
+  home: C8/10-liouville-arnold/01-larn-opening
+  prerequisites: [first-integral, poisson-bracket]
+- id: liouville-integrable-system
+  term:
+    en: Liouville integrable system
+    vi: hệ khả tích Liouville
+  forms:
+    en: [Liouville integrable systems, integrable Hamiltonian system, integrable Hamiltonian systems]
+    vi: [các hệ khả tích Liouville]
+  home: C8/10-liouville-arnold/01-larn-opening
+  prerequisites: [integrals-in-involution, hamiltonian-system]
+- id: liouville-arnold-theorem
+  term:
+    en: Liouville-Arnold theorem
+    vi: định lý Liouville-Arnold
+  forms:
+    en: [theorem of Liouville and Arnold]
+    vi: [định lý của Liouville và Arnold]
+  home: C8/10-liouville-arnold/05-larn-theorem
+  prerequisites: [liouville-integrable-system, torus, group-action]
+- id: invariant-torus
+  term:
+    en: invariant torus
+    vi: xuyến bất biến
+  forms:
+    en: [invariant tori]
+    vi: [các xuyến bất biến]
+  home: C8/10-liouville-arnold/05-larn-theorem
+  prerequisites: [liouville-arnold-theorem]
+- id: quasi-periodic-motion
+  term:
+    en: quasi-periodic motion
+    vi: chuyển động tựa tuần hoàn
+  forms:
+    en: [quasi-periodic motions]
+    vi: [các chuyển động tựa tuần hoàn]
+  home: C8/10-liouville-arnold/05-larn-theorem
+  prerequisites: [torus]
+- id: action-angle-variables
+  term:
+    en: action-angle variables
+    vi: biến tác dụng-góc
+  forms:
+    en: [action variables, angle variables]
+    vi: [biến tác dụng, biến góc]
+  home: C8/10-liouville-arnold/07-larn-angles
+  prerequisites: [liouville-arnold-theorem, symplectic-form]
+- id: resonant-torus
+  term:
+    en: resonant torus
+    vi: xuyến cộng hưởng
+  forms:
+    en: [resonant tori]
+    vi: [các xuyến cộng hưởng]
+  home: C8/10-liouville-arnold/08-larn-examples
+  prerequisites: [invariant-torus]
+- id: frequency-map
+  term:
+    en: frequency map
+    vi: ánh xạ tần số
+  forms:
+    en: [frequency maps]
+    vi: [các ánh xạ tần số]
+  home: C8/10-liouville-arnold/08-larn-examples
+  prerequisites: [action-angle-variables]

@@ -201,6 +201,9 @@ symbols:
     meaning: the n by n identity matrix
     concept: identity-matrix
     volume: A1
+    local:
+      - scope: C8/10-liouville-arnold
+        meaning: the action variable I_j, the integral of p dq over gamma_j, divided by 2 pi
   - latex: 'I'
     meaning: the identity matrix, when its size is clear
     concept: identity-matrix
@@ -1757,6 +1760,8 @@ symbols:
         meaning: the length of the longest reduction of a strongly normalizing term M
       - scope: A8
         meaning: the Frobenius-Schur indicator of a character chi, the average of chi(g^2) over G, as nu(chi)
+      - scope: C8/10-liouville-arnold
+        meaning: the frequency vector as a function of the actions, nu(I) = dE/dI
   - latex: '\beta(.)'
     meaning: the smallest size of a vertex cover of G
     concept: vertex-cover
@@ -2096,6 +2101,8 @@ symbols:
         scope: T4
       - scope: G6/04-hodge-decomposition
         meaning: the Dirichlet energy of a function u, the integral of u_x^2 + u_y^2, as E(u)
+      - scope: C8/10-liouville-arnold
+        meaning: the energy as a function of the actions, H = E(I)
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3083,6 +3090,9 @@ symbols:
     meaning: the invertible n by n matrices over a field F, the general linear group
     concept: general-linear-group
     volume: A3
+    local:
+      - scope: C8/10-liouville-arnold
+        meaning: for the ring Z, the integer matrices with an integer inverse
   - latex: '\mathrm{SL}_n(.)'
     meaning: the n by n matrices of determinant 1 over a field F
     volume: A3
@@ -4269,6 +4279,8 @@ symbols:
     local:
       - scope: C3/11-gmres
         meaning: the entry gamma_k of the rotated beta e_1 in GMRES, with ||r_k|| = |gamma_{k+1}|
+      - scope: C8/10-liouville-arnold
+        meaning: the closed curve gamma_j on a torus on which only the angle phi_j varies, once around
   - latex: '\kappa_{.}(.)'
     meaning: the relative condition number kappa_f(x) of a function f at x
     concept: relative-condition-number
@@ -4621,6 +4633,8 @@ symbols:
         meaning: the prefix-free complexity K(x) of a binary string x
       - scope: C8/01-newton-two-body
         meaning: the complete elliptic integral of the first kind, as K(k)
+      - scope: C8/10-liouville-arnold
+        meaning: the complete elliptic integral of the first kind with the modulus kappa
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -4659,6 +4673,8 @@ symbols:
         meaning: the tetrahedral group, the rotation group of a regular tetrahedron with centre 0
       - meaning: the tail σ-algebra of a sequence
         scope: P3/03-independence-zero-one
+      - scope: C8/10-liouville-arnold
+        meaning: a regular component of a common level set of the integrals
   - latex: '\mathbb{R}_{\ell}'
     meaning: the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis
     concept: sorgenfrey-line
@@ -5011,6 +5027,8 @@ symbols:
         meaning: the Killing form of a Lie algebra, tr(ad x ad y)
       - scope: C8/02-lagrangian-mechanics
         meaning: the constant sin^2(theta) phi' of the spherical pendulum
+      - scope: C8/10-liouville-arnold
+        meaning: the modulus of the complete elliptic integral of the first kind
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -6675,6 +6693,8 @@ symbols:
         meaning: the isomorphism [X, S^1] -> H^1(X; Z), [f] -> f^* u
       - meaning: the random bias whose law is \beta_{r,b}
         scope: P3/11-martingale-convergence
+      - scope: C8/10-liouville-arnold
+        meaning: the orbit map tau -> g^tau(x_0) from R^n
   - latex: '\mathsf{S}'
     meaning: the combinator λx y z. x z (y z)
     concept: combinator
@@ -7056,6 +7076,8 @@ symbols:
     local:
       - scope: P4/03-harmonic-drift
         meaning: a set of states, finite in the criteria, outside which a drift condition holds
+      - scope: C8/10-liouville-arnold
+        meaning: the n integrals (F_1, ..., F_n) in involution, as a map to R^n
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -7167,6 +7189,8 @@ symbols:
         scope: C5/11-kernel-methods
       - scope: P4/03-harmonic-drift
         meaning: the cost of the arrival in a set
+      - scope: C8/10-liouville-arnold
+        meaning: the angle variables (phi_1, ..., phi_n), modulo 2 pi
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -7283,6 +7307,9 @@ symbols:
     meaning: the mapping cylinder of a map f
     concept: mapping-cylinder
     volume: G5
+    local:
+      - scope: C8/10-liouville-arnold
+        meaning: the common level set of the integrals, where F = f
   - latex: 'U_x'
     meaning: the smallest open set that contains a point x of a finite space
     concept: finite-topological-space
@@ -8191,6 +8218,9 @@ symbols:
   - latex: 'v_{.}'
     meaning: the number of vertices of a graph H, as v_H
     volume: D4
+    local:
+      - scope: C8/10-liouville-arnold
+        meaning: a basis vector v_j of the stabilizer, a discrete subgroup of R^n
   # D4 Probabilistic Method, Chapter 12
   - latex: 'p_c(.)'
     meaning: the critical probability of an up-set F, the p with mu_p(F) = 1/2, as p_c(F)
@@ -8576,6 +8606,9 @@ symbols:
     meaning: the element E_21 of sl_2, with [h, f] = -2f and [e, f] = h
     concept: special-linear-lie-algebra
     volume: A9
+    local:
+      - scope: C8/10-liouville-arnold
+        meaning: a value of the map F = (F_1, ..., F_n) of the integrals
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -8684,3 +8717,24 @@ symbols:
     meaning: the dimension of the part of degree m of the free Lie algebra on n letters
     concept: free-lie-algebra
     volume: A9
+  # C8 Classical Mechanics, Chapter 10
+  - latex: 'g^\tau'
+    meaning: the action of tau in R^n by the flows of n commuting fields, one after the other
+    volume: C8
+  - latex: '\Gamma'
+    meaning: the stabilizer of a point under the action of R^n on a regular component, a discrete subgroup of R^n
+    volume: C8
+  - latex: 'T^n'
+    meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
+    concept: torus
+    volume: C8
+  - latex: '\nu'
+    meaning: the frequency vector of a quasi-periodic motion
+    concept: quasi-periodic-motion
+    volume: C8
+  - latex: 'T_r'
+    meaning: the radial period of a bounded orbit in a central field
+    volume: C8
+  - latex: '\Delta\theta'
+    meaning: the growth of the angle in one radial period
+    volume: C8
