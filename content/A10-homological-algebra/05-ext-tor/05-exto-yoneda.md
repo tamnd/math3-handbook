@@ -40,7 +40,7 @@ Here $S \to P_{n-2}$ is $[b, x] \mapsto d_{n-1}x$, or $\varepsilon x$ to $A$ if 
 Now let $c(X) = c(X')$. Then $h' - h = gd_n$ for some $g\colon P_{n-1} \to B$. The map $[b, x] \mapsto [b - gx, x]$ sends $(\bar hk, -k)$ to $[\bar hk + gk, -k] = [\bar h'k, -k] = 0$. So it gives a morphism $X(h) \to X(h')$ that is the identity on $B$ and on all $P_j$. Hence $X$, $X(h)$, $X(h')$ and $X'$ are equivalent.
 :::
 
-So $\operatorname{Ext}^n$ exists as a set of classes in every abelian category, also when there are no projective and no injective objects.
+So the classes of extensions of length $n$ can serve as a definition of $\operatorname{Ext}^n$ in an abelian category that has no projective and no injective objects.
 
 ## The splice and the product
 
@@ -77,7 +77,7 @@ $$ 0 \to k \to R \xrightarrow{\ x\ } R \to \cdots \xrightarrow{\ x\ } R \to k \t
 with $n$ terms $R$. The identities of $P_0, \dots, P_{n-1}$ and the augmentation $P_n \to k$ form a lift. So $\xi^n = \varepsilon_n[P_n \to k] \neq 0$. The Ext algebra is the polynomial ring $k[\xi]$.
 :::
 
-The two answers are in a kind of balance. The ring of polynomials in $x$ has a finite Ext algebra, and the finite ring $k[x]/(x^2)$ has a ring of polynomials as its Ext algebra. This is the first case of Koszul duality. In both cases the Ext algebra is commutative or exterior, but this is not a rule: @exr:exto-truncated has a product of a third kind.
+The two answers are in a kind of balance. The ring of polynomials in $x$ has a finite Ext algebra, and the finite ring $k[x]/(x^2)$ has a ring of polynomials as its Ext algebra. This is the first case of Koszul duality. The ring $k[x]/(x^3)$ is different: its Ext algebra has a generator of each kind (@exr:exto-truncated).
 
 ::: check chk:exto-yoneda
 1. Let $X$ be an extension of length $2$ whose map $X_1 \to X_0$ is $0$. What are $X_1$ and $X_0$, and what is $c(X)$?
