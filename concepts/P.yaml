@@ -3103,10 +3103,10 @@
 - id: strong-stationary-time
   term:
     en: strong stationary time
-    vi: thời điểm dừng mạnh
+    vi: thời điểm đạt phân phối dừng mạnh
   forms:
     en: [strong stationary times]
-    vi: [các thời điểm dừng mạnh]
+    vi: [các thời điểm đạt phân phối dừng mạnh]
   home: P4/04-mixing-first-look/04-mixt-sst
   prerequisites: [stopping-time, filtration, stationary-distribution]
 - id: separation-distance
@@ -3121,10 +3121,10 @@
 - id: riffle-shuffle
   term:
     en: riffle shuffle
-    vi: tráo bài kiểu riffle
+    vi: xáo bài kiểu riffle
   forms:
     en: [riffle shuffles]
-    vi: [tráo kiểu riffle]
+    vi: [xáo kiểu riffle]
   home: P4/04-mixing-first-look/05-mixt-riffle
   prerequisites: [stationary-distribution]
 - id: spectral-gap-chain

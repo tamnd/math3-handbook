@@ -1,0 +1,9 @@
+title: "Vật rắn"
+budget: 32
+concepts: [rigid-body, body-frame, space-frame, euler-angles, angular-velocity, inertia-tensor, principal-moments-of-inertia, euler-equations-rigid-body, euler-poinsot-motion, polhode, heavy-top]
+figures: [c8-rigb-opening, c8-rigb-frames, c8-rigb-euler-angles, c8-rigb-ellipsoid, c8-rigb-polhodes, c8-rigb-stability, c8-rigb-poinsot, c8-rigb-flip, c8-rigb-top-nutation, c8-rigb-sleeping-top]
+sources: [euler1765, lagrange1788, poinsot1834, kowalevski1889, arnold1989, marsdenratiu1999, josesaletan1998, landau1976]
+source: content/C8-classical-mechanics/06-rigid-bodies/chapter.yaml
+source_hash: "30907b99"
+translator: agent
+reviewed_by: ""
