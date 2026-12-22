@@ -2543,6 +2543,25 @@ G6 Chapter 7 (the Abel-Jacobi theorem) chose these words. The Jacobian of a comp
 | Riemann's vanishing theorem; quasi-periodicity; truncated theta series | định lý triệt tiêu Riemann; tính tựa tuần hoàn; chuỗi theta cắt cụt |
 | reciprocity formula; chord and tangent rule | công thức thuận nghịch; quy tắc dây cung và tiếp tuyến |
 
+G6 Chapter 8 (algebraic curves) chose these words. The registry gives trường hàm của một mặt Riemann, ước rất dồi dào, đường cong đại số xạ ảnh trơn, ánh xạ chính tắc của một mặt Riemann and công thức giống cho đường cong phẳng. Homothetic lattices in the prose of the T4 link are các lưới là vị tự, since lưới is the G6 word; the registry entry of T4 keeps dàn vị tự.
+
+| English | Vietnamese |
+|---|---|
+| very ample; tower law; leading term | rất dồi dào; luật tháp; hạng tử cao nhất |
+| projective variety; projective closure; complex spaces | đa tạp xạ ảnh; bao đóng xạ ảnh; không gian phức |
+| modular curve | đường cong modula |
+
+G6 Chapter 9 (the uniformization theorem) chose these words. The registry gives hàm điều hòa dưới trên một mặt Riemann, họ Perron trên một mặt Riemann, hàm Green của một mặt Riemann, định lý đơn trị hóa, mặt Riemann hyperbolic and mêtric bảo giác.
+
+| English | Vietnamese |
+|---|---|
+| Poisson modification; comparison principle; local test | hiệu chỉnh Poisson; nguyên lý so sánh; phép thử địa phương |
+| closed coordinate disc; envelope; exhaustion | đĩa tọa độ đóng; bao trên; dãy vét cạn |
+| domain with a good boundary; point charge; logarithmic pole; dipole function | miền có biên tốt; điện tích điểm; cực lôgarit; hàm lưỡng cực |
+| sweep; tolerance; inner point; outer point | lượt quét; dung sai; điểm trong; điểm ngoài |
+| geodesic; area element; isometry | đường trắc địa; phần tử diện tích; phép đẳng cự |
+| Picard's little theorem; annulus; Jacobian (of a change of variables) | định lý Picard nhỏ; hình vành khăn; định thức Jacobi |
+
 ### 5.13 Lie algebras (A9)
 
 A9 Chapter 1 (Lie algebras and examples) chose these words. The registry gives đại số Lie trên một trường, hằng số cấu trúc, đại số Lie abel, đại số Lie tuyến tính tổng quát, đại số Lie tuyến tính đặc biệt, đại số Lie trực giao, đại số Lie symplectic, đại số Lie Heisenberg, đại số Lie con, iđêan Lie, đại số Lie thương, tâm của đại số Lie, đại số dẫn xuất, đại số Lie đơn, đồng cấu đại số Lie, phép suy dẫn của đại số Lie, phép suy dẫn trong, biểu diễn phụ hợp, biểu diễn của đại số Lie, môđun Lie and môđun Lie bất khả quy.
