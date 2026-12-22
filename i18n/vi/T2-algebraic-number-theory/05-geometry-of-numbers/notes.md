@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Lagrange và Gauss nghiên cứu giá trị nhỏ nhất của một dạng toàn phương tại các số nguyên. Năm 1831, Gauss viết bài điểm một cuốn sách của Seeber về các dạng ba biến. Ông chứng minh bằng một đẳng thức đại số rằng tích ba hệ số trên đường chéo của một dạng rút gọn nhiều nhất là hai lần định thức. Điều này cho chặn tốt nhất với các dàn trong không gian, kết quả tương tự của @exr:geon-dense. Ông cũng cho các dạng một ý nghĩa hình học, như các điểm cách đều nhau trong không gian [@gauss1831a].
+Lagrange và Gauss nghiên cứu giá trị nhỏ nhất của một dạng toàn phương tại các số nguyên. Năm 1831, Gauss viết bài điểm một cuốn sách của Seeber về các dạng ba biến. Ông chứng minh bằng một đẳng thức đại số rằng tích ba hệ số trên đường chéo của một dạng rút gọn nhiều nhất là hai lần định thức. Điều này cho cận tốt nhất với các dàn trong không gian, kết quả tương tự của @exr:geon-dense. Ông cũng cho các dạng một ý nghĩa hình học, như các điểm cách đều nhau trong không gian [@gauss1831a].
 
-Hermite tìm được các chặn cho các dạng có số biến bất kỳ. Trong một lá thư năm 1857, ông dùng chúng để chứng tỏ rằng các phương trình có bậc và biệt thức cho trước chỉ dẫn tới hữu hạn số vô tỉ [@hermite1857]. Các phương trình của ông có hệ số trong $\mathbb{Z}[i]$. Định lý của @sec:geon-hermite mang tên ông.
+Hermite tìm được các cận cho các dạng có số biến bất kỳ. Trong một lá thư năm 1857, ông dùng chúng để chứng tỏ rằng các phương trình có bậc và biệt thức cho trước chỉ dẫn tới hữu hạn số vô tỉ [@hermite1857]. Các phương trình của ông có hệ số trong $\mathbb{Z}[i]$. Định lý của @sec:geon-hermite mang tên ông.
 
 Minkowski thay các dạng bằng các thể tích. Năm 1891, ông đặt các vật bằng nhau quanh các điểm của một dàn, như trong @sec:geon-opening, và chứng minh rằng biệt thức của mọi trường $K \neq \mathbb{Q}$ có một ước nguyên tố. Ông ghi nhận rằng Kronecker đã phát biểu điều này, và rằng chưa có chứng minh nào được công bố [@minkowski1891]. Cuốn sách *Geometrie der Zahlen* của ông chứa định lý về các vật lồi, định lý về các dạng tuyến tính và ứng dụng cho biệt thức [@minkowski1896]. Trong lời nói đầu, ông nói rằng chứng minh cho hình ellipsoid chỉ dùng việc mặt của nó không lõm ở đâu cả và có một tâm.
 

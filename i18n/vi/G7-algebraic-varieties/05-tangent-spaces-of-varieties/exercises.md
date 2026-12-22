@@ -36,7 +36,7 @@ Chứng minh @prop:tspc-chain.
 ::: exercise exr:tspc-orthogonal {level=2}
 Cho $\mathrm{O}_n(k) = \{ A : A^{\mathsf{T}}A = E \} \subseteq \mathbb{A}^{n^2}$.
 
-1. Cho $\operatorname{char} k \ne 2$. Chứng tỏ rằng không gian tiếp xúc tại $E$ là không gian các ma trận với $A^{\mathsf{T}} = -A$, và tìm $\dim_E \mathrm{O}_n(k)$. *Gợi ý:* đếm số phương trình để có một chặn dưới.
+1. Cho $\operatorname{char} k \ne 2$. Chứng tỏ rằng không gian tiếp xúc tại $E$ là không gian các ma trận với $A^{\mathsf{T}} = -A$, và tìm $\dim_E \mathrm{O}_n(k)$. *Gợi ý:* đếm số phương trình để có một cận dưới.
 2. Cho $\operatorname{char} k = 2$ và $n = 1$. Điều gì không ổn?
 :::
 

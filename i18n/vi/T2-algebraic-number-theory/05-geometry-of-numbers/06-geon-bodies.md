@@ -8,11 +8,11 @@ reviewed_by: ""
 
 Để tìm một phần tử của $\mathfrak{a}$ có chuẩn nhỏ, ta cần một tập lồi đối xứng trong $\mathbb{R}^n$ mà trên đó hàm @eq:geon-norm nhỏ. Với một trường bậc hai ảo, tập mọi điểm có $\lvert\operatorname{N}\rvert \leq c$ là một đĩa. Với các trường khác có bậc $n \geq 2$, nó không lồi. Với $\mathbb{Q}(\sqrt2)$, nó là miền giữa bốn nhánh của các hypebol. Vậy ta chọn một tập lồi bên trong một miền như thế. Có hai cách chọn hữu ích.
 
-## Một chặn cho mỗi phép nhúng
+## Một cận cho mỗi phép nhúng
 
-Tập thứ nhất có một chặn cho mỗi phép nhúng.
+Tập thứ nhất có một cận cho mỗi phép nhúng.
 
-::: proposition prop:geon-box (Một phần tử với các chặn cho trước)
+::: proposition prop:geon-box (Một phần tử với các cận cho trước)
 Cho $\mathfrak{a}$ là một iđêan khác không của $\mathcal{O}_K$, và cho $c_1, \dots, c_{r_1+r_2}$ là các số dương với
 $$ \prod_{i=1}^{r_1} c_i \cdot \prod_{i=r_1+1}^{r_1+r_2} c_i^2 \;\geq\; \Bigl( \frac2\pi \Bigr)^{r_2}\sqrt{\lvert d_K \rvert} \cdot \operatorname{N}\mathfrak{a} . $$
 Khi đó có $\alpha \in \mathfrak{a}$, $\alpha \neq 0$, với $\lvert\sigma_i(\alpha)\rvert \leq c_i$ với $i = 1, \dots, r_1 + r_2$.
@@ -24,11 +24,11 @@ $$ \prod_{i=1}^{r_1} 2c_i \cdot \prod_{i=r_1+1}^{r_1+r_2} \pi c_i^2 \;\geq\; 2^{
 Theo @thm:geon-covolume, số cuối là $2^{r_1+2r_2}\operatorname{covol}(j_K(\mathfrak{a})) = 2^n\operatorname{covol}(j_K(\mathfrak{a}))$. Vậy @cor:geon-compact cho phần tử đó.
 :::
 
-Phần tử này có chuẩn với giá trị tuyệt đối nhiều nhất là $\prod c_i \prod c_i^2$, nên với tích nhỏ nhất ta được $\lvert\operatorname{N}(\alpha)\rvert \leq (2/\pi)^{r_2}\sqrt{\lvert d_K \rvert} \cdot \operatorname{N}\mathfrak{a}$. Đây đã là một chặn thuộc loại ta muốn. Nhưng hộp có sự tự do để dài theo một hướng và mảnh theo các hướng khác. @sec:geon-hermite dùng sự tự do này.
+Phần tử này có chuẩn với giá trị tuyệt đối nhiều nhất là $\prod c_i \prod c_i^2$, nên với tích nhỏ nhất ta được $\lvert\operatorname{N}(\alpha)\rvert \leq (2/\pi)^{r_2}\sqrt{\lvert d_K \rvert} \cdot \operatorname{N}\mathfrak{a}$. Đây đã là một cận thuộc loại ta muốn. Nhưng hộp có sự tự do để dài theo một hướng và mảnh theo các hướng khác. @sec:geon-hermite dùng sự tự do này.
 
 ## Vật tốt nhất cho chuẩn
 
-Tập thứ hai cho một chặn tốt hơn cho chuẩn. Với $t > 0$, đặt
+Tập thứ hai cho một cận tốt hơn cho chuẩn. Với $t > 0$, đặt
 $$ B_{r_1,r_2}(t) = \Bigl\{ (x_1, \dots, x_{r_1}, z_1, \dots, z_{r_2}) \in \mathbb{R}^n : \sum_{i=1}^{r_1}\lvert x_i \rvert + 2\sum_{k=1}^{r_2}\lvert z_k \rvert \leq t \Bigr\} . $$ {#eq:geon-body}
 Có nhân tử $2$ vì một tọa độ phức thay cho hai phép nhúng. Với một điểm $j_K(\alpha)$, tổng này là $\sum\lvert\sigma(\alpha)\rvert$ trên mọi $n$ phép nhúng $\sigma$. Với $\mathbb{Q}(\sqrt2)$, vật này là hình vuông của @fig:geon-real-field, với $\mathbb{Q}(\sqrt{-5})$ nó là một đĩa bán kính $t/2$, và với $\mathbb{Q}(\sqrt[3]2)$ nó là một nón kép (@fig:geon-body).
 
@@ -61,5 +61,5 @@ Vật này có tốt hơn hộp không? Với $r_2 = 0$, hộp lớn nhất bên
 ::: check chk:geon-bodies
 1. Tính thể tích của $B_{1,1}(t)$ từ bổ đề, và so sánh nó với nón kép.
 2. Với $t$ nào thì thể tích của $B_{2,0}(t)$ bằng $4\operatorname{covol}(j_K(\mathcal{O}_K))$ với $K = \mathbb{Q}(\sqrt{10})$? Vật này chứa những phần tử nào của $\mathcal{O}_K$?
-3. Cho $K = \mathbb{Q}(\sqrt2)$. Dùng @prop:geon-box với $c_1 = 10$ để tìm một chặn cho liên hợp của một $\alpha \neq 0$ nào đó trong $\mathcal{O}_K$ với $\lvert\alpha\rvert \leq 10$. Cho một $\alpha$ như vậy.
+3. Cho $K = \mathbb{Q}(\sqrt2)$. Dùng @prop:geon-box với $c_1 = 10$ để tìm một cận cho liên hợp của một $\alpha \neq 0$ nào đó trong $\mathcal{O}_K$ với $\lvert\alpha\rvert \leq 10$. Cho một $\alpha$ như vậy.
 :::

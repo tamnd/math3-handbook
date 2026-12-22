@@ -107,7 +107,7 @@ Số điểm trên $\mathbb{F}_q$ với thang lôgarit trên cả hai trục. T�
 
 Quy tắc này là một định lý của Lang và Weil [@langweil1954]. Cho $k$ là một bao đóng đại số của $\mathbb{F}_q$. Cho $X \subseteq \mathbb{A}^n$ hoặc $X \subseteq \mathbb{P}^n$ là một đa tạp có số chiều $r$, là tập không điểm của các đa thức với các hệ số trong $\mathbb{F}_q$. Giả sử $X$ bất khả quy *trên $k$*. Viết $X(\mathbb{F}_{q^m})$ cho tập các điểm của $X$ với các tọa độ trong $\mathbb{F}_{q^m}$. Khi đó có một hằng số $c$ với
 $$ \bigl\lvert \, \lvert X(\mathbb{F}_{q^m}) \rvert - q^{mr} \, \bigr\rvert \le c\, q^{m(r - 1/2)} \qquad \text{với mọi } m \ge 1 . $$ {#eq:vdim-lang-weil}
-Hằng số này chỉ phụ thuộc vào $n$, vào $r$ và vào bậc của $X$, một con số mà Chương 7 định nghĩa. Ta không chứng minh điều này ở đây. @exr:vdim-lang-weil cho một chặn sơ cấp, và nó cho thấy vì sao $X$ phải bất khả quy trên $k$ chứ không chỉ trên $\mathbb{F}_q$.
+Hằng số này chỉ phụ thuộc vào $n$, vào $r$ và vào bậc của $X$, một con số mà Chương 7 định nghĩa. Ta không chứng minh điều này ở đây. @exr:vdim-lang-weil cho một cận sơ cấp, và nó cho thấy vì sao $X$ phải bất khả quy trên $k$ chứ không chỉ trên $\mathbb{F}_q$.
 
 ::: pitfall pit:vdim-counting (Một trường là không đủ)
 Các điểm trên một trường hữu hạn nói rất ít về số chiều. Đường cong $x^2 + y^2 = 0$ trên $\mathbb{F}_3$ có điểm $(0, 0)$ và không có điểm nào khác với các tọa độ trong $\mathbb{F}_3$. Trên $\mathbb{F}_9$, là trường chứa $i$ với $i^2 = -1$, nó có $17$ điểm.

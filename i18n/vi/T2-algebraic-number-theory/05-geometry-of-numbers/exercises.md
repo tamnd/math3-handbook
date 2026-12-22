@@ -15,7 +15,7 @@ Một hình vuông cạnh $3$ có tâm tại $0$. Chứng tỏ rằng nó chứa
 :::
 
 ::: exercise exr:geon-163 {level=1}
-Tính $M_K$ với $K = \mathbb{Q}(\sqrt{-163})$. Mọi iđêan $\mathfrak{a}$ chứa $\alpha \neq 0$ với $\operatorname{N}(\alpha) = k\operatorname{N}\mathfrak{a}$ với một số nguyên nhỏ $k$. Bạn được chặn nào cho $k$ từ @thm:geon-small-element, và chặn nào từ chứng minh của @prop:idfn-class-bound?
+Tính $M_K$ với $K = \mathbb{Q}(\sqrt{-163})$. Mọi iđêan $\mathfrak{a}$ chứa $\alpha \neq 0$ với $\operatorname{N}(\alpha) = k\operatorname{N}\mathfrak{a}$ với một số nguyên nhỏ $k$. Bạn được cận nào cho $k$ từ @thm:geon-small-element, và cận nào từ chứng minh của @prop:idfn-class-bound?
 :::
 
 ::: exercise exr:geon-congruence {level=1}

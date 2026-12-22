@@ -14,7 +14,7 @@ reviewed_by: ""
 - Nếu $\operatorname{char} k \ne 2$ thì một điểm kép không nằm trên thành phần bội nào tương đương hình thức với gốc tọa độ trên $y^2 = x^{n + 1}$ với đúng một $n \ge 1$ (@thm:pcrv-double-points). Số $n$ có được từ việc bổ sung thành bình phương.
 - Nếu $2(d - 1) \ne 0$ trong $k$ thì các điểm uốn là các điểm trơn mà tại đó Hesse bằng $0$ (@thm:pcrv-hessian). Khi đó một đường cong trơn bậc ít nhất $3$ có một điểm uốn (@cor:pcrv-flex).
 - Nếu $\operatorname{char} k \ne 2, 3$ thì mọi đường bậc ba bất khả quy là $y^2z = x^3 + axz^2 + bz^3$ trong các tọa độ thích hợp, và nó trơn khi và chỉ khi $4a^3 + 27b^2 \ne 0$. Có một đường bậc ba bất khả quy có điểm nút và một đường có điểm lùi, sai khác tọa độ (@thm:pcrv-cubics).
-- Một điểm bội $m$ tốn $\frac{1}{2}m(m + 1)$ điều kiện. Với nhiều điểm đây là một chặn trên (@prop:pcrv-conditions).
+- Một điểm bội $m$ tốn $\frac{1}{2}m(m + 1)$ điều kiện. Với nhiều điểm đây là một cận trên (@prop:pcrv-conditions).
 - Một đường cong bất khả quy bậc $d$ có một điểm bội $d - 1$ là hữu tỉ (@prop:pcrv-monoid).
 
 ## Ký hiệu

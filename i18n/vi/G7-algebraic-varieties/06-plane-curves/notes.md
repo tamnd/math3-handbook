@@ -11,7 +11,7 @@ reviewed_by: ""
 
 Isaac Newton đã chia các đường bậc ba thực thành các loài trong một công trình mà ông xuất bản năm 1704 [@newton1704]. Ông cũng phát biểu rằng mọi đường bậc ba là một phép chiếu xuyên tâm của một đường có dạng $y^2 = ax^3 + bx^2 + cx + d$, điều này gần với @thm:pcrv-cubics. Gabriel Cramer nghiên cứu các điểm kỳ dị của các đường cong trong cuốn sách năm 1750 của ông. Ông đếm được rằng $\frac{1}{2}d(d + 3)$ điểm nói chung xác định một đường cong bậc $d$ [@cramer1750]. Leonhard Euler giải thích trong một bài báo in cùng năm vì sao chín điểm không nhất thiết xác định một đường bậc ba: các điều kiện có thể phụ thuộc lẫn nhau, như trong @ex:pcrv-grid [@euler1750].
 
-Julius Plücker viết về các điểm kỳ dị, các điểm uốn và các tiếp tuyến kép của đường cong, cả trong cuốn sách năm 1839 của ông [@plucker1839]. Otto Hesse đưa ra định thức của các đạo hàm cấp hai năm 1844 [@hesse1844]. Axel Harnack chứng minh chặn trong @exr:pcrv-harnack năm 1876 và chứng tỏ rằng nó đạt được với mọi bậc [@harnack1876].
+Julius Plücker viết về các điểm kỳ dị, các điểm uốn và các tiếp tuyến kép của đường cong, cả trong cuốn sách năm 1839 của ông [@plucker1839]. Otto Hesse đưa ra định thức của các đạo hàm cấp hai năm 1844 [@hesse1844]. Axel Harnack chứng minh cận trong @exr:pcrv-harnack năm 1876 và chứng tỏ rằng nó đạt được với mọi bậc [@harnack1876].
 
 ## Đi tiếp từ đây
 

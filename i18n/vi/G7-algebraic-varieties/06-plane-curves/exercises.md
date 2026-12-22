@@ -57,7 +57,7 @@ Cho $\operatorname{char} k \ne 2$.
 :::
 
 ::: exercise exr:pcrv-several {level=3}
-Cho $p_1, \dots, p_r$ là các điểm khác nhau và $m_1, \dots, m_r \ge 1$. Chứng minh rằng đối chiều trong @prop:pcrv-conditions bằng $\sum_i \frac{1}{2}m_i(m_i + 1)$ nếu $d \ge m_1 + \cdots + m_r - 1$. Chứng tỏ bằng một ví dụ rằng nói chung không thể làm cho chặn này của $d$ nhỏ hơn.
+Cho $p_1, \dots, p_r$ là các điểm khác nhau và $m_1, \dots, m_r \ge 1$. Chứng minh rằng đối chiều trong @prop:pcrv-conditions bằng $\sum_i \frac{1}{2}m_i(m_i + 1)$ nếu $d \ge m_1 + \cdots + m_r - 1$. Chứng tỏ bằng một ví dụ rằng nói chung không thể làm cho cận này của $d$ nhỏ hơn.
 :::
 
 ::: exercise exr:pcrv-hesse {level=3}
