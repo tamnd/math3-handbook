@@ -13,6 +13,22 @@ If there are $i$ infective people, a susceptible person escapes with probability
 ::: algorithm alg:brp-reed-frost (Final size of an epidemic)
 
 ```go file=examples/P4/branching/branching.go region=reedfrost
+// ReedFrost simulates an epidemic from one infective and n susceptibles.
+// It returns the final size, which counts the first infective.
+func ReedFrost(n int, p float64, rng *rand.Rand) int {
+    susceptible, infective := n, 1
+    for infective > 0 {
+        hit := 1 - math.Pow(1-p, float64(infective))
+        infective = 0
+        for range susceptible {
+            if rng.Float64() < hit {
+                infective++
+            }
+        }
+        susceptible -= infective
+    }
+    return n + 1 - susceptible
+}
 ```
 :::
 
@@ -20,15 +36,15 @@ If there are $i$ infective people, a susceptible person escapes with probability
 The **basic reproduction number** $R_0$ is the mean number of people that one infective person infects when all others are susceptible. In the Reed-Frost model $R_0 = np$.
 :::
 
-@fig:brp-epidemic shows the final sizes of 10 000 simulated epidemics with $n = 1000$. For $R_0 = 0.8$ all are small. For $R_0 = 2$ an epidemic either stays very small or infects about 800 people. Nothing lies between.
+@fig:brp-epidemic shows the final sizes of 10 000 simulated epidemics with $n = 1000$. For $R_0 = 0.8$ all are small. For $R_0 = 2$ an epidemic either stays below 25 cases or infects about 800 people. Nothing lies between.
 
 ::: figure fig:brp-epidemic {fig=p4-brp-epidemic width=1.0 panels=2}
-Final sizes of 10 000 simulated epidemics among $n = 1000$ susceptible people. Each bar collects 25 sizes, and its height is the fraction of the epidemics. (a) For $R_0 = 0.8$ the bars decrease quickly. (b) For $R_0 = 2$ there are two groups: about 0.2 of the epidemics stay small, and the others infect 700 to 900 people.
+Final sizes of 10 000 simulated epidemics among $n = 1000$ susceptible people. Each bar collects 25 sizes, and its height is the fraction of the epidemics. (a) For $R_0 = 0.8$ the bars decrease quickly. (b) For $R_0 = 2$ there are two groups: about 0.2 of the epidemics stay below 25 cases, and the others infect 700 to 900 people.
 :::
 
 ## Why the start is a branching process
 
-With $p = R_0/n$ the first person infects a number of people with the law $\operatorname{Bin}(n, R_0/n)$, which is close to the Poisson law with the mean $R_0$ (P1, @thm:poisson-limit). As long as few people have been infected, the same holds for each later infective person. Let $N$ be the total progeny of the branching process with Poisson offspring of the mean $R_0$, and let $q$ be its extinction probability.
+With $p = R_0/n$ the number of people that the first person infects has the law $\operatorname{Bin}(n, R_0/n)$, which is close to the Poisson law with the mean $R_0$ (P1, @thm:poisson-limit). As long as few people have been infected, the same holds for each later infective person. Let $N$ be the total progeny of the branching process with Poisson offspring of the mean $R_0$, and let $q$ be its extinction probability.
 
 ::: theorem thm:brp-epidemic (The start of an epidemic)
 Fix $R_0 > 0$, and let $p = R_0/n$ with $n \ge R_0$. For $1 \le k \le n$
@@ -48,14 +64,18 @@ $$ k \cdot \frac{(k - 1) R_0 + R_0^2}{n} \le (R_0 + R_0^2) \frac{k^2}{n} . $$
 Finally, $\mathbb{P}(N > k_n) \to \mathbb{P}(N = \infty) = 1 - q$ as $k_n \to \infty$.
 :::
 
-The theorem explains the picture. If $R_0 \le 1$, then $q = 1$, and in a large town the epidemic stays small with high probability. If $R_0 > 1$, there is an outbreak of more than $k_n$ people with probability about $1 - q$. For $R_0 = 2$ this is $1 - 0.2032 = 0.7968$. Among 100 000 simulated epidemics with $n = 1000$, a fraction $0.7966$ had more than 100 cases.
+The theorem explains the picture. If $R_0 \le 1$, then $q = 1$, and in a large town the epidemic stays small with high probability. If $R_0 > 1$, there is an outbreak of more than $k_n$ people with probability about $1 - q$. For $R_0 = 2$ this is $1 - 0.2032 = 0.7968$. Among 20 000 simulated epidemics with $n = 1000$, a fraction $0.794$ had more than 100 cases.
+
+::: example ex:brp-city (An outbreak in a city)
+Let $n = 10^6$ and $R_0 = 2$. For $k = 20$ the bound is $6 \cdot 400 / 10^6 = 0.0024$. The Borel law gives $\mathbb{P}(N > 20) = 0.7968$, which is $1 - q$ to four digits. So more than 20 people are infected with a probability between $0.794$ and $0.800$. If a line of the branching process has reached a total of 21, it is almost certain that it never ends. So the branching process makes its decision among the first 20 individuals. Up to this point the epidemic behaves differently with a probability of at most $0.0024$.
+:::
 
 The theorem says nothing about the size of an outbreak, since the coupling fails when $k$ is of the order $\sqrt n$. The simulated outbreaks have the mean size 798, about $0.797$ of the town. For $R_0 > 1$ the fraction of infected people in an outbreak tends to the positive root $z$ of
 $$ 1 - z = e^{-R_0 z} . $$ {#eq:brp-final-size}
 See [@anderssonbritton2000] for proofs of such limits. We do not prove it here. The equation is $f(s) = s$ for $s = 1 - z$, so $z = 1 - q$: in this model the fraction infected in an outbreak equals the probability of an outbreak.
 
 ::: check chk:brp-epidemics
-1. For $R_0 = 0.8$ and $n = 1000$, the bound of the theorem at $k = 5$ is $0.036$. The simulation gives $\mathbb{P}(T > 5) = 0.2081$, and the Borel law gives $\mathbb{P}(N > 5) = 0.2073$. Is this consistent?
+1. For $R_0 = 0.8$ and $n = 1000$, the bound of the theorem at $k = 5$ is $0.036$. A simulation of 100 000 epidemics gives $\mathbb{P}(T > 5) = 0.2081$, and the Borel law gives $\mathbb{P}(N > 5) = 0.2073$. Is this consistent?
 2. Three infected people come to a large town, and $R_0 = 2$. How likely is an outbreak?
 3. Why is $k_n = \sqrt n$ too large for the theorem?
 :::

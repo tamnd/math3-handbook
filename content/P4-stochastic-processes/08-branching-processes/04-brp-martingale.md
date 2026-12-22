@@ -2,7 +2,7 @@
 title: The martingale limit
 ---
 
-A supercritical line that survives tends to infinity. Is its size at time $n$ really of the order $m^n$? Let $1 < m < \infty$. By P3, @prop:mconv-branching, the ratios $W_n = Z_n / m^n$ are a nonnegative martingale, so they converge almost surely to a limit $W$ with $\mathbb{E}[W] \le 1$. If the limit is positive, the size is $Z_n \approx W m^n$. A random factor from the first generations is left, and all later growth is regular.
+A supercritical line that survives tends to infinity. Is its size at time $n$ of the order $m^n$? Let $1 < m < \infty$. By P3, @prop:mconv-branching, the ratios $W_n = Z_n / m^n$ are a nonnegative martingale, so they converge almost surely to a limit $W$ with $\mathbb{E}[W] \le 1$. If the limit is positive, the size is $Z_n \approx W m^n$. A random factor from the first generations is left, and all later growth is regular.
 
 @fig:brp-martingale shows this for Lotka's law. If $\sigma^2 < \infty$, then $\mathbb{E}[W] = 1$ and $\operatorname{Var}(W) = \sigma^2/(m(m - 1))$ (P3, @exr:mconv-branching-l2). For Lotka's law the variance is $15.3$. A line survives with probability $0.1203$, so given survival the mean of $W$ is $1/0.1203 = 8.31$. A surviving name is on average eight times larger than $m^n$.
 
@@ -33,13 +33,13 @@ For Lotka's law $\hat p_1 = 0.184$ and $\hat p_2 = 0.222$. The mean of the size-
 Draw a line as a tree, as in @fig:brp-opening, and order the children of each individual. Let $\mathbb{P}$ be the law of this tree, and let $\mathcal{F}_n$ be the σ-algebra of the generations up to $n$. Now build a second random tree with one marked path, the spine (@fig:brp-spine).
 
 1. The founder $v_0$ is on the spine.
-2. Each individual $v_j$ on the spine has a number of children with the size-biased law. One of them, chosen uniformly, is the next individual $v_{j+1}$ of the spine.
-3. All other individuals have a number of children with the law $(p_k)$. All these choices are independent.
+2. The number of children of each individual $v_j$ on the spine has the size-biased law. One of them, chosen uniformly, is the next individual $v_{j+1}$ of the spine.
+3. For all other individuals this number has the law $(p_k)$. All these choices are independent.
 
 Since $\hat p_0 = 0$, the spine never ends. Let $\mathbb{Q}$ be the law of the second tree when we forget which path was marked.
 
 ::: figure fig:brp-spine {fig=p4-brp-spine width=0.85}
-A tree with a spine, four generations deep. The spine $v_0, v_1, \ldots, v_4$ is in colour. The individuals $v_0, \ldots, v_3$ have $\hat p$-many children, and the grey subtrees that hang from the spine are ordinary branching trees.
+A tree with a spine, up to generation 4. The spine $v_0, v_1, \ldots, v_4$ is in colour. The individuals $v_0, \ldots, v_3$ have $\hat p$-many children, and the grey subtrees that hang from the spine are ordinary branching trees.
 :::
 
 ::: lemma lem:brp-spine (Change of law)
@@ -58,6 +58,8 @@ So $1/W_n$ is a nonnegative supermartingale under $\mathbb{Q}$, and it converges
 
 *The mean.* Let $K > 0$ and $B_n = \{W_j \le K \text{ for } j \le n\} \in \mathcal{F}_n$. Then $\mathbb{E}[W_n ; B_n] = \mathbb{Q}(B_n)$. The variables $W_n \mathbf{1}_{B_n}$ are bounded by $K$. Under $\mathbb{P}$ they converge to $W \mathbf{1}_{B}$ with $B = \{\sup_j W_j \le K\}$. So $\mathbb{E}[W ; \sup_j W_j \le K] = \mathbb{Q}(\sup_j W_j \le K)$. Let $K \to \infty$. Under $\mathbb{P}$ the supremum is finite almost surely, and the left side tends to $\mathbb{E}[W]$.
 :::
+
+The first part has a use of its own. Take $A = \{Z_n > 0\}$ and the variable $1/W_n$: it gives $\mathbb{P}(Z_n > 0) = \mathbb{E}_{\mathbb{Q}}[1/W_n] = m^n \, \mathbb{E}_{\mathbb{Q}}[1/Z_n]$, for each $m \in (0, \infty)$. For a given mean, lines survive more often if the tree with a spine grows slowly.
 
 So the question "is $W = 0$ under $\mathbb{P}$?" becomes "is $W_n$ unbounded under $\mathbb{Q}$?". Under $\mathbb{Q}$ we can see the answer: the large families along the spine decide.
 

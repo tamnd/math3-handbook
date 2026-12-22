@@ -53,7 +53,7 @@ $f(s) = \frac14 + \frac34 s^2 = s$ has the roots $\frac13$ and $1$, so $q = \fra
 :::
 
 ::: solution exr:brp-moments
-Given $Z_n$, the variable $Z_{n+1}$ has the mean $m Z_n$ and the variance $\sigma^2 Z_n$. Hence $\operatorname{Var}(Z_{n+1}) = \mathbb{E}[\sigma^2 Z_n] + \operatorname{Var}(m Z_n)$. With $Z_0 = 1$ the solution is $\operatorname{Var}(Z_n) = \sigma^2 m^{n-1} (1 + m + \cdots + m^{n-1})$. For Lotka's law and $n = 10$ the mean is $3.88$, the variance is $170.7$ and the standard deviation is $13.1$. Most lines are extinct, and the mean comes from the few large ones: given $Z_{10} > 0$ it is $3.88/0.1535 = 25.3$.
+Given $Z_n$, the variable $Z_{n+1}$ has the mean $m Z_n$ and the variance $\sigma^2 Z_n$. Hence $\operatorname{Var}(Z_{n+1}) = \mathbb{E}[\sigma^2 Z_n] + \operatorname{Var}(m Z_n)$. With $Z_0 = 1$ the solution is $\operatorname{Var}(Z_n) = \sigma^2 m^{n-1} (1 + m + \cdots + m^{n-1})$. For Lotka's law and $n = 10$ the mean is $3.88$, the variance is $170.8$ and the standard deviation is $13.1$. Most lines are extinct, and the mean comes from the few large ones: given $Z_{10} > 0$ it is $3.88/0.1535 = 25.3$.
 :::
 
 ::: solution exr:brp-lotka-mean
@@ -67,7 +67,7 @@ The 9999 boys have $\sum_k k \cdot (\text{boys with } k \text{ sons}) = 11450$ s
 :::
 
 ::: solution exr:brp-lotka-digits
-We find $f(0.879) - 0.879 = 8.5 \cdot 10^{-5} > 0$ and $f(0.880) - 0.880 = -4.4 \cdot 10^{-5} < 0$. The function $f(s) - s$ is convex and is $0$ at $q$ and at $1$, so it is positive on $[0, q)$ and negative on $(q, 1)$. Hence $0.879 < q < 0.880$. One more value, $f(0.8795) - 0.8795 = 2.1 \cdot 10^{-5} > 0$, gives $0.8795 < q < 0.880$, so $q = 0.880$ to three digits.
+We find $f(0.879) - 0.879 = 8.6 \cdot 10^{-5} > 0$ and $f(0.880) - 0.880 = -4.3 \cdot 10^{-5} < 0$. The function $f(s) - s$ is convex and is $0$ at $q$ and at $1$, so it is positive on $[0, q)$ and negative on $(q, 1)$. Hence $0.879 < q < 0.880$. One more value, $f(0.8795) - 0.8795 = 2.1 \cdot 10^{-5} > 0$, gives $0.8795 < q < 0.880$, so $q = 0.880$ to three digits.
 :::
 
 ::: solution exr:brp-dwass-founders
@@ -130,7 +130,7 @@ For $s < 1$ the value $e^{-m(1 - s)}$ is smaller for a larger $m$, so $q$ decrea
 :::
 
 ::: solution exr:brp-compute
-The iteration gives $q = 0.879662$. The simulation with seed 1 and the limit 10 000 has 87 850 extinct lines, a fraction of $0.8785$. It should be close to $\mathbb{P}(Z_{50} = 0) = f_{50}(0) = 0.8796$, which is less than $q$ by only $0.0001$. The standard deviation of the fraction is $\sqrt{0.8796 \cdot 0.1204/10^5} = 0.0010$, and the fraction is one such deviation away. The program stopped 2603 lines at the limit. Each of them dies out with probability less than $q^{10000}$, so the limit changes nothing.
+The iteration gives $q = 0.879662$. The simulation with seed 1 and the limit 1000 has 88 061 extinct lines, a fraction of $0.8806$. It should be close to $\mathbb{P}(Z_{50} = 0) = f_{50}(0) = 0.8796$, which is less than $q$ by only $0.0001$. The standard deviation of the fraction is $\sqrt{0.8796 \cdot 0.1204/10^5} = 0.0010$, and the fraction is one such deviation away. The program stopped 10 247 lines before generation 50, because they were above the limit. Each of them dies out with probability less than $q^{1000} < 10^{-55}$, so the limit changes nothing.
 :::
 
 ::: solution exr:brp-lean-chord

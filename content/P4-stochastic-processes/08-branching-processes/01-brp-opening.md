@@ -10,7 +10,7 @@ In 1931 Alfred Lotka computed how many sons the newborn boys of 1920 in the Unit
 
 The printed numbers add up to 9999. We divide by this sum and call the result Lotka's law. About half of the boys, a fraction $0.4981$, have no son. Some of them die young. The mean is $1.1451$ sons.
 
-Now follow a family name that passes from fathers to sons, as Galton did in 1873. Suppose that each man has a number of sons with Lotka's law, independently of all other men. Then we have the [[branching-process|branching process]] of P1. On average each generation is larger than the last one by a factor of $1.1451$, so ten generations multiply the mean number of men by almost four.
+Now follow a family name that passes from fathers to sons, as Galton did in 1873. Suppose that the number of sons of each man has Lotka's law, independently of all other men. Then we have the [[branching-process|branching process]] of P1. On average each generation is larger than the last one by a factor of $1.1451$, so ten generations multiply the mean number of men by almost four.
 
 This does not save the name. The program below follows the sizes $Z_0 = 1, Z_1, Z_2, \ldots$ of the generations. With seed 2 its first ten families have these sizes:
 
@@ -24,13 +24,26 @@ This does not save the name. The program below follows the sizes $Z_0 = 1, Z_1, 
 Eight of the ten names are gone after two generations. One of the other two grows fast, and the first one looks weak after 15 generations. @fig:brp-opening shows three other families.
 
 ::: figure fig:brp-opening {fig=p4-brp-opening width=1.0 panels=2}
-(a) Lotka's law. The bars are the fractions of boys with 0 to 10 sons. (b) Three simulated families with this law, drawn for six generations. A dot is a man, and an edge joins a father to a son. Two families die out, and the third one is still alive.
+(a) Lotka's law. The bars are the fractions of boys with 0 to 10 sons. (b) Three simulated families with this law, up to generation 6. A dot is a man, and an edge joins a father to a son. Two families die out, and the third one is still alive. The three are selected: of all families, about half have only the founder.
 :::
 
 ::: algorithm alg:brp-simulate (Sizes of the generations)
 The function `draw` returns the number of children of one individual. The limit stops a family that grows without bound: a large family is unlikely to die out.
 
 ```go file=examples/P4/branching/branching.go region=simulate
+// Generations simulates Z_0 = 1, Z_1, ..., Z_n. It stops early when the
+// line dies out or when a generation has more than limit members.
+func Generations(draw func() int, n, limit int) []int {
+    z := []int{1}
+    for len(z) <= n && z[len(z)-1] > 0 && z[len(z)-1] <= limit {
+        next := 0
+        for range z[len(z)-1] {
+            next += draw()
+        }
+        z = append(z, next)
+    }
+    return z
+}
 ```
 :::
 

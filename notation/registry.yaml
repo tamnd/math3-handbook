@@ -364,6 +364,8 @@ symbols:
     concept: field
     volume: A1
     local:
+      - scope: P4/08-branching-processes
+        meaning: the law of the branching tree with a spine
       - meaning: the set of the rational numbers, the numbers a/b with integers a and b and b not 0
         scope: S10
       - meaning: a probability with a density Z with respect to \mathbb{P}
@@ -2589,6 +2591,8 @@ symbols:
     concept: standardized-sum
     volume: P1
     local:
+      - scope: P4/08-branching-processes
+        meaning: the size of generation n of a branching process
       - meaning: the size of a branching process
         scope: P3/11-martingale-convergence
   # P1 Probability, Chapter 12
@@ -3257,6 +3261,8 @@ symbols:
     concept: symmetric-group
     volume: A3
     local:
+      - scope: P4/08-branching-processes
+        meaning: the number of children of the first n individuals, a sum of i.i.d. variables
       - meaning: the partial sum X_1 + \cdots + X_n
         scope: P3/04-strong-law
       - meaning: the holding times
@@ -4408,6 +4414,8 @@ symbols:
     concept: unit-roundoff
     volume: C1
     local:
+      - scope: P4/08-branching-processes
+        meaning: an eigenvector of the mean matrix, the values of one individual of each type
       - scope: G5/09-cohomology
         meaning: the class in H^1(S^1) that gives the degree of each loop
       - scope: P4/03-harmonic-drift
@@ -4478,6 +4486,8 @@ symbols:
     concept: wy-representation
     volume: C3
     local:
+      - scope: P4/08-branching-processes
+        meaning: the final size of an epidemic
       - scope: T4/04-mordell
         meaning: the point (0, 0) of order 2 on y^2 = x^3 + ax^2 + bx
       - scope: C8/01-newton-two-body
@@ -6480,6 +6490,8 @@ symbols:
     concept: preconditioner
     volume: C3
     local:
+      - scope: P4/08-branching-processes
+        meaning: the mean matrix of a branching process with several types
       - scope: C8/01-newton-two-body
         meaning: the length of the angular momentum vector
       - scope: C8/04-small-oscillations
@@ -7491,6 +7503,8 @@ symbols:
     concept: curve-conductor
     volume: T4
     local:
+      - scope: P4/08-branching-processes
+        meaning: the total progeny of a branching process
       - scope: P4/05-poisson-processes
         meaning: a point process, a random counting measure; N(A) is its count in A
   - latex: 'r_{\mathrm{an}}'
@@ -7936,6 +7950,8 @@ symbols:
     meaning: a random variable that the chapter names W, as a weight or a waiting time
     volume: P3
     local:
+      - scope: P4/08-branching-processes
+        meaning: the limit of the ratios Z_n/m^n of a branching process
       - meaning: the weight e^{-\theta S_n + n\Lambda(\theta)}
         scope: P3/08-large-deviations
       - meaning: the mean time in the system
@@ -7971,6 +7987,8 @@ symbols:
     meaning: the probability 1 - p of a failure
     volume: P3
     local:
+      - scope: P4/08-branching-processes
+        meaning: the extinction probability of a branching process
       - meaning: the variance of the state noise
         scope: P3/09-conditional-expectations
       - scope: T4/10-complex-multiplication
@@ -7993,6 +8011,8 @@ symbols:
     meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
+      - scope: P4/08-branching-processes
+        meaning: the largest eigenvalue of the mean matrix
       - scope: C4/12-nonconvex
         meaning: the Lipschitz constant rho of the Hessian matrix of f
       - meaning: the ratio q/p in the gambler's ruin
@@ -8038,6 +8058,8 @@ symbols:
     meaning: the mean of a law
     volume: P3
     local:
+      - scope: P4/08-branching-processes
+        meaning: the mean number of children
       - meaning: the mean number of children
         scope: P3/11-martingale-convergence
       - scope: C8/01-newton-two-body
@@ -8984,6 +9006,8 @@ symbols:
     concept: special-linear-lie-algebra
     volume: A9
     local:
+      - scope: P4/08-branching-processes
+        meaning: the generating function of the number of children
       - scope: C8/04-small-oscillations
         meaning: the force on an oscillator, a function of the time
       - scope: C8/07-hamiltonian-mechanics
@@ -9256,6 +9280,9 @@ symbols:
     meaning: 'the elliptic coordinate xi > 0 of a point in the plane, with x = c cosh(xi) cos(eta)'
     concept: elliptic-coordinates
     volume: C8
+    local:
+      - scope: P4/08-branching-processes
+        meaning: the number of children of an individual in a branching process
   # C8 Classical Mechanics, Chapter 10
   - latex: 'g^\tau'
     meaning: the action of tau in R^n by the flows of n commuting fields, one after the other
@@ -9287,4 +9314,29 @@ symbols:
     volume: P4
   - latex: 'U_t'
     meaning: the surplus of an insurer at the time t
+    volume: P4
+  # P4 Stochastic Processes, Chapter 8
+  - latex: 'p_k'
+    meaning: the probability that an individual has k children
+    concept: offspring-distribution
+    volume: P4
+  - latex: 'f_n'
+    meaning: the n-th iterate of the generating function f of the offspring distribution
+    concept: offspring-distribution
+    volume: P4
+  - latex: 'W_n'
+    meaning: the ratio Z_n/m^n of the size of generation n to its mean, a martingale
+    concept: branching-process
+    volume: P4
+  - latex: '\hat p_k'
+    meaning: the size-biased law k p_k / m of the offspring distribution
+    concept: size-biased-law
+    volume: P4
+  - latex: 'L_j'
+    meaning: the number of open individuals on the list after j steps
+    concept: total-progeny
+    volume: P4
+  - latex: 'R_0'
+    meaning: the basic reproduction number of an epidemic
+    concept: basic-reproduction-number
     volume: P4

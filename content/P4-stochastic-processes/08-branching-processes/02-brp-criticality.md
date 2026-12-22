@@ -38,6 +38,18 @@ The definition of $q$ is also a method: start at $0$ and apply $f$ until nothing
 ::: algorithm alg:brp-extinction (Iteration for the extinction probability)
 
 ```go file=examples/P4/branching/branching.go region=extinction
+// Extinction iterates s = f(s) from 0 until a step is below tol.
+// It returns the last value and the number of steps.
+func Extinction(f func(float64) float64, tol float64) (float64, int) {
+    s := 0.0
+    for n := 1; ; n++ {
+        t := f(s)
+        if t-s < tol {
+            return t, n
+        }
+        s = t
+    }
+}
 ```
 :::
 
@@ -45,7 +57,7 @@ For $p_0 = \frac14$ and $p_2 = \frac34$ it returns $0.3333$, and the exact root 
 
 | $n$ | 1 | 2 | 3 | 5 | 10 | 20 | 50 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| $\mathbb{P}(Z_n = 0)$ | 0.4981 | 0.6471 | 0.7187 | 0.7880 | 0.8465 | 0.8728 | 0.8796 |
+| $\mathbb{P}(Z_n = 0)$ | 0.4981 | 0.6470 | 0.7187 | 0.7880 | 0.8465 | 0.8728 | 0.8796 |
 
 ::: figure fig:brp-fixed-point {fig=p4-brp-fixed-point width=1.0 panels=2}
 (a) The generating function $f$ of Lotka's law and the diagonal. The steps start at $0$ and climb between the two curves to the crossing at $q = 0.8797$. (b) The upper right corner enlarged: near $q$ the gap between the curves is thin, so the steps are short.
@@ -59,6 +71,10 @@ For Lotka's law $c = 0.8712$, and the factor is $6.76$. At the critical mean $m 
 
 ::: figure fig:brp-regimes {fig=p4-brp-regimes width=0.8}
 The extinction probability for Poisson offspring as a function of the mean $m$. Up to $m = 1$ it is 1. Then it decreases, through $0.417$ at $m = 1.5$ and $0.203$ at $m = 2$.
+:::
+
+::: pitfall pit:brp-mean-growth (The mean does not give the probability)
+Let $p_0 = 0.9$ and $p_{20} = 0.1$. Then $m = 2$, and the mean size doubles in each generation. Yet $q = 0.918$, and a line usually ends at once. For the Poisson law with the same mean, $q = 0.203$. The mean $m$ decides whether $q < 1$, if $p_1 < 1$. The value of $q$ depends on the whole law.
 :::
 
 ::: check chk:brp-criticality

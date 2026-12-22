@@ -17,7 +17,7 @@ title: Summary
 | $\xi$, $p_k$ | the number of children of an individual, and its law | @sec:brp-criticality |
 | $Z_n$ | the size of generation $n$ | @sec:brp-opening |
 | $f$, $f_n$ | the generating function of $\xi$, and its $n$-th iterate | @sec:brp-criticality |
-| $m$, $\sigma^2$ | the mean and the variance of $\xi$ | @sec:brp-criticality |
+| $m$ | the mean number of children | @sec:brp-criticality |
 | $q$ | the extinction probability | @sec:brp-criticality |
 | $W_n$, $W$ | the ratio $Z_n/m^n$ and its limit | @sec:brp-martingale |
 | $\hat p_k$ | the size-biased law | @sec:brp-martingale |

@@ -31,6 +31,10 @@ Let $x_1, \ldots, x_n$ be integers with $x_i \ge -1$ and $x_1 + \cdots + x_n = -
 Let $h_i = x_1 + \cdots + x_i$ for $0 \le i \le n$, and $h_{n + i} = h_i - 1$, so that the $h_i$ continue the walk by a second round. The shift by $r$ has the partial sums $h_{r + i} - h_r$ for $1 \le i \le n$. It has the property exactly when $h_{r+i} \ge h_r$ for $1 \le i < n$. For $r < r + i < n$ this says that $h_r$ is at most each later value of the first round. For $r + i = n + l$ with $0 \le l < r$ it says $h_l - 1 \ge h_r$, so $h_r$ is less than each earlier value. Both hold together exactly when $r$ is the first place where $h_0, \ldots, h_{n-1}$ has its minimum.
 :::
 
+::: pitfall pit:brp-cycle-steps (Steps down of more than one)
+The condition $x_i \ge -1$ is necessary. The numbers $(-2, 1)$ have the sum $-1$. Both shifts, $(-2, 1)$ and $(1, -2)$, reach $-1$ for the first time at $n = 2$. In the proof, a step of $-2$ can jump over $-1$, so "never at $-1$ before $n$" is not the same as "never below $0$ before $n$".
+:::
+
 ::: proposition prop:brp-dwass (Dwass's formula)
 For each offspring distribution and each $n \ge 1$,
 $$ \mathbb{P}(N = n) = \frac1n \, \mathbb{P}(S_n = n - 1) . $$
@@ -52,7 +56,7 @@ The sum of these numbers is $q$, which is 1 for $m \le 1$. For $m < 1$ the mean 
 $S_n$ has the Poisson law with the mean $mn$ (P1, @thm:jd-poisson-sum), so $\frac1n \mathbb{P}(S_n = n - 1) = \frac1n e^{-mn} \frac{(mn)^{n-1}}{(n-1)!}$. The other claims hold for the total progeny in general.
 :::
 
-@fig:brp-borel compares the law with simulated families. At $m = 1$ the tail is heavy. Stirling's formula gives $\mathbb{P}(N = n) \approx \frac{1}{\sqrt{2\pi}} n^{-3/2}$ for large $n$. So $N$ is finite almost surely, but its mean is infinite, and $\mathbb{P}(N > 1000) = 0.0252$.
+@fig:brp-borel compares the law with simulated families. At $m = 1$ the tail is heavy. Stirling's formula (N1, @thm:stirling) gives $\mathbb{P}(N = n) \approx \frac{1}{\sqrt{2\pi}} n^{-3/2}$ for large $n$. So $N$ is finite almost surely, but its mean is infinite, and $\mathbb{P}(N > 1000) = 0.0252$.
 
 ::: figure fig:brp-borel {fig=p4-brp-borel width=1.0 panels=2}
 The Borel law. (a) For $m = 0.5$: the probabilities of $N = 1, \ldots, 8$ (bars) and the fractions in 10 000 simulated families (dots). (b) The tails $\mathbb{P}(N > n)$ on logarithmic scales. For $m = 0.5$ and $0.9$ the curves bend down. For $m = 1$ the curve is nearly a line of slope $-\frac12$. For $m = 1.2$ it flattens at $1 - q = 0.314$.

@@ -94,8 +94,11 @@ Compute the extinction probability of Lotka's law by the iteration of @alg:brp-e
 The generating function $f$ is convex on $[0, 1]$, so $f(s) \le p_0 + (1 - p_0) s$. Prove in Lean, with `ConvexOn`, that a convex function on $[0, 1]$ lies below its chord:
 
 ```lean
+import Mathlib
+
 theorem below_chord (f : ℝ → ℝ) (hf : ConvexOn ℝ (Set.Icc 0 1) f)
     {s : ℝ} (hs : s ∈ Set.Icc (0 : ℝ) 1) :
-    f s ≤ (1 - s) * f 0 + s * f 1
+    f s ≤ (1 - s) * f 0 + s * f 1 := by
+  sorry
 ```
 :::

@@ -46,6 +46,8 @@ The condition $m = 1$ with a finite variance is what the proof uses, and no thir
 (a) The product $n \, \mathbb{P}(Z_n > 0)$ for two critical laws. It tends to $2/\sigma^2$, which is 1 for the geometric law and 2 for the law $p_0 = p_2 = \frac12$. (b) The law $p_0 = p_2 = \frac12$ in 20 000 simulated lines: the values $Z_{100}/50$ of the lines that are alive at $n = 100$, with the density $e^{-x}$.
 :::
 
+In panel (b) $407$ of the 20 000 simulated lines are alive at $n = 100$. The exact probability $0.01879$ predicts $376$, with a standard deviation of $19$. Their mean size is $58.7$, and the exact mean is $1/0.01879 = 53.2$. So the whole population at $n = 100$ descends from about two percent of the founders.
+
 The lemma holds for all $s$, not only for $s = 0$, so it gives more than the mean. It gives the limit law of the size.
 
 ::: proposition prop:brp-yaglom (Yaglom's law)

@@ -3243,3 +3243,93 @@
     vi: [các quá trình Lévy]
   home: P4/05-poisson-processes/07-ppp-levy
   prerequisites: [compound-poisson-process, brownian-motion]
+- id: offspring-distribution
+  term:
+    en: offspring distribution
+    vi: phân phối số con
+  forms:
+    en: [offspring distributions, offspring law, offspring laws]
+    vi: [luật số con]
+  home: P4/08-branching-processes/02-brp-criticality
+  prerequisites: [branching-process, probability-generating-function]
+- id: subcritical-branching-process
+  term:
+    en: subcritical branching process
+    vi: quá trình phân nhánh dưới tới hạn
+  forms:
+    en: [subcritical branching processes, subcritical process]
+    vi: [quá trình dưới tới hạn]
+  home: P4/08-branching-processes/02-brp-criticality
+  prerequisites: [offspring-distribution, extinction-probability]
+- id: critical-branching-process
+  term:
+    en: critical branching process
+    vi: quá trình phân nhánh tới hạn
+  forms:
+    en: [critical branching processes]
+    vi: [các quá trình phân nhánh tới hạn]
+  home: P4/08-branching-processes/02-brp-criticality
+  prerequisites: [offspring-distribution, extinction-probability]
+- id: supercritical-branching-process
+  term:
+    en: supercritical branching process
+    vi: quá trình phân nhánh trên tới hạn
+  forms:
+    en: [supercritical branching processes, supercritical process]
+    vi: [quá trình trên tới hạn]
+  home: P4/08-branching-processes/02-brp-criticality
+  prerequisites: [offspring-distribution, extinction-probability]
+- id: size-biased-law
+  term:
+    en: size-biased law
+    vi: luật lệch theo kích thước
+  forms:
+    en: [size-biased laws, size-biased distribution]
+    vi: [phân phối lệch theo kích thước]
+  home: P4/08-branching-processes/04-brp-martingale
+  prerequisites: [offspring-distribution]
+- id: kesten-stigum-theorem
+  term:
+    en: Kesten-Stigum theorem
+    vi: định lý Kesten-Stigum
+  forms:
+    en: [theorem of Kesten and Stigum]
+    vi: [định lý của Kesten và Stigum]
+  home: P4/08-branching-processes/04-brp-martingale
+  prerequisites: [supercritical-branching-process, size-biased-law, supermartingale]
+- id: total-progeny
+  term:
+    en: total progeny
+    vi: tổng số con cháu
+  forms:
+    en: [total progenies]
+    vi: [tổng số thành viên của dòng]
+  home: P4/08-branching-processes/05-brp-progeny
+  prerequisites: [offspring-distribution]
+- id: multitype-branching-process
+  term:
+    en: multitype branching process
+    vi: quá trình phân nhánh nhiều loại
+  forms:
+    en: [multitype branching processes, multitype Galton-Watson process]
+    vi: [quá trình Galton-Watson nhiều loại]
+  home: P4/08-branching-processes/06-brp-multitype
+  prerequisites: [offspring-distribution]
+- id: reed-frost-model
+  term:
+    en: Reed-Frost model
+    vi: mô hình Reed-Frost
+  forms:
+    en: [Reed-Frost epidemic, Reed-Frost epidemics]
+    vi: [dịch Reed-Frost]
+  home: P4/08-branching-processes/07-brp-epidemics
+  prerequisites: [branching-process, coupling]
+- id: basic-reproduction-number
+  term:
+    en: basic reproduction number
+    vi: số sinh sản cơ bản
+  forms:
+    en: [basic reproduction numbers]
+    vi: [hệ số lây nhiễm cơ bản]
+  home: P4/08-branching-processes/07-brp-epidemics
+  prerequisites: [reed-frost-model]

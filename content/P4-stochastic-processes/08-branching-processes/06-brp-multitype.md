@@ -43,10 +43,14 @@ The set $H$ of the $z$ with $z \cdot u = c$ is finite. From each $z \in H$ a typ
 ::: example ex:brp-two-types (Two groups that infect each other)
 Let the numbers of children be independent Poisson variables with the means
 $$ M = \begin{pmatrix} 0.9 & 0.6 \\ 0.2 & 0.5 \end{pmatrix} . $$
-The characteristic polynomial is $\lambda^2 - 1.4 \lambda + 0.33$, with the roots $1.1$ and $0.3$. So $\rho = 1.1 > 1$, and $u = (3, 1)$. Each type by itself would die out, since $0.9 < 1$ and $0.5 < 1$, but together they can survive. An individual of type 2 has only $0.7$ children on average, and still it can found an infinite line. The iteration gives $q_1 = 0.7909$ and $q_2 = 0.9227$. In the long run both types are equally frequent, because $(1, 1) M = 1.1 \, (1, 1)$.
+For example, a person of type 1 infects a Poisson number of people with the mean $1.5$, and each of them is of type 1 with probability $0.6$, independently (P1, @exr:dl-poisson-thinning). The characteristic polynomial is $\lambda^2 - 1.4 \lambda + 0.33$, with the roots $1.1$ and $0.3$. So $\rho = 1.1 > 1$, and $u = (3, 1)$. Each type by itself would die out, since $0.9 < 1$ and $0.5 < 1$, but together they can survive. An individual of type 2 has only $0.7$ children on average, and still it can found an infinite line. The iteration gives $q_1 = 0.7909$ and $q_2 = 0.9227$. In the long run both types are equally frequent, because $(1, 1) M = 1.1 \, (1, 1)$.
 :::
 
 The last sentence uses the other half of the theory. If $\rho > 1$, $M$ is primitive and $v > 0$ is the row vector with $vM = \rho v$ and $v \cdot u = 1$, then $Z_n / \rho^n \to W v$ almost surely with one random number $W \ge 0$. Kesten and Stigum proved that $\mathbb{P}(W > 0) > 0$ if and only if $\mathbb{E}[\xi^{(i)}_j \log^+ \xi^{(i)}_j] < \infty$ for all $i, j$ [@kestenstigum1966]. We do not prove this.
+
+::: pitfall pit:brp-primitive (A mean matrix that is not primitive)
+Let the numbers of children be independent Poisson variables with the means $M = \begin{pmatrix} 1.2 & 0.3 \\ 0 & 0.5 \end{pmatrix}$. The largest eigenvalue is $1.2 > 1$, but an individual of type 2 has only children of type 2, with the mean $0.5$. So $q_2 = 1$, while $q_1 < 1$. No power of $M$ has a positive entry in the lower left corner. If $M$ is not primitive, one number $\rho$ does not decide for all types.
+:::
 
 ::: check chk:brp-multitype
 1. An individual of type 1 has one child of type 2, and an individual of type 2 has 0 or 2 children of type 1, with probability $\frac12$ each. Is $M$ primitive? Does the line die out?
