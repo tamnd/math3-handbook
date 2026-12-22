@@ -7770,10 +7770,10 @@
 - id: gluing-varieties
   term:
     en: gluing of varieties
-    vi: dán các đa tạp
+    vi: phép dán các đa tạp
   forms:
     en: [gluings of varieties]
-    vi: [phép dán các đa tạp]
+    vi: [các phép dán đa tạp]
   home: G7/12-spaces-with-functions/04-vspc-gluing
   prerequisites: [prevariety]
   mathlib: none
@@ -7793,7 +7793,7 @@
     vi: đa tạp đại số trừu tượng
   forms:
     en: [abstract varieties]
-    vi: [các đa tạp đại số trừu tượng]
+    vi: [các đa tạp đại số trừu tượng, đa tạp trừu tượng, các đa tạp trừu tượng]
   home: G7/12-spaces-with-functions/04-vspc-gluing
   prerequisites: [separated-prevariety]
   mathlib: none
@@ -7810,10 +7810,10 @@
 - id: normalization-of-variety
   term:
     en: normalization of a variety
-    vi: chuẩn hóa của một đa tạp
+    vi: phép chuẩn hóa của một đa tạp
   forms:
     en: [normalizations of varieties]
-    vi: [chuẩn hóa của các đa tạp]
+    vi: [phép chuẩn hóa của các đa tạp]
   home: G7/12-spaces-with-functions/06-vspc-normal
   prerequisites: [normal-variety, finite-morphism, integral-closure]
   mathlib: none
@@ -7823,17 +7823,17 @@
     vi: thương theo một nhóm hữu hạn
   forms:
     en: [quotients by finite groups]
-    vi: [thương theo các nhóm hữu hạn]
+    vi: [thương theo các nhóm hữu hạn, thương của đa tạp theo một nhóm hữu hạn]
   home: G7/12-spaces-with-functions/07-vspc-quotients
   prerequisites: [abstract-variety, group-action, finite-morphism]
   mathlib: none
 - id: algebraic-line-bundle
   term:
     en: algebraic line bundle
-    vi: phân thớ đường thẳng đại số
+    vi: phân thớ đường đại số
   forms:
     en: [algebraic line bundles]
-    vi: [các phân thớ đường thẳng đại số]
+    vi: [các phân thớ đường đại số]
   home: G7/12-spaces-with-functions/08-vspc-line-bundles
   prerequisites: [abstract-variety, gluing-varieties]
   mathlib: none

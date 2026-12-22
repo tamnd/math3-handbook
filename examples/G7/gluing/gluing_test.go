@@ -32,6 +32,18 @@ func TestEqualWeights(t *testing.T) {
 	}
 }
 
+// Even sign changes on A^3 have the invariants x^2, y^2, z^2 and xyz, all sign changes only the squares.
+func TestSignChanges(t *testing.T) {
+	even := [][]int{{0, 0, 2}, {0, 2, 0}, {1, 1, 1}, {2, 0, 0}}
+	if got := sorted(Invariants([]int{2, 2}, [][]int{{1, 1, 0}, {0, 1, 1}})); !same(got, even) {
+		t.Errorf("even: %v", got)
+	}
+	all := [][]int{{0, 0, 2}, {0, 2, 0}, {2, 0, 0}}
+	if got := sorted(Invariants([]int{2, 2, 2}, [][]int{{1, 0, 0}, {0, 1, 0}, {0, 0, 1}})); !same(got, all) {
+		t.Errorf("all: %v", got)
+	}
+}
+
 // Each invariant monomial of degree at most twice the order is a product of kept ones.
 func TestProducts(t *testing.T) {
 	n, w := []int{2, 3}, [][]int{{1, 0, 1}, {1, 2, 0}}

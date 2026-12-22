@@ -8,7 +8,7 @@ A map of the earth in an atlas is flat, and no page shows the whole globe. The a
 Two copies of the affine line, glued outside their origins in two ways. With $s = 1/t$ the result is $\mathbb{P}^1$. With $s = t$ the result is a line with two origins $o_1$ and $o_2$.
 :::
 
-If we glue by $s = t$, we get a line with two origins, which no projective space contains. So we also need a rule for the good gluings.
+No projective space contains the line with two origins. So we also need a rule for the good gluings.
 
 Why should we leave the surrounding space? If we remove the singular points of a curve by algebra, or divide a surface by a group of symmetries, the answer is a ring for each affine piece. The pieces must then be put together. In 1946 André Weil defined "abstract varieties" in this way.
 

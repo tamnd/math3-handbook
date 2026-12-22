@@ -217,10 +217,10 @@ The sets $gU$ with $g \in G$ are affine and open, and they contain $gO = O$. By 
 *Part 4.* The proof of part 4 of @thm:vspc-quotient used only that the fibres are the orbits and part 3, which is now the definition. So it holds here.
 :::
 
-::: solution exr:vspc-cyclic-invariants
-For $n \ge 2$ the program returns $(1, 1)$, $(n, 0)$ and $(0, n)$. These are $w = xy$, $u = x^n$ and $v = y^n$, with the relation $uv = w^n$. For $n = 1$ it returns $x$ and $y$, and there is no relation.
+::: solution exr:vspc-sign-invariants
+The input is $n = (2, 2)$ with the rows $(1, 1, 0)$ and $(0, 1, 1)$. The program returns $(2, 0, 0)$, $(0, 2, 0)$, $(0, 0, 2)$ and $(1, 1, 1)$. With $u = x^2$, $v = y^2$, $w = z^2$ and $m = xyz$ we have $m^2 = uvw$. The ring $k[x, y, z]$ is finite over the invariants, so they have dimension $3$. The kernel of the map from the polynomial ring in $u, v, w, m$ is therefore a prime ideal of height $1$. It contains $m^2 - uvw$, which is irreducible because $uvw$ is not a square. So there is no other relation.
 
-For the second action $x^ay^b$ is invariant if and only if $n$ divides $a + b$. The program finds the $n + 1$ monomials of degree $n$.
+For all sign changes the generators are $x^2, y^2, z^2$, with no relation, and the quotient is $\mathbb{A}^3$.
 :::
 
 ::: solution exr:vspc-lean

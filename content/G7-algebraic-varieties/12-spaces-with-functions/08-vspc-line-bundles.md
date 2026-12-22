@@ -50,7 +50,7 @@ Let $n \ge 1$ and $d \in \mathbb{Z}$. For $F \in S_d$ the functions $s_i = F/x_i
 The functions $F/x_i^d$ are regular on $U_i$, and they satisfy @eq:vspc-section. If all are $0$, then $F = 0$. Conversely, let $(s_i)$ be a section. In the field $k(x_0, \dots, x_n)$ we have $x_i^ds_i = x_i^d(x_j/x_i)^ds_j = x_j^ds_j$. So $F = x_i^ds_i$ does not depend on $i$. The regular functions on $U_i$ are the quotients of a form by a power of $x_i$ of the same degree. So $F$ is a quotient of a polynomial by a power of $x_0$, and also one by a power of $x_1$. Since $x_0$ and $x_1$ are different primes of the unique factorization domain $S$, $F$ is a polynomial. It is homogeneous of degree $d$, so $F \in S_d$, and $F = 0$ if $d < 0$.
 :::
 
-For $n = 1$ the space has dimension $d + 1$ for $d \ge 0$. A section of $\mathcal{O}(d)$ that is not $0$ has $d$ zeros, counted with multiplicity (@fig:vspc-bundles). For $n = 0$ the proposition is false: every line bundle on a point has a space of sections of dimension $1$.
+For $n = 1$ the space has dimension $d + 1$ for $d \ge 0$. A section of $\mathcal{O}(d)$ that is not $0$ has $d$ zeros, counted with multiplicity (@fig:vspc-bundles).
 
 ::: figure fig:vspc-bundles {fig=g7-vspc-bundles width=0.95}
 Sections of $\mathcal{O}(1)$ and $\mathcal{O}(2)$ on $\mathbb{P}^1$, on both pages, with real points. Above, $s_0 = 1 - t$ and $s_1 = s - 1$ have the common zero $t = s = 1$. Below, $s_0 = t - t^2$ and $s_1 = s - 1$.

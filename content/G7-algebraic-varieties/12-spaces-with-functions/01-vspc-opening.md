@@ -2,7 +2,7 @@
 title: A curve without an ambient space
 ---
 
-What is left of a projective curve when we forget the space around it? The points are left. The closed sets are left: they are the finite sets and the whole curve. And on each open set the regular functions are left. The claim of this chapter is that this is enough.
+What is left of an irreducible projective curve when we forget the space around it? The points are left. The closed sets are left: they are the finite sets and the whole curve. And on each open set the regular functions are left. The claim of this chapter is that this is enough.
 
 ## The line, from two pages
 
