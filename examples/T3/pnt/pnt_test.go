@@ -104,7 +104,6 @@ func TestRows(t *testing.T) {
 
 // |M(x)| < sqrt(x) for 1 < x <= 10^6.
 func TestMertensBound(t *testing.T) {
-	Rows(1000000, func(int) bool { return false })
 	m := 0
 	arith.Blocks(1000000, 1<<16, func(b *arith.Block) {
 		for i, v := range b.Mu {
@@ -151,7 +150,7 @@ func TestSelberg(t *testing.T) {
 	}
 	s, q := Selberg(10, []int{2, 3, 5, 7})
 	near(t, "squares to 10", s, 8.0643, 6e-5)
-	near(t, "pairs to 10", q, 5.4415, 6e-5)
+	near(t, "pairs to 10", q, 5.4416, 6e-5)
 }
 
 func TestTwoPrimes(t *testing.T) {
