@@ -1,0 +1,11 @@
+key: witt1937a
+type: article
+authors: [Ernst Witt]
+title: "Treue Darstellung Liescher Ringe"
+journal: "Journal für die reine und angewandte Mathematik"
+volume: 177
+year: 1937
+pages: 152-160
+doi: 10.1515/crll.1937.177.152
+open: false
+note: Builds the enveloping algebra of a Lie algebra over a field on the ordered tuples of basis elements, shows that the free Lie algebra lies in the free associative algebra, and finds the dimensions of its homogeneous parts.
