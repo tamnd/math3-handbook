@@ -1,0 +1,12 @@
+key: rademacher1922
+type: article
+authors: [Hans Rademacher]
+title: Einige Sätze über Reihen von allgemeinen Orthogonalfunktionen
+journal: Mathematische Annalen
+volume: 87
+number: 1-2
+year: 1922
+pages: 112-138
+doi: 10.1007/BF01458040
+open: false
+note: In German. Proves that an orthogonal series converges almost everywhere if the squares of its coefficients, times the square of the logarithm of the index, have a finite sum. Introduces the functions that now carry the name of the author.
