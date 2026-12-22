@@ -11,7 +11,8 @@ permissions:
 
 concurrency:
   group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  # A run of main always ends: with many merges an hour each run was cancelled by the next one. Only the newest waits.
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 env:
   PANDOC_VERSION: "3.14"
