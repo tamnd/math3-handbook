@@ -589,7 +589,7 @@ volumes:
     budget: 450
     prerequisites: [A6, F6]
     msc: ["18G", "20J", "13D", "18E"]
-    status: planned
+    status: writing
   - code: A11
     title: Algebraic Groups
     slug: algebraic-groups
