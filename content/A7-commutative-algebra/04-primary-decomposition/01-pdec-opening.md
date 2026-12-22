@@ -12,7 +12,7 @@ Both generators lie in $(x)$ and in $(x^2, y)$, which gives one inclusion. For t
 
 The first piece $(x)$ is a prime: it is the ideal of the line. The second piece $(x^2, y)$ is primary with the radical $(x, y)$, by A4, @def:noeth-primary. Its quotient $k[x, y]/(x^2, y) \cong k[x]/(x^2)$ has the basis $1, x$. A polynomial $f$ lies in $(x^2, y)$ exactly when $f(0, 0) = 0$ and $\partial f / \partial x (0, 0) = 0$. So the second piece is a point at the origin that remembers one derivative, in the direction of the $x$-axis.
 
-Together, @eq:pdec-opening says that $f \in I$ exactly when $f$ vanishes on the line $x = 0$ and its derivative across the line vanishes at the origin. The line carries an extra point, and this point is not on the line as a set, only as a condition of first order. Geometers call it an *embedded point* (@fig:pdec-opening).
+Together, @eq:pdec-opening says that $f \in I$ exactly when $f$ vanishes on the line $x = 0$ and its derivative across the line vanishes at the origin. The extra point adds nothing to the line as a set, only a condition of first order. Geometers call it an *embedded point* (@fig:pdec-opening).
 
 ## A second decomposition
 
@@ -34,7 +34,7 @@ A4, @thm:noeth-lasker-noether proves that every proper ideal of a Noetherian rin
 2. the piece with the radical $(x)$ is $(x)$ itself;
 3. the piece with the radical $(x, y)$ changes from one decomposition to the next.
 
-This chapter proves that the first two facts hold for every ideal of a Noetherian ring, and explains the third. A4, @sec:noeth-primary promised that the radicals in a shortest decomposition depend only on $I$. @sec:pdec-first-uniqueness proves it, and @sec:pdec-associated finds these radicals inside $A/I$ as the associated primes. @sec:pdec-embedded shows that the components at the minimal primes, such as $(x)$, are unique. The others, such as $(x^2, y)$, sit at embedded primes, and they are not. @sec:pdec-modules extends the theory to modules, and @sec:pdec-computing computes decompositions of monomial ideals.
+This chapter proves the first two facts for every ideal of a Noetherian ring, and explains the third. @sec:pdec-first-uniqueness fixes the radicals, and @sec:pdec-associated finds them inside $A/I$. @sec:pdec-embedded shows that the components at the minimal primes are unique, and the others need not be.
 
 ::: check chk:pdec-opening
 1. Show that $x^2 y^5 \in (x) \cap (x^2, y)$ and write it in $(x^2, xy)$.

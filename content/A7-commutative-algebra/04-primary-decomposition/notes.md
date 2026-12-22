@@ -14,4 +14,4 @@ In Mathlib [@mathlib2026] a primary ideal is `Ideal.IsPrimary`, with `Ideal.isPr
 
 ## Other books
 
-[@atiyahmacdonald1969, Chapter 4] treats primary decomposition and both uniqueness theorems without chain conditions, and [@atiyahmacdonald1969, Chapter 7] adds the Noetherian case. [@eisenbud1995, Chapter 3] starts from associated primes, as we do, and works with modules throughout. [@matsumura1986, Section 6] treats associated primes and primary decomposition of modules in a few pages.
+[@atiyahmacdonald1969, Chapter 4] treats primary decomposition and both uniqueness theorems without chain conditions, and [@atiyahmacdonald1969, Chapter 7] adds the Noetherian case. [@eisenbud1995, Chapter 3] starts from associated primes and works with modules throughout. [@matsumura1986, Section 6] treats associated primes and primary decomposition of modules in a few pages.

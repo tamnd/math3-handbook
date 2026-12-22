@@ -44,19 +44,19 @@ If $a/1 \in S^{-1}\mathfrak{q}_i$, then $ta \in \mathfrak{q}_i$ for some $t \in 
 
 The proof uses no chain condition. @exr:pdec-second-uniqueness extends the theorem from one isolated prime to a set of primes closed under going down. For $I = (x^2, xy)$ and $\mathfrak{p} = (x)$, the element $s = y$ lies outside $(x)$, and $y \cdot x = xy \in I$. So $x \in \iota^{-1}(I A_{(x)})$, and @eq:pdec-isolated gives the component $(x)$ in every decomposition.
 
-For a prime $\mathfrak{p}$, the ideal $\mathfrak{p}^n$ has the single minimal prime $\mathfrak{p}$. So in every minimal primary decomposition of $\mathfrak{p}^n$ the $\mathfrak{p}$-primary component is isolated, and it equals $\iota^{-1}(\mathfrak{p}^n A_{\mathfrak{p}}) = \mathfrak{p}^{(n)}$. This is the sense in which the symbolic power is the $\mathfrak{p}$-primary part of $\mathfrak{p}^n$. On the cone of @prop:pdec-power-not-primary, $\mathfrak{p}^2 = \mathfrak{p}^{(2)} \cap \mathfrak{m}^2$ with $\mathfrak{p}^{(2)} = (x)$.
+The ideal $\mathfrak{p}^n$ has the single minimal prime $\mathfrak{p}$, so its $\mathfrak{p}$-primary component is isolated and equals $\iota^{-1}(\mathfrak{p}^n A_{\mathfrak{p}}) = \mathfrak{p}^{(n)}$. On the cone of @prop:pdec-power-not-primary, $\mathfrak{p}^2 = \mathfrak{p}^{(2)} \cap \mathfrak{m}^2$ with $\mathfrak{p}^{(2)} = (x)$.
 
 ## Embedded components move
 
 At an embedded prime $\mathfrak{p}_i$, localization keeps the pieces at the primes inside $\mathfrak{p}_i$ as well. For $I = (x^2, xy)$ and $\mathfrak{m} = (x, y)$, nothing is thrown away, since $(x) \subseteq \mathfrak{m}$: $I A_{\mathfrak{m}} = (x) A_{\mathfrak{m}} \cap (x^2, y) A_{\mathfrak{m}}$. The piece at the origin is then not fixed, and @eq:pdec-opening-a gives infinitely many choices when $k$ is infinite.
 
-The choices are not arbitrary. For any $\mathfrak{p}_i$, put $S = A \setminus \mathfrak{p}_i$ and let $\mathfrak{q}_i$ be a component at $\mathfrak{p}_i$. The argument of the proof shows that $\iota^{-1}(I A_{\mathfrak{p}_i})$ is the intersection of the $\mathfrak{q}_j$ with $\mathfrak{p}_j \subseteq \mathfrak{p}_i$, so it depends only on $I$. For $(x^2, xy)$ at $(x, y)$ it is $I$ itself, and every choice of $\mathfrak{q}_2$ must satisfy $(x) \cap \mathfrak{q}_2 = I$.
+The choices are not arbitrary. For any $\mathfrak{p}_i$, the argument of the proof shows that $\iota^{-1}(I A_{\mathfrak{p}_i})$ is the intersection of the $\mathfrak{q}_j$ with $\mathfrak{p}_j \subseteq \mathfrak{p}_i$, so it depends only on $I$. For $(x^2, xy)$ at $(x, y)$ it is $I$ itself, and every choice of $\mathfrak{q}_2$ must satisfy $(x) \cap \mathfrak{q}_2 = I$.
 
 ## The geometric reading
 
 Over a Noetherian ring, @prop:pdec-isolated-minimal turns a decomposition into a picture.
 
-1. The isolated primes are the generic points of the irreducible components of $V(I)$. Their components are fixed, and each one records how $I$ looks near the generic point of its component.
+1. The isolated primes are the generic points of the irreducible components of $V(I)$. Their components are fixed.
 2. An embedded prime is a closed irreducible set $V(\mathfrak{p}_i)$ that lies inside a component. It adds no points to $V(I)$. It records extra conditions that $I$ imposes along $V(\mathfrak{p}_i)$, such as a derivative at the origin.
 3. The radicals, isolated and embedded, are the associated primes of $A/I$, so they depend only on $I$. The embedded components are not fixed. They have a fixed radical, and they meet the other pieces in a fixed ideal.
 

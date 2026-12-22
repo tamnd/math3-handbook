@@ -86,7 +86,7 @@ for j, c := range comps {
 return ass
 ```
 
-By @prop:pdec-ass-decomposition the list is $\operatorname{Ass}(A/I)$, and by @prop:pdec-isolated-minimal the isolated ones are the minimal primes of $I$. For a monomial ideal these minimal primes are also the output of @alg:prsp-components. The test of the package checks the list against the primes among the $\operatorname{rad}(I : m)$, by @alg:pdec-colon.
+By @prop:pdec-ass-decomposition the list is $\operatorname{Ass}(A/I)$, and by @prop:pdec-isolated-minimal the isolated ones are the minimal primes of $I$, the output of @alg:prsp-components.
 
 ## Three examples
 
@@ -106,7 +106,7 @@ The splitting tree of $(xy, xz, yz)$. A node $J$ with a generator $uv$ splits in
 The zero set of $(xy, xz, yz)$ in $\mathbb{R}^3$: the three coordinate axes. Each axis is the zero set of one component of @eq:pdec-three-lines, for example the $z$-axis of $(x, y)$.
 :::
 
-The staircase of a monomial ideal of $k[x, y]$ shows the splitting. @fig:pdec-staircase compares $(x^2, xy)$ with its components $(x)$ and $(x^2, y)$, and with the other choice $(x, y)^2$ at the origin. A monomial lies in $I$ exactly when it lies in both components, in each decomposition.
+@fig:pdec-staircase shows the splitting of $(x^2, xy)$ on staircases, with the other choice $(x, y)^2$ at the origin too.
 
 ::: figure fig:pdec-staircase {fig=a7-pdec-staircase width=0.95}
 Staircases in $k[x, y]$, with the monomial $x^a y^b$ at $(a, b)$ and the monomials of each ideal shaded. From left to right: $(x)$, $(x^2, y)$, $(x, y)^2$, and $(x^2, xy)$. The last region is the overlap of the first with the second, and also of the first with the third.

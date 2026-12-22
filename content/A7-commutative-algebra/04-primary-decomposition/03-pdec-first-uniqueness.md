@@ -32,16 +32,16 @@ Let $I = \mathfrak{q}_1 \cap \dots \cap \mathfrak{q}_r$ be a minimal primary dec
 ::: proof
 An element $a$ satisfies $ax \in I$ exactly when $ax \in \mathfrak{q}_i$ for every $i$. So $(I : x) = \bigcap_i (\mathfrak{q}_i : x)$. The radical of a finite intersection is the intersection of the radicals, and @lem:pdec-colon-primary gives the radical of each $(\mathfrak{q}_i : x)$. Hence
 $$ \operatorname{rad}(I : x) = \bigcap_{i \,:\, x \notin \mathfrak{q}_i} \mathfrak{p}_i . $$ {#eq:pdec-radical-colon}
-where an empty intersection means $A$.
+Here an empty intersection means $A$.
 
 Suppose that $\operatorname{rad}(I : x) = \mathfrak{p}$ is prime. Then $\mathfrak{p} \neq A$, so the intersection in @eq:pdec-radical-colon is over a set $T \neq \emptyset$. If $\mathfrak{p}$ contained no $\mathfrak{p}_i$ with $i \in T$, we could pick $a_i \in \mathfrak{p}_i \setminus \mathfrak{p}$ for each $i \in T$. Their product lies in every $\mathfrak{p}_i$ with $i \in T$, so in $\mathfrak{p}$, and this contradicts the primality of $\mathfrak{p}$. So $\mathfrak{p} \supseteq \mathfrak{p}_i$ for some $i \in T$. Also $\mathfrak{p} \subseteq \mathfrak{p}_i$, so $\mathfrak{p} = \mathfrak{p}_i$.
 
 Conversely, fix $i$. By part 2 of @def:pdec-minimal-decomposition there is an $x_i \in \bigcap_{j \neq i} \mathfrak{q}_j$ with $x_i \notin \mathfrak{q}_i$. In @eq:pdec-radical-colon only the index $i$ survives, so $\operatorname{rad}(I : x_i) = \mathfrak{p}_i$.
 :::
 
-@exr:pdec-first-uniqueness writes out the steps. The proof uses no chain condition. It also shows that the condition of minimality matters. In the wasteful decomposition $(x) \cap (x^2, y) \cap (x, y)^2$ the radical $(x, y)$ appears twice.
+@exr:pdec-first-uniqueness writes out the steps. The proof uses no chain condition. Minimality matters: in the wasteful decomposition above, the radical $(x, y)$ appears twice.
 
-This keeps the promise of A4, @sec:noeth-primary. The radicals in a minimal decomposition depend only on $I$, while the pieces themselves need not, as @eq:pdec-opening-a shows. The primes $\mathfrak{p}_i$ are called the primes *belonging to* $I$. Over a Noetherian ring @sec:pdec-associated finds them as the associated primes of the module $A/I$.
+This keeps the promise of A4, @sec:noeth-primary. The pieces themselves need not be fixed, as @eq:pdec-opening-a shows. The primes $\mathfrak{p}_i$ are called the primes *belonging to* $I$. Over a Noetherian ring @sec:pdec-associated finds them as the associated primes of the module $A/I$.
 
 ::: example ex:pdec-colon-xy (The quotients of $(x^2, xy)$)
 Let $I = (x^2, xy)$ in $k[x, y]$. For a monomial $m = x^a y^b$ the quotient is
@@ -80,7 +80,7 @@ for j, g := range I {
 return Minimalize(q) // a generator 1 means that m lies in I and (I : m) = (1)
 ```
 
-The test of the package runs @thm:pdec-first-uniqueness backwards. For each monomial $m$ that divides the least common multiple of the generators, it computes the radical of $(I : m)$ and keeps the primes. It finds the same primes as the decomposition of @sec:pdec-computing. @exr:pdec-monomial-witness shows that these monomials suffice.
+The test of the package uses @thm:pdec-first-uniqueness as a check. It keeps the primes among the $\operatorname{rad}(I : m)$ for the monomials $m$ that divide the least common multiple of the generators. These are the primes of the decomposition of @sec:pdec-computing, and @exr:pdec-monomial-witness shows that these $m$ suffice.
 
 ::: check chk:pdec-first-uniqueness
 1. Is $(12) = (4) \cap (6)$ a primary decomposition in $\mathbb{Z}$?

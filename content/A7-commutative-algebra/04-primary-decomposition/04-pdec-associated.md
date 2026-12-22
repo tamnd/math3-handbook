@@ -42,7 +42,7 @@ Let $A$ be Noetherian and $M$ an $A$-module. The set of the zero divisors on $M$
 Each element of $\mathfrak{p} = \operatorname{Ann}(x) \in \operatorname{Ass} M$ kills $x \neq 0$, so it is a zero divisor. Conversely, if $ax = 0$ with $x \neq 0$, then $a \in \operatorname{Ann}(x)$, which lies in an associated prime by @prop:pdec-ass-nonempty.
 :::
 
-@exr:pdec-zero-divisors asks for the details, and for an example where the chain condition fails. For $\mathbb{Z}/12$ the theorem says that the zero divisors are the classes in $(2) \cup (3)$ (@fig:pdec-zero-divisors). For $M = A/I$ with a minimal decomposition $I = \mathfrak{q}_1 \cap \dots \cap \mathfrak{q}_r$, it says that $a$ is a zero divisor mod $I$ exactly when $a \in \mathfrak{p}_1 \cup \dots \cup \mathfrak{p}_r$.
+@exr:pdec-zero-divisors gives an example where the chain condition fails. For $\mathbb{Z}/12$ the zero divisors are the classes in $(2) \cup (3)$ (@fig:pdec-zero-divisors). With @prop:pdec-ass-decomposition below, $a$ is a zero divisor mod $I$ exactly when $a$ lies in the union of the radicals of a minimal decomposition.
 
 ::: figure fig:pdec-zero-divisors {fig=a7-pdec-zero-divisors width=0.6}
 The twelve classes of $\mathbb{Z}/12$ on a circle. The classes in $(2)$ are $0, 2, 4, 6, 8, 10$, and those in $(3)$ are $0, 3, 6, 9$. Together they are the eight zero divisors on $\mathbb{Z}/12$, with $0$ among them. The other four classes $1, 5, 7, 11$ are the units.
