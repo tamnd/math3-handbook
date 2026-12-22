@@ -565,6 +565,9 @@ symbols:
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
     volume: A1
+    local:
+      - scope: A9/12-weyl-character-formula
+        meaning: the basis element of the group ring of the weight lattice for the weight mu, as e^mu
   - latex: '\bar{\mathbf{.}}'
     meaning: the complex conjugate of a vector, entry by entry
     concept: complex-conjugate
@@ -1226,6 +1229,8 @@ symbols:
         meaning: 'the derivative matrix of a map, as D Phi'
       - scope: G6/06-riemann-roch
         meaning: a divisor on a compact Riemann surface
+      - scope: A9/12-weyl-character-formula
+        meaning: the Weyl denominator, the product of e^(alpha/2) - e^(-alpha/2) over the positive roots
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1895,6 +1900,8 @@ symbols:
         meaning: the character of a representation V, as \chi_V; also a numbered character, as \chi_1
       - scope: N8/09-finite-abelian-groups
         meaning: the k-th character of Z/NZ, e^{2 pi i jk/N} at j, as \chi_k; \chi_0 is the trivial character of any group
+      - scope: A9
+        meaning: the infinitesimal character of a highest weight module of highest weight lambda, as chi_lambda
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -3628,6 +3635,8 @@ symbols:
         meaning: the center of the group algebra, as Z(C[G])
       - scope: A9
         meaning: the center Z(L) of a Lie algebra L, the elements x with [x, y] = 0 for every y
+      - scope: A9/12-weyl-character-formula
+        meaning: the center of the enveloping algebra of g, as Z(g)
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -5961,6 +5970,8 @@ symbols:
         meaning: a Lagrange expression E_i, the difference d/dt dL/dv^i - dL/dq^i along a curve
       - scope: C8/06-rigid-bodies
         meaning: the inertia ellipsoid, the points w with (I w) . w = 1
+      - scope: A9/12-weyl-character-formula
+        meaning: the ring of the formal sums of the e^mu with weights bounded above
   - latex: '. ; . \vdash . : .'
     meaning: the judgement that a term has a type in a global environment and a context
     volume: F7
@@ -6480,6 +6491,8 @@ symbols:
         meaning: the distortion of a random projection or of a subspace embedding, which keeps squared lengths within the factors 1 - eps and 1 + eps
       - scope: P4/03-harmonic-drift
         meaning: the least size of a negative drift
+      - scope: A9/12-weyl-character-formula
+        meaning: the sign of an element w of the Weyl group, its determinant, as epsilon(w)
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -8321,6 +8334,8 @@ symbols:
         meaning: half the sum of the positive roots
       - scope: N9/02-transport-characteristics
         meaning: the density of a substance that moves with a velocity field
+      - scope: A9/12-weyl-character-formula
+        meaning: the Weyl vector, half the sum of the positive roots
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -8836,6 +8851,8 @@ symbols:
     local:
       - scope: A8/10-frobenius-schur
         meaning: the Schur index of an irreducible character chi over a field F, as m_F(chi)
+      - scope: A9
+        meaning: the multiplicity of the weight mu in the irreducible module L(lambda), as m_lambda(mu)
   - latex: '\hat{f}(.)'
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
     concept: group-fourier-transform
@@ -9910,6 +9927,15 @@ symbols:
   - latex: '\Delta_h'
     meaning: the five-point Laplacian on a grid with the step h
     volume: N9
+  # A9 Lie Algebras, Chapter 12
+  - latex: '\operatorname{ch} .'
+    meaning: the formal character of a module V, as ch V
+    concept: formal-character
+    volume: A9
+  - latex: 'A_\nu'
+    meaning: the alternating sum of the terms epsilon(w) e^(w nu) over the elements w of the Weyl group
+    concept: weyl-denominator
+    volume: A9
   # N9 Partial Differential Equations, Chapter 4
   - latex: '\mathbb{R}^n_+'
     meaning: the open half-space of the points of R^n whose last coordinate is positive
