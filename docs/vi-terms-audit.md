@@ -2740,3 +2740,30 @@ D5 Chapter 4 (bounds) chose these words. The registry gives cận Singleton, mã
 | explicit good codes; algebraic curve | các mã tốt tường minh; đường cong đại số |
 | short words (of a random code, small weight) | các từ có trọng số nhỏ |
 | storage system; preprint | hệ thống lưu trữ; bản thảo |
+
+### 5.17 Partial differential equations (N9)
+
+The N9 front matter chose these words. The registry has no N9 concepts yet; it gives phương trình truyền nhiệt, toán tử Laplace, hàm Green, tính chất giá trị trung bình, phân bố ôn hòa, hàm làm trơn and định lý divergence, and the front matter follows it. When the N9 chapters make some of the words below registry concepts, the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| partial differential equation; model equation | phương trình đạo hàm riêng; phương trình mẫu |
+| wave equation; Laplace equation | phương trình sóng; phương trình Laplace |
+| elliptic, parabolic, hyperbolic | eliptic, parabolic, hyperbolic |
+| characteristic curve; method of characteristics | đường cong đặc trưng (đường đặc trưng); phương pháp đặc trưng |
+| maximum principle; energy method | nguyên lý cực đại; phương pháp năng lượng |
+| heat kernel; fundamental solution | nhân nhiệt; nghiệm cơ bản |
+| Poisson's formula; Kirchhoff's formula; Hopf-Lax formula | công thức Poisson; công thức Kirchhoff; công thức Hopf-Lax |
+| Perron's method; Cauchy-Kovalevskaya theorem | phương pháp Perron; định lý Cauchy-Kovalevskaya |
+| Weyl's law; Weyl's lemma | định luật Weyl, as in N4; bổ đề Weyl |
+| finite speed of propagation | tốc độ lan truyền hữu hạn |
+| scalar conservation law; shock; entropy condition | luật bảo toàn vô hướng; sóng xung kích; điều kiện entropy |
+| upwind scheme; Godunov's scheme; relaxation | lược đồ ngược gió; lược đồ Godunov; phương pháp giảm dư, as in C1 |
+| balance law | định luật cân bằng |
+| parabolic boundary; outward unit normal; half-space | biên parabolic; pháp tuyến đơn vị hướng ra ngoài; nửa không gian |
+| spherical harmonics | hàm điều hòa cầu |
+| Newtonian potential; viscosity solution; weak solution | thế Newton; nghiệm nhớt; nghiệm yếu |
+| well posed; free boundary; traveling front | đặt chỉnh, as C1 says đặt không chỉnh; biên tự do; sóng lan truyền |
+| Pitfall box; Link section | khung “Lỗi hay gặp”; mục “Liên kết”, as in the other volumes |
+| closure (of a volume) | các cuốn sách mà cuốn sách này dựa vào, trực tiếp hay gián tiếp |
+| Evolution Equations (N22) | Phương trình tiến hóa |
