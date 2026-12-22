@@ -6216,6 +6216,67 @@
   home: A7/05-integral-extensions/04-intx-going-up
   prerequisites: [lying-over]
 
+# A7 Commutative Algebra, Chapter 6: Hilbert's Nullstellensatz.
+- id: affine-algebra
+  term:
+    en: affine algebra
+    vi: đại số affine
+  forms:
+    en: [affine algebras, affine domain, affine domains]
+    vi: [miền affine]
+  home: A7/06-nullstellensatz/02-nlst-zariski
+  prerequisites: [multivariate-polynomial-ring, finite-algebra]
+  mathlib: Algebra.FiniteType
+- id: zariski-lemma
+  term:
+    en: Zariski's lemma
+    vi: bổ đề Zariski
+  home: A7/06-nullstellensatz/02-nlst-zariski
+  prerequisites: [affine-algebra, integral-extension]
+  mathlib: finite_of_finite_type_of_isJacobsonRing
+- id: hilbert-nullstellensatz
+  term:
+    en: Hilbert's Nullstellensatz
+    vi: định lý không điểm Hilbert
+  forms:
+    en: [Nullstellensatz, weak Nullstellensatz, strong Nullstellensatz]
+    vi: [định lý không điểm, định lý không điểm yếu, định lý không điểm mạnh]
+  home: A7/06-nullstellensatz/03-nlst-weak
+  prerequisites: [zariski-lemma, affine-variety, algebraically-closed-field]
+  mathlib: MvPolynomial.vanishingIdeal_zeroLocus_eq_radical
+- id: rabinowitsch-trick
+  term:
+    en: Rabinowitsch trick
+    vi: thủ thuật Rabinowitsch
+  home: A7/06-nullstellensatz/04-nlst-strong
+  prerequisites: [hilbert-nullstellensatz]
+- id: coordinate-ring
+  term:
+    en: coordinate ring
+    vi: vành tọa độ
+  forms:
+    en: [coordinate rings]
+    vi: [các vành tọa độ]
+  home: A7/06-nullstellensatz/04-nlst-strong
+  prerequisites: [affine-variety, quotient-ring]
+- id: noether-normalization
+  term:
+    en: Noether normalization
+    vi: chuẩn hóa Noether
+  home: A7/06-nullstellensatz/05-nlst-normalization
+  prerequisites: [affine-algebra, finite-algebra, algebraically-independent]
+  mathlib: exists_finite_inj_algHom_of_fg
+- id: jacobson-ring
+  term:
+    en: Jacobson ring
+    vi: vành Jacobson
+  forms:
+    en: [Jacobson rings, Hilbert ring, Hilbert rings]
+    vi: [các vành Jacobson]
+  home: A7/06-nullstellensatz/07-nlst-jacobson
+  prerequisites: [prime-ideal, maximal-ideal]
+  mathlib: IsJacobsonRing
+
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field
   term:
@@ -6602,6 +6663,82 @@
     vi: [các dây nghiệm]
   home: A9/06-root-space-decomposition/07-rtsp-strings
   prerequisites: [lie-algebra-root, coroot]
+- id: root-system
+  term:
+    en: root system
+  forms:
+    en: [root systems]
+  home: A9/07-root-systems/02-rsys-axioms
+  prerequisites: [inner-product, householder-reflection]
+  mathlib: RootPairing.IsRootSystem
+- id: root-system-rank
+  term:
+    en: rank of a root system
+  forms:
+    en: [rank of the root system, ranks of root systems]
+  home: A9/07-root-systems/02-rsys-axioms
+  prerequisites: [root-system, dimension]
+- id: dual-root-system
+  term:
+    en: dual root system
+  forms:
+    en: [dual root systems, dual of a root system]
+  home: A9/07-root-systems/02-rsys-axioms
+  prerequisites: [root-system, coroot]
+  mathlib: RootPairing.flip
+- id: root-system-base
+  term:
+    en: base of a root system
+  forms:
+    en: [base of the root system, bases of a root system]
+  home: A9/07-root-systems/05-rsys-bases
+  prerequisites: [root-system, basis]
+  mathlib: RootPairing.Base
+- id: simple-root
+  term:
+    en: simple root
+  forms:
+    en: [simple roots]
+  home: A9/07-root-systems/05-rsys-bases
+  prerequisites: [root-system-base]
+- id: positive-root
+  term:
+    en: positive root
+  forms:
+    en: [positive roots, negative root, negative roots]
+  home: A9/07-root-systems/05-rsys-bases
+  prerequisites: [root-system-base]
+  mathlib: RootPairing.Base.IsPos
+- id: weyl-chamber
+  term:
+    en: Weyl chamber
+  forms:
+    en: [Weyl chambers, fundamental chamber]
+  home: A9/07-root-systems/06-rsys-chambers
+  prerequisites: [root-system, root-system-base, equivalence-relation]
+- id: root-height
+  term:
+    en: height of a root
+  forms:
+    en: [height of the root, heights of the roots]
+  home: A9/07-root-systems/07-rsys-heights
+  prerequisites: [root-system-base, positive-root]
+  mathlib: RootPairing.Base.height
+- id: root-lattice
+  term:
+    en: root lattice
+  forms:
+    en: [root lattices]
+  home: A9/07-root-systems/07-rsys-heights
+  prerequisites: [root-system-base]
+- id: irreducible-root-system
+  term:
+    en: irreducible root system
+  forms:
+    en: [irreducible root systems]
+  home: A9/07-root-systems/08-rsys-irreducible
+  prerequisites: [root-system]
+  mathlib: RootPairing.IsIrreducible
 # A9 Lie Algebras, Chapter 10: the universal enveloping algebra and the PBW theorem.
 - id: universal-enveloping-algebra
   term:

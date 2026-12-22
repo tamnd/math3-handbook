@@ -12,7 +12,7 @@ Eberhard Hopf found the strong maximum principle for equations with variable coe
 
 ## Where it goes
 
-Chapter 4 solves the Dirichlet problem, with the Poisson formula for balls and then with Perron's method for general sets. Chapter 5 proves mean values and a maximum principle for the heat equation. Chapter 7 defines weak derivatives, and there @thm:plp-weyl is the first theorem about weak solutions. Chapter 8 finds solutions with the least energy and shows that they are smooth.
+Chapter 4 solves the Dirichlet problem, with the Poisson formula for balls and then with Perron's method for general sets. Chapter 5 proves mean values and a maximum principle for the heat equation. Chapter 7 finds the eigenfunctions of the Laplacian in a space of integrable functions, and @thm:plp-weyl shows that they are smooth. Chapter 8 finds solutions with the least energy.
 
 ## Other books
 

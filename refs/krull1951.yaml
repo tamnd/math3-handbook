@@ -1,0 +1,12 @@
+key: krull1951
+type: article
+authors: [Wolfgang Krull]
+title: Jacobsonsche Ringe, Hilbertscher Nullstellensatz, Dimensionstheorie
+journal: Mathematische Zeitschrift
+volume: 54
+number: 4
+year: 1951
+pages: 354-387
+doi: 10.1007/BF01238035
+open: false
+note: Introduces the rings in which every prime ideal is an intersection of maximal ideals, named after Jacobson, and proves the Nullstellensatz for them.
