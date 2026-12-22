@@ -10,7 +10,7 @@ This is a homomorphism by the definition of the product in $\hat G$. It is conti
 The values $\chi_k(j) = e^{2\pi i jk/8}$ for $\mathbb{Z}/8\mathbb{Z}$, each drawn as a hand that points in the direction $e^{2\pi i jk/8}$. The row $k = 3$ is the character $\chi_3$ of the group. The column $j = 2$ is the character $e_2$ of the dual group.
 :::
 
-::: theorem thm:pont-duality (Pontryagin duality)
+::: theorem thm:pont-duality (Pontryagin duality) {lean="none: Mathlib has the Pontryagin dual but not the duality theorem"}
 Let $G$ be an LCA group. The map $x \mapsto e_x$ is an isomorphism of topological groups from $G$ onto $\hat{\hat G}$.
 :::
 
@@ -40,7 +40,7 @@ Let $H$ be a closed subgroup of $G$, and let $\pi \colon G \to G/H$ be the proje
 $$ H^\perp = \{ \chi \in \hat G : \chi(x) = 1 \text{ for all } x \in H \} , $$ {#eq:pont-annihilator}
 a closed subgroup of $\hat G$.
 
-::: proposition prop:pont-subgroups (Subgroups and quotients)
+::: proposition prop:pont-subgroups (Subgroups and quotients) {lean="none: Mathlib has no annihilators of closed subgroups in the Pontryagin dual"}
 Let $H$ be a closed subgroup of the LCA group $G$.
 
 1. The map $\omega \mapsto \omega \circ \pi$ is an isomorphism of topological groups $\widehat{G/H} \cong H^\perp$.

@@ -6,7 +6,7 @@ Near the jump at $0$ the partial sums of the square wave $w$ overshoot $1$ (@fig
 $$ \operatorname{Si}(x) = \int_0^x \frac{\sin u}{u} \, du . $$
 Since $\operatorname{Si}' (x) = \frac{\sin x}{x}$, $\operatorname{Si}$ increases on $[0, \pi]$, decreases on $[\pi, 2\pi]$, and so on; its largest value on $[0, \infty)$ is $\operatorname{Si}(\pi) = 1.85194$, and $\operatorname{Si}(x) \to \frac{\pi}{2}$ as $x \to \infty$. Since $\hat w(n) = 0$ for even $n$, $S_{2m} w = S_{2m-1} w$, so we take $N = 2m - 1$.
 
-::: theorem thm:fejr-gibbs (The Gibbs phenomenon for the square wave)
+::: theorem thm:fejr-gibbs (The Gibbs phenomenon for the square wave) {lean="none: an analysis of the partial sums of the square wave; Mathlib has no Gibbs phenomenon"}
 Let $m \ge 1$ and $N = 2m - 1$.
 
 1. $S_N w(\theta) = \dfrac{2}{\pi} \displaystyle\int_0^\theta \frac{\sin 2mt}{\sin t} \, dt$ for $0 \le \theta \le \pi$.

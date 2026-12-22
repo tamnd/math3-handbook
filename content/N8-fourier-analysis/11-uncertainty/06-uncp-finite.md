@@ -6,7 +6,7 @@ On a finite group the natural size of a function is the number of points where i
 $$ \hat f(k) = \frac1N \sum_{j=0}^{N-1} f(j) \, e^{-2\pi i jk/N} , \qquad f(j) = \sum_{k=0}^{N-1} \hat f(k) \, e^{2\pi i jk/N} . $$ {#eq:uncp-dft}
 A constant factor in front of the transform does not change its support, so the results of this section hold for each normalization.
 
-::: theorem thm:uncp-donoho-stark (Donoho-Stark inequality)
+::: theorem thm:uncp-donoho-stark (Donoho-Stark inequality) {lean="none: Mathlib has no Donoho-Stark inequality"}
 Let $f : \mathbb{Z}/N\mathbb{Z} \to \mathbb{C}$ with $f \ne 0$. Then
 $$ |\operatorname{supp} f| \cdot |\operatorname{supp} \hat f| \ge N . $$ {#eq:uncp-donoho-stark}
 :::
@@ -17,7 +17,7 @@ $$ \max |f| \le |\operatorname{supp} \hat f| \, \max |\hat f| , \qquad \max |\ha
 Insert the second bound in the first and divide by $\max |f| > 0$.
 :::
 
-::: proposition prop:uncp-subgroups (Subgroups give equality)
+::: proposition prop:uncp-subgroups (Subgroups give equality) {lean="none: a computation of supports on a cyclic group; Mathlib has no supports of transforms on finite groups"}
 Let $d$ be a divisor of $N$, let $H = \{0, d, 2d, \dots, N - d\}$, and let $a, m \in \mathbb{Z}/N\mathbb{Z}$. The function $f(j) = e^{2\pi i jm/N} \, \mathbf{1}_H(j - a)$ has $|\operatorname{supp} f| = \frac Nd$ and $|\operatorname{supp} \hat f| = d$.
 :::
 

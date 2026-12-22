@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/02-fagr-characters.md
-source_hash: "2124f20a"
+source_hash: "ef779381"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Các số $\operatorname{Re} \chi_k(j) = \cos \frac{2\pi jk}{16}$ với $j = 0, 
 
 ## Tích của các nhóm
 
-::: proposition prop:fagr-product (Các đặc trưng của một tích)
+::: proposition prop:fagr-product (Các đặc trưng của một tích) {lean="none: Mathlib has no description of the characters of a product of finite abelian groups"}
 Cho $G$ và $H$ là các nhóm abel hữu hạn. Nếu $\chi$ và $\psi$ là các đặc trưng của $G$ và $H$, thì
 $$ (\chi \otimes \psi)(x, y) = \chi(x) \psi(y) $$ {#eq:fagr-product}
 là một đặc trưng của $G \times H$. Mỗi đặc trưng của $G \times H$ có dạng này với đúng một cặp $(\chi, \psi)$.

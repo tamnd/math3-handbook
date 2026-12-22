@@ -11,7 +11,7 @@ $$ \lVert f \rVert_{H^s}^2 = \sum_{n \in \mathbb{Z}} (1 + n^2)^s \, |\hat f(n)|^
 
 So $H^0(\mathbb{T}) = L^2(\mathbb{T})$, and $H^s(\mathbb{T}) \subseteq H^t(\mathbb{T})$ for $t < s$. By @thm:ltwo-riesz-fischer, $H^s(\mathbb{T})$ is the set of the $f$ for which $((1 + n^2)^{s/2} \hat f(n))$ lies in $\ell^2(\mathbb{Z})$, and it is a Hilbert space. For an integer $s$ it is the space of the functions with $s$ derivatives in $L^2$.
 
-::: proposition prop:ltwo-sobolev-derivatives (Sobolev spaces of integer order)
+::: proposition prop:ltwo-sobolev-derivatives (Sobolev spaces of integer order) {lean="none: Mathlib has no Sobolev spaces on the circle and no characterization by absolutely continuous derivatives"}
 Let $k \ge 1$ be an integer and $f \in L^2(\mathbb{T})$. Then $f \in H^k(\mathbb{T})$ if and only if $f$ equals almost everywhere a function $g \in C^{k-1}(\mathbb{T})$ such that $g^{(k-1)}$ is absolutely continuous on $[-\pi, \pi]$ and $g^{(k)} \in L^2(\mathbb{T})$. Then
 $$ \lVert f \rVert_{H^k}^2 = \sum_{j=0}^{k} \binom{k}{j} \lVert g^{(j)} \rVert_2^2 . $$ {#eq:ltwo-sobolev-norm}
 :::
@@ -28,7 +28,7 @@ Conversely, let $f \in H^1(\mathbb{T})$. Then $\sum n^2 |\hat f(n)|^2 < \infty$,
 
 Above order $\frac12$ the functions of $H^s(\mathbb{T})$ are continuous.
 
-::: theorem thm:ltwo-sobolev-embedding (Sobolev embedding on the circle)
+::: theorem thm:ltwo-sobolev-embedding (Sobolev embedding on the circle) {lean="none: Mathlib has no Sobolev spaces on the circle"}
 Let $s > \frac12$ and $f \in H^s(\mathbb{T})$. Then
 $$ \sum_{n \in \mathbb{Z}} |\hat f(n)| \le C_s \lVert f \rVert_{H^s} , \qquad C_s^2 = \sum_{n \in \mathbb{Z}} \frac{1}{(1 + n^2)^s} < \infty . $$
 So $S_N f$ converges absolutely and uniformly to a continuous function $g$, with $g = f$ almost everywhere and $|g(\theta)| \le C_s \lVert f \rVert_{H^s}$ for every $\theta$.

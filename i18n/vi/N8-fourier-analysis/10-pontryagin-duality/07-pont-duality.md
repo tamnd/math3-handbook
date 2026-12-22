@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu Pontryagin"
 source: content/N8-fourier-analysis/10-pontryagin-duality/07-pont-duality.md
-source_hash: "9b897306"
+source_hash: "0b375718"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$ e_x \colon \hat G \to \mathbb{T} , \qquad e_x(\chi) = \chi(x) . $$ {#eq:pont-
 Các giá trị $\chi_k(j) = e^{2\pi i jk/8}$ với $\mathbb{Z}/8\mathbb{Z}$, mỗi giá trị được vẽ thành một kim chỉ theo hướng $e^{2\pi i jk/8}$. Hàng $k = 3$ là đặc trưng $\chi_3$ của nhóm. Cột $j = 2$ là đặc trưng $e_2$ của nhóm đối ngẫu.
 :::
 
-::: theorem thm:pont-duality (Đối ngẫu Pontryagin)
+::: theorem thm:pont-duality (Đối ngẫu Pontryagin) {lean="none: Mathlib has the Pontryagin dual but not the duality theorem"}
 Cho $G$ là một nhóm LCA. Ánh xạ $x \mapsto e_x$ là một đẳng cấu nhóm tôpô từ $G$ lên $\hat{\hat G}$.
 :::
 
@@ -44,7 +44,7 @@ Cho $H$ là một nhóm con đóng của $G$, và cho $\pi \colon G \to G/H$ là
 $$ H^\perp = \{ \chi \in \hat G : \chi(x) = 1 \text{ với mọi } x \in H \} , $$ {#eq:pont-annihilator}
 một nhóm con đóng của $\hat G$.
 
-::: proposition prop:pont-subgroups (Nhóm con và nhóm thương)
+::: proposition prop:pont-subgroups (Nhóm con và nhóm thương) {lean="none: Mathlib has no annihilators of closed subgroups in the Pontryagin dual"}
 Cho $H$ là một nhóm con đóng của nhóm LCA $G$.
 
 1. Ánh xạ $\omega \mapsto \omega \circ \pi$ là một đẳng cấu nhóm tôpô $\widehat{G/H} \cong H^\perp$.

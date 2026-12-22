@@ -11,7 +11,7 @@ The function $|\xi|$ has no derivative at $0$, but $C_t$ and $S_t$ have derivati
 $$ C_t(\xi) = \sum_{j \ge 0} \frac{(-1)^j (2\pi t)^{2j}}{(2j)!} \, |\xi|^{2j} , \qquad S_t(\xi) = \sum_{j \ge 0} \frac{(-1)^j (2\pi)^{2j} t^{2j + 1}}{(2j + 1)!} \, |\xi|^{2j} . $$
 They contain only even powers of $|\xi|$, and $|\xi|^2 = \xi_1^2 + \dots + \xi_n^2$ is a polynomial. For $|\xi| \ge 1$ each derivative of $|\xi|$ of order at least $1$ is bounded. So each derivative of $C_t$ and $S_t$ in $\xi$ is bounded, uniformly for $|t| \le T$. Hence $C_t$ and $S_t$ are of temperate growth and act on $\mathcal{S}'(\mathbb{R}^n)$.
 
-::: theorem thm:fpde-wave (The wave equation)
+::: theorem thm:fpde-wave (The wave equation) {lean="none: Mathlib has no wave equation for tempered distributions"}
 Let $f, g \in \mathcal{S}'(\mathbb{R}^n)$.
 
 1. There is exactly one family $u(t) \in \mathcal{S}'(\mathbb{R}^n)$, $t \in \mathbb{R}$, with $u''(t) = \Delta u(t)$, $u(0) = f$ and $u'(0) = g$, such that $u(t)$ and $u'(t)$ are bounded families on each interval $[-T, T]$. It is given by $\hat u(t) = C_t \hat f + S_t \hat g$.
@@ -30,7 +30,7 @@ Part 2. Now $\hat u(\cdot, t) \in \mathcal{S}(\mathbb{R}^n)$, so $u(\cdot, t) \i
 
 ## One dimension
 
-::: proposition prop:fpde-dalembert (d'Alembert's formula)
+::: proposition prop:fpde-dalembert (d'Alembert's formula) {lean="none: Mathlib has no d'Alembert formula for the wave equation"}
 Let $n = 1$, let $f$ be of class $C^2$ and $g$ of class $C^1$ on $\mathbb{R}$. Then
 $$ u(x, t) = \frac{f(x + t) + f(x - t)}{2} + \frac12 \int_{x - t}^{x + t} g(y) \, dy $$ {#eq:fpde-dalembert}
 is of class $C^2$, and it is the only $C^2$ solution of $u_{tt} = u_{xx}$ on $\mathbb{R}^2$ with $u(x, 0) = f(x)$ and $u_t(x, 0) = g(x)$. For $f, g \in \mathcal{S}(\mathbb{R})$ it is the solution of @thm:fpde-wave.
@@ -52,7 +52,7 @@ For $t > 0$ the value $u(x, t)$ depends only on the data in $[x - t, x + t]$. So
 
 ## Energy
 
-::: proposition prop:fpde-wave-energy (The energy is constant)
+::: proposition prop:fpde-wave-energy (The energy is constant) {lean="none: Mathlib has no wave equation and no conservation of energy"}
 Let $f \in H^1(\mathbb{R}^n)$, $g \in L^2(\mathbb{R}^n)$, and let $u$ be the solution of @thm:fpde-wave. Then $u(t) \in H^1(\mathbb{R}^n)$ and $u'(t) \in L^2(\mathbb{R}^n)$ for each $t$, and the energy
 $$ E(t) = \frac12 \int_{\mathbb{R}^n} \big( |u'(t)|^2 + |\nabla u(t)|^2 \big) \, dx $$
 does not depend on $t$.
