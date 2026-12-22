@@ -20,7 +20,7 @@ $$ \frac1n \Big( \frac{1}{1 - f_n(s)} - \frac{1}{1 - s} \Big) \to \frac{\sigma^2
 ::: proof
 *One step.* For $s < 1$ put
 $$ g(s) = \frac{1}{1 - f(s)} - \frac{1}{1 - s} = \frac{f(s) - s}{(1 - s)(1 - f(s))} . $$
-As $s \uparrow 1$, $f'(s) \uparrow \mathbb{E}[\xi] = 1$ and $f''(s) \uparrow \mathbb{E}[\xi(\xi - 1)] = \sigma^2$, by monotone convergence. Put $f(s) = s + \frac{\sigma^2}{2} (1 - s)^2$ for $s > 1$. Then $f$ has two continuous derivatives on $(0, \infty)$, and Taylor's theorem at the point 1 (N1, @thm:taylor-lagrange) gives, for $0 < s < 1$, $f(s) = s + \frac12 f''(\theta) (1 - s)^2$ with $s < \theta < 1$. Then
+As $s \uparrow 1$, $f'(s) \uparrow \mathbb{E}[\xi] = 1$ and $f''(s) \uparrow \mathbb{E}[\xi(\xi - 1)] = \sigma^2$, by monotone convergence. Put $f(s) = s + \frac{\sigma^2}{2} (1 - s)^2$ for $s > 1$. Then $f$ has two continuous derivatives on $(0, \infty)$, and Taylor's theorem at the point 1 (@thm:taylor-lagrange) gives, for $0 < s < 1$, $f(s) = s + \frac12 f''(\theta) (1 - s)^2$ with $s < \theta < 1$. Then
 $$ g(s) = \tfrac12 f''(\theta) \, \frac{1 - s}{1 - f(s)} \to \tfrac12 \sigma^2 \qquad (s \uparrow 1) , $$
 because $\frac{1 - f(s)}{1 - s} \to f'(1) = 1$. The function $g$ is continuous on $[0, 1)$ and has a finite limit at 1, so it is bounded.
 
@@ -61,7 +61,7 @@ Let $a = \frac{\sigma^2}{2}$ and $u > 0$, and put $s_n = e^{-u/n}$. Then $n (1 -
 $$ \mathbb{E}\big[ e^{-u Z_n/n} \,\big|\, Z_n > 0 \big] = \frac{f_n(s_n) - f_n(0)}{1 - f_n(0)} = 1 - \frac{1 - f_n(s_n)}{1 - f_n(0)} \to 1 - \frac{a}{1/u + a} = \frac{1}{1 + a u} . $$
 This is $\mathbb{E}[e^{-uY}]$ for an exponential variable $Y$ with the mean $a$.
 
-It remains to pass from these means to probabilities. Let $Y_n$ have the law of $Z_n/n$ given $Z_n > 0$. We know $\mathbb{E}[h(e^{-Y_n})] \to \mathbb{E}[h(e^{-Y})]$ for $h(y) = y^k$, $k = 0, 1, 2, \ldots$, so for each polynomial $h$. Each continuous $h$ on $[0, 1]$ is a uniform limit of polynomials (N3, @thm:sw-weierstrass), so the convergence holds for it too. For $x > 0$ and $0 < \delta < x$ take a continuous $h$ with values in $[0, 1]$ that is 1 on $[0, e^{-x}]$ and $0$ on $[e^{-(x - \delta)}, 1]$. Then
+It remains to pass from these means to probabilities. Let $Y_n$ have the law of $Z_n/n$ given $Z_n > 0$. We know $\mathbb{E}[h(e^{-Y_n})] \to \mathbb{E}[h(e^{-Y})]$ for $h(y) = y^k$, $k = 0, 1, 2, \ldots$, so for each polynomial $h$. Each continuous $h$ on $[0, 1]$ is a uniform limit of polynomials (@thm:sw-weierstrass), so the convergence holds for it too. For $x > 0$ and $0 < \delta < x$ take a continuous $h$ with values in $[0, 1]$ that is 1 on $[0, e^{-x}]$ and $0$ on $[e^{-(x - \delta)}, 1]$. Then
 $$ \limsup_n \mathbb{P}(Y_n > x) \le \lim_n \mathbb{E}[h(e^{-Y_n})] = \mathbb{E}[h(e^{-Y})] \le \mathbb{P}(Y \ge x - \delta) . $$
 In the same way $\liminf_n \mathbb{P}(Y_n > x) \ge \mathbb{P}(Y > x + \delta)$. Let $\delta \to 0$: the law of $Y$ has no atoms. For $x = 0$ both sides are 1.
 :::

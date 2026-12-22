@@ -1,12 +1,12 @@
 ---
 title: Tính Markov và luật Blumenthal
 source: content/P4-stochastic-processes/11-brownian-paths/02-bpth-blumenthal.md
-source_hash: "55bc1cdd"
+source_hash: "e08811c7"
 translator: agent
 reviewed_by: ""
 ---
 
-Theo P3, @thm:brown-invariance, chuyển động sau một thời điểm $s$ là một chuyển động Brown mới, độc lập với quỹ đạo tính đến $s$. Bây giờ ta cho phép nhìn vào khoảnh khắc đầu tiên sau $s$.
+Theo @thm:brown-invariance, chuyển động sau một thời điểm $s$ là một chuyển động Brown mới, độc lập với quỹ đạo tính đến $s$. Bây giờ ta cho phép nhìn vào khoảnh khắc đầu tiên sau $s$.
 
 ::: definition def:bpth-right-filtration (Giới hạn phải của bộ lọc)
 Với một chuyển động Brown $B$, đặt $\mathcal{F}_t = \sigma(B_u : u \le t)$ và
@@ -26,15 +26,15 @@ Cho $B$ là một chuyển động Brown và $s \ge 0$. Khi đó $W_t = B_{s+t} 
 :::
 
 ::: proof
-Theo P3, @thm:brown-invariance, $W$ là một chuyển động Brown. Để chứng minh tính độc lập, cho $A \in \mathcal{F}_{s+}$, cho $t_1, \ldots, t_m \ge 0$, và cho $f \colon \mathbb{R}^m \to \mathbb{R}$ là một hàm liên tục bị chặn. Đặt $s_n = s + \frac1n$ và $W^n_t = B_{s_n + t} - B_{s_n}$. Quá trình $W^n$ là một chuyển động Brown độc lập với $\mathcal{F}_{s_n}$, và $A \in \mathcal{F}_{s_n}$. Vậy
+Theo @thm:brown-invariance, $W$ là một chuyển động Brown. Để chứng minh tính độc lập, cho $A \in \mathcal{F}_{s+}$, cho $t_1, \ldots, t_m \ge 0$, và cho $f \colon \mathbb{R}^m \to \mathbb{R}$ là một hàm liên tục bị chặn. Đặt $s_n = s + \frac1n$ và $W^n_t = B_{s_n + t} - B_{s_n}$. Quá trình $W^n$ là một chuyển động Brown độc lập với $\mathcal{F}_{s_n}$, và $A \in \mathcal{F}_{s_n}$. Vậy
 $$ \mathbb{E}\big[\mathbf{1}_A \, f(W^n_{t_1}, \ldots, W^n_{t_m})\big] = \mathbb{P}(A) \, \mathbb{E}\big[f(W^n_{t_1}, \ldots, W^n_{t_m})\big] = \mathbb{P}(A) \, \mathbb{E}\big[f(W_{t_1}, \ldots, W_{t_m})\big] , $$
 vì $W^n$ và $W$ có cùng phân phối. Hầu chắc chắn quỹ đạo liên tục, nên $W^n_{t_i} \to W_{t_i}$ với mỗi $i$. Theo định lý hội tụ bị trội,
 $$ \mathbb{E}\big[\mathbf{1}_A \, f(W_{t_1}, \ldots, W_{t_m})\big] = \mathbb{P}(A) \, \mathbb{E}\big[f(W_{t_1}, \ldots, W_{t_m})\big] . $$ {#eq:bpth-markov-test}
 
-Cho $F \subseteq \mathbb{R}^m$ là một tập đóng khác rỗng, và đặt $f_k(x) = \max(0, 1 - k \operatorname{dist}(x, F))$. Các hàm này liên tục bị chặn, và chúng giảm về $\mathbf{1}_F$. Vậy @eq:bpth-markov-test đúng khi thay $f$ bởi $\mathbf{1}_F$, cũng theo định lý hội tụ bị trội. Các biến cố $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$, với mọi họ hữu hạn thời điểm và mọi tập đóng $F$, tạo thành một π-hệ, và chúng sinh ra $\sigma(W_t : t \ge 0)$. Theo P3, @thm:indep-pi-system, $\mathcal{F}_{s+}$ và $\sigma(W_t : t \ge 0)$ độc lập.
+Cho $F \subseteq \mathbb{R}^m$ là một tập đóng khác rỗng, và đặt $f_k(x) = \max(0, 1 - k \operatorname{dist}(x, F))$. Các hàm này liên tục bị chặn, và chúng giảm về $\mathbf{1}_F$. Vậy @eq:bpth-markov-test đúng khi thay $f$ bởi $\mathbf{1}_F$, cũng theo định lý hội tụ bị trội. Các biến cố $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$, với mọi họ hữu hạn thời điểm và mọi tập đóng $F$, tạo thành một π-hệ, và chúng sinh ra $\sigma(W_t : t \ge 0)$. Theo @thm:indep-pi-system, $\mathcal{F}_{s+}$ và $\sigma(W_t : t \ge 0)$ độc lập.
 :::
 
-Chứng minh dùng tính liên tục phải của các quỹ đạo ở một bước: các số gia sau $s_n$ tiến tới các số gia sau $s$. Tại $s = 0$, tương lai là toàn bộ quỹ đạo, và quá khứ tính đến $0+$ là một phần của nó. Vậy $\mathcal{F}_{0+}$ độc lập với chính nó. Đây là **luật 0-1 Blumenthal** [@blumenthal1957], mà P3 phát biểu không chứng minh (P3, @prop:brown-blumenthal).
+Chứng minh dùng tính liên tục phải của các quỹ đạo ở một bước: các số gia sau $s_n$ tiến tới các số gia sau $s$. Tại $s = 0$, tương lai là toàn bộ quỹ đạo, và quá khứ tính đến $0+$ là một phần của nó. Vậy $\mathcal{F}_{0+}$ độc lập với chính nó. Đây là **luật 0-1 Blumenthal** [@blumenthal1957], mà P3 phát biểu không chứng minh (@prop:brown-blumenthal).
 
 ::: theorem thm:bpth-blumenthal (Luật 0-1 Blumenthal)
 Cho $B$ là một chuyển động Brown. Mỗi biến cố trong $\mathcal{F}_{0+}$ có xác suất $0$ hoặc $1$. Mỗi biến ngẫu nhiên nhận giá trị trong $[-\infty, \infty]$ và đo được đối với $\mathcal{F}_{0+}$ thì hầu chắc chắn là hằng số.
