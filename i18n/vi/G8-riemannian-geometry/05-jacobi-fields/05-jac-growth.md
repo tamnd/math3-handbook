@@ -46,7 +46,7 @@ Vậy nếu $K \le 0$, thì $\exp_p$ không bao giờ làm ngắn một vectơ. 
 $$ | d(\exp_p)_v(w) | \ge |w| . $$ {#eq:jac-expanding}
 Từ đó Chương 8 suy ra rằng $\exp_p$ là một phủ nếu $M$ đầy đủ với $K \le 0$.
 
-*Giả thiết là chặt.* Trong $\mathbb{R}^n$, đẳng thức xảy ra với mọi $t$. Trên một mặt cầu có bán kính $a$ lớn, độ cong $\frac{1}{a^2}$ nhỏ tùy ý, nhưng $|J| = a \sin\frac{t}{a} < t$, và tại $a\pi$ có một điểm liên hợp. Nếu đẳng thức xảy ra trong @eq:jac-growth tại $t = b$, thì hàm lồi $|J|$ là $t|w|$ trên $[0, b]$. Theo @eq:jac-convex, ở đó $\langle R_\gamma J, J \rangle = 0$. Nhưng độ cong có thể âm ở những điểm gần $\gamma$ tùy ý (@exr:jac-linear-growth).
+*Giả thiết là chặt.* Trong $\mathbb{R}^n$, đẳng thức xảy ra với mọi $t$. Trên một mặt cầu có bán kính $a$ đủ lớn, độ cong $\frac{1}{a^2}$ nhỏ tùy ý, nhưng $|J| = a \sin\frac{t}{a} < t$, và tại $a\pi$ có một điểm liên hợp. Nếu đẳng thức xảy ra trong @eq:jac-growth tại $t = b$, thì hàm lồi $|J|$ là $t|w|$ trên $[0, b]$. Theo @eq:jac-convex, ở đó $\langle R_\gamma J, J \rangle = 0$. Nhưng độ cong có thể âm ở những điểm gần $\gamma$ tùy ý (@exr:jac-linear-growth).
 
 Với một hằng số $k$ khác thay cho $0$, có các cận tương tự theo $\mathrm{sn}_k$, cả cận trên và cận dưới (Chương 9).
 

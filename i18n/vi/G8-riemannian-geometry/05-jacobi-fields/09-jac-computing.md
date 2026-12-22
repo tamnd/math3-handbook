@@ -17,7 +17,7 @@ Trong một bản đồ, phương trình đường trắc địa, các trường
 2. Tính tensor $R$ tại điểm hiện tại bằng @alg:rcur-riemann, và ma trận đối xứng $r_{ab} = R(E_b, v, v, E_a)$.
 3. Áp dụng quy tắc Runge-Kutta cho hệ
 $$ \dot{x}^k = v^k , \quad \dot{v}^k = -\Gamma^k_{ij} v^i v^j , \quad \dot{E}_a^k = -\Gamma^k_{ij} v^i E_a^j , \quad \dot{A} = B , \quad \dot{B} = -rA . $$ {#eq:jac-program}
-4. Trả về $x, v, E_a, A, B$ tại thời gian $t$.
+4. Trả về $x, v, E_a, A, B$ tại thời điểm $t$.
 :::
 
 ```go file=examples/G8/jacobi/jacobi.go region=integrate
@@ -69,7 +69,7 @@ Ma trận $B$ là $A'$. Đẳng thức $B^{\mathsf{T}} A = A^{\mathsf{T}} B$ c�
 1. Đặt $h = b/N$, và tính $A(h)$. Ở đó $\det A > 0$ nếu $h$ nhỏ.
 2. Với $i = 1, 2, \dots$, đi một bước từ $ih$ đến $(i+1)h$, cho đến khi $\det A$ đổi dấu.
 3. Chia đôi trong bước này. Với mỗi thời gian thử $m \in [0, h]$, đi một bước có độ dài $m$ từ trạng thái tại $ih$. Dừng khi khoảng ngắn hơn $10^{-12}$.
-4. Trả về thời gian. Nếu không có lần đổi dấu nào cho đến $b$, hãy báo điều đó.
+4. Trả về thời điểm tìm được. Nếu không có lần đổi dấu nào cho đến $b$, hãy báo điều đó.
 :::
 
 ```go file=examples/G8/jacobi/jacobi.go region=conjugate
@@ -100,18 +100,18 @@ func Conjugate(g Metric, x, v []float64, end float64, n int) (float64, bool) {
 ```
 
 ::: pitfall pit:jac-even (Bội chẵn)
-Theo @eq:jac-order, định thức đổi dấu tại $t_0$ chỉ khi bội là số lẻ. Trên $S^3$, ta có $\det A = \sin^2 t$. Thuật toán đi qua điểm liên hợp tại $\pi$ và không báo gì, mặc dù chương trình tìm được $|\det A(\pi)| < 10^{-18}$. Vậy “không đổi dấu” không phải là một chứng minh rằng không có điểm liên hợp. Trong số chiều $2$, bội luôn là $1$, và phép thử này đáng tin nếu các bước ngắn.
+Theo @eq:jac-order, định thức đổi dấu tại $t_0$ chỉ khi bội là số lẻ. Trên $S^3$, ta có $\det A = \sin^2 t$. Thuật toán đi qua điểm liên hợp tại $\pi$ và không báo gì, mặc dù chương trình tìm được $|\det A(\pi)| < 10^{-18}$. Vậy “không đổi dấu” không phải là một chứng minh rằng không có điểm liên hợp. Với số chiều $2$, bội luôn là $1$, và phép thử này đáng tin nếu các bước ngắn.
 :::
 
 ## Phép thử
 
-Với độ cong hằng, ma trận $A$ khớp với $\mathrm{sn}_k(t) \cdot 1$ cho đến $t = 2$ với sai số dưới $6 \cdot 10^{-10}$, trong các số chiều $2$ và $3$. Với ellipsoid tròn xoay của @ex:jac-spheroid có $c = 2$, điểm liên hợp đầu tiên trên xích đạo được tìm thấy tại $6.28318531$, tức là $2\pi$. Trong $\mathbb{C}P^2$, định thức khớp với $\sin^3 t \cos t$ (@eq:jac-cpn) với sai số không quá $4 \cdot 10^{-9}$, và điểm liên hợp đầu tiên ở $1.570796$. Các hằng số của @lem:jac-wronskian thay đổi ít hơn $10^{-9}$ cho đến $t = 2$, trên một ellipsoid tròn xoay, trên một mặt cầu Berger và trên $\mathbb{C}P^2$.
+Với độ cong hằng, ma trận $A$ khớp với $\mathrm{sn}_k(t) \cdot 1$ cho đến $t = 2$ với sai số dưới $6 \cdot 10^{-10}$, với các số chiều $2$ và $3$. Với ellipsoid tròn xoay của @ex:jac-spheroid có $c = 2$, điểm liên hợp đầu tiên trên xích đạo được tìm thấy tại $6.28318531$, tức là $2\pi$. Trong $\mathbb{C}P^2$, định thức khớp với $\sin^3 t \cos t$ (@eq:jac-cpn) với sai số không quá $4 \cdot 10^{-9}$, và điểm liên hợp đầu tiên ở $1.570796$. Các hằng số của @lem:jac-wronskian thay đổi ít hơn $10^{-9}$ cho đến $t = 2$, trên một ellipsoid tròn xoay, trên một mặt cầu Berger và trên $\mathbb{C}P^2$.
 
 ## Quỹ tích liên hợp của một điểm trên ellipsoid
 
 Các tọa độ $\varphi, \theta$ không dùng được tại các cực. Vậy với ellipsoid $\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1$, chương trình đi theo đường trắc địa $\gamma = (x, y, z)$ trong $\mathbb{R}^3$. Gia tốc là bội của $m = (\frac{x}{a^2}, \frac{y}{b^2}, \frac{z}{c^2})$ giữ cho đường cong nằm trên mặt:
 $$ \gamma'' = -\frac{\frac{x'^2}{a^2} + \frac{y'^2}{b^2} + \frac{z'^2}{c^2}}{|m|^2} \, m , \qquad K = \frac{1}{a^2 b^2 c^2 |m|^4} , \qquad f'' + Kf = 0 . $$ {#eq:jac-ellipsoid}
-Ellipsoid là compact, nên mỗi đường trắc địa chạy với mọi thời gian (@thm:rgeo-geodesic-flow). Vì $K$ có một giá trị nhỏ nhất dương, $f$ có một không điểm trên đó (xem @exr:jac-hundred). Không điểm đầu tiên $\rho(\alpha)$ theo hướng $\alpha$ cho điểm $c(\alpha)$ của quỹ tích liên hợp. Theo @eq:jac-envelope, các điểm lùi là các lần đổi dấu của $\rho'$.
+Ellipsoid là compact, nên mỗi đường trắc địa chạy với mọi thời gian (@thm:rgeo-geodesic-flow). Vì $K$ có một giá trị nhỏ nhất dương, $f$ có một không điểm trên đường trắc địa đó (xem @exr:jac-hundred). Không điểm đầu tiên $\rho(\alpha)$ theo hướng $\alpha$ cho điểm $c(\alpha)$ của quỹ tích liên hợp. Theo @eq:jac-envelope, các điểm lùi ứng với các lần đổi dấu của $\rho'$.
 
 ```go file=examples/G8/jacobi/ellipsoid.go region=locus
 

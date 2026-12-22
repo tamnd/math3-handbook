@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:jac-volume
-1. Ma trận $U = \frac{1}{a} \cot\frac{t}{a}$ nhân với ma trận đơn vị, và $\theta = \big( a \sin\frac{t}{a} \big)^{n-1}$.
+1. Ta có $U = \frac{1}{a} \cot\frac{t}{a}$ nhân với ma trận đơn vị, và $\theta = \big( a \sin\frac{t}{a} \big)^{n-1}$.
 2. Hàm $\varphi = \theta^{1/(n-1)}$ lõm với $\varphi = t + O(t^2)$ gần $0$. Vậy nó nằm dưới tiếp tuyến $t$ của nó tại $0$.
 3. Các trị riêng là số thực, nên $\operatorname{tr} U^2$ là một tổng các bình phương $\mu_a^2$. Với một phép quay góc $90^\circ$, ta có $\operatorname{tr} U^2 = -2$.
 :::
@@ -81,7 +81,7 @@ Gọi $s$ là độ dài của phần của $\gamma'$ tiếp xúc với $S^2$. V
 :::
 
 ::: solution exr:jac-wronskian
-Liên thông này là mêtric, nên
+Liên thông ở đây là liên thông mêtric, nên
 $$ \big( \langle J', V \rangle - \langle J, V' \rangle \big)' = \langle J'', V \rangle + \langle J', V' \rangle - \langle J', V' \rangle - \langle J, V'' \rangle = -\langle R_\gamma J, V \rangle + \langle J, R_\gamma V \rangle = 0 $$
 theo @eq:jac-symmetric. Nếu $J$ và $V$ triệt tiêu tại cùng một điểm, thì hằng số bằng $0$, và $\langle J', V \rangle = \langle J, V' \rangle$ dọc theo toàn bộ $\gamma$.
 :::
@@ -149,7 +149,7 @@ vì phần pháp tuyến của $x''(0)$ là $\mathrm{II}(X, X)$. Vậy $p$ là m
 
     *Không phụ thuộc vào đường cong.* Nếu một đường cong $\tilde{c}$ có cùng hai đầu mút nằm gần $c$, thì ta cũng có $\tilde{c}([s_i, s_{i+1}]) \subset B_\rho(c(s_i))$. Các ánh xạ $\varphi_{s_i}$ và $\varphi_{s_{i+1}}$ trùng nhau gần $\tilde{c}(s_{i+1})$, theo tính cứng trên phần của giao hai hình cầu của chúng nối được với $c(s_{i+1})$. Vậy $\tilde{c}$ cho cùng kết quả ở điểm cuối. Do đó một phép đồng luân cố định hai đầu mút không làm đổi kết quả. Vì $M$ đơn liên, $\Phi(c(1)) = \varphi_{s_k}(c(1))$ chỉ phụ thuộc vào $c(1)$. Đây là một phép đẳng cự địa phương, và $\Phi = \varphi$ trên $U$, nhờ các đường cong trong $U$.
 2. Phần 1 với $\varphi^{-1}$ cho một phép đẳng cự địa phương $\Psi \colon M' \to M$. Ánh xạ $\Psi \circ \Phi$ là ánh xạ đồng nhất trên $U$, nên theo tính cứng, nó là ánh xạ đồng nhất của $M$. Tương tự, $\Phi \circ \Psi$ là ánh xạ đồng nhất. Không có điều kiện trên $M'$ thì điều này sai: với mặt phẳng $M$ và một xuyến phẳng $M'$, ánh xạ $\Phi$ là phép chiếu, và phép chiếu không đơn ánh.
-3. Cho $M = S^2$, và cho $M'$ là $S^2$ với một mêtric được thay đổi trong một đĩa nhỏ, sao cho $K$ không phải là hằng. Ánh xạ đồng nhất của một tập mở nằm ngoài đĩa là một phép đẳng cự. Một phép đẳng cự địa phương $\Phi \colon M \to M'$ sẽ có ảnh vừa mở vừa compact. Vậy $\Phi$ sẽ là toàn ánh, và $M'$ sẽ có $K = 1$ ở mọi nơi. Thay vào đó, Ambrose giả sử rằng $\varphi$ có một tính chất như @eq:jac-cartan dọc theo mọi đường trắc địa gãy khúc từ $p$. Cụ thể, các phép vận chuyển song song dọc theo các đường trắc địa gãy khúc tương ứng biến $R$ thành $R'$.
+3. Cho $M = S^2$, và cho $M'$ là $S^2$ với một mêtric được thay đổi trong một đĩa nhỏ, sao cho $K$ không phải là hằng. Ánh xạ đồng nhất của một tập mở nằm ngoài đĩa là một phép đẳng cự. Một phép đẳng cự địa phương $\Phi \colon M \to M'$ sẽ có ảnh vừa mở vừa compact. Vậy $\Phi$ sẽ là toàn ánh, và $M'$ sẽ có $K = 1$ ở mọi nơi. Thay vào đó, Ambrose giả sử rằng $\varphi$ có một tính chất như @eq:jac-cartan dọc theo mọi đường trắc địa gấp khúc từ $p$. Cụ thể, các phép vận chuyển song song dọc theo các đường trắc địa gấp khúc tương ứng biến $R$ thành $R'$.
 :::
 
 ::: solution exr:jac-hundred

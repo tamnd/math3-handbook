@@ -12,7 +12,7 @@ Trong chương này $R(X, Y)Z = \nabla_X \nabla_Y Z - \nabla_Y \nabla_X Z - \nab
 Hình quạt giữa hai đường trắc địa có góc $\varepsilon = \frac{1}{2}$. (a) Trên mặt cầu đơn vị, hình quạt khép lại tại điểm đối tâm. (b) Các hình quạt của ba mặt phẳng mô hình, được vẽ duỗi thẳng dọc theo đường giữa của chúng. Chiều cao tại $r$ là độ dài $\frac{1}{2} \sin r$, $\frac{1}{2} r$ hoặc $\frac{1}{2} \sinh r$ của cung tròn.
 :::
 
-Chương này tìm phương trình cho khoảng cách giữa các đường trắc địa gần nhau. Phương trình đó tuyến tính, và hệ số duy nhất của nó là độ cong. Vì thế độ cong quyết định ba điều: các đường trắc địa từ một điểm có gặp lại nhau không, các hình cầu lớn bao nhiêu, và mêtric nào trùng nhau gần một điểm.
+Chương này tìm phương trình cho khoảng cách giữa các đường trắc địa gần nhau. Phương trình đó tuyến tính, và hệ số duy nhất của nó là độ cong. Vì thế độ cong quyết định ba điều: các đường trắc địa từ một điểm có gặp lại nhau không, các hình cầu lớn bao nhiêu, và những mêtric nào trùng nhau gần một điểm.
 
 ## Mục tiêu
 

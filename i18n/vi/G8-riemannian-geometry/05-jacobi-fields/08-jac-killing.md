@@ -23,7 +23,7 @@ Lấy mêtric của @def:rmet-fubini-study, với $K$ từ $1$ đến $4$. Cho $
 $$ \gamma(t) = \pi(c(t)) , \qquad c(t) = \cos t \, z + \sin t \, w , \qquad |z| = |w| = 1 , \quad \langle z, w \rangle_{\mathbb{C}} = 0 , $$
 một đường trắc địa có tốc độ đơn vị (@ex:rgeo-cpn). Các ánh xạ unita của $\mathbb{C}^{n+1}$ tác động lên $\mathbb{C}P^n$ bằng các phép đẳng cự. Ta dùng những ánh xạ cố định $z$.
 
-*Quay $w$ bằng một pha.* Ánh xạ với $w \mapsto e^{is} w$ và cố định $w^\perp$ biến $c$ thành $\cos t \, z + \sin t \, e^{is} w$. Đạo hàm tại $s = 0$ là $\sin t \, iw$. Ta cần phần ngang của nó, nên ta trừ đi phần dọc theo vectơ đơn vị $ic = \cos t \, iz + \sin t \, iw$ của thớ:
+*Nhân $w$ với một pha.* Ánh xạ với $w \mapsto e^{is} w$ và cố định $w^\perp$ biến $c$ thành $\cos t \, z + \sin t \, e^{is} w$. Đạo hàm tại $s = 0$ là $\sin t \, iw$. Ta cần phần ngang của nó, nên ta trừ đi phần dọc theo vectơ đơn vị $ic = \cos t \, iz + \sin t \, iw$ của thớ:
 $$ \sin t \, iw - \sin^2 t \, (\cos t \, iz + \sin t \, iw) = \sin t \cos t \, (\cos t \, iw - \sin t \, iz) . $$ {#eq:jac-cpn-phase}
 Dấu ngoặc cuối cùng là một vectơ đơn vị. Vậy trường Jacobi này có độ dài $|\sin t \cos t| = \frac{1}{2} |\sin 2t|$.
 
@@ -59,7 +59,7 @@ Các trường $S$-Jacobi dọc theo $\gamma$ là các trường $\partial_s f(0
 ::: proof
 Cho $f$ là một họ như vậy. Như trong chứng minh của @thm:jac-equation, nó tồn tại trên $[0, b]$ với $|s|$ nhỏ, và $J = \partial_s f(0, t)$ là một trường Jacobi. Khi đó $J(0) = \sigma'(0) \in T_pS$ và $J'(0) = D_s \nu(0)$. Với một trường tiếp xúc $Y(s)$ của $S$ dọc theo $\sigma$, ta có $\langle \nu, Y \rangle = 0$. Vậy $\langle D_s \nu, Y \rangle = -\langle \nu, D_s Y \rangle = -\langle \nu, \mathrm{II}(\sigma', Y) \rangle = -\langle S_\nu \sigma', Y \rangle$ tại $s = 0$. Đây là @eq:jac-focal.
 
-Ngược lại, cho $J$ thỏa mãn @eq:jac-focal. Lấy một đường cong $\sigma$ trong $S$ với $\sigma'(0) = J(0)$. Gọi $W(s)$ là vectơ có được khi vận chuyển song song $\nu + sJ'(0)$ dọc theo $\sigma$ trong $M$, và gọi $\nu(s)$ là phần của $W(s)$ pháp tuyến với $S$. Với một trường pháp tuyến $\eta(s)$ dọc theo $\sigma$, $\langle W - \nu(s), \eta \rangle = 0$. Đạo hàm tại $s = 0$, nơi $W - \nu(s) = 0$, là $\langle J'(0) - D_s \nu(0), \eta \rangle = 0$. Vậy $D_s \nu(0)$ và $J'(0)$ có cùng phần pháp tuyến. Theo phần đầu của chứng minh và @eq:jac-focal, chúng có cùng phần tiếp xúc $-S_\nu J(0)$. Vậy họ của $\nu(s)$ có trường $J$.
+Ngược lại, cho $J$ thỏa mãn @eq:jac-focal. Lấy một đường cong $\sigma$ trong $S$ với $\sigma'(0) = J(0)$. Gọi $W(s)$ là vectơ có được khi vận chuyển song song $\nu + sJ'(0)$ dọc theo $\sigma$ trong $M$, và gọi $\nu(s)$ là phần của $W(s)$ vuông góc với $S$. Với một trường pháp tuyến $\eta(s)$ dọc theo $\sigma$, $\langle W - \nu(s), \eta \rangle = 0$. Đạo hàm tại $s = 0$, nơi $W - \nu(s) = 0$, là $\langle J'(0) - D_s \nu(0), \eta \rangle = 0$. Vậy $D_s \nu(0)$ và $J'(0)$ có cùng phần pháp tuyến. Theo phần đầu của chứng minh và @eq:jac-focal, chúng có cùng phần tiếp xúc $-S_\nu J(0)$. Vậy họ của $\nu(s)$ có trường $J$.
 
 Một trường $S$-Jacobi được cho bởi $J(0) \in T_pS$ và phần pháp tuyến của $J'(0)$, cả hai được chọn tùy ý. Các số chiều có tổng bằng $n$.
 :::

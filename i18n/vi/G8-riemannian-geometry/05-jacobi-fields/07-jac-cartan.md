@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Định lý Minding nói rằng hai mặt có cùng độ cong hằng thì đẳng cự địa phương với nhau (@thm:ccs-minding). Khẳng định đúng là gì khi độ cong không phải là hằng, và trong số chiều $n$? Các trường Jacobi dọc theo các tia từ $p$ cho mêtric gần $p$, theo @eq:jac-polar. Phương trình của chúng chỉ chứa $R$. Vậy $R$ trong các khung song song dọc theo các tia phải xác định mêtric. **Định lý Cartan về các phép đẳng cự địa phương** phát biểu điều này một cách chính xác.
+Định lý Minding nói rằng hai mặt có cùng độ cong hằng thì đẳng cự địa phương với nhau (@thm:ccs-minding). Khẳng định đúng là gì khi độ cong không phải là hằng, và với số chiều $n$? Các trường Jacobi dọc theo các tia từ $p$ cho mêtric gần $p$, theo @eq:jac-polar. Phương trình của chúng chỉ chứa $R$. Vậy $R$ trong các khung song song dọc theo các tia phải xác định mêtric. **Định lý Cartan về các phép đẳng cự địa phương** phát biểu điều này một cách chính xác.
 
 Cho $M$ và $\bar{M}$ là các đa tạp Riemann có cùng số chiều, với các tensor độ cong $R$ và $\bar{R}$. Cho $p \in M$ và $\bar{p} \in \bar{M}$, và cho $L \colon T_pM \to T_{\bar{p}}\bar{M}$ là một phép đẳng cự tuyến tính. Chọn $\rho > 0$ đủ nhỏ để $\exp_p$ và $\exp_{\bar{p}}$ là các vi phôi từ các hình cầu bán kính $\rho$ quanh $0$ lên các hình cầu chuẩn tắc $B_\rho(p)$ và $B_\rho(\bar{p})$. Khi đó
 $$ \varphi = \exp_{\bar{p}} \circ \, L \circ (\exp_p)^{-1} \colon B_\rho(p) \to B_\rho(\bar{p}) $$ {#eq:jac-cartan-map}
@@ -47,7 +47,7 @@ Theo @eq:rcur-constant, $R(X, Y)Z = k(\langle Y, Z \rangle X - \langle X, Z \ran
 Vậy một đa tạp có độ cong hằng $1$, $0$ hoặc $-1$ đẳng cự địa phương với $S^n$, $\mathbb{R}^n$ hoặc $\mathbb{H}^n$. Với $k = 0$, đây là @thm:rcur-flat, và với $n = 2$, đây là @thm:ccs-minding. Chương 10 tìm mọi đa tạp đầy đủ thuộc loại này.
 
 ::: example ex:jac-cartan-product (Những $L$ nào được phép?)
-Cho $M = \bar{M} = S^2 \times \mathbb{R}$ và $p = \bar{p}$. Đạo hàm hiệp biến của $R$ bằng $0$, vì tensor này là tổng của các tensor của hai nhân tử, và cả hai nhân tử có độ cong hằng. Vậy phép vận chuyển song song biến $R$ tại $p$ thành $R$ tại $q$, và @eq:jac-cartan đúng với mọi $q$ ngay khi nó đúng tại $p$. Các vectơ $X \in T_pM$ với $R(X, \cdot) = 0$ là các bội của $\partial_z$. Vậy một phép đẳng cự tuyến tính $L$ thỏa mãn @eq:jac-cartan tại $p$ thì có $L\partial_z = \pm\partial_z$, và mỗi $L$ như vậy đều được phép. Mỗi $L$ khác, chẳng hạn một phép quay làm $\partial_z$ thay đổi, cho một ánh xạ $\varphi$ không phải là phép đẳng cự.
+Cho $M = \bar{M} = S^2 \times \mathbb{R}$ và $p = \bar{p}$. Đạo hàm hiệp biến của $R$ bằng $0$, vì tensor này là tổng của các tensor của hai nhân tử, và cả hai nhân tử có độ cong hằng. Vậy phép vận chuyển song song biến $R$ tại $p$ thành $R$ tại $q$, và @eq:jac-cartan đúng với mọi $q$ ngay khi nó đúng tại $p$. Các vectơ $X \in T_pM$ với $R(X, \cdot) = 0$ là các bội của $\partial_z$. Vậy một phép đẳng cự tuyến tính $L$ thỏa mãn @eq:jac-cartan tại $p$ thì có $L\partial_z = \pm\partial_z$, và mỗi $L$ như vậy đều được phép. Mỗi $L$ khác, chẳng hạn một phép quay làm đổi phương của $\partial_z$, cho một ánh xạ $\varphi$ không phải là phép đẳng cự.
 :::
 
 ::: pitfall pit:jac-cartan (Các số bằng nhau là chưa đủ)

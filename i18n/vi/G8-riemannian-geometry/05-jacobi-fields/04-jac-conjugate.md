@@ -10,7 +10,7 @@ reviewed_by: ""
 Cho $\gamma \colon [0, b] \to M$ là một đường trắc địa không phải là đường cong hằng, và cho $p = \gamma(0)$ và $0 < t_0 \le b$. Điểm $\gamma(t_0)$ là một **điểm liên hợp dọc theo một đường trắc địa**, liên hợp với $p$ dọc theo $\gamma$, nếu có một trường Jacobi $J \ne 0$ dọc theo $\gamma$ với $J(0) = 0$ và $J(t_0) = 0$. Bội của nó là số chiều của không gian các trường này. **Quỹ tích liên hợp** của $p$ là tập các điểm liên hợp đầu tiên trên mọi đường trắc địa từ $p$.
 :::
 
-*Bội không quá $n - 1$.* Các trường Jacobi với $J(0) = 0$ tạo thành một không gian có số chiều $n$, vì ta được chọn $J'(0)$. Trường $t\gamma'(t)$ thuộc không gian đó và chỉ triệt tiêu tại $0$. Vậy các trường cũng triệt tiêu tại $t_0$ tạo thành một không gian con thực sự. Theo @exr:jac-two-zeros, chúng vuông góc với $\gamma'$.
+*Bội không quá $n - 1$.* Các trường Jacobi với $J(0) = 0$ tạo thành một không gian có số chiều $n$, ứng với cách chọn $J'(0)$. Trường $t\gamma'(t)$ thuộc không gian đó và chỉ triệt tiêu tại $0$. Vậy các trường cũng triệt tiêu tại $t_0$ tạo thành một không gian con thực sự. Theo @exr:jac-two-zeros, chúng vuông góc với $\gamma'$.
 
 ::: example ex:jac-sphere (Mặt cầu và các không gian mô hình khác)
 Trên $S^n$, $n \ge 2$, các trường với $J(0) = 0$ và $J \perp \gamma'$ là $\sin t \, E(t)$ với $E$ song song. Tất cả chúng triệt tiêu tại $t = \pi$, và không trường nào triệt tiêu trước đó. Vậy điểm liên hợp đầu tiên là $-p$, với bội $n - 1$, bội lớn nhất có thể. Quỹ tích liên hợp của $p$ là một điểm. Trong $\mathbb{R}^n$ và $\mathbb{H}^n$, các hàm $t$ và $\sinh t$ không có không điểm nào sau $0$, và không có điểm liên hợp.
@@ -56,7 +56,7 @@ Hai đường cong ngắn nhất từ $p$ đến $q$ trên mặt trụ bán kín
 Trên ellipsoid tròn xoay với các bán trục $1, 1, c$, xích đạo là một đường trắc địa có độ dài $2\pi$, và $K = 1/c^2$ dọc theo nó (@ex:rcur-spheroid). Phương trình $f'' + f/c^2 = 0$ có nghiệm $c \sin(t/c)$. Vậy điểm liên hợp đầu tiên ở độ dài $c\pi$. Với $c = \frac{1}{2}$, đó là một phần tư xích đạo. Với $c = 2$, đó là cả một vòng, nhưng sau nửa vòng thì nửa kia của xích đạo cũng ngắn như vậy.
 :::
 
-## Hình bao trong số chiều 2
+## Hình bao trong trường hợp hai chiều
 
 Cho $n = 2$, và cho $\gamma_\alpha$ là đường trắc địa có tốc độ đơn vị từ $p$, tạo góc $\alpha$ với một hướng cố định. Khi đó $J_\alpha = \partial_\alpha \gamma_\alpha(t)$ là một trường Jacobi với $J_\alpha(0) = 0$ và $|J_\alpha'(0)| = 1$. Giả sử không điểm đầu tiên $\rho(\alpha) > 0$ của nó tồn tại với mỗi $\alpha$. Tại một không điểm, $J_\alpha' \ne 0$, nên $\rho$ trơn theo định lý hàm ẩn. Quỹ tích liên hợp là đường cong $c(\alpha) = \gamma_\alpha(\rho(\alpha))$, và
 $$ c'(\alpha) = J_\alpha(\rho(\alpha)) + \rho'(\alpha) \, \gamma_\alpha'(\rho(\alpha)) = \rho'(\alpha) \, \gamma_\alpha'(\rho(\alpha)) . $$ {#eq:jac-envelope}
@@ -71,5 +71,5 @@ Trên một ellipsoid có ba trục khác nhau, quỹ tích liên hợp của m�
 ::: check chk:jac-conjugate
 1. Tìm các điểm liên hợp của $p$ dọc theo một đường tròn lớn của $S^n$ có độ dài $5\pi$, cùng với các bội.
 2. Cho $\exp_p$ là một vi phôi từ $B_\rho(0)$ lên ảnh của nó. Một điểm của hình cầu này có thể liên hợp với $p$ dọc theo một tia trong nó không?
-3. Trong số chiều $2$, quỹ tích liên hợp là gì nếu $\rho(\alpha)$ là hằng số?
+3. Với số chiều $2$, quỹ tích liên hợp là gì nếu $\rho(\alpha)$ là hằng số?
 :::

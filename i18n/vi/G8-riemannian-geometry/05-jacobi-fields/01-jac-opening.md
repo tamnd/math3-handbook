@@ -21,7 +21,7 @@ Với số chiều $n \ge 3$, khoảng cách giữa các đường trắc địa
 Các hàm trong @eq:jac-three cũng cho biết ánh xạ $\exp_p$ kéo giãn bao nhiêu một vectơ vuông góc với tia. Vậy các nghiệm mô tả đạo hàm của $\exp_p$, và cùng với nó là mêtric trong tọa độ chuẩn tắc.
 
 ::: check chk:jac-opening
-1. Hai đường trắc địa trên mặt cầu đơn vị tạo với nhau góc $1^\circ$. Chúng cách nhau nhiều nhất bao xa, sai khác các số hạng cấp $\varepsilon^3$, và sau độ dài nào?
+1. Hai đường trắc địa trên mặt cầu đơn vị tạo với nhau góc $1^\circ$. Khoảng cách lớn nhất giữa chúng là bao nhiêu, sai khác các số hạng cấp $\varepsilon^3$, và đạt được sau độ dài nào?
 2. Trong $\mathbb{H}^2$, hình quạt với $\varepsilon = \frac{1}{100}$ có một cung tròn độ dài $1$ tại một $r$ nào đó. Tính $r$.
 3. Hàm $f$ nào là nghiệm của @eq:jac-surface trên một mặt cầu bán kính $a$?
 :::
