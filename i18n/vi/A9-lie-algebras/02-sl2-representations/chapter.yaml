@@ -1,0 +1,9 @@
+title: "Các biểu diễn của sl_2"
+budget: 28
+concepts: [primitive-vector, sl2-triple, clebsch-gordan-formula]
+figures: [a9-sltw-opening, a9-sltw-ladder, a9-sltw-weight-diagram, a9-sltw-strings, a9-sltw-sl3-triples, a9-sltw-tensor-grid, a9-sltw-clebsch-gordan, a9-sltw-c-values, a9-sltw-char-three, a9-sltw-gaussian]
+sources: [fultonharris1991, hall2015, stanley1980, proctor1982, humphreys1972, erdmannwildon2006, jacobson1962, sylvester1878b, mathlib2026]
+source: content/A9-lie-algebras/02-sl2-representations/chapter.yaml
+source_hash: "63feff9e"
+translator: agent
+reviewed_by: ""
