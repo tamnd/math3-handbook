@@ -150,7 +150,7 @@ The computation also shows a method. Multiply the record by $K^{-1/2}$. This mak
 :::
 
 ::: solution exr:ltis-barker-search
-Write a sequence as the bits of a number. The function `LowSides` in `examples/C6/lti/` compares the number with its own shift by $k$ bits, which gives $r[k]$ from the count of the different signs. For 13 signs it finds 4 of the 8192 sequences: the code of Section 1.7, its negative, the code with every second sign changed, and the negative of that. Changing all signs keeps $r[k]$, and changing every second sign multiplies $r[k]$ by $(-1)^k$. The code equals its own reversal, so the reversal gives nothing new.
+Write a sequence as the bits of a number. The function `LowSides` in `examples/C6/lti/` compares the number with its own shift by $k$ bits, which gives $r[k]$ from the count of the different signs. For 13 signs it finds 4 of the 8192 sequences: the code of Section 1.7, its negative, the code with every second sign changed, and the negative of that. Changing all signs keeps $r[k]$, and changing every second sign multiplies $r[k]$ by $(-1)^k$. The code read backward is the code with every second sign changed, so the reversal gives nothing new.
 
 The counts for the other lengths are these.
 
