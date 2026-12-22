@@ -10206,10 +10206,10 @@
 - id: negative-sobolev-space
   term:
     en: negative Sobolev space
-    vi: không gian Sobolev âm
+    vi: không gian Sobolev cấp âm
   forms:
     en: [negative Sobolev spaces]
-    vi: [các không gian Sobolev âm]
+    vi: [các không gian Sobolev cấp âm]
   home: N11/03-weak-solutions/03-ewk-dual
   prerequisites: [sobolev-space-zero-boundary, dual-space]
   mathlib: none
