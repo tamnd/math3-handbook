@@ -33,7 +33,7 @@ Sum $w(y)$ over the pairs $(g, y)$ with $g \cdot y = y$. Summed by $g$, this is 
 
 With $w \equiv 1$, the lemma is @thm:pol-burnside.
 
-::: theorem thm:pol-polya (Pólya's theorem)
+::: theorem thm:pol-polya (Pólya's theorem) {lean="none: rests on the weighted Burnside lemma and the count of fixed colourings by cycles"}
 Let $G$ be a permutation group on $X$. The pattern inventory of $G$ with $k$ colours is the cycle index $Z(G)$ with each $p_j$ replaced by the power sum
 $$ p_j = y_1^j + y_2^j + \dots + y_k^j . $$ {#eq:pol-power-sum}
 :::

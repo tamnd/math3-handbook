@@ -34,7 +34,7 @@ For $n = 2$ the theorem gives $(p^2 - 1)(p^2 - p)$ invertible matrices, which is
 
 ## Counting subspaces
 
-::: theorem thm:qan-subspace-count (Subspaces over $\mathbb{F}_p$)
+::: theorem thm:qan-subspace-count (Subspaces over $\mathbb{F}_p$) {lean="none: needs the count of subspaces by ordered bases with `GL_k`, long"}
 For $0 \le k \le n$, the number of subspaces of dimension $k$ of $\mathbb{F}_p^n$ is $\binom{n}{k}_p$, the value of the Gaussian binomial coefficient at $q = p$.
 :::
 
@@ -61,7 +61,7 @@ $$ \{\text{subspaces of dimension } k \text{ of } \mathbb{F}_p^n\} \longleftrigh
 
 Now sort these matrices by their pivot columns $c_1 < c_2 < \dots < c_k$. The reduced echelon form fixes most entries. Row $i$ has a 1 in column $c_i$, zeros to the left of it, and zeros in the other pivot columns. The remaining entries of row $i$ lie to the right of $c_i$ in the columns that hold no pivot. These entries are free: each choice of them gives a matrix in reduced echelon form with the same pivots.
 
-::: proposition prop:qan-rref-cells (The free entries form a partition)
+::: proposition prop:qan-rref-cells (The free entries form a partition) {lean="none: needs reduced echelon forms, not in Mathlib"}
 Let $1 \le c_1 < \dots < c_k \le n$, and let $\lambda_i$ be the number of free entries in row $i$ of a $k \times n$ matrix in reduced echelon form with the pivot columns $c_1, \dots, c_k$. Then
 $$ \lambda_i = (n - k) - (c_i - i) , $$ {#eq:qan-free-row}
 and $\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_k \ge 0$ is a partition that fits in the box $k \times (n - k)$. The map from the sets of pivot columns to these partitions is a bijection.
