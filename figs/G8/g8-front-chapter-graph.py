@@ -125,7 +125,7 @@ for name, path in PATHS.items():
 # and Parts IV and III the two lower rows. The path of the arrows starts at Chapter 1 at the top left, goes to the
 # right to Chapter 7, and comes back to the left below. The arrows from 7 to 12 and to 10 leave the bottom of 7 beside
 # the arrow to 9. They run to the left at two heights between the lower rows, so they do not cross.
-W, H = 4.6, 1.0
+W, H = 5.0, 1.0
 XS = [2.75, 8.9, 15.0, 20.8]
 YS = [0.8, 3.6, 6.8, 8.6]
 AT = {1: (XS[0], YS[3]), 2: (XS[0], YS[2]), 3: (XS[1], YS[2]), 4: (XS[2], YS[3]), 5: (XS[3], YS[3]),

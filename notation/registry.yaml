@@ -661,6 +661,8 @@ symbols:
         meaning: a lattice in $\mathbb{R}^n$
       - scope: T2/06-class-group
         meaning: the group of all relations among generators of a class group
+      - scope: G8
+        meaning: a lattice in \mathbb{R}^n, the integer combinations of a basis
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -3636,6 +3638,9 @@ symbols:
     meaning: the volume element of an oriented inner product space, the wedge of a positive orthonormal basis
     concept: hodge-star
     volume: A2
+    local:
+      - scope: G8
+        meaning: the volume of a Riemannian manifold or of a part of it, the integral of 1 against the density
   - latex: '\star .'
     meaning: the Hodge star of a k-vector
     concept: hodge-star
@@ -6354,6 +6359,9 @@ symbols:
     meaning: the closed upper half-space of $\mathbb{R}^n$, the points with $x^n \geq 0$
     concept: upper-half-space
     volume: G4
+    local:
+      - scope: G8
+        meaning: hyperbolic space of dimension n, with the constant curvature -1
   - latex: '\partial M'
     meaning: the boundary of a manifold with boundary M
     concept: boundary-of-manifold
@@ -7560,6 +7568,9 @@ symbols:
     meaning: the Riemannian volume form of an oriented Riemannian manifold
     concept: riemannian-volume-form
     volume: G4
+    local:
+      - scope: G8
+        meaning: the Riemannian density of a metric, with no orientation, where M is not oriented
   - latex: '\operatorname{div} X'
     meaning: the divergence of a vector field X on a Riemannian manifold
     concept: riemannian-divergence
@@ -11888,6 +11899,23 @@ symbols:
   - latex: '\mathcal{C}_X'
     meaning: the sheaf of the continuous real functions on a space X
     volume: G13
+  # G8 Riemannian Geometry, Chapter 1
+  - latex: 'B \times_f F'
+    meaning: the warped product of the Riemannian manifolds B and F with the warping function f, with the metric g_B + f^2 g_F
+    concept: warped-product
+    volume: G8
+  - latex: '\mathrm{sn}_k'
+    meaning: the solution of f'' + kf = 0 with f(0) = 0 and f'(0) = 1
+    concept: rotational-metric
+    volume: G8
+  - latex: 'S^n(r)'
+    meaning: the sphere of radius r in \mathbb{R}^{n+1} with the round metric
+    concept: rotational-metric
+    volume: G8
+  - latex: '\langle ., . \rangle_{\mathrm{L}}'
+    meaning: the Lorentz form of \mathbb{R}^{n+1}, the sum of the products of the first n coordinates minus the product of the last ones
+    concept: hyperbolic-space
+    volume: G8
   # N13 Harmonic Analysis, Chapter 1
   - latex: '\widetilde{M}f'
     meaning: the uncentred maximal function of f
