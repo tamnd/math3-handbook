@@ -1,7 +1,7 @@
 ---
 title: Các đường lập thành một grupoit
 source: content/F7-type-theory/11-identity-types/03-idty-groupoid.md
-source_hash: "4fc05634"
+source_hash: "295c140f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Có một hạng thức $\mathrm{sym} : \Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to \
 Bằng quy nạp đường với động cơ $C\,x\,y\,p = \mathrm{Id}_A(y, x)$. Trường hợp $C\,x\,x\,\mathrm{refl}_x = \mathrm{Id}_A(x, x)$ có hạng thức $\mathrm{refl}_x$. Vậy $\mathrm{sym}(p) = \mathrm{J}_C(\lambda x.\,\mathrm{refl}_x, x, y, p)$, và quy tắc tính toán của J cho $\mathrm{sym}(\mathrm{refl}_x) \equiv \mathrm{refl}_x$. ∎
 :::
 
+::: lean prop:idty-symm
+:::
+
 Từ đây trở đi ta bỏ qua các đầu mút khi có thể đọc chúng từ đường, và viết $\mathrm{sym}(p)$ thay cho $\mathrm{sym}\,x\,y\,p$.
 
 ::: proposition prop:idty-trans (Tính bắc cầu)
@@ -24,6 +27,9 @@ Có một hạng thức $\mathrm{trans} : \Pi x\,y\,z{:}A.\,\mathrm{Id}_A(x, y) 
 
 ::: proof
 Cố định $x$ và $p : \mathrm{Id}_A(x, y)$, và dùng quy nạp đường có gốc trên đường thứ hai $q$, với điểm gốc $y$ và động cơ $C\,w\,q = \mathrm{Id}_A(x, w)$. Trường hợp $C\,y\,\mathrm{refl}_y = \mathrm{Id}_A(x, y)$ có hạng thức $p$. Vậy $\mathrm{trans}(p, q)$ là $\mathrm{Id.rec}$ áp dụng cho $p$ và $q$, và quy tắc tính toán cho $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$. ∎
+:::
+
+::: lean prop:idty-trans
 :::
 
 Định nghĩa này chọn quy nạp trên $q$. Quy nạp trên $p$ cho một hạng thức thứ hai, với $\mathrm{trans}(\mathrm{refl}_x, q) \equiv q$ thay vào đó, và quy nạp trên cả hai đường cho một hạng thức thứ ba, chỉ tính toán được khi cả hai đường đều là $\mathrm{refl}$. Ba hạng thức này bằng nhau sai khác một đường, bằng quy nạp đường, nhưng không bằng nhau theo $\equiv$. Với lựa chọn của ta, $\mathrm{trans}(\mathrm{refl}_x, q)$ bị kẹt khi $q$ là một biến, và nhân kiểm tra từ chối chấp nhận $\mathrm{refl}$ như một chứng minh của $\mathrm{Id}(\mathrm{trans}(\mathrm{refl}_x, q), q)$. Phương trình đó cần một chứng minh riêng.
@@ -49,6 +55,9 @@ Với các luật của 2, dùng quy nạp trên $p$ với động cơ phát bi�
 Với luật 4, cố định $p$ và $q$ và dùng quy nạp có gốc trên $r$ với điểm gốc $y$. Trong trường hợp cơ sở, vế trái là $\mathrm{trans}(p, \mathrm{trans}(q, \mathrm{refl}_y)) \equiv \mathrm{trans}(p, q)$, và vế phải là $\mathrm{trans}(\mathrm{trans}(p, q), \mathrm{refl}_y) \equiv \mathrm{trans}(p, q)$. Vậy $\mathrm{refl}_{\mathrm{trans}(p, q)}$ chứng minh nó. ∎
 :::
 
+::: lean thm:idty-groupoid
+:::
+
 Các luật này là các luật của một grupoit, tức một phạm trù trong đó mỗi mũi tên có một nghịch đảo. Các điểm của $A$ là các vật, các đường là các mũi tên, $\mathrm{trans}$ là phép hợp thành, $\mathrm{refl}$ là mũi tên đồng nhất và $\mathrm{sym}$ là phép lấy nghịch đảo. @fig:idty-groupoid vẽ chúng. Nhưng các luật chỉ đúng sai khác các đường, chứ không phải như các phương trình giữa các hạng thức, và đến lượt mình các đường này thỏa mãn các luật sai khác các đường ở bậc tiếp theo. Các đường giữa các đường, rồi các đường giữa những đường đó, lập thành một tháp không có đỉnh. Cấu trúc này là một grupoit bậc cao, một ∞-grupoit. Lumsdaine, và độc lập với ông là van den Berg và Garner, đã chứng minh rằng mỗi kiểu của lý thuyết kiểu Martin-Löf mang một cấu trúc như vậy [@lumsdaine2010; @vandenberg2011].
 
 ::: figure fig:idty-groupoid {fig=f7-idty-groupoid width=1.0}
@@ -65,12 +74,18 @@ Với $f : A \to B$, có một hạng thức $\mathrm{ap}_f : \Pi x\,y{:}A.\,\ma
 Hạng thức đó là $\mathrm{J}$ với động cơ $\mathrm{Id}_B(f\,x, f\,y)$ và trường hợp cơ sở $\mathrm{refl}_{f\,x}$. Với đường thứ nhất, cố định $p$ và dùng quy nạp có gốc trên $q$: trong trường hợp cơ sở cả hai vế rút gọn về $\mathrm{ap}_f(p)$, vì $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$ và $\mathrm{ap}_f(\mathrm{refl}_y) \equiv \mathrm{refl}_{f\,y}$. Với đường thứ hai, dùng quy nạp trên $p$: cả hai vế rút gọn về $\mathrm{refl}_{f\,x}$. ∎
 :::
 
+::: lean prop:idty-ap
+:::
+
 Vậy $f$ là một hàm tử giữa các grupoit, và tên của $\mathrm{ap}_f$ trong Lean là `congrArg f`. Phép toán cuối cùng di chuyển một hạng thức dọc theo một đường, từ thớ trên một điểm của một họ tới thớ trên điểm kia.
 
 ::: definition def:idty-transport (Vận chuyển)
 Cho $P : A \to \mathrm{Type}$ là một họ. **Vận chuyển dọc một đường** là hạng thức
 $$ \mathrm{transport}^P : \Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to P\,x \to P\,y, $$
 được định nghĩa, với một $u : P\,x$ cố định, bằng quy nạp đường có gốc với động cơ $\lambda y\,p.\,P\,y$ và trường hợp cơ sở $u$. Ta viết $\mathrm{transport}^P(p, u)$.
+:::
+
+::: lean def:idty-transport
 :::
 
 ::: proposition prop:idty-transport (Các luật của phép vận chuyển)
@@ -83,6 +98,9 @@ Với $u : P\,x$, $p : \mathrm{Id}_A(x, y)$ và $q : \mathrm{Id}_A(y, z)$:
 
 ::: proof
 Phần 1 là quy tắc tính toán. Với phần 2, cố định $p$ và dùng quy nạp có gốc trên $q$; trong trường hợp cơ sở cả hai vế rút gọn về $\mathrm{transport}^P(p, u)$. Với mỗi đường của phần 3, dùng quy nạp trên $p$ với $u$ hoặc $v$ trong động cơ; trong trường hợp cơ sở cả hai vế rút gọn về $u$ hoặc về $v$. ∎
+:::
+
+::: lean prop:idty-transport
 :::
 
 @fig:idty-transport vẽ một họ trên $A$ như một cột các thớ. Điểm $u$ trong thớ trên $x$ di chuyển dọc theo $p$ tới thớ trên $y$. Phép vận chuyển là quy tắc Leibniz, rằng có thể thay những cái bằng nhau cho nhau, ở dạng một hàm: một chứng minh rằng $x$ có tính chất $P$ trở thành một chứng minh rằng $y$ có tính chất đó.

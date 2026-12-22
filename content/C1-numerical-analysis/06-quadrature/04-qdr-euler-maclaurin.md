@@ -12,6 +12,9 @@ $$ B_k'(x) = k \, B_{k - 1}(x) , \qquad \int_0^1 B_k(x) \, dx = 0 . $$
 The **Bernoulli numbers** are $B_k = B_k(0)$.
 :::
 
+::: lean def:qdr-bernoulli
+:::
+
 The first condition fixes $B_k$ up to a constant, and the second fixes the constant. Starting from $B_0 = 1$:
 $$ B_1(x) = x - \tfrac{1}{2} , \quad B_2(x) = x^{2} - x + \tfrac{1}{6} , \quad B_3(x) = x^{3} - \tfrac{3}{2} x^{2} + \tfrac{1}{2} x , \quad B_4(x) = x^{4} - 2x^{3} + x^{2} - \tfrac{1}{30} . $$
 @fig:qdr-bernoulli draws them. Three properties are used below.

@@ -1,7 +1,7 @@
 ---
 title: Phép tính λ có kiểu đơn giản
 source: content/F7-type-theory/02-simple-types/02-stlc-rules.md
-source_hash: "cd98390b"
+source_hash: "00fd549e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,10 +19,16 @@ Cố định một tập các kiểu cơ sở $o, o', o'', \dots$ và một tậ
 $A \to B$ là kiểu của các hàm từ $A$ tới $B$. Mũi tên kết hợp về bên phải: $A \to B \to C$ là $A \to (B \to C)$, kiểu của các hàm nhận một đối số kiểu $A$ và cho một hàm kiểu $B \to C$.
 :::
 
+::: lean def:stlc-type
+:::
+
 Các kiểu đơn giản được dựng như các công thức của logic mệnh đề, với các nguyên tử là các biến mệnh đề và mũi tên là phép nối duy nhất. Vì thế một phát biểu về mọi kiểu được chứng minh bằng [[induction-on-formulas|quy nạp theo công thức]]. Một kiểu là một cây, và hai kiểu bằng nhau khi chúng là cùng một cây. Các kiểu cơ sở đại diện cho các tập cho trước, như kiểu `Nat` của Lean, và các biến kiểu đại diện cho một kiểu bất kỳ; chúng cần đến trong @sec:stlc-inference, nơi kiểu của một hạng thức được tính ra.
 
 ::: definition def:stlc-context (Ngữ cảnh định kiểu)
 Một **ngữ cảnh định kiểu** là một danh sách hữu hạn $\Gamma = x_1 : A_1, \dots, x_n : A_n$ các biến với các kiểu, trong đó các biến $x_1, \dots, x_n$ khác nhau. Tập $\{ x_1, \dots, x_n \}$ là miền $\operatorname{dom}(\Gamma)$ của $\Gamma$. Với một biến $x \notin \operatorname{dom}(\Gamma)$, ngữ cảnh $\Gamma, x : A$ là $\Gamma$ với $x : A$ được thêm vào cuối. Ngữ cảnh rỗng được viết là không gì cả: $\vdash M : A$ nghĩa là $\emptyset \vdash M : A$.
+:::
+
+::: lean def:stlc-context
 :::
 
 Một ngữ cảnh liệt kê các kiểu của các biến tự do của một hạng thức, như các giả thiết của một chứng minh suy diễn tự nhiên liệt kê các công thức mà chứng minh giả định. Thứ tự của danh sách không quan trọng với các quy tắc dưới đây, vì mỗi biến xuất hiện một lần.
@@ -37,6 +43,9 @@ Các biến tự do, tương đương α, phép thế và phép rút gọn β nh
 Một **phán đoán định kiểu** là một phát biểu $\Gamma \vdash M : A$, đọc là “$M$ có kiểu $A$ trong ngữ cảnh $\Gamma$”. Một phán đoán là suy dẫn được trong **phép tính λ có kiểu đơn giản** theo phong cách Church nếu nó là kết luận của một cây hữu hạn được dựng bằng ba quy tắc
 $$ \dfrac{}{\Gamma \vdash x : A}\ \mathrm{var}\ (x : A \text{ trong } \Gamma) \qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} $$
 trong đó ở ${\to}\mathrm{I}$ biến $x$ không thuộc $\operatorname{dom}(\Gamma)$. Một cây như vậy là một phép suy dẫn định kiểu. Theo phong cách Curry, $M$ và $N$ là các λ-hạng thức thuần, và quy tắc ${\to}\mathrm{I}$ kết luận $\Gamma \vdash \lambda x.M : A \to B$ từ $\Gamma, x : A \vdash M : B$. Một hạng thức $M$ là định kiểu được nếu $\Gamma \vdash M : A$ suy dẫn được với một $\Gamma$ và một $A$ nào đó.
+:::
+
+::: lean def:stlc-typing
 :::
 
 Phán đoán $\Gamma \vdash M : A$ dùng ký hiệu $\vdash$ của F2, nơi $\Gamma \vdash \varphi$ nói rằng $\varphi$ suy dẫn được từ $\Gamma$. Sự trùng hợp này không phải một trò chơi chữ. Nếu các hạng thức bị xóa khỏi một phép suy dẫn định kiểu, các quy tắc trở thành các quy tắc của F2 cho phép kéo theo: var là một giả thiết, ${\to}\mathrm{I}$ là phép đưa vào $\to$ và ${\to}\mathrm{E}$ là modus ponens. Tên của các quy tắc đến từ đó, và Chương 3 nói về sự tương ứng này.

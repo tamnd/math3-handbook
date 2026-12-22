@@ -1,7 +1,7 @@
 ---
 title: Hệ xác định dương, hệ băng và hệ ba đường chéo
 source: content/C1-numerical-analysis/07-direct-methods/05-dls-band.md
-source_hash: "9ecad917"
+source_hash: "c3bf9040"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Spline bậc ba tự nhiên của Chương 3 với 1,000 nút cần nghiệm c�
 
 ::: definition def:dls-band (Ma trận băng)
 Một ma trận $n \times n$ $A$ là một **ma trận băng** với độ rộng băng dưới $p$ và độ rộng băng trên $q$ nếu $a_{ij} = 0$ mỗi khi $i > j + p$ hoặc $j > i + q$. Một ma trận băng với $p = q = 1$ là một **ma trận ba đường chéo**.
+:::
+
+::: lean def:dls-band
 :::
 
 Ví dụ: ma trận của @eq:itp-spline-system là ma trận ba đường chéo. Ma trận của sai phân cấp hai $-u_{i - 1} + 2u_i - u_{i + 1}$ trên một đường thẳng là ma trận ba đường chéo; trên một lưới vuông gồm $m \times m$ điểm, được đánh số theo từng hàng, nó là một ma trận băng với $p = q = m$.
@@ -79,6 +82,9 @@ Cận này không có hệ số tăng trưởng, nên Cholesky ổn định ngư
 Một ma trận vuông $A$ là **chéo trội ngặt** theo hàng nếu $\lvert a_{ii} \rvert > \sum_{j \ne i} \lvert a_{ij} \rvert$ với mọi $i$, và theo cột nếu $A^{\mathsf T}$ chéo trội ngặt theo hàng.
 :::
 
+::: lean def:dls-diagonally-dominant
+:::
+
 Ví dụ: ma trận spline có phần tử đường chéo $2(h_{i - 1} + h_i)$ và tổng ngoài đường chéo $h_{i - 1} + h_i$, nên nó chéo trội ngặt theo hàng. Ma trận của sai phân cấp hai, với các hàng $(-1, 2, -1)$, thì không: đẳng thức xảy ra ở các hàng bên trong. Thay vào đó, nó xác định dương.
 
 ::: theorem thm:dls-diagonal-dominance (Phép khử trên các ma trận chéo trội)
@@ -91,6 +97,9 @@ $$ \sum_{j \ge 2, \, j \ne i} \lvert a'_{ij} \rvert \le \sum_{j \ge 2, \, j \ne 
 Trừ vế với vế: $\lvert a'_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a'_{ij} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a_{ij} \rvert - \frac{\lvert a_{i1} \rvert}{\lvert a_{11} \rvert} \sum_{j \ge 2} \lvert a_{1j} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ne i} \lvert a_{ij} \rvert > 0$, trong đó ta dùng $\sum_{j \ge 2} \lvert a_{1j} \rvert \le \lvert a_{11} \rvert$. Vậy khối còn lại chéo trội ngặt theo hàng, và bằng quy nạp mọi phần tử trụ đều khác không.
 
 Về sự tăng trưởng, cùng ước lượng đó mà không bỏ số hạng $j = i$ cho $\sum_{j \ge 2} \lvert a'_{ij} \rvert \le \sum_{j \ge 2} \lvert a_{ij} \rvert + \lvert a_{i1} \rvert = \sum_{j} \lvert a_{ij} \rvert$. Vậy tổng các giá trị tuyệt đối trong một hàng không bao giờ tăng trong quá trình khử, và mọi phần tử của mọi ma trận trung gian ở hàng $i$ đều không quá $\sum_j \lvert a_{ij} \rvert < 2 \lvert a_{ii} \rvert \le 2 \max \lvert a_{ij} \rvert$. Do đó $\rho_n \le 2$.
+:::
+
+::: lean thm:dls-diagonal-dominance
 :::
 
 Khi đó, theo @thm:dls-wilkinson và @cor:dls-normwise, phép khử không chọn trụ là ổn định ngược. Với một ma trận chéo trội ngặt theo cột, chọn trụ một phần hoàn toàn không đổi chỗ hàng nào (@exr:dls-dominance-columns), và một lần nữa $\rho_n \le 2$.

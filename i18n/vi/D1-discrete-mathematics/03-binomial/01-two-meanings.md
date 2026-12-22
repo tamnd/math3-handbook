@@ -1,7 +1,7 @@
 ---
 title: Hai nghĩa của một hệ số nhị thức
 source: content/D1-discrete-mathematics/03-binomial/01-two-meanings.md
-source_hash: "7d677970"
+source_hash: "c4985675"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ một chứng minh thứ hai cho công thức giai thừa của F1 Chương 7, b
 ::: corollary cor:bin-row-sum (Tổng của một hàng)
 Với mọi $n \ge 0$,
 $$ \sum_{k=0}^{n} \binom{n}{k} = 2^n . $$
+:::
+
+::: lean cor:bin-row-sum
 :::
 
 Vậy tổng của hàng 4 bằng 16, như phần mở đầu đã thấy. Trong các tổng của chương này, một chỉ số chạy trên “mọi $k$” sẽ chạy trên mọi số nguyên, và ta đặt $\binom{n}{k} = 0$ với $k < 0$ và với $k > n$. Với quy ước này, quy tắc Pascal @eq:bin-pascal-rule đúng với mọi số nguyên $k$, và nhiều tổng không cần ghi cận.

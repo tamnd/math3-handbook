@@ -16,4 +16,4 @@ In Mathlib [@mathlib2026], the completion of a normed space is `UniformSpace.Com
 
 ## Other books
 
-Donaldson [@donaldson2011] proves the existence of harmonic forms on a compact surface by the Riesz representation theorem and Weyl's lemma, the way that Section 4.8 sketches. Forster [@forster1981] solves the equation $\bar\partial f = \eta$ on discs and uses the cohomology of sheaves instead.
+Donaldson [@donaldson2011] solves the equation $\Delta \varphi = \rho$ on a compact surface by the Riesz representation theorem and Weyl's lemma, the way that Section 4.8 sketches. Forster [@forster1981] solves the equation $\bar\partial f = \eta$ on discs and uses the cohomology of sheaves instead.

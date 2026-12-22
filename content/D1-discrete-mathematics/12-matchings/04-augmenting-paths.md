@@ -12,6 +12,9 @@ Let $M$ be a matching in a graph $G$. An [alternating path]{.idx} is a path (@de
 Let $M$ be a matching in a graph $G$. An **augmenting path** for $M$ is an alternating path with at least one edge whose two ends are free.
 :::
 
+::: lean def:augmenting-path
+:::
+
 The first and the last edge of an augmenting path are not in $M$, since their ends are free. So an augmenting path has $k$ edges of $M$ and $k + 1$ edges outside $M$, for some $k \ge 0$. A single edge whose ends are both free is an augmenting path with $k = 0$.
 
 In the left panel of @fig:augmenting-path the path $(x_4, y_1, x_1, y_2, x_3, y_4)$ is augmenting for the greedy matching. Its edges $x_4 y_1$, $x_1 y_2$ and $x_3 y_4$ are outside $M$, the edges $y_1 x_1$ and $y_2 x_3$ are in $M$, and its ends $x_4$ and $y_4$ are free. We remove the two edges of $M$ on the path and add the three others. The new set has four edges, and it is the matching of @fig:matching.
@@ -28,6 +31,9 @@ If $P$ is an augmenting path for a matching $M$, then $M \mathbin{\triangle} E(P
 
 ::: proof
 The switch removes the $k$ edges of $M$ on $P$ and adds the $k + 1$ other edges of $P$, so the size grows by one. An inner vertex of $P$ was covered by one edge of $P$ in $M$, and after the switch it is covered by the other edge of $P$ at it. The two ends of $P$ were free, and after the switch each is covered by one edge of $P$. A vertex outside $P$ keeps its edge of $M$, if it has one, and that edge does not touch $P$. So no vertex is an end of two edges of the new set.
+:::
+
+::: lean prop:match-switch
 :::
 
 ## Berge's theorem
@@ -61,6 +67,9 @@ Let $G$ be bipartite with the sides $X$ and $Y$. An alternating path from a free
 3. $\quad$ search from $u$, from $X$ to $Y$ along edges outside $M$ and from $Y$ to $X$ along edges of $M$, and visit each vertex of $Y$ at most once
 4. $\quad$ if the search reaches a free vertex of $Y$, switch $M$ along the path from $u$ to it
 5. return $M$
+:::
+
+::: lean alg:bipartite-matching
 :::
 
 The function `Max` of `examples/D1/matching` does these steps. The function `try` searches from a vertex $u$ of $X$. A neighbour $v$ ends an augmenting path if it is free. Otherwise the search continues from the partner of $v$. When the search succeeds, the recursion switches the edges on the way back:

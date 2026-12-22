@@ -14,6 +14,9 @@ $$ q_0 = 1 , \qquad q_1 = a_1 - x , \qquad q_i = (a_i - x) \, q_{i - 1} - b_{i -
 The [Sturm count]{.idx} $\nu(x)$ is the number of sign changes in the sequence.
 :::
 
+::: lean def:evc-sturm
+:::
+
 The recurrence comes from expanding $\det(T_i - xI)$ along its last row. It has the same form as the three-term recurrence of orthogonal polynomials (@eq:bap-three-term), and this is no accident, as Section 6 shows. In floating point we do not compute the $q_i$, which overflow. We compute the ratios $d_i = q_i / q_{i - 1}$, which are the pivots of Gaussian elimination on $T - xI$:
 $$ d_1 = a_1 - x , \qquad d_i = a_i - x - \frac{b_{i - 1}^{2}}{d_{i - 1}} . $$
 The sequence changes sign from $q_{i - 1}$ to $q_i$ exactly when $d_i < 0$, so $\nu(x)$ is the number of negative pivots.

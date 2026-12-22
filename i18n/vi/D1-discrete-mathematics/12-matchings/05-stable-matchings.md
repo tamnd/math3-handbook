@@ -1,7 +1,7 @@
 ---
 title: Cặp ghép ổn định
 source: content/D1-discrete-mathematics/12-matchings/05-stable-matchings.md
-source_hash: "d7ce0d97"
+source_hash: "4d2d67c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Có $n!$ cặp ghép hoàn hảo, nên kiểm tra tất cả là quá chậm khi
 5. $\quad$ ngược lại, nếu $r$ thích $p$ hơn người đề nghị $q$ mà $r$ đang giữ, $r$ giữ $p$ và từ chối $q$, và $q$ lại tự do
 6. $\quad$ ngược lại, $r$ từ chối $p$
 7. trả về các cặp $(p, r)$ sao cho $r$ giữ $p$
+:::
+
+::: lean alg:gale-shapley
 :::
 
 Một người nhận không bao giờ chấp nhận dứt khoát. Người đó giữ đề nghị tốt nhất cho tới lúc đó và có thể bỏ nó sau này. Vì lý do này, phương pháp còn được gọi là [chấp nhận trì hoãn]{.idx}. @fig:gale-shapley-rounds chạy phương pháp trên các danh sách ở trên, với mọi người đề nghị tự do cùng đưa ra đề nghị một lúc trong mỗi vòng. Ở vòng 1, $A$ và $B$ đề nghị với $1$ và $C$ đề nghị với $2$. Người nhận $1$ thích $B$ hơn, nên giữ $B$ và từ chối $A$. Ở vòng 2, $A$ đề nghị với $2$, và $2$ thích $A$ hơn $C$, nên $C$ lại tự do. Ở vòng 3, $C$ đề nghị với $3$, và mọi người đề nghị đều được giữ.

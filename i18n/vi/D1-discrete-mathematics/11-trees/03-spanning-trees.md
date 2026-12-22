@@ -1,7 +1,7 @@
 ---
 title: Cây khung
 source: content/D1-discrete-mathematics/11-trees/03-spanning-trees.md
-source_hash: "c05b669d"
+source_hash: "154b7fa4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Mỗi đồ thị liên thông có bên trong nó một cây đi tới mọi đ�
 
 ::: definition def:spanning-tree (Cây khung)
 Một **cây khung** của một đồ thị $G$ là một đồ thị con của $G$ là một cây và chứa mọi đỉnh của $G$.
+:::
+
+::: lean def:spanning-tree
 :::
 
 ::: theorem thm:spanning-tree-exists (Sự tồn tại của cây khung)
@@ -43,6 +46,9 @@ Cho $T$ là một cây khung của $G$, và cho $e = uv$ là một cạnh của 
 
 ::: proof
 Một chu trình của $T + e$ phải dùng $e$, vì $T$ không có chu trình. Phần còn lại của chu trình là một đường đi từ $v$ tới $u$ trong $T$, và theo @thm:tree-characterizations chỉ có một đường đi như vậy. Cho $f$ là một cạnh của chu trình này. Khi đó $f$ không phải là cầu của $T + e$ (@prop:conn-bridge-cycle), nên $T + e - f$ liên thông. Nó có $n$ đỉnh và $n - 1$ cạnh, nên nó là một cây.
+:::
+
+::: lean prop:tree-exchange
 :::
 
 ## Có bao nhiêu cây khung?

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/13-colorings-planar/exercises.md
-source_hash: "acd81731"
+source_hash: "6812cf0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,12 +69,18 @@ Trong Lean với Mathlib, `SimpleGraph.cycleGraph n` là chu trình trên `Fin n
 3. Giải thích vì sao phần 2 khớp với nhận xét sau @ex:col-wheel.
 :::
 
+::: lean exr:col-lean-cycle
+:::
+
 ::: exercise exr:col-lean-bipartite {level=3 lean=true}
 Định lý `SimpleGraph.Walk.three_le_chromaticNumber_of_odd_loop` nói rằng một đồ thị có một đường đi khép kín độ dài lẻ có sắc số ít nhất 3.
 
 1. Tìm định lý này và định nghĩa của `SimpleGraph.Walk` trong Mathlib, và viết bằng lời một đường đi khép kín độ dài lẻ là gì.
 2. Chứng minh trong Lean rằng đồ thị đầy đủ trên `Fin 3` có sắc số ít nhất 3, bằng một đường đi khép kín độ dài 3.
 3. Một đường đi khép kín độ dài lẻ không nhất thiết là một chu trình. Hãy chứng minh trên giấy rằng mỗi đường đi khép kín độ dài lẻ chứa một chu trình độ dài lẻ, để định lý khớp với @cor:col-three-odd-cycle.
+:::
+
+::: lean exr:col-lean-bipartite
 :::
 
 ::: exercise exr:col-degeneracy {level=3}

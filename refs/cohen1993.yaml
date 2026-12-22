@@ -1,0 +1,11 @@
+key: cohen1993
+type: book
+authors: [Henri Cohen]
+title: A Course in Computational Algebraic Number Theory
+publisher: Springer
+series: Graduate Texts in Mathematics
+year: 1993
+isbn: 978-3-642-08142-2
+doi: 10.1007/978-3-662-02945-9
+open: false
+note: Volume 138 of the series. Chapter 5, "Algorithms for Quadratic Fields", pages 218 to 296, computes class groups and units of quadratic fields with forms. The Crossref records of the book and of its chapters were read.

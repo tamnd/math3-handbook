@@ -1,7 +1,7 @@
 ---
 title: Nghiệm bội
 source: content/D1-discrete-mathematics/06-recurrence-relations/03-repeated-roots.md
-source_hash: "b25256c8"
+source_hash: "de12843b"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ $$ p(x) = \sum_{i=0}^{k-1} g_i x^{i+1} - r \sum_{i=0}^{k-1} g_i x^i , $$
 nên số hạng thứ $n$ của $L_p a$ là $\sum_i g_i a_{n+i+1} - r \sum_i g_i a_{n+i}$. Đây là $\sum_i g_i (\Delta_r a)_{n+i}$, số hạng thứ $n$ của $L_{p_1} (\Delta_r a)$. Nó cũng là $(L_{p_1} a)_{n+1} - r (L_{p_1} a)_n$, số hạng thứ $n$ của $\Delta_r (L_{p_1} a)$.
 :::
 
+::: lean lem:rec-peel
+:::
+
 Tiếp theo ta xem $\Delta_r$ tác động thế nào lên một dãy $q(n) s^n$, với một đa thức $q$ và một số $s \ne 0$. Theo định nghĩa,
 $$ \Delta_r \bigl( q(n) s^n \bigr) = \bigl( s \, q(n+1) - r \, q(n) \bigr) s^n . $$ {#eq:rec-delta}
 
@@ -75,6 +78,9 @@ Cho $q$ có số hạng cao nhất $c n^d$. Theo @eq:rec-delta, $\Delta_r (q(n) 
 
 1. Nếu $s \ne r$, số hạng cao nhất của $Q'$ là $(s - r) c n^d \ne 0$, nên $\deg Q' = d$. Với khẳng định thứ hai, ta dùng quy nạp mạnh theo $d$. Cho $Q$ có số hạng cao nhất $e n^d$, và đặt $q_0(n) = \frac{e}{s - r} n^d$. Khi đó $\Delta_r (q_0(n) s^n) = Q_0(n) s^n$, trong đó $Q_0$ có cùng số hạng cao nhất với $Q$. Vậy $Q - Q_0$ có bậc nhỏ hơn $d$, hoặc bằng không. Theo giả thiết quy nạp, $(Q - Q_0)(n) s^n$ là ảnh qua $\Delta_r$ của một $q_1(n) s^n$ nào đó với $\deg q_1 < d$, và $q = q_0 + q_1$ thỏa mãn, vì $\Delta_r$ bảo toàn tổng.
 2. Nếu $s = r$, thì $Q'(n) = r \bigl( q(n+1) - q(n) \bigr)$, và các số hạng $c n^d$ triệt tiêu nhau. Vậy $\deg Q' < d$. Với khẳng định thứ hai, $(n+1)^{d+1} - n^{d+1}$ có số hạng cao nhất $(d + 1) n^d$. Vậy $q_0(n) = \frac{e}{(d+1) r} n^{d+1}$ cho một $Q_0$ có số hạng cao nhất $e n^d$, và phép quy nạp tiến hành như ở phần 1.
+:::
+
+::: lean lem:rec-step
 :::
 
 ::: proof (Chứng minh định lý về nghiệm bội)

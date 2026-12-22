@@ -15,10 +15,16 @@ Fix a set of base types $o, o', o'', \dots$ and a set of type variables $\alpha,
 $A \to B$ is the type of the functions from $A$ to $B$. The arrow groups to the right: $A \to B \to C$ is $A \to (B \to C)$, the type of the functions that take an argument of type $A$ and give a function of type $B \to C$.
 :::
 
+::: lean def:stlc-type
+:::
+
 The simple types are built as the formulas of propositional logic are, with the atoms as the propositional variables and the arrow as the one connective. So a statement about all types is proved by [[induction-on-formulas|induction on formulas]]. A type is a tree, and two types are equal when they are the same tree. The base types stand for given sets, as the type `Nat` of Lean, and the type variables stand for any type; they are needed in @sec:stlc-inference, where the type of a term is computed.
 
 ::: definition def:stlc-context (Typing context)
 A **typing context** is a finite list $\Gamma = x_1 : A_1, \dots, x_n : A_n$ of variables with types, in which the variables $x_1, \dots, x_n$ are different. The set $\{ x_1, \dots, x_n \}$ is the domain $\operatorname{dom}(\Gamma)$ of $\Gamma$. For a variable $x \notin \operatorname{dom}(\Gamma)$, the context $\Gamma, x : A$ is $\Gamma$ with $x : A$ added at the end. The empty context is written as nothing: $\vdash M : A$ means $\emptyset \vdash M : A$.
+:::
+
+::: lean def:stlc-context
 :::
 
 A context lists the types of the free variables of a term, as the hypotheses of a natural deduction proof list the formulas that the proof assumes. The order of the list does not matter for the rules below, since each variable occurs once.
@@ -33,6 +39,9 @@ The free variables, α-equivalence, substitution and β-reduction are as in Chap
 A **typing judgement** is a statement $\Gamma \vdash M : A$, read "$M$ has the type $A$ in the context $\Gamma$". A judgement is derivable in the **simply typed λ-calculus** in the style of Church if it is the conclusion of a finite tree built with the three rules
 $$ \dfrac{}{\Gamma \vdash x : A}\ \mathrm{var}\ (x : A \text{ in } \Gamma) \qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} $$
 where in ${\to}\mathrm{I}$ the variable $x$ is not in $\operatorname{dom}(\Gamma)$. Such a tree is a typing derivation. In the style of Curry, $M$ and $N$ are pure λ-terms, and the rule ${\to}\mathrm{I}$ concludes $\Gamma \vdash \lambda x.M : A \to B$ from $\Gamma, x : A \vdash M : B$. A term $M$ is typable if $\Gamma \vdash M : A$ is derivable for some $\Gamma$ and $A$.
+:::
+
+::: lean def:stlc-typing
 :::
 
 The judgement $\Gamma \vdash M : A$ uses the sign $\vdash$ of F2, where $\Gamma \vdash \varphi$ says that $\varphi$ is derivable from $\Gamma$. The match is not a pun. If the terms are erased from a typing derivation, the rules become the rules of F2 for implication: var is an assumption, ${\to}\mathrm{I}$ is the introduction of $\to$ and ${\to}\mathrm{E}$ is modus ponens. The names of the rules come from there, and Chapter 3 is about this match.

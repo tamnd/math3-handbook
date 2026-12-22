@@ -1,7 +1,7 @@
 ---
 title: Quy tắc cộng
 source: content/D1-discrete-mathematics/01-counting/02-sum-rule.md
-source_hash: "438f12b4"
+source_hash: "76e10ac4"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ Cho $A$ là một tập hữu hạn và $B \subseteq A$. Khi đó $\lvert A \set
 
 ::: proof
 Các tập $B$ và $A \setminus B$ rời nhau và có hợp là $A$. Theo @thm:sum-rule, $\lvert A \rvert = \lvert B \rvert + \lvert A \setminus B \rvert$.
+:::
+
+::: lean cor:cnt-complement
 :::
 
 Phần bù có ích khi các đối tượng cần đếm thì nhiều còn các đối tượng còn lại thì ít. Trong các số nguyên thuộc $[100]$, các bội của 5 là $5, 10, \dots, 100$, gồm 20 số, nên có $100 - 20 = 80$ số nguyên thuộc $[100]$ không là bội của 5. Mục sau dùng phần bù để đếm các số có chứa một chữ số cho trước.

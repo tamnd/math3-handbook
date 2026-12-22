@@ -16,6 +16,9 @@ Substitution keeps derivations: if $\Gamma \vdash M : A$, then $s(\Gamma) \vdash
 3. A **principal type** of a closed pure term $M$ is a type $A$ with $\vdash M : A$ such that every type $B$ with $\vdash M : B$ is an instance of $A$.
 :::
 
+::: lean def:stlc-unifier
+:::
+
 The identity $\lambda x.x$ has the principal type $\alpha \to \alpha$: each of its types is $B \to B$ for some $B$, which is the instance $\alpha := B$. Two principal types of one term are instances of each other, so they differ only in the names of their variables, and we speak of the principal type.
 
 In part 2 the condition says that $s = s \circ \sigma$, so $s$ first does what $\sigma$ does and then more. So $s(A)$ is an instance of $\sigma(A)$ for every $A$: the most general unifier makes the fewest choices.

@@ -16,6 +16,9 @@ $$ x_{k + 1} = D^{-1} \bigl( (L + U) x_k + b \bigr) , \qquad (x_{k + 1})_i = \fr
 Its iteration matrix is $G_J = D^{-1}(L + U) = I - D^{-1} A$.
 :::
 
+::: lean def:itm-jacobi
+:::
+
 Each new entry uses only the old vector, so all entries can be computed at once. For the model problem, the new value is the mean of the four old neighbours plus $h^{2} f_{ij}/4$:
 
 ```go file=examples/C1/iterative/iterative.go region=jacobi
@@ -58,6 +61,9 @@ $$ \lVert G_J \rVert_\infty = \max_i \sum_{j \ne i} \frac{\lvert a_{ij} \rvert}{
 by strict dominance. Then $\lVert e_k \rVert_\infty = \lVert G_J^{k} e_0 \rVert_\infty \le \lVert G_J \rVert_\infty^{k} \lVert e_0 \rVert_\infty$.
 :::
 
+::: lean thm:itm-jacobi-dominant
+:::
+
 ::: pitfall pit:itm-weak-dominance
 The model problem is not strictly diagonally dominant. At a point with four inner neighbours, $\lvert a_{ii} \rvert = 4/h^{2}$ is equal to the sum of the other entries, and the theorem gives only $\lVert G_J \rVert_\infty = 1$. Jacobi does converge on the model problem, but we need the eigenvalues to see it. Positive definite matrices are no help in general either: Jacobi can diverge on a symmetric positive definite matrix (@exr:itm-jacobi-spd-diverges).
 :::
@@ -70,6 +76,9 @@ The Jacobi sweep throws away information. When it reaches the unknown $x_i$, it 
 Let $A$ have a nonzero diagonal. The **Gauss-Seidel iteration** is the iteration of the splitting $M = D - L$, $N = U$:
 $$ (x_{k + 1})_i = \frac{1}{a_{ii}} \Bigl( b_i - \sum_{j < i} a_{ij} (x_{k + 1})_j - \sum_{j > i} a_{ij} (x_k)_j \Bigr) , \qquad i = 1, \dots, n . $$ {#eq:itm-gauss-seidel}
 Its iteration matrix is $G_{GS} = (D - L)^{-1} U$.
+:::
+
+::: lean def:itm-gauss-seidel
 :::
 
 In matrix form, $(D - L) x_{k + 1} = U x_k + b$, a lower triangular system. In practice we overwrite $x$ in place and need only one vector. The result depends on the order of the unknowns. The Go code of the next section with $\omega = 1$ is Gauss-Seidel in the row by row order.

@@ -18,6 +18,9 @@ The terms with indices are defined by these rules: each natural number $i$ is a 
 The translation of $M$ is $\ulcorner M \urcorner = \ulcorner M \urcorner_{\varnothing}$, with the empty list. The number that replaces a bound occurrence is its **de Bruijn index**: the number of $\lambda$ nodes strictly between the occurrence and its binder.
 :::
 
+::: lean def:ulc-de-bruijn
+:::
+
 The list $\Gamma$ holds the names of the $\lambda$ nodes above the current place, the nearest one last. A free variable keeps its name. The indices start at $0$, as the indices of Lean do. De Bruijn himself started at $1$ [@debruijn1972]. For example,
 $$ \ulcorner \lambda x.x(\lambda y.y x)z \urcorner = \lambda.0\,(\lambda.0\,1)\,z. $$
 The first $x$ is under one $\lambda$, its own, so it gets $0$; the second $x$ is under $\lambda y$ and then $\lambda x$, so it gets $1$. @fig:ulc-de-bruijn shows this term and an α-equivalent one, with the same translation. More examples, as the package prints them:
@@ -47,6 +50,9 @@ $$ i[j := N] = \begin{cases} N & \text{if } i = j, \\ i & \text{if } i \neq j, \
 $$ (\lambda.M)[j := N] = \lambda.(M[j + 1 := \mathrm{shift}^1_0(N)]), \qquad (M P)[j := N] = M[j := N]\; P[j := N]. $$
 The step of β on indices is
 $$ (\lambda.M)\, N \;\to\; \mathrm{shift}^{-1}_0\big(M[0 := \mathrm{shift}^1_0(N)]\big). $$ {#eq:ulc-beta-indices}
+:::
+
+::: lean def:ulc-shift
 :::
 
 Under $\lambda$ the cutoff rises by $1$, because the indices below it now point to binders inside the term. In the substitution, the index of the replaced variable rises by $1$ under each $\lambda$, and $N$ is shifted by $1$ to keep its free indices pointing out. In @eq:ulc-beta-indices the $\lambda$ disappears, so the indices of the body that pointed past it go down by $1$; the argument is shifted up first so that this lowering leaves it as it was. The following algorithm is these three definitions; @alg:ulc-parse gives the translation.
@@ -118,6 +124,9 @@ For each term $M$ with indices and each $c \ge 0$:
 
 ::: proof
 By induction on $M$, for all $c$ at once, since the cutoff changes under $\lambda$. For an index $i$: in part 1, $i + 0 = i$. In part 2, if $i \ge c$ then $i + e \ge c$, so both sides are $i + e + d$; if $i < c$, both sides are $i$. In part 3, if $i \ge c$ then $i + 1 \ge c$, and the result is $i + 1 - 1 = i$; if $i < c$, neither shift changes $i$. A variable is unchanged by every shift. For $\lambda.M$ and $M N$ the induction hypothesis, with the cutoff $c + 1$ under the $\lambda$, gives the result.
+:::
+
+::: lean prop:ulc-shift
 :::
 
 ## Back to names

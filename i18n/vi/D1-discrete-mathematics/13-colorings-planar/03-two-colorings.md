@@ -1,7 +1,7 @@
 ---
 title: Hai màu và chu trình lẻ
 source: content/D1-discrete-mathematics/13-colorings-planar/03-two-colorings.md
-source_hash: "c683acc4"
+source_hash: "bbac777b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $n \ge 3$. Chu trình $C_n$ có $\chi(C_n) = 2$ khi $n$ chẵn, và $\chi(C_
 Cho $n$ chẵn. Cho đỉnh $i$ màu 1 khi $i$ chẵn và màu 2 khi $i$ lẻ. Hai đầu mút của một cạnh $\{i, i + 1\}$ có tính chẵn lẻ khác nhau, và hai đầu mút của $\{n - 1, 0\}$ cũng vậy, vì $n - 1$ lẻ. Vậy đây là một cách tô 2 màu.
 
 Cho $n$ lẻ, và giả sử $c$ là một cách tô 2 màu. Hai đỉnh kề $i$ và $i + 1$ có màu khác nhau, nên $c(i + 1) = 3 - c(i)$. Bằng quy nạp theo $i$, $c(i) = c(0)$ với $i$ chẵn và $c(i) = 3 - c(0)$ với $i$ lẻ. Khi đó $n - 1$ chẵn, nên $c(n - 1) = c(0)$, nhưng $n - 1$ và $0$ kề nhau. Mâu thuẫn này cho thấy $\chi(C_n) \ge 3$. Ba màu là đủ: tô đường đi $0, 1, \dots, n - 2$ lần lượt bằng 1 và 2, và cho đỉnh $n - 1$ màu 3.
+:::
+
+::: lean prop:odd-cycle-chromatic
 :::
 
 @fig:odd-cycle-colors cho thấy hai trường hợp.
@@ -59,6 +62,9 @@ Chứng minh của @thm:bipartite-odd-cycle trong Chương 10 cũng cho một th
 
 ::: corollary cor:col-three-odd-cycle (Ba màu và chu trình lẻ)
 Nếu $\chi(G) \ge 3$ thì $G$ chứa một chu trình có độ dài lẻ.
+:::
+
+::: lean cor:col-three-odd-cycle
 :::
 
 ::: pitfall pit:col-no-triangle (Không có tam giác không có nghĩa là hai màu)

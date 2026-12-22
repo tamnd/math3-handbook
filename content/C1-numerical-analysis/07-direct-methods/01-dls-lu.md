@@ -22,6 +22,9 @@ $$ y_i = \Bigl( b_i - \sum_{j < i} l_{ij} y_j \Bigr) \Big/ l_{ii} , \qquad i = 1
 [[back-substitution|Back substitution]] solves $Ux = y$ for an upper triangular $U$ in the same way from the bottom up.
 :::
 
+::: lean def:dls-forward-substitution
+:::
+
 ```go file=examples/C1/linsys/linsys.go region=forward-sub
 for i := 0; i < n; i++ {
     s := b[i]
@@ -64,6 +67,9 @@ LU factorization of an $n \times n$ matrix costs $\frac{2}{3} n^{3} - \frac{1}{2
 At step $k$ there are $m = n - k$ rows below the pivot. Each needs one division for its multiplier and one multiplication and one subtraction for each of the $m$ entries to the right. So step $k$ costs $2m^{2} + m$, and
 $$ \sum_{m = 1}^{n - 1} (2m^{2} + m) = \frac{(n - 1) n (2n - 1)}{3} + \frac{n(n - 1)}{2} = \frac{2}{3} n^{3} - \frac{1}{2} n^{2} - \frac{1}{6} n . $$
 Row $i$ of back substitution costs $n - i$ multiplications, $n - i$ subtractions and one division, and $\sum_{i = 1}^{n} (2(n - i) + 1) = n^{2}$. With a unit diagonal the divisions go, which leaves $n^{2} - n$.
+:::
+
+::: lean prop:dls-flops
 :::
 
 @fig:dls-flops shows the time of the Go program against $n$. The slope of the line through the points is close to 3, as the count predicts. The speed is between $5 \cdot 10^{8}$ and $10^{9}$ flops per second, and it is lower for large $n$, when the matrix no longer fits in the fast memory of the processor. Library programs reorder the loops into blocks and reach far higher speeds on the same machine, with the same rounding errors.
