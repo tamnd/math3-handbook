@@ -1,7 +1,7 @@
 ---
 title: Không gian con xyclic và ma trận đồng hành
 source: content/A2-advanced-linear-algebra/07-rational-form/02-rcf-cyclic.md
-source_hash: "ad7446a2"
+source_hash: "5f808558"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Theo phần 5 của @prop:rcf-dictionary, $Z(v)$ là môđun con của $V_T$ do 
 ::: definition def:rcf-companion (Ma trận đồng hành)
 Cho $p = x^d + a_{d-1} x^{d-1} + \dots + a_1 x + a_0$ là đa thức chuẩn hóa bậc $d \geq 1$. **Ma trận đồng hành** của $p$ là ma trận cỡ $d \times d$
 $$ C(p) = \begin{bmatrix} 0 & 0 & \cdots & 0 & -a_0 \\ 1 & 0 & \cdots & 0 & -a_1 \\ 0 & 1 & \cdots & 0 & -a_2 \\ \vdots & & \ddots & & \vdots \\ 0 & 0 & \cdots & 1 & -a_{d-1} \end{bmatrix}. $$
+:::
+
+::: lean def:rcf-companion
 :::
 
 Nó có các số một ngay dưới đường chéo, các hệ số đổi dấu của $p$ ở cột cuối, và các số không ở những chỗ khác. Với $d = 1$, $C(x - a) = [a]$. @fig:rcf-companion-shape vẽ hình dạng này. Một số sách đặt các hệ số ở hàng cuối, hoặc dùng ma trận chuyển vị. Các kết quả của chương này đúng với mỗi quy ước đó.

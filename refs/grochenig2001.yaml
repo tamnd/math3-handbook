@@ -1,0 +1,9 @@
+key: grochenig2001
+type: book
+authors: ["Karlheinz Gröchenig"]
+title: Foundations of time-frequency analysis
+publisher: Birkhäuser
+year: 2001
+doi: 10.1007/978-1-4612-0003-1
+open: false
+note: "The short-time Fourier transform, Gabor frames and the Wigner distribution; further reading for C6, Chapter 6."

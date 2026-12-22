@@ -1,0 +1,11 @@
+key: chern1955
+type: article
+authors: [Shiing-Shen Chern]
+title: An elementary proof of the existence of isothermal parameters on a surface
+journal: Proceedings of the American Mathematical Society
+volume: 6
+year: 1955
+pages: 771-782
+doi: 10.1090/s0002-9939-1955-0074856-1
+open: true
+note: Finds coordinates in which a metric on a surface is a multiple of the Euclidean metric, for coefficients that need only be Hölder continuous.

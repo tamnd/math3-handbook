@@ -26,7 +26,7 @@ The Hamming code of A1 has $k + d = 4 + 3 = 7$, and the bound allows 8. For bina
 An $(n, M, d)_q$ code with $M = q^{n - d + 1}$ is a **maximum distance separable code**, or MDS code. A linear $[n, k, d]_q$ code with $k \ge 1$ is MDS exactly when $d = n - k + 1$.
 :::
 
-The whole space $\mathbb{F}_q^n$ with $d = 1$ is MDS. So is the repetition code $[n, 1, n]_q$. For $n \ge 2$ the words with coordinate sum 0 form an MDS code $[n, n - 1, 2]_q$. These three families exist for every $q$, and we call them the trivial MDS codes. The tetracode is another example. In Chapter 6 the Reed-Solomon codes give MDS codes of length up to $q$ for every dimension.
+The whole space $\mathbb{F}_q^n$ with $d = 1$ is MDS. So is the repetition code $[n, 1, n]_q$. For $n \ge 2$ the words with coordinate sum 0 form an MDS code $[n, n - 1, 2]_q$. These three families exist for every $q$, and we call them the trivial MDS codes. The tetracode is another example. In Chapter 7 the Reed-Solomon codes give MDS codes of length up to $q$ for every dimension.
 
 ::: proposition prop:cbd-mds-columns (MDS codes and columns)
 Let $C$ be an $[n, k]_q$ code with $1 \le k \le n$ and generator matrix $G$. The following are equivalent.

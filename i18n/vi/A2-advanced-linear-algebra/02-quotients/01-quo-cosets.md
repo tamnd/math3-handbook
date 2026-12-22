@@ -1,7 +1,7 @@
 ---
 title: Lớp kề
 source: content/A2-advanced-linear-algebra/02-quotients/01-quo-cosets.md
-source_hash: "0558e956"
+source_hash: "5a5173e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Trong chương này $V$ là một không gian vectơ trên một trường $F$ v
 ::: definition def:quo-coset (Lớp kề)
 Với $v$ thuộc $V$, **lớp kề** của $W$ qua $v$ là tập
 $$ v + W = \{v + w : w \in W\} . $$
+:::
+
+::: lean def:quo-coset
 :::
 
 Với một đường thẳng $W$ trong $\mathbb{R}^2$, các lớp kề là các đường thẳng song song với $W$, như trong @fig:quo-opening. Với một mặt phẳng $W$ trong $\mathbb{R}^3$, chúng là các mặt phẳng song song với $W$ (@fig:quo-cosets-planes). Lớp kề $0 + W$ chính là $W$.

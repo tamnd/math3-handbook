@@ -1,0 +1,11 @@
+key: paleywiener1934
+type: book
+authors: [Raymond E. A. C. Paley, Norbert Wiener]
+title: Fourier Transforms in the Complex Domain
+publisher: American Mathematical Society
+address: New York
+series: American Mathematical Society Colloquium Publications 19
+year: 1934
+doi: 10.1090/coll/019
+open: false
+note: Characterizes the transforms of square integrable functions that are zero on a half-line or outside a bounded interval, by holomorphic extensions.

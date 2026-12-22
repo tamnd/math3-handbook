@@ -12,4 +12,4 @@ G4, Chapter 12, gave the groups, their exponential maps and their actions. Chapt
 
 ## Other books
 
-[@arnold1989, §20 and Appendix 5] is the closest source. [@marsdenratiu1999, Chapters 9, 11 and 12] treats Lie groups and momentum maps in full. [@josesaletan1998, Chapter 3] treats Noether's theorem with many examples. [@landau1976, §§6-10] derives the conservation laws from the symmetries of space and time in a few pages.
+[@arnold1989, §20 and Appendix 5] is the closest source. [@marsdenratiu1999, Chapters 9, 11 and 12] treats Lie groups and momentum maps in full. [@josesaletan1998, Chapter 3] treats Noether's theorem with many examples. [@landau1976, Chapter II] derives the conservation laws from the symmetries of space and time in a few pages.

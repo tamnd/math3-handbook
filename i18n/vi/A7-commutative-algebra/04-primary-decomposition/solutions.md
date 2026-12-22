@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A7-commutative-algebra/04-primary-decomposition/solutions.md
-source_hash: "e6372fe3"
+source_hash: "481a2689"
 translator: agent
 reviewed_by: ""
 ---
