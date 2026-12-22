@@ -44,7 +44,7 @@ $$ d_r(xy) = d_r(x)\,y + (-1)^{p+q}\,x\,d_r(y) \quad \text{for } x \in E_r^{p,q}
 and such that the product on $E_{r+1}$ is the one that the product on $E_r$ induces. It *converges* to a graded ring $H$ with a multiplicative filtration if the isomorphisms @eq:spsq-convergence respect the products of the layers.
 :::
 
-By @eq:spsq-leibniz a product of two cocycles is a cocycle, and its product with a coboundary is a coboundary. So $E_{r+1}$ inherits a product. For a set of generators of the ring $E_r$ the rule gives $d_r$ on all of $E_r$.
+By @eq:spsq-leibniz the product of two cocycles is a cocycle, and the product of a cocycle and a coboundary is a coboundary. So $E_{r+1}$ inherits a product. For a set of generators of the ring $E_r$ the rule gives $d_r$ on all of $E_r$.
 
 ::: example ex:spsq-leibniz (One value and all differentials)
 Let $K$ be a field of characteristic $0$. A first quadrant multiplicative spectral sequence has

@@ -13,7 +13,7 @@ Let $E_2^{p,q} \Rightarrow H^{p+q}$, and let $E_2^{p,q} = 0$ for all $q \neq b$.
 :::
 
 ::: exercise exr:spsq-last-page {level=1}
-Let $E$ be a first quadrant spectral sequence that starts at $a = 2$. On which page is the last differential that can arrive at $(3, 0)$, and where does it start? From which page on is the object at $(3, 0)$ the limit?
+Let $E$ be a first quadrant spectral sequence that starts at $a = 2$. On which page is the last differential that can arrive at $(3, 0)$, and where does it start? From which page on is the object at $(3, 0)$ equal to $E_\infty^{3,0}$?
 :::
 
 ::: exercise exr:spsq-checkerboard {level=1}

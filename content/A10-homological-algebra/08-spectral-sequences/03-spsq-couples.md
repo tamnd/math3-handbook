@@ -61,7 +61,7 @@ Take $\ell = 2$ and let $C$ be $\mathbb{Z} \xrightarrow{4} \mathbb{Z}$ in the de
 
 *Page 2.* $ke = 2 = i(1)$, so $d_2e = [j(1)] = f$. The differential $d_2$ is an isomorphism, and $E_3 = 0$.
 
-So the Bockstein homomorphism does not see the group $\mathbb{Z}/4$, but the second page does. In general the pages find all torsion of order a power of $\ell$ (@exr:spsq-bockstein-torsion).
+So the Bockstein homomorphism does not see the group $\mathbb{Z}/4$, but the second page does. If all $H^n(C)$ are finitely generated, the pages find all torsion of order a power of $\ell$ (@exr:spsq-bockstein-torsion).
 :::
 
 ## Complexes over a field
@@ -81,7 +81,7 @@ By this, $C$ is a direct sum of filtered complexes with one or two basis element
 :::
 
 ::: algorithm alg:spsq-pages (Pages of a filtered complex over a finite field)
-Input: a complex over $\mathbb{F}_p$ with an adapted basis $v_1, \dots, v_m$ in which the layers do not increase, and the coefficients of each $dv_i$. Output: the pairs $(i, t)$ of the proof, and so the dimensions of all pages.
+Input: a complex over $\mathbb{F}_\ell$ with an adapted basis $v_1, \dots, v_m$ in which the layers do not increase, and the coefficients of each $dv_i$. Output: the pairs $(i, t)$ of the proof, and so the dimensions of all pages.
 
 1. For $i = 1, \dots, m$ let $w = dv_i$.
 2. As long as $w \neq 0$ and there is a stored vector with the same last term, subtract a multiple of it from $w$ such that this term cancels.
@@ -103,7 +103,7 @@ for i, w := range c.D {
 }
 ```
 
-The elimination is the ordinary one, with a fixed order of the rows and columns. So one elimination contains all pages. This is special to fields. For finite abelian groups the file `couple.go` derives an exact couple step by step, as in @thm:spsq-derived-couple. The tests run both programs on $500$ random filtered complexes, and the dimensions of all pages agree.
+The elimination is the ordinary one, with a fixed order of the rows and columns. So one elimination contains all pages. This is special to fields. For finite abelian groups the file `couple.go` derives an exact couple step by step, as in @thm:spsq-derived-couple. The tests run both programs on $500$ random filtered complexes, and the dimensions of all columns of all pages agree.
 
 ::: check chk:spsq-couples
 1. Find the derived couple of a couple with $E = 0$. What is $i$ in this case?

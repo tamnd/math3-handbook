@@ -12,13 +12,13 @@ $$ E_\infty^{p,q} \cong F^pH^{p+q} / F^{p+1}H^{p+q} $$ {#eq:spsq-convergence}
 for all $p$ and $q$. We write $E_a^{p,q} \Rightarrow H^{p+q}$, where $E_a$ is the first page or another page that we want to name.
 :::
 
-So the diagonal $p + q = n$ of the limit page has the layers of $H^n$. The subobject of $H^n$ is at the lower right end, and the quotient is at the upper left end. @fig:spsq-filtration shows this. For the complex of @sec:spsq-opening each diagonal has one class. The class $x_2$ at $(2, -2)$ says $F^2H^0 = H^0$, and $y_0$ at $(0, 1)$ says $F^1H^1 = 0$.
+So the diagonal $p + q = n$ of the limit page has the layers of $H^n$. The subobject of $H^n$ is at the lower right end, and the quotient is at the upper left end. @fig:spsq-filtration shows this. For the complex of @sec:spsq-opening the diagonals $n = 0$ and $n = 1$ have one class each. The class $x_2$ at $(2, -2)$ says $F^2H^0 = H^0$, and $y_0$ at $(0, 1)$ says $F^1H^1 = 0$.
 
 ::: figure fig:spsq-filtration {fig=a10-spsq-filtration width=0.95}
 One diagonal of a limit page in the first quadrant. The object at $(3, 0)$ is the subobject $F^3H^3$ of $H^3$, and each step up to the left adds one layer. The object at $(0, 3)$ is the quotient $H^3/F^1H^3$.
 :::
 
-The isomorphisms @eq:spsq-convergence belong to the data. Every collection of objects of the right size is a limit for the definition, but useful limits come with a construction. Chapter 9 proves that the spectral sequence of a filtered complex converges to its cohomology, if the filtration is finite in each degree.
+The isomorphisms @eq:spsq-convergence belong to the data. For the definition any objects $H^n$ with finite filtrations are a limit, if their layers are isomorphic to the $E_\infty^{p,n-p}$. Useful limits come with a construction. Chapter 9 proves that the spectral sequence of a filtered complex converges to its cohomology, if the filtration is finite in each degree.
 
 In the first quadrant $E_\infty^{p,n-p} = 0$ for $p < 0$ and for $p > n$. So $F^pH^n$ does not change below $p = 0$ or above $p = n + 1$, and
 $$ H^n = F^0H^n \supseteq F^1H^n \supseteq \cdots \supseteq F^nH^n \supseteq F^{n+1}H^n = 0 . $$ {#eq:spsq-first-quadrant-filtration}
@@ -26,18 +26,18 @@ So $H^n = 0$ for $n < 0$, and $H^0 = E_\infty^{0,0}$.
 
 ## The edges
 
-The column $p = 0$ and the row $q = 0$ bound the first quadrant. No differential arrives at the column from the left, and none leaves the row. So the limit at $(0, n)$ is a subobject of the first page, and at $(n, 0)$ it is a quotient.
+The column $p = 0$ and the row $q = 0$ bound the first quadrant. From page $2$ on, no nonzero differential arrives at the column, and none leaves the row. So $E_\infty^{0,n}$ is a subobject of $E_2^{0,n}$, and $E_\infty^{n,0}$ is a quotient of $E_2^{n,0}$.
 
 ::: proposition prop:spsq-edge (Edge morphisms)
 Let $E_2^{p,q} \Rightarrow H^{p+q}$ be in the first quadrant. There are morphisms
 $$ E_2^{n,0} \to H^n \to E_2^{0,n} . $$ {#eq:spsq-edge}
-The first one has the image $F^nH^n$ and the kernel $B_\infty^{n,0}$. The second one has the kernel $F^1H^n$ and the image $Z_\infty^{0,n}$.
+The first one has the image $F^nH^n$ and the kernel $B_\infty^{n,0}$. The second one has the kernel $F^1H^n$ and the image $Z_\infty^{0,n}$. Here $Z_\infty$ and $B_\infty$ belong to the sequence that starts with the page $E_2$.
 :::
 
 These are the **edge morphisms**. The first one is the composite of the epi $E_2^{n,0} \to E_\infty^{n,0}$ with $E_\infty^{n,0} \cong F^nH^n \subseteq H^n$. @exr:spsq-edge asks for the rest. In applications the edges are often known maps, such as a restriction or an inflation in group cohomology. Then the spectral sequence measures how far they are from being isomorphisms. In @fig:spsq-edges the differentials show which classes of the edges are lost.
 
 ::: figure fig:spsq-edges {fig=a10-spsq-edges width=0.95}
-The two edges for $n = 3$. Two differentials arrive at $(3, 0)$, so the limit there is a quotient of $E_2^{3,0}$ and maps into $H^3$. Three differentials leave $(0, 3)$, so the limit there is a subobject of $E_2^{0,3}$, and $H^3$ maps onto it.
+The two edges for $n = 3$. Two differentials arrive at $(3, 0)$, so $E_\infty^{3,0}$ is a quotient of $E_2^{3,0}$ and maps into $H^3$. Three differentials leave $(0, 3)$, so $E_\infty^{0,3}$ is a subobject of $E_2^{0,3}$, and $H^3$ maps onto it.
 :::
 
 If $E_2^{p,q} = 0$ for all $q > 0$, then every $H^n$ has one layer, and $E_2^{n,0} \to H^n$ is an isomorphism. The same holds for $H^n \to E_2^{0,n}$ if the column $p = 0$ is the only one.

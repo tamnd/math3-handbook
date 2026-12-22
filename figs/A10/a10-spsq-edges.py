@@ -15,7 +15,7 @@ S = 1.9
 @figure("a10-spsq-edges", size=(FULL, 2.7), alt=ALT)
 def edges(c):
     c.region([(-0.35, -0.3), (S * 4 + 0.4, -0.3), (S * 4 + 0.4, 0.3), (0.35, 0.3), (0.35, 3.35), (-0.35, 3.35)], color="ink",
-             k=0.07)
+             k=0.91)
     for p in range(5):
         for q in range(4):
             c.point((S * p, q), r=1.4, color="muted")
