@@ -39,7 +39,7 @@ Take $A = k$ and $f = 0$. The theorem gives a homomorphism $\varepsilon \colon U
 ::: proposition prop:pbw-modules (Modules over $L$ and over $U(L)$)
 Let $V$ be a vector space.
 
-1. For each $L$-module structure on $V$ there is exactly one structure of a left $U(L)$-module on $V$ with $\iota(x)v = xv$ for all $x \in L$, $v \in V$. Every left $U(L)$-module structure on $V$ arises in this way.
+1. For each $L$-module structure on $V$ there is exactly one structure of a left $U(L)$-module on $V$ with $\iota(x)v = xv$ for all $x \in L$, $v \in V$. Every left $U(L)$-module structure on $V$ in which the scalars of $k$ act as they do on $V$ arises in this way.
 2. The submodules of $V$ over $L$ and over $U(L)$ are the same subspaces. A linear map between two modules is a homomorphism over $L$ exactly when it is one over $U(L)$.
 :::
 

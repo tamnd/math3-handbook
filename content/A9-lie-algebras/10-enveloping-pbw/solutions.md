@@ -121,7 +121,7 @@ Let $u = \sum_a u_ax^{(a)}$. The products $x^{(b)} \otimes x^{(c)}$ are a basis 
 ::: solution exr:pbw-compute-sl3
 `Count` with $d = 8$ and the bound $4$ returns $1, 9, 45, 165, 495$. These are $\binom88$, $\binom98$, $\binom{10}8$, $\binom{11}8$ and $\binom{12}8$. The test `TestCount` compares them.
 
-For the second part take the word $x_ix_jx_l$. The first way calls `Rewrite` on $x_ix_j$, multiplies by $x_l$ and calls `Rewrite` again. The second way starts with $x_jx_l$ and multiplies by $x_i$ from the left. The test `TestAssociative` checks that the two results agree for all $512$ triples. By @thm:pbw-theorem this must be so, since all these elements are equal in $U(\mathfrak{sl}_3)$. The calculation confirms the bracket table: with a table that violates the Jacobi identity the two results differ for some triple.
+For the second part take the word $x_ix_jx_l$. The first way calls `Rewrite` on $x_ix_j$, multiplies by $x_l$ and calls `Rewrite` again. The second way starts with $x_jx_l$ and multiplies by $x_i$ from the left. The test `TestAssociative` checks that the two results agree for all $512$ triples. By @thm:pbw-theorem this must be so, since all these elements are equal in $U(\mathfrak{sl}_3)$. The calculation confirms the bracket table: with an alternating table that violates the Jacobi identity the two results differ for some triple.
 :::
 
 ::: solution exr:pbw-lean

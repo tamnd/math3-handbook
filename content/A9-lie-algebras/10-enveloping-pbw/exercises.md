@@ -24,7 +24,7 @@ Let $H$ be the Heisenberg algebra with the basis $p, q, z$, $[p, q] = z$ and $z$
 
 ::: exercise exr:pbw-modules {level=2}
 1. Prove @prop:pbw-modules without the universal property: let $T(L)$ act on $V$, and show that $J$ acts by $0$.
-2. Let $V$ be an $L$-module and $v \in V$. Show that the smallest submodule that contains $v$ is $U(L)v$, and that it is isomorphic to $U(L)/I$ for a left ideal $I$. Find generators of $I$ for the primitive vector $v_0$ of $V(1)$.
+2. Let $V$ be an $L$-module and $v \in V$. Show that the smallest submodule that contains $v$ is $U(L)v$, and that it is isomorphic to $U(L)/I$ for a left ideal $I$. For $L = \mathfrak{sl}_2(\mathbb{C})$, find generators of $I$ for the [[primitive-vector|primitive vector]] $v_0$ of $V(1)$.
 :::
 
 ::: exercise exr:pbw-surjection {level=2}
@@ -48,7 +48,7 @@ Let $\Delta \colon U(L) \to U(L) \otimes U(L)$ be the homomorphism with $\Delta(
 :::
 
 ::: exercise exr:pbw-compute-sl3 {level=2 compute=true}
-Use the Go functions `Count` and `Rewrite`. Find the numbers of ordered monomials of $U(\mathfrak{sl}_3)$ of degree at most $k = 0, \dots, 4$, and compare with $\binom{k+8}{8}$. Then check that the two ways to rewrite $x_ix_jx_l$, first the left pair or first the right pair, agree for all $8^3$ triples of basis elements.
+Use the Go functions `Count` and `Rewrite`. Find the numbers of ordered monomials of $U(\mathfrak{sl}_3)$ of degree at most $m = 0, \dots, 4$, and compare with $\binom{m+8}{8}$. Then check that the two ways to rewrite $x_ix_jx_l$, first the left pair or first the right pair, agree for all $8^3$ triples of basis elements.
 :::
 
 ::: exercise exr:pbw-lean {level=2 lean=true}
@@ -103,7 +103,7 @@ Let $k$ have characteristic $0$. An element of $T^m(L)$ is symmetric if it is fi
 :::
 
 ::: exercise exr:pbw-witt-construction {level=4 source=witt1937a}
-Let $L$ have a basis with a totally ordered index set, and let $A$ be the vector space with a basis of the increasing sequences of indices. This exercise gives a second proof of the PBW theorem: there is a linear map $\sigma \colon T(L) \to A$ that sends each increasing word to its sequence and satisfies
+Let $L$ have a basis with a totally ordered index set, and let $A$ be the vector space with a basis of the sequences $i_1 \le i_2 \le \dots \le i_p$ of indices, $p \ge 0$. We call them increasing. This exercise gives a second proof of the PBW theorem: there is a linear map $\sigma \colon T(L) \to A$ that sends each increasing word to its sequence and satisfies
 $$ \sigma(u \otimes x \otimes y \otimes v) - \sigma(u \otimes y \otimes x \otimes v) = \sigma(u \otimes [x, y] \otimes v) . $$
 
 1. Show that such a map $\sigma$ implies the theorem.

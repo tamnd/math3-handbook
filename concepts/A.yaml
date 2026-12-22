@@ -6373,7 +6373,7 @@
     en: [universal enveloping algebras, enveloping algebra, enveloping algebras]
     vi: [các đại số bao phổ dụng, đại số bao]
   home: A9/10-enveloping-pbw/02-pbw-universal
-  prerequisites: [lie-algebra, tensor-algebra]
+  prerequisites: [lie-algebra-over-field, tensor-algebra]
   mathlib: UniversalEnvelopingAlgebra
 - id: filtered-algebra
   term:
@@ -6419,5 +6419,5 @@
     en: [free Lie algebras]
     vi: [các đại số Lie tự do]
   home: A9/10-enveloping-pbw/06-pbw-free
-  prerequisites: [lie-algebra, free-algebra]
+  prerequisites: [lie-algebra-over-field, free-algebra]
   mathlib: FreeLieAlgebra

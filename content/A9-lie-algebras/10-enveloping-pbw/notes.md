@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Poincaré worked in 1900 with infinitesimal transformations of a continuous group. He stated that the relations bring every polynomial in them to exactly one normal form [@poincare1900a]. His normal forms are the symmetric tensors of @exr:pbw-poincare. In 1937 Birkhoff and Witt proved the theorem for Lie algebras over a field, independently of the older work. Birkhoff rewrote words as in @alg:pbw-rewrite, and he showed that two ways of rewriting always meet again [@birkhoff1937]. Witt used the relations between the transpositions in the symmetric group. In the same paper he embedded the free Lie algebra in the free associative algebra and found the formula of Section 10.6 [@witt1937a]. The name of Poincaré was added later, by Bourbaki in 1960. Grivel tells this history in detail [@grivel2004].
+Poincaré worked in 1900 with infinitesimal transformations of a continuous group. He stated that the relations bring every polynomial in them to exactly one normal form [@poincare1900a]. His normal forms are the symmetric tensors of @exr:pbw-poincare. In 1937 Birkhoff and Witt proved the theorem for Lie algebras over a field, without a mention of the older work [@tonthattran1999]. Birkhoff rewrote words as in @alg:pbw-rewrite, and he showed that two ways of rewriting always meet again [@birkhoff1937]. Witt used the relations between the transpositions in the symmetric group. In the same paper he embedded the free Lie algebra in the free associative algebra and found the formula of Section 10.6 [@witt1937a]. Cartan and Eilenberg called it the Poincaré-Witt theorem in 1956, and the name with all three seems to come from Bourbaki in 1960 [@tonthattran1999]. Grivel tells this history in detail [@grivel2004].
 
 ## Where it goes
 

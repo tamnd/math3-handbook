@@ -65,7 +65,7 @@ The Jacobi identity enters at one place, where three letters stand in the wrong 
 ::: proof (Proof of @thm:pbw-theorem)
 We prove part 2 first. By @prop:pbw-surjection the classes of the ordered monomials of length $p$ span $\operatorname{gr}_p U(L)$, since the $z_M$ with $|M| = p$ span $S^p(L)$. By induction on $m$ the ordered monomials of length at most $m$ span $U_m(L)$.
 
-By @prop:pbw-modules the module $S$ of the lemma is a left $U(L)$-module. Let $M = (i_1, \dots, i_p)$ be increasing, and let $x_M = x_{i_1} \cdots x_{i_p}$. The first rule of @eq:pbw-action, used $p$ times from the right, gives
+By @prop:pbw-modules the module $S$ of the lemma is a left $U(L)$-module. Let $M = (i_1, \dots, i_p)$ with $i_1 \le \dots \le i_p$, and let $x_M = x_{i_1} \cdots x_{i_p}$. The first rule of @eq:pbw-action, used $p$ times from the right, gives
 $$ x_M \cdot 1 = x_{i_1} \cdots x_{i_{p-1}} \cdot z_{i_p} = \dots = z_{i_1} \cdots z_{i_p} = z_M . $$ {#eq:pbw-on-one}
 The $z_M$ are linearly independent in $S$. So the $x_M$ are linearly independent in $U(L)$.
 
@@ -85,7 +85,7 @@ A **PBW basis** of $U(L)$ is the basis of the ordered monomials @eq:pbw-ordered 
 
 ::: proof
 1. The $x_i = \iota(x_i)$ are ordered monomials of length $1$, so they are linearly independent.
-2. Choose a basis of $M$, extend it to a basis of $L$, and let the basis elements of $M$ come first. Then each ordered monomial of $L$ is $x_Mx_{M'}$ in exactly one way, with an ordered monomial $x_M$ of $M$ and an ordered monomial $x_{M'}$ in the other basis elements. So $U(M) \to U(L)$ sends a basis to independent elements, and the $x_{M'}$ are a basis of $U(L)$ over $U(M)$.
+2. Choose a basis of $M$, extend it to a basis of $L$, and let the basis elements of $M$ come first. Then each ordered monomial of $L$ is $x_Ax_B$ in exactly one way, with an ordered monomial $x_A$ of $M$ and an ordered monomial $x_B$ in the other basis elements. So $U(M) \to U(L)$ sends a basis to independent elements, and the $x_B$ are a basis of $U(L)$ over $U(M)$.
 :::
 
 From now on we write $x$ for $\iota(x)$ and regard $L$ as a subspace of $U(L)$. For $\dim L = n$ the bound of @ex:pbw-upper-bound is an equality:
@@ -99,7 +99,7 @@ The algebra $U(L)$ has no zero divisors, and the degree of a product is the sum 
 By the theorem $\operatorname{gr} U(L) \cong S(L)$ is a polynomial algebra over a field. Two polynomials involve only finitely many variables, and a polynomial ring in finitely many variables over a field has no zero divisors. Now use @lem:pbw-leading.
 :::
 
-The proof used the field $k$ only to choose a basis of $L$. So the theorem holds for a Lie algebra over a commutative ring $R$ if $L$ is a free $R$-module.
+The proof of @thm:pbw-theorem used the field $k$ only to choose a basis of $L$. So the theorem holds for a Lie algebra over a commutative ring $R$ if $L$ is a free $R$-module.
 
 @fig:pbw-staircase shows the basis for $\mathfrak{sl}_2$ as points of a lattice.
 
@@ -130,7 +130,7 @@ for range d { // one more letter: use it no time, or once more
 return n
 ```
 
-For $d = 3$ the program returns $1, 4, 10, 20, 35, 56$.
+For $d = 3$ and $m = 5$ the program returns $1, 4, 10, 20, 35, 56$.
 
 ::: check chk:pbw-theorem
 1. Let $L$ be as in @ex:pbw-affine. Which of $1, x, y, xy, yx, x^2, y^2$ can you leave out to get a basis of $U_2(L)$?

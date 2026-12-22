@@ -4,7 +4,7 @@ title: Filtrations and graded algebras
 
 ## Degree at most p
 
-The tensor algebra has a degree: $T(L)$ is the direct sum of the parts $T^p(L)$. The relation $xy - yx = [x, y]$ mixes the degrees $2$ and $1$, so $U(L)$ has no such decomposition. What survives is the statement that an element has degree at most $p$.
+The tensor algebra has a degree: $T(L)$ is the direct sum of the parts $T^p(L)$. The relation $xy - yx = [x, y]$ mixes the degrees $2$ and $1$, so this decomposition does not pass to $U(L)$ when some bracket is not $0$. What survives is the statement that an element has degree at most $p$.
 
 ::: definition def:pbw-filtered (Filtered algebra)
 A **filtered algebra** is an algebra $A$ with subspaces $A_0 \subseteq A_1 \subseteq A_2 \subseteq \cdots$ such that $1 \in A_0$, $\bigcup_p A_p = A$ and $A_pA_q \subseteq A_{p+q}$ for all $p, q \ge 0$. We put $A_{-1} = 0$.

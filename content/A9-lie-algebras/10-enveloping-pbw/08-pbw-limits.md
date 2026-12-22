@@ -28,17 +28,15 @@ $$ (f^p)^a (h^p - h)^b (e^p)^c \, f^ih^je^l \qquad \text{with } a, b, c \ge 0 \t
 The leading term of such a product in $\operatorname{gr} U(\mathfrak{sl}_2) = k[f, h, e]$ is $f^{pa+i}h^{pb+j}e^{pc+l}$, by @lem:pbw-leading. By division with remainder each monomial of $k[f, h, e]$ occurs exactly once. So the products are a basis of $U(\mathfrak{sl}_2)$, by induction on the degree. So the $p^3$ elements $f^ih^je^l$ are a basis over the subalgebra.
 :::
 
-In characteristic $0$ the center is only $k[c]$, and $U(\mathfrak{sl}_2)$ is far from finite over it. The same construction works for a Lie algebra $L$ of $n \times n$ matrices that contains the matrix power $x^{[p]}$ of each $x \in L$. By the lemma in $\mathfrak{gl}_n$, $(\operatorname{ad} x)^p = \operatorname{ad} x^{[p]}$ on $L$. So $x^p - x^{[p]}$, with $x^p$ formed in $U(L)$, is central in $U(L)$. For $\mathfrak{sl}_2$, $e^{[p]} = f^{[p]} = 0$ and $h^{[p]} = h$.
+In characteristic $0$ the center is only $k[c]$ (@exr:pbw-center-sl2), and $U(\mathfrak{sl}_2)$ is far from finite over it. In characteristic $p$ the same construction works for a Lie algebra $L$ of $n \times n$ matrices that contains the matrix power $x^{[p]}$ of each $x \in L$. By the lemma in $\mathfrak{gl}_n$, $(\operatorname{ad} x)^p = \operatorname{ad} x^{[p]}$ on $L$. So $x^p - x^{[p]}$, with $x^p$ formed in $U(L)$, is central in $U(L)$. For $\mathfrak{sl}_2$, $e^{[p]} = f^{[p]} = 0$ and $h^{[p]} = h$.
 
 ## A basis of the free Lie algebra
 
 Witt's formula gives the dimensions $\ell_m$, but no basis. Bases of $\mathcal{L}(X)$ that consist of iterated brackets of the letters are known in all degrees. They are called Hall bases, and the brackets in them are chosen by a rule on an ordered set of trees. We do not prove that they exist, and we do not use it. The proof is in [@hall1950].
 
-## Cohomology and other directions
+## Cohomology
 
 Since $L$-modules are modules over a ring, the methods of homological algebra apply to them. The groups $\operatorname{Ext}$ of $U(L)$-modules, with $k$ as the trivial module, define the cohomology of the Lie algebra $L$. Whitehead's lemma of Chapter 5 (@prop:ssla-whitehead) is a statement about the first of these groups. A10 Homological Algebra treats them. There the PBW theorem supplies a resolution of $k$ by free $U(L)$-modules.
-
-The embedding $L \subseteq U(L)$ is into an algebra of infinite dimension. A theorem of Ado says more in characteristic $0$: every $L$ of finite dimension lies in some $\mathfrak{gl}_n(k)$. It needs other tools [@jacobson1962, Chapter VI].
 
 ::: check chk:pbw-limits
 1. For $p = 2$, show directly that $h$ itself is central in $U(\mathfrak{sl}_2)$.
