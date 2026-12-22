@@ -1,0 +1,9 @@
+title: "Ước lượng Calderón-Zygmund và lý thuyết Lᵖ"
+budget: 37
+concepts: [stopping-cubes, calderon-zygmund-inequality, strong-solution-elliptic, reverse-holder-inequality, gehring-lemma, meyers-theorem]
+figures: [n11-ecz-opening, n11-ecz-cubes, n11-ecz-split, n11-ecz-kernel, n11-ecz-cancellation, n11-ecz-interpolation, n11-ecz-oscillation, n11-ecz-gehring, n11-ecz-symbol]
+sources: [calderonzygmund1952, agmon1959, johnnirenberg1961, meyers1963, gehring1973, astala1994, geiss2010, gilbargtrudinger2001, stein1970, giaquinta1983, hanlin2011, mathlib2026]
+source: content/N11-elliptic-equations/07-lp-estimates/chapter.yaml
+source_hash: "2e566ace"
+translator: agent
+reviewed_by: ""

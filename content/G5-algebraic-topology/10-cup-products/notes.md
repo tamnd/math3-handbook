@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Künneth computed the Betti numbers and the torsion of a product of manifolds in 1923 [@kunneth1923], the homology form of @thm:cup-kunneth. The product on cohomology came only after cohomology itself. Alexander defined it in 1936 [@alexander1936], with a product of cochains that he called the connectivity ring. Whitney's paper of 1938 [@whitney1938b] gave the formula of @eq:cup-cup with front faces and back faces, the cap product and the name cup product.
+Künneth computed the Betti numbers of a product of manifolds in 1923 [@kunneth1923] and its torsion in 1924 [@kunneth1924], the homology form of @thm:cup-kunneth. The product on cohomology came only after cohomology itself. Alexander defined it in 1936 [@alexander1936], with a product of cochains that he called the connectivity ring. Whitney's paper of 1938 [@whitney1938b] gave the formula of @eq:cup-cup with front faces and back faces, the cap product and the name cup product.
 
 Hopf defined his invariant of maps $S^3 \to S^2$ in 1931 [@hopf1931], as the linking number of the preimages of two points. He showed that his map has invariant $1$, the first map between spheres of different dimensions that is not nullhomotopic. The definition by the cup square in $C_f$ came after cup products. Borsuk proved the theorem on antipodal points in 1933 [@borsuk1933], with a remark that Ulam had conjectured it. Stone and Tukey proved the ham sandwich theorem for measures in all dimensions in 1942 [@stonetukey1942].
 
