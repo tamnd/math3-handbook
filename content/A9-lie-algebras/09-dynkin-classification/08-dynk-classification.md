@@ -46,6 +46,8 @@ For a root $\beta \in \Phi$ and $x \in L_\beta$, $h' \in H'$ we have $[h', a(x)]
 The dimensions of the simple Lie algebras of rank at most $8$. The series $B_n$ and $C_n$ have equal dimensions and share one curve, which starts at $n = 2$. The five exceptional algebras are drawn in color, with their dimensions.
 :::
 
+@fig:dynk-dimensions shows how the dimensions grow with the rank.
+
 ## What the proof rests on
 
 This book proves the classification except for two theorems that it states. We say exactly where they enter.

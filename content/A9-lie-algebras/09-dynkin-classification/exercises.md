@@ -29,7 +29,7 @@ Give a second proof of the first claim of @prop:dynk-connected without @prop:rsy
 :::
 
 ::: exercise exr:dynk-rules {level=2}
-Prove the rules of @lem:dynk-admissible-rules again by the method of one vector. Let $U$ be an admissible set.
+Prove rules 3 and 4 of @lem:dynk-admissible-rules again by the method of one vector, and find a rule for a whole chain. Let $U$ be an admissible set.
 
 1. Show that the sum $x$ of the vertices of a cycle would satisfy $(x, x) \leq 0$. This gives rule 3.
 2. Let $v_1, \dots, v_k$ be a chain of single edges, and let $u_1, \dots, u_l$ be the vertices outside that are joined to it, $u_j$ by $m_j$ edges. Compute the length of $x = 2\sum_i v_i + \sum_j \sqrt{m_j}\,u_j$, and conclude that $m_1 + \dots + m_l \leq 3$.

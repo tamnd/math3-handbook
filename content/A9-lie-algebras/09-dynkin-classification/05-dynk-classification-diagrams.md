@@ -6,7 +6,7 @@ The rules leave three shapes: a chain, a chain with one double edge, and a tree 
 
 ## Trees with three arms
 
-For integers $p, q, r \geq 1$ let $T_{p,q,r}$ be the tree with three arms of single edges that meet in one common vertex. The arms have $p$, $q$ and $r$ vertices, and we count the common vertex in each arm. So $T_{p,q,r}$ has $p + q + r - 2$ vertices. If $r = 1$, it is a chain. Otherwise the common vertex is a branch point.
+For integers $p, q, r \geq 1$ let $T_{p,q,r}$ be the tree with three arms of single edges that meet in one common vertex. The arms have $p$, $q$ and $r$ vertices, and we count the common vertex in each arm. So $T_{p,q,r}$ has $p + q + r - 2$ vertices. If $r = 1$, it is a chain. Otherwise the common vertex is a branch point. @fig:dynk-tpqr shows $T_{5,3,2}$ and the condition that we will find.
 
 ::: figure fig:dynk-tpqr {fig=a9-dynk-tpqr width=1}
 (a) The tree $T_{5,3,2}$, which is $E_8$, with its arms of $5$, $3$ and $2$ vertices. (b) The pairs $(p, q)$ with $p \geq q \geq 2$ for the trees $T_{p,q,2}$. The colored region is $1/p + 1/q + 1/2 > 1$, and the dots in it are the diagrams of type D and E. The circles on the curve are $(4, 4)$ and $(6, 3)$.

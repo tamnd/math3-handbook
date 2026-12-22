@@ -51,7 +51,7 @@ For the base take $\gamma = (8, 3, 2, 1)$. Its products with the integer vectors
 *The numbers.* A root is orthogonal to $\delta$ if its last coordinates satisfy $x_7 = -x_8$. These are $4 \cdot \binom62 = 60$ roots $\pm\varepsilon_i \pm \varepsilon_j$ with $i < j \leq 6$, the two roots $\pm(\varepsilon_7 - \varepsilon_8)$, and $2 \cdot 2^5 = 64$ roots with half-integer coordinates. The sum is $126$. If the root is also orthogonal to $\delta'$, then $x_6 = x_7 = -x_8$. The integer vectors with this property have $x_6 = x_7 = x_8 = 0$, and there are $4 \cdot \binom52 = 40$. For the others there are $2$ choices of $x_6$ and $2^4$ choices for the first five signs, so $32$ roots. The sum is $72$.
 :::
 
-The proof for $E_8$ follows the one for $D_n$ in Chapter 7. We take all vectors of the length $\sqrt2$ in a set that is closed under sums. In $\mathbb{R}^8$ the set may also contain half-integer vectors, and all products stay integers. The next figures show the two largest exceptional systems in a plane.
+The proof for $E_8$ follows the one for $D_n$ in Chapter 7. We take all vectors of the length $\sqrt2$ in a set that is closed under sums. In $\mathbb{R}^8$ the set may also contain half-integer vectors, and all products stay integers. @fig:dynk-f4 and @fig:dynk-e8-petrie show $F_4$ and $E_8$ in a plane.
 
 ::: figure fig:dynk-f4 {fig=a9-dynk-f4 width=0.62}
 The $48$ roots of $F_4$ in a plane that a product of the four simple reflections turns by $30^\circ$. The $24$ long roots are drawn in ink and the $24$ short roots in color. Each kind forms two rings of $12$ points.
