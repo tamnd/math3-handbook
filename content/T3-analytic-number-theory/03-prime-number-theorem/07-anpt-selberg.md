@@ -58,7 +58,7 @@ Why is this formula easy and $\psi(x) \sim x$ hard? The Dirichlet series of $\La
 
 ## How the proof ends
 
-For primes alone the formula has the following form. By partial summation $\sum_{p \le x} \log^2 p = \theta(x) \log x - \int_2^x \frac{\theta(t)}{t}\, dt = \theta(x) \log x + O(x)$. So
+For the primes themselves the formula takes the following form. By partial summation $\sum_{p \le x} \log^2 p = \theta(x) \log x - \int_2^x \frac{\theta(t)}{t}\, dt = \theta(x) \log x + O(x)$. So
 $$ \theta(x) \log x + \sum_{p \le x} \log p\; \theta\Big( \frac xp \Big) = 2x \log x + O(x) . $$ {#eq:anpt-selberg-theta}
 If $\theta(x)$ is too large, then the values $\theta(\frac xp)$ must be too small in the mean, and the other way round. This is the symmetry.
 
