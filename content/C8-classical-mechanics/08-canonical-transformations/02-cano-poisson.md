@@ -44,6 +44,19 @@ For functions that are given by a program we use central differences.
 :::
 
 ```go file=examples/C8/symplectic/symplectic.go region=bracket
+n := len(z) / 2
+diff := func(f Function, i int) float64 {
+    a := append([]float64(nil), z...)
+    b := append([]float64(nil), z...)
+    a[i] += d
+    b[i] -= d
+    return (f(a) - f(b)) / (2 * d)
+}
+sum := 0.0
+for i := 0; i < n; i++ {
+    sum += diff(f, i)*diff(g, n+i) - diff(f, n+i)*diff(g, i)
+}
+return sum
 ```
 
 For smooth functions the error is $O(d^2)$ in exact arithmetic, and rounding adds an error of the size $\varepsilon/d$ with the machine precision $\varepsilon$. If $f$ and $g$ are polynomials of degree at most $2$, central differences are exact, and only the rounding remains.

@@ -30,6 +30,16 @@ The method is also called the leapfrog method. A one-step method is a **symplect
 :::
 
 ```go file=examples/C8/symplectic/symplectic.go region=euler
+n := len(z) / 2
+w := append([]float64(nil), z...)
+q, p := w[:n], w[n:]
+for i, g := range gradU(q) {
+    p[i] -= h * g
+}
+for i, v := range gradT(p) {
+    q[i] += h * v
+}
+return w
 ```
 
 ::: algorithm alg:cano-stormer-verlet (One step of the Störmer-Verlet method)
@@ -41,6 +51,19 @@ The method is also called the leapfrog method. A one-step method is a **symplect
 :::
 
 ```go file=examples/C8/symplectic/symplectic.go region=verlet
+n := len(z) / 2
+w := append([]float64(nil), z...)
+q, p := w[:n], w[n:]
+for i, g := range gradU(q) {
+    p[i] -= h / 2 * g
+}
+for i, v := range gradT(p) {
+    q[i] += h * v
+}
+for i, g := range gradU(q) {
+    p[i] -= h / 2 * g
+}
+return w
 ```
 
 Two gradients of $U$ appear in the last algorithm, but the second one is the first one of the next step. So a long run needs one new gradient for each step.
@@ -105,7 +128,7 @@ We take the orbit of @ex:nwtn-running-elements with $m = k = 1$, $\mathbf{q}(0) 
 The energy error reaches its largest value in the first period and does not grow after that. The angular momentum is constant up to rounding. The reason is simple: a kick changes $\mathbf{p}$ by a multiple of $\mathbf{q}$, and a drift changes $\mathbf{q}$ by a multiple of $\mathbf{p}$. Neither changes $\mathbf{q} \times \mathbf{p}$.
 :::
 
-But the computed planet is not where the real planet is. The axis of the ellipse turns, clockwise in this example, by the angle in the table (in radians). The Runge-Lenz vector is not kept. The place on the orbit is also wrong: the last two columns give the Euclidean distance between the computed point and the exact one. After $1000$ periods this distance has the size of the orbit for both steps. So a symplectic method gives the right kind of orbit for a long time, and it does not give the right position. @fig:cano-kepler-verlet shows both facts.
+But the computed planet is not where the real planet is. The axis of the ellipse turns, clockwise in this example, by the angle in the table (in radians). The Runge-Lenz vector is not kept. The place on the orbit is also wrong: the last two columns give the Euclidean distance between the computed point and the exact one. After $1000$ periods this distance has the size of the orbit for both steps. So a symplectic method keeps the shape of the motion for a long time, but it does not give the right position. @fig:cano-kepler-verlet shows both facts.
 
 ::: figure fig:cano-kepler-verlet {fig=c8-cano-kepler-verlet width=1.0}
 The running Kepler orbit by Störmer-Verlet with $200$ steps in a period. (a) The exact ellipse (dashed) and the computed periods $1$, $250$ and $500$. The axis turns clockwise. (b) The largest energy error in each period, for $1000$ periods. It stays below $4.5 \cdot 10^{-4}$.
