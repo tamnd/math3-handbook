@@ -5227,3 +5227,136 @@
     vi: [các mã thặng dư bậc hai]
   home: D5/06-cyclic-codes/06-cycc-qr
   prerequisites: [defining-set]
+# D5 Coding Theory, Chapter 7
+- id: evaluation-code
+  term:
+    en: evaluation code
+    vi: mã giá trị
+  forms:
+    en: [evaluation codes]
+    vi: [các mã giá trị]
+  home: D5/07-reed-solomon-bch/01-rsb-opening
+  prerequisites: [linear-code, interpolating-polynomial]
+- id: reed-solomon-code
+  term:
+    en: Reed-Solomon code
+    vi: mã Reed-Solomon
+  forms:
+    en: [Reed-Solomon codes, RS code, RS codes]
+    vi: [các mã Reed-Solomon, mã RS]
+  home: D5/07-reed-solomon-bch/02-rsb-rs
+  prerequisites: [evaluation-code, minimum-distance]
+- id: generalized-reed-solomon-code
+  term:
+    en: generalized Reed-Solomon code
+    vi: mã Reed-Solomon tổng quát
+  forms:
+    en: [generalized Reed-Solomon codes, GRS code, GRS codes]
+    vi: [các mã Reed-Solomon tổng quát, mã GRS]
+  home: D5/07-reed-solomon-bch/02-rsb-rs
+  prerequisites: [reed-solomon-code]
+- id: bch-bound
+  term:
+    en: BCH bound
+    vi: cận BCH
+  home: D5/07-reed-solomon-bch/04-rsb-bch
+  prerequisites: [defining-set, minimum-distance]
+- id: bch-code
+  term:
+    en: BCH code
+    vi: mã BCH
+  forms:
+    en: [BCH codes]
+    vi: [các mã BCH]
+  home: D5/07-reed-solomon-bch/04-rsb-bch
+  prerequisites: [bch-bound, cyclotomic-coset]
+- id: designed-distance
+  term:
+    en: designed distance
+    vi: khoảng cách thiết kế
+  forms:
+    en: [designed distances]
+  home: D5/07-reed-solomon-bch/04-rsb-bch
+  prerequisites: [bch-bound]
+- id: subfield-subcode
+  term:
+    en: subfield subcode
+    vi: mã con trên trường con
+  forms:
+    en: [subfield subcodes]
+    vi: [các mã con trên trường con]
+  home: D5/07-reed-solomon-bch/05-rsb-subfield
+  prerequisites: [linear-code]
+- id: concatenated-code
+  term:
+    en: concatenated code
+    vi: mã nối tiếp
+  forms:
+    en: [concatenated codes, concatenation of codes, outer code, inner code, outer codes, inner codes]
+    vi: [các mã nối tiếp, mã ngoài, mã trong]
+  home: D5/07-reed-solomon-bch/06-rsb-concatenation
+  prerequisites: [linear-code, reed-solomon-code]
+- id: interleaved-code
+  term:
+    en: interleaved code
+    vi: mã xen kẽ
+  forms:
+    en: [interleaved codes, interleaving, depth of interleaving]
+    vi: [các mã xen kẽ, xen kẽ, độ sâu xen kẽ]
+  home: D5/07-reed-solomon-bch/07-rsb-practice
+  prerequisites: [linear-code, burst-error]
+# D5 Coding Theory, Chapter 8
+- id: bounded-distance-decoding
+  term:
+    en: bounded distance decoding
+    vi: giải mã khoảng cách giới hạn
+  forms:
+    en: [bounded distance decoder, unique decoding radius]
+    vi: [bán kính giải mã duy nhất]
+  home: D5/08-berlekamp-welch/01-bwd-opening
+  prerequisites: [minimum-distance]
+- id: berlekamp-welch-algorithm
+  term:
+    en: Berlekamp-Welch algorithm
+    vi: thuật toán Berlekamp-Welch
+  home: D5/08-berlekamp-welch/02-bwd-welch
+  prerequisites: [bounded-distance-decoding, reed-solomon-code]
+- id: error-locator-polynomial
+  term:
+    en: error locator polynomial
+    vi: đa thức định vị lỗi
+  forms:
+    en: [error locator polynomials, error locator]
+    vi: [các đa thức định vị lỗi]
+  home: D5/08-berlekamp-welch/03-bwd-syndromes
+  prerequisites: [syndrome, reed-solomon-code]
+- id: error-evaluator-polynomial
+  term:
+    en: error evaluator polynomial
+    vi: đa thức định giá lỗi
+  forms:
+    en: [error evaluator polynomials, error evaluator]
+    vi: [các đa thức định giá lỗi]
+  home: D5/08-berlekamp-welch/03-bwd-syndromes
+  prerequisites: [error-locator-polynomial]
+- id: key-equation
+  term:
+    en: key equation
+    vi: phương trình khóa
+  home: D5/08-berlekamp-welch/03-bwd-syndromes
+  prerequisites: [error-locator-polynomial, error-evaluator-polynomial]
+- id: linear-complexity
+  term:
+    en: linear complexity
+    vi: độ phức tạp tuyến tính
+  forms:
+    en: [linear complexity of a sequence]
+    vi: [độ phức tạp tuyến tính của một dãy]
+  home: D5/08-berlekamp-welch/06-bwd-massey
+  prerequisites: [linear-feedback-shift-register]
+- id: berlekamp-massey-algorithm
+  term:
+    en: Berlekamp-Massey algorithm
+    vi: thuật toán Berlekamp-Massey
+  home: D5/08-berlekamp-welch/06-bwd-massey
+  prerequisites: [linear-complexity, key-equation]
