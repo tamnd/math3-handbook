@@ -1543,3 +1543,69 @@
     vi: [các đường cong Frey]
   home: T4/12-bsd-modularity/05-bsdm-fermat
   prerequisites: [fermat-last-theorem, elliptic-curve-field, curve-conductor]
+# T2 Algebraic Number Theory, Chapter 2
+- id: discriminant-of-basis
+  term:
+    en: discriminant of a basis
+    vi: biệt thức của một cơ sở
+  forms:
+    en: [discriminants of bases]
+    vi: [biệt thức của các cơ sở]
+  home: T2/02-norm-trace-discriminant/03-nrmd-basis
+  prerequisites: [number-field, field-trace, determinant]
+  mathlib: Algebra.discr
+- id: field-discriminant
+  term:
+    en: discriminant of a number field
+    vi: biệt thức của trường số
+  forms:
+    en: [discriminants of number fields, discriminant of the field]
+    vi: [biệt thức của các trường số]
+  home: T2/02-norm-trace-discriminant/03-nrmd-basis
+  prerequisites: [discriminant-of-basis, integral-basis]
+  mathlib: NumberField.discr
+- id: order-in-number-field
+  term:
+    en: order in a number field
+    vi: thứ tự trong trường số
+  forms:
+    en: [orders in number fields, maximal order, maximal orders]
+    vi: [các thứ tự trong trường số, thứ tự tối đại]
+  home: T2/02-norm-trace-discriminant/05-nrmd-index
+  prerequisites: [ring-of-integers, integral-basis]
+- id: index-of-algebraic-integer
+  term:
+    en: index of an integer of K
+    vi: chỉ số của một số nguyên của K
+  forms:
+    en: [index of an algebraic integer]
+    vi: [chỉ số của một số nguyên đại số]
+  home: T2/02-norm-trace-discriminant/05-nrmd-index
+  prerequisites: [order-in-number-field, field-discriminant]
+- id: pure-cubic-field
+  term:
+    en: pure cubic field
+    vi: trường bậc ba thuần túy
+  forms:
+    en: [pure cubic fields]
+    vi: [các trường bậc ba thuần túy]
+  home: T2/02-norm-trace-discriminant/06-nrmd-finding
+  prerequisites: [number-field, field-discriminant]
+- id: stickelberger-discriminant-theorem
+  term:
+    en: Stickelberger's discriminant theorem
+    vi: định lý Stickelberger về biệt thức
+  forms:
+    en: [Stickelberger's theorem on discriminants]
+    vi: [định lý biệt thức của Stickelberger]
+  home: T2/02-norm-trace-discriminant/07-nrmd-stickelberger
+  prerequisites: [field-discriminant, permutation-sign]
+- id: biquadratic-field
+  term:
+    en: biquadratic field
+    vi: trường song bậc hai
+  forms:
+    en: [biquadratic fields, biquadratic number field]
+    vi: [các trường song bậc hai]
+  home: T2/02-norm-trace-discriminant/08-nrmd-composite
+  prerequisites: [number-field, compositum]
