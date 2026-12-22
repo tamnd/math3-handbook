@@ -745,6 +745,8 @@ symbols:
         meaning: the set of the nonzero squares modulo a prime p
       - scope: N9/01-examples-classification
         meaning: the quadratic form a p^2 + 2b pq + c q^2 of the terms of order 2; also a closed box in the balance law
+      - scope: D5/13-list-decoding
+        meaning: 'the interpolation polynomial Q(x, y) of a list decoder'
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -1067,6 +1069,8 @@ symbols:
         meaning: the ratio (1 - p)/p of a walk
       - scope: G6/06-riemann-roch
         meaning: a family r = (r_p) of germs of meromorphic functions, one at each point
+      - scope: D5/13-list-decoding
+        meaning: 'the multiplicity of the interpolation polynomial at the received points'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -1321,6 +1325,8 @@ symbols:
         meaning: the Weyl denominator, the product of e^(alpha/2) - e^(-alpha/2) over the positive roots
       - scope: N8/11-uncertainty
         meaning: the annihilation operator x + (1/(2 pi)) d/dx of the harmonic oscillator
+      - scope: D5/13-list-decoding
+        meaning: 'the bound for the weighted degree of the interpolation polynomial'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1603,6 +1609,8 @@ symbols:
         meaning: the k-means cost of centres M, the sum of the squared distances of the points to their nearest centres
       - scope: C5/09-spectral-clustering
         meaning: the conductance of a vertex set S, w(S, complement of S) / min(vol S, vol of the complement), and of a graph, the least conductance of a set
+      - scope: D5/13-list-decoding
+        meaning: 'the vector in R^{qn} of a word of length n over q letters, as phi(x)'
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -8823,6 +8831,8 @@ symbols:
         meaning: the metric of C[0, \infty)
       - scope: P4/12-continuous-martingales
         meaning: the distance from 0
+      - scope: D5/13-list-decoding
+        meaning: 'a fraction of errors, the relative radius of a ball'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -9594,6 +9604,9 @@ symbols:
   - latex: 'N_k(.)'
     meaning: the k design points nearest to a point x_0, as N_k(x_0)
     volume: C5
+    local:
+      - scope: D5/13-list-decoding
+        meaning: 'the number of monomials of (1, k - 1)-weighted degree at most D, as N_k(D)'
   - latex: '\operatorname{Err}_{\text{in}}'
     meaning: the in-sample error, the mean loss of a fit on new responses at the training inputs
     concept: optimism-of-training-error
@@ -9727,6 +9740,8 @@ symbols:
         meaning: 'the mean anomaly, the angle that belongs to the Delaunay momentum Lambda'
       - scope: P4/09-gaussian-processes
         meaning: the length of the squared exponential covariance
+      - scope: D5/13-list-decoding
+        meaning: 'the largest degree in y of a monomial of weighted degree at most D'
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
@@ -10383,6 +10398,9 @@ symbols:
     meaning: the unique decoding radius
     concept: bounded-distance-decoding
     volume: D5
+    local:
+      - scope: D5/13-list-decoding
+        meaning: 'the number of agreements that a list decoder needs, n minus its radius'
   - latex: 'w'
     meaning: the number of errors
     concept: bounded-distance-decoding
@@ -11041,3 +11059,12 @@ symbols:
     meaning: the Minkowski bound of $K$
     concept: minkowski-bound
     volume: T2
+  # D5 Coding Theory, Chapter 13
+  - latex: 'J_q(.)'
+    meaning: the relative radius of the Johnson bound for q letters, theta (1 - sqrt(1 - delta/theta)) with theta = 1 - 1/q
+    concept: johnson-bound
+    volume: D5
+  - latex: 'Q^{[.,.]}'
+    meaning: the Hasse derivative of a polynomial Q(x, y), as Q^{[u,v]}
+    concept: hasse-derivative
+    volume: D5
