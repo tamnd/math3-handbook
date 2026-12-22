@@ -4,7 +4,7 @@ title: Bochner's theorem in probability
 
 We compare Section 10.5 with the characteristic functions of P3.
 
-## Positive definite functions and laws {#sec:pont-link-p3 link=P3}
+## Positive definite functions and laws {#sec:pont-p3-link link=P3}
 
 P3 studies the law $\mu$ of a random variable $X$ by its characteristic function $g(t) = \int e^{itx} \, d\mu(x)$ (@def:chf-characteristic). In our terms $\mu$ is a probability measure on the dual of $\mathbb{R}$, with the characters written as $e^{itx}$. If $\nu$ is the law of $\frac{X}{2\pi}$, then $g(t) = \int e^{2\pi i t \xi} \, d\nu(\xi)$. By @prop:pont-positive-measure $g$ is continuous and positive definite with $g(0) = 1$, a fact that P3 proves in the same way.
 

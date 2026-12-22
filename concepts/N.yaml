@@ -8933,10 +8933,10 @@
   mathlib: PontryaginDual
 - id: fourier-transform-lca
   term:
-    en: Fourier transform on a locally compact abelian group
+    en: Fourier transform on LCA groups
     vi: biến đổi Fourier trên nhóm abel compact địa phương
   forms:
-    en: [Fourier transforms on locally compact abelian groups]
+    en: [Fourier transform on a locally compact abelian group, Fourier transforms on locally compact abelian groups]
     vi: [các biến đổi Fourier trên nhóm abel compact địa phương]
   home: N8/10-pontryagin-duality/04-pont-fourier
   prerequisites: [lca-group, dual-group, haar-measure]

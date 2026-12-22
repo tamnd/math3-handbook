@@ -3,7 +3,7 @@ title: The Fourier transform on a group
 ---
 
 ::: definition def:pont-fourier (Fourier transform on $G$)
-Let $G$ be an LCA group with the Haar measure $dx$, and let $f \in L^1(G)$. The **Fourier transform on a locally compact abelian group** sends $f$ to the function
+Let $G$ be an LCA group with the Haar measure $dx$, and let $f \in L^1(G)$. The **Fourier transform on LCA groups** sends $f$ to the function
 $$ \hat f(\chi) = \int_G f(x) \, \overline{\chi(x)} \, dx , \qquad \chi \in \hat G . $$ {#eq:pont-fourier}
 :::
 
