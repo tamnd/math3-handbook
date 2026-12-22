@@ -206,7 +206,7 @@ $$ \sum_{\rho \neq \rho'} \frac{m_\rho m_{\rho'}}{|\rho \rho'|} \min\Big( 1, \fr
 
 Now let $\varepsilon > 0$. Finitely many terms of the series at $U = 1$ have a sum that differs from the whole by less than $\varepsilon$. Each of these finitely many terms of @eq:anxf-off-diagonal tends to $0$ for $U \to \infty$. So the whole sum is less than $2\varepsilon$ for large $U$.
 
-*The end.* So $\frac1U \int |s|^2 \, du$ tends to $\sum \frac{m_\rho^2}{|\rho|^2}$. By the Cauchy-Schwarz inequality the mixed term $\frac2U \int |s E| \, du$ is $O\big( \frac{1}{\sqrt U} \big)$. If all zeros are simple, then the limit is $0.0462$ by @exr:anxf-square-sum. The convergence is slow: for $X = 10^6$ the mean is still $0.164$, because small $x$ add a bounded amount to the integral.
+*The end.* So $\frac1U \int |s|^2 \, du$ tends to $\sum \frac{m_\rho^2}{|\rho|^2}$. By the Cauchy-Schwarz inequality the mixed term $\frac2U \int |s E| \, du$ is $O\big( \frac{1}{\sqrt U} \big)$. If all zeros are simple, then the limit is $0.0462$ by @exr:anxf-square-sum. The convergence is slow: for $X = 10^6$ the mean is still $0.156$, because small $x$ add a bounded amount to the integral.
 :::
 
 ::: solution exr:anxf-von-mangoldt

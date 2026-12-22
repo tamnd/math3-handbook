@@ -220,7 +220,7 @@ func TestErrors(t *testing.T) {
 				near(t, "ψ(x) - x", sum-x, r[1], 5e-4)
 				near(t, "x exp(-√log x)", x*math.Exp(-math.Sqrt(l)), r[2], 0.05)
 				near(t, "√x log² x", root*l*l, r[3], 0.5)
-				near(t, "mean square", square/l, mean[n], 5e-5)
+				near(t, "mean square", square/(l-math.Log(2)), mean[n], 5e-5)
 			}
 		}
 	}
