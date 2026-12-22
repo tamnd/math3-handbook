@@ -110,11 +110,11 @@ An error is the measured value minus the prediction, and the bands are for noisy
 The prediction for 2016 to 2025 from the months to December 2015 with its band of $95$ percent, and the held-out months (dots). (a) At the best maximum the measured values leave the band at the top. (b) At the second maximum the band is wider and holds $117$ of the $120$ months.
 :::
 
-Why do two parameter sets that explain the past equally well disagree about the future? In the first the trend has the length $127$ years. It is nearly a fixed smooth curve over ten years, so the band stays narrow. In the second it can bend within some decades. The $58$ years of data contain less than two such lengths, and a difference of $0.18$ in the log likelihood is no evidence for either.
+Why do two parameter sets that explain the past equally well disagree about the future? In the first the trend has the length $127$ years. It is nearly fixed over ten years, so the band stays narrow. In the second it can bend within some decades. The $58$ years of data contain less than two such lengths, and a difference of $0.18$ in the log likelihood is no evidence for either.
 
 The band treats the parameters and the subtracted mean as known, so it is too narrow for an honest doubt. Nor do the $120$ months give $120$ independent tests. The errors of one forecast share the error of one trend, so the count $117$ of $120$ is close to one lucky trial.
 
-The prediction for the next month is a better test. We keep the parameters of 2015, and for each held-out month we condition on all months before it. The half width of the band is $0.58$ ppm, and both columns do nearly the same: $107$ and $109$ of $120$ months are inside, where $114$ would be expected. For ten years the answer depends on what one believes about the trend.
+The prediction for the next month is a better test. With the parameters of 2015 we condition, for each held-out month, on all months before it. The half width of the band is $0.58$ ppm, and both columns do nearly the same: $107$ and $109$ of $120$ months are inside, where $114$ would be expected. For ten years the answer depends on what one believes about the trend.
 
 ::: check chk:gpr-regression
 1. Two observations at the same time $t_1 = t_2$ and $\sigma^2 = 0$. What goes wrong, and what does it mean?

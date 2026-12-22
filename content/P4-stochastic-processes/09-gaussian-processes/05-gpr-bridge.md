@@ -2,7 +2,7 @@
 title: The Brownian bridge and fractional Brownian motion
 ---
 
-Two more Gaussian processes come from Brownian motion. The first fixes its end point. The second gives its increments a memory.
+We now fix the end point of Brownian motion, and then give its increments a memory.
 
 ## Brownian motion given its end point
 
@@ -32,7 +32,7 @@ It also shows that $y \mapsto Q_y(C)$ is measurable. This is @def:cexp-regular.
 3. Let $f$ be bounded on $\mathbb{R}^n$ with the Lipschitz constant $L$. By the independence, the conditional mean of $f(X_{t_1}, \ldots, X_{t_n})$ given $|B_1| \le \varepsilon$ is its mean. On this event $|B_{t_i} - X_{t_i}| = t_i |B_1| \le \varepsilon$. So the conditional mean of $f(B_{t_1}, \ldots, B_{t_n})$ differs from $\mathbb{E}[f(X_{t_1}, \ldots, X_{t_n})]$ by at most $L \varepsilon \sqrt{n}$. Now use @thm:wconv-portmanteau.
 :::
 
-A regular conditional law can be changed at one $y$ without any effect on its definition. The family $Q_y$ is the version that depends continuously on $y$, and part 3 shows that at $y = 0$ it agrees with the limit of conditions of positive probability. @fig:gpr-bridge shows bridges.
+A regular conditional law can be changed at one $y$ without any effect on its definition. The family $Q_y$ is the version that depends continuously on $y$, and part 3 shows that at $y = 0$ it agrees with the limit of conditions of positive probability (@fig:gpr-bridge).
 
 ::: figure fig:gpr-bridge {fig=p4-gpr-bridge width=1.0 panels=2}
 Four simulated paths from numpy seed $2$. (a) Brownian motion on $[0, 1]$. (b) The bridges $B_t - t B_1$ made from the same four paths. The bands are $\pm 1.96$ standard deviations, $\sqrt{t}$ in (a) and $\sqrt{t(1-t)}$ in (b).

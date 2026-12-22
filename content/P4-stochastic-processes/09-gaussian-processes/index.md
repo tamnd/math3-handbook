@@ -2,7 +2,7 @@
 title: Gaussian processes
 ---
 
-The carbon dioxide in the air has been measured on Mauna Loa in Hawaii each month since 1958 (@fig:gpr-opening). The curve rises, bends upward, and has a season. Suppose that you know it up to the end of 2015. What will the value be next month, and in ten years, and how far from your answer can the truth be?
+The carbon dioxide in the air has been measured on Mauna Loa in Hawaii since 1958 (@fig:gpr-opening). The curve rises, bends upward, and has a season. Suppose that you know it up to the end of 2015. What will the value be next month, and in ten years, and how far from your answer can the truth be?
 
 ::: figure fig:gpr-opening {fig=p4-gpr-opening width=1.0}
 The monthly means at Mauna Loa in parts per million (ppm), March 1958 to December 2025, from the file of NOAA. The dashed line marks the end of 2015. The months after it are held out in Section 9.7.
