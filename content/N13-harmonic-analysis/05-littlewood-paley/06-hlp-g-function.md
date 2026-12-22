@@ -9,7 +9,7 @@ Let $f \in L^p(\mathbb{R}^n)$, $1 \le p < \infty$, and let $u$ be its Poisson ex
 $$ g(f)(x) = \Big( \int_0^\infty |\partial_t u(x, t)|^2 \, t \, dt \Big)^{1/2} , \qquad Af(x) = \Big( \int_0^\infty \! \int_{|y - x| < t} |\partial_t u(y, t)|^2 \, t^{1-n} \, dy \, dt \Big)^{1/2} . $$ {#eq:hlp-g-function}
 :::
 
-Both have values in $[0, \infty]$ and are defined at every $x$. The derivative $\partial_t u$ is continuous in the half-space, so by Tonelli's theorem both are Borel functions. The function $g(f)(x)$ reads $\partial_t u$ on the vertical line over $x$, and the area integral $Af(x)$ reads it in the cone over $x$ in which we took nontangential limits. The factor $t^{1-n}$ keeps the units: a slice of the cone at the height $t$ has the measure $\omega_n t^n$. @fig:hlp-g-function shows the size of $t^{1/2} |\partial_t u|$, whose square $g(f)$ integrates.
+The derivative $\partial_t u$ is continuous, so by Tonelli's theorem both are Borel functions with values in $[0, \infty]$. The function $g(f)(x)$ reads $\partial_t u$ on the vertical line over $x$, and the area integral $Af(x)$ reads it in the cone over $x$ in which we took nontangential limits. @fig:hlp-g-function shows $t^{1/2} |\partial_t u|$.
 
 ::: figure fig:hlp-g-function {fig=n13-hlp-g-function width=0.95}
 Left: the Poisson extension $u(x, t)$ of $f = 1_{[-1, 1]}$. Right: $t^{1/2} |\partial_t u(x, t)|$, darker where it is larger. It is large near the two jumps of $f$, and it is zero on the light curves $x^2 = 1 + t^2$.
@@ -25,7 +25,7 @@ In $\int (Af)^2 \, dx$ we integrate first over $x$. The set $|x - y| < t$ has th
 $$ c \lVert f \rVert_p \le \lVert g(f) \rVert_p \le C \lVert f \rVert_p , \qquad c \lVert f \rVert_p \le \lVert Af \rVert_p \le C \lVert f \rVert_p \qquad (f \in L^p(\mathbb{R}^n)) . $$ {#eq:hlp-g-norms}
 :::
 
-Here the values are functions of $t$, or of $t$ and a point in the cone. They lie in a Hilbert space of infinite dimension. We replace the integrals by finite sums, use @lem:hlp-vector, and pass to the limit.
+The list of pieces is now a function of $t$, or of $t$ and a point in the cone. We replace the integrals by finite sums, use @lem:hlp-vector, and pass to the limit.
 
 ::: proof
 Part 1 is proved above.
@@ -47,7 +47,7 @@ $$ \int f \, \overline h \, dx = 4 \int \! \int_0^\infty \partial_t u \, \overli
 where the first $\le$ is for the absolute value of the left side, and the last one is the upper bound for $p'$. So $\lVert f \rVert_p \le 4C \lVert g(f) \rVert_p$ by @lem:hip-converse. For all $f \in L^p$ the claim follows by density, as in the proof of @thm:hlp-sharp, because $g(f_1 + f_2) \le g(f_1) + g(f_2)$. The proof for $Af$ is the same with $\frac{4}{\omega_n}$ in place of $4$.
 :::
 
-The area integral measures more than $g(f)$ at each point: $g(f)(x) \le C_n Af(x)$ [@stein1970, Chapter IV].
+At each point $g(f)(x) \le C_n Af(x)$, by the mean value property of the harmonic function $\partial_t u$. Many books take the full gradient of $u$ in place of $\partial_t u$; see [@stein1970, Chapter IV].
 
 ::: check chk:hlp-g-function
 1. Compute $\int_0^\infty 4\pi^2 s^2 e^{-4\pi s t} \, t \, dt$ for $s > 0$.

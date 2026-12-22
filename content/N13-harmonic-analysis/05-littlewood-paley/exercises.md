@@ -81,6 +81,6 @@ For $u = 0$ this is @eq:hlp-fourth-moment. Why does the induction need all $u$?
 
 ## Talk about it
 
-- Explain to a friend why $\lVert Sf \rVert_p$ does not change if we change the signs of some pieces, and why this says something about $f$.
+- Explain to a friend why the square function in @thm:hlp-sharp does not change if we change the signs of some pieces $D_j f$, and why this says something about the norm of $f$.
 - Discuss: which proofs of this chapter use the Hilbert space $\ell^2$ in an essential way, and which would work with $\ell^r$?
 - Project: record a short sound, compute its pieces, and listen to each of them.

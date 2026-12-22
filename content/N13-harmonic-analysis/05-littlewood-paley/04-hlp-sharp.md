@@ -20,7 +20,7 @@ Let $1 < p < \infty$, and for $j \in \mathbb{Z}$ let $D_j$ be the operator on $L
 $$ c_p \lVert f \rVert_p \le \Big\lVert \Big( \sum_{j \in \mathbb{Z}} |D_j f|^2 \Big)^{1/2} \Big\rVert_p \le C_p \lVert f \rVert_p \qquad (f \in L^p(\mathbb{R})) . $$ {#eq:hlp-sharp}
 :::
 
-The smooth pieces help us here. The operator $D_j$ sees only $\Delta_j f$ and $\Delta_{j+1} f$, so the sharp cuts act on a list whose size we know.
+The operator $D_j$ sees only $\Delta_j f$ and $\Delta_{j+1} f$, so the sharp cuts act on a list whose size we know.
 
 ::: proof
 *Upper bound.* For $2^j \le |\xi| < 2^{j+1}$ the symbols of $\Delta_j$ and $\Delta_{j+1}$ have the sum $1$, by @eq:hlp-telescope. So $D_j f = D_j (\Delta_j f + \Delta_{j+1} f)$ for $f \in L^2 \cap L^p$, and for $f \in L^p$ because all these operators are bounded on $L^p$. The operator $D_j$ is a sum of $S_I$ for two intervals. For $|j| \le J$ we get from @lem:hlp-intervals
@@ -34,14 +34,12 @@ $$ \lVert f_i \rVert_p \le C_{p'} \lVert Df_i \rVert_p \le C_{p'} \lVert Df \rVe
 because $Df_i \le Df + D(f_i - f)$. For $i \to \infty$ the claim follows.
 :::
 
-For $p = 1$ the upper bound fails, and a single piece $D_0 f$ can have an infinite norm (@exr:hlp-sharp-endpoint). In $\mathbb{R}^n$ with $n \ge 2$ the operator with the symbol $1_{\{1 \le |\xi| < 2\}}$ is bounded on $L^p$ only for $p = 2$. This follows from a theorem of Fefferman, which Chapter 12 proves.
-
-In @thm:hlp-sharp the intervals grow like powers of $2$. What happens for other intervals?
+For $p = 1$ the upper bound fails, and a single piece $D_0 f$ can have an infinite norm (@exr:hlp-sharp-endpoint). In $\mathbb{R}^n$ with $n \ge 2$ the operator with the symbol $1_{\{1 \le |\xi| < 2\}}$ is bounded on $L^p$ only for $p = 2$ (Chapter 12).
 
 ::: remark rem:hlp-rubio (Arbitrary intervals)
 Let $I_1, I_2, \dots$ be any disjoint intervals of $\mathbb{R}$, and let $2 \le p < \infty$. The theorem of Rubio de Francia says that
 $$ \Big\lVert \Big( \sum_j |S_{I_j} f|^2 \Big)^{1/2} \Big\rVert_p \le C_p \lVert f \rVert_p \qquad (f \in L^p(\mathbb{R})) $$ {#eq:hlp-rubio}
-with a constant that does not depend on the intervals [@rubiodefrancia1985]. For $p = 2$ this is Plancherel's theorem. For $1 < p < 2$ it is false. @exr:hlp-arbitrary-intervals treats the intervals $[j, j + 1)$: it proves @eq:hlp-rubio for $p \ge 2$ and gives a counterexample for $p < 2$.
+with a constant that does not depend on the intervals [@rubiodefrancia1985]. For $p = 2$ this is Plancherel's theorem. @exr:hlp-arbitrary-intervals proves it for the intervals $[j, j + 1)$, and shows that it is false for $1 < p < 2$.
 :::
 
 ::: check chk:hlp-sharp

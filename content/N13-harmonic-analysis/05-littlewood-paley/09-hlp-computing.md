@@ -4,13 +4,13 @@ title: Computing
 
 ## Pieces of a sampled function
 
-Let a program know the values $f(\frac in)$, $0 \le i < n = 2^m$, of a function of period $1$. We multiply the discrete Fourier transform by the symbols of @eq:hlp-circle-pieces.
+Let a program know the values $f(\frac in)$, $0 \le i < n = 2^m$, of a function of period $1$. We use the symbols of @eq:hlp-circle-pieces.
 
 ::: algorithm alg:hlp-pieces (Pieces by the fast Fourier transform)
 Input: the values $f(\frac in)$ for $0 \le i < n = 2^m$.
 
 1. Compute the discrete Fourier transform $c_k$ of the values, divided by $n$. The mean is $c_0$.
-2. For $0 \le j < m$ multiply $c_k$ by $\hat\psi(2^{-j} k)$. The other coefficients become $0$.
+2. For $0 \le j < m$ multiply $c_k$ by $\hat\psi(2^{-j} k)$ for $|k| \le \frac n2$, where $c_{-k} = c_{n-k}$.
 3. The inverse transform gives $\Delta_j f(\frac in)$.
 :::
 
@@ -36,31 +36,16 @@ The error is large in the last few octaves, and small in the others.
 
 ## The exponent from the slope
 
-By @thm:hlp-holder a function is in $C^{0,\gamma}$ if the points $(j, \log_2 \lVert \Delta_j f \rVert_\infty)$ stay below a line with the slope $-\gamma$. So we fit a line.
+By @thm:hlp-holder, for $0 < \gamma < 1$ a bounded function is in $C^{0,\gamma}$ if the points $(j, \log_2 \lVert \Delta_j f \rVert_\infty)$ stay below a line with the slope $-\gamma$. So we fit a line.
 
 ::: algorithm alg:hlp-exponent (Hölder exponent)
 Input: the numbers $y_j = \max_i |\Delta_j f(\frac in)|$, and a range $a \le j \le b$.
 
 1. Fit a line to the points $(j, \log_2 y_j)$, $a \le j \le b$, by least squares.
-2. The exponent is minus the slope. The residuals give the standard error of the slope.
+2. The exponent is minus the slope. With the residuals $e_j$ and the mean $\bar j$ of the $N$ numbers $j$, its standard error is the root of $\sum e_j^2 \big/ \big( (N - 2) \sum (j - \bar j)^2 \big)$.
 :::
 
-```go file=examples/N13/pieces/pieces.go region=exponent
-n, mj, ml := float64(b-a+1), float64(a+b)/2, 0.0
-for j := a; j <= b; j++ {
-    ml += math.Log2(y[j]) / n
-}
-sjj, sjl, sll := 0.0, 0.0, 0.0
-for j := a; j <= b; j++ {
-    u, v := float64(j)-mj, math.Log2(y[j])-ml
-    sjj, sjl, sll = sjj+u*u, sjl+u*v, sll+v*v
-}
-slope := sjl / sjj
-rest := math.Max(sll-slope*sjl, 0) // sum of the squared residuals
-return -slope, math.Sqrt(rest / (n - 2) / sjj)
-```
-
-The range leaves out the first pieces, which see the whole period, and the last ones, where @eq:hlp-aliasing is large.
+The range leaves out the first pieces, which see the whole period, and the last ones (@eq:hlp-aliasing).
 
 ::: example ex:hlp-exponents (Four exponents)
 With $n = 2^{16}$ points and the range $3 \le j \le 10$ the program finds
@@ -75,7 +60,7 @@ With $n = 2^{16}$ points and the range $3 \le j \le 10$ the program finds
 In the last row each piece is one term of the sum, and the fit is exact. The first and the last function have the same exponent. But the first is smooth except at the integers, and for the last one the pieces are equally large near every point.
 :::
 
-The standard error measures only how straight the points are. In the first row the true error is larger than two standard errors. For $j \le 14$ the same fit gives $0.4537$ in the first row, because @eq:hlp-aliasing is not small for the last pieces. Finitely many samples never prove that a function is in $C^{0,\gamma}$. They show the size of the pieces in the octaves that the grid can see.
+The standard error measures only how straight the points are: in the first row the true error is larger than two standard errors. For $j \le 14$ the same fit gives $0.4537$ there, because @eq:hlp-aliasing is not small for the last pieces. Finitely many samples never prove that a function is in $C^{0,\gamma}$.
 
 ::: check chk:hlp-computing
 1. Which pieces of the samples are not $0$ if $f$ is constant? Which are not $0$ if $f(\frac in) = (-1)^i$?

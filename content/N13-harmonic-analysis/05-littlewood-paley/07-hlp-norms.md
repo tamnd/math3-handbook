@@ -2,7 +2,7 @@
 title: Norms read from pieces
 ---
 
-A function whose frequencies are at most $R$ cannot change much over a distance of $\frac1R$. So its derivatives are controlled by the function, and its sup is controlled by its mean size. The next proposition makes this exact. The transform of $f \in L^p(\mathbb{R}^n)$ is a tempered distribution (@def:tdis-fourier). It has its support in the ball $|\xi| \le R$ if $\hat f(\varphi) = 0$ for each Schwartz function $\varphi$ that is $0$ on a larger ball $|\xi| < R + \delta$.
+A function whose frequencies are at most $R$ cannot change much over a distance of $\frac1R$. So its derivatives are controlled by the function, and its sup is controlled by its mean size. The transform of $f \in L^p(\mathbb{R}^n)$ is a tempered distribution (@def:tdis-fourier). It has its support in the ball $|\xi| \le R$ if $\hat f(\varphi) = 0$ for each Schwartz function $\varphi$ that is $0$ on a larger ball $|\xi| < R + \delta$.
 
 ::: proposition prop:hlp-bernstein (Bernstein's inequality) {lean="none: planned for p = 2; Mathlib has no Bernstein inequality for band-limited functions"}
 Let $1 \le p \le q \le \infty$, $R > 0$ and $f \in L^p(\mathbb{R}^n)$, and let $\hat f$ have its support in $|\xi| \le R$. Then $f$ is equal almost everywhere to a smooth function, and for each multi-index $\beta$
@@ -18,7 +18,7 @@ Let $t = \frac{1}{2R}$. The symbol $\hat\Phi(t \xi)$ is $1$ for $|\xi| \le 2R$. 
 Let $\frac1r = 1 - \frac1p + \frac1q$. By @cor:hip-young $\lVert f * \Phi_t \rVert_q \le \lVert \Phi_t \rVert_r \lVert f \rVert_p$, and $\lVert \Phi_t \rVert_r = t^{-n(1 - 1/r)} \lVert \Phi \rVert_r = (2R)^{n(1/p - 1/q)} \lVert \Phi \rVert_r$. The norms $\lVert \Phi \rVert_r$ are at most $\lVert \Phi \rVert_1 + \lVert \Phi \rVert_\infty$. For the derivatives, $\partial^\beta (f * \Phi_t) = f * \partial^\beta \Phi_t$ and $\lVert \partial^\beta \Phi_t \rVert_1 = (2R)^{|\beta|} \lVert \partial^\beta \Phi \rVert_1$.
 :::
 
-The proposition applies to $\Delta_j f$ and $\Delta_{<j} f$ with $R = 2^{j+1}$ and $R = 2^j$. So for the piece $\Delta_j f$ a derivative of order $1$ costs at most a factor $C 2^j$. Hence the size of the pieces for $j \to \infty$ says how smooth $f$ is. For $0 < \gamma < 1$ let
+The proposition applies to $\Delta_j f$ and $\Delta_{<j} f$ with $R = 2^{j+1}$ and $R = 2^j$. So for the piece $\Delta_j f$ a derivative of order $1$ costs at most a factor $C 2^j$. For $0 < \gamma < 1$ let
 $$ [f]_\gamma = \sup_{x \ne y} \frac{|f(x) - f(y)|}{|x - y|^\gamma} , $$ {#eq:hlp-holder-seminorm}
 and let $C^{0,\gamma}$ be the space of the bounded functions with $[f]_\gamma < \infty$, with the norm $\lVert f \rVert_\infty + [f]_\gamma$.
 
@@ -29,7 +29,7 @@ where the values can be $\infty$.
 2. Let $0 < \gamma < 1$. There is $C$ that depends only on $n$ and $\gamma$ with the following properties. If $f \in C^{0,\gamma}$, then $\lVert \Delta_j f \rVert_\infty \le C \, 2^{-j\gamma} [f]_\gamma$ for all $j \in \mathbb{Z}$. If $f \in L^\infty(\mathbb{R}^n)$ and $B = \sup_{j \ge 0} 2^{j\gamma} \lVert \Delta_j f \rVert_\infty < \infty$, then $f$ is equal almost everywhere to a continuous function in $C^{0,\gamma}$ with $[f]_\gamma \le C (\lVert f \rVert_\infty + B)$.
 :::
 
-Part 1 is Plancherel's theorem. For part 2 we use the integral $0$ of $\psi$ in one direction. In the other we split the sum of the pieces at $2^j \approx \frac{1}{|x - y|}$. Slow pieces change little between $x$ and $y$, and fast pieces are small.
+Part 1 is Plancherel's theorem. For the converse in part 2 we split the sum of the pieces at $2^j \approx \frac{1}{|x - y|}$: slow pieces change little between $x$ and $y$, and fast pieces are small.
 
 ::: proof
 *Part 1.* At each $\xi$ at most two of the symbols $\hat\Phi(2\xi)$ and $\hat\psi(2^{-j}\xi)$, $j \ge 0$, are not $0$, and their sum is $1$. So the sum of their squares is between $\frac12$ and $1$. Where $\hat\psi(2^{-j}\xi) \ne 0$ with $j \ge 0$, we have $2^{j-1} < |\xi| < 2^{j+1}$ and $\frac14 2^{2j} \le 1 + |\xi|^2 \le 5 \cdot 2^{2j}$. Where $\hat\Phi(2\xi) \ne 0$, we have $1 \le 1 + |\xi|^2 \le 2$. So $(1 + |\xi|^2)^s$ and the factors $2^{2js}$ and $1$ differ at most by the factor $5^s$. Multiply by $|\hat f(\xi)|^2$ and integrate.
@@ -47,7 +47,7 @@ For $|x - y| \ge 1$ we have $|f(x) - f(y)| \le 2 \lVert f \rVert_\infty \le 2 |x
 For $\gamma = 1$ the converse fails. The function $f = \sum_{j \ge 1} 2^{-j} \cos(2\pi 2^j x)$ has $\Delta_j f = 2^{-j} \cos(2\pi 2^j x)$. If it were Lipschitz, $f'$ would be bounded, but its Fourier coefficients at $\pm 2^j$ all have the modulus $\pi$. This contradicts Parseval's formula.
 
 ::: pitfall
-Part 2 does not say that the numbers $\lVert \Delta_j f \rVert_\infty$ determine a bounded function. They are the same for $f$ and $f + 1$. So the bound for $[f]_\gamma$ has a term for the low frequencies, here $\lVert f \rVert_\infty$.
+The numbers $\lVert \Delta_j f \rVert_\infty$ with $j \ge 0$ do not see the low frequencies. For $f(x) = \cos \frac{\pi x}{4}$, with the frequency $\frac18$, they are all $0$, but $[f]_\gamma > 0$. So the bound for $[f]_\gamma$ has a term for the low frequencies, here $\lVert f \rVert_\infty$.
 :::
 
 ::: example ex:hlp-root (The pieces of a cusp)
@@ -66,8 +66,6 @@ The functions of period $1$ in @fig:hlp-slopes show the same slope for a cusp, a
 The numbers $\log_2 \lVert \Delta_j f \rVert_\infty$ for the functions $|\sin \pi x|^{1/2}$, $|\sin \pi x|$ and $\operatorname{sgn} \sin 2\pi x$ of period $1$. From $j = 2$ on, the points lie near lines with the slopes $-\frac12$, $-1$ and $0$.
 :::
 
-Two embeddings follow from the same comparison of the sup and the $L^2$ norm.
-
 ::: corollary cor:hlp-embeddings (Two embeddings) {lean="none: new; Mathlib has no Sobolev spaces of real order with these embeddings"}
 1. Let $\frac n2 < s < \frac n2 + 1$ and $f \in H^s(\mathbb{R}^n)$. Then $f \in C^{0,\gamma}$ for $\gamma = s - \frac n2$, after a change on a null set, and $\lVert f \rVert_\infty + [f]_\gamma \le C \lVert f \rVert_{H^s}$.
 2. Let $f \in C^{0,\gamma}$ with $0 < \gamma < 1$ be $0$ outside a ball. Then $f \in H^s(\mathbb{R}^n)$ for $0 \le s < \gamma$.
@@ -78,8 +76,6 @@ Two embeddings follow from the same comparison of the sup and the $L^2$ norm.
 
 *Part 2.* Let $f = 0$ for $|x| \ge \rho$ with $\rho \ge 1$, and let $j \ge 0$. For $|x| \le 2\rho$ we have $|\Delta_j f(x)| \le C 2^{-j\gamma}$. For $|x| > 2\rho$ and $|y| < \rho$ we have $|x - y| \ge \frac12 |x|$ and $|\psi_{2^{-j}}(x - y)| \le C 2^{jn} (2^j |x|)^{-n-1}$, so $|\Delta_j f(x)| \le C_f 2^{-j} |x|^{-n-1}$. Hence $\lVert \Delta_j f \rVert_2 \le C_f 2^{-j\gamma}$, and the sum in @eq:hlp-sobolev-pieces converges for $s < \gamma$.
 :::
-
-Part 1 is sharper than @thm:tdis-sobolev-embedding for these $s$, because it gives the exponent $\gamma$.
 
 ::: check chk:hlp-norms
 1. What does @eq:hlp-bernstein say for $f(x) = e^{2\pi i R x}$ with $q = p = \infty$ and $\beta = 1$?

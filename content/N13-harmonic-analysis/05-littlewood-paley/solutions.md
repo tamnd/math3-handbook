@@ -49,7 +49,7 @@ title: Solutions
 ::: answer chk:hlp-lacunary
 1. In @eq:hlp-difference: $V_j - S_{2^j}$ sees only one octave, and each octave belongs to only one $j$. For $S_{3^j}$ it works with $V_l$ for $2^l \le 3^j < 2^{l+1}$: the difference sees only $2^l \le |k| < 2^{l+1}$, and no octave holds two powers of $3$.
 2. $\frac{(j+1)^2}{j^2} \to 1$, so no $q > 1$ is a lower bound for all these quotients.
-3. The conjugate function and the square function are not bounded on $L^1(\mathbb{T})$. The bound @eq:hlp-lacunary is false for $p = 1$, because the norm of $S_N$ on $L^1(\mathbb{T})$ is $\lVert D_N \rVert_1$, which tends to $\infty$.
+3. The conjugate function and the square function are not bounded on $L^1(\mathbb{T})$. The bound @eq:hlp-lacunary is false for $p = 1$, because the norm of $S_N$ on $L^1(\mathbb{T})$ is the norm of the Dirichlet kernel, which tends to $\infty$.
 :::
 
 ::: answer chk:hlp-computing
@@ -106,9 +106,7 @@ $$ \Delta_j f = 2^{-j} \sum_{l=1}^n (\theta_l)_{2^{-j}} * \partial_l \Delta_j f 
 :::
 
 ::: solution exr:hlp-sobolev-sup
-By @eq:hlp-bernstein with the exponents $2$ and $\infty$, $\lVert \Delta_{<0} f \rVert_\infty \le C \lVert f \rVert_2$ and
-$$ \sum_{j \ge 0} \lVert \Delta_j f \rVert_\infty \le C \sum_{j \ge 0} 2^{j(n/2 - s)} \cdot 2^{js} \lVert \Delta_j f \rVert_2 \le C' \lVert f \rVert_{H^s} . $$
-The last step is the Cauchy-Schwarz inequality with @eq:hlp-sobolev-pieces, since $\sum_{j \ge 0} 2^{j(n - 2s)}$ converges for $s > \frac n2$. By @prop:hlp-decomposition $f$ is the sum of the pieces almost everywhere.
+Let $\gamma = s - \frac n2 > 0$. The proof of part 1 of @cor:hlp-embeddings gives $\lVert \Delta_{<0} f \rVert_\infty \le C \lVert f \rVert_2$ and $\lVert \Delta_j f \rVert_\infty \le C 2^{-j\gamma} \lVert f \rVert_{H^s}$ for $j \ge 0$, and these bounds need no upper limit for $s$. Their sum is at most $C' \lVert f \rVert_{H^s}$, and by @prop:hlp-decomposition $f$ is the sum of the pieces almost everywhere.
 :::
 
 ::: solution exr:hlp-fs-small-p
@@ -150,7 +148,7 @@ The series converges uniformly, so $W$ is bounded and continuous, and we can app
 
 Let $W \in C^{0,\beta}$ with $\gamma < \beta < 1$. By the same theorem $2^{-l\gamma} = \lVert \Delta_l W \rVert_\infty \le C 2^{-l\beta}$ for all $l \ge 1$, which is false for large $l$. For $\beta \ge 1$ a bounded function in $C^{0,\beta}$ is in $C^{0,\beta'}$ for each $\beta' < 1$, so this case is excluded too.
 
-@thm:fwrk-nowhere with $a = 2^{-\gamma}$ and $b = 2$ applies, because $ab = 2^{1 - \gamma} > 1$. So $W$ has a derivative at no point. Our result says nothing about a single point.
+@thm:fwrk-nowhere with $a = 2^{-\gamma}$ and $b = 2$ applies, because $ab = 2^{1 - \gamma} > 1$. It is stated for $W_0(x) = \sum_{k \ge 0} a^k \cos(b^k \pi x)$, and $W(x) = W_0(2x) - \cos 2\pi x$. So $W$ has a finite derivative at no point. Our result says nothing about a single point.
 :::
 
 ::: solution exr:hlp-riesz-products
@@ -169,7 +167,7 @@ since $P$ is real. Let $J$ grow to $A$.
 :::
 
 ::: solution exr:hlp-best-constant
-The proof is from [@latalaoleszkiewicz1994]. We may add terms with $a_j = 0$, so let $N \ge 2$. Write $E$ for the mean over the $2^N$ sign vectors $\varepsilon$. The vector $(r_1, \dots, r_N)$ takes each of them on a set of measure $2^{-N}$, so $E \varphi = \int_0^1 |\sum a_j r_j| \, dt$ and $E \varphi^2 = \sigma^2$.
+We may add terms with $a_j = 0$, so let $N \ge 2$. Write $E$ for the mean over the $2^N$ sign vectors $\varepsilon$. The vector $(r_1, \dots, r_N)$ takes each of them on a set of measure $2^{-N}$, so $E \varphi = \int_0^1 |\sum a_j r_j| \, dt$ and $E \varphi^2 = \sigma^2$.
 
 *One inequality.* The coordinate $j$ of $\sum_i \varepsilon^i$ is $(N - 2) \varepsilon_j$. By the triangle inequality
 $$ \sum_{i=1}^N \varphi(\varepsilon^i) \ge \Big| \sum_{j=1}^N a_j (N - 2) \varepsilon_j \Big| = (N - 2) \, \varphi(\varepsilon) . $$
@@ -188,8 +186,6 @@ $$ \sum_{j \in \mathbb{Z}} |T_j f(x)|^2 \le \int_0^1 |h(z)|^2 \, dz \le C \int_{
 where the last step is @thm:hmx-majorant. For $p > 2$ the maximal theorem in $L^{p/2}$ bounds the norm of $\big( \sum_j |T_j f|^2 \big)^{1/2}$ in $L^p$ by $C_p \lVert f \rVert_p$. Now @lem:hlp-intervals for the functions $T_j f$ with $|j| \le J$, and then $J \to \infty$, give @eq:hlp-rubio. For $p = 2$ use Plancherel's theorem.
 
 *Part 2.* Let $\hat f = 1_{[0, N)}$. Then $|f(x)| = \big| \frac{\sin \pi N x}{\pi x} \big|$ and $\lVert f \rVert_p = N^{1 - 1/p} \lVert \kappa \rVert_p$ with $\kappa(x) = \frac{\sin \pi x}{\pi x}$, which is in $L^p$ for $p > 1$. For $0 \le j < N$ we have $|S_{I_j} f| = |\kappa|$, and the other $S_{I_j} f$ are $0$. So the left side of @eq:hlp-rubio is $N^{1/2} \lVert \kappa \rVert_p$. The inequality for all $N$ needs $\frac12 \le 1 - \frac1p$, that is, $p \ge 2$.
-
-For intervals of different lengths there is no common period, and no function $h$. Rubio de Francia needs a different method [@rubiodefrancia1985], which we do not give.
 :::
 
 ::: solution exr:hlp-compute

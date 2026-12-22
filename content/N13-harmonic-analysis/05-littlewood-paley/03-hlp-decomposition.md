@@ -66,7 +66,7 @@ $$ \frac12 \le \sum_{j \in \mathbb{Z}} \hat\psi(2^{-j} \xi)^2 \le 1 \qquad (\xi 
 The **square function** of $f \in L^p(\mathbb{R}^n)$, $1 \le p \le \infty$, is $Sf(x) = \big( \sum_{j \in \mathbb{Z}} |\Delta_j f(x)|^2 \big)^{1/2} \in [0, \infty]$.
 :::
 
-It is defined at every $x$, and it is a Borel function, because the pieces are continuous. By Plancherel's theorem and @eq:hlp-sum-of-squares
+It is a Borel function, because the pieces are continuous. By Plancherel's theorem and @eq:hlp-sum-of-squares
 $$ \frac12 \lVert f \rVert_2^2 \le \lVert Sf \rVert_2^2 \le \lVert f \rVert_2^2 . $$ {#eq:hlp-l2}
 
 ::: theorem thm:hlp-littlewood-paley (Littlewood-Paley theorem) {lean="none: new; Mathlib has no Littlewood-Paley decomposition"}
@@ -78,7 +78,7 @@ $$ \Big\lVert \sum_j \Delta_j f_j \Big\rVert_p \le C \max(p, p') \Big\lVert \Big
 3. $\lVert f \rVert_p \le C \max(p, p') \lVert Sf \rVert_p$ for $f \in L^p(\mathbb{R}^n)$.
 :::
 
-This is the **Littlewood-Paley theorem**. By parts 1 and 3 the norms of $f$ and $Sf$ are equivalent. The map from $f$ to the list $(\Delta_j f)_j$ is one singular integral with values in a Hilbert space. Part 1 is its bound, part 2 is the bound of the adjoint, and part 3 follows because the pieces add up to $f$. We need the first step again, so we state it for general kernels.
+This is the **Littlewood-Paley theorem**. The map from $f$ to the list $(\Delta_j f)_j$ is one singular integral with values in a Hilbert space. Part 1 is its bound, part 2 is the bound of the adjoint, and part 3 follows because the pieces add up to $f$.
 
 ::: lemma lem:hlp-vector (A list of kernels) {lean="none: new; Mathlib has no singular integrals"}
 Let $K_1, \dots, K_N \in C^1(\mathbb{R}^n)$ be bounded and integrable, and suppose for $\xi \in \mathbb{R}^n$ and $x \ne 0$
@@ -91,7 +91,7 @@ Let $\mathcal{H}_1 = \mathbb{C}$, $\mathcal{H}_2 = \mathbb{C}^N$ and $K = (K_1, 
 $$ |K(x - y) - K(x)| \le |y| \sup_{0 \le s \le 1} \Big( \sum_i |\nabla K_i(x - sy)|^2 \Big)^{1/2} \le 2^{n+1} A \, |y| \, |x|^{-n-1} . $$
 The integral over $|x| > 2|y|$ is at most $2^n n \omega_n A$ by @prop:cvar-power-integrable. The kernel $K(-x)$ satisfies the same bounds. So Hörmander's condition holds for $K(x - y)$ and $K(y - x)$, and @thm:hcz-vector gives both claims for $f \in L^2 \cap L^p$, or $f \in L^1 \cap L^2$.
 
-Let $f \in L^p$ with $1 \le p < \infty$, and let $f_i = f$ where $|x| \le i$ and $|f(x)| \le i$, and $f_i = 0$ elsewhere. Then $f_i \in L^1 \cap L^\infty$ and $f_i \to f$ in $L^p$. By Hölder's inequality $Tf_i(x) \to Tf(x)$ for each $x$, because $K_i \in L^{p'}$. For $p > 1$ Fatou's lemma gives the bound for $f$. For $p = 1$ note that $1_{\{|Tf| > \alpha\}} \le \liminf_i 1_{\{|Tf_i| > \alpha\}}$, and use Fatou's lemma again.
+Let $f \in L^p$ with $1 \le p < \infty$, and let $f_m = f$ where $|x| \le m$ and $|f(x)| \le m$, and $f_m = 0$ elsewhere. Then $f_m \in L^1 \cap L^\infty$ and $f_m \to f$ in $L^p$. By Hölder's inequality $Tf_m(x) \to Tf(x)$ for each $x$, because $K_i \in L^{p'}$. For $p > 1$ Fatou's lemma gives the bound for $f$. For $p = 1$ note that $1_{\{|Tf| > \alpha\}} \le \liminf_m 1_{\{|Tf_m| > \alpha\}}$, and use Fatou's lemma again.
 :::
 
 ::: proof (Proof of @thm:hlp-littlewood-paley)
@@ -108,15 +108,15 @@ $$ f_J = \sum_{|j| \le J} \Delta_j f = \sum_{i=-1}^{1} \, \sum_{|j| \le J} \Delt
 converge to $f$ in $L^p$ for $J \to \infty$. For each $i$ part 2 bounds the inner sum by $C \max(p, p') \lVert Sf \rVert_p$. So $\lVert f_J \rVert_p \le 3C \max(p, p') \lVert Sf \rVert_p$, and the same holds for $f$.
 :::
 
-@fig:hlp-square compares $|f|$ and $Sf$. At single points they are not close to each other: where the three terms of $f$ add up or cancel, $Sf$ sees only their sizes.
+@fig:hlp-square compares $|f|$ and $Sf$. Where the terms of $f$ add up or cancel, $Sf$ sees only their sizes.
 
 ::: figure fig:hlp-square {fig=n13-hlp-square width=0.95}
 The functions $|f|$ (left) and $Sf$ (right) for $f(x) = \cos 2\pi x + \cos 8\pi x + \cos 32\pi x$ on $[-1, 1]$ and $f = 0$ elsewhere. The three frequencies lie in different octaves, and $Sf$ has no peak of the height $3$ at $0$. The ratio $\lVert Sf \rVert_2 / \lVert f \rVert_2$ is $0.978$. By @eq:hlp-l2 it lies between $0.707$ and $1$.
 :::
 
-The theorem says that the phases of the pieces do not matter. Let $|\varepsilon_j| \le 1$. Part 2 for $\varepsilon_j \tilde\Delta_j f$ in place of $f_j$, and then part 1, give for all $J$
+The phases of the pieces do not matter. Let $|\varepsilon_j| \le 1$. Part 2 for $f_j = \varepsilon_j \tilde\Delta_j f$ and then part 1 give for all $J$
 $$ \Big\lVert \sum_{|j| \le J} \varepsilon_j \Delta_j f \Big\rVert_p \le C \max(p, p')^2 \lVert f \rVert_p . $$ {#eq:hlp-signs}
-So an operator that multiplies each piece by a bounded number is bounded on $L^p$ for $1 < p < \infty$. This is false for the numbers in front of single exponentials, as the opening of the chapter said.
+By dominated convergence the square root of $\sum_{|j| > J} |\Delta_j f|^2$ tends to $0$ in $L^p$. So in the same way the sum over all $j \in \mathbb{Z}$ converges in $L^p$, with the same bound. An operator that multiplies each piece by a bounded number is therefore bounded on $L^p$ for $1 < p < \infty$. This is false for the numbers in front of single exponentials.
 
 ::: check chk:hlp-decomposition
 1. In which pieces does $e^{2\pi i \xi \cdot x}$ appear for $|\xi| = 2^j$, and in which for $|\xi| = 3$?

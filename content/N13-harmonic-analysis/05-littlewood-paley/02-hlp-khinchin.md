@@ -17,10 +17,10 @@ The Rademacher functions $r_1, r_2, r_3, r_4$ on $[0, 1)$. The function $r_{j+1}
 ::: example ex:hlp-fourth-moment (The fourth moment)
 For real $a_1, \dots, a_N$ let $F = \sum_j a_j r_j$ and $\sigma^2 = \sum_j a_j^2$. By @exr:hlp-fourth-moment
 $$ \int_0^1 F^4 \, dt = 3 \sigma^4 - 2 \sum_{j=1}^N a_j^4 . $$ {#eq:hlp-fourth-moment}
-For one term this is $a_1^4$. For $N$ equal terms with $\sigma = 1$ it is $3 - \frac2N$, which tends to the fourth moment $3$ of the normal distribution. For $a_j = j$ with $j \le 12$ it is $1146\,080$, and the mean over all $2^{12}$ signs in our program is the same.
+For one term this is $a_1^4$. For $N$ equal terms with $\sigma = 1$ it is $3 - \frac2N$, which tends to the fourth moment $3$ of the normal distribution.
 :::
 
-By @eq:hlp-fourth-moment, $\sigma \le \lVert F \rVert_4 \le 3^{1/4} \sigma$, whatever $N$ is. The next theorem says this for every exponent.
+By @eq:hlp-fourth-moment, $\sigma \le \lVert F \rVert_4 \le 3^{1/4} \sigma$, whatever $N$ is.
 
 ::: theorem thm:hlp-khinchin (Khinchin's inequality) {lean="none: new; Mathlib has sub-Gaussian variables but not this inequality"}
 Let $0 < p < \infty$. There are constants $A_p, B_p > 0$ such that for all $N$ and all complex $a_1, \dots, a_N$
@@ -28,7 +28,7 @@ $$ A_p \Big( \sum_{j=1}^N |a_j|^2 \Big)^{1/2} \le \Big( \int_0^1 \Big| \sum_{j=1
 We can take $B_p = 1$ for $p \le 2$ and $B_p = \big( p \, 2^{p/2} \, \Gamma(\tfrac p2) \big)^{1/p}$ for $p > 2$, and $A_p = 1$ for $p \ge 2$ and $A_p = B_{4-p}^{-(4-p)/p}$ for $p < 2$.
 :::
 
-This is **Khinchin's inequality**. The upper bound follows from the exponential of $F$: the integral of $e^{\lambda F}$ is a product because of the independence, and it shows that $|F|$ is large only on a small set. The lower bound follows from the upper bound for a larger exponent, because $\lVert F \rVert_2$ is known.
+This is **Khinchin's inequality**. The independence turns the integral of $e^{\lambda F}$ into a product, so $|F|$ is large only on a small set, and the lower bound follows from the upper one because $\lVert F \rVert_2$ is known.
 
 ::: proof
 We may assume $\sigma^2 = \sum |a_j|^2 = 1$. Let $F = \sum a_j r_j$. For $p = 2$ orthonormality gives $\lVert F \rVert_2 = 1$. As $\lVert F \rVert_p$ increases with $p$ on a space of measure $1$, we get $\lVert F \rVert_p \le 1$ for $p \le 2$ and $\lVert F \rVert_p \ge 1$ for $p \ge 2$.
@@ -64,10 +64,10 @@ Let $\mu$ and $\nu$ be $\sigma$-finite, let $1 \le p < \infty$, and let $T$ be l
 $$ \Big\lVert \Big( \sum_j |T f_j|^2 \Big)^{1/2} \Big\rVert_{L^p(\nu)} \le \frac{B_p}{A_p} \, M \, \Big\lVert \Big( \sum_j |f_j|^2 \Big)^{1/2} \Big\rVert_{L^p(\mu)} . $$ {#eq:hlp-marcinkiewicz-zygmund}
 :::
 
-@exr:hlp-marcinkiewicz-zygmund gives the proof. The number of the functions does not enter.
+@exr:hlp-marcinkiewicz-zygmund gives the proof.
 
 ::: pitfall
-The operator must be linear. For the maximal function, $M \big( \sum_j r_j(t) f_j \big)$ is not $\sum_j r_j(t) M f_j$, and the proof breaks down. A bound for lists of maximal functions needs other tools (@sec:hlp-vector-maximal).
+The operator must be linear. For the maximal function, $M \big( \sum_j r_j(t) f_j \big)$ is not $\sum_j r_j(t) M f_j$, and we need other tools (@sec:hlp-vector-maximal).
 :::
 
 ::: check chk:hlp-khinchin

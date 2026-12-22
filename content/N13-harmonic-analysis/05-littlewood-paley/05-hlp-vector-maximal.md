@@ -2,7 +2,7 @@
 title: Many maximal functions at once
 ---
 
-The maximal function is not linear, so @prop:hlp-marcinkiewicz-zygmund says nothing about it. But we need a bound for lists of maximal functions if each piece $\Delta_j f$ is hit by its own average. For $r = \infty$ there is one at once: $\sup_j Mf_j \le M(\sup_j |f_j|)$. What holds for a sum of powers in place of the supremum?
+The maximal function is not linear, so @prop:hlp-marcinkiewicz-zygmund says nothing about it. But we need a bound for lists of maximal functions if each piece $\Delta_j f$ is replaced by an average of its own. For $r = \infty$ there is one at once: $\sup_j Mf_j \le M(\sup_j |f_j|)$.
 
 ::: theorem thm:hlp-fefferman-stein (Fefferman-Stein) {lean="none: new; the Carleson project has the maximal theorem but not for sequences"}
 Let $1 < p, r < \infty$. There is a constant $C$ that depends only on $n$, $p$ and $r$ such that for all sequences $(f_j)$ of measurable functions on $\mathbb{R}^n$
@@ -22,12 +22,10 @@ For a complex simple function $h$ we use $w = |h|$. The function $\sum_j (Mf_j)^
 
 *The case $p < r$.* @exr:hlp-fs-small-p proves for $F \in L^1(\mathbb{R}^n)$ and $\alpha > 0$
 $$ \Big| \Big\{ \Big( \sum_j (Mf_j)^r \Big)^{1/r} > \alpha \Big\} \Big| \le \frac{C}{\alpha} \int F \, dx . $$ {#eq:hlp-fs-weak}
-Its proof takes the stopping cubes $Q_k$ of $F$ at the height $\alpha$. Outside the cubes $F \le \alpha$, and the case $p = r$ is enough. Inside we replace each $|f_j|$ by its means over the cubes. Away from the cubes this changes $Mf_j$ only by a constant factor, and the new functions have a small $F$. The operator $\varphi \mapsto \big( \sum_j M(\varphi f_j / F)^r \big)^{1/r}$ is sublinear, and it is of weak type $(1, 1)$ and of type $(r, r)$. So @thm:hip-marcinkiewicz gives the bound for $1 < p < r$, and $\varphi = F$ is the claim.
+Outside the stopping cubes of $F$ at the height $\alpha$ we have $F \le \alpha$, and the case $p = r$ is enough. Inside we replace each $|f_j|$ by its means over the cubes, which changes $Mf_j$ far from the cubes only by a constant factor. Then @thm:hip-marcinkiewicz gives the bound between the exponents $1$ and $r$.
 :::
 
-If $k$ has an integrable radial majorant, then $\sup_t |f_j * k_t| \le C Mf_j$ by @thm:hmx-majorant. So the theorem bounds every list $(f_j * k_{t_j})_j$, with different scales $t_j$ for different $j$.
-
-The theorem has no constant for $r = 1$.
+If $k$ has an integrable radial majorant, then $\sup_t |f_j * k_t| \le C Mf_j$ by @thm:hmx-majorant. So the theorem bounds every list $(f_j * k_{t_j})_j$, with different scales $t_j$ for different $j$. For $r = 1$ it fails.
 
 ::: example ex:hlp-many-intervals (Many short intervals)
 Let $n = 1$, and let $f_j$ be the indicator function of $[\frac{j-1}{N}, \frac jN)$ for $1 \le j \le N$. Then $\sum_j f_j = 1_{[0, 1)}$ has the norm $1$ in each $L^p$. In the middle of the interval with the number $i$ the best interval for $Mf_j$ ends at the far end of the interval with the number $j$. So $Mf_j = \frac{1}{2|i - j| + 1}$ there. For $N = 2K + 1$ and the middle interval
