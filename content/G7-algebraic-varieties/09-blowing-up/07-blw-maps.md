@@ -26,7 +26,7 @@ with the two projections $\sigma, \tau : G \to \mathbb{P}^2$.
 *Part 3.* Over $p_3$ the equations say $z' = 0$, and $E_3 = \{ p_3 \} \times \{ z' = 0 \}$. A point of the line $x = 0$ with $yz \ne 0$ has $y' = z' = 0$, so $\tau$ sends it and hence all of $L_1$ to $p_1$. The other indices are similar. The line $x = 0$ contains $p_2$ and $p_3$ but not $p_1$, and its strict transform meets $E_2$ and $E_3$ in the point of its direction.
 :::
 
-So $\kappa$ is three blow-ups followed by three contractions (@fig:blw-cremona).
+So $\kappa$ blows up three points and then contracts three curves to points (@fig:blw-cremona).
 
 ::: figure fig:blw-cremona {fig=g7-blw-cremona width=0.95}
 The triangle of the coordinate lines, the hexagon on the blown-up plane, and the triangle on the other side. On the left the points become the sides $E_i$ of the hexagon. On the right the sides $L_i$ become points. The row of numbers at each side of the hexagon is its class, which we define in @sec:blw-classes. Each side has the self-intersection number $-1$.
@@ -48,32 +48,7 @@ The proof is @exr:blw-quadric. The map from the quadric to the plane is $[ac : a
 The projection of a quadric from its point $o$ to a plane. The two lines of the quadric through $o$ are contracted to the points $p_2$ and $p_3$. The point $o$ is blown up, and its directions become the points of the line through $p_2$ and $p_3$.
 :::
 
-## How to recognise a blow-up
-
-In both propositions we knew the equations. The following criterion looks at local parameters only. Chapter 11 uses it for a morphism from a cubic surface to $\mathbb{P}^1 \times \mathbb{P}^1$.
-
-::: proposition prop:blw-recognise (A criterion for blow-ups)
-Let $\varphi : T \to S$ be a morphism of irreducible quasi-projective surfaces, let $p \in S$ be a smooth point with local parameters $s, t$, and let $Z = \varphi^{-1}(p)$. Suppose:
-
-1. $\varphi$ restricts to an isomorphism $T \setminus Z \to S \setminus \{ p \}$.
-2. $T$ is smooth at each point $q \in Z$. Near $q$ there is a regular function $b$ with $t = bs$ such that $s$ and $b - b(q)$ are local parameters at $q$, or this holds with $s$ and $t$ exchanged.
-3. The map $Z \to \mathbb{P}^1$ that these functions define, $q \mapsto [1 : b(q)]$ or $[b(q) : 1]$, is bijective.
-
-Then there is an isomorphism $\psi$ from $T$ to the blow-up of $S$ at $p$ with $\sigma \circ \psi = \varphi$.
-:::
-
-::: proof
-Outside $Z$ nothing is to be shown, so we replace $S$ by the neighbourhood $U$ of @prop:blw-local, and the blow-up by $U_{s, t}$. On the dense set $T \setminus Z$ the function $b$ is $t/s$. So the maps $q \mapsto (\varphi(q), [1 : b(q)])$ and $(\varphi(q), [b(q) : 1])$ agree where two of them are defined. Together they are a morphism $\psi : T \to U_{s, t}$ over $U$, and $\psi$ is bijective by 1 and 3.
-
-*The local rings are equal.* Let $q \in Z$ and $e = \psi(q)$. We regard $A = \mathcal{O}_e$ and $A' = \mathcal{O}_{T, q}$ as subrings of the common function field, with $A \subseteq A'$ and the maximal ideals $\mathfrak{m}$ and $\mathfrak{m}'$. By @prop:blw-local and by 2, the same two functions are local parameters in both rings. By @prop:tspc-power-series the monomials of degree less than $N$ in them are a basis of $A/\mathfrak{m}^N$ and of $A'/\mathfrak{m}'^N$. So $A' = A + \mathfrak{m}'^N$ and $A \cap \mathfrak{m}'^N = \mathfrak{m}^N$. Let $h \in A'$ and $h = g_1/g_2$ with $g_1, g_2 \in A$. Write $h = h_N + r_N$ with $h_N \in A$ and $r_N \in \mathfrak{m}'^N$. Then $g_1 - g_2h_N = g_2r_N$ lies in $A \cap \mathfrak{m}'^N = \mathfrak{m}^N$. So $g_1 \in g_2A + \mathfrak{m}^N$ for all $N$. By Krull's intersection theorem (A7, @thm:acmp-krull-intersection), used in $A/g_2A$, we get $g_1 \in g_2A$, and $h \in A$.
-
-*The inverse.* The coordinate functions of an affine neighbourhood $V$ of $q$ are in $A' = A$. So they are regular near $e$ and define a morphism $\chi$ from a neighbourhood of $e$ to $V$. On a dense set $\chi$ is the inverse of $\psi$, so $\psi \circ \chi = \mathrm{id}$ near $e$. Since $\psi$ is bijective, $\chi = \psi^{-1}$ there. So $\psi^{-1}$ is a morphism.
-:::
-
-In the chart $(x, y_1) \mapsto (x, xy_1)$ condition 2 holds with $s = x$, $t = y$ and $b = y_1$. A curve $Z$ that is the exceptional curve of such a morphism can be *contracted* to the smooth point $p$.
-
 ::: check chk:blw-maps
 1. Which of the six curves $E_i, L_i$ does $\sigma$ contract to a point, and which does $\tau$ contract? Give a curve on $G$ that both maps send onto a line.
 2. The map $\mathbb{P}^2 \dashrightarrow \mathbb{P}^1$, $[x : y : z] \mapsto [x : y]$ is not defined at $p_3$. Describe the fibres of the morphism that it defines on the blow-up of $\mathbb{P}^2$ at $p_3$.
-3. Which conditions of @prop:blw-recognise fail for the map $\mathbb{A}^2 \to \mathbb{A}^2$, $(x, y) \mapsto (x, xy)$, and $p = 0$?
 :::

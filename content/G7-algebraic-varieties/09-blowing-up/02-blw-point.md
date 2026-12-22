@@ -17,7 +17,7 @@ $$ (x, y_1) \mapsto (x, xy_1) \qquad \text{and} \qquad (x_1, y) \mapsto (x_1y, y
 The curve $E$ is the line $x = 0$ in the first chart and the line $y = 0$ in the second. On the common part $x_1 = 1/y_1$ and $y = xy_1$.
 
 ::: figure fig:blw-charts {fig=g7-blw-charts width=0.95}
-The plane and the two charts of its blow-up. The thick lines on the left are $E$ in each chart. Lines through the origin of the plane become parallel lines, which meet $E$ in different points. The first chart misses the line $x = 0$, and the second one misses the line $y = 0$.
+The plane and the two charts of its blow-up. The curve $E$ is the vertical thick line in the first chart and the horizontal one in the second. Lines through the origin of the plane become parallel lines, which meet $E$ in different points. The first chart misses the line $x = 0$, and the second one misses the line $y = 0$.
 :::
 
 ::: proposition prop:blw-plane (The blow-up of the plane)

@@ -10,7 +10,6 @@ title: Summary
 - If $F$ and $G$ have no common component through $p$, then $i_p(F, G) = \sum_q m_q(F)m_q(G)$ over $p$ and its infinitely near points (@thm:blw-noether).
 - In characteristic $0$ an irreducible curve of degree $d$ has the geometric genus $(d - 1)(d - 2)/2 - \sum_q m_q(m_q - 1)/2$ (@thm:blw-genus).
 - The quadratic Cremona transformation is three blow-ups followed by three contractions (@prop:blw-cremona). A quadric blown up at one point is a plane blown up at two points (@prop:blw-quadric).
-- A morphism of surfaces that looks like a chart of the blow-up near the fibre, and is bijective onto the directions, is a blow-up (@prop:blw-recognise).
 - On a plane blown up at $r$ points two curves without common components have $dd' - \sum_i m_im_i'$ common points, counted with multiplicity (@thm:blw-classes).
 
 ## Symbols

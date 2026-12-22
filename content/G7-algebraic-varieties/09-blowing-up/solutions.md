@@ -43,7 +43,6 @@ title: Solutions
 ::: answer chk:blw-maps
 1. $\sigma$ contracts $E_1, E_2, E_3$, and $\tau$ contracts $L_1, L_2, L_3$. Take the strict transform of a line $y = cx$ with $c \ne 0$. The map $\sigma$ sends it onto this line, and $\tau$ sends it onto the line $x' = cy'$.
 2. In the affine plane $z = 1$ the morphism is the second projection $B \to \mathbb{P}^1$. Its fibre over $[u : v]$ is the strict transform of the line through $p_3$ with this direction. The strict transform is isomorphic to the line, so all fibres are isomorphic to $\mathbb{P}^1$. The curve $E$ meets each of them in one point.
-3. Condition 1 fails, because the points $(0, y)$ with $y \ne 0$ are not in the image. Condition 3 fails too: $Z$ is the line $x = 0$, and $q \mapsto [1 : y(q)]$ does not reach the point $[0 : 1]$. Condition 2 is satisfied.
 :::
 
 ::: answer chk:blw-classes
