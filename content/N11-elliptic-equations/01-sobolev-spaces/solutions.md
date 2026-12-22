@@ -179,5 +179,59 @@ For $a = 0.4$ the energy tends to $\frac{4\pi a^2}{1 - 2a} = 10.05$. For $a = 0.
 ::: solution exr:esb-lean-abs
 On $(-1, 0)$ we have $|x| = -x$ and on $(0, 1)$ we have $|x| = x$. Integrate by parts on each half. The boundary terms are $0$.
 
-@LEAN@
+```lean
+import Mathlib
+
+open MeasureTheory intervalIntegral
+
+theorem abs_weak_deriv {φ : ℝ → ℝ} (hd : Differentiable ℝ φ)
+    (hc : Continuous (deriv φ)) (hl : φ (-1) = 0) (hr : φ 1 = 0) :
+    ∫ x in (-1 : ℝ)..1, |x| * deriv φ x
+      = -∫ x in (-1 : ℝ)..1, (SignType.sign x : ℝ) * φ x := by
+  have parts : ∀ a b : ℝ, ∫ x in a..b, x * deriv φ x
+      = b * φ b - a * φ a - ∫ x in a..b, φ x := fun a b => by
+    simpa using integral_mul_deriv_eq_deriv_mul (u := fun x => x)
+      (u' := fun _ => 1) (fun x _ => hasDerivAt_id' x)
+      (fun x _ => (hd x).hasDerivAt) (by simp) (hc.intervalIntegrable a b)
+  have h0 : ∀ᵐ x : ℝ, x ≠ 0 := by simp [ae_iff]
+  have hL : ∀ᵐ x : ℝ, x ∈ Set.uIoc (-1 : ℝ) 0 → x < 0 := by
+    filter_upwards [h0] with x hx hm
+    rw [Set.uIoc_of_le (by norm_num)] at hm
+    exact lt_of_le_of_ne hm.2 hx
+  have hR : ∀ x : ℝ, x ∈ Set.uIoc (0 : ℝ) 1 → 0 < x := fun x hm => by
+    rw [Set.uIoc_of_le (by norm_num)] at hm
+    exact hm.1
+  have a1 : ∫ x in (-1 : ℝ)..0, |x| * deriv φ x = ∫ x in (-1 : ℝ)..0, φ x := by
+    rw [integral_congr_ae (g := fun x => -(x * deriv φ x))
+      (by filter_upwards [hL] with x hx hm; simp [abs_of_neg (hx hm)]),
+      intervalIntegral.integral_neg, parts]
+    simp [hl]
+  have a2 : ∫ x in (0 : ℝ)..1, |x| * deriv φ x = -∫ x in (0 : ℝ)..1, φ x := by
+    rw [integral_congr_ae (g := fun x => x * deriv φ x)
+      (.of_forall fun x hm => by simp [abs_of_pos (hR x hm)]), parts]
+    simp [hr]
+  have b1 : ∀ᵐ x : ℝ, x ∈ Set.uIoc (-1 : ℝ) 0 →
+      (SignType.sign x : ℝ) * φ x = -φ x := by
+    filter_upwards [hL] with x hx hm
+    simp [sign_neg (hx hm)]
+  have b2 : ∀ᵐ x : ℝ, x ∈ Set.uIoc (0 : ℝ) 1 →
+      (SignType.sign x : ℝ) * φ x = φ x :=
+    .of_forall fun x hm => by simp [sign_pos (hR x hm)]
+  have hφ : ∀ a b : ℝ, IntervalIntegrable φ volume a b :=
+    hd.continuous.intervalIntegrable
+  have hs : ∀ a b : ℝ, IntervalIntegrable
+      (fun x => (SignType.sign x : ℝ) * φ x) volume a b := fun a b => by
+    refine (hφ a b).mono ?_ (.of_forall fun x => ?_)
+    · exact ((measurable_from_top (f := fun s : SignType => (s : ℝ))).comp
+        measurable_sign).aestronglyMeasurable.mul
+        hd.continuous.aestronglyMeasurable
+    · rcases lt_trichotomy x 0 with h | h | h <;> simp [h]
+  rw [← integral_add_adjacent_intervals
+      ((continuous_abs.mul hc).intervalIntegrable (-1) 0)
+      ((continuous_abs.mul hc).intervalIntegrable 0 1),
+    ← integral_add_adjacent_intervals (hs (-1) 0) (hs 0 1),
+    a1, a2, integral_congr_ae b1, integral_congr_ae b2,
+    intervalIntegral.integral_neg]
+  ring
+```
 :::
