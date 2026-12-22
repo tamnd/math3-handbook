@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/C6-signal-processing/10-compressed-sensing/notes.md
-source_hash: "662b55df"
+source_hash: "52dd7781"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Rudelson và Vershynin xét các hàng ngẫu nhiên của ma trận Fourier [@r
 
 ## Đi tiếp từ đây
 
-Tính chất không gian null và các hằng số đẳng cự có những phiên bản cho các ma trận có hạng nhỏ, cho các vectơ có các thành phần khác không nằm thành từng khối, và cho các dữ liệu chỉ giữ dấu của các tích. Trong mọi trường hợp này, một phép đo ngẫu nhiên và một bài toán lồi phối hợp với nhau. @sec:cpsr-c5-link trình bày trường hợp thứ nhất.
+Tính chất không gian null và các hằng số đẳng cự có những phiên bản cho các ma trận có hạng nhỏ, cho các vectơ có các thành phần khác không nằm thành từng khối, và cho các dữ liệu chỉ giữ dấu của các tích. Trong mọi trường hợp này, một phép đo ngẫu nhiên và một bài toán lồi phối hợp với nhau. Mục liên kết với C5 trình bày trường hợp thứ nhất.
 
 ## Sách khác
 

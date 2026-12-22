@@ -10,7 +10,7 @@ Rudelson and Vershynin treated random rows of the Fourier matrix [@rudelsonversh
 
 ## Where it goes
 
-The null space property and the isometry constants have versions for matrices of small rank, for vectors whose nonzero entries come in blocks, and for data that keep only the signs of the products. In all of them a random measurement and a convex problem work together. @sec:cpsr-c5-link shows the first case.
+The null space property and the isometry constants have versions for matrices of small rank, for vectors whose nonzero entries come in blocks, and for data that keep only the signs of the products. In all of them a random measurement and a convex problem work together. The Link section shows the first case.
 
 ## Other books
 
