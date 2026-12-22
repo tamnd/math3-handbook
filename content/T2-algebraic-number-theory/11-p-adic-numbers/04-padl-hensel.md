@@ -14,7 +14,7 @@ $$ a_0 = a , \qquad a_{n + 1} = a_n - \frac{f(a_n)}{f'(a_n)} $$ {#eq:padl-newton
 is defined, and $\lvert \xi - a_n \rvert_p \leq \lvert f'(a) \rvert_p\, t^{2^n}$ for all $n$.
 :::
 
-This is **Hensel's lemma for $p$-adic integers**. The most common case is $\lvert f'(a) \rvert_p = 1$. Then the hypothesis says that $a$ is a root modulo $p$ and $f'(a) \not\equiv 0 \pmod p$ (N3, @exr:cmpl-hensel-lemma).
+This is **Hensel's lemma for p-adic integers**. The most common case is $\lvert f'(a) \rvert_p = 1$. Then the hypothesis says that $a$ is a root modulo $p$ and $f'(a) \not\equiv 0 \pmod p$ (N3, @exr:cmpl-hensel-lemma).
 
 ::: proof
 Let $d = \lvert f'(a) \rvert_p$, so $0 < d \leq 1$. We drop the index $p$ of the absolute value. For $x, h \in \mathbb{Z}_p$ the expansion of $f(x + h)$ in powers of $h$ has coefficients in $\mathbb{Z}_p$, so
@@ -35,7 +35,7 @@ For $f(x) = x^2 - 2$ and $a = 3$ in $\mathbb{Z}_7$ we have $d = 1$ and $t = \fra
 :::
 
 ::: figure fig:padl-newton {fig=t2-padl-newton width=0.95}
-The base $7$ digits of the first Newton approximations to $\sqrt2 \in \mathbb{Z}_7$, with the lowest digit on the left. The filled cells agree with the root. Their number is $1$, $2$, $4$, $8$.
+The base $7$ digits of the first Newton approximations to $\sqrt2 \in \mathbb{Z}_7$, with the lowest digit on the left. The filled cells are the digits before the first error. Their number is $1$, $2$, $4$, $8$.
 :::
 
 ::: algorithm alg:padl-newton (A root in $\mathbb{Z}_p$ by Newton's method)

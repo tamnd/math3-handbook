@@ -130,19 +130,67 @@ func TestRoots(t *testing.T) {
 func TestHundred(t *testing.T) {
 	r := root(t, []int64{-2, 0, 1}, 3, 7, 100)
 	d := digits(r, 7, 100)
-	want := "3126121246621102114613266355634501630462" // 40 digits
+	want := "31261212466211021146132663556345016304624464244261" +
+		"34131426603551120661124442366361442213056636114520"
+	count := make([]int, 7)
 	for i, c := range want {
 		if d[i] != int64(c-'0') {
 			t.Fatal("digit", i, d[i])
 		}
+		count[d[i]]++
 	}
-	count := make([]int, 7)
-	s := ""
-	for _, a := range d {
-		count[a]++
-		s += string(rune('0' + a))
+	if !slices.Equal(count, []int{7, 20, 16, 12, 17, 7, 21}) {
+		t.Error(count)
 	}
-	t.Log(s, count)
+}
+
+// TestNagell checks the numbers in the proof on x^2 + 7 = 2^n.
+func TestNagell(t *testing.T) {
+	want := []int64{0, 1, 1, -1, -3, -1, 5, 7, -3, -17, -11, 23, 45, -1, -91}
+	u, v := big.NewInt(0), big.NewInt(1)
+	for m := 0; m < 400; m++ {
+		if m < len(want) && u.Int64() != want[m] {
+			t.Error("u", m, u)
+		}
+		if one := u.CmpAbs(big.NewInt(1)) == 0; one != slices.Contains([]int{1, 2, 3, 5, 13}, m) {
+			t.Error("unit at", m)
+		}
+		w := new(big.Int).Lsh(u, 1)
+		u, v = v, w.Sub(v, w)
+	}
+	for n := uint(3); n < 200; n++ {
+		x := new(big.Int).Lsh(big.NewInt(1), n)
+		x.Sub(x, big.NewInt(7))
+		r := new(big.Int).Sqrt(x)
+		square := new(big.Int).Mul(r, r).Cmp(x) == 0
+		if i := slices.Index([]uint{3, 4, 5, 7, 15}, n); square != (i >= 0) {
+			t.Error("exponent", n)
+		} else if square && r.Int64() != []int64{1, 3, 5, 11, 181}[i] {
+			t.Error("root", r)
+		}
+	}
+	f := []int64{2, -1, 1}
+	al, be := root(t, f, 7, 11, 2).Int64(), root(t, f, 5, 11, 2).Int64()
+	power := func(x int64, n int) int64 {
+		y := int64(1)
+		for range n {
+			y = y * x % 121
+		}
+		return y
+	}
+	a, b := power(al, 10), power(be, 10)
+	if al != 106 || be != 16 || a != 78 || b != 100 {
+		t.Fatal(al, be, a, b)
+	}
+	a, b = (a-1)/11, (b-1)/11
+	for r, c := range map[int]int64{1: 4, 2: 8, 3: 0, 5: 6} {
+		if d := (power(al, r)*a - power(be, r)*b) % 11; (d+11)%11 != c {
+			t.Error(r, d)
+		}
+	}
+	if d := (power(al, 3)*a*a - power(be, 3)*b*b) % 11; (d+11)%11 != 5 {
+		t.Error(d)
+	}
 }
 
 // exists searches for a nonzero solution with |x|, |y|, |z| <= n.
@@ -182,10 +230,13 @@ func TestConics(t *testing.T) {
 		}
 	}
 	t.Log(solvable, "of", total)
+	if a, b, c := Normalize(6, 10, -15); a != 5 || b != 3 || c != -2 {
+		t.Error(a, b, c)
+	}
 	for _, c := range []struct {
 		a, b, c int64
 		want    []int64
-	}{{1, 1, -3, []int64{3}}, {5, 7, -3, nil}, {1, 1, 1, []int64{0}}, {3, 5, -7, []int64{3, 7}}, {2, 3, -5, nil}, {1, -2, -5, []int64{5}}} {
+	}{{1, 1, -3, []int64{3}}, {5, 7, -3, nil}, {1, 1, 1, []int64{0}}, {3, 5, -7, []int64{3, 7}}, {2, 3, -5, nil}, {1, -2, -5, []int64{5}}, {5, 3, -2, nil}} {
 		if got := Fails(c.a, c.b, c.c); !slices.Equal(got, c.want) {
 			t.Errorf("%v: %v", c, got)
 		}

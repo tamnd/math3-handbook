@@ -8,7 +8,7 @@ Hensel introduced the new numbers in a note of 1897 [@hensel1897]. He started fr
 
 Hasse compared the solutions of a quadratic form in $\mathbb{Q}$ with those in all $\mathbb{Q}_p$ [@hasse1923]. For three variables the arithmetic was already in Legendre's theorem. Selmer studied the equations $ax^3 + by^3 + cz^3 = 0$ and found that the principle fails there [@selmer1951].
 
-The equation $x^2 + 7 = 2^n$ carries the name of Ramanujan, who asked for its solutions. Nagell published a proof in Norwegian in 1948 [@nagell1948] and an English version in 1961 [@nagell1961]. He worked in $\mathbb{Q}(\sqrt{-7})$ as we do, but with congruences modulo powers of $7$. Our second half with Strassmann's theorem is in the spirit of Skolem's method [@skolem1934a].
+The theorem on $x^2 + 7 = 2^n$ carries the names of Ramanujan and Nagell. Nagell published a proof in Norwegian in 1948 [@nagell1948] and gave it in English in 1961 [@nagell1961]. He works in $\mathbb{Q}(\sqrt{-7})$ as we do. Then a congruence modulo $7$ leaves three classes of exponents modulo $42$, and he treats each of them. Our second half uses Skolem's method [@skolem1934a] instead.
 
 ## Where it goes
 

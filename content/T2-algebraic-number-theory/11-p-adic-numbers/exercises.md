@@ -51,11 +51,11 @@ Prove that part 3 of @prop:padl-equivalent implies part 1.
 :::
 
 ::: exercise exr:padl-quadratic-extensions {level=3}
-How many quadratic extensions does $\mathbb{Q}_p$ have, up to isomorphism?
+How many quadratic extensions does $\mathbb{Q}_p$ have, up to isomorphism over $\mathbb{Q}_p$?
 :::
 
 ::: exercise exr:padl-density {level=3}
-Let $S$ be a finite set of primes. Show that $\mathbb{Z}$ is dense in $\prod_{p \in S}\mathbb{Z}_p$, and that $\mathbb{Q}$ is dense in $\mathbb{R} \times \prod_{p \in S}\mathbb{Q}_p$. Here $\mathbb{Q}$ stands for its image under $x \mapsto (x, x, \dots, x)$.
+Let $S$ be a finite set of primes. Show that $\mathbb{Z}$ is dense in $\prod_{p \in S}\mathbb{Z}_p$, and that $\mathbb{Q}$ is dense in $\mathbb{R} \times \prod_{p \in S}\mathbb{Q}_p$. Here $x$ stands for $(x, \dots, x)$.
 :::
 
 ::: exercise exr:padl-exponential {level=3}
@@ -63,7 +63,7 @@ Show that the series $\sum x^n/n!$ converges in $\mathbb{Q}_p$ exactly when $\lv
 :::
 
 ::: exercise exr:padl-skolem {level=4 source=skolem1934a}
-Let $u_0, u_1, \dots$ be integers with $u_{m + d} = c_1u_{m + d - 1} + \dots + c_du_m$ for all $m \geq 0$, where $c_1, \dots, c_d$ are integers and $c_d \neq 0$. Show that the set of all $m$ with $u_m = 0$ is the union of a finite set and finitely many sets $\{r, r + M, r + 2M, \dots\}$. Skolem found this for sequences of this kind [@skolem1934a]. Hint: write $u_m = wA^mz$ with a matrix $A$, and choose $M$ such that $A^M$ is the identity modulo $p$.
+Let $u_0, u_1, \dots$ be integers with $u_{m + d} = c_1u_{m + d - 1} + \dots + c_du_m$ for all $m \geq 0$, where $c_1, \dots, c_d$ are integers and $c_d \neq 0$. Show that the set of all $m$ with $u_m = 0$ is the union of a finite set and finitely many sets $\{r, r + M, r + 2M, \dots\}$. The method is due to Skolem [@skolem1934a]. Hint: write $u_m = wA^mz$ with a matrix $A$, and choose $M$ such that $A^M$ is the identity modulo $p$.
 :::
 
 ::: exercise exr:padl-compute {level=2 compute=true}

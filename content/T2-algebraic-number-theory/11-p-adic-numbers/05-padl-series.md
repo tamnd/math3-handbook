@@ -2,7 +2,7 @@
 title: Power series and an equation
 ---
 
-## Convergence is easy
+## Convergence of series
 
 ::: lemma lem:padl-terms (Terms that tend to 0)
 A series $a_0 + a_1 + a_2 + \cdots$ in $\mathbb{Q}_p$ converges exactly when $a_n \to 0$. Then $\bigl\lvert \sum a_n \bigr\rvert_p \leq \max_n \lvert a_n \rvert_p$. If the numbers $b_{kj}$ for $k, j \geq 0$ satisfy $\lvert b_{kj} \rvert_p \leq \varepsilon_{\max(k, j)}$ with $\varepsilon_n \to 0$, then $\sum_k\sum_j b_{kj} = \sum_j\sum_k b_{kj}$.
@@ -33,7 +33,7 @@ Thus $\lvert b_j \rvert \leq \max_{n > j}\lvert a_n \rvert$, and $b_j \to 0$. Fo
 So a power series with infinitely many zeros in $\mathbb{Z}_p$ is $0$.
 
 ::: pitfall pit:padl-last-index
-The word "last" is necessary. For $x - x^2$ the coefficients of $x$ and $x^2$ have the same absolute value $1$. The first of the two indices would allow one zero, but $0$ and $1$ are zeros. Here $N = 2$.
+The word "last" is necessary. For $x - x^2$ the coefficients of $x$ and $x^2$ have the same absolute value $1$. So $N = 2$, and the zeros are $0$ and $1$.
 :::
 
 ## The equation $x^2 + 7 = 2^n$
@@ -53,7 +53,7 @@ Let $z = (x + \sqrt{-7})/2$, with conjugate $z'$. These are integers of $\mathbb
 $$ u_m = \pm1 , \qquad \text{where } u_m = \frac{\alpha^m - \beta^m}{\alpha - \beta} . $$ {#eq:padl-um}
 The numbers $u_m$ satisfy $u_0 = 0$, $u_1 = 1$ and $u_{m + 2} = u_{m + 1} - 2u_m$, because $\alpha$ and $\beta$ are the roots of $x^2 - x + 2$. The sequence starts with
 $$ 0, 1, 1, -1, -3, -1, 5, 7, -3, -17, -11, 23, 45, -1, -91, \dots . $$ {#eq:padl-u-list}
-We see $\pm1$ for $m = 1, 2, 3, 5, 13$. These are the values $n = 3, 4, 5, 7, 15$. We show that there are no others.
+We see $\pm1$ for $m = 1, 2, 3, 5, 13$, that is, $n = 3, 4, 5, 7, 15$. We show that there are no others.
 
 *Part 2: residues modulo $11$.* The polynomial $x^2 - x + 2$ has the roots $7$ and $5$ modulo $11$, and they are different. By @thm:padl-hensel it has two roots in $\mathbb{Z}_{11}$. We call them $\alpha$ and $\beta$ again, with $\alpha \equiv 7$ and $\beta \equiv 5 \pmod{11}$. The formula for $u_m$ holds for them too. By Fermat's little theorem $\alpha^{10} = 1 + A$ and $\beta^{10} = 1 + B$ with $A$ and $B$ divisible by $11$. So $u_m$ modulo $11$ depends only on $m$ modulo $10$. For $m = 0, \dots, 9$ it is $0, 1, 1, -1, -3, -1, 5, 7, -3, 5$. Hence $u_m = 1$ needs $m \equiv 1, 2 \pmod{10}$, and $u_m = -1$ needs $m \equiv 3, 5 \pmod{10}$.
 

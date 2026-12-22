@@ -21,7 +21,7 @@ So $\mathbb{Q}_p$ is a field that contains $\mathbb{Q}$ as a dense subfield, and
 By rule 2 and the strong triangle inequality the closed unit ball is closed under sums and products.
 
 ::: definition def:padl-integers (The p-adic integers as a ring)
-The **ring of $p$-adic integers** is $\mathbb{Z}_p = \{x \in \mathbb{Q}_p : \lvert x \rvert_p \leq 1\}$.
+The **ring of p-adic integers** is $\mathbb{Z}_p = \{x \in \mathbb{Q}_p : \lvert x \rvert_p \leq 1\}$.
 :::
 
 ::: proposition prop:padl-ring (The ring $\mathbb{Z}_p$)
@@ -62,7 +62,7 @@ Let $s_k = a_0 + a_1p + \dots + a_{k - 1}p^{k - 1}$. Then $s_{k + 1} \equiv s_k 
 The integers $s_k$ run through $0, 1, \dots, p^k - 1$ once when the digits vary, since this is the notation in base $p$. By @prop:padl-ring, part 2, every $x \in \mathbb{Z}_p$ is congruent modulo $p^k$ to exactly one of them. For different $k$ these integers fit together, because $s_{k + 1}$ determines $s_k$ by its first $k$ digits. So $x$ has one expansion and not more. Finally $x \equiv y \pmod{p^k}$ holds exactly when the two integers $s_k$ agree.
 :::
 
-The series @eq:padl-expansion is the **$p$-adic expansion** of $x$. A nonzero $x \in \mathbb{Q}_p$ is $p^{v}u$ with $v = v_p(x)$ and a unit $u$. So it has an expansion that starts with the term $a_vp^v$, $a_v \neq 0$, and $v$ can be negative.
+The series @eq:padl-expansion is the **p-adic expansion** of $x$. A nonzero $x \in \mathbb{Q}_p$ is $p^{v}u$ with $v = v_p(x)$ and a unit $u$. So it has an expansion that starts with the term $a_vp^v$, $a_v \neq 0$, and $v$ can be negative.
 
 To find the digits of $x \in \mathbb{Z}_p$, take $a_0 \equiv x \pmod p$, replace $x$ by $(x - a_0)/p$, and repeat.
 
@@ -76,7 +76,7 @@ To find the digits of $x \in \mathbb{Z}_p$, take $a_0 \equiv x \pmod p$, replace
 An element of $\mathbb{Z}_p$ is a rational number exactly when its sequence of digits is periodic from some place on.
 :::
 
-The proof is @exr:padl-periodic. It is the same as for decimals, with one difference. The negative numbers need no sign, as the digits of $-1$ show.
+The proof is @exr:padl-periodic. It is the same as for decimals, with one difference. The negative numbers need no sign.
 
 Sums and products are computed as in school, from the lowest place on, with carries. @fig:padl-digits shows one example of each. No carry ever comes from the right end, so the first $k$ digits of the result need only the first $k$ digits of the numbers.
 

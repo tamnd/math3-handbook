@@ -2,7 +2,7 @@
 title: "Link: a Cantor set"
 ---
 
-This section is for the readers of G1 Topology. The later chapters do not depend on it.
+This section looks ahead to G1 Topology. The later chapters do not depend on it.
 
 ## The dyadic integers as a Cantor set {#sec:padl-link-cantor link=G1}
 

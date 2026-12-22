@@ -29,7 +29,7 @@ After finitely many steps $a$, $b$, $c$ are squarefree and pairwise coprime inte
 Suppose that $p$ divides $z$. Then it divides $y$, so $p^2$ divides $ax^2 = -by^2 - cz^2$. Since $a$ is squarefree, $p$ divides $x$, and the maximum is not $1$. So $z$ is a unit, and $-bc \equiv (by/z)^2 \pmod p$. Thus $-bc$ is a square modulo every prime factor of $\lvert a \rvert$. Because $a$ is squarefree, the Chinese remainder theorem shows that $-bc$ is a square modulo $\lvert a \rvert$. In the same way $-ca$ is a square modulo $\lvert b \rvert$, and $-ab$ is a square modulo $\lvert c \rvert$. By @thm:qfld-legendre there is a nonzero solution in integers.
 :::
 
-The proof uses the solutions in $\mathbb{R}$ and in $\mathbb{Q}_p$ for the primes $p$ that divide the reduced product $abc$. For $p = 2$ the condition is empty, because every integer is a square modulo $2$. So the test needs only $\mathbb{R}$ and the odd primes that divide $abc$. If these places have solutions, then $\mathbb{Q}$ has one, and so every $\mathbb{Q}_p$ has one.
+The proof uses the solutions in $\mathbb{R}$ and in $\mathbb{Q}_p$ for the primes $p$ that divide the reduced product $abc$. For $p = 2$ the condition is empty, because every integer is a square modulo $2$. So the test needs only $\mathbb{R}$ and the odd primes that divide $abc$.
 
 ::: algorithm alg:padl-legendre (The places where a conic has no point)
 Input: nonzero integers $a$, $b$, $c$, squarefree and pairwise coprime. Output: the odd primes $p$ for which @eq:padl-conic has only the zero solution in $\mathbb{Q}_p$, and $0$ if this holds in $\mathbb{R}$. The equation has a nonzero rational solution exactly when the list is empty.
