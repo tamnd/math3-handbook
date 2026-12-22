@@ -89,6 +89,6 @@ For a large field there is a second method. By @prop:ffld-roots-xq, $x^q - x$ is
 Term by term, the product of two polynomials of degree less than $n$ takes up to $n^2$ products in the field. D12 treats the fast Fourier transform, which needs far fewer.
 
 ::: check chk:ffc-polynomials
-1. Euclid's algorithm runs on $a$ of degree 10, and $r_3$ has degree 4. What is the degree of $t_4$?
+1. Euclid's algorithm runs on $a$ of degree 10 and $b$ of degree 8, and $r_3$ has degree 4. What is the degree of $t_4$?
 2. For $f \ne 0$, when is $\gcd(f, x^q - x) = 1$?
 :::

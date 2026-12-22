@@ -121,6 +121,46 @@ func TestZech(t *testing.T) {
 	}
 }
 
+// TestZechClasses checks the three rules of exr:ffc-zech-large and counts the classes that they make of the residues
+// i != 0 modulo q-1.
+func TestZechClasses(t *testing.T) {
+	for q, want := range map[int]int{8: 1, 32: 1, 64: 6, 256: 8, 2048: 31} {
+		f, n := Of(q), q-1
+		z := func(i int) int {
+			v, ok := f.Zech(i % n)
+			if !ok {
+				t.Fatalf("q = %d: Z(%d) is undefined", q, i)
+			}
+			return v
+		}
+		seen := make([]bool, n)
+		classes := 0
+		for s := 1; s < n; s++ {
+			if z(z(s)) != s || z(2*s) != 2*z(s)%n || z(n-s) != (z(s)+n-s)%n {
+				t.Fatalf("q = %d: a rule fails at %d", q, s)
+			}
+			if seen[s] {
+				continue
+			}
+			classes++
+			seen[s] = true
+			for todo := []int{s}; len(todo) > 0; {
+				i := todo[0]
+				todo = todo[1:]
+				for _, j := range []int{z(i), 2 * i % n, n - i} {
+					if !seen[j] {
+						seen[j] = true
+						todo = append(todo, j)
+					}
+				}
+			}
+		}
+		if classes != want {
+			t.Errorf("q = %d: %d classes, want %d", q, classes, want)
+		}
+	}
+}
+
 // monic calls visit for each monic polynomial of degree m over the prime field with p elements.
 func monic(p, m int, visit func(Poly)) {
 	n := 1
