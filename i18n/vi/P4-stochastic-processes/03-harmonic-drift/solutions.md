@@ -54,8 +54,8 @@ reviewed_by: ""
 
 ::: solution exr:drift-two-servers
 1. Trạng thái kế tiếp có trung bình $\max(x - 2, 0) + 1.5$. Độ trôi là $1.5$ tại $0$, $0.5$ tại $1$ và $-0.5$ tại $x \ge 2$.
-2. Xích tối giản: khi không có ai đến, nó giảm $2$, hoặc về $0$ từ $1$ hay $2$, và từ $0$ nó đến được mọi trạng thái trong một bước. Hàm $V(x) = x$ có độ trôi $\rho - 2 < 0$ ngoài $F = \{0, 1\}$, và $PV$ hữu hạn trên $F$. Định lý @thm:drift-foster áp dụng được.
-3. Định lý @thm:drift-foster cho $\mathbb{E}_{10}[\tau_F] \le 10/0.5 = 20$. Trước $\tau_F$, hàng chờ có ít nhất $2$ khách hàng, nên $X_{\tau_F} = 10 + \sum_{i \le \tau_F} (A_i - 2)$. Đẳng thức Wald cho $\mathbb{E}_{10}[X_{\tau_F}] = 10 - \frac12 \mathbb{E}_{10}[\tau_F]$. Vậy $\mathbb{E}_{10}[\tau_F] = 2 (10 - \mathbb{E}_{10}[X_{\tau_F}])$. Vì $X_{\tau_F} \in \{0, 1\}$, giá trị này nằm giữa $18$ và $20$.
+2. Xích tối giản: khi không có ai đến, nó giảm $2$, hoặc về $0$ từ $1$ hay $2$, và từ $0$ nó đến được mọi trạng thái trong một bước. Hàm $V(x) = x$ có độ trôi $\rho - 2 < 0$ ngoài $F = \{0, 1\}$, và $PV$ hữu hạn trên $F$. Do đó @thm:drift-foster áp dụng được.
+3. Theo @thm:drift-foster, ta có $\mathbb{E}_{10}[\tau_F] \le 10/0.5 = 20$. Trước $\tau_F$, hàng chờ có ít nhất $2$ khách hàng, nên $X_{\tau_F} = 10 + \sum_{i \le \tau_F} (A_i - 2)$. Đẳng thức Wald cho $\mathbb{E}_{10}[X_{\tau_F}] = 10 - \frac12 \mathbb{E}_{10}[\tau_F]$. Vậy $\mathbb{E}_{10}[\tau_F] = 2 (10 - \mathbb{E}_{10}[X_{\tau_F}])$. Vì $X_{\tau_F} \in \{0, 1\}$, giá trị này nằm giữa $18$ và $20$.
 :::
 
 ::: solution exr:drift-walk-numbers
@@ -99,7 +99,7 @@ $$ 2 (1 - \rho) \sum_x x \pi(x) \le (1 - \rho)(\sigma^2 + \rho^2) + \rho \big( \
 :::
 
 ::: solution exr:drift-tail
-Với $x \ge 1$ ta có $PV(x) = \lambda V(x)$ với $\lambda = \rho \, e^{1 - \rho}$. Tại $0$, $PV(0) = \mathbb{E}[\rho^{-A_1}] = e^{1 - \rho}$. Vậy $PV = \lambda V + b \mathbf{1}_{\{0\}}$ với $b = (1 - \rho) e^{1 - \rho}$. Định lý @thm:drift-comparison với $g = (1 - \lambda) V$ cho $(1 - \lambda) \pi(V) \le b \, \pi(0) = b (1 - \rho)$, chính là điều cần chứng minh. Vì $V(x) \ge \rho^{-k}$ với $x \ge k$, ta có $\pi(\{k, k + 1, \ldots\}) \le \rho^k \pi(V)$. Với $\rho = 0.8$, cận cho $\pi(V)$ xấp xỉ $2.1355$, và $2.1355 \cdot 0.8^{20} \approx 0.0246$.
+Với $x \ge 1$ ta có $PV(x) = \lambda V(x)$ với $\lambda = \rho \, e^{1 - \rho}$. Tại $0$, $PV(0) = \mathbb{E}[\rho^{-A_1}] = e^{1 - \rho}$. Vậy $PV = \lambda V + b \mathbf{1}_{\{0\}}$ với $b = (1 - \rho) e^{1 - \rho}$. Áp dụng @thm:drift-comparison với $g = (1 - \lambda) V$, ta được $(1 - \lambda) \pi(V) \le b \, \pi(0) = b (1 - \rho)$, chính là điều cần chứng minh. Vì $V(x) \ge \rho^{-k}$ với $x \ge k$, ta có $\pi(\{k, k + 1, \ldots\}) \le \rho^k \pi(V)$. Với $\rho = 0.8$, cận cho $\pi(V)$ xấp xỉ $2.1355$, và $2.1355 \cdot 0.8^{20} \approx 0.0246$.
 :::
 
 ::: solution exr:drift-plane
