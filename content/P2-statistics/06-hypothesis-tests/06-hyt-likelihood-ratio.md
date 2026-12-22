@@ -10,6 +10,9 @@ $$ \Lambda_n = \frac{\sup_{\theta \in \Theta_0} L_n(\theta)}{\sup_{\theta \in \T
 The **likelihood ratio test** rejects $H_0$ when $\Lambda_n$ is small, that is, when $-2 \ln \Lambda_n$ is larger than a critical value.
 :::
 
+::: lean def:hyt-lrt
+:::
+
 Always $0 \le \Lambda_n \le 1$, because the supremum over the larger set is at least as large. If $\hat\theta_n$ maximizes $L_n$ over $\Theta$ and $\hat\theta_{0}$ maximizes it over $\Theta_0$, then
 $$ -2 \ln \Lambda_n = 2\bigl(\ell_n(\hat\theta_n) - \ell_n(\hat\theta_0)\bigr) , $$
 twice the drop in the [[log-likelihood]] that the null forces. For a simple null and a simple alternative, the test is the test of the Neyman-Pearson lemma. In general it is not always best, but it is defined in every model with a likelihood, and its level is known for large samples.

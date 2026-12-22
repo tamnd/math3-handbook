@@ -19,6 +19,9 @@ $$ P_\theta\bigl(\theta \in C(X)\bigr) = P_\theta\bigl(X \in A(\theta)\bigr) \ge
 since the test of $\theta$ rejects a true $\theta$ with probability at most $\alpha$. This is @def:cint-confidence-set. For part 2, the test rejects a true $\theta_0$ with the probability $P_{\theta_0}(\theta_0 \notin C(X)) \le \alpha$.
 :::
 
+::: lean thm:hyt-duality
+:::
+
 The proof is two lines, but the theorem links every test of this chapter to an interval and back. @fig:hyt-duality shows it for the variance of a normal sample. In the plane of $(\sigma^2, s^2)$, the test of $\sigma^2 = \sigma_0^2$ with 9 degrees of freedom accepts when
 $$ 0.300\, \sigma_0^2 \le s^2 \le 2.114\, \sigma_0^2 , $$
 since $\frac{9 s^2}{\sigma_0^2}$ has the law $\chi^2(9)$ under $H_0$, with $\chi^2_{9, 0.975} = 2.700$ and $\chi^2_{9, 0.025} = 19.023$. These regions form a belt. A vertical cut through the belt at $\sigma_0^2$ is the acceptance region of one test. A horizontal cut at the observed $s^2$ is the confidence set. For the sleep differences, $s^2 = 1.513$, and the cut is $[0.716, 5.042]$, the interval of @prop:cint-variance-interval.
@@ -35,6 +38,9 @@ A study that tests $m$ hypotheses, each at the level $\alpha$, has a larger chan
 
 ::: definition def:hyt-fwer (Family-wise error rate)
 For tests of $m$ null hypotheses $H_1, \ldots, H_m$, the **family-wise error rate** is the chance that at least one true null is rejected. A procedure controls it at the level $\alpha$ when this chance is at most $\alpha$, whatever the set of true nulls.
+:::
+
+::: lean def:hyt-fwer
 :::
 
 S22 met the Bonferroni correction: test each hypothesis at the level $\frac{\alpha}{m}$. By the union bound (@thm:union-bound), the family-wise error rate is at most $m_0 \cdot \frac\alpha m \le \alpha$, where $m_0$ is the number of true nulls. This is the test form of @prop:cint-bonferroni, and Carlo Emilio Bonferroni proved the inequalities behind it in 1936 [@bonferroni1936]. The correction makes each test much stricter. Sture Holm found in 1979 a procedure with the same guarantee that rejects more [@holm1979].

@@ -1,7 +1,7 @@
 ---
 title: Kiểm định hạng có dấu Wilcoxon
 source: content/P2-statistics/08-rank-permutation-tests/03-perm-signed-rank.md
-source_hash: "976d62d0"
+source_hash: "bbb3f721"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $X_1, \dots, X_n$ là một mẫu i.i.d. từ một phân phối liên tục
 Thống kê hạng có dấu là tổng các hạng của độ lớn của các giá trị dương,
 $$ W^+ = \sum_{i : X_i > 0} R_i^+ . $$
 **Kiểm định hạng có dấu Wilcoxon** của $H_0 : \theta = 0$ bác bỏ khi $W^+$ ở xa $\frac{n(n+1)}{4}$.
+:::
+
+::: lean def:perm-signed-rank
 :::
 
 ::: theorem thm:perm-signed-rank-null (Phân phối của thống kê hạng có dấu dưới giả thuyết không)
@@ -93,6 +96,9 @@ Vậy kiểm định của $H_0 : \theta = \theta_0$ dùng số trung bình Wals
 
 ::: definition def:perm-hodges-lehmann (Ước lượng Hodges-Lehmann)
 **Ước lượng Hodges-Lehmann** của tâm $\theta$ của một phân phối đối xứng là trung vị của các trung bình Walsh $\frac{X_i + X_j}{2}$, $1 \le i \le j \le n$.
+:::
+
+::: lean def:perm-hodges-lehmann
 :::
 
 Với dữ liệu của Darwin, 120 trung bình Walsh có trung vị 25 phần tám inch, tức là 3.1 inch (@fig:perm-walsh). Trung bình là 20.9 và trung vị là 24. Ước lượng nằm giữa hai giá trị này: giống trung vị, nó chống chịu được một vài giá trị bất thường, và giống trung bình, nó dùng toàn bộ dữ liệu. Hodges và Lehmann đề xuất nó năm 1963 [@hodges1963].

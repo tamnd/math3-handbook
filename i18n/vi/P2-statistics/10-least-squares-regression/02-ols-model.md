@@ -1,7 +1,7 @@
 ---
 title: Mô hình tuyến tính
 source: content/P2-statistics/10-least-squares-regression/02-ols-model.md
-source_hash: "ccb807c3"
+source_hash: "2d0fe0d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ \mathbf{Y} = X\boldsymbol{\beta} + \boldsymbol{\varepsilon} , \qquad E\boldsy
 trong đó $\boldsymbol{\beta} \in \mathbb{R}^p$ và $\sigma^2 > 0$ là các tham số chưa biết. Mô hình có sai số phân phối chuẩn khi thêm vào đó $\boldsymbol{\varepsilon} \sim \mathcal{N}_n(\mathbf{0}, \sigma^2 I_n)$.
 :::
 
+::: lean def:ols-linear-model
+:::
+
 Điều kiện $\operatorname{Cov}\boldsymbol{\varepsilon} = \sigma^2 I_n$ là dạng ma trận của “phương sai bằng nhau và không tương quan” (xem [[covariance-matrix|ma trận hiệp phương sai]]). Hàng $i$ của mô hình là $Y_i = \mathbf{x}_i^{\mathsf T}\boldsymbol{\beta} + \varepsilon_i$, trong đó $\mathbf{x}_i^{\mathsf T}$ là hàng $i$ của $X$. Vậy kỳ vọng của $Y_i$ là một tổ hợp tuyến tính của các số trong hàng $i$, với cùng các trọng số $\beta_1, \dots, \beta_p$ cho mọi hàng.
 
 ::: definition def:ols-design-matrix (Ma trận thiết kế)
 Ma trận $X$ của @def:ols-linear-model là **ma trận thiết kế**. Các cột của nó là các biến hồi quy, và các hàng $\mathbf{x}_1^{\mathsf T}, \dots, \mathbf{x}_n^{\mathsf T}$ của nó mô tả $n$ quan sát. Một cột toàn số 1 là cột hệ số chặn, và hệ số của nó là hệ số chặn.
+:::
+
+::: lean def:ols-design-matrix
 :::
 
 Với mô hình đơn của @sec:ols-line, $p = 2$, và ma trận thiết kế có các hàng $(1, x_i)$. Khi đó điều kiện $\operatorname{rank} X = p$ nói rằng các $x_i$ không bằng nhau hết. Trong trường hợp tổng quát, nó nói rằng không có cột nào là tổ hợp của các cột khác. Không có điều kiện này, hai vectơ $\boldsymbol{\beta}$ khác nhau cho cùng một kỳ vọng $X\boldsymbol{\beta}$, và dữ liệu không thể phân biệt chúng.

@@ -14,6 +14,9 @@ $$ p(z) = \frac{1}{N!} \, \#\{\pi : T(z \circ \pi) \ge T(z)\} . $$
 The **permutation test** at the level $\alpha$ rejects $H_0$ when $p(z) \le \alpha$.
 :::
 
+::: lean def:perm-permutation-test
+:::
+
 When $T$ depends only on which values fall in each group, each of the $\binom{N}{m}$ splits arises from $m! \, n!$ permutations, and $p(z)$ is a share of the splits. The p-value is the upper tail of the permutation distribution of $T$ (@def:perm-permutation-distribution) at its observed value. The level rests on a counting fact.
 
 ::: lemma lem:perm-count (Few values sit in a thin upper tail)
@@ -22,6 +25,9 @@ Let $t_1, \dots, t_M$ be real numbers, $q_k = \frac1M \#\{j : t_j \ge t_k\}$, an
 
 ::: proof
 If no $q_k$ is at most $\alpha$, there is nothing to prove. Otherwise, among the $k$ with $q_k \le \alpha$, pick $k^*$ with the smallest $t_k$. Every such $k$ has $t_k \ge t_{k^*}$, so it lies in the set $\{j : t_j \ge t_{k^*}\}$, which has $M q_{k^*} \le \alpha M$ elements.
+:::
+
+::: lean lem:perm-count
 :::
 
 ::: theorem thm:perm-exact-level (Permutation tests have their level)

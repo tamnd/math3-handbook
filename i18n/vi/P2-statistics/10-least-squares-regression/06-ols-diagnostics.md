@@ -1,7 +1,7 @@
 ---
 title: Chẩn đoán
 source: content/P2-statistics/10-least-squares-regression/06-ols-diagnostics.md
-source_hash: "b4926667"
+source_hash: "4bf55389"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Giá trị khớp $\hat Y_i = \sum_j h_{ij}Y_j$ là một tổng có trọng s�
 **Giá trị mũ** của quan sát $i$ là phần tử đường chéo $h_{ii}$ của ma trận mũ $H$.
 :::
 
+::: lean def:ols-hat-value
+:::
+
 Nhiều sách và chương trình gọi $h_{ii}$ là đòn bẩy của điểm. Vì $h_{ii} = \frac{\partial \hat Y_i}{\partial Y_i}$, một thay đổi bằng 1 của $Y_i$ làm giá trị khớp dịch đi $h_{ii}$. Giá trị mũ chỉ phụ thuộc vào $X$, không phụ thuộc vào các đáp ứng.
 
 ::: proposition prop:ols-hat-value-bounds (Các cận của giá trị mũ)
@@ -35,6 +38,9 @@ $$ \frac1n \le h_{ii} \le 1 \quad \text{với mỗi } i , \qquad \sum_{i=1}^n h_
 
 ::: proof
 Tổng là $\operatorname{tr} H = p$, theo @prop:ols-hat-properties. Vì $H$ đối xứng và lũy đẳng, $h_{ii} = (H^2)_{ii} = \sum_j h_{ij}^2 \ge h_{ii}^2$, nên $0 \le h_{ii} \le 1$. Cùng lập luận áp dụng cho ma trận đối xứng lũy đẳng $H - \frac1n\mathbf{1}\mathbf{1}^{\mathsf T}$ cho $h_{ii} \ge \frac1n$ (@exr:ols-line-hat-values).
+:::
+
+::: lean prop:ols-hat-value-bounds
 :::
 
 Trung bình của các giá trị mũ là $\frac pn$. Một quy tắc kinh nghiệm phổ biến đánh dấu một điểm có $h_{ii} > \frac{2p}{n}$. Với một đường thẳng, $h_{ii} = \frac1n + \frac{(x_i - \bar x)^2}{S_{xx}}$ theo @prop:ols-simple-formulas, nên một giá trị mũ lớn có nghĩa là một $x_i$ nằm xa các giá trị khác. Trong tập 4 của Anscombe, mười giá trị mũ bằng $0.1$ và điểm tại $x = 19$ có $h_{ii} = 1$: đường thẳng đi qua điểm đó, bất kể giá trị $y$ của nó.
@@ -58,6 +64,9 @@ Một điểm là quan trọng khi phép khớp thay đổi nhiều nếu bỏ n
 ::: definition def:ols-cooks-distance (Khoảng cách Cook)
 **Khoảng cách Cook** của quan sát $i$ là
 $$ D_i = \frac{\lVert X\hat{\boldsymbol{\beta}} - X\hat{\boldsymbol{\beta}}_{(i)} \rVert^2}{p s^2} . $$
+:::
+
+::: lean def:ols-cooks-distance
 :::
 
 Nó đo xem toàn bộ các giá trị khớp dịch đi bao xa khi xóa điểm đó, theo đơn vị $s^2$. R. Dennis Cook đề xuất nó năm 1977 như một thước đo phần đóng góp của mỗi điểm vào ước lượng [@cook1977]. Định nghĩa cần $n$ lần khớp. Bổ đề sau quy chúng về một lần.
@@ -99,6 +108,9 @@ nằm trong $[0, 1]$. Với một đường thẳng, $R^2 = r^2$, bình phương
 
 ::: proof
 Viết $\mathbf{Y} - \bar Y\mathbf{1} = (\hat{\mathbf{Y}} - \bar Y\mathbf{1}) + \mathbf{e}$. Vectơ thứ nhất nằm trong $C(X)$, vì $\mathbf{1}$ nằm trong đó, và $\mathbf{e}$ trực giao với $C(X)$ theo @prop:ols-hat-properties. Định lý Pythagore cho đẳng thức. Với một đường thẳng, $\hat Y_i - \bar Y = \hat\beta_1(x_i - \bar x)$, nên $\operatorname{ESS} = \hat\beta_1^2 S_{xx} = \frac{S_{xy}^2}{S_{xx}}$, và $\frac{\operatorname{ESS}}{\operatorname{TSS}} = \frac{S_{xy}^2}{S_{xx}S_{yy}} = r^2$.
+:::
+
+::: lean prop:ols-r2-decomposition
 :::
 
 Với lò xo, $\operatorname{TSS} = 10$ và $\operatorname{RSS} = 1.9$, nên $R^2 = 0.81 = 0.9^2$: phép khớp giải thích 81% sự biến thiên của các độ giãn.

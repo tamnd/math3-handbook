@@ -1,7 +1,7 @@
 ---
 title: "Đầy đủ hóa"
 source: content/A7-commutative-algebra/08-completion-artin-rees/03-acmp-completion.md
-source_hash: "048fbacc"
+source_hash: "71e71ce7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Thương $M/I^nM$ ghi lại một phần tử của $M$ sai khác một phần t
 **Đầy đủ hóa $I$-adic** của một $A$-môđun $M$ là giới hạn ngược
 $$ \hat{M} = \varprojlim M/I^nM = \Big\{ (x_n)_{n \ge 1} : x_n \in M/I^nM , \; x_{n+1} \mapsto x_n \text{ với mọi } n \Big\} . $$
 Với $M = A$, đây là một vành $\hat{A}$, với các phép toán trên từng thành phần, và $\hat{M}$ là một $\hat{A}$-môđun qua $(a_n)(x_n) = (a_nx_n)$.
+:::
+
+::: lean def:acmp-completion
 :::
 
 ::: figure fig:acmp-inverse-limit {fig=a7-acmp-inverse-limit width=0.7}
@@ -32,6 +35,9 @@ Cho $(M_n)$ là một bộ lọc của $M$ sao cho có một $c \ge 0$ với $I^
 Các bao hàm thức $I^nM \subseteq M_n$ cho ánh xạ $(x_n) \mapsto (x_n \bmod M_n)$. Theo chiều ngược lại, $M_{n+c} \subseteq I^nM$ cho các ánh xạ $M/M_{n+c} \to M/I^nM$. Chúng gửi $(y_n)$ tới dãy có thành phần $y_{n+c} \bmod I^nM$. Cả hai ánh xạ hợp đều gửi một dãy về chính nó, vì các thành phần của dãy tương thích với nhau.
 :::
 
+::: lean lem:acmp-compare
+:::
+
 Theo chứng minh của @prop:acmp-same-topology, mọi bộ lọc $I$-ổn định đều thỏa mãn điều kiện này.
 
 ## Chuỗi lũy thừa và số nguyên $p$-adic
@@ -42,6 +48,9 @@ Với mọi vành $A$, đầy đủ hóa của $A[x_1, \dots, x_n]$ theo $(x_1, 
 
 ::: proof
 Đặt $\mathfrak{a} = (x_1, \dots, x_n)$. Iđêan $\mathfrak{a}^m$ gồm các đa thức mà mọi hạng tử đều có bậc ít nhất $m$. Vậy mỗi lớp modulo $\mathfrak{a}^m$ có đúng một đại diện có bậc nhỏ hơn $m$. Một dãy tương thích là một dãy các đa thức $s_m$ có bậc nhỏ hơn $m$, trong đó $s_m$ là $s_{m+1}$ bỏ đi các hạng tử bậc $m$. Điều này cũng như một tổng hình thức các hạng tử, tức một chuỗi lũy thừa $f$ với các phần cắt cụt $s_m$ (@fig:acmp-power-series). Các hạng tử bậc nhỏ hơn $m$ của một tổng hay một tích chỉ phụ thuộc vào các hạng tử như vậy của các nhân tử, nên các phép toán khớp nhau.
+:::
+
+::: lean prop:acmp-power-series
 :::
 
 ::: figure fig:acmp-power-series {fig=a7-acmp-power-series width=0.75}
@@ -85,6 +94,9 @@ Bước này đúng, vì $a/b = c + p\,a'/b$ với $a' = (a - bc)/p$. Với $1/3
 Một $A$-môđun $M$ là đầy đủ $I$-adic khi $M \to \hat{M}$ là một đẳng cấu. Một **vành địa phương đầy đủ** là một vành địa phương $A$ với iđêan tối đại $\mathfrak{m}$ và đầy đủ $\mathfrak{m}$-adic.
 :::
 
+::: lean def:acmp-complete-local
+:::
+
 Vậy một môđun đầy đủ là Hausdorff, và mọi tổng $\sum y_n$ với $y_n \in I^nM$ có đúng một giá trị trong $M$. Bản thân $\hat{M}$ có đầy đủ không? Tôpô của nó cho bởi các môđun con $I^n\hat{M}$. Ta phải so sánh chúng với hạt nhân của các ánh xạ $\hat{M} \to M/I^nM$, và ở đây iđêan phải hữu hạn sinh.
 
 ::: proposition prop:acmp-complete (Đầy đủ hóa là đầy đủ)
@@ -101,6 +113,9 @@ Tổng $\eta_i = \sum_{j \ge n} y_{ij}$ xác định một phần tử của $\h
 Theo @eq:acmp-same-quotients, các tháp của $M$ và của $\hat{M}$ là một, và $\hat{M}$ ánh xạ đẳng cấu lên giới hạn của chính tháp của nó. Với $\hat{A}$, lưu ý rằng $I^n\hat{A} = (I\hat{A})^n$.
 :::
 
+::: lean prop:acmp-complete
+:::
+
 Trong một vành Noether, mọi iđêan đều hữu hạn sinh, nên ở đó mệnh đề luôn áp dụng được. Với một iđêan không hữu hạn sinh, $\hat{M}$ có thể không đầy đủ. Ta không chứng minh điều này ở đây.
 
 ::: proposition prop:acmp-local (Đầy đủ hóa theo một iđêan tối đại)
@@ -112,6 +127,9 @@ Cho $\mathfrak{m}$ là một iđêan tối đại của một vành $A$, và $\h
 
 ::: proof
 Cho $\mathfrak{n}$ là hạt nhân của toàn cấu $\hat{A} \to A/\mathfrak{m}$. Đó là một iđêan thực sự, và $\hat{A}/\mathfrak{n} \cong A/\mathfrak{m}$. Cho $a = (a_n)$ là một phần tử nằm ngoài $\mathfrak{n}$. Iđêan nguyên tố duy nhất của $A/\mathfrak{m}^n$ là $\mathfrak{m}/\mathfrak{m}^n$, và $a_n$ không nằm trong nó. Vậy $a_n$ khả nghịch, với nghịch đảo $b_n$. Nghịch đảo là duy nhất, nên các $b_n$ tương thích, và $(b_n)$ là nghịch đảo của $a$. Như vậy mọi phần tử nằm ngoài $\mathfrak{n}$ đều khả nghịch, và $\hat{A}$ là vành địa phương với iđêan tối đại $\mathfrak{n}$ (A6, @prop:flen-local-ideal). Phần 2 là @prop:acmp-complete, với $n = 1$, cho iđêan $\mathfrak{n} = \mathfrak{m}\hat{A}$.
+:::
+
+::: lean prop:acmp-local
 :::
 
 Vậy $\mathbb{Z}_p$ là một vành địa phương đầy đủ với iđêan tối đại $(p)$ và trường thặng dư $\mathbb{F}_p$, và $k[[x_1, \dots, x_n]]$ là một vành như vậy với trường thặng dư $k$. Với mọi iđêan tối đại $\mathfrak{m}$, phép địa phương hóa $A \to A_{\mathfrak{m}}$ cho các đẳng cấu $A/\mathfrak{m}^n \cong A_{\mathfrak{m}}/\mathfrak{m}^nA_{\mathfrak{m}}$, vì $A/\mathfrak{m}^n$ vốn đã là vành địa phương. Vậy $A$ và $A_{\mathfrak{m}}$ có cùng một đầy đủ hóa.

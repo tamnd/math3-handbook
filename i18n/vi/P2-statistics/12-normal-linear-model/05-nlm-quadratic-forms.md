@@ -1,7 +1,7 @@
 ---
 title: "Dạng toàn phương của các vectơ chuẩn"
 source: content/P2-statistics/12-normal-linear-model/05-nlm-quadratic-forms.md
-source_hash: "3edbb7f4"
+source_hash: "fd5b9748"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Dưới một giả thuyết đối, các vectơ tham gia vào một thống kê
 
 ::: definition def:nlm-noncentral-chi-squared (Phân phối khi bình phương và phân phối F không trung tâm)
 Gọi $\mathbf{Y} \sim \mathcal{N}_r(\boldsymbol{\mu}, I_r)$ và $\lambda = \lVert\boldsymbol{\mu}\rVert^2$. Phân phối của $\lVert\mathbf{Y}\rVert^2$ là **phân phối khi bình phương không trung tâm** với $r$ bậc tự do và tham số không trung tâm $\lambda$, ký hiệu $\chi^2(r, \lambda)$. Nếu $U \sim \chi^2(q, \lambda)$ và $W \sim \chi^2(m)$ độc lập, phân phối của $\frac{U/q}{W/m}$ là **phân phối F không trung tâm** $F(q, m, \lambda)$.
+:::
+
+::: lean def:nlm-noncentral-chi-squared
 :::
 
 Với $\lambda = 0$ đây là các phân phối $\chi^2(r)$ và $F(q, m)$ của Chương 2.

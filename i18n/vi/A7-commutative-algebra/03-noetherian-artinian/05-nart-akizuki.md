@@ -1,7 +1,7 @@
 ---
 title: "Artin nghĩa là Noether có số chiều 0"
 source: content/A7-commutative-algebra/03-noetherian-artinian/05-nart-akizuki.md
-source_hash: "27fbeb39"
+source_hash: "c128ce37"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ A = I_0 \supseteq I_1 \supseteq \dots \supseteq I_n = 0 . $$ {#eq:nart-chain}
 Thương $V_j = I_{j - 1}/I_j$ là một $A$-môđun bị $\mathfrak{m}_j$ linh hóa, nên nó là một không gian vectơ trên trường $A/\mathfrak{m}_j$. Các $A$-môđun con của nó chính là các không gian con của nó, nên $V_j$ là một $A$-môđun Noether đúng khi nó là một môđun Artin, và đúng khi số chiều của nó hữu hạn. Áp dụng A6, @prop:flen-extension, cho $I_j \subseteq I_{j - 1}$ với $j = n, n - 1, \dots, 1$, ta được: vành $A$ là Noether đúng khi mọi $V_j$ đều Noether. Tương tự, $A$ là Artin đúng khi mọi $V_j$ đều Artin. Vậy hai điều kiện trùng nhau. Một môđun vừa Noether vừa Artin thì có độ dài hữu hạn (A6, @thm:flen-finite-length).
 :::
 
+::: lean lem:nart-chain-length
+:::
+
 Với $\mathbb{Z}/12$, xích @eq:nart-chain với $\mathfrak{m}_1 = \mathfrak{m}_2 = (2)$ và $\mathfrak{m}_3 = (3)$ chính là @eq:nart-chain-z12 đọc từ trên xuống. Các thương của nó là $\mathbb{Z}/2$, $\mathbb{Z}/2$, $\mathbb{Z}/3$, mỗi thương có số chiều $1$ trên trường của nó. Với $k[x]/(x^3)$, xích là $A \supseteq (x) \supseteq (x^2) \supseteq 0$, một dãy hợp thành có ba thương bằng $k$ (@fig:nart-length).
 
 ::: figure fig:nart-length {fig=a7-nart-length width=0.65}
@@ -32,6 +35,9 @@ Một vành $A$ là Artin đúng khi nó là Noether và mọi iđêan nguyên t
 Cho $A$ là Artin. Mọi iđêan nguyên tố đều tối đại theo @prop:nart-primes-maximal. Theo @cor:nart-artinian-radical, có hữu hạn iđêan tối đại với $(\mathfrak{m}_1 \cdots \mathfrak{m}_r)^N = 0$. Đây là một tích của $rN$ iđêan tối đại bằng $0$, nên $A$ là Noether theo @lem:nart-chain-length.
 
 Ngược lại, cho $A \neq 0$ là Noether và mọi iđêan nguyên tố đều tối đại. Theo @sec:prsp-noetherian, $A$ có hữu hạn iđêan nguyên tố tối tiểu $\mathfrak{m}_1, \dots, \mathfrak{m}_r$, và chúng đều tối đại. Theo @prop:prsp-minimal-exist, mọi iđêan tối đại đều chứa một iđêan nguyên tố tối tiểu, nên nó là một trong các $\mathfrak{m}_i$. Với $I = 0$, @eq:prsp-radical-minimal cho $\operatorname{nil}(A) = \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_r$. Iđêan này lũy linh theo @prop:nart-radical-power, chẳng hạn $\operatorname{nil}(A)^N = 0$. Khi đó $(\mathfrak{m}_1 \cdots \mathfrak{m}_r)^N = 0$, và @lem:nart-chain-length cho thấy $A$ là Artin.
+:::
+
+::: lean thm:nart-akizuki
 :::
 
 Điều này giữ đúng lời hứa của A4, @sec:noeth-artinian: một vành Artin là vành Noether. Với nửa đầu của chứng minh, ta cũng có thể dẫn định lý Hopkins-Levitzki của A6, định lý này đúng cả cho các vành không giao hoán (A6, @thm:jrad-hopkins-levitzki). Nó cho nhiều hơn: một vành Artin có độ dài hữu hạn như một môđun trên chính nó, và mọi môđun hữu hạn sinh trên nó cũng vậy.

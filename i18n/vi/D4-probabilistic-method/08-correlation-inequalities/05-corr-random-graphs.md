@@ -1,7 +1,7 @@
 ---
 title: Ứng dụng cho đồ thị ngẫu nhiên và họ tập hợp
 source: content/D4-probabilistic-method/08-correlation-inequalities/05-corr-random-graphs.md
-source_hash: "fa69cc22"
+source_hash: "eee3b53b"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Cho $\mathcal{M}$ là một họ giao nhau cực đại: không thể thêm tậ
 Mỗi $\mathcal{A}_i$ nằm trong một họ giao nhau cực đại $\mathcal{M}_i$, và việc mở rộng các họ chỉ có thể làm hợp lớn thêm. Các phần bù $\mathcal{M}_i^c = \mathcal{P}([n]) \setminus \mathcal{M}_i$ là các tập dưới, mỗi tập dưới gồm $2^{n-1}$ tập. Theo @cor:corr-harris-product cho độ đo đều,
 $$ \frac{1}{2^n} \Big| \bigcap_{i=1}^{k} \mathcal{M}_i^c \Big| \ge \Big( \frac{1}{2} \Big)^k . $$
 Hợp của các $\mathcal{M}_i$ là phần bù của giao này, nên nó có nhiều nhất $2^n - 2^{n-k}$ tập.
+:::
+
+::: lean prop:corr-kleitman-union
 :::
 
 Với $k \le n$, cận này là chặt: hợp của các họ $\{S : i \in S\}$ với $i = 1, \dots, k$ là họ các tập giao với $[k]$, gồm $2^n - 2^{n-k}$ tập. Với $k > n$, cận này không phải là số nguyên, và @exr:corr-kleitman-sharp tìm giá trị lớn nhất thực sự.

@@ -1,7 +1,7 @@
 ---
 title: "Không gian mẫu nhỏ"
 source: content/D4-probabilistic-method/11-derandomization/05-drnd-kwise.md
-source_hash: "d2b304da"
+source_hash: "0ab618e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cách thứ hai để loại bỏ tính ngẫu nhiên là duyệt mọi kết qu
 
 ::: definition def:drnd-k-wise (Tính độc lập k-bộ)
 Cho $k \ge 1$ là một số nguyên. Các biến ngẫu nhiên $X_1, \dots, X_n$ trên cùng một không gian xác suất là **độc lập k-bộ** nếu mỗi họ con gồm nhiều nhất $k$ biến trong số đó là một họ các biến ngẫu nhiên độc lập, như trong @def:independent-random-variables.
+:::
+
+::: lean def:drnd-k-wise
 :::
 
 Với $k = 2$, đây là tính độc lập từng đôi, và với $k \ge n$, đây là tính độc lập của cả họ. Tính độc lập từng đôi không kéo theo tính độc lập (@prop:pairwise-not-mutual).

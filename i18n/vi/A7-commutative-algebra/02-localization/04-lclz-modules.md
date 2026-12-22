@@ -1,7 +1,7 @@
 ---
 title: Địa phương hóa môđun
 source: content/A7-commutative-algebra/02-localization/04-lclz-modules.md
-source_hash: "b0c5e202"
+source_hash: "79a6f62f"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Cho $N$ và $P$ là các môđun con của $M$, và $I$ là một iđêan của 
 Do tính khớp, $S^{-1}N \to S^{-1}M$ là đơn ánh, nên $S^{-1}N$ là một môđun con của $S^{-1}M$. Phần 1 đúng vì $(n + p)/s = n/s + p/s$, và một tổng $n/s + p/t$ bằng $(tn + sp)/st$. Với phần 3, ta địa phương hóa dãy khớp $0 \to N \to M \to M/N \to 0$. Với phần 2, dãy $0 \to N \cap P \to M \to M/N \oplus M/P$ là khớp. Phép địa phương hóa giữ nó khớp và giao hoán với tổng trực tiếp hữu hạn, theo sự kiện 1. Cùng với phần 3, điều này nói rằng $S^{-1}(N \cap P)$ là hạt nhân của $S^{-1}M \to S^{-1}M/S^{-1}N \oplus S^{-1}M/S^{-1}P$, tức là $S^{-1}N \cap S^{-1}P$. Phần 4 là @exr:lclz-radical.
 :::
 
+::: lean prop:lclz-operations
+:::
+
 Chẳng hạn, $\operatorname{nil}(S^{-1}A) = S^{-1}\operatorname{nil}(A)$, theo phần 4 với $I = 0$. Phép địa phương hóa không giao hoán với giao vô hạn. Trong $\mathbb{Z}$ các iđêan $(p)$ với mọi số nguyên tố $p$ có giao bằng $0$, nhưng trong $\mathbb{Q} = S^{-1}\mathbb{Z}$, với $S = \mathbb{Z} \setminus \{0\}$, mỗi $S^{-1}(p)$ đều là $\mathbb{Q}$.
 
 ::: example ex:lclz-axes (Các vành địa phương của hai trục)
@@ -49,6 +52,9 @@ Nếu $A$ là vành Noether thì $S^{-1}A$ cũng vậy.
 
 ::: proof
 Cho $J$ là một iđêan của $S^{-1}A$. Iđêan $\iota^{-1}(J)$ của $A$ có các phần tử sinh $a_1, \dots, a_n$. Theo @lem:lclz-ideals, $J = S^{-1}(\iota^{-1}(J))$, nên $a_1/1, \dots, a_n/1$ sinh ra $J$.
+:::
+
+::: lean prop:lclz-noetherian
 :::
 
 Vậy $k[x, y]_{(x, y)}$, $\mathbb{Z}_{(p)}$ và mọi $A_f$ với $A$ Noether đều là vành Noether. Chiều ngược lại sai: @exr:lclz-product-fields cho một vành không Noether, dù mọi địa phương hóa của nó tại một iđêan nguyên tố đều là trường.

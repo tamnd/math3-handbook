@@ -1,7 +1,7 @@
 ---
 title: Tính chất địa phương
 source: content/A7-commutative-algebra/02-localization/05-lclz-local.md
-source_hash: "4c172430"
+source_hash: "e34b7a94"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Phép nhân với $6$ trên $\mathbb{Z}$, xét lần lượt từng số nguyên
 Một tính chất của vành là một **tính chất địa phương** khi một vành $A$ có nó đúng khi $A_{\mathfrak{p}}$ có nó với mọi iđêan nguyên tố $\mathfrak{p}$ của $A$. Cách nói này cũng áp dụng cho tính chất của môđun và của ánh xạ giữa các môđun, với $M_{\mathfrak{p}}$ và $f_{\mathfrak{p}}$.
 :::
 
+::: lean def:lclz-local-property
+:::
+
 ::: proposition prop:lclz-exact-local (Tính khớp là tính chất địa phương)
 Cho $M$ là một $A$-môđun, và $L \xrightarrow{f} M \xrightarrow{g} N$ là các ánh xạ giữa các $A$-môđun. Các tính chất sau là địa phương, và mỗi tính chất đúng ngay khi nó đúng tại mọi iđêan tối đại:
 
@@ -28,6 +31,9 @@ Cho $M$ là một $A$-môđun, và $L \xrightarrow{f} M \xrightarrow{g} N$ là c
 Nếu $M = 0$ thì mọi $M_{\mathfrak{p}} = 0$, và các iđêan tối đại nằm trong số các iđêan nguyên tố. Phần 1 của @thm:injf-local-global cho chiều ngược lại. Phần 2 suy ra theo cùng cách từ phần 2 của định lý đó. Với phần 3, đặt $H = \ker g / \operatorname{im} f$. Do phép địa phương hóa bảo toàn tính khớp, $H_{\mathfrak{p}} \cong \ker g_{\mathfrak{p}} / \operatorname{im} f_{\mathfrak{p}}$. Vậy dãy là khớp tại $M_{\mathfrak{p}}$ đúng khi $H_{\mathfrak{p}} = 0$, và phần 1 áp dụng cho $H$.
 :::
 
+::: lean prop:lclz-exact-local
+:::
+
 Vậy $A$ nhúng vào $\prod_{\mathfrak{m}} A_{\mathfrak{m}}$, tích lấy trên các iđêan tối đại, vì hạt nhân bằng $0$ tại mỗi $\mathfrak{m}$. Với $\mathbb{Z}/360$ đây là ánh xạ vào $\mathbb{Z}/8 \times \mathbb{Z}/9 \times \mathbb{Z}/5$, và định lý phần dư Trung Hoa làm cho nó là một đẳng cấu. Với $\mathbb{Z}$, ánh xạ $\mathbb{Z} \to \prod_p \mathbb{Z}_{(p)}$ là đơn ánh nhưng còn rất xa mới là toàn ánh. Chẳng hạn, phần tử $(1/3, 1, 1, \dots)$, với $1/3$ tại $p = 2$ và $1$ tại mọi số nguyên tố khác, không là ảnh của một số nguyên nào.
 
 ::: proposition prop:lclz-reduced-local (Tính rút gọn là tính chất địa phương)
@@ -36,6 +42,9 @@ Một vành $A$ là rút gọn đúng khi $A_{\mathfrak{p}}$ là rút gọn vớ
 
 ::: proof
 Theo @prop:lclz-operations, $\operatorname{nil}(A_{\mathfrak{p}}) = \operatorname{nil}(A)_{\mathfrak{p}}$, địa phương hóa của $A$-môđun $\operatorname{nil}(A)$. Bây giờ phần 1 của @prop:lclz-exact-local áp dụng cho môđun $\operatorname{nil}(A)$.
+:::
+
+::: lean prop:lclz-reduced-local
 :::
 
 Chứng minh này cho biết nhiều hơn. Vành $A_{\mathfrak{p}}$ không rút gọn đúng tại các iđêan nguyên tố mà ở đó $\operatorname{nil}(A)_{\mathfrak{p}} \neq 0$. Lấy $A = k[x, y]/(x^2, xy)$, đường thẳng có điểm nhúng của @ex:prsp-embedded. Ở đây $\operatorname{nil}(A) = (x)$, vì $x^2 = 0$ và $A/(x) \cong k[y]$ là rút gọn. Tại một iđêan nguyên tố $\mathfrak{p}$ với $y \notin \mathfrak{p}$, ta có $x = xy/y = 0$ trong $A_{\mathfrak{p}}$. Tại một iđêan nguyên tố chứa $x$ và $y$, không phần tử nào nằm ngoài $\mathfrak{p}$ triệt tiêu $x$, vì các phần tử triệt tiêu $x$ là các phần tử của $(x, y)$. Vậy vành là rút gọn tại mọi điểm trừ gốc tọa độ. @sec:lclz-support gọi một tập điểm như vậy là giá của môđun $\operatorname{nil}(A)$.

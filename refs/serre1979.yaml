@@ -1,0 +1,10 @@
+key: serre1979
+type: book
+authors: [Jean-Pierre Serre]
+title: Local Fields
+publisher: Springer
+series: Graduate Texts in Mathematics 67
+year: 1979
+doi: 10.1007/978-1-4757-5673-9
+open: false
+note: Translated from the French by Marvin Jay Greenberg. Its third part treats group cohomology and Galois cohomology, and the fourth part uses them for local class field theory.
