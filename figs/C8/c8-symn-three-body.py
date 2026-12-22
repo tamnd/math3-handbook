@@ -40,7 +40,6 @@ for k in range(0, N + 1, 50):
 XC = np.array(XC)
 lo = min(S[:, [0, 3, 6]].min(), XC[:, 0].min()), min(S[:, [1, 4, 7]].min(), XC[:, 1].min())
 hi = max(S[:, [0, 3, 6]].max(), XC[:, 0].max()), max(S[:, [1, 4, 7]].max(), XC[:, 1].max())
-print("symn-three-body box", lo, hi)
 
 ALT = ("Three curves in the plane that wind around each other and drift to the upper left. A dashed straight line "
        "runs through them, with short ticks at equal distances: the path of the center of mass. A dot marks the start "

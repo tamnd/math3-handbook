@@ -70,7 +70,7 @@ The effective potential of the spherical pendulum for $m = \ell = g = 1$ and $c 
 :::
 
 ::: figure fig:symn-spherical-pendulum {fig=c8-symn-spherical-pendulum width=0.6}
-The motion of @ex:symn-spherical from above, for five swings of $\theta$. The dot is the start. The path stays between the unit circle, which is the height of the center, and the inner circle of radius $\sin 38.67^\circ$.
+The motion of @ex:symn-spherical from above, for five swings of $\theta$. The dot is the start. The path stays between the unit circle, which it meets at the height of the center, and the inner circle of radius $\sin 38.67^\circ$.
 :::
 
 ::: check chk:symn-routh

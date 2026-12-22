@@ -30,3 +30,4 @@ def axis(c):
         c.path(points(P), color=f"series{i + 1}", width=style.CURVE)
     c.point((0, 0), color="ink", r=2.6)
     c.label((1.27, 1.27), "e = 0", pos="above right", color="series1", gap=4)
+    c.label((-2.6, 0.84), "e = 0.72", pos="above left", color="series4", gap=4)

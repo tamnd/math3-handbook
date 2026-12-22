@@ -47,5 +47,4 @@ def virial(c):
     c.curve(points(np.column_stack([x, MK])[:SHOW + 1:10]), color="series1")
     c.curve(points(np.column_stack([x, MP])[:SHOW + 1:10]), color="series2")
     c.label((0.03, 1.44), r"\langle 2T\rangle_\tau", pos="right", color="series1", gap=6)
-    j = int(0.13 * N)
-    c.label((float(x[j]), float(MP[j])), r"\langle -U\rangle_\tau", pos="above right", color="series2", gap=5)
+    c.label((0.22, 1.0), r"\langle -U\rangle_\tau", pos="right", color="series2", gap=6)

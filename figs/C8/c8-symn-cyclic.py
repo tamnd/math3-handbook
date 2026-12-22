@@ -30,7 +30,7 @@ ALT = ("Two panels. The first shows an ellipse around the origin with sixteen do
 @figure("c8-symn-cyclic", size=(5.2, 2.6), panels=2, share=False, ratios=(1.25, 1.0), aspect="auto", alt=ALT)
 def cyclic(a, b):
     a.axes(-1.8, 1.9, -1.35, 1.35, xlabel="x", ylabel="y", xticks=(), yticks=(), zero="")
-    a.curve(points(P), closed=True) if False else a.curve(points(P))
+    a.curve(points(P))
     for j in DOT:
         a.point(points(P)[j], color="ink", r=1.5)
     b.axes(0, 1.8, 0, 7.6, xlabel="r", ylabel=r"\theta", xticks=(0.7, 1.5), yticks=(math.pi, 2 * math.pi),

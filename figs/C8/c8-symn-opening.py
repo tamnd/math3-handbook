@@ -52,5 +52,3 @@ def opening(a, b):
     b.path(points(SB[:, :2]), color="accent", width=style.CURVE, arrow="->")
     b.point((0, 0), color="ink", r=1.4)
     b.point((1.2, 0), color="ink", r=2.0)
-    a.label((0, -0.2), r"\text{(a)}", pos="below", size="footnotesize")
-    b.label((0, -1.7), r"\text{(b)}", pos="below", size="footnotesize")

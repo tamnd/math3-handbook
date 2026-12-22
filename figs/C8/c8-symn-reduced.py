@@ -33,7 +33,7 @@ ALT = ("A curve over the angle from 0 to 180 degrees that is high near both ends
 def reduced(c):
     c.axes(0, 190, -0.4, 3.7, xlabel=r"\theta", ylabel=r"U_{\mathrm{eff}}", xticks=(D1, 90, 180),
            xticklabels=(r"38.67^\circ", r"90^\circ", r"180^\circ"), yticks=(1, 2, 3), zero="")
-    c.path([(D1, 0), (90, 0), (90, 3.4), (D1, 3.4)], color=None, closed=True, fill=tint("accent", 0.15))
+    c.path([(D1, 0), (90, 0), (90, 3.4), (D1, 3.4)], color=None, closed=True, fill=tint("accent", 0.85))
     c.segment((0, 0.5), (180, 0.5), color="ink", width=style.CONSTR, dash="dashed")
     c.label((180, 0.5), r"E = \tfrac12", pos="above left", gap=2)
     c.curve([(float(d), u(d)) for d in DS])

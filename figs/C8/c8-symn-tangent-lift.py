@@ -2,7 +2,7 @@
 
 h(x, y) = (x + 0.22 y^2, y + 0.18 x^2 - 0.1 x) is a diffeomorphism near the drawn square: the program asserts that its
 Jacobian determinant is at least 0.4 there. The curve is c(t) = (t, 0.35 sin 2t + 0.1). The program compares dh(c')
-with the difference quotient of h(c(t)).
+with the difference quotient of h(c(t)). The grid lines have a gap at each label.
 """
 
 import math
@@ -43,12 +43,25 @@ ALT = ("Two panels. The first shows a square grid with a wavy curve, and an arro
        "new curve at the image of p.")
 
 
-def panel(k, f, p, v, names):
+def pieces(line, boxes):
+    """Cut a grid line where it meets a label box (center x, center y, half width, half height)."""
+    out, run = [], []
+    for q in line:
+        if any(abs(q[0] - x) < w and abs(q[1] - y) < d for x, y, w, d in boxes):
+            out, run = [*out, run], []
+        else:
+            run.append(q)
+    return [r for r in [*out, run] if len(r) > 1]
+
+
+def panel(k, f, p, v, names, boxes):
     k.view(-1.35, 1.95, -1.25, 1.5)
-    for x in XS:
-        k.path(points([f((x, y)) for y in np.linspace(-1, 1, 41)]), color="muted", width=style.CTRL)
-    for y in YS:
-        k.path(points([f((x, y)) for x in np.linspace(-1, 1.5, 51)]), color="muted", width=style.CTRL)
+    boxes = [(p[0] + x, p[1] + y, w, d) for x, y, w, d in boxes]
+    lines = [[f((x, y)) for y in np.linspace(-1, 1, 201)] for x in XS]
+    lines += [[f((x, y)) for x in np.linspace(-1, 1.5, 251)] for y in YS]
+    for line in lines:
+        for r in pieces(line, boxes):
+            k.path(points(r), color="muted", width=style.CTRL)
     k.path(points([f(c(t)) for t in TS]), color="accent", width=style.CURVE)
     k.arrow(tuple(p), tuple(p + 0.75 * v), color="ink", width=style.CURVE)
     k.point(tuple(p), color="ink", r=2.2)
@@ -58,5 +71,5 @@ def panel(k, f, p, v, names):
 
 @figure("c8-symn-tangent-lift", size=(5.2, 2.4), panels=2, alt=ALT)
 def lift(a, b):
-    panel(a, lambda q: np.asarray(q, float), P0, V, ("p", "v"))
-    panel(b, h, h(P0), W, ("h(p)", "dh_p(v)"))
+    panel(a, lambda q: np.asarray(q, float), P0, V, ("p", "v"), ((0.13, -0.135, 0.08, 0.11), (0.75, 0.55, 0.08, 0.1)))
+    panel(b, h, h(P0), W, ("h(p)", "dh_p(v)"), ((0.225, -0.155, 0.2, 0.12), (0.8, 0.63, 0.27, 0.13)))
