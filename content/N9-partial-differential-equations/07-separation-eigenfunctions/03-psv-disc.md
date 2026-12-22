@@ -105,7 +105,7 @@ func Zeros(m int, max float64) []float64 {
 ```
 
 ::: check chk:psv-disc
-1. Which are the three lowest eigenvalues of a disc of radius $2$, with multiplicity?
+1. Which are the three lowest different eigenvalues of a disc of radius $2$, and what are their multiplicities?
 2. Why is the condition "$R$ is bounded near $0$" needed, and where does the proof use it?
 3. Expand $f = 1$ in the functions $J_0(j_{0,k} r)$. Use $\big( x J_1(x) \big)' = x J_0(x)$.
 4. A drum with a lowest tone of $100$ Hz is replaced by one with twice the radius and the same $c$. Find its two lowest tones.
