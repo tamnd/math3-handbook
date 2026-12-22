@@ -2314,7 +2314,7 @@ A7 Chapter 2 (localization) and the G6 front and back matter chose these words. 
 
 | English | Vietnamese |
 |---|---|
-| split; inert; ramified | phân rã; trơ; rẽ nhánh |
+| split; inert; ramified | phân rã; trơ; phân nhánh (rẽ nhánh until A7 Chapter 5) |
 | Stellenring | “vành của một vị trí” |
 | fibre ring; canonical map | vành thớ; ánh xạ chính tắc |
 | locally free; presentation matrix | tự do địa phương; ma trận biểu diễn |
@@ -2358,6 +2358,20 @@ A7 Chapter 4 (primary decomposition) chose these words. The registry gives phân
 | isolated set (of radicals); redundant decomposition | tập cô lập; phân tích thừa |
 | primes belonging to $I$ | các iđêan nguyên tố thuộc về $I$ |
 | factorial ring; derivative across the line | miền phân tích duy nhất; đạo hàm ngang |
+
+A7 Chapter 5 (integral extensions) chose these words. The registry gives phần tử nguyên, mở rộng nguyên, đại số hữu hạn, bao đóng nguyên, miền đóng nguyên, tính nằm trên, tính đi lên, tính đi xuống and tính không so sánh được. A ramified prime is phân nhánh, as in chỉ số phân nhánh of the registry; A7 Chapters 1 and 2 said rẽ nhánh until this chapter, and rẽ nhánh stays for the branch point of G6.
+
+| English | Vietnamese |
+|---|---|
+| equation of integral dependence; module-finite | phương trình phụ thuộc nguyên; hữu hạn như môđun |
+| algebra of finite type; determinant trick | đại số kiểu hữu hạn; mẹo định thức |
+| lies over; residue degree; ramified | nằm trên; bậc thặng dư; phân nhánh |
+| discriminant; dual lattice; trace form | biệt thức; lưới đối ngẫu; dạng vết |
+| double cover; diagonalizable; clearing denominators | phủ hai lá; chéo hóa được; khử mẫu số |
+| normal domain; valuation ring | miền chuẩn tắc; vành định giá |
+| Noether normalization; Zariski's lemma | phép chuẩn hóa Noether; bổ đề Zariski |
+| $\mathbb{Z}$-span; strict step (Mathlib) | bao tuyến tính trên $\mathbb{Z}$; bước ngặt |
+| squarefree; Nullstellensatz | không có nhân tử bình phương; Nullstellensatz |
 
 G6 Chapter 1 (Riemann surfaces and holomorphic maps) chose these words. The running surfaces of the book are the mặt xuyên suốt, as in the front matter. From Chapter 2 on, a ramification point (on the upper surface) is điểm phân nhánh and a branch point (on the lower surface) stays điểm rẽ nhánh; the ramification index is chỉ số phân nhánh.
 
