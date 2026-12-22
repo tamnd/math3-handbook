@@ -1,7 +1,7 @@
 ---
 title: Bó hóa
 source: content/F6-category-theory/12-sheaves/06-shv-sheafification.md
-source_hash: "5744af5b"
+source_hash: "09bea811"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mục này biến mỗi tiền bó thành một bó theo cách tốt nhất có 
 Một **bó hóa** của một tiền bó $F$ trên $X$ là một bó $F^{\#}$ cùng với một cấu xạ $\eta \colon F \to F^{\#}$ sao cho mỗi cấu xạ $\varphi \colon F \to G$ đến một bó $G$ bằng $\psi \circ \eta$ với đúng một cấu xạ $\psi \colon F^{\#} \to G$.
 :::
 
+::: lean def:shv-sheafification
+:::
+
 Hai bó hóa của $F$ đẳng cấu với nhau qua đúng một đẳng cấu tương thích với $\eta$, như với mọi tính chất phổ dụng. Không gian étalé cho ta một bó hóa.
 
 ::: theorem thm:shv-sheafification (Bó hóa)
@@ -24,6 +27,9 @@ Cho $F$ là một tiền bó trên $X$, gọi $F^{\#}(U)$ là tập các lát c�
 $F^{\#}$ là một bó theo @prop:shv-continuous. Một lát cắt liên tục $\sigma$ trùng với một $\hat{s}$ nào đó gần mỗi điểm $x$, theo chứng minh của @thm:shv-etale-equivalence, nên $\eta_x$ là toàn ánh. Nếu $\hat{s}$ và $\hat{t}$ có cùng mầm tại $x$, thì $[s]_x = \hat{s}(x) = \hat{t}(x) = [t]_x$, nên $\eta_x$ là đơn ánh.
 
 Cho $\varphi \colon F \to G$ với $G$ là một bó. Các ánh xạ $\varphi_x$ tạo thành một ánh xạ $\operatorname{Et}(F) \to \operatorname{Et}(G)$ trên $X$, và ánh xạ này liên tục, vì nó gửi tập cơ sở của $s$ vào tập cơ sở của $\varphi_U(s)$. Hợp các lát cắt với nó cho $F^{\#} \to G^{\#}$, và $G^{\#} \cong G$ theo @thm:shv-etale-equivalence. Đây là một cấu xạ $\psi$ với $\psi \circ \eta = \varphi$. Nếu $\psi'$ là một cấu xạ khác như vậy, thì $\psi_x \circ \eta_x = \psi'_x \circ \eta_x$, nên $\psi_x = \psi'_x$ với mỗi $x$. Vậy $\psi_U(\sigma)$ và $\psi'_U(\sigma)$ có cùng các mầm, và chúng bằng nhau theo @prop:shv-germs-equal. Theo @thm:adj-universal-arrows, $F \mapsto F^{\#}$ là một liên hợp trái của phép nhúng.
+:::
+
+::: lean thm:shv-sheafification
 :::
 
 Đặc biệt, $\eta$ là một đẳng cấu khi và chỉ khi $F$ là một bó, và một tiền bó cùng với bó hóa của nó có cùng các thớ.
@@ -96,6 +102,9 @@ Trên cả $29$ tôpô trên $3$ điểm, chương trình tìm được $|\under
 Cho $x \in X$ và cho $A$ là một tập. **Bó chọc trời** $x_\ast A$ có $x_\ast A(U) = A$ khi $x \in U$ và là một tập một điểm khi $x \notin U$. Các ánh xạ thu hẹp của nó là ánh xạ đồng nhất của $A$ và các ánh xạ đến một điểm.
 :::
 
+::: lean def:shv-skyscraper
+:::
+
 Đây là một bó: một phủ của một tập mở $U$ với $x \in U$ có một thành viên $U_i$ chứa $x$. Thu hẹp về $U_i$ là ánh xạ đồng nhất của $A$, nên tính địa phương đúng, và một họ tương thích dán được thành phần tử của nó tại đó. Thớ của nó tại $y$ là $A$ khi mọi tập mở quanh $y$ đều chứa $x$, tức là khi $y$ nằm trong bao đóng của $\{x\}$, và là một điểm trong trường hợp ngược lại. @fig:shv-skyscraper cho thấy hai thể hiện, và trên không gian Sierpiński, nơi $\{1\}$ là tập mở, $1_\ast A$ có thớ $A$ tại cả hai điểm.
 
 ::: figure fig:shv-skyscraper {fig=f6-shv-skyscraper width=0.95}
@@ -114,6 +123,9 @@ Phạm trù $\mathsf{Sh}(X, \mathsf{Ab})$ là phạm trù abel (@def:abc-abelian
 Tổng của các cấu xạ được lấy theo từng lát cắt, và $U \mapsto F(U) \times G(U)$ là một bó, chính là tổng trực tiếp. Nếu $\varphi(s)$ bằng $0$ trên mỗi tập của một phủ, thì nó bằng $0$ theo tính địa phương, nên các hạt nhân $\ker \varphi_U$ tạo thành một bó, và đó là hạt nhân trong $\mathsf{Sh}(X, \mathsf{Ab})$. Tiền bó thương $Q$ là một đối hạt nhân trong các tiền bó. Bó hóa là một liên hợp trái, nên nó bảo toàn các đối giới hạn (@thm:adj-preserves-limits), và $Q^{\#}$ là đối hạt nhân trong các bó. Một thớ là một đối giới hạn lọc. Các đối giới hạn lọc và các giới hạn hữu hạn của nhóm abel được tính trên các tập nền, nên chúng giao hoán với nhau theo @thm:lim-filtered-commute, và các đối giới hạn giao hoán với các đối giới hạn. Với $Q_x \cong Q^{\#}_x$, hạt nhân và đối hạt nhân của $\varphi$ có các thớ $\ker \varphi_x$ và $G_x / \varphi_x(F_x)$.
 
 Cho $\varphi$ là một đơn cấu, sao cho hạt nhân của nó bằng $0$. Cấu xạ chính tắc từ $F$ đến hạt nhân của $G \to \operatorname{coker} \varphi$ là một song ánh trên mỗi thớ, vì điều này đúng với nhóm abel. Vậy nó là một đẳng cấu theo @thm:shv-stalks-iso. Một cách đối ngẫu, một toàn cấu là đối hạt nhân của hạt nhân của nó. Tính khớp so sánh một ảnh với một hạt nhân, và cả hai đều giao hoán với việc lấy thớ, nên @thm:shv-stalks-iso quyết định tính khớp trên các thớ.
+:::
+
+::: lean thm:shv-abelian
 :::
 
 ::: example ex:shv-abelian (Hạt nhân và đối hạt nhân của bó)

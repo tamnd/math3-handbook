@@ -1,0 +1,10 @@
+key: mallat2009
+type: book
+authors: ["Stéphane Mallat"]
+title: "A wavelet tour of signal processing: the sparse way"
+edition: 3
+publisher: Academic Press
+year: 2009
+doi: 10.1016/B978-0-12-374370-1.X0001-8
+open: false
+note: "Time-frequency analysis, frames, wavelet bases, approximation, denoising and sparse representations; the main source of C6, Chapters 6 to 9."

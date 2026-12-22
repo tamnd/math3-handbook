@@ -38,6 +38,9 @@ Every basis of $\mathbb{R}$ over $\mathbb{Q}$ is uncountable.
 Suppose that $\mathbb{R}$ had a finite or countable basis over $\mathbb{Q}$. Then the proof of @prop:fld-sequences-no-countable-basis would show that $\mathbb{R}$ is countable. The combinations of the first $n$ vectors form a countable set for each $n$, and $\mathbb{R}$ would be the countable union of these sets. But $\mathbb{R}$ is uncountable by Cantor's diagonal argument (@thm:cantor-diagonal).
 :::
 
+::: lean prop:fld-r-over-q
+:::
+
 Finitely many real numbers span only a small part of $\mathbb{R}$, but that part can be dense. @fig:fld-q-span shows this for the span of $1$ and $\sqrt{2}$.
 
 ::: figure fig:fld-q-span {fig=a2-fld-q-span width=0.95}

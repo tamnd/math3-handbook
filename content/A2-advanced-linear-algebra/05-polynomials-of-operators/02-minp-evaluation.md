@@ -10,6 +10,9 @@ $$ p(T) = a_0 I + a_1 T + a_2 T^2 + \dots + a_m T^m $$
 is the **polynomial of the operator** $T$ given by $p$. Here $T^k$ is $T$ composed with itself $k$ times, and $T^0 = I$. For an $n \times n$ matrix $A$, the matrix $p(A)$ is defined in the same way.
 :::
 
+::: lean def:minp-evaluation
+:::
+
 The constant term becomes $a_0 I$, not $a_0$. For $p(x) = x^2 - 5x - 2$ and the matrix $A$ of the opening, $p(A) = A^2 - 5A - 2I = 0$. If $[T]$ is the matrix of $T$ in a basis, then $p(T)$ has the matrix $p([T])$, because sums, scalar multiples and products of operators go to the same operations on their matrices.
 
 ::: proposition prop:minp-evaluation (Evaluation keeps sums and products)
@@ -35,6 +38,9 @@ For each polynomial $p$, the subspaces $\ker p(T)$ and $\operatorname{im} p(T)$ 
 If $ST = TS$, then $S$ commutes with each power of $T$, so with $p(T)$. By Chapter 4 (@prop:inv-commuting-eigenspaces), an operator keeps the kernel and the image of each operator that it commutes with.
 :::
 
+::: lean cor:minp-kernel-invariant
+:::
+
 The eigenspace $E_\lambda = \ker(T - \lambda I)$ is the case $p = x - \lambda$. Most invariant subspaces of this part of the book are kernels of polynomials in $T$.
 
 ## Eigenvectors and polynomials
@@ -47,6 +53,9 @@ If $Tv = \lambda v$, then $p(T)v = p(\lambda) v$ for each polynomial $p$.
 
 ::: proof
 By induction, $T^k v = \lambda^k v$: $T^{k+1} v = T(\lambda^k v) = \lambda^k Tv = \lambda^{k+1} v$. Then $p(T)v = \sum a_k T^k v = \sum a_k \lambda^k v = p(\lambda) v$.
+:::
+
+::: lean prop:minp-eigen-poly
 :::
 
 So if $T$ has a basis of eigenvectors $v_1, \dots, v_n$ with eigenvalues $\lambda_1, \dots, \lambda_n$, then $p(T)$ has the same eigenvectors, with eigenvalues $p(\lambda_1), \dots, p(\lambda_n)$ (@fig:minp-functional-calculus). In matrix form, $A = SDS^{-1}$ with $D$ diagonal gives

@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại của dạng Jordan
 source: content/A2-advanced-linear-algebra/06-jordan-form/04-jor-existence.md
-source_hash: "a4421d71"
+source_hash: "28863722"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Với $k = 1$ khối là ma trận cỡ $1 \times 1$ $[\lambda]$. Khối $J_k(\l
 Một **ma trận Jordan** là một ma trận chéo khối
 $$ J = \begin{bmatrix} J_{k_1}(\lambda_1) & & \\ & \ddots & \\ & & J_{k_s}(\lambda_s) \end{bmatrix} = J_{k_1}(\lambda_1) \oplus \cdots \oplus J_{k_s}(\lambda_s), $$
 trong đó các $\lambda_i$ không nhất thiết phân biệt. Một **dạng Jordan** của một toán tử $T$ là một ma trận Jordan là ma trận của $T$ trong một cơ sở nào đó của $V$. Một cơ sở như vậy là một cơ sở Jordan của $T$. Một dạng Jordan của một ma trận vuông $A$ là một ma trận Jordan đồng dạng với $A$.
+:::
+
+::: lean def:jor-form
 :::
 
 @fig:jor-block-shape cho thấy khuôn mẫu này. Các phần tử duy nhất ngoài đường chéo là các số một ngay phía trên đường chéo, và chúng dừng lại ở mỗi ranh giới giữa hai khối.

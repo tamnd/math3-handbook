@@ -2064,6 +2064,25 @@ N7 Chapter 11 (Banach algebras and Gelfand theory) chose these words. The regist
 | Tauberian theorem; Pontryagin duality; critical line | định lý Tauber; đối ngẫu Pontryagin; đường tới hạn |
 | indicator function; polar decomposition; positive square root | hàm chỉ thị; phân tích cực; căn bậc hai dương |
 
+N7 Chapter 12 (locally convex spaces and distributions) chose these words. The registry gives nửa chuẩn, không gian vectơ tôpô, không gian lồi địa phương, không gian Fréchet, hàm trơn có giá compact, không gian các hàm thử, phân bố Schwartz, phân bố delta Dirac, giá trị chính của 1/x, cấp của phân bố, giá của phân bố, đạo hàm của phân bố, sự hội tụ của các phân bố and nghiệm cơ bản của toán tử vi phân. A distribution is always "phân bố", never "phân phối", as in N8.
+
+| English | Vietnamese |
+| --- | --- |
+| separating family (of seminorms); basic set | họ (nửa chuẩn) tách điểm; tập cơ sở |
+| gauge; absorbing; balanced | phiếm hàm Minkowski (as in N7 Chapter 4); tập hút; cân |
+| corner (of $\lvert x \rvert$ at $0$); jump; step function | điểm gãy (as in N7 Chapter 1); bước nhảy; hàm bậc thang |
+| bump, bump function; cutoff | bướu, hàm bướu; hàm cắt |
+| mollifier; mollified function; mollify | hàm làm trơn (as in N6); hàm được làm trơn, bản làm trơn; làm trơn |
+| test function; support; locally integrable | hàm thử; giá; khả tích địa phương |
+| pairing (the value; the operation) | giá trị ghép cặp; phép ghép cặp (as in N7 Chapter 6) |
+| point mass; density | khối lượng điểm; mật độ |
+| derivative as a distribution; pointwise derivative | đạo hàm theo nghĩa phân bố; đạo hàm theo từng điểm |
+| Heaviside function; Dirac comb | hàm Heaviside; lược Dirac |
+| annulus; shell; outward normal | hình vành khăn; vỏ cầu; pháp tuyến hướng ra ngoài |
+| exhaustion (of an open set); compact convergence | dãy vét cạn (as in N5 Chapter 10); hội tụ compact |
+| Montel space; barrelled space | không gian Montel; không gian thùng |
+| rapidly decreasing; tempered distribution | giảm nhanh; phân bố ôn hòa (as in N8) |
+
 ### 5.10 Probabilistic method (D4)
 
 The vi text of the D4 front and back matter chose these words, with the P1, P3, D3 and F2 words where they exist. The D4 chapters will make many of these words concepts, and then the registry term rules.
@@ -2594,7 +2613,7 @@ The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$
 | harmonic oscillator; parametric resonance | dao động tử điều hòa; cộng hưởng tham số |
 | double pendulum; spherical pendulum | con lắc kép; con lắc cầu |
 | rigid body; heavy symmetric top; polhode | vật rắn; con quay đối xứng nặng; đường polhode |
-| inertia tensor; angular velocity | tenxơ quán tính; vận tốc góc |
+| angular velocity | vận tốc góc |
 | canonical map / transformation | ánh xạ / phép biến đổi chính tắc |
 | generating function; separation of variables | hàm sinh; tách biến |
 | symplectic integrator | phương pháp tích phân symplectic |
@@ -2634,6 +2653,24 @@ The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$
 | heavy top; Lagrange top; sleeping top | con quay nặng; con quay Lagrange; con quay ngủ |
 | precession; regular precession; nutation; cusp (of a path) | tiến động; tiến động đều; chương động; điểm lùi |
 | polhode; herpolhode; flip (of a thrown book) | đường polhode; đường herpolhode; lần lật |
+| phase portrait; level curve; separatrix (Chapter 7) | chân dung pha; đường mức; đường phân lưu |
+| hyperregular Lagrangian; energy function | Lagrangian siêu chính quy; hàm năng lượng |
+| swings; rotations (of a pendulum) | dao động; chuyển động quay |
+| shear; fold | phép trượt; nếp gấp |
+| symplectic matrix; cotangent lift (Chapter 8) | ma trận symplectic; nâng đối tiếp xúc |
+| explicit Euler; symplectic Euler (in figures) | Euler hiện; Euler symplectic |
+| wave front; ray; envelope (Chapter 9) | mặt sóng; tia; hình bao |
+| complete integral; stationary equation | tích phân đầy đủ; phương trình dừng |
+| principal function; characteristic function | hàm chính; hàm đặc trưng |
+| nested chain; two fixed centers | chuỗi lồng nhau; hai tâm cố định |
+| ascending node; radial period | điểm nút lên; chu kỳ của khoảng cách đến tâm |
+| integrals in involution (Chapter 10) | các tích phân đầu giao hoán Poisson |
+| regular component; orbit map; stabilizer | thành phần chính quy; ánh xạ quỹ đạo; nhóm con ổn định |
+| lattice; cell (of a lattice) | dàn; ô |
+| resonant / nonresonant vector | vectơ cộng hưởng / không cộng hưởng |
+| time average; space average | trung bình theo thời gian; trung bình theo không gian |
+| arithmetic-geometric mean; modulus; node (of a quadrature rule) | trung bình cộng-nhân; môđun; điểm nút |
+| rosette orbit; ring (in the plane) | quỹ đạo hình hoa thị; vành |
 
 "Inertia tensor" is tensor quán tính, not tenxơ quán tính, because all other tensor terms of the registry use the spelling "tensor".
 
@@ -2698,6 +2735,22 @@ N8 Chapter 8 chose these words. A tempered distribution is "phân bố ôn hòa"
 | fundamental solution; Bessel potential | nghiệm cơ bản; thế vị Bessel |
 | support away from 0 | giá tránh 0 |
 | structure theorem | định lý cấu trúc |
+
+N8 Chapter 9 chose these words. The registry gives đặc trưng của nhóm abel hữu hạn, nhóm đối ngẫu của nhóm abel hữu hạn, biến đổi Fourier trên nhóm abel hữu hạn, đặc trưng Dirichlet, biến đổi Walsh-Hadamard and thuật toán Cooley-Tukey.
+
+| English | Vietnamese |
+|---|---|
+| plain sum; mean | tổng không có thừa số; trung bình |
+| clock (as a picture of Z/NZ); wave | mặt đồng hồ; sóng |
+| residue class; unit modulo q | lớp đồng dư; phần tử khả nghịch modulo q |
+| primes in arithmetic progressions | số nguyên tố trong cấp số cộng |
+| Plancherel's identity; inversion | đẳng thức Plancherel; công thức nghịch đảo |
+| circulant matrix | ma trận tuần hoàn (as in A2) |
+| random walk; lazy walk; mixing time | bước đi ngẫu nhiên; bước đi lười; thời gian trộn |
+| radix-2 transform; in place; pass | biến đổi cơ số 2; tại chỗ; lượt |
+| discrete cosine transform | biến đổi côsin rời rạc (the registry form) |
+| carry (in a multiplication) | nhớ, số nhớ |
+| double dual | đối ngẫu lần hai, đối ngẫu của đối ngẫu |
 
 ### 5.16 Coding theory (D5)
 

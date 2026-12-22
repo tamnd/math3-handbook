@@ -1,7 +1,7 @@
 ---
 title: "Cộng hưởng tham số"
 source: content/C8-classical-mechanics/04-small-oscillations/07-sosc-parametric.md
-source_hash: "0cf2835f"
+source_hash: "ee7249f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,7 +116,7 @@ Tại $\Omega = 10$ vị trí thẳng đứng không ổn định: một nghiệ
 Vết của con lắc ngược với $d/\ell = 0.1$ và $g/\ell = 1$ theo tốc độ $\Omega$ của trụ. Phần tô màu có $\operatorname{tr}M < 2$. Các chấm đánh dấu $\Omega = 10$, $14$, $15$ và $20$. Đường nét đứt là $\sqrt{2g\ell}/d = 14.142$, gần chỗ vết đi qua $2$.
 :::
 
-Mệnh đề chỉ được chứng minh cho phương trình tuyến tính và trong giới hạn $d/\ell$ nhỏ. Các số với $d/\ell = 0.1$ là do tính toán. Cả hai đều không chứng minh rằng con lắc phi tuyến ổn định, vì cùng lý do như trong @prop:lzn-center-fails. Câu hỏi vì sao trụ giữ được con lắc đứng vững để lại cho Chương 11, chương này lấy trung bình chuyển động nhanh, cả với các góc lớn.
+Mệnh đề chỉ được chứng minh cho phương trình tuyến tính và trong giới hạn $d/\ell$ nhỏ. Các số với $d/\ell = 0.1$ là do tính toán. Cả hai đều không chứng minh rằng con lắc phi tuyến ổn định, vì cùng lý do như trong @prop:lzn-center-fails. Vì sao trụ giữ được con lắc đứng vững thì @prop:kam-kapitza giải thích, bằng cách lấy trung bình chuyển động nhanh, cả với các góc lớn.
 
 ::: check chk:sosc-parametric
 1. Tính $M$ với $c(t) = \nu^2$ không đổi và $\tau > 0$ bất kỳ, và kiểm tra $\det M = 1$.

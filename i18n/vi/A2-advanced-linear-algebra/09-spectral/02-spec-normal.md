@@ -1,7 +1,7 @@
 ---
 title: Toán tử chuẩn tắc
 source: content/A2-advanced-linear-algebra/09-spectral/02-spec-normal.md
-source_hash: "00bcf460"
+source_hash: "c2d3f1b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Giả sử một toán tử $T$ có một cơ sở trực chuẩn gồm các vec
 
 ::: definition def:spec-normal (Toán tử chuẩn tắc)
 Một toán tử $T$ trên một không gian tích trong hữu hạn chiều là một **toán tử chuẩn tắc** khi $T^*T = TT^*$. Một ma trận phức vuông $A$ với $A^*A = AA^*$ là một **ma trận chuẩn tắc**.
+:::
+
+::: lean def:spec-normal
 :::
 
 Phần lớn các toán tử của Chương 8 là chuẩn tắc:
@@ -54,6 +57,9 @@ Cho $T$ chuẩn tắc. Khi đó:
 Phần 1 suy ra từ phép kiểm tra bằng chuẩn: $Tv = 0$ khi và chỉ khi $T^*v = 0$. Với phần 2, toán tử $T - \lambda I$ là chuẩn tắc, vì toán tử liên hợp của nó là $T^* - \overline{\lambda}I$, và hai toán tử này giao hoán. Áp dụng phần 1 cho nó: $(T - \lambda I)v = 0$ cho $(T^* - \overline{\lambda}I)v = 0$. Với phần 3, cho $Tu = \lambda u$ và $Tv = \mu v$ với $\lambda \neq \mu$. Theo phần 2, $T^*u = \overline{\lambda}u$, nên
 $$ \lambda\langle u, v \rangle = \langle \overline{\lambda}u, v \rangle = \langle T^*u, v \rangle = \langle u, Tv \rangle = \mu\langle u, v \rangle . $$
 Do đó $(\lambda - \mu)\langle u, v \rangle = 0$, và $\langle u, v \rangle = 0$.
+:::
+
+::: lean prop:spec-normal-eigen
 :::
 
 Phần 3 nói rằng một toán tử chuẩn tắc tách các không gian riêng của nó theo các góc vuông. Ma trận $M$ của @fig:spec-opening không thỏa điều này: các vectơ riêng $(1, 0)$ và $(1, 1)$ của nó không trực giao, nên $M$ không chuẩn tắc.
