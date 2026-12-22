@@ -6,7 +6,7 @@ You live in a space of three dimensions with no edge and no missing points, and 
 
 You make one kind of measurement. From a point you send a thin cone of light, and you measure the area of its cross-section at a small distance $t$. In ordinary space this area is a constant times $t^2$. Here it is always smaller, at each point and in each direction. It is the ordinary area times a factor $1 - ct^2 + \cdots$, where $c$ depends on the point and the direction. In all your measurements $c$ is at least $1/3$.
 
-There is a space with $c = 1/3$ everywhere, the sphere $S^3$ of radius 1 in $\mathbb{R}^4$. The factor there is $(\sin t/t)^2$, which is 0.9967 at $t = 0.1$. Your space can be quite different from a sphere, and you have measured only near each point. Can it go on forever?
+There is a space with $c = 1/3$ everywhere, the sphere $S^3$ of radius 1 in $\mathbb{R}^4$. The factor there is $(\sin t/t)^2$, which is 0.9967 at $t = 0.1$. Your space can have another shape than a sphere, and you have measured only near each point. Can it go on forever?
 
 It cannot. No two points of the space have a distance greater than $\pi$. The space is compact. And there is a number $N$ such that each closed path, run through $N$ times, can be drawn together to a point. This is the Bonnet-Myers theorem, the milestone of this book. The sphere $S^3$ shows that $\pi$ is the best number. The theorem also needs one bound $c \ge 1/3$ for all points. There are complete spaces that go on forever and still have $c > 0$ everywhere, with $c$ close to 0 far away. @fig:g8-chapter-graph shows the twelve chapters of the book in four parts and how they depend on each other.
 
