@@ -97,7 +97,7 @@ $\lVert f \rVert_p$ là chuẩn của $L^p(\mathbb{R}^n)$, và $p'$ là số mũ
 
 Biến đổi Fourier là biến đổi của N8,
 $$ \hat{f}(\xi) = \int_{\mathbb{R}^n} f(x)\,e^{-2\pi i x \cdot \xi} \, dx . $$
-$H$ là biến đổi Hilbert, với nhân tử $-i\operatorname{sign}\xi$, và $R_j$ là biến đổi Riesz với nhân tử $-i\xi_j/|\xi|$. $T_m$ là toán tử với nhân tử $m$, nên $T_m f$ có biến đổi $m\hat{f}$. $\Delta_j f$ là mảnh của $f$ có các tần số ở gần $2^j$, còn $\Delta$ không có chỉ số là toán tử Laplace.
+$H$ là biến đổi Hilbert, với nhân tử $-i\operatorname{sign}\xi$, và $R_j$ là phép biến đổi Riesz với nhân tử $-i\xi_j/|\xi|$. $T_m$ là toán tử với nhân tử $m$, nên $T_m f$ có biến đổi $m\hat{f}$. $\Delta_j f$ là mảnh của $f$ có các tần số ở gần $2^j$, còn $\Delta$ không có chỉ số là toán tử Laplace.
 
 $H^1(\mathbb{R}^n)$ là không gian Hardy. Trong N8, cùng ký hiệu đó là một không gian Sobolev, mà ở đây được viết là $W^{1,2}(\mathbb{R}^n)$. Chữ $\lambda$ là tham số lớn của một tích phân dao động, và một độ cao là $\alpha$. Chữ $C$ là một hằng số có thể thay đổi từ dòng này sang dòng khác, và văn bản nói nó phụ thuộc vào những gì. Một tham chiếu như “N8, Mục 6.6” chỉ đến một mục của N8.
 

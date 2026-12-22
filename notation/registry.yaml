@@ -2044,6 +2044,8 @@ symbols:
         meaning: the Riemann-Roch space L(D) of a divisor D on a curve, the rational functions f with div f + D >= 0, and 0
       - scope: G8/03-geodesics-exponential-map
         meaning: the length of a piecewise smooth curve c in the Riemannian metric, as L(c)
+      - scope: G8/06-hopf-rinow-theorem
+        meaning: the length of a curve c in a metric space, the supremum over partitions, as L(c)
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -5376,6 +5378,8 @@ symbols:
         meaning: the constant of uniform convexity of the Hamiltonian H
       - scope: P4/12-continuous-martingales
         meaning: the parameter of the exponential martingale
+      - scope: G8/05-jacobi-fields
+        meaning: the volume density det A in geodesic polar coordinates
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -5780,6 +5784,8 @@ symbols:
         meaning: the body in $\mathbb{R}^n$ where the sum of the absolute values of all embeddings is at most $t$, as B_(r_1,r_2)(t)
       - scope: G8/03-geodesics-exponential-map
         meaning: the open ball of radius rho around the point p for the Riemannian distance, as B_rho(p); also the ball in a tangent space
+      - scope: G8/06-hopf-rinow-theorem
+        meaning: the open ball of radius r around the point p of a metric space, as B_r(p); also the ball in a tangent space
   # C1 Numerical Analysis, Chapter 12
   - latex: '\mathcal{S}'
     meaning: the region of absolute stability of a method, the set of z in C for which its solutions of y' = lambda y with h lambda = z stay bounded
@@ -8932,6 +8938,8 @@ symbols:
         meaning: the number of arrivals during one service
       - scope: C8/11-perturbation-kam
         meaning: the momentum of the slow angle at a resonance
+      - scope: G8/05-jacobi-fields
+        meaning: a Jacobi field along a geodesic
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -12185,6 +12193,28 @@ symbols:
   - latex: '\vec{H}'
     meaning: the mean curvature vector of a submanifold, the trace of its second fundamental form
     concept: mean-curvature-vector
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 5
+  - latex: 'R_\gamma'
+    meaning: the symmetric map X -> R(X, \gamma')\gamma' along a geodesic \gamma
+    concept: jacobi-field
+    volume: G8
+  - latex: 'A''A^{-1}'
+    meaning: the matrix U of the radial curvature equation, from the matrix A of the Jacobi fields that vanish at a point
+    concept: radial-curvature-equation
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 6
+  - latex: '\bar{B}_r(p)'
+    meaning: the closed ball of radius r around the point p, the points with a distance of at most r from p
+    concept: hopf-rinow-theorem
+    volume: G8
+  - latex: 'C_\lambda'
+    meaning: the hyperbolic cylinder, the quotient of the hyperbolic plane by the maps z -> lambda^k z
+    concept: closed-geodesic
+    volume: G8
+  - latex: '\operatorname{Iso}(M)'
+    meaning: the isometry group of a Riemannian manifold M
+    concept: isometry-group-riemannian
     volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'
