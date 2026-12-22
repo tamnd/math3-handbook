@@ -47,6 +47,8 @@ Indeed, a point $u$ in one of the two boxes and not in the other has some $u_i$ 
 
 Chapter 9 of this volume defines the processes of parts 3 and 4 and shows that their covariances are positive semidefinite. For a small index $H$ a low moment does not help. With $H = 0.1$ the variance bound has the exponent $0.2$, and only from $m = 6$ on does @eq:bmc-gauss-moment give an exponent above $1$.
 
+For $d = 2$ the Brownian sheet is a random surface, as in @fig:bmc-sheet.
+
 ::: figure fig:bmc-sheet {fig=p4-bmc-sheet width=1.0}
 A simulated Brownian sheet $X_{(x, y)}$ on $[0, 1]^2$ as a surface, from numpy seed $5$, on a grid of $32 \times 32$ cells. Each cell of area $a$ adds an independent $N(0, a)$ variable to all points above and to the right of it. The surface is $0$ along the two edges $x = 0$ and $y = 0$.
 :::

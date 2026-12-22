@@ -119,7 +119,7 @@ This is a moment criterion for the convergence of whole paths in law. Let $X, X^
 ::: exercise exr:bmc-paley1933 {level=4 source=paley1933b}
 Paley, Wiener and Zygmund proved that almost no Brownian path has a derivative at any time. Here is a stronger form. Let $\gamma > \frac12$, and choose a whole number $m$ with $m (\gamma - \frac12) > 1$.
 
-1. Suppose that for some $t \in [0, 1]$, $L > 0$ and $\delta > 0$ a path satisfies $\lvert B_s - B_t \rvert \le L \lvert s - t \rvert^\gamma$ for all $s \in [t, t + \delta]$. Show that for each large $n$ the grid of mesh $\frac1n$ has $m$ steps in a row, the first one from a time in $[0, 1]$, with this property: each is at most $2L ((m+1)/n)^\gamma$ in absolute value.
+1. Let $L, \delta > 0$. Suppose that at some $t \in [0, 1]$ a path satisfies $\lvert B_s - B_t \rvert \le L \lvert s - t \rvert^\gamma$ for all $s \in [t, t + \delta]$. Show that for each large $n$ the grid of mesh $\frac1n$ has $m$ steps in a row that are all at most $2L ((m+1)/n)^\gamma$ in absolute value, where the first one starts in $[0, 1]$.
 2. Bound the probability of the event in part 1 for a fixed $n$. Show that it tends to $0$.
 3. Conclude that almost surely there are no time $t \ge 0$ and no $\gamma > \frac12$, $L$, $\delta > 0$ with $\lvert B_s - B_t \rvert \le L \lvert s - t \rvert^\gamma$ for all $s \in [t, t + \delta]$. Why does this contain the theorem on derivatives?
 :::

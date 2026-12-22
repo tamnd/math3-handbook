@@ -43,13 +43,10 @@ func LevyPath(rng *rand.Rand, n int) []float64 {
 
 // region wiener
 
-// WienerPath returns the partial sum
-//
-//	xi[0] t + sqrt(2) sum_{k=1}^{n} xi[k] sin(k pi t)/(k pi)
-//
-// at the times t = j/m, where n = len(xi)-1 and m is a power of 2. At these
-// times the sines of k and k + 2m agree, so one Fourier transform of length 2m
-// gives all the sums.
+// WienerPath returns the partial sum of Wiener's series with the coefficients
+// xi[0], ..., xi[n] at the times t = j/m, where n = len(xi)-1 and m is a power
+// of 2. At these times the sines of k and k + 2m agree, so one Fourier
+// transform of length 2m gives all the sums.
 func WienerPath(xi []float64, m int) []float64 {
 	a := make([]complex128, 2*m)
 	for k := 1; k < len(xi); k++ {

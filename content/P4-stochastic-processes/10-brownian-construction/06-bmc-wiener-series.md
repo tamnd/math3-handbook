@@ -53,7 +53,7 @@ Since $\mathbb{E} \lvert \xi_k \rvert \le 1$, $\mathbb{E}[4^{-n} R_n] \le \sqrt2
 
 The proof used no theorem on the existence of Brownian motion. So this is a third construction, on $[0, 1]$. Independent copies, set one after the other, give the motion on $[0, \infty)$, as in P3.
 
-Step 2 is a maximal inequality for the blocks. The variance of a block is of the order $2^{-n}$, and the Gaussian tail is small enough to pay for all the grid points and all the partial sums at once.
+Step 2 is a maximal inequality for the blocks. The variance of a block is of the order $2^{-n}$, and the Gaussian tail is small enough to pay for all the grid points and all the partial sums at once. @fig:bmc-wiener-series shows three partial sums.
 
 ::: figure fig:bmc-wiener-series {fig=p4-bmc-wiener-series width=1.0 panels=3}
 Partial sums of Wiener's series for one simulated sequence $\xi_0, \xi_1, \ldots$, from numpy seed $6$, with the sines up to (a) $k = 4$, (b) $k = 16$ and (c) $k = 256$. The grey path in (a) and (b) is the sum of (c). The first terms fix the large shape, and the later ones add detail.
@@ -63,13 +63,10 @@ Partial sums of Wiener's series for one simulated sequence $\xi_0, \xi_1, \ldots
 The sums at the times $j/m$ are the imaginary parts of one discrete Fourier transform of length $2m$, since $\sin(k \pi j / m) = \operatorname{Im} e^{2 \pi i j k / (2m)}$. For a term with $k \ge 2m$ use $k - 2m$, since the two sines agree at all these times. So $n$ terms at $m$ times take of the order of $n + m \log m$ operations and not $n m$. The function `fourier` of the package is the usual recursive transform.
 
 ```go file=examples/P4/brownian/brownian.go region=wiener
-// WienerPath returns the partial sum
-//
-//	xi[0] t + sqrt(2) sum_{k=1}^{n} xi[k] sin(k pi t)/(k pi)
-//
-// at the times t = j/m, where n = len(xi)-1 and m is a power of 2. At these
-// times the sines of k and k + 2m agree, so one Fourier transform of length 2m
-// gives all the sums.
+// WienerPath returns the partial sum of Wiener's series with the coefficients
+// xi[0], ..., xi[n] at the times t = j/m, where n = len(xi)-1 and m is a power
+// of 2. At these times the sines of k and k + 2m agree, so one Fourier
+// transform of length 2m gives all the sums.
 func WienerPath(xi []float64, m int) []float64 {
     a := make([]complex128, 2*m)
     for k := 1; k < len(xi); k++ {
