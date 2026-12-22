@@ -1,7 +1,7 @@
 ---
 title: "Không gian Sobolev trên đường tròn"
 source: content/N8-fourier-analysis/03-l2-theory/04-ltwo-sobolev.md
-source_hash: "bc8889b0"
+source_hash: "c9009644"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \lVert f \rVert_{H^s}^2 = \sum_{n \in \mathbb{Z}} (1 + n^2)^s \, |\hat f(n)|^
 
 Vậy $H^0(\mathbb{T}) = L^2(\mathbb{T})$, và $H^s(\mathbb{T}) \subseteq H^t(\mathbb{T})$ với $t < s$. Theo @thm:ltwo-riesz-fischer, $H^s(\mathbb{T})$ là tập các $f$ sao cho $((1 + n^2)^{s/2} \hat f(n))$ thuộc $\ell^2(\mathbb{Z})$, và nó là một không gian Hilbert. Với $s$ nguyên, nó là không gian các hàm có $s$ đạo hàm trong $L^2$.
 
-::: proposition prop:ltwo-sobolev-derivatives (Không gian Sobolev cấp nguyên)
+::: proposition prop:ltwo-sobolev-derivatives (Không gian Sobolev cấp nguyên) {lean="none: Mathlib has no Sobolev spaces on the circle and no characterization by absolutely continuous derivatives"}
 Cho $k \ge 1$ là một số nguyên và $f \in L^2(\mathbb{T})$. Khi đó $f \in H^k(\mathbb{T})$ khi và chỉ khi $f$ bằng hầu khắp nơi một hàm $g \in C^{k-1}(\mathbb{T})$ sao cho $g^{(k-1)}$ liên tục tuyệt đối trên $[-\pi, \pi]$ và $g^{(k)} \in L^2(\mathbb{T})$. Khi đó
 $$ \lVert f \rVert_{H^k}^2 = \sum_{j=0}^{k} \binom{k}{j} \lVert g^{(j)} \rVert_2^2 . $$ {#eq:ltwo-sobolev-norm}
 :::
@@ -32,7 +32,7 @@ Ngược lại, cho $f \in H^1(\mathbb{T})$. Khi đó $\sum n^2 |\hat f(n)|^2 < 
 
 Với cấp lớn hơn $\frac12$, các hàm của $H^s(\mathbb{T})$ là liên tục.
 
-::: theorem thm:ltwo-sobolev-embedding (Phép nhúng Sobolev trên đường tròn)
+::: theorem thm:ltwo-sobolev-embedding (Phép nhúng Sobolev trên đường tròn) {lean="none: Mathlib has no Sobolev spaces on the circle"}
 Cho $s > \frac12$ và $f \in H^s(\mathbb{T})$. Khi đó
 $$ \sum_{n \in \mathbb{Z}} |\hat f(n)| \le C_s \lVert f \rVert_{H^s} , \qquad C_s^2 = \sum_{n \in \mathbb{Z}} \frac{1}{(1 + n^2)^s} < \infty . $$
 Vậy $S_N f$ hội tụ tuyệt đối và đều tới một hàm liên tục $g$, với $g = f$ hầu khắp nơi và $|g(\theta)| \le C_s \lVert f \rVert_{H^s}$ với mọi $\theta$.

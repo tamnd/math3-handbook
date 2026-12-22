@@ -1,7 +1,7 @@
 ---
 title: "Hàm zeta và các tổng Gauss"
 source: content/N8-fourier-analysis/07-poisson-summation/05-psum-zeta.md
-source_hash: "e16e3e7d"
+source_hash: "a85280c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Tập T1 về lý thuyết số định nghĩa, với một số nguyên tố l�
 Các tổng riêng của $G(p)$, nối bằng các bước đơn vị từ $0$. (a) $p = 5$: đường đi kết thúc tại $\sqrt5 = 2.2361$ trên trục thực. (b) $p = 13$: đường đi kết thúc tại $\sqrt{13} = 3.6056$. Các bước ứng với $n$ và $p - n$ bằng nhau, nên nửa sau của đường đi lặp lại nửa đầu theo thứ tự ngược.
 :::
 
-::: proposition prop:psum-gauss-sum (Giá trị của tổng Gauss)
+::: proposition prop:psum-gauss-sum (Giá trị của tổng Gauss) {lean="none: Mathlib has the square of a Gauss sum but not the sign of the quadratic Gauss sum"}
 Với mọi số nguyên $N \ge 1$,
 $$ G(N) = \frac{(1 + i)(1 + i^{-N})}{2} \, \sqrt N . $$ {#eq:psum-gauss-sum}
 Nói riêng, với một số nguyên tố lẻ $p$, $G(p) = \sqrt p$ nếu $p \equiv 1 \pmod 4$ và $G(p) = i\sqrt p$ nếu $p \equiv 3 \pmod 4$.

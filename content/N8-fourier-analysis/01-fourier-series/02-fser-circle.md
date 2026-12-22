@@ -30,7 +30,7 @@ So $L^\infty(\mathbb{T}) \subseteq L^2(\mathbb{T}) \subseteq L^1(\mathbb{T})$. T
 
 For $a \in \mathbb{R}$ and $f$ on $\mathbb{T}$, the translate $f(\theta - a)$ is again a function on $\mathbb{T}$. By @eq:fser-shift it has the same norm in each $L^p(\mathbb{T})$.
 
-::: lemma lem:fser-translation (Continuity of translation on the circle)
+::: lemma lem:fser-translation (Continuity of translation on the circle) {lean="none: Mathlib has no continuity of translation in Lp of the circle"}
 Let $1 \le p < \infty$ and $f \in L^p(\mathbb{T})$. Then $\lVert f(\cdot - a) - f \rVert_p \to 0$ as $a \to 0$.
 :::
 

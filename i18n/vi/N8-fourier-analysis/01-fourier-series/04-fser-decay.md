@@ -1,7 +1,7 @@
 ---
 title: "Độ trơn và sự giảm dần"
 source: content/N8-fourier-analysis/01-fourier-series/04-fser-decay.md
-source_hash: "1303204c"
+source_hash: "42b9e03e"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Cộng theo $j$. Vì $f$ liên tục, các số hạng biên triệt tiêu dần
 Quy tắc này cần tính liên tục trên $\mathbb{T}$, không chỉ trên $(-\pi, \pi)$. Sóng răng cưa có $f' = 1$ trên $(-\pi, \pi)$, nên $\widehat{f'}(n) = 0$ với $n \ne 0$. Nhưng $i n \hat f(n) = i n (-1)^n i / n = (-1)^{n+1}$. Quy tắc thất bại vì sóng răng cưa có bước nhảy tại $\pi$, nên các số hạng biên trong chứng minh không triệt tiêu.
 :::
 
-::: proposition prop:fser-decay (Độ trơn cho sự giảm dần)
+::: proposition prop:fser-decay (Độ trơn cho sự giảm dần) {lean="none: the coefficients of a piecewise C1 derivative; Mathlib has the derivative rule only for smooth periodic functions and no piecewise C1 functions"}
 Cho $k \ge 1$, và cho $f \in C^{k-1}(\mathbb{T})$ với $f^{(k-1)}$ là $C^1$ từng khúc. Khi đó $\widehat{f^{(k)}}(n) = (i n)^k \hat f(n)$, và với $n \ne 0$
 $$ |\hat f(n)| \le \frac{\lVert f^{(k)} \rVert_1}{|n|^k} . $$ {#eq:fser-decay}
 Hơn nữa $\sum_n |n|^{2k} |\hat f(n)|^2 \le \lVert f^{(k)} \rVert_2^2$, nên $|n|^k \hat f(n) \to 0$ khi $|n| \to \infty$.
@@ -58,7 +58,7 @@ Vì $e^{\cos \theta}$ là $C^k$ với mọi $k$, @eq:fser-decay chặn các hệ
 
 Cận @eq:fser-decay với $k = 1$ cần một hàm liên tục. Các hàm có [[bounded-variation|biến phân bị chặn]] (@def:bv-bounded-variation) có thể có bước nhảy, và các hệ số của chúng vẫn có cấp $1/n$.
 
-::: proposition prop:fser-bounded-variation (Các hệ số của một hàm có biến phân bị chặn)
+::: proposition prop:fser-bounded-variation (Các hệ số của một hàm có biến phân bị chặn) {lean="none: Mathlib has no bound on Fourier coefficients by the variation of a function"}
 Cho $f$ có biến phân bị chặn $V$ trên $[-\pi, \pi]$. Khi đó với $n \ne 0$
 $$ |\hat f(n)| \le \frac{V}{\pi |n|} . $$ {#eq:fser-bv}
 :::

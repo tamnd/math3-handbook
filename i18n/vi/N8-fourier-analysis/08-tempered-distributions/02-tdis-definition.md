@@ -1,7 +1,7 @@
 ---
 title: "Không gian các phân bố ôn hòa"
 source: content/N8-fourier-analysis/08-tempered-distributions/02-tdis-definition.md
-source_hash: "cde689c8"
+source_hash: "3cb1e58a"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Cận này cũng chính là tính liên tục: một phiếm hàm tuyến tính 
 
 Một phân bố trên $\mathbb{R}^n$, theo nghĩa của @def:lcvx-distribution, là một phiếm hàm tuyến tính $u$ trên $C_c^\infty(\mathbb{R}^n)$ với một cận trên mỗi tập compact $K$. Với các $\varphi$ có giá trong $K$, $|u(\varphi)|$ không vượt quá một hằng số nhân với một chuẩn $p_m(\varphi) = \max_{|\beta| \le m} \sup |\partial^\beta \varphi|$. Ở đây hằng số và $m$ có thể phụ thuộc vào $K$.
 
-::: lemma lem:tdis-dense (Các hàm thử trù mật)
+::: lemma lem:tdis-dense (Các hàm thử trù mật) {lean="none: Mathlib has no density of test functions in the Schwartz space"}
 Cho $\chi \in C_c^\infty(\mathbb{R}^n)$ với $\chi = 1$ trên hình cầu đơn vị, và cho $\varphi \in \mathcal{S}(\mathbb{R}^n)$. Khi đó $\varphi_R(x) = \chi(x/R) \, \varphi(x)$ dần tới $\varphi$ trong $\mathcal{S}(\mathbb{R}^n)$ khi $R \to \infty$.
 :::
 

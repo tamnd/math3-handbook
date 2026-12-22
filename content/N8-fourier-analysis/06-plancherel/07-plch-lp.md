@@ -6,7 +6,7 @@ We now have two bounds for the transform. For $f \in L^1(\mathbb{R}^n)$, $\lVert
 
 A function $f \in L^p(\mathbb{R}^n)$ with $1 < p < 2$ has a transform. Split $f = f_1 + f_2$, where $f_1 = f \mathbf{1}_{\{|f| > 1\}}$ and $f_2 = f \mathbf{1}_{\{|f| \le 1\}}$. Then $|f_1| \le |f|^p$ and $|f_2|^2 \le |f|^p$, so $f_1 \in L^1$ and $f_2 \in L^2$, and we set $\mathcal{F} f = \hat f_1 + \mathcal{F} f_2$. Another splitting gives the same function, because the two definitions agree on $L^1 \cap L^2$ by part 2 of @thm:plch-plancherel. The next theorem says how large $\mathcal{F} f$ is.
 
-::: theorem thm:plch-hausdorff-young (Hausdorff-Young inequality)
+::: theorem thm:plch-hausdorff-young (Hausdorff-Young inequality) {lean="none: Mathlib has no Riesz-Thorin interpolation and no Hausdorff-Young inequality"}
 Let $1 \le p \le 2$ and $f \in L^p(\mathbb{R}^n)$. Then $\mathcal{F} f \in L^{p'}(\mathbb{R}^n)$ and
 $$ \lVert \mathcal{F} f \rVert_{p'} \le \lVert f \rVert_p . $$
 :::

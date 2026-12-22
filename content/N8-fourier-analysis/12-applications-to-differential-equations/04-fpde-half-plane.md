@@ -15,7 +15,7 @@ N5 wrote $Q_y$ for this kernel. We have $P_y > 0$, $\int P_y = \hat P_y(0) = 1$ 
 The Poisson kernel for the half-plane at the heights $y = 0.1$, $0.5$ and $1$. The values at $x = 0$ are $\frac{1}{\pi y} = 3.183$, $0.637$ and $0.318$, and each area is $1$.
 :::
 
-::: theorem thm:fpde-half-plane (The Dirichlet problem in the half-plane)
+::: theorem thm:fpde-half-plane (The Dirichlet problem in the half-plane) {lean="none: Mathlib has no Poisson integral for the half-plane"}
 1. Let $f$ be bounded and continuous on $\mathbb{R}$. Then $u(x, y) = (P_y * f)(x)$ is harmonic on $U$ with $|u| \le \sup |f|$, and $u(x, y) \to f(x_0)$ as $(x, y) \to (x_0, 0)$. It is the only bounded harmonic function on $U$ with these boundary values.
 2. Let $f \in L^p(\mathbb{R})$ with $1 \le p < \infty$. Then $u(x, y) = (P_y * f)(x)$ is harmonic on $U$, $\lVert u(\cdot, y) \rVert_p \le \lVert f \rVert_p$, and $u(\cdot, y) \to f$ in $L^p$ as $y \to 0$.
 3. For $f \in L^2(\mathbb{R})$ we have $\mathcal{F} u(\cdot, y) = e^{-2\pi y|\xi|} \mathcal{F} f$.
@@ -46,7 +46,7 @@ A harmonic function stays harmonic after a holomorphic change of variable.
 On $U$ a real harmonic $u$ is the real part of a holomorphic function $u + iv$. What are the boundary values of $v$? Let
 $$ \tilde P_y(x) = \frac1\pi \, \frac{x}{x^2 + y^2} , \qquad \text{so that} \qquad P_y(x) + i \tilde P_y(x) = \frac{i}{\pi z} , \quad z = x + iy . $$
 
-::: proposition prop:fpde-conjugate (The Hilbert transform as a boundary value)
+::: proposition prop:fpde-conjugate (The Hilbert transform as a boundary value) {lean="none: Mathlib has no Hilbert transform and no conjugate Poisson kernel"}
 Let $f \in L^2(\mathbb{R})$ be real, $u(\cdot, y) = P_y * f$ and $v(\cdot, y) = \tilde P_y * f$. Then $u + iv$ is holomorphic on $U$, $v(\cdot, y) = P_y * (Hf)$, and $v(\cdot, y) \to Hf$ in $L^2$ as $y \to 0$.
 :::
 

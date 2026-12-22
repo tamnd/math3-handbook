@@ -12,7 +12,7 @@ at each $\theta$ where the integral converges absolutely.
 
 By @eq:fser-shift, $f * g$ has the period $2\pi$, and the integral may run over any interval of length $2\pi$.
 
-::: theorem thm:fser-convolution (Convolution on the circle)
+::: theorem thm:fser-convolution (Convolution on the circle) {lean="none: Mathlib has no convolution on the circle and no transform of a convolution of coefficients"}
 Let $f, g, k \in L^1(\mathbb{T})$.
 
 1. The integral @eq:fser-convolution converges absolutely for almost every $\theta$, and $\lVert f * g \rVert_1 \le \lVert f \rVert_1 \lVert g \rVert_1$.
