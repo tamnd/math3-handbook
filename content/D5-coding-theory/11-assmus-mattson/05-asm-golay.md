@@ -58,7 +58,7 @@ The supports of the words of weight 6 of the ternary code $\mathcal{G}_{12}$ for
 The code is self-dual with $d = 6$ and the nonzero weights $6, 9, 12$ (@prop:macw-golay-weights). For $t = 5$ only the weight 6 is at most $12 - 5 = 7$. So $s = 1 = d - t$. In @eq:asm-v0 with $q = 3$ the left side is $w - \lfloor (w + 1)/2 \rfloor = \lfloor w/2 \rfloor$, which is less than 6 for $w \le 11$. So $v_0 = 11$, and @prop:asm-qary gives a 5-design from the weight 6. Each support belongs to two words, so $b = 264/2 = 132$ and $\lambda = 132 \cdot 6 / \binom{12}{5} = 1$.
 :::
 
-The weight 9 gives $440/2 = 220 = \binom{12}{9}$ blocks, which are all sets of nine positions. The weight 12 is above $v_0$, and its 24 words have one support. If we remove a point from $S(5, 6, 12)$, we get an $S(4, 5, 11)$.
+The weight 9 gives $440/2 = 220 = \binom{12}{9}$ blocks, which are all sets of nine positions. The weight 12 is above $v_0$, and its 24 words have one support. If we remove the last point from $S(5, 6, 12)$, we get an $S(4, 5, 11)$ with 66 blocks. They are the supports of the words of weight 5 of $\mathcal{G}_{11}$, since $\mathcal{G}_{12}$ has no word of weight 5, so that the added letter of such a word is not 0.
 
 ::: example ex:asm-hamming-family (Two infinite families)
 Let $r \ge 2$ and $n = 2^r - 1$. The nonzero words of the dual of $\operatorname{Ham}(r, 2)$ all have the weight $2^{r-1}$ (@thm:hgol-simplex-weights). So $s \le 1 = d - t$ for $t = 2$, and the words of each nonzero weight form a 2-design. Two words of weight 3 share at most one position, so the weight 3 gives an $S(2, 3, 2^r - 1)$.
