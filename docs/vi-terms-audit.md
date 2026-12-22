@@ -2275,6 +2275,19 @@ A7 Chapter 2 (localization) and the G6 front and back matter chose these words. 
 
 ### 5.13 Lie algebras (A9)
 
+A9 Chapter 1 (Lie algebras and examples) chose these words. The registry gives đại số Lie trên một trường, hằng số cấu trúc, đại số Lie abel, đại số Lie tuyến tính tổng quát, đại số Lie tuyến tính đặc biệt, đại số Lie trực giao, đại số Lie symplectic, đại số Lie Heisenberg, đại số Lie con, iđêan Lie, đại số Lie thương, tâm của đại số Lie, đại số dẫn xuất, đại số Lie đơn, đồng cấu đại số Lie, phép suy dẫn của đại số Lie, phép suy dẫn trong, biểu diễn phụ hợp, biểu diễn của đại số Lie, môđun Lie and môđun Lie bất khả quy.
+
+| English | Vietnamese |
+|---|---|
+| commutator of matrices; group commutator | hoán tử; hoán tử nhóm |
+| anticommutative; associative algebra | phản giao hoán; đại số kết hợp |
+| classical algebras; tangent vector | các đại số cổ điển; vectơ tiếp xúc |
+| skew-symmetric; alternating | phản đối xứng; thay phiên |
+| natural module; trivial module; dual module | môđun tự nhiên; môđun tầm thường; môđun đối ngẫu |
+| pure tensor; dual basis | tensor thuần; cơ sở đối ngẫu |
+| universal enveloping algebra; universal cover | đại số bao phổ dụng; phủ phổ dụng |
+| infinitesimal transformation | phép biến đổi vô cùng bé |
+
 A9 Chapter 3 (solvable and nilpotent algebras) chose these words. The registry gives dãy dẫn xuất của đại số Lie, đại số Lie giải được, căn của đại số Lie, dãy tâm dưới của đại số Lie, đại số Lie lũy linh, phần tử ad-lũy linh, định lý Engel, định lý Lie and đại số Lie nửa đơn.
 
 | English | Vietnamese |
