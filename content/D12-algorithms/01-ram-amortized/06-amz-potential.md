@@ -11,6 +11,9 @@ A potential is a function $\Phi$ from the states of a data structure to the real
 $$ \hat{c}_i = c_i + \Phi(D_i) - \Phi(D_{i-1}) . $$
 :::
 
+::: lean def:amz-potential
+:::
+
 An operation that raises the potential pays more than its cost, and the rise is a saving. An operation that lowers the potential is paid in part by the drop. The theorem says that these amortized costs are amortized costs in the sense of @def:amz-amortized-cost.
 
 ::: theorem thm:amz-potential-method (The potential method)
@@ -20,6 +23,9 @@ $$ \sum_{i=1}^{m} c_i = \sum_{i=1}^{m} \hat{c}_i - \Phi(D_m) \le \sum_{i=1}^{m} 
 
 ::: proof
 Add the equations $c_i = \hat{c}_i - \Phi(D_i) + \Phi(D_{i-1})$ for $i = 1, \dots, m$. The potentials telescope, and the sum of the $c_i$ is $\sum \hat{c}_i - \Phi(D_m) + \Phi(D_0)$. Now use $\Phi(D_0) = 0$ and $\Phi(D_m) \geq 0$.
+:::
+
+::: lean thm:amz-potential-method
 :::
 
 So the work of the method is to choose $\Phi$. A good potential is large when the structure is close to an expensive operation, and the expensive operation lowers it.
@@ -53,6 +59,9 @@ Let $n$ and $c$ be the values before the operation. We use one fact: if $f$ chan
 4. Delete with halving. Write $n' = n - 1$ for the number of items after the delete, so $4n' < c$, and the cost is $1 + n'$. If $c = 1$, then $n' = 0$, $\Phi$ falls from 1 to 0, and $\hat{c} = 0$. Otherwise $c$ is a power of 2 with $c \geq 2$, and $c \geq 2n' + 2$. Before, $\Phi = c/2 - n' - 1$. After, the capacity is $c/2 > 4n'/2$, so $\Phi = c/4 - n'$. Then $\hat{c} = 1 + n' + c/4 - n' - c/2 + n' + 1 = 2 + n' - c/4 < 2$, since $4n' < c$.
 
 The bound $3m$ follows from @thm:amz-potential-method.
+:::
+
+::: lean prop:amz-shrinking-array
 :::
 
 @fig:amz-potential shows a run of 9 appends, 7 deletes and 7 appends. The potential climbs before each copy and drops at it, and the amortized costs never exceed 3. Here is the delete in Go:

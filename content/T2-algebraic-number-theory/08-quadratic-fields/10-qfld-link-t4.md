@@ -6,11 +6,11 @@ This section is for the readers of T4, the volume on elliptic curves. The later 
 
 ## Ideal classes as elliptic curves {#sec:qfld-link-curves link=T4}
 
-Let $d < 0$ be a fundamental discriminant. An ideal $\mathfrak{a}$ is a lattice in $\mathbb{C}$, and the quotient $\mathbb{C}/\mathfrak{a}$ is a torus. It is the group of complex points of an elliptic curve. Two lattices give isomorphic curves when one is a complex multiple of the other. Suppose that $\mathfrak{b} = \lambda\mathfrak{a}$ with $\lambda \in \mathbb{C}$. Then $\lambda$ is a quotient of two elements of $K$, so $\lambda \in K^\times$. So the isomorphism classes of the curves $\mathbb{C}/\mathfrak{a}$ are the $h(d)$ ideal classes.
+Let $d < 0$ be a fundamental discriminant. An ideal $\mathfrak{a}$ is a lattice in $\mathbb{C}$, and the quotient $\mathbb{C}/\mathfrak{a}$ is a torus. It is the group of complex points of an elliptic curve. Two lattices give isomorphic curves exactly when one is a complex multiple of the other. Suppose that $\mathfrak{b} = \lambda\mathfrak{a}$ with $\lambda \in \mathbb{C}$. Then $\lambda$ is a quotient of two elements of $K$, so $\lambda \in K^\times$. So the isomorphism classes of the curves $\mathbb{C}/\mathfrak{a}$ are the $h(d)$ ideal classes.
 
 These curves have more maps to themselves than others. For $\alpha \in \mathcal{O}_K$ we have $\alpha\mathfrak{a} \subseteq \mathfrak{a}$, so the multiplication by $\alpha$ acts on $\mathbb{C}/\mathfrak{a}$. This is called complex multiplication. A torus $\mathbb{C}/(\mathbb{Z} + \mathbb{Z}\tau)$ has only the multiplications by integers, unless $\tau$ is a root of a quadratic equation with integer coefficients.
 
-In the coordinate $\tau$ of the upper half plane, the class of $[a, b, c]$ is the point $\tau = (-b + \sqrt d)/(2a)$, and a reduced form is a point in the region of @fig:qfld-shapes. That region is the fundamental domain of $\mathrm{SL}_2(\mathbb{Z})$ in T4.
+In the coordinate $\tau$ of the upper half plane, the class of $[a, b, c]$ is the point $\tau = (-b + \sqrt d)/(2a)$. This is $-\theta'$ for the root $\theta$ of @eq:qfld-root. So the lattice $\mathbb{Z} + \mathbb{Z}\tau$ belongs to the conjugate ideal, whose class is the inverse of the class of $[a, b, c]$. Each class still occurs one time. A reduced form is a point in the region of @fig:qfld-shapes. That region is the fundamental domain of $\mathrm{SL}_2(\mathbb{Z})$ in T4.
 
 ## Why class number 1 gives a rational value
 

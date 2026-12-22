@@ -1,7 +1,7 @@
 ---
 title: "Định lý Akra-Bazzi"
 source: content/D12-algorithms/03-divide-conquer/03-dac-akra-bazzi.md
-source_hash: "0d5988d4"
+source_hash: "5a46648f"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ T(x) = \sum_{i=1}^{k} a_i T(b_i x) + g(x) \qquad \text{với } x > x_0 .
 $$
 :::
 
+::: lean def:dac-akra-bazzi-recurrence
+:::
+
 Điều kiện $x_0 \ge 1/b_i$ làm cho $b_i x \ge 1$ với $x > x_0$, để hệ thức truy hồi chỉ dùng các giá trị của $T$ trên $[1, \infty)$. Hàm $g$ không được thay đổi quá nhanh, theo nghĩa sau.
 
 ::: definition def:dac-polynomial-growth (Tăng trưởng đa thức)
@@ -26,6 +29,9 @@ Một hàm $g$ từ $[1, \infty)$ vào $[0, \infty)$ có tăng trưởng đa th�
 $$
 c_1 g(x) \le g(u) \le c_2 g(x) \qquad \text{khi } x \ge x_1 \text{ và } bx \le u \le x .
 $$
+:::
+
+::: lean def:dac-polynomial-growth
 :::
 
 Mỗi hàm $x^c (\log x)^d$ với $c \ge 0$ và $d \ge 0$ có tăng trưởng đa thức, và mỗi hằng số dương cũng vậy. Hàm $2^x$ thì không, vì $2^{x/2}/2^x = 2^{-x/2}$ dần tới 0.

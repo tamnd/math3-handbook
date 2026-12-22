@@ -1,7 +1,7 @@
 ---
 title: "Cận Singleton"
 source: content/D5-coding-theory/04-bounds/02-cbd-singleton.md
-source_hash: "9d6b8b3e"
+source_hash: "36d5f104"
 translator: agent
 reviewed_by: ""
 ---

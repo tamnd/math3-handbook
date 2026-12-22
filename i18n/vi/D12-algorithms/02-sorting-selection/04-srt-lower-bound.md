@@ -1,7 +1,7 @@
 ---
 title: "Cận dưới cho các thuật toán sắp xếp dựa trên so sánh"
 source: content/D12-algorithms/02-sorting-selection/04-srt-lower-bound.md
-source_hash: "09cec677"
+source_hash: "d2651e0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$
 Hàm $f(x) = x \log_2 x$ lồi trên $x > 0$, vì $f''(x) = 1/(x \ln 2) > 0$. Vậy $f(N_1) + f(N_2) \ge 2 f(N/2) = N \log_2 N - N$, và $D(T) \ge N \log_2 N$.
 
 Với khẳng định thứ hai, xóa khỏi cây quyết định mỗi lá mà không đầu vào nào tới, rồi xóa mỗi nút trong không có lá nào bên dưới. Độ sâu của các lá còn lại không đổi. Cây mới có đúng $N = n!$ lá, mỗi lá cho một thứ tự của các khóa. Số phép so sánh trung bình là $D(T)/N \ge \log_2 N = \log_2 n!$.
+:::
+
+::: lean thm:srt-average-lower-bound
 :::
 
 @fig:srt-decision-average cho thấy cây của sắp xếp chèn trên ba khóa. Sáu lá của nó có độ sâu trung bình $16/6 \approx 2.67$, và $\log_2 6 \approx 2.58$. Cận $N \log_2 N$ chỉ đạt được khi $N$ là một lũy thừa của 2 và mọi lá có cùng độ sâu.

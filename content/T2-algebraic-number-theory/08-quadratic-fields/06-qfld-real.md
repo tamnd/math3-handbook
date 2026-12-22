@@ -35,7 +35,7 @@ A form $[a, b, c]$ of discriminant $d > 0$ is reduced exactly when $\theta\theta
 :::
 
 ::: proof
-We have $\theta\theta' = c/a$, so $ac < 0$ means $\theta\theta' < 0$, and also $\lvert b \rvert < \sqrt d$. Let this hold. Then $\lvert \theta \rvert = (\sqrt d + b)/(2\lvert a \rvert)$ and $\lvert \theta' \rvert = (\sqrt d - b)/(2\lvert a \rvert)$, and the second equivalence follows from these values. Moreover
+We have $\theta\theta' = c/a$, so $ac < 0$ means $\theta\theta' < 0$, and also $\lvert b \rvert < \sqrt d$. Let this hold. Then $\lvert \theta \rvert = (\sqrt d + b)/(2\lvert a \rvert)$ and $\lvert \theta' \rvert = (\sqrt d - b)/(2\lvert a \rvert)$, so the inequalities $\lvert \theta \rvert > 1 > \lvert \theta' \rvert$ become $0 < \sqrt d - b < 2\lvert a \rvert < \sqrt d + b$. Conversely, these last inequalities give $b < \sqrt d$ and $b > 0$. So $b^2 < d$ and $ac < 0$, and the same values of $\lvert \theta \rvert$ and $\lvert \theta' \rvert$ give the second equivalence. For the first one we compute
 $$ (\lvert \theta \rvert - 1)(1 - \lvert \theta' \rvert) = \lvert \theta \rvert + \lvert \theta' \rvert - 1 - \lvert \theta\theta' \rvert = \frac{\sqrt d - \lvert a \rvert - \lvert c \rvert}{\lvert a \rvert} . $$
 So $\lvert \theta \rvert > 1 > \lvert \theta' \rvert$ means that $\lvert \theta \rvert > \lvert \theta' \rvert$ and $\sqrt d > \lvert a \rvert + \lvert c \rvert$. The first condition is $b > 0$. The second one is $b^2 - 4ac > (a - c)^2$, that is, $b^2 > (a + c)^2$. Together they say $b > \lvert a + c \rvert$.
 :::

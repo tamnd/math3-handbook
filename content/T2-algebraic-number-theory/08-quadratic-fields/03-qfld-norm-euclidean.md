@@ -6,7 +6,7 @@ In $\mathbb{Z}[i]$ one divides with remainder, and unique factorization follows.
 
 ## Units
 
-For $d < 0$ the units are few. A unit has norm $1$, so it lies on the unit circle. By @ex:nfld-quadratic-units the group $\mathcal{O}_K^\times$ has $6$ elements for $d = -3$ and $4$ elements for $d = -4$. For every other $d < 0$ it is $\{1, -1\}$. Indeed the integers on the unit circle are the solutions of $x^2 + \lvert d \rvert y^2 = 4$, and for $\lvert d \rvert > 4$ this needs $y = 0$. Real fields have infinitely many units (@sec:qfld-real).
+For $d < 0$ the units are few. A unit has norm $1$, so it lies on the unit circle. The integers on the unit circle are the numbers $(x + y\sqrt d)/2$ with $x^2 + \lvert d \rvert y^2 = 4$. This equation has $6$ solutions for $d = -3$ and $4$ solutions for $d = -4$. For every other $d < 0$ we have $\lvert d \rvert > 4$, so $y = 0$, and the units are $1$ and $-1$. All these units are the roots of unity of @ex:nfld-quadratic-units. Real fields have infinitely many units (@sec:qfld-real).
 
 ## Division for the norm
 

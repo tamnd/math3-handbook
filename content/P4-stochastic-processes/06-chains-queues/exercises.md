@@ -111,7 +111,7 @@ Consider the pure birth chain on $\{1, 2, \ldots\}$ with the rates $n^2$. At the
 ::: exercise exr:ctq-jackson {level=4 source=jackson1957}
 Let a Jackson network satisfy the hypotheses of @prop:ctq-jackson, and let it be stationary.
 
-1. Show that the reversed chain is the chain of the Jackson network with the rates $\hat \alpha_i$, $\hat r_{ij}$, and that this network is open.
+1. Show that the reversed chain is the chain of the Jackson network with the parameters $\hat \alpha_i$, $\hat r_{ij}$, and that this network is open.
 2. Let $D^i_t$ be the number of customers who leave the network from station $i$ in $(0, t]$. Show that $D^1, \ldots, D^N$ are independent Poisson processes with the rates $\lambda_i r_{i0}$, and that their values up to $t$ are independent of $X_t$.
 3. In the network of @ex:ctq-jackson all outside rates are multiplied by the same factor $\gamma$. For which $\gamma$ does @prop:ctq-jackson apply? Which stations are the first to reach their limit?
 :::

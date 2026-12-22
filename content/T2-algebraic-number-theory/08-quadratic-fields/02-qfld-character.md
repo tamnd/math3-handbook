@@ -39,13 +39,13 @@ $$ \chi_d(p) = \begin{cases} 1 & \text{if } p \text{ splits in } K, \\ -1 & \tex
 It is also called the **Kronecker symbol** of $d$.
 :::
 
-The definition looks at one prime after the other. Reciprocity turns it into a table. For the prime discriminants we define functions $\kappa$ on the positive integers $n$ by Jacobi symbols:
-$$ \kappa_{q^*}(n) = \left(\frac{n}{q}\right), \qquad \kappa_{-4}(n) = \left(\frac{-1}{n}\right), \quad \kappa_8(n) = \left(\frac{2}{n}\right), \quad \kappa_{-8}(n) = \left(\frac{-2}{n}\right) , $$ {#eq:qfld-prime-characters}
-where the last three are for odd $n$, and are $0$ for even $n$. Each of them is multiplicative. By @prop:rcp-jacobi-rules, $\kappa_{q^*}(n)$ depends on $n$ modulo $q$. The value $\kappa_{-4}(n)$ is $1$ for $n \equiv 1$ and $-1$ for $n \equiv 3 \pmod 4$. The function $\kappa_8$ is $1$ on the classes $1, 7$ modulo $8$, and $\kappa_{-8}$ is $1$ on the classes $1, 3$. On the other odd classes they are $-1$.
+The definition looks at one prime after the other. Reciprocity turns it into a table. For the prime discriminants we define functions $\nu$ on the positive integers $n$ by Jacobi symbols:
+$$ \nu_{q^*}(n) = \left(\frac{n}{q}\right), \qquad \nu_{-4}(n) = \left(\frac{-1}{n}\right), \quad \nu_8(n) = \left(\frac{2}{n}\right), \quad \nu_{-8}(n) = \left(\frac{-2}{n}\right) , $$ {#eq:qfld-prime-characters}
+where the last three are for odd $n$, and are $0$ for even $n$. Each of them is multiplicative. By @prop:rcp-jacobi-rules, $\nu_{q^*}(n)$ depends on $n$ modulo $q$. The value $\nu_{-4}(n)$ is $1$ for $n \equiv 1$ and $-1$ for $n \equiv 3 \pmod 4$. The function $\nu_8$ is $1$ on the classes $1, 7$ modulo $8$, and $\nu_{-8}$ is $1$ on the classes $1, 3$. On the other odd classes they are $-1$.
 
 ::: theorem thm:qfld-character (The character is periodic)
 Let $d = d_1 \cdots d_t$ be a fundamental discriminant with its prime discriminants. Then for all $n \geq 1$
-$$ \chi_d(n) = \kappa_{d_1}(n) \cdots \kappa_{d_t}(n) . $$ {#eq:qfld-character-product}
+$$ \chi_d(n) = \nu_{d_1}(n) \cdots \nu_{d_t}(n) . $$ {#eq:qfld-character-product}
 So $\chi_d(n)$ depends only on $n$ modulo $\lvert d \rvert$, and it is $0$ exactly when $\gcd(n, d) > 1$. For positive $n$ and $n'$ with $n + n' \equiv 0 \pmod{\lvert d \rvert}$ we have $\chi_d(n') = \chi_d(n)$ if $d > 0$, and $\chi_d(n') = -\chi_d(n)$ if $d < 0$.
 :::
 
@@ -54,17 +54,17 @@ Both sides of @eq:qfld-character-product are multiplicative and are $1$ at $n = 
 
 Let $p \nmid d$ be odd. Then $p$ splits exactly when $d$ is a square modulo $p$. So $\chi_d(p)$ is the Legendre symbol $\left(\frac dp\right) = \prod_i \left(\frac{d_i}{p}\right)$. For $d_i = -4, 8, -8$ the factor is $\left(\frac{-1}{p}\right)$, $\left(\frac{2}{p}\right)$ or $\left(\frac{-2}{p}\right)$, because $4$ is a square. For $d_i = q^*$ we use @thm:rcp-jacobi-reciprocity and $\left(\frac{-1}{p}\right) = (-1)^{(p-1)/2}$:
 $$ \left(\frac{q^*}{p}\right) = \left(\frac{-1}{p}\right)^{(q-1)/2}\left(\frac qp\right) = (-1)^{\frac{p-1}{2} \cdot \frac{q-1}{2}}\left(\frac qp\right) = \left(\frac pq\right) . $$
-In every case the factor is $\kappa_{d_i}(p)$.
+In every case the factor is $\nu_{d_i}(p)$.
 
-Let $p = 2$ and let $d$ be odd. Then $2$ splits for $d \equiv 1 \pmod 8$ and is inert for $d \equiv 5 \pmod 8$. In the first case $\lvert d \rvert \equiv \pm 1 \pmod 8$, and in the second case $\lvert d \rvert \equiv \pm 3 \pmod 8$. So $\chi_d(2)$ is the Jacobi symbol $\left(\frac{2}{\lvert d \rvert}\right) = \prod_{q \mid d}\left(\frac 2q\right) = \prod_i \kappa_{d_i}(2)$. This proves @eq:qfld-character-product.
+Let $p = 2$ and let $d$ be odd. Then $2$ splits for $d \equiv 1 \pmod 8$ and is inert for $d \equiv 5 \pmod 8$. In the first case $\lvert d \rvert \equiv \pm 1 \pmod 8$, and in the second case $\lvert d \rvert \equiv \pm 3 \pmod 8$. So $\chi_d(2)$ is the Jacobi symbol $\left(\frac{2}{\lvert d \rvert}\right) = \prod_{q \mid d}\left(\frac 2q\right) = \prod_i \nu_{d_i}(2)$. This proves @eq:qfld-character-product.
 
-The function $\kappa_{d_i}(n)$ depends on $n$ modulo $\lvert d_i \rvert$ and is $0$ exactly when $\gcd(n, d_i) > 1$, so the second claim follows. For the last claim let $n + n'$ be a multiple of $\lvert d \rvert$. Then $\kappa_{q^*}(n') = \left(\frac{-1}{q}\right)\kappa_{q^*}(n)$, and the sign is the sign of $q^*$. From the tables modulo $4$ and $8$, the sign is $-1$ for $\kappa_{-4}$ and $\kappa_{-8}$ and $1$ for $\kappa_8$. So it is always the sign of $d_i$, and the product of these signs is the sign of $d$.
+The function $\nu_{d_i}(n)$ depends on $n$ modulo $\lvert d_i \rvert$ and is $0$ exactly when $\gcd(n, d_i) > 1$, so the second claim follows. For the last claim let $n + n'$ be a multiple of $\lvert d \rvert$. Then $\nu_{q^*}(n') = \left(\frac{-1}{q}\right)\nu_{q^*}(n)$, and the sign is the sign of $q^*$. From the tables modulo $4$ and $8$, the sign is $-1$ for $\nu_{-4}$ and $\nu_{-8}$ and $1$ for $\nu_8$. So it is always the sign of $d_i$, and the product of these signs is the sign of $d$.
 :::
 
-From now on we write $\chi_{d_i}$ for $\kappa_{d_i}$. This agrees with @def:qfld-character, since for $t = 1$ the theorem says that $\chi_{d_1} = \kappa_{d_1}$. So $\chi_d = \chi_{d_1} \cdots \chi_{d_t}$.
+From now on we write $\chi_{d_i}$ for $\nu_{d_i}$. This agrees with @def:qfld-character, since for $t = 1$ the theorem says that $\chi_{d_1} = \nu_{d_1}$. So $\chi_d = \chi_{d_1} \cdots \chi_{d_t}$.
 
 ::: example ex:qfld-chi-23 (The field $\mathbb{Q}(\sqrt{-23})$)
-Here $\chi_{-23}(n) = \left(\frac{n}{23}\right)$. The value is $1$ on the squares modulo $23$, which are the classes $1, 2, 3, 4, 6, 8, 9, 12, 13, 16, 18$. So $2$, $3$ and $13$ split, $5$ and $7$ are inert, and $23$ is ramified. The prime $47 \equiv 1$ splits, and the prime $1009 = 43 \cdot 23 + 20$ is inert. In @fig:qfld-character opposite points have opposite signs, because $d < 0$.
+Here $\chi_{-23}(n) = \left(\frac{n}{23}\right)$. The value is $1$ on the squares modulo $23$, which are the classes $1, 2, 3, 4, 6, 8, 9, 12, 13, 16, 18$. So $2$, $3$ and $13$ split, $5$ and $7$ are inert, and $23$ is ramified. The prime $47 \equiv 1$ splits, and the prime $1009 = 43 \cdot 23 + 20$ is inert. In @fig:qfld-character the points $n$ and $23 - n$ have opposite signs, because $d < 0$.
 :::
 
 ::: figure fig:qfld-character {fig=t2-qfld-character width=0.62}

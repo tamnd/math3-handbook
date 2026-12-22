@@ -68,6 +68,9 @@ Let $T(n)$ be defined for all $n \ge 1$ and nondecreasing, and let it satisfy th
 We leave the proof to @exr:asy-master-all-n.
 :::
 
+::: lean cor:asy-master-all-n
+:::
+
 In practice you often check that $T$ is nondecreasing directly from the algorithm. A larger input never needs fewer steps in the worst case for binary search, for instance, since the interval of a longer list is never shorter.
 
 ::: pitfall pit:asy-master-not-all (Not every recurrence fits)

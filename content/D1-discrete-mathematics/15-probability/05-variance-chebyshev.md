@@ -12,6 +12,9 @@ $$ \operatorname{Var}(X) = \mathbb{E}\bigl[(X - \mu)^2\bigr] = \sum_{\omega \in 
 Its square root is the standard deviation of $X$.
 :::
 
+::: lean def:variance-finite
+:::
+
 The variance is a sum of nonnegative terms, so $\operatorname{Var}(X) \ge 0$. It is 0 exactly when $X$ equals $\mu$ at every outcome of positive weight. The standard deviation has the same unit as $X$; the variance is easier to compute.
 
 ::: proposition prop:dp-variance-rules (Rules for the variance)
@@ -28,6 +31,9 @@ Part 1: expand the square, $(X - \mu)^2 = X^2 - 2\mu X + \mu^2$, and use lineari
 Part 3: let $\nu = \mathbb{E}[Y]$. Then $X + Y$ minus its mean is $(X - \mu) + (Y - \nu)$, and
 $$ \operatorname{Var}(X + Y) = \operatorname{Var}(X) + \operatorname{Var}(Y) + 2 \, \mathbb{E}\bigl[(X - \mu)(Y - \nu)\bigr] . $$
 The random variables $X - \mu$ and $Y - \nu$ are independent, since each event $\{X - \mu = s\}$ is an event $\{X = s + \mu\}$. By @prop:dp-product-mean the last expectation is $\mathbb{E}[X - \mu] \, \mathbb{E}[Y - \nu] = 0 \cdot 0$.
+:::
+
+::: lean prop:dp-variance-rules
 :::
 
 The proof of part 3 uses only that $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ for each pair. So the variance of a sum of pairwise independent random variables is the sum of their variances.
@@ -47,6 +53,9 @@ $$ \mathbb{P}(X \ge a) \le \frac{\mathbb{E}[X]}{a} . $$
 
 ::: proof
 Let $A = \{X \ge a\}$. At each outcome $X \ge a \chi_A$: on $A$ the right side is $a \le X$, and off $A$ it is $0 \le X$. Each term of the sum for $\mathbb{E}[X]$ is at least the term for $a \chi_A$, so $\mathbb{E}[X] \ge a \, \mathbb{E}[\chi_A] = a \, \mathbb{P}(A)$.
+:::
+
+::: lean prop:dp-markov
 :::
 
 ::: theorem thm:chebyshev-finite (Chebyshev's inequality)

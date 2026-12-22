@@ -1,7 +1,7 @@
 ---
 title: Đồ thị con và đồ thị bù
 source: content/D1-discrete-mathematics/09-graphs/05-subgraphs-complements.md
-source_hash: "45a3842c"
+source_hash: "cd7c010e"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Một đồ thị con giữ lại một số đỉnh và một số cạnh, và 
 Cho $G = (V, E)$ là một đồ thị và $S \subseteq V$. **Đồ thị con cảm sinh** bởi $S$ là đồ thị $G[S]$ có tập đỉnh $S$ và có các cạnh là mọi cạnh của $G$ có cả hai đầu mút thuộc $S$.
 :::
 
+::: lean def:induced-subgraph
+:::
+
 Vậy $G[S]$ là đồ thị con lớn nhất của $G$ có tập đỉnh $S$: nó giữ lại mọi cạnh có thể giữ. Một đồ thị con $H$ của $G$ là một [đồ thị con cảm sinh]{.idx} khi $H = G[V(H)]$. @fig:subgraph-induced cho thấy sự khác nhau.
 
 ::: figure fig:subgraph-induced {fig=d1-subgraph-induced width=1.0}
@@ -41,6 +44,9 @@ $K_4$ có bao nhiêu đồ thị con bao trùm? Một đồ thị con bao trùm 
 
 ::: definition def:complement-graph (Đồ thị bù)
 **Đồ thị bù** của đồ thị $G = (V, E)$ là đồ thị $\overline{G}$ có cùng tập đỉnh $V$, trong đó hai đỉnh khác nhau kề nhau khi và chỉ khi chúng không kề nhau trong $G$.
+:::
+
+::: lean def:complement-graph
 :::
 
 Các cạnh của $G$ và của $\overline{G}$ gộp lại là tất cả $\binom{n}{2}$ cặp đỉnh, và không cặp nào thuộc cả hai. Do đó

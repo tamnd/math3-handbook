@@ -28,6 +28,9 @@ $$ P(G, k) = P(G - e, k) - P(G / e, k) . $$ {#eq:vcol-deletion-contraction}
 Let $e = uv$. The proper colorings of $G - e$ split into two groups. In the first group, $u$ and $v$ have different colors. These are the proper colorings of $G$. In the second group, $u$ and $v$ have the same color. Such a coloring gives a proper coloring of $G/e$, with the common color on the merged vertex. Each proper coloring of $G/e$ comes from exactly one coloring in this group. So $P(G - e, k) = P(G, k) + P(G/e, k)$.
 :::
 
+::: lean thm:vcol-deletion-contraction
+:::
+
 The graphs on the right have fewer edges. A graph with no edges has $k^n$ colorings, so induction on the edges shows that $P(G, k)$ is a polynomial in $k$. @fig:vcol-deletion-contraction applies the recursion to $C_4$.
 
 ::: figure fig:vcol-deletion-contraction {fig=d3-vcol-deletion-contraction width=0.9}

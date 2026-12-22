@@ -10,10 +10,16 @@ A partition of a set $A$ is a set of nonempty blocks that are pairwise disjoint 
 Let $n, k \ge 0$ be integers. A partition of $[n]$ into $k$ blocks is a [[partition]] of $[n]$ with exactly $k$ blocks. We write it as a word with bars: each block lists its elements in increasing order, and the blocks follow in the order of their least elements.
 :::
 
+::: lean def:set-partition
+:::
+
 So $13|24$ is the partition $\{\{1, 3\}, \{2, 4\}\}$ of $[4]$ into two blocks, and $1|2|34$ has three blocks. With these rules each partition has exactly one word. For $n = 0$ the empty set has exactly one partition, the empty set of blocks, and it has $k = 0$ blocks.
 
 ::: definition def:stirling-second (Stirling numbers of the second kind)
 Let $n, k \ge 0$ be integers. The **Stirling number of the second kind** $S(n, k)$ is the number of partitions of $[n]$ into $k$ blocks.
+:::
+
+::: lean def:stirling-second
 :::
 
 A bijection between two sets carries the partitions of one onto the partitions of the other, block by block. So each set with $n$ elements has $S(n, k)$ partitions into $k$ blocks. Some values follow at once from the definition:
@@ -71,6 +77,9 @@ $$ x^n = \sum_{k=0}^{n} S(n, k) \, x^{\underline{k}} . $$ {#eq:ptn-powers}
 First let $x = m$ be a positive integer, and count the functions $f \colon [n] \to [m]$ in two ways. By @thm:count-functions there are $m^n$ of them. Now sort them by the size $k$ of their image. Such an $f$ gives a partition of $[n]$ into $k$ blocks, the nonempty sets $f^{-1}(y)$. It also gives an injective map from the set of blocks to $[m]$, which sends each block to the common value of $f$ on it. Conversely, a partition into $k$ blocks and an injective map of its blocks to $[m]$ give exactly one function with an image of size $k$. By the product rule and @thm:count-injections there are $S(n, k) \, m^{\underline{k}}$ such functions, and the sum rule gives @eq:ptn-powers for $x = m$.
 
 Both sides of @eq:ptn-powers are polynomials in $x$. Their difference is a polynomial with infinitely many roots, all the positive integers. A nonzero polynomial has at most as many roots as its degree, so the difference is the zero polynomial.
+:::
+
+::: lean prop:powers-by-falling-factorials
 :::
 
 For $n = 3$ the proposition says that $x^3 = x + 3 x (x - 1) + x (x - 1) (x - 2)$, which you can check by expanding. The proof of the second part has a name, the polynomial argument: an identity of polynomials holds for all $x$ as soon as it holds for infinitely many values.

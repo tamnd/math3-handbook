@@ -1,0 +1,9 @@
+title: "Mã Reed-Solomon và mã BCH"
+budget: 23
+concepts: [evaluation-code, reed-solomon-code, generalized-reed-solomon-code, bch-bound, bch-code, designed-distance, subfield-subcode, concatenated-code, interleaved-code]
+figures: [d5-rsb-opening, d5-rsb-mds, d5-rsb-vandermonde, d5-rsb-spectrum, d5-rsb-bch, d5-rsb-subfield, d5-rsb-concat, d5-rsb-interleave]
+sources: [reedsolomon1960, hocquenghem1959, bosechaudhuri1960, gorensteinzierler1961, delsarte1975, forney1966, justesen1972, zyablov1971, macwilliams1977, huffmanpless2003, roth2006, ecma130, ccsds2023, denso2026]
+source: content/D5-coding-theory/07-reed-solomon-bch/chapter.yaml
+source_hash: "22df8a77"
+translator: agent
+reviewed_by: ""

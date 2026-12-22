@@ -1,7 +1,7 @@
 ---
 title: "Cây đỏ đen và cây B"
 source: content/D12-algorithms/04-data-structures/05-dst-red-black.md
-source_hash: "9e5bed17"
+source_hash: "b45526f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Một **cây đỏ đen** là một cây tìm kiếm nhị phân trong đó mỗ
 Số này, không tính $x$ và có tính lá nil, là [chiều cao đen]{.idx} $\mathrm{bh}(x)$.
 :::
 
+::: lean def:dst-red-black
+:::
+
 @fig:dst-red-black cho thấy một cây đỏ đen có 10 nút trong. Mỗi đường đi từ gốc xuống một lá nil gặp 3 nút đen, tính cả gốc và lá nil, nên $\mathrm{bh}(\text{gốc}) = 2$. Quy tắc 2 cho phép các nút đỏ kéo dài một số đường đi, nhưng theo quy tắc 3, một đường đi dài nhất dài nhiều nhất gấp đôi một đường đi ngắn nhất.
 
 ::: theorem thm:dst-red-black-height (Chiều cao của một cây đỏ đen)
@@ -30,6 +33,9 @@ Một cây đỏ đen có $n$ nút trong có chiều cao nhiều nhất $2 \log_
 
 ::: proof
 Cây con dưới mỗi nút $x$ có ít nhất $2^{\mathrm{bh}(x)} - 1$ nút trong, bằng quy nạp theo chiều cao của $x$ (@exr:dst-red-black-height). Gọi chiều cao là $H$, và lấy một đường đi từ gốc xuống qua $H$ cạnh tới một nút trong rồi tiếp tới một trong các lá nil của nó. Dưới gốc, nó có $H + 1$ nút, nút cuối cùng có màu đen. Theo quy tắc 2, không có hai nút đỏ nào đứng cạnh nhau, nên ít nhất một nửa trong $H + 1$ nút này có màu đen. Vậy $\mathrm{bh}(\text{gốc}) \ge H/2$, và $n \ge 2^{H/2} - 1$. Khi đó $H \le 2 \log_2(n + 1)$.
+:::
+
+::: lean thm:dst-red-black-height
 :::
 
 Một lần chèn thêm một nút đỏ, điều này giữ quy tắc 3. Nếu nút cha của nó có màu đỏ, quy tắc 2 không thỏa. Việc sửa tô lại màu các nút trên đường đi lên tới gốc và làm nhiều nhất hai phép quay. Một lần xóa làm nhiều nhất ba phép quay [@cormen2022, Chapter 13]. Cả hai tốn $O(\log n)$ bước theo @thm:dst-red-black-height. Vậy một cây đỏ đen thay đổi ít liên kết hơn cho mỗi lần cập nhật so với một cây AVL, cây có thể quay ở mỗi mức trong một lần xóa. Cận chiều cao $2 \log_2(n + 1)$ của nó yếu hơn cận $1.45 \log_2(n + 2)$ của @thm:dst-avl-height, nên các phép tìm kiếm của nó có thể dài hơn một chút.

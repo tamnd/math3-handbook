@@ -1,7 +1,7 @@
 ---
 title: Phương sai và bất đẳng thức Chebyshev
 source: content/D1-discrete-mathematics/15-probability/05-variance-chebyshev.md
-source_hash: "cb3dc070"
+source_hash: "65635faf"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Kỳ vọng cho biết tâm của một biến ngẫu nhiên. Nó không cho bi�
 Cho $X$ là một biến ngẫu nhiên trên một không gian hữu hạn, với $\mu = \mathbb{E}[X]$. **Phương sai** của $X$ là
 $$ \operatorname{Var}(X) = \mathbb{E}\bigl[(X - \mu)^2\bigr] = \sum_{\omega \in \Omega} p(\omega) \bigl(X(\omega) - \mu\bigr)^2 . $$
 Căn bậc hai của nó là độ lệch chuẩn của $X$.
+:::
+
+::: lean def:variance-finite
 :::
 
 Phương sai là một tổng các số hạng không âm, nên $\operatorname{Var}(X) \ge 0$. Nó bằng 0 đúng khi $X$ bằng $\mu$ tại mọi kết cục có trọng số dương. Độ lệch chuẩn có cùng đơn vị với $X$; phương sai thì dễ tính hơn.
@@ -34,6 +37,9 @@ $$ \operatorname{Var}(X + Y) = \operatorname{Var}(X) + \operatorname{Var}(Y) + 2
 Các biến ngẫu nhiên $X - \mu$ và $Y - \nu$ độc lập, vì mỗi biến cố $\{X - \mu = s\}$ là một biến cố $\{X = s + \mu\}$. Theo @prop:dp-product-mean, kỳ vọng cuối cùng là $\mathbb{E}[X - \mu] \, \mathbb{E}[Y - \nu] = 0 \cdot 0$.
 :::
 
+::: lean prop:dp-variance-rules
+:::
+
 Chứng minh của phần 3 chỉ dùng việc $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ với mỗi cặp. Vậy phương sai của một tổng các biến ngẫu nhiên độc lập từng đôi là tổng các phương sai của chúng.
 
 ::: example ex:dp-variance-trials (Phương sai của số lần thành công)
@@ -51,6 +57,9 @@ $$ \mathbb{P}(X \ge a) \le \frac{\mathbb{E}[X]}{a} . $$
 
 ::: proof
 Đặt $A = \{X \ge a\}$. Tại mỗi kết cục, $X \ge a \chi_A$: trên $A$, vế phải là $a \le X$, và ngoài $A$, nó là $0 \le X$. Mỗi số hạng của tổng cho $\mathbb{E}[X]$ ít nhất bằng số hạng tương ứng cho $a \chi_A$, nên $\mathbb{E}[X] \ge a \, \mathbb{E}[\chi_A] = a \, \mathbb{P}(A)$.
+:::
+
+::: lean prop:dp-markov
 :::
 
 ::: theorem thm:chebyshev-finite (Bất đẳng thức Chebyshev)

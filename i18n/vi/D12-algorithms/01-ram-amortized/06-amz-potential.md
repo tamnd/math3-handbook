@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp thế năng"
 source: content/D12-algorithms/01-ram-amortized/06-amz-potential.md
-source_hash: "d77a99fe"
+source_hash: "a8a0a073"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một thế năng là một hàm $\Phi$ từ các trạng thái của một cấ
 $$ \hat{c}_i = c_i + \Phi(D_i) - \Phi(D_{i-1}) . $$
 :::
 
+::: lean def:amz-potential
+:::
+
 Một thao tác làm tăng thế năng thì trả nhiều hơn chi phí của nó, và phần tăng là một khoản để dành. Một thao tác làm giảm thế năng thì được trả một phần bằng phần giảm. Định lý nói rằng các chi phí khấu hao này là các chi phí khấu hao theo nghĩa của @def:amz-amortized-cost.
 
 ::: theorem thm:amz-potential-method (Phương pháp thế năng)
@@ -24,6 +27,9 @@ $$ \sum_{i=1}^{m} c_i = \sum_{i=1}^{m} \hat{c}_i - \Phi(D_m) \le \sum_{i=1}^{m} 
 
 ::: proof
 Cộng các đẳng thức $c_i = \hat{c}_i - \Phi(D_i) + \Phi(D_{i-1})$ với $i = 1, \dots, m$. Các thế năng triệt tiêu dần, và tổng các $c_i$ là $\sum \hat{c}_i - \Phi(D_m) + \Phi(D_0)$. Giờ hãy dùng $\Phi(D_0) = 0$ và $\Phi(D_m) \geq 0$.
+:::
+
+::: lean thm:amz-potential-method
 :::
 
 Vậy công việc của phương pháp là chọn $\Phi$. Một thế năng tốt thì lớn khi cấu trúc ở gần một thao tác đắt, và thao tác đắt đó làm nó giảm.
@@ -57,6 +63,9 @@ Cho $n$ và $c$ là các giá trị trước thao tác. Ta dùng một sự ki�
 4. Phép xóa có giảm khối. Viết $n' = n - 1$ cho số phần tử sau phép xóa, nên $4n' < c$, và chi phí là $1 + n'$. Nếu $c = 1$ thì $n' = 0$, $\Phi$ giảm từ 1 xuống 0, và $\hat{c} = 0$. Ngược lại, $c$ là một lũy thừa của 2 với $c \geq 2$, và $c \geq 2n' + 2$. Trước đó, $\Phi = c/2 - n' - 1$. Sau đó, sức chứa là $c/2 > 4n'/2$, nên $\Phi = c/4 - n'$. Khi đó $\hat{c} = 1 + n' + c/4 - n' - c/2 + n' + 1 = 2 + n' - c/4 < 2$, vì $4n' < c$.
 
 Cận $3m$ suy ra từ @thm:amz-potential-method.
+:::
+
+::: lean prop:amz-shrinking-array
 :::
 
 @fig:amz-potential cho thấy một lần chạy gồm 9 phép thêm, 7 phép xóa và 7 phép thêm. Thế năng tăng lên trước mỗi lần chép và giảm xuống tại lần chép đó, và các chi phí khấu hao không bao giờ vượt quá 3. Đây là phép xóa viết bằng Go:

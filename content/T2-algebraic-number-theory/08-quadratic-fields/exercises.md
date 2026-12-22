@@ -65,7 +65,7 @@ Let $d = -5460 = -4 \cdot 3 \cdot 5 \cdot 7 \cdot 13$. Show that every class of 
 ::: exercise exr:qfld-real-euclidean {level=4 source=chatlanddavenport1950}
 The norm-Euclidean real quadratic fields are the fields $\mathbb{Q}(\sqrt m)$ with
 $$ m = 2, 3, 5, 6, 7, 11, 13, 17, 19, 21, 29, 33, 37, 41, 57, 73 . $$ {#eq:qfld-euclidean-list}
-Chatland and Davenport completed the proof [@chatlanddavenport1950], and Lemmermeyer tells the history [@lemmermeyer1995]. Here we prove a part.
+The proof is the work of many authors. Chatland and Davenport treated one of the last ranges of discriminants [@chatlanddavenport1950]. In 1952 Barnes and Swinnerton-Dyer removed $m = 97$ from the list, as Lemmermeyer tells in his history [@lemmermeyer1995]. Here we prove a part.
 
 1. Let $m \equiv 3 \pmod 4$ be squarefree, and let $t$ be an odd integer with $5m < t^2 < 6m$. Show that $\mathbb{Q}(\sqrt m)$ is not norm-Euclidean. Hint: take $\xi = \frac tm\sqrt m$ and work modulo $8$.
 2. Let $m \equiv 2 \pmod 4$ be squarefree, and let $t$ be an odd integer with $2m < t^2 < 3m$. Show that $\mathbb{Q}(\sqrt m)$ is not norm-Euclidean.

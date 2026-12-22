@@ -88,6 +88,9 @@ In Lean with Mathlib, `Real.goldenRatio` is $\phi$ and `Real.goldenConj` is $\ps
 3. Use `Nat.fib_add_two` to prove `Nat.fib 12 = 144` step by step, and compare with `decide`.
 :::
 
+::: lean exr:rec-binet-lean
+:::
+
 ::: exercise exr:rec-repeated-root {level=3}
 1. Solve $a_n = 4a_{n-1} - 4a_{n-2}$ with $a_0 = 1$ and $a_1 = 4$.
 2. Let $s_n = 0^2 + 1^2 + \dots + n^2$. Show that $(s_n)$ obeys the polynomial $(x - 1)^4$, in the sense of Section 3. Deduce that $s_n$ is a polynomial in $n$ of degree at most 3, and find it from $s_0, s_1, s_2, s_3$.
