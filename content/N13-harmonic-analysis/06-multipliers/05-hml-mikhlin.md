@@ -16,7 +16,7 @@ This is the **Mikhlin multiplier theorem**. The condition @eq:hml-mikhlin is due
 The idea of the proof is to show that the kernel of $T_m$ satisfies Hörmander's condition @eq:hcz-hormander. The kernel of $m$ itself is only a distribution. So we cut $m$ into smooth pieces $m_j$, one for each octave, and estimate each kernel $K_j$ in $L^1$.
 
 ::: proof
-Let $\hat\psi$ be the function of @eq:hlp-telescope. It is smooth, it is $0$ outside $\frac12 \le |\xi| \le 2$, it has values in $[0, 1]$, and $\sum_{j \in \mathbb{Z}} \hat\psi(2^{-j} \xi) = 1$ for $\xi \ne 0$. Let $m_j(\xi) = m(\xi) \, \hat\psi(2^{-j} \xi)$, and let $K_j$ be the inverse transform of $m_j$.
+Let $\hat\psi$ be the function of @eq:hlp-cutoff. It is smooth, it is $0$ outside $\frac12 \le |\xi| \le 2$, it has values in $[0, 1]$, and $\sum_{j \in \mathbb{Z}} \hat\psi(2^{-j} \xi) = 1$ for $\xi \ne 0$ by @eq:hlp-telescope. Let $m_j(\xi) = m(\xi) \, \hat\psi(2^{-j} \xi)$, and let $K_j$ be the inverse transform of $m_j$.
 
 *Step 1: derivatives in $L^2$.* By the product rule $\partial^\beta m_j$ is a sum of constants times $\partial^\gamma m(\xi) \; 2^{-j|\beta - \gamma|} (\partial^{\beta - \gamma} \hat\psi)(2^{-j}\xi)$ with $\gamma \le \beta$. The support of $m_j$ is covered by the closures of two shells of @eq:hml-octave-condition, with $R = 2^{j-1}$ and $R = 2^j$. For $\gamma \ne 0$ the norm of $\partial^\gamma m$ in $L^2$ over them is at most $C A \, 2^{j(n/2 - |\gamma|)}$. For $\gamma = 0$ this follows from $|m| \le A$. Hence
 $$ \lVert \partial^\beta m_j \rVert_2 \le C A \, 2^{j(n/2 - |\beta|)} \qquad (|\beta| \le k) . $$ {#eq:hml-pieces}
