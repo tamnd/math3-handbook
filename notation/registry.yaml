@@ -11811,7 +11811,7 @@ symbols:
   - latex: '\Gamma^k_{ij}'
     meaning: the Christoffel symbols of a connection on the tangent bundle in a chart
     concept: christoffel-symbols
-    volume: G3
+    volume: G8
   - latex: '\Omega^i_j'
     meaning: the curvature forms of a connection in a frame
     concept: curvature-of-connection
