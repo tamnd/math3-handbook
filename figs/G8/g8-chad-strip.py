@@ -40,11 +40,11 @@ def surf(k, t):
     return np.array([ZS[k], r * math.cos(t), r * math.sin(t)])
 
 
-KS = list(range(0, 141, 7))
+KS = [0, 6, 12, 19, 25, 32, 38, 46, 54, 62, 70, 78, 86, 94, 102, 108, 115, 121, 128, 134, 140]
 P = np.array([[surf(k, 2 * math.pi * j / 48) for j in range(49)] for k in KS])
-flat = [abs(RS[k]) <= A + 1e-9 and abs(RS[k + 7]) <= A + 1e-9 for k in KS[:-1]]
 i0, i1 = (min(range(141), key=lambda k: abs(RS[k] - s * A)) for s in (-1, 1))
-assert abs(RS[i0] + A) < 0.02 and abs(RS[i1] - A) < 0.02
+assert abs(RS[i0] + A) < 1e-9 and abs(RS[i1] - A) < 1e-9
+flat = [i0 <= k < i1 for k in KS[:-1]]
 ALT = ("On the left a surface of revolution that is a cylinder in the middle and opens at both ends. Two circles bound the "
        "cylinder. On the right two parallel horizontal lines with a shaded strip between them and equal vertical segments.")
 
@@ -54,7 +54,7 @@ def picture(a, b):
     s = Scene(a)
     s.surface(P, width=0.06, colors=lambda i, j: ("series3", 0.55) if flat[i] else ("muted", 0.75), opacity=0.85)
     for i, col in ((i0, "series1"), (i1, "series2")):
-        s.curve([1.004 * surf(i, 2 * math.pi * j / 72) for j in range(73)], color=col, width=1.4)
+        s.curve([1.004 * surf(i, 2 * math.pi * j / 72) for j in range(73)], bias=0.12, color=col, width=1.4)
     s.draw()
     b.camera = None
     b.path([(0, -A), (3.2, -A), (3.2, A), (0, A)], closed=True, color=None, fill="series3", opacity=0.25)

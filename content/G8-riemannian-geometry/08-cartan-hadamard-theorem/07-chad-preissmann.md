@@ -21,7 +21,7 @@ Let $H$ be the universal cover, and let $\Gamma \cong \pi_1(M)$ be the group of 
 @fig:chad-preissmann shows two elements that do not commute.
 
 ::: figure fig:chad-preissmann {fig=g8-chad-preissmann width=0.62}
-Two deck transformations $a$ and $b$ of $\mathbb{H}^2$ for the surface of genus $2$. The axis of $a$ is $c$, and the axis of $bab^{-1}$ is $b(c)$. If $a$ and $b$ commuted, both would be the axis of $a$. The lines $c$ and $b(c)$ are different, so $ab \ne ba$.
+Two deck transformations $a$ and $b$ of $\mathbb{H}^2$ for the surface of genus $2$. The axis of $a$ is $c$, and the axis of $bab^{-1}$ is $b(c)$. The map $b$ takes the point $y$ of $c$ to the point $by$ of $b(c)$. If $a$ and $b$ commuted, both lines would be the axis of $a$. The lines $c$ and $b(c)$ are different, so $ab \ne ba$.
 :::
 
 ::: corollary cor:chad-products (Tori and products)
