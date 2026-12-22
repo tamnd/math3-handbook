@@ -3,7 +3,7 @@
 # developer host first, with the host and the commit in the pull request body.
 #
 # Usage: scripts/ci.sh [--build] [--no-install]
-#   --build        also build a draft of every volume with `mhb build --all --draft` (or MHB_BUILD=1)
+#   --build        also build every volume with `mhb build` (or MHB_BUILD=1)
 #   --no-install   use the `mhb` on PATH as it is, and do not install the pinned release
 #
 # Environment:
@@ -11,7 +11,7 @@
 #   MHB_BUILD=1    the same as --build
 #
 # Steps: read the pins in EDITION, install mhb at the pinned tag with uv, check that roadmap.yaml is
-# current, check the text for em and en dashes, run `mhb check`, and on request `mhb build --all --draft`.
+# current, check the text for em and en dashes, run `mhb check`, and on request `mhb build`.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -93,8 +93,8 @@ step "mhb check"
 mhb check
 
 if [ "$build" = 1 ]; then
-  step "mhb build --all --draft"
-  mhb build --all --draft
+  step "mhb build"
+  mhb build
 fi
 
 printf '\nci: all checks passed\n'
