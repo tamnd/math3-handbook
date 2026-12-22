@@ -19,9 +19,9 @@ After this chapter you can:
 - decide for simple surfaces whether they have a Green's function;
 - explain the proof of the uniformization theorem in both of its cases;
 - find the model that covers a given Riemann surface;
-- compute the curvature of a conformal metric and distances in the half plane;
+- compute the curvature of a conformal metric and distances in the half-plane;
 - prove Picard's little theorem with a covering map.
 
 ## Prerequisites
 
-From this volume you need the local form of holomorphic maps (@thm:rsurf-local-normal-form), the operator $\star$ (@def:sdf-star), the period map (@thm:sdf-period-map) and differentials with given poles (@thm:hodg-singularities). From N5 you need the Dirichlet problem and Harnack's principle for discs (@thm:harm-dirichlet-disc, @thm:harm-harnack-principle), the Riemann mapping theorem (@thm:rmt-riemann-mapping), the Schwarz-Pick lemma (@thm:conf-schwarz-pick) and Liouville's theorem (@thm:cif-liouville). From G5 you need lifts and simply connected covering spaces (@cor:covr-simply-connected-lift, @thm:covr-universal), and from G4 Stokes' theorem (@thm:stk-stokes). No proof uses Chapters 6 to 8.
+From this volume you need the local form of holomorphic maps (@thm:rsurf-local-normal-form), the operator $\star$ (@def:sdf-star), the period map (@thm:sdf-period-map) and differentials with given poles (@thm:hodg-singularities). From N5 you need the Dirichlet problem and Harnack's principle for discs (@thm:harm-dirichlet-disc, @thm:harm-harnack-principle), the Riemann mapping theorem (@thm:rmt-riemann-mapping), the Schwarz-Pick lemma (@thm:conf-schwarz-pick) and Liouville's theorem (@thm:cif-liouville). From G5 you need lifts and simply connected covering spaces (@cor:covr-simply-connected-lift, @thm:covr-universal), and from G4 Stokes's theorem (@thm:stk-stokes). No proof uses Chapters 6 to 8.

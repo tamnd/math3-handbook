@@ -41,7 +41,7 @@ For $m_H$ we get $\Delta \log \lambda = - \frac{\partial^2}{\partial y^2} \log y
 3. By part 2 and @cor:conf-hyperbolic-contraction an automorphism changes neither side. So we may take $z = 0$ and $w = r \geq 0$. Along a path from $0$ to $r$ we have $|dz| \geq |d|z||$, so its length is at least $\int_0^r \frac{2 \, dt}{1 - t^2} = \log \frac{1 + r}{1 - r} = d(0, r)$. The segment has this length. For $z, w \in H$ a computation gives $\rho = \left| \frac{C(z) - C(w)}{1 - \overline{C(w)} C(z)} \right| = \left| \frac{z - w}{z - \bar{w}} \right|$, and $d = 2 \operatorname{artanh} \rho$ means $\cosh d = \frac{1 + \rho^2}{1 - \rho^2}$. Now use $|z - \bar{w}|^2 - |z - w|^2 = 4 \operatorname{Im} z \operatorname{Im} w$.
 :::
 
-The proof also shows which paths are shortest: the diameters of $\mathbb{D}$ and their images under automorphisms, which are arcs orthogonal to the unit circle (@fig:unfm-geodesics). They are the *geodesics* of $\mathbb{D}$.
+The proof also shows which paths are shortest: the segments of diameters of $\mathbb{D}$ and their images under automorphisms. The whole diameters and their images, which are diameters or arcs orthogonal to the unit circle, are the *geodesics* of $\mathbb{D}$ (@fig:unfm-geodesics).
 
 ::: figure fig:unfm-geodesics {fig=g6-unfm-geodesics width=0.9}
 Geodesics. (a) In $\mathbb{D}$ they are diameters and arcs that meet the unit circle at right angles. The solid curves pass through one point $a$, and the dashed one does not meet the diameter through $a$. (b) In $H$ they are half circles with centre on the real line and vertical half lines.
@@ -54,8 +54,8 @@ Input: points $z$ and $w$ of $H$. Output: $d(z, w)$.
 :::
 
 ```go file=examples/G6/uniformize/uniformize.go region=distance
-// Distance returns the hyperbolic distance of two points of the upper half
-// plane.
+// Distance returns the hyperbolic distance of two points of the upper
+// half-plane.
 func Distance(z, w complex128) float64 {
     rho := cmplx.Abs(z-w) / cmplx.Abs(z-cmplx.Conj(w))
     return 2 * math.Atanh(rho)
@@ -111,7 +111,7 @@ The map $z \mapsto \frac{z - a}{b - a}$ takes $a$ to $0$ and $b$ to $1$. So we m
 The function $e^z$ omits the one value $0$, so two values are needed. The proof uses only that $X$ is hyperbolic: every holomorphic map from $\mathbb{C}$ to a hyperbolic Riemann surface is constant. For example, no nonconstant entire functions $x(t)$, $y(t)$ satisfy $y^2 = x^5 - 1$. @fig:unfm-picard shows the covering of $\mathbb{C} \setminus \{ 0, 1 \}$.
 
 ::: figure fig:unfm-picard {fig=g6-unfm-picard width=0.95}
-The covering of $\mathbb{C} \setminus \{ 0, 1 \}$ by the disc. (a) Geodesic triangles with corners on the unit circle. Each shaded triangle is mapped onto the upper half plane and each white one onto the lower half plane. Only the larger triangles are drawn. (b) The plane without $0$ and $1$. The three sides of a triangle go to the three intervals of the real line. The labels at the corners of the middle triangle are the limits of the map there.
+The covering of $\mathbb{C} \setminus \{ 0, 1 \}$ by the disc. (a) Geodesic triangles with corners on the unit circle. Each shaded triangle is mapped onto the upper half-plane and each white one onto the lower half-plane. Only the larger triangles are drawn. (b) The plane without $0$ and $1$. The three sides of a triangle go to the three intervals of the real line. The labels at the corners of the middle triangle are the limits of the map there.
 :::
 
 ::: check chk:unfm-metrics

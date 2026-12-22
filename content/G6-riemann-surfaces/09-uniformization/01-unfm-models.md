@@ -8,7 +8,7 @@ The sphere $\mathbb{P}^1$, the plane $\mathbb{C}$ and the unit disc $\mathbb{D}$
 
 ::: proposition prop:unfm-models (The three models)
 1. $\mathbb{P}^1$, $\mathbb{C}$ and $\mathbb{D}$ are simply connected (@def:fgrp-simply-connected), and no two of them are biholomorphic.
-2. The upper half plane $H = \{ \operatorname{Im} z > 0 \}$ is biholomorphic to $\mathbb{D}$ by $z \mapsto \frac{z - i}{z + i}$.
+2. The upper half-plane $H = \{ \operatorname{Im} z > 0 \}$ is biholomorphic to $\mathbb{D}$ by $z \mapsto \frac{z - i}{z + i}$.
 3. Each automorphism of $\mathbb{P}^1$ has a fixed point. The automorphisms of $\mathbb{C}$ without a fixed point are the translations $z \mapsto z + b$ with $b \neq 0$.
 :::
 

@@ -55,7 +55,7 @@ title: Solutions
 
 ::: solution exr:unfm-green-examples
 1. $G_a(0) = - \log |a|$. The curve $G_a = t$ is the preimage of the circle $|w| = e^{-t}$ under the Möbius map $\varphi(z) = \frac{z - a}{1 - \bar{a} z}$. The preimage is a circle or a line, and it lies in $\mathbb{D}$, so it is a circle.
-2. Let $\sqrt{z}$ be the root with positive real part. It maps the region onto the right half plane and $1$ to $1$. Then $s \mapsto \frac{s - 1}{s + 1}$ maps the half plane onto $\mathbb{D}$ and $1$ to $0$. So $G_1(z) = \log \left| \frac{\sqrt{z} + 1}{\sqrt{z} - 1} \right|$.
+2. Let $\sqrt{z}$ be the root with positive real part. It maps the region onto the right half-plane and $1$ to $1$. Then $s \mapsto \frac{s - 1}{s + 1}$ maps the half-plane onto $\mathbb{D}$ and $1$ to $0$. So $G_1(z) = \log \left| \frac{\sqrt{z} + 1}{\sqrt{z} - 1} \right|$.
 :::
 
 ::: solution exr:unfm-curvature-examples
