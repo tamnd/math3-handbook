@@ -90,7 +90,7 @@ Fix a monomial order, and let $f_1, \dots, f_s \in P$. Let $G$ be the list of th
 
 ## Reduced bases
 
-A Gröbner basis is not unique, since any further element of $I$ may be added. One of them is determined by $I$ and the order.
+A Gröbner basis is not unique, since any further nonzero element of $I$ may be added. One of them is determined by $I$ and the order.
 
 ::: definition def:grob-reduced (Reduced Gröbner basis)
 A Gröbner basis $G$ is a **reduced Gröbner basis** when $\mathrm{LC}(g) = 1$ for every $g \in G$, and no term of $g$ is divisible by $\mathrm{LM}(g')$ for any $g' \in G$ with $g' \ne g$.
