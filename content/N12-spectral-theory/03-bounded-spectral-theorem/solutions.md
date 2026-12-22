@@ -45,7 +45,7 @@ title: Solutions
 :::
 
 ::: solution exr:spbd-diagonal-matrix
-$p(D) x$ has the entries $p(d_j) x_j$, so $\langle x, p(D) x \rangle = \sum_j |x_j|^2 p(d_j)$, and by the uniqueness principle of Section 3.2, $\mu_x = \sum_j |x_j|^2 \delta_{d_j}$. For $D = \operatorname{diag}(0, 1, 1, 3)$ this is $|x_1|^2 \delta_0 + (|x_2|^2 + |x_3|^2) \delta_1 + |x_4|^2 \delta_3$. So $\mu_x = \frac12 (\delta_1 + \delta_3)$ exactly when $x_1 = 0$, $|x_2|^2 + |x_3|^2 = \frac12$ and $|x_4|^2 = \frac12$. Then $E([1, 2]) = \chi_{[1, 2]}(D) = \operatorname{diag}(0, 1, 1, 0)$ and $E([1, 2]) x = (0, x_2, x_3, 0)$.
+$p(D) x$ has the entries $p(d_j) x_j$, so $\langle x, p(D) x \rangle = \sum_j |x_j|^2 p(d_j)$, and by the uniqueness principle of @sec:spbd-borel, $\mu_x = \sum_j |x_j|^2 \delta_{d_j}$. For $D = \operatorname{diag}(0, 1, 1, 3)$ this is $|x_1|^2 \delta_0 + (|x_2|^2 + |x_3|^2) \delta_1 + |x_4|^2 \delta_3$. So $\mu_x = \frac12 (\delta_1 + \delta_3)$ exactly when $x_1 = 0$, $|x_2|^2 + |x_3|^2 = \frac12$ and $|x_4|^2 = \frac12$. Then $E([1, 2]) = \chi_{[1, 2]}(D) = \operatorname{diag}(0, 1, 1, 0)$ and $E([1, 2]) x = (0, x_2, x_3, 0)$.
 :::
 
 ::: solution exr:spbd-reflection
@@ -111,7 +111,7 @@ For the multiplication by $x$ on $L^2(\mu_c)$, the spectral measure of $u$ is $|
 :::
 
 ::: solution exr:spbd-rank-one
-$\langle v, A_c u \rangle = \langle v, x u \rangle + c \langle 1, u \rangle \langle v, 1 \rangle = \langle A_c v, u \rangle$, since $c$ is real; $A_c$ is bounded since $c \langle 1, \cdot \rangle 1$ has rank one. If $A_c u = \lambda u$, then
+$\langle v, B_c u \rangle = \langle v, x u \rangle + c \langle 1, u \rangle \langle v, 1 \rangle = \langle B_c v, u \rangle$, since $c$ is real; $B_c$ is bounded since $c \langle 1, \cdot \rangle 1$ has rank one. If $B_c u = \lambda u$, then
 $$ (\lambda - x) u(x) = c \langle 1, u \rangle . $$
 For $\lambda \in [0, 1]$ and $\langle 1, u \rangle \ne 0$ this gives $u = c \langle 1, u \rangle / (\lambda - x)$, which is not in $L^2[0, 1]$. So $\langle 1, u \rangle = 0$, then $(\lambda - x) u = 0$ almost everywhere, and $u = 0$.
 
@@ -120,8 +120,16 @@ For $\lambda \notin [0, 1]$ the same equation shows that every eigenvector is a 
 By @prop:spbd-support, $E(\{\lambda\})$ is the projection onto $\mathbb{C} u$, so $\mu_1(\{\lambda\}) = |\langle u, 1 \rangle|^2 / \lVert u \rVert^2$. Here $\langle u, 1 \rangle = \frac1c$, and $\lVert u \rVert^2 = \int_0^1 \frac{dx}{(\lambda - x)^2} = \frac{1}{\lambda - 1} - \frac{1}{\lambda} = \frac{1}{\lambda (\lambda - 1)}$. So the atom has mass $\lambda (\lambda - 1) / c^2$.
 :::
 
-::: solution exr:spbd-normal-gelfand
-$\mathcal{A}$ is commutative, since $T$ is normal. By @thm:gelf-naimark the Gelfand transform is an isometric $*$-isomorphism of $\mathcal{A}$ onto $C(\Delta)$, where $\Delta$ is the space of characters. A character $\varphi$ is determined by $\varphi(T)$, since $\varphi(T^*) = \overline{\varphi(T)}$, so $\varphi \mapsto \varphi(T)$ is a continuous bijection of the compact space $\Delta$ onto $\sigma_{\mathcal{A}}(T)$, hence a homeomorphism. The spectrum of $T$ in the C*-algebra $\mathcal{A}$ is $\sigma(T)$ (spectral permanence, N7). So the inverse transform is an isometric $*$-homomorphism $\Psi : C(\sigma(T)) \to B(\mathcal{H})$ with $\Psi(z) = T$. By the remark after @thm:spbd-borel-calculus, $\Psi$ extends to $B_b(\sigma(T))$ with parts 1 to 3, and as in the proof of @thm:spbd-spectral, $E(\Omega) = \Psi(\chi_{\Omega \cap \sigma(T)})$ is a projection-valued measure with $\int z \, dE = T$. Uniqueness follows by Stone-Weierstrass as before. The commuting projections and the Riemann sums on $\sigma(B) \times \sigma(C)$ are no longer needed, and neither is the disc argument for the support, since $E$ lives on $\sigma(T)$ from the start.
+::: solution exr:spbd-normal-parts
+$T^* T - T T^* = 2 i (B C - C B)$, so $B C = C B$. Let $K = \sigma(B) \times \sigma(C) \subseteq \mathbb{C}$.
+
+*Commuting projections.* $C$ commutes with $B$, so by part 4 of @thm:spbd-borel-calculus it commutes with each $E_B(\Omega)$. Applied to $C$, the same part shows that $E_B(\Omega)$ commutes with each $E_C(\Omega')$.
+
+*A continuous calculus on $K$.* The products $P_{ij} = E_B(\Omega_i) E_C(\Omega'_j)$ are orthogonal projections, $P_{ij} P_{kl} = 0$ for $(i, j) \ne (k, l)$, and $\sum_{i, j} P_{ij} = I$. So $\lVert \sum_{i, j} c_{ij} P_{ij} \rVert \le \max_{i, j} |c_{ij}|$, since $\lVert \sum c_{ij} P_{ij} x \rVert^2 = \sum |c_{ij}|^2 \lVert P_{ij} x \rVert^2$. For $f \in C(K)$ and mesh $\delta$ let $S_\delta(f) = \sum_{i, j} f(s_i, t_j) P_{ij}$. Two such sums differ from a sum over a common refinement by at most the oscillation of $f$ on sets of diameter $2\delta$, which tends to $0$ by uniform continuity. So $S_\delta(f)$ has a norm limit $\Phi(f)$ as $\delta \to 0$, independent of the choices. On a common partition the sums are added and multiplied entrywise, so $\Phi$ is linear and multiplicative with $\Phi(\overline{f}) = \Phi(f)^*$, $\Phi(1) = I$ and $\lVert \Phi(f) \rVert \le \lVert f \rVert_\infty$. For $f(z) = \operatorname{Re} z$, $S_\delta(f) = \sum_i s_i E_B(\Omega_i) \to B$ by @eq:spbd-riemann, and similarly $\Phi(\operatorname{Im} z) = C$, so $\Phi(z) = T$.
+
+*The measure.* By the remark after @thm:spbd-borel-calculus, $\Phi$ extends to $B_b(K)$ with parts 1 to 3. As in the proof of @thm:spbd-spectral, $E(\Omega) = \Phi(\chi_{\Omega \cap K})$ is a projection-valued measure on $\mathbb{C}$, and $T = \int z \, dE$.
+
+*The support.* Let $z_0 \notin \sigma(T)$, let $r \lVert (T - z_0)^{-1} \rVert < 1$, and let $D$ be the open disc of radius $r$ about $z_0$. For $x$ in the range of $E(D)$, @eq:spbd-pvm-norm gives $\lVert (T - z_0) x \rVert^2 = \int_D |z - z_0|^2 \, d\mu^E_x \le r^2 \lVert x \rVert^2$, so $\lVert x \rVert \le \lVert (T - z_0)^{-1} \rVert \, r \lVert x \rVert$, and $x = 0$. So $E(D) = 0$. Countably many such discs cover $\mathbb{C} \setminus \sigma(T)$, so $E(\mathbb{C} \setminus \sigma(T)) = 0$. The rest of the support and the uniqueness follow as in the proof in @sec:spbd-normal, which uses only the measure $E$.
 :::
 
 ::: solution exr:spbd-powers

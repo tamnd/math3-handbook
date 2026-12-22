@@ -21,7 +21,7 @@ The three components of $x$ have the spectral measures $(\mu_x)_{pp}$, $(\mu_x)_
 
 *The decomposition.* Let $x \in \mathcal{H}$, let $C$ be the set of atoms of $\mu_x$, and let $N$ be a null set with $(\mu_x)_s(\mathbb{R} \setminus N) = 0$. Replace $N$ by $N \setminus C$ and let $R = \mathbb{R} \setminus (C \cup N)$. Then $x = E(C) x + E(N) x + E(R) x$, and the spectral measure of $E(\Omega') x$ is $\Omega \mapsto \mu_x(\Omega \cap \Omega')$. So $E(C) x$ has the measure $(\mu_x)_{pp}$ and lies in $\mathcal{H}_{pp}$. $E(N) x$ has the measure $(\mu_x)_{sc}$, carried by the null set $N$ and without atoms, so it lies in $\mathcal{H}_{sc}$. $E(R) x$ has the measure $(\mu_x)_{ac}$, so it lies in $\mathcal{H}_{ac}$.
 
-*Reduction.* $E(\Omega)$ commutes with $A$, so $A$ maps each of the three subspaces into itself. A closed invariant subspace of a self-adjoint operator reduces it, as for $\mathcal{H}_x$ in Section 3.5.
+*Reduction.* $E(\Omega)$ commutes with $A$, so $A$ maps each of the three subspaces into itself. A closed invariant subspace of a self-adjoint operator reduces it, as for $\mathcal{H}_x$ in @sec:spbd-multiplication.
 :::
 
 ::: definition def:spbd-spectral-types (Spectral types)
@@ -39,7 +39,7 @@ $M_x$ on $L^2[0, 1]$ and $-\Delta$ on $\ell^2(\mathbb{Z})$ have purely absolutel
 :::
 
 ::: example ex:spbd-cantor
-Let $\mu_c$ be the Cantor measure on $[0, 1]$, whose distribution function is the Cantor function, and let $A$ be the multiplication by $x$ on $L^2(\mu_c)$. As in @ex:spbd-position, $d\mu_u = |u|^2 \, d\mu_c$. The measure $\mu_c$ has no atoms and is carried by the Cantor set, which is null (@exr:spbd-cantor-singular). So $A$ has purely singular continuous spectrum, the Cantor set. Its Fourier coefficients $\hat\mu_c(n) = \int e^{-2\pi i n t} \, d\mu_c(t)$ show the singularity too. Since $t = \sum_k 2 \varepsilon_k 3^{-k}$ with independent fair digits $\varepsilon_k \in \{0, 1\}$,
+Let $\mu_c$ be the Cantor measure on $[0, 1]$, whose distribution function is the Cantor function, and let $A$ be the multiplication by $x$ on $L^2(\mu_c)$. As in @ex:spbd-position, $d\mu_u = |u|^2 \, d\mu_c$. The measure $\mu_c$ has no atoms and is carried by the Cantor set, which is null (@exr:spbd-cantor-singular). So $A$ has purely singular continuous spectrum, the Cantor set. The Fourier coefficients of $\mu_c$, namely $\hat\mu_c(n) = \int e^{-2\pi i n t} \, d\mu_c(t)$, show the singularity too. Since $t = \sum_k 2 \varepsilon_k 3^{-k}$ with independent fair digits $\varepsilon_k \in \{0, 1\}$,
 $$ |\hat\mu_c(n)| = \prod_{k \ge 1} \Big| \cos \frac{2 \pi n}{3^k} \Big| . $$ {#eq:spbd-cantor-product}
 For $n = 3^m$ the first $m$ factors are $1$, so $|\hat\mu_c(3^m)| = |\hat\mu_c(1)| \approx 0.3714$ for every $m$ (@fig:spbd-cantor). An absolutely continuous measure has coefficients tending to $0$ by @thm:ftr-riemann-lebesgue, so $\mu_c$ is not absolutely continuous.
 :::
@@ -49,9 +49,9 @@ The moduli $|\hat\mu_c(n)|$ of the Fourier coefficients of the Cantor measure fo
 :::
 
 ::: example ex:spbd-rank-one
-The spectral type can change under a perturbation of rank one. Let $c > 0$ and $A_c u = x u + c \langle 1, u \rangle 1$ on $L^2[0, 1]$. For $\lambda > 1$ let $u(x) = 1/(\lambda - x)$. Then $(A_c - \lambda) u = -1 + c \langle 1, u \rangle$, and $\langle 1, u \rangle = \log \frac{\lambda}{\lambda - 1}$. So $\lambda$ is an eigenvalue when $c \log \frac{\lambda}{\lambda - 1} = 1$, that is,
+The spectral type can change under a perturbation of rank one. Let $c > 0$ and $B_c u = x u + c \langle 1, u \rangle 1$ on $L^2[0, 1]$. For $\lambda > 1$ let $u(x) = 1/(\lambda - x)$. Then $(B_c - \lambda) u = -1 + c \langle 1, u \rangle$, and $\langle 1, u \rangle = \log \frac{\lambda}{\lambda - 1}$. So $\lambda$ is an eigenvalue when $c \log \frac{\lambda}{\lambda - 1} = 1$, that is,
 $$ \lambda = \frac{1}{1 - e^{-1/c}} > 1 . $$
-So $A_c$ has a nonzero pure point part, while $M_x = A_0$ has none. @exr:spbd-rank-one finds the other eigenvalues.
+So $B_c$ has a nonzero pure point part, while $M_x = B_0$ has none. @exr:spbd-rank-one shows that this eigenvalue is the only one and treats $c < 0$.
 :::
 
 ::: pitfall

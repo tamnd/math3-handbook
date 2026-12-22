@@ -2,7 +2,7 @@
 title: The spectral theorem
 ---
 
-The Borel calculus of Section 3.2 applied to indicator functions gives the projection-valued measure of $A$. Here $A \in B(\mathcal{H})$ is self-adjoint and $K = \sigma(A)$.
+The Borel calculus of @sec:spbd-borel applied to indicator functions gives the projection-valued measure of $A$. Here $A \in B(\mathcal{H})$ is self-adjoint and $K = \sigma(A)$.
 
 ::: theorem thm:spbd-spectral (Spectral theorem for bounded self-adjoint operators)
 There is exactly one projection-valued measure $E$ on $\mathbb{R}$ with bounded support such that
@@ -13,7 +13,7 @@ It is $E(\Omega) = \chi_{\Omega \cap K}(A)$, it has $E(\mathbb{R} \setminus K) =
 ::: proof
 *Existence.* Let $E(\Omega) = \chi_{\Omega \cap K}(A)$. Since $\chi^2 = \chi = \overline{\chi}$, part 1 of @thm:spbd-borel-calculus makes $E(\Omega)$ a self-adjoint idempotent, that is, an orthogonal projection. $E(\emptyset) = 0$, $E(\mathbb{R}) = 1(A) = I$ and $E(\mathbb{R} \setminus K) = 0$. If the $\Omega_n$ are disjoint, the indicators of $\Omega_1 \cup \dots \cup \Omega_N$ tend to that of the union pointwise and are bounded by $1$, so part 3 gives @eq:spbd-pvm. By @eq:spbd-borel, $\langle x, E(\Omega) y \rangle = \mu_{x, y}(\Omega \cap K)$, so $\mu^E_{x, y} = \mu_{x, y}$, and the defining formulas of $\int f \, dE$ in @prop:spbd-pvm-integral and of $f(A)$ in @eq:spbd-borel agree. With $f(\lambda) = \lambda$ this is @eq:spbd-spectral.
 
-*Uniqueness.* Let $F$ be a projection-valued measure with support in a compact set $L$ and $A = \int \lambda \, dF$. By the multiplicativity in @prop:spbd-pvm-integral, $\int p \, dF = p(A)$ for every polynomial $p$. So $\int p \, d\mu^F_x = \langle x, p(A) x \rangle = \int p \, d\mu_x$. Both measures live on $K \cup L$, where the polynomials are dense in $C(K \cup L)$ (@thm:sw-stone-weierstrass), so $\mu^F_x = \mu_x$. Thus $\langle x, F(\Omega) x \rangle = \langle x, E(\Omega) x \rangle$ for every $x$, and by polarization $F(\Omega) = E(\Omega)$.
+*Uniqueness.* Let $F$ be a projection-valued measure with support in a compact set $L$ and $A = \int \lambda \, dF$, where the integrand is the bounded function $\lambda \chi_L$. By the multiplicativity in @prop:spbd-pvm-integral, applied to the bounded functions $\lambda^k \chi_L$, $\int p \, dF = p(A)$ for every polynomial $p$. So $\int p \, d\mu^F_x = \langle x, p(A) x \rangle = \int p \, d\mu_x$. Both measures live on $K \cup L$, where the polynomials are dense in $C(K \cup L)$ (@thm:sw-stone-weierstrass), so $\mu^F_x = \mu_x$. Thus $\langle x, F(\Omega) x \rangle = \langle x, E(\Omega) x \rangle$ for every $x$, and by polarization $F(\Omega) = E(\Omega)$.
 :::
 
 This is the **spectral theorem for bounded self-adjoint operators**, promised at the end of N7, Section 11.6. It contains the matrix case: there $E(\Omega)$ is the sum of the eigenprojections $P_j$ with $\lambda_j \in \Omega$, by uniqueness. The integral @eq:spbd-spectral is a norm limit of sums. Cover $K$ by disjoint intervals $\Delta_1, \dots, \Delta_m$ of length at most $\delta$, and pick $\lambda_j \in \Delta_j$. The step function $s = \sum_j \lambda_j \chi_{\Delta_j}$ has $|\lambda - s(\lambda)| \le \delta$ on $K$, so by @eq:spbd-pvm-norm

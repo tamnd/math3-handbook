@@ -2,28 +2,18 @@
 title: Normal and unitary operators
 ---
 
-A normal $T \in B(\mathcal{H})$ is $T = B + i C$ with the self-adjoint parts $B = \frac12 (T + T^*)$ and $C = \frac{1}{2i} (T - T^*)$, and $T^* T = T T^*$ says exactly that $B C = C B$. Their projection-valued measures combine to one on $\mathbb{C}$.
+A normal $T \in B(\mathcal{H})$ already has the continuous calculus of @thm:gelf-functional-calculus on $C(\sigma(T))$, where $\sigma(T)$ is a compact subset of $\mathbb{C}$. The remark after @thm:spbd-borel-calculus extends it to bounded Borel functions, and its values on indicators form a projection-valued measure on $\mathbb{C}$.
 
 ::: theorem thm:spbd-normal (Spectral theorem for bounded normal operators)
 Let $T \in B(\mathcal{H})$ be normal. There is exactly one projection-valued measure $E$ on $\mathbb{C}$ with bounded support such that $T = \int z \, dE(z)$. Its support is $\sigma(T)$, and on $C(\sigma(T))$ the map $f \mapsto \int f \, dE$ is the calculus of @thm:gelf-functional-calculus.
 :::
 
 ::: proof
-Let $E_B$ and $E_C$ be the projection-valued measures of $B$ and $C$, and $K = \sigma(B) \times \sigma(C) \subseteq \mathbb{C}$.
+*The measure.* Let $K = \sigma(T)$, a compact subset of $\mathbb{C}$. By @thm:gelf-functional-calculus, $f \mapsto f(T)$ is a linear and multiplicative map from $C(K)$ to $B(\mathcal{H})$ with $\overline{f}(T) = f(T)^*$, $1(T) = I$, $\lVert f(T) \rVert = \lVert f \rVert_\infty$ and $u(T) = T$ for $u(z) = z$. By the remark after @thm:spbd-borel-calculus, it extends to $B_b(K)$ with parts 1 to 3. As in the proof of @thm:spbd-spectral, $E(\Omega) = \chi_{\Omega \cap K}(T)$ is a projection-valued measure on $\mathbb{C}$ with $E(\mathbb{C} \setminus K) = 0$, and $\int f \, dE = f(T)$ for every $f \in B_b(K)$. With $f = u$ this gives $T = \int z \, dE$, and for continuous $f$ it shows that $f \mapsto \int f \, dE$ is the calculus of @thm:gelf-functional-calculus on $C(\sigma(T))$.
 
-*Commuting projections.* $C$ commutes with $B$, so by part 4 of @thm:spbd-borel-calculus it commutes with each $E_B(\Omega)$. Applied to $C$, the same part shows that $E_B(\Omega)$ commutes with each $E_C(\Omega')$.
+*The support.* The support of $E$ lies in $K$, since $E(\mathbb{C} \setminus K) = 0$. Let $z_0 \in K$, and suppose that $E(D) = 0$ for an open disc $D$ about $z_0$ of radius $r$. Then $g(z) = (z - z_0)^{-1} \chi_{K \setminus D}(z)$ is a bounded Borel function on $K$, and $(z - z_0) g(z) = \chi_{K \setminus D}(z)$. By part 1, $(T - z_0) g(T) = g(T) (T - z_0) = E(K \setminus D) = I$, so $z_0 \notin \sigma(T)$, a contradiction. So the support is $K$.
 
-*A continuous calculus on $K$.* Partition $\sigma(B)$ and $\sigma(C)$ into Borel sets $\Omega_i$ and $\Omega'_j$ of diameter less than $\delta$, and pick $(s_i, t_j) \in \Omega_i \times \Omega'_j$. The products $P_{ij} = E_B(\Omega_i) E_C(\Omega'_j)$ are orthogonal projections, $P_{ij} P_{kl} = 0$ for $(i, j) \ne (k, l)$, and $\sum_{i, j} P_{ij} = I$. So
-$$ \Big\lVert \sum_{i, j} c_{ij} P_{ij} \Big\rVert \le \max_{i, j} |c_{ij}| , $$
-since $\lVert \sum c_{ij} P_{ij} x \rVert^2 = \sum |c_{ij}|^2 \lVert P_{ij} x \rVert^2$. For $f \in C(K)$ let $S_\delta(f) = \sum_{i, j} f(s_i, t_j) P_{ij}$. Two such sums for mesh $\delta$ differ from a sum over a common refinement by at most the oscillation of $f$ on sets of diameter $2\delta$, which tends to $0$ by uniform continuity. So $S_\delta(f)$ has a norm limit $\Phi(f)$ as $\delta \to 0$, independent of the choices. On a common partition the sums are added and multiplied entrywise, so $\Phi$ is linear and multiplicative with $\Phi(\overline{f}) = \Phi(f)^*$, $\Phi(1) = I$ and $\lVert \Phi(f) \rVert \le \lVert f \rVert_\infty$. For $f(z) = \operatorname{Re} z$, $S_\delta(f) = \sum_i s_i E_B(\Omega_i) \to B$ by @eq:spbd-riemann, and similarly $\Phi(\operatorname{Im} z) = C$, so $\Phi(z) = T$.
-
-*The measure.* By the remark after @thm:spbd-borel-calculus, $\Phi$ extends to $B_b(K)$ with parts 1 to 3. As in the proof of @thm:spbd-spectral, $E(\Omega) = \Phi(\chi_{\Omega \cap K})$ is a projection-valued measure on $\mathbb{C}$, and $T = \int z \, dE$.
-
-*The support.* Let $z_0 \notin \sigma(T)$, let $r \lVert (T - z_0)^{-1} \rVert < 1$, and let $D$ be the open disc of radius $r$ about $z_0$. For $x$ in the range of $E(D)$, @eq:spbd-pvm-norm gives
-$$ \lVert (T - z_0) x \rVert^2 = \int_D |z - z_0|^2 \, d\mu^E_x \le r^2 \lVert x \rVert^2 , $$
-so $\lVert x \rVert \le \lVert (T - z_0)^{-1} \rVert \, r \lVert x \rVert$, and $x = 0$. So $E(D) = 0$. Countably many such discs cover the open set $\mathbb{C} \setminus \sigma(T)$, so $E(\mathbb{C} \setminus \sigma(T)) = 0$. That every point of $\sigma(T)$ is in the support follows as in @exr:spbd-support.
-
-*Uniqueness and the continuous calculus.* If $F$ is another such measure, then $\int p \, dF = p(T, T^*)$ for every polynomial $p$ in $z$ and $\overline{z}$, by @prop:spbd-pvm-integral. These polynomials are dense in $C(L)$ for every compact $L \subseteq \mathbb{C}$, since their real parts include all real polynomials in $\operatorname{Re} z$ and $\operatorname{Im} z$ (@thm:sw-stone-weierstrass). So $\mu^F_x = \mu^E_x$ and $F = E$ as in the proof of @thm:spbd-spectral. The same density shows that $f \mapsto \int f \, dE$ and the calculus of @thm:gelf-functional-calculus, which agree on these polynomials and are both bounded, agree on $C(\sigma(T))$.
+*Uniqueness.* If $F$ is another such measure, then $\int p \, dF = p(T, T^*)$ for every polynomial $p$ in $z$ and $\overline{z}$, by @prop:spbd-pvm-integral. These polynomials are dense in $C(L)$ for every compact $L \subseteq \mathbb{C}$, since their real parts include all real polynomials in $\operatorname{Re} z$ and $\operatorname{Im} z$ (@thm:sw-stone-weierstrass). So $\mu^F_x = \mu^E_x$, and $F = E$ as in the proof of @thm:spbd-spectral.
 :::
 
 A unitary $U$ is normal with $\sigma(U) \subseteq \mathbb{T}$, since $\lVert U \rVert = \lVert U^{-1} \rVert = 1$. Its measure lives on the circle, and $U^n = \int z^n \, dE$ for all $n \in \mathbb{Z}$, since $U^{-1} = U^* = \int \overline{z} \, dE$. The numbers $c_n = \langle x, U^n x \rangle$ form a positive definite sequence: since $(U^k)^* U^j = U^{j-k}$,
@@ -41,7 +31,7 @@ The four eigenvalues $1, -i, -1, i$ of the Fourier transform on the unit circle,
 :::
 
 ::: pitfall
-The proof needs $B C = C B$. Two self-adjoint operators that do not commute have projection-valued measures whose values do not commute, the products $P_{ij}$ are not projections, and $B + i C$ is not normal.
+The theorem needs normality. Every operator $\int f \, dE$ is normal, since it commutes with its adjoint $\int \overline{f} \, dE$ by @prop:spbd-pvm-integral. If $B$ and $C$ are self-adjoint, then $T = B + i C$ has $T^* T - T T^* = 2 i (B C - C B)$. So when $B C \ne C B$, $T$ is not normal, and no projection-valued measure gives $T = \int z \, dE$.
 :::
 
 ::: check chk:spbd-normal

@@ -31,7 +31,7 @@ Gram-Schmidt applied to $x, A x, A^2 x, \dots$ gives orthonormal vectors $q_1, q
 $$ A q_j = \beta_{j-1} q_{j-1} + \alpha_j q_j + \beta_j q_{j+1} , $$ {#eq:spbd-three-term}
 with $\alpha_j = \langle q_j, A q_j \rangle$ real and $\beta_j > 0$. With $Q_N = (q_1, \dots, q_N)$ and the Jacobi matrix $J_N$, tridiagonal with $\alpha_1, \dots, \alpha_N$ on the diagonal and $\beta_1, \dots, \beta_{N-1}$ beside it, this reads
 $$ A Q_N = Q_N J_N + \beta_N q_{N+1} e_N^T . $$ {#eq:spbd-lanczos-matrix}
-The $q_j$ are an orthonormal basis of the cyclic subspace $\mathcal{H}_x$ of Section 3.5, and in this basis $A$ restricted to $\mathcal{H}_x$ is the infinite Jacobi matrix.
+The $q_j$ are an orthonormal basis of the cyclic subspace $\mathcal{H}_x$ of @sec:spbd-multiplication, and in this basis $A$ restricted to $\mathcal{H}_x$ is the infinite Jacobi matrix.
 
 ::: algorithm alg:spbd-lanczos (Lanczos process with full reorthogonalization)
 1. input: a way to compute $A v$, a vector $x \ne 0$ and the number $N$ of steps
@@ -45,7 +45,8 @@ for j := 0; j < n; j++ {
     q = append(q, append([]float64(nil), v...))
     a(v, w) // w = A q_j
     alpha = append(alpha, dot(v, w))
-    // w = A q_j - alpha_j q_j - beta_{j-1} q_{j-1}, then full reorthogonalization
+    // subtract from w its components along q_1, ..., q_j, twice (full Gram-Schmidt);
+    // in exact arithmetic this leaves A q_j - alpha_j q_j - beta_{j-1} q_{j-1}
     for pass := 0; pass < 2; pass++ {
         for _, p := range q {
             c := dot(p, w)
@@ -77,7 +78,7 @@ for every polynomial $p$ of degree at most $2N - 1$. Here $\theta_k$ are the eig
 :::
 
 ::: proof
-First, $A^j x = Q_N J_N^j e_1$ for $j \le N - 1$. This holds for $j = 0$, since $x = q_1$. If it holds for $j \le N - 2$, then by @eq:spbd-lanczos-matrix $A^{j+1} x = Q_N J_N^{j+1} e_1 + \beta_N q_{N+1} e_N^T J_N^j e_1$, and $e_N^T J_N^j e_1 = 0$, since $J_N^j$ has no entries more than $j$ places from the diagonal. The same computation with $j = N - 1$ gives $A^N x = Q_N J_N^N e_1 + c \, q_{N+1}$ for a number $c$. Now let $a \le N - 1$ and $b \le N$. Since $Q_N^* Q_N = I$ and $q_{N+1}$ is orthogonal to the range of $Q_N$,
+Let $r_N = A q_N - \alpha_N q_N - \beta_{N-1} q_{N-1}$. Then $A Q_N = Q_N J_N + r_N e_N^T$, and $r_N$ is orthogonal to $q_1, \dots, q_N$. If $r_N \ne 0$ it is $\beta_N q_{N+1}$. If $r_N = 0$, the Krylov subspace is invariant under $A$, and the argument below holds as it stands. First, $A^j x = Q_N J_N^j e_1$ for $j \le N - 1$. This holds for $j = 0$, since $x = q_1$. If it holds for $j \le N - 2$, then $A^{j+1} x = Q_N J_N^{j+1} e_1 + r_N e_N^T J_N^j e_1$, and $e_N^T J_N^j e_1 = 0$, since $J_N^j$ has no entries more than $j$ places from the diagonal. The same computation with $j = N - 1$ gives $A^N x = Q_N J_N^N e_1 + c \, r_N$ for a number $c$. Now let $a \le N - 1$ and $b \le N$. Since $Q_N^* Q_N = I$ and $r_N$ is orthogonal to the range of $Q_N$,
 $$ \langle x, A^{a+b} x \rangle = \langle A^a x, A^b x \rangle = \langle Q_N J_N^a e_1, Q_N J_N^b e_1 \rangle = \langle e_1, J_N^{a+b} e_1 \rangle . $$
 Every degree up to $2N - 1$ is such an $a + b$. The second equality of @eq:spbd-gauss is $J_N = \sum_k \theta_k v_k v_k^T$.
 :::
@@ -93,7 +94,7 @@ The Gauss nodes of the Lanczos process for $-\Delta$ and $\delta_0$ after $N = 5
 :::
 
 ::: pitfall
-The weights $w_k$ are $\mu_x$ of no set. The rule matches the moments of $\mu_x$ up to degree $2N - 1$, not the values of its distribution function. For the arcsine law the function $\lambda \mapsto \mu_x((-\infty, \lambda])$ of the rule is a staircase whose steps have height $\frac1N$, close to the true function only up to $O(\frac1N)$.
+The weights $w_k$ are not the masses that $\mu_x$ gives to any sets. The rule matches the moments of $\mu_x$ up to degree $2N - 1$, not the values of its distribution function. For the arcsine law the function $\lambda \mapsto \mu_x((-\infty, \lambda])$ of the rule is a staircase whose steps have height $\frac1N$, close to the true function only up to $O(\frac1N)$.
 :::
 
 ::: check chk:spbd-computing

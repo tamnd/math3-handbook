@@ -104,7 +104,8 @@ func Lanczos(a Operator, size int, x []float64, n int) (alpha, beta []float64, e
 		q = append(q, append([]float64(nil), v...))
 		a(v, w) // w = A q_j
 		alpha = append(alpha, dot(v, w))
-		// w = A q_j - alpha_j q_j - beta_{j-1} q_{j-1}, then full reorthogonalization
+		// subtract from w its components along q_1, ..., q_j, twice (full Gram-Schmidt);
+		// in exact arithmetic this leaves A q_j - alpha_j q_j - beta_{j-1} q_{j-1}
 		for pass := 0; pass < 2; pass++ {
 			for _, p := range q {
 				c := dot(p, w)

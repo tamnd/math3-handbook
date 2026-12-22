@@ -14,9 +14,9 @@ So $U A U^{-1}$ is the multiplication by $g(\theta) = 2 - 2 \cos \theta$. Its sp
 
 What replaces the eigenvalues? Take the unit vector $\delta_0$, with $U \delta_0 = 1$. For every polynomial $p$,
 $$ \langle \delta_0, p(A) \delta_0 \rangle = \int_{-\pi}^{\pi} p(2 - 2 \cos \theta) \, \frac{d\theta}{2\pi} = \int_0^4 p(\lambda) \, \frac{d\lambda}{\pi \sqrt{\lambda (4 - \lambda)}} . $$ {#eq:spbd-arcsine}
-For the second equality put $\lambda = 2 - 2 \cos \theta$ on $(0, \pi)$. Then $d\lambda = 2 \sin \theta \, d\theta$ and $\sin \theta = \frac12 \sqrt{\lambda (4 - \lambda)}$, and the half $(-\pi, 0)$ gives the same integral. The density is the arcsine law (@fig:spbd-opening). It plays the role of the weights $|\langle e_j, x \rangle|^2$ of a vector on the eigenvalues of a matrix, and it is the spectral measure of $\delta_0$ in the sense of Section 3.2.
+For the second equality put $\lambda = 2 - 2 \cos \theta$ on $(0, \pi)$. Then $d\lambda = 2 \sin \theta \, d\theta$ and $\sin \theta = \frac12 \sqrt{\lambda (4 - \lambda)}$, and the half $(-\pi, 0)$ gives the same integral. The density is the arcsine law (@fig:spbd-opening). It plays the role of the weights $|\langle e_j, x \rangle|^2$ of a vector on the eigenvalues of a matrix, and it is the spectral measure of $\delta_0$ in the sense of @sec:spbd-borel.
 
-So "diagonal" will mean two things. First, $A$ is unitarily equivalent to a multiplication operator, as in @eq:spbd-laplacian-symbol (Section 3.5). Second, $A = \int \lambda \, dE(\lambda)$ for a measure $E$ whose values are orthogonal projections, the continuous analogue of $\sum_j \lambda_j P_j$ (Section 3.4). Both come from the measures of @eq:spbd-arcsine.
+So "diagonal" will mean two things. First, $A$ is unitarily equivalent to a multiplication operator, as in @eq:spbd-laplacian-symbol (@sec:spbd-multiplication). Second, $A = \int \lambda \, dE(\lambda)$ for a measure $E$ whose values are orthogonal projections, the continuous analogue of $\sum_j \lambda_j P_j$ (@sec:spbd-theorem). Both come from the measures of @eq:spbd-arcsine.
 
 ::: check chk:spbd-opening
 1. Compute $\langle \delta_0, A^2 \delta_0 \rangle$ from $A \delta_0$, and again from the first integral of @eq:spbd-arcsine.

@@ -4,7 +4,7 @@
 density 1/(pi sqrt(lambda (4 - lambda))) of the spectral measure of delta_0 (the arcsine law, mass 1) and the density
 sqrt(lambda (4 - lambda))/pi of the spectral measure of y = delta_1 - delta_{-1} (mass |y|^2 = 2). The program checks
 both masses by the substitution lambda = 2 - 2 cos(theta), and checks <y, A y> = 4 against the second density by a
-midpoint sum. The arcsine density is cut at height 1.
+midpoint sum. The arcsine density is drawn on [0.11, 3.89], so it stops near height 0.49.
 """
 
 import math

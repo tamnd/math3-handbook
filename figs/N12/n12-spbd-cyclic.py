@@ -28,6 +28,6 @@ def cyclic(c):
     c.polygon3([(0, 0, 0), (1.2, 0, 0), (1.2, 0, 1.2), (0, 0, 1.2)], fill="accent", k=0.8, edge="accent")
     c.axes3(length=1.45, labels=("e_1", "e_2", "e_3"))
     c.segment3((0, 0, 0), (0, 1.3, 0), color="ink", width=1.6)
-    c.arrow3((0, 0, 0), (1, 0, 1), color="accent", width=1.2, label="e_1 + e_3", pos="above right")
+    c.arrow3((0, 0, 0), (1, 0, 1), color="accent", width=1.2, label="e_1 + e_3", pos="above left")
     c.label((0.95, 0.95, 0), r"\ker(A - 1)", pos="below right", color="muted", size="scriptsize")
-    c.label((0.2, 0, 1.05), r"\mathcal{H}_{e_1 + e_3}", pos="left", color="accent", size="scriptsize")
+    c.label((0.2, 0, 1.05), r"\mathcal{H}_{e_1 + e_3}", pos="right", color="accent", size="scriptsize")

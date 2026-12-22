@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.73pt" height="159.81pt" viewBox="0 0 338.73 159.81">
 <!-- figure n12-spbd-quadrature from figs/N12/n12-spbd-quadrature.py, function quadrature; fig:spbd-quadrature -->
-<metadata id="m3-figure">{"name": "n12-spbd-quadrature", "source": "figs/N12/n12-spbd-quadrature.py", "function": "quadrature", "labels": ["fig:spbd-quadrature"], "sha256": "b547df7a643854ec67251bd2ee0e8071554d5d9e3faa3aad812970b920a94c02", "alt": "On top, the U-shaped arcsine density on [0, 4]. Below it three rows of dots, for N = 5, 10 and 20: the Gauss nodes, symmetric about 2 and denser near 0 and 4 than in the middle, with more dots in each lower row."}</metadata>
+<metadata id="m3-figure">{"name": "n12-spbd-quadrature", "source": "figs/N12/n12-spbd-quadrature.py", "function": "quadrature", "labels": ["fig:spbd-quadrature"], "sha256": "430bc1b5f5fd633671cd0b6fb9344f7e654e8c829df3c3efcdbbf3dff01d88d7", "alt": "On top, the U-shaped arcsine density on [0, 4]. Below it three rows of dots, for N = 5, 10 and 20: the Gauss nodes, symmetric about 2 and denser near 0 and 4 than in the middle, with more dots in each lower row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.94pt" height="140.73pt" viewBox="0 0 377.94 140.73">
-<!-- figure n12-spbd-multiplication from figs/N12/n12-spbd-multiplication.py, function multiplication; no label -->
-<metadata id="m3-figure">{"name": "n12-spbd-multiplication", "source": "figs/N12/n12-spbd-multiplication.py", "function": "multiplication", "labels": [], "sha256": "b41861cab185adc2cb514015ee36be036c023bcab01792db68b4e02e66ebbbc2", "alt": "Two panels. Left: the valley 2 - 2 cos theta on [-pi, pi], with a horizontal dashed line at height 1 that meets the curve at -pi/3 and pi/3. Right: two densities on [0, 4]: the U-shaped arcsine density, solid, and a dashed half ellipse that is 0 at both ends and has its top 2/pi at lambda = 2."}</metadata>
+<!-- figure n12-spbd-multiplication from figs/N12/n12-spbd-multiplication.py, function multiplication; fig:spbd-multiplication -->
+<metadata id="m3-figure">{"name": "n12-spbd-multiplication", "source": "figs/N12/n12-spbd-multiplication.py", "function": "multiplication", "labels": ["fig:spbd-multiplication"], "sha256": "0b51fe3a893c3f3ceada52666b6a69f83729a8b1ef2a0bbebd9fbd100d7a2c2f", "alt": "Two panels. Left: the valley 2 - 2 cos theta on [-pi, pi], with a horizontal dashed line at height 1 that meets the curve at -pi/3 and pi/3. Right: two densities on [0, 4]: the U-shaped arcsine density, solid, and a dashed half ellipse that is 0 at both ends and has its top 2/pi at lambda = 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

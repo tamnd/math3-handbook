@@ -4,7 +4,7 @@ The program runs the Lanczos process with full reorthogonalization for the matri
 x = delta_0, for N = 5, 10 and 20 steps, and takes the eigenvalues and squared first eigenvector components of the
 Jacobi matrix J_N. It checks alpha = 2, beta_1 = sqrt 2 and beta_j = 1 for j >= 2, the nodes 2 - 2 cos((2k + 1) pi /
 2N) and the weights 1/N of the Gauss-Chebyshev rule, and that the rule integrates lambda^k exactly against the arcsine
-law, with moments binom(2k, k), for k < 2N. The density on top is cut at height 0.9.
+law, with moments binom(2k, k), for k < 2N. The density on top is drawn on [0.17, 3.83], so it stops near height 0.39.
 """
 
 import math

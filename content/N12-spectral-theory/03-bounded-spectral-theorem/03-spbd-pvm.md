@@ -5,7 +5,7 @@ title: Projection-valued measures
 For a matrix, $A = \sum_j \lambda_j P_j$, and the projections $P_j$ add up over sets of eigenvalues: $E(\Omega) = \sum_{\lambda_j \in \Omega} P_j$ is the projection onto the sum of the eigenspaces with eigenvalues in $\Omega$. This set function is the object that survives for operators without eigenvectors.
 
 ::: definition def:spbd-pvm (Projection-valued measure)
-A **projection-valued measure** on $\mathbb{R}$ (or on $\mathbb{C}$) is a map $E$ from the Borel sets to the orthogonal projections on $\mathcal{H}$ with $E(\emptyset) = 0$, $E(\mathbb{R}) = I$, and
+Let $X$ be $\mathbb{R}$ or $\mathbb{C}$. A **projection-valued measure** on $X$ is a map $E$ from the Borel sets of $X$ to the orthogonal projections on $\mathcal{H}$ with $E(\emptyset) = 0$, $E(X) = I$, and
 $$ E \Big( \bigcup_{n} \Omega_n \Big) x = \sum_{n} E(\Omega_n) x \qquad \text{for every } x \in \mathcal{H} $$ {#eq:spbd-pvm}
 when $\Omega_1, \Omega_2, \dots$ are disjoint. The series converges in the norm of $\mathcal{H}$. It is also called a resolution of the identity. Its support is the complement of the union of the open sets $U$ with $E(U) = 0$.
 :::
@@ -22,6 +22,8 @@ $$ \Big\lVert \Big( \int f \, dE \Big) x \Big\rVert^2 = \int |f|^2 \, d\mu^E_x ,
 :::
 
 The proof is @exr:spbd-pvm-integral: check everything for simple functions with the two rules above, and pass to uniform limits.
+
+If the support $L$ of $E$ is bounded, it is compact, and $E(X \setminus L) = 0$, since $X \setminus L$ is a countable union of open sets $U$ with $E(U) = 0$. For a continuous $f$ on $X$, such as $\lambda$ or $z$, the integral $\int f \, dE$ then means $\int f \chi_L \, dE$. By @eq:spbd-pvm-norm the same operator comes from any compact set that carries $E$.
 
 ::: example ex:spbd-pvm-multiplication
 On $L^2[0, 1]$ let $E(\Omega)$ be the multiplication by $\chi_\Omega$. Each $E(\Omega)$ is an orthogonal projection, and @eq:spbd-pvm holds by dominated convergence in $L^2$. For $f \in L^2[0, 1]$, $\mu^E_f(\Omega) = \int_\Omega |f|^2 \, dx$, and $\int g \, dE = M_g$ for bounded Borel $g$, since the two sides have the same form $\int g \, \overline{u} v \, dx$. In particular $\int \lambda \, dE(\lambda) = M_x$. The support of $E$ is $[0, 1]$, but $E(\{\lambda\}) = 0$ for every $\lambda$.
