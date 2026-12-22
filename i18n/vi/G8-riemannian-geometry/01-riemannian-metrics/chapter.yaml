@@ -1,0 +1,9 @@
+title: "Mêtric Riemann"
+budget: 30
+concepts: [orthonormal-frame-field, warped-product, rotational-metric, riemannian-submersion, horizontal-lift-vector, fubini-study-metric, flat-torus, hyperbolic-space, homogeneous-riemannian-manifold, isotropic-riemannian-manifold, bi-invariant-metric, riemannian-density]
+figures: [g8-rmet-opening, g8-rmet-ellipses, g8-rmet-warped, g8-rmet-cone, g8-rmet-submersion, g8-rmet-hopf, g8-rmet-tori, g8-rmet-models, g8-rmet-grid]
+sources: [riemann1868, beltrami1868, gauss1825, study1905, hopf1931, whitney1936, nash1956, oneill1966, lee2018, petersen2016, docarmo1992, gallot2004, engman2004, mathlib2026]
+source: content/G8-riemannian-geometry/01-riemannian-metrics/chapter.yaml
+source_hash: "7467951a"
+translator: agent
+reviewed_by: ""
