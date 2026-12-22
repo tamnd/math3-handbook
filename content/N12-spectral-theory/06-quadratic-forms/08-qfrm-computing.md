@@ -61,7 +61,7 @@ for it := 0; it < 500; it++ {
 
 ## The corner slows the convergence
 
-The table gives the results of `examples/N12/forms` for the L-shape and the unit square, whose first eigenvalue is $2\pi^2 \approx 19.73921$ by @ex:qfrm-box. The errors use $9.6397238440$ and $2\pi^2$. The rate is $\log_2 \big( (\lambda_{4\ell} - \lambda_{2\ell}) / (\lambda_{2\ell} - \lambda_\ell) \big)$, computed from the values alone, so it can be found without the exact value.
+The table gives the results of `examples/N12/forms` for the L-shape and the unit square, whose first eigenvalue is $2\pi^2 \approx 19.73921$ by @ex:qfrm-box. The errors use $9.6397238440$ and $2\pi^2$. The rate is $\log_2 \big( (\lambda_{4\ell} - \lambda_{2\ell}) / (\lambda_{2\ell} - \lambda_\ell) \big)$, computed from the values of the table only, without the exact value.
 
 | $\ell$ | L-shape: $\lambda_\ell$ | error | rate | square: $\lambda_\ell$ | error | rate |
 | --- | --- | --- | --- | --- | --- | --- |

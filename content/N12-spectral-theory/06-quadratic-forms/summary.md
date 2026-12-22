@@ -11,7 +11,7 @@ title: Summary
 - The Beurling-Deny criterion: $e^{-tA}$ preserves positive functions if and only if $|u| \in Q(q)$ and $q(|u|) \le q(u)$ for $u \in Q(q)$ (@thm:qfrm-beurling-deny). For $U \subset V$ the heat operators satisfy $|e^{t\Delta_U} f| \le e^{t\Delta_V} |f| \le K_t * |f|$ (@prop:qfrm-domination). The Dirichlet heat kernel lies between $0$ and the free kernel.
 - One expression has many forms. On $(0, 1)$ the Dirichlet, Neumann and Robin forms of $\int |u'|^2$ give three different operators. The Neumann and Robin conditions are natural: the operator has them and the form domain does not (@ex:qfrm-interval-forms). The Krein extension $A_K$ is the smallest nonnegative extension, with $A_K \le B \le A_F$ for every nonnegative self-adjoint extension $B$ (@thm:qfrm-krein). On $(0, 1)$ it has the eigenvalue $0$ with the eigenfunctions $1$ and $x$ (@ex:qfrm-krein-interval).
 - Finite elements minimize the form on a space $V_\ell \subset Q_U$ of piecewise linear functions. The results are upper bounds that decrease as the mesh is refined (@alg:qfrm-fem-eigen). On the square the error falls like $\ell^2$. On the L-shape the corner slows the rate towards $\frac43$, and the value $9.6397238440$ is approached from above.
-- In N11 the form domain $Q_U$ is $H_0^1(U)$, and elliptic regularity gives $D(-\Delta_U) = H^2(U) \cap H_0^1(U)$ for good boundaries (@sec:qfrm-link-n11).
+- In N11 the form domain $Q_U$ is $H_0^1(U)$, and elliptic regularity gives $D(-\Delta_U) = H^2(U) \cap H_0^1(U)$ for good boundaries, as the last section of this chapter explains.
 
 ## Symbols
 
