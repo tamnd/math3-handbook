@@ -16,7 +16,7 @@ Các iđêan giải thích điều còn thiếu. Khi $-5$ là một bình phươ
 $$ 2p = \operatorname{N}(\xi) = (2x + y)^2 + 5y^2 = 4x^2 + 4xy + 6y^2 . $$
 Do đó $p = 2x^2 + 2xy + 3y^2$. Đây là dạng thứ hai ở phần mở đầu. Nó là chuẩn trên iđêan $\mathfrak{p}_2$, chia cho chuẩn của $\mathfrak{p}_2$.
 
-Vậy mỗi số nguyên tố $p \nmid 20$ mà $-5$ là một bình phương thì có đúng một trong hai dạng. Nó không thể có cả hai, vì $\mathfrak{p}$ hoặc là iđêan chính hoặc không, và phép tính có thể đọc ngược lại. Bước này là @lem:qfld-values ở dưới. Cùng lập luận đó cho mọi iđêan giải thích vì sao trong @fig:idfn-classes không số nào là chuẩn trong cả hai lớp, cho tới chặn ở đó.
+Vậy mỗi số nguyên tố $p \nmid 20$ mà $-5$ là một bình phương thì có đúng một trong hai dạng. Nó không thể có cả hai, vì $\mathfrak{p}$ hoặc là iđêan chính hoặc không, và phép tính có thể đọc ngược lại. Bước này là @lem:qfld-values ở dưới. Cùng lập luận đó cho mọi iđêan giải thích vì sao trong @fig:idfn-classes không số nào là chuẩn trong cả hai lớp, cho tới cận ở đó.
 
 ## Một đồng dư thấy được gì
 

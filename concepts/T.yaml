@@ -2128,10 +2128,10 @@
 - id: minkowski-bound
   term:
     en: Minkowski bound
-    vi: chặn Minkowski
+    vi: cận Minkowski
   forms:
     en: [Minkowski bounds, Minkowski's bound]
-    vi: [các chặn Minkowski]
+    vi: [các cận Minkowski]
   home: T2/05-geometry-of-numbers/07-geon-bound
   prerequisites: [minkowski-convex-body-theorem, canonical-embedding-number-field, norm-of-ideal]
 - id: hermite-theorem-discriminant

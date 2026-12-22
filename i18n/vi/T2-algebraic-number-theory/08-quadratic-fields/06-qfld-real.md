@@ -15,7 +15,7 @@ Cho $d > 0$ là một biệt thức cơ bản. Có một phần tử khả ngh�
 :::
 
 ::: proof
-Theo @thm:pell-existence có các số nguyên dương với $x^2 - dy^2 = 1$, nên có một phần tử khả nghịch $x + y\sqrt d > 1$. Cho $\eta = (x + y\sqrt d)/2$ là một phần tử khả nghịch bất kỳ $> 1$. Khi đó $\eta' = \pm\eta^{-1}$, nên $\lvert \eta' \rvert < 1$. Do đó $x = \eta + \eta' > 0$ và $y\sqrt d = \eta - \eta' > 0$. Vậy $x, y \geq 1$, và dưới mỗi chặn chỉ có hữu hạn phần tử khả nghịch như vậy. Cho $\varepsilon$ là phần tử nhỏ nhất.
+Theo @thm:pell-existence có các số nguyên dương với $x^2 - dy^2 = 1$, nên có một phần tử khả nghịch $x + y\sqrt d > 1$. Cho $\eta = (x + y\sqrt d)/2$ là một phần tử khả nghịch bất kỳ $> 1$. Khi đó $\eta' = \pm\eta^{-1}$, nên $\lvert \eta' \rvert < 1$. Do đó $x = \eta + \eta' > 0$ và $y\sqrt d = \eta - \eta' > 0$. Vậy $x, y \geq 1$, và dưới mỗi cận chỉ có hữu hạn phần tử khả nghịch như vậy. Cho $\varepsilon$ là phần tử nhỏ nhất.
 
 Cho $\eta > 0$ là một phần tử khả nghịch, và cho $\varepsilon^k \leq \eta < \varepsilon^{k + 1}$. Khi đó $\eta\varepsilon^{-k}$ là một phần tử khả nghịch trong khoảng $[1, \varepsilon)$, nên nó bằng $1$. Với $\eta < 0$ ta lấy $-\eta$.
 

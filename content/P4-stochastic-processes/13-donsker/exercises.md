@@ -61,7 +61,7 @@ Let $S$ be the simple walk with the steps $\pm 1$.
 1. Let $X_n$ be random elements of $C[0, 1]$ with $X_n(0) = 0$, such that for each $\varepsilon > 0$
 $$ \lim_{\delta \to 0} \limsup_{n \to \infty} \ \sup_{0 \le s \le 1 - \delta} \frac1\delta \, \mathbb{P}\big(\max_{s \le t \le s + \delta} \lvert X_n(t) - X_n(s) \rvert \ge \varepsilon\big) = 0 . $$
 Show that their laws are tight.
-2. Let $\xi_1, \xi_2, \ldots$ be independent with perhaps different laws, with the mean $0$, the variance $1$ and $\lvert \xi_k \rvert \le c$. Show that $\widetilde{W}_n \Rightarrow B$.
+2. Let $\xi_1, \xi_2, \ldots$ be independent with perhaps different laws, with the mean $0$, the variance $1$ and $\lvert \xi_k \rvert \le c$. Define $\widetilde{W}_n$ from their sums as in @def:dnsk-rescaled-walk, with $\sigma = 1$. Show that $\widetilde{W}_n \Rightarrow B$.
 :::
 
 ::: exercise exr:dnsk-exponential-ks {level=3}

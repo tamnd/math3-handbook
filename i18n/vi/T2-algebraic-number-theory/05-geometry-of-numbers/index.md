@@ -22,7 +22,7 @@ Sau chương này, bạn có thể:
 - chứng minh bổ đề Blichfeldt và định lý Minkowski, và nói những giả thiết nào là cần;
 - chọn một dàn và một tập lồi để chứng minh một khẳng định về các số nguyên;
 - vẽ dàn của một iđêan bằng phép nhúng chính tắc, và tính đối thể tích của nó;
-- tính chặn Minkowski của một trường, và tìm một phần tử ngắn nhất của một iđêan trong một trường bậc hai ảo;
+- tính cận Minkowski của một trường, và tìm một phần tử ngắn nhất của một iđêan trong một trường bậc hai ảo;
 - chứng minh rằng $\lvert d_K \rvert > 1$ với $K \neq \mathbb{Q}$, và rằng chỉ hữu hạn trường có biệt thức bị chặn.
 
 ## Kiến thức cần có

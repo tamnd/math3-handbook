@@ -17,7 +17,7 @@ và mọi $\mathfrak{P}_i$ khác nhau với bậc thặng dư $f$.
 :::
 
 ::: proof
-Trường $L = \mathbb{Q}(\zeta_n)$ là mở rộng Galois của $\mathbb{Q}$, nên mọi nguyên tố trên $p$ có cùng $e$ và cùng $f$. Ta gọi chúng là $e_L$ và $f_L$, và $g_L$ là số các nguyên tố đó, nên $e_L f_L g_L = \varphi(n) = \varphi(p^a)\varphi(m)$. Trường này chứa $\mathbb{Q}(\zeta_{p^a})$, trong đó $p$ có chỉ số rẽ nhánh $\varphi(p^a)$ theo @lem:cyfd-lambda (với $p^a \leq 2$ thì chỉ số này là $1$). Nó cũng chứa $\mathbb{Q}(\zeta_m)$, trong đó $p$ có bậc thặng dư $f$ và $g$ nguyên tố theo @thm:ramk-cyclotomic. Các số $e$ và $f$ có tính nhân trong các tháp (@eq:ramk-tower-ef), và trên mỗi nguyên tố của trường nhỏ có một nguyên tố của trường lớn. Do đó $e_L \geq \varphi(p^a)$, $f_L \geq f$ và $g_L \geq g$. Tích của ba chặn dưới là $\varphi(p^a)fg = \varphi(n)$. Vậy cả ba là đẳng thức.
+Trường $L = \mathbb{Q}(\zeta_n)$ là mở rộng Galois của $\mathbb{Q}$, nên mọi nguyên tố trên $p$ có cùng $e$ và cùng $f$. Ta gọi chúng là $e_L$ và $f_L$, và $g_L$ là số các nguyên tố đó, nên $e_L f_L g_L = \varphi(n) = \varphi(p^a)\varphi(m)$. Trường này chứa $\mathbb{Q}(\zeta_{p^a})$, trong đó $p$ có chỉ số rẽ nhánh $\varphi(p^a)$ theo @lem:cyfd-lambda (với $p^a \leq 2$ thì chỉ số này là $1$). Nó cũng chứa $\mathbb{Q}(\zeta_m)$, trong đó $p$ có bậc thặng dư $f$ và $g$ nguyên tố theo @thm:ramk-cyclotomic. Các số $e$ và $f$ có tính nhân trong các tháp (@eq:ramk-tower-ef), và trên mỗi nguyên tố của trường nhỏ có một nguyên tố của trường lớn. Do đó $e_L \geq \varphi(p^a)$, $f_L \geq f$ và $g_L \geq g$. Tích của ba cận dưới là $\varphi(p^a)fg = \varphi(n)$. Vậy cả ba là đẳng thức.
 :::
 
 ::: example ex:cyfd-splitting (Các số nguyên tố chia hết $n$)
