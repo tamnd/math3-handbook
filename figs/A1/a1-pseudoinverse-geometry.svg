@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="181.24pt" viewBox="0 0 378.1 181.24">
 <!-- figure a1-pseudoinverse-geometry from figs/A1/a1-pseudoinverse-geometry.py, function pinv; fig:pseudoinverse-geometry -->
-<metadata id="m3-figure">{"name": "a1-pseudoinverse-geometry", "source": "figs/A1/a1-pseudoinverse-geometry.py", "function": "pinv", "labels": ["fig:pseudoinverse-geometry"], "sha256": "6149fe20f81b452159e24b99fd5738b9dc427cea90ecd4af34540570a78e7430", "alt": "Left: the row space and the null space of A as two perpendicular lines, the line of solutions of A x = p parallel to the null space, and x+ at the foot of the perpendicular from 0. Right: the column space line, the point b off the line, and its projection p."}</metadata>
+<metadata id="m3-figure">{"name": "a1-pseudoinverse-geometry", "source": "figs/A1/a1-pseudoinverse-geometry.py", "function": "pinv", "labels": ["fig:pseudoinverse-geometry"], "sha256": "59688eec93b326b7a773ccfd511a80163dac7eb6e31ac3d4ce44c3e7530d242d", "alt": "Left: the row space and the null space of A as two perpendicular lines, the line of solutions of A x = p parallel to the null space, and x+ at the foot of the perpendicular from 0. Right: the column space line, the point b off the line, and its projection p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -145,6 +145,7 @@
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 91.79 -90.09 L 58.74 -46.21 " transform="matrix(0.996, 0, 0, -0.996, -1.401, 2.549)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 105.2 -63.3 L 100.29 -60.86 L 97.82 -65.76 " transform="matrix(0.996, 0, 0, -0.996, -1.401, 2.549)"/>
 <path fill="#1f2328" d="M 58.78 48.56 C 58.78 47.63 58.02 46.88 57.09 46.88 C 56.16 46.88 55.4 47.63 55.4 48.56 C 55.4 49.49 56.16 50.25 57.09 50.25 C 58.02 50.25 58.78 49.49 58.78 48.56 Z M 58.78 48.56 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 150.79 13.56 L 129.92 13.56 C 129.38 13.56 128.93 14 128.93 14.55 L 128.93 23.86 C 128.93 24.4 129.38 24.85 129.92 24.85 L 150.79 24.85 C 151.33 24.85 151.78 24.4 151.78 23.86 L 151.78 14.55 C 151.78 14 151.33 13.56 150.79 13.56 Z M 150.79 13.56 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-0-0" x="130.419" y="21.882"/>
 </g>
@@ -158,6 +159,7 @@
 <g fill="#962c54">
 <use xlink:href="#glyph-0-3" x="147.463" y="21.882"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 162.67 126.27 L 143.97 126.27 C 143.42 126.27 142.98 126.72 142.98 127.27 L 142.98 135.53 C 142.98 136.08 143.42 136.52 143.97 136.52 L 162.67 136.52 C 163.22 136.52 163.66 136.08 163.66 135.53 L 163.66 127.27 C 163.66 126.72 163.22 126.27 162.67 126.27 Z M 162.67 126.27 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="144.466" y="133.557"/>
 </g>
@@ -166,6 +168,7 @@
 <use xlink:href="#glyph-0-2" x="153.768" y="133.557"/>
 <use xlink:href="#glyph-0-3" x="159.347" y="133.557"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 29.36 31.34 L 4.18 31.34 C 3.62 31.34 3.18 31.78 3.18 32.33 L 3.18 40.4 C 3.18 40.95 3.62 41.39 4.18 41.39 L 29.36 41.39 C 29.91 41.39 30.36 40.95 30.36 40.4 L 30.36 32.33 C 30.36 31.78 29.91 31.34 29.36 31.34 Z M 29.36 31.34 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="4.671" y="38.049"/>
 </g>
@@ -178,12 +181,14 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="24.256" y="38.049"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 118.4 65.7 L 108.05 65.7 C 107.5 65.7 107.05 66.14 107.05 66.69 L 107.05 74.25 C 107.05 74.79 107.5 75.23 108.05 75.23 L 118.4 75.23 C 118.95 75.23 119.39 74.79 119.39 74.25 L 119.39 66.69 C 119.39 66.14 118.95 65.7 118.4 65.7 Z M 118.4 65.7 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-3-0" x="108.542" y="73.73"/>
 </g>
 <g fill="#962c54">
 <use xlink:href="#glyph-4-0" x="113.551" y="70.382"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 66.59 39.16 L 60.59 39.16 C 60.05 39.16 59.6 39.61 59.6 40.15 L 59.6 45.05 C 59.6 45.61 60.05 46.05 60.59 46.05 L 66.59 46.05 C 67.14 46.05 67.59 45.61 67.59 45.05 L 67.59 40.15 C 67.59 39.61 67.14 39.16 66.59 39.16 Z M 66.59 39.16 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="61.09" y="44.542"/>
 </g>
@@ -241,6 +246,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 271.42 -45.07 L 276.32 -47.54 L 273.89 -52.44 " transform="matrix(0.996, 0, 0, -0.996, -1.401, 2.549)"/>
 <path fill="#1f2328" d="M 351.11 93.81 C 351.11 92.88 350.36 92.12 349.42 92.12 C 348.49 92.12 347.73 92.88 347.73 93.81 C 347.73 94.74 348.49 95.5 349.42 95.5 C 350.36 95.5 351.11 94.74 351.11 93.81 Z M 351.11 93.81 "/>
 <path fill="#962c54" d="M 268.14 52.32 C 268.14 51.38 267.39 50.63 266.46 50.63 C 265.53 50.63 264.77 51.38 264.77 52.32 C 264.77 53.25 265.53 54 266.46 54 C 267.39 54 268.14 53.25 268.14 52.32 Z M 268.14 52.32 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 306.71 7.73 L 289.55 7.73 C 289.01 7.73 288.56 8.17 288.56 8.72 L 288.56 16.98 C 288.56 17.53 289.01 17.98 289.55 17.98 L 306.71 17.98 C 307.25 17.98 307.7 17.53 307.7 16.98 L 307.7 8.72 C 307.7 8.17 307.25 7.73 306.71 7.73 Z M 306.71 7.73 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-0-0" x="290.051" y="15.011"/>
 </g>
@@ -249,9 +255,11 @@
 <use xlink:href="#glyph-0-2" x="297.805" y="15.011"/>
 <use xlink:href="#glyph-0-3" x="303.385" y="15.011"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 359.72 89.15 L 353.89 89.15 C 353.34 89.15 352.89 89.59 352.89 90.14 L 352.89 97.48 C 352.89 98.03 353.34 98.47 353.89 98.47 L 359.72 98.47 C 360.27 98.47 360.71 98.03 360.71 97.48 L 360.71 90.14 C 360.71 89.59 360.27 89.15 359.72 89.15 Z M 359.72 89.15 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-1" x="354.384" y="96.869"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 261.99 46.51 L 229.43 46.51 C 228.88 46.51 228.43 46.95 228.43 47.5 L 228.43 57.13 C 228.43 57.68 228.88 58.12 229.43 58.12 L 261.99 58.12 C 262.54 58.12 262.98 57.68 262.98 57.13 L 262.98 47.5 C 262.98 46.95 262.54 46.51 261.99 46.51 Z M 261.99 46.51 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-3-2" x="229.923" y="54.543"/>
 </g>

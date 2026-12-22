@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.45pt" height="151.1pt" viewBox="0 0 374.45 151.1">
 <!-- figure c1-flp-quadratic from figs/C1/c1-flp-quadratic.py, function quadratic; fig:flp-quadratic -->
-<metadata id="m3-figure">{"name": "c1-flp-quadratic", "source": "figs/C1/c1-flp-quadratic.py", "function": "quadratic", "labels": ["fig:flp-quadratic"], "sha256": "9ec97f6f89d4521ceedda8edd37a885d91c835ddb3aeeff599a122a6b09a5341", "alt": "A plot of the relative error of the small root against b from 10 to 10^9, both on scales of powers of ten. The school formula (dots) climbs from about 10^-16 at b = 10 to 1 near b = 10^8, close to a dashed line of slope 2. The stable formula (accent) stays at the bottom of the plot, below 10^-16, for every b."}</metadata>
+<metadata id="m3-figure">{"name": "c1-flp-quadratic", "source": "figs/C1/c1-flp-quadratic.py", "function": "quadratic", "labels": ["fig:flp-quadratic"], "sha256": "50e8d86e3c2672238d5d7b56c84c680cea319c670ed15e76d73e928dfb5f3b81", "alt": "A plot of the relative error of the small root against b from 10 to 10^9, both on scales of powers of ten. The school formula (dots) climbs from about 10^-16 at b = 10 to 1 near b = 10^8, close to a dashed line of slope 2. The stable formula (accent) stays at the bottom of the plot, below 10^-16, for every b."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -304,6 +304,7 @@
 <use xlink:href="#glyph-3-4" x="179.267" y="20.55"/>
 <use xlink:href="#glyph-3-9" x="181.358" y="20.55"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 212.48 118.73 L 165.18 118.73 C 164.64 118.73 164.19 119.18 164.19 119.73 L 164.19 126.35 C 164.19 126.89 164.64 127.34 165.18 127.34 L 212.48 127.34 C 213.03 127.34 213.47 126.89 213.47 126.35 L 213.47 119.73 C 213.47 119.18 213.03 118.73 212.48 118.73 Z M 212.48 118.73 "/>
 <g fill="#422c96">
 <use xlink:href="#glyph-3-0" x="165.678" y="125.751"/>
 <use xlink:href="#glyph-3-10" x="168.768" y="125.751"/>

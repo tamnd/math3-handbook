@@ -24,7 +24,7 @@ $$ \int_{\mathbb{R}^n} \hat f(y) \, g(y) \, dy = \int_{\mathbb{R}^n} f(x) \, \ha
 Cả hai tích phân đều hội tụ, vì $\hat f$ và $\hat g$ bị chặn. Hàm $f(x) g(y) e^{-2\pi i x \cdot y}$ khả tích trên $\mathbb{R}^n \times \mathbb{R}^n$, với tích phân của môđun bằng $\lVert f \rVert_1 \lVert g \rVert_1$. Lấy tích phân của nó theo $x$ trước cho vế trái, và theo $y$ trước cho vế phải, theo @thm:fub-fubini.
 :::
 
-Đẳng thức này là **công thức nhân**. Chương 6 dùng nó để chứng minh định lý Plancherel trên $\mathcal{S}(\mathbb{R}^n)$. Chương 8 dùng nó để định nghĩa biến đổi của một phân bố tăng chậm $T$ bởi $\hat T(\varphi) = T(\hat \varphi)$.
+Đẳng thức này là **công thức nhân**. Chương 6 dùng nó để chứng minh định lý Plancherel trên $\mathcal{S}(\mathbb{R}^n)$. Chương 8 dùng nó để định nghĩa biến đổi của một phân bố ôn hòa $T$ bởi $\hat T(\varphi) = T(\hat \varphi)$.
 
 Phép nghịch đảo cần một thứ thay cho phần tử đơn vị còn thiếu của tích chập (Mục 5.3). Trên đường tròn, Chương 2 đã dùng các nhân tốt: các hàm dương có trung bình $1$ mà khối lượng dồn về $0$ (@def:fejr-good-kernel). Trên $\mathbb{R}^n$, các hàm Gauss làm việc đó. Với $\delta > 0$, đặt
 $$ G_\delta(x) = \delta^{-n/2} e^{-\pi |x|^2 / \delta} , \qquad \hat G_\delta(\xi) = e^{-\pi \delta |\xi|^2} , $$ {#eq:ftr-gauss-kernel}
