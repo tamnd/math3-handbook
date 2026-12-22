@@ -805,6 +805,8 @@ symbols:
         meaning: the Hurst index of fractional Brownian motion
       - scope: N9/09-hamilton-jacobi-equation
         meaning: the Hamiltonian, a function of the slope p
+      - scope: T2/07-unit-theorem
+        meaning: the hyperplane of the vectors whose coordinates have the sum 0
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -11027,4 +11029,31 @@ symbols:
   - latex: 'M_K'
     meaning: the Minkowski bound of $K$
     concept: minkowski-bound
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 7
+  - latex: '\operatorname{Log}_K'
+    meaning: the logarithmic embedding of the nonzero elements of $K$, with the factor 2 at complex embeddings
+    concept: logarithmic-embedding
+    volume: T2
+  - latex: '\Lambda_K'
+    meaning: the unit lattice of $K$, the image of the units under the logarithmic embedding
+    concept: unit-lattice
+    volume: T2
+  - latex: 'R_K'
+    meaning: the regulator of $K$
+    concept: regulator-number-field
+    volume: T2
+  - latex: 'A_K'
+    meaning: Artin's lower bound for a unit $u > 1$ of a cubic field with negative discriminant
+    volume: T2
+  - latex: 'K^+'
+    meaning: the real subfield of a CM field $K$
+    concept: cm-field
+    volume: T2
+  - latex: '\mathcal{O}_{K,S}^{\times}'
+    meaning: the group of the S-units of $K$
+    concept: s-unit
+    volume: T2
+  - latex: 'E_1'
+    meaning: the group of the units of norm 1 of a number field
     volume: T2

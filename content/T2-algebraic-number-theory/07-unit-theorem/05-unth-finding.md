@@ -58,10 +58,45 @@ The search goes through $c = 1, 2, 3, \dots$ and stops at the first unit $u > 1$
 ::: algorithm alg:unth-cubic (The fundamental unit of a pure cubic field)
 Input: a cube-free integer $m \geq 2$. Output: the fundamental unit $\varepsilon_1 > 1$ of $\mathbb{Q}(\sqrt[3]m)$. The program uses floating point numbers to choose candidates, and checks each norm with integers.
 
-REGION:cubic
+```go file=examples/T2/units/units.go region=cubic
+// Fundamental returns the fundamental unit of the field of t, the cube root
+// of the cube-free number m > 1. The third basis element is
+// (p + q*t + t^2/k)/s.
+func Fundamental(m int64) Elem {
+    _, k := split(m)
+    p, q, s := int64(0), int64(0), int64(1)
+    if m%9 == 1 {
+        p, q, s = k, k, 3
+    } else if m%9 == 8 {
+        p, q, s = k, -k, 3
+    }
+    t, d := math.Cbrt(float64(m)), k*s
+    for c := int64(1); ; c++ {
+        // The conjugate is X + Y*t*w + Z*t^2*w^2 with a cube root of unity w.
+        z := float64(c) / float64(d)
+        y0 := z*t - float64(c*q)/float64(s) // near this y the imaginary part is 0
+        for y := math.Ceil(y0 - 1.2/t); y <= y0+1.2/t; y++ {
+            Y := y + float64(c*q)/float64(s)
+            x0 := (Y*t+z*t*t)/2 - float64(c*p)/float64(s)
+            for x := math.Ceil(x0 - 1); x <= x0+1; x++ {
+                X := x + float64(c*p)/float64(s)
+                re, im := X-(Y*t+z*t*t)/2, (Y-z*t)*t*math.Sqrt(3)/2
+                u := X + Y*t + z*t*t
+                if u <= 1 || (re*re+im*im)*u > 4 { // the exact value is 1
+                    continue
+                }
+                e := Elem{int64(x)*d + c*k*p, int64(y)*d + c*k*q, c, d}
+                if e.IsUnit(m) {
+                    return e
+                }
+            }
+        }
+    }
+}
+```
 :::
 
-The search ends, because units exist by @thm:unth-dirichlet. It can be slow, since the number of steps grows with $\varepsilon_1$ and not with its number of digits. For $m = 23$ and $m = 29$ the units are much larger than for the other $m \leq 30$ (@exr:unth-pure-table). Methods for large fields combine many relations between ideals, as in our example with $\sqrt[3]5$. They find the class group and the units together [@cohen1993].
+The search ends, because units exist by @thm:unth-dirichlet. It can be slow, since the number of steps grows with $\varepsilon_1$ and not with its number of digits. For $m = 23$ it takes $267901370$ steps, and for $m = 29$ it would take about $10^{16}$ (@exr:unth-pure-table). Methods for large fields combine many relations between ideals, as in our example with $\sqrt[3]5$. They find the class group and the units together [@cohen1993].
 
 ::: check chk:unth-finding
 1. In $\mathbb{Z}[\sqrt{10}]$ compute the norms of $4 + \sqrt{10}$ and $2 + \sqrt{10}$. Can you make a unit from them?

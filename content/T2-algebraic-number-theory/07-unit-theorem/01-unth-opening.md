@@ -2,7 +2,7 @@
 title: Units on a line
 ---
 
-A unit of $\mathcal{O}_K$ is an element with an inverse in $\mathcal{O}_K$. By @prop:nrmd-units the units are the elements of $\mathcal{O}_K$ with norm $1$ or $-1$. They form a group $\mathcal{O}_K^{\times}$ under multiplication. We met them as a nuisance: an ideal $(\alpha)$ knows its generator only up to a unit, and a product of coprime integers that is an $m$-th power gives factors that are $m$-th powers only up to units (@sec:idfn-dedekind). To solve equations we need to know the units. How large can the group be?
+A unit of $\mathcal{O}_K$ is an element with an inverse in $\mathcal{O}_K$. By @prop:nrmd-units the units are the elements of $\mathcal{O}_K$ with norm $1$ or $-1$. They form a group $\mathcal{O}_K^{\times}$ under multiplication. We met them as a nuisance. An ideal $(\alpha)$ knows its generator only up to a unit. If a product of coprime integers is an $m$-th power, its factors are $m$-th powers only up to units (@sec:idfn-dedekind). To solve equations we need to know the units. How large can the group be?
 
 In an imaginary quadratic field it is small. For $a + b\sqrt{-5}$ the norm is $a^2 + 5b^2$, and this is $1$ only for $a = \pm1$ and $b = 0$. The points of norm $1$ lie on an ellipse, and an ellipse contains finitely many lattice points. For $\sqrt2$ the ellipse becomes a pair of hyperbolas, and there the units never stop.
 

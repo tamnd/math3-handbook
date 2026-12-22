@@ -41,7 +41,51 @@ $$ [\mathcal{O}_K^{\times} : \mu_K\langle\eta_1, \dots, \eta_r\rangle] = \frac{\
 ::: algorithm alg:unth-regulator (The determinant of a system of units)
 Input: a monic irreducible polynomial $f$ of $\mathbb{Z}[x]$ with a root $a$, and $r$ units of $\mathbb{Q}(a)$ as polynomials in $a$. Output: the absolute value of the determinant of @prop:unth-regulator as a floating point number. It is $R_K$ when the units are fundamental, and $0$ up to rounding when they are dependent.
 
-REGION:regulator
+```go file=examples/T2/units/units.go region=regulator
+// Log returns the logarithmic embedding of the element u(a) of Q(a), where a
+// is a root of f. The real embeddings come first.
+func Log(f, u []int64) []float64 {
+    var v []float64
+    re, im := Roots(f)
+    for _, x := range re {
+        v = append(v, math.Log(cmplx.Abs(eval(u, complex(x, 0)))))
+    }
+    for _, z := range im {
+        v = append(v, 2*math.Log(cmplx.Abs(eval(u, z))))
+    }
+    return v
+}
+
+// Regulator returns the absolute value of the determinant of the logarithms
+// of r units, without the last coordinate. Here r is the unit rank.
+func Regulator(f []int64, units ...[]int64) float64 {
+    r, d := len(units), 1.0
+    m := make([][]float64, r)
+    for i, u := range units {
+        m[i] = Log(f, u)
+    }
+    for c := range r { // elimination with the largest pivot
+        p := c
+        for i := c; i < r; i++ {
+            if math.Abs(m[i][c]) > math.Abs(m[p][c]) {
+                p = i
+            }
+        }
+        m[c], m[p] = m[p], m[c]
+        if m[c][c] == 0 {
+            return 0
+        }
+        d *= m[c][c]
+        for i := c + 1; i < r; i++ {
+            q := m[i][c] / m[c][c]
+            for j := c; j < r; j++ {
+                m[i][j] -= q * m[c][j]
+            }
+        }
+    }
+    return math.Abs(d)
+}
+```
 :::
 
 The program leaves out the last embedding. It uses the roots $a_1, \dots, a_{r_1}$ of $f$ that are real, and then one root from each pair of complex ones.
