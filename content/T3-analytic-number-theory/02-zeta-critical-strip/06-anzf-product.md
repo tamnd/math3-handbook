@@ -39,7 +39,7 @@ The map $\rho \mapsto 1 - \rho$ permutes the zeros, so the last two sums are equ
 :::
 
 ::: pitfall pit:anzf-sum-inverse (The sum of 1/rho)
-The series $\sum_\rho \frac1\rho$ does not converge absolutely, by @exr:anzf-divergent. It has a value only if we fix an order. The sum over $|\gamma_\rho| \le T$ contains $\rho$ and $\bar\rho$ together, so it is real, and it tends to $-B$ as $T \to \infty$. In the same way the factors $e^{s/\rho}$ are needed for the absolute convergence of the product. With the order by $|\gamma_\rho|$ they cancel against $e^{Bs}$:
+The series $\sum_\rho \frac1\rho$ does not converge absolutely, by @exr:anzf-divergent. It has a value only in a fixed order. The sum over $|\gamma_\rho| \le T$ contains $\rho$ and $\bar\rho$ together, so it is real, and it tends to $-B$ as $T \to \infty$. In this order the factors $e^{s/\rho}$ of the product cancel against $e^{Bs}$:
 $$ \xi(s) = \tfrac12 \lim_{T \to \infty} \prod_{|\gamma_\rho| \le T} \Big( 1 - \frac s\rho \Big) . $$ {#eq:anzf-product-pairs}
 :::
 
@@ -72,7 +72,7 @@ $$ B = \tfrac12 \log(4\pi) - 1 - \tfrac\gamma2 = -0.0230957\ldots $$ {#eq:anzf-b
 The second form in @eq:anzf-xi gives $\frac{\xi'}{\xi}(s) = \frac{1}{s - 1} - \frac12 \log \pi + \frac12 \frac{\Gamma'}{\Gamma}(\frac s2 + 1) + \frac{\zeta'}{\zeta}(s)$. Combine this with @eq:anzf-xi-log-derivative. For $B$ put $s = 0$, where the sum over the zeros is $0$. This needs the value $\zeta'(0) = -\frac12 \log 2\pi$ of Section 2.8, whose proof does not use this section. @exr:anzf-b-value has the computation.
 :::
 
-So @eq:anzf-b-sum says that $\sum_\rho \operatorname{Re} \frac1\rho = 0.0230957\ldots$ This small number is known exactly, although no zero is known exactly.
+So $\sum_\rho \operatorname{Re} \frac1\rho = 0.0230957\ldots$ by @eq:anzf-b-sum.
 
 ::: example ex:anzf-sum-pairs (How the sum fills up)
 A pair $\frac12 \pm i\gamma_\rho$ gives $2 \operatorname{Re} \frac1\rho = \frac{1}{1/4 + \gamma_\rho^2}$ to the sum. The zeros of Section 2.9 give these partial sums.
@@ -81,7 +81,7 @@ A pair $\frac12 \pm i\gamma_\rho$ gives $2 \operatorname{Re} \frac1\rho = \frac{
 |---|---|---|---|---|---|
 | sum | $0.0049990$ | $0.0135352$ | $0.0199849$ | $0.0210349$ | $0.0230957$ |
 
-The first pair already gives a fifth of the sum. The rest comes slowly, since $200$ pairs reach only the height $396$.
+The rest comes slowly, since $200$ pairs reach only the height $396$.
 :::
 
 ::: check chk:anzf-product

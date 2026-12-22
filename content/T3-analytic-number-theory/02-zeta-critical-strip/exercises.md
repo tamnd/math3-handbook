@@ -74,7 +74,7 @@ Let $\sigma > 1$. Show that the mean of $|\zeta(\sigma + it)|^4$ over $1 \le t \
 :::
 
 ::: exercise exr:anzf-riemann-memoir {level=4 source=riemann1859}
-Read Riemann's memoir of eight pages, in the original or in the translation in Edwards' book. List its statements about $\zeta$, $\xi$ and the number of primes. For each one say whether Riemann proves it, whether this chapter or N5 proves it, and where the rest is proved.
+Read Riemann's memoir, in the original or in the translation in Edwards' book. List its statements about $\zeta$, $\xi$ and the number of primes. For each one say whether Riemann proves it, whether this chapter or N5 proves it, and where the rest is proved.
 :::
 
 ::: exercise exr:anzf-siegel {level=4 source=siegel1932}

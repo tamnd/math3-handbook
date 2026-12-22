@@ -2,15 +2,11 @@
 title: Poisson's formula for the theta function
 ---
 
-The sum $\theta(t) = \sum_{n \in \mathbb{Z}} e^{-\pi n^2 t}$ is easy for large $t$. At $t = 4$ three terms give $\theta(4) = 1 + 2e^{-4\pi} + \cdots = 1.0000070$. At $t = \frac14$ we need more terms:
-$$ \theta\big( \tfrac14 \big) \approx 1 + 2 (0.455938 + 0.043214 + 0.000851 + 0.000003) = 2.000012 . $$
-This is two times $\theta(4)$. N5 used the relation $\theta(\frac1t) = \sqrt t \, \theta(t)$ in its proof of the functional equation (@prop:gz-theta), and left its proof to Fourier analysis. Here it follows from a general formula of Poisson, which Chapter 4 uses again.
+The sum $\theta(t) = \sum_{n \in \mathbb{Z}} e^{-\pi n^2 t}$ is easy for large $t$. At $t = 4$ three terms give $1.0000070$. At $t = \frac14$ we need nine terms, and we find $\theta(\frac14) = 1 + 2 (0.455938 + 0.043214 + 0.000851 + 0.000003) = 2.000012$. This is two times $\theta(4)$. N5 used the relation $\theta(\frac1t) = \sqrt t \, \theta(t)$ in its proof of the functional equation (@prop:gz-theta), and left its proof to Fourier analysis. Here it follows from a general formula of Poisson, which Chapter 4 uses again.
 
 ## A sum of shifts
 
-Let $f$ be a function on $\mathbb{R}$ that is small far from $0$. Add all its shifts by integers:
-$$ F(x) = \sum_{n \in \mathbb{Z}} f(n + x) . $$
-This sum has the period $1$, since $x + 1$ gives the same terms in another order. A function of period $1$ can be written with the waves $e(nx)$. Which numbers stand before the waves? @fig:anzf-poisson shows an example with $f(x) = e^{-4\pi x^2}$. Three terms already give the sum to within $0.001$.
+Let $f$ be a function on $\mathbb{R}$ that is small far from $0$. Add all its shifts by integers: $F(x) = \sum_{n \in \mathbb{Z}} f(n + x)$. This sum has the period $1$, so we can try to write it with the waves $e(nx)$. Which numbers stand before the waves? @fig:anzf-poisson shows an example with $f(x) = e^{-4\pi x^2}$. Three terms already give the sum to within $0.001$.
 
 ::: figure fig:anzf-poisson {fig=t3-anzf-poisson width=0.95}
 Left: the shifts $f(n + x)$ of $f(x) = e^{-4\pi x^2}$ (thin) and their sum $F(x)$ (thick). Right: $F(x)$ (thick) with the Fourier sum of $1$ term (dotted), $2$ terms (dashed) and $3$ terms (thin). The largest gaps are $0.5000$, $0.0441$ and $0.0009$.
@@ -25,9 +21,7 @@ Let $G$ be continuous on $\mathbb{R}$ with period $1$, and let its Fourier coeff
 ::: proof
 By the M-test @prop:nsp-m-test the series converges uniformly, and its sum is continuous with period $1$. By @prop:nsp-integral-limit we may integrate it term by term against $e(-kx)$, so its Fourier coefficients are the $c_k$. Let $H$ be $G$ minus this sum. Then all Fourier coefficients of $H$ are $0$, and $\int_0^1 H \overline{P} = 0$ for each finite sum $P(x) = \sum a_k e(kx)$.
 
-Let $\varepsilon > 0$. By @cor:sw-trigonometric, with $\theta = 2\pi x$, there is such a $P$ with $|H - P| < \varepsilon$ everywhere. So
-$$ \int_0^1 |H|^2 = \int_0^1 H \big( \overline{H} - \overline{P} \big) \le \varepsilon \max |H| . $$
-This holds for each $\varepsilon$, so $\int_0^1 |H|^2 = 0$. Since $H$ is continuous, $H = 0$.
+Let $\varepsilon > 0$. By @cor:sw-trigonometric, with $\theta = 2\pi x$, there is such a $P$ with $|H - P| < \varepsilon$ everywhere. So $\int_0^1 |H|^2 = \int_0^1 H (\overline{H} - \overline{P}) \le \varepsilon \max |H|$ for each $\varepsilon$, and $\int_0^1 |H|^2 = 0$. Since $H$ is continuous, $H = 0$.
 :::
 
 ## The formula
@@ -39,17 +33,13 @@ and both series converge absolutely. In particular $\sum_n f(n) = \sum_n \hat f(
 :::
 
 ::: proof
-The plan has three steps: $F$ is of class $C^2$, its Fourier coefficients are the numbers $\hat f(k)$, and they are small enough for the lemma.
+*Step 1: the sum of the shifts.* Let $F(x) = \sum_n f(n + x)$. Let $A \ge 1$ and $|x| \le A$. For $|n| \ge 2A$ we have $|n + x| \ge \frac{|n|}{2}$, so $f(n + x)$, $f'(n + x)$ and $f''(n + x)$ are at most $\frac{4C}{4 + n^2}$. By the M-test the three series $\sum f(n + x)$, $\sum f'(n + x)$ and $\sum f''(n + x)$ converge absolutely and uniformly on $[-A, A]$. So the partial sums of the first two form Cauchy sequences in $C^1[-A, A]$. By @prop:nsp-derivative-limit, used two times, $F$ is of class $C^2$, and its derivatives are the other two sums. Here $A$ is arbitrary, and $F$ has the period $1$.
 
-*Step 1.* Let $A \ge 1$ and $|x| \le A$. For $|n| \ge 2A$ we have $|n + x| \ge \frac{|n|}{2}$, so $f(n + x)$, $f'(n + x)$ and $f''(n + x)$ are at most $\frac{4C}{4 + n^2}$. By the M-test the three series $\sum f(n + x)$, $\sum f'(n + x)$ and $\sum f''(n + x)$ converge absolutely and uniformly on $[-A, A]$. The partial sums of the first series form a Cauchy sequence in $C^1[-A, A]$. By @prop:nsp-derivative-limit the sum $F$ is of class $C^1$, with $F'(x) = \sum f'(n + x)$. The same argument for $F'$ shows that $F$ is of class $C^2$, with $F''(x) = \sum f''(n + x)$. Here $A$ is arbitrary, and $F$ has the period $1$.
-
-*Step 2.* The series of $F$ converges uniformly on $[0, 1]$, so by @prop:nsp-integral-limit
+*Step 2: its coefficients.* The series of $F$ converges uniformly on $[0, 1]$, so by @prop:nsp-integral-limit
 $$ \int_0^1 F(x) \, e(-kx) \, dx = \sum_{n \in \mathbb{Z}} \int_0^1 f(n + x) \, e(-kx) \, dx = \sum_{n \in \mathbb{Z}} \int_n^{n + 1} f(u) \, e(-ku) \, du = \hat f(k) . $$
 Here $u = n + x$.
 
-*Step 3.* Let $k \neq 0$. Integrate by parts two times over $[0, 1]$. The boundary terms cancel, because $F$, $F'$ and $e(-kx)$ have the period $1$. So
-$$ \hat f(k) = \frac{1}{(2\pi i k)^2} \int_0^1 F''(x) \, e(-kx) \, dx , \qquad |\hat f(k)| \le \frac{\max |F''|}{4\pi^2 k^2} . $$
-So $\sum_k |\hat f(k)| < \infty$, and @lem:anzf-fourier-sum gives the formula.
+*Step 3: they are small.* Let $k \neq 0$. Integrate by parts two times over $[0, 1]$. The boundary terms cancel, because $F$, $F'$ and $e(-kx)$ have the period $1$. So $(2\pi i k)^2 \hat f(k) = \int_0^1 F''(x) \, e(-kx) \, dx$, and $|\hat f(k)| \le \frac{\max |F''|}{4\pi^2 k^2}$. The sum of these numbers is finite, and @lem:anzf-fourier-sum gives the formula.
 :::
 
 ::: example ex:anzf-poisson-coth (A slow sum made fast)
@@ -68,9 +58,7 @@ For $a = 0$ the first formula is $\theta(\frac1t) = \sqrt t \, \theta(t)$.
 :::
 
 ::: proof
-Let $f(x) = e^{-\pi t x^2}$. The function and its first two derivatives are a polynomial times $e^{-\pi t x^2}$, so the theorem applies. Put $u = \sqrt{\pi t} \, x$ and use @prop:res-gaussian-fourier at $\frac{2\pi\xi}{\sqrt{\pi t}}$:
-$$ \hat f(\xi) = \frac{1}{\sqrt{\pi t}} \int_{-\infty}^\infty e^{-u^2} e^{-2\pi i \xi u/\sqrt{\pi t}} \, du = \frac{1}{\sqrt{\pi t}} \cdot \sqrt\pi \, e^{-\pi \xi^2/t} = \frac{1}{\sqrt t} \, e^{-\pi \xi^2/t} . $$
-This is the first formula, with $x = a$. By Step 1 of the proof above, its left side can be differentiated in $a$ term by term. On the right side the derivatives of the terms are $O_t(|n| \, e^{-\pi n^2/t})$, so this side can be differentiated too. The derivative of a term on the left is $-2\pi t (n + a) \, e^{-\pi (n + a)^2 t}$, and on the right it has the factor $2\pi i n$. Division by $-2\pi t$ gives the second formula.
+Let $f(x) = e^{-\pi t x^2}$. The function and its first two derivatives are a polynomial times $e^{-\pi t x^2}$, so the theorem applies. Put $u = \sqrt{\pi t} \, x$. Then @prop:res-gaussian-fourier at $\frac{2\pi\xi}{\sqrt{\pi t}}$ gives $\hat f(\xi) = \frac{1}{\sqrt{\pi t}} \cdot \sqrt\pi \, e^{-\pi \xi^2/t} = \frac{1}{\sqrt t} \, e^{-\pi \xi^2/t}$. This is the first formula, with $x = a$. By Step 1 of the proof above, its left side can be differentiated in $a$ term by term. On the right side the derivatives of the terms are $O_t(|n| \, e^{-\pi n^2/t})$, so this side can be differentiated too. The derivative of a term on the left is $-2\pi t (n + a) \, e^{-\pi (n + a)^2 t}$, and on the right it has the factor $2\pi i n$. Division by $-2\pi t$ gives the second formula.
 :::
 
 ::: example ex:anzf-theta-small (Theta near 0)

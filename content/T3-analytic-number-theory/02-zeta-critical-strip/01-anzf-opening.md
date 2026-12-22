@@ -10,9 +10,9 @@ The program of this chapter computes $|\zeta(\sigma + it)|$ on three vertical li
 | $100$ | $1.1920$ | $2.6927$ | $75.6882$ | $63.4936$ |
 | $1000$ | $0.9597$ | $0.9978$ | $1926.8716$ | $2007.8451$ |
 
-The first column stays near $1$. The reason is short. For $\sigma = 2$ each term of the series has $|n^{-s}| = n^{-2}$, so $|\zeta(2 + it)| \le \zeta(2) = 1.6449\ldots$ The [[euler-product|Euler product]] gives a bound from below. Each factor has $|1 - p^{-s}|^{-1} \ge (1 + p^{-2})^{-1}$, and the product of these numbers is $\zeta(4)/\zeta(2) = 0.6579\ldots$, because $(1 + p^{-2})^{-1} = (1 - p^{-2})/(1 - p^{-4})$.
+The first column stays near $1$. For $\sigma = 2$ each term of the series has $|n^{-s}| = n^{-2}$, so $|\zeta(2 + it)| \le \zeta(2) = 1.6449\ldots$ The [[euler-product|Euler product]] gives a bound from below. Each factor has $|1 - p^{-s}|^{-1} \ge (1 + p^{-2})^{-1}$, and the product of these numbers is $\zeta(4)/\zeta(2) = 0.6579\ldots$, because $(1 + p^{-2})^{-1} = (1 - p^{-2})/(1 - p^{-4})$.
 
-The third column grows, and the last column shows how fast. Here the functional equation works. The middle column shows no rule at all, and it is the column that this chapter is about.
+The third column grows like the last one, and the functional equation is the reason. The middle column shows no rule. This chapter is about that column.
 
 ## The functional equation as a factor
 
@@ -47,7 +47,7 @@ For $\sigma > 1$ there is no zero by @thm:gz-euler-product, and for $\sigma = 1$
 For the second part, $\overline{\zeta(\bar s)}$ and $\zeta(s)$ are holomorphic for $s \neq 1$ and agree for $s > 1$, so they are equal. This gives $\bar\rho$ with its order. In the critical strip $X(s)$ is holomorphic and not $0$, since $\sin\frac{\pi s}{2} \neq 0$ and $\Gamma(1 - s)$ is finite and not $0$ there. So $\zeta(s)$ and $\zeta(1 - s)$ have zeros of the same order at $\rho$.
 :::
 
-In the picture at the start of the chapter, all zeros in the strip lie on the dotted line. For a zero on this line, $1 - \bar\rho = \rho$, and the four points of the second part are only two. A zero off the line would come with three others. The [[riemann-hypothesis|Riemann hypothesis]] says that this does not happen. Nothing in this chapter assumes it.
+In @fig:anzf-opening all zeros in the strip lie on the critical line. There $1 - \bar\rho = \rho$, so a zero comes with one other. A zero off the line would come with three others. The [[riemann-hypothesis|Riemann hypothesis]] says that this does not happen. Nothing in this chapter assumes it.
 
 ::: check chk:anzf-opening
 1. Find $\zeta(-3)$ from $\zeta(4) = \frac{\pi^4}{90}$ and @eq:anzf-factor.

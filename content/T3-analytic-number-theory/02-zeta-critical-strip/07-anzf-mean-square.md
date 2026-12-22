@@ -31,8 +31,7 @@ with an absolute constant.
 :::
 
 ::: proof
-*Terms with $m < \frac n2$.* Here $\log\frac nm > \log 2$. For $n \le X$ we have $n^{-\sigma} = n^{1 - \sigma} \cdot \frac1n \le \frac{X^{1 - \sigma}}{n}$. So these terms add at most
-$$ \frac{1}{\log 2} \Big( \sum_{n \le X} \frac{1}{n^\sigma} \Big)^2 \le \frac{X^{2 - 2\sigma}}{\log 2} (1 + \log X)^2 . $$
+*Terms with $m < \frac n2$.* Here $\log\frac nm > \log 2$. For $n \le X$ we have $n^{-\sigma} = n^{1 - \sigma} \cdot \frac1n \le \frac{X^{1 - \sigma}}{n}$. So these terms add at most $\frac{1}{\log 2} \big( \sum_{n \le X} n^{-\sigma} \big)^2 \le \frac{1}{\log 2} X^{2 - 2\sigma} (1 + \log X)^2$.
 
 *Terms with $\frac n2 \le m < n$.* Put $m = n - r$ with $1 \le r \le \frac n2$. Then $\log\frac nm = -\log(1 - \frac rn) \ge \frac rn$, and $m^{-\sigma} \le 2 n^{-\sigma}$. So these terms add at most
 $$ \sum_{n \le X} \frac{2}{n^{2\sigma}} \sum_{r \le n} \frac nr \le 2 (1 + \log X) \sum_{n \le X} \frac{n^{2 - 2\sigma}}{n} \le 2 X^{2 - 2\sigma} (1 + \log X)^2 . $$
@@ -46,9 +45,7 @@ $$ \lim_{T \to \infty} \frac1T \int_1^T |\zeta(\sigma + it)|^2 \, dt = \zeta(2\s
 ::: proof
 Let $\frac12 < \sigma \le 1$. All constants may depend on $\sigma$. We compute the integral over $[T, 2T]$ for $T \ge 2$ and then add such intervals.
 
-*One interval.* For $T \le t \le 2T$ use @lem:anzf-approximation with $x = T$. The term $\frac{T^{1 - s}}{s - 1}$ has the size at most $\frac{T^{1 - \sigma}}{T}$. So $\zeta(\sigma + it) = P(t) + E(t)$ with
-$$ P(t) = \sum_{n \le T} n^{-\sigma - it} , \qquad E(t) = O(T^{-\sigma}) . $$
-Multiply out $|P|^2 = P \overline{P}$ and integrate. The terms with $m = n$ give $T \sum_{n \le T} n^{-2\sigma} = T \zeta(2\sigma) + O(T^{2 - 2\sigma})$. The terms with $m \neq n$ give at most $4 D(T)$, since each integral of $(\frac nm)^{it}$ is at most $\frac{2}{\log(n/m)}$ for $m < n$. By @lem:anzf-off-diagonal and $2 - 2\sigma < 1$,
+*One interval.* For $T \le t \le 2T$ use @lem:anzf-approximation with $x = T$. The term $\frac{T^{1 - s}}{s - 1}$ has the size at most $\frac{T^{1 - \sigma}}{T}$. So $\zeta(\sigma + it) = P(t) + E(t)$ with $P(t) = \sum_{n \le T} n^{-\sigma - it}$ and $E(t) = O(T^{-\sigma})$. Multiply out $|P|^2 = P \overline{P}$ and integrate. The terms with $m = n$ give $T \sum_{n \le T} n^{-2\sigma} = T \zeta(2\sigma) + O(T^{2 - 2\sigma})$. The terms with $m \neq n$ give at most $4 D(T)$, since each integral of $(\frac nm)^{it}$ is at most $\frac{2}{\log(n/m)}$ for $m < n$. By @lem:anzf-off-diagonal and $2 - 2\sigma < 1$,
 $$ \int_T^{2T} |P(t)|^2 \, dt = T \zeta(2\sigma) + O\big( T^{2 - 2\sigma} \log^2 T \big) = T \zeta(2\sigma) + o(T) . $$
 Moreover $\int_T^{2T} |E|^2 = O(T^{1 - 2\sigma})$. By the inequality of Cauchy and Schwarz the mixed terms are at most $2 \big( \int |P|^2 \int |E|^2 \big)^{1/2} = O(T^{1 - \sigma})$. So $\int_T^{2T} |\zeta(\sigma + it)|^2 \, dt = T \zeta(2\sigma) + o(T)$.
 

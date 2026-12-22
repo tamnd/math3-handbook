@@ -2,7 +2,7 @@
 title: Special values and signs
 ---
 
-Two numbers of the last sections are still open: the value $\zeta'(0)$ in the constant $B$, and a proof that no zero lies below the first one that we see. The first number gives the second result.
+Two things are still open: the value $\zeta'(0)$ in the constant $B$, and a proof that no zero lies below the first one that we see. The first gives the second.
 
 ## Values on the real line
 
@@ -14,7 +14,7 @@ $\zeta(0) = -\frac12$ and $\zeta'(0) = -\frac12 \log 2\pi$.
 The first value is in @ex:anzf-zero-value. For the second, differentiate @eq:anzf-zeta-first at $s = 0$. The first term gives $-1$. The last term is $\frac{s (s + 1)}{2}$ times a holomorphic function, and the factor vanishes at $0$ with the derivative $\frac12$. So $\zeta'(0) = -1 + \frac12 J$ with $J = \int_1^\infty \frac{\{x\} - \{x\}^2}{x^2} \, dx$. The same integral is in Stirling's formula. In @eq:anzf-stirling the shift $x \mapsto x - 1$ gives $R(1) = \frac12 J$. Since $\log \Gamma(1) = 0$, the formula at $z = 1$ says $0 = -1 + \frac12 \log 2\pi + \frac12 J$. So $\zeta'(0) = -1 + 1 - \frac12 \log 2\pi$.
 :::
 
-On $(0, 1)$ the zeta function is negative. N5 deduces this from @eq:gz-eta. The formula @eq:anzf-zeta-em gives it with a number: for $K = 0$ and $N = 1$ the remainder is between $0$ and $\frac\sigma{12}$, so
+On $(0, 1)$ the zeta function is negative. For $K = 0$ and $N = 1$ the remainder in @eq:anzf-zeta-em is between $0$ and $\frac\sigma{12}$, so
 $$ \zeta(\sigma) \le \frac{1}{\sigma - 1} + \frac12 + \frac{\sigma}{12} < -1 + \frac12 + \frac1{12} < 0 \qquad (0 < \sigma < 1) . $$ {#eq:anzf-negative}
 For example, $\zeta(\frac12) = -1.4603545\ldots$ So a nontrivial zero is never real.
 
@@ -22,14 +22,14 @@ At the even integers $\zeta(2k)$ is a rational multiple of $\pi^{2k}$ by @eq:gz-
 
 ## No zeros below height 14
 
-One can find zeros by looking for changes of sign. How does one prove that a region has none? The sum over the zeros gives an answer. It is $0.0230957\ldots$, all its terms are positive, and each zero of small height would add a large term. So a few known zeros leave no room for a low one.
+A change of sign shows a zero. How does one prove that a region has none? The sum over the zeros is $0.0230957\ldots$, all its terms are positive, and a zero of small height would add a large term. So a few known zeros leave no room for a low one.
 
 ::: proposition prop:anzf-no-low-zero (No low zeros)
 $\zeta$ has no nontrivial zero $\rho$ with $|\gamma_\rho| \le 14$.
 :::
 
 ::: proof
-The plan: find ten zeros above $14$ and subtract their terms from the sum. Then show that zeros below $14$ would come at least two at a time, and that two are too many.
+We find ten zeros above $14$ and subtract their terms from the sum. Zeros below $14$ would come at least two at a time, and two are too many.
 
 *Step 1: ten zeros.* The Hardy function $Z(t) = e^{i\vartheta(t)} \zeta(\frac12 + it)$ of @eq:gz-hardy-z is real. Its angle is $\vartheta(t) = \operatorname{Im} \log\Gamma(\frac14 + \frac{it}{2}) - \frac t2 \log \pi$. We computed it at eleven points.
 
@@ -54,7 +54,7 @@ $$ \frac{2\beta}{\beta^2 + \gamma_\rho^2} + \frac{2 (1 - \beta)}{(1 - \beta)^2 +
 This is again more than $0.00966$, so there is no such zero.
 :::
 
-The first zero is at $14.1347\ldots$, so the bound $14$ is near the truth. The proof used no table of zeros, only eleven values of $\zeta$ with proved errors. Section 7.2 counts the zeros up to any height with the argument principle.
+The first zero is at $14.1347\ldots$ The proof used no table of zeros, only eleven values of $\zeta$ with proved errors. Section 7.2 counts the zeros up to any height with the argument principle.
 
 ::: check chk:anzf-values
 1. Suppose that we knew only that $\zeta$ has the zero near $14.13$. Which bound for $|\gamma_\rho|$ would Step 3 give for zeros off the line?

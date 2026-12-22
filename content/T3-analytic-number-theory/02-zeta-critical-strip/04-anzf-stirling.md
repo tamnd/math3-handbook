@@ -2,7 +2,7 @@
 title: Stirling's formula in the plane
 ---
 
-The factor $X(s)$ contains gamma functions, so we must know the size of $\Gamma(z)$ far from the real axis. N1 has Stirling's formula for the numbers $n!$ (@thm:stirling). Does the same expression work for complex $z$? Let
+The factor $X(s)$ contains gamma functions, so we need the size of $\Gamma(z)$ far from the real axis. Does Stirling's formula for $n!$ (@thm:stirling) also work for complex $z$? Let
 $$ S(z) = \big( z - \tfrac12 \big) \log z - z + \tfrac12 \log 2\pi . $$ {#eq:anzf-stirling-main}
 The table shows the distance from $\log \Gamma(z)$ to $S(z)$.
 
@@ -15,7 +15,7 @@ The error is close to $\frac{1}{12|z|}$ in all these directions. This fails near
 
 ## Which logarithm
 
-The plane without $(-\infty, 0]$ is simply connected, and $\Gamma$ has no zero and no pole there. By @cor:cint-log-simply-connected it has a holomorphic logarithm. We write $\log \Gamma(z)$ for the one that is real for $z > 0$.
+In the plane without $(-\infty, 0]$ the function $\Gamma$ has no zero and no pole, so it has a holomorphic logarithm there (@cor:cint-log-simply-connected). We write $\log \Gamma(z)$ for the one that is real for $z > 0$.
 
 ::: pitfall pit:anzf-log-gamma (Two logarithms)
 $\log\Gamma(z)$ is not the principal value of the logarithm of the number $\Gamma(z)$. The imaginary part of $\log \Gamma(\frac12 + 10i)$ is $13.03$, and the principal value has an imaginary part in $(-\pi, \pi]$.
@@ -30,7 +30,7 @@ Let $0 < \delta \le \pi$. If $z \neq 0$ and $|\arg z| \le \pi - \delta$, then
 $$ |R(z)| \le \frac{1}{12 \, |z| \sin^2(\delta/2)} . $$ {#eq:anzf-stirling-bound}
 :::
 
-This is **Stirling's formula in the plane**. For $z > 0$ take $\delta = \pi$, and the bound is $\frac{1}{12z}$. For $\operatorname{Re} z > 0$ take $\delta = \frac\pi2$, and it is $\frac{1}{6|z|}$. The bound grows as $\delta \to 0$, so a fixed constant holds only in a fixed sector (@fig:anzf-stirling).
+This is **Stirling's formula in the plane**. The bound is $\frac{1}{12z}$ for $z > 0$ (take $\delta = \pi$) and $\frac{1}{6|z|}$ for $\operatorname{Re} z > 0$ (take $\delta = \frac\pi2$). The bound grows as $\delta \to 0$, so a fixed constant holds only in a fixed sector (@fig:anzf-stirling).
 
 ::: figure fig:anzf-stirling {fig=t3-anzf-stirling width=0.95}
 Left: the sector $|\arg z| \le \pi - \delta$ for $\delta = \frac\pi6$ and three rays in it. Right: $|z| \cdot |R(z)|$ on the rays with $\arg z = 0$ (solid), $\frac\pi2$ (dashed) and $\frac{5\pi}{6}$ (dotted). All three tend to $\frac1{12}$, the thin line, and the last one starts far above it.
@@ -59,7 +59,7 @@ Differentiate @eq:anzf-stirling under the integral. The bound of Step 4 gives $|
 $$ \frac{\Gamma'}{\Gamma}(z) = \log z - \frac{1}{2z} + O_\delta\Big( \frac{1}{|z|^2} \Big) . $$ {#eq:anzf-digamma}
 
 ::: remark rem:anzf-stirling-series (More terms)
-The same proof with $m = 2K + 2$ in place of $2$ gives the terms $\sum_{k = 1}^K \frac{B_{2k}}{2k (2k - 1) z^{2k - 1}}$ after $S(z)$. The error is then at most $\frac{|B_{2K + 2}|}{(2K + 2)(2K + 1) |z|^{2K + 1}} \sin^{-2K - 2} \frac\delta2$. The programs of this chapter use $K = 10$ after a shift of $z$ to $\operatorname{Re} z \ge 12$.
+The same proof with $m = 2K + 2$ in place of $2$ gives the terms $\sum_{k = 1}^K \frac{B_{2k}}{2k (2k - 1) z^{2k - 1}}$ after $S(z)$, and an error $O_{K, \delta}(|z|^{-2K - 1})$. The programs of this chapter use $K = 10$ after a shift of $z$ to $\operatorname{Re} z \ge 12$.
 :::
 
 ## The size on vertical lines
@@ -71,13 +71,11 @@ with a constant that depends only on $a$ and $b$.
 :::
 
 ::: proof
-Since $\Gamma(\bar z) = \overline{\Gamma(z)}$, let $t \ge 1$. All $z = \sigma + it$ of the statement are in one sector $|\arg z| \le \pi - \delta$, where $\delta$ depends on $a$. So $R(z) = O(\frac1t)$. The real part of $S(z)$ is
-$$ \big( \sigma - \tfrac12 \big) \log |z| - t \arg z - \sigma + \tfrac12 \log 2\pi . $$
-Here $\log|z| = \log t + O(\frac{1}{t^2})$, and $\arg z = \frac\pi2 - \arctan\frac\sigma t = \frac\pi2 - \frac\sigma t + O(\frac{1}{t^3})$. So $-t \arg z - \sigma = -\frac{\pi t}{2} + O(\frac{1}{t^2})$. Take the exponential.
+Since $\Gamma(\bar z) = \overline{\Gamma(z)}$, let $t \ge 1$. All $z = \sigma + it$ of the statement are in one sector $|\arg z| \le \pi - \delta$, where $\delta$ depends on $a$. So $R(z) = O(\frac1t)$. The real part of $S(z)$ is $(\sigma - \frac12) \log |z| - t \arg z - \sigma + \frac12 \log 2\pi$. Here $\log|z| = \log t + O(\frac{1}{t^2})$, and $\arg z = \frac\pi2 - \arctan\frac\sigma t = \frac\pi2 - \frac\sigma t + O(\frac{1}{t^3})$. So $-t \arg z - \sigma = -\frac{\pi t}{2} + O(\frac{1}{t^2})$. Take the exponential.
 :::
 
 ::: example ex:anzf-gamma-ten (A value of the gamma function)
-At $z = \frac12 + 10i$ the formula gives $\sqrt{2\pi} \, e^{-5\pi} = 3.7775 \cdot 10^{-7}$. By @exr:gz-gamma-critical the exact value is $\sqrt{\pi/\cosh 10\pi}$, which has the same digits. At $\sigma = 2$ the quotient of $|\Gamma(2 + it)|$ and the main term is $1.0198$ for $t = 5$ and $1.0002$ for $t = 50$.
+At $z = \frac12 + 10i$ the formula gives $\sqrt{2\pi} \, e^{-5\pi} = 3.7775 \cdot 10^{-7}$. The exact value $\sqrt{\pi/\cosh 10\pi}$ of @exr:gz-gamma-critical has the same digits. At $\sigma = 2$ the quotient of $|\Gamma(2 + it)|$ and the main term is $1.0198$ for $t = 5$ and $1.0002$ for $t = 50$.
 :::
 
 ::: proposition prop:anzf-factor-size (Size of the factor)
@@ -87,10 +85,10 @@ with a constant that depends only on $a$ and $b$. On the critical line $|X(\frac
 :::
 
 ::: proof
-Let $|t| \ge 2$ and use @eq:anzf-factor-symmetric. By @eq:anzf-gamma-size at $\frac{1 - s}{2}$ and $\frac s2$, whose imaginary parts have the size $\frac{|t|}{2}$, the constants and the exponentials cancel. What is left is $\pi^{\sigma - 1/2} \big( \frac{|t|}{2} \big)^{\frac{1 - \sigma}{2} - \frac\sigma2} = \big( \frac{|t|}{2\pi} \big)^{1/2 - \sigma}$, times $1 + O(\frac{1}{|t|})$. For $1 \le |t| \le 2$ both sides are continuous and positive on a compact set, so their quotient is bounded. The last sentence is @exr:anzf-factor-line.
+Let $|t| \ge 2$ and use @eq:anzf-factor-symmetric. By @eq:anzf-gamma-size at $\frac{1 - s}{2}$ and $\frac s2$, whose imaginary parts have the size $\frac{|t|}{2}$, the constants and the exponentials cancel. What is left is $\pi^{\sigma - 1/2} \big( \frac{|t|}{2} \big)^{\frac{1 - \sigma}{2} - \frac\sigma2} = \big( \frac{|t|}{2\pi} \big)^{1/2 - \sigma}$, times $1 + O(\frac{1}{|t|})$. For $1 \le |t| \le 2$ the quotient of both sides is continuous on a compact set, so it is bounded. The last sentence is @exr:anzf-factor-line.
 :::
 
-This explains the third column of the first table: $|\zeta(-1 + it)|$ is $(\frac{t}{2\pi})^{3/2}$ times a number between $0.65$ and $1.65$, up to the factor $1 + O(\frac1t)$. @fig:anzf-factor shows the factor on three lines.
+This explains the third column of the first table in Section 2.1. @fig:anzf-factor shows $|X|$ on three lines.
 
 ::: figure fig:anzf-factor {fig=t3-anzf-factor width=0.8}
 $|X(\sigma + it)|$ for $1 \le t \le 100$ on the lines $\sigma = -\frac12$ (solid), $\sigma = \frac12$ (dashed, equal to $1$) and $\sigma = \frac32$ (dotted), with logarithmic scales. The slopes are $1$, $0$ and $-1$.

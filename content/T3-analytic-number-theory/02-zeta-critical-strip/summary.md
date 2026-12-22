@@ -11,7 +11,7 @@ title: Summary
 - $\xi(s) = \frac12 e^{Bs} \prod_\rho (1 - \frac s\rho) e^{s/\rho}$, and there are infinitely many nontrivial zeros (@thm:anzf-product, @cor:anzf-infinitely-many).
 - $\frac{\zeta'}{\zeta}$ is a sum over the zeros and simple terms, with $B = \frac12 \log 4\pi - 1 - \frac\gamma2$ (@cor:anzf-log-derivative).
 - For $\sigma > \frac12$ the mean of $|\zeta(\sigma + it)|^2$ is $\zeta(2\sigma)$ (@thm:anzf-mean-square).
-- $\zeta'(0) = -\frac12 \log 2\pi$, and there is no nontrivial zero with $|\gamma_\rho| \le 14$ (@prop:anzf-no-low-zero). The zeros $14.1347$, $21.0220$, $25.0109$ and others are changes of sign of $Z(t)$.
+- $\zeta'(0) = -\frac12 \log 2\pi$, and there is no nontrivial zero with $|\gamma_\rho| \le 14$ (@prop:anzf-no-low-zero).
 
 ## Symbols
 
