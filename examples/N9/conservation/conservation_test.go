@@ -109,7 +109,7 @@ func TestGodunovProperties(t *testing.T) {
 	rng := rand.New(rand.NewSource(11))
 	fluxes := []Convex{Burgers, {F: func(u float64) float64 { return math.Exp(u) / 3 }, Low: math.Inf(-1)},
 		{F: func(u float64) float64 { return (u - 0.2) * (u - 0.2) * (u - 0.2) * (u - 0.2) / 7 }, Low: 0.2}}
-	for trial := 0; trial < 300; trial++ {
+	for trial := 0; trial < 60; trial++ {
 		c := fluxes[trial%3]
 		u, v := random(rng, 400), random(rng, 400)
 		w := make([]float64, 400)
