@@ -315,7 +315,7 @@ level: graduate
 prereqs: [N9]
 pages: 450
 msc: [35J, 35B, 46E]
-status: planned
+status: writing
 ```
 
 **Why read it.** Elliptic equations describe states of equilibrium, and their theory is the model for all regularity theory: you first find a weak solution in a Sobolev space, and then you prove that it is smooth. The methods of this volume return in geometry, probability and the calculus of variations.
