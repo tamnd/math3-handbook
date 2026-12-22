@@ -10,6 +10,9 @@ A directed graph $G = (V, E)$ is a finite set $V$ of vertices and a set $E$ of o
 A directed walk from $u$ to $v$ is a sequence of vertices $u = v_0, v_1, \dots, v_k = v$ in which each $(v_{i-1}, v_i)$ is an arc. Its length is $k$, and $k = 0$ is allowed. It is a directed path if its vertices are different, and a directed cycle if $k \ge 2$, $v_k = v_0$ and the vertices $v_0, \dots, v_{k-1}$ are different. The vertex $v$ is reachable from $u$ if there is a directed walk from $u$ to $v$.
 :::
 
+::: lean def:gra-digraph
+:::
+
 We write $n = |V|$ and $m = |E|$, and in this chapter "path" and "cycle" always mean directed ones. Each arc leaves one vertex and enters one vertex, so $\sum_u d^+(u) = \sum_v d^-(v) = m$. The two arcs $(u, v)$ and $(v, u)$ are different, and both may be present, so $m \le n(n - 1)$. A walk from $u$ to $v$ contains a path from $u$ to $v$: as in @prop:walk-contains-path, cut out the part between two visits of the same vertex until no vertex repeats.
 
 ## Lists of arcs and the table

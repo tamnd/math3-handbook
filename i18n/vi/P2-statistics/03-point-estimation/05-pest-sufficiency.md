@@ -1,7 +1,7 @@
 ---
 title: Tính đủ
 source: content/P2-statistics/03-point-estimation/05-pest-sufficiency.md
-source_hash: "e97d27d4"
+source_hash: "fe11ae74"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Mười dãy gồm năm phép thử Bernoulli có tổng bằng 2. Một ô vuô
 Cho $\{P_\theta : \theta \in \Theta\}$ là một mô hình cho dữ liệu $X$. Một thống kê $T = t(X)$ là một **thống kê đủ** cho $\theta$ khi phân phối có điều kiện của $X$ khi biết $T$ là như nhau với mọi $\theta$. Với một mô hình rời rạc, điều này nghĩa là
 $$ P_\theta(X = x \mid T = s) \quad \text{không phụ thuộc vào } \theta , $$
 với mọi $x$ và mọi $s$ với $P_\theta(T = s) > 0$. Tổng quát, nó nghĩa là với mỗi biến cố $B$ có một hàm $q_B$ với $P_\theta(X \in B \mid T) = q_B(T)$ với mọi $\theta$ (@def:conditional-expectation).
+:::
+
+::: lean def:pest-sufficient
 :::
 
 Đây là một cách để thấy định nghĩa cho ta điều gì. Giả sử Minh chỉ giữ giá trị $T = s$ và vứt dữ liệu đi. Vì phân phối có điều kiện của $X$ khi biết $T = s$ không phụ thuộc vào $\theta$, cậu có thể rút một tập dữ liệu mới $X'$ từ nó bằng máy tính, mà không cần biết $\theta$. Khi đó $X'$ có cùng phân phối đồng thời với $X$, với mọi $\theta$:
@@ -52,6 +55,9 @@ không phụ thuộc vào $\theta$. Vậy $T$ đủ.
 Ngược lại, giả sử $T$ đủ, và cho $q(x) = P_\theta(X = x \mid T = t(x))$, như nhau với mọi $\theta$ mà $P_\theta(T = t(x)) > 0$. Đặt $g(s; \theta) = P_\theta(T = s)$ và $h(x) = q(x)$, với $h(x) = 0$ khi $P_\theta(T = t(x)) = 0$ với mọi $\theta$. Nếu $P_\theta(T = t(x)) > 0$ thì
 $$ f(x; \theta) = P_\theta(X = x, \ T = t(x)) = P_\theta(T = t(x)) \, q(x) = g(t(x); \theta) \, h(x) . $$
 Nếu $P_\theta(T = t(x)) = 0$ thì $f(x; \theta) = 0$ và $g(t(x); \theta) = 0$, nên cả hai vế bằng 0.
+:::
+
+::: lean thm:pest-factorization
 :::
 
 Với các hàm mật độ, chứng minh cần các phân phối có điều kiện khi biết những biến cố có xác suất 0, và ta không trình bày nó. Phép phân tích nhân tử cho phép ta đọc ra các thống kê đủ từ công thức của hàm mật độ đồng thời.

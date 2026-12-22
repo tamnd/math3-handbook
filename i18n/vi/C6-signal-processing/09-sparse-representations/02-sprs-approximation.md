@@ -1,14 +1,14 @@
 ---
 title: "Bước nhảy trong hai cơ sở"
 source: content/C6-signal-processing/09-sparse-representations/02-sprs-approximation.md
-source_hash: "6e9073b6"
+source_hash: "25acd3f5"
 translator: agent
 reviewed_by: ""
 ---
 
 Nhiều tín hiệu trơn trừ tại một vài bước nhảy. Một hàng của một bức ảnh nhảy tại các cạnh của các vật thể. Ta so sánh tốc độ giảm của sai số trong cơ sở Haar và trong cơ sở Fourier.
 
-Một xấp xỉ tốt nhất $f_k$ của $f \in L^2[0,1]$ trong một cơ sở trực chuẩn giữ $k$ hệ số có độ lớn lớn nhất, như trong Mục 9.1. Hệ Haar là một cơ sở trực chuẩn của $L^2[0,1]$ (@prop:hilb-haar-complete). Hàm $\psi_{j,l}$ của nó có độ cao $2^{j/2}$ trên nửa bên trái của khoảng $[l 2^{-j}, (l+1) 2^{-j})$ và $-2^{j/2}$ trên nửa bên phải.
+Một xấp xỉ tốt nhất $f_k$ của $f \in L^2[0,1]$ trong một cơ sở trực chuẩn giữ $k$ hệ số có độ lớn lớn nhất, như trong @sec:sprs-opening. Hệ Haar là một cơ sở trực chuẩn của $L^2[0,1]$ (@prop:hilb-haar-complete). Hàm $\psi_{j,l}$ của nó có độ cao $2^{j/2}$ trên nửa bên trái của khoảng $[l 2^{-j}, (l+1) 2^{-j})$ và $-2^{j/2}$ trên nửa bên phải.
 
 ::: proposition prop:sprs-piecewise (Hàm có bước nhảy)
 Cho $f : [0,1) \to \mathbb{R}$ có hữu hạn bước nhảy, và giả sử $f$ là hàm Lipschitz trên mỗi khoảng giữa chúng.

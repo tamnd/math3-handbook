@@ -14,6 +14,9 @@ $$ \mathrm{level}(x) = \max \{ k : A_k(\mathrm{rank}(x)) \le \mathrm{rank}(p(x))
 $$ \mathrm{iter}(x) = \max \{ i : A_{\mathrm{level}(x)}^{(i)}(\mathrm{rank}(x)) \le \mathrm{rank}(p(x)) \} . $$
 :::
 
+::: lean def:dsu-level
+:::
+
 The level is the largest $k$ such that one step of $A_k$ from the rank of $x$ stays at most the rank of the parent. The iteration counts how many steps of $A_k$ at that level stay at most the rank of the parent. @fig:dsu-level shows an example.
 
 ::: figure fig:dsu-level {fig=d12-dsu-level width=0.9}

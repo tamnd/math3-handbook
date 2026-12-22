@@ -1,7 +1,7 @@
 ---
 title: Đỉnh cô lập và tính liên thông
 source: content/D4-probabilistic-method/04-random-graphs/04-gnp-connectivity.md
-source_hash: "0198f819"
+source_hash: "52ac20d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,6 +83,9 @@ Cho $Q = (Q_n)$ là một tính chất tăng không tầm thường. Một hàm 
 2. nếu $p \ge (1 + \varepsilon) p^*$ thì $\mathbb{P}_p(Q_n) \to 1$.
 
 Một hàm ngưỡng mà, sai khác một thừa số hằng, không phải là ngưỡng sắc được gọi là một [ngưỡng thô]{.idx}.
+:::
+
+::: lean def:gnp-sharp-threshold
 :::
 
 ::: corollary cor:gnp-connectivity-sharp (Tính liên thông có ngưỡng sắc) {lean="none: rests on thm:gnp-connectivity"}

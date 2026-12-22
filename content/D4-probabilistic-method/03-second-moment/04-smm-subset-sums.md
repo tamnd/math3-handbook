@@ -8,6 +8,9 @@ No two subsets of $\{1, 2, 4, \dots, 2^{k - 1}\}$ have the same sum, since each 
 A set $\{x_1, \dots, x_k\}$ of $k$ positive integers is a **set with distinct subset sums** when its $2^k$ subsets have $2^k$ different sums. Here the empty subset has the sum 0.
 :::
 
+::: lean def:smm-distinct-sums
+:::
+
 For example, $\{3, 5, 6, 7\}$ has distinct subset sums, and $\{1, 2, 3\}$ does not, since $1 + 2 = 3$. What is the least $n$ such that $[n]$ contains a set of $k$ integers with distinct subset sums? We call it the least largest element for $k$. The powers of 2 show that it is at most $2^{k - 1}$. @fig:smm-subset-sums shows sets with smaller largest elements.
 
 ::: figure fig:smm-subset-sums {fig=d4-smm-subset-sums width=1}

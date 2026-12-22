@@ -1,7 +1,7 @@
 ---
 title: "Bài toán con và ghi nhớ kết quả"
 source: content/D12-algorithms/08-dynamic-programming/01-dyp-subproblems.md
-source_hash: "41109753"
+source_hash: "80ae2eb0"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Hai chương trình có chung một cấu trúc. Một bài toán được giả
 
 ::: definition def:dyp-subproblem-graph (Đồ thị bài toán con)
 **Đồ thị bài toán con** của một hệ thức truy hồi là đồ thị có hướng với một đỉnh cho mỗi bài toán con và một cung từ $P$ tới $Q$ khi hệ thức truy hồi cho $P$ dùng trực tiếp câu trả lời của $Q$.
+:::
+
+::: lean def:dyp-subproblem-graph
 :::
 
 Đồ thị bài toán con của phép đệ quy Fibonacci có các đỉnh $0, \dots, n$ và, với mỗi $k \ge 2$, các cung từ $k$ tới $k - 1$ và tới $k - 2$. @fig:dyp-opening vẽ nó với $n = 6$, bên cạnh cây các lời gọi. Cây trải phẳng đồ thị: mỗi đường đi từ gốc của đồ thị trở thành một nút của cây. Một đồ thị nhỏ có thể có một số đường đi lớn theo hàm mũ, và phép đệ quy thông thường trả giá cho mỗi đường đi.

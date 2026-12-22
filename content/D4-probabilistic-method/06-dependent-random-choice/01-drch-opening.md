@@ -10,6 +10,9 @@ $$ N(S) = \{ v \in V(G) : v \text{ is adjacent to every vertex of } S \} . $$
 For one vertex, $N(\{v\}) = N(v)$ is the [[neighbourhood|neighborhood]] of $v$. For the empty set, $N(\emptyset) = V(G)$, since each vertex is adjacent to every vertex of $\emptyset$. For a list $T$ of vertices, possibly with repeats, $N(T)$ is the common neighborhood of the set of its entries.
 :::
 
+::: lean def:drch-common-neighborhood
+:::
+
 A graph has no loops, so a vertex of $S$ is never in $N(S)$ when $S$ is not empty. In the bipartite graph $G$, the common neighborhood of a nonempty set in $Y$ lies in $X$.
 
 ## A random common neighborhood

@@ -18,6 +18,9 @@ $$ \limsup_{n \to \infty} |n a_n|^{1/n} = \limsup_{n \to \infty} n^{1/n} |a_n|^{
 and @thm:cps-cauchy-hadamard gives the same radius. The second derived series is the derived series of the first.
 :::
 
+::: lean lem:cps-derived-radius
+:::
+
 ## Term by term differentiation
 
 The proof for real series in N1 used the mean value theorem, which has no form with equality for complex functions. We use the binomial formula in its place.

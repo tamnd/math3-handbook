@@ -34,6 +34,9 @@ Let $\gamma$, $\gamma_1$ and $\gamma_2$ be piecewise smooth curves, and let $f$ 
 Part 1 holds because the integral over $[a, b]$ is linear. Parts 2 and 3 follow from @eq:cint-real-parts and @thm:line-integral-reparametrization, or directly from the substitution $t = \varphi(s)$, with $\varphi(s) = a + b - s$ for part 3. Part 4 holds because the joined curve is $\gamma_1$ on one interval and a shift of $\gamma_2$ on the next one.
 :::
 
+::: lean prop:cint-reparametrization
+:::
+
 ## Powers on circles
 
 ::: proposition prop:cint-circle-powers (Integrals of powers over circles)
@@ -106,6 +109,9 @@ Let $\gamma$ be a piecewise smooth curve, and let $f_n$ be continuous functions 
 
 ::: proof
 The limit $f$ is continuous by @thm:nsp-uniform-limit. Let $M_n = \max_{\gamma^*} |f_n - f|$, which tends to $0$. By the length estimate, $|\int_\gamma f_n \, dz - \int_\gamma f \, dz| \le M_n L(\gamma) \to 0$. For the series, apply this to the partial sums.
+:::
+
+::: lean prop:cint-uniform-limit
 :::
 
 ::: example ex:cint-coefficients (Coefficients of a power series)

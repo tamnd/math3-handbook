@@ -14,10 +14,16 @@ $$
 A string $y$ with $V(x, y) = 1$ is a certificate for $x$.
 :::
 
+::: lean def:npc-verifier
+:::
+
 Both directions matter. A yes instance has at least one certificate. A no instance has none, so no string can fool the verifier. The definition says nothing about how to find a certificate.
 
 ::: definition def:npc-class-np (The class NP)
 The **class NP** is the set of the decision problems that have a verifier.
+:::
+
+::: lean def:npc-class-np
 :::
 
 The name stands for nondeterministic polynomial time. A nondeterministic Turing machine may have several moves in a configuration, and it accepts $x$ if some run accepts. A problem is in NP exactly when a nondeterministic machine decides it in polynomial time. The certificate is the record of the choices of an accepting run. This chapter uses verifiers, which need no new kind of machine.

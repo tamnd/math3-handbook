@@ -30,6 +30,9 @@ for all large $n$, so $(Y_n - c)X_n \xrightarrow{\mathbb{P}} 0$. For $c > 0$, $c
 Part 3. Since $y \mapsto \frac1y$ is continuous at $c \ne 0$, $\frac{1}{Y_n} \xrightarrow{\mathbb{P}} \frac1c$ (@exr:sdist-slutsky-quotient). Apply part 2 to $\frac{1}{Y_n}$ and $X_n$.
 :::
 
+::: lean thm:sdist-slutsky
+:::
+
 The theorem needs a constant limit for $Y_n$. With a random limit it fails: for $Z$ standard normal, $X_n = Z$ and $Y_n = -Z$ both tend in law to $Z$, but $X_n + Y_n = 0$ does not tend in law to $2Z$. Evgeny Slutsky published the result in 1925, in a paper on the limits of random sequences [@slutsky1925].
 
 ## The studentized mean of any law

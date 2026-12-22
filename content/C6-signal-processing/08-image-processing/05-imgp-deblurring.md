@@ -21,7 +21,7 @@ For example, let $h$ be the mean of $7$ pixels in a row, on a picture with $64$ 
 
 ## The filter of Wiener
 
-As in Section 4.7 we describe the image and the noise by their mean behavior. Let $f$ and $w$ be random images with mean $0$ whose entries have finite second moments. Suppose that the covariance of $f$ depends only on the difference of the pixels,
+As in @sec:fltr-wiener we describe the image and the noise by their mean behavior. Let $f$ and $w$ be random images with mean $0$ whose entries have finite second moments. Suppose that the covariance of $f$ depends only on the difference of the pixels,
 $$ \mathbb{E} \, f[i, j] \, f[i + k, \, j + l] = r_f[k, l] \qquad \text{for all } i, j , $$ {#eq:imgp-stationary}
 and the same for $w$ with $r_w$. Suppose also that every entry of $f$ is uncorrelated with every entry of $w$. The transforms $S_f = \hat r_f$ and $S_w = \hat r_w$ are the *power spectra*. They are real and at least $0$, because $\mathbb{E} |\hat f[k, l]|^2 = MN \, S_f[k, l]$. For white noise $S_w = \sigma^2$.
 
@@ -31,7 +31,7 @@ $$ \hat v = \frac{\overline{\hat h} \, S_f}{|\hat h|^2 S_f + S_w} . $$ {#eq:imgp
 The least mean error per pixel is $\displaystyle \frac{1}{MN} \sum_{k, l} \frac{S_f S_w}{|\hat h|^2 S_f + S_w}$.
 :::
 
-The idea is the one of the [[orthogonal-projection|orthogonal projection]]. The best $Bg$ makes the error uncorrelated with every entry of $g$. This condition is again a convolution, and the DFT solves it frequency by frequency. You carry this out in @exr:imgp-wiener. For $h = \delta$, no blur, $\hat v = \frac{S_f}{S_f + S_w}$ is the filter of Section 4.7.
+The idea is the one of the [[orthogonal-projection|orthogonal projection]]. The best $Bg$ makes the error uncorrelated with every entry of $g$. This condition is again a convolution, and the DFT solves it frequency by frequency. You carry this out in @exr:imgp-wiener. For $h = \delta$, no blur, $\hat v = \frac{S_f}{S_f + S_w}$ is the filter of @sec:fltr-wiener.
 
 Where $|\hat h|^2 S_f$ is much larger than $S_w$, the filter nearly divides by $\hat h$. Where it is much smaller, the factor $\hat h \hat v$ on the image is nearly $0$.
 
