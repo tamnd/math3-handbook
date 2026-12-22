@@ -80,18 +80,18 @@ Use the torus $\mathbf{x}(u, v) = ((2 + \cos v)\cos u, \ (2 + \cos v)\sin u, \ \
 :::
 
 ::: exercise exr:lgb-gauss1827 {level=4 source=gauss1827}
-In Article 20 of his Disquisitiones of 1827 [@gauss1827], Gauss proves that in a triangle formed by shortest lines on a curved surface, the excess of the sum of the angles over two right angles equals the integral curvature of the triangle. His integral curvature of a region is the area of its image on the auxiliary sphere under the Gauss map, with a sign.
+In Article 20 of his Disquisitiones of 1827 [@gauss1827], Gauss studies a triangle formed by shortest lines on a curved surface. He proves that the excess of the sum of the angles over two right angles equals the integral curvature of the triangle. His integral curvature of a region is the area of its image on the auxiliary sphere under the Gauss map, with a sign.
 
 1. Show that his integral curvature is $\iint K\,dA$, by @thm:gcv-area-ratio.
 2. State his theorem in the terms of @thm:lgb-angle-sum.
-3. In Articles 26 to 29 Gauss compares a small geodesic triangle with the plane triangle that has the same sides, as in @thm:lgb-legendre. On the sphere of radius $r$, show that the excess of a triangle with the sides of length about $\ell$ is of the order of $\ell^2/r^2$, and find the excess of a triangle with three sides of $100$ km on a sphere of radius $6371$ km.
+3. In Articles 26 to 29 Gauss compares a small geodesic triangle with the plane triangle that has the same sides, as in @thm:lgb-legendre. On the sphere of radius $r$, show that the excess of a triangle with the sides of length about $\ell$ is of the order of $\ell^2/r^2$. Find the excess of a triangle with three sides of $100$ km on a sphere of radius $6371$ km.
 :::
 
 ::: exercise exr:lgb-bonnet1848 {level=4 source=bonnet1848}
 In his memoir of 1848 [@bonnet1848], Bonnet defines the geodesic curvature of a curve on a surface. Take a part of a surface with the geometry of a disc, bounded by a closed curve with no corners. Bonnet proves that the integral of the geodesic curvature along the boundary and the integral curvature of the part add up to $2\pi$.
 
 1. Show that this is @thm:lgb-gauss-bonnet for a simple region with a smooth boundary.
-2. Show that the theorem for a geodesic triangle (@thm:lgb-angle-sum) follows from Bonnet's statement, if the corners of the triangle are rounded off by small arcs of circles in a chart and the arcs shrink to the corners.
+2. Show that the theorem for a geodesic triangle (@thm:lgb-angle-sum) follows from Bonnet's statement. Round off the corners of the triangle by small arcs of circles in a chart, and let the arcs shrink to the corners.
 3. Explain why Bonnet's statement needs the condition on the geometry of the part, with the example of a zone of the sphere from @exr:lgb-annulus.
 :::
 

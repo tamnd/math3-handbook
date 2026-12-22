@@ -14,7 +14,7 @@ $$ \chi(R) = \chi(R_1) + \chi(R_2) . $$ {#eq:ggb-gluing}
 :::
 
 ::: proof
-Near a common curve $C$ the region $R_1$ lies on one side of $C$ and $R_2$ on the other, so $C$ lies inside $R$, and the boundary curves of $R$ are the other boundary curves of $R_1$ and of $R_2$. So $R$ is a regular region. Add @eq:ggb-gauss-bonnet-region for $R_1$ and for $R_2$. Each region lies on the left of its positively oriented boundary, so the two regions run through $C$ in opposite directions, and the integrals of $\kappa_g$ along $C$ cancel, as in the proof of @thm:ggb-gauss-bonnet-region. A smooth curve has no exterior angles other than $0$. The integrals of $K$ over $R_1$ and $R_2$ add up to the integral over $R$, since $C$ has area $0$. What is left is @eq:ggb-gauss-bonnet-region for $R$, with $2\pi(\chi(R_1) + \chi(R_2))$ on the right. By @thm:ggb-chi-invariant this is $2\pi\chi(R)$.
+Near a common curve $C$ the region $R_1$ lies on one side of $C$ and $R_2$ on the other. So $C$ lies inside $R$, and the boundary curves of $R$ are the other boundary curves of $R_1$ and of $R_2$. So $R$ is a regular region. Add @eq:ggb-gauss-bonnet-region for $R_1$ and for $R_2$. Each region lies on the left of its positively oriented boundary, so the two regions run through $C$ in opposite directions. So the integrals of $\kappa_g$ along $C$ cancel, as in the proof of @thm:ggb-gauss-bonnet-region. A smooth curve has no exterior angles other than $0$. The integrals of $K$ over $R_1$ and $R_2$ add up to the integral over $R$, since $C$ has area $0$. What is left is @eq:ggb-gauss-bonnet-region for $R$, with $2\pi(\chi(R_1) + \chi(R_2))$ on the right. By @thm:ggb-chi-invariant this is $2\pi\chi(R)$.
 :::
 
 For example, the unit sphere is a band between two latitudes glued to two caps. The lemma gives $2 = \chi(\text{band}) + 1 + 1$, so a band has $\chi = 0$, as we found in @ex:ggb-region-worked. In the same way, let $P_k$ be the unit sphere with the insides of $k$ disjoint caps removed. Then $S^2$ is $P_k$ glued to $k$ caps, so
@@ -23,7 +23,7 @@ $$ \chi(P_k) = 2 - k . $$ {#eq:ggb-holes}
 ## Handles and the genus
 
 ::: definition def:ggb-genus (Handle and genus)
-Let $S$ be a compact connected surface. A **handle** of $S$ is a regular region $H \subseteq S$ with two smooth boundary curves, such that a diffeomorphism from a neighbourhood of $H$ onto a neighbourhood of the band $Z = \{ x^2 + y^2 = 1, \ 0 \le z \le 1 \}$ of the cylinder maps $H$ onto $Z$. The surface $S$ has **genus** $g$ if it contains $g$ disjoint handles $H_1, \dots, H_g$ such that $S$ without the insides of the handles is diffeomorphic, in the same sense, to the sphere with $2g$ holes $P_{2g}$.
+Let $S$ be a compact connected surface. A **handle** of $S$ is a regular region $H \subseteq S$ with two smooth boundary curves and with the following property. A diffeomorphism from a neighbourhood of $H$ onto a neighbourhood of the band $Z = \{ x^2 + y^2 = 1, \ 0 \le z \le 1 \}$ of the cylinder maps $H$ onto $Z$. The surface $S$ has **genus** $g$ if it contains $g$ disjoint handles $H_1, \dots, H_g$ with the following property. Without the insides of the handles, $S$ is diffeomorphic, in the same sense, to the sphere with $2g$ holes $P_{2g}$.
 :::
 
 The sphere has genus $0$, with no handles. The torus of revolution has genus $1$: its inner half $\cos v \le 0$ is a handle, and its outer half $\cos v \ge 0$ is a band, which is diffeomorphic to $P_2$. A cube with a square hole bored through it, with its edges rounded off, has genus $1$.

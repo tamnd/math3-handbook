@@ -2,7 +2,7 @@
 title: Geodesic triangles
 ---
 
-In the plane the angles of a triangle add up to $\pi$. Draw a triangle on a ball with three arcs of great circles, and the sum is larger: the triangle with one corner at the north pole and two on the equator, $90^\circ$ of longitude apart, has three right angles. On a saddle the sum is smaller. The local Gauss-Bonnet theorem gives the exact amount, and @fig:lgb-triangles shows the three cases.
+In the plane the angles of a triangle add up to $\pi$. Draw a triangle on a ball with three arcs of great circles, and the sum is larger. For example, the triangle with one corner at the north pole and two on the equator, $90^\circ$ of longitude apart, has three right angles. On a saddle the sum is smaller. The local Gauss-Bonnet theorem gives the exact amount, and @fig:lgb-triangles shows the three cases.
 
 ## The angle sum
 
@@ -28,7 +28,7 @@ The sides have $\kappa_g = 0$, so @thm:lgb-gauss-bonnet gives $\iint_P K\,dA + \
 So the sign of $K$ decides the sign of the difference. Where $K > 0$ the angles of a geodesic triangle add up to more than $\pi$, where $K < 0$ to less, and on a surface with $K = 0$ to exactly $\pi$. The angles and the curvature are intrinsic, so a surveyor who measures the angles of large triangles on the ground can find the total curvature of the land inside them without leaving it.
 
 ::: figure fig:lgb-triangles {fig=g3-lgb-triangles width=1.0}
-Three geodesic triangles. (a) On the unit sphere, with the vertices at the north pole and at the longitudes $0^\circ$ and $70^\circ$ of the equator: the angles are $70^\circ$, $90^\circ$ and $90^\circ$, and the sum exceeds $180^\circ$ by $70^\circ$, which is the area $7\pi/18$. (b) On a cylinder: the sides are two helices and a circle, and the sum is $180^\circ$. (c) On the pseudosphere, the triangle of @ex:lgb-pseudosphere-triangle: the sum is $164.9^\circ$, short of $180^\circ$ by the area $0.264$.
+Three geodesic triangles. (a) On the unit sphere, with the vertices at the north pole and at the longitudes $0^\circ$ and $70^\circ$ of the equator. The angles are $70^\circ$, $90^\circ$ and $90^\circ$, and the sum exceeds $180^\circ$ by $70^\circ$, which is the area $7\pi/18$. (b) On a cylinder: the sides are two helices and a circle, and the sum is $180^\circ$. (c) On the pseudosphere, the triangle of @ex:lgb-pseudosphere-triangle: the sum is $164.9^\circ$, short of $180^\circ$ by the area $0.264$.
 :::
 
 ::: example ex:lgb-cylinder-triangle (A triangle on a cylinder)
@@ -51,7 +51,7 @@ By @thm:lgb-angle-sum, $\alpha + \beta + \gamma - \pi = \iint_T r^{-2}\,dA = A(T
 ::: lean thm:lgb-girard
 :::
 
-The number $\alpha + \beta + \gamma - \pi$ is the [spherical excess]{.idx} of the triangle. The theorem has a second proof that uses no curvature at all, and @fig:lgb-girard shows it. Two great half-circles from a point $\mathbf{p}$ to the opposite point $-\mathbf{p}$ cut the sphere into two [lunes]{.idx}. A lune with the angle $\alpha$ at its corners has the area $2\alpha r^2$: a rotation about the axis through $\mathbf{p}$ moves lunes onto lunes with the same angle, so the area of a lune is proportional to $\alpha$, and for $\alpha = \pi$ the lune is a hemisphere, with the area $2\pi r^2$.
+The number $\alpha + \beta + \gamma - \pi$ is the [spherical excess]{.idx} of the triangle. The theorem has a second proof that uses no curvature at all, and @fig:lgb-girard shows it. Two great half-circles from a point $\mathbf{p}$ to the opposite point $-\mathbf{p}$ cut the sphere into two [lunes]{.idx}. A lune with the angle $\alpha$ at its corners has the area $2\alpha r^2$. Indeed a rotation about the axis through $\mathbf{p}$ moves lunes onto lunes with the same angle, so the area of a lune is proportional to $\alpha$. For $\alpha = \pi$ the lune is a hemisphere, with the area $2\pi r^2$.
 
 Now extend the three sides of $T$ to great circles. Each pair of these circles cuts the sphere into four lunes. At the vertex with the angle $\alpha$ take the lune that contains $T$ and the opposite lune, which contains the antipodal triangle $-T$. This gives two lunes with the angle $\alpha$, and in the same way two with the angle $\beta$ and two with $\gamma$. These six lunes cover the sphere. They cover each point of $T$ and of $-T$ three times, and each other point once, apart from the arcs of the three circles, which have no area. So
 $$ 2(2\alpha r^2 + 2\beta r^2 + 2\gamma r^2) = 4\pi r^2 + 2A(T) + 2A(-T) = 4\pi r^2 + 4A(T) , $$
@@ -67,7 +67,7 @@ Project the twenty faces of a regular icosahedron from its centre onto the circu
 
 ## Triangles of negative curvature
 
-Chapter 12 shows that the pseudosphere has $K = -1$, and that the region $v > 1$ of the upper half-plane with the metric $(du^2 + dv^2)/v^2$ maps onto it by a local isometry (@ex:ccs-pseudosphere-map). In this chart the geodesics are the vertical lines and the half-circles with their centres on the $u$-axis (@thm:ccs-hyperbolic-geodesics), and the angles are the angles of the plane, since the metric is a multiple of the dot product.
+Chapter 12 shows that the pseudosphere has $K = -1$, and that the region $v > 1$ of the upper half-plane with the metric $(du^2 + dv^2)/v^2$ maps onto it by a local isometry (@ex:ccs-pseudosphere-map). In this chart the geodesics are the vertical lines and the half-circles with their centres on the $u$-axis (@thm:ccs-hyperbolic-geodesics). The angles are the angles of the plane, since the metric is a multiple of the dot product.
 
 ::: example ex:lgb-pseudosphere-triangle (A triangle on the pseudosphere)
 Take the points $A = (0, 1.5)$, $B = (0, 4)$ and $C = (1.5, 2.5)$ in the half-plane. The side $AB$ lies on the line $u = 0$. The side $AC$ lies on the half-circle through $A$ and $C$ with its centre on the $u$-axis, which is the point $(25/12, 0)$, and the side $BC$ on the half-circle with the centre $(-5/2, 0)$. The three arcs stay in $v > 1$, so their images bound a geodesic triangle on the pseudosphere. The angles between the tangents of the arcs at the vertices are about $35.75^\circ$, $57.99^\circ$ and $71.13^\circ$, with the sum $164.88^\circ$. The area of the triangle is
