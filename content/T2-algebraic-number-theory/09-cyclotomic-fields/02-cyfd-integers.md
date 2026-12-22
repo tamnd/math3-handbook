@@ -6,7 +6,7 @@ Kummer calculated in $\mathbb{Z}[\zeta_n]$ because its elements are easy to writ
 
 ## Which fields there are
 
-The field $\mathbb{Q}(\zeta_n)$ has the degree $\varphi(n)$ over $\mathbb{Q}$ (A5, @thm:cycl-irreducible). For $n = 1$ and $n = 2$ it is $\mathbb{Q}$. If $n = 2m$ with an odd $m$, then $-\zeta_m$ has the order $2m$, so $\mathbb{Q}(\zeta_{2m}) = \mathbb{Q}(\zeta_m)$, and also $\mathbb{Z}[\zeta_{2m}] = \mathbb{Z}[\zeta_m]$. So we can leave out the numbers $n \equiv 2 \pmod 4$. The other $n$ give different fields, because by @ex:nfld-cyclotomic-w the number of roots of unity in $\mathbb{Q}(\zeta_n)$ is $n$ for even $n$ and $2n$ for odd $n$.
+The field $\mathbb{Q}(\zeta_n)$ has the degree $\varphi(n)$ over $\mathbb{Q}$ (A5, @thm:cycl-irreducible). For $n = 1$ and $n = 2$ it is $\mathbb{Q}$. If $n = 2s$ with an odd $s$, then $-\zeta_s$ has the order $2s$, so $\mathbb{Q}(\zeta_{2s}) = \mathbb{Q}(\zeta_s)$, and also $\mathbb{Z}[\zeta_{2s}] = \mathbb{Z}[\zeta_s]$. So we can leave out the numbers $n \equiv 2 \pmod 4$. The other $n$ give different fields, because by @ex:nfld-cyclotomic-w the number of roots of unity in $\mathbb{Q}(\zeta_n)$ is $n$ for even $n$ and $2n$ for odd $n$.
 
 ## Prime powers
 
@@ -42,9 +42,9 @@ For every $n \geq 1$ the ring of integers of $\mathbb{Q}(\zeta_n)$ is $\mathbb{Z
 :::
 
 ::: proof
-We use induction on the number of primes that divide $n$. For $n = 1$ and $n = 2$ the ring is $\mathbb{Z}$. For a prime power $n > 2$ the statement is @prop:cyfd-prime-power. Now let $n = qm$ with a prime power $q = p^k > 1$, $p \nmid m$ and $m > 1$. Let $K = \mathbb{Q}(\zeta_q)$ and $L = \mathbb{Q}(\zeta_m)$.
+We use induction on the number of primes that divide $n$. For $n = 1$ and $n = 2$ the ring is $\mathbb{Z}$. For a prime power $n > 2$ the statement is @prop:cyfd-prime-power. Now let $n = qs$ with a prime power $q = p^k > 1$, $p \nmid s$ and $s > 1$. Let $K = \mathbb{Q}(\zeta_q)$ and $L = \mathbb{Q}(\zeta_s)$.
 
-By A5, @prop:cycl-compositum the composite $KL$ is $\mathbb{Q}(\zeta_n)$. Its degree is $\varphi(n) = \varphi(q)\varphi(m)$, the product of the degrees. The discriminant of $K$ is $\pm$ a power of $p$ or $1$, and by induction the discriminant of $L$ has only prime factors of $m$. So the two discriminants are coprime. By @thm:nrmd-composite the products $\zeta_q^i\zeta_m^j$ are an integral basis of $\mathbb{Q}(\zeta_n)$, and the discriminant is $d_K^{\varphi(m)}d_L^{\varphi(q)}$. Its prime factors divide $n$. Each product $\zeta_q^i\zeta_m^j$ is a power of $\zeta_n$, so the ring of integers is contained in $\mathbb{Z}[\zeta_n]$. The other inclusion is clear, because $\zeta_n$ is an integer. The powers $\zeta_n^i$ with $i < \varphi(n)$ generate the group $\mathbb{Z}[\zeta_n]$, since $\Phi_n$ is monic, and they are linearly independent.
+By A5, @prop:cycl-compositum the composite $KL$ is $\mathbb{Q}(\zeta_n)$. Its degree is $\varphi(n) = \varphi(q)\varphi(s)$, the product of the degrees. The discriminant of $K$ is $\pm$ a power of $p$ or $1$, and by induction the discriminant of $L$ has only prime factors of $s$. So the two discriminants are coprime. By @thm:nrmd-composite the products $\zeta_q^i\zeta_s^j$ are an integral basis of $\mathbb{Q}(\zeta_n)$, and the discriminant is $d_K^{\varphi(s)}d_L^{\varphi(q)}$. Its prime factors divide $n$. Each product $\zeta_q^i\zeta_s^j$ is a power of $\zeta_n$, so the ring of integers is contained in $\mathbb{Z}[\zeta_n]$. The other inclusion is clear, because $\zeta_n$ is an integer. The powers $\zeta_n^i$ with $i < \varphi(n)$ generate the group $\mathbb{Z}[\zeta_n]$, since $\Phi_n$ is monic, and they are linearly independent.
 :::
 
 So $\mathbb{Q}(\zeta_n)$ has a power integral basis for every $n$. The proof also gives a formula for the discriminant.

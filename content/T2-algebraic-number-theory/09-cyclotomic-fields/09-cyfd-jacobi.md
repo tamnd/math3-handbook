@@ -77,7 +77,7 @@ The number of points of $x^3 + y^3 = 1$ minus $p - 2$, for the primes $p \equiv 
 :::
 
 ::: algorithm alg:cyfd-jacobi (Jacobi sums and points)
-Input: a prime $p \equiv 1 \pmod 3$. Output: the integers $a, b$ with $J(\chi, \chi) = a + b\omega$ for the character with $\chi(g) = \omega$ at the smallest primitive root $g$. From them we get the number of points, $A$ and $B$.
+Input: a prime $p \equiv 1 \pmod 3$. Output: the integers $a, b$ with $J(\chi, \chi) = a + b\omega$ for the character with $\chi(h) = \omega$ at the smallest primitive root $h$. From them we get the number of points, $A$ and $B$.
 
 ```go file=examples/T2/cyclotomic/cyclotomic.go region=jacobi
 // Jacobi returns a and b with J(chi, chi) = a + b*omega for a cubic character
@@ -135,7 +135,7 @@ For the character of @eq:cyfd-cubic-symbol we have $(J(\chi, \chi)) = \mathfrak{
 Let $m = \frac{p-1}{3}$. Then $J(\chi, \chi) \equiv \sum_{t \in \mathbb{F}_p}t^m(1 - t)^m \pmod{\mathfrak{p}}$. This is a sum of the values of a polynomial of degree $2m < p - 1$. For $0 \leq j < p - 1$ the sum $\sum_t t^j$ over $\mathbb{F}_p$ is $0$. For $j = 0$ it is $p$, and for $j > 0$ it is multiplied by $h^j \neq 1$ if we replace $t$ by $ht$ with a primitive root $h$. So $J(\chi, \chi) \in \mathfrak{p}$. The norm of the ideal $(J(\chi, \chi))$ is $p$, so it is $\mathfrak{p}$.
 :::
 
-So the Jacobi sum is a generator of $\mathfrak{p}$ that one gets from a formula. For other exponents $n$ the ideal $(J(\chi, \psi))$ in $\mathbb{Z}[\zeta_n]$ is a product of several conjugates of $\mathfrak{p}$. This is a relation between ideal classes, and the next section says more about it.
+So the Jacobi sum is a generator of $\mathfrak{p}$ that one gets from a formula. For larger $n$ let $\chi$ and $\psi$ be characters of order dividing $n$ such that $\chi$, $\psi$ and $\chi\psi$ are not trivial. Then the ideal $(J(\chi, \psi))$ in $\mathbb{Z}[\zeta_n]$ is a product of conjugates of $\mathfrak{p}$, in general of more than one. We state this without proof. It is a relation between ideal classes, and the next section says more about it.
 
 ::: check chk:cyfd-jacobi
 1. Compute $J(\chi, \chi)$ for $p = 7$ and the character with $\chi(3) = \omega$, directly from the definition.

@@ -47,7 +47,7 @@ The unit $u = 1 + \zeta - \zeta^3$ of $\mathbb{Z}[\zeta_5]$ and its image $\sigm
 A number that is not a unit need not have this property. For $x = 2 + \zeta_5$ the quotient $x/\bar x$ has the absolute value $1$, but it is not an integer, because $x$ and $\bar x$ generate different primes of norm $11$.
 
 ::: remark rem:cyfd-hypothesis (Where the hypotheses enter)
-For the prime $2$ the sign cannot be excluded in this way. In $\mathbb{Z}[i]$ we have $i/\bar i = -1$. The proof also uses that complex conjugation commutes with all automorphisms. In the field $\mathbb{Q}(\sqrt[3]{2}, \zeta_3)$ this is false, and there a unit $u$ can have a quotient $u/\bar u$ that is not a root of unity.
+In $\mathbb{Z}[i]$ the step that excludes the sign fails, because the prime $1 - i$ divides $2$. For composite $n$ the conclusion can also fail. The number $u = 1 - \zeta_{15}$ is a unit with $u/\bar u = -\zeta_{15}$, and this is not the square of a root of unity of the field. The proof also uses that complex conjugation commutes with all automorphisms. In the field $\mathbb{Q}(\sqrt[3]{2}, \zeta_3)$ this is false, and there a unit $u$ can have a quotient $u/\bar u$ that is not a root of unity.
 :::
 
 ## The real subfield
@@ -56,7 +56,7 @@ The real elements of $\mathbb{Q}(\zeta)$ form the field $K^+ = \mathbb{Q}(\zeta 
 
 For $p = 5$ the field $K^+$ is $\mathbb{Q}(\sqrt5)$. Let $\varepsilon = \frac{a + b\sqrt5}{2} > 1$ be a unit of it, with integers $a$ and $b$. Its conjugate $\varepsilon'$ is $\pm1/\varepsilon$, so $a = \varepsilon + \varepsilon' > 0$ and $b\sqrt5 = \varepsilon - \varepsilon' > 0$. Hence $a, b \geq 1$ and $\varepsilon \geq \gamma$. So $\gamma$ is the smallest unit that is larger than $1$. For any unit $\varepsilon > 0$ choose $k$ with $\gamma^k \leq \varepsilon < \gamma^{k+1}$. Then $\varepsilon\gamma^{-k}$ is a unit in $[1, \gamma)$, so it is $1$. So the units of $\mathbb{Z}[\zeta_5]$ are exactly the numbers $\pm\zeta_5^j\gamma^k$, and all of them are cyclotomic units.
 
-::: corollary cor:cyfd-units-integer (Units congruent to an integer)
+::: corollary cor:cyfd-units-integer (A congruence with the conjugate)
 Let $x$ and $y$ be integers, let $\alpha \in \mathbb{Z}[\zeta]$, and let $u$ be a unit with $x + \zeta y = u\alpha^p$. Then there is an integer $k$ with
 $$ x + \zeta y \equiv \zeta^k(x + \zeta^{-1}y) \pmod p . $$ {#eq:cyfd-conjugate-congruence}
 :::

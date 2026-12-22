@@ -15,7 +15,7 @@ $$ B_2 = \tfrac16, \quad B_4 = -\tfrac1{30}, \quad B_6 = \tfrac1{42}, \quad B_8 
 Let $p$ be an odd prime. Then $p$ is regular exactly when $p$ does not divide the numerator of any of the numbers $B_2, B_4, \dots, B_{p-3}$.
 :::
 
-We state **Kummer's criterion** without proof. Its proof uses a formula for the class number of $\mathbb{Q}(\zeta_p)$ that comes from analysis. Washington's book has it [@washington1997], and Chapter 8 proves the class number formula on which it rests. For $p = 3$ the list is empty, and for $p = 5$ it is only $B_2 = \frac16$. So the criterion agrees with @prop:cyfd-euclidean. The prime $691$ divides the numerator of $B_{12}$, so $691$ is irregular.
+We state **Kummer's criterion** without proof. Its proof uses a formula for the class number of $\mathbb{Q}(\zeta_p)$ that comes from analysis. Washington's book has it [@washington1997], and Chapter 10 proves the class number formula on which it rests. For $p = 3$ the list is empty, and for $p = 5$ it is only $B_2 = \frac16$. So the criterion agrees with @prop:cyfd-euclidean. The prime $691$ divides the numerator of $B_{12}$, so $691$ is irregular.
 
 ## Computing with the criterion
 

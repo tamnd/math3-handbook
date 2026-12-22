@@ -6,7 +6,7 @@ Kummer's work left questions that later mathematicians answered with stronger to
 
 ## Relations between ideal classes
 
-Let $\mathfrak{p}$ be a prime of $\mathbb{Q}(\zeta_n)$ that does not contain $n$. The Jacobi sums of characters of order $n$ of the residue field have only conjugates of $\mathfrak{p}$ as prime factors. So each Jacobi sum gives a product of conjugates $\sigma_a(\mathfrak{p})$ that is principal. For $n = 3$ this is @prop:cyfd-jacobi-prime. Stickelberger found the general rule [@stickelberger1890]. We state it for a prime exponent.
+Let $\mathfrak{p}$ be a prime of $\mathbb{Q}(\zeta_n)$ that does not contain $n$. For characters of order $n$ of the residue field one defines Jacobi sums in the same way. They have only conjugates of $\mathfrak{p}$ as prime factors. So each Jacobi sum gives a product of conjugates $\sigma_a(\mathfrak{p})$ that is principal. For $n = 3$ this is @prop:cyfd-jacobi-prime. Stickelberger found the general rule [@stickelberger1890]. We state it for a prime exponent.
 
 ::: theorem thm:cyfd-stickelberger (Stickelberger 1890)
 Let $p$ be an odd prime, and let $\mathfrak{a}$ be a nonzero ideal of $\mathbb{Z}[\zeta_p]$. For every integer $b$ with $p \nmid b$, $b \geq 2$, the ideal
@@ -22,13 +22,13 @@ For $b = 2$ the exponent $\lfloor 2a/p \rfloor$ is $0$ for $a < p/2$ and $1$ for
 
 ## Which class groups are irregular
 
-Kummer's criterion says that $p$ is irregular if some $B_k$ has a numerator divisible by $p$. The index $k$ contains more information. The Galois group $(\mathbb{Z}/p\mathbb{Z})^\times$ acts on the ideal classes of order $p$. This group of classes is a vector space over $\mathbb{F}_p$, and it splits into parts $C_i$, on which $\sigma_a$ is multiplication by $a^i$. Here $i$ is taken modulo $p - 1$.
+Kummer's criterion says that $p$ is irregular if some $B_k$ has a numerator divisible by $p$. The index $k$ contains more information. The Galois group $(\mathbb{Z}/p\mathbb{Z})^\times$ acts on the ideal classes of order $1$ or $p$. This group of classes is a vector space over $\mathbb{F}_p$, and it splits into parts $C_i$, on which $\sigma_a$ is multiplication by $a^i$. Here $i$ is taken modulo $p - 1$.
 
 ::: theorem thm:cyfd-herbrand-ribet (Herbrand 1932, Ribet 1976)
 Let $k$ be even with $2 \leq k \leq p - 3$. Then $C_{p-k} \neq 0$ exactly when $p$ divides the numerator of $B_k$.
 :::
 
-Herbrand proved that $C_{p-k} \neq 0$ implies the divisibility [@herbrand1932], with Stickelberger's theorem. Ribet proved the converse [@ribet1976]. He used modular forms to construct an unramified extension of $\mathbb{Q}(\zeta_p)$. For $p = 37$ we have $k = 32$, so there is a class of order $37$ on which $\sigma_a$ acts as multiplication by $a^5$. The theorem is stated without proof.
+Herbrand proved that $C_{p-k} \neq 0$ implies the divisibility [@herbrand1932]. Ribet proved the converse [@ribet1976]. He used modular forms to construct an unramified extension of $\mathbb{Q}(\zeta_p)$. For $p = 37$ we have $k = 32$, so there is a class of order $37$ on which $\sigma_a$ acts as multiplication by $a^5$. The theorem is stated without proof.
 
 ## Catalan's equation
 

@@ -33,14 +33,14 @@ For the exponent $2$ the same plan works, and it is a good test of the method.
 ::: example ex:cyfd-pythagoras (The plan for squares)
 Let $x^2 + y^2 = z^2$ with coprime $x$ and $y$ and odd $z$. Then $(x + iy)(x - iy) = z^2$ in $\mathbb{Z}[i]$. A common prime factor of the two factors divides $2x$ and $2y$, so it divides $2$. It also divides $z$, and $z$ is odd, so there is none. The ring $\mathbb{Z}[i]$ has unique factorization, so $x + iy = u(a + bi)^2$ with a unit $u$. The units are $\pm1$ and $\pm i$, and $-1 = i^2$ can go into the square. For $u = 1$ we get
 $$ x = a^2 - b^2 , \quad y = 2ab , \quad z = \pm(a^2 + b^2) , $$
-and for $u = i$ the roles of $x$ and $y$ change, with a sign. These are all Pythagorean triples with coprime entries.
+and for $u = i$ the roles of $x$ and $y$ change, with a sign. Every Pythagorean triple with coprime entries has one of these two forms.
 :::
 
 The example uses two facts about $\mathbb{Z}[i]$. The ring has unique factorization, and its units are known. We need both facts because the correct conclusion of step 2 is not "each factor is a square". The correct conclusion is "each factor is a unit times a square".
 
 ## What was missing
 
-*Unique factorization.* Step 2 is true in a ring with unique factorization, after the correction by units. In Chapter 3 we saw a ring where it is false (@sec:idfn-opening), and in Section 5 we prove that $\mathbb{Z}[\zeta_{23}]$ has no unique factorization. So for $p = 23$ step 2 has no proof of this kind. The remedy is @prop:idfn-product-power. The *ideals* $(x + \zeta^i y)$ are $p$-th powers of ideals, in every ring of integers. For this we must know that $\mathbb{Z}[\zeta]$ is a ring of integers, and this is Section 2.
+*Unique factorization.* Step 2 is true in a ring with unique factorization, after the correction by units. In Chapter 3 we saw a ring where it is false (@sec:idfn-opening), and in Section 5 we prove that $\mathbb{Z}[\zeta_{23}]$ has no unique factorization. So for $p = 23$ step 2 has no proof of this kind. The remedy is @prop:idfn-product-power. If the *ideals* $(x + \zeta^i y)$ are pairwise coprime, then they are $p$-th powers of ideals. This is true in every ring of integers. For this we must know that $\mathbb{Z}[\zeta]$ is a ring of integers, and this is Section 2.
 
 *From ideals back to numbers.* If $(x + \zeta y) = \mathfrak{a}^p$, then we want $\mathfrak{a}$ to be principal. We know that $\mathfrak{a}^p$ is principal, so the class of $\mathfrak{a}$ has order $1$ or $p$ in the ideal class group. A prime $p$ is called regular if the order $p$ does not occur. This is the subject of Section 5.
 
@@ -52,7 +52,7 @@ The example uses two facts about $\mathbb{Z}[i]$. The ring has unique factorizat
 The failure of unique factorization does not say that Fermat's theorem is false for the exponent $23$. It says only that this proof does not exist in this form. In fact $23$ is a regular prime, and the proof with ideals works for it.
 :::
 
-The three gaps are different in kind. Rings of integers were not known in 1847, but Kummer had proved that his ideal factors of the numbers of $\mathbb{Z}[\zeta]$ are unique [@kummer1847]. The gap of the class group cannot be closed for every $p$. The gap of the units is closed by one short lemma. Notes at the end of the chapter tell what happened in Paris and Berlin between March and May 1847.
+The three gaps are different in kind. Rings of integers were not known in 1847, but Kummer had proved that his ideal factors of the numbers of $\mathbb{Z}[\zeta]$ are unique [@kummer1847]. The gap of the class group cannot be closed for every $p$. The gap of the units is closed by one short lemma. Notes at the end of the chapter tell what happened in Paris and Breslau between March and May 1847.
 
 ::: check chk:cyfd-opening
 1. Write $x^3 + y^3$ as a product of three factors in $\mathbb{Z}[\zeta_3]$, and check the formula for $x = 2$, $y = 1$.
