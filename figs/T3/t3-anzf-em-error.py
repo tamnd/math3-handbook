@@ -24,8 +24,8 @@ ALT = ("Three curves for N from 2 to 100 with a logarithmic vertical axis from 1
 
 @figure("t3-anzf-em-error", size=(WIDE + 0.3, 2.3), aspect="auto", alt=ALT)
 def em_error(c):
-    c.axes(0, 100, -12, 4, xlabel="N", ylabel="", origin=(0, -12), xticks=[20, 40, 60, 80, 100],
-           yticks=[-12, -8, -4, 0, 4], yticklabels=["10^{-12}", "10^{-8}", "10^{-4}", "1", "10^{4}"], over=3, zero="")
+    c.axes(0, 102, -12, 4, xlabel="N", ylabel="", origin=(0, -12), xticks=[20, 40, 60, 80, 100],
+           yticks=[-12, -8, -4, 0, 4], yticklabels=["10^{-12}", "10^{-8}", "10^{-4}", "1", "10^{4}"], over=1.5, zero="")
     x = 100 / (2 * math.pi)
     c.construction((x, -12), (x, 4))
     for K, color, dash in ((1, "series1", "solid"), (5, "series2", "dashed"), (10, "series3", "dotted")):

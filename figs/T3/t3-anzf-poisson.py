@@ -32,9 +32,8 @@ ALT = ("Two plots for x from -1 to 2. Left: narrow bells with height 1 at the in
 @figure("t3-anzf-poisson", size=(FULL, 1.8), panels=2, aspect="auto", share=False, alt=ALT)
 def poisson(a, b):
     for c in (a, b):
-        c.axes(-1, 2, 0, 1.1, xlabel="x", ylabel="", xticks=[-1, 0, 1, 2], yticks=[1], over=0.12, zero="",
-               bare=("y1",))
-        c.label((-0.03, 1.1), "1", pos="left", size="footnotesize")
+        c.axes(-1.2, 2, 0, 1.1, xlabel="x", ylabel="", xticks=[-1, 0, 1, 2], yticks=[0.5, 1], over=0.12, zero="",
+               origin=(-1.2, 0))
     a.function(F, -1, 2, n=600, color="series1", width=1.6)
     for n in range(-3, 3):
         lo, hi = max(-1, -n - 0.62), min(2, -n + 0.62)

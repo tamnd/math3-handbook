@@ -41,12 +41,12 @@ def stirling(a, b):
     a.arrow((0, -1.15), (0, 1.2), width=0.5)
     for u, color, dash in RAYS:
         a.segment((0, 0), (1.05 * math.cos(u), 1.05 * math.sin(u)), color=color, width=1.3, dash=dash)
-    a.arc((0, 0), 0.62, math.pi - d, math.pi, color="ink", width=0.5)
+    a.arc((0, 0), 0.62, 150, 180, color="ink", width=0.5)
     a.label((-0.8, 0.2), r"\delta", pos="center", size="small")
     a.caption = "the sector"
     b.aspect = "auto"
-    b.axes(0, 6, 0, 0.18, xlabel="|z|", ylabel="", xticks=[1, 2, 3, 4, 5, 6], yticks=[1 / 12],
-           yticklabels=[r"\frac{1}{12}"], over=0.25, zero="0", bare=())
+    b.axes(0, 6.25, 0, 0.18, xlabel="|z|", ylabel="", xticks=[1, 2, 3, 4, 5, 6], yticks=[1 / 12],
+           yticklabels=[r"\frac{1}{12}"], over=0.02, zero="0", bare=())
     b.construction((0, 1 / 12), (6, 1 / 12))
     for u, color, dash in RAYS:
         b.curve(list(zip(R, size(R, u))), color=color, width=1.1, dash=dash)

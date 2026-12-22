@@ -31,7 +31,7 @@ ALT = ("Four curves for t from 0 to 16 that start at height 0.498 and fall to 0 
 
 @figure("t3-anzf-product", size=(WIDE + 0.2, 2.2), aspect="auto", alt=ALT)
 def the_product(c):
-    c.axes(0, 16, -0.06, 0.5, xlabel="t", ylabel="", xticks=[5, 10], yticks=[0.1, 0.2, 0.3, 0.4, 0.5], over=0.6,
+    c.axes(0, 16.5, -0.06, 0.5, xlabel="t", ylabel="", xticks=[5, 10], yticks=[0.1, 0.2, 0.3, 0.4, 0.5], over=0.05,
            zero="0")
     for n, color, dash in ((5, "series3", "dotted"), (20, "series4", "dash dot"), (100, "series2", "dashed")):
         c.curve(list(zip(T, product(T, n))), color=color, dash=dash, width=1.1)

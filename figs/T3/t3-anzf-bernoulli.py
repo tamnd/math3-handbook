@@ -39,11 +39,11 @@ TICKS = {1: (0.5, r"\frac{1}{2}", -0.5, r"-\frac{1}{2}"), 2: (1 / 6, r"\frac{1}{
 def bernoulli(*cs):
     for k, c in zip((1, 2, 3, 4), cs):
         top, name, low, name2 = TICKS[k]
-        c.axes(-1, 2, 1.08 * low, 1.08 * top, xlabel="x", ylabel="", xticks=[-1, 1, 2], yticks=[low, top],
+        c.axes(-1, 2.15, 1.08 * low, 1.35 * top, xlabel="x", ylabel="", xticks=[-1, 1, 2], yticks=[low, top],
                yticklabels=["", ""], over=0, zero="", origin=(-1.0, 0.0), bare=("x-1", "x1", "x2"))
         c.label((-1.02, top), name, pos="left", size="footnotesize")
         c.label((-1.02, low), name2, pos="left", size="footnotesize")
-        for x in (0, 1, 2):
+        for x in (-1, 0, 1, 2):
             c.label((x, 1.1 * low), str(x), pos="below", size="footnotesize")
         for n in (-1, 0, 1):
             pts = [(n + i / 120, poly(k, i / 120)) for i in range(121)]
@@ -51,4 +51,4 @@ def bernoulli(*cs):
             if k == 1:
                 c.point((n, -0.5), color="series1", r=1.4)
                 c.point((n + 1, 0.5), color="series1", hollow=True, r=1.4)
-        c.label((0.5, 1.45 * top), rf"\tilde B_{k}(x)", pos="center", size="small")
+        c.label((0.5, 1.6 * top), rf"\tilde B_{k}(x)", pos="center", size="small")

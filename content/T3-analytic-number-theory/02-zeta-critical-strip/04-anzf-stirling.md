@@ -33,7 +33,7 @@ $$ |R(z)| \le \frac{1}{12 \, |z| \sin^2(\delta/2)} . $$ {#eq:anzf-stirling-bound
 This is **Stirling's formula in the plane**. The bound is $\frac{1}{12z}$ for $z > 0$ (take $\delta = \pi$) and $\frac{1}{6|z|}$ for $\operatorname{Re} z > 0$ (take $\delta = \frac\pi2$). The bound grows as $\delta \to 0$, so a fixed constant holds only in a fixed sector (@fig:anzf-stirling).
 
 ::: figure fig:anzf-stirling {fig=t3-anzf-stirling width=0.95}
-Left: the sector $|\arg z| \le \pi - \delta$ for $\delta = \frac\pi6$ and three rays in it. Right: $|z| \cdot |R(z)|$ on the rays with $\arg z = 0$ (solid), $\frac\pi2$ (dashed) and $\frac{5\pi}{6}$ (dotted). All three tend to $\frac1{12}$, the thin line, and the last one starts far above it.
+Left: the sector $|\arg z| \le \pi - \delta$ for $\delta = \frac\pi6$ and three rays in it. Right: $|z| \cdot |R(z)|$ on the rays with $\arg z = 0$ (solid), $\frac\pi2$ (dashed) and $\frac{5\pi}{6}$ (dotted). All three tend to $\frac1{12}$, the thin line. The last one swings for small $|z|$.
 :::
 
 ::: proof
