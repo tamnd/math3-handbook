@@ -46,7 +46,7 @@ Show that the surface of Cayley @eq:cubs-cayley contains exactly nine lines. Wri
 :::
 
 ::: exercise exr:cubs-three-lines {level=3}
-Prove part 3 of @prop:cubs-three-lines. That is, a point $p$ of a smooth cubic surface lies on exactly three lines of $S$ if and only if it has multiplicity $3$ on the section by its tangent plane.
+Prove part 3 of @prop:cubs-three-lines. That is, a point $p$ of a smooth cubic surface $S$ lies on exactly three lines of $S$ if and only if it has multiplicity $3$ on the section by its tangent plane.
 :::
 
 ::: exercise exr:cubs-multiple-root {level=3}
@@ -76,7 +76,7 @@ Let $S$ be a smooth cubic surface with real coefficients. The complex conjugatio
 
 1. Show that $S$ has a real line $l$.
 2. The conjugation permutes the five tritangent planes through $l$. Let $t$ be the number of the pairs of planes that it exchanges. Let $n$ be the number of the real planes whose two other lines are exchanged. Express the number of the real lines that meet $l$ by $t$ and $n$.
-3. The $16$ lines that do not meet $l$ meet one line in each of the five planes. Show that two of these choices of five lines always differ in an even number of planes, and that all $16$ choices with this property occur.
+3. Each of the $16$ lines that do not meet $l$ meets exactly one of the two other lines in each of the five planes. Show that two of these choices of five lines always differ in an even number of planes, and that all $16$ choices that differ from one of them in an even number of planes occur.
 4. Conclude that $S$ has $27$, $15$, $7$ or $3$ real lines.
 :::
 

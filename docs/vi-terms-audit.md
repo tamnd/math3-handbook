@@ -3567,6 +3567,33 @@ G7 Chapter 10 added these words.
 | share (of cases); total positivity | tỉ lệ; tính dương toàn phần |
 | stated (without proof) | chỉ phát biểu |
 
+G7 Chapter 11 added these words.
+
+| English | Vietnamese |
+|---|---|
+| cubic surface; Clebsch diagonal surface; surface of Cayley | mặt bậc ba; mặt chéo Clebsch; mặt Cayley |
+| plane section; residual conic; multiple factor | thiết diện phẳng; đường conic còn lại; nhân tử bội |
+| tritangent plane; Eckardt point; flex tangent | mặt phẳng tiếp xúc tại ba điểm; điểm Eckardt; tiếp tuyến uốn |
+| skew lines; real line | đường thẳng chéo nhau; đường thẳng thực |
+| six points in general position for cubics | sáu điểm ở vị trí tổng quát đối với đường bậc ba |
+| six; ordered six; double-six | bộ sáu; bộ sáu có thứ tự; bộ sáu kép |
+| configuration; pairing (of the four variables) | cấu hình; cách ghép |
+| monodromy group | nhóm đơn đạo |
+
+G7 Chapter 12 added these words.
+
+| English | Vietnamese |
+|---|---|
+| space with functions; prevariety; abstract variety | không gian với các hàm; tiền đa tạp; đa tạp trừu tượng |
+| separated; complete variety | tách; đa tạp đầy đủ |
+| gluing; gluing data; page; overlap | phép dán; dữ liệu dán; trang; phần giao |
+| line with two origins; plane with two origins | đường thẳng có hai gốc; mặt phẳng có hai gốc |
+| normal variety; normalization | đa tạp chuẩn tắc; phép chuẩn hóa |
+| Whitney's umbrella | chiếc ô Whitney |
+| ring of invariants; quotient by a finite group | vành các bất biến; thương theo một nhóm hữu hạn |
+| line bundle; section; transition function; trivial | phân thớ đường; lát cắt; hàm chuyển; tầm thường |
+| local equation (of a divisor) | phương trình địa phương |
+
 ### 5.19 Algebraic number theory (T2)
 
 T2 chose these words.

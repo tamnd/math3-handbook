@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/notes.md
-source_hash: "56568213"
+source_hash: "c559439b"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Năm 1947 Oscar Zariski làm sáng tỏ thế nào là một điểm đơn của
 
 ## Đi tiếp từ đây
 
-Chương 6 nghiên cứu các đường cong trơn: tại một điểm trơn một tham số địa phương $t$ là đủ, và vành địa phương là một vành định giá rời rạc. Chương 7 đếm các điểm chung của hai đường cong, và một điểm cắt hoành được đếm một lần. Chương 8 dùng vi phân để định nghĩa các dạng vi phân trên một đường cong, và Chương 9 làm việc với chúng. Chương 11 cần các mặt bậc ba trơn.
+Chương 6 nghiên cứu các đường cong phẳng. Tại một điểm trơn của một đường cong, một tham số địa phương $t$ là đủ, và vành địa phương là một vành định giá rời rạc. Chương 7 đếm các điểm chung của hai đường cong, và một điểm cắt hoành được đếm một lần. Chương 8 dùng các chuỗi lũy thừa của @sec:tspc-parameters cho các vi phân trên một đường cong, và Chương 9 làm việc với các vi phân này. Chương 11 cần các mặt bậc ba trơn.
 
 Với các lược đồ, không gian tiếp xúc của một thớ là toàn bộ hạt nhân của vi phân. Tập $\operatorname{Sing} X$ là điểm khởi đầu của việc giải kỳ dị. Năm 1964 Hironaka chứng minh rằng điều này làm được trong đặc số $0$ [@hironaka1964].
 
