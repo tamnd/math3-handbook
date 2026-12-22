@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C5-data-analysis/02-linear-models/exercises.md
-source_hash: "0ab49a27"
+source_hash: "3076be74"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,6 +72,9 @@ Hãy tính cột RSS và cột số điều kiện sau ánh xạ của bảng tr
 
 ::: exercise exr:linm-lean {level=2 lean=true}
 Trong Lean với Mathlib, cho `K` là một không gian con của một không gian tích trong thực `E` có phép chiếu trực giao. Hãy phát biểu và chứng minh rằng với mọi `y`, phần dư `y - K.starProjection y` nằm trong `Kᗮ` và trực giao với mọi `w ∈ K`, đó là sự kiện của @sec:linm-opening. Hãy tìm bổ đề của Mathlib cho ra điều này.
+:::
+
+::: lean exr:linm-lean
 :::
 
 ::: exercise exr:linm-log-log {level=2 compute=true}

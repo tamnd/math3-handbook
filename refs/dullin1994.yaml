@@ -1,0 +1,12 @@
+key: dullin1994
+type: article
+authors: [Holger R. Dullin]
+title: Melnikov's method applied to the double pendulum
+journal: Zeitschrift für Physik B Condensed Matter
+volume: 93
+number: 4
+year: 1994
+pages: 521-528
+doi: 10.1007/BF01314257
+open: false
+note: Proves by Melnikov's method that the double pendulum is chaotic near a limit case that is integrable.

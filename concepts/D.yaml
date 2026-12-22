@@ -5111,3 +5111,55 @@
     vi: [các mã tốt tiệm cận]
   home: D5/04-bounds/06-cbd-asymptotic
   prerequisites: [gilbert-varshamov-bound]
+# D5 Coding Theory, Chapter 5
+- id: primitive-polynomial-finite-field
+  term:
+    en: primitive polynomial over a finite field
+    vi: đa thức nguyên thủy trên trường hữu hạn
+  forms:
+    en: [primitive polynomials over a finite field]
+    vi: [các đa thức nguyên thủy trên trường hữu hạn]
+  home: D5/05-finite-fields-coding/02-ffc-primitive
+  prerequisites: [multiplicative-generator, element-minimal-polynomial]
+- id: zech-logarithm
+  term:
+    en: Zech logarithm
+    vi: lôgarit Zech
+  forms:
+    en: [Zech logarithms]
+    vi: [các lôgarit Zech]
+  home: D5/05-finite-fields-coding/02-ffc-primitive
+  prerequisites: [discrete-logarithm-field]
+- id: cyclotomic-coset
+  term:
+    en: cyclotomic coset
+    vi: lớp kề chia đường tròn
+  forms:
+    en: [cyclotomic cosets]
+    vi: [các lớp kề chia đường tròn]
+  home: D5/05-finite-fields-coding/03-ffc-cyclotomic
+  prerequisites: [finite-field]
+- id: trace-dual-basis
+  term:
+    en: trace dual basis
+    vi: cơ sở đối ngẫu theo vết
+  forms:
+    en: [trace dual bases]
+    vi: [các cơ sở đối ngẫu theo vết]
+  home: D5/05-finite-fields-coding/04-ffc-trace
+  prerequisites: [field-trace, dual-basis]
+- id: finite-field-fourier-transform
+  term:
+    en: Fourier transform over a finite field
+    vi: biến đổi Fourier trên trường hữu hạn
+  forms:
+    en: [finite field Fourier transform]
+    vi: [các biến đổi Fourier trên trường hữu hạn]
+  home: D5/05-finite-fields-coding/05-ffc-fourier
+  prerequisites: [multiplicative-generator, discrete-fourier-transform]
+- id: chien-search
+  term:
+    en: Chien search
+    vi: tìm kiếm Chien
+  home: D5/05-finite-fields-coding/06-ffc-polynomials
+  prerequisites: [multiplicative-generator]
