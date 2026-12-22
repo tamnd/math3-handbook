@@ -41,7 +41,7 @@ Với $I = (12)$ trong $\mathbb{Z}$, điều này là $\operatorname{rad}(12) = 
 
 ## Mối liên hệ với đa tạp
 
-A4 đã chứng minh rằng mọi đa tạp affine trong $F^n$ là một hợp hữu hạn của các đa tạp bất khả quy (A4, @prop:noeth-components). Điểm $a \in F^n$ cho iđêan tối đại $(x_1 - a_1, \dots, x_n - a_n)$, iđêan này nằm trong $V(I)$ đúng khi mọi $f \in I$ có $f(a) = 0$. Chương 6 chứng minh Nullstellensatz. Với $F$ đóng đại số, nó nói rằng các iđêan này là tất cả các iđêan tối đại. Khi đó đa tạp là tập các điểm đóng của $V(I)$, và hai cách phân tích khớp với nhau.
+A4 đã chứng minh rằng mọi đa tạp afin trong $F^n$ là một hợp hữu hạn của các đa tạp bất khả quy (A4, @prop:noeth-components). Điểm $a \in F^n$ cho iđêan tối đại $(x_1 - a_1, \dots, x_n - a_n)$, iđêan này nằm trong $V(I)$ đúng khi mọi $f \in I$ có $f(a) = 0$. Chương 6 chứng minh Nullstellensatz. Với $F$ đóng đại số, nó nói rằng các iđêan này là tất cả các iđêan tối đại. Khi đó đa tạp là tập các điểm đóng của $V(I)$, và hai cách phân tích khớp với nhau.
 
 Điều kiện Noether cho tính tựa compact với mọi tập con, chứ không chỉ với toàn bộ không gian.
 

@@ -96,7 +96,7 @@ Cho $m$ là một hàm tăng ngặt, và ước lượng $\varphi = m(\theta)$ b
 Vì $m$ tăng ngặt, $\hat\theta_a^* < \hat\theta_b^*$ khi và chỉ khi $m(\hat\theta_a^*) < m(\hat\theta_b^*)$. Vậy sắp xếp các giá trị $m(\hat\theta_b^*)$ đặt chúng theo thứ tự của các $\hat\theta_b^*$, và giá trị thứ $k$ theo thứ tự mới là $m$ của giá trị thứ $k$ theo thứ tự cũ. Lấy $k = \lceil \frac\alpha2 B \rceil$ và $k = \lceil (1 - \frac\alpha2) B \rceil$.
 :::
 
-Khoảng chuẩn và khoảng cơ bản không có tính chất này, vì $m(2\hat\theta - q) \ne 2m(\hat\theta) - m(q)$ trừ khi $m$ là affine. Khoảng bootstrap-t cũng không có [@efron2016, Section 11.2]. Tính chất này giải thích khi nào khoảng phân vị hoạt động tốt. Giả sử có một hàm tăng $m$ làm cho cả $m(\hat\theta) - m(\theta)$ lẫn bản sao bootstrap $m(\hat\theta^*) - m(\hat\theta)$ của nó đều có phân phối chuẩn với trung bình 0 và cùng phương sai. Khi đó khoảng phân vị cho $m(\theta)$ là đúng, và ảnh của nó cho $\theta$ cũng vậy. Ta không cần biết $m$.
+Khoảng chuẩn và khoảng cơ bản không có tính chất này, vì $m(2\hat\theta - q) \ne 2m(\hat\theta) - m(q)$ trừ khi $m$ là afin. Khoảng bootstrap-t cũng không có [@efron2016, Section 11.2]. Tính chất này giải thích khi nào khoảng phân vị hoạt động tốt. Giả sử có một hàm tăng $m$ làm cho cả $m(\hat\theta) - m(\theta)$ lẫn bản sao bootstrap $m(\hat\theta^*) - m(\hat\theta)$ của nó đều có phân phối chuẩn với trung bình 0 và cùng phương sai. Khi đó khoảng phân vị cho $m(\theta)$ là đúng, và ảnh của nó cho $\theta$ cũng vậy. Ta không cần biết $m$.
 
 ## Xác suất phủ
 

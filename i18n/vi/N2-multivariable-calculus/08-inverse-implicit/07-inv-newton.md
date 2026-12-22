@@ -10,7 +10,7 @@ Chứng minh của định lý hàm ngược giải $\mathbf{f}(\mathbf{x}) = \m
 
 ## Bước lặp
 
-Cho $U \subseteq \mathbb{R}^n$ mở, và cho $\mathbf{F} \colon U \to \mathbb{R}^n$ khả vi. Ta muốn tìm một điểm $\mathbf{p}$ với $\mathbf{F}(\mathbf{p}) = \mathbf{0}$. Gần một điểm đoán $\mathbf{x}_k$, ánh xạ gần với xấp xỉ affine của nó, $\mathbf{F}(\mathbf{x}) \approx \mathbf{F}(\mathbf{x}_k) + D\mathbf{F}(\mathbf{x}_k)(\mathbf{x} - \mathbf{x}_k)$. Phương pháp Newton lấy không điểm của xấp xỉ affine làm điểm đoán tiếp theo. Nếu $D\mathbf{F}(\mathbf{x}_k)$ khả nghịch, điểm đó là
+Cho $U \subseteq \mathbb{R}^n$ mở, và cho $\mathbf{F} \colon U \to \mathbb{R}^n$ khả vi. Ta muốn tìm một điểm $\mathbf{p}$ với $\mathbf{F}(\mathbf{p}) = \mathbf{0}$. Gần một điểm đoán $\mathbf{x}_k$, ánh xạ gần với xấp xỉ afin của nó, $\mathbf{F}(\mathbf{x}) \approx \mathbf{F}(\mathbf{x}_k) + D\mathbf{F}(\mathbf{x}_k)(\mathbf{x} - \mathbf{x}_k)$. Phương pháp Newton lấy không điểm của xấp xỉ afin làm điểm đoán tiếp theo. Nếu $D\mathbf{F}(\mathbf{x}_k)$ khả nghịch, điểm đó là
 $$ \mathbf{x}_{k+1} = \mathbf{x}_k - D\mathbf{F}(\mathbf{x}_k)^{-1}\mathbf{F}(\mathbf{x}_k) . $$ {#eq:inv-newton-step}
 Với $n = 1$, đây là bước $x - f(x)/f'(x)$ của N1 (@def:newton-iteration). Trong thực hành, ta không tính ma trận nghịch đảo. Ta giải hệ tuyến tính $D\mathbf{F}(\mathbf{x}_k)\mathbf{s} = -\mathbf{F}(\mathbf{x}_k)$ để tìm bước $\mathbf{s}$ bằng phép khử, và đặt $\mathbf{x}_{k+1} = \mathbf{x}_k + \mathbf{s}$. Phép khử với một phân tích LU (@alg:lu) tốn khoảng $\tfrac23 n^3$ phép tính, bằng một phần ba chi phí tính ma trận nghịch đảo.
 
