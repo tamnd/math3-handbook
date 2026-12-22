@@ -1,7 +1,7 @@
 ---
 title: Đường tăng
 source: content/D1-discrete-mathematics/12-matchings/04-augmenting-paths.md
-source_hash: "d6ed7d9e"
+source_hash: "be113842"
 translator: agent
 reviewed_by: ""
 ---
@@ -104,7 +104,7 @@ for u := 0; u < g.L; u++ {
 
 Mỗi phép tìm kiếm xét mỗi cạnh nhiều nhất một lần, nên nó mất thời gian tỉ lệ với $n + m$ với $n$ đỉnh và $m$ cạnh. Toàn bộ thuật toán mất thời gian tỉ lệ với $n (n + m)$.
 
-::: theorem thm:match-bipartite-correct (Thuật toán là đúng)
+::: theorem thm:match-bipartite-correct (Thuật toán là đúng) {lean="none: needs the other direction of Berge's theorem and an invariant of the search in `matchBipartite`; the proof is long"}
 Với một đồ thị hai phía, @alg:bipartite-matching trả về một cặp ghép lớn nhất.
 :::
 
@@ -121,7 +121,7 @@ Năm 1973 Hopcroft và Karp đã tìm ra một phương pháp nhanh hơn [@hopcr
 Khi thuật toán dừng, các lần tìm kiếm cuối cùng cũng cho một chứng minh rằng cặp ghép là lớn nhất. Cho $Z$ là tập các đỉnh mà một đường đi luân phiên từ một đỉnh tự do nào đó của $X$ đi tới được, kể cả các đỉnh tự do của $X$. Cho
 $$ C = (X \setminus Z) \cup (Y \cap Z) , \qquad S = X \cap Z . $$
 
-::: proposition prop:match-cover-from-search (Phép tìm kiếm cho một phủ đỉnh và một tập Hall)
+::: proposition prop:match-cover-from-search (Phép tìm kiếm cho một phủ đỉnh và một tập Hall) {lean="none: needs the state of the last search of `matchBipartite`; the proof is long"}
 Cho $M$ là một cặp ghép lớn nhất của một đồ thị hai phía. Khi đó $C$ là một phủ đỉnh với $\lvert C \rvert = \lvert M \rvert$. Ngoài ra $N(S) = Y \cap Z$, và $\lvert S \rvert - \lvert N(S) \rvert$ là số đỉnh tự do của $X$.
 :::
 

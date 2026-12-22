@@ -1,0 +1,12 @@
+key: harris1978
+type: article
+authors: [Fredric J. Harris]
+title: On the use of windows for harmonic analysis with the discrete Fourier transform
+journal: Proceedings of the IEEE
+volume: 66
+number: 1
+year: 1978
+pages: 51-83
+doi: 10.1109/PROC.1978.10837
+open: false
+note: Compares many windows by the same measures and shows a weak tone beside a strong one.

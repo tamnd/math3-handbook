@@ -1147,6 +1147,18 @@ P4 Chapter 10 (the construction of Brownian motion) chose these words. The regis
 | section (of the sheet); slab; fast sine transform | lát cắt; lớp; biến đổi sin nhanh |
 | step function; string with fixed ends; pre-Brownian motion | hàm bậc thang; sợi dây có hai đầu cố định; chuyển động tiền Brown |
 
+P4 Chapter 12 (martingales in continuous time) chose these words. The registry gives martingale thời gian liên tục, bộ lọc liên tục phải, các điều kiện thông thường, quỹ đạo càdlàg, nguyên lý phản xạ cho chuyển động Brown, luật arcsin and công thức Dynkin. A mean exit time is thời gian thoát trung bình, since a mean is a length of time, as in Chapter 3. "Has no zero in" is không triệt tiêu trong, which avoids "không có không điểm".
+
+| English | Vietnamese |
+|---|---|
+| natural filtration; past of a stopping time | bộ lọc tự nhiên; quá khứ của một thời điểm dừng |
+| exponential martingale; exponential bound | martingale mũ; cận mũ |
+| exit probability; last zero; zero set | xác suất thoát; không điểm cuối cùng; tập không điểm |
+| perfect set; derivative under the integral | tập hoàn hảo; lấy đạo hàm dưới dấu tích phân |
+| bridge step; end value; round trip | bước cầu; giá trị cuối; chuyến khứ hồi |
+| transience (of Brownian motion); annulus | tính tạm thời; hình vành khăn |
+| exit point; regular boundary point | điểm thoát; điểm biên chính quy |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.

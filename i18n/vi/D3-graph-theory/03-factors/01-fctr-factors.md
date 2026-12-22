@@ -1,7 +1,7 @@
 ---
 title: Nhân tử và phân tích nhân tử
 source: content/D3-graph-theory/03-factors/01-fctr-factors.md
-source_hash: "8d5df4c2"
+source_hash: "e580a516"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Một đồ thị có một phân tích $k$-nhân tử thì chính quy, và bậ
 
 Giải đấu của @fig:fctr-opening là một phân tích 1-nhân tử của $K_6$. Cùng cách dựng đó dùng được cho mọi đồ thị đầy đủ có số đỉnh chẵn.
 
-::: theorem thm:fctr-complete-one-factorization (Đồ thị đầy đủ có cấp chẵn)
+::: theorem thm:fctr-complete-one-factorization (Đồ thị đầy đủ có cấp chẵn) {lean="none: Mathlib has no 1-factorizations; the explicit construction is long"}
 Với mọi $n \ge 1$, đồ thị đầy đủ $K_{2n}$ có một phân tích 1-nhân tử.
 :::
 
@@ -53,7 +53,7 @@ Với mọi $n \ge 1$, đồ thị đầy đủ $K_{2n}$ có một phân tích 1
 
 Chứng minh của định lý tiếp theo lần lượt bỏ đi từng cặp ghép hoàn hảo.
 
-::: theorem thm:fctr-regular-bipartite (Kőnig)
+::: theorem thm:fctr-regular-bipartite (Kőnig) {lean="none: Mathlib has Hall's theorem, but the induction on k that removes one perfect matching at a time is long"}
 Cho $k \ge 1$. Mọi đồ thị hai phía $k$-chính quy đều có một phân tích 1-nhân tử.
 :::
 

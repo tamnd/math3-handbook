@@ -1,7 +1,7 @@
 ---
 title: "Giới hạn của định lý"
 source: content/D3-graph-theory/07-list-coloring/05-lcol-voigt.md
-source_hash: "a854f2b3"
+source_hash: "492a81ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 
 ## Một đồ thị phẳng không 4-chọn được
 
-::: theorem thm:lcol-voigt (Định lý Voigt)
+::: theorem thm:lcol-voigt (Định lý Voigt) {lean="none: needs an explicit planar graph with many vertices and a proof that it is planar"}
 Tồn tại một đồ thị phẳng không 4-chọn được.
 :::
 
@@ -46,7 +46,7 @@ Một phép tìm kiếm trong `examples/D3/listcolor` xác nhận rằng bộ ph
 
 Đồ thị $H$ có nhiều tam giác, và lập luận cần đến chúng: mỗi bộ phận kết thúc bằng một tam giác với hai màu. Các đồ thị phẳng không có tam giác có ít cạnh hơn, và chúng cần các danh sách ngắn hơn. Kratochvíl và Tuza đã ghi nhận cận sau [@kratochvil1994].
 
-::: proposition prop:lcol-triangle-free (Các đồ thị phẳng không có tam giác)
+::: proposition prop:lcol-triangle-free (Các đồ thị phẳng không có tam giác) {lean="none: needs Euler's formula for plane graphs, which Mathlib does not have"}
 Mọi đồ thị phẳng không có tam giác đều 4-chọn được.
 :::
 
@@ -71,7 +71,7 @@ Cận $\operatorname{ch}(G) \le \operatorname{col}(G)$ của @prop:lcol-choice-b
 
 Một [đồ thị con Euler]{.idx} của $D$ là một tập $F$ các cung trong đó mỗi đỉnh là đuôi của số cung bằng số cung mà nó là đầu. Tập rỗng là một đồ thị con như vậy. Gọi $F$ là chẵn hay lẻ tùy theo $|F|$ chẵn hay lẻ.
 
-::: theorem thm:lcol-alon-tarsi (Định lý Alon-Tarsi)
+::: theorem thm:lcol-alon-tarsi (Định lý Alon-Tarsi) {lean="none: Mathlib has the Combinatorial Nullstellensatz, but the graph polynomial and the count of Eulerian subgraphs are a long proof"}
 Cho $D$ là một định hướng của $G$, và cho số đồ thị con Euler chẵn của $D$ khác số đồ thị con Euler lẻ. Cho $L$ là một phép gán danh sách với $|L(v)| > \deg^{+}_D(v)$ với mọi đỉnh $v$. Khi đó $G$ có một $L$-tô màu.
 :::
 
@@ -79,7 +79,7 @@ Chứng minh nghiên cứu đa thức $\prod (x_u - x_v)$ lấy trên các cung 
 
 Nếu $D$ không có chu trình có hướng nào, thì tập rỗng là đồ thị con Euler duy nhất của nó. Có một đồ thị con chẵn và không có đồ thị con lẻ nào, và định lý lại cho cận tham lam. Với một đồ thị hai phía, mọi đồ thị con Euler là hợp của các chu trình có hướng không có cung chung, và mỗi chu trình có độ dài chẵn. Vậy mọi đồ thị con Euler đều chẵn, không có đồ thị con lẻ nào, và định lý áp dụng được cho mọi định hướng.
 
-::: corollary cor:lcol-planar-bipartite (Các đồ thị phẳng hai phía)
+::: corollary cor:lcol-planar-bipartite (Các đồ thị phẳng hai phía) {lean="none: needs Euler's formula for plane graphs and the Alon-Tarsi theorem"}
 Mọi đồ thị phẳng hai phía đều 3-chọn được.
 :::
 

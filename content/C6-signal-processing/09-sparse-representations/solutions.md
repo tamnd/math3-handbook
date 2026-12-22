@@ -136,7 +136,7 @@ Let $Az = y$. Since $|\langle a_j, \nu \rangle| \le 1$ for all $j$,
 $$ \langle \nu, y \rangle = \sum_j z_j \langle a_j, \nu \rangle \le \sum_j |z_j| |\langle a_j, \nu \rangle| \le \lVert z \rVert_1 . $$
 For $z = x$ only the indices $j \in S$ contribute, and $x_j \langle a_j, \nu \rangle = x_j \operatorname{sign}(x_j) = |x_j|$. So $\langle \nu, y \rangle = \lVert x \rVert_1$, and $x$ is a solution.
 
-Let $z$ be another solution. Then all the steps above are equalities for $z$. If $z_j \ne 0$ for some $j \notin S$, the last step is strict, because $|\langle a_j, \nu \rangle| < 1$. So $z$ has its support in $S$, and $A_S z_S = y = A_S x_S$. The columns of $A_S$ are independent, so $z = x$.
+Let $z$ be any solution. Then all the steps above are equalities for $z$. If $z_j \ne 0$ for some $j \notin S$, the last step is strict, because $|\langle a_j, \nu \rangle| < 1$. So $z$ has its support in $S$, and $A_S z_S = y = A_S x_S$. The columns of $A_S$ are independent, so $z = x$.
 
 For the example take the columns $a_1 = (1, 0)$, $a_2 = (0, 1)$, $a_3 = (0, -1)$ and $x = (1, 1, 0)$. The vector $\nu = (1, 1)$ has the products $1, 1, -1$. For $y = (1, 1) = a_1 + a_2 = a_1 - a_3$ the vectors $(1, 1, 0)$ and $(1, 0, -1)$ are both solutions, with the 1-norm $2$.
 :::

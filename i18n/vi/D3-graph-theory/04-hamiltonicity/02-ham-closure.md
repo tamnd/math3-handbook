@@ -1,7 +1,7 @@
 ---
 title: Bao đóng
 source: content/D3-graph-theory/04-hamiltonicity/02-ham-closure.md
-source_hash: "7e9ea0c9"
+source_hash: "cb0460f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chứng minh định lý Ore thêm cạnh cho tới khi đồ thị sắp trở 
 
 Bổ đề bắt chéo cho nhiều hơn định lý Ore. Nó nói rằng một cạnh giữa hai đỉnh có tổng bậc lớn không quan trọng.
 
-::: theorem thm:ham-closure (Bondy và Chvátal)
+::: theorem thm:ham-closure (Bondy và Chvátal) {lean="none: rests on the crossing lemma"}
 Cho $G$ có $n \ge 3$ đỉnh, và cho $u$ và $v$ là hai đỉnh không kề nhau, với $\deg(u) + \deg(v) \ge n$. Khi đó $G$ là đồ thị Hamilton khi và chỉ khi $G + uv$ là đồ thị Hamilton.
 :::
 
@@ -31,7 +31,7 @@ Cho $G$ có $n$ đỉnh. Thêm một cạnh $uv$ giữa hai đỉnh không kề 
 
 Định nghĩa phụ thuộc vào một cách chọn thứ tự của các cạnh. Mệnh đề tiếp theo cho thấy kết quả thì không.
 
-::: proposition prop:ham-closure-unique (Bao đóng được định nghĩa tốt)
+::: proposition prop:ham-closure-unique (Bao đóng được định nghĩa tốt) {lean="none: Mathlib has no Hamiltonian closure; the proof that it is unique is long"}
 Mọi thứ tự thêm cạnh đều cho cùng một đồ thị $\operatorname{cl}(G)$.
 :::
 
@@ -41,7 +41,7 @@ Cho hai thứ tự thêm các cạnh $e_1, \dots, e_r$ và $f_1, \dots, f_s$, v�
 
 Mỗi bước thêm một cạnh thỏa điều kiện của @thm:ham-closure, nên định lý truyền dọc theo toàn bộ chuỗi.
 
-::: corollary cor:ham-dirac-again (Tiêu chuẩn bao đóng)
+::: corollary cor:ham-dirac-again (Tiêu chuẩn bao đóng) {lean="none: rests on thm:ham-closure"}
 Một đồ thị $G$ có $n \ge 3$ đỉnh là đồ thị Hamilton khi và chỉ khi $\operatorname{cl}(G)$ là đồ thị Hamilton. Đặc biệt, $G$ là đồ thị Hamilton nếu $\operatorname{cl}(G) = K_n$.
 :::
 
@@ -87,7 +87,7 @@ Một lượt mất thời gian tỉ lệ với $n^2$, và mỗi lượt trừ l
 
 Điều kiện Ore xét các cặp đỉnh. Chvátal tìm ra một điều kiện chỉ xét danh sách các bậc [@chvatal1972b]. Sắp xếp các bậc của $G$ thành $d_1 \le d_2 \le \dots \le d_n$.
 
-::: theorem thm:ham-chvatal-degree (Định lý Chvátal)
+::: theorem thm:ham-chvatal-degree (Định lý Chvátal) {lean="none: rests on the closure theorem and a long count of degrees"}
 Cho $G$ có $n \ge 3$ đỉnh và các bậc $d_1 \le \dots \le d_n$. Giả sử rằng với mọi $i$ thỏa $1 \le i < n/2$,
 $$ d_i \le i \implies d_{n-i} \ge n - i . $$
 Khi đó $G$ là đồ thị Hamilton.
@@ -127,7 +127,7 @@ Bài kiểm thử xác nhận rằng bao đóng của mọi đồ thị qua đư
 
 Điều kiện Chvátal là tốt nhất có thể trong loại của nó. Nếu một dãy không thỏa nó, thì có một đồ thị nào đó với các bậc lớn ít nhất bằng từng số hạng tương ứng mà không là đồ thị Hamilton [@chvatal1972b]. Một điều kiện trước đó của Pósa [@posa1962] là một trường hợp đặc biệt.
 
-::: corollary cor:ham-posa (Định lý Pósa)
+::: corollary cor:ham-posa (Định lý Pósa) {lean="none: rests on Chvátal's theorem"}
 Cho $G$ có $n \ge 3$ đỉnh. Giả sử rằng với mọi $k$ thỏa $1 \le k < (n - 1)/2$, có ít hơn $k$ đỉnh có bậc nhiều nhất là $k$, và có nhiều nhất $(n - 1)/2$ đỉnh có bậc nhiều nhất là $(n - 1)/2$. Khi đó $G$ là đồ thị Hamilton.
 :::
 

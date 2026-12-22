@@ -37,7 +37,7 @@ A graph with a $k$-factorization is regular, and its degree is a multiple of $k$
 
 The tournament of @fig:fctr-opening is a 1-factorization of $K_6$. The same construction works for all even complete graphs.
 
-::: theorem thm:fctr-complete-one-factorization (Complete graphs of even order)
+::: theorem thm:fctr-complete-one-factorization (Complete graphs of even order) {lean="none: Mathlib has no 1-factorizations; the explicit construction is long"}
 For every $n \ge 1$ the complete graph $K_{2n}$ has a 1-factorization.
 :::
 
@@ -49,7 +49,7 @@ Here is the coloring in explicit form. Take the vertices $\infty$ and $0, 1, \do
 
 The proof of the next theorem removes one perfect matching at a time.
 
-::: theorem thm:fctr-regular-bipartite (Kőnig)
+::: theorem thm:fctr-regular-bipartite (Kőnig) {lean="none: Mathlib has Hall's theorem, but the induction on k that removes one perfect matching at a time is long"}
 Let $k \ge 1$. Every $k$-regular bipartite graph has a 1-factorization.
 :::
 
