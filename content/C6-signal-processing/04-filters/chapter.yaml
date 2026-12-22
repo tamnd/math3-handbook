@@ -1,0 +1,5 @@
+title: Filters
+budget: 28
+concepts: [passband, low-pass-filter, ideal-low-pass-filter, linear-phase-filter, window-design-method, equiripple-filter, alternation-theorem-compact, wide-sense-stationary, power-spectral-density, wiener-filter, least-mean-squares-algorithm]
+figures: [c6-fltr-specification, c6-fltr-rotations, c6-fltr-gibbs, c6-fltr-types, c6-fltr-kaiser, c6-fltr-equiripple, c6-fltr-lengths, c6-fltr-wiener, c6-fltr-lms]
+sources: [oppenheimschafer2010, golubvanloan2013, parksmcclellan1972, widrowhoff1960, wiener1949, remez1934, kaiserschafer1980]

@@ -3399,6 +3399,18 @@ N9 Chapter 9 (the Hamilton-Jacobi equation) chose these words. The registry give
 | fast sweeping; Hopf-Lax solution | phương pháp quét nhanh; nghiệm Hopf-Lax |
 | Snell's law of refraction; Young's inequality; Rademacher's theorem | định luật khúc xạ Snell; bất đẳng thức Young; định lý Rademacher |
 
+N9 Chapter 10 (conservation laws) chose these words. The registry gives luật bảo toàn vô hướng, phương trình Burgers, nghiệm tích phân, điều kiện Rankine-Hugoniot, sóng loãng, điều kiện entropy, sóng xung kích, nghiệm entropy, công thức Lax-Oleinik, bài toán Riemann, phép biến đổi Cole-Hopf and lược đồ Godunov. A flux is thông lượng and the data are dữ kiện, as in the earlier N9 chapters; a transport equation is phương trình vận chuyển, as in the registry.
+
+| English | Vietnamese |
+|---|---|
+| weak solution; jump; fan; breaking time | nghiệm yếu; bước nhảy; quạt; thời điểm vỡ |
+| strictly convex; uniformly convex; strictly concave | lồi ngặt; lồi đều; lõm ngặt |
+| contraction theorem; doubling variables; one-sided bound | định lý co; nhân đôi biến; chặn một phía |
+| viscosity; vanishing viscosity; traveling wave; N-wave | độ nhớt; độ nhớt triệt tiêu; sóng chạy; sóng N |
+| conservative scheme; monotone scheme; cell; chord | lược đồ bảo toàn; lược đồ đơn điệu; ô; dây cung |
+| traffic flow; traffic light; queue; density | dòng giao thông; đèn giao thông; hàng xe; mật độ |
+| gas dynamics; momentum | động lực học chất khí; động lượng |
+
 N9 Chapter 11 (the Fourier transform method and fundamental solutions) chose these words. The registry gives nghiệm cơ bản tiến, phương trình Helmholtz, điều kiện bức xạ Sommerfeld, định lý Malgrange-Ehrenpreis, toán tử hypoelliptic, hệ thức tán sắc and phương trình Klein-Gordon. A parametrix stays parametrix. The dual variables of the transform are biến đối ngẫu.
 
 | English | Vietnamese |
@@ -3466,3 +3478,21 @@ G7 Chapters 1 to 4 chose these words. The volume writes afin, as P3 Chapter 8 do
 | separating transcendence basis; perfect field | cơ sở siêu việt tách; trường hoàn chỉnh |
 | lying over; height (of a prime) | tính nằm trên; độ cao |
 | strictly upper triangular; leading coefficient; monic | tam giác trên chặt; hệ số cao nhất; monic |
+
+### 5.19 Algebraic number theory (T2)
+
+T2 Chapters 1 to 5, 8, 9 and 11 chose these words.
+
+| English | Vietnamese |
+|---|---|
+| number field; ring of integers; integral basis | trường số; vành các số nguyên; cơ sở nguyên |
+| embedding; signature; norm; trace | phép nhúng; ký số; chuẩn; vết |
+| discriminant; different; conductor | biệt thức; iđêan sai phân; dẫn tử |
+| ideal class group; class number | nhóm lớp iđêan; số lớp |
+| ramified; totally ramified; inert; splits | rẽ nhánh; rẽ nhánh hoàn toàn; quán tính; phân rã |
+| residue degree | bậc thặng dư |
+| lattice; covolume; Minkowski bound | dàn; đối thể tích; chặn Minkowski |
+| reduced form; genus | dạng rút gọn; giống |
+| root of unity; character | căn của đơn vị; đặc trưng |
+| valuation; place; completion | định giá; chỗ của một trường số; bổ sung đầy đủ |
+| local-global principle | nguyên lý địa phương-toàn cục |

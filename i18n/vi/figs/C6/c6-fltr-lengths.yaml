@@ -1,0 +1,6 @@
+# The labels of figs/C6/c6-fltr-lengths.py in Vietnamese.
+# Alt: Một đồ thị của độ suy giảm tính bằng đêxiben từ 0 đến 80 theo số hệ số từ 15 đến 83. Ba thiết kế cho các hàng điểm gần như thẳng. Phương pháp trao đổi cao nhất và đạt 60 đêxiben với 67 hệ số, cửa sổ cần 75 hệ số, và bình phương tối thiểu cần 83.
+'$\text{taps}$': '$\text{số hệ số}$'
+'$\text{exchange}$': '$\text{trao đổi}$'
+'$\text{window}$': '$\text{cửa sổ}$'
+'$\text{least squares}$': '$\text{bình phương tối thiểu}$'
