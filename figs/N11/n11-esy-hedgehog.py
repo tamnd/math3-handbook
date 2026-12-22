@@ -28,5 +28,5 @@ def draw(one, two):
     one.point((0, 0), r=1.6, color="ink")
     end = 2 * math.pi
     two.axes(0, end, -1.2, 1.2, xlabel=r"\theta", ylabel="u^1", xticks=[math.pi, end], xticklabels=[r"\pi", r"2\pi"],
-             yticks=[-1, 1], over=0.05)
+             yticks=[-1, 1], over=0.14)
     two.path([(end * i / 200, math.cos(end * i / 200)) for i in range(201)], color="accent", width=1.5)

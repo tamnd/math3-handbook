@@ -33,8 +33,9 @@ for R, V in ((0.5, 2.212), (0.25, 0.530), (0.125, 0.131)):
 assert abs(regular(0.0201) / regular(0.0199) - (201 / 199) ** 2) < 1e-4
 assert abs(FRONT - 34.86) < 5e-3 and abs(FRONT * 0.5 ** (2 - 2 * G) - 42.11) < 5e-3
 
-ALT = ("Two pictures on logarithmic axes, with the radius from 0.001 to 1. (a) A horizontal line at 25, and a straight "
-       "line that falls to the left with the slope 2. (b) A straight line that rises slowly to the left, from 35 to 229.")
+ALT = ("Two pictures on logarithmic axes, with the radius from 0.001 to 1. (a) A horizontal line at 25, and a "
+       "straight line that falls to the left with the slope 2. (b) A straight line that rises slowly to the left, "
+       "from 35 to 229.")
 
 
 @figure("n11-esy-density", size=(FULL * 0.95, 2.4), panels=2, aspect="auto", alt=ALT)

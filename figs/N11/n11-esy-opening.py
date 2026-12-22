@@ -1,8 +1,8 @@
 """N11, Chapter 12, fig:esy-opening. A plate of 3 x 1, held at the left and pulled down at the right, before and after.
 
 Plane elasticity with linear elements on 48 x 16 squares, each cut into two triangles, for lambda = mu = 1 and a
-constant force on the right side. The displacement is enlarged so that the largest one is 0.9. The program checks the balance of
-the forces and that points move to the left, to the right and down.
+constant force on the right side. The displacement is enlarged so that the largest one is 0.9. The program checks
+the balance of the forces and that points move to the left, to the right and down.
 """
 
 import numpy as np
@@ -57,13 +57,13 @@ def draw(one, two):
         c.view(-0.25, 3.35, -1.05, 1.15)
         rim = ([node(i, 0) for i in range(NX + 1)] + [node(NX, j) for j in range(1, NY + 1)]
                + [node(i, NY) for i in range(NX - 1, -1, -1)] + [node(0, j) for j in range(NY - 1, 0, -1)])
-        c.polygon([tuple(pts[k]) for k in rim], fill=tint("accent", 0.12), color=None, layer=0)
+        c.polygon([tuple(pts[k]) for k in rim], fill=tint("accent", 0.88), color=None, layer=0)
         for j in range(0, NY + 1, 4):
             c.path([tuple(pts[node(i, j)]) for i in range(NX + 1)], color="accent", width=0.6)
         for i in range(0, NX + 1, 4):
             c.path([tuple(pts[node(i, j)]) for j in range(NY + 1)], color="accent", width=0.6)
         c.path([tuple(pts[k]) for k in rim], color="ink", width=1.1, closed=True)
-        c.polygon([(-0.14, -0.15), (0, -0.15), (0, 1.15), (-0.14, 1.15)], fill=tint("ink", 0.35), color=None, layer=0)
+        c.polygon([(-0.14, -0.15), (0, -0.15), (0, 1.15), (-0.14, 1.15)], fill=tint("ink", 0.65), color=None, layer=0)
         c.segment((0, -0.15), (0, 1.15), color="ink", width=1.4)
     for j in range(0, NY + 1, 4):
         one.arrow((3.12, j / M + 0.05), (3.12, j / M - 0.17), color="ink", width=0.9)

@@ -38,9 +38,9 @@ def level(t, c, a0, a1, n=240):
     return out + ([run] if run else [])
 
 
-ALT = ("Two planes with thick horizontal and vertical axes, marked rank 1. (a) Ellipses around the origin, longer in "
-       "the direction from upper left to lower right. (b) Hyperbolas. Two shaded sectors, at the upper left and the lower "
-       "right, are marked as negative. The axes do not meet the sectors except at the origin.")
+ALT = ("Two planes with thick horizontal and vertical axes, marked rank 1. (a) Ellipses around the origin, longer "
+       "in the direction from upper left to lower right. (b) Hyperbolas. Two shaded sectors, at the upper left and "
+       "the lower right, are marked as negative. The axes do not meet the sectors except at the origin.")
 
 
 @figure("n11-esy-ellipticity", size=(FULL * 0.9, 2.7), panels=2, aspect="equal", alt=ALT)
@@ -50,7 +50,7 @@ def draw(one, two):
     far = R / math.tan(-HIGH)
     for s in (1, -1):
         two.polygon([(0, 0), (s * far, -s * R), (s * R, -s * R), (s * R, s * R * math.tan(LOW))],
-                    fill=tint("accent", 0.22), color=None, layer=0)
+                    fill=tint("accent", 0.8), color=None, layer=0)
         two.segment((0, 0), (s * far, -s * R), color="accent", width=0.8, dash="dashed")
         two.segment((0, 0), (s * R, s * R * math.tan(LOW)), color="accent", width=0.8, dash="dashed")
         two.label((s * 1.02, -s * 1.02), "< 0", pos="center", color="accent", size="footnotesize")

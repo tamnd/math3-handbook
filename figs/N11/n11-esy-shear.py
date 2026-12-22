@@ -23,16 +23,16 @@ for P in ((0.3, 0.8), (1.0, 1.0)):
 E1 = move(FIELDS[2], 1, 0)
 assert abs(E1[0] ** 2 + E1[1] ** 2 - 1 - S * S / 4) < 1e-12
 
-ALT = ("Three squares, dashed, and their images with a grid of lines. (a) A parallelogram: the upper side has moved to "
-       "the right. (b) A rhombus that is longer along the diagonal from the lower left to the upper right. (c) A square "
-       "that is turned clockwise.")
+ALT = ("Three squares, dashed, and their images with a grid of lines. (a) A parallelogram: the upper side has moved "
+       "to the right. (b) A rhombus that is longer along the diagonal from the lower left to the upper right. (c) A "
+       "square that is turned clockwise.")
 
 
 @figure("n11-esy-shear", size=(FULL * 0.95, 1.9), panels=3, aspect="equal", alt=ALT)
 def draw(*cs):
     for c, f, name in zip(cs, FIELDS, NAMES):
         c.view(-0.12, 1.55, -0.3, 1.45)
-        c.polygon([move(f, *p) for p in ((0, 0), (1, 0), (1, 1), (0, 1))], fill=tint("accent", 0.15), color="accent",
+        c.polygon([move(f, *p) for p in ((0, 0), (1, 0), (1, 1), (0, 1))], fill=tint("accent", 0.85), color="accent",
                   width=1.2)
         for k in (0.25, 0.5, 0.75):
             c.segment(move(f, k, 0), move(f, k, 1), color="accent", width=0.5)
