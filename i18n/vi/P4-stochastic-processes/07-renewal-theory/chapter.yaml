@@ -1,0 +1,9 @@
+title: "Lý thuyết đổi mới"
+budget: 30
+concepts: [renewal-process, renewal-function, elementary-renewal-theorem, renewal-equation, blackwell-renewal-theorem, directly-riemann-integrable, key-renewal-theorem, renewal-reward-theorem, regenerative-process, littles-law, mg1-queue, markov-chain-clt]
+figures: [p4-renw-opening, p4-renw-counting, p4-renw-function, p4-renw-blackwell, p4-renw-age, p4-renw-inspection, p4-renw-reward, p4-renw-little, p4-renw-mg1, p4-renw-clt]
+sources: [feller1949, blackwell1948, smith1958, kendall1951, kendall1953, foster1953, little1961, feller1971, durrett2019, meyn2009, usgs2026, noaaghcnd2026, mathlib2026]
+source: content/P4-stochastic-processes/07-renewal-theory/chapter.yaml
+source_hash: "30d0dec3"
+translator: agent
+reviewed_by: ""

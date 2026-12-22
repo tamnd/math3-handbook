@@ -1090,6 +1090,18 @@ P4 Chapter 5 (Poisson point processes) chose these words. The registry gives đ�
 | aftershocks; horse kicks; corps-year | dư chấn; bị ngựa đá; quân đoàn-năm |
 | monotone class argument | lập luận lớp đơn điệu |
 
+P4 Chapter 7 (renewal theory) chose these words. The registry gives quá trình đổi mới, hàm đổi mới, định lý đổi mới sơ cấp, phương trình đổi mới, định lý đổi mới Blackwell, khả tích Riemann trực tiếp, định lý đổi mới then chốt, định lý đổi mới có thưởng, quá trình tái sinh, định luật Little, hàng đợi M/G/1 and định lý giới hạn trung tâm cho xích Markov. The six registry entries of this chapter that said "định lí" now say "định lý", as everywhere else. Residual life is thời gian còn lại, as in the P4 front matter. A weather record is chuỗi số liệu. As in Chapters 5 and 6, an arrival rate is cường độ.
+
+| English | Vietnamese |
+|---|---|
+| residual life; age; inspection paradox | thời gian còn lại; tuổi; nghịch lý kiểm tra |
+| arithmetic (lattice) law; span | phân phối có dạng lưới; bước |
+| locally bounded; upper sum; lower sum | bị chặn địa phương; tổng trên; tổng dưới |
+| size-biased law; reward; cycle | phân phối thiên lệch theo kích thước; phần thưởng; chu kỳ |
+| regeneration times; block sum; Foster's criterion | các thời điểm tái sinh; tổng khối; tiêu chuẩn Foster |
+| Pollaczek-Khinchine formula; load; drift | công thức Pollaczek-Khinchine; cường độ tải; độ trôi |
+| standardized count; geometric tails; fluctuations | số đếm chuẩn hóa; đuôi hình học; dao động |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
