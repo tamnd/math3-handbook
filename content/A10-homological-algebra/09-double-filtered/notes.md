@@ -8,7 +8,7 @@ Leray found spectral sequences in 1946 for sheaves [@leray1946]. Cartan and Eile
 
 ## Where it goes
 
-Chapter 10 applies the two sequences to a resolution of a whole complex, and gets the spectral sequence of a composite of two functors. In G5 a fibration gives a filtration of the cochains of a space, and in G8 a cover gives the double complex of Čech and de Rham. Over the quotient of a regular local ring by one element every minimal resolution of a finite module becomes periodic, as in @ex:dbcx-dual-numbers. The failure in @sec:dbcx-fails is one reason why Chapter 13 works with special resolutions of unbounded complexes.
+Chapter 10 applies the two sequences to a resolution of a whole complex, and gets the spectral sequence of a composite of two functors. In G10 a fibration gives a filtration of the cochains of a space, and in G14 an open cover gives the double complex of Čech cohomology. The failure in @sec:dbcx-fails is one reason why Chapter 13 works with special resolutions of unbounded complexes.
 
 Mathlib [@mathlib2026] has the total complex of a double complex as `HomologicalComplex₂.total` and spectral objects in abelian categories. We found no convergence theorem for a filtered complex there.
 

@@ -78,7 +78,7 @@ Let $W = Z_{r-1}^{p-r+1}$ in the degree $n - 1$. The denominator of @eq:dbcx-pag
 :::
 
 ::: algorithm alg:dbcx-two (Both spectral sequences of a double complex)
-Input: a prime and a double complex over $\mathbb{F}_p$ with finitely many basis elements. Output: $\dim {}^{I}E_r^{p,q}$ and $\dim {}^{II}E_r^{p,q}$ for all $r \geq 1$.
+Input: a double complex with finitely many basis elements over a field with a prime number of elements. Output: $\dim {}^{I}E_r^{p,q}$ and $\dim {}^{II}E_r^{p,q}$ for all $r \geq 1$.
 
 1. Form the matrices of $D$ by @alg:chcx-total. Give each basis element of $C^{p,q}$ the layer $p$ for the first sequence and $q$ for the second one.
 2. The number $\rho_n(p, q)$ is the rank of the block of $D$ with the columns of the layers $\geq p$ and the rows of the layers $< q$.

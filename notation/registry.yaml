@@ -11798,6 +11798,9 @@ symbols:
   - latex: 'm_1'
     meaning: 'the coefficient of t in a deformation of the product of an algebra'
     volume: A10
+    local:
+      - scope: C6/07-wavelets
+        meaning: the transforms of h and g, divided by the root of 2
   # A10 Homological Algebra, Chapter 9
   - latex: 'F^pC'
     meaning: 'the subcomplex p of a decreasing filtration of a complex C'

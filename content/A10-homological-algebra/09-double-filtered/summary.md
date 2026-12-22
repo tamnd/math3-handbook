@@ -14,7 +14,8 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $F^pC$ | the subcomplex $p$ of a filtration | @sec:dbcx-filtered |
-| $Z_r^{p,q}$ | the elements whose differential falls by $r$ layers | @sec:dbcx-filtered |
-| ${}^{I}F^p$, ${}^{II}F^p$ | the filtrations by columns and by rows | @sec:dbcx-double |
+| $Z_r^{p,q}$ | the elements of $F^pC$ whose differential is in $F^{p+r}C$ | @sec:dbcx-filtered |
+| ${}^{I}F^p$ | the part of a total complex in the columns $p$ and higher | @sec:dbcx-double |
+| ${}^{II}F^p$ | the part of a total complex in the rows $p$ and higher | @sec:dbcx-double |
 | ${}^{I}E_r^{p,q}$, ${}^{II}E_r^{p,q}$ | the two spectral sequences of a double complex | @sec:dbcx-double |
 | $H_I^{p,q}(C)$, $H_{II}^{p,q}(C)$ | the cohomology of the rows and of the columns | @sec:dbcx-double |
