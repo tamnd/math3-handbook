@@ -30,7 +30,7 @@ Let $E_2^{p,q} \Rightarrow H^{p+q}$ be a spectral sequence of modules over a rin
 In part 1 the filtration has one step, from $0$ to $H^n$. Part 2 is $\lvert F^pH^n \rvert = \lvert F^{p+1}H^n \rvert \cdot \lvert E_\infty^{p,n-p} \rvert$, applied to each step. For part 3 look at $0 \to F^{p+1}H^n \to F^pH^n \to E_\infty^{p,n-p} \to 0$. If the quotient is projective, the sequence splits. Now let the orders $u$ of the subgroup and $v$ of the quotient be coprime, with $1 = au + bv$. Multiplication by $bv$ on $F^pH^n$ is $R$-linear. It maps into $F^{p+1}H^n$, since $v$ kills the quotient. On $F^{p+1}H^n$ it is the identity, since $bv = 1 - au$. So the sequence splits. By induction from large $p$ downward, $F^pH^n$ is the direct sum of its layers.
 :::
 
-So over a field the dimensions of the limit page determine $H^n$ up to isomorphism.
+So over a field the dimensions of the limit page determine $H^n$ up to isomorphism. In this way more structure can settle a case. If the groups in @ex:spsq-extension are modules over $\mathbb{Z}/2$, then $\mathbb{Z}/4$ is not possible.
 
 ## Products
 
