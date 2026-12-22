@@ -10,7 +10,7 @@ Let $M$ be an $A$-module with $\bigcap_n I^nM = 0$. For $x \neq y$ there is a la
 $$ d(x, y) = 2^{-n} \quad \text{for } x - y \in I^nM , \; x - y \notin I^{n+1}M , \qquad d(x, x) = 0 . $$ {#eq:acmp-distance}
 When $x - y \notin IM$ we have $n = 0$ and $d(x, y) = 1$, since $I^0M = M$. If $x - y \in I^mM$ and $y - z \in I^nM$, then $x - z \in I^{\min(m, n)}M$. So $d(x, z) \le \max(d(x, y), d(y, z))$, and $d$ is an ultrametric (@def:ms-ultrametric). If the intersection is not $0$, then different points can have the distance $0$, and $d$ is only a pseudometric.
 
-The closed ball of radius $2^{-n}$ about $x$ is the coset $x + I^nM$, so $d$ gives the $I$-adic topology. For $\mathbb{Z}$ and $I = (5)$ the balls form the tree of @fig:acmp-metric. The distance is $2^{-n}$, where the 5-adic distance of N3 (@def:ms-p-adic) is $5^{-n}$. Both have the same balls and the same Cauchy sequences. The base $2$ has no meaning.
+The closed ball of radius $2^{-n}$ about $x$ is the coset $x + I^nM$, so $d$ gives the $I$-adic topology. For $\mathbb{Z}$ and $I = (5)$ the balls form the tree of @fig:acmp-metric. The distance is $2^{-n}$, where the 5-adic distance of N3 (@def:ms-p-adic) is $5^{-n}$. Both have the same balls and the same Cauchy sequences. Any base greater than $1$ in place of $2$ gives the same balls.
 
 ::: figure fig:acmp-metric {fig=a7-acmp-metric width=0.85}
 The distance on $\mathbb{Z}$ from $I = (5)$ as a tree, with some integers as leaves. The distance of two leaves depends on the floor where their paths meet. Two integers in the same class modulo $25$ have the distance at most $1/4$.
