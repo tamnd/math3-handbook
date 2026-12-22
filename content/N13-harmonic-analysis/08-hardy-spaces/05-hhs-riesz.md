@@ -2,7 +2,7 @@
 title: The Riesz transforms decide
 ---
 
-On the line the Hilbert transform tells us if $f$ is in $H^1$. In $\mathbb{R}^n$ the Riesz transforms (@def:hcz-riesz-transform) do this together.
+The Riesz transforms $R_j$ of @def:hcz-riesz-transform also tell us if $f$ is in $H^1$.
 
 ::: theorem thm:hhs-riesz (Riesz transforms and $H^1$) {lean="none: new; Mathlib has no singular integrals and no Hardy spaces"}
 Let $f \in L^1(\mathbb{R}^n)$. Then $f \in H^1(\mathbb{R}^n)$ if and only if $R_1 f, \dots, R_n f$ are all in $L^1(\mathbb{R}^n)$. There is $C$ that depends only on $n$ with
@@ -12,7 +12,7 @@ For $n = 1$ the condition is $Hf \in L^1(\mathbb{R})$.
 
 The second inequality is @thm:hhs-singular. For the first one we give the proof for $n = 1$. For $n \ge 2$ the theorem is due to Fefferman and Stein [@feffermanstein1972], and [@stein1993, Chapter III] has a proof.
 
-The idea for $n = 1$: for real $f$ the function $f + i Hf$ is the boundary value of an analytic function $G$ in the upper half-plane. The modulus of $G$ at a point is at most its mean over a circle. The same holds for $|G|^{1/2}$, and this gains something: we get a maximal function of $|G|^{1/2} \in L^2$ in place of one of $|G| \in L^1$.
+The idea for $n = 1$: for real $f$ the function $f + i Hf$ is the boundary value of an analytic function $G$ in the upper half-plane. At each point $|G|^{1/2}$ is at most its mean over small circles. So we can use the maximal theorem for $|f + i Hf|^{1/2} \in L^2$ in place of $|f + i Hf| \in L^1$.
 
 ::: lemma lem:hhs-square-root (The square root of an analytic function) {lean="none: new; Mathlib has subharmonic functions, but no statement on powers of analytic functions"}
 Let $G$ be holomorphic on an open set $U \subseteq \mathbb{C}$. For each $a \in U$ and all small $r > 0$
@@ -23,10 +23,10 @@ $$ |G(a)|^{1/2} \le \frac{1}{2\pi} \int_0^{2\pi} |G(a + r e^{is})|^{1/2} \, ds .
 If $G(a) = 0$, the left side is $0$. If $G(a) \ne 0$, then $G$ has no zeros in some disc $D$ around $a$. By @cor:cint-log-simply-connected there is a holomorphic $g$ on $D$ with $g^2 = G$. So $|G|^{1/2} = |g|$ on $D$. By @prop:cif-mean-value $g(a)$ is the mean of $g$ over each circle around $a$ in $D$, and $|g(a)|$ is at most the mean of $|g|$.
 :::
 
-The same proof works for each power $|G|^s$ with $s > 0$. At a zero of $G$ the function $|G|^{1/2}$ has a cusp that points down, so a zero does no harm (@fig:hhs-subharmonic).
+@fig:hhs-subharmonic shows a circle around a zero of $G$ and a circle near it.
 
 ::: figure fig:hhs-subharmonic {fig=n13-hhs-subharmonic width=0.95}
-The function $G(z) = z (z + 2)$ on the circle $|z - a| = r$ for $r = 0.4$ and two centers: the zero $a = 0$ (left) and $a = 0.3$ (right). The curves are $|G|$ and $|G|^{1/2}$ against the angle. The dashed lines are their means, and the dots at the left edge are their values at $a$.
+The function $G(z) = z (z + 2)$ on the circle $|z - a| = r$ for $r = 0.4$ and two centers: the zero $a = 0$ (left) and $a = 0.3$ (right). The curves are $|G|$ and $|G|^{1/2}$ against the angle, the dashed lines are their means, and the dots are their values at $a$.
 :::
 
 ::: proof (Proof of @thm:hhs-riesz)
@@ -36,9 +36,7 @@ So $G$ is holomorphic for $t > 0$, and its real part is the Poisson extension of
 
 *Boundary values.* We have $P_\varepsilon * f \to f$ almost everywhere by @thm:hmx-fatou. Let $q = Q_1 - \frac{1}{\pi x} 1_{\{|x| > 1\}}$. This function is odd, and $|q| \le P_1$, because $q(x) = - \frac{1}{\pi x (x^2 + 1)}$ for $|x| > 1$. So $Q_\varepsilon * f = H_\varepsilon f + f * q_\varepsilon$, where $H_\varepsilon f$ is the integral in @eq:hht-pointwise. As $\int q = 0$,
 $$ |f * q_\varepsilon(x)| = \Big| \int \big( f(x - y) - f(x) \big) \, q_\varepsilon(y) \, dy \Big| \le \int P_\varepsilon(y) \, |f(x - y) - f(x)| \, dy . $$
-The proof of @thm:hmx-fatou shows that the right side tends to $0$ at each Lebesgue point $x$ of $f$. Hence $G(x + i\varepsilon) \to h(x)$ for almost every $x$. Moreover
-$$ |G(x + i\varepsilon)| \le W(x) , \qquad W = H^* f + 2 Mf , $$
-and $|\{W > \alpha\}| \le \frac C\alpha \lVert f \rVert_1$ by @cor:hht-pointwise.
+The proof of @thm:hmx-fatou shows that the right side tends to $0$ at each Lebesgue point $x$ of $f$. Hence $G(x + i\varepsilon) \to h(x)$ for almost every $x$. Moreover $|G(x + i\varepsilon)| \le W(x)$ with $W = H^* f + 2 Mf$, and $|\{W > \alpha\}| \le \frac C\alpha \lVert f \rVert_1$ by @cor:hht-pointwise.
 
 *A harmonic majorant.* Fix $\varepsilon > 0$. The function $x \mapsto |G(x + i\varepsilon)|^{1/2}$ is continuous and tends to $0$ at infinity. Let $u$ be its Poisson extension. It is harmonic for $t > 0$, continuous for $t \ge 0$, and it tends to $0$ at infinity. Let $D(x, t) = |G(x + i(t + \varepsilon))|^{1/2} - u(x, t)$ for $t \ge 0$. $D$ is continuous, it is $0$ for $t = 0$, and it tends to $0$ at infinity. If $D$ is positive somewhere, it has a largest value $m > 0$. The set where $D = m$ is closed in the half-plane $t > 0$. By @lem:hhs-square-root and the mean value property of $u$, $D$ is at most its mean over small circles, so the set is open too. Then $D = m$ for all $t > 0$, and this contradicts $D = 0$ for $t = 0$. So $D \le 0$, that is,
 $$ |G(x + i(t + \varepsilon))|^{1/2} \le \int P_t(x - y) \, |G(y + i\varepsilon)|^{1/2} \, dy . $$ {#eq:hhs-majorant}
@@ -63,7 +61,7 @@ The Hilbert transform maps $H^1(\mathbb{R})$ onto itself, and $H(Hf) = -f$ for $
 Let $f_m \to f$ in $H^1$, where the $f_m$ are finite sums of atoms. Then $Hf_m \to Hf$ in $L^1$ by @thm:hhs-singular, so $H(Hf_m) \to H(Hf)$ in measure. As $f_m \in L^2$, we have $H(Hf_m) = -f_m$. So $H(Hf) = -f$. Now $Hf$ and $H(Hf)$ are in $L^1$, and @thm:hhs-riesz gives $Hf \in H^1$.
 :::
 
-In particular $\int Hf \, dx = 0$ and $\int f \, dx = 0$ if $f$ and $Hf$ are in $L^1(\mathbb{R})$, as we said in Section 8.1.
+In particular $\int f = \int Hf = 0$ if $f$ and $Hf$ are in $L^1(\mathbb{R})$.
 
 ::: check chk:hhs-riesz
 1. Where does the proof use $|G|^{1/2}$, and why does $|G|$ not do?

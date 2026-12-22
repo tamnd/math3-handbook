@@ -27,7 +27,7 @@ Let $f(x) = \frac{1}{x \log^2 x}$ for $x > e$, $f = -1$ on $[0, 1]$, and $f = 0$
 :::
 
 ::: exercise exr:hhs-fourier {level=2}
-Let $f \in H^1(\mathbb{R}^n)$. Prove that $\hat f$ is continuous with $\hat f(0) = 0$. Let $\xi_0 \ne 0$. Find $f \in H^1(\mathbb{R}^n)$ with $\hat f(\xi_0) \ne 0$.
+Prove that $\hat f$ is continuous with $\hat f(0) = 0$ for $f \in H^1(\mathbb{R}^n)$. For $\xi_0 \ne 0$ find $f \in H^1(\mathbb{R}^n)$ with $\hat f(\xi_0) \ne 0$.
 :::
 
 ::: exercise exr:hhs-two-blocks {level=2}
@@ -51,7 +51,7 @@ Let $f \in H^1(\mathbb{R}^n)$ and $f \ge 0$ on a ball $B_R(z)$. Prove that $f \l
 :::
 
 ::: exercise exr:hhs-not-reflexive {level=3}
-Let $a_j = \frac j2 \operatorname{sgn}(x) \, 1_{\{|x| < 1/j\}}$. Show that no subsequence of $(a_j)$ converges weakly in $H^1(\mathbb{R})$. So $H^1(\mathbb{R})$ is not reflexive, and its canonical embedding does not map it onto the dual of BMO.
+Let $a_j = \frac j2 \operatorname{sgn}(x) \, 1_{\{|x| < 1/j\}}$. Show that no subsequence of $(a_j)$ converges weakly in $H^1(\mathbb{R})$. Conclude that $H^1(\mathbb{R})$ is not reflexive.
 :::
 
 ::: exercise exr:hhs-poincare-cubes {level=3}
@@ -78,6 +78,6 @@ Let $\mu$ be a measure, and let $a_1, \dots, a_m$ be integrable with $\int a_j \
 
 ## Talk about it
 
-- Explain to a friend why moving a mass over a distance $N$ costs $\log N$ in $H^1$ and not $N$. What do the steps look like?
-- Discuss: where in this chapter does a bound on atoms give a bound on $H^1$, and which second fact is used each time?
+- Explain to a friend why $\lVert f_N \rVert_{H^1}$ grows like $\log N$ and not like $N$.
+- Where in this chapter does a bound on atoms give a bound on $H^1$, and which second fact do we use each time?
 - Project: take a row of a gray picture, subtract its mean, and find its dyadic atoms with @alg:hhs-atoms. Which atoms sit at the edges of objects?

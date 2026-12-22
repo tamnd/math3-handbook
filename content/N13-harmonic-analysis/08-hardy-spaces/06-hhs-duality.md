@@ -4,12 +4,10 @@ title: The dual space
 
 A function $b \in L^\infty$ gives the functional $f \mapsto \int fb$ on $L^1$. On the smaller space $H^1$ more functions $b$ give bounded functionals. If $a$ is an atom on $Q$, then $\int a = 0$, and for $b \in \mathrm{BMO}$
 $$ \Big| \int a b \, dx \Big| = \Big| \int_Q a (b - b_Q) \, dx \Big| \le \frac{1}{|Q|} \int_Q |b - b_Q| \, dx \le \lVert b \rVert_{\mathrm{BMO}} . $$ {#eq:hhs-atom-pairing}
-So one bound holds for all atoms. As in Section 8.3, this does not yet give a functional on $H^1$. There is a second problem: $fb$ need not be integrable for $f \in H^1$.
+So one bound holds for all atoms. As in Section 8.3, this does not yet give a functional on $H^1$. Also, $fb$ need not be integrable for $f \in H^1$.
 
 ::: example ex:hhs-divergent (A product that is not integrable)
-On the line let $b(x) = \log |x|$, $r_j = e^{-2^j}$ and $a_j = \frac{1}{2 r_j} \operatorname{sgn}(x) \, 1_{\{|x| < r_j\}}$ for $j \ge 1$. The $a_j$ are atoms, and $f = \sum_j 2^{-j} a_j$ is in $H^1$. All $a_j$ have the same sign at each $x$, and the mean of $|b|$ over $(-r_j, r_j)$ is $1 + 2^j$. So
-$$ \int |f b| \, dx = \sum_{j=1}^\infty 2^{-j} (1 + 2^j) = \infty . $$
-But $\int a_j b = 0$ for each $j$, because $a_j$ is odd and $b$ is even. So the value of the functional at $f$ should be $0$.
+On the line let $b(x) = \log |x|$, $r_j = e^{-2^j}$ and $a_j = \frac{1}{2 r_j} \operatorname{sgn}(x) \, 1_{\{|x| < r_j\}}$ for $j \ge 1$. The $a_j$ are atoms, and $f = \sum_j 2^{-j} a_j$ is in $H^1$. All $a_j$ have the same sign at each $x$, and the mean of $|b|$ over $(-r_j, r_j)$ is $1 + 2^j$. So $\int |f b| \, dx = \sum_j 2^{-j} (1 + 2^j) = \infty$. But $\int a_j b = 0$ for each $j$, because $a_j$ is odd and $b$ is even. So the value of the functional at $f$ should be $0$.
 :::
 
 ::: theorem thm:hhs-duality (Duality of $H^1$ and BMO) {lean="none: new; Mathlib has no BMO and no Hardy spaces of functions on the space"}
@@ -19,9 +17,9 @@ If $f \in H^1$ and $fb \in L^1$, then $\ell_b(f) = \int fb \, dx$.
 2. Each bounded linear functional $\ell$ on $H^1(\mathbb{R}^n)$ is $\ell_b$ for some $b \in \mathrm{BMO}$. The function $b$ is unique up to a constant, and $\lVert b \rVert_{\mathrm{BMO}} \le 12 \cdot 2^n \lVert \ell \rVert$.
 :::
 
-This is the **duality of $H^1$ and BMO**. The functional of a constant $b$ is $0$, because $\int f = 0$ for $f \in H^1$. This fits: a constant is the zero element of BMO.
+This is the **duality of $H^1$ and BMO**. The functional of the constant $b = 1$ is $0$, because $\int f = 0$ for $f \in H^1$. This fits: a constant is the zero element of BMO.
 
-In part 1 the danger is that the right side of @eq:hhs-pairing depends on the decomposition. For bounded $b$ it does not, because then it is $\int fb$. So we cut $b$ to a bounded function, and we need a bound that does not see the height of the cut.
+Can the right side of @eq:hhs-pairing depend on the decomposition? For bounded $b$ it does not, because then it is $\int fb$. So we cut $b$ to a bounded function, and we need a bound that does not depend on the height of the cut.
 
 ::: proof
 *Part 1, bounded $b$.* Let $b \in L^\infty$ and $f \in H^1$. For each atomic decomposition the series converges to $f$ in $L^1$. So $\int fb = \sum_j c_j \int a_j b$, and by @eq:hhs-atom-pairing $|\int fb| \le \lVert b \rVert_{\mathrm{BMO}} \sum_j |c_j|$. The infimum over the decompositions gives
@@ -42,9 +40,9 @@ $$ \frac{1}{|Q|} \int_Q |b - b_Q| \, dx \le |Q|^{-1/2} \, \lVert \beta_Q \rVert_
 So $b \in \mathrm{BMO}$. An atom $a$ on $Q$ is in $X_Q$, and $\ell(a) = \int a \beta_Q = \int ab$. The functionals $\ell$ and $\ell_b$ agree on atoms, so they are equal by part 1. If $\ell_b = \ell_{b'}$, then $b - b'$ is orthogonal to $X_Q$ for each $Q$, and it is constant on each cube.
 :::
 
-The theorem lets us bound norms in $H^1$ from below. For $f_N = 1_{[0, 1]} - 1_{[N, N+1]}$ and $b = \log |x|$ we have $\int_0^1 \log x \, dx = -1$ and $\int_N^{N+1} \log x \, dx \ge \log N$. So $|\ell_b(f_N)| \ge 1 + \log N$. Together with @ex:hhs-telescoping, $\lVert f_N \rVert_{H^1}$ is between two multiples of $1 + \log N$ for $N = 2^m - 1$, $m \ge 1$.
+The theorem gives lower bounds of norms in $H^1$. For $f_N = 1_{[0, 1]} - 1_{[N, N+1]}$ and $b = \log |x|$ we have $\int_0^1 \log x \, dx = -1$ and $\int_N^{N+1} \log x \, dx \ge \log N$. So $|\ell_b(f_N)| \ge 1 + \log N$. Together with @ex:hhs-telescoping, $\lVert f_N \rVert_{H^1}$ is between two multiples of $1 + \log N$ for $N = 2^m - 1$, $m \ge 1$.
 
-The space $H^1$ is not reflexive, so $H^1$ is not the dual of BMO (@exr:hhs-not-reflexive).
+The space $H^1$ is not reflexive (@exr:hhs-not-reflexive).
 
 ::: check chk:hhs-duality
 1. Find $\ell_b(f)$ for $b = \operatorname{sgn}$ and $f = 1_{[0, 1]} - 1_{[-3, -2]}$.

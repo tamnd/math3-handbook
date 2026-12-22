@@ -201,16 +201,16 @@ theorem sum_atoms {α ι : Type*} [MeasurableSpace α] {μ : Measure α}
   have hc : ∀ j ∈ s, Integrable (fun x => c j * a j x) μ :=
     fun j hj => (ha j hj).const_mul _
   constructor
-  · rw [integral_finset_sum s hc]
+  · rw [integral_finsetSum s hc]
     refine Finset.sum_eq_zero fun j hj => ?_
     rw [integral_const_mul, h0 j hj, mul_zero]
   · calc ∫ x, ‖∑ j ∈ s, c j * a j x‖ ∂μ
         ≤ ∫ x, ∑ j ∈ s, ‖c j * a j x‖ ∂μ :=
-          integral_mono (integrable_finset_sum s hc).norm
-            (integrable_finset_sum s fun j hj => (hc j hj).norm)
+          integral_mono (integrable_finsetSum s hc).norm
+            (integrable_finsetSum s fun j hj => (hc j hj).norm)
             fun x => norm_sum_le _ _
       _ = ∑ j ∈ s, ‖c j‖ * ∫ x, ‖a j x‖ ∂μ := by
-          rw [integral_finset_sum s fun j hj => (hc j hj).norm]
+          rw [integral_finsetSum s fun j hj => (hc j hj).norm]
           refine Finset.sum_congr rfl fun j _ => ?_
           simp_rw [norm_mul]
           exact integral_const_mul _ _

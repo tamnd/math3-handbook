@@ -2,7 +2,7 @@
 title: Products
 ---
 
-If $E \in L^p$ and $B \in L^{p'}$ are vector fields on $\mathbb{R}^n$, then $E \cdot B = \sum_i E_i B_i$ is in $L^1$ by Hölder's inequality, and in general this is all. But if $\operatorname{div} E = 0$ and $B$ is a gradient, the product has a hidden cancellation. For $B = \nabla v$ it is $\operatorname{div}(vE)$, so its integral is $0$ if the fields decay.
+If $E \in L^p$ and $B \in L^{p'}$ are vector fields on $\mathbb{R}^n$, then $E \cdot B = \sum_i E_i B_i$ is in $L^1$ by Hölder's inequality. If $\operatorname{div} E = 0$ and $B = \nabla v$, then $E \cdot B = \operatorname{div}(vE)$, and its integral is $0$ if the fields decay.
 
 For fields in $L^p$ we read both conditions in the sense of distributions. For $E = (E_1, \dots, E_n)$ and $B = (B_1, \dots, B_n)$ in $L^1_{\mathrm{loc}}$ the condition $\operatorname{div} E = 0$ means that $\int E \cdot \nabla \psi \, dx = 0$ for all $\psi \in C_c^\infty(\mathbb{R}^n)$. The condition $\operatorname{curl} B = 0$ means that $\int (B_i \, \partial_j \psi - B_j \, \partial_i \psi) \, dx = 0$ for all such $\psi$ and all $i, j$.
 
@@ -12,7 +12,7 @@ $$ \lVert E \cdot B \rVert_{H^1} \le C \, \lVert E \rVert_p \, \lVert B \rVert_{
 with $C$ that depends only on $n$ and $p$.
 :::
 
-This is the **div-curl theorem in $H^1$** of Coifman, Lions, Meyer and Semmes [@coifmanlions1993]. By @thm:hhs-maximal we must bound the means of $E \cdot B$ with smooth weights. In such a mean we integrate by parts. This moves the derivative from $v$ to the weight, and we may subtract a constant from $v$. The next inequality then gives back a mean of $|\nabla v|$, with a smaller exponent than Hölder's inequality needs. This gain lets us use the maximal theorem.
+This is the **div-curl theorem in $H^1$** of Coifman, Lions, Meyer and Semmes [@coifmanlions1993]. By @thm:hhs-maximal we must bound the means of $E \cdot B$ with smooth weights. We integrate by parts: the derivative moves from $v$ to the weight, and we may subtract a constant from $v$. The next inequality then gives back a mean of $|\nabla v|$, with a smaller exponent than Hölder's inequality needs. So we can use the maximal theorem.
 
 ::: lemma lem:hhs-poincare (Sobolev-Poincaré inequality on a ball) {lean="none: Mathlib has Sobolev inequalities for functions with compact support, but no version with a mean over a ball"}
 Let $1 < r < n$ and $\frac1q = \frac1r - \frac1n$. There is $C$ that depends only on $n$ and $r$ such that for each ball $D$ of radius $t$ and each function $v \in C^1$ on a neighborhood of $\overline D$
@@ -54,20 +54,19 @@ If we exchange the values $\pi(1)$ and $\pi(i)$, the sign changes, and the rest 
 For all $u_i \in W^{1,n}$ we mollify. The determinants of $u^k = u * \varphi_{1/k}$ tend to $\det Du$ in $L^1$, and we use Fatou's lemma for $M_\Phi$ as before.
 :::
 
-For $n = 2$ this is the div-curl theorem for $E = (\partial_2 u, -\partial_1 u)$ and $B = \nabla v$, with
-$$ E \cdot B = \partial_2 u \, \partial_1 v - \partial_1 u \, \partial_2 v = - \det D(u, v) . $$
+For $n = 2$ the fields $E = (\partial_2 u, -\partial_1 u)$ and $B = \nabla v$ have the product $E \cdot B = - \det D(u, v)$.
 
 ::: example ex:hhs-determinant (A product with both signs)
 Let $u = x_1 e^{-|x|^2/2}$ and $v = x_2 e^{-|x|^2/2}$ on the plane. Then
 $$ - E \cdot B = \det D(u, v) = e^{-|x|^2} \big( (1 - x_1^2)(1 - x_2^2) - x_1^2 x_2^2 \big) = (1 - |x|^2) \, e^{-|x|^2} . $$
-The determinant is positive in the unit disc and negative outside (@fig:hhs-div-curl). Each part has the integral $\pm \frac{\pi}{e}$, and the sum is $0$.
+The determinant is positive in the unit disc and negative outside (@fig:hhs-div-curl). The two parts have the integrals $\frac{\pi}{e}$ and $- \frac{\pi}{e}$.
 :::
 
 ::: figure fig:hhs-div-curl {fig=n13-hhs-div-curl width=0.95}
-The fields of @ex:hhs-determinant. Left: lines of the field $E$, which are the level lines of $u$, and level lines of $v$ (dashed). Right: the sign of $E \cdot B$. It is negative in the unit disc and positive outside. The two families of lines are tangent to each other on the unit circle.
+The fields of @ex:hhs-determinant. Left: lines of the field $E$, which are the level lines of $u$, and level lines of $v$ (dashed). Right: the sign of $E \cdot B$. On the unit circle the two families of lines are tangent to each other.
 :::
 
-The corollary says more than $\det Du \in L^1$. If $\det Du \ge 0$ on a ball, then $\det Du \cdot \log^+ \det Du$ is integrable on each smaller concentric ball by @exr:hhs-positive.
+If $\det Du \ge 0$ on a ball, then $\det Du \cdot \log^+ \det Du$ is integrable on each smaller concentric ball by @exr:hhs-positive.
 
 ::: check chk:hhs-div-curl
 1. Where does the proof use $n \ge 2$?

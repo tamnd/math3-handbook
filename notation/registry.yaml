@@ -12613,3 +12613,24 @@ symbols:
     meaning: the nontangential maximal function of a function F on the half-space
     concept: carleson-measure
     volume: N13
+  # N13 Harmonic Analysis, Chapter 8
+  - latex: 'H^1(\mathbb{R}^n)'
+    meaning: the real Hardy space, which consists of the sums of atoms
+    concept: real-hardy-space
+    volume: N13
+  - latex: '\lVert f \rVert_{H^1}'
+    meaning: the infimum of the sums of the coefficients over all atomic decompositions of f
+    concept: real-hardy-space
+    volume: N13
+  - latex: '\mathcal{G} f'
+    meaning: the grand maximal function of f
+    concept: grand-maximal-function
+    volume: N13
+  - latex: 'M_\Phi f'
+    meaning: the largest modulus of the convolutions of f with the dilates of one kernel
+    concept: grand-maximal-function
+    volume: N13
+  - latex: '\ell_b'
+    meaning: the functional on the Hardy space that a function b of BMO gives
+    concept: h1-bmo-duality
+    volume: N13

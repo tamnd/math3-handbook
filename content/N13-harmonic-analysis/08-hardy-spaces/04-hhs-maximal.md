@@ -2,11 +2,11 @@
 title: The maximal function decides
 ---
 
-How can we see that $f \in L^1(\mathbb{R}^n)$ is in $H^1$ if no atoms are given? @lem:hhs-dyadic uses the means $|f_R|$, in which $f$ can cancel. For all of $\mathbb{R}^n$ we take means with smooth weights at all scales. The weights must be smooth: a jump of the weight can hide the cancellation of $f$.
+How can we see that $f \in L^1(\mathbb{R}^n)$ is in $H^1$ if no atoms are given? @lem:hhs-dyadic uses the means $|f_R|$, in which $f$ can cancel. For all of $\mathbb{R}^n$ we take means with smooth weights at all scales.
 
 Let $L = 3n + 2$. For $\varphi \in C^\infty(\mathbb{R}^n)$ let
 $$ p(\varphi) = \max_{|\gamma| \le L} \sup_x \, (1 + |x|)^L \, |\partial^\gamma \varphi(x)| . $$ {#eq:hhs-weight-size}
-This number is finite for each Schwartz function, but we do not need fast decay.
+This number is finite for each Schwartz function.
 
 ::: definition def:hhs-grand (Grand maximal function) {lean="none: Mathlib has no maximal functions over families of kernels"}
 For $f \in L^1(\mathbb{R}^n)$ the **grand maximal function** is
@@ -27,9 +27,7 @@ Let $f \in L^1(\mathbb{R}^n)$, and let $\Phi$ be as in @def:hhs-grand. These are
 The numbers $\lVert f \rVert_{H^1}$, $\lVert M_\Phi f \rVert_1$ and $\lVert \mathcal{G} f \rVert_1$ are equivalent, with constants that depend only on $n$ and $\Phi$.
 :::
 
-So for a function in $L^1$ one kernel $\Phi$ is enough, and all $\Phi$ give the same space. We prove $1 \Rightarrow 3$, $2 \Rightarrow 3$ and $3 \Rightarrow 1$, and $3 \Rightarrow 2$ is @eq:hhs-below. In this section $C$ depends only on $n$ and $\Phi$.
-
-The area integral $Af$ of @def:hlp-g-function decides too: for $f \in L^1(\mathbb{R}^n)$ we have $f \in H^1$ if and only if $Af \in L^1$ [@feffermanstein1972]. We do not use this.
+So one kernel $\Phi$ is enough, and all $\Phi$ give the same space. We prove $1 \Rightarrow 3$, $2 \Rightarrow 3$ and $3 \Rightarrow 1$, and $3 \Rightarrow 2$ is @eq:hhs-below. In this section $C$ depends only on $n$ and $\Phi$.
 
 ::: proof
 *$1 \Rightarrow 3$.* Let $a$ be an atom on $Q$ with the center $z$, and let $p(\varphi) \le 1$. As $\lVert \varphi \rVert_1 \le C$, we have $|a * \varphi_t| \le \frac{C}{|Q|}$. Let $x \notin Q^*$. Each point $w$ on a segment from $x - z$ to $x - y$ with $y \in Q$ has $|w| \ge \frac12 |x - z|$, and $|\nabla \varphi_t(w)| \le C t^{-n-1} (1 + |w| / t)^{-n-1} \le C |w|^{-n-1}$. Since $\int a = 0$,
@@ -44,7 +42,7 @@ Let $f \in L^1(\mathbb{R}^n)$. For each $x \in \mathbb{R}^n$
 $$ \mathcal{G} f(x) \le C \, \big( M \big( (M_\Phi f)^{1/2} \big)(x) \big)^2 . $$ {#eq:hhs-one-kernel}
 :::
 
-As in Cotlar's inequality (@thm:hht-cotlar) the square root is the point. The function $(M_\Phi f)^{1/2}$ is in $L^2$ if $M_\Phi f \in L^1$, and $M$ is bounded on $L^2$ but not on $L^1$. So by @prop:ldiff-maximal-lp the lemma gives $\lVert \mathcal{G} f \rVert_1 \le C \lVert M_\Phi f \rVert_1$, which is $2 \Rightarrow 3$.
+If $M_\Phi f \in L^1$, then $(M_\Phi f)^{1/2} \in L^2$, and $M$ is bounded on $L^2$. So by @prop:ldiff-maximal-lp the lemma gives $\lVert \mathcal{G} f \rVert_1 \le C \lVert M_\Phi f \rVert_1$, which is $2 \Rightarrow 3$.
 
 The idea: we write each $\varphi$ as a sum of convolutions with $\Phi$ at small scales, and weights that fall fast.
 
@@ -53,8 +51,8 @@ Let $N = 2n + 1$.
 
 *Step 1: a decomposition of $\varphi$.* Let $p(\varphi) < \infty$. We show that there are functions $\eta^k$ with
 $$ \varphi = \sum_{k=0}^\infty \eta^k * \Phi_{2^{-k}} , \qquad |\eta^k(x)| \le C \, p(\varphi) \, 2^{-kN} (1 + |x|)^{-N} , $$ {#eq:hhs-kernel-sum}
-where the series converges uniformly. As $(1 + |x|)^N |\Phi|$ is integrable, $\hat\Phi$ has bounded continuous derivatives up to the order $N$. Also $\hat\Phi(0) = 1$, so $|\hat\Phi| \ge \frac12$ on some ball $|\xi| \le \rho$. Let $\psi_0 \in C_c^\infty$ be $1$ for $|\xi| \le \frac\rho2$ and $0$ for $|\xi| \ge \rho$, and let $\psi_k(\xi) = \psi_0(2^{-k} \xi) - \psi_0(2^{1-k} \xi)$ for $k \ge 1$. Then $\sum_k \psi_k = 1$. Define $\eta^k$ by
-$$ \widehat{\eta^k}(\xi) = \frac{\psi_k(\xi) \, \hat\varphi(\xi)}{\hat\Phi(2^{-k} \xi)} . $$
+where the series converges uniformly. As $(1 + |x|)^N |\Phi|$ is integrable, $\hat\Phi$ has bounded continuous derivatives up to the order $N$. Also $\hat\Phi(0) = 1$, so $|\hat\Phi| \ge \frac12$ on some ball $|\xi| \le \rho$. Let $\psi_0 \in C_c^\infty$ be $1$ for $|\xi| \le \frac\rho2$ and $0$ for $|\xi| \ge \rho$, and let $\psi_k(\xi) = \psi_0(2^{-k} \xi) - \psi_0(2^{1-k} \xi)$ for $k \ge 1$. Then $\sum_k \psi_k = 1$. Define $\eta^k$ by $\widehat{\eta^k}(\xi) = \psi_k(\xi) \, \hat\varphi(\xi) / \hat\Phi(2^{-k} \xi)$.
+
 On the support of $\psi_k$ the denominator is at least $\frac12$, and $\psi_k$ and $\hat\Phi(2^{-k} \xi)$ have derivatives that are bounded uniformly in $k$. For $|\gamma| \le N$ and $|\beta| \le L$ the function $\partial^\beta (x^\gamma \varphi)$ is at most $C p(\varphi) (1 + |x|)^{N - L}$. This is integrable, because $L - N = n + 1$. So $|\partial^\gamma \hat\varphi(\xi)| \le C p(\varphi) (1 + |\xi|)^{-L}$. For $k \ge 1$ we have $|\xi| \ge \frac14 \rho \, 2^k$ on the support of $\psi_k$, and the measure of the support is at most $C 2^{kn}$. Hence $\int |\partial^\gamma \widehat{\eta^k}| \, d\xi \le C p(\varphi) 2^{-k(L-n)} \le C p(\varphi) 2^{-kN}$ for all $|\gamma| \le N$. By Fourier inversion this bounds $|x^\gamma \eta^k(x)|$, and we have the bound in @eq:hhs-kernel-sum. So the series converges uniformly and in $L^1$. Its sum has the transform $\sum_k \psi_k \hat\varphi = \hat\varphi$, so it is $\varphi$.
 
 *Step 2: a finite quantity.* For fixed $x$ and $t > 0$ let
@@ -73,7 +71,7 @@ As $\frac N2 > n$, the powers of $2$ have a sum of at most $C$, uniformly in $j$
 
 ## Cutting a function into atoms
 
-For $3 \Rightarrow 1$ we follow the proof of @lem:hhs-dyadic. The sets are now $O_k = \{\mathcal{G} f > 2^k\}$. These sets are open, but they do not come with cubes. So we divide them into cubes, and we use smooth functions in place of the indicator functions of the cubes.
+For $3 \Rightarrow 1$ we follow the proof of @lem:hhs-dyadic. The open sets $O_k = \{\mathcal{G} f > 2^k\}$ do not come with cubes. So we divide them into cubes, and we use smooth functions in place of the indicator functions of the cubes.
 
 ::: lemma lem:hhs-whitney (Whitney cubes) {lean="none: Mathlib has no decomposition into Whitney cubes"}
 Let $O \subset \mathbb{R}^n$ be open, not empty and not $\mathbb{R}^n$. There are disjoint dyadic cubes $Q_1, Q_2, \dots$ with the union $O$ and the following properties. Let $d_j$ be the diameter of $Q_j$ and $\ell_j$ its side.
@@ -119,13 +117,11 @@ So the series of all $A_{k,j}$ converges in $L^1$. Its sum is $f$, and $\lVert f
 :::
 
 ::: figure fig:hhs-levels {fig=n13-hhs-levels width=0.95}
-A function $f$ on the plane with values in a grid, and the sets where a maximal function of $f$ is above $2^k$ and above $2^{k+1}$, with their Whitney cubes. The program uses a finite set of smooth kernels in place of all $\varphi$ in @eq:hhs-grand.
+A function $f$ on the plane, and the sets where a maximal function of $f$ is above $2^k$ and above $2^{k+1}$, with their Whitney cubes. A finite set of smooth kernels replaces all $\varphi$ in @eq:hhs-grand.
 :::
 
-The maximal function also gives a quick test. If $f \in L^1$, $f \ge 0$ and $f \ne 0$, then $M_\Phi f(x) \ge \frac{c}{|x|^n}$ for large $|x|$ with a positive $\Phi$: take $t = |x|$. So $M_\Phi f \notin L^1$, as it must be because $\int f \ne 0$.
-
 ::: check chk:hhs-maximal
-1. Let $f = 1_{[0, 1]} - 1_{[1, 2]}$. How fast does $\mathcal{G} f(x)$ decay for $|x| \to \infty$?
+1. How fast does $\mathcal{G} f(x)$ decay for $f = 1_{[0, 1]} - 1_{[1, 2]}$ and $|x| \to \infty$?
 2. In the proof of @lem:hhs-one-kernel, where do we use $f \in L^1$?
 3. Why do we need the numbers $c_{k,j,i}$ in @eq:hhs-pieces?
 :::

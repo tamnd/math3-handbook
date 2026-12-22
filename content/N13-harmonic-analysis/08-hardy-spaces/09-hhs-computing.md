@@ -6,7 +6,7 @@ title: Computing
 
 Let $f$ be a step function on the line with the break points $x_0 < \dots < x_m$ and the jump $s_j$ at $x_j$. As in @eq:hhs-antiderivative, with $L(t) = t \log |t|$,
 $$ Hf(x) = \frac1\pi \sum_{j=0}^m s_j \log |x - x_j| = F'(x) , \qquad F(x) = \frac1\pi \sum_{j=0}^m s_j \, L(x - x_j) . $$ {#eq:hhs-step-transform}
-If $\int f = 0$, then $F(x) \to 0$ for $x \to \pm\infty$. So we need no numerical integral, only the points where $Hf$ changes its sign.
+If $\int f = 0$, then $F(x) \to 0$ for $x \to \pm\infty$. So we need only the points where $Hf$ changes its sign.
 
 ::: algorithm alg:hhs-hilbert-l1 (The norm of $Hf$ in $L^1$)
 Input: the break points $x_j$ and the jumps $s_j$ of a step function $f$ with $\int f = 0$, and a number $K$.
@@ -41,7 +41,7 @@ Input: the values of $f$ on $2^m$ equal cells of $Q = [0, 1)$, with the mean $0$
 4. Stop when $g_k = 0$.
 :::
 
-The algorithm stops as soon as $2^k$ is smaller than all $|f_R| \ne 0$. For $300$ random tables the sum of the coefficients is at most $3.2$ times $\int_Q M_Q f \, dx$. The bound in @lem:hhs-dyadic has the factor $12$. The sum is also at most $2.9$ times the norm in $L^1$ of the dyadic square function, in which we add $|f_{R'} - f_R|^2$ over all $R \ni x$ and the half $R' \ni x$ of $R$ and take the root.
+The algorithm stops as soon as $2^k$ is smaller than all $|f_R| \ne 0$. For $300$ random tables the sum of the coefficients is at most $3.2$ times $\int_Q M_Q f \, dx$.
 
 ::: example ex:hhs-table (One high cell)
 Let $f = 2^m - 1$ on the first of $2^m$ cells and $f = -1$ on the others. Then $\lVert f \rVert_1 = 2 - 2^{1-m} < 2$ for all $m$. The program finds $m$ atoms, each with the coefficient $1$, on the intervals $[0, 2^{-i})$ with $0 \le i < m$. This is the sum @eq:hhs-telescoping on another scale.
