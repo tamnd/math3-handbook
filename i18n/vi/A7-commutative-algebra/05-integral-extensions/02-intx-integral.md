@@ -1,7 +1,7 @@
 ---
 title: "Phần tử nguyên"
 source: content/A7-commutative-algebra/05-integral-extensions/02-intx-integral.md
-source_hash: "4a645cd3"
+source_hash: "0983c671"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,21 @@ $$ b^n + a_1 b^{n-1} + \dots + a_{n-1} b + a_n = 0 $$ {#eq:intx-integral-equatio
 với một $n \ge 1$ và các $a_1, \dots, a_n \in A$ nào đó. Ta cũng nói $b$ nguyên trên $A$, và gọi @eq:intx-integral-equation là một phương trình phụ thuộc nguyên.
 :::
 
+::: lean def:intx-integral
+:::
+
 ::: definition def:intx-integral-extension (Mở rộng nguyên)
 Vành $B$ nguyên trên $A$ khi mọi phần tử của $B$ đều nguyên trên $A$. Khi đó $A \subseteq B$ là một **mở rộng nguyên**. Một đồng cấu vành $\varphi : A \to B$ là nguyên khi $B$ nguyên trên $\varphi(A)$.
 :::
 
+::: lean def:intx-integral-extension
+:::
+
 ::: definition def:intx-finite-algebra (Đại số hữu hạn)
 Một $A$-đại số $B$ là một **đại số hữu hạn** trên $A$ khi $B$ hữu hạn sinh như một $A$-môđun.
+:::
+
+::: lean def:intx-finite-algebra
 :::
 
 Ta cũng gọi một $A$-môđun hữu hạn sinh là một $A$-môđun hữu hạn.
@@ -46,6 +55,9 @@ như một ánh xạ $M \to M$.
 Vì $\theta(m_i) \in IM$, và $IM$ là tập các tổng $\sum_j c_j m_j$ với $c_j \in I$, ta có thể viết $\theta(m_i) = \sum_j p_{ij} m_j$ với $p_{ij} \in I$. Cho $x$ tác động lên $M$ như $\theta$. Vì $\theta$ là $A$-tuyến tính, điều này biến $M$ thành một môđun trên vành giao hoán $A[x]$. Đặt $P = (p_{ij})$ và $Q = x I_n - P$, một ma trận cỡ $n \times n$ trên $A[x]$. Các hệ thức nói rằng $\sum_j Q_{ij} m_j = 0$ với mỗi $i$. Theo A6, @prop:talg-adjugate, $\operatorname{adj}(Q) Q = \det(Q) I_n$, nên với mỗi $l$
 $$ \det(Q)\, m_l = \sum_i \operatorname{adj}(Q)_{li} \sum_j Q_{ij} m_j = 0 . $$
 Vậy $\det(Q)$ tác động như không trên $M$. Khai triển định thức cho $\det(Q) = x^n + a_1 x^{n-1} + \dots + a_n$, trong đó $a_l$ là một tổng các tích của $l$ phần tử của $P$. Mỗi tích như vậy nằm trong $I$. Thay $x$ bởi $\theta$ ta được @eq:intx-determinant-trick.
+:::
+
+::: lean lem:intx-determinant-trick
 :::
 
 Đa thức $\det(xI_n - P)$ là đa thức đặc trưng của $P$. Khi $M = A^n$ tự do với cơ sở $m_1, \dots, m_n$, bổ đề với $I = A$ chính là định lý Cayley-Hamilton (A6, @thm:talg-cayley-hamilton) cho chuyển vị của $P$. Chứng minh là lập luận bằng ma trận phụ hợp đứng sau định lý đó. Điểm mấu chốt của bổ đề là $M$ không cần tự do (@fig:intx-determinant-trick).
@@ -79,6 +91,9 @@ Cho $A \subseteq B$ và $b \in B$. Các điều sau tương đương.
 (4) kéo theo (1). Cho $\theta : M \to M$ là phép nhân với $b$, một ánh xạ $A$-tuyến tính với $\theta(M) \subseteq M = AM$. Áp dụng @lem:intx-determinant-trick với $I = A$, ta được $a_1, \dots, a_n \in A$ sao cho $(b^n + a_1 b^{n-1} + \dots + a_n) M = 0$. Vì $M$ trung thành, $b^n + a_1 b^{n-1} + \dots + a_n = 0$.
 :::
 
+::: lean thm:intx-integral-criteria
+:::
+
 Phần 4 là phần hữu ích: nó cho tính nguyên mà không cần một phương trình. Mệnh đề tiếp theo dùng phần 3 để chỉ ra rằng tổng và tích của các phần tử nguyên là nguyên. Tìm phương trình của chúng bằng tay thì tốn công, như @exr:intx-sqrt2-sqrt3 cho thấy.
 
 ::: proposition prop:intx-tower (Các phần tử nguyên tạo thành một vành, và các tháp)
@@ -95,6 +110,9 @@ Cho $A \subseteq B \subseteq C$ là các vành.
 2. Đặt $A_l = A[b_1, \dots, b_l]$. Phần tử $b_l$ nguyên trên $A$, nên cũng nguyên trên $A_{l-1}$, và $A_l = A_{l-1}[b_l]$ được sinh như một $A_{l-1}$-môđun bởi một số phần tử $y_1, \dots, y_s$. Nếu $x_1, \dots, x_r$ sinh ra $A_{l-1}$ như một $A$-môđun, thì các tích $x_i y_j$ sinh ra $A_l$ như một $A$-môđun. Quy nạp theo $l$ hoàn tất chứng minh.
 3. Cho $b, c \in B$ nguyên. Theo phần 2, $A[b, c]$ là một $A$-môđun hữu hạn, và nó chứa $b + c$, $b - c$ và $bc$. Phần 3 của @thm:intx-integral-criteria chỉ ra rằng các phần tử này nguyên.
 4. Cho $c \in C$, với $c^n + b_1 c^{n-1} + \dots + b_n = 0$ và $b_i \in B$. Theo phần 2, $B' = A[b_1, \dots, b_n]$ là một $A$-môđun hữu hạn. Phần tử $c$ nguyên trên $B'$, nên $B'[c]$ là một $B'$-môđun hữu hạn và, như trong phần 2, là một $A$-môđun hữu hạn. Phần 3 của @thm:intx-integral-criteria chỉ ra rằng $c$ nguyên trên $A$.
+:::
+
+::: lean prop:intx-tower
 :::
 
 Phần 1 và phần 2 cùng nói rằng một đại số kiểu hữu hạn là hữu hạn đúng khi nó nguyên. Với $A = \mathbb{Z}$ và $B = \mathbb{C}$, phần 3 nói rằng các số phức nguyên trên $\mathbb{Z}$ tạo thành một vành. Mục cuối của chương này trở lại điều đó.

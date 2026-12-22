@@ -177,7 +177,7 @@ All three choices give $\zeta(\frac12 + 1000i) = 0.3563343672 + 0.9319978312i$, 
 :::
 
 ::: solution exr:anzf-lean
-The first theorem uses the equivalence in both directions, and the second uses the two library theorems by contradiction.
+The first theorem uses one direction of the equivalence and the values at the trivial zeros, and the second uses the two library theorems by contradiction.
 
 ```lean
 import Mathlib

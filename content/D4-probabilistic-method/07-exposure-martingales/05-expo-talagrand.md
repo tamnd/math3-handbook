@@ -13,6 +13,9 @@ Let $A \subseteq \Omega$ be nonempty and $x \in \Omega$. Let $U_A(x) = \{u(x, y)
 $$ d_T(x, A) = \min\{ |v| : v \in V_A(x) \} . $$
 :::
 
+::: lean def:expo-convex-distance
+:::
+
 The set $V_A(x)$ is compact, so the minimum exists. It is also called **Talagrand's convex distance**. If $x \in A$, then $0 \in U_A(x)$ and $d_T(x, A) = 0$. Each vector of $V_A(x)$ lies in $[0, 1]^N$, so $d_T(x, A) \le \sqrt{N}$.
 
 ::: example ex:expo-convex-two (A point and three points in a grid)
@@ -89,6 +92,9 @@ The convex distance pays off for functions whose large values have small witness
 
 ::: definition def:expo-certifiable (Certifiable function)
 A function $f \colon \Omega \to \{0, 1, 2, \dots\}$ is a **certifiable function** if for every $y \in \Omega$ and every integer $s \ge 1$ with $f(y) \ge s$ there is a set $I \subseteq [N]$ with $|I| \le s$ such that $f(z) \ge s$ for every $z \in \Omega$ with $z_i = y_i$ for all $i \in I$.
+:::
+
+::: lean def:expo-certifiable
 :::
 
 The coordinates of $y$ in $I$ certify that $f \ge s$, whatever the other coordinates are. The length of a longest increasing subsequence is certifiable: the $s$ terms of an increasing subsequence certify that the length is at least $s$. The number of edges of $G(n, p)$ is certifiable, with the $s$ pairs of $s$ edges as the certificate.

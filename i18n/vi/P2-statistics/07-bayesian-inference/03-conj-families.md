@@ -1,7 +1,7 @@
 ---
 title: "Các họ liên hợp"
 source: content/P2-statistics/07-bayesian-inference/03-conj-families.md
-source_hash: "951a8304"
+source_hash: "2c1a7845"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Tiên nghiệm beta dùng được cho dữ liệu nhị thức vì hàm hợp l
 
 ::: definition def:conj-conjugate (Họ liên hợp)
 Cho $\mathcal{P}$ là một họ tiên nghiệm trên $\Theta$ cho mô hình $f(x \mid \theta)$. Họ này liên hợp với mô hình nếu, với mọi tiên nghiệm trong $\mathcal{P}$ và mọi dữ liệu $x$ với $m(x) > 0$, hậu nghiệm lại thuộc $\mathcal{P}$. Một phần tử của một họ như vậy là một **tiên nghiệm liên hợp**.
+:::
+
+::: lean def:conj-conjugate
 :::
 
 Họ mọi phân phối trên $\Theta$ liên hợp với mọi mô hình, nên định nghĩa chỉ hữu ích cho các họ nhỏ có ít tham số. Khi đó phép cập nhật là một ánh xạ từ các tham số cũ và dữ liệu sang các tham số mới. @thm:conj-beta-binomial nói rằng các phân phối beta liên hợp với dữ liệu nhị thức, với ánh xạ $(a, b) \mapsto (a + k, b + n - k)$.

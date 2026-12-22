@@ -51,6 +51,9 @@ Let $(f_k)$ be a Cauchy sequence for $\rho$. For each $n$ and each $\varepsilon 
 If $f_k \in H(U)$ and $f_k \to f$ in $C(U)$, then $f$ is holomorphic by Weierstrass's theorem (@thm:cif-weierstrass). So $H(U)$ is closed, and a closed subset of a complete space is complete.
 :::
 
+::: lean thm:rmt-complete
+:::
+
 By the same theorem of Weierstrass, the map $f \mapsto f'$ is continuous from $H(U)$ to $H(U)$: if $f_k \to f$ locally uniformly, then $f_k' \to f'$ locally uniformly. In particular $f \mapsto f'(a)$ is a continuous function on $H(U)$ for each $a \in U$. The proof of the mapping theorem will maximize $|f'(a)|$ over a set of functions, and this continuity is the first half of what it needs. The second half is compactness, the subject of the next section.
 
 ::: check chk:rmt-space

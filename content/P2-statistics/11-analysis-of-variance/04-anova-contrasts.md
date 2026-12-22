@@ -10,6 +10,9 @@ The $F$ test says that the fertilizers differ, not which ones. Lan's four fertil
 A **contrast** of the group means is $\psi = \sum_i c_i\mu_i$ with $\sum_i c_i = 0$. Its estimate is $\hat\psi = \sum_i c_i\overline{Y}_{i\cdot}$.
 :::
 
+::: lean def:anova-contrast
+:::
+
 Since $\sum_i c_i = 0$, a contrast does not depend on $\mu$: $\psi = \sum_i c_i\alpha_i$. The difference $\mu_2 - \mu_1$ is a contrast with $c = (-1, 1, 0, 0)$, and so is the effect of nitrogen, $\frac12(\mu_B + \mu_D) - \frac12(\mu_A + \mu_C)$. The group means are independent with the variances $\frac{\sigma^2}{n_i}$, so $\hat\psi$ is unbiased with the variance $\sigma^2\sum_i \frac{c_i^2}{n_i}$.
 
 ::: proposition prop:anova-contrast-interval (An interval for a contrast)

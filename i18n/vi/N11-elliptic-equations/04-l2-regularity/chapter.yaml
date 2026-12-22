@@ -1,0 +1,9 @@
+title: "Tính chính quy trong L² bằng tỉ sai phân"
+budget: 29
+concepts: [difference-quotient-sobolev, caccioppoli-inequality, interior-regularity, boundary-regularity, corner-singularity, aubin-nitsche-method]
+figures: [n11-edq-opening, n11-edq-quotient, n11-edq-cutoff, n11-edq-bootstrap, n11-edq-flatten, n11-edq-corner, n11-edq-convex, n11-edq-lshape, n11-edq-rates]
+sources: [evans2010, gilbargtrudinger2001, grisvard1985, hilbert1902b, nirenberg1955, caccioppoli1951, weyl1940, friedrichs1944, kadlec1964, kondratiev1967, aubin1967, nitsche1968, mathlib2026]
+source: content/N11-elliptic-equations/04-l2-regularity/chapter.yaml
+source_hash: "4efe91ae"
+translator: agent
+reviewed_by: ""

@@ -444,6 +444,8 @@ symbols:
         meaning: the Hölder seminorm of u with the exponent gamma
       - scope: N11/06-schauder-estimates
         meaning: the Hölder seminorm of u with the exponent gamma
+      - scope: N13/05-littlewood-paley
+        meaning: the Hölder seminorm of f with the exponent gamma
   - latex: '\det .'
     meaning: the determinant of a square matrix
     concept: determinant
@@ -4300,6 +4302,8 @@ symbols:
         meaning: the Gauss sum of a character chi of the group of units of F_p, as g(chi)
       - scope: P4/13-donsker
         meaning: 'the last zero of a path x on [0, 1], as g(x)'
+      - scope: N13/05-littlewood-paley
+        meaning: the function of Littlewood and Paley from the t-derivative of the Poisson extension of f, as g(f)
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -10534,6 +10538,8 @@ symbols:
         meaning: the Voronoi cell of the centre m_j, the points with no nearer centre
       - scope: C6/07-wavelets
         meaning: the space of the scale j
+      - scope: N13/05-littlewood-paley
+        meaning: the smooth partial sum of a Fourier series at the frequencies up to 2^j
   # D5 Coding Theory, Chapter 7
   - latex: '\operatorname{RS}_q[n, k]'
     meaning: the Reed-Solomon code with n points and dimension k over F_q
@@ -12481,6 +12487,27 @@ symbols:
     meaning: 'the n-th syzygy in the resolution P, as Omega_n(P)'
     concept: syzygy-module
     volume: A10
+  # N13 Harmonic Analysis, Chapter 5
+  - latex: 'r_j'
+    meaning: the Rademacher functions on [0, 1)
+    concept: rademacher-functions
+    volume: N13
+  - latex: '\Delta_j f'
+    meaning: the piece of f at the frequencies of size 2^j
+    concept: littlewood-paley-decomposition
+    volume: N13
+  - latex: 'Sf'
+    meaning: the square function of f
+    concept: square-function
+    volume: N13
+  - latex: 'D_j f'
+    meaning: the sharp piece of f at the frequencies from 2^j to 2^{j+1}
+    concept: littlewood-paley-decomposition
+    volume: N13
+  - latex: 'Af'
+    meaning: the area integral of f
+    concept: square-function
+    volume: N13
   # N11 Elliptic Equations, Chapter 7
   - latex: 'f_Q'
     meaning: the mean of f over the cube Q

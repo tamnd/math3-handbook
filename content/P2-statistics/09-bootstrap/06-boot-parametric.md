@@ -10,6 +10,9 @@ The bootstrap of the previous sections assumes nothing about $F$. When we trust 
 Let $\hat\theta$ be an estimate of $\theta$ in the model $\{P_\theta\}$, for example the [[maximum-likelihood-estimator|maximum likelihood estimator]] (@def:mle-mle). The **parametric bootstrap** draws samples $X_1^*, \dots, X_n^*$ i.i.d. from $P_{\hat\theta}$ and computes the statistic on each of them. The standard error, the bias and the intervals are then computed from the replicates as in Sections 3 and 4.
 :::
 
+::: lean def:boot-parametric
+:::
+
 The only change is the law we draw from. In the Go package, `Resample` draws from $F_n$. A parametric version replaces it with a function that draws from $P_{\hat\theta}$, for example by the quantile transform of P1 (@thm:quantile-transform), and keeps the rest of the code.
 
 ::: example ex:boot-parametric-median (The median of an exponential sample)
