@@ -32,7 +32,9 @@ ALT = ("Two panels. (a) Three waves with the period one year. The one at the sur
 
 @figure("n9-pht-cellar", size=(FULL * 0.95, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def cellar(left, right):
-    left.axes(0, 2, -1.1, 1.1, xlabel="t", ylabel="u", xticks=[1, 2], xticklabels=["1", "2"], yticks=[-1, 1], over=0.25)
+    left.axes(0, 2, -1.1, 1.1, xlabel="t", ylabel="u", xticks=[1, 2], xticklabels=["", ""], yticks=[-1, 1], over=0.25)
+    for year in (1, 2):
+        left.label((year, 0), str(year), pos="below", size="footnotesize", gap=6)
     for x, col, name in ((0, "series2", r"0 \, \mathrm{m}"), (3.5, "ink", r"3.5 \, \mathrm{m}"),
                          (7, "series1", r"7 \, \mathrm{m}")):
         left.function(lambda t: u(x, t), 0, 2, n=300, color=col, width=1.0)

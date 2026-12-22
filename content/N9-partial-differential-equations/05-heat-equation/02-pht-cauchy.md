@@ -54,7 +54,7 @@ By part 3 of @prop:pht-kernel the last term tends to $0$ as $t \to 0$. This prov
 
 Let $g$ be continuous everywhere, and let $R > 0$. Then $g$ is uniformly continuous on the closed ball of radius $R + 1$. So there is one $\delta \le 1$ with $|g(x - z) - g(x)| \le \varepsilon$ for all $|x| \le R$ and $|z| \le \delta$. As before, $|u(x, t) - g(x)| \le \varepsilon + 2A \int_{|z| > \delta} K_t \, dz$ for all $|x| \le R$, with a right side that does not depend on $x$. So the limit is uniform for $|x| \le R$. The continuity of $u$ at the points $(x_0, 0)$ follows from part 2 and the continuity of $g$, and part 1 gives it for $t > 0$.
 
-Step 3. Let $a > 0$. Only the integral over $|z| > \delta$ needs a new bound. For $|x| \le R$, with $R \ge |x_0|$, we have $|x - z|^2 \le 2R^2 + 2|z|^2$. So
+Step 3. Let $a > 0$. Only the integral over $|z| > \delta$ needs a new bound. For $|x| \le R$, with $R \ge |x_0| + \delta$, we have $|x - z|^2 \le 2R^2 + 2|z|^2$. So
 $$ |g(x - z) - g(x_0)| \le 2A e^{2aR^2 + 2a|z|^2} , $$
 and the same bound holds with $g(x)$ in place of $g(x_0)$. Let $t \le \frac{1}{16a}$. Then $2a|z|^2 \le \frac{|z|^2}{8t}$, and $K_t(z) e^{2a|z|^2} \le (4\pi t)^{-n/2} e^{-|z|^2/(8t)} = 2^{n/2} K_{2t}(z)$. The integral over $|z| > \delta$ is at most
 $$ 2A e^{2aR^2} \, 2^{n/2} \int_{|z| > \delta} K_{2t}(z) \, dz , $$
@@ -100,7 +100,7 @@ The hot layer @eq:pht-layer at $t = 0.1$, $1$ and $10$, with the start (thin). T
 ## Infinite speed
 
 ::: definition def:pht-infinite-speed (Infinite speed of propagation)
-An equation of evolution has **infinite speed of propagation** if some start that is $0$ outside a bounded set has a solution which, at each later time, is not $0$ at points as far away as we like.
+Take an equation of evolution and a start that is $0$ outside a bounded set. If the solution can be different from $0$ at points as far away as we like, at each later time, then the equation has **infinite speed of propagation**.
 :::
 
 The heat equation has this property. Let $g \ge 0$ be bounded and measurable, with $\int g \, dx > 0$. Then $u(x, t) > 0$ for all $x$ and all $t > 0$, since the kernel is positive everywhere. A change of $g$ near $0$ changes $u$ at once in the whole space. For the transport equation this is impossible, and Chapter 6 proves a finite speed for the wave equation.
