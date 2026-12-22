@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh hữu tỉ và phương pháp ma trận chuyển
 source: content/D2-combinatorics/06-transfer-matrix/index.md
-source_hash: "39fe30d4"
+source_hash: "279736bf"
 translator: agent
 reviewed_by: ""
 ---

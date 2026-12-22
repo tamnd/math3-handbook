@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D2-combinatorics/11-coefficient-asymptotics/exercises.md
-source_hash: "ccb251d9"
+source_hash: "0651c2bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Tìm các điểm kỳ dị trội của mỗi hàm và dạng tiệm cận củ
 
 ::: exercise exr:acf-no-short-cycles {level=2}
 1. Chứng minh rằng các hoán vị của $[n]$ không có chu trình độ dài 1 hoặc 2 có hàm sinh mũ $e^{-z - z^2/2}/(1 - z)$.
-2. Chứng minh rằng số các hoán vị này là số nguyên gần $n! \, e^{-3/2}$ nhất khi $n$ lớn, và tìm số hạng sai số của @thm:acf-meromorphic.
+2. Gọi $a_n$ là số các hoán vị này. Chứng minh rằng $a_n / n! = e^{-3/2} + O(r^{-n})$ với mọi $r > 1$, nên $a_n \sim n! \, e^{-3/2}$. Số $a_n$ có phải là số nguyên gần $n! \, e^{-3/2}$ nhất hay không, như với các hoán vị không có điểm bất động của @prop:acf-derangements? Hãy thử $n = 5$ và $n = 10$.
 3. Tổng quát hóa cho các hoán vị không có chu trình độ dài nhiều nhất $m$.
 :::
 
