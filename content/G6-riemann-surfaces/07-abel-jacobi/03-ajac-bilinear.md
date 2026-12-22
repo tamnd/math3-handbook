@@ -92,7 +92,8 @@ $$ \int_{c_k} \frac{x^{j-1} \, dx}{y} = i \int_0^{2\pi} \frac{x^{j-1}}{s_k(x)} \
 The integrand is a holomorphic function of $w = e^{i \varphi}$ in a ring around the unit circle. For such functions the trapezoidal rule with $n$ equal steps has an error that falls geometrically in $n$.
 
 ::: algorithm alg:ajac-periods (Period matrix of $y^2 = h(x)$)
-Input: the distinct roots $e_1, \dots, e_N$ of $h$, with $N = 2g + 1$ or $2g + 2$, numbered as in Section 7.2, and an even number $n$ of nodes, so large that the choice in step 1 follows the continuous root $s_k$.
+Input: the distinct roots $e_1, \dots, e_N$ of $h$, with $N = 2g + 1$ or $2g + 2$, numbered as in Section 7.2, and an even number $n$ of nodes. It is so large that the choice in step 1 follows the continuous root $s_k$.
+
 Output: the matrices $\mathcal{A}$ and $\mathcal{B}$ for the differentials $x^{j-1} dx/y$, and $Z$.
 
 1. For $k = 1, \dots, 2g$ compute $x_\nu = m_k + r_k \cos(2\pi\nu/n)$ for $0 \leq \nu < n$, and square roots $s_\nu$ of $q_k(x_\nu)$. Take for $s_\nu$ with $\nu \geq 1$ the root that is nearer to $s_{\nu - 1}$.

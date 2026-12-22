@@ -27,6 +27,7 @@ if $r < 1$. Indeed, the quotients $t(m+1)/t(m)$ decrease, so $\sum_{m > N} t(m) 
 
 ::: algorithm alg:ajac-theta (Truncated theta series)
 Input: $Z$ and $z$ as in @eq:ajac-theta, a number $\lambda > 0$ that is not larger than the smallest eigenvalue of $\operatorname{Im} Z$, and $N \geq 0$.
+
 Output: the sum over $|n_i| \leq N$, and a bound for its distance from $\theta(z, Z)$, or $\infty$ if $N$ is too small for the bound.
 
 1. Set $S = 0$. For each $n \in \{-N, \dots, N\}^g$ add $\exp(\pi i \, n^{\mathsf T} Z n + 2 \pi i \, n^{\mathsf T} z)$ to $S$.

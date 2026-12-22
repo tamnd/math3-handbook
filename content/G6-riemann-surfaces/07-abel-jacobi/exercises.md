@@ -64,7 +64,7 @@ Let $X$ be the compact surface $y^2 = h(x)$, where $h$ has degree $5$ and distin
 :::
 
 ::: exercise exr:ajac-cut-open {level=3}
-Suppose that a canonical homology basis of $X$ consists of closed curves $a_1, \dots, b_g$ and that there are a convex polygon $P$ with $4g$ sides and a smooth map $\kappa$ from a neighbourhood of $P$ to $X$ with these properties. The interior of $P$ goes diffeomorphically and with its orientation onto the complement of the curves. The sides, read counterclockwise, go to the curves $a_1, b_1, a_1^{-1}, b_1^{-1}, \dots, b_g^{-1}$. Let $\theta$ and $\eta$ be closed forms on $X$.
+Suppose that a canonical homology basis of $X$ consists of closed curves $a_1, \dots, b_g$. Suppose also that there are a convex polygon $P$ with $4g$ sides and a smooth map $\kappa$ from a neighbourhood of $P$ to $X$ with these properties. The interior of $P$ goes diffeomorphically and with its orientation onto the complement of the curves. The sides, read counterclockwise, go to the curves $a_1, b_1, a_1^{-1}, b_1^{-1}, \dots, b_g^{-1}$. Let $\theta$ and $\eta$ be closed forms on $X$.
 
 1. Show that $\kappa^* \theta = dF$ on $P$ and $\int_X \theta \wedge \eta = \int_{\partial P} F \, \kappa^* \eta$.
 2. Compute the integral over the four sides $a_i, b_i, a_i^{-1}, b_i^{-1}$, and deduce @eq:ajac-bilinear.
