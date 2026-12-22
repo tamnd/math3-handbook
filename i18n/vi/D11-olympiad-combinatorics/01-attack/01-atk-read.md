@@ -1,7 +1,7 @@
 ---
 title: "Đọc bài toán"
 source: content/D11-olympiad-combinatorics/01-attack/01-atk-read.md
-source_hash: "3a1451f6"
+source_hash: "e850f3a7"
 translator: agent
 reviewed_by: ""
 ---
