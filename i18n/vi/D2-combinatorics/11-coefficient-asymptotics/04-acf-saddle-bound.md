@@ -1,7 +1,7 @@
 ---
 title: Cận điểm yên ngựa
 source: content/D2-combinatorics/11-coefficient-asymptotics/04-acf-saddle-bound.md
-source_hash: "ccb9333f"
+source_hash: "b3a2232c"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Chặn $e^r / r^5$ cho $1/5! = 1/120$ như một hàm của $r$, trên thang log
 
 Cận điểm yên ngựa không cần điểm kỳ dị, nên nó áp dụng được cho các hàm sinh mũ của những số đếm tăng nhanh.
 
-::: proposition prop:acf-bell-bound (Một chặn cho các số Bell)
+::: proposition prop:acf-bell-bound (Một chặn cho các số Bell) {lean="none: needs the Bell series `exp(e^x - 1)`, not in Mathlib"}
 Cho $r_n$ là nghiệm dương của $r e^r = n$. Khi đó
 $$ B_n \le n! \, \frac{e^{e^{r_n} - 1}}{r_n^n} = n! \, \frac{e^{n/r_n - 1}}{r_n^n} . $$
 Đặc biệt $B_n / n!$ có tốc độ tăng bằng 0.
@@ -59,7 +59,7 @@ Hàm sinh của các phân hoạch, $P(x) = \prod_{m \ge 1} 1/(1 - x^m)$ trong @
 $$ \log P(r) = \sum_{m \ge 1} \log \frac{1}{1 - r^m} = \sum_{m \ge 1} \sum_{k \ge 1} \frac{r^{mk}}{k} = \sum_{k \ge 1} \frac{1}{k} \, \frac{r^k}{1 - r^k} . $$ {#eq:acf-log-partitions}
 Tổng kép có các số hạng không âm, nên thứ tự lấy tổng không quan trọng.
 
-::: proposition prop:acf-partition-bound (Một chặn trên cho các phân hoạch)
+::: proposition prop:acf-partition-bound (Một chặn trên cho các phân hoạch) {lean="none: needs the bound of `log` of the Euler product by `ζ(2)`, long"}
 Với mọi $n \ge 1$,
 $$ p(n) \le e^{\pi \sqrt{2n/3}} . $$
 :::

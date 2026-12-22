@@ -1,7 +1,7 @@
 ---
 title: Các lớp đệ quy
 source: content/D2-combinatorics/07-symbolic-method/04-smb-recursive.md
-source_hash: "13bbe41d"
+source_hash: "dec0d41a"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một [đường Motzkin]{.idx} độ dài $n$ dùng các bước $U = (1, 1)$, 
 9 đường Motzkin độ dài 4. Các bước $U$ và $D$ được tô một màu và các bước ngang $H$ một màu khác. Xóa các bước ngang để lại một đường Dyck. Đó là đường rỗng trong một trường hợp và đường nửa độ dài 1 trong sáu trường hợp, và hai trường hợp cuối cho hai đường nửa độ dài 2.
 :::
 
-::: proposition prop:smb-motzkin (Số Motzkin)
+::: proposition prop:smb-motzkin (Số Motzkin) {lean="none: needs the class of Motzkin trees and the square root series"}
 Chuỗi $M(x) = \sum_n M_n x^n$ thỏa mãn $M = 1 + x M + x^2 M^2$, nên
 $$ M(x) = \frac{1 - x - \sqrt{1 - 2x - 3x^2}}{2x^2} , \qquad M_n = \sum_{k \ge 0} \binom{n}{2k} C_k . $$ {#eq:smb-motzkin}
 Các giá trị đầu tiên là $1, 1, 2, 4, 9, 21, 51, 127, 323, 835$.

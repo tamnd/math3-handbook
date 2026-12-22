@@ -1,7 +1,7 @@
 ---
 title: Định lý Pólya
 source: content/D2-combinatorics/10-polya/04-pol-polya.md
-source_hash: "bd650d28"
+source_hash: "aed2caed"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Lấy tổng $w(y)$ trên các cặp $(g, y)$ với $g \cdot y = y$. Lấy tổn
 
 Với $w \equiv 1$, bổ đề chính là @thm:pol-burnside.
 
-::: theorem thm:pol-polya (Định lý Pólya)
+::: theorem thm:pol-polya (Định lý Pólya) {lean="none: rests on the weighted Burnside lemma and the count of fixed colourings by cycles"}
 Cho $G$ là một nhóm hoán vị trên $X$. Bảng kê mẫu của $G$ với $k$ màu là chỉ số chu trình $Z(G)$ trong đó mỗi $p_j$ được thay bằng tổng lũy thừa
 $$ p_j = y_1^j + y_2^j + \dots + y_k^j . $$ {#eq:pol-power-sum}
 :::
