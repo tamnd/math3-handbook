@@ -13,7 +13,7 @@ The first asks for chains, the second for a count, and the third for equations. 
 We shall go around the triangle $\delta \ge d \ge \dim \ge \delta$ of @fig:hsam-three. This section proves the first two inequalities.
 
 ::: figure fig:hsam-three {fig=a7-hsam-three width=0.6}
-The three numbers of a Noetherian local ring. Each arrow points from the larger number to the smaller, with the result that proves it. The third side comes from Chapter 7.
+The three numbers of a Noetherian local ring. Each arrow points from the larger number to the smaller, with the place where it is proved.
 :::
 
 ::: proposition prop:hsam-d-le-delta (Growth is at most the number of equations)

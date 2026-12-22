@@ -40,9 +40,9 @@ Let $\hat{A}$ be the $\mathfrak{m}$-adic completion of $A$. Then $\dim \hat{A} =
 :::
 
 ::: proof
-The ring $\hat{A}$ is Noetherian by @thm:acmp-noetherian and local by @prop:acmp-local. Let $n \ge 1$. Completion is exact on finitely generated $A$-modules (@thm:acmp-exact). A finite set of generators of $\mathfrak{m}^n$ gives a surjection $A^q \to \mathfrak{m}^n$, so the completion of $\mathfrak{m}^n$ has the image $\mathfrak{m}^n\hat{A}$ in $\hat{A}$. The module $A/\mathfrak{m}^n$ is killed by $\mathfrak{m}^n$, so it is its own completion. The sequence $0 \to \mathfrak{m}^n \to A \to A/\mathfrak{m}^n \to 0$ therefore gives
-$$ \hat{A}/\mathfrak{m}^n\hat{A} \cong A/\mathfrak{m}^n . $$
-For $n = 1$ the quotient is the field $k$, so $\mathfrak{m}\hat{A}$ is the maximal ideal of $\hat{A}$, and its $n$-th power is $\mathfrak{m}^n\hat{A}$. Every $\hat{A}$-submodule of $\hat{A}/\mathfrak{m}^n\hat{A}$ is an $A$-submodule, and conversely, since the map $A \to \hat{A}/\mathfrak{m}^n\hat{A}$ is surjective. So the lengths agree for all $n$, and $d(\hat{A}) = d(A)$. By @thm:hsam-dimension the dimensions agree.
+The ring $\hat{A}$ is Noetherian by @thm:acmp-noetherian. By @prop:acmp-local it is local with the maximal ideal $\mathfrak{m}\hat{A}$, whose $n$-th power is $\mathfrak{m}^n\hat{A}$. By @prop:acmp-complete
+$$ \hat{A}/\mathfrak{m}^n\hat{A} \cong A/\mathfrak{m}^n \qquad \text{for all } n \ge 1 . $$
+Every $\hat{A}$-submodule of $\hat{A}/\mathfrak{m}^n\hat{A}$ is an $A$-submodule, and conversely, since the map $A \to \hat{A}/\mathfrak{m}^n\hat{A}$ is surjective. So the lengths agree for all $n$, and $d(\hat{A}) = d(A)$. By @thm:hsam-dimension the dimensions agree.
 :::
 
 Thus $\dim k[[x_1, \dots, x_r]] = r$ and $\dim \mathbb{Z}_p = 1$. In the completion the node $y^2 = x^2(1 + x)$ splits into two branches if $2 \ne 0$ in $k$, but its dimension stays $1$.
