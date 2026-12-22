@@ -58,7 +58,7 @@ The first six Dirichlet eigenfunctions $\sin j\pi x \sin k\pi y$ of the unit squ
 :::
 
 ::: example ex:qfrm-disk (The disk, named)
-For the unit disk, separation of variables in polar coordinates gives the eigenfunctions $J_m(j_{m,k} r) \cos m\theta$ and $J_m(j_{m,k} r) \sin m\theta$, where $j_{m,k}$ is the $k$-th positive zero of the Bessel function $J_m$, with the eigenvalues $j_{m,k}^2$. We name this result and do not prove it here. The first eigenvalue is $j_{0,1}^2 \approx 5.7832$. The square with the same area $\pi$ has the side $\sqrt \pi$ and the first eigenvalue $2\pi^2 / \pi = 2\pi \approx 6.2832$. Of the two shapes the disk has the lower first frequency, and @sec:qfrm-link-n11 names the theorem behind this.
+For the unit disk, separation of variables in polar coordinates gives the eigenfunctions $J_m(j_{m,k} r) \cos m\theta$ and $J_m(j_{m,k} r) \sin m\theta$, where $j_{m,k}$ is the $k$-th positive zero of the Bessel function $J_m$, with the eigenvalues $j_{m,k}^2$. We name this result and do not prove it here. The first eigenvalue is $j_{0,1}^2 \approx 5.7832$. The square with the same area $\pi$ has the side $\sqrt \pi$ and the first eigenvalue $2\pi^2 / \pi = 2\pi \approx 6.2832$. Of the two shapes the disk has the lower first frequency, and the inequality of Faber and Krahn says that among all regions of the same area the disk has the smallest first eigenvalue.
 :::
 
 ::: example ex:qfrm-punctured (Space minus a point)
