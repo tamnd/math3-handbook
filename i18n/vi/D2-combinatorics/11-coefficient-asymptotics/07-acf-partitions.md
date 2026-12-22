@@ -1,7 +1,7 @@
 ---
 title: Tốc độ tăng của các số phân hoạch
 source: content/D2-combinatorics/11-coefficient-asymptotics/07-acf-partitions.md
-source_hash: "ce9c837f"
+source_hash: "7b5868e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các số phân hoạch $p(n)$ của Chương 5 tăng nhanh hơn mọi lũy th�
 
 ## Một chặn dưới
 
-::: proposition prop:acf-partition-lower (Một chặn dưới cho các phân hoạch)
+::: proposition prop:acf-partition-lower (Một chặn dưới cho các phân hoạch) {lean="none: an explicit lower bound for `p(n)`, long"}
 Với mọi $n \ge 1$, $\log p(n) \ge 2\sqrt n - 2 \log n - 6$.
 :::
 
@@ -24,7 +24,7 @@ Với $k > \sqrt n - 1$ và $\log k \le \tfrac12 \log n$, số này ít nhất l
 
 Vậy $\log p(n)$ nằm giữa $2\sqrt n - O(\log n)$ và $2.565\sqrt n$. Chặn dưới chỉ đếm các phân hoạch có khoảng $\sqrt n$ phần, trong khi một phân hoạch điển hình của $n$ có khoảng $\frac{\sqrt{6n}}{2\pi} \log n$ phần, và đó là lý do nó mất hằng số. Một cách đếm tinh hơn cho kết quả đầy đủ.
 
-::: theorem thm:acf-partition-log (Logarit của p(n))
+::: theorem thm:acf-partition-log (Logarit của p(n)) {lean="none: rests on the two bounds"}
 $\log p(n) \sim \pi \sqrt{2n/3}$.
 :::
 
@@ -32,7 +32,7 @@ Nửa trên là @prop:acf-partition-bound. P. Erdős đưa ra một chứng minh
 
 ## Công thức của Hardy và Ramanujan
 
-::: theorem thm:acf-hardy-ramanujan (Hardy và Ramanujan)
+::: theorem thm:acf-hardy-ramanujan (Hardy và Ramanujan) {lean="none: the circle method, long"}
 $$ p(n) \sim \frac{1}{4\sqrt3 \, n} \, e^{\pi \sqrt{2n/3}} . $$ {#eq:acf-hardy-ramanujan}
 :::
 

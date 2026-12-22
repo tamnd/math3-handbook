@@ -1,7 +1,7 @@
 ---
 title: Cấu trúc có hạn chế
 source: content/D2-combinatorics/08-labelled-structures/04-lbl-restricted.md
-source_hash: "29c34cbd"
+source_hash: "a8e6d400"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một điều kiện trên kích thước các phần là một điều kiện t
 
 ## Các phần có kích thước bị hạn chế
 
-::: proposition prop:lbl-restricted-blocks (Chu trình và khối bị hạn chế)
+::: proposition prop:lbl-restricted-blocks (Chu trình và khối bị hạn chế) {lean="none: rests on the exponential formula"}
 Cho $R$ là một tập các số nguyên dương.
 
 1. Các hoán vị của $[n]$ với mỗi độ dài chu trình thuộc $R$ có hàm sinh mũ $\exp \bigl( \sum_{k \in R} x^k/k \bigr)$.
@@ -23,7 +23,7 @@ Các chu trình độ dài $k$ trên $[k]$ là $(k - 1)!$ đối tượng, với
 
 Với $R = \{1, 2\}$ trong phần 1, các hoán vị chỉ có các điểm cố định và các 2-chu trình. Đây là các phép đối hợp, các hoán vị $\sigma$ với $\sigma \circ \sigma$ là ánh xạ đồng nhất.
 
-::: proposition prop:lbl-involutions (Phép đối hợp)
+::: proposition prop:lbl-involutions (Phép đối hợp) {lean="none: rests on the exponential formula; the recurrence needs a bijection on `Perm (Fin n)`"}
 Gọi $t_n$ là số phép đối hợp của $[n]$. Khi đó
 $$ \sum_{n \ge 0} t_n \frac{x^n}{n!} = \exp \Bigl( x + \frac{x^2}{2} \Bigr) , \qquad t_n = \sum_{j \ge 0} \frac{n!}{j! \, 2^j \, (n - 2j)!} , $$ {#eq:lbl-involutions}
 và $t_n = t_{n-1} + (n - 1) t_{n-2}$ với $n \ge 2$.
@@ -49,7 +49,7 @@ Một hoán vị không điểm cố định là một hoán vị không có chu
 
 Đây là chuỗi @eq:gf-derangement-egf của D1, ở đó được tìm từ các điểm cố định. Ở đây nó đến từ các chu trình. Các chu trình lẻ cho một chuỗi có căn bậc hai, và một hệ thức truy hồi dễ dùng hơn chuỗi.
 
-::: proposition prop:lbl-odd-cycles (Chu trình lẻ)
+::: proposition prop:lbl-odd-cycles (Chu trình lẻ) {lean="none: rests on the exponential formula"}
 Gọi $a_n$ là số hoán vị của $[n]$ mà mọi chu trình đều có độ dài lẻ. Chuỗi của chúng $A(x) = \exp \sum_{k \text{ lẻ}} x^k/k$ thỏa mãn $A(x)^2 = \frac{1 + x}{1 - x}$, và
 $$ a_{2m} = \bigl( 1 \cdot 3 \cdots (2m - 1) \bigr)^2 , \qquad a_{2m+1} = (2m + 1) \, a_{2m} . $$ {#eq:lbl-odd-cycles}
 :::
@@ -87,7 +87,7 @@ Khẳng định cuối là @eq:ptn-rising của D1, và hệ số của $u^k$ tr
 
 Tại $u = 1$, chuỗi thứ hai của @eq:lbl-stirling-bgf là $\exp(\exp x - 1)$. Nếu ta xem $\exp$ là một hàm của một số thực, thì $\exp(\exp x - 1) = e^{-1} \sum_m \exp(mx)/m!$, và hệ số của $x^n/n!$ trong $\exp(mx)$ là $m^n$. Điều này gợi ý một công thức cho $B_n$ dưới dạng một tổng vô hạn. Chứng minh cần cẩn thận một chút, vì chuỗi hình thức và tổng thực sống trong hai thế giới khác nhau.
 
-::: theorem thm:lbl-dobinski (Công thức Dobiński)
+::: theorem thm:lbl-dobinski (Công thức Dobiński) {lean="none: needs the Bell series `exp(e^x - 1)`, not in Mathlib"}
 Với mỗi $n \ge 0$,
 $$ B_n = \frac{1}{e} \sum_{m \ge 0} \frac{m^n}{m!} . $$ {#eq:lbl-dobinski}
 :::
