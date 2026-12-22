@@ -9,7 +9,7 @@ Let $U \subset \mathbb{R}^n$ be open and $u \colon U \to \mathbb{R}$. The **uppe
 $$ \Gamma^+ = \big\{ y \in U : \text{there is } p \in \mathbb{R}^n \text{ with } u(x) \le u(y) + p \cdot (x - y) \text{ for all } x \in U \big\} . $$ {#eq:eks-contact-set}
 :::
 
-At a point of $\Gamma^+$ a plane touches the graph from above, and it stays above the whole graph ([[supporting-hyperplane|a supporting plane]]). If $U$ is convex, these are the points where $u$ agrees with the smallest [[concave-function|concave function]] above it (@fig:eks-contact). If $u$ is differentiable at $y \in \Gamma^+$, then $u(x) - p \cdot x$ has a maximum at $y$, so $p = \nabla u(y)$. If $u$ is of class $C^2$ near $y$, then also $D^2 u(y) \le 0$, which means that no eigenvalue is positive.
+At a point of $\Gamma^+$ a plane touches the graph from above, and it stays above the whole graph (a supporting plane). If $U$ is convex, these are the points where $u$ agrees with the smallest [[concave-function|concave function]] above it (@fig:eks-contact). If $u$ is differentiable at $y \in \Gamma^+$, then $u(x) - p \cdot x$ has a maximum at $y$, so $p = \nabla u(y)$. If $u$ is of class $C^2$ near $y$, then also $D^2 u(y) \le 0$, which means that no eigenvalue is positive.
 
 ::: figure fig:eks-contact {fig=n11-eks-contact width=0.9}
 The function $u = 0.8 \sin \pi x + 0.33 \sin 5 \pi x - 0.25 \sin 2 \pi x$ on $(0, 1)$. The dashed line is the smallest concave function above $u$. The thick parts of the graph and of the axis are the upper contact set. The thin line is one tangent at a contact point.

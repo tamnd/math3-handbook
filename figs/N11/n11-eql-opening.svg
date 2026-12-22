@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.02pt" height="84.37pt" viewBox="0 0 359.02 84.37">
 <!-- figure n11-eql-opening from figs/N11/n11-eql-opening.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-eql-opening", "source": "figs/N11/n11-eql-opening.py", "function": "draw", "labels": [], "sha256": "a504c0fff6c3f8266e0a6151a9aa3e34036e02f54476212491919770da608fbb", "alt": "Three profiles of a film that is symmetric about a dashed vertical axis. Two points at the bottom are the large ring, two points above are the small ring. (a) The two curves rise gently inward. (b) They rise higher and are vertical at the upper points. (c) They come closer together than the upper points, and then bend back out."}</metadata>
+<metadata id="m3-figure">{"name": "n11-eql-opening", "source": "figs/N11/n11-eql-opening.py", "function": "draw", "labels": [], "sha256": "150e83ca031cb50185400b5d2a52977fd000354b41e93b25610f3e3e8d0aa3fe", "alt": "Three profiles of a film that is symmetric about a dashed vertical axis. Two points at the bottom are the large ring, two points above are the small ring. (a) The two curves rise gently inward. (b) They rise higher and are vertical at the upper points. (c) They come closer together than the upper points, and then bend back out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

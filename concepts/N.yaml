@@ -10803,7 +10803,7 @@
     en: [upper contact sets]
     vi: [các tập tiếp xúc trên]
   home: N11/10-krylov-safonov/02-eks-abp
-  prerequisites: [supporting-hyperplane, concave-function]
+  prerequisites: [concave-function]
   mathlib: none
 - id: alexandrov-maximum-principle
   term:

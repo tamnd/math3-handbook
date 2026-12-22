@@ -1,4 +1,4 @@
-"""N11, Chapter 11, fig:eql-opening. The film between rings of radius 1 and 2, cut by a plane, for three heights.
+"""N11, Chapter 11, fig:eql-three-films. The film between rings of radius 1 and 2, cut by a plane, for three heights.
 
 The profile is r = c cosh((z - z_0)/c) with r = 2 at the height 0. The program finds c from the height of the small
 ring. Above arcosh 2 the profile first goes through its neck.

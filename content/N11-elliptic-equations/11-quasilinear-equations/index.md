@@ -4,7 +4,7 @@ title: "Quasilinear equations and the Leray-Schauder method"
 
 Dip two rings into soap water, one with radius $1$ and one with radius $2$. Hold them level, one above the other, with their centers on a vertical line. Between them hangs a film. Now move the small ring up. The film becomes steeper, above all near the small ring. At the height $1.317$ it is vertical there. If you go on, no film is the graph of a function over the region between the two circles.
 
-::: figure fig:eql-opening {fig=n11-eql-opening width=0.95}
+::: figure fig:eql-three-films {fig=n11-eql-opening width=0.95}
 The film between two rings with the radii $1$ and $2$, cut by a plane through the axis. (a) The height is $0.8$. (b) The height is $\operatorname{arcosh} 2 = 1.317$, and the film is vertical at the small ring. (c) The height is $1.6$. A film still exists, but it is no longer a graph. It has a neck that is thinner than the small ring.
 :::
 
