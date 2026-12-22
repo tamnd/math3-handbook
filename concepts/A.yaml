@@ -6071,6 +6071,73 @@
     vi: [các vành địa phương Artin]
   home: A7/03-noetherian-artinian/07-nart-local
   prerequisites: [artinian-ring, local-ring]
+- id: minimal-primary-decomposition
+  term:
+    en: minimal primary decomposition
+    vi: phân tích nguyên sơ tối tiểu
+  forms:
+    en: [irredundant primary decomposition, minimal primary decompositions]
+    vi: [phân tích nguyên sơ không thừa, các phân tích nguyên sơ tối tiểu]
+  home: A7/04-primary-decomposition/03-pdec-first-uniqueness
+  prerequisites: [primary-ideal, radical-ideal]
+  mathlib: Submodule.IsMinimalPrimaryDecomposition
+- id: associated-prime
+  term:
+    en: associated prime
+    vi: iđêan nguyên tố liên kết
+  forms:
+    en: [associated prime ideal, associated primes]
+    vi: [nguyên tố liên kết, các iđêan nguyên tố liên kết]
+  home: A7/04-primary-decomposition/04-pdec-associated
+  prerequisites: [prime-ideal, module-annihilator]
+  mathlib: IsAssociatedPrime
+- id: embedded-prime
+  term:
+    en: embedded prime
+    vi: iđêan nguyên tố nhúng
+  forms:
+    en: [embedded component, embedded primes]
+    vi: [thành phần nhúng, các iđêan nguyên tố nhúng]
+  home: A7/04-primary-decomposition/05-pdec-embedded
+  prerequisites: [minimal-primary-decomposition, minimal-prime-ideal]
+- id: isolated-component
+  term:
+    en: isolated primary component
+    vi: thành phần nguyên sơ cô lập
+  forms:
+    en: [isolated component, isolated primary components]
+    vi: [thành phần cô lập, các thành phần nguyên sơ cô lập]
+  home: A7/04-primary-decomposition/05-pdec-embedded
+  prerequisites: [minimal-primary-decomposition, ring-localization]
+- id: symbolic-power
+  term:
+    en: symbolic power
+    vi: lũy thừa ký hiệu
+  forms:
+    en: [symbolic powers]
+    vi: [các lũy thừa ký hiệu]
+  home: A7/04-primary-decomposition/02-pdec-primary
+  prerequisites: [primary-ideal, ring-localization]
+- id: primary-submodule
+  term:
+    en: primary submodule
+    vi: môđun con nguyên sơ
+  forms:
+    en: [primary submodules]
+    vi: [các môđun con nguyên sơ]
+  home: A7/04-primary-decomposition/06-pdec-modules
+  prerequisites: [primary-ideal, module-annihilator]
+  mathlib: Submodule.IsPrimary
+- id: irreducible-ideal
+  term:
+    en: irreducible ideal
+    vi: iđêan bất khả quy
+  forms:
+    en: [irreducible submodule, irreducible ideals, irreducible submodules]
+    vi: [môđun con bất khả quy, các iđêan bất khả quy, các môđun con bất khả quy]
+  home: A7/04-primary-decomposition/06-pdec-modules
+  prerequisites: [ideal, noetherian-module]
+  mathlib: InfIrred
 
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field
@@ -6310,51 +6377,190 @@
 - id: primitive-vector
   term:
     en: primitive vector
+    vi: vectơ nguyên thủy
   forms:
     en: [primitive vectors]
+    vi: [các vectơ nguyên thủy]
   home: A9/02-sl2-representations/02-sltw-weights
   prerequisites: [lie-module, eigenvector, special-linear-lie-algebra]
   mathlib: IsSl2Triple.HasPrimitiveVectorWith
 - id: sl2-triple
   term:
     en: sl2-triple
+    vi: bộ ba sl2
   forms:
     en: [sl2-triples]
+    vi: [các bộ ba sl2]
   home: A9/02-sl2-representations/05-sltw-triples
   prerequisites: [special-linear-lie-algebra, lie-algebra-homomorphism]
   mathlib: IsSl2Triple
 - id: clebsch-gordan-formula
   term:
     en: Clebsch-Gordan formula
+    vi: công thức Clebsch-Gordan
   forms:
     en: [Clebsch-Gordan rule]
+    vi: [quy tắc Clebsch-Gordan]
   home: A9/02-sl2-representations/06-sltw-tensor
   prerequisites: [tensor-product, irreducible-lie-module, primitive-vector]
 - id: abstract-jordan-decomposition
   term:
     en: abstract Jordan decomposition
+    vi: phân tích Jordan trừu tượng
   forms:
     en: [abstract Jordan decompositions]
+    vi: [các phân tích Jordan trừu tượng]
   home: A9/05-semisimple-weyl/02-ssla-jordan
   prerequisites: [semisimple-lie-algebra, jordan-chevalley-decomposition, lie-derivation]
 - id: semisimple-element-lie
   term:
     en: semisimple element of a Lie algebra
+    vi: phần tử nửa đơn của đại số Lie
   forms:
     en: [semisimple elements of a Lie algebra, ad-semisimple element, ad-semisimple elements]
+    vi: [phần tử nửa đơn, các phần tử nửa đơn, phần tử ad-nửa đơn]
   home: A9/05-semisimple-weyl/02-ssla-jordan
   prerequisites: [semisimple-lie-algebra, diagonalizable]
 - id: casimir-element
   term:
     en: Casimir element
+    vi: phần tử Casimir
   forms:
     en: [Casimir elements, Casimir operator, Casimir operators]
+    vi: [các phần tử Casimir, toán tử Casimir]
   home: A9/05-semisimple-weyl/04-ssla-casimir
   prerequisites: [invariant-bilinear-form, dual-basis, lie-module]
 - id: weyl-complete-reducibility
   term:
     en: Weyl's theorem on complete reducibility
+    vi: định lý Weyl về tính hoàn toàn khả quy
   forms:
     en: [Weyl's complete reducibility theorem]
+    vi: [định lý hoàn toàn khả quy của Weyl]
   home: A9/05-semisimple-weyl/05-ssla-weyl
   prerequisites: [semisimple-lie-algebra, semisimple-module, casimir-element]
+- id: toral-subalgebra
+  term:
+    en: toral subalgebra
+  forms:
+    en: [toral subalgebras, maximal toral subalgebra, maximal toral subalgebras]
+  home: A9/06-root-space-decomposition/02-rtsp-toral
+  prerequisites: [semisimple-element-lie]
+- id: weight-of-module
+  term:
+    en: weight of a module
+  forms:
+    en: [weight of the module, weights of a module, weights of the module]
+  home: A9/06-root-space-decomposition/03-rtsp-weights
+  prerequisites: [toral-subalgebra, lie-module, eigenvector]
+  mathlib: LieModule.Weight
+- id: weight-space
+  term:
+    en: weight space
+  forms:
+    en: [weight spaces]
+  home: A9/06-root-space-decomposition/03-rtsp-weights
+  prerequisites: [weight-of-module]
+  mathlib: LieModule.weightSpace
+- id: cartan-subalgebra
+  term:
+    en: Cartan subalgebra
+  forms:
+    en: [Cartan subalgebras]
+  home: A9/06-root-space-decomposition/04-rtsp-cartan
+  prerequisites: [nilpotent-lie-algebra, toral-subalgebra]
+  mathlib: LieSubalgebra.IsCartanSubalgebra
+- id: lie-algebra-root
+  term:
+    en: root of a Lie algebra
+  forms:
+    en: [root of the Lie algebra, roots of a Lie algebra, roots of the Lie algebra]
+  home: A9/06-root-space-decomposition/05-rtsp-decomposition
+  prerequisites: [weight-of-module, toral-subalgebra, semisimple-lie-algebra]
+- id: root-space
+  term:
+    en: root space
+  forms:
+    en: [root spaces]
+  home: A9/06-root-space-decomposition/05-rtsp-decomposition
+  prerequisites: [lie-algebra-root, weight-space]
+  mathlib: LieAlgebra.rootSpace
+- id: root-space-decomposition
+  term:
+    en: root space decomposition
+  forms:
+    en: [root space decompositions]
+  home: A9/06-root-space-decomposition/05-rtsp-decomposition
+  prerequisites: [root-space, killing-form]
+- id: coroot
+  term:
+    en: coroot
+  forms:
+    en: [coroots]
+  home: A9/06-root-space-decomposition/06-rtsp-sl2
+  prerequisites: [lie-algebra-root, sl2-triple, killing-form]
+  mathlib: LieAlgebra.IsKilling.coroot
+- id: root-string
+  term:
+    en: root string
+  forms:
+    en: [root strings]
+  home: A9/06-root-space-decomposition/07-rtsp-strings
+  prerequisites: [lie-algebra-root, coroot]
+# A9 Lie Algebras, Chapter 10: the universal enveloping algebra and the PBW theorem.
+- id: universal-enveloping-algebra
+  term:
+    en: universal enveloping algebra
+    vi: đại số bao phổ dụng
+  forms:
+    en: [universal enveloping algebras, enveloping algebra, enveloping algebras]
+    vi: [các đại số bao phổ dụng, đại số bao]
+  home: A9/10-enveloping-pbw/02-pbw-universal
+  prerequisites: [lie-algebra-over-field, tensor-algebra]
+  mathlib: UniversalEnvelopingAlgebra
+- id: filtered-algebra
+  term:
+    en: filtered algebra
+    vi: đại số lọc
+  forms:
+    en: [filtered algebras, filtration of an algebra]
+    vi: [các đại số lọc, lọc của một đại số]
+  home: A9/10-enveloping-pbw/03-pbw-filtrations
+  prerequisites: [algebra-over-ring]
+- id: associated-graded-algebra
+  term:
+    en: associated graded algebra
+    vi: đại số phân bậc liên kết
+  forms:
+    en: [associated graded algebras]
+    vi: [các đại số phân bậc liên kết]
+  home: A9/10-enveloping-pbw/03-pbw-filtrations
+  prerequisites: [filtered-algebra]
+- id: pbw-theorem
+  term:
+    en: Poincaré-Birkhoff-Witt theorem
+    vi: định lý Poincaré-Birkhoff-Witt
+  forms:
+    en: [PBW theorem]
+    vi: [định lý PBW]
+  home: A9/10-enveloping-pbw/04-pbw-theorem
+  prerequisites: [universal-enveloping-algebra, associated-graded-algebra, symmetric-algebra]
+- id: pbw-basis
+  term:
+    en: PBW basis
+    vi: cơ sở PBW
+  forms:
+    en: [PBW bases]
+    vi: [các cơ sở PBW]
+  home: A9/10-enveloping-pbw/04-pbw-theorem
+  prerequisites: [pbw-theorem]
+- id: free-lie-algebra
+  term:
+    en: free Lie algebra
+    vi: đại số Lie tự do
+  forms:
+    en: [free Lie algebras]
+    vi: [các đại số Lie tự do]
+  home: A9/10-enveloping-pbw/06-pbw-free
+  prerequisites: [lie-algebra-over-field, free-algebra]
+  mathlib: FreeLieAlgebra

@@ -1,7 +1,7 @@
 ---
 title: Phương sai, độ lệch chuẩn và mômen
 source: content/P1-probability/04-expectation/05-exp-variance.md
-source_hash: "f0577866"
+source_hash: "d7ca5039"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Có hai trò chơi không mất phí tham gia. Trong trò thứ nhất, một đ
 Cho $X$ là một biến ngẫu nhiên với $\mathbb{E}[X^2] < \infty$, và đặt $\mu = \mathbb{E}[X]$. **Phương sai** của $X$ là
 $$ \operatorname{Var}(X) = \mathbb{E}\big[(X - \mu)^2\big] , $$
 và **độ lệch chuẩn** của $X$ là $\sigma = \sqrt{\operatorname{Var}(X)}$. Ta viết $\sigma_X$ khi cần chỉ rõ biến.
+:::
+
+::: lean def:variance
 :::
 
 Định nghĩa cần đến $\mu$, nên $X$ phải khả tích. Điều này suy ra từ $\mathbb{E}[X^2] < \infty$, vì $|x| \le \frac12 (1 + x^2)$ với mọi $x$. Khi đó $(X - \mu)^2 = X^2 - 2\mu X + \mu^2$ khả tích theo tính tuyến tính. Phương sai không âm, vì nó là kỳ vọng của một bình phương. Đơn vị của nó là bình phương đơn vị của $X$: với một độ dài tính bằng mét, phương sai tính bằng mét vuông. Độ lệch chuẩn có cùng đơn vị với $X$, và nó là độ lớn điển hình của độ lệch $X - \mu$.
@@ -63,6 +66,9 @@ Kỳ vọng dùng $X$, còn phương sai dùng $X^2$. Các lũy thừa bậc cao
 Cho $k \ge 1$ là một số nguyên, và cho $X$ là một biến ngẫu nhiên với $\mathbb{E}[|X|^k] < \infty$. **Mômen** cấp $k$ của $X$ là $\mathbb{E}[X^k]$, và mômen trung tâm cấp $k$ là $\mathbb{E}[(X - \mathbb{E}[X])^k]$.
 :::
 
+::: lean def:moment
+:::
+
 Vậy kỳ vọng là mômen cấp một, còn phương sai là mômen trung tâm cấp hai. Theo @thm:lotus, $\mathbb{E}[X^k] = \sum_x x^k p_X(x)$ với $X$ rời rạc, và $\mathbb{E}[X^k] = \int x^k f_X(x) \, dx$ với $X$ có mật độ.
 
 ::: proposition prop:exp-lower-moments (Các mômen cấp thấp hơn tồn tại)
@@ -71,6 +77,9 @@ Nếu $\mathbb{E}[|X|^k] < \infty$ và $1 \le j \le k$, thì $\mathbb{E}[|X|^j] 
 
 ::: proof
 Với $|x| \le 1$ ta có $|x|^j \le 1$, và với $|x| > 1$ ta có $|x|^j \le |x|^k$. Vậy $|X|^j \le 1 + |X|^k$, và tính đơn điệu cho $\mathbb{E}[|X|^j] \le 1 + \mathbb{E}[|X|^k] < \infty$.
+:::
+
+::: lean prop:exp-lower-moments
 :::
 
 ::: example ex:exp-moments-worked (Ví dụ mẫu: các mômen của phân phối đều)

@@ -1,7 +1,7 @@
 ---
 title: Dùng xấp xỉ chuẩn
 source: content/P1-probability/11-central-limit-theorem/07-clt-uses.md
-source_hash: "e1ccb2e0"
+source_hash: "08032f24"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ hội tụ hầu chắc chắn đến $\sigma$ theo luật mạnh (@exr:clt-samp
 
 ::: definition def:confidence-interval (Khoảng tin cậy)
 Cho $\theta$ là một số chưa biết, và cho $L$ và $U$ là các biến ngẫu nhiên, tính từ dữ liệu, với $L \le U$. Khoảng $[L, U]$ là một **khoảng tin cậy** cho $\theta$ với mức $1 - \alpha$ khi $\mathbb{P}(L \le \theta \le U) \ge 1 - \alpha$. Một dãy khoảng $[L_n, U_n]$ có mức tiệm cận $1 - \alpha$ khi $\mathbb{P}(L_n \le \theta \le U_n) \to 1 - \alpha$.
+:::
+
+::: lean def:confidence-interval
 :::
 
 Với dữ liệu i.i.d. có phương sai hữu hạn, khoảng

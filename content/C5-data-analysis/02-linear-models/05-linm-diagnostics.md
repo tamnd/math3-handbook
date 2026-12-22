@@ -40,7 +40,7 @@ These values of $R^2$ measure different responses. Mapped back to miles per gall
 | $\log y$ | 0.141 | 0.178 | 0.172 | 1.3 |
 | $100/y$ | 0.591 | 0.777 | 0.916 | 1.5 |
 
-The fuel use reverses the pattern: now the heavy cars spread most. The logarithm gives the most even spread. Its line is $\log y = 4.142 - 0.3505\, x$, with $x$ in 1000 pounds, so each extra 1000 pounds lowers the fuel economy by about 29.6 percent. The fuel use has the line $100/y = -0.380 + 1.734\, x$, with an intercept near 0, as the physics suggests. We keep $y$ itself, since the robust and the quantile fits handle a changing spread in their own ways.
+The fuel use reverses the pattern: now the heavy cars spread most. The logarithm gives the most even spread. Its line is $\log y = 4.142 - 0.3505\, x$, with $x$ in 1000 pounds, so each extra 1000 pounds lowers the fuel economy by about 29.6 percent. The fuel use has the line $100/y = -0.380 + 1.734\, x$, with an intercept near 0, as the physics suggests. We keep $y$ itself, since the Huber and the quantile fits handle a changing spread in their own ways.
 
 ## Hat values and Cook's distance
 

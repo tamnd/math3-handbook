@@ -12,6 +12,9 @@ $$ f(x) = \begin{cases} \lambda e^{-\lambda x} , & x \ge 0 , \\ 0 , & x < 0 . \e
 We write $X \sim \operatorname{Exp}(\lambda)$.
 :::
 
+::: lean def:exponential-law
+:::
+
 The integral of the density over $[0, b]$ is $1 - e^{-\lambda b}$, which tends to 1. So the distribution function and the tail are
 $$ F(x) = 1 - e^{-\lambda x} , \qquad \mathbb{P}(X > x) = e^{-\lambda x} \qquad \text{for } x \ge 0 , $$ {#eq:cl-exponential-tail}
 and $F(x) = 0$ for $x < 0$. Chapter 3 met this law as the image of a uniform variable, $-\frac1\lambda \ln U$ (@ex:rv-exponential-from-uniform). @fig:cl-exponential shows three densities. A large rate means short waits: the density starts high at $\lambda$ and falls fast.
@@ -64,6 +67,9 @@ $$ \mathbb{P}\Big( \frac{G_n}{n} > t \Big) = \Big( 1 - \frac{\lambda}{n} \Big)^{
 As $n \to \infty$, $(1 - \lambda/n)^n \to e^{-\lambda}$ by @prop:elem-exp-limit, so $n \ln(1 - \lambda/n) \to -\lambda$, by the continuity of the logarithm. Also $nt - 1 < \lfloor nt \rfloor \le nt$, so $\lfloor nt \rfloor / n \to t$. The exponent tends to $-\lambda t$, and by the continuity of the exponential function the tail tends to $e^{-\lambda t}$. So $\mathbb{P}(G_n / n \le t) \to 1 - e^{-\lambda t} = F(t)$. The mean is $\frac1n \cdot \frac{n}{\lambda} = \frac1\lambda$ by @prop:dl-geometric-mean-variance.
 :::
 
+::: lean prop:exponential-geometric-limit
+:::
+
 Panel (b) of @fig:cl-exponential shows the convergence for $\lambda = 1$. The variances converge too: $\operatorname{Var}(G_n / n) = (1 - \lambda/n) / \lambda^2 \to 1/\lambda^2$. Chapter 11 calls such a limit convergence in distribution.
 
 ## No memory
@@ -80,6 +86,9 @@ Moreover, for $s \ge 0$, the conditional law of $X - s$ given $X > s$ is again $
 The event $\{X > s + t\}$ is contained in $\{X > s\}$, and $\mathbb{P}(X > s) = e^{-\lambda s} > 0$. By @eq:cl-exponential-tail,
 $$ \mathbb{P}(X > s + t \mid X > s) = \frac{\mathbb{P}(X > s + t)}{\mathbb{P}(X > s)} = \frac{e^{-\lambda (s + t)}}{e^{-\lambda s}} = e^{-\lambda t} = \mathbb{P}(X > t) . $$
 So given $X > s$, the variable $X - s$ has the tail $e^{-\lambda t}$ for $t \ge 0$, and it is nonnegative. Its conditional distribution function is $1 - e^{-\lambda t}$ for $t \ge 0$ and 0 for $t < 0$, the distribution function of $\operatorname{Exp}(\lambda)$.
+:::
+
+::: lean thm:exponential-memoryless
 :::
 
 @fig:cl-memoryless shows the proof as a picture. Cut the density at $s$, keep the part to the right, move it to 0 and divide it by $e^{-\lambda s}$. The result is the original density. Atoms do not age.
@@ -107,6 +116,9 @@ $$ \min(X_1, \ldots, X_n) \sim \operatorname{Exp}(\lambda_1 + \cdots + \lambda_n
 Let $M = \min(X_1, \ldots, X_n)$ and $t \ge 0$. The minimum exceeds $t$ exactly when each $X_i$ exceeds $t$. The events $\{X_i \le t\}$ are mutually independent, so their complements $\{X_i > t\}$ are too (@prop:cp-independent-complements). Hence
 $$ \mathbb{P}(M > t) = \prod_{i=1}^n \mathbb{P}(X_i > t) = \prod_{i=1}^n e^{-\lambda_i t} = e^{-(\lambda_1 + \cdots + \lambda_n) t} . $$
 For $t < 0$, $\mathbb{P}(M \le t) = 0$. This is the distribution function of $\operatorname{Exp}(\lambda_1 + \cdots + \lambda_n)$, so by @thm:cdf-determines-distribution $M$ has this law.
+:::
+
+::: lean prop:cl-exponential-minimum
 :::
 
 The rates add. Suppose that calls from adults come at the rate of 2 per minute, and calls from children at the rate of 1 per minute, independently. Then the first call of either kind comes at the rate 3.

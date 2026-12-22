@@ -1,7 +1,7 @@
 ---
 title: Mật độ có điều kiện
 source: content/P1-probability/08-conditional-expectation/02-ce-densities.md
-source_hash: "59178c5a"
+source_hash: "ded63849"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Một mật độ có điều kiện là một lát cắt được đổi tỉ l
 Cho $(X, Y)$ có mật độ đồng thời $f_{X,Y}$ (@def:joint-density), và cho $x$ là một điểm với $0 < f_X(x) < \infty$. **Mật độ có điều kiện** của $Y$ khi biết $X = x$ là hàm
 $$ f_{Y \mid X}(y \mid x) = \frac{f_{X,Y}(x, y)}{f_X(x)} . $$
 Với một tập $B$ của đường thẳng, ta viết $\mathbb{P}(Y \in B \mid X = x) = \int_B f_{Y \mid X}(y \mid x) \, dy$.
+:::
+
+::: lean def:conditional-density
 :::
 
 Dòng cuối là một định nghĩa, không phải một định lý: vế trái không có nghĩa theo Chương 2. Phép tính với các khoảng ngắn là lý do của định nghĩa, và cùng phép tính đó dùng được mỗi khi $f_{X,Y}$ liên tục gần đường thẳng $X = x$ (@exr:ce-slice-limit). Mục 6 cho thấy vì sao cụm từ “khi biết $X = x$” cần sự cẩn thận này.
@@ -66,6 +69,9 @@ Sau mười lần mặt ngửa liên tiếp, một đồng xu mà ta không bi�
 ::: definition def:ce-value-density (Kỳ vọng có điều kiện khi biết một giá trị, với mật độ)
 Cho $(X, Y)$ có mật độ đồng thời, và cho $0 < f_X(x) < \infty$. Nếu $\int |y| \, f_{Y \mid X}(y \mid x) \, dy < \infty$, kỳ vọng có điều kiện của $Y$ khi biết $X = x$ là
 $$ \mathbb{E}[Y \mid X = x] = \int_{-\infty}^{\infty} y \, f_{Y \mid X}(y \mid x) \, dy . $$
+:::
+
+::: lean def:ce-value-density
 :::
 
 Như ở Mục 1, kết quả là một hàm $g(x) = \mathbb{E}[Y \mid X = x]$ của $x$, hàm hồi quy của $Y$ theo $X$. Với hai chiếc xe buýt, $\mathbb{E}[Y \mid X = x] = \int_x^\infty y e^{-(y - x)} \, dy = x + 1$: trung bình chiếc xe buýt thứ hai đến sau chiếc thứ nhất một đơn vị, bất kể chiếc thứ nhất đến lúc nào. Và $\mathbb{E}[X \mid Y = y] = \frac{y}{2}$, trung điểm của $(0, y)$.

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S16-euclidean-geometry/10-area-of-polygons/solutions.md
-source_hash: "cb5baf4b"
+source_hash: "c6cba0fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Diện tích là $\tfrac12 \cdot 14 \cdot 12 = 84$ cm². Theo @cor:ara-heights, 
 :::
 
 ::: solution exr:ara-grid
-Hình chữ nhật có các góc $(1, 1)$ và $(7, 6)$ có diện tích 30. Nằm ngoài tứ giác là các tam giác có các cạnh góc vuông 6 và 1 ở phía dưới, 4 và 1 ở bên phải, 4 và 1 ở phía trên, 1 và 4 ở bên trái, và hình vuông đơn vị tại $(1, 5)$. Chúng có diện tích $3 + 2 + 2 + 2 + 1 = 10$, nên tứ giác có diện tích 20. Kiểm tra: đường chéo từ $(1, 1)$ đến $(6, 6)$ cho hai tam giác có diện tích 12,5 và 7,5, chẳng hạn tính bằng @exr:ara-shoelace.
+Hình chữ nhật có các góc $(1, 1)$ và $(7, 6)$ có diện tích 30. Nằm ngoài tứ giác là bốn tam giác và hình vuông đơn vị tại $(1, 5)$. Các tam giác có các cạnh góc vuông 6 và 1 ở phía dưới, 4 và 1 ở bên phải, 4 và 1 ở phía trên, và 1 và 4 ở bên trái. Chúng có diện tích $3 + 2 + 2 + 2 + 1 = 10$, nên tứ giác có diện tích 20. Kiểm tra: đường chéo từ $(1, 1)$ đến $(6, 6)$ cho hai tam giác có diện tích 12,5 và 7,5, chẳng hạn tính bằng @exr:ara-shoelace.
 :::
 
 ::: solution exr:ara-perimeter

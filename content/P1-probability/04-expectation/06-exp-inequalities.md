@@ -41,6 +41,9 @@ The events $\{|X - \mu| \ge t\}$ and $\{(X - \mu)^2 \ge t^2\}$ are equal. Apply 
 $$ \mathbb{P}\big((X - \mu)^2 \ge t^2\big) \le \frac{\mathbb{E}[(X - \mu)^2]}{t^2} = \frac{\operatorname{Var}(X)}{t^2} . $$
 :::
 
+::: lean thm:chebyshev-inequality
+:::
+
 So a variable lies within 2 standard deviations of its mean with the probability at least $\frac34$, and within 3 with the probability at least $\frac89$. These bounds hold for each law with a variance. For a given law the true probabilities are often much larger, as @fig:exp-chebyshev-bound shows.
 
 ::: figure fig:exp-chebyshev-bound {fig=p1-chebyshev-bound width=1}
@@ -65,6 +68,9 @@ Let $\mathbb{E}[X^2] < \infty$. Then $\operatorname{Var}(X) = 0$ exactly when $\
 
 ::: proof
 If $\mathbb{P}(X = \mu) = 1$, then $(X - \mu)^2$ is 0 with the probability 1, and its mean is 0. Conversely, let $\operatorname{Var}(X) = 0$. By @thm:chebyshev-inequality, $\mathbb{P}(|X - \mu| \ge \frac1n) \le 0$ for each $n \ge 1$. The events $\{|X - \mu| \ge \frac1n\}$ increase with $n$, and their union is $\{X \ne \mu\}$. By the continuity of probability (@thm:continuity-of-probability), $\mathbb{P}(X \ne \mu) = \lim_n 0 = 0$.
+:::
+
+::: lean prop:exp-variance-zero
 :::
 
 In Chapter 10, Chebyshev's inequality applied to the mean of $n$ independent trials proves the weak law of large numbers. The mean of the trials is close to the expectation with a probability close to 1.

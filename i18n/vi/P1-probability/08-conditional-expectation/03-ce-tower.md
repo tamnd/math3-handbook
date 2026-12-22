@@ -1,7 +1,7 @@
 ---
 title: Kỳ vọng có điều kiện như một biến ngẫu nhiên
 source: content/P1-probability/08-conditional-expectation/03-ce-tower.md
-source_hash: "b9101036"
+source_hash: "8040f8cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Phép tính ở phần mở đầu là $\mathbb{E}[H] = \sum_n \frac{n}{2} \cdot
 ::: definition def:conditional-expectation (Kỳ vọng có điều kiện khi biết một biến ngẫu nhiên)
 Cho $Y$ có kỳ vọng, và cho $X$ rời rạc, hoặc cho $(X, Y)$ có mật độ đồng thời. Đặt $g(x) = \mathbb{E}[Y \mid X = x]$ ở những chỗ @def:conditional-expectation-value hoặc @def:ce-value-density cho ra một số, và $g(x) = 0$ tại các điểm khác. **Kỳ vọng có điều kiện** của $Y$ khi biết $X$ là biến ngẫu nhiên
 $$ \mathbb{E}[Y \mid X] = g(X) . $$
+:::
+
+::: lean def:conditional-expectation
 :::
 
 Các điểm mà ta đặt $g(x) = 0$ không quan trọng. Với $X$ rời rạc, chúng là các giá trị có $p_X(x) = 0$, mà $X$ không bao giờ nhận. Với mật độ, chúng tạo thành một tập mà $X$ rơi vào với xác suất 0; ta chỉ ra điều này trong chứng minh của @thm:tower-rule. Trong cả hai trường hợp, hàm $g$ là một hàm Borel trong mọi ví dụ của ta, nên $g(X)$ là một biến ngẫu nhiên theo @prop:rv-function-of-rv.
@@ -67,12 +70,18 @@ Cho $X$ và $Y$ như trong @thm:tower-rule, và cho $h$ là một hàm bị ch�
 Khi biết $X = x$, thừa số $h(X)$ là hằng số $h(x)$. Trong trường hợp rời rạc, $\mathbb{E}[h(X) Y \mid X = x] = \sum_y h(x) \, y \, p_{Y \mid X}(y \mid x) = h(x) \, g(x)$. Trường hợp có mật độ cũng vậy với một tích phân; với $\mathbb{E}[h(X) \mid X]$, hãy dùng biến $Y = 1$. Giờ đặt $X$ vào chỗ của $x$.
 :::
 
+::: lean prop:ce-take-out
+:::
+
 ::: proposition prop:independent-conditioning (Lấy điều kiện theo một biến độc lập)
 Cho $X$ và $Y$ độc lập, với $X$ rời rạc hoặc với $(X, Y)$ có mật độ đồng thời, và cho $Y$ có kỳ vọng. Khi đó $\mathbb{E}[Y \mid X] = \mathbb{E}[Y]$, một hằng số.
 :::
 
 ::: proof
 Theo phần 3 của @ex:ce-pmf-examples, hoặc của @ex:ce-density-examples, phân phối có điều kiện của $Y$ khi biết $X = x$ là phân phối của $Y$ với mọi $x$ có $p_X(x) > 0$ hoặc $f_X(x) > 0$. Vậy $g(x) = \mathbb{E}[Y]$ với các $x$ này, và $\mathbb{E}[Y \mid X] = g(X) = \mathbb{E}[Y]$ với xác suất 1.
+:::
+
+::: lean prop:independent-conditioning
 :::
 
 Chiều ngược lại không đúng: $\mathbb{E}[Y \mid X]$ có thể là hằng số khi $X$ và $Y$ phụ thuộc nhau. Cho $X$ đều trên $\{-1, 0, 1\}$, và cho $Y = 0$ khi $X = 0$, và $Y = \pm 1$ với xác suất $\frac12$ mỗi giá trị khi $X = \pm 1$. Khi đó $\mathbb{E}[Y \mid X] = 0 = \mathbb{E}[Y]$, nhưng $|Y| = |X|$, nên $Y$ phụ thuộc vào $X$. @exr:ce-mean-independence đặt tính chất này vào giữa tính độc lập và hiệp phương sai bằng không.

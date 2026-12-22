@@ -36,7 +36,7 @@ By Axiom 4 (d), the two angles of a linear pair add up to $180^\circ$. As in S7,
 Let two lines meet at a point $O$. Two angles at $O$ are *vertically opposite angles* if the arms of one are the rays opposite to the arms of the other.
 :::
 
-In @fig:prf-vertical (in the next section), the angles 1 and 3 are vertically opposite angles: the arm $OA$ of angle 1 is opposite to the arm $OB$ of angle 3, and $OC$ is opposite to $OD$. This is the name that S12, Chapter 1 used. Many books call them vertical angles.
+In @fig:prf-vertical (in the next section), the arm $OA$ of angle 1 is opposite to the arm $OB$ of angle 3, and $OC$ is opposite to $OD$. So the angles 1 and 3 are vertically opposite angles. This is the name that S12, Chapter 1 used. Many books call them vertical angles.
 
 ::: example ex:prf-linear-pair-algebra (An equation from a linear pair)
 The angles $\angle AOC = (3x + 10)^\circ$ and $\angle COB = (2x - 5)^\circ$ form a linear pair. Find them.

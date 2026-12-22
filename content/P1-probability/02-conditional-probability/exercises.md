@@ -85,6 +85,9 @@ example {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
 Compare the statement with @thm:bayes for the partition $A, A^c$. Which part of @thm:bayes does the Lean statement not contain?
 :::
 
+::: lean exr:cp-bayes-lean
+:::
+
 ::: exercise exr:cp-secretary-sim {level=2 compute=true}
 A manager interviews $n$ candidates for one job, in a random order with all $n!$ orders equally likely. After each interview she must accept or reject the candidate at once, and she sees only how the candidate ranks among those seen so far. She uses this rule: reject the first $r$ candidates, then accept the first candidate who is better than each earlier candidate.
 

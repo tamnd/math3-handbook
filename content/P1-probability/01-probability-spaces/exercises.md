@@ -96,6 +96,9 @@ example {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure
 Here `⋃ n, A n` is the union of the sequence, and `∑' n` is the sum of a series. Compare the statement with @thm:union-bound. Which hypothesis of the theorem does the Lean statement not need?
 :::
 
+::: lean exr:ps-lean-union-bound
+:::
+
 ::: exercise exr:ps-buffon-simulation {level=2 compute=true}
 Use the Go package `examples/P1/buffon` of @sec:ps-uniform-interval, or write your own program after @alg:buffon.
 

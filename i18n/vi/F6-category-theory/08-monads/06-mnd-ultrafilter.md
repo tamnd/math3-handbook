@@ -1,7 +1,7 @@
 ---
 title: Đơn tử siêu lọc
 source: content/F6-category-theory/08-monads/06-mnd-ultrafilter.md
-source_hash: "d39fe42b"
+source_hash: "64bf678b"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ Ta chứng minh hai khẳng định đầu, và @exr:mnd-manes chứng minh chi�
 Cho $\mathfrak{U}$ là một siêu lọc trên $\beta X$, và đặt $y = a(\beta a(\mathfrak{U}))$. Cho $V$ là một tập mở với $y \in V$. Vì $\beta a(\mathfrak{U})$ hội tụ tới $y$, tập $a^{-1}(V) = \{\mathcal{F} : \lim \mathcal{F} \in V\}$ thuộc $\mathfrak{U}$. Nếu $\lim \mathcal{F} \in V$, thì $V \in \mathcal{F}$, vì $V$ mở. Vậy $a^{-1}(V) \subseteq \widehat{V}$, và $\widehat{V} \in \mathfrak{U}$. Điều này nói rằng $V \in \mu_X(\mathfrak{U})$. Vậy $\mu_X(\mathfrak{U})$ hội tụ tới $y$, và $a(\mu_X(\mathfrak{U})) = y$ theo tính duy nhất của giới hạn. Đây là luật kết hợp.
 
 Cho $f \colon X \to Y$ liên tục. Nếu $\mathcal{U}$ hội tụ tới $x$, thì $f(\mathcal{U})$ hội tụ tới $f(x)$ (@thm:fil-closure-filters). Vậy $f(\lim \mathcal{U}) = \lim \beta f(\mathcal{U})$, nghĩa là $f$ là một cấu xạ đại số.
+:::
+
+::: lean thm:mnd-manes
 :::
 
 Sau đây là ba ví dụ.

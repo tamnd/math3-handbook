@@ -12,6 +12,9 @@ The simplest random variable takes two values. We call the value 1 a success and
 Let $0 \le p \le 1$. A random variable $X$ has the **Bernoulli distribution** with the parameter $p$ if $\mathbb{P}(X = 1) = p$ and $\mathbb{P}(X = 0) = 1 - p$. We write $X \sim \operatorname{Ber}(p)$.
 :::
 
+::: lean def:bernoulli
+:::
+
 The indicator $\mathbf{1}_A$ of an event $A$ with $\mathbb{P}(A) = p$ has the law $\operatorname{Ber}(p)$, and each Bernoulli variable is the indicator of the event $\{X = 1\}$. Chapter 4 computed $\mathbb{E}[\mathbf{1}_A] = p$ and $\operatorname{Var}(\mathbf{1}_A) = p(1 - p)$ (@ex:exp-variance-examples). Examples are a toss of a coin with the head probability $p$, a newborn that is a girl, and a lamp that fails in its first year. Each one is a Bernoulli trial once we say which result is the success.
 
 ## Many trials
@@ -22,6 +25,9 @@ Now repeat the trial $n$ times, independently. Chapter 2 built a probability spa
 Let $n \ge 1$ be an integer and $0 \le p \le 1$. A random variable $X$ has the **binomial distribution** with the parameters $n$ and $p$ if
 $$ \mathbb{P}(X = k) = \binom{n}{k} p^k (1 - p)^{n - k}, \qquad k = 0, 1, \ldots, n . $$
 We write $X \sim \operatorname{Bin}(n, p)$.
+:::
+
+::: lean def:binomial
 :::
 
 The number of successes in $n$ independent trials, each with the success probability $p$, has this law. A run of trials with exactly $k$ successes is a word of $n$ letters with $k$ ones. Each such word has the probability $p^k (1 - p)^{n-k}$, by independence, and there are $\binom{n}{k}$ such words, one for each choice of the places of the successes. The binomial theorem shows that the probabilities add up to $(p + 1 - p)^n = 1$, so the definition gives a probability mass function. The law $\operatorname{Bin}(1, p)$ is $\operatorname{Ber}(p)$.
@@ -70,6 +76,9 @@ Let $X \sim \operatorname{Bin}(n, p)$ with $0 < p < 1$, and let $b(k) = \mathbb{
 For $0 \le k < n$,
 $$ \frac{b(k + 1)}{b(k)} = \frac{\binom{n}{k+1}}{\binom{n}{k}} \cdot \frac{p}{1 - p} = \frac{(n - k) \, p}{(k + 1)(1 - p)} . $$
 This ratio is larger than 1 exactly when $(n - k) p > (k + 1)(1 - p)$, that is, when $k < (n+1)p - 1$. So the values rise while $k < (n+1)p - 1$ and fall after. The largest value is at the first $k$ with $k \ge (n+1)p - 1$, which is $\lceil (n+1)p - 1 \rceil$. This equals $\lfloor (n+1)p \rfloor$ when $(n+1)p$ is not an integer. When it is an integer, the ratio at $k = (n+1)p - 1$ is 1, and both $k$ and $k + 1$ give the largest value.
+:::
+
+::: lean prop:dl-binomial-mode
 :::
 
 For the quiz, $(n + 1)p = \frac{11}{4}$, so the mode is 2, as @ex:dl-quiz found.

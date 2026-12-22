@@ -106,6 +106,9 @@ example {n : Type*} [Fintype n] [DecidableEq n] (P : Matrix n n ℝ)
 Then explain which statement of the chapter the second example expresses, and why the first example is the step of its induction.
 :::
 
+::: lean exr:markov-lean
+:::
+
 ::: exercise exr:markov-pagerank-compute {level=2 compute=true}
 Use the functions `Google` and `PowerIteration` of `examples/P1/markov` on the web of @ex:markov-pagerank with the damping $d = 0.5$, $0.85$ and $0.99$ and the tolerance $10^{-12}$. Report the PageRank and the number of steps for each $d$. How do the ranks of the pages 3, 4 and 5 change as $d$ grows, and why?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Hiện tượng Runge và các điểm Chebyshev
 source: content/C1-numerical-analysis/03-interpolation/05-itp-runge.md
-source_hash: "da7bbe99"
+source_hash: "38077552"
 translator: agent
 reviewed_by: ""
 ---
@@ -133,7 +133,7 @@ Trên các điểm Chebyshev, hiện tượng Runge biến mất. Nếu $f$ gi�
 Sai số lớn nhất của phép nội suy bậc $n$ trên $[-1, 1]$, trên thang lũy thừa của mười. Các chấm đen: hàm Runge trên các điểm cách đều, trên $10^{8}$ tại $n = 60$. Các chấm màu nhấn: hàm Runge trên các điểm Chebyshev, giảm theo độ dốc của đường nét đứt $\rho^{-n}$ đến mức làm tròn gần $10^{-15}$. Các chấm rỗng: $\lvert x \rvert$ trên các điểm Chebyshev, khoảng $0.6/n$.
 :::
 
-Một phản ví dụ: thêm điểm không nhất thiết có ích, kể cả trên các điểm Chebyshev. Vì $\Lambda_n \to \infty$ với mọi họ nút, có một hàm liên tục $f$ mà các đa thức nội suy của nó trên các điểm Chebyshev không hội tụ; một hàm $f$ như vậy không thể liên tục Lipschitz, theo @eq:itp-lebesgue, @prop:itp-chebyshev-log và cận $\lVert f - p^* \rVert_\infty = O(1/n)$ với $f$ Lipschitz (định lý Jackson). Với các hàm trong thực hành, công thức trọng tâm trên các điểm Chebyshev ổn định với $n$ đến hàng nghìn [@higham2004], và đó là cách chuẩn để nội suy trên một khoảng.
+Một phản ví dụ: thêm điểm không nhất thiết có ích, kể cả trên các điểm Chebyshev. Vì $\Lambda_n \to \infty$ với mọi họ nút, có một hàm liên tục $f$ mà các đa thức nội suy của nó trên các điểm Chebyshev không hội tụ. Một hàm $f$ như vậy không thể liên tục Lipschitz, theo @eq:itp-lebesgue, @prop:itp-chebyshev-log và cận $\lVert f - p^* \rVert_\infty = O(1/n)$ với $f$ Lipschitz (định lý Jackson). Với các hàm trong thực hành, công thức trọng tâm trên các điểm Chebyshev ổn định với $n$ đến hàng nghìn [@higham2004], và đó là cách chuẩn để nội suy trên một khoảng.
 
 ::: pitfall pit:itp-equispaced-data
 Dữ liệu trên một lưới cách đều rất phổ biến. Đừng khớp một đa thức bậc cao qua dữ liệu đó: $\Lambda_n$ tăng như $2^{n}$, nên ngay cả các sai số làm tròn của dữ liệu cũng bị khuếch đại $10^{9}$ lần tại $n = 40$. Thay vào đó, hãy dùng một spline (@sec:itp-splines) hoặc một đa thức bậc thấp trên mỗi đoạn.
