@@ -10169,131 +10169,6 @@
   home: N11/01-sobolev-spaces/07-esb-traces
   prerequisites: [trace-operator]
   mathlib: none
-- id: divergence-form-operator
-  term:
-    en: divergence form
-    vi: dạng divergence
-  home: N11/03-weak-solutions/02-ewk-definition
-  prerequisites: [elliptic-pde, divergence]
-  mathlib: none
-- id: uniformly-elliptic-operator
-  term:
-    en: uniformly elliptic
-    vi: eliptic đều
-  home: N11/03-weak-solutions/02-ewk-definition
-  prerequisites: [divergence-form-operator, quadratic-form]
-  mathlib: none
-- id: weak-solution-elliptic
-  term:
-    en: weak solution
-    vi: nghiệm yếu
-  forms:
-    en: [weak solutions]
-    vi: [các nghiệm yếu]
-  home: N11/03-weak-solutions/02-ewk-definition
-  prerequisites: [divergence-form-operator, sobolev-space-zero-boundary]
-  mathlib: none
-- id: transmission-condition
-  term:
-    en: transmission condition
-    vi: điều kiện truyền qua
-  forms:
-    en: [transmission conditions]
-    vi: [các điều kiện truyền qua]
-  home: N11/03-weak-solutions/02-ewk-definition
-  prerequisites: [weak-solution-elliptic, lipschitz-domain]
-  mathlib: none
-- id: negative-sobolev-space
-  term:
-    en: negative Sobolev space
-    vi: không gian Sobolev âm
-  forms:
-    en: [negative Sobolev spaces]
-    vi: [các không gian Sobolev âm]
-  home: N11/03-weak-solutions/03-ewk-dual
-  prerequisites: [sobolev-space-zero-boundary, dual-space]
-  mathlib: none
-- id: natural-boundary-condition
-  term:
-    en: natural boundary condition
-    vi: điều kiện biên tự nhiên
-  forms:
-    en: [natural boundary conditions]
-    vi: [các điều kiện biên tự nhiên]
-  home: N11/03-weak-solutions/06-ewk-conditions
-  prerequisites: [weak-solution-elliptic, boundary-trace]
-  mathlib: none
-- id: biharmonic-equation
-  term:
-    en: biharmonic equation
-    vi: phương trình song điều hòa
-  forms:
-    en: [biharmonic equations]
-    vi: [các phương trình song điều hòa]
-  home: N11/03-weak-solutions/08-ewk-plate
-  prerequisites: [laplacian, weak-solution-elliptic]
-  mathlib: none
-- id: finite-element-method
-  term:
-    en: finite element method
-    vi: phương pháp phần tử hữu hạn
-  forms:
-    en: [finite element methods, finite elements]
-    vi: [các phương pháp phần tử hữu hạn, phần tử hữu hạn]
-  home: N11/03-weak-solutions/09-ewk-fem
-  prerequisites: [weak-solution-elliptic, lax-milgram-theorem]
-  mathlib: none
-# N11 Elliptic Equations, Chapter 4
-- id: difference-quotient-sobolev
-  term:
-    en: difference quotient method
-    vi: phương pháp tỉ sai phân
-  forms:
-    en: [difference quotient methods]
-    vi: [các phương pháp tỉ sai phân]
-  home: N11/04-l2-regularity/02-edq-quotients
-  prerequisites: [difference-quotient, weak-derivative]
-  mathlib: none
-- id: caccioppoli-inequality
-  term:
-    en: "Caccioppoli's inequality"
-    vi: bất đẳng thức Caccioppoli
-  forms:
-    en: [Caccioppoli inequality]
-    vi: [các bất đẳng thức Caccioppoli]
-  home: N11/04-l2-regularity/03-edq-caccioppoli
-  prerequisites: [weak-solution-elliptic]
-  mathlib: none
-- id: interior-regularity
-  term:
-    en: interior regularity
-    vi: tính chính quy bên trong
-  home: N11/04-l2-regularity/04-edq-interior
-  prerequisites: [difference-quotient-sobolev, caccioppoli-inequality]
-  mathlib: none
-- id: boundary-regularity
-  term:
-    en: boundary regularity
-    vi: tính chính quy tới biên
-  home: N11/04-l2-regularity/05-edq-boundary
-  prerequisites: [interior-regularity, boundary-trace]
-  mathlib: none
-- id: corner-singularity
-  term:
-    en: corner singularity
-    vi: kỳ dị tại góc
-  forms:
-    en: [corner singularities]
-    vi: [các kỳ dị tại góc]
-  home: N11/04-l2-regularity/07-edq-corners
-  prerequisites: [laplacian, boundary-regularity]
-  mathlib: none
-- id: aubin-nitsche-method
-  term:
-    en: Aubin-Nitsche duality
-    vi: đối ngẫu Aubin-Nitsche
-  home: N11/04-l2-regularity/08-edq-fem
-  prerequisites: [finite-element-method, interior-regularity]
 # N11 Elliptic Equations, Chapter 2
 - id: sobolev-exponent
   term:
@@ -10434,6 +10309,57 @@
     vi: [các phương pháp phần tử hữu hạn, phần tử hữu hạn]
   home: N11/03-weak-solutions/09-ewk-fem
   prerequisites: [weak-solution-elliptic, lax-milgram-theorem]
+# N11 Elliptic Equations, Chapter 4
+- id: difference-quotient-sobolev
+  term:
+    en: difference quotient method
+    vi: phương pháp tỉ sai phân
+  forms:
+    en: [difference quotient methods]
+    vi: [các phương pháp tỉ sai phân]
+  home: N11/04-l2-regularity/02-edq-quotients
+  prerequisites: [difference-quotient, weak-derivative]
+  mathlib: none
+- id: caccioppoli-inequality
+  term:
+    en: "Caccioppoli's inequality"
+    vi: bất đẳng thức Caccioppoli
+  forms:
+    en: [Caccioppoli inequality]
+    vi: [các bất đẳng thức Caccioppoli]
+  home: N11/04-l2-regularity/03-edq-caccioppoli
+  prerequisites: [weak-solution-elliptic]
+  mathlib: none
+- id: interior-regularity
+  term:
+    en: interior regularity
+    vi: tính chính quy bên trong
+  home: N11/04-l2-regularity/04-edq-interior
+  prerequisites: [difference-quotient-sobolev, caccioppoli-inequality]
+  mathlib: none
+- id: boundary-regularity
+  term:
+    en: boundary regularity
+    vi: tính chính quy tới biên
+  home: N11/04-l2-regularity/05-edq-boundary
+  prerequisites: [interior-regularity, boundary-trace]
+  mathlib: none
+- id: corner-singularity
+  term:
+    en: corner singularity
+    vi: kỳ dị tại góc
+  forms:
+    en: [corner singularities]
+    vi: [các kỳ dị tại góc]
+  home: N11/04-l2-regularity/07-edq-corners
+  prerequisites: [laplacian, boundary-regularity]
+  mathlib: none
+- id: aubin-nitsche-method
+  term:
+    en: Aubin-Nitsche duality
+    vi: đối ngẫu Aubin-Nitsche
+  home: N11/04-l2-regularity/08-edq-fem
+  prerequisites: [finite-element-method, interior-regularity]
 - id: dyadic-cube
   term:
     en: dyadic cube
