@@ -7,7 +7,7 @@ Find a free resolution of $\mathbb{Z}/6$ over $\mathbb{Z}/36$, and show that $\o
 :::
 
 ::: exercise exr:resl-zn-over-z {level=1}
-Show that the sequence $0 \to \mathbb{Z}/n \to \mathbb{Q}/\mathbb{Z} \xrightarrow{n} \mathbb{Q}/\mathbb{Z} \to 0$ of @ex:resl-z-injective is exact for $n \geq 1$. Apply $\operatorname{Hom}(\mathbb{Z}/m, -)$ to the two injective terms, and find the cohomology.
+Show that the sequence $0 \to \mathbb{Z}/n \to \mathbb{Q}/\mathbb{Z} \xrightarrow{n} \mathbb{Q}/\mathbb{Z} \to 0$ of @ex:resl-z-injective is exact for $n \geq 1$. For $m \geq 1$ apply $\operatorname{Hom}(\mathbb{Z}/m, -)$ to the two injective terms, and find the cohomology.
 :::
 
 ::: exercise exr:resl-lift-three {level=1}

@@ -54,7 +54,7 @@ Let $I$ and $J$ be complexes of injective objects that are bounded below. Then e
 :::
 
 ::: proof
-The cone $E$ of $f$ has the terms $I^{i+1} \oplus J^i$. They are injective, and $E$ is bounded below. By @lem:chcx-row-cone $E$ is acyclic, so its identity is homotopic to $0$ by @lem:resl-acyclic-maps. Hence $E$ is contractible, and $f$ is a homotopy equivalence (@thm:lexh-cone-contractible).
+The cone $E$ of $f$ has the terms $I^{i+1} \oplus J^i$. They are injective, and $E$ is bounded below. By @cor:lexh-cone-qis $E$ is acyclic, so its identity is homotopic to $0$ by @lem:resl-acyclic-maps. Hence $E$ is contractible, and $f$ is a homotopy equivalence (@thm:lexh-cone-contractible).
 :::
 
 ::: proposition prop:resl-qis-hom (Maps into a complex of injective objects)
@@ -62,7 +62,7 @@ Let $s\colon A \to B$ be a quasi-isomorphism of complexes, and let $I$ be a comp
 :::
 
 ::: proof
-The long exact sequence of homotopy classes for the cone $E$ of $s$ (@cor:lexh-hom-sequence) has the given map between $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(E, I)$ and $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(E, I[1])$. The cone $E$ is acyclic (@lem:chcx-row-cone), so both groups are $0$ by @lem:resl-acyclic-maps.
+The long exact sequence of homotopy classes for the cone $E$ of $s$ (@cor:lexh-hom-sequence) has the given map between $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(E, I)$ and $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(E, I[1])$. The cone $E$ is acyclic (@cor:lexh-cone-qis), so both groups are $0$ by @lem:resl-acyclic-maps.
 :::
 
 Now let $u\colon C \to I$ and $u'\colon C \to I'$ be two quasi-isomorphisms to bounded below complexes of injective objects. The proposition gives one class $g\colon I \to I'$ in $\mathsf{K}(\mathcal{A})$ with $gu = u'$, and it is an isomorphism in $\mathsf{K}(\mathcal{A})$. A morphism $C \to C'$ gives in the same way one class $I \to I'$. Chapter 11 builds the derived category from these two facts.

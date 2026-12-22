@@ -76,10 +76,10 @@ Two lifts of the identity of $k$ over $R = k[x]$, from the short resolution to t
 :::
 
 ::: algorithm alg:resl-lift (Lift of a map and homotopy between two lifts)
-Input: over a finite dimensional algebra over a finite field, a complex $P$ of free modules of finite rank and a resolution $Q$ of $N$ by such modules. Further, maps $\varphi_0$ and $\varphi'_0$ on $P_0$ that lift the same $f\colon M \to N$. Output: lifts $\varphi$ and $\varphi'$ in all degrees, and a homotopy $s$ from $\varphi'$ to $\varphi$.
+Input: over a finite dimensional algebra over a finite field, a complex $P$ of free modules of finite rank and a resolution $Q$ of $N$ by such modules. Further, maps $\varphi_0$ and $\varphi'_0$ on $P_0$ that lift the same $f\colon M \to N$, and a last degree $L$. Output: lifts $\varphi$ and $\varphi'$ in the degrees $n \leq L$, and a homotopy $s$ from $\varphi'$ to $\varphi$ in the degrees $n < L$.
 
-1. For $n = 1, 2, \dots$ and each basis element $e$ of $P_n$ solve $d(y) = \varphi_{n-1}(d(e))$ in $Q_n$, and put $\varphi_n(e) = y$. Find $\varphi'$ in the same way.
-2. For $n = 0, 1, \dots$ and each basis element $e$ of $P_n$ solve $d(y) = \varphi_n(e) - \varphi'_n(e) - s_{n-1}(d(e))$ in $Q_{n+1}$, and put $s_n(e) = y$.
+1. For $n = 1, \dots, L$ and each basis element $e$ of $P_n$ solve $d(y) = \varphi_{n-1}(d(e))$ in $Q_n$, and put $\varphi_n(e) = y$. Find $\varphi'$ in the same way.
+2. For $n = 0, \dots, L - 1$ and each basis element $e$ of $P_n$ solve $d(y) = \varphi_n(e) - \varphi'_n(e) - s_{n-1}(d(e))$ in $Q_{n+1}$, and put $s_n(e) = y$.
 :::
 
 In `examples/A10/resl` step 2 is a loop over the maps `t[n]` $= \varphi_n - \varphi'_n$.
