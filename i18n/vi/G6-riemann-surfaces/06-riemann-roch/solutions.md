@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G6-riemann-surfaces/06-riemann-roch/solutions.md
-source_hash: "59ba661b"
+source_hash: "a68992ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Các hàm $(z - a)^{-k}$ với $0 \leq k \leq n$ nằm trong $L(n [a])$. Chúng 
 
 ::: solution exr:rroc-genus-one-degree-two
 1. Theo @prop:rroc-large-degree, $l(p + q) = 2$, nên $L(p + q)$ chứa một hàm khác hằng $f$. Các cực điểm của nó bị chặn bởi $p + q$. Nếu nó chỉ có một cực điểm, cấp $1$, thì $g = 0$ theo @cor:brc-simple-pole. Vậy ước các cực điểm là $p + q$, và $f$ có bậc $2$.
-2. Theo công thức Riemann-Hurwitz, $0 = 2 \cdot (-2) + b$. Mỗi điểm phân nhánh có bội $2$, nên có $b = 4$ điểm như vậy. Trên một xuyến với $p = q = 0$, hàm đó là $a \wp + b$ với $a \neq 0$, và các điểm phân nhánh là bốn điểm có cấp nhiều nhất $2$.
+2. Theo công thức Riemann-Hurwitz, $0 = 2 \cdot (-2) + b$. Mỗi điểm phân nhánh có bội $2$, nên có $b = 4$ điểm như vậy. Trên một xuyến với $p = q = 0$, hàm đó là $a \wp + c$ với $a \neq 0$, và các điểm phân nhánh là bốn điểm có cấp nhiều nhất $2$.
 :::
 
 ::: solution exr:rroc-degree-one
