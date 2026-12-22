@@ -66,7 +66,7 @@ $$ \deg(\varphi - 1) = \deg \varphi + \deg(-1) + B(\varphi, -1) = q + 1 - B(\var
 Do đó $a = q + 1 - \#E(\mathbb{F}_q) = B(\varphi, 1)$. Bây giờ @eq:ecff-cauchy-schwarz với $\psi = \varphi$ và $\chi = 1$ cho $a^2 \le 4q \cdot 1$.
 :::
 
-Đây là **cận Hasse**. Với $q = p$ nguyên tố, bất đẳng thức là chặt, vì $a^2 = 4p$ sẽ khiến $4p$ là một số chính phương. Với $q = p^2$, dấu bằng có thể xảy ra. Đường cong $y^2 = x^3 - x$ có 16 điểm trên $\mathbb{F}_9$, nên $a = 10 - 16 = -6 = -2\sqrt{9}$.
+Đây là **cận Hasse**. Với $q = p$ nguyên tố, bất đẳng thức là ngặt, vì $a^2 = 4p$ sẽ khiến $4p$ là một số chính phương. Với $q = p^2$, dấu bằng có thể xảy ra. Đường cong $y^2 = x^3 - x$ có 16 điểm trên $\mathbb{F}_9$, nên $a = 10 - 16 = -6 = -2\sqrt{9}$.
 
 Chứng minh này cũng cho biết $a$ là gì. Vì $a = B(\varphi, 1)$, công thức của @lem:ecff-quadratic cho bổ đề tiếp theo.
 

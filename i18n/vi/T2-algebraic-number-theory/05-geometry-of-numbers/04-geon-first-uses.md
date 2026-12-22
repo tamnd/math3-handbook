@@ -41,7 +41,7 @@ Cho $L_i(x) = \sum_j a_{ij}x_j$ với $i = 1, \dots, n$ là các dạng tuyến 
 $$ \lvert L_1(x) \rvert \leq c_1, \qquad \lvert L_i(x) \rvert < c_i \quad (i = 2, \dots, n) . $$
 :::
 
-Đây là **định lý Minkowski về các dạng tuyến tính**. Tập mọi $x \in \mathbb{R}^n$ với $\lvert L_i(x) \rvert \leq c_i$ với mọi $i$ là một hình hộp có thể tích $2^nc_1 \cdots c_n/\lvert D \rvert \geq 2^n$. Vậy @cor:geon-compact cho khẳng định với dấu $\leq$ ở mọi chỗ. Để được bất đẳng thức chặt ở mọi chỗ trừ một chỗ, cần thêm một bước nữa, và đó là @exr:geon-linear-forms. Không thể chặt ở mọi chỗ, như các dạng $L_i(x) = x_i$ với $c_i = 1$ cho thấy.
+Đây là **định lý Minkowski về các dạng tuyến tính**. Tập mọi $x \in \mathbb{R}^n$ với $\lvert L_i(x) \rvert \leq c_i$ với mọi $i$ là một hình hộp có thể tích $2^nc_1 \cdots c_n/\lvert D \rvert \geq 2^n$. Vậy @cor:geon-compact cho khẳng định với dấu $\leq$ ở mọi chỗ. Để được bất đẳng thức ngặt ở mọi chỗ trừ một chỗ, cần thêm một bước nữa, và đó là @exr:geon-linear-forms. Không thể ngặt ở mọi chỗ, như các dạng $L_i(x) = x_i$ với $c_i = 1$ cho thấy.
 
 Định lý Dirichlet về xấp xỉ (T1, @prop:cfr-dirichlet) suy ra ngay. T1 chứng minh nó bằng nguyên lý chuồng bồ câu hoặc liên phân số, cho một số. Phương pháp của mục này xử lý nhiều số cùng một lúc.
 

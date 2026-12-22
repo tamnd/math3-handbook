@@ -14,7 +14,7 @@ $$ H_D(x) = \prod_f \big(x - j(\tau_f)\big) , $$
 tích lấy trên $h(D)$ dạng rút gọn nguyên thủy $f$ có biệt thức $D$.
 :::
 
-Vậy $H_D$ là đa thức đơn khởi bậc $h(D)$, và các nghiệm của nó là các môđun kỳ dị có biệt thức $D$. Chẳng hạn $H_{-3}(x) = x$, $H_{-4}(x) = x - 1728$ và $H_{-7}(x) = x + 3375$.
+Vậy $H_D$ là đa thức monic bậc $h(D)$, và các nghiệm của nó là các môđun kỳ dị có biệt thức $D$. Chẳng hạn $H_{-3}(x) = x$, $H_{-4}(x) = x - 1728$ và $H_{-7}(x) = x + 3375$.
 
 ::: theorem thm:cmul-integrality (Tính nguyên của các môđun kỳ dị)
 Với mỗi $D < 0$ thỏa $D \equiv 0, 1 \pmod 4$, đa thức $H_D(x)$ có các hệ số nguyên và bất khả quy trên $\mathbb{Q}$. Vậy mỗi môđun kỳ dị $j(\tau_f)$ là một số nguyên đại số bậc $h(D)$.

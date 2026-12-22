@@ -28,7 +28,7 @@ Bước đi rho của @ex:eccr-rho, xuất phát từ $R_0 = G$. Phần đuôi c
 
 Phần đuôi và vòng lặp dài bao nhiêu? Với một bước đi cho bởi một ánh xạ ngẫu nhiên, câu trả lời là khoảng $\sqrt{n}$.
 
-::: theorem thm:eccr-rho-bound (Độ dài của một bước đi ngẫu nhiên)
+::: theorem thm:eccr-rho-bound (Độ dài của một bước ngẫu nhiên)
 Cho $S$ là một tập có $n$ phần tử và $x_0 \in S$. Chọn một ánh xạ $f : S \to S$ một cách ngẫu nhiên đều trong số tất cả $n^n$ ánh xạ, và cho $T$ là số các số hạng phân biệt của $x_0, f(x_0), f(f(x_0)), \dots$. Khi đó
 $$ \mathbb{E}[T] = \sum_{k=1}^{n} \prod_{i=1}^{k-1} \left(1 - \frac{i}{n}\right) = \sqrt{\frac{\pi n}{2}} + O(1) . $$
 :::

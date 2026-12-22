@@ -22,7 +22,7 @@ Chương 5 biến @sec:mord-weak thành một phương pháp tính hạng, với
 
 [@silvermantate2015, Chapter 3] chứng minh định lý Mordell với cùng phép xuống thang và cùng đẳng giống bậc 2. [@silverman2009, Chapter VIII] chứng minh định lý Mordell-Weil yếu trên các trường số (Section VIII.1), định lý Mordell-Weil (Section VIII.6), và các tính chất của độ cao chính tắc (Section VIII.9).
 
-Trong Mathlib [@mathlib2026], `AddCommGroup.fg_of_descent` và `AddCommGroup.fg_of_descent'` là các phiên bản của @thm:mord-descent. Độ cao ngây thơ của một điểm là `WeierstrassCurve.Affine.Point.naiveHeight`, tính chất hữu hạn của nó là `WeierstrassCurve.Affine.finite_naiveHeight_le`, và `WeierstrassCurve.Affine.approx_parallelogram_law` là luật hình bình hành xấp xỉ được dùng trong phần (d) của @prop:mord-canonical-quadratic.
+Trong Mathlib [@mathlib2026], `AddCommGroup.fg_of_descent` và `AddCommGroup.fg_of_descent'` là các phiên bản của @thm:mord-descent. Độ cao ngây thơ của một điểm là `WeierstrassCurve.Affine.Point.naiveHeight`, tính chất hữu hạn của nó là `WeierstrassCurve.Affine.finite_naiveHeight_le`, và `WeierstrassCurve.Affine.approx_parallelogram_law` là đẳng thức hình bình hành xấp xỉ được dùng trong phần (d) của @prop:mord-canonical-quadratic.
 
 ## Liên kết
 
