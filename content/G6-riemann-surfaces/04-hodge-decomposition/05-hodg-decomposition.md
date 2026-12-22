@@ -110,12 +110,50 @@ Input: a surface glued from squares, given by the bottom and left edge of each s
 3. Compute the rank $r$ of $M$ by elimination with exact fractions. Return $N_1 - r$.
 :::
 
-LISTING-HODGE
+```go file=examples/G6/harmonic/harmonic.go region=hodge
+// HarmonicDim returns the dimension of the space of the discrete harmonic
+// 1-forms: the number of edges minus the rank of d_1 stacked on the
+// transpose of d_0.
+func HarmonicDim(s Surface) (int, error) {
+    m := make([][]*big.Rat, len(s.Squares)+s.Vertices)
+    for i := range m {
+        m[i] = make([]*big.Rat, len(s.Edges))
+        for e := range m[i] {
+            m[i][e] = new(big.Rat)
+        }
+    }
+    add := func(row, e int, v int64) {
+        m[row][e].Add(m[row][e], big.NewRat(v, 1))
+    }
+    for i, sq := range s.Squares {
+        sum := make([]int, s.Vertices) // d_0^T applied to row i of d_1
+        for _, k := range sq {
+            e, sign := k, 1
+            if k < 0 {
+                e, sign = ^k, -1
+            }
+            add(i, e, int64(sign))
+            sum[s.Edges[e][1]] += sign
+            sum[s.Edges[e][0]] -= sign
+        }
+        for _, v := range sum {
+            if v != 0 {
+                return 0, fmt.Errorf("harmonic: the sides of square %d do not close up", i)
+            }
+        }
+    }
+    for e, ends := range s.Edges {
+        add(len(s.Squares)+ends[1], e, 1)
+        add(len(s.Squares)+ends[0], e, -1)
+    }
+    return len(s.Edges) - rank(m), nil
+}
+```
 
 On the $n \times n$ grid of the torus, $N_0 = N_2 = n^2$ and $N_1 = 2n^2$, so the dimension is $2n^2 - 2(n^2 - 1) = 2$. On the surface $X_{1, 1}$ of @ex:hodg-l-shape, with each unit square cut into $k^2$ squares, $N_1 = 6k^2$, $N_2 = 3k^2$ and $N_0 = 3k^2 - 2$. The dimension is $6k^2 - (3k^2 - 3) - (3k^2 - 1) = 4$. The tests of the package confirm both.
 
 ::: check chk:hodg-decomposition
 1. Find the harmonic differential in the class of $\omega = (1 + \cos 2 \pi x) \, dx + 2 \, dy$ on the square torus, and its norm.
-2. Which statement of @thm:hodg-dimension fails for the noncompact surface $\mathbb{D}$? Which holds for $\mathbb{P}^1$?
+2. Show with $dz$ that part 1 of @thm:hodg-dimension fails for the noncompact surface $\mathbb{D}$. What do the three parts say for $\mathbb{P}^1$?
 3. On the sphere glued from the six squares of a cube, compute the dimension of the discrete harmonic $1$-forms.
 :::

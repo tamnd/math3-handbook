@@ -5,7 +5,7 @@ title: Differentials with given singularities
 The projection of a bump form gives more than harmonic differentials. Start with a form that has the wanted pole at a point and is cut off away from it. It is not harmonic where it is cut off. A projection finds the correction (@fig:hodg-bump).
 
 ::: figure fig:hodg-bump {fig=g6-hodg-bump width=0.95}
-The construction for $n = 1$ on the square torus, along the horizontal line through $p$ at height $0.12$. (a) The function $\operatorname{Re}(\chi / z)$, which is $\operatorname{Re}(1/z)$ near $p$ and $0$ away from $p$. (b) The correction $\operatorname{Re} u$, a smooth function. (c) The difference is harmonic on the torus without $p$.
+The construction for $n = 1$ on the square torus, along a horizontal line at the height $0.12$ above $p$. (a) The function $\operatorname{Re}(\chi / z)$, which is $\operatorname{Re}(1/z)$ near $p$ and $0$ away from $p$. (b) The correction $\operatorname{Re} u$, a smooth function. (c) The difference is harmonic on the torus without $p$.
 :::
 
 ## Poles without residues
@@ -67,7 +67,7 @@ Level curves of the dipole function $\operatorname{Re} v = \operatorname{Re} \ze
 :::
 
 ::: example ex:hodg-third-kind-sphere (The third kind on the sphere)
-On $\mathbb{P}^1$ let $\sigma = \frac{dz}{z - p} - \frac{dz}{z - q}$ with $p, q \in \mathbb{C}$. In the chart $w = 1/z$ at $\infty$, $dz = - dw/w^2$ gives $\sigma = - \frac{(p - q) \, dw}{(1 - pw)(1 - qw)}$, so $\infty$ is not a pole. Locally $\sigma = d \log \frac{z - p}{z - q}$. The curves on which $\operatorname{Im} \log \frac{z-p}{z-q}$ is constant are the arcs of circles from $q$ to $p$ in @fig:hodg-third-kind. Along them the real part $\log |\frac{z-p}{z-q}|$ falls from $\infty$ at $q$ to $- \infty$ at $p$. This is the picture of a steady flow of a fluid from a source at $q$ to a sink at $p$.
+On $\mathbb{P}^1$ let $\sigma = \frac{dz}{z - p} - \frac{dz}{z - q}$ with $p, q \in \mathbb{C}$. In the chart $w = 1/z$ at $\infty$, $dz = - dw/w^2$ gives $\sigma = - \frac{(p - q) \, dw}{(1 - pw)(1 - qw)}$, so $\infty$ is not a pole. Locally $\sigma = d \log \frac{z - p}{z - q}$. The curves on which $\operatorname{Im} \log \frac{z-p}{z-q}$ is constant are the arcs of circles from $q$ to $p$ in @fig:hodg-third-kind. Along them the real part $\log |\frac{z-p}{z-q}|$ falls from $\infty$ at $q$ to $- \infty$ at $p$. This is the picture of a steady flow of a fluid from a source at $q$ to a sink at $p$, with minus the gradient of the real part as its velocity.
 :::
 
 ::: figure fig:hodg-third-kind {fig=g6-hodg-third-kind width=0.72}

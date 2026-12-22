@@ -70,10 +70,10 @@ with equality only for $v = u$.
 Let $w = v - u$, so $w = 0$ on the circle. Then $dw \wedge \star du = d(w \star du) - w \, d \star du = d(w \star du)$, since $u$ is harmonic. By Stokes's theorem on the closed disc, $\int_{\mathbb{D}} dw \wedge \star du = \int_{\partial \mathbb{D}} w \star du = 0$. So the mixed terms in $E(u + w)$ vanish, and $E(v) = E(u) + E(w)$. If $E(w) = 0$, then $dw = 0$, and $w$ is constant and $0$ on the circle.
 :::
 
-This is **Dirichlet's principle** for the disc: among the functions with given boundary values, the harmonic one has the least energy. For a trigonometric polynomial $g(\theta) = \sum_{|n| \le N} c_n e^{in\theta}$ the solution is the polynomial $u = \sum_{|n| \le N} c_n r^{|n|} e^{in\theta}$ in $x$ and $y$, so the proposition applies. For a merely continuous $g$ the harmonic function $u$ still exists (@thm:harm-dirichlet-disc), but its energy can be infinite. Then no function with these boundary values has finite energy, and a proof of existence by least energy cannot start.
+This is **Dirichlet's principle** for the disc: among the functions with given boundary values, the harmonic one has the least energy. For a trigonometric polynomial $g(\theta) = \sum_{|n| \le N} c_n e^{in\theta}$ the solution is the polynomial $u = \sum_{|n| \le N} c_n r^{|n|} e^{in\theta}$ in $x$ and $y$, so the proposition applies. For a merely continuous $g$ the harmonic function $u$ still exists (@thm:harm-dirichlet-disc), but its energy can be infinite. For $g(\theta) = \sum_{k \ge 1} 2^{-k} \cos(4^k \theta)$ the energy of $u$ on $|z| < r$ is $\pi \sum_k 4^k \cdot 4^{-k} r^{2 \cdot 4^k}$, which tends to $\infty$ as $r \to 1$. So the least energy is not a definition of $u$ for all continuous $g$.
 
 ::: example ex:hodg-energy (Energies of two families)
-Let $u = x^2 - y^2 = r^2 \cos 2 \theta$. Then $|\nabla u|^2 = 4 r^2$ and $E(u) = 2 \pi \int_0^1 4 r^3 \, dr = 2 \pi$. The functions $v_t = u + t (1 - r^2)$ have the same boundary values, and $E(v_t) = 2 \pi + t^2 \cdot 2 \pi \int_0^1 4 r^3 \, dr = 2 \pi (1 + t^2)$. For real $k > 0$ the function $r^k \cos 2 \theta$ has the energy
+Let $u = x^2 - y^2 = r^2 \cos 2 \theta$. Then $|\nabla u|^2 = 4 r^2$ and $E(u) = 2 \pi \int_0^1 4 r^3 \, dr = 2 \pi$. The functions $v_t = u + t (1 - r^2)$ have the same boundary values, and $E(v_t) = 2 \pi + t^2 \cdot 2 \pi \int_0^1 4 r^3 \, dr = 2 \pi (1 + t^2)$. For real $k > 0$ the function $r^k \cos 2 \theta$ is smooth away from $0$, and its energy integral is
 
 $$ \pi \int_0^1 (k^2 + 4) \, r^{2k - 1} \, dr = \pi \, \frac{k^2 + 4}{2k} . $$
 
@@ -94,12 +94,31 @@ Input: values at the boundary points of a grid of squares, and a tolerance. Outp
 3. Repeat step 2 until no value changes by more than the tolerance.
 :::
 
-LISTING-RELAX
+```go file=examples/G6/harmonic/harmonic.go region=relax
+// Relax changes the values u[i][j] at the inner points of a rectangular grid
+// until no value moves by more than tol in a sweep. The values at the
+// boundary stay. It returns the number of sweeps.
+func Relax(u [][]float64, tol float64) int {
+    for sweep := 1; ; sweep++ {
+        move := 0.0
+        for i := 1; i < len(u)-1; i++ {
+            for j := 1; j < len(u[i])-1; j++ {
+                m := (u[i-1][j] + u[i+1][j] + u[i][j-1] + u[i][j+1]) / 4
+                move = max(move, math.Abs(m-u[i][j]))
+                u[i][j] = m
+            }
+        }
+        if move <= tol {
+            return sweep
+        }
+    }
+}
+```
 
 The discrete energy is the sum of the squares of the differences along the edges. Replacing one value by the mean of its neighbours minimizes the energy in this one variable. So the energy never increases. For boundary values from $u = x$ the result is $x$ at every point, up to the tolerance.
 
 ::: check chk:hodg-functions
 1. For $g = 1$ and $n = 3$, find $V$ of @thm:hodg-functions-exist for one point $p = 0$ on a torus $\mathbb{C}/\Lambda$, and its dimension.
-2. Which pairs of consecutive orders $m$, $m + 1$ occur at $\infty$ on $y^2 = x^5 - 1$ for poles of the functions $x$, $y$ and their products?
+2. On $y^2 = x^5 - 1$ the functions $x$ and $y$ have poles of the orders $2$ and $5$ at $\infty$ and no others. Find a quotient of two monomials $x^i y^j$ with a simple zero at $\infty$.
 3. Compute the energy of $u = \operatorname{Re} z^n$ on $\mathbb{D}$.
 :::

@@ -24,7 +24,7 @@ An element of $L^2(X)$ is so far only a class of Cauchy sequences. It has no val
 
 ## Smooth forms as elements
 
-Which smooth forms define elements of $L^2(X)$? On a compact surface all of them do. On any $X$, let $\omega$ be a smooth $1$-form. The $2$-form $\omega \wedge \star \bar\omega$ is $(|P|^2 + |Q|^2) \, dx \wedge dy$ in a chart, so it is $\ge 0$. Put
+On a compact surface every smooth form is an element of $L^2(X)$. On a general $X$ the forms of finite norm are. Let $\omega$ be a smooth $1$-form. The $2$-form $\omega \wedge \star \bar\omega$ is $(|P|^2 + |Q|^2) \, dx \wedge dy$ in a chart, so it is $\ge 0$. Put
 
 $$ \| \omega \|^2 = \sup_\chi \int_X \chi \; \omega \wedge \star \bar\omega \in [0, \infty] , $$ {#eq:hodg-norm}
 
@@ -98,9 +98,11 @@ $$ \int_U \omega \wedge \star \overline{df} = - \int_U \bar f \, d \star \omega 
 :::
 
 ::: proof
-2. The product $\omega \wedge \star \eta$ is symmetric in $\omega$ and $\eta$, by the formula in a chart. So the first integrand is $d\bar f \wedge \star \omega = d(\bar f \star \omega) - \bar f \, d \star \omega$. The second is $- \omega \wedge d\bar f = d\bar f \wedge \omega = d(\bar f \omega) - \bar f \, d\omega$, since $\star \star = -1$. The forms $\bar f \star \omega$ and $\bar f \omega$ have compact support in $U$, so the integrals of $d(\bar f \star \omega)$ and $d(\bar f \omega)$ are $0$ by Stokes's theorem (@thm:stk-stokes).
-1. For $g, f \in C^\infty_c(X)$, the second formula with $\omega = dg$ gives $\langle dg, \star df \rangle = - \int_X \bar f \, d(dg) = 0$. By @eq:hodg-pairing-limit this passes to the closures.
-3. If $\omega$ is harmonic, both right sides are $0$. Conversely, let $d\omega = h \, dx \wedge dy$ near a point $p$ with $h(p) \ne 0$. For a bump function $\psi$ at $p$ with small support and $f = \psi h$, $\int \bar f \, d\omega = \int \psi |h|^2 \, dx \, dy > 0$. The same argument works for $d \star \omega$.
+*Part 2.* The product $\omega \wedge \star \eta$ is symmetric in $\omega$ and $\eta$, by the formula in a chart. So the first integrand is $d\bar f \wedge \star \omega = d(\bar f \star \omega) - \bar f \, d \star \omega$. The second is $- \omega \wedge d\bar f = d\bar f \wedge \omega = d(\bar f \omega) - \bar f \, d\omega$, since $\star \star = -1$. The forms $\bar f \star \omega$ and $\bar f \omega$ have compact support in $U$, so the integrals of $d(\bar f \star \omega)$ and $d(\bar f \omega)$ are $0$ by Stokes's theorem (@thm:stk-stokes).
+
+*Part 1.* For $g, f \in C^\infty_c(X)$, the second formula with $\omega = dg$ gives $\langle dg, \star df \rangle = - \int_X \bar f \, d(dg) = 0$. By @eq:hodg-pairing-limit this passes to the closures.
+
+*Part 3.* If $\omega$ is harmonic, both right sides are $0$. Conversely, let $d\omega = h \, dx \wedge dy$ near a point $p$ with $h(p) \ne 0$. For a bump function $\psi$ at $p$ with small support and $f = \psi h$, $\int \bar f \, d\omega = \int \psi |h|^2 \, dx \, dy > 0$. The same argument works for $d \star \omega$.
 :::
 
 The sum $E \oplus E^\star$ is closed. For if $e_n + e_n^\star$ converges, then $\| e_n - e_m \|^2 + \| e_n^\star - e_m^\star \|^2 = \| (e_n + e_n^\star) - (e_m + e_m^\star) \|^2 \to 0$, so both parts converge. Let $\mathcal{H}(X) = (E \oplus E^\star)^\perp$. By @thm:hodg-projection,
