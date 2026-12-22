@@ -26,7 +26,7 @@ Trên một trường, $M^*$ là không gian đối ngẫu và $f^*$ là ánh x�
 
 ## Song đối ngẫu
 
-Mỗi $m \in M$ cho một dạng trên $M^*$, đó là phép thế giá trị tại $m$. Ánh xạ thế giá trị là
+Mỗi $m \in M$ cho một dạng trên $M^*$, đó là phép lấy giá trị tại $m$. Ánh xạ lấy giá trị là
 $$ \mathrm{ev}_M: M \to M^{**}, \qquad \mathrm{ev}_M(m)(\varphi) = \varphi(m) , $$
 như trong @def:dual-evaluation-map. Với một không gian vectơ hữu hạn chiều, nó là một đẳng cấu (@thm:dual-double-dual). Trên $\mathbb{Z}$, nó quên phần xoắn.
 

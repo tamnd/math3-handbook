@@ -8,14 +8,14 @@ reviewed_by: ""
 
 Số $\sqrt[3]{2}$ là một nghiệm của $x^3 - 2$, và trường $\mathbb{Q}(\sqrt[3]{2})$ có cơ sở $1, \sqrt[3]{2}, \sqrt[3]{4}$ gồm ba phần tử. Số $\pi$ không là nghiệm của đa thức hữu tỉ khác không nào, và $\mathbb{Q}(\pi)$ có bậc vô hạn. Mục này chỉ ra rằng đây là hai trường hợp duy nhất, và trong trường hợp thứ nhất, một đa thức chi phối toàn bộ trường.
 
-## Ánh xạ thế giá trị
+## Ánh xạ lấy giá trị
 
-Cho $L/K$ là một mở rộng và $\alpha \in L$. Ánh xạ thế giá trị
+Cho $L/K$ là một mở rộng và $\alpha \in L$. Ánh xạ lấy giá trị
 $$ \operatorname{ev}_\alpha \colon K[x] \to L, \qquad f \mapsto f(\alpha), $$
 là một đồng cấu vành, và ảnh của nó là vành $K[\alpha]$ của @sec:fext-adjoin. Hạt nhân của nó là iđêan các đa thức triệt tiêu tại $\alpha$. Vành $K[x]$ là một miền iđêan chính (A4, @cor:ufd-polynomial-field), nên hạt nhân là $(0)$ hoặc $(m)$ với một đa thức $m$ có bậc ít nhất 1, mà ta có thể chọn là monic. @fig:fext-evaluation cho thấy ánh xạ này.
 
 ::: figure fig:fext-evaluation {fig=a5-fext-evaluation width=0.9}
-Ánh xạ thế giá trị $f \mapsto f(\alpha)$ từ $K[x]$ tới $L$ với một $\alpha$ đại số. Các đa thức triệt tiêu tại $\alpha$ tạo thành iđêan $(m)$, được tô bóng ở bên trái. Mỗi lớp $f + (m)$ được gửi tới một phần tử của ảnh $K(\alpha)$ ở bên phải, nên $K[x]/(m) \cong K(\alpha)$.
+Ánh xạ lấy giá trị $f \mapsto f(\alpha)$ từ $K[x]$ tới $L$ với một $\alpha$ đại số. Các đa thức triệt tiêu tại $\alpha$ tạo thành iđêan $(m)$, được tô bóng ở bên trái. Mỗi lớp $f + (m)$ được gửi tới một phần tử của ảnh $K(\alpha)$ ở bên phải, nên $K[x]/(m) \cong K(\alpha)$.
 :::
 
 ::: definition def:fext-algebraic (Phần tử đại số và phần tử siêu việt)

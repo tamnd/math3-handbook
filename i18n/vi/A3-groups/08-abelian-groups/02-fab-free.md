@@ -81,7 +81,7 @@ Mọi nhóm con của một nhóm abel hữu hạn sinh đều hữu hạn sinh.
 :::
 
 ::: proof
-Cho $G$ được sinh bởi $n$ phần tử, cho $\varphi \colon \mathbb{Z}^n \to G$ là ánh xạ của @prop:fab-quotient-of-zn, và cho $H \leq G$. Tạo ảnh $\varphi^{-1}(H)$ là một nhóm con của $\mathbb{Z}^n$, nên nó có một cơ sở hữu hạn theo @thm:fab-subgroup-free. Ảnh của các vectơ cơ sở sinh ra $\varphi(\varphi^{-1}(H)) = H$, vì $\varphi$ là toàn ánh.
+Cho $G$ được sinh bởi $n$ phần tử, cho $\varphi \colon \mathbb{Z}^n \to G$ là ánh xạ của @prop:fab-quotient-of-zn, và cho $H \leq G$. Nghịch ảnh $\varphi^{-1}(H)$ là một nhóm con của $\mathbb{Z}^n$, nên nó có một cơ sở hữu hạn theo @thm:fab-subgroup-free. Ảnh của các vectơ cơ sở sinh ra $\varphi(\varphi^{-1}(H)) = H$, vì $\varphi$ là toàn ánh.
 :::
 
 ::: check chk:fab-free

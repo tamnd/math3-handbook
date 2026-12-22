@@ -105,7 +105,7 @@ Vậy hạt nhân là $(1 + i)$ và $\mathbb{Z}[i]/(1 + i) \cong \mathbb{F}_2$. 
 ::: solution exr:rquo-preimage-prime
 1. Cho $P$ là nguyên tố trong $S$ và $Q = \varphi^{-1}(P)$. Nó là một iđêan theo @prop:rquo-image-preimage. Nó không phải là $R$, vì $\varphi(1) = 1 \notin P$. Nếu $ab \in Q$ thì $\varphi(a)\varphi(b) \in P$, nên $\varphi(a) \in P$ hoặc $\varphi(b) \in P$, tức là $a \in Q$ hoặc $b \in Q$.
 2. Ánh xạ $R \to S \to S/M$ là toàn ánh, với hạt nhân $\varphi^{-1}(M)$. Vậy $R/\varphi^{-1}(M) \cong S/M$, là một trường, và $\varphi^{-1}(M)$ tối đại theo @thm:rquo-prime-maximal.
-3. Phép lấy giá trị tại $i$ là một đồng cấu $\mathbb{Z}[x] \to \mathbb{Z}[i]$. Iđêan $(2 + i)$ là nguyên tố, vì $\mathbb{Z}[i]/(2 + i) \cong \mathbb{Z}/5$ là một miền nguyên. Tập đang xét là tạo ảnh của nó.
+3. Phép lấy giá trị tại $i$ là một đồng cấu $\mathbb{Z}[x] \to \mathbb{Z}[i]$. Iđêan $(2 + i)$ là nguyên tố, vì $\mathbb{Z}[i]/(2 + i) \cong \mathbb{Z}/5$ là một miền nguyên. Tập đang xét là nghịch ảnh của nó.
 :::
 
 ::: solution exr:rquo-prime-maximal-proof
@@ -138,9 +138,9 @@ Vậy $m!$ là một nghiệm của $x^2 + 1$, nên đa thức này không bất
 :::
 
 ::: solution exr:rquo-primes-zx
-1. $P \cap \mathbb{Z}$ là tạo ảnh của $P$ qua phép nhúng $\mathbb{Z} \to \mathbb{Z}[x]$, nên nó là nguyên tố theo @exr:rquo-preimage-prime.
+1. $P \cap \mathbb{Z}$ là nghịch ảnh của $P$ qua phép nhúng $\mathbb{Z} \to \mathbb{Z}[x]$, nên nó là nguyên tố theo @exr:rquo-preimage-prime.
 2. Cho $J \neq (0)$ là một iđêan và $g \in J$ là một phần tử khác không có bậc nhỏ nhất. Với $f \in J$, chia: $f = qg + r$ với $\deg r < \deg g$ hoặc $r = 0$. Khi đó $r = f - qg \in J$, nên $r = 0$ theo cách chọn $g$. Vậy $J = (g)$.
-3. $P$ chứa $(p)$, nên theo @thm:rquo-correspondence nó ứng với một iđêan nguyên tố của $\mathbb{Z}[x]/(p) \cong \mathbb{F}_p[x]$. Theo phần 2 iđêan đó là $(\bar g)$ với một $\bar g$ nào đó, mà ta lấy monic hoặc bằng không. Nếu $\bar g = 0$ thì $P = (p)$. Ngược lại $\mathbb{F}_p[x]/(\bar g)$ là một miền nguyên, nên $\bar g$ bất khả quy theo @prop:rquo-irreducible-maximal. Nâng $\bar g$ thành một đa thức monic $f$ trong $\mathbb{Z}[x]$. Khi đó $P$ là tạo ảnh của $(\bar g)$, tức là $(p, f)$. Các iđêan $(p, f)$ là tối đại theo @exr:rquo-kronecker. Iđêan $(p)$ thì không, vì $\mathbb{F}_p[x]$ không phải là một trường.
+3. $P$ chứa $(p)$, nên theo @thm:rquo-correspondence nó ứng với một iđêan nguyên tố của $\mathbb{Z}[x]/(p) \cong \mathbb{F}_p[x]$. Theo phần 2 iđêan đó là $(\bar g)$ với một $\bar g$ nào đó, mà ta lấy monic hoặc bằng không. Nếu $\bar g = 0$ thì $P = (p)$. Ngược lại $\mathbb{F}_p[x]/(\bar g)$ là một miền nguyên, nên $\bar g$ bất khả quy theo @prop:rquo-irreducible-maximal. Nâng $\bar g$ thành một đa thức monic $f$ trong $\mathbb{Z}[x]$. Khi đó $P$ là nghịch ảnh của $(\bar g)$, tức là $(p, f)$. Các iđêan $(p, f)$ là tối đại theo @exr:rquo-kronecker. Iđêan $(p)$ thì không, vì $\mathbb{F}_p[x]$ không phải là một trường.
 4. Cho $a$ là hệ số cao nhất của $f$, và cho $p$ là một số nguyên tố không chia hết $a$. Khi đó $\bar f$ có bậc ít nhất 1 trong $\mathbb{F}_p[x]$, nên nó không khả nghịch, và $\mathbb{Z}[x]/(p, f) \cong \mathbb{F}_p[x]/(\bar f)$ không phải là vành không. Vậy $(p, f)$ là iđêan thực sự. Nó chứa $P = (f)$, và nó lớn hơn, vì $p \notin P$ do $P \cap \mathbb{Z} = (0)$. Vậy $P$ không tối đại.
 :::
 

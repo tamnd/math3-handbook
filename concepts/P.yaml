@@ -2282,7 +2282,7 @@
 - id: law-of-iterated-logarithm
   term:
     en: law of the iterated logarithm
-    vi: luật logarit lặp
+    vi: luật lôgarit lặp
   forms:
     en: [laws of the iterated logarithm]
   home: P3/04-strong-law/07-slaw-uses

@@ -48,7 +48,7 @@ Cho $R$ là một miền iđêan chính và $M$ là một $R$-môđun sinh bởi
 :::
 
 ::: proof
-Cho $\pi: R^n \to M$ gửi $e_i$ đến phần tử sinh thứ $i$. Nó là toàn ánh, theo @prop:modh-quotient-of-free. Với một môđun con $L$ của $M$, tạo ảnh $\pi^{-1}(L)$ là một môđun con của $R^n$. Theo @thm:snf-submodule-free, nó có một cơ sở gồm không quá $n$ phần tử, và ảnh của chúng sinh ra $L$. Điều này chứng minh phần 1. Với phần 2, lấy $L = 0$: hạt nhân $K = \ker \pi$ có một cơ sở $c_1, \dots, c_k$ với $k \leq n$. Ma trận với các cột $c_j$ sinh ra $K$, nên nó biểu diễn $R^n / K \cong M$, và các cột của nó độc lập tuyến tính.
+Cho $\pi: R^n \to M$ gửi $e_i$ đến phần tử sinh thứ $i$. Nó là toàn ánh, theo @prop:modh-quotient-of-free. Với một môđun con $L$ của $M$, nghịch ảnh $\pi^{-1}(L)$ là một môđun con của $R^n$. Theo @thm:snf-submodule-free, nó có một cơ sở gồm không quá $n$ phần tử, và ảnh của chúng sinh ra $L$. Điều này chứng minh phần 1. Với phần 2, lấy $L = 0$: hạt nhân $K = \ker \pi$ có một cơ sở $c_1, \dots, c_k$ với $k \leq n$. Ma trận với các cột $c_j$ sinh ra $K$, nên nó biểu diễn $R^n / K \cong M$, và các cột của nó độc lập tuyến tính.
 :::
 
 ::: lean prop:snf-presentation-exists

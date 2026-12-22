@@ -155,7 +155,7 @@ Số $q_n^d\,|L - p_n/q_n|$ vào khoảng $10^{d \cdot n! - (n+1)!}$. Với $n =
 
 ::: algorithm alg:aclo-liouville (Các tổng riêng của số của Liouville và sai số của chúng)
 1. $q \gets 10^{n!}$, và $p \gets \sum_{k=1}^{n} 10^{n! - k!}$, để $p/q = \sum_{k=1}^{n} 10^{-k!}$
-2. trả về $p$, $q$ và số mũ $d \cdot n! - (n+1)!$, là logarit cơ số 10 của $q^d|L - p/q|$ sai khác một thừa số nhỏ hơn 2
+2. trả về $p$, $q$ và số mũ $d \cdot n! - (n+1)!$, là lôgarit cơ số 10 của $q^d|L - p/q|$ sai khác một thừa số nhỏ hơn 2
 :::
 
 ```go file=examples/A5/transcend/transcend.go region=liouville

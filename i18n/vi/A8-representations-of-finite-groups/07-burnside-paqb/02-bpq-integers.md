@@ -40,7 +40,7 @@ Với $\alpha \in \mathbb{C}$, các khẳng định sau là tương đương.
 
 (2) kéo theo (3). Lấy $M = \mathbb{Z}[\alpha]$.
 
-(3) kéo theo (2). Cho $m_1, \dots, m_r$ sinh ra $M$, và cho $\pi: \mathbb{Z}^r \to M$ đưa $(c_i)$ tới $\sum_i c_im_i$. Vì $1 \in M$ và $\alpha M \subseteq M$, mọi lũy thừa của $\alpha$ nằm trong $M$, nên $\mathbb{Z}[\alpha] \subseteq M$. Tạo ảnh ngược $N = \pi^{-1}(\mathbb{Z}[\alpha])$ là một môđun con của $\mathbb{Z}^r$. Nó tự do với hạng hữu hạn theo A4, @thm:snf-submodule-free, vì $\mathbb{Z}$ là một miền iđêan chính. Ảnh của một cơ sở của $N$ sinh ra $\pi(N) = \mathbb{Z}[\alpha]$.
+(3) kéo theo (2). Cho $m_1, \dots, m_r$ sinh ra $M$, và cho $\pi: \mathbb{Z}^r \to M$ đưa $(c_i)$ tới $\sum_i c_im_i$. Vì $1 \in M$ và $\alpha M \subseteq M$, mọi lũy thừa của $\alpha$ nằm trong $M$, nên $\mathbb{Z}[\alpha] \subseteq M$. Nghịch ảnh ngược $N = \pi^{-1}(\mathbb{Z}[\alpha])$ là một môđun con của $\mathbb{Z}^r$. Nó tự do với hạng hữu hạn theo A4, @thm:snf-submodule-free, vì $\mathbb{Z}$ là một miền iđêan chính. Ảnh của một cơ sở của $N$ sinh ra $\pi(N) = \mathbb{Z}[\alpha]$.
 
 (2) kéo theo (1). Cho $f_1(\alpha), \dots, f_s(\alpha)$ sinh ra $\mathbb{Z}[\alpha]$, với $f_i \in \mathbb{Z}[x]$, và cho $K$ lớn hơn bậc của mỗi $f_i$. Khi đó $\alpha^K = \sum_i c_if_i(\alpha)$ với các số nguyên $c_i$. Vậy $\alpha$ là một nghiệm của $x^K - \sum_i c_if_i$, một đa thức monic với hệ số nguyên.
 :::

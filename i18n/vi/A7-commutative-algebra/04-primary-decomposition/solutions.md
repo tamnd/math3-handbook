@@ -73,7 +73,7 @@ Căn của $(x^2, y)$ chứa $x$ và $y$, và $(x^2, y) \subseteq (x, y)$, nên 
 ::: solution exr:pdec-power-not-primary
 1. Quan hệ $z^2 = xy$ đưa mỗi đơn thức về một $x^a y^b$ hoặc $x^a y^b z$ nào đó, nên các lớp này sinh ra $A$. Một bội khác không $(xy - z^2) G$ có bậc theo $z$ ít nhất là $2$, nên không tổ hợp khác không nào có bậc theo $z$ không quá $1$ nằm trong $(xy - z^2)$. Quan hệ là thuần nhất, nên $A$ được phân bậc theo bậc, và phần bậc $1$ có cơ sở $x, y, z$. Iđêan $\mathfrak{p}^2 = (x^2, xz, z^2)$ được sinh ở bậc $2$, nên nó nằm trong các phần có bậc ít nhất $2$, và $x \notin \mathfrak{p}^2$.
 2. Ta có $A/\mathfrak{p} = k[x, y, z]/(x, z, xy - z^2) = k[x, y, z]/(x, z) \cong k[y]$, và $A/(x) = k[x, y, z]/(x, z^2) \cong k[y, z]/(z^2)$.
-3. Như trong chứng minh, một phần tử $f + zg$ với $f \neq 0$ không phải là ước của không. Vậy mọi ước của không đều nằm trong $(z)$, và nó lũy linh, vì $z^2 = 0$. Vậy $(x)$ là nguyên sơ, và căn của nó là tạo ảnh ngược $(x, z) = \mathfrak{p}$ của $(z)$.
+3. Như trong chứng minh, một phần tử $f + zg$ với $f \neq 0$ không phải là ước của không. Vậy mọi ước của không đều nằm trong $(z)$, và nó lũy linh, vì $z^2 = 0$. Vậy $(x)$ là nguyên sơ, và căn của nó là nghịch ảnh ngược $(x, z) = \mathfrak{p}$ của $(z)$.
 :::
 
 ::: solution exr:pdec-staircase

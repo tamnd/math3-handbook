@@ -52,8 +52,8 @@ Chứng minh @prop:rquo-third-isomorphism. Trước hết chứng minh rằng $J
 ::: exercise exr:rquo-preimage-prime {level=2}
 Cho $\varphi : R \to S$ là một đồng cấu của các vành giao hoán.
 
-1. Chứng minh rằng tạo ảnh của một iđêan nguyên tố của $S$ là một iđêan nguyên tố của $R$.
-2. Chứng minh rằng nếu $\varphi$ là toàn ánh thì tạo ảnh của một iđêan tối đại của $S$ là một iđêan tối đại của $R$.
+1. Chứng minh rằng nghịch ảnh của một iđêan nguyên tố của $S$ là một iđêan nguyên tố của $R$.
+2. Chứng minh rằng nếu $\varphi$ là toàn ánh thì nghịch ảnh của một iđêan tối đại của $S$ là một iđêan tối đại của $R$.
 3. Dùng phần 1 để chứng minh rằng $\{f \in \mathbb{Z}[x] : f(i) \in (2 + i)\}$ là một iđêan nguyên tố của $\mathbb{Z}[x]$.
 :::
 

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một ánh xạ đi ra từ một môđun tự do có thể gửi cơ sở đến bất cứ đâu. Vì vậy, nếu $p: M \to N$ là toàn ánh và $f: F \to N$ là một ánh xạ từ một môđun tự do, thì mỗi vectơ cơ sở của $F$ có một tạo ảnh qua $p$, và khi chọn một tạo ảnh cho mỗi vectơ cơ sở, ta được một ánh xạ $g: F \to M$ với $pg = f$. Một môđun có tính chất nâng này được gọi là xạ ảnh. Môđun tự do là xạ ảnh, và @fig:proj-opening cho thấy một môđun không xạ ảnh: ánh xạ đồng nhất của $\mathbb{Z}/2$ không nâng được qua $\mathbb{Z} \to \mathbb{Z}/2$.
+Một ánh xạ đi ra từ một môđun tự do có thể gửi cơ sở đến bất cứ đâu. Vì vậy, nếu $p: M \to N$ là toàn ánh và $f: F \to N$ là một ánh xạ từ một môđun tự do, thì mỗi vectơ cơ sở của $F$ có một nghịch ảnh qua $p$, và khi chọn một nghịch ảnh cho mỗi vectơ cơ sở, ta được một ánh xạ $g: F \to M$ với $pg = f$. Một môđun có tính chất nâng này được gọi là xạ ảnh. Môđun tự do là xạ ảnh, và @fig:proj-opening cho thấy một môđun không xạ ảnh: ánh xạ đồng nhất của $\mathbb{Z}/2$ không nâng được qua $\mathbb{Z} \to \mathbb{Z}/2$.
 
 ::: figure fig:proj-opening {fig=a6-proj-opening width=0.95}
 Trái: một môđun $P$ là xạ ảnh khi mọi ánh xạ $f: P \to N$ nâng được qua mọi toàn ánh $p: M \to N$, tức là có $g: P \to M$ với $pg = f$. Phải: $\mathbb{Z}/2$ không xạ ảnh trên $\mathbb{Z}$. Ánh xạ đồng nhất của $\mathbb{Z}/2$ không có ánh xạ nâng qua phép rút gọn $\mathbb{Z} \to \mathbb{Z}/2$, vì mọi đồng cấu $\mathbb{Z}/2 \to \mathbb{Z}$ đều bằng $0$.

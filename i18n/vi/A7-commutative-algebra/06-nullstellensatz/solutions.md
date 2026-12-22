@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:nlst-jacobson
-1. Có, vì $\mathbb{Z}[1/6]$ được sinh trên $\mathbb{Z}$ bởi một phần tử. Vành $\mathbb{Z}_{(2)}[x]/(2x - 1) \cong \mathbb{Z}_{(2)}[1/2] = \mathbb{Q}$ là một trường. Tạo ảnh của iđêan tối đại $(0)$ của nó trong $\mathbb{Z}_{(2)}$ là $(0)$, và iđêan này không tối đại. Vậy $\mathbb{Z}_{(2)}$ không phải là vành Jacobson, theo phần 2 của @prop:nlst-jacobson.
+1. Có, vì $\mathbb{Z}[1/6]$ được sinh trên $\mathbb{Z}$ bởi một phần tử. Vành $\mathbb{Z}_{(2)}[x]/(2x - 1) \cong \mathbb{Z}_{(2)}[1/2] = \mathbb{Q}$ là một trường. Nghịch ảnh của iđêan tối đại $(0)$ của nó trong $\mathbb{Z}_{(2)}$ là $(0)$, và iđêan này không tối đại. Vậy $\mathbb{Z}_{(2)}$ không phải là vành Jacobson, theo phần 2 của @prop:nlst-jacobson.
 2. Chẳng hạn $(3, x^2 + 1)$ và $(2, x^3 + x + 1)$. Các đa thức này có bậc $2$ và $3$ và không có nghiệm modulo $3$ và $2$, nên chúng bất khả quy ở đó.
 3. Cho $\mathfrak{p}$ là một iđêan nguyên tố. Nó là giao của hữu hạn iđêan tối đại $\mathfrak{m}_1, \dots, \mathfrak{m}_r$, với $r \geq 1$. Khi đó $\mathfrak{m}_1 \cdots \mathfrak{m}_r \subseteq \mathfrak{p}$, nên có một $\mathfrak{m}_i \subseteq \mathfrak{p}$, và $\mathfrak{p} = \mathfrak{m}_i$.
 :::
@@ -77,7 +77,7 @@ Với $k = \mathbb{F}_2$, bước đi từ $r(a) = 0$ với mọi $a$ tới $r =
 ::: solution exr:nlst-residue-fields
 1. Nếu $B = k[b_1, \dots, b_m]$ thì các lớp của các $b_i$ sinh ra $B/\mathfrak{n}$ trên $k$. Vậy nó là một đại số afin và là một trường, và bổ đề Zariski nói rằng nó là một mở rộng hữu hạn của $k$. Nếu $k$ đóng đại số thì mở rộng này có bậc $1$.
 2. Ánh xạ $A/\varphi^{-1}(\mathfrak{n}) \to B/\mathfrak{n}$ là đơn ánh và tuyến tính trên $k$. Vậy $D = A/\varphi^{-1}(\mathfrak{n})$ là một miền nguyên hữu hạn chiều trên $k$. Cho $c \in D$ khác không. Phép nhân với $c$ là một ánh xạ tuyến tính $D \to D$, và nó là đơn ánh vì $D$ là một miền nguyên. Vậy nó là toàn ánh, và $cb = 1$ với một $b \in D$ nào đó. Do đó $D$ là một trường, và $\varphi^{-1}(\mathfrak{n})$ là tối đại.
-3. Tạo ảnh chứa $x^2 + 1$, phần tử này sinh ra một iđêan tối đại của $\mathbb{R}[x]$. Vậy tạo ảnh là $(x^2 + 1)$. Cả hai trường thặng dư đều đẳng cấu với $\mathbb{C}$.
+3. Nghịch ảnh chứa $x^2 + 1$, phần tử này sinh ra một iđêan tối đại của $\mathbb{R}[x]$. Vậy nghịch ảnh là $(x^2 + 1)$. Cả hai trường thặng dư đều đẳng cấu với $\mathbb{C}$.
 :::
 
 ::: solution exr:nlst-varieties

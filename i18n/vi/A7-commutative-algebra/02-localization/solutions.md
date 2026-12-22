@@ -101,7 +101,7 @@ Theo @eq:prsp-spec-product, các iđêan nguyên tố là $\mathfrak{p}_1 = k \t
 ::: solution exr:lclz-prime-correspondence
 Gọi $\mathfrak{p}$ là một iđêan nguyên tố với $\mathfrak{p} \cap S = \emptyset$. Nếu $a/s = b/t$ với $b \in \mathfrak{p}$ thì $u(at - bs) = 0$ với một $u \in S$ nào đó. Vậy $uta = usb \in \mathfrak{p}$ và $ut \notin \mathfrak{p}$, do đó $a \in \mathfrak{p}$. Vậy $\iota^{-1}(S^{-1}\mathfrak{p}) = \mathfrak{p}$, và $1 \notin S^{-1}\mathfrak{p}$. Nếu $(a/s)(b/t) \in S^{-1}\mathfrak{p}$ thì $ab \in \mathfrak{p}$ theo cùng lập luận đó, nên $a$ hoặc $b$ nằm trong $\mathfrak{p}$. Vậy $S^{-1}\mathfrak{p}$ là iđêan nguyên tố.
 
-Ngược lại, với một iđêan nguyên tố $\mathfrak{q}$ của $S^{-1}A$, iđêan $\iota^{-1}(\mathfrak{q})$ là nguyên tố vì nó là tạo ảnh của một iđêan nguyên tố. Nó không giao với $S$, vì mỗi $\iota(s)$ là phần tử khả nghịch và $\mathfrak{q}$ là iđêan thực sự. Và $S^{-1}\iota^{-1}(\mathfrak{q}) = \mathfrak{q}$ theo @lem:lclz-ideals. Vậy hai ánh xạ là các song ánh ngược nhau. Cả hai đều bảo toàn quan hệ bao hàm, vì phép mở rộng và phép lấy tạo ảnh đều bảo toàn quan hệ này.
+Ngược lại, với một iđêan nguyên tố $\mathfrak{q}$ của $S^{-1}A$, iđêan $\iota^{-1}(\mathfrak{q})$ là nguyên tố vì nó là nghịch ảnh của một iđêan nguyên tố. Nó không giao với $S$, vì mỗi $\iota(s)$ là phần tử khả nghịch và $\mathfrak{q}$ là iđêan thực sự. Và $S^{-1}\iota^{-1}(\mathfrak{q}) = \mathfrak{q}$ theo @lem:lclz-ideals. Vậy hai ánh xạ là các song ánh ngược nhau. Cả hai đều bảo toàn quan hệ bao hàm, vì phép mở rộng và phép lấy nghịch ảnh đều bảo toàn quan hệ này.
 :::
 
 ::: solution exr:lclz-fitting-generators
@@ -118,7 +118,7 @@ Vậy chỉ cần chứng minh điều sau. Với một vành địa phương $R
 ::: solution exr:lclz-sqrt-5
 Theo @thm:lclz-fibre, vành thớ trên $p$ là $\mathbb{F}_p[x]/(x^2 + 5)$.
 
-1. Tại $2$, ta có $x^2 + 5 \equiv (x + 1)^2$. Thớ là một điểm, tạo ảnh $(2, 1 + \sqrt{-5})$ của $(x + 1)$, và $x + 1$ là lũy linh.
+1. Tại $2$, ta có $x^2 + 5 \equiv (x + 1)^2$. Thớ là một điểm, nghịch ảnh $(2, 1 + \sqrt{-5})$ của $(x + 1)$, và $x + 1$ là lũy linh.
 2. Tại $3$, ta có $x^2 + 5 \equiv (x - 1)(x + 1)$, nên vành thớ là $\mathbb{F}_3 \times \mathbb{F}_3$, với hai điểm $(3, \sqrt{-5} \mp 1)$.
 3. Tại $5$, ta có $x^2 + 5 \equiv x^2$. Thớ là một điểm $(5, \sqrt{-5}) = (\sqrt{-5})$, vì $5 = -(\sqrt{-5})^2$, và $x$ là lũy linh.
 

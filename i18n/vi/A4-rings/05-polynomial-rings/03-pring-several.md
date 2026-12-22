@@ -24,7 +24,7 @@ Các đơn thức $x^i y^j$ hai biến như các điểm $(i, j)$ của mặt ph
 
 @fig:pring-monomials biểu diễn các đơn thức như các điểm của mặt phẳng. Có $d + 1$ đơn thức hai biến có bậc toàn phần đúng bằng $d$, và $\binom{d + 2}{2}$ đơn thức có bậc toàn phần không quá $d$. Với $n$ biến, các đơn thức là các điểm của $\{0, 1, 2, \dots\}^n$.
 
-Tính chất phổ dụng chuyển sang nhiều biến, mỗi lần một biến. Một đồng cấu $\varphi : R \to S$ vào một vành giao hoán và các phần tử $s_1, \dots, s_n$ của $S$ cho đúng một đồng cấu $R[x_1, \dots, x_n] \to S$ mở rộng $\varphi$ và gửi $x_i$ tới $s_i$. Phép thế giá trị tại một điểm $(c_1, \dots, c_n)$ của $R^n$ là trường hợp $S = R$.
+Tính chất phổ dụng chuyển sang nhiều biến, mỗi lần một biến. Một đồng cấu $\varphi : R \to S$ vào một vành giao hoán và các phần tử $s_1, \dots, s_n$ của $S$ cho đúng một đồng cấu $R[x_1, \dots, x_n] \to S$ mở rộng $\varphi$ và gửi $x_i$ tới $s_i$. Phép lấy giá trị tại một điểm $(c_1, \dots, c_n)$ của $R^n$ là trường hợp $S = R$.
 
 ## Miền nguyên và phần tử khả nghịch
 
@@ -50,7 +50,7 @@ Cho $F$ là một trường. Iđêan $(x, y)$ của $F[x, y]$ là tập các đa
 :::
 
 ::: proof
-Mọi phần tử $xg + yh$ của $(x, y)$ đều có hệ số tự do bằng $0$. Ngược lại, trong một đa thức có hệ số tự do bằng $0$, mọi đơn thức đều có $x$ hoặc $y$ làm nhân tử. Vậy nó thuộc $(x, y)$. Tập này là hạt nhân của phép thế giá trị tại $(0, 0)$, vốn là toàn ánh lên $F$. Vậy $F[x, y]/(x, y) \cong F$ là một trường, và $(x, y)$ là tối đại theo @thm:rquo-prime-maximal.
+Mọi phần tử $xg + yh$ của $(x, y)$ đều có hệ số tự do bằng $0$. Ngược lại, trong một đa thức có hệ số tự do bằng $0$, mọi đơn thức đều có $x$ hoặc $y$ làm nhân tử. Vậy nó thuộc $(x, y)$. Tập này là hạt nhân của phép lấy giá trị tại $(0, 0)$, vốn là toàn ánh lên $F$. Vậy $F[x, y]/(x, y) \cong F$ là một trường, và $(x, y)$ là tối đại theo @thm:rquo-prime-maximal.
 
 Cho $(x, y) = (h)$. Khi đó $h$ chia hết $x$, chẳng hạn $x = hk$. Các bậc toàn phần cho $\deg h + \deg k = 1$. Nếu $\deg h = 0$, thì $h$ là một hằng số khác không, nên nó khả nghịch, và $(h) = F[x, y]$. Nhưng $1$ có hệ số tự do $1$, nên $1 \notin (x, y)$. Nếu $\deg h = 1$, thì $k$ là một hằng số khác không và $h = k^{-1}x$. Khi đó $h$ chia hết $y$, chẳng hạn $y = k^{-1}x \, l$. Đặt $x = 0$: điều này cho $y = 0$ trong $F[y]$, điều này sai. Vậy không có $h$ nào như vậy.
 :::
@@ -68,7 +68,7 @@ Cùng chứng minh đó chỉ ra rằng $(2, x)$ không phải iđêan chính tr
 
 ::: example ex:pring-several (Iđêan và vành thương hai biến)
 1. Iđêan $(y - x^2)$ của $\mathbb{R}[x, y]$ là hạt nhân của ánh xạ $\mathbb{R}[x, y] \to \mathbb{R}[x]$ là đồng nhất trên $\mathbb{R}[x]$ và gửi $y$ tới $x^2$. Để thấy điều này, chia cho $y - x^2$ như một đa thức monic theo $y$ trên $\mathbb{R}[x]$ (@thm:pring-division). Số dư là một đa thức theo $x$, và nó bằng không khi $f(x, x^2) = 0$. Vậy $\mathbb{R}[x, y]/(y - x^2) \cong \mathbb{R}[x]$. Về mặt hình học, các hàm đa thức trên parabol $y = x^2$ là các đa thức theo $x$.
-2. Iđêan $(x - a, y - b)$ là hạt nhân của phép thế giá trị tại $(a, b)$, bằng cùng phép chia đó hai lần. Vậy nó là tối đại. Đây là các điểm của mặt phẳng, được đọc như các iđêan.
+2. Iđêan $(x - a, y - b)$ là hạt nhân của phép lấy giá trị tại $(a, b)$, bằng cùng phép chia đó hai lần. Vậy nó là tối đại. Đây là các điểm của mặt phẳng, được đọc như các iđêan.
 :::
 
 ::: check chk:pring-several

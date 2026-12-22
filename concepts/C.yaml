@@ -3140,7 +3140,7 @@
 - id: logarithmic-barrier
   term:
     en: logarithmic barrier
-    vi: hàm chắn logarit
+    vi: hàm chắn lôgarit
   forms:
     en: [log barrier, barrier method, barrier function]
     vi: [hàm chắn, phương pháp hàm chắn]

@@ -3702,16 +3702,16 @@
 - id: isolated-singularity
   term:
     en: isolated singularity
-    vi: điểm bất thường cô lập
+    vi: điểm kỳ dị cô lập
   forms:
     en: [isolated singularities, singularity, singularities]
-    vi: [các điểm bất thường cô lập]
+    vi: [các điểm kỳ dị cô lập]
   home: N5/05-laurent/03-laur-classification
   prerequisites: [holomorphic-function, isolated-point]
 - id: removable-singularity
   term:
     en: removable singularity
-    vi: điểm bất thường bỏ được
+    vi: điểm kỳ dị bỏ được
   forms:
     en: [removable singularities, removable]
     vi: [bỏ được]
@@ -3730,10 +3730,10 @@
 - id: essential-singularity
   term:
     en: essential singularity
-    vi: điểm bất thường cốt yếu
+    vi: điểm kỳ dị cốt yếu
   forms:
     en: [essential singularities]
-    vi: [các điểm bất thường cốt yếu]
+    vi: [các điểm kỳ dị cốt yếu]
   home: N5/05-laurent/03-laur-classification
   prerequisites: [isolated-singularity, laurent-series]
 - id: principal-part

@@ -1544,10 +1544,10 @@
 - id: evaluation-map
   term:
     en: evaluation map
-    vi: ánh xạ định giá
+    vi: ánh xạ lấy giá trị
   forms:
     en: [evaluation maps, evaluation]
-    vi: [phép định giá]
+    vi: [phép lấy giá trị]
   home: G1/12-function-spaces/04-fsp-evaluation
   prerequisites: [compact-open-topology, product-topology]
   mathlib: ContinuousEval
