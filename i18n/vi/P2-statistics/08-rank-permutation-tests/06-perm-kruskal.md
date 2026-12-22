@@ -1,7 +1,7 @@
 ---
 title: Nhiều nhóm và tương quan hạng
 source: content/P2-statistics/08-rank-permutation-tests/06-perm-kruskal.md
-source_hash: "6287b6f9"
+source_hash: "9a598724"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho nhóm $i$ có $n_i$ giá trị, với $i = 1, \dots, k$, tổng cộng $N = 
 Thống kê Kruskal-Wallis là
 $$ H = \frac{12}{N(N+1)} \sum_{i=1}^k n_i \Bigl(\bar R_i - \frac{N+1}{2}\Bigr)^2 . $$
 **Kiểm định Kruskal-Wallis** bác bỏ $H_0$ khi $H$ lớn.
+:::
+
+::: lean def:perm-kruskal-wallis
 :::
 
 Với $k = 2$, $H$ là bình phương của tổng hạng đã chuẩn hóa, $\frac{(W - E W)^2}{\operatorname{Var} W}$. Tổng quát, $H$ là một thống kê hạng, nên phân phối của nó dưới giả thuyết không là như nhau với mọi phân phối liên tục, và một chương trình có thể tính nó bằng cách hoán vị các hạng. Trung bình và giới hạn của nó đơn giản.
@@ -52,6 +55,9 @@ Với các cặp $(X_1, Y_1), \dots, (X_n, Y_n)$, [[correlation|hệ số tươn
 
 ::: definition def:perm-spearman (Các hệ số tương quan hạng của Spearman và Kendall)
 **Hệ số tương quan hạng Spearman** $\rho_s$ là hệ số tương quan của các cặp $(R_i, S_i)$. Gọi các cặp $i < j$ là cùng chiều khi $(X_i - X_j)(Y_i - Y_j) > 0$ và ngược chiều khi nó âm. Với $C$ cặp cùng chiều và $D$ cặp ngược chiều, **hệ số tau Kendall** là $\tau = \frac{C - D}{n(n-1)/2}$.
+:::
+
+::: lean def:perm-spearman
 :::
 
 Cả hai nằm trong $[-1, 1]$, và cả hai bằng 1 khi $Y$ là một hàm tăng của $X$, kể cả khi hàm đó cong. Khi không có giá trị nào bằng nhau, $\sum_i R_i = \sum_i S_i = \frac{n(n+1)}{2}$ và $\sum_i R_i^2 = \sum_i S_i^2 = \frac{n(n+1)(2n+1)}{6}$. Với $d_i = R_i - S_i$, điều này cho công thức

@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:esc-continuity
 1. In the Neumann series, whose partial sums form a Cauchy sequence in $X$.
-2. No. $L_0$ is a bounded bijection with $\lVert x \rVert \le K \lVert L_0 x \rVert$. So a Cauchy sequence in $Y$ comes from a Cauchy sequence in $X$, and it converges.
+2. No, it follows. $L_0$ is a bounded bijection with $\lVert x \rVert \le K \lVert L_0 x \rVert$. So a Cauchy sequence in $Y$ comes from a Cauchy sequence in $X$, and it converges.
 3. Yes. Take complex functions and $L_\tau u = -u'' - 20 \tau u$, and let $\tau$ go from $0$ to $1$ in the complex plane around the point $\frac{\pi^2}{20}$. On this path all $L_\tau$ have an inverse, and its norm is a continuous function on a compact set.
 4. The last coefficient of $L_t$ is $(1 - t) \cdot 0 + tc$.
 :::

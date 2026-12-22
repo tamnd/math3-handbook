@@ -34,6 +34,9 @@ Let $\gamma \colon [0, 1] \to \mathbb{C}$ be a [[path]]. An **analytic continuat
 We say that $(f_n, D_n)$ is obtained from $(f_0, D_0)$ by continuation along $\gamma$.
 :::
 
+::: lean def:gz-continuation-path
+:::
+
 The point $\gamma(s_{j+1})$ lies in $D_j$ and in $D_{j+1}$, so the two discs meet. @fig:gz-chain shows a chain. Here each element is a power series, and each disc lies inside the disc of convergence of the series at its centre.
 
 ::: figure fig:gz-chain {fig=n5-gz-chain width=0.55}

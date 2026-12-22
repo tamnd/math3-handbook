@@ -9,6 +9,9 @@ Let $Y$ be a new observation, independent of $X$ given $\theta$, with the mass o
 $$ p(y \mid x) = \int_\Theta g(y \mid \theta) \, \pi(\theta \mid x) \, d\theta . $$
 :::
 
+::: lean def:conj-predictive
+:::
+
 This is the law of $Y$ given $X = x$ under the joint law of $(\theta, X, Y)$. The rule of succession (@prop:conj-rule-of-succession) is the case of one Bernoulli trial.
 
 ::: proposition prop:conj-beta-binomial-predictive (The beta-binomial law)

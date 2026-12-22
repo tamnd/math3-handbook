@@ -1,0 +1,9 @@
+title: "Phạm trù dẫn xuất"
+budget: 30
+concepts: [derived-category, roof-morphism, k-injective-complex, hereditary-ring, t-structure, heart-of-t-structure, perfect-complex]
+figures: [a10-dcat-opening, a10-dcat-roof, a10-dcat-extension, a10-dcat-injectives, a10-dcat-telescope, a10-dcat-hereditary, a10-dcat-not-split, a10-dcat-t-structure, a10-dcat-perfect]
+sources: [hartshorne1966, beilinsonbernsteindeligne1982, spaltenstein1988, bokstedtneeman1993, weibel1994, happelreitensmalo1996, verdier1996, weibel1999, alonsojeremiassouto2000, bondalorlov2001, bondalvandenbergh2003, gelfandmanin2003, kashiwaraschapira2006, mathlib2026]
+source: content/A10-homological-algebra/12-derived-categories/chapter.yaml
+source_hash: "717194c8"
+translator: agent
+reviewed_by: ""

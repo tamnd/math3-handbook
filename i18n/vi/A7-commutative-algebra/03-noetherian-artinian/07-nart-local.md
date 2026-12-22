@@ -1,7 +1,7 @@
 ---
 title: "Vành địa phương Artin"
 source: content/A7-commutative-algebra/03-noetherian-artinian/07-nart-local.md
-source_hash: "df9192fc"
+source_hash: "5e014760"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:nart-artinian-local (Vành địa phương Artin)
 Một **vành địa phương Artin** là một vành vừa Artin vừa địa phương. Ta viết nó là $(A, \mathfrak{m}, k)$, với iđêan tối đại $\mathfrak{m}$ và trường thặng dư $k = A/\mathfrak{m}$.
+:::
+
+::: lean def:nart-artinian-local
 :::
 
 Trong một vành địa phương Artin, $\mathfrak{m}$ là iđêan nguyên tố duy nhất, theo @prop:nart-primes-maximal. Vậy $\mathfrak{m}$ là căn lũy linh, mọi phần tử của $\mathfrak{m}$ đều lũy linh, và mọi phần tử nằm ngoài $\mathfrak{m}$ đều khả nghịch.
@@ -21,6 +24,9 @@ $$ \ell(A) = \sum_{i = 0}^{n - 1} \dim_k \mathfrak{m}^i/\mathfrak{m}^{i + 1} . $
 
 ::: proof
 Áp dụng @cor:nart-artinian-radical với $r = 1$, ta được $\mathfrak{m}^n = 0$. Áp dụng chứng minh của @lem:nart-chain-length cho $\mathfrak{m}_1 = \dots = \mathfrak{m}_n = \mathfrak{m}$. Các thương của xích $A \supseteq \mathfrak{m} \supseteq \dots \supseteq \mathfrak{m}^n = 0$ là các không gian $\mathfrak{m}^i/\mathfrak{m}^{i + 1}$, hữu hạn chiều vì $A$ là Artin. Một $k$-không gian vectơ có số chiều $d$ có độ dài $d$ như một $A$-môđun, vì các $A$-môđun con của nó chính là các không gian con của nó. Độ dài cộng tính dọc theo xích (A6, @thm:flen-length-additive).
+:::
+
+::: lean prop:nart-local-length
 :::
 
 ::: example ex:nart-local-small (Các vành địa phương Artin nhỏ)
@@ -97,6 +103,9 @@ $$ \dim_k A = \sum_{i = 1}^{r} \ell(A_{\mathfrak{m}_i}) \, [A/\mathfrak{m}_i : k
 Đặc biệt, $r \le \dim_k A$.
 :::
 
+::: lean prop:nart-finite-algebra
+:::
+
 Khẳng định thứ nhất là A4, @prop:noeth-artinian-examples. Với công thức, @thm:nart-structure tách $A$ thành các vành địa phương $A_{\mathfrak{m}_i}$, với các trường thặng dư $A/\mathfrak{m}_i$. Một dãy hợp thành của $A_{\mathfrak{m}_i}$ có $\ell(A_{\mathfrak{m}_i})$ thương, mỗi thương là một bản sao của $A/\mathfrak{m}_i$. Chi tiết là @exr:nart-finite-algebra.
 
 Với $\mathbb{Q}[x]/(x^4 - 1)$, công thức trở thành $4 = 1 \cdot 1 + 1 \cdot 1 + 1 \cdot 2$. Với vành của @ex:nart-spec-eight, nó trở thành $8 = 3 \cdot 1 + 1 \cdot 1 + 2 \cdot 2$. Đây là các độ dài của @fig:nart-spec-artinian.
@@ -113,6 +122,9 @@ Với một vành Noether $A$, các điều sau tương đương.
 
 ::: proof
 Phần 1 suy ra phần 2 theo @prop:nart-primes-maximal và @prop:nart-finite-maximal. Phần 2 suy ra phần 3 theo lập luận sau @cor:nart-artinian-radical. Nếu phần 3 đúng, thì mọi điểm $\mathfrak{p}$ đều đóng, nên $V(\mathfrak{p}) = \{\mathfrak{p}\}$ theo @eq:prsp-closure-point. Không có iđêan nguyên tố nào chứa thực sự $\mathfrak{p}$, nên $\mathfrak{p}$ là tối đại. Khi đó @thm:nart-akizuki cho phần 1.
+:::
+
+::: lean cor:nart-discrete
 :::
 
 ::: figure fig:nart-map {fig=a7-nart-map width=0.95}

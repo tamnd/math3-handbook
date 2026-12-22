@@ -1,7 +1,7 @@
 ---
 title: "Thành phần cô lập và thành phần nhúng"
 source: content/A7-commutative-algebra/04-primary-decomposition/05-pdec-embedded.md
-source_hash: "f085df22"
+source_hash: "09316586"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Các căn của một phân tích tối tiểu được xác định, nhưng cá
 Cho $I = \mathfrak{q}_1 \cap \dots \cap \mathfrak{q}_r$ là một phân tích nguyên sơ tối tiểu, với $\mathfrak{p}_i = \operatorname{rad}(\mathfrak{q}_i)$. Iđêan nguyên tố $\mathfrak{p}_i$ là *cô lập* nếu không có $\mathfrak{p}_j$ nào khác nằm trong nó. Trái lại, nó là một **iđêan nguyên tố nhúng** của $I$, và $\mathfrak{q}_i$ là một *thành phần nhúng*.
 :::
 
+::: lean def:pdec-embedded-prime
+:::
+
 ::: definition def:pdec-isolated-component (Thành phần nguyên sơ cô lập)
 Trong bối cảnh của @def:pdec-embedded-prime, mảnh $\mathfrak{q}_i$ là một **thành phần nguyên sơ cô lập** của $I$ khi $\mathfrak{p}_i$ là cô lập.
+:::
+
+::: lean def:pdec-isolated-component
 :::
 
 Theo @thm:pdec-first-uniqueness, việc iđêan nguyên tố nào cô lập và iđêan nào nhúng chỉ phụ thuộc vào $I$. @thm:pdec-second-uniqueness sẽ chứng tỏ điều tương tự cho các thành phần cô lập. Các iđêan nguyên tố cô lập có một mô tả hoàn toàn không nhắc tới phân tích.
@@ -26,6 +32,9 @@ Nếu $I$ có một phân tích nguyên sơ tối tiểu thì các iđêan nguy�
 
 ::: proof
 Mỗi $\mathfrak{p}_i$ chứa $I$. Một iđêan nguyên tố $\mathfrak{p} \supseteq I$ chứa tích $\mathfrak{q}_1 \cdots \mathfrak{q}_r \subseteq I$, nên nó chứa một $\mathfrak{q}_i$ nào đó, do đó chứa $\mathfrak{p}_i = \operatorname{rad}(\mathfrak{q}_i)$. Vậy mọi iđêan nguyên tố trên $I$ đều chứa một $\mathfrak{p}_i$ nào đó. Nếu $\mathfrak{p}$ tối tiểu trên $I$ thì nó bằng $\mathfrak{p}_i$ đó, và khi ấy iđêan này là cô lập. Nếu $\mathfrak{p}_i$ cô lập và $\mathfrak{p} \subseteq \mathfrak{p}_i$ là một iđêan nguyên tố trên $I$ thì $\mathfrak{p} \supseteq \mathfrak{p}_j$ với một $j$ nào đó. Vậy $\mathfrak{p}_j \subseteq \mathfrak{p}_i$, và $j = i$, nên $\mathfrak{p} = \mathfrak{p}_i$. Phần còn lại suy ra từ @cor:prsp-radical-primes và @cor:prsp-minimal-components.
+:::
+
+::: lean prop:pdec-isolated-minimal
 :::
 
 Trên một vành Noether, đây là trường hợp $M = A/I$ của @thm:pdec-ass-supp, vì các iđêan nguyên tố cô lập là các phần tử tối tiểu của $\operatorname{Ass}(A/I)$. Một iđêan căn $I \neq A$ của một vành Noether không có iđêan nguyên tố nhúng. Theo @eq:prsp-radical-minimal, nó là giao của các iđêan nguyên tố tối tiểu của nó. Đây là một phân tích nguyên sơ tối tiểu, nên các iđêan nguyên tố liên kết của nó là các iđêan nguyên tố tối tiểu.
@@ -44,6 +53,9 @@ Vậy các thành phần cô lập chỉ phụ thuộc vào $I$.
 Đặt $S = A \setminus \mathfrak{p}_i$. Với $j \neq i$, iđêan nguyên tố $\mathfrak{p}_j$ không nằm trong $\mathfrak{p}_i$, vì $\mathfrak{p}_i$ cô lập và các căn đôi một khác nhau. Chọn $s \in \mathfrak{p}_j \setminus \mathfrak{p}_i$. Một lũy thừa $s^n$ nào đó nằm trong $\mathfrak{q}_j \cap S$, nên $S^{-1}\mathfrak{q}_j = A_{\mathfrak{p}_i}$ theo @lem:lclz-ideals. Địa phương hóa bảo toàn các giao hữu hạn (@prop:lclz-operations), nên
 $$ I A_{\mathfrak{p}_i} = S^{-1}\mathfrak{q}_1 \cap \dots \cap S^{-1}\mathfrak{q}_r = S^{-1}\mathfrak{q}_i . $$
 Nếu $a/1 \in S^{-1}\mathfrak{q}_i$ thì $ta \in \mathfrak{q}_i$ với một $t \in S$ nào đó, như với @def:pdec-symbolic-power. Không lũy thừa nào của $t$ nằm trong $\mathfrak{q}_i$, nên $a \in \mathfrak{q}_i$. Do đó $\iota^{-1}(S^{-1}\mathfrak{q}_i) = \mathfrak{q}_i$. Cùng phép tính đó với $I$ thay cho $\mathfrak{q}_i$ cho dạng thứ hai của @eq:pdec-isolated.
+:::
+
+::: lean thm:pdec-second-uniqueness
 :::
 
 Chứng minh không dùng điều kiện dây chuyền nào. @exr:pdec-second-uniqueness mở rộng định lý từ một iđêan nguyên tố cô lập sang một tập các căn có tính chất: cùng với mỗi căn, tập chứa mọi căn nhỏ hơn nó. Với $I = (x^2, xy)$ và $\mathfrak{p} = (x)$, phần tử $s = y$ nằm ngoài $(x)$, và $y \cdot x = xy \in I$. Vậy $x \in \iota^{-1}(I A_{(x)})$, và @eq:pdec-isolated cho thành phần $(x)$ trong mọi phân tích.

@@ -1,7 +1,7 @@
 ---
 title: "Tránh nguyên tố và độ cao"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/02-kpit-avoidance.md
-source_hash: "937dc12c"
+source_hash: "bab0c632"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $\mathfrak{p}_1, \dots, \mathfrak{p}_n$ là các iđêan nguyên tố của 
 Ta chứng minh dạng thứ hai bằng quy nạp theo $n$. Với $n = 1$ không có gì phải chứng minh. Cho $n \ge 2$, và giả sử $I \not\subseteq \mathfrak{p}_i$ với mọi $i$. Áp dụng giả thiết quy nạp cho $n - 1$ iđêan nguyên tố khác $\mathfrak{p}_i$, ta có $a_i \in I$ không nằm trong $\mathfrak{p}_j$ nào với $j \neq i$. Nếu có một $a_i$ cũng nằm ngoài $\mathfrak{p}_i$ thì ta xong. Trái lại $a_i \in \mathfrak{p}_i$ với mọi $i$. Đặt
 $$ a = a_1 + a_2 a_3 \cdots a_n \in I . $$
 Tích $a_2 \cdots a_n$ nằm ngoài iđêan nguyên tố $\mathfrak{p}_1$, vì không thừa số nào nằm trong nó, còn $a_1 \in \mathfrak{p}_1$. Vậy $a \notin \mathfrak{p}_1$. Với $j \ge 2$, tích nằm trong $\mathfrak{p}_j$ còn $a_1$ thì không, nên $a \notin \mathfrak{p}_j$.
+:::
+
+::: lean prop:kpit-avoidance
 :::
 
 Chứng minh dùng việc các $\mathfrak{p}_i$ là nguyên tố. Với các iđêan không nguyên tố, khẳng định sai (@exr:kpit-avoidance-fails). @fig:kpit-avoidance minh họa hai trường hợp.
@@ -36,6 +39,9 @@ Chương 1 đã định nghĩa độ cao của một iđêan nguyên tố là c�
 Cho $I$ là một iđêan của một vành $A$. **Độ cao của một iđêan** $I$ là
 $$ \operatorname{ht}(I) = \inf \{ \operatorname{ht}(\mathfrak{p}) : \mathfrak{p} \text{ nguyên tố}, \ I \subseteq \mathfrak{p} \} , $$
 một số $0, 1, 2, \dots$ hoặc $\infty$. Với $I = A$ tập này rỗng, và $\operatorname{ht}(A) = \infty$.
+:::
+
+::: lean def:kpit-ideal-height
 :::
 
 Nếu $\mathfrak{p} \subseteq \mathfrak{q}$ là các iđêan nguyên tố và $\mathfrak{p} \neq \mathfrak{q}$, thì một xích kết thúc tại $\mathfrak{p}$ kéo dài được bằng $\mathfrak{q}$, nên $\operatorname{ht}(\mathfrak{p}) \le \operatorname{ht}(\mathfrak{q})$. Do đó với một iđêan nguyên tố $I$, định nghĩa cho đúng độ cao của @def:prsp-height. Theo @prop:prsp-minimal-exist, mọi iđêan nguyên tố chứa $I$ đều chứa một iđêan nguyên tố tối tiểu trên $I$. Vậy có thể lấy cận dưới đúng trên các iđêan nguyên tố tối tiểu của $I$. Với một iđêan thực sự, cận dưới đúng là giá trị nhỏ nhất, vì một tập khác rỗng các giá trị $0, 1, \dots, \infty$ có phần tử bé nhất. Trong một vành Noether chỉ có hữu hạn iđêan nguyên tố tối tiểu trên $I$ (@thm:prsp-components và các nhận xét sau nó).
@@ -104,6 +110,9 @@ $$ \operatorname{ht}(I) + \dim A/I \le \dim A . $$ {#eq:kpit-height-dim}
 
 ::: proof
 Một xích $\mathfrak{q}_0 \subsetneq \dots \subsetneq \mathfrak{q}_s$ các iđêan nguyên tố của $A/I$ đến từ một xích $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_s$ các iđêan nguyên tố của $A$ chứa $I$. Khi đó $\dim A/\mathfrak{p}_0 \ge s$ và $\operatorname{ht}(I) \le \operatorname{ht}(\mathfrak{p}_0)$. Theo @prop:prsp-height-dim, $\operatorname{ht}(I) + s \le \operatorname{ht}(\mathfrak{p}_0) + \dim A/\mathfrak{p}_0 \le \dim A$. Lấy cận trên đúng trên mọi xích.
+:::
+
+::: lean prop:kpit-height-dim
 :::
 
 Trong một miền afin $A$ trên một trường, đẳng thức xảy ra. Thật vậy, @eq:nlst-height-dim cho $\operatorname{ht}(\mathfrak{p}) = \dim A - \dim A/\mathfrak{p}$ với mọi iđêan nguyên tố. Mọi xích iđêan nguyên tố của $A/I$ bắt đầu tại một iđêan nguyên tố chứa một iđêan nguyên tố tối tiểu $\mathfrak{p}$ của $I$. Vậy $\dim A/I$ là giá trị lớn nhất của $\dim A/\mathfrak{p}$, và $\operatorname{ht}(I)$ là giá trị nhỏ nhất của $\operatorname{ht}(\mathfrak{p})$, trên các $\mathfrak{p}$ này. Trong các vành khác, bất đẳng thức có thể ngặt. Trong $A = k[x, y, z]/(xy, xz)$, iđêan tối đại $\mathfrak{m} = (x - 1, y, z)$ nằm trên đường thẳng của @ex:kpit-two-components và không nằm trên mặt phẳng. Vậy $\operatorname{ht}(\mathfrak{m}) = 1$ và $\dim A/\mathfrak{m} = 0$, trong khi $\dim A = 2$.

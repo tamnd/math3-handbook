@@ -29,6 +29,9 @@ $$ \frac{1}{2^n} \Big| \bigcap_{i=1}^{k} \mathcal{M}_i^c \Big| \ge \Big( \frac{1
 The union of the $\mathcal{M}_i$ is the complement of this intersection, so it has at most $2^n - 2^{n-k}$ sets.
 :::
 
+::: lean prop:corr-kleitman-union
+:::
+
 For $k \le n$ the bound is sharp: the families $\{S : i \in S\}$ for $i = 1, \dots, k$ have the union of the sets that meet $[k]$, which has $2^n - 2^{n-k}$ sets. For $k > n$ the bound is not an integer, and @exr:corr-kleitman-sharp finds the true maximum.
 
 ## When the hypotheses fail

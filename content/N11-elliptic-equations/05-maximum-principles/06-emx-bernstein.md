@@ -6,7 +6,7 @@ title: Bernstein's method
 
 A maximum principle bounds $u$. Can it bound $\nabla u$ too? Bernstein found an inequality for $|\nabla u|^2$ itself. For $u$ of class $C^3$
 $$ \Delta |\nabla u|^2 = 2 |D^2 u|^2 + 2 \nabla u \cdot \nabla (\Delta u) , \qquad |D^2 u|^2 = \sum_{i,j} (\partial_{ij} u)^2 . $$ {#eq:emx-bochner}
-This is the product rule: $\partial_{ii} (\partial_j u)^2 = 2 (\partial_{ij} u)^2 + 2 \, \partial_j u \, \partial_{iij} u$. If $u$ is harmonic, then $\Delta P \ge 0$. So $|\nabla u|$ takes its maximum on the boundary. The good term $2 |D^2 u|^2$ is still unused. It pays for a cutoff function, and then no information at the boundary is needed.
+This is the product rule: $\partial_{ii} (\partial_j u)^2 = 2 (\partial_{ij} u)^2 + 2 \, \partial_j u \, \partial_{iij} u$. If $u$ is harmonic, then with $P = |\nabla u|^2$ we have $\Delta P \ge 0$. So $|\nabla u|$ takes its maximum on the boundary. The good term $2 |D^2 u|^2$ is still unused. It pays for a cutoff function, and then no information at the boundary is needed.
 
 ::: proposition prop:emx-bernstein (Interior gradient bound)
 Let $f$ be of class $C^1$ on $\mathbb{R}$, and let $u$ be of class $C^3$ in the ball $B = B_R(y)$ with $-\Delta u = f(u)$ and $|u| \le M$ there. Let $F$ be the maximum of $|f|$ and $G$ the maximum of $f'_+$ on $[-M, M]$. Then

@@ -1,7 +1,7 @@
 ---
 title: "Định lý Cohen"
 source: content/A7-commutative-algebra/03-noetherian-artinian/03-nart-cohen.md
-source_hash: "35ee7bf9"
+source_hash: "f23ee8b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ P = (p_1, \dots, p_n) + a \, (P : a) , $$ {#eq:nart-cohen}
 và vế phải có hữu hạn phần tử sinh, mâu thuẫn.
 :::
 
+::: lean thm:nart-cohen
+:::
+
 @fig:nart-cohen minh họa bước thứ nhất trong $k[x_1, x_2, \dots]$. Iđêan $J_1$ của các biến có chỉ số chẵn không hữu hạn sinh, và việc thêm lần lượt từng biến có chỉ số lẻ cho một xích tăng gồm các iđêan như vậy. Hợp của xích là $\mathfrak{m} = (x_1, x_2, \dots)$, iđêan này cũng không có tập phần tử sinh hữu hạn nào. Ở đây $\mathfrak{m}$ là tối đại trong số mọi iđêan thực sự, và nó là một iđêan nguyên tố không hữu hạn sinh, đúng như định lý dự báo.
 
 ::: figure fig:nart-cohen {fig=a7-nart-cohen width=0.95}
@@ -36,6 +39,9 @@ Nếu mọi iđêan nguyên tố của $A$ đều là iđêan chính, thì mọi
 
 ::: proof
 Giả sử ngược lại, và cho $P$ là tối đại trong số các iđêan không chính, theo bổ đề Zorn như trên. Khi đó $P \neq A$. Ta chứng minh $P$ là nguyên tố, điều này mâu thuẫn với giả thiết. Giả sử $a, b \notin P$ và $ab \in P$. Iđêan $P + (a)$ lớn hơn $P$, nên $P + (a) = (c)$. Đặt $J = (P : c)$. Viết $c = p + ra$ với $p \in P$; khi đó $bc = bp + rab \in P$, nên $J$ chứa $P$ và $b$. Vậy $J$ lớn hơn $P$ và $J = (d)$. Ta khẳng định $P = cJ$. Ở đây $cJ \subseteq P$ theo định nghĩa của $J$. Nếu $x \in P \subseteq (c)$, thì $x = yc$ với $yc \in P$, nên $y \in J$ và $x \in cJ$. Vậy $P = (cd)$ là iđêan chính, mâu thuẫn. Do đó $P$ là nguyên tố.
+:::
+
+::: lean prop:nart-principal-primes
 :::
 
 Vậy một miền nguyên trong đó mọi iđêan nguyên tố đều chính là một miền iđêan chính. Trong $k[x, y]$, phép thử thất bại tại iđêan nguyên tố $(x, y)$. Nếu $(x, y) = (f)$, thì $f$ chia hết $x$ và $y$, nên $f$ là phần tử khả nghịch, trong khi $(x, y)$ là iđêan thực sự.

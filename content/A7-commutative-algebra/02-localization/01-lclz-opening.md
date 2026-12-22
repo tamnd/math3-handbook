@@ -12,6 +12,9 @@ $$ \frac{a}{s} + \frac{b}{t} = \frac{at + bs}{st} , \qquad \frac{a}{s} \cdot \fr
 The map $\iota : A \to S^{-1}A$, $a \mapsto a/1$, is the canonical map.
 :::
 
+::: lean def:lclz-localization
+:::
+
 This is the localized module of A6 (@def:injf-localized-module) for $M = A$, with a product. The relation is transitive: if $u(at - bs) = 0$ and $v(bw - ct) = 0$, then
 $$ uvt(aw - cs) = vw \cdot u(at - bs) + us \cdot v(bw - ct) = 0 , $$
 and $uvt \in S$. A computation of the same form shows that the product does not depend on the choice of the pairs, and the ring axioms hold since they hold in $A$. The zero is $0/1$ and the one is $1/1$.
@@ -28,6 +31,9 @@ Let $\varphi : A \to B$ be a ring map such that $\varphi(s)$ is a unit of $B$ fo
 
 ::: proof
 If $\psi$ exists, then $\psi(a/s)\varphi(s) = \psi(a/s)\psi(s/1) = \psi(a/1) = \varphi(a)$, so $\psi$ is the given formula. It is well defined: if $u(at - bs) = 0$, then $\varphi(u)(\varphi(a)\varphi(t) - \varphi(b)\varphi(s)) = 0$. Since $\varphi(u)$, $\varphi(s)$ and $\varphi(t)$ are units, $\varphi(a)\varphi(s)^{-1} = \varphi(b)\varphi(t)^{-1}$. The formula respects sums and products, since $\varphi$ does.
+:::
+
+::: lean thm:lclz-universal
 :::
 
 So a ring with the universal property is $S^{-1}A$, up to a unique isomorphism. For example, the quotient map $\mathbb{Z}/6 \to \mathbb{Z}/3$ sends $2$ to a unit, so it factors through $S^{-1}(\mathbb{Z}/6)$, and @exr:lclz-z6 shows that the factor is an isomorphism.

@@ -1,7 +1,7 @@
 ---
 title: Một tỉ lệ
 source: content/P2-statistics/05-interval-estimation/04-cint-proportion.md
-source_hash: "4dcba510"
+source_hash: "2a64833f"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Khuyết điểm nằm ở sai số chuẩn được ước lượng. Ta giữ s
 ::: definition def:cint-wilson (Khoảng điểm Wilson)
 **Khoảng điểm Wilson** với mức $1 - \alpha$ là tập
 $$ \Bigl\{ p \in [0, 1] : \lvert \hat p - p \rvert \le z_{\alpha/2} \sqrt{\frac{p(1-p)}{n}} \Bigr\} . $$
+:::
+
+::: lean def:cint-wilson
 :::
 
 Tập này xấp xỉ là một khoảng $1 - \alpha$: với mỗi $p$ cố định, $\frac{\hat p - p}{\sqrt{p(1-p)/n}}$ hội tụ theo phân phối tới $\mathcal N(0, 1)$. Khác với đại lượng trục Wald, đại lượng trục này không cần giá trị ước lượng nào.
@@ -57,6 +60,9 @@ Khoảng thứ ba chính xác theo nghĩa độ phủ của nó ít nhất là $
 
 ::: definition def:cint-clopper-pearson (Khoảng Clopper-Pearson)
 Cho $x$ là số đếm quan sát được. Giới hạn dưới $p_L(x)$ bằng 0 nếu $x = 0$, và trong trường hợp còn lại là nghiệm $p$ của $P_p(X \ge x) = \frac\alpha2$. Giới hạn trên $p_U(x)$ bằng 1 nếu $x = n$, và trong trường hợp còn lại là nghiệm của $P_p(X \le x) = \frac\alpha2$. **Khoảng Clopper-Pearson** là $[p_L(x), p_U(x)]$.
+:::
+
+::: lean def:cint-clopper-pearson
 :::
 
 Như vậy $p_L$ là $p$ nhỏ nhất mà dưới nó một số đếm lớn bằng $x$ vẫn chưa quá hiếm, và $p_U$ cũng vậy ở phía bên kia (@fig:cint-clopper). Các nghiệm tồn tại và duy nhất, theo phần 1 của chứng minh dưới đây. Để tính toán, @prop:desc-order-statistic-cdf với các biến đều cho $P_p(X \ge k) = P(U_{(k)} \le p)$, trong đó $U_{(k)}$ có phân phối beta với các tham số $k$ và $n - k + 1$. Vậy $p_L(x)$ là phân vị $\frac\alpha2$ của phân phối beta đó, và hàm beta không đầy đủ của Chương 2 tính được nó.

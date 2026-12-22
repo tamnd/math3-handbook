@@ -12,6 +12,9 @@ $$ D_n = \sup_x |F_n(x) - F_0(x)| . $$
 The **Kolmogorov-Smirnov test** of $H_0$: "the law is $F_0$" rejects for large $D_n$.
 :::
 
+::: lean def:perm-ks
+:::
+
 By the [[glivenko-cantelli-theorem|Glivenko-Cantelli theorem]], $D_n \to 0$ almost surely under $H_0$ (@thm:desc-glivenko-cantelli). Under another law $F$, $D_n$ tends to $\sup_x |F(x) - F_0(x)| > 0$. P1 stated that the law of $D_n$ under $H_0$ does not depend on $F_0$ (@prop:sim-ks-free) and left the proof as an exercise. Here is the proof, with a formula that computes $D_n$ in $n$ steps.
 
 ::: theorem thm:perm-ks-distribution-free (The statistic is free of $F_0$)

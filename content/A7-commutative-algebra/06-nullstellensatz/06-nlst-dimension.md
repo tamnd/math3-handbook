@@ -18,6 +18,9 @@ $$ c_0 + c_1 h + \dots + c_s h^s = 0 , \qquad c_i \in k[g_1, \dots, g_d] , $$
 with $c_s \neq 0$. Choose one with $s$ as small as possible. Then $s \geq 1$. Also $c_0 \neq 0$, since otherwise we could divide by $h$ in the domain $A$. Modulo $\mathfrak{p}$ the relation says that the class of $c_0$ is $0$. But $c_0$ is a nonzero polynomial in $g_1, \dots, g_d$, and their classes are algebraically independent, a contradiction. So $e < d$.
 :::
 
+::: lean lem:nlst-dimension-drop
+:::
+
 ::: lemma lem:nlst-height-one (Primes of height one)
 Let $A$ be an affine domain over $k$ whose field of fractions has transcendence degree $d$ over $k$. Let $\mathfrak{p}$ be a prime ideal of height $1$. Then the field of fractions of $A/\mathfrak{p}$ has transcendence degree $d - 1$ over $k$.
 :::
@@ -28,6 +31,9 @@ By @prop:nlst-finite-field-normalization, $A$ is finite over a polynomial ring $
 We first show that $\mathfrak{q}$ has height $1$. If $\mathfrak{q} = (0)$, then $(0)$ and $\mathfrak{p}$ both lie over $(0)$, which @prop:intx-incomparability forbids. Suppose there is a prime $\mathfrak{q}'$ of $P$ with $(0) \subsetneq \mathfrak{q}' \subsetneq \mathfrak{q}$. The ring $P$ is a unique factorization domain (A4, @cor:pring-z-ufd), so it is integrally closed, by @prop:intx-ufd-normal. By @thm:intx-going-down there is a prime $\mathfrak{p}' \subsetneq \mathfrak{p}$ of $A$ with $\mathfrak{p}' \cap P = \mathfrak{q}'$. Then $\mathfrak{p}' \neq (0)$, which contradicts that $\mathfrak{p}$ has height $1$.
 
 The prime $\mathfrak{q}$ contains a nonzero polynomial, hence one of its irreducible factors $f$. The ideal $(f)$ is a nonzero prime inside $\mathfrak{q}$, so $\mathfrak{q} = (f)$. The polynomial $f$ is not constant. Say that $y_d$ occurs in it. A nonzero multiple of $f$ has positive degree in $y_d$, so no nonzero polynomial in $y_1, \dots, y_{d-1}$ lies in $(f)$. Thus the classes of $y_1, \dots, y_{d-1}$ in $P/\mathfrak{q}$ are algebraically independent. The transcendence degree for $P/\mathfrak{q}$ is at least $d - 1$, and by @lem:nlst-dimension-drop it is less than $d$. Finally, $A/\mathfrak{p}$ is integral over $P/\mathfrak{q}$, so its field of fractions is algebraic over that of $P/\mathfrak{q}$ and has the same transcendence degree.
+:::
+
+::: lean lem:nlst-height-one
 :::
 
 ## The theorem
@@ -46,6 +52,9 @@ Let $d = \operatorname{trdeg}_k K$, and let $\mathfrak{p}_0 \subsetneq \mathfrak
 Let the chain be maximal. We show $m = d$ by induction on $d$. If $d = 0$, then $A$ is algebraic, hence integral, over the field $k$. So $A$ is a field by @prop:intx-field, and $m = 0$. Let $d \geq 1$. We have $\mathfrak{p}_0 = (0)$. If $m = 0$, then $(0)$ is a maximal ideal and $A$ is a field. By @thm:nlst-zariski it is a finite extension of $k$, so $d = 0$, a contradiction. So $m \geq 1$, and $\mathfrak{p}_1$ has height $1$, since no prime lies strictly between $(0)$ and $\mathfrak{p}_1$. By @lem:nlst-height-one the affine domain $A/\mathfrak{p}_1$ has transcendence degree $d - 1$. The primes $\mathfrak{p}_1/\mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_m/\mathfrak{p}_1$ form a maximal chain in it. By induction $m - 1 = d - 1$.
 :::
 
+::: lean thm:nlst-dimension
+:::
+
 For an irreducible variety $X$ over an algebraically closed field, $\dim k[X]$ is the largest number of algebraically independent functions on $X$.
 
 ::: corollary cor:nlst-polynomial-dimension (Dimension of a polynomial ring)
@@ -60,6 +69,9 @@ Let $k$ be a field and $P = k[x_1, \dots, x_n]$.
 1. The field $k(x_1, \dots, x_n)$ has the transcendence basis $x_1, \dots, x_n$. A chain of primes from $(0)$ to a maximal ideal $\mathfrak{m}$, of the largest possible length, is a maximal chain of $P$, so its length is $n$.
 2. Let $\mathfrak{p}$ have height $1$. It contains an irreducible polynomial $f$, and $(0) \subsetneq (f) \subseteq \mathfrak{p}$ with $(f)$ prime. So $\mathfrak{p} = (f)$. Conversely, let $f$ be irreducible, and let $\mathfrak{q}$ be a prime with $(0) \neq \mathfrak{q} \subseteq (f)$. Then $\mathfrak{q}$ contains an irreducible $g$, and $f$ divides $g$. So $(g) = (f)$ and $\mathfrak{q} = (f)$. The dimension of $P/(f)$ follows from @lem:nlst-height-one and the theorem.
 3. By @cor:intx-dimension, $\dim A = \dim k[y_1, \dots, y_d]$, which is $d$ by part 1. By @prop:nlst-finite-field-normalization some such $d$ is at most $n$.
+:::
+
+::: lean cor:nlst-polynomial-dimension
 :::
 
 @fig:nlst-chain draws the chain of @eq:prsp-poly-chain for $n = 3$, with the variables in the order $z$, $y$, $x$.
@@ -86,6 +98,9 @@ $$ \operatorname{ht}\mathfrak{p} + \dim A/\mathfrak{p} = \dim A . $$ {#eq:nlst-h
 We prove part 2 first. Let $s$ be the length of such a chain from $\mathfrak{p}$ to $\mathfrak{q}$. Continue it by a chain from $\mathfrak{q}$ to a maximal ideal, again with no room for another prime. Modulo $\mathfrak{q}$ the added part is a maximal chain of $A/\mathfrak{q}$, so by @thm:nlst-dimension its length is $\dim A/\mathfrak{q}$. Modulo $\mathfrak{p}$ the whole chain is a maximal chain of $A/\mathfrak{p}$, of length $\dim A/\mathfrak{p}$. So $s = \dim A/\mathfrak{p} - \dim A/\mathfrak{q}$.
 
 For part 1, take a chain from $(0)$ to $\mathfrak{p}$ of length $\operatorname{ht}\mathfrak{p}$. No prime can be added to it, so part 2 gives $\operatorname{ht}\mathfrak{p} = \dim A - \dim A/\mathfrak{p}$.
+:::
+
+::: lean prop:nlst-catenary
 :::
 
 A ring in which all such chains between two given primes have the same finite length is called *catenary*. The proposition turns the inequality @eq:prsp-height-dim into an equality for affine domains.
