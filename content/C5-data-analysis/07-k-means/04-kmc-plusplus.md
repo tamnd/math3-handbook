@@ -10,6 +10,9 @@ $$ \frac{D(x_i)^2}{\sum_{l=1}^{n} D(x_l)^2} , $$ {#eq:kmc-d2}
 where $D$ refers to the centres chosen so far. This rule is called $D^2$ sampling.
 :::
 
+::: lean def:kmc-plusplus
+:::
+
 A point that is already a centre has $D = 0$, so it is never chosen twice. If all $D(x_l)$ are 0, the points are fewer than $k$ distinct ones, and a program stops. Lloyd's algorithm then starts from the $k$ seeds.
 
 ::: algorithm alg:kmc-plusplus (k-means++ seeding)
@@ -67,6 +70,9 @@ Let $A$ be a nonempty set of indices, and let $a$ be chosen uniformly from $A$. 
 ::: proof
 By @eq:kmc-pairs,
 $$ E \, \varphi_A(\{x_a\}) = \frac{1}{|A|} \sum_{a \in A} \sum_{i \in A} \lVert x_i - x_a \rVert^2 = 2 W(A) . $$
+:::
+
+::: lean lem:kmc-first-centre
 :::
 
 The second lemma says that a later centre does almost as well, though it is drawn by @eq:kmc-d2 and not uniformly. Given that $D^2$ sampling picks a point of $A$, the point is $x_a$ with the probability $D(x_a)^2 / \sum_{i \in A} D(x_i)^2$.

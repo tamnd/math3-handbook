@@ -1,0 +1,11 @@
+key: verlet1967
+type: article
+authors: [Loup Verlet]
+title: "Computer \"Experiments\" on Classical Fluids. I. Thermodynamical Properties of Lennard-Jones Molecules"
+journal: Physical Review
+volume: 159
+year: 1967
+pages: 98-103
+doi: 10.1103/PhysRev.159.98
+open: false
+note: The positions of the particles of a fluid are computed step by step from the last two positions and the forces.

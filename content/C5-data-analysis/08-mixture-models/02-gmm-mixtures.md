@@ -10,12 +10,18 @@ $$ f(x) = \sum_{j=1}^{k} \pi_j f_j(x) $$ {#eq:gmm-mixture}
 is a **finite mixture** with the components $f_j$ and the weights $\pi_j$. A **mixture model** is a family of such densities in which each $f_j$ runs through a parametric family.
 :::
 
+::: lean def:gmm-mixture
+:::
+
 A mixture is the law of a two-stage experiment. First draw a label $z \in \{1, \dots, k\}$ with $P(z = j) = \pi_j$. Then draw $x$ from $f_z$. The pair $(x, z)$ has the joint density $\pi_z f_z(x)$, and summing over $z$ gives @eq:gmm-mixture as the [[marginal-distribution|marginal density]] of $x$. The label is a **latent variable**: it is part of the model, and it is not observed.
 
 ::: definition def:gmm-gaussian-mixture (Gaussian mixture)
 A **Gaussian mixture** with $k$ components on $\mathbb{R}^p$ has the density
 $$ f(x; \theta) = \sum_{j=1}^{k} \pi_j \, f(x; \mu_j, \Sigma_j) , \qquad f(x; \mu, \Sigma) = \frac{\exp\big( -\tfrac12 (x - \mu)^{\mathsf T} \Sigma^{-1} (x - \mu) \big)}{(2\pi)^{p/2} \det(\Sigma)^{1/2}} , $$ {#eq:gmm-density}
 with the parameter $\theta = (\pi_1, \dots, \pi_k, \mu_1, \dots, \mu_k, \Sigma_1, \dots, \Sigma_k)$, where each $\mu_j \in \mathbb{R}^p$ and each $\Sigma_j$ is symmetric and [[positive-definite|positive definite]]. The family of these densities is the **Gaussian mixture model**.
+:::
+
+::: lean def:gmm-gaussian-mixture
 :::
 
 The exponent in @eq:gmm-density is $-\frac12$ times the squared [[mahalanobis-distance|Mahalanobis distance]] of $x$ from $\mu_j$ for $\Sigma_j$, as in @def:dmx-mahalanobis. The level sets of each component are ellipsoids. The model has
@@ -36,6 +42,9 @@ For every permutation $\sigma$, $f(x; \theta^\sigma) = f(x; \theta)$ for all $x$
 
 ::: proof
 The sum in @eq:gmm-density does not depend on the order of its terms, so the density is the same. The log-likelihood is a function of the density at the sample points, so it is also the same. If $\sigma \ne \tau$, there is a $j$ with $\sigma(j) \ne \tau(j)$, and then the $j$th component of $\theta^\sigma$ differs from that of $\theta^\tau$, because the pairs are distinct.
+:::
+
+::: lean prop:gmm-label-switching
 :::
 
 This is **label switching**. It does no harm to a single fit. It matters when we compare fits or average over them: component 1 of one run may be component 2 of another.
@@ -59,6 +68,9 @@ So $\ell(\theta) \ge c - p \log s$, where $c$ does not depend on $s$. As $s \to 
 For part 2, let $\Sigma$ have all eigenvalues at least $\varepsilon$. Then $\det \Sigma \ge \varepsilon^p$, since the determinant is the product of the eigenvalues, and the exponent in @eq:gmm-density is at most 0, since $\Sigma^{-1}$ is positive definite. So $f(x; \mu, \Sigma) \le (2\pi\varepsilon)^{-p/2}$. The mixture density is an average of such values with the weights $\pi_j$, so it has the same bound. Take logarithms and add over the $n$ points.
 :::
 
+::: lean thm:gmm-unbounded
+:::
+
 @fig:gmm-unbounded shows part 1 on the waits. The first wait is 80 minutes, and 13 waits are exactly 80, since the waits are recorded in whole minutes. Each of the 13 gains $-\log s$, so the curve rises by $13 \log 10 \approx 29.93$ for each factor of 10 in $s$.
 
 ::: figure fig:gmm-unbounded {fig=c5-gmm-unbounded width=0.85}
@@ -73,6 +85,9 @@ A spike on one point is a bad model of data rounded to whole minutes. We can bou
 For a mixture @eq:gmm-mixture and a point $x$ with $f(x) > 0$, the **responsibility** of component $j$ for $x$ is
 $$ \gamma_j(x) = P(z = j \mid x) = \frac{\pi_j f_j(x)}{\sum_{l=1}^{k} \pi_l f_l(x)} . $$ {#eq:gmm-responsibility}
 For a sample we write $\gamma_{ij} = \gamma_j(x_i)$, and $N_j = \sum_{i=1}^n \gamma_{ij}$ for the soft count of component $j$.
+:::
+
+::: lean def:gmm-responsibility
 :::
 
 The responsibilities of a point are at least 0 and add to 1, so they are a soft label. The label of largest responsibility is a hard cluster. Of the 299 waits, 19 have both responsibilities between 0.1 and 0.9.

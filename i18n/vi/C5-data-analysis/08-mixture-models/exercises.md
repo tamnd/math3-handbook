@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C5-data-analysis/08-mixture-models/exercises.md
-source_hash: "10e77969"
+source_hash: "50d33313"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,6 +100,9 @@ import Mathlib.Tactic.Linarith
 theorem gmm_log_le_sub_one (x : ℝ) (hx : 0 < x) : Real.log x ≤ x - 1 := by
   sorry
 ```
+:::
+
+::: lean exr:gmm-lean-log
 :::
 
 ## Cùng trao đổi
