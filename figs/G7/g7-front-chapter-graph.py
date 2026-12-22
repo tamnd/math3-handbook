@@ -11,7 +11,7 @@ every section that its sections use. Last it checks the drawing: no arrow runs t
 from mhb.figlib import FULL, figure, tint
 
 TITLES = {1: "Affine", 2: "Projective", 3: "Maps", 4: "Dimension", 5: "Smoothness", 6: "Plane curves", 7: "Bézout",
-          8: "Riemann-Roch", 9: "Blowing up", 10: "Grassmannians", 11: "The 27 lines", 12: "Gluing"}
+          8: "Divisors", 9: "Blowing up", 10: "Grassmann", 11: "The 27 lines", 12: "Gluing"}
 PARTS = {"I": [1, 2, 3], "II": [4, 5], "III": [6, 7, 8, 9], "IV": [10, 11, 12]}
 MILESTONE = {1, 2, 3, 4, 5, 10, 11}   # the chapters that hold the proof of the milestone
 
@@ -121,6 +121,7 @@ for a in BOX:   # no two boxes overlap
             assert p[2] < q[0] or q[2] < p[0] or p[3] < q[1] or q[3] < p[1], (a, b)
 FRAME = {"I": (0.0, -0.1, 4.9, 7.0), "II": (5.3, 2.6, 10.2, 7.0), "III": (10.6, 2.6, 20.2, 7.0),
          "IV": (5.3, -0.1, 25.5, 2.1)}
+LABEL_X = {"IV": XS[2] - W / 2}   # the name of Part IV stands to the right of the arrow from 5 to 10
 for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
     f = FRAME[p]
     assert all(f[0] < BOX[n][0] and BOX[n][2] < f[2] and f[1] < BOX[n][1] and BOX[n][3] < f[3] for n in chs), p
@@ -175,7 +176,7 @@ ALT = ("Twelve small boxes, one for each chapter of the book, with its number an
 def chapter_graph(c):
     for p, (x0, y0, x1, y1) in FRAME.items():
         c.rounded_rect(x0, y0, x1, y1, 0.2, color="muted", width=0.5, fill="white")
-        c.text((x0 + 0.2, y1 - 0.35), f"Part {p}", pos="right", color="accent")
+        c.text((LABEL_X.get(p, x0) + 0.2, y1 - 0.35), f"Part {p}", pos="right", color="accent")
     for n, (x0, y0, x1, y1) in BOX.items():
         core = n in MILESTONE
         c.rounded_rect(x0, y0, x1, y1, 0.15, color="accent" if core else "ink", width=0.6,
