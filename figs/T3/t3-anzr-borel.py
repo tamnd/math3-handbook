@@ -45,7 +45,8 @@ def borel(a, b):
     a.circle((0, 0), 1, color="muted", width=0.7)
     b.region([(-5.2, -3.1), (1, -3.1), (1, 3.1), (-5.2, 3.1)], k=0.85)
     b.segment((1, -3.1), (1, 3.1), color="muted", width=0.7)
-    b.axes(-5.2, 1.5, -3.1, 3.1, xlabel="", ylabel="", xticks=[-4, -2], yticks=[-2, 2], over=0.2, zero="")
+    b.axes(-5.2, 1.5, -3.1, 3.1, xlabel="", ylabel="", xticks=[-4, -2], yticks=[-2, 2], over=0.2, zero="", bare="x-2")
+    b.label((-2, 0), "-2", pos="below left", size="footnotesize", gap=4)
     b.label((1, 0), "1", pos="below right", size="footnotesize")
     for r, dash in zip(RADII, DASH, strict=True):
         a.circle((0, 0), r, color="accent", dash=dash, width=1.2)

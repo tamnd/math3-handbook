@@ -31,10 +31,10 @@ W = np.concatenate(S)
 NEAR = np.abs(W).min()
 assert 0 < NEAR < 0.01 and -0.5 < W.real.min() and W.real.max() < 2.4 and np.abs(W.imag).max() < 1.3
 assert 0.3 < S[1].real.min() and S[1].real.max() < 1.9
-ALT = ("A closed curve in the plane with several loops, almost all of it to the right of the vertical axis. The solid "
-       "part, the image of the left side of the rectangle, makes the large loops. It starts and ends each loop near the "
-       "point 0, which a cross marks. The dashed part, from the right side, stays between the real parts 0.3 and 1.9. Two "
-       "short dotted arcs join the two parts. The curve does not go around the cross.")
+ALT = ("A closed curve in the plane that turns twice around the point 1. The solid part, the image of the left side of the "
+       "rectangle, makes a smaller loop and a larger one, up to the real part 2.3. Between the two loops it passes "
+       "almost through the point 0, which a cross marks. The dashed part, from the right side, makes two loops that "
+       "stay between the real parts 0.3 and 1.9. Two short dotted arcs join the two parts.")
 
 
 @figure("t3-anzr-argument", size=(FULL * 0.75, 3.0), aspect="equal", alt=ALT)

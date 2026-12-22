@@ -33,7 +33,8 @@ def below(y):
 
 ALT = ("A bundle of 122 thin curves over the interval from one half to 1, all of them above the horizontal axis. Their "
        "values at 1 lie between 0.2 and 3. The higher curves leave the picture at the top, at the "
-       "height 3. The lowest one at the left end is thick. It is almost flat at first, at the height 0.07, and rises to 0.25 at 1. No curve touches the axis.")
+       "height 3. The lowest one at the left end is thick. It is almost flat at first, at the height 0.07, and rises to "
+       "0.25 at 1. No curve touches the axis.")
 
 
 @figure("t3-anzr-real-zeros", size=(FULL * 0.85, 2.7), aspect="auto", alt=ALT)
