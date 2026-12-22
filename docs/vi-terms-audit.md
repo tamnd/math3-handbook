@@ -2658,6 +2658,38 @@ A9 Chapter 7 (root systems) chose these words. The registry gives hệ nghiệm,
 | cuboctahedron | khối lập phương-bát diện |
 | dihedral group | nhóm nhị diện |
 
+A9 Chapter 8 (the Weyl group) chose these words. The registry gives nhóm Weyl, phép phản xạ đơn, độ dài trong nhóm Weyl, phần tử dài nhất của nhóm Weyl and số Coxeter của hệ nghiệm. "Từ" is a word in the simple reflections and "chữ cái" is a letter of it, as in Chapter 10. "Cấp" is the order of a group or of an element.
+
+| English | Vietnamese |
+|---|---|
+| inversion | nghịch thế |
+| deletion condition | điều kiện xóa |
+| to act freely / transitively | tác động tự do / bắc cầu |
+| orbit; stabilizer | quỹ đạo; nhóm con ổn định |
+| presentation of a group | phép trình bày của nhóm |
+| product of all simple reflections | tích của mọi phép phản xạ đơn |
+| exceptional types | các kiểu ngoại lệ |
+| closed chamber | buồng đóng |
+
+A9 Chapter 9 (Dynkin diagrams and the classification) chose these words. The registry gives ma trận Cartan, đồ thị Coxeter, sơ đồ Dynkin, tập chấp nhận được, nghiệm cao nhất, hệ thức Serre, định lý Serre về phần tử sinh và hệ thức, đại số Lie ngoại lệ and phân loại các đại số Lie đơn.
+
+| English | Vietnamese |
+|---|---|
+| vertex; neighbor (of a vertex) | đỉnh; đỉnh kề |
+| single / double / triple edge; multiple edge | cạnh đơn / kép / ba; cạnh bội |
+| stroke (of an edge); arrow | nét; mũi tên |
+| chain; branch; branch vertex | xích; nhánh; đỉnh rẽ nhánh |
+| center of a tree; to contract | tâm của cây; co lại |
+| renumbering | phép đánh số lại |
+| leading principal minor | định thức con chính dẫn đầu |
+| type; finite type | kiểu; kiểu hữu hạn |
+| half integer (of a coordinate) | nửa nguyên |
+| folding; to fold | phép gập; gập |
+| isomorphism theorem | định lý đẳng cấu |
+| exponents of a Weyl group | số mũ của nhóm Weyl |
+| path algebra; dimension vector | đại số đường đi; vectơ số chiều |
+| indecomposable representation | biểu diễn không phân tích được |
+
 A9 Chapter 10 (the universal enveloping algebra and the PBW theorem) chose these words. The registry gives đại số bao phổ dụng, đại số lọc, đại số phân bậc liên kết, định lý Poincaré-Birkhoff-Witt, cơ sở PBW and đại số Lie tự do.
 
 | English | Vietnamese |
@@ -2672,6 +2704,31 @@ A9 Chapter 10 (the universal enveloping algebra and the PBW theorem) chose these
 | Witt's formula; Hall basis | công thức Witt; cơ sở Hall |
 | resolution; cohomology of a Lie algebra | giải thức; đối đồng điều của đại số Lie |
 | defect of a path of swaps | độ lệch của một đường đi gồm các phép đổi chỗ |
+
+A9 Chapter 11 (highest weight modules) chose these words. The registry gives dàn trọng, trọng cơ bản, trọng trội, vectơ trọng cao nhất, môđun trọng cao nhất, môđun Verma and hàm phân hoạch Kostant. "Trội" alone is the adjective dominant.
+
+| English | Vietnamese |
+|---|---|
+| highest weight | trọng cao nhất |
+| root lattice; coset of a lattice | dàn nghiệm; lớp kề của dàn |
+| maximal submodule; irreducible quotient | môđun con tối đại; thương bất khả quy |
+| spin module; vector module | môđun spin; môđun vectơ |
+| chain of steps (between weights) | xích các bước |
+
+A9 Chapter 12 (the Weyl character formula) chose these words. The registry gives đặc trưng hình thức, vectơ Weyl, mẫu thức Weyl, đồng nhất thức mẫu thức, đặc trưng vô cùng bé, định lý Harish-Chandra, công thức Freudenthal, công thức đặc trưng Weyl and công thức số chiều Weyl.
+
+| English | Vietnamese |
+|---|---|
+| group ring of the weight lattice | vành nhóm của dàn trọng |
+| strictly dominant | trội ngặt |
+| alternating element; alternating sum | phần tử phản đối xứng; tổng đan dấu |
+| numerator; denominator | tử thức; mẫu thức |
+| shell (of weights) | lớp vỏ |
+| from the top down | từ trên xuống |
+| to act by a scalar / as a number | tác động bằng một vô hướng / như một số |
+| depth of a weight | độ sâu của một trọng |
+| recursion | công thức truy hồi |
+| maximal torus; integration formula | hình xuyến tối đại; công thức tích phân |
 
 ### 5.14 Classical mechanics (C8)
 
