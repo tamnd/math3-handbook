@@ -1,7 +1,7 @@
 ---
 title: Tính chất quỹ đạo của chuyển động Brown
 source: content/P4-stochastic-processes/11-brownian-paths/index.md
-source_hash: "9f350986"
+source_hash: "090bde6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Số gia lớn nhất lớn đến đâu? Trong một thời gian dài, quỹ đ
 
 Phần lớn các chứng minh dùng cùng ba công cụ. Các số gia trên các khoảng rời nhau thì độc lập, và điều này cho các cận dưới qua bổ đề Borel-Cantelli thứ hai. Đuôi Gauss cho các cận trên qua bổ đề thứ nhất. Cuối cùng, một biến cố chỉ phụ thuộc vào khoảnh khắc đầu tiên của quỹ đạo thì có xác suất $0$ hoặc $1$.
 
-Các ví dụ Go nêu một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go, còn các chương trình vẽ hình dùng bộ sinh của numpy. Logarit $\log$ là logarit tự nhiên.
+Logarit $\log$ là logarit tự nhiên.
 
 ## Mục tiêu
 

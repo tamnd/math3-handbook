@@ -10,8 +10,6 @@ The chapter has two kinds of tools (@fig:mixt-map). A coupling or a strong stati
 The chapter in one diagram. Each row has a tool, the bound that it gives, and the chains where the chapter uses it. The tools in blue are random times, and the tools in orange are numbers of the transition matrix. Cheeger's inequality ties the last two.
 :::
 
-The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy.
-
 ## Goals
 
 After this chapter you can:

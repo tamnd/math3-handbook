@@ -1,7 +1,7 @@
 ---
 title: Xích Markov trên không gian đếm được
 source: content/P4-stochastic-processes/02-countable-chains/index.md
-source_hash: "121f29d2"
+source_hash: "3f960191"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,8 +13,6 @@ P1, Chương 12 đã trả lời các câu hỏi như vậy cho các xích trên
 ::: figure fig:cmc-map {fig=p4-cmc-map width=1.0}
 Toàn bộ chương trong một sơ đồ. Một xích tối giản trên một tập đếm được là tạm thời hoặc hồi quy, và một xích hồi quy là hồi quy không hoặc hồi quy dương. Một xích hồi quy dương có một phân phối dừng và tuân theo định lý ergodic. Nếu nó còn không tuần hoàn thì phân phối của $X_n$ hội tụ về phân phối dừng. Ghi chú ở mỗi ô nêu điều kiện hoặc công cụ dẫn đến ô đó.
 :::
-
-Các ví dụ Go nêu một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Các chương trình vẽ hình dùng bộ sinh của numpy, nên các mẫu của chúng khác với các mẫu của các ví dụ Go.
 
 ## Mục tiêu
 
