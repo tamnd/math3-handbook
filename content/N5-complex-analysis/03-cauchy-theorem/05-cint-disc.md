@@ -47,6 +47,9 @@ $$ \oint_{\partial D} f \, dz = \iint_D \big( -v_x - u_y \big) \, dA + i \iint_D
 The integrand on the right is $i(u_x - v_y) - (v_x + u_y) = i \big( (u_x + i v_x) + i (u_y + i v_y) \big) = i (f_x + i f_y)$. This is $2i \, \partial f / \partial \bar z$. For a holomorphic $f$ the Cauchy-Riemann equations $u_x = v_y$ and $u_y = -v_x$ hold (@thm:hol-cauchy-riemann), so $\partial f / \partial \bar z = 0$.
 :::
 
+::: lean prop:cint-green
+:::
+
 For $f(z) = \bar z$ we have $\partial f / \partial \bar z = 1$, and @eq:cint-green gives $\oint_{\partial D} \bar z \, dz = 2i \operatorname{area}(D)$. For the unit disc this is the value $2\pi i$ of @ex:cint-path-dependence.
 
 Chapter 4 proves that every holomorphic function has a continuous derivative, so in the end the hypothesis of @prop:cint-green costs nothing. But that proof rests on @thm:cint-cauchy-disc, and so on Goursat's theorem.

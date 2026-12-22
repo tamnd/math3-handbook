@@ -17,6 +17,9 @@ $$ \mathbb{E}[X \mathbf{1}_B] \le \sqrt{\mathbb{E}[X^2] \, \mathbb{E}[\mathbf{1}
 We add the two bounds and get $(1 - \theta) \, \mathbb{E} X \le \sqrt{\mathbb{E}[X^2] \, \mathbb{P}(B)}$. Both sides are at least 0. We square them and divide by $\mathbb{E}[X^2] > 0$, which gives @eq:smm-paley-zygmund.
 :::
 
+::: lean thm:smm-paley-zygmund
+:::
+
 The result is the **Paley-Zygmund inequality** [@paleyzygmund1932]. With $\theta = 0$ it says
 $$ \mathbb{P}(X > 0) \ge \frac{(\mathbb{E} X)^2}{\mathbb{E}[X^2]} , \qquad \text{so} \qquad \mathbb{P}(X = 0) \le \frac{\operatorname{Var} X}{\mathbb{E}[X^2]} . $$ {#eq:smm-pz-zero}
 Since $\mathbb{E}[X^2] \ge (\mathbb{E} X)^2$, this is never worse than @eq:smm-second-moment, and it is less than 1. For the copies of $K_4$ in $G(100, p)$, it is the lower curve of @fig:smm-chebyshev, and at $c = 2$ it gives $0.371$ in place of $0.589$.

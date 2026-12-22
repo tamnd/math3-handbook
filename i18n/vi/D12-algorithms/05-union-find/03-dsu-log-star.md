@@ -1,7 +1,7 @@
 ---
 title: "Nén đường đi và cận log* n"
 source: content/D12-algorithms/05-union-find/03-dsu-log-star.md
-source_hash: "75027202"
+source_hash: "9e241dc2"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Với nén đường đi, cận của @sec:dsu-rank vẫn đúng, vì phép nén
 Đặt $\log_2^{(0)} x = x$ và $\log_2^{(i)} x = \log_2 \log_2^{(i-1)} x$, chừng nào $\log_2^{(i-1)} x > 0$. **Lôgarit lặp** của một số thực $x \geq 1$ là
 $$ \log^{*} x = \min \{ i \geq 0 : \log_2^{(i)} x \le 1 \} . $$
 Hàm tháp là $t(0) = 1$ và $t(j) = 2^{t(j-1)}$ với $j \geq 1$.
+:::
+
+::: lean def:dsu-log-star
 :::
 
 Lôgarit lặp đếm số lần phải áp dụng $\log_2$ để đưa $x$ xuống nhiều nhất bằng 1. Hàm tháp bắt đầu bằng $1, 2, 4, 16, 65536, 2^{65536}$, và $t(5)$ có 19,729 chữ số thập phân. Hai hàm này ngược nhau theo nghĩa sau: $\log^{*} x \le j$ đúng khi $x \le t(j)$. Để thấy điều này, dùng quy nạp theo $j$. Trường hợp $j = 0$ là định nghĩa. Với $x > 1$, $\log^{*} x = 1 + \log^{*}(\log_2 x)$, và $\log_2 x \le t(j - 1)$ đúng khi $x \le t(j)$.

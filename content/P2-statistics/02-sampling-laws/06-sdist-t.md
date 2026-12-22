@@ -12,6 +12,9 @@ $$ T = \frac{Z}{\sqrt{V / k}} $$
 is the **t distribution** with $k$ degrees of freedom, also called Student's $t$ law. We write $T \sim t(k)$.
 :::
 
+::: lean def:sdist-t
+:::
+
 The denominator $\sqrt{V/k}$ has the mean square $\mathbb{E}[\frac{V}{k}] = 1$, and it is close to 1 for a large $k$. For a small $k$ it is often small, and then $T$ is large.
 
 ::: proposition prop:sdist-t-density (The density of the $t$ law)

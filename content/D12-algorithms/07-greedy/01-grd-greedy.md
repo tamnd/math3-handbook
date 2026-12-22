@@ -51,6 +51,9 @@ We prove $f_{i_r} \le f_{j_r}$ by induction on $r$. For $r = 1$, the algorithm a
 The induction runs for $r = 1, \dots, m$, and it shows that $i_r$ exists for each of these $r$. So $m \le k$.
 :::
 
+::: lean thm:grd-interval-scheduling
+:::
+
 The proof shows more than the size. The greedy set finishes its $r$-th request as early as any compatible set can. This form of proof is a stays-ahead argument. We find a measure of progress, here the finish time of the $r$-th choice. Then we prove by induction that the greedy solution is ahead in this measure after each step.
 
 ## What a greedy algorithm is

@@ -1,7 +1,7 @@
 ---
 title: Tính chất giá trị trung bình
 source: content/N5-complex-analysis/08-harmonic/02-harm-mean-value.md
-source_hash: "ced58aff"
+source_hash: "ac4b145b"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Cho $E$ là tập các điểm của $U$ có một lân cận trên đó $u = M$
 2. Tập $\bar U$ compact, nên $u$ đạt giá trị lớn nhất tại một điểm $b$ nào đó. Nếu $b \in U$, phần 1 làm cho $u$ là hằng trên $U$, và do tính liên tục là hằng trên $\bar U$. Khi đó giá trị lớn nhất cũng đạt được trên $\partial U$, tập này khác rỗng vì $U$ bị chặn. Điều tương tự đúng với giá trị nhỏ nhất.
 :::
 
+::: lean thm:harm-maximum
+:::
+
 Chứng minh của phần 1 cho thấy nhiều hơn: một hàm điều hòa trên một miền mà là hằng trên một tập con mở khác rỗng thì là hằng. N2 đã chứng minh phần 2 bằng một phương pháp khác (@prop:hder-no-interior-max).
 
 ## Bài toán Dirichlet
@@ -75,6 +78,9 @@ Bài toán Dirichlet cho một miền bị chặn có nhiều nhất một nghi�
 
 ::: proof
 Cho $u_1$ và $u_2$ là các nghiệm. Khi đó $w = u_1 - u_2$ liên tục trên $\bar U$, điều hòa trên $U$ và bằng $0$ trên $\partial U$. Theo @thm:harm-maximum giá trị lớn nhất và giá trị nhỏ nhất của nó trên $\bar U$ đều bằng $0$. Vậy $w = 0$.
+:::
+
+::: lean cor:harm-uniqueness
 :::
 
 Hệ quả này cũng cho tính ổn định. Nếu $u_1$ và $u_2$ giải bài toán với các giá trị biên $g_1$ và $g_2$, thì $|u_1 - u_2| \le \max_{\partial U} |g_1 - g_2|$ trên $\bar U$. Sai số nhỏ trong các giá trị biên cho sai số nhỏ bên trong.

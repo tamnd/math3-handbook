@@ -10,6 +10,9 @@ The median, the trimmed mean, the quartiles and the MAD all start from the sorte
 Let $X_1, \ldots, X_n$ be a sample. For each outcome $\omega$, sort the numbers $X_1(\omega), \ldots, X_n(\omega)$ in increasing order, with repeated values kept, and let $X_{(k)}(\omega)$ be the $k$-th of them. The random variables $X_{(1)} \le X_{(2)} \le \cdots \le X_{(n)}$ are the **order statistics** of the sample.
 :::
 
+::: lean def:desc-order-statistics
+:::
+
 The first one is the minimum and the last one is the maximum: $X_{(1)} = \min_i X_i$ and $X_{(n)} = \max_i X_i$. Each $X_{(k)}$ is a random variable, because the event $\{X_{(k)} \le x\}$ is "at least $k$ of the $X_i$ are at most $x$", a finite union of intersections of the events $\{X_i \le x\}$ and their complements. The same description gives the law of $X_{(k)}$.
 
 ::: proposition prop:desc-order-statistic-cdf (The law of an order statistic)
@@ -42,6 +45,9 @@ A quantile of $F$ of order $p$ is a point with the share $p$ of the law at or be
 
 ::: definition def:desc-sample-quantile (Sample quantile)
 Let $0 < p \le 1$. The **sample quantile** of order $p$ is $X_{(k)}$ with $k = \lceil np \rceil$: the smallest sample value with at least the share $p$ of the sample at or below it.
+:::
+
+::: lean def:desc-sample-quantile
 :::
 
 Programs for statistics use other conventions, which interpolate between order statistics. Rob Hyndman and Yanan Fan counted nine in use [@hyndman1996]. A common one puts $x_{(k)}$ at the order $\frac{k - 1}{n - 1}$ and joins these points by straight lines:

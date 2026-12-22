@@ -1,7 +1,7 @@
 ---
 title: "Mọi cặp đỉnh"
 source: content/D12-algorithms/06-graph-algorithms/06-gra-all-pairs.md
-source_hash: "9425dd93"
+source_hash: "63a84258"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ Cho $h$ là một hàm bất kỳ từ các đỉnh vào các số thực, và �
 
 ::: proof
 Trong tổng của $w_h$ dọc theo $p = (u = v_0, \dots, v_k = v)$, mỗi $h(v_i)$ bên trong xuất hiện một lần với dấu $+$ và một lần với dấu $-$. Chỉ còn lại $h(v_0) - h(v_k)$. Mọi hành trình từ $u$ tới $v$ thay đổi cùng một lượng, nên thứ tự theo trọng số của chúng không đổi, và một hành trình đóng giữ nguyên trọng số. Đỉnh mới không có cung nào đi vào, nên nó không nằm trên chu trình nào, và $h(v)$ hữu hạn: $q$ tới được mọi đỉnh. Một hành trình ngắn nhất tới $u$ tiếp theo bởi cung $(u, v)$ là một hành trình tới $v$, nên $\delta(q, v) \le \delta(q, u) + w(u, v)$. Đây chính là $w_h(u, v) \ge 0$.
+:::
+
+::: lean prop:gra-johnson
 :::
 
 ::: algorithm alg:gra-johnson (Thuật toán Johnson)

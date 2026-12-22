@@ -22,6 +22,9 @@ A standard normal vector in $\mathbb{R}^k$ is a vector $\mathbf{Z} = (Z_1, \ldot
 A random vector $\mathbf{X}$ in $\mathbb{R}^p$ has a **multivariate normal distribution** if $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ for a vector $\boldsymbol{\mu}$ in $\mathbb{R}^p$, a $p \times k$ matrix $A$ and a standard normal vector $\mathbf{Z}$ in $\mathbb{R}^k$. With $\Sigma = AA^{\mathsf T}$, we write $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$.
 :::
 
+::: lean def:sdist-mvn
+:::
+
 By @eq:sdist-cov-rule, $\boldsymbol{\mu}$ is the mean of $\mathbf{X}$ and $\Sigma = A I_k A^{\mathsf T}$ is its covariance matrix. Many matrices $A$ give one $\Sigma$; the moment generating function shows that the law depends only on $\boldsymbol{\mu}$ and $\Sigma$. For a random vector, it is $M_{\mathbf{X}}(\mathbf{t}) = \mathbb{E}[e^{\mathbf{t}^{\mathsf T}\mathbf{X}}]$ for $\mathbf{t}$ in $\mathbb{R}^p$. Put $\mathbf{s} = A^{\mathsf T}\mathbf{t}$, so that $\mathbf{t}^{\mathsf T} A \mathbf{Z} = \mathbf{s}^{\mathsf T}\mathbf{Z} = \sum_j s_j Z_j$. The $Z_j$ are independent, and $\mathbb{E}[e^{sZ_j}] = e^{s^2/2}$ (@prop:mgf-normal), so
 $$ M_{\mathbf{X}}(\mathbf{t}) = e^{\mathbf{t}^{\mathsf T}\boldsymbol{\mu}} \prod_{j=1}^k e^{s_j^2 / 2} = \exp\Big(\mathbf{t}^{\mathsf T}\boldsymbol{\mu} + \frac12 \mathbf{t}^{\mathsf T}\Sigma\mathbf{t}\Big) , $$ {#eq:sdist-mvn-mgf}
 because $\sum_j s_j^2 = \mathbf{s}^{\mathsf T}\mathbf{s} = \mathbf{t}^{\mathsf T}AA^{\mathsf T}\mathbf{t}$. The mgf depends on $\boldsymbol{\mu}$ and $\Sigma$ only. The uniqueness theorem (@thm:mgf-uniqueness) holds for random vectors: two vectors whose mgfs are finite and equal near $\mathbf{0}$ have the same law. We use it without proof; the proof goes through characteristic functions in $\mathbb{R}^p$ [@billingsley1995]. So the law $\mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ is well defined.
@@ -38,6 +41,9 @@ In particular, each component $X_i$ is $\mathcal{N}(\mu_i, \Sigma_{ii})$, and ea
 
 ::: proof
 Write $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ with $AA^{\mathsf T} = \Sigma$. Then $B\mathbf{X} + \mathbf{c} = (B\boldsymbol{\mu} + \mathbf{c}) + (BA)\mathbf{Z}$, which has the form of @def:sdist-mvn with the matrix $BA$. Its covariance matrix is $BA(BA)^{\mathsf T} = BAA^{\mathsf T}B^{\mathsf T} = B\Sigma B^{\mathsf T}$. For the special cases, take for $B$ the row $\mathbf{e}_i^{\mathsf T}$ or the row $\mathbf{a}^{\mathsf T}$, with $\mathbf{c} = \mathbf{0}$.
+:::
+
+::: lean thm:sdist-mvn-affine
 :::
 
 The theorem says that the family is closed under affine maps, and that the parameters move by the rules of @eq:sdist-cov-rule. For $p = 1$ it is the rule that $a X + b$ is normal (@thm:normal-affine).
