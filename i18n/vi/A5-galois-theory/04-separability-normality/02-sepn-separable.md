@@ -74,15 +74,15 @@ Trái: năm nghiệm của $x^5 - 2$ trong $\mathbb{C}$, phân biệt và trải
 
 Phần tử $\beta$ của ví dụ là đại số trên $K$ với bậc $p$, và nó không tách được. Vậy $K(\beta)/K$ là một mở rộng bậc $p$ không tách được. Điều này không thể xảy ra trên $\mathbb{Q}$, theo @thm:sepn-char-zero.
 
-## Phân tích không chứa bình phương
+## Phân tích không có nhân tử bình phương
 
 Ước chung lớn nhất với đạo hàm làm được nhiều hơn việc phát hiện nghiệm bội. Lặp lại nhiều lần, nó phân loại các nhân tử của $f$ theo bội của chúng. Trên $\mathbb{Q}$, viết
 $$ f = c\,a_1a_2^2a_3^3\cdots a_k^k , $$
-trong đó các $a_i$ là monic, có các nghiệm phân biệt, và đôi một không có nghiệm chung. Đây là phân tích không chứa bình phương của $f$. Mỗi $a_i$ là tích các nhân tử bất khả quy bội $i$ của $f$, nhưng ta tìm nó mà không cần phân tích thành nhân tử.
+trong đó các $a_i$ là monic, có các nghiệm phân biệt, và đôi một không có nghiệm chung. Đây là phân tích không có nhân tử bình phương của $f$. Mỗi $a_i$ là tích các nhân tử bất khả quy bội $i$ của $f$, nhưng ta tìm nó mà không cần phân tích thành nhân tử.
 
 Theo phần 4 của @thm:sepn-multiple-root, $g = \gcd(f, f') = a_2a_3^2\cdots a_k^{k-1}$. Vậy $b = f/g$ chứa mỗi nghiệm của $f$ đúng một lần. Thuật toán Yun sau đó tách lần lượt $a_1$, $a_2$, ... ra từng cái một.
 
-::: algorithm alg:sepn-squarefree (Phân tích không chứa bình phương)
+::: algorithm alg:sepn-squarefree (Phân tích không có nhân tử bình phương)
 1. $g \gets \gcd(f, f')$, $b \gets f/g$, $c \gets f'/g$, $d \gets c - b'$
 2. trong khi $\deg b > 0$:
 3. | $a \gets \gcd(b, d)$ và thêm $a$ vào danh sách

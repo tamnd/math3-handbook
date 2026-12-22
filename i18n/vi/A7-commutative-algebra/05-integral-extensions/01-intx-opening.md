@@ -14,7 +14,7 @@ Vậy $\omega$ là một nghiệm của $x^2 - x + 1$. A4 thì dùng nghiệm $(
 
 ## Vì sao $\omega$ hành xử như một số nguyên
 
-Hệ thức $\omega^2 = \omega - 1$ cho phép ta viết lại mọi lũy thừa của $\omega$ dưới dạng $a + b\omega$ với $a$ và $b$ nguyên. Vậy vành $\mathbb{Z}[\omega]$ gồm các đa thức hệ số nguyên theo $\omega$ chính là tập các số này, một lưới trong mặt phẳng (@fig:intx-opening). Như một nhóm abel, nó được sinh bởi $1$ và $\omega$. Số liên hợp $\bar\omega = 1 - \omega$ thỏa $\omega + \bar\omega = 1$ và $\omega\bar\omega = 1$, nên
+Hệ thức $\omega^2 = \omega - 1$ cho phép ta viết lại mọi lũy thừa của $\omega$ dưới dạng $a + b\omega$ với $a$ và $b$ nguyên. Vậy vành $\mathbb{Z}[\omega]$ gồm các đa thức hệ số nguyên theo $\omega$ chính là tập các số này, một dàn trong mặt phẳng (@fig:intx-opening). Như một nhóm abel, nó được sinh bởi $1$ và $\omega$. Số liên hợp $\bar\omega = 1 - \omega$ thỏa $\omega + \bar\omega = 1$ và $\omega\bar\omega = 1$, nên
 $$ N(a + b\omega) = (a + b\omega)(a + b\bar\omega) = a^2 + ab + b^2 $$
 là một số nguyên. Trong $\mathbb{Z}[\omega]$, hai cách phân tích của @eq:intx-four trở thành một. Thật vậy, $1 + \sqrt{-3} = 2\omega$ và $1 - \sqrt{-3} = 2\bar\omega$, còn $\omega$ là phần tử khả nghịch với nghịch đảo $\bar\omega$. Vậy $(1 + \sqrt{-3})(1 - \sqrt{-3}) = 2 \cdot 2 \cdot \omega\bar\omega$ chính là cách phân tích $2 \cdot 2$, chỉ sai khác các phần tử khả nghịch. A4, @exr:ufd-eisenstein-integers, chỉ ra rằng $\mathbb{Z}[\omega]$ là một miền Euclid, nên nó có sự phân tích duy nhất.
 

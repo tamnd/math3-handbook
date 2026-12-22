@@ -37,7 +37,7 @@ như các $F[x]$-môđun, và $A$ đồng dạng với $R(A)$. Nếu $A$ đồng
 :::
 
 ::: proof
-Theo @thm:canf-presentation, $xI - A$ biểu diễn $V_A$. Dạng chuẩn Smith $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ của nó cũng biểu diễn $V_A$ (@prop:modh-change-presentation). Vậy
+Theo @thm:canf-presentation, $xI - A$ trình bày $V_A$. Dạng chuẩn Smith $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ của nó cũng trình bày $V_A$ (@prop:modh-change-presentation). Vậy
 $$ V_A \cong \big(F[x]/(1)\big)^{n - s} \oplus F[x]/(d_1) \oplus \dots \oplus F[x]/(d_s) , $$
 và $F[x]/(1) = 0$. Ghép các cơ sở của @lem:canf-companion-basis cho các hạng tử. Kết quả là một cơ sở của $V_A$ trên $F$, và $x$ tác động lên nó bởi $R(A)$. Mà $x$ tác động lên $V_A$ như $A$, nên $A$ và $R(A)$ là các ma trận của cùng một toán tử trong hai cơ sở, và chúng đồng dạng.
 

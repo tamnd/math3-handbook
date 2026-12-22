@@ -23,7 +23,7 @@ reviewed_by: ""
 | $N(\alpha)$ | chuẩn $a^2 - db^2$ của một phần tử $\alpha = a + b\sqrt d$ của $\mathbb{Z}[\sqrt d]$ | @sec:dede-opening |
 | $v(\alpha)$ | giá trị của $\alpha$ dưới một định giá $v$, với $v(0) = \infty$ | @sec:dede-valuation |
 | $v_{\mathfrak{p}}(I)$ | số mũ của một iđêan nguyên tố khác không $\mathfrak{p}$ trong $I$, và $v_{\mathfrak{p}}(\alpha) = v_{\mathfrak{p}}(\alpha A)$ | @sec:dede-dedekind, @sec:dede-fractional |
-| $[a, b, c]$ | dạng Hermite của một iđêan của $\mathbb{Z}[\sqrt d]$, tức lưới có cơ sở $a$, $b + c\sqrt d$ | @sec:dede-fractional |
+| $[a, b, c]$ | dạng Hermite của một iđêan của $\mathbb{Z}[\sqrt d]$, tức dàn có cơ sở $a$, $b + c\sqrt d$ | @sec:dede-fractional |
 | $I^{-1}$ | nghịch đảo $\{\beta \in K : \beta I \subseteq A\}$ của một iđêan phân khác không | @sec:dede-fractional |
 | $\operatorname{Cl}(A)$ | nhóm lớp iđêan của một miền Dedekind | @sec:dede-class-group |
 | $[I]$ | lớp của một iđêan phân khác không $I$ trong $\operatorname{Cl}(A)$ | @sec:dede-class-group |

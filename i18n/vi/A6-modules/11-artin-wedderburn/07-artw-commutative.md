@@ -13,7 +13,7 @@ Với một vành giao hoán, định lý Artin-Wedderburn nói ít hơn, và n�
 ::: theorem thm:artw-commutative (Các vành nửa đơn giao hoán)
 1. Một vành nửa đơn giao hoán là một tích hữu hạn của các trường, duy nhất sai khác thứ tự và đẳng cấu.
 2. Một vành Artin giao hoán không có phần tử lũy linh nào khác $0$ là một tích hữu hạn của các trường.
-3. Cho $k$ là một trường và $f \in k[x]$ có bậc ít nhất $1$. Khi đó $k[x]/(f)$ là nửa đơn đúng khi $f$ không có nhân tử bình phương. Nếu $f = c \, p_1 \cdots p_m$ với các $p_i$ monic bất khả quy phân biệt và $c \in k^\times$, thì $k[x]/(f) \cong \prod_{i=1}^{m} k[x]/(p_i)$.
+3. Cho $k$ là một trường và $f \in k[x]$ có bậc ít nhất $1$. Khi đó $k[x]/(f)$ là nửa đơn đúng khi $f$ không có ước chính phương. Nếu $f = c \, p_1 \cdots p_m$ với các $p_i$ monic bất khả quy phân biệt và $c \in k^\times$, thì $k[x]/(f) \cong \prod_{i=1}^{m} k[x]/(p_i)$.
 :::
 
 ::: proof
@@ -28,7 +28,7 @@ Phần 3 cho các ví dụ nhanh. Trên $\mathbb{Q}$, $x^3 - x = x(x - 1)(x + 1)
 
 Trong đặc số $p$, đa thức $x^p - 1 = (x - 1)^p$ có một nhân tử bình phương. Vành $\mathbb{F}_p[C_p] \cong \mathbb{F}_p[x]/((x - 1)^p)$ có phần tử lũy linh khác không $x - 1$, nên nó không nửa đơn. Đây là trường hợp $\operatorname{char} k \mid n$ của @thm:ssm-cyclic-group.
 
-Điều kiện trong phần 3 là “không có nhân tử bình phương”, yếu hơn “không có nghiệm bội”. Trên $\mathbb{Q}$ hai điều kiện trùng nhau, và phép thử bằng $\gcd(f, f')$ của @alg:ssm-test quyết định cả hai. Trên $k = \mathbb{F}_p(t)$, đa thức $f = x^p - t$ bất khả quy, nên $k[x]/(f)$ là một trường. Tuy vậy $f' = 0$, và $f$ có một nghiệm duy nhất với bội $p$ trên một trường phân rã (@ex:sepn-xp-t). @pit:ssm-derivative-char-p gặp cùng ví dụ này cho các toán tử.
+Điều kiện trong phần 3 là “không có ước chính phương”, yếu hơn “không có nghiệm bội”. Trên $\mathbb{Q}$ hai điều kiện trùng nhau, và phép thử bằng $\gcd(f, f')$ của @alg:ssm-test quyết định cả hai. Trên $k = \mathbb{F}_p(t)$, đa thức $f = x^p - t$ bất khả quy, nên $k[x]/(f)$ là một trường. Tuy vậy $f' = 0$, và $f$ có một nghiệm duy nhất với bội $p$ trên một trường phân rã (@ex:sepn-xp-t). @pit:ssm-derivative-char-p gặp cùng ví dụ này cho các toán tử.
 
 Các lũy đẳng của một tích các trường dễ liệt kê. Trong $K_1 \times \dots \times K_m$, một phần tử $e$ với $e^2 = e$ có mỗi tọa độ bằng $0$ hoặc $1$, nên có $2^m$ lũy đẳng. Với $\mathbb{Q}[x]/(x^3 - x)$, ba lũy đẳng nguyên thủy là các đa thức Lagrange
 $$ e_0 = 1 - x^2 , \qquad e_1 = \tfrac{1}{2}(x^2 + x) , \qquad e_{-1} = \tfrac{1}{2}(x^2 - x) , $$

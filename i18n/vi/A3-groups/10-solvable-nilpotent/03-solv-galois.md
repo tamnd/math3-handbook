@@ -22,7 +22,7 @@ Theo @thm:solv-sn, các nhóm $S_2$, $S_3$ và $S_4$ giải được, và mọi 
 
 Cho $f(x) = x^5 - 4x + 2$. Ta trình bày phần lập luận thuộc lý thuyết nhóm và phát biểu hai sự kiện của lý thuyết trường mà lập luận dùng đến.
 
-*Đa thức này bất khả quy.* Ta dùng tiêu chuẩn Eisenstein. Cho $h$ là một đa thức có hệ số nguyên, và cho $p$ là một số nguyên tố chia hết mọi hệ số của $h$ trừ hệ số cao nhất. Nếu $p$ không chia hết hệ số cao nhất và $p^2$ không chia hết số hạng tự do, thì $h$ không phân tích được trên $\mathbb{Q}$ thành các đa thức bậc thấp hơn. Với $f$ hãy lấy $p = 2$: nó chia hết $-4$ và $2$, và $4$ không chia hết $2$.
+*Đa thức này bất khả quy.* Ta dùng tiêu chuẩn Eisenstein. Cho $h$ là một đa thức có hệ số nguyên, và cho $p$ là một số nguyên tố chia hết mọi hệ số của $h$ trừ hệ số cao nhất. Nếu $p$ không chia hết hệ số cao nhất và $p^2$ không chia hết hạng tử tự do, thì $h$ không phân tích được trên $\mathbb{Q}$ thành các đa thức bậc thấp hơn. Với $f$ hãy lấy $p = 2$: nó chia hết $-4$ và $2$, và $4$ không chia hết $2$.
 
 *Nó có đúng ba nghiệm thực.* Đạo hàm $f'(x) = 5x^4 - 4$ triệt tiêu tại $x = \pm (4/5)^{1/4} \approx \pm 0.9457$. Tại các điểm này $f(-0.9457) \approx 5.03 > 0$ và $f(0.9457) \approx -1.03 < 0$. Vì $f(x) \to -\infty$ khi $x \to -\infty$ và $f(x) \to \infty$ khi $x \to \infty$, đồ thị cắt trục một lần trước điểm cực đại, một lần giữa hai điểm tới hạn và một lần sau điểm cực tiểu, như @fig:solv-quintic-roots cho thấy. Hai nghiệm còn lại không thực, và chúng là liên hợp phức của nhau.
 

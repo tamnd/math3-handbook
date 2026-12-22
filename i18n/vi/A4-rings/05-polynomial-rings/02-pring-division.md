@@ -25,10 +25,10 @@ Tính duy nhất. Cho $qg + r = q'g + r'$, cả hai đều có số dư đúng l
 ::: lean thm:pring-division
 :::
 
-Chứng minh này là phép chia dài, như trong các tập sách phổ thông. Mỗi bước loại bỏ số hạng cao nhất của số dư. @fig:pring-long-division trình bày các bước chia $x^4 + 3x + 1$ cho $x^2 - x + 2$.
+Chứng minh này là phép chia dài, như trong các tập sách phổ thông. Mỗi bước loại bỏ hạng tử cao nhất của số dư. @fig:pring-long-division trình bày các bước chia $x^4 + 3x + 1$ cho $x^2 - x + 2$.
 
 ::: figure fig:pring-long-division {fig=a4-pring-long-division width=0.85}
-Phép chia dài $x^4 + 3x + 1$ cho $x^2 - x + 2$ trong $\mathbb{Z}[x]$. Mỗi hàng ô là một đa thức, với một cột cho mỗi lũy thừa của $x$. Mỗi số hạng $x^2$, $x$ và $-1$ của thương loại bỏ một số hạng cao nhất. Thương là $x^2 + x - 1$, và số dư là $3$.
+Phép chia dài $x^4 + 3x + 1$ cho $x^2 - x + 2$ trong $\mathbb{Z}[x]$. Mỗi hàng ô là một đa thức, với một cột cho mỗi lũy thừa của $x$. Mỗi hạng tử $x^2$, $x$ và $-1$ của thương loại bỏ một hạng tử cao nhất. Thương là $x^2 + x - 1$, và số dư là $3$.
 :::
 
 ::: example ex:pring-long-division (Một phép chia trên các số nguyên)

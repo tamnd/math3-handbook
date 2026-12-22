@@ -2077,7 +2077,7 @@
     vi: dàn Euclid
   forms:
     en: [Euclidean lattices]
-    vi: [các dàn Euclid, lưới Euclid, các lưới Euclid]
+    vi: [các dàn Euclid]
   home: T2/05-geometry-of-numbers/02-geon-lattices
   prerequisites: [basis, linear-independence]
 - id: lattice-covolume
@@ -2086,7 +2086,7 @@
     vi: đối thể tích của dàn
   forms:
     en: [covolume, covolumes]
-    vi: [đối thể tích, đối thể tích của lưới]
+    vi: [đối thể tích]
   home: T2/05-geometry-of-numbers/02-geon-lattices
   prerequisites: [euclidean-lattice, determinant]
 - id: blichfeldt-lemma
@@ -2104,7 +2104,7 @@
     vi: định lý Minkowski về vật lồi
   forms:
     en: [Minkowski's lattice point theorem]
-    vi: [định lý điểm lưới của Minkowski]
+    vi: [định lý điểm dàn của Minkowski]
   home: T2/05-geometry-of-numbers/03-geon-minkowski
   prerequisites: [blichfeldt-lemma, convex-set]
 - id: linear-forms-theorem

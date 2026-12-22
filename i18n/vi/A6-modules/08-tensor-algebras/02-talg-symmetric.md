@@ -45,7 +45,7 @@ $$ T(\mathbb{Z}/2) = \mathbb{Z} \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \
 với $e^{\otimes p} e^{\otimes q} = e^{\otimes (p+q)}$. Mỗi phần tử của $M$ là $0$ hoặc $e$, nên luôn có $x \otimes y - y \otimes x = 0$, $I = 0$ và $S(\mathbb{Z}/2) = T(\mathbb{Z}/2)$. Iđêan $(2x)$ chứa các đa thức có hệ số tự do $0$ và mọi hệ số đều chẵn. Vậy $n \notin (2x)$ với $n \neq 0$ và $x^k \notin (2x)$, và $\mathbb{Z}[x]/(2x) = \mathbb{Z} \oplus \bigoplus_{k \geq 1} (\mathbb{Z}/2)\, x^k$. Vậy $e^{\otimes k} \mapsto x^k$ là một đẳng cấu $S(\mathbb{Z}/2) \cong \mathbb{Z}[x]/(2x)$. Vành này không phải là một miền nguyên.
 :::
 
-Tổng quát, nếu $M$ có các phần tử sinh $e_i$ và ma trận biểu diễn $(a_{ij})$, thì $S(M) = R[x_1, \dots, x_n]/(\sum_i a_{ij} x_i)_j$ (@exr:talg-presented-symmetric).
+Tổng quát, nếu $M$ có các phần tử sinh $e_i$ và ma trận trình bày $(a_{ij})$, thì $S(M) = R[x_1, \dots, x_n]/(\sum_i a_{ij} x_i)_j$ (@exr:talg-presented-symmetric).
 
 ::: check chk:talg-symmetric
 1. Tìm hạng của $S^3(\mathbb{Z}^2)$ và $S^3(\mathbb{Z}^3)$, và liệt kê một cơ sở của mỗi môđun.

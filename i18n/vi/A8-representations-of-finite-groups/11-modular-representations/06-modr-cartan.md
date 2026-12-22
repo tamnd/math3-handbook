@@ -24,7 +24,7 @@ Vậy $\dim P_j = \sum_i c_{ij}n_i$, và $c_{jj} \ge 1$.
 $C = D^{\mathsf T}D$. Nói riêng, $C$ đối xứng.
 :::
 
-Ta chỉ chứng minh điều này khi $p \nmid |G|$. Khi đó $k[G]$ nửa đơn, nên $J = 0$ và $P_j = S_j$. Vậy $C = I$, và $D^{\mathsf T}D = I$ theo @cor:modr-coprime. Trường hợp tổng quát nâng mỗi $P_j$ thành một lưới trên $R$ và đếm theo hai cách [@serre1977, Part III]. @exr:modr-reciprocity phác thảo chứng minh này.
+Ta chỉ chứng minh điều này khi $p \nmid |G|$. Khi đó $k[G]$ nửa đơn, nên $J = 0$ và $P_j = S_j$. Vậy $C = I$, và $D^{\mathsf T}D = I$ theo @cor:modr-coprime. Trường hợp tổng quát nâng mỗi $P_j$ thành một dàn trên $R$ và đếm theo hai cách [@serre1977, Part III]. @exr:modr-reciprocity phác thảo chứng minh này.
 
 ## Các ví dụ
 

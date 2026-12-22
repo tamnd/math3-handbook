@@ -104,7 +104,7 @@ Lấy $A = \mathbb{Z}/2 \oplus \mathbb{Z}/12$ và $B = \mathbb{Z}/4 \oplus \math
 $$ (\mathbb{Z}/2 \oplus \mathbb{Z}/12) \otimes (\mathbb{Z}/4 \oplus \mathbb{Z}/18) \cong \mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/12, $$
 một nhóm cấp $2 \cdot 2 \cdot 4 \cdot 6 = 96$.
 
-Hàm `TensorGroups` trong `examples/A6/tensor` đặt các số $\gcd(a_i, b_j)$ lên đường chéo của một ma trận, và ma trận này biểu diễn nhóm @eq:tnsm-groups. Hàm đọc các nhân tử bất biến từ dạng chuẩn Smith bằng `StructureOf` của `examples/A4/smith`:
+Hàm `TensorGroups` trong `examples/A6/tensor` đặt các số $\gcd(a_i, b_j)$ lên đường chéo của một ma trận, và ma trận này trình bày nhóm @eq:tnsm-groups. Hàm đọc các nhân tử bất biến từ dạng chuẩn Smith bằng `StructureOf` của `examples/A4/smith`:
 
 ```go file=examples/A6/tensor/tensor.go region=groups
 var d []int64

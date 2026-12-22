@@ -27,7 +27,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 ## Đa thức và số phức
 
-10. Giải các phương trình $\lambda^2 - 7\lambda + 10 = 0$ và $\lambda^2 - 2\lambda + 5 = 0$. Với mỗi phương trình, kiểm tra rằng tổng các nghiệm bằng số đối của hệ số của $\lambda$, và tích của chúng bằng số hạng tự do.
+10. Giải các phương trình $\lambda^2 - 7\lambda + 10 = 0$ và $\lambda^2 - 2\lambda + 5 = 0$. Với mỗi phương trình, kiểm tra rằng tổng các nghiệm bằng số đối của hệ số của $\lambda$, và tích của chúng bằng hạng tử tự do.
 11. Tính $(2 + i)(3 - i)$, môđun $\lvert 3 + 4i \rvert$, và $(1 + i)^8$.
 12. Chứng minh rằng $\lambda = 1$ là một nghiệm của $\lambda^3 - 6\lambda^2 + 11\lambda - 6$, và tìm hai nghiệm còn lại.
 

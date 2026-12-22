@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pbw-filtrations
-1. $xy - yx - y = 0$ trong $U(L)$. Vậy phần tử này là $2yx^2$. Trong đặc số khác $2$ số hạng đầu của nó là $2\bar y\bar x^2$, có bậc $3$. Trong đặc số $2$ phần tử này bằng $0$ và không có số hạng đầu.
+1. $xy - yx - y = 0$ trong $U(L)$. Vậy phần tử này là $2yx^2$. Trong đặc số khác $2$ hạng tử cao nhất của nó là $2\bar y\bar x^2$, có bậc $3$. Trong đặc số $2$ phần tử này bằng $0$ và không có hạng tử cao nhất.
 2. $n = 8$ cho $\binom91 = 9$ và $\binom{10}2 = 45$.
 3. $\operatorname{gr}_0 A = k$, $\operatorname{gr}_1 A = A/k$ sinh bởi lớp của $t$, và $\operatorname{gr}_p A = 0$ với $p \ge 2$. Vậy $\operatorname{gr} A \cong k[t]/(t^2)$, với $t$ ở bậc $1$.
 :::
@@ -157,7 +157,7 @@ $$ e \cdot z_f^2 = f \cdot (e \cdot z_f) + h \cdot z_f = z_f^2z_e + z_fz_h + z_f
 ::: solution exr:pbw-center-sl2
 Theo @thm:pbw-theorem ta có thể đọc $\operatorname{gr} U(\mathfrak{sl}_2)$ là $S = k[f, h, e]$.
 
-1. Cho $z$ nằm trong tâm, có bậc $n$ và số hạng đầu $s \in S^n$. Với $x, y_1, \dots, y_n \in \mathfrak{sl}_2$ quy tắc tích cho
+1. Cho $z$ nằm trong tâm, có bậc $n$ và hạng tử cao nhất $s \in S^n$. Với $x, y_1, \dots, y_n \in \mathfrak{sl}_2$ quy tắc tích cho
 $$ [x, y_1 \cdots y_n] = \sum_{i=1}^{n} y_1 \cdots [x, y_i] \cdots y_n . $$
 Lớp của vế phải trong $\operatorname{gr}_n$ là $D_x(y_1 \cdots y_n)$. Vậy với mỗi $u \in U_n(\mathfrak{sl}_2)$ lớp của $[x, u]$ trong $\operatorname{gr}_n$ là $D_x$ của lớp của $u$. Với $u = z$ điều này cho $D_x(s) = 0$. Lấy $x = e$ và $x = h$.
 2. Ta có $D_h(f^ah^be^c) = 2(c - a)f^ah^be^c$. Trong đặc số $0$ một đa thức bị $D_h$ triệt tiêu chỉ có các đơn thức với $a = c$. Vậy nó là một đa thức theo $h$ và $fe$. Vì $fe = \tfrac12w - \tfrac14h^2$, nó là một đa thức $P(h, w)$, và $h$ và $w$ độc lập đại số. Tiếp theo, $D_e(e) = 0$, $D_e(h) = -2e$ và $D_e(f) = h$. Vậy $D_e(w) = 2he + \tfrac12 \cdot 2h \cdot (-2e) = 0$, và
@@ -165,7 +165,7 @@ $$ D_e(P(h, w)) = -2e\, \frac{\partial P}{\partial h}(h, w) . $$
 Nếu biểu thức này bằng $0$, thì $\partial P/\partial h = 0$. Trong đặc số $0$ điều này nói rằng $P$ là một đa thức chỉ theo $w$.
 3. Phần tử $c$ nằm trong tâm: $[h, c] = 0$ theo @eq:pbw-weight, vì $c = 2fe + h + \tfrac12h^2$. Với $e$,
 $$ [e, c] = 2he - 2e + \tfrac12(-2eh - 2he) = 2he - 2e - (2he - 2e) = 0 . $$
-Ở đây ta đã dùng $[e, fe] = he$, $[e, h] = -2e$ và $eh = he - 2e$. Phản tự đẳng cấu $\tau$ của @exr:pbw-e2f giữ cố định $c$ và đưa $e$ đến $f$, nên $[f, c] = 0$ cũng đúng. Số hạng đầu của $c$ là $w$. Bây giờ cho $z$ nằm trong tâm và có bậc $n$. Ta chứng tỏ $z \in k[c]$ bằng quy nạp theo $n$. Với $n = 0$ nó là một vô hướng. Với $n \ge 1$ số hạng đầu của nó thuần nhất bậc $n$ và là một đa thức theo $w$, và $w$ có bậc $2$. Vậy $n$ chẵn, và số hạng đầu là $\alpha w^{n/2}$ với $\alpha \in k$. Khi đó $z - \alpha c^{n/2}$ nằm trong tâm và bằng $0$ hoặc có bậc nhỏ hơn. Theo quy nạp nó nằm trong $k[c]$, nên $z$ cũng vậy.
+Ở đây ta đã dùng $[e, fe] = he$, $[e, h] = -2e$ và $eh = he - 2e$. Phản tự đẳng cấu $\tau$ của @exr:pbw-e2f giữ cố định $c$ và đưa $e$ đến $f$, nên $[f, c] = 0$ cũng đúng. Hạng tử cao nhất của $c$ là $w$. Bây giờ cho $z$ nằm trong tâm và có bậc $n$. Ta chứng tỏ $z \in k[c]$ bằng quy nạp theo $n$. Với $n = 0$ nó là một vô hướng. Với $n \ge 1$ hạng tử cao nhất của nó thuần nhất bậc $n$ và là một đa thức theo $w$, và $w$ có bậc $2$. Vậy $n$ chẵn, và hạng tử cao nhất là $\alpha w^{n/2}$ với $\alpha \in k$. Khi đó $z - \alpha c^{n/2}$ nằm trong tâm và bằng $0$ hoặc có bậc nhỏ hơn. Theo quy nạp nó nằm trong $k[c]$, nên $z$ cũng vậy.
 :::
 
 ::: solution exr:pbw-witt

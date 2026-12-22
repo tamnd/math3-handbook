@@ -19,9 +19,9 @@ Sau chương này, bạn có thể:
 - dùng tính chất phổ dụng của đại số tensor và của đại số tự do;
 - tính toán trong $S(M)$ và $\Lambda(M)$, kể cả khi $M$ không tự do;
 - dùng định thức trên một vành giao hoán: ma trận phụ hợp, định lý Cayley-Hamilton, và các tự đồng cấu toàn ánh;
-- tính các iđêan Fitting từ một ma trận biểu diễn;
+- tính các iđêan Fitting từ một ma trận trình bày;
 - tính toán trong một đại số Clifford.
 
 ## Kiến thức cần có
 
-Bạn cần [[tensor-product-modules|tích tensor của các môđun]] và [[algebra-over-ring|đại số]] (@def:tnsm-tensor-product, @def:tnsm-algebra), [[polynomial-ring|vành đa thức]] (@prop:pring-universal), [[module-presentation|ma trận biểu diễn]] (@def:modh-presentation), [[exterior-algebra|đại số ngoài]] của một không gian vectơ (@thm:wedge-basis), [[quadratic-form-field|dạng toàn phương]], cùng định thức và ma trận phụ hợp của A1 (@prop:adjugate).
+Bạn cần [[tensor-product-modules|tích tensor của các môđun]] và [[algebra-over-ring|đại số]] (@def:tnsm-tensor-product, @def:tnsm-algebra), [[polynomial-ring|vành đa thức]] (@prop:pring-universal), [[module-presentation|ma trận trình bày]] (@def:modh-presentation), [[exterior-algebra|đại số ngoài]] của một không gian vectơ (@thm:wedge-basis), [[quadratic-form-field|dạng toàn phương]], cùng định thức và ma trận phụ hợp của A1 (@prop:adjugate).

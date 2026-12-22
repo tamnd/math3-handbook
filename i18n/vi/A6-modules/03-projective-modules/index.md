@@ -18,7 +18,7 @@ Môđun xạ ảnh chính là các hạng tử trực tiếp của môđun tự 
 
 Sau chương này, bạn có thể:
 
-- viết một biểu diễn của một môđun, và nâng một ánh xạ đi ra từ một môđun tự do qua một toàn ánh;
+- viết một trình bày của một môđun, và nâng một ánh xạ đi ra từ một môđun tự do qua một toàn ánh;
 - chứng minh rằng bốn dạng của định nghĩa môđun xạ ảnh là tương đương, và dùng dạng phù hợp với bài toán;
 - đưa ra các môđun xạ ảnh không tự do trên $\mathbb{Z}/6$, trên $M_2(k)$ và trên $\mathbb{Z}[\sqrt{-5}]$, và chứng minh rằng trên một miền iđêan chính, các môđun xạ ảnh hữu hạn sinh đều tự do;
 - mô tả một môđun xạ ảnh hữu hạn sinh bằng một ma trận lũy đẳng, và tính vết và hạng của nó;

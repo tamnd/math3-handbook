@@ -74,7 +74,7 @@ Bây giờ $2$ chia hết $6 = (1 + \sqrt{-5})(1 - \sqrt{-5})$. Nhưng $2$ khôn
 :::
 
 ::: figure fig:ufd-sqrt-minus-five {fig=a4-ufd-sqrt-minus-five width=0.85}
-Lưới $\mathbb{Z}[\sqrt{-5}]$ trong mặt phẳng, điểm $a + b\sqrt{-5}$ đặt tại $(a, b\sqrt 5)$. Các đường tròn có bán kính $\sqrt n$ với các chuẩn $n = 1, \dots, 9$. Các đường tròn liền chứa các điểm của lưới, và các đường tròn nét đứt không chứa điểm nào. Các đường tròn chuẩn 2 và 3 là nét đứt, nên các phần tử có chuẩn 4, 6 và 9 không thể tách.
+Dàn $\mathbb{Z}[\sqrt{-5}]$ trong mặt phẳng, điểm $a + b\sqrt{-5}$ đặt tại $(a, b\sqrt 5)$. Các đường tròn có bán kính $\sqrt n$ với các chuẩn $n = 1, \dots, 9$. Các đường tròn liền chứa các điểm của dàn, và các đường tròn nét đứt không chứa điểm nào. Các đường tròn chuẩn 2 và 3 là nét đứt, nên các phần tử có chuẩn 4, 6 và 9 không thể tách.
 :::
 
 Vậy trong $\mathbb{Z}[\sqrt{-5}]$ một phần tử bất khả quy không nhất thiết nguyên tố, và phân tích thành các phần tử bất khả quy không duy nhất. Phần còn lại của chương tìm các điều kiện trên một miền nguyên để cả hai vấn đề biến mất.

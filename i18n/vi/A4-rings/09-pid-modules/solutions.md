@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:snf-two-forms
-1. $xI - A = \operatorname{diag}(x - 2, x - 2)$ đã ở dạng chuẩn Smith, vì $x - 2$ chia hết $x - 2$. Nó biểu diễn $\mathbb{Q}[x]/(x - 2) \oplus \mathbb{Q}[x]/(x - 2)$, tức là $\mathbb{Q}^2$ với $x$ tác động như phép nhân với $2$, chính là môđun $V_A$.
+1. $xI - A = \operatorname{diag}(x - 2, x - 2)$ đã ở dạng chuẩn Smith, vì $x - 2$ chia hết $x - 2$. Nó trình bày $\mathbb{Q}[x]/(x - 2) \oplus \mathbb{Q}[x]/(x - 2)$, tức là $\mathbb{Q}^2$ với $x$ tác động như phép nhân với $2$, chính là môđun $V_A$.
 2. Ước chung lớn nhất của các phần tử là $2$ và định thức là $36 - 16 = 20$, nên dạng là $\operatorname{diag}(2, 10)$. Nhóm là $\mathbb{Z}/2 \oplus \mathbb{Z}/10$, có cấp $20$.
 3. Trừ hàng $2$ cho $3$ lần hàng $1$, ta được $\begin{pmatrix} 1 & 2 \\ 0 & -2 \end{pmatrix}$. Trừ cột $2$ cho $2$ lần cột $1$, và nhân hàng $2$ với $-1$. Ta được $\operatorname{diag}(1, 2)$. Trên $\mathbb{Q}$ cả hai ma trận đều khả nghịch, và một ma trận khả nghịch $B$ thỏa $B^{-1} B I = I$. Trên $\mathbb{Z}$, các ma trận tương đương có định thức sai khác một phần tử khả nghịch $\pm 1$. Các định thức $-2$ và $2$ không phải $\pm 1$, nên không ma trận nào tương đương với $I$.
 :::
@@ -59,7 +59,7 @@ reviewed_by: ""
 
 ::: answer chk:snf-abelian
 1. $72 = 2^3 \cdot 3^2$. Có $3$ cách chọn phần cấp $8$ và $2$ cách cho phần cấp $9$, nên có $6$ nhóm.
-2. $\sigma(6) = 1 + 2 + 3 + 6 = 12$. Mọi thương đều cyclic, vì $6$ không có nhân tử chính phương.
+2. $\sigma(6) = 1 + 2 + 3 + 6 = 12$. Mọi thương đều cyclic, vì $6$ không có ước chính phương.
 3. Có, với $a = 2$, $b = 2$ và $d = 4$, vì $0 \leq 2 < 4$. Ở đây $\gcd(2, 2, 4) = 2$, nên $d_1 = 2$ và $d_2 = 8/2 = 4$. Thương là $\mathbb{Z}/2 \oplus \mathbb{Z}/4$.
 :::
 
@@ -147,7 +147,7 @@ Smith làm việc với định thức của các ma trận con vuông mỗi c�
 :::
 
 ::: solution exr:snf-frobenius1879
-Frobenius gọi các thương $d_k = \Delta_k / \Delta_{k-1}$ là các ước sơ cấp (Elementartheiler) của ma trận. Trong chương này chúng là các nhân tử bất biến, còn các ước sơ cấp là các phần lũy thừa nguyên tố của chúng, như trong công trình của Weierstrass về ma trận đa thức. Frobenius chỉ ra rằng các $\Delta_k$ không đổi qua các phép đổi hàng và cột khả nghịch, nên các ma trận tương đương có cùng các nhân tử bất biến, và rằng dạng đường chéo cho chiều ngược lại. Chứng minh của @thm:snf-uniqueness thay vào đó gắn các bất biến với môđun $R^n / \operatorname{im} A$, cách này cũng bao quát các biểu diễn có cỡ khác nhau.
+Frobenius gọi các thương $d_k = \Delta_k / \Delta_{k-1}$ là các ước sơ cấp (Elementartheiler) của ma trận. Trong chương này chúng là các nhân tử bất biến, còn các ước sơ cấp là các phần lũy thừa nguyên tố của chúng, như trong công trình của Weierstrass về ma trận đa thức. Frobenius chỉ ra rằng các $\Delta_k$ không đổi qua các phép đổi hàng và cột khả nghịch, nên các ma trận tương đương có cùng các nhân tử bất biến, và rằng dạng đường chéo cho chiều ngược lại. Chứng minh của @thm:snf-uniqueness thay vào đó gắn các bất biến với môđun $R^n / \operatorname{im} A$, cách này cũng bao quát các trình bày có cỡ khác nhau.
 :::
 
 ::: solution exr:snf-kaplansky1949

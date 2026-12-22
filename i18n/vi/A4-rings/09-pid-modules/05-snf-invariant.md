@@ -20,7 +20,7 @@ $$ M \cong R/(d_1) \oplus \dots \oplus R/(d_r) \oplus R^{n - r} . $$
 Nếu $d_i$ khả nghịch, thì $(d_i) = R$ và $R/(d_i) = 0$, nên ta bỏ các hạng tử này đi. Vì $d_1 \mid d_2 \mid \dots$, các phần tử khả nghịch đứng đầu: nếu $d_i$ khả nghịch và $j < i$, thì $d_j$ chia hết một phần tử khả nghịch, nên nó khả nghịch. Các phần tử còn lại khác không, không khả nghịch, và vẫn lần lượt chia hết cho nhau. Đặt $s = n - r$, và đánh số lại chúng là $d_1, \dots, d_t$.
 :::
 
-@thm:snf-structure là **định lý cấu trúc của môđun hữu hạn sinh** trên một miền iđêan chính. Chứng minh có tính kiến thiết khi ta tính toán được trong $R$: chọn các phần tử sinh, tìm một ma trận biểu diễn, và rút gọn nó về dạng chuẩn Smith. @sec:snf-uniqueness chứng minh rằng $s$ và các $d_i$, sai khác các phần tử khả nghịch, chỉ phụ thuộc vào $M$.
+@thm:snf-structure là **định lý cấu trúc của môđun hữu hạn sinh** trên một miền iđêan chính. Chứng minh có tính kiến thiết khi ta tính toán được trong $R$: chọn các phần tử sinh, tìm một ma trận trình bày, và rút gọn nó về dạng chuẩn Smith. @sec:snf-uniqueness chứng minh rằng $s$ và các $d_i$, sai khác các phần tử khả nghịch, chỉ phụ thuộc vào $M$.
 
 ::: definition def:snf-invariant-factors (Nhân tử bất biến của một môđun)
 Trong @thm:snf-structure, các phần tử $d_1, \dots, d_t$, mỗi phần tử sai khác một phần tử khả nghịch, là **các nhân tử bất biến của môđun** $M$, và số nguyên $s$ là *hạng* của $M$.
@@ -32,15 +32,15 @@ Trong @thm:snf-structure, các phần tử $d_1, \dots, d_t$, mỗi phần tử 
 Trên $\mathbb{Z}$ ta lấy các $d_i$ dương, và đây là các nhân tử bất biến của một nhóm abel trong A3 (@def:fab-invariant-factors). Trên $F[x]$ ta lấy chúng monic. Với môđun $V_A$ của một ma trận, chúng là các nhân tử bất biến khác $1$ của A2 (@def:rcf-invariant-factors), như Chương 10 chỉ ra. Nếu $M$ tự do, hạng của $M$ trùng với hạng của một môđun tự do (@def:modh-rank), vì khi đó $t = 0$ theo @thm:snf-uniqueness.
 
 ::: example ex:snf-structure (Môđun ở dạng nhân tử bất biến)
-1. $\mathbb{Z}/4 \oplus \mathbb{Z}/6$ được biểu diễn bởi $\operatorname{diag}(4, 6)$. Các định thức con của nó cho $\Delta_1 = 2$ và $\Delta_2 = 24$, nên dạng chuẩn Smith là $\operatorname{diag}(2, 12)$, và $\mathbb{Z}/4 \oplus \mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/12$. Các nhân tử bất biến là $2, 12$, và hạng là $0$.
-2. Ma trận $\begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{pmatrix}$ có $\Delta_1 = 1$, $\Delta_2 = 3$ và định thức $0$. Vậy dạng chuẩn Smith của nó là $\operatorname{diag}(1, 3, 0)$, và nhóm mà nó biểu diễn là $\mathbb{Z} \oplus \mathbb{Z}/3$, có hạng $1$ với một nhân tử bất biến duy nhất $3$.
+1. $\mathbb{Z}/4 \oplus \mathbb{Z}/6$ được trình bày bởi $\operatorname{diag}(4, 6)$. Các định thức con của nó cho $\Delta_1 = 2$ và $\Delta_2 = 24$, nên dạng chuẩn Smith là $\operatorname{diag}(2, 12)$, và $\mathbb{Z}/4 \oplus \mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/12$. Các nhân tử bất biến là $2, 12$, và hạng là $0$.
+2. Ma trận $\begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{pmatrix}$ có $\Delta_1 = 1$, $\Delta_2 = 3$ và định thức $0$. Vậy dạng chuẩn Smith của nó là $\operatorname{diag}(1, 3, 0)$, và nhóm mà nó trình bày là $\mathbb{Z} \oplus \mathbb{Z}/3$, có hạng $1$ với một nhân tử bất biến duy nhất $3$.
 3. Với $A = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$, môđun $V_A$ trên $\mathbb{Q}[x]$ là $\mathbb{Q}[x]/((x - 2)^2)$, theo @ex:snf-two-reductions. Nó có hạng $0$ và một nhân tử bất biến duy nhất $(x - 2)^2$.
 4. $R^n$ có hạng $n$ và không có nhân tử bất biến nào. Môđun không có hạng $0$ và không có nhân tử bất biến nào.
 :::
 
 Ví dụ tiếp theo vẽ ra phép đẳng cấu.
 
-::: example ex:snf-lattice-quotient (Một thương của lưới mặt phẳng)
+::: example ex:snf-lattice-quotient (Một thương của dàn mặt phẳng)
 Cho $N \subseteq \mathbb{Z}^2$ được sinh ra bởi $(2, 4)$ và $(6, 2)$, các cột của $A = \begin{pmatrix} 2 & 6 \\ 4 & 2 \end{pmatrix}$. @alg:snf-smith cho $\operatorname{diag}(2, 10)$, với
 $$ P = \begin{pmatrix} 1 & 0 \\ 2 & -1 \end{pmatrix}, \qquad Q = \begin{pmatrix} 1 & -3 \\ 0 & 1 \end{pmatrix}, \qquad PAQ = \begin{pmatrix} 2 & 0 \\ 0 & 10 \end{pmatrix} . $$
 Ánh xạ $v \mapsto Pv$ gửi $N$ lên $2\mathbb{Z} \oplus 10\mathbb{Z}$. Vậy
@@ -66,6 +66,6 @@ Với $R = \mathbb{Z}$, điều này nói rằng một nhóm abel hữu hạn c�
 
 ::: check chk:snf-invariant
 1. Tìm các nhân tử bất biến của $\mathbb{Z}/6 \oplus \mathbb{Z}/10 \oplus \mathbb{Z}/15$.
-2. $\mathbb{Q}[x]$-môđun $M$ được biểu diễn bởi $\operatorname{diag}(x, x(x - 1))$. Tìm các nhân tử bất biến của nó và $\operatorname{Ann}(M)$.
+2. $\mathbb{Q}[x]$-môđun $M$ được trình bày bởi $\operatorname{diag}(x, x(x - 1))$. Tìm các nhân tử bất biến của nó và $\operatorname{Ann}(M)$.
 3. Tìm linh hóa tử của $\mathbb{Z}/4 \oplus \mathbb{Z}/6$, và một phần tử của nó có linh hóa tử là cùng iđêan đó.
 :::

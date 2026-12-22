@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:lclz-nakayama
 1. Môđun $M_{(2)} = \mathbb{Z}/4 \oplus \mathbb{Z}/2$ cần $2$ phần tử sinh, vì $M_{(2)}/2M_{(2)} \cong \mathbb{F}_2^2$. Môđun $M_{(3)} = \mathbb{Z}/3$ cần $1$, và $M_{(5)} = 0$ không cần phần tử sinh nào.
-2. Ma trận đường chéo với các phần tử $4$ và $6$ là một ma trận biểu diễn của $M$. Vậy $\operatorname{Fitt}_0 = (24)$ và $\operatorname{Fitt}_1 = (4, 6) = (2)$. Tại $2$, cả hai đều nằm trong $(2)$ còn $\operatorname{Fitt}_2 = \mathbb{Z}$ thì không, nên cần $2$ phần tử sinh. Tại $3$, chỉ có $\operatorname{Fitt}_0$ nằm trong iđêan đó, nên cần $1$. Tại $5$, không iđêan nào như vậy, nên cần $0$.
+2. Ma trận đường chéo với các phần tử $4$ và $6$ là một ma trận trình bày của $M$. Vậy $\operatorname{Fitt}_0 = (24)$ và $\operatorname{Fitt}_1 = (4, 6) = (2)$. Tại $2$, cả hai đều nằm trong $(2)$ còn $\operatorname{Fitt}_2 = \mathbb{Z}$ thì không, nên cần $2$ phần tử sinh. Tại $3$, chỉ có $\operatorname{Fitt}_0$ nằm trong iđêan đó, nên cần $1$. Tại $5$, không iđêan nào như vậy, nên cần $0$.
 3. Theo @prop:lclz-generators, số đó là $\dim_k \mathfrak{m}/\mathfrak{m}^2 = 2$, với cơ sở gồm các lớp của $x$ và $y$.
 :::
 
@@ -105,7 +105,7 @@ Ngược lại, với một iđêan nguyên tố $\mathfrak{q}$ của $S^{-1}A$,
 :::
 
 ::: solution exr:lclz-fitting-generators
-Giả sử $A^k \xrightarrow{P} A^n \to M \to 0$ là dãy khớp. Phép địa phương hóa là khớp (A6, @prop:injf-localization-exact), nên $P$ là ma trận biểu diễn của $M_{\mathfrak{p}}$ trên $A_{\mathfrak{p}}$ với $n$ phần tử sinh là các ảnh. Theo A6, @lem:talg-fitting-matrix, ta có $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = I_{n - j}(P)A_{\mathfrak{p}} = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$ với $j < n$, và cả hai đều là toàn bộ vành khi $j \ge n$. Theo @lem:lclz-ideals, $\operatorname{Fitt}_j(M)A_{\mathfrak{p}} = A_{\mathfrak{p}}$ đúng khi $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$.
+Giả sử $A^k \xrightarrow{P} A^n \to M \to 0$ là dãy khớp. Phép địa phương hóa là khớp (A6, @prop:injf-localization-exact), nên $P$ là ma trận trình bày của $M_{\mathfrak{p}}$ trên $A_{\mathfrak{p}}$ với $n$ phần tử sinh là các ảnh. Theo A6, @lem:talg-fitting-matrix, ta có $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = I_{n - j}(P)A_{\mathfrak{p}} = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$ với $j < n$, và cả hai đều là toàn bộ vành khi $j \ge n$. Theo @lem:lclz-ideals, $\operatorname{Fitt}_j(M)A_{\mathfrak{p}} = A_{\mathfrak{p}}$ đúng khi $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$.
 
 Vậy chỉ cần chứng minh điều sau. Với một vành địa phương $R$ có iđêan tối đại $\mathfrak{m}$ và $d = \dim M/\mathfrak{m}M$, ta có $\operatorname{Fitt}_j(M) = R$ đúng khi $j \ge d$. Theo A6, @prop:jrad-minimal-generators, $M$ có một hệ sinh $m_1, \dots, m_d$ mà các ảnh của nó lập thành một cơ sở của $M/\mathfrak{m}M$. Một quan hệ $\sum r_i m_i = 0$ rút gọn thành một quan hệ giữa các phần tử của cơ sở này, nên mọi $r_i \in \mathfrak{m}$. Khi đó mọi định thức con của một ma trận quan hệ đều nằm trong $\mathfrak{m}$, và $\operatorname{Fitt}_j(M) \subseteq \mathfrak{m}$ với $j < d$. Với $j \ge d$, ta có $\operatorname{Fitt}_j(M) = R$ theo @def:talg-fitting-ideal. Các iđêan này không phụ thuộc vào hệ sinh (A6, @thm:talg-fitting-invariant). Cuối cùng, $M$ sinh bởi $j$ phần tử đúng khi $j \ge d$, cũng theo A6, @prop:jrad-minimal-generators.
 :::

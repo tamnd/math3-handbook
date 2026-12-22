@@ -4547,10 +4547,10 @@
 - id: certifiable-function
   term:
     en: certifiable function
-    vi: hàm có chứng nhận
+    vi: hàm có chứng chỉ
   forms:
     en: [certifiable functions]
-    vi: [các hàm có chứng nhận]
+    vi: [các hàm có chứng chỉ]
   home: D4/07-exposure-martingales/05-expo-talagrand
   prerequisites: [talagrand-inequality, median]
 - id: up-set
@@ -5333,10 +5333,10 @@
 - id: error-evaluator-polynomial
   term:
     en: error evaluator polynomial
-    vi: đa thức định giá lỗi
+    vi: đa thức tính giá trị lỗi
   forms:
     en: [error evaluator polynomials, error evaluator]
-    vi: [các đa thức định giá lỗi]
+    vi: [các đa thức tính giá trị lỗi]
   home: D5/08-berlekamp-welch/03-bwd-syndromes
   prerequisites: [error-locator-polynomial]
 - id: key-equation

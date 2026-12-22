@@ -71,7 +71,7 @@ và $D_{S_4, 3}$ có các hàng $(1, 0, 0, 0)$, $(0, 1, 0, 0)$, $(1, 1, 0, 0)$, 
 :::
 
 ::: proof
-Các môđun đơn là các môđun của @sec:modr-count. Với $S_3$ tại $p = 2$ và $S_4$ tại $p = 2$, lấy các lớp của $1$ và $(1\,2\,3)$. Môđun $V_0$ là rút gọn của lưới các vectơ có tổng $0$ trong $\mathbb{Z}^3$, nên $\varphi_{V_0}$ là $\chi_2$ của $S_3$ trên các lớp này, $(2, -1)$, và $\varphi_1 = (1, 1)$. Với $S_4$, ở đó $\chi_2 = (2, -1)$ và $\chi_3 = \chi_3' = (3, 0) = \varphi_1 + \varphi_{V_0}$. Với $S_3$ tại $p = 3$, lấy $1$ và $(1\,2)$: $\chi_2 = (2, 0) = \varphi_1 + \varphi_{\operatorname{sgn}}$. Với $S_4$ tại $p = 3$, $W$ là rút gọn của lưới các vectơ có tổng $0$ trong $\mathbb{Z}^4$, nên $\varphi_W = \chi_3$, và $\varphi_{W \otimes \operatorname{sgn}} = \chi_3'$, trên các lớp $p$-chính quy. Trên các lớp của $1$, $(1\,2)$, $(1\,2)(3\,4)$ và $(1\,2\,3\,4)$, ta có $\chi_2 = (2, 0, 2, 0) = \varphi_1 + \varphi_{\operatorname{sgn}}$.
+Các môđun đơn là các môđun của @sec:modr-count. Với $S_3$ tại $p = 2$ và $S_4$ tại $p = 2$, lấy các lớp của $1$ và $(1\,2\,3)$. Môđun $V_0$ là rút gọn của dàn các vectơ có tổng $0$ trong $\mathbb{Z}^3$, nên $\varphi_{V_0}$ là $\chi_2$ của $S_3$ trên các lớp này, $(2, -1)$, và $\varphi_1 = (1, 1)$. Với $S_4$, ở đó $\chi_2 = (2, -1)$ và $\chi_3 = \chi_3' = (3, 0) = \varphi_1 + \varphi_{V_0}$. Với $S_3$ tại $p = 3$, lấy $1$ và $(1\,2)$: $\chi_2 = (2, 0) = \varphi_1 + \varphi_{\operatorname{sgn}}$. Với $S_4$ tại $p = 3$, $W$ là rút gọn của dàn các vectơ có tổng $0$ trong $\mathbb{Z}^4$, nên $\varphi_W = \chi_3$, và $\varphi_{W \otimes \operatorname{sgn}} = \chi_3'$, trên các lớp $p$-chính quy. Trên các lớp của $1$, $(1\,2)$, $(1\,2)(3\,4)$ và $(1\,2\,3\,4)$, ta có $\chi_2 = (2, 0, 2, 0) = \varphi_1 + \varphi_{\operatorname{sgn}}$.
 :::
 
 Các phép kiểm thử của gói tìm ra các ma trận này, và các ma trận của $S_5$ trong @exr:modr-specht. @fig:modr-decomposition vẽ hai ma trận của $S_4$.
@@ -85,7 +85,7 @@ Nếu $p \nmid |G|$ thì rút gọn của mỗi $\chi \in \operatorname{Irr}(G)$
 :::
 
 ::: proof
-Ở đây $k[G]$ là nửa đơn theo @thm:msk-maschke, nên $k[G] \cong \bigoplus_j S_j^{n_j}$ với $n_j = \dim S_j$ và $\sum_j n_j^2 = |G|$ (@cor:artw-closed). Hơn nữa $k[G]$ là rút gọn của lưới $R[G]$ của biểu diễn chính quy, có đặc trưng là $\sum_\chi \chi(1)\chi$. So sánh các đặc trưng Brauer, ta được $n_j = \sum_\chi d_{\chi j}\chi(1)$. Mỗi hàng của $D$ có một phần tử khác không. Vậy
+Ở đây $k[G]$ là nửa đơn theo @thm:msk-maschke, nên $k[G] \cong \bigoplus_j S_j^{n_j}$ với $n_j = \dim S_j$ và $\sum_j n_j^2 = |G|$ (@cor:artw-closed). Hơn nữa $k[G]$ là rút gọn của dàn $R[G]$ của biểu diễn chính quy, có đặc trưng là $\sum_\chi \chi(1)\chi$. So sánh các đặc trưng Brauer, ta được $n_j = \sum_\chi d_{\chi j}\chi(1)$. Mỗi hàng của $D$ có một phần tử khác không. Vậy
 $$ |G| = \sum_j n_j^2 \ge \sum_j\sum_\chi d_{\chi j}^2\chi(1)^2 \ge \sum_\chi \chi(1)^2 = |G| . $$
 Đẳng thức buộc mỗi hàng có đúng một phần tử khác không, bằng $1$, và mỗi cột có nhiều nhất một phần tử khác không. Vì mọi lớp đều $p$-chính quy, $D$ là ma trận vuông, nên nó là một ma trận hoán vị.
 :::

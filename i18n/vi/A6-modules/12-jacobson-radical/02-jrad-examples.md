@@ -30,7 +30,7 @@ Trong một vành giao hoán, các phần tử lũy linh tạo thành một iđ�
 
 **Các vành $\mathbb{Z}/n$.** Cho $n \geq 2$, và cho $r$ là tích của các số nguyên tố phân biệt $p$ chia hết $n$. Các iđêan tối đại của $\mathbb{Z}/n$ là các $p\mathbb{Z}/n$ với $p \mid n$, nên
 $$ J(\mathbb{Z}/n) = \bigcap_{p \mid n} p\mathbb{Z}/n = r\mathbb{Z}/n . $$
-Đây cũng là các phần tử lũy linh: $x$ lũy linh modulo $n$ đúng khi mọi ước nguyên tố của $n$ đều chia hết $x$. Vậy $J(\mathbb{Z}/n) = 0$ đúng khi $n$ không có nhân tử bình phương. Với $n = 72$ ta có $r = 6$, $J^2 = (36)$, $J^3 = 0$ và $(\mathbb{Z}/72)/J \cong \mathbb{Z}/6$.
+Đây cũng là các phần tử lũy linh: $x$ lũy linh modulo $n$ đúng khi mọi ước nguyên tố của $n$ đều chia hết $x$. Vậy $J(\mathbb{Z}/n) = 0$ đúng khi $n$ không có ước chính phương. Với $n = 72$ ta có $r = 6$, $J^2 = (36)$, $J^3 = 0$ và $(\mathbb{Z}/72)/J \cong \mathbb{Z}/6$.
 
 **Vành địa phương.** Cho $R$ là vành địa phương, với $\mathfrak{m}$ là tập các phần tử không khả nghịch (@def:flen-local-ring). Theo @prop:flen-local-ideal, $\mathfrak{m}$ là iđêan trái tối đại duy nhất, nên $J(R) = \mathfrak{m}$, và $R/J(R)$ là một vành chia. Ngược lại, cho $R/J(R)$ là một vành chia. Khi đó $R \neq 0$. Mỗi $u \notin J(R)$ có ảnh khả nghịch, nên $u$ khả nghịch theo @prop:jrad-unit-criterion. Hơn nữa $J(R)$ là một iđêan trái thực sự, nên nó không chứa phần tử khả nghịch nào. Vậy các phần tử không khả nghịch chính là $J(R)$, và tổng của hai phần tử không khả nghịch là không khả nghịch. Vậy $R$ là vành địa phương.
 

@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:flt-local
 1. Ta có $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$, nên $\mathbb{Z}/2$ là một hạng tử trực tiếp của môđun tự do có hạng $1$. Nó xạ ảnh và phẳng. Nó không tự do, vì một môđun tự do hữu hạn khác không có ít nhất $6$ phần tử.
-2. Ma trận biểu diễn có một cột với các phần tử $1, 2$. Vậy $\operatorname{Fitt}_0 = 0$, vì không có định thức con cỡ $2 \times 2$ nào, và $\operatorname{Fitt}_1 = (1, 2) = \mathbb{Z}$. Theo @prop:flt-projective, môđun này tự do địa phương có hạng $1$, nên nó phẳng. Nó thậm chí còn tự do, với lớp của $(0, 1)$ là một cơ sở.
+2. Ma trận trình bày có một cột với các phần tử $1, 2$. Vậy $\operatorname{Fitt}_0 = 0$, vì không có định thức con cỡ $2 \times 2$ nào, và $\operatorname{Fitt}_1 = (1, 2) = \mathbb{Z}$. Theo @prop:flt-projective, môđun này tự do địa phương có hạng $1$, nên nó phẳng. Nó thậm chí còn tự do, với lớp của $(0, 1)$ là một cơ sở.
 3. Không. Giả sử $\mathfrak{m}_{\mathfrak{m}}$ tự do trên $A_{\mathfrak{m}}$, với $A = k[x, y]$. Nó cần hai phần tử sinh, vì $\mathfrak{m}/\mathfrak{m}^2$ có số chiều $2$, nên hạng của nó là $2$. Địa phương hóa tiếp tại $(0)$ cho trường $k(x, y)$, có số chiều $1$ trên chính nó, một mâu thuẫn.
 :::
 
@@ -131,7 +131,7 @@ Cho $\mathfrak{m}$ và $\mathfrak{n}$ là các iđêan tối đại của $A$ v�
 ::: solution exr:flt-equational
 1. Với $m = 1$, phần 3 là phần 2. Cho $m \geq 2$ và $Px = 0$. Cho $p$ là hàng đầu của $P$ và $P'$ là ma trận gồm các hàng khác. Hệ thức $px = 0$ là tầm thường, nên $x = B_1 y_1$ với $pB_1 = 0$. Khi đó $(P'B_1)y_1 = P'x = 0$, và $P'B_1$ có $m - 1$ hàng. Theo quy nạp $y_1 = B_2 y$ với $P'B_1B_2 = 0$. Đặt $B = B_1B_2$. Khi đó $x = By$, $pB = (pB_1)B_2 = 0$ và $P'B = 0$, nên $PB = 0$.
 2. Cho $N$ có các phần tử sinh $e_1, \dots, e_n$, và cho các hàng của ma trận $P$ sinh ra các hệ thức giữa chúng. Cho $f : N \to M$ là tuyến tính và $x$ là cột gồm các $f(e_i)$. Khi đó $Px = 0$, nên $x = By$ với $PB = 0$ và $y \in M^q$. Các hàng của $B$ thỏa mãn các hệ thức của $N$, nên $e_i \mapsto (b_{i1}, \dots, b_{iq})$ xác định một ánh xạ tuyến tính $g : N \to A^q$. Cho $h : A^q \to M$ gửi vectơ cơ sở thứ $j$ thành $y_j$. Khi đó $hg(e_i) = \sum_j b_{ij}y_j = x_i = f(e_i)$, nên $f = hg$.
-3. Cho $\sum_i a_i x_i = 0$ trong $M$, và cho $N$ là $A^n$ chia cho môđun con sinh bởi $(a_1, \dots, a_n)$. Nó có biểu diễn hữu hạn, và $e_i \mapsto x_i$ xác định một ánh xạ tuyến tính $N \to M$. Viết ánh xạ này thành $N \xrightarrow{g} A^q \xrightarrow{h} M$. Cho $g(e_i) = (b_{i1}, \dots, b_{iq})$, và cho $y_j$ là ảnh của vectơ cơ sở thứ $j$ qua $h$. Khi đó $x_i = \sum_j b_{ij}y_j$. Áp dụng $g$ cho $\sum_i a_i e_i = 0$ cho $\sum_i a_ib_{ij} = 0$ với mọi $j$. Vậy hệ thức là tầm thường, và $M$ phẳng theo @thm:flt-equational.
+3. Cho $\sum_i a_i x_i = 0$ trong $M$, và cho $N$ là $A^n$ chia cho môđun con sinh bởi $(a_1, \dots, a_n)$. Nó có trình bày hữu hạn, và $e_i \mapsto x_i$ xác định một ánh xạ tuyến tính $N \to M$. Viết ánh xạ này thành $N \xrightarrow{g} A^q \xrightarrow{h} M$. Cho $g(e_i) = (b_{i1}, \dots, b_{iq})$, và cho $y_j$ là ảnh của vectơ cơ sở thứ $j$ qua $h$. Khi đó $x_i = \sum_j b_{ij}y_j$. Áp dụng $g$ cho $\sum_i a_i e_i = 0$ cho $\sum_i a_ib_{ij} = 0$ với mọi $j$. Vậy hệ thức là tầm thường, và $M$ phẳng theo @thm:flt-equational.
 :::
 
 ::: solution exr:flt-going-down
@@ -179,7 +179,7 @@ Với $(x, u) \mapsto (x^2, u^2)$, các phương trình trên $(a, b)$ là $x^2 
 :::
 
 ::: solution exr:flt-lean
-Bổ đề `Module.free_of_flat_of_isLocalRing` chỉ đòi hỏi một môđun hữu hạn sinh. Lean tự tìm ra rằng một môđun có biểu diễn hữu hạn là hữu hạn sinh.
+Bổ đề `Module.free_of_flat_of_isLocalRing` chỉ đòi hỏi một môđun hữu hạn sinh. Lean tự tìm ra rằng một môđun có trình bày hữu hạn là hữu hạn sinh.
 
 ```lean
 import Mathlib

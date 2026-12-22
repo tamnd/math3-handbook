@@ -17,7 +17,7 @@ là **đa thức của toán tử** $T$ cho bởi $p$. Ở đây $T^k$ là $T$ h
 ::: lean def:minp-evaluation
 :::
 
-Số hạng tự do trở thành $a_0 I$, chứ không phải $a_0$. Với $p(x) = x^2 - 5x - 2$ và ma trận $A$ của phần mở đầu, $p(A) = A^2 - 5A - 2I = 0$. Nếu $[T]$ là ma trận của $T$ trong một cơ sở thì $p(T)$ có ma trận $p([T])$, vì tổng, bội vô hướng và tích của các toán tử chuyển thành cùng các phép toán trên ma trận của chúng.
+Hạng tử tự do trở thành $a_0 I$, chứ không phải $a_0$. Với $p(x) = x^2 - 5x - 2$ và ma trận $A$ của phần mở đầu, $p(A) = A^2 - 5A - 2I = 0$. Nếu $[T]$ là ma trận của $T$ trong một cơ sở thì $p(T)$ có ma trận $p([T])$, vì tổng, bội vô hướng và tích của các toán tử chuyển thành cùng các phép toán trên ma trận của chúng.
 
 ::: proposition prop:minp-evaluation (Phép thay giữ tổng và tích)
 Với các đa thức $p$ và $q$ trên $F$ và một vô hướng $c$:

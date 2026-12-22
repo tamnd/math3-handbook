@@ -3563,10 +3563,10 @@
 - id: maximal-atlas
   term:
     en: maximal atlas
-    vi: tập bản đồ cực đại
+    vi: tập bản đồ tối đại
   forms:
     en: [maximal atlases, maximal smooth atlas]
-    vi: [các tập bản đồ cực đại]
+    vi: [các tập bản đồ tối đại]
   home: G4/01-smooth-manifolds/03-smf-atlases
   prerequisites: [smooth-atlas]
   mathlib: StructureGroupoid.maximalAtlas

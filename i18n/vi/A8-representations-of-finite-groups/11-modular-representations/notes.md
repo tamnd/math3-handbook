@@ -18,4 +18,4 @@ Trong Mathlib [@mathlib2026], định lý Maschke là `MonoidAlgebra.Submodule.e
 
 ## Sách khác
 
-[@serre1977, Part III] chứng minh @thm:modr-brauer-nesbitt, @thm:modr-cdc và sự tồn tại của các lưới, bằng các vành định giá rời rạc đầy đủ. [@webb2016] trình bày các môđun xạ ảnh, các đặc trưng Brauer, các ma trận $D$ và $C$, và các khối, với nhiều ví dụ nhỏ. [@alperin1986] bắt đầu từ căn và đi tới các đỉnh, các nguồn, tương ứng Green và các nhóm khuyết.
+[@serre1977, Part III] chứng minh @thm:modr-brauer-nesbitt, @thm:modr-cdc và sự tồn tại của các dàn, bằng các vành định giá rời rạc đầy đủ. [@webb2016] trình bày các môđun xạ ảnh, các đặc trưng Brauer, các ma trận $D$ và $C$, và các khối, với nhiều ví dụ nhỏ. [@alperin1986] bắt đầu từ căn và đi tới các đỉnh, các nguồn, tương ứng Green và các nhóm khuyết.

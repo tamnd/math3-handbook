@@ -20,7 +20,7 @@ Lấy $R = \mathbb{Z}$. Một môđun trên $\mathbb{Z}$ là một nhóm abel (@
 
 Các chứng minh trong A3 và ở đây chạy cùng một thuật toán. A3 rút gọn một ma trận trên $\mathbb{Z}$ bằng phép chia có dư, và cỡ $|a|$ của một phần tử giảm sau mỗi bước. Ở đây một bước Bézout thay cho phép chia, và độ dài $\ell(a)$ giảm. Vậy các chứng minh của chương này đúng cho mọi miền iđêan chính, kể cả các vành như $\mathbb{Z}[(1 + \sqrt{-19})/2]$ không có phép chia có dư. Với $R = F[x]$, chương này cho các dạng chính tắc của A2, là chủ đề của Chương 10.
 
-Định lý cấu trúc cũng đếm được nhiều thứ. Một nhóm con $N$ có chỉ số $n$ trong $\mathbb{Z}^2$ là một lưới, và thương $\mathbb{Z}^2 / N$ là một nhóm cấp $n$. Theo @cor:snf-cyclic-test, thương là cyclic khi và chỉ khi $d_1 = 1$, tức là khi các phần tử của một ma trận của một cơ sở của $N$ có ước chung lớn nhất $1$.
+Định lý cấu trúc cũng đếm được nhiều thứ. Một nhóm con $N$ có chỉ số $n$ trong $\mathbb{Z}^2$ là một dàn, và thương $\mathbb{Z}^2 / N$ là một nhóm cấp $n$. Theo @cor:snf-cyclic-test, thương là cyclic khi và chỉ khi $d_1 = 1$, tức là khi các phần tử của một ma trận của một cơ sở của $N$ có ước chung lớn nhất $1$.
 
 ::: proposition prop:snf-sublattice-count (Nhóm con có chỉ số hữu hạn trong mặt phẳng)
 Với mỗi $n \geq 1$, các nhóm con có chỉ số $n$ trong $\mathbb{Z}^2$ là các nhóm con sinh bởi $(a, b)$ và $(0, d)$ với $ad = n$ và $0 \leq b < d$, mỗi nhóm con xuất hiện một lần. Vậy có $\sigma(n) = \sum_{d \mid n} d$ nhóm con như vậy. Thương cho một nhóm con như vậy là cyclic khi và chỉ khi $\gcd(a, b, d) = 1$.
@@ -34,10 +34,10 @@ Cho $(x, y) \in N$. Khi đó $x = ka$ với một số nguyên $k$ nào đó, v�
 Thương là cyclic khi và chỉ khi $d_1 = 1$. Theo @prop:snf-minors, $d_1$ là ước chung lớn nhất của các phần tử $a$, $b$, $0$ và $d$.
 :::
 
-@fig:snf-sublattice-count cho thấy số đếm với $n \leq 40$. Với $n$ không có nhân tử chính phương, mọi thương đều cyclic, như @cor:snf-cyclic-test dự đoán: một nhóm cấp $n$ có dạng $\mathbb{Z}/d_1 \oplus \mathbb{Z}/d_2$ với $d_1 \mid d_2$ thì có $d_1^2 \mid n$. @exr:snf-sublattice-count chỉ ra rằng số nhóm con có thương cyclic là $n \prod_{p \mid n} (1 + 1/p)$.
+@fig:snf-sublattice-count cho thấy số đếm với $n \leq 40$. Với $n$ không có ước chính phương, mọi thương đều cyclic, như @cor:snf-cyclic-test dự đoán: một nhóm cấp $n$ có dạng $\mathbb{Z}/d_1 \oplus \mathbb{Z}/d_2$ với $d_1 \mid d_2$ thì có $d_1^2 \mid n$. @exr:snf-sublattice-count chỉ ra rằng số nhóm con có thương cyclic là $n \prod_{p \mid n} (1 + 1/p)$.
 
 ::: figure fig:snf-sublattice-count {fig=a4-snf-sublattice-count width=0.95}
-Số $\sigma(n)$ các nhóm con có chỉ số $n$ trong $\mathbb{Z}^2$ với $n = 1, \dots, 40$. Phần dưới của mỗi cột đếm các nhóm con có thương cyclic. Phần trên, chỉ có khi $n$ có một nhân tử chính phương, đếm các nhóm con có thương $\mathbb{Z}/d_1 \oplus \mathbb{Z}/d_2$ với $d_1 > 1$. Với $n = 36$, hai phần là $72$ và $19$.
+Số $\sigma(n)$ các nhóm con có chỉ số $n$ trong $\mathbb{Z}^2$ với $n = 1, \dots, 40$. Phần dưới của mỗi cột đếm các nhóm con có thương cyclic. Phần trên, chỉ có khi $n$ có một ước chính phương lớn hơn 1, đếm các nhóm con có thương $\mathbb{Z}/d_1 \oplus \mathbb{Z}/d_2$ với $d_1 > 1$. Với $n = 36$, hai phần là $72$ và $19$.
 :::
 
 ::: example ex:snf-index-four (Các nhóm con có chỉ số 4)

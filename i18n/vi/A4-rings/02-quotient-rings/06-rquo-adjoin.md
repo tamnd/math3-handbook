@@ -139,7 +139,7 @@ for r.Deg() >= m {
 }
 ```
 
-Mỗi lượt của vòng lặp xóa số hạng cao nhất của $r$, nên $\deg r$ giảm và vòng lặp kết thúc. Cuối cùng $f = qg + r$ với $\deg r < m$. Chẳng hạn, trên $\mathbb{F}_3$ thuật toán cho
+Mỗi lượt của vòng lặp xóa hạng tử cao nhất của $r$, nên $\deg r$ giảm và vòng lặp kết thúc. Cuối cùng $f = qg + r$ với $\deg r < m$. Chẳng hạn, trên $\mathbb{F}_3$ thuật toán cho
 $$ x^4 + 1 = (x^2 + 2)(x^2 + 1) + 2 . $$
 Vậy trong $\mathbb{F}_9$ ta có $\alpha^4 + 1 = 2$, phù hợp với $\alpha^4 = 1$.
 

@@ -3309,7 +3309,7 @@
 - id: module-presentation
   term:
     en: presentation matrix
-    vi: ma trận biểu diễn
+    vi: ma trận trình bày
   forms:
     en: [presentation matrices]
   home: A4/08-modules/08-modh-presentations
@@ -3360,7 +3360,7 @@
 - id: operator-presentation
   term:
     en: presentation of an operator
-    vi: biểu diễn của một toán tử
+    vi: trình bày của một toán tử
   forms:
     en: [presentations of an operator]
   home: A4/10-canonical-forms/02-canf-presentation

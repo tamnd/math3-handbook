@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Vành $\hat{A}$ có thể lớn hơn $A$ rất nhiều: $\mathbb{Z}_p$ và $k[[x]]$ là không đếm được, ngay cả khi $k$ hữu hạn. Dù vậy, các iđêan của nó vẫn hữu hạn sinh khi $A$ là Noether. Chứng minh xét các hạng tử bậc thấp nhất của các phần tử, giống như chứng minh định lý cơ sở trong A4 xét các hạng tử dẫn đầu.
+Vành $\hat{A}$ có thể lớn hơn $A$ rất nhiều: $\mathbb{Z}_p$ và $k[[x]]$ là không đếm được, ngay cả khi $k$ hữu hạn. Dù vậy, các iđêan của nó vẫn hữu hạn sinh khi $A$ là Noether. Chứng minh xét các hạng tử bậc thấp nhất của các phần tử, giống như chứng minh định lý cơ sở trong A4 xét các hạng tử cao nhất.
 
 ## Vành phân bậc liên kết
 

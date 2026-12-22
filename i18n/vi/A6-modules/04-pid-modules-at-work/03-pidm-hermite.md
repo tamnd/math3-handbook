@@ -84,11 +84,11 @@ r++
 
 Hàm `Div` của `math/big` làm tròn về phía $-\infty$ khi số chia dương, đó chính là phần nguyên dưới của bước 6.
 
-## Các lưới con của mặt phẳng
+## Các dàn con của mặt phẳng
 
 Một nhóm con $\Lambda \subseteq \mathbb{Z}^2$ có chỉ số hữu hạn $n$ thì có hạng $2$. Dạng chuẩn Hermite của nó có hai hàng khác không, và theo dạng bậc thang, nó là
 $$ \begin{pmatrix} a & b \\ 0 & d \end{pmatrix}, \qquad a, d > 0, \quad 0 \leq b < d , $$
-với $ad = n$, vì chỉ số là giá trị tuyệt đối của định thức (@prop:fab-index-det). Theo @thm:pidm-hermite, mỗi $\Lambda$ có đúng một cơ sở như vậy. Đây là danh sách của @prop:snf-sublattice-count, nên A4 đã viết ra dạng chuẩn Hermite trong mặt phẳng, và số đếm $\sigma(n) = \sum_{d \mid n} d$ của nó là số các ma trận này. @fig:pidm-hermite vẽ một nhóm con cùng hai cơ sở của nó, và @fig:pidm-sublattices vẽ bảy lưới có chỉ số $4$ của @ex:snf-index-four.
+với $ad = n$, vì chỉ số là giá trị tuyệt đối của định thức (@prop:fab-index-det). Theo @thm:pidm-hermite, mỗi $\Lambda$ có đúng một cơ sở như vậy. Đây là danh sách của @prop:snf-sublattice-count, nên A4 đã viết ra dạng chuẩn Hermite trong mặt phẳng, và số đếm $\sigma(n) = \sum_{d \mid n} d$ của nó là số các ma trận này. @fig:pidm-hermite vẽ một nhóm con cùng hai cơ sở của nó, và @fig:pidm-sublattices vẽ bảy dàn có chỉ số $4$ của @ex:snf-index-four.
 
 ::: figure fig:pidm-hermite {fig=a6-pidm-hermite width=0.9}
 Nhóm con $\Lambda \subseteq \mathbb{Z}^2$ có chỉ số $8$ sinh bởi $(3, 1)$ và $(1, 3)$. Bên trái: ô ứng với cơ sở này. Bên phải: ô ứng với cơ sở Hermite $(1, 3)$, $(0, 8)$ của nó, cơ sở duy nhất có dạng $(a, b)$, $(0, d)$ với $0 \leq b < d$. Cả hai ô đều có diện tích $8$, và $\Lambda$ là tập các $(x, y)$ với $y \equiv 3x \pmod 8$.
