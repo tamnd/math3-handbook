@@ -123,11 +123,11 @@ func invMod(a, m Poly, p int) Poly {
 	return u
 }
 
-// monic returns the monic polynomial of degree d over F_p with number k, read in base p from the constant term up.
-func monic(d, k, p int) Poly {
+// monic returns the monic polynomial of degree d over F_p with number c, read in base p from the constant term up.
+func monic(d, c, p int) Poly {
 	g := make(Poly, d+1)
 	for i := 0; i < d; i++ {
-		g[i], k = k%p, k/p
+		g[i], c = c%p, c/p
 	}
 	g[d] = 1
 	return g
@@ -153,8 +153,8 @@ func SplitPoly(p int, f Poly) []PolyFactor {
 		for i := 0; i < d; i++ {
 			pd *= p
 		}
-		for k := 0; k < pd; k++ { // every monic g of degree d; one that divides rest is irreducible
-			g, e := monic(d, k, p), 0
+		for c := 0; c < pd; c++ { // every monic g of degree d; one that divides rest is irreducible
+			g, e := monic(d, c, p), 0
 			for {
 				q, r := divmod(rest, g, p)
 				if len(r) > 0 {
@@ -214,8 +214,8 @@ func Length(n int, gens [][]int) (int, bool) {
 	}
 	count := 0
 	m := make([]int, n)
-	for k := 0; k < total; k++ { // every monomial with m[i] < bound[i]
-		for i, r := 0, k; i < n; i++ {
+	for c := 0; c < total; c++ { // every monomial with m[i] < bound[i]
+		for i, r := 0, c; i < n; i++ {
 			m[i], r = r%bound[i], r/bound[i]
 		}
 		standard := true

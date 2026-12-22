@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.41pt" height="132.35pt" viewBox="0 0 264.41 132.35">
 <!-- figure a7-nart-fat-points from figs/A7/a7-nart-fat-points.py, function fat_points; fig:nart-fat-points -->
-<metadata id="m3-figure">{"name": "a7-nart-fat-points", "source": "figs/A7/a7-nart-fat-points.py", "function": "fat_points", "labels": ["fig:nart-fat-points"], "sha256": "86dd39739c2990c90f154e9ae2e3502d92f88630ac0f9b5de698b89def9e8ba6", "alt": "Two panels. Left, labeled k[x, y]/(x, y)^2 with basis 1, x, y: a dot at the origin with eight short arrows pointing out in all directions. Right, labeled k[x, y]/(x^2, y) with basis 1, x: a dot at the origin with two short arrows along the horizontal axis only."}</metadata>
+<metadata id="m3-figure">{"name": "a7-nart-fat-points", "source": "figs/A7/a7-nart-fat-points.py", "function": "fat_points", "labels": ["fig:nart-fat-points"], "sha256": "08f6c8fabed4414cd92387a1de50b0efe6b95f2ff2fb0a9e23bc37ac62a819c1", "alt": "Two panels. Left, labeled k[x, y]/(x, y)^2 with basis 1, x, y: a dot at the origin with eight short arrows pointing out in all directions. Right, labeled k[x, y]/(x^2, y) with basis 1, x: a dot at the origin with two short arrows along the horizontal axis only."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

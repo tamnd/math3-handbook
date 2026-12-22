@@ -36,8 +36,8 @@ def fat_points(left, right):
     for c in (left, right):
         c.segment((-1.0, 0), (1.0, 0), color="muted", width=0.4)
         c.segment((0, -0.8), (0, 0.8), color="muted", width=0.4)
-    for k in range(8):
-        t = math.pi * k / 4
+    for j in range(8):
+        t = math.pi * j / 4
         left.arrow((0, 0), (R * math.cos(t), R * math.sin(t)), color=tint(COL, 0.3), width=0.6)
     for s in (-1, 1):
         right.arrow((0, 0), (s * R, 0), color=tint(COL, 0.3), width=0.6)

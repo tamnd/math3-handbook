@@ -25,9 +25,9 @@ A ring $A$ is Artinian exactly when it is Noetherian and every prime ideal of $A
 :::
 
 ::: proof
-Let $A$ be Artinian. Every prime is maximal by @prop:nart-primes-maximal. By @cor:nart-artinian-radical there are finitely many maximal ideals with $(\mathfrak{m}_1 \cdots \mathfrak{m}_r)^k = 0$. This is a product of $rk$ maximal ideals equal to $0$, so $A$ is Noetherian by @lem:nart-chain-length.
+Let $A$ be Artinian. Every prime is maximal by @prop:nart-primes-maximal. By @cor:nart-artinian-radical there are finitely many maximal ideals with $(\mathfrak{m}_1 \cdots \mathfrak{m}_r)^N = 0$. This is a product of $rN$ maximal ideals equal to $0$, so $A$ is Noetherian by @lem:nart-chain-length.
 
-Conversely, let $A \neq 0$ be Noetherian with every prime maximal. By @sec:prsp-noetherian, $A$ has finitely many minimal primes $\mathfrak{m}_1, \dots, \mathfrak{m}_r$, and they are maximal. Every maximal ideal contains a minimal prime by @prop:prsp-minimal-exist, so it is one of the $\mathfrak{m}_i$. With $I = 0$, @eq:prsp-radical-minimal gives $\operatorname{nil}(A) = \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_r$. It is nilpotent by @prop:nart-radical-power, say $\operatorname{nil}(A)^k = 0$. Then $(\mathfrak{m}_1 \cdots \mathfrak{m}_r)^k = 0$, and @lem:nart-chain-length shows that $A$ is Artinian.
+Conversely, let $A \neq 0$ be Noetherian with every prime maximal. By @sec:prsp-noetherian, $A$ has finitely many minimal primes $\mathfrak{m}_1, \dots, \mathfrak{m}_r$, and they are maximal. Every maximal ideal contains a minimal prime by @prop:prsp-minimal-exist, so it is one of the $\mathfrak{m}_i$. With $I = 0$, @eq:prsp-radical-minimal gives $\operatorname{nil}(A) = \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_r$. It is nilpotent by @prop:nart-radical-power, say $\operatorname{nil}(A)^N = 0$. Then $(\mathfrak{m}_1 \cdots \mathfrak{m}_r)^N = 0$, and @lem:nart-chain-length shows that $A$ is Artinian.
 :::
 
 This keeps the promise of A4, @sec:noeth-artinian: an Artinian ring is Noetherian. For the first half of the proof one can also quote the Hopkins-Levitzki theorem of A6, which holds for rings that are not commutative (A6, @thm:jrad-hopkins-levitzki). It gives more: an Artinian ring has finite length as a module over itself, and so has every finitely generated module over it.

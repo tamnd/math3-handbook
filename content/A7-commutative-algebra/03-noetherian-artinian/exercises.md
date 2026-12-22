@@ -62,7 +62,7 @@ Show that an Artinian ring whose residue fields are all finite is a finite ring.
 Akizuki proved that a commutative ring with $1$ whose falling chains of ideals stop is Noetherian.
 
 1. Let $A$ be an Artinian ring and $K$ a minimal nonzero ideal. Show that $K = (a)$ for every $a \neq 0$ in $K$, and that $K \cong A/\mathfrak{m}$ for a maximal ideal $\mathfrak{m}$.
-2. Let $A$ be an Artinian ring with $1$ and $J$ its Jacobson radical. Take $k$ with $J^k = J^{k + 1}$ and put $I = J^k$. If $I \neq 0$, choose an ideal $K$ minimal with $IK \neq 0$. Show that $K = (a)$ is principal, that $Ia = (a)$, and reach a contradiction with $a = ya$, $y \in J$.
+2. Let $A$ be an Artinian ring with $1$ and $J$ its Jacobson radical. Take $N$ with $J^N = J^{N + 1}$ and put $I = J^N$. If $I \neq 0$, choose an ideal $K$ minimal with $IK \neq 0$. Show that $K = (a)$ is principal, that $Ia = (a)$, and reach a contradiction with $a = ya$, $y \in J$.
 3. A6, @exr:jrad-hopkins1939, shows that a ring without $1$ can be Artinian and not Noetherian. Where does part 2 use the $1$?
 :::
 

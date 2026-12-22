@@ -65,8 +65,8 @@ for _, b := range bound {
 }
 count := 0
 m := make([]int, n)
-for k := 0; k < total; k++ { // every monomial with m[i] < bound[i]
-    for i, r := 0, k; i < n; i++ {
+for c := 0; c < total; c++ { // every monomial with m[i] < bound[i]
+    for i, r := 0, c; i < n; i++ {
         m[i], r = r%bound[i], r/bound[i]
     }
     standard := true

@@ -19,7 +19,7 @@ An Artinian ring has only finitely many maximal ideals.
 :::
 
 ::: proof
-Consider the set of all finite intersections $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_k$ of maximal ideals of $A$. By the minimal condition it has a minimal element $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_k$. For every maximal ideal $\mathfrak{m}$, the intersection $\mathfrak{m} \cap \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_k$ is in the set and is not smaller, so it equals $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_k$. Then $\mathfrak{m} \supseteq \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_k \supseteq \mathfrak{m}_1 \mathfrak{m}_2 \cdots \mathfrak{m}_k$. As $\mathfrak{m}$ is prime, it contains some $\mathfrak{m}_i$, and then $\mathfrak{m} = \mathfrak{m}_i$.
+Consider the set of all finite intersections $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$ of maximal ideals of $A$. By the minimal condition it has a minimal element $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$. For every maximal ideal $\mathfrak{m}$, the intersection $\mathfrak{m} \cap \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$ is in the set and is not smaller, so it equals $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$. Then $\mathfrak{m} \supseteq \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n \supseteq \mathfrak{m}_1 \mathfrak{m}_2 \cdots \mathfrak{m}_n$. As $\mathfrak{m}$ is prime, it contains some $\mathfrak{m}_i$, and then $\mathfrak{m} = \mathfrak{m}_i$.
 :::
 
 Since every prime is maximal, the Jacobson radical of an Artinian ring, the intersection of the maximal ideals, is the intersection of all primes. By @thm:prsp-nilradical it is the nilradical. A6 proved that it is nilpotent (A6, @thm:jrad-artinian-nilpotent). We record the three facts.
@@ -27,11 +27,11 @@ Since every prime is maximal, the Jacobson radical of an Artinian ring, the inte
 ::: corollary cor:nart-artinian-radical (The radical of an Artinian ring)
 Let $A$ be an Artinian ring with maximal ideals $\mathfrak{m}_1, \dots, \mathfrak{m}_r$. Then
 $$ \operatorname{nil}(A) = \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_r , $$ {#eq:nart-radical}
-this ideal is nilpotent, and $(\mathfrak{m}_1 \mathfrak{m}_2 \cdots \mathfrak{m}_r)^k = 0$ for some $k \ge 1$.
+this ideal is nilpotent, and $(\mathfrak{m}_1 \mathfrak{m}_2 \cdots \mathfrak{m}_r)^N = 0$ for some $N \ge 1$.
 :::
 
 ::: proof
-The first two claims were shown above. For the third, take $k$ with $\operatorname{nil}(A)^k = 0$, and use $\mathfrak{m}_1 \cdots \mathfrak{m}_r \subseteq \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_r$.
+The first two claims were shown above. For the third, take $N$ with $\operatorname{nil}(A)^N = 0$, and use $\mathfrak{m}_1 \cdots \mathfrak{m}_r \subseteq \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_r$.
 :::
 
 So $\operatorname{Spec} A$ is a finite set $\{\mathfrak{m}_1, \dots, \mathfrak{m}_r\}$. Each point is closed, since $V(\mathfrak{m}_i) = \{\mathfrak{m}_i\}$ by @eq:prsp-closure-point. A finite set whose points are closed has every subset closed, so the topology is discrete.
@@ -49,7 +49,7 @@ The spectrum of $\mathbb{Q}[x]/(x^3 (x - 1)(x^2 + 1)^2)$: three closed points. T
 Dimension $0$ on its own does not make a ring Artinian. The ring $A = k[x_1, x_2, \dots]/(x_1^2, x_2^2, \dots)$ of @sec:nart-opening has the one prime $(x_1, x_2, \dots)$, so its dimension is $0$. Its nilradical is not nilpotent (@sec:nart-noetherian), and @cor:nart-artinian-radical shows again that it is not Artinian. What it lacks is the Noetherian condition.
 
 ::: check chk:nart-artinian
-1. Find the maximal ideals and the nilradical of $\mathbb{Z}/360$, and the least $k$ with $\operatorname{nil}^k = 0$.
+1. Find the maximal ideals and the nilradical of $\mathbb{Z}/360$, and the least $N$ with $\operatorname{nil}^N = 0$.
 2. Why is $\mathbb{Z}$ not Artinian, by @prop:nart-primes-maximal?
 3. Find the spectrum of $\mathbb{F}_2[x]/(x^4 - 1)$.
 :::

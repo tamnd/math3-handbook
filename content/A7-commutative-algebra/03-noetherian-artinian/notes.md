@@ -14,4 +14,4 @@ In Mathlib [@mathlib2026] the rings are `IsNoetherianRing` and `IsArtinianRing`.
 
 ## Other books
 
-[@atiyahmacdonald1969, Chapters 6 to 8] treat chain conditions, Noetherian rings and Artinian rings, with the structure theorem. [@eisenbud1995, Section 2.4] treats rings and modules of finite length, with the structure theorem for Artinian rings. [@matsumura1986, Section 3] treats Akizuki's theorem and Cohen's theorem together.
+[@atiyahmacdonald1969, Chapters 6 to 8] treat chain conditions, Noetherian rings and Artinian rings, with the structure theorem. [@eisenbud1995, Section 2.4] treats rings and modules of finite length, with the structure theorem for Artinian rings. [@matsumura1986] treats Akizuki's theorem and Cohen's theorem together.

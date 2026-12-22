@@ -13,11 +13,11 @@ is an isomorphism, and each $A_{\mathfrak{m}_i}$ is an Artinian local ring. If $
 This is the **structure theorem for Artinian rings**. Here is the proof of the first part; the uniqueness is @exr:nart-structure-unique.
 
 ::: proof
-By @cor:nart-artinian-radical, $(\mathfrak{m}_1 \cdots \mathfrak{m}_r)^k = 0$ for some $k$, so $\mathfrak{m}_1^k \mathfrak{m}_2^k \cdots \mathfrak{m}_r^k = 0$. Distinct maximal ideals are coprime, and so are their powers (A4, @lem:rcrt-coprime-product). The Chinese remainder theorem (A4, @thm:rcrt-crt) gives
-$$ A \cong A/\mathfrak{m}_1^k \times \dots \times A/\mathfrak{m}_r^k . $$
-A prime of $A/\mathfrak{m}_i^k$ comes from a prime of $A$ that contains $\mathfrak{m}_i^k$, hence $\mathfrak{m}_i$. So $A/\mathfrak{m}_i^k$ has the one prime $\mathfrak{m}_i/\mathfrak{m}_i^k$; it is local, and Artinian as a quotient of $A$.
+By @cor:nart-artinian-radical, $(\mathfrak{m}_1 \cdots \mathfrak{m}_r)^N = 0$ for some $N$, so $\mathfrak{m}_1^N \mathfrak{m}_2^N \cdots \mathfrak{m}_r^N = 0$. Distinct maximal ideals are coprime, and so are their powers (A4, @lem:rcrt-coprime-product). The Chinese remainder theorem (A4, @thm:rcrt-crt) gives
+$$ A \cong A/\mathfrak{m}_1^N \times \dots \times A/\mathfrak{m}_r^N . $$
+A prime of $A/\mathfrak{m}_i^N$ comes from a prime of $A$ that contains $\mathfrak{m}_i^N$, hence $\mathfrak{m}_i$. So $A/\mathfrak{m}_i^N$ has the one prime $\mathfrak{m}_i/\mathfrak{m}_i^N$; it is local, and Artinian as a quotient of $A$.
 
-It remains to identify $A/\mathfrak{m}_i^k$ with $A_{\mathfrak{m}_i}$. Localization at $\mathfrak{m}_i$ commutes with finite products. For $j \neq i$ pick $s \in \mathfrak{m}_j^k$ with $s \notin \mathfrak{m}_i$. It acts as $0$ on $A/\mathfrak{m}_j^k$ and becomes a unit at $\mathfrak{m}_i$, so $(A/\mathfrak{m}_j^k)_{\mathfrak{m}_i} = 0$. In the local ring $A/\mathfrak{m}_i^k$ every element outside $\mathfrak{m}_i$ is already a unit, so $(A/\mathfrak{m}_i^k)_{\mathfrak{m}_i} = A/\mathfrak{m}_i^k$. Thus $A_{\mathfrak{m}_i} \cong A/\mathfrak{m}_i^k$. The composite $A \to A_{\mathfrak{m}_i} \cong A/\mathfrak{m}_i^k$ sends $a$ to its class, so it is the quotient map. Hence the map @eq:nart-structure is the isomorphism above.
+It remains to identify $A/\mathfrak{m}_i^N$ with $A_{\mathfrak{m}_i}$. Localization at $\mathfrak{m}_i$ commutes with finite products. For $j \neq i$ pick $s \in \mathfrak{m}_j^N$ with $s \notin \mathfrak{m}_i$. It acts as $0$ on $A/\mathfrak{m}_j^N$ and becomes a unit at $\mathfrak{m}_i$, so $(A/\mathfrak{m}_j^N)_{\mathfrak{m}_i} = 0$. In the local ring $A/\mathfrak{m}_i^N$ every element outside $\mathfrak{m}_i$ is already a unit, so $(A/\mathfrak{m}_i^N)_{\mathfrak{m}_i} = A/\mathfrak{m}_i^N$. Thus $A_{\mathfrak{m}_i} \cong A/\mathfrak{m}_i^N$. The composite $A \to A_{\mathfrak{m}_i} \cong A/\mathfrak{m}_i^N$ sends $a$ to its class, so it is the quotient map. Hence the map @eq:nart-structure is the isomorphism above.
 :::
 
 Conversely, a finite product of Artinian rings is Artinian, by the argument of part 4 of @prop:nart-stability with falling chains. So the Artinian rings are exactly the finite products of Artinian local rings.
@@ -81,8 +81,8 @@ for d := 1; 2*d <= len(rest)-1; d++ {
     for i := 0; i < d; i++ {
         pd *= p
     }
-    for k := 0; k < pd; k++ { // every monic g of degree d; one that divides rest is irreducible
-        g, e := monic(d, k, p), 0
+    for c := 0; c < pd; c++ { // every monic g of degree d; one that divides rest is irreducible
+        g, e := monic(d, c, p), 0
         for {
             q, r := divmod(rest, g, p)
             if len(r) > 0 {
