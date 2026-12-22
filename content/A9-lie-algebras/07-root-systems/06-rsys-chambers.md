@@ -8,7 +8,7 @@ Different regular vectors can give the same base. We now see exactly when this h
 
 For $\alpha \in \Phi$ let $P_\alpha = \{v \in E : (v, \alpha) = 0\}$ be the mirror of $s_\alpha$. It is a hyperplane of $E$, and $P_{-\alpha} = P_\alpha$. A vector is regular exactly when it lies on none of the $P_\alpha$.
 
-::: definition def:rsys-chamber (Weyl chamber)
+::: definition def:rsys-chamber (Weyl chamber) {lean="none: Mathlib has no Weyl chambers for root systems"}
 Two regular vectors $\gamma, \gamma' \in E$ are on the same side of all mirrors if $(\gamma, \alpha)$ and $(\gamma', \alpha)$ have the same sign for every $\alpha \in \Phi$. This is an equivalence relation on the regular vectors, and its classes are the **Weyl chambers** of $\Phi$.
 :::
 
@@ -19,7 +19,7 @@ The chambers are the connected parts of $E$ with the hyperplanes $P_\alpha$ remo
 For a base $\Delta$ put
 $$ C(\Delta) = \{v \in E : (v, \alpha) > 0 \text{ for all } \alpha \in \Delta\} . $$ {#eq:rsys-fundamental}
 
-::: proposition prop:rsys-chambers-bases (Chambers and bases)
+::: proposition prop:rsys-chambers-bases (Chambers and bases) {lean="none: needs Weyl chambers, which Mathlib does not have"}
 Let $\Phi$ be a root system in $E$.
 
 1. If $\gamma$ and $\gamma'$ lie in the same Weyl chamber, then $\Delta(\gamma) = \Delta(\gamma')$.

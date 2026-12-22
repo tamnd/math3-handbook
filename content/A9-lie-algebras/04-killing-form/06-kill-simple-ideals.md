@@ -34,7 +34,7 @@ Conversely, let $L = L_1 \oplus \dots \oplus L_m$ with $m \ge 1$ and simple idea
 
 ## All ideals and all quotients
 
-::: corollary cor:kill-ideals (Ideals, the derived algebra and quotients)
+::: corollary cor:kill-ideals (Ideals, the derived algebra and quotients) {lean="none: needs Cartan's criterion for ideals and quotients, which Mathlib does not have"}
 Let $L = L_1 \oplus \dots \oplus L_m$ be semisimple, with the simple ideals $L_i$.
 
 1. Every ideal of $L$ is the sum of the $L_i$ that it contains. So $L$ has exactly $2^m$ ideals.

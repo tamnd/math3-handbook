@@ -1,7 +1,7 @@
 ---
 title: "Trọng và không gian trọng"
 source: content/A9-lie-algebras/06-root-space-decomposition/03-rtsp-weights.md
-source_hash: "209f7d30"
+source_hash: "21ebb3d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Nếu $\mu$ là một trọng của $V$ đối với $H$, thì $V_\mu$ là **kh�
 
 Vậy một trọng ghi lại các trị riêng của mọi $h \in H$ trên một vectơ riêng chung. Với $L = \mathfrak{sl}_2$ và $H = \mathbb{C}h$, ta biết một hàm $\mu$ khi biết số $\mu(h)$, và $V_\mu$ là không gian riêng của $h$ ứng với số này. Đây là không gian trọng của @def:sltw-weight.
 
-::: proposition prop:rtsp-weight-decomposition (Phân tích thành các không gian trọng)
+::: proposition prop:rtsp-weight-decomposition (Phân tích thành các không gian trọng) {lean="none: needs toral subalgebras, which Mathlib does not have"}
 Cho $H$ là một đại số con xuyến của $L$, và cho $V$ là một môđun hữu hạn chiều trên $L$.
 
 1. $V$ chỉ có hữu hạn trọng, và $V$ là tổng trực tiếp của các không gian trọng của nó.

@@ -1,7 +1,7 @@
 ---
 title: "Các nghiệm của các đại số cổ điển"
 source: content/A9-lie-algebras/06-root-space-decomposition/09-rtsp-classical.md
-source_hash: "8c4bb68f"
+source_hash: "ae2ebd16"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Vậy $e_i$ có trọng $\varepsilon_i$, $e_{i'}$ có trọng $-\varepsilon_i$, 
 
 ## Bốn danh sách
 
-::: proposition prop:rtsp-classical-roots (Các nghiệm của các đại số cổ điển)
+::: proposition prop:rtsp-classical-roots (Các nghiệm của các đại số cổ điển) {lean="none: a computation of the roots of the classical algebras; Mathlib does not have them"}
 Cho $L$ là một trong các đại số trong bảng, trên $\mathbb{C}$, với $H$ là tập các ma trận đường chéo có vết $0$ cho $\mathfrak{sl}_{n+1}$, và $H$ như trong @eq:rtsp-classical-h cho các đại số khác. Khi đó $H$ là một đại số con xuyến tối đại có số chiều $n$, và các nghiệm là các nghiệm trong bảng.
 
 | $L$ | Điều kiện | Các nghiệm, với $i \neq j$ | Số nghiệm |

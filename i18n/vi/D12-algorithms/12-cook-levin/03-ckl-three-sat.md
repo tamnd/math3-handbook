@@ -1,7 +1,7 @@
 ---
 title: "Ba literal trong mỗi mệnh đề tuyển"
 source: content/D12-algorithms/12-cook-levin/03-ckl-three-sat.md
-source_hash: "9c9103da"
+source_hash: "30f1846b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các phép quy dẫn của những mục tiếp theo bắt đầu từ các côn
 
 ::: definition def:ckl-three-sat (3-SAT)
 **Bài toán 3-SAT** là hạn chế của CNF-SAT trên các công thức mà mỗi mệnh đề tuyển có đúng ba literal, trên ba biến khác nhau.
+:::
+
+::: lean def:ckl-three-sat
 :::
 
 ::: theorem thm:ckl-three-sat (3-SAT là NP-đầy đủ)

@@ -14,7 +14,7 @@ The weights of $V(3) \otimes V(2)$. The cell in row $i$ and column $j$ holds the
 
 By @prop:sltw-complete-reducibility, proved in Section 2.7 without this section, the module is a direct sum of irreducible modules. From the figure and @eq:sltw-multiplicity we can read off $a_5 = 1$, $a_3 = 2 - 1 = 1$ and $a_1 = 3 - 2 = 1$. So $V(3) \otimes V(2) = V(5) \oplus V(3) \oplus V(1)$, with the dimensions $12 = 6 + 4 + 2$. We write $=$ for an isomorphism of modules here, as is usual in such formulas.
 
-::: theorem thm:sltw-clebsch-gordan (Clebsch-Gordan formula)
+::: theorem thm:sltw-clebsch-gordan (Clebsch-Gordan formula) {lean="none: needs tensor products of the modules V(m) and complete reducibility, which Mathlib does not have for sl2"}
 Let $m \ge n \ge 0$ be integers. As modules over $\mathfrak{sl}_2(\mathbb{C})$,
 $$ V(m) \otimes V(n) \cong V(m + n) \oplus V(m + n - 2) \oplus \dots \oplus V(m - n) . $$ {#eq:sltw-clebsch-gordan}
 There are $n + 1$ summands, one $V(k)$ for each $k = m + n - 2s$ with $0 \le s \le n$.
@@ -50,7 +50,7 @@ Let $V$ be a module over $\mathfrak{sl}_2$, and let $k \ge 0$. On the [[symmetri
 $$ z(u_1 u_2 \cdots u_k) = \sum_{i=1}^{k} u_1 \cdots (zu_i) \cdots u_k \qquad (z \in \mathfrak{sl}_2,\ u_i \in V) . $$ {#eq:sltw-symmetric-action}
 The right side is linear in each $u_i$ and does not change when the $u_i$ are permuted, so it defines a linear operator on $S^kV$. In $z(z'(u_1 \cdots u_k))$ the terms where $z$ and $z'$ act on different factors are symmetric in $z$ and $z'$, so they cancel in $zz' - z'z$. The terms where both act on $u_i$ give $[z, z']u_i$. So $S^kV$ is a module. The same rule with $u_1 \wedge \dots \wedge u_k$ is $0$ when two factors are equal, since $zu \wedge u + u \wedge zu = 0$, and it makes the [[exterior-power|exterior power]] $\Lambda^kV$ a module.
 
-::: proposition prop:sltw-symmetric-powers (Symmetric powers of $V(1)$)
+::: proposition prop:sltw-symmetric-powers (Symmetric powers of $V(1)$) {lean="none: needs symmetric powers as modules of sl2 and the classification of its modules; Mathlib has neither"}
 For every $k \ge 0$, $S^kV(1) \cong V(k)$ as modules over $\mathfrak{sl}_2(\mathbb{C})$.
 :::
 

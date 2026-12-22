@@ -1,7 +1,7 @@
 ---
 title: "Các đại số cổ điển"
 source: content/A9-lie-algebras/01-lie-algebras/03-lalg-classical.md
-source_hash: "42313a95"
+source_hash: "636eaf58"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Nếu $S' = P^{\mathsf T} S P$, thì $x \mapsto P^{-1} x P$ đưa đại số c�
 
 Các ma trận tam giác trên $n \times n$ tạo thành một đại số Lie $\mathfrak{b}_n$, và các ma trận tam giác trên chặt tạo thành $\mathfrak{n}_n$. Mọi móc trong $\mathfrak{b}_n$ nằm trong $\mathfrak{n}_n$.
 
-::: definition def:lalg-heisenberg (Đại số Lie Heisenberg)
+::: definition def:lalg-heisenberg (Đại số Lie Heisenberg) {lean="none: Mathlib has no Heisenberg Lie algebra in v4.36.0"}
 Trên $k$, **đại số Lie Heisenberg** là đại số Lie có cơ sở $x, y, z$ và các móc $[x, y] = z, [x, z] = 0, [y, z] = 0$.
 :::
 

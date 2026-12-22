@@ -1,7 +1,7 @@
 ---
 title: Phương trình tiến và phương trình lùi
 source: content/P4-stochastic-processes/06-chains-queues/04-ctq-kolmogorov.md
-source_hash: "53604fe3"
+source_hash: "cfd5e7ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Cho $Q$ không bùng nổ. Xét các họ ma trận không âm có mọi tổng 
 Cho $u$ là một nghiệm như vậy của một trong hai phương trình. Khi đó $u_t(x, y) \ge P_t(x, y)$ với mọi $y$. Theo @eq:ctq-row-sum, hàng $x$ của $P_t$ có tổng bằng $1$, và hàng $x$ của $u_t$ có tổng không vượt quá $1$. Vậy đẳng thức xảy ra với mỗi $y$.
 :::
 
-Với một tập hữu hạn, phương trình lùi là một hệ phương trình vi phân thường tuyến tính có nghiệm duy nhất $e^{tQ}$. Vậy @thm:ctq-backward chứa kết quả $P_t = e^{tQ}$ (P3, @thm:mkv-matrix-exponential). Khi có bùng nổ, tính duy nhất không còn đúng với phương trình lùi. Khi đó nó có những nghiệm khác, kể cả với mọi tổng hàng bằng $1$ (@exr:ctq-backward-many, @exr:ctq-feller). Phương trình tiến vẫn có thể chỉ có một nghiệm. Với một xích sinh thuần túy, ta giải nó lần lượt từng cột một.
+Với một tập hữu hạn, phương trình lùi là một hệ phương trình vi phân thường tuyến tính có nghiệm duy nhất $e^{tQ}$. Vậy @thm:ctq-backward chứa kết quả $P_t = e^{tQ}$ (@thm:mkv-matrix-exponential). Khi có bùng nổ, tính duy nhất không còn đúng với phương trình lùi. Khi đó nó có những nghiệm khác, kể cả với mọi tổng hàng bằng $1$ (@exr:ctq-backward-many, @exr:ctq-feller). Phương trình tiến vẫn có thể chỉ có một nghiệm. Với một xích sinh thuần túy, ta giải nó lần lượt từng cột một.
 
 ## Phép đều hóa {#sec:ctq-uniformization}
 

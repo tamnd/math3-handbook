@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/G4-manifolds/00-front/01-g4-how-to-use.md
-source_hash: "9a425418"
+source_hash: "4620674a"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,5 +81,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lộ trình cốt lõi, cho một học kỳ: các Chương 1 đến 5 và 7 đến 9, và các Mục 10.1 đến 10.4.
 - Lộ trình ngắn đến cột mốc: các Chương 1 và 2, các Mục 3.1 đến 3.5, 4.1 đến 4.3, 7.1 và 7.2, và các Chương 8 đến 10.
 - Lộ trình nhóm Lie, hướng tới G12 Nhóm Lie và các cuốn về vật lý: các Chương 1 đến 3, 5 và 12, và Mục 7.3.
-- Lộ trình hướng tới G8 Hình học Riemann: các Chương 1 đến 7 và Mục 9.7.
+- Lộ trình hướng tới G8 Hình học Riemann: các Chương 1 đến 10, các Mục 11.1 đến 11.4 và Chương 12.
 - Lộ trình tính toán: các mục của mỗi chương có chương trình Go, mỗi mục đọc sau các mục đứng trước nó trong chương, cùng các bài tập Compute.

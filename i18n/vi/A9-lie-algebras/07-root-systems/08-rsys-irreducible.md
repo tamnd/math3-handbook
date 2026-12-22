@@ -1,7 +1,7 @@
 ---
 title: "Hệ nghiệm bất khả quy"
 source: content/A9-lie-algebras/07-root-systems/08-rsys-irreducible.md
-source_hash: "22024619"
+source_hash: "51548a6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Hai tập con như vậy không có phần tử chung $\alpha$, vì $(\alpha, \a
 
 Theo chiều ngược lại, cho $\Phi_1$ và $\Phi_2$ là các hệ nghiệm trong $E_1$ và $E_2$. Khi đó $\Phi_1 \cup \Phi_2$ là một hệ nghiệm trong tổng trực giao $E_1 \oplus E_2$. Một phép phản xạ theo một nghiệm của một phần giữ cố định phần kia, và các phép ghép cặp mới là $0$. Điều này giải thích tên $A_1 \times A_1$.
 
-::: proposition prop:rsys-decomposition (Phân tích thành các phần bất khả quy)
+::: proposition prop:rsys-decomposition (Phân tích thành các phần bất khả quy) {lean="none: Mathlib has no decomposition of a root system into irreducible parts"}
 Mọi hệ nghiệm $\Phi$ là hợp trực giao của các hệ nghiệm bất khả quy $\Phi_1, \dots, \Phi_m$. Các tập con này của $\Phi$ là duy nhất sai khác thứ tự của chúng.
 :::
 
@@ -34,7 +34,7 @@ Với $\alpha, \beta \in \Phi$ ta viết $\alpha \sim \beta$ nếu có một chu
 
 Để kiểm tra một hệ nghiệm lớn, chỉ cần nhìn vào $\ell$ vectơ.
 
-::: proposition prop:rsys-irreducible-base (Tính bất khả quy từ một cơ sở nghiệm)
+::: proposition prop:rsys-irreducible-base (Tính bất khả quy từ một cơ sở nghiệm) {lean="none: Mathlib does not state irreducibility of a root system in terms of a base"}
 Cho $\Delta$ là một cơ sở nghiệm của $\Phi$. Khi đó $\Phi$ khả quy khi và chỉ khi $\Delta$ là hợp của hai tập con khác rỗng trực giao với nhau.
 :::
 

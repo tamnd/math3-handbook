@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ bảo giác
 source: content/N5-complex-analysis/09-conformal/01-conf-conformal.md
-source_hash: "962cfe21"
+source_hash: "ef92f85f"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Cho $f \colon U \to V$ là một ánh xạ bảo giác từ $U$ lên $V$. Khi đ
 
 ::: proof
 Đặt $b = f(a)$. Đạo hàm $f'$ liên tục (@cor:cif-smooth), nên $f$ thuộc lớp $C^1$ như một ánh xạ của $\mathbb{R}^2$, và $Df(a)$ là phép nhân với $f'(a) \ne 0$, một ánh xạ khả nghịch. Theo định lý hàm ngược (@thm:inverse-function), $f$ có một hàm ngược lớp $C^1$ gần $b$, và hàm ngược này là $f^{-1}$, vì $f$ đơn ánh. Đạo hàm của nó tại $b$ là nghịch đảo của $Df(a)$, tức là phép nhân với $\frac{1}{f'(a)}$. Một ánh xạ tuyến tính thực là phép nhân với một số phức thì thỏa mãn các phương trình Cauchy-Riemann, nên $f^{-1}$ khả vi phức tại $b$ với đạo hàm $\frac{1}{f'(a)}$.
+:::
+
+::: lean prop:conf-inverse
 :::
 
 ::: example ex:conf-plane-disc (Mặt phẳng và đĩa)

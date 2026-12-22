@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G7-algebraic-varieties/01-affine-varieties/notes.md
-source_hash: "c5f1bf9b"
+source_hash: "36ed4ab1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Motzkin và Taussky chứng minh năm 1955 rằng đa tạp các cặp ma trận
 
 ## Đi tiếp từ đây
 
-Chương 2 thêm các điểm ở vô cực và chứng minh cùng một từ điển cho các đa tạp xạ ảnh. Chương 3 định nghĩa các hàm trên các tập mở không phải là tập mở chính, và các ánh xạ được cho bởi các phân thức. Các Chương 4 và 5 bàn về số chiều và các không gian tiếp xúc. Chương 12 trở lại với các điểm đóng của phổ và cho phép các hàm lũy linh.
+Chương 2 thêm các điểm ở vô cực và chứng minh cùng một từ điển cho các đa tạp xạ ảnh. Chương 3 định nghĩa các hàm trên các tập mở không phải là tập mở chính, và các ánh xạ được cho bởi các phân thức. Các Chương 4 và 5 bàn về số chiều và các không gian tiếp xúc. Mục cuối của Chương 12 trở lại với các điểm đóng của phổ, và nói các hàm lũy linh thêm vào điều gì.
 
 Trong Mathlib [@mathlib2026], `MvPolynomial.zeroLocus` và `MvPolynomial.vanishingIdeal` là các ánh xạ $V$ và $I$ cho các đa thức. Định lý không điểm mạnh là `MvPolynomial.vanishingIdeal_zeroLocus_eq_radical`, và phần 3 của @thm:avar-dictionary với $X = \mathbb{A}^n$ là `MvPolynomial.isMaximal_iff_eq_vanishingIdeal_singleton`. Các điểm đóng của một không gian tôpô là `closedPoints`.
 

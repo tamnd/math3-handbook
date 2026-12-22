@@ -1,7 +1,7 @@
 ---
 title: "Các hệ quả"
 source: content/A9-lie-algebras/05-semisimple-weyl/06-ssla-consequences.md
-source_hash: "f822dbf1"
+source_hash: "d1eebc9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Ta áp dụng định lý Weyl cho $\mathfrak{gl}(V)$ và cho một môđun dự
 
 ## Các phần của một ma trận nằm trong $L$
 
-::: proposition prop:ssla-parts-in-l (Các phần của một ma trận nằm trong $L$)
+::: proposition prop:ssla-parts-in-l (Các phần của một ma trận nằm trong $L$) {lean="none: needs the abstract Jordan decomposition, which Mathlib does not have"}
 Cho $V$ là một không gian hữu hạn chiều trên $\mathbb{C}$, và cho $L \subseteq \mathfrak{gl}(V)$ là một đại số con nửa đơn. Cho $x \in L$ có phân tích Jordan-Chevalley $x = s + n$ như một toán tử trên $V$. Khi đó $s, n \in L$. Vậy $x_s = s$ và $x_n = n$.
 :::
 
@@ -33,7 +33,7 @@ Mệnh đề có thể sai cho các đại số khác. Trong @ex:ssla-line-types
 
 ## Các biểu diễn giữ nguyên phân tích
 
-::: theorem thm:ssla-preserve-jordan (Các biểu diễn giữ nguyên các phần)
+::: theorem thm:ssla-preserve-jordan (Các biểu diễn giữ nguyên các phần) {lean="none: needs the abstract Jordan decomposition and Weyl's theorem, which Mathlib does not have"}
 Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$, và cho $\varphi : L \to \mathfrak{gl}(V)$ là một biểu diễn hữu hạn chiều. Với mỗi $x \in L$, phần chéo hóa được của toán tử $\varphi(x)$ là $\varphi(x_s)$, và phần lũy linh của nó là $\varphi(x_n)$.
 :::
 
@@ -47,7 +47,7 @@ Theo @prop:ssla-parts-in-l cho $L' \subseteq \mathfrak{gl}(V)$, các phần tr�
 
 Vậy câu trả lời cho câu hỏi thứ nhất của chương là có. Một [[semisimple-element-lie|phần tử nửa đơn]] tác động bằng một toán tử chéo hóa được lên mọi môđun hữu hạn chiều, và một phần tử ad-lũy linh tác động bằng một toán tử lũy linh. Ta có thể kiểm tra loại của $x$ trên một môđun trung thành bất kỳ, chẳng hạn $\mathbb{C}^n$ với $\mathfrak{sl}_n$.
 
-::: corollary cor:ssla-integer-eigenvalues (Các trị riêng nguyên)
+::: corollary cor:ssla-integer-eigenvalues (Các trị riêng nguyên) {lean="none: needs Weyl's theorem and the modules of sl2, which Mathlib does not have"}
 Cho $L$ là một đại số Lie trên $\mathbb{C}$ với các phần tử $e, h, f$ sao cho $[h, e] = 2e$, $[h, f] = -2f$ và $[e, f] = h$. Khi $L$ tác động lên một môđun $V$ hữu hạn chiều, $h$ chéo hóa được với các trị riêng nguyên. Các trị riêng $a$ và $-a$ có các không gian riêng cùng số chiều.
 :::
 
@@ -59,7 +59,7 @@ Ba phần tử xác định một đồng cấu $\mathfrak{sl}_2(\mathbb{C}) \to
 
 Một phép suy dẫn của $L$ là một ánh xạ tuyến tính $\delta : L \to L$ với $\delta([x, y]) = [x, \delta(y)] - [y, \delta(x)]$. Ở dạng này ta có thể thay $L$ thứ hai bằng một môđun bất kỳ.
 
-::: proposition prop:ssla-whitehead (Bổ đề thứ nhất của Whitehead)
+::: proposition prop:ssla-whitehead (Bổ đề thứ nhất của Whitehead) {lean="none: Mathlib has no Lie algebra cohomology in degree one with the Casimir element"}
 Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$, và cho $V$ là một môđun hữu hạn chiều trên $L$. Cho $\delta : L \to V$ là một ánh xạ tuyến tính với
 $$ \delta([x, y]) = x\delta(y) - y\delta(x) \quad \text{với mọi } x, y \in L . $$ {#eq:ssla-cocycle}
 Khi đó có một vectơ $v \in V$ với $\delta(x) = xv$ cho mọi $x \in L$.

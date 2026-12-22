@@ -1,7 +1,7 @@
 ---
 title: "Môđun Verma"
 source: content/A9-lie-algebras/11-highest-weight-modules/04-hwm-verma.md
-source_hash: "023ec181"
+source_hash: "1c7c5853"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $\mathbb{C}_\lambda$ là không gian vectơ $\mathbb{C}$ mà trên đó $h \
 
 Theo @prop:pbw-modules, $\mathbb{C}_\lambda$ là một môđun trái trên $U(\mathfrak{b})$. Theo @cor:pbw-injective, $U(\mathfrak{b})$ là một đại số con của $U(\mathfrak{g})$. Vậy $U(\mathfrak{g})$ là một môđun phải trên $U(\mathfrak{b})$ bằng phép nhân, và là một môđun trái trên chính nó.
 
-::: definition def:hwm-verma (Môđun Verma)
+::: definition def:hwm-verma (Môđun Verma) {lean="none: Mathlib has no Verma modules"}
 Cho $\lambda \in H^*$. Theo định nghĩa, **môđun Verma** với trọng cao nhất $\lambda$ là $\mathfrak{g}$-môđun
 $$ M(\lambda) = U(\mathfrak{g}) \otimes_{U(\mathfrak{b})} \mathbb{C}_\lambda, \qquad x(u \otimes z) = xu \otimes z \quad \text{với } x \in \mathfrak{g} . $$ {#eq:hwm-verma}
 Ta viết $v_\lambda = 1 \otimes 1$.
@@ -27,7 +27,7 @@ $$ uw \otimes 1 = u \otimes w \cdot 1 . $$ {#eq:hwm-change-sides}
 
 Một tích tensor có thể bằng $0$ dù cả hai thừa số khác không. Định lý PBW chứng tỏ rằng điều đó không xảy ra ở đây.
 
-::: proposition prop:hwm-verma-free (Một cơ sở của môđun Verma)
+::: proposition prop:hwm-verma-free (Một cơ sở của môđun Verma) {lean="none: Mathlib has no Verma modules and no PBW theorem"}
 Cho $\lambda \in H^*$, và cho $y_1, \dots, y_N$ là cơ sở của $\mathfrak{n}^-$ từ @sec:hwm-highest.
 
 1. $U(\mathfrak{g})$ là một $U(\mathfrak{b})$-môđun phải tự do, với các đơn thức có thứ tự $y^a = y_1^{a_1} \cdots y_N^{a_N}$ làm cơ sở.
@@ -49,7 +49,7 @@ Phần 2 nói rằng $M(\lambda)$ có số chiều vô hạn với mọi $\lambd
 
 ## Tính chất phổ dụng
 
-::: proposition prop:hwm-verma-universal (Các ánh xạ đi ra từ một môđun Verma)
+::: proposition prop:hwm-verma-universal (Các ánh xạ đi ra từ một môđun Verma) {lean="none: Mathlib has no Verma modules"}
 Cho $V$ là một $\mathfrak{g}$-môđun, và cho $v \in V_\lambda$ với $\mathfrak{n}^+v = 0$. Có đúng một đồng cấu $\varphi : M(\lambda) \to V$ với $\varphi(v_\lambda) = v$, và ảnh của nó là $U(\mathfrak{g})v$. Vậy mọi môđun trọng cao nhất với trọng cao nhất $\lambda$ đẳng cấu với một thương của $M(\lambda)$.
 :::
 
@@ -71,7 +71,7 @@ Với $\gamma \in H^*$ gọi $p(\gamma)$ là số các họ $(a_\beta)_{\beta \i
 
 Vậy $p(0) = 1$, do họ các số không, và $p(\gamma) = 0$ nếu $\gamma \notin Q^+$.
 
-::: corollary cor:hwm-verma-dims (Số chiều của các không gian trọng)
+::: corollary cor:hwm-verma-dims (Số chiều của các không gian trọng) {lean="none: Mathlib has no Verma modules and no PBW theorem"}
 Với mọi $\lambda \in H^*$ và $\gamma \in Q^+$, $\dim M(\lambda)_{\lambda - \gamma} = p(\gamma)$. Trong một môđun trọng cao nhất $V$ với trọng cao nhất $\lambda$, $\dim V_{\lambda - \gamma} \leq p(\gamma)$.
 :::
 
@@ -128,7 +128,7 @@ Với $B_2$ cho $\alpha_1$ là nghiệm đơn dài và $\alpha_2$ là nghiệm �
 Theo @thm:hwm-structure, $M(\lambda)$ có một môđun con tối đại $N(\lambda)$. Ta viết
 $$ L(\lambda) = M(\lambda)/N(\lambda) . $$ {#eq:hwm-irreducible}
 
-::: theorem thm:hwm-classification (Các môđun trọng cao nhất bất khả quy)
+::: theorem thm:hwm-classification (Các môđun trọng cao nhất bất khả quy) {lean="none: Mathlib has no Verma modules and no irreducible highest weight modules"}
 1. Với mọi $\lambda \in H^*$, $L(\lambda)$ là một môđun trọng cao nhất bất khả quy với trọng cao nhất $\lambda$.
 2. Mọi môđun trọng cao nhất bất khả quy với trọng cao nhất $\lambda$ đẳng cấu với $L(\lambda)$.
 3. Nếu $L(\lambda) \cong L(\mu)$, thì $\lambda = \mu$.

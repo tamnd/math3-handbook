@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from A7 Commutative Algebra and G1 Topology, and from A2, A4 and A5 in their closure. It has 15 questions. Do them with a pencil and no computer. Most people need about 45 minutes. The answers are at the back of the book, in @sec:g7-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2, 3, 6, 8, 10 and 13 are needed from Chapter 1 on, and Questions 4 and 14 from Chapter 2 on. Question 5 is needed for Chapter 3, and Questions 7, 9 and 11 for Chapter 4. Question 12 is needed for Chapter 5, and Question 15 for Chapter 10.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2, 3, 4, 6, 8, 10 and 13 are needed from Chapter 1 on, and Question 14 from Chapter 2 on. Question 5 is needed for Chapter 3, and Questions 7, 9 and 11 for Chapter 4. Question 12 is needed for Chapter 5, and Question 15 for Chapter 10.
 
 In all questions $k$ is a field.
 

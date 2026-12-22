@@ -42,7 +42,7 @@ Cho $X$ là một đa tạp tựa xạ ảnh bất khả quy.
 :::
 
 ::: proof
-*Các đa tạp afin.* Cho $X$ là afin. Khi đó $k[X]$ là một miền nguyên hữu hạn sinh trên $k$ với trường các thương $k(X)$. Mọi xích cực đại gồm các iđêan nguyên tố của nó có độ dài $\operatorname{trdeg}_k k(X)$ (A7, @thm:nlst-dimension). Điều này chứng minh 1 và 2.
+*Các đa tạp afin.* Cho $X$ là afin. Khi đó $k[X]$ là một miền nguyên hữu hạn sinh trên $k$ với trường các thương $k(X)$. Mọi xích tối đại gồm các iđêan nguyên tố của nó có độ dài $\operatorname{trdeg}_k k(X)$ (A7, @thm:nlst-dimension). Điều này chứng minh 1 và 2.
 
 *Từ $X$ đến một tập mở afin.* Cho $U \subseteq X$ là mở. Nếu $Z \subseteq X$ là đóng và bất khả quy và gặp $U$ thì $Z \cap U$ bất khả quy và trù mật trong $Z$. Vậy $Z$ là bao đóng của $Z \cap U$ trong $X$. Ngược lại, bao đóng $\overline{W}$ của một tập con đóng bất khả quy $W$ của $U$ là bất khả quy, và $\overline{W} \cap U = W$. Do đó $Z \mapsto Z \cap U$ là một song ánh
 $$ \{ Z \subseteq X \text{ bất khả quy, đóng}, \ Z \cap U \ne \emptyset \} \longrightarrow \{ W \subseteq U \text{ bất khả quy, đóng} \} , $$ {#eq:vdim-open-chains}

@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý phản xạ"
 source: content/P4-stochastic-processes/12-continuous-martingales/06-ctm-reflection.md
-source_hash: "a50fad76"
+source_hash: "f426f34d"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ là một chuyển động Brown. Đây là **nguyên lý phản xạ cho chuy�
 ::: proof
 Trước hết, giả sử $\tau < \infty$ hầu chắc chắn. Đặt $Y_t = B_{\tau \wedge t}$ và $W_t = B_{\tau + t} - B_\tau$. Khi đó
 $$ B_t = Y_t + W_{\max(t - \tau, 0)} , \qquad \widetilde{B}_t = Y_t - W_{\max(t - \tau, 0)} . $$
-Thời điểm $\tau$ và mọi $Y_t$ đều $\mathcal{F}_{\tau+}$-đo được. Theo @thm:ctm-strong-markov, $W$ là một chuyển động Brown độc lập với $(\tau, Y)$, và $-W$ cũng vậy (P3, @thm:brown-invariance). Do đó $(\tau, Y, W)$ và $(\tau, Y, -W)$ có cùng phân phối. Giá trị $W_{\max(t - \tau, 0)}$ là giới hạn của $W_{\lceil n \max(t - \tau, 0) \rceil / n}$, nên nó là một hàm đo được của $\tau$ và của đếm được biến $W_r$. Vậy $B$ và $\widetilde{B}$ là ảnh của hai bộ ba này qua cùng một ánh xạ đo được, và chúng có cùng các phân phối hữu hạn chiều. Các quỹ đạo của $\widetilde{B}$ liên tục.
+Thời điểm $\tau$ và mọi $Y_t$ đều $\mathcal{F}_{\tau+}$-đo được. Theo @thm:ctm-strong-markov, $W$ là một chuyển động Brown độc lập với $(\tau, Y)$, và $-W$ cũng vậy (@thm:brown-invariance). Do đó $(\tau, Y, W)$ và $(\tau, Y, -W)$ có cùng phân phối. Giá trị $W_{\max(t - \tau, 0)}$ là giới hạn của $W_{\lceil n \max(t - \tau, 0) \rceil / n}$, nên nó là một hàm đo được của $\tau$ và của đếm được biến $W_r$. Vậy $B$ và $\widetilde{B}$ là ảnh của hai bộ ba này qua cùng một ánh xạ đo được, và chúng có cùng các phân phối hữu hạn chiều. Các quỹ đạo của $\widetilde{B}$ liên tục.
 
 Với $\tau$ tổng quát, lấy $T > 0$ và áp dụng kết quả này cho $\tau \wedge T$. Quỹ đạo phản xạ tại $\tau \wedge T$ trùng với $\widetilde{B}$ trên $[0, T]$. Vậy $\widetilde{B}$ có các phân phối hữu hạn chiều của $B$ trên mỗi $[0, T]$.
 :::

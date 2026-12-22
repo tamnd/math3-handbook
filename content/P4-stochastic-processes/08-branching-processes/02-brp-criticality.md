@@ -7,7 +7,7 @@ The **offspring distribution** of a branching process is the law $(p_k)_{k \ge 0
 $$ f(s) = \sum_{k=0}^{\infty} p_k s^k \quad (0 \le s \le 1) , \qquad m = f'(1) = \mathbb{E}[\xi] \in [0, \infty] , \qquad \sigma^2 = \operatorname{Var}(\xi) \text{ if } m < \infty . $$
 :::
 
-In the whole chapter the line starts with one individual, $Z_0 = 1$, and $p_1 < 1$. If $p_1 = 1$, each generation has one member, and there is nothing to study. The $n$-th iterate of $f$ is $f_n$, with $f_0(s) = s$ and $f_{n+1} = f \circ f_n$. It is the generating function of $Z_n$, and $\mathbb{E}[Z_n] = m^n$ (P1, @prop:gf-generation-pgf). So $\mathbb{P}(Z_n = 0) = f_n(0)$, and these numbers increase to the [[extinction-probability|extinction probability]] $q$, the smallest root of $f(s) = s$ in $[0, 1]$ (P1, @thm:extinction-probability).
+In the whole chapter the line starts with one individual, $Z_0 = 1$, and $p_1 < 1$. If $p_1 = 1$, each generation has one member, and there is nothing to study. The $n$-th iterate of $f$ is $f_n$, with $f_0(s) = s$ and $f_{n+1} = f \circ f_n$. It is the generating function of $Z_n$, and $\mathbb{E}[Z_n] = m^n$ (@prop:gf-generation-pgf). So $\mathbb{P}(Z_n = 0) = f_n(0)$, and these numbers increase to the [[extinction-probability|extinction probability]] $q$, the smallest root of $f(s) = s$ in $[0, 1]$ (@thm:extinction-probability).
 
 The sizes form a Markov chain on $\{0, 1, 2, \ldots\}$ in which $0$ is absorbing. We use one property all the time. If generation $j$ has $k$ members, the later generations come from $k$ independent lines:
 $$ \text{given } Z_j = k, \text{ the process } (Z_{j+n})_{n \ge 0} \text{ is the sum of } k \text{ independent copies of } (Z_n)_{n \ge 0} . $$ {#eq:brp-property}
@@ -24,7 +24,7 @@ Let $p_1 < 1$. Almost surely, either $Z_n = 0$ for all large $n$, or $Z_n \to \i
 ::: proof
 We show that each state $k \ge 1$ of the chain is transient. If $p_0 > 0$, the chain goes from $k$ to $0$ in one step with probability $p_0^k > 0$, and then it never returns to $k$. If $p_0 = 0$, each individual has at least one child, so the sizes never decrease. The chain leaves $k$ in one step with probability $1 - p_1^k > 0$, and then it stays above $k$.
 
-A transient state is visited only finitely often, almost surely (P1, @prop:markov-returns-geometric). Take the union of the exceptional events over $k = 1, 2, \ldots$. Almost surely, for each $K$ the chain is in $\{1, \ldots, K\}$ only finitely often. If it is never $0$, then $Z_n > K$ for all large $n$, for each $K$, which is $Z_n \to \infty$. The other statements are @thm:extinction-probability of P1.
+A transient state is visited only finitely often, almost surely (@prop:markov-returns-geometric). Take the union of the exceptional events over $k = 1, 2, \ldots$. Almost surely, for each $K$ the chain is in $\{1, \ldots, K\}$ only finitely often. If it is never $0$, then $Z_n > K$ for all large $n$, for each $K$, which is $Z_n \to \infty$. The other statements are @thm:extinction-probability of P1.
 :::
 
 So no line lives forever at a moderate size, for any mean. In the critical case the mean size is 1 in each generation, and still the line dies out: a few large lines keep the mean at 1.

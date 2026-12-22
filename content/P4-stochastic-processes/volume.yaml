@@ -3,7 +3,7 @@ title: Stochastic Processes
 slug: stochastic-processes
 level: undergraduate
 year: 4
-budget: 450
+budget: 455
 prerequisites: [P3]
 lean_lib: P4
 chapters:

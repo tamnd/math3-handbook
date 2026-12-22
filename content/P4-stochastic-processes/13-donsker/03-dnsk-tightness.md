@@ -10,7 +10,7 @@ The modulus of continuity of a path $x \in C[0, 1]$ is
 $$ \omega_x(\delta) = \max\{\lvert x(s) - x(t) \rvert : s, t \in [0, 1], \ \lvert s - t \rvert \le \delta\} , \qquad \delta > 0 . $$ {#eq:dnsk-modulus}
 A continuous function on $[0, 1]$ is uniformly continuous, so $\omega_x(\delta) \to 0$ as $\delta \to 0$, for each path $x$. By the triangle inequality $\lvert \omega_x(\delta) - \omega_y(\delta) \rvert \le 2 \lVert x - y \rVert_\infty$, so $x \mapsto \omega_x(\delta)$ is continuous for fixed $\delta$.
 
-By the theorem of Arzelà and Ascoli (N3, @thm:asc-arzela-ascoli) a set $F \subseteq C[0, 1]$ has a compact closure if and only if it is bounded and equicontinuous. Equicontinuous means that $\sup_{x \in F} \omega_x(\delta) \to 0$ as $\delta \to 0$: one modulus serves all paths of $F$ (@fig:dnsk-compact).
+By the theorem of Arzelà and Ascoli (@thm:asc-arzela-ascoli) a set $F \subseteq C[0, 1]$ has a compact closure if and only if it is bounded and equicontinuous. Equicontinuous means that $\sup_{x \in F} \omega_x(\delta) \to 0$ as $\delta \to 0$: one modulus serves all paths of $F$ (@fig:dnsk-compact).
 
 ::: figure fig:dnsk-compact {fig=p4-dnsk-compact width=1.0 panels=2}
 (a) Four paths from $0$ with $\omega_x(\delta) \le \sqrt\delta$ for all $\delta$. They stay in the grey region $\lvert x(t) \rvert \le \sqrt t$, and all paths from $0$ with this common modulus form a compact set. (b) The tents of @ex:dnsk-tent for $n = 2, 4, 8, 16$. They are bounded, but no modulus serves all of them.
@@ -71,7 +71,7 @@ Let $(\mu_n)$ be a tight sequence of laws on $C[0, 1]$. Suppose that for all $t_
 :::
 
 ::: proof
-By Prokhorov's theorem (P3, @thm:wconv-prokhorov) each subsequence of $(\mu_n)$ has a further subsequence that converges weakly to some law on $C[0, 1]$. The map $x \mapsto (x(t_1), \ldots, x(t_m))$ is continuous. So by the mapping theorem each such limit law has the given finite-dimensional laws. By @sec:dnsk-space they fix the law, so all these limits are one law $\mu$.
+By Prokhorov's theorem (@thm:wconv-prokhorov) each subsequence of $(\mu_n)$ has a further subsequence that converges weakly to some law on $C[0, 1]$. The map $x \mapsto (x(t_1), \ldots, x(t_m))$ is continuous. So by the mapping theorem each such limit law has the given finite-dimensional laws. By @sec:dnsk-space they fix the law, so all these limits are one law $\mu$.
 
 Suppose that $\int f \, d\mu_n \not\to \int f \, d\mu$ for some bounded continuous $f$. Then there are an $\varepsilon > 0$ and a subsequence along which the two integrals differ by at least $\varepsilon$. A further subsequence converges weakly to $\mu$, which is a contradiction.
 :::

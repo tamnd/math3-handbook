@@ -15,9 +15,9 @@ Let $B$ be a $d$-dimensional Brownian motion and $Q$ an orthogonal $d \times d$ 
 :::
 
 ::: proof
-Let $W_t = Q B_t$. Almost every path of $W$ is continuous. For finitely many times $t_1, \ldots, t_m$ the variables $B^i_{t_k}$ form a Gaussian vector, since they come from $d$ independent Gaussian vectors. So the variables $W^i_{t_k}$, which are linear in them, form a Gaussian vector too (P3, @prop:lind-gaussian-linear). Their covariances are
+Let $W_t = Q B_t$. Almost every path of $W$ is continuous. For finitely many times $t_1, \ldots, t_m$ the variables $B^i_{t_k}$ form a Gaussian vector, since they come from $d$ independent Gaussian vectors. So the variables $W^i_{t_k}$, which are linear in them, form a Gaussian vector too (@prop:lind-gaussian-linear). Their covariances are
 $$ \operatorname{Cov}(W^i_s, W^j_t) = \sum_{k, l} Q_{ik} Q_{jl} \operatorname{Cov}(B^k_s, B^l_t) = \sum_k Q_{ik} Q_{jk} \min(s, t) = \begin{cases} \min(s, t) & i = j , \\ 0 & i \ne j , \end{cases} $$
-since $Q Q^{\mathsf T}$ is the identity. For $i = j$ this shows that each $W^i$ is a Brownian motion. For independence, fix $i \ge 2$. By P3, @prop:lind-uncorrelated-independent the values of $W^i$ at finitely many times are independent of the values of $W^1, \ldots, W^{i-1}$ at finitely many times. Such events form π-systems that generate the two σ-algebras, so $W^i$ is independent of $(W^1, \ldots, W^{i-1})$ by P3, @thm:indep-pi-system. This holds for $i = 2, \ldots, d$, so all the coordinates are independent.
+since $Q Q^{\mathsf T}$ is the identity. For $i = j$ this shows that each $W^i$ is a Brownian motion. For independence, fix $i \ge 2$. By @prop:lind-uncorrelated-independent the values of $W^i$ at finitely many times are independent of the values of $W^1, \ldots, W^{i-1}$ at finitely many times. Such events form π-systems that generate the two σ-algebras, so $W^i$ is independent of $(W^1, \ldots, W^{i-1})$ by @thm:indep-pi-system. This holds for $i = 2, \ldots, d$, so all the coordinates are independent.
 
 For a unit vector $u$ take an orthogonal $Q$ with the first row $u$.
 :::
@@ -43,16 +43,16 @@ The metric space $(C, \rho)$ is complete and separable, so $C$ is a Polish space
 :::
 
 ::: proof
-*Complete.* Let $(w_k)$ be a Cauchy sequence for $\rho$. Then for each $n$ it is a uniform Cauchy sequence on $[0, n]$, so it converges uniformly there to a continuous function (N3, @cor:cmpl-continuous-functions). The limits for different $n$ agree and define a $w \in C$ with $\rho(w_k, w) \to 0$.
+*Complete.* Let $(w_k)$ be a Cauchy sequence for $\rho$. Then for each $n$ it is a uniform Cauchy sequence on $[0, n]$, so it converges uniformly there to a continuous function (@cor:cmpl-continuous-functions). The limits for different $n$ agree and define a $w \in C$ with $\rho(w_k, w) \to 0$.
 
-*Separable.* For each $n$ the space $C[0, n]$ has a countable dense set (N3, @cor:sw-separable). Continue each of its functions $g$ by the constant $g(n)$ on $[n, \infty)$, and let $A_n \subseteq C$ be the set of these functions. The union $A$ of the $A_n$ is countable. Let $w \in C$ and $\varepsilon > 0$. Choose $n$ with $2^{-n} < \varepsilon/2$ and $g \in A_n$ with $\lvert g - w \rvert < \varepsilon/2$ on $[0, n]$. Then $\rho(g, w) < \varepsilon/2 + \sum_{j > n} 2^{-j} < \varepsilon$. So $A$ is dense.
+*Separable.* For each $n$ the space $C[0, n]$ has a countable dense set (@cor:sw-separable). Continue each of its functions $g$ by the constant $g(n)$ on $[n, \infty)$, and let $A_n \subseteq C$ be the set of these functions. The union $A$ of the $A_n$ is countable. Let $w \in C$ and $\varepsilon > 0$. Choose $n$ with $2^{-n} < \varepsilon/2$ and $g \in A_n$ with $\lvert g - w \rvert < \varepsilon/2$ on $[0, n]$. Then $\rho(g, w) < \varepsilon/2 + \sum_{j > n} 2^{-j} < \varepsilon$. So $A$ is dense.
 
 *Borel sets.* Each coordinate $w \mapsto w(t)$ is continuous for $\rho$, so it is Borel measurable, and $\mathcal{C}$ is contained in the Borel σ-algebra. Conversely, fix $v \in C$. Since the functions are continuous,
 $$ \max_{0 \le t \le n} \lvert v(t) - w(t) \rvert = \sup \{ \lvert v(q) - w(q) \rvert : q \in [0, n] \text{ rational} \} $$
 is a supremum of countably many $\mathcal{C}$-measurable functions of $w$. So $w \mapsto \rho(v, w)$ is $\mathcal{C}$-measurable, and each open ball lies in $\mathcal{C}$. Let $G$ be an open set. In a separable space it is the union of the balls inside it whose centres lie in $A$ and whose radii are rational. This is a countable union, so $G \in \mathcal{C}$.
 :::
 
-P3 stated the last part without proof. Now Wiener measure $\mathbb{W}$ (P3, @def:brown-wiener-measure) is a law on a Polish space, and the theory of weak convergence of P3, Chapter 5 applies to it. The last part of the book uses it for the limit of random walks.
+P3 stated the last part without proof. Now Wiener measure $\mathbb{W}$ (@def:brown-wiener-measure) is a law on a Polish space, and the theory of weak convergence of P3, Chapter 5 applies to it. The last part of the book uses it for the limit of random walks.
 
 Compare this with Section 1.6. In $\mathbb{R}^{[0, \infty)}$ the set $C$ is not measurable, and few interesting functions of a path are random variables. In $C$ itself, $\mathcal{C}$ contains every open set, so each continuous function of the path is a random variable. Examples are $\max_{0 \le t \le 1} w(t)$ and $\int_0^1 w(t)^2 \, dt$. A process $X$ with all paths continuous is the same as one random element of $C$: the map $\omega \mapsto X(\omega)$ is measurable for $\mathcal{C}$ exactly when each $X_t$ is a random variable.
 

@@ -10,7 +10,7 @@ De Rham's theorem says that the de Rham groups are the real singular cohomology 
 
 ## G8 Riemannian Geometry
 
-The metrics of Section 7.3 are the start of G8. G8 adds the Levi-Civita connection, the curvature tensor, geodesics and the exponential map of a metric. For an invariant metric on a compact Lie group it agrees with the exponential map of Chapter 12. The Riemannian volume form of Section 9.7 and the Killing fields of Section 7.7 come back, the second in Bochner's method under curvature bounds. G8 needs G3 and G4.
+The metrics of Section 7.3 are the start of G8. G8 adds the Levi-Civita connection, the curvature tensor, geodesics and the exponential map of a metric. For an invariant metric on a compact Lie group it agrees with the exponential map of Chapter 12. The Riemannian volume form of Section 9.7 and the Killing fields of Section 7.7 come back, the second in Bochner's method under curvature bounds. G8 needs G3, G4 and G5.
 
 ## G9 Differential Topology
 

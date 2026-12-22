@@ -16,7 +16,7 @@ So two vertices are joined by $0$, $1$, $2$ or $3$ edges. Let $\alpha_1, \dots, 
 
 Which graphs belong to admissible sets? The vectors are independent, so every combination of them with a nonzero coefficient has positive length. If a graph has too many edges, we can find a combination whose length would be zero or imaginary. The rules below come from good choices of the combination.
 
-::: lemma lem:dynk-admissible-rules (Rules for admissible sets)
+::: lemma lem:dynk-admissible-rules (Rules for admissible sets) {lean="none: a geometric argument on admissible sets with long case work; Mathlib does not state it"}
 Let $U$ be an admissible set with $n \geq 1$ elements and the graph $\Gamma$.
 
 1. Every subset of $U$ is admissible. Its graph is the part of $\Gamma$ on these vertices.

@@ -10,6 +10,9 @@ The reductions of the next sections start from formulas whose clauses all have t
 **3-SAT** is the restriction of CNF-SAT to formulas in which each clause has exactly three literals, on three different variables.
 :::
 
+::: lean def:ckl-three-sat
+:::
+
 ::: theorem thm:ckl-three-sat (3-SAT is NP-complete)
 3-SAT is NP-complete.
 :::

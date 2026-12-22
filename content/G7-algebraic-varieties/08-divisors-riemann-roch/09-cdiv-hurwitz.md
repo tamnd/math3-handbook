@@ -18,7 +18,7 @@ Let $s$ be a uniformizer at $q$ and $\omega = f \, ds$. Let $t$ be a uniformizer
 :::
 
 ::: theorem thm:cdiv-hurwitz (Hurwitz formula)
-Let $\operatorname{char} k = 0$, and let $\varphi : C \to C'$ be a nonconstant morphism of smooth projective curves of degree $n$. Then $\varphi$ is ramified at only finitely many points, and
+Let $\operatorname{char} k = 0$, and let $\varphi : C \to C'$ be a nonconstant morphism of degree $n$ of smooth projective curves. Then $\varphi$ is ramified at only finitely many points, and
 $$ 2g(C) - 2 = n \, (2g(C') - 2) + \sum_{p \in C}(e_p - 1) . $$ {#eq:cdiv-hurwitz}
 :::
 
@@ -57,7 +57,7 @@ The formula is false in characteristic $p > 0$ without a further condition. The 
 - For the Frobenius map $t \mapsto t^p$ on $\mathbb{P}^1$ every point is ramified with $e = p$ (@ex:cdiv-frobenius). The sum in the formula is not finite. The reason is $d(t^p) = 0$.
 - For $\varphi(t) = t^p - t$ on $\mathbb{P}^1$ we have $d\varphi = -dt \ne 0$. At $a \in k$ the function $\varphi - \varphi(a) = (t - a)^p - (t - a)$ has order $1$. So only $\infty$ is ramified, with $e = p$. The formula would say $-2 = -2p + p - 1$, which is false. Here $\varphi^*$ of the uniformizer $u = 1/t$ is $u^p/(1 - u^{p - 1})$. Its Taylor series begins $u^p + u^{2p - 1} + \dots$, and the differential has order $2p - 2$ and not $p - 1$.
 
-If the extension $k(C)/k(C')$ is separable and no $e_p$ is divisible by $p$, then the same proof works, once @prop:cdiv-canonical is known in characteristic $p$.
+If the extension $k(C)/k(C')$ is separable and no ramification index is divisible by $p$, then the same proof works, once @prop:cdiv-canonical is known in characteristic $p$.
 
 ::: check chk:cdiv-hurwitz
 1. Let $\varphi : C \to C'$ have degree $2$, let $C'$ have genus $1$, and let $\varphi$ have $4$ ramification points, $\operatorname{char} k = 0$. What is the genus of $C$?

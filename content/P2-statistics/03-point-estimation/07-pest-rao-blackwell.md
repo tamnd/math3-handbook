@@ -26,6 +26,9 @@ $$ \operatorname{Var}_\theta \delta = E_\theta \operatorname{Var}_\theta(\delta 
 Since $\delta$ and $\delta^*$ have the same bias, @thm:pest-bias-variance turns this identity of variances into the identity of mean squared errors in 2. The term $\operatorname{Var}_\theta(\delta \mid T) = E_\theta\big( (\delta - \delta^*)^2 \mid T \big)$ is not negative (@def:conditional-variance), so the inequality holds. Equality means $E_\theta(\delta - \delta^*)^2 = 0$, so $\delta = \delta^*$ with probability 1.
 :::
 
+::: lean thm:pest-rao-blackwell
+:::
+
 This is the **Rao-Blackwell theorem**, after C. R. Rao (1945) and David Blackwell (1947).
 
 ::: example ex:pest-poisson-rao-blackwell
@@ -47,6 +50,9 @@ The Rao-Blackwell theorem improves an estimator, but different starting points m
 ::: definition def:pest-complete (Complete statistic)
 A statistic $T$ is complete for the model, or a **complete statistic**, when, for every function $\phi$ with $E_\theta |\phi(T)| < \infty$ for all $\theta$,
 $$ E_\theta \phi(T) = 0 \ \text{ for all } \theta \in \Theta \quad \text{implies} \quad P_\theta\big( \phi(T) = 0 \big) = 1 \ \text{ for all } \theta \in \Theta . $$
+:::
+
+::: lean def:pest-complete
 :::
 
 So no function of $T$ other than 0 is an unbiased estimator of 0. Equivalently, two functions of $T$ that are unbiased for the same $g(\theta)$ agree with probability 1, because their difference is unbiased for 0.

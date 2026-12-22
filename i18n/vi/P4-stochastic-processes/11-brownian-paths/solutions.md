@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P4-stochastic-processes/11-brownian-paths/solutions.md
-source_hash: "3ac42375"
+source_hash: "25918806"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ reviewed_by: ""
 
 ::: solution exr:bpth-time-change
 1. Với $0 < s \le t$, hiệp phương sai là $st \min(\frac1s, \frac1t) = s = \min(s, t)$. Quỹ đạo của $W$ trên $[0, 1]$ chỉ phụ thuộc vào các giá trị $B_u$ với $u \ge 1$.
-2. Cho $s \le t$. Hàm $t / (1 - t)$ tăng, nên hiệp phương sai là $(1 - s)(1 - t) \frac{s}{1 - s} = s (1 - t) = \min(s, t) - st$. Với $u = t/(1 - t)$ ta có $1 - t = 1/(1 + u)$, nên $X_t = B_u / (1 + u)$. Khi $t \uparrow 1$ thì $u \to \infty$, và $B_u / u \to 0$ hầu chắc chắn theo P3, @prop:brown-lln.
+2. Cho $s \le t$. Hàm $t / (1 - t)$ tăng, nên hiệp phương sai là $(1 - s)(1 - t) \frac{s}{1 - s} = s (1 - t) = \min(s, t) - st$. Với $u = t/(1 - t)$ ta có $1 - t = 1/(1 + u)$, nên $X_t = B_u / (1 + u)$. Khi $t \uparrow 1$ thì $u \to \infty$, và $B_u / u \to 0$ hầu chắc chắn theo @prop:brown-lln.
 3. Với $s \le t$, hiệp phương sai là $e^{-(s + t)/2} e^s = e^{-(t - s)/2}$.
 :::
 
@@ -89,7 +89,7 @@ Biến cố của @ex:bpth-instant có xác suất $1$, theo @cor:bpth-zeros-nea
 :::
 
 ::: solution exr:bpth-add-function
-1. Giả sử $B + f$ đơn điệu trên một khoảng $I = [a, b]$, $a < b$. Trên $I$, quỹ đạo là $B = (B + f) - f$, tức là một hàm đơn điệu trừ đi hiệu của hai hàm tăng. Mỗi hàm này có đạo hàm tại hầu hết mọi thời điểm (N6, @thm:ldiff-monotone), nên quỹ đạo có đạo hàm tại một thời điểm nào đó. Theo P3, @thm:brown-nowhere-differentiable, điều này có xác suất $0$.
+1. Giả sử $B + f$ đơn điệu trên một khoảng $I = [a, b]$, $a < b$. Trên $I$, quỹ đạo là $B = (B + f) - f$, tức là một hàm đơn điệu trừ đi hiệu của hai hàm tăng. Mỗi hàm này có đạo hàm tại hầu hết mọi thời điểm (@thm:ldiff-monotone), nên quỹ đạo có đạo hàm tại một thời điểm nào đó. Theo @thm:brown-nowhere-differentiable, điều này có xác suất $0$.
 2. Một khoảng có độ dài dương chứa một khoảng có các đầu mút hữu tỉ, nên chỉ cần xét một $I = [a, b]$ cố định. Gọi $A$ là biến cố $B_u + f(u)$ tăng trên các $u \in I$ hữu tỉ, và gọi $A'$ là biến cố tương tự cho bản sao độc lập $B'$. Trên $A \cap A'$, hiệu $B - B'$ là hiệu của hai hàm tăng trên các thời điểm hữu tỉ của $I$. Vậy các tổng số gia tuyệt đối của nó trên các phân hoạch gồm thời điểm hữu tỉ bị chặn, và do tính liên tục, biến phân của nó trên $I$ hữu hạn. Nhưng $(B - B') / \sqrt 2$ là một chuyển động Brown, và hầu chắc chắn nó có biến phân vô hạn trên $I$. Vậy $0 = \mathbb{P}(A \cap A') = \mathbb{P}(A)^2$. Trường hợp giảm chính là trường hợp tăng cho $-B$ và $-f$.
 :::
 
@@ -128,14 +128,14 @@ Vậy $V^p_n(1)$ hành xử như $2^{n(1 - p/2)} \, \mathbb{E} \lvert Z \rvert^p
 :::
 
 ::: solution exr:bpth-dvoretzky1961
-1. Do tính đối xứng, $u_n$ là xác suất để giá trị lớn nhất của $S_0, \ldots, S_n$ bằng $0$. Theo P3, @thm:brown-walk-reflection, xác suất đó là $\mathbb{P}(S_n = 0) + \mathbb{P}(S_n = 1)$. Với $n = 2m$, giá trị này là $\binom{2m}{m} 4^{-m}$. Với $n = 2m - 1$, nó là $\binom{2m-1}{m} 2^{-(2m-1)} = \binom{2m}{m} 4^{-m}$, nên $u_{2m-1} = u_{2m}$. Theo P1, @lem:markov-central-binomial, $\frac{1}{2 \sqrt m} \le u_{2m} \le \frac{1}{\sqrt{2m + 1}}$. Cả hai trường hợp đều thỏa các cận, và $u_0 = 1$ cũng vậy.
+1. Do tính đối xứng, $u_n$ là xác suất để giá trị lớn nhất của $S_0, \ldots, S_n$ bằng $0$. Theo @thm:brown-walk-reflection, xác suất đó là $\mathbb{P}(S_n = 0) + \mathbb{P}(S_n = 1)$. Với $n = 2m$, giá trị này là $\binom{2m}{m} 4^{-m}$. Với $n = 2m - 1$, nó là $\binom{2m-1}{m} 2^{-(2m-1)} = \binom{2m}{m} 4^{-m}$, nên $u_{2m-1} = u_{2m}$. Theo @lem:markov-central-binomial, $\frac{1}{2 \sqrt m} \le u_{2m} \le \frac{1}{\sqrt{2m + 1}}$. Cả hai trường hợp đều thỏa các cận, và $u_0 = 1$ cũng vậy.
 2. Với $n = 1$, hiệu của hai vế là $\frac14 (f(1) - f(-1)) (g(1) - g(-1)) \ge 0$. Với $n > 1$, cố định dấu cuối cùng. Theo quy nạp, $\mathbb{E}[fg \mid x_n] \ge \mathbb{E}[f \mid x_n] \, \mathbb{E}[g \mid x_n]$. Hai thừa số là các hàm tăng của $x_n$, và trường hợp $n = 1$ hoàn tất bước quy nạp. Các biến cố $\{S_j \ge 0 \text{ với } j \le l\}$ và $\{S_l - S_j \ge 0 \text{ với } j \le l\}$ tăng theo các bước. Cả hai đều có xác suất $u_l$, biến cố thứ hai có được bằng cách đọc các bước theo chiều ngược lại. Giao của chúng là biến cố đang xét.
 3. Gọi $K$ là số điểm tăng của $S_0, \ldots, S_{2n}$. Như trong @lem:bpth-one-on-average, $k$ là một điểm tăng với xác suất $u_k u_{2n-k}$. Vậy
 $$ \mathbb{E}[K] \le \sum_{k=0}^{2n} \frac{1}{\sqrt{(k+1)(2n-k+1)}} \le \frac{2}{\sqrt{n+1}} \sum_{k=0}^{n} \frac{1}{\sqrt{k+1}} \le 4 . $$
 Gọi $F$ là điểm tăng đầu tiên, và cho $k \le n$. Biến cố $\{F = k\}$ nói rằng $S_i \le S_k$ với $i \le k$, rằng không có $i < k$ nào là điểm tăng của $S_0, \ldots, S_k$, và rằng $S_j \ge S_k$ với $j \ge k$. Hai điều kiện đầu xác định một biến cố $D_k$ của $k$ bước đầu tiên, và điều kiện cuối có xác suất $u_{2n-k}$. Cho $0 \le m \le n$. Giả sử $D_k$ xảy ra, bước ngẫu nhiên nằm giữa $S_k$ và $S_{k+m}$ từ $k$ đến $k + m$, và sau đó nằm tại hoặc trên $S_{k+m}$. Khi đó $F = k$ và $k + m$ là một điểm tăng. Theo phần 2, điều này có xác suất ít nhất là
 $$ \mathbb{P}(D_k) \, u_m^2 \, u_{2n-k-m} \ge \mathbb{P}(D_k) \, u_m^2 \, u_{2n-k} = \mathbb{P}(F = k) \, u_m^2 . $$
 Lấy tổng theo $k \le n$ và $m \le n$. Ta được $\mathbb{E}[K] \ge p_n \sum_{m=0}^{n} u_m^2 \ge \frac{p_n}{2} \sum_{m=0}^{n} \frac{1}{m+1} \ge \frac{p_n}{2} \log n$. Vậy $p_n \le 8 / \log n$.
-4. Gọi $H$ là biến cố có một $t \in (0, \frac13]$ sao cho $B_u \le B_t$ với $u \in [0, t]$ và $B_v \ge B_t$ với $v \in [t, 1]$. Ta chứng minh rằng $H$ nằm trong một biến cố không đáng kể. Cho $n \ge 2$ và $r = \sqrt{5/(12 n)}$, và đặt $S_m = B_{T_m}/r$. Theo phép co giãn, $T_m$ có phân phối của $r^2$ nhân với tổng của $m$ bản sao độc lập của thời điểm thoát khỏi $(-1, 1)$, có trung bình $1$ theo P3, @prop:brown-exit. Theo luật số lớn, $T_n \to \frac{5}{12}$ và $T_{2n} \to \frac56$ theo xác suất khi $n \to \infty$. Vậy $T_n > \frac13$ và $T_{2n} < 1$ với xác suất dần về $1$.
+4. Gọi $H$ là biến cố có một $t \in (0, \frac13]$ sao cho $B_u \le B_t$ với $u \in [0, t]$ và $B_v \ge B_t$ với $v \in [t, 1]$. Ta chứng minh rằng $H$ nằm trong một biến cố không đáng kể. Cho $n \ge 2$ và $r = \sqrt{5/(12 n)}$, và đặt $S_m = B_{T_m}/r$. Theo phép co giãn, $T_m$ có phân phối của $r^2$ nhân với tổng của $m$ bản sao độc lập của thời điểm thoát khỏi $(-1, 1)$, có trung bình $1$ theo @prop:brown-exit. Theo luật số lớn, $T_n \to \frac{5}{12}$ và $T_{2n} \to \frac56$ theo xác suất khi $n \to \infty$. Vậy $T_n > \frac13$ và $T_{2n} < 1$ với xác suất dần về $1$.
 
 Giả sử hai bất đẳng thức này và $H$ cùng xảy ra, và đặt $x = B_t / r$. Gọi $m$ là chỉ số cuối cùng với $T_m \le t$, nên $m < n$. Khi đó $S_j \le x$ với $j \le m$ và $S_j \ge x$ với $m < j \le 2n$. Đặc biệt $S_m \le x \le S_{m+1} = S_m + 1$. Nếu $x < S_m + 1$ thì các số nguyên $S_j$, $j \le m$, không vượt quá $S_m$, và các số sau đó không nhỏ hơn $x \ge S_m$. Vậy $m$ là một điểm tăng của $S_0, \ldots, S_{2n}$. Nếu $x = S_m + 1$ thì $m + 1$ là một điểm tăng. Trong cả hai trường hợp đều có một điểm tăng tại một chỉ số không vượt quá $n$. Vậy $H$ nằm trong một biến cố có xác suất không vượt quá $p_n + \mathbb{P}(T_n \le \frac13) + \mathbb{P}(T_{2n} \ge 1)$, đại lượng này dần về $0$.
 

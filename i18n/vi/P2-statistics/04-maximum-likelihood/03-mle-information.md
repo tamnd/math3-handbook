@@ -1,7 +1,7 @@
 ---
 title: Hàm điểm và thông tin
 source: content/P2-statistics/04-maximum-likelihood/03-mle-information.md
-source_hash: "b40fda90"
+source_hash: "c3f91bbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trong mục này và ba mục tiếp theo, tham số là một số thực trong
 **Hàm điểm** của một mẫu là đạo hàm của hàm log hợp lý,
 $$ S_n(\theta) = \ell_n'(\theta) = \sum_{i=1}^n \frac{\partial}{\partial\theta} \ln f(x_i; \theta) . $$
 Ta viết $S(\theta; x) = \frac{\partial}{\partial\theta} \ln f(x; \theta)$ cho hàm điểm của một quan sát.
+:::
+
+::: lean def:mle-score
 :::
 
 ::: example ex:mle-poisson-score
@@ -44,6 +47,9 @@ Trong ví dụ Poisson, $E_\lambda S(\lambda; X) = \frac{E X}{\lambda} - 1 = 0$.
 **Thông tin Fisher** của một quan sát là
 $$ I(\theta) = E_\theta \big[ S(\theta; X)^2 \big] = \operatorname{Var}_\theta S(\theta; X) . $$
 Thông tin của một mẫu $X_1, \dots, X_n$ là $I_n(\theta) = \operatorname{Var}_\theta S_n(\theta)$.
+:::
+
+::: lean def:mle-fisher-information
 :::
 
 Hai dạng trùng nhau theo @prop:mle-score-mean-zero. Thông tin lớn nghĩa là hàm điểm biến đổi mạnh theo dữ liệu. Khi đó hệ số góc của $\ell_n$ tại $\theta$ là một tín hiệu nhạy, và dữ liệu phân biệt tốt $\theta$ với các giá trị lân cận. Định lý tiếp theo cho một công thức thứ hai, thường dễ tính hơn và gắn thông tin với độ cong của $\ell$.

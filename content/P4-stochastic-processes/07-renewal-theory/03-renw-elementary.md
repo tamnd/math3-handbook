@@ -77,7 +77,7 @@ $$ \frac{N_t - t/\mu}{\sqrt{\sigma^2 t / \mu^3}} \to N(0, 1) \quad \text{in law.
 ::: proof
 Fix $u \in \mathbb{R}$, and let $n = n(t)$ be the least whole number with $n \ge t/\mu + u \sqrt{\sigma^2 t / \mu^3}$. For large $t$ it is positive. The ratio of the corollary is less than $u$ exactly if $N_t < n$, that is $S_n > t$, since $N_t$ is a whole number. Now $n = t/\mu + u \sqrt{\sigma^2 t/\mu^3} + O(1)$, so $n \sim t/\mu$ and
 $$ \frac{t - n \mu}{\sigma \sqrt n} = \frac{- u \, \sigma \sqrt{t/\mu} + O(1)}{\sigma \sqrt n} \to -u . $$
-By the central limit theorem (P1, @thm:clt) the distribution functions of $(S_n - n \mu)/(\sigma \sqrt n)$ converge to that of $N(0, 1)$. They converge uniformly, since the limit $\Phi$ is continuous. So
+By the central limit theorem (@thm:clt) the distribution functions of $(S_n - n \mu)/(\sigma \sqrt n)$ converge to that of $N(0, 1)$. They converge uniformly, since the limit $\Phi$ is continuous. So
 $$ \mathbb{P}(S_n > t) = \mathbb{P}\Big( \frac{S_n - n \mu}{\sigma \sqrt n} > \frac{t - n \mu}{\sigma \sqrt n} \Big) \to 1 - \Phi(-u) = \Phi(u) . $$
 This is convergence of $\mathbb{P}(\text{ratio} < u)$ for each $u$. Since $\Phi$ is continuous, convergence in law follows.
 :::

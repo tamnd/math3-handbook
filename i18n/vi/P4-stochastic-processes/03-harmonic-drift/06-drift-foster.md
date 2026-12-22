@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn Foster
 source: content/P4-stochastic-processes/03-harmonic-drift/06-drift-foster.md
-source_hash: "3c217f1b"
+source_hash: "231ab879"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Bước 2: sự quay lại $F$. Đặt $\sigma_0 = 0$, và gọi $\sigma_{j+1}$ 
 $$ \mathbb{E}_x[\sigma_1] = 1 + \sum_y P(x, y) \, \mathbb{E}_y[\tau_F] \le 1 + \frac{PV(x)}{\varepsilon} \le B , \qquad B = 1 + \frac1\varepsilon \max_F PV < \infty . $$
 Vậy từ một điểm xuất phát trong $F$, mọi $\sigma_j$ đều hữu hạn hầu chắc chắn.
 
-Bước 3: sự quay lại một trạng thái. Bây giờ cho $P$ tối giản, và xuất phát trong $F$. Theo tính Markov mạnh, $Y_j = X_{\sigma_j}$ là một xích Markov trên tập hữu hạn $F$. Xích này tối giản: với $x, y \in F$, xích $X$ có một đường đi với xác suất dương từ $x$ đến $y$, và các trạng thái của đường đi này nằm trong $F$ tạo thành một đường đi của $Y$. Cố định $a \in F$, và đặt $\kappa = \inf\{j \ge 1 : Y_j = a\}$. Một xích hữu hạn tối giản có các thời gian quay lại trung bình hữu hạn (P1, @thm:stationary-exists-unique), nên $\mathbb{E}_a[\kappa] < \infty$.
+Bước 3: sự quay lại một trạng thái. Bây giờ cho $P$ tối giản, và xuất phát trong $F$. Theo tính Markov mạnh, $Y_j = X_{\sigma_j}$ là một xích Markov trên tập hữu hạn $F$. Xích này tối giản: với $x, y \in F$, xích $X$ có một đường đi với xác suất dương từ $x$ đến $y$, và các trạng thái của đường đi này nằm trong $F$ tạo thành một đường đi của $Y$. Cố định $a \in F$, và đặt $\kappa = \inf\{j \ge 1 : Y_j = a\}$. Một xích hữu hạn tối giản có các thời gian quay lại trung bình hữu hạn (@thm:stationary-exists-unique), nên $\mathbb{E}_a[\kappa] < \infty$.
 
 Thời điểm quay lại $a$ là $\tau_a^+ = \sigma_\kappa = \sum_{j \ge 0} (\sigma_{j+1} - \sigma_j) \mathbf{1}_{\{\kappa > j\}}$. Biến cố $\{\kappa > j\}$ đã được biết tại thời điểm $\sigma_j$. Theo tính Markov mạnh tại $\sigma_j$ và Bước 2,
 $$ \mathbb{E}_a[\tau_a^+] = \sum_{j=0}^{\infty} \mathbb{E}_a\big[ \mathbf{1}_{\{\kappa > j\}} \, \mathbb{E}_{Y_j}[\sigma_1] \big] \le B \sum_{j=0}^{\infty} \mathbb{P}_a(\kappa > j) = B \, \mathbb{E}_a[\kappa] < \infty . $$ {#eq:drift-foster-return}
@@ -40,7 +40,7 @@ $$ \mathbb{E}_x[\tau_0] = \frac{x}{1 - \rho} \ (x \ge 0) , \qquad m_0 = \frac{1}
 :::
 
 ::: proof
-Cho $\rho < 1$. Theo @eq:drift-queue-x, hàm $V(x) = x$ thỏa mãn @eq:drift-foster với $F = \{0\}$ và $\varepsilon = 1 - \rho$, và $PV(0) = \rho$. Vậy hàng đợi hồi quy dương, và $\mathbb{E}_x[\tau_0] \le x/(1 - \rho) < \infty$. Dưới $\mathbb{P}_x$ ta có $X_{\tau_0} = 0 = x + \sum_{i \le \tau_0} (A_i - 1)$, vì mỗi bước hàng chờ giảm nhiều nhất $1$ và hàng chờ không trống trước $\tau_0$. Đẳng thức Wald (P3, @thm:mart-wald) cho $-x = (\rho - 1) \, \mathbb{E}_x[\tau_0]$, tức là công thức thứ nhất. Khi đó $m_0 = 1 + \mathbb{E}[A_1]/(1 - \rho) = 1/(1 - \rho)$ theo tính Markov tại thời điểm $1$, và $\pi(0) = 1/m_0$ theo @eq:cmc-kac.
+Cho $\rho < 1$. Theo @eq:drift-queue-x, hàm $V(x) = x$ thỏa mãn @eq:drift-foster với $F = \{0\}$ và $\varepsilon = 1 - \rho$, và $PV(0) = \rho$. Vậy hàng đợi hồi quy dương, và $\mathbb{E}_x[\tau_0] \le x/(1 - \rho) < \infty$. Dưới $\mathbb{P}_x$ ta có $X_{\tau_0} = 0 = x + \sum_{i \le \tau_0} (A_i - 1)$, vì mỗi bước hàng chờ giảm nhiều nhất $1$ và hàng chờ không trống trước $\tau_0$. Đẳng thức Wald (@thm:mart-wald) cho $-x = (\rho - 1) \, \mathbb{E}_x[\tau_0]$, tức là công thức thứ nhất. Khi đó $m_0 = 1 + \mathbb{E}[A_1]/(1 - \rho) = 1/(1 - \rho)$ theo tính Markov tại thời điểm $1$, và $\pi(0) = 1/m_0$ theo @eq:cmc-kac.
 
 Cho $\rho = 1$. Hàng đợi hồi quy theo @ex:drift-recurrent-walks. Nếu nó hồi quy dương thì $m_0 = 1 + \sum_y P(0, y) \, \mathbb{E}_y[\tau_0]$ sẽ hữu hạn. Vì hàng đợi rời khỏi $0$, có một $y \ge 1$ với $P(0, y) > 0$, và $\mathbb{E}_y[\tau_0]$ sẽ hữu hạn. Khi đó đẳng thức Wald sẽ cho $-y = 0 \cdot \mathbb{E}_y[\tau_0]$, điều này sai. Với $\rho > 1$, hàng đợi tạm thời theo @eq:drift-queue-below.
 :::

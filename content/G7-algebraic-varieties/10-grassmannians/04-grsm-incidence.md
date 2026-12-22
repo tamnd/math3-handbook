@@ -64,7 +64,6 @@ This set is closed, so it is a projective variety. To see it, let $\omega$ be th
 
 ::: example ex:grsm-flags (A point, a line and a plane)
 The incidence variety $I$ of @fig:grsm-incidence is $\mathrm{Fl}(1, 2; 4)$. The variety $\mathrm{Fl}(1, 2, 3; 4)$ of all full flags in $\mathbb{P}^3$ maps to $\mathbb{P}^3$ by the point. The lines through this point form a $\mathbb{P}^2$, and the planes that contain a given line form a $\mathbb{P}^1$. So the dimension is $3 + 2 + 1 = 6$.
-
 :::
 
 @exr:grsm-full-flags treats full flags in $k^n$.

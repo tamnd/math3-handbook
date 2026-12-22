@@ -1,7 +1,7 @@
 ---
 title: Hàm chỉnh hình
 source: content/N5-complex-analysis/01-holomorphic/07-hol-holomorphic.md
-source_hash: "6c45dc01"
+source_hash: "9cb3dbd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $$ u u_x - v u_y = 0, \qquad v u_x + u u_y = 0 . $$
 Đây là một hệ tuyến tính theo $(u_x, u_y)$ với định thức $u^2 + v^2 = c \neq 0$. Vậy $u_x = u_y = 0$ trên $U$, và $u$ không đổi theo @thm:hol-zero-derivative, áp dụng như trong trường hợp thứ nhất.
 :::
 
+::: lean prop:hol-modulus-constant
+:::
+
 Vậy một hàm chỉnh hình trên một miền có giá trị nằm trên một đường tròn là hàm hằng, và @exr:hol-line-constant chứng tỏ điều tương tự cho giá trị nằm trên một đường thẳng. Một hàm chỉnh hình nhận giá trị thực trên một miền là hàm hằng. Các hàm chỉnh hình cứng nhắc theo một cách mà các hàm khả vi thực không có.
 
 ## Phần thực và phần ảo điều hòa
@@ -63,6 +66,9 @@ Theo định lý Schwarz (@thm:schwarz), các đạo hàm riêng hỗn hợp c�
 
 ::: corollary cor:hol-harmonic-parts (Phần thực và phần ảo là điều hòa)
 Cho $f = u + iv \in H(U)$, và giả sử $u$ và $v$ có các đạo hàm riêng cấp hai liên tục. Khi đó $u$ và $v$ điều hòa trên $U$: mỗi hàm là một [[harmonic-function|hàm điều hòa]] theo nghĩa của N2 (@def:harmonic), với $\Delta u = \Delta v = 0$.
+:::
+
+::: lean cor:hol-harmonic-parts
 :::
 
 Chương 4 chứng tỏ rằng giả thiết về các đạo hàm cấp hai đúng cho mọi hàm chỉnh hình: một hàm chỉnh hình có đạo hàm mọi cấp. Khi đó phần thực của mỗi hàm chỉnh hình là điều hòa. Chương 8 đi theo chiều ngược lại và, với một hàm điều hòa $u$ trên một đĩa, tìm một hàm điều hòa $v$ sao cho $u + iv$ chỉnh hình.

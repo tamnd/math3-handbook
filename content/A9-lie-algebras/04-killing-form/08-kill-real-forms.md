@@ -24,7 +24,7 @@ The surfaces $\kappa(x, x) = -1$. Left (a): in $\mathfrak{so}_3$ with coordinate
 
 The [[complexification|complexification]] of a real Lie algebra $L$ is the complex vector space $L_{\mathbb{C}}$ of A2 (@def:tp-complexification), with the complex bilinear extension of the bracket.
 
-::: corollary cor:kill-real-forms (Two real algebras with one complexification)
+::: corollary cor:kill-real-forms (Two real algebras with one complexification) {lean="none: needs real forms and complexification of Lie algebras, which Mathlib does not have"}
 The real Lie algebras $\mathfrak{sl}_2(\mathbb{R})$ and $\mathfrak{so}_3$ are not isomorphic, but their complexifications are both isomorphic to $\mathfrak{sl}_2(\mathbb{C})$.
 :::
 

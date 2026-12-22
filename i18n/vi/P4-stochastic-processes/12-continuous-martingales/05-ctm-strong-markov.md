@@ -1,7 +1,7 @@
 ---
 title: "Tính Markov mạnh"
 source: content/P4-stochastic-processes/12-continuous-martingales/05-ctm-strong-markov.md
-source_hash: "5a8a45a4"
+source_hash: "d4caa87a"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,11 +15,11 @@ Cho $\tau$ là một thời điểm dừng đối với $(\mathcal{F}_{t+})$ v�
 :::
 
 ::: proof
-Lấy $\tau_n$ từ @lem:ctm-dyadic, và đặt $W^n_t = B_{\tau_n + t} - B_{\tau_n}$. Cho $A \in \mathcal{F}_{\tau+}$ với $A \subseteq \{\tau < \infty\}$, cho $t_1, \ldots, t_m \ge 0$, và cho $f$ bị chặn và liên tục trên $(\mathbb{R}^d)^m$. Với $r = k 2^{-n}$, biến cố $A \cap \{\tau_n = r\}$ thuộc $\mathcal{F}_r$, vì $A \in \mathcal{F}_{\tau_n}$. Trên biến cố đó, $W^n_t = B_{r + t} - B_r$. Quá trình này là một chuyển động Brown độc lập với $\mathcal{F}_r$: dùng P3, @thm:brown-invariance cho mỗi tọa độ, và tính độc lập của các tọa độ. Lấy tổng theo $k$:
+Lấy $\tau_n$ từ @lem:ctm-dyadic, và đặt $W^n_t = B_{\tau_n + t} - B_{\tau_n}$. Cho $A \in \mathcal{F}_{\tau+}$ với $A \subseteq \{\tau < \infty\}$, cho $t_1, \ldots, t_m \ge 0$, và cho $f$ bị chặn và liên tục trên $(\mathbb{R}^d)^m$. Với $r = k 2^{-n}$, biến cố $A \cap \{\tau_n = r\}$ thuộc $\mathcal{F}_r$, vì $A \in \mathcal{F}_{\tau_n}$. Trên biến cố đó, $W^n_t = B_{r + t} - B_r$. Quá trình này là một chuyển động Brown độc lập với $\mathcal{F}_r$: dùng @thm:brown-invariance cho mỗi tọa độ, và tính độc lập của các tọa độ. Lấy tổng theo $k$:
 $$ \mathbb{E}\big[f(W^n_{t_1}, \ldots, W^n_{t_m}) ; A\big] = \sum_{k \ge 1} \mathbb{P}(A \cap \{\tau_n = k 2^{-n}\}) \, \mathbb{E}\big[f(B_{t_1}, \ldots, B_{t_m})\big] = \mathbb{P}(A) \, \mathbb{E}\big[f(B_{t_1}, \ldots, B_{t_m})\big] . $$ {#eq:ctm-strong-grid}
 Khi $n \to \infty$, $\tau_n$ giảm dần tới $\tau$, và $W^n_{t_i} \to W_{t_i}$ do tính liên tục. Theo định lý hội tụ bị trội, @eq:ctm-strong-grid đúng với $W$ thay cho $W^n$.
 
-Hàm chỉ thị của một tập đóng $F$ là giới hạn giảm của các hàm $\max(0, 1 - k \operatorname{dist}(\cdot, F))$, nên nó có thể thay cho $f$. Với $A = \{\tau < \infty\}$, điều này nói rằng $W$ có các phân phối hữu hạn chiều của $B$. Các quỹ đạo của nó liên tục, nên nó là một chuyển động Brown. Với $A$ tổng quát, nó cho tính độc lập, vì các biến cố $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$ tạo thành một π-hệ (P3, @thm:indep-pi-system).
+Hàm chỉ thị của một tập đóng $F$ là giới hạn giảm của các hàm $\max(0, 1 - k \operatorname{dist}(\cdot, F))$, nên nó có thể thay cho $f$. Với $A = \{\tau < \infty\}$, điều này nói rằng $W$ có các phân phối hữu hạn chiều của $B$. Các quỹ đạo của nó liên tục, nên nó là một chuyển động Brown. Với $A$ tổng quát, nó cho tính độc lập, vì các biến cố $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$ tạo thành một π-hệ (@thm:indep-pi-system).
 :::
 
 Nếu chỉ có $\mathbb{P}(\tau < \infty) > 0$, thì cùng chứng minh đó dùng được trên $\{\tau < \infty\}$. Với $A \in \mathcal{F}_{\tau+}$ thỏa mãn $A \subseteq \{\tau < \infty\}$ và với mỗi tập đo được $C$ các quỹ đạo, $\mathbb{P}(A, W \in C) = \mathbb{P}(A) \, \mathbb{P}(B \in C)$. Ta cũng dùng định lý dưới dạng này. Với chuyển động có điểm xuất phát $x$, quỹ đạo sau $\tau$ là một chuyển động Brown với điểm xuất phát $B_\tau$.
@@ -47,7 +47,7 @@ Với $q \ge 0$ hữu tỉ, đặt $d_q = \inf\{t \ge q : B_t = 0\}$. Đây là 
 
 Cho $t \in \mathcal{Z}$ khác mọi $d_q$. Khi đó $t > 0$. Với mỗi số hữu tỉ $q < t$ ta có $q \le d_q \le t$, nên $q \le d_q < t$. Khi $q \uparrow t$, các không điểm $d_q$ tiến tới $t$, và $t$ không cô lập.
 
-Tập $\mathcal{Z}$ đóng và khác rỗng, nên nó là một không gian mêtric đầy đủ. Vì không có điểm cô lập, nó không đếm được theo N3, @prop:baire-perfect-uncountable.
+Tập $\mathcal{Z}$ đóng và khác rỗng, nên nó là một không gian mêtric đầy đủ. Vì không có điểm cô lập, nó không đếm được theo @prop:baire-perfect-uncountable.
 :::
 
 Hầu hết các không điểm không có dạng $d_q$, vì chỉ có đếm được các số như vậy. Hầu chắc chắn mọi không điểm dạng $d_q$ đều không có khoảng trống ở bên phải, nhưng có thể có một khoảng trống ở bên trái.

@@ -1,7 +1,7 @@
 ---
 title: "Hàm phân hoạch Kostant"
 source: content/A9-lie-algebras/12-weyl-character-formula/08-wchf-kostant.md
-source_hash: "d943f507"
+source_hash: "18326e81"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Công thức Freudenthal cần các bội của mọi trọng cao hơn. Công th
 
 ## Công thức
 
-::: proposition prop:wchf-kostant (Công thức bội Kostant)
+::: proposition prop:wchf-kostant (Công thức bội Kostant) {lean="none: needs the Weyl character formula and the partition function; Mathlib does not have the formula"}
 Cho $\lambda \in \Lambda^+$ và $\mu \in \Lambda$. Khi đó
 $$ m_\lambda(\mu) = \sum_{w \in W} \varepsilon(w)\, p\bigl(w(\lambda + \rho) - (\mu + \rho)\bigr) . $$ {#eq:wchf-kostant}
 :::

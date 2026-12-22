@@ -1,7 +1,7 @@
 ---
 title: "Bộ kiểm chứng và NP"
 source: content/D12-algorithms/11-np-reductions/03-npc-np.md
-source_hash: "695e6de1"
+source_hash: "34a2d433"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ $$
 Một xâu $y$ có $V(x, y) = 1$ là một chứng chỉ cho $x$.
 :::
 
+::: lean def:npc-verifier
+:::
+
 Cả hai chiều đều quan trọng. Một thể hiện có có ít nhất một chứng chỉ. Một thể hiện không không có chứng chỉ nào, nên không xâu nào có thể đánh lừa bộ kiểm chứng. Định nghĩa không nói gì về cách tìm một chứng chỉ.
 
 ::: definition def:npc-class-np (Lớp NP)
 **Lớp NP** là tập các bài toán quyết định có một bộ kiểm chứng.
+:::
+
+::: lean def:npc-class-np
 :::
 
 Tên này là viết tắt của thời gian đa thức không tất định (nondeterministic polynomial time). Một máy Turing không tất định có thể có nhiều bước đi trong một cấu hình, và nó chấp nhận $x$ nếu có một lần chạy nào đó chấp nhận. Một bài toán thuộc NP khi và chỉ khi một máy không tất định quyết định nó trong thời gian đa thức. Chứng chỉ là bản ghi các lựa chọn của một lần chạy chấp nhận. Chương này dùng các bộ kiểm chứng, vốn không cần một loại máy mới.

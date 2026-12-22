@@ -1,7 +1,7 @@
 ---
 title: Quá trình điểm Poisson
 source: content/P4-stochastic-processes/05-poisson-processes/03-ppp-poisson.md
-source_hash: "0544badd"
+source_hash: "87e1c62e"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Cho $\Lambda$ là một độ đo σ-hữu hạn trên các tập Borel của m�
 
 ::: proof
 *Bước 1: một mảnh có khối lượng hữu hạn.* Cho $B$ là một tập Borel với $0 < \Lambda(B) < \infty$, và đặt $\mu = \Lambda(\cdot \cap B) / \Lambda(B)$. Cho $\kappa \sim \operatorname{Poisson}(\Lambda(B))$, và cho $X_1, X_2, \ldots$ có phân phối $\mu$, tất cả đều độc lập. Chúng tồn tại theo phần 1 của @cor:kext-existence. Gọi $N_B(A)$ là số các $i \le \kappa$ với $X_i \in A$. Cho $A_1, \ldots, A_k$ rời nhau với hợp là $B$, và đặt $n = n_1 + \cdots + n_k$. Theo @eq:ppp-multinomial,
-$$ \mathbb{P}(N_B(A_1) = n_1, \ldots, N_B(A_k) = n_k) = e^{-\Lambda(B)} \frac{\Lambda(B)^n}{n!} \cdot \frac{n!}{n_1! \cdots n_k!} \prod_{j=1}^{k} \Big(\frac{\Lambda(A_j)}{\Lambda(B)}\Big)^{n_j} = \prod_{j=1}^{k} e^{-\Lambda(A_j)} \frac{\Lambda(A_j)^{n_j}}{n_j!} . $$ {#eq:ppp-split}
+$$ \begin{aligned} \mathbb{P}(N_B(A_1) = n_1, \ldots, N_B(A_k) = n_k) &= e^{-\Lambda(B)} \frac{\Lambda(B)^n}{n!} \cdot \frac{n!}{n_1! \cdots n_k!} \prod_{j=1}^{k} \Big(\frac{\Lambda(A_j)}{\Lambda(B)}\Big)^{n_j} \\ &= \prod_{j=1}^{k} e^{-\Lambda(A_j)} \frac{\Lambda(A_j)^{n_j}}{n_j!} . \end{aligned} $$ {#eq:ppp-split}
 Các thừa số $\Lambda(B)^n$ và $n!$ triệt tiêu nhau, và $\Lambda(B) = \sum_j \Lambda(A_j)$. Vậy các số đếm $N_B(A_j)$ độc lập với các phân phối $\operatorname{Poisson}(\Lambda(A_j))$. Một danh sách các tập rời nhau không lấp đầy $B$ sẽ lấp đầy được khi ta thêm phần còn lại của $B$. Do đó $N_B$ là một quá trình điểm Poisson với cường độ $\Lambda(\cdot \cap B)$.
 
 *Bước 2: ghép tất cả các mảnh.* Vì $\Lambda$ là σ-hữu hạn, $S$ là hợp của các tập Borel rời nhau $B_1, B_2, \ldots$ có khối lượng hữu hạn. Với mỗi $j$ có $\Lambda(B_j) > 0$, ta dựng $N_{B_j}$ như ở Bước 1, với tất cả các biến của mọi $j$ đều độc lập. Đây lại là @cor:kext-existence, cho một tập chỉ số đếm được. Nếu $\Lambda(B_j) = 0$, đặt $N_{B_j} = 0$. Đặt $N = \sum_j N_{B_j}$. Các điểm của nó là các điểm của tất cả các mảnh. Các cặp gồm một mảnh $j$ và một số $i$ không vượt quá số đếm của mảnh đó là đếm được, nên ta có thể liệt kê các điểm thành một dãy. Ngoài ra $N(B_1 \cup \cdots \cup B_n) < \infty$ hầu chắc chắn. Vậy $N$ là một quá trình điểm.

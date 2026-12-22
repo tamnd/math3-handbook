@@ -6,7 +6,7 @@ Rank $2$ has four root systems. In every rank $n \geq 1$ there are systems that 
 
 ## Four series
 
-::: proposition prop:rsys-classical (The root systems $A_n$, $B_n$, $C_n$, $D_n$)
+::: proposition prop:rsys-classical (The root systems $A_n$, $B_n$, $C_n$, $D_n$) {lean="none: Mathlib does not construct the root systems of types A, B, C and D"}
 Let $E = \mathbb{R}^n$ for the types $B_n$, $C_n$ and $D_n$. For $A_n$ let $E$ be the space of the vectors in $\mathbb{R}^{n+1}$ with coordinate sum $0$. The following sets are root systems of rank $n$ with the given bases. In the lists $i \neq j$, and all choices of signs occur.
 
 | Type | Roots | Number | Base |

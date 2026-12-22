@@ -22,7 +22,7 @@ So $e_i$ has the weight $\varepsilon_i$, $e_{i'}$ has the weight $-\varepsilon_i
 
 ## The four lists
 
-::: proposition prop:rtsp-classical-roots (Roots of the classical algebras)
+::: proposition prop:rtsp-classical-roots (Roots of the classical algebras) {lean="none: a computation of the roots of the classical algebras; Mathlib does not have them"}
 Let $L$ be one of the algebras in the table, over $\mathbb{C}$, with $H$ the diagonal matrices of trace $0$ for $\mathfrak{sl}_{n+1}$, and $H$ as in @eq:rtsp-classical-h for the others. Then $H$ is a maximal toral subalgebra of dimension $n$, and the roots are those in the table.
 
 | $L$ | Condition | Roots, with $i \neq j$ | Number |
