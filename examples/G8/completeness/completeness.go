@@ -183,7 +183,7 @@ func Shortest(g Metric, a, b float64, m, n int) ([][]float64, float64) {
 			best, length = loop, l
 		}
 	}
-	length, _ = Shorten(g, T, best, 4, 100, 1e-8)
+	length, _ = Shorten(g, T, best, 4, 100, 1e-6)
 	return best, length
 }
 

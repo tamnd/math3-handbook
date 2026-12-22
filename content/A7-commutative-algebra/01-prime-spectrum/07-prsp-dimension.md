@@ -8,14 +8,23 @@ A point lies on a curve, and a curve lies on a surface. In @fig:prsp-opening the
 A **chain of prime ideals** of length $n$ in a ring $A$ is a sequence $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_n$ of prime ideals of $A$.
 :::
 
+::: lean def:prsp-chain
+:::
+
 The length counts the strict inclusions, not the primes. A single prime is a chain of length $0$.
 
 ::: definition def:prsp-krull-dimension (Krull dimension)
 The **Krull dimension** $\dim A$ of a nonzero ring $A$ is the supremum of the lengths of the chains of prime ideals of $A$. It is a number $0, 1, 2, \dots$ or $\infty$. For the zero ring we put $\dim 0 = -\infty$.
 :::
 
+::: lean def:prsp-krull-dimension
+:::
+
 ::: definition def:prsp-height (Height of a prime ideal)
 The **height of a prime ideal** $\mathfrak{p}$ of $A$ is the supremum $\operatorname{ht}(\mathfrak{p})$ of the lengths of the chains of prime ideals $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_n = \mathfrak{p}$ that end at $\mathfrak{p}$.
+:::
+
+::: lean def:prsp-height
 :::
 
 The zero ring has no chains, and the supremum of the empty set is $-\infty$. The height of $\mathfrak{p}$ looks down from $\mathfrak{p}$, and the minimal primes are the primes of height $0$. Chapter 2 shows that $\operatorname{ht}(\mathfrak{p})$ is the dimension of a ring that sees only the primes inside $\mathfrak{p}$, the localization at $\mathfrak{p}$.
@@ -38,6 +47,9 @@ The chain $(0) \subsetneq (2) \subsetneq (2, x)$ has length $2$. Here $(2)$ is p
 For the reverse bound we use two facts that @exr:prsp-dim-zx proves. First, a nonzero prime $P$ with $P \cap \mathbb{Z} = 0$ is $(f)$ for an irreducible $f$ of positive degree. Second, every prime strictly larger than such an $(f)$ contains a prime number. Let $P_0 \subsetneq \dots \subsetneq P_n$ be a chain. The ideals $P_i \cap \mathbb{Z}$ are primes of $\mathbb{Z}$ that grow with $i$, so the first few are $0$ and the others are one ideal $(p)$. By the second fact, at most two primes of the chain meet $\mathbb{Z}$ in $0$, namely $(0)$ and one $(f)$. The primes with $P_i \cap \mathbb{Z} = (p)$ lie in $V(p) \cong \operatorname{Spec}\mathbb{F}_p[x]$, of dimension $1$, so there are at most two of them. If there are two, the smaller is $(p)$, the generic point of the fibre. So a chain of length $3$ would be $(0) \subsetneq (f) \subsetneq (p) \subsetneq P_3$. Then $p$ divides $f$, which is impossible for an irreducible $f$ of positive degree. So $n \le 2$.
 :::
 
+::: lean prop:prsp-dim-zx
+:::
+
 The same count shows what the three kinds of point are. The closed points $(p, f)$ have height $2$, the primes $(p)$ and $(f)$ have height $1$, and $(0)$ has height $0$. @fig:prsp-chain shows the chain of the proof as a surface, a curve and a point.
 
 ::: figure fig:prsp-chain {fig=a7-prsp-chain width=0.9}
@@ -51,6 +63,9 @@ $$ \operatorname{ht}(\mathfrak{p}) + \dim A/\mathfrak{p} \le \dim A . $$ {#eq:pr
 
 ::: proof
 Take a chain $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_r = \mathfrak{p}$ in $A$ and a chain $\mathfrak{q}_0 \subsetneq \dots \subsetneq \mathfrak{q}_s$ in $A/\mathfrak{p}$. By the correspondence theorem the $\mathfrak{q}_i$ are $\mathfrak{p}'_i/\mathfrak{p}$ for primes $\mathfrak{p} \subseteq \mathfrak{p}'_0 \subsetneq \dots \subsetneq \mathfrak{p}'_s$ of $A$. Then $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_r \subseteq \mathfrak{p}'_0 \subsetneq \dots \subsetneq \mathfrak{p}'_s$, and dropping $\mathfrak{p}'_0$ if it equals $\mathfrak{p}$ leaves a chain of length at least $r + s$. So $r + s \le \dim A$, and taking suprema over both chains gives @eq:prsp-height-dim.
+:::
+
+::: lean prop:prsp-height-dim
 :::
 
 The inequality can be strict. Let $A = k[x] \times k$. By @eq:prsp-spec-product, $\operatorname{Spec} A$ is a line together with one more point, the prime $\mathfrak{p} = k[x] \times 0$. Then $\dim A = 1$, while $\operatorname{ht}(\mathfrak{p}) = 0$ and $\dim A/\mathfrak{p} = \dim k = 0$. For the domains of finite type over a field, Chapter 6 shows that equality holds.

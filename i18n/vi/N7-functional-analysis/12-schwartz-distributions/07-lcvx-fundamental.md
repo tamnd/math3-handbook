@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm cơ bản"
 source: content/N7-functional-analysis/12-schwartz-distributions/07-lcvx-fundamental.md
-source_hash: "3c0efe99"
+source_hash: "28ba064c"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Theo @prop:lcvx-heaviside, $H$ là một nghiệm cơ bản của $d/dx$, và $\
 Trái: các đường mức của $E_2(x) = \frac{1}{2 \pi} \log |x|$ trong mặt phẳng, là các đường tròn tâm $0$. Phải: $E_2$ và $E_3(x) = -\frac{1}{4 \pi |x|}$ dọc theo một đường thẳng qua $0$, với $|x| \le 2$. Cả hai tiến tới $-\infty$ tại $0$, $E_3$ nhanh hơn.
 :::
 
-::: theorem thm:lcvx-fundamental-laplace (Các nghiệm cơ bản của toán tử Laplace)
+::: theorem thm:lcvx-fundamental-laplace (Các nghiệm cơ bản của toán tử Laplace) {lean="none: Mathlib has no Green formula for the region outside a ball"}
 1. Trên $\mathbb{R}^2$, $E_2(x) = \frac{1}{2 \pi} \log |x|$ thỏa mãn $\Delta E_2 = \delta$.
 2. Trên $\mathbb{R}^3$, $E_3(x) = - \frac{1}{4 \pi |x|}$ thỏa mãn $\Delta E_3 = \delta$.
 :::
@@ -49,7 +49,7 @@ Với $u \in \mathcal{D}'(\mathbb{R}^n)$ và $f \in C_c^\infty(\mathbb{R}^n)$, t
 $$ (u * f)(x) = \langle u , f(x - \cdot) \rangle , $$
 trong đó $f(x - \cdot)$ là hàm thử $y \mapsto f(x - y)$. Với $u = u_g$, nó là tích chập $g * f$ của N6, và $\delta * f = f$.
 
-::: proposition prop:lcvx-solve (Giải Lu = f)
+::: proposition prop:lcvx-solve (Giải Lu = f) {lean="none: Mathlib has no convolution of a distribution and a test function"}
 Cho $u \in \mathcal{D}'(\mathbb{R}^n)$ và $f \in C_c^\infty(\mathbb{R}^n)$.
 
 1. Hàm $u * f$ trơn, và $\partial^\alpha (u * f) = u * \partial^\alpha f = (\partial^\alpha u) * f$.
@@ -68,7 +68,7 @@ giải $\Delta u = f$. Mỗi nghiệm khác sai khác nó một hàm điều hò
 
 Có phải mọi toán tử với hệ số hằng đều có nghiệm cơ bản? Malgrange và Ehrenpreis đã trả lời là có, độc lập với nhau [@malgrange1956; @ehrenpreis1954].
 
-::: theorem thm:lcvx-malgrange-ehrenpreis (Malgrange-Ehrenpreis)
+::: theorem thm:lcvx-malgrange-ehrenpreis (Malgrange-Ehrenpreis) {lean="none: Mathlib has no theorem on fundamental solutions of operators with constant coefficients"}
 Mỗi toán tử vi phân $L \ne 0$ với hệ số hằng trên $\mathbb{R}^n$ có một nghiệm cơ bản.
 :::
 

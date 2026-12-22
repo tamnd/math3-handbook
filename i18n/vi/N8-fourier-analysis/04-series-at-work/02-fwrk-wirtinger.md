@@ -1,14 +1,14 @@
 ---
 title: "Bất đẳng thức Wirtinger"
 source: content/N8-fourier-analysis/04-series-at-work/02-fwrk-wirtinger.md
-source_hash: "3eb90884"
+source_hash: "c5bbf9b9"
 translator: agent
 reviewed_by: ""
 ---
 
 Một hàm có trung bình $0$ phải đổi dấu, và một hàm đổi dấu không thể lớn trừ khi đạo hàm của nó lớn ở đâu đó. Chuỗi Fourier làm cho điều này trở nên chính xác. Nếu $f$ có các hệ số $\hat f(n)$, thì $f'$ có các hệ số $in \hat f(n)$, và thừa số $n$ có giá trị tuyệt đối ít nhất $1$ với mọi $n \ne 0$.
 
-::: theorem thm:fwrk-wirtinger (Bất đẳng thức Wirtinger)
+::: theorem thm:fwrk-wirtinger (Bất đẳng thức Wirtinger) {lean="none: Mathlib has no Wirtinger inequality and no piecewise C1 functions on the circle"}
 Cho $f$ liên tục trên $\mathbb{T}$ và thuộc lớp $C^1$ từng khúc, với trung bình $\hat f(0) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta) \, d\theta = 0$. Khi đó
 $$ \frac{1}{2\pi} \int_{-\pi}^{\pi} |f(\theta)|^2 \, d\theta \le \frac{1}{2\pi} \int_{-\pi}^{\pi} |f'(\theta)|^2 \, d\theta , $$ {#eq:fwrk-wirtinger}
 tức là $\lVert f \rVert_2 \le \lVert f' \rVert_2$. Dấu bằng xảy ra đúng khi $f(\theta) = a \cos\theta + b \sin\theta$ với các hằng số $a, b \in \mathbb{C}$ nào đó.
@@ -36,7 +36,7 @@ Cho $f$ có chu kỳ $\ell > 0$ và trung bình $0$ trên một chu kỳ, đồn
 $$ \int_0^\ell |f(x)|^2 \, dx \le \Big( \frac{\ell}{2\pi} \Big)^2 \int_0^\ell |f'(x)|^2 \, dx . $$ {#eq:fwrk-wirtinger-period}
 Một hàm trên một khoảng không nhất thiết tuần hoàn, nhưng giá trị bằng không ở hai đầu mút cũng có tác dụng như trung bình bằng không.
 
-::: proposition prop:fwrk-wirtinger-interval (Bất đẳng thức Wirtinger với hai đầu mút bằng không)
+::: proposition prop:fwrk-wirtinger-interval (Bất đẳng thức Wirtinger với hai đầu mút bằng không) {lean="none: Mathlib has no Wirtinger inequality and no piecewise C1 functions"}
 Cho $g$ liên tục trên $[0, \pi]$ và thuộc lớp $C^1$ từng khúc, với $g(0) = g(\pi) = 0$. Khi đó
 $$ \int_0^\pi |g(x)|^2 \, dx \le \int_0^\pi |g'(x)|^2 \, dx , $$
 với dấu bằng đúng khi $g(x) = c \sin x$ với một hằng số $c$. Trên $[0, \ell]$, hằng số là $(\ell/\pi)^2$.

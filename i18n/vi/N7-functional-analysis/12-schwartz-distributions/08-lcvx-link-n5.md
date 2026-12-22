@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: các hàm chỉnh hình như một không gian Fréchet"
 source: content/N7-functional-analysis/12-schwartz-distributions/08-lcvx-link-n5.md
-source_hash: "b6b21e51"
+source_hash: "c5584b61"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $U \subseteq \mathbb{C}$ là một tập mở khác rỗng, và cho $H(U)$ l
 $$ p_n(f) = \sup_{z \in K_n} |f(z)| \qquad (f \in H(U)) . $$
 Mỗi $p_n$ là một nửa chuẩn, và họ này tách điểm. Theo @def:cif-locally-uniform, $p_n(f_k - f) \to 0$ với mỗi $n$ khi và chỉ khi $f_k \to f$ đều địa phương trên $U$.
 
-::: proposition prop:lcvx-holomorphic-frechet (Các hàm chỉnh hình lập thành một không gian Fréchet)
+::: proposition prop:lcvx-holomorphic-frechet (Các hàm chỉnh hình lập thành một không gian Fréchet) {lean="none: Mathlib has no theorem of Montel for holomorphic functions and no metric on their space"}
 Cho $U \subseteq \mathbb{C}$ là một tập mở khác rỗng, với $H(U)$ và $p_n$ như trên.
 
 1. $H(U)$ với các nửa chuẩn $p_n$ là một không gian Fréchet. Mêtric @eq:lcvx-metric của nó là mêtric @eq:rmt-metric của N5.

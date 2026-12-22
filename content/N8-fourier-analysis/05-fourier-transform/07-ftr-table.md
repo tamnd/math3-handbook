@@ -12,7 +12,7 @@ Put $\xi = \frac{t}{2\pi}$ and $x = -2\pi s$. The result is $\int \frac{1}{\pi(1
 
 The box $\chi = \mathbf{1}_{[-1/2, 1/2]}$ is different. Its transform $\frac{\sin \pi \xi}{\pi \xi}$ is not integrable, and it cannot be: by part 2 of @thm:ftr-inversion, $\chi$ would then agree almost everywhere with a continuous function. The inversion integral still converges as an improper integral. We give $\chi$ the value $\frac12$ at $\pm \frac12$.
 
-::: proposition prop:ftr-dirichlet-integral (Inversion for the box)
+::: proposition prop:ftr-dirichlet-integral (Inversion for the box) {lean="none: an improper integral of the sinc function against a wave; Mathlib has no such limit"}
 For every real $x$,
 $$ \lim_{R \to \infty} \int_{-R}^{R} \frac{\sin \pi \xi}{\pi \xi} \, e^{2\pi i x \xi} \, d\xi = \begin{cases} 1 , & |x| < \frac12 , \\ \frac12 , & |x| = \frac12 , \\ 0 , & |x| > \frac12 . \end{cases} $$
 :::

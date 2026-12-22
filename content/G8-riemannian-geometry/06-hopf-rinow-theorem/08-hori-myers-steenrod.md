@@ -45,7 +45,7 @@ A smooth map $F$ with $|dF v| = |v|$ keeps the lengths of curves. It does not ha
 
 The isometries of $M$ with the composition are a group, the **isometry group of a Riemannian manifold**. We write $\operatorname{Iso}(M)$ and use the compact-open topology. For compact $M$ this is the topology of the distance $D(\varphi, \psi) = \max_x d(\varphi(x), \psi(x))$.
 
-Without a proof we state that for each connected $M$ the group $\operatorname{Iso}(M)$ is a Lie group that acts smoothly on $M$ [@myerssteenrod1939]. An isometry is known from the image of one point and one orthonormal basis (@thm:rgeo-isometry-rigidity). So the dimension of $\operatorname{Iso}(M)$ is at most $n + \frac{1}{2} n(n - 1) = \frac{1}{2} n(n + 1)$ for $n = \dim M$. The spaces $\mathbb{R}^n$, $S^n$ and $\mathbb{H}^n$ reach this number.
+Without a proof we state that for each connected $M$ the group $\operatorname{Iso}(M)$ is a Lie group that acts smoothly on $M$ [@myerssteenrod1939]; see also [@kobayashinomizu1963]. An isometry is known from the image of one point and one orthonormal basis (@thm:rgeo-isometry-rigidity). So the dimension of $\operatorname{Iso}(M)$ is at most $n + \frac{1}{2} n(n - 1) = \frac{1}{2} n(n + 1)$ for $n = \dim M$. The spaces $\mathbb{R}^n$, $S^n$ and $\mathbb{H}^n$ reach this number.
 
 ::: proposition prop:hori-isometry-compact (Compact isometry groups)
 If $M$ is compact and connected, then $\operatorname{Iso}(M)$ is a compact topological group.

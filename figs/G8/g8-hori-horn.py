@@ -27,7 +27,7 @@ for r, _, text in LOOPS:
 
 
 def horn(r, t):
-    return np.array([height(r) * 1.15, math.exp(-r) * math.cos(t), math.exp(-r) * math.sin(t)])
+    return np.array([height(r), math.exp(-r) * math.cos(t), math.exp(-r) * math.sin(t)])
 
 
 ALT = ("A horn that lies on its side and gets thinner to the right. Five circles go around it. They become smaller from "
@@ -45,4 +45,5 @@ def picture(ax):
         s.curve([horn(r, t) for t in ts], bias=0.06, color="accent", width=1.3)
     s.draw()
     for r, name, _ in LOOPS:
-        ax.label(horn(r, -math.pi / 2), name if r else "r = 0", pos="below", size="footnotesize", gap=4)
+        ax.label(horn(r, -math.pi / 2), name if r else "r = 0",
+                 pos="below right" if r == 0.5 else "below", size="footnotesize", gap=6 if r == 0.5 else 4)

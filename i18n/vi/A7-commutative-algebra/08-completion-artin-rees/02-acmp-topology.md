@@ -1,7 +1,7 @@
 ---
 title: "Bộ lọc và tôpô adic"
 source: content/A7-commutative-algebra/08-completion-artin-rees/02-acmp-topology.md
-source_hash: "66874602"
+source_hash: "402fe9b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong suốt chương này, $A$ là một vành giao hoán có đơn vị $1$, $
 Một bộ lọc của một $A$-môđun $M$ là một xích $M = M_0 \supseteq M_1 \supseteq M_2 \supseteq \cdots$ các môđun con. Nó là một bộ lọc theo $I$ khi $I M_n \subseteq M_{n+1}$ với mọi $n \ge 0$.
 :::
 
+::: lean def:acmp-filtration
+:::
+
 Các lũy thừa của $I$ cho bộ lọc $M_n = I^nM$. Một môđun con $N \subseteq M$ có hai bộ lọc loại này: bộ lọc bởi các lũy thừa của chính nó $I^nN$, và bộ lọc cảm sinh $N \cap I^nM$. Cả hai đều là bộ lọc theo $I$, và $I^nN \subseteq N \cap I^nM$. Hai bộ lọc này có thể cách nhau bao xa là chủ đề của @sec:acmp-artin-rees.
 
 ## Tôpô sinh bởi một bộ lọc
@@ -20,6 +23,9 @@ Cho $(M_n)$ là một bộ lọc của $M$. Một tập con $U \subseteq M$ đư
 
 ::: definition def:acmp-adic-topology (Tôpô $I$-adic)
 **Tôpô $I$-adic** trên một $A$-môđun $M$ là tôpô cho bởi bộ lọc $M_n = I^nM$. Với $M = A$, đó là tôpô $I$-adic của vành $A$.
+:::
+
+::: lean def:acmp-adic-topology
 :::
 
 Trong $A$, phép nhân cũng liên tục: $(x + I^n)(y + I^n) \subseteq xy + I^n$. Ánh xạ $A \times M \to M$ liên tục vì cùng lý do đó. @fig:acmp-filtration vẽ các lân cận $I^nM$ của $0$.
@@ -40,6 +46,9 @@ Với tôpô $I$-adic, đây là điều kiện $\bigcap_n I^nM = 0$, và @sec:a
 Một **bộ lọc $I$-ổn định** của $M$ là một bộ lọc $(M_n)$ theo $I$ sao cho có một $c \ge 0$ để $I M_n = M_{n+1}$ với mọi $n \ge c$.
 :::
 
+::: lean def:acmp-stable
+:::
+
 Khi đó $M_{n+c} = I^nM_c$ với mọi $n \ge 0$. Bộ lọc $(I^nM)$ ổn định với $c = 0$. Trong $\mathbb{Z}$ với $I = (2)$, xích $\mathbb{Z}, \mathbb{Z}, \mathbb{Z}, (2), (4), (8), \dots$ ổn định với $c = 2$. Xích hằng $M_n = \mathbb{Z}$ là một bộ lọc theo $I$ không ổn định, và tôpô của nó chỉ có hai tập mở.
 
 ::: proposition prop:acmp-same-topology (Các bộ lọc ổn định cho cùng một tôpô)
@@ -50,6 +59,9 @@ Vậy cả hai bộ lọc đều xác định tôpô $I$-adic của $M$.
 
 ::: proof
 Chọn $c$ sao cho $I M_n = M_{n+1}$ và $I M'_n = M'_{n+1}$ với mọi $n \ge c$. Vì $I M'_n \subseteq M'_{n+1}$ với mọi $n$ và $M'_0 = M$, quy nạp cho $I^nM \subseteq M'_n$. Vậy $M_{n+c} = I^nM_c \subseteq I^nM \subseteq M'_n$. Bao hàm thức kia đúng do tính đối xứng. Theo @eq:acmp-bounded, mỗi $M'_n$ chứa một $M_m$ nào đó và ngược lại, nên các tập mở là như nhau. Một trong hai bộ lọc có thể là $(I^nM)$.
+:::
+
+::: lean prop:acmp-same-topology
 :::
 
 Các bộ lọc này khác nhau bởi một độ dịch chỉ số bị chặn, và điều này mạnh hơn việc hai tôpô bằng nhau. Trong $\mathbb{Z}$ với $I = (2)$, xích $M_n = (4^n)$ cho tôpô $I$-adic, nhưng không có $c$ nào thỏa mãn $(2^{n+c}) \subseteq (4^n)$ với mọi $n$.

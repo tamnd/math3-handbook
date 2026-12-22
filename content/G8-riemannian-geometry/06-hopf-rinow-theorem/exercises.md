@@ -54,7 +54,7 @@ Let $M$ be complete and connected, and let $K \subset M$ be compact. Suppose tha
 Let $M$ be a compact connected Riemannian manifold, $\pi \colon \tilde{M} \to M$ its universal cover with the metric that makes $\pi$ a local isometry, and $\tau \ne 1$ a deck transformation.
 
 1. Show that the function $z \mapsto d(z, \tau(z))$ on $\tilde{M}$ has a least value $\ell$, and that $\ell > 0$.
-2. Let $z$ be a point where the value is $\ell$. Show that the geodesic $\gamma$ of unit speed with $\gamma(0) = z$ and $\gamma(\ell) = \tau(z)$ that is shortest between these points satisfies $\tau(\gamma(t)) = \gamma(t + \ell)$ for all $t$.
+2. Let $z$ be a point where the value is $\ell$, and let $\gamma$ be a shortest geodesic of unit speed with $\gamma(0) = z$ and $\gamma(\ell) = \tau(z)$. Show that $\tau(\gamma(t)) = \gamma(t + \ell)$ for all $t$.
 :::
 
 ::: exercise exr:hori-unit-balls {level=3}

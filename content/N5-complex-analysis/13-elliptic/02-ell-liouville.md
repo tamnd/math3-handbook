@@ -25,6 +25,9 @@ If two elliptic functions for $\Lambda$ have the same poles with the same princi
 Their difference is elliptic, and at each pole the principal parts cancel, so the difference has removable singularities only (@thm:laur-riemann-removable). By @thm:ell-liouville-constant it is constant.
 :::
 
+::: lean cor:ell-same-poles
+:::
+
 ## The residues add up to zero
 
 Let $f$ be elliptic. Its poles are isolated (@def:laur-meromorphic), so the closed parallelogram $\bar P_a$ contains only finitely many of them. We may choose $a$ so that no pole lies on the boundary of $P_a$. Indeed, the poles in $\bar P_0$ lie on finitely many lines parallel to $\omega_1$ and finitely many lines parallel to $\omega_2$, and a small shift $a$ moves the boundary away from all of them. Then $\partial P_a$ is the closed polygon through $a$, $a + \omega_1$, $a + \omega_1 + \omega_2$, $a + \omega_2$, run counterclockwise when $\operatorname{Im}(\omega_2 / \omega_1) > 0$. We assume this orientation from now on; otherwise swap $\omega_1$ and $\omega_2$. @fig:ell-parallelogram-contour shows the contour.
@@ -39,6 +42,9 @@ Let $g$ be continuous on $\partial P_a$ and periodic for $\Lambda$ where it is d
 
 ::: proof
 As @fig:ell-parallelogram-contour shows, the bottom side is $z = a + t \omega_1$, $0 \le t \le 1$, and the top side is the same path moved by $\omega_2$ and run backwards. So the two integrals are $\int_0^1 g(a + t\omega_1) \omega_1 \, dt$ and $-\int_0^1 g(a + \omega_2 + t\omega_1) \omega_1 \, dt$. They cancel, since $g(z + \omega_2) = g(z)$. The left and the right side cancel in the same way, with $\omega_1$ in place of $\omega_2$.
+:::
+
+::: lean lem:ell-opposite-sides
 :::
 
 ::: theorem thm:ell-residue-sum (Liouville's second theorem)
@@ -63,6 +69,9 @@ The sum in @thm:ell-residue-sum does not depend on $a$. Each pole in $P_a$ is co
 
 ::: definition def:ell-order (Order of an elliptic function)
 The **order of an elliptic function** $f$ is the number of its poles in a fundamental parallelogram $P_a$, each counted with its order (@def:laur-order).
+:::
+
+::: lean def:ell-order
 :::
 
 The order does not depend on $a$, by the same argument as for the residues. A constant has order $0$, and by @thm:ell-liouville-constant it is the only kind of elliptic function with order $0$. By @cor:ell-no-order-one there is no elliptic function of order $1$. So a nonconstant elliptic function has order at least $2$.

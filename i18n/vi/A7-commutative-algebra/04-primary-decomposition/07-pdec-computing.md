@@ -1,7 +1,7 @@
 ---
 title: "Tính các phân tích"
 source: content/A7-commutative-algebra/04-primary-decomposition/07-pdec-computing.md
-source_hash: "490d939e"
+source_hash: "26d91b5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ (I, uv) = (I, u) \cap (I, v) . $$ {#eq:pdec-split}
 Tích $uv$ nằm trong cả hai iđêan ở vế phải, điều này cho một chiều bao hàm. Cả ba iđêan đều là iđêan đơn thức. Theo A4, @lem:noeth-monomial-membership, một đa thức nằm trong một iđêan đơn thức đúng khi mọi hạng tử của nó nằm trong đó. Vậy chỉ cần xét một đơn thức $w$ nằm trong cả hai iđêan ở vế phải. Nếu $w \in I$ thì xong. Trái lại, theo phần 1 của cùng bổ đề đó, $u$ chia hết $w$ và $v$ chia hết $w$. Vì $u$ và $v$ không có biến chung, $uv$ chia hết $w$, và $w \in (I, uv)$.
 :::
 
+::: lean prop:pdec-monomial
+:::
+
 @exr:pdec-monomial yêu cầu bạn viết chi tiết. Để dùng đồng nhất thức này, lấy một phần tử sinh tối tiểu $m$ của $I$ có từ hai biến trở lên. Viết $m = uv$, với $u = x_i^{a}$ là lũy thừa đầy đủ của một biến của $m$. Khi đó $I = (I, u) \cap (I, v)$, và cả hai iđêan mới đều lớn hơn $I$, vì $u$ và $v$ là ước thực sự của $m$. Lặp lại với mỗi iđêan mới. Mọi phần tử sinh xuất hiện đều chia hết bội chung nhỏ nhất $L$ của các phần tử sinh của $I$, và mỗi bước đưa thêm ít nhất một ước của $L$ vào iđêan. Vậy một nhánh có số bước không vượt quá số ước của $L$. Mỗi bước tạo ra hai iđêan, nên toàn bộ quá trình dừng. Quá trình kết thúc với các iđêan sinh bởi các lũy thừa của biến.
 
 ::: lemma lem:pdec-monomial-pieces (Iđêan sinh bởi các lũy thừa của biến)
@@ -32,6 +35,9 @@ Trong $A = k[x_1, \dots, x_n]$, cho $\mathfrak{q} = (x_{i_1}^{a_1}, \dots, x_{i_
 Một đơn thức nằm trong $\mathfrak{q}$ đúng khi số mũ của nó theo một $x_{i_j}$ nào đó ít nhất là $a_j$. Với phần 2, chọn các đơn thức $w_l \in J_l$ nằm ngoài $\mathfrak{q}$. Bội chung nhỏ nhất của chúng nằm trong mọi $J_l$. Số mũ của nó theo $x_{i_j}$ là số mũ lớn nhất của $x_{i_j}$ trong các $w_l$, số này nhỏ hơn $a_j$. Vậy nó nằm ngoài $\mathfrak{q}$.
 
 Với phần 1, căn chứa mỗi $x_{i_j}$, và $\mathfrak{p}$ là nguyên tố, nên $\operatorname{rad}(\mathfrak{q}) = \mathfrak{p}$. Cho $B$ là vành đa thức theo các biến còn lại. Mọi $f$ đều có dạng $f_0 + f_1$ với $f_0 \in B$ và $f_1 \in \mathfrak{p}$. Lớp của $f_1$ lũy linh modulo $\mathfrak{q}$, vì $\mathfrak{p}^N \subseteq \mathfrak{q}$ khi $N$ đủ lớn. Các đơn thức nằm ngoài $\mathfrak{q}$ theo các biến của $\mathfrak{p}$ lập thành một cơ sở của $A/\mathfrak{q}$ như một $B$-môđun. Vậy $A/\mathfrak{q}$ tự do trên miền nguyên $B$, và nếu $f_0 \neq 0$ thì $f_0 g \in \mathfrak{q}$ buộc $g \in \mathfrak{q}$. Bây giờ cho $f \notin \mathfrak{p}$, nên $f_0 \neq 0$, và cho $fg \in \mathfrak{q}$. Khi đó $f_0 g \equiv -f_1 g$, nên $f_0^N g \equiv (-f_1)^N g \equiv 0$ modulo $\mathfrak{q}$, và $g \in \mathfrak{q}$. Vậy mọi ước của không modulo $\mathfrak{q}$ đều nằm trong $\mathfrak{p}$ và lũy linh.
+:::
+
+::: lean lem:pdec-monomial-pieces
 :::
 
 Các mảnh tại các lá không nhất thiết tối tiểu. Một lá có thể chứa một lá khác, và nhiều lá có thể có chung một căn. Vì vậy ta dọn dẹp, như trong @sec:pdec-first-uniqueness.

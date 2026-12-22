@@ -2,7 +2,7 @@
 title: Volumes
 ---
 
-Let $n \ge 2$, and let $\gamma \colon [0, b] \to M$ be a geodesic of unit speed from $p$. The Jacobi fields that vanish at $p$ and are orthogonal to $\gamma'$ are the columns of the matrix $A$ of @eq:jac-matrix, with
+Let $n \ge 2$, and let $\gamma \colon [0, b] \to M$ be a geodesic of unit speed from $p$. The columns of the matrix $A$ of @eq:jac-matrix are a basis of the Jacobi fields that vanish at $p$ and are orthogonal to $\gamma'$, and
 $$ A'' + R_\gamma A = 0 , \qquad A(0) = 0 , \quad A'(0) = 1 , $$ {#eq:jac-matrix-equation}
 where $R_\gamma$ also stands for its matrix on $\gamma'^\perp$ in the frame $E_1, \dots, E_{n-1}$.
 

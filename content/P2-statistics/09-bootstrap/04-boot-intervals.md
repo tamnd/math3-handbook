@@ -14,6 +14,9 @@ The normal interval uses only the standard error: $\hat\theta \pm z_{\alpha/2} \
 The **bootstrap percentile interval** of level $1 - \alpha$ is $\big[ q_{\alpha/2}^*, \; q_{1 - \alpha/2}^* \big]$.
 :::
 
+::: lean def:boot-percentile
+:::
+
 The percentile interval reads the answer off the histogram. The basic interval starts from the error instead. The bootstrap approximates the law of $\hat\theta - \theta$ by the law of $\hat\theta^* - \hat\theta$, whose quantiles are $q_p^* - \hat\theta$. Then
 $$ P\big( q_{\alpha/2}^* - \hat\theta \le \hat\theta - \theta \le q_{1-\alpha/2}^* - \hat\theta \big) \approx 1 - \alpha , $$
 and solving for $\theta$ gives the basic interval $\big[ 2\hat\theta - q_{1-\alpha/2}^*, \; 2\hat\theta - q_{\alpha/2}^* \big]$. It is the percentile interval reflected about $\hat\theta$. When the bootstrap law has a long right tail, the basic interval has a long left arm.
@@ -24,6 +27,9 @@ The fourth recipe bootstraps a studentized error, as Student did for the normal 
 Let $\widehat{\operatorname{se}}$ be a standard error computed from the data, and $\widehat{\operatorname{se}}_b^*$ the same formula applied to the resample $b$. Let $t_p^*$ be the sample quantile of order $p$ of the values
 $$ Z_b^* = \frac{\hat\theta_b^* - \hat\theta}{\widehat{\operatorname{se}}_b^*} , \qquad b = 1, \dots, B . $$
 The **bootstrap-t interval** of level $1 - \alpha$ is $\big[ \hat\theta - t_{1-\alpha/2}^* \, \widehat{\operatorname{se}}, \; \hat\theta - t_{\alpha/2}^* \, \widehat{\operatorname{se}} \big]$.
+:::
+
+::: lean def:boot-bootstrap-t
 :::
 
 For the mean, $Z^*$ is the bootstrap copy of the [[studentized-mean|studentized mean]] (@cor:sdist-studentized-mean). The bootstrap-t interval replaces the quantiles of Student's t law by quantiles computed from the data.
@@ -90,6 +96,9 @@ Let $m$ be a strictly increasing function, and estimate $\varphi = m(\theta)$ by
 
 ::: proof
 Since $m$ is strictly increasing, $\hat\theta_a^* < \hat\theta_b^*$ exactly when $m(\hat\theta_a^*) < m(\hat\theta_b^*)$. So sorting the values $m(\hat\theta_b^*)$ puts them in the order of the $\hat\theta_b^*$, and the value number $k$ in the new order is $m$ of the value number $k$ in the old order. Take $k = \lceil \frac\alpha2 B \rceil$ and $k = \lceil (1 - \frac\alpha2) B \rceil$.
+:::
+
+::: lean prop:boot-percentile-invariance
 :::
 
 The normal and the basic intervals lack this property, since $m(2\hat\theta - q) \ne 2m(\hat\theta) - m(q)$ unless $m$ is affine. The bootstrap-t interval lacks it too [@efron2016, Section 11.2]. The property explains when the percentile interval works. Suppose that some increasing $m$ makes both $m(\hat\theta) - m(\theta)$ and its bootstrap copy $m(\hat\theta^*) - m(\hat\theta)$ normal with the mean 0 and the same variance. Then the percentile interval for $m(\theta)$ is right, and so is its image for $\theta$. We need not know $m$.

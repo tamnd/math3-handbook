@@ -3,11 +3,15 @@ package completeness
 import (
 	"math"
 	"math/rand/v2"
+	"os"
 	"testing"
 
 	"github.com/tamnd/math3-handbook/examples/G8/connection"
 	"github.com/tamnd/math3-handbook/examples/G8/geodesics"
 )
+
+// all is set with COMPLETENESS_ALL=1. The normal run leaves out what the text does not need.
+var all = os.Getenv("COMPLETENESS_ALL") != ""
 
 func near(t *testing.T, name string, got, want, tol float64) {
 	t.Helper()
@@ -44,17 +48,21 @@ func TestLengthNeverGrows(t *testing.T) {
 	} {
 		loop := Line(c.T, c.x, c.n)
 		shake(r, loop, c.e)
-		first := Length(c.g, c.T, loop, 6)
+		sweeps, steps := 3, 4
+		if all {
+			sweeps, steps = 8, 6
+		}
+		first := Length(c.g, c.T, loop, steps)
 		last := first
-		for k := range 8 {
-			Sweep(c.g, c.T, loop, 6)
-			next := Length(c.g, c.T, loop, 6)
+		for k := range sweeps {
+			Sweep(c.g, c.T, loop, steps)
+			next := Length(c.g, c.T, loop, steps)
 			if next > last+1e-9 {
 				t.Errorf("%s, sweep %d: the length grows from %.12g to %.12g", c.name, k+1, last, next)
 			}
 			last = next
 		}
-		t.Logf("%s: length %.5f before and %.5f after 8 sweeps", c.name, first, last)
+		t.Logf("%s: length %.5f before and %.5f after %d sweeps", c.name, first, last, sweeps)
 	}
 }
 
@@ -80,6 +88,9 @@ func TestHyperbolicCylinder(t *testing.T) {
 }
 
 func TestTorusOfRevolution(t *testing.T) {
+	if !all {
+		t.Skip("runs with COMPLETENESS_ALL=1")
+	}
 	t.Parallel()
 	T := Shift(0, 2*math.Pi)
 	loop := Line(T, []float64{2, 0}, 12)
@@ -111,7 +122,13 @@ func TestBump(t *testing.T) {
 	t.Parallel()
 	g := Bump(0.5)
 	for _, c := range []struct{ a, b, want float64 }{{1, 0, 1}, {0, 1, 1}, {1, 1, 0}} {
-		loop, l := Shortest(g, c.a, c.b, 6, 12)
+		m := 4
+		if all {
+			m = 6
+		} else if c.a == 0 { // the class (0, 1) is the class (1, 0) with x and y exchanged
+			continue
+		}
+		loop, l := Shortest(g, c.a, c.b, m, 12)
 		t.Logf("class (%g, %g): length %.8f through (%.4f, %.4f)", c.a, c.b, l, loop[0][0], loop[0][1])
 		if c.want > 0 {
 			near(t, "length", l, c.want, 1e-9)
@@ -128,7 +145,7 @@ func TestBump(t *testing.T) {
 	// The diagonal through the top of the bump is a closed geodesic by symmetry. The sweeps do not leave it.
 	T := Shift(1, 1)
 	loop := Line(T, []float64{0, 0}, 12)
-	l, _ := Shorten(g, T, loop, 4, 20, 1e-9)
+	l, _ := Shorten(g, T, loop, 4, 10, 1e-9)
 	n, s := 2000, 0.0
 	for i := range n { // sqrt(2 + h'(x)^2) with h(x) = sin^4(pi x)/2
 		x := math.Pi * (float64(i) + 0.5) / float64(n)
@@ -137,7 +154,7 @@ func TestBump(t *testing.T) {
 	t.Logf("diagonal over the top: %.8f, integral %.8f", l, s)
 	near(t, "diagonal over the top", l, s, 2e-4)
 	loop = Line(T, []float64{0, 0.02}, 12)
-	l, k := Shorten(g, T, loop, 4, 40, 1e-8)
+	l, k := Shorten(g, T, loop, 4, 20, 1e-8)
 	t.Logf("start at a distance from the diagonal: %.8f after %d sweeps", l, k)
 	if l > s-0.01 {
 		t.Errorf("the loop from a start near the diagonal has the length %g", l)

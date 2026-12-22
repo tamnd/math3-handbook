@@ -1,7 +1,7 @@
 ---
 title: "Định lý Mercer"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/06-cst-mercer.md
-source_hash: "574f22f1"
+source_hash: "45579d8a"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $$ \min(x, y) = \int_0^1 \mathbb{1}_{[0, x]} \mathbb{1}_{[0, y]} \, dt , \qquad 
 
 ## Định lý Mercer
 
-::: theorem thm:cst-mercer (Định lý Mercer)
+::: theorem thm:cst-mercer (Định lý Mercer) {lean="none: Mathlib has no theorem of Mercer and no expansion of a continuous kernel in eigenfunctions"}
 Cho $k$ là một hạch Mercer trên $[a, b]^2$, và cho $\mu_n$ và $e_n$ là các trị riêng và các hàm riêng liên tục của $T_k$, như trong @thm:cst-spectral. Khi đó
 $$ k(x, y) = \sum_n \mu_n \, e_n(x) \, \overline{e_n(y)} , $$ {#eq:cst-mercer}
 và chuỗi hội tụ tuyệt đối và đều trên $[a, b]^2$. Nói riêng,
@@ -61,7 +61,7 @@ Nhân $\min(x, y)$ là hiệp phương sai của chuyển động Brown. @fig:cs
 Trái: nhân $\min(x, y)$ như một hàm của $x \in [0, 1]$ với $y = 0.25, 0.5, 0.75, 1$. Phải: các hàm riêng $\sqrt2 \sin((n - \frac12) \pi x)$ với $n = 1, 2, 3$.
 :::
 
-::: proposition prop:cst-min-kernel (Nhân $\min(x, y)$)
+::: proposition prop:cst-min-kernel (Nhân $\min(x, y)$) {lean="none: Mathlib does not have the complete system of sines with half-integer frequencies on an interval"}
 Toán tử tích phân trên $L^2[0, 1]$ với nhân $\min(x, y)$ là $V V^*$. Các trị riêng của nó là $1/((n - \frac12)^2 \pi^2)$, $n \ge 1$, với các hàm riêng $\sqrt2 \sin((n - \frac12) \pi x)$, và
 $$ \min(x, y) = \sum_{n=1}^{\infty} \frac{2 \sin((n - \frac12) \pi x) \sin((n - \frac12) \pi y)}{(n - \frac12)^2 \pi^2} $$
 đều trên $[0, 1]^2$. Vết của nó bằng $\frac12$.

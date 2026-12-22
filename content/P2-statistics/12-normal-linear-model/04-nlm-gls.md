@@ -18,6 +18,9 @@ $$ \hat{\boldsymbol{\beta}}_{\mathrm{GLS}} = (X^{\mathsf T}V^{-1}X)^{-1}X^{\math
 When $V = \operatorname{diag}(v_1, \dots, v_n)$, it minimizes $\sum_i w_i(y_i - \mathbf{x}_i^{\mathsf T}\mathbf{b})^2$ with the weights $w_i = \frac{1}{v_i}$, and it is called **weighted least squares**.
 :::
 
+::: lean def:nlm-gls
+:::
+
 The weights of weighted least squares are the inverse variances. A reading with twice the variance counts half as much. The formula @eq:nlm-gls follows from the next theorem, which turns the problem into an ordinary one.
 
 ## Whitening

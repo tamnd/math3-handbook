@@ -1,6 +1,6 @@
 """A4, Chapter 3, fig:idom-cancellation. Multiplication by 3 in Z/6 and in Z/7.
 
-Each element x of the upper row is joined to 3x in the lower row. In Z/6 the map is two to one, so 1 · 3 = 3 · 3 = 5 · 3
+Each element x of the upper row is joined to 3x in the lower row. In Z/6 the map is three to one, so 1 · 3 = 3 · 3 = 5 · 3
 although 1, 3 and 5 differ, and 3 cannot be cancelled. In Z/7 the map is a permutation, as in every domain. The
 program computes the arrows and checks both facts.
 """
@@ -11,7 +11,7 @@ CASES = [(6, 3), (7, 3)]
 for n, c in CASES:
     img = [c * x % n for x in range(n)]
     if n == 6:
-        assert img == [0, 3, 0, 3, 0, 3]
+        assert img == [0, 3, 0, 3, 0, 3]   # three to one
     else:
         assert sorted(img) == list(range(n))
 

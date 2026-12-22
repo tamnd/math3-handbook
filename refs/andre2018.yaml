@@ -1,0 +1,11 @@
+key: andre2018
+type: article
+authors: [Yves André]
+title: La conjecture du facteur direct
+journal: Publications Mathématiques de l'IHÉS
+volume: 127
+year: 2018
+pages: 71-93
+doi: 10.1007/s10240-017-0097-9
+open: false
+note: Proves the direct factor conjecture of Hochster, which is equivalent to the monomial conjecture, and the existence of big Cohen-Macaulay algebras in mixed characteristic.

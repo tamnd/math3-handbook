@@ -1,7 +1,7 @@
 ---
 title: "Các phương trình trở thành đại số"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/01-fpde-examples.md
-source_hash: "62a539c3"
+source_hash: "948bebb8"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Cho $c \in \mathbb{R}$, và cho $u_t + c \, u_x = 0$ trên đường thẳng v�
 
 Với $f \in \mathcal{S}(\mathbb{R}^n)$ ta sẽ kiểm tra phương trình theo nghĩa cổ điển. Với dữ kiện kém trơn hơn ta để $u(t)$ là một phân bố ôn hòa với mỗi $t$. Ta gọi họ $u(t)$, với $t$ trong một khoảng $J$, là *bị chặn* nếu có $C$ và $N$ với $|u(t)(\psi)| \le C q_N(\psi)$ với mọi $t \in J$ và mọi $\psi \in \mathcal{S}(\mathbb{R}^n)$. Ở đây $q_N$ là tổng các nửa chuẩn trong @eq:tdis-qn. Đạo hàm $u'(t)$ được lấy sau khi ghép cặp: $u'(t)(\psi)$ là đạo hàm của số $u(t)(\psi)$.
 
-::: lemma lem:fpde-product (Một quy tắc tích)
+::: lemma lem:fpde-product (Một quy tắc tích) {lean="none: Mathlib has no differentiable families of tempered distributions"}
 Cho $v(t) \in \mathcal{S}'(\mathbb{R}^n)$, với $t \in J$, là một họ bị chặn. Cho $t \mapsto v(t)(\psi)$ liên tục trên $J$ với mỗi $\psi \in \mathcal{S}(\mathbb{R}^n)$ và khả vi tại $s \in J$, với đạo hàm $v'(s)(\psi)$. Cho $\varphi_t \in \mathcal{S}(\mathbb{R}^n)$ với $\frac{\varphi_t - \varphi_s}{t - s} \to \varphi_s'$ trong $\mathcal{S}(\mathbb{R}^n)$ khi $t \to s$. Khi đó $t \mapsto v(t)(\varphi_t)$ có đạo hàm $v'(s)(\varphi_s) + v(s)(\varphi_s')$ tại $s$.
 :::
 

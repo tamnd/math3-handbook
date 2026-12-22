@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/D12-algorithms/07-greedy/exercises.md
-source_hash: "f6431b30"
+source_hash: "561063bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Thuật toán xóa ngược lấy các cạnh từ nặng nhất trở xuống v
 :::
 
 ::: exercise exr:grd-ternary-huffman {level=3}
-Một mã tam phân dùng các chữ số $0, 1, 2$. Chứng minh rằng một mã tiền tố tam phân tối ưu có một cây đầy đủ trong đó mỗi nút trong có ba con, sau khi thêm các chữ cái có tần số 0, nếu $n$ lẻ. Mở rộng @alg:grd-huffman để gộp ba cây một lần, và chứng minh nó tối ưu theo hướng của @thm:grd-huffman. Điều gì hỏng với $n = 4$ khi không có chữ cái thêm?
+Một mã tam phân dùng các chữ số $0, 1, 2$. Chứng minh rằng một mã tiền tố tam phân tối ưu có một cây đầy đủ trong đó mỗi nút trong có ba con, sau khi thêm một chữ cái có tần số 0 nếu $n$ chẵn. Mở rộng @alg:grd-huffman để gộp ba cây một lần, và chứng minh nó tối ưu theo hướng của @thm:grd-huffman. Điều gì hỏng với $n = 4$ khi không có chữ cái thêm?
 :::
 
 ::: exercise exr:grd-any-weights {level=3}

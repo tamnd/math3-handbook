@@ -9,7 +9,7 @@ The proof of @thm:hori-closed-geodesic does not say how to find the loop. The pa
 Let $M$ be the quotient of a domain of $\mathbb{R}^n$ by a group of isometries, for example a torus or the cylinder $C_\lambda$. Let $T$ be an element of the group. The program keeps points $x_0, \dots, x_{n-1}$ of the domain, with $x_n = T(x_0)$. Shortest geodesics between neighbours make them a loop in $M$.
 
 ::: algorithm alg:hori-shorten (Shortening a loop)
-Input: a metric $g$, an isometry $T$, points $x_0, \dots, x_{n-1}$ with close neighbours, and a number $\varepsilon > 0$.
+Input: a metric $g$, an isometry $T$, points $x_0, \dots, x_{n-1}$ with $n \ge 2$ and close neighbours, and a number $\varepsilon > 0$.
 
 1. For $i = 0, 1, \dots, n - 1$ in turn, replace $x_i$ by the middle of the shortest geodesic from $x_{i-1}$ to $x_{i+1}$. Here $x_{-1} = T^{-1}(x_{n-1})$ and $x_n = T(x_0)$. This is one sweep.
 2. After ten sweeps compute the length $\sum_i d(x_i, x_{i+1})$.
@@ -26,7 +26,7 @@ Let $M$ be compact and connected, take $\delta$ from @lem:hori-near-loops, and l
 ::: proof
 Let $x$ have the neighbours $p$ and $q$, and let $m$ be the middle. Then $d(p, m) + d(m, q) = d(p, q) \le d(p, x) + d(x, q)$, and $d(p, m) = d(m, q) = \frac{1}{2} d(p, q)$ is at most the larger of $d(p, x)$ and $d(x, q)$. The piece from $p$ to $x$ and the piece from $p$ to $m$ both stay closer than $\frac{\delta}{2}$ to $p$, and the other two pieces stay as close to $q$. So the old and the new loop are closer than $\delta$ to each other, and they are in one class.
 
-For 2 let $z$ be the limit loop. A sweep $S$ depends continuously on the points. The lengths of the loops decrease to a limit $\ell$, so $L(z) = \ell$ and $L(S(z)) = \ell$. So no step of the sweep of $z$ changes the length. Hence at each step $d(p, x) + d(x, q) = d(p, q)$. The two pieces at $x$ then form the shortest geodesic from $p$ to $q$. So the loop has no corner at $x$, and the step only moves $x$ along the loop. This holds for each point in turn, so $z$ has no corners.
+For 2 let $z$ be the limit loop. A sweep $S$ depends continuously on the points. The lengths of the loops decrease to a limit $\ell$, so $L(z) = \ell$ and $L(S(z)) = \ell$. So no step of the sweep of $z$ changes the length. Hence at each step $d(p, x) + d(x, q) = d(p, q)$. The two pieces at $x$ then form the shortest geodesic from $p$ to $q$. So the loop has no corner at $x$, and the step only moves $x$ along the loop. This holds for each point in turn, so $z$ has no corners. If some neighbours are equal and $\ell > 0$, use $S(S(z))$: it is the same curve, and all its neighbours are different.
 :::
 
 ```go file=examples/G8/completeness/completeness.go region=shorten
@@ -84,7 +84,7 @@ func Shortest(g Metric, a, b float64, m, n int) ([][]float64, float64) {
             best, length = loop, l
         }
     }
-    length, _ = Shorten(g, T, best, 4, 100, 1e-8)
+    length, _ = Shorten(g, T, best, 4, 100, 1e-6)
     return best, length
 }
 ```
@@ -104,7 +104,7 @@ What is proved? Up to the errors of the computation, the shortest length is betw
 :::
 
 ::: figure fig:hori-shorten {fig=g8-hori-shorten width=1.0}
-Loops of the class $(1, 1)$ on the torus with a bump, with level lines of the height. (a) A loop with 8 points (dots) and the loops after one, two, three and four sweeps. (b) The loop of the program, and the closed geodesic over the top (dashed).
+Loops of the class $(1, 1)$ on the torus with a bump, with level lines of the height. (a) A loop with 8 points (dots; the last dot is the first point again) and the loops after one, two, three and four sweeps. (b) The loop of the program, and the closed geodesic over the top (dashed).
 :::
 
 ::: check chk:hori-computing

@@ -8,6 +8,9 @@ Throughout this chapter $A$ is a commutative ring with $1$, $I$ is an ideal of $
 A filtration of an $A$-module $M$ is a chain $M = M_0 \supseteq M_1 \supseteq M_2 \supseteq \cdots$ of submodules. It is an $I$-filtration when $I M_n \subseteq M_{n+1}$ for every $n \ge 0$.
 :::
 
+::: lean def:acmp-filtration
+:::
+
 The powers of $I$ give the filtration $M_n = I^nM$. A submodule $N \subseteq M$ has two filtrations of this kind: its own powers $I^nN$, and the induced filtration $N \cap I^nM$. Both are $I$-filtrations, and $I^nN \subseteq N \cap I^nM$. How far apart they can be is the subject of @sec:acmp-artin-rees.
 
 ## A topology from a filtration
@@ -16,6 +19,9 @@ Let $(M_n)$ be a filtration of $M$. A subset $U \subseteq M$ is open when for ea
 
 ::: definition def:acmp-adic-topology (The $I$-adic topology)
 The **$I$-adic topology** on an $A$-module $M$ is the topology given by the filtration $M_n = I^nM$. For $M = A$ it is the $I$-adic topology of the ring $A$.
+:::
+
+::: lean def:acmp-adic-topology
 :::
 
 In $A$ multiplication is continuous as well: $(x + I^n)(y + I^n) \subseteq xy + I^n$. The map $A \times M \to M$ is continuous for the same reason. @fig:acmp-filtration shows the neighbourhoods $I^nM$ of $0$.
@@ -36,6 +42,9 @@ For the $I$-adic topology this is the condition $\bigcap_n I^nM = 0$, and @sec:a
 A **stable $I$-filtration** of $M$ is an $I$-filtration $(M_n)$ for which there is a $c \ge 0$ with $I M_n = M_{n+1}$ for every $n \ge c$.
 :::
 
+::: lean def:acmp-stable
+:::
+
 Then $M_{n+c} = I^nM_c$ for all $n \ge 0$. The filtration $(I^nM)$ is stable with $c = 0$. In $\mathbb{Z}$ with $I = (2)$, the chain $\mathbb{Z}, \mathbb{Z}, \mathbb{Z}, (2), (4), (8), \dots$ is stable with $c = 2$. The constant chain $M_n = \mathbb{Z}$ is an $I$-filtration that is not stable, and its topology has only two open sets.
 
 ::: proposition prop:acmp-same-topology (Stable filtrations give the same topology)
@@ -46,6 +55,9 @@ So both filtrations define the $I$-adic topology of $M$.
 
 ::: proof
 Choose $c$ so that $I M_n = M_{n+1}$ and $I M'_n = M'_{n+1}$ for all $n \ge c$. Since $I M'_n \subseteq M'_{n+1}$ for all $n$ and $M'_0 = M$, induction gives $I^nM \subseteq M'_n$. So $M_{n+c} = I^nM_c \subseteq I^nM \subseteq M'_n$. The other inclusion holds by symmetry. By @eq:acmp-bounded, each $M'_n$ contains some $M_m$ and conversely, so the open sets are the same. One of the two filtrations can be $(I^nM)$.
+:::
+
+::: lean prop:acmp-same-topology
 :::
 
 The filtrations differ by a bounded shift of the index, and this is stronger than equality of the topologies. In $\mathbb{Z}$ with $I = (2)$, the chain $M_n = (4^n)$ gives the $I$-adic topology, but no $c$ satisfies $(2^{n+c}) \subseteq (4^n)$ for all $n$.

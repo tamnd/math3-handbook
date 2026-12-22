@@ -8934,3 +8934,133 @@
   home: G13/03-schemes-and-gluing/07-schm-qcqs
   prerequisites: [scheme]
   mathlib: QuasiSeparatedSpace
+- id: scheme-over-base
+  term:
+    en: S-scheme
+    vi: S-lược đồ
+  forms:
+    en: [S-schemes]
+    vi: [các S-lược đồ]
+  home: G13/04-fibre-products/02-fpr-base
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.Scheme.Over
+- id: fibre-product-of-schemes
+  term:
+    en: fibre product of schemes
+    vi: tích thớ của các lược đồ
+  forms:
+    en: [fibre products of schemes]
+    vi: [các tích thớ của các lược đồ]
+  home: G13/04-fibre-products/02-fpr-base
+  prerequisites: [scheme-over-base, pullback-square]
+  mathlib: CategoryTheory.Limits.pullback
+- id: fibre-of-morphism
+  term:
+    en: fibre of a morphism
+    vi: thớ của một cấu xạ
+  forms:
+    en: [fibres of a morphism, fibres of morphisms]
+    vi: [các thớ của một cấu xạ]
+  home: G13/04-fibre-products/04-fpr-points
+  prerequisites: [fibre-product-of-schemes, residue-field-of-point]
+  mathlib: AlgebraicGeometry.Scheme.Hom.fiber
+- id: base-change-of-scheme
+  term:
+    en: base change of a scheme
+    vi: phép đổi cơ sở của một lược đồ
+  forms:
+    en: [base changes of schemes]
+    vi: [các phép đổi cơ sở của các lược đồ]
+  home: G13/04-fibre-products/05-fpr-base-change
+  prerequisites: [fibre-product-of-schemes]
+  mathlib: CategoryTheory.Limits.pullback
+- id: open-immersion-schemes
+  term:
+    en: open immersion of schemes
+    vi: phép nhúng mở các lược đồ
+  forms:
+    en: [open immersions of schemes]
+    vi: [các phép nhúng mở các lược đồ]
+  home: G13/04-fibre-products/06-fpr-immersions
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.IsOpenImmersion
+- id: closed-immersion-schemes
+  term:
+    en: closed immersion of schemes
+    vi: phép nhúng đóng các lược đồ
+  forms:
+    en: [closed immersions of schemes]
+    vi: [các phép nhúng đóng các lược đồ]
+  home: G13/04-fibre-products/06-fpr-immersions
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.IsClosedImmersion
+- id: immersion-of-schemes
+  term:
+    en: immersion of schemes
+    vi: phép nhúng các lược đồ
+  forms:
+    en: [immersions of schemes]
+    vi: [các phép nhúng các lược đồ]
+  home: G13/04-fibre-products/06-fpr-immersions
+  prerequisites: [open-immersion-schemes, closed-immersion-schemes]
+  mathlib: AlgebraicGeometry.IsImmersion
+- id: closed-subscheme
+  term:
+    en: closed subscheme
+    vi: lược đồ con đóng
+  forms:
+    en: [closed subschemes]
+    vi: [các lược đồ con đóng]
+  home: G13/04-fibre-products/06-fpr-immersions
+  prerequisites: [closed-immersion-schemes]
+  mathlib: AlgebraicGeometry.IsClosedImmersion
+- id: scheme-theoretic-intersection
+  term:
+    en: scheme-theoretic intersection
+    vi: giao theo nghĩa lược đồ
+  forms:
+    en: [scheme-theoretic intersections]
+    vi: [các giao theo nghĩa lược đồ]
+  home: G13/04-fibre-products/06-fpr-immersions
+  prerequisites: [closed-subscheme, fibre-product-of-schemes]
+  mathlib: none
+- id: reduced-induced-structure
+  term:
+    en: reduced induced structure
+    vi: cấu trúc rút gọn cảm sinh
+  forms:
+    en: [reduced induced structures]
+    vi: [các cấu trúc rút gọn cảm sinh]
+  home: G13/04-fibre-products/07-fpr-reduced
+  prerequisites: [closed-subscheme, reduced-scheme]
+  mathlib: AlgebraicGeometry.Scheme.IdealSheafData.vanishingIdeal
+- id: scheme-theoretic-image
+  term:
+    en: scheme-theoretic image
+    vi: ảnh theo nghĩa lược đồ
+  forms:
+    en: [scheme-theoretic images]
+    vi: [các ảnh theo nghĩa lược đồ]
+  home: G13/04-fibre-products/07-fpr-reduced
+  prerequisites: [closed-subscheme]
+  mathlib: AlgebraicGeometry.Scheme.Hom.image
+- id: geometric-point
+  term:
+    en: geometric point
+    vi: điểm hình học
+  forms:
+    en: [geometric points]
+    vi: [các điểm hình học]
+  home: G13/04-fibre-products/08-fpr-geometric
+  prerequisites: [scheme, algebraically-closed-field]
+  mathlib: none
+- id: geometrically-irreducible
+  term:
+    en: geometrically irreducible scheme
+    vi: lược đồ bất khả quy hình học
+  forms:
+    en: [geometrically irreducible schemes]
+    vi: [các lược đồ bất khả quy hình học]
+  home: G13/04-fibre-products/08-fpr-geometric
+  prerequisites: [base-change-of-scheme, irreducible-space]
+  mathlib: AlgebraicGeometry.GeometricallyIrreducible

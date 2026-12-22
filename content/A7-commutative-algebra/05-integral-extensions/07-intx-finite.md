@@ -14,12 +14,18 @@ $$ (ay)^m + (ac_1)(ay)^{m-1} + (a^2 c_2)(ay)^{m-2} + \dots + a^m c_m = 0 , $$
 a monic equation over $A$. For the basis, multiply each vector of any $K$-basis of $L$ by such an $a$.
 :::
 
+::: lean lem:intx-denominators
+:::
+
 ::: lemma lem:intx-trace-integral (Traces of integral elements)
 Let $A$ be an integrally closed domain with field of fractions $K$, and $L/K$ finite. If $y \in L$ is integral over $A$, then $\operatorname{Tr}(y) \in A$.
 :::
 
 ::: proof
 Let $m_y$ be the minimal polynomial of $y$ over $K$, of degree $r$, and let $s = [L : K(y)]$. Choose a $K(y)$-basis $e_1, \dots, e_s$ of $L$. Then $L$ is the direct sum of the subspaces $K(y)e_j$, and multiplication by $y$ maps each one to itself. On each, its matrix in the basis $e_j, ye_j, \dots, y^{r-1}e_j$ is the companion matrix of $m_y$, by A5, @prop:fext-operator-minpoly. So the characteristic polynomial of $\mu_y$ on $L$ is $m_y^s$, and $\operatorname{Tr}(y) = -s u_1$, where $u_1$ is the coefficient of $x^{r-1}$ in $m_y$. By @lem:intx-minpoly, $m_y \in A[x]$, so $\operatorname{Tr}(y) \in A$.
+:::
+
+::: lean lem:intx-trace-integral
 :::
 
 For $y = \omega$ in $\mathbb{Q}(\sqrt{-3})$, $m_\omega = x^2 - x + 1$ gives $\operatorname{Tr}(\omega) = 1$. For $y = 1/2$, which is not integral, $\operatorname{Tr}(1/2) = 1 \in \mathbb{Z}$ as well, so the converse of the lemma fails.
@@ -41,6 +47,9 @@ $$ \operatorname{Tr}(\alpha^h) = \alpha_1^h + \dots + \alpha_n^h . $$
 Let $V$ be the Vandermonde matrix with entries $V_{ij} = \alpha_i^{j}$ for $1 \le i \le n$ and $0 \le j \le n - 1$. Then $\operatorname{Tr}(\alpha^{j}\alpha^{l}) = \sum_i \alpha_i^{j}\alpha_i^{l}$ is the entry $(j, l)$ of $V^{\mathsf T}V$. So the discriminant is $\det(V)^2 = \prod_{i < j} (\alpha_j - \alpha_i)^2$, which is nonzero.
 :::
 
+::: lean lem:intx-trace-form
+:::
+
 Separability is needed here. For $K = \mathbb{F}_p(t)$ and $L = K(t^{1/p})$, every element of $L$ has trace $0$. Each power of $\alpha = t^{1/p}$ either lies in $K$, with trace $p\,\alpha^h = 0$, or has minimal polynomial $x^p - t^h$, with trace $0$.
 
 ## The theorem
@@ -55,6 +64,9 @@ By @lem:intx-denominators, $L$ has a $K$-basis $w_1, \dots, w_n$ inside $B$. By 
 Let $b \in B$, and write $b = \sum_j c_j w_j^*$ with $c_j \in K$. Then $\operatorname{Tr}(b w_i) = c_i$. Since $b w_i \in B$ is integral over $A$, @lem:intx-trace-integral gives $c_i \in A$. So
 $$ B \subseteq A w_1^* + \dots + A w_n^* , $$
 a finitely generated $A$-module. Since $A$ is Noetherian, its submodule $B$ is finitely generated (A4, @prop:noeth-fg-module). Every ideal of $B$ is an $A$-submodule of $B$, so it is finitely generated too, and $B$ is a Noetherian ring.
+:::
+
+::: lean thm:intx-finite-closure
 :::
 
 For $A = \mathbb{Z}$ and $L$ a number field, $B$ is the *ring of integers* $\mathcal{O}_L$. It is a submodule of a free $\mathbb{Z}$-module of rank $n$, and it contains the basis $w_i$, so it is free of rank $n$ (A4, @thm:snf-submodule-free). Chapter 10 shows that $\mathcal{O}_L$ is a Dedekind domain, and this theorem is the step that gives it a finite basis.
@@ -75,6 +87,9 @@ Let $d \ne 0, 1$ be a squarefree integer.
 1. $\operatorname{Tr}(1) = 2$, $\operatorname{Tr}(\sqrt d) = 0$ and $\operatorname{Tr}(d) = 2d$, so the matrix is $\begin{pmatrix} 2 & 0 \\ 0 & 2d \end{pmatrix}$ with determinant $4d$.
 2. For $\omega = (1 + \sqrt d)/2$, $\operatorname{Tr}(\omega) = 1$ and $\omega^2 = (1 + d + 2\sqrt d)/4$ has trace $(1 + d)/2$. The determinant of $\begin{pmatrix} 2 & 1 \\ 1 & (1 + d)/2 \end{pmatrix}$ is $1 + d - 1 = d$.
 3. A basis of $R'$ is $P$ times a basis of $R$ for an integer matrix $P$ with $|\det P| = m$. To see this, bring $P$ to its Smith normal form (A4, @thm:snf-smith): the index $m$ is the product of the diagonal entries. Apply @eq:intx-disc-change.
+:::
+
+::: lean prop:intx-discriminant
 :::
 
 So the discriminant of the integral closure of $\mathbb{Z}$ in $\mathbb{Q}(\sqrt d)$ is $d$ when $d \equiv 1 \pmod 4$, and $4d$ otherwise. The ring $\mathbb{Z}[\sqrt{-3}]$ has $\operatorname{disc} = -12 = 2^2 \cdot (-3)$, and part 3 confirms that it has index 2 in $\mathbb{Z}[\omega]$. The discriminant gives a test. If $\operatorname{disc} R$ is squarefree, then $R$ is the whole ring of integers, since a larger ring of index $m > 1$ would give the factor $m^2$. The converse fails: $\mathbb{Z}[i]$ is integrally closed, and $\operatorname{disc}\mathbb{Z}[i] = -4$.

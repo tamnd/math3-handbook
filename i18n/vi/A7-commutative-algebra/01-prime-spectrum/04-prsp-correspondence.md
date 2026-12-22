@@ -1,7 +1,7 @@
 ---
 title: "Iđêan và tập đóng"
 source: content/A7-commutative-algebra/01-prime-spectrum/04-prsp-correspondence.md
-source_hash: "851f22a1"
+source_hash: "9cd070be"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $A$ là một vành.
 1. Với mọi iđêan $I$ của $A$, $I(V(I)) = \operatorname{rad}(I)$.
 2. Với mọi tập con $Y$ của $\operatorname{Spec} A$, $V(I(Y))$ là bao đóng của $Y$.
 3. Các ánh xạ $I \mapsto V(I)$ và $Y \mapsto I(Y)$ là các song ánh ngược nhau giữa các iđêan căn của $A$ và các tập con đóng của $\operatorname{Spec} A$. Cả hai đều đảo ngược bao hàm.
+:::
+
+::: lean thm:prsp-correspondence
 :::
 
 Phần 1 là @cor:prsp-radical-primes nói bằng lời mới, vì $I(V(I))$ là giao của các iđêan nguyên tố chứa $I$. Chứng minh các phần 2 và 3 là @exr:prsp-correspondence. Phần 3 nói rằng một iđêan căn được xác định bởi các điểm mà nó triệt tiêu, và một tập đóng được xác định bởi các phần tử triệt tiêu trên nó. @fig:prsp-correspondence cho thấy năm iđêan căn của $k[x, y]$ cùng các tập đóng của chúng.
@@ -42,6 +45,9 @@ Chiều ngược lại đi qua các phần tử lũy đẳng (A4, @def:rng-idemp
 
 ::: proposition prop:prsp-idempotents (Phần tử lũy đẳng và các mảnh của phổ)
 Cho $A$ là một vành. Ánh xạ $e \mapsto V(1 - e)$ là một song ánh từ các phần tử lũy đẳng của $A$ đến các tập con của $\operatorname{Spec} A$ vừa mở vừa đóng. Vậy với $A \neq 0$, $\operatorname{Spec} A$ là liên thông, tức là nó không là hợp của hai tập đóng khác rỗng rời nhau, đúng khi $0$ và $1$ là các phần tử lũy đẳng duy nhất của $A$.
+:::
+
+::: lean prop:prsp-idempotents
 :::
 
 Tập $V(1 - e)$ chính là tập $D(e)$, vì một iđêan nguyên tố chứa đúng một trong hai phần tử $e$ và $1 - e$. Vậy nó vừa mở vừa đóng. Chứng minh rằng mọi tập vừa mở vừa đóng xuất hiện đúng một lần là @exr:prsp-idempotents. Bước chính của nó dùng định lý phần dư Trung Hoa (A4, @thm:rcrt-crt).

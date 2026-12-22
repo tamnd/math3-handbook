@@ -2,8 +2,8 @@ title: "Tích cup"
 budget: 34
 concepts: [cup-product, cohomology-ring, graded-commutative-ring, cohomology-cross-product, kunneth-formula, borsuk-ulam-theorem, hopf-invariant]
 figures: [g5-cup-opening, g5-cup-front-back, g5-cup-torus-delta, g5-cup-intersection, g5-cup-rp2, g5-cup-genus-two, g5-cup-ham-sandwich, g5-cup-hopf-linking, g5-cup-borsuk-ulam]
-sources: [kunneth1923, alexander1936, whitney1938b, hopf1931, borsuk1933, stonetukey1942, adams1960, hatcher2002, massey1991, bott1982, mathlib2026]
+sources: [kunneth1923, kunneth1924, alexander1936, whitney1938b, hopf1931, borsuk1933, stonetukey1942, adams1960, hatcher2002, massey1991, bott1982, mathlib2026]
 source: content/G5-algebraic-topology/10-cup-products/chapter.yaml
-source_hash: "8aaf65fc"
+source_hash: "afc58389"
 translator: agent
 reviewed_by: ""

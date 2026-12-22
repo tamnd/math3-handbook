@@ -85,7 +85,7 @@ Let $\varphi$ have support $K$ in the union. Each $x \in K$ has a ball $B(x, 2 r
 
 For continuous $g$, @prop:lcvx-function-determined shows that $u_g$ vanishes on $V$ exactly when $g = 0$ on $V$. So $\operatorname{supp} u_g = \operatorname{supp} g$.
 
-::: proposition prop:lcvx-point-support (Distributions supported at a point)
+::: proposition prop:lcvx-point-support (Distributions supported at a point) {lean="none: the proof needs the Taylor formula in several variables with bounds for all the derivatives of the remainder, which Mathlib does not have"}
 Let $u \in \mathcal{D}'(\mathbb{R}^n)$ with $\operatorname{supp} u \subseteq \{0\}$. Then there are an $m$ and constants $c_\alpha$ with
 $$ \langle u, \varphi \rangle = \sum_{|\alpha| \le m} c_\alpha \, \partial^\alpha \varphi(0) \qquad (\varphi \in C_c^\infty(\mathbb{R}^n)) . $$
 :::

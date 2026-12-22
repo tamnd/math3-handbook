@@ -1,7 +1,7 @@
 ---
 title: Hàm Weierstrass
 source: content/N5-complex-analysis/13-elliptic/03-ell-weierstrass-p.md
-source_hash: "9131248a"
+source_hash: "4d7f0aab"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,6 +91,9 @@ $$ \wp(z) = \frac{1}{z^2} + \sum_{n = 1}^{\infty} (2n + 1) \, G_{2n + 2} \, z^{2
 Với $|z| < |\omega|$, chuỗi hình học cho $\frac{1}{(1 - u)^2} = \sum_{k \ge 0} (k + 1) u^k$ với $u = z/\omega$, nên
 $$ \frac{1}{(z - \omega)^2} - \frac{1}{\omega^2} = \frac{1}{\omega^2} \left( \frac{1}{(1 - z/\omega)^2} - 1 \right) = \sum_{k = 1}^{\infty} (k + 1) \frac{z^k}{\omega^{k + 2}} . $$
 Cố định $z$ với $|z| = \rho < r$. Chuỗi kép $\sum'_\omega \sum_k (k + 1) \rho^k |\omega|^{-k-2}$ hội tụ. Thật vậy, $|\omega|^{-k-2} \le r^{-k+1} |\omega|^{-3}$ với $k \ge 1$, và cả $\sum_k (k + 1)(\rho/r)^k$ lẫn $\sum'_\omega |\omega|^{-3}$ đều hội tụ. Vậy ta có thể lấy tổng theo $\omega$ trước, điều này cho hệ số $(k + 1) G_{k + 2}$ của $z^k$. Các $k$ lẻ biến mất, vì với chúng $G_{k + 2} = 0$.
+:::
+
+::: lean prop:ell-wp-laurent
 :::
 
 Số hạng hằng của chuỗi bằng $0$. Điều này cố định hằng số cộng mà @cor:ell-same-poles để ngỏ: $\wp$ là hàm eliptic duy nhất có các phần chính $(z - \omega)^{-2}$ và có $\wp(z) - z^{-2} \to 0$ khi $z \to 0$.
