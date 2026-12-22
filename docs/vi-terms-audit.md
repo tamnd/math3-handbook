@@ -2896,3 +2896,16 @@ N9 Chapter 1 chose these words. The registry gives cấp của phương trình �
 | real analytic | giải tích thực |
 | continuous dependence on the data | phụ thuộc liên tục vào dữ kiện |
 | Hadamard's example; Tricomi equation | ví dụ Hadamard; phương trình Tricomi |
+
+N9 Chapter 2 chose these words. The registry gives phương trình vận chuyển, đường cong đặc trưng, phương pháp đường đặc trưng, không đặc trưng, thảm họa gradient, số Courant and lược đồ ngược gió.
+
+| English | Vietnamese |
+|---|---|
+| characteristic system; profile | hệ đặc trưng; biên dạng |
+| breaking time; step data | thời điểm vỡ; dữ kiện bậc thang |
+| generalized solution; in the integrated sense | nghiệm suy rộng; theo nghĩa tích phân |
+| incompressible; rotation with shear | không nén được; phép quay có trượt |
+| population with ages; life line; births | quần thể có cấu trúc tuổi; đường đời; lượt sinh |
+| centered scheme; explicit centered scheme | lược đồ trung tâm; lược đồ hiện trung tâm |
+| finite volumes; smear (a step) | phương pháp thể tích hữu hạn; làm nhòe |
+| Courant-Friedrichs-Lewy condition | điều kiện Courant, Friedrichs và Lewy |
