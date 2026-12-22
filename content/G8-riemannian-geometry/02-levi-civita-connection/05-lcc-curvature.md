@@ -41,7 +41,7 @@ $$ \Omega = d\omega = \frac{d\bar{z} \wedge dz}{(1 + |z|^2)^2} = \frac{2i \, dx 
 The integral uses the orientation $dx \wedge dy$ of $\mathbb{C}P^1$. Section 2.6 shows that each connection on this bundle gives the same number.
 :::
 
-The figure suggests that $R$ measures transport around small loops. Let $X$ and $Y$ be coordinate fields. The transport around the square with sides $s$ and $t$, first along $X$ and then along $Y$, is $1 - st \, R(X, Y)$ up to terms of the third order in $(s, t)$ (@exr:lcc-small-square). For a line bundle there is an exact statement. If the disc $D$ lies in the domain of a frame, then transport around its boundary is multiplication by $e^{-\int_{\partial D} \omega} = e^{-\int_D \Omega}$, by @eq:lcc-parallel-equation and the theorem of Stokes.
+The figure suggests that $R$ measures transport around small loops. Let $X$ and $Y$ be coordinate fields. The transport around the square with sides $s$ and $t$, first along $X$ and then along $Y$, is $1 - st \, R(X, Y)$ up to terms of the third order in $(s, t)$ (@exr:lcc-small-square). For a line bundle there is an exact statement. If the disc $D$ lies in the domain of a frame, then transport once around its boundary, in the positive direction, is multiplication by $e^{-\int_{\partial D} \omega} = e^{-\int_D \Omega}$, by @eq:lcc-parallel-equation and the theorem of Stokes.
 
 ## When parallel frames exist
 

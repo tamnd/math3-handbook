@@ -14,6 +14,6 @@ Chapter 3 studies the curves with $D_t c' = 0$ and Chapter 4 the tensor $R$ of t
 
 ## Other books
 
-[@lee2018, Chapters 4 and 5] has connections on vector bundles, transport and the Levi-Civita connection. [@docarmo1992, Chapter 2] is a short account on the tangent bundle. [@kobayashinomizu1963, Chapters 2 and 3] starts from principal bundles and proves the theorem of Ambrose and Singer in full. Be careful with signs and indices when you compare books: some take the lower first index of $\Gamma$ as the index of the field, and some define $R$ with the opposite sign.
+[@lee2018, Chapters 4 and 5] has connections on vector bundles, transport and the Levi-Civita connection. [@docarmo1992, Chapter 2] is a short account on the tangent bundle. [@kobayashinomizu1963, Chapters 2 and 3] starts from principal bundles and proves the theorem of Ambrose and Singer in full. Be careful with signs and indices when you compare books: some take the first lower index of $\Gamma$ as the index of the field, and some define $R$ with the opposite sign.
 
 Mathlib has connections on vector bundles as `CovariantDerivative`, with the local condition `IsCovariantDerivativeOn` [@mathlib2026]. The difference of two connections is the tensor `CovariantDerivative.difference`, as in @prop:lcc-affine. It has `CovariantDerivative.torsion`, and the Levi-Civita connection as `CovariantDerivative.leviCivitaConnection`. Its uniqueness is `CovariantDerivative.IsLeviCivitaConnection.uniqueness`. Mathlib does not yet have parallel transport or the curvature of a connection.

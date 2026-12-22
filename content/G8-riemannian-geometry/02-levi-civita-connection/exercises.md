@@ -79,7 +79,7 @@ Let $G$ be a Lie group with a bi-invariant metric. For a constant $c$ let $\nabl
 :::
 
 ::: exercise exr:lcc-ambrose-singer {level=4 source=kobayashinomizu1963}
-The theorem of Ambrose and Singer [@kobayashinomizu1963, Chapter II, Section 8]. Let $M$ be simply connected, and let $\mathfrak{h}_p$ be the span of all maps $P_c^{-1} R(u, v) P_c$ for curves $c$ from $p$. For a smooth closed curve $c$ at $p$ you may use a smooth map $F \colon [0, 1]^2 \to M$ that is $c$ on the top side and $p$ on the other three sides.
+The theorem of Ambrose and Singer [@kobayashinomizu1963, Chapter 2, Section 8]. Let $M$ be simply connected, and let $\mathfrak{h}_p$ be the span of all maps $P_c^{-1} R(u, v) P_c$ for curves $c$ from $p$. For a smooth closed curve $c$ at $p$ you may use a smooth map $F \colon [0, 1]^2 \to M$ that is $c$ on the top side and $p$ on the other three sides.
 
 1. Let $E$ be a complex line bundle. Show that $P_c$ or its inverse is $\exp \int F^* \Omega$.
 2. Show that $P_c \mathfrak{h}_p P_c^{-1} = \mathfrak{h}_q$ for each curve $c$ from $p$ to $q$, and that $\mathfrak{h}_p$ is closed under $[A, B] = AB - BA$.
