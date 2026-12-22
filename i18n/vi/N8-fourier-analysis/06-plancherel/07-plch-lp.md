@@ -33,7 +33,7 @@ với $c_p$ không phụ thuộc vào $t$. Với $p > 2$ số mũ dương, nên 
 Hình vuông gồm các cặp $(\frac1p, \frac1q)$. Một cận $\lVert \hat f \rVert_q \le C \lVert f \rVert_p$ chỉ có thể đúng trên đường thẳng $\frac1p + \frac1q = 1$. Nó đúng trên nửa vẽ nét liền, từ $L^1 \to L^\infty$ đến định lý Plancherel tại $(\frac12, \frac12)$, và sai trên nửa vẽ nét đứt.
 :::
 
-Vậy với $p > 2$ không có cận nào theo chuẩn của $L^{p'}$. Thật ra, biến đổi của một hàm thuộc $L^p$ với $p > 2$ không nhất thiết là một hàm. Chương 8 xem các hàm như vậy như các phân bố tăng chậm, nơi phép biến đổi luôn được xác định.
+Vậy với $p > 2$ không có cận nào theo chuẩn của $L^{p'}$. Thật ra, biến đổi của một hàm thuộc $L^p$ với $p > 2$ không nhất thiết là một hàm. Chương 8 xem các hàm như vậy như các phân bố ôn hòa, nơi phép biến đổi luôn được xác định.
 
 ::: check chk:plch-lp
 1. Bất đẳng thức Hausdorff-Young nói gì với $p = 1$ và với $p = 2$?

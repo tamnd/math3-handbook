@@ -1,0 +1,9 @@
+title: "Mã Hamming và mã Golay"
+budget: 22
+concepts: [perfect-code, hamming-code, extended-code, punctured-code, shortened-code, simplex-code, golay-code, ternary-golay-code]
+figures: [d5-hgol-opening, d5-hgol-tiling, d5-hgol-lines, d5-hgol-modify, d5-hgol-simplex, d5-hgol-golay-matrix, d5-hgol-golay-weights, d5-hgol-perfect]
+sources: [hamming1950, golay1949, pless1968, tietavainen1973, vanlint1999, macwilliams1977, huffmanpless2003, roth2006]
+source: content/D5-coding-theory/03-hamming-golay/chapter.yaml
+source_hash: "6f874e78"
+translator: agent
+reviewed_by: ""
