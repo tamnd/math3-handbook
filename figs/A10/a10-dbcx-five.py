@@ -27,7 +27,7 @@ def five(c):
             box = [(x - W, y - H), (x + W, y - H), (x + W, y + H), (x - W, y + H)]
             zero, main = (i, q) in ZERO, i == 3
             if zero:
-                c.region(box, color="muted", k=0.3)
+                c.region(box, color="muted", k=0.75)
             c.polygon(box, color="accent" if main else "muted", width=1.2 if main else 0.6)
             c.label((x, y), f"{name} a_{i}" if not zero else f"{name} a_{i} = 0", pos="center", size="small")
         c.label((i * DX, -H - 0.1), str(i), pos="below", size="scriptsize", color="muted")

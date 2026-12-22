@@ -35,7 +35,7 @@ def cycles(c):
     left, right = -1.5, 2 * DX + 1.5
     for i, t in enumerate(("p - 1", "p", "p + 1", "p + 2")):
         c.region([(left, -i * H), (right, -i * H), (right, -(i + 1) * H), (left, -(i + 1) * H)], color="accent",
-                 k=0.06 + 0.09 * i)
+                 k=0.94 - 0.1 * i)
         c.label((left - 0.1, -(i + 0.5) * H), t, pos="left", size="small")
     for i in range(5):
         c.segment((left, -i * H), (right, -i * H), color="muted", width=0.5)

@@ -13,7 +13,7 @@ ALT = ("Four columns, the terms of a complex in the degrees 0 to 3. Each column 
        "2 from top to bottom, in stronger tints. Arrows go from each block to the blocks of the next column in the "
        "same layer and in the layers below it. A brace joins the layers 1 and 2 of the last column as F^1 C.")
 W, H, DX = 1.5, 0.95, 3.3
-TINT = (0.1, 0.22, 0.38)
+TINT = (0.9, 0.78, 0.62)
 
 
 def mid(p):

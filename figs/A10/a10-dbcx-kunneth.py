@@ -27,8 +27,9 @@ def kunneth(c):
     (p0, q0), (p1, q1) = DIAGONAL
     a, b = (p0 * DX, q0 * DY), (p1 * DX, q1 * DY)
     top, low = a[1] + 0.42, b[1] - 0.42
-    c.region([(a[0] - 1.35, top), (a[0] + 1.2, top), (b[0] + 1.75, b[1] + 0.42), (b[0] + 1.75, low),
-              (b[0] - 1.6, low), (a[0] - 1.35, a[1] - 0.42)], color="accent", k=0.18, edge="accent", width=0.7)
+    c.region([(a[0] - 1.35, top), (a[0] + 1.35, top), (b[0] - 1.2, b[1] + 0.42), (b[0] + 1.75, b[1] + 0.42),
+              (b[0] + 1.75, low), (b[0] - 1.5, low), (a[0] + 1.05, a[1] - 0.42), (a[0] - 1.35, a[1] - 0.42)],
+             color="accent", k=0.85, edge="accent", width=0.7)
     for p, q in sorted(PLACES):
         t = f"H_{{{name(q)}}}(C)"
         t = rf"{t} \otimes_R N" if p == 0 else rf"\operatorname{{Tor}}_1^R({t}, N)"

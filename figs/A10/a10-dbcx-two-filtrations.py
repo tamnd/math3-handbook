@@ -25,7 +25,7 @@ def two(c):
     for k, (x0, y0, name, pos) in enumerate(((2, 0, r"{}^{I}F^2", (2.5, 3.75)), (0, 1, r"{}^{II}F^1", (1.5, 3.75)))):
         s = k * STEP
         c.region([(s + x0 - m, y0 - m), (s + 3 + m, y0 - m), (s + 3 + m, 3 + m), (s + x0 - m, 3 + m)], color="accent",
-                 k=0.16, edge="accent", width=0.8)
+                 k=0.84, edge="accent", width=0.8)
         for n in range(2 * N - 1):
             a, b = max(0, n - N + 1), min(n, N - 1)
             e = 0.22

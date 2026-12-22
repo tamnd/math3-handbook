@@ -29,7 +29,7 @@ ALT = ("Three grids with nine squares each. The first one shows twelve basis ele
 S, STEP = 1.5, 5.3
 IN = {"e": (0.5, 0.5), "y": (0.25, 0.5), "w": (0.5, 0.5), "x": (0.5, 0.25), "u": (0.25, 0.25), "b": (0.5, 0.55),
       "s": (0.78, 0.8), "t": (0.5, 0.8), "a": (0.5, 0.3), "v": (0.5, 0.3), "h": (0.78, 0.7), "g": (0.5, 0.7)}
-SIDE = {"u": "below", "b": "below", "s": "below", "v": "above", "h": "above", "x": "below", "a": "below",
+SIDE = {"u": "above", "b": "below", "s": "below", "v": "above", "h": "above", "x": "below", "a": "below",
         "y": "below", "t": "right", "g": "right"}
 
 
