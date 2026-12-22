@@ -24,8 +24,8 @@ for j in range(61):
     assert a[0] - a[1] + a[2] == 3 * j + 1
 
 ALT = ("Five rows for the degrees 0 to 4. The left part has three columns with dots: one dot for S in degree 0, three "
-       "dots for S(-2) in degree 2, and two dots for S(-3) in degree 3. The right part has the dimensions: 1, 4, 10, 20, "
-       "35 for S, then 0, 0, 3, 12, 30, then 0, 0, 0, 2, 8, and in color the results 1, 4, 7, 10, 13.")
+       "dots for S(-2) in degree 2, and two dots for S(-3) in degree 3. The right part has the dimensions: 1, 4, 10, "
+       "20, 35 for S, then 0, 0, 3, 12, 30, then 0, 0, 0, 2, 8, and in color the results 1, 4, 7, 10, 13.")
 H, COL = 0.5, {2: 0.9, 1: 2.4, 0: 3.7}
 
 
@@ -44,7 +44,8 @@ def cubic(c):
         c.segment((0.1, y), (4.2, y), color="light", width=0.6)
         c.label((-0.35, y), str(j), pos="center", size="small", color="muted")
         a = terms(j)
-        for x, t in ((5.4, a[0]), (5.95, "-"), (6.5, a[1]), (7.12, "+"), (7.75, a[2]), (8.32, "="), (8.9, a[0] - a[1] + a[2])):
+        total = a[0] - a[1] + a[2]
+        for x, t in ((5.4, a[0]), (5.95, "-"), (6.5, a[1]), (7.12, "+"), (7.75, a[2]), (8.32, "="), (8.9, total)):
             c.label((x, y), str(t), pos="center", size="small", color="accent" if x == 8.9 else "ink")
     for (i, a), b in BETTI.items():
         for n in range(b):

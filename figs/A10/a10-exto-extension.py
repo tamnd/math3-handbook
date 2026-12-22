@@ -15,8 +15,8 @@ push = {frozenset(((c + 2 * x) % 4, (e - i(x)) % 4) for x in range(2)) for c, e 
 assert len(push) == 4 * 2
 
 ROWS = {2: ("0", "B", "E'", "A'", "0"), 1: ("0", "B", "E", "A", "0"), 0: ("0", "B'", "E''", "A", "0")}
-ALT = ("Three rows, each a short exact sequence. The upper row is 0, B, E prime, A prime, 0. The middle row is 0, B, E, "
-       "A, 0. The lower row is 0, B prime, E double prime, A, 0. Vertical maps go down. Double lines join the two "
+ALT = ("Three rows, each a short exact sequence. The upper row is 0, B, E prime, A prime, 0. The middle row is 0, B, "
+       "E, A, 0. The lower row is 0, B prime, E double prime, A, 0. Vertical maps go down. Double lines join the two "
        "groups B and the two groups A. The square with E prime, A prime, E and A is colored, and so is the square "
        "with B, E, B prime and E double prime.")
 X, DY = (0, 1.0, 2.5, 4.0, 5.0), 0.95

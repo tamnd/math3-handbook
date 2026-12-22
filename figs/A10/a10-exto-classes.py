@@ -42,7 +42,8 @@ def bend(p, m, q, n=24):
 def classes(c):
     for k in range(P):
         X = k * GAP
-        c.region([(X - 0.2, -0.22), (X + 0.2, -0.22), (X + 0.2, 2 * DY + 0.22), (X - 0.2, 2 * DY + 0.22)], color="light")
+        lo, hi = -0.22, 2 * DY + 0.22
+        c.region([(X - 0.2, lo), (X + 0.2, lo), (X + 0.2, hi), (X - 0.2, hi)], color="light")
         for a in range(P):
             for b in range(P):
                 c.point((X + a, b * DY), color="ink")

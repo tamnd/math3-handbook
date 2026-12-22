@@ -34,8 +34,8 @@ def name(G):
     return s if len(G) == 1 else f"({s})^{len(G)}"
 
 
-ALT = ("Left: a grid with p and q from 0 to 2 and three grey diagonals p + q = 0, 1, 2. Dots stand at (0, 0), (1, 0), "
-       "(0, 1) and (1, 1), and a colored ring goes around the dot at (1, 1). Right: a table of H_n. The dots give Z for "
+ALT = ("Left: a grid with p and q from 0 to 2 and two dashed grey diagonals p + q = 1, 2. Dots stand at (0, 0), "
+       "(1, 0), (0, 1) and (1, 1), and a colored ring goes around the dot at (1, 1). Right: a table of H_n. The dots give Z for "
        "n = 0, (Z/2) squared for n = 1 and Z/2 for n = 2. The ring gives Z/2 for n = 3, and H_4 is 0.")
 
 
