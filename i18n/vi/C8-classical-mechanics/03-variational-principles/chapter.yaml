@@ -1,0 +1,9 @@
+title: "Các nguyên lý biến phân"
+budget: 30
+concepts: [variation-fixed-ends, stationary-curve, action-functional, euler-lagrange-equation, hamiltons-principle, maupertuis-principle, jacobi-metric, brachistochrone]
+figures: [c8-varp-opening, c8-varp-variation, c8-varp-bump, c8-varp-cycloid, c8-varp-catenary, c8-varp-action-oscillator, c8-varp-discrete, c8-varp-great-circles, c8-varp-jacobi, c8-varp-refraction]
+sources: [galilei1914, huygens1673, bernoulli1696, bernoulli1697, newton1697, euler1744b, maupertuis1744, lagrange1760, hamilton1834, hamilton1835, jacobi1866, gelfandfomin1963, arnold1989, josesaletan1998, marsdenratiu1999]
+source: content/C8-classical-mechanics/03-variational-principles/chapter.yaml
+source_hash: "4592515e"
+translator: agent
+reviewed_by: ""
