@@ -2,7 +2,7 @@
 title: Holomorphic and meromorphic differentials
 ---
 
-The four examples of Section 3.1 are forms of type $(1, 0)$ whose coefficients are holomorphic or meromorphic functions. This section defines these differentials and their orders. It then writes down $g$ linearly independent ones without poles on a hyperelliptic surface of genus $g$ and on a smooth plane curve.
+This section defines the differentials of Section 3.1 and their orders in general. It then writes down $g$ linearly independent ones without poles on a hyperelliptic surface of genus $g$ and on a smooth plane curve.
 
 ## Definitions
 
@@ -20,7 +20,7 @@ A **meromorphic differential** on $X$ is a holomorphic differential $\omega$ on 
 Let $\omega$ be a meromorphic differential that is not $0$, and let $\omega = f \, dz$ in a chart $z$ at $p$. The order $\operatorname{ord}_p \omega$ is the order at $p$ of the meromorphic function $f$ (@eq:rsurf-order). The point $p$ is a zero of order $k$ if $\operatorname{ord}_p \omega = k > 0$, and a pole of order $k$ if $\operatorname{ord}_p \omega = -k < 0$.
 :::
 
-In another chart $g = f / w'$, and $w'$ is holomorphic and not $0$ at $p$. So the order does not depend on the chart. The order is finite: if $f$ were $0$ near $p$, the set of points near which $\omega$ is $0$ would be open and not empty. By @prop:rsurf-identity in charts it would also be closed, and $\omega$ would be $0$ on the connected surface $X$. In the same way, the zeros of $\omega$ have no limit point. On a compact $X$ a nonzero $\omega$ therefore has finitely many zeros and poles.
+In another chart $g = f / w'$, and $w'$ is holomorphic and not $0$ at $p$. So the order does not depend on the chart. The order is finite: if $f$ were $0$ near $p$, the set of points near which $\omega$ is $0$ would be open and not empty. By @prop:rsurf-identity in charts it would also be closed, and $\omega$ would be $0$ on the connected surface $X$. In the same way, the zeros of $\omega$ have no limit point. So on a compact $X$ there are finitely many zeros and poles.
 
 ::: proposition prop:sdf-quotient (Quotient of two differentials)
 Let $\omega$ and $\eta$ be meromorphic differentials on $X$ with $\eta \neq 0$. There is exactly one meromorphic function $\varphi$ on $X$ with $\omega = \varphi \, \eta$. If $\omega \neq 0$, then $\operatorname{ord}_p \omega = \operatorname{ord}_p \varphi + \operatorname{ord}_p \eta$ at each point.
@@ -79,12 +79,10 @@ This holds where $t \neq 0$ and $G_s \neq 0$. Where $t \neq 0$ and $G_t \neq 0$,
 :::
 
 ::: example ex:sdf-klein-fermat (The Klein quartic and the Fermat curves)
-For the Klein quartic $f = x^3 y + y^3 + x$ and $d = 4$. The three differentials
-$$ \frac{dx}{x^3 + 3 y^2} , \qquad \frac{x \, dx}{x^3 + 3 y^2} , \qquad \frac{y \, dx}{x^3 + 3 y^2} $$
-are holomorphic and linearly independent, and the genus is $3$. On the Fermat curve $x^d + y^d = 1$, $f_y = d \, y^{d - 1}$. So the forms $x^a y^b \, dx/y^{d - 1}$ with $a + b \leq d - 3$ are holomorphic. For $d = 3$ this is the one form $dx/y^2$.
+For the Klein quartic $f = x^3 y + y^3 + x$, $d = 4$ and $f_y = x^3 + 3 y^2$. The three differentials $dx/f_y$, $x \, dx/f_y$ and $y \, dx/f_y$ are holomorphic and linearly independent, and the genus is $3$. On the Fermat curve $x^d + y^d = 1$, $f_y = d \, y^{d - 1}$. So the forms $x^a y^b \, dx/y^{d - 1}$ with $a + b \leq d - 3$ are holomorphic. For $d = 3$ this is the one form $dx/y^2$.
 :::
 
-In both families the number of independent differentials found is the genus. @exr:sdf-upper-bound shows that there are no more, so @eq:sdf-hyperelliptic-differentials is a basis of $\Omega(X)$, and the $\omega_P$ are all of $\Omega(C)$. Chapter 6 proves $\dim \Omega(X) = g$ for each compact surface $X$ of genus $g$.
+In both families the number found is the genus $g$. By @exr:sdf-upper-bound $\dim \Omega(X) \leq g$, so @eq:sdf-hyperelliptic-differentials is a basis of $\Omega(X)$, and the $\omega_P$ are all of $\Omega(C)$. Chapter 6 proves $\dim \Omega(X) = g$ for each compact surface $X$ of genus $g$.
 
 ::: check chk:sdf-holomorphic
 1. Find the orders of $z^2 \, dz/(z - 1)$ at each point of $\mathbb{P}^1$.

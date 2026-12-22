@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.34pt" height="136.99pt" viewBox="0 0 354.34 136.99">
 <!-- figure g6-sdf-agm from figs/G6/g6-sdf-agm.py, function plot; fig:sdf-agm -->
-<metadata id="m3-figure">{"name": "g6-sdf-agm", "source": "figs/G6/g6-sdf-agm.py", "function": "plot", "labels": ["fig:sdf-agm"], "sha256": "5c05f6a74fa901bb3a870e89fcdd6bbbaad279e094f9dd4ae66b8981c0950f25", "alt": "Three panels. (a) The curve y squared equals x cubed minus x: an oval between -1 and 0 and, in the accent colour, a branch that starts at 1 and opens to the right. (b) Dots for a n fall from 1.41 and circles for b n rise from 1; from n = 2 on both lie on the dashed line at M. (c) The gap a n minus b n on a logarithmic scale falls faster and faster, from 0.4 at n = 0 to about 10 to the minus 10 at n = 3."}</metadata>
+<metadata id="m3-figure">{"name": "g6-sdf-agm", "source": "figs/G6/g6-sdf-agm.py", "function": "plot", "labels": ["fig:sdf-agm"], "sha256": "24f8db5cb0ca441f75009f44c13759d15a959af708f1a4916b3acf90f4c8286b", "alt": "Three panels. (a) The curve y squared equals x cubed minus x: an oval between -1 and 0 and, in the accent colour, a branch that starts at 1 and opens to the right. (b) Dots for a n fall from 1.41 and circles for b n rise from 1; from n = 2 on both lie on the dashed line at M. (c) The gap a n minus b n on a logarithmic scale falls faster and faster, from 0.4 at n = 0 to about 10 to the minus 10 at n = 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

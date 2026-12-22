@@ -2,8 +2,8 @@
 
 (a) The real points: the oval over [-1, 0], and the branch over [1, 1.75], in the accent colour, which closes up at
 infinity. (b) The means a_n (dots) and b_n (circles) from a_0 = sqrt 2 and b_0 = 1 for n = 0 to 3; the dashed line is
-at M = 1.19814. (c) The gap a_n - b_n on a logarithmic scale for n = 0 to 3. The program checks the means against the
-ten decimals of the text, the period 2 pi / M = 5.2441151086 against a midpoint rule for the integral, and that the
+at M = 1.19814. (c) The gap a_n - b_n on a logarithmic scale for n = 0 to 3. The program checks the means to
+ten decimals, the period 2 pi / M = 5.2441151086 against a midpoint rule for the integral, and that the
 gap g_{n+1} is close to g_n^2 / (8 M), so that the number of correct digits about doubles.
 """
 

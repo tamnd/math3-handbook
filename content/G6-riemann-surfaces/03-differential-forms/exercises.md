@@ -28,17 +28,15 @@ Let $\omega = x \, dy - y \, dx$ on $\mathbb{C}$.
 ::: exercise exr:sdf-cubic {level=1}
 Let $X$ be the compact surface $y^2 = x^3 - x$ of genus $1$.
 
-1. Show that $dx/y$ has no zero and no pole at $(0, 0)$, $(1, 0)$ and $(-1, 0)$, and none at the other affine points.
-2. Show the same at $\infty$, by @eq:sdf-hyperelliptic-infinity.
-3. Find the zeros and poles of $dx$ and of $dy$ on $X$, and the degrees of both.
+1. Show in charts that $dx/y$ has no zero and no pole on $X$, also at $\infty$.
+2. Find the zeros and poles of $dx$ and of $dy$ on $X$, and the degrees of both.
 :::
 
 ::: exercise exr:sdf-dbar-rules {level=2}
-Let $X$ be a Riemann surface and let $f, g$ be smooth functions on $X$.
+Let $f$ and $g$ be smooth functions on a Riemann surface $X$.
 
-1. Show without a chart computation that $\bar{\partial} f = 0$ if and only if $df_p \colon T_p X \to \mathbb{C}$ is $\mathbb{C}$-linear for each $p$. This is a second way to read @prop:sdf-holomorphic-dbar.
-2. Show that $\bar{\partial} (f g) = f \, \bar{\partial} g + g \, \bar{\partial} f$. Deduce that $\bar{\partial} (h f) = h \, \bar{\partial} f$ for holomorphic $h$.
-3. Show that a smooth map $F \colon X \to Y$ is holomorphic if and only if $F^* \theta$ has type $(1, 0)$ for each form $\theta$ of type $(1, 0)$ on an open subset of $Y$.
+1. Show without a chart computation that $\bar{\partial} f = 0$ if and only if $df_p \colon T_p X \to \mathbb{C}$ is $\mathbb{C}$-linear for each $p$.
+2. Show that $\bar{\partial} (f g) = f \, \bar{\partial} g + g \, \bar{\partial} f$.
 :::
 
 ::: exercise exr:sdf-orders-infinity {level=2}
@@ -61,15 +59,14 @@ This is a second proof of @prop:sdf-residue-chart for poles, without integrals. 
 Let $X$ be the surface $y^2 = x^5 - 1$, and let $\omega_a = (x - a) \, dx/y$ for $a \in \mathbb{C}$.
 
 1. Find the zeros of $x \, dx/y$ and their orders.
-2. Find the zeros of $\omega_a$ for each $a$, and treat the case $a^5 = 1$ separately.
+2. Find the zeros of $\omega_a$ for each $a$.
 3. Show that for each point $p \in X$ there is, up to a factor, exactly one combination of $dx/y$ and $x \, dx/y$, not both coefficients $0$, that vanishes at $p$.
 :::
 
 ::: exercise exr:sdf-pullback {level=2}
 Let $F \colon X \to Y$ be a holomorphic map that is not constant, with multiplicity $e_p$ at $p$, and let $\omega \neq 0$ be a meromorphic differential on $Y$.
 
-1. Show that $F^* \omega$ is a meromorphic differential on $X$, with
-$$ \operatorname{ord}_p (F^* \omega) = e_p \big( \operatorname{ord}_{F(p)} \omega + 1 \big) - 1 . $$
+1. Show that $F^* \omega$ is a meromorphic differential on $X$, with $\operatorname{ord}_p (F^* \omega) = e_p ( \operatorname{ord}_{F(p)} \omega + 1 ) - 1$.
 2. Show that $\operatorname{Res}_p (F^* \omega) = e_p \operatorname{Res}_{F(p)} \omega$.
 3. Check part 1 for $\omega = dz$ on $\mathbb{P}^1$ and $F(z) = z^n$ with $n \geq 1$, at $0$ and at $\infty$.
 :::
@@ -79,15 +76,14 @@ Let $e_1 > e_2 > e_3$ be real, and $h(x) = (x - e_1)(x - e_2)(x - e_3)$.
 
 1. Show by $x = - t$ and @eq:sdf-agm-period that $\int_{-\infty}^{e_3} dx/\sqrt{- h(x)} = \pi/M(\sqrt{e_1 - e_3}, \sqrt{e_2 - e_3})$.
 2. Let $T(x) = e_2 + (e_1 - e_2)(e_3 - e_2)/(x - e_2)$. Show that $T$ is an increasing map of $(-\infty, e_3)$ onto $(e_2, e_1)$, and that $h(T(x)) = c^2 \, h(x)/(x - e_2)^4$ with $c = (e_1 - e_2)(e_2 - e_3)$. Deduce that $\int_{e_2}^{e_1} dx/\sqrt{- h(x)}$ has the same value.
-3. Show that the lift of the segment $[e_2, e_1]$, run forth and back on the two sheets, is a closed loop with the period $\pm 2 \pi i/M(\sqrt{e_1 - e_3}, \sqrt{e_2 - e_3})$ of $dx/y$, as step 4 of @alg:sdf-agm says.
+3. Show that the lift of the segment $[e_2, e_1]$, run forth and back on the two sheets, is a closed loop with the period $\pm 2 \pi i/M(\sqrt{e_1 - e_3}, \sqrt{e_2 - e_3})$ of $dx/y$.
 :::
 
 ::: exercise exr:sdf-hurwitz-from-degree {level=3}
-The proof of @thm:sdf-degree uses the Riemann-Hurwitz formula only for maps to $\mathbb{P}^1$. This exercise gets the general case back from it. Let $F \colon X \to Y$ be a holomorphic map of degree $n$ between compact Riemann surfaces of genus $g$ and $h$, and suppose that $Y$ has a meromorphic function that is not constant.
+The proof of @thm:sdf-degree uses the Riemann-Hurwitz formula only for maps to $\mathbb{P}^1$. Let $F \colon X \to Y$ be a holomorphic map of degree $n$ between compact Riemann surfaces of genus $g$ and $h$, and suppose that $Y$ has a meromorphic function that is not constant.
 
 1. Let $\omega \neq 0$ be a meromorphic differential on $Y$. Show by @exr:sdf-pullback that $\deg (F^* \omega) = n \deg \omega + \sum_{p \in X} (e_p - 1)$.
 2. Show that $X$ has a nonconstant meromorphic function too, and deduce $2g - 2 = n(2h - 2) + \sum_p (e_p - 1)$.
-3. Let $g = h \geq 2$. Show that $n = 1$.
 :::
 
 ::: exercise exr:sdf-fermat-forms {level=3}
@@ -95,7 +91,7 @@ Let $C$ be the Fermat curve $x^d + y^d = 1$ in $\mathbb{P}^2$ with $d \geq 3$, a
 
 1. Show that $\omega_{a,b}$ has order $a$ at each of the $d$ points with $x = 0$, order $b$ at each of the $d$ points with $y = 0$, order $d - 3 - a - b$ at each of the $d$ points at infinity, and no other zeros.
 2. Check that the degree is $2g - 2$.
-3. Let $\zeta = e^{2 \pi i/d}$. Use the automorphisms $(x, y) \mapsto (\zeta x, y)$ and $(x, y) \mapsto (x, \zeta y)$ to show that the $\omega_{a,b}$ are orthogonal to each other. Deduce again that they are linearly independent.
+3. Let $\zeta = e^{2 \pi i/d}$. Use the automorphisms $(x, y) \mapsto (\zeta x, y)$ and $(x, y) \mapsto (x, \zeta y)$ to show that the $\omega_{a,b}$ are orthogonal to each other.
 :::
 
 ::: exercise exr:sdf-single-pole {level=3}
@@ -103,8 +99,7 @@ Let $X$ be a compact Riemann surface.
 
 1. Let $p \in X$, and let $\omega$ be a holomorphic differential on $X$ with $\operatorname{ord}_p \omega = 0$. Show by residues that no meromorphic function on $X$ has exactly one pole, a simple one at $p$.
 2. Let $X$ be the surface $y^2 = h(x)$ of @prop:sdf-hyperelliptic-differentials with $g \geq 1$. Find such an $\omega$ for each point $p$.
-3. Do the same for a smooth projective plane curve of degree $d \geq 3$.
-4. For a general $X$ of genus $g \geq 1$ the existence of such an $\omega$ needs Chapter 6. Prove the statement for these $X$ by @cor:brc-simple-pole instead.
+3. For a general $X$ of genus $g \geq 1$ the existence of such an $\omega$ needs Chapter 6. Prove the statement for these $X$ by @cor:brc-simple-pole instead.
 :::
 
 ::: exercise exr:sdf-upper-bound {level=3}
@@ -112,11 +107,10 @@ Let $X$ be a compact Riemann surface of genus $g$, so $H_1(X, \mathbb{Z}) \cong 
 
 1. Let $\omega, \eta \in \Omega(X)$ and $\omega + \bar{\eta} = dF$ with a smooth function $F$. Show that $\omega \wedge \bar{\omega} = d(F \bar{\omega})$, and deduce from @thm:sdf-positivity that $\omega = 0$. Show that $\eta = 0$ too.
 2. Deduce that $\omega + \bar{\eta} \mapsto \operatorname{per}_{\omega + \bar{\eta}}$ is an injective linear map from $\Omega(X) \oplus \overline{\Omega(X)}$ to $\operatorname{Hom}(H_1(X, \mathbb{Z}), \mathbb{C})$, and that $\dim \Omega(X) \leq g$.
-3. Conclude that @eq:sdf-hyperelliptic-differentials is a basis of $\Omega(X)$ on $y^2 = h(x)$, and that the $\omega_P$ of @thm:sdf-plane-curve-differentials are all holomorphic differentials on a smooth plane curve.
 :::
 
 ::: exercise exr:sdf-three-kinds {level=4 source=riemann1857}
-An Abelian integral is an integral $\int_{p_0}^p \omega$ of a meromorphic differential $\omega$ on a compact surface $X$. It is of the first kind if $\omega$ is holomorphic, of the second kind if $\omega$ has poles and all its residues are $0$, and of the third kind if some residue is not $0$. Riemann builds his theory of Abelian functions on these integrals.
+An Abelian integral is an integral $\int_{p_0}^p \omega$ of a meromorphic differential $\omega$ on a compact surface $X$. It is of the first kind if $\omega$ is holomorphic, of the second kind if $\omega$ has poles and only residues $0$, and of the third kind otherwise.
 
 1. Show that the value at $p$ is determined by $\omega$, $p_0$ and $p$ up to the periods of $\omega$ on $X \setminus P$, where $P$ is the set of the poles. Show that these periods contain $2 \pi i \operatorname{Res}_q \omega$ for each $q \in P$.
 2. On $y^2 = x^3 - x$, find the kinds of $dx/y$, $x \, dx/y$ and $dx/((x - 2) y)$, with all poles and residues.

@@ -66,15 +66,13 @@ title: Solutions
 :::
 
 ::: solution exr:sdf-cubic
-1. At the three points $y$ is a chart, since $h'(x) = 3x^2 - 1$ has the values $-1$, $2$ and $2$ there. From $2y \, dy = (3x^2 - 1) \, dx$ we get $dx/y = 2 \, dy/(3x^2 - 1)$, without zero or pole. At the other affine points $x$ is a chart and $y \neq 0$.
-2. With $g = 1$ and $j = 0$, $dx/y = -du/v$ on $v^2 = u^4 h(1/u) = u - u^3$. At $\infty$, $u = v = 0$, $v$ is a chart, and $du/v = 2 \, dv/(1 - 3u^2)$ has neither zero nor pole.
-3. By parts 1 and 2 $dx = y \cdot dx/y$ has the orders of the function $y$. So it has simple zeros at the three points with $y = 0$. At $\infty$, $y = v/u^2$ has order $1 - 4 = -3$, so $dx$ has a pole of order $3$, and the degree is $0$. For $dy = \frac{1}{2} (3x^2 - 1) \, dx/y$ the zeros are the points with $x = \pm 1/\sqrt{3}$. There $y^2 = x(x^2 - 1) \neq 0$, so they are four simple zeros. At $\infty$, $x = 1/u$ has order $-2$, so $dy$ has a pole of order $4$. The degree is $4 - 4 = 0$.
+1. At the three points $y$ is a chart, since $h'(x) = 3x^2 - 1$ has the values $-1$, $2$ and $2$ there. From $2y \, dy = (3x^2 - 1) \, dx$ we get $dx/y = 2 \, dy/(3x^2 - 1)$, without zero or pole. At the other affine points $x$ is a chart and $y \neq 0$. For $\infty$ take @eq:sdf-hyperelliptic-infinity. With $g = 1$ and $j = 0$, $dx/y = -du/v$ on $v^2 = u^4 h(1/u) = u - u^3$. At $\infty$, $u = v = 0$, $v$ is a chart, and $du/v = 2 \, dv/(1 - 3u^2)$ has neither zero nor pole.
+2. By part 1 $dx = y \cdot dx/y$ has the orders of the function $y$. So it has simple zeros at the three points with $y = 0$. At $\infty$, $y = v/u^2$ has order $1 - 4 = -3$, so $dx$ has a pole of order $3$, and the degree is $0$. For $dy = \frac{1}{2} (3x^2 - 1) \, dx/y$ the zeros are the points with $x = \pm 1/\sqrt{3}$. There $y^2 = x(x^2 - 1) \neq 0$, so they are four simple zeros. At $\infty$, $x = 1/u$ has order $-2$, so $dy$ has a pole of order $4$. The degree is $4 - 4 = 0$.
 :::
 
 ::: solution exr:sdf-dbar-rules
 1. $df_p = (\partial f)_p + (\bar{\partial} f)_p$ is a sum of a $\mathbb{C}$-linear and an antilinear map $T_p X \to \mathbb{C}$. If $\bar{\partial} f = 0$, then $df_p$ is $\mathbb{C}$-linear. If $df_p$ is $\mathbb{C}$-linear, then $(\bar{\partial} f)_p = df_p - (\partial f)_p$ is both antilinear and $\mathbb{C}$-linear. Such a map $\ell$ has $i \, \ell(v) = \ell(Jv) = -i \, \ell(v)$, so it is $0$.
-2. Take the parts of type $(0, 1)$ in $d(fg) = f \, dg + g \, df$. Multiplication by a function keeps the types. For holomorphic $h$, $\bar{\partial} h = 0$, so one term is $0$.
-3. Section 3.2 shows one direction. For the other, let $w$ be a chart on $V \subseteq Y$, and $\theta = dw$. On the open set $F^{-1}(V)$, $F^* dw = d(w \circ F)$ has type $(1, 0)$, so $\bar{\partial} (w \circ F) = 0$ and $w \circ F$ is holomorphic. This holds for each chart of $Y$, so $F$ is holomorphic.
+2. Take the parts of type $(0, 1)$ in $d(fg) = f \, dg + g \, df$. Multiplication by a function keeps the types.
 :::
 
 ::: solution exr:sdf-orders-infinity
@@ -115,26 +113,23 @@ The product is $c^2 (x - e_1)(x - e_3)/(x - e_2)^3 = c^2 h(x)/(x - e_2)^4$. So $
 ::: solution exr:sdf-hurwitz-from-degree
 1. Add the formula of @exr:sdf-pullback over the points of $X$. The sum over the fibre of $q \in Y$ is $\operatorname{ord}_q \omega \sum_{F(p) = q} e_p + \sum_{F(p) = q} (e_p - 1)$, and $\sum_{F(p) = q} e_p = n$ by @thm:brc-degree. Only finitely many terms are not $0$.
 2. If $f$ is a nonconstant meromorphic function on $Y$, so is $f \circ F$ on $X$, since $F$ is onto. By @thm:sdf-degree on $Y$ and on $X$, $\deg \omega = 2h - 2$ and $\deg (F^* \omega) = 2g - 2$. Insert this in part 1.
-3. For $g = h$, $(n - 1)(2g - 2) = -\sum_p (e_p - 1) \leq 0$. Since $2g - 2 > 0$, $n \leq 1$.
 :::
 
 ::: solution exr:sdf-fermat-forms
 1. Here $f = x^d + y^d - 1$ and $dx/y^{d - 1} = d \, dx/f_y$, which has no zeros on the affine part. So the zeros of $\omega_{a,b}$ there are those of $x^a y^b$. Where $x = 0$, $y^d = 1$, so $f_y \neq 0$, $x$ is a chart, and the order is $a$ at these $d$ points. In the same way the order is $b$ at the $d$ points with $y = 0$. The points at infinity are $(1 : \eta : 0)$ with $\eta^d = -1$. In the chart of @eq:sdf-plane-infinity, $G = 1 + s^d - t^d$ and $G_s = d s^{d - 1} \neq 0$, so $t$ is a chart. For $P = x^a y^b$, $Q = t^{d - 3 - a - b} s^b$ with $s = \eta \neq 0$ at the point. So the order is $d - 3 - a - b$.
 2. The sum is $d \, (a + b + d - 3 - a - b) = d(d - 3)$, and $2g - 2 = (d - 1)(d - 2) - 2 = d^2 - 3d$.
-3. Both maps come from linear maps of $\mathbb{P}^2$, so they are automorphisms of $C$. The first pulls $\omega_{a,b}$ back to $\zeta^{a + 1} \omega_{a,b}$, and the second to $\zeta^{b - (d - 1)} \omega_{a,b} = \zeta^{b + 1} \omega_{a,b}$. An automorphism keeps the inner product by @prop:sdf-star-conformal. So $\langle \omega_{a,b}, \omega_{a',b'} \rangle$ equals $\zeta^{a - a'}$ times itself and $\zeta^{b - b'}$ times itself. The exponents lie between $-(d - 3)$ and $d - 3$, so the factors are $1$ only for $a = a'$ and $b = b'$. Otherwise the inner product is $0$. Orthogonal vectors that are not $0$ are linearly independent.
+3. Both maps come from linear maps of $\mathbb{P}^2$, so they are automorphisms of $C$. The first pulls $\omega_{a,b}$ back to $\zeta^{a + 1} \omega_{a,b}$, and the second to $\zeta^{b - (d - 1)} \omega_{a,b} = \zeta^{b + 1} \omega_{a,b}$. An automorphism keeps the inner product by @prop:sdf-star-conformal. So $\langle \omega_{a,b}, \omega_{a',b'} \rangle$ equals $\zeta^{a - a'}$ times itself and $\zeta^{b - b'}$ times itself. The exponents lie between $-(d - 3)$ and $d - 3$, so the factors are $1$ only for $a = a'$ and $b = b'$. Otherwise the inner product is $0$.
 :::
 
 ::: solution exr:sdf-single-pole
 1. Let $f$ be such a function. Then $f \omega$ has exactly one pole, a simple one at $p$, and $\operatorname{Res}_p (f \omega) \neq 0$. This contradicts @thm:sdf-residue-theorem.
 2. At an affine point $dx/y$ has order $0$, by the proof of @prop:sdf-hyperelliptic-differentials. At a point over $\infty$ take $x^{g - 1} \, dx/y = -du/v$, which has order $0$ there.
-3. At an affine point take $P = 1$. One of $dx/f_y$ and $-dy/f_x$ is defined there and has no zero. At a point at infinity with $X \neq 0$ take $P = x^{d - 3}$. Then $Q = 1$, and in @eq:sdf-plane-infinity $-dt/G_s$ or $ds/G_t$ has no zero at the point. If $X = 0$, then $Y \neq 0$, and $P = y^{d - 3}$ does the same after the exchange of $x$ and $y$.
-4. By @cor:brc-simple-pole such a function is a biholomorphic map $X \to \mathbb{P}^1$. Then $X$ has genus $0$, a contradiction.
+3. By @cor:brc-simple-pole such a function is a biholomorphic map $X \to \mathbb{P}^1$. Then $X$ has genus $0$, a contradiction.
 :::
 
 ::: solution exr:sdf-upper-bound
 1. $\bar{\omega}$ is closed, so $d(F \bar{\omega}) = dF \wedge \bar{\omega} = \omega \wedge \bar{\omega} + \bar{\eta} \wedge \bar{\omega}$. The last term is $0$, since both factors have type $(0, 1)$. By Stokes's theorem on $X$, which has no boundary, $i \int_X \omega \wedge \bar{\omega} = 0$, so $\omega = 0$. The conjugate equation is $\eta + \bar{\omega} = d\bar{F}$, and the same argument gives $\eta = 0$.
 2. The forms in $\Omega(X)$ and $\overline{\Omega(X)}$ are closed, and the sum is direct by @prop:sdf-orthogonal. The map is linear. If all periods of $\omega + \bar{\eta}$ are $0$, it is $dF$ by @thm:sdf-period-map, and it is $0$ by part 1. The space $\operatorname{Hom}(\mathbb{Z}^{2g}, \mathbb{C})$ has the dimension $2g$. Conjugation maps a basis of $\Omega(X)$ to a basis of $\overline{\Omega(X)}$, so $2 \dim \Omega(X) \leq 2g$.
-3. In both cases the forms found span a subspace of $\Omega(X)$ of dimension $g$, by @prop:sdf-hyperelliptic-differentials and @thm:sdf-plane-curve-differentials with @prop:brc-plane-curve-genus. Since $\dim \Omega(X) \leq g$, it is all of $\Omega(X)$.
 :::
 
 ::: solution exr:sdf-three-kinds

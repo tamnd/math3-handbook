@@ -2,22 +2,20 @@
 title: Forms of type (1, 0) and (0, 1)
 ---
 
-A Riemann surface is a smooth surface, so it has the differential forms of G4. The complex structure splits each complex $1$-form into two parts, one that behaves like $dz$ and one that behaves like $d\bar{z}$. The exterior derivative splits in the same way, and its second part vanishes exactly on the holomorphic functions.
+A Riemann surface is a smooth surface, so it has the differential forms of G4. The complex structure splits each complex $1$-form into two parts, one that behaves like $dz$ and one that behaves like $d\bar{z}$. The exterior derivative splits in the same way.
 
 ## Complex forms
 
-Let $X$ be a Riemann surface. By @prop:rsurf-orientable it is an oriented smooth surface, on which every complex chart $z = x + i y$ is positive. A complex $k$-form on $X$ is a sum $\omega = \alpha + i \beta$ of two $k$-forms $\alpha$ and $\beta$ in the sense of @def:dfm-k-form. Its value $\omega_p$ at a point is a map with values in $\mathbb{C}$. For $k = 1$ it is an $\mathbb{R}$-linear map $T_p X \to \mathbb{C}$, a combination of [[cotangent-space|covectors]] with complex coefficients (@def:tgt-cotangent-space). The wedge product, the exterior derivative (@def:dfm-exterior-derivative), pullbacks and integrals extend by $\mathbb{C}$-linearity, and $\bar{\omega} = \alpha - i \beta$. In this chapter forms are smooth and complex unless we say otherwise.
+Let $X$ be a Riemann surface. By @prop:rsurf-orientable it is an oriented smooth surface, on which every complex chart $z = x + i y$ is positive. A complex $k$-form on $X$ is a sum $\omega = \alpha + i \beta$ of two $k$-forms $\alpha$ and $\beta$ in the sense of @def:dfm-k-form. For $k = 1$ its value $\omega_p$ at a point is an $\mathbb{R}$-linear map $T_p X \to \mathbb{C}$, a combination of [[cotangent-space|covectors]] with complex coefficients (@def:tgt-cotangent-space). The wedge product, the exterior derivative (@def:dfm-exterior-derivative), pullbacks and integrals extend by $\mathbb{C}$-linearity, and $\bar{\omega} = \alpha - i \beta$. In this chapter forms are smooth and complex unless we say otherwise.
 
-In a chart $z = x + i y$ put
-$$ dz = dx + i \, dy , \qquad d\bar{z} = dx - i \, dy . $$
-Then $dx = \frac{1}{2} (dz + d\bar{z})$ and $dy = \frac{1}{2i} (dz - d\bar{z})$. So each $1$-form is, on the domain of the chart,
+In a chart $z = x + i y$ put $dz = dx + i \, dy$ and $d\bar{z} = dx - i \, dy$. Then $dx = \frac{1}{2} (dz + d\bar{z})$ and $dy = \frac{1}{2i} (dz - d\bar{z})$. So each $1$-form is, on the domain of the chart,
 $$ P \, dx + Q \, dy = \tfrac{1}{2} (P - i Q) \, dz + \tfrac{1}{2} (P + i Q) \, d\bar{z} . $$ {#eq:sdf-type-split}
 For $2$-forms, $dx \wedge dx = 0 = dy \wedge dy$ gives
 $$ dz \wedge d\bar{z} = -2 i \, dx \wedge dy , \qquad dx \wedge dy = \tfrac{i}{2} \, dz \wedge d\bar{z} . $$ {#eq:sdf-area}
 
 Let $w$ be another chart. On the overlap $w$ is a holomorphic function of $z$, with derivative $w' = dw/dz$, and the Cauchy-Riemann equations give
 $$ dw = w' \, dz , \qquad d\bar{w} = \overline{w'} \, d\bar{z} , \qquad dw \wedge d\bar{w} = |w'|^2 \, dz \wedge d\bar{z} . $$ {#eq:sdf-chart-change}
-So a multiple of $dz$ is a multiple of $dw$, and a multiple of $d\bar{z}$ is a multiple of $d\bar{w}$. For a transition map that is only smooth this would be false.
+So a multiple of $dz$ is a multiple of $dw$, and a multiple of $d\bar{z}$ is a multiple of $d\bar{w}$.
 
 ::: definition def:sdf-type (Type of a 1-form)
 A $1$-form $\omega$ on $X$ is a **form of type (1, 0)** if in each chart it is $f \, dz$ with a smooth function $f$, and a **form of type (0, 1)** if in each chart it is $f \, d\bar{z}$. We also say that $\omega$ has type $(1, 0)$ or $(0, 1)$. By @eq:sdf-chart-change it is enough to check the charts of one atlas.
@@ -42,11 +40,9 @@ $$ \partial \omega = d(\omega^{0,1}) , \qquad \bar{\partial} \omega = d(\omega^{
 The operator $\bar{\partial}$ is the **Dolbeault operator** of $X$.
 :::
 
-So $d = \partial + \bar{\partial}$ on functions and on $1$-forms. In a chart, let $\omega = f \, dz + g \, d\bar{z}$. Since $dz \wedge dz = 0$ and $d(dz) = 0$,
-$$ \bar{\partial} \omega = df \wedge dz = \frac{\partial f}{\partial \bar{z}} \, d\bar{z} \wedge dz , \qquad \partial \omega = dg \wedge d\bar{z} = \frac{\partial g}{\partial z} \, dz \wedge d\bar{z} . $$
-This explains the names in @eq:sdf-dolbeault: $\bar{\partial}$ always differentiates by $\bar{z}$. By definition $\partial \partial f = d((\partial f)^{0,1}) = 0$, and in the same way $\bar{\partial} \bar{\partial} f = 0$. Since $d(df) = 0$ (@thm:dfm-dd-zero), it follows that $\partial \bar{\partial} f = - \bar{\partial} \partial f$. In a chart
+So $d = \partial + \bar{\partial}$ on functions and on $1$-forms. In a chart, let $\omega = f \, dz + g \, d\bar{z}$ and write $f_{\bar{z}} = \partial f/\partial \bar{z}$, $g_z = \partial g/\partial z$. Then $\bar{\partial} \omega = df \wedge dz = f_{\bar{z}} \, d\bar{z} \wedge dz$ and $\partial \omega = dg \wedge d\bar{z} = g_z \, dz \wedge d\bar{z}$. So $\bar{\partial}$ always differentiates by $\bar{z}$. By definition $\partial \partial f = d((\partial f)^{0,1}) = 0$, and in the same way $\bar{\partial} \bar{\partial} f = 0$. Since $d(df) = 0$ (@thm:dfm-dd-zero), it follows that $\partial \bar{\partial} f = - \bar{\partial} \partial f$. In a chart
 $$ \partial \bar{\partial} f = \frac{\partial^2 f}{\partial z \, \partial \bar{z}} \, dz \wedge d\bar{z} = - \frac{i}{2} \Big( \frac{\partial^2 f}{\partial x^2} + \frac{\partial^2 f}{\partial y^2} \Big) \, dx \wedge dy , $$ {#eq:sdf-laplace}
-because $4 \, \partial^2 f/\partial z \, \partial \bar{z}$ is the Laplacian $\Delta f = f_{xx} + f_{yy}$. The function $\Delta f$ depends on the chart, but the form $\partial \bar{\partial} f$ does not. This is why one can speak of harmonic functions on a Riemann surface, which Chapter 4 studies.
+because $4 \, \partial^2 f/\partial z \, \partial \bar{z}$ is the Laplacian $\Delta f = f_{xx} + f_{yy}$. The function $\Delta f$ depends on the chart, but the form $\partial \bar{\partial} f$ does not. So one can speak of harmonic functions on a Riemann surface.
 
 ::: proposition prop:sdf-holomorphic-dbar (Holomorphic functions)
 Let $f$ be a smooth function on a Riemann surface $X$. Then $f$ is holomorphic if and only if $\bar{\partial} f = 0$, and in that case $df = \partial f$.
@@ -57,10 +53,6 @@ By @eq:sdf-df-split, $\bar{\partial} f = 0$ if and only if $\partial f/\partial 
 :::
 
 A holomorphic map $F \colon X \to Y$ respects all of this. In charts $w = F(z)$, so $F^* dw = F'(z) \, dz$ and $F^* d\bar{w} = \overline{F'(z)} \, d\bar{z}$. So $F^*$ keeps the types, and since $F^* d = d F^*$ (@thm:dfm-pullback-d), also $F^* \partial = \partial F^*$ and $F^* \bar{\partial} = \bar{\partial} F^*$.
-
-::: example ex:sdf-log (The form $dz/z$ from a real function)
-On $\mathbb{C} \setminus \{ 0 \}$ let $f = \log |z|^2 = \log (z \bar{z})$, a real function. Then $\partial f/\partial z = \bar{z}/(z \bar{z}) = 1/z$, so $\partial f = dz/z$ and $\bar{\partial} f = d\bar{z}/\bar{z}$. In polar coordinates $dz/z = dr/r + i \, d\theta$, and the two parts add up to $2 \, dr/r = df$. Since $1/z$ is holomorphic, $\bar{\partial} \partial f = 0$, so $\log |z|^2$ is harmonic.
-:::
 
 ::: check chk:sdf-forms
 1. Split $dx$ and $x \, dx + y \, dy$ into their parts of type $(1, 0)$ and $(0, 1)$ on $\mathbb{C}$.

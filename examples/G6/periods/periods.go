@@ -28,13 +28,13 @@ func RealPeriod(e1, e2, e3 float64) float64 {
 	return 2 * math.Pi / AGM(math.Sqrt(e1-e3), math.Sqrt(e1-e2))
 }
 
+// endregion
+
 // ImagPeriod returns the number T > 0 such that i T is twice the integral of
 // dx/y from e2 to e1, up to sign.
 func ImagPeriod(e1, e2, e3 float64) float64 {
 	return 2 * math.Pi / AGM(math.Sqrt(e1-e3), math.Sqrt(e2-e3))
 }
-
-// endregion
 
 // Gauss returns the nodes, in increasing order, and the weights of the n-point
 // Gauss-Legendre rule on [-1, 1], by Newton's method on the polynomial P_n.
