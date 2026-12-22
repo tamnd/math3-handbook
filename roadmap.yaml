@@ -1351,9 +1351,9 @@ volumes:
     shelf: G
     level: graduate
     budget: 450
-    prerequisites: [G3, G4]
+    prerequisites: [G3, G4, G5]
     msc: ["53C"]
-    status: planned
+    status: writing
   - code: G9
     title: Differential Topology
     slug: differential-topology
@@ -1398,7 +1398,7 @@ volumes:
     budget: 500
     prerequisites: [G7, F6]
     msc: ["14A"]
-    status: planned
+    status: writing
   - code: G14
     title: Cohomology of Schemes
     slug: cohomology-of-schemes
