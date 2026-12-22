@@ -63,7 +63,7 @@ Let $A = 1$ on one half of each period and $A = 4$ on the other. Then $\frac{1}{
 :::
 
 ::: figure fig:ewk-homogenization {fig=n11-ewk-homogenization width=0.95}
-Solutions of @eq:ewk-thin-layers for $f = 1$ and the layers of @ex:ewk-means, with $\varepsilon = \frac14, \frac18, \frac1{16}$, and their limit, in magenta. (a) The functions. The dashed curve belongs to the arithmetic mean. (b) The derivatives for $\varepsilon = \frac18$ and in the limit. They do not come close at any point, but their averages do.
+Solutions of @eq:ewk-thin-layers for $f = 1$ and the layers of @ex:ewk-means, with $\varepsilon = \frac14, \frac18, \frac1{16}$, and their limit, in magenta. (a) The functions. The dashed curve belongs to the arithmetic mean. (b) The derivatives for $\varepsilon = \frac18$ and in the limit. Away from the middle they do not come close, but their averages do.
 :::
 
 ::: check chk:ewk-energy

@@ -13,7 +13,7 @@ Find the best $a_0$ and $a_1$ for $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatr
 :::
 
 ::: exercise exr:ewk-three-layers {level=1}
-A wall consists of $0.1$ m of brick, $0.2$ m of foam and $0.1$ m of brick. The conductivities are $0.5$ and $0.04$ W/(m K). The faces have the temperatures $20$ and $0$ degrees. Find the flux and the temperatures at the joints. How thick is a wall of brick alone with the same flux?
+A wall consists of $0.1$ m of brick, $0.2$ m of foam and $0.1$ m of brick. The conductivities are $0.5$ and $0.04$ W/(m K). The faces have the temperatures $20$ and $0$ degrees. Find the flux and the temperatures at the joints. How thick is a wall of only brick with the same flux?
 :::
 
 ::: exercise exr:ewk-neumann-line {level=1}

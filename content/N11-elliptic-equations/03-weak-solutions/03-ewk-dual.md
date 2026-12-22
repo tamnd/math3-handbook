@@ -6,7 +6,7 @@ title: Data in the dual space
 
 In @def:ewk-weak-solution the right side is a bounded linear functional $\ell$ on $H_0^1(U)$. This is the largest class that makes sense: if $u \in H^1(U)$, then $v \mapsto a(u, v)$ is such a functional by @eq:ewk-bounded. So $L$ maps $H^1(U)$ into the dual space of $H_0^1(U)$.
 
-::: definition def:ewk-dual (The dual space of H_0^1)
+::: definition def:ewk-dual (The dual space of $H_0^1$)
 The **negative Sobolev space** $H^{-1}(U)$ is the dual space of $H_0^1(U)$, with the norm
 $$ \lVert \ell \rVert_{H^{-1}(U)} = \sup \big\{ \ell(v) : v \in H_0^1(U), \ \lVert v \rVert_{H^1(U)} \le 1 \big\} . $$
 :::

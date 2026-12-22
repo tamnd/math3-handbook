@@ -71,7 +71,7 @@ The eigenvalues are $3$ for $(1, 1)$ and $1$ for $(1, -1)$. $A$ is symmetric, so
 :::
 
 ::: solution exr:ewk-three-layers
-The resistances are $0.2$, $5$ and $0.2$, together $5.4$. So $q = \frac{20}{5.4} = 3.70$ W/m². The temperature falls by $0.74$ in each layer of brick. The joints have $19.26$ and $0.74$ degrees. A wall of brick alone needs the width $5.4 \cdot 0.5 = 2.7$ m.
+The resistances are $0.2$, $5$ and $0.2$, together $5.4$. So $q = \frac{20}{5.4} = 3.70$ W/m². The temperature falls by $0.74$ in each layer of brick. The joints have $19.26$ and $0.74$ degrees. A wall of only brick needs the width $5.4 \cdot 0.5 = 2.7$ m.
 :::
 
 ::: solution exr:ewk-neumann-line

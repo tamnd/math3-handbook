@@ -48,7 +48,7 @@ The functional $\ell(v) = \int_U f v \, dx + \int_{\partial U} h v \, dS$ is bou
 *Uniqueness.* Let $w$ be the difference of two solutions. The test function $v = w$ gives $a_0 \lVert \nabla w \rVert^2 \le 0$. So $w$ is constant, because $U$ is connected (@prop:esb-constant).
 :::
 
-This is the Fredholm alternative again. $N$ and $N^*$ are the constants, and @eq:ewk-compatibility says that the data vanish on $N^*$.
+This is the Fredholm alternative again. $N$ and $N^*$ are the constants, and @eq:ewk-compatibility says that the data vanish on $N^*$. @fig:ewk-neumann shows an example.
 
 ::: figure fig:ewk-neumann {fig=n11-ewk-neumann width=0.9}
 The Neumann problem $-u'' = f$ on $(0, 1)$, $u'(0) = u'(1) = 0$, with $f = x - \frac12$. (a) The source $f$. The two areas are equal, so @eq:ewk-compatibility holds. (b) The solutions $u = \frac{x^2}{4} - \frac{x^3}{6} + t$ differ by constants. The solution with mean $0$ has $t = -\frac{1}{24}$.

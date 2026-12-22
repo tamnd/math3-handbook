@@ -48,7 +48,7 @@ So the condition is $\ell(v) = 0$ for all $v \in N^*$.
 
 In words: *uniqueness implies existence*. To prove that a problem has a solution for all data it is enough to show that $Lu = 0$ has only the solution $0$. The maximum principle of Chapter 5 will do this for $c \ge 0$ and any bounded $b$.
 
-For part 3 it is easy to see that the condition is necessary, for any linear equation: $\ell(v) = a(u, v) = 0$. The theorem says that nothing else can go wrong.
+In part 3 the condition is necessary for any linear equation, because $\ell(v) = a(u, v) = 0$. The theorem says that nothing else can go wrong.
 
 ## Which numbers are exceptions
 
