@@ -28,7 +28,7 @@ with the values $\infty$, $e_1$, $e_3$ and $e_2$ of @prop:ell-distinct-roots, ea
 The function $\wp$ is elliptic of order $2$, since its only pole in a fundamental parallelogram is the double pole at $0$. So it takes each value $c \in \mathbb{C}$ twice, counted with multiplicity (@thm:ell-zeros-poles). It takes $\infty$ only at $0$, with order $2$. Since $\wp$ is even, $\wp(-z) = \wp(z)$, so $z$ and $-z$ are preimages of $\wp(z)$. If they are distinct points of the torus, they are the two preimages, each with multiplicity $1$. They coincide when $-z \equiv z$, that is when $2z \in \Lambda$, which gives @eq:brc-half-periods. At $0$ the multiplicity is the order $2$ of the pole. At the three half periods, $\wp'$ has a simple zero (@prop:ell-distinct-roots), so $\wp - e_i$ has a zero of order $2$.
 :::
 
-So $\wp$ is two-to-one away from four points, and one-to-one at them (@fig:brc-wp). The map identifies $z$ with $-z$, and Section 2.7 reads $\mathbb{P}^1$ as the quotient of the torus by $z \mapsto -z$.
+So $\wp$ is two-to-one away from four points, and one-to-one at them (@fig:brc-wp). Section 2.7 reads $\mathbb{P}^1$ here as the quotient of the torus by $z \mapsto -z$.
 
 ::: figure fig:brc-wp {fig=g6-brc-wp width=0.8}
 On the left, a fundamental parallelogram with the four points $2z \in \Lambda$ marked: $0$ at the corners and the three half periods. The points $z$ and $-z$ are drawn in the same colour. On the right, $\mathbb{P}^1$ with the four values $\infty$, $e_1$, $e_2$, $e_3$, each with one preimage.

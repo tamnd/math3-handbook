@@ -21,7 +21,7 @@ The proof has three steps.
 
 Let $B$ be the branch locus. For each $b \in B$ choose a disc $D_b$ as in @eq:brc-over-disc, with the discs pairwise disjoint.
 
-*A triangulation of $Y$.* By Section 1.2, $Y$ is a compact smooth surface, so it has a triangulation by @thm:pou-triangulation: a finite simplicial complex with a homeomorphism from its space to $Y$. If $b \in B$ lies inside a triangle, join it to the three vertices, which cuts the triangle into three. If $b$ lies inside an edge, join it to the opposite vertices of the two triangles on that edge. After these steps each point of $B$ is a vertex. Barycentric subdivision keeps the vertices, and it shrinks the simplices (@lem:exc-diameter). By the Lebesgue number of the open cover of $Y$ by $Y \setminus B$ and the discs $D_b$ (@thm:cpt-lebesgue-number), after enough subdivisions each closed triangle lies in one of these sets. A closed triangle meets $B$ only in its vertices. So a closed triangle with a vertex $b \in B$ lies in $D_b$, and the others lie in $Y \setminus B$.
+*A triangulation of $Y$.* By Section 1.2, $Y$ is a compact smooth surface, so it has a finite triangulation by @thm:pou-triangulation. If $b \in B$ lies inside a triangle, join it to the three vertices, which cuts the triangle into three. If $b$ lies inside an edge, join it to the opposite vertices of the two triangles on that edge. After these steps each point of $B$ is a vertex. Barycentric subdivision keeps the vertices, and it shrinks the simplices (@lem:exc-diameter). By the Lebesgue number of the open cover of $Y$ by $Y \setminus B$ and the discs $D_b$ (@thm:cpt-lebesgue-number), after enough subdivisions each closed triangle lies in one of these sets. A closed triangle meets $B$ only in its vertices. So a closed triangle with a vertex $b \in B$ lies in $D_b$, and the others lie in $Y \setminus B$.
 
 *Lifting the simplices.* Let $T$ be a closed triangle or edge with no vertex in $B$. It is simply connected and lies in $Y \setminus B$, so by @prop:brc-covering-off-branch and @cor:covr-simply-connected-lift the inclusion of $T$ has $n$ lifts to $X$, one through each point over a point of $T$. A lift is continuous and injective on the compact set $T$, so it is a homeomorphism onto its image. Now let $T$ have the vertex $b \in B$. The set $T \setminus \{ b \}$ is simply connected, and it lies in $D_b \setminus \{ b \}$. By @eq:brc-over-disc, $f^{-1}(D_b \setminus \{ b \})$ is the union of the punctured discs $U_i \setminus \{ p_i \}$, on which $f$ is the covering $z_i \mapsto z_i^{k_i}$. So $T \setminus \{ b \}$ has $k_i$ lifts into $U_i$, and $n$ lifts in all. Each lift extends continuously to $T$ by $b \mapsto p_i$, since $|z_i| = |w|^{1/k_i}$ tends to $0$ with $w$. Again each lift is injective (@fig:brc-lifted-triangulation).
 
@@ -34,7 +34,7 @@ Hence $\chi(X) = n V - n E + n F - \sum_{p} (e_p - 1) = n \chi(Y) - \sum_p (e_p 
 On the right, triangles of $Y$ round a branch point $b$, drawn as a hexagon of six triangles. On the left, their lift under a map with $e_p = 2$ over $b$: twelve triangles round $p$, since each triangle has two lifts, and the vertex $b$ has one.
 :::
 
-By part 1 of @prop:brc-monodromy-product, the contribution of a branch point $b$ is $n$ minus the number of cycles of its local monodromy. So the genus can be read from the monodromy permutations. The Go package `monodromy` does this.
+By part 1 of @prop:brc-monodromy-product, the contribution of a branch point $b$ is $n$ minus the number of cycles of its local monodromy. The Go package `monodromy` does this.
 
 ::: algorithm alg:brc-genus (Genus from monodromy)
 Input: the degree $n$, the genus $h$ of $Y$, and the local monodromies $\sigma_b \in S_n$ for $b \in B$.
@@ -88,7 +88,7 @@ The surface $X$ is compact, the function $x$ is a branched covering $X \to \math
 The polynomial $k$ has the roots $1/a$ for the roots $a \ne 0$ of $h$, and also the simple root $0$ when $N$ is odd. So $k$ has distinct roots, the second affine curve is smooth, and $X$ is a Riemann surface; it is compact as in Section 1.7. Over $x_0 \in \mathbb{C}$ there are two points if $h(x_0) \ne 0$. Over each root of $h$ there is one point with $e = 2$, by the computation of Section 2.1. If $N$ is even, $k(0)$ is the leading coefficient of $h$, so $u = 0$ gives two points $v = \pm \sqrt{k(0)}$ and no ramification. If $N$ is odd, $u = 0$ is a simple root of $k$, so there is one point over $\infty$, with $e = 2$. In both cases there are $2m$ ramification points with $e = 2$. Then @eq:brc-riemann-hurwitz gives $2g - 2 = 2(-2) + 2m$, so $g = m - 1$.
 :::
 
-The surface of $y^2 = x^5 - 1$ has genus $2$, and so has the surface of $y^2 = x^6 - 1$. The cases $N = 3$ and $N = 4$ give genus $1$; the cubic $y^2 = 4x^3 - g_2 x - g_3$ of @thm:ell-differential-equation is one of them. The surface can also be built by cutting. Cut two copies of $\mathbb{P}^1$ along $m$ disjoint arcs that join the $2m$ branch points in pairs. Then glue each edge of a cut in one copy to the opposite edge in the other copy, as in @fig:brc-hyperelliptic-cuts. Two spheres joined by $m$ tubes have genus $m - 1$. Each hyperelliptic surface is the surface of such an equation, but the proof needs the algebraic form of the existence theorem of Section 2.6, which Chapter 8 proves.
+The surface of $y^2 = x^5 - 1$ has genus $2$. The cases $N = 3$ and $N = 4$ give genus $1$; the cubic $y^2 = 4x^3 - g_2 x - g_3$ of @thm:ell-differential-equation is one of them. @fig:brc-hyperelliptic-cuts builds the same surface from two cut spheres. Each hyperelliptic surface is the surface of such an equation, but the proof needs the algebraic form of the existence theorem of Section 2.6, which Chapter 8 proves.
 
 ::: figure fig:brc-hyperelliptic-cuts {fig=g6-brc-hyperelliptic-cuts width=0.85}
 Two copies of $\mathbb{P}^1$, each cut along three arcs that join the six branch points of $y^2 = x^5 - 1$ in pairs, one arc ending at $\infty$. The edges marked with the same letter are glued crosswise. The result is two spheres joined by three tubes, a surface of genus $2$.
@@ -98,7 +98,7 @@ Two copies of $\mathbb{P}^1$, each cut along three arcs that join the six branch
 
 For the Fermat curve $C_d$, Section 2.1 found $n = d$ and $d$ ramification points with $e = d$. So $2g - 2 = d(-2) + d(d - 1)$, and
 $$ g(C_d) = \frac{(d - 1)(d - 2)}{2} . $$ {#eq:brc-plane-genus}
-The cubic has genus $1$, and the quartic $x^4 + y^4 = z^4$ has genus $3$. The same value holds for each smooth plane curve.
+The cubic has genus $1$ and the quartic genus $3$, and the same value holds for each smooth plane curve.
 
 ::: proposition prop:brc-plane-curve-genus (Genus of a plane curve)
 A smooth plane curve $C \subset \mathbb{P}^2$ of degree $d \ge 1$ has genus $(d - 1)(d - 2)/2$.
@@ -114,7 +114,7 @@ So in both cases $f_y$, as a function on $C$, has a zero of order $e_p - 1$ at $
 *Counting.* Since $\pi$ has finitely many branch points, we may change the coordinates $x, z$ so that $(1 : 0)$ is not a branch point. Then $F(1, t, 0)$, a polynomial of degree $d$ in $t$, has $d$ simple roots, so the fibre over $(1 : 0)$ has $d$ points and $\deg \pi = d$. At each of them $F_y \ne 0$, and $z$ is a chart with a simple zero. The function $G = F_y(x, y, z) / z^{d - 1}$ is meromorphic on $C$. It equals $f_y$ where $z \ne 0$, and it has a pole of order $d - 1$ at each of the $d$ points over $(1 : 0)$. So $G$ has $d(d - 1)$ poles, hence $d(d - 1)$ zeros by Section 2.2. Since all ramification points lie where $z \ne 0$, they give $\sum_p (e_p - 1) = d(d - 1)$. Now @eq:brc-riemann-hurwitz gives $2g - 2 = -2d + d(d - 1)$. @exr:brc-plane-curve asks for the details.
 :::
 
-The Klein quartic $x^3 y + y^3 z + z^3 x = 0$ of Section 1.7 has genus $3$. A smooth plane curve has genus $0$, $1$, $3$, $6$, $10$ and so on. The genus $2$ surface of $y^2 = x^5 - 1$ is not a smooth plane curve, and its closure in $\mathbb{P}^2$ is singular, as Chapter 1 noted.
+The Klein quartic $x^3 y + y^3 z + z^3 x = 0$ of Section 1.7 has genus $3$. Since no plane degree gives genus $2$, the surface of $y^2 = x^5 - 1$ is not a smooth plane curve.
 
 ::: check chk:brc-riemann-hurwitz
 1. Check @eq:brc-riemann-hurwitz for $z \mapsto z^2 + 1/z^2$, with the ramification points of @chk:brc-degree.

@@ -8,13 +8,13 @@ Near each point, a nonconstant holomorphic map of Riemann surfaces looks like $z
 The map $z \mapsto z^3$ near $0$. On the left, the disc $|z| < 1$ is cut into three sectors of angle $2 \pi / 3$; on the right, each sector is mapped onto the whole disc $|w| < 1$ minus a ray. A point $w \ne 0$ has three preimages, one in each sector, and they meet at $0$ when $w = 0$. A small loop round $w = 0$ lifts to arcs that carry each preimage to the next one.
 :::
 
-Section 2.1 describes four maps that the chapter follows. Section 2.2 defines the multiplicity of a map at a point and proves that the multiplicities over each point add to the same number, the degree. Section 2.3 shows that the map is a covering away from the branch points and reads the branching from the monodromy permutations. Section 2.4 proves the Riemann-Hurwitz formula by lifting a triangulation, and computes the genera of the hyperelliptic surfaces and of the smooth plane curves. Section 2.5 builds the compact Riemann surface of an algebraic function, and Section 2.6 builds a surface from given monodromy, the Riemann existence theorem. Section 2.7 divides a surface by a finite group, and proves Hurwitz's bound $84(g - 1)$ on the number of automorphisms. Section 2.8 links the chapter to the étalé space of F6.
+Sections 2.1 to 2.3 set up the degree and the monodromy of a map. Section 2.4 proves the formula and applies it to hyperelliptic surfaces and plane curves. Sections 2.5 and 2.6 build surfaces from an algebraic function and from given monodromy. Section 2.7 divides a surface by a finite group, and Section 2.8 links the chapter to F6.
 
 ## Goals
 
 After this chapter you can:
 
-- compute the multiplicities and the degree of a holomorphic map, as for a rational function, the function $\wp$ and the projection of a plane curve;
+- compute the multiplicities and the degree of a holomorphic map;
 - describe a branched covering by its monodromy permutations round the branch points, by hand and with the Go package `monodromy`;
 - prove the Riemann-Hurwitz formula, and use it to compute the genus of $y^2 = h(x)$, of the Fermat curves and of each smooth plane curve;
 - build the compact Riemann surface of an algebraic function, and a branched covering of $\mathbb{P}^1$ with given monodromy;

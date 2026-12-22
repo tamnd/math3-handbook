@@ -44,7 +44,7 @@ Each point of $G$ has the same stabilizer in $\pi$, the kernel of the action. So
 
 For the group of order $168$ with generators of orders $2$, $3$ and $7$ whose product is $1$, @eq:brc-regular-genus gives $2g - 2 = 168 (-2 + \frac{1}{2} + \frac{2}{3} + \frac{6}{7}) = 4$, so $g = 3$. Such a group exists, and Section 2.7 meets its surface, the Klein quartic. The tests of the Go package build the $168$-point permutations from $2 \times 2$ matrices modulo $7$, and check this count with @alg:brc-genus.
 
-The theorem builds $X$ by topology, and it does not show that $X$ is the surface of an algebraic function as in Section 2.5. That needs a nonconstant meromorphic function $y$ on $X$ that separates the points of a general fibre of $f$. Chapter 8 finds such functions with the Riemann-Roch theorem, and so proves the algebraic form of the existence theorem: each compact Riemann surface is the surface of some irreducible $F(x, y) = 0$.
+The theorem builds $X$ by topology. That each compact Riemann surface is the surface of an algebraic function, as in Section 2.5, is the algebraic form of the theorem, proved in Chapter 8.
 
 ::: check chk:brc-existence
 1. Is there a branched covering of $\mathbb{P}^1$ with local monodromies $(1 \, 2)$, $(1 \, 2)$, $(3 \, 4)$, $(3 \, 4)$? Why or why not?

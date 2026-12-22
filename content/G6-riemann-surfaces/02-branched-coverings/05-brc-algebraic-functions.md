@@ -14,11 +14,11 @@ for some $A, B \in \mathbb{C}[x, y]$ and a nonzero $D \in \mathbb{C}[x]$, which 
 
 Let $X_0$ be the set of the points $(x, y) \in \mathbb{C}^2$ with $F(x, y) = 0$ and $x \notin S$. Since $F_y \ne 0$ on $X_0$, it is a Riemann surface with the chart $x$ near each point, as in Section 1.6. Near each root $y_j$ of $F(x_0, y)$, the implicit function theorem gives a holomorphic function $y_j(x)$ on a disc $\Delta$ round $x_0$, with $y_j(x_0) = y_j$. For $\Delta$ small, the $n$ values $y_j(x)$ are distinct roots of $F(x, y)$ for each $x \in \Delta$, so they are all its roots. Thus $x^{-1}(\Delta)$ is the disjoint union of the $n$ graphs of the $y_j$, and $x \colon X_0 \to \mathbb{C} \setminus S$ is a covering map with $n$ sheets.
 
-Each pair $(y_j, \Delta)$ is a function element (@def:gz-function-element). A path in $X_0$ lies over a path in $\mathbb{C} \setminus S$, and the elements along it form an analytic continuation along that path (@def:gz-continuation-path). So the lifts of paths of @cor:covr-path-lifting are the continuations of the root $y$, and the monodromy theorem (@thm:gz-monodromy) is the statement that homotopic paths have the same lift. The surface $X_0$ is the picture of N5, made precise.
+Each pair $(y_j, \Delta)$ is a function element (@def:gz-function-element). A path in $X_0$ lies over a path in $\mathbb{C} \setminus S$, and the elements along it form an analytic continuation along that path (@def:gz-continuation-path). So the lifts of paths of @cor:covr-path-lifting are the continuations of the root $y$, and the monodromy theorem (@thm:gz-monodromy) is the statement that homotopic paths have the same lift.
 
 ## Filling the punctures
 
-Over a small punctured disc round a point of $S$ or round $\infty$, the covering is a union of the coverings $t \mapsto t^k$. The reason is a fact about the coverings of a punctured disc.
+Over a small punctured disc round a point of $S$ or round $\infty$, the covering is a union of the coverings $t \mapsto t^k$, by a fact about the coverings of a punctured disc.
 
 The punctured disc $D^\ast = \{ 0 < |w| < \delta \}$ has the fundamental group $\mathbb{Z}$, and $\mathbb{Z}$ has one subgroup of index $k$, namely $k \mathbb{Z}$. The map $t \mapsto t^k$ from $\{ 0 < |t| < \delta^{1/k} \}$ to $D^\ast$ is a connected covering with $k$ sheets, as in @ex:covr-sheets-examples. By @thm:covr-classification, each connected covering of $D^\ast$ with $k$ sheets is isomorphic to it. If the covering is a holomorphic local homeomorphism, the isomorphism $t$ is holomorphic, since locally $t$ is a branch of $w^{1/k}$ composed with the covering map.
 
