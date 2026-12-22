@@ -14,11 +14,10 @@ Let $D$ be a divisor on $\mathbb{P}^1$. Find a basis of $L(D)$, and show that $l
 :::
 
 ::: exercise exr:cdiv-quintic {level=1}
-Let $C$ be a smooth plane curve of degree $5$, and let $H$ be a line section.
+Let $C$ be a smooth plane curve of degree $5$, and let $H$ be a line section. By @thm:cdiv-plane-genus the genus is $6$, and $2H$ is a canonical divisor.
 
-1. Find the genus and the degree of a canonical divisor.
-2. Find $l(mH)$ for all $m \in \mathbb{Z}$, by counting forms and by the Riemann-Roch theorem.
-3. For every $p \in C$ find a function on $C$ of degree $4$ from two lines through $p$.
+1. Find $l(mH)$ for all $m \in \mathbb{Z}$, by counting forms and by the Riemann-Roch theorem.
+2. For every $p \in C$ find a function on $C$ of degree $4$ from two lines through $p$.
 :::
 
 ::: exercise exr:cdiv-line-differentials {level=1}
@@ -29,18 +28,17 @@ Let $t$ be the coordinate of $\mathbb{P}^1$, in any characteristic.
 :::
 
 ::: exercise exr:cdiv-inequivalent {level=2}
-Let $C$ be a smooth projective curve, and let $p \ne q$ be two points of $C$ with $p \sim q$.
+Let $C$ be a smooth projective curve of genus $g \ge 1$. By @cor:cdiv-one-pole two different points of $C$ are never linearly equivalent. But sums and multiples of points can be equivalent.
 
-1. Show that $C \cong \mathbb{P}^1$. So on a curve of genus $g \ge 1$ two different points are never linearly equivalent.
-2. Let $g \ge 1$, and let $p, q, r$ be three different points of $C$ with $p + q \sim 2r$. Show that $k(C)$ is an extension of degree $2$ of a field $k(f)$, and that $r$ is a ramification point of $f$.
+1. Let $p, q, r$ be three different points of $C$ with $p + q \sim 2r$. Show that $k(C)$ is an extension of degree $2$ of a field $k(f)$, and that $r$ is a ramification point of $f$.
+2. Let $\operatorname{char} k = 0$, and let $p \ne q$ be points of $C$ with $np \sim nq$ for some $n \ge 1$. Choose $f$ with $\operatorname{div} f = np - nq$. Show that $n \ge 2$, and that the sum of $e_s - 1$ over all points $s \ne p, q$ is $2g$ for the morphism $f$.
 :::
 
 ::: exercise exr:cdiv-two-projections {level=2}
-Let $C$ be the projective curve $y^2 = x^3 - x$ with $\operatorname{char} k \ne 2$.
+Let $C$ be the projective curve $y^2 = x^3 - x$ with $\operatorname{char} k \ne 2$. The function $x$ is a morphism $C \to \mathbb{P}^1$ of degree $2$ with the four branch points $0, 1, -1, \infty$, as in @ex:cdiv-double-covering.
 
-1. The function $x$ is a morphism $C \to \mathbb{P}^1$. Find its degree, its branch points and all ramification indices.
-2. Do the same for the function $y$. The result depends on whether $\operatorname{char} k = 3$.
-3. Check @eq:cdiv-hurwitz for both maps in characteristic $0$. Does it hold for $y$ in characteristic $3$?
+1. The function $y$ is a morphism $C \to \mathbb{P}^1$ too. Find its degree, its branch points and all ramification indices. The result depends on whether $\operatorname{char} k = 3$.
+2. Check @eq:cdiv-hurwitz for $y$ in characteristic $0$. Does it hold for $y$ in characteristic $3$?
 :::
 
 ::: exercise exr:cdiv-bound {level=2}
@@ -101,7 +99,7 @@ Let $K$ be a canonical divisor on a curve of genus $g$. Let $D$ be a divisor wit
 
 1. Show that $([f], [f']) \mapsto [ff']$ is a morphism from $\mathbb{P}^r \times \mathbb{P}^s$ to $\mathbb{P}^{g - 1}$, where $r = l(D) - 1$ and $s = l(K - D) - 1$. Show that its fibres are finite.
 2. Deduce $l(D) + l(K - D) \le g + 1$, and prove the bound.
-3. Let $C$ be the curve $y^2 = h(x)$ with $\deg h = 2m + 1$. Show that the bound is an equality for $D = 2jO$ with $0 \le j \le m - 1$.
+3. Let $\operatorname{char} k \ne 2$, and let $C$ be the smooth model of $y^2 = h(x)$, where $h$ has degree $2m + 1 \ge 3$ and only simple roots. Show that the bound is an equality for $D = 2jO$ with $0 \le j \le m - 1$.
 :::
 
 ::: exercise exr:cdiv-tate {level=4 source=tate1968}

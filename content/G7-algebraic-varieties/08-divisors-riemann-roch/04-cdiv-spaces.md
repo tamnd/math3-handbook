@@ -117,7 +117,7 @@ $$ l(D - p - q) = l(D) - 2 \qquad \text{for all } p, q \in C , \text{ also for }
 Then $|D|$ has no base point, and $\varphi_D$ is an isomorphism from $C$ onto a smooth projective curve in $\mathbb{P}^r$ with $r = l(D) - 1$. Its hyperplane sections have degree $\deg D$.
 :::
 
-The proof is @exr:cdiv-embedding. The condition for $p \ne q$ separates points, and the condition for $p = q$ separates directions. On the cubic, $2O$ does not satisfy it: if $p \ne O$ and $q$ have the same $x$, then $2O - p - q \sim 0$, and $l(2O - p - q) = 1 = l(2O) - 1$. For $3O$ the condition is $l(E) = 1$ for every divisor $E$ of degree $1$. Section 8.7 gives this at once.
+The proof is @exr:cdiv-embedding. The condition for $p \ne q$ separates points, and the condition for $p = q$ separates directions. On the cubic, $2O$ does not satisfy it: if $p = (a, b)$ and $q = (a, -b)$, then $2O - p - q \sim 0$, and $l(2O - p - q) = 1 = l(2O) - 1$. For $3O$ the condition is $l(E) = 1$ for every divisor $E$ of degree $1$. Section 8.7 gives this at once.
 
 ::: check chk:cdiv-spaces
 1. On $\mathbb{P}^1$ find a basis of $L(2[0] - [1] + [\infty])$.

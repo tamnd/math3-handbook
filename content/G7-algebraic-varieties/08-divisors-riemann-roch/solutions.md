@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:cdiv-degree
 1. The poles of $x^2$ are $4 \, O$, so the degree is $4$. The only point over $0$ is $(0, 0)$, with the index $4$.
-2. Let $x(p) = x(q) = a$. The zeros of $x - a$ are $p$ and $q$, where $p = q$ if $y(p) = 0$, and its pole is $2 \, O$. So $p + q - 2 \, O = \operatorname{div}(x - a)$.
+2. The zeros of $x - a$ are $p$ and $q$, with $p = q$ if $b = 0$, and its pole is $2 \, O$. So $p + q - 2 \, O = \operatorname{div}(x - a)$.
 3. Yes. The function $x$ on $y^2 = x^3 - x$ has the pole $2 \, O$, and this curve is not isomorphic to $\mathbb{P}^1$.
 :::
 
@@ -77,11 +77,10 @@ If $n < 0$, this space is $0$. If $n \ge 0$, the functions $t^i/h$ with $0 \le i
 :::
 
 ::: solution exr:cdiv-quintic
-1. $g = 4 \cdot 3/2 = 6$, and $\deg K = 2g - 2 = 10$. Also $K = 2H$.
-2. *Forms.* For $m \ge 0$, step 1 in the proof of @thm:cdiv-plane-genus gives $l(mH) = \dim S_m - \dim S_{m - 5}$. For $m = 0, 1, 2, 3, 4, 5$ these numbers are $1, 3, 6, 10, 15, 20$. For $m \ge 3$ they are $(m + 1)(m + 2)/2 - (m - 4)(m - 3)/2 = 5m - 5$. For $m < 0$ the degree is negative and $l(mH) = 0$.
+1. *Forms.* For $m \ge 0$, step 1 in the proof of @thm:cdiv-plane-genus gives $l(mH) = \dim S_m - \dim S_{m - 5}$. For $m = 0, 1, 2, 3, 4, 5$ these numbers are $1, 3, 6, 10, 15, 20$. For $m \ge 3$ they are $(m + 1)(m + 2)/2 - (m - 4)(m - 3)/2 = 5m - 5$. For $m < 0$ the degree is negative and $l(mH) = 0$.
 
-   *Riemann-Roch.* Here $l(mH) = 5m - 5 + l((2 - m)H)$. For $m \ge 3$ this is $5m - 5$. For $m = 2$ it is $5 + l(0) = 6$. For $m = 0$ it is $-5 + l(2H) = 1$. For $m = 1$ the theorem says $l(H) = l(H)$, and we need the count of the forms.
-3. Let $L$ and $M$ be linear forms with different zero lines through $p$, both not tangent to $C$ at $p$. Then $\operatorname{div} L = p + E$ and $\operatorname{div} M = p + E'$ with effective divisors $E, E'$ of degree $4$. The two lines meet only in $p$, so $E$ and $E'$ have no point in common. Hence $\operatorname{div}(L/M) = E - E'$, and the degree of $L/M$ is $4$.
+   *Riemann-Roch.* Here $\deg mH = 5m$, $g = 6$ and $K = 2H$. So $l(mH) = 5m - 5 + l((2 - m)H)$. For $m \ge 3$ this is $5m - 5$. For $m = 2$ it is $5 + l(0) = 6$. For $m = 0$ it is $-5 + l(2H) = 1$. For $m = 1$ the theorem says $l(H) = l(H)$, and we need the count of the forms.
+2. Let $L$ and $M$ be linear forms with different zero lines through $p$, both not tangent to $C$ at $p$. Then $\operatorname{div} L = p + E$ and $\operatorname{div} M = p + E'$ with effective divisors $E, E'$ of degree $4$. The two lines meet only in $p$, so $E$ and $E'$ have no point in common. Hence $\operatorname{div}(L/M) = E - E'$, and the degree of $L/M$ is $4$.
 :::
 
 ::: solution exr:cdiv-line-differentials
@@ -92,18 +91,18 @@ since these two have at most simple poles at $0$, $1$, $\infty$ and are linearly
 :::
 
 ::: solution exr:cdiv-inequivalent
-1. There is $f$ with $\operatorname{div} f = q - p$. It has exactly one pole, of order $1$. By @cor:cdiv-one-pole $C \cong \mathbb{P}^1$. This has genus $0$.
-2. Let $\operatorname{div} f = p + q - 2r$. The three points are different, so the only pole of $f$ is $r$, of order $2$. By @cor:cdiv-degree-zero $[k(C) : k(f)] = 2$. The fibre of $f$ over $\infty$ is the point $r$, and $e_r = 2$ by @thm:cdiv-degree.
+1. Let $\operatorname{div} f = p + q - 2r$. The three points are different, so the only pole of $f$ is $r$, of order $2$. By @cor:cdiv-degree-zero $[k(C) : k(f)] = 2$. The fibre of $f$ over $\infty$ is the point $r$, and $e_r = 2$ by @thm:cdiv-degree.
+2. If $n = 1$, then $p \sim q$, which is false for $g \ge 1$. So $n \ge 2$. The only pole of $f$ is $q$, of order $n$, so $\deg f = n$ by @cor:cdiv-degree-zero. The only zero is $p$, of order $n$. So $e_p = e_q = n$. Let $s$ run through the points $s \ne p, q$. By @eq:cdiv-hurwitz
+$$ 2g - 2 = -2n + 2(n - 1) + \sum_s(e_s - 1) , \qquad \text{so} \quad \sum_s(e_s - 1) = 2g . $$
 :::
 
 ::: solution exr:cdiv-two-projections
-1. The poles of $x$ are $2 \, O$, so the degree is $2$. Over $\infty$ there is one point $O$ with $e = 2$. Over $a \in k$ the points are $(a, b)$ with $b^2 = a^3 - a$. If $a^3 \ne a$, there are two of them, with $e = 1$. If $a \in \{ 0, 1, -1 \}$, there is one, with $e = 2$. So the branch points are $0, 1, -1, \infty$.
-2. The poles of $y$ are $3 \, O$, so the degree is $3$, and $O$ has $e = 3$. Let $(a, b)$ be an affine point. The index is the order of $y - b$ at $(a, b)$. The tangent line is $2b(y - b) = (3a^2 - 1)(x - a)$. If $3a^2 \ne 1$, the line $y = b$ is not the tangent line, and $e = 1$.
+1. The poles of $y$ are $3 \, O$, so the degree is $3$, and $O$ has $e = 3$. Let $(a, b)$ be an affine point. The index is the order of $y - b$ at $(a, b)$. The tangent line is $2b(y - b) = (3a^2 - 1)(x - a)$. If $3a^2 \ne 1$, the line $y = b$ is not the tangent line, and $e = 1$.
 
    Let $\operatorname{char} k = 3$. Then $3a^2 - 1 = -1$, and $\infty$ is the only branch point.
 
    Let $\operatorname{char} k \ne 2, 3$. There are two numbers $a$ with $3a^2 = 1$. For them $b^2 = a(a^2 - 1) = -\frac{2}{3}a \ne 0$. So there are four points with $e > 1$, with four different values of $b$. The roots of $x^3 - x - b^2$ have the sum $0$, so the double root $a$ comes with the root $-2a \ne a$, and $e = 2$. The branch points are these four values of $b$ and $\infty$.
-3. The genus of $C$ is $1$, so the left side is $0$. For $x$ the right side is $2 \cdot (-2) + 4 = 0$. For $y$ in characteristic $0$ it is $3 \cdot (-2) + 4 + 2 = 0$. For $y$ in characteristic $3$ it would be $3 \cdot (-2) + 2 = -4$. So the formula is false there.
+2. The genus of $C$ is $1$, so the left side is $0$. In characteristic $0$ the right side is $3 \cdot (-2) + 4 + 2 = 0$. In characteristic $3$ it would be $3 \cdot (-2) + 2 = -4$. So the formula is false there.
 :::
 
 ::: solution exr:cdiv-bound
@@ -146,7 +145,7 @@ $$ y^2 = c \, x^3 + \text{a combination of } xy, x^2, y, x, 1 \qquad \text{with 
 :::
 
 ::: solution exr:cdiv-cubic-classes
-1. *Injective.* If $p - O \sim q - O$, then $p \sim q$, and $p = q$ by @exr:cdiv-inequivalent. *Surjective.* Let $E$ have degree $0$. The degree of $E + O$ is $1 \ge 2g - 1$, so $l(E + O) = 1$. So $E + O$ is equivalent to an effective divisor of degree $1$, a point $p$, and $E \sim p - O$. The bijection carries the group structure of $\operatorname{Cl}^0(C)$ to $C$, and $O$ corresponds to the class $0$.
+1. *Injective.* If $p - O \sim q - O$, then $p \sim q$, and $p = q$ by @cor:cdiv-one-pole, since $C$ has genus $1$. *Surjective.* Let $E$ have degree $0$. The degree of $E + O$ is $1 \ge 2g - 1$, so $l(E + O) = 1$. So $E + O$ is equivalent to an effective divisor of degree $1$, a point $p$, and $E \sim p - O$. The bijection carries the group structure of $\operatorname{Cl}^0(C)$ to $C$, and $O$ corresponds to the class $0$.
 2. We have $p + q + r = 0$ in the group if and only if $p + q + r - 3O \sim 0$ as divisors, that is, if and only if the divisor $E = p + q + r$ is equivalent to $H = 3O$. A line section is equivalent to $H$. Conversely, let $E \sim H$. Then $E = \operatorname{div} f + H$ with $f \in L(H)$. By step 1 in the proof of @thm:cdiv-plane-genus $f = L/L_0$ with linear forms $L$ and $L_0$, where $\operatorname{div} L_0 = H$. So $E = \operatorname{div} L$ is a line section.
 3. The line at infinity gives $3O$, so part 2 applies. For $p = (a, b)$ the vertical line $x = a$ gives $\operatorname{div}(x - az) = (a, b) + (a, -b) + O$. So $-(a, b) = (a, -b)$. And $p + p = 0$ means $p = -p$. This holds for $p = O$ and for $b = 0$. The four points are $O$, $(0, 0)$, $(1, 0)$ and $(-1, 0)$.
 :::

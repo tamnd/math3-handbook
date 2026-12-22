@@ -39,7 +39,7 @@ For odd degree we found this number in Section 8.5 by counting monomials.
 :::
 
 ::: figure fig:cdiv-hurwitz {fig=g7-cdiv-hurwitz width=0.9}
-The real points of $y^2 = x(x^2 - 1)(x^2 - 4)$ over the line. Six fibres have one point: those over the five roots and the one over $\infty$. Over some intervals no real points are drawn. Over $k$ every other fibre has exactly two points.
+The real points of $y^2 = x(x^2 - 1)(x^2 - 4)$ over the line. Six fibres have one point: those over the five roots and the one over $\infty$. Over some intervals there are no real points. Over $k$ every other fibre has exactly two points.
 :::
 
 ::: example ex:cdiv-fermat-covering (Fermat curves)

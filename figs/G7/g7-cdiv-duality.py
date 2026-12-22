@@ -13,7 +13,7 @@ assert TOP - (G - 1) == G - 1 and A + B == TOP
 assert all((d < 0) == (TOP - d > TOP) for d in range(A, B + 1))
 
 ALT = ("An axis of degrees from -4 to 10 with marks at 0, 3 and 6. Arcs join the degrees -2 and 8 and the degrees 1 and 5, "
-       "symmetric about 3. To the left of 0 the dimension l(D) is 0, and to the right of 6 it is the degree minus 3.")
+       "symmetric about 3. To the left of 0 the dimension l(D) is 0, and to the right of 6 the dimension l(K - D) is 0.")
 
 
 @figure("g7-cdiv-duality", size=(WIDE * 0.95, 1.75), alt=ALT, aspect="auto")

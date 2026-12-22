@@ -36,7 +36,7 @@ $$ \operatorname{ord}_p(\varphi^*f) = e_p \cdot \operatorname{ord}_{\varphi(p)} 
 Look at the polynomial $t^3 - 3t$ as a morphism $\mathbb{P}^1 \to \mathbb{P}^1$ in @fig:cdiv-fibres. A fibre has three points in general. Over $2$ and over $\infty$ there are fewer points, but the ramification indices still add up to $3$.
 
 ::: figure fig:cdiv-fibres {fig=g7-cdiv-fibres width=0.85}
-Four fibres of $\varphi(t) = t^3 - 3t$, with $\operatorname{char} k \ne 2, 3$. The numbers are the ramification indices. For example $t^3 - 3t - 2 = (t + 1)^2(t - 2)$. Every fibre has the sum $3$.
+Four fibres of $\varphi(t) = t^3 - 3t$, with $\operatorname{char} k \ne 2, 3$. The large numbers are the ramification indices, and the small ones are the values of $t$. For example $t^3 - 3t - 2 = (t + 1)^2(t - 2)$. Every fibre has the sum $3$.
 :::
 
 ::: theorem thm:cdiv-degree (Points in the fibres)
@@ -83,14 +83,14 @@ This answers the opening question at every point of the cubic. For $\operatornam
 
 Let $C \subseteq \mathbb{P}^n$, and let $G$ be a form of degree $e$ that does not vanish on all of $C$. At $p \in C$ we choose a linear form $L$ with $L(p) \ne 0$ and put $\operatorname{ord}_p G = \operatorname{ord}_p(G/L^e)$. This does not depend on $L$. For a smooth plane curve both the order of a function and the order of a form are those of Chapter 6 (@def:pcrv-order). The *divisor of a form* is $\operatorname{div} G = \sum_p (\operatorname{ord}_p G) \, p$. It is effective. If $G$ and $G'$ have the same degree, then
 $$ \operatorname{div} G - \operatorname{div} G' = \operatorname{div}(G/G') . $$ {#eq:cdiv-form-quotient}
-So the degree of $\operatorname{div} G$ depends only on $e$. We write $H$ for the divisor of a linear form and call it a *hyperplane section*, or a line section if $n = 2$. Then $\deg \operatorname{div} G = e \cdot \deg H$. For a smooth plane curve $C = V(F)$ of degree $d$ the order of $G$ at $p$ is the intersection number $i_p(F, G)$. The theorem of Bézout (@thm:bzt-bezout) gives $\deg \operatorname{div} G = de$. In particular a line section of a smooth plane curve has degree $d$. In @fig:cdiv-divisor-line this gives the divisors of two functions.
+So the degree of $\operatorname{div} G$ depends only on $e$. We write $H$ for the divisor of a linear form and call it a *hyperplane section*, or a line section if $n = 2$. Then $\deg \operatorname{div} G = e \cdot \deg H$. For a smooth plane curve $C = V(F)$ of degree $d$ the order of $G$ at $p$ is the intersection number $i_p(F, G)$ (@prop:bzt-order). The theorem of Bézout (@thm:bzt-bezout) gives $\deg \operatorname{div} G = de$. In particular a line section of a smooth plane curve has degree $d$. In @fig:cdiv-divisor-line this gives the divisors of two functions.
 
 ::: figure fig:cdiv-divisor-line {fig=g7-cdiv-divisor-line width=0.95}
 Three lines on the cubic $y^2 = x^3 - x$. The line $L$ meets it in $p$, $q$ and $r$. The line $T$ is the tangent at $p$, and it meets the curve again in $s$. The vertical line $M$ goes through $r$, $r'$ and the point $O$ at infinity. So $\operatorname{div}(L/M) = p + q - r' - O$ and $\operatorname{div}(T/L) = p + s - q - r$.
 :::
 
-On this cubic the line at infinity gives $3O$. So the affine equation $l(x, y) = 0$ of a line through $p$, $q$ and $r$ is a function with
-$$ \operatorname{div} l = p + q + r - 3 \, O . $$ {#eq:cdiv-three-points}
+On this cubic the line at infinity gives $3O$. So the affine equation $\lambda(x, y) = 0$ of a line through $p$, $q$ and $r$ is a function with
+$$ \operatorname{div} \lambda = p + q + r - 3 \, O . $$ {#eq:cdiv-three-points}
 
 ## Classes of divisors
 
@@ -161,6 +161,6 @@ For $y - x$ on $y^2 = x^3 - x$ over $\mathbb{F}_7$ the program finds order $1$ a
 
 ::: check chk:cdiv-degree
 1. The function $x^2$ on $y^2 = x^3 - x$ gives a morphism to $\mathbb{P}^1$. What is its degree, and what are the ramification indices over $0$?
-2. Let $p$ and $q$ be points on $y^2 = x^3 - x$ with the same $x$. Show that $p + q \sim 2O$.
+2. Let $p = (a, b)$ and $q = (a, -b)$ be points on $y^2 = x^3 - x$. Show that $p + q \sim 2O$.
 3. Can a curve $C$ with $\operatorname{Cl}^0(C) \ne 0$ have a function whose only pole is one point of order $2$?
 :::

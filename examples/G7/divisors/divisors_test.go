@@ -179,5 +179,13 @@ func TestCounts(t *testing.T) {
 	if total != 13*12 || sum != 14*total {
 		t.Errorf("total %d, sum %d, table %v", total, sum, got)
 	}
-	t.Log(got)
+	want := map[int]int{7: 2, 8: 9, 9: 8, 10: 15, 11: 6, 12: 20, 13: 12, 14: 12, 15: 12, 16: 20, 17: 6, 18: 15, 19: 8, 20: 9, 21: 2}
+	if len(got) != len(want) {
+		t.Errorf("%d numbers of points, want %d", len(got), len(want))
+	}
+	for n, m := range want {
+		if got[n] != m {
+			t.Errorf("%d curves with %d points, want %d", got[n], n, m)
+		}
+	}
 }

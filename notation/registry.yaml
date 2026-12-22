@@ -2982,7 +2982,7 @@ symbols:
       - scope: N9/07-separation-eigenfunctions
         meaning: the eigenfunction for the Dirichlet eigenvalue number k, with norm 1, as \varphi_k
       - scope: G7/08-divisors-riemann-roch
-        meaning: the map of a curve to a projective space given by a basis of L(D), as varphi_D
+        meaning: the map of a curve to a projective space given by a basis of L(D), as \varphi_D
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
