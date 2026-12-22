@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.2pt" height="148.23pt" viewBox="0 0 378.2 148.23">
 <!-- figure p4-bpth-modulus from figs/P4/p4-bpth-modulus.py, function modulus; fig:bpth-modulus -->
-<metadata id="m3-figure">{"name": "p4-bpth-modulus", "source": "figs/P4/p4-bpth-modulus.py", "function": "modulus", "labels": ["fig:bpth-modulus"], "sha256": "c317e6061c003498ec450ed30a20a0899ac1506ed660d97aed7cf8d1c2c445fd", "alt": "Two panels of dots for five paths against j from 2 to 20. In the first one the dots lie near a dashed curve that rises from about 1.7 to 5.3. In the second one the quotients are spread between 0.7 and 1.9 at j = 2, and they come close to the level 1 as j grows, with a spread of about 0.2 at j = 20."}</metadata>
+<metadata id="m3-figure">{"name": "p4-bpth-modulus", "source": "figs/P4/p4-bpth-modulus.py", "function": "modulus", "labels": ["fig:bpth-modulus"], "sha256": "1e25c3a16d488118a791106f4438f66505812d6e0fb49faf66bf19cd9e34e42e", "alt": "Two panels of dots for five paths against j from 2 to 20. In the first one the dots lie near a dashed curve that rises from 0 at j = 0 to 5.3 at j = 20. In the second one the quotients are spread between 0.7 and 1.9 at j = 2, and they come close to the level 1 as j grows, with a spread of about 0.2 at j = 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

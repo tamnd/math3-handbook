@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.18pt" height="146.81pt" viewBox="0 0 386.18 146.81">
 <!-- figure p4-bpth-lil from figs/P4/p4-bpth-lil.py, function lil; fig:bpth-lil -->
-<metadata id="m3-figure">{"name": "p4-bpth-lil", "source": "figs/P4/p4-bpth-lil.py", "function": "lil", "labels": ["fig:bpth-lil"], "sha256": "6fc116b1d49592e9a9d4b1ae7fa08360edd761ffc6df6fe2f068c2bf8c4bdb9d", "alt": "Two panels. In the first one a ragged path stays between two dashed curves that open to the right like a parabola. In the second one the quotient moves between -1.4 and 1.2 on a logarithmic clock. It passes the dashed levels 1 and -1 in some places, and to the right it fills a band between them."}</metadata>
+<metadata id="m3-figure">{"name": "p4-bpth-lil", "source": "figs/P4/p4-bpth-lil.py", "function": "lil", "labels": ["fig:bpth-lil"], "sha256": "18e2728b8cd4f278d523437b608217bb31d2c1b80ed4b08a8e2cadc09540e947", "alt": "Two panels. In the first one a ragged path lies between two dashed curves that open to the right like a parabola, except near the left end. In the second one the quotient moves between -1.4 and 1.2 on a logarithmic clock. It passes the dashed levels 1 and -1 in some places, and to the right it fills a band between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
