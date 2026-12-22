@@ -1658,6 +1658,8 @@ symbols:
         scope: N3
       - scope: A7/08-completion-artin-rees
         meaning: the ring of the p-adic integers, the completion of Z at (p)
+      - scope: T2/11-p-adic-numbers
+        meaning: the ring of the p-adic integers, the closed unit ball of Q_p
   - latex: '. \preceq .'
     meaning: a is below b in a partial order
     concept: partial-order
@@ -2398,6 +2400,8 @@ symbols:
         meaning: the covariance function K_H of fractional Brownian motion with the Hurst index H
       - scope: P4/12-continuous-martingales
         meaning: 'the number of the round trips that are complete by the time t, as K_t'
+      - scope: T2/11-p-adic-numbers
+        meaning: the completion of a number field K at a prime p of K, a finite extension of Q_p
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -3746,6 +3750,8 @@ symbols:
     concept: torsion-subgroup
     volume: A3
     local:
+      - scope: G7/05-tangent-spaces-of-varieties
+        meaning: the Taylor series of a function f in local parameters at a smooth point of a variety, as T(f)
       - scope: D11/08-colouring-tiling
         meaning: the number of domino tilings of the board of m rows and n columns
       - scope: D3/10-graphs-and-matrices
@@ -5440,6 +5446,8 @@ symbols:
     local:
       - meaning: the dual of a normed space X, the space of the bounded linear functionals on X with the operator norm
         scope: N7
+      - scope: G7
+        meaning: the dual variety of an irreducible projective variety X, the closure of the set of its tangent hyperplanes
   # P2 Statistics, Chapter 10
   - latex: 'S_{xx}'
     meaning: the sum of the squared deviations of the x values from their mean
@@ -8175,6 +8183,9 @@ symbols:
     meaning: the order of discriminant D, or the ring of integers O_K of a field K
     concept: imaginary-quadratic-order
     volume: T4
+    local:
+      - scope: T2/11-p-adic-numbers
+        meaning: the closed unit ball of the completion of a number field K at a prime p, the integral closure of Z_p in it
   - latex: '[., ., .]'
     meaning: the binary quadratic form a x^2 + b x y + c y^2
     concept: binary-quadratic-form
@@ -10750,6 +10761,31 @@ symbols:
     meaning: the homogenization of a polynomial f, a form with one more variable x_0
     concept: homogenization
     volume: G7
+  # G7 Algebraic Varieties, Chapter 5
+  - latex: 'T_pX'
+    meaning: the Zariski tangent space of a variety X at a point p, the vectors killed by the linear parts of the equations of X
+    concept: zariski-tangent-space
+    volume: G7
+  - latex: 'd_p\varphi'
+    meaning: the differential of a morphism phi at a point p, a linear map of Zariski tangent spaces; for a polynomial f, d_p f is its linear part at p
+    concept: differential-of-morphism
+    volume: G7
+  - latex: '\dim_p X'
+    meaning: the dimension of a variety X at a point p, the largest dimension of a component through p
+    concept: smooth-point-variety
+    volume: G7
+  - latex: '\operatorname{Sing} X'
+    meaning: the singular locus of a variety X, the set of its singular points
+    concept: singular-locus
+    volume: G7
+  - latex: '\mathbb{T}_pX'
+    meaning: the projective tangent space of a projective variety X at p, a linear subspace of the ambient projective space
+    concept: projective-tangent-space
+    volume: G7
+  - latex: '\check{\mathbb{P}}^n'
+    meaning: the dual projective space, whose points are the hyperplanes of projective n-space
+    concept: dual-variety
+    volume: G7
   # A7 Commutative Algebra, Chapter 11
   - latex: '\operatorname{edim} .'
     meaning: the embedding dimension of a Noetherian local ring A, the dimension of m/m^2 over the residue field
@@ -10958,4 +10994,13 @@ symbols:
   - latex: '\zeta_{.}'
     meaning: the root of unity e^{2 pi i/n}, as \zeta_n
     concept: cyclotomic-integer
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 11
+  - latex: '|x|_\infty'
+    meaning: the usual absolute value of a rational number x, beside the p-adic ones
+    concept: place-of-number-field
+    volume: T2
+  - latex: '|x|_{\mathfrak{p}}'
+    meaning: the absolute value of a number field that belongs to a prime p of K, the norm of p to the power -v_p(x)
+    concept: place-of-number-field
     volume: T2
