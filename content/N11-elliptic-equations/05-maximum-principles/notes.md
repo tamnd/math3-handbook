@@ -16,6 +16,6 @@ How large may the drift be? For $n \ge 3$ the condition $b \in L^\infty$ in @thm
 
 ## Other books
 
-[@gilbargtrudinger2001, Chapter 3] is the standard text for operators in nondivergence form. It has the gradient bound of @exr:emx-cube. [@gilbargtrudinger2001, Section 8.1] has the principle for weak solutions with the same test function. [@evans2010, Section 6.4] proves the weak and the strong principle in a few pages, and Sections 9.3 and 9.5 there have the iteration and moving planes. [@hanlin2011, Chapter 2] adds many a priori bounds, and the versions for thin and small domains.
+[@gilbargtrudinger2001, Chapter 3] is the standard text for operators in nondivergence form. It has the gradient bound of @exr:emx-cube. The principle for weak solutions, with the same test function, is in [@gilbargtrudinger2001, Section 8.1]. The weak and the strong principle fill a few pages in [@evans2010, Section 6.4], and Sections 9.3 and 9.5 there have the iteration and moving planes. The book of Han and Lin [@hanlin2011, Chapter 2] adds many a priori bounds, and the versions for thin and small domains.
 
 Mathlib has the maximum modulus principle for holomorphic functions and the second derivative test for functions of one variable [@mathlib2026]. At the time of writing we found no maximum principle for elliptic operators there. @exr:emx-lean-maximum is a first step.
