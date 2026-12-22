@@ -77,6 +77,31 @@ func TestLAChain(t *testing.T) {
 	near(t, "mean complete dry spell", Mean(dry), 7.17, 0.005)
 	near(t, "mean complete wet spell", Mean(wetS), 1.97, 0.005)
 
+	// The gaps between two wet days of the same winter with no wet day between them (Section 2.3).
+	var gaps []int
+	for _, w := range ws {
+		last := -1
+		for i, x := range w {
+			if x == 1 {
+				if last >= 0 {
+					gaps = append(gaps, i-last)
+				}
+				last = i
+			}
+		}
+	}
+	ones := 0
+	for _, g := range gaps {
+		if g == 1 {
+			ones++
+		}
+	}
+	if len(gaps) != 506 || ones != 265 {
+		t.Errorf("wet gaps: %d, of which %d of one day", len(gaps), ones)
+	}
+	near(t, "fraction of one-day gaps", float64(ones)/float64(len(gaps)), 0.524, 0.0005)
+	near(t, "mean gap", Mean(gaps), 4.42, 0.005)
+
 	// The forecast: P^n(wet, wet) and P^n(dry, wet) after one and seven days.
 	p7 := TwoStatePower(a, b, 7)
 	near(t, "P^7(wet, wet)", p7[1][1], 0.2011, 0.00005)

@@ -34,7 +34,7 @@ Let $P$ be the reflected walk @eq:cmc-reflected-walk.
 3. Deduce that for $p = \frac12$ the reflected walk is recurrent, and that the counting measure is invariant. Show that it is null recurrent.
 :::
 
-::: exercise exr:cmc-ehrenfest {level=2}
+::: exercise exr:cmc-ehrenfest {level=3 source=ehrenfest1907}
 In the Ehrenfest chain with $N$ balls, the state is the number of balls in the first urn. At each step one of the $N$ balls is chosen uniformly and moved to the other urn. Its stationary law is $\pi(k) = \binom{N}{k} 2^{-N}$ (P1, @ex:markov-ehrenfest-stationary).
 
 1. Find the mean return time to $N$ and to $N/2$, for $N$ even.
@@ -43,7 +43,7 @@ In the Ehrenfest chain with $N$ balls, the state is the number of balls in the f
 :::
 
 ::: exercise exr:cmc-dry-counter {level=2}
-Let $(X_n)$ be the rain chain, and let $Z_n$ be the number of dry days since the last wet day, with $Z_n = 0$ when the day $n$ is wet.
+Let $(X_n)$ be the rain chain with a wet start, $X_0 = 1$, and let $Z_n$ be the number of dry days since the last wet day, with $Z_n = 0$ when the day $n$ is wet.
 
 1. Show that $(Z_n)$ is a Markov chain on $\mathbb{N}$, with $P(0, 0) = 1 - b$, $P(0, 1) = b$, $P(k, 0) = a$ and $P(k, k + 1) = 1 - a$ for $k \ge 1$.
 2. Find its stationary law, and check that $\pi(0) = 269/1343$.
@@ -76,7 +76,7 @@ Let $P$ be irreducible and positive recurrent on $S$ with stationary law $\pi$, 
 1. Show that $Y_k = (X_k, X_{k+1})$ is an irreducible chain on $S_2$, with the stationary law $\pi_2(x, y) = \pi(x) P(x, y)$.
 2. Deduce that $\frac1n \sum_{k < n} g(X_k, X_{k+1}) \to \sum_{x, y} \pi(x) P(x, y) \, g(x, y)$ almost surely for each bounded $g$, from each start.
 3. Let $N_n(x, y)$ count the steps $k < n$ from $x$ to $y$, and $N_n(x) = \sum_y N_n(x, y)$. Show that $N_n(x, y) / N_n(x) \to P(x, y)$. Explain why this justifies the estimates $a$ and $b$ of @sec:cmc-opening.
-4. For the rain chain, compare $\pi_2(0, 0)$ with the fraction of dry pairs among the $2678$ pairs of the record.
+4. For the rain chain, compare $\pi_2(0, 0)$ with the fraction of dry pairs among the $2678$ pairs of the record. Why is this agreement no test of the model?
 :::
 
 ::: exercise exr:cmc-birth-death-recurrence {level=3}
@@ -95,6 +95,7 @@ Let $X^1, X^2, X^3$ be independent simple random walks on $\mathbb{Z}$ from $0$,
 2. Use @eq:cmc-srw-tail to show that the chain is recurrent on its class.
 3. Show that $(X^1_n, X^2_n, X^3_n)$ is transient.
 4. The pair chain is not irreducible on $\mathbb{Z}^2$. Find the class of $(0, 0)$.
+5. Show that the pair chain on this class is irreducible and null recurrent, but that the product chain of two independent copies of it is transient. So the product of two null recurrent chains can be transient.
 :::
 
 ::: exercise exr:cmc-ratio-limit {level=3}
@@ -106,11 +107,15 @@ Let $P$ be irreducible and recurrent, positive or null, and fix $x$. Let $V_y(n)
 :::
 
 ::: exercise exr:cmc-doeblin1938 {level=4 source=doeblin1938}
-Doeblin's paper of 1938 proves the convergence of a finite chain by running two copies of it. Find the argument in the paper. How are the two copies run, and when do they join? Compare it with the proof of @thm:cmc-convergence, and say which step needs a finite state space in his version.
+The coupling argument for finite chains is usually credited to Doeblin [@doeblin1938]. Let $P$ be a chain on a finite set with the stationary law $\pi$, and suppose that some power $P^m$ has all its entries positive. Run two copies of the chain independently, one from $x$ and one from $\pi$, until they first meet, and then together. Prove that $d_{TV}(P^n(x, \cdot), \pi) \le (1 - \varepsilon)^{\lfloor n/m \rfloor}$ for some $\varepsilon > 0$. Which step of the proof needs a finite state space, and what does the proof of @thm:cmc-convergence use in its place?
 :::
 
 ::: exercise exr:cmc-kac1947 {level=4 source=kac1947}
-Kac's paper of 1947 proves that the mean return time to a set is the reciprocal of its probability. State his result, and check what he assumes about the process. Compare it with @eq:cmc-kac. Then find his discussion of the Ehrenfest model, and compare his numbers with @exr:cmc-ehrenfest.
+The formula of this exercise is due to Kac [@kac1947]. Let $X_0, X_1, \ldots$ be a stationary sequence with values in a countable set $S$, and let $A \subseteq S$ with $\mathbb{P}(X_0 \in A) > 0$. Suppose that almost every path visits $A$. Let $r = \min\{n \ge 1 : X_n \in A\}$.
+
+1. Prove that $\mathbb{E}[r \mid X_0 \in A] = 1/\mathbb{P}(X_0 \in A)$. Use $b_n = \mathbb{P}(X_0 \notin A, \ldots, X_{n-1} \notin A)$.
+2. Show that the formula fails without the assumption that almost every path visits $A$. Use a fair mixture of the constant sequences $0$ and $1$, with $A = \{1\}$.
+3. Deduce @eq:cmc-kac, and apply the formula to @exr:cmc-ehrenfest.
 :::
 
 ::: exercise exr:cmc-winters-compute {level=2 compute=true}

@@ -35,13 +35,13 @@ $$ d_{TV}(\mu P^n, \pi) \le \mathbb{P}(Z_n \ne Y_n) \le \mathbb{P}(T > n) \to 0 
 With $\mu = \delta_x$, $|P^n(x, y) - \pi(y)| \le d_{TV}(\delta_x P^n, \pi)$.
 :::
 
-This is the proof of P1 with one more step: on a finite set the pair meets because the product chain is finite, and here it meets because the product chain is positive recurrent. The coupling in the proof is the one of Doeblin [@doeblin1938]. @fig:cmc-coupling runs it for the reflected walk. The theorem gives no rate. On a finite set P1 found the rate $C \alpha^n$. On a countable set the rate depends on the tail of $T$, and P4, Chapter 4 studies it.
+This is the proof of P1 with one more step: on a finite set the pair meets because the product chain is finite, and here it meets because the product chain is positive recurrent. This kind of coupling is usually credited to Doeblin [@doeblin1938]. @fig:cmc-coupling runs it for the reflected walk. The theorem gives no rate. On a finite set P1 found the rate $C \alpha^n$. On a countable set the rate depends on the tail of $T$, and Chapter 4 of this book studies it.
 
 ::: figure fig:cmc-coupling {fig=p4-cmc-coupling width=1.0}
 The coupling of the proof for the reflected walk with $p = 0.4$, from numpy seed $4$. The copy $X$ starts at $0$ and the copy $Y$ at $8$. They move independently until they first meet, at the time $T = 33$ in the state $1$. After $T$ the path $Z$ follows $Y$, which here moves with $X$.
 :::
 
-For a chain that is not positive recurrent, the transient case of the proof of @thm:cmc-positive-recurrence gives $P^n(x, y) \to 0$. The same limit holds for null recurrent chains, but the proof is harder, since the product of two null recurrent chains can be transient [@norris1997, Section 1.8]. @prop:cmc-null-fraction gives the weaker statement that the averages of $P^k(x, y)$ over $k < n$ tend to $0$.
+For a chain that is not positive recurrent, the transient case of the proof of @thm:cmc-positive-recurrence gives $P^n(x, y) \to 0$. The same limit holds for null recurrent chains. We do not prove it here, and refer to [@norris1997, Theorem 1.8.5]. The proof of @thm:cmc-convergence does not carry over, since the product of two null recurrent chains can be transient (@exr:cmc-product-walks). @prop:cmc-null-fraction gives the weaker statement that the averages of $P^k(x, y)$ over $k < n$ tend to $0$.
 
 ::: example ex:cmc-rain-forecast (How far ahead does today's weather matter?)
 For the rain chain, P1 found $P^n$ in a closed form for each two-state chain. With $\lambda = 1 - a - b \approx 0.3748$,

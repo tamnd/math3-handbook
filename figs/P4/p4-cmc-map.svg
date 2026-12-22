@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.09pt" height="150.82pt" viewBox="0 0 372.09 150.82">
 <!-- figure p4-cmc-map from figs/P4/p4-cmc-map.py, function chapter_map; fig:cmc-map -->
-<metadata id="m3-figure">{"name": "p4-cmc-map", "source": "figs/P4/p4-cmc-map.py", "function": "chapter_map", "labels": ["fig:cmc-map"], "sha256": "366fd082550fd7a4b2c5190fe1a6bb5fc027575de7836c1f2bca48267e5a24f0", "alt": "A tree of rounded boxes from left to right. Irreducible splits into transient (sum of P^n(x,x) finite) and recurrent (sum infinite). Recurrent splits into null recurrent (m_x infinite) and positive recurrent (m_x finite), which has the stationary law 1/m_x. Positive recurrent leads by excursions to the ergodic theorem and, when aperiodic, by coupling to the convergence of P^n(x, y) to pi(y)."}</metadata>
+<metadata id="m3-figure">{"name": "p4-cmc-map", "source": "figs/P4/p4-cmc-map.py", "function": "chapter_map", "labels": ["fig:cmc-map"], "sha256": "309188b441ac7daab3688209cdc7861d54e7813ed0ecb6c2544f68fdcc5e282d", "alt": "A tree of rounded boxes from left to right. Irreducible splits into transient (sum of P^n(x,x) finite) and recurrent (sum infinite). Recurrent splits into null recurrent (m_x infinite) and positive recurrent (m_x finite), which has the stationary law 1/m_x. Positive recurrent leads by excursions to the ergodic theorem and, when aperiodic, by coupling to the convergence of P^n(x, y) to pi(y)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -551,45 +551,45 @@
 <use xlink:href="#glyph-3-17" x="361.924" y="143.54"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-13" x="189.462" y="26.752"/>
+<use xlink:href="#glyph-1-13" x="177.359" y="26.752"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="192.996" y="28.213"/>
+<use xlink:href="#glyph-2-2" x="180.893" y="28.213"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="196.176" y="26.752"/>
-<use xlink:href="#glyph-1-14" x="198.653" y="26.752"/>
+<use xlink:href="#glyph-1-2" x="184.073" y="26.752"/>
+<use xlink:href="#glyph-1-14" x="186.55" y="26.752"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="201.929" y="26.752"/>
-<use xlink:href="#glyph-1-12" x="204.406" y="26.752"/>
-<use xlink:href="#glyph-1-14" x="208.058" y="26.752"/>
+<use xlink:href="#glyph-1-5" x="189.826" y="26.752"/>
+<use xlink:href="#glyph-1-12" x="192.303" y="26.752"/>
+<use xlink:href="#glyph-1-14" x="195.955" y="26.752"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-15" x="213.262" y="26.752"/>
+<use xlink:href="#glyph-1-15" x="201.159" y="26.752"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-16" x="221.541" y="26.752"/>
+<use xlink:href="#glyph-1-16" x="209.438" y="26.752"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-13" x="272.909" y="52.315"/>
+<use xlink:href="#glyph-1-13" x="274.266" y="52.315"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="276.443" y="53.776"/>
+<use xlink:href="#glyph-2-2" x="277.8" y="53.776"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="279.623" y="52.315"/>
-<use xlink:href="#glyph-1-14" x="282.1" y="52.315"/>
+<use xlink:href="#glyph-1-2" x="280.98" y="52.315"/>
+<use xlink:href="#glyph-1-14" x="283.457" y="52.315"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="285.376" y="52.315"/>
-<use xlink:href="#glyph-1-12" x="287.853" y="52.315"/>
-<use xlink:href="#glyph-1-14" x="291.505" y="52.315"/>
+<use xlink:href="#glyph-1-5" x="286.734" y="52.315"/>
+<use xlink:href="#glyph-1-12" x="289.21" y="52.315"/>
+<use xlink:href="#glyph-1-14" x="292.863" y="52.315"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-15" x="296.709" y="52.315"/>
+<use xlink:href="#glyph-1-15" x="298.066" y="52.315"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-16" x="304.988" y="52.315"/>
+<use xlink:href="#glyph-1-16" x="306.345" y="52.315"/>
 </g>
 </svg>

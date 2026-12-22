@@ -941,6 +941,7 @@ P3 Chapter 12 (Markov processes) chose these words. The registry gives hạch Ma
 | state space, initial law, stationary law | không gian trạng thái, phân phối ban đầu, phân phối dừng (as P1 Chapter 12) |
 | visit, first visit; return; excursion | thăm, lần thăm đầu tiên (as P1); lần quay lại; chuyến đi |
 | hitting time, first step analysis, harmonic | thời điểm chạm, phân tích bước đầu, điều hòa |
+| first return time (P4 Chapter 2, concept return-time) | thời điểm quay lại đầu tiên; the mean return time is thời gian quay lại trung bình, as P1 and P3 write it. Not thời điểm trở về. The return time of a flow (5.1) stays thời gian quay về |
 | shift (operator), shifted process, coordinate process, path space | phép dịch, quá trình dịch, quá trình tọa độ, không gian quỹ đạo |
 | Chapman-Kolmogorov equation; backward / forward equation | phương trình Chapman-Kolmogorov; phương trình ngược / phương trình xuôi Kolmogorov |
 | matrix exponential, semigroup, explosion, jump times, jump matrix | hàm mũ ma trận, nửa nhóm, sự bùng nổ, các thời điểm nhảy, ma trận nhảy |

@@ -37,7 +37,7 @@ Let $x$ be recurrent, and let $\mathbb{P}_x(\tau_y < \infty) > 0$. Then $\mathbb
 :::
 
 ::: proof
-Let $y \ne x$. Under $\mathbb{P}_x$ all the times $\tau_x^{(k)}$ are finite almost surely. Suppose that $\mathbb{P}_x(\tau_y < \tau_x^+) = 0$. By @eq:cmc-strong-markov at the times $\tau_x^{(k)}$, each excursion between two visits to $x$ then misses $y$ almost surely, and so does the whole path. This contradicts $\mathbb{P}_x(\tau_y < \infty) > 0$. So $\mathbb{P}_x(\tau_y < \tau_x^+) > 0$.
+The case $y = x$ is clear. Let $y \ne x$. Under $\mathbb{P}_x$ all the times $\tau_x^{(k)}$ are finite almost surely. Suppose that $\mathbb{P}_x(\tau_y < \tau_x^+) = 0$. By @eq:cmc-strong-markov at the times $\tau_x^{(k)}$, each excursion between two visits to $x$ then misses $y$ almost surely, and so does the whole path. This contradicts $\mathbb{P}_x(\tau_y < \infty) > 0$. So $\mathbb{P}_x(\tau_y < \tau_x^+) > 0$.
 
 On the event $\{\tau_y < \tau_x^+\}$, which lies in $\mathcal{F}_{\tau_y}$, the path does not come back to $x$ if the path after $\tau_y$ never hits $x$. By @eq:cmc-strong-markov at $\tau_y$, where $X_{\tau_y} = y$,
 $$ 0 = \mathbb{P}_x(\tau_x^+ = \infty) \ge \mathbb{P}_x(\tau_y < \tau_x^+) \, \mathbb{P}_y(\tau_x = \infty) . $$

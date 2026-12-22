@@ -2903,7 +2903,7 @@
     en: hitting time
     vi: thời điểm chạm
   forms:
-    en: [hitting times]
+    en: [hitting times, first passage time, first passage times]
     vi: [các thời điểm chạm]
   home: P4/02-countable-chains/02-cmc-hitting
   prerequisites: [canonical-markov-chain, stopping-time]
@@ -2911,10 +2911,10 @@
 - id: return-time
   term:
     en: first return time
-    vi: thời điểm trở về đầu tiên
+    vi: thời điểm quay lại đầu tiên
   forms:
     en: [first return times, return time, return times]
-    vi: [thời điểm trở về, các thời điểm trở về]
+    vi: [thời điểm quay lại, các thời điểm quay lại, thời gian quay lại]
   home: P4/02-countable-chains/02-cmc-hitting
   prerequisites: [hitting-time, recurrent-state]
 - id: chain-excursion

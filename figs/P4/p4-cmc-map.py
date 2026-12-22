@@ -51,5 +51,5 @@ def chapter_map(c):
         x0, y0, _ = BOX[a]
         x1, y1, _ = BOX[b]
         c.arrow((x0 + W / 2, y0), (x1 - W / 2, y1), width=0.6)
-    c.label((5.4, 0.95), r"V_y(n)/n \to 0", pos="right", size="scriptsize")
-    c.label((8.5, 0.0), r"V_y(n)/n \to 0", pos="right", size="scriptsize")
+    c.label((3.6 + W / 2 + 0.1, 0.95), r"V_y(n)/n \to 0", pos="right", size="scriptsize")
+    c.label((7.2 + W / 2 + 0.1, 0.0), r"V_y(n)/n \to 0", pos="right", size="scriptsize")

@@ -12,7 +12,7 @@ $$ \frac1n \sum_{k=0}^{n-1} f(X_k) \to \pi(f) \quad \mathbb{P}_\mu\text{-almost 
 ::: proof
 First let $f \ge 0$, and let $\mu = \delta_x$ for a fixed state $x$. Let
 $$ Y_k = \sum_{j = \tau_x^{(k-1)}}^{\tau_x^{(k)} - 1} f(X_j) $$
-be the sum of $f$ over the $k$-th excursion from $x$. It is a function of $E_k$, so by @prop:cmc-excursions-iid the $Y_k$ are i.i.d. under $\mathbb{P}_x$. The sum $Y_1$ counts $f(y)$ once for each visit to $y$ in the first excursion, so $\mathbb{E}_x[Y_1] = \sum_y \mu_x(y) f(y)$ by @eq:cmc-excursion-measure. By @thm:cmc-invariant-measure and @eq:cmc-kac, $\mu_x = m_x \pi$, so $\mathbb{E}_x[Y_1] = m_x \pi(f) < \infty$. By the strong law (P3, @thm:slaw-kolmogorov), $(Y_1 + \cdots + Y_k)/k \to m_x \pi(f)$ almost surely.
+be the sum of $f$ over the $k$-th excursion from $x$. It is a function of $E_k$, so by @prop:cmc-excursions-iid the $Y_k$ are i.i.d. under $\mathbb{P}_x$. The sum $Y_1$ counts $f(y)$ once for each visit to $y$ in the first excursion, so $\mathbb{E}_x[Y_1] = \sum_y \mu_x(y) f(y)$ by @eq:cmc-excursion-measure. By @thm:cmc-invariant-measure and @eq:cmc-kac, $\mu_x = m_x \pi$, so $\mathbb{E}_x[Y_1] = m_x \pi(f) < \infty$. By the strong law for i.i.d. variables with a finite mean (P3, @prop:slaw-iid-truncation), $(Y_1 + \cdots + Y_k)/k \to m_x \pi(f)$ almost surely.
 
 Let $N = V_x(n)$ be the number of visits to $x$ before the time $n$. The times $0, \ldots, n - 1$ contain the first $N - 1$ excursions and lie in the first $N$. Since $f \ge 0$,
 $$ \sum_{k=1}^{N-1} Y_k \le \sum_{j=0}^{n-1} f(X_j) \le \sum_{k=1}^{N} Y_k . $$
@@ -27,7 +27,7 @@ This is the **ergodic theorem for Markov chains**. The proof does not use the pe
 $$ \frac1n \sum_{k=0}^{n-1} P^k(x, y) \to \pi(y) \quad \text{for all } x, y \in S . $$ {#eq:cmc-cesaro}
 
 ::: example ex:cmc-rain-ergodic (What the rain chain predicts)
-For the rain chain @eq:cmc-rain-chain, @thm:cmc-ergodic with $f = \mathbf{1}_{\{1\}}$ says that the fraction of wet days tends to $\pi(1) = 269/1343 \approx 0.2003$, from a wet start and from a dry start. The $10^6$ simulated days of @ex:cmc-rain-spells have the fraction $0.1998$. The record has $536$ wet days out of $2708$, a fraction of $0.1979$. The theorem is about the model, and the record is not a path of the model. It is $30$ winters of about $90$ days, each with its own start. So the agreement of $0.1979$ with $0.2003$ is a check of the model, not a consequence of the theorem. The same theorem for functions of two consecutive states justifies the estimates $a$ and $b$ of @sec:cmc-opening (@exr:cmc-pairs).
+For the rain chain @eq:cmc-rain-chain, @thm:cmc-ergodic with $f = \mathbf{1}_{\{1\}}$ says that the fraction of wet days tends to $\pi(1) = 269/1343 \approx 0.2003$, from a wet start and from a dry start. The $10^6$ simulated days of @ex:cmc-rain-spells have the fraction $0.1998$. The record has $536$ wet days out of $2708$, a fraction of $0.1979$. The theorem is about the model, and the record is not a path of the model. It is $30$ winters of about $90$ days, each with its own start. The agreement of $0.1979$ with $0.2003$ does not test the model either, since $a$ and $b$ were fitted to the same days. The lengths of the spells test it (@exr:cmc-winters-compute). The same theorem for functions of two consecutive states justifies the estimates $a$ and $b$ of @sec:cmc-opening (@exr:cmc-pairs).
 :::
 
 For the reflected walk with $p = 0.4$ and $f(x) = x$, the mean under $\pi(k) = \frac13 (\frac23)^k$ is $\pi(f) = \sum_k k \, \pi(k) = 2$. @fig:cmc-ergodic draws the running averages of five paths from different starts. The path of $10^6$ steps from $0$ of the index of this chapter has the average $1.980$.
@@ -37,7 +37,7 @@ The running averages $\frac1n (X_0 + \cdots + X_{n-1})$ of the reflected walk wi
 :::
 
 ::: pitfall pit:cmc-slow-start (The limit does not depend on the start, but the speed does)
-From $40$ the reflected walk with $p = 0.4$ needs on average $40/(1 - 2p) = 200$ steps to reach $0$, by Wald's identity, and the expected sum of the $X_k$ over these steps is $4500$. Divided by $n$, this first piece tends to $0$, as the proof shows. But at $n = 1000$ it still adds $4.5$ to the average in the mean, against the limit $2$. Long simulations often drop the first part of each path for this reason. The theorem says nothing about the size of this term at a given $n$.
+From $40$ the reflected walk with $p = 0.4$ needs on average $40/(1 - 2p) = 200$ steps to reach $0$, by Wald's identity, and the expected sum of the $X_k$ over these steps is $4500$. By first step analysis, the mean sum from $h$ is $(5h^2 + 25h)/2$. Divided by $n$, this first piece tends to $0$, as the proof shows. But at $n = 1000$ it still adds $4.5$ to the average in the mean, against the limit $2$. Long simulations often drop the first part of each path for this reason. The theorem says nothing about the size of this term at a given $n$.
 :::
 
 A chain that is not positive recurrent has no stationary law, and it spends a vanishing fraction of the time at each state.

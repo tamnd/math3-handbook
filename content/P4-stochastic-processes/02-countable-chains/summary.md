@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The winter rain at Los Angeles fits a chain on $\{\text{dry}, \text{wet}\}$ with $a = 269/2148$ and $b = \frac12$, and its stationary wet fraction $269/1343$ is close to the record. The reflected walk on $\mathbb{N}$ is transient, null recurrent or positive recurrent as $p$ crosses $\frac12$ (@sec:cmc-opening).
+- The winter rain at Los Angeles fits a chain on $\{\text{dry}, \text{wet}\}$ with $a = 269/2148$ and $b = \frac12$, fitted to the record. Its stationary wet fraction $269/1343$ is close to the record by the fit, and the dry spells of the record are typical for the model. The reflected walk on $\mathbb{N}$ is transient, null recurrent or positive recurrent as $p$ crosses $\frac12$ (@sec:cmc-opening).
 - Hitting times and return times are stopping times, and the strong Markov property restarts the chain at them. A recurrent class is closed (@def:cmc-hitting-time, @def:cmc-return-time, @prop:cmc-recurrent-closed).
 - The returns to a recurrent state cut the path into i.i.d. excursions, and the fraction of the time at $x$ tends to $1/m_x$ (@prop:cmc-excursions-iid, @eq:cmc-visit-fraction).
 - The mean number of visits to $y$ in an excursion from $x$ is an invariant measure, and for a recurrent chain it is the only one up to a factor. A transient chain can have several (@thm:cmc-invariant-measure, @prop:cmc-transient-invariant).

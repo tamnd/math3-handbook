@@ -46,7 +46,7 @@ Let $u_n = P^{2n}(0, 0) = \binom{2n}{n} 4^{-n}$ and $g_n = \mathbb{P}_0(\tau_0^+
 $$ \sum_{n \ge 0} t_n s^n = \frac{1 - G(s)}{1 - s} = (1 - s)^{-1/2} = U(s) , $$
 and the coefficients agree: $t_n = u_n$.
 
-For the bounds write $u_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$. Since $(2k - 1)(2k + 1) \le (2k)^2$, each factor of $u_n^2$ satisfies $\big(\frac{2k - 1}{2k}\big)^2 \le \frac{2k - 1}{2k + 1}$, and the product of the right sides telescopes to $\frac{1}{2n + 1}$. Since $(2k - 1)^2 \ge 2k (2k - 2)$, each factor with $k \ge 2$ is at least $\frac{2k - 2}{2k} = \frac{k - 1}{k}$, and the factor with $k = 1$ is $\frac14$. So $u_n^2 \ge \frac14 \cdot \frac1n$. Finally $m_0 = \sum_{k \ge 0} \mathbb{P}_0(\tau_0^+ > k) \ge \sum_{n \ge 1} \frac{1}{2\sqrt{n}} = \infty$.
+For the bounds write $u_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$. Since $(2k - 1)(2k + 1) \le (2k)^2$, each factor of $u_n^2$ satisfies $\big(\frac{2k - 1}{2k}\big)^2 \le \frac{2k - 1}{2k + 1}$, and the product of the right sides telescopes to $\frac{1}{2n + 1}$. Since $(2k - 1)^2 \ge 2k (2k - 2)$, each factor with $k \ge 2$ is at least $\frac{2k - 2}{2k} = \frac{k - 1}{k}$, and the factor with $k = 1$ is $\frac14$. So $u_n^2 \ge \frac14 \cdot \frac1n$. In particular $\mathbb{P}_0(\tau_0^+ = \infty) = \lim_n t_n = \lim_n u_n = 0$, so $0$ is recurrent. Finally $m_0 = \sum_{k \ge 0} \mathbb{P}_0(\tau_0^+ > k) \ge \sum_{n \ge 1} \frac{1}{2\sqrt{n}} = \infty$.
 :::
 
 Stirling's formula gives $\binom{2n}{n} 4^{-n} \sim 1/\sqrt{\pi n}$ (@fig:cmc-return-tail). So the walk is still away from $0$ after $2n$ steps with the probability about $1/\sqrt{\pi n}$. Half of the excursions are back by the time $2$, but about one in $56$ is still away after $2000$ steps.
@@ -59,7 +59,7 @@ The tail $\mathbb{P}_0(\tau_0^+ > 2n)$ of the return time of the simple random w
 
 A birth and death chain on $\mathbb{N}$ moves at each step by at most $1$. It has
 $$ P(k, k + 1) = p_k , \qquad P(k, k - 1) = q_k , \qquad P(k, k) = 1 - p_k - q_k , $$ {#eq:cmc-birth-death}
-with $q_0 = 0$, $p_k > 0$ for $k \ge 0$ and $q_k > 0$ for $k \ge 1$ (@fig:cmc-birth-death). It is irreducible. The reflected walk @eq:cmc-reflected-walk is the case $p_k = p$, $q_k = 1 - p$. P3 found the stationary laws of the same chains in continuous time (P3, @prop:mkv-birth-death-stationary).
+with $q_0 = 0$, $p_k > 0$ for $k \ge 0$, $q_k > 0$ for $k \ge 1$ and $p_k + q_k \le 1$ for all $k$ (@fig:cmc-birth-death). It is irreducible. The reflected walk @eq:cmc-reflected-walk is the case $p_k = p$, $q_k = 1 - p$. P3 found the stationary laws of the same chains in continuous time (P3, @prop:mkv-birth-death-stationary).
 
 ::: figure fig:cmc-birth-death {fig=p4-cmc-birth-death width=1.0}
 A birth and death chain on $\mathbb{N}$. From $k$ it steps up with the probability $p_k$, down with the probability $q_k$, and stays with the probability $r_k = 1 - p_k - q_k$.

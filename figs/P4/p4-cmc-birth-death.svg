@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="71.52pt" viewBox="0 0 378.1 71.52">
 <!-- figure p4-cmc-birth-death from figs/P4/p4-cmc-birth-death.py, function birth_death; fig:cmc-birth-death -->
-<metadata id="m3-figure">{"name": "p4-cmc-birth-death", "source": "figs/P4/p4-cmc-birth-death.py", "function": "birth_death", "labels": ["fig:cmc-birth-death"], "sha256": "b480af8cd0ef5e4c5e174504ea5fda1c24679a3cd6a653874e8c7b734c778a2b", "alt": "Five circles in a row labelled 0 to 4, then three dots. Between neighbours, an upper arrow to the right is labelled p_k and a lower arrow to the left is labelled q_k. Each circle has a loop above it labelled r_k, the probability to stay."}</metadata>
+<metadata id="m3-figure">{"name": "p4-cmc-birth-death", "source": "figs/P4/p4-cmc-birth-death.py", "function": "birth_death", "labels": ["fig:cmc-birth-death"], "sha256": "46fa9ef900e5d191470c0aba9f683498c2682bbe9a3f0efd8a8c908720d3bb6d", "alt": "Five circles in a row labelled 0 to 4, then three dots. Between neighbours, an upper arrow to the right is labelled p_k and a lower arrow to the left is labelled q_k. The arrows p_4 and q_5 join 4 to the dots. Each circle has a loop above it labelled r_k, the probability to stay."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -43,6 +43,9 @@
 <g id="glyph-2-4">
 <path d="M 2.12 -1.08 L 1.72 -1.08 L 1.72 -2.53 C 1.72 -2.78 1.72 -2.97 1.73 -3.02 L 1.56 -3.02 C 1.53 -3.02 1.5 -2.98 1.48 -2.97 C 1.17 -2.58 0.59 -1.77 0.14 -1.06 C 0.16 -0.98 0.19 -0.86 0.33 -0.86 L 1.34 -0.86 L 1.34 -0.39 C 1.34 -0.17 1.16 -0.17 0.94 -0.16 C 0.91 -0.12 0.91 -0.02 0.94 0.02 C 1.09 0 1.3 0 1.53 0 C 1.72 0 1.91 0 2.06 0.02 C 2.09 -0.02 2.09 -0.12 2.06 -0.16 C 1.83 -0.17 1.72 -0.16 1.72 -0.39 L 1.72 -0.86 L 2.06 -0.86 C 2.12 -0.86 2.2 -0.95 2.2 -1 C 2.2 -1.06 2.19 -1.08 2.12 -1.08 Z M 1.34 -2.52 L 1.34 -1.08 L 0.39 -1.08 C 0.66 -1.48 1 -2.05 1.34 -2.52 Z M 1.34 -2.52 "/>
 </g>
+<g id="glyph-2-5">
+<path d="M 1.58 -0.94 C 1.58 -0.47 1.33 -0.12 1.03 -0.12 C 0.84 -0.12 0.78 -0.25 0.7 -0.34 C 0.64 -0.42 0.56 -0.5 0.45 -0.5 C 0.36 -0.5 0.27 -0.42 0.27 -0.31 C 0.27 -0.11 0.69 0.05 0.97 0.05 C 1.58 0.05 2.02 -0.41 2.02 -1.03 C 2.02 -1.5 1.69 -1.94 1.14 -1.94 C 0.92 -1.94 0.73 -1.89 0.66 -1.86 L 0.75 -2.69 C 0.94 -2.67 1.09 -2.64 1.33 -2.64 C 1.47 -2.64 1.64 -2.66 1.84 -2.67 L 1.92 -3 L 1.89 -3.03 C 1.61 -3 1.34 -2.97 1.08 -2.97 C 0.89 -2.97 0.72 -2.98 0.55 -3 L 0.38 -1.56 C 0.64 -1.67 0.83 -1.69 1 -1.69 C 1.33 -1.69 1.58 -1.47 1.58 -0.94 Z M 1.58 -0.94 "/>
+</g>
 <g id="glyph-3-0">
 <path d="M 1.11 -1.77 C 1.36 -1.77 1.59 -2 1.59 -2.25 C 1.59 -2.5 1.36 -2.73 1.11 -2.73 C 0.86 -2.73 0.62 -2.5 0.62 -2.25 C 0.62 -2 0.86 -1.77 1.11 -1.77 Z M 3.39 -1.77 C 3.64 -1.77 3.86 -2 3.86 -2.25 C 3.86 -2.5 3.64 -2.73 3.39 -2.73 C 3.14 -2.73 2.91 -2.5 2.91 -2.25 C 2.91 -2 3.14 -1.77 3.39 -1.77 Z M 5.64 -1.77 C 5.89 -1.77 6.12 -2 6.12 -2.25 C 6.12 -2.5 5.89 -2.73 5.64 -2.73 C 5.39 -2.73 5.16 -2.5 5.16 -2.25 C 5.16 -2 5.39 -1.77 5.64 -1.77 Z M 5.64 -1.77 "/>
 </g>
@@ -81,6 +84,8 @@
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.544, 0.831, 0.831, -0.544, 282.922, 25.711)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 307.67 -37.79 L 309.35 -37.39 L 310.99 -37.02 L 312.66 -36.68 L 314.34 -36.37 L 315.98 -36.11 L 317.66 -35.89 L 319.3 -35.69 L 320.97 -35.55 L 322.61 -35.43 L 324.29 -35.38 L 325.96 -35.32 L 327.6 -35.32 L 329.28 -35.38 L 330.92 -35.43 L 332.59 -35.55 L 334.24 -35.69 L 335.91 -35.89 L 337.58 -36.11 L 339.22 -36.37 L 340.9 -36.68 L 342.54 -37.02 L 344.22 -37.39 L 343.27 -37.16 " transform="matrix(0.993, 0, 0, -0.993, -0.924, 0.613)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(0.966, 0.233, 0.233, -0.966, 338.454, 37.14)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 345.86 -47.08 L 344.22 -47.51 L 342.54 -47.88 L 340.9 -48.22 L 339.22 -48.5 L 337.58 -48.79 L 335.91 -49.01 L 334.24 -49.18 L 332.59 -49.33 L 330.92 -49.44 L 329.28 -49.52 L 327.6 -49.55 L 325.96 -49.55 L 324.29 -49.52 L 322.61 -49.44 L 320.97 -49.33 L 319.3 -49.18 L 317.66 -49.01 L 315.98 -48.79 L 314.34 -48.5 L 312.66 -48.22 L 310.99 -47.88 L 309.35 -47.51 L 310.26 -47.74 " transform="matrix(0.993, 0, 0, -0.993, -0.924, 0.613)"/>
+<path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 3.44 0 L 0.99 0.89 L 1.81 0 L 0.99 -0.89 Z M 3.44 0 " transform="matrix(-0.963, -0.245, -0.245, 0.963, 308.863, 48.441)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="32.404" y="45.14"/>
 </g>
@@ -179,6 +184,12 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="324.11" y="30.314"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="320.792" y="58.297"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-5" x="323.771" y="59.752"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="360.179" y="44.132"/>
