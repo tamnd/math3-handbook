@@ -6601,6 +6601,8 @@ symbols:
         meaning: the challenger of a security game
       - scope: P4/10-brownian-construction
         meaning: the σ-algebra of the coordinates on C[0, \infty)
+      - scope: N13/03-hilbert-transform
+        meaning: the Carleson operator, the maximal partial sum of a Fourier series
   - latex: '\mathrm{N}_0'
     meaning: the least reducibility candidate, the strongly normalizing terms with no reduction that ends in an abstraction
     concept: reducibility-candidate
@@ -11971,3 +11973,12 @@ symbols:
     meaning: the dual space of H_0^1(U), the bounded linear functionals on it
     concept: negative-sobolev-space
     volume: N11
+  # N13 Harmonic Analysis, Chapter 3
+  - latex: 'N_p'
+    meaning: the norm of the Hilbert transform on the space with exponent p
+    concept: m-riesz-theorem
+    volume: N13
+  - latex: '\tilde f'
+    meaning: the periodic conjugate function of f
+    concept: periodic-conjugate-function
+    volume: N13

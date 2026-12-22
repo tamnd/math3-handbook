@@ -10505,3 +10505,83 @@
   home: N13/02-interpolation-of-operators/08-hip-stein
   prerequisites: [analytic-family-of-operators, riesz-thorin-theorem]
   mathlib: none
+- id: m-riesz-theorem
+  term:
+    en: M. Riesz's theorem
+    vi: định lý M. Riesz
+  forms:
+    en: [theorem of M. Riesz]
+    vi: [định lý của M. Riesz]
+  home: N13/03-hilbert-transform/02-hht-riesz
+  prerequisites: [hilbert-transform, lp-norm]
+  mathlib: none
+- id: truncated-singular-integral
+  term:
+    en: truncated singular integral
+    vi: tích phân kỳ dị bị cắt
+  forms:
+    en: [truncated singular integrals]
+    vi: [các tích phân kỳ dị bị cắt]
+  home: N13/03-hilbert-transform/05-hht-truncations
+  prerequisites: [lp-space]
+  mathlib: none
+- id: maximal-hilbert-transform
+  term:
+    en: maximal Hilbert transform
+    vi: biến đổi Hilbert cực đại
+  forms:
+    en: [maximal Hilbert transforms]
+    vi: [các biến đổi Hilbert cực đại]
+  home: N13/03-hilbert-transform/05-hht-truncations
+  prerequisites: [hilbert-transform, truncated-singular-integral]
+  mathlib: none
+- id: periodic-conjugate-function
+  term:
+    en: periodic conjugate function
+    vi: hàm liên hợp tuần hoàn
+  forms:
+    en: [periodic conjugate functions]
+    vi: [các hàm liên hợp tuần hoàn]
+  home: N13/03-hilbert-transform/06-hht-fourier
+  prerequisites: [fourier-series, hilbert-transform]
+  mathlib: none
+- id: rademacher-menshov-theorem
+  term:
+    en: Rademacher-Menshov theorem
+    vi: định lý Rademacher-Menshov
+  forms:
+    en: [theorem of Rademacher and Menshov]
+    vi: [định lý của Rademacher và Menshov]
+  home: N13/03-hilbert-transform/06-hht-fourier
+  prerequisites: [orthonormal, almost-everywhere]
+  mathlib: none
+- id: carleson-operator
+  term:
+    en: Carleson operator
+    vi: toán tử Carleson
+  forms:
+    en: [Carleson operators]
+    vi: [các toán tử Carleson]
+  home: N13/03-hilbert-transform/06-hht-fourier
+  prerequisites: [partial-sum-fourier]
+  mathlib: none
+- id: carleson-theorem
+  term:
+    en: Carleson's theorem
+    vi: định lý Carleson
+  forms:
+    en: [theorem of Carleson]
+    vi: [định lý của Carleson]
+  home: N13/03-hilbert-transform/06-hht-fourier
+  prerequisites: [carleson-operator, almost-everywhere]
+  mathlib: none
+- id: discrete-hilbert-transform
+  term:
+    en: discrete Hilbert transform
+    vi: biến đổi Hilbert rời rạc
+  forms:
+    en: [discrete Hilbert transforms]
+    vi: [các biến đổi Hilbert rời rạc]
+  home: N13/03-hilbert-transform/08-hht-discrete
+  prerequisites: [hilbert-transform, sequence-space]
+  mathlib: none
