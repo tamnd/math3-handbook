@@ -8,10 +8,10 @@ $$1 + \frac13 + \frac17 + \frac19 - \frac1{11} - \frac1{13} - \frac1{17} - \frac
 
 The denominators are the numbers prime to 10. The sign of $1/n$ depends on $n$ modulo 20, and it is plus in the classes 1, 3, 7 and 9. The first eight terms give 1.308, and the terms with $n < 20000$ give 1.4049. The exact value is $h\pi/\sqrt{20}$, and $\pi/\sqrt{20} = 0.70248...$, so $h = 2$.
 
-The integer $h$ is the class number of the field $\mathbb{Q}(\sqrt{-5})$. It is 1 when unique factorization holds in the ring of integers of the field, and otherwise it counts the ways in which it fails. So a sum of fractions knows how numbers factor in $\mathbb{Z}[\sqrt{-5}]$. In 1839 Dirichlet proved such formulas for quadratic fields, and Dedekind found the formula that holds for every number field. This book builds the objects of that formula one after the other and proves it in Chapter 10. @fig:t2-chapter-graph shows the eleven chapters of the book in four parts and how they depend on each other.
+The integer $h$ is the class number of the field $\mathbb{Q}(\sqrt{-5})$. It is 1 when unique factorization holds in the ring of integers of the field, and otherwise it measures how far it fails. So a sum of fractions knows how numbers factor in $\mathbb{Z}[\sqrt{-5}]$. In 1839 Dirichlet proved such formulas for quadratic fields, and Dedekind found the formula that holds for every number field. This book builds the objects of that formula one after the other and proves it in Chapter 10. @fig:t2-chapter-graph shows the eleven chapters of the book in four parts and how they depend on each other.
 
 ::: figure fig:t2-chapter-graph {fig=t2-front-chapter-graph width=0.95}
-The eleven chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1 to 7 and 10 hold the proof of the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses chapters from which a path of arrows reaches it. A chapter often uses only a few sections of a chapter that it uses, and the reading paths below take this into account. Only the arrows that no other path of arrows gives are drawn.
+The eleven chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1 to 7 and 10 hold the proof of the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. A chapter often uses only a few sections of a chapter that it uses, and the reading paths below take this into account. Only the arrows that no other path of arrows gives are drawn.
 :::
 
 ## Why read it
@@ -24,7 +24,7 @@ The milestone of the book is the analytic class number formula. A number field $
 
 $$\frac{2^{r_1} (2\pi)^{r_2} h R}{w \sqrt{\lvert d \rvert}}.$$
 
-Here $h$ is the class number, $R$ measures the size of the units, $w$ counts the roots of unity in $K$, and $d$ is the discriminant. The numbers $r_1$ and $r_2$ count the ways to put $K$ into the real and the complex numbers.
+Here $h$ is the class number, $R$ measures the size of the units, $w$ counts the roots of unity in $K$, and $d$ is the discriminant. The number $r_1$ counts the ways to put $K$ into the real numbers, and $r_2$ counts the pairs of other ways to put it into the complex numbers.
 
 When you finish the book, you can:
 
@@ -46,14 +46,15 @@ The book is for students in the fourth year of university who have finished T1 E
 You do not need measure theory, topology beyond metric spaces, elliptic curves or the theory of characters of finite groups. You need these parts of earlier books.
 
 - From A7: its path to this book, which is Chapters 1 to 5 and 10. They give the prime spectrum, localization, Noetherian rings, integral extensions and Dedekind domains. Chapters 1 and 2 of this book use only Chapter 5 of A7. Chapter 10 of A7 is needed from Chapter 3 on.
-- From A5: Chapter 1 for the degree, the norm and the trace, and Chapter 4 for separable extensions and the primitive element theorem. You also need Chapters 5 to 7 for finite fields, Galois groups and cyclotomic fields, and Sections 10.1 and 10.4.
+- From A5: Chapter 1 for the degree, the norm and the trace, and Chapter 4 for separable extensions and the primitive element theorem. You also need Chapter 2 for splitting fields, and Chapters 5 to 7 for finite fields, Galois groups and cyclotomic fields. Section 8.4 gives Hilbert's theorem 90. Sections 10.1, 10.4 and 10.5 give the discriminant, reduction modulo a prime and the statement of Chebotarev's theorem.
 - From A4: Chapters 1 to 9. They give ideals and quotients, quadratic rings, unique factorization, irreducible polynomials, and the Smith normal form with stacked bases.
 - From T1: its path to this book, which is Chapters 1 to 4 and 6 to 9. They give congruences, quadratic reciprocity, sums of squares, continued fractions, Pell's equation and first Diophantine equations.
 - From N5: Section 12.6 for the Riemann zeta function, and before it power series, holomorphic functions and residues.
-- From A3: the structure of finite abelian groups in Chapter 5, for Chapter 10.
+- From A3: the structure of finite abelian groups in Chapter 8, for Chapter 10.
+- From A6: Section 3.4 for the statement of Steinitz's theorem, for Section 3.6.
 - From N2 and N3: volumes as integrals, for Chapters 5 and 10, and the completion of a metric space, for Chapter 11.
 
-The closure of this book also holds A1, A2, A6, F1 and N1, and the school volumes except S22. Take the test @sec:t2-are-you-ready first. It takes about 45 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
+The closure of this book also holds A1, A2, F1 and N1, and the school volumes except S22. Take the test @sec:t2-are-you-ready first. It takes about 45 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
 
 ## How a chapter goes
 
@@ -70,7 +71,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, most of them from papers. Every exercise has a solution or a hint at the end of its chapter.
 
-A few theorems are stated without proof, because their proofs need the tools of later books. Chebotarev's density theorem and the functional equation of $\zeta_K(s)$ are two of them. The text marks each of them and says where to find its proof. Six chapters end with a section whose title starts with "Link". It shows where the chapter meets a book outside the closure. These books are G1 Topology, G6 Riemann Surfaces, T4 Elliptic Curves and C9 Cryptography. No later section of this book uses a Link section.
+Some theorems are stated without proof, most of them because their proofs need the tools of later books. Chebotarev's density theorem and the functional equation of $\zeta_K(s)$ are two of them. The text marks each of them and says where to find its proof. Six chapters end with a section whose title starts with "Link". It shows where the chapter meets a book outside the closure. These books are G1 Topology, G6 Riemann Surfaces, T4 Elliptic Curves and C9 Cryptography. No later section of this book uses a Link section.
 
 ## How to read
 
@@ -101,7 +102,7 @@ $\operatorname{Cl}(K)$ is the ideal class group and $h_K$ is its order. $\mu_K$ 
 
 Part I, Chapters 1 and 2, is about the integers of number fields. Chapter 1 defines the ring $\mathcal{O}_K$, puts $K$ into the complex numbers, and proves that $\mathcal{O}_K$ has a basis over $\mathbb{Z}$. Chapter 2 uses the norm, the trace and the discriminant to find such a basis, and to prove that no integer is missing.
 
-Part II, Chapters 3 and 4, is about ideals and primes. Chapter 3 factors ideals into primes, defines the norm of an ideal, and solves two equations with ideal classes. Chapter 4 asks how a prime number factors in a larger ring. It finds the answer from a polynomial modulo $p$, shows which primes ramify, and ends with a proof of quadratic reciprocity by Frobenius elements.
+Part II, Chapters 3 and 4, is about ideals and primes. Chapter 3 factors ideals into primes, defines the norm of an ideal, and uses ideal classes on two equations. Chapter 4 asks how a prime number factors in a larger ring. It finds the answer from a polynomial modulo $p$, shows which primes ramify, and proves quadratic reciprocity by Frobenius elements.
 
 Part III, Chapters 5 to 7, is about lattices, classes and units. Chapter 5 proves Minkowski's theorem on lattice points in convex bodies, and finds a small element in each ideal. Chapter 6 uses it to prove that the class group is finite, and to compute class groups. Chapter 7 proves Dirichlet's theorem on the units, and finds fundamental units.
 
@@ -113,7 +114,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 
 - The milestone: Chapters 1 to 7, then Sections 10.1 to 10.5.
 - Fermat's Last Theorem for regular primes: Chapters 1 to 4, then Sections 9.1 to 9.7.
-- Quadratic fields: Chapters 1 to 4, then Chapter 8, with Sections 10.1 and 10.7 as a second look. These two sections take the class number formula of Section 10.5 and the L-functions of Section 10.6 as given.
+- Quadratic fields: Chapters 1 to 4, then Chapter 8, with Sections 10.1 and 10.7 as a second look. Section 10.7 takes the class number formula of Section 10.5 and the L-functions of Section 10.6 as given.
 - The path to T5 Local Fields: Chapters 1 to 8 and 11.
 - The path to T8 Diophantine Approximation: Chapters 1 to 8 and Sections 11.1 to 11.7.
 - A course of one semester: Chapters 1 to 3, Sections 4.1 to 4.5, and Chapters 5 to 7.
