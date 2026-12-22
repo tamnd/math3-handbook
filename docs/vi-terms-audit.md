@@ -3567,6 +3567,19 @@ G7 Chapter 10 added these words.
 | share (of cases); total positivity | tỉ lệ; tính dương toàn phần |
 | stated (without proof) | chỉ phát biểu |
 
+G7 Chapter 11 added these words.
+
+| English | Vietnamese |
+|---|---|
+| cubic surface; Clebsch diagonal surface; surface of Cayley | mặt bậc ba; mặt chéo Clebsch; mặt Cayley |
+| plane section; residual conic; multiple factor | thiết diện phẳng; đường conic còn lại; nhân tử bội |
+| tritangent plane; Eckardt point; flex tangent | mặt phẳng tiếp xúc tại ba điểm; điểm Eckardt; tiếp tuyến uốn |
+| skew lines; real line | đường thẳng chéo nhau; đường thẳng thực |
+| six points in general position for cubics | sáu điểm ở vị trí tổng quát đối với đường bậc ba |
+| six; ordered six; double-six | bộ sáu; bộ sáu có thứ tự; bộ sáu kép |
+| configuration; pairing (of the four variables) | cấu hình; cách ghép |
+| monodromy group | nhóm đơn đạo |
+
 G7 Chapter 12 added these words.
 
 | English | Vietnamese |
@@ -3658,3 +3671,30 @@ C6 Chapters 1 to 5 chose these words.
 | echo canceling; step (of a learning filter) | khử tiếng vọng; bước |
 | transfer function; region of convergence; minimum phase | hàm truyền; miền hội tụ; pha tối thiểu |
 | resonator; notch filter; all-pass filter | bộ cộng hưởng; bộ lọc chặn dải hẹp; bộ lọc toàn thông |
+
+### 5.27 Schemes (G13)
+
+These words were decided before Chapter 1. They hold for the whole volume.
+
+| English | Vietnamese |
+|---|---|
+| stalk; fibre of a morphism over a point | thớ; thớ. Write "thớ của bó" where both occur |
+| fibre $F(x)$ of a sheaf of modules | thớ thặng dư; the first use says that it is the fibre $F(x)$ |
+| coherent, quasi-coherent sheaf | bó mạch lạc, bó tựa mạch lạc (never nhất quán, which is "consistent") |
+| twisting sheaf; twist; torsion | bó xoắn Serre; phép xoắn; môđun xoắn, phần xoắn |
+| descent; descent datum | phép hạ xuống; dữ liệu hạ xuống. The descent of Fermat stays phép xuống thang |
+| irrelevant ideal | iđêan không liên quan |
+| open, closed immersion of schemes | phép nhúng mở, phép nhúng đóng; one sentence gives the English word. In G4 and G8 an immersion is phép dìm |
+| unit of a ring; unit of an adjunction; unit ideal | phần tử khả nghịch; đơn vị của phép liên hợp; iđêan đơn vị |
+
+### 5.28 Riemannian geometry (G8)
+
+These words were decided before Chapter 1. They hold for the whole volume.
+
+| English | Vietnamese |
+|---|---|
+| flat (connection, torus, manifold, strip) | phẳng. G3 calls the surface case mặt dẹt; G8 says once that it is the same notion |
+| Hessian on a Riemannian manifold | dạng Hesse trên đa tạp Riemann |
+| connection; connected | một liên thông; đa tạp liên thông |
+| metric; section; identity of Bianchi | mêtric; lát cắt; đồng nhất thức Bianchi |
+| submersion; immersion; embedding | phép ngập; phép dìm; phép nhúng |

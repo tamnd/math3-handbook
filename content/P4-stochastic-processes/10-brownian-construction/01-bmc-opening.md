@@ -2,7 +2,7 @@
 title: Paths on finer grids
 ---
 
-The finite-dimensional laws of Brownian motion are simple: $B_0 = 0$, and the increments over disjoint intervals are independent with the laws $N(0, t - s)$ (P3, @prop:brown-increments). So a path on a grid takes one normal variable for each step.
+The finite-dimensional laws of Brownian motion are simple: $B_0 = 0$, and the increments over disjoint intervals are independent with the laws $N(0, t - s)$ (@prop:brown-increments). So a path on a grid takes one normal variable for each step.
 
 ::: algorithm alg:bmc-random-walk (A Brownian path on a grid)
 The value at $k/n$ is the sum of $k$ independent steps with the law $N(0, 1/n)$. The result has exactly the joint law of $(B_0, B_{1/n}, \ldots, B_1)$.
@@ -28,7 +28,7 @@ Two facts stand against a quick answer. First, the path has uncountably many tim
 
 Second, the finite-dimensional laws do not decide the question. If $U$ is uniform on $[0, 1]$ and independent of a Brownian motion $B$, then $B_t + \mathbf{1}_{\{t = U\}}$ has the same finite-dimensional laws as $B$, and its paths have a jump. So we can hope for no more than this: some process on the same probability space has continuous paths and is equal to the given one at each fixed time with probability $1$.
 
-P3 gave one answer with Lévy's midpoints (P3, @thm:brown-levy-construction). That construction uses the special form of the Gaussian laws. In this chapter we look for a condition on the increments that works for any process. @fig:bmc-map shows the way.
+P3 gave one answer with Lévy's midpoints (@thm:brown-levy-construction). That construction uses the special form of the Gaussian laws. In this chapter we look for a condition on the increments that works for any process. @fig:bmc-map shows the way.
 
 ::: figure fig:bmc-map {fig=p4-bmc-map width=1.0}
 The plan of the chapter. The Kolmogorov-Chentsov theorem is the centre. Brownian motion comes from it in Section 10.4, and from Wiener's series in Section 10.6 without it.

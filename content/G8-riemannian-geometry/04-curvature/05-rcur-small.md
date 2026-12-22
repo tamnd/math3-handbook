@@ -4,7 +4,7 @@ title: Small balls and circles
 
 ## The metric in normal coordinates
 
-Let $x$ be normal coordinates at $p$ (Section 3.3). They are the coordinates in which each line $t \mapsto tx$ is a geodesic, and $g_{ij}(0) = \delta_{ij}$.
+Let $x$ be normal coordinates at $p$ (@prop:rgeo-normal-coordinates). They are the coordinates in which each line $t \mapsto tx$ is a geodesic, and $g_{ij}(0) = \delta_{ij}$.
 
 ::: theorem thm:rcur-normal-expansion (Expansion of the metric)
 In normal coordinates at $p$, with $R_{ijkl}$ and $\operatorname{Ric}_{kl}$ at $p$,
@@ -31,7 +31,7 @@ So $R$ at $p$ gives all second derivatives of the metric in normal coordinates, 
 
 ## Volume and length
 
-Let $\omega_n$ be the volume of the unit ball of $\mathbb{R}^n$, and let $B_r(p)$ be the ball of radius $r$ around $p$. For small $r$ it is the image of $\{ |x| < r \}$ in normal coordinates (Section 3.4).
+Let $\omega_n$ be the volume of the unit ball of $\mathbb{R}^n$, and let $B_r(p)$ be the ball of radius $r$ around $p$. For small $r$ it is the image of $\{ |x| < r \}$ in normal coordinates (@thm:rgeo-locally-shortest).
 
 ::: corollary cor:rcur-small-balls (Small balls and circles)
 1. For $r \to 0$

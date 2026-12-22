@@ -7,7 +7,7 @@ How many times must you shuffle a deck of 52 cards? To answer, we need a model o
 The model is the riffle shuffle that Section 4.5 defines. Cut the deck near the middle and let the two packets fall into each other. The measure is the [[total-variation-distance|total variation distance]] of P1 (@def:total-variation). It is the largest difference between the probabilities that the two laws give to one event. After $k$ shuffles of a deck in a known order the distance to the uniform law is given in this table and in @fig:mixt-opening:
 
 | $k$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ----- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | distance | 1.000 | 1.000 | 1.000 | 1.000 | 0.924 | 0.614 | 0.334 | 0.167 | 0.085 | 0.043 |
 
 The state space has $52! \approx 8 \cdot 10^{67}$ elements, so no program can hold the law. A formula of Bayer and Diaconis in Section 4.5 reduces the sum over all orders to a sum of 52 terms, and a program evaluates it in exact fractions.

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P4-stochastic-processes/03-harmonic-drift/solutions.md
-source_hash: "9f3c706d"
+source_hash: "4b5b6402"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Do đó $\sum_x x \pi(x) \le p/(1 - 2p)$. Trung bình chính xác là $r/(1 - r)
 :::
 
 ::: solution exr:drift-uniqueness
-Cho $\mathbb{P}_x(\tau_A < \infty) = 1$ với mọi $x$. Theo P3, @prop:mkv-harmonic-hitting, mỗi nghiệm có dạng $f(x) = \mathbb{E}_x[\varphi(X_{\tau_A})]$, nên có nhiều nhất một nghiệm. Hàm này là một nghiệm. Với $\varphi \ge 0$, đây là @thm:drift-minimal-solution với $c = 0$, và trong trường hợp tổng quát ta cộng một hằng số vào $\varphi$.
+Cho $\mathbb{P}_x(\tau_A < \infty) = 1$ với mọi $x$. Theo @prop:mkv-harmonic-hitting, mỗi nghiệm có dạng $f(x) = \mathbb{E}_x[\varphi(X_{\tau_A})]$, nên có nhiều nhất một nghiệm. Hàm này là một nghiệm. Với $\varphi \ge 0$, đây là @thm:drift-minimal-solution với $c = 0$, và trong trường hợp tổng quát ta cộng một hằng số vào $\varphi$.
 
 Ngược lại, lấy $\varphi = 1$. Các hàm $1$ và $h(x) = \mathbb{P}_x(\tau_A < \infty)$ đều bị chặn, điều hòa ngoài $A$ và bằng $1$ trên $A$. Nếu nghiệm là duy nhất thì $h = 1$.
 :::
@@ -111,7 +111,7 @@ Hàm $\log |z|$ điều hòa, nên số hạng chính của nó bằng $0$, và 
 :::
 
 ::: solution exr:drift-green
-1. Theo tính Markov mạnh tại $\tau_y$, $G(x, y) = \mathbb{P}_x(\tau_y < \infty) \, G(y, y) \le G(y, y)$, và đại lượng này hữu hạn vì $y$ tạm thời (P1, @thm:recurrence-criterion). Ngoài ra $\sum_z P(x, z) G(z, y) = \sum_{n \ge 0} P^{n+1}(x, y) = G(x, y) - \mathbf{1}_{\{x = y\}}$. Vậy $G(\cdot, y)$ điều hòa ngoài $y$, và tại $y$ độ trôi của nó là $-1$. Một hàm hằng có độ trôi $0$, nên $G(\cdot, y)$ không phải hằng.
+1. Theo tính Markov mạnh tại $\tau_y$, $G(x, y) = \mathbb{P}_x(\tau_y < \infty) \, G(y, y) \le G(y, y)$, và đại lượng này hữu hạn vì $y$ tạm thời (@thm:recurrence-criterion). Ngoài ra $\sum_z P(x, z) G(z, y) = \sum_{n \ge 0} P^{n+1}(x, y) = G(x, y) - \mathbf{1}_{\{x = y\}}$. Vậy $G(\cdot, y)$ điều hòa ngoài $y$, và tại $y$ độ trôi của nó là $-1$. Một hàm hằng có độ trôi $0$, nên $G(\cdot, y)$ không phải hằng.
 2. Nếu $P$ hồi quy và $f$ siêu điều hòa với $|f| \le M$ thì $f + M \ge 0$ là hằng theo @thm:drift-recurrence-superharmonic. Nếu $P$ tạm thời, phần 1 cho một hàm siêu điều hòa bị chặn không phải hằng. Với các hàm điều hòa, chiều đảo sai: bước ngẫu nhiên thứ nhất của @ex:drift-outward là tạm thời, và các hàm điều hòa bị chặn của nó đều là hằng.
 3. Với $x \le 0$, bước ngẫu nhiên chạm $0$ hầu chắc chắn. Với $x > 0$, nó chạm $0$ với xác suất $(\frac23)^x$. Từ $0$ nó quay lại với xác suất $0.6 \cdot \frac23 + 0.4 = 0.8$, nên $G(0, 0) = 1/0.2 = 5$. Do đó $G(x, 0) = 5$ với $x \le 0$ và $G(x, 0) = 5 (\frac23)^x$ với $x > 0$. Tại $0$, độ trôi là $0.6 \cdot \frac{10}{3} + 0.4 \cdot 5 - 5 = -1$.
 :::
@@ -155,7 +155,7 @@ Theo @eq:drift-queue-empty, $\pi(0) = 1 - \rho$. Tại $s = 0$, công thức tr�
 
 ::: solution exr:drift-compute
 1. Trung bình chính xác là $50/0.05 = 1000$. Với $10^4$ lần chạy và hạt giống $3$ của phép kiểm thử, trung bình là $1009.0$, với sai số chuẩn $6.4$.
-2. Đặt $M_n = \sum_{i \le n} (A_i - \rho)$, một martingale với $\mathbb{E}[M_{n \wedge \tau_0}^2] = \rho \, \mathbb{E}_x[n \wedge \tau_0] \le \rho \, \mathbb{E}_x[\tau_0] < \infty$. Vậy $M_{n \wedge \tau_0}$ bị chặn trong $L^2$ và hội tụ trong $L^2$ về $M_{\tau_0}$ (P3, @exr:mconv-l2-cauchy), và $\mathbb{E}_x[M_{\tau_0}^2] = \rho x/(1 - \rho)$. Vì $0 = x + \sum_{i \le \tau_0} (A_i - 1)$, ta có $M_{\tau_0} = (1 - \rho) \tau_0 - x = (1 - \rho) (\tau_0 - \mathbb{E}_x[\tau_0])$. Vậy $(1 - \rho)^2$ nhân với phương sai của $\tau_0$ bằng $\rho x/(1 - \rho)$. Với $\rho = 0.95$ và $x = 50$, phương sai là $380\,000$, và độ lệch chuẩn xấp xỉ $616$. Sai số chuẩn của trung bình của $10^4$ lần chạy xấp xỉ $6.2$. Độ chênh lệch $9.0$ vào khoảng $1.5$ sai số chuẩn, và đó là điều điển hình.
+2. Đặt $M_n = \sum_{i \le n} (A_i - \rho)$, một martingale với $\mathbb{E}[M_{n \wedge \tau_0}^2] = \rho \, \mathbb{E}_x[n \wedge \tau_0] \le \rho \, \mathbb{E}_x[\tau_0] < \infty$. Vậy $M_{n \wedge \tau_0}$ bị chặn trong $L^2$ và hội tụ trong $L^2$ về $M_{\tau_0}$ (@exr:mconv-l2-cauchy), và $\mathbb{E}_x[M_{\tau_0}^2] = \rho x/(1 - \rho)$. Vì $0 = x + \sum_{i \le \tau_0} (A_i - 1)$, ta có $M_{\tau_0} = (1 - \rho) \tau_0 - x = (1 - \rho) (\tau_0 - \mathbb{E}_x[\tau_0])$. Vậy $(1 - \rho)^2$ nhân với phương sai của $\tau_0$ bằng $\rho x/(1 - \rho)$. Với $\rho = 0.95$ và $x = 50$, phương sai là $380\,000$, và độ lệch chuẩn xấp xỉ $616$. Sai số chuẩn của trung bình của $10^4$ lần chạy xấp xỉ $6.2$. Độ chênh lệch $9.0$ vào khoảng $1.5$ sai số chuẩn, và đó là điều điển hình.
 3. Ta cần $616^2 \approx 3.8 \cdot 10^5$ lần chạy.
 :::
 

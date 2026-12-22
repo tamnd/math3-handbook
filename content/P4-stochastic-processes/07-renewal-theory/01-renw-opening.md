@@ -4,7 +4,7 @@ title: Replacing light bulbs
 
 A lamp burns day and night. When its bulb fails, a new one is put in at once. The lifetimes of the bulbs are independent and have one law, with a mean of 2 thousand hours. How many bulbs does the lamp need in ten years, that is in $87.6$ thousand hours? And if you look at the lamp on some day, how old is the bulb that burns there, and how long will it still burn?
 
-We measure the time in thousands of hours, and we give the lifetimes the [[gamma-distribution|gamma law]] with the shape $2$ and the rate $1$ (P1, @def:gamma-law). Its density is $x e^{-x}$ and its mean is $2$. @fig:renw-opening shows one simulated lamp. A program ran 200000 such lamps for ten years, from the seed 1, and took means:
+We measure the time in thousands of hours, and we give the lifetimes the [[gamma-distribution|gamma law]] with the shape $2$ and the rate $1$ (@def:gamma-law). Its density is $x e^{-x}$ and its mean is $2$. @fig:renw-opening shows one simulated lamp. A program ran 200000 such lamps for ten years, from the seed 1, and took means:
 
 | at the time $87.6$ | mean over the lamps |
 | --- | --- |
@@ -14,7 +14,7 @@ We measure the time in thousands of hours, and we give the lifetimes the [[gamma
 
 The first number is close to $87.6 / 2 = 43.8$, but not equal to it. The other two look wrong. The whole life of the bulb that we find has a mean of about $3$, but the bulbs have a mean life of $2$.
 
-A long life covers more of the time line than a short one, so a look at a fixed time finds a long life more often. P3 met this inspection paradox for the Poisson process (P3, @prop:mkv-inspection), where the lifetimes are exponential. This chapter finds the numbers for every law of the lifetimes.
+A long life covers more of the time line than a short one, so a look at a fixed time finds a long life more often. P3 met this inspection paradox for the Poisson process (@prop:mkv-inspection), where the lifetimes are exponential. This chapter finds the numbers for every law of the lifetimes.
 
 ## Earthquakes as renewals
 
@@ -24,7 +24,7 @@ The catalogue of the USGS has 457 earthquakes of magnitude 7 or more in the worl
 
 A process with i.i.d. gaps of a general law is a larger model. If the gaps are not exponential, the time since the last event matters for the future.
 
-P3 proved that the number of events up to $t$, over $t$, tends to $1/\mu$ for gaps of the mean $\mu$ (P3, @prop:slaw-renewal). We now ask for its mean, for the age and the time to the next event, and for the cost per unit of time if each gap has a cost.
+P3 proved that the number of events up to $t$, over $t$, tends to $1/\mu$ for gaps of the mean $\mu$ (@prop:slaw-renewal). We now ask for its mean, for the age and the time to the next event, and for the cost per unit of time if each gap has a cost.
 
 ::: check chk:renw-opening
 1. A bus comes every 10 minutes exactly. You arrive at a uniform time. What is the mean of the gap that you hit, and what is your mean wait?

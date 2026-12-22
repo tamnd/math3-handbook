@@ -27,7 +27,7 @@ Consequently $\operatorname{div} \operatorname{Ric} = \frac{1}{2} \, d \operator
 :::
 
 ::: proof
-Take normal coordinates at $p$ (Section 3.3). There $g_{ij} = \delta_{ij}$ and $\nabla_i \partial_j = 0$ at $p$. By linearity let $X, Y, Z, W$ be $\partial_i, \partial_j, \partial_k, \partial_l$. At $p$ the three extra terms in $\nabla R$ vanish, so
+Take normal coordinates at $p$ (@prop:rgeo-normal-coordinates). There $g_{ij} = \delta_{ij}$ and $\nabla_i \partial_j = 0$ at $p$. By linearity let $X, Y, Z, W$ be $\partial_i, \partial_j, \partial_k, \partial_l$. At $p$ the three extra terms in $\nabla R$ vanish, so
 $$ (\nabla_i R)(\partial_j, \partial_k) \partial_l = \nabla_i \nabla_j \nabla_k \partial_l - \nabla_i \nabla_k \nabla_j \partial_l \quad \text{at } p . $$
 Add the two cyclic terms, and collect the six products by their last index. The two that end with $\nabla_k$ are $\nabla_i \nabla_j \nabla_k \partial_l - \nabla_j \nabla_i \nabla_k \partial_l = R(\partial_i, \partial_j)(\nabla_k \partial_l)$. This is $0$ at $p$, because $R$ is a tensor and $\nabla_k \partial_l = 0$ at $p$. The other two pairs vanish for the same reason.
 

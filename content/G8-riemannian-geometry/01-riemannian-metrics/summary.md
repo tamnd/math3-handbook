@@ -11,7 +11,7 @@ title: Summary
 - The hyperboloid, the ball and the half-space are isometric models of hyperbolic space (@prop:rmet-hyperbolic-models).
 - $\mathbb{R}^n$, $S^n$ and $\mathbb{H}^n$ are homogeneous and isotropic (@prop:rmet-models-symmetric).
 - Each compact Lie group has a bi-invariant metric, found as a mean over the group (@prop:rmet-biinvariant).
-- The Riemannian density integrates functions with no orientation (@prop:rmet-density). If all fibres of a Riemannian submersion have one volume, the volumes of base and fibre multiply (@prop:rmet-submersion-volume).
+- The Riemannian density integrates functions with no orientation (@prop:rmet-density). If all fibres of a Riemannian submersion of compact manifolds have one volume, the volumes of base and fibre multiply (@prop:rmet-submersion-volume).
 - With exact weights, shortest paths in a grid graph give an upper bound for a distance. The number of directions decides the excess, not the mesh width (@alg:rmet-length-grid).
 
 ## Symbols

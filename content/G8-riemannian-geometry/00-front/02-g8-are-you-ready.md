@@ -21,7 +21,7 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 8. In polar coordinates the metric of the plane is $dr^2 + r^2 \, d\theta^2$. Find the gradient of the angle function $\theta$ and its length. Why is the gradient not $\partial_\theta$?
 9. Let $g = (1 + x^2 + y^2)(dx^2 + dy^2)$ on $\mathbb{R}^2$. Is $\partial_x$ a Killing field of $g$? Is $-y \, \partial_x + x \, \partial_y$ one? Give a reason for each answer.
 10. Let $A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$. Compute $e^{tA}$. The group $SO(3)$ acts on the sphere $S^2$. Which subgroup fixes the point $e_3$, and what does the theorem on homogeneous spaces say about $S^2$?
-11. Let $M$ be a compact connected oriented Riemannian manifold without boundary, and let $f$ be a smooth function with $\Delta f = -\lambda f$ for a number $\lambda$. Show that $\lambda \ge 0$. What is $f$ if $\lambda = 0$?
+11. Let $M$ be a compact connected oriented Riemannian manifold without boundary, and let $f$ be a smooth function, not identically $0$, with $\Delta f = -\lambda f$ for a number $\lambda$. Show that $\lambda \ge 0$. What is $f$ if $\lambda = 0$?
 
 ## The fundamental group and coverings
 

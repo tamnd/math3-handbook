@@ -8250,6 +8250,88 @@
   home: G8/02-levi-civita-connection/08-lcc-frames
   prerequisites: [levi-civita-connection, hessian-matrix]
   mathlib: none
+# G8 Riemannian Geometry, Chapter 3: Geodesics and the exponential map.
+- id: riemannian-geodesic
+  term:
+    en: Riemannian geodesic
+    vi: đường trắc địa Riemann
+  forms:
+    en: [Riemannian geodesics]
+    vi: [các đường trắc địa Riemann]
+  home: G8/03-geodesics-exponential-map/02-rgeo-geodesics
+  prerequisites: [levi-civita-connection, surface-geodesic]
+  mathlib: none
+- id: geodesic-flow
+  term:
+    en: geodesic flow
+    vi: dòng trắc địa
+  forms:
+    en: [geodesic flows]
+    vi: [các dòng trắc địa]
+  home: G8/03-geodesics-exponential-map/02-rgeo-geodesics
+  prerequisites: [riemannian-geodesic, flow-of-vector-field, tangent-bundle]
+  mathlib: none
+- id: riemannian-exponential-map
+  term:
+    en: Riemannian exponential map
+    vi: ánh xạ mũ Riemann
+  forms:
+    en: [Riemannian exponential maps]
+    vi: [các ánh xạ mũ Riemann]
+  home: G8/03-geodesics-exponential-map/03-rgeo-exp
+  prerequisites: [geodesic-flow, exponential-map]
+  mathlib: none
+- id: normal-coordinates
+  term:
+    en: normal coordinates
+    vi: tọa độ chuẩn tắc
+  forms:
+    en: []
+    vi: []
+  home: G8/03-geodesics-exponential-map/03-rgeo-exp
+  prerequisites: [riemannian-exponential-map]
+  mathlib: none
+- id: totally-geodesic-submanifold
+  term:
+    en: totally geodesic submanifold
+    vi: đa tạp con hoàn toàn trắc địa
+  forms:
+    en: [totally geodesic submanifolds]
+    vi: [các đa tạp con hoàn toàn trắc địa]
+  home: G8/03-geodesics-exponential-map/03-rgeo-exp
+  prerequisites: [riemannian-geodesic]
+  mathlib: none
+- id: injectivity-radius
+  term:
+    en: injectivity radius
+    vi: bán kính đơn ánh
+  forms:
+    en: [injectivity radii]
+    vi: [các bán kính đơn ánh]
+  home: G8/03-geodesics-exponential-map/04-rgeo-gauss
+  prerequisites: [riemannian-exponential-map]
+  mathlib: none
+- id: first-variation-energy
+  term:
+    en: first variation of energy
+    vi: biến phân bậc nhất của năng lượng
+  forms:
+    en: []
+    vi: []
+  home: G8/03-geodesics-exponential-map/05-rgeo-first-variation
+  prerequisites: [riemannian-geodesic, first-variation]
+  mathlib: none
+- id: strongly-convex-set
+  term:
+    en: strongly convex set
+    vi: tập lồi mạnh
+  forms:
+    en: [strongly convex sets]
+    vi: [các tập lồi mạnh]
+  home: G8/03-geodesics-exponential-map/06-rgeo-convex
+  prerequisites: [riemannian-geodesic, normal-coordinates, riemannian-distance]
+  mathlib: none
+
 # G8 Riemannian Geometry, Chapter 4: Curvature.
 - id: riemann-curvature-tensor
   term:
@@ -8371,3 +8453,71 @@
   home: G8/04-curvature/08-rcur-groups
   prerequisites: [riemannian-submersion, sectional-curvature]
   mathlib: none
+
+- id: sheaf-on-basis
+  term:
+    en: sheaf on a basis
+    vi: bó trên một cơ sở
+  forms:
+    en: [sheaves on a basis]
+    vi: [các bó trên một cơ sở]
+  home: G13/01-locally-ringed-spaces/02-lrs-basis
+  prerequisites: [sheaf, topological-space]
+  mathlib: none
+- id: gluing-data-sheaves
+  term:
+    en: gluing data for sheaves
+    vi: dữ liệu dán các bó
+  home: G13/01-locally-ringed-spaces/03-lrs-gluing
+  prerequisites: [sheaf]
+  mathlib: none
+- id: support-of-section
+  term:
+    en: support of a section
+    vi: giá của một lát cắt
+  forms:
+    en: [supports of sections]
+    vi: [giá của các lát cắt]
+  home: G13/01-locally-ringed-spaces/03-lrs-gluing
+  prerequisites: [sheaf, stalk, germ]
+  mathlib: none
+- id: ringed-space
+  term:
+    en: ringed space
+    vi: không gian vành
+  forms:
+    en: [ringed spaces]
+    vi: [các không gian vành]
+  home: G13/01-locally-ringed-spaces/05-lrs-ringed
+  prerequisites: [sheaf, direct-image-sheaf, space-with-functions]
+  mathlib: AlgebraicGeometry.RingedSpace
+- id: structure-sheaf
+  term:
+    en: structure sheaf
+    vi: bó cấu trúc
+  forms:
+    en: [structure sheaves]
+    vi: [các bó cấu trúc]
+  home: G13/01-locally-ringed-spaces/05-lrs-ringed
+  prerequisites: [sheaf]
+  mathlib: none
+- id: local-ring-homomorphism
+  term:
+    en: local homomorphism of local rings
+    vi: đồng cấu địa phương giữa các vành địa phương
+  forms:
+    en: [local homomorphisms of local rings]
+    vi: [các đồng cấu địa phương giữa các vành địa phương]
+  home: G13/01-locally-ringed-spaces/06-lrs-local
+  prerequisites: [local-ring, ring-homomorphism]
+  mathlib: IsLocalHom
+- id: locally-ringed-space
+  term:
+    en: locally ringed space
+    vi: không gian vành địa phương
+  forms:
+    en: [locally ringed spaces]
+    vi: [các không gian vành địa phương]
+  home: G13/01-locally-ringed-spaces/06-lrs-local
+  prerequisites: [ringed-space, stalk, local-ring-homomorphism]
+  mathlib: AlgebraicGeometry.LocallyRingedSpace

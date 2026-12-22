@@ -2,7 +2,7 @@
 title: Little's law and the M/G/1 queue
 ---
 
-P3 proved Little's law $L = \lambda W$ for customers who leave in the order of arrival, when the arrival rate $\lambda$ and the mean time $W$ in the system exist as limits (P3, @prop:mkv-little). For a queue that empties again and again, renewal theory proves that both limits exist, and it does not need the order.
+P3 proved Little's law $L = \lambda W$ for customers who leave in the order of arrival, when the arrival rate $\lambda$ and the mean time $W$ in the system exist as limits (@prop:mkv-little). For a queue that empties again and again, renewal theory proves that both limits exist, and it does not need the order.
 
 ## Little's law
 

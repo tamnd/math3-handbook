@@ -24,7 +24,7 @@ The paraboloid $z = \frac{1}{2}(x^2 + y^2)$ in $\mathbb{R}^3$ and the field $\pa
 
 For a surface in $\mathbb{R}^3$ with a unit normal $\nu$ the number $\langle \mathrm{II}(X, Y), \nu \rangle$ is the [[second-fundamental-form|second fundamental form]] of G3. The mean curvature of @def:gcv-mean-curvature is $\frac{1}{2} \langle \vec{H}, \nu \rangle$, since it is an average, and $\vec{H}$ is a sum.
 
-A curve $\gamma$ in $M$ has $\bar{D}_t \gamma' = D_t \gamma' + \mathrm{II}(\gamma', \gamma')$. If $\mathrm{II} = 0$, then the geodesics of $M$ are geodesics of $N$, so $M$ is totally geodesic in the sense of Section 3.3. Conversely, let $M$ be totally geodesic and $v \in T_pM$. The geodesic $\gamma$ of $N$ with $\gamma'(0) = v$ stays in $M$ for a short time, and $\bar{D}_t \gamma' = 0$. So both parts are $0$, and $\mathrm{II}(v, v) = 0$ for all $v$. By symmetry $\mathrm{II} = 0$.
+A curve $\gamma$ in $M$ has $\bar{D}_t \gamma' = D_t \gamma' + \mathrm{II}(\gamma', \gamma')$. If $\mathrm{II} = 0$, then the geodesics of $M$ are geodesics of $N$, so $M$ is [[totally-geodesic-submanifold|totally geodesic]]. Conversely, let $M$ be totally geodesic and $v \in T_pM$. The geodesic $\gamma$ of $N$ with $\gamma'(0) = v$ stays in $M$ for a short time, and $\bar{D}_t \gamma' = 0$. So both parts are $0$, and $\mathrm{II}(v, v) = 0$ for all $v$. By symmetry $\mathrm{II} = 0$.
 
 ## The equations of Gauss and Codazzi
 
@@ -63,7 +63,7 @@ The sectional curvature $K(\sigma)$ is the Gauss curvature at $p$ of the surface
 :::
 
 ::: proof
-We have $T_pS = \sigma$, because $d(\exp_p)_0$ is the identity. For $v \in \sigma$ the curve $\gamma(t) = \exp_p(tv)$ is a geodesic of $M$ and lies in $S$. As above, $\mathrm{II}(v, v) = 0$. Hence $\mathrm{II} = 0$ at $p$, and @eq:rcur-gauss-sectional gives $K_S(p) = K(\sigma)$.
+We have $T_pS = \sigma$, because $d(\exp_p)_0$ is the identity (@prop:rgeo-exp-local). For $v \in \sigma$ the curve $\gamma(t) = \exp_p(tv)$ is a geodesic of $M$ and lies in $S$. As above, $\mathrm{II}(v, v) = 0$. Hence $\mathrm{II} = 0$ at $p$, and @eq:rcur-gauss-sectional gives $K_S(p) = K(\sigma)$.
 :::
 
 ::: example ex:rcur-heisenberg-discs (Two discs in the Heisenberg group)

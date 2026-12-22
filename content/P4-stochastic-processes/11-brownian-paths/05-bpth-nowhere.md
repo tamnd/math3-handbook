@@ -2,7 +2,7 @@
 title: Nowhere monotone
 ---
 
-P3 proves that almost every path has a derivative at no time (P3, @thm:brown-nowhere-differentiable). A monotone function has a derivative at almost every time (N6, @thm:ldiff-monotone), so almost no path is monotone on an interval. The zeros near time $0$ give a short direct proof, and they also locate the maxima.
+P3 proves that almost every path has a derivative at no time (@thm:brown-nowhere-differentiable). A monotone function has a derivative at almost every time (@thm:ldiff-monotone), so almost no path is monotone on an interval. The zeros near time $0$ give a short direct proof, and they also locate the maxima.
 
 ::: proposition prop:bpth-nowhere-monotone (No interval of monotonicity)
 Almost surely the path is monotone on no interval of positive length.
