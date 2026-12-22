@@ -27,7 +27,7 @@ A triangulated category and its quotient by $\mathcal{N}$. The objects of $\math
 :::
 
 ::: proof
-*Part 1.* F1: The third object of $1_X$ is $0$. If $u$ and $v$ are in $S_{\mathcal{N}}$, then in TR4 the objects $P$ and $Q$ are in $\mathcal{N}$, so $R$ is too, and $vu \in S_{\mathcal{N}}$.
+*Part 1.* F1: The third object of $1_X$ is $0$. If $u$ and $v$ are in $S_{\mathcal{N}}$, then in TR4 the third objects of $u$ and $v$ are in $\mathcal{N}$. So the third object of $vu$ is too, and $vu \in S_{\mathcal{N}}$.
 
 F2: Let $f\colon X \to Y$, and let $Y' \xrightarrow{s} Y \xrightarrow{e} N \to Y'[1]$ be distinguished with $N \in \mathcal{N}$. By TR1 and TR2 there is a distinguished triangle $X' \xrightarrow{t} X \xrightarrow{ef} N \to X'[1]$. So $t \in S_{\mathcal{N}}$. By TR2 and TR3 the morphisms $f$ and $1_N$ extend to a morphism of these triangles. Its first part $f'\colon X' \to Y'$ satisfies $sf' = ft$.
 

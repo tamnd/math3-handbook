@@ -57,7 +57,7 @@ and $\bar{F}$ is a functor.
 
 *Part 2.* An equivalence of $(1, f)$ and $(1, g)$ is a pair $a = b \in S$ with $fa = gb$.
 
-*Part 3.* By F2 two roofs from $X$ to $Y$ are equivalent to roofs $(r, f)$ and $(r, g)$ with one denominator. Their sum is $(r, f + g)$. Let $(r', f')$ and $(r', g')$ be another choice, with $rc = r'c' \in S$. Then $Q(fc) = Q(f'c')$ and $Q(gc) = Q(g'c')$. By part 2 there is an $m \in S$ with $fcm = f'c'm$ and $gcm = g'c'm$, and $(r, f + g) \sim (r', f' + g')$. Composition is bilinear, so $Q$ is additive. It keeps the zero object and the equations of a biproduct.
+*Part 3.* By F2 two roofs from $X$ to $Y$ are equivalent to roofs $(r, f)$ and $(r, g)$ with one denominator. Their sum is $(r, f + g)$. Let $(r', f')$ and $(r', g')$ be another choice, with $rc = r'c' \in S$. Then $Q(fc) = Q(f'c')$ and $Q(gc) = Q(g'c')$. By part 2 there is an $m \in S$ with $fcm = f'c'm$ and $gcm = g'c'm$, and $(r, f + g) \sim (r', f' + g')$. Composition is bilinear: roofs that we add have a common denominator, and $f \mapsto fc$ and $f \mapsto gf$ are additive in $\mathcal{C}$. So $Q$ is additive. It keeps the zero object and the equations of a biproduct.
 :::
 
 The conditions here are for denominators on the right, as in $fs^{-1}$. The conditions with all arrows reversed give fractions $s^{-1}f$, and if both sets hold, the two categories are the same localization.

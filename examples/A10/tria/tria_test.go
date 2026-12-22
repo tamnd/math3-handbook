@@ -255,7 +255,7 @@ func TestSearch(t *testing.T) {
 		}
 	}
 	t.Logf("h is not 0 in cohomology for %d of %d pairs", count, pairs)
-	if count == 0 || count == pairs {
-		t.Error("the search says nothing")
+	if count != 1126 {
+		t.Errorf("the text prints 1126, the search gives %d", count)
 	}
 }

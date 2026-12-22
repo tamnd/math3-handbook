@@ -92,7 +92,7 @@ By @prop:tria-mono-splits there is an $r$ with $ru = 1$. The triple $(1_X, (r, v
 ::: solution exr:tria-graded
 Over a field each complex $C$ is the sum of $H(C)$, with the differential $0$, and a contractible complex. Homotopic morphisms of complexes with the differential $0$ are equal. So $H$ is an equivalence from $\mathsf{K}(\mathsf{Vect}_k)$ to $\mathcal{T}$, and it respects the shifts.
 
-It sends distinguished triangles to exact triangles, by @prop:lexh-cone-sequence. Conversely, let $(u, v, w)$ be exact. Then $Z$ is an extension of $(\ker u)[1]$ by $\operatorname{coker} u$. We choose a splitting, and the triangle is isomorphic to $X \to Y \to \operatorname{coker} u \oplus (\ker u)[1] \to X[1]$ with the obvious maps. So two exact triangles with the same $u$ are isomorphic, and one of them comes from $\operatorname{cone}(u)$. So the exact triangles are the images of the distinguished ones, and the axioms move from $\mathsf{K}(\mathsf{Vect}_k)$ to $\mathcal{T}$.
+It sends distinguished triangles to exact triangles, by @prop:lexh-cone-sequence. Conversely, let $(u, v, w)$ be exact. Then $Z$ is an extension of $(\ker u)[1]$ by $\operatorname{coker} u$. We choose a splitting, and the triangle is isomorphic to $X \to Y \to \operatorname{coker} u \oplus (\ker u)[1] \to X[1]$ with the projection onto $\operatorname{coker} u$ and the inclusion of $\ker u$. So two exact triangles with the same $u$ are isomorphic, and one of them comes from $\operatorname{cone}(u)$. So the exact triangles are the images of the distinguished ones, and the axioms move from $\mathsf{K}(\mathsf{Vect}_k)$ to $\mathcal{T}$.
 :::
 
 ::: solution exr:tria-kernel
