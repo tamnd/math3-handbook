@@ -17,7 +17,8 @@ The signal $x = (3, 0, 1)$ at the times $-1, 0, 1$ has $X(z) = 3z + \frac1z$. Th
 On the unit circle, $X(e^{i\omega}) = \sum_n x[n] e^{-in\omega} = \hat x(\omega)$. So the transform $\hat x$ of @def:ltis-frequency-response is the z-transform on the unit circle. And $X(\rho e^{i\omega})$ is the transform $\hat x$ of the signal $x[n] \rho^{-n}$.
 
 Absolute convergence at $z$ depends only on $|z|$, so the region is a union of circles around $0$. Two numbers $r, R \in [0, \infty]$ describe it:
-$$ r = \limsup_{n \to \infty} |x[n]|^{1/n} , \qquad \frac1R = \limsup_{n \to \infty} |x[-n]|^{1/n} , $$ {#eq:ztrf-radii}
+$$ r = \limsup_{n \to \infty} |x[n]|^{1/n} , \qquad \frac1R = \limsup_{n \to \infty} |x[-n]|^{1/n} . $$ {#eq:ztrf-radii}
+
 ::: proposition prop:ztrf-region (The region is an annulus)
 Let $x$ be a signal, and let $r$ and $R$ be the numbers of @eq:ztrf-radii.
 
@@ -48,7 +49,7 @@ $$ V(z) = -\sum_{m \ge 1} \Big( \frac za \Big)^m = -\frac{z/a}{1 - z/a} = \frac{
 The formula is the same, and the regions are the outside and the inside of the circle through $a$. For $a = 0.7$ only $u$ lies in $\ell^1$, and for $a = 1.5$ only $v$.
 :::
 
-So a z-transform is a formula together with an annulus. No pole lies in the annulus, because $X$ is holomorphic there. A rational function therefore has one signal for each annulus between two neighboring circles through its poles. See @fig:ztrf-regions.
+So a z-transform is a formula together with an annulus. No pole lies in the annulus, because $X$ is holomorphic there. The circles through the poles of a rational function cut the plane into annuli, one for each signal. See @fig:ztrf-regions.
 
 ::: figure fig:ztrf-regions {fig=c6-ztrf-regions width=1}
 Three signals (top) and their regions of convergence (bottom, gray), with the unit circle dashed and the poles as crosses. (a) $0.7^n$ for $n \ge 0$ has the region outside the circle through $0.7$. (b) $-1.5^n$ for $n < 0$ has the region inside the circle through $1.5$. (c) The sum of the two has the annulus between the circles.
@@ -82,7 +83,7 @@ $$ \sum_n \sum_k |x[k]\, y[n-k]|\, |z|^{-n} = \Big( \sum_k |x[k]| |z|^{-k} \Big)
 So the inner sum is finite for each $n$, and the same change of order without the bars gives $X(z) Y(z)$.
 :::
 
-Part (e) turns a convolution into a product, as @eq:ltis-transform does on the circle, but it also works for signals that grow.
+Part (e) turns a convolution into a product, as @eq:ltis-product-rule does on the circle, but it also works for signals that grow.
 
 The regions in (d) and (e) can be larger than the intersection. Let $x[n] = 2^n$ for $n \ge 0$, with the region $|z| > 2$, and let $y = \delta - 2S\delta$. Then $X(z) Y(z) = \frac{1}{1 - 2/z} \cdot \big( 1 - \frac2z \big) = 1$, so $x * y = \delta$, and its region is all of $\mathbb{C} \setminus \{0\}$. The zero of $Y$ has removed the pole of $X$.
 

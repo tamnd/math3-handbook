@@ -22,7 +22,7 @@ Walk along the unit circle from $1$ (frequency $0$) to $-1$ (frequency $\pi$). N
 :::
 
 A **digital resonator** is the recursion with one pair of poles close to the circle,
-$$ y[n] = b_0\, x[n] + 2r \cos \omega_0\; y[n-1] - r^2\, y[n-2] , \qquad 0 < r < 1 . $$ {#eq:ztrf-resonator}
+$$ y[n] = b_0\, x[n] + 2r \cos \omega_0\; y[n-1] - r^2\, y[n-2] , \qquad 0 < r < 1 , \; 0 < \omega_0 < \pi . $$ {#eq:ztrf-resonator}
 Its poles are $re^{\pm i\omega_0}$, and its impulse response is $b_0\, r^n\, \frac{\sin (n+1)\omega_0}{\sin \omega_0}$, a tone that dies out. Take $r = 0.95$, $\omega_0 = \frac{\pi}{4}$ and $b_0 = 1$. At $\omega_0$ the distances are $1 - r = 0.05$ and $|1 - re^{-2i\omega_0}| = \sqrt{1 + r^2} = 1.3793$. The gain is $\frac{1}{0.05 \cdot 1.3793} = 14.50$. A sharp peak needs $r$ close to $1$, and then the tone dies out slowly.
 
 ::: figure fig:ztrf-distances {fig=c6-ztrf-distances width=0.95}
@@ -38,12 +38,12 @@ Let $0 < \omega_0 < \pi$ and $0 < r < 1$. The **notch filter** at $\omega_0$ wit
 $$ H(z) = \frac{1 - 2\cos\omega_0\, z^{-1} + z^{-2}}{1 - 2r\cos\omega_0\, z^{-1} + r^2 z^{-2}} . $$ {#eq:ztrf-notch}
 :::
 
-Its first tap is $1$, so the gain far from $\omega_0$ is near $1$ but not equal to $1$.
+Its first tap is $1$, so the gain far from $\omega_0$ is only near $1$.
 
 ::: example ex:ztrf-notch (The notch at 50 Hz)
 At 8000 samples per second the hum has $\omega_0 = 2\pi \cdot \frac{50}{8000} = 0.03927$. Take $r = 0.99$. How strong is the gain at 60 Hz? The point $e^{i\omega}$ lies about $d = 2\pi \cdot \frac{10}{8000} = 0.00785$ from the zero. The pole lies $0.01$ inside the circle, so its distance is about $\sqrt{d^2 + 0.01^2} = 0.01272$. The other zero and the other pole almost cancel. So the gain is about $\frac{0.00785}{0.01272} = 0.618$, and the program gives $0.6178$.
 
-With $r = 0.9$ the gain at 60 Hz is only $0.0523$, and at 200 Hz it is $0.7291$. The filter removes low tones of the voice as well. The price of the narrow notch is time. After the hum starts, the output contains a part that dies out like $r^n$ (@fig:ztrf-notch). It takes 459 samples (57 ms) for $r^n$ to fall to $1$ percent with $r = 0.99$, and 44 samples with $r = 0.9$.
+With $r = 0.9$ the gain at 60 Hz is only $0.0523$, and at 200 Hz it is $0.7291$. It also weakens low tones of the voice. The price of the narrow notch is time. After the hum starts, the output contains a part that dies out like $r^n$ (@fig:ztrf-notch). It takes 459 samples (57 ms) for $r^n$ to fall to $1$ percent with $r = 0.99$, and 44 samples with $r = 0.9$.
 :::
 
 ::: figure fig:ztrf-notch {fig=c6-ztrf-notch width=1}
@@ -68,7 +68,7 @@ is a causal all-pass filter. Its pole is $p$, and for $p \ne 0$ its zero is $1/\
 (c) The group delay of $H_p$ is $\tau(\omega) = \dfrac{1 - |p|^2}{|e^{i\omega} - p|^2} > 0$.
 :::
 
-The proof is @exr:ztrf-all-pass. On the circle $\bar z = z^{-1}$, so $|z^{-1} - \bar p| = |\bar z - \bar p| = |z - p| = |1 - p z^{-1}|$. By @thm:ltis-multiplier an all-pass filter keeps the energy of every signal in $\ell^2$. For $p = 0.5$ the delay is $3$ samples at the frequency $0$ and $\frac13$ sample at $\pi$, so slow waves come later than fast ones.
+The proof is @exr:ztrf-all-pass. On the circle $\bar z = z^{-1}$, so $|z^{-1} - \bar p| = |\bar z - \bar p| = |z - p| = |1 - p z^{-1}|$. By @eq:ltis-inversion an all-pass filter keeps the energy of every signal in $\ell^2$. For $p = 0.5$ the delay is $3$ samples at the frequency $0$ and $\frac13$ sample at $\pi$, so slow waves come later than fast ones.
 
 An all-pass factor also mirrors a zero. If $H$ has the zero $\zeta$ with $0 < |\zeta| < 1$, then $H \cdot H_\zeta$ has the zero $1/\bar\zeta$ in its place, and the same gain.
 

@@ -37,7 +37,7 @@ and $H(z) = c \prod_i (1 - \zeta_i/z)$ is the factor of (a) and (b).
 From each pair off the circle we can take either point. If the $2M$ zeros are different and off the circle, there are $2^M$ factors, up to constants of modulus $1$ (@fig:ztrf-factor).
 
 ::: figure fig:ztrf-factor {fig=c6-ztrf-factor width=1}
-The factor of $R(\omega) = |H(e^{i\omega})|^2$ for $H(z) = (1 - 0.5/z)(1 - 0.8/z + 0.64/z^2)$. (a) The six zeros of $G$. Lines join each zero to its mirror image, and the factor takes the zeros inside (filled). (b) $R(\omega)$. (c) The energy in the first taps of the four real filters with this gain. Solid: all zeros inside. The three other curves lie below it.
+The factor of $R(\omega) = |H(e^{i\omega})|^2$ for $H(z) = (1 - 0.5/z)(1 - 0.8/z + 0.64/z^2)$. (a) The six zeros of $G$. Lines join each zero to its mirror image, and the factor takes the zeros inside (filled). (b) $R(\omega)$. (c) The energy in the first taps of the four real filters with this gain. Solid: all zeros inside. The three other curves lie below it until the last tap.
 :::
 
 ::: example ex:ztrf-factor (The factor of $5 + 4\cos\omega$)
@@ -73,7 +73,7 @@ For $n = M$ both sides are the mean of the squared gain. The rest follows from o
 $$ \sum_{k=0}^{n} |h_k|^2 - \sum_{k=0}^{n} |\tilde h_k|^2 = (1 - |\zeta|^2)\, |f_n|^2 \ge 0 , $$ {#eq:ztrf-energy-step}
 where $f_n$ are the taps of $F$. The other zeros may lie anywhere.
 
-Now let $G$ be a filter with the same gain. Write $G(z) = z^{-l} G_1(z)$, where $G_1$ has a first tap that is not $0$. The factor $z^{-l}$ only lowers the partial sums, so we may take $G = G_1$. By the uniqueness part of @thm:ztrf-fejer-riesz the zeros of $G$ are those of $H$, with some zeros inside the disc replaced by their mirror images. The constant $c$ has the same modulus. So $G$ comes from $H$ by finitely many steps @eq:ztrf-energy-step.
+Now let $G$ be a filter with the same gain. Write $G(z) = z^{-l} G_1(z)$, where $G_1$ has a first tap that is not $0$. The factor $z^{-l}$ only lowers the partial sums, so we may take $G = G_1$. By the uniqueness part of @thm:ztrf-fejer-riesz the zeros of $G$ are those of $H$, with some zeros inside the disc replaced by their mirror images. So finitely many steps @eq:ztrf-energy-step, which keep the gain, lead from $H$ to $G$ up to a constant of modulus $1$.
 :::
 
 For $5 + 4\cos\omega$ the partial sums are $4, 5$ for $(2, 1)$ and $1, 5$ for $(1, 2)$. In the figure the taps $(1, -1.3, 1.04, -0.32)$ hold $69$ percent of the energy in the first two. When all zeros are mirrored, the taps come in the opposite order, and the first two hold $31$ percent. The delay grows with each mirrored zero, because of the all-pass factor of @prop:ztrf-all-pass[(c)], and this explains the name.

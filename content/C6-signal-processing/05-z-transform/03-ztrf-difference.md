@@ -10,7 +10,7 @@ Fix numbers $b_0, \dots, b_M$ and $a_1, \dots, a_N$ and consider
 $$ y[n] = \sum_{k=0}^{M} b_k\, x[n-k] + \sum_{j=1}^{N} a_j\, y[n-j] \qquad (n \in \mathbb{Z}) . $$ {#eq:ztrf-recursion}
 This is a [[linear-difference-equation|linear difference equation]] with an input (@thm:lmm-difference-equation has the case $x = 0$). It has many solutions $y$, as @rem:ltis-many-solutions showed, and a zero past selects one of them. Let $x[n] = 0$ for all $n < n_0$. Then there is exactly one solution with $y[n] = 0$ for all $n < n_0$, because the equation gives $y[n_0]$, then $y[n_0 + 1]$, and so on. This solution depends linearly on $x$, and a shifted input gives the shifted solution. So the recursion defines one LTI system on the signals with a zero past, and this system is causal.
 
-Its impulse response $h$ grows at most like a power. Put $L = \max(1, \sum_j |a_j|)$ and let $m_n$ be the maximum of $|h[k]|$ over $k \le n$. For $n > M$ the input is over, so $|h[n]| \le \sum_j |a_j|\, |h[n-j]|$ gives $m_n \le L\, m_{n-1}$. Hence the transform of $h$ converges at least for $|z| > L$.
+Its impulse response $h$ grows at most geometrically. Put $L = \max(1, \sum_j |a_j|)$ and let $m_n$ be the maximum of $|h[k]|$ over $k \le n$. For $n > M$ the input is over, so $|h[n]| \le \sum_j |a_j|\, |h[n-j]|$ gives $m_n \le L\, m_{n-1}$. Hence the transform of $h$ converges at least for $|z| > L$.
 
 ::: definition def:ztrf-transfer-function (Transfer function)
 Let an LTI system have the impulse response $h$ with a nonempty region of convergence. Its **transfer function** is the z-transform $H(z) = \sum_n h[n]\, z^{-n}$ of $h$, together with the region of convergence.

@@ -6,7 +6,7 @@ The circuit of Section 1.8 has the squared gain $\frac{1}{1 + \Omega^2}$ with $\
 
 ## Butterworth's filter
 
-In continuous time a filter built from finitely many coils, capacitors and resistors has a frequency response $G(i\Omega)$, where $G$ is a rational function of a complex variable $s$. For the circuit with one resistor and one capacitor, $G(s) = \frac{1}{1 + s}$ in the unit of time $RC$ (@prop:ltis-rc). It is stable and causal when all poles of $G$ lie in the half-plane $\operatorname{Re} s < 0$, since a pole $s_k$ gives a response $e^{s_k t}$ for $t \ge 0$.
+In continuous time a filter built from finitely many coils, capacitors and resistors has a frequency response $G(i\Omega)$, where $G$ is a rational function of a complex variable $s$. For the circuit with one resistor and one capacitor, $G(s) = \frac{1}{1 + s}$ in the unit of time $RC$ (@prop:ltis-rc). It is stable and causal when $G$ is bounded at $\infty$ and all its poles lie in the half-plane $\operatorname{Re} s < 0$, since a pole $s_k$ gives a response $e^{s_k t}$ for $t \ge 0$.
 
 ::: definition def:ztrf-butterworth (Butterworth filter)
 The **Butterworth filter** of order $N \ge 1$ with the cutoff $\Omega_c > 0$ is the rational function $G(s) = \frac{1}{Q(s)}$, where $Q$ is a real polynomial of degree $N$ with $Q(0) = 1$ and all roots in $\operatorname{Re} s < 0$, and

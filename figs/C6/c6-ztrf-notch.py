@@ -49,7 +49,8 @@ def notch(cs):
             yticks=[(0.5, "0.5"), (1, "1")], xlabel=r"\mathrm{Hz}", over=0.06)
     hz = sorted(set([k / 2 for k in range(0, 401)]))
     ax.curve([(f, gain(f, 0.9)) for f in hz[::4]], color="ink", width=1.0, dash="dashed")
-    ax.curve([(f, gain(f, 0.99)) for f in hz], color="accent", width=1.2)
+    for part in ([f for f in hz if f <= 50], [f for f in hz if f >= 50]):  # two curves, so that the zero has no miter
+        ax.curve([(f, gain(f, 0.99)) for f in part], color="accent", width=1.2)
     a.point(ax(60, gain(60, 0.99)), color="accent", r=2.2)
     a.label(ax(60, gain(60, 0.99)), "0.6178", pos="right", size="scriptsize", gap=4)
     a.caption = "the gain"

@@ -85,4 +85,5 @@ Prove in Lean that $5 + 4\cos x = |2 + e^{ix}|^2$ for real $x$. Use `Complex.sq_
 ## Talk about it
 
 - A friend says: "The filter has a pole at $2$, but the zero at $2$ cancels it. So it is safe." What do you answer?
-- Why can one gain belong to several filters, and how would you hear the difference?
+- Teach in your own words why one formula can belong to two signals.
+- Project: remove the echo from a recorded clap with a program, and show both plots.
