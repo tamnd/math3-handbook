@@ -9646,13 +9646,6 @@ symbols:
     meaning: the dimension h^1(D) of the first cohomology H^1(D) of a divisor D
     concept: first-cohomology-divisor
     volume: G6
-<<<<<<< HEAD
-  # A7 Commutative Algebra, Chapter 11
-  - latex: '\operatorname{edim} .'
-    meaning: the embedding dimension of a Noetherian local ring A, the dimension of m/m^2 over the residue field
-    concept: embedding-dimension
-    volume: A7
-=======
   # D5 Coding Theory, Chapter 8
   - latex: 't'
     meaning: the unique decoding radius
@@ -9670,4 +9663,8 @@ symbols:
     meaning: the value of an error
     concept: error-evaluator-polynomial
     volume: D5
->>>>>>> origin/main
+  # A7 Commutative Algebra, Chapter 11
+  - latex: '\operatorname{edim} .'
+    meaning: the embedding dimension of a Noetherian local ring A, the dimension of m/m^2 over the residue field
+    concept: embedding-dimension
+    volume: A7
