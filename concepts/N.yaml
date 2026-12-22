@@ -9909,3 +9909,106 @@
   home: N9/07-separation-eigenfunctions/08-psv-weyl
   prerequisites: [domain-monotonicity, dirichlet-eigenvalue]
   mathlib: none
+# N9 Partial Differential Equations, Chapter 10: Conservation laws, shocks and entropy solutions.
+- id: scalar-conservation-law
+  term:
+    en: scalar conservation law
+    vi: luật bảo toàn vô hướng
+  forms:
+    en: [scalar conservation laws]
+    vi: [các luật bảo toàn vô hướng]
+  home: N9/10-conservation-laws/01-pcs-opening
+  prerequisites: [partial-derivative, method-of-characteristics]
+  mathlib: none
+- id: burgers-equation
+  term:
+    en: "Burgers' equation"
+    vi: phương trình Burgers
+  home: N9/10-conservation-laws/01-pcs-opening
+  prerequisites: [scalar-conservation-law]
+  mathlib: none
+- id: integral-solution
+  term:
+    en: integral solution
+    vi: nghiệm tích phân
+  forms:
+    en: [integral solutions]
+    vi: [các nghiệm tích phân]
+  home: N9/10-conservation-laws/02-pcs-integral
+  prerequisites: [scalar-conservation-law]
+  mathlib: none
+- id: rankine-hugoniot-condition
+  term:
+    en: Rankine-Hugoniot condition
+    vi: điều kiện Rankine-Hugoniot
+  home: N9/10-conservation-laws/02-pcs-integral
+  prerequisites: [integral-solution]
+  mathlib: none
+- id: rarefaction-wave
+  term:
+    en: rarefaction wave
+    vi: sóng loãng
+  forms:
+    en: [rarefaction waves]
+    vi: [các sóng loãng]
+  home: N9/10-conservation-laws/03-pcs-nonunique
+  prerequisites: [integral-solution, convex-function]
+  mathlib: none
+- id: entropy-condition
+  term:
+    en: entropy condition
+    vi: điều kiện entropy
+  home: N9/10-conservation-laws/03-pcs-nonunique
+  prerequisites: [rankine-hugoniot-condition]
+  mathlib: none
+- id: shock-wave
+  term:
+    en: shock
+    vi: sóng xung kích
+  forms:
+    en: [shocks, shock wave, shock waves]
+    vi: [các sóng xung kích]
+  home: N9/10-conservation-laws/03-pcs-nonunique
+  prerequisites: [rankine-hugoniot-condition, entropy-condition]
+  mathlib: none
+- id: entropy-solution
+  term:
+    en: entropy solution
+    vi: nghiệm entropy
+  forms:
+    en: [entropy solutions]
+    vi: [các nghiệm entropy]
+  home: N9/10-conservation-laws/04-pcs-entropy
+  prerequisites: [integral-solution, entropy-condition]
+  mathlib: none
+- id: lax-oleinik-formula
+  term:
+    en: Lax-Oleinik formula
+    vi: công thức Lax-Oleinik
+  home: N9/10-conservation-laws/06-pcs-lax-oleinik
+  prerequisites: [entropy-solution, hopf-lax-formula]
+  mathlib: none
+- id: riemann-problem
+  term:
+    en: Riemann problem
+    vi: bài toán Riemann
+  forms:
+    en: [Riemann problems]
+    vi: [các bài toán Riemann]
+  home: N9/10-conservation-laws/07-pcs-riemann
+  prerequisites: [entropy-solution, rarefaction-wave, shock-wave]
+  mathlib: none
+- id: cole-hopf-transformation
+  term:
+    en: Cole-Hopf transformation
+    vi: phép biến đổi Cole-Hopf
+  home: N9/10-conservation-laws/08-pcs-burgers
+  prerequisites: [burgers-equation, heat-equation]
+  mathlib: none
+- id: godunov-scheme
+  term:
+    en: Godunov scheme
+    vi: lược đồ Godunov
+  home: N9/10-conservation-laws/09-pcs-godunov
+  prerequisites: [riemann-problem, upwind-scheme]
+  mathlib: none
