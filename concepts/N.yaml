@@ -11610,6 +11610,106 @@
   home: N13/07-bmo/08-hbm-commutator
   prerequisites: [bmo-space]
   mathlib: none
+- id: weight-function
+  term:
+    en: weight function
+    vi: hàm trọng
+  forms:
+    en: [weight functions]
+    vi: [các hàm trọng]
+  home: N13/09-weights/01-hwt-opening
+  prerequisites: [locally-integrable-function]
+  mathlib: none
+- id: muckenhoupt-weight
+  term:
+    en: Muckenhoupt weight
+    vi: trọng Muckenhoupt
+  forms:
+    en: ['$A_p$ weight', '$A_p$ weights', Muckenhoupt weights]
+    vi: ['trọng $A_p$', các trọng Muckenhoupt]
+  home: N13/09-weights/02-hwt-condition
+  prerequisites: [weight-function]
+  mathlib: none
+- id: a1-weight
+  term:
+    en: '$A_1$ weight'
+    vi: 'trọng $A_1$'
+  forms:
+    en: ['$A_1$ weights']
+    vi: ['các trọng $A_1$']
+  home: N13/09-weights/02-hwt-condition
+  prerequisites: [muckenhoupt-weight, hardy-littlewood-maximal-function]
+  mathlib: none
+- id: reverse-holder-weight
+  term:
+    en: reverse Hölder property of weights
+    vi: tính chất Hölder ngược của trọng
+  forms:
+    en: [reverse Hölder property]
+    vi: [tính chất Hölder ngược]
+  home: N13/09-weights/04-hwt-reverse-holder
+  prerequisites: [muckenhoupt-weight, dyadic-cube]
+  mathlib: none
+- id: a-infinity-weight
+  term:
+    en: '$A_\infty$ weight'
+    vi: 'trọng $A_\infty$'
+  forms:
+    en: ['$A_\infty$ weights']
+    vi: ['các trọng $A_\infty$']
+  home: N13/09-weights/04-hwt-reverse-holder
+  prerequisites: [muckenhoupt-weight, reverse-holder-weight]
+  mathlib: none
+- id: doubling-measure
+  term:
+    en: doubling measure
+    vi: độ đo nhân đôi
+  forms:
+    en: [doubling measures]
+    vi: [các độ đo nhân đôi]
+  home: N13/09-weights/04-hwt-reverse-holder
+  prerequisites: [radon-measure]
+  mathlib: IsUnifLocDoublingMeasure
+- id: rubio-de-francia-algorithm
+  term:
+    en: Rubio de Francia algorithm
+    vi: thuật toán Rubio de Francia
+  forms:
+    en: []
+    vi: []
+  home: N13/09-weights/05-hwt-factors
+  prerequisites: [a1-weight]
+  mathlib: none
+- id: jones-factorization
+  term:
+    en: Jones factorization
+    vi: phân tích Jones
+  forms:
+    en: []
+    vi: []
+  home: N13/09-weights/05-hwt-factors
+  prerequisites: [a1-weight, rubio-de-francia-algorithm]
+  mathlib: none
+- id: extrapolation-theorem-weights
+  term:
+    en: extrapolation theorem for weights
+    vi: định lý ngoại suy cho trọng
+  forms:
+    en: [extrapolation theorem]
+    vi: [định lý ngoại suy]
+  home: N13/09-weights/07-hwt-extrapolation
+  prerequisites: [muckenhoupt-weight, rubio-de-francia-algorithm]
+  mathlib: none
+- id: sparse-family
+  term:
+    en: sparse family
+    vi: họ thưa
+  forms:
+    en: [sparse families]
+    vi: [các họ thưa]
+  home: N13/09-weights/08-hwt-sharp
+  prerequisites: [dyadic-cube]
+  mathlib: none
 - id: spectral-measure
   term:
     en: spectral measure
