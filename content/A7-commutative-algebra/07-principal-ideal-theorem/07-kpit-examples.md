@@ -6,7 +6,7 @@ title: Examples
 
 We return to the curve of @sec:kpit-opening. Let $k$ be a field, $R = k[x, y, z, w]$, and $\varphi : R \to k[s, t]$ the homomorphism with
 $$ \varphi(x) = s^3 , \quad \varphi(y) = s^2 t , \quad \varphi(z) = s t^2 , \quad \varphi(w) = t^3 . $$
-Its kernel $\mathfrak{P}$ consists of the polynomials that vanish on the cone over the twisted cubic.
+Let $\mathfrak{P}$ be its kernel. For an infinite field $k$ it consists of the polynomials that vanish on the cone over the twisted cubic.
 
 ::: proposition prop:kpit-twisted-cubic (The twisted cubic)
 1. $\mathfrak{P} = (xz - y^2, xw - yz, yw - z^2)$, and $\mathfrak{P}$ is prime.
@@ -16,8 +16,8 @@ Its kernel $\mathfrak{P}$ consists of the polynomials that vanish on the cone ov
 
 ::: proof
 1. Let $I$ be the ideal of the three minors of @eq:kpit-minors. Each lies in $\mathfrak{P}$. Modulo $I$ we may replace $y^2$ by $xz$, $yz$ by $xw$ and $z^2$ by $yw$. Each step lowers the total degree in $y$ and $z$ of a monomial, so every polynomial is congruent modulo $I$ to a combination of the monomials
-$$ x^a w^b , \qquad x^a y w^b , \qquad x^a z w^b . $$
-Their images $s^{3a} t^{3b}$, $s^{3a + 2} t^{3b + 1}$ and $s^{3a + 1} t^{3b + 2}$ are distinct monomials, since the exponent of $s$ modulo $3$ tells the type and then $a$ and $b$ are determined. So a combination in $\mathfrak{P}$ is zero, and $\mathfrak{P} = I$. The ring $R/\mathfrak{P}$ is isomorphic to a subring of $k[s, t]$, a domain, so $\mathfrak{P}$ is prime.
+$$ x^i w^j , \qquad x^i y w^j , \qquad x^i z w^j . $$
+Their images $s^{3i} t^{3j}$, $s^{3i + 2} t^{3j + 1}$ and $s^{3i + 1} t^{3j + 2}$ are distinct monomials, since the exponent of $s$ modulo $3$ tells the type and then $i$ and $j$ are determined. So a combination in $\mathfrak{P}$ is zero, and $\mathfrak{P} = I$. The ring $R/\mathfrak{P}$ is isomorphic to a subring of $k[s, t]$, a domain, so $\mathfrak{P}$ is prime.
 2. The ring $B = k[s^3, s^2 t, s t^2, t^3] \cong R/\mathfrak{P}$ contains $k[s^3, t^3]$, a polynomial ring in two variables, and $s$ and $t$ are integral over it. So $B$ is integral over $k[s^3, t^3]$, and $\dim B = 2$ by @cor:intx-dimension and @cor:nlst-polynomial-dimension. By @eq:nlst-height-dim, $\operatorname{ht}(\mathfrak{P}) = 4 - 2 = 2$.
 3. Let $\mathfrak{m} = (x, y, z, w)$. The ideal $\mathfrak{P}$ contains no nonzero form of degree below $2$, and its forms of degree $2$ are the combinations of the three minors, which are linearly independent. Every element of $\mathfrak{m}\mathfrak{P}$ has only terms of degree $3$ and more. So taking the part of degree $2$ maps $\mathfrak{P}/\mathfrak{m}\mathfrak{P}$ onto a space of dimension $3$. If $\mathfrak{P} = (g_1, g_2)$, the classes of $g_1$ and $g_2$ would span $\mathfrak{P}/\mathfrak{m}\mathfrak{P}$, which is impossible.
 :::
@@ -55,6 +55,10 @@ The tests in `examples/A7/height/height_test.go` recover the three minors of @eq
 So the height theorem is not sharp for $\mathfrak{P}$ itself: the height is $2$ and the least number of generators is $3$. Up to radicals two equations suffice. Let $k$ be algebraically closed. The polynomials $y^2 - xz$ and $z^3 - 2yzw + xw^2$ lie in $\mathfrak{P}$, as $\varphi$ shows. Conversely, let $(x, y, z, w)$ be a common zero. Both are homogeneous, so if $w \neq 0$ we may scale to $w = 1$. Then the second gives $x = 2yz - z^3$, and the first gives $(y - z^2)^2 = 0$. So the point is $(z^3, z^2, z, 1)$, a zero of the three minors. For $w = 0$ we get $z = y = 0$, again a zero of the minors. By @thm:nlst-strong,
 $$ \operatorname{rad}(y^2 - xz, \ z^3 - 2yzw + xw^2) = \mathfrak{P} . $$
 The two quadrics of @fig:kpit-opening do less: by the same theorem and the computation of @sec:kpit-opening, the minimal primes of $(xz - y^2, yw - z^2)$ are $\mathfrak{P}$ and $(y, z)$.
+
+::: example ex:kpit-converse-cubic (The converse for the twisted cubic)
+Over any field, the proof of the converse in @sec:kpit-converse shows that both primes are minimal. The polynomial $xz - y^2$ is irreducible, as it has degree $1$ in $x$ with coprime coefficients $z$ and $-y^2$. So $(xz - y^2)$ is a prime of height $1$. The forms of degree $2$ in this prime are the constant multiples of $xz - y^2$, so $yw - z^2$ is not in it. By that proof, every prime minimal over $(xz - y^2, yw - z^2)$ has height $2$. The prime $\mathfrak{P}$ contains this ideal and has height $2$, so it is minimal over it. The same holds for $(y, z)$. So $\mathfrak{P}$ is minimal over two elements, but it is not the radical of the ideal that they generate.
+:::
 
 ## A Noetherian ring of infinite dimension
 

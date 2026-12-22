@@ -35,7 +35,7 @@ title: Solutions
 :::
 
 ::: answer chk:kpit-examples
-1. Replacing $y^2$ by $xz$ turns $x y^2 w$ into $x^2 z w$, of the type $x^a z w^b$ with $a = 2$ and $b = 1$. Both have the image $s^3 \cdot s^4 t^2 \cdot t^3 = s^6 \cdot s t^2 \cdot t^3 = s^7 t^5$.
+1. Replacing $y^2$ by $xz$ turns $x y^2 w$ into $x^2 z w$, of the type $x^i z w^j$ with $i = 2$ and $j = 1$. Both have the image $s^3 \cdot s^4 t^2 \cdot t^3 = s^6 \cdot s t^2 \cdot t^3 = s^7 t^5$.
 2. The chain $(0) \subsetneq (x_4) \subsetneq (x_4, x_5) \subsetneq (x_4, x_5, x_6) = \mathfrak{p}_3$ consists of primes of $A$ inside $\mathfrak{p}_3$, so they do not meet $S$. By @thm:lclz-prime-correspondence their extensions to $S^{-1}A$ form a chain of primes of length $3$.
 :::
 
@@ -59,7 +59,7 @@ Let $\mathfrak{p}$ be minimal over $(x)$. By @thm:kpit-principal, $\operatorname
 :::
 
 ::: solution exr:kpit-avoidance
-Induction on $n$, the case $n = 1$ being empty. Let $n \ge 2$. If $I$ lies in the union of $n - 1$ of the ideals, the induction hypothesis applies to them. Otherwise, for each $j$ pick $a_j \in I$ outside every $I_i$ with $i \neq j$. Then $a_j \in I_j$.
+Induction on $n$. For $n = 1$ there is nothing to show. Let $n \ge 2$. If $I$ lies in the union of $n - 1$ of the ideals, the induction hypothesis applies to them. Otherwise, for each $j$ pick $a_j \in I$ outside every $I_i$ with $i \neq j$. Then $a_j \in I_j$.
 
 For $n = 2$ put $a = a_1 + a_2 \in I$. If $a \in I_1$, then $a_2 = a - a_1 \in I_1$, which is false. In the same way $a \notin I_2$.
 
@@ -78,7 +78,7 @@ The ring $A$ has the basis $1, x, y$ over $\mathbb{F}_2$, with $x^2 = xy = y^2 =
 :::
 
 ::: solution exr:kpit-height-dim
-1. The primes of a product $A_1 \times A_2$ are the ideals $\mathfrak{p} \times A_2$ and $A_1 \times \mathfrak{q}$ with $\mathfrak{p}$, $\mathfrak{q}$ prime. So the primes of $A$ are $\mathfrak{p} \times k$ for the primes $\mathfrak{p}$ of $k[x]$, and $k[x] \times 0$. No prime lies strictly inside $k[x] \times 0$, and $k[x] \times 0$ lies in no other prime. The longest chains are $(0) \times k \subsetneq (f) \times k$ with $f$ irreducible, so $\dim A = 1$. For $I = k[x] \times 0$ we get $\operatorname{ht}(I) = 0$ and $A/I \cong k$, so the left side of @eq:kpit-height-dim is $0 < 1$.
+1. The minimal primes of $A$ are $(x)$ and $(y, z)$, as in @ex:kpit-two-components, so $\operatorname{ht}(I) = 0$. The ring $A/I$ is $k[x]$ localized at $(x)$, of dimension $1$. The ring $A/(x)$ is $k[y, z]$ localized at $(y, z)$, of dimension $2$. Every chain of primes can be extended downwards to start at a minimal prime, and $\dim A/(y, z) = 1$, so $\dim A = 2$. Now $0 + 1 < 2$.
 2. A nonzero prime $\mathfrak{p}$ satisfies $(0) \subsetneq \mathfrak{p} \subseteq \mathfrak{m}$. If $\mathfrak{p} \neq \mathfrak{m}$, this chain has length $2$. So the primes of $A$ are $(0)$ and $\mathfrak{m}$. For $I = 0$ both sides of @eq:kpit-height-dim equal $1$. For a proper $I \neq 0$ the only prime over $I$ is $\mathfrak{m}$, so $\operatorname{ht}(I) = 1$ and $\dim A/I = 0$. Again both sides equal $1$.
 :::
 
@@ -87,8 +87,8 @@ View $f = xy - zw$ as a polynomial of degree $1$ in $x$ over $R = k[y, z, w]$, w
 :::
 
 ::: solution exr:kpit-nonzerodivisor
-1. By @thm:lclz-prime-correspondence the primes of $A_{\mathfrak{p}}$ match the primes of $A$ inside $\mathfrak{p}$, and $\mathfrak{p}$ is the only one. So $\mathfrak{p}A_{\mathfrak{p}}$ is the only prime of $A_{\mathfrak{p}}$, hence its nilradical. Let $a \in \mathfrak{p}$. Then $a/1$ is nilpotent, so $s a^n = 0$ for some $s \notin \mathfrak{p}$ and $n \ge 1$. Take $n$ least with such an $s$. Put $b = s a^{n - 1}$. Then $b \neq 0$: for $n = 1$ this is $s \neq 0$, and for $n \ge 2$ it follows from the choice of $n$. Since $ab = 0$, the element $a$ is a zero divisor.
-2. Let $\mathfrak{p}$ be minimal over $(x)$. Then $\operatorname{ht}(\mathfrak{p}) \le 1$ by @thm:kpit-principal. If $\operatorname{ht}(\mathfrak{p}) = 0$, then $\mathfrak{p}$ is a minimal prime of $A$ that contains $x$, so $x$ is a zero divisor by part 1, which is false. So every prime minimal over $(x)$ has height $1$. Such primes exist by @prop:prsp-minimal-exist, as $(x) \neq A$. Hence $\operatorname{ht}((x)) = 1$.
+1. By @thm:lclz-prime-correspondence the primes of $A_{\mathfrak{p}}$ match the primes of $A$ inside $\mathfrak{p}$, and $\mathfrak{p}$ is the only one. So $\mathfrak{p}A_{\mathfrak{p}}$ is the only prime of $A_{\mathfrak{p}}$, hence its nilradical. Let $a \neq 0$ in $\mathfrak{p}$. Then $a/1$ is nilpotent, so $s a^n = 0$ for some $s \notin \mathfrak{p}$ and $n \ge 1$. Take $n$ least with such an $s$. Put $b = s a^{n - 1}$. Then $b \neq 0$: for $n = 1$ this is $s \neq 0$, and for $n \ge 2$ it follows from the choice of $n$. Since $ab = 0$, the element $a$ is a zero divisor.
+2. Let $\mathfrak{p}$ be minimal over $(x)$. Then $\operatorname{ht}(\mathfrak{p}) \le 1$ by @thm:kpit-principal. If $\operatorname{ht}(\mathfrak{p}) = 0$, then $\mathfrak{p}$ is a minimal prime of $A$ that contains $x$, so $x$, which is not $0$, is a zero divisor by part 1, which is false. So every prime minimal over $(x)$ has height $1$. Such primes exist by @prop:prsp-minimal-exist, as $(x) \neq A$. Hence $\operatorname{ht}((x)) = 1$.
 :::
 
 ::: solution exr:kpit-height-quotient
@@ -114,10 +114,16 @@ Since $J_i \subseteq I \neq A$, primes minimal over $J_i$ exist, so $\operatorna
 By A4, @prop:ufd-prime-criterion, $A$ is a unique factorization domain.
 :::
 
+::: solution exr:kpit-polynomial-bound
+1. By @thm:lclz-fibre the primes of $A[x]$ over a prime $\mathfrak{p}$ of $A$ match, with inclusions, the primes of $A[x] \otimes_A k(\mathfrak{p}) \cong k(\mathfrak{p})[x]$. This is a principal ideal domain, and its chains have at most two primes.
+2. The lower bound of the proof of @thm:kpit-polynomial holds for every ring. If $\dim A = r$ is finite, a chain of $m + 1$ primes of $A[x]$ contracts to at most $r + 1$ distinct primes of $A$, since these form a chain. By part 1 each is the contraction of at most two primes of the chain. So $m + 1 \le 2(r + 1)$, and $m \le 2r + 1$. If $\dim A = \infty$ there is nothing to show.
+3. Only the upper bound uses it. It needs @cor:kpit-local-finite for the finite height $d$ and @thm:kpit-converse in the Noetherian local ring $A_{\mathfrak{p}}$. It also needs @thm:kpit-height in $A_{\mathfrak{p}}[x]$, which is Noetherian by A4, @thm:noeth-hilbert-basis.
+:::
+
 ::: solution exr:kpit-nagata
 Write $V_i$ for the $i$-th block of variables, so $\mathfrak{p}_i = (V_i)$. A polynomial lies in $\mathfrak{p}_i$ exactly when each of its terms contains a variable of $V_i$. So a nonzero $f$ lies in $\mathfrak{p}_i$ only for the finitely many $i$ with $V_i$ meeting the variables of $f$.
 
-1. Let $f \neq 0$ in $J$, and let $F$ be the finite set of $i$ with $f \in \mathfrak{p}_i$. Suppose $J \not\subseteq \mathfrak{p}_i$ for every $i \in F$, and pick $h_i \in J \setminus \mathfrak{p}_i$. Let $A'$ be the polynomial ring in the finitely many variables that occur in $f$ and the $h_i$, and $J'$ the ideal of $A'$ generated by these elements. Every $g \in J'$ lies in $J$, so in some $\mathfrak{p}_i$, and then in the prime $\mathfrak{p}_i \cap A'$. For the finitely many blocks $V_i$ that meet the variables of $A'$ this prime is proper and nonzero. For the other blocks $\mathfrak{p}_i \cap A' = 0$, which lies in the others. So $J'$ lies in a finite union of primes of $A'$, and in one of them, $\mathfrak{p}_i \cap A'$, by @prop:kpit-avoidance. Then $f \in \mathfrak{p}_i$, so $i \in F$, and $h_i \in \mathfrak{p}_i$, a contradiction.
+1. The case $J = 0$ is trivial. Let $f \neq 0$ in $J$, and let $F$ be the finite set of $i$ with $f \in \mathfrak{p}_i$. Suppose $J \not\subseteq \mathfrak{p}_i$ for every $i \in F$, and pick $h_i \in J \setminus \mathfrak{p}_i$. Let $A'$ be the polynomial ring in the finitely many variables that occur in $f$ and the $h_i$, and $J'$ the ideal of $A'$ generated by these elements. Every $g \in J'$ lies in $J$, so in some $\mathfrak{p}_i$, and then in the prime $\mathfrak{p}_i \cap A'$. For the finitely many blocks $V_i$ that meet the variables of $A'$ this prime is proper and nonzero. For the other blocks $\mathfrak{p}_i \cap A' = 0$, which lies in the others. So $J'$ lies in a finite union of primes of $A'$, and in one of them, $\mathfrak{p}_i \cap A'$, by @prop:kpit-avoidance. Then $f \in \mathfrak{p}_i$, so $i \in F$, and $h_i \in \mathfrak{p}_i$, a contradiction.
 2. By @thm:lclz-prime-correspondence the primes of $B = S^{-1}A$ come from the primes of $A$ that do not meet $S$, that is, that lie in $\bigcup_i \mathfrak{p}_i$. By part 1 these are the primes inside some $\mathfrak{p}_i$. Distinct blocks give incomparable $\mathfrak{p}_i$, so the maximal ideals of $B$ are the $\mathfrak{p}_i B$. A nonzero $f/s$ lies in $\mathfrak{p}_i B$ exactly when $f \in \mathfrak{p}_i$, so in finitely many of them.
 3. Localizing $B$ at $\mathfrak{p}_i B$ inverts $A \setminus \mathfrak{p}_i$, so $B_{\mathfrak{p}_i B} \cong A_{\mathfrak{p}_i}$. The nonzero polynomials in the variables outside $V_i$ lie outside $\mathfrak{p}_i$. Inverting them first gives $L[V_i]$, where $L$ is the field of fractions of the polynomial ring in those variables. So $A_{\mathfrak{p}_i}$ is the localization of $L[V_i]$ at the prime $(V_i)$. It is Noetherian by A4, @thm:noeth-hilbert-basis and @prop:lclz-noetherian. By @prop:lclz-height its dimension is the height of $(V_i)$ in $L[V_i]$. This height is $i$. The chain of ideals generated by the first $j$ variables of $V_i$ has length $i$, and @thm:kpit-height gives at most $i$.
 4. Let $I_1 \subseteq I_2 \subseteq \dots$ be ideals of $R$. If all are $0$ there is nothing to show. Otherwise pick $f \neq 0$ in some $I_N$, and let $\mathfrak{m}_1, \dots, \mathfrak{m}_r$ be the maximal ideals that contain $f$. For each $j$ the chain $(I_n)_{\mathfrak{m}_j}$ stops in the Noetherian ring $R_{\mathfrak{m}_j}$, say from $n_j$ on. At any other maximal ideal $\mathfrak{m}$, the image of $f$ is a unit, so $(I_n)_{\mathfrak{m}} = R_{\mathfrak{m}}$ for $n \ge N$. Let $n_0$ be the largest of $N, n_1, \dots, n_r$. For $n \ge n_0$ the module $I_n/I_{n_0}$ vanishes at every maximal ideal, so it is $0$ by @prop:lclz-exact-local. So the chain stops, and $R$ is Noetherian. By parts 2 and 3, $B$ satisfies these hypotheses, so it is Noetherian. Its maximal ideal $\mathfrak{p}_i B$ has height $i$ by @prop:lclz-height and part 3, so $\dim B = \infty$.
@@ -129,10 +135,17 @@ Write $V_i$ for the $i$-th block of variables, so $\mathfrak{p}_i = (V_i)$. A po
 3. The ring $A$ is not Noetherian. Each $s/t^n$ lies in $A$, and $s/t^n = t \cdot s/t^{n + 1}$, so $(s/t^n) \subseteq (s/t^{n + 1})$. If $s/t^{n + 1} = g \cdot s/t^n$ with $g \in A$, then $g = 1/t$ in the domain $K[s]$, but $g(0) = 1/t \notin D$. So the chain $(s) \subsetneq (s/t) \subsetneq (s/t^2) \subsetneq \dots$ never stops.
 :::
 
+::: solution exr:kpit-krull-argument
+1. The ideals of the ring $A/(x)$ are $A$-submodules, so $A/(x)$ is Artinian. Its primes are maximal by @thm:nart-akizuki, so $\mathfrak{m}$ is the only prime of $A$ that contains $x$, and $x \notin \mathfrak{q}$. Put $J_n = \mathfrak{q}^{(n)} + (x)$. These ideals decrease, and each $A/J_n$ is a quotient of $A/(x)$. By @thm:flen-length-additive the lengths $\ell(A/J_n)$ do not decrease and are at most $\ell(A/(x))$. So they are constant from some $N$ on, and then $\ell(J_n/J_{n + 1}) = 0$, again by @thm:flen-length-additive. So $J_n = J_{n + 1}$ for $n \ge N$.
+2. Let $a \in \mathfrak{q}^{(n)}$ and write $a = b + cx$ with $b \in \mathfrak{q}^{(n + 1)}$. Then $cx \in \mathfrak{q}^{(n)}$. This ideal is $\mathfrak{q}$-primary by @prop:pdec-symbolic, which needs no chain condition, and $x \notin \mathfrak{q}$, so $c \in \mathfrak{q}^{(n)}$. Hence $M = \mathfrak{q}^{(n)}/\mathfrak{q}^{(n + 1)}$ satisfies $M = xM \subseteq \mathfrak{m}M$. It is finitely generated, so $M = 0$ by Nakayama's lemma (A6, @thm:jrad-nakayama).
+3. Take such an $n$, and put $\mathfrak{n} = \mathfrak{q}A_{\mathfrak{q}}$. By the definition of the symbolic power and @lem:lclz-ideals, $\mathfrak{q}^{(n)}A_{\mathfrak{q}} = \mathfrak{n}^n$, and likewise for $n + 1$. So $\mathfrak{n}^n$ is finitely generated and equals $\mathfrak{n}^{n + 1} = \mathfrak{n} \cdot \mathfrak{n}^n$. Nakayama's lemma in the local ring $A_{\mathfrak{q}}$ gives $\mathfrak{n}^n = 0$. Hence $\mathfrak{n}$ is the only prime of $A_{\mathfrak{q}}$, and $\operatorname{ht}(\mathfrak{q}) = 0$.
+4. In a Noetherian ring, localize at $\mathfrak{p}$ as in the proof of @thm:kpit-principal. Every ideal is finitely generated, and $A/(x)$ has finite length as in the text. So every prime strictly below $\mathfrak{p}$ has height $0$, and $\operatorname{ht}(\mathfrak{p}) \le 1$. In the example, $A_{\mathfrak{m}}/(t) \cong A/\mathfrak{m} = k$ has length $1$, by part 2 of @exr:kpit-not-noetherian. The prime $\mathfrak{q}A_{\mathfrak{m}}$ lies strictly inside $\mathfrak{m}A_{\mathfrak{m}}$ and contains $s \neq 0$, so its height is at least $1$ in the domain $A_{\mathfrak{m}}$. By part 3, only finitely many of its symbolic powers are finitely generated.
+:::
+
 ::: solution exr:kpit-compute
 For $(xy, xz)$ the program lists the sets $\{x\}$ and $\{y, z\}$, so the minimal primes are $(x)$ and $(y, z)$ and the height is $1$. The zero set is the plane $x = 0$ together with the $x$-axis. For $(xy, yz, xz)$ it lists $\{x, y\}$, $\{x, z\}$ and $\{y, z\}$, so the height is $2$. The zero set is the union of the three coordinate axes. The matrix with rows $(x, y, z, w)$ and $(y, z, w, v)$ has $\binom{4}{2} = 6$ minors:
 $$ xz - y^2 , \quad xw - yz , \quad xv - yw , \quad yw - z^2 , \quad yv - zw , \quad zv - w^2 . $$
-They cut out the cone over the rational normal curve $(s^4 : s^3 t : s^2 t^2 : s t^3 : t^4)$ in four-dimensional projective space.
+The minors vanish on the cone over the rational normal curve $(s^4 : s^3 t : s^2 t^2 : s t^3 : t^4)$ in four-dimensional projective space. That they cut out exactly this cone is stated here without proof.
 :::
 
 ::: solution exr:kpit-lean

@@ -37,7 +37,7 @@ for x in np.linspace(-1.5, 1.5, 31):
 
 ALT = ("Two translucent surfaces in space with axes x, y, z: a parabolic cylinder y = z^2 and a double cone "
        "xz = y^2. A thick curve, the twisted cubic, runs along both. A dashed line on the x-axis, y = z = 0, also "
-       "lies on both surfaces.")
+       "lies on both surfaces. Each surface carries its equation.")
 
 T, XR = 1.1, 1.4
 
@@ -65,3 +65,5 @@ def opening(c):
     c.axes3(length=(1.9, 1.6, 1.4), labels=("x", "y", "z"))
     c.label(cubic(1.1), "C", pos="right", color="accent", size="small")
     c.label((-XR, 0, 0), "L", pos="left", size="small")
+    c.label((XR, T ** 2, -T), "y = z^2", pos="right", size="footnotesize", color="muted")
+    c.label(cone(-0.75, math.pi / 2), "xz = y^2", pos="left", size="footnotesize", color="accent")

@@ -27,7 +27,7 @@ Prove @cor:kpit-local-finite.
 :::
 
 ::: exercise exr:kpit-height-dim {level=2}
-1. Let $A = k[x] \times k$ for a field $k$. Find the primes of $A$ and $\dim A$. Show that @eq:kpit-height-dim is strict for $I = k[x] \times 0$.
+1. Let $A$ be $k[x, y, z]/(xy, xz)$ localized at $(x, y, z)$, and $I = (y, z)$. Find $\operatorname{ht}(I)$, $\dim A/I$ and $\dim A$, and show that @eq:kpit-height-dim is strict.
 2. Let $A$ be a Noetherian local domain of dimension $1$. Show that equality holds in @eq:kpit-height-dim for every proper ideal $I$.
 :::
 
@@ -36,9 +36,9 @@ Show that $xy - zw$ is irreducible in $k[x, y, z, w]$, and that $(xy - zw)$ is a
 :::
 
 ::: exercise exr:kpit-nonzerodivisor {level=3}
-Let $A$ be a Noetherian ring and $x \in A$ neither a unit nor a zero divisor.
+Let $A$ be a Noetherian ring and $x \in A$ neither $0$ nor a unit nor a zero divisor.
 
-1. Let $\mathfrak{p}$ be a minimal prime of $A$. Show that every element of $\mathfrak{p}$ is a zero divisor. Use that $\mathfrak{p}A_{\mathfrak{p}}$ is the only prime of $A_{\mathfrak{p}}$.
+1. Let $\mathfrak{p}$ be a minimal prime of $A$. Show that every nonzero element of $\mathfrak{p}$ is a zero divisor. Use that $\mathfrak{p}A_{\mathfrak{p}}$ is the only prime of $A_{\mathfrak{p}}$.
 2. Deduce that every prime minimal over $(x)$ has height exactly $1$, so that $\operatorname{ht}((x)) = 1$.
 :::
 
@@ -57,6 +57,14 @@ Let $A$ be a Noetherian ring and $I$ a proper ideal with $\operatorname{ht}(I) =
 Prove @prop:kpit-ufd. For the direction from height $1$ primes to unique factorization, first show that every nonzero nonunit of a Noetherian domain is a product of irreducible elements.
 :::
 
+::: exercise exr:kpit-polynomial-bound {level=3}
+Let $A \neq 0$ be a ring, not necessarily Noetherian.
+
+1. Show that a chain of primes of $A[x]$ contains at most two primes with the same contraction to $A$. Use @thm:lclz-fibre.
+2. Deduce $\dim A + 1 \le \dim A[x] \le 2 \dim A + 1$.
+3. Where does the proof of @thm:kpit-polynomial use that $A$ is Noetherian?
+:::
+
 ::: exercise exr:kpit-nagata {level=4 source=nagata1962}
 Prove the claims about Nagata's ring $B = S^{-1}A$ of @sec:kpit-examples in steps.
 
@@ -66,7 +74,7 @@ Prove the claims about Nagata's ring $B = S^{-1}A$ of @sec:kpit-examples in step
 4. Let $R$ be a ring in which every local ring $R_{\mathfrak{m}}$ at a maximal ideal is Noetherian, and every nonzero element lies in finitely many maximal ideals. Show that $R$ is Noetherian. Conclude that $B$ is Noetherian with $\dim B = \infty$.
 :::
 
-::: exercise exr:kpit-not-noetherian {level=4}
+::: exercise exr:kpit-not-noetherian {level=3}
 Let $k$ be a field, $K = k(t)$, $D = k[t]_{(t)}$, and $A = \{ f \in K[s] : f(0) \in D \}$.
 
 1. Show that $\mathfrak{q} = sK[s]$ and $\mathfrak{m} = \{ f \in A : f(0) \in tD \}$ are primes of $A$, and that $\mathfrak{m}$ is maximal.
@@ -74,8 +82,17 @@ Let $k$ be a field, $K = k(t)$, $D = k[t]_{(t)}$, and $A = \{ f \in K[s] : f(0) 
 3. Which hypothesis of @thm:kpit-principal fails? Find an ascending chain of ideals of $A$ that does not stop.
 :::
 
+::: exercise exr:kpit-krull-argument {level=4 source=beachyweakley1984}
+The symbolic power argument of @thm:kpit-principal needs less than the Noetherian hypothesis. Let $(A, \mathfrak{m})$ be a local ring, not necessarily Noetherian, and $x \in \mathfrak{m}$ such that $A/(x)$ has finite length as an $A$-module. Let $\mathfrak{q} \subsetneq \mathfrak{m}$ be a prime such that $\mathfrak{q}^{(n)}$ is finitely generated for infinitely many $n$.
+
+1. Show that $x \notin \mathfrak{q}$, and that there is $N$ with $\mathfrak{q}^{(n)} + (x) = \mathfrak{q}^{(n + 1)} + (x)$ for all $n \ge N$.
+2. Show that $\mathfrak{q}^{(n)} = \mathfrak{q}^{(n + 1)}$ for every $n \ge N$ with $\mathfrak{q}^{(n)}$ finitely generated.
+3. Deduce $\operatorname{ht}(\mathfrak{q}) = 0$.
+4. Deduce @thm:kpit-principal. For the ring $A$ of @exr:kpit-not-noetherian localized at $\mathfrak{m}$, deduce that only finitely many symbolic powers of $\mathfrak{q}A_{\mathfrak{m}}$ are finitely generated.
+:::
+
 ::: exercise exr:kpit-compute {level=2 compute=true}
-Run @alg:kpit-monomial-height on $(xy, xz)$ and on $(xy, yz, xz)$ in $k[x, y, z]$. List the minimal primes and the heights, and draw the zero sets. Then run @alg:kpit-minors on the matrix with rows $(x, y, z, w)$ and $(y, z, w, v)$, and count the minors.
+Run @alg:kpit-monomial-height on $(xy, xz)$ and on $(xy, yz, xz)$ in $k[x, y, z]$. List the minimal primes and the heights, and describe the zero sets. Then run @alg:kpit-minors on the matrix with rows $(x, y, z, w)$ and $(y, z, w, v)$, and count the minors.
 :::
 
 ::: exercise exr:kpit-lean {level=2 lean=true}
