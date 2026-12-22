@@ -53,7 +53,25 @@ except that the two corner entries of the first matrix are $1/\ell$ and those of
 6. return $\mathrm{hi}$, an upper bound for the $k$-th Robin eigenvalue up to $\tau$
 :::
 
-By Sylvester's law of inertia, the number of negative pivots of $K - \sigma M$ is the number of its negative eigenvalues, which is the number of eigenvalues of $K x = \lambda M x$ below $\sigma$. The lower bound $-32 h^2$ of the form also bounds the discrete problem, so the bracket in step 4 is valid. The code in `examples/N12/forms` gives, for $h = 10$ and $N = 64$, the first eigenvalue $6.9054$, above the exact $6.9047$, and the error falls by a factor near $4$ each time $N$ doubles.
+By Sylvester's law of inertia, the number of negative pivots of $K - \sigma M$ is the number of its negative eigenvalues, which is the number of eigenvalues of $K x = \lambda M x$ below $\sigma$. The lower bound $-32 h^2$ of the form also bounds the discrete problem, so the bracket in step 4 is valid.
+
+```go file=examples/N12/forms/forms.go region=robinfem
+lo, hi := -32*h*h-1, 1.0
+for RobinCount(h, n, hi) < k {
+    hi *= 2
+}
+for hi-lo > tol {
+    s := (lo + hi) / 2
+    if RobinCount(h, n, s) >= k {
+        hi = s
+    } else {
+        lo = s
+    }
+}
+return hi
+```
+
+For $h = 10$ the exact first eigenvalue is $6.90468$, and the code gives $6.92022$, $6.90856$, $6.90565$ and $6.90492$ for $N = 16, 32, 64, 128$. The errors $1.55 \cdot 10^{-2}$, $3.88 \cdot 10^{-3}$, $9.70 \cdot 10^{-4}$ and $2.43 \cdot 10^{-4}$ fall by a factor near $4$ each time $N$ doubles. For $h = -2$ the values $-5.74616$, $-5.75422$, $-5.75624$ and $-5.75675$ approach $-5.75692$ from above in the same way.
 
 ::: check chk:qfrm-extensions
 1. Show that the Krein form of @ex:qfrm-krein-interval is $\int_0^1 |u'|^2 - |u(1) - u(0)|^2$ on $D(A_K)$, and that it is $\ge 0$.
