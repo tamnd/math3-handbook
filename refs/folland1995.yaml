@@ -1,0 +1,11 @@
+key: folland1995
+type: book
+authors: [Gerald B. Folland]
+title: Introduction to Partial Differential Equations
+publisher: Princeton University Press
+address: Princeton
+edition: 2
+year: 1995
+isbn: 978-0-691-04361-6
+open: false
+note: A graduate text with distributions and the Fourier transform. The heat operator is the subject of Chapter 4 and the wave operator that of Chapter 5.

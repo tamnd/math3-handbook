@@ -1,0 +1,11 @@
+key: siegel1921a
+type: article
+authors: [Carl Siegel]
+title: Approximation algebraischer Zahlen
+journal: Mathematische Zeitschrift
+volume: 10
+year: 1921
+pages: 173-213
+doi: 10.1007/BF01211608
+open: false
+note: In German. Approximates algebraic numbers by the elements of a number field. The finiteness of the solutions of x + y = 1 in units of a ring of integers goes back to this paper.

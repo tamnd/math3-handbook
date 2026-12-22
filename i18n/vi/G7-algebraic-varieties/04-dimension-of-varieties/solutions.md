@@ -102,8 +102,8 @@ Cho $\varphi : \mathbb{P}^n \to \mathbb{P}^1$ là một cấu xạ không là h�
 :::
 
 ::: solution exr:vdim-two-surfaces
-1. Các mặt phẳng $x = y = 0$ và $z = w = 0$ trong $\mathbb{A}^4$ chỉ có gốc tọa độ là điểm chung. Định lý cho chặn $2 + 2 - 4 = 0$ cho số chiều, nên ở đây nó là một đẳng thức.
-2. Nếu $x = y = 0$ hoặc $z = w = 0$ thì $xw - yz = 0$. Vậy cả hai mặt phẳng nằm trong $Q$. Nếu chặn của định lý đúng với $Q$ có số chiều $3$ ở vị trí của $\mathbb{A}^4$ thì mỗi thành phần của giao sẽ có số chiều ít nhất là $2 + 2 - 3 = 1$. Nhưng giao là một điểm. Chứng minh hỏng vì đường chéo của $Q$ không được cho bởi ba phương trình trong $Q \times Q$ gần gốc tọa độ.
+1. Các mặt phẳng $x = y = 0$ và $z = w = 0$ trong $\mathbb{A}^4$ chỉ có gốc tọa độ là điểm chung. Định lý cho cận $2 + 2 - 4 = 0$ cho số chiều, nên ở đây nó là một đẳng thức.
+2. Nếu $x = y = 0$ hoặc $z = w = 0$ thì $xw - yz = 0$. Vậy cả hai mặt phẳng nằm trong $Q$. Nếu cận của định lý đúng với $Q$ có số chiều $3$ ở vị trí của $\mathbb{A}^4$ thì mỗi thành phần của giao sẽ có số chiều ít nhất là $2 + 2 - 3 = 1$. Nhưng giao là một điểm. Chứng minh hỏng vì đường chéo của $Q$ không được cho bởi ba phương trình trong $Q \times Q$ gần gốc tọa độ.
 :::
 
 ::: solution exr:vdim-codimension-one
@@ -131,7 +131,7 @@ là toàn ánh. Nguồn của nó bất khả quy, vì là một tập con mở 
 
 *Các thớ.* Cho $B$ là nhóm các ma trận tam giác trên khả nghịch. Nó mở trong một không gian có số chiều $n(n + 1)/2$. Nếu $\psi(g, u) = A$ thì cũng có $\psi(gb, b^{-1}ub) = A$ với $b \in B$, và $b^{-1}ub \in U$. Ánh xạ $B \to \psi^{-1}(A)$, $b \mapsto (gb, b^{-1}ub)$, là một đẳng cấu lên một tập con đóng của thớ: ảnh là tập mọi $(h, v)$ trong $\mathrm{GL}_n(k) \times U$ với $g^{-1}h \in B$ và $v = h^{-1}Ah$. Vậy mọi thớ có số chiều ít nhất là $n(n + 1)/2$. Theo phần 2 của @thm:vdim-fibres một thớ nào đó có số chiều $n^2 + n(n - 1)/2 - \dim N$. Do đó
 $$ \dim N \le n^2 + \frac{n(n - 1)}2 - \frac{n(n + 1)}2 = n^2 - n . $$
-Cùng với chặn thứ nhất ta được $\dim N = n^2 - n$.
+Cùng với cận thứ nhất ta được $\dim N = n^2 - n$.
 :::
 
 ::: solution exr:vdim-linear-subspace

@@ -1,0 +1,41 @@
+---
+title: Undoing an echo
+---
+
+Let $D \ge 1$ be the delay in samples and $a$ the size of the echo. The record is
+$$ y[n] = x[n] + a\, x[n-D] . $$ {#eq:ztrf-echo}
+We know $y$, $a$ and $D$, and we want $x$.
+
+## One line of code
+
+Try it with small numbers. Let $D = 2$ and $a = \frac12$, and let the sound be $x = (1, 2)$ at the times $0$ and $1$. Then $y = (1, 2, \frac12, 1)$. At the times $0$ and $1$ no echo has arrived, so $x[0] = 1$ and $x[1] = 2$. At the time $2$ the echo of $x[0]$ is there, and we know its size: $x[2] = \frac12 - \frac12 \cdot 1 = 0$. In the same way $x[3] = 0$. The sound is back.
+
+In general we solve @eq:ztrf-echo for $x[n]$:
+$$ x[n] = y[n] - a\, x[n-D] . $$ {#eq:ztrf-echo-inverse}
+The right side uses a value of $x$ that is already known. So this is a recursion (@alg:ltis-filter) with the input $y$.
+
+What does the recursion do to an error in $y$? The impulse gives $1$ at the time $0$. After $D$ steps it comes back with the factor $-a$, and after $2D$ steps with $(-a)^2$. So the impulse response $g$ is
+$$ g[kD] = (-a)^k \quad (k \ge 0), \qquad g[n] = 0 \ \text{for all other } n , \qquad \lVert g \rVert_1 = \sum_{k \ge 0} |a|^k . $$ {#eq:ztrf-echo-taps}
+For $|a| < 1$ the sum is $\frac{1}{1 - |a|}$. By @thm:ltis-stability the inverse is stable, and an error of size at most $\varepsilon$ in each $y[n]$ gives an error of at most $\frac{\varepsilon}{1 - |a|}$ in each $x[n]$. For $a = 0.6$ the factor is $2.5$. See @fig:ztrf-echo.
+
+## An echo that is louder than the voice
+
+Let $a = 2$. The recursion @eq:ztrf-echo-inverse is still correct for exact numbers, but $\lVert g \rVert_1 = \infty$, and an error of $10^{-6}$ in $y[0]$ gives an error of $2^{40} \cdot 10^{-6}$ after $40$ delays, which is more than a million.
+
+There is another way. Solve the equation for the older sample:
+$$ x[n] = \frac1a\, y[n+D] - \frac1a\, x[n+D] . $$ {#eq:ztrf-echo-future}
+Start at the end of the record, where $x$ is $0$, and go backward in time. Each step divides an old error by $2$. The taps of this inverse are $\frac1a, -\frac{1}{a^2}, \frac{1}{a^3}, \dots$ at the times $-D, -2D, -3D, \dots$, and their absolute values have the sum $\frac{1}{|a| - 1}$. So the inverse is stable, but it is not causal: it needs the record of the future. For a stored record this does no harm.
+
+For $|a| = 1$ neither way is stable, and no other way helps. Take $a = 1$ and the tone $x[n] = e^{i\omega n}$ with $\omega = \frac{\pi}{D}$. The echo comes half a period late, so $y = 0$. Nobody can tell this record from silence.
+
+## Filters as polynomials
+
+In @ex:ltis-polynomial a finite filter became a polynomial, and the convolution became the product. Now write $z^{-1}$ for the variable, that is, for a delay by one step. The echo is the polynomial $H(z) = 1 + a\, z^{-D}$. To undo the filter we expand $\frac{1}{H(z)}$, and there are two ways to do it:
+$$ \frac{1}{1 + a z^{-D}} = \sum_{k \ge 0} (-a)^k z^{-kD} , \qquad \frac{1}{1 + a z^{-D}} = \frac{a^{-1} z^D}{1 + a^{-1} z^D} = \sum_{k \ge 1} (-1)^{k-1} a^{-k} z^{kD} . $$ {#eq:ztrf-two-expansions}
+The first series has the taps of @eq:ztrf-echo-inverse, and the second those of @eq:ztrf-echo-future. The first series converges for $|z|^D > |a|$, the second for $|z|^D < |a|$. So the formula fixes a filter only together with the place where the series converges. The filter is stable if this place contains the unit circle $|z| = 1$, because $\sum_n |g[n]|$ is the sum of the absolute values of the terms there.
+
+::: check chk:ztrf-opening
+1. A record has $y = (4, 0, 3, 0, \dots)$, with $y[n] = 0$ for $n \ge 3$, and the echo has $a = -\frac12$ and $D = 1$. Find $x[0], \dots, x[4]$ with @eq:ztrf-echo-inverse.
+2. The two walls of a street give $y[n] = x[n] + a\, x[n-D] + b\, x[n-E]$ with $0 < D < E$. Write the recursion that removes both echoes. Show that it is stable if $|a| + |b| < 1$.
+3. For which $a$ does the filter $1 + a z^{-D}$ have a stable inverse, and for which $a$ is this inverse causal?
+:::

@@ -14,7 +14,7 @@ The set $C$ holds $k + 1$ of the $3k + 1$ nonzero residues, a little more than a
 
 ## The theorem
 
-::: theorem thm:fmm-sum-free (Erdős)
+::: theorem thm:fmm-sum-free (Erdős) {lean="none: the proof embeds the set in `ℤ/p` for a prime `p ≡ 2 (mod 3)` and averages; the proof is long"}
 Every set $B$ of $n$ nonzero integers contains a sum-free subset of more than $n/3$ elements.
 :::
 

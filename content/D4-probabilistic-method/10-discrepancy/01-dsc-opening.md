@@ -28,7 +28,7 @@ If $\operatorname{disc}(\mathcal{S}) < \lvert S_i \rvert$ for each $i$, then a b
 
 Choose each $\chi(j)$ to be $+1$ or $-1$ with probability $1/2$, independently. For a set $S$ the sum $\chi(S)$ has mean 0 and variance $\lvert S \rvert$. Hoeffding's inequality bounds the chance of a large sum, and the union bound handles all the sets at once.
 
-::: theorem thm:dsc-random (A random coloring)
+::: theorem thm:dsc-random (A random coloring) {lean="none: Chernoff bounds for `±1` sums in counting form are not in Mathlib"}
 Let $\mathcal{S} = (S_1, \dots, S_m)$ be a set system on $[n]$, with $n, m \ge 1$, and let
 $$ t = \sqrt{2 n \ln(2m)} . $$ {#eq:dsc-random-bound}
 A uniform random coloring $\chi$ has $\lvert \chi(S_i) \rvert \le t$ for every $i$ with positive probability. So $\operatorname{disc}(\mathcal{S}) \le \sqrt{2 n \ln(2m)}$. In particular, $n$ sets on $n$ points have discrepancy at most $\sqrt{2 n \ln(2n)}$.

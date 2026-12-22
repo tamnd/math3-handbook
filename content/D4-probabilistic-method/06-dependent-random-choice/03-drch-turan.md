@@ -6,7 +6,7 @@ The [[extremal-number|extremal number]] $\operatorname{ex}(n, H)$ is the largest
 $$ \operatorname{ex}(n, K_{s,t}) \le \frac{1}{2} (t - 1)^{1/s} \, n^{2 - 1/s} + \frac{(s - 1) \, n}{2} , $$
 and for the 4-cycle, $\operatorname{ex}(n, C_4) = (\frac{1}{2} + o(1)) \, n^{3/2}$ (@thm:tur-c4). Dependent random choice gives the exponent $2 - 1/r$ for every bipartite graph in which the vertices of one part have degree at most $r$.
 
-::: theorem thm:drch-turan-bipartite (Bipartite graphs with bounded degree on one side)
+::: theorem thm:drch-turan-bipartite (Bipartite graphs with bounded degree on one side) {lean="none: rests on lem:drch-embedding and subgraph containment; the proof is long"}
 Let $H$ be a bipartite graph with parts $A$ and $B$, where $a = \lvert A \rvert \ge 1$ and $b = \lvert B \rvert$, and let $h = a + b$. Let $r \ge 1$, and suppose that each vertex of $B$ has at most $r$ neighbors. Then each graph with $n$ vertices and at least $h \, n^{2 - 1/r}$ edges contains $H$. So
 $$ \operatorname{ex}(n, H) < h \, n^{2 - 1/r} . $$
 :::
@@ -37,7 +37,7 @@ The ratio of the bound of @thm:drch-turan-bipartite to the bound of @thm:tur-kst
 
 For $K_{s,t}$ the lemma gives the bound directly, with no embedding step, and with a constant close to that of @thm:tur-kst.
 
-::: proposition prop:drch-kst-again (Complete bipartite graphs by dependent random choice)
+::: proposition prop:drch-kst-again (Complete bipartite graphs by dependent random choice) {lean="none: rests on thm:drch-lemma with real estimates; the proof is long"}
 Let $1 \le s \le t$. Each graph with $n$ vertices and at least
 $$ \frac{1}{2} \left( \frac{t^s}{s!} + s \right)^{1/s} n^{2 - 1/s} $$
 edges contains $K_{s,t}$.

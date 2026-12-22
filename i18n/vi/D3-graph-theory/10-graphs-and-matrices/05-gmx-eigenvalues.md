@@ -1,7 +1,7 @@
 ---
 title: Trị riêng lớn nhất và tính đan xen
 source: content/D3-graph-theory/10-graphs-and-matrices/05-gmx-eigenvalues.md
-source_hash: "3d096d40"
+source_hash: "fd5e8e53"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$ R(\mathbf{x}) = \frac{\sum_i c_i^2\lambda_i}{\sum_i c_i^2} . $$ {#eq:gmx-rayl
 
 ## Trị riêng lớn nhất
 
-::: theorem thm:gmx-degree-bounds (Các cận theo bậc)
+::: theorem thm:gmx-degree-bounds (Các cận theo bậc) {lean="none: Mathlib has the Rayleigh quotient, but not its link to the largest eigenvalue of the adjacency matrix"}
 Cho $G$ có bậc trung bình $\bar d = 2m/n$ và bậc lớn nhất $\Delta$. Khi đó $\bar d \le \lambda_1 \le \Delta$. Hơn nữa $\lambda_1 = \bar d$ khi và chỉ khi $G$ chính quy.
 :::
 
@@ -26,7 +26,7 @@ Nếu $G$ là $k$-chính quy, thì $\bar d = \Delta = k$. Nếu $\lambda_1 = \ba
 
 Với hình sao $K_{1,n-1}$, $\bar d < 2$ và $\Delta = n - 1$, nhưng $\lambda_1 = \sqrt{n - 1}$. Kết quả tiếp theo là định lý Perron và Frobenius cho đồ thị; A2 chứng minh nó cho mọi ma trận có các phần tử không âm. Với đồ thị, chứng minh ngắn.
 
-::: proposition prop:gmx-perron-graph (Định lý Perron cho đồ thị)
+::: proposition prop:gmx-perron-graph (Định lý Perron cho đồ thị) {lean="none: A2 has the Perron-Frobenius theorem, but its link to the sorted eigenvalues of a graph is long"}
 Cho $G$ là một đồ thị liên thông. Khi đó:
 
 1. $\lambda_1$ có một vectơ riêng với mọi phần tử đều dương;
@@ -44,7 +44,7 @@ Vectơ riêng đơn vị dương ứng với $\lambda_1$ là [vectơ Perron]{.id
 
 ## Đồ thị hai phía và đường kính
 
-::: theorem thm:gmx-bipartite-symmetric (Đồ thị hai phía có phổ đối xứng)
+::: theorem thm:gmx-bipartite-symmetric (Đồ thị hai phía có phổ đối xứng) {lean="none: needs the multiplicities of eigenvalues and the traces of powers; the proof is long"}
 Một đồ thị $G$ là hai phía khi và chỉ khi phổ của nó đối xứng qua 0: với mọi $\lambda$, bội của $\lambda$ và của $-\lambda$ bằng nhau. Một đồ thị liên thông $G$ là hai phía khi và chỉ khi $\lambda_n = -\lambda_1$.
 :::
 
@@ -56,7 +56,7 @@ Nếu phổ đối xứng, thì $\operatorname{tr} A^k = \sum_i \lambda_i^k = 0$
 Cho $G$ liên thông với $\lambda_n = -\lambda_1$, và cho $\mathbf{x}$ là một vectơ riêng ứng với $\lambda_n$. Với $\lambda = \lambda_n$, @eq:gmx-perron-chain là một dãy đẳng thức. Như trong chứng minh của @prop:gmx-perron-graph, không phần tử nào của $\mathbf{x}$ bằng không. Đẳng thức trong bất đẳng thức tam giác, với $\sum a_{uv}x_ux_v = \lambda_n\mathbf{x}^{\mathsf T}\mathbf{x} < 0$, nghĩa là $x_ux_v < 0$ với mọi cạnh $uv$. Vậy dấu của $\mathbf{x}$ chia $V$ thành hai phía, không có cạnh nào nằm trong một phía.
 :::
 
-::: theorem thm:gmx-diameter (Đường kính và số trị riêng phân biệt)
+::: theorem thm:gmx-diameter (Đường kính và số trị riêng phân biệt) {lean="none: needs the minimal polynomial of the adjacency matrix and counts of walks; the proof is long"}
 Một đồ thị liên thông có đường kính $D$ có ít nhất $D + 1$ trị riêng phân biệt.
 :::
 
@@ -70,7 +70,7 @@ Cận này là chặt với $K_n$, với đồ thị Petersen và với các kh�
 
 Xóa một đỉnh không thể dời các trị riêng đi xa. Các trị riêng của $G - v$ nằm trong các khoảng giữa các trị riêng của $G$. **Tính đan xen** này đúng với mọi đồ thị con cảm sinh, với một độ dời bằng số đỉnh bị xóa.
 
-::: theorem thm:gmx-interlacing (Tính đan xen)
+::: theorem thm:gmx-interlacing (Tính đan xen) {lean="none: Mathlib has no Courant-Fischer theorem and no interlacing of eigenvalues"}
 Cho $H$ là một đồ thị con cảm sinh của $G$ có $n - k$ đỉnh, và cho $\theta_1 \ge \dots \ge \theta_{n-k}$ là các trị riêng của nó. Khi đó
 $$ \lambda_i \ge \theta_i \ge \lambda_{i+k} \qquad (1 \le i \le n - k) . $$
 Nói riêng, các trị riêng của $G - v$ đan xen với các trị riêng của $G$: $\lambda_1 \ge \theta_1 \ge \lambda_2 \ge \theta_2 \ge \dots \ge \theta_{n-1} \ge \lambda_n$.

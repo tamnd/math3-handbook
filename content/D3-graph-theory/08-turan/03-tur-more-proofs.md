@@ -84,7 +84,7 @@ consider the quadratic form
 $$ f(x) = \sum_{uv \in E} x_u x_v = \tfrac{1}{2}\, x^{\mathsf{T}} A x . $$
 Think of $x$ as a way to share a unit of weight among the vertices; then $f(x)$ is the weight that the edges collect.
 
-::: theorem thm:tur-motzkin-straus (The Motzkin-Straus theorem)
+::: theorem thm:tur-motzkin-straus (The Motzkin-Straus theorem) {lean="none: an optimization over the simplex; the proof is long"}
 For every graph $G$ with at least one vertex,
 $$ \max_{x \in \Delta} f(x) = \frac{1}{2}\left(1 - \frac{1}{\omega(G)}\right) . $$
 :::

@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-fltr-kaiser.py in Vietnamese.
+# Alt: Hai đồ thị. Bên trái: 75 giá trị của cửa sổ, một hình chuông đối xứng từ 0.02 ở hai đầu đến 1 ở giữa. Bên phải: hai độ lợi tính bằng đêxiben. Khi không có cửa sổ, độ lợi trong dải chắn bắt đầu gần -20 và ở trên -50. Khi có cửa sổ, nó nằm dưới -59 đêxiben, và chỗ giảm ở gần pi/2 rộng hơn.
+'(a)~the window': '(a)~cửa sổ'
+'(b)~the gains in dB': '(b)~các độ lợi theo dB'

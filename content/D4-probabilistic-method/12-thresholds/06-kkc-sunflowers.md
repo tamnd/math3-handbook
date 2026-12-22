@@ -80,7 +80,7 @@ The proof of @thm:kkc-erdos-rado loses the factor $w!$ because at each step it c
 
 In its sharpest form, the spread lemma says this. If a family of sets of size $w$ is $\tau$-spread, then a random set of density $C \tau \ln w$, for a large constant $C$, contains a member with probability close to $1$. With probability $1/2$ in place of a probability close to $1$, this is @cor:kkc-fknp, and the proof of @lem:kkc-fragment is a sharper form of the same count.
 
-::: theorem thm:kkc-alwz (Alweiss, Lovett, Wu and Zhang, stated)
+::: theorem thm:kkc-alwz (Alweiss, Lovett, Wu and Zhang, stated) {lean="none: a cited result, stated without proof in the book"}
 There is a constant $C$ such that, for all $r \ge 2$ and $w \ge 3$, a family of more than $(C r^3 \ln w \ln \ln w)^w$ distinct sets of size $w$ holds a sunflower with $r$ petals [@alweiss2021].
 :::
 

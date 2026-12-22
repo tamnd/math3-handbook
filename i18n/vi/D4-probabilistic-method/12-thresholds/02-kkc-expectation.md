@@ -1,7 +1,7 @@
 ---
 title: "Ngưỡng kỳ vọng"
 source: content/D4-probabilistic-method/12-thresholds/02-kkc-expectation.md
-source_hash: "8de7eefe"
+source_hash: "edfe477c"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Hai ngưỡng của các cặp ghép hoàn hảo của $K_n$, nhân với $n$, t
 
 Ví dụ tiếp theo cho thấy tỉ số $p_c / q$ có thể tăng như $\ln \ell$. Vậy thừa số lôgarit trong định lý của @sec:kkc-park-pham không thể bỏ đi.
 
-::: proposition prop:kkc-log-gap (Các hàng của một lưới)
+::: proposition prop:kkc-log-gap (Các hàng của một lưới) {lean="none: real estimates of `q` and `p_c` for the grid; the proof is long"}
 Cho $n \ge 2$, cho $X = [n] \times [n]$, và cho $\mathcal{F}_n$ là họ tăng gồm các tập con của $X$ giao với mỗi hàng $\{i\} \times [n]$. Khi đó $\ell(\mathcal{F}_n) = n$,
 $$ \frac{1}{2n} \le q(\mathcal{F}_n) < \frac{1}{n} , \qquad \frac{L}{n + L} \le p_c(\mathcal{F}_n) \le \frac{\ln (2n / \ln 2)}{n} , \qquad L = \ln \frac{n}{\ln 2} . $$
 Nói riêng, $p_c(\mathcal{F}_n) / q(\mathcal{F}_n) > n L / (n + L)$, và vế phải tăng như $\ln n$.

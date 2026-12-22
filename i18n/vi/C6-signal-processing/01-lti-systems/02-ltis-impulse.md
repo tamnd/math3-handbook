@@ -37,7 +37,7 @@ hội tụ tuyệt đối và có giá trị này.
 ::: proof
 Với $x$ hữu hạn, @eq:ltis-convolution-sum chính là @eq:ltis-sum-of-responses. Ngoài ra $h = T\delta \in \ell^p$.
 
-*Chặn của $h$.* Cố định $n$ và đặt $g[k] = h[n-k]$. Với mỗi $x$ hữu hạn,
+*Cận cho $h$.* Cố định $n$ và đặt $g[k] = h[n-k]$. Với mỗi $x$ hữu hạn,
 $$ \Big\lvert \sum_k x[k]\, g[k] \Big\rvert = \lvert (Tx)[n] \rvert \le \lVert Tx \rVert_p \le \lVert T \rVert\, \lVert x \rVert_p . $$ {#eq:ltis-functional-bound}
 Với $p = 1$ và $q = \infty$, lấy $x = S^k\delta$ ta được $\lvert g[k] \rvert \le \lVert T \rVert$ với mọi $k$. Với $p > 1$, cho $N \ge 1$ và chọn $x[k] = \overline{g[k]}\, \lvert g[k] \rvert^{q-2}$ với các $k$ mà $\lvert k \rvert \le N$ và $g[k] \ne 0$, và $x[k] = 0$ trong trường hợp còn lại. Đặt $A = \sum_{\lvert k \rvert \le N} \lvert g[k] \rvert^q$. Tổng trong @eq:ltis-functional-bound bằng $A$. Vì $(q-1)p = q$ nên $\lVert x \rVert_p = A^{1/p}$. Vậy $A \le \lVert T \rVert A^{1/p}$, từ đó $A^{1/q} \le \lVert T \rVert$. Cho $N \to \infty$ ta được $\lVert g \rVert_q \le \lVert T \rVert$. Tín hiệu $g$ là $h$ đảo ngược rồi dời đi, nên $\lVert h \rVert_q = \lVert g \rVert_q$.
 

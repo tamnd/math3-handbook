@@ -1,0 +1,9 @@
+title: "Số p-adic: cái nhìn đầu tiên"
+budget: 29
+concepts: [absolute-value-on-field, place-of-number-field, ostrowski-theorem, product-formula, p-adic-integers, p-adic-expansion, hensel-lemma-p-adic, strassmann-theorem, hasse-minkowski-theorem]
+figures: [t2-padl-opening, t2-padl-triangles, t2-padl-product, t2-padl-tree, t2-padl-digits, t2-padl-newton, t2-padl-squares, t2-padl-places, t2-padl-cantor]
+sources: [hensel1897, hensel1908, ostrowski1916, hasse1923, strassmann1928, skolem1934a, nagell1948, selmer1951, nagell1961, serre1973, koblitz1984, gouvea1997, neukirch1999, mathlib2026]
+source: content/T2-algebraic-number-theory/11-p-adic-numbers/chapter.yaml
+source_hash: "4fe98af3"
+translator: agent
+reviewed_by: ""

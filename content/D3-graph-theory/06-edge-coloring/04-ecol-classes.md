@@ -26,7 +26,7 @@ A graph $G$ with $n$ vertices and $m$ edges is an **overfull graph** if $m > \De
 
 An overfull graph has an odd number of vertices, since for even $n$ the sum of the degrees gives $2m \le \Delta n$.
 
-::: theorem thm:ecol-overfull (Overfull graphs are of class two)
+::: theorem thm:ecol-overfull (Overfull graphs are of class two) {lean="none: needs the chromatic index and a count of color classes; the proof is long"}
 Let $G$ be a simple graph. If $G$ has a subgraph $H$ with $\Delta(H) = \Delta(G)$ that is overfull, then $G$ is of class two. In particular every regular graph with an odd number of vertices is of class two.
 :::
 
@@ -46,7 +46,7 @@ Many graphs of class two are overfull or contain an overfull subgraph of the sam
 
 Chapter 3 promised that the Petersen graph has no 1-factorization. A cubic graph is of class one if and only if it has a 1-factorization.
 
-::: theorem thm:ecol-petersen-class-two (The Petersen graph is of class two)
+::: theorem thm:ecol-petersen-class-two (The Petersen graph is of class two) {lean="none: D1 has the Petersen graph, but a check of all edge colorings with three colors by decide is too slow"}
 The Petersen graph $P$ has $\chi'(P) = 4$.
 :::
 
@@ -73,7 +73,7 @@ The Petersen graph is the smallest snark. Some authors also ask for girth at lea
 
 By @sec:ecol-tait, the four color theorem says that no snark is planar. Snarks are also hard to recognize.
 
-::: theorem thm:ecol-holyer (Holyer)
+::: theorem thm:ecol-holyer (Holyer) {lean="none: NP-completeness needs a model of computation and reductions, which Mathlib does not have"}
 The problem of deciding whether a cubic graph has an edge coloring with three colors is NP-complete.
 :::
 

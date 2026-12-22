@@ -1,7 +1,7 @@
 ---
 title: Ngưỡng của các đồ thị con
 source: content/D4-probabilistic-method/04-random-graphs/03-gnp-subgraphs.md
-source_hash: "eb7e94c3"
+source_hash: "63b470b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ bản sao, với $n^{\underline{v}} = n (n - 1) \cdots (n - v + 1)$. Với $n \g
 $$ \frac{n^{v_H}}{2^{v_H} \, v_H!} \le N_H \le n^{v_H} . $$ {#eq:gnp-copies-count}
 Gọi $X_H$ là số bản sao của $H$ trong $G(n, p)$. Khi đó $\mathbb{E} X_H = N_H \, p^{e_H}$.
 
-::: theorem thm:gnp-subgraph-threshold (Ngưỡng của một đồ thị con)
+::: theorem thm:gnp-subgraph-threshold (Ngưỡng của một đồ thị con) {lean="none: first and second moments of subgraph counts in `G(n, p)`; the proof is long"}
 Cho $H$ là một đồ thị có ít nhất một cạnh, và đặt $m = m(H)$. Khi đó $n^{-1/m}$ là một hàm ngưỡng cho tính chất $G(n, p)$ chứa một bản sao của $H$:
 
 1. nếu $p \, n^{1/m} \to 0$ thì $\mathbb{P}(X_H > 0) \to 0$;

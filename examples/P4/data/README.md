@@ -28,7 +28,7 @@ The programs in `examples/P4` and `figs/P4` read the files in this folder. Five 
 - Size: 457 rows, the earthquakes of magnitude 7 or more from 1990 to 2019. 427 have a magnitude from 7 to 7.99 and 30 have a magnitude of 8 or more.
 - One row: one earthquake, with the time in UTC, the latitude, the longitude, the depth in km, the magnitude, the type of magnitude, the id in ComCat and the place.
 - Changes: only the columns `time`, `latitude`, `longitude`, `depth`, `mag`, `magType`, `id` and `place` were kept. The catalogue can revise an event after the download date.
-- Chapters: 5 and 7.
+- Chapters: 5, 7 and 13.
 
 ## coal.csv
 
@@ -37,7 +37,7 @@ The programs in `examples/P4` and `figs/P4` read the files in this folder. Five 
 - Size: 191 rows, the explosions in British coal mines that killed 10 or more men, from 15 March 1851 to 22 March 1962.
 - One row: one disaster, with its date as a decimal year. The decimal year is 1851 plus the number of days after 31 December 1850, divided by 365.25. So 1851.2026 is day 74, which is 15 March 1851. Two disasters share the date 6 December 1875.
 - Changes: the column of row numbers was removed.
-- Chapters: 5.
+- Chapters: 5 and 13.
 
 ## lotka1920.csv
 
