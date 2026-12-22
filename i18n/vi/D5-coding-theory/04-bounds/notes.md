@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/D5-coding-theory/04-bounds/notes.md
-source_hash: "87a19928"
+source_hash: "039fe17d"
 translator: agent
 reviewed_by: ""
 ---

@@ -1090,6 +1090,21 @@ P4 Chapter 5 (Poisson point processes) chose these words. The registry gives đ�
 | aftershocks; horse kicks; corps-year | dư chấn; bị ngựa đá; quân đoàn-năm |
 | monotone class argument | lập luận lớp đơn điệu |
 
+P4 Chapter 6 (continuous-time Markov chains and queues) chose these words. The registry gives thời điểm bùng nổ, xích tối tiểu, quá trình Yule, phương trình lùi Kolmogorov, phương trình tiến Kolmogorov, xích đều hóa, hàng đợi M/M/c, đảo thời gian của xích, định lý Burke and mạng Jackson. A server is người phục vụ, as in P3 and the P4 front matter. The jump rates $q(x, y)$ and the birth, death and service rates of a chain are tốc độ; a Poisson, arrival or outside rate stays cường độ, as for the rate of a Poisson process.
+
+| English | Vietnamese |
+|---|---|
+| offered load; load | tải đưa đến; cường độ tải |
+| agent; help desk; call centre; caller | nhân viên; tổng đài hỗ trợ; trung tâm cuộc gọi; người gọi |
+| station; open network; product form | trạm; mạng mở; dạng tích |
+| traffic equations; routing matrix | các phương trình lưu lượng; ma trận định tuyến |
+| total rate; outside rate | cường độ tổng; cường độ từ bên ngoài |
+| Erlang's formula; Kendall's notation | công thức Erlang; ký hiệu Kendall |
+| embedded Markov chain; pure birth chain; uniformization | xích Markov nhúng; xích sinh thuần túy; phép đều hóa |
+| reversed Q-matrix; equilibrium | ma trận Q đảo thời gian; trạng thái cân bằng |
+| arrival; departure; flow into, out of | lần đến; lần rời đi; dòng chảy vào, ra |
+| difference quotient; integral test | tỉ sai phân; tiêu chuẩn tích phân |
+
 P4 Chapter 7 (renewal theory) chose these words. The registry gives quá trình đổi mới, hàm đổi mới, định lý đổi mới sơ cấp, phương trình đổi mới, định lý đổi mới Blackwell, khả tích Riemann trực tiếp, định lý đổi mới then chốt, định lý đổi mới có thưởng, quá trình tái sinh, định luật Little, hàng đợi M/G/1 and định lý giới hạn trung tâm cho xích Markov. The six registry entries of this chapter that said "định lí" now say "định lý", as everywhere else. Residual life is thời gian còn lại, as in the P4 front matter. A weather record is chuỗi số liệu. As in Chapters 5 and 6, an arrival rate is cường độ.
 
 | English | Vietnamese |
@@ -2442,6 +2457,18 @@ A7 Chapter 5 (integral extensions) chose these words. The registry gives phần 
 | $\mathbb{Z}$-span; strict step (Mathlib) | bao tuyến tính trên $\mathbb{Z}$; bước ngặt |
 | squarefree; Nullstellensatz | không có nhân tử bình phương; Nullstellensatz |
 
+A7 Chapter 6 (Hilbert's Nullstellensatz) chose these words. The registry gives đại số affine, bổ đề Zariski, định lý không điểm Hilbert (định lý không điểm yếu, mạnh), thủ thuật Rabinowitsch, vành tọa độ, chuẩn hóa Noether and vành Jacobson. The home chapter follows the registry, so the rule of A7 Chapter 2 that Nullstellensatz stays in German ends here: the index gives the German name once, and the running text of A7 Chapters 1 and 2, the front matter and the back matter now say định lý không điểm too. An English book title keeps its word.
+
+| English | Vietnamese |
+|---|---|
+| certificate; radical membership | chứng chỉ; tiêu chuẩn thuộc căn |
+| vanishing ideal; zero locus; closed point | iđêan triệt tiêu; tập không điểm; điểm đóng |
+| coordinate functions; linear form; total degree | hàm tọa độ; dạng tuyến tính; bậc toàn phần |
+| change of variables; substitution; finite projection | phép đổi biến; phép thế; phép chiếu hữu hạn |
+| height; maximal chain; catenary | độ cao; xích tối đại; vành *catenary* |
+| Hilbert ring; structure map | vành Hilbert; ánh xạ cấu trúc |
+| double contact; doubly exponential; Gaussian elimination | tiếp xúc kép; hàm mũ kép; phép khử Gauss |
+
 G6 Chapter 1 (Riemann surfaces and holomorphic maps) chose these words. The running surfaces of the book are the mặt xuyên suốt, as in the front matter. From Chapter 2 on, a ramification point (on the upper surface) is điểm phân nhánh and a branch point (on the lower surface) stays điểm rẽ nhánh; the ramification index is chỉ số phân nhánh.
 
 | English | Vietnamese |
@@ -2510,6 +2537,22 @@ G6 Chapter 5 (divisors and line bundles) chose these words. A line bundle is ph�
 | discrete valuation; field of functions; gaps | định giá rời rạc; trường các hàm; các khoảng trống |
 | skyscraper sheaf; subsheaf; sheaf cohomology | bó chọc trời; bó con; đối đồng điều bó |
 | stereographic projection; partial fractions | phép chiếu nổi; phân thức đơn giản |
+
+G6 Chapter 6 (the Riemann-Roch theorem) chose these words. The registry gives bất đẳng thức Riemann, ước đuôi Laurent (Miranda's Laurent tail divisor), đối đồng điều thứ nhất của ước, đối ngẫu Serre, định lý Riemann-Roch, định lý Clifford về các ước đặc biệt, khoảng trống Weierstrass (dãy khoảng trống for the gap sequence) and điểm Weierstrass. A residue pairing is phép ghép cặp thặng dư, and the words of G6 Chapter 5 (phép dìm, phép nhúng, không có điểm cơ sở) carry over.
+
+| English | Vietnamese |
+|---|---|
+| germ; Laurent tail; obstruction; excess | mầm; đuôi Laurent; vật cản; phần dôi |
+| cutoff function; test family; Mittag-Leffler problem | hàm cắt; họ thử; bài toán Mittag-Leffler |
+| residue pairing; regular part; weight | phép ghép cặp thặng dư; phần chính quy; trọng số |
+| semigroup of pole orders; gap sequence | nửa nhóm các cấp cực điểm; dãy khoảng trống |
+| flex; order of contact; Wronskian | điểm uốn; cấp tiếp xúc; định thức Wronski |
+| Vandermonde determinant; row operations; leading coefficient | định thức Vandermonde; phép biến đổi hàng; hệ số cao nhất |
+| special divisor; fundamental square; unbounded branch | ước đặc biệt; hình vuông cơ bản; nhánh không bị chặn |
+| nonsingular cubic; function field; characteristic | đường bậc ba không kỳ dị; trường hàm; đặc số |
+| exact sequence; codimension; reciprocity | dãy khớp; đối chiều; luật thuận nghịch |
+| alternating sum; nondegenerate; removable singularity | tổng đan dấu; không suy biến; điểm kỳ dị bỏ được |
+| Fermat quartic; coordinate points | đường bậc bốn Fermat; các điểm tọa độ |
 
 ### 5.13 Lie algebras (A9)
 
@@ -2817,6 +2860,35 @@ N8 Chapter 10 chose these words. The registry gives nhóm abel compact địa ph
 | law (of a random variable); characteristic function | phân phối; hàm đặc trưng |
 | p-adic number | số p-adic |
 
+N8 Chapter 11 chose these words. The registry gives nguyên lý bất định Heisenberg and biến đổi Fourier thời gian ngắn. The equality case of an inequality is "trường hợp dấu bằng".
+
+| English | Vietnamese |
+|---|---|
+| spread; mean (of a density) | độ phân tán; trung bình |
+| sector; quadrant; upper half plane | hình quạt; góc phần tư; nửa mặt phẳng trên |
+| window; spectrogram | cửa sổ; phổ đồ |
+| time-frequency atom | nguyên tử thời gian-tần số |
+| creation / annihilation operator | toán tử sinh / toán tử hủy |
+| harmonic oscillator; level | dao động tử điều hòa; mức |
+| chirp; tone; hertz | hàm chirp; âm; héc |
+| spike; tolerance | đỉnh nhọn; dung sai |
+
+N8 Chapter 12 chose these words. The registry gives nhân nhiệt and nhân tử Fourier. A multiplier is "nhân tử", and Chapters 6 and 8 now use it too, in place of "hàm nhân".
+
+| English | Vietnamese |
+|---|---|
+| free Schrödinger equation; wave equation | phương trình Schrödinger tự do; phương trình sóng |
+| Poisson kernel for the half-plane; conjugate function | nhân Poisson cho nửa mặt phẳng; hàm liên hợp |
+| data; boundary values | dữ kiện; giá trị biên |
+| solution that runs backwards | nghiệm đi ngược thời gian |
+| smoothing; steady temperature | làm trơn; nhiệt độ dừng |
+| front; sharp front; Huygens' principle | mặt sóng; mặt sóng sắc; nguyên lý Huygens |
+| wave packet; standing wave | bó sóng; sóng dừng |
+| dispersion; dispersive bound | sự tán sắc; cận tán sắc |
+| bump; corner; jump | bướu; điểm gãy; bước nhảy |
+| separation of variables; pure transport | tách biến; chuyển dời thuần túy |
+| elliptic | eliptic |
+
 ### 5.16 Coding theory (D5)
 
 Chapters 1 and 2 of D5 chose these words. The registered concepts are in `concepts/D.yaml`.
@@ -2887,6 +2959,30 @@ D5 Chapter 5 (finite fields for coding) chose these words. The registry gives đ
 | leading term | số hạng cao nhất |
 | state; period; cycle (of a shift register) | trạng thái; chu kỳ; chu trình |
 | package; tests; unitary | gói; phép thử; unita |
+
+D5 Chapter 6 (cyclic codes) chose these words. The registry gives mã cyclic, đa thức sinh, đa thức kiểm tra, cụm lỗi (a cyclic burst is cụm lỗi cyclic), tập xác định của mã cyclic, lũy đẳng sinh and mã thặng dư bậc hai. A cyclic code is mã cyclic, not mã vòng, as the D5 lead decided: it goes with nhóm cyclic and môđun cyclic, and vòng already names a cycle and a ring. The registry entries changed with this chapter. The fixed name of the CRC keeps its usual word: phép kiểm tra dư thừa vòng (CRC).
+
+| English | Vietnamese |
+|---|---|
+| cyclic shift; multiplier $\mu_u$; zeros of a code | phép dịch vòng; phép nhân vị trí; không điểm |
+| cell (of a register); XOR gate; circuit | ô nhớ; cổng XOR; mạch |
+| check bits; remainder; reversed generator polynomial | bit kiểm tra; số dư; đa thức sinh đảo ngược |
+| minimal ideal; unit (of a ring); monic divisor | iđêan tối tiểu; phần tử khả nghịch; ước monic |
+| non-squares modulo $p$; least odd weight | các phần tử không phải bình phương modulo $p$; trọng số lẻ nhỏ nhất |
+| full space; zero code; Mathieu group | toàn không gian; mã không; nhóm Mathieu |
+| square root bound; Euler's criterion; quadratic reciprocity | cận căn bậc hai; tiêu chuẩn Euler; luật thuận nghịch bậc hai |
+
+D5 Chapter 7 (Reed-Solomon and BCH codes) chose these words. The registry gives mã giá trị, mã Reed-Solomon, mã Reed-Solomon tổng quát, cận BCH, mã BCH, khoảng cách thiết kế, mã con trên trường con, mã nối tiếp and mã xen kẽ.
+
+| English | Vietnamese |
+|---|---|
+| evaluation map; multiplier (of a column); run of exponents | ánh xạ lấy giá trị; hệ số nhân; dãy số mũ liên tiếp |
+| start b of a BCH code; step | số mũ đầu; bước nhảy |
+| outer code; inner code; ensemble of Wozencraft | mã ngoài; mã trong; tập hợp Wozencraft |
+| alternant code; Goppa code; algebraic geometry codes | mã alternant; mã Goppa; mã hình học đại số |
+| convolutional code; extractor; erasure | mã chập; bộ trích xuất; lỗi xóa |
+| telemetry; compact disc; frame; delay | dữ liệu đo xa; đĩa compact; khung; độ trễ |
+| geometric sum; transform | tổng cấp số nhân; phép biến đổi |
 
 ### 5.17 Partial differential equations (N9)
 

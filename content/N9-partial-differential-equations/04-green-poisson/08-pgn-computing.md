@@ -119,7 +119,7 @@ Let $U$ be the ellipsoid with the center $0$ and the semi-axes $1$, $0.8$ and $0
 The two values come from two different systems of equations. They agree to more and more digits, as the symmetry of @prop:pgn-symmetry predicts. The potential without the boundary is $\Phi(b - a) = 0.1345$. The cold surface takes away $70$ percent of it. Inside, the error is much smaller than on the boundary, because the errors on the boundary have both signs and their means are small.
 :::
 
-Where should the charges lie? For the ball and one pole $a$ the answer is the image point, and one charge is enough. If the surface with the charges lies outside that image point, no charges can come close to the data $\Phi(y - a)$ with small numbers $q_j$. The potential of the charges is harmonic up to the surface, and $h_a$ is not. If the data extend to a harmonic function on the whole space, a larger surface is better (@exr:pgn-ellipsoid-square).
+Where should the charges lie? For the ball and one pole $a$ the answer is the image point, and one charge is enough. If the surface with the charges encloses that image point, no charges can come close to the data $\Phi(y - a)$ with small numbers $q_j$. The potential of the charges is harmonic up to the surface, and $h_a$ is not. If the data extend to a harmonic function on the whole space, a larger surface is better (@exr:pgn-ellipsoid-square).
 
 ::: check chk:pgn-computing
 1. The rule with $g = 1$ gives $0.23$ at some point $x$. What do you conclude?

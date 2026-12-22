@@ -1,0 +1,5 @@
+title: "The wave equation: the formulas of d'Alembert, Kirchhoff and Poisson"
+budget: 35
+concepts: [dalembert-formula, domain-of-dependence, range-of-influence, kirchhoff-formula, poisson-formula-wave, method-of-descent, huygens-principle, retarded-potential]
+figures: [n9-pwv-opening, n9-pwv-domains, n9-pwv-parallelogram, n9-pwv-reflection, n9-pwv-spherical-means, n9-pwv-kirchhoff, n9-pwv-descent, n9-pwv-sound, n9-pwv-focus, n9-pwv-leapfrog]
+sources: [evans2010, john1982, strauss2008, dalembert1747, euler1766, poisson1819, kirchhoff1883, hadamard1923, huygens1690, courant1928, mathlib2026]
