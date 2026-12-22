@@ -40,7 +40,7 @@ Let $C$ be the projective curve $y^2 = x^3 - x$ with $\operatorname{char} k \ne 
 
 1. The function $x$ is a morphism $C \to \mathbb{P}^1$. Find its degree, its branch points and all ramification indices.
 2. Do the same for the function $y$. The result depends on whether $\operatorname{char} k = 3$.
-3. Check @eq:cdiv-hurwitz for both maps in characteristic $0$, and for $y$ in characteristic $3$.
+3. Check @eq:cdiv-hurwitz for both maps in characteristic $0$. Does it hold for $y$ in characteristic $3$?
 :::
 
 ::: exercise exr:cdiv-bound {level=2}
