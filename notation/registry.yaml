@@ -262,6 +262,8 @@ symbols:
         meaning: the part of degree m of a polynomial P of degree m, as P_m
       - scope: C6/07-wavelets
         meaning: the orthogonal projection on V_j, as P_j
+      - scope: A10/03-resolutions
+        meaning: 'the term of degree -n of a projective resolution, as P_n'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -1718,6 +1720,8 @@ symbols:
         meaning: the ring of the p-adic integers, the completion of Z at (p)
       - scope: T2/11-p-adic-numbers
         meaning: the ring of the p-adic integers, the closed unit ball of Q_p
+      - scope: A10/03-resolutions
+        meaning: 'the subsheaf of the constant sheaf with stalk 0 outside the open set U, as Z_U'
   - latex: '. \preceq .'
     meaning: a is below b in a partial order
     concept: partial-order
@@ -2535,6 +2539,8 @@ symbols:
         meaning: the energy of a solution of the wave equation at the time t
       - scope: N9/08-energy-methods
         meaning: the energy of a wave at the time t, as E(t)
+      - scope: A10/03-resolutions
+        meaning: 'the injective hull of a module M, as E(M)'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -11741,4 +11747,9 @@ symbols:
     volume: A10
   - latex: 'F^pH^n'
     meaning: 'the step p of the decreasing filtration on the limit H^n of a spectral sequence'
+    volume: A10
+  # A10 Homological Algebra, Chapter 3
+  - latex: '\Omega_{.}(.)'
+    meaning: 'the n-th syzygy in the resolution P, as Omega_n(P)'
+    concept: syzygy-module
     volume: A10
