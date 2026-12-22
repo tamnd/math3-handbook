@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N9-partial-differential-equations/01-examples-classification/summary.md
-source_hash: "5a57a2f0"
+source_hash: "8d79ad32"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N9-partial-differential-equations/05-heat-equation/solutions.md
-source_hash: "6ddda3aa"
+source_hash: "f24303f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -173,7 +173,7 @@ và đại lượng này dần tới $0$. Vậy $K_t * g$ là một nghiệm khi
 3. Hàm $u$ liên tục, nên $w$ có đạo hàm liên tục $w_t = u$. Với $\varepsilon > 0$, đặt $w_\varepsilon(x, t) = \int_\varepsilon^t u \, ds$. Ta được lấy đạo hàm dưới dấu tích phân, nên $\partial_x^2 w_\varepsilon = \int_\varepsilon^t u_s \, ds = u(x, t) - u(x, \varepsilon)$. Do đó, với các số $\alpha_\varepsilon, \beta_\varepsilon$,
 $$ w_\varepsilon(x, t) = \alpha_\varepsilon + \beta_\varepsilon x + \int_0^x (x - y) \big( u(y, t) - u(y, \varepsilon) \big) \, dy . $$
 Cho $\varepsilon \to 0$. Vế trái dần tới $w$, và $u(y, \varepsilon) \to 0$ đều trên các tập bị chặn. Vậy $\alpha_\varepsilon$ và $\beta_\varepsilon$ cũng hội tụ, và $w = \alpha + \beta x + \int_0^x (x - y) u(y, t) \, dy$. Vậy $w_{xx} = u = w_t \ge 0$, và $w$ lồi theo $x$.
-4. Theo tính lồi, $w(x, t) \le \frac12 \big( w(x + z, t) + w(x - z, t) \big)$. Lấy trung bình theo $0 \le z \le 1$, ta được $w(x, t) \le \frac12 \int_{x-1}^{x+1} w(y, t) \, dy$. Trên khoảng này, $K_s(y) \ge (4\pi s)^{-1/2} e^{-(|x| + 1)^2/(4s)}$. Hàm $w$ thỏa mãn các giả thiết của phần 1, nên với $t \le T - s$
+4. Theo tính lồi, $w(x, t) \le \frac12 \big( w(x + z, t) + w(x - z, t) \big)$. Lấy trung bình theo $0 \le z \le 1$, ta được $w(x, t) \le \frac12 \int_{x-1}^{x+1} w(y, t) \, dy$. Trên khoảng này, $K_s(y) \ge (4\pi s)^{-1/2} e^{-(|x| + 1)^2/(4s)}$. Hàm $w$ thỏa mãn các giả thiết của phần 1. Nó tăng theo $t$, vì $w_t = u \ge 0$. Vậy với $t \le T - s$
 $$ w(x, t) \le \sqrt{\pi s} \, e^{(|x| + 1)^2/(4s)} \int_{\mathbb{R}} K_s(y) w(y, t) \, dy \le \sqrt{\pi s} \, e^{(|x| + 1)^2/(4s)} \, w(0, T) . $$
 Vì $(|x| + 1)^2 \le 2x^2 + 2$, đây là một chặn dạng @eq:pht-growth-solution. Theo @thm:pht-growth, $w \le 0$ trên $[0, T - s]$. Vậy $w = 0$ và $u = w_t = 0$ ở đó. Số $s > 0$ là tùy ý, và $u$ liên tục, nên $u = 0$ trên $[0, T]$. Trong phần 2, khoảng là $[0, T)$. Ta dùng kết quả trên $[0, T']$ với mỗi $T' < T$.
 5. Nghiệm đó nhận giá trị âm trong $\mathbb{R} \times (0, T]$ với mỗi $T > 0$, dù nhỏ đến đâu.

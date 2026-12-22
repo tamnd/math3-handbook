@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm suy rộng"
 source: content/N9-partial-differential-equations/02-transport-characteristics/07-pfo-generalized.md
-source_hash: "39401f0b"
+source_hash: "21b0fafb"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Vậy @eq:pfo-moving-frame đúng với $v(y, t) = g(y)$. Đây là khẳng đ�
 
 Ngược lại, cho $u$ thỏa mãn @eq:pfo-integrated, và đặt $w(y, t) = v(y, t) - g(y)$. Hai phương trình cuối cho $\iint w \, \eta_t = 0$ với mọi $\eta$. Cho $\chi$ là một hàm $C^1$ có giá compact trong $\mathbb{R}^n \times (0, \infty)$. Hàm $\eta(y, t) = -\int_t^\infty \chi(y, s) \, ds$ thuộc lớp $C^1$, có giá compact trong $\mathbb{R}^n \times [0, \infty)$, và $\eta_t = \chi$. Vậy $\iint w\chi = 0$ với mọi hàm $\chi$ như vậy.
 
-Điều này kéo theo $w = 0$ hầu khắp nơi. Cho $K \subset \mathbb{R}^n \times (0, \infty)$ là compact. Cho $K' \subset \mathbb{R}^n \times (0, \infty)$ là một tập compact chứa mọi điểm có khoảng cách tới $K$ không quá $\delta$, với một $\delta > 0$ nào đó. Đặt $w' = w$ trên $K'$ và bằng $0$ ở nơi khác; đây là một hàm khả tích. Với một hàm làm trơn $(\zeta_\varepsilon)$ với $\varepsilon < \delta$ và một điểm $p \in K$, tích chập $w' * \zeta_\varepsilon(p)$ bằng $\iint w\chi$ với $\chi(q) = \zeta_\varepsilon(p - q)$, nên nó bằng $0$. Theo @prop:lsp-mollify, $w' * \zeta_\varepsilon \to w'$ trong $L^1$, nên $w = 0$ hầu khắp nơi trên $K$. Một họ đếm được các tập $K$ như vậy phủ $\mathbb{R}^n \times (0, \infty)$. Do đó $v(y, t) = g(y)$ hầu khắp nơi, tức là $u(x, t) = g(x - bt)$.
+Điều này kéo theo $w = 0$ hầu khắp nơi. Cho $K \subset \mathbb{R}^n \times (0, \infty)$ là compact. Cho $K' \subset \mathbb{R}^n \times (0, \infty)$ là một tập compact chứa mọi điểm có khoảng cách tới $K$ không quá $\delta$, với một $\delta > 0$ nào đó. Đặt $w_0 = w$ trên $K'$ và bằng $0$ ở nơi khác; đây là một hàm khả tích. Với một hàm làm trơn $(\zeta_\varepsilon)$ với $\varepsilon < \delta$ và một điểm $p \in K$, tích chập $w_0 * \zeta_\varepsilon(p)$ bằng $\iint w\chi$ với $\chi(q) = \zeta_\varepsilon(p - q)$, nên nó bằng $0$. Theo @prop:lsp-mollify, $w_0 * \zeta_\varepsilon \to w_0$ trong $L^1$, nên $w = 0$ hầu khắp nơi trên $K$. Một họ đếm được các tập $K$ như vậy phủ $\mathbb{R}^n \times (0, \infty)$. Do đó $v(y, t) = g(y)$ hầu khắp nơi, tức là $u(x, t) = g(x - bt)$.
 :::
 
 Vậy phương trình dạng tích phân có đúng một nghiệm cho mỗi $g$, sai khác một tập có độ đo $0$. Với $g$ thuộc lớp $C^1$, đó là nghiệm của @prop:pfo-constant. Với $g$ thuộc $L^p(\mathbb{R}^n)$, $1 \le p < \infty$, chuẩn $\lVert u(\cdot, t) \rVert_p$ là hằng, và $u(\cdot, t) \to g$ trong $L^p$ khi $t \to 0$, vì phép tịnh tiến liên tục trong $L^p$ (@prop:lsp-translation).

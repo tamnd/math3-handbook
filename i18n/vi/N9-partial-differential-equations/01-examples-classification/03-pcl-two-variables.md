@@ -1,7 +1,7 @@
 ---
 title: Phương trình cấp hai hai biến
 source: content/N9-partial-differential-equations/01-examples-classification/03-pcl-two-variables.md
-source_hash: "c9ce3403"
+source_hash: "9e81c9a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Bước 4: trường hợp eliptic. Ở đây $d < 0$. Đặt $\lambda = (b + i\
 $$ \varphi_x + \lambda \varphi_y = 0 , \qquad \varphi_y(P) = 1 , $$ {#eq:pcl-complex-first-integral}
 và đặt $\xi = \operatorname{Re} \varphi$, $\eta = \operatorname{Im} \varphi$. Phép tính của Bước 2 cho $a \varphi_x^2 + 2b \varphi_x \varphi_y + c \varphi_y^2 = 0$. Thế $\varphi = \xi + i\eta$ vào phương trình này. Theo @eq:pcl-new-coefficients, vế trái là $A - C + 2iB$, nên $A = C$ và $B = 0$. Tại $P$ ta có $\xi_y = 1$ và $\eta_y = 0$, và $\eta_x = -\operatorname{Im} \lambda$. Vậy $\det J = \operatorname{Im} \lambda \ne 0$ tại $P$, và do tính liên tục, nó cũng khác không gần $P$. Theo @prop:pcl-invariant, $A^2 = AC - B^2 > 0$, và ta chia cho $A$.
 
-Còn phải tìm $\varphi$. Nếu $a$, $b$, $c$ là hằng, ta lấy $\varphi = y - \lambda x$. Bây giờ cho chúng là giải tích thực gần $P$. Các chuỗi lũy thừa của chúng cũng hội tụ với $x$ và $y$ phức gần $x_0$ và $y_0$. Vì $a \ne 0$ và $-d > 0$ tại $P$, công thức của $\lambda$ cho một hàm liên tục gần $P$ trong $\mathbb{C}^2$ và chỉnh hình theo từng biến. Cho $|\lambda| \le M$ và $|\lambda_y| \le K$ với $|x - x_0| \le r$, $|y - y_0| \le r$. Chọn $h > 0$ với $h \le r$, $hM \le r/2$ và $hK \le \frac12$. Với $|z - x_0| \le h$ và $|s - y_0| \le r/2$, đặt $Y_0 = s$ và
+Còn phải tìm $\varphi$. Nếu $a$, $b$, $c$ là hằng, ta lấy $\varphi = y - \lambda x$. Bây giờ cho chúng là giải tích thực gần $P$. Các chuỗi lũy thừa của chúng cũng hội tụ với $x$ và $y$ phức gần $x_0$ và $y_0$. Vì $a \ne 0$ và $-d > 0$ tại $P$, công thức của $\lambda$ cho một hàm liên tục gần $P$ trong $\mathbb{C}^2$ và chỉnh hình theo từng biến. Cho $|\lambda| \le K$ và $|\lambda_y| \le K$ với $|x - x_0| \le r$, $|y - y_0| \le r$. Chọn $h > 0$ với $h \le r$, $hK \le r/2$ và $hK \le \frac12$. Với $|z - x_0| \le h$ và $|s - y_0| \le r/2$, đặt $Y_0 = s$ và
 $$ Y_{k+1}(z; s) = s + \int_{x_0}^z \lambda(\zeta, Y_k(\zeta; s)) \, d\zeta , $$
 với tích phân lấy dọc theo đoạn thẳng. Bằng quy nạp, $|Y_k - y_0| \le r$. Mỗi $Y_k$ liên tục, và chỉnh hình theo $z$ và theo $s$ (@prop:cif-integral-holomorphic). Hiệu của hai giá trị của $\lambda$ tại cùng một $\zeta$ không quá $K$ nhân khoảng cách, nên $\sup |Y_{k+1} - Y_k| \le \frac12 \sup |Y_k - Y_{k-1}|$. Vậy $Y_k$ hội tụ đều về một hàm $Y$, chỉnh hình theo $z$ và theo $s$ theo @thm:cif-weierstrass. Giới hạn thỏa mãn $Y_z = \lambda(z, Y)$ và $Y(x_0; s) = s$.
 

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N9-partial-differential-equations/03-laplace-equation/solutions.md
-source_hash: "6cb71f58"
+source_hash: "2965a226"
 translator: agent
 reviewed_by: ""
 ---

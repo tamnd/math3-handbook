@@ -1,7 +1,7 @@
 ---
 title: "Ví dụ và phân loại"
 source: content/N9-partial-differential-equations/01-examples-classification/index.md
-source_hash: "dba21833"
+source_hash: "098a7372"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N9-partial-differential-equations/03-laplace-equation/summary.md
-source_hash: "b34f7a37"
+source_hash: "3c0cf4b5"
 translator: agent
 reviewed_by: ""
 ---

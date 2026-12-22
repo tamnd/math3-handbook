@@ -1,7 +1,7 @@
 ---
 title: "Trạng thái dừng"
 source: content/N9-partial-differential-equations/03-laplace-equation/01-plp-opening.md
-source_hash: "38135652"
+source_hash: "b93ae88f"
 translator: agent
 reviewed_by: ""
 ---

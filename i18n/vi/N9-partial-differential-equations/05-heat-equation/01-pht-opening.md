@@ -1,7 +1,7 @@
 ---
 title: "Một giọt mực"
 source: content/N9-partial-differential-equations/05-heat-equation/01-pht-opening.md
-source_hash: "b8e5efa2"
+source_hash: "f64b10b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,9 +30,9 @@ Hàm trong ngoặc là hằng. Nếu $w$ và $w'$ bị chặn khi $r \to 0$ và 
 
 ## Nhân nhiệt
 
-Nhân nhiệt trên $\mathbb{R}^n$ là hàm
+[[heat-kernel|Nhân nhiệt]] trên $\mathbb{R}^n$ là hàm
 $$ K_t(x) = \frac{1}{(4\pi t)^{n/2}} \, e^{-|x|^2/(4t)} , \qquad x \in \mathbb{R}^n , \; t > 0 . $$ {#eq:pht-kernel}
-N8 có một họ hàng của nó trên đường tròn (@def:fwrk-heat-kernel). @fig:pht-scaling cho thấy các đường cong của @fig:pht-opening rơi lên cùng một đường cong như thế nào.
+N8 tìm ra nó bằng phép biến đổi Fourier (@def:fpde-heat-kernel), và có một họ hàng của nó trên đường tròn (@def:fwrk-heat-kernel). @fig:pht-scaling cho thấy các đường cong của @fig:pht-opening rơi lên cùng một đường cong như thế nào.
 
 ::: figure fig:pht-scaling {fig=n9-pht-scaling width=0.95}
 (a) Nhân $K_t(x)$ với $n = 1$ và $t = \frac14, 1, 4$. (b) Cũng ba đường cong đó, với $\sqrt t \, K_t(x)$ vẽ theo $\frac{x}{\sqrt t}$. Chúng là một đường cong duy nhất, biên dạng $(4\pi)^{-1/2} e^{-y^2/4}$. Các điểm đánh dấu là các giá trị của ba đường cong.
@@ -60,7 +60,7 @@ Theo phần 4, một giọt lan ra trong thời gian $s$ rồi trong thời gian
 ::: example ex:pht-ink (Mực đi xa đến đâu?)
 Theo phần 2, trung bình của bình phương khoảng cách tới điểm xuất phát bằng $2nt$, hay $2nkt$ với hệ số khuếch tán $k$. Với các phân tử nhỏ trong nước, $k$ vào khoảng $10^{-9} \, \mathrm{m^2/s}$. Trong một ống mảnh, ứng với $n = 1$, căn của trung bình bình phương sau một ngày bằng $\sqrt{2 \cdot 10^{-9} \cdot 86400} \, \mathrm{m} = 0.0131 \, \mathrm{m}$. Sau $100$ ngày, nó bằng $13$ xentimét. Trên khoảng cách $10^{-5} \, \mathrm{m}$, cỡ của một tế bào, sự khuếch tán mất khoảng $0.05 \, \mathrm{s}$. Trong một cái cốc, mực lan nhanh hơn nhiều, vì nước chuyển động.
 
-Một nửa lượng mực trong ống nằm trong $|x| \le 0.954 \sqrt{kt}$, và $90$ phần trăm nằm trong $|x| \le 2.326 \sqrt{kt}$. Các số này là nghiệm của $\int_{-r}^r K_1 \, dx = 0.5$ và của phương trình với vế phải $0.9$.
+Một nửa lượng mực trong ống nằm trong $|x| \le 0.954 \sqrt{kt}$, và $90$ phần trăm nằm trong $|x| \le 2.326 \sqrt{kt}$. Với $kt = 1$, đó là các số $r$ sao cho $\int_{-r}^r K_1 \, dx = 0.5$ và $0.9$.
 :::
 
 Đám mực không có một mép trước thực sự. Khoảng cách $\sqrt{2kt}$ tăng với tốc độ $\sqrt{k/(2t)}$, tốc độ này lớn lúc đầu rồi dần tới $0$. Với phương trình vận chuyển của Chương 2, tốc độ là hằng.

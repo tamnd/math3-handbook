@@ -1,7 +1,7 @@
 ---
 title: "Vận tốc biến thiên"
 source: content/N9-partial-differential-equations/02-transport-characteristics/02-pfo-flow.md
-source_hash: "d2573649"
+source_hash: "e4640273"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,5 +86,5 @@ Với $u_t + xu_x = 0$, nghiệm chính xác là $g(xe^{-t})$. Với $g(x) = e^{
 ::: check chk:pfo-flow
 1. Giải $u_t + u_x + 2yu_y = 0$ cho $u(x, y, t)$ với $u(x, y, 0) = g(x, y)$.
 2. Tìm mọi nghiệm $C^1$ của $2u_x + 3u_y = 0$ trên mặt phẳng.
-3. Trong @ex:pfo-shear, hạt tại $(1, 0)$ đã quay một góc bao nhiêu vào thời điểm $t = \pi$? Tính $u(1, 0, \pi)$ với $g(x) = x_1$.
+3. Trong @ex:pfo-shear, một hạt ở tại $(1, 0)$ vào thời điểm $t = \pi$. Từ $t = 0$ đến lúc đó nó đã quay một góc bao nhiêu? Tính $u(1, 0, \pi)$ với $g(x) = x_1$.
 :::

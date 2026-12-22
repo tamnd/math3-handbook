@@ -1,7 +1,7 @@
 ---
 title: "Tính toán với các nhân"
 source: content/N9-partial-differential-equations/04-green-poisson/08-pgn-computing.md
-source_hash: "b1bfad8e"
+source_hash: "bfaa5a99"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N9-partial-differential-equations/02-transport-characteristics/exercises.md
-source_hash: "f9c79e76"
+source_hash: "ba56c02d"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Cho $a \in \mathbb{R}^2$ với $a \ne 0$, cho $c \in \mathbb{R}$, và cho $L = \
 :::
 
 ::: exercise exr:pfo-cube-root {level=3}
-Cho $u_t + uu_x = 0$ với $g \in C^3(\mathbb{R})$ bị chặn, và cho $T = -1/\min g'$ hữu hạn và dương. Giả sử $g'(\xi) = -\frac1T$ chỉ tại một điểm $\xi_0$, và $g'''(\xi_0) > 0$. Đặt $x^* = \xi_0 + Tg(\xi_0)$.
+Cho $u_t + uu_x = 0$ với $g \in C^3(\mathbb{R})$ bị chặn, và cho $T = -1/\min g'$ hữu hạn và dương. Giả sử $g'(\xi) = -\frac1T$ chỉ tại các điểm cô lập, $\xi_0$ là một trong các điểm đó, và $g'''(\xi_0) > 0$. Đặt $x^* = \xi_0 + Tg(\xi_0)$.
 
 1. Chứng tỏ rằng $\Phi_T'(\xi_0) = \Phi_T''(\xi_0) = 0$ và $\Phi_T'''(\xi_0) = Tg'''(\xi_0)$, và $\Phi_T$ là một song ánh của $\mathbb{R}$. Vậy $u(x, T) = g(\Phi_T^{-1}(x))$ được xác định.
 2. Chứng tỏ rằng, khi $x \to x^*$,
