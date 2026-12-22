@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.52pt" height="125.64pt" viewBox="0 0 212.52 125.64">
 <!-- figure g6-divl-tautological from figs/G6/g6-divl-tautological.py, function plot; fig:divl-tautological -->
-<metadata id="m3-figure">{"name": "g6-divl-tautological", "source": "figs/G6/g6-divl-tautological.py", "function": "plot", "labels": ["fig:divl-tautological"], "sha256": "c59cfd210354aea382a3f0423da37a0f18627e1735e39ba0567f4eb3f26b3dae", "alt": "Five lines through the point 0 and one horizontal line, which is marked as the fibre over infinity. A dashed horizontal line Y = 1 meets the five lines in five accent dots. One dot is marked (z, 1)."}</metadata>
+<metadata id="m3-figure">{"name": "g6-divl-tautological", "source": "figs/G6/g6-divl-tautological.py", "function": "plot", "labels": ["fig:divl-tautological"], "sha256": "9aa789afd55034fe2d256059081aa66b33b576e25ebdd78201c1fbcdaa68d447", "alt": "Five lines through the point 0 and one horizontal line, which is marked as the fibre over infinity. A dashed horizontal line Y = 1 meets the five lines in five accent dots. One dot is marked (z, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

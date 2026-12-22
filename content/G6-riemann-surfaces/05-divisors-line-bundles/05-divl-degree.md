@@ -12,7 +12,7 @@ Let $L$ be a holomorphic line bundle on a compact Riemann surface $X$, and let $
 
 The degree does not depend on $s$: another nonzero section is $t = f s$ with a meromorphic function $f$, the quotient of the coordinates, and $\deg(\operatorname{div} f) = 0$ by @thm:divl-principal-degree. For a general $L$ the section $s$ exists by @thm:divl-meromorphic-section, which we did not prove. The bundle $O(D)$ has the section with the divisor $D$, so
 $$ \deg O(D) = \deg D $$ {#eq:divl-degree-od}
-without that theorem. Since $\operatorname{div}(s \otimes t) = \operatorname{div} s + \operatorname{div} t$, $\deg(L \otimes M) = \deg L + \deg M$. The canonical bundle has degree $2g - 2$, and on $\mathbb{P}^1$ the tautological bundle has degree $-1$. If $\deg L < 0$, then $L$ has no holomorphic section but $0$, since the divisor of a holomorphic section is effective.
+without that theorem. If $s$ and $t$ are nonzero meromorphic sections of $L$ and $M$, then $\operatorname{div}(s \otimes t) = \operatorname{div} s + \operatorname{div} t$, so $\deg(L \otimes M) = \deg L + \deg M$. The canonical bundle has degree $2g - 2$, and on $\mathbb{P}^1$ the tautological bundle has degree $-1$. If $\deg L < 0$, then $L$ has no holomorphic section but $0$, since the divisor of a holomorphic section is effective.
 
 ## Hermitian metrics and curvature
 

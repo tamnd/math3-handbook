@@ -93,7 +93,7 @@ The coordinates $X$ and $Y$ of $\mathbb{C}^2$ are linear on each line $\ell_p$, 
 :::
 
 ::: figure fig:divl-tautological {fig=g6-divl-tautological width=0.62}
-A real picture of the tautological bundle: lines through $0$ in the plane, each the fibre over its own slope. The section $z \mapsto (z, 1)$ marks the point where a line meets the dashed line $Y = 1$. It has no zeros. When the line turns to the horizontal line, the fibre over $\infty$, the point goes to infinity, and this is the pole.
+A real picture of the tautological bundle: lines through $0$ in the plane, each the fibre over the ratio $X/Y$ of its points $(X, Y)$. The section $z \mapsto (z, 1)$ marks the point where a line meets the dashed line $Y = 1$. It has no zeros. When the line turns to the horizontal line, the fibre over $\infty$, the point goes to infinity, and this is the pole.
 :::
 
 ::: example ex:divl-canonical-sphere (The canonical bundle of the sphere is O(-2))

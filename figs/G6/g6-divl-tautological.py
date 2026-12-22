@@ -1,4 +1,4 @@
-"""G6, Chapter 5, fig:divl-tautological. The tautological bundle: each line through 0 is the fibre over its own slope.
+"""G6, Chapter 5, fig:divl-tautological. The tautological bundle: each line through 0 is the fibre over the ratio X/Y of its points.
 
 The lines are spanned by (z, 1) for z = -1.8, -0.9, 0, 0.9 and 1.8, and the horizontal line is the fibre over
 infinity. The section z -> (z, 1) marks the point of each line on the dashed line Y = 1. The program checks that

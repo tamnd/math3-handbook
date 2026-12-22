@@ -86,7 +86,7 @@ $$ l(n \infty) = 1, 1, 2, 2, 3, 4, 5 \qquad \text{for } n = 0, 1, \dots, 6 . $$ 
 The functions $x^i y^j$ on $y^2 = x^5 - 1$ as points $(i, j)$, with the order $2i + 5j$ of the pole at $\infty$ next to each. The slanted line is $2i + 5j = 7$. The six points on it and to the left of it are the basis $1, x, x^2, x^3, y, xy$ of $L(7 \infty)$.
 :::
 
-For $n = 3$ the bound of @thm:divl-dimension-bound is $4$, but $l(3 \infty) = 2$. On these surfaces the two counts agree up to $g$: for $n \geq 2g - 1$ the basis @eq:divl-hyperelliptic-basis has $n + 1 - g$ elements. @exr:divl-compute checks this for $g = 2$, and Chapter 6 explains it on every compact surface.
+For $n = 3$ the bound of @thm:divl-dimension-bound is $4$, but $l(3 \infty) = 2$. For $n \geq 2g - 1$ the basis @eq:divl-hyperelliptic-basis has $n + 1 - g$ elements, so the bound is too large by exactly $g$. @exr:divl-compute checks this for $g = 2$, and Chapter 6 explains it on every compact surface.
 
 ::: algorithm alg:divl-basis (A basis of $L(n \infty)$ on $y^2 = h(x)$)
 Input: the genus $g \geq 1$ of the surface $y^2 = h(x)$ with $\deg h = 2g + 1$, and an integer $n$.

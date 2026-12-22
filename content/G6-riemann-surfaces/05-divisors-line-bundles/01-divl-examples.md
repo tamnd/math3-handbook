@@ -22,7 +22,7 @@ If $2a \in \Lambda$, the two zeros are the same point, a double zero (@fig:divl-
 The divisor of $\wp - e$ in a parallelogram of $\Lambda$ with $0$ at its centre. The pole at $0$ is a square, marked $-2$, and the zeros are dots. (a) For most values $e$ there are two simple zeros $a$ and $-a$. (b) For $e = \wp(\frac{\omega_1}{2})$ the half period $\frac{\omega_1}{2}$ is a double zero. The points $\frac{\omega_1}{2}$ and $-\frac{\omega_1}{2}$ on opposite sides are the same point of the torus.
 :::
 
-Here the coefficients add up to $0$ again, but this is not enough for a function. No elliptic function has one simple zero and one simple pole (@cor:ell-no-order-one). In @eq:divl-wp the zeros $a$ and $-a$ also have the sum $0$ in $\mathbb{C}/\Lambda$. By Abel's relation (@thm:ell-abel) this holds for every elliptic function: the sum of the zeros minus the sum of the poles is $0$ in $\mathbb{C}/\Lambda$.
+Here the coefficients add up to $0$ again, but this is not enough for a function. No elliptic function has one simple zero and one simple pole (@cor:ell-no-order-one). In @eq:divl-wp the zeros $a$ and $-a$ also have the sum $0$ in $\mathbb{C}/\Lambda$. By Abel's relation (@thm:ell-abel) this holds for every nonconstant elliptic function: the sum of the zeros minus the sum of the poles is $0$ in $\mathbb{C}/\Lambda$.
 
 ## A surface of genus 2
 
@@ -36,7 +36,7 @@ Both have the degree $2 = 2g - 2$ of @thm:sdf-degree, and their difference is $\
 
 ## The two questions
 
-On $\mathbb{P}^1$ a list of points with coefficients of sum $0$ always comes from a function. On a torus one more condition appears. On $X$ the list $P_+ - \infty$ comes from no function, since a function with one simple pole would make $X$ biholomorphic to $\mathbb{P}^1$ (@cor:brc-simple-pole). So the first question is which lists are the divisors of functions. The second question is how large the space of the functions with at most given poles is. For example, on $\mathbb{P}^1$ the functions with at most a pole of order $2$ at $\infty$ are the polynomials of degree at most $2$, a space of dimension $3$. On $X$ they are the $a + b x$, a space of dimension $2$, as Section 5.3 shows. This chapter sets up the language for both questions and answers them for the sphere and the torus. Chapter 6 answers the second question for all compact surfaces, and Chapter 7 the first.
+On $\mathbb{P}^1$ a list of points with coefficients of sum $0$ always comes from a function. On a torus one more condition appears. On $X$ the list $P_+ - \infty$ comes from no function, since a function with one simple pole would make $X$ biholomorphic to $\mathbb{P}^1$ (@cor:brc-simple-pole). So the first question is which lists are the divisors of functions. The second question is how large the space of the functions with at most given poles is. For example, on $\mathbb{P}^1$ the functions with at most a pole of order $2$ at $\infty$ are the polynomials of degree at most $2$, a space of dimension $3$. On $X$ they are the $a + b x$, a space of dimension $2$, as Section 5.3 shows. This chapter sets up the language for both questions and answers them for the sphere and the torus. For all compact surfaces, Chapter 6 answers the second question up to a second term, and Chapter 7 answers the first.
 
 ::: check chk:divl-examples
 1. Write the divisor of $z^2/(z - 1)$ on $\mathbb{P}^1$, and find a function with the divisor $2 [i] - [0] - \infty$.

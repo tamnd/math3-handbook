@@ -138,7 +138,7 @@ So $\operatorname{rank} B = 2$ and $l(D) \leq 1$. The constants lie in $L(D)$, s
 
 ::: solution exr:divl-compute
 1. The dimensions for $n = 0, 1, \dots, 10$ are $1, 1, 2, 2, 3, 4, 5, 6, 7, 8, 9$, and $n + 1 - g = n - 1$ takes the values $-1, 0, 1, \dots, 9$. The numbers differ for $n = 0, 1, 2$, where $l(n \infty)$ is larger by $2$, $1$ and $1$. They agree for $3 \leq n \leq 10$. For $n = 10$ the basis is $1, x, x^2, y, x^3, xy, x^4, x^2 y, x^5$, in the order of the poles.
-2. The program prints $P_+ + P_- - 2 \infty$ for $x$, the five points $Q_k$ and $-5 \infty$ for $y$, and for $x - 1 + y$ the point $Q_0$, four points $(r, 1 - r)$ with $r^4 + r^3 + r^2 + 2 = 0$, and $-5 \infty$. All degrees are $0$. The test of the package checks this.
+2. The program prints $P_+ + P_- - 2 \infty$ for $x$, the five points $Q_k$ and $-5 \infty$ for $y$, and for $x - 1 + y$ the point $Q_0$, four points $(r, 1 - r)$ with $r^4 + r^3 + r^2 + 2 = (r^2 - r + 1)(r^2 + 2r + 2) = 0$, and $-5 \infty$. All degrees are $0$. The test of the package checks this.
 :::
 
 ::: solution exr:divl-lean

@@ -730,6 +730,8 @@ symbols:
         meaning: the smoother matrix of a linear fit, with y-hat = S y
       - scope: P4/02-countable-chains
         meaning: a countable state space
+      - scope: G6/05-divisors-line-bundles
+        meaning: the sum S(D) of the points of a divisor D on a torus C/Lambda, with their coefficients, an element of C/Lambda
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
