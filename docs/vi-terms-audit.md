@@ -3412,7 +3412,7 @@ N9 Chapter 10 (conservation laws) chose these words. The registry gives luật b
 | gas dynamics; momentum | động lực học chất khí; động lượng |
 ### 5.18 Algebraic geometry (G7)
 
-G7 Chapters 1 to 6 chose these words. The volume writes afin, as P3 Chapter 8 does.
+G7 Chapters 1 to 7 chose these words. The volume writes afin, as P3 Chapter 8 does.
 
 | English | Vietnamese |
 |---|---|
@@ -3479,6 +3479,15 @@ G7 Chapters 1 to 6 chose these words. The volume writes afin, as P3 Chapter 8 do
 | flex; bitangent; Hessian curve | điểm uốn; tiếp tuyến kép; đường cong Hesse |
 | discrete valuation ring; uniformizer | vành định giá rời rạc; phần tử đơn trị hóa |
 | linear system; pencil; base point | hệ tuyến tính; chùm; điểm cơ sở |
+| affine part | phần afin |
+| intersection number; multiplicity of a component | số giao; bội của một thành phần |
+| degree of a projective variety; Hilbert polynomial | bậc của đa tạp xạ ảnh; đa thức Hilbert |
+| homogeneous coordinate ring; exact sequence; onto | vành tọa độ thuần nhất; dãy khớp; toàn ánh |
+| quartic; quintic; repeated factor; leading term | đường bậc bốn; đường bậc năm; nhân tử bội; số hạng cao nhất |
+| resultant with respect to y; to kill a module | kết thức theo y; linh hóa một môđun |
+| general linear section; general plane | thiết diện tuyến tính tổng quát; mặt phẳng tổng quát |
+| Veronese surface; Segre variety; dual curve | mặt Veronese; đa tạp Segre; đường cong đối ngẫu |
+| Pascal's theorem; Cayley-Bacharach theorem | định lý Pascal; định lý Cayley-Bacharach |
 
 ### 5.19 Algebraic number theory (T2)
 
