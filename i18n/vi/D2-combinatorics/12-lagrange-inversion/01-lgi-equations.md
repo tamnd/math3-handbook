@@ -1,7 +1,7 @@
 ---
 title: "Phương trình dạng T = x φ(T)"
 source: content/D2-combinatorics/12-lagrange-inversion/01-lgi-equations.md
-source_hash: "cfd5988f"
+source_hash: "b45133d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Các cây có gốc được gán nhãn thỏa mãn $T e^{-T} = x$. Vậy $T$ l�
 Chứng minh của @thm:lgi-unique-solution tính $t_n$ từ các hệ số trước đó, nhưng mỗi bước lại phải khai triển $\phi(T)$. Một sơ đồ đơn giản hơn lặp lại chính phương trình. Đặt $T_0 = 0$ và
 $$ T_{j+1} = x \, \phi(T_j) \qquad (j \ge 0) . $$ {#eq:lgi-iteration}
 
-::: proposition prop:lgi-iteration (Phép lặp)
+::: proposition prop:lgi-iteration (Phép lặp) {lean="none: needs the solution `T` of `T = x φ(T)`, which is not stated yet (part 1 of thm:lgi-unique-solution)"}
 Với mỗi $j \ge 0$, các chuỗi $T_j$ và $T$ có cùng các hệ số của $x^0, x^1, \dots, x^j$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Hàm hữu tỉ và hàm phân hình
 source: content/D2-combinatorics/11-coefficient-asymptotics/03-acf-poles.md
-source_hash: "8766ae3d"
+source_hash: "ba468b33"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Với một hàm hữu tỉ $P/Q$ ở dạng tối giản, các điểm kỳ d�
 
 ## Hàm hữu tỉ
 
-::: theorem thm:acf-rational-asymptotics (Hàm hữu tỉ)
+::: theorem thm:acf-rational-asymptotics (Hàm hữu tỉ) {lean="none: needs partial fractions over `ℂ`"}
 Cho $A(x) = P(x)/Q(x)$ với $P$ và $Q$ không có nghiệm chung và $Q(0) \ne 0$. Cho $\rho$ là một nghiệm của $Q$ có giá trị tuyệt đối nhỏ nhất, với bội $m$, và giả sử mỗi nghiệm khác của $Q$ có giá trị tuyệt đối $\lvert \rho \rvert$ đều có bội nhỏ hơn $m$. Viết $Q(x) = (1 - x/\rho)^m Q_1(x)$. Khi đó
 $$ a_n = \frac{P(\rho)}{Q_1(\rho) \, (m - 1)!} \, n^{m-1} \rho^{-n} \bigl( 1 + O(1/n) \bigr) . $$ {#eq:acf-rational}
 Với một nghiệm đơn, $m = 1$, hằng số là $P(\rho)/Q_1(\rho) = -P(\rho)/\bigl(\rho \, Q'(\rho)\bigr)$.
@@ -45,7 +45,7 @@ Các nghiệm của ba mẫu số trong mặt phẳng phức, với đường tr
 
 Một hàm là [phân hình]{.idx} trên một đĩa khi nó giải tích ở đó trừ tại các điểm cô lập nơi nó có dạng $f(z)/(z - \zeta)^m$ với $f$ giải tích và $f(\zeta) \ne 0$. Một điểm như vậy là một cực điểm cấp $m$. Thương của các hàm giải tích là phân hình, với các cực điểm tại các không điểm của mẫu số. Định lý sau xử lý một cực điểm đơn, và chứng minh dùng hai sự kiện đã phát biểu trong mục Liên kết về bán kính.
 
-::: theorem thm:acf-meromorphic (Một cực điểm đơn)
+::: theorem thm:acf-meromorphic (Một cực điểm đơn) {lean="none: needs Cauchy estimates for the remainder; long"}
 Cho $A(z)$ giải tích trên đĩa $\lvert z \rvert < R'$ trừ tại một điểm $\rho$ với $0 < \lvert \rho \rvert < R'$, và giả sử $(1 - z/\rho) A(z)$ dần tới một số $c \ne 0$ khi $z \to \rho$. Khi đó với mỗi $r$ thỏa mãn $\lvert \rho \rvert < r < R'$,
 $$ a_n = c \, \rho^{-n} + O(r^{-n}) . $$ {#eq:acf-meromorphic}
 :::
@@ -56,7 +56,7 @@ Hàm $B(z) = A(z) - c/(1 - z/\rho)$ giải tích trên đĩa $\lvert z \rvert < 
 
 Số hạng sai số nhỏ hơn số hạng chính theo cấp mũ. Cực điểm tiếp theo quyết định $R'$, và cùng với nó là độ lớn của sai số. Định lý mở rộng được cho nhiều cực điểm trên đường đi: mỗi cực điểm cấp $m$ thêm một số hạng giống @eq:acf-rational, và sai số đến từ điểm kỳ dị tiếp theo.
 
-::: proposition prop:acf-surjections (Phân hoạch tập hợp có thứ tự)
+::: proposition prop:acf-surjections (Phân hoạch tập hợp có thứ tự) {lean="none: rests on thm:acf-meromorphic"}
 Số $a_n$ các phân hoạch tập hợp có thứ tự của $[n]$ thỏa mãn
 $$ \frac{a_n}{n!} = \frac{1}{2 (\log 2)^{n+1}} + O(r^{-n}) $$
 với mỗi $r < \lvert \log 2 + 2\pi i \rvert \approx 6.3213$. Vậy $a_n \sim n! / \bigl( 2 (\log 2)^{n+1} \bigr)$.

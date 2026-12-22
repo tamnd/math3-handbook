@@ -1,7 +1,7 @@
 ---
 title: Tốc độ tăng
 source: content/D2-combinatorics/06-transfer-matrix/06-tfm-growth.md
-source_hash: "5f6bc517"
+source_hash: "17c75c95"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Giả sử $a_n$ có một hàm sinh hữu tỉ $P(x)/Q(x)$ với $Q(0) = 1$, v�
 $$ a_n = C \rho^n + O(r^n) \quad \text{với mỗi } r \text{ thỏa } \lvert \lambda_j \rvert < r < \rho \text{ với } j \ne i , $$ {#eq:tfm-dominant}
 trong đó $C$ là một hằng số, khác 0 trừ khi $P$ có thừa số $1 - \rho x$. Với các hành trình trong một đồ thị, các $\lambda_i$ là các trị riêng của $A$, theo @prop:tfm-cramer-entries, vì $x^m p_A(1/x) = \prod (1 - \lambda x)$ lấy trên các trị riêng $\lambda$ tính cả bội. Với một ma trận có các phần tử không âm, định lý Perron và Frobenius cho biết khi nào một $\rho$ như vậy tồn tại.
 
-::: theorem thm:tfm-growth (Perron và Frobenius)
+::: theorem thm:tfm-growth (Perron và Frobenius) {lean="none: Perron-Frobenius is not in Mathlib, and A2 is not importable from D2"}
 Cho $A$ là một ma trận vuông có các phần tử không âm, và giả sử một lũy thừa $A^N$ nào đó có mọi phần tử dương. Khi đó $A$ có một trị riêng dương $\rho$ có bội đại số 1, mọi trị riêng khác $\lambda$ có $\lvert \lambda \rvert < \rho$, và có các vectơ $\mathbf{v}$ và $\mathbf{u}$ với các phần tử dương sao cho $A \mathbf{v} = \rho \mathbf{v}$ và $\mathbf{u}^{\mathsf T} A = \rho \mathbf{u}^{\mathsf T}$. Với mọi $i$ và $j$,
 $$ (A^n)_{ij} = \frac{v_i u_j}{\mathbf{u}^{\mathsf T} \mathbf{v}} \, \rho^n + O(r^n) $$
 với một $r < \rho$ nào đó.

@@ -1,7 +1,7 @@
 ---
 title: Cây gán nhãn và ánh xạ
 source: content/D2-combinatorics/08-labelled-structures/05-lbl-trees.md
-source_hash: "d91181f5"
+source_hash: "86017a9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Gọi $\mathcal{T}$ là lớp các [[rooted-tree|cây có gốc]] có tập đ�
 Một cây có gốc trên $[9]$ với gốc 6 ở trên cùng. Ba cây con của nó, trên các tập nhãn $\{1, 4, 8\}$, $\{2, 9\}$ và $\{3, 5, 7\}$, mỗi cây một màu riêng. Cây là tích gán nhãn của gốc và tập ba cây con.
 :::
 
-::: theorem thm:lbl-tree-equation (Phương trình cây)
+::: theorem thm:lbl-tree-equation (Phương trình cây) {lean="none: needs labelled rooted trees and Lagrange inversion"}
 Gọi $t_n$ là số cây có gốc trên $[n]$, và đặt $T(x) = \sum_{n \ge 1} t_n x^n/n!$. Khi đó
 $$ \mathcal{T} \cong \mathcal{Z} \star \operatorname{SET}(\mathcal{T}) , \qquad T(x) = x \exp T(x) , $$ {#eq:lbl-tree-equation}
 và $T(x)$ là chuỗi duy nhất có số hạng tự do 0 thỏa mãn phương trình này. Hơn nữa $t_n = n^{n-1}$.
