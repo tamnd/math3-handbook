@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="206.34pt" viewBox="0 0 377.86 206.34">
 <!-- figure a9-hwm-verma-sl3 from figs/A9/a9-hwm-verma-sl3.py, function verma; fig:hwm-verma-sl3 -->
-<metadata id="m3-figure">{"name": "a9-hwm-verma-sl3", "source": "figs/A9/a9-hwm-verma-sl3.py", "function": "verma", "labels": ["fig:hwm-verma-sl3"], "sha256": "14e68e25da2da968fd0644b42515604061337947c8028625a6d6daccbe90361a", "alt": "Points of a triangular lattice below and to the left of the point lambda, in a cone with the angle 120 degrees at lambda. One edge runs to the left in the direction -alpha_1, the other to the lower right in the direction -alpha_2. Each point has its multiplicity in a circle. On both edges it is 1, on the next parallel lines 2, then 3 and 4. On the middle line it is 1, 2, 3, 4 from lambda on."}</metadata>
+<metadata id="m3-figure">{"name": "a9-hwm-verma-sl3", "source": "figs/A9/a9-hwm-verma-sl3.py", "function": "verma", "labels": ["fig:hwm-verma-sl3"], "sha256": "1d7823f48da39f63d6b5fdc6fde27c805e8796f2a0b0f8c553668da08a7a8318", "alt": "Points of a triangular lattice below and to the left of the point lambda, in a cone with the angle 120 degrees at lambda. One edge runs to the left in the direction -alpha_1, the other to the lower right in the direction -alpha_2. Each point has its multiplicity in a circle. On both edges it is 1. On the middle line it is 1, 2, 3, 4 from lambda on, and from each of its points it stays constant to the left and to the lower right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

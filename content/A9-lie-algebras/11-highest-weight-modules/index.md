@@ -8,7 +8,7 @@ Chapter 2 found one irreducible module of $\mathfrak{sl}_2$ for each dimension, 
 The weights of $\mathbb{C}^3$ on the left, and those of its dual on the right, for $\mathfrak{sl}_3$. Each set is the set of corners of a triangle, and the triangles are opposite. The ring marks the weight at which the vector is killed by $E_{12}$, $E_{23}$ and $E_{13}$.
 :::
 
-Each module has one weight that is the highest for a suitable order. This chapter shows that the highest weight determines an irreducible module, and that every linear function on the Cartan subalgebra is the highest weight of one. The dimension is finite exactly when the highest weight has integer values $\geq 0$ on the simple coroots. We build all these modules as quotients of modules from the enveloping algebra. Most of those have infinite dimension.
+Each module has one weight that is the highest for a suitable order. This chapter shows that the highest weight determines an irreducible module, and that every linear function on the Cartan subalgebra is the highest weight of one. The dimension is finite exactly when the highest weight has integer values $\geq 0$ on the simple coroots. We build all these modules as quotients of modules from the enveloping algebra. The modules from the enveloping algebra all have infinite dimension.
 
 ## Goals
 

@@ -32,7 +32,7 @@ Verma's theorem [@verma1968] says that if $\mu \preceq \lambda$, then there is a
 
 A theorem of Bernstein, Gelfand and Gelfand [@bernstein1971] gives the converse. If there is a nonzero homomorphism $M(\mu) \to M(\lambda)$, then $\mu \preceq \lambda$. They prove more. Every Verma module has a finite chain of submodules with irreducible quotients. Each quotient is an $L(\mu)$, and $L(\mu)$ occurs for $M(\lambda)$ exactly when $\mu \preceq \lambda$.
 
-Both theorems hold for every semisimple $\mathfrak{g}$ over $\mathbb{C}$ and all $\lambda, \mu \in H^*$. Proofs are in [@etingof2024, Theorems 15.11 and 20.13]. @exr:hwm-verma-maps proves the existence part of Verma's theorem for $\mathfrak{sl}_3$.
+Both theorems hold for every semisimple $\mathfrak{g}$ over $\mathbb{C}$ and all $\lambda, \mu \in H^*$. Proofs are in [@etingof2024, Lemma 15.9 and Theorems 15.11 and 20.13]. @exr:hwm-verma-maps proves the existence part of Verma's theorem for $\mathfrak{sl}_3$.
 
 ::: example ex:hwm-six (Six Verma modules in $M(0)$ for $\mathfrak{sl}_3$)
 Let $\mathfrak{g} = \mathfrak{sl}_3$ and $\lambda = 0$, so $\lambda + \rho = \rho = \alpha_1 + \alpha_2$. The steps with the three reflections, repeated as long as possible, reach the weights
@@ -48,7 +48,7 @@ Verma modules and their quotients live in a category of modules that Bernstein, 
 - $V$ is the direct sum of its weight spaces.
 - There are finitely many $\lambda_1, \dots, \lambda_r \in H^*$ such that every weight $\mu$ of $V$ satisfies $\mu \leq \lambda_i$ for some $i$.
 
-By @thm:hwm-structure every highest weight module is an object, with $r = 1$. Humphreys wrote a book about this category [@humphreys2008].
+By @thm:hwm-structure every highest weight module is an object, with $r = 1$.
 
 Every irreducible object $V$ is one of the $L(\lambda)$. For the third property leaves only finitely many weights above a given one, so $V$ has a maximal weight $\lambda$. A nonzero vector of $V_\lambda$ is a highest weight vector that generates $V$.
 

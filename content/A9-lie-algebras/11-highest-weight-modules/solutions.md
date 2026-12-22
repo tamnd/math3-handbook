@@ -80,7 +80,7 @@ title: Solutions
 ::: solution exr:hwm-finite-dominant
 1. For $\beta = \sum k_i\alpha_i \in \Phi^+$ we have $(\lambda + \beta)(h) = \lambda(h) + \sum k_i$ with $\sum k_i \geq 1$. So $\lambda + \beta$ is not a weight, and $L_\beta v \subseteq V_{\lambda + \beta} = 0$.
 2. The vector $v$ generates $V$, so $V$ is a highest weight module of highest weight $\lambda$. By @thm:hwm-structure each other weight is $\mu = \lambda - \sum k_i\alpha_i$ with integers $k_i \geq 0$, not all $0$. So $\lambda(h) - \mu(h) = \sum k_i \geq 1$.
-3. By @prop:hwm-weights-integral, $\lambda \in \Lambda$, and $s_i\lambda = \lambda - \langle\lambda, \alpha_i\rangle\alpha_i$ is a weight. So $\lambda(h) - (s_i\lambda)(h) = \langle\lambda, \alpha_i\rangle$ is $0$ or at least $1$ by part 2. Hence $\lambda$ is dominant. The uniqueness of $\lambda$ is in part 2: the number $\lambda(h)$ is the largest one for only one weight.
+3. By @prop:hwm-weights-integral, $\lambda \in \Lambda$, and $s_i\lambda = \lambda - \langle\lambda, \alpha_i\rangle\alpha_i$ is a weight. So $\lambda(h) - (s_i\lambda)(h) = \langle\lambda, \alpha_i\rangle$ is $0$ or at least $1$ by part 2. Hence $\lambda$ is dominant, and $V \cong L(\lambda)$ by @thm:hwm-classification. The uniqueness of $\lambda$ is in part 2: the number $\lambda(h)$ is the largest one for only one weight.
 :::
 
 ::: solution exr:hwm-sl-n-fundamental
@@ -134,7 +134,7 @@ The theorem says that each space has intersection $0$ with the sum of all the ot
 :::
 
 ::: solution exr:hwm-structure
-1. Let $w \in N$ and $u' \in U(\mathfrak{g})$. Then $\xi(uu'w) = 0$ for all $u$, so $u'w \in N$. So $N$ is a submodule. Since $\xi(1 \cdot v) = 1$, $v \notin N$ and $N \neq V$. Let $W \neq V$ be a submodule and $w \in W$. If $\xi(w) \neq 0$, then the component of $w$ in $V_\lambda = \mathbb{C}v$ is a nonzero multiple of $v$. By @lem:hwm-weights it is in $W$, and then $W = V$, a contradiction. So $\xi = 0$ on $W$. For $w \in W$ and $u \in U(\mathfrak{g})$ we have $uw \in W$ and $\xi(uw) = 0$. So $W \subseteq N$.
+1. Let $w \in V'$ and $u' \in U(\mathfrak{g})$. Then $\xi(uu'w) = 0$ for all $u$, so $u'w \in V'$. So $V'$ is a submodule. Since $\xi(1 \cdot v) = 1$, $v \notin V'$ and $V' \neq V$. Let $W \neq V$ be a submodule and $w \in W$. If $\xi(w) \neq 0$, then the component of $w$ in $V_\lambda = \mathbb{C}v$ is a nonzero multiple of $v$. By @lem:hwm-weights it is in $W$, and then $W = V$, a contradiction. So $\xi = 0$ on $W$. For $w \in W$ and $u \in U(\mathfrak{g})$ we have $uw \in W$ and $\xi(uw) = 0$. So $W \subseteq V'$.
 2. Let $w \in V$ with $\xi(uw) = 0$ for all $u \in U(\mathfrak{n}^+)$. By the PBW theorem $U(\mathfrak{g})$ is spanned by products $y^ah^bx^c$, where $h^b$ is a monomial in $h_1, \dots, h_\ell$. If $a \neq 0$, then $y^ah^bx^cw$ is in the sum of the spaces $L_{-\beta}V_\mu \subseteq V_{\mu - \beta}$. All $\mu$ are $\leq \lambda$, so $\mu - \beta \neq \lambda$, and $\xi$ is $0$ on it. If $a = 0$, then $h^b$ multiplies the component of weight $\lambda$ by a number $s$, and $\xi(h^bx^cw) = s\xi(x^cw) = 0$.
 3. Write $e_1 = E_{12}$, $e_2 = E_{23}$, $f_1 = E_{21}$, $f_2 = E_{32}$. We use $[e_i, f_i] = h_{\alpha_i}$ and $[e_1, f_2] = [e_2, f_1] = 0$. The vector $f_2v$ has the value $b - 2$ for $h_{\alpha_2}$ and $a + 1$ for $h_{\alpha_1}$. So $e_1f_1f_2v = (a + 1)f_2v$ and $e_2f_1f_2v = bf_1v$. In the same way $e_1f_2f_1v = af_2v$ and $e_2f_2f_1v = (b + 1)f_1v$. This gives the table.
 

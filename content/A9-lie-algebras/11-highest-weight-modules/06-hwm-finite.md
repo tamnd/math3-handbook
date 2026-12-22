@@ -23,7 +23,7 @@ Let $V$ be an irreducible $\mathfrak{g}$-module of finite dimension. Then $V \co
 ::: proof
 By @prop:rtsp-weight-decomposition, $V$ is the sum of its weight spaces and has finitely many weights. Let $\lambda$ be a maximal one in the order @eq:hwm-order, and let $0 \neq v \in V_\lambda$. For $\beta \in \Phi^+$ the space $L_\beta v$ lies in $V_{\lambda + \beta} = 0$. So $v$ is a highest weight vector, and it generates $V$, because $V$ is irreducible. By @thm:hwm-classification, $V \cong L(\lambda)$, and $\lambda$ is unique.
 
-For each $i$ the vector $v$ is a [[primitive-vector|primitive vector]] of weight $\lambda(h_i)$ for $S_i \cong \mathfrak{sl}_2$. Since $\dim V$ is finite, @thm:sltw-classification says that $\lambda(h_i)$ is an integer $\geq 0$.
+For each $i$ the vector $v$ is a [[primitive-vector|primitive vector]] of weight $\lambda(h_i)$ for $S_i \cong \mathfrak{sl}_2$. Since $\dim V$ is finite, @thm:sltw-classification says that $\lambda(h_i)$ is an integer $\geq 0$. So $\lambda \in \Lambda^+$ by @prop:hwm-lattice-basis.
 :::
 
 ## Every dominant weight occurs
@@ -43,7 +43,7 @@ Let $\lambda$ be dominant, $m_i = \lambda(h_i)$ and $V = L(\lambda)$, with the h
 $$ f_i^n x u = \sum_{j=0}^{n} \binom{n}{j} (\operatorname{ad} f_i)^j(x) \, f_i^{n-j} u . $$ {#eq:hwm-leibniz}
 The map $\operatorname{ad} f_i$ is nilpotent on $\mathfrak{g}$, since it lowers weights by $\alpha_i$. So if $u \in V'$, then all terms are $0$ for large $n$, and $xu \in V'$. Hence $V'$ is a submodule, and $V' = V$. For $e_i$ let $u \in V_\mu$. The vector $e_i^nu$ has the weight $\mu + n\alpha_i$, which is not $\leq \lambda$ for large $n$. Then $e_i^nu = 0$.
 
-*$W$ permutes the weights.* Let $\mu$ be a weight of $V$ and $u \in V_\mu$. By the PBW theorem for $S_i$, the module $U(S_i)u$ is spanned by the vectors $f_i^ae_i^cu$. Only finitely many of these are not $0$, so its dimension is finite. By @thm:hwm-structure the spaces $V_\mu$ and $V_{s_i\mu}$ have finite dimension. Let $U$ be the sum of the modules $U(S_i)u$ for all $u$ in a basis of $V_\mu$ and a basis of $V_{s_i\mu}$. This $S_i$-module has finite dimension, and its weights as a module of $H$ are in $\mu + \mathbb{Z}\alpha_i$. As in the proof of @prop:hwm-weights-integral, $V_\mu$ and $V_{s_i\mu}$ are its weight spaces for the weights $\mu(h_i)$ and $-\mu(h_i)$ of $S_i$. By @prop:sltw-symmetric they have the same dimension. The $s_i$ generate $W$, so $\dim V_{w\mu} = \dim V_\mu$ for all $w \in W$.
+*$W$ permutes the weights.* Let $\mu$ be a weight of $V$ and $u \in V_\mu$. Since $\mu \in \lambda - Q^+ \subseteq \Lambda$, $\mu(h_i)$ is an integer. By the PBW theorem for $S_i$, the module $U(S_i)u$ is spanned by the vectors $f_i^ae_i^cu$. Only finitely many of these are not $0$, so its dimension is finite. By @thm:hwm-structure the spaces $V_\mu$ and $V_{s_i\mu}$ have finite dimension. Let $U$ be the sum of the modules $U(S_i)u$ for all $u$ in a basis of $V_\mu$ and a basis of $V_{s_i\mu}$. This $S_i$-module has finite dimension, and its weights as a module of $H$ are in $\mu + \mathbb{Z}\alpha_i$. As in the proof of @prop:hwm-weights-integral, $V_\mu$ and $V_{s_i\mu}$ are its weight spaces for the weights $\mu(h_i)$ and $-\mu(h_i)$ of $S_i$. By @prop:sltw-symmetric they have the same dimension. The $s_i$ generate $W$, so $\dim V_{w\mu} = \dim V_\mu$ for all $w \in W$.
 
 *There are finitely many weights.* All weights of $V$ are in $\lambda - Q^+ \subseteq \Lambda \subseteq E$. Each is $W$-conjugate to a dominant weight $\mu$ of $V$. Now $\lambda + \mu$ is in $\overline{C}$ and $\lambda - \mu$ is a sum of simple roots, so
 $$ (\lambda, \lambda) - (\mu, \mu) = (\lambda + \mu, \lambda - \mu) \geq 0 . $$ {#eq:hwm-norm}
@@ -57,8 +57,6 @@ The map $\lambda \mapsto L(\lambda)$ is a bijection from the set $\Lambda^+$ of 
 ::: proof
 Combine @prop:hwm-finite-dominant and @thm:hwm-dominant-finite. The second sentence follows from Weyl's theorem (@thm:ssla-weyl).
 :::
-
-The semisimplicity of $\mathfrak{g}$ over $\mathbb{C}$ enters through the decomposition of $\mathfrak{g}$ into root spaces, the triples $S_i$ and the finite group $W$. Complete reducibility for $\mathfrak{g}$ is used only for the last sentence of the corollary.
 
 ## The set of weights
 

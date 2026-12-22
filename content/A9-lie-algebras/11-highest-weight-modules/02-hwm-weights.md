@@ -82,7 +82,7 @@ So the dominant weights are the points of $\Lambda$ in the closed [[weyl-chamber
 
 By @prop:wgrp-fundamental-domain every orbit of $W$ in $\Lambda$ contains exactly one dominant weight. The size of the orbit of a dominant $\lambda$ is $\lvert W\rvert$ divided by the order of the stabilizer. By @prop:wgrp-stabilizer the $s_i$ with $\langle\lambda, \alpha_i\rangle = 0$ generate the stabilizer. In $A_2$, where $\lvert W\rvert = 6$, the orbit of $(a, b)$ has $6$ points for $a, b > 0$. It has $3$ points when one of the two numbers is $0$, and the orbit of $0$ is one point.
 
-The next algorithm finds the dominant weight first and then goes only downward in the order @eq:hwm-order. It computes $s_i\mu$ with @eq:wgrp-point.
+The next algorithm finds the dominant weight first and then goes only downward in the order @eq:hwm-order, where $\mu \leq \lambda$ means that $\lambda - \mu$ is a sum of simple roots. It computes $s_i\mu$ with @eq:wgrp-point.
 
 ::: algorithm alg:hwm-orbit (The orbit of a weight)
 Input: the integers $\langle\alpha_i, \alpha_j\rangle$ and a weight $\mu \in \Lambda$ by its numbers $p_j$. Output: the orbit $W\mu$, with the dominant weight first.

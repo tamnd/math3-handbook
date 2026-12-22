@@ -29,8 +29,8 @@ DEPTH = -at(0, 3)[1]
 SHOWN = [w for w in P if -at(*w)[1] <= DEPTH + 1e-9 and w[0] - w[1] <= 3]
 ALT = ("Points of a triangular lattice below and to the left of the point lambda, in a cone with the angle 120 degrees at "
        "lambda. One edge runs to the left in the direction -alpha_1, the other to the lower right in the direction "
-       "-alpha_2. Each point has its multiplicity in a circle. On both edges it is 1, on the next parallel lines 2, "
-       "then 3 and 4. On the middle line it is 1, 2, 3, 4 from lambda on.")
+       "-alpha_2. Each point has its multiplicity in a circle. On both edges it is 1. On the middle line it is 1, 2, 3, 4 "
+       "from lambda on, and from each of its points it stays constant to the left and to the lower right.")
 
 
 @figure("a9-hwm-verma-sl3", size=(FULL, 3.4), alt=ALT)
