@@ -42,7 +42,8 @@ def clip(h, ys):
 @figure("c1-osm-implicit", size=(WIDE, 2.2), panels=2, aspect="auto", alt=ALT)
 def plot(a, b):
     for c, keys, title in ((a, ("e1", "e2"), "explicit Euler"), (b, ("i1", "i2"), "implicit Euler")):
-        c.axes(0, 1.5, BOT, TOP, xlabel="t", ylabel="y", xticks=[0.5, 1], yticks=[-2, -1, 1, 2, 3], over=0.08)
+        c.axes(0, 1.5, BOT, TOP, xlabel="t", ylabel="y", xticks=[0.5, 1], yticks=[-2, -1, 1, 2, 3], over=0.08,
+               halo=True)
         c.function(math.cos, 0, 1.5, color="muted", width=0.8)
         for i, k in enumerate(keys):
             h, ys = RUNS[k]

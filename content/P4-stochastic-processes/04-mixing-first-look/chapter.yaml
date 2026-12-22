@@ -1,0 +1,5 @@
+title: Mixing, a first look
+budget: 34
+concepts: [mixing-time, lazy-chain, strong-stationary-time, separation-distance, riffle-shuffle, spectral-gap-chain, relaxation-time, chain-conductance, cheeger-inequality-chain]
+figures: [p4-mixt-opening, p4-mixt-distance, p4-mixt-cycle-coupling, p4-mixt-hypercube, p4-mixt-top-to-random, p4-mixt-riffle, p4-mixt-spectrum, p4-mixt-dumbbell, p4-mixt-metropolis, p4-mixt-map]
+sources: [aldousdiaconis1986, bayerdiaconis1992, cheeger1970, lawlersokal1988, sinclair1989, metropolis1953, hastings1970, levin2017, mathlib2026]

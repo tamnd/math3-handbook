@@ -6511,6 +6511,86 @@
   home: G6/05-divisors-line-bundles/06-divl-linear-systems
   prerequisites: [linear-system-divisors]
   mathlib: none
+- id: riemann-inequality
+  term:
+    en: Riemann's inequality
+    vi: bất đẳng thức Riemann
+  forms:
+    en: [Riemann inequality]
+    vi: []
+  home: G6/06-riemann-roch/02-rroc-inequality
+  prerequisites: [riemann-roch-space, genus-riemann-surface, differential-second-kind]
+  mathlib: none
+- id: laurent-tail-divisor
+  term:
+    en: Laurent tail divisor
+    vi: ước đuôi Laurent
+  forms:
+    en: [Laurent tail divisors, Laurent tails]
+    vi: [các ước đuôi Laurent, các đuôi Laurent]
+  home: G6/06-riemann-roch/03-rroc-laurent-tails
+  prerequisites: [divisor-on-riemann-surface, laurent-series, quotient-space]
+  mathlib: none
+- id: first-cohomology-divisor
+  term:
+    en: first cohomology of a divisor
+    vi: đối đồng điều thứ nhất của ước
+  forms:
+    en: [first cohomology of the divisor]
+    vi: []
+  home: G6/06-riemann-roch/03-rroc-laurent-tails
+  prerequisites: [laurent-tail-divisor]
+  mathlib: none
+- id: serre-duality
+  term:
+    en: Serre duality
+    vi: đối ngẫu Serre
+  forms:
+    en: [Serre duality theorem]
+    vi: [định lý đối ngẫu Serre]
+  home: G6/06-riemann-roch/04-rroc-serre-duality
+  prerequisites: [first-cohomology-divisor, residue-theorem-surface, dual-space, canonical-divisor]
+  mathlib: none
+- id: riemann-roch-theorem
+  term:
+    en: Riemann-Roch theorem
+    vi: định lý Riemann-Roch
+  forms:
+    en: []
+    vi: []
+  home: G6/06-riemann-roch/04-rroc-serre-duality
+  prerequisites: [serre-duality, riemann-roch-space, canonical-divisor, genus-riemann-surface]
+  mathlib: none
+- id: clifford-theorem-divisors
+  term:
+    en: Clifford's theorem on special divisors
+    vi: định lý Clifford về các ước đặc biệt
+  forms:
+    en: [Clifford's bound for special divisors]
+    vi: []
+  home: G6/06-riemann-roch/05-rroc-consequences
+  prerequisites: [riemann-roch-theorem]
+  mathlib: none
+- id: weierstrass-gap
+  term:
+    en: Weierstrass gap
+    vi: khoảng trống Weierstrass
+  forms:
+    en: [Weierstrass gaps, gap sequence, gap sequences]
+    vi: [các khoảng trống Weierstrass, dãy khoảng trống]
+  home: G6/06-riemann-roch/06-rroc-weierstrass
+  prerequisites: [riemann-roch-space]
+  mathlib: none
+- id: weierstrass-point
+  term:
+    en: Weierstrass point
+    vi: điểm Weierstrass
+  forms:
+    en: [Weierstrass points]
+    vi: [các điểm Weierstrass]
+  home: G6/06-riemann-roch/06-rroc-weierstrass
+  prerequisites: [weierstrass-gap]
+  mathlib: none
 - id: canonical-homology-basis
   term:
     en: canonical homology basis
