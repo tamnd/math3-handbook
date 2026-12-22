@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:jac-equation
-1. $J = \cos t \, E(t)$. Let $\sigma$ be the great circle with $\sigma'(0) = E(0)$. The great circles that start orthogonally to $\sigma$ all meet at the two poles of $\sigma$, for $t = \pm\frac{\pi}{2}$.
+1. $J = \cos t \, E(t)$. Let $\sigma$ be the great circle with $\sigma'(0) = E(0)$. In the great $S^2$ of $\gamma$ and $\sigma$ the great circles that start orthogonally to $\sigma$ all meet at the two poles of $\sigma$, for $t = \pm\frac{\pi}{2}$.
 2. Only $(t - a)\gamma'(t)$.
 3. $J'' - R(J, \gamma')\gamma' = 0$. The solutions stay the same.
 :::
