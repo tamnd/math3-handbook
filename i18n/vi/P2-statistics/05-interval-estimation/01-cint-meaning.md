@@ -1,7 +1,7 @@
 ---
 title: Một khoảng nói gì
 source: content/P2-statistics/05-interval-estimation/01-cint-meaning.md
-source_hash: "84622be7"
+source_hash: "acb0c4aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ $$ P_\theta\bigl(\theta \in C(X)\bigr) \ge 1 - \alpha \quad \text{với mọi } 
 Khi $C(X) = [L(X), U(X)]$, nó là một [[confidence-interval|khoảng tin cậy]]. Mức là chính xác khi đẳng thức xảy ra với mọi $\theta$.
 :::
 
+::: lean def:cint-confidence-set
+:::
+
 Điều kiện phải đúng với mọi $\theta$, vì ta không biết $\theta$ nào đã sinh ra dữ liệu. Một tập phủ giá trị thật thường xuyên với một số $\theta$ và hiếm khi với những $\theta$ khác thì có mức bằng mức của trường hợp xấu nhất của nó.
 
 ::: definition def:cint-coverage (Xác suất phủ)
 **Xác suất phủ** của một tập tin cậy $C$ là hàm
 $$ \gamma(\theta) = P_\theta\bigl(\theta \in C(X)\bigr), \quad \theta \in \Theta . $$
 Cận dưới đúng của nó trên $\Theta$ là hệ số tin cậy của $C$. Một tập có mức $1 - \alpha$ khi và chỉ khi hệ số tin cậy của nó ít nhất là $1 - \alpha$.
+:::
+
+::: lean def:cint-coverage
 :::
 
 Trong $\gamma(\theta)$, cùng một $\theta$ xuất hiện hai lần: nó cho phân phối của dữ liệu, và nó là điểm mà tập phải phủ. Với dữ liệu liên tục, ta thường có thể làm cho $\gamma$ bằng $1 - \alpha$ với mọi $\theta$. Với dữ liệu rời rạc, $\gamma$ nhảy khi $\theta$ di chuyển, và @sec:cint-proportion cho thấy nó có thể tụt xuống đến đâu.

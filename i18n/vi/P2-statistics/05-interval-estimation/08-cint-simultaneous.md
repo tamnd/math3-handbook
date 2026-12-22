@@ -1,7 +1,7 @@
 ---
 title: Nhiều khoảng cùng lúc
 source: content/P2-statistics/05-interval-estimation/08-cint-simultaneous.md
-source_hash: "56a74a02"
+source_hash: "44e68de3"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Nếu mỗi $C_j$ là một tập tin cậy cho $\theta_j$ với mức $1 - \fra
 ::: proof
 Họ tập thất bại khi ít nhất một tập bỏ lỡ. Theo cận hợp (@thm:union-bound),
 $$ P_\theta\Bigl(\bigcup_{j=1}^k \{\theta_j \notin C_j\}\Bigr) \le \sum_{j=1}^k P_\theta(\theta_j \notin C_j) \le k \cdot \frac\alpha k = \alpha . $$
+:::
+
+::: lean prop:cint-bonferroni
 :::
 
 S22 đã gặp quy tắc này như một phép hiệu chỉnh cho nhiều kiểm định. Cái giá là độ rộng. Với $k = 3$ khoảng chuẩn, điểm $z_{\alpha/2}$ tăng từ 1.96 lên $z_{0.0083} = 2.39$, và với $k = 20$ lên $z_{0.00125} = 3.02$. Cận này gần chính xác khi các lần bỏ lỡ hiếm khi xảy ra cùng nhau. Khi các tập phụ thuộc mạnh, như trong dải dưới đây, có những họ tập tốt hơn.

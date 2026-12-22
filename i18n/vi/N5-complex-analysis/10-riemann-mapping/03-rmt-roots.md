@@ -1,7 +1,7 @@
 ---
 title: Căn bậc hai và giới hạn của các ánh xạ đơn ánh
 source: content/N5-complex-analysis/10-riemann-mapping/03-rmt-roots.md
-source_hash: "cda14824"
+source_hash: "19e8ca3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $U$ là một miền đơn liên, và cho $f$ chỉnh hình trên $U$ và kh
 
 ::: proof
 Căn $h$ tồn tại theo @cor:cint-log-simply-connected với $m = 2$. Cho $f$ đơn ánh. Nếu $h(z_1) = h(z_2)$ hoặc $h(z_1) = -h(z_2)$ thì $f(z_1) = h(z_1)^2 = h(z_2)^2 = f(z_2)$, nên $z_1 = z_2$. Trong trường hợp thứ hai điều này cho $h(z_1) = -h(z_1)$, nên $h(z_1) = 0$ và $f(z_1) = 0$, điều này bị loại trừ. Vậy $h$ đơn ánh, và không có giá trị nào của $h$ bằng đối của một giá trị khác.
+:::
+
+::: lean prop:rmt-square-root
 :::
 
 Khẳng định thứ hai là khẳng định hữu ích. Tập $h(U)$ mở theo định lý ánh xạ mở (@thm:argp-open-mapping), nên nó chứa một đĩa $D(h(a), \rho)$ với mỗi $a \in U$. Khi đó $-h(U)$ chứa $D(-h(a), \rho)$, và $h(U)$ tránh đĩa này. @fig:rmt-square-root cho thấy bức tranh với một miền có hình chữ C.

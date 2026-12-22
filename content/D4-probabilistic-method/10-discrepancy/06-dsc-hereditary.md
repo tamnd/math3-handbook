@@ -13,6 +13,9 @@ the maximum over all nonempty sets $J \subseteq [n]$. The **linear discrepancy**
 $$ \operatorname{lindisc}(\mathcal{S}) = \max_{w \in [-1, 1]^n} \; \min_{x \in \{-1, 1\}^n} \; \max_i \Bigl\lvert \sum_{j \in S_i} (x_j - w_j) \Bigr\rvert . $$ {#eq:dsc-lindisc}
 :::
 
+::: lean def:dsc-hereditary
+:::
+
 The maximum over $w$ exists: the minimum over the finitely many $x$ is a continuous function of $w$ on the closed cube $[-1, 1]^n$.
 
 The linear discrepancy asks how well we can round a vector $w$ with entries in $[-1, 1]$ to a vector of signs, with a small error on every set. The choice $w = 0$ gives $\operatorname{disc}(\mathcal{S}) \le \operatorname{lindisc}(\mathcal{S})$, and $J = [n]$ gives $\operatorname{disc}(\mathcal{S}) \le \operatorname{herdisc}(\mathcal{S})$. In the example above, $\operatorname{disc} = 0$ but $\operatorname{herdisc}$ is at least the discrepancy of the old system.

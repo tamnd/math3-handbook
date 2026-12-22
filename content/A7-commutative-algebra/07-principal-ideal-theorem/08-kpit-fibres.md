@@ -15,6 +15,9 @@ $$ \mathfrak{n}^{tr} \subseteq (\mathfrak{m}B + (y_1, \dots, y_e))^r \subseteq \
 So $\mathfrak{n}$ is the only prime that contains $K$, and $K$ has $d + e$ generators. By @thm:kpit-height, $\dim B = \operatorname{ht}(\mathfrak{n}) \le d + e$.
 :::
 
+::: lean prop:kpit-fibre-dimension
+:::
+
 ::: example ex:kpit-blow-up (A fibre that is too large)
 Let $A$ be $k[x, y]$ localized at $(x, y)$, and $B$ be $k[x, u]$ localized at $(x, u)$. Let $\varphi$ send $x$ to $x$ and $y$ to $xu$. Then $\mathfrak{m}B = (x, xu) = (x)$, and $B/\mathfrak{m}B$ is $k[u]$ localized at $(u)$, of dimension $1$. So @eq:kpit-fibre reads $2 \le 2 + 1$, a strict inequality. The map $(x, u) \mapsto (x, xu)$ squeezes the whole line $x = 0$ to the origin (@fig:kpit-fibre).
 :::

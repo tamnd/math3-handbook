@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A10-homological-algebra/00-front/01-a10-how-to-use.md
-source_hash: "a406a2d7"
+source_hash: "144f06fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -119,8 +119,8 @@ Phần IV, các Chương 11 đến 13, là về các phạm trù dẫn xuất. C
 
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng. Chương trình của @fig:a10-chapter-graph kiểm tra điều này theo từng mục.
 
-- Cột mốc: các Chương 1 đến 4, các Mục 5.1 đến 5.4 và 6.1 đến 6.6, Chương 8, các Mục 9.1 đến 9.4, và các Mục 10.1 đến 10.6.
-- Lộ trình đến hình học đại số và G14: các Chương 1 đến 5, 8 và 9, các Mục 10.1 đến 10.3 và 10.7, và các Chương 11 đến 13.
+- Cột mốc: các Chương 1 đến 4, các Mục 5.1 đến 5.4 và 6.1 đến 6.7, Chương 8, các Mục 9.1 đến 9.4, và các Mục 10.1 đến 10.6.
+- Lộ trình đến hình học đại số và G14: các Chương 1 đến 5, 8 và 9, các Mục 10.2, 10.3 và 10.7, và các Chương 11 đến 13.
 - Lộ trình đến T6 Lý thuyết trường các lớp: các Chương 1 đến 6 và 8 đến 10.
 - Lộ trình đến A19 Biểu diễn quiver: các Chương 1 đến 5 và 11 đến 13, bỏ các Mục 13.3 và 13.6.
 - Lộ trình đến A16 Vành Cohen-Macaulay: các Chương 1 đến 5, 8 và 9.

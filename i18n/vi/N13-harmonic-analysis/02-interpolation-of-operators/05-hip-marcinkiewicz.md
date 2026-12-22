@@ -1,7 +1,7 @@
 ---
 title: "Định lý Marcinkiewicz"
 source: content/N13-harmonic-analysis/02-interpolation-of-operators/05-hip-marcinkiewicz.md
-source_hash: "9f2c5a49"
+source_hash: "3b9c3fa0"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Hai thương này bằng nhau, vì ba điểm $(\frac1p, \frac1q)$ và $(\frac{1
 
 Ở gần một đầu mút, $C$ tăng như $|q - q_j|^{-1/q}$. Nó phải tiến tới $\infty$ nếu không có cận mạnh tại đầu mút đó. Với các đầu mút $(1, 1)$ và $(2, 2)$ hằng số là
 $$ C(p) = 2 \Big( \frac{p}{p - 1} + \frac{p}{2 - p} \Big)^{1/p} \qquad (1 < p < 2) . $$
-@fig:hip-constant cho thấy hằng số này. Nó bằng $19.469$ tại $p = 1.1$ và $7.6673$ tại $p = \frac43$. Với biến đổi Fourier trên đường thẳng, hằng số thật tại $p = \frac43$ là $0.9367$.
+@fig:hip-constant cho thấy hằng số này. Nó bằng $19.469$ tại $p = 1.1$ và $7.6673$ tại $p = \frac43$. Biến đổi Fourier có các đầu mút $(1, \infty)$ và $(2, 2)$. Tại $p = \frac43$ định lý cho nó hằng số $2 \cdot 2^{1/4} = 2.3784$, còn trên đường thẳng hằng số thật là $0.9367$.
 
 ::: figure fig:hip-constant {fig=n13-hip-constant width=0.7}
 Hằng số $C(p)$ với các đầu mút $(1, 1)$ và $(2, 2)$. Giá trị nhỏ nhất $6.5275$ đạt tại $p = 1.567$.
