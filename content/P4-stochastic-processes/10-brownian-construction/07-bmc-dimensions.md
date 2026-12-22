@@ -52,7 +52,7 @@ $$ \max_{0 \le t \le n} \lvert v(t) - w(t) \rvert = \sup \{ \lvert v(q) - w(q) \
 is a supremum of countably many $\mathcal{C}$-measurable functions of $w$. So $w \mapsto \rho(v, w)$ is $\mathcal{C}$-measurable, and each open ball lies in $\mathcal{C}$. Let $G$ be an open set. In a separable space it is the union of the balls inside it whose centres lie in $A$ and whose radii are rational. This is a countable union, so $G \in \mathcal{C}$.
 :::
 
-P3 stated the last part without proof. Now Wiener measure $\mathbb{W}$ (P3, @def:brown-wiener-measure) is a law on a Polish space, and the theory of weak convergence of P3, Chapter 5 applies to it. The final chapter of this part uses it for the limit of random walks.
+P3 stated the last part without proof. Now Wiener measure $\mathbb{W}$ (P3, @def:brown-wiener-measure) is a law on a Polish space, and the theory of weak convergence of P3, Chapter 5 applies to it. The last part of the book uses it for the limit of random walks.
 
 Compare this with Section 1.6. In $\mathbb{R}^{[0, \infty)}$ the set $C$ is not measurable, and few interesting functions of a path are random variables. In $C$ itself, $\mathcal{C}$ contains every open set, so each continuous function of the path is a random variable. Examples are $\max_{0 \le t \le 1} w(t)$ and $\int_0^1 w(t)^2 \, dt$. A process $X$ with all paths continuous is the same as one random element of $C$: the map $\omega \mapsto X(\omega)$ is measurable for $\mathcal{C}$ exactly when each $X_t$ is a random variable.
 
