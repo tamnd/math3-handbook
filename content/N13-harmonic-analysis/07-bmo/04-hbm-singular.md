@@ -20,9 +20,7 @@ $$ \lVert Tf \rVert_{\mathrm{BMO}} \le C A \, \lVert f \rVert_\infty . $$ {#eq:h
 :::
 
 ::: proof
-*Part 1.* Let $Q \subseteq R$ be cubes with the centers $z$ and $w$. We show that $F_R - F_Q$ is constant almost everywhere on $Q$. In each coordinate $z$ and $w$ differ by at most $\frac12 (\ell(R) - \ell(Q))$, so $Q^* \subseteq R^*$. By @prop:hcz-kernel-formula almost every $x \in Q$ satisfies
-$$ T(f 1_{R^*})(x) - T(f 1_{Q^*})(x) = \int_{R^* \setminus Q^*} K(x, y) f(y) \, dy . $$
-We subtract the integrals in @eq:hbm-local, and all terms with $K(x, y)$ cancel. So for almost every $x \in Q$
+*Part 1.* Let $Q \subseteq R$ be cubes with the centers $z$ and $w$. We show that $F_R - F_Q$ is constant almost everywhere on $Q$. In each coordinate $z$ and $w$ differ by at most $\frac12 (\ell(R) - \ell(Q))$, so $Q^* \subseteq R^*$. By @prop:hcz-kernel-formula $T(f 1_{R^*}) - T(f 1_{Q^*})$ is at almost every $x \in Q$ the integral of $K(x, y) f(y)$ over $R^* \setminus Q^*$. We subtract the integrals in @eq:hbm-local, and all terms with $K(x, y)$ cancel. So for almost every $x \in Q$
 $$ F_R(x) - F_Q(x) = \int_{R^* \setminus Q^*} K(z, y) f(y) \, dy + \int_{\mathbb{R}^n \setminus R^*} \big( K(z, y) - K(w, y) \big) f(y) \, dy . $$ {#eq:hbm-constant}
 The first integral is finite by condition 1 of @def:hcz-kernel, and the second by @eq:hbm-far-part for $R$ and $z \in R$. The right side does not depend on $x$.
 
@@ -32,12 +30,10 @@ Now let $Q_N = [-N, N]^n$, and let $c_N$ be the constant value of $F_{Q_N} - F_{
 $$ Tf(x) = T(f 1_{Q^*})(x) + \int_{\mathbb{R}^n \setminus Q^*} K(x, y) f(y) \, dy = F_Q(x) + \int_{\mathbb{R}^n \setminus Q^*} K(z, y) f(y) \, dy . $$
 By Hölder's inequality the last integral converges, because $|K(z, y)| \le A |y - z|^{-n}$ is in $L^{p'}$ of the complement of $Q^*$. It does not depend on $x$.
 
-*Part 3.* By the Cauchy-Schwarz inequality and the bound of $T$ on $L^2$ the mean of $|T(f 1_{Q^*})|$ over $Q$ is at most
-$$ |Q|^{-1/2} \, \lVert T(f 1_{Q^*}) \rVert_2 \le |Q|^{-1/2} A \, \lVert f \rVert_\infty |Q^*|^{1/2} = (2 \sqrt n)^{n/2} A \, \lVert f \rVert_\infty . $$
-By @eq:hbm-far-part the second part of $F_Q$ is at most $\frac{n \omega_n}{2^\delta \delta} A \lVert f \rVert_\infty$. So the mean of $|F_Q|$ over $Q$ is at most $C A \lVert f \rVert_\infty$. As $Tf$ and $F_Q$ differ by a constant on $Q$, @eq:hbm-any-constant gives @eq:hbm-singular.
+*Part 3.* By the Cauchy-Schwarz inequality and the bound of $T$ on $L^2$ the mean of $|T(f 1_{Q^*})|$ over $Q$ is at most $|Q|^{-1/2} A \, \lVert f \rVert_\infty |Q^*|^{1/2} = (2 \sqrt n)^{n/2} A \, \lVert f \rVert_\infty$. By @eq:hbm-far-part the second part of $F_Q$ is at most $\frac{n \omega_n}{2^\delta \delta} A \lVert f \rVert_\infty$. So the mean of $|F_Q|$ over $Q$ is at most $C A \lVert f \rVert_\infty$. As $Tf$ and $F_Q$ differ by a constant on $Q$, @eq:hbm-any-constant gives @eq:hbm-singular.
 :::
 
-The proof has the two parts of every argument about BMO. Near the cube we use the bound on $L^2$. Far from it we use that the kernel is smooth and subtract a constant.
+Many proofs about BMO have these two parts. Near the cube we use the bound on $L^2$. Far from it the kernel is smooth, and we subtract a constant.
 
 The construction is linear in $f$, so $T$ is a linear map from $L^\infty$ to the classes of BMO. For $T = H$, $f = \operatorname{sgn}$ and $Q = [-r, r]$ one can compute the integrals, and $F_Q(x) = \frac2\pi \log |x| - \frac2\pi \log 2r$. So $H \operatorname{sgn}$ is the class of $\frac2\pi \log |x|$, in agreement with @eq:hbm-sgn.
 

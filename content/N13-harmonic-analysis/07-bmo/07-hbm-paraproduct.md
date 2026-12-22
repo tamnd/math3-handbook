@@ -6,18 +6,14 @@ A function $b \in \mathrm{BMO}$ need not be bounded, so $f \mapsto b f$ need not
 
 For $b \in \mathrm{BMO}(\mathbb{R}^n)$ we define $\Delta_j b = b * \psi_{2^{-j}}$ as in @eq:hlp-pieces. The integral converges by @eq:hbm-growth. As $\int \psi \, dx = 0$, the pieces of a constant are $0$, so $\Delta_j b$ depends only on the class of $b$. Let $Q$ be the cube with the center $x$ and the side $2^{-j}$. We have $|\psi_{2^{-j}}(w)| \le C 2^{jn}$ and $|\psi_{2^{-j}}(w)| \le C 2^{-j} |w|^{-n-1}$. The first bound on $Q$, and the second with @lem:hbm-tail outside $Q$, give
 $$ |\Delta_j b(x)| = \Big| \int \psi_{2^{-j}}(x - y) \, (b(y) - b_Q) \, dy \Big| \le C \, \lVert b \rVert_{\mathrm{BMO}} . $$ {#eq:hbm-piece-bound}
-So each piece is a bounded function. The next lemma says more. It is @thm:hbm-bmo-carleson for the scales $t = 2^{-j}$.
+So each piece is bounded. The next lemma is @thm:hbm-bmo-carleson for the scales $t = 2^{-j}$.
 
 ::: lemma lem:hbm-discrete-carleson (Pieces and Carleson measures) {lean="none: new; Mathlib has neither BMO nor Littlewood-Paley pieces"}
-For $b \in \mathrm{BMO}(\mathbb{R}^n)$ let $\mu_b$ be the measure on the half-space that has the density $|\Delta_j b(x)|^2$ on each plane $t = 2^{-j}$, $j \in \mathbb{Z}$, and lives on these planes:
-$$ \int F \, d\mu_b = \sum_{j \in \mathbb{Z}} \int_{\mathbb{R}^n} F(x, 2^{-j}) \, |\Delta_j b(x)|^2 \, dx \qquad (F \ge 0) . $$ {#eq:hbm-discrete-measure}
-Then $\mu_b$ is a Carleson measure with the constant $C \lVert b \rVert_{\mathrm{BMO}}^2$, where $C$ depends only on $n$.
+For $b \in \mathrm{BMO}(\mathbb{R}^n)$ let $\mu_b$ be the measure on the half-space that has the density $|\Delta_j b(x)|^2$ on each plane $t = 2^{-j}$ and lives on these planes. So $\int F \, d\mu_b = \sum_{j \in \mathbb{Z}} \int F(x, 2^{-j}) \, |\Delta_j b(x)|^2 \, dx$ for $F \ge 0$. Then $\mu_b$ is a Carleson measure with the constant $C \lVert b \rVert_{\mathrm{BMO}}^2$, where $C$ depends only on $n$.
 :::
 
 ::: proof
-Let $B = B_r(x_0)$, and let $Q$, $f_1$ and $f_2$ be as in the proof of @thm:hbm-bmo-carleson. Then $\Delta_j b = \Delta_j f_1 + \Delta_j f_2$. By @eq:hlp-l2 and @cor:hbm-lp-norms the part of $f_1$ is at most
-$$ \sum_j \lVert \Delta_j f_1 \rVert_2^2 \le \lVert f_1 \rVert_2^2 \le C |B| \, \lVert b \rVert_{\mathrm{BMO}}^2 . $$
-For $x \in B$ and $z \notin Q$ we have $|x - z| \ge \frac12 |z - x_0|$. So the second bound of $\psi_{2^{-j}}$ and @lem:hbm-tail give $|\Delta_j f_2(x)| \le C 2^{-j} r^{-1} \lVert b \rVert_{\mathrm{BMO}}$. The tent over $B$ contains only points with $2^{-j} \le r$, and
+Let $B = B_r(x_0)$, and let $Q$, $f_1$ and $f_2$ be as in the proof of @thm:hbm-bmo-carleson. Then $\Delta_j b = \Delta_j f_1 + \Delta_j f_2$. By @eq:hlp-l2 and @cor:hbm-lp-norms the part of $f_1$ is at most $\lVert f_1 \rVert_2^2 \le C |B| \, \lVert b \rVert_{\mathrm{BMO}}^2$. For $x \in B$ and $z \notin Q$ we have $|x - z| \ge \frac12 |z - x_0|$. So the second bound of $\psi_{2^{-j}}$ and @lem:hbm-tail give $|\Delta_j f_2(x)| \le C 2^{-j} r^{-1} \lVert b \rVert_{\mathrm{BMO}}$. The tent over $B$ contains only points with $2^{-j} \le r$, and
 $$ \sum_{2^{-j} \le r} \int_B |\Delta_j f_2|^2 \, dx \le C^2 |B| \, \lVert b \rVert_{\mathrm{BMO}}^2 \sum_{2^{-j} \le r} \frac{2^{-2j}}{r^2} \le \frac{4 C^2}{3} \, |B| \, \lVert b \rVert_{\mathrm{BMO}}^2 . $$
 :::
 
@@ -31,23 +27,19 @@ Let $b \in \mathrm{BMO}(\mathbb{R}^n)$ and $f \in L^2(\mathbb{R}^n)$. The sum in
 $$ \lVert \Pi_b f \rVert_2 \le C \, \lVert b \rVert_{\mathrm{BMO}} \lVert f \rVert_2 . $$ {#eq:hbm-paraproduct-bound}
 :::
 
-The idea has two halves. The terms are almost orthogonal, because each one has its frequencies in one annulus. So the square of the norm is at most a constant times $\sum_j \int |\Delta_j b|^2 \, |\Delta_{<j-2} f|^2 \, dx$. This is an integral against the Carleson measure $\mu_b$.
+The idea has two halves. Each term has its frequencies in one annulus, so the terms are almost orthogonal. The sum of the squares of their norms is an integral against the Carleson measure $\mu_b$.
 
 ::: proof
 Let $h_j = \Delta_j b \cdot \Delta_{<j-2} f$. By @eq:hbm-piece-bound $h_j \in L^2$.
 
-*Frequencies.* We show that $\hat h_j(\xi) = 0$ for almost every $\xi$ outside the annulus
-$$ 2^{j-2} \le |\xi| \le 2^{j+2} . $$ {#eq:hbm-annulus}
-Let first $b \in L^2$ and let $f$ be a Schwartz function. The transform of $\Delta_j b$ lives in $2^{j-1} \le |\xi| \le 2^{j+1}$ and that of $\Delta_{<j-2} f$ in $|\xi| \le 2^{j-2}$. By @prop:plch-product $\hat h_j$ is the convolution of the two. So it lives in $2^{j-1} - 2^{j-2} \le |\xi| \le 2^{j+1} + 2^{j-2}$, which is inside @eq:hbm-annulus.
+*Frequencies.* We show that $\hat h_j(\xi) = 0$ for almost every $\xi$ outside the annulus $G_j = \{ 2^{j-2} \le |\xi| \le 2^{j+2} \}$. Let first $b \in L^2$ and let $f$ be a Schwartz function. The transform of $\Delta_j b$ lives in $2^{j-1} \le |\xi| \le 2^{j+1}$ and that of $\Delta_{<j-2} f$ in $|\xi| \le 2^{j-2}$. By @prop:plch-product $\hat h_j$ is the convolution of the two. So it lives in $2^{j-1} - 2^{j-2} \le |\xi| \le 2^{j+1} + 2^{j-2}$, which is inside $G_j$.
 
 Now let $b \in \mathrm{BMO}$, and let $b_R = b \, 1_{B_R(0)}$. This is in $L^2$ by @cor:hbm-lp-norms. By dominated convergence $\Delta_j b_R \to \Delta_j b$ at each point for $R \to \infty$. Also $|\Delta_j b_R(x)| \le \int |\psi_{2^{-j}}(x - y)| \, |b(y)| \, dy \le C_{j, b} \, (1 + |x|)^{n+1}$, because $(1 + |x - y|)^{-n-1} \le (1 + |x|)^{n+1} (1 + |y|)^{-n-1}$. The function $\Delta_{<j-2} f$ is a Schwartz function. So the products converge in $L^2$, and the claim holds for the limit. For $f \in L^2$ take Schwartz functions $f_i \to f$ in $L^2$ (@prop:ftr-schwartz-dense). As $\Delta_j b$ is bounded, the products converge in $L^2$ again.
 
-*Almost orthogonal terms.* A point $\xi \ne 0$ lies in at most $5$ of the annuli @eq:hbm-annulus. For a finite set $J$ of indices Plancherel's theorem and the Cauchy-Schwarz inequality give
+*Almost orthogonal terms.* A point $\xi \ne 0$ lies in at most $5$ of the annuli $G_j$. For a finite set $J$ of indices Plancherel's theorem and the Cauchy-Schwarz inequality give
 $$ \Big\lVert \sum_{j \in J} h_j \Big\rVert_2^2 = \int \Big| \sum_{j \in J} \hat h_j \Big|^2 d\xi \le 5 \sum_{j \in J} \lVert h_j \rVert_2^2 . $$ {#eq:hbm-almost-orthogonal}
 
-*The Carleson measure.* Let $F(y, t) = \Delta_{<j-2} f(y)$ for $t = 2^{-j}$, and $F = 0$ for the other $t$. Then $\sum_j \lVert h_j \rVert_2^2 = \int |F|^2 \, d\mu_b$. We have $\Delta_{<j-2} f = f * \Phi_{8t}$ with $t = 2^{-j}$, and $|\Phi| \le c P_1$. So for $|y - x| < t$
-$$ |F(y, t)| \le c \int P_{8t}(y - z) \, |f(z)| \, dz \le 2^{n+1} c \, Mf(x) , $$
-by @eq:hmx-cone-maximal, because $|y - x| < 8t$. Hence $NF \le C Mf$. With @thm:hbm-carleson and @lem:hbm-discrete-carleson
+*The Carleson measure.* Let $F(y, t) = \Delta_{<j-2} f(y)$ for $t = 2^{-j}$, and $F = 0$ for the other $t$. Then $\sum_j \lVert h_j \rVert_2^2 = \int |F|^2 \, d\mu_b$. We have $\Delta_{<j-2} f = f * \Phi_{8t}$ with $t = 2^{-j}$, and $|\Phi| \le c P_1$. For $|y - x| < t$ we have $|y - x| < 8t$, so $|F(y, t)| \le 2^{n+1} c \, Mf(x)$ by @eq:hmx-cone-maximal. Hence $NF \le C Mf$. With @thm:hbm-carleson and @lem:hbm-discrete-carleson
 $$ \sum_j \lVert h_j \rVert_2^2 \le C \, \lVert b \rVert_{\mathrm{BMO}}^2 \int (Mf)^2 \, dx \le C' \, \lVert b \rVert_{\mathrm{BMO}}^2 \lVert f \rVert_2^2 . $$
 The series on the left converges. So by @eq:hbm-almost-orthogonal the partial sums of $\sum_j h_j$ are a Cauchy sequence in every order, and the limit satisfies @eq:hbm-paraproduct-bound.
 :::
@@ -64,8 +56,7 @@ Left: the pairs $(j, k)$ of the three parts. Light: $\Pi_b f$. Dark: $\Pi_f b$. 
 Let $R(b, f) = \sum_{|j - k| \le 2} \Delta_j b \cdot \Delta_k f$.
 
 1. For $b \in \mathrm{BMO}(\mathbb{R}^n)$ and $f \in L^2(\mathbb{R}^n)$ the sum for $R(b, f)$ converges in $L^2$, and $\lVert R(b, f) \rVert_2 \le C \lVert b \rVert_{\mathrm{BMO}} \lVert f \rVert_2$ with $C$ that depends only on $n$.
-2. If $b$ and $f$ are Schwartz functions, then
-$$ b f = \Pi_b f + \Pi_f b + R(b, f) . $$ {#eq:hbm-three-parts}
+2. If $b$ and $f$ are Schwartz functions, then $b f = \Pi_b f + \Pi_f b + R(b, f)$.
 :::
 
 ::: proof

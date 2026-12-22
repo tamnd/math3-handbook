@@ -45,7 +45,7 @@ def tents(left, right):
     for s in (-t, t):
         left.segment((y, t), (y + s, 0), color="ink", width=0.7, dash="dashed")
     left.point((y, t), color="ink", r=1.8)
-    left.label((y, t), "(y, t)", pos="left", size="scriptsize", gap=3)
+    left.label((-0.12, 1.0), "(y, t)", pos="center", size="scriptsize")
     left.label((y - t, 0), "y - t", pos="below", size="scriptsize", gap=3)
     left.label((y + t, 0), "y + t", pos="below", size="scriptsize", gap=3)
     left.label((-1.6, 0), "B", pos="below", size="scriptsize", gap=3)

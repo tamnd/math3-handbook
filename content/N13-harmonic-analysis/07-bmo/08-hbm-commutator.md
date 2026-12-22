@@ -2,11 +2,11 @@
 title: Commutators
 ---
 
-Multiply a function by $b$ and apply $T$, or first apply $T$ and then multiply by $b$. How much does the order matter? For $T = H$ the difference has the kernel $\frac1\pi \cdot \frac{b(x) - b(y)}{x - y}$. If $b$ varies slowly, then $b(x) - b(y)$ is small where the kernel of $H$ is large. The exact condition for a bounded difference is $b \in \mathrm{BMO}$.
+How much does the order matter, when we multiply by $b$ and apply $T$? For $T = H$ the difference has the kernel $\frac1\pi \cdot \frac{b(x) - b(y)}{x - y}$. The exact condition for a bounded difference is $b \in \mathrm{BMO}$.
 
 Let $T$ be a Calderón-Zygmund operator and $b \in \mathrm{BMO}(\mathbb{R}^n)$. Let $L^\infty_c$ be the space of the bounded functions $f$ that are $0$ outside a bounded set. The **commutator with the function** $b$ is
 $$ [b, T] f = b \, Tf - T(b f) \qquad (f \in L^\infty_c) . $$ {#eq:hbm-commutator}
-By @cor:hbm-lp-norms $b f \in L^m$ and $b \in L^m$ of each cube for all $m < \infty$. So $T(bf)$ and $Tf$ are in $L^2$, and $[b, T] f$ is locally integrable. For a constant $c$ we have $[b + c, T] = [b, T]$. For an unbounded $b$ the two terms of the commutator need not be in $L^2$. Only the difference has a bound.
+By @cor:hbm-lp-norms $b f \in L^m$ and $b \in L^m$ of each cube for all $m < \infty$. So $T(bf)$ and $Tf$ are in $L^2$, and $[b, T] f$ is locally integrable. For a constant $c$ we have $[b + c, T] = [b, T]$.
 
 ::: example ex:hbm-commutator-x (Multiplication by $x$)
 Let $n = 1$, $b(x) = x$ and $T = H$. The integrals @eq:hht-pointwise of $x Hf(x)$ and of $H(y f)(x)$ have the difference
@@ -20,9 +20,7 @@ $$ ([b, T] f)^\#(x) \le C \, \lVert b \rVert_{\mathrm{BMO}} \, \big( M_s(Tf)(x) 
 :::
 
 ::: proof
-Let $Q$ be a cube with $x \in Q$ and the center $z$. Let $Q^* = 2 \sqrt n \, Q$ as in Section 7.4, and let $\beta = b_{Q^*}$. As $[b, T] = [b - \beta, T]$,
-$$ [b, T] f = (b - \beta) \, Tf - T\big( (b - \beta) f 1_{Q^*} \big) - T\big( (b - \beta) f 1_{\mathbb{R}^n \setminus Q^*} \big) = g_1 - g_2 - g_3 . $$
-We bound the means of $|g_1|$, $|g_2|$ and $|g_3 - c|$ over $Q$, for a constant $c$. Then @eq:hbm-any-constant gives the claim. The means of $|b - \beta|^m$ over $Q$ and $Q^*$ are at most $C_m \lVert b \rVert_{\mathrm{BMO}}^m$ by @cor:hbm-lp-norms. The cubes $Q$ and $2^k Q^*$ lie in balls around $x$ of comparable size. So the mean of $|g|^s$ over each of them is at most $C \, M_s g(x)^s$.
+Let $Q$ be a cube with $x \in Q$ and the center $z$. Let $Q^* = 2 \sqrt n \, Q$ as in Section 7.4, and let $\beta = b_{Q^*}$. As $[b, T] = [b - \beta, T]$, we have $[b, T] f = g_1 - g_2 - g_3$ with $g_1 = (b - \beta) \, Tf$, $g_2 = T((b - \beta) f 1_{Q^*})$ and $g_3 = T((b - \beta) f 1_{\mathbb{R}^n \setminus Q^*})$. We bound the means of $|g_1|$, $|g_2|$ and $|g_3 - c|$ over $Q$, for a constant $c$. Then @eq:hbm-any-constant gives the claim. The means of $|b - \beta|^m$ over $Q$ and $Q^*$ are at most $C_m \lVert b \rVert_{\mathrm{BMO}}^m$ by @cor:hbm-lp-norms. The cubes $Q$ and $2^k Q^*$ lie in balls around $x$ of comparable size. So the mean of $|g|^s$ over each of them is at most $C \, M_s g(x)^s$.
 
 *The term $g_1$.* By Hölder's inequality with $s'$ and $s$ the mean of $|g_1|$ over $Q$ is at most $C \lVert b \rVert_{\mathrm{BMO}} \, M_s(Tf)(x)$.
 
@@ -43,7 +41,7 @@ $$ \lVert [b, T] f \rVert_p \le C A \, \lVert b \rVert_{\mathrm{BMO}} \lVert f \
 So $[b, T]$ has exactly one bounded extension to $L^p(\mathbb{R}^n)$, with the same bound.
 :::
 
-The $L^p$ norm of @eq:hbm-commutator-sharp and @thm:hbm-fefferman-stein give the bound, if we know first that $[b, T] f$ is in some $L^{p_0}$ with $p_0 \le p$. We begin with bounded $b$, and a cut of $b$ gives the rest.
+To use @thm:hbm-fefferman-stein we must know first that $[b, T] f$ is in some $L^{p_0}$ with $p_0 \le p$. So we begin with bounded $b$.
 
 ::: proof
 *Bounded $b$.* Let $f \in L^\infty_c$ and $s = \frac{1 + p}{2}$, so $1 < s < p$. As $f$ and $bf$ are in $L^p$, @eq:hcz-weak-lp shows that $[b, T] f \in L^p$. So @thm:hbm-fefferman-stein with $p_0 = p$ and @lem:hbm-commutator-sharp give
@@ -55,7 +53,7 @@ As $\frac ps > 1$, the maximal theorem gives $\lVert M_s g \rVert_p = \lVert M |
 *Complex $b$.* The seminorms of $\operatorname{Re} b$ and $\operatorname{Im} b$ are at most $\lVert b \rVert_{\mathrm{BMO}}$. Add the two bounds. The space $L^\infty_c$ is dense in $L^p$, so @thm:cmpl-extension gives the extension.
 :::
 
-The condition $b \in \mathrm{BMO}$ is also necessary. For the Hilbert transform the proof is a short computation with @eq:hbm-commutator-x.
+The condition $b \in \mathrm{BMO}$ is also necessary. For $H$ this follows from @eq:hbm-commutator-x.
 
 ::: proposition prop:hbm-commutator-converse (The converse for the Hilbert transform) {lean="none: new; Mathlib has no Hilbert transform"}
 Let $b \in L^1_{\mathrm{loc}}(\mathbb{R})$ and $M \ge 0$ with $\lVert b \, Hf - H(bf) \rVert_2 \le M \lVert f \rVert_2$ for all $f \in L^\infty_c$. Then $b \in \mathrm{BMO}(\mathbb{R})$ and $\lVert b \rVert_{\mathrm{BMO}} \le \frac{\pi}{\sqrt 3} M$.
@@ -65,7 +63,7 @@ Here $bf \in L^1$, and $H(bf)$ is the function of Chapter 3 that is defined almo
 
 ## VMO and compact commutators
 
-When is the commutator compact? This holds for $b \in C_c^\infty$, and so for the closure of these functions.
+For $b \in C_c^\infty$ the commutator is compact, and so it is for the closure of these functions.
 
 ::: definition def:hbm-vmo (Vanishing mean oscillation) {lean="none: Mathlib has no functions of bounded mean oscillation"}
 The space **VMO**, or $\mathrm{VMO}(\mathbb{R}^n)$, is the closure of $C_c^\infty(\mathbb{R}^n)$ in $\mathrm{BMO}(\mathbb{R}^n)$. Its elements have **vanishing mean oscillation**.
@@ -83,7 +81,7 @@ In the paper of Sarason, and in other books, the name VMO means the larger space
 *In VMO and not bounded.* Let $L(x) = \log \frac{1}{|x|}$, and let $f = \log L$ for $|x| < \frac1e$ and $f = 0$ elsewhere. For $N > 0$ let $f_N = \min(f, N)$. This is continuous with compact support, so $f_N \in \mathrm{VMO}$. With $\Lambda = e^N$ we have $f - f_N = \varphi(L)$, where $\varphi(s) = \max(\log \frac s\Lambda, 0)$ for $s > 0$ and $\varphi(s) = 0$ for $s \le 0$. The function $\varphi$ has the slope $\frac1s \le \frac1\Lambda$ for $s > \Lambda$ and $0$ for $s < \Lambda$. So @eq:hbm-lipschitz gives $\lVert f - f_N \rVert_{\mathrm{BMO}} \le \frac2\Lambda \lVert \log |x| \rVert_{\mathrm{BMO}} \to 0$, and $f \in \mathrm{VMO}$.
 :::
 
-@fig:hbm-spaces shows these two functions and one more in the order of the spaces.
+@fig:hbm-spaces shows these two functions and one more.
 
 ::: figure fig:hbm-spaces {fig=n13-hbm-spaces width=0.95}
 The spaces on the cube $(-1, 1)^n$, with one function in each gap. $L^\infty$ and VMO lie in BMO, and neither contains the other. BMO lies in $L^p$ of the cube for each $p < \infty$.
@@ -102,8 +100,7 @@ The integral converges absolutely, because $|k(x, y)| \le L A \, |x - y|^{1 - n}
 
 *Three parts of the kernel.* Let $0 < \varepsilon < 1 < R$, and write $k = k_1 + k_2 + k_3$ for the parts with $|x - y| \le \varepsilon$, with $|x - y| > R$, and with $\varepsilon < |x - y| \le R$. The integral of $|k_1|$ over $x$ or over $y$ is at most $C L A \varepsilon$. By @prop:hip-schur the operator with the kernel $k_1$ has at most this norm on $L^p$.
 
-For $k_2$ we use $|k_2| \le A |x - y|^{-n} (|b(x)| + |b(y)|)$. The norm of $|w|^{-n}$ in $L^m(|w| > R)$ is $C_m R^{-n/m'}$. So by the inequalities of Hölder and Minkowski the norm of the operator with the kernel $k_2$ is at most
-$$ C A \, \big( R^{-n/p} \lVert b \rVert_p + R^{-n/p'} \lVert b \rVert_{p'} \big) . $$
+For $k_2$ we use $|k_2| \le A |x - y|^{-n} (|b(x)| + |b(y)|)$. The norm of $|w|^{-n}$ in $L^m(|w| > R)$ is $C_m R^{-n/m'}$. So by the inequalities of Hölder and Minkowski the norm of the operator with the kernel $k_2$ is at most $C A \, (R^{-n/p} \lVert b \rVert_p + R^{-n/p'} \lVert b \rVert_{p'})$.
 
 The function $k_3$ is bounded and $0$ outside $E \times E$ for some cube $E$. Let $m = \max(p, p')$. If a kernel $a$ is $0$ outside $E \times E$, then Hölder's inequality bounds the norm of its operator on $L^p$ by $C_E \lVert a \rVert_{L^m(E \times E)}$. By @thm:lsp-dense there are step functions $a_i \to k_3$ in $L^m(E \times E)$. A step function is a finite sum of products $u(x) v(y)$, so its operator has [[finite-rank-operator|finite rank]] and is compact. Hence the operator with the kernel $k_3$ is compact.
 

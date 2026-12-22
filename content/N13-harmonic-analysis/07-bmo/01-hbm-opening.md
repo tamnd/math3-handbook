@@ -17,7 +17,7 @@ Each step of the length $1$ in $t$ divides the measure by $e$. By @eq:hbm-log-sc
 
 Where does the logarithm come from? Let $f = \operatorname{sgn}$, which is bounded by $1$. The integral $\frac1\pi \int \frac{\operatorname{sgn} y}{x - y} \, dy$ diverges at infinity. We cut $f$ at $|y| = R$. The transform of $1_{[a, b]}$ is $\frac1\pi \log \big| \frac{x - a}{x - b} \big|$, so
 $$ H(\operatorname{sgn} \cdot 1_{[-R, R]})(x) = \frac1\pi \log \frac{x^2}{|x^2 - R^2|} = \frac2\pi \log |x| - \frac2\pi \log R - \frac1\pi \log \Big| 1 - \frac{x^2}{R^2} \Big| . $$ {#eq:hbm-sgn}
-For $R \to \infty$ the last term tends to $0$, uniformly for bounded $x$. The constant $\frac2\pi \log R$ tends to $\infty$. So the limit exists only if we ignore constants, and then it is $\frac2\pi \log |x|$. So the operator itself loses the constant. Section 7.4 makes this precise for all bounded functions.
+For $R \to \infty$ the last term tends to $0$, uniformly for bounded $x$. The constant $\frac2\pi \log R$ tends to $\infty$. So the limit exists only if we ignore constants, and then it is $\frac2\pi \log |x|$. Section 7.4 makes this precise for all bounded functions.
 
 ::: check chk:hbm-opening
 1. Find the mean distance of $f(x) = x$ from its mean over $(0, r)$. Is it bounded in $r$?

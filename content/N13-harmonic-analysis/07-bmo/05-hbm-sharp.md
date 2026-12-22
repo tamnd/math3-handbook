@@ -2,8 +2,6 @@
 title: The sharp function
 ---
 
-If we take the supremum in the seminorm of BMO only over the cubes that hold a given point, we get a function.
-
 ::: definition def:hbm-sharp (Sharp maximal function) {lean="none: Mathlib has no sharp maximal function"}
 For $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ the **sharp maximal function** is
 $$ f^\#(x) = \sup_{Q \ni x} \frac{1}{|Q|} \int_Q |f - f_Q| \, dy , $$ {#eq:hbm-sharp}
@@ -25,7 +23,7 @@ Let $1 \le p_0 < \infty$ and $f \in L^{p_0}(\mathbb{R}^n)$. For all $\alpha > 0$
 $$ |\{ M_d f > 2 \alpha , \ f^\# \le \gamma \alpha \}| \le 2^n \gamma \, |\{ M_d f > \alpha \}| . $$ {#eq:hbm-good-lambda}
 :::
 
-An inequality of this form is a **good lambda inequality**, from the letter $\lambda$ that is often used for the height. It does not say that $M_d f$ is small where $f^\#$ is small. It says that $M_d f$ rarely doubles there.
+This is a **good lambda inequality**, from the letter $\lambda$ that is often used for the height. It says that $M_d f$ rarely doubles where $f^\#$ is small.
 
 ::: proof
 By Hölder's inequality the mean of $|f|$ over $Q$ is at most $|Q|^{-1/p_0} \lVert f \rVert_{p_0}$, and this tends to $0$ for large cubes. So each dyadic cube over which the mean of $|f|$ is above $\alpha$ lies in a maximal one. Let $Q_1, Q_2, \dots$ be the maximal ones. They are disjoint, and their union is $\{M_d f > \alpha\}$. The parent $Q_j'$ of $Q_j$ is not chosen, so the mean of $|f|$ over it is at most $\alpha$. Hence $|f_{Q_j'}| \le \alpha$.
@@ -42,9 +40,7 @@ In particular $f \in L^p$ if the right side is finite.
 :::
 
 ::: proof
-The first inequality holds because $|f| \le M_d f$ almost everywhere (@prop:ldiff-nicely). For $N > 0$ let
-$$ I_N = \int_0^N p \alpha^{p-1} \, |\{ M_d f > \alpha \}| \, d\alpha . $$
-This is finite. For $p_0 = p$ it is at most $\lVert M_d f \rVert_p^p$, and @eq:hmx-dyadic-lp applies. For $p_0 < p$ the two parts of @thm:hmx-dyadic give $|\{M_d f > \alpha\}| \le C \alpha^{-p_0} \lVert f \rVert_{p_0}^{p_0}$, and $\alpha^{p - 1 - p_0}$ is integrable near $0$.
+The first inequality holds because $|f| \le M_d f$ almost everywhere (@prop:ldiff-nicely). For $N > 0$ let $I_N = \int_0^N p \alpha^{p-1} \, |\{ M_d f > \alpha \}| \, d\alpha$. This is finite. For $p_0 = p$ it is at most $\lVert M_d f \rVert_p^p$, and @eq:hmx-dyadic-lp applies. For $p_0 < p$ the two parts of @thm:hmx-dyadic give $|\{M_d f > \alpha\}| \le C \alpha^{-p_0} \lVert f \rVert_{p_0}^{p_0}$, and $\alpha^{p - 1 - p_0}$ is integrable near $0$.
 
 By @lem:hbm-good-lambda $|\{ M_d f > 2\alpha \}| \le 2^n \gamma \, |\{ M_d f > \alpha \}| + |\{ f^\# > \gamma \alpha \}|$. We multiply by $p \alpha^{p-1}$ and integrate over $(0, N)$. On the left we put $\beta = 2 \alpha$. So
 $$ 2^{-p} I_{2N} \le 2^n \gamma \, I_N + \gamma^{-p} \lVert f^\# \rVert_p^p \le 2^n \gamma \, I_{2N} + \gamma^{-p} \lVert f^\# \rVert_p^p . $$
@@ -65,7 +61,7 @@ $$ \lVert Tf \rVert_p \le C A_2^{2/p} A_\infty^{1 - 2/p} \, \lVert f \rVert_p \q
 So $T$ has exactly one continuous extension from $L^2 \cap L^p$ to $L^p(\mathbb{R}^n)$, with the same bound.
 :::
 
-The map $f \mapsto (Tf)^\#$ is not linear, but it is sublinear. It is of strong type $(2, 2)$ and bounded on $L^2 \cap L^\infty$. We repeat the proof of Marcinkiewicz's theorem for it, because $T$ is not defined on all of $L^\infty$.
+The map $f \mapsto (Tf)^\#$ is not linear, but sublinear. We repeat the proof of Marcinkiewicz's theorem for it, because $T$ is not defined on all of $L^\infty$.
 
 ::: proof
 Let $f \in L^2 \cap L^p$ and $\alpha > 0$. Let $\lambda = \frac{\alpha}{2 A_\infty}$, let $g = f$ where $|f| > \lambda$ and $g = 0$ elsewhere, and let $h = f - g$. Both are in $L^2$, and $|h| \le \lambda$. So $(Th)^\# \le \lVert Th \rVert_{\mathrm{BMO}} \le A_\infty \lambda = \frac\alpha2$. As $(Tf)^\# \le (Tg)^\# + (Th)^\#$, @eq:hbm-sharp-upper for $p = 2$ gives

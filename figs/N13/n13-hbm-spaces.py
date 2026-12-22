@@ -44,12 +44,16 @@ def spaces(c):
     c.region(oval(0, -0.3, 4.4, 1.75), color="ink", k=0.92)
     c.region(oval(-1.25, -0.45, 2.55, 1.05), color="ink", k=0.84)
     c.region(oval(1.25, -0.45, 2.55, 1.05), color="ink", k=0.84)
-    lens = [p for p in oval(-1.25, -0.45, 2.55, 1.05) if p[0] >= 0] + [p for p in oval(1.25, -0.45, 2.55, 1.05) if p[0] <= 0]
-    c.region(sorted(lens, key=lambda p: math.atan2(p[1] + 0.45, p[0])), color="ink", k=0.72)
+    # the two ovals meet at x = 0, for the angle th of the left one; the half from there and its mirror image bound the overlap
+    th = math.acos((1.25 / 2.55) ** 1.25)
+    half = [(-1.25 + 2.55 * math.cos(a) ** 0.8, -0.45 + 1.05 * math.copysign(abs(math.sin(a)) ** 0.8, a))
+            for a in (th * k / 40 for k in range(-40, 41))]
+    assert abs(half[0][0]) < 1e-12 and abs(half[-1][0]) < 1e-12
+    c.region(half + [(-x, y) for x, y in reversed(half[1:-1])], color="ink", k=0.72)
     for o, col in (((0, 0, 5, 2.45), "ink"), ((0, -0.3, 4.4, 1.75), "ink"), ((-1.25, -0.45, 2.55, 1.05), "accent"),
                    ((1.25, -0.45, 2.55, 1.05), "accent")):
         c.polygon(oval(*o), color=col, width=0.9)
-    for x, y, tex in ((-2.9, 2.0, "L^p"), (-2.3, 0.95, r"\mathrm{BMO}"), (-2.6, 0.15, r"L^\infty"), (2.6, 0.15, r"\mathrm{VMO}")):
+    for x, y, tex in ((-2.9, 2.0, "L^p"), (-1.7, 1.02, r"\mathrm{BMO}"), (-2.6, 0.15, r"L^\infty"), (2.6, 0.15, r"\mathrm{VMO}")):
         c.label((x, y), tex, pos="center", size="footnotesize")
     for x, y, tex in ((0.6, 1.95, r"1_{\{x_1 > 0\}} \log|x|"), (0.6, 1.0, r"\log|x|"), (-2.4, -0.5, r"\sin(\log|x|)"),
                       (2.45, -0.5, r"\log\log\tfrac{1}{|x|}"), (0, -0.45, r"C^\infty_c")):

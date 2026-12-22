@@ -9,7 +9,7 @@ For a cube $Q$ let $\mathcal{D}(Q)$ be the family of $Q$, its $2^n$ children (th
 ::: theorem thm:hbm-john-nirenberg (John-Nirenberg inequality) {lean="none: the dyadic case is new and can go to the Lean file of the volume; Mathlib has no BMO"}
 Let $Q$ be a cube, let $f \in L^1(Q)$, and let $A > 0$ be a number with $\frac{1}{|R|} \int_R |f - f_R| \, dx \le A$ for all $R \in \mathcal{D}(Q)$. Then for all $\alpha > 0$
 $$ |\{ x \in Q : |f(x) - f_Q| > \alpha \}| \le e \, \exp\Big( - \frac{\alpha}{2^n e A} \Big) \, |Q| . $$ {#eq:hbm-john-nirenberg}
-In particular this holds for $f \in \mathrm{BMO}(\mathbb{R}^n)$, all cubes $Q$ and $A = \lVert f \rVert_{\mathrm{BMO}}$. It also holds for all dyadic cubes $Q$ and $A = \lVert f \rVert_{\mathrm{BMO}_d}$, if these numbers are finite and not $0$.
+In particular we can take $A = \lVert f \rVert_{\mathrm{BMO}}$ for all cubes $Q$, and $A = \lVert f \rVert_{\mathrm{BMO}_d}$ for all dyadic cubes $Q$, if these numbers are finite and not $0$.
 :::
 
 This is the **John-Nirenberg inequality**. The idea is a repeated choice of stopping cubes. Go down from $Q$ until the mean of $|f - f_Q|$ is above $e$. The stopping cubes $Q_j$ fill at most the share $\frac1e$ of $Q$, and from $Q$ to $Q_j$ the mean of $f$ moves by at most $2^n e$. In each $Q_j$ the problem starts again (@fig:hbm-john-nirenberg). So with each step of the length $2^n e$ in $\alpha$ we lose the factor $\frac1e$.
@@ -19,14 +19,10 @@ The first two generations of stopping cubes in the unit square $Q$. The function
 :::
 
 ::: proof
-Divide $f$ by $A$. So we may assume $A = 1$. For $\alpha \ge 0$ let
-$$ F(\alpha) = \sup_{R \in \mathcal{D}(Q)} \frac{1}{|R|} \, |\{ x \in R : |f(x) - f_R| > \alpha \}| . $$
-Then $F(\alpha) \le 1$. We show that
+Divide $f$ by $A$. So we may assume $A = 1$. For $\alpha \ge 0$ let $F(\alpha)$ be the supremum of $|R|^{-1} \, |\{ x \in R : |f(x) - f_R| > \alpha \}|$ over $R \in \mathcal{D}(Q)$. Then $F(\alpha) \le 1$. We show that
 $$ F(\alpha) \le \frac1e \, F(\alpha - 2^n e) \qquad (\alpha \ge 2^n e) . $$ {#eq:hbm-jn-step}
 
-*The stopping cubes.* Fix $R \in \mathcal{D}(Q)$. Let $R_1, R_2, \dots$ be the maximal cubes in $\mathcal{D}(R)$ over which the mean of $|f - f_R|$ is above $e$. They are disjoint up to null sets. $R$ is not one of them, because its mean is at most $1$. So the parent of $R_j$ lies in $\mathcal{D}(R)$ too, and its mean is at most $e$. Hence
-$$ e < \frac{1}{|R_j|} \int_{R_j} |f - f_R| \, dx \le 2^n e . $$ {#eq:hbm-jn-stopping}
-The first inequality gives
+*The stopping cubes.* Fix $R \in \mathcal{D}(Q)$. Let $R_1, R_2, \dots$ be the maximal cubes in $\mathcal{D}(R)$ over which the mean of $|f - f_R|$ is above $e$. They are disjoint up to null sets. $R$ is not one of them, because its mean is at most $1$. So the parent of $R_j$ lies in $\mathcal{D}(R)$ too, and its mean is at most $e$. Hence the mean of $|f - f_R|$ over $R_j$ is above $e$ and at most $2^n e$. The first bound gives
 $$ \sum_j |R_j| \le \frac1e \int_R |f - f_R| \, dx \le \frac1e |R| . $$ {#eq:hbm-jn-measure}
 The second gives $|f_{R_j} - f_R| \le 2^n e$. As in @eq:hmx-stopping-outside, $|f - f_R| \le e$ almost everywhere on $R$ outside the cubes $R_j$.
 
@@ -34,9 +30,7 @@ The second gives $|f_{R_j} - f_R| \le 2^n e$. As in @eq:hmx-stopping-outside, $|
 $$ |\{ x \in R : |f(x) - f_R| > \alpha \}| \le F(\alpha - 2^n e) \sum_j |R_j| \le \frac1e \, F(\alpha - 2^n e) \, |R| . $$
 Divide by $|R|$ and take the supremum over $R$.
 
-*The end.* Let $\alpha > 0$, and let $k \ge 0$ be the integer part of $\frac{\alpha}{2^n e}$. We use @eq:hbm-jn-step $k$ times and then $F \le 1$. So
-$$ F(\alpha) \le e^{-k} \le e \, \exp\Big( - \frac{\alpha}{2^n e} \Big) , $$
-since $k > \frac{\alpha}{2^n e} - 1$. For $\alpha < 2^n e$ we have $k = 0$, and the right side is above $1$. For $R = Q$ this is the claim.
+*The end.* Let $\alpha > 0$, and let $k \ge 0$ be the integer part of $\frac{\alpha}{2^n e}$. We use @eq:hbm-jn-step $k$ times and then $F \le 1$. As $k > \frac{\alpha}{2^n e} - 1$, we get $F(\alpha) \le e^{-k} \le e \, \exp(-\frac{\alpha}{2^n e})$. For $R = Q$ this is the claim.
 :::
 
 Why the height $e$? With a height $s > 1$ the proof gives the rate of decay $\frac{\log s}{2^n s}$, and this is largest for $s = e$.

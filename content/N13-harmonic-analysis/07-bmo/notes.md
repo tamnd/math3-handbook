@@ -14,6 +14,6 @@ Chapter 8 proves the duality of $H^1$ and BMO, with @cor:hbm-lp-norms and Carles
 
 ## Other books
 
-[@stein1993, Chapter IV] treats BMO together with the Hardy space and Carleson measures. [@duoandikoetxea2001, Chapter 6] is a short introduction, and [@grafakos2014b, Chapter 3] has more detail, for example on Carleson measures. The proofs with one kernel at a time, as in @thm:hbm-singular, need only the tools of [@stein1970, Chapter II].
+[@stein1993, Chapter IV] treats BMO together with the Hardy space and Carleson measures. [@duoandikoetxea2001, Chapter 6] is a short introduction, and [@grafakos2014b, Chapter 3] has more detail, for example on Carleson measures.
 
 Mathlib has averages of functions over sets and the theorem of Lebesgue on their limits [@mathlib2026], but no space BMO.

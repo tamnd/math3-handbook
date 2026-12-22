@@ -4,7 +4,7 @@ title: Computing
 
 ## The seminorm of a table
 
-A program knows a function on $[0, 1)$ from its means over $n = 2^m$ equal cells. So it sees the step function $f_m$ with these values. The mean oscillation of $f_m$ over a dyadic interval is a finite sum.
+A program knows a function on $[0, 1)$ from its means over $n = 2^m$ equal cells. So it sees the step function $f_m$ with these values.
 
 ::: algorithm alg:hbm-seminorm (Dyadic seminorm of a table)
 Input: the means $f_0, \dots, f_{n-1}$ of $f$ over $n = 2^m$ equal cells of $[0, 1)$.
@@ -32,7 +32,7 @@ return best
 
 The cost is $O(n \log n)$. The result is the exact seminorm $A_m$ of $f_m$ on $\mathcal{D}([0, 1))$, up to rounding. Each value of $f_m$ is a mean of values of $f_{m+1}$, and $f_m \to f$ in $L^1(0, 1)$. So $A_m$ increases to the number $A$ of $f$. For $f = \log x$ and $n = 4096$ the program finds $\frac2e$ with an error below $10^{-8}$.
 
-A finite number for each table does not show that $f$ is in BMO, but the growth of $A_m$ with $m$ shows where to look. The program also sees dyadic intervals only. For $\log |x|$ on the line it misses the value $0.9306$ of Section 7.2.
+No finite table shows that $f$ is in BMO, and the program sees dyadic intervals only. For $\log |x|$ on the line it misses the value $0.9306$ of Section 7.2.
 
 The test of @thm:hbm-john-nirenberg uses random sums of Haar functions. In each of $12$ steps the two halves of an interval move by $c$ and $-c$, with a random $c \in [-1, 1]$. For $50$ such tables the program computes $A_m$ and the share of cells with $|f_m - f_Q| > \alpha$, for $\alpha = 0.1, 0.2, \dots$ up to $40 A_m$. All shares are below the bound @eq:hbm-john-nirenberg.
 

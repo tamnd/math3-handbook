@@ -34,7 +34,7 @@ $$ |f_{2^j Q} - f_Q| \le 2^n j \, \lVert f \rVert_{\mathrm{BMO}} . $$ {#eq:hbm-d
 *Part 3.* The number $|f_Q - f_R|$ is at most the mean of $|f - f_R|$ over $Q$. This is at most $\frac{|R|}{|Q|}$ times the mean over $R$. For the second claim add the $j$ inequalities for the pairs $2^{i-1} Q \subseteq 2^i Q$.
 :::
 
-So the mean can move when the cube grows, but only by a bounded amount for each doubling (@fig:hbm-chain). For $\log |x|$ and $Q = [-r, r]$ the mean moves by exactly $\log 2$ each time, so the factor $j$ in @eq:hbm-drift is necessary.
+So each doubling of the cube moves the mean by a bounded amount (@fig:hbm-chain). For $\log |x|$ and $Q = [-r, r]$ the mean moves by exactly $\log 2$ each time, so the factor $j$ in @eq:hbm-drift is necessary.
 
 ::: figure fig:hbm-chain {fig=n13-hbm-chain width=0.95}
 Left: a square $Q$ with $2Q$ and $4Q$. Right: the means of $\log |x|$ over the squares $2^j Q$, where $Q$ has the side $1$ and the center $0$. They lie on a line with the slope $\log 2$.
@@ -71,7 +71,7 @@ The function $\log |x|$ is in $\mathrm{BMO}(\mathbb{R}^n)$. As $\log |rx| = \log
 
 On the line the seminorm of $\log |x|$ is larger than the value $\frac2e$ of the intervals $(0, r)$. Numerically the largest mean oscillation is $0.9306$, for intervals such as $(-0.1374, 1)$.
 
-New functions come from old ones by maps that do not increase distances. Let $\varphi \colon \mathbb{C} \to \mathbb{C}$ satisfy $|\varphi(s) - \varphi(t)| \le L |s - t|$. By @eq:hbm-any-constant with $c = \varphi(f_Q)$
+Let $\varphi \colon \mathbb{C} \to \mathbb{C}$ satisfy $|\varphi(s) - \varphi(t)| \le L |s - t|$. By @eq:hbm-any-constant with $c = \varphi(f_Q)$
 $$ \lVert \varphi \circ f \rVert_{\mathrm{BMO}} \le 2L \, \lVert f \rVert_{\mathrm{BMO}} . $$ {#eq:hbm-lipschitz}
 So $|f|$ is in BMO, and for real $f$ the cuts $f_N = \max(-N, \min(f, N))$ are in BMO with one bound for all $N$. A cut in the variable $x$ is different.
 
