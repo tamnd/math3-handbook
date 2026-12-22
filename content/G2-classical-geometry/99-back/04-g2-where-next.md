@@ -14,7 +14,7 @@ G3 measures curvature on a surface with the first and second fundamental forms. 
 
 ## G8 Riemannian Geometry
 
-G8 studies lengths, angles and curvature on a manifold of any dimension. Its spaces of constant curvature are the sphere, Euclidean space and hyperbolic space, the three geometries of the milestone in each dimension, and the hyperboloid of Chapter 10 extends to them with the form $x_1^2 + \cdots + x_n^2 - x_{n+1}^2$. The comparison theorems measure a manifold against these three model spaces. G8 needs G3 and G4 Manifolds.
+G8 studies lengths, angles and curvature on a manifold of any dimension. Its spaces of constant curvature are the sphere, Euclidean space and hyperbolic space, the three geometries of the milestone in each dimension, and the hyperboloid of Chapter 10 extends to them with the form $x_1^2 + \cdots + x_n^2 - x_{n+1}^2$. The comparison theorems measure a manifold against these three model spaces. G8 needs G3, G4 Manifolds and G5 Algebraic Topology.
 
 ## N5 Complex Analysis
 
