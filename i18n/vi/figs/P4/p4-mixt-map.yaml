@@ -1,7 +1,7 @@
 # The labels of figs/P4/p4-mixt-map.py in Vietnamese.
 '$\text{coupling}$': '$\text{ghép cặp}$'
 '$\text{cycle, hypercube}$': '$\text{chu trình, siêu lập phương}$'
-'$\text{strong stationary time}$': '$\text{thời điểm đạt phân phối dừng mạnh}$'
+'$\text{strong stationary time}$': '$\begin{array}{c}\text{thời điểm đạt phân phối}\\ \text{dừng mạnh}\end{array}$'
 '$\text{card shuffles}$': '$\text{các phép xáo bài}$'
 '$\text{spectral gap}$': '$\text{khe phổ}$'
 '$t_{\mathrm{mix}}(\varepsilon) \le \lceil t_{\mathrm{rel}} \log(1/(\varepsilon \pi_{\min})) \rceil$': '$t_{\mathrm{mix}}(\varepsilon) \le \lceil t_{\mathrm{rel}} \log(1/(\varepsilon \pi_{\min})) \rceil$'
