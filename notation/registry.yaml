@@ -161,6 +161,8 @@ symbols:
         scope: A8/04-character-tables
       - scope: D4/03-second-moment
         meaning: the number of automorphisms of a graph H, as a_H
+      - scope: A9/08-weyl-group
+        meaning: the integer 2(alpha_i, alpha_j)/(alpha_j, alpha_j) of two simple roots, as a_{ij}
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -1598,6 +1600,8 @@ symbols:
         meaning: the electric charge of a point
       - scope: C8/05-symmetry-noether
         meaning: the eccentricity of a Kepler orbit; also the charge of a particle; also the identity of a group
+      - scope: A9/08-weyl-group
+        meaning: the identity element of the Weyl group
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -2711,6 +2715,8 @@ symbols:
         meaning: the length of a module M, the length of a composition series
       - scope: D4/12-thresholds
         meaning: the largest size of a minimal element of an up-set F, as ell(F)
+      - scope: A9/08-weyl-group
+        meaning: the length of an element w of the Weyl group, the smallest number of simple reflections with the product w
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -3664,6 +3670,8 @@ symbols:
         scope: C5/11-kernel-methods
       - scope: A8/11-modular-representations
         meaning: the Cartan matrix of k[G]
+      - scope: A9/08-weyl-group
+        meaning: the fundamental chamber of a base of a root system
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -4443,6 +4451,8 @@ symbols:
         meaning: the periodic coefficient of a linear equation, as c(t)
       - scope: C8/05-symmetry-noether
         meaning: the fixed value of the momentum of a cyclic coordinate; also the factor of a similarity
+      - scope: A9/08-weyl-group
+        meaning: the product of all simple reflections in the order of their numbers
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -5295,6 +5305,8 @@ symbols:
         meaning: the quadratic model m_k(p) of f around the point x_k
       - scope: G6/02-branched-coverings
         meaning: the order m_i of the stabilizers over the branch point y_i of X to X/G
+      - scope: A9/08-weyl-group
+        meaning: the order m_{ij} of the product of the simple reflections s_i and s_j
   - latex: '\operatorname{Tr}_{.}(.)'
     meaning: the field trace of β, the trace of multiplication by β
     concept: field-trace
@@ -6366,6 +6378,8 @@ symbols:
         meaning: the singular values s_n(T) of a compact operator, the square roots of the eigenvalues of T* T
       - scope: A9
         meaning: the reflection s_alpha of a Euclidean space in the hyperplane orthogonal to a root alpha
+      - scope: A9/08-weyl-group
+        meaning: the simple reflection s_i of the simple root alpha_i, or the reflection s_alpha of a root alpha
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
@@ -7365,6 +7379,9 @@ symbols:
     meaning: the conductor of an elliptic curve over Q
     concept: curve-conductor
     volume: T4
+    local:
+      - scope: A9/08-weyl-group
+        meaning: the number of positive roots of a root system
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -7784,6 +7801,8 @@ symbols:
         meaning: the matrix of the second derivatives of a Lagrangian in the velocities
       - scope: C8/05-symmetry-noether
         meaning: the matrix of the second derivatives of the Lagrangian in the velocities
+      - scope: A9/08-weyl-group
+        meaning: the Weyl group of a root system
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -8586,6 +8605,8 @@ symbols:
     local:
       - scope: A9
         meaning: the coroot of a root alpha, the multiple of t_alpha with alpha(h_alpha) = 2
+      - scope: A9/08-weyl-group
+        meaning: the Coxeter number of an irreducible root system, the order of the product of all simple reflections
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -8705,6 +8726,15 @@ symbols:
   - latex: '\operatorname{Rad} L'
     meaning: the radical of a Lie algebra L of finite dimension, its largest solvable ideal
     concept: lie-radical
+    volume: A9
+  # A9 Lie Algebras, Chapter 8
+  - latex: '\operatorname{Inv}(.)'
+    meaning: the set of the positive roots that an element w of the Weyl group sends to negative roots
+    concept: weyl-group-length
+    volume: A9
+  - latex: 'w_0'
+    meaning: the longest element of the Weyl group
+    concept: longest-element
     volume: A9
   # P4 Stochastic Processes, Chapter 2, symbol tables
   - latex: 'a'

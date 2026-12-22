@@ -201,3 +201,27 @@ func longest(a [][]int) []int {
 	}
 	return word
 }
+
+// TestE8Roots shows that the orbit of the point (0, ..., 0, 1) for E_8 consists of the 240 roots.
+func TestE8Roots(t *testing.T) {
+	a := Pairings(rootsys.SimpleE(8))
+	orbit, _ := Orbit(a, []int{0, 0, 0, 0, 0, 0, 0, 1}, 8)
+	points := map[string]bool{}
+	for _, p := range orbit {
+		points[fmt.Sprint(p)] = true
+	}
+	roots := map[string]bool{}
+	for _, b := range Positive(a) {
+		p, q := make([]int, 8), make([]int, 8)
+		for j := range p {
+			for i := range b {
+				p[j] += b[i] * a[i][j]
+			}
+			q[j] = -p[j]
+		}
+		roots[fmt.Sprint(p)], roots[fmt.Sprint(q)] = true, true
+	}
+	if len(points) != 240 || !reflect.DeepEqual(points, roots) {
+		t.Errorf("%d points and %d roots", len(points), len(roots))
+	}
+}
