@@ -2,11 +2,11 @@
 title: Singular integrals
 ---
 
-Let $T$ be a Calderón-Zygmund operator with the constants $A$ and $\delta$ and the kernel $K$ (@def:hcz-operator), for example the Hilbert transform. Is $T$ bounded on $L^p(w)$ for $w \in A_p$? The splitting of $f$ in the proof of @thm:hcz-weak does not work here, because its pieces have the mean zero for the measure $dx$, and not for $w \, dx$. Coifman and Fefferman compared $T$ with $M$ instead. The comparison takes place inside small cubes and in the measure $dx$, and @eq:hwt-a-infinity carries it over to $w \, dx$.
+Let $T$ be a Calderón-Zygmund operator with the constants $A$ and $\delta$ and the kernel $K$ (@def:hcz-operator), for example the Hilbert transform. Is $T$ bounded on $L^p(w)$ for $w \in A_p$? The pieces in the proof of @thm:hcz-weak have the mean zero for $dx$, and not for $w \, dx$. So Coifman and Fefferman compared $T$ with $M$ instead. They work inside small cubes with the measure $dx$, and @eq:hwt-a-infinity carries the result over to $w \, dx$.
 
 ## The good lambda inequality
 
-We work with the maximal truncated operator $T^* f = \sup_{\varepsilon > 0} |T_\varepsilon f|$, where $T_\varepsilon f(x) = \int_{|x - y| > \varepsilon} K(x, y) f(y) \, dy$ (@eq:hcz-maximal-truncation).
+We work with the maximal truncated operator $T^* f = \sup_{\varepsilon > 0} |T_\varepsilon f|$, where $T_\varepsilon f(x) = \int_{|x - y| > \varepsilon} K(x, y) f(y) \, dy$ (@eq:hcz-maximal-truncation). @fig:hwt-good-lambda shows the sets of the lemma.
 
 ::: lemma lem:hwt-coifman-fefferman (Coifman-Fefferman) {lean="none: new; Mathlib has neither singular integrals nor classes of weights"}
 Let $w$ be an $A_\infty$ weight with the constants $D \ge 1$ and $\theta > 0$ in @eq:hwt-a-infinity. There is a constant $C_0$ that depends only on $n$ and $\delta$ such that for all $f \in L^1(\mathbb{R}^n)$, $\alpha > 0$ and $\gamma > 0$
@@ -14,7 +14,7 @@ $$ w(\{T^* f > 2\alpha, \ Mf \le \gamma \alpha\}) \le D \, (C_0 A \gamma)^\theta
 :::
 
 ::: figure fig:hwt-good-lambda {fig=n13-hwt-good-lambda width=0.95}
-The sets of @eq:hwt-good-lambda for the Hilbert transform and a sum of two bumps $f$ on the line, with $\alpha = 0.18$. The set $\{H^* f > \alpha\}$ (gray) contains the set $\{H^* f > 2 \alpha\}$ (accent). For small $\gamma$ the condition $Mf \le \gamma \alpha$ removes almost all of the second set.
+The sets of @eq:hwt-good-lambda for the Hilbert transform on the line, for $f = 1$ on $[-1, -\frac12]$ and on $[\frac12, \frac32]$ (gray blocks), $\alpha = 0.3$ and $\gamma = 2$. The curve is $H^* f$. The bars below it show $\{H^* f > \alpha\}$, $\{H^* f > 2 \alpha\}$ and the part of the second set where $Mf \le \gamma \alpha$. Their lengths are $2.76$, $0.93$ and $0.54$.
 :::
 
 The idea is to divide $U = \{T^* f > \alpha\}$ into cubes $Q$ that have a point $z \notin U$ nearby. The part of $f$ far from $Q$ gives almost the same value of $T^* f$ on $Q$ as at $z$, and there it is at most $\alpha$. So $T^* f > 2\alpha$ comes from the part of $f$ near $Q$. This part is small in $L^1$, because $Mf \le \gamma \alpha$ somewhere in $Q$.
@@ -56,9 +56,7 @@ So $T$ has exactly one continuous extension to $L^p(w)$. It agrees with $T$ on $
 ::: proof
 Let $f$ be bounded and $f = 0$ outside $B_R(0)$.
 
-*A finite integral.* For $|x| \ge 2R$ and $|y| < R$ we have $\frac12 |x| \le |x - y| < 2 |x|$. So $T^* f(x) \le A \big( \frac{2}{|x|} \big)^n \lVert f \rVert_1$ and $Mf(x) \ge \frac{\lVert f \rVert_1}{\omega_n (2 |x|)^n}$, and hence $T^* f \le 4^n \omega_n A \, Mf$ there. For $N > 0$ let
-$$ I_N = \int_0^N p \, \alpha^{p-1} \, w(\{T^* f > \alpha\}) \, d\alpha . $$
-The part of the set in $B_{2R}(0)$ contributes at most $N^p \, w(B_{2R}(0)) < \infty$. The part outside contributes at most $(4^n \omega_n A)^p \int (Mf)^p \, w \, dx$, which is finite by @thm:hwt-muckenhoupt. So $I_N < \infty$.
+*A finite integral.* For $|x| \ge 2R$ and $|y| < R$ we have $\frac12 |x| \le |x - y| < 2 |x|$. So $T^* f(x) \le A \big( \frac{2}{|x|} \big)^n \lVert f \rVert_1$ and $Mf(x) \ge \frac{\lVert f \rVert_1}{\omega_n (2 |x|)^n}$, and hence $T^* f \le 4^n \omega_n A \, Mf$ there. For $N > 0$ let $I_N = \int_0^N p \, \alpha^{p-1} \, w(\{T^* f > \alpha\}) \, d\alpha$. The part of the set in $B_{2R}(0)$ contributes at most $N^p \, w(B_{2R}(0)) < \infty$. The part outside contributes at most $(4^n \omega_n A)^p \int (Mf)^p \, w \, dx$, which is finite by @thm:hwt-muckenhoupt. So $I_N < \infty$.
 
 *Absorption.* The set $\{T^* f > 2\alpha\}$ lies in the union of the set in @eq:hwt-good-lambda and $\{Mf > \gamma \alpha\}$. We multiply by $p \alpha^{p-1}$ and integrate over $(0, N)$. On the left we substitute $2 \alpha$:
 $$ 2^{-p} I_{2N} \le D \, (C_0 A \gamma)^\theta I_N + \gamma^{-p} \int (Mf)^p \, w \, dx . $$
@@ -67,14 +65,12 @@ $$ \int (T^* f)^p \, w \, dx \le 2^{p+1} \gamma^{-p} \int (Mf)^p \, w \, dx \le 
 
 *From $T^*$ to $T$.* We show that almost everywhere
 $$ |Tf| \le T^* f + C A \, Mf + 2^{n/2} A \, |f| . $$ {#eq:hwt-t-by-truncation}
-Fix $x$ and $\varepsilon > 0$, and let $f_1 = f 1_{B_\varepsilon(x)}$ and $f_2 = f - f_1$. By @prop:hcz-kernel-formula, $Tf_2(y) = \int K(y, u) f_2(u) \, du$ for almost every $y \in B_{\varepsilon/2}(x)$. For $|y - x| < \frac\varepsilon2$ condition 3 and the sum over shells, as in the last proof, give $|Tf_2(y) - T_\varepsilon f(x)| \le C A \, Mf(x)$. So $|Tf(y)| \le T^* f(x) + C A \, Mf(x) + |Tf_1(y)|$ for almost every $y \in B_{\varepsilon/2}(x)$. We take means over this ball. By the Cauchy-Schwarz inequality and the bound of $T$ on $L^2$ the mean of $|Tf_1|$ is at most
-$$ \Big( \frac{1}{|B_{\varepsilon/2}|} \int |Tf_1|^2 \, dy \Big)^{1/2} \le 2^{n/2} A \, \Big( \frac{1}{|B_\varepsilon|} \int_{B_\varepsilon(x)} |f|^2 \, dy \Big)^{1/2} . $$
-Let $\varepsilon \to 0$. By the Lebesgue differentiation theorem for $|Tf|$ and $|f|^2$ (@thm:ldiff-lebesgue-differentiation) we get @eq:hwt-t-by-truncation for almost every $x$. As $|f| \le Mf$ almost everywhere, @eq:hwt-singular follows.
+Fix $x$ and $\varepsilon > 0$, and let $f_1 = f 1_{B_\varepsilon(x)}$ and $f_2 = f - f_1$. By @prop:hcz-kernel-formula, $Tf_2(y) = \int K(y, u) f_2(u) \, du$ for almost every $y \in B_{\varepsilon/2}(x)$. For $|y - x| < \frac\varepsilon2$ condition 3 and the sum over shells, as in the last proof, give $|Tf_2(y) - T_\varepsilon f(x)| \le C A \, Mf(x)$. So $|Tf(y)| \le T^* f(x) + C A \, Mf(x) + |Tf_1(y)|$ for almost every $y \in B_{\varepsilon/2}(x)$. We take means over this ball. By the Cauchy-Schwarz inequality and the bound of $T$ on $L^2$ the mean of $|Tf_1|$ is at most $\big( \frac{1}{|B_{\varepsilon/2}|} \int |Tf_1|^2 \, dy \big)^{1/2} \le 2^{n/2} A \, \big( \frac{1}{|B_\varepsilon|} \int_{B_\varepsilon(x)} |f|^2 \, dy \big)^{1/2}$. Let $\varepsilon \to 0$. By the Lebesgue differentiation theorem for $|Tf|$ and $|f|^2$ (@thm:ldiff-lebesgue-differentiation) we get @eq:hwt-t-by-truncation for almost every $x$. As $|f| \le Mf$ almost everywhere, @eq:hwt-singular follows.
 
 *The extension.* Let $f \in L^p(w)$, and let $f_i = f$ where $|x| \le i$ and $|f(x)| \le i$, and $f_i = 0$ elsewhere. By dominated convergence $f_i \to f$ in $L^p(w)$. So the bounded functions with compact support are dense, and the linear operator $T$ has exactly one continuous extension $\tilde T$. If also $f \in L^2$, then $f_i \to f$ in $L^2$ too. So $Tf_i \to \tilde T f$ in $L^p(w)$ and $Tf_i \to Tf$ in $L^2$. Subsequences converge almost everywhere, and $w \, dx$ and $dx$ have the same null sets. Hence $\tilde T f = Tf$ almost everywhere.
 :::
 
-The first inequality of @eq:hwt-t-by-m holds for each $A_\infty$ weight for which $\int (Mf)^p \, w \, dx$ is finite. So $T$ is controlled by $M$ for a class of weights that is larger than $A_p$.
+The first inequality of @eq:hwt-t-by-m holds for each $A_\infty$ weight for which $\int (Mf)^p \, w \, dx$ is finite.
 
 For the Hilbert transform the condition $A_p$ is also necessary.
 
@@ -82,7 +78,7 @@ For the Hilbert transform the condition $A_p$ is also necessary.
 Let $1 < p < \infty$, let $w$ be a weight on $\mathbb{R}$, and let $\int |Hf|^p \, w \, dx \le B^p \int |f|^p \, w \, dx$ for all bounded $f$ with compact support. Then $w \in A_p$ with $[w]_{A_p} \le (2\pi B)^{2p}$.
 :::
 
-The proof is @exr:hwt-necessary. It uses two neighboring intervals $I$ and $J$ of the same length. For $f \ge 0$ on $I$ the kernel $\frac{1}{\pi(x-y)}$ has one sign on $J \times I$, so $|Hf|$ is at least a multiple of $f_I$ on $J$. For the Riesz transforms see @exr:hwt-riesz.
+The proof is @exr:hwt-necessary. If $f \ge 0$ vanishes outside an interval $I$, the kernel has one sign on a neighboring interval $J$, so $|Hf|$ is at least a multiple of $f_I$ there. For the Riesz transforms see @exr:hwt-riesz.
 
 ::: check chk:hwt-singular
 1. Why do we prove @eq:hwt-good-lambda for $T^*$ and not for $T$?

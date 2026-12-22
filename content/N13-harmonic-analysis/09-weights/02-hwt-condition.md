@@ -12,9 +12,9 @@ where $Q$ runs through all cubes. If $[w]_{A_p} < \infty$, then $w$ is an $A_p$ 
 
 The function $v = w^{-1/(p-1)}$ is the *dual weight*. As $p' - 1 = \frac{1}{p-1}$, we have $v = w^{1 - p'}$. Let $w \in A_p$. The first factor $w_Q$ is positive, so $v_Q$ is finite for each cube. Hence $v$ is locally integrable, and it is a weight. In the symbol $v$ the condition is $w_Q \, (v_Q)^{p-1} \le [w]_{A_p}$. As $(p - 1)(p' - 1) = 1$, we have $v^{1 - p} = w$, and so
 $$ [v]_{A_{p'}} = \sup_Q \, v_Q \, (w_Q)^{p' - 1} = [w]_{A_p}^{p' - 1} . $$ {#eq:hwt-dual}
-So $w \in A_p$ if and only if $v \in A_{p'}$. For $p = 2$ the dual weight is $\frac1w$ with the same characteristic. The dual weight comes from the pairing: $\int f g \, dx = \int f g w^{-1} \, w \, dx$, and $g w^{-1}$ is in $L^{p'}(w)$ exactly if $g \in L^{p'}(v)$.
+So $w \in A_p$ if and only if $v \in A_{p'}$. For $p = 2$ the dual weight is $\frac1w$ with the same characteristic.
 
-Hölder's inequality for $1 = w^{1/p} w^{-1/p}$ gives $1 \le w_Q \, (v_Q)^{p-1}$. So $[w]_{A_p} \ge 1$. The condition says that this inequality can be reversed with one constant, at all places and in all sizes.
+Hölder's inequality for $1 = w^{1/p} w^{-1/p}$ gives $1 \le w_Q \, (v_Q)^{p-1}$. So $[w]_{A_p} \ge 1$. The condition reverses this inequality with one constant for all cubes. @fig:hwt-means shows an example.
 
 ::: figure fig:hwt-means {fig=n13-hwt-means width=0.95}
 The weight $|x|^{1/2}$ (left) and its dual weight $|x|^{-1/2}$ for $p = 2$ (right) on $[0, 1]$. The dashed lines show the means $\frac23$ and $2$. The product of the means is $\frac43$.
@@ -27,15 +27,11 @@ The largest value is at $t = \frac14$. It is $\frac43 \cdot \frac98 = \frac32$, 
 :::
 
 ::: figure fig:hwt-half {fig=n13-hwt-half width=0.8}
-The product of the means of $|x|^{1/2}$ and $|x|^{-1/2}$ over $[-s, 1]$ against $s$. It is $\frac43$ for $s = 0$ and for $s = 1$, and it has its largest value $\frac32$ at $s = 0.0718$.
+The product of the means of $|x|^{1/2}$ and $|x|^{-1/2}$ over $[-s, 1]$ against $s$. The largest value is $\frac32$, at $s = 0.0718$.
 :::
 
-A symmetric interval is thus not the worst one: a short piece on the other side of $0$ makes the product larger.
-
 ::: example ex:hwt-jump (A jump)
-Let $w = 1$ for $x < 0$ and $w = t > 0$ for $x > 0$, and let $p = 2$. If the part $\theta$ of an interval lies in $x > 0$, the product of the means is
-$$ (1 - \theta + \theta t) \Big( 1 - \theta + \frac\theta t \Big) = 1 + \theta (1 - \theta) \Big( t + \frac1t - 2 \Big) . $$
-The maximum is at $\theta = \frac12$, so $[w]_{A_2} = \frac{(1 + t)^2}{4t}$. It is the same for $t$ and $\frac1t$, and it grows like $\frac t4$ for $t \to \infty$.
+Let $w = 1$ for $x < 0$ and $w = t > 0$ for $x > 0$, and let $p = 2$. If the part $\theta$ of an interval lies in $x > 0$, the product of the means is $(1 - \theta + \theta t) (1 - \theta + \frac\theta t) = 1 + \theta (1 - \theta) (t + \frac1t - 2)$. The maximum is at $\theta = \frac12$, so $[w]_{A_2} = \frac{(1 + t)^2}{4t}$. It is the same for $t$ and $\frac1t$, and it grows like $\frac t4$ for $t \to \infty$.
 :::
 
 ## The class $A_1$
@@ -48,7 +44,7 @@ $$ w_Q \le C \, w(x) \qquad \text{for almost every } x \in Q . $$ {#eq:hwt-a1}
 The smallest such $C$ is the characteristic $[w]_{A_1}$.
 :::
 
-Condition @eq:hwt-a1 is a statement about $M$. Let $w \in A_1$. The cubes whose centers and sides are rational are countably many, so there is one null set outside which @eq:hwt-a1 holds for all of them. By continuity of $w_Q$ in $Q$ it holds there for all open cubes with $x \in Q$. A ball lies in the cube with the same center and twice its radius as side. So the first of the following bounds holds almost everywhere, and the second follows from @eq:hwt-lower:
+Let $w \in A_1$. The cubes whose centers and sides are rational are countably many, so there is one null set outside which @eq:hwt-a1 holds for all of them. By continuity of $w_Q$ in $Q$ it holds there for all open cubes with $x \in Q$. A ball lies in the cube with the same center and twice its radius as side. So the first of the following bounds holds almost everywhere, and the second follows from @eq:hwt-lower:
 $$ Mw \le \frac{2^n}{\omega_n} \, [w]_{A_1} \, w , \qquad\quad Mw \le C w \ \text{ a.e. implies } \ [w]_{A_1} \le \omega_n n^{n/2} \, C . $$ {#eq:hwt-a1-maximal}
 
 If $w \in A_1$ and $p > 1$, then $v \le ([w]_{A_1} / w_Q)^{1/(p-1)}$ on $Q$. So $A_1 \subseteq A_p$ and $[w]_{A_p} \le [w]_{A_1}$. In the same way $A_p \subseteq A_q$ for $p < q$ (@exr:hwt-nested).
@@ -75,7 +71,7 @@ The cube $3Q$ lies in the closed ball with the center $x$ and the radius $2 \sqr
 *The sum.* For each $x \in Q$ the mean of $(Mf)^s$ over $Q$ is at most $\frac{C}{1 - s} (Mf(x))^s$. Here we used $c^s \le c$ for the constants $c \ge 1$. As $Mf(x) < \infty$ for some $x \in Q$, the mean is finite, and $(Mf)^s$ is locally integrable. It is positive everywhere, because $f$ is not $0$ almost everywhere. So it is a weight, and @eq:hwt-a1 holds.
 :::
 
-The theorem gives many $A_1$ weights. For $f = 1_{[0, 1]}$ on the line it says that $(1 + |x|)^{-s}$ is an $A_1$ weight for $0 < s < 1$, because this function and $(Mf)^s$ have bounded quotients. The exponent $s = 1$ is not possible in general: the mean of $\frac{1}{1 + |x|}$ over $[0, r]$ is $\frac{\log(1 + r)}{r}$, and this is not at most $\frac{C}{1 + r}$ for large $r$.
+For $f = 1_{[0, 1]}$ on the line the theorem says that $(1 + |x|)^{-s}$ is an $A_1$ weight for $0 < s < 1$, because this function and $(Mf)^s$ have bounded quotients. The exponent $s = 1$ is not possible: the mean of $\frac{1}{1 + |x|}$ over $[0, r]$ is $\frac{\log(1 + r)}{r}$, and this is not at most $\frac{C}{1 + r}$ for large $r$.
 
 ::: check chk:hwt-condition
 1. What is $[5w]_{A_p}$ in terms of $[w]_{A_p}$?

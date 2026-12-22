@@ -2,7 +2,7 @@
 title: Factors
 ---
 
-If $w_1$ and $w_2$ are $A_1$ weights, then $w_1 w_2^{1-p}$ is an $A_p$ weight, as we shall see in three lines. Jones proved that all $A_p$ weights have this form. So the class $A_1$, which has the simplest condition, gives all other classes. The proof needs a method to make $A_1$ weights with a prescribed size. The powers of @thm:hwt-coifman-rochberg do this for $M$. The following algorithm does it for every bounded sublinear operator in the place of $M$.
+If $w_1$ and $w_2$ are $A_1$ weights, then $w_1 w_2^{1-p}$ is an $A_p$ weight. Jones proved that all $A_p$ weights have this form. The proof needs a method to make $A_1$ weights with a prescribed size.
 
 ## An algorithm for majorants
 
@@ -16,7 +16,7 @@ The series converges almost everywhere and in $L^p(\mu)$, and
 3. $S(\mathcal{R} h) \le 2B \, \mathcal{R} h$ almost everywhere.
 :::
 
-This is the **Rubio de Francia algorithm**. Property 3 is the aim: up to a factor, $\mathcal{R} h$ is a function that $S$ does not make larger. For $S = M$ it is the condition @eq:hwt-a1-maximal, so $\mathcal{R} h$ is an $A_1$ weight (@fig:hwt-algorithm).
+This is the **Rubio de Francia algorithm**. For $S = M$ property 3 is the condition @eq:hwt-a1-maximal, so $\mathcal{R} h$ is an $A_1$ weight (@fig:hwt-algorithm).
 
 ::: proof
 We have $\lVert S^k h \rVert_p \le B^k \lVert h \rVert_p$, so the norms of the terms add up to at most $\sum_k 2^{-k} \lVert h \rVert_p = 2 \lVert h \rVert_p$. By Minkowski's inequality and monotone convergence the series converges in $L^p(\mu)$ and almost everywhere. This gives 2, and 1 holds because all terms are $\ge 0$.
@@ -27,7 +27,7 @@ The norm of the last term is at most $B \lVert \mathcal{R} h - h_N \rVert_p$, wh
 :::
 
 ::: figure fig:hwt-algorithm {fig=n13-hwt-algorithm width=0.95}
-Left: a function $h$ on $[0, 1]$ and the first five partial sums of $\mathcal{R} h$ for the maximal function of a table, with $B = 4$. Right: $\mathcal{R} h$ and the bound $M(\mathcal{R} h) \le 8 \, \mathcal{R} h$. The two curves $\mathcal{R} h$ and $\frac18 M(\mathcal{R} h)$ do not cross.
+Left: a function $h$ on $[0, 1]$ (gray) and the partial sums of $\mathcal{R} h$ with two to five terms, for the maximal function of a table and $B = 4$. Right: $\mathcal{R} h$ and, dashed, $\frac18 M(\mathcal{R} h)$, which is nowhere larger.
 :::
 
 ## Jones's theorem
@@ -37,7 +37,7 @@ Let $1 < p < \infty$ and let $w$ be a weight. Then $w \in A_p$ if and only if th
 $$ [w_1 w_2^{1-p}]_{A_p} \le [w_1]_{A_1} \, [w_2]_{A_1}^{p-1} . $$ {#eq:hwt-jones}
 :::
 
-This is the **Jones factorization** of $w$. In the proof one function $g$ has to satisfy two conditions of the type $A_1$ at the same time. We put both conditions into one operator $S$ and apply the algorithm once.
+This is the **Jones factorization** of $w$. In the proof one function $g$ has to satisfy two conditions of the type $A_1$. We put both into one operator $S$.
 
 ::: proof
 *Products.* Let $w = w_1 w_2^{1-p}$ and $v = w^{1 - p'} = w_1^{1 - p'} w_2$. On a cube $Q$ we have $\frac{1}{w_i} \le \frac{[w_i]_{A_1}}{(w_i)_Q}$ almost everywhere. So
@@ -57,15 +57,13 @@ Both right sides are finite almost everywhere, so the functions $w_1 = g^{p-1} w
 *Factors for $p < 2$.* Then $p' > 2$, and $v \in A_{p'}$. By the last case $v = u_1 u_2^{1 - p'}$ with $A_1$ weights $u_1, u_2$. As $(1-p)(1-p') = 1$, we get $w = v^{1-p} = u_2 \, u_1^{1-p}$.
 :::
 
-The case $p < 2$ needs the dual weight, because for $s < 1$ the operator $S_1$ is not subadditive. For $p = 2$ the theorem says that $w \in A_2$ is a quotient $\frac{w_1}{w_2}$ of two $A_1$ weights.
+The case $p < 2$ needs the dual weight, because for $s < 1$ the operator $S_1$ is not subadditive. For $p = 2$ the theorem says that $w$ is a quotient $\frac{w_1}{w_2}$.
 
 ::: example ex:hwt-factor-power (Factors of a power)
-Let $w = |x|^a$ with $0 < a < n(p - 1)$. Then $w = 1 \cdot \big( |x|^{-a/(p-1)} \big)^{1-p}$, and $-\frac{a}{p-1} > -n$. So $w_1 = 1$ and $w_2 = |x|^{-a/(p-1)}$, once we know that $|x|^{-b} \in A_1$ for $0 \le b < n$. For $-n < a \le 0$ take $w_1 = |x|^a$ and $w_2 = 1$. This is the short proof in @exr:hwt-power that $|x|^a \in A_p$.
+Let $w = |x|^a$ with $0 < a < n(p - 1)$. Then $w = 1 \cdot \big( |x|^{-a/(p-1)} \big)^{1-p}$, and $-\frac{a}{p-1} > -n$. So $w_1 = 1$ and $w_2 = |x|^{-a/(p-1)}$, once we know that $|x|^{-b} \in A_1$ for $0 \le b < n$. For $-n < a \le 0$ take $w_1 = |x|^a$ and $w_2 = 1$.
 :::
 
 ## The logarithm of a weight
-
-Products of weights become sums for the logarithms. The space for these logarithms is BMO.
 
 ::: proposition prop:hwt-log (Weights and BMO) {lean="none: Mathlib has neither BMO nor classes of weights"}
 1. Let $w \in A_2$. Then $\log w \in \mathrm{BMO}(\mathbb{R}^n)$ with $\lVert \log w \rVert_{\mathrm{BMO}} \le \log (2 [w]_{A_2})$.

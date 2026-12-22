@@ -4,7 +4,7 @@ title: Computing
 
 ## The characteristic of a table
 
-In this section the dimension is $1$. A program knows $w$ and $v = w^{-1/(p-1)}$ from their means over $n$ equal cells of an interval. For each interval that is a union of cells the means over the cells give the exact mean.
+In this section the dimension is $1$. A program knows $w$ and $v = w^{-1/(p-1)}$ from their means over $n$ equal cells of an interval.
 
 ::: algorithm alg:hwt-characteristic (Characteristic of a table)
 Input: the means $w_0, \dots, w_{n-1}$ of $w$ and $v_0, \dots, v_{n-1}$ of $v$ over $n$ equal cells, and $p > 1$.
@@ -32,12 +32,12 @@ return best, from, to
 
 The cost is $O(n^2)$, for all $\frac12 n(n+1)$ intervals. The result is a lower bound for $[w]_{A_p}$, and it cannot fall when we divide each cell into equal parts. For $|x|^{1/2}$ on $[0, 1]$ the program finds $\frac43$, and on $[-1, 1]$ with $2000$ cells $1.500000$. The best interval there is $[-0.070, 0.975]$, and the quotient of the two parts is $0.0718$ as in @ex:hwt-half. For the jump weight with $t = 9$ it finds $\frac{100}{36} = 2.778$.
 
-A finite table never shows that $w \in A_p$, because $[w]_{A_p}$ is a supremum over all sizes. For $|x|$ and $p = 2$ the mean of $\frac{1}{|x|}$ over the first cell is infinite. If the program uses the values at the midpoints in place of the means, it finds finite numbers, and these grow like $\log n$.
+A finite table never shows that $w \in A_p$, because $[w]_{A_p}$ is a supremum over all sizes. For $|x|$ and $p = 2$ the mean of $\frac{1}{|x|}$ over the first cell is infinite. With the values at the midpoints in place of the means the program finds finite numbers, and these grow like $\log n$.
 
 ## A majorant in $A_1$
 
 ::: algorithm alg:hwt-algorithm (Rubio de Francia algorithm for a table)
-Input: a table $h \ge 0$, a sublinear operator $S$ on tables with $\lVert Sh \rVert_2 \le B \lVert h \rVert_2$, and a number of terms $N$.
+Input: a table $h \ge 0$, a sublinear operator $S$ on tables with $\lVert Sh \rVert_2 \le B \lVert h \rVert_2$, and the number $N$ of terms.
 
 1. Start with $g = h$ and the term $h$.
 2. Repeat $N$ times: replace the term by $\frac{1}{2B} S(\text{term})$, and add it to $g$.
@@ -56,9 +56,9 @@ for k := 1; k <= terms; k++ {
 return g
 ```
 
-For $S$ we take the maximal function of the table: $(Mh)_i$ is the largest mean of $h$ over the blocks of cells that contain the cell $i$. A finite union of intervals is the union of some of them that cover each point at most twice. So the sum of $h$ over $\{Mh > \alpha\}$ is at least $\frac\alpha2$ times the number of cells in this set. As in the proof of @thm:hmx-dyadic this gives $\lVert Mh \rVert_2 \le 2 \cdot 2 \lVert h \rVert_2$, and we take $B = 4$. The terms decay at least like $8^{-k}$ times the largest value of $h$. So $N = 20$ terms give @lem:hwt-algorithm up to rounding.
+For $S$ we take the maximal function of the table: $(Mh)_i$ is the largest mean of $h$ over the blocks of cells that contain the cell $i$. A finite union of intervals is the union of some of them that cover each point at most twice. So the sum of $h$ over $\{Mh > \alpha\}$ is at least $\frac\alpha2$ times the number of cells in this set. As in the proof of @thm:hmx-dyadic this gives $\lVert Mh \rVert_2 \le 2 \cdot 2 \lVert h \rVert_2$, and we take $B = 4$. As $Mh \le \max h$, the $k$th term is at most $8^{-k} \max h$. So $N = 20$ terms give @lem:hwt-algorithm up to rounding.
 
-For $20$ random tables with $256$ cells the test finds $h \le g$, $\lVert g \rVert_2 \le 1.2 \lVert h \rVert_2$ and $Mg \le 8g$. The last bound is almost reached at cells where $h = 0$ and $Mh$ is small.
+For $20$ random tables with $256$ cells the test finds $h \le g$, $\lVert g \rVert_2 \le 1.2 \lVert h \rVert_2$ and $Mg \le 8g$.
 
 ## How the norms grow
 

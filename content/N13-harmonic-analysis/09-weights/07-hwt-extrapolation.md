@@ -2,7 +2,7 @@
 title: Extrapolation
 ---
 
-Many bounds are easiest for the exponent $2$. For $dx$ a bound on $L^2$ gives no bound on $L^p$ without more information. With weights this changes: a bound on $L^2(w)$ for all $w \in A_2$ contains the bounds for all $p$. The reason is that the norm of $L^p$ can be written with norms of $L^2(W)$ for well chosen weights $W$. The algorithm of Rubio de Francia chooses them.
+A bound on $L^2(dx)$ gives no bound on $L^p$ without more information. But a bound on $L^2(w)$ for all $w \in A_2$ contains the bounds for all $p$. The algorithm of Rubio de Francia chooses the weights.
 
 ::: theorem thm:hwt-extrapolation (Rubio de Francia extrapolation) {lean="none: new; Mathlib has no classes of weights"}
 Let $1 < r < \infty$ and let $\varphi : [1, \infty) \to [0, \infty)$ be increasing. Let $\mathcal{F}$ be a family of pairs $(f, g)$ of measurable functions $\ge 0$ on $\mathbb{R}^n$ such that for all $(f, g) \in \mathcal{F}$ and all $W \in A_r$
@@ -11,7 +11,7 @@ Let $1 < p < \infty$ and $w \in A_p$. Then there is a constant $C$ that depends 
 $$ \lVert g \rVert_{L^p(w)} \le C \, \lVert f \rVert_{L^p(w)} . $$ {#eq:hwt-extrapolated}
 :::
 
-This is the **extrapolation theorem** for weights. The right sides can be infinite, and then nothing is claimed. An operator does not appear, and so linearity plays no role. For an operator $T$ we use the pairs $(|f|, |Tf|)$.
+This is the **extrapolation theorem** for weights. If a right side is infinite, nothing is claimed. For an operator $T$, linear or not, we use the pairs $(|f|, |Tf|)$.
 
 The proof writes the norm of $g$ as a supremum of $\int g h \, w \, dx$. From $f$ and $h$ it makes one weight $W \in A_r$. Both sides of Hölder's inequality for $W$ then lead back to the norms in $L^p(w)$ and $L^{p'}(w)$.
 
@@ -22,9 +22,7 @@ So @lem:hwt-algorithm holds for $M$ on $L^p(w)$ and for $S'$ on $L^{p'}(w)$. Let
 $$ M(\mathcal{R} k) \le 2B \, \mathcal{R} k , \qquad M(w \, \mathcal{R}' h) \le 2B \, w \, \mathcal{R}' h . $$ {#eq:hwt-two-a1}
 If $k$ and $h$ are not $0$ almost everywhere, both functions are positive, because $M$ of such a function is positive everywhere. They are finite almost everywhere. So by @eq:hwt-a1-maximal both are $A_1$ weights with a characteristic at most $a = 2B \omega_n n^{n/2}$.
 
-*The weight $W$.* Let $(f, g) \in \mathcal{F}$ with $\lVert f \rVert_{L^p(w)} < \infty$. Fix a function $k_0 > 0$ with $\lVert k_0 \rVert_{L^p(w)} = 1$ and a number $\varepsilon > 0$, and let $k = f + \varepsilon k_0$. Let $h \ge 0$ with $\lVert h \rVert_{L^{p'}(w)} = 1$. Put
-$$ W = (w \, \mathcal{R}' h) \, (\mathcal{R} k)^{1 - r} . $$ {#eq:hwt-new-weight}
-By @eq:hwt-jones, $W \in A_r$ with $[W]_{A_r} \le a \cdot a^{r-1} = a^r$. This number does not depend on $f$, $h$ and $\varepsilon$. By Hölder's inequality and property 2
+*The weight $W$.* Let $(f, g) \in \mathcal{F}$ with $\lVert f \rVert_{L^p(w)} < \infty$. Fix a function $k_0 > 0$ with $\lVert k_0 \rVert_{L^p(w)} = 1$ and a number $\varepsilon > 0$, and let $k = f + \varepsilon k_0$. Let $h \ge 0$ with $\lVert h \rVert_{L^{p'}(w)} = 1$. Put $W = (w \, \mathcal{R}' h) \, (\mathcal{R} k)^{1 - r}$. By @eq:hwt-jones, $W \in A_r$ with $[W]_{A_r} \le a \cdot a^{r-1} = a^r$. This number does not depend on $f$, $h$ and $\varepsilon$. By Hölder's inequality and property 2
 $$ J := \int (\mathcal{R} k)(\mathcal{R}' h) \, w \, dx \le \lVert \mathcal{R} k \rVert_{L^p(w)} \lVert \mathcal{R}' h \rVert_{L^{p'}(w)} \le 4 \, \big( \lVert f \rVert_{L^p(w)} + \varepsilon \big) . $$ {#eq:hwt-j}
 
 *The pairing.* As $h \le \mathcal{R}' h$, Hölder's inequality with the exponents $r$ and $r'$ gives
@@ -36,10 +34,10 @@ Together $\int g h \, w \, dx \le \varphi(a^r) \, J \le 4 \varphi(a^r) \big( \lV
 *The end.* Let $\varepsilon \to 0$. Then $\int g h \, w \, dx \le 4 \varphi(a^r) \lVert f \rVert_{L^p(w)}$ for all $h \ge 0$ with the norm $1$ in $L^{p'}(w)$. By @lem:hip-converse for the measure $w \, dx$, $\lVert g \rVert_{L^p(w)} \le 4 \varphi(a^r) \lVert f \rVert_{L^p(w)}$.
 :::
 
-The proof does not assume that $\lVert g \rVert_{L^p(w)}$ is finite; the theorem gives this. The same argument works for $p < r$ and for $p > r$. Many books treat these cases separately, and then each case needs only one of the two algorithms [@duoandikoetxea2001, Chapter 7].
+The proof does not assume that $\lVert g \rVert_{L^p(w)}$ is finite, and it covers $p < r$ and $p > r$. If we treat these cases separately, each needs only one of the two algorithms [@duoandikoetxea2001, Chapter 7].
 
 ::: example ex:hwt-extrapolate-hilbert (One exponent is enough)
-Suppose we know @eq:hwt-singular only for $p = 2$. Take $r = 2$ and the pairs $(|f|, |Tf|)$ for bounded $f$ with compact support. Then $\varphi(t)$ is the constant for the upper bound $t$ of $[W]_{A_2}$. The theorem gives $\lVert Tf \rVert_{L^p(w)} \le C \lVert f \rVert_{L^p(w)}$ for all $p$ and $w \in A_p$. For $w = 1$ it gives the bounds on $L^p(\mathbb{R}^n)$, $1 < p < \infty$. So the bounds on $L^2(W)$ for all $W \in A_2$ contain the theorem of M. Riesz.
+Suppose we know @eq:hwt-singular only for $p = 2$. Take $r = 2$, the pairs $(|f|, |Tf|)$ for bounded $f$ with compact support, and for $\varphi(t)$ the constant for the upper bound $t$ of $[W]_{A_2}$. The theorem gives @eq:hwt-singular for $T$, all $p$ and all $w \in A_p$. For $w = 1$ these are the bounds on $L^p(\mathbb{R}^n)$, $1 < p < \infty$.
 :::
 
 ## Sequences of functions
@@ -55,7 +53,7 @@ We use the theorem twice. First take the pairs $(|f|, |T_j f|)$ for all $j$ and 
 Put $f = f_j$ and add over $j$. For the pair of $F = (\sum_j |f_j|^r)^{1/r}$ and $G = (\sum_j |T_j f_j|^r)^{1/r}$ this gives $\int G^r \, W \, dx \le \varphi_1([W]_{A_r})^r \int F^r \, W \, dx$. This is @eq:hwt-start for all pairs $(F, G)$. The theorem with the exponent $r$ in the hypothesis and $p$ in the conclusion is @eq:hwt-vector.
 :::
 
-The operators need not be linear, and they need not have anything in common except the function $\varphi$. For $T_j = M$ and $w = 1$ the corollary is the inequality of Fefferman and Stein in Section 5.5 (@exr:hwt-fefferman-stein). For $T_j = T$ it gives bounds of a singular integral for sequences. The exchange of sum and integral is possible in only one place, on $L^r$, and the weights carry the result to $L^p$.
+The operators need not be linear. For $T_j = M$ and $w = 1$ the corollary is the inequality of Fefferman and Stein in Section 5.5 (@exr:hwt-fefferman-stein). The exchange of sum and integral takes place on $L^r$, and the weights carry the result to $L^p$.
 
 ::: check chk:hwt-extrapolation
 1. Which weight $W$ does the proof give if $p = r = 2$ and $\mathcal{R}' h$ and $\mathcal{R} k$ are equal?

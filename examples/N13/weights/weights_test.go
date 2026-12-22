@@ -180,10 +180,20 @@ func TestNorms(t *testing.T) {
 }
 
 func TestHilbert(t *testing.T) {
-	for _, a := range []float64{0, 0.5, 0.8, 0.9, -0.5} {
+	table := map[float64][3]float64{
+		0: {0.984, 0.990, 0.993}, 0.5: {1.456, 1.533, 1.602}, -0.5: {1.456, 1.533, 1.602},
+		0.8: {1.935, 2.103, 2.263}, 0.9: {2.144, 2.359, 2.569},
+	}
+	for a, row := range table {
 		x := HilbertNorm(a, 100, 40)
 		y := HilbertNorm(a, 200, 40)
 		z := HilbertNorm(a, 400, 40)
 		t.Logf("a %.2f: H at least %.4f, %.4f, %.4f; limit %.4f", a, x, y, z, 1/math.Tan(math.Pi*(1-math.Abs(a))/4))
+		want(t, "100 cells", x, row[0], 0.00051)
+		want(t, "200 cells", y, row[1], 0.00051)
+		want(t, "400 cells", z, row[2], 0.00051)
 	}
+	factor := math.Tan(math.Pi * 0.95 / 2)
+	want(t, "factor for a = 0.9", factor, 12.7, 0.05)
+	want(t, "factor times 1 - a^2", factor*(1-0.81), 2.4, 0.05)
 }

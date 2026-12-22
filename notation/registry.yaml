@@ -3564,6 +3564,8 @@ symbols:
         meaning: the root number w(E) of E, the sign of its functional equation
       - scope: G6/06-riemann-roch
         meaning: the weight w(p) of a point p of a compact Riemann surface, the sum of its gaps minus g(g + 1)/2
+      - scope: N13/09-weights
+        meaning: the weight w(E) of a set E, the integral of the weight w over E
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -11383,6 +11385,9 @@ symbols:
     meaning: the number of the wrong positions of a word
     concept: bit-flipping-algorithm
     volume: D5
+    local:
+      - scope: N13/09-weights
+        meaning: the dual weight w^(1-p') of a weight w in A_p
   - latex: 'G_{1000}'
     meaning: the random (5, 10)-regular Tanner graph with 1000 positions and seed 1
     concept: tanner-graph
@@ -12612,4 +12617,17 @@ symbols:
   - latex: 'NF'
     meaning: the nontangential maximal function of a function F on the half-space
     concept: carleson-measure
+    volume: N13
+  # N13 Harmonic Analysis, Chapter 9
+  - latex: '[w]_{A_p}'
+    meaning: the A_p characteristic of a weight w
+    concept: muckenhoupt-weight
+    volume: N13
+  - latex: '\mathcal{R} h'
+    meaning: the sum of the Rubio de Francia algorithm for a function h
+    concept: rubio-de-francia-algorithm
+    volume: N13
+  - latex: '\mathcal{A}_{\mathcal{S}}'
+    meaning: the sparse operator of a sparse family S of cubes
+    concept: sparse-family
     volume: N13

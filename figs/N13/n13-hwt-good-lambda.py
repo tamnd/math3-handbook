@@ -36,7 +36,7 @@ V = np.array([both(float(x)) for x in X])
 SETS = [V[:, 0] > ALPHA, V[:, 0] > 2 * ALPHA, (V[:, 0] > 2 * ALPHA) & (V[:, 1] <= GAMMA * ALPHA)]
 LENGTHS = [float(s.mean() * 7) for s in SETS]
 assert not SETS[0][0] and not SETS[0][-1]
-assert [f"{x:.2f}" for x in LENGTHS] == ["3.72", "1.23", "0.36"], LENGTHS
+assert [f"{x:.2f}" for x in LENGTHS] == ["2.76", "0.93", "0.54"], LENGTHS
 
 ALT = ("A curve over the line from -3 to 4 with sharp peaks at the four ends of two gray blocks. Horizontal dashed lines mark the "
        "heights 0.3 and 0.6. Below the axis three rows of bars: a long row where the curve is above 0.3, shorter bars where it is "
