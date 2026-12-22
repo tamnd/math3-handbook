@@ -911,6 +911,8 @@ symbols:
         meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
       - scope: G7/10-grassmannians
         meaning: 'a condition on lines in space in the Schubert calculus, as \sigma_1 for "meets a given line"'
+      - scope: N12
+        meaning: the pure point, absolutely continuous and singular continuous spectra, as sigma_pp, sigma_ac, sigma_sc
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -1628,6 +1630,8 @@ symbols:
         scope: N7/11-banach-algebras
       - scope: T2/04-ramification
         meaning: the residue degree of a prime P of L over the prime p = P \cap K of K, as f(P/p)
+      - scope: N12/03-bounded-spectral-theorem
+        meaning: the Borel functional calculus of A applied to f
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -2685,6 +2689,8 @@ symbols:
         meaning: the energy of the Allen-Cahn equation, as E(u)
       - scope: N11/12-elliptic-systems
         meaning: the scaled energy r^(2-n) times the integral of |grad u|^2 over the ball B_r(x), as E(x, r)
+      - scope: N12/03-bounded-spectral-theorem
+        meaning: the spectral projection E(Omega) of a Borel set Omega
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -4861,6 +4867,8 @@ symbols:
         meaning: 'the weights of Lagrange''s formula on the reference, one over the product of the differences'
       - scope: N11/08-eigenvalue-problems
         meaning: the Neumann eigenvalue number k, in increasing order with repetition, as \mu_k
+      - scope: N12
+        meaning: the spectral measure of the vector x, as mu_x
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -10183,6 +10191,8 @@ symbols:
     local:
       - scope: N9/07-separation-eigenfunctions
         meaning: the harmonic homogeneous polynomials of degree l on R^3, as \mathcal{H}_l
+      - scope: N12
+        meaning: the cyclic subspace of x, as H_x, and the pure point, absolutely continuous and singular continuous subspaces, as H_pp, H_ac, H_sc
   - latex: 'z(.)'
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
@@ -12831,6 +12841,14 @@ symbols:
     meaning: the nontangential maximal function of a function F on the half-space
     concept: carleson-measure
     volume: N13
+  # N12 Spectral Theory, Chapter 3
+  - latex: '\int . \, dE'
+    meaning: the integral of a bounded Borel function against a projection-valued measure E
+    concept: projection-valued-measure
+    volume: N12
+  - latex: 'J_N'
+    meaning: the N x N Jacobi matrix of N steps of the Lanczos process
+    volume: N12
   # N13 Harmonic Analysis, Chapter 9
   - latex: '[w]_{A_p}'
     meaning: the A_p characteristic of a weight w
