@@ -62,7 +62,7 @@ Let $k$ be a field, $n \geq 1$ and $R = k[x]/(x^n)$. Show that $R$ is an injecti
 Let $X$ be a finite topological space, and let $U_x$ be the smallest open set that contains $x$. Show that $\mathsf{Sh}(X, \mathsf{Ab})$ has enough projectives. (Hint: show that $\operatorname{Hom}(\mathbb{Z}_{U_x}, \mathcal{F}) \cong \mathcal{F}(U_x) = \mathcal{F}_x$ for the sheaf $\mathbb{Z}_{U_x}$ of @sec:resl-enough-injectives.)
 :::
 
-::: exercise exr:resl-finitistic {level=4 source=bass1960}
+::: exercise exr:resl-finitistic {level=4 source=cummings2024}
 Let $R$ be a finite dimensional algebra over a field $k$. The *finitistic dimension* of $R$ is the supremum of the numbers $\operatorname{pd} M$ over all finitely generated modules $M$ with $\operatorname{pd} M < \infty$.
 
 1. Show that it is $0$ for $R = k[x]/(x^n)$.
@@ -75,7 +75,7 @@ A ring $R$ is *left perfect* when every left $R$-module has a projective cover (
 
 1. Show that $\mathbb{Z}/2$ has no projective cover over $\mathbb{Z}$. So $\mathbb{Z}$ is not perfect.
 2. Let $R = k[x]/(x^2)$ for a field $k$. Show that $R$ is perfect.
-3. Project. Read Bass's characterizations of perfect rings, and prove one direction of one of them.
+3. Project. The title of Bass's paper [@bass1960] announces a homological generalization of semiprimary rings. Read the paper or a textbook on perfect rings, and prove one direction of one characterization that you find.
 :::
 
 ::: exercise exr:resl-ranks {level=2 compute=true}
