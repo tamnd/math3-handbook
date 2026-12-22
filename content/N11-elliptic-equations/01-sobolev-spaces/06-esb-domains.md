@@ -15,7 +15,7 @@ We call $(B, \psi)$ a *chart*. For $n = 1$ a Lipschitz domain is a finite union 
 In a chart $\partial U \cap B$ is the part of the graph of $\psi$ in $B$. We do not ask that $U$ is connected. Since $\partial U$ is compact, finitely many charts cover it.
 
 ::: example ex:esb-domains (Which sets are Lipschitz domains)
-Each bounded open set with a boundary of class $C^1$ is a Lipschitz domain. So is each bounded convex open set, which @exr:esb-extend-convex uses. A polygon without slits, with angles in $(0, 2\pi)$, is a Lipschitz domain: at a corner turn the axes so that $y_2$ runs along the bisector into $U$. An L-shaped room and an annulus are allowed.
+Each bounded open set with a boundary of class $C^1$ is a Lipschitz domain. So is each bounded convex open set $U$: if $B_\rho(z) \subset U$, turn the axes at $x_0 \in \partial U$ so that $e_n$ points from $x_0$ to $z$. A polygon without slits, with angles in $(0, 2\pi)$, is a Lipschitz domain: at a corner turn the axes so that $y_2$ runs along the bisector into $U$. An L-shaped room and an annulus are allowed.
 
 Three sets are not. The slit disc of @pit:esb-boundary-smooth lies on both sides of its boundary. The set $0 < x < 1$, $0 < y < x^5$ has a cusp at $0$, and no turned axis points into it from all boundary points near $0$. Two open squares that touch at one corner are not on one side of a graph there (@fig:esb-lipschitz).
 :::
@@ -54,7 +54,7 @@ In each chart they are given by @eq:esb-surface. The measure $S$ is unique, and 
 :::
 
 ::: proof
-*Uniqueness.* Let $(S, \nu)$ and $(S', \nu')$ both satisfy @eq:esb-divergence. Then $\int F \cdot \nu \, dS = \int F \cdot \nu' \, dS'$ for all $F$ with polynomial components, and by Weierstrass' theorem for all continuous $F$ on $\partial U$. Write $dS = s \, d\mu$ and $dS' = s' \, d\mu$ with $\mu = S + S'$. Then $s \nu = s' \nu'$ almost everywhere for $\mu$. Take the lengths: $s = s'$. So $S = S'$, and $\nu = \nu'$ almost everywhere.
+*Uniqueness.* Let $(S, \nu)$ and $(S', \nu')$ both satisfy @eq:esb-divergence. Then $\int F \cdot \nu \, dS = \int F \cdot \nu' \, dS'$ for all $F$ with polynomial components, and by the Stone-Weierstrass theorem (@thm:sw-stone-weierstrass) for all continuous $F$ on $\partial U$. Write $dS = s \, d\mu$ and $dS' = s' \, d\mu$ with $\mu = S + S'$. Then $s \nu = s' \nu'$ almost everywhere for $\mu$. Take the lengths: $s = s'$. So $S = S'$, and $\nu = \nu'$ almost everywhere.
 
 *One measure from all charts.* Let two charts overlap in the open set $W = B \cap B'$. For $F$ of class $C^1$ with compact support in $W$, @lem:esb-one-chart gives $\int_U \operatorname{div} F \, dx$ as an integral over $\partial U \cap W$ in two ways. As in the first step, the two pairs $(S, \nu)$ agree on $\partial U \cap W$. So the formulas @eq:esb-surface define one measure and one field on $\partial U$.
 
