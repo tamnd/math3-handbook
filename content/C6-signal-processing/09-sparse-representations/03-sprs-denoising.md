@@ -46,7 +46,7 @@ For example, let $N = 1024$, $\sigma = 1$, and let $20$ coefficients be $8$ and 
 
 ## The program
 
-In practice $\sigma$ is unknown. The finest level holds half of the coefficients, and for a signal with few jumps nearly all of them are almost pure noise. For a normal variable with standard deviation $\sigma$ the median of the size is $0.6745\,\sigma$. So the [[median]] of the sizes on this level, divided by $0.6745$, is an estimate of $\sigma$.
+In practice $\sigma$ is unknown. The finest level holds half of the coefficients, and for a signal with few jumps nearly all of them are almost pure noise. For a normal variable with mean $0$ and standard deviation $\sigma$ the median of the size is $0.6745\,\sigma$. So the [[median]] of the sizes on this level, divided by $0.6745$, is an estimate of $\sigma$.
 
 ::: algorithm alg:sprs-denoise (Wavelet thresholding with an estimated level)
 `Haar` returns the coefficients in the Haar basis of $\mathbb{R}^n$ for a power $n$ of $2$. First comes the coefficient of the constant vector, which is not changed, and the finest level fills the second half.
