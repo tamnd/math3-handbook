@@ -46,9 +46,9 @@ assert [(x, y) for x in range(-M, M + 1) for y in range(-M, M + 1) if abs(drift(
 if __name__ == "__main__":
     print(f"drift of g at (4,0,0) {drift(G, (4, 0, 0)):.5f}, at (2,2,2) {drift(G, (2, 2, 2)):.5f}")
 
-ALT = ("Two panels. (a) A surface over a grid with a sharp peak of height 1 at the centre, which falls to about 0.34 "
-       "at the corners, with dots at the centre and at three points two steps from it. (b) A grid of 13 by 13 signs: "
-       "filled dots along the two axes and next to them, rings in four regions around the diagonals and at the "
+ALT = ("Two panels. (a) A surface over a grid, flat at the height 1 over the centre and its four neighbours, which "
+       "falls to about 0.34 at the corners, with dots at the centre and at three points two steps from it. "
+       "(b) A grid of 13 by 13 signs: filled dots along the two axes and next to them, rings in four regions around the diagonals and at the "
        "centre.")
 
 

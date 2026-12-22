@@ -25,8 +25,9 @@ assert abs(D2[0] - 1.44) < 1e-12 and all(abs(D2[x] - (0.84 - 0.4 * x)) < 1e-9 fo
 assert D2[4] > -1 >= D2[5]
 
 ALT = ("Two panels with dots at the states 0 to 12. (a) The dot at 0 is at the height 0.8 in a shaded strip, and all "
-       "other dots are at the height -0.2. (b) The dots fall along a line, from 1.44 at 0 to about -4 at 12; the "
-       "states 0 to 4 are shaded, and from 5 on the dots are below the dashed level -1.")
+       "other dots are at the height -0.2. (b) The dot at 0 is at 1.44, and from 1 on the dots fall along a line, "
+       "from 0.44 at 1 to about -4 at 12; the states 0 to 4 are shaded, and from 5 on the dots are "
+       "below the dashed level -1.")
 
 
 @figure("p4-drift-foster", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

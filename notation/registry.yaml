@@ -6925,7 +6925,7 @@ symbols:
     volume: C4
     local:
       - scope: P4/03-harmonic-drift
-        meaning: a finite set of states, outside which a drift condition holds
+        meaning: a set of states, finite in the criteria, outside which a drift condition holds
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -7194,7 +7194,7 @@ symbols:
     volume: N7
     local:
       - scope: P4/03-harmonic-drift
-        meaning: a nonnegative test function of a drift condition
+        meaning: a nonnegative function on the states, superharmonic or with a bound on its drift off a set F
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator

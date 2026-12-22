@@ -59,7 +59,7 @@ Four solutions $1 - B + B(\frac23)^x$ of the system for hitting $0$, for the wal
 
 ## Computing the minimal solution
 
-Let the chain move on $\mathbb{N}$ by steps of $1$, up with the probability $p_x$ and down with $1 - p_x$ from each $x \ge 1$. We cut the system at a state $N$ and solve for $h_N(x) = \mathbb{P}_x(\tau_0 < \tau_N)$, with $h_N(0) = 1$ and $h_N(N) = 0$. This is a finite system with a unique solution. The chain leaves $\{1, \ldots, N - 1\}$ almost surely, so for $x \le N$ the strong Markov property at $\tau_N$ gives
+Let the chain move on $\mathbb{N}$ by steps of $1$, up with the probability $p_x$ and down with $1 - p_x$ from each $x \ge 1$, with $0 < p_x < 1$. We cut the system at a state $N$ and solve for $h_N(x) = \mathbb{P}_x(\tau_0 < \tau_N)$, with $h_N(0) = 1$ and $h_N(N) = 0$. This is a finite system with a unique solution. The chain leaves $\{1, \ldots, N - 1\}$ almost surely, so for $x \le N$ the strong Markov property at $\tau_N$ gives
 $$ h(x) = h_N(x) + \big(1 - h_N(x)\big) h(N) . $$
 Let $\psi \ge 0$ satisfy $\psi(0) \ge 1$ and $P\psi \le \psi$ on $\{1, 2, \ldots\}$. By @thm:drift-minimal-solution, $h(N) \le \psi(N)$. So
 $$ h_N(x) \le h(x) \le h_N(x) + \big(1 - h_N(x)\big) \psi(N) . $$ {#eq:drift-truncation}
@@ -67,8 +67,8 @@ $$ h_N(x) \le h(x) \le h_N(x) + \big(1 - h_N(x)\big) \psi(N) . $$ {#eq:drift-tru
 ::: algorithm alg:drift-hitting (Hitting probabilities on a truncated state space)
 ```go file=examples/P4/drift/drift.go region=hitting
 // HitZero returns h[x] = P_x(tau_0 < tau_N) for x = 0, ..., N, for a chain on {0, 1, 2, ...} that steps from x >= 1
-// up with the probability up(x) and down with the probability 1 - up(x). It solves h[0] = 1, h[N] = 0 and
-// h[x] = up(x) h[x+1] + (1 - up(x)) h[x-1] by elimination: h[x] = a[x] h[x+1] + b[x], with a[0] = 0 and b[0] = 1.
+// up with the probability up(x) and down with the probability 1 - up(x), 0 < up(x) < 1. It solves h[0] = 1, h[N] = 0,
+// and h[x] = up(x) h[x+1] + (1 - up(x)) h[x-1] by elimination: h[x] = a[x] h[x+1] + b[x], with a[0] = 0 and b[0] = 1.
 // The probability to hit 0 from x lies between h[x] and h[x] + (1 - h[x]) psi(N), for each function psi >= 0 with
 // psi(0) >= 1 that satisfies up(x) psi(x+1) + (1 - up(x)) psi(x-1) <= psi(x) at each x >= 1.
 func HitZero(up func(x int) float64, N int) []float64 {

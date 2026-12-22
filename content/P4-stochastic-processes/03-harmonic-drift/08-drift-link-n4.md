@@ -16,7 +16,7 @@ Randomness changes three things.
 - The chain does not settle at a point. A finite set $F$ replaces the equilibrium, and the drift condition says nothing inside $F$ except that $PV$ is finite. In place of a limit point we get a limit law, the stationary law $\pi$.
 - The size of the drift matters. For a solution in a compact set, $\dot V < 0$ is enough for convergence. For a chain the drift $0$ still gives recurrence, but a finite mean return time needs a drift below a constant $-\varepsilon$ in some choice of $V$. The queue with $\rho = 1$ separates the two cases.
 
-Both theories also have a converse, and both use the same function: the time that is left. In @prop:drift-foster-converse the function is $V(x) = \mathbb{E}_x[\tau_F]$, which goes down by exactly $1$ on average in each step. For an orbit that reaches $F$, the number of steps that are left goes down by exactly $1$ in each step.
+For a deterministic map $T$ whose orbits all reach $F$, let $V(x)$ be the number of steps from $x$ to $F$. Off $F$ it goes down by exactly $1$ in each step. In @prop:drift-foster-converse the mean $\mathbb{E}_x[\tau_F]$ plays this part: off $F$ it goes down by exactly $1$ on average.
 
 | | Differential equation (N4) | Chain on a countable set |
 | --- | --- | --- |

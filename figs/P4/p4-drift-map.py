@@ -8,7 +8,7 @@ from mhb.figlib import FULL, figure
 
 W, H = 4.6, 0.66
 ROWS = [
-    (r"\text{harmonic, minimal } h \ge 0", r"\mathbb{P}_x(\tau_A < \infty), \ \mathbb{E}_x[\tau_A]",
+    (r"\text{minimal } u \ge 0, \, u = c + Pu \text{ off } A", r"\mathbb{P}_x(\tau_A < \infty), \ \mathbb{E}_x[\tau_A]",
      r"\text{iterate the system}", "ink"),
     (r"\text{bounded, superharmonic off } F", r"\text{transient}", r"\text{smaller outside } F", "ink"),
     (r"\text{drift} \le 0 \text{ off } F", r"\text{recurrent}", r"V \to \infty", "series1"),
@@ -19,9 +19,9 @@ ROWS = [
 YS = [-1.05 * i for i in range(len(ROWS))]
 assert all(abs(y - z) > H for y, z in zip(YS, YS[1:]))
 
-ALT = ("Five rows, each with a box, an arrow and a second box. A minimal nonnegative harmonic function gives hitting "
-       "probabilities and mean hitting times. A bounded function that is superharmonic off F and smaller outside F "
-       "gives transience. Drift at most 0 off F with V to infinity gives recurrence. Drift at most minus epsilon off "
+ALT = ("Five rows, each with a box, an arrow and a second box. The minimal nonnegative solution of u = c + Pu "
+       "off A gives hitting probabilities and mean hitting times. A bounded function that is superharmonic off F "
+       "and smaller outside F gives transience. Drift at most 0 off F with V to infinity gives recurrence. Drift at most minus epsilon off "
        "F gives positive recurrence. Drift at most -g plus b on F bounds the stationary mean of g.")
 
 

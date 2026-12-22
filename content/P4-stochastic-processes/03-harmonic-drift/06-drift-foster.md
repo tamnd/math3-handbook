@@ -26,7 +26,7 @@ $$ \mathbb{E}_a[\tau_a^+] = \sum_{j=0}^{\infty} \mathbb{E}_a\big[ \mathbf{1}_{\{
 So $a$ is positive recurrent, and by @thm:cmc-positive-recurrence every state is.
 :::
 
-This theorem is the **Foster-Lyapunov criterion**, and @eq:drift-foster is its drift condition. Only Step 3 needs irreducibility. A chain with two absorbing states satisfies @eq:drift-foster with both of them in $F$, and it has no single recurrent class. @exr:drift-reducible treats this case.
+This theorem is the **Foster-Lyapunov criterion**, and @eq:drift-foster is its drift condition. Only Step 3 needs irreducibility. A walk on $\{0, \ldots, 20\}$ that stops at both ends satisfies @eq:drift-foster with $F = \{0, 20\}$ and $V(x) = \mathbb{E}_x[\tau_F]$, and it has two recurrent classes. @exr:drift-reducible treats this case.
 
 ## The queue
 
@@ -38,7 +38,7 @@ $$ \mathbb{E}_x[\tau_0] = \frac{x}{1 - \rho} \ (x \ge 0) , \qquad m_0 = \frac{1}
 ::: proof
 Let $\rho < 1$. By @eq:drift-queue-x the function $V(x) = x$ satisfies @eq:drift-foster with $F = \{0\}$ and $\varepsilon = 1 - \rho$, and $PV(0) = \rho$. So the queue is positive recurrent, and $\mathbb{E}_x[\tau_0] \le x/(1 - \rho) < \infty$. Under $\mathbb{P}_x$ we have $X_{\tau_0} = 0 = x + \sum_{i \le \tau_0} (A_i - 1)$, since the line goes down by at most $1$ in a step and is not empty before $\tau_0$. Wald's identity (P3, @thm:mart-wald) gives $-x = (\rho - 1) \, \mathbb{E}_x[\tau_0]$, the first formula. Then $m_0 = 1 + \mathbb{E}[A_1]/(1 - \rho) = 1/(1 - \rho)$ by the Markov property at the time $1$, and $\pi(0) = 1/m_0$ by @eq:cmc-kac.
 
-Let $\rho = 1$. The queue is recurrent by @ex:drift-recurrent-walks. If it were positive recurrent, then $m_0 = 1 + \sum_y P(0, y) \, \mathbb{E}_y[\tau_0]$ would be finite, and so would $\mathbb{E}_1[\tau_0]$. Wald's identity would give $-1 = 0 \cdot \mathbb{E}_1[\tau_0]$, which is false. For $\rho > 1$ the queue is transient by @eq:drift-queue-below.
+Let $\rho = 1$. The queue is recurrent by @ex:drift-recurrent-walks. If it were positive recurrent, then $m_0 = 1 + \sum_y P(0, y) \, \mathbb{E}_y[\tau_0]$ would be finite. As the queue leaves $0$, there is a $y \ge 1$ with $P(0, y) > 0$, and $\mathbb{E}_y[\tau_0]$ would be finite. Wald's identity would give $-y = 0 \cdot \mathbb{E}_y[\tau_0]$, which is false. For $\rho > 1$ the queue is transient by @eq:drift-queue-below.
 :::
 
 The proof uses only the mean of $A_1$ and the irreducibility, not the Poisson law. For $V(x) = x$ the bound of @thm:drift-foster is an equality, since the line cannot jump over $0$. In @fig:drift-foster we also see a second choice, $V(x) = x^2$. It needs a larger set $F$, and it gives more information, as Section 3.7 shows.
@@ -55,7 +55,7 @@ The Go function `MeanTimeToEmpty` runs the queue from $x$ until it is empty. For
 The mean time to empty the queue from $x$ customers. The lines are the exact values $x/(1 - \rho)$, and each dot is the mean of $2000$ runs from numpy seed $13$. Close to the load one the time grows fast: from $\rho = 0.8$ to $\rho = 0.9$ it doubles.
 :::
 
-The function $V$ need not tend to infinity in @thm:drift-foster. In the chain of @exr:cmc-dry-counter, which counts the dry days since the last wet day, each dry day is followed by a wet day with the probability $a = 269/2148$. Let $V(0) = 0$ and $V(k) = 1/a$ for $k \ge 1$. Then $PV(k) = (1 - a)/a = V(k) - 1$ for $k \ge 1$. So the mean time to the next wet day is at most $1/a \approx 7.985$ days from each $k$, and it is in fact equal to $1/a$.
+The function $V$ need not tend to infinity in @thm:drift-foster. In the chain of @exr:cmc-dry-counter, which counts the dry days since the last wet day, each dry day is followed by a wet day with the probability $a = 269/2148$. Let $V(0) = 0$ and $V(k) = 1/a$ for $k \ge 1$. Then $PV(k) = (1 - a)/a = V(k) - 1$ for $k \ge 1$. So the mean time to the next wet day is at most $1/a \approx 7.985$ days from each $k \ge 1$, and it is in fact equal to $1/a$.
 
 ::: pitfall pit:drift-finite-on-f (The condition on F)
 Let a chain on $\mathbb{N}$ go from $x \ge 1$ to $x - 1$, and from $0$ to $k \ge 1$ with the probability $b_k > 0$. The function $V(x) = x$ has the drift $-1$ off $F = \{0\}$. But if $\sum_k k b_k = \infty$, then $PV(0) = \infty$, and @eq:drift-foster fails at $0$. In this case $m_0 = 1 + \sum_k k b_k = \infty$. The chain is null recurrent, although it comes down from each state in a finite mean time.

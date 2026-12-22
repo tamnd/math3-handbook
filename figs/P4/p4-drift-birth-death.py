@@ -5,7 +5,8 @@ of c = 0.1, 0.25 and 0.5 the program runs 20000 walks from 0 for 10^4 steps, fro
 this order of c), and draws the fraction that is back at 0 by time n against n on a log scale. The dashed line is
 the return probability 2/5 for c = 0.5. The program computes it from the numbers rho_j = prod q_i/p_i as
 1 - 1/(rho_0 + rho_1 + ...), and checks that rho_j = 2/(3 j (j + 1)) and that the simulated fraction is within 0.015
-of 2/5 at n = 10^4.
+of 2/5 at n = 10^4. It also checks that for c = 0.25 the fraction 0.3 of the walks, rounded, is still away then, as
+the text says.
 """
 
 import math
@@ -49,6 +50,7 @@ LAST = {c: frac(c, STEPS) for c in CS}
 if __name__ == "__main__":
     print(LAST)
 assert abs(LAST[0.5] - 0.4) < 0.015
+assert round(1 - LAST[0.25], 2) == 0.30
 
 ALT = ("Three rising curves against n from 2 to 10000 on a log scale. The curve for c = 0.1 is the highest and still "
        "rises at the right end, the curve for c = 0.25 rises more slowly, and the curve for c = 0.5 settles just below "

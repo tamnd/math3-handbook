@@ -24,8 +24,8 @@ title: Summary
 | $h$ | a hitting probability as a function of the start | @sec:drift-harmonic |
 | $r$ | the ratio $(1 - p)/p$ of a walk | @sec:drift-harmonic |
 | $h_N$ | the hitting probability on the state space cut at $N$ | @sec:drift-harmonic |
-| $V$ | a nonnegative test function | @sec:drift-superharmonic |
-| $F$ | a finite set of states, outside which a drift condition holds | @sec:drift-transience |
+| $V$ | a nonnegative function on the states, superharmonic or with a bound on its drift off a set $F$ | @sec:drift-superharmonic |
+| $F$ | a set of states, finite in the criteria, outside which a drift condition holds | @sec:drift-superharmonic |
 | $\alpha$ | the exponent of a test function | @sec:drift-transience |
 | $e_i$ | the $i$-th unit vector of the lattice | @sec:drift-transience |
 | $\varepsilon$ | the least size of a negative drift | @sec:drift-foster |

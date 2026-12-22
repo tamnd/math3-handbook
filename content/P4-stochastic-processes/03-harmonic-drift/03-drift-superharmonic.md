@@ -46,7 +46,7 @@ Let $|f| \le M$ and $Pf = f$. Then $f + M$ is nonnegative and harmonic, so it is
 The **Liouville property of a chain** is the statement that each of its bounded harmonic functions is constant. The name comes from Liouville's theorem on bounded entire functions. By the proposition each irreducible recurrent chain has the property. A transient chain may have it or not.
 
 ::: example ex:drift-outward (Two transient walks)
-1. Let $p > \frac12$, and take the walk on $\mathbb{Z}$ with the constant probability $p$ of a step up. With $r = (1 - p)/p < 1$ its harmonic functions are $\alpha + \beta r^x$. This is bounded as $x \to -\infty$ only for $\beta = 0$. So the walk is transient and has the Liouville property.
+1. Let $\frac12 < p < 1$, and take the walk on $\mathbb{Z}$ with the constant probability $p$ of a step up. With $r = (1 - p)/p < 1$ its harmonic functions are $\alpha + \beta r^x$. This is bounded as $x \to -\infty$ only for $\beta = 0$. So the walk is transient and has the Liouville property.
 2. The outward walk on $\mathbb{Z}$ steps up with the probability $0.6$ at $x > 0$, with $0.4$ at $x < 0$ and with $\frac12$ at $0$. Let
 $$ h(x) = 1 - \tfrac12 \big(\tfrac23\big)^{x} \ (x \ge 0) , \qquad h(x) = \tfrac12 \big(\tfrac23\big)^{|x|} \ (x < 0) . $$ {#eq:drift-outward}
 At $x > 0$ the function $(\frac23)^x$ is harmonic, by the first part with $p = 0.6$. The case $x < 0$ follows by symmetry, since $h(-x) = 1 - h(x)$. At $0$ we have $\frac12 (h(1) + h(-1)) = \frac12 (\frac23 + \frac13) = \frac12 = h(0)$. So $h$ is bounded, harmonic and not constant.

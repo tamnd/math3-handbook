@@ -25,7 +25,7 @@ Let $\rho < 1$ in @eq:drift-queue, and let $V(x) = x^2$. A Poisson variable $A$ 
 $$ PV(x) - V(x) = -2 (1 - \rho) x + 1 - \rho + \rho^2 \ (x \ge 1) , \qquad PV(0) - V(0) = \rho + \rho^2 . $$ {#eq:drift-queue-square}
 This is @eq:drift-comparison with $g(x) = 2(1 - \rho) x$ and the bounded function $s$ with $s(0) = \rho + \rho^2$ and $s(x) = 1 - \rho + \rho^2$ for $x \ge 1$. By @eq:drift-queue-empty, $\pi(0) = 1 - \rho$. So
 $$ \pi(s) = (1 - \rho)(\rho + \rho^2) + \rho (1 - \rho + \rho^2) = \rho (2 - \rho) , \qquad \sum_x x \, \pi(x) \le \frac{\rho (2 - \rho)}{2 (1 - \rho)} . $$ {#eq:drift-mean-queue}
-For $\rho = 0.8$ the bound is $2.4$, for $\rho = 0.9$ it is $4.95$, and for $\rho = 0.99$ it is about $50$. @exr:drift-general-arrivals shows that the bound is the exact mean, also for other laws of the arrivals. The variance of the arrivals enters it, although it plays no part in the time to empty.
+For $\rho = 0.8$ the bound is $2.4$, for $\rho = 0.9$ it is $4.95$, and for $\rho = 0.99$ it is about $50$. @exr:drift-general-arrivals shows that the bound is the exact mean, also for other laws of the arrivals. The variance of the arrivals enters it, although it plays no part in the mean time to empty.
 :::
 
 ## Geometric drift
@@ -45,10 +45,10 @@ Then $P$ is positive recurrent, and there are constants $C < \infty$ and $r < 1$
 $$ \sum_{y \in S} |P^n(x, y) - \pi(y)| \, V(y) \le C \, V(x) \, r^n \quad \text{for all } x \in S , \ n \ge 0 . $$ {#eq:drift-geometric-rate}
 :::
 
-The first claim follows from @thm:drift-foster with $\varepsilon = 1 - \lambda$: off $F$ we have $PV \le V - (1 - \lambda) V \le V - \varepsilon$, since $V \ge 1$. The rate @eq:drift-geometric-rate needs a coupling of two copies of the chain that meet in $F$. The book of Meyn and Tweedie proves it for general state spaces [@meyn2009, Chapter 15], and we do not prove it here. The queue with $\rho < 1$ is aperiodic, since $P(0, 0) = e^{-\rho} > 0$, so its law converges to $\pi$ at a geometric rate.
+The first claim follows from @thm:drift-foster with $\varepsilon = 1 - \lambda$: off $F$ we have $PV \le V - (1 - \lambda) V \le V - \varepsilon$, since $V \ge 1$. One proof of the rate @eq:drift-geometric-rate couples two copies of the chain that can meet when both are in $F$. We do not prove it here. Meyn and Tweedie prove such a theorem for general state spaces [@meyn2009, Theorem 15.0.1]. The queue with $\rho < 1$ is aperiodic, since $P(0, 0) = e^{-\rho} > 0$, so its law converges to $\pi$ at a geometric rate.
 
 ::: check chk:drift-comparison
 1. Apply @thm:drift-comparison to the queue with $V(x) = x$ and $g = (1 - \rho) \mathbf{1}_{\{x \ge 1\}}$. What does it say about $\pi(0)$?
 2. For $\rho = 0.5$, find the bound of @eq:drift-mean-queue.
-3. For $\rho = 0.8$ and a line of $10$ customers, use @eq:drift-exponential-moment to bound the probability that the line is not empty after $300$ steps.
+3. For $\rho = 0.8$ and a line of $10$ customers, use @eq:drift-exponential-moment to bound the probability that the line has not been empty at any time in the first $300$ steps.
 :::

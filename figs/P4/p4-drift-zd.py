@@ -3,8 +3,8 @@
 For each d the program runs 20000 walks on Z^d from 0 for 10^4 steps, from numpy seed 11 (one generator, d = 1, 2, 3
 in this order), and finds the first time at which each walk is back at 0. It draws the fraction of the walks that
 are back by time n against n on a log scale. The dashed line is the return probability 0.3405 of the walk on Z^3,
-which P1 quotes. The program checks that the fraction for d = 3 at n = 10^4 is within 0.01 of it, that the fraction
-for d = 1 is above 0.98, and that the fraction for d = 2 lies between 0.65 and 0.8.
+which P1 quotes. The program checks that the fraction for d = 3 at n = 10^4 is within 0.01 of it, and that
+the three fractions round to the values 0.99, 0.74 and 0.34 of the caption.
 """
 
 import math
@@ -38,7 +38,8 @@ def frac(d, n):
 LAST = {d: frac(d, STEPS) for d in BACK}
 if __name__ == "__main__":
     print(LAST)
-assert abs(LAST[3] - 0.3405) < 0.01 and LAST[1] > 0.98 and 0.65 < LAST[2] < 0.8
+assert abs(LAST[3] - 0.3405) < 0.01
+assert [round(LAST[d], 2) for d in (1, 2, 3)] == [0.99, 0.74, 0.34]
 
 ALT = ("Three rising curves against n from 2 to 10000 on a log scale. The curve for d = 1 comes near 1, the curve "
        "for d = 2 rises slowly to about 0.7 and is still rising, and the curve for d = 3 is flat at the dashed level "
