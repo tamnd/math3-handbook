@@ -1739,6 +1739,9 @@ symbols:
     meaning: the equivalence class of an element
     concept: equivalence-class
     volume: F1
+    local:
+      - scope: G13/03-schemes-and-gluing
+        meaning: the morphism from Spec B to projective n-space of a unimodular vector a over a ring B
   - latex: 'A/{\sim}'
     meaning: the quotient set of a set by an equivalence relation
     concept: quotient-set
@@ -2023,8 +2026,8 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
-      - scope: A10/05-ext-tor
-        meaning: 'the free graded module over a polynomial ring S with its generator in degree a, as S(-a)'
+      - scope: G13/02-spectrum-of-a-ring
+        meaning: the set of the elements of a ring A that have no zero on a basic open set U of Spec A, as S(U)
       - scope: F5/02-turing-machines
         meaning: the most steps that a machine with n states takes before halting
       - scope: D1
@@ -2045,8 +2048,8 @@ symbols:
         meaning: a Steiner system, as S(t, k, v)
       - scope: A7/13-groebner-bases
         meaning: the S-polynomial of two nonzero polynomials f and g, as S(f, g)
-      - scope: G13/02-spectrum-of-a-ring
-        meaning: the set of the elements of a ring A that have no zero on a basic open set U of Spec A, as S(U)
+      - scope: A10/05-ext-tor
+        meaning: 'the free graded module over a polynomial ring S with its generator in degree a, as S(-a)'
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -2095,10 +2098,10 @@ symbols:
         meaning: the set of the neighbors of the event A_i in a dependency graph of events, as Gamma(i)
       - scope: G6/10-fuchsian-groups
         meaning: the congruence groups Gamma(N) of level N, the matrices of determinant 1 congruent to 1 mod N, up to sign
-      - scope: A10
-        meaning: 'the group of the global sections of a sheaf on a space X'
       - scope: G13
         meaning: 'the group or ring of the sections of a sheaf F over an open set U, as \Gamma(U, \mathcal{F})'
+      - scope: A10
+        meaning: 'the group of the global sections of a sheaf on a space X'
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -2592,10 +2595,10 @@ symbols:
         meaning: the energy of a solution of the wave equation at the time t
       - scope: N9/08-energy-methods
         meaning: the energy of a wave at the time t, as E(t)
-      - scope: A10/03-resolutions
-        meaning: 'the injective hull of a module M, as E(M)'
       - scope: G8/03-geodesics-exponential-map
         meaning: the energy of a curve c, half the integral of the square of its speed, as E(c)
+      - scope: A10/03-resolutions
+        meaning: 'the injective hull of a module M, as E(M)'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -2700,12 +2703,12 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
-      - scope: A10/05-ext-tor
-        meaning: 'the class of an extension of modules in Ext^1'
       - meaning: the Ackermann code of a hereditarily finite set, as c(x)
         scope: F3/01-paradoxes-axioms
       - meaning: the covariance function of a process
         scope: P3/13-brownian-motion
+      - scope: A10/05-ext-tor
+        meaning: 'the class of an extension of modules in Ext^1'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -5218,8 +5221,6 @@ symbols:
     concept: givens-rotation
     volume: C3
     local:
-      - scope: A10/07-lie-hochschild
-        meaning: 'the Casimir element of sl_2, ef + fe + h^2/2'
       - scope: N7/01-banach-spaces
         meaning: the space of the convergent real sequences, with the sup norm
       - scope: P4/03-harmonic-drift
@@ -5242,6 +5243,8 @@ symbols:
         meaning: the product of all simple reflections in the order of their numbers
       - scope: D5/12-expander-codes
         meaning: the degree of the positions in a Tanner graph
+      - scope: A10/07-lie-hochschild
+        meaning: 'the Casimir element of sl_2, ef + fe + h^2/2'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -5610,8 +5613,8 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
-      - scope: A10/05-ext-tor
-        meaning: 'the Koszul complex of a sequence x_1, ..., x_n of ring elements'
+      - scope: G13
+        meaning: the function field of an integral scheme X, the stalk at its generic point, as K(X)
       - scope: A5
         meaning: the smallest subfield of L that contains K and S, or K and α
       - scope: C3/06-eigenvalue-perturbation
@@ -5632,6 +5635,8 @@ symbols:
         meaning: 'the limit distribution function of the Kolmogorov statistic, as K(a)'
       - scope: G8/04-curvature
         meaning: the sectional curvature of the plane sigma, also written K(u, v) for a basis u, v
+      - scope: A10/05-ext-tor
+        meaning: 'the Koszul complex of a sequence x_1, ..., x_n of ring elements'
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -5674,20 +5679,20 @@ symbols:
     concept: topology
     volume: G1
     local:
-      - scope: A10/11-triangulated-categories
-        meaning: a triangulated category
       - scope: G2/03-space-isometries
         meaning: the tetrahedral group, the rotation group of a regular tetrahedron with centre 0
       - meaning: the tail σ-algebra of a sequence
         scope: P3/03-independence-zero-one
       - scope: C8/10-liouville-arnold
         meaning: a regular component of a common level set of the integrals
-      - scope: A10/12-derived-categories
-        meaning: 'a triangulated category'
       - scope: G13/01-locally-ringed-spaces
         meaning: the twisted form of the constant sheaf Z on a circle
       - scope: N11/03-weak-solutions
         meaning: a triangulation of a polygon
+      - scope: A10/11-triangulated-categories
+        meaning: a triangulated category
+      - scope: A10/12-derived-categories
+        meaning: 'a triangulated category'
   - latex: '\mathbb{R}_{\ell}'
     meaning: the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis
     concept: sorgenfrey-line
@@ -7188,6 +7193,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: G13/02-spectrum-of-a-ring
+        meaning: the class of x in the ring R[x]/(x^2) of dual numbers
       - scope: A8/08-symmetric-group
         meaning: the sign character of S_n
       - scope: C4/12-nonconvex
@@ -7206,8 +7213,6 @@ symbols:
         meaning: the small parameter
       - scope: T2/08-quadratic-fields
         meaning: the fundamental unit of a real quadratic field, the least unit greater than 1
-      - scope: G13/02-spectrum-of-a-ring
-        meaning: the class of x in the ring R[x]/(x^2) of dual numbers
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -11176,6 +11181,8 @@ symbols:
     meaning: the set of the points of a variety X with coordinates in the finite field F_q
     volume: G7
     local:
+      - scope: G13
+        meaning: the set of the points of a scheme X with values in a ring A, the morphisms from Spec A to X, as X(A); for a scheme Y over a field k, Y(k) is the set of the k-morphisms only
       - scope: G6/10-fuchsian-groups
         meaning: the modular curves X(Gamma) of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
       - scope: C6
@@ -11261,6 +11268,9 @@ symbols:
     meaning: the standard affine piece of projective n-space where the coordinate x_i is not 0
     concept: standard-affine-piece
     volume: G7
+    local:
+      - scope: G13
+        meaning: the affine open piece of projective n-space over a ring that is the spectrum of the polynomial ring in the quotients x_j/x_i
   - latex: 'H_\infty'
     meaning: the hyperplane at infinity x_0 = 0 of projective n-space
     concept: projective-space-over-field
@@ -11909,6 +11919,175 @@ symbols:
   - latex: 'F^pH^n'
     meaning: 'the step p of the decreasing filtration on the limit H^n of a spectral sequence'
     volume: A10
+  # N11 Elliptic Equations, Chapter 1
+  - latex: '. \Subset .'
+    meaning: the closure of V is compact and lies in U
+    volume: N11
+  - latex: 'W^{.}(.)'
+    meaning: the Sobolev space of the functions in L^p(U) with weak derivatives up to the order k in L^p(U)
+    concept: sobolev-space-domain
+    volume: N11
+  - latex: 'W_0^{.}(.)'
+    meaning: the closure of the test functions on U in the Sobolev space W^{k,p}(U)
+    concept: sobolev-space-zero-boundary
+    volume: N11
+  - latex: 'H_0^{.}(.)'
+    meaning: the closure of the test functions on U in the Sobolev space H^k(U)
+    concept: sobolev-space-zero-boundary
+    volume: N11
+  # N11 Elliptic Equations, Chapter 2
+  - latex: 'C^{.,.}(.)'
+    meaning: the functions with m derivatives, those of order m Hölder continuous
+    concept: holder-continuous
+    volume: N11
+  # G8 Riemannian Geometry, Chapter 2
+  - latex: '\nabla_X s'
+    meaning: the covariant derivative of a section s along a vector field X
+    concept: connection-vector-bundle
+    volume: G8
+  - latex: '\omega^i_j'
+    meaning: the connection forms of a connection in a frame, with nabla_X s_j = omega^i_j(X) s_i
+    concept: connection-form
+    volume: G8
+  - latex: '\Gamma^k_{ij}'
+    meaning: the Christoffel symbols of a connection on the tangent bundle in a chart
+    concept: christoffel-symbols
+    volume: G8
+  - latex: '\Omega^i_j'
+    meaning: the curvature forms of a connection in a frame
+    concept: curvature-of-connection
+    volume: G8
+  - latex: '\operatorname{Hol}_p(\nabla)'
+    meaning: the holonomy group of a connection at the point p
+    concept: holonomy-group
+    volume: G8
+  - latex: '\operatorname{Hess} f'
+    meaning: the Hessian of a function f on a Riemannian manifold
+    concept: riemannian-hessian
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 3
+  - latex: 'UM'
+    meaning: the unit tangent bundle of a Riemannian manifold M, the tangent vectors of length 1
+    concept: geodesic-flow
+    volume: G8
+  - latex: '\exp_p'
+    meaning: the exponential map of a Riemannian manifold at the point p, the end point at the time 1 of the geodesic with the velocity v
+    concept: riemannian-exponential-map
+    volume: G8
+  - latex: '\operatorname{inj}(p)'
+    meaning: the injectivity radius of a Riemannian manifold at the point p
+    concept: injectivity-radius
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 4
+  - latex: 'R_{ijkl}'
+    meaning: the components of the curvature tensor in a chart, <R(d_i, d_j) d_k, d_l>
+    concept: riemann-curvature-tensor
+    volume: G8
+  - latex: '\operatorname{Ric}'
+    meaning: the Ricci curvature, the trace of X -> R(X, Y)Z as a bilinear form in Y and Z
+    concept: ricci-curvature
+    volume: G8
+  - latex: '\operatorname{scal}'
+    meaning: the scalar curvature, the trace of the Ricci curvature
+    concept: scalar-curvature
+    volume: G8
+  - latex: 'h \odot k'
+    meaning: the 4-linear form with the symmetries of a curvature tensor that two symmetric bilinear forms h and k give
+    concept: weyl-curvature-tensor
+    volume: G8
+  - latex: '\mathrm{II}(X, Y)'
+    meaning: the second fundamental form of a submanifold, the normal part of the derivative of Y along X
+    concept: second-fundamental-form-submanifold
+    volume: G8
+  - latex: '\vec{H}'
+    meaning: the mean curvature vector of a submanifold, the trace of its second fundamental form
+    concept: mean-curvature-vector
+    volume: G8
+  # G13 Schemes, Chapter 1
+  - latex: 'k[\varepsilon]'
+    meaning: the ring k[x]/(x^2) of the double point, with the class \varepsilon of x
+    volume: G13
+  - latex: 's_x'
+    meaning: the germ of a section s of a sheaf at a point x
+    concept: germ
+    volume: G13
+  - latex: '\operatorname{supp} s'
+    meaning: the support of a section s of a sheaf, the closed set of the points where its germ is not 0
+    concept: support-of-section
+    volume: G13
+  - latex: '\mathcal{O}_{X,x}'
+    meaning: the stalk of the structure sheaf of a ringed space X at a point x
+    concept: structure-sheaf
+    volume: G13
+  - latex: '\mathfrak{m}_x'
+    meaning: the maximal ideal of the local ring at a point x of a locally ringed space
+    concept: locally-ringed-space
+    volume: G13
+  - latex: 'f^\flat'
+    meaning: 'the pullback of functions that belongs to a morphism f of ringed spaces, the homomorphism of sheaves of rings from \mathcal{O}_Y to f_\ast \mathcal{O}_X'
+    concept: ringed-space
+    volume: G13
+  - latex: '\mathcal{C}_X'
+    meaning: the sheaf of the continuous real functions on a space X
+    volume: G13
+  # G8 Riemannian Geometry, Chapter 1
+  - latex: 'B \times_f F'
+    meaning: the warped product of the Riemannian manifolds B and F with the warping function f, with the metric g_B + f^2 g_F
+    concept: warped-product
+    volume: G8
+  - latex: '\mathrm{sn}_k'
+    meaning: the solution of f'' + kf = 0 with f(0) = 0 and f'(0) = 1
+    concept: rotational-metric
+    volume: G8
+  - latex: 'S^n(r)'
+    meaning: the sphere of radius r in \mathbb{R}^{n+1} with the round metric
+    concept: rotational-metric
+    volume: G8
+  - latex: '\langle ., . \rangle_{\mathrm{L}}'
+    meaning: the Lorentz form of \mathbb{R}^{n+1}, the sum of the products of the first n coordinates minus the product of the last ones
+    concept: hyperbolic-space
+    volume: G8
+  # N13 Harmonic Analysis, Chapter 1
+  - latex: '\widetilde{M}f'
+    meaning: the uncentred maximal function of f
+    concept: hardy-littlewood-maximal-function
+    volume: N13
+  - latex: 'd_f'
+    meaning: the distribution function of f
+    concept: distribution-function-measurable
+    volume: N13
+  - latex: 'L^{p,\infty}'
+    meaning: the weak L^p space
+    concept: weak-lp-space
+    volume: N13
+
+  # G13 Schemes, Chapter 2
+  - latex: 'u_X'
+    meaning: 'the canonical morphism from a locally ringed space X to Spec \Gamma(X, \mathcal{O}_X)'
+    concept: affine-scheme
+    volume: G13
+
+  # G13 Schemes, Chapter 3
+  - latex: '\mathbb{A}^n_A'
+    meaning: affine n-space over a ring A, the spectrum of the polynomial ring in n variables over A
+    volume: G13
+  - latex: '\mathbb{P}^n_A'
+    meaning: projective n-space over a ring A, the scheme that is glued from n + 1 affine n-spaces over A
+    concept: projective-space-over-ring
+    volume: G13
+  - latex: 'Y_0'
+    meaning: the space of the closed points of a scheme Y of finite type over an algebraically closed field
+    volume: G13
+  # N13 Harmonic Analysis, Chapter 2
+  - latex: 'L^{p,q}(\mu)'
+    meaning: the Lorentz space
+    concept: lorentz-space
+    volume: N13
+  # N11 Elliptic Equations, Chapter 3
+  - latex: 'H^{-1}(.)'
+    meaning: the dual space of H_0^1(U), the bounded linear functionals on it
+    concept: negative-sobolev-space
+    volume: N11
   # A10 Homological Algebra, Chapter 2
   - latex: '\operatorname{cyl}(.)'
     meaning: 'the cylinder of a morphism f from A to B of complexes, with A^i + A^(i+1) + B^i in degree i'
@@ -12083,164 +12262,8 @@ symbols:
   - latex: 'tG'
     meaning: 'the torsion subgroup of an abelian group G'
     volume: A10
-  # N11 Elliptic Equations, Chapter 1
-  - latex: '. \Subset .'
-    meaning: the closure of V is compact and lies in U
-    volume: N11
-  - latex: 'W^{.}(.)'
-    meaning: the Sobolev space of the functions in L^p(U) with weak derivatives up to the order k in L^p(U)
-    concept: sobolev-space-domain
-    volume: N11
-  - latex: 'W_0^{.}(.)'
-    meaning: the closure of the test functions on U in the Sobolev space W^{k,p}(U)
-    concept: sobolev-space-zero-boundary
-    volume: N11
-  - latex: 'H_0^{.}(.)'
-    meaning: the closure of the test functions on U in the Sobolev space H^k(U)
-    concept: sobolev-space-zero-boundary
-    volume: N11
-  # N11 Elliptic Equations, Chapter 2
-  - latex: 'C^{.,.}(.)'
-    meaning: the functions with m derivatives, those of order m Hölder continuous
-    concept: holder-continuous
-    volume: N11
-  # G8 Riemannian Geometry, Chapter 2
-  - latex: '\nabla_X s'
-    meaning: the covariant derivative of a section s along a vector field X
-    concept: connection-vector-bundle
-    volume: G8
-  - latex: '\omega^i_j'
-    meaning: the connection forms of a connection in a frame, with nabla_X s_j = omega^i_j(X) s_i
-    concept: connection-form
-    volume: G8
-  - latex: '\Gamma^k_{ij}'
-    meaning: the Christoffel symbols of a connection on the tangent bundle in a chart
-    concept: christoffel-symbols
-    volume: G8
-  - latex: '\Omega^i_j'
-    meaning: the curvature forms of a connection in a frame
-    concept: curvature-of-connection
-    volume: G8
-  - latex: '\operatorname{Hol}_p(\nabla)'
-    meaning: the holonomy group of a connection at the point p
-    concept: holonomy-group
-    volume: G8
-  - latex: '\operatorname{Hess} f'
-    meaning: the Hessian of a function f on a Riemannian manifold
-    concept: riemannian-hessian
-    volume: G8
-  # G13 Schemes, Chapter 1
-  - latex: 'k[\varepsilon]'
-    meaning: the ring k[x]/(x^2) of the double point, with the class \varepsilon of x
-    volume: G13
-  - latex: 's_x'
-    meaning: the germ of a section s of a sheaf at a point x
-    concept: germ
-    volume: G13
-  - latex: '\operatorname{supp} s'
-    meaning: the support of a section s of a sheaf, the closed set of the points where its germ is not 0
-    concept: support-of-section
-    volume: G13
-  - latex: '\mathcal{O}_{X,x}'
-    meaning: the stalk of the structure sheaf of a ringed space X at a point x
-    concept: structure-sheaf
-    volume: G13
-  - latex: '\mathfrak{m}_x'
-    meaning: the maximal ideal of the local ring at a point x of a locally ringed space
-    concept: locally-ringed-space
-    volume: G13
-  - latex: 'f^\flat'
-    meaning: 'the pullback of functions that belongs to a morphism f of ringed spaces, the homomorphism of sheaves of rings from \mathcal{O}_Y to f_\ast \mathcal{O}_X'
-    concept: ringed-space
-    volume: G13
-  - latex: '\mathcal{C}_X'
-    meaning: the sheaf of the continuous real functions on a space X
-    volume: G13
-  # G8 Riemannian Geometry, Chapter 1
-  - latex: 'B \times_f F'
-    meaning: the warped product of the Riemannian manifolds B and F with the warping function f, with the metric g_B + f^2 g_F
-    concept: warped-product
-    volume: G8
-  - latex: '\mathrm{sn}_k'
-    meaning: the solution of f'' + kf = 0 with f(0) = 0 and f'(0) = 1
-    concept: rotational-metric
-    volume: G8
-  - latex: 'S^n(r)'
-    meaning: the sphere of radius r in \mathbb{R}^{n+1} with the round metric
-    concept: rotational-metric
-    volume: G8
-  - latex: '\langle ., . \rangle_{\mathrm{L}}'
-    meaning: the Lorentz form of \mathbb{R}^{n+1}, the sum of the products of the first n coordinates minus the product of the last ones
-    concept: hyperbolic-space
-    volume: G8
-  # N13 Harmonic Analysis, Chapter 1
-  - latex: '\widetilde{M}f'
-    meaning: the uncentred maximal function of f
-    concept: hardy-littlewood-maximal-function
-    volume: N13
-  - latex: 'd_f'
-    meaning: the distribution function of f
-    concept: distribution-function-measurable
-    volume: N13
-  - latex: 'L^{p,\infty}'
-    meaning: the weak L^p space
-    concept: weak-lp-space
-    volume: N13
-  # G13 Schemes, Chapter 2
-  - latex: 'u_X'
-    meaning: 'the canonical morphism from a locally ringed space X to Spec \Gamma(X, \mathcal{O}_X)'
-    concept: affine-scheme
-    volume: G13
-  # N13 Harmonic Analysis, Chapter 2
-  - latex: 'L^{p,q}(\mu)'
-    meaning: the Lorentz space
-    concept: lorentz-space
-    volume: N13
-  # N11 Elliptic Equations, Chapter 3
-  - latex: 'H^{-1}(.)'
-    meaning: the dual space of H_0^1(U), the bounded linear functionals on it
-    concept: negative-sobolev-space
-    volume: N11
   # A10 Homological Algebra, Chapter 3
   - latex: '\Omega_{.}(.)'
     meaning: 'the n-th syzygy in the resolution P, as Omega_n(P)'
     concept: syzygy-module
     volume: A10
-  # G8 Riemannian Geometry, Chapter 3
-  - latex: 'UM'
-    meaning: the unit tangent bundle of a Riemannian manifold M, the tangent vectors of length 1
-    concept: geodesic-flow
-    volume: G8
-  - latex: '\exp_p'
-    meaning: the exponential map of a Riemannian manifold at the point p, the end point at the time 1 of the geodesic with the velocity v
-    concept: riemannian-exponential-map
-    volume: G8
-  - latex: '\operatorname{inj}(p)'
-    meaning: the injectivity radius of a Riemannian manifold at the point p
-    concept: injectivity-radius
-    volume: G8
-  # G8 Riemannian Geometry, Chapter 4
-  - latex: 'R_{ijkl}'
-    meaning: the components of the curvature tensor in a chart, <R(d_i, d_j) d_k, d_l>
-    concept: riemann-curvature-tensor
-    volume: G8
-  - latex: '\operatorname{Ric}'
-    meaning: the Ricci curvature, the trace of X -> R(X, Y)Z as a bilinear form in Y and Z
-    concept: ricci-curvature
-    volume: G8
-  - latex: '\operatorname{scal}'
-    meaning: the scalar curvature, the trace of the Ricci curvature
-    concept: scalar-curvature
-    volume: G8
-  - latex: 'h \odot k'
-    meaning: the 4-linear form with the symmetries of a curvature tensor that two symmetric bilinear forms h and k give
-    concept: weyl-curvature-tensor
-    volume: G8
-  - latex: '\mathrm{II}(X, Y)'
-    meaning: the second fundamental form of a submanifold, the normal part of the derivative of Y along X
-    concept: second-fundamental-form-submanifold
-    volume: G8
-  - latex: '\vec{H}'
-    meaning: the mean curvature vector of a submanifold, the trace of its second fundamental form
-    concept: mean-curvature-vector
-    volume: G8
