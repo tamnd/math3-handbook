@@ -115,7 +115,7 @@ For the gluing by $s = 1/t$ the set $\Gamma_{12}$ is the hyperbola $ts = 1$, a c
 The part of the diagonal in the piece $X_1 \times X_2$, with real points. On the left, for $s = 1/t$, it is closed. On the right, for $s = t$, it lacks the point $(0, 0)$ of its closure.
 :::
 
-If $T$ is irreducible and $\alpha = \beta$ on a nonempty open set, then $\alpha = \beta$ everywhere for a separated target. We shall use this in each of the next three sections. In a variety the intersection of two affine open sets is affine (@exr:vspc-affine-intersection). The plane with two origins shows that this can fail in a prevariety (@exr:vspc-plane-two-origins).
+If $T$ is irreducible and $\alpha = \beta$ on a nonempty open set, then $\alpha = \beta$ everywhere for a separated target. We shall use this in the next section. In a variety the intersection of two affine open sets is affine (@exr:vspc-affine-intersection). The plane with two origins shows that this can fail in a prevariety (@exr:vspc-plane-two-origins).
 
 ::: check chk:vspc-gluing
 1. Write $\varphi_{20}$ in @ex:vspc-atlas, and check that it is the inverse of $\varphi_{02}$.

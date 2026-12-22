@@ -214,6 +214,8 @@ symbols:
         meaning: the action variable I_j, the integral of p dq over gamma_j, divided by 2 pi
       - scope: A7/13-groebner-bases
         meaning: the l-th elimination ideal of I, its elements without x_1, ..., x_l
+      - scope: N11/02-sobolev-embeddings
+        meaning: the Riesz potential of order 1 of f
   - latex: 'I'
     meaning: the identity matrix, when its size is clear
     concept: identity-matrix
@@ -434,6 +436,8 @@ symbols:
     concept: coordinate-vector
     volume: A1
     local:
+      - scope: N11/02-sobolev-embeddings
+        meaning: the Hölder seminorm of u with the exponent gamma
       - scope: N11/06-schauder-estimates
         meaning: the Hölder seminorm of u with the exponent gamma
   - latex: '\det .'
@@ -749,6 +753,8 @@ symbols:
         meaning: 'a linear map of R^(2n) or its matrix, tested by P^T J P = J'
       - scope: T2/05-geometry-of-numbers
         meaning: the cell of a basis of a lattice
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the part of a cubic form with degree 2 in x, y and degree 1 in z, w, for two skew lines'
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -803,6 +809,8 @@ symbols:
         meaning: 'the sum of the mean holding times along the jump chain; in Section 6.8 the routing matrix'
       - scope: C6/04-filters
         meaning: 'the covariance matrix of the last L input samples'
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the part of a cubic form with degree 1 in x, y and degree 2 in z, w, for two skew lines'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1035,6 +1043,8 @@ symbols:
         scope: T4/11-congruent-numbers
       - scope: P4/03-harmonic-drift
         meaning: the bounded term of a drift condition
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the symmetry of the 27 lines of a cubic surface that exchanges a_1 and c_{23}'
       - scope: N11/04-l2-regularity
         meaning: the corner function r^alpha sin(alpha theta) of a sector
 
@@ -1985,6 +1995,8 @@ symbols:
         meaning: the potential energy
       - scope: P4/07-renewal-theory
         meaning: the renewal function E[N_t]
+      - scope: A10
+        meaning: 'the enveloping algebra U(g) of a Lie algebra g'
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -2311,6 +2323,8 @@ symbols:
         meaning: the Fourier-Plancherel transform on L^2(R^n), as \mathcal{F} f
       - scope: N8/08-tempered-distributions
         meaning: the Fourier-Plancherel transform on L^2(R^n), as \mathcal{F} f
+      - scope: A10
+        meaning: 'a sheaf of abelian groups on a space'
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
@@ -2466,6 +2480,9 @@ symbols:
     meaning: the complete bipartite graph with sides of p and q vertices, as K_{p,q}
     concept: complete-bipartite-graph
     volume: D1
+    local:
+      - scope: N11/02-sobolev-embeddings
+        meaning: the constant in the Sobolev inequality of this chapter, as K_{n,p}
   - latex: 'K_{.}'
     meaning: the complete graph on n vertices, as K_n
     concept: complete-graph
@@ -2619,6 +2636,8 @@ symbols:
         meaning: the slow angle at a resonance
       - scope: C6/07-wavelets
         meaning: the wavelet
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the rational map from P^1 x P^1 to a smooth cubic surface that two skew lines give'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -3273,6 +3292,8 @@ symbols:
         meaning: the vector that keeps the k entries of u of largest size, as H_k(u)
       - scope: C6/05-z-transform
         meaning: 'the all-pass filter with the pole p, as H_p(z)'
+      - scope: A10
+        meaning: 'the homology of degree i: of a chain complex as H_i(C), and of a group with values in a module'
   - latex: '\partial^{.}'
     meaning: the partial derivative of the multi-index alpha
     concept: multi-index
@@ -3302,6 +3323,8 @@ symbols:
         meaning: the step of a uniform quantizer
       - scope: G7/10-grassmannians
         meaning: 'the determinant that decides whether four lines in space have exactly two common transversals'
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the form of degree 5 whose zeros are the tritangent planes through a line of a cubic surface'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -3745,6 +3768,8 @@ symbols:
         meaning: the renewal times
       - scope: P4/08-branching-processes
         meaning: the number of children of the first n individuals, a sum of i.i.d. variables
+      - scope: N11/02-sobolev-embeddings
+        meaning: the best constant in the Sobolev inequality for p = 2
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -5326,6 +5351,8 @@ symbols:
         meaning: the i-th face map d_i of a Delta complex, from X_n to X_{n-1}; also the i-th invariant factor of an integer matrix
       - scope: C5/09-spectral-clustering
         meaning: the degree of vertex i of a weighted graph, the sum of the weights at i
+      - scope: A10
+        meaning: 'the differential C_i -> C_(i-1) of a chain complex'
   - latex: 'f_i'
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
@@ -6303,6 +6330,8 @@ symbols:
         meaning: 'the length of a time interval in a modulus of continuity'
       - scope: C6/04-filters
         meaning: 'the unit impulse, and the level of the error in the exchange method'
+      - scope: A10
+        meaning: 'a connecting morphism of a long exact sequence'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -7560,6 +7589,8 @@ symbols:
         meaning: the Sobolev space H^s(R^n) of order s, the tempered distributions T with (1 + |xi|^2)^{s/2} \hat T in L^2
       - scope: G6/06-riemann-roch
         meaning: the first cohomology H^1(D) of a divisor D on a compact Riemann surface, the Laurent tail divisors for D modulo those of the meromorphic functions; for the pair H^1(X; C), the cohomology of X
+      - scope: A10
+        meaning: 'the cohomology of degree i: of a cochain complex as H^i(C), of a space with values in a sheaf, and of a group with values in a module'
       - scope: N11
         meaning: the Sobolev space W^{k,2}(U) of an open set U
   - latex: '[\omega]'
@@ -7590,6 +7621,9 @@ symbols:
     meaning: the Lie algebra of a Lie group G, the tangent space at e with the bracket of left-invariant fields
     concept: lie-algebra-of-group
     volume: G4
+    local:
+      - scope: A10
+        meaning: 'a Lie algebra over a field'
   - latex: '.^L'
     meaning: the left-invariant vector field v^L with the value v at the identity
     concept: left-invariant-vector-field
@@ -8131,6 +8165,9 @@ symbols:
     meaning: the optimal value of a problem, the infimum of the objective function over the feasible set
     concept: optimal-value
     volume: C4
+    local:
+      - scope: N11/02-sobolev-embeddings
+        meaning: the Sobolev exponent np/(n - p) of p < n
   - latex: 'T_C(.)'
     meaning: the tangent cone of a set C at a point x
     concept: tangent-cone
@@ -8267,6 +8304,8 @@ symbols:
         meaning: the Poisson modification of a subharmonic function u in a closed coordinate disc B, as u_B
       - scope: P4/13-donsker
         meaning: 'the probability that the simple walk is at 0 at the time 2k, as u_{2k}'
+      - scope: N11
+        meaning: the mean of u over the set E, as u_E
   # C4 Optimization, Chapter 11
   - latex: '\sigma^2(.)'
     meaning: the variance sigma^2(x) of the stochastic gradient at x
@@ -8295,6 +8334,8 @@ symbols:
         meaning: the sampling rate, the number of samples per unit of time
       - scope: T2/10-dedekind-zeta
         meaning: the cone in R^n that contains a generator of each principal ideal, up to roots of unity
+      - scope: A10
+        meaning: 'an additive functor'
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -8429,6 +8470,8 @@ symbols:
         meaning: a morphism of curves
       - scope: C6/07-wavelets
         meaning: the scaling function
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the morphism from a smooth cubic surface to P^1 x P^1 that two skew lines give'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -9027,6 +9070,8 @@ symbols:
         meaning: the forward fundamental solution of the wave operator
       - scope: C6/04-filters
         meaning: 'the weight of an error in the design of a filter'
+      - scope: G7/11-cubic-surfaces
+        meaning: 'the space of the cubic forms in three variables that are 0 at six points of the plane'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -9237,6 +9282,8 @@ symbols:
         meaning: the step in time of a scheme on a grid
       - scope: C8/11-perturbation-kam
         meaning: the exponent of the Diophantine condition
+      - scope: A10
+        meaning: 'a truncation of a complex, as tau^{<= n} C or tau^{>= n} C, that keeps the cohomology on one side of a degree'
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -9263,6 +9310,8 @@ symbols:
     local:
       - scope: C9
         meaning: an adversary
+      - scope: A10
+        meaning: 'an abelian category'
   - latex: '\mu_0'
     meaning: the finitely additive function on the cylinder algebra that a projective family gives
     concept: kolmogorov-extension-theorem
@@ -9338,6 +9387,8 @@ symbols:
         meaning: a generator matrix of a linear code
       - scope: C8/05-symmetry-noether
         meaning: "a Lie group that acts on the configuration space; also the sum of m_i x_i . x_i'"
+      - scope: A10
+        meaning: 'an additive functor; in the chapters on the cohomology of groups, a group'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -9510,10 +9561,16 @@ symbols:
     meaning: the group of n-cocycles Z^n(C) of a cochain complex
     concept: cochain-complex-abelian
     volume: G5
+    local:
+      - scope: A10
+        meaning: 'the cocycles Z^i(C) of a cochain complex C in degree i, the kernel of d^i'
   - latex: 'B^{.}(.)'
     meaning: the group of n-coboundaries B^n(C) of a cochain complex
     concept: cochain-complex-abelian
     volume: G5
+    local:
+      - scope: A10
+        meaning: 'the coboundaries B^i(C) of a cochain complex C in degree i, the image of d^(i-1)'
   - latex: 'f^\sharp'
     meaning: the cochain map induced by a map f, the composition with f_sharp
     concept: singular-cohomology
@@ -10123,6 +10180,8 @@ symbols:
         meaning: the amplitude of the motion of a pivot
       - scope: D5/12-expander-codes
         meaning: the degree of the checks in a Tanner graph, or a bound for it, and the degree of a regular graph
+      - scope: A10
+        meaning: 'the differential of a complex'
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -10623,6 +10682,9 @@ symbols:
     meaning: a reduction, an adversary that runs another adversary
     concept: security-reduction
     volume: C9
+    local:
+      - scope: A10
+        meaning: 'an abelian category'
   # A9 Lie Algebras, Chapter 7
   - latex: '\alpha^\vee'
     meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space
@@ -11643,6 +11705,9 @@ symbols:
     meaning: the ring of the invariants of a group G in a ring A
     concept: quotient-variety
     volume: G7
+    local:
+      - scope: A10
+        meaning: 'the invariants of a G-module A, the elements that G fixes'
   - latex: '\mathcal{O}(.)'
     meaning: the line bundle O(d) on projective space whose sections are the forms of degree d, and the line bundle O(D) of a divisor D on a curve
     concept: algebraic-line-bundle
@@ -11651,6 +11716,114 @@ symbols:
     meaning: the Picard group of a variety, the classes of its line bundles
     concept: picard-group-variety
     volume: G7
+  - latex: '\mathcal{G}'
+    meaning: 'a sheaf of abelian groups on a space'
+    volume: A10
+  - latex: 'C^\bullet'
+    meaning: 'a cochain complex, with the objects C^i and the differentials d^i'
+    volume: A10
+  - latex: 'C_\bullet'
+    meaning: 'a chain complex, with the objects C_i and the differentials d_i'
+    volume: A10
+  - latex: 'd^i'
+    meaning: 'the differential C^i -> C^(i+1) of a cochain complex'
+    volume: A10
+  - latex: 'C[n]'
+    meaning: 'the shift of a complex C by n steps, with C[n]^i = C^(i+n) and the differential (-1)^n d'
+    volume: A10
+  - latex: '\tau^{\le n}'
+    meaning: 'the truncation of a complex that keeps the cohomology in the degrees at most n'
+    volume: A10
+  - latex: '\tau^{\ge n}'
+    meaning: 'the truncation of a complex that keeps the cohomology in the degrees at least n'
+    volume: A10
+  - latex: '\sigma^{\le n}'
+    meaning: 'the brutal truncation of a complex, which keeps the objects of the degrees at most n'
+    volume: A10
+  - latex: '\sigma^{\ge n}'
+    meaning: 'the brutal truncation of a complex, which keeps the objects of the degrees at least n'
+    volume: A10
+  - latex: '\operatorname{cone}(.)'
+    meaning: 'the cone of a morphism f from A to B of complexes, with A^(i+1) + B^i in degree i'
+    volume: A10
+  - latex: '\operatorname{Hom}^\bullet(., .)'
+    meaning: 'the complex of the homomorphisms of all degrees between two complexes'
+    volume: A10
+  - latex: '\operatorname{Tot}(.)'
+    meaning: 'the total complex of a double complex'
+    volume: A10
+  - latex: '\operatorname{Tot}^{\oplus}(.)'
+    meaning: 'the total complex of a double complex with direct sums along the diagonals'
+    volume: A10
+  - latex: '\operatorname{Tot}^{\Pi}(.)'
+    meaning: 'the total complex of a double complex with products along the diagonals'
+    volume: A10
+  - latex: '\mathsf{Ch}(.)'
+    meaning: 'the category of the complexes in an abelian category'
+    volume: A10
+  - latex: '\mathsf{K}(.)'
+    meaning: 'the homotopy category of the complexes in an abelian category'
+    volume: A10
+  - latex: '\mathsf{D}(.)'
+    meaning: 'the derived category of an abelian category'
+    volume: A10
+  - latex: '\mathsf{K}^{.}(.)'
+    meaning: 'the homotopy category of the complexes that are bounded below, above or on both sides, as K^+(A)'
+    volume: A10
+  - latex: '\mathsf{D}^{.}(.)'
+    meaning: 'the derived category of the complexes that are bounded below, above or on both sides, as D^b(A)'
+    volume: A10
+  - latex: 'R^iF'
+    meaning: 'the right derived functor of degree i of a left exact functor F'
+    volume: A10
+  - latex: 'L_iF'
+    meaning: 'the left derived functor of degree i of a right exact functor F'
+    volume: A10
+  - latex: '\mathbf{R}F'
+    meaning: 'the right derived functor of F between derived categories'
+    volume: A10
+  - latex: '\mathbf{L}F'
+    meaning: 'the left derived functor of F between derived categories'
+    volume: A10
+  - latex: '\operatorname{Ext}^{.}_{.}(., .)'
+    meaning: 'the Ext group of degree i of two modules over a ring R, as Ext^i_R(M, N)'
+    volume: A10
+  - latex: '\operatorname{Tor}_{.}^{.}(., .)'
+    meaning: 'the Tor group of degree i of two modules over a ring R, as Tor_i^R(M, N)'
+    volume: A10
+  - latex: '\operatorname{pd} .'
+    meaning: 'the projective dimension of a module'
+    volume: A10
+  - latex: '\operatorname{id} .'
+    meaning: 'the injective dimension of a module'
+    volume: A10
+  - latex: '\operatorname{gl.dim} .'
+    meaning: 'the global dimension of a ring'
+    volume: A10
+  - latex: 'R^if_\ast'
+    meaning: 'the higher direct image functor of degree i of a continuous map f'
+    volume: A10
+  - latex: 'A_G'
+    meaning: 'the coinvariants of a G-module A, its largest quotient on which G fixes every element'
+    volume: A10
+  - latex: 'HH^{.}(., .)'
+    meaning: 'the Hochschild cohomology of an algebra A with values in a bimodule M, as HH^n(A, M)'
+    volume: A10
+  - latex: 'HH_{.}(., .)'
+    meaning: 'the Hochschild homology of an algebra A with values in a bimodule M, as HH_n(A, M)'
+    volume: A10
+  - latex: 'E_r^{p,q}'
+    meaning: 'the term of page r of a spectral sequence at the place (p, q)'
+    volume: A10
+  - latex: 'E_\infty^{p,q}'
+    meaning: 'the term of the limit page of a spectral sequence at the place (p, q)'
+    volume: A10
+  - latex: 'd_r'
+    meaning: 'the differential of page r of a spectral sequence, of the bidegree (r, 1 - r)'
+    volume: A10
+  - latex: 'F^pH^n'
+    meaning: 'the step p of the decreasing filtration on the limit H^n of a spectral sequence'
+    volume: A10
   # N11 Elliptic Equations, Chapter 1
   - latex: '. \Subset .'
     meaning: the closure of V is compact and lies in U
@@ -11666,6 +11839,11 @@ symbols:
   - latex: 'H_0^{.}(.)'
     meaning: the closure of the test functions on U in the Sobolev space H^k(U)
     concept: sobolev-space-zero-boundary
+    volume: N11
+  # N11 Elliptic Equations, Chapter 2
+  - latex: 'C^{.,.}(.)'
+    meaning: the functions with m derivatives, those of order m Hölder continuous
+    concept: holder-continuous
     volume: N11
   # N11 Elliptic Equations, Chapter 3
   - latex: 'H^{-1}(.)'
