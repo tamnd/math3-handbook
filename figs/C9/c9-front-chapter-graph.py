@@ -3,8 +3,9 @@
 A solid arrow from one chapter to another says that the second chapter uses the first. The program computes the solid
 arrows from the list of chapter uses below. It draws an arrow only when no path of other solid arrows already gives
 it, checks that the uses form no cycle, and checks that each reading path of the front matter holds every unit that it
-uses. Sections 4.3, 5.1, 8.6, 8.7 and 9.8 and the attack on nonces of Section 10.3 are units of their own. A dashed
-arrow is a use of one section, or by one section, that no path of solid arrows gives; its number stands beside it.
+uses. Sections 4.3, 5.1, 8.6, 8.7 and 9.8, the paragraph on EdDSA in Section 8.6 and the attack on nonces of Section
+10.3 are units of their own. A dashed arrow is a use of one section, or by one section, that no path of solid arrows
+gives; the numbers of the sections stand beside it.
 """
 
 from mhb.figlib import FULL, figure, tint
@@ -15,11 +16,14 @@ TITLES = {1: "1 Security games", 2: "2 Pseudorandomness", 3: "3 Encryption", 4: 
           10: "10 Lattices, LWE", 11: "11 Standards"}
 PART = {1: "I", 2: "I", 3: "I", 4: "I", 5: "II", 6: "II", 7: "II", 8: "III", 9: "III", 10: "IV", 11: "IV"}
 # The units that each unit uses, from docs/plan/54_c9.md, Section 5. A number is a chapter without the sections that
-# are units of their own, and a string is such a section. "10n" is the attack on nonces in Section 10.3.
+# are units of their own, and a string is such a section. "10n" is the attack on nonces in Section 10.3,
+# and "8.6e" is the paragraph on EdDSA in Section 8.6.
 USES = {1: [], 2: [1], 3: [1, 2], "4.3": [1], 4: [1, 2, 3, "4.3"], "5.1": [1], 5: [1, 3, 4, "5.1"], 6: [1, 4, 5],
-        7: [1, 4, 5, 6], "8.6": [6, 4], 8: [1, 2, 4, 5, 6, "8.6"], "8.7": [8, 7], 9: [1, 2, 4, 6, 8],
+        7: [1, 4, 5, 6], "8.6": [6, 4], 8: [1, 2, 4, 5, 6, "8.6"], "8.6e": ["8.6", 7],
+        "8.7": [8, 7], 9: [1, 2, 4, 6, 8],
         "9.8": [9, 6, 7], 10: [1, 2, "4.3", "5.1"], "10n": [10, "8.6"], 11: [3, 4, 5, 6, 8, 9, 10]}
 CHAPTER = {u: 10 if u == "10n" else int(str(u).split(".")[0]) for u in USES}
+NAME = {u: "8.6" if u == "8.6e" else str(u) for u in USES}
 WHOLE = [u for u in USES if isinstance(u, int)]
 
 
@@ -69,14 +73,15 @@ SOLID = {(u, c) for c in WHOLE for u in USES[c] if isinstance(u, int)}
 ARROWS = sorted(e for e in SOLID if not reaches(SOLID - {e}, *e))
 assert ARROWS == [(1, 2), (2, 3), (2, 10), (3, 4), (4, 5), (5, 6), (6, 7), (6, 8), (8, 9), (9, 11), (10, 11)]
 assert all(reaches(ARROWS, a, b) for a, b in SOLID)
-# Dashed: the uses of and by single sections that the solid arrows do not give, with the section to name.
+# Dashed: the uses of and by single sections that the solid arrows do not give, with the sections to name.
 DASHED = {}
 for unit, uses in USES.items():
     for u in uses:
         a, b = CHAPTER[u], CHAPTER[unit]
         if a != b and not reaches(ARROWS, a, b):
-            DASHED[a, b] = u if isinstance(u, str) else unit
-assert DASHED == {(4, 10): "4.3", (5, 10): "5.1", (8, 10): "8.6", (7, 8): "8.7", (7, 9): "9.8"}
+            DASHED.setdefault((a, b), []).append(NAME[u if isinstance(u, str) else unit])
+DASHED = {e: ", ".join(names) for e, names in DASHED.items()}
+assert DASHED == {(4, 10): "4.3", (5, 10): "5.1", (8, 10): "8.6", (7, 8): "8.6, 8.7", (7, 9): "9.8"}
 
 # The layout, in centimeters. The chain 2, 3, 4, 5, 6, 8, 9, 11 runs around Chapter 10, and Chapter 7 is outside.
 XS = [1.6, 5.0, 8.4, 11.8]
@@ -118,7 +123,7 @@ for (a, b) in ARROWS + list(DASHED):
 ALT = ("Eleven boxes, one for each chapter, and arrows between them. Solid arrows lead from Chapter 1 through 2, 3, 4, "
        "5 and 6 to 8, and on to 9 and 11. A solid arrow leads from 6 to 7, one from 2 to 10 and one from 10 to 11. "
        "Dashed arrows lead from 4, 5 and 8 to 10, with the numbers 4.3, 5.1 and 8.6, and from 7 to 8 and 9, with the "
-       "numbers 8.7 and 9.8. Each box names its part, and the boxes of each part share a color.")
+       "numbers 8.6, 8.7 and 9.8. Each box names its part, and the boxes of each part share a color.")
 
 
 @figure("c9-front-chapter-graph", size=(FULL, 2.85), alt=ALT)
