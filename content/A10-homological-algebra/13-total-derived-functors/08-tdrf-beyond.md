@@ -11,7 +11,7 @@ Cover the circle by two open arcs $U$ and $V$. By @thm:dcat-ext
 $$ \operatorname{Hom}_{\mathsf{D}(\mathsf{Sh}(S^1))}(\mathbb{Z}, \mathbb{Z}[1]) = H^1(S^1, \mathbb{Z}) \cong \mathbb{Z} . $$
 Let $\varepsilon$ be a generator. On the arc $U$ it is an element of $H^1(U, \mathbb{Z}) = 0$, and in the same way on $V$. So $\varepsilon$ and $0$ are equal on $U$ and on $V$, but $\varepsilon \neq 0$.
 
-Their cones differ too. The cone of $0$ is $(\mathbb{Z} \oplus \mathbb{Z})[1]$. The cone of $\varepsilon$ is $\mathcal{E}[1]$, where $0 \to \mathbb{Z} \to \mathcal{E} \to \mathbb{Z} \to 0$ is the extension with the class $\varepsilon$. This sheaf is $\mathbb{Z}^2$ over each arc, and one turn around the circle acts by a matrix with the rows $(1, 1)$ and $(0, 1)$, up to a sign of the entry off the diagonal. So the two cones are isomorphic on $U$ and on $V$. They are not isomorphic on the circle, because $H^0(S^1, \mathbb{Z}^2) = \mathbb{Z}^2$ and $H^0(S^1, \mathcal{E}) = \mathbb{Z}$.
+Their cones differ too. The cone of $0$ is $(\mathbb{Z} \oplus \mathbb{Z})[1]$. The cone of $\varepsilon$ is $\mathcal{E}[1]$, where $0 \to \mathbb{Z} \to \mathcal{E} \to \mathbb{Z} \to 0$ is the extension with the class $-\varepsilon$ (@thm:dcat-ext). This sheaf is $\mathbb{Z}^2$ over each arc, and one turn around the circle acts by a matrix with the rows $(1, 1)$ and $(0, 1)$, up to a sign of the entry off the diagonal. So the two cones are isomorphic on $U$ and on $V$. They are not isomorphic on the circle, because $H^0(S^1, \mathbb{Z}^2) = \mathbb{Z}^2$ and $H^0(S^1, \mathcal{E}) = \mathbb{Z}$.
 :::
 
 @fig:tdrf-gluing shows the information that is lost.
@@ -42,7 +42,7 @@ The theorem is not true for all triangulated categories. The category of @exr:tr
 
 ## Newer forms
 
-An enhancement is one form of a *stable infinity category*. Many modern texts take it as the first notion and get the triangulated category from it. The condensed mathematics of Clausen and Scholze works in this way. There the derived category of condensed abelian groups replaces a badly behaved category of topological groups [@scholze2022]. Its central theorem on liquid vector spaces says that certain groups $\operatorname{Ext}^i$ are $0$ [@scholze2021]. A computer has checked the main step of the proof in Lean [@commelin2022]. That program needed the long exact sequences and the $\operatorname{Ext}$ groups of this volume in Lean.
+An enhancement is one form of a *stable infinity category*. Many modern texts take it as the first notion and get the triangulated category from it. The condensed mathematics of Clausen and Scholze works in this way. There the derived category of condensed abelian groups replaces a badly behaved category of topological groups [@scholze2022]. Its central theorem on liquid vector spaces says that certain groups $\operatorname{Ext}^i$ are $0$ [@scholze2021]. This theorem was checked in Lean in July 2022 [@commelin2022]. The project needed the long exact sequences and the $\operatorname{Ext}$ groups of this volume in Lean.
 
 ::: check chk:tdrf-beyond
 1. Find two different endomorphisms of $\mathbb{Z} \oplus \mathbb{Z}[1]$ on the circle that are equal on $U$ and on $V$.

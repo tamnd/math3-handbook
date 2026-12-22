@@ -25,7 +25,7 @@ $$ \operatorname{Hom}_{\mathsf{D}(\mathsf{Sh}(X))}(f^{-1}\mathcal{G}, \mathcal{F
 :::
 
 ::: proof
-Replace $\mathcal{F}$ by a bounded below complex $\mathcal{I}$ of injective sheaves. The adjunction in each degree gives $\operatorname{Hom}_{\mathsf{K}}(f^{-1}\mathcal{G}, \mathcal{I}) \cong \operatorname{Hom}_{\mathsf{K}}(\mathcal{G}, f_\ast\mathcal{I})$. Both $\mathcal{I}$ and $f_\ast\mathcal{I}$ are bounded below complexes of injectives. So by @prop:resl-qis-hom these are the groups of morphisms in the derived categories.
+Replace $\mathcal{F}$ by a bounded below complex $\mathcal{I}$ of injective sheaves. The adjunction in each degree gives $\operatorname{Hom}_{\mathsf{K}}(f^{-1}\mathcal{G}, \mathcal{I}) \cong \operatorname{Hom}_{\mathsf{K}}(\mathcal{G}, f_\ast\mathcal{I})$. Both $\mathcal{I}$ and $f_\ast\mathcal{I}$ are bounded below complexes of injectives. So by @thm:dcat-injectives these are the groups of morphisms in the derived categories.
 :::
 
 Sheaves do not have enough projectives (@prop:resl-no-projectives), so @prop:tdrf-adjoint-pair does not apply here. It is not necessary, since $f^{-1}$ is exact.

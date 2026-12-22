@@ -14,4 +14,4 @@ Mathlib [@mathlib2026] has the universal property as `CategoryTheory.Functor.IsR
 
 ## Other books {#sec:tdrf-other-books}
 
-Weibel [@weibel1994, Chapter 10] defines $\mathbf{R}F$ by the same universal property, and has the composition theorem and $\mathbf{R}\operatorname{Hom}$. Gelfand and Manin [@gelfandmanin2003, Chapter III] work with adapted classes, as we do. Kashiwara and Schapira [@kashiwaraschapira2006] treat unbounded complexes and sheaves in detail. Keller's survey [@keller2006] is the best next text on dg categories.
+Weibel [@weibel1994, Chapter 10] defines $\mathbf{R}F$ by the same universal property, and has the composition theorem and $\mathbf{R}\operatorname{Hom}$. Gelfand and Manin [@gelfandmanin2003, Chapter III] work with adapted classes, as we do. Kashiwara and Schapira [@kashiwaraschapira2006] treat unbounded complexes and sheaves in detail. Keller's survey [@keller2006] is a good next text on dg categories.

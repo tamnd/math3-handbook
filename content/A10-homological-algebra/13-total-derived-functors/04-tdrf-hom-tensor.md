@@ -29,9 +29,9 @@ Let $P$ be a K-projective complex of right $R$-modules, and let $X$ be an acycli
 :::
 
 ::: proof
-For a complex $C$ of abelian groups let $C^+ = \operatorname{Hom}^\bullet_{\mathbb{Z}}(C, \mathbb{Q}/\mathbb{Z})$. As $\mathbb{Q}/\mathbb{Z}$ is injective, $H^n(C^+) \cong \operatorname{Hom}(H^{-n}(C), \mathbb{Q}/\mathbb{Z})$. This is $0$ only if $H^{-n}(C) = 0$. So $C$ is acyclic exactly when $C^+$ is. By @thm:chcx-adjunction
+For a complex $C$ of abelian groups let $C^+ = \operatorname{Hom}^\bullet_{\mathbb{Z}}(C, \mathbb{Q}/\mathbb{Z})$. As $\mathbb{Q}/\mathbb{Z}$ is injective, $H^n(C^+) \cong \operatorname{Hom}(H^{-n}(C), \mathbb{Q}/\mathbb{Z})$. This is $0$ only if $H^{-n}(C) = 0$. So $C$ is acyclic exactly when $C^+$ is. By part 1 of @thm:chcx-adjunction
 $$ (P \otimes_R X)^+ \cong \operatorname{Hom}^\bullet_R(P, X^+) . $$
-Here $X^+$ is an acyclic complex of right $R$-modules and $P$ is K-projective, so the right side is acyclic.
+Here $X^+$ is an acyclic complex of right $R$-modules and $P$ is K-projective, so the right side is acyclic. For a complex $P$ of left $R$-modules use part 2.
 :::
 
 ::: definition def:tdrf-tensor (Derived tensor product)
@@ -91,7 +91,7 @@ $$ \operatorname{Hom}_{\mathsf{D}(\mathcal{B})}(\mathbf{L}F(A), B) \cong \operat
 :::
 
 ::: proof
-Take a bounded above complex $P \to A$ of projectives and a bounded below complex $B \to J$ of injectives. The adjunction in each degree is natural and additive, so it respects differentials and homotopies. This gives $\operatorname{Hom}_{\mathsf{K}(\mathcal{B})}(F(P), J) \cong \operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(P, G(J))$. By @prop:resl-qis-hom the left side is the group of morphisms in $\mathsf{D}(\mathcal{B})$, and by @cor:resl-complex-projective the right side is the one in $\mathsf{D}(\mathcal{A})$.
+Take a bounded above complex $P \to A$ of projectives and a bounded below complex $B \to J$ of injectives. The adjunction in each degree is natural and additive, so it respects differentials and homotopies. This gives $\operatorname{Hom}_{\mathsf{K}(\mathcal{B})}(F(P), J) \cong \operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(P, G(J))$. By @thm:dcat-injectives the left side is the group of morphisms in $\mathsf{D}(\mathcal{B})$. By @prop:dcat-hom with @cor:resl-complex-projective the right side is the one in $\mathsf{D}(\mathcal{A})$.
 :::
 
 ::: check chk:tdrf-hom-tensor

@@ -110,7 +110,7 @@ is an isomorphism for $T' = T$, so it is one for all $T'$ in $\operatorname{add}
 
 All modules in the sequence of condition 3 and all its kernels $Z$ have $\operatorname{Ext}^i_R(Z, T) = 0$ for $i > 0$. This follows from the right to the left. So $\operatorname{Hom}_R(-, T)$ keeps the sequence exact. In particular $\operatorname{Hom}_R(T^1, T) \to \operatorname{Hom}_R(T^0, T) \to T \to 0$ is exact, where $T = \operatorname{Hom}_R(R, T)$. Now apply $\operatorname{Hom}_E(-, T)$. This gives the exact sequence $0 \to \operatorname{Hom}_E(T, T) \to T^0 \to T^1$. The kernel of $T^0 \to T^1$ is $R$. So each $E$-linear endomorphism of $T$ is $x \mapsto rx$ for exactly one $r \in R$.
 
-The endomorphisms of $T$ that are linear over $R$ and over $S$ form a ring $Z$. They are the maps $x \mapsto rx$ that commute with $R$, so $Z$ is the center of $R$. They are also the elements of $E$ that commute with $E$, so $Z$ is the center of $E$, which is the center of $S$.
+The endomorphisms of $T$ that are linear over $R$ and over $S$ form a ring $C$. They are the maps $x \mapsto rx$ that commute with $R$, so $C$ is the center of $R$. They are also the elements of $E$ that commute with $E$, so $C$ is the center of $E$, which is the center of $S$.
 :::
 
 ::: solution exr:tdrf-five
@@ -146,13 +146,13 @@ Let $\mathcal{F}(R)$ be the class of the objects $X$ in the hint. For $P = R$ th
 
 We claim that $\operatorname{gl.dim} R$ is finite exactly when for all $X$ and $Y$ in $\mathcal{F}(R)$ the space $\operatorname{Hom}_{\mathsf{D}(R)}(X, Y[n])$ is $0$ for all large $n$. The second condition does not change under the equivalence, so the claim gives the result.
 
-If $\operatorname{gl.dim} R = d$ is finite, let $X$ and $Y$ be in $\mathcal{F}(R)$. By truncation they are built by finitely many cones from shifted modules. For modules $\operatorname{Hom}(M, N[n]) = \operatorname{Ext}^n_R(M, N) = 0$ for $n > d$. So the condition holds. For the converse let $X = Y$ be the direct sum of the simple modules. Then $\operatorname{Ext}^n_R(X, X) = 0$ for $n > d$, for some $d$. Each finite dimensional module $N$ has a finite filtration with simple layers. So $\operatorname{Ext}^{d+1}_R(M, N) = 0$ for all finite dimensional $M$ and $N$. Let $P_\bullet \to M$ be a resolution by finitely generated projective modules, and let $0 \to N \to P_d \to K \to 0$ be its part in degree $d$, where $K$ is the image in $P_{d-1}$ (in $M$ if $d = 0$). Then $\operatorname{Ext}^1_R(K, N) \cong \operatorname{Ext}^{d+1}_R(M, N) = 0$. So the sequence splits, $K$ is projective, and $\operatorname{pd} M \leq d$. The global dimension is the supremum for the cyclic modules, so it is at most $d$.
+If $\operatorname{gl.dim} R = d$ is finite, let $X$ and $Y$ be in $\mathcal{F}(R)$. By truncation they are built by finitely many cones from shifted modules. For modules $\operatorname{Hom}(M, N[n]) = \operatorname{Ext}^n_R(M, N) = 0$ for $n > d$. So the condition holds. For the converse let $X = Y$ be the direct sum of the simple modules. Then $\operatorname{Ext}^n_R(X, X) = 0$ for $n > d$, for some $d$. Each finite dimensional module $N$ has a finite filtration with simple layers. So $\operatorname{Ext}^{d+1}_R(M, N) = 0$ for all finite dimensional $M$ and $N$. Let $P_\bullet \to M$ be a resolution by finitely generated projective modules, and let $0 \to N \to P_d \to K \to 0$ be its part in degree $d$, where $K$ is the image in $P_{d-1}$ (in $M$ if $d = 0$). Then $\operatorname{Ext}^1_R(K, N) \cong \operatorname{Ext}^{d+1}_R(M, N) = 0$. So the sequence splits, $K$ is projective, and $\operatorname{pd} M \leq d$. By @thm:exto-cyclic-test the global dimension is at most $d$.
 :::
 
 ::: solution exr:tdrf-broue
 Let $k$ be an algebraically closed field of characteristic $2$. The number of simple modules of a group algebra over $k$ is the number of conjugacy classes of elements of odd order.
 
-The group $A_4$ has the normal subgroup $V$ of order $4$. A normal $2$-subgroup acts as $1$ on each simple module in characteristic $2$. So the simple modules are those of $A_4/V$, the cyclic group of order $3$. There are three, of dimension $1$. The group algebra has one block, because only the identity of $V$ centralizes $V$ in $A_4/V$.
+The group $A_4$ has the normal subgroup $V$ of order $4$. A normal $2$-subgroup acts as $1$ on each simple module in characteristic $2$. So the simple modules are those of $A_4/V$, the cyclic group of order $3$. There are three, of dimension $1$. The centralizer of $V$ in $A_4$ is $V$. A group algebra in characteristic $2$ has only one block when a normal $2$-subgroup contains its centralizer.
 
 The group $A_5$ has four classes of elements of odd order: the identity, the elements of order $3$, and two classes of order $5$. So there are four simple modules. $A_5$ is isomorphic to $\mathrm{SL}_2(\mathbb{F}_4)$, and they have the dimensions $1$, $2$, $2$ and $4$. The one of dimension $4$ is projective, since $4$ is the full power of $2$ in the group order $60$. So it is a block of its own. The ordinary characters of degree $3$ restrict to $1 + 2$, so the two modules of dimension $2$ are in the principal block. This block has three simple modules.
 
@@ -164,7 +164,7 @@ Every homogeneous element of $F$ different from $0$ is $at^m$ with $a \in K^\tim
 
 In a triangulated structure let $f\colon X \to Y$. Write $X = \ker f \oplus X'$ and $Y = f(X) \oplus Y'$. The triangle of $f$ is the sum of the triangles of $\ker f \to 0$, of the isomorphism $X' \to f(X)$ and of $0 \to Y'$. By TR1 and TR2 these three are fixed by the shift. So the class of distinguished triangles is the same in every triangulated structure.
 
-In both enhancements the complex of endomorphisms of $F$ is a dg algebra with the graded algebra $F$ as its cohomology, because $\operatorname{Hom}_{\mathcal{T}}(F, F[m])$ is $F$ in degree $m$. The difference is in the higher products that a dg algebra leaves on its cohomology. In the example of the paper one algebra has none, and the other one has a product of $n + 2$ factors that no change of the choices removes. For this $K$ must be large, for example a field of rational functions in $n + 1$ variables over $k$.
+In both enhancements the complex of endomorphisms of $F$ is a dg algebra with the graded algebra $F$ as its cohomology, because $\operatorname{Hom}_{\mathcal{T}}(F, F[m])$ is $F$ in degree $m$. The difference is in the higher products that a dg algebra leaves on its cohomology. In the example of the paper one algebra has none, and the other one has a product of $n + 2$ factors that no change of the choices removes. For this $K$ must be large. The paper takes the field $K = k(x_1, \dots, x_{n+1})$ of rational functions.
 :::
 
 ::: solution exr:tdrf-dimensions

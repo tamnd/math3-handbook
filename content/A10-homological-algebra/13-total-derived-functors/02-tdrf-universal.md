@@ -71,7 +71,7 @@ Let $F\colon \mathcal{A} \to \mathcal{B}$ be an additive functor.
 1. If $\mathcal{A}$ has enough injectives, the bounded below complexes of injectives are an adapted class for $F$ on $\mathsf{K}^+(\mathcal{A})$.
 2. If also $F$ is left exact, the bounded below complexes of $F$-acyclic objects are one.
 3. The K-injective complexes of modules are an adapted class for every triangulated functor on $\mathsf{K}(R)$.
-4. On the left, bounded above complexes of projective objects and K-projective complexes have the same properties.
+4. On the left, the K-projective complexes of modules are an adapted class. If $\mathcal{A}$ has enough projectives, so are the bounded above complexes of projectives, and those of $F$-acyclic objects if $F$ is right exact.
 
 In parts 1 and 2 the object $\mathbf{R}F(A)$ of an object $A$ of $\mathcal{A}$ has the cohomology $H^i(\mathbf{R}F(A)) = R^iF(A)$. For a complex these are the hyperderived functors of @def:grss-hyperderived.
 :::
@@ -82,7 +82,7 @@ The classes (up to isomorphism in $\mathcal{K}$) are closed under shifts and con
 
 A functor $\mathbf{R}F$ keeps more than the groups $R^iF(A)$. A short exact sequence gives a triangle, $\mathbf{R}F$ sends it to a triangle, and its cohomology sequence is that of @thm:drvf-long-exact. If $F$ is exact, all complexes are an adapted class, and $\mathbf{R}F = F$ (@exr:tdrf-exact).
 
-::: example ex:tdrf-hom-two (A module that is not adapted)
+::: example ex:tdrf-hom-two (An object that is not acyclic)
 Let $F = \operatorname{Hom}(\mathbb{Z}/2, -)$ on abelian groups. Then $F(\mathbb{Z}) = 0$. The injective resolution $\mathbb{Q} \to \mathbb{Q}/\mathbb{Z}$ gives $F(\mathbb{Q}) = 0$ and $F(\mathbb{Q}/\mathbb{Z}) = \mathbb{Z}/2$ in degree $1$. So $\mathbf{R}F(\mathbb{Z}) = \mathbb{Z}/2[-1]$, and $\eta_{\mathbb{Z}} = 0$ is far from an isomorphism.
 :::
 

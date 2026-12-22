@@ -63,7 +63,7 @@ Let $G$ be a finite group with an abelian Sylow $p$-subgroup $P$. Broué's conje
 :::
 
 ::: exercise exr:tdrf-two-enhancements {level=4 source=rizzardovandenbergh2019}
-Let $K$ be a field, and let $F = K[t, t^{-1}]$ with $t$ in an even degree $n > 0$. Let $\mathcal{T}$ be the category of graded $F$-modules of finite rank. Show that every module in $\mathcal{T}$ is free, and that $\mathcal{T}$ has only one triangulated structure with the usual shift. The cited paper finds two different enhancements of $\mathcal{T}$. What do the complexes of endomorphisms of $F$ in the two enhancements have in common?
+Let $K$ be a field that contains the field $k$, and let $F = K[t, t^{-1}]$ with $t$ in an even degree $n > 0$. Let $\mathcal{T}$ be the category of graded $F$-modules of finite rank. Show that every module in $\mathcal{T}$ is free, and that $\mathcal{T}$ has only one triangulated structure with the usual shift. The cited paper finds two different enhancements of $\mathcal{T}$ that are linear over $k$, for some $K$. What do the complexes of endomorphisms of $F$ in the two enhancements have in common?
 :::
 
 ::: exercise exr:tdrf-dimensions {level=2 compute=true}

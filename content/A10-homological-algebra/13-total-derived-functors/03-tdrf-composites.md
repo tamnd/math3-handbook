@@ -29,7 +29,7 @@ The hypothesis on a composite. The class $\mathcal{L}$ must land in $\mathcal{M}
 
 ## The spectral sequence behind it
 
-The truncations of $B = \mathbf{R}F(A)$ give back the spectral sequence of Grothendieck (@fig:tdrf-truncation).
+The truncations of $B = \mathbf{R}F(A)$ give a spectral sequence with the same page $2$ and the same limit as that of Grothendieck (@fig:tdrf-truncation).
 
 ::: theorem thm:tdrf-spectral (Spectral sequence of the truncations)
 Let $G\colon \mathcal{B} \to \mathcal{C}$ be left exact, let $\mathcal{B}$ have enough injectives, and let $B$ be a complex in $\mathcal{B}$ with $H^i(B) = 0$ for $i < 0$. There is a natural convergent first quadrant spectral sequence
@@ -38,11 +38,11 @@ For $B = \mathbf{R}F(A)$ with $A$ in $\mathcal{A}$, under the hypothesis of @thm
 :::
 
 ::: proof
-Write $T = \mathbf{R}G$ and $B_p = \tau^{\leq -p}B$ for $p \in \mathbb{Z}$. By @prop:chcx-truncation the quotient $B_p/B_{p+1}$ is quasi-isomorphic to $H^{-p}(B)[p]$. So there is a triangle
+The map $B \to \tau^{\geq 0}B$ is a quasi-isomorphism. So we may replace $B$ by $\tau^{\geq 0}B$, which is bounded below, and $\mathbf{R}G(B)$ is defined. Write $T = \mathbf{R}G$ and $B_p = \tau^{\leq -p}B$ for $p \in \mathbb{Z}$. By @prop:chcx-truncation the quotient $B_p/B_{p+1}$ is quasi-isomorphic to $H^{-p}(B)[p]$. So there is a triangle
 $$ B_{p+1} \to B_p \to H^{-p}(B)[p] \to B_{p+1}[1] , $$ {#eq:tdrf-truncation-triangle}
 and it is natural in $B$. Put
 $$ D^{p,q} = H^{p+q}(T(B_p)), \qquad E^{p,q} = H^{p+q}\bigl(T(H^{-p}(B)[p])\bigr) = R^{2p+q}G(H^{-p}(B)) . $$
-*The couple.* The long exact cohomology sequences of $T$ applied to @eq:tdrf-truncation-triangle form an exact couple, with $i$ of bidegree $(-1, 1)$, $j$ of bidegree $(0, 0)$ and $k$ of bidegree $(1, 0)$. By @thm:spsq-derived-couple, used in the abelian category $\mathcal{C}$, it gives pages $E_r$ for $r \geq 1$ with $d_r$ of bidegree $(r, 1-r)$.
+*The couple.* The long exact cohomology sequences of $T$ applied to @eq:tdrf-truncation-triangle form an exact couple, with $i$ of bidegree $(-1, 1)$, $j$ of bidegree $(0, 0)$ and $k$ of bidegree $(1, 0)$. The proof of @thm:spsq-derived-couple works in the abelian category $\mathcal{C}$, with the covers of Chapter 1 in place of elements. So the couple gives pages $E_r$ for $r \geq 1$ with $d_r$ of bidegree $(r, 1-r)$.
 
 *The indices.* Put $E_{r+1}^{a,b} = E_r^{p,q}$ for $p = -b$ and $q = a + 2b$. Then $a = 2p + q$ and $a + b = p + q$, so page $1$ of the couple becomes $R^aG(H^b(B))$ on page $2$. The differential $d_r$ changes $b = -p$ by $-r$ and $a = 2p + q$ by $r + 1$. This is the rule @eq:spsq-bidegree for page $r + 1$.
 
