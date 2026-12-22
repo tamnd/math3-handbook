@@ -1,0 +1,5 @@
+title: Hilbert-Samuel functions and the dimension theorem
+budget: 34
+concepts: [graded-ring, graded-module, homogeneous-ideal, associated-graded-ring, hilbert-function, hilbert-polynomial, hilbert-series, hilbert-samuel-function, hilbert-samuel-polynomial, ideal-of-definition, system-of-parameters, dimension-theorem-local, local-multiplicity]
+figures: [a7-hsam-opening, a7-hsam-graded, a7-hsam-tangent-cone, a7-hsam-hilbert-plots, a7-hsam-series, a7-hsam-samuel, a7-hsam-three, a7-hsam-parameters, a7-hsam-multiplicity, a7-hsam-map]
+sources: [hilbert1890, krull1938, chevalley1943, samuel1951, serre1965, atiyahmacdonald1969, eisenbud1995, matsumura1986, mathlib2026]
