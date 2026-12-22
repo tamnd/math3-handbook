@@ -1,14 +1,14 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/A10-homological-algebra/00-front/02-a10-are-you-ready.md
-source_hash: "364abe31"
+source_hash: "5a79b840"
 translator: agent
 reviewed_by: ""
 ---
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách dùng từ A6 Môđun và F6 Lý thuyết phạm trù, và từ A3 trong bao đóng của chúng. Bài có 15 câu hỏi. Hãy làm bằng bút chì, không dùng máy tính. Phần lớn mọi người cần khoảng 45 phút. Đáp án ở cuối sách, trong @sec:a10-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của nó nêu tên trước khi bạn đến chương của cuốn sách này cần kỹ năng đó. Các câu 1 đến 4, 10 và 11 cần từ các Chương 1 và 2 trở đi, và các câu 5 đến 7 cần từ Chương 3 trở đi. Các câu 12 đến 14 cần cho các Chương 3 và 4, câu 9 cần cho Chương 5, và câu 15 cần cho Chương 6. Câu 8 trở lại trong các Chương 5 và 13.
+Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của nó nêu tên trước khi bạn đến chương của cuốn sách này cần kỹ năng đó. Các câu 1 đến 4, 8 và 10 đến 12 cần từ các Chương 1 và 2 trở đi, và các câu 5 đến 7 cần từ Chương 3 trở đi. Các câu 13 và 14 cần cho các Chương 3 và 4, câu 9 cần cho Chương 5, và câu 15 cần cho Chương 6. Câu 8 trở lại trong các Chương 5 và 13.
 
 ## Dãy khớp và phức
 

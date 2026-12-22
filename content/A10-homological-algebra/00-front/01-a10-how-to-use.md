@@ -8,7 +8,7 @@ $$0 \to \mathbb{Z} \xrightarrow{\;2\;} \mathbb{Z} \to \mathbb{Z}/2 \to 0.$$
 
 The action goes to each term. Now keep only the elements that do not move. In $\mathbb{Z}$ this is the element 0, and in $\mathbb{Z}/2$ both elements stay. So the sequence of the fixed elements is $0 \to 0 \to 0 \to \mathbb{Z}/2 \to 0$, and it is not exact. The class of 1 is fixed, and it does not come from a fixed integer. One element is lost.
 
-Homological algebra finds the place where such an element goes. In this example the place is a group $H^1$ with two elements. After it come the groups $H^2, H^3, H^4, \dots$, which are $0, \mathbb{Z}/2, 0, \dots$ with period 2. Together they repair the sequence: it becomes a long sequence that is exact at every term.
+Homological algebra finds the place where such an element goes. In this example the place is a group $H^1$ with two elements, made from $\mathbb{Z}$ with this action. After it come the groups $H^2, H^3, H^4, \dots$, which are $0, \mathbb{Z}/2, 0, \dots$ with period 2. The term $\mathbb{Z}/2$ has such groups too. Together they repair the sequence: it becomes a long sequence that is exact at every term.
 
 Such groups are built from other groups of the same kind. Let the symmetric group $S_3$ act on $\mathbb{Z}$ so that nothing moves. Its groups $H^0, H^1, H^2, \dots$ are
 
@@ -17,7 +17,7 @@ $$\mathbb{Z},\ 0,\ \mathbb{Z}/2,\ 0,\ \mathbb{Z}/6,\ 0,\ \mathbb{Z}/2,\ 0,\ \mat
 with period 4 from $H^1$ on. Chapter 10 finds this list from the two smaller groups $C_3$ and $S_3/C_3$, by a spectral sequence. @fig:a10-chapter-graph shows the thirteen chapters of the book in four parts and how they depend on each other.
 
 ::: figure fig:a10-chapter-graph {fig=a10-front-chapter-graph width=0.95}
-The thirteen chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1 to 6 and 8 to 10 hold the proof and the uses of the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. A chapter often uses only a few sections of a chapter that it uses, and the reading paths below take this into account. Only the arrows that no other path of arrows gives are drawn.
+The thirteen chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1 to 6 and 8 to 10 hold the proof and the uses of the main theorem, the Grothendieck spectral sequence. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. A chapter often uses only a few sections of a chapter that it uses, and the reading paths below take this into account. An arrow is left out when a path of other arrows already gives it.
 :::
 
 ## Why read it
@@ -35,10 +35,10 @@ For a group with a normal subgroup it builds the cohomology of the group from th
 When you finish the book, you can:
 
 - compute the cohomology of a complex, of a cone and of a total complex, with correct signs;
-- resolve a module or a sheaf, and compute derived functors with any acyclic resolution;
+- resolve a module or a sheaf, and compute derived functors with any resolution by objects on which the derived functors vanish;
 - compute $\operatorname{Ext}$ and $\operatorname{Tor}$ over $\mathbb{Z}$, over polynomial rings and over group rings, and read $\operatorname{Ext}^1$ as extensions;
 - prove Hilbert's syzygy theorem, and find the global dimension of a polynomial ring;
-- classify the extensions of a group by an abelian kernel, and compute the cohomology of small groups;
+- classify the extensions of a group with an abelian kernel, and compute the cohomology of small groups;
 - use Lie algebra cohomology and Hochschild cohomology for extensions and deformations;
 - set up a spectral sequence from a filtration or from a double complex, and read its low degrees;
 - prove the Grothendieck spectral sequence, and use it for a normal subgroup and for a continuous map;
@@ -56,7 +56,7 @@ You do not need algebraic topology, Galois theory, algebraic geometry or Lie alg
 - From A3: semidirect products and extensions in Chapter 7, Sylow subgroups in Chapter 5, and free groups with presentations in Chapter 11, all for Chapters 6 and 10.
 - From G1: topological spaces, compactness and the product topology, for sheaves in Chapter 4 and profinite groups in Chapter 6.
 
-The closure of this book also holds A1, A2, A4, F1, F3, N1 and N3, and the school volumes except S22. Take the test @sec:a10-are-you-ready first. It takes about 45 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
+The closure of this book, which is all the books that it needs directly or through other books, also holds A1, A2, A4, F1, F3, N1 and N3, and the school volumes except S22. Take the test @sec:a10-are-you-ready first. It takes about 45 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
 
 ## How a chapter goes
 
@@ -73,7 +73,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, most of them from papers. Every exercise has a solution or a hint at the end of its chapter.
 
-Some theorems are stated without proof, most of them because their proofs need the tools of later books. The theorem of Poincaré, Birkhoff and Witt and Brown's representability theorem are two of them. The text marks each of them and says where to find its proof. Chapters 6, 7 and 10 end with sections whose titles start with "Link". They show where the chapter meets a book outside the closure. These books are A5 Galois Theory and A9 Lie Algebras. No later section of the core text uses a Link section.
+Some theorems are stated without proof, most of them because their proofs need tools that this book does not build. The theorem of Poincaré, Birkhoff and Witt and Brown's representability theorem are two of them. The text marks each of them and says where to find its proof. Chapters 6, 7 and 10 end with sections whose titles start with "Link". They show where the chapter meets a book outside the closure. These books are A5 Galois Theory and A9 Lie Algebras. No later section of the core text uses a Link section.
 
 ## How to read
 
@@ -97,19 +97,19 @@ $\mathcal{A}$ and $\mathcal{B}$ are abelian categories. $A$, $B$, $C$, $M$ and $
 
 $C[n]$ is the complex $C$ moved $n$ steps to the left, so $C[1]^i = C^{i+1}$, and its differential gets the sign $(-1)^n$. $\operatorname{cone}(f)$ is the cone of a morphism of complexes, and $\operatorname{Tot}(C)$ is the total complex of a double complex. $\operatorname{Hom}^\bullet(A, B)$ is the complex of the homomorphisms of all degrees. $\mathsf{Ch}(\mathcal{A})$, $\mathsf{K}(\mathcal{A})$ and $\mathsf{D}(\mathcal{A})$ are the category of complexes, the homotopy category and the derived category. The signs $+$, $-$ and $b$ above them mean complexes that are bounded below, bounded above, and bounded on both sides.
 
-$F$ and $G$ are additive functors. $R^iF$ and $L_iF$ are the derived functors of $F$, and $\mathbf{R}F$ and $\mathbf{L}F$ are the functors between derived categories. $\delta$ is a connecting morphism. $\operatorname{Ext}^i_R(M, N)$ and $\operatorname{Tor}_i^R(M, N)$ are the derived functors of Hom and of the tensor product over the ring $R$. In Chapters 6 and 10, $G$ is also a group. Then $A^G$ and $A_G$ are the invariants and the coinvariants of a $G$-module $A$, and $H^n(G, A)$ and $H_n(G, A)$ are its cohomology and its homology.
+$F$ and $G$ are additive functors. $R^iF$ and $L_iF$ are the derived functors of $F$, and $\mathbf{R}F$ and $\mathbf{L}F$ are the functors between derived categories. $\delta$ is a connecting morphism. $\operatorname{Ext}^i_R(M, N)$ and $\operatorname{Tor}_i^R(M, N)$ are the derived functors of Hom and of the tensor product over the ring $R$. In Chapters 6 and 10, $G$ is also a group. Then $A^G$ and $A_G$ are the invariants and the coinvariants of a $G$-module $A$, and $H^n(G, A)$ and $H_n(G, A)$ are the cohomology and the homology of $G$ with values in $A$.
 
 $\mathcal{F}$ and $\mathcal{G}$ are sheaves of abelian groups, which F6 writes $F$ and $G$. $H^i(X, \mathcal{F})$ is the cohomology of the space $X$ with values in the sheaf, with a comma. In G5 the singular cohomology $H^n(X; G)$ has a semicolon. $\mathfrak{g}$ is a Lie algebra and $U(\mathfrak{g})$ its enveloping algebra. $HH^n(A, M)$ is Hochschild cohomology. $E_r^{p,q}$ is a term on page $r$ of a spectral sequence, with $p$ on the horizontal axis and $q$ on the vertical axis, and $d_r$ is its differential. A reference such as "A6, Section 5.3" points to a section of A6.
 
 ## The four parts
 
-Part I, Chapters 1 to 4, is about complexes and derived functors. Chapter 1 defines complexes, homotopies and quasi-isomorphisms, and fixes the signs. Chapter 2 finds the long exact sequence, and shows that every one comes from a cone. Chapter 3 resolves modules, sheaves and complexes by projective or injective objects. Chapter 4 defines derived functors, characterizes them by a universal property, and uses them for sheaves on the interval and on the circle.
+Part I, Chapters 1 to 4, is about complexes and derived functors. Chapter 1 defines complexes, homotopies and quasi-isomorphisms, and fixes the signs. Chapter 2 finds the long exact sequence of a short exact sequence of complexes, and shows that it is the sequence of a cone. Chapter 3 resolves modules, sheaves and complexes by projective or injective objects. Chapter 4 defines derived functors, characterizes them by a universal property, and uses them for sheaves on the interval and on the circle.
 
 Part II, Chapters 5 to 7, is about the cohomology of rings, groups and algebras. Chapter 5 studies $\operatorname{Ext}$ and $\operatorname{Tor}$, and proves Hilbert's syzygy theorem. Chapter 6 studies the cohomology of groups, and uses it for extensions of groups, for fields and for division algebras. Chapter 7 does the same for Lie algebras and for associative algebras, where the second cohomology group describes deformations.
 
 Part III, Chapters 8 to 10, is about spectral sequences. Chapter 8 explains what a spectral sequence is and how to read one. Chapter 9 builds the spectral sequences of a filtered complex and of a double complex. Chapter 10 proves the milestone, and computes with it for groups, for continuous maps and for open covers.
 
-Part IV, Chapters 11 to 13, is about derived categories. Chapter 11 gives the axioms of a triangulated category, and inverts morphisms by fractions. Chapter 12 builds the derived category, in which a module and its resolutions are the same object. Chapter 13 defines derived functors between derived categories. It ends with two algebras whose module categories differ and whose derived categories are equal.
+Part IV, Chapters 11 to 13, is about derived categories. Chapter 11 gives the axioms of a triangulated category, and inverts morphisms by fractions. Chapter 12 builds the derived category, in which a module and its resolutions are isomorphic. Chapter 13 defines derived functors between derived categories. It ends with two algebras whose module categories are not equivalent and whose derived categories are.
 
 ## Reading paths
 

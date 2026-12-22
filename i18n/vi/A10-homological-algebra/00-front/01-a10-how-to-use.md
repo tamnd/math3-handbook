@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A10-homological-algebra/00-front/01-a10-how-to-use.md
-source_hash: "c885fb63"
+source_hash: "a406a2d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $$0 \to \mathbb{Z} \xrightarrow{\;2\;} \mathbb{Z} \to \mathbb{Z}/2 \to 0.$$
 
 Tác động này đi sang từng số hạng. Bây giờ chỉ giữ lại các phần tử không di chuyển. Trong $\mathbb{Z}$ đó là phần tử 0, còn trong $\mathbb{Z}/2$ cả hai phần tử đều đứng yên. Vậy dãy các phần tử cố định là $0 \to 0 \to 0 \to \mathbb{Z}/2 \to 0$, và nó không khớp. Lớp của 1 được giữ cố định, và nó không đến từ một số nguyên cố định nào. Một phần tử bị mất.
 
-Đại số đồng điều tìm ra nơi mà một phần tử như vậy đi đến. Trong ví dụ này, nơi đó là một nhóm $H^1$ có hai phần tử. Sau nó là các nhóm $H^2, H^3, H^4, \dots$, lần lượt là $0, \mathbb{Z}/2, 0, \dots$ với chu kỳ 2. Cùng nhau, chúng sửa lại dãy: nó trở thành một dãy dài, khớp tại mọi số hạng.
+Đại số đồng điều tìm ra nơi mà một phần tử như vậy đi đến. Trong ví dụ này, nơi đó là một nhóm $H^1$ có hai phần tử, được tạo từ $\mathbb{Z}$ với tác động này. Sau nó là các nhóm $H^2, H^3, H^4, \dots$, lần lượt là $0, \mathbb{Z}/2, 0, \dots$ với chu kỳ 2. Số hạng $\mathbb{Z}/2$ cũng có các nhóm như vậy. Cùng nhau, chúng sửa lại dãy: nó trở thành một dãy dài, khớp tại mọi số hạng.
 
 Những nhóm như vậy được dựng từ các nhóm khác cùng loại. Cho nhóm đối xứng $S_3$ tác động lên $\mathbb{Z}$ sao cho không gì di chuyển. Các nhóm $H^0, H^1, H^2, \dots$ của nó là
 
@@ -21,7 +21,7 @@ $$\mathbb{Z},\ 0,\ \mathbb{Z}/2,\ 0,\ \mathbb{Z}/6,\ 0,\ \mathbb{Z}/2,\ 0,\ \mat
 với chu kỳ 4 kể từ $H^1$. Chương 10 tìm danh sách này từ hai nhóm nhỏ hơn $C_3$ và $S_3/C_3$, bằng một dãy phổ. @fig:a10-chapter-graph cho thấy mười ba chương của cuốn sách trong bốn phần và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:a10-chapter-graph {fig=a10-front-chapter-graph width=0.95}
-Mười ba chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Các Chương 1 đến 6 và 8 đến 10, được tô nền, chứa chứng minh và các ứng dụng của cột mốc. Một mũi tên từ một chương đến một chương khác cho biết chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng các chương mà từ đó có một đường các mũi tên đi đến nó. Một chương thường chỉ dùng vài mục của một chương mà nó dùng, và các lộ trình đọc dưới đây tính đến điều này. Chỉ những mũi tên mà không đường mũi tên nào khác cho được là được vẽ.
+Mười ba chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Các Chương 1 đến 6 và 8 đến 10, được tô nền, chứa chứng minh và các ứng dụng của định lý chính, dãy phổ Grothendieck. Một mũi tên từ một chương đến một chương khác cho biết chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng các chương mà từ đó có một đường các mũi tên đi đến nó. Một chương thường chỉ dùng vài mục của một chương mà nó dùng, và các lộ trình đọc dưới đây tính đến điều này. Một mũi tên được bỏ đi khi một đường gồm các mũi tên khác đã cho nó.
 :::
 
 ## Vì sao nên đọc
@@ -39,12 +39,12 @@ Với một nhóm có một nhóm con chuẩn tắc, nó dựng đối đồng �
 Khi học xong cuốn sách, bạn có thể:
 
 - tính đối đồng điều của một phức, của một nón và của một phức toàn phần, với dấu đúng;
-- lấy giải thức của một môđun hay một bó, và tính các hàm tử dẫn xuất bằng một giải thức acyclic bất kỳ;
+- lấy giải thức của một môđun hay một bó, và tính các hàm tử dẫn xuất bằng một giải thức bất kỳ gồm các vật mà tại đó các hàm tử dẫn xuất triệt tiêu;
 - tính $\operatorname{Ext}$ và $\operatorname{Tor}$ trên $\mathbb{Z}$, trên các vành đa thức và trên các vành nhóm, và đọc $\operatorname{Ext}^1$ như các mở rộng;
 - chứng minh định lý syzygy của Hilbert, và tìm chiều toàn cục của một vành đa thức;
 - phân loại các mở rộng của một nhóm với hạt nhân abel, và tính đối đồng điều của các nhóm nhỏ;
 - dùng đối đồng điều của đại số Lie và đối đồng điều Hochschild cho các mở rộng và các biến dạng;
-- lập một dãy phổ từ một phép lọc hay từ một phức kép, và đọc các bậc thấp của nó;
+- lập một dãy phổ từ một bộ lọc hay từ một phức kép, và đọc các bậc thấp của nó;
 - chứng minh dãy phổ Grothendieck, và dùng nó cho một nhóm con chuẩn tắc và cho một ánh xạ liên tục;
 - làm việc trong một phạm trù tam giác, nhất là với tiên đề bát diện;
 - định nghĩa một phạm trù dẫn xuất, tính các cấu xạ của nó, và hợp thành các hàm tử dẫn xuất ở đó.
@@ -60,7 +60,7 @@ Bạn không cần tôpô đại số, lý thuyết Galois, hình học đại s
 - Từ A3: tích nửa trực tiếp và mở rộng trong Chương 7, nhóm con Sylow trong Chương 5, và nhóm tự do với biểu diễn bằng phần tử sinh và quan hệ trong Chương 11, tất cả dùng cho các Chương 6 và 10.
 - Từ G1: không gian tôpô, tính compact và tôpô tích, dùng cho các bó trong Chương 4 và các nhóm profinite trong Chương 6.
 
-Bao đóng của cuốn sách này cũng chứa A1, A2, A4, F1, F3, N1 và N3, và các tập phổ thông trừ S22. Hãy làm bài kiểm tra @sec:a10-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bao đóng các kiến thức cần có của cuốn sách này, tức mọi cuốn sách mà nó cần trực tiếp hay qua những cuốn khác, còn gồm A1, A2, A4, F1, F3, N1 và N3, và các tập phổ thông trừ S22. Hãy làm bài kiểm tra @sec:a10-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 
@@ -77,7 +77,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một thang bốn bậc. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần chọn một phương pháp hay dùng hai mục cùng nhau. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, phần lớn lấy từ các bài báo. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một số định lý được phát biểu không kèm chứng minh, phần lớn vì chứng minh của chúng cần công cụ của các cuốn sách sau. Định lý Poincaré-Birkhoff-Witt và định lý biểu diễn được của Brown là hai định lý như vậy. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Các Chương 6, 7 và 10 kết thúc bằng những mục có tên bắt đầu bằng “Liên kết”. Các mục đó cho thấy chỗ chương gặp một cuốn sách ngoài bao đóng. Các cuốn sách đó là A5 Lý thuyết Galois và A9 Đại số Lie. Không mục nào về sau của phần chính dùng một mục Liên kết.
+Một số định lý được phát biểu không kèm chứng minh, phần lớn vì chứng minh của chúng cần những công cụ mà cuốn sách này không xây dựng. Định lý Poincaré-Birkhoff-Witt và định lý biểu diễn được của Brown là hai định lý như vậy. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Các Chương 6, 7 và 10 kết thúc bằng những mục có tên bắt đầu bằng “Liên kết”. Các mục đó cho thấy chỗ chương gặp một cuốn sách ngoài bao đóng. Các cuốn sách đó là A5 Lý thuyết Galois và A9 Đại số Lie. Không mục nào về sau của phần chính dùng một mục Liên kết.
 
 ## Cách đọc
 
@@ -107,13 +107,13 @@ $\mathcal{F}$ và $\mathcal{G}$ là các bó nhóm abel, mà F6 viết là $F$ v
 
 ## Bốn phần
 
-Phần I, các Chương 1 đến 4, là về các phức và các hàm tử dẫn xuất. Chương 1 định nghĩa phức, đồng luân và tựa đẳng cấu, và chốt các dấu. Chương 2 tìm ra dãy khớp dài, và cho thấy mọi dãy như vậy đều đến từ một nón. Chương 3 lấy giải thức của môđun, bó và phức bằng các vật xạ ảnh hay nội xạ. Chương 4 định nghĩa các hàm tử dẫn xuất, đặc trưng chúng bằng một tính chất phổ dụng, và dùng chúng cho các bó trên đoạn thẳng và trên đường tròn.
+Phần I, các Chương 1 đến 4, là về các phức và các hàm tử dẫn xuất. Chương 1 định nghĩa phức, đồng luân và tựa đẳng cấu, và chốt các dấu. Chương 2 tìm ra dãy khớp dài của một dãy khớp ngắn các phức, và cho thấy nó là dãy của một nón. Chương 3 lấy giải thức của môđun, bó và phức bằng các vật xạ ảnh hay nội xạ. Chương 4 định nghĩa các hàm tử dẫn xuất, đặc trưng chúng bằng một tính chất phổ dụng, và dùng chúng cho các bó trên đoạn thẳng và trên đường tròn.
 
 Phần II, các Chương 5 đến 7, là về đối đồng điều của vành, nhóm và đại số. Chương 5 nghiên cứu $\operatorname{Ext}$ và $\operatorname{Tor}$, và chứng minh định lý syzygy của Hilbert. Chương 6 nghiên cứu đối đồng điều của nhóm, và dùng nó cho các mở rộng của nhóm, cho các trường và cho các đại số chia. Chương 7 làm điều tương tự cho đại số Lie và cho đại số kết hợp, nơi nhóm đối đồng điều thứ hai mô tả các biến dạng.
 
 Phần III, các Chương 8 đến 10, là về các dãy phổ. Chương 8 giải thích một dãy phổ là gì và cách đọc nó. Chương 9 dựng các dãy phổ của một phức có lọc và của một phức kép. Chương 10 chứng minh cột mốc, và tính toán với nó cho nhóm, cho ánh xạ liên tục và cho phủ mở.
 
-Phần IV, các Chương 11 đến 13, là về các phạm trù dẫn xuất. Chương 11 đưa ra các tiên đề của một phạm trù tam giác, và nghịch đảo các cấu xạ bằng các phân thức. Chương 12 dựng phạm trù dẫn xuất, trong đó một môđun và các giải thức của nó là cùng một vật. Chương 13 định nghĩa các hàm tử dẫn xuất giữa các phạm trù dẫn xuất. Nó kết thúc với hai đại số có phạm trù môđun khác nhau và có phạm trù dẫn xuất như nhau.
+Phần IV, các Chương 11 đến 13, là về các phạm trù dẫn xuất. Chương 11 đưa ra các tiên đề của một phạm trù tam giác, và nghịch đảo các cấu xạ bằng các phân thức. Chương 12 dựng phạm trù dẫn xuất, trong đó một môđun và các giải thức của nó đẳng cấu với nhau. Chương 13 định nghĩa các hàm tử dẫn xuất giữa các phạm trù dẫn xuất. Nó kết thúc với hai đại số có phạm trù môđun không tương đương nhưng có phạm trù dẫn xuất tương đương.
 
 ## Các lộ trình đọc
 

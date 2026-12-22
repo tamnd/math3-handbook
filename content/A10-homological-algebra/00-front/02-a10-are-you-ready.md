@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from A6 Modules and F6 Category Theory, and from A3 in their closure. It has 15 questions. Do them with a pencil and no computer. Most people need about 45 minutes. The answers are at the back of the book, in @sec:a10-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 to 4, 10 and 11 are needed from Chapters 1 and 2 on, and Questions 5 to 7 from Chapter 3 on. Questions 12 to 14 are needed for Chapters 3 and 4, Question 9 for Chapter 5, and Question 15 for Chapter 6. Question 8 comes back in Chapters 5 and 13.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 to 4, 8 and 10 to 12 are needed from Chapters 1 and 2 on, and Questions 5 to 7 from Chapter 3 on. Questions 13 and 14 are needed for Chapters 3 and 4, Question 9 for Chapter 5, and Question 15 for Chapter 6. Question 8 comes back in Chapters 5 and 13.
 
 ## Exact sequences and complexes
 
