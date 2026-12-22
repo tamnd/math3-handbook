@@ -37,7 +37,7 @@ Let $F \subseteq K$ be closed. Then $\theta(F \cap X_1) = \bigcup_n \theta(F \ca
 
 By a theorem of Lusin and Souslin, the image of each Borel set under a one-to-one Borel map is a Borel set [@kechris1995]. We do not need this stronger result.
 
-::: proof of prop:mps-koopman
+::: proof (of @prop:mps-koopman)
 1. The inverse $S$ of $T$ on $X'$ keeps $\mu$, so $U_S$ is defined, and $U_T U_S = U_S U_T = 1$. An isometry with an inverse is unitary.
 2. Let $B_1, B_2, \dots$ be a sequence of sets in $\mathcal{B}$ that separates the points of $X$. The operator $U_T$ is onto, so for each $n$ there is a function $f_n$ with $f_n \circ T = 1_{B_n}$ almost everywhere. Let $X_0$ be the set of measure $1$ where all these equations hold. If $x, x' \in X_0$ and $Tx = Tx'$, then $x$ and $x'$ lie in the same sets $B_n$, so $x = x'$. Thus $T$ is one-to-one on $X_0$. By @lem:mps-inverse there is a set $X_1 \subseteq X_0$ of measure $1$ such that $TX_1$ is measurable and $T : X_1 \to TX_1$ has a measurable inverse $S$.
 

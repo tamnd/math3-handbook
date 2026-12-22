@@ -36,7 +36,7 @@ ALT = ("Two graphs of 70 steps, one above the other. In the upper graph the poin
 @figure("n16-mps-opening", size=(FULL * 0.95, 3.0), panels=2, cols=1, share=True, aspect="auto", alt=ALT)
 def opening(upper, lower):
     for c, pts, name in ((upper, FLOAT, "floating point"), (lower, EXACT, "exact")):
-        c.axes(0, N, 0, 1, xlabel="n", ylabel="", xticks=[10, 20, 30, 40, 50, 60, 70], yticks=[0.5, 1],
+        c.axes(0, N + 2.5, 0, 1, xlabel="n", ylabel="", xticks=[10, 20, 30, 40, 50, 60, 70], yticks=[0.5, 1],
                yticklabels=["0.5", "1"], over=0.0)
         c.polyline([(n, float(x)) for n, x in enumerate(pts)], color="light", width=0.6)
         for n, x in enumerate(pts):

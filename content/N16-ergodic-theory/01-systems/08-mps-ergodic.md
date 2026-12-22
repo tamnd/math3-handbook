@@ -2,7 +2,7 @@
 title: Ergodic systems
 ---
 
-The rotation by $\frac13$ moves the set $E = [0, \frac16) \cup [\frac13, \frac12) \cup [\frac23, \frac56)$ onto itself. So a point of $E$ stays in $E$ for ever, and its complement does the same. The system consists of two smaller systems. This section studies the systems that cannot be split in this way.
+The rotation by $\frac13$ moves the set $E = [0, \frac16) \cup [\frac13, \frac12) \cup [\frac23, \frac56)$ onto itself (@fig:mps-ergodic). So a point of $E$ stays in $E$ for ever, and its complement does the same. The system consists of two smaller systems. This section studies the systems that cannot be split in this way.
 
 A set $A \in \mathcal{B}$ is [[invariant-set|invariant]] if $T^{-1}A = A$: a point is in $A$ exactly if its image is in $A$.
 

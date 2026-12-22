@@ -23,7 +23,7 @@ The map $F(x, y) = (x + \alpha, y + x)$ on $\mathbb{T}^2$ is a skew product of a
 :::
 
 ::: figure fig:mps-skew {fig=n16-mps-skew width=0.95}
-The skew product $(x, y) \mapsto (x + \alpha, y + x)$ with $\alpha = \sqrt 2 - 1$. Left: the first $12$ points of the orbit of $(0, 0)$ in their order. Right: the first $1500$ points.
+The skew product $(x, y) \mapsto (x + \alpha, y + x)$ with $\alpha = \sqrt 2 - 1$. Left: the first $12$ points of the orbit of $(0, 0)$ in their order. Right: the first $1200$ points.
 :::
 
 ::: definition def:mps-factor (Factor)

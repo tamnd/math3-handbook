@@ -1,14 +1,14 @@
 """N16, Chapter 1, fig:mps-skew. An orbit of the skew product F(x, y) = (x + alpha, y + x) with alpha = sqrt 2 - 1.
 
-The program asserts the formula F^n(0, 0) = (n alpha, n (n - 1) alpha / 2) modulo 1, and that the first 1500 points
-visit each of the 10 x 10 boxes between 5 and 27 times (the mean is 15).
+The program asserts the formula F^n(0, 0) = (n alpha, n (n - 1) alpha / 2) modulo 1, and that the first 1200 points
+visit each of the 10 x 10 boxes between 4 and 21 times (the mean is 12).
 """
 
 import math
 
 from mhb.figlib import FULL, figure
 
-ALPHA, N, FEW = math.sqrt(2) - 1, 1500, 12
+ALPHA, N, FEW = math.sqrt(2) - 1, 1200, 12
 x = y = 0.0
 ORBIT = []
 for n in range(N):
@@ -20,10 +20,10 @@ COUNT = {}
 for x, y in ORBIT:
     k = (int(10 * x), int(10 * y))
     COUNT[k] = COUNT.get(k, 0) + 1
-assert len(COUNT) == 100 and min(COUNT.values()) >= 5 and max(COUNT.values()) <= 27, (min(COUNT.values()), max(COUNT.values()))
+assert len(COUNT) == 100 and min(COUNT.values()) >= 4 and max(COUNT.values()) <= 21, (min(COUNT.values()), max(COUNT.values()))
 
 ALT = ("Two unit squares. The left one has the first 12 points of the orbit with the numbers 0 to 11. The right one "
-       "has 1500 points, which cover the square evenly.")
+       "has 1200 points, which cover the square evenly.")
 
 
 @figure("n16-mps-skew", size=(FULL * 0.95, 2.5), panels=2, share=True, alt=ALT)

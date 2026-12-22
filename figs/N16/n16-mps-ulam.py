@@ -45,12 +45,12 @@ ALT = ("Three panels with a step curve and a dashed curve with two levels, 1.17 
 @figure("n16-mps-ulam", size=(FULL, 2.0), panels=3, share=True, aspect="auto", alt=ALT)
 def ulams(*cs):
     for c, n in zip(cs, RUNS):
-        c.axes(0, 1, 0, 1.3, xlabel="x", ylabel="", xticks=[1 / PHI, 1], xticklabels=[r"\tfrac1\varphi", "1"],
+        c.axes(0, 1, 0, 1.46, xlabel="x", ylabel="", xticks=[1 / PHI, 1], xticklabels=[r"\tfrac1\varphi", "1"],
                yticks=[0.5, 1], yticklabels=["0.5", "1"], over=0.0)
         pts = [q for i, v in enumerate(RUNS[n]) for q in ((i / n, v), ((i + 1) / n, v))]
         c.polyline(pts, color="accent", width=1.1)
         c.segment((0, A), (1 / PHI, A), color="ink", width=0.8, dash="dashed")
         c.segment((1 / PHI, A), (1 / PHI, B), color="ink", width=0.8, dash="dashed")
         c.segment((1 / PHI, B), (1, B), color="ink", width=0.8, dash="dashed")
-        c.text((0.5, 1.36), f"{n} cells", pos="above", size="scriptsize")
+        c.text((0.5, 1.5), f"{n} cells", pos="above", size="scriptsize")
         c.text((0.03, 0.2), f"error {error(RUNS[n]):.4f}", pos="right", size="scriptsize")

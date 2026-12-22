@@ -16,15 +16,15 @@ Input: a point $x \in [0, 1)$, a length $N$ and a large odd number $q < 2^{63}$.
 // ExactOrbit returns n points of the orbit of a/q under x -> 2x mod 1.
 // It returns the numerators. It needs a < q < 1<<63.
 func ExactOrbit(a, q uint64, n int) []uint64 {
-	orbit := make([]uint64, n)
-	for i := range orbit {
-		orbit[i] = a
-		a *= 2
-		if a >= q {
-			a -= q
-		}
-	}
-	return orbit
+    orbit := make([]uint64, n)
+    for i := range orbit {
+        orbit[i] = a
+        a *= 2
+        if a >= q {
+            a -= q
+        }
+    }
+    return orbit
 }
 ```
 
@@ -54,36 +54,36 @@ If $g$ is constant on each cell with the masses $p_i$, then $pP$ gives the masse
 ```go file=examples/N16/systems/systems.go region=ulam
 // Ulam returns the density of Ulam's method for x -> beta*x mod 1 on n cells.
 func Ulam(beta float64, n, steps int) []float64 {
-	p := make([]float64, n)
-	for i := range p {
-		p[i] = 1 / float64(n)
-	}
-	for ; steps > 0; steps-- {
-		next := make([]float64, n)
-		for i, mass := range p {
-			u, v := beta*float64(i), beta*float64(i+1)
-			for j := math.Floor(u); j < v; j++ {
-				part := math.Min(v, j+1) - math.Max(u, j)
-				next[int(j)%n] += mass * part / beta
-			}
-		}
-		p = next
-	}
-	for i := range p {
-		p[i] *= float64(n)
-	}
-	return p
+    p := make([]float64, n)
+    for i := range p {
+        p[i] = 1 / float64(n)
+    }
+    for ; steps > 0; steps-- {
+        next := make([]float64, n)
+        for i, mass := range p {
+            u, v := beta*float64(i), beta*float64(i+1)
+            for j := math.Floor(u); j < v; j++ {
+                part := math.Min(v, j+1) - math.Max(u, j)
+                next[int(j)%n] += mass * part / beta
+            }
+        }
+        p = next
+    }
+    for i := range p {
+        p[i] *= float64(n)
+    }
+    return p
 }
 ```
 
-For the golden map the exact density is @eq:mps-golden. After $200$ steps the program has these distances in $L^1$ from it:
+For the golden map the exact density is @eq:mps-golden. After $200$ steps the program has these distances in $L^1$ from it (@fig:mps-ulam):
 
 | Cells | 16 | 64 | 256 | 1024 |
 | --- | --- | --- | --- | --- |
 | Error | 0.0297 | 0.0247 | 0.0058 | 0.0013 |
 
 ::: figure fig:mps-ulam {fig=n16-mps-ulam width=1.0}
-Ulam's method for the golden map with $16$, $64$ and $256$ cells (blue) and the exact density (dashed). The largest errors are at the jump $\frac1\varphi$ and at the images of the cell that contains it.
+Ulam's method for the golden map with $16$, $64$ and $256$ cells (solid) and the exact density (dashed). The largest errors are at the jump $\frac1\varphi$ and at the images of the cell that contains it.
 :::
 
 The errors become smaller, but not at a steady rate, since the jump at $\frac1\varphi$ lies at a different place in its cell each time. Li proved that the method converges for piecewise smooth maps with $\lvert T' \rvert > 2$ and one invariant density [@li1976]; @exr:mps-ulam-converges gives the proof. The golden map has the slope $1.618\ldots$, so this theorem does not cover it as it stands.

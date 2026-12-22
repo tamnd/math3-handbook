@@ -46,7 +46,7 @@ ALT = ("Two panels with twelve rows of short bars on the unit interval and one b
 
 @figure("n16-mps-ergodic", size=(FULL * 0.95, 2.7), panels=2, share=True, aspect="auto", alt=ALT)
 def ergodic(left, right):
-    for c, rs, un, name in ((left, RAT, U, r"\alpha = \tfrac13"), (right, IRR, V, r"\alpha = \sqrt2 - 1")):
+    for c, rs, un, name in ((left, RAT, U, r"\alpha = 1/3"), (right, IRR, V, r"\alpha = \sqrt2 - 1")):
         for n, r in enumerate(rs):
             y = ROWS - n
             c.segment((0, y), (1, y), color="light", width=0.6)

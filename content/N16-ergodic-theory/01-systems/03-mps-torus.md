@@ -5,8 +5,7 @@ title: Rotations and toral maps
 The torus $\mathbb{T}^d$ is the cube $[0, 1)^d$ with addition modulo $1$ in each coordinate, and its measure is Lebesgue measure $m$. For $d = 1$ it is the circle $\mathbb{T}$. In this section $A$ is a matrix, and in all others it is a set.
 
 ::: example ex:mps-rotation (Rotations and translations)
-For $\alpha \in \mathbb{R}^d$ the map $R_\alpha x = x + \alpha \bmod 1$ on $\mathbb{T}^d$ is a *translation*, and for $d = 1$ it is the *rotation* by $\alpha$. It keeps $m$. To see this, extend $f \ge 0$ on $\mathbb{T}^d$ to a periodic function on $\mathbb{R}^d$. The integral of such a function is the same over each cube of side $1$. So $\int f(x + \alpha) \, dx = \int f(x) \, dx$ over $[0, 1)^d$.
-The inverse is $R_{-\alpha}$, so the system is invertible.
+For $\alpha \in \mathbb{R}^d$ the map $R_\alpha x = x + \alpha \bmod 1$ on $\mathbb{T}^d$ is a *translation*, and for $d = 1$ it is the *rotation* by $\alpha$. It keeps $m$. To see this, extend $f \ge 0$ on $\mathbb{T}^d$ to a periodic function on $\mathbb{R}^d$. The integral of such a function is the same over each cube of side $1$. So $\int f(x + \alpha) \, dx = \int f(x) \, dx$ over $[0, 1)^d$. The inverse is $R_{-\alpha}$, so the system is invertible.
 :::
 
 A matrix can fold the torus several times over itself, and then this argument is not enough. We use Fourier coefficients. For $k \in \mathbb{Z}^d$ let $e_k(x) = e^{2 \pi i \, k \cdot x}$ on $\mathbb{T}^d$. We call these functions waves. For $k \ne 0$ we have $\int e_k \, dm = 0$, since the integral over a coordinate $x_j$ with $k_j \ne 0$ is $0$.

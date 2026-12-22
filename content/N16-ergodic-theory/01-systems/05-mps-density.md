@@ -48,11 +48,11 @@ $$ a = \frac{5 + 3 \sqrt 5}{10} = 1.1708\ldots , \qquad b = \frac{5 + \sqrt 5}{1
 The first interval has the measure $\frac{a}{\varphi} = b = 0.7236\ldots$. Its length is only $\frac1\varphi = 0.6180\ldots$.
 :::
 
+@fig:mps-densities shows that the histogram of an orbit follows the invariant density. Chapter 3 proves this for almost every orbit. Boole's map $Tx = x - \frac1x$ on the line keeps Lebesgue measure $m$, since $\mathcal{L} 1 = 1$ (@exr:mps-boole).
+
 ::: figure fig:mps-densities {fig=n16-mps-densities width=1.0}
 Three invariant densities (curves) and the histograms of one orbit of $2 \cdot 10^5$ points for each map. Left: the logistic map. Middle: the Gauss map. Right: the golden map.
 :::
-
-@fig:mps-densities shows that the histogram of an orbit follows the invariant density. Chapter 3 proves this for almost every orbit. Boole's map $Tx = x - \frac1x$ on the line keeps Lebesgue measure $m$, since $\mathcal{L} 1 = 1$ (@exr:mps-boole).
 
 ::: check chk:mps-density
 1. Find $\mathcal{L}1$ for the doubling map and for $x \mapsto x^2$ on $(0, 1)$.

@@ -215,7 +215,7 @@ The density decreases in steps from $0$ to $1$. Parry's formula explains the ste
 
 ::: solution exr:mps-lean
 ```lean
-import Mathlib
+import Mathlib.Dynamics.Ergodic.MeasurePreserving
 
 open MeasureTheory
 

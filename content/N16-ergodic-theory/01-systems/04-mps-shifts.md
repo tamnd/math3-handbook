@@ -51,11 +51,11 @@ Let $P$ have the rows $(0.9, 0.1)$ and $(0.5, 0.5)$. The equation $\pi P = \pi$ 
 ```go file=examples/N16/systems/systems.go region=cylinder
 // Cylinder returns the measure of the cylinder [w] of the Markov shift.
 func Cylinder(pi []float64, p [][]float64, w []int) float64 {
-	c := pi[w[0]]
-	for i := 1; i < len(w); i++ {
-		c *= p[w[i-1]][w[i]]
-	}
-	return c
+    c := pi[w[0]]
+    for i := 1; i < len(w); i++ {
+        c *= p[w[i-1]][w[i]]
+    }
+    return c
 }
 ```
 :::

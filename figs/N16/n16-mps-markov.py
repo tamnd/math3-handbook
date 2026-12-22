@@ -72,7 +72,7 @@ def markov(graph, square):
         if w[0] == 0 and w[1] == 0:
             square.label(((x0 + x1) / 2, mid), name, pos="center", size="scriptsize")
         elif w[0] == 0:
-            square.label((x0, mid), name, pos="left", size="scriptsize", gap=3)
+            square.label((x0, mid + (0.015 if w == (0, 1, 1) else 0)), name, pos="left", size="scriptsize", gap=3)
         else:
             square.label((x1, mid), name, pos="right", size="scriptsize", gap=3)
     square.label((s * 5 / 12, 0), r"\tfrac56", pos="below", size="scriptsize")
