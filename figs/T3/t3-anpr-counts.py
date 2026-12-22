@@ -25,16 +25,18 @@ assert all(2370 < v < 2420 for v in count.values())
 END = {a: CURVE[a][-1][1] for a in count}
 ALT = ("Four ragged curves over x from 0 to 100 000, for the classes 1, 3, 5 and 7 modulo 8. The curve of the class 1 is "
        "below the axis almost everywhere. The curves of the other three classes are above it most of the time. "
-       "All heights are between -40 and 40.")
+       "All heights are between -40 and 30.")
 
 
 @figure("t3-anpr-counts", size=(FULL * 0.95, 2.5), aspect="auto", alt=ALT)
 def counts(c):
-    c.axes(0, 100, -40, 40, xlabel=r"x", ylabel="", xticks=[20, 40, 60, 80, 100],
-           xticklabels=[rf"{k}\,000" for k in (20, 40, 60, 80, 100)], yticks=[-40, -20, 0, 20, 40], over=3, zero="")
+    c.axes(0, 100, -40, 30, xlabel=r"x", ylabel="", xticks=[20, 40, 60, 80, 100],
+           xticklabels=[rf"{k}\,000" for k in (20, 40, 60, 80, 100)], yticks=[-40, -20, 0, 20], origin=(0, -40),
+           over=3, zero="")
+    c.construction((0, 0), (100, 0))
     for a, color, dash in LINES:
         c.curve(CURVE[a], color=color, dash=dash, width=1.0)
-        c.label((100.5, END[a]), str(a), pos="right", size="footnotesize", color=color)
+        c.label((100.5, END[a] + {5: -3, 7: 3}.get(a, 0)), str(a), pos="right", size="footnotesize", color=color)
 
 
 print(count, END)

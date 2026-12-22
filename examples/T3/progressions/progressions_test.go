@@ -117,6 +117,11 @@ func TestRaces(t *testing.T) {
 	for _, q := range []int{3, 4, 5, 8} {
 		r := RunRace(*upto, q, Units(q))
 		t.Logf("q = %d: counts %v, primes in the lead %v, ties %d, changes %d", q, r.Count, r.Primes, r.Ties, len(r.Changes))
+		for i, c := range r.Changes {
+			if q == 4 && c.Class == 1 && c.X > million {
+				t.Logf("the class 1 leads from %d, and the class 3 again from %d", c.X, r.Changes[i+1].X)
+			}
+		}
 		if q == 3 && len(r.Changes) != 1 || q == 8 && r.Primes[1] != 0 {
 			t.Errorf("q = %d: %v", q, r.Primes)
 		}

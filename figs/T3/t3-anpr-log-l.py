@@ -32,7 +32,7 @@ print(ALT)
 
 @figure("t3-anpr-log-l", size=(FULL * 0.85, 2.5), aspect="auto", alt=ALT)
 def log_l(c):
-    c.axes(1, 2, -1, 3, xlabel="s", ylabel="", xticks=[1, 1.25, 1.5, 1.75, 2], xticklabels=["1", "1.25", "1.5", "1.75", "2"],
+    c.axes(1, 2, -1, 3.2, xlabel="s", ylabel="", xticks=[1, 1.25, 1.5, 1.75, 2], xticklabels=["1", "1.25", "1.5", "1.75", "2"],
            yticks=[-1, 0, 1, 2, 3], origin=(1, -1), over=0.04, zero="")
     c.construction((1, 0), (2, 0))
     c.curve(list(zip(S0, C0)), color="series1", dash="solid", width=1.2)

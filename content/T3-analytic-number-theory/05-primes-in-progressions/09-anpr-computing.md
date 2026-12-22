@@ -2,8 +2,6 @@
 title: Computing primes by classes
 ---
 
-This section describes the programs behind the tables: a sieve that counts by classes, the record of a race, and the constants $B(q, a)$ to nine digits.
-
 ## Counting
 
 The sieve of Chapter 1 works block by block, so it needs little memory. We only add a counter for each class.
@@ -43,7 +41,7 @@ The number of steps is $O(x \log\log x)$ for the sieve and does not depend on $q
 
 ## The leader
 
-The race of @sec:anpr-races looks at the counts after each prime. A naive program would store all of them. It is enough to keep the last leader.
+The race of @sec:anpr-races looks at the counts after each prime. A naive program would store all of them. It is enough to keep the last leader. The function `RunRace` in the file `race.go` does this.
 
 ::: algorithm alg:anpr-race (All changes of the leader)
 **Input:** an integer $x$, a modulus $q$ and a list of classes modulo $q$.
@@ -58,75 +56,18 @@ The race of @sec:anpr-races looks at the counts after each prime. A naive progra
 **Output:** the list of the pairs $(p, b)$, the number of primes for each leader, and the number of ties.
 :::
 
-```go file=examples/T3/progressions/race.go region=race
-r := Race{Primes: map[int]int{}, Count: map[int]int{}}
-in := make([]bool, q)
-for _, a := range classes {
-    in[a] = true
-}
-last := -1 // the last class that was the only leader
-EachPrime(x, func(p int) {
-    if !in[p%q] {
-        return
-    }
-    r.Count[p%q]++
-    best, first := -1, 0
-    for _, a := range classes {
-        if n := r.Count[a]; n > first {
-            best, first = a, n
-        } else if n == first {
-            best = -1 // a tie
-        }
-    }
-    if best < 0 {
-        r.Ties++
-        return
-    }
-    r.Primes[best]++
-    if best != last {
-        r.Changes, last = append(r.Changes, Lead{p, best}), best
-    }
-})
-return r
-```
-
-For $q = 4$ and $x = 10^6$ the list has 49 entries. It begins with $(3, 3)$, $(26\,861, 1)$, $(26\,879, 3)$, $(616\,841, 1)$ and $(617\,039, 3)$. A pair $(p, b)$ appears only if the leader is a new one. So a tie between two leads of the same class leaves no trace in the list.
+For $q = 4$ and $x = 10^6$ the list has 49 entries. It begins with $(3, 3)$, $(26\,861, 1)$, $(26\,879, 3)$, $(616\,841, 1)$ and $(617\,039, 3)$. A tie between two leads of the same class leaves no trace in it.
 
 ## The constants
 
-By @cor:anpr-mertens we could find $B(q, a)$ from the sum over the primes up to $x$. But the error is of the size $\frac{1}{\log x}$ in the bound, and at $x = 10^5$ the true error is still about $3 \cdot 10^{-4}$. As for the constant of Mertens in @prop:ands-mertens-series, values of L-functions at integers are much better.
+A sum over the primes up to $x = 10^5$ gives $B(q, a)$ only with an error of about $3 \cdot 10^{-4}$. As for the constant of Mertens in @prop:ands-mertens-series, values of L-functions at integers are much better.
 
 Let $\chi \ne \chi_0$, and let $s > 1$. The character $\chi^k$ has the value $\chi(p)^k$ at $p$. By @eq:anpr-log-l
 $$ \sum_{k = 1}^\infty \frac{\mu(k)}{k} \log L(ks, \chi^k) = \sum_p \sum_{n = 1}^\infty \frac{\chi(p)^n}{n\, p^{ns}} \sum_{k \mid n} \mu(k) = \sum_p \frac{\chi(p)}{p^s} . $$ {#eq:anpr-moebius-log}
 The order does not matter, because the double sum converges absolutely, as in the proof of @prop:ands-mertens-series. Now let $s \to 1$. For $k \ge 2$ we have $|\log L(ks, \chi^k)| \le \sum_{n \ge 2} n^{-k} \le 3 \cdot 2^{-k}$, so the terms with $k \ge 2$ converge uniformly. The term with $k = 1$ has a limit by the proof of @prop:anpr-reduction, and we call it $\log L(1, \chi)$. The series $\sum \frac{\chi(p)}{p}$ converges (@exr:anpr-chi-sum), so by @thm:ands-convergence the right side tends to its value. This gives
 $$ \sum_p \frac{\chi(p)}{p} = \sum_{k = 1}^\infty \frac{\mu(k)}{k} \log L(k, \chi^k) . $$ {#eq:anpr-prime-sum}
 
-To make the terms smaller, take the primes $p \le y$ out. Their terms $\frac{\chi(p)}{p}$ are added one by one, and $L(k, \chi^k)$ is divided by their Euler factors. The logarithm of the rest is then about $y^{1 - k}$. The program uses $y = 100$ and $k \le 20$.
-
-```go file=examples/T3/progressions/constants.go region=primesum
-primes := arith.Primes(y)
-mu := arith.SieveBlock(1, kmax, primes).Mu
-var sum complex128
-for _, p := range primes {
-    sum += c.At(p) / complex(float64(p), 0)
-}
-for k := 1; k <= kmax; k++ {
-    if mu[k-1] == 0 {
-        continue
-    }
-    rest := powerL(k, c) // L(k, χ^k) without the factors of the primes up to y
-    for _, p := range primes {
-        if c.Phase(p) >= 0 {
-            u := characters.E(k*c.Phase(p), c.Exponent)
-            rest *= 1 - u*complex(math.Pow(float64(p), -float64(k)), 0)
-        }
-    }
-    sum += complex(float64(mu[k-1])/float64(k), 0) * cmplx.Log(rest)
-}
-return sum
-```
-
-The function `powerL` computes $L(k, \chi^k)$ with Hurwitz zeta functions, and `cmplx.Log` takes the logarithm with the imaginary part in $(-\pi, \pi]$. For $k \ge 2$ this is the right one, since the series is smaller than 1. For $k = 1$ it could differ by a multiple of $2\pi i$, and the test compares with a direct sum over the primes.
+To make the terms smaller, take the primes $p \le y$ out. Their terms $\frac{\chi(p)}{p}$ are added one by one, and $L(k, \chi^k)$ is divided by their Euler factors. The logarithm of the rest is then about $y^{1 - k}$. The program uses $y = 100$ and $k \le 20$. It takes the logarithm with the imaginary part in $(-\pi, \pi]$. For $k \ge 2$ this is the right one, since the series is smaller than 1. For $k = 1$ it could differ by a multiple of $2\pi i$, and the test compares with a direct sum over the primes.
 
 Now add over the characters. By orthogonality, for $\gcd(a, q) = 1$
 $$ B(q, a) = \frac{1}{\varphi(q)} \Big( B - \sum_{p \mid q} \frac1p + \sum_{\chi \ne \chi_0} \overline{\chi(a)} \sum_p \frac{\chi(p)}{p} \Big) . $$ {#eq:anpr-b-formula}
@@ -141,11 +82,11 @@ Here $B = 0.2614972128\ldots$ is the constant of Mertens. It belongs to $\chi_0$
 | 5 | 1 | $-0.20883445$ | 8 | 5 | $-0.00032432$ |
 | 5 | 2 | $0.39609648$ | 8 | 7 | $-0.11408408$ |
 
-The least primes of a class have the greatest influence. The class 2 modulo 5 begins with $\frac12$, and it has the greatest constant of the table. As a check, $B(8, 1) + B(8, 5) = B(4, 1)$.
+The class 2 modulo 5 begins with $\frac12$, and it has the greatest constant of the table. As a check, $B(8, 1) + B(8, 5) = B(4, 1)$.
 
 ## All values at 1
 
-To find $L(1, \chi)$ for all characters modulo $q$, use @alg:anch-l-value at $s = 1$. Its sums for the numbers $\frac aq$ do not depend on $\chi$. So it is enough to compute $\varphi(q)$ of them, and then each $L(1, \chi)$ is one sum with $\varphi(q)$ terms. For $q = 5$ this gives $0.864806 \pm 0.204153 i$ and $0.430409$. Such a list shows $L(1, \chi) \ne 0$ for one $q$. The proof of @thm:anpr-nonvanishing shows it for all.
+To find $L(1, \chi)$ for all characters modulo $q$, use @alg:anch-l-value at $s = 1$. Its sums for the numbers $\frac aq$ do not depend on $\chi$, so it is enough to compute them once. For $q = 5$ this gives $0.864806 \pm 0.204153 i$ and $0.430409$.
 
 ::: check chk:anpr-computing
 1. Why does @alg:anpr-class-count find the prime 2 in the class 2 for $q = 4$, and why is it not in the race?

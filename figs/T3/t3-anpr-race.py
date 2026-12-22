@@ -31,10 +31,12 @@ ALT = ("A ragged curve over x from 0 to one million. It is above the axis nearly
 
 @figure("t3-anpr-race", size=(FULL * 0.95, 2.3), aspect="auto", alt=ALT)
 def race(c):
-    c.axes(0, 1000, -20, 160, xlabel="x", ylabel="", xticks=[200, 400, 600, 800, 1000],
-           xticklabels=[rf"{k}\,000" for k in (200, 400, 600, 800)] + [r"10^6"], yticks=[0, 50, 100, 150], over=25, zero="")
+    c.axes(0, 1000, -30, 160, xlabel="x", ylabel="", xticks=[200, 400, 600, 800, 1000],
+           xticklabels=[rf"{k}\,000" for k in (200, 400, 600, 800)] + [r"10^6"], yticks=[0, 50, 100, 150],
+           origin=(0, -30), over=12, zero="")
+    c.construction((0, 0), (1000, 0))
     c.curve(LINE, color="accent", width=0.7)
     c.point((26.861, -1), color="ink", r=2.1)
     c.point((616.841, -1), color="ink", r=2.1)
-    c.label((26.861, -1), r"26\,861", pos="below right", size="footnotesize", gap=3)
-    c.label((616.841, -1), r"616\,841", pos="below right", size="footnotesize", gap=5, halo=True)
+    c.label((26.861, -1), r"26\,861", pos="below", size="footnotesize", gap=5)
+    c.label((616.841, -1), r"616\,841", pos="below", size="footnotesize", gap=5)

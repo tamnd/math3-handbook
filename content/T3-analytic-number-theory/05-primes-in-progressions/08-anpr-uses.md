@@ -2,7 +2,7 @@
 title: Uses
 ---
 
-Look for a prime $p$ modulo which none of the numbers $-1$, $3$ and $5$ is a square. The first ones are $7$, $43$, $67$, $103$ and $127$. They are all $\equiv 7$ or $43 \pmod{60}$. Reciprocity turns a question about squares modulo $p$ into a question about the class of $p$, and then Dirichlet's theorem gives the primes. @fig:anpr-symbols shows the classes modulo 60.
+Look for a prime $p$ modulo which none of the numbers $-1$, $3$ and $5$ is a square. The first ones are $7$, $43$, $67$, $103$ and $127$. They are all $\equiv 7$ or $43 \pmod{60}$. Reciprocity turns a question about squares modulo $p$ into a question about the class of $p$ (@fig:anpr-symbols).
 
 ## Prescribed symbols
 
@@ -26,7 +26,7 @@ So the condition gives $\big( \frac p\ell \big)$ a fixed value. By @prop:qres-ha
 The 16 units modulo 60, one column for each. The three rows show the symbols of $-1$, $3$ and $5$ for the primes in the class: a filled square for $1$ and an empty one for $-1$. Each of the 8 patterns occurs in two columns.
 :::
 
-In @fig:anpr-symbols the classes 7 and 43 have three empty squares. The classes 1 and 49 have three filled squares. The prime 61 is the first one in these classes, and indeed $11^2 \equiv -1$, $8^2 \equiv 3$ and $26^2 \equiv 5 \pmod{61}$.
+The classes 7 and 43 have three empty squares, and the classes 1 and 49 have three filled ones. The first prime in these last classes is 61, and indeed $11^2 \equiv -1$, $8^2 \equiv 3$ and $26^2 \equiv 5 \pmod{61}$.
 
 ## Squares modulo all primes
 
@@ -46,18 +46,14 @@ Let $p$ be a prime that does not divide $2n$. Let $\varepsilon_0$ be the symbol 
 :::
 
 ::: example ex:anpr-ten (The number 10)
-Here $n = 2 \cdot 5$, and $\big( \frac{10}{p} \big) = 1$ for $p \equiv \pm 1, \pm 3, \pm 9, \pm 13 \pmod{40}$. These are 8 of the 16 units modulo 40. Up to $10^6$ there are $78\,496$ primes other than 2 and 5, and 10 is a square modulo $39\,223$ of them. Half would be $39\,248$. The squares are a little behind, as in a race.
+Here $n = 2 \cdot 5$, and $\big( \frac{10}{p} \big) = 1$ for $p \equiv \pm 1, \pm 3, \pm 9, \pm 13 \pmod{40}$. These are 8 of the 16 units modulo 40. Up to $10^6$ there are $78\,496$ primes other than 2 and 5, and 10 is a square modulo $39\,223$ of them. Half would be $39\,248$.
 :::
 
-For part 1 it is enough to find infinitely many primes with one pattern of signs, and @thm:anpr-dirichlet gives them. The corollary is a first example of a principle that returns often: a statement about one integer follows from statements modulo the primes.
-
-::: example ex:anpr-root (A polynomial with roots modulo every prime)
-For $f(X) = X^2 - n$ the corollary says: if $f$ has a root modulo every prime, then it has a root in $\mathbb{Z}$. For products this is false. The polynomial $(X^2 + 1)(X^2 - 2)(X^2 + 2)$ has a root modulo every prime, because one of the symbols of $-1$, $2$ and $-2$ is $1$ (their product is $\big( \frac{4}{p} \big) = 1$ for odd $p$). But it has no real root except $\pm \sqrt 2$, so it has no rational root. @exr:anpr-local-root asks for the details.
-:::
+For a product of polynomials the corollary is false: $(X^2 + 1)(X^2 - 2)(X^2 + 2)$ has a root modulo every prime, but no rational root (@exr:anpr-local-root).
 
 ## A larger theorem
 
-Take any polynomial $f$ with integer coefficients, for example $X^3 - 2$, and ask for how many primes it splits into linear factors modulo $p$. For $X^2 - n$ the answer depends on the class of $p$ modulo $4n$. For $X^3 - 2$ no modulus $q$ decides it. The theorem of Chebotarev answers the question for every $f$ with the Galois group of $f$, and Dirichlet's theorem is the case of the polynomial $X^q - 1$. The volume A5 proves it.
+Take any polynomial $f$ with integer coefficients, and ask for how many primes it splits into linear factors modulo $p$. For $X^2 - n$ the answer depends on the class of $p$ modulo $4n$, but for $X^3 - 2$ no modulus decides it. The theorem of Chebotarev answers the question for every $f$, and Dirichlet's theorem is the case of the polynomial $X^q - 1$. The volume A5 proves it.
 
 ::: check chk:anpr-uses
 1. Find the least prime $p$ with $\big( \frac{-1}{p} \big) = 1$, $\big( \frac 2p \big) = -1$ and $\big( \frac 3p \big) = -1$.

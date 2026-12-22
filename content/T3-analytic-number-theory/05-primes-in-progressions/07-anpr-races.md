@@ -2,7 +2,7 @@
 title: Races
 ---
 
-Let the primes run in two teams, the class 1 and the class 3 modulo 4. By @thm:anpr-prime-number the ratio of the two counts tends to 1. But who is ahead?
+Let the primes run in two teams, the class 1 and the class 3 modulo 4. In the limit the ratio of the counts is 1. But who is ahead?
 
 | $x$ | $\pi(x; 4, 1)$ | $\pi(x; 4, 3)$ | difference |
 | --- | --- | --- | --- |
@@ -11,23 +11,23 @@ Let the primes run in two teams, the class 1 and the class 3 modulo 4. By @thm:a
 | $10^5$ | 4 783 | 4 808 | 25 |
 | $10^6$ | 39 175 | 39 322 | 147 |
 
-The comparison of the counts $\pi(x; q, a)$ for several classes is a [[prime-number-race|**prime number race**]]. @fig:anpr-race shows this one. The class 3 begins with 3, and it is ahead or level up to $x = 26\,860$.
+The comparison of the counts $\pi(x; q, a)$ for several classes is a [[prime-number-race|**prime number race**]]. @fig:anpr-race shows this one.
 
 ::: figure fig:anpr-race {fig=t3-anpr-race width=0.95}
 The difference $\pi(x; 4, 3) - \pi(x; 4, 1)$ for $x \le 10^6$. Above the axis the class 3 is ahead. The two marks show the first two ranges in which the class 1 leads, at $26\,861$ and from $616\,841$.
 :::
 
 ::: example ex:anpr-race (239 primes)
-We need an exact rule for "ahead". After each odd prime $p \le 10^6$ compare $\pi(p; 4, 1)$ and $\pi(p; 4, 3)$. The class with the greater count is ahead at $p$, and equal counts are a tie. The prime 2 is in no team. There are $78\,497$ odd primes up to $10^6$. The class 3 is ahead at $78\,147$ of them, there are $111$ ties, and the class 1 is ahead at only $239$ primes.
+We need an exact rule for "ahead". After each odd prime $p \le 10^6$ compare $\pi(p; 4, 1)$ and $\pi(p; 4, 3)$. Equal counts are a tie, and the prime 2 is in no team. There are $78\,497$ odd primes up to $10^6$. The class 3 is ahead at $78\,147$ of them, there are $111$ ties, and the class 1 is ahead at only $239$ primes.
 
 The class 1 leads for the first time at $p = 26\,861$, with $1\,473$ primes against $1\,472$. The next prime $26\,863$ is its twin, in the class 3, so this lead lasts for one prime. The next time is at $616\,841$.
 :::
 
-Chebyshev noticed the advantage of the class 3 in 1853, and it has the name Chebyshev's bias. Other moduli show it too. Modulo 3 the class 2 is ahead at every prime from 2 to $10^6$. Modulo 8 the class 1 is never ahead up to $10^6$, and it is the last class at the end. Modulo 5 the classes 2 and 3 share all the leads. The classes that lose are 1 modulo 3, 1 modulo 4, 1 modulo 8, and 1 and 4 modulo 5. These are the classes that contain squares.
+Chebyshev noticed the advantage of the class 3 in 1853, and it has the name Chebyshev's bias. Other moduli show it too. Modulo 3 the class 2 is ahead at every prime from 2 to $10^6$. Modulo 8 the class 1 is never ahead up to $10^6$, and it is the last class at the end. Modulo 5 the classes 2 and 3 share all the leads up to $10^6$. The classes that lose are the ones that contain squares.
 
 ## The squares of primes
 
-The functions $L(s, \chi)$ do not count primes. By @eq:anpr-log-l they count prime powers, and $p^k$ has the weight $\frac1k$. Let
+By @eq:anpr-log-l the functions $L(s, \chi)$ count prime powers, and $p^k$ has the weight $\frac1k$. Let
 $$ \Pi(x; q, a) = \sum_{\substack{p^k \le x \\ p^k \equiv a \, (q)}} \frac1k , \qquad N_q(a) = \text{the number of classes } b \text{ modulo } q \text{ with } b^2 \equiv a . $$ {#eq:anpr-weighted}
 
 ::: proposition prop:anpr-squares (Where the squares of primes are)
@@ -43,7 +43,7 @@ and $\log \sqrt x = \frac12 \log x$. For a fixed $k \ge 3$ there are at most $x^
 
 Modulo 4 we have $N_4(1) = 2$ and $N_4(3) = 0$. So the squares of primes put $\frac{\sqrt x}{\log x}$ more into the class 1, and nothing into the class 3. In general the sum of $N_q(a)$ over the classes is $\varphi(q)$, so the mean is 1. A class of squares has $N_q(a) \ge 2$ for $q \ge 3$, and the other classes have 0.
 
-Why is this a reason for the bias? The formulas of Chapter 7 will write $\Pi(x; q, a)$ with the zeros of the functions $L(s, \chi)$. In these formulas the class 1 and the class 3 play equal parts, apart from terms that change their signs. So one expects that the counts $\Pi(x; 4, 1)$ and $\Pi(x; 4, 3)$ lead in turns. Then $\pi = \Pi - (\text{squares}) - \cdots$ is behind in the class 1 by about $\frac{\sqrt x}{\log x}$. The table compares.
+Why is this a reason for the bias? Chapter 7 will write $\Pi(x; q, a)$ with the zeros of the functions $L(s, \chi)$. There the classes 1 and 3 play equal parts, apart from terms that change their signs. So one expects that $\Pi(x; 4, 1)$ and $\Pi(x; 4, 3)$ lead in turns. Then $\pi(x; 4, 1)$ is behind by about $\frac{\sqrt x}{\log x}$. The table compares.
 
 | $x$ | $\pi(x; 4, 3) - \pi(x; 4, 1)$ | $\frac{\sqrt x}{\log x}$ | $\Pi(x; 4, 3) - \Pi(x; 4, 1)$ |
 | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Why is this a reason for the bias? The formulas of Chapter 7 will write $\Pi(x; 
 | $10^5$ | 25 | $27.5$ | $-8.4$ |
 | $10^6$ | 147 | $72.4$ | $61.3$ |
 
-With the prime powers the difference has both signs. In @fig:anpr-bias the scaled difference of the primes moves around the height 1, and not around 0.
+The last column has both signs. In @fig:anpr-bias the scaled difference of the primes moves around the height 1, and not around 0.
 
 ::: figure fig:anpr-bias {fig=t3-anpr-bias width=0.95}
 The difference $\pi(x; 4, 3) - \pi(x; 4, 1)$ divided by $\frac{\sqrt x}{\log x}$, with a logarithmic axis for $x$. The dashed line at the height 1 is the part of the squares in @prop:anpr-squares.
@@ -81,7 +81,7 @@ So the class 1 is ahead for a positive share of the time, but this share is smal
 | $1000$ | 400 | 13 921 | $1.38$ |
 | $10^4$ | 4 000 | 477 461 | $1.42$ |
 
-Linnik proved in 1944 that $P(q) \le C q^A$ for all $q$, with two absolute constants $A$ and $C$ [@linnik1944]. One can take $A = 5.5$ [@heathbrown1992], and also $A = 5.2$ [@xylouris2009]. The table suggests that the truth is much smaller. Our result @thm:anpr-prime-number gives no bound of this kind, since it does not say from which $x$ on it is useful for a given $q$.
+Linnik proved in 1944 that $P(q) \le C q^A$ for all $q$, with two absolute constants $A$ and $C$ [@linnik1944]. One can take $A = 5.5$ [@heathbrown1992], and also $A = 5.2$ [@xylouris2009]. The table suggests that the truth is much smaller.
 
 ::: check chk:anpr-races
 1. Which classes modulo 12 contain squares of primes above 3? Which class do you expect to be the last one in the race modulo 12?

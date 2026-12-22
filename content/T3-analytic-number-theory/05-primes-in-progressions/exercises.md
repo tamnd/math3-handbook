@@ -7,7 +7,7 @@ Show with Euclid's argument that there are infinitely many primes $p \equiv 5 \p
 :::
 
 ::: exercise exr:anpr-three-square {level=1}
-For which primes $p$ is 3 a square modulo $p$? Find the limit of their share of all primes. Compare it with the counts modulo 12 up to $10^6$, which are $19\,564$, $19\,611$, $19\,667$ and $19\,654$ for the classes 1, 5, 7 and 11.
+For which primes $p$ is 3 a square modulo $p$? Find the limit of their share of all primes. Compare it with the counts of the classes modulo 12 up to $10^6$.
 :::
 
 ::: exercise exr:anpr-last-digits {level=1}
@@ -16,7 +16,7 @@ For which primes $p$ is 3 a square modulo $p$? Find the limit of their share of 
 :::
 
 ::: exercise exr:anpr-detector-eight {level=1}
-Write the function that is 1 for $n \equiv 1 \pmod 8$ and 0 for other $n$ with the four characters modulo 8. Do the same for the class 3. Use the result to write $\sum_{p \equiv 1 \, (8)} p^{-s}$ with four functions $\log L(s, \chi)$ and a bounded term.
+Write the function that is 1 for $n \equiv 1 \pmod 8$ and 0 for other $n$ with the four characters modulo 8. Do the same for the class 3. Then write $\sum_{p \equiv 1 \, (8)} p^{-s}$ with the functions $\log L(s, \chi)$.
 :::
 
 ::: exercise exr:anpr-cyclotomic {level=2}
@@ -77,7 +77,7 @@ How does the error in @thm:anpr-dirichlet depend on $q$? Let $q \ge 3$ and $T_\c
 ::: exercise exr:anpr-first-digits {level=3}
 Let $D$ be the set of the primes whose first decimal digit is $d$, and let $D(x)$ be the number of $p \le x$ in $D$.
 
-1. For $d = 1$ show that $\frac{D(x)}{\pi(x)}$ tends to $\frac59$ along $x = 2 \cdot 10^k$ and to $\frac19$ along $x = 10^k$. So the primes with the first digit 1 have no density.
+1. For $d = 1$ show that $\frac{D(x)}{\pi(x)}$ tends to $\frac59$ along $x = 2 \cdot 10^k$ and to $\frac19$ along $x = 10^k$.
 2. Show that $\frac{1}{\log\log x} \sum_{p \le x,\, p \in D} \frac1p \to \log_{10} \big( 1 + \frac1d \big)$.
 :::
 
@@ -89,8 +89,8 @@ Let $M(x; q, a)$ be the sum of $\mu(n)$ over the $n \le x$ with $n \equiv a \pmo
 Read the memoir of 1837. An English translation is on arXiv with the number 0808.1408.
 
 1. Dirichlet takes a prime modulus first. How does he show $L(1, \chi) \ne 0$ for the real character modulo $p$ if $p = 4k + 3$, and if $p = 4k + 1$? Write both proofs in our notation.
-2. How does he treat the complex characters? Compare with @prop:anpr-complex.
-3. What does he say about real characters for a modulus that is not a prime? Which theorem does he use, and which later work contains it?
+2. How does he treat the complex characters?
+3. What does he say about real characters for a modulus that is not a prime?
 :::
 
 ::: exercise exr:anpr-races {level=2 compute=true}
@@ -110,6 +110,6 @@ Mathlib has Dirichlet's theorem as `Nat.infinite_setOfPred_prime_and_eq_mod`. Pr
 
 ## Talk about it
 
-- Explain to a friend why the complex characters are the easy case. Many people expect the opposite.
+- Explain to a friend why the complex characters are the easy case.
 - A newspaper writes: "The primes prefer the last digits 3 and 7." What is true in this sentence, and what is false?
-- Project: choose a modulus $q$ with several squares, for example 24. Run the race of all classes, scale the differences by $\frac{\sqrt x}{\log x}$, and compare them with @prop:anpr-squares. Which order of the classes do you find most often?
+- Project: choose a modulus $q$ with several squares, for example 24. Run the race of all classes, and compare the scaled differences with @prop:anpr-squares.

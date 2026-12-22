@@ -23,7 +23,7 @@ def at(n, r=None):
     return r * cos(n * pi / 4), r * sin(n * pi / 4)
 
 
-@figure("t3-anpr-opening", size=(FULL * 0.8, FULL * 0.8), alt=ALT)
+@figure("t3-anpr-opening", size=(FULL * 0.67, 3.55), alt=ALT)
 def opening(c):
     for a in range(8):
         c.construction(at(a, 4), at(a, 56))

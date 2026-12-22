@@ -2,17 +2,17 @@
 title: Dirichlet's theorem
 ---
 
-Add $\frac{\log p}{p}$ over the primes of the two classes modulo 4. By Mertens the sum over all primes $p \le x$ is $\log x + O(1)$. So we compare each class with $\frac12 \log x$.
+Add $\frac{\log p}{p}$ over the primes of the two classes modulo 4. By Mertens the sum over all primes $p \le x$ is $\log x + O(1)$.
 
-| $x$ | class 1 | class 3 | class 1, minus $\frac12 \log x$ | class 3, minus $\frac12 \log x$ |
-| --- | --- | --- | --- | --- |
-| $10^2$ | $1.2888$ | $1.7341$ | $-1.0138$ | $-0.5685$ |
-| $10^3$ | $2.3679$ | $2.8950$ | $-1.0860$ | $-0.5589$ |
-| $10^4$ | $3.5061$ | $4.0382$ | $-1.0991$ | $-0.5670$ |
-| $10^5$ | $4.6482$ | $5.1896$ | $-1.1083$ | $-0.5669$ |
-| $10^6$ | $5.7957$ | $6.3413$ | $-1.1120$ | $-0.5665$ |
+| $x$ | class 1, minus $\frac12 \log x$ | class 3, minus $\frac12 \log x$ |
+| --- | --- | --- |
+| $10^2$ | $-1.0138$ | $-0.5685$ |
+| $10^3$ | $-1.0860$ | $-0.5589$ |
+| $10^4$ | $-1.0991$ | $-0.5670$ |
+| $10^5$ | $-1.1083$ | $-0.5669$ |
+| $10^6$ | $-1.1120$ | $-0.5665$ |
 
-The last two columns stay bounded. So each class gets half of $\log x$, and the classes differ only by a constant. In @fig:anpr-mertens the two sums are two parallel lines. The theorem says that this holds for every modulus.
+The columns stay bounded. So each class gets half of $\log x$, and in @fig:anpr-mertens the two sums are close to two parallel lines. The theorem says that this holds for every modulus.
 
 ::: figure fig:anpr-mertens {fig=t3-anpr-mertens width=0.85}
 The sum of $\frac{\log p}{p}$ over the primes $p \le x$ in the class 1 (solid) and in the class 3 (dashed) modulo 4, with a logarithmic axis for $x$. The dotted lines have the slope $\frac12$ in $\log x$.
@@ -55,7 +55,7 @@ Write $\log n = \sum_{d \mid n} \Lambda(d)$ and $T(x) = \sum_{d \le x} \frac{\ch
 $$ -\frac{\log 3}{3} \le \sum_{n \le x} \frac{\chi(n) \log n}{n} = L \, T(x) + R , \qquad |R| \le \sum_{d \le x} \frac{\Lambda(d)}{d} \cdot \frac dx = \frac{\psi(x)}{x} \le 4 . $$
 So $|L\, T(x)| \le 4 + \frac{\log 3}{3} < 4.4$, and $|T(x)| \le \frac32 \cdot 4.4 = 6.6$ for every $x \ge 1$.
 
-Let $U(x)$ be the sum of $\frac{\Lambda(n)}{n}$ over the odd $n \le x$. It is $\log x + O(1)$, since the powers of 2 give at most $\log 2$. The sums over the classes 1 and 3 are $\frac12 (U(x) + T(x))$ and $\frac12 (U(x) - T(x))$. Both are $\frac12 \log x + O(1)$, and both tend to infinity. The powers $p^k$ with $k \ge 2$ have a finite sum, so both classes contain infinitely many primes.
+Let $U(x)$ be the sum of $\frac{\Lambda(n)}{n}$ over the odd $n \le x$. It is $\log x + O(1)$, since the powers of 2 give at most $\log 2$. The sums over the classes 1 and 3 are $\frac12 (U(x) \pm T(x))$, so both are $\frac12 \log x + O(1)$. The powers $p^k$ with $k \ge 2$ have a finite sum, so both classes contain infinitely many primes.
 :::
 
 ## The sum of 1/p
@@ -71,10 +71,10 @@ $$ \sum_{\substack{p \le x \\ p \equiv a \, (q)}} \frac1p = \frac{S(x)}{\log x} 
 The last integral converges for $x \to \infty$, and the part above $x$ is $O_q\big( \frac{1}{\log x} \big)$. So @eq:anpr-mertens holds with $B(q, a) = \frac{1 - \log\log 2}{\varphi(q)} + \int_2^\infty \frac{\rho(t)}{t \log^2 t}\, dt$.
 :::
 
-For $q = 4$ the constants are $B(4, 1) = -0.286742\ldots$ and $B(4, 3) = 0.048239\ldots$ (@sec:anpr-computing). The class 3 starts with $\frac13 + \frac17 + \frac1{11}$ and the class 1 with $\frac15 + \frac1{13} + \frac1{17}$, and most of the difference $0.334981\ldots$ comes from these first primes. The sum of all $B(q, a)$ is $B - \sum_{p \mid q} \frac1p$ with the constant $B = 0.261497\ldots$ of Mertens.
+For $q = 4$ the constants are $B(4, 1) = -0.286742\ldots$ and $B(4, 3) = 0.048239\ldots$ (@sec:anpr-computing). The sum of all $B(q, a)$ is $B - \sum_{p \mid q} \frac1p$ with the constant $B = 0.261497\ldots$ of Mertens.
 
 ::: pitfall pit:anpr-rate
-The equation @eq:anpr-dirichlet does not show that the classes have equal shares of the primes up to $x$. A sum over $\frac{\log p}{p}$ gives every range from $y$ to $y^2$ the same weight, and an error $O_q(1)$ can hide a large part of the primes between $\frac x{10}$ and $x$. The next section needs more than the point $s = 1$.
+The equation @eq:anpr-dirichlet does not show that the classes have equal shares of the primes up to $x$. The primes between $\frac x{10}$ and $x$ add only about $\log 10$ to the sum over all classes, so an error $O_q(1)$ can hide them. The next section needs more than the point $s = 1$.
 :::
 
 ::: check chk:anpr-dirichlet
