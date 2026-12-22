@@ -7,7 +7,7 @@ The equation $-\Delta u = f$ says something about the sum $\partial_{11} u + \do
 At a single point they can. On average they cannot. For functions with compact support the integral of $|D^2 u|^2$ is equal to the integral of $(\Delta u)^2$. One number per point, in the sense of $L^2$, controls all second derivatives.
 
 ::: figure fig:edq-opening {fig=n11-edq-opening width=0.95}
-Level lines for $u = (1 - x^2)^2 (1 - y^2)^2$ in the square $(-1, 1)^2$; positive levels are drawn solid, negative ones dashed. (a) $\Delta u$, (b) $\partial_{11} u$, (c) $\partial_{12} u$, (d) $\partial_{22} u$. The integrals of the squares are $53.5$, $20.8$, $5.9$ and $20.8$, and $53.5 = 20.8 + 2 \cdot 5.9 + 20.8$.
+Level lines for $u = (1 - x^2)^2 (1 - y^2)^2$ in the square $(-1, 1)^2$; positive levels are drawn solid, negative ones dashed. The levels are $\pm 0.7$, $\pm 2.1$, $\pm 3.5$ and so on in all four maps. (a) $\Delta u$, (b) $\partial_{11} u$, (c) $\partial_{12} u$, (d) $\partial_{22} u$. The integrals of the squares are $53.5$, $20.8$, $5.9$ and $20.8$, and $53.5 = 20.8 + 2 \cdot 5.9 + 20.8$.
 :::
 
 This chapter turns the identity into a theorem on weak solutions. A weak solution has one derivative, so we may not write down its second derivatives. We replace them by difference quotients, prove a bound that does not depend on the step, and let the step go to $0$. The result is regularity: where the data are smooth, the solution is smooth. At corners of the boundary the theorem fails, and we compute exactly how.

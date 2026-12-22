@@ -29,7 +29,7 @@ $$ f = -\Delta(\eta s) = -\big( \eta'' + \tfrac1r \eta' \big) s - 2 \eta' \, \pa
 and this is $0$ for $r < \frac13$. Near the corner $u = s$.
 :::
 
-The function $s$ is called a **corner singularity**. The proposition gives a counterexample in each polygon with an angle $\omega > \pi$: put $u = \eta s$ at this corner, scaled so that it fits, and $u = 0$ in the rest. The right side is as smooth as possible, and the solution is not in $H^2$. No assumption on $f$ helps, except conditions that remove $s$ from the solution.
+The function $s$ is called a **corner singularity** (@fig:edq-corner). The proposition gives a counterexample in each polygon with an angle $\omega > \pi$: put $u = \eta s$ at this corner, scaled so that it fits, and $u = 0$ in the rest. The right side is as smooth as possible, and the solution is not in $H^2$. No assumption on $f$ helps, except conditions that remove $s$ from the solution.
 
 ::: figure fig:edq-corner {fig=n11-edq-corner width=0.95}
 The corner function. (a) Level lines of $s = r^{2/3} \sin \frac{2\theta}{3}$ at a corner with the angle $\frac{3\pi}{2}$. They crowd at the corner. (b) The size of the gradient, $\alpha r^{\alpha - 1}$, for four angles. For $\omega > \pi$ it is not bounded, for $\omega < \pi$ it is $0$ at the corner.
@@ -44,7 +44,7 @@ The worst angle is $\omega = 2\pi$. Then $U$ is a disc without a radius, and $s 
 One can measure the exponent without a formula for the solution. In the ring $2^{-(j+1)} < r < 2^{-j}$ the energy of $s$ is proportional to $2^{-2\alpha j}$, and the integral of $|D^2 s|^2$ is proportional to $2^{2(1 - \alpha)j}$. So the quotient of two rings gives $\alpha$.
 
 ::: algorithm alg:edq-sector (Rings around a corner)
-Input: a function $u$ on the sector $S_\omega$, the angle $\omega$, and a number of rings. Output: the integrals of $|\nabla u|^2$ and $|D^2 u|^2$ over the rings $2^{-(j+1)} < r < 2^{-j}$. Use central difference quotients with a step proportional to $r$, and the midpoint rule in $r$ and $\theta$.
+Input: a function $u$ on the sector $S_\omega$, the angle $\omega$, and how many rings to use. Output: the integrals of $|\nabla u|^2$ and $|D^2 u|^2$ over the rings $2^{-(j+1)} < r < 2^{-j}$. Use central difference quotients with a step proportional to $r$, and the midpoint rule in $r$ and $\theta$.
 :::
 
 ```go file=examples/N11/regularity/regularity.go region=sector
@@ -89,9 +89,9 @@ There is also a positive theorem. In a polygon the solution for $f \in L^2(U)$ i
 
 ## Convex domains
 
-In a convex polygon all angles are smaller than $\pi$, and all exponents $\alpha$ are larger than $1$. The corners do no harm then. We prove much more: convexity alone is enough, for any shape and any dimension. The proof does not look at the corners. It uses an identity for smooth domains, where the shape of the boundary enters with a sign.
+In a convex polygon all angles are smaller than $\pi$, and all exponents $\alpha$ are larger than $1$ (@fig:edq-convex). The corners do no harm then. We prove much more: convexity is enough, for any shape and any dimension. The proof does not look at the corners. It uses an identity for smooth domains, where the shape of the boundary enters with a sign.
 
-::: figure fig:edq-convex {fig=n11-edq-convex width=0.95}
+::: figure fig:edq-convex {fig=n11-edq-convex width=0.62}
 The exponent $\alpha = \frac\pi\omega$ of the corner function against the angle $\omega$. Above the line $\alpha = 1$ the function is in $H^2$. This is so for the angles smaller than $\pi$, the angles of convex polygons. The points mark the square, the inner corner of the L-shaped domain and the slit.
 :::
 

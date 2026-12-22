@@ -835,6 +835,8 @@ symbols:
         meaning: the Hamiltonian, a function of the slope p
       - scope: T2/07-unit-theorem
         meaning: the hyperplane of the vectors whose coordinates have the sum 0
+      - scope: N11/04-l2-regularity
+        meaning: the sum of the curvatures of the boundary at one of its points
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1028,6 +1030,8 @@ symbols:
         scope: T4/11-congruent-numbers
       - scope: P4/03-harmonic-drift
         meaning: the bounded term of a drift condition
+      - scope: N11/04-l2-regularity
+        meaning: the corner function r^alpha sin(alpha theta) of a sector
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -1182,6 +1186,8 @@ symbols:
         meaning: the expansion of a bipartite expander, with more than alpha c |S| neighbours for each small set S
       - scope: P4/10-brownian-construction
         meaning: the order of the moment in the Kolmogorov-Chentsov condition
+      - scope: N11/04-l2-regularity
+        meaning: the exponent pi/omega of the corner function in a sector with the angle omega
 
   # S22 Chapter 11
 
@@ -8233,6 +8239,8 @@ symbols:
         meaning: the space of the forms of degree d in x, y, z, with 0, as S_d
       - scope: C6/04-filters
         meaning: 'the power spectral density of a wide-sense stationary sequence x, as S_x'
+      - scope: N11/04-l2-regularity
+        meaning: the sector with the angle omega and the radius 1, as S_omega
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -8835,6 +8843,8 @@ symbols:
         meaning: the analysis map of a frame, from a vector f to its coefficients <phi_n, f>
       - scope: C6/07-wavelets
         meaning: the infinite product, the transform of the scaling function
+      - scope: N11/04-l2-regularity
+        meaning: the map that flattens the boundary near one of its points
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -11649,4 +11659,9 @@ symbols:
   - latex: 'H^{-1}(.)'
     meaning: the dual space of H_0^1(U), the bounded linear functionals on it
     concept: negative-sobolev-space
+    volume: N11
+  # N11 Elliptic Equations, Chapter 4
+  - latex: 'D_{.}^{.} .'
+    meaning: the difference quotient of a function in the direction k with the step h, as D_k^h u
+    concept: difference-quotient-sobolev
     volume: N11
