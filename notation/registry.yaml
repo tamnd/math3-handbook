@@ -2429,6 +2429,8 @@ symbols:
         meaning: the Rayleigh quotient R_T(x) = <x, T x> / ||x||^2 of a self-adjoint operator T
       - scope: D5/06-cyclic-codes
         meaning: the ring F_q[x]/(x^n - 1), whose elements are the words of length n, as R_n
+      - scope: P4/08-branching-processes
+        meaning: the basic reproduction number of an epidemic
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -9702,8 +9704,4 @@ symbols:
   - latex: '\hat p_k'
     meaning: the size-biased law k p_k / m of the offspring distribution
     concept: size-biased-law
-    volume: P4
-  - latex: 'R_0'
-    meaning: the basic reproduction number of an epidemic
-    concept: basic-reproduction-number
     volume: P4
