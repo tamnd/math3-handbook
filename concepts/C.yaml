@@ -4452,3 +4452,145 @@
     vi: con lắc Kapitza
   home: C8/04-small-oscillations/07-sosc-parametric
   prerequisites: [parametric-resonance, floquet-multiplier]
+- id: cyclic-coordinate
+  term:
+    en: cyclic coordinate
+    vi: tọa độ cyclic
+  forms:
+    en: [cyclic coordinates, ignorable coordinate]
+  home: C8/05-symmetry-noether/01-symn-opening
+  prerequisites: [lagrangian-system, lagrange-equations]
+- id: tangent-lift
+  term:
+    en: tangent lift
+    vi: nâng tiếp xúc
+  forms:
+    en: [tangent lifts]
+  home: C8/05-symmetry-noether/02-symn-actions
+  prerequisites: [tangent-bundle, differential-of-manifold-map]
+- id: symmetry-lagrangian-system
+  term:
+    en: symmetry of a Lagrangian system
+    vi: đối xứng của hệ Lagrangian
+  forms:
+    en: [symmetries of a Lagrangian system]
+  home: C8/05-symmetry-noether/02-symn-actions
+  prerequisites: [tangent-lift, lagrangian-system, diffeomorphism]
+- id: noether-theorem
+  term:
+    en: Noether's theorem
+    vi: định lý Noether
+  home: C8/05-symmetry-noether/03-symn-noether
+  prerequisites: [symmetry-lagrangian-system, first-integral]
+- id: momentum-map
+  term:
+    en: momentum map
+    vi: ánh xạ động lượng
+  forms:
+    en: [momentum maps]
+  home: C8/05-symmetry-noether/04-symn-momentum-map
+  prerequisites: [noether-theorem, smooth-group-action, lie-algebra-of-group, dual-space]
+- id: routhian
+  term:
+    en: Routh's function
+    vi: hàm Routh
+  forms:
+    en: [Routhian]
+  home: C8/05-symmetry-noether/06-symn-routh
+  prerequisites: [cyclic-coordinate, implicit-function]
+- id: mechanical-similarity
+  term:
+    en: mechanical similarity
+    vi: đồng dạng cơ học
+  home: C8/05-symmetry-noether/07-symn-similarity
+  prerequisites: [conservative-field, lagrange-equations]
+- id: virial-theorem
+  term:
+    en: virial theorem
+    vi: định lý virial
+  home: C8/05-symmetry-noether/07-symn-similarity
+  prerequisites: [mechanical-similarity, angular-momentum]
+- id: rigid-body
+  term:
+    en: rigid body
+    vi: vật rắn
+  forms:
+    en: [rigid bodies]
+  home: C8/06-rigid-bodies/01-rigb-opening
+  prerequisites: [special-orthogonal-group, centre-of-mass]
+- id: body-frame
+  term:
+    en: body frame
+    vi: hệ quy chiếu gắn với vật
+  forms:
+    en: [body frames]
+  home: C8/06-rigid-bodies/01-rigb-opening
+  prerequisites: [rigid-body, orthonormal-basis]
+- id: space-frame
+  term:
+    en: space frame
+    vi: hệ quy chiếu không gian
+  forms:
+    en: [space frames]
+  home: C8/06-rigid-bodies/01-rigb-opening
+  prerequisites: [rigid-body, orthonormal-basis]
+- id: euler-angles
+  term:
+    en: Euler angles
+    vi: góc Euler
+  forms:
+    en: [Euler angle]
+  home: C8/06-rigid-bodies/01-rigb-opening
+  prerequisites: [special-orthogonal-group, body-frame, space-frame]
+- id: angular-velocity
+  term:
+    en: angular velocity
+    vi: vận tốc góc
+  forms:
+    en: [angular velocities]
+  home: C8/06-rigid-bodies/02-rigb-angular-velocity
+  prerequisites: [special-orthogonal-group, cross-product, body-frame, space-frame]
+- id: inertia-tensor
+  term:
+    en: inertia tensor
+    vi: tenxơ quán tính
+  forms:
+    en: [inertia tensors]
+  home: C8/06-rigid-bodies/03-rigb-inertia
+  prerequisites: [angular-velocity, moment-of-inertia]
+- id: principal-moments-of-inertia
+  term:
+    en: principal moment of inertia
+    vi: mômen quán tính chính
+  forms:
+    en: [principal moments of inertia, principal moments]
+  home: C8/06-rigid-bodies/03-rigb-inertia
+  prerequisites: [inertia-tensor, principal-axes]
+- id: euler-equations-rigid-body
+  term:
+    en: Euler's equations of a rigid body
+    vi: phương trình Euler của vật rắn
+  home: C8/06-rigid-bodies/04-rigb-euler
+  prerequisites: [inertia-tensor, angular-velocity, angular-momentum]
+- id: euler-poinsot-motion
+  term:
+    en: Euler-Poinsot motion
+    vi: chuyển động Euler-Poinsot
+  home: C8/06-rigid-bodies/05-rigb-euler-poinsot
+  prerequisites: [euler-equations-rigid-body]
+- id: polhode
+  term:
+    en: polhode
+    vi: đường polhode
+  forms:
+    en: [polhodes]
+  home: C8/06-rigid-bodies/05-rigb-euler-poinsot
+  prerequisites: [euler-equations-rigid-body]
+- id: heavy-top
+  term:
+    en: heavy top
+    vi: con quay nặng
+  forms:
+    en: [heavy tops, Lagrange top, Lagrange tops]
+  home: C8/06-rigid-bodies/07-rigb-top
+  prerequisites: [rigid-body, principal-moments-of-inertia]

@@ -1,0 +1,5 @@
+title: Symmetry and Noether's theorem
+budget: 32
+concepts: [cyclic-coordinate, tangent-lift, symmetry-lagrangian-system, noether-theorem, momentum-map, routhian, mechanical-similarity, virial-theorem]
+figures: [c8-symn-opening, c8-symn-cyclic, c8-symn-tangent-lift, c8-symn-noether, c8-symn-three-body, c8-symn-spherical-pendulum, c8-symn-reduced, c8-symn-similarity, c8-symn-virial, c8-symn-same-axis]
+sources: [noether1918, lie1888, jacobi1836, arnold1989, marsdenratiu1999, josesaletan1998, landau1976]
