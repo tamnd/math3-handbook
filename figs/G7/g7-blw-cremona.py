@@ -30,7 +30,7 @@ ALT = ("Left: a triangle with the corners p_1, p_2 and p_3. Middle: a hexagon wi
 @figure("g7-blw-cremona", size=(FULL, 2.3), alt=ALT)
 def cremona(c):
     D, T, H = 3.55, 1.0, 1.0
-    for x, turn, corner, side, other in ((-D, 0, "series2", "accent", "L"), (D, 180, "accent", "series2", "E")):
+    for x, turn, corner, side, other in ((-D, 0, "series2", "series1", "L"), (D, 180, "series1", "series2", "E")):
         o = np.array([x, -0.0])
         P = [o + T * unit(a + turn) for a in (210, 330, 90)]
         for i in range(3):
@@ -41,7 +41,7 @@ def cremona(c):
     V = [H * unit(60 * i) for i in range(6)]
     for i, (name, cl) in enumerate(SIDES):
         p, q = V[i], V[(i + 1) % 6]
-        col = "accent" if name[0] == "L" else "series2"
+        col = "series1" if name[0] == "L" else "series2"
         c.segment(tuple(p), tuple(q), color=col, width=1.6)
         a = 30 + 60 * i
         c.label(tuple((p + q) / 2), name, pos=a + 180, color=col, gap=3)

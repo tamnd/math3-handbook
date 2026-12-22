@@ -23,9 +23,9 @@ def opening(a, b):
     b.axes(-1.3, 1.45, -1.9, 1.9, ylabel="y_1", xticks=(), yticks=(), zero="")
     for c in (1, -1):
         a.segment((-0.95, -0.95 * c), (0.95, 0.95 * c), color="series2" if c > 0 else "series3", dash="dashed", width=0.6)
-    a.path(np.column_stack([X, Y]), color="accent", width=style.CURVE)
+    a.path(np.column_stack([X, Y]), color="series1", width=style.CURVE)
     a.point((0, 0), color="ink", r=2.2)
-    b.path(np.column_stack([X, s]), color="accent", width=style.CURVE)
+    b.path(np.column_stack([X, s]), color="series1", width=style.CURVE)
     b.point((0, 1), "1", pos="above left", color="series2", r=2.2)
     b.point((0, -1), "-1", pos="below left", color="series3", r=2.2)
     a.caption = "$y^2 = x^3 + x^2$"

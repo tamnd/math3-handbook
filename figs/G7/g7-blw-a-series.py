@@ -29,7 +29,7 @@ def series(*cs):
             c.segment((0, -1.5), (0, 1.5), color="series2", width=1.4)
             c.label((0, -1.2), "E", pos="right", color="series2", size="footnotesize")
         for s in (1, -1):
-            c.path(np.column_stack([x, s * x**(3 - i)]), color="accent" if s > 0 else "ink", width=style.CURVE)
+            c.path(np.column_stack([x, s * x**(3 - i)]), color="series1" if s > 0 else "ink", width=style.CURVE)
         for p in ([(0, 0)] if i < 3 else [(0, 1), (0, -1)]):
             c.point(p, color="ink", r=2.0)
         c.caption = f"${NAMES[i]}$"

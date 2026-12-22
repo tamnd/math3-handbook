@@ -25,7 +25,7 @@ def charts(a, b, c):
     for cv in (a, b, c):
         cv.view(-R, R, -R, R)
     for m in SLOPES + [F(0), None]:
-        kw = {"color": "series1", "width": 1.6} if m == 2 else {"color": "accent", "width": style.VECTOR}
+        kw = {"color": "series3", "width": 1.6} if m == 2 else {"color": "series1", "width": style.VECTOR}
         if m is None:
             a.segment((0, -R), (0, R), **kw)
         else:

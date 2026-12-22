@@ -23,8 +23,8 @@ def cusp(a, b):
     b.axes(-0.7, 1.6, -1.6, 1.6, ylabel="y_1", xticks=(), yticks=(), zero="")
     b.segment((0, -1.6), (0, 1.6), color="series2", width=1.6)
     b.label((0, -1.3), "E", pos="left", color="series2", gap=4)
-    a.path(np.column_stack([x, y]), color="accent", width=style.CURVE)
-    b.path(np.column_stack([x, t]), color="accent", width=style.CURVE)
+    a.path(np.column_stack([x, y]), color="series1", width=style.CURVE)
+    b.path(np.column_stack([x, t]), color="series1", width=style.CURVE)
     for c in (a, b):
         c.point((0, 0), color="ink", r=2.2)
     a.caption = "$y^2 = x^3$"

@@ -4,7 +4,7 @@ At both singular points the curve has one branch v^a = u^b with coprime a < b. A
 exponent is the multiplicity. The program computes the multiplicities in this way, and their sum of m(m - 1)/2.
 """
 
-from mhb.figlib import figure, style
+from mhb.figlib import figure, style, tint
 
 
 def mults(a, b):
@@ -31,6 +31,6 @@ def near(c):
             x = 1.5 * i
             if i:
                 c.segment((x - 1.5 + r, y), (x - r, y), color="ink", width=style.VECTOR)
-            c.circle((x, y), r, color="accent", fill=None if m == 1 else "accent!18", width=style.VECTOR)
+            c.circle((x, y), r, color="series1", fill=None if m == 1 else tint("series1", 0.85), width=style.VECTOR)
             c.label((x, y), str(m), pos="center")
             c.label((x, y + r), str(m * (m - 1) // 2), pos="above", color="series2", gap=3)

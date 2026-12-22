@@ -31,13 +31,13 @@ ALT = ("A surface like a winding staircase over a round disc. Each step is a lin
 def surface(cv):
     for t0, t1 in zip(ANG, ANG[1:]):
         for s in (1, -1):
-            cv.polygon3([pt(0, t0), pt(s, t0), pt(s, t1), pt(0, t1)], fill="accent", k=0.72, opacity=0.8, edge=None)
-            cv.segment3(pt(s, t0), pt(s, t1), color="accent", width=0.8)
+            cv.polygon3([pt(0, t0), pt(s, t0), pt(s, t1), pt(0, t1)], fill="series1", k=0.72, opacity=0.8, edge=None)
+            cv.segment3(pt(s, t0), pt(s, t1), color="series1", width=0.8)
     for k, t in enumerate(ANG):
         end = k in (0, N)
         if k % 2 == 0:
             for s in (1, -1):
-                cv.segment3(pt(0, t), pt(s, t), color="ink" if end else "accent", width=1.1 if end else 0.5)
+                cv.segment3(pt(0, t), pt(s, t), color="ink" if end else "series1", width=1.1 if end else 0.5)
     for t0, t1 in zip(ANG, ANG[1:]):
         cv.segment3(pt(0, t0), pt(0, t1), color="series2", width=2.0)
     ring = [np.array([np.cos(a), np.sin(a), FLOOR]) for a in np.linspace(0, 2 * np.pi, 73)]

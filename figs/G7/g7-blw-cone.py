@@ -29,11 +29,11 @@ def cone(l, r):
     for cv, pt in ((l, cone_pt), (r, tube_pt)):
         for i, (a, b) in enumerate(zip(ANG, ANG[1:])):
             for s in (1, -1):
-                cv.polygon3([pt(a, 0), pt(a, s), pt(b, s), pt(b, 0)][0 if cv is r else 1:], fill="accent", k=0.75,
+                cv.polygon3([pt(a, 0), pt(a, s), pt(b, s), pt(b, 0)][0 if cv is r else 1:], fill="series1", k=0.75,
                             opacity=0.75, edge=None)
-                cv.segment3(pt(a, s), pt(b, s), color="accent", width=0.8)
+                cv.segment3(pt(a, s), pt(b, s), color="series1", width=0.8)
                 if i % 4 == 0:
-                    cv.segment3(pt(a, 0), pt(a, s), color="accent", width=0.6)
+                    cv.segment3(pt(a, 0), pt(a, s), color="series1", width=0.6)
             if cv is r:
                 cv.segment3(pt(a, 0), pt(b, 0), color="series2", width=2.0)
     l.point((0, 0, 0), color="ink", r=2.2)

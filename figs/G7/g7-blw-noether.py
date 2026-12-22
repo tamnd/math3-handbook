@@ -32,7 +32,7 @@ def noether(*cs):
             c.segment((0, -B), (0, B), color="series2", width=1.6)
         if i == 2:
             c.segment((-B, 0), (B, 0), color="series2", width=1.6)
-        for k, col in ((1, "accent"), (2, "ink")):
+        for k, col in ((1, "series1"), (2, "ink")):
             c.path(np.column_stack(CURVES[k][i]), color=col, width=style.CURVE)
         c.point((0, 0), color="ink", r=2.2)
         c.label((0, 0), name, pos="left" if i < 2 else 157, gap=5)
