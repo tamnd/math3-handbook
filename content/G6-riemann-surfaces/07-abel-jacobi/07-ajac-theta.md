@@ -38,7 +38,7 @@ Output: the sum over $|n_i| \leq N$, and a bound for its distance from $\theta(z
 
 For $Z = i$, $z = 0$ and $N = 3$ the function `Theta` of the package `periodmatrix` gives
 $$ \theta(0, i) = 1 + 2 e^{-\pi} + 2 e^{-4\pi} + 2 e^{-9\pi} + \cdots = 1.0864348112\ldots $$ {#eq:ajac-theta-value}
-with a bound below $10^{-21}$ for the terms that are left out. It is a known value of theta that this number is $\pi^{1/4}/\Gamma(3/4)$, and the test of the package compares the two numbers.
+with a bound below $10^{-21}$ for the terms that are left out. The exact value is $\pi^{1/4}/\Gamma(3/4)$. We do not prove this, but the test of the package compares the two numbers.
 
 ## The behaviour under the lattice
 

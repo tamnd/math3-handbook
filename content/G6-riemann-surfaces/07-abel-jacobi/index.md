@@ -2,7 +2,7 @@
 title: The Abel-Jacobi theorem
 ---
 
-On a torus $\mathbb{C}/\Lambda$ the differential $dz$ has no zero, and its integral from a base point to $p$ gives back the point $p$ itself, up to a period. @fig:ajac-opening shows this. A surface of genus $g$ has $g$ independent holomorphic differentials. We integrate all of them at once. The result is a vector in $\mathbb{C}^g$, defined up to a lattice of periods, and so a map from the surface to a torus of complex dimension $g$, the Jacobian of the surface. This map answers the question that Chapter 5 left open: which divisors of degree $0$ are divisors of functions?
+On a torus $\mathbb{C}/\Lambda$ the differential $dz$ has no zero, and its integral from a base point to $p$ gives back the point $p$ itself, up to a period. @fig:ajac-opening shows this. A surface of genus $g$ has $g$ independent holomorphic differentials. We integrate all of them at once. The result is a vector in $\mathbb{C}^g$, defined up to a lattice of periods, and so a map from the surface to a torus of complex dimension $g$, the Jacobian of the surface. This map tells us which divisors of degree $0$ are divisors of functions. Chapter 5 left this question open for $g \geq 2$.
 
 ::: figure fig:ajac-opening {fig=g6-ajac-opening width=1}
 The integral of $dz$ on the torus $\mathbb{C}/(\mathbb{Z} + \tau\mathbb{Z})$. (a) Two paths from $p_0$ to $p$ on the torus. The solid path is short. The dashed path goes once around the torus before it reaches $p$. (b) The lifts of the paths to the plane end at two points that differ by the period $1$. So $\int_{p_0}^p dz$ is defined up to a period, and modulo $\Lambda$ it is $p - p_0$.

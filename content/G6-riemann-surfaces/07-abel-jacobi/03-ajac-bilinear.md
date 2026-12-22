@@ -96,7 +96,7 @@ $$ \int_{c_k} \frac{x^{j-1} \, dx}{y} = i \int_0^{2\pi} \frac{x^{j-1}}{s_k(x)} \
 The integrand is a holomorphic function of $w = e^{i \varphi}$ in a ring around the unit circle. For such functions the trapezoidal rule with $n$ equal steps has an error that falls geometrically in $n$.
 
 ::: algorithm alg:ajac-periods (Period matrix of $y^2 = h(x)$)
-Input: the distinct roots $e_1, \dots, e_N$ of $h$, with $N = 2g + 1$ or $2g + 2$, numbered as in Section 7.2, and an even number $n$ of nodes.
+Input: the distinct roots $e_1, \dots, e_N$ of $h$, with $N = 2g + 1$ or $2g + 2$, numbered as in Section 7.2, and an even number $n$ of nodes, so large that the choice in step 1 follows the continuous root $s_k$.
 Output: the matrices $\mathcal{A}$ and $\mathcal{B}$ for the differentials $x^{j-1} dx/y$, and $Z$.
 
 1. For $k = 1, \dots, 2g$ compute $x_\nu = m_k + r_k \cos(2\pi\nu/n)$ for $0 \leq \nu < n$, and square roots $s_\nu$ of $q_k(x_\nu)$. Take for $s_\nu$ with $\nu \geq 1$ the root that is nearer to $s_{\nu - 1}$.
@@ -108,7 +108,50 @@ Output: the matrices $\mathcal{A}$ and $\mathcal{B}$ for the differentials $x^{j
 
 The function `Circles` of the package `periodmatrix` carries out steps 1 to 3, with $s_0$ at the root $e_{k+1}$ and $s_{n/2}$ at the root $e_k$.
 
-GOLISTING
+```go file=examples/G6/periodmatrix/periodmatrix.go region=circles
+// Circles carries out steps 1 to 3 of the algorithm for y^2 = h(x). The
+// slice e holds the 2g+1 or 2g+2 distinct roots of h, in the order of the
+// text. Row k of the result holds the integrals of x^j dx/y, 0 <= j < g,
+// along the curve over the segment from e[k] to e[k+1]. The signs are such
+// that neighbours have the intersection number +1. The number n is even.
+func Circles(e []complex128, n int) [][]complex128 {
+    g := (len(e) - 1) / 2
+    c := make([][]complex128, 2*g)
+    var u complex128 // direction of the last curve at its end e[k]
+    for k := range c {
+        m, r := (e[k]+e[k+1])/2, (e[k+1]-e[k])/2
+        x, s := make([]complex128, n), make([]complex128, n)
+        for i := range x {
+            x[i] = m + r*complex(math.Cos(2*math.Pi*float64(i)/float64(n)), 0)
+            q := complex(1, 0)
+            for l, root := range e {
+                if l != k && l != k+1 {
+                    q *= x[i] - root
+                }
+            }
+            s[i] = cmplx.Sqrt(q)
+            if i > 0 && cmplx.Abs(s[i]-s[i-1]) > cmplx.Abs(s[i]+s[i-1]) {
+                s[i] = -s[i]
+            }
+        }
+        sign := complex(1, 0)
+        v := -1i * r * s[n/2]
+        if k > 0 && imag(cmplx.Conj(u)*v) < 0 {
+            sign = -1
+        }
+        u = sign * 1i * r * s[0]
+        c[k] = make([]complex128, g)
+        for i := range x {
+            term := sign * complex(0, 2*math.Pi/float64(n)) / s[i]
+            for j := range c[k] {
+                c[k][j] += term
+                term *= x[i]
+            }
+        }
+    }
+    return c
+}
+```
 
 For $y^2 = x^3 - x$ with the roots $-1, 0, 1$ the program finds the periods $5.24411510\ldots$ and $5.24411510\ldots \, i$ of @eq:sdf-agm-period, so $Z = i$. For $y^2 = x^5 - 1$ it agrees with @eq:ajac-fifth-matrix to $10^{-12}$. The sign rule in step 2 matters. With $c_3$ in place of $c_1 + c_3$ as the cycle $a_2$, the same program gives a matrix that is not symmetric.
 
