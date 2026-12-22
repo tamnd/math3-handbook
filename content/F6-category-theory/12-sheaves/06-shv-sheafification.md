@@ -10,6 +10,9 @@ This section turns each presheaf into a sheaf in the best possible way, by the c
 A **sheafification** of a presheaf $F$ on $X$ is a sheaf $F^{\#}$ with a morphism $\eta \colon F \to F^{\#}$ such that each morphism $\varphi \colon F \to G$ to a sheaf $G$ is $\psi \circ \eta$ for exactly one morphism $\psi \colon F^{\#} \to G$.
 :::
 
+::: lean def:shv-sheafification
+:::
+
 Two sheafifications of $F$ are isomorphic by exactly one isomorphism that respects $\eta$, as for every universal property. The étalé space gives one.
 
 ::: theorem thm:shv-sheafification (Sheafification)
@@ -20,6 +23,9 @@ Let $F$ be a presheaf on $X$, let $F^{\#}(U)$ be the set of the continuous secti
 $F^{\#}$ is a sheaf by @prop:shv-continuous. A continuous section $\sigma$ agrees with some $\hat{s}$ near each point $x$, by the proof of @thm:shv-etale-equivalence, so $\eta_x$ is onto. If $\hat{s}$ and $\hat{t}$ have the same germ at $x$, then $[s]_x = \hat{s}(x) = \hat{t}(x) = [t]_x$, so $\eta_x$ is injective.
 
 Let $\varphi \colon F \to G$ with $G$ a sheaf. The maps $\varphi_x$ form a map $\operatorname{Et}(F) \to \operatorname{Et}(G)$ over $X$, which is continuous, since it sends the basic set of $s$ into the basic set of $\varphi_U(s)$. Composing sections with it gives $F^{\#} \to G^{\#}$, and $G^{\#} \cong G$ by @thm:shv-etale-equivalence. This is a morphism $\psi$ with $\psi \circ \eta = \varphi$. If $\psi'$ is another one, then $\psi_x \circ \eta_x = \psi'_x \circ \eta_x$, so $\psi_x = \psi'_x$ for each $x$. So $\psi_U(\sigma)$ and $\psi'_U(\sigma)$ have the same germs, and they are equal by @prop:shv-germs-equal. By @thm:adj-universal-arrows, $F \mapsto F^{\#}$ is a left adjoint of the inclusion.
+:::
+
+::: lean thm:shv-sheafification
 :::
 
 In particular, $\eta$ is an isomorphism exactly when $F$ is a sheaf, and a presheaf and its sheafification have the same stalks.
@@ -92,6 +98,9 @@ On all $29$ topologies on $3$ points, the program finds $|\underline{\{0, 1\}}(U
 Let $x \in X$ and let $A$ be a set. The **skyscraper sheaf** $x_\ast A$ has $x_\ast A(U) = A$ when $x \in U$ and a one-point set when $x \notin U$. Its restriction maps are the identity of $A$ and the maps to a point.
 :::
 
+::: lean def:shv-skyscraper
+:::
+
 It is a sheaf: a cover of an open set $U$ with $x \in U$ has a member $U_i$ that contains $x$. Restriction to $U_i$ is the identity of $A$, so locality holds, and a compatible family glues to its entry there. Its stalk at $y$ is $A$ when every open set around $y$ contains $x$, that is, when $y$ lies in the closure of $\{x\}$, and a point otherwise. @fig:shv-skyscraper shows two instances, and on the Sierpiński space, where $\{1\}$ is open, $1_\ast A$ has the stalk $A$ at both points.
 
 ::: figure fig:shv-skyscraper {fig=f6-shv-skyscraper width=0.95}
@@ -110,6 +119,9 @@ The category $\mathsf{Sh}(X, \mathsf{Ab})$ is abelian (@def:abc-abelian). The ke
 Sums of morphisms are taken sectionwise, and $U \mapsto F(U) \times G(U)$ is a sheaf, the direct sum. If $\varphi(s)$ is $0$ on each set of a cover, it is $0$ by locality, so the kernels $\ker \varphi_U$ form a sheaf, and it is the kernel in $\mathsf{Sh}(X, \mathsf{Ab})$. The presheaf quotient $Q$ is a cokernel among presheaves. Sheafification is a left adjoint, so it preserves colimits (@thm:adj-preserves-limits), and $Q^{\#}$ is the cokernel among sheaves. A stalk is a filtered colimit. Filtered colimits and finite limits of abelian groups are computed on the underlying sets, so they commute by @thm:lim-filtered-commute, and colimits commute with colimits. With $Q_x \cong Q^{\#}_x$, the kernel and the cokernel of $\varphi$ have the stalks $\ker \varphi_x$ and $G_x / \varphi_x(F_x)$.
 
 Let $\varphi$ be a monomorphism, so that its kernel is $0$. The canonical morphism from $F$ to the kernel of $G \to \operatorname{coker} \varphi$ is a bijection on each stalk, since this holds for abelian groups. So it is an isomorphism by @thm:shv-stalks-iso. Dually, an epimorphism is the cokernel of its kernel. Exactness compares an image with a kernel, and both commute with stalks, so @thm:shv-stalks-iso decides it on stalks.
+:::
+
+::: lean thm:shv-abelian
 :::
 
 ::: example ex:shv-abelian (Kernels and cokernels of sheaves)

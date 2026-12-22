@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N8-fourier-analysis/00-front/01-n8-how-to-use.md
-source_hash: "bdef2a9a"
+source_hash: "b5853a54"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,15 +40,15 @@ Khi đọc xong sách, bạn có thể:
 
 Sách dành cho sinh viên năm thứ tư đại học đã học xong N5 Giải tích phức và N7 Giải tích hàm. Sách cũng dành cho người lớn tự học. Đây là cuốn giải tích đầu tiên của năm thứ tư. N9 Phương trình đạo hàm riêng, N12 Lý thuyết phổ, N13 Giải tích điều hòa, N23 Hàm đặc biệt, tiệm cận và xấp xỉ và N24 Phương trình tích phân bắt đầu từ nó. D8 Tổ hợp cộng tính và C6 Xử lý tín hiệu cũng bắt đầu từ nó.
 
-Từ N7, bạn cần phần cốt lõi, các Chương 1 đến 5, và các Chương 6 đến 10 và 12, như N7 nói trong lộ trình của nó tới sách này. Chúng cho các cơ sở trực chuẩn với đẳng thức Parseval, định lý Banach-Steinhaus, tôpô yếu sao và các phân bố. Sách này cũng dùng các đại số Banach của N7, Chương 11, mà lộ trình của N7 tới sách này không nêu tên. Các Mục 3.5 và 10.3 dùng đại số Wiener và biến đổi Gelfand của $\ell^1(\mathbb{Z})$ từ chương đó.
+Từ N7, bạn cần phần cốt lõi, các Chương 1 đến 5, và các Chương 6 đến 10 và 12, như N7 nói trong lộ trình của nó tới sách này. Chúng cho các cơ sở trực chuẩn với đẳng thức Parseval, định lý Banach-Steinhaus, tôpô yếu sao và các phân bố. Sách này cũng dùng các đại số Banach của N7, Chương 11, mà lộ trình của N7 tới sách này không nêu tên. Mục 3.5 gặp đại số Wiener, còn các Mục 10.3 và 10.4 dùng biến đổi Gelfand từ chương đó.
 
 Từ N5, bạn cần phần cốt lõi, các Chương 1 đến 6, và các Chương 8, 11 và 12; N5 không có lộ trình tới sách này. Các chương đó cho tích phân Fourier tính bằng thặng dư, nhân Poisson của hình tròn và cấp của một hàm nguyên. Chúng cũng cho hàm theta, mà luật biến đổi của nó được chứng minh ở Chương 7 của sách này.
 
 Từ N6, bạn cần phần cốt lõi, các Chương 1 đến 6, và các Chương 7, 8, 10 và 11, như N6 nói trong lộ trình của nó tới giải tích điều hòa và phương trình đạo hàm riêng. Chúng cho định lý Fubini và tích chập, các không gian $L^p$ với bất đẳng thức Young, hàm cực đại, các điểm Lebesgue và các tích phân Gauss trong $\mathbb{R}^n$. Mục 3.6 và Chương 10 cũng dùng định lý biểu diễn Riesz và độ đo Haar của N6, Chương 12, mà N7 cũng dùng.
 
-Từ N3, bạn cần phần cốt lõi, các Chương 1 đến 7, và các Chương 8, 9, 12 và 13, như N3 nói trong lộ trình của nó tới N6 và N7. Chúng cho tiêu chuẩn M, một hàm liên tục có chuỗi Fourier phân kỳ, và các hàm có biến phân bị chặn. Chương 1 cũng dùng tính trù mật của các đa thức lượng giác, mà N3, Chương 14 chứng minh bằng định lý Stone-Weierstrass. Từ A2, bạn cần lộ trình giải tích của nó, các Chương 1 đến 6, 8, 9 và 13. Chương 8 của nó xây dựng biến đổi Fourier rời rạc và tính các hệ số của sóng răng cưa. Từ G1, bạn cần các nhóm tôpô của Chương 3 và tôpô compact-mở của Chương 12, nằm trên lộ trình của nó tới N6 và N7. Các Chương 4 và 12 dùng định lý Green và phương trình nhiệt của N2, Chương 13 và 15. Chương 5 dùng các tích phân suy rộng của N1, Chương 12, và Chương 9 dùng các căn của đơn vị của S23, Chương 10.
+Từ N3, bạn cần phần cốt lõi, các Chương 1 đến 7, và các Chương 8, 9, 12 và 13, như N3 nói trong lộ trình của nó tới N6 và N7. Chúng cho tiêu chuẩn M, một hàm liên tục có chuỗi Fourier phân kỳ, và các hàm có biến phân bị chặn. Các Chương 2 đến 4 cũng dùng tính trù mật của các đa thức lượng giác, mà N3, Chương 14 chứng minh bằng định lý Stone-Weierstrass. Từ A2, bạn cần lộ trình giải tích của nó, các Chương 1 đến 6, 8, 9 và 13. Chương 8 của nó xây dựng biến đổi Fourier rời rạc và tính các hệ số của sóng răng cưa. Cho Chương 10, bạn cần từ G1 các nhóm tôpô của Chương 3, các không gian compact của Chương 5, định lý Tychonoff của Chương 9 và tôpô compact-mở của Chương 12. Các Chương 4 và 12 dùng định lý Green và phương trình nhiệt của N2, Chương 13 và 15. Chương 5 dùng các tích phân suy rộng của N1, Chương 12, và Chương 9 dùng các lớp đồng dư của F1, Chương 9 và các căn của đơn vị của S23, Chương 10.
 
-Bao đóng của sách này còn chứa A1, F1 và F3, cùng các cuốn của bậc phổ thông. Hãy làm bài kiểm tra @sec:n8-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án chỉ ra mục của N5, N6, N7, N3 hoặc A2 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bao đóng của sách này còn chứa A1 và F3, cùng các cuốn của bậc phổ thông. Hãy làm bài kiểm tra @sec:n8-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án chỉ ra mục của N5, N6, N7, N3 hoặc A2 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 
@@ -65,13 +65,13 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo và các cuốn sách kinh điển. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một vài định lý được phát biểu mà không chứng minh, vì chứng minh của chúng dài hoặc cần các công cụ của các cuốn sách về sau. Định lý Carleson, nói rằng chuỗi Fourier của một hàm thuộc $L^2$ hội tụ hầu khắp nơi, là một trong số đó. Văn bản đánh dấu từng định lý như vậy, nói nơi tìm chứng minh của nó, và kiểm tra nó trên các ví dụ. Bảy chương kết thúc bằng một mục có tên bắt đầu bằng “Liên kết”. Mục đó cho thấy chương gặp một cuốn sách ngoài bao đóng ở đâu. Các cuốn đó là N4 Phương trình vi phân thường, N10 Hệ động lực, P3 Lý thuyết xác suất, C1 Giải tích số và A8 Biểu diễn của nhóm hữu hạn. Không mục nào về sau của cuốn sách này dùng một mục Liên kết.
+Một vài định lý được phát biểu mà không chứng minh, vì chứng minh của chúng dài hoặc cần các công cụ của các cuốn sách về sau. Định lý Carleson, nói rằng chuỗi Fourier của một hàm thuộc $L^2$ hội tụ hầu khắp nơi, là một trong số đó. Văn bản đánh dấu từng định lý như vậy, nói nơi tìm chứng minh của nó, và kiểm tra nó trên các ví dụ. Bảy chương kết thúc bằng một mục Liên kết, đó là các Mục 2.9, 4.8, 5.8, 7.7, 9.8, 10.8 và 12.7. Mục đó cho thấy chương gặp một cuốn sách ngoài bao đóng ở đâu. Các cuốn đó là N4 Phương trình vi phân thường, N10 Hệ động lực, P3 Lý thuyết xác suất, C1 Giải tích số và A8 Biểu diễn của nhóm hữu hạn. Không mục nào về sau của cuốn sách này dùng một mục Liên kết.
 
 ## Cách đọc
 
 Chứng minh là nội dung chính của cuốn sách này. Hãy đọc mỗi chứng minh với một cây bút chì. Trước khi đọc một chứng minh, hãy thử tự tìm ý tưởng trong vài phút. Sau khi đọc, hãy gập sách lại và viết lại chứng minh bằng lời của chính bạn.
 
-Hãy tính toán trước khi đọc một định lý. Năm hàm quay lại trong mọi chương.
+Hãy tính toán trước khi đọc một định lý. Năm hàm quay lại trong suốt cuốn sách.
 
 - Sóng vuông $\operatorname{sign}\theta$ trên $(-\pi, \pi)$. Các hệ số của nó là $2/(\pi i n)$ với $n$ lẻ và 0 với $n$ chẵn. Chúng giảm như $1/n$, giống các hệ số của một hàm có bước nhảy. Các tổng riêng của nó vượt quá gần bước nhảy khoảng 9 phần trăm độ lớn bước nhảy.
 - Sóng tam giác $|\theta|$ trên $[-\pi, \pi]$. Các hệ số của nó là $\pi/2$ với $n = 0$, $-2/(\pi n^2)$ với $n$ lẻ và 0 với các $n$ chẵn còn lại. Chuỗi của nó hội tụ đều. Tại $\theta = 0$ nó cho $\sum_{k \text{ odd}} 1/k^2 = \pi^2/8$, và đẳng thức Parseval cho $\sum 1/n^4 = \pi^4/90 \approx 1.0823$.
@@ -95,7 +95,7 @@ và trên $\mathbb{R}^n$, biến đổi và biến đổi ngược của nó là
 $$ \hat{f}(\xi) = \int_{\mathbb{R}^n} f(x)\,e^{-2\pi i x \cdot \xi}\,dx , \qquad f(x) = \int_{\mathbb{R}^n} \hat{f}(\xi)\,e^{2\pi i x \cdot \xi}\,d\xi . $$
 Với quy ước thứ hai, $e^{-\pi x^2}$ là biến đổi của chính nó, và công thức nghịch đảo không có hằng số. Mathlib dùng cùng quy ước này. N5, Mục 6.5 thì dùng nhân $e^{-i\xi x}$ trên $\mathbb{R}$. Tích phân $\int f(x)\,e^{-i\xi x}\,dx$ của nó là $\hat{f}(\xi/2\pi)$ trong sách này.
 
-Một số chữ cái có nghĩa khác trong các cuốn sách trước. N5 viết $\theta$ cho hàm theta, còn sách này viết $\vartheta$, vì $\theta$ là góc trên đường tròn. Ở đây $H^s$ là một không gian Sobolev, trong khi N6 viết $\mathcal{H}^s$ cho độ đo Hausdorff. $H$ là biến đổi Hilbert và $H_t$ là nhân nhiệt, và văn bản nói rõ nó muốn nói tới cái nào. Một tham chiếu như “N6, Mục 8.6” chỉ tới một mục của N6. Một phát biểu được đánh số của một cuốn sách trước được trích dẫn theo cùng cách, với tên cuốn sách đứng trước, như “N5, Mệnh đề” và số của nó.
+Một số chữ cái có nghĩa khác trong các cuốn sách trước. N5 viết $\theta$ cho hàm theta, còn sách này viết $\vartheta$, vì $\theta$ là góc trên đường tròn. Ở đây $H^s$ là một không gian Sobolev, trong khi N6 viết $\mathcal{H}^s$ cho độ đo Hausdorff. $H$ là biến đổi Hilbert. Nhân nhiệt là $H_t$ trên đường tròn trong Chương 4 và là $K_t$ trên $\mathbb{R}^n$ trong Chương 12. Một tham chiếu như “N6, Mục 8.6” chỉ tới một mục của N6. Một phát biểu được đánh số của một cuốn sách trước được trích dẫn theo cùng cách, với tên cuốn sách đứng trước, như “N5, Mệnh đề” và số của nó.
 
 ## Bốn phần
 
@@ -106,8 +106,8 @@ Phần I, các Chương 1 đến 4, nói về chuỗi Fourier. Chương 1 tính 
 Bạn có thể đọc sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và mỗi lộ trình sau phần cốt lõi dẫn tới một nhóm các cuốn sách về sau. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng, và chương trình của @fig:n8-chapter-graph kiểm tra điều này theo từng mục.
 
 - Phần cốt lõi, cho mọi người đọc: các Chương 1, 2, 3, 5 và 6.
-- Lộ trình tới N9 Phương trình đạo hàm riêng và N11 Phương trình eliptic: phần cốt lõi, rồi các Mục 4.5 và 4.6, các Mục 7.1 đến 7.3, và các Chương 8 và 12.
-- Lộ trình tới N12 Lý thuyết phổ và N13 Giải tích điều hòa: phần cốt lõi, rồi các Mục 4.5 và 4.6, các Mục 7.1 đến 7.3 và 7.6, và Chương 8. Sau đó là các Mục 9.1 đến 9.3 và các Chương 10 và 11.
-- Lộ trình tới C6 Xử lý tín hiệu: phần cốt lõi, rồi các Mục 4.5 và 4.6, các Mục 7.1 đến 7.3 và 7.6, Chương 9 và Mục 11.7.
-- Lộ trình tới D8 Tổ hợp cộng tính: Chương 1, các Mục 2.1 đến 2.5, Chương 3, Mục 4.4, Chương 9 và Mục 11.6.
+- Lộ trình tới N9 Phương trình đạo hàm riêng và N11 Phương trình eliptic: phần cốt lõi, rồi các Mục 4.1, 4.5 và 4.6, các Mục 7.1 đến 7.3, và các Chương 8 và 12.
+- Lộ trình tới N12 Lý thuyết phổ và N13 Giải tích điều hòa: phần cốt lõi, rồi các Mục 4.1, 4.5 và 4.6, các Mục 7.1 đến 7.3 và 7.6, và Chương 8. Sau đó là các Mục 9.1 đến 9.3 và các Chương 10 và 11.
+- Lộ trình tới C6 Xử lý tín hiệu: phần cốt lõi, rồi các Mục 4.1, 4.5 và 4.6, và các Mục 7.1 đến 7.3 và 7.6. Sau đó là Chương 9 và các Mục 11.1, 11.2 và 11.7.
+- Lộ trình tới D8 Tổ hợp cộng tính: Chương 1, các Mục 2.1 đến 2.6, Chương 3, Mục 4.4, Chương 9 và Mục 11.6.
 - Một khóa học một học kỳ: các Chương 1 đến 3, các Mục 4.1 đến 4.6, các Chương 5 và 6, và các Mục 7.1 đến 7.4 và 8.1 đến 8.5. Chương 9 có thể dùng làm một đồ án.

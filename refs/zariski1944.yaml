@@ -1,0 +1,12 @@
+key: zariski1944
+type: article
+authors: [Oscar Zariski]
+title: The compactness of the Riemann manifold of an abstract field of algebraic functions
+journal: Bulletin of the American Mathematical Society
+volume: 50
+number: 10
+year: 1944
+pages: 683-691
+doi: 10.1090/S0002-9904-1944-08206-2
+open: true
+note: Puts a topology on the set of valuations of a field of algebraic functions and proves that this space is quasi-compact.

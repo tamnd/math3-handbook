@@ -1,7 +1,7 @@
 ---
 title: Đại số ngoài
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/04-wedge-algebra.md
-source_hash: "2a95915b"
+source_hash: "63fd1d8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ theo phần 2. @sec:wedge-plucker dùng điều này để chứng tỏ $\omega$
 Cho $V$ là một không gian vectơ có số chiều $n$. **Đại số ngoài** của $V$ là tổng trực tiếp
 $$ \Lambda V = \Lambda^0 V \oplus \Lambda^1 V \oplus \dots \oplus \Lambda^n V $$
 với tích mở rộng tích ngoài của @def:wedge-exterior-product theo tính song tuyến tính: $(\sum_k \alpha_k) \wedge (\sum_l \beta_l) = \sum_{k, l} \alpha_k \wedge \beta_l$, trong đó $\alpha_k \wedge \beta_l = 0$ khi $k + l > n$. Một phần tử của $\Lambda^k V$ là thuần nhất bậc $k$.
+:::
+
+::: lean def:wedge-exterior-algebra
 :::
 
 Theo @prop:wedge-product-rules, tích trên $\Lambda V$ có tính kết hợp và song tuyến tính, và $1 \in \Lambda^0 V$ là phần tử đơn vị. Vậy $\Lambda V$ là một đại số kết hợp có đơn vị. Số chiều của nó là $2^n$, với cơ sở $e_S$, mỗi phần tử ứng với một tập con của $\{1, \dots, n\}$ (@fig:wedge-subsets). Các phần tử bậc chẵn giao hoán với mọi phần tử, theo phần 2.

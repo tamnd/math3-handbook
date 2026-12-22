@@ -153,7 +153,7 @@ Uncoupled oscillators have $E = \sum\nu_jI_j$. The frequency map is constant, an
 Two oscillators whose frequencies depend on the amplitude: $E = I_1 + \frac32I_2 - \frac18(I_1^2 + I_2^2)$. (a) The tori with $\nu_2/\nu_1 = a/b$ for $a, b \le 6$, in the plane of the actions. Thicker lines have a smaller $a + b$. (b) The frequency map carries them to lines through $0$. Four of them are marked with $\nu_2/\nu_1$.
 :::
 
-What remains of these tori if the system is disturbed a little? The resonant ones are fragile, and many of the others survive. This is the subject of Chapter 11, and the condition of nondegeneracy is a hypothesis there.
+What remains of these tori if the system is disturbed a little? The resonant ones are fragile (@prop:kam-resonance-pendulum), and many of the others survive (@thm:kam-kam). The condition of nondegeneracy is a hypothesis there (@def:kam-nondegenerate).
 
 ::: check chk:larn-examples
 1. Find $\nu(I)$ for the free particle on $T^2$ with $H = \frac12(p_1^2 + p_2^2)$. Is the system nondegenerate? Which tori are resonant?

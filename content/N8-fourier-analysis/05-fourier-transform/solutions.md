@@ -97,7 +97,7 @@ The left side of @eq:ftr-multiplication is $\int_{-1/2}^{1/2} \frac{2}{1 + 4\pi^
 
 ::: solution exr:ftr-heat
 1. Transform in $x$ for fixed $t$. By @eq:ftr-decay, $\widehat{\partial_x^2 u} = -4\pi^2 \xi^2 \hat u$, so $\partial_t \hat u(t, \xi) = -4\pi^2 \xi^2 \hat u(t, \xi)$ for each $\xi$. Since $\hat u(t, \xi) \to \hat f(\xi)$ as $t \to 0$, the solution is $\hat u(t, \xi) = e^{-4\pi^2 t\xi^2} \hat f(\xi)$.
-2. $H_t = G_\delta$ with $\delta = 4\pi t$, so $\hat H_t(\xi) = e^{-4\pi^2 t \xi^2}$ by @eq:ftr-gauss-kernel. By @thm:ftr-convolution, $H_t * f$ has the transform $\hat u(t, \cdot)$, and @cor:ftr-injective gives $u(t, \cdot) = H_t * f$. Heat flow for the time $t$ is the Gaussian mean of @eq:ftr-gauss-means with $\delta = 4\pi t$.
+2. $K_t = G_\delta$ with $\delta = 4\pi t$, so $\hat K_t(\xi) = e^{-4\pi^2 t \xi^2}$ by @eq:ftr-gauss-kernel. By @thm:ftr-convolution, $K_t * f$ has the transform $\hat u(t, \cdot)$, and @cor:ftr-injective gives $u(t, \cdot) = K_t * f$. Heat flow for the time $t$ is the Gaussian mean of @eq:ftr-gauss-means with $\delta = 4\pi t$.
 :::
 
 ::: solution exr:ftr-lean

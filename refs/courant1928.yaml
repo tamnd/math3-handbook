@@ -1,0 +1,12 @@
+key: courant1928
+type: article
+authors: [Richard Courant, Kurt Friedrichs, Hans Lewy]
+title: Über die partiellen Differenzengleichungen der mathematischen Physik
+journal: Mathematische Annalen
+volume: 100
+number: 1
+year: 1928
+pages: 32-74
+doi: 10.1007/BF01448839
+open: false
+note: In German. Solves the equations of mathematical physics as limits of difference equations, and finds the condition on the ratio of the steps in time and space that has the names of the authors.

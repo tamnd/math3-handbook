@@ -1,7 +1,7 @@
 ---
 title: "Chuỗi Fourier trong ứng dụng: bất đẳng thức đẳng chu, sự phân bố đều của Weyl và phương trình truyền nhiệt trên đường tròn"
 source: content/N8-fourier-analysis/04-series-at-work/index.md
-source_hash: "3f19a2b2"
+source_hash: "7f0e8ae6"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,6 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 1, bạn cần các hệ số $\hat f(n)$, quy tắc $\widehat{f'}(n) = in \hat f(n)$ (@prop:fser-derivative) và tích chập trên đường tròn (@def:fser-convolution, @thm:fser-convolution). Từ Chương 2, bạn cần các nhân tốt (@def:fejr-good-kernel, @thm:fejr-good-kernel), nhân Fejér (@prop:fejr-fejer-formula) và định lý Fejér (@thm:fejr-fejer). Từ N7, bạn cần đẳng thức Parseval (@thm:hilb-parseval) và tính đầy đủ của hệ lượng giác (@thm:hilb-trig-complete). Mục 4.3 dùng định lý Green từ N2 (@prop:area-line-integral). Mục 4.7 dùng hàm Weierstrass của N3 (@def:baire-weierstrass-function).
+Từ Chương 1, bạn cần các hệ số $\hat f(n)$, quy tắc $\widehat{f'}(n) = in \hat f(n)$ (@prop:fser-derivative) và tích chập trên đường tròn (@def:fser-convolution, @thm:fser-convolution). Từ Chương 2, bạn cần các nhân tốt (@def:fejr-good-kernel, @thm:fejr-good-kernel), nhân Fejér (@prop:fejr-fejer-formula) và định lý Fejér (@thm:fejr-fejer). Từ N7 hoặc từ Chương 3, bạn cần đẳng thức Parseval (@thm:hilb-parseval, @thm:ltwo-parseval-fejer), và từ N7, bạn cần tính đầy đủ của hệ lượng giác (@thm:hilb-trig-complete). Mục 4.3 dùng định lý Green từ N2 (@prop:area-line-integral). Mục 4.7 dùng hàm Weierstrass của N3 (@def:baire-weierstrass-function).
 
 Như trong Chương 1 và 2, một hàm trên đường tròn $\mathbb{T}$ có chu kỳ $2\pi$, và $\lVert f \rVert_2^2 = \frac{1}{2\pi} \int_{-\pi}^{\pi} |f|^2 \, d\theta$. Đẳng thức Parseval có dạng $\lVert f \rVert_2^2 = \sum_n |\hat f(n)|^2$ với $f \in L^2(\mathbb{T})$.

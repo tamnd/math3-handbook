@@ -1,7 +1,7 @@
 ---
 title: Phép bện và tính đối xứng
 source: content/F6-category-theory/10-monoidal-closed/04-mcc-braided.md
-source_hash: "61a1dd00"
+source_hash: "8bb08f16"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một **phạm trù monoidal bện** là một phạm trù monoidal $\mathcal{C}
 $$ \alpha_{B, C, A} \circ \sigma_{A, B \otimes C} \circ \alpha_{A, B, C} = (1_B \otimes \sigma_{A, C}) \circ \alpha_{B, A, C} \circ (\sigma_{A, B} \otimes 1_C) , $$ {#eq:mcc-hexagon}
 $$ \alpha^{-1}_{C, A, B} \circ \sigma_{A \otimes B, C} \circ \alpha^{-1}_{A, B, C} = (\sigma_{A, C} \otimes 1_B) \circ \alpha^{-1}_{A, C, B} \circ (1_A \otimes \sigma_{B, C}) . $$
 Nó là một **phạm trù monoidal đối xứng** khi thêm vào đó $\sigma_{B, A} \circ \sigma_{A, B} = 1_{A \otimes B}$ với mọi $A$ và $B$.
+:::
+
+::: lean def:mcc-braided
 :::
 
 Lục giác thứ nhất so sánh hai cách dời $A$ sang phải: vượt qua $B \otimes C$ trong một bước, hoặc vượt qua $B$ rồi vượt qua $C$ (@fig:mcc-hexagon). Lục giác thứ hai làm điều tương tự cho $C$ dời sang trái. Trong một phạm trù monoidal đối xứng, lục giác thứ hai suy ra từ lục giác thứ nhất, vì $\sigma_{A, B}$ là nghịch đảo của $\sigma_{B, A}$. Nếu ta bỏ qua các phép kết hợp, như định lý nhất quán cho phép, các lục giác có dạng

@@ -1,7 +1,7 @@
 ---
 title: Ảnh trực tiếp và ảnh ngược
 source: content/F6-category-theory/12-sheaves/07-shv-images.md
-source_hash: "6fcd2caf"
+source_hash: "8b7758ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ P(U) = \operatorname{colim}_{V \supseteq f(U)} G(V) , $$ {#eq:shv-inverse-ima
 với đối giới hạn lấy trên các tập mở $V$ của $Y$ chứa $f(U)$, được sắp theo quan hệ bao hàm đảo ngược.
 :::
 
+::: lean def:shv-images
+:::
+
 Các tập $f^{-1}(V)$ là mở vì $f$ liên tục (@def:tmap-continuous), và nghịch ảnh của một phủ của $V$ phủ $f^{-1}(V)$, nên $f_\ast F$ là một bó. Đối giới hạn trong @eq:shv-inverse-image là đối giới hạn lọc, như với một thớ. Với mỗi tập mở $V \ni f(x)$, tập mở $f^{-1}(V)$ chứa $x$ và $f(f^{-1}(V)) \subseteq V$. Vậy đối giới hạn kép cho thớ của $P$ tại $x$ là đối giới hạn trên các $V \ni f(x)$, và các thớ của $P$, cũng như các thớ của $f^{-1} G$ theo @thm:shv-sheafification, là
 $$ (f^{-1} G)_x \cong G_{f(x)} . $$ {#eq:shv-inverse-stalk}
 Theo ngôn ngữ không gian étalé, $f^{-1} G$ là bó các lát cắt liên tục của ánh xạ từ $\{ (x, g) : g \in G_{f(x)} \} \subseteq X \times \operatorname{Et}(G)$ tới $X$.
@@ -26,6 +29,9 @@ Với một ánh xạ liên tục $f \colon X \to Y$, ảnh ngược $f^{-1} \co
 
 ::: proof
 Cho $G$ là một bó trên $Y$ và $F$ là một bó trên $X$. Theo @def:shv-sheafification, các cấu xạ $f^{-1} G \to F$ tương ứng với các cấu xạ tiền bó $P \to F$. Theo tính chất phổ dụng của đối giới hạn, một cấu xạ như vậy là một họ các ánh xạ $\alpha_{U, V} \colon G(V) \to F(U)$ với $f(U) \subseteq V$, tương thích với các thu hẹp theo $U$ và theo $V$. Một cấu xạ $G \to f_\ast F$ là một họ các ánh xạ $\beta_V \colon G(V) \to F(f^{-1}(V))$, tự nhiên theo $V$. Ta có $f(U) \subseteq V$ khi và chỉ khi $U \subseteq f^{-1}(V)$. Vậy $\beta$ cho $\alpha_{U, V}(t) = \beta_V(t)|_U$, và $\alpha$ cho $\beta_V = \alpha_{f^{-1}(V), V}$. Hai phép gán này là nghịch đảo của nhau, và tự nhiên theo $F$ và $G$.
+:::
+
+::: lean thm:shv-image-adjunction
 :::
 
 @fig:shv-images vẽ hai hàm tử và kiểm tra phép liên hợp trong một trường hợp nhỏ.

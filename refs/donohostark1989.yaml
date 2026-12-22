@@ -1,0 +1,12 @@
+key: donohostark1989
+type: article
+authors: [David L. Donoho, Philip B. Stark]
+title: Uncertainty principles and signal recovery
+journal: SIAM Journal on Applied Mathematics
+volume: 49
+number: 3
+year: 1989
+pages: 906-931
+doi: 10.1137/0149053
+open: false
+note: Proves uncertainty principles for the sizes of supports, among them the inequality for finite cyclic groups, and applies them to the recovery of sparse signals.
