@@ -21,7 +21,7 @@ We add the squares over the $p$ indices with $\alpha_i \ne 0$. The result is $\l
 Now let $(\alpha, \beta) \ne 0$ be in the null space of $(U \ V)$, so $U\alpha = -V\beta$. Call this vector $y$. If $y = 0$, then $\alpha = 0$ and $\beta = 0$, because the columns of $U$ and of $V$ are independent. So $y \ne 0$, and $\lVert \alpha \rVert_0 + \lVert \beta \rVert_0 \ge \frac2\mu$ by @eq:sprs-uncertainty. This is the bound for the spark, and part 1 of @thm:sprs-uniqueness gives the last claim.
 :::
 
-For a general dictionary @thm:sprs-uniqueness gives uniqueness below $\frac12(1 + \frac1\mu)$. For two bases the limit is about twice as large. With the spikes and cosines in $\mathbb{R}^{64}$, $\frac1\mu = 5.66$. So $5$ nonzero entries are allowed instead of $3$.
+For a general dictionary @thm:sprs-uniqueness gives uniqueness below $\frac12(1 + \frac1\mu)$. For two bases the limit is about twice as large: with the spikes and cosines in $\mathbb{R}^{64}$, $\frac1\mu = 5.66$ allows $5$ nonzero entries instead of $3$.
 
 ::: example ex:sprs-comb (A comb is sparse twice)
 Take the spikes and the sinusoids $w_k(n) = \frac{1}{\sqrt m} e^{2\pi i kn/m}$ in $\mathbb{C}^m$. All products $\langle e_n, w_k \rangle$ have the size $\frac{1}{\sqrt m}$, so $\mu = \frac{1}{\sqrt m}$, the smallest value that @eq:sprs-two-bases-mu allows. Then @eq:sprs-uncertainty says $pq \ge m$, which is the Donoho-Stark inequality again.
@@ -37,7 +37,7 @@ The comb also has two different representations with $8 = \frac1\mu$ nonzero ent
 The comb with $8$ teeth in $\mathbb{C}^{64}$ (left) and its coefficients in the basis of sinusoids (right).
 :::
 
-The combs come from the subgroups of $\mathbb{Z}/m\mathbb{Z}$, and for a prime $m$ there are none except the trivial ones (@prop:uncp-subgroups). Two unrelated bases usually leave more room than the worst case. We shall see this in the experiment of Section 9.8.
+The combs come from the subgroups of $\mathbb{Z}/m\mathbb{Z}$, and for a prime $m$ there are none except the trivial ones (@prop:uncp-subgroups).
 
 ::: check chk:sprs-uncertainty
 1. What does @thm:sprs-uncertainty say when the two bases share a vector?

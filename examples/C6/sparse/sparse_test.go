@@ -328,7 +328,7 @@ func TestRecovery(t *testing.T) {
 	columns := Columns(a)
 	shares := []map[int][2]int{
 		{1: {50, 50}, 2: {50, 50}, 3: {50, 50}, 9: {50, 50}, 20: {23, 50}, 25: {0, 26}},
-		{3: {50, 50}},
+		{3: {50, 50}, 20: {50, 46}, 25: {50, 31}},
 	}
 	for kind, draw := range []func(k int, r *Rand) []float64{
 		func(k int, r *Rand) []float64 { return r.Sparse(128, k) },
@@ -421,14 +421,6 @@ func TestLearn(t *testing.T) {
 			}
 		} else {
 			want(t, "round 40", errs[39]/size, 3, 0.271)
-			for _, v := range d {
-				t.Logf("products with the bars: %.2f", func() (p []float64) {
-					for _, b := range bars {
-						p = append(p, cmplx.Abs(Dot(b, v)))
-					}
-					return
-				}())
-			}
 		}
 	}
 }

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.44pt" height="143.55pt" viewBox="0 0 264.44 143.55">
-<!-- figure c6-sprs-recovery from figs/C6/c6-sprs-recovery.py, function recovery; no label -->
-<metadata id="m3-figure">{"name": "c6-sprs-recovery", "source": "figs/C6/c6-sprs-recovery.py", "function": "recovery", "labels": [], "sha256": "f63dc4d1a88d84298aaa98d7895b005688fb19799bd40879e8b0a4784cf4b8db", "alt": "Two falling curves against k from 0 to 30. The share of vectors that the greedy method finds is 1 up to k = 9 and falls to 0 near 25. The share of basis pursuit is 1 up to k = 20 and falls to 0.1 at 30. A line marks k = 3."}</metadata>
+<!-- figure c6-sprs-recovery from figs/C6/c6-sprs-recovery.py, function recovery; fig:sprs-recovery -->
+<metadata id="m3-figure">{"name": "c6-sprs-recovery", "source": "figs/C6/c6-sprs-recovery.py", "function": "recovery", "labels": ["fig:sprs-recovery"], "sha256": "f63dc4d1a88d84298aaa98d7895b005688fb19799bd40879e8b0a4784cf4b8db", "alt": "Two falling curves against k from 0 to 30. The share of vectors that the greedy method finds is 1 up to k = 9 and falls to 0 near 25. The share of basis pursuit is 1 up to k = 20 and falls to 0.1 at 30. A line marks k = 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

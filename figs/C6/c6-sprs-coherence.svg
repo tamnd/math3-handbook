@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.55pt" height="142.51pt" viewBox="0 0 190.55 142.51">
-<!-- figure c6-sprs-coherence from figs/C6/c6-sprs-coherence.py, function coherence; no label -->
-<metadata id="m3-figure">{"name": "c6-sprs-coherence", "source": "figs/C6/c6-sprs-coherence.py", "function": "coherence", "labels": [], "sha256": "9c371d88867ae727651effe96df5544d387ef898b759d6d196abbb54a95711c6", "alt": "A square of 16 by 16 cells, one for each pair of a spike and a cosine, shaded by the size of their product. All cells have a middle tint, none is black: the largest value is 0.352. Beside it a scale from 0 to 0.352."}</metadata>
+<!-- figure c6-sprs-coherence from figs/C6/c6-sprs-coherence.py, function coherence; fig:sprs-coherence -->
+<metadata id="m3-figure">{"name": "c6-sprs-coherence", "source": "figs/C6/c6-sprs-coherence.py", "function": "coherence", "labels": ["fig:sprs-coherence"], "sha256": "81f67614906f91def8c208495ef62411bc35deac241cd37b540a5eaee1bca7fd", "alt": "A square of 16 by 16 cells, one for each pair of a spike and a cosine, shaded by the size of their product. The dark cells lie on arcs and all have nearly the same tint: no value is above 0.352. Beside it a scale from 0 to 0.352."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

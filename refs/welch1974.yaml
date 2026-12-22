@@ -1,0 +1,12 @@
+key: welch1974
+type: article
+authors: [Lloyd R. Welch]
+title: Lower bounds on the maximum cross correlation of signals
+journal: IEEE Transactions on Information Theory
+volume: 20
+number: 3
+year: 1974
+pages: 397-399
+doi: 10.1109/TIT.1974.1055219
+open: false
+note: Proves lower bounds for the largest inner product of two vectors in a finite family of unit vectors.

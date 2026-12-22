@@ -79,7 +79,7 @@ Coherence sees only the largest product. For a dictionary with the products $g_{
 :::
 
 ::: exercise exr:sprs-compute {level=2 compute=true}
-Take the spikes and the cosines in $\mathbb{R}^{64}$. For $k = 1, \dots, 30$ make $50$ random vectors with $k$ nonzero entries, as for @fig:sprs-recovery. Print the shares that orthogonal matching pursuit and basis pursuit recover. For which $k$ does each share fall below one half? Repeat the experiment with entries of the sizes $1, \frac45, (\frac45)^2, \dots$ and compare.
+Repeat the experiment of @fig:sprs-recovery for $k = 1, \dots, 30$. Print the shares that orthogonal matching pursuit and basis pursuit recover. For which $k$ does each share fall below one half? Then take entries of the sizes $1, \frac45, (\frac45)^2, \dots$, and compare.
 :::
 
 ::: exercise exr:sprs-lean {level=2 lean=true}
@@ -90,5 +90,5 @@ Prove in Lean that $\big( \sum_{i=1}^n x_i \big)^2 \le n \sum_{i=1}^n x_i^2$ for
 
 - Explain to a friend why a recording of a clap and a recording of a flute need different bases, and how one dictionary can serve for both.
 - Discuss with your group what "nearly all random vectors are recovered" and "all vectors are recovered" mean for a user of the method. Which statement would you want for a medical image?
-- Teach someone the picture of @fig:sprs-balls: why does the ball with corners give an entry $0$, and when does it not?
+- Teach someone the picture of @fig:sprs-balls. When does the ball with corners not give an entry $0$?
 - Project: take a photograph in gray, compute the two-dimensional Haar coefficients, and keep the largest $1$, $5$ and $10$ percent of them. Where do you see the errors first?

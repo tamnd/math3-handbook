@@ -2,7 +2,7 @@
 title: Basis pursuit
 ---
 
-The number $\lVert x \rVert_0$ is not convex and not continuous in $x$. The 1-norm is both, and it also prefers sparse vectors. @fig:sprs-balls shows why in the plane. We enlarge the ball of a norm until it touches the line of the solutions of one equation. The ball of the 1-norm has its corners on the axes, and it usually touches with a corner.
+The number $\lVert x \rVert_0$ is not convex in $x$. The 1-norm is convex, and it also prefers sparse vectors. @fig:sprs-balls shows why: we enlarge the ball of a norm until it touches the line of the solutions of one equation. The ball of the 1-norm has its corners on the axes, and it usually touches with a corner.
 
 ::: figure fig:sprs-balls {fig=c6-sprs-balls width=0.95}
 The smallest balls of the 1-norm, the Euclidean norm and the max norm that touch the line $x_1 + 2x_2 = 2$. They touch it at $(0, 1)$, $(0.4, 0.8)$ and $(\frac23, \frac23)$. Only the first point has an entry $0$.
@@ -27,7 +27,7 @@ $$ A_S^{\mathsf T} \nu = \operatorname{sign}(x_S) \quad \text{and} \quad |\langl
 Then $x$ is the only solution of basis pursuit for $y$.
 :::
 
-Such a vector is a **dual certificate** for $x$. The plan of the proof is short. Every $z$ with $Az = y$ satisfies $\langle \nu, y \rangle = \sum_j z_j \langle a_j, \nu \rangle \le \lVert z \rVert_1$, and for $z = x$ both sides are equal. @exr:sprs-certificate asks for the details and for the uniqueness. With $\le$ in place of $<$, the same argument shows that $x$ is a solution, but perhaps not the only one. The name comes from duality. The vector $\nu$ is a feasible point of the dual program, which maximizes $\langle \nu, y \rangle$ subject to $|\langle a_j, \nu \rangle| \le 1$ for all $j$.
+Such a vector is a **dual certificate** for $x$. The plan of the proof is short. Every $z$ with $Az = y$ satisfies $\langle \nu, y \rangle = \sum_j z_j \langle a_j, \nu \rangle \le \lVert z \rVert_1$, and for $z = x$ both sides are equal. @exr:sprs-certificate asks for the details and for the uniqueness. With $\le$ in place of $<$, $x$ is still a solution, but perhaps not the only one.
 
 ::: example ex:sprs-certificate (Two vectors with the same support)
 Let the columns of $A$ be $a_1 = (1, 0)$, $a_2 = (0, 1)$ and $a_3 = \frac15 (3, 4)$.
@@ -37,7 +37,7 @@ First let $x = (1, 0, 1)$. We need $\langle a_1, \nu \rangle = 1$ and $\langle a
 Now let $x = (-1, 0, 1)$. We need $\nu_1 = -1$ and $-\frac35 + \frac45 \nu_2 = 1$, so $\nu = (-1, 2)$, and $\langle a_2, \nu \rangle = 2$ is too large. In fact $y = Ax = (-\frac25, \frac45)$ has the representation $(-\frac25, \frac45, 0)$ with the 1-norm $\frac65$, and $\lVert x \rVert_1 = 2$. Basis pursuit does not find this $x$.
 :::
 
-So the signs matter, and not only the support. The coherence here is $\mu = \frac45$, and $\frac12(1 + \frac1\mu) = 1.125$. The next theorem promises nothing for two nonzero entries, and the example shows that it cannot.
+So the signs matter, and not only the support.
 
 ## Recovery from coherence
 
@@ -53,17 +53,15 @@ By @lem:sprs-null-vector, $\sum_{j \in S} |h_j| \le \frac{k\mu}{1 + \mu} \lVert 
 
 The proof needs only that each nonzero $h$ in the null space has less than half of its 1-norm on $S$. Chapter 10 makes this a definition and checks it for random matrices.
 
-So under one condition on $k$ and $\mu$ the greedy method, basis pursuit and the exhaustive search give the same answer. Beyond the condition they differ. @fig:sprs-recovery shows an experiment with the $128$ spikes and cosines in $\mathbb{R}^{64}$. For each $k$ we made $50$ random vectors with $k$ nonzero entries of random signs and of sizes between $1$ and $2$, and gave $y = Ax$ to both methods.
+So under one condition the greedy method, basis pursuit and the exhaustive search give the same answer. @fig:sprs-recovery shows an experiment with the $128$ spikes and cosines in $\mathbb{R}^{64}$. For each $k$ we made $50$ random vectors with $k$ nonzero entries of random signs and of sizes between $1$ and $2$, and gave $y = Ax$ to both methods.
 
 ::: figure fig:sprs-recovery {fig=c6-sprs-recovery width=0.72}
 The share of the $50$ random vectors that each method finds, against the number $k$ of nonzero entries, for $64$ spikes and $64$ cosines. The dashed line marks $k = 3$, the limit of the two theorems.
 :::
 
-Both methods find all vectors for $k \le 9$, three times the limit of the theorems. At $k = 20$ the greedy method finds $23$ of the $50$ vectors, and basis pursuit still finds all. At $k = 25$ the numbers are $0$ and $26$. This order is not a law. With entries of different scales the greedy method does better, because the large entries are found first.
+Both methods find all vectors for $k \le 9$, three times the limit of the theorems. At $k = 20$ the greedy method finds $23$ of the $50$ vectors, and basis pursuit still finds all. At $k = 25$ the numbers are $0$ and $26$. This order is not a law. For entries of the sizes $1, \frac45, (\frac45)^2, \dots$ and $k = 25$ the greedy method finds all $50$ vectors, and basis pursuit finds $31$ (@exr:sprs-compute).
 
-The greedy method is much faster. Its $k$ steps cost about $2kmN$ operations. For the simplex method one step alone costs about $2mN$ operations on the table of the program, and it needs at least as many steps as the solution has entries outside the first basis.
-
-If $y$ has noise, the constraint $Ax = y$ is too strict. A penalty takes its place, and the problem becomes the [[lasso]] (@def:prox-lasso), which C4 solves with proximal methods. Section 10.4 bounds its error for sparse vectors.
+If $y$ has noise, the constraint $Ax = y$ is too strict. With a penalty in its place the problem becomes the [[lasso]] (@def:prox-lasso). Section 10.4 bounds its error for sparse vectors.
 
 ::: check chk:sprs-basis-pursuit
 1. What does basis pursuit return if the columns of $A$ are an orthonormal basis?

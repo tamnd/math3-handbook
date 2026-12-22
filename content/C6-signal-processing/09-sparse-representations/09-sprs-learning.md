@@ -2,13 +2,13 @@
 title: Learning a dictionary from data
 ---
 
-So far the dictionary was given. We chose spikes for clicks, sinusoids for tones and the Haar basis for jumps. If we have many signals of one kind, for example many small pieces of pictures, we can ask for a dictionary that suits them.
+If we have many signals of one kind, for example small pieces of pictures, we can ask for a dictionary that suits them.
 
 Let $y_1, \dots, y_n \in \mathbb{R}^m$ be the data, and $Y$ the $m \times n$ matrix with these columns. We look for an $m \times N$ matrix $D$ with unit columns and an $N \times n$ matrix $X$ with $k$-sparse columns such that $DX$ is close to $Y$. This is **dictionary learning**:
 $$ \text{minimize } \lVert Y - DX \rVert_F \quad \text{subject to} \quad \lVert d_j \rVert = 1 , \ \lVert x_i \rVert_0 \le k . $$ {#eq:sprs-learning}
 Here $\lVert \cdot \rVert_F$ is the Frobenius norm, the square root of the sum of the squares of all entries. The column $x_i$ of $X$ is the *code* of $y_i$.
 
-The problem in both unknowns is hard. With one of them fixed it splits into problems that we know. For fixed $D$ each code is a sparse approximation of one vector $y_i$. For fixed $X$ the best $D$ solves a linear least squares problem. The learning method alternates between the two.
+For fixed $D$ each code is a sparse approximation of one vector $y_i$. For fixed $X$ the best $D$ solves a least squares problem. The learning method alternates between the two.
 
 1. *Sparse coding.* Run orthogonal matching pursuit with $k$ steps on each $y_i$. Take the new code only if its error is smaller than that of the old code.
 2. *Dictionary update.* Replace $D$ by a matrix that minimizes $\lVert Y - DX \rVert_F$ for the codes $X$. If $XX^{\mathsf T}$ is invertible, it is
@@ -63,16 +63,16 @@ The data are $200$ pictures of $4 \times 4$ points, so $m = 16$. Each picture is
 
 It starts with the first $8$ pictures, scaled to norm $1$. After the first round the error is $0.512$ of the norm of $Y$. After $4$ rounds it is $0.044$, and after $9$ rounds it is below $0.001$. The $8$ learned columns are the $8$ bars, up to order and sign.
 
-From another start, the pictures $17$ to $24$, the error stops at $0.271$. Six columns are close to bars. The other two columns are mixtures of bars, and the method does not separate them (@fig:sprs-learning).
+From another start, the pictures $17$ to $24$, the error stops at $0.271$. Six columns are close to bars, and the other two are mixtures of bars (@fig:sprs-learning).
 :::
 
 ::: figure fig:sprs-learning {fig=c6-sprs-learning width=0.95}
 Left: the $8$ learned columns as pictures of $4 \times 4$ points, from the first start (top) and from the second one (bottom). Right: the error $\lVert Y - DX \rVert_F$ divided by $\lVert Y \rVert_F$ after each round, solid for the first start and dashed for the second.
 :::
 
-In practice one runs the method from several starts and keeps the best result. The method with the update @eq:sprs-update is called the method of optimal directions [@engan1999]. The K-SVD method updates one column at a time, together with its row of coefficients, by a singular value decomposition [@aharonelad2006]. This update does not increase the error either.
+In practice one keeps the best result of several starts. The method with the update @eq:sprs-update is called the method of optimal directions [@engan1999]. The K-SVD method updates one column at a time, together with its row of coefficients, by a singular value decomposition [@aharonelad2006]. This update does not increase the error either.
 
-Is the bars' dictionary recognizable at all? Two bars that cross share one of $16$ points, so their product is $\frac14$. The coherence of the bars is $\frac14$, and $\frac12(1 + 4) = 2.5$. So for the true dictionary @thm:sprs-pursuit says that the coding step finds the exact codes with $k = 2$. This is why the error can reach $0$.
+The error can reach $0$ here because the bars have the coherence $\frac14$. Since $2 < \frac12(1 + 4)$, the coding step finds the exact codes once $D$ holds the bars (@thm:sprs-pursuit).
 
 ::: check chk:sprs-learning
 1. Why do we ask for unit columns in @eq:sprs-learning?

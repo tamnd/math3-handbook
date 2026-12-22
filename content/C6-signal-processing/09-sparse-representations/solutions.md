@@ -167,11 +167,29 @@ By the assumption $M(k) < 1 - M(k-1)$. If $t = 0$, then $s = 0$ and $h = 0$, whi
 :::
 
 ::: solution exr:sprs-compute
-The test `TestRecovery` in `examples/C6/sparse/sparse_test.go` runs the experiment, and with `SPARSE_ALL=1` it prints all shares. The table shows how many of $50$ vectors each method finds.
+The test `TestRecovery` in `examples/C6/sparse/sparse_test.go` runs the experiment, and with `SPARSE_ALL=1` it prints all shares. The table shows how many of the $50$ vectors each method finds.
 
-TABLE
+| $k$ | greedy, sizes $1$ to $2$ | basis pursuit, sizes $1$ to $2$ | greedy, falling sizes | basis pursuit, falling sizes |
+| --- | --- | --- | --- | --- |
+| $9$ | $50$ | $50$ | $50$ | $50$ |
+| $12$ | $49$ | $50$ | $50$ | $50$ |
+| $15$ | $46$ | $50$ | $50$ | $50$ |
+| $17$ | $33$ | $50$ | $50$ | $50$ |
+| $18$ | $34$ | $50$ | $50$ | $49$ |
+| $19$ | $22$ | $50$ | $50$ | $49$ |
+| $20$ | $23$ | $50$ | $50$ | $46$ |
+| $21$ | $17$ | $47$ | $50$ | $43$ |
+| $22$ | $8$ | $45$ | $50$ | $41$ |
+| $23$ | $5$ | $43$ | $50$ | $38$ |
+| $24$ | $5$ | $32$ | $50$ | $29$ |
+| $25$ | $0$ | $26$ | $50$ | $31$ |
+| $26$ | $1$ | $23$ | $50$ | $24$ |
+| $28$ | $0$ | $10$ | $50$ | $13$ |
+| $30$ | $0$ | $5$ | $50$ | $12$ |
 
-For the sizes between $1$ and $2$ both methods find all vectors up to $k = 9$.
+For the sizes between $1$ and $2$ both methods find all vectors up to $k = 9$. The share of the greedy method falls below one half at $k = 19$, and that of basis pursuit at $k = 26$.
+
+With the sizes $1, \frac45, (\frac45)^2, \dots$ the order is reversed. The greedy method finds all vectors up to $k = 30$, and basis pursuit falls below one half at $k = 26$. The largest entry stands out in each step, so the greedy choice is easy. Basis pursuit depends only on the support and the signs of $x$, not on the sizes (see @prop:sprs-dual-certificate).
 :::
 
 ::: solution exr:sprs-lean

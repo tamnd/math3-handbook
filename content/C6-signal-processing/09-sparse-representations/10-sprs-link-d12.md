@@ -8,7 +8,7 @@ We translate Section 9.6 into the language of D12.
 
 Consider the decision problem *sparse solution*. The input is a matrix $B$ and a vector $y$ with integer entries, and a number $k$. The question is whether $Bx = y$ has a rational solution $x$ with $\lVert x \rVert_0 \le k$.
 
-@prop:sprs-exact-cover is a [[polynomial-time-reduction|polynomial-time reduction]] (@def:npc-reduction) from exact cover by triples. The map sends a set $M$ of $3q$ elements and a list of triples to the matrix $B$ of zeros and ones, the vector $\mathbf{1}$ and the number $k = q$. It writes down $3q \cdot N$ entries, so it runs in polynomial time. The list has an exact cover if and only if the image has the answer yes.
+@prop:sprs-exact-cover is a [[polynomial-time-reduction|polynomial-time reduction]] (@def:npc-reduction) from exact cover by triples. The map sends a set of $3q$ elements and a list of $N$ triples to the matrix $B$, the vector $\mathbf{1}$ and $k = q$. It writes down $3qN$ entries, so it runs in polynomial time.
 
 Exact cover by triples is [[np-complete|NP-complete]] (@def:npc-complete). It contains the problem *3-dimensional matching*, in which each triple takes one element from each of three disjoint sets of $q$ elements. That problem is one of the $21$ in Karp's list [@karp1972], which D12 describes in @sec:ckl-karp. So *sparse solution* is [[np-hard|NP-hard]].
 

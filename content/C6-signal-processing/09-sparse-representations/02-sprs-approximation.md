@@ -2,9 +2,9 @@
 title: Jumps in two bases
 ---
 
-Many signals are smooth except at a few places, where they jump. A row of a picture jumps at the edges of the objects. We compare how fast the error falls in the Haar basis and in the Fourier basis for such functions.
+Many signals are smooth except at a few jumps. A row of a picture jumps at the edges of the objects. We compare how fast the error falls in the Haar basis and in the Fourier basis.
 
-A best approximation $f_k$ of $f \in L^2[0,1]$ in an orthonormal basis keeps $k$ coefficients of largest size, as in Section 9.1. The Haar system is an orthonormal basis of $L^2[0,1]$ (@prop:hilb-haar-complete). Its function $\psi_{j,l}$ has the height $2^{j/2}$ on the left half of the interval $[l 2^{-j}, (l+1) 2^{-j})$ and $-2^{j/2}$ on the right half. So the number $j$ says how fine the detail is.
+A best approximation $f_k$ of $f \in L^2[0,1]$ in an orthonormal basis keeps $k$ coefficients of largest size, as in Section 9.1. The Haar system is an orthonormal basis of $L^2[0,1]$ (@prop:hilb-haar-complete). Its function $\psi_{j,l}$ has the height $2^{j/2}$ on the left half of the interval $[l 2^{-j}, (l+1) 2^{-j})$ and $-2^{j/2}$ on the right half.
 
 ::: proposition prop:sprs-piecewise (Functions with jumps)
 Let $f : [0,1) \to \mathbb{R}$ have finitely many jumps, and let $f$ be Lipschitz on each interval between them.
@@ -14,7 +14,7 @@ Let $f : [0,1) \to \mathbb{R}$ have finitely many jumps, and let $f$ be Lipschit
 $$ K \, \lVert f - f_K \rVert^2 \longrightarrow \frac{1}{2\pi^2} \sum_{l=1}^{r} s_l^2 \quad (K \to \infty) . $$ {#eq:sprs-fourier-jump}
 :::
 
-If there is a jump, the limit is positive, and the Fourier error falls like $K^{-1/2}$ and no faster. The periodic function also jumps at $0$ when the values of $f$ at the two ends differ.
+So with a jump the Fourier error falls like $K^{-1/2}$ and no faster. The periodic function also jumps at $0$ when the values of $f$ at the two ends differ.
 
 ::: proof
 Part 1. Let $|f| \le M$, let $L$ be a Lipschitz constant for all pieces, and let $J$ be the number of jumps inside $(0,1)$. If no jump lies in the interval of $\psi_{j,l}$, compare each point $t$ of the left half with $t + 2^{-j-1}$:
@@ -32,23 +32,21 @@ $$ \lVert f - f_K \rVert^2 = \sum_{|n| > K} |\hat f(n)|^2 = \frac{1}{4\pi^2} \su
 Since $K \sum_{|n| > K} n^{-2} \to 2$, the product of $K$ and this sum tends to $\frac{1}{2\pi^2} \sum_l s_l^2$.
 :::
 
-The two estimates in part 1 show why the Haar basis copes with jumps. A jump touches one interval on each level, so it costs one large coefficient per level. A sinusoid is spread over the whole interval, and the jump affects all of them.
+A jump touches one Haar interval on each level, so it costs one large coefficient per level. A sinusoid is spread over the whole interval, and the jump affects all of them.
 
 ::: example ex:sprs-step (One step in both bases)
-Let $f = 1$ on $[0, \frac13)$ and $f = 0$ on $[\frac13, 1)$. Then $\lVert f \rVert^2 = \frac13$, and the constant term has the coefficient $\frac13$. On each level $j$ exactly one interval contains $\frac13$. The jump divides this interval in the ratio $1 : 2$ or $2 : 1$, because $2^j \cdot \frac13$ has the fractional part $\frac13$ or $\frac23$. In both cases the coefficient has the size $2^{j/2} \cdot \frac13 2^{-j}$ and the square $\frac19 2^{-j}$. So the best $k \ge 1$ terms are the constant and the levels $0, \dots, k-2$, and
-$$ \lVert f - f_k \rVert^2 = \sum_{j \ge k - 1} \tfrac19 2^{-j} = \tfrac49 \, 2^{-k} . $$ {#eq:sprs-step-haar}
-There is no smooth part here, so the error falls much faster than $\frac1k$. For $k = 4, 8, 16$ its square is $0.027778$, $0.0017361$ and $0.0000068$.
+Let $f = 1$ on $[0, \frac13)$ and $f = 0$ on $[\frac13, 1)$. Then $\lVert f \rVert^2 = \frac13$, and the constant term has the coefficient $\frac13$. On each level $j$ exactly one interval contains $\frac13$. The jump divides this interval in the ratio $1 : 2$ or $2 : 1$, because $2^j \cdot \frac13$ has the fractional part $\frac13$ or $\frac23$. In both cases the coefficient has the size $2^{j/2} \cdot \frac13 2^{-j}$ and the square $\frac19 2^{-j}$. So the best $k \ge 1$ terms are the constant and the levels $0, \dots, k-2$, and $\lVert f - f_k \rVert^2 = \sum_{j \ge k - 1} \frac19 2^{-j} = \frac49 \, 2^{-k}$. The function has no slopes, so the error falls much faster than $\frac1k$. For $k = 4, 8, 16$ its square is $0.027778$, $0.0017361$ and $0.0000068$.
 
-In the Fourier basis $|\hat f(n)|^2 = \frac{\sin^2(\pi n/3)}{\pi^2 n^2}$. The squared errors for $|n| \le 4, 8, 16$, that is for $9$, $17$ and $33$ terms, are $0.02275$, $0.01119$ and $0.00615$. The periodic function has two jumps of height $1$, so @eq:sprs-fourier-jump predicts $\frac{1}{\pi^2 K}$. For $K = 16$ this is $0.00633$.
+In the Fourier basis $|\hat f(n)|^2 = \frac{\sin^2(\pi n/3)}{\pi^2 n^2}$. The squared errors for $|n| \le 4, 8, 16$, that is for $9$, $17$ and $33$ terms, are $0.02275$, $0.01119$ and $0.00615$. With two jumps of height $1$, @eq:sprs-fourier-jump predicts $\frac{1}{\pi^2 K}$, and this is $0.00633$ for $K = 16$.
 :::
 
 ::: figure fig:sprs-jump {fig=c6-sprs-jump width=0.95}
 The step at $\frac13$ with $8$ Haar terms (left) and with $17$ Fourier terms (right). The Haar sum differs from the step only on an interval of length $\frac1{128}$.
 :::
 
-For smooth parts the order $\frac1k$ is the true one. The function $f(t) = t$ has equality in @eq:sprs-smooth-coefficient with $L = 1$, and its best approximation with $k = 2^n$ terms has the error $\frac{1}{\sqrt{12} \, k}$. The Haar functions are too rough for a ramp. Wavelets with $p$ vanishing moments, as in Chapter 7, have coefficients of the order $2^{-j(p + 1/2)}$ where $f$ is smooth enough. Only the few wavelets near a jump have larger ones.
+For smooth parts the order $\frac1k$ is the true one. The function $f(t) = t$ has equality in @eq:sprs-smooth-coefficient with $L = 1$, and its best approximation with $k = 2^n$ terms has the error $\frac{1}{\sqrt{12} \, k}$. The Haar basis has no slopes. Wavelets with $p$ vanishing moments, as in Chapter 7, have coefficients of the order $2^{-j(p + 1/2)}$ where $f$ is smooth enough.
 
-In two dimensions an edge is a curve, and it costs more. Take a picture that is constant on both sides of a curve of finite length, and square Haar functions of side $2^{-j}$ and height $2^j$. The curve meets at most about $C 2^j$ of these squares, and each of them has a coefficient of at most $M 2^{-j}$. We keep the levels $j < n$ along the curve, about $C 2^n$ terms. The squared error is at most about $\sum_{j \ge n} C 2^j M^2 4^{-j} = 2 C M^2 2^{-n}$. So $k$ terms leave an error of order $k^{-1/2}$, for the edges of a picture as for the Fourier series of one step.
+In a picture an edge is a curve, and it costs more. On level $j$ it meets about $2^j$ squares of side $2^{-j}$, not one. The same count then gives an error of order $k^{-1/2}$ for $k$ terms of a Haar basis of the square.
 
 ::: check chk:sprs-approximation
 1. Which Haar coefficients of the step at $\frac12$ are not $0$?

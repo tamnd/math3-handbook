@@ -9,11 +9,9 @@ A dictionary of $\mathbb{K}^m$ is a matrix $A = (a_1 \ \dots \ a_N)$ whose colum
 $$ \text{minimize } \lVert x \rVert_0 \quad \text{subject to} \quad Ax = y . $$ {#eq:sprs-l0}
 :::
 
-The columns of a dictionary are also called its *atoms*. For $N > m$ the null space of $A$ has the dimension $N - m > 0$, so each $y$ has infinitely many representations. For example, let the columns be $(1, 0)$, $(0, 1)$ and $\frac{1}{\sqrt2}(1, 1)$. The vector $(2, 2)$ has the representations $(2, 2, 0)$, $(0, 0, 2\sqrt2)$ and $(1, 1, \sqrt2)$, among others. The second one is the sparsest.
+The columns of a dictionary are also called its *atoms*. For $N > m$ the null space of $A$ has the dimension $N - m > 0$, so each $y$ has infinitely many representations. For example, with the columns $(1, 0)$, $(0, 1)$ and $\frac{1}{\sqrt2}(1, 1)$ the vector $(2, 2)$ has the representations $(2, 2, 0)$ and $(0, 0, 2\sqrt2)$, among others. The second one is the sparsest.
 
-::: remark rem:sprs-frame (Dictionaries and frames)
-A finite family that spans $\mathbb{K}^m$ is a frame in the sense of Section 6.4. The theory of frames computes one good representation of each $y$ by a linear formula, with the canonical dual frame. That representation has the smallest Euclidean norm, and it is seldom sparse.
-:::
+In the words of Section 6.4 a dictionary is a frame. Its canonical dual frame gives the representation with the smallest Euclidean norm, which is seldom sparse.
 
 ## When is a sparse representation unique?
 
@@ -23,7 +21,7 @@ Two representations $x$ and $z$ of the same $y$ differ by a vector of the null s
 Let $A$ be an $m \times N$ matrix with $N > m$. The **spark of a matrix** $A$ is the smallest number of linearly dependent columns of $A$. In other words, it is the smallest $\lVert v \rVert_0$ of a vector $v \ne 0$ with $Av = 0$. We write $\operatorname{spark}(A)$ for it.
 :::
 
-Any $m + 1$ columns are dependent, so $\operatorname{spark}(A) \le m + 1$. If no column is $0$, then $\operatorname{spark}(A) \ge 2$, and the value is $2$ exactly when two columns are parallel. The rank is the largest number of independent columns that we can choose. For the spark, each choice of fewer columns must be independent. To find it from the definition we would test all sets of columns, and there are too many of them. The next number needs only the products of pairs.
+Any $m + 1$ columns are dependent, so $\operatorname{spark}(A) \le m + 1$. If no column is $0$, then $\operatorname{spark}(A) \ge 2$, and the value is $2$ exactly when two columns are parallel. To find it from the definition we would test all sets of columns, and there are too many of them. The next number needs only the products of pairs.
 
 ::: definition def:sprs-coherence (Mutual coherence)
 The **mutual coherence** of a dictionary $A$ is
@@ -63,7 +61,7 @@ Part 2. Let $Av = 0$ with $v \ne 0$ and $\lVert v \rVert_0 = \operatorname{spark
 Part 3. Let $v \ne 0$ with $Av = 0$ and $s = \lVert v \rVert_0 = \operatorname{spark}(A)$. Add @eq:sprs-null-vector over the $s$ indices of the support: $\lVert v \rVert_1 \le \frac{s \mu}{1 + \mu} \lVert v \rVert_1$. So $s \ge \frac{1 + \mu}{\mu}$. The last claim follows from parts 1 and 3.
 :::
 
-So a small coherence is good. How small can it be? In a space of fixed dimension many unit vectors cannot be nearly orthogonal in pairs.
+How small can the coherence be? Many unit vectors cannot be nearly orthogonal in pairs.
 
 ::: proposition prop:sprs-welch (Welch bound)
 A dictionary with $N \ge 2$ columns in $\mathbb{K}^m$ satisfies the **Welch bound**
@@ -72,12 +70,12 @@ $$ \mu(A) \ge \sqrt{\frac{N - m}{m (N - 1)}} . $$ {#eq:sprs-welch}
 
 The idea is to compute the trace of $G^2$ for the matrix $G = A^*A$ in two ways. Its entries give at most $N + N(N - 1)\mu^2$. The matrix has at most $m$ nonzero eigenvalues with the sum $N$, which gives at least $\frac{N^2}{m}$. @exr:sprs-welch asks for the details.
 
-Three unit vectors in the plane at angles of $120$ degrees have $\mu = \frac12$, and @eq:sprs-welch gives $\sqrt{\frac{1}{2 \cdot 2}} = \frac12$. So the bound can be attained. For $m = 64$ and $N = 128$ it is $\sqrt{\frac{1}{127}} = 0.0887$.
+The bound can be attained (@exr:sprs-three-vectors). For $m = 64$ and $N = 128$ it is $\sqrt{\frac{1}{127}} = 0.0887$.
 
 ::: example ex:sprs-spikes-cosines (Spikes and cosines)
 Let the columns be the unit vectors $e_0, \dots, e_{m-1}$ of $\mathbb{R}^m$ and the vectors
 $$ c_k(n) = \sqrt{\tfrac2m} \cos\!\Big( \frac{\pi k (n + \frac12)}{m} \Big) \quad (1 \le k < m) , \qquad c_0(n) = \tfrac{1}{\sqrt m} . $$ {#eq:sprs-cosines}
-The vectors $c_k$ form an orthonormal basis of $\mathbb{R}^m$, the cosine basis that Section 8.3 uses for pictures. So the only products that matter are $\langle e_n, c_k \rangle = c_k(n)$. The largest size is $\mu = \sqrt{\frac2m} \cos \frac{\pi}{2m}$, at $n = 0$ and $k = 1$ among other places. @fig:sprs-coherence shows $m = 16$, where $\mu = 0.35185$.
+The vectors $c_k$ form an orthonormal basis of $\mathbb{R}^m$, the cosine basis that Section 8.3 uses for pictures. The largest product is $\mu = \sqrt{\frac2m} \cos \frac{\pi}{2m}$, at $n = 0$ and $k = 1$ among other places. @fig:sprs-coherence shows $m = 16$, where $\mu = 0.35185$.
 
 For $m = 64$, $\mu = 0.17672$ and $\frac12 (1 + \frac1\mu) = 3.33$. So a representation with at most $3$ nonzero entries is the only sparsest one.
 :::

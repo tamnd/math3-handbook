@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.25pt" height="119.15pt" viewBox="0 0 357.25 119.15">
-<!-- figure c6-sprs-learning from figs/C6/c6-sprs-learning.py, function learning; no label -->
-<metadata id="m3-figure">{"name": "c6-sprs-learning", "source": "figs/C6/c6-sprs-learning.py", "function": "learning", "labels": [], "sha256": "5c21c21a67411d172a11db70383853d547f06f26f24cd8a7a292e4dfa7da34c7", "alt": "Two panels. Left: two rows of eight small pictures of 4 by 4 cells. The first row, from the first start, shows the four rows and the four columns, one bar each. In the second row two pictures are mixtures of bars. Right: the relative error against the rounds 1 to 12. The first curve falls from 0.51 to 0 in eight rounds, the second falls from 0.53 and stays at 0.27."}</metadata>
+<!-- figure c6-sprs-learning from figs/C6/c6-sprs-learning.py, function learning; fig:sprs-learning -->
+<metadata id="m3-figure">{"name": "c6-sprs-learning", "source": "figs/C6/c6-sprs-learning.py", "function": "learning", "labels": ["fig:sprs-learning"], "sha256": "5c21c21a67411d172a11db70383853d547f06f26f24cd8a7a292e4dfa7da34c7", "alt": "Two panels. Left: two rows of eight small pictures of 4 by 4 cells. The first row, from the first start, shows the four rows and the four columns, one bar each. In the second row two pictures are mixtures of bars. Right: the relative error against the rounds 1 to 12. The first curve falls from 0.51 to 0 in eight rounds, the second falls from 0.53 and stays at 0.27."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

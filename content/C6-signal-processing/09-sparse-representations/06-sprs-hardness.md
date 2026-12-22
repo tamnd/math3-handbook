@@ -4,7 +4,7 @@ title: Why the search is hard
 
 Problem @eq:sprs-l0 has a direct solution. Try each set $S$ of $1$ column, then each set of $2$ columns, and so on, and test by least squares whether $y$ is in the span of $A_S$. For $N = 128$ and $k = 10$ there are $\binom{128}{10} = 226\,846\,154\,180\,800$ sets. At a million sets per second this takes more than seven years.
 
-Can a faster method exist for all matrices? We show that such a method would also solve a puzzle about sets, for which nobody knows a fast method.
+A faster method for all matrices would also solve a puzzle about sets, for which nobody knows a fast method.
 
 The puzzle is this. Given a set $M$ with $m = 3q$ elements and a list of subsets $T_1, \dots, T_N$ with three elements each, are there $q$ of them that are disjoint and have the union $M$? Such a choice is an *exact cover* by triples.
 
@@ -30,7 +30,7 @@ The list $\{1,2,3\}, \{1,2,4\}, \{3,5,6\}, \{4,5,6\}$ has the exact cover $\{1,2
 The list $\{1,2,3\}, \{1,4,5\}, \{2,4,6\}, \{3,5,6\}$ has no exact cover, because any two of its triples share one element. The columns of $B$ are independent here, and each element lies in two triples. So $x = (\frac12, \frac12, \frac12, \frac12)$ is the only solution, and it has $4$ nonzero entries.
 :::
 
-The proposition concerns all matrices with entries $0$ and $1$. It does not say that the problem is hard for the dictionaries of Section 9.4. If $\mu$ is small and $y$ has a sufficiently sparse representation, two fast methods find it. The next two sections prove this. The Link section at the end of the chapter states the hardness result in the language of computer science.
+The proposition concerns all matrices with entries $0$ and $1$. It does not say that the problem is hard for the dictionaries of Section 9.4. If $\mu$ is small and $y$ has a sufficiently sparse representation, two fast methods find it. The next two sections prove this. The Link section at the end of the chapter returns to the hardness.
 
 ::: check chk:sprs-hardness
 1. How does the number of sets of $k$ columns grow if we double $N$ and keep $k = 2$?

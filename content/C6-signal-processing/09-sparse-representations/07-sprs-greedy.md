@@ -2,7 +2,7 @@
 title: Orthogonal matching pursuit
 ---
 
-A greedy method builds the support one index at a time. It takes the column that is closest in direction to the part of $y$ that is still unexplained. Then it computes the best approximation of $y$ with all columns taken so far.
+A greedy method builds the support one index at a time. It takes the column that fits best to the unexplained part of $y$, and then uses all chosen columns as well as possible.
 
 ::: definition def:sprs-pursuit (Orthogonal matching pursuit)
 Let $A$ be a dictionary and $y \in \mathbb{K}^m$. **Orthogonal matching pursuit** starts with $S_0 = \emptyset$, $x^{(0)} = 0$ and $r_0 = y$. While $r_{n-1} \ne 0$, step $n$ does the following.
@@ -25,11 +25,11 @@ Step 1. The products of $r_0 = y$ with the columns are $3, 2, 2$ and $\frac13(3 
 
 Step 2. The products of $r_1$ are $\frac{16}{9}, -\frac49, -\frac49, 0$, so $S_2 = \{1, 4\}$. The least squares problem has the exact solution $y = 2a_1 + 3a_4$, so $r_2 = 0$ and $x^{(2)} = (2, 0, 0, 3)$.
 
-The coefficient of $a_4$ changed from $\frac{11}{3}$ to $3$ in the second step. The older method called *matching pursuit* keeps the first coefficient and only subtracts $\langle a_j, r \rangle a_j$ at each step. It does not reach $0$ here after two steps.
+The coefficient of $a_4$ changed from $\frac{11}{3}$ to $3$ in the second step. The older method called *matching pursuit* keeps the first coefficient and only subtracts $\langle a_j, r \rangle a_j$ at each step.
 :::
 
 ::: algorithm alg:sprs-pursuit (Orthogonal matching pursuit)
-The program keeps an orthonormal basis $q_1, q_2, \dots$ of the span of the chosen columns and extends it by one Gram-Schmidt step for each new column. Then the new residual is $r - \langle q, r \rangle q$. The numbers $t$ write the chosen columns in the basis $q$, and back substitution gives the coefficients at the end.
+The program extends an orthonormal basis `q` of the span of the chosen columns by one Gram-Schmidt step for each new column. The numbers `t` write the chosen columns in this basis, and back substitution gives the coefficients at the end.
 
 ```go file=examples/C6/sparse/pursuit.go region=pursuit
 // Pursuit runs orthogonal matching pursuit on y with the unit columns a,
@@ -90,11 +90,7 @@ For $l \notin S$ we get $|\langle a_l, r_{n-1} \rangle| \le \sum_{j \in S} |c_j|
 The chosen indices are different, so the method makes at most $k$ steps. It cannot stop earlier. If $r_n = 0$ with $n < k$, then $x^{(n)}$ is a representation of $y$ with fewer than $k$ nonzero entries, and this contradicts @thm:sprs-uniqueness. So $S_k = S$. Then $x$ itself has support in $S_k$ and residual $0$, and since the least squares problem has one solution, $x^{(k)} = x$.
 :::
 
-The proof uses the sizes $|c_j|$ only through their maximum. So the theorem covers every choice of the values on the support, even with entries of different scales. The condition is the one that gave uniqueness in @thm:sprs-uniqueness.
-
-For the spikes and the sinusoids in $\mathbb{C}^{64}$ we have $\mu = \frac18$, and the condition is $k < 4.5$. We ran the program on $1000$ random vectors with at most $4$ nonzero entries, and it found all of them. For the spikes and the cosines the condition is $k < 3.33$. The experiment of @fig:sprs-recovery in the next section shows that the method also finds most vectors with $10$ nonzero entries. The theorem is about the worst vector, and random vectors are seldom the worst.
-
-But the worst case exists. In @ex:sprs-pursuit-hand the coherence is $\frac23$, and the theorem promises only $k = 1$. @exr:sprs-greedy-fails gives a similar dictionary in which a vector with two nonzero entries misleads the method.
+For the spikes and the sinusoids in $\mathbb{C}^{64}$ we have $\mu = \frac18$, and the condition is $k < 4.5$. We ran the program on $1000$ random vectors with at most $4$ nonzero entries, and it found all of them. For the spikes and the cosines the condition is $k < 3.33$. The method also finds most random vectors with $10$ nonzero entries (@fig:sprs-recovery). But the theorem is about the worst vector, and @exr:sprs-greedy-fails gives a small dictionary in which a vector with two nonzero entries misleads the method.
 
 ::: check chk:sprs-greedy
 1. The columns of $A$ are an orthonormal basis. Which entries does orthogonal matching pursuit find first?
