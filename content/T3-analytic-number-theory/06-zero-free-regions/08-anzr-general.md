@@ -42,7 +42,7 @@ $$ \sigma \ge 1 - \frac{1}{57.54 \, (\log|t|)^{2/3} (\log\log|t|)^{1/3}} , \qqua
 [@ford2002b]. Nobody has found a better shape since 1958. The three widths are compared in @fig:anzr-regions.
 
 ::: figure fig:anzr-regions {fig=t3-anzr-regions width=0.8}
-The widths $\frac{1}{\log t}$ (solid), $\frac{\log\log t}{\log t}$ (dashed) and $\frac{1}{(\log t)^{2/3} (\log\log t)^{1/3}}$ (dotted) against $\log t$ on logarithmic scales. All constants are $1$. In this range the dashed curve is the highest one, but in the end the dotted one wins.
+The widths $\frac{1}{\log t}$ (solid), $\frac{\log\log t}{\log t}$ (dashed) and $\frac{1}{(\log t)^{2/3} (\log\log t)^{1/3}}$ (dotted) against $\log t$ on logarithmic scales. All constants are $1$. The dashed curve is the highest one up to the dot at $\log t = 5504$. From there the dotted one wins.
 :::
 
 The constants decide who wins at a given height. The region @eq:anzr-vinogradov-korobov is larger than Kadiri's only if $\big( \frac{\log t}{\log\log t} \big)^{1/3} > \frac{57.54}{5.69693}$. This means $\log t > 9429$.

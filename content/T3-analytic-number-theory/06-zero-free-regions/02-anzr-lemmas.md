@@ -27,7 +27,7 @@ which are the two bounds. For part 2 use part 1 for $f - f(0)$, whose real part 
 Cauchy's estimate @eq:cif-estimates needs $|f|$ on the circle. Here an upper bound for the real part is enough, because its mean value is $0$. The Schwarz lemma gives a second proof (@exr:anzr-borel-equality). A function that reaches the bound is shown in @fig:anzr-borel.
 
 ::: figure fig:anzr-borel {fig=t3-anzr-borel width=0.95}
-The function $f(z) = \frac{2z}{1 + z}$. Left: the circles of radius $\frac14$, $\frac12$ and $0.7$ in the unit disc. Right: their images in the half-plane $\operatorname{Re} w < 1$. The dots are $z = -\frac12$ and $f(-\frac12) = -2$, where the bound $\frac{2r}{1 - r}$ is reached.
+The function $f(z) = \frac{2z}{1 + z}$. Left: the circles of radius $\frac14$ (solid), $\frac12$ (dashed) and $0.7$ (dotted) in the unit disc. Right: their images in the half-plane $\operatorname{Re} w < 1$. The dots are $z = -\frac12$ and $f(-\frac12) = -2$, where the bound $\frac{2r}{1 - r}$ is reached.
 :::
 
 The main theorems use only the bound for $f'$, and @exr:anzr-entire uses part 2.
