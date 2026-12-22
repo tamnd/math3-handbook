@@ -40,14 +40,15 @@ The book is for students in the fourth year of university who have finished A7 C
 
 You do not need manifolds, sheaves, categories, complex analysis or projective geometry. You need these parts of earlier books.
 
-- From A7: its path to this book. This is Chapters 1 to 9, Sections 10.1 to 10.3, and Chapter 11. Read also Section 10.4 on Dedekind domains. These chapters give the prime spectrum, localization, integral extensions, the Nullstellensatz, Noether normalization, Krull's principal ideal theorem, Hilbert functions, discrete valuation rings and regular local rings.
+- From A7: its path to this book. This is Chapters 1 to 9, Sections 10.1 to 10.3, and Chapter 11. Read also Sections 10.4 and 10.5 on Dedekind domains, for Chapter 8. These chapters give the prime spectrum, localization, integral extensions, the Nullstellensatz, Noether normalization, Krull's principal ideal theorem, Hilbert functions, discrete valuation rings and regular local rings.
 - From G1: Chapters 1 to 4 and Sections 5.1 and 5.2. They give topologies, continuous maps, subspaces and products, connected spaces, compact spaces and Hausdorff spaces.
-- From A5: Chapter 1 for the degree of an extension, Chapter 2 for the resultant, Chapter 4 for separable extensions and the primitive element theorem, and Chapter 11 for the transcendence degree and Lüroth's theorem.
-- From A4: Chapters 1 to 6 and 11. They give ideals and quotients, unique factorization in polynomial rings, and Hilbert's basis theorem with the first varieties.
-- From A2: Chapter 10 for quadratic forms, Chapter 11 for tensor products, and Sections 12.1 to 12.5 for exterior powers and the Plücker coordinates.
+- From A5: Chapter 1 for the degree of an extension, Chapter 2 for the resultant, Chapter 4 for separable extensions and the primitive element theorem. Read also Section 5.1 for finite fields, Section 10.1 for the discriminant, and Chapter 11 for the transcendence degree and Lüroth's theorem.
+- From A4: Chapters 1 to 7 and 9 to 11. They give ideals and quotients, unique factorization in polynomial rings, the Chinese remainder theorem, the Smith and Jordan normal forms, and Hilbert's basis theorem with the first varieties.
+- From A6: Chapter 5 for tensor products of algebras, Sections 9.3 and 9.4 for the length of a module, and Section 12.3 for Nakayama's lemma.
+- From A2: Section 2.2 for quotient spaces, Sections 3.1 to 3.4 for dual spaces, and Chapter 10 for quadratic forms. Read also Chapter 11 for tensor products, and Sections 12.1 to 12.5 for exterior powers and the Plücker coordinates.
 - From A3: the actions of groups of Chapter 4, for Chapters 11 and 12.
 
-The closure of this book also holds A1, A6, F1, F3, N1 and N3, and the school volumes except S22. Take the test @sec:g7-are-you-ready first. It takes about 45 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
+The closure of this book also holds A1, F1, F3, N1 and N3, and the school volumes except S22. Take the test @sec:g7-are-you-ready first. It takes about 45 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start. @sec:g7-recall lists what the book recalls from the earlier volumes.
 
 ## How a chapter goes
 
@@ -107,7 +108,7 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 
 - The milestone: Chapters 1 and 2, Sections 3.1 to 3.7, 4.1 to 4.7 and 5.1 to 5.6. After these, read Sections 10.1 to 10.5 and 11.1 to 11.4.
 - The path to G13 Schemes: Chapters 1 to 8, Sections 9.1 to 9.4, and Chapter 12.
-- The path to A11 Algebraic Groups: Chapters 1 to 5 and Sections 8.1, 8.2, 10.1 to 10.4, 10.6 and 12.1 to 12.7.
+- The path to A11 Algebraic Groups: Chapters 1 to 5 and Sections 8.1, 8.2, 10.1 to 10.4, 10.6 and 12.1 to 12.7. In Section 8.2, leave out the examples of smooth plane curves. They use Sections 6.4 and 7.5, and nothing on this path needs them.
 - The path to G29 Singularities: Chapters 1 to 9.
 - The path to A28, A30 and C32: Chapters 1 to 5 and 10, with Sections 6.1 to 6.4, 7.1 to 7.4 and 7.7.
 - A course of one semester: Chapters 1 to 7, then Sections 10.1 to 10.5 and 11.1 to 11.4.

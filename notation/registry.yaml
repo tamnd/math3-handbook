@@ -214,6 +214,8 @@ symbols:
         meaning: the action variable I_j, the integral of p dq over gamma_j, divided by 2 pi
       - scope: A7/13-groebner-bases
         meaning: the l-th elimination ideal of I, its elements without x_1, ..., x_l
+      - scope: N11/02-sobolev-embeddings
+        meaning: the Riesz potential of order 1 of f
   - latex: 'I'
     meaning: the identity matrix, when its size is clear
     concept: identity-matrix
@@ -433,6 +435,9 @@ symbols:
     meaning: the coordinate vector of a vector in a basis, as [\mathbf{x}]_{\mathcal{B}}
     concept: coordinate-vector
     volume: A1
+    local:
+      - scope: N11/02-sobolev-embeddings
+        meaning: the Hölder seminorm of u with the exponent gamma
   - latex: '\det .'
     meaning: the determinant of a square matrix
     concept: determinant
@@ -2465,6 +2470,9 @@ symbols:
     meaning: the complete bipartite graph with sides of p and q vertices, as K_{p,q}
     concept: complete-bipartite-graph
     volume: D1
+    local:
+      - scope: N11/02-sobolev-embeddings
+        meaning: the constant in the Sobolev inequality of this chapter, as K_{n,p}
   - latex: 'K_{.}'
     meaning: the complete graph on n vertices, as K_n
     concept: complete-graph
@@ -3750,6 +3758,8 @@ symbols:
         meaning: the renewal times
       - scope: P4/08-branching-processes
         meaning: the number of children of the first n individuals, a sum of i.i.d. variables
+      - scope: N11/02-sobolev-embeddings
+        meaning: the best constant in the Sobolev inequality for p = 2
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -8140,6 +8150,9 @@ symbols:
     meaning: the optimal value of a problem, the infimum of the objective function over the feasible set
     concept: optimal-value
     volume: C4
+    local:
+      - scope: N11/02-sobolev-embeddings
+        meaning: the Sobolev exponent np/(n - p) of p < n
   - latex: 'T_C(.)'
     meaning: the tangent cone of a set C at a point x
     concept: tangent-cone
@@ -8274,6 +8287,8 @@ symbols:
         meaning: the Poisson modification of a subharmonic function u in a closed coordinate disc B, as u_B
       - scope: P4/13-donsker
         meaning: 'the probability that the simple walk is at 0 at the time 2k, as u_{2k}'
+      - scope: N11
+        meaning: the mean of u over the set E, as u_E
   # C4 Optimization, Chapter 11
   - latex: '\sigma^2(.)'
     meaning: the variance sigma^2(x) of the stochastic gradient at x
@@ -11803,6 +11818,11 @@ symbols:
   - latex: 'H_0^{.}(.)'
     meaning: the closure of the test functions on U in the Sobolev space H^k(U)
     concept: sobolev-space-zero-boundary
+    volume: N11
+  # N11 Elliptic Equations, Chapter 2
+  - latex: 'C^{.,.}(.)'
+    meaning: the functions with m derivatives, those of order m Hölder continuous
+    concept: holder-continuous
     volume: N11
   # N11 Elliptic Equations, Chapter 3
   - latex: 'H^{-1}(.)'
