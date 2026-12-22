@@ -78,7 +78,7 @@ For $H = 0.8$ the covariance of the first two unit increments is $\frac12(2^{1.6
 A simulated path of fractional Brownian motion on $[0, 1]$ for (a) $H = 0.3$, (b) $H = 0.5$, (c) $H = 0.8$, at $512$ steps and with the same normal numbers, from numpy seed $11$. A small $H$ gives a rough path that turns back often, and a large $H$ a smoother path that keeps its direction for longer.
 :::
 
-The definition says nothing on the paths. For each $H$ there is a version with continuous paths. We do not prove it here: it follows from $\mathbb{E}[(X_t - X_s)^2] = |t - s|^{2H}$ and the criterion of Chapter 10.
+The definition says nothing on the paths. For each $H$ there is a version with continuous paths, which we do not prove. It follows from $\mathbb{E}[(X_t - X_s)^2] = |t - s|^{2H}$ and the criterion of Chapter 10.
 
 ::: check chk:gpr-bridge
 1. Find the law of $B_{1/2}$ given $B_1 = 3$.

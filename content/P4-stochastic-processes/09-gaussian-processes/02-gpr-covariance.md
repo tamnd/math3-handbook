@@ -10,7 +10,7 @@ $$ \sum_{i=1}^{n} \sum_{j=1}^{n} a_i a_j K(t_i, t_j) \ge 0 $$ {#eq:gpr-psd}
 for all $n \ge 1$, all $t_1, \ldots, t_n \in T$ and all real $a_1, \ldots, a_n$.
 :::
 
-In other words, each matrix $(K(t_i, t_j))$ is symmetric and positive semidefinite. The name is justified by the next theorem.
+In other words, each matrix $(K(t_i, t_j))$ is symmetric and positive semidefinite.
 
 ::: theorem thm:gpr-existence (Covariance functions and Gaussian processes)
 Let $T$ be a nonempty set.
@@ -25,7 +25,7 @@ Let $T$ be a nonempty set.
 2. For a finite $J \subseteq T$ the matrix $K_J = (K(s, t))_{s, t \in J}$ is symmetric and positive semidefinite, so there is a Gaussian vector with the law $\mu_J = \mathcal{N}(m_J, K_J)$, where $m_J = (m(t))_{t \in J}$ (@prop:lind-gaussian-linear). To leave out some coordinates is a linear map. So for $I \subseteq J$ the image of $\mu_J$ on $\mathbb{R}^I$ is $\mathcal{N}(m_I, K_I) = \mu_I$, and the family $(\mu_J)$ is projective. By @cor:kext-existence there is a process with these finite-dimensional distributions. It is Gaussian, and it has the mean $m$ and the covariance $K$. A Gaussian vector is fixed by its mean and its covariance matrix (@def:lind-gaussian-vector), so there is no other choice for the $\mu_J$.
 :::
 
-The matrices $K_J$ need not be invertible. For $n$ different times, $K_J$ is singular exactly when some combination $\sum a_i X_{t_i}$ with $a \ne 0$ is almost surely constant. Brownian motion has this at the time $0$, where $B_0 = 0$. A formula with $K_J^{-1}$ therefore needs a stronger hypothesis: @eq:gpr-psd with $> 0$ for different times and $a \ne 0$. We will say so each time.
+The matrices $K_J$ need not be invertible. For $n$ different times, $K_J$ is singular exactly when some combination $\sum a_i X_{t_i}$ with $a \ne 0$ is almost surely constant. Brownian motion has this at the time $0$, where $B_0 = 0$. A formula with $K_J^{-1}$ therefore needs a stronger hypothesis: @eq:gpr-psd with $> 0$ for different times and $a \ne 0$.
 
 ## New covariances from old
 
@@ -64,7 +64,7 @@ A centered Gaussian process with this covariance has $\operatorname{Var}(X_{t+1}
 Three simulated paths on $[0, 3]$ for each of the four covariance functions: (a) $\min(s, t)$, (b) $e^{-|s - t|}$, (c) the squared exponential with $\ell = \frac12$, (d) the periodic one with $\ell = 1$. Each panel uses the same normal numbers, from numpy seed $9$.
 :::
 
-The four examples give the parts for Mauna Loa. A squared exponential with a long length serves for the trend. A periodic function times a slowly falling one serves for a season that changes its shape over the decades.
+For Mauna Loa, a squared exponential with a long length serves for the trend. A periodic function times a slowly falling one serves for a season that changes its shape.
 
 ## Sampling on a grid
 
@@ -74,10 +74,32 @@ For times $t_1, \ldots, t_n$ write $K_J = L L^{\mathsf T}$ with a lower triangul
 The function `Factor` accepts semidefinite matrices. In floating point a zero pivot comes out as a small number, often negative, so pivots up to a tolerance count as $0$. The cost is about $n^3/6$ multiplications.
 
 ```go file=examples/P4/gaussproc/gaussproc.go region=sample
+// Factor returns a lower triangular L with L L^T = K for a symmetric positive
+// semidefinite K. A pivot of size at most tol counts as 0 and gives a zero column.
+func Factor(K [][]float64, tol float64) ([][]float64, error) {
+    L := make([][]float64, len(K))
+    for i := range L {
+        L[i] = make([]float64, i+1)
+        for j := 0; j <= i; j++ {
+            s := K[i][j]
+            for k := 0; k < j; k++ {
+                s -= L[i][k] * L[j][k]
+            }
+            if i > j && L[j][j] > 0 {
+                L[i][j] = s / L[j][j]
+            } else if i == j && s > tol {
+                L[i][i] = math.Sqrt(s)
+            } else if i == j && s < -tol {
+                return nil, errors.New("gaussproc: matrix not positive semidefinite")
+            }
+        }
+    }
+    return L, nil
+}
 ```
 :::
 
-The tolerance matters. The squared exponential covariance is positive definite, but on a fine grid its later pivots are below the rounding errors, and the plain Cholesky factorization stops at one of them.
+The squared exponential covariance shows why. It is positive definite, but on a fine grid its later pivots are below the rounding errors.
 
 ## Continuity in mean square
 

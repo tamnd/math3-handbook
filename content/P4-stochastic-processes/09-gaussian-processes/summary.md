@@ -9,7 +9,7 @@ title: Summary
 - A stationary Gaussian Markov process that is continuous in probability has the covariance $\sigma^2 e^{-\lambda |s - t|}$, and for $\sigma, \lambda > 0$ this is the Ornstein-Uhlenbeck process, a time change of Brownian motion (@prop:gpr-doob, @prop:gpr-ou-time-change).
 - The Brownian bridge $B_t - tB_1$ is independent of $B_1$, and its law is that of $B$ given $B_1 = 0$ (@prop:gpr-bridge). Fractional Brownian motion exists for $0 < H < 1$ (@prop:gpr-fbm).
 - A centered Gaussian process on $[0, 1]$ with continuous paths and a continuous covariance is a series of independent normal multiples of fixed functions, in mean square (@thm:gpr-karhunen-loeve).
-- Given noisy values with an invertible matrix $A$, a Gaussian process is again Gaussian, with an explicit mean and covariance (@thm:gpr-posterior). The band is only as good as the chosen covariance: the best fit to Mauna Loa to 2015 held $50$ of $120$ later months.
+- Given noisy values with an invertible matrix $A$, a Gaussian process is again Gaussian, with an explicit mean and covariance (@thm:gpr-posterior). The band is only as good as the chosen covariance.
 
 ## Symbols
 

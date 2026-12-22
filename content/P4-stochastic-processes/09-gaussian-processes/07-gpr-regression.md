@@ -28,7 +28,7 @@ $$ \operatorname{Cov}(R_s, R_t) = \operatorname{Cov}(R_s, X_t) = K(s, t) - \lang
 3. $A$ is symmetric and positive definite, so $A = LL^{\mathsf T}$ with an invertible $L$ (@thm:cholesky). Then $Y$ has the law of $m_n + LZ$ with a standard normal vector $Z$. The substitution $y = m_n + Lz$ with the determinant $\det L = \sqrt{\det A}$ gives the density.
 :::
 
-For one time $s$ this is @prop:cexp-gaussian. Predictions with $\hat m_y$ and $\hat K$ are called **Gaussian process regression**. Three facts help to read @eq:gpr-posterior.
+For one time $s$ this is @prop:cexp-gaussian. Predictions with $\hat m_y$ and $\hat K$ are called **Gaussian process regression**. Three remarks:
 
 - $\hat K$ does not depend on the values $y$. The band is known before the data come, if $K$ and $\sigma^2$ are.
 - For $\sigma^2 = 0$ we have $\hat m_y(t_i) = y_i$ and $\hat K(t_i, t_i) = 0$: the prediction passes through the data.
@@ -38,6 +38,20 @@ For one time $s$ this is @prop:cexp-gaussian. Predictions with $\hat m_y$ and $\
 One Cholesky factorization of $A$ costs about $n^3/6$ multiplications. Then each mean costs $n$ and each variance about $n^2/2$. The code is for $m = 0$.
 
 ```go file=examples/P4/gaussproc/gaussproc.go region=posterior
+// At returns the mean and the variance of X_s given the values y at the times
+// p.t. Here p.L is the Cholesky factor of A, and p.alpha solves A alpha = y.
+func (p *Posterior) At(s float64) (mean, variance float64) {
+    c := make([]float64, len(p.t))
+    for i, u := range p.t {
+        c[i] = p.k(s, u)
+        mean += c[i] * p.alpha[i]
+    }
+    variance = p.k(s, s)
+    for _, w := range forward(p.L, c) {
+        variance -= w * w
+    }
+    return mean, variance
+}
 ```
 :::
 
@@ -54,9 +68,21 @@ The mean $\hat m_y$ of @ex:gpr-toy (solid) with the band of $1.96$ standard devi
 The covariance has parameters $\theta$, such as a variance and a length. The usual choice maximizes the logarithm of the density, @eq:gpr-marginal with $A = A_\theta$, at the data $y$. We call it the log likelihood of $\theta$. The first term rewards a covariance that explains the data. The term $-\frac12 \ln \det A$ punishes one that could explain anything. In @ex:gpr-toy the log likelihood is $-4.23$ for the length $1$, $-5.78$ for $0.1$ and $-34.54$ for $10$.
 
 ::: algorithm alg:gpr-fit (Fit the parameters by the likelihood)
-The log likelihood can have several local maxima, so a search from one start proves little. The function searches from many starts. `Minimize` is a quasi-Newton descent. The result is the best maximum found, and there is no guarantee that it is the global one.
+The log likelihood can have several local maxima, so the function searches from many starts. `Minimize` is a quasi-Newton descent for $-l$, where $l$ is the log likelihood. The best maximum found need not be the global one.
 
 ```go file=examples/P4/gaussproc/gaussproc.go region=fit
+    for r := 0; r < restarts; r++ { // the first start is the given one
+        u := make([]float64, len(start))
+        for i := range u {
+            u[i] = math.Log(start[i])
+            if r > 0 {
+                u[i] += 2*rng.Float64() - 1
+            }
+        }
+        if u, v := Minimize(f, u); v < best { // f(u) = -l(exp u)
+            best, bestU = v, u
+        }
+    }
 ```
 :::
 
@@ -64,13 +90,12 @@ The log likelihood can have several local maxima, so a search from one start pro
 
 We use the $694$ months to December 2015, with their mean $351.23$ ppm subtracted, and hold out the $120$ months from 2016 to 2025. The covariance is that of Carl Rasmussen and Christopher Williams [@rasmussenwilliams2006, Section 5.4.3]. For the difference $d$ of two times in years it is
 $$ \theta_1^2 e^{-\frac{d^2}{2 \theta_2^2}} + \theta_3^2 \exp\Big( -\frac{d^2}{2 \theta_4^2} - \frac{2 \sin^2(\pi d)}{\theta_5^2} \Big) + \theta_6^2 \Big( 1 + \frac{d^2}{2 \theta_8 \theta_7^2} \Big)^{-\theta_8} + \theta_9^2 e^{-\frac{d^2}{2 \theta_{10}^2}} , $$ {#eq:gpr-mauna-loa}
-with independent noise of the variance $\theta_{11}^2$. The terms stand for the slow trend, the season, irregularities over a few years, and errors that last some weeks. The first two and the last are covariance functions by @prop:gpr-closure and @ex:gpr-four-covariances. We fix $\theta_8 = 1$. Then the third is $\theta_6^2$ times the characteristic function of a Laplace law (@ex:chf-laplace-cauchy), so @thm:gpr-spectral applies. With $\theta_8$ free the likelihood does not decide it: it rises slowly, by about $2$, while $\theta_8$ runs to $0$.
+with independent noise of the variance $\theta_{11}^2$. The terms stand for the slow trend, the season, irregularities over a few years, and errors that last some weeks. The first two and the last are covariance functions by @prop:gpr-closure and @ex:gpr-four-covariances. We fix $\theta_8 = 1$. Then the third is $\theta_6^2$ times the characteristic function of a Laplace law (@ex:chf-laplace-cauchy), so @thm:gpr-spectral applies. With $\theta_8$ free the likelihood rises slowly, by about $2$, while $\theta_8$ runs to $0$.
 
 `Fit` with $30$ starts from seed $1$ ends at three different local maxima. The log likelihood is $-162.09$ at the best of them, reached from $6$ starts, $-162.27$ at the second, reached from $22$, and $-180.17$ at the third. The first two differ mainly in the trend.
 
 | | best maximum | second maximum |
 | --- | --- | --- |
-| log likelihood to 2015 | $-162.09$ | $-162.27$ |
 | trend, size $\theta_1$ and length $\theta_2$ | $195$ ppm, $127$ years | $60$ ppm, $36$ years |
 | season, size $\theta_3$ and length $\theta_4$ | $2.8$ ppm, $146$ years | $2.8$ ppm, $144$ years |
 | noise $\theta_{11}$ | $0.20$ ppm | $0.20$ ppm |
@@ -78,19 +103,18 @@ with independent noise of the variance $\theta_{11}^2$. The terms stand for the 
 | months inside the band of $95$ percent | $50$ of $120$ | $117$ of $120$ |
 | December 2025: error, half width of the band | $3.98$, $3.01$ ppm | $1.86$, $5.72$ ppm |
 | one month ahead: mean absolute error | $0.29$ ppm | $0.28$ ppm |
-| months inside the band | $107$ of $120$ | $109$ of $120$ |
 
-An error is the measured value minus the prediction, and the bands are for noisy values. The rule was to take the best likelihood. So our forecast made at the end of 2015 is the first column, and it fails (@fig:gpr-mauna-loa). Its mean error is above the $2.03$ ppm of the formula of Section 9.1, and its band holds $50$ of the $120$ months.
+An error is the measured value minus the prediction, and the bands are for noisy values. The rule was to take the best likelihood. So our forecast made at the end of 2015 is the first column, and it fails (@fig:gpr-mauna-loa). Its mean error is above the $2.03$ ppm of the formula of Section 9.1.
 
 ::: figure fig:gpr-mauna-loa {fig=p4-gpr-mauna-loa width=1.0 panels=2}
 The prediction for 2016 to 2025 from the months to December 2015 with its band of $95$ percent, and the held-out months (dots). (a) At the best maximum the measured values leave the band at the top. (b) At the second maximum the band is wider and holds $117$ of the $120$ months.
 :::
 
-Why do two parameter sets that explain the past equally well disagree about the future? In the first the trend has the length $127$ years. It is nearly a fixed smooth curve over ten years, so the band stays narrow. In the second it can bend within some decades. The $58$ years of data contain less than two such lengths, and a difference of $0.18$ in the log likelihood is no evidence for either. The held-out months do favour the second, but nobody could choose it by this test in 2015.
+Why do two parameter sets that explain the past equally well disagree about the future? In the first the trend has the length $127$ years. It is nearly a fixed smooth curve over ten years, so the band stays narrow. In the second it can bend within some decades. The $58$ years of data contain less than two such lengths, and a difference of $0.18$ in the log likelihood is no evidence for either.
 
-The band treats the parameters and the subtracted mean as known, so it is too narrow for an honest doubt. A better analysis averages over $\theta$. Nor do the $120$ months give $120$ independent tests. The errors of one forecast share the error of one trend, so the count $117$ of $120$ is close to one lucky trial.
+The band treats the parameters and the subtracted mean as known, so it is too narrow for an honest doubt. Nor do the $120$ months give $120$ independent tests. The errors of one forecast share the error of one trend, so the count $117$ of $120$ is close to one lucky trial.
 
-The prediction for the next month is a better test. We keep the parameters of 2015, and for each held-out month we condition on all months before it. The half width of the band is $0.58$ ppm, and both columns do nearly the same: $107$ and $109$ of $120$ months are inside, where $114$ would be expected. The band is a little too narrow here as well. For the next month the model is useful. For ten years its answer depends on what one believes about the trend, and the data to 2015 do not settle that.
+The prediction for the next month is a better test. We keep the parameters of 2015, and for each held-out month we condition on all months before it. The half width of the band is $0.58$ ppm, and both columns do nearly the same: $107$ and $109$ of $120$ months are inside, where $114$ would be expected. For ten years the answer depends on what one believes about the trend.
 
 ::: check chk:gpr-regression
 1. Two observations at the same time $t_1 = t_2$ and $\sigma^2 = 0$. What goes wrong, and what does it mean?

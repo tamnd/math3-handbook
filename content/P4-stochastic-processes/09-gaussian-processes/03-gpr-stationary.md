@@ -28,7 +28,7 @@ Part 2 needs the Gaussian hypothesis. Let $X_t$, $t \in \mathbb{Z}$, be independ
 
 ## The spectral measure
 
-Which functions $r$ can occur? For a continuous $r$ on $\mathbb{R}$ the answer follows from Bochner's theorem of P3. A measure $\mu$ on $\mathbb{R}$ is called symmetric when $\mu(-A) = \mu(A)$ for all Borel sets $A$.
+The possible continuous functions $r$ on $\mathbb{R}$ follow from Bochner's theorem of P3. A measure $\mu$ on $\mathbb{R}$ is called symmetric when $\mu(-A) = \mu(A)$ for all Borel sets $A$.
 
 ::: theorem thm:gpr-spectral (Spectral representation of a stationary covariance)
 Let $r \colon \mathbb{R} \to \mathbb{R}$ be continuous. Then $r$ is the covariance of a weakly stationary process on $\mathbb{R}$ if and only if there is a finite symmetric Borel measure $\mu$ on $\mathbb{R}$ with
@@ -61,7 +61,7 @@ $$ X_t = \sum_{k=1}^{n} \sqrt{c_k} \, \big( A_k \cos(x_k t) + B_k \sin(x_k t) \b
 is Gaussian, and its covariance is $\sum_k c_k \cos(x_k (t - s))$.
 :::
 
-Example 3 shows what $\mu$ measures. The process is a sum of independent waves, and the wave with the angular frequency $x_k$ contributes $c_k$ to the variance. The general spectral measure spreads the variance $r(0)$ over all frequencies (@fig:gpr-spectral).
+In 3 the process is a sum of independent waves, and the wave with the angular frequency $x_k$ contributes $c_k$ to the variance. The general spectral measure spreads the variance $r(0)$ over all frequencies (@fig:gpr-spectral).
 
 ::: figure fig:gpr-spectral {fig=p4-gpr-spectral width=1.0 panels=2}
 Two covariances with $r(0) = 1$ and their spectral densities. In (a) $e^{-|t|}$ has a corner at $0$, and $e^{-t^2/2}$ is smooth there. In (b) the first has the Cauchy density, with much mass at high frequencies, and the second has the standard normal density.

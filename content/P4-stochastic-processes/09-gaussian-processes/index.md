@@ -8,9 +8,9 @@ The carbon dioxide in the air has been measured on Mauna Loa in Hawaii each mont
 The monthly means at Mauna Loa in parts per million (ppm), March 1958 to December 2025, from the file of NOAA. The dashed line marks the end of 2015. The months after it are held out in Section 9.7.
 :::
 
-A Gaussian process answers with a law on curves. Its mean and its covariance fix it, and the law given some values follows by linear algebra. This chapter finds the functions that can be a covariance, studies the processes that they define, and ends with the prediction.
+A Gaussian process answers with a law on curves. Its mean and its covariance fix it, and the law given some values follows by linear algebra.
 
-The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy. The record of Mauna Loa is measured data. All paths in the other figures are simulated.
+The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The record of Mauna Loa is measured data. All paths in the other figures are simulated.
 
 ## Goals
 

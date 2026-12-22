@@ -37,7 +37,7 @@ The first equation gives independent standard normal $Z_k$ (@prop:lind-uncorrela
 2. Let $S_n(t)$ be the partial sum. For $m < n$ we have $\mathbb{E}[(S_n(t) - S_m(t))^2] = \sum_{m < k \le n} \lambda_k e_k(t)^2$, so the partial sums are a Cauchy sequence in mean square and have a limit $X_t$. Each combination $\sum_i a_i X_{t_i}$ is the limit in mean square of $\sum_i a_i S_n(t_i)$, so it is normal or constant. Finally $\mathbb{E}[X_s X_t] = \lim_n \sum_{k \le n} \lambda_k e_k(s) e_k(t) = K(s, t)$.
 :::
 
-The theorem claims convergence in mean square, uniformly in $t$. It does not claim that the series converges uniformly on almost every path. Chapter 10 proves this for Brownian motion.
+The theorem does not claim that the series converges uniformly on almost every path. Chapter 10 proves this for Brownian motion.
 
 ::: example ex:gpr-bridge-expansion (The bridge as a sine series)
 Let $K(s, t) = \min(s, t) - st$, let $f$ be continuous and $u(s) = \int_0^1 K(s, t) f(t) \, dt$. Then
@@ -53,7 +53,7 @@ with independent standard normal $Z_0, Z_1, \ldots$
 
 The Karhunen-Loève expansion of Brownian motion itself is different. Its functions and numbers are
 $$ e_k(t) = \sqrt2 \sin\big( (k - \tfrac12) \pi t \big) , \qquad \lambda_k = \frac{1}{(k - \frac12)^2 \pi^2} \qquad (k \ge 1) , $$ {#eq:gpr-brownian-eigen}
-by the same method (@exr:gpr-eigenvalues). The numbers $\lambda_k$ say how much each term matters. The total $\int_0^1 \mathbb{E}[B_t^2] \, dt = \frac12$ is the sum of the $\lambda_k$. The first, $4/\pi^2 \approx 0.405$, has $81$ percent of it, the first four together have $95$ percent, and the first $50$ have $99.6$ percent (@fig:gpr-karhunen).
+by the same method (@exr:gpr-eigenvalues). The total $\int_0^1 \mathbb{E}[B_t^2] \, dt = \frac12$ is the sum of the $\lambda_k$. The first, $4/\pi^2 \approx 0.405$, has $81$ percent of it, the first four together have $95$ percent, and the first $50$ have $99.6$ percent (@fig:gpr-karhunen).
 
 ::: figure fig:gpr-karhunen {fig=p4-gpr-karhunen width=1.0 panels=2}
 Brownian motion on $[0, 1]$. (a) The first four eigenfunctions $e_1, \ldots, e_4$. (b) One simulated path with $50$ terms of its expansion, and the sum of the first $4$ terms, from numpy seed $5$.

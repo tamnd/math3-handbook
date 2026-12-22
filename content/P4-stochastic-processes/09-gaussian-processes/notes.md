@@ -10,7 +10,7 @@ The covariance for Mauna Loa is that of Carl Rasmussen and Christopher Williams 
 
 ## Where it goes
 
-Chapter 10 gives a condition on the covariance under which a version with continuous paths exists. It also shows that the series @eq:gpr-wiener-series converges uniformly with probability $1$.
+Chapter 10 gives a condition on the covariance under which a version with continuous paths exists.
 
 ## Further reading
 

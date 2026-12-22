@@ -69,6 +69,8 @@ func Factor(K [][]float64, tol float64) ([][]float64, error) {
 	return L, nil
 }
 
+// endregion
+
 // Sample draws the values at the times t of a centered Gaussian process
 // with the covariance function k.
 func Sample(t []float64, k Cov, rng *rand.Rand) ([]float64, error) {
@@ -85,10 +87,6 @@ func Sample(t []float64, k Cov, rng *rand.Rand) ([]float64, error) {
 	}
 	return x, nil
 }
-
-// endregion
-
-// region posterior
 
 // Posterior is the law of a centered Gaussian process with the covariance
 // function k, given its noisy values at the times t.
@@ -112,7 +110,10 @@ func Condition(t, y []float64, k Cov, noise float64) (*Posterior, error) {
 	return &Posterior{t, backward(L, forward(L, y)), k, L}, nil
 }
 
-// At returns the mean and the variance of X_s given the values.
+// region posterior
+
+// At returns the mean and the variance of X_s given the values y at the times
+// p.t. Here p.L is the Cholesky factor of A, and p.alpha solves A alpha = y.
 func (p *Posterior) At(s float64) (mean, variance float64) {
 	c := make([]float64, len(p.t))
 	for i, u := range p.t {
@@ -207,8 +208,6 @@ func LogLikelihoodGrid(y, r []float64) float64 {
 	return l
 }
 
-// region fit
-
 // Fit maximizes the log marginal likelihood l over the logarithms of the
 // parameters. It searches from start and from restarts-1 random points near
 // it, and returns the best local maximum and its value.
@@ -221,7 +220,8 @@ func Fit(l func(theta []float64) float64, start []float64, restarts int, rng *ra
 		return -l(theta)
 	}
 	best, bestU := math.Inf(1), []float64(nil)
-	for r := 0; r < restarts; r++ {
+	// region fit
+	for r := 0; r < restarts; r++ { // the first start is the given one
 		u := make([]float64, len(start))
 		for i := range u {
 			u[i] = math.Log(start[i])
@@ -229,17 +229,16 @@ func Fit(l func(theta []float64) float64, start []float64, restarts int, rng *ra
 				u[i] += 2*rng.Float64() - 1
 			}
 		}
-		if u, v := Minimize(f, u); v < best {
+		if u, v := Minimize(f, u); v < best { // f(u) = -l(exp u)
 			best, bestU = v, u
 		}
 	}
+	// endregion
 	for i := range bestU {
 		bestU[i] = math.Exp(bestU[i])
 	}
 	return bestU, -best
 }
-
-// endregion
 
 // Minimize looks for a local minimum of f near x by the BFGS method: a descent with an approximate inverse
 // Hessian matrix, central difference quotients for the gradient, and step halving. It stops when five steps in
