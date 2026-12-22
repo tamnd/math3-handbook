@@ -2,13 +2,13 @@
 title: "The spectral theorem for unbounded self-adjoint operators"
 ---
 
-The operators of physics are unbounded. The Laplacian $-\Delta$ on $H^2(\mathbb{R}^n)$, the oscillator $-\frac{d^2}{dx^2} + 4\pi^2 x^2$ and the momentum $-i \frac{d}{dx}$ are self-adjoint, but none of them is bounded, so Chapter 3 does not apply to them. Yet the Fourier transform turns $-\Delta$ into the multiplication by $4\pi^2 |\xi|^2$ (@prop:sadj-laplacian), and a multiplication operator is as diagonal as an operator can be (@fig:spub-opening).
+The operators of physics are unbounded. The Laplacian $-\Delta$ on $H^2(\mathbb{R}^n)$, the oscillator $-\frac{d^2}{dx^2} + 4\pi^2 x^2$ and the momentum $-i \frac{d}{dx}$ are self-adjoint and unbounded, so Chapter 3 does not apply to them. Yet the Fourier transform turns $-\Delta$ into the multiplication by $4\pi^2 |\xi|^2$ (@prop:sadj-laplacian), and a multiplication operator is as diagonal as an operator can be (@fig:spub-opening).
 
 ::: figure fig:spub-opening {fig=n12-spub-opening width=0.95}
 (a) The symbol $4\pi^2 \xi^2$ of $-\frac{d^2}{dx^2}$. Its range is $[0, \infty)$, and each level is taken at two points only. The interval $\Omega = [20, 60]$ on the vertical axis has the preimage shaded on the $\xi$ axis. (b) The multiplier $\chi_\Omega(4\pi^2 \xi^2)$ of the spectral projection $E(\Omega)$, the indicator of that preimage.
 :::
 
-This chapter proves that every self-adjoint operator is of this kind. It integrates unbounded functions against a projection-valued measure, proves the spectral theorem $A = \int \lambda \, dE(\lambda)$ by the Cayley transform of Chapter 2, and makes $A$ unitarily equivalent to a multiplication by a real function. Then $f(A)$ makes sense for every Borel function $f$, and the heat operators $e^{-tA}$ and the unitary groups $e^{-itA}$ are special cases. The later sections treat families of commuting operators, work out the Laplacian, the half-line and the oscillator, characterize the operators with compact resolvent, and compute $f(-\frac{d^2}{dx^2})$ with the fast Fourier transform.
+This chapter proves that every self-adjoint operator is of this kind. It integrates unbounded functions against a projection-valued measure, proves the spectral theorem $A = \int \lambda \, dE(\lambda)$ by the Cayley transform of Chapter 2, and makes $A$ unitarily equivalent to a multiplication by a real function. Then $f(A)$ is defined for every Borel $f$, with the heat operators $e^{-tA}$ and the unitary groups $e^{-itA}$ as special cases. The later sections treat families of commuting operators, work out the Laplacian, the half-line and the oscillator, characterize the operators with compact resolvent, and compute $f(-\frac{d^2}{dx^2})$ with the fast Fourier transform.
 
 ## Goals
 

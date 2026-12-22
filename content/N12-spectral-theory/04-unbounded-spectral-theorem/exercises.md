@@ -31,17 +31,15 @@ Show that a self-adjoint operator $A$ is bounded if and only if its projection-v
 :::
 
 ::: exercise exr:spub-eigenvalue-sequence {level=2}
-Let $(\lambda_n)$ be real numbers with $|\lambda_n| \to \infty$. Construct a self-adjoint operator $A$ on $\ell^2$ with compact resolvent whose eigenvalues, counted with multiplicity, are the $\lambda_n$. Describe $D(A)$, show that $A$ is unbounded, and show that $D(A)$ is not all of $\ell^2$. For $\lambda_n = n$, find a vector in $D(A^{1/2})$, defined for $A \ge 0$ by the functional calculus, that is not in $D(A)$.
+Let $(\lambda_n)$ be real numbers with $|\lambda_n| \to \infty$. Construct a self-adjoint operator $A$ on $\ell^2$ with compact resolvent whose eigenvalues, counted with multiplicity, are the $\lambda_n$. Describe $D(A)$, and show that $A$ is unbounded and $D(A) \ne \ell^2$. For $\lambda_n = n$, find a vector in $D(A^{1/2})$, defined for $A \ge 0$ by the functional calculus, that is not in $D(A)$.
 :::
 
 ::: exercise exr:spub-gaussian-rn {level=2}
-Find the spectral measure of $u(x) = e^{-\pi |x|^2}$ for $-\Delta$ on $\mathbb{R}^n$. Show that it has the density
-$$ \frac{|S^{n-1}|}{4\pi} \Big( \frac{\sqrt\lambda}{2\pi} \Big)^{n-1} \frac{e^{-\lambda/2\pi}}{\sqrt\lambda} $$
-on $(0, \infty)$, where $|S^{n-1}|$ is the area of the unit sphere, and that its mass is $2^{-n/2}$. Check that $n = 1$ gives @eq:spub-gaussian-density, and find $\int \lambda \, d\mu_u = \lVert \nabla u \rVert^2$.
+Find the spectral measure of $u(x) = e^{-\pi |x|^2}$ for $-\Delta$ on $\mathbb{R}^n$. Show that it has the density $\frac{|S^{n-1}|}{4\pi} (\frac{\sqrt\lambda}{2\pi})^{n-1} \lambda^{-1/2} e^{-\lambda/2\pi}$ on $(0, \infty)$, where $|S^{n-1}|$ is the area of the unit sphere, and that its mass is $2^{-n/2}$. Check that $n = 1$ gives @eq:spub-gaussian-density, and find $\int \lambda \, d\mu_u = \lVert \nabla u \rVert^2$.
 :::
 
 ::: exercise exr:spub-positive {level=3}
-Call a self-adjoint $A$ positive, $A \ge 0$, if $\langle x, A x \rangle \ge 0$ for all $x \in D(A)$. Show that $A \ge 0$ if and only if $\sigma(A) \subset [0, \infty)$. Show that a positive $A$ has exactly one positive self-adjoint $B$ with $B^2 = A$, namely $B = \int \sqrt\lambda \, dE(\lambda)$. Find $B$ for $A = -\frac{d^2}{dx^2}$ on $H^2(\mathbb{R})$, and for $A = T^* T$ with $T$ closed and densely defined, take for granted that $T^* T$ is self-adjoint and that $D(T^* T)$ is a core for $T$, and show that $D(B) = D(T)$ and $\lVert B x \rVert = \lVert T x \rVert$.
+Call a self-adjoint $A$ positive, $A \ge 0$, if $\langle x, A x \rangle \ge 0$ for all $x \in D(A)$. Show that $A \ge 0$ if and only if $\sigma(A) \subset [0, \infty)$. Show that a positive $A$ has exactly one positive self-adjoint $B$ with $B^2 = A$, namely $B = \int \sqrt\lambda \, dE(\lambda)$. Find $B$ for $A = -\frac{d^2}{dx^2}$ on $H^2(\mathbb{R})$. For $A = T^* T$ with $T$ closed and densely defined, taking for granted that $A$ is self-adjoint and $D(A)$ is a core for $T$, show that $D(B) = D(T)$ and $\lVert B x \rVert = \lVert T x \rVert$.
 :::
 
 ::: exercise exr:spub-joint-two {level=3}
@@ -61,7 +59,7 @@ Give a second proof of @thm:spub-compact-resolvent. Show that a self-adjoint $A$
 :::
 
 ::: exercise exr:spub-nelson {level=4 source=nelson1959}
-Let $X$ be the Riemann surface of $\sqrt z$ without its branch point: two copies of the plane slit along $(-\infty, 0]$ and glued crosswise, with the area measure. Every horizontal and every vertical line of the plane that misses $0$ lifts to two lines in $X$, each a copy of $\mathbb{R}$. Let $A$ and $B$ be $-i \frac{d}{ds}$ along these horizontal and vertical lines, defined by the transform on each line as in @ex:spub-momentum, so that $A$ and $B$ are self-adjoint and $e^{isA}$ and $e^{itB}$ move a function by $s$ along the horizontal lines and by $t$ along the vertical lines. Let $D$ be the smooth functions with compact support in $X$. Show that $D \subset D(A) \cap D(B)$, that $A = -i \partial_x$ and $B = -i \partial_y$ on $D$, that $D$ is invariant under both, and that $A B u = B A u$ for $u \in D$. Let $u \in D$ be supported near the point $(1, \frac12)$ of one sheet. Show that $e^{2iA} e^{iB} u$ and $e^{iB} e^{2iA} u$ differ near the point $(-1, -\frac12)$ of the same sheet, since the two paths from there pass the branch point on different sides. Conclude that $A$ and $B$ do not commute strongly.
+Let $X$ be the Riemann surface of $\sqrt z$ without its branch point: two copies of the plane slit along $(-\infty, 0]$ and glued crosswise, with the area measure. Every horizontal and every vertical line of the plane that misses $0$ lifts to two lines in $X$, each a copy of $\mathbb{R}$. Let $A$ and $B$ be $-i \frac{d}{ds}$ along these horizontal and vertical lines, defined by the transform on each line as in @ex:spub-momentum. Then $A$ and $B$ are self-adjoint, and $e^{isA}$ and $e^{itB}$ move a function by $s$ along the horizontal lines and by $t$ along the vertical lines. Let $D$ be the smooth functions with compact support in $X$. Show that $A = -i \partial_x$ and $B = -i \partial_y$ on $D$, that both map $D$ into itself, and that $A B u = B A u$ for $u \in D$. Let $u \in D$ be supported near the point $(1, \frac12)$ of one sheet. Show that $e^{2iA} e^{iB} u$ and $e^{iB} e^{2iA} u$ differ near the point $(-1, -\frac12)$ of the same sheet, since the two paths from there pass the branch point on different sides. Conclude that $A$ and $B$ do not commute strongly.
 :::
 
 ::: exercise exr:spub-stieltjes {level=4 source=stone1932}
@@ -84,7 +82,7 @@ For real $t$, prove in Lean with Mathlib that the Cayley transform $(t - i)/(t +
 
 ## Talk about it
 
-- The spectral theorem for a bounded operator gives $f(A)$ for bounded Borel $f$. Explain to a classmate why $f(\lambda) = \lambda$ is enough to get all of $A$, and why one needs domains as soon as $f$ is unbounded.
+- Explain to a classmate why $f(\lambda) = \lambda$ gives all of $A$, and why domains are needed as soon as $f$ is unbounded.
 - @thm:spub-spectral moves the measure from the circle to the line. Discuss what the point $1$ of the circle means for $A$, and why it carries no mass.
 - Discuss whether the box operator of @sec:spub-computing is a good model of $-\frac{d^2}{dx^2}$ on the line: its spectrum is discrete, but $f(A_L) u$ is close to $f(A) u$ for the Gaussian.
-- Project: compute the heat flow of $\chi_{(0, \pi)}$ for the Dirichlet operator on $(0, \pi)$ with @alg:spub-sine-calculus for $m = 64, 128, 256$, and compare the series of @ex:spub-heat-interval for small $t$.
+- Project: compute the heat flow of the constant $1$ on $(0, \pi)$ with @alg:spub-sine-calculus for $m = 64, 128, 256$, and compare the series of @ex:spub-heat-interval for small $t$.

@@ -28,8 +28,9 @@ def partial_y(cap):
     return 3 * math.sqrt(w) + 6 / math.sqrt(w) - w ** -1.5 - 8
 
 
-S = np.linspace(0, 40, 400001)          # lambda = s^2 removes the singularity of dens_x at 0
-mass_x = np.trapezoid(2 * S * dens_x(np.maximum(S * S, 1e-300)), S)
+H = 1e-4                                 # lambda = s^2 removes the singularity of dens_x at 0
+S = (np.arange(400000) + 0.5) * H        # midpoints of [0, 40]
+mass_x = H * np.sum(2 * S * dens_x(S * S))
 assert abs(mass_x - 1) < 1e-8, mass_x
 LAM = np.linspace(0, 2000, 2000001)
 assert abs(np.trapezoid(dens_y(LAM), LAM) - (1 - 2001 ** -1.5)) < 1e-8
