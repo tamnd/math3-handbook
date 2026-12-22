@@ -27,7 +27,7 @@ A geodesic polygon with $n \geq 3$ vertices and the angles $\alpha_1, \dots, \al
 A vertex with the angle $\pi$ adds $\pi$ to both terms, so we may leave it out. Then the diagonals from one vertex cut the convex polygon into $n - 2$ triangles, whose angles add up to the angles of the polygon.
 :::
 
-In the plane the angles determine the sum $(n - 2)\pi$ and say nothing about the area. Here larger polygons have smaller angles.
+In the plane the angles always add to $(n - 2)\pi$ and say nothing about the area. Here larger polygons have smaller angles.
 
 ## An octagon for genus 2
 

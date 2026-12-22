@@ -10,7 +10,7 @@ Max Noether [@noether1880] studied the curves given by the holomorphic different
 
 ## Where it goes
 
-Chapter 9 finds all simply connected surfaces, and writes each surface as a quotient of one of them. Chapter 10 does this for modular curves, and finds equations for some of them. The curves of this chapter are the first case of algebraic geometry, where $\mathbb{C}$ is replaced by other fields and curves by varieties of higher dimension.
+Chapter 9 finds all simply connected surfaces, and writes each surface as a quotient of one of them. Chapter 10 builds modular curves as quotients of the half-plane, computes their genus, and shows in an exercise that $X(7)$ is the Klein quartic. The curves of this chapter are the first case of algebraic geometry, where $\mathbb{C}$ is replaced by other fields and curves by varieties of higher dimension.
 
 In Mathlib [@mathlib2026] we found field extensions, transcendence degree, elliptic curves given by Weierstrass equations and their group law. We did not find the function field of a compact Riemann surface, linear systems on a surface, the canonical map or the genus formula for plane curves there.
 

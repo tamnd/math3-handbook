@@ -12,13 +12,13 @@ A **cusp of a Fuchsian group** $\Gamma$ is a point of $\mathbb{R} \cup \{ \infty
 
 A *fundamental polygon* of $\Gamma$ is a geodesic polygon $P$, perhaps with vertices at infinity, that is a fundamental domain and has a side pairing by elements of $\Gamma$. For instance, a compact Dirichlet domain is one, by @thm:fuch-dirichlet and Section 10.3. The modular domain $F$ is one, with one vertex at infinity, the cusp $\infty$.
 
-Add to $P$ its vertices at infinity and glue the sides. The result is a closed surface. It is orientable, since each $g_s$ reverses the direction in which we go round $P$ (@prop:cw-word-surface). Let $g$ be its genus. The vertices at infinity give finitely many points of it. Let $v \in H$ be a vertex of $P$ with the cycle $v_1, \dots, v_n$, and let $m = |\Gamma_v|$. The polygons round $v$ are the $hP$ with $h v_k = v$ for some $k$, and for each $k$ there are $m$ such $h$. They fill the angle $2 \pi$ once. So the angle sum of the cycle is $\frac{2 \pi}{m}$.
+Add to $P$ its vertices at infinity and glue the sides. The result is a closed surface by @prop:cw-word-surface. Each $g_s$ reverses the direction in which we go round $P$, so in the word of $P$ each letter occurs once with each exponent. So by @thm:cw-classification the surface is $S^2$ or some $M_g$, and it has a genus $g$. Let $v \in H$ be a vertex of $P$ with the cycle $v_1, \dots, v_n$, and let $m = |\Gamma_v|$. If we go round $v$ across the sides as in Section 10.4, we meet only polygons $hP$ with $h v_k = v$ for some $k$. They fill a disc round $v$ once, so no other $hP$ contains $v$. For each $k$ there are $m$ such $h$. So the angle sum of the cycle is $\frac{2 \pi}{m}$.
 
 ::: definition def:fuch-signature (Signature)
 Let $\Gamma$ have a fundamental polygon $P$. The **signature of the Fuchsian group** $\Gamma$ is $(g; m_1, \dots, m_r; s)$, where $g$ is the genus of the closed surface above. The $m_i$ are the numbers $|\Gamma_v| \geq 2$ for the vertex cycles in $H$, and $s$ is the number of cycles of vertices at infinity. If $s = 0$, we write $(g; m_1, \dots, m_r)$.
 :::
 
-The $m_i$ are the orders of the elliptic points in $H/\Gamma$. If $P$ is compact, the closed surface is $H/\Gamma$, since a continuous bijection from a compact space onto a Hausdorff space is a homeomorphism. In general it is $H/\Gamma$ together with $s$ points, one for each orbit of cusps. We state this without proof and do not use it. So the signature belongs to $\Gamma$, not to $P$.
+The $m_i$ are the orders of the elliptic points in $H/\Gamma$. If $P$ is compact, the closed surface is $H/\Gamma$, as in the proof of @thm:fuch-poincare-polygon. In general it is $H/\Gamma$ together with $s$ points, one for each orbit of cusps. We state this without proof and do not use it. So the signature belongs to $\Gamma$, not to $P$.
 
 ## The area
 
@@ -72,7 +72,7 @@ Let $\bar{S}$ and $\bar{T}$ be the images of $S$ and $T$ in $\operatorname{PSL}(
 :::
 
 ::: check chk:fuch-area
-1. Find the area for the signature $(1; 2; 0)$, and show that no signature $(0; m_1, m_2)$ occurs.
+1. Find the area for the signature $(1; 2)$, and show that no signature $(0; m_1, m_2)$ occurs.
 2. A compact surface $X$ of genus $2$ has a fixed-point-free automorphism $\neq 1$ of prime order $p$. Show that this is impossible.
 3. The modular domain has area $\frac{\pi}{3}$. Find the area of a fundamental domain of $\Gamma(7)$.
 :::

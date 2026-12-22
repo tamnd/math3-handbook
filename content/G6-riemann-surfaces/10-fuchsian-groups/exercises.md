@@ -69,7 +69,7 @@ Let $p \geq 5$ be prime. Show that $\Gamma(p)$ has no elliptic elements, and tha
 :::
 
 ::: exercise exr:fuch-klein-modular {level=4 source=elkies1999}
-Show that $X(7)$ is the Klein quartic. You may use that $G = \operatorname{PSL}(2, \mathbb{F}_7)$ is simple.
+Show that $X(7)$ is the Klein quartic. You may use that $G = \operatorname{PSL}(2, \mathbb{F}_7)$ is simple. You also need Chapter 8.
 
 1. Show that $G$ acts on $X(7)$, and that $X(7)$ is not hyperelliptic. So by @prop:acrv-genus-three it is a smooth plane quartic $F = 0$, and $G$ acts by linear maps of the three coordinates.
 2. Let $A$ and $B$ be the maps of the elements $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ and $\begin{pmatrix} 3 & 0 \\ 0 & 5 \end{pmatrix}$. Show that $BAB^{-1} = A^2$. Find coordinates $x, y, z$ with $B \colon x \mapsto y \mapsto z \mapsto x$ in which $A$ is diagonal.

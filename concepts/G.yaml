@@ -6874,10 +6874,10 @@
 - id: modular-curve
   term:
     en: modular curve
-    vi: đường cong modular
+    vi: đường cong modula
   forms:
     en: [modular curves]
-    vi: [các đường cong modular]
+    vi: [các đường cong modula]
   home: G6/10-fuchsian-groups/06-fuch-quotients
   prerequisites: [fuchsian-group, cusp-fuchsian-group, modular-group]
   mathlib: none

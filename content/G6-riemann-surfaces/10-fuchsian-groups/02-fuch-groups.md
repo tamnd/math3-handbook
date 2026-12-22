@@ -4,7 +4,7 @@ title: Fuchsian groups
 
 The group of a covering $\mathbb{D} \to X$ acts without fixed points. The groups of tilings may also contain rotations of a tile, so we now allow fixed points. We work with $H$ and write
 $$ \operatorname{PSL}(2, \mathbb{R}) = \operatorname{SL}(2, \mathbb{R}) / \{ \pm I \} \cong \operatorname{Aut}(H) , $$
-where $\pm M$ stand for the map $z \mapsto \frac{az + b}{cz + d}$ (@prop:conf-half-plane-automorphisms). For $z = x + iy$ we shall often use
+where $\pm M$ stands for the map $z \mapsto \frac{az + b}{cz + d}$ (@prop:conf-half-plane-automorphisms). For $z = x + iy$ we shall often use
 $$ \operatorname{Im}(Mz) = \frac{\operatorname{Im} z}{|cz + d|^2} . $$ {#eq:fuch-imaginary-part}
 
 ## Three types of automorphisms

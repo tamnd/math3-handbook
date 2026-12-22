@@ -33,7 +33,7 @@ For $g = 1$ we have $K = 0$ and $l(2K) = 1$, again the number of parameters. We 
 The coordinates of Fenchel and Nielsen [@fenchelnielsen2003] make the number $6g - 6$ visible. We state them without proof too. A surface of genus $g$ with its hyperbolic metric can be cut along $3g - 3$ disjoint closed geodesics into $2g - 2$ *pairs of pants*, spheres with three holes (@fig:fuch-pants). Each has three boundary curves, and $\frac{1}{2} \cdot 3 (2g - 2) = 3g - 3$. The three lengths determine a pair of pants, and all lengths are possible. At each curve there is one more number, the twist. Together there are $3g - 3$ lengths and $3g - 3$ twists. The areas agree with @thm:fuch-area. A pair of pants consists of two hexagons with right angles. By @cor:fuch-polygon-area each has the area $4 \pi - 3 \pi = \pi$, so the surface has the area $2 \pi (2g - 2)$.
 
 ::: figure fig:fuch-pants {fig=g6-fuch-pants width=0.95}
-(a) Three closed geodesics on a surface of genus $2$. (b) They cut it into two pairs of pants. The lengths $\ell_1, \ell_2, \ell_3$ and three angles (arrows), by which the two parts are turned before they are glued, determine the surface with its marking.
+(a) Three closed geodesics on a surface of genus $2$. (b) They cut it into two pairs of pants. The lengths $\ell_1, \ell_2, \ell_3$ and three twists (arrows) determine the surface with its marking. The twists are real numbers that also count full turns.
 :::
 
 ::: check chk:fuch-moduli
