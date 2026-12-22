@@ -8004,3 +8004,11 @@ symbols:
     meaning: the mean anomaly n(t - t_0) of an elliptic orbit
     concept: kepler-equation
     volume: C8
+  - latex: 'k'
+    meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
+    concept: kepler-problem
+    volume: C8
+  - latex: 'n'
+    meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
+    concept: kepler-equation
+    volume: C8
