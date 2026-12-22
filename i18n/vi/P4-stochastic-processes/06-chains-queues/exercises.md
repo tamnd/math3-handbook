@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P4-stochastic-processes/06-chains-queues/exercises.md
-source_hash: "b11a9e04"
+source_hash: "23421c7d"
 translator: agent
 reviewed_by: ""
 ---
