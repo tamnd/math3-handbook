@@ -12,6 +12,9 @@ Let $f \colon X \to Z$ and $g \colon Y \to Z$ be morphisms of a category. A **pu
 Dually, let $f \colon A \to B$ and $g \colon A \to C$. A **pushout square** of $f$ and $g$ is an object $S$ with morphisms $j_1 \colon B \to S$ and $j_2 \colon C \to S$ such that $j_1 \circ f = j_2 \circ g$. Also, each pair $b \colon B \to T$, $c \colon C \to T$ with $b \circ f = c \circ g$ must factor as $b = v \circ j_1$ and $c = v \circ j_2$ for exactly one $v \colon S \to T$.
 :::
 
+::: lean def:lim-pullback
+:::
+
 We write $X \times_Z Y$ for the object $P$, and call it the fibre product of $f$ and $g$. We write $B \sqcup_A C$ for the object $S$. In a drawing, a small corner mark at $P$ says that the square is a pullback. @fig:lim-pullback draws the square and a fibre product of finite sets.
 
 ::: figure fig:lim-pullback {fig=f6-lim-pullback width=0.9}
@@ -43,6 +46,9 @@ First let the left square be a pullback. Let $s \colon T \to D$ and $t \colon T 
 Now let the outer rectangle be a pullback. Let $s \colon T \to D$ and $m \colon T \to B$ satisfy $d \circ s = y \circ m$. Then $e \circ d \circ s = e \circ y \circ m = z \circ b \circ m$. So there is exactly one $n \colon T \to A$ with $x \circ n = s$ and $b \circ a \circ n = b \circ m$. We need $a \circ n = m$. Both $a \circ n$ and $m$ are morphisms $T \to B$, with the same composite with $b$, and with the same composite with $y$, since $y \circ a \circ n = d \circ x \circ n = d \circ s = y \circ m$. The right square is a pullback, so the factorization of the pair $(d \circ s, b \circ m)$ through $B$ is unique, and $a \circ n = m$. A second $n'$ with $x \circ n' = s$ and $a \circ n' = m$ also satisfies the equations of the rectangle, so $n' = n$.
 :::
 
+::: lean prop:lim-pasting
+:::
+
 ::: figure fig:lim-pasting {fig=f6-lim-pasting width=0.85}
 The pasting lemma. Left: two squares side by side, each a pullback, with the corner marks at $A$ and $B$. Right: the outer rectangle, which is then a pullback too. The program takes $300$ random maps $d \colon D \to E$, $e \colon E \to F$ and $z \colon C \to F$ of sets with at most four elements. It forms $B = E \times_F C$ and $A = D \times_E B$ as sets of pairs, and checks that $(p, (q, r)) \mapsto (p, r)$ is a bijection from $A$ to $D \times_F C$. On the same data it checks the other half: when the rectangle and the right square are pullbacks, the left square is one.
 :::
@@ -59,6 +65,9 @@ Let $g \colon Y \to Z$ be a monomorphism, let $f \colon X \to Z$ be any morphism
 Let $u, u' \colon T \to P$ satisfy $p_1 \circ u = p_1 \circ u'$. Then
 $$ g \circ p_2 \circ u = f \circ p_1 \circ u = f \circ p_1 \circ u' = g \circ p_2 \circ u' . $$
 Since $g$ is a monomorphism, $p_2 \circ u = p_2 \circ u'$. So $u$ and $u'$ are two factorizations of the pair $(p_1 \circ u, p_2 \circ u)$ through $P$, and they are equal.
+:::
+
+::: lean prop:lim-mono-pullback
 :::
 
 In $\mathsf{Set}$ this says that the inverse image of a subset is a subset, as in @ex:lim-pullbacks. The dual statement says that a pushout of an epimorphism is an epimorphism.

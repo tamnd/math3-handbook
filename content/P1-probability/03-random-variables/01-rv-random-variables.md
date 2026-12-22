@@ -14,8 +14,14 @@ We write $\{X \in B\}$ for the set $X^{-1}(B) = \{\omega \in \Omega : X(\omega) 
 Let $(\Omega, \mathcal{F})$ be a measurable space. A function $X : \Omega \to \mathbb{R}$ is a **measurable function** when $X^{-1}(B) \in \mathcal{F}$ for each Borel set $B \in \mathcal{B}(\mathbb{R})$.
 :::
 
+::: lean def:rv-measurable-function
+:::
+
 ::: definition def:random-variable (Random variable)
 Let $(\Omega, \mathcal{F}, \mathbb{P})$ be a probability space. A **random variable** is a measurable function $X : \Omega \to \mathbb{R}$. So $\{X \in B\}$ is an event, and $\mathbb{P}(X \in B)$ has a meaning, for each Borel set $B$.
+:::
+
+::: lean def:random-variable
 :::
 
 The definition asks about all Borel sets, and there are many of them. The next result shows that the half-lines $(-\infty, x]$ are enough. So the condition "$\{X \le x\}$ is an event for each $x$" is the right one. It is exactly the condition that makes the numbers $\mathbb{P}(X \le x)$ exist, and from it all the other events $\{X \in B\}$ follow.
@@ -65,6 +71,9 @@ For the maximum, $\max(X, Y) \le x$ exactly when $X \le x$ and $Y \le x$, so $\{
 For the sum we use the condition with $<$ of @exr:rv-halflines-other. We claim that
 $$ \{X + Y < x\} = \bigcup_{q \in \mathbb{Q}} \big(\{X < q\} \cap \{Y < x - q\}\big) . $$
 If $X(\omega) < q$ and $Y(\omega) < x - q$, then $X(\omega) + Y(\omega) < x$. Conversely, if $X(\omega) + Y(\omega) < x$, then $X(\omega) < x - Y(\omega)$, and there is a rational $q$ between these two numbers. Then $X(\omega) < q$ and $Y(\omega) < x - q$. The union is over the countable set $\mathbb{Q}$, so it is an event.
+:::
+
+::: lean prop:rv-sums
 :::
 
 Products, such as $XY$ and $X^2$, are random variables too (@exr:rv-products), and so is $g(X)$ for each continuous or monotone function $g$ (@sec:rv-transformations). In practice, every function of random variables that you can write down with the usual operations is a random variable.

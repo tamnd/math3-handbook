@@ -18,6 +18,9 @@ $$ \mathbb{P}(A) = \sum_{\omega \in A} p(\omega) . $$
 The triple $(\Omega, \mathcal{P}(\Omega), \mathbb{P})$ is a **discrete probability space**, and $p$ is its weight function.
 :::
 
+::: lean def:discrete-probability-space
+:::
+
 The definition calls the triple a probability space. The next proposition shows that it deserves the name.
 
 ::: proposition prop:ps-discrete-is-space (Weights give a probability)

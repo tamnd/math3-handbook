@@ -8840,3 +8840,64 @@
   home: N8/07-poisson-summation/06-psum-sampling
   prerequisites: [band-limited-function]
   mathlib: none
+# N8 Fourier Analysis, Chapter 8: Tempered distributions and their Fourier transforms.
+- id: tempered-distribution
+  term:
+    en: tempered distribution
+    vi: phân bố ôn hòa
+  forms:
+    en: [tempered distributions]
+    vi: [các phân bố ôn hòa]
+  home: N8/08-tempered-distributions/02-tdis-definition
+  prerequisites: [schwartz-space]
+  mathlib: TemperedDistribution
+- id: temperate-growth
+  term:
+    en: function of temperate growth
+    vi: hàm tăng ôn hòa
+  forms:
+    en: [functions of temperate growth, slowly increasing function, slowly increasing functions]
+    vi: [các hàm tăng ôn hòa, hàm tăng chậm]
+  home: N8/08-tempered-distributions/02-tdis-definition
+  prerequisites: [schwartz-space, multi-index]
+  mathlib: Function.HasTemperateGrowth
+- id: fourier-transform-distribution
+  term:
+    en: Fourier transform of a tempered distribution
+    vi: biến đổi Fourier của phân bố ôn hòa
+  forms:
+    en: [Fourier transforms of tempered distributions]
+    vi: [các biến đổi Fourier của phân bố ôn hòa]
+  home: N8/08-tempered-distributions/04-tdis-fourier
+  prerequisites: [tempered-distribution, fourier-transform, fourier-inversion-formula]
+  mathlib: TemperedDistribution.fourier_apply
+- id: dirac-comb
+  term:
+    en: Dirac comb
+    vi: lược Dirac
+  forms:
+    en: [Dirac combs]
+    vi: [các lược Dirac]
+  home: N8/08-tempered-distributions/06-tdis-comb
+  prerequisites: [tempered-distribution, period-lattice]
+  mathlib: none
+- id: periodic-distribution
+  term:
+    en: periodic distribution
+    vi: phân bố tuần hoàn
+  forms:
+    en: [periodic distributions]
+    vi: [các phân bố tuần hoàn]
+  home: N8/08-tempered-distributions/06-tdis-comb
+  prerequisites: [tempered-distribution, fourier-coefficient]
+  mathlib: none
+- id: sobolev-space
+  term:
+    en: Sobolev space
+    vi: không gian Sobolev
+  forms:
+    en: [Sobolev spaces]
+    vi: [các không gian Sobolev]
+  home: N8/08-tempered-distributions/07-tdis-sobolev
+  prerequisites: [fourier-transform-distribution, lp-space, hilbert-space]
+  mathlib: TemperedDistribution.MemSobolev

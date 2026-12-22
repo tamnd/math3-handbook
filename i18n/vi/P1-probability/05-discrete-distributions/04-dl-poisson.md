@@ -1,7 +1,7 @@
 ---
 title: Phân phối Poisson
 source: content/P1-probability/05-discrete-distributions/04-dl-poisson.md
-source_hash: "fadced1f"
+source_hash: "d989ba49"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một trang sách có khoảng 2000 ký tự. Giả sử người sắp chữ l�
 Cho $\lambda > 0$. Một biến ngẫu nhiên $X$ nhận giá trị trong $\{0, 1, 2, \ldots\}$ có **phân phối Poisson** với tham số $\lambda$ nếu
 $$ \mathbb{P}(X = k) = e^{-\lambda} \frac{\lambda^k}{k!} , \qquad k = 0, 1, 2, \ldots $$
 Ta viết $X \sim \operatorname{Poisson}(\lambda)$.
+:::
+
+::: lean def:poisson
 :::
 
 Các số này dương, và tổng của chúng bằng $e^{-\lambda} e^{\lambda} = 1$ theo chuỗi hàm mũ. Vậy định nghĩa cho một hàm khối xác suất. Siméon Denis Poisson tìm ra phân phối này năm 1837, như một giới hạn của phân phối nhị thức [@poisson1837].
@@ -60,6 +63,9 @@ $$ -x - 2x^2 \le -\frac{x}{1 - x} \le \log(1 - x) \le -x . $$
 Bất đẳng thức bên trái đúng vì $\frac{x}{1-x} = x + \frac{x^2}{1 - x}$ và $\frac{1}{1-x} \le 2$. Đặt $x = p_n$ và nhân với $n$:
 $$ -n p_n - 2 (n p_n) p_n \le n \log(1 - p_n) \le -n p_n . $$
 Cả hai cận đều tiến tới $-\lambda$, vì $n p_n \to \lambda$ và $p_n \to 0$. Vậy $n \log(1 - p_n) \to -\lambda$. Hàm mũ liên tục, nên $(1 - p_n)^n = e^{n \log(1 - p_n)} \to e^{-\lambda}$.
+:::
+
+::: lean thm:poisson-limit
 :::
 
 Với $p_n = \lambda / n$, giới hạn $(1 - \lambda/n)^n \to e^{-\lambda}$ chính là giới hạn $(1 + x/n)^n \to e^x$ của giáo trình giải tích (@prop:elem-exp-limit). Chứng minh ở trên đúng với mọi dãy thỏa $n p_n \to \lambda$. @fig:dl-poisson-limit cho thấy các phân phối nhị thức tiến tới giới hạn nhanh như thế nào.

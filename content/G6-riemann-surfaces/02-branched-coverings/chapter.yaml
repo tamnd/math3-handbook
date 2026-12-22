@@ -2,4 +2,4 @@ title: Branched coverings and the Riemann-Hurwitz formula
 budget: 34
 concepts: [ramification-index, ramification-point, degree-holomorphic-map, branched-covering, monodromy-representation, riemann-hurwitz-formula, hyperelliptic-riemann-surface, algebraic-function-surface, hurwitz-automorphism-theorem]
 figures: [g6-brc-opening, g6-brc-wp, g6-brc-fibre-count, g6-brc-monodromy, g6-brc-lifted-triangulation, g6-brc-hyperelliptic-cuts, g6-brc-puiseux, g6-brc-quotient, g6-brc-hurwitz-values, g6-brc-etale]
-sources: [riemann1857, puiseux1850, hurwitz1891a, hurwitz1893, klein1879, macbeath1961, macbeath1965, elkies1999, levy1999, ahlfors1979, hatcher2002, mathlib2026]
+sources: [riemann1857, puiseux1850, hurwitz1891a, hurwitz1893, klein1879, fricke1899, macbeath1961, macbeath1965, elkies1999, levy1999, ahlfors1979, hatcher2002, mathlib2026]

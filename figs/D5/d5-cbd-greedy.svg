@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.82pt" height="160.94pt" viewBox="0 0 269.82 160.94">
 <!-- figure d5-cbd-greedy from figs/D5/d5-cbd-greedy.py, function greedy; fig:cbd-greedy -->
-<metadata id="m3-figure">{"name": "d5-cbd-greedy", "source": "figs/D5/d5-cbd-greedy.py", "function": "greedy", "labels": ["fig:cbd-greedy"], "sha256": "af06bedbcbbf38d928811c7f7caac9cdb86468d17a3f103d15218db9e8051d9f", "alt": "A gray rectangle for all words. Five tinted discs of equal radius d minus 1 have the centers c1 to c5, in the order of the choice. The discs overlap, but no center lies in the disc of another one. A hollow point x lies outside all five discs and is marked as the next choice."}</metadata>
+<metadata id="m3-figure">{"name": "d5-cbd-greedy", "source": "figs/D5/d5-cbd-greedy.py", "function": "greedy", "labels": ["fig:cbd-greedy"], "sha256": "5fa0894d0dd4c60d1aa5707b34b7d3c30c1f6d9ef244707676c7fd12f4a0e059", "alt": "A gray rectangle for all words. Five tinted discs of equal radius d minus 1 have the centers c1 to c5, in the order of the choice. The discs overlap, but no center lies in the disc of another one. A hollow point x lies outside all five discs and is marked as the next choice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -12,6 +12,9 @@ $$ \omega \mapsto \big(X_1(\omega), \ldots, X_n(\omega)\big) $$
 from $\Omega$ to $\mathbb{R}^n$ is a **random vector**. We write it $(X_1, \ldots, X_n)$, and for $n = 2$ we write $(X, Y)$ and speak of a random pair.
 :::
 
+::: lean def:random-vector
+:::
+
 The events about a random variable are the sets $\{X \in B\}$ for Borel sets $B$ of the line. For a pair we need Borel sets of the plane. The rectangles $(a, b] \times (c, d]$ play the part of the intervals: the σ-algebra $\mathcal{B}(\mathbb{R}^2)$ of the Borel sets of the plane is the smallest σ-algebra of subsets of $\mathbb{R}^2$ that contains all rectangles. Each open set of the plane is a countable union of rectangles with rational corners, so open sets, closed sets, discs, triangles and half-planes are Borel sets. The same construction with boxes gives $\mathcal{B}(\mathbb{R}^n)$.
 
 ::: proposition prop:jd-vector-events (Events of a random vector)
@@ -41,6 +44,9 @@ $$ F_{X,Y}(x, y) = \mathbb{P}(X \le x, \ Y \le y) . $$
 For a random vector $(X_1, \ldots, X_n)$ it is $F(x_1, \ldots, x_n) = \mathbb{P}(X_1 \le x_1, \ldots, X_n \le x_n)$.
 :::
 
+::: lean def:joint-cdf
+:::
+
 ::: example ex:jd-two-dice-cdf (Two dice)
 Roll a red die and a blue die, and let $X$ and $Y$ be their numbers. The 36 outcomes are equally likely. For whole numbers $1 \le i, j \le 6$, the event $\{X \le i, Y \le j\}$ has $ij$ outcomes, so $F_{X,Y}(i, j) = ij / 36$. Between whole numbers the function is constant: $F_{X,Y}(2.5, 4) = F_{X,Y}(2, 4) = \frac{8}{36}$. Below 1 in either coordinate it is 0, and $F_{X,Y}(x, 7) = F_{X,Y}(x, 6)$ is the distribution function of $X$.
 :::
@@ -65,12 +71,18 @@ This is the formula, and a probability is at least 0.
 3. to 5. By monotonicity it is enough to take $x = -n$, $y = n$ or $h = k = 1/n$. The events $\{X \le -n, Y \le y\}$ decrease to the empty set, the events $\{X \le x, Y \le n\}$ increase to $\{X \le x\}$, and the events $\{X \le x + 1/n, Y \le y + 1/n\}$ decrease to $\{X \le x, Y \le y\}$. The continuity of probability (@thm:continuity-of-probability) gives the limits.
 :::
 
+::: lean thm:jd-joint-cdf-properties
+:::
+
 Part 1 is new compared with one variable: monotonicity in each variable is not enough. Take $F(x, y) = 1$ when $x + y \ge 0$ and $F(x, y) = 0$ otherwise. This $F$ is nondecreasing in each variable and has the limits 0 and 1. But for the square $(-1, 1] \times (-1, 1]$ part 1 would give $F(1, 1) - F(-1, 1) - F(1, -1) + F(-1, -1) = 1 - 1 - 1 + 0 = -1$. So this $F$ is not the joint distribution function of any random vector.
 
 As for one variable, the joint distribution function fixes the joint distribution. The rectangles are closed under intersections and generate $\mathcal{B}(\mathbb{R}^2)$, so the uniqueness of measures that we used for @thm:rv-uniqueness applies.
 
 ::: theorem thm:jd-joint-cdf-determines (A joint distribution function determines the joint distribution)
 If two random vectors $(X, Y)$ and $(X', Y')$ have the same joint distribution function, then $\mathbb{P}((X, Y) \in B) = \mathbb{P}((X', Y') \in B)$ for each Borel set $B \subseteq \mathbb{R}^2$. (Proof in N6.)
+:::
+
+::: lean thm:jd-joint-cdf-determines
 :::
 
 ## A worked example

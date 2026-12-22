@@ -1,7 +1,7 @@
 ---
 title: Phân phối hình học và phân phối nhị thức âm
 source: content/P1-probability/05-discrete-distributions/02-dl-geometric.md
-source_hash: "6319430c"
+source_hash: "d7545783"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Thực hiện các phép thử độc lập với xác suất thành công $p$, 
 Cho $0 < p \le 1$. Một biến ngẫu nhiên $T$ có **phân phối hình học** với tham số $p$ nếu
 $$ \mathbb{P}(T = n) = (1 - p)^{n - 1} p , \qquad n = 1, 2, 3, \ldots $$
 Ta viết $T \sim \operatorname{Geom}(p)$.
+:::
+
+::: lean def:geometric
 :::
 
 Các xác suất tạo thành một cấp số nhân với công bội $1 - p$, do đó có tên gọi này. Tổng của chúng bằng $p / (1 - (1 - p)) = 1$ theo chuỗi hình học @eq:ser-geometric. Phần đuôi cũng có dạng đơn giản: $T > n$ nghĩa là $n$ phép thử đầu tiên đều thất bại, nên
@@ -48,6 +51,9 @@ $$ \mathbb{P}(T > m + n \mid T > m) = \mathbb{P}(T > n) $$
 với mọi số nguyên $m, n \ge 0$ thỏa $\mathbb{P}(T > m) > 0$.
 :::
 
+::: lean def:memoryless
+:::
+
 ::: theorem thm:geometric-memoryless (Phân phối hình học không có trí nhớ)
 Nếu $T \sim \operatorname{Geom}(p)$ với $0 < p < 1$ thì $T$ không nhớ. Hơn nữa, với $m \ge 0$, phân phối có điều kiện của $T - m$ khi biết $T > m$ lại là $\operatorname{Geom}(p)$.
 :::
@@ -56,6 +62,9 @@ Nếu $T \sim \operatorname{Geom}(p)$ với $0 < p < 1$ thì $T$ không nhớ. H
 Đặt $q = 1 - p$. Biến cố $\{T > m + n\}$ nằm trong $\{T > m\}$, nên theo @eq:dl-geometric-tail
 $$ \mathbb{P}(T > m + n \mid T > m) = \frac{\mathbb{P}(T > m + n)}{\mathbb{P}(T > m)} = \frac{q^{m+n}}{q^m} = q^n = \mathbb{P}(T > n) . $$
 Với khẳng định thứ hai, lấy $k \ge 1$. Khi đó $\mathbb{P}(T - m = k \mid T > m) = \mathbb{P}(T = m + k) / \mathbb{P}(T > m) = q^{m+k-1} p / q^m = q^{k-1} p$.
+:::
+
+::: lean thm:geometric-memoryless
 :::
 
 Vậy sau sáu lần gieo không ra mặt sáu, khả năng sáu lần gieo tiếp theo không ra mặt sáu là $(\frac56)^6 \approx 0.33$, giống như lúc bắt đầu. Con xúc xắc không có trí nhớ, và thời gian chờ bắt đầu lại từ đầu sau mỗi lần thất bại. @fig:dl-geometric minh họa điều này bằng hình: cắt bỏ $m$ cột đầu tiên, dịch phần còn lại sang trái $m$ vị trí và kéo giãn chúng theo hệ số $1 / \mathbb{P}(T > m)$. Kết quả là phân phối ban đầu. Trong các phân phối trên $\{1, 2, 3, \ldots\}$, chỉ có các phân phối hình học có tính chất này (@exr:dl-memoryless-characterization).
@@ -77,6 +86,9 @@ $$ \mathbb{P}(N = n) = \binom{n - 1}{r - 1} p^r (1 - p)^{n - r} , \qquad n = r, 
 Ta viết $N \sim \operatorname{NegBin}(r, p)$.
 :::
 
+::: lean def:negative-binomial
+:::
+
 Vì sao tổng các số này bằng 1? Các biến cố $\{N_r = n\}$ với $n \ge r$ rời nhau, và hợp của chúng là biến cố có ít nhất $r$ lần thành công. Các biến cố thành công $H_1, H_2, \ldots$ độc lập và $\sum_n \mathbb{P}(H_n) = \infty$. Vậy theo bổ đề Borel và Cantelli thứ hai (@thm:borel-cantelli-second), vô số lần thành công xảy ra với xác suất 1, và hợp đó có xác suất 1. Tên gọi đến từ một chuỗi: đẳng thức $\sum_{n \ge r} \binom{n-1}{r-1} q^{n-r} = (1 - q)^{-r}$ là chuỗi nhị thức của @thm:binomial-series với số mũ âm $-r$.
 
 ::: proposition prop:dl-negative-binomial-sum (Lần thành công thứ r là tổng của r thời gian chờ)
@@ -85,6 +97,9 @@ Vì sao tổng các số này bằng 1? Các biến cố $\{N_r = n\}$ với $n 
 
 ::: proof
 Cho $j \ge 2$, $m \ge 1$ và $k \ge 1$. Biến cố $\{N_{j-1} = m\}$ phụ thuộc vào các phép thử $1, \ldots, m$. Khi biết biến cố đó, $G_j = k$ nghĩa là thất bại ở các phép thử $m + 1, \ldots, m + k - 1$ và thành công ở phép thử $m + k$, một biến cố phụ thuộc vào các phép thử khác. Do tính độc lập, $\mathbb{P}(N_{j-1} = m, \, G_j = k) = \mathbb{P}(N_{j-1} = m) \, q^{k-1} p$, với $q = 1 - p$. Lấy tổng theo $m$; các biến cố $\{N_{j-1} = m\}$ có tổng xác suất bằng 1, nên $\mathbb{P}(G_j = k) = q^{k-1} p$. Tổng $N_r = G_1 + \cdots + G_r$ là tổng xếp lồng, và tính tuyến tính cùng với @prop:dl-geometric-mean-variance cho $\mathbb{E}[N_r] = r/p$.
+:::
+
+::: lean prop:dl-negative-binomial-sum
 :::
 
 Cùng lập luận đó cho thấy các thời gian chờ $G_1, \ldots, G_r$ là các biến ngẫu nhiên độc lập. Chương 7 làm điều này chính xác, và chỉ ra rằng phương sai của các biến độc lập cộng được với nhau. Khi đó $\operatorname{Var}(N_r) = r (1 - p) / p^2$. @fig:dl-negative-binomial vẽ phân phối này với ba giá trị của $r$. Khi $r$ tăng, tổng của $r$ thời gian chờ trải rộng ra và có hình quả chuông, giống như phân phối nhị thức.

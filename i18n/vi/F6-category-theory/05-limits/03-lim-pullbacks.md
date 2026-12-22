@@ -1,7 +1,7 @@
 ---
 title: Tích thớ và đối tích thớ
 source: content/F6-category-theory/05-limits/03-lim-pullbacks.md
-source_hash: "57fe6598"
+source_hash: "04fc8da9"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Tích của $X$ và $Y$ lấy mọi cặp. Ta thường chỉ muốn các cặp 
 Cho $f \colon X \to Z$ và $g \colon Y \to Z$ là các cấu xạ của một phạm trù. Một **hình vuông tích thớ** của $f$ và $g$ là một vật $P$ cùng các cấu xạ $p_1 \colon P \to X$ và $p_2 \colon P \to Y$ sao cho $f \circ p_1 = g \circ p_2$, và sao cho điều sau đây đúng. Với mỗi $T$ có các cấu xạ $a \colon T \to X$ và $b \colon T \to Y$ với $f \circ a = g \circ b$, có đúng một $u \colon T \to P$ với $p_1 \circ u = a$ và $p_2 \circ u = b$.
 
 Một cách đối ngẫu, cho $f \colon A \to B$ và $g \colon A \to C$. Một **hình vuông đối tích thớ** của $f$ và $g$ là một vật $S$ cùng các cấu xạ $j_1 \colon B \to S$ và $j_2 \colon C \to S$ sao cho $j_1 \circ f = j_2 \circ g$. Ngoài ra, mỗi cặp $b \colon B \to T$, $c \colon C \to T$ với $b \circ f = c \circ g$ phải phân tích được thành $b = v \circ j_1$ và $c = v \circ j_2$ với đúng một $v \colon S \to T$.
+:::
+
+::: lean def:lim-pullback
 :::
 
 Ta viết $X \times_Z Y$ cho vật $P$, và gọi nó là tích thớ của $f$ và $g$. Ta viết $B \sqcup_A C$ cho vật $S$. Trong hình vẽ, một dấu góc nhỏ tại $P$ cho biết hình vuông là một tích thớ. @fig:lim-pullback vẽ hình vuông này và một tích thớ của các tập hữu hạn.
@@ -47,6 +50,9 @@ Trước hết, cho hình vuông bên trái là một tích thớ. Cho $s \colon
 Bây giờ cho hình chữ nhật bên ngoài là một tích thớ. Cho $s \colon T \to D$ và $m \colon T \to B$ thỏa mãn $d \circ s = y \circ m$. Khi đó $e \circ d \circ s = e \circ y \circ m = z \circ b \circ m$. Nên có đúng một $n \colon T \to A$ với $x \circ n = s$ và $b \circ a \circ n = b \circ m$. Ta cần $a \circ n = m$. Cả $a \circ n$ và $m$ đều là các cấu xạ $T \to B$, có cùng hợp thành với $b$, và có cùng hợp thành với $y$, vì $y \circ a \circ n = d \circ x \circ n = d \circ s = y \circ m$. Hình vuông bên phải là một tích thớ, nên phép phân tích của cặp $(d \circ s, b \circ m)$ qua $B$ là duy nhất, và $a \circ n = m$. Một $n'$ thứ hai với $x \circ n' = s$ và $a \circ n' = m$ cũng thỏa mãn các phương trình của hình chữ nhật, nên $n' = n$.
 :::
 
+::: lean prop:lim-pasting
+:::
+
 ::: figure fig:lim-pasting {fig=f6-lim-pasting width=0.85}
 Bổ đề dán. Trái: hai hình vuông đặt cạnh nhau, mỗi hình là một tích thớ, với các dấu góc tại $A$ và $B$. Phải: hình chữ nhật bên ngoài, khi đó cũng là một tích thớ. Chương trình lấy $300$ bộ ánh xạ ngẫu nhiên $d \colon D \to E$, $e \colon E \to F$ và $z \colon C \to F$ giữa các tập có nhiều nhất bốn phần tử. Nó dựng $B = E \times_F C$ và $A = D \times_E B$ dưới dạng các tập cặp, và kiểm tra rằng $(p, (q, r)) \mapsto (p, r)$ là một song ánh từ $A$ đến $D \times_F C$. Trên cùng dữ liệu đó, nó kiểm tra nửa còn lại: khi hình chữ nhật và hình vuông bên phải là tích thớ, hình vuông bên trái cũng là tích thớ.
 :::
@@ -63,6 +69,9 @@ Cho $g \colon Y \to Z$ là một đơn cấu, cho $f \colon X \to Z$ là một c
 Cho $u, u' \colon T \to P$ thỏa mãn $p_1 \circ u = p_1 \circ u'$. Khi đó
 $$ g \circ p_2 \circ u = f \circ p_1 \circ u = f \circ p_1 \circ u' = g \circ p_2 \circ u' . $$
 Vì $g$ là một đơn cấu, ta có $p_2 \circ u = p_2 \circ u'$. Nên $u$ và $u'$ là hai phép phân tích của cặp $(p_1 \circ u, p_2 \circ u)$ qua $P$, và chúng bằng nhau.
+:::
+
+::: lean prop:lim-mono-pullback
 :::
 
 Trong $\mathsf{Set}$, điều này nói rằng nghịch ảnh của một tập con là một tập con, như trong @ex:lim-pullbacks. Mệnh đề đối ngẫu nói rằng đối tích thớ của một toàn cấu là một toàn cấu.

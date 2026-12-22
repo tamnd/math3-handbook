@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.47pt" height="121.84pt" viewBox="0 0 359.47 121.84">
-<!-- figure d5-cbd-singleton from figs/D5/d5-cbd-singleton.py, function singleton; no label -->
-<metadata id="m3-figure">{"name": "d5-cbd-singleton", "source": "figs/D5/d5-cbd-singleton.py", "function": "singleton", "labels": [], "sha256": "4bc9bec5c454c1d5b423fbc41c152890ea43def3533310bcaa69cc294810c212", "alt": "Nine codewords of length 4 over the digits 0, 1, 2, each a column of four cells. The two upper cells of each column are tinted and marked as kept, and they show the nine pairs 00, 01, 02, 10, 11, 12, 20, 21, 22. The two lower cells are gray and marked as deleted."}</metadata>
+<!-- figure d5-cbd-singleton from figs/D5/d5-cbd-singleton.py, function singleton; fig:cbd-singleton -->
+<metadata id="m3-figure">{"name": "d5-cbd-singleton", "source": "figs/D5/d5-cbd-singleton.py", "function": "singleton", "labels": ["fig:cbd-singleton"], "sha256": "ce6b20adb658cd057bee1dc30d695bc6460cf53ca721a4349490bf9a4edbf534", "alt": "Nine codewords of length 4 over the digits 0, 1, 2, each a column of four cells. The two upper cells of each column are tinted and marked as kept, and they show the nine pairs 00, 01, 02, 10, 11, 12, 20, 21, 22. The two lower cells are gray and marked as deleted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

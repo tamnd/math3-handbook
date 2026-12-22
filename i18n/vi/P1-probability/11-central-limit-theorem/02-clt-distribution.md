@@ -1,7 +1,7 @@
 ---
 title: Hội tụ theo phân phối
 source: content/P1-probability/11-central-limit-theorem/02-clt-distribution.md
-source_hash: "5997d351"
+source_hash: "d527be63"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ Cho $F_n$ và $F$ là các hàm phân phối của $Z_n$ và $Z$. Khi đó $\mat
 Vì $F$ liên tục tại $x$, và các điểm liên tục của $F$ trù mật, có các điểm liên tục $x' < x < x''$ của $F$ với $F(x'') - F(x') < \varepsilon$. Ta có $y_n \to x$, nên $x' < y_n < x''$ với mọi $n$ đủ lớn. Vì $F_n$ tăng,
 $$ F_n(x') \le F_n(y_n) \le F_n(x'') . $$
 Vế trái tiến về $F(x') > F(x) - \varepsilon$, và vế phải tiến về $F(x'') < F(x) + \varepsilon$. Vậy $|F_n(y_n) - F(x)| < 2\varepsilon$ với mọi $n$ đủ lớn.
+:::
+
+::: lean prop:clt-affine
 :::
 
 Với $a_n = \frac{\sigma}{\sqrt n}$, thừa số tiến về 0, và mệnh đề không áp dụng được. Điều này đúng: $\overline{X}_n = \mu + \frac{\sigma}{\sqrt n} Z_n$ hội tụ đến hằng $\mu$, chính là luật yếu (@thm:weak-law). Định lý giới hạn trung tâm nhìn cùng sai số đó qua một kính lúp có độ phóng $\sqrt n$.
