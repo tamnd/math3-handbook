@@ -812,6 +812,8 @@ symbols:
         meaning: the i-th embedding of a number field into C, as sigma_i
       - scope: T2/02-norm-trace-discriminant
         meaning: the i-th embedding of a number field into C, as sigma_i
+      - scope: T2/04-ramification
+        meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -1462,6 +1464,8 @@ symbols:
         meaning: a function f(T) of a compact self-adjoint operator T, which acts on the eigenvalues
       - meaning: the continuous functional calculus of a normal operator T applied to f
         scope: N7/11-banach-algebras
+      - scope: T2/04-ramification
+        meaning: the residue degree of a prime P of L over the prime p = P \cap K of K, as f(P/p)
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -1984,6 +1988,8 @@ symbols:
         meaning: the infinitesimal character of a highest weight module of highest weight lambda, as chi_lambda
       - scope: A7/09-hilbert-samuel
         meaning: the Hilbert-Samuel polynomial of M for the ideal of definition q
+      - scope: T2/08-quadratic-fields
+        meaning: the character of the quadratic field with discriminant d, as \chi_d; it tells how the primes split
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -4455,6 +4461,8 @@ symbols:
         meaning: the number of the pairs (s, t) with s in S and t in T that are joined by an edge, as e(S, T)
       - scope: N9/08-energy-methods
         meaning: the energy in the slice of a cone at the time t, as e(t)
+      - scope: T2/04-ramification
+        meaning: the ramification index of a prime P of L over the prime p = P \cap K of K, as e(P/p)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -4562,6 +4570,8 @@ symbols:
         meaning: the binary entropy function h(alpha) = -alpha log_2 alpha - (1 - alpha) log_2 (1 - alpha)
       - meaning: 'the binary entropy function h(x) = -x log_2 x - (1 - x) log_2 (1 - x)'
         scope: D5/01-codes-channel
+      - scope: T2/08-quadratic-fields
+        meaning: the class number of the quadratic field with discriminant d
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -5177,6 +5187,8 @@ symbols:
         meaning: the ideal of the polynomials that vanish at every point of a set X in k^n, as I(X)
       - scope: G7
         meaning: the ideal of the polynomials that vanish at every point of a set X in affine n-space, as I(X)
+      - scope: T2/04-ramification
+        meaning: the inertia group of a prime P in a Galois extension, as I(P)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -5206,6 +5218,8 @@ symbols:
         meaning: the integral of the product of the gradients of u and v, as D(u, v)
       - scope: N9/08-energy-methods
         meaning: the Dirichlet integral of v, as D(v), and the integral of the product of the gradients of u and v, as D(u, v)
+      - scope: T2/04-ramification
+        meaning: the decomposition group of a prime P in a Galois extension, as D(P)
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -6741,6 +6755,8 @@ symbols:
         meaning: 'the angle of the elliptic coordinates'
       - scope: N9/06-wave-equation
         meaning: the initial speed of a radial wave as an even function of the distance from the origin
+      - scope: T2/08-quadratic-fields
+        meaning: the least unit greater than 1 with norm 1 of a real quadratic field
   - latex: '\varepsilon'
     meaning: the counit of an adjunction, a natural transformation from F G to the identity
     concept: adjunction-counit
@@ -6762,6 +6778,8 @@ symbols:
         meaning: the sign of an element w of the Weyl group, its determinant, as epsilon(w)
       - scope: C8/11-perturbation-kam
         meaning: the small parameter
+      - scope: T2/08-quadratic-fields
+        meaning: the fundamental unit of a real quadratic field, the least unit greater than 1
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -7978,6 +7996,9 @@ symbols:
     meaning: the division polynomial psi_n of y^2 = x^3 + ax + b, zero at the points of E[n] other than O
     concept: division-polynomial
     volume: T4
+    local:
+      - scope: T2/08-quadratic-fields
+        meaning: the i-th genus character of the narrow classes of a quadratic field, as \psi_i
   - latex: '\phi_{.}'
     meaning: the polynomial phi_n = x psi_n^2 - psi_{n+1} psi_{n-1}, the numerator of x(nP)
     concept: division-polynomial
@@ -9148,6 +9169,10 @@ symbols:
     local:
       - scope: A7/10-valuations-dedekind
         meaning: the ideal class group of a Dedekind domain A, the nonzero fractional ideals modulo the principal ones
+      - scope: T2/03-ideal-factorization
+        meaning: the ideal class group of a number field K, the nonzero fractional ideals of O_K modulo the principal ones
+      - scope: T2/08-quadratic-fields
+        meaning: the ideal class group of a number field K, the nonzero fractional ideals of O_K modulo the principal ones
   - latex: 'l(.)'
     meaning: the dimension l(D) of the Riemann-Roch space L(D)
     concept: riemann-roch-space
@@ -9641,6 +9666,8 @@ symbols:
         meaning: 'the generator polynomial'
       - scope: N9/02-transport-characteristics
         meaning: the initial value of a transport equation
+      - scope: T2/04-ramification
+        meaning: the number of primes over a given prime
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -10698,6 +10725,60 @@ symbols:
   - latex: '\operatorname{disc} .'
     meaning: the discriminant of a polynomial f, as disc f, or of the basis of powers 1, a, ..., a^(n-1), as disc Z[a]
     concept: polynomial-discriminant
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 3
+  - latex: '\operatorname{N}\mathfrak{a}'
+    meaning: the norm of a nonzero ideal of the ring of integers of a number field, the number of its residue classes
+    concept: norm-of-ideal
+    volume: T2
+  - latex: '[\mathfrak{a}]'
+    meaning: the class of a fractional ideal in the ideal class group of a number field
+    concept: ideal-class-group
+    volume: T2
+  - latex: '\mathfrak{a}\mathcal{O}_L'
+    meaning: the ideal that an ideal of O_K generates in the ring of integers of an extension L of K
+    concept: extended-ideal
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 4
+  - latex: '\mathfrak{f}'
+    meaning: the conductor of an order R in a number field K, the x of K with x O_K contained in R
+    concept: conductor-of-order
+    volume: T2
+  - latex: '\mathcal{O}_L^{\vee}'
+    meaning: the dual of the ring O_L for the trace from L to K, the inverse of the different
+    concept: different-ideal
+    volume: T2
+  - latex: '\mathfrak{D}_{.}'
+    meaning: the different of an extension L of K, as D_(L/K), or of a number field K over Q, as D_K
+    concept: different-ideal
+    volume: T2
+  - latex: 'L^D'
+    meaning: the fixed field of the decomposition group of a prime of L
+    concept: decomposition-group
+    volume: T2
+  - latex: 'L^I'
+    meaning: the fixed field of the inertia group of a prime of L
+    concept: inertia-group-prime
+    volume: T2
+  - latex: '\operatorname{Frob}_{.}'
+    meaning: the Frobenius element of an unramified prime P of a Galois extension, as Frob_P
+    concept: frobenius-element
+    volume: T2
+  - latex: 'q^*'
+    meaning: 'the prime $q$ with the sign $(-1)^{(q-1)/2}$'
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 8
+  - latex: '\operatorname{Cl}^+(.)'
+    meaning: the narrow class group of a quadratic field K, the nonzero fractional ideals modulo the principal ideals with a generator of positive norm
+    concept: narrow-class-group
+    volume: T2
+  - latex: '[\mathfrak{a}]^+'
+    meaning: the narrow class of a fractional ideal of a quadratic field
+    concept: narrow-class-group
+    volume: T2
+  - latex: 'h^+(.)'
+    meaning: the order of the narrow class group of the quadratic field with discriminant d
+    concept: narrow-class-group
     volume: T2
   # N9 Partial Differential Equations, Chapter 10
   - latex: 'u_-'

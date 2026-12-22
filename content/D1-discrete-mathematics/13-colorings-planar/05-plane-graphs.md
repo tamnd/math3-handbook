@@ -12,6 +12,9 @@ To keep the geometry simple we draw edges as polygonal arcs. A polygonal arc is 
 A drawing of a graph $G$ in the plane puts each vertex at a point, with distinct points for distinct vertices. It draws each edge $uv$ as a polygonal arc from the point of $u$ to the point of $v$. Two arcs may meet only at a common end, and an arc passes through no vertex other than its two ends. A **plane graph** is a graph together with such a drawing. A graph is a **planar graph** if it has a drawing in the plane.
 :::
 
+::: lean def:plane-graph
+:::
+
 A planar graph has many drawings, and a plane graph is one of them. The graph of @fig:map-coloring is planar, as panel (b) shows. The complete graph $K_4$ is planar: draw a triangle and put the fourth vertex inside, joined to the three corners.
 
 ## Faces
@@ -20,6 +23,9 @@ Remove the points and arcs of a drawing from the plane. What is left falls apart
 
 ::: definition def:face (Face)
 The **faces** of a plane graph are the regions into which its drawing divides the rest of the plane. Exactly one face is unbounded; it is the outer face. The length of a face is the number of edges on its boundary, where an edge counts twice if the face lies on both of its sides.
+:::
+
+::: lean def:face
 :::
 
 @fig:plane-graph-faces shows a plane graph with its four faces.

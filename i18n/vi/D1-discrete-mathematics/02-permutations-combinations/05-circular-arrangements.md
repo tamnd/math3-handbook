@@ -1,7 +1,7 @@
 ---
 title: Sắp xếp vòng quanh
 source: content/D1-discrete-mathematics/02-permutations-combinations/05-circular-arrangements.md
-source_hash: "138dcab5"
+source_hash: "7c7afec1"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Có $(n - 1)!$ cách xếp $n \ge 1$ người ngồi quanh một bàn tròn, khi
 
 ::: proof
 Cố định một cách xếp chỗ $s$. Xoay nó đi $0, 1, \dots, n - 1$ vị trí, ta được $n$ cách xếp chỗ đôi một khác nhau, vì chúng đặt một người cố định vào $n$ ghế khác nhau. Xoay $n$ lần cũng như không xoay, nên không có lần xoay nào khác, và lớp của $s$ có đúng $n$ phần tử. Theo @prop:sel-division-rule, có $n! / n = (n - 1)!$ lớp.
+:::
+
+::: lean prop:sel-round-table
 :::
 
 Một chứng minh thứ hai xếp chỗ cho một người cố định trước. Vì các lần xoay không làm thay đổi gì, ta có thể xoay bàn để người này ngồi ở ghế 0. Khi đó $n - 1$ người còn lại ngồi vào các ghế còn lại theo $(n - 1)!$ cách, và hai cách khác nhau không phải là phép xoay của nhau.

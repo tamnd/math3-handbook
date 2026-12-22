@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/07-generating-functions/exercises.md
-source_hash: "47fb74a4"
+source_hash: "6965c2ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ Trong Mathlib, `catalan : ℕ → ℕ` được định nghĩa bằng quy tắc 
 1. Phát biểu @thm:catalan-formula cho mọi $n$ trong Lean, và chứng minh nó từ `catalan_eq_centralBinom_div`.
 2. Chứng minh `catalan 4 = 14`.
 3. Phép chia trong `/` làm tròn xuống. Dùng `succ_mul_catalan_eq_centralBinom`, định lý nói rằng `(n + 1) * catalan n = n.centralBinom`, để giải thích vì sao việc làm tròn không ảnh hưởng ở đây.
+:::
+
+::: lean exr:gf-catalan-lean
 :::
 
 ::: exercise exr:gf-catalan-binomial {level=2}

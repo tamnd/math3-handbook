@@ -1,7 +1,7 @@
 ---
 title: So sánh tốc độ tăng
 source: content/D1-discrete-mathematics/16-asymptotics/03-comparing-growth.md
-source_hash: "780a5a7c"
+source_hash: "3f1b5aed"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ Vậy $H_n = \Theta(\log n)$, và $H_n = \ln n + O(1)$.
 Cho $k \ge 1$ và $y = (k+1)/k$. Khi đó $y - 1 = 1/k$ và $1 - 1/y = 1/(k+1)$, nên @eq:asy-ln-bounds cho
 $$ \frac{1}{k+1} \le \ln(k+1) - \ln k \le \frac{1}{k} . $$
 Cộng các bất đẳng thức bên phải với $k = 1, \dots, n$. Các hiệu lôgarit rút gọn dây chuyền thành $\ln(n+1) - \ln 1 = \ln(n+1)$, nên $\ln(n+1) \le H_n$. Cộng các bất đẳng thức bên trái với $k = 1, \dots, n - 1$. Điều này cho $H_n - 1 \le \ln n$.
+:::
+
+::: lean prop:harmonic-log
 :::
 
 Ví dụ, $H_{10^6}$ nằm giữa $\ln(10^6 + 1) \approx 13.82$ và $1 + 13.82 = 14.82$; giá trị của nó vào khoảng 14.39. Chương 15 đã thấy rằng người sưu tầm phiếu cần trung bình $n H_n$ hộp, nên số này là $n \ln n + O(n)$. Một tổng như $\sum_{k=1}^n 1/k$ cũng xuất hiện khi một thuật toán thực hiện $n/k$ bước ở vòng thứ $k$: tổng cộng là $n H_n = \Theta(n \log n)$.

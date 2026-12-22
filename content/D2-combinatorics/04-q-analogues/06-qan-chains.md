@@ -37,6 +37,9 @@ Let $k_1, \dots, k_r \ge 0$ have the sum $n$. The **q-multinomial coefficient** 
 $$ \binom{n}{k_1, \dots, k_r}_q = \frac{[n]_q!}{[k_1]_q! \, [k_2]_q! \cdots [k_r]_q!} . $$ {#eq:qan-q-multinomial}
 :::
 
+::: lean def:qan-q-multinomial
+:::
+
 For $r = 2$ it is the Gaussian binomial coefficient $\binom{n}{k_1}_q$. Cancel the factorials in the product of Gaussian binomials:
 $$ \binom{n}{k_1, \dots, k_r}_q = \binom{k_1 + k_2}{k_2}_q \binom{k_1 + k_2 + k_3}{k_3}_q \cdots \binom{n}{k_r}_q . $$ {#eq:qan-multinomial-product}
 So the $q$-multinomial coefficient is a polynomial with nonnegative integer coefficients, and its value at $q = 1$ is the multinomial coefficient. The two meanings of the Gaussian binomial carry over.

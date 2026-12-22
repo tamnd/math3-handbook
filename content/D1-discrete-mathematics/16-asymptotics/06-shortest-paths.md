@@ -28,6 +28,9 @@ Input: a graph with weights $w(e) \ge 0$ and a vertex $s$.
 6. return $D$ and $P$
 :::
 
+::: lean alg:dijkstra
+:::
+
 Line 5 is called relaxing the edge $uv$: the walk to $u$ found so far, followed by the edge $uv$, is a better walk to $v$. The vertex $P(v)$ is the vertex before $v$ on this walk. @fig:dijkstra-steps shows a run on a graph with six vertices.
 
 ::: figure fig:dijkstra-steps {fig=d1-dijkstra-steps width=1.0}

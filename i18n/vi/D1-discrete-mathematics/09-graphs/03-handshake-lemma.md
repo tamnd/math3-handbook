@@ -1,7 +1,7 @@
 ---
 title: Bổ đề bắt tay
 source: content/D1-discrete-mathematics/09-graphs/03-handshake-lemma.md
-source_hash: "60302cd2"
+source_hash: "1ad71d5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Trong mọi đồ thị, số đỉnh bậc lẻ là một số chẵn.
 Tách tổng @eq:graph-handshake thành phần gồm các đỉnh bậc chẵn và phần gồm các đỉnh bậc lẻ. Tổng là số chẵn, và phần ứng với các bậc chẵn là số chẵn, nên phần ứng với các bậc lẻ cũng là số chẵn. Một tổng các số lẻ chỉ chẵn khi nó có một số chẵn số hạng.
 :::
 
+::: lean thm:odd-degree-even
+:::
+
 Hai kết quả này cho những phép thử nhanh để chỉ ra rằng một đồ thị không tồn tại. Một đồ thị với các bậc $3, 3, 3, 3, 3, 3, 3$ sẽ có $21/2$ cạnh, nên không có đồ thị 3-chính quy nào trên 7 đỉnh. Tổng quát, một đồ thị $k$-chính quy trên $n$ đỉnh có $nk/2$ cạnh, nên $nk$ phải chẵn.
 
 ::: corollary cor:graph-average-degree (Bậc trung bình)
@@ -42,6 +45,9 @@ Một đồ thị có $n \ge 1$ đỉnh và $m$ cạnh có bậc trung bình là
 
 ::: proof
 Trung bình của $n$ bậc bằng tổng của chúng chia cho $n$, tức là $2m/n$ theo @thm:handshake. Một giá trị trung bình nằm giữa số nhỏ nhất và số lớn nhất trong các số đó.
+:::
+
+::: lean cor:graph-average-degree
 :::
 
 ::: example ex:graph-polyhedron-faces (Các đỉnh của một khối đa diện)
@@ -68,6 +74,9 @@ Ngược lại, giả sử $d$ là khả đồ thị. Trong tất cả các đ�
 Bây giờ bỏ các cạnh $v_1 v_j$ và $v_i w$, rồi thêm các cạnh $v_1 v_i$ và $v_j w$. Hai cạnh mới trước đó chưa phải là cạnh, nên kết quả là một đồ thị. Mỗi đỉnh $v_1, v_i, v_j, w$ mất một cạnh và được thêm một cạnh, nên mọi bậc giữ nguyên. Nhưng giờ $v_1$ có thêm một đỉnh kề trong $S$. Điều này mâu thuẫn với cách chọn $G$. Vậy $N(v_1) = S$, và $G - v_1$, đồ thị nhận được khi bỏ $v_1$ cùng các cạnh của nó, có dãy bậc $d'$ sau khi sắp xếp.
 :::
 
+::: lean thm:graph-havel-hakimi
+:::
+
 Định lý này trở thành một thuật toán. Sắp xếp danh sách, bỏ đi số hạng đầu tiên $k$, trừ đi 1 ở $k$ số hạng tiếp theo, rồi lặp lại. Danh sách là khả đồ thị khi ta đi tới một danh sách toàn số 0, và không khả đồ thị khi có một số hạng trở thành số âm hoặc khi $k$ lớn hơn số các số hạng còn lại.
 
 ::: algorithm alg:havel-hakimi (Danh sách có khả đồ thị không?)
@@ -76,6 +85,9 @@ Bây giờ bỏ các cạnh $v_1 v_j$ và $v_i w$, rồi thêm các cạnh $v_1 
 3. $\quad$ nếu danh sách rỗng hoặc số hạng đầu tiên bằng 0, dừng: danh sách là khả đồ thị
 4. $\quad$ bỏ số hạng đầu tiên $k$; nếu còn lại ít hơn $k$ số hạng, dừng: không khả đồ thị
 5. $\quad$ trừ đi 1 ở mỗi số trong $k$ số hạng đầu tiên; nếu có số trở thành số âm, dừng: không khả đồ thị
+:::
+
+::: lean alg:havel-hakimi
 :::
 
 ```go file=examples/D1/havelhakimi/havelhakimi.go region=havel-hakimi

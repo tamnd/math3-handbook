@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/03-binomial/exercises.md
-source_hash: "683e0d82"
+source_hash: "18f8a860"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ Trong Lean với Mathlib, `Nat.choose n k` là $\binom{n}{k}$ và `Nat.centralBi
 1. Phát biểu @thm:vandermonde trong Lean bằng tổng trên phản đường chéo, rồi chứng minh nó.
 2. Phát biểu bất đẳng thức $4^n \le 2n \binom{2n}{n}$ với $n > 0$ bằng `(2 * n).choose n`, rồi chứng minh nó. (Bổ đề `Nat.centralBinom_eq_two_mul_choose` nói rằng `n.centralBinom = (2 * n).choose n`.)
 3. Chặn của phần 2 mạnh hơn hay yếu hơn cận dưới của @prop:central-binomial-bounds?
+:::
+
+::: lean exr:bin-lean
 :::
 
 ::: exercise exr:bin-ballot {level=3 source=feller1968}

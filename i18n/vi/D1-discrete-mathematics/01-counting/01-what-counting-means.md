@@ -1,7 +1,7 @@
 ---
 title: Đếm nghĩa là gì
 source: content/D1-discrete-mathematics/01-counting/01-what-counting-means.md
-source_hash: "2d4136da"
+source_hash: "1e3072c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Như vậy, đếm là lập một song ánh với một đoạn đầu của t�
 
 ::: definition def:finite-count (Số phần tử của một tập hữu hạn)
 Với số nguyên $n \ge 0$, đặt $[n] = \{1, 2, \dots, n\}$, với $[0] = \varnothing$. Một tập $A$ là [hữu hạn]{.idx} và có $n$ phần tử nếu có một song ánh $f \colon [n] \to A$. Số $n$ là [số phần tử]{.idx} của $A$, ký hiệu $\lvert A \rvert$.
+:::
+
+::: lean def:finite-count
 :::
 
 Song ánh $f$ là một danh sách các phần tử của $A$, không lặp và không sót: $f(1)$ là phần tử thứ nhất, $f(2)$ là phần tử thứ hai, và cứ thế. Có nhiều danh sách của $A$, mỗi thứ tự cho một danh sách. Tất cả chúng có cùng độ dài. F1 Chương 10 chứng minh điều này: không có song ánh nào từ $[m]$ tới $[n]$ khi $m \ne n$. Vậy $\lvert A \rvert$ không phụ thuộc vào thứ tự bạn đếm, đúng như mọi người vẫn chờ đợi ở một phép đếm, và tập sách này lấy kết quả đó từ F1.

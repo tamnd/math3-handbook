@@ -1,7 +1,7 @@
 ---
 title: Chứng minh rằng không có chu trình
 source: content/D3-graph-theory/04-hamiltonicity/05-ham-obstructions.md
-source_hash: "4116483d"
+source_hash: "a9afa621"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một chu trình trong một đồ thị hai phía luân phiên giữa hai phía
 
 ::: proposition prop:ham-bipartite-count
 Cho $G$ là đồ thị hai phía với các phía có kích thước $a$ và $b$. Nếu $G$ là đồ thị Hamilton, thì $a = b$. Nếu $G$ có đường đi Hamilton, thì $\lvert a - b \rvert \le 1$.
+:::
+
+::: lean prop:ham-bipartite-count
 :::
 
 Mệnh đề này là một trường hợp đặc biệt của @thm:ham-tough-necessary. Nếu $a < b$, bỏ phía có $a$ đỉnh để lại $b$ đỉnh cô lập, nên $t(G) \le a/b < 1$. Đồ thị Herschel của @fig:ham-opening là ví dụ tiêu chuẩn. Nó có 11 đỉnh, 18 cạnh và các phía có 5 và 6 đỉnh, nên nó không có chu trình Hamilton. Nó phẳng và 3-liên thông, nên nó là đồ thị của một khối đa diện. Nó có một đường đi Hamilton, phù hợp với mệnh đề.
