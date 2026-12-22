@@ -40,7 +40,7 @@ A step function $f$ on $[0, 8)$, its good part $g$ and its bad part $b$, for the
 :::
 
 ::: figure fig:hcz-cubes {fig=n13-hcz-cubes width=0.95}
-Left: a function $f$ on the unit square, constant on $4096$ small squares and darker where it is larger, with its $19$ stopping squares at the height $\alpha = 1$. The mean of $f$ over each of them is above $1$ and at most $4$. Right: the good part $g$ with the same gray scale. It has the constant mean value on each stopping square, and it is $f$ outside.
+Left: a function $f$ on the unit square, constant on $1024$ small squares and darker where it is larger, with its $21$ stopping squares at the height $\alpha = 1$. The mean of $f$ over each of them is above $1$ and at most $4$. Right: the good part $g$ with the same gray scale. It has the constant mean value on each stopping square, and it is $f$ outside.
 :::
 
 The bound $|g| \le 2^n \alpha$ uses that we stop at the largest cube. The parent of $Q_k$ has a mean of at most $\alpha$, so the mean over $Q_k$ cannot be much larger. If we took small cubes, for example all cubes of one small size on which the mean is high, the mean could be as large as we like.
