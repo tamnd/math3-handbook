@@ -97,7 +97,7 @@ Let $\zeta = \zeta_9$, with the minimal polynomial $\Phi_9(x) = x^6 + x^3 + 1$. 
 ::: exercise exr:nrmd-many-monogenic {level=4 source=kedlaya2012}
 Let $n \ge 2$. Show that there are infinitely many number fields $K$ of degree $n$ with $\mathcal{O}_K = \mathbb{Z}[a]$ for some $a$.
 
-Kedlaya proves more: for every $n$ there are infinitely many irreducible monic polynomials of degree $n$ with a squarefree discriminant, also with a given number of real roots. For the statement here there is an elementary way. Take $x^n - m$ with a squarefree $m > 1$ such that $m \equiv 1 + q \pmod{q^2}$ for every prime $q \mid n$.
+Kedlaya proves more: for every $n$ there are infinitely many irreducible monic polynomials of degree $n$ with a squarefree discriminant, also with exactly $r$ real roots, for every $r \le n$ with $n - r$ even. For the statement here there is an elementary way. Take $x^n - m$ with a squarefree $m > 1$ such that $m \equiv 1 + q \pmod{q^2}$ for every prime $q \mid n$.
 
 1. Show that there are infinitely many such $m$.
 2. Show that no prime divisor of $m$ divides the index of $\theta = \sqrt[n]{m}$.

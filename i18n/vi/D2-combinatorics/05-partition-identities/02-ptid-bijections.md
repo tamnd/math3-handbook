@@ -1,7 +1,7 @@
 ---
 title: Các song ánh giữa các phân hoạch
 source: content/D2-combinatorics/05-partition-identities/02-ptid-bijections.md
-source_hash: "d4b1dcb6"
+source_hash: "6142749c"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Tử số $(q^k; q^k)_\infty$ là tích của các thừa số $1 - q^m$ trên c
 
 Ánh xạ của Glaisher viết số bản sao của một phần trong cơ số $k$. Mỗi số nguyên dương $b$ bằng $a k^i$ với đúng một $a$ thỏa $k \nmid a$ và một $i \ge 0$: chia $b$ cho $k$ chừng nào thương còn là số nguyên. Mỗi số $c \ge 0$ có đúng một khai triển $c = c_0 + c_1 k + c_2 k^2 + \dots$ với các chữ số $0 \le c_i < k$.
 
-::: theorem thm:ptid-glaisher (Song ánh của Glaisher)
+::: theorem thm:ptid-glaisher (Song ánh của Glaisher) {lean="none: Mathlib has the count, already tied as prop:ptid-k-regular. The map `G_k`, with base-`k` digits of the multiplicities, is long"}
 Cho $k \ge 2$. Cho $\lambda$ là một phân hoạch của $n$ không có phần nào chia hết cho $k$, và cho phần $a$ xuất hiện $c = c_0 + c_1 k + c_2 k^2 + \dots$ lần, với các chữ số $0 \le c_i < k$. Thay $c$ phần này bằng $c_i$ phần $a k^i$ với mỗi $i$. Điều này cho một song ánh $G_k$ từ các phân hoạch của $n$ không có phần nào chia hết cho $k$ đến các phân hoạch của $n$ trong đó không phần nào xuất hiện từ $k$ lần trở lên.
 :::
 

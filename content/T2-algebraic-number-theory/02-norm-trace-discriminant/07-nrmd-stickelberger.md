@@ -2,7 +2,7 @@
 title: Sign and residue of the discriminant
 ---
 
-The discriminants of this chapter are $-23$, $-44$, $-107$, $-108$, $-300$, $-503$, $125$ and $2869$. Some are positive and some are negative. Modulo $4$ they are all $0$ or $1$. Neither fact is an accident.
+Some discriminants of this chapter are $-23$, $-107$, $-108$, $-300$, $-503$, $125$ and $2869$. There are positive and negative ones. Modulo $4$ they are all $0$ or $1$. Neither fact is an accident.
 
 ## The sign
 
@@ -63,7 +63,7 @@ The $42$ discriminants of the cubic fields $x^3 + ax + b$ with $\lvert a\rvert, 
 :::
 
 ::: pitfall pit:nrmd-converse (The converse is false)
-Not every integer that is $0$ or $1$ modulo $4$ is the discriminant of a number field. The number $1$ is the discriminant of $\mathbb{Q}$ only, as Chapter 5 proves. The number $4$ is not a discriminant of a quadratic field, because $d = 1$ is not allowed in @eq:nrmd-quadratic. The number $-23$ is the discriminant of a cubic field and also of $\mathbb{Q}(\sqrt{-23})$.
+Not every integer that is $0$ or $1$ modulo $4$ is the discriminant of a number field. The number $1$ is the discriminant of $\mathbb{Q}$ only, as Chapter 5 proves. The number $4$ is not the discriminant of any number field. In degree 2 the case $d = 1$ of @eq:nrmd-quadratic is not allowed, and in degree 3 or more the bound of Chapter 5 gives $\lvert d_K\rvert > 12$. The number $-23$ is the discriminant of a cubic field and also of $\mathbb{Q}(\sqrt{-23})$.
 :::
 
 ::: check chk:nrmd-stickelberger

@@ -6,7 +6,7 @@ title: Notes
 
 Dedekind attached the discriminant to a field and not only to an equation. In 1878 he studied the index of an integer $\theta$, and he showed how a polynomial decides whether a prime divides this index [@dedekind1878]. The cubic $x^3 - x^2 - 2x - 8$ of @ex:nrmd-dedekind is his example. He computed the discriminant $-2012$ of the powers of a root and the discriminant $-503$ of the field, which he called its *Grundzahl* (fundamental number), and he showed that every index is even. Hensel later studied the primes that divide all indexes of a field [@hensel1894].
 
-The sign of the discriminant goes back to Brill, in a paper of 1877 on the discriminant [@brill1877]. Stickelberger gave the residue modulo $4$ in a lecture at the first International Congress of Mathematicians, held in Zürich in 1897 [@stickelberger1897].
+The sign of the discriminant goes back to Brill, in a paper of 1877 on the discriminant of an equation [@brill1877]. Stickelberger's paper with the residue modulo $4$ is in the proceedings of the first International Congress of Mathematicians, held in Zürich in 1897 [@stickelberger1897]. The lecture was announced, but there was no time for it.
 
 For a random polynomial the condition of @cor:nrmd-squarefree is often true, but it is difficult to prove that it holds infinitely often in a given degree. Kedlaya gave a construction for every degree, and also for every number of real roots that the degree permits [@kedlaya2012].
 
