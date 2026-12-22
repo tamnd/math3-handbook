@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:hht-opening
 1. $|x| = |x - 1|$ holds only for $x = \frac12$.
 2. $f = 0$. From $Hf = f$ we get $H^2 f = f$, and $H^2 f = -f$.
-3. The left side has the factor $r^{-1 - 1/q}$ and the right side $r^{-1/p}$. So $1 + \frac1q = \frac1p$, and only $p = 1$, $q = \infty$ is possible. The integral $\int_{-\infty}^x f$ is an example.
+3. The left side has the factor $r^{-1 - 1/q}$ and the right side $r^{-1/p}$. So $1 + \frac1q = \frac1p \le 1$, since $p \ge 1$, and only $p = 1$, $q = \infty$ is possible. The integral $\int_{-\infty}^x f$ is an example.
 :::
 
 ::: answer chk:hht-riesz
@@ -101,8 +101,8 @@ $S_N$ is bounded on $L^1(\mathbb{T})$ with some norm $\lambda_N$. Let $F_n$ be t
 :::
 
 ::: solution exr:hht-characterization
-*$T$ is a multiplication.* Let $f \in \mathcal{S}(\mathbb{R})$. For $h \in L^2$ the translations $\tau_y g = g(\cdot - y)$ give
-$$ \langle T(f * g), h \rangle = \int f(y) \langle \tau_y g, T^* h \rangle \, dy = \int f(y) \langle \tau_y (Tg), h \rangle \, dy = \langle f * Tg, h \rangle . $$
+*$T$ is a multiplication.* Let $f$ be in the Schwartz space $\mathcal{S}(\mathbb{R})$, let $\tau_y g = g(\cdot - y)$, and let $h \in L^2$. The map $u \mapsto \langle Tu, h \rangle$ is continuous on $L^2$, so it is the inner product with a function in $L^2$. By Fubini's theorem it goes under the integral $f * g = \int f(y) \, \tau_y g \, dy$, and
+$$ \langle T(f * g), h \rangle = \int f(y) \langle T \tau_y g, h \rangle \, dy = \int f(y) \langle \tau_y (Tg), h \rangle \, dy = \langle f * Tg, h \rangle . $$
 So $T(f * g) = f * Tg$, with the transform $\hat f \, \widehat{Tg} = m \hat f \hat g$, where $\hat g(\xi) = e^{-\pi \xi^2} > 0$. The bound of $T$ gives $\int (|m|^2 - \lVert T \rVert^2) |\varphi|^2 \hat g^2 \, d\xi \le 0$ for all $\varphi = \hat f \in \mathcal{S}(\mathbb{R})$. We let $\varphi$ tend to the indicator function of a bounded interval. So the integral of $(|m|^2 - \lVert T \rVert^2) \hat g^2$ over each bounded interval is at most $0$, and $|m| \le \lVert T \rVert$ almost everywhere. The functions $f * g$ are dense in $L^2$: if $\int \hat f \hat g \overline{\hat h} = 0$ for all $f$, then $\hat g \hat h = 0$. So $\widehat{Tf} = m \hat f$ for all $f \in L^2$.
 
 *Dilations.* The transforms of $T(f(r \, \cdot))$ and $(Tf)(r \, \cdot)$ are $m(\xi) \frac1r \hat f(\frac\xi r)$ and $\frac1r m(\frac\xi r) \hat f(\frac\xi r)$. So for each $r > 0$ we have $m(\xi) = m(\frac\xi r)$ for almost every $\xi$. By Fubini's theorem there is $\xi_0 > 0$ with $m(\xi_0) = m(\frac{\xi_0}{r})$ for almost every $r > 0$. So $m$ is a constant $c_+$ almost everywhere on $(0, \infty)$, and in the same way a constant $c_-$ on $(-\infty, 0)$. With $a = \frac12 (c_+ + c_-)$ and $b = \frac i2 (c_+ - c_-)$ we get $m = a - i b \operatorname{sgn} \xi$. This is part 1.

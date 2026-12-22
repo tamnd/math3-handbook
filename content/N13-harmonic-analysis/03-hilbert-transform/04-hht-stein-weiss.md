@@ -31,7 +31,7 @@ because $|\{ |H u_n| > \delta \}| \le \frac{1}{n \delta^2}$. We insert the law f
 :::
 
 ::: example ex:hht-law (One interval of length 1)
-The measure is $\frac{2}{\sinh (\pi / 2)} = 0.86907$ for $\alpha = \frac12$ and $\frac{2}{\sinh \pi} = 0.17318$ for $\alpha = 1$. For $E = [0, 1] \cup [2, 3]$ and $\alpha = \frac12$ it is $2 \cdot 0.86907 = 1.73815$, as for one interval of length $2$. By the proof, and since $R$ vanishes at each $a_i$, the part inside $E$ has the measure $\frac{2|E|}{e^{\pi \alpha} + 1}$, and the part outside has $\frac{2|E|}{e^{\pi \alpha} - 1}$.
+The measure is $\frac{2}{\sinh (\pi / 2)} = 0.86907$ for $\alpha = \frac12$ and $\frac{2}{\sinh \pi} = 0.17318$ for $\alpha = 1$. For $E = [0, 1] \cup [2, 3]$ and $\alpha = \frac12$ it is $2 \cdot 0.86907 = 1.73815$, as for one interval of length $2$. By the proof, and since $R$ is negative inside $E$ and positive outside, the part inside $E$ has the measure $\frac{2|E|}{e^{\pi \alpha} + 1}$, and the part outside has $\frac{2|E|}{e^{\pi \alpha} - 1}$. The mirror image gives the same split for $H 1_E < -\alpha$.
 :::
 
 ::: figure fig:hht-stein-weiss {fig=n13-hht-stein-weiss width=0.95}

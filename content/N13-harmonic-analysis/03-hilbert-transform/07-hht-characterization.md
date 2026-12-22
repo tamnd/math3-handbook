@@ -17,7 +17,7 @@ The proof is @exr:hht-characterization. A bounded operator that commutes with tr
 The operator $P$ with the symbol $1_{(0, \infty)}$ commutes with translations and dilations. So it has the form $aI + bH$. The values of the symbol on the two half-lines give $a - ib = 1$ and $a + ib = 0$. So $a = \frac12$, $b = \frac i2$, and $P = \frac12 (I + iH)$. Hence $P$ is bounded on $L^p(\mathbb{R})$ for $1 < p < \infty$. It is unbounded in the norm of $L^1$, because $H$ is.
 :::
 
-In $\mathbb{R}^n$ the rotations take the place of the reflection. A family of $n$ operators that behaves under rotations like the coordinates of a vector is a multiple of the family of Riesz transforms. Chapter 4 studies them.
+In $\mathbb{R}^n$ with $n \ge 2$ the orthogonal maps take the place of the reflection. Take $n$ bounded operators on $L^2(\mathbb{R}^n)$ that commute with translations and dilations, and that behave under orthogonal maps like the coordinates of a vector. They are a multiple of the family of Riesz transforms. Chapter 4 studies them.
 
 ::: check chk:hht-characterization
 1. Which operators commute with translations, with dilations by $r > 0$ and with the reflection?

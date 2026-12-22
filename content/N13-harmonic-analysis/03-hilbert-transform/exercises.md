@@ -65,7 +65,7 @@ Let $r_j(x) = \operatorname{sgn} \sin(2^j \pi x)$ on $(0, 1)$ for $j \ge 1$, and
 Prove that $N_p \ge \tan \frac{\pi}{2p}$ for $1 < p < 2$ and $N_p \ge \cot \frac{\pi}{2p}$ for $p > 2$. For $0 < a < \frac1p$ use the boundary values of $G(z) = \big( i \frac{z + 1}{z - 1} \big)^a - i^a$ on the real line, with the principal power.
 :::
 
-::: exercise exr:hht-kolmogorov-proof {level=4 source=kolmogorov1925}
+::: exercise exr:hht-kolmogorov-proof {level=4}
 This is a proof of @eq:hht-weak by analytic functions. Let $f \ge 0$ be bounded with compact support, $F(z) = \frac{i}{\pi} \int \frac{f(y)}{z - y} \, dy$ for $\operatorname{Im} z > 0$, and $\Phi = \frac{F}{F + \alpha}$. Show that $\operatorname{Re} \Phi \ge 0$, and that $\operatorname{Re} \Phi \ge \frac12$ where $|F| \ge \alpha$. Integrate $\Phi$ over a horizontal line, and prove $|\{ |Hf| > \alpha \}| \le \frac2\alpha \lVert f \rVert_1$. Which constant follows for real $f$?
 :::
 

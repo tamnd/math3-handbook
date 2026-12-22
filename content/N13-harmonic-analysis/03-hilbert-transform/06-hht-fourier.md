@@ -2,7 +2,7 @@
 title: Fourier integrals and Fourier series
 ---
 
-The partial integral $S_R f$ of a Fourier integral keeps the frequencies in $(-R, R)$. Its symbol is $1_{(-R, R)}(\xi) = \frac12 ( \operatorname{sgn}(\xi + R) - \operatorname{sgn}(\xi - R) )$. A shift of the symbol is a modulation of the function. So $S_R$ is made of two copies of $H$, and it has the bounds of $H$ for all $R$ at once.
+The partial integral $S_R f$ of a Fourier integral keeps the frequencies in $(-R, R)$. Its symbol is $1_{(-R, R)}(\xi) = \frac12 ( \operatorname{sgn}(\xi + R) - \operatorname{sgn}(\xi - R) )$. A shift of the symbol by $a$ is a multiplication of the function by $e^{2 \pi i a x}$. So $S_R$ is made of two copies of $H$, and it has the bounds of $H$ for all $R$ at once.
 
 ## The periodic conjugate function
 
@@ -13,7 +13,7 @@ The **periodic conjugate function** of $f \in L^2(\mathbb{T})$ is the function $
 $$ c_k(\tilde f) = -i \operatorname{sgn}(k) \, c_k(f) \qquad (k \in \mathbb{Z}) . $$ {#eq:hht-conjugate}
 :::
 
-So the conjugate of $\cos 2 \pi k x$ is $\sin 2 \pi k x$ for $k \ge 1$, and the conjugate of a constant is $0$. If the integral of $f$ over one period is $0$, then $\tilde f$ is the periodic form of $Hf$. @exr:hht-cotangent gives the kernel $\cot \pi x$.
+So the conjugate of $\cos 2 \pi k x$ is $\sin 2 \pi k x$ for $k \ge 1$, and the conjugate of a constant is $0$. If $f$ is a trigonometric polynomial with $c_0(f) = 0$, continued with period $1$, then $\tilde f$ is $Hf$ in the sense of @exr:hht-sine. @exr:hht-cotangent gives the kernel $\cot \pi x$.
 
 ::: proposition prop:hht-conjugate (Bounds of the conjugate function) {lean="none: Mathlib has no conjugate function"}
 For $1 < p < \infty$ there is a constant $B_p$ with $\lVert \tilde f \rVert_p \le B_p \lVert f \rVert_p$ for all $f \in L^2(\mathbb{T}) \cap L^p(\mathbb{T})$. So $f \mapsto \tilde f$ extends to a bounded operator on $L^p(\mathbb{T})$.
@@ -51,7 +51,7 @@ on $L^1 \cap L^2$. The factors $M_a$ do not change norms, so $\lVert S_R f \rVer
 For the convergence let $F_\lambda(x) = \lambda \big( \frac{\sin \pi \lambda x}{\pi \lambda x} \big)^2$, the Fejér kernel of the line. Its transform is $\max(0, 1 - \frac{|\xi|}{\lambda})$. For $g \in L^1 \cap L^2 \cap L^p$ the function $g_\lambda = g * F_\lambda$ has no frequencies outside $[-\lambda, \lambda]$, so $S_R g_\lambda = g_\lambda$ for $R > \lambda$. As $\int F_1 = 1$ and $F_\lambda(x) = \lambda F_1(\lambda x)$, @prop:lsp-translation and dominated convergence give $\lVert g_\lambda - g \rVert_p \le \int F_1(y) \lVert g(\cdot - \tfrac{y}{\lambda}) - g \rVert_p \, dy \to 0$ for $\lambda \to \infty$. So the functions $h$ with $S_R h = h$ for all large $R$ are dense, and for such $h$
 $$ \limsup_{R \to \infty} \lVert S_R f - f \rVert_p \le \limsup_{R \to \infty} \lVert S_R (f - h) \rVert_p + \lVert h - f \rVert_p \le (N_p + 1) \lVert f - h \rVert_p . $$
 
-*Part 2.* For $f \in L^2(\mathbb{T})$ and $N \ge 1$, comparison of the coefficients gives
+*Part 2.* For $N = 0$ we have $S_0 f = c_0(f)$. For $f \in L^2(\mathbb{T})$ and $N \ge 1$, comparison of the coefficients gives
 $$ S_N f = \frac{i}{2} \big( e_{-N} \, (e_N f)^{\sim} - e_N \, (e_{-N} f)^{\sim} \big) + \frac12 \big( c_{-N}(f) e_{-N} + c_N(f) e_N \big) . $$ {#eq:hht-modulation-circle}
 The first part keeps the frequencies $\pm N$ with the factor $\frac12$, and the second part corrects this. As $|c_k(f)| \le \lVert f \rVert_p$, the bound follows for $f \in L^2 \cap L^p$ and then for all $f \in L^p$. Trigonometric polynomials are dense by @thm:fejr-fejer, and for them $S_N h = h$ for large $N$.
 
@@ -69,7 +69,9 @@ Let $a_k = \frac{1}{\log k}$ for $k \ge 2$. We choose $a_1$ and $a_0$ so that $a
 $$ f = \sum_{n \ge 1} n (a_{n-1} - 2 a_n + a_{n+1}) F_n , \qquad \sum_{n \ge 1} n (a_{n-1} - 2 a_n + a_{n+1}) = a_0 , \qquad c_k(f) = a_{|k|} . $$
 So $f \in L^1(\mathbb{T})$, and $\sum_{k \ge 2} \frac{\cos 2 \pi k x}{\log k}$ is the Fourier series of $\frac12 (f - a_0) - a_1 \cos 2 \pi x$, a function in $L^1$.
 
-Now suppose that $\sum_{k \ge 2} \frac{\sin 2 \pi k x}{\log k}$ is the Fourier series of $g \in L^1(\mathbb{T})$. Let $G(x) = \int_0^x g \, dy$. As $c_0(g) = 0$, $G$ is continuous on $\mathbb{T}$, and $c_k(G) = \frac{c_k(g)}{2 \pi i k} = - \frac{1}{4 \pi |k| \log |k|}$ for $|k| \ge 2$. The Fejér means of $G$ at $0$ converge, by @thm:fejr-fejer. All these coefficients have the same sign, so $\sum \frac{1}{k \log k}$ would converge. But it diverges. So the bound of @prop:hht-conjugate fails at $p = 1$.
+Now suppose that $\sum_{k \ge 2} \frac{\sin 2 \pi k x}{\log k}$ is the Fourier series of $g \in L^1(\mathbb{T})$. Let $G(x) = \int_0^x g \, dy$. As $c_0(g) = 0$, $G$ is continuous on $\mathbb{T}$, and $c_k(G) = \frac{c_k(g)}{2 \pi i k} = - \frac{1}{4 \pi |k| \log |k|}$ for $|k| \ge 2$. The Fejér means of $G$ at $0$ converge, by @thm:fejr-fejer. All these coefficients have the same sign, so $\sum \frac{1}{k \log k}$ would converge. But it diverges, so there is no such $g$.
+
+If the bound of @prop:hht-conjugate held for $p = 1$, the conjugates of the Fejér means of $f$ would be a Cauchy sequence in $L^1(\mathbb{T})$. Their limit would have the coefficients $-i \operatorname{sgn}(k) \, a_{|k|}$. These are the coefficients of $2 g + 2 a_1 \sin 2 \pi x$, and we have seen that no such $g$ exists. So the bound fails at $p = 1$.
 :::
 
 ## Orthogonal series

@@ -66,7 +66,8 @@ func TestTransform(t *testing.T) {
 	want(t, "integral of (Hf)^4", b, math.Pi/16, 1e-12)
 	want(t, "ratio in L^4", math.Pow(b/a, 0.25), 0.6687, 5e-5)
 	in, _ := run(400, 1<<14, 10)
-	want(t, "error at L = 400", in, 0, 1e-3)
+	want(t, "error at L = 400", in, 0.00020, 5e-6)
+	want(t, "estimate at L = 400", math.Pi*math.Pi*10/(3*400*400), 0.00021, 5e-6)
 }
 
 // thm:hht-stein-weiss for one interval and for twenty random unions.

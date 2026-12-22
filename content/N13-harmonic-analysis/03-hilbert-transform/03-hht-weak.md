@@ -33,7 +33,7 @@ The idea is to divide $f$ into a good part $g$ and a bad part $b$. The good part
 ::: proof
 *Step 1: the parts.* We apply the rising sun lemma (@lem:hmx-rising-sun) to $f$ and $\alpha$. It gives disjoint bounded open intervals $I_j$ with union $E$ and
 $$ \frac{1}{|I_j|} \int_{I_j} |f| \, dx = \alpha , \qquad |E| = \sum_j |I_j| \le \frac1\alpha \lVert f \rVert_1 . $$
-Outside $E$ we have $M_+ f \le \alpha$, so $|f| \le \alpha$ almost everywhere there, by @thm:ldiff-lebesgue-differentiation. Let $m_j$ be the mean of $f$ over $I_j$, so $|m_j| \le \alpha$. Put
+Here $E = \{ M_+ f > \alpha \}$, and $M_+ f(x)$ is the supremum of the means of $|f|$ over the intervals $(x, x + h)$ with $h > 0$. Outside $E$ we have $M_+ f \le \alpha$, so $|f| \le \alpha$ almost everywhere there, by @thm:ldiff-lebesgue-differentiation. Let $m_j$ be the mean of $f$ over $I_j$, so $|m_j| \le \alpha$. Put
 $$ g = f \text{ outside } E , \quad g = m_j \text{ on } I_j , \qquad b_j = (f - m_j) 1_{I_j} , \quad b = \sum_j b_j = f - g . $$
 Then $|g| \le \alpha$ and $\lVert g \rVert_1 \le \lVert f \rVert_1$. Also $\int b_j = 0$ and $\lVert b_j \rVert_1 \le 2 \int_{I_j} |f|$. @fig:hht-pieces shows an example. As $f$ and $g$ are in $L^2$ and the intervals are disjoint, the series of the $b_j$ converges in $L^2$. If $|Hf| > \alpha$, then $|Hg| > \frac\alpha2$ or $|Hb| > \frac\alpha2$.
 
@@ -56,10 +56,10 @@ For $f \in L^1 \cap L^p$ and for the claim of @lem:hht-away we use the functions
 :::
 
 ::: figure fig:hht-pieces {fig=n13-hht-pieces width=0.95}
-The two parts at the height $\alpha = 2$. Left: the step function $f$ with the values $0, 0, 1, 4, 0, 0, 3, 0$ on $[0, 8)$, and the intervals $(1.5, 4)$ and $(5.5, 7)$ of the rising sun lemma. Middle: the good part, with $\lVert g \rVert_2^2 = 16 = \alpha \lVert f \rVert_1$. Right: the bad part. Its integral over each interval is $0$.
+The two parts at the height $\alpha = 2$. Left: the step function $f$ with the values $0, 0, 1, 4, 0, 0, 3, 0$ on $[0, 8)$, and the intervals $(1.5, 4)$ and $(5.5, 7)$ of the rising sun lemma (thick on the axis). Middle: the good part, with $\lVert g \rVert_2^2 = 16 = \alpha \lVert f \rVert_1$. Right: the bad part. Its integral over each interval is $0$.
 :::
 
-::: remark rem:hht-l1 (Life in $L^1$)
+::: remark rem:hht-l1 (What is left in $L^1$)
 For $f \in L^1$ the function $Hf$ is finite almost everywhere, and by @prop:hmx-kolmogorov the power $|Hf|^q$ is integrable over each bounded set for $0 < q < 1$. For the function $f$ of @eq:hht-not-integrable, $|Hf(-x)| \ge \frac{1}{2 \pi x |\log x|}$ near $0$, so $q = 1$ is not allowed. $H$ is of weak type $(1, 1)$ and of strong type $(2, 2)$. So @thm:hip-marcinkiewicz proves @thm:hht-riesz again for $1 < p < 2$, and duality gives $p > 2$. Chapter 4 follows this way in $\mathbb{R}^n$, where there is no identity for the square.
 :::
 

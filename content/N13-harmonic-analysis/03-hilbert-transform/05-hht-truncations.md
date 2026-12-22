@@ -2,7 +2,7 @@
 title: Truncations and values at a point
 ---
 
-Until now $Hf$ is a limit in a norm or in measure. Is $Hf(x)$ also the limit of integrals, for almost every $x$? For the block $f = 1_{[0,1]}$ and $0 < \varepsilon < \frac12$ we leave out the part of the integral with $|x - y| \le \varepsilon$. If the distance of $x$ to $0$ and $1$ is more than $\varepsilon$, this part is $0$ by symmetry, and we get $Hf(x)$ exactly. For $|x| < \varepsilon$ we get $\frac1\pi \log \frac{\varepsilon}{1 - x}$, a number near $\frac1\pi \log \varepsilon$. So the cut replaces the pole at $0$ by a flat piece (@fig:hht-truncation), and for each $x \ne 0, 1$ the values become constant for small $\varepsilon$.
+Until now $Hf$ is a limit in a norm or in measure. Is $Hf(x)$ also the limit of integrals, for almost every $x$? We leave out the part of the integral with $|x - y| \le \varepsilon$. For the block $f = 1_{[0,1]}$ this part is $0$ by symmetry if the distance of $x$ to $0$ and $1$ is more than $\varepsilon$, and we get $Hf(x)$ exactly. For $|x| < \varepsilon < \frac12$ we get $\frac1\pi \log \frac{\varepsilon}{1 - x}$, so the pole at $0$ becomes a nearly flat piece (@fig:hht-truncation).
 
 ::: definition def:hht-truncation (Truncated singular integral)
 Let $K$ be a measurable function on $\mathbb{R}^n \setminus \{0\}$ with $|K(x)| \le A |x|^{-n}$, let $\varepsilon > 0$, and let $f \in L^p(\mathbb{R}^n)$ with $1 \le p < \infty$. The **truncated singular integral** of $f$ with the kernel $K$ is
