@@ -8662,3 +8662,112 @@
   home: G13/02-spectrum-of-a-ring/05-aff-nilpotents
   prerequisites: [affine-scheme, nilradical]
   mathlib: none
+- id: scheme
+  term:
+    en: scheme
+    vi: lược đồ
+  forms:
+    en: [schemes]
+    vi: [các lược đồ]
+  home: G13/03-schemes-and-gluing/02-schm-schemes
+  prerequisites: [locally-ringed-space, affine-scheme]
+  mathlib: AlgebraicGeometry.Scheme
+- id: open-subscheme
+  term:
+    en: open subscheme
+    vi: lược đồ con mở
+  forms:
+    en: [open subschemes]
+    vi: [các lược đồ con mở]
+  home: G13/03-schemes-and-gluing/02-schm-schemes
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.Scheme.Opens
+- id: ring-valued-point
+  term:
+    en: A-valued point
+    vi: điểm với giá trị trong A
+  forms:
+    en: [A-valued points]
+    vi: [các điểm với giá trị trong A]
+  home: G13/03-schemes-and-gluing/03-schm-points
+  prerequisites: [scheme]
+  mathlib: none
+- id: gluing-of-schemes
+  term:
+    en: gluing of schemes
+    vi: phép dán các lược đồ
+  forms:
+    en: [gluing data for schemes]
+    vi: [dữ liệu dán các lược đồ]
+  home: G13/03-schemes-and-gluing/04-schm-gluing
+  prerequisites: [scheme, gluing-varieties]
+  mathlib: AlgebraicGeometry.Scheme.GlueData
+- id: projective-space-over-ring
+  term:
+    en: projective n-space over a ring
+    vi: không gian xạ ảnh n chiều trên một vành
+  forms:
+    en: [projective n-spaces over rings]
+    vi: [các không gian xạ ảnh n chiều trên các vành]
+  home: G13/03-schemes-and-gluing/04-schm-gluing
+  prerequisites: [gluing-of-schemes, projective-space-over-field, standard-affine-piece]
+- id: affine-communication-lemma
+  term:
+    en: affine communication lemma
+    vi: bổ đề liên lạc afin
+  forms:
+    en: []
+    vi: []
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [scheme, ring-localization]
+  mathlib: none
+- id: reduced-scheme
+  term:
+    en: reduced scheme
+    vi: lược đồ rút gọn
+  forms:
+    en: [reduced schemes]
+    vi: [các lược đồ rút gọn]
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [scheme, reduced-ring]
+  mathlib: AlgebraicGeometry.IsReduced
+- id: noetherian-scheme
+  term:
+    en: Noetherian scheme
+    vi: lược đồ Noether
+  forms:
+    en: [Noetherian schemes]
+    vi: [các lược đồ Noether]
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [scheme, noetherian-ring, noetherian-space]
+  mathlib: AlgebraicGeometry.IsNoetherian
+- id: integral-scheme
+  term:
+    en: integral scheme
+    vi: lược đồ nguyên
+  forms:
+    en: [integral schemes]
+    vi: [các lược đồ nguyên]
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [reduced-scheme, integral-domain, irreducible-space]
+  mathlib: AlgebraicGeometry.IsIntegral
+- id: function-field-of-scheme
+  term:
+    en: function field of an integral scheme
+    vi: trường hàm của một lược đồ nguyên
+  forms:
+    en: [function fields of integral schemes]
+    vi: [các trường hàm của các lược đồ nguyên]
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [integral-scheme, generic-point, function-field-variety]
+  mathlib: AlgebraicGeometry.Scheme.functionField
+- id: quasi-separated-scheme
+  term:
+    en: quasi-separated scheme
+    vi: lược đồ tựa tách
+  forms:
+    en: [quasi-separated schemes]
+    vi: [các lược đồ tựa tách]
+  home: G13/03-schemes-and-gluing/07-schm-qcqs
+  prerequisites: [scheme]
+  mathlib: QuasiSeparatedSpace

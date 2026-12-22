@@ -1732,6 +1732,9 @@ symbols:
     meaning: the equivalence class of an element
     concept: equivalence-class
     volume: F1
+    local:
+      - scope: G13/03-schemes-and-gluing
+        meaning: the morphism from Spec B to projective n-space of a unimodular vector a over a ring B
   - latex: 'A/{\sim}'
     meaning: the quotient set of a set by an equivalence relation
     concept: quotient-set
@@ -5585,6 +5588,8 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
+      - scope: G13
+        meaning: the function field of an integral scheme X, the stalk at its generic point, as K(X)
       - scope: A5
         meaning: the smallest subfield of L that contains K and S, or K and α
       - scope: C3/06-eigenvalue-perturbation
@@ -11137,6 +11142,8 @@ symbols:
     meaning: the set of the points of a variety X with coordinates in the finite field F_q
     volume: G7
     local:
+      - scope: G13
+        meaning: the set of the points of a scheme X with values in a ring A, the morphisms from Spec A to X, as X(A); for a scheme Y over a field k, Y(k) is the set of the k-morphisms only
       - scope: G6/10-fuchsian-groups
         meaning: the modular curves X(Gamma) of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
       - scope: C6
@@ -11222,6 +11229,9 @@ symbols:
     meaning: the standard affine piece of projective n-space where the coordinate x_i is not 0
     concept: standard-affine-piece
     volume: G7
+    local:
+      - scope: G13
+        meaning: the affine open piece of projective n-space over a ring that is the spectrum of the polynomial ring in the quotients x_j/x_i
   - latex: 'H_\infty'
     meaning: the hyperplane at infinity x_0 = 0 of projective n-space
     concept: projective-space-over-field
@@ -12025,6 +12035,18 @@ symbols:
   - latex: 'u_X'
     meaning: 'the canonical morphism from a locally ringed space X to Spec \Gamma(X, \mathcal{O}_X)'
     concept: affine-scheme
+    volume: G13
+
+  # G13 Schemes, Chapter 3
+  - latex: '\mathbb{A}^n_A'
+    meaning: affine n-space over a ring A, the spectrum of the polynomial ring in n variables over A
+    volume: G13
+  - latex: '\mathbb{P}^n_A'
+    meaning: projective n-space over a ring A, the scheme that is glued from n + 1 affine n-spaces over A
+    concept: projective-space-over-ring
+    volume: G13
+  - latex: 'Y_0'
+    meaning: the space of the closed points of a scheme Y of finite type over an algebraically closed field
     volume: G13
   # N13 Harmonic Analysis, Chapter 2
   - latex: 'L^{p,q}(\mu)'
