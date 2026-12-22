@@ -20,7 +20,7 @@ Let $A$ be $k[x, y]$ localized at $(x, y)$, and $B$ be $k[x, u]$ localized at $(
 :::
 
 ::: figure fig:kpit-fibre {fig=a7-kpit-fibre width=0.85}
-The map $(x, u) \mapsto (x, xu)$ of @ex:kpit-blow-up. The horizontal lines $u = c$ of the left plane go to the lines $y = cx$ through the origin. The line $x = 0$, drawn in red, is the fibre over the origin, of dimension $1$.
+The map $(x, u) \mapsto (x, xu)$ of @ex:kpit-blow-up. The horizontal lines $u = c$ of the left plane go to the lines $y = cx$ through the origin. The line $x = 0$, drawn thick, goes to the origin. It is the fibre over the origin, of dimension $1$.
 :::
 
 Equality holds in @eq:kpit-fibre when $\varphi$ has going down, for primes of $B$ and their contractions to $A$. Chapter 12 proves equality for flat homomorphisms, which have going down. So the map of @ex:kpit-blow-up is not flat, and it does not have going down.

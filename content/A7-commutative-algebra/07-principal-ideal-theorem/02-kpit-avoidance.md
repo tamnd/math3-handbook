@@ -25,7 +25,7 @@ Prime avoidance. An ideal $I$ that lies in the union of three primes lies in one
 Chapter 1 defined the height of a prime as the supremum of the lengths of the chains of primes that end at it (@def:prsp-height, @fig:kpit-height). We extend it to all ideals.
 
 ::: figure fig:kpit-height {fig=a7-kpit-height width=0.6}
-The height of a prime $\mathfrak{p}$. A chain $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1 \subsetneq \mathfrak{p}_2 = \mathfrak{p}$ that ends at $\mathfrak{p}$ has length $2$, the number of steps. The height is the largest such length.
+The height of a prime $\mathfrak{p}$. A chain $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1 \subsetneq \mathfrak{p}_2 = \mathfrak{p}$ that ends at $\mathfrak{p}$ has length $2$, the number of steps. The chain $\mathfrak{p}_0' \subsetneq \mathfrak{p}$ on the left has length $1$. The height is the largest such length.
 :::
 
 ::: definition def:kpit-ideal-height (Height of an ideal)
