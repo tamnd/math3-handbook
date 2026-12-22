@@ -16,11 +16,11 @@ Let $N \ge 1$ be an integer. The quadratic Gauss sum is
 $$ G(N) = \sum_{n=0}^{N-1} e^{2\pi i n^2/N} . $$ {#eq:psum-gauss-def}
 Its $N$ terms lie on the unit circle. For $N = 5$ the squares modulo $5$ are $0, 1, 4, 4, 1$, so $G(5) = 1 + 2 e^{2\pi i/5} + 2 e^{-2\pi i/5} = 1 + 4 \cos 72^\circ = \sqrt5 = 2.2360680$.
 
+The volume T1 on number theory defines, for an odd prime $p$, the Gauss sum with the Legendre symbol, $\sum_a \big( \frac ap \big) e^{2\pi i a/p}$. It is the same number: $1 + \big( \frac ap \big)$ is the number of $n$ modulo $p$ with $n^2 \equiv a$, and $\sum_a e^{2\pi i a/p} = 0$. T1 shows by algebra that its square is $p$ or $-p$. So $G(p)$ is one of two numbers, $\pm\sqrt p$ or $\pm i\sqrt p$. The sign is harder, and Gauss needed four years to find it. Poisson summation proves that it is always the positive one, as in @fig:psum-gauss-sum.
+
 ::: figure fig:psum-gauss-sum {fig=n8-psum-gauss-sum width=0.95}
 The partial sums of $G(p)$, joined by unit steps from $0$. (a) $p = 5$: the path ends at $\sqrt5 = 2.2361$ on the real axis. (b) $p = 13$: the path ends at $\sqrt{13} = 3.6056$. The steps for $n$ and $p - n$ are equal, so the second half of the path repeats the first half in the reverse order.
 :::
-
-The volume T1 on number theory defines, for an odd prime $p$, the Gauss sum with the Legendre symbol, $\sum_a \big( \frac ap \big) e^{2\pi i a/p}$. It is the same number: $1 + \big( \frac ap \big)$ is the number of $n$ modulo $p$ with $n^2 \equiv a$, and $\sum_a e^{2\pi i a/p} = 0$. T1 shows by algebra that its square is $p$ or $-p$. So $G(p)$ is one of two numbers, $\pm\sqrt p$ or $\pm i\sqrt p$. The sign is harder, and Gauss needed four years to find it. Poisson summation proves that it is always the positive one, as in @fig:psum-gauss-sum.
 
 ::: proposition prop:psum-gauss-sum (The value of the Gauss sum)
 For every integer $N \ge 1$,

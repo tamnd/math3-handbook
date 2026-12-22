@@ -82,11 +82,11 @@ return s
 Let $f(x) = \frac12 \operatorname{sinc}(\frac x2)^2$. The triangle $\Lambda$ and $\operatorname{sinc}^2$ are transforms of each other, so $\hat f(\xi) = \Lambda(2\xi)$. This is $0$ for $|\xi| > \frac12$, and $W = 1$. The samples are $f(0) = \frac12$, $f(n) = \frac{2}{\pi^2 n^2}$ for odd $n$, and $0$ for the other even $n$. At $x = \frac12$ the terms $n = 0, 1, -1$ give $0.318310 + 0.129006 - 0.043002 = 0.404314$, while $f(\frac12) = \frac{4}{\pi^2} = 0.405285$. The error is $0.00097$, and the bound @eq:psum-truncation is $0.0347$. For $N = 9$ the error is $1.1 \cdot 10^{-5}$.
 :::
 
+@fig:psum-truncation shows that the error falls slowly when the samples do. If $W$ is larger than the Nyquist rate, the gap in the spectrum allows a kernel that decays faster than $\operatorname{sinc}$ (@exr:psum-oversampling).
+
 ::: figure fig:psum-truncation {fig=n8-psum-truncation width=0.85}
 The largest error $\sup_x |f(x) - f_N(x)|$ (dots) and the bound @eq:psum-truncation (lines) against $N$, on logarithmic scales, with $W = 1$. Upper pair: $f(x) = \operatorname{sinc}(x - \frac12)$, whose samples fall like $\frac1n$. Lower pair: $f(x) = \frac12 \operatorname{sinc}(\frac x2)^2$, whose samples fall like $\frac{1}{n^2}$. The bounds fall like $N^{-1/2}$ and $N^{-3/2}$.
 :::
-
-@fig:psum-truncation shows that the error falls slowly when the samples do. If $W$ is larger than the Nyquist rate, the gap in the spectrum allows a kernel that decays faster than $\operatorname{sinc}$ (@exr:psum-oversampling).
 
 ## Sampling too slowly
 

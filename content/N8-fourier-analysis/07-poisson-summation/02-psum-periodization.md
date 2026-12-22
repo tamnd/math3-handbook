@@ -16,11 +16,11 @@ defined at every $x$ where the series converges absolutely.
 
 The box $f = \mathbf{1}_{[0, 1)}$ has $f_{\mathrm{per}} = 1$ everywhere: each $x$ has exactly one $n$ with $x + n \in [0, 1)$. The triangle $\Lambda(x) = \max(1 - |x|, 0)$ also has $\Lambda_{\mathrm{per}} = 1$, since for $0 \le x < 1$ the two terms that are not zero are $1 - x$ and $x$. So different functions can have the same periodization.
 
+@fig:psum-periodization shows two Gaussians of integral $1$. For the wide one almost nothing is left of the shape. The next proposition says what is left: the values of $\hat f$ at the integers.
+
 ::: figure fig:psum-periodization {fig=n8-psum-periodization width=0.95}
 The Gaussian $f(x) = \frac1\sigma e^{-\pi x^2/\sigma^2}$ (dashed) and its periodization (solid). (a) $\sigma = 0.2$: the shifted copies hardly overlap, and $f_{\mathrm{per}}$ is a row of separate bumps of height $5$. (b) $\sigma = 1$: the copies overlap, and $f_{\mathrm{per}}$ stays between $0.9136$ and $1.0864$.
 :::
-
-@fig:psum-periodization shows two Gaussians of integral $1$. For the wide one almost nothing is left of the shape. The next proposition says what is left: the values of $\hat f$ at the integers.
 
 ::: proposition prop:psum-periodization-coefficients (Coefficients of a periodization)
 Let $f \in L^1(\mathbb{R})$.
@@ -57,11 +57,11 @@ In particular $H_t(\theta) > 0$.
 Let $g(x) = \sqrt{\pi/t} \; e^{-\pi^2 x^2/t}$. This is $\sqrt{\pi/t} \; e^{-\pi\delta x^2}$ with $\delta = \frac{\pi}{t}$, so by @thm:ftr-gaussian $\hat g(\xi) = \sqrt{\pi/t} \, \sqrt{t/\pi} \; e^{-t\xi^2} = e^{-t\xi^2}$. By @prop:psum-periodization-coefficients, $g_{\mathrm{per}}$ is continuous with the coefficients $e^{-k^2 t}$. Their sum is finite, so by @thm:fser-absolute-convergence the Fourier series of $g_{\mathrm{per}}$ converges to it at every point, and $g_{\mathrm{per}}(x) = \sum_k e^{-k^2 t} e^{2\pi i k x} = H_t(2\pi x)$. Put $x = \frac{\theta}{2\pi}$. Then $\frac{\pi^2 (x + n)^2}{t} = \frac{(\theta + 2\pi n)^2}{4t}$, and $n = -k$ gives @eq:psum-heat. Every term is positive.
 :::
 
+The Gaussian $\frac{1}{\sqrt{4\pi t}} e^{-x^2/(4t)}$ is the heat kernel of the line (@exr:ftr-heat). On the circle, heat that has gone around $k$ times is added up, as @fig:psum-heat shows. The factor is larger by $2\pi$ because the mean of $H_t$ over the circle is $1$, not its integral.
+
 ::: figure fig:psum-heat {fig=n8-psum-heat width=0.85}
 The heat kernel $H_1$ on $[-\pi, \pi]$ (solid) as a sum of the Gaussians $\sqrt\pi \, e^{-(\theta - 2\pi k)^2/4}$ for $k = -1, 0, 1$ (dashed). At $\theta = 0$ the middle Gaussian gives $1.77245$ of $H_1(0) = 1.77264$. At $\theta = \pi$ two Gaussians give $0.15031$ each, and together $H_1(\pi) = 0.30063$.
 :::
-
-The Gaussian $\frac{1}{\sqrt{4\pi t}} e^{-x^2/(4t)}$ is the heat kernel of the line (@exr:ftr-heat). On the circle, heat that has gone around $k$ times is added up, as @fig:psum-heat shows. The factor is larger by $2\pi$ because the mean of $H_t$ over the circle is $1$, not its integral.
 
 For large $t$ the Fourier series needs few terms, and for small $t$ the sum of Gaussians does. At $t = 0.1$ and $\theta = \pi$ the terms of the Fourier series have sizes up to $1$, and they cancel to a value of size $10^{-10}$. The sum of Gaussians gives this value from two terms (@exr:psum-heat-small).
 
