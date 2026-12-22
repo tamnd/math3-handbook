@@ -56,7 +56,7 @@ Nó bằng $1$ tại $c_i$ và bằng $0$ tại các $c_j$ khác. Toán tử $P_
 ## Các vectơ mà các không gian nghiệm dương triệt tiêu
 
 ::: definition def:hwm-maximal-vector (Vectơ trọng cao nhất)
-Cho $V$ là một $\mathfrak{g}$-môđun và $\lambda \in H^*$. Một **vectơ trọng cao nhất** có trọng $\lambda$ trong $V$ là một vectơ khác không $v \in V_\lambda$ với $xv = 0$ với mọi $x \in \mathfrak{n}^+$. Nó còn được gọi là vectơ tối đại.
+Cho $V$ là một $\mathfrak{g}$-môđun và $\lambda \in H^*$. Một **vectơ trọng cao nhất** có trọng $\lambda$ trong $V$ là một vectơ khác không $v \in V_\lambda$ sao cho $xv = 0$ với mọi $x \in \mathfrak{n}^+$. Nó còn được gọi là vectơ tối đại.
 :::
 
 Với $\mathfrak{sl}_2$ có $\Delta = \{\alpha\}$ và $\mathfrak{n}^+ = \mathbb{C}e$ đây là các vectơ nguyên thủy của @def:sltw-primitive.

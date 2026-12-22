@@ -1243,6 +1243,8 @@ symbols:
         meaning: a divisor on a compact Riemann surface
       - scope: A9/12-weyl-character-formula
         meaning: the Weyl denominator, the product of e^(alpha/2) - e^(-alpha/2) over the positive roots
+      - scope: N8/11-uncertainty
+        meaning: the annihilation operator x + (1/(2 pi)) d/dx of the harmonic oscillator
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -2074,6 +2076,8 @@ symbols:
         meaning: a norm of a function on the circle named by its subscript, the L^p norm with p, the uniform norm with \infty and the Sobolev norm with H^s
       - scope: N8/08-tempered-distributions
         meaning: a norm or seminorm of a function named by its subscript, the L^2 norm with 2, the Sobolev norm with H^s and the Schwartz seminorm with alpha, beta
+      - scope: N8/11-uncertainty
+        meaning: the L^p norm of a function on R^n named by its subscript, as \lVert f \rVert_1 and \lVert f \rVert_2
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -2346,6 +2350,8 @@ symbols:
         scope: N7/11-banach-algebras
       - scope: C9
         meaning: the total variation distance of two laws, Delta(X, Y)
+      - scope: N8/11-uncertainty
+        meaning: the spread of a function f in L^2(R), the standard deviation of the density |f|^2/||f||^2, as \Delta(f)
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -3763,6 +3769,8 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: C5/12-matrix-completion
         meaning: the coherence of a subspace
+      - scope: N8/11-uncertainty
+        meaning: the mean of the density |f|^2/||f||^2 of a function f in L^2(R), as \mu(f)
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
@@ -3912,6 +3920,8 @@ symbols:
         meaning: the fundamental chamber of a base of a root system
       - scope: A9/09-dynkin-classification
         meaning: the Cartan matrix of a base of a root system, with the pairing of alpha_i and alpha_j in place (i, j)
+      - scope: N8/11-uncertainty
+        meaning: the creation operator x - (1/(2 pi)) d/dx of the harmonic oscillator
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -5316,6 +5326,9 @@ symbols:
     meaning: the support of a function f, the closure of the set where f is not 0
     concept: function-support
     volume: G1
+    local:
+      - scope: N8/11-uncertainty
+        meaning: the set of the points of Z/NZ where a function f is not 0
   # G1 Topology, Chapter 9
   - latex: '\beta X'
     meaning: the Stone-Cech compactification of a completely regular space X
@@ -5355,6 +5368,8 @@ symbols:
         meaning: the Fourier transform of a function f on a finite abelian group G, the mean of f(x) times the conjugate of chi(x), as \hat f(\chi)
       - scope: N8/10-pontryagin-duality
         meaning: the Fourier transform of f in L^1(G) for a locally compact abelian group G, the integral of f times the conjugate of the character chi, as \hat f(\chi)
+      - scope: N8/11-uncertainty
+        meaning: the Fourier transform of f in L^1(R) or in L^2(R), as \hat f(\xi), and in Section 11.6 the discrete transform on Z/NZ, as \hat f(k)
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -5687,6 +5702,8 @@ symbols:
         meaning: the normalized Hermite function, h_n divided by its L^2 norm, as e_n
       - scope: N8/10-pontryagin-duality
         meaning: the evaluation chi -> chi(x) at a point x of G, a character of the dual group, as e_x; on the circle also the wave e_n(theta) = e^{i n theta}
+      - scope: N8/11-uncertainty
+        meaning: the normalized Hermite function, h_n divided by its L^2 norm, as e_n
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -6702,6 +6719,8 @@ symbols:
         meaning: the energy V_k of the convergence proof of ADMM
       - scope: A9/06-root-space-decomposition
         meaning: the weight space of mu in a module V, for a toral subalgebra H
+      - scope: N8/11-uncertainty
+        meaning: the short-time Fourier transform with the window g, as V_g f(x, \xi)
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration

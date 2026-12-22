@@ -15,7 +15,7 @@ Cho $\mathbb{C}_\lambda$ là không gian vectơ $\mathbb{C}$ mà trên đó $h \
 Theo @prop:pbw-modules, $\mathbb{C}_\lambda$ là một môđun trái trên $U(\mathfrak{b})$. Theo @cor:pbw-injective, $U(\mathfrak{b})$ là một đại số con của $U(\mathfrak{g})$. Vậy $U(\mathfrak{g})$ là một môđun phải trên $U(\mathfrak{b})$ bằng phép nhân, và là một môđun trái trên chính nó.
 
 ::: definition def:hwm-verma (Môđun Verma)
-Cho $\lambda \in H^*$. Ta gọi **môđun Verma** với trọng cao nhất $\lambda$ là $\mathfrak{g}$-môđun
+Cho $\lambda \in H^*$. Theo định nghĩa, **môđun Verma** với trọng cao nhất $\lambda$ là $\mathfrak{g}$-môđun
 $$ M(\lambda) = U(\mathfrak{g}) \otimes_{U(\mathfrak{b})} \mathbb{C}_\lambda, \qquad x(u \otimes z) = xu \otimes z \quad \text{với } x \in \mathfrak{g} . $$ {#eq:hwm-verma}
 Ta viết $v_\lambda = 1 \otimes 1$.
 :::

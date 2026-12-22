@@ -28,7 +28,7 @@ Vế phải có nghĩa với mọi nghiệm dương $\alpha$. Với $\mathfrak{s
 
 ## Hai định lý
 
-Với $\lambda, \mu \in H^*$ và $\alpha \in \Phi^+$ ta nói rằng $\mu$ ở dưới $\lambda$ một bước nếu $(\lambda + \rho)(h_\alpha)$ là một số nguyên $\geq 1$ và $\mu = s_\alpha(\lambda + \rho) - \rho$. Ta viết $\mu \preceq \lambda$ nếu có một xích các bước như vậy từ $\lambda$ đến $\mu$, với các $\alpha$ khác nhau. Xích này có thể rỗng.
+Với $\lambda, \mu \in H^*$ và $\alpha \in \Phi^+$ ta nói rằng $\mu$ ở dưới $\lambda$ một bước nếu $(\lambda + \rho)(h_\alpha)$ là một số nguyên $\geq 1$ và $\mu = s_\alpha(\lambda + \rho) - \rho$. Ta viết $\mu \preceq \lambda$ nếu có một xích các bước như vậy từ $\lambda$ đến $\mu$, trong đó $\alpha$ có thể thay đổi theo từng bước. Xích này có thể rỗng.
 
 Ta phát biểu hai định lý mà không chứng minh.
 

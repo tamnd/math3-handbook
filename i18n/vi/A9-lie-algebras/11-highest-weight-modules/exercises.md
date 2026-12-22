@@ -37,7 +37,7 @@ Cho $\mathfrak{g} = \mathfrak{sl}_3$, với các nghiệm đơn $\alpha_1$ và $
 :::
 
 ::: exercise exr:hwm-finite-dominant {level=2}
-Đây là một chứng minh thứ hai của @prop:hwm-finite-dominant. Cho $V$ là một môđun bất khả quy hữu hạn chiều, và cho $h \in H$ là phần tử với $\alpha_i(h) = 1$ với mọi $i$.
+Đây là một chứng minh thứ hai của @prop:hwm-finite-dominant. Cho $V$ là một môđun bất khả quy hữu hạn chiều, và cho $h \in H$ là phần tử thỏa mãn $\alpha_i(h) = 1$ với mọi $i$.
 
 1. Cho $\lambda$ là một trọng của $V$ mà phần thực của $\lambda(h)$ lớn nhất có thể. Chứng tỏ rằng mọi vectơ khác không $v \in V_\lambda$ là một vectơ trọng cao nhất.
 2. Chứng tỏ rằng $\mu(h) < \lambda(h)$ với mọi trọng $\mu$ khác của $V$, theo nghĩa $\lambda(h) - \mu(h)$ là một số nguyên $\geq 1$.

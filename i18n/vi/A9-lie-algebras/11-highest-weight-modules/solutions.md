@@ -139,7 +139,7 @@ example (L M : Type*) [LieRing L] [LieAlgebra ℂ L] [LieRing.IsNilpotent L]
 
 ::: solution exr:hwm-structure
 1. Cho $w \in V'$ và $u' \in U(\mathfrak{g})$. Khi đó $\xi(uu'w) = 0$ với mọi $u$, nên $u'w \in V'$. Vậy $V'$ là một môđun con. Vì $\xi(1 \cdot v) = 1$, $v \notin V'$ và $V' \neq V$. Cho $W \neq V$ là một môđun con và $w \in W$. Nếu $\xi(w) \neq 0$, thì thành phần của $w$ trong $V_\lambda = \mathbb{C}v$ là một bội khác không của $v$. Theo @lem:hwm-weights nó thuộc $W$, và khi đó $W = V$, một mâu thuẫn. Vậy $\xi = 0$ trên $W$. Với $w \in W$ và $u \in U(\mathfrak{g})$ ta có $uw \in W$ và $\xi(uw) = 0$. Vậy $W \subseteq V'$.
-2. Cho $w \in V$ với $\xi(uw) = 0$ với mọi $u \in U(\mathfrak{n}^+)$. Theo định lý PBW $U(\mathfrak{g})$ sinh bởi các tích $y^ah^bx^c$, trong đó $h^b$ là một đơn thức theo $h_1, \dots, h_\ell$. Nếu $a \neq 0$, thì $y^ah^bx^cw$ thuộc tổng của các không gian $L_{-\beta}V_\mu \subseteq V_{\mu - \beta}$. Mọi $\mu$ đều $\leq \lambda$, nên $\mu - \beta \neq \lambda$, và $\xi$ bằng $0$ trên đó. Nếu $a = 0$, thì $h^b$ nhân thành phần có trọng $\lambda$ với một số $s$, và $\xi(h^bx^cw) = s\xi(x^cw) = 0$.
+2. Cho $w \in V$ sao cho $\xi(uw) = 0$ với mọi $u \in U(\mathfrak{n}^+)$. Theo định lý PBW $U(\mathfrak{g})$ sinh bởi các tích $y^ah^bx^c$, trong đó $h^b$ là một đơn thức theo $h_1, \dots, h_\ell$. Nếu $a \neq 0$, thì $y^ah^bx^cw$ thuộc tổng của các không gian $L_{-\beta}V_\mu \subseteq V_{\mu - \beta}$. Mọi $\mu$ đều $\leq \lambda$, nên $\mu - \beta \neq \lambda$, và $\xi$ bằng $0$ trên đó. Nếu $a = 0$, thì $h^b$ nhân thành phần có trọng $\lambda$ với một số $s$, và $\xi(h^bx^cw) = s\xi(x^cw) = 0$.
 3. Viết $e_1 = E_{12}$, $e_2 = E_{23}$, $f_1 = E_{21}$, $f_2 = E_{32}$. Ta dùng $[e_i, f_i] = h_{\alpha_i}$ và $[e_1, f_2] = [e_2, f_1] = 0$. Vectơ $f_2v$ có giá trị $b - 2$ đối với $h_{\alpha_2}$ và $a + 1$ đối với $h_{\alpha_1}$. Vậy $e_1f_1f_2v = (a + 1)f_2v$ và $e_2f_1f_2v = bf_1v$. Theo cùng cách đó $e_1f_2f_1v = af_2v$ và $e_2f_2f_1v = (b + 1)f_1v$. Điều này cho bảng sau.
 
 | | $f_1f_2v$ | $f_2f_1v$ |
@@ -182,7 +182,7 @@ Viết $e_1 = E_{12}$ và $e_2 = E_{23}$. Vì $E_{13} = [e_1, e_2]$, một vect�
 $$ e_1w = (c_1A + c_2(A - 1))f_2v_\lambda, \qquad e_2w = (c_1(B - 1) + c_2B)f_1v_\lambda . $$
 Với $B = 1 - A$ hệ số thứ hai là $-(c_1A + c_2(A - 1))$. Vậy $c_1 = A - 1$, $c_2 = -A$ là một nghiệm của hệ, và hai số này không đồng thời bằng $0$. Các vectơ $f_1f_2v_\lambda$ và $f_2f_1v_\lambda$ độc lập tuyến tính, nên $w \neq 0$.
 
-2. Toán tử $\operatorname{ad} f_1$ là một đạo hàm của $U(\mathfrak{n}^-)$ với $f_2 \mapsto f_3 \mapsto 0$. Vậy
+2. Toán tử $\operatorname{ad} f_1$ là một phép suy dẫn của $U(\mathfrak{n}^-)$ với $f_2 \mapsto f_3 \mapsto 0$. Vậy
 $$ (\operatorname{ad} f_1)^k(f_2^n) = n(n - 1) \cdots (n - k + 1)\, f_2^{n-k}f_3^k , $$
 và nó bằng $0$ với $k > n$. Trong cơ sở PBW $f_1^if_2^jf_3^k$ phần tử $F(A)$ là một tổ hợp của các đơn thức khác nhau $f_1^{n-k}f_2^{n-k}f_3^k$. Hệ số ứng với $k = 0$ là $1$. Vậy $F(A) \neq 0$.
 
