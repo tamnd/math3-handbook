@@ -11533,10 +11533,10 @@
 - id: bmo-space
   term:
     en: bounded mean oscillation
-    vi: dao động trung bình bị chặn
+    vi: dao độ trung bình bị chặn
   forms:
     en: [BMO, functions of bounded mean oscillation]
-    vi: [BMO, hàm có dao động trung bình bị chặn]
+    vi: [BMO, hàm có dao độ trung bình bị chặn]
   home: N13/07-bmo/02-hbm-space
   prerequisites: [locally-integrable-function]
   mathlib: none
@@ -11603,10 +11603,10 @@
 - id: vmo-space
   term:
     en: vanishing mean oscillation
-    vi: dao động trung bình triệt tiêu
+    vi: dao độ trung bình triệt tiêu
   forms:
     en: [VMO, functions of vanishing mean oscillation]
-    vi: [VMO, hàm có dao động trung bình triệt tiêu]
+    vi: [VMO, hàm có dao độ trung bình triệt tiêu]
   home: N13/07-bmo/08-hbm-commutator
   prerequisites: [bmo-space]
   mathlib: none
