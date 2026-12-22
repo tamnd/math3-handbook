@@ -26,7 +26,7 @@ $$ E = \frac{1}{\overline{P_m(2\eta)}} \sum_{j=0}^m a_j \, e^{\lambda_j \eta \cd
 is a fundamental solution.
 :::
 
-The first statement is the **Malgrange-Ehrenpreis theorem**. For the zero polynomial it fails, since $0 \ne \delta$.
+The first statement is the **Malgrange-Ehrenpreis theorem**, which N7 stated without a proof (@thm:lcvx-malgrange-ehrenpreis). For the zero polynomial it fails, since $0 \ne \delta$.
 
 ::: proof
 The plan: $P(\partial)$ of the term $j$ is a polynomial in $\lambda_j$, and the weights remove its lower powers.
@@ -59,7 +59,7 @@ Take $P(\partial) = \frac{d^2}{dx^2} + 1$, with $m = 2$ and $\overline{P_2(2)} =
 If all $\lambda_j$ are negative, we get $-H(-x) \sin x$. So the result depends on the choice of the $\lambda_j$.
 :::
 
-By @prop:lcvx-solve every equation $P(\partial)u = f$ with $P \ne 0$ and $f \in C_c^\infty(\mathbb{R}^n)$ has a smooth solution on $\mathbb{R}^n$. The solution need not be tempered. It is known that a tempered fundamental solution always exists, a harder theorem of Hörmander and of Łojasiewicz that we do not use. For variable coefficients the theorem fails, already for the order $1$ (@exr:pfs-lewy1957).
+By @prop:lcvx-solve every equation $P(\partial)u = f$ with $P \ne 0$ and $f \in C_c^\infty(\mathbb{R}^n)$ has a smooth solution on $\mathbb{R}^n$. The solution need not be tempered. It is known that a tempered fundamental solution always exists, a harder theorem of Hörmander [@hormander1958] and of Łojasiewicz [@lojasiewicz1959] that we do not use. For variable coefficients the theorem fails, already for the order $1$ (@exr:pfs-lewy1957).
 
 ::: algorithm alg:pfs-wagner (The weights in Wagner's formula)
 Input: different real numbers $\lambda_0, \dots, \lambda_m$. Output: the weights $a_0, \dots, a_m$.

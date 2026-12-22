@@ -38,7 +38,7 @@ func KleinGordon(mu float64) Factors {
 
 The program takes the fast transform from the package of N8 (@alg:fpde-heat).
 
-*Exact in time.* Let $g$ and $h$ be trigonometric polynomials with $|j| < \frac N2$. The discrete transform finds their coefficients without an error, since the $N$ waves are orthogonal on the grid. So the result is the exact solution at the grid points, up to rounding, for each $t$. There is no time step and no Courant number as in @sec:pwv-leapfrog. In our test with $N = 64$ and $t = 7.3$ the largest error is below $10^{-12}$ for all three equations, and the energy of Klein-Gordon is constant to $10^{-10}$.
+*Exact in time.* Let $g$ and $h$ be trigonometric polynomials with $|j| < \frac N2$. The discrete transform finds their coefficients without an error, since the $N$ waves are orthogonal on the grid. So the result is the exact solution at the grid points, up to rounding, for each $t$. There is no time step and no Courant number as in @sec:pwv-leapfrog. In our test with $N = 64$ and $t = 7.3$ the largest error is below $10^{-12}$ for all three equations. In a second test with $N = 256$ we compute the energy of Klein-Gordon from the output, with a difference quotient in $t$. It agrees with the exact value to $10^{-6}$.
 
 *The error from sampling.* A coefficient with $|j| \ge \frac N2$ is counted at another index. For smooth data it is smaller than any power of $\frac1N$, so a moderate $N$ is enough.
 

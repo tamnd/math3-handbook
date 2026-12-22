@@ -53,11 +53,11 @@ is the transform in $x$ of a smooth solution of @eq:pfs-klein-gordon with $u = g
 ::: proof
 *Part 1.* We have $\omega > |k|$, and the derivative of $\sqrt{|k|^2 + \mu^2}$ is $\frac{k}{\omega}$.
 
-*Part 2.* The functions $\cos(\omega t)$ and $\frac{\sin(\omega t)}{\omega}$ and all their derivatives in $\xi$ and $t$ are at most $C(1 + |\xi|)^N$ for $|t| \le T$, with $C$ and $N$ that depend on $T$ and on the derivative. So $\hat u(\cdot, t)$ and its derivatives in $t$ are Schwartz functions, with seminorms bounded for $|t| \le T$. The inverse transform keeps such bounds (@thm:ftr-schwartz-invariant), so the same holds for $u(\cdot, t)$, and $u$ has the property in the statement. Since $\hat u_{tt} = -\omega^2 \hat u = -(4\pi^2|\xi|^2 + \mu^2)\hat u$, the equation holds.
+*Part 2.* The functions $\cos(\omega t)$ and $\frac{\sin(\omega t)}{\omega}$ and all their derivatives in $\xi$ and $t$ are at most $C(1 + |\xi|)^N$ for $|t| \le T$, with $C$ and $N$ that depend on $T$ and on the derivative. So $\hat u(\cdot, t)$ and its derivatives in $t$ are Schwartz functions, with seminorms bounded for $|t| \le T$. The inverse transform keeps such bounds (@thm:ftr-schwartz-invariant and @thm:ftr-inversion), so the same holds for $u(\cdot, t)$, and $u$ has the property in the statement. Since $\hat u_{tt} = -\omega^2 \hat u = -(4\pi^2|\xi|^2 + \mu^2)\hat u$, the equation holds.
 
 Let $u$ be any solution with the property. The bound is integrable over $\mathbb{R}^n$. So we may take the transform of the equation and differentiate twice in $t$ under the integral. By @prop:ftr-derivative $\hat u_{tt} = -\omega^2\hat u$ for each $\xi$, with $\hat u = \hat g$ and $\hat u_t = \hat h$ at $t = 0$. This has the one solution @eq:pfs-klein-gordon-solution, and $\hat u$ determines $u$.
 
-*Part 3.* By Plancherel's theorem the energy is $\frac12 \int (|\hat u_t|^2 + \omega^2|\hat u|^2) \, d\xi$. For each $\xi$ the integrand is constant in $t$: by the formula it is $\omega^2|\hat g|^2 + |\hat h|^2$ at each time.
+*Part 3.* By Plancherel's theorem (@thm:plch-plancherel) the energy is $\frac12 \int (|\hat u_t|^2 + \omega^2|\hat u|^2) \, d\xi$. For each $\xi$ the integrand is constant in $t$: by the formula it is $\omega^2|\hat g|^2 + |\hat h|^2$ at each time.
 :::
 
 The crests move faster than light. No signal does. For $n = 1$ and $n = 2$ put $v(x, y, t) = u(x, t) \cos \mu y$ with one more variable $y$. Then $v_{tt} - v_{yy} - \Delta v = (u_{tt} - \Delta u + \mu^2 u) \cos \mu y = 0$. So $v$ solves the wave equation in $n + 1$ dimensions, and by @prop:pwv-huygens $u(x, t)$ depends only on the data at the distance at most $|t|$ from $x$.

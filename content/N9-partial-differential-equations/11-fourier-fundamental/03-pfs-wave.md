@@ -6,7 +6,7 @@ title: Waves
 
 For the wave operator $\Box = \partial_t^2 - \Delta$ (speed $1$) take the transform in $x$. The solution of $u_{tt} = \Delta u$ with $u = 0$ and $u_t = h$ at $t = 0$ has $\hat u(\xi, t) = S_t(\xi) \hat h(\xi)$ with the factor of @eq:fpde-wave-factors,
 $$ S_t(\xi) = \frac{\sin(2\pi t|\xi|)}{2\pi|\xi|} \quad (\xi \ne 0) , \qquad S_t(0) = t . $$ {#eq:pfs-wave-factor}
-A push at the point $0$ is $h = \delta$ with $\hat h = 1$. So its effect at the time $t$ is the inverse transform of $S_t$. For $n \ge 2$ the function $S_t$ is not integrable, and we must guess the inverse. The formulas of Chapter 6 tell us what to try. For $t > 0$ let $W_t$ be the following positive measure on $\mathbb{R}^n$:
+A push at the point $0$ is $h = \delta$ with $\hat h = 1$. So its effect at the time $t$ is the inverse transform of $S_t$. The function $S_t$ is not integrable, not even for $n = 1$, so we cannot apply the inversion formula and must guess the inverse. The formulas of Chapter 6 tell us what to try. For $t > 0$ let $W_t$ be the following positive measure on $\mathbb{R}^n$:
 
 - for $n = 1$, the measure with the density $\frac12$ on $(-t, t)$ and $0$ elsewhere;
 - for $n = 2$, the measure with the density $\frac{1}{2\pi\sqrt{t^2 - |x|^2}}$ on $|x| < t$ and $0$ elsewhere;
