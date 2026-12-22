@@ -4324,3 +4324,87 @@
     vi: lực Coriolis
   home: C8/02-lagrangian-mechanics/06-lagm-rotating
   prerequisites: [lagrange-equations, cross-product]
+- id: rigid-body
+  term:
+    en: rigid body
+    vi: vật rắn
+  forms:
+    en: [rigid bodies]
+  home: C8/06-rigid-bodies/01-rigb-opening
+  prerequisites: [special-orthogonal-group, centre-of-mass]
+- id: body-frame
+  term:
+    en: body frame
+    vi: hệ quy chiếu gắn với vật
+  forms:
+    en: [body frames]
+  home: C8/06-rigid-bodies/01-rigb-opening
+  prerequisites: [rigid-body, orthonormal-basis]
+- id: space-frame
+  term:
+    en: space frame
+    vi: hệ quy chiếu không gian
+  forms:
+    en: [space frames]
+  home: C8/06-rigid-bodies/01-rigb-opening
+  prerequisites: [rigid-body, orthonormal-basis]
+- id: euler-angles
+  term:
+    en: Euler angles
+    vi: góc Euler
+  forms:
+    en: [Euler angle]
+  home: C8/06-rigid-bodies/01-rigb-opening
+  prerequisites: [special-orthogonal-group, body-frame, space-frame]
+- id: angular-velocity
+  term:
+    en: angular velocity
+    vi: vận tốc góc
+  forms:
+    en: [angular velocities]
+  home: C8/06-rigid-bodies/02-rigb-angular-velocity
+  prerequisites: [special-orthogonal-group, cross-product, body-frame, space-frame]
+- id: inertia-tensor
+  term:
+    en: inertia tensor
+    vi: tenxơ quán tính
+  forms:
+    en: [inertia tensors]
+  home: C8/06-rigid-bodies/03-rigb-inertia
+  prerequisites: [angular-velocity, moment-of-inertia]
+- id: principal-moments-of-inertia
+  term:
+    en: principal moment of inertia
+    vi: mômen quán tính chính
+  forms:
+    en: [principal moments of inertia, principal moments]
+  home: C8/06-rigid-bodies/03-rigb-inertia
+  prerequisites: [inertia-tensor, principal-axes]
+- id: euler-equations-rigid-body
+  term:
+    en: Euler's equations of a rigid body
+    vi: phương trình Euler của vật rắn
+  home: C8/06-rigid-bodies/04-rigb-euler
+  prerequisites: [inertia-tensor, angular-velocity, angular-momentum]
+- id: euler-poinsot-motion
+  term:
+    en: Euler-Poinsot motion
+    vi: chuyển động Euler-Poinsot
+  home: C8/06-rigid-bodies/05-rigb-euler-poinsot
+  prerequisites: [euler-equations-rigid-body]
+- id: polhode
+  term:
+    en: polhode
+    vi: đường polhode
+  forms:
+    en: [polhodes]
+  home: C8/06-rigid-bodies/05-rigb-euler-poinsot
+  prerequisites: [euler-equations-rigid-body]
+- id: heavy-top
+  term:
+    en: heavy top
+    vi: con quay nặng
+  forms:
+    en: [heavy tops, Lagrange top, Lagrange tops]
+  home: C8/06-rigid-bodies/07-rigb-top
+  prerequisites: [rigid-body, principal-moments-of-inertia]
