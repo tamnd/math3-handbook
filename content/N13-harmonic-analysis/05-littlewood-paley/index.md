@@ -2,7 +2,7 @@
 title: "Littlewood-Paley theory"
 ---
 
-Plancherel's theorem reads the norm $\lVert f \rVert_2$ from the size of the frequencies of $f$. For $p \ne 2$ the size does not give $\lVert f \rVert_p$: if we multiply the Fourier coefficients by numbers of modulus $1$, the norm in $L^p$ can change by any factor. @fig:hlp-opening shows two sums of $16$ exponentials with the coefficients $1$. Both have the norm $4$ in $L^2$, but the sum on the right is large only near one point of the circle, and the sum on the left has about the same size on each part of it.
+Plancherel's theorem reads the norm $\lVert f \rVert_2$ from the size of the frequencies of $f$. For $p \ne 2$ the size does not give $\lVert f \rVert_p$: if we multiply the Fourier coefficients by numbers of modulus $1$, the norm in $L^p$ can change by any factor. @fig:hlp-opening shows two sums of $16$ exponentials with the coefficients $1$. Both have the norm $4$ in $L^2$. The sum on the right is large only near one point of the circle, but the sum on the left has about the same size on each part of it.
 
 ::: figure fig:hlp-opening {fig=n13-hlp-opening width=0.95}
 The absolute values of the two sums with $16$ terms on $[0, 1]$. Left: the frequencies $2, 4, 8, \dots, 2^{16}$. On each of $128$ short intervals the band goes from the least to the greatest value, and the curve is the root of the mean square. Right: the frequencies $1, 2, \dots, 16$. The dashed line is the norm $4$ in $L^2$. The fourth powers of the norms in $L^4$ and $L^2$ have the ratio $1.9375$ on the left and $10.6875$ on the right.
