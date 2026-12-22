@@ -1,7 +1,7 @@
 ---
 title: Không gian các ánh xạ tuyến tính
 source: content/A2-advanced-linear-algebra/01-vector-spaces/06-fld-hom.md
-source_hash: "2ceea256"
+source_hash: "3f3e4f92"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ A1 nghiên cứu từng ánh xạ tuyến tính một. Các ánh xạ tuyến t�
 Cho $V$ và $W$ là các không gian trên $F$. Tập $\operatorname{Hom}(V, W)$ các ánh xạ tuyến tính từ $V$ vào $W$, với các phép toán
 $$ (S + T)v = Sv + Tv , \qquad (cT)v = c(Tv) , $$
 là **không gian các ánh xạ tuyến tính** từ $V$ vào $W$. Ta viết $\operatorname{End}(V)$ cho $\operatorname{Hom}(V, V)$, không gian các toán tử trên $V$.
+:::
+
+::: lean def:fld-hom-space
 :::
 
 Tổng và bội của các ánh xạ tuyến tính là tuyến tính, và ánh xạ không $v \mapsto 0$ là tuyến tính, nên $\operatorname{Hom}(V, W)$ là một không gian con của không gian $W^V$ gồm mọi hàm từ $V$ vào $W$. Cái tên đến từ “homomorphism” (đồng cấu), một ánh xạ giữ nguyên các phép toán. Trong $\operatorname{End}(V)$ còn có một phép nhân, phép hợp thành $ST$, và Phần II của tập sách này bàn về nó.
@@ -49,6 +52,9 @@ Nếu $V$ và $W$ hữu hạn chiều thì $\dim \operatorname{Hom}(V, W) = \dim
 
 ::: proof
 Đẳng cấu lên $F^{m \times n}$ gửi $E_{ij}$ thành ma trận có 1 tại vị trí $(i, j)$ và 0 ở mọi chỗ khác. $mn$ ma trận này lập thành một cơ sở của $F^{m \times n}$: ma trận $A$ là tổ hợp $\sum_{i, j} a_{ij}E_{ij}$, và tổ hợp này bằng không chỉ khi mọi $a_{ij}$ bằng không. Một đẳng cấu biến một cơ sở thành một cơ sở.
+:::
+
+::: lean prop:fld-dim-hom
 :::
 
 @fig:fld-hom-grid cho thấy sáu ánh xạ với $V = F^3$ và $W = F^2$. Trên một trường hữu hạn $\mathbb{F}_q$, mệnh đề này đếm các ánh xạ tuyến tính: có $q^{mn}$ ánh xạ tuyến tính từ $\mathbb{F}_q^n$ vào $\mathbb{F}_q^m$, mỗi ánh xạ ứng với một ma trận. Chẳng hạn $\mathbb{F}_2^2$ có $2^4 = 16$ toán tử, và @exr:fld-dim-hom tìm xem bao nhiêu trong số đó khả nghịch.

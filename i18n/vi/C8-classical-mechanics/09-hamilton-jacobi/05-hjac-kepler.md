@@ -1,7 +1,7 @@
 ---
 title: "Trở lại bài toán Kepler"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/05-hjac-kepler.md
-source_hash: "e4c1d3ae"
+source_hash: "a5b71f75"
 translator: agent
 reviewed_by: ""
 ---
@@ -133,7 +133,7 @@ Cho $m = k = 1$ và $a = 25/14$. Khi đó $\Lambda = \sqrt{25/14} = 1.336306$, $
 Hai chu kỳ của quỹ đạo xuyên suốt dọc theo một nghiệm Runge-Kutta. Dị thường trung bình $\ell$ (màu nhấn), từ bước 5 của @alg:hjac-delaunay, tăng dọc theo một đường thẳng có hệ số góc $0.419066$. Góc $f$ tại tâm (nét đứt) tăng nhanh gần điểm gần nhất và chậm khi ở xa điểm đó. Cả hai tăng $2\pi$ trong mỗi chu kỳ.
 :::
 
-Các biến này có ích nhất khi $H$ hơi khác với bài toán Kepler, chẳng hạn với mặt trăng. Khi đó tất cả chúng, trừ $\ell$, thay đổi chậm. Chương 11 xét các nhiễu nhỏ như vậy.
+Các biến này có ích nhất khi $H$ hơi khác với bài toán Kepler, chẳng hạn với mặt trăng. Khi đó tất cả chúng, trừ $\ell$, thay đổi chậm. @def:kam-averaging-principle mô tả những thay đổi chậm như vậy, và @prop:kam-homological cho biết có thể khử những số hạng nào của một nhiễu nhỏ đến bậc nhất.
 
 ::: check chk:hjac-kepler
 1. Tìm $\Lambda$ và $\ell'$ với $m = k = 1$ và một quỹ đạo tròn bán kính $r_0$. Những biến Delaunay nào tồn tại với một quỹ đạo tròn?

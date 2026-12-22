@@ -9,6 +9,9 @@ Let $A$ be an $n \times n$ matrix and $b \neq 0$. The **Krylov subspace** of ord
 $$ \mathcal{K}_k(A, b) = \operatorname{span} \{ b, Ab, A^2 b, \dots, A^{k - 1} b \} . $$
 :::
 
+::: lean def:nla-krylov-subspace
+:::
+
 The vectors $A^j b$ turn toward the dominant eigenvector, as in the power method, so they are a poor basis. The Arnoldi method [@arnoldi1951] builds an orthonormal basis instead, by Gram-Schmidt: $q_1 = b / \lVert b \rVert_2$, and for $j = 1, 2, \dots$ it sets $w = A q_j$, $h_{ij} = q_i^{\mathsf T} w$ for $i \le j$, $w \leftarrow w - \sum_{i \le j} h_{ij} q_i$, $h_{j + 1, j} = \lVert w \rVert_2$ and $q_{j + 1} = w / h_{j + 1, j}$.
 
 ::: proposition prop:nla-arnoldi (The Arnoldi relation)

@@ -13,6 +13,9 @@ Let $b_1, \dots, b_n$ be a basis of $V$. The **dual basis** is the list of funct
 $$ \varphi_i(b_j) = \delta_{ij} = \begin{cases} 1 & \text{if } i = j , \\ 0 & \text{if } i \neq j . \end{cases} $$ {#eq:dual-delta}
 :::
 
+::: lean def:dual-basis
+:::
+
 By @thm:fld-free-on-basis there is exactly one linear map $\varphi_i \colon V \to F$ with these values on the basis, so the definition makes sense. The functional $\varphi_i$ is the $i$-th coordinate: $\varphi_i(v) = c_i$. The symbol $\delta_{ij}$ is the Kronecker delta.
 
 ::: theorem thm:dual-basis (The dual basis is a basis)

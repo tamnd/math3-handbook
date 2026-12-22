@@ -52,6 +52,9 @@ $$ A = \begin{bmatrix} 0 & 1 & 4 & 2 & -1 & 3 \\ 11 & -4 & 6 & 0 & -4 & 4 \\ 13 
 In Lean with Mathlib, let `N3 : Matrix (Fin 3) (Fin 3) ℚ` be the nilpotent block $J_3(0)$, written as `!![0, 1, 0; 0, 0, 1; 0, 0, 0]`. Prove that `N3 ^ 3 = 0 ∧ N3 ^ 2 ≠ 0`. This says that the index of nilpotency of $J_3(0)$ is $3$.
 :::
 
+::: lean exr:jor-lean
+:::
+
 ::: exercise exr:jor-resonance {level=2}
 Let $A = C_2(0, 1)$, the real Jordan block of @def:jor-real-form with $a = 0$ and $b = 1$. Find the eigenvalues of $A$, and show that the solution of $x' = Ax$ with $x(0) = e_3$ is not bounded. Compare with @fig:jor-real-blocks.
 :::

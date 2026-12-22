@@ -1,0 +1,5 @@
+title: Dynkin diagrams and the classification
+budget: 40
+concepts: [cartan-matrix, coxeter-graph, dynkin-diagram, admissible-set, highest-root, serre-relations, serre-theorem-lie, exceptional-lie-algebra, classification-simple-lie]
+figures: [a9-dynk-opening, a9-dynk-cartan-g2, a9-dynk-forbidden, a9-dynk-contraction, a9-dynk-tpqr, a9-dynk-f4, a9-dynk-e8-petrie, a9-dynk-g2-in-a2, a9-dynk-folding, a9-dynk-dimensions, a9-dynk-low-rank]
+sources: [killing1888, killing1888b, hawkins2000, cartan1894, coxeter1934, waerden1933, dynkin1947, serre1966, gabriel1972, geck2017, baez2002, coleman1989, humphreys1972, erdmannwildon2006, fultonharris1991, bourbaki1968, mathlib2026]

@@ -1,7 +1,7 @@
 ---
 title: Vectơ riêng suy rộng
 source: content/A2-advanced-linear-algebra/06-jordan-form/01-jor-generalized.md
-source_hash: "b3a13031"
+source_hash: "7f795666"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Phép trượt $\begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ có một trị ri
 
 ::: definition def:jor-generalized-eigenvector (Vectơ riêng suy rộng)
 Cho $\lambda$ thuộc $F$. Một **vectơ riêng suy rộng** của $T$ ứng với $\lambda$ là một vectơ $v \neq 0$ với $(T - \lambda)^k v = 0$ với một $k \geq 1$ nào đó.
+:::
+
+::: lean def:jor-generalized-eigenvector
 :::
 
 ::: definition def:jor-generalized-eigenspace (Không gian riêng suy rộng)
@@ -30,6 +33,9 @@ Nếu $\ker S^k = \ker S^{k+1}$ với một $k$ nào đó, thì $\ker S^{k+j} = 
 
 ::: proof
 Nếu $S^k v = 0$, thì $S^{k+1} v = S(S^k v) = 0$. Vậy các hạt nhân lớn dần. Giả sử $\ker S^k = \ker S^{k+1}$, và $S^{k+2} v = 0$. Khi đó $S^{k+1}(Sv) = 0$, nên $Sv$ thuộc $\ker S^{k+1} = \ker S^k$. Do đó $S^{k+1} v = S^k(Sv) = 0$, và $\ker S^{k+2} = \ker S^{k+1}$. Quy nạp theo $j$ cho khẳng định thứ hai. Khi dãy còn lớn lên, mỗi bước tăng số chiều thêm ít nhất $1$, và số chiều không quá $n$. Vậy dãy lớn lên nhiều nhất $n$ lần, và $\ker S^n = \ker S^{n+1}$.
+:::
+
+::: lean lem:jor-kernel-chain
 :::
 
 Vậy $G_\lambda(T) = \ker (T - \lambda)^n$ với $n = \dim V$. Khi tính toán, ta tính các hạng $r_k = \operatorname{rank}(A - \lambda I)^k$ cho đến khi hai hạng liên tiếp bằng nhau. Khi đó $\dim \ker (A - \lambda I)^k = n - r_k$.
@@ -62,6 +68,9 @@ Cho $\lambda$ thuộc $F$, và đặt $G = G_\lambda(T)$.
 2. $(T - \lambda)^n$ bằng $0$ trên $G$.
 3. Cho $v$ thuộc $G$ với $(T - \mu) v = 0$. Khi đó $(T - \lambda) v = (\mu - \lambda) v$, nên $0 = (T - \lambda)^n v = (\mu - \lambda)^n v$. Vì $\mu \neq \lambda$, $v = 0$. Vậy $T - \mu$ đơn ánh trên không gian con bất biến hữu hạn chiều $G$, và do đó khả nghịch trên đó.
 4. Nếu $\lambda$ là một trị riêng, các vectơ riêng của nó nằm trong $G$. Ngược lại, cho $v \neq 0$ thuộc $G$, và gọi $k \geq 1$ là số nhỏ nhất với $(T - \lambda)^k v = 0$. Khi đó $w = (T - \lambda)^{k-1} v \neq 0$ và $(T - \lambda) w = 0$, nên $w$ là một vectơ riêng.
+:::
+
+::: lean prop:jor-generalized-invariant
 :::
 
 Phần 3 nói rằng một vectơ riêng suy rộng ứng với $\lambda$ không phải là vectơ riêng suy rộng ứng với bất kỳ $\mu$ nào khác. Các không gian riêng suy rộng của các trị riêng phân biệt chỉ giao nhau tại $0$.

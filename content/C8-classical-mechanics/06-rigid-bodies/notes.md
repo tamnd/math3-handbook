@@ -12,4 +12,4 @@ The tools came from G4, Chapters 1 and 12, from A1, Chapters 1 and 12, from N2, 
 
 ## Other books
 
-[@arnold1989, §§26-31] is the closest source for this chapter. [@landau1976, §§31-37] is short and strong on examples, with the same Euler angles. [@marsdenratiu1999, Chapter 15] treats the free body and the heavy top as Hamiltonian systems with symmetry, and [@josesaletan1998, Chapter 8] gives more on both.
+[@arnold1989, §§26-31] is the closest source for this chapter. [@landau1976, Chapter VI] is short and strong on examples, with the same Euler angles. [@marsdenratiu1999, Chapter 15] treats the free body and the heavy top as Hamiltonian systems with symmetry, and [@josesaletan1998, Chapter 8] gives more on both.

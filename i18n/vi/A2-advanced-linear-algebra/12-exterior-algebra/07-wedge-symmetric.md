@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa đối xứng
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/07-wedge-symmetric.md
-source_hash: "0ce828d8"
+source_hash: "415b4794"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một ánh xạ $k$-tuyến tính $f : V^k \to W$ là đối xứng nếu $f(v_{
 
 ::: definition def:wedge-symmetric-power (Lũy thừa đối xứng)
 Cho $V$ là một không gian vectơ trên $F$ và $k \ge 1$. Một **lũy thừa đối xứng** $S^k V$ là một không gian vectơ cùng với một ánh xạ $k$-tuyến tính đối xứng $V^k \to S^k V$, viết là $(v_1, \dots, v_k) \mapsto v_1 v_2 \cdots v_k$. Nó có tính chất phổ dụng sau: với mọi không gian vectơ $W$ và mọi ánh xạ $k$-tuyến tính đối xứng $f : V^k \to W$, có đúng một ánh xạ tuyến tính $L : S^k V \to W$ với $L(v_1 \cdots v_k) = f(v_1, \dots, v_k)$ với mọi $v_1, \dots, v_k$. Ta đặt $S^0 V = F$.
+:::
+
+::: lean def:wedge-symmetric-power
 :::
 
 Cách xây dựng là cách của @prop:wedge-construction với một không gian con khác: $S^k V$ là thương của $V^{\otimes k}$ theo bao tuyến tính của các hiệu $\cdots \otimes v_i \otimes \cdots \otimes v_j \otimes \cdots - \cdots \otimes v_j \otimes \cdots \otimes v_i \otimes \cdots$, trong đó các dấu chấm thay cho cùng các vectơ ở hai vế. Chứng minh vẫn như cũ, và @exr:wedge-symmetric-construction yêu cầu bạn viết nó ra. Trong $S^k V$, các thừa số giao hoán với nhau, nên một tích các vectơ cơ sở chỉ phụ thuộc vào số lần mỗi $e_i$ xuất hiện. Với $a = (a_1, \dots, a_n)$, $a_i \ge 0$, ta viết $e^a = e_1^{a_1} \cdots e_n^{a_n}$ cho tích có $a_i$ thừa số $e_i$.

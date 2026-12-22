@@ -1,7 +1,7 @@
 ---
 title: Đổi trường
 source: content/A2-advanced-linear-algebra/01-vector-spaces/07-fld-change-of-field.md
-source_hash: "6d883ac0"
+source_hash: "e4dc4b4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một không gian trên $\mathbb{C}$ cũng là một không gian trên $\mathbb{
 
 ::: definition def:fld-restriction-of-scalars (Thu hẹp vô hướng)
 Cho $F$ là một trường con của $K$, và cho $V$ là một không gian trên $K$. Cùng tập $V$ đó, với cùng phép cộng và với các bội $cv$ chỉ cho $c$ thuộc $F$, là một không gian trên $F$. Việc chuyển từ $K$-không gian sang $F$-không gian này là **thu hẹp vô hướng**.
+:::
+
+::: lean def:fld-restriction-of-scalars
 :::
 
 Các quy tắc của không gian với vô hướng thuộc $F$ nằm trong số các quy tắc với vô hướng thuộc $K$, nên không có gì cần chứng minh. Một không gian con trên $K$ là một không gian con trên $F$, và một ánh xạ $K$-tuyến tính là $F$-tuyến tính. Điều ngược lại không đúng: có nhiều $F$-không gian con hơn và nhiều ánh xạ $F$-tuyến tính hơn.
@@ -34,6 +37,9 @@ Các số phức như một không gian trên $\mathbb{R}$. (a) Cơ sở $1$, $i
 
 ::: definition def:fld-extension-degree (Bậc của một mở rộng trường)
 Cho $F$ là một trường con của $K$. **Bậc của mở rộng** là $[K : F] = \dim_F K$, số chiều của $K$ khi xem là một không gian trên $F$. Mở rộng là hữu hạn khi bậc của nó hữu hạn.
+:::
+
+::: lean def:fld-extension-degree
 :::
 
 Vậy $[\mathbb{C} : \mathbb{R}] = 2$, $[\mathbb{Q}(\sqrt{2}) : \mathbb{Q}] = 2$, và $[\mathbb{R} : \mathbb{Q}]$ là vô hạn theo @prop:fld-r-over-q. Định lý tiếp theo là lý do của chữ “tháp”.
@@ -72,6 +78,9 @@ Một trường hữu hạn $F$ có $p^n$ phần tử, trong đó $p = \operator
 
 ::: proof
 Nếu đặc số bằng 0 thì các bội $m \cdot 1$ với $m = 1, 2, 3, \dots$ đều khác nhau, và $F$ sẽ vô hạn. Vậy đặc số là một số nguyên tố $p$ theo @prop:fld-char-prime, và trường nguyên tố của $F$ là một bản sao của $\mathbb{F}_p$ (@def:fld-prime-field). Thu hẹp vô hướng của $F$ xuống bản sao đó của $\mathbb{F}_p$. Khi đó $F$ là một không gian trên $\mathbb{F}_p$. Nó hữu hạn, nên nó có một cơ sở hữu hạn $a_1, \dots, a_n$, và các phần tử của nó là các tổ hợp $c_1a_1 + \dots + c_na_n$ với $c_i$ thuộc $\mathbb{F}_p$, mỗi phần tử nhận được đúng một lần. Có $p^n$ tổ hợp như vậy.
+:::
+
+::: lean prop:fld-finite-field-size
 :::
 
 Vậy không có trường nào có 6 hay 10 phần tử. Có một trường có 4 phần tử, nhưng nó không phải là $\mathbb{Z}/4\mathbb{Z}$. @exr:fld-four-elements xây dựng nó như tập $\{0, 1, a, a + 1\}$ với $a^2 = a + 1$. Thật ra với mọi số nguyên tố $p$ và mọi $n \ge 1$ đều có một trường có $p^n$ phần tử, và nó là duy nhất nếu không kể đến đẳng cấu. Chứng minh cần đến đa thức; A4 Vành đưa ra chứng minh đó, và [@lidl1997, Chapter 2] cũng vậy. Trên một trường $\mathbb{F}_q$ như vậy, phép đếm của @prop:fld-count-subspaces vẫn đúng như đã phát biểu, vì chứng minh của nó chỉ dùng số phần tử $q$.
