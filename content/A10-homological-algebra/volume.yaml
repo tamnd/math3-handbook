@@ -1,0 +1,21 @@
+code: A10
+title: Homological Algebra
+slug: homological-algebra
+level: graduate
+budget: 450
+prerequisites: [A6, F6]
+lean_lib: A10
+chapters:
+  - 01-chain-complexes
+  - 02-long-exact-sequences
+  - 03-resolutions
+  - 04-derived-functors
+  - 05-ext-tor
+  - 06-group-cohomology
+  - 07-lie-hochschild
+  - 08-spectral-sequences
+  - 09-double-filtered
+  - 10-grothendieck-spectral-sequence
+  - 11-triangulated-categories
+  - 12-derived-categories
+  - 13-total-derived-functors
