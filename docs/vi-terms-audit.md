@@ -1076,6 +1076,20 @@ P4 Chapter 4 (mixing, a first look) chose these words. The registry gives thời
 | submultiplicative; level set; sweep | dưới nhân tính; tập mức; phép quét |
 | normalized Laplacian; spectral clustering | ma trận Laplace chuẩn hóa; phân cụm phổ |
 
+P4 Chapter 5 (Poisson point processes) chose these words. The registry gives độ đo đếm, hàm log hợp lý and kiểm định độ phù hợp, and the mapping theorem is always định lý ánh xạ cho quá trình Poisson. A rate function of a Poisson process is hàm cường độ, since the registry rate of a Poisson process is cường độ; the hàm tốc độ of large deviations is another concept.
+
+| English | Vietnamese |
+|---|---|
+| Laplace functional; random counting measure; unit point mass | phiếm hàm Laplace; độ đo đếm ngẫu nhiên; khối lượng điểm đơn vị |
+| rate function (of a Poisson process); time change | hàm cường độ; phép đổi thời gian |
+| two-level rate; change time | cường độ hai mức; thời điểm thay đổi |
+| shot noise; electrode; current | nhiễu bắn; điện cực; dòng điện |
+| jump law; Lévy measure; Lévy-Khintchine formula | phân phối bước nhảy; độ đo Lévy; công thức Lévy-Khintchine |
+| gamma process; Brownian part; stationary increments | quá trình gamma; phần Brown; số gia dừng |
+| adjustment coefficient | hệ số điều chỉnh |
+| aftershocks; horse kicks; corps-year | dư chấn; bị ngựa đá; quân đoàn-năm |
+| monotone class argument | lập luận lớp đơn điệu |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
