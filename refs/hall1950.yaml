@@ -1,0 +1,12 @@
+key: hall1950
+type: article
+authors: [Marshall Hall]
+title: "A basis for free Lie rings and higher commutators in free groups"
+journal: "Proceedings of the American Mathematical Society"
+volume: 1
+number: 5
+year: 1950
+pages: 575-581
+doi: 10.1090/S0002-9939-1950-0038336-7
+open: true
+note: Gives a basis of the free Lie ring that consists of iterated brackets of the generators, chosen by a rule on ordered brackets.
