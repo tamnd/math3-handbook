@@ -28,9 +28,9 @@ the characteristic polynomial is $x^2 + 1$. Over $\mathbb{R}$ there is no transv
 
 ## A space of lines
 
-Why should the number be finite, and why two? Count the parameters. A line that does not lie in the plane $x_0 = 0$ or in the plane $x_1 = 0$ meets each of them in a point. If these two points are different, they give the line back. Each of them has two free coordinates. So a line in space has four parameters. To meet a given line is one condition: of the two equations of the given line, one can be used to find the point, and the other one must hold there. Four conditions on four parameters should leave finitely many lines.
+Why should the number be finite, and why two? A line in space has four parameters: in general it is given by the points in which it meets two fixed planes, and each of these has two coordinates. To meet a given line is one condition. So four conditions should leave finitely many lines. This is only a guess, and it can fail, as the scalar matrices show.
 
-This count is only a guess. It says nothing about the number, and it can fail, as the scalar matrices show. To make it a proof we need a variety whose points are the lines of $\mathbb{P}^3$. The next two sections construct it. It is a hypersurface of degree $2$ in $\mathbb{P}^5$, and "to meet a given line" is one linear equation on it. Four linear equations in $\mathbb{P}^5$ leave a line, and a line meets a hypersurface of degree $2$ in two points, or in one, or it lies inside. This explains the number two. @sec:grsm-four-lines turns it into a theorem.
+To make it a proof we need a variety whose points are the lines of $\mathbb{P}^3$. This is the Grassmannian of the next two sections, a hypersurface of degree $2$ in $\mathbb{P}^5$. To meet a given line is one linear equation on it. Four linear equations in $\mathbb{P}^5$ leave a line in general, and a line usually meets a hypersurface of degree $2$ in two points. @sec:grsm-four-lines turns this into a theorem.
 
 ::: check chk:grsm-opening
 1. Let $A$ be the diagonal matrix with the entries $2$ and $3$, and let $\operatorname{char} k = 0$. Find the two transversals of the lines @eq:grsm-model and the points where they meet $L_4$.

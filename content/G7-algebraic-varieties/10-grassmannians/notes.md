@@ -12,8 +12,6 @@ The theorem of Steven Kleiman in part 1 of @thm:grsm-schubert is from 1974 [@kle
 
 Chapter 11 starts from @thm:grsm-lines-surfaces: it takes one line of a smooth cubic surface and finds the others. Over the real numbers the Grassmannian is a smooth manifold, and G4 constructs it with the same charts (@def:smf-grassmannian). A11 uses Grassmannians and flag varieties to study algebraic groups. A30 has a chapter on total positivity and Grassmannians, and G38 starts with Schubert calculus on all Grassmannians.
 
-For schemes one defines a Grassmannian by the families of subspaces over every base, and the point $W$ is a family over one point. The union of all $W$ over $\mathrm{Gr}(r, n)$ is then a vector bundle, the tautological bundle.
-
 In Mathlib [@mathlib2026] the wedge $w_1 \wedge \dots \wedge w_r$ is `exteriorPower.ιMulti`. The structure `Module.Grassmannian` has another convention. For a field $K$, its elements for a number $m$ and a vector space $V$ are the subspaces $W \subseteq V$ for which the *quotient* $V/W$ has dimension $m$. So our set $\mathrm{Gr}(r, n)$ is its Grassmannian for $V = K^n$ and $m = n - r$. The file has no charts and no Plücker embedding yet. We found no form of @thm:grsm-four-lines in Mathlib.
 
 ## Other books

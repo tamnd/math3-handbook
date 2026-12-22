@@ -38,7 +38,7 @@ Points of the Klein quadric, drawn as a surface on the left, are lines of space 
 The two kinds of planes in the Klein quadric. Left, lines through a point $a$. Right, lines in a plane $h$. In each family any two lines meet, and each family is a projective plane of lines.
 :::
 
-So the Klein quadric contains two families of planes, one for the points and one for the planes of $\mathbb{P}^3$. Two planes of the same family have exactly one common point: through two different points $a \ne b$ there is one line, and two planes $h \ne h'$ meet in one line. Two planes $\Pi_a$ and $\Pi_h$ of different families are disjoint if $a \notin h$. If $a \in h$, their intersection is a pencil, a line of $\mathbb{P}^5$. In the proof we have also seen that each line inside the quadric is a pencil: any two of its points span it.
+So the Klein quadric contains two families of planes, one for the points and one for the planes of $\mathbb{P}^3$. Two planes of the same family have exactly one common point: through two different points $a \ne b$ there is one line, and two planes $h \ne h'$ meet in one line. Two planes $\Pi_a$ and $\Pi_h$ of different families are disjoint if $a \notin h$. If $a \in h$, their intersection is a pencil, a line of $\mathbb{P}^5$.
 
 ## The lines that meet a given line
 
@@ -52,9 +52,7 @@ $$ -c\,s^2 + (a - d)\,st + b\,t^2 = 0 . $$
 This is a form of degree $2$ in $s$ and $t$. For the golden ratio matrix it is $-s^2 + st + t^2$, with the zeros $s/t = \varphi$ and $s/t = 1 - \varphi$ again.
 :::
 
-For a fixed line $L$ with the coordinates $p$, the condition $B(p, x) = 0$ is one linear equation in $x$, and it is not $0$. So the lines that meet $L$ form the intersection of the Klein quadric with a hyperplane of $\mathbb{P}^5$. This hyperplane contains the point $p$ itself. The derivatives of $Q$ at $p$ are the coefficients of the linear form $B(p, x)$. So the hyperplane is the projective tangent space of the quadric at $p$ (@def:tspc-projective). Points of the quadric with the same tangent space are equal. @exr:grsm-cone shows that the intersection has one singular point, namely $p$.
-
-Not every hyperplane arises in this way. Hyperplanes of $\mathbb{P}^5$ have the form $B(q, x) = 0$ with a point $q \in \mathbb{P}^5$. If $q$ is not on the quadric, the hyperplane is not tangent to it at any point. So by @prop:tspc-transversal it cuts out a smooth variety, a family of lines of dimension $3$.
+For a fixed line $L$ with the coordinates $p$, the condition $B(p, x) = 0$ is one linear equation in $x$, and it is not $0$. So the lines that meet $L$ form the intersection of the Klein quadric with a hyperplane of $\mathbb{P}^5$. This hyperplane contains the point $p$ itself. The derivatives of $Q$ at $p$ are the coefficients of the linear form $B(p, x)$. So the hyperplane is the projective tangent space of the quadric at $p$ (@def:tspc-projective). @exr:grsm-cone shows that the intersection has one singular point, namely $p$.
 
 ::: check chk:grsm-klein
 1. Do the lines with the coordinates $(1, 0, 0, 0, 1, 0)$ and $(0, 0, 1, 0, 1, 0)$ exist, in the order of @ex:grsm-four-equations? Do they meet?

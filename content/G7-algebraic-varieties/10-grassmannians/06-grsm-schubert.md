@@ -48,7 +48,7 @@ We write $C_{01}$ for $C_{\{ 0, 1 \}}$, and so on. For $\mathrm{Gr}(2, 4)$ the n
 $$ d(01) = 4 , \quad d(02) = 3 , \quad d(03) = d(12) = 2 , \quad d(13) = 1 , \quad d(23) = 0 . $$
 So the number of the lines in $\mathbb{P}^3$ over $\mathbb{F}_q$ is
 $$ q^4 + q^3 + 2q^2 + q + 1 = (q^2 + 1)(q^2 + q + 1) . $$ {#eq:grsm-lines-count}
-The product formula gives the same: $(q^4 - 1)(q^4 - q)/((q^2 - 1)(q^2 - q)) = (q^2 + 1)(q^3 - 1)/(q - 1)$. For $q = 2, 3, 4, 5$ these are $35$, $130$, $357$ and $806$ lines (@fig:grsm-count). The program in `examples/G7/grassmannian` lists all pairs of points for $q = 2$ and $q = 3$, computes their Plücker coordinates and finds $35$ and $130$ different lines. We already know the number $35$ from @ex:grsm-flags.
+The product formula gives the same: $(q^4 - 1)(q^4 - q)/((q^2 - 1)(q^2 - q)) = (q^2 + 1)(q^3 - 1)/(q - 1)$. For $q = 2, 3, 4, 5$ these are $35$, $130$, $357$ and $806$ lines (@fig:grsm-count). The program in `examples/G7/grassmannian` lists all pairs of points for $q = 2$ and $q = 3$, computes their Plücker coordinates and finds $35$ and $130$ different lines.
 :::
 
 ::: figure fig:grsm-count {fig=g7-grsm-count width=0.85}
@@ -85,7 +85,7 @@ Let $W \in C_I$ with the reduced echelon matrix $X$, and let $J$ be a set with $
 Let $Z_I$ be the closed set of the points with $p_J = 0$ for all $J \not\ge I$. A point $W$ of a cell $C_{I'}$ with $I' \ge I$ lies in $Z_I$: if $p_J(W) \ne 0$, then $J \ge I' \ge I$. A point $W$ of a cell $C_{I'}$ with $I' \not\ge I$ does not lie in $Z_I$, since $p_{I'}(W) \ne 0$. So $Z_I$ is the union in the proposition. It contains $C_I$, and it is closed, so it contains $X_I$.
 :::
 
-So $X_{02}$ is the hyperplane section $p_{01} = 0$ of the Klein quadric, the set of all lines that meet $M$. The varieties $X_{03} = \Pi_P$ and $X_{12} = \Pi_H$ are planes of the two families of @prop:grsm-klein, and $X_{13}$ is the pencil $(P, H)$. Every cell is smooth, since it is isomorphic to an affine space. But a Schubert variety can be singular: $X_{02}$ has a singular point at $M$ (@exr:grsm-cone).
+Every cell is smooth, since it is isomorphic to an affine space. But a Schubert variety can be singular: $X_{02}$, the set of the lines that meet $M$, has a singular point at $M$ (@exr:grsm-cone).
 
 ::: check chk:grsm-schubert
 1. In which cell is the line through $[0 : 1 : 1 : 0]$ and $[0 : 1 : 0 : 1]$? What is its reduced echelon matrix?

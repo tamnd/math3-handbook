@@ -42,19 +42,17 @@ Let $\pi : J \to \mathbb{P}(S_d)$ be the projection. Its image $\pi(J)$ is the s
 *Degree 3.* Now $\dim J = N$. The fibre of $\pi$ over the point $[xyz - w^3]$ has exactly three points by @ex:grsm-three-lines, so its dimension is $0$. By part 1 of @thm:vdim-fibres, applied to $J \to \pi(J)$, each component of this fibre has dimension at least $\dim J - \dim \pi(J)$. Hence $\dim \pi(J) \ge \dim J = N$. A closed subset of dimension $N$ of the irreducible variety $\mathbb{P}(S_3)$ is the whole space. So $\pi$ is surjective, and this is part 1. By part 2 of @thm:vdim-fibres there is a nonempty open set over which the fibres have pure dimension $N - N = 0$. These fibres are finite sets.
 :::
 
-Look at what the proof used. To find a line on *every* cubic surface, we did not solve any equations. We needed one surface with a finite positive number of lines. A surface with no lines or with infinitely many lines, such as $w^3 = 0$ or a cone, would not have helped.
-
-The form $F$ may have multiple factors or several factors. For $F = w^3$ the statement of part 1 is easy, for a smooth cubic surface it is not. The number of the lines on a smooth cubic surface is always the same. Chapter 11 proves this and finds the number, and its proof starts from one line, by part 1.
+The number of the lines on a smooth cubic surface is always the same. Chapter 11 proves this and finds the number, and its proof starts from one line, by part 1.
 
 ::: pitfall pit:grsm-special (General does not mean every)
-Part 3 is about the points of an open set, and not about all surfaces of degree $d \ge 4$. The surface $x^d + w^d = y^d + z^d$ contains the line $x = y$, $w = z$ for every $d$. A plane together with any surface of degree $d - 1$ is a surface of degree $d$ with infinitely many lines. The set $\pi(J)$ of all surfaces with a line has dimension at most $N + 3 - d$. So its codimension in $\mathbb{P}(S_d)$ is at least $d - 3$.
+Part 3 is about the points of an open set, and not about all surfaces of degree $d \ge 4$. The surface $x^d + w^d = y^d + z^d$ contains the line $x = y$, $w = z$ for every $d$. A plane together with any surface of degree $d - 1$ is a surface of degree $d$ with infinitely many lines.
 :::
 
 The theorem is about lines over an algebraically closed field. @exr:grsm-f2-cubic asks for a smooth cubic surface over $\mathbb{F}_2$ that contains no line with equations over $\mathbb{F}_2$.
 
 ## Other degrees and dimensions
 
-For $d = 1$ the variety of lines is the plane $\Pi_h$ in the Klein quadric. For $d = 2$ every surface contains a line (@exr:grsm-quadric-line). So $\pi$ is surjective, and by @thm:vdim-fibres each component of $\mathcal{L}(X)$ has dimension at least $(N + 1) - N = 1$. So a quadric surface always contains infinitely many lines. For a smooth quadric surface they form two conics in the Klein quadric (@exr:grsm-quadric-conics).
+For $d = 1$ the variety of lines is the plane $\Pi_h$ in the Klein quadric. For $d = 2$ every surface contains a line (@exr:grsm-quadric-line), and for a smooth quadric surface the lines form two conics in the Klein quadric (@exr:grsm-quadric-conics).
 
 ::: example ex:grsm-expected (Lines on hypersurfaces)
 In $\mathbb{P}^{n - 1}$ the lines have $2(n - 2)$ parameters, and a hypersurface of degree $d$ gives $d + 1$ conditions. So the expected dimension of the family of its lines is

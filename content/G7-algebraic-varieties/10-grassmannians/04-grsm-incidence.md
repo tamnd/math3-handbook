@@ -34,7 +34,7 @@ Let $x = [w]$, and let $\omega$ be the wedge of a basis of $W$. Then $w \in W$ i
 Now take the projection to $\mathrm{Gr}(r, n)$. The fibre over $W$ is the linear subspace $\mathbb{P}(W)$ of $\mathbb{P}^{n - 1}$. It is irreducible of dimension $r - 1$, and it is never empty. The variety $\mathrm{Gr}(r, n)$ is irreducible of dimension $r(n - r)$ by @prop:grsm-charts. So @thm:vdim-irreducible gives the claim.
 :::
 
-In part 2 the number $\binom{r - 1 + d}{d}$ is the number of conditions: this is the dimension of the space of the forms of degree $d$ on $W$. For $r = 1$ there is one condition, "$F$ is $0$ at the point $W$". For a line there are $d + 1$ conditions. This is natural, since a form of degree $d$ in two variables with $d + 1$ zeros is $0$.
+In part 2 the number $\binom{r - 1 + d}{d}$ is the number of conditions: this is the dimension of the space of the forms of degree $d$ on $W$. For a line there are $d + 1$ conditions.
 
 ## Lines that meet a variety
 
@@ -65,7 +65,6 @@ This set is closed, so it is a projective variety. To see it, let $\omega$ be th
 ::: example ex:grsm-flags (A point, a line and a plane)
 The incidence variety $I$ of @fig:grsm-incidence is $\mathrm{Fl}(1, 2; 4)$. The variety $\mathrm{Fl}(1, 2, 3; 4)$ of all full flags in $\mathbb{P}^3$ maps to $\mathbb{P}^3$ by the point. The lines through this point form a $\mathbb{P}^2$, and the planes that contain a given line form a $\mathbb{P}^1$. So the dimension is $3 + 2 + 1 = 6$.
 
-Over the field $\mathbb{F}_2$ there are $15$ points, $7$ lines through each point and $3$ planes through each line. This gives $15 \cdot 7 \cdot 3 = 315$ flags. If we count from the lines, there are $3$ points on each line and $3$ planes through it. So the number of the lines is $315/9 = 35$.
 :::
 
 @exr:grsm-full-flags treats full flags in $k^n$.

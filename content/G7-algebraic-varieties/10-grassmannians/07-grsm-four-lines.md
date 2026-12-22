@@ -32,9 +32,9 @@ $$ Q(sm + tn) = Q(m)s^2 + B(m, n)st + Q(n)t^2 . $$ {#eq:grsm-pencil-form}
    *The number $\Delta$.* With the coordinates of @ex:grsm-four-equations we get $b_{12} = b_{13} = b_{23} = b_{24} = 1$, $b_{14} = \det A$ and $b_{34} = 1 - \operatorname{tr} A + \det A$. So $y = 1$, $z = \det A$ and $x = y + z - \operatorname{tr} A$. As $\Delta = (x - y - z)^2 - 4yz$, we obtain $\Delta = (\operatorname{tr} A)^2 - 4\det A$.
 :::
 
-In part 2 there are exactly two transversals if and only if $\Delta \ne 0$, since $\Delta$ is the discriminant of the characteristic polynomial of $A$. In classical geometry one says that four lines are in *general position*, and then one has to say what this means. Here it means $\Delta \ne 0$.
+In part 2 there are exactly two transversals if and only if $\Delta \ne 0$, since $\Delta$ is the discriminant of the characteristic polynomial of $A$.
 
-What does the picture look like? The transversals $T_a$ of the first three lines cover the points $[sa : ta]$, that is, the points $[u : v]$ with $u$ and $v$ proportional. These are the points of the quadric $u_0v_1 = u_1v_0$. The lines $L_1$, $L_2$, $L_3$ belong to one family of lines on this quadric, and the transversals are the other family. The line $L_4$ meets the quadric in two points, or in one, or lies in it. Through each common point goes one transversal (@fig:grsm-ruling).
+The transversals $T_a$ of the first three lines cover the points $[u : v]$ with $u$ and $v$ proportional, that is, the quadric $u_0v_1 = u_1v_0$ (@fig:grsm-ruling). The line $L_4$ meets it in two points, or in one, or lies in it.
 
 ::: figure fig:grsm-ruling {fig=g7-grsm-ruling width=0.7}
 Three skew lines lie on one quadric surface, and their transversals are the lines of the other family. A fourth line cuts the surface in two points. Through each of these points goes a line that meets all four.

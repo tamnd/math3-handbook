@@ -36,7 +36,7 @@ So $\omega$ is decomposable if and only if $\dim \ker \mu_\omega \ge r$, that is
 Let $0 < r < n$. The image of the map @eq:grsm-embedding is the **Grassmannian variety** $\mathrm{Gr}(r, n)$, a projective variety in $\mathbb{P}^N$. The map itself is the **Plücker embedding**.
 :::
 
-From now on we do not distinguish a subspace $W$ and its point $[p_I(W)]$. Another basis of $k^n$ changes the coordinates $p_I$ by an invertible linear map of $\Lambda^r k^n$. So it changes the variety only by a projective map of $\mathbb{P}^N$, and every matrix $g \in \mathrm{GL}_n(k)$ gives an automorphism $W \mapsto g(W)$ of the variety $\mathrm{Gr}(r, n)$. We often use this to put a subspace into a good position. Many books write $\mathbb{G}(r - 1, n - 1)$ for $\mathrm{Gr}(r, n)$ and think of linear subspaces of $\mathbb{P}^{n - 1}$.
+From now on we do not distinguish a subspace $W$ and its point $[p_I(W)]$. Another basis of $k^n$ changes the coordinates $p_I$ by an invertible linear map of $\Lambda^r k^n$. So it changes the variety only by a projective map of $\mathbb{P}^N$, and every matrix $g \in \mathrm{GL}_n(k)$ gives an automorphism $W \mapsto g(W)$ of the variety $\mathrm{Gr}(r, n)$. We often use this to put a subspace into a good position.
 
 ## Charts
 
@@ -73,7 +73,7 @@ Let $0 < r < n$. For a set $I \subset \{ 0, \dots, n - 1 \}$ with $r$ elements l
    *The rest.* A nonempty open subset of an irreducible variety has the same dimension (@thm:vdim-trdeg), so the dimension is $r(n - r)$. Each point has a neighbourhood that is isomorphic to an affine space, so it is a smooth point (@def:tspc-smooth). The chart $G_I$ is also isomorphic to an open subset of $\mathbb{P}^{r(n - r)}$. So $\mathrm{Gr}(r, n)$ is birational to this projective space.
 :::
 
-For $r = 1$ the charts are the standard affine pieces of $\mathbb{P}^{n - 1}$. The lines of $\mathbb{P}^3$ have dimension $2 \cdot 2 = 4$, as we guessed in @sec:grsm-opening. The codimension of $\mathrm{Gr}(r, n)$ in $\mathbb{P}^N$ is large in general. For example, $\mathrm{Gr}(2, 5)$ has dimension $6$ in $\mathbb{P}^9$. It is the zero set of five quadratic equations, and its codimension is three.
+For $r = 1$ the charts are the standard affine pieces of $\mathbb{P}^{n - 1}$. The lines of $\mathbb{P}^3$ have dimension $2 \cdot 2 = 4$, as we guessed in @sec:grsm-opening.
 
 ::: pitfall pit:grsm-charts (One chart does not show all lines)
 A line that lies in the plane $x_0 = 0$, or in the plane $x_1 = 0$, or that meets the line $x_0 = x_1 = 0$, does not appear in the chart @eq:grsm-chart. All these lines have $p_{01} = 0$. They are at the infinity of the chart. A dimension count in one chart is safe, since the chart is dense. A list of special lines is not.

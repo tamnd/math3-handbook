@@ -8,10 +8,6 @@ Take four lines in space, in no special position. How many straight lines meet a
 Four lines in space, drawn thin, and the two lines that meet all of them, drawn thick. The eight dots are the common points. These are the lines of @ex:grsm-golden after a projective map that moves all points of the picture to a finite place.
 :::
 
-This space is the Grassmannian. Its points are all linear subspaces of one dimension in a given vector space, and it is a projective variety. For the lines of $\mathbb{P}^3$ it is a quadric in $\mathbb{P}^5$. To meet a given line is then one linear equation, so the four lines give four linear equations and one of degree two.
-
-With dimensions we also prove that every surface of degree $3$ contains a line. The proof does not solve an equation. It looks at one surface with three lines and compares dimensions. At the end we cut the Grassmannian into cells, count its points over finite fields, and calculate with conditions such as "meets a line" as in a ring.
-
 ## Goals
 
 After this chapter you can:
