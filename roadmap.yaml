@@ -1707,7 +1707,7 @@ volumes:
     budget: 450
     prerequisites: [T1, N5]
     msc: ["11M", "11N"]
-    status: planned
+    status: writing
   - code: T4
     title: Elliptic Curves
     slug: elliptic-curves
