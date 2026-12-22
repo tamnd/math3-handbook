@@ -6478,7 +6478,7 @@ symbols:
       - scope: G5
         meaning: the Klein bottle, the square with the word a b a b^{-1}
       - scope: P4/01-kolmogorov-extension
-        meaning: a covariance function, its matrix on J, and the mean vector on J
+        meaning: a covariance function, with K_J its matrix on J
       - scope: C5/11-kernel-methods
         meaning: the Gram matrix (k(x_i, x_j)) of a kernel at the data points
   # F5 Computability, Chapters 7 and 8

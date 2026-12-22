@@ -12,16 +12,16 @@ The Gaussian walk is also a family of Gaussian vectors. For $m \le n$ the step s
 $$ \operatorname{Cov}(S_m, S_n) = \operatorname{Var}(S_m) = m = \min(m, n) . $$ {#eq:kext-min-cov}
 So for times $t_1, \ldots, t_k$ the vector $(S_{t_1}, \ldots, S_{t_k})$ has the law $\mathcal{N}(0, K)$ with $K_{ij} = \min(t_i, t_j)$. The formula makes sense for real times $s, t \ge 0$. A random function $(B_t)_{t \ge 0}$ whose values at finitely many times have these laws is Brownian motion without the condition on its paths.
 
-P3 built Brownian motion by Lévy's construction, with a series that is special to it (@thm:brown-levy-construction). For a general covariance there is no such series. The times $[0, \infty)$ cannot be listed as $t_1, t_2, \ldots$, so @thm:indep-kolmogorov-extension does not apply.
+P3 built Brownian motion by Lévy's construction, with a series that is special to it (@thm:brown-levy-construction). P3 gives no such construction for a general covariance. The times $[0, \infty)$ cannot be listed as $t_1, t_2, \ldots$, so @thm:indep-kolmogorov-extension does not apply.
 
 ## What the chapter does
 
 We start from a set $T$ of times, a state space $E$, and for each finite set $J \subseteq T$ a law $\mu_J$ on $E^J$. If these laws agree with each other, is there one law on the set $E^T$ of all functions from $T$ to $E$ whose images on the $E^J$ are the $\mu_J$? Kolmogorov proved in 1933 that the answer is yes when $E$ is the line [@kolmogorov1933]. We prove it for each Polish space $E$ and each set $T$. This keeps the promise of P3, Section 3.2.
 
-The law on $E^T$ lives on a σ-algebra that sees countably many times at once and no more. So "the path is continuous" is not an event for this law. Chapter 10 of this volume returns to this point when it builds Brownian motion on the continuous paths. @fig:kext-map shows the plan of the chapter.
+The law on $E^T$ lives on a σ-algebra that sees countably many times at once and no more. So "the path is continuous" is not an event for this law. @fig:kext-map shows the plan of the chapter.
 
 ::: figure fig:kext-map {fig=p4-kext-map width=1.0}
-The plan of the chapter. Finite-dimensional laws (Section 1.2) that are consistent (Section 1.3) give one law on the paths (Section 1.4), and the coordinates of the paths then form the canonical process (Section 1.5). The two lower boxes show what this law cannot see (Section 1.6) and the chains that it builds (Sections 1.7 and 1.8).
+The plan of the chapter, with the section of each step. Consistent finite-dimensional laws give one law on the paths and the canonical process. The lower boxes show what this law cannot see and the sequences that it builds.
 :::
 
 ::: check chk:kext-opening

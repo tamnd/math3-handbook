@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.71pt" height="155.1pt" viewBox="0 0 376.71 155.1">
 <!-- figure p4-kext-countable from figs/P4/p4-kext-countable.py, function countable; fig:kext-countable -->
-<metadata id="m3-figure">{"name": "p4-kext-countable", "source": "figs/P4/p4-kext-countable.py", "function": "countable", "labels": ["fig:kext-countable"], "sha256": "5e685011a5be48e679f88fcd6326a1b29621891b92c50670eb8e4e63ca945896", "alt": "Two panels over the times 0 to 1. (a) A smooth wavy path, with a hollow dot on it at one time s and a filled dot one unit above it. (b) The same path and a second path that touches it at sixteen marked points and makes arches above it in between."}</metadata>
+<metadata id="m3-figure">{"name": "p4-kext-countable", "source": "figs/P4/p4-kext-countable.py", "function": "countable", "labels": ["fig:kext-countable"], "sha256": "733192b9550b916d101f343f5fc539cee2b7f3668691a0c1747c2c984a994677", "alt": "Two panels over the times 0 to 1. (a) A smooth wavy path, with a hollow dot on it at one time s and a filled dot one unit above it. (b) The same path and a second path that touches it at sixteen marked points and makes arches above it in between."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -209,6 +209,12 @@
 </g>
 <g fill="#2c2c96">
 <use xlink:href="#glyph-1-1" x="354.575" y="103.956"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="354.575" y="48.189"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-1" x="359.551" y="45.217"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="236.048" y="146.839"/>

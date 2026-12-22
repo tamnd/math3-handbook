@@ -2,19 +2,13 @@
 title: Random sequences in use
 ---
 
-The extension theorem and the Ionescu-Tulcea theorem build the main random sequences of this volume. We list them, and then look at one more kind.
-
-*Independent sequences.* For laws $\nu_t$ on a Polish space, @cor:kext-existence gives independent $X_t$ with these laws, for any index set. On $\mathbb{R}^{\mathbb{N}}$ with the product law, the 0-1 laws of Kolmogorov and of Hewitt and Savage hold (@thm:indep-kolmogorov-01, @thm:indep-hewitt-savage).
-
-*Gaussian processes.* Each mean $m$ and each positive semidefinite $K$ give a Gaussian process. The covariance $\min(s, t)$ gives the finite-dimensional distributions of Brownian motion, and $e^{-\lvert s - t \rvert}$ those of the stationary Ornstein-Uhlenbeck process. Chapter 9 studies these processes.
-
-*Markov chains.* A kernel and an initial law give a chain, by @thm:kext-ionescu-tulcea. Chapter 2 starts here.
+@cor:kext-existence and @thm:kext-ionescu-tulcea build the main random sequences of this volume. Kolmogorov's 0-1 law (@thm:indep-kolmogorov-01) holds for each product law on $\mathbb{R}^{\mathbb{N}}$. When all the factors are equal, the Hewitt-Savage law (@thm:indep-hewitt-savage) holds too. The covariance $e^{-\lvert s - t \rvert}$ gives the stationary Ornstein-Uhlenbeck process, which Chapter 9 studies. Chapter 2 starts from the chains of @thm:kext-ionescu-tulcea. Here we look at one more kind of sequence.
 
 ## Exchangeable sequences
 
-A sequence $(X_n)_{n \ge 1}$ with values in a Polish space $S$ is exchangeable when $(X_{\sigma(1)}, \ldots, X_{\sigma(n)})$ has the law of $(X_1, \ldots, X_n)$ for each $n$ and each permutation $\sigma$ of $\{1, \ldots, n\}$. In the terms of @sec:kext-projective, the laws $\nu_{1 \ldots n}$ do not change when we permute the coordinates. Sequences of independent terms with one law are exchangeable. So are mixtures of them: draw a law $\lambda$ at random, and then terms that are independent with the law $\lambda$.
+A sequence $(X_n)_{n \ge 1}$ with values in a Polish space $S$ is exchangeable when $(X_{\sigma(1)}, \ldots, X_{\sigma(n)})$ has the law of $(X_1, \ldots, X_n)$ for each $n$ and each permutation $\sigma$ of $\{1, \ldots, n\}$. Sequences of independent terms with one law are exchangeable. So are mixtures of them: draw a law $\lambda$ at random, and then terms that are independent with the law $\lambda$.
 
-Pólya's urn of @ex:kext-polya-kernels is such a mixture. Its draws are exchangeable, since a sequence of $n$ draws with $k$ red has the probability $k! \, (n - k)! / (n + 1)!$ in each order. They are not independent: the first two draws are both red with the probability $\frac13$, not $\frac14$. By P3, @eq:mconv-beta-binomial, the fraction of red balls tends to a uniform limit $\Theta$. Given $\Theta = \theta$, the draws are independent coins with the probability $\theta$ of red (@eq:mconv-mixture). @fig:kext-exchangeable shows the fraction for ten runs and the law of its limit.
+Pólya's urn of @ex:kext-polya-kernels is such a mixture. Its draws are exchangeable, since a sequence of $n$ draws with $k$ red has the probability $k! \, (n - k)! / (n + 1)!$ in each order. By P3, @eq:mconv-beta-binomial, the fraction of red balls tends to a uniform limit $\Theta$. Given $\Theta = \theta$, the draws are independent coins with the probability $\theta$ of red (@eq:mconv-mixture). @fig:kext-exchangeable shows the fraction for ten runs and the law of its limit.
 
 ::: figure fig:kext-exchangeable {fig=p4-kext-exchangeable width=1.0 panels=2}
 Simulated runs of Pólya's urn from one red and one black ball, from numpy seed $5$. (a) The fraction of red balls over $2000$ draws for ten runs, each settling at its own random limit. (b) A histogram of the fraction after $2000$ draws in $5000$ runs, with the uniform density.
@@ -30,7 +24,7 @@ $$ \mathbb{P}(X_1 \in B_1, \ldots, X_n \in B_n \mid \mathcal{E}_X) = \Lambda(B_1
 For almost every $\omega$, $\Lambda_\omega$ is the weak limit of the empirical laws $\frac1n \sum_{k \le n} \delta_{X_k(\omega)}$.
 :::
 
-We do not prove the theorem. The proof uses the backward martingales of P3, Chapter 11, as in the sketch of @prop:mconv-de-finetti [@durrett2019, Chapter 4]. By @eq:kext-de-finetti, given $\mathcal{E}_X$ the sequence has the finite-dimensional distributions of the product law $\Lambda_\omega^{\otimes \mathbb{N}}$ of @cor:kext-existence, and by @prop:kext-fdd-determine these fix its law. For an independent sequence with the law $\nu$, the Hewitt-Savage law makes $\mathcal{E}_X$ trivial, and then $\Lambda_\omega = \nu$. For Pólya's urn, $\Lambda_\omega$ is the coin with the probability $\Theta(\omega)$ of red.
+We do not prove the theorem. The proof uses the backward martingales of P3, Chapter 11, as in the sketch of @prop:mconv-de-finetti [@durrett2019, Chapter 4]. By @eq:kext-de-finetti, for almost every $\omega$ the conditional law of the sequence given $\mathcal{E}_X$ has the finite-dimensional distributions of the product law $\Lambda_\omega^{\otimes \mathbb{N}}$ of @cor:kext-existence, and by @prop:kext-fdd-determine these fix its law. For an independent sequence with the law $\nu$, the Hewitt-Savage law makes $\mathcal{E}_X$ trivial, and then $\Lambda_\omega = \nu$ for almost every $\omega$. For Pólya's urn, for almost every $\omega$, $\Lambda_\omega$ is the coin with the probability $\Theta(\omega)$ of red.
 
 ::: check chk:kext-uses
 1. Find $\mathbb{P}(X_1 = 1, X_2 = 1)$ for Pólya's urn, and show that the first two draws are not independent.

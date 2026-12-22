@@ -192,6 +192,18 @@ func TestPolya(t *testing.T) {
 		!near(fr[3], 0.6746, 5e-5) || !near(fr[4], 0.4954, 5e-5) {
 		t.Fatalf("Kolmogorov distance %.4f", d)
 	}
+	// The smaller run of exr:kext-polya part 4: 10^3 runs of 10^3 draws
+	// with seed 1.
+	rng = newRNG(1)
+	small := make([]float64, 1000)
+	for i := range small {
+		small[i] = PolyaFraction(rng, 1000)
+	}
+	ds := KSUniform(small)
+	t.Logf("Polya small: Kolmogorov distance %.4f", ds)
+	if !near(ds, 0.0353, 5e-5) {
+		t.Fatalf("small Kolmogorov distance %.4f", ds)
+	}
 	// Exchangeable: the probability of a sequence depends on its count of
 	// red, and is k! (n-k)! / (n+1)!.
 	a := PolyaSequenceProb([]int{1, 1, 0, 1, 0})

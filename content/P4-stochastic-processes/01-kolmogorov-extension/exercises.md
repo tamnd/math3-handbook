@@ -32,7 +32,7 @@ Show with @thm:kext-countable-coordinates that $\{\omega \in \mathbb{R}^{[0, 1]}
 :::
 
 ::: exercise exr:kext-markov-chain {level=2}
-Let $P$ be the kernel on $\mathbb{N}$ with $P(0, 1) = 1$, and $P(x, x + 1) = p$ and $P(x, x - 1) = 1 - p$ for $x \ge 1$.
+Let $P$ be the kernel on $\mathbb{N}$ with $P(0, 1) = 1$, and $P(x, x + 1) = p$ and $P(x, x - 1) = 1 - p$ for $x \ge 1$, with $p \in [0, 1]$.
 
 1. With @thm:kext-extension and @ex:kext-markov-family, build a sequence $(X_n)$ with the laws @eq:kext-markov-fdd for $\mu = \delta_0$. Here $\mathbb{N}$ with the discrete metric is Polish.
 2. Show that $\mathbb{P}(X_{n+1} = y \mid X_0, \ldots, X_n) = P(X_n, y)$ almost surely.
@@ -65,11 +65,11 @@ Let $(B_t)$ be a Brownian motion and $X_t = B_t - t B_1$ for $t \in [0, 1]$.
 :::
 
 ::: exercise exr:kext-ulam {level=3}
-Let $\mu$ be a probability on the Borel sets of a metric space $S$. Let $\mathcal{G}$ be the family of Borel sets $B$ such that for each $\varepsilon > 0$ there are a closed $F$ and an open $G$ with $F \subseteq B \subseteq G$ and $\mu(G \setminus F) < \varepsilon$.
+Ulam's lemma needs a complete metric. Take as known a set $V \subseteq [0, 1]$ such that $V$ and $[0, 1] \setminus V$ both have the Lebesgue outer measure $1$. Give $V$ the metric of the line and the trace of the Borel sets.
 
-1. Show that $\mathcal{G}$ contains each closed set. Use the open sets $\{x : d(x, F) < 1/n\}$.
-2. Show that $\mathcal{G}$ is a σ-algebra. This finishes the proof of @lem:kext-ulam.
-3. Deduce that $\mu(B) = \inf\{\mu(G) : G \supseteq B \text{ open}\}$ for each Borel set $B$.
+1. Show that $\mu(B \cap V) = \lambda(B)$, for Borel $B \subseteq [0, 1]$, is a well defined probability on the Borel sets of $V$.
+2. Show that $\mu(K) = 0$ for each compact $K \subseteq V$. So @lem:kext-ulam fails on the separable metric space $V$.
+3. Which step of the proof of @lem:kext-ulam fails for $V$?
 :::
 
 ::: exercise exr:kext-extension-from-it {level=3}
@@ -98,6 +98,8 @@ Doob's book of 1953 builds a process from its finite-dimensional laws. Find wher
 1. Show that $P_n(B \cap A_n) = \lambda(B)$, for Borel $B \subseteq [0, 1]$, is a well defined probability on $A_n$.
 2. Let $\mu_n$ be the image of $P_n$ under $x \mapsto (x, \ldots, x)$ in $A_1 \times \cdots \times A_n$. Show that the $\mu_n$ are consistent.
 3. Show that no probability on $\prod_n A_n$ has the images $\mu_n$. Use the events $\{\omega_1 = \cdots = \omega_n\}$.
+
+Here the spaces $A_n$ differ, while @def:kext-projective-family has one $E$. The definition and @thm:kext-extension carry over to products of different Polish spaces, with the same proof.
 :::
 
 ::: exercise exr:kext-daniell1919 {level=4 source=daniell1919}

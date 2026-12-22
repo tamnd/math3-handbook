@@ -6,7 +6,7 @@ title: Summary
 - The finite-dimensional distributions fix the law of a process (@def:kext-fdd, @prop:kext-fdd-determine). They form a projective family (@def:kext-projective-family). Gaussian laws with a positive semidefinite covariance and the laws of Markov chains are examples (@prop:kext-gaussian-consistent, @ex:kext-markov-family).
 - On a Polish space each projective family is the family of images of exactly one probability on $S^T$ (@thm:kext-extension). The proof makes $\mu_0$ a premeasure with compact sets from Ulam's lemma (@lem:kext-ulam, @lem:kext-compact-class).
 - The canonical process realizes the family on $S^T$ (@def:kext-canonical-process). This gives independent families, Gaussian processes and Markov chains (@cor:kext-existence), and the canonical process is a model of each process with the same laws (@prop:kext-unique).
-- Each event of the product σ-algebra depends on countably many coordinates (@thm:kext-countable-coordinates). So for an uncountable $T$, continuity, boundedness and suprema are not events (@prop:kext-continuous-not-measurable).
+- Each event of the product σ-algebra depends on countably many coordinates (@thm:kext-countable-coordinates). So for $T = [0, 1]$ the continuous paths and the bounded paths do not form events (@prop:kext-continuous-not-measurable, @exr:kext-not-measurable-sets).
 - A start law and kernels that use the whole past define one law on the sequences, with the kernels as conditional laws (@thm:kext-ionescu-tulcea). Pólya's urn is an example.
 - An exchangeable sequence is a mixture of independent sequences with one law, by de Finetti's theorem (@prop:kext-de-finetti).
 
@@ -23,7 +23,7 @@ title: Summary
 | $\mu_X$ | the law of a process on $E^T$ | @sec:kext-processes |
 | $\mu_J$ | the finite-dimensional distribution on $E^J$, or a member of a projective family | @sec:kext-processes |
 | $\nu_{t_1 \ldots t_k}$ | a law on $E^k$ for the list $t_1, \ldots, t_k$ of distinct times | @sec:kext-projective |
-| $K$, $K_J$, $m_J$ | a covariance function, its matrix on $J$, and the mean vector on $J$ | @sec:kext-projective |
+| $K$, $K_J$ | a covariance function, with $K_J$ its matrix on $J$ | @sec:kext-projective |
 | $S$ | a Polish state space | @sec:kext-extension |
 | $\mathcal{A}$, $\mu_0$ | the algebra of measurable cylinders and the function on it | @sec:kext-extension |
 | $X_t$ | the canonical process, $X_t(\omega) = \omega(t)$ | @sec:kext-canonical |

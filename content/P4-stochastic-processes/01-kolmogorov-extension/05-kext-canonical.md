@@ -30,23 +30,20 @@ Part 1 holds for each index set, for example for a coin at each point of $[0, 1]
 
 ## One model for each law
 
-A process $Y$ on any probability space has the same law as the canonical process of its finite-dimensional distributions. So questions about the law of $Y$ are questions about the measure on the product.
-
 ::: proposition prop:kext-unique (The canonical process is a model of each process)
 Let $Y$ be a process on $(\Omega, \mathcal{F}, \mathbb{P})$ with the state space $S$ and the finite-dimensional distributions $(\mu_J)$, and let $\mu$ be the probability of @thm:kext-extension. Then:
 
 1. $\mu_Y = \mu$, so $\mathbb{P}(Y \in A) = \mu(A)$ for each $A \in \mathcal{B}(S)^{\otimes T}$;
-2. $\mathbb{E}\, \Phi(Y) = \int_{S^T} \Phi \, d\mu$ for each measurable $\Phi \colon S^T \to [0, \infty]$, and for each bounded measurable $\Phi$;
-3. $\mu$ is the only probability on $\mathcal{B}(S)^{\otimes T}$ whose images under the maps $\pi_J$ are the $\mu_J$.
+2. $\mathbb{E}\, \Phi(Y) = \int_{S^T} \Phi \, d\mu$ for each measurable $\Phi \colon S^T \to [0, \infty]$, and for each bounded measurable $\Phi$.
 :::
 
 ::: proof
-The processes $Y$ and $X$ have the same finite-dimensional distributions, so $\mu_Y = \mu_X = \mu$ by @prop:kext-fdd-determine. Part 2 is the change of variables formula @thm:pexp-change-variables for the random element $Y$ of $S^T$. Part 3 is the uniqueness in @thm:kext-extension.
+The processes $Y$ and $X$ have the same finite-dimensional distributions, so $\mu_Y = \mu_X = \mu$ by @prop:kext-fdd-determine. Part 2 is the change of variables formula @thm:pexp-change-variables for the random element $Y$ of $S^T$..
 :::
 
-Part 3 holds for each measurable space $E$ in place of $S$, by the same proof. Mathlib has this form as `MeasureTheory.IsProjectiveLimit.unique`, for finite measures on a product of measurable spaces. @exr:kext-lean-unique uses it.
+The uniqueness in @thm:kext-extension holds for each measurable space $E$ in place of $S$, by the same proof. Mathlib has this form as `MeasureTheory.IsProjectiveLimit.unique`, for finite measures on a product of measurable spaces. @exr:kext-lean-unique uses it.
 
-The canonical chain of P3, @def:mkv-canonical, is the canonical process of the Markov family for $T = \mathbb{N}$, with $\mathbb{P}_\mu = \mu$. A statement about the law of a chain, such as the probability to hit a set, is a statement about $\mathbb{P}_\mu$. So it holds for each chain with the same kernel and initial law, on any probability space.
+The canonical chain of P3, @def:mkv-canonical, is the canonical process of the Markov family for $T = \mathbb{N}$, and its law $\mathbb{P}_\mu$ is the probability of @thm:kext-extension for this family. A statement about the law of a chain, such as the probability to hit a set, is a statement about $\mathbb{P}_\mu$. So it holds for each chain with the same kernel and initial law, on any probability space.
 
 ::: check chk:kext-canonical
 1. For the canonical process of independent fair coins on $\mathbb{N}$, write $\{X_1 = X_2\}$ as a set of paths, and find its probability.

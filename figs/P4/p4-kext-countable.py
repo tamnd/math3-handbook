@@ -65,4 +65,5 @@ def countable(a, b):
     for q in T0:
         b.point((q, omega(q)), color="ink", r=1.2)
     b.label((1.0, omega(1.0)), r"\omega", pos="right", size="footnotesize", color="accent")
+    b.label((1.0, 2.0), r"\omega''", pos="right", size="footnotesize")
     b.caption = r"$\omega'' = \omega$ on $16$ points of $T_0$"

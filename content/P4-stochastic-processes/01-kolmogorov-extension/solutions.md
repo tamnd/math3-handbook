@@ -89,7 +89,7 @@ Suppose the set $A$ is in the σ-algebra, with the countable $T_0$ of @thm:kext-
 1. For $n = 0$ the value is $1$. After $n$ draws with $k$ red the urn holds $n + 2$ balls, $k + 1$ of them red. A red draw multiplies the probability by $\frac{k + 1}{n + 2}$ and gives $\frac{(k + 1)! \, (n - k)!}{(n + 2)!}$. A black draw multiplies it by $\frac{n - k + 1}{n + 2}$ and gives $\frac{k! \, (n + 1 - k)!}{(n + 2)!}$. The value depends on the order only through $k$, so the draws are exchangeable.
 2. There are $\binom{n}{k}$ orders, and $\binom{n}{k} \frac{k! \, (n - k)!}{(n + 1)!} = \frac{1}{n + 1}$.
 3. After $n$ draws the fraction is $R_n = \frac{1 + K_n}{n + 2}$ with $K_n$ uniform on $\{0, \ldots, n\}$. So $\mathbb{P}(R_n \le x) \to x$ for $x \in [0, 1]$. Almost sure convergence gives convergence in law, so the limit is uniform.
-4. The Go test gives the distance $0.0057$ for $10^4$ runs of $10^5$ draws. The distance of an empirical law of $N$ points from its law is of the order $1 / \sqrt{N}$, and $10^3$ draws add a bias of the order $10^{-3}$. So expect a distance about $\sqrt{10}$ times larger for $10^3$ runs.
+4. The Go test `TestPolya` with seed $1$ gives the distance $0.0353$ for $10^3$ runs of $10^3$ draws, and $0.0057$ for $10^4$ runs of $10^5$ draws. For $N$ independent uniform points the mean distance is close to $\sqrt{\pi / 2} \, \ln 2 / \sqrt{N}$, so both values have the typical size. The bias from stopping at $10^3$ draws is of the order $10^{-3}$, and it does not show.
 :::
 
 ::: solution exr:kext-not-measurable-sets
@@ -107,33 +107,33 @@ In each part, suppose the set $A$ is measurable, and take the countable $T_0$ of
 :::
 
 ::: solution exr:kext-ulam
-1. Let $F$ be closed and $G_n = \{x : d(x, F) < 1/n\}$. Each $G_n$ is open, and $G_n$ decreases to $F$ since $F$ is closed. By the continuity of $\mu$ from above, $\mu(G_n \setminus F) \to 0$.
-2. If $F \subseteq B \subseteq G$, then $G^c \subseteq B^c \subseteq F^c$, with $G^c$ closed, $F^c$ open and $F^c \setminus G^c = G \setminus F$. So $\mathcal{G}$ is closed under complements. Let $B = \bigcup_k B_k$ with $B_k \in \mathcal{G}$, and choose $F_k \subseteq B_k \subseteq G_k$ with $\mu(G_k \setminus F_k) < \varepsilon 2^{-k-1}$. Let $G = \bigcup_k G_k$, which is open. By continuity from below there is an $N$ with $\mu(\bigcup_k F_k \setminus F) < \varepsilon / 2$, where $F = F_1 \cup \cdots \cup F_N$ is closed. Then $F \subseteq B \subseteq G$ and $\mu(G \setminus F) \le \sum_k \mu(G_k \setminus F_k) + \frac{\varepsilon}{2} < \varepsilon$. So $\mathcal{G}$ is a σ-algebra that contains the closed sets, and $\mathcal{G}$ is the Borel σ-algebra.
-3. For $B \subseteq G$ with $\mu(G \setminus B) \le \mu(G \setminus F) < \varepsilon$ we get $\mu(G) < \mu(B) + \varepsilon$.
+1. If $B \cap V = B' \cap V$, then the Borel set $D = B \triangle B'$ misses $V$. So $V \subseteq [0, 1] \setminus D$ and $\lambda([0, 1] \setminus D) \ge \lambda^*(V) = 1$. So $\lambda(D) = 0$ and $\lambda(B) = \lambda(B')$. If the sets $B_k \cap V$ are disjoint, the same argument gives $\lambda(B_j \cap B_k) = 0$ for $j \ne k$. So $\lambda(\bigcup_k B_k) = \sum_k \lambda(B_k)$, and $\mu(V) = \lambda([0, 1]) = 1$.
+2. A compact $K \subseteq V$ is compact in $[0, 1]$, so it is Borel. The Borel set $[0, 1] \setminus K$ contains $[0, 1] \setminus V$, so $\lambda([0, 1] \setminus K) \ge 1$. So $\mu(K) = \lambda(K) = 0$, and no compact $K \subseteq V$ has $\mu(V \setminus K) < 1$.
+3. The first step gives a set $K_0$ that is closed in $V$ and totally bounded, with $\mu(V \setminus K_0) \le \varepsilon$. Since $V$ is not complete, @cor:cpt-closed-totally-bounded does not apply, and by part 2 such a $K_0$ is never compact. The second step, with the closed and the open sets, works in each metric space.
 :::
 
 ::: solution exr:kext-extension-from-it
 1. Let $Y = (Y_0, \ldots, Y_n)$, which has the law $\lambda_n$. By @thm:cexp-regular-exists, $Y_{n+1}$ has a regular conditional law $P_n$ given $Y$ (@def:cexp-regular), a kernel from $\mathbb{R}^{n+1}$ to $\mathbb{R}$. For Borel $A \subseteq \mathbb{R}^{n+1}$ and $B \subseteq \mathbb{R}$,
 $$ \lambda_{n+1}(A \times B) = \mathbb{E}[\mathbf{1}_A(Y) \, P_n(Y, B)] = \int_A P_n(x, B) \, \lambda_n(dx) . $$
 So $\lambda_{n+1}$ and the right side of @eq:kext-it-step agree on boxes. Both are probabilities, so they agree on $\mathcal{B}(\mathbb{R}^{n+2})$ by @thm:pspace-law-unique.
-2. Let $(\mu_J)$ be a projective family on the spaces $\mathbb{R}^J$, $J \subseteq \mathbb{N}$ finite, and $\lambda_n = \mu_{\{0, \ldots, n\}}$. By @eq:kext-remove, $\lambda_{n+1}(C \times \mathbb{R}) = \lambda_n(C)$. With $\mu = \lambda_0$ and the kernels of part 1, @thm:mkv-ionescu-tulcea gives a probability $\mathbb{P}$ on $\mathbb{R}^{\mathbb{N}}$. By @eq:kext-it-fdd and part 1, by induction, the law of $(X_0, \ldots, X_n)$ under $\mathbb{P}$ is $\lambda_n$. For a finite $J$ and $n \ge \max J$, $\mu_J$ is the image of $\lambda_n$ by @eq:kext-projective. So $\mathbb{P}$ has the images $\mu_J$.
+2. Let $(\mu_J)$ be a projective family on the spaces $\mathbb{R}^J$, $J \subseteq \mathbb{N}$ finite, and $\lambda_n = \mu_{\{0, \ldots, n\}}$. By @eq:kext-remove, $\lambda_{n+1}(C \times \mathbb{R}) = \lambda_n(C)$. With $\mu = \lambda_0$ and the kernels of part 1, @thm:mkv-ionescu-tulcea gives a probability $\mathbb{P}$ on $\mathbb{R}^{\mathbb{N}}$. By @eq:kext-it-fdd and part 1, by induction, the law of $(X_0, \ldots, X_n)$ under $\mathbb{P}$ is $\lambda_n$. For a finite $J$ and $n \ge \max J$, $\mu_J$ is the image of $\lambda_n$ by @eq:kext-projective. So $\mathbb{P}$ has the images $\mu_J$, and it is unique by @prop:kext-fdd-determine.
 :::
 
 ::: solution exr:kext-countable-functions
 1. For each rational $q$, $\{f < q\} \in \mathcal{E}^{\otimes T}$, so by @thm:kext-countable-coordinates it depends only on a countable $T_q$. Let $T_0 = \bigcup_q T_q$, which is countable. If $\omega$ and $\omega'$ agree on $T_0$, then $f(\omega) < q$ exactly when $f(\omega') < q$, for each rational $q$. So $f(\omega) = f(\omega')$.
-2. A continuous path on $[0, 1]$ has the same supremum over the rationals of $[0, 1]$, so $\sup_t X_t = \sup_q X_q$, a countable supremum of random variables. The map $\omega \mapsto \sup_q \omega(q)$ is measurable on $\mathbb{R}^{[0, 1]}$, and it differs from $\omega \mapsto \sup_t \omega(t)$ off the continuous paths. Here $X$ takes values only in continuous paths, where the two maps agree.
+2. A continuous path on $[0, 1]$ has the same supremum over the rationals of $[0, 1]$, so $\sup_t X_t = \sup_q X_q$, a countable supremum of random variables. The map $\omega \mapsto \sup_q \omega(q)$ is measurable on $\mathbb{R}^{[0, 1]}$, and it can differ from $\omega \mapsto \sup_t \omega(t)$ off the continuous paths. Here $X$ takes values only in continuous paths, where the two maps agree.
 :::
 
 ::: solution exr:kext-uncountable-coins
 1. Part 1 of @cor:kext-existence with $S = \{0, 1\}$ and $T = [0, 1]$.
-2. The paths $0$ and $\mathbf{1}_{\{s\}}$ with $s \notin T_0$ agree on each countable $T_0$, and only the second is in the set. So the set is not measurable, by @thm:kext-countable-coordinates. It contains $\bigcup_q \{\omega(q) = 1\}$ over the rationals $q$, which has the probability $1 - \lim_n 2^{-n} = 1$.
+2. For each countable $T_0$ choose $s \notin T_0$. The paths $0$ and $\mathbf{1}_{\{s\}}$ agree on $T_0$, and only the second is in the set. So the set is not measurable, by @thm:kext-countable-coordinates. It contains $\bigcup_q \{\omega(q) = 1\}$ over the rationals $q$, which has the probability $1 - \lim_n 2^{-n} = 1$.
 3. The map $(t, \omega) \mapsto (X_t(\omega) - \frac12)(X_s(\omega) - \frac12)$ is bounded and measurable on $A \times A \times \Omega$, so by Fubini's theorem
 $$ \mathbb{E}\Big[\Big(\int_A (X_t - \tfrac12) \, dt\Big)^2\Big] = \int_A \int_A \mathbb{E}\big[(X_s - \tfrac12)(X_t - \tfrac12)\big] \, ds \, dt . $$
 The integrand is $\frac14$ for $s = t$ and $0$ for $s \ne t$, by independence. The diagonal has the area $0$, so the value is $0$. So, almost surely, $\int_A (X_t - \frac12) \, dt = 0$ for all intervals $A$ with rational ends. The finite signed measure $(X_t(\omega) - \frac12) \, dt$ is then $0$ on a π-system that generates $\mathcal{B}[0, 1]$, so it is $0$, and $X_t(\omega) = \frac12$ for almost every $t$. But $X_t \in \{0, 1\}$.
 :::
 
 ::: solution exr:kext-doob1953
-The place in the book is for the reader to find. Note whether the state space is the line, a compact space or a general measurable space, and which condition plays the part of the compact sets of @lem:kext-ulam.
+Doob treats the Daniell-Kolmogorov theorem in Chapter I, and Section 1 of Chapter II builds a process from a consistent family of finite-dimensional laws. Section 2 of Chapter II meets the problem of @sec:kext-countable. Check there which state spaces he allows, and which condition plays the part of the compact sets of @lem:kext-ulam.
 
 1. If $B \cap A_n = B' \cap A_n$, then the Borel set $D = B \triangle B'$ misses $A_n$. So $A_n \subseteq D^c$ and $\lambda(D^c) \ge \lambda^*(A_n) = 1$, since $A_n \supseteq V_n$. So $\lambda(D) = 0$ and $\lambda(B) = \lambda(B')$. If the sets $B_k \cap A_n$ are disjoint, the same argument gives $\lambda(B_j \cap B_k) = 0$ for $j \ne k$. So $\lambda(\bigcup_k B_k) = \sum_k \lambda(B_k)$, and $P_n$ is countably additive.
 2. Since $A_n \subseteq A_k$ for $k \le n$, the diagonal map sends $A_n$ into $A_1 \times \cdots \times A_n$. Let $C = D \cap (A_1 \times \cdots \times A_n)$ with a Borel $D \subseteq [0, 1]^n$, and $D' = \{x : (x, \ldots, x) \in D\}$, a Borel set. Then $\mu_n(C) = P_n(D' \cap A_n) = \lambda(D')$, and $\mu_{n+1}(C \times A_{n+1}) = P_{n+1}(D' \cap A_{n+1}) = \lambda(D')$. So the $\mu_n$ are consistent.

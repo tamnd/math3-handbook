@@ -26,7 +26,7 @@ Fix a complete metric $d$ on $S$ and a dense sequence $(x_i)$. First we find a c
 $$ \mu\Big( \bigcup_{i \le k_n} \bar{B}(x_i, 1/n) \Big) > 1 - \varepsilon 2^{-n} . $$
 Let $K_0$ be the intersection over $n$ of these finite unions. It is closed, and for each $n$ finitely many balls of radius $1/n$ cover it, so it is totally bounded. Since $S$ is complete, $K_0$ is compact (@cor:cpt-closed-totally-bounded), and $\mu(S \setminus K_0) \le \sum_n \varepsilon 2^{-n} = \varepsilon$.
 
-Next, the Borel sets $B$ such that for each $\varepsilon > 0$ there are a closed $F$ and an open $G$ with $F \subseteq B \subseteq G$ and $\mu(G \setminus F) < \varepsilon$ form a σ-algebra that contains the closed sets (@exr:kext-ulam). So each Borel set $B$ has such an $F$. Then $K = F \cap K_0$ is compact, $K \subseteq B$, and $\mu(B \setminus K) \le \mu(B \setminus F) + \mu(S \setminus K_0) < 2 \varepsilon$.
+Next, let $\mathcal{G}$ be the family of Borel sets $B$ such that for each $\varepsilon > 0$ there are a closed $F$ and an open $G$ with $F \subseteq B \subseteq G$ and $\mu(G \setminus F) < \varepsilon$. A closed set $F$ is in $\mathcal{G}$, since the open sets $G_n = \{x : d(x, F) < 1/n\}$ decrease to $F$. If $F \subseteq B \subseteq G$, then $S \setminus G \subseteq S \setminus B \subseteq S \setminus F$, so $\mathcal{G}$ is closed under complements. Let $B_k \in \mathcal{G}$, with $F_k \subseteq B_k \subseteq G_k$ and $\mu(G_k \setminus F_k) < \varepsilon 2^{-k-1}$, and let $G = \bigcup_k G_k$. For a large $N$ the closed set $F = F_1 \cup \cdots \cup F_N$ has $\mu(G \setminus F) < \varepsilon$. So $\mathcal{G}$ is a σ-algebra that contains the closed sets, and it is the Borel σ-algebra. Then for a Borel set $B$ take such an $F$. The set $K = F \cap K_0$ is compact, $K \subseteq B$, and $\mu(B \setminus K) \le \mu(B \setminus F) + \mu(S \setminus K_0) < 2 \varepsilon$.
 :::
 
 For a finite $J$, the product $S^J$ is again Polish, with the metric $\max_{t \in J} d(x_t, y_t)$. So Ulam's lemma applies to each $\mu_J$. The second lemma says that cylinders with compact bases cannot shrink to the empty set while each finite part is nonempty.
@@ -56,10 +56,10 @@ So $\mu_0(D_n) > \varepsilon / 2$, and $D_n$ is nonempty. By @lem:kext-compact-c
 
 *Step 3: countable additivity.* Let $A \in \mathcal{A}$ be the disjoint union of $A_1, A_2, \ldots \in \mathcal{A}$. The sets $R_n = A \setminus (A_1 \cup \cdots \cup A_n)$ are in $\mathcal{A}$, and they decrease to the empty set. By Step 2, $\mu_0(R_n) \to 0$. By additivity, $\mu_0(A) - \sum_{j \le n} \mu_0(A_j) = \mu_0(R_n)$, so $\mu_0(A) = \sum_j \mu_0(A_j)$. So $\mu_0$ is a premeasure.
 
-*Step 4: extension and uniqueness.* By @thm:omeas-extension, which rests on Carathéodory's theorem (@thm:omeas-caratheodory), $\mu_0$ extends to a measure $\mu$ on $\sigma(\mathcal{A})$. This σ-algebra is $\mathcal{B}(S)^{\otimes T}$ by @prop:kext-cylinder-product. Then $\mu(S^T) = 1$, and @eq:kext-extension is @eq:kext-mu0. Two probabilities with @eq:kext-extension agree on the algebra $\mathcal{A}$, so they are equal by @thm:pspace-law-unique.
+*Step 4: extension and uniqueness.* By @thm:omeas-extension, $\mu_0$ extends to a measure $\mu$ on $\sigma(\mathcal{A})$. This σ-algebra is $\mathcal{B}(S)^{\otimes T}$ by @prop:kext-cylinder-product. Then $\mu(S^T) = 1$, and @eq:kext-extension is @eq:kext-mu0. Two probabilities with @eq:kext-extension agree on the algebra $\mathcal{A}$, so they are equal by @thm:pspace-law-unique.
 :::
 
-The topology enters only through @lem:kext-ulam. So the proof works for each measurable space $E$ in which the laws $\mu_J$ are carried by compact sets of a Hausdorff topology in this way. Without such a condition the theorem can fail (@exr:kext-doob1953). When the laws come from kernels, the Ionescu-Tulcea theorem needs no topology at all (@sec:kext-ionescu).
+The topology enters only through the two lemmas. Without some condition on the state space the theorem can fail (@exr:kext-doob1953). When the laws come from kernels, the Ionescu-Tulcea theorem needs no topology at all (@sec:kext-ionescu).
 
 ::: check chk:kext-extension
 1. For a finite set $S$ with the discrete metric, which subsets of $S^J$ are compact? What does Ulam's lemma say then?

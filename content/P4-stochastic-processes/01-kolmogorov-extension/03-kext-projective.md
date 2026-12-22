@@ -2,7 +2,7 @@
 title: Projective families
 ---
 
-Let $X$ be a process with the finite-dimensional distributions $\mu_J$. For finite sets $I \subseteq J$, the identity $\pi_I = \pi_{JI} \circ \pi_J$ of @eq:kext-proj-compose gives $\mu_X \circ \pi_I^{-1} = (\mu_X \circ \pi_J^{-1}) \circ \pi_{JI}^{-1}$. So the law on $E^I$ is the image of the law on $E^J$ when we forget the times of $J \setminus I$. @fig:kext-projection shows this for three times.
+Let $X$ be a process with the finite-dimensional distributions $\mu_J$. For finite sets $I \subseteq J$, @eq:kext-proj-compose gives $\mu_X \circ \pi_I^{-1} = (\mu_X \circ \pi_J^{-1}) \circ \pi_{JI}^{-1}$. So the law on $E^I$ is the image of the law on $E^J$ when we forget the times of $J \setminus I$. @fig:kext-projection shows this for three times.
 
 ::: figure fig:kext-projection {fig=p4-kext-projection width=1.0 panels=2}
 The map $\pi_{JI}$ for $J = \{t_1, t_2, t_3\}$ and $I = \{t_1, t_3\}$. (a) A path $\omega$, its values at the three times, and the two values that $\pi_{JI}$ keeps. (b) The maps $\pi_J$, $\pi_I$ and $\pi_{JI}$, with $\pi_I = \pi_{JI} \circ \pi_J$.
@@ -106,15 +106,15 @@ func GaussianSample(rng *rand.Rand, L [][]float64) []float64 {
 ```
 :::
 
-For $\min(s, t)$ at the times $1, 2, 3$ the factor $L$ has the rows $(1)$, $(1, 1)$ and $(1, 1, 1)$. So $LZ = (Z_1, Z_1 + Z_2, Z_1 + Z_2 + Z_3)$ is the Gaussian walk of the opening. At the times $k / 1000$ each entry of $L$ on or below the diagonal is $\sqrt{1/1000}$, and $LZ$ is a walk with the steps $\mathcal{N}(0, \frac{1}{1000})$.
+For $\min(s, t)$ at the times $1, 2, 3$ the factor $L$ has the rows $(1)$, $(1, 1)$ and $(1, 1, 1)$. So $LZ = (Z_1, Z_1 + Z_2, Z_1 + Z_2 + Z_3)$ is the Gaussian walk of the opening.
 
 ::: example ex:kext-markov-family (Markov families)
 Let $P$ be a Markov kernel on $E$ (@def:mkv-kernel) and $\mu$ a law on $E$. For times $0 \le t_1 < \cdots < t_k$ in $\mathbb{N}$ put
 $$ \nu_{t_1 \ldots t_k}(B_1 \times \cdots \times B_k) = \int_{B_1} \mu P^{t_1}(dx_1) \int_{B_2} P^{t_2 - t_1}(x_1, dx_2) \cdots \int_{B_k} P^{t_k - t_{k-1}}(x_{k-1}, dx_k) , $$ {#eq:kext-markov-fdd}
-and define the other orders by @eq:kext-permute. Removing the last time uses $P^{t_k - t_{k-1}}(x, E) = 1$. Removing an inner time $t_i$ uses the composition $P^{t_i - t_{i-1}} P^{t_{i+1} - t_i} = P^{t_{i+1} - t_{i-1}}$ of @prop:mkv-kernel-compose. Removing the first time uses $(\mu P^{t_1}) P^{t_2 - t_1} = \mu P^{t_2}$. So the family is projective. P3 checked the case of the times $1, \ldots, n$ (@ex:indep-markov-consistent).
+and define the other orders by @eq:kext-permute. The formula gives values on boxes. Step 1 of the proof in @sec:kext-ionescu, with $\mu P^{t_1}$ and the kernels $P^{t_{i+1} - t_i}$, gives one law with these values, and the boxes fix it. Removing the last time uses $P^{t_k - t_{k-1}}(x, E) = 1$. Removing an inner time $t_i$ uses the composition $P^{t_i - t_{i-1}} P^{t_{i+1} - t_i} = P^{t_{i+1} - t_{i-1}}$ of @prop:mkv-kernel-compose. Removing the first time uses $(\mu P^{t_1}) P^{t_2 - t_1} = \mu P^{t_2}$. So the family is projective. P3 checked the case of the times $1, \ldots, n$ (@ex:indep-markov-consistent).
 :::
 
-The Go function `MarkovFamily` computes these laws on a finite set, and `Inconsistency` tests the two conditions. It compares each removal of one time and each swap of two neighbours.
+The Go function `MarkovFamily` computes these laws on a finite set, and `Inconsistency` tests the two conditions.
 
 ::: algorithm alg:kext-consistency (Testing a family on a finite set for consistency)
 ```go file=examples/P4/projective/projective.go region=consistency
