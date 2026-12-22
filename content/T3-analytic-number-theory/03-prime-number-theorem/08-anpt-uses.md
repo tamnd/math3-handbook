@@ -2,7 +2,7 @@
 title: First uses
 ---
 
-An asymptotic formula for $\pi(x)$ answers questions that the bounds of Chebyshev leave open. We look at four of them.
+An asymptotic formula for $\pi(x)$ answers questions that the bounds of Chebyshev leave open.
 
 ## Primes in short intervals
 
@@ -23,23 +23,23 @@ So there is a number $x_0(\varepsilon)$ such that for every $x \ge x_0(\varepsil
 Since $\log((1 + \varepsilon)x) \sim \log x$, @thm:anpt-prime-number gives $\pi((1 + \varepsilon)x) \cdot \frac{\log x}{x} \to 1 + \varepsilon$. Subtract $\pi(x) \cdot \frac{\log x}{x} \to 1$.
 :::
 
-In particular $\frac{p_{n + 1}}{p_n} \to 1$. The case $\varepsilon = 1$ says that $(x, 2x]$ has about as many primes as $(0, x]$, although the density decreases. For $x = 10^6$ the numbers are 70 435 and 78 498, and the quotient $0.897$ tends to 1 slowly.
+In particular $\frac{p_{n + 1}}{p_n} \to 1$.
 
 ::: pitfall pit:anpt-short
-In the corollary $\varepsilon$ is fixed while $x \to \infty$. The theorem says nothing about the interval $(x, x + \sqrt x]$. The error in $\pi(x) \sim \frac{x}{\log x}$ is $o\big( \frac{x}{\log x} \big)$, and this can be much larger than the number of primes in so short an interval.
+In the corollary $\varepsilon$ is fixed while $x \to \infty$. The theorem says nothing about the interval $(x, x + \sqrt x]$, because its error $o\big( \frac{x}{\log x} \big)$ can be larger than the number of primes in it.
 :::
 
 ## The least common multiple
 
 By T1 (@exr:cheb-lcm) $\psi(n) = \log \operatorname{lcm}(1, 2, \dots, n)$. So $\psi(n) \sim n$ says that
 $$ \operatorname{lcm}(1, 2, \dots, n) = e^{n + o(n)} , \qquad \sqrt[n]{\operatorname{lcm}(1, 2, \dots, n)} \to e . $$ {#eq:anpt-lcm}
-The number $e$ is a limit of roots of integers that know only divisibility. For $n = 100$ the multiple has 41 digits, and its 100th root is $e^{0.940453} = 2.561$. For $n = 10^6$ the root is $e^{0.99958660} = 2.7172$. The prime number theorem is equivalent to this limit, by @prop:anpt-equivalents.
+For $n = 100$ the multiple has 41 digits, and its 100th root is $e^{0.940453} = 2.561$. For $n = 10^6$ the root is $e^{0.99958660} = 2.7172$. The prime number theorem is equivalent to this limit, by @prop:anpt-equivalents.
 
 ## Gaps between primes
 
 How far is it from one prime to the next? The mean of the first $N$ gaps is
 $$ \frac1N \sum_{n = 1}^N (p_{n + 1} - p_n) = \frac{p_{N + 1} - 2}{N} \sim \log N , $$ {#eq:anpt-gaps}
-since $p_{N + 1} \sim N \log N$. For $N = 78\,498$ the prime $p_{N + 1}$ is $1\,000\,003$, and the mean gap is $12.739$. Single gaps are far from the mean. Between $492\,113$ and the next prime there is a gap of 114, the largest one for the primes below $10^6$. And the gap 2 still occurs near $10^6$, as with $999\,959$ and $999\,961$. The theorem gives the mean and does not control one gap, beyond $p_{n + 1} - p_n = o(p_n)$.
+since $p_{N + 1} \sim N \log N$. For $N = 78\,498$ the prime $p_{N + 1}$ is $1\,000\,003$, and the mean gap is $12.739$. Single gaps are far from the mean. Between $492\,113$ and the next prime there is a gap of 114, the largest one for the primes below $10^6$. And the gap 2 still occurs near $10^6$, as with $999\,959$ and $999\,961$.
 
 ## Products of two primes
 

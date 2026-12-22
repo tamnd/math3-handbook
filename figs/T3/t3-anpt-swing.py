@@ -33,7 +33,7 @@ for n in range(1, N + 1):
 PSI.append((4, psi / N))
 assert abs(psi - 10013.3967) < 1e-3
 assert max(abs(v - 1) for x, v in PSI if x > 3) < 0.03
-SHOWN = [p for i, p in enumerate(PSI) if p[0] < 2 or i % 12 == 0 or i == len(PSI) - 1]
+SHOWN = [p for i, p in enumerate(PSI) if p[0] < 2.6 or i % 11 == 0 or i == len(PSI) - 1]
 ALT = ("Two curves against x on a logarithmic axis from 1 to ten thousand. The accent curve is a wave around the height "
        "1 between 0.61 and 1.39, and its swing is as large at the right end as at the left. The thin curve is psi of x "
        "over x. It is rough at first and then stays close to 1.")

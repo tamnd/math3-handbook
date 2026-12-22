@@ -2,7 +2,7 @@
 title: A Tauberian theorem and the proof
 ---
 
-We know the function $-\frac{\zeta'(s)}{\zeta(s)}$ near every point of the line $\sigma = 1$, and we want the sums $\psi(x)$. To go from a sequence to its function is easy: an average of the sums does it. The way back is harder, and a theorem that goes back is called a Tauberian theorem.
+We know the function $-\frac{\zeta'(s)}{\zeta(s)}$ near every point of the line $\sigma = 1$, and we want the sums $\psi(x)$. A theorem that goes back from a function to its coefficients is called a Tauberian theorem.
 
 A small example shows the difficulty. Let $f(t) = \cos t$ for $t \ge 0$. For $\operatorname{Re} z > 0$ we have $\int_0^\infty f(t) e^{-zt}\, dt = \frac{z}{z^2 + 1}$, and this has the value 0 at $z = 0$. But the integral $\int_0^T \cos t\, dt = \sin T$ has no limit. The function knows this: it has poles at $\pm i$ on the line $\operatorname{Re} z = 0$. Newman's theorem says that without such singular points the integral converges.
 
@@ -83,11 +83,7 @@ The $n$th prime is $p_n \sim n \log n$ for $n \to \infty$.
 Take $a_n = \Lambda(n) \ge 0$ in @thm:anpt-tauberian. The sums are $\psi(x)$, and $\psi(x) \le 4x$ by @eq:anpt-psi-bound, a result of the bounds of Chebyshev (@thm:cheb-bounds). The function is $F(s) = -\frac{\zeta'(s)}{\zeta(s)}$. By @lem:anpt-log-derivative the function $F(s) - \frac{1}{s - 1}$ is holomorphic on an open set that contains all $s$ with $\sigma \ge 1$. So $c = 1$ and $\psi(x) \sim x$. The other statements follow by @prop:anpt-equivalents and @prop:anpt-li-expansion.
 :::
 
-Look back at what the proof needed. The number 1 in $\psi(x) \sim x$ is the residue of $\zeta(s)$ at its pole. Chebyshev's bound makes $f$ bounded. The line without zeros gives the set $U$. The sign $\Lambda(n) \ge 0$ turns the integral into a limit. The proof gives no error term: at $10^6$ the difference is $\psi(x) - x = -413.40$, and the theorem says only that it is $o(x)$.
-
-::: example ex:anpt-squarefree (Squarefree numbers once more)
-Let $a_n = \mu(n)^2$. The sums are at most $x$, and the series is $\frac{\zeta(s)}{\zeta(2s)}$. For $\sigma > \frac12$ we have $\zeta(2s) \ne 0$ by the Euler product. So the only singular point with $\sigma > \frac12$ is $s = 1$, and $c = \frac{1}{\zeta(2)} = \frac{6}{\pi^2}$. The theorem gives $\sum_{n \le x} \mu(n)^2 \sim \frac{6}{\pi^2} x$. In Chapter 1 the elementary method gave more, the error $O(\sqrt x)$ (@cor:ands-squarefree). A contour that comes only up to the line cannot see this error.
-:::
+The number 1 in $\psi(x) \sim x$ is the residue of $\zeta(s)$ at its pole. The proof gives no error term: at $10^6$ the difference is $\psi(x) - x = -413.40$, and the theorem says only that it is $o(x)$.
 
 ::: check chk:anpt-tauberian
 1. For which step of the proof of @thm:anpt-newman is the factor $1 + \frac{z^2}{R^2}$ needed? Which bound do you get on $C_+$ without it?

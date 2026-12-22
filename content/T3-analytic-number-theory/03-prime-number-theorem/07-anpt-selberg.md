@@ -11,12 +11,10 @@ Give each prime $p$ the weight $\log^2 p$, and give each product $pq$ of two pri
 | $x$ | $\sum_{p \le x} \log^2 p$ | $\sum_{pq \le x} \log p \log q$ | sum | $2x \log x$ | $\frac1x \cdot$ difference |
 | --- | --- | --- | --- | --- | --- |
 | $10^2$ | 309.1 | 177.3 | 486.4 | 921.0 | $-4.3466$ |
-| $10^3$ | 5 687.0 | 3 552.4 | 9 239.4 | 13 815.5 | $-4.5761$ |
 | $10^4$ | 81 399.4 | 56 378.0 | 137 777.4 | 184 206.8 | $-4.6429$ |
-| $10^5$ | 1 048 435.9 | 788 240.5 | 1 836 676.3 | 2 302 585.1 | $-4.6591$ |
 | $10^6$ | 12 796 869.5 | 10 168 349.2 | 22 965 218.7 | 27 631 021.1 | $-4.6658$ |
 
-The last column stays bounded. So the sum is $2x \log x$ with an error of the size $x$, and this is a sharper statement than $\psi(x) \sim x$: the main term is larger than the error by a factor $\log x$, and we do not need to know how the primes are spread.
+The last column stays bounded. So the sum is $2x \log x$ with an error of the size $x$.
 
 ::: figure fig:anpt-selberg {fig=t3-anpt-selberg width=1}
 Left: the weight $\log^2 p$ at each prime (solid bars) and the weight at each product of two primes (dashed bars with a dot), for $n \le 60$. Right: the sum of the weights up to $x$, divided by $x$. The thick curve is the sum of all weights, the thin one belongs to the primes and the dotted one to the products. The dashed line is $2 \log x$.
@@ -52,7 +50,7 @@ $$ 2 \sum_p \sum_{j \ge 2} \log p\; \psi\Big( \frac{x}{p^j} \Big) \le 8x \sum_p 
 What is left is @eq:anpt-selberg.
 :::
 
-The pairs with $p = q$ play no role: they add at most $\pi(\sqrt x) \log^2 \sqrt x = O(\sqrt x \log x)$. But a pair $(p, q)$ with $p \ne q$ must count twice, and without this the main term changes.
+The pairs with $p = q$ add only $O(\sqrt x \log x)$. But a pair with $p \ne q$ must count twice, or the main term changes.
 
 ::: remark rem:anpt-selberg-series
 Why is this formula easy and $\psi(x) \sim x$ hard? The Dirichlet series of $\Lambda_2$ is $\frac{\zeta''(s)}{\zeta(s)}$. At $s = 1$ it has a double pole, and this gives $2x \log x$. A simple zero of $\zeta(s)$ on the line $\sigma = 1$ would give only a simple pole, so a term of the size $x$. The formula has room for such a term in its error, and so its proof does not need to know that there is no zero.
@@ -76,7 +74,7 @@ For the other direction let $\theta(y) \le (\beta + \varepsilon) y$ for $y \ge X
 
 If the limit exists, it is 1, as we know. But the proposition does not say that $\alpha = \beta$. This last step is the hard one, and it needs more than the symmetry. In the introduction of his paper Selberg tells how it was found. Erdős proved with the formula that for each $\delta > 0$ and large $x$ there are more than $K(\delta) \frac{x}{\log x}$ primes between $x$ and $x + \delta x$. With this result Selberg deduced $\alpha = \beta$. So the first proof used the work of both. The paper then gives a second way, which does not use the result of Erdős.
 
-The second way works with $R(x) = \theta(x) - x$. From @eq:anpt-selberg-theta Selberg gets that $\lvert R(x) \rvert$ is at most a mean of the values $\lvert R(\frac xn) \rvert\, \frac nx \cdot x$ over all $n \le x$, up to a small error. The mean has the weights $\frac{1}{n \log x}$. Then he shows that $R$ is small on many intervals: $\frac{R(x)}{x}$ changes slowly, and its integral is bounded, so it cannot stay away from 0 with one sign. This makes the mean smaller than the largest value. If $\limsup \frac{\lvert R(x) \rvert}{x}$ were positive, then it would be smaller than itself. In @exr:anpt-elementary you do this in full, for $\psi$ in place of $\theta$.
+The second way works with $R(x) = \theta(x) - x$. The formula bounds $\frac{\lvert R(x) \rvert}{x}$ by a mean of the values $\big\lvert \frac nx R(\frac xn) \big\rvert$ with the weights $\frac{1}{n \log x}$, up to a small error. The function $\frac{R(x)}{x}$ changes slowly, and its integrals with $\frac{dx}{x}$ are bounded. So it cannot stay away from 0 with one sign, and the mean is smaller than the largest value. If $\limsup \frac{\lvert R(x) \rvert}{x}$ were positive, then it would be smaller than itself. In @exr:anpt-elementary you do this in full, for $\psi$ in place of $\theta$.
 
 ::: check chk:anpt-selberg
 1. Compute $\Lambda_2(n)$ for $n = 1, 2, 4, 6, 30$, and check @eq:anpt-lambda-two for $n = 6$.

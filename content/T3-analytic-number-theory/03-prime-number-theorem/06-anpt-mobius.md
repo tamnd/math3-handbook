@@ -40,7 +40,7 @@ Now the value. We know that the series $\sum \mu(n) n^{-s}$ converges at $s = 1$
 :::
 
 ::: pitfall pit:anpt-abel
-In (b) and (c) the order is important. From $\frac{1}{\zeta(s)} \to 0$ for $s \to 1$ alone you cannot conclude that $\sum \frac{\mu(n)}{n}$ converges. For $a_n = (-1)^{n + 1}$ the function $\sum a_n n^{-s}$ tends to $\frac12$ for $s \to 0$, but the series $1 - 1 + 1 - \cdots$ diverges. The value of the function gives the sum only after you know that the series converges.
+In (b) and (c) the order is important. The limit $\frac{1}{\zeta(s)} \to 0$ for $s \to 1$ does not show that $\sum \frac{\mu(n)}{n}$ converges. For $a_n = (-1)^{n + 1}$ the function $\sum a_n n^{-s}$ tends to $\frac12$ for $s \to 0$, but the series $1 - 1 + 1 - \cdots$ diverges. The value of the function gives the sum only after you know that the series converges.
 :::
 
 ## The way back
@@ -61,7 +61,7 @@ where $\varepsilon(1) = 1$ and $\varepsilon(n) = 0$ for $n > 1$. It holds becaus
 The Mertens function $M(x)$ for $x \le 10^6$, and the curves $\sqrt x$ and $-\sqrt x$ (dashed). In this range $\lvert M(x) \rvert < \sqrt x$ for all $x > 1$.
 :::
 
-The theorem says that $M(x) = o(x)$. @fig:anpt-mobius shows much more: $M(x)$ stays between $-\sqrt x$ and $\sqrt x$, and the largest value of $\lvert M(x) \rvert$ up to $10^6$ is 368, far below 1000. What can we conclude? A bound $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ for every $\varepsilon > 0$ would show that the integral $\frac{1}{\zeta(s)} = s \int_1^\infty M(x)\, x^{-s - 1}\, dx$ converges for $\sigma > \frac12$. Then $\zeta(s)$ would have no zero there. This is the Riemann hypothesis, and nobody has a proof. Chapter 12 comes back to $M(x)$, and it shows that a table up to $10^6$ is weak evidence.
+@fig:anpt-mobius shows much more than $M(x) = o(x)$. What can we conclude? A bound $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ for every $\varepsilon > 0$ would show that the integral $\frac{1}{\zeta(s)} = s \int_1^\infty M(x)\, x^{-s - 1}\, dx$ converges for $\sigma > \frac12$. Then $\zeta(s)$ would have no zero there. This is the Riemann hypothesis, and nobody has a proof. Chapter 12 comes back to $M(x)$, and it shows that a table up to $10^6$ is weak evidence.
 
 ::: check chk:anpt-mobius
 1. Compute $M(10)$ and $\sum_{n \le 10} \frac{\mu(n)}{n}$ by hand.

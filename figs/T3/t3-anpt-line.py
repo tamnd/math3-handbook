@@ -34,7 +34,7 @@ def line(c):
     c.region([(left(t), t) for t in ts] + [(2, T), (2, -T)], k=0.88)
     c.region([(1, -T), (2, -T), (2, T), (1, T)], k=0.68)
     c.axes(0, 2, -T, T, xlabel=r"\sigma", ylabel="t", xticks=[0.5, 1, 2], xticklabels=[r"\frac12", "", "2"],
-           yticks=[-20, -10, 10, 20], over=0.1, zero="")
+           yticks=[-20, -10, 10, 20], over=0.25, zero="")
     c.segment((1, -T), (1, T), width=1.3, color="accent")
     c.curve([(left(t), t) for t in ts], color="muted", dash="dashed", width=0.7)
     cross(c, 1, 0)

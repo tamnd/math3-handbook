@@ -20,7 +20,7 @@ Let $g(s) = (s - 1)\, \zeta(s) = 1 + (s - 1)\, h(s)$. This is holomorphic for $\
 On $U$ the function $\frac{g'(s)}{g(s)}$ is holomorphic, and for $s \ne 1$ it is $\frac{1}{s - 1} + \frac{\zeta'(s)}{\zeta(s)}$. At $s = 1$ it is $g'(1) = h(1) = \gamma$. The last claim follows, since $-\frac{\zeta'(s)}{\zeta(s)} - \zeta(s) = -\frac{g'(s)}{g(s)} - h(s)$.
 :::
 
-The proof gives no width for the part of $U$ to the left of the line. As $\lvert t \rvert$ grows, zeros of $\zeta(s)$ could come nearer and nearer to the line. @fig:anpt-line shows what we know. The first zeros lie at $\frac12 \pm 14.13i$, $\frac12 \pm 21.02i$ and $\frac12 \pm 25.01i$, far from the line, but the lemma does not say so for all zeros. Chapter 6 gives a width that depends on $t$, and this turns into an error term for $\psi(x)$.
+The proof gives no width for the part of $U$ to the left of the line. As $\lvert t \rvert$ grows, zeros of $\zeta(s)$ could come nearer and nearer to the line, as in @fig:anpt-line. Chapter 6 gives a width that depends on $t$, and this turns into an error term for $\psi(x)$.
 
 ::: figure fig:anpt-line {fig=t3-anpt-line width=0.66}
 The function $\frac{\zeta'(s)}{\zeta(s)}$ has its poles at the crosses. For $\sigma > 1$ (dark) the series gives it. The lemma continues it across the line $\sigma = 1$ (thick) to an open set (light), whose left border (dashed) is only a sketch. The cross on the line is the pole at $s = 1$, and the other crosses are zeros of $\zeta(s)$.
@@ -55,7 +55,7 @@ The function of @eq:anpt-swing for $\tau = 5$ (thick) and the true $\frac{\psi(x
 :::
 
 ::: remark rem:anpt-why-no-zero
-There is a quick way to feel why the zeros are not there. The derivative of $x - \frac{x^{1 + i\tau}}{1 + i\tau} - \frac{x^{1 - i\tau}}{1 - i\tau}$ is $1 - 2\cos(\tau \log x)$. This would be the density of the weights $\Lambda(n)$ near $x$. It is $-1$ at the points with $\tau \log x = 2\pi k$, but the weights are $\ge 0$. This is not a proof, because a sum is not a density. The proof of @thm:gz-no-zeros-line makes it exact with the inequality $3 + 4 \cos \alpha + \cos 2\alpha \ge 0$.
+The derivative of $x - \frac{x^{1 + i\tau}}{1 + i\tau} - \frac{x^{1 - i\tau}}{1 - i\tau}$ is $1 - 2\cos(\tau \log x)$. This would be the density of the weights $\Lambda(n)$ near $x$. It is $-1$ at the points with $\tau \log x = 2\pi k$, but the weights are $\ge 0$. This is not a proof, because a sum is not a density, but it shows why the sign matters.
 :::
 
 ::: check chk:anpt-line

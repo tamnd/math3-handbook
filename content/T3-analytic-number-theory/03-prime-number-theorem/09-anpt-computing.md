@@ -2,7 +2,7 @@
 title: Computing π(x)
 ---
 
-To find $\pi(10^{10})$ you could sieve all numbers up to $10^{10}$. But we want only the number of primes, not the list of them. Legendre found a formula that counts without a list. With one idea from the theory of programs it needs only about $x^{3/4}$ steps.
+To find $\pi(10^{10})$ you could sieve all numbers up to $10^{10}$. But we want only the number of primes, not the list of them. Legendre found a formula that counts without a list. With one table it needs only about $x^{3/4}$ steps.
 
 ## The formula of Legendre
 
@@ -13,19 +13,6 @@ If $a = \pi(\sqrt x)$, then the numbers that remain up to $x$ are 1 and the prim
 ::: figure fig:anpt-legendre {fig=t3-anpt-legendre width=1}
 Legendre's recursion for $\phi(100, 4)$. A solid branch keeps the number. A dashed branch divides it by the prime of the level, without the remainder, and changes the sign. The numbers at the bottom, with their signs, have the sum 22.
 :::
-
-```go file=examples/T3/pnt/count.go region=phi
-// Phi returns how many of the numbers 1..v have no divisor in the list
-// primes. This is the recursion of Legendre: remove the last prime p of the
-// list, and then take away the multiples of p.
-func Phi(v int, primes []int) int {
-    if len(primes) == 0 || v == 0 {
-        return v
-    }
-    last := len(primes) - 1
-    return Phi(v, primes[:last]) - Phi(v/primes[last], primes[:last])
-}
-```
 
 The tree has up to $2^a$ leaves, and for $x = 10^6$ we have $a = 168$. But look at the numbers in it. Each one is $\big\lfloor \frac xk \big\rfloor$ for some $k$, since $\big\lfloor \frac{\lfloor x/k \rfloor}{p} \big\rfloor = \big\lfloor \frac{x}{kp} \big\rfloor$. There are at most $2 \sqrt x$ different numbers of this form: $\sqrt x$ of them have $k \le \sqrt x$, and the others are smaller than $\sqrt x$. So we go through the tree level by level and keep one table entry for each of these numbers.
 
@@ -78,13 +65,11 @@ func PrimeCount(x int) (count, steps int) {
 ```
 
 ::: proposition prop:anpt-count-cost (The cost of the count)
-For $x \ge 16$ the algorithm does $O\big( \frac{x^{3/4}}{\log x} \big)$ subtractions in step 2, and it keeps $O(\sqrt x)$ numbers.
+The algorithm does $O(x^{3/4})$ subtractions, and it keeps $O(\sqrt x)$ numbers.
 :::
 
 ::: proof
-The set $V$ has at most $2 \sqrt x$ elements. For a prime $p \le x^{1/4}$ we count all of them. By @thm:cheb-bounds these primes give at most $2 \sqrt x \cdot \pi(x^{1/4}) = O\big( \frac{x^{3/4}}{\log x} \big)$ steps. For $p > x^{1/4}$ a value $v = \lfloor \frac xk \rfloor \ge p^2$ has $k \le \frac{x}{p^2}$, so there are at most $\frac{x}{p^2}$ steps. With $y = x^{1/4}$ partial summation gives
-$$ \sum_{p > y} \frac{1}{p^2} \le \int_y^\infty \frac{2\, \pi(t)}{t^3}\, dt \le \int_y^\infty \frac{8\, dt}{t^2 \log t} \le \frac{8}{y \log y} . $$
-So these primes give at most $\frac{8x}{x^{1/4} \log x^{1/4}} = O\big( \frac{x^{3/4}}{\log x} \big)$ steps.
+The set $V$ has at most $2 \sqrt x$ elements. So the primes $p \le x^{1/4}$ give at most $2 x^{3/4}$ steps together. For $p > x^{1/4}$ a value $v = \lfloor \frac xk \rfloor \ge p^2$ has $k \le \frac{x}{p^2}$, so there are at most $\frac{x}{p^2}$ steps. The sum of $\frac{1}{n^2}$ over $n > y$ is at most $\frac{1}{\lfloor y \rfloor} \le \frac2y$. So these primes give at most $2x^{3/4}$ steps.
 :::
 
 ## The logarithmic integral by a series

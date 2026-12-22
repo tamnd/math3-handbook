@@ -26,12 +26,15 @@ ALT = ("Three curves against x on a logarithmic axis from one hundred to ten to 
 
 @figure("t3-anpt-li", size=(FULL * 0.85, 2.2), aspect="auto", alt=ALT)
 def expansion(c):
-    c.axes(2, 12, 0.7, 1.02, xlabel="x", ylabel="", xticks=range(2, 13, 2), origin=(2, 0.7), over=0.2, zero="",
-           xticklabels=[f"10^{{{k}}}" for k in range(2, 13, 2)], yticks=[0.8, 0.9, 1])
-    c.segment((2, 1), (12, 1), color="muted", width=0.6)
-    c.curve(Q[1], width=1.0)
-    c.curve(Q[2], color="ink", dash="dashed", width=0.8)
-    c.curve(Q[3], color="ink", dash="dotted", width=1.0)
-    c.text((5.3, 0.915), "one term", pos="below right", size="footnotesize")
-    c.text((3.6, 0.958), "two", pos="below right", size="footnotesize")
-    c.text((2.5, 0.985), "three", pos="above right", size="footnotesize")
+    def up(pts):
+        return [(x, 20 * (y - 0.7)) for x, y in pts]
+
+    c.axes(2, 12, 0, 6.6, xlabel="x", ylabel="", xticks=range(2, 13, 2), origin=(2, 0), over=0.25, zero="",
+           xticklabels=[f"10^{{{k}}}" for k in range(2, 13, 2)], yticks=[2, 4, 6], yticklabels=["0.8", "0.9", "1"])
+    c.segment((2, 6), (12, 6), color="muted", width=0.6)
+    c.curve(up(Q[1]), width=1.0)
+    c.curve(up(Q[2]), color="ink", dash="dashed", width=0.8)
+    c.curve(up(Q[3]), color="ink", dash="dotted", width=1.0)
+    c.text((5.3, 4.3), "one term", pos="below right", size="footnotesize")
+    c.text((3.7, 5.1), "two", pos="below right", size="footnotesize")
+    c.text((2.6, 6.0), "three", pos="above right", size="footnotesize")

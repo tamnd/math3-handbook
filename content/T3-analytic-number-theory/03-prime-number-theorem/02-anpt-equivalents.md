@@ -2,7 +2,7 @@
 title: One theorem in many forms
 ---
 
-The function $\pi(x)$ counts each prime with the weight 1. The function $\psi(x) = \sum_{n \le x} \Lambda(n)$ counts the powers of $p$ with the weight $\log p$. The second looks less natural, but its main term is $x$, and its Dirichlet series is $-\frac{\zeta'(s)}{\zeta(s)}$. So we prove the theorem for $\psi$ and carry it over.
+The function $\pi(x)$ counts each prime with the weight 1. The function $\psi(x) = \sum_{n \le x} \Lambda(n)$ counts the powers of $p$ with the weight $\log p$. Its main term is $x$, and its Dirichlet series is $-\frac{\zeta'(s)}{\zeta(s)}$. So we prove the theorem for $\psi$ and carry it over.
 
 ## Four statements
 
@@ -54,9 +54,9 @@ $$ \pi(x) - \operatorname{li}(x) = \frac{R(x)}{\log x} + \frac{2}{\log 2} + \int
 By @eq:anpt-psi-theta, $R(t) = O(E(t) + \sqrt t)$. The part $\sqrt t$ gives the integral $\int_2^x \frac{dt}{\sqrt t \log^2 t}$. We cut it at $\sqrt x$. The first part is at most $\frac{2 x^{1/4}}{\log^2 2}$, and the second at most $\frac{2 \sqrt x}{\log^2 \sqrt x} = \frac{8 \sqrt x}{\log^2 x}$. Both are $O\big( \frac{\sqrt x}{\log x} \big)$, and so is the constant $\frac{2}{\log 2}$.
 :::
 
-At $x = 10^6$ the three terms on the right of @eq:anpt-transfer-exact are $-109.7$, $2.9$ and $-21.7$, and the sum is $-128.5$. Here $R(x) = -1515.8$, and most of it is the missing $\theta(x) - \psi(x)$. So the squares of the primes are the main reason why $\operatorname{li}(x)$ is larger than $\pi(x)$ in the table.
+At $x = 10^6$ the three terms on the right of @eq:anpt-transfer-exact are $-109.7$, $2.9$ and $-21.7$, and the sum is $-128.5$. Here $R(x) = -1515.8$, and most of it is $\theta(x) - \psi(x)$. So the squares of the primes are the main reason why $\operatorname{li}(x)$ is larger than $\pi(x)$ in the table.
 
-Two cases come later. If $E(x) = \sqrt x \log^2 x$, then the integral is at most $2 \sqrt x$, and $\pi(x) = \operatorname{li}(x) + O(\sqrt x \log x)$. Chapter 7 shows that the Riemann hypothesis gives this. If $E(x) = \frac{x}{\log^2 x}$, then $\pi(x) = \operatorname{li}(x) + O\big( \frac{x}{\log^3 x} \big)$ (@exr:anpt-transfer-log).
+If $E(x) = \sqrt x \log^2 x$, then the integral is at most $2 \sqrt x$, and $\pi(x) = \operatorname{li}(x) + O(\sqrt x \log x)$. Chapter 7 shows that the Riemann hypothesis gives this. For $E(x) = \frac{x}{\log^2 x}$ see @exr:anpt-transfer-log.
 
 ## The expansion of li
 
@@ -76,9 +76,9 @@ We start with $k = 1$ and use the formula $K$ times. The result is the sum of th
 
 @fig:anpt-li shows that three terms are much better than one. Are 25 terms better than three? For $x = 10^6$ the partial sums are as follows.
 
-| $K$ | 1 | 2 | 3 | 6 | 12 | 14 | 20 | 25 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| sum | 72 382.4 | 77 621.6 | 78 380.1 | 78 609.7 | 78 626.5 | 78 627.9 | 78 634.5 | 78 678.3 |
+| $K$ | 1 | 2 | 3 | 6 | 12 | 25 |
+| --- | --- | --- | --- | --- | --- | --- |
+| sum | 72 382.4 | 77 621.6 | 78 380.1 | 78 609.7 | 78 626.5 | 78 678.3 |
 
 The true value is $78\,626.5$. The quotient of term $k + 1$ and term $k$ is $\frac{k}{\log x}$. So the terms get smaller while $k < \log x = 13.8$, and then they grow without bound. For each fixed $x$ the infinite series diverges. The proposition speaks about a fixed $K$ and $x \to \infty$, and for this it is enough.
 
@@ -88,6 +88,6 @@ The sum of the first $K$ terms of the expansion, divided by $\operatorname{li}(x
 
 ::: check chk:anpt-equivalents
 1. Which prime powers does $\psi(100)$ count that $\theta(100)$ does not? How many are there?
-2. Show that $\log p_n \sim \log n$ follows from $n \le p_n \le n^2$ for $n \ge 2$, without the prime number theorem.
+2. Show with $\pi(x) \ge \frac{cx}{\log x}$, and without the prime number theorem, that $\log p_n \sim \log n$.
 3. Find a constant $a$ such that $\frac{x}{\log x - a} = \frac{x}{\log x} + \frac{x}{\log^2 x} + O\big( \frac{x}{\log^3 x} \big)$ for large $x$.
 :::

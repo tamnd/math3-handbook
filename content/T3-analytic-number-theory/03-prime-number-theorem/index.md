@@ -2,15 +2,15 @@
 title: The prime number theorem
 ---
 
-There are 46 primes up to 200. The staircase in @fig:anpt-opening climbs one step at each of them. Near the steps you see no rule: 113 is followed by a gap of 14, and then come 127 and 131. But step back, and the staircase looks like a smooth curve that bends a little. The dashed curve has the slope $\frac{1}{\log x}$ at each point $x$. It ends at $49.1$, only three steps too high. For the first million the curve is wrong by 129, and the number of primes is 78 498.
+There are 46 primes up to 200. The staircase in @fig:anpt-opening climbs one step at each of them. Near the steps you see no rule: 113 is followed by a gap of 14, and then come 127 and 131. But step back, and the staircase looks like a smooth curve that bends a little. The dashed curve has the slope $\frac{1}{\log x}$ at each point $x$. It ends at $49.1$, only three steps too high.
 
 ::: figure fig:anpt-opening {fig=t3-anpt-opening width=0.95}
 The number $\pi(x)$ of primes up to $x$, for $x \le 200$, as a staircase. The dashed curve is $\operatorname{li}(x) = \int_2^x \frac{dt}{\log t}$, and the dotted curve is $\frac{x}{\log x}$.
 :::
 
-The prime number theorem says that $\pi(x) \sim \frac{x}{\log x}$. In words, near a large number $x$ about one number in $\log x$ is a prime. T1 and N5 state it, and this chapter proves it. The proof has three parts, and each one has its own character. The function $-\frac{\zeta'(s)}{\zeta(s)}$ has the prime powers as its coefficients. The zeta function has no zero on the line $\sigma = 1$, so $-\frac{\zeta'(s)}{\zeta(s)}$ has only the pole at $s = 1$ there. A contour integral then moves this knowledge from the function back to the sums of the coefficients.
+The prime number theorem says that $\pi(x) \sim \frac{x}{\log x}$. In words, near a large number $x$ about one number in $\log x$ is a prime. T1 and N5 state it, and this chapter proves it. The proof has three parts. The function $-\frac{\zeta'(s)}{\zeta(s)}$ has the prime powers as its coefficients. The zeta function has no zero on the line $\sigma = 1$, so $-\frac{\zeta'(s)}{\zeta(s)}$ has only the pole at $s = 1$ there. A contour integral then moves this knowledge from the function back to the sums of the coefficients.
 
-The third part is a general theorem on sequences $a_n \ge 0$. We use it again for the sum of the Möbius function and for a problem on products. The chapter also shows the formula of Selberg, from which one can prove the theorem without complex numbers. At the end you count the primes up to $10^{10}$ in a second, without a list of them.
+The third part is a general theorem on sequences $a_n \ge 0$, and we use it again for the Möbius function. The chapter also shows the formula of Selberg, from which one can prove the theorem without complex numbers. At the end you count the primes up to $10^{10}$ without a list of them.
 
 ## Goals
 

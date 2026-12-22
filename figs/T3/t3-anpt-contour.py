@@ -34,7 +34,7 @@ ALT = ("A closed contour around the point 0. On the right of the imaginary axis 
 
 @figure("t3-anpt-contour", size=(FULL * 0.6, 3.0), aspect="equal", alt=ALT)
 def contour(c):
-    edge = [(-0.42 - 0.07 * sin(3 * y) + 0.05 * sin(7 * y), y) for y in [-1.3 + 0.05 * k for k in range(53)]]
+    edge = [(-0.48 - 0.07 * sin(3 * y) + 0.05 * sin(7 * y), y) for y in [-1.3 + 0.05 * k for k in range(53)]]
     c.region(edge + [(1.5, 1.3), (1.5, -1.3)], k=0.88)
     c.curve(edge, color="muted", dash="dotted", width=0.8)
     c.axes(-1.25, 1.5, -1.3, 1.3, xlabel="", ylabel="", xticks=(), yticks=(), over=0.1, zero="")

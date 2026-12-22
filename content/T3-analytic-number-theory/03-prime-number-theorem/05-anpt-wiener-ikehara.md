@@ -2,9 +2,9 @@
 title: Without the bound A(x) = O(x)
 ---
 
-For the primes, Chebyshev's bound gives $A(x) = O(x)$ before the proof starts. For other sequences you may not have such a bound. Here is one.
+For the primes, Chebyshev's bound gives $A(x) = O(x)$ before the proof starts. Here is a sequence for which such a bound is not at hand.
 
-Write $n$ as a product of factors $\ge 2$, where the order of the factors counts. For $n = 12$ the products are $12$, $2 \cdot 6$, $6 \cdot 2$, $3 \cdot 4$, $4 \cdot 3$, $2 \cdot 2 \cdot 3$, $2 \cdot 3 \cdot 2$ and $3 \cdot 2 \cdot 2$. There are 8. Let $h(n)$ be this number, with $h(1) = 1$ for the product without factors. The products with $k$ factors have the Dirichlet series $(\zeta(s) - 1)^k$, so
+Write $n$ as a product of factors $\ge 2$, where the order of the factors counts. For $n = 6$ there are three products: $6$, $2 \cdot 3$ and $3 \cdot 2$. Let $h(n)$ be this number, with $h(1) = 1$ for the product without factors. The products with $k$ factors have the Dirichlet series $(\zeta(s) - 1)^k$, so
 $$ \sum_{n = 1}^\infty \frac{h(n)}{n^s} = \sum_{k = 0}^\infty (\zeta(s) - 1)^k = \frac{1}{2 - \zeta(s)} , $$ {#eq:anpt-ordered-series}
 as long as $\lvert \zeta(s) - 1 \rvert < 1$. The first pole on the real axis from the right is at the point $\rho = 1.728647\ldots$ with $\zeta(\rho) = 2$. So we expect sums of the size $x^\rho$. But how do you see in advance that $\sum_{n \le x} h(n) = O(x^\rho)$?
 
@@ -78,10 +78,10 @@ Let $a_n = (-1)^{n + 1} n$. The sums are $1, -1, 2, -2, 3, -3, \dots$. In genera
 
 The function is $F(s) = \sum \frac{(-1)^{n + 1}}{n^{s - 1}} = (1 - 2^{2 - s})\, \zeta(s - 1)$ for $\sigma > 1$. It is holomorphic on the whole plane: at $s = 2$ the first factor cancels the pole. So every hypothesis of @thm:anpt-tauberian holds with $c = 0$, apart from the sign, and the conclusion of (b) is false.
 
-Part (a) is still true: $\int_1^\infty \frac{A(x)}{x^2}\, dx$ converges. By @eq:anpt-shift its value is $F(1) = -\zeta(0) = \frac12$. You can check it by hand. The interval from $N$ to $N + 1$ gives $\frac{A(N)}{N(N + 1)}$. This is $\frac{1}{2N}$ for odd $N$ and $-\frac{1}{2(N + 1)}$ for even $N$. So the sum is $\frac12 \big( 1 - \frac13 + \frac13 - \frac15 + \cdots \big) = \frac12$.
+Part (a) is still true. By @eq:anpt-shift the integral $\int_1^\infty \frac{A(x)}{x^2}\, dx$ is $F(1) = -\zeta(0) = \frac12$. The intervals from $N$ to $N + 1$ give the same: $\frac12 \big( 1 - \frac13 + \frac13 - \frac15 + \cdots \big) = \frac12$.
 :::
 
-The integral is content with a function that swings around 0 fast enough. A limit of $\frac{A(x)}{x}$ needs one more fact that forbids fast swings, and $a_n \ge 0$ is such a fact. A bound from one side is enough, for example $a_n \ge -1$ (@exr:anpt-one-sided).
+So a limit of $\frac{A(x)}{x}$ needs one more fact that forbids fast swings. A bound from one side is enough, for example $a_n \ge -1$ (@exr:anpt-one-sided).
 
 ::: check chk:anpt-wiener-ikehara
 1. Compute $h(8)$ from its definition. Check it with the rule $h(n) = \sum_{d \mid n,\ d < n} h(d)$.

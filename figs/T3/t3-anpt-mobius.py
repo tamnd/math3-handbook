@@ -22,9 +22,10 @@ ALT = ("The sum M of x for x up to one million, a rough curve that crosses zero 
 
 @figure("t3-anpt-mobius", size=(FULL * 0.9, 2.5), aspect="auto", alt=ALT)
 def mertens(c):
-    c.axes(0, 10, -10, 10, xlabel="x", ylabel="", xticks=[2, 4, 6, 8, 10], yticks=[-10, -5, 5, 10], over=0.3, zero="",
+    c.axes(0, 10, -10, 10, xlabel="x", ylabel="", xticks=[2, 4, 6, 8, 10], yticks=[-10, -5, 0, 5, 10], over=0.3, zero="", origin=(0, -10),
            xticklabels=[r"2 \cdot 10^5", r"4 \cdot 10^5", r"6 \cdot 10^5", r"8 \cdot 10^5", "10^6"],
-           yticklabels=["-1000", "-500", "500", "1000"], halo=True)
+           yticklabels=["-1000", "-500", "0", "500", "1000"])
+    c.segment((0, 0), (10, 0), color="muted", width=0.6)
     root = [(k * k / 1000, k / 10) for k in range(101)]
     c.curve(root, color="ink", dash="dashed", width=0.8)
     c.curve([(a, -b) for a, b in root], color="ink", dash="dashed", width=0.8)

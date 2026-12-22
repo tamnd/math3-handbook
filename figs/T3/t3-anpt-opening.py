@@ -30,5 +30,5 @@ def opening(c):
     c.curve([(x, li(x)) for x in range(2, N + 1)], color="ink", dash="dashed", width=0.8)
     c.curve([(x / 4, x / 4 / log(x / 4)) for x in range(12, 4 * N + 1)], color="ink", dash="dotted", width=0.9)
     c.label((160, li(160)), r"\operatorname{li}(x)", pos="above left", size="footnotesize")
-    c.label((170, 170 / log(170)), r"x/\log x", pos="below right", size="footnotesize")
-    c.label((112, 29), r"\pi(x)", pos="below right", size="footnotesize", gap=6)
+    c.label((150, 150 / log(150)), r"x/\log x", pos="below right", size="footnotesize")
+    c.label((180, 38.4), r"\pi(x)", pos="center", size="footnotesize")
