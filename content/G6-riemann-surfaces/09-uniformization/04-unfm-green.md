@@ -26,7 +26,7 @@ The map $\varphi(z) = \frac{z - a}{1 - \bar{a} z}$ is an automorphism of $\mathb
 @fig:unfm-green-disc shows level curves for the disc and for an annulus. On the annulus there is no simple formula, but the theorem of this section shows that the function exists.
 
 ::: figure fig:unfm-green-disc {fig=g6-unfm-green-disc width=0.95}
-Level curves of Green's functions, for the values $0.1$, $0.25$, $0.5$, $1$ and $2$. (a) The unit disc with the pole $0$. The curves are circles. (b) The annulus $\frac{1}{4} < |z| < 1$ with the pole $0.6$. The curves for the two largest values go round the pole, and the other three have two parts each, one near each boundary circle.
+Level curves of Green's functions, for the values $0.1$, $0.25$, $0.5$, $1$ and $2$. (a) The unit disc with the pole $0$. The curves are circles. (b) The annulus $\frac{1}{4} < |z| < 1$ with the pole $0.6$. Each of these curves goes round the pole and not round the hole.
 :::
 
 ## Small cutoffs

@@ -111,7 +111,7 @@ The map $z \mapsto \frac{z - a}{b - a}$ takes $a$ to $0$ and $b$ to $1$. So we m
 The function $e^z$ omits the one value $0$, so two values are needed. The proof uses only that $X$ is hyperbolic: every holomorphic map from $\mathbb{C}$ to a hyperbolic Riemann surface is constant. For example, no nonconstant entire functions $x(t)$, $y(t)$ satisfy $y^2 = x^5 - 1$. @fig:unfm-picard shows the covering of $\mathbb{C} \setminus \{ 0, 1 \}$.
 
 ::: figure fig:unfm-picard {fig=g6-unfm-picard width=0.95}
-The covering of $\mathbb{C} \setminus \{ 0, 1 \}$ by the disc. (a) Geodesic triangles with corners on the unit circle. Each shaded triangle is mapped onto the upper half plane and each white one onto the lower half plane. Only the larger triangles are drawn. (b) The plane without $0$ and $1$. The three sides of a triangle go to the three intervals of the real line.
+The covering of $\mathbb{C} \setminus \{ 0, 1 \}$ by the disc. (a) Geodesic triangles with corners on the unit circle. Each shaded triangle is mapped onto the upper half plane and each white one onto the lower half plane. Only the larger triangles are drawn. (b) The plane without $0$ and $1$. The three sides of a triangle go to the three intervals of the real line. The labels at the corners of the middle triangle are the limits of the map there.
 :::
 
 ::: check chk:unfm-metrics

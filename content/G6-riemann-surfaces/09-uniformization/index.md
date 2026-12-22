@@ -5,7 +5,7 @@ title: The uniformization theorem
 There are many Riemann surfaces, but only three of them are simply connected: the sphere $\mathbb{P}^1$, the plane $\mathbb{C}$ and the disc $\mathbb{D}$ (@fig:unfm-opening). This is the uniformization theorem. This chapter proves it with potentials. A point charge on the surface gives a real harmonic function, and the harmonic function gives a holomorphic map to the disc. When no such charge can exist, a dipole gives a map to the sphere. It follows that each Riemann surface is a quotient of one of the three models, and has a metric of constant curvature.
 
 ::: figure fig:unfm-opening {fig=g6-unfm-opening width=1}
-The three simply connected Riemann surfaces. (a) The sphere, with positive curvature. (b) The plane, with curvature $0$. (c) The disc with its hyperbolic metric, of negative curvature. The curves are parts of geodesics in the metrics of Section 9.7.
+The three simply connected Riemann surfaces. (a) The sphere, with positive curvature. (b) The plane, with curvature $0$. (c) The disc with its hyperbolic metric, of negative curvature. The curves are geodesics in the metrics of Section 9.7, dashed at the back of the sphere.
 :::
 
 Section 9.1 shows that the three models are different and gives the plan of the proof. Section 9.2 defines subharmonic functions on a surface, and Section 9.3 builds harmonic functions from them. Section 9.4 decides which surfaces have a Green's function, the potential of a point charge. Section 9.5 proves the theorem. Section 9.6 lists the Riemann surfaces that are not covered by the disc, and Section 9.7 studies conformal metrics and proves Picard's theorem. Section 9.8 is a link to the Gauss-Bonnet theorem.
