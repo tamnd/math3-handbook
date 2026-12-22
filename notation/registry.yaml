@@ -538,6 +538,8 @@ symbols:
         meaning: a positive linear functional on C_c(X), or a bounded linear functional on C_0(X)
       - scope: G2/04-wallpaper-groups
         meaning: the lattice of the translation vectors of a group
+      - scope: C8/09-hamilton-jacobi
+        meaning: 'the Delaunay momentum sqrt(m k a) of a Kepler ellipse'
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -743,6 +745,8 @@ symbols:
         meaning: the smoother matrix of a linear fit, with y-hat = S y
       - scope: P4/02-countable-chains
         meaning: a countable state space
+      - scope: C8/09-hamilton-jacobi
+        meaning: 'a generating function S(q, P) of a canonical transformation, or a complete integral of the Hamilton-Jacobi equation'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -2557,6 +2561,8 @@ symbols:
         meaning: the element E_11 - E_22 of sl_2, with [h, e] = 2e and [h, f] = -2f
       - scope: P4/03-harmonic-drift
         meaning: a hitting probability as a function of the start
+      - scope: C8/09-hamilton-jacobi
+        meaning: 'the longitude of the ascending node'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -4649,6 +4655,8 @@ symbols:
     local:
       - scope: C3/13-preconditioning
         meaning: 'the pattern of an incomplete factorization'
+      - scope: C8/09-hamilton-jacobi
+        meaning: 'the principal function S(q, t) of Hamilton, the action along the motions from a fixed start'
   # G1 Topology, Chapter 1
   - latex: '\mathcal{T}'
     meaning: a topology on a set X, the family of its open sets
@@ -6005,6 +6013,8 @@ symbols:
         meaning: the Sigma_1 formula eta(u, v) that defines the pairs (n, L) with C(str(n)) <= L
       - scope: C4/11-stochastic-gradient
         meaning: 'the step of SVRG and of AdaGrad'
+      - scope: C8/09-hamilton-jacobi
+        meaning: 'the angle of the elliptic coordinates'
   - latex: '\varepsilon'
     meaning: the counit of an adjunction, a natural transformation from F G to the identity
     concept: adjunction-counit
@@ -6714,6 +6724,8 @@ symbols:
         meaning: a covariance function, with K_J its matrix on J
       - scope: C5/11-kernel-methods
         meaning: the Gram matrix (k(x_i, x_j)) of a kernel at the data points
+      - scope: C8/09-hamilton-jacobi
+        meaning: 'the Hamiltonian function in the new canonical coordinates, K(P) for a complete integral'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -7630,6 +7642,8 @@ symbols:
         scope: N7/11-banach-algebras
       - scope: C8/02-lagrangian-mechanics
         meaning: the matrix of the second derivatives of a Lagrangian in the velocities
+      - scope: C8/09-hamilton-jacobi
+        meaning: 'the characteristic function W(q, E) of Hamilton'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -8451,6 +8465,9 @@ symbols:
     meaning: the mean anomaly n(t - t_0) of an elliptic orbit
     concept: kepler-equation
     volume: C8
+    local:
+      - scope: C8/09-hamilton-jacobi
+        meaning: 'the mean anomaly, the angle that belongs to the Delaunay momentum Lambda'
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
@@ -8518,6 +8535,9 @@ symbols:
   - latex: 'g'
     meaning: the function whose stationary mean a drift condition bounds
     volume: P4
+    local:
+      - scope: C8/09-hamilton-jacobi
+        meaning: 'the angle in the plane of the orbit from the ascending node to the nearest point'
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -8684,3 +8704,12 @@ symbols:
     meaning: the dimension of the part of degree m of the free Lie algebra on n letters
     concept: free-lie-algebra
     volume: A9
+  # C8 Classical Mechanics, Chapter 9
+  - latex: 'w_j'
+    meaning: 'a separated momentum, a function of its own position and of the parameters'
+    concept: separation-of-variables-hj
+    volume: C8
+  - latex: '\xi'
+    meaning: 'the elliptic coordinate xi > 0 of a point in the plane, with x = c cosh(xi) cos(eta)'
+    concept: elliptic-coordinates
+    volume: C8
