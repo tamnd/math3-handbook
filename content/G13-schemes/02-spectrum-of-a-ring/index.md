@@ -8,16 +8,16 @@ The polynomial $t^2(t - 1)$ is a function on a line. It is zero at $1$, it is ze
 The number $90$ as a function on the prime numbers. The value at $p$ is the class of $90$ modulo $p$, and the order of the zero at $p$ is the exponent of $p$ in $90$. Between the primes there are no points, so the curve is only a drawing. It crosses the line at $2$ and $5$, and it touches the line at $3$.
 :::
 
-The space is $\operatorname{Spec}\mathbb{Z}$, and the same construction works for each commutative ring $A$. In A7 the spectrum $\operatorname{Spec} A$ was a topological space. We now add its functions. On the set $D(f)$ where $f$ has no zero, the functions are the fractions $a/f^n$. The main step is to show that such fractions glue. This makes $\operatorname{Spec} A$ a locally ringed space, and spaces of this form are the affine schemes.
+The space is $\operatorname{Spec}\mathbb{Z}$, and the same construction works for each commutative ring $A$. In A7 the spectrum $\operatorname{Spec} A$ was a topological space. We now add its functions. On the set $D(f)$ where $f$ has no zero, the functions are the fractions $a/f^n$. These fractions glue. This makes $\operatorname{Spec} A$ a locally ringed space, and spaces of this form are the affine schemes.
 
-Then nothing is lost. The ring can be found again as the ring of the functions on the space, and the maps between affine schemes are the ring homomorphisms in the opposite direction. This is the dictionary of G7 between affine varieties and their rings, but now for all commutative rings: for $\mathbb{Z}$, for $\mathbb{R}[x]$, and for rings with nilpotent elements. At the end of the chapter, a function on the line over $\mathbb{Z}$ has a curve as its set of zeros, and you will find the points of this curve over each small prime.
+Then nothing is lost. The ring can be found again as the ring of the functions on the space, and the maps between affine schemes are the ring homomorphisms in the opposite direction. This is the dictionary of G7 between affine varieties and their rings, but now for all commutative rings.
 
 ## Goals
 
 After this chapter you can:
 
-- list the points of $\operatorname{Spec} A$ for the rings $\mathbb{Z}$, $\mathbb{R}[x]$, $\mathbb{Z}[x]$ and $\mathbb{Z}/n$, with their residue fields, and find the values of a function;
-- prove that fractions which agree on overlaps glue, and find the glued element with a relation $1 = \sum c_i f_i$;
+- list the points of $\operatorname{Spec}$ of $\mathbb{Z}$, $\mathbb{R}[x]$, $\mathbb{Z}[x]$ and $\mathbb{Z}/n$, with their residue fields;
+- prove that fractions which agree on overlaps glue, and compute the glued element;
 - describe all morphisms from a locally ringed space to an affine scheme by ring homomorphisms;
 - tell two closed subschemes with the same points apart, and compute an intersection by the sum of two ideals;
 - find the fibre of a map of spectra, with its ring;
@@ -25,6 +25,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From this book you need Chapter 1: sheaves on a basis, locally ringed spaces, the set $X_f$ where a function is invertible, and gluing of morphisms.
-
-From A7 you need Chapters 1 and 2: the spectrum with its topology, and [[ring-localization|localization]]. From A6 you need the [[tensor-product-algebras|tensor product]] of algebras, and from F6 the [[equivalence-of-categories|equivalence of categories]]. @sec:g13-recall lists these facts with their labels. Section 2.7 uses that a finite-dimensional algebra over a field is a product of [[local-ring|local rings]].
+You need Chapter 1 of this book. From A7 you need Chapters 1 and 2: the spectrum with its topology, and [[ring-localization|localization]]. From A6 you need the [[tensor-product-algebras|tensor product]] of algebras, and from F6 the [[equivalence-of-categories|equivalence of categories]]. @sec:g13-recall lists these facts with their labels. Section 2.7 uses that a finite-dimensional algebra over a field is a product of [[local-ring|local rings]].

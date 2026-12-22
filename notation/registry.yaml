@@ -1977,6 +1977,8 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
+      - scope: G13/02-spectrum-of-a-ring
+        meaning: the set of the elements of a ring A that have no zero on a basic open set U of Spec A, as S(U)
       - scope: F5/02-turing-machines
         meaning: the most steps that a machine with n states takes before halting
       - scope: D1
@@ -7065,6 +7067,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: G13/02-spectrum-of-a-ring
+        meaning: the class of x in the ring R[x]/(x^2) of dual numbers
       - scope: A8/08-symmetric-group
         meaning: the sign character of S_n
       - scope: C4/12-nonconvex
@@ -11597,3 +11601,9 @@ symbols:
     meaning: the Picard group of a variety, the classes of its line bundles
     concept: picard-group-variety
     volume: G7
+
+  # G13 Schemes, Chapter 2
+  - latex: 'u_X'
+    meaning: 'the canonical morphism from a locally ringed space X to Spec \Gamma(X, \mathcal{O}_X)'
+    concept: affine-scheme
+    volume: G13

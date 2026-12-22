@@ -43,7 +43,7 @@ This thickening remembers the value at the origin and all derivatives of first o
 Left: the point $0$ on the line and two of its thickenings, with their rings. Right: a point in the plane, its thickening of first order, and three closed subschemes $\operatorname{Spec} k[\varepsilon]$ in it. All schemes on the left have the same space, so the size of a bar stands for the ring.
 :::
 
-So a morphism from $\operatorname{Spec} k[\varepsilon]$ to a scheme should be a point with a tangent vector. For plane curves @ex:lrs-tangent finds the equation of these vectors. Chapter 10 builds the differentials of a morphism on this computation.
+So a morphism from $\operatorname{Spec} k[\varepsilon]$ to a scheme should be a point with a tangent vector. For plane curves @ex:lrs-tangent finds the equation of these vectors.
 
 ## A line with an embedded point
 
@@ -74,10 +74,10 @@ Let $k$ be a field, let $I = (y - x^2)$, and let $J = (y - mx)$ be the ideal of 
 $$ k[x, y]/(I + J) = k[x]/(x^2 - mx) = k[x]/\big( x(x - m) \big) . $$
 If $m \ne 0$, then this ring is $k \times k$ by @thm:rcrt-crt, and the intersection consists of the two points $(0, 0)$ and $(m, m^2)$. If $m = 0$, then it is $k[\varepsilon]$, one point with a direction. As sets the intersections are different. As schemes they form a family: the dimension over $k$ is $2$ for each $m$.
 
-The restriction of a function $F$ to the intersection for $m = 0$ is $F(0, 0) + F_x(0, 0)\varepsilon$. So the scheme remembers the direction $(1, 0)$ of the common tangent. For the line $x = 0$ the ring is $k[y]/(y) = k$. This line is not tangent, and its second point with the parabola is at infinity.
+The restriction of a function $F$ to the intersection for $m = 0$ is $F(0, 0) + F_x(0, 0)\varepsilon$. So the scheme remembers the direction $(1, 0)$ of the common tangent.
 :::
 
-The same works over $\mathbb{Z}$. The intersection of the curves $x^2 + 1 = 0$ and $2x - 1 = 0$ in the affine line over $\mathbb{Z}$ has the ring $\mathbb{Z}[x]/(x^2 + 1, 2x - 1)$. In it $5 = 4(x^2 + 1) - (2x + 1)(2x - 1) = 0$, and then $x = 6x = 3 \cdot 2x = 3$. So the ring is $\mathbb{Z}/5$, and the curves meet in the one point $(5, x - 3)$, without contact. You can see this point in @fig:aff-zx.
+The same works over $\mathbb{Z}$. The intersection of the curves $x^2 + 1 = 0$ and $2x - 1 = 0$ in the affine line over $\mathbb{Z}$ has the ring $\mathbb{Z}[x]/(x^2 + 1, 2x - 1)$. In it $5 = 4(x^2 + 1) - (2x + 1)(2x - 1) = 0$, and then $x = 6x = 3 \cdot 2x = 3$. So the ring is $\mathbb{Z}/5$, and the curves meet in the one point $(5, x - 3)$, without contact.
 
 ::: check chk:aff-nilpotents
 1. Order the closed subschemes of $\operatorname{Spec}\mathbb{Z}$ that belong to $(4)$, $(6)$, $(12)$ and $(2)$ by inclusion.

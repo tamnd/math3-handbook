@@ -47,7 +47,7 @@ Let $k$ be a field and $A = k[x, y]/(x^2 + y^2 - 1)$, the ring of the circle. In
 $$ x^2 = (1 - y)(1 + y) . $$ {#eq:aff-circle}
 Where is $1 - y$ zero? A prime that contains $1 - y$ contains $x^2$, so it contains $x$. Since $A/(x, 1 - y) = k$, there is only one such prime, the point $q = (0, 1)$. So $D(1 - y)$ is the circle without $q$. On this set we have the function $s = x/(1 - y)$. On the smaller set $D(x)$ we also have $(1 + y)/x$, and by @eq:aff-circle both are equal there:
 $$ \frac{x}{1 - y} = \frac{1 + y}{x} \in A_{x(1 - y)} . $$
-The second formula seems to have a pole at the point $(0, -1)$. But there $1 - y$ has the value $2$. If $1 + 1 \ne 0$ in $k$, the first formula shows that $s$ is defined at $(0, -1)$ and has the value $0$. For $k = \mathbb{R}$ the number $s$ is the place where the line through $q$ and $(x, y)$ meets the $x$-axis.
+The second formula seems to have a pole at the point $(0, -1)$. But there $1 - y$ has the value $2$. If $1 + 1 \ne 0$ in $k$, the first formula shows that $s$ is defined at $(0, -1)$ and has the value $0$.
 :::
 
 ## Fractions that agree glue
@@ -85,7 +85,7 @@ $$ m = \sum_j c_j b_j . $$ {#eq:aff-glued}
 For each $i$ we get $g_i m = \sum_j c_j g_i b_j = \sum_j c_j g_j b_i = b_i$. So $m/1 = b_i/g_i = m_i$ in $M_{f_i}$, and $\alpha(m) = (m_i)_i$.
 :::
 
-The proof uses three times that there are finitely many $f_i$: for the exponent $N$ in the first part, for the common exponents $r$ and $N$ in the last part, and because the sum in @eq:aff-glued must be finite. For an infinite family no common exponents need to exist. In @exr:aff-infinite-cover you prove the theorem for infinite families, and you see what goes wrong without the unit ideal.
+The proof uses three times that there are finitely many $f_i$. The exponent $N$ of the first part and the common exponents of the last part need it, and the sum in @eq:aff-glued must be finite. In @exr:aff-infinite-cover you prove the theorem for infinite families.
 
 ## The sheaf
 
@@ -99,7 +99,7 @@ Let $A$ be a ring and $X = \operatorname{Spec} A$.
 ::: proof
 1. The basic open sets form a basis $\mathcal{B}$ that is closed under finite intersections. On $\mathcal{B}$ we have the rings $\mathcal{O}(U)$ of @eq:aff-values with their restriction maps. By @thm:lrs-basis it is enough to show that this is a sheaf of rings on $\mathcal{B}$ in the sense of @def:lrs-basis-sheaf.
 
-*Reduction to finite covers.* Each $D(f)$ is quasi-compact. So each cover of a member of $\mathcal{B}$ by members of $\mathcal{B}$ has a finite subcover, and by @prop:lrs-finite-covers we may test finite covers only. The reason is short. Glue the functions $s_i$ over a finite subcover to a function $s$. For every other index $i$, the functions $s$ and $s_i$ agree on the finite cover of $U_i$ by the sets $U_i \cap U_j$, so they are equal.
+*Reduction to finite covers.* Each $D(f)$ is quasi-compact. So each cover of a member of $\mathcal{B}$ by members of $\mathcal{B}$ has a finite subcover, and by @prop:lrs-finite-covers we may test finite covers only.
 
 *Finite covers.* Let $D(f) = D(f_1) \cup \dots \cup D(f_n)$. A prime that contains all $f_i$ contains $f$. So $f$ is in the radical of $(f_1, \dots, f_n)$ (@cor:prsp-radical-primes), and we have $f^r = \sum_i d_i f_i$ with $r \ge 1$ and $d_i \in A$. In $A_f$ this gives $1 = \sum_i (d_i/f^r) f_i$, so the images of the $f_i$ generate the unit ideal of $A_f$. We apply @thm:aff-exact to the ring $A_f$, its module $A_f$ and these images. The localization of $A_f$ at $f_i$ is $A_{f f_i}$, and this is $\mathcal{O}(D(f f_i)) = \mathcal{O}(D(f_i))$ since $D(f_i) \subseteq D(f)$. In the same way the localization at $f_i f_j$ is $\mathcal{O}(D(f_i) \cap D(f_j))$. So the exact sequence @eq:aff-exact says: a family of functions $s_i \in \mathcal{O}(D(f_i))$ with equal restrictions to the overlaps comes from exactly one function in $\mathcal{O}(D(f))$. This is the condition for a sheaf on $\mathcal{B}$. The case $n = 0$ is the empty cover of $D(f) = \varnothing$, where $f$ is nilpotent and $A_f = 0$ has one element.
 
@@ -126,12 +126,8 @@ Contraction along $A \to A_f$ is a bijection from $\operatorname{Spec} A_f$ to t
 The sets $D(g)$ with $D(g) \subseteq D(f)$ form a basis of $D(f)$ that is closed under intersections. The two sheaves have on it the values $\mathcal{O}_X(D(g)) = A_g$ and $(A_f)_g = A_{fg}$. Since $D(fg) = D(g)$, these are canonically isomorphic by @lem:aff-canonical, and the isomorphisms respect restrictions. By @thm:lrs-basis the sheaves are isomorphic.
 :::
 
-::: example ex:aff-spec-z-sections (All functions on open sets of $\operatorname{Spec}\mathbb{Z}$)
-Every nonempty open set of $\operatorname{Spec}\mathbb{Z}$ leaves out a finite set of primes $p_1, \dots, p_r$, so it is $D(n)$ for $n = p_1 \cdots p_r$. Its functions are the fractions $a/n^m$. For $n = 6$ we find the ring $\mathbb{Z}[1/6]$ of @sec:aff-opening, which contains $7/12$. The stalk at $(p)$ is the ring $\mathbb{Z}_{(p)}$ of the fractions without $p$ in the denominator. The stalk at $(0)$ is $\mathbb{Q}$, since every nonzero denominator is allowed on some open set.
-:::
-
 ::: pitfall pit:aff-section-formula (A function on an open set need not be a fraction)
-On $D(f)$ each function is one fraction $a/f^n$. On another open set $U$ a function is a family of fractions on a cover of $U$ by basic open sets, equal on the overlaps. So do not describe $\mathcal{O}_X(U)$ by fractions before you have found a cover. In @sec:aff-gallery the open set $D(x) \cup D(y)$ of a plane has fewer functions than you may expect.
+On $D(f)$ each function is one fraction $a/f^n$. On another open set $U$ a function is a family of fractions on a cover of $U$ by basic open sets, equal on the overlaps. So find a cover first, before you describe $\mathcal{O}_X(U)$ by fractions. @prop:aff-punctured is an example.
 :::
 
 ::: check chk:aff-structure-sheaf

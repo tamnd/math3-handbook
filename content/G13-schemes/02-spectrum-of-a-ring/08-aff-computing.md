@@ -14,7 +14,7 @@ Input: $A = R/(m)$ as above, and $a_i, f_i \in A$ for $i = 1, \dots, n$. Output:
 3. Return $b = \sum_i c_ia_if_i^N$.
 :::
 
-This is @eq:aff-glued with $r = 1$. In step 1 the search is finite. For $m = 0$ the ring is a domain, so $N \le 1$ is enough, and $N = 1$ is needed only if some $f_i$ is $0$. For $m \ne 0$ let $e$ be the largest exponent in the factorization of $m$. For each prime power $q^s$ in $m$, the element $f^e$ is $0$ modulo $q^s$ if $q$ divides $f$, and a unit if not. So if some power of $f$ kills an element of $A$, then $f^e$ kills it, and we stop at $N = e$. An integer below $2^{63}$ has $e \le 62$. In the program $d$ is the greatest common divisor of $m$ and the powers $f_i^{N + 1}$.
+This is @eq:aff-glued with $r = 1$. In step 1 the search is finite. For $m = 0$ the ring is a domain, so $N \le 1$ is enough, and $N = 1$ is needed only if some $f_i$ is $0$. For $m \ne 0$ let $e$ be the largest exponent in the factorization of $m$. For each prime power $q^s$ in $m$, the element $f^e$ is $0$ modulo $q^s$ if $q$ divides $f$, and a unit if not. So if some power of $f$ kills an element of $A$, then $f^e$ kills it, and we stop at $N = e$. In the program $d$ is the greatest common divisor of $m$ and the powers $f_i^{N + 1}$.
 
 ```go file=examples/G13/spec/spec.go region=glue
 for N = 0; !A.agree(a, f, N); N++ { // (f_i f_j)^N (a_i f_j - a_j f_i) = 0 for all i, j
@@ -53,7 +53,7 @@ Check: $11 \cdot 2 = 22 = 1$ in $\mathbb{Z}/3 = A_2$, and $11 \cdot 3 = 33 = 1$ 
 
 ## The points of a curve in the fibres
 
-The second program finds the points of $V(I) \subseteq \operatorname{Spec}\mathbb{Z}[x]$ over a prime $p$. A7 did this for one polynomial, by trial division (@alg:prsp-fibre-zx). We allow several polynomials, so that we can also intersect curves.
+The second program finds the points of $V(I) \subseteq \operatorname{Spec}\mathbb{Z}[x]$ over a prime $p$. A7 did this for one polynomial, by trial division (@alg:prsp-fibre-zx). With several polynomials we can also intersect curves.
 
 ::: algorithm alg:aff-arithmetic-plane (Points of a curve over $\mathbb{Z}$)
 Input: polynomials $F_1, \dots, F_n \in \mathbb{Z}[x]$ and a prime $p$. Output: the points $(p, g)$ of $V(F_1, \dots, F_n)$ over $p$, each with its degree $\deg g$ and its multiplicity, or the answer that the whole fibre is in this set.

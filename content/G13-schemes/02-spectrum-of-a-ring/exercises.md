@@ -78,7 +78,7 @@ Let $U$ be an open subset of $\operatorname{Spec} A$.
 :::
 
 ::: exercise exr:aff-ultrafilters {level=3}
-An *ultrafilter* on a set $S$ is a set $F$ of subsets of $S$ with these properties: if $P, Q \in F$, then $P \cap Q \in F$; if $P \in F$ and $P \subseteq Q \subseteq S$, then $Q \in F$; and for each $P \subseteq S$ exactly one of $P$ and $S \setminus P$ is in $F$. Let $A$ be the ring of all functions $\mathbb{N} \to \mathbb{F}_2$, and let $1_P \in A$ be the function that is $1$ on $P$ and $0$ outside $P$.
+An *ultrafilter* on a set $S$ is a set $F$ of subsets of $S$ with three properties. If $P, Q \in F$, then $P \cap Q \in F$. If $P \in F$ and $P \subseteq Q \subseteq S$, then $Q \in F$. For each $P \subseteq S$ exactly one of $P$ and $S \setminus P$ is in $F$. Let $A$ be the ring of all functions $\mathbb{N} \to \mathbb{F}_2$, and let $1_P \in A$ be the function that is $1$ on $P$ and $0$ outside $P$.
 
 1. Show that $\mathfrak{p} \mapsto \{ P : 1_P \notin \mathfrak{p} \}$ is a bijection from $\operatorname{Spec} A$ to the set of ultrafilters on $\mathbb{N}$.
 2. Which ultrafilters lie in $D(1_P)$? Which ones belong to the numbers $n \in \mathbb{N}$? Show that there are others.
@@ -124,6 +124,6 @@ example (R : Type*) [CommRing R] (f g : R) :
 ## Talk about it
 
 - Explain to a friend how a number can be a function, and what the pole of $7/12$ at $3$ is.
-- Discuss with your group: the points $(0)$ of $\operatorname{Spec}\mathbb{Z}$ and $(x^2 + 1)$ of $\operatorname{Spec}\mathbb{R}[x]$ are not points of the drawn line. What do you gain when you count them as points?
+- Discuss with your group: what do you gain when you count $(0)$ as a point of $\operatorname{Spec}\mathbb{Z}$?
 - Teach the gluing of $42/6$, $70/10$ and $105/15$ to someone who knows partitions of unity from analysis. What takes the place of the bump functions?
 - Project: draw $\operatorname{Spec}\mathbb{Z}[x]$ over the primes up to $13$ with the curve $x^3 - x - 1 = 0$. Find its points by a program, and explain what you see over $23$.

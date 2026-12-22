@@ -4,12 +4,10 @@ title: Rings and affine schemes
 
 ## A function is a map to the line
 
-In G7 a morphism from a variety $X$ to $\mathbb{A}^n$ is the same as $n$ regular functions on $X$ (@prop:mrat-to-affine). We look for the same statement for affine schemes. A homomorphism $\varphi : A \to B$ gives the continuous map $\mathfrak{q} \mapsto \varphi^{-1}(\mathfrak{q})$ from $\operatorname{Spec} B$ to $\operatorname{Spec} A$ (@prop:prsp-functorial). First we look at two cases.
+In G7 a morphism from a variety $X$ to $\mathbb{A}^n$ is the same as $n$ regular functions on $X$ (@prop:mrat-to-affine). We look for the same statement for affine schemes. A homomorphism $\varphi : A \to B$ gives the continuous map $\mathfrak{q} \mapsto \varphi^{-1}(\mathfrak{q})$ from $\operatorname{Spec} B$ to $\operatorname{Spec} A$ (@prop:prsp-functorial). First we look at one case.
 
 ::: example ex:aff-squaring (The squaring map)
 Let $\varphi : \mathbb{C}[t] \to \mathbb{C}[x]$ be the homomorphism of $\mathbb{C}$-algebras with $\varphi(t) = x^2$. A polynomial $g(t)$ goes to $g(x^2)$. The prime $(x - a)$ goes to $\{ g : g(a^2) = 0 \} = (t - a^2)$. So on closed points the map is $a \mapsto a^2$, and a function $g$ is carried back to $g(x^2)$, its composite with the squaring map. The generic point goes to the generic point, since $\varphi$ is injective.
-
-The homomorphism $\mathbb{Z} \to \mathbb{Z}[i]$ behaves in the same way. The prime $(2 + i)$ goes to $(2 + i) \cap \mathbb{Z} = (5)$, and the function $n$ is carried back to $n$. Both residue fields are $\mathbb{F}_5$.
 :::
 
 In the reversed direction every arrow of rings gives an arrow of spaces (@fig:aff-duality). The theorem says that this gives all morphisms, and that the source can be any locally ringed space.
@@ -52,7 +50,7 @@ For $s \notin \mathfrak{p}$ the germ $\varphi_x(s)$ is not in $\mathfrak{m}_x$, 
 The local rings are used at two places. That $\mathcal{O}_{X,x}$ is a local ring gives us a prime ideal, and so a point $f(x)$. That a morphism is local on stalks forces $f(x)$ to be this point. Without the second condition the theorem is false.
 
 ::: pitfall pit:aff-not-local (Morphisms of ringed spaces that no homomorphism gives)
-Let $R$ be a discrete valuation ring with field of fractions $K$. The space $\operatorname{Spec} R$ has the closed point $s$ of the maximal ideal and the generic point $\eta$, with the stalks $R$ and $K$. It is the space with two points of @ex:lrs-not-local. There are two morphisms of ringed spaces from $\operatorname{Spec} K$ to $\operatorname{Spec} R$ that give the inclusion $R \to K$ on global functions. One goes to $\eta$ and the other goes to $s$. By @eq:aff-point-map only the first one is a morphism of locally ringed spaces, since the kernel of $R \to K$ is $(0)$. So when you define a map to $\operatorname{Spec} A$ by a map of points and a map of sheaves, check the stalks.
+Let $R$ be a discrete valuation ring with field of fractions $K$. The space $\operatorname{Spec} R$ has the closed point $s$ of the maximal ideal and the generic point $\eta$, with the stalks $R$ and $K$. It is the space with two points of @ex:lrs-not-local. There are two morphisms of ringed spaces from $\operatorname{Spec} K$ to $\operatorname{Spec} R$ that give the inclusion $R \to K$ on global functions. One goes to $\eta$ and the other goes to $s$. By @eq:aff-point-map only the first one is a morphism of locally ringed spaces, since the kernel of $R \to K$ is $(0)$.
 :::
 
 The bijection @eq:aff-adjunction respects composition. For a morphism $h : X' \to X$ we have $(f \circ h)^\flat = h^\flat \circ f^\flat$ on global functions, and for a homomorphism $\psi : A' \to A$ the composite of $X \to \operatorname{Spec} A$ with $\operatorname{Spec} A \to \operatorname{Spec} A'$ belongs to $\varphi \circ \psi$. So $\Gamma$ and $\operatorname{Spec}$ are adjoint functors. In @exr:aff-unit-counit you find the unit and the counit.
@@ -69,8 +67,6 @@ The bijection @eq:aff-adjunction respects composition. For a morphism $h : X' \t
 2. The functor $\operatorname{Spec}$ sends $\varphi$ to the morphism of part 1, and it reverses the direction. By part 1 it is fully faithful. Each affine scheme is isomorphic to some $\operatorname{Spec} A$ by definition. So it is a dual equivalence by @thm:eqv-criterion (@def:eqv-dual). For an affine scheme $X \cong \operatorname{Spec} A$ the ring $\Gamma(X, \mathcal{O}_X)$ is isomorphic to $A$, and $f \mapsto f^\flat$ is the inverse on morphisms.
 :::
 
-In particular, two affine schemes are isomorphic exactly when their rings of global functions are isomorphic. The topological space does not have this property: all fields have the same spectrum as spaces.
-
 ::: corollary cor:aff-canonical-map (The canonical map to an affine scheme)
 Let $X$ be a locally ringed space and $B = \Gamma(X, \mathcal{O}_X)$. The identity of $B$ gives a morphism $u_X : X \to \operatorname{Spec} B$. The space $X$ is an affine scheme exactly when $u_X$ is an isomorphism. Moreover, $\operatorname{Spec}\mathbb{Z}$ receives exactly one morphism from each locally ringed space, and $\operatorname{Spec} 0 = \varnothing$ has exactly one morphism to each locally ringed space.
 :::
@@ -86,12 +82,8 @@ So every locally ringed space lies over $\operatorname{Spec}\mathbb{Z}$ in one w
 ::: example ex:aff-line-maps (Maps to a line and to a curve)
 Let $X$ be a locally ringed space.
 
-1. A homomorphism $\mathbb{Z}[t] \to B$ is given by the image of $t$, which can be any element. So the morphisms $X \to \operatorname{Spec}\mathbb{Z}[t]$ are the global functions on $X$. This is the reason why we call $\operatorname{Spec}\mathbb{Z}[t]$ a line.
-2. The morphisms from $X$ to $\operatorname{Spec}\mathbb{Z}[x, y]/(x^2 + y^2 - 1)$ are the pairs $(a, b)$ of functions on $X$ with $a^2 + b^2 = 1$. For $X = \operatorname{Spec}\mathbb{F}_5$ there are four such pairs, $(0, \pm 1)$ and $(\pm 1, 0)$. For $X = \operatorname{Spec}\mathbb{Q}$ one of them is $(3/5, 4/5)$.
-:::
-
-::: example ex:aff-field-points (Maps from the spectrum of a field)
-Let $K$ be a field. A morphism $\operatorname{Spec} K \to \operatorname{Spec} A$ is a homomorphism $\varphi : A \to K$. Its image is the point $x$ with $\mathfrak{p}_x = \ker\varphi$. Then $\varphi$ is the composite of $A \to \kappa(x)$ and a homomorphism of fields $\kappa(x) \to K$, which is determined by $\varphi$. So the morphisms from $\operatorname{Spec} K$ are the pairs of a point $x$ and an embedding $\kappa(x) \to K$.
+1. A homomorphism $\mathbb{Z}[t] \to B$ is given by the image of $t$, which can be any element. So the morphisms $X \to \operatorname{Spec}\mathbb{Z}[t]$ are the global functions on $X$.
+2. The morphisms from $X$ to $\operatorname{Spec}\mathbb{Z}[x, y]/(x^2 + y^2 - 1)$ are the pairs $(a, b)$ of functions on $X$ with $a^2 + b^2 = 1$. For $X = \operatorname{Spec}\mathbb{Q}$ one of them is $(3/5, 4/5)$.
 :::
 
 ::: check chk:aff-duality

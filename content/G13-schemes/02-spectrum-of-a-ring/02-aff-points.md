@@ -34,7 +34,7 @@ Over $\mathbb{R}$ there are two kinds of closed points. The ideals $(x - a)$ wit
 Left: the closed points of $\operatorname{Spec}\mathbb{C}[x]$ are the complex numbers. Right: the closed points of $\operatorname{Spec}\mathbb{R}[x]$ are the real numbers, on the edge, and the pairs of conjugate numbers, inside the half-plane. The points $1 + i$ and $1 - i$ on the left lie over the one point $(x^2 - 2x + 2)$ on the right. The hollow dot is the generic point.
 :::
 
-The pictures hide two things. The generic point has no place in them. It is not at the side of the plane, since it lies in every nonempty open set. Also, the topology is not the one of the paper. A closed set other than the whole space is a finite set of closed points. So the closed points of the unit disk are dense in $\operatorname{Spec}\mathbb{C}[x]$, and no two nonempty open sets are disjoint.
+The pictures hide two things. The generic point has no place in them. It lies in every nonempty open set. Also, the topology is not the one of the paper. A closed set other than the whole space is a finite set of closed points. So the closed points of the unit disk are dense in $\operatorname{Spec}\mathbb{C}[x]$, and no two nonempty open sets are disjoint.
 
 ## The affine line over the integers
 
@@ -66,11 +66,11 @@ The curve has one more point, the prime $(x^2 + 1)$ itself. It lies over $(0)$ a
 ::: example ex:aff-half (The function $2x - 1$)
 We look for the closed points where $F = 2x - 1$ has the value $0$. At a point $(p, x - r)$ the value is $2r - 1 \in \mathbb{F}_p$. For odd $p$ it is $0$ for exactly one class $r$, the inverse of $2$, and this is $r = (p + 1)/2$. So the zeros are $(3, x - 2)$, $(5, x - 3)$, $(7, x - 4)$ and so on, one for each odd prime. In $\mathbb{F}_p[x]$ the polynomial $2x - 1$ has degree $1$. So no point $(p, g)$ with $\deg g \ge 2$ is a zero.
 
-For $p = 2$ the polynomial is $-1 = 1$. So on the fibre over $2$ the function has the value $1$ at every point, and it has no zero there. If you think of the curve as the graph of the rational number $x = 1/2$, then it leaves the line at $2$, where $1/2$ has its pole. In Chapter 3 the projective line over $\mathbb{Z}$ has a point for it.
+For $p = 2$ the polynomial is $-1 = 1$. So on the fibre over $2$ the function has the value $1$ at every point, and it has no zero there. The curve is the graph of the number $1/2$, which has its pole at $2$.
 :::
 
 ::: pitfall pit:aff-fibre-dot (A curve can have more points in a fibre than a picture shows)
-Over $3$ the set $V(x^2 + 1)$ is one point, but this point is not a dot with one coordinate in $\mathbb{F}_3$. A drawing with the heights $0$, $1$, $2$ over $3$ has no place for it. If you search only for roots in $\mathbb{F}_p$, you miss all points of degree at least $2$, and you find that the curve has no points over $3$, $7$ and $11$. The points of the fibre are the irreducible factors, not the roots.
+The point of $V(x^2 + 1)$ over $3$ has no coordinate in $\mathbb{F}_3$, so a drawing with the heights $0$, $1$, $2$ has no place for it. If you search only for roots in $\mathbb{F}_p$, you miss all points of degree at least $2$. The points of the fibre are the irreducible factors, not the roots.
 :::
 
 ::: check chk:aff-points

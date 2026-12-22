@@ -16,7 +16,7 @@ and $i$ is a homeomorphism onto the set $f^{-1}(y)$ with the topology of a subse
 By @thm:lclz-fibre the map $i$ is a bijection onto $f^{-1}(y)$. We have to compare the topologies. The ring $F = B \otimes_A \kappa(y)$ arises from $B$ in two steps. The field $\kappa(y)$ is the localization of $A/\mathfrak{p}$ at the nonzero elements. So $F$ is the localization of $C = B/\mathfrak{p}B$ at the image $S$ of $A \setminus \mathfrak{p}$. By @prop:prsp-functorial $\operatorname{Spec} C \to \operatorname{Spec} B$ is a homeomorphism onto a closed subset. For the second step let $j : \operatorname{Spec} S^{-1}C \to \operatorname{Spec} C$. The basic open set $D(c/s)$ of $\operatorname{Spec} S^{-1}C$ is $D(c/1) = j^{-1}(D(c))$. So each open set of $\operatorname{Spec} S^{-1}C$ is the preimage of an open set, and the injective continuous map $j$ is a homeomorphism onto its image. If $\mathfrak{p}$ is maximal, then $\kappa(y) = A/\mathfrak{p}$ and $F = B/\mathfrak{p}B$.
 :::
 
-In this chapter the *fibre* of $f$ over $y$ is the affine scheme $\operatorname{Spec}(B \otimes_A \kappa(y))$. Chapter 4 explains the tensor product as a fibre product of schemes. A point $x$ in the fibre has the same residue field in the fibre and in $\operatorname{Spec} B$, because a quotient by an ideal inside $\mathfrak{p}_x$ and a localization at elements outside $\mathfrak{p}_x$ do not change $\kappa(x)$. But the ring of the fibre can have nilpotent elements also when $B$ has none.
+In this chapter the *fibre* of $f$ over $y$ is the affine scheme $\operatorname{Spec}(B \otimes_A \kappa(y))$. Chapter 4 explains the tensor product as a fibre product of schemes. A point $x$ in the fibre has the same residue field in the fibre and in $\operatorname{Spec} B$. The reason is that a quotient by an ideal inside $\mathfrak{p}_x$ and a localization at elements outside $\mathfrak{p}_x$ do not change $\kappa(x)$. But the ring of the fibre can have nilpotent elements also when $B$ has none.
 
 For $A = \mathbb{Z}$ and $B = \mathbb{Z}[x]$ the fibre over $(p)$ is $\operatorname{Spec}\mathbb{F}_p[x]$, and over $(0)$ it is $\operatorname{Spec}\mathbb{Q}[x]$. This is the family of lines in @sec:aff-points. For $B = \mathbb{Z}[x]/(F)$ the fibre over $(p)$ is $\operatorname{Spec}\mathbb{F}_p[x]/(\bar F)$.
 
@@ -47,18 +47,14 @@ where $e_i \ge 1$ is the length of the ring $F_i$ as a module over itself.
 The ring $F = B \otimes_A \kappa(y)$ is a vector space of dimension $n$ over $\kappa(y)$, since $B \cong A^n$. So it is an Artinian ring (@prop:nart-finite-algebra), and it is the product of finitely many Artinian local rings $F_1, \dots, F_r$ (@thm:nart-structure). The spectrum of a finite product is the disjoint union of the spectra (@exr:aff-product), and each $F_i$ has one prime ideal. So the points are $x_1, \dots, x_r$, and $F_i$ is the local ring at $x_i$. A composition series of $F_i$ has $e_i$ steps, and each quotient is isomorphic to the residue field $\kappa(x_i)$. So $F_i$ has the dimension $e_i[\kappa(x_i) : \kappa(y)]$ over $\kappa(y)$. The sum of these dimensions is $n$.
 :::
 
-For $\mathbb{Z}[i]$ we have $n = 2$. So a fibre is of one of three kinds: two points with $e = 1$ and degree $1$, one point with $e = 1$ and degree $2$, or one point with $e = 2$ and degree $1$. By @prop:ufd-gaussian-mod-p and @thm:ufd-gaussian-primes the first kind occurs for $p \equiv 1$ modulo $4$, the second for $p \equiv 3$ modulo $4$, and the third only for $p = 2$. The next section counts the same points with a program that knows nothing about Gaussian integers.
+For $\mathbb{Z}[i]$ we have $n = 2$. So a fibre is of one of three kinds: two points with $e = 1$ and degree $1$, one point with $e = 1$ and degree $2$, or one point with $e = 2$ and degree $1$. By @prop:ufd-gaussian-mod-p and @thm:ufd-gaussian-primes the first kind occurs for $p \equiv 1$ modulo $4$, the second for $p \equiv 3$ modulo $4$, and the third only for $p = 2$.
 
-## When fibres are empty or jump
+## When a fibre is empty
 
-The proposition needs that $B$ is free. Otherwise the number in @eq:aff-degree can change from fibre to fibre.
+The proposition needs that $B$ is free. Otherwise the number in @eq:aff-degree can change from fibre to fibre. Chapter 11 studies the condition of flatness, which forbids some of these jumps.
 
 ::: example ex:aff-half-fibres (A curve that misses a point)
-Let $B = \mathbb{Z}[x]/(2x - 1)$. Since $x$ is an inverse of $2$, this ring is $\mathbb{Z}[1/2]$ (@prop:lclz-away-quotient), and $\operatorname{Spec} B \to \operatorname{Spec}\mathbb{Z}$ is the inclusion of the open set $D(2)$. Over an odd prime $p$ the fibre has the ring $\mathbb{F}_p$, one point. Over $2$ the ring is $\mathbb{F}_2[x]/(-1) = 0$, so the fibre is the empty scheme. This agrees with @ex:aff-half. So $\operatorname{Spec} B$ is a closed subset of the affine line over $\mathbb{Z}$, and its image in $\operatorname{Spec}\mathbb{Z}$ is not closed.
-:::
-
-::: example ex:aff-jump (A fibre that is a whole line)
-Let $B = k[t, x]/(tx)$ over $k[t]$. Over $t = c$ with $c \ne 0$ the ring is $k[x]/(cx) = k$, one point. Over $t = 0$ the ring is $k[x]$, a whole line. The space $\operatorname{Spec} B$ consists of the two axes $t = 0$ and $x = 0$ of the plane, and the first axis lies over one point. Chapter 11 studies the condition of flatness, which forbids such jumps.
+Let $B = \mathbb{Z}[x]/(2x - 1)$. Since $x$ is an inverse of $2$, this ring is $\mathbb{Z}[1/2]$ (@prop:lclz-away-quotient), and $\operatorname{Spec} B \to \operatorname{Spec}\mathbb{Z}$ is the inclusion of the open set $D(2)$. Over an odd prime $p$ the fibre has the ring $\mathbb{F}_p$, one point. Over $2$ the ring is $\mathbb{F}_2[x]/(-1) = 0$, so the fibre is the empty scheme. So $\operatorname{Spec} B$ is a closed subset of the affine line over $\mathbb{Z}$, and its image in $\operatorname{Spec}\mathbb{Z}$ is not closed.
 :::
 
 ::: check chk:aff-fibres

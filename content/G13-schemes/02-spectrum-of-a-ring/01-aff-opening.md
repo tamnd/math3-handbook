@@ -24,12 +24,7 @@ Which rational numbers have no pole outside $2$ and $3$? They are the numbers $a
 
 ## What we have to build
 
-There is one more point. The field $\mathbb{Q}$ is a field of values too: the homomorphism $\mathbb{Z} \to \mathbb{Q}$ gives the number $90$ the value $90$. Its kernel is the prime ideal $(0)$. So we take all prime ideals as points, and the space is $\operatorname{Spec}\mathbb{Z}$, which you know from A7. Our plan is as follows.
-
-- *Points and values.* Each point $x$ of $\operatorname{Spec} A$ has a field $\kappa(x)$, and each element of $A$ has a value there (@sec:aff-points).
-- *Functions.* The set $D(f)$ of the points where $f$ is not $0$ gets the ring $A_f$. These rings form a sheaf (@sec:aff-structure-sheaf).
-- *Maps.* A homomorphism $A \to B$ gives a map $\operatorname{Spec} B \to \operatorname{Spec} A$ that carries functions back, and there are no other maps (@sec:aff-duality).
-- *Closed pieces.* The rings $\mathbb{Z}/3$ and $\mathbb{Z}/9$ belong to the same point of $\operatorname{Spec}\mathbb{Z}$ with a different amount of detail (@sec:aff-nilpotents). After a list of examples (@sec:aff-gallery) we find the fibres of maps (@sec:aff-fibres), and a program glues fractions and finds the points of curves over $\mathbb{Z}$ (@sec:aff-computing).
+There is one more point. The field $\mathbb{Q}$ is a field of values too: the homomorphism $\mathbb{Z} \to \mathbb{Q}$ gives the number $90$ the value $90$. Its kernel is the prime ideal $(0)$. So we take all prime ideals as points, and the space is $\operatorname{Spec}\mathbb{Z}$, which you know from A7. What is missing is the functions on its open sets, for $\mathbb{Z}$ and for every other ring.
 
 ::: check chk:aff-opening
 1. Find the zeros of $100$ with their orders, and the values of $100$ at $3$ and at $7$.
