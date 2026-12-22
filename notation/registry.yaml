@@ -1658,6 +1658,8 @@ symbols:
         scope: N3
       - scope: A7/08-completion-artin-rees
         meaning: the ring of the p-adic integers, the completion of Z at (p)
+      - scope: T2/11-p-adic-numbers
+        meaning: the ring of the p-adic integers, the closed unit ball of Q_p
   - latex: '. \preceq .'
     meaning: a is below b in a partial order
     concept: partial-order
@@ -2398,6 +2400,8 @@ symbols:
         meaning: the covariance function K_H of fractional Brownian motion with the Hurst index H
       - scope: P4/12-continuous-martingales
         meaning: 'the number of the round trips that are complete by the time t, as K_t'
+      - scope: T2/11-p-adic-numbers
+        meaning: the completion of a number field K at a prime p of K, a finite extension of Q_p
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -8179,6 +8183,9 @@ symbols:
     meaning: the order of discriminant D, or the ring of integers O_K of a field K
     concept: imaginary-quadratic-order
     volume: T4
+    local:
+      - scope: T2/11-p-adic-numbers
+        meaning: the closed unit ball of the completion of a number field K at a prime p, the integral closure of Z_p in it
   - latex: '[., ., .]'
     meaning: the binary quadratic form a x^2 + b x y + c y^2
     concept: binary-quadratic-form
@@ -10987,4 +10994,13 @@ symbols:
   - latex: '\zeta_{.}'
     meaning: the root of unity e^{2 pi i/n}, as \zeta_n
     concept: cyclotomic-integer
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 11
+  - latex: '|x|_\infty'
+    meaning: the usual absolute value of a rational number x, beside the p-adic ones
+    concept: place-of-number-field
+    volume: T2
+  - latex: '|x|_{\mathfrak{p}}'
+    meaning: the absolute value of a number field that belongs to a prime p of K, the norm of p to the power -v_p(x)
+    concept: place-of-number-field
     volume: T2
