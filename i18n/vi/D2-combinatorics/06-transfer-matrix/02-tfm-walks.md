@@ -1,7 +1,7 @@
 ---
 title: Hành trình và định thức của I - xA
 source: content/D2-combinatorics/06-transfer-matrix/02-tfm-walks.md
-source_hash: "af5b79bc"
+source_hash: "807847ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Theo @eq:gf-fibonacci phần tử $(1, 2)$ là $\sum F_n x^n$, nên $A^n$ có ph
 
 Một hành trình đóng độ dài $n$ bắt đầu và kết thúc tại cùng một đỉnh. Số hành trình đóng bắt đầu tại $i$ là $(A^n)_{ii}$, và số tất cả các hành trình đóng có đánh dấu điểm xuất phát là vết $\operatorname{tr}(A^n)$. Hàm sinh của nó chỉ phụ thuộc vào $Q$.
 
-::: theorem thm:tfm-cycle-trace (Hành trình đóng và đạo hàm lôgarit)
+::: theorem thm:tfm-cycle-trace (Hành trình đóng và đạo hàm lôgarit) {lean="none: needs the log derivative of `det(I - xA)` over power series, long"}
 Cho $A$ là một ma trận $m \times m$ và $Q(x) = \det(I - xA)$. Khi đó
 $$ \sum_{n \ge 1} \operatorname{tr}(A^n) \, x^n = \frac{-x Q'(x)}{Q(x)} . $$ {#eq:tfm-cycle-trace}
 :::

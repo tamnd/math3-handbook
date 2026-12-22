@@ -1,7 +1,7 @@
 ---
 title: "Những mã tốt có thể viết ra được"
 source: content/D5-coding-theory/04-bounds/07-cbd-explicit.md
-source_hash: "a3564390"
+source_hash: "a0e56899"
 translator: agent
 reviewed_by: ""
 ---

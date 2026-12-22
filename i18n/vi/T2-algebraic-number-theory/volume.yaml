@@ -1,0 +1,24 @@
+code: T2
+title: "Lý thuyết số đại số"
+slug: algebraic-number-theory
+level: undergraduate
+year: 4
+budget: 450
+prerequisites: [T1, A7, N5]
+lean_lib: T2
+chapters:
+  - 01-number-fields
+  - 02-norm-trace-discriminant
+  - 03-ideal-factorization
+  - 04-ramification
+  - 05-geometry-of-numbers
+  - 06-class-group
+  - 07-unit-theorem
+  - 08-quadratic-fields
+  - 09-cyclotomic-fields
+  - 10-dedekind-zeta
+  - 11-p-adic-numbers
+source: content/T2-algebraic-number-theory/volume.yaml
+source_hash: "b26f2099"
+translator: agent
+reviewed_by: ""

@@ -104,11 +104,11 @@ Let $e \ne 0$ be a vector normal to $a$, and write the points as $x = x_0 + sa +
 :::
 
 ::: solution exr:pfo-cube-root
-1. $\Phi_T' = 1 + Tg'$ is $0$ at $\xi_0$. Since $g'$ has a minimum there, $g''(\xi_0) = 0$ and so $\Phi_T''(\xi_0) = 0$. The third derivative is $Tg'''(\xi_0)$. For $\xi \ne \xi_0$ we have $\Phi_T' > 0$, so $\Phi_T$ is strictly increasing. As $g$ is bounded, $\Phi_T$ is unbounded in both directions, and it is a bijection.
+1. $\Phi_T' = 1 + Tg'$ is $0$ at $\xi_0$. Since $g'$ has a minimum there, $g''(\xi_0) = 0$ and so $\Phi_T''(\xi_0) = 0$. The third derivative is $Tg'''(\xi_0)$. We have $\Phi_T' \ge 0$, with $0$ only at isolated points, so $\Phi_T$ is strictly increasing. As $g$ is bounded, $\Phi_T$ is unbounded in both directions, and it is a bijection.
 2. Let $x = \Phi_T(\xi)$ and $\eta = \xi - \xi_0$. Then $\Phi_T(\xi_0) = x^*$, and Taylor's formula gives $x - x^* = \frac16 Tg'''(\xi_0) \eta^3 (1 + o(1))$. The inverse of $\Phi_T$ is continuous, so $\eta \to 0$ as $x \to x^*$, and $\eta = \big( \frac{6(x - x^*)}{Tg'''(\xi_0)} \big)^{1/3}(1 + o(1))$. Now $u - g(\xi_0) = g(\xi) - g(\xi_0) = -\frac1T \eta (1 + o(1))$.
 3. For the bump, $\xi_0 = \frac{1}{\sqrt3}$, $x^* = \sqrt3$ and $g'' = (6\xi^2 - 2)(1 + \xi^2)^{-3}$. At $\xi_0$ the first factor is $0$, so $g'''(\xi_0) = 12\xi_0 (1 + \xi_0^2)^{-3} = \frac{12}{\sqrt3} \cdot \frac{27}{64} = \frac{81}{16\sqrt3}$. Then $Tg'''(\xi_0) = \frac{8}{3\sqrt3} \cdot \frac{81}{16\sqrt3} = \frac92$, and
 $$ u(x, T) - \tfrac34 \approx -\tfrac{3\sqrt3}{8} \big( \tfrac43 (x - \sqrt3) \big)^{1/3} . $$
-For the sine, $\xi_0 = x^* = \pi$, $T = 1$ and $g'''(\pi) = 1$. The other minima of $g'$ are at isolated points, so $\Phi_T$ is still strictly increasing. We get $u \approx -\big( 6(x - \pi) \big)^{1/3}$. In both cases the tangent is vertical, as for a cube root.
+For the sine, $\xi_0 = x^* = \pi$, $T = 1$ and $g'''(\pi) = 1$. The minima of $g'$ are at the isolated points $\pi + 2\pi k$. We get $u \approx -\big( 6(x - \pi) \big)^{1/3}$. In both cases the tangent is vertical, as for a cube root.
 :::
 
 ::: solution exr:pfo-two-transports

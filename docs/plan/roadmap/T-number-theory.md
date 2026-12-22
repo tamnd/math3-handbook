@@ -68,7 +68,7 @@ year: 4
 prereqs: [T1, A7, N5]
 pages: 450
 msc: [11R]
-status: planned
+status: writing
 ```
 
 **Why read it.** In $\mathbb{Z}[\sqrt{-5}]$ factorization into irreducibles is not unique, and Kummer saw that this blocked a proof of Fermat's Last Theorem. Ideals restore unique factorization, and the class group measures what is lost. This volume proves the finiteness of the class group, the structure of the units, and the formula that ties them to the zeta function of the field.
