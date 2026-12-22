@@ -3920,6 +3920,8 @@ symbols:
         scope: D3
       - meaning: the genus of a compact Riemann surface X
         scope: G6
+      - scope: P4/13-donsker
+        meaning: 'the last zero of a path x on [0, 1], as g(x)'
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -4091,6 +4093,8 @@ symbols:
         scope: T4/11-congruent-numbers
       - scope: G6/07-abel-jacobi
         meaning: the Abel-Jacobi map, and its extension to divisors
+      - scope: P4/13-donsker
+        meaning: 'the time that a path x on [0, 1] spends above 0, as A(x)'
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -8658,6 +8662,8 @@ symbols:
     local:
       - scope: P4/10-brownian-construction
         meaning: the normal coefficients of the Wiener series
+      - scope: P4/13-donsker
+        meaning: 'the steps of a random walk'
   # P3 Probability Theory, Chapter 12, symbol tables
   - latex: 'Pf'
     meaning: the function x \mapsto \int f(y) \, P(x, dy)
@@ -8698,6 +8704,8 @@ symbols:
         scope: P3/13-brownian-motion
       - meaning: the property of a tournament that every k players are beaten by one other player
         scope: D4/01-first-moment
+      - scope: P4/13-donsker
+        meaning: 'a random walk with i.i.d. steps'
   - latex: '\widetilde{W}_n'
     meaning: the polygon of the rescaled simple random walk on [0, 1]
     volume: P3

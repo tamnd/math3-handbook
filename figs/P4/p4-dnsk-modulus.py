@@ -29,23 +29,23 @@ for d, m in A:
         assert abs(m / SHARED[d] - 1) < 0.15
 assert abs(A[0][1] - 0.1) < 1e-9 and abs(B[0][1] - 1 / 40) < 1e-9
 
-ALT = ("Three rising lines of points on logarithmic scales. The lines for 100 and for 1600 steps nearly agree on the "
-       "right half. The line for 1600 steps goes on to smaller distances and falls below 0.03. The third line has the "
+ALT = ("Three rising lines of points on logarithmic scales. The lines for 100 and for 1600 steps nearly agree at "
+       "the right end. The line for 1600 steps goes on to smaller distances and falls below 0.03. The third line has the "
        "same form as the second one and is higher.")
 
 
 @figure("p4-dnsk-modulus", size=(0.72 * FULL, 2.3), aspect="auto", alt=ALT)
 def draw(c):
     lg = math.log10
-    c.axes(-3.35, 0, -1.8, 1.15, xlabel=r"\delta", ylabel="", xticks=[-3, -2, -1], yticks=[-1, 0, 1],
-           xticklabels=["10^{-3}", "10^{-2}", "10^{-1}"], yticklabels=["0.1", "1", "10"], over=0.1, zero="")
+    c.axes(-3.35, 0, -1.8, 1.15, xlabel=r"\delta", ylabel=r"\omega_x(\delta)", xticks=[-3, -2, -1], yticks=[-1, 0, 1],
+           xticklabels=["10^{-3}", "10^{-2}", "10^{-1}"], yticklabels=["0.1", "1", "10"], over=0.1, zero="", origin=(-3.35, -1.8))
     third = [(d, 4 * m) for d, m in B]
     for pts, col, dash in ((third, "series3", "dotted"), (B, "series2", "solid"), (A, "series1", "dashed")):
         q = [(lg(d), lg(m)) for d, m in pts]
         c.curve(q, color=col, width=0.9, dash=dash)
         for p in q:
             c.point(p, color=col, r=1.5)
-    c.label((lg(B[3][0]), lg(4 * B[3][1])), "1600 steps, divided by 10", pos="above left", size="footnotesize",
+    c.label((lg(B[3][0]), lg(4 * B[3][1])), r"\text{1600 steps, divided by 10}", pos="above left", size="footnotesize",
             color="series3")
-    c.label((lg(B[4][0]), lg(B[4][1])), "n = 1600", pos="below right", size="footnotesize", color="series2")
-    c.label((lg(A[0][0]), lg(A[0][1])), "n = 100", pos="above left", size="footnotesize", color="series1")
+    c.label((lg(B[1][0]), lg(B[1][1])), "n = 1600", pos="below right", size="footnotesize", color="series2")
+    c.label((lg(A[0][0]), lg(A[0][1])), "n = 100", pos="below right", size="footnotesize", color="series1")

@@ -6,7 +6,7 @@ This section explains a limit law that P2 uses. The rest of the chapter does not
 
 ## The largest gap of an empirical distribution function {#sec:dnsk-link-p2 link=P2}
 
-Let $U_1, \ldots, U_n$ be independent and uniform on $[0, 1]$, with the empirical distribution function $F_n(t) = \frac1n \#\{i : U_i \le t\}$. For fixed $t$ the number $n F_n(t)$ is binomial. So $\sqrt n (F_n(t) - t)$ tends in law to $N(0, t (1 - t))$, which is the law of a [[brownian-bridge|Brownian bridge]] at the time $t$. At several times the limit is the vector of the bridge, by the central limit theorem for the vectors of the indicators $\mathbf{1}\{U_i \le t_j\}$, whose covariances are $\min(s, t) - st$. As in @thm:dnsk-donsker the whole path converges.
+Let $U_1, \ldots, U_n$ be independent and uniform on $[0, 1]$, with the empirical distribution function $F_n(t) = \frac1n \#\{i : U_i \le t\}$. For fixed $t$ the number $n F_n(t)$ is binomial. So $\sqrt n (F_n(t) - t)$ tends in law to $N(0, t (1 - t))$, which is the law of a [[brownian-bridge|Brownian bridge]] at the time $t$. At several times the limit is the vector of the bridge, by the central limit theorem for the vectors of the indicators $\mathbf{1}\{U_i \le t_j\}$, whose covariances are $\min(s, t) - st$. As in @thm:dnsk-donsker the whole path converges (@fig:dnsk-bridge).
 
 The function $F_n$ has jumps, so it is not in $C[0, 1]$. Let $U_{(1)} \le \cdots \le U_{(n)}$ be the points in order, and let $G_n$ be the polygon through $(0, 0)$, the points $(U_{(i)}, \frac{i}{n+1})$ and $(1, 1)$. Almost surely the $U_{(i)}$ are different, and then $\lvert F_n - G_n \rvert \le \frac1n$. So $G_n$ has the same limits.
 

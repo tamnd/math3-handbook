@@ -2,7 +2,7 @@
 title: Donsker's theorem
 ---
 
-Now let $\xi_1, \xi_2, \ldots$ be i.i.d. with the mean $0$ and the variance $\sigma^2 \in (0, \infty)$, as in @def:dnsk-rescaled-walk. By @prop:dnsk-fdd-tight two things are left to prove for $\widetilde{W}_n$: the convergence at finitely many times, and tightness.
+Now let $\xi_1, \xi_2, \ldots$ be i.i.d. with the mean $0$ and the variance $\sigma^2 \in (0, \infty)$, as in @def:dnsk-rescaled-walk. By @prop:dnsk-fdd-tight two things are left to prove for $\widetilde{W}_n$: the convergence at finitely many times (@fig:dnsk-fdd shows it for two times), and tightness.
 
 ## Finitely many times
 
@@ -25,7 +25,7 @@ The time $t_i$ lies in the interval $[\frac{k}{n}, \frac{k+1}{n}]$ with $k = \lf
 :::
 
 ::: figure fig:dnsk-fdd {fig=p4-dnsk-fdd width=1.0 panels=2}
-The pair $(\widetilde{W}_n(\frac12), \widetilde{W}_n(1))$ in $1000$ simulated walks with the steps $E - 1$, from numpy seed $8$, for $n = 4$ and $n = 400$. The ellipses belong to $(B_{1/2}, B_1)$, which lies inside them with the probabilities $\frac12$ and $\frac{9}{10}$. For $n = 4$ all points satisfy $\widetilde{W}_n(\frac12) \ge -1$, and the cloud has a corner.
+The pair $(\widetilde{W}_n(\frac12), \widetilde{W}_n(1))$ in $500$ simulated walks with the steps $E - 1$, from numpy seed $8$, for $n = 4$ and $n = 400$. The ellipses belong to $(B_{1/2}, B_1)$, which lies inside them with the probabilities $\frac12$ and $\frac{9}{10}$. For $n = 4$ all points satisfy $\widetilde{W}_n(\frac12) \ge -1$, and the cloud has a corner.
 :::
 
 ## The maximum of a block

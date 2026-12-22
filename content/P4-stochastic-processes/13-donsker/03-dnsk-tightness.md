@@ -17,7 +17,7 @@ By the theorem of Arzelà and Ascoli (N3, @thm:asc-arzela-ascoli) a set $F \subs
 :::
 
 ::: definition def:dnsk-modulus-tight (Uniformly small modulus)
-Let $\mu_1, \mu_2, \ldots$ be laws on $C[0, 1]$. They have a **uniformly small modulus** if for each $\varepsilon > 0$
+Let $\mu_1, \mu_2, \ldots$ be laws on $C[0, 1]$. They have a uniformly small modulus if for each $\varepsilon > 0$
 $$ \lim_{\delta \to 0} \limsup_{n \to \infty} \mu_n\{x : \omega_x(\delta) \ge \varepsilon\} = 0 . $$ {#eq:dnsk-small-modulus}
 :::
 
@@ -58,7 +58,7 @@ $$ \lvert x(s) - x(t) \rvert \le \lvert x(s) - x(t_{j-1}) \rvert + \lvert x(t_{j
 
 The last block may be shorter than $\delta$. For laws, the lemma and the union bound give
 $$ \mu\{\omega_x(\delta) \ge \varepsilon\} \le \sum_{j=1}^r \mu\Big\{ \max_{t_{j-1} \le s \le t_j} \lvert x(s) - x(t_{j-1}) \rvert \ge \tfrac\varepsilon3 \Big\} . $$ {#eq:dnsk-block-bound}
-There are about $\frac1\delta$ blocks. So condition 2 holds if the oscillation in one block of the length $\delta$ exceeds $\frac\varepsilon3$ with a probability that is small compared with $\delta$.
+There are about $\frac1\delta$ blocks. So condition 2 holds if the oscillation in one block of the length $\delta$ exceeds $\frac\varepsilon3$ with a probability that is small compared with $\delta$. For the rescaled walks the modulus settles as $n$ grows (@fig:dnsk-modulus).
 
 ::: figure fig:dnsk-modulus {fig=p4-dnsk-modulus width=0.72}
 The median of $\omega_x(\delta)$ over $400$ simulated paths from numpy seed $5$, on logarithmic scales. For the rescaled walks with $n = 100$ and $n = 1600$ steps $\pm 1$ the points at $\delta \ge 0.08$ differ by less than $15$ percent. The walk with $1600$ steps divided by $10$ instead of $40$ is $4$ times as high.

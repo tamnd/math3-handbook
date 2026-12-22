@@ -16,7 +16,7 @@ where $\Phi$ is the distribution function of $N(0, 1)$.
 The functional $x \mapsto \max_t x(t)$ is continuous on $C[0, 1]$. A path that is linear between the times $\frac kn$ has its maximum at one of them. So $\max_{k \le n} S_k / (\sigma \sqrt n) = \max_t \widetilde{W}_n(t) \Rightarrow \max_{t \le 1} B_t$. The limit has the law of $\lvert B_1 \rvert$ by @cor:ctm-maximum. Its distribution function $2 \Phi(a) - 1$, $a \ge 0$, is continuous, so P3, @prop:wconv-cdf gives the last claim.
 :::
 
-For the steps $\pm 1$ this is P3, @eq:brown-walk-max-limit, which comes from an exact reflection of the walk. A walk with general steps jumps over the level, and an exact reflection is not possible. The theorem shows that the jump does not matter in the limit.
+For the steps $\pm 1$ this is P3, @eq:brown-walk-max-limit, which comes from an exact reflection of the walk. A walk with general steps jumps over the level, and an exact reflection is not possible. The theorem shows that the jump does not matter in the limit (@fig:dnsk-maximum).
 
 The mean converges too. By Doob's $L^2$ inequality (P3, @thm:mart-doob-lp) $\mathbb{E}[\max_k S_k^2] \le 4 n \sigma^2$, so the scaled maxima are uniformly integrable, and $\mathbb{E}[\max_{k \le n} S_k] / (\sigma \sqrt n) \to \sqrt{2/\pi} = 0.7979$ (P3, @prop:wconv-ui-means).
 

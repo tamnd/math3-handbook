@@ -103,7 +103,8 @@ So the laws have a uniformly small modulus, and @thm:dnsk-tightness applies.
 2. *Tightness.* Let $n \ge \frac1\delta$ and $i = \lfloor ns \rfloor$. The block $[s, s + \delta]$ lies in the time of the $m = \lceil n \delta \rceil + 1 \le 3 n \delta$ steps after $i$. So the maximum over the block is at most $\frac{2}{\sqrt n} \max_{j \le m} \lvert S_{i+j} - S_i \rvert$. The proof of part 1 of @lem:dnsk-maximal uses only independence and the variances. Since $\mathbb{E}[\xi_k^4] \le c^2$, we have $\mathbb{E}[(S_{i+m} - S_i)^4] \le c^2 m + 3 m^2$. For $\lambda = \frac14 \varepsilon \sqrt n$ and $96 \delta \le \varepsilon^2$ we have $\lambda^2 \ge 2m$, so the probability in part 1 is at most
 $$ 2 \, \mathbb{P}(\lvert S_{i+m} - S_i \rvert \ge \lambda) \le \frac{2 \cdot 256 \, (3 c^2 n \delta + 27 n^2 \delta^2)}{\varepsilon^4 n^2} $$
 for all $s$. Its upper limit in $n$ is a constant times $\delta^2 / \varepsilon^4$, which is small compared with $\delta$.
-*Finitely many times.* In the proof of @lem:dnsk-fdd replace the central limit theorem by the theorem of Lindeberg and Feller (P3, @thm:lind-lindeberg-feller). Its condition holds, since the steps are bounded and the variance of a block tends to infinity. The largest step over $\sqrt n$ is at most $c / \sqrt n$. Now use @prop:dnsk-fdd-tight.
+
+   *Finitely many times.* In the proof of @lem:dnsk-fdd replace the central limit theorem by the theorem of Lindeberg and Feller (P3, @thm:lind-lindeberg-feller). Its condition holds, since the steps are bounded and the variance of a block tends to infinity. The largest step over $\sqrt n$ is at most $c / \sqrt n$. Now use @prop:dnsk-fdd-tight.
 :::
 
 ::: solution exr:dnsk-exponential-ks

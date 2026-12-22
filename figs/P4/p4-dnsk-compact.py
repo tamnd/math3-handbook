@@ -28,7 +28,8 @@ ALT = ("Two panels. In panel a a grey region opens to the right from the origin,
 def compact(a, b):
     root = [((k / 60) ** 2, k / 60) for k in range(61)]
     a.region(root + [(x, -y) for x, y in reversed(root)], color="muted", k=0.35)
-    a.axes(0, 1, -1.05, 1.05, xlabel="t", ylabel="x(t)", xticks=[1], yticks=[-1, 1], over=0.08, zero="", halo=True)
+    a.axes(0, 1, -1.05, 1.05, xlabel="t", ylabel="x(t)", xticks=[1], yticks=[-1, 1], over=0.14, zero="", bare="x1")
+    a.label((1, 0), "1", pos="above right", size="footnotesize")
     for i, x in enumerate(PATHS, start=1):
         a.curve([((k / 150) ** 2, x((k / 150) ** 2)) for k in range(151)], color=f"series{i}", width=1.0)
     b.axes(0, 1, 0, 1.15, xlabel="t", ylabel="x_n(t)", xticks=[1], yticks=[1], over=0.08)

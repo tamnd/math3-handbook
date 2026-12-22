@@ -14,10 +14,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\xi_k$, $S_k$, $\sigma^2$ | the steps, the walk and the variance of a step | @sec:dnsk-opening |
+| $\xi_k$, $S_k$ | the steps, and the walk | @sec:dnsk-opening |
 | $\widetilde{W}_n$ | the rescaled walk, a random element of $C[0, 1]$ | @sec:dnsk-opening |
 | $E$ | an exponential variable with the mean $1$ | @sec:dnsk-opening |
-| $h$, $D_h$ | a functional on $C[0, 1]$, and the set of the paths at which it is not continuous | @sec:dnsk-space |
+| $h$ | a real functional on $C[0, 1]$ | @sec:dnsk-space |
 | $A(x)$, $g(x)$ | the time above $0$ and the last zero of a path $x$ | @sec:dnsk-space |
 | $\omega_x(\delta)$ | the modulus of continuity of the path $x$ | @sec:dnsk-tightness |
 | $u_{2k}$ | the probability that the simple walk is at $0$ at the time $2k$ | @sec:dnsk-uses |
@@ -25,3 +25,5 @@ title: Summary
 | $(U, V)$, $\tau$ | the random levels, and the exit time from $(U, V)$ | @sec:dnsk-skorokhod |
 | $B^{(n)}$ | the Brownian motion $B_{nt} / \sqrt n$ | @sec:dnsk-skorokhod |
 | $\psi(t)$ | $\sqrt{2 t \log \log t}$ | @sec:dnsk-lil |
+
+The variance of a step is $\sigma^2$. The set $D_h$ of the paths at which $h$ is not continuous is defined in @sec:dnsk-space.

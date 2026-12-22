@@ -21,7 +21,7 @@ ALT = ("Three panels with the time from 0 to 1. Each has two paths from 0 in two
 @figure("p4-dnsk-opening", size=(FULL, 1.9), panels=3, aspect="auto", alt=ALT)
 def opening(*cells):
     for c, n, (p, q) in zip(cells, SIZES, PATHS):
-        c.axes(0, 1, -2.2, 2.2, xlabel="t", ylabel="", xticks=[1], yticks=[-1, 1], over=0.08, zero="", halo=True)
+        c.axes(0, 1, -2.2, 2.2, xlabel="t", ylabel="", xticks=[1], yticks=[-1, 1], over=0.17, zero="", halo=True)
         t = np.arange(n + 1) / n
         w = 0.9 if n == 10 else 0.6 if n == 100 else 0.4
         c.curve(thin(t, p, 170), color="series1", width=w)

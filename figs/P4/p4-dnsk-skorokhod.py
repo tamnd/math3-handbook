@@ -33,7 +33,7 @@ def draw(a, b):
     a.axes(0, ta, -1.2, 2.2, xlabel="t", ylabel="", xticks=[1], yticks=[-1, 2], over=0.08 * ta, zero="", halo=True)
     for y in (-1, 2):
         a.path([(0, y), (ta, y)], color="ink", width=0.8)
-    b.axes(0, tb, -1.1, 1.1, xlabel="t", ylabel="", xticks=[0.5], yticks=[-1, 1], over=0.08 * tb, zero="", halo=True)
+    b.axes(0, tb, -1.1, 1.1, xlabel="t", ylabel="", xticks=[0.2], yticks=[-1, 1], over=0.08 * tb, zero="", halo=True)
     for c, paths in ((a, FIRST), (b, SECOND)):
         for i, p in enumerate(paths, start=1):
             end = (len(p) - 1) * H

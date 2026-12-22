@@ -29,19 +29,21 @@ for _ in range(4):
     q = np.maximum.accumulate((s / PSI)[::-1])[::-1]
     TAILS.append([(1 + 6 * k / 300, round(float(q[min(len(n) - 1, np.searchsorted(LG, 1 + 6 * k / 300))]), 3))
                   for k in range(301)])
+assert sum(t[0][1] > 1 for t in TAILS) == 2 and all(t[-1][1] < 0.6 for t in TAILS)
 if __name__ == "__main__":
     print([(min(y for _, y in r), max(y for _, y in r)) for r in ROOTS], [(t[0], t[-1]) for t in TAILS])
 
 ALT = ("Two panels with a logarithmic scale from 10 to 10 million. In panel a four ragged paths move between two "
        "dashed curves that open extremely slowly from about 1.3 to about 2.4 above and below the axis. In panel b four "
-       "falling stair curves lie below or near a dashed line at the height 1.")
+       "falling stair curves are drawn with a dashed line at the height 1. Two of them start above it, and all end "
+       "below 0.6.")
 
 
 @figure("p4-dnsk-lil", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def draw(a, b):
     ticks = {"xticks": [1, 3, 5, 7], "xticklabels": ["10", "10^3", "10^5", "10^7"]}
-    a.axes(1, 7, -3, 3, xlabel="n", ylabel="", yticks=[-2, 2], over=0.3, zero="", halo=True, **ticks)
-    b.axes(1, 7, -1, 1.5, xlabel="n", ylabel="", yticks=[-1, 1], over=0.3, zero="", halo=True, **ticks)
+    a.axes(1, 7, -3, 3, xlabel="n", ylabel="", yticks=[-2, 2], over=0.6, zero="", halo=True, **ticks)
+    b.axes(1, 7, 0, 1.5, xlabel="n", ylabel="", yticks=[1], over=0.6, zero="", halo=True, **ticks)
     env = [(1 + k / 10, math.sqrt(2 * math.log(math.log(10) * (1 + k / 10)))) for k in range(61)]
     for sign in (1, -1):
         a.curve([(x, sign * y) for x, y in env], color="ink", width=0.9, dash="dashed")

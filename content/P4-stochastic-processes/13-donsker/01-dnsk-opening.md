@@ -14,10 +14,6 @@ that is linear on each interval $[\frac{k-1}{n}, \frac kn]$. We call $\xi_k$ the
 
 The time shrinks by the factor $n$ and the height by $\sigma \sqrt n$. So $\widetilde{W}_n(1)$ has the variance $1$ for every $n$, and the central limit theorem says that its law tends to $N(0, 1)$.
 
-::: figure fig:dnsk-opening {fig=p4-dnsk-opening width=1.0 panels=3}
-Rescaled walks for $n = 10$, $100$ and $10^4$. In each panel one path has steps $\pm 1$ and the other has the steps $E - 1$. All are simulated, from numpy seed $13$. For $n = 10$ the edges of the first path have only two slopes.
-:::
-
 ::: algorithm alg:dnsk-rescale (Rescaling a walk)
 ```go file=examples/P4/donsker/donsker.go region=rescale
 // Rescale returns the values at the times k/n, k = 0, ..., n, of the rescaled
