@@ -5573,6 +5573,116 @@
   home: C6/05-z-transform/08-ztrf-realization
   prerequisites: [transfer-function, condition-number]
 
+# C6 Signal Processing, Chapter 6
+- id: spectrogram
+  term:
+    en: spectrogram
+    vi: phổ đồ
+  forms:
+    en: [spectrograms]
+  home: C6/06-time-frequency/02-tfrq-stft
+  prerequisites: [short-time-fourier-transform]
+  mathlib: none
+- id: constant-overlap-add
+  term:
+    en: constant overlap-add
+    vi: cộng chồng hằng số
+  forms:
+    en: [constant overlap-add condition]
+    vi: [điều kiện cộng chồng hằng số]
+  home: C6/06-time-frequency/03-tfrq-discrete
+  prerequisites: [short-time-fourier-transform]
+  mathlib: none
+- id: griffin-lim-algorithm
+  term:
+    en: Griffin-Lim algorithm
+    vi: thuật toán Griffin-Lim
+  home: C6/06-time-frequency/03-tfrq-discrete
+  prerequisites: [spectrogram]
+  mathlib: none
+- id: hilbert-space-frame
+  term:
+    en: frame of a Hilbert space
+    vi: khung của không gian Hilbert
+  forms:
+    en: [frames of a Hilbert space, tight frame, tight frames]
+    vi: [khung chặt]
+  home: C6/06-time-frequency/04-tfrq-frames
+  prerequisites: [hilbert-space]
+  mathlib: none
+- id: dual-frame
+  term:
+    en: dual frame
+    vi: khung đối ngẫu
+  forms:
+    en: [dual frames]
+  home: C6/06-time-frequency/04-tfrq-frames
+  prerequisites: [hilbert-space-frame]
+  mathlib: none
+- id: gabor-frame
+  term:
+    en: Gabor frame
+    vi: khung Gabor
+  forms:
+    en: [Gabor frames, Gabor system, Gabor systems]
+    vi: [hệ Gabor]
+  home: C6/06-time-frequency/05-tfrq-gabor
+  prerequisites: [hilbert-space-frame, short-time-fourier-transform]
+  mathlib: none
+- id: balian-low-theorem
+  term:
+    en: Balian-Low theorem
+    vi: định lý Balian-Low
+  home: C6/06-time-frequency/06-tfrq-balian-low
+  prerequisites: [gabor-frame, heisenberg-uncertainty-principle]
+  mathlib: none
+- id: modified-discrete-cosine-transform
+  term:
+    en: modified discrete cosine transform
+    vi: biến đổi côsin rời rạc cải biên
+  forms:
+    en: [modified discrete cosine transforms]
+  home: C6/06-time-frequency/07-tfrq-mdct
+  prerequisites: [constant-overlap-add]
+  mathlib: none
+- id: analytic-signal
+  term:
+    en: analytic signal
+    vi: tín hiệu giải tích
+  forms:
+    en: [analytic signals]
+  home: C6/06-time-frequency/08-tfrq-chirp
+  prerequisites: [hilbert-transform]
+  mathlib: none
+- id: instantaneous-frequency
+  term:
+    en: instantaneous frequency
+    vi: tần số tức thời
+  forms:
+    en: [instantaneous frequencies]
+  home: C6/06-time-frequency/08-tfrq-chirp
+  prerequisites: [analytic-signal]
+  mathlib: none
+- id: chirp
+  term:
+    en: chirp
+    vi: tín hiệu chirp
+  forms:
+    en: [chirps]
+    vi: [chirp]
+  home: C6/06-time-frequency/08-tfrq-chirp
+  prerequisites: [instantaneous-frequency]
+  mathlib: none
+- id: wigner-distribution
+  term:
+    en: Wigner distribution
+    vi: phân bố Wigner
+  forms:
+    en: [Wigner distributions]
+  home: C6/06-time-frequency/08-tfrq-chirp
+  prerequisites: [fourier-transform]
+  mathlib: none
+
 # C6 Signal Processing, Chapter 8: Image processing.
 - id: digital-image
   term:
