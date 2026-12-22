@@ -1,7 +1,7 @@
 ---
 title: "Phép trải rộng"
 source: content/G13-schemes/05-properties-of-morphisms/07-mph-spreading.md
-source_hash: "b44d3fa7"
+source_hash: "4c6e0f1a"
 translator: agent
 reviewed_by: ""
 ---

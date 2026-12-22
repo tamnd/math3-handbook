@@ -1,7 +1,7 @@
 ---
 title: "Số chiều"
 source: content/G13-schemes/05-properties-of-morphisms/06-mph-dimension.md
-source_hash: "050ae40c"
+source_hash: "a1404030"
 translator: agent
 reviewed_by: ""
 ---
