@@ -1,0 +1,12 @@
+key: degiorgi1968
+type: article
+authors: [Ennio De Giorgi]
+last_names: [De Giorgi]
+title: "Un esempio di estremali discontinue per un problema variazionale di tipo ellittico"
+journal: Bollettino dell'Unione Matematica Italiana, serie IV
+volume: 1
+year: 1968
+pages: 135-137
+url: https://zbmath.org/3249225
+open: false
+note: Gives a linear elliptic system with bounded measurable coefficients whose solution is not bounded.

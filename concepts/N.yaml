@@ -10769,6 +10769,75 @@
   home: N11/10-krylov-safonov/08-eks-computing
   prerequisites: [nondivergence-form-operator, maximum-principle-elliptic]
   mathlib: none
+# N11 Elliptic Equations, Chapter 12
+- id: elliptic-system
+  term:
+    en: elliptic system
+    vi: hệ elliptic
+  forms:
+    en: [elliptic systems]
+    vi: [các hệ elliptic]
+  home: N11/12-elliptic-systems/01-esy-opening
+  prerequisites: [uniformly-elliptic-operator, weak-solution-elliptic]
+  mathlib: none
+- id: linear-elasticity-system
+  term:
+    en: linear elasticity
+    vi: đàn hồi tuyến tính
+  home: N11/12-elliptic-systems/01-esy-opening
+  prerequisites: [elliptic-system]
+  mathlib: none
+- id: legendre-condition
+  term:
+    en: Legendre condition
+    vi: điều kiện Legendre
+  forms:
+    en: [condition of Legendre]
+    vi: [các điều kiện Legendre]
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [elliptic-system]
+  mathlib: none
+- id: legendre-hadamard-condition
+  term:
+    en: Legendre-Hadamard condition
+    vi: điều kiện Legendre-Hadamard
+  forms:
+    en: [condition of Legendre and Hadamard]
+    vi: [các điều kiện Legendre-Hadamard]
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [legendre-condition]
+  mathlib: none
+- id: garding-inequality
+  term:
+    en: Gårding's inequality
+    vi: bất đẳng thức Gårding
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [legendre-hadamard-condition, coercive-bilinear-form]
+  mathlib: none
+- id: korn-inequality
+  term:
+    en: Korn's inequality
+    vi: bất đẳng thức Korn
+  home: N11/12-elliptic-systems/03-esy-elasticity
+  prerequisites: [linear-elasticity-system]
+  mathlib: none
+- id: partial-regularity
+  term:
+    en: partial regularity
+    vi: tính chính quy từng phần
+  home: N11/12-elliptic-systems/07-esy-partial
+  prerequisites: [elliptic-system, reverse-holder-inequality, hausdorff-measure]
+  mathlib: none
+- id: singular-set-elliptic
+  term:
+    en: singular set
+    vi: tập kỳ dị
+  forms:
+    en: [singular sets]
+    vi: [các tập kỳ dị]
+  home: N11/12-elliptic-systems/07-esy-partial
+  prerequisites: [partial-regularity]
+  mathlib: none
 - id: dyadic-cube
   term:
     en: dyadic cube

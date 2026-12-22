@@ -33,7 +33,9 @@ The energy in the ball $B_r$ goes to $0$, but only as fast as $r$. For a functio
 
 The function $\frac{x}{|x|}$ is bounded, and it is smooth except at one point. In De Giorgi's example too the solution is smooth except at one point. Can the bad points fill a line, a surface, or a whole ball? The next section answers this for systems of the form @eq:esy-gm-equation: they form a small set.
 
-The original paper has more than @prop:esy-giusti-miranda. It treats a variational integral with an integrand that is smooth in $u$ and $\nabla u$ and quadratic in $\nabla u$, and it finds a discontinuous minimizer in high dimensions. Even integrals $\int G(\nabla v) \, dx$ with a smooth and uniformly convex $G$, for which @thm:edg-smooth answers Hilbert's question in the case $N = 1$, can have minimizers that are not smooth. Šverák and Yan found minimizers of this kind that are not Lipschitz continuous [@sverakyan2002]. Mooney and Savin have examples in low dimensions [@mooneysavin2016].
+The paper of Giusti and Miranda starts from the integral $\int \big( |\nabla v|^2 + (B(v) : \nabla v)^2 \big) \, dx$. If its derivative at $u$ is $0$, then $u$ satisfies @eq:esy-gm-equation with one more term, which comes from the derivative of $B(v)$ in $v$. For $u = \frac{x}{|x|}$ this term is $0$ too. Indeed, for $|z| = 1$ the derivative of $B$ at $z$ in a direction $h$ is a combination of $h \otimes z + z \otimes h$ and $z \otimes z$, and both have the product $0$ with $I - z \otimes z$. So a smooth variational integral has a singular critical point.
+
+Even integrals $\int G(\nabla v) \, dx$ with a smooth and uniformly convex $G$, for which @thm:edg-smooth answers Hilbert's question in the case $N = 1$, can have minimizers that are not smooth. Šverák and Yan found minimizers of this kind that are not Lipschitz continuous [@sverakyan2002]. Mooney and Savin have examples in low dimensions [@mooneysavin2016].
 
 ::: check chk:esy-giusti-miranda
 1. Compute $|\nabla u|^2$ for $u = \frac{x}{|x|}$ in $\mathbb{R}^n$. For which $n$ is the energy in $B_1$ finite?

@@ -169,3 +169,29 @@ func TestKorn(t *testing.T) {
 		}
 	}
 }
+
+// The exponent as the zero of the residual, for the coupling k B with
+// k = 1/2, 1 and 2. The sign of the residual is its direction along x.
+func TestExponentByBisection(t *testing.T) {
+	x := []float64{0.3, 0.5, 0.4, 0.2, 0.1}
+	for n := 3; n <= 5; n++ {
+		m := float64(n)
+		for _, k := range []float64{0.5, 1, 2} {
+			lo, hi := 0.1, m/2
+			for hi-lo > 1e-9 {
+				p := (lo + hi) / 2
+				y := x[:n]
+				if dot([][]float64{Residual(Radial(k*(m-2), k*m), Power(p), y, 1e-3*Norm(y))}, [][]float64{y}) > 0 {
+					lo = p
+				} else {
+					hi = p
+				}
+			}
+			want := m / 2 * (1 - 1/math.Sqrt(4*k*k*(m-1)*(m-1)+1))
+			t.Logf("n = %d, k = %g: exponent %.5f", n, k, lo)
+			if math.Abs(lo-want) > 1e-6 {
+				t.Errorf("n = %d, k = %g: exponent %.6f, exact %.6f", n, k, lo, want)
+			}
+		}
+	}
+}
