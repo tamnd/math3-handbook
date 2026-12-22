@@ -2756,6 +2756,20 @@ D5 Chapter 4 (bounds) chose these words. The registry gives cận Singleton, mã
 | short words (of a random code, small weight) | các từ có trọng số nhỏ |
 | storage system; preprint | hệ thống lưu trữ; bản thảo |
 
+D5 Chapter 5 (finite fields for coding) chose these words. The registry gives đa thức nguyên thủy trên trường hữu hạn, lôgarit Zech, lớp kề chia đường tròn, cơ sở đối ngẫu theo vết, biến đổi Fourier trên trường hữu hạn and tìm kiếm Chien. The primitive polynomial of A4 (content 1) stays đa thức nguyên bản, apart from the finite-field sense đa thức nguyên thủy.
+
+| English | Vietnamese |
+|---|---|
+| repeated squaring; linear complexity | phép bình phương liên tiếp; độ phức tạp tuyến tính |
+| normal basis; trace; dual basis | cơ sở chuẩn tắc; vết; cơ sở đối ngẫu |
+| addition and subtraction logarithms | lôgarit cộng và lôgarit trừ |
+| Blahut's theorem; Delsarte's theorem | định lý Blahut; định lý Delsarte |
+| closed under rotation; reversed polynomial | đóng với phép quay; đa thức đảo ngược |
+| convolution becomes a product; inverse transform | tích chập trở thành tích; phép biến đổi ngược |
+| leading term | số hạng cao nhất |
+| state; period; cycle (of a shift register) | trạng thái; chu kỳ; chu trình |
+| package; tests; unitary | gói; phép thử; unita |
+
 ### 5.17 Partial differential equations (N9)
 
 The N9 front matter chose these words. The registry has no N9 concepts yet; it gives phương trình truyền nhiệt, toán tử Laplace, hàm Green, tính chất giá trị trung bình, phân bố ôn hòa, hàm làm trơn and định lý divergence, and the front matter follows it. When the N9 chapters make some of the words below registry concepts, the registry term rules.
