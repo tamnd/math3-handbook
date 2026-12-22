@@ -16,7 +16,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N8 | Fourier Analysis | undergraduate | 4 | N5, N7 | 400 |
 | N9 | Partial Differential Equations | undergraduate | 4 | N4, N8 | 450 |
 | N10 | Dynamical Systems | undergraduate | 3 | N4, G1 | 400 |
-| N11 | Elliptic Equations | graduate | | N9 | 450 |
+| N11 | Elliptic Equations | graduate | | N9 | 500 |
 | N12 | Spectral Theory | graduate | | N8 | 400 |
 | N13 | Harmonic Analysis | graduate | | N8 | 450 |
 | N14 | Operator Algebras | graduate | | N12 | 450 |
@@ -440,7 +440,7 @@ level: graduate
 prereqs: [N10, N7, P3]
 pages: 400
 msc: [37A, 28D]
-status: planned
+status: writing
 ```
 
 **Why read it.** Ergodic theory studies the statistics of orbits: how much time a typical orbit spends in a given set. Its theorems give a law of large numbers for dynamics, and its methods prove results in number theory and combinatorics, such as Szemerédi's theorem on arithmetic progressions.

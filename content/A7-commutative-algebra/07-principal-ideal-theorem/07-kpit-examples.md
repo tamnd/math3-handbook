@@ -22,6 +22,9 @@ Their images $s^{3i} t^{3j}$, $s^{3i + 2} t^{3j + 1}$ and $s^{3i + 1} t^{3j + 2}
 3. Let $\mathfrak{m} = (x, y, z, w)$. The ideal $\mathfrak{P}$ contains no nonzero form of degree below $2$, and its forms of degree $2$ are the combinations of the three minors, which are linearly independent. Every element of $\mathfrak{m}\mathfrak{P}$ has only terms of degree $3$ and more. So taking the part of degree $2$ maps $\mathfrak{P}/\mathfrak{m}\mathfrak{P}$ onto a space of dimension $3$. If $\mathfrak{P} = (g_1, g_2)$, the classes of $g_1$ and $g_2$ would span $\mathfrak{P}/\mathfrak{m}\mathfrak{P}$, which is impossible.
 :::
 
+::: lean prop:kpit-twisted-cubic
+:::
+
 The minors of a $2 \times n$ matrix of linear forms are quadrics, and a short program lists them.
 
 ::: algorithm alg:kpit-minors (The $2 \times 2$ minors of a $2 \times n$ matrix)

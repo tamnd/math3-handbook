@@ -12,7 +12,7 @@ The integral makes sense for bounded $g$, and also for data that grow, if the ke
 $$ |g(x)| \le A e^{a|x|^2} \qquad (x \in \mathbb{R}^n) . $$ {#eq:pht-growth}
 The kernel contains $e^{-|y|^2/(4t)}$, so we need $\frac{1}{4t} > a$. Let $T_a = \frac{1}{4a}$ for $a > 0$ and $T_a = \infty$ for $a = 0$.
 
-::: lemma lem:pht-gaussian-data (Gaussian data)
+::: lemma lem:pht-gaussian-data (Gaussian data) {lean="none: Mathlib has the Gaussian integrals, but the completion of the square for the heat kernel against e^(c|y|^2) in R^n is a long computation not done here"}
 Let $c \in \mathbb{R}$ and $t > 0$ with $4ct < 1$. Then
 $$ \int_{\mathbb{R}^n} K_t(x - y) \, e^{c|y|^2} \, dy = (1 - 4ct)^{-n/2} \exp\Big( \frac{c|x|^2}{1 - 4ct} \Big) . $$ {#eq:pht-gaussian-data}
 :::
@@ -23,7 +23,7 @@ $$ -\frac{|x - y|^2}{4t} + c|y|^2 = -\frac{q}{4t} \Big| y - \frac xq \Big|^2 + \
 The integral of $(4\pi t)^{-n/2} e^{-q|y - x/q|^2/(4t)}$ over $y$ is $q^{-n/2}$, since $K_{t/q}$ has the integral $1$.
 :::
 
-::: theorem thm:pht-cauchy (Solution of the Cauchy problem)
+::: theorem thm:pht-cauchy (Solution of the Cauchy problem) {lean="none: Mathlib has no differentiation under the integral for the convolution with the heat kernel and no boundary limits of it"}
 Let $g$ be a measurable function on $\mathbb{R}^n$ with $|g(x)| \le A e^{a|x|^2}$ for all $x$, and let $u$ be given by @eq:pht-solution for $0 < t < T_a$. For a bounded $g$ this is the case $a = 0$, with $T_a = \infty$.
 
 1. $u$ has continuous partial derivatives of all orders on $\mathbb{R}^n \times (0, T_a)$. Each of them is the integral of the same derivative of $K_t(x - y)$ against $g(y) \, dy$, and $u_t = \Delta u$.
@@ -91,7 +91,7 @@ The hot layer @eq:pht-layer at $t = 0.1$, $1$ and $10$, with the start (thin). T
 
 ## Infinite speed
 
-::: definition def:pht-infinite-speed (Infinite speed of propagation)
+::: definition def:pht-infinite-speed (Infinite speed of propagation) {lean="none: an informal name for the fact that the solution is positive everywhere for t > 0, not a definition to state"}
 Take an equation of evolution and a start that is $0$ outside a bounded set. If the solution can be different from $0$ at points as far away as we like, at each later time, then the equation has **infinite speed of propagation**.
 :::
 
@@ -101,7 +101,7 @@ No thermometer can see this effect. In the hot layer, $u(10, 1) = 9.8 \cdot 10^{
 
 ## Decay
 
-::: proposition prop:pht-decay (Decay for integrable data)
+::: proposition prop:pht-decay (Decay for integrable data) {lean="none: needs the solution formula of the Cauchy problem for the heat equation, which Mathlib does not have"}
 Let $g$ be bounded and integrable on $\mathbb{R}^n$, let $m = \int g \, dx$, and let $u = K_t * g$. For all $t > 0$:
 
 1. $|u(x, t)| \le (4\pi t)^{-n/2} \int |g| \, dy$ for all $x$;

@@ -8,6 +8,9 @@ One equation lowers the dimension by at most one. In the language of primes, thi
 Let $A$ be a Noetherian ring, $x \in A$, and $\mathfrak{p}$ a prime ideal minimal over $(x)$. Then $\operatorname{ht}(\mathfrak{p}) \le 1$.
 :::
 
+::: lean thm:kpit-principal
+:::
+
 The proof uses the symbolic powers of Chapter 4 and the length of an Artinian local ring from Chapter 3.
 
 ::: proof
@@ -38,6 +41,9 @@ In a domain the bound is reached.
 
 ::: proposition prop:kpit-principal-prime (Principal primes have height one)
 Let $A$ be a Noetherian domain and $x \neq 0$ a nonunit. Every prime minimal over $(x)$ has height $1$. In particular, a nonzero principal prime of $A$ has height $1$.
+:::
+
+::: lean prop:kpit-principal-prime
 :::
 
 The proof is @exr:kpit-principal-prime. For a nonconstant $f$ in $A = k[x_1, \dots, x_n]$ over a field, the minimal primes of $(f)$ are the ideals $(g)$ for the irreducible factors $g$ of $f$. So @cor:nlst-polynomial-dimension already gives the conclusion there, and the zero set of $f$ is a union of hypersurfaces (@fig:kpit-hypersurface). The theorem reaches rings without unique factorization.

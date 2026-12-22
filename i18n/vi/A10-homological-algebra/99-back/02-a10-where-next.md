@@ -22,7 +22,7 @@ Phức Koszul của Mục 5.6 là một giải thức khi dãy phần tử là c
 
 ## A19 Biểu diễn quiver
 
-Mục 13.7 đã so sánh hai đại số của các quiver có ba đỉnh. A19 nghiên cứu các môđun trên mọi đại số như vậy. Nó vẽ các môđun không phân tích được của một quiver và các ánh xạ giữa chúng, và nó dùng các môđun tilting để đi từ một quiver sang một quiver khác. Nó cần A9 Đại số Lie. Khi một quiver liên thông có hữu hạn môđun không phân tích được, các vectơ số chiều của chúng, ghi số chiều tại từng đỉnh, là các nghiệm dương của một đại số Lie.
+Mục 13.7 đã so sánh hai đại số của các quiver có ba đỉnh. A19 nghiên cứu các môđun trên mọi đại số như vậy. Nó vẽ các môđun không phân tích được của một quiver và các ánh xạ giữa chúng, và nó dùng các môđun nghiêng để đi từ một quiver sang một quiver khác. Nó cần A9 Đại số Lie. Khi một quiver liên thông có hữu hạn môđun không phân tích được, các vectơ số chiều của chúng, ghi số chiều tại từng đỉnh, là các nghiệm dương của một đại số Lie.
 
 ## G10 Lý thuyết đồng luân
 

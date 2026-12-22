@@ -1,7 +1,7 @@
 ---
 title: "Trung bình cầu"
 source: content/N9-partial-differential-equations/06-wave-equation/04-pwv-spherical-means.md
-source_hash: "3c98086d"
+source_hash: "ad9fae18"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Khi $r > 0$, đây là @def:plp-spherical-mean cho hàm $u(\cdot, t)$. Tích ph�
 (a) Các mặt cầu $\partial B(x, r)$ quanh một điểm cố định $x$, ở đây với $r = \frac12, 1, \frac32$. (b) Trung bình của $w(y) = \cos y_1$ trong $\mathbb{R}^3$ trên mặt cầu bán kính $r$ quanh $x = 0$. Trung bình đó bằng $\frac{\sin r}{r}$, một hàm chẵn của $r$ với giá trị $w(0) = 1$ tại $r = 0$.
 :::
 
-::: proposition prop:pwv-epd (Phương trình Euler, Poisson và Darboux)
+::: proposition prop:pwv-epd (Phương trình Euler, Poisson và Darboux) {lean="none: Mathlib has no spherical means in R^n with their derivative in the radius"}
 Cho $n \ge 2$ và $x \in \mathbb{R}^n$.
 
 1. Cho $w \in C^k(\mathbb{R}^n)$ với $k \ge 2$. Khi đó $M(x, r) = \frac{1}{n\omega_n} \int_{S^{n-1}} w(x + rz) \, d\sigma(z)$ thuộc lớp $C^k$ trên $\mathbb{R}^n \times \mathbb{R}$. Ta có $M(x, 0) = w(x)$, $M_r(x, 0) = 0$ và $M_{rr}(x, 0) = \frac1n \Delta w(x)$. Khi $r \ne 0$
@@ -41,7 +41,7 @@ Hàm dưới dấu tích phân liên tục theo $s$. Ta lấy đạo hàm theo $
 
 Khi $n = 3$, phương trình @eq:pwv-epd trở thành phương trình của một dây.
 
-::: corollary cor:pwv-string (Hàm $rM$ trong ba chiều)
+::: corollary cor:pwv-string (Hàm $rM$ trong ba chiều) {lean="none: needs the Euler-Poisson-Darboux equation for spherical means, which Mathlib does not have"}
 Cho $n = 3$, và cho $u$ và $M$ như trong phần 2 của @prop:pwv-epd. Khi đó $v(r, t) = rM(r, t)$ thuộc lớp $C^2$ trên $\mathbb{R} \times [0, T]$ và lẻ theo $r$. Hàm này thỏa mãn
 $$ v_{tt} = v_{rr} , \qquad v(r, 0) = rM_g(x, r) , \quad v_t(r, 0) = rM_h(x, r) , \qquad v_r(0, t) = u(x, t) . $$ {#eq:pwv-radial-string}
 :::

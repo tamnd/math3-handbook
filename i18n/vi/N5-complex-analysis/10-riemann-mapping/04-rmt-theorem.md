@@ -1,7 +1,7 @@
 ---
 title: Định lý ánh xạ Riemann
 source: content/N5-complex-analysis/10-riemann-mapping/04-rmt-theorem.md
-source_hash: "c5e575cb"
+source_hash: "526aa96d"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Cho $f_1$ và $f_2$ là các ánh xạ bảo giác từ một miền $U$ lên $\
 Ánh xạ $T = f_2 \circ f_1^{-1}$ là một ánh xạ bảo giác từ $\mathbb{D}$ lên $\mathbb{D}$ với $T(0) = 0$. Theo @thm:conf-disc-automorphisms nó là một phép quay, $T(w) = e^{i\theta} w$. Theo quy tắc dây chuyền và @prop:conf-inverse,
 $$ e^{i\theta} = T'(0) = \frac{f_2'(a)}{f_1'(a)} > 0 , $$
 nên $e^{i\theta} = 1$ và $f_2 = T \circ f_1 = f_1$.
+:::
+
+::: lean thm:rmt-uniqueness
 :::
 
 ## Các hệ quả

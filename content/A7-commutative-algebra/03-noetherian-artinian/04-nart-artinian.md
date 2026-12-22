@@ -12,6 +12,9 @@ In an Artinian ring every prime ideal is maximal. So a nonzero Artinian ring has
 Let $\mathfrak{p}$ be a prime of the Artinian ring $A$. The ideals of $A/\mathfrak{p}$ match the ideals of $A$ that contain $\mathfrak{p}$, so falling chains in $A/\mathfrak{p}$ stop. Thus $A/\mathfrak{p}$ is an Artinian domain, hence a field by A4, @prop:noeth-artinian-domain, and $\mathfrak{p}$ is maximal. A chain of primes $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1$ would make $\mathfrak{p}_0$ a maximal ideal inside a proper ideal, which is impossible. So $\dim A = 0$ by @def:prsp-krull-dimension.
 :::
 
+::: lean prop:nart-primes-maximal
+:::
+
 @exr:nart-primes-maximal gives a direct proof, from the chain $(x) \supseteq (x^2) \supseteq \cdots$ in $A/\mathfrak{p}$.
 
 ::: proposition prop:nart-finite-maximal (Finitely many maximal ideals)
@@ -20,6 +23,9 @@ An Artinian ring has only finitely many maximal ideals.
 
 ::: proof
 Consider the set of all finite intersections $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$ of maximal ideals of $A$. By the minimal condition it has a minimal element $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$. For every maximal ideal $\mathfrak{m}$, the intersection $\mathfrak{m} \cap \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$ is in the set and is not smaller, so it equals $\mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n$. Then $\mathfrak{m} \supseteq \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_n \supseteq \mathfrak{m}_1 \mathfrak{m}_2 \cdots \mathfrak{m}_n$. As $\mathfrak{m}$ is prime, it contains some $\mathfrak{m}_i$, and then $\mathfrak{m} = \mathfrak{m}_i$.
+:::
+
+::: lean prop:nart-finite-maximal
 :::
 
 Since every prime is maximal, the Jacobson radical of an Artinian ring, the intersection of the maximal ideals, is the intersection of all primes. By @thm:prsp-nilradical it is the nilradical. A6 proved that it is nilpotent (A6, @thm:jrad-artinian-nilpotent). We record the three facts.
@@ -32,6 +38,9 @@ this ideal is nilpotent, and $(\mathfrak{m}_1 \mathfrak{m}_2 \cdots \mathfrak{m}
 
 ::: proof
 The first two claims were shown above. For the third, take $N$ with $\operatorname{nil}(A)^N = 0$, and use $\mathfrak{m}_1 \cdots \mathfrak{m}_r \subseteq \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_r$.
+:::
+
+::: lean cor:nart-artinian-radical
 :::
 
 So $\operatorname{Spec} A$ is a finite set $\{\mathfrak{m}_1, \dots, \mathfrak{m}_r\}$. Each point is closed, since $V(\mathfrak{m}_i) = \{\mathfrak{m}_i\}$ by @eq:prsp-closure-point. A finite set whose points are closed has every subset closed, so the topology is discrete.

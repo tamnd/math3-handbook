@@ -1,7 +1,7 @@
 ---
 title: Cộng tuyến và hồi quy ridge
 source: content/P2-statistics/10-least-squares-regression/07-ols-ridge.md
-source_hash: "8344a640"
+source_hash: "e66121ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Với dự báo bên trong phạm vi của dữ liệu, cộng tuyến không g�
 Cho $\lambda > 0$. Ước lượng **hồi quy ridge** là
 $$ \hat{\boldsymbol{\beta}}_\lambda = (X^{\mathsf T}X + \lambda I_p)^{-1}X^{\mathsf T}\mathbf{Y} . $$
 Nó là điểm cực tiểu duy nhất của $\lVert\mathbf{Y} - X\mathbf{b}\rVert^2 + \lambda\lVert\mathbf{b}\rVert^2$.
+:::
+
+::: lean def:ols-ridge
 :::
 
 Ma trận $X^{\mathsf T}X + \lambda I$ xác định dương, nên nó khả nghịch ngay cả khi $X$ có hạng nhỏ hơn. Số hạng phạt $\lambda\lVert\mathbf{b}\rVert^2$ kéo các hệ số về 0. Số hạng phạt phụ thuộc vào đơn vị của các cột, nên trong thực hành ta quy tâm $\mathbf{Y}$ và các cột, co giãn mỗi cột về cùng một độ dài, và không phạt hệ số chặn. Arthur Hoerl và Robert Kennard đề xuất phương pháp này năm 1970 [@hoerl1970].

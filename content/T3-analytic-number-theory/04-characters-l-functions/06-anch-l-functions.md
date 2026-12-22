@@ -80,7 +80,7 @@ $\zeta(\sigma, a)$ for real $\sigma$ from $-3$ to $4$ and $a = 1$ (solid), $\fra
 $L(0, \chi_{-4}) = -\frac14(1 - 3) = \frac12$ and $L(0, \chi_{-3}) = -\frac13(1 - 2) = \frac13$. For an even character $\chi \neq \chi_0$ the classes $a$ and $q - a$ give $\chi(a)(a + q - a) = q \chi(a)$ together. So the sum is $\frac q2 \sum_a \chi(a) = 0$, and $L(0, \chi) = 0$.
 :::
 
-In @eq:anch-hurwitz-em with $N = 0$ every term is bounded by a power of $|t|$ if $\sigma$ stays in a bounded interval. So for fixed $\chi \neq \chi_0$ and $a < b$ there are constants $C$ and $A$ that depend on $\chi$, $a$ and $b$ with
+In @eq:anch-hurwitz-em with $N = 0$, for bounded $\sigma$ and $|t| \ge 1$, every term is bounded by a power of $|t|$. For $|t| \le 1$ use that $L$ is continuous. So for fixed $\chi \neq \chi_0$ and $a < b$ there are constants $C$ and $A$ that depend on $\chi$, $a$ and $b$ with
 $$ |L(\sigma + it, \chi)| \le C (|t| + 2)^A \qquad (a \le \sigma \le b) . $$ {#eq:anch-l-polynomial}
 
 ## Near the line 1

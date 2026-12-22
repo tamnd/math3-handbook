@@ -10,6 +10,9 @@ Every question of the opening of the chapter has the same form: some linear comb
 In the normal linear model, let $C$ be a known $q \times p$ matrix of rank $q$, with $1 \le q \le p$. The hypothesis $H_0 : C\boldsymbol{\beta} = \mathbf{0}$ is a **general linear hypothesis** with $q$ constraints.
 :::
 
+::: lean def:nlm-linear-hypothesis
+:::
+
 Three cases cover most uses. The hypothesis $\beta_j = 0$ has $q = 1$ and $C = \mathbf{e}_j^{\mathsf T}$. The hypothesis that all coefficients except the intercept are zero has $q = p - 1$. The hypothesis that $k$ group means are equal, $\mu_1 = \mu_2 = \dots = \mu_k$, has $q = k - 1$ constraints $\mu_1 - \mu_i = 0$. A hypothesis $C\boldsymbol{\beta} = \mathbf{d}$ with $\mathbf{d} \ne \mathbf{0}$ reduces to this form: choose $\boldsymbol{\beta}_0$ with $C\boldsymbol{\beta}_0 = \mathbf{d}$ and replace $\mathbf{Y}$ by $\mathbf{Y} - X\boldsymbol{\beta}_0$.
 
 Under $H_0$, the mean $X\boldsymbol{\beta}$ lies in the subspace $L_0 = \{X\mathbf{b} : C\mathbf{b} = \mathbf{0}\}$ of the column space $L$ of $X$. The null space of $C$ has dimension $p - q$, and $X$ is one to one, so $\dim L_0 = p - q$. The reduced model is again a linear model, with a design matrix whose $p - q$ columns span $L_0$. Let $\operatorname{RSS}_0$ be its residual sum of squares, the smallest value of $\lVert\mathbf{y} - X\mathbf{b}\rVert^2$ over the vectors $\mathbf{b}$ with $C\mathbf{b} = \mathbf{0}$.

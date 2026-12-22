@@ -1,7 +1,7 @@
 ---
 title: "Từ tích đến phương trình"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/01-pfs-opening.md
-source_hash: "5b38d397"
+source_hash: "6e22149b"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Hàm $E$ là chuyển động của một vật dao động đứng yên cho đ�
 
 Toán tử $P(-\partial) = \sum a_\alpha (-1)^{|\alpha|} \partial^\alpha$ là chuyển vị của $P(\partial)$: ta có $\langle P(\partial)u, \varphi \rangle = \langle u, P(-\partial)\varphi \rangle$. *Giá* của $u$ là phần bù của tập mở lớn nhất mà trên đó $u$ bằng $0$.
 
-::: lemma lem:pfs-testing (Thử bằng một hàm tịnh tiến)
+::: lemma lem:pfs-testing (Thử bằng một hàm tịnh tiến) {lean="none: Mathlib has distributions but no smoothness of a distribution tested against translates of a test function"}
 Cho $F \in \mathcal{D}'(\mathbb{R}^n)$ và $\varphi \in C_c^\infty(\mathbb{R}^n)$, và đặt $\psi(y) = \langle F, \varphi(y + \cdot) \rangle$ với $y \in \mathbb{R}^n$.
 
 1. Hàm $\psi$ trơn, và $P(-\partial)\psi(y) = \langle P(\partial)F, \varphi(y + \cdot) \rangle$. Nếu $P(\partial)F = \delta$ thì $P(-\partial)\psi = \varphi$.

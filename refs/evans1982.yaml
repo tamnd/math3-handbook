@@ -1,0 +1,11 @@
+key: evans1982
+type: article
+authors: [Lawrence C. Evans]
+title: Classical solutions of fully nonlinear, convex, second-order elliptic equations
+journal: Communications on Pure and Applied Mathematics
+volume: 35
+year: 1982
+pages: 333-363
+doi: 10.1002/cpa.3160350303
+open: false
+note: Hölder estimates for the second derivatives when the equation is convex.

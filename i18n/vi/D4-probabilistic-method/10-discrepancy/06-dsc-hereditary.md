@@ -1,7 +1,7 @@
 ---
 title: "Độ lệch di truyền"
 source: content/D4-probabilistic-method/10-discrepancy/06-dsc-hereditary.md
-source_hash: "c5a56d18"
+source_hash: "be6c643a"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $\mathcal{S} = (S_1, \dots, S_m)$ là một hệ tập trên $[n]$, với $n
 $$ \operatorname{herdisc}(\mathcal{S}) = \max_{J} \operatorname{disc}(\mathcal{S}|_J) , $$
 cực đại lấy trên mọi tập khác rỗng $J \subseteq [n]$. Ta gọi số sau là **độ lệch tuyến tính** của $\mathcal{S}$:
 $$ \operatorname{lindisc}(\mathcal{S}) = \max_{w \in [-1, 1]^n} \; \min_{x \in \{-1, 1\}^n} \; \max_i \Bigl\lvert \sum_{j \in S_i} (x_j - w_j) \Bigr\rvert . $$ {#eq:dsc-lindisc}
+:::
+
+::: lean def:dsc-hereditary
 :::
 
 Cực đại theo $w$ tồn tại: cực tiểu trên hữu hạn vectơ $x$ là một hàm liên tục của $w$ trên hình lập phương đóng $[-1, 1]^n$.
