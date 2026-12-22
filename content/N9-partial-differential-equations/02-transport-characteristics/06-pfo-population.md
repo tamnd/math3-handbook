@@ -35,7 +35,7 @@ Part 2. For $u = e^{rt} w(a)$ the equation @eq:pfo-age is $w' = -(r + \mu(a))w$.
 Parts 3 and 4 are @exr:pfo-population.
 :::
 
-The number $R_0$ is the mean number of births to one newborn over its life. Part 4 says that the population grows like $e^{r_0 t}$ when it starts between two multiples of $w_0$. So the growth rate comes from the one equation @eq:pfo-lotka for one number, and we do not have to solve @eq:pfo-age.
+The number $R_0$ is the mean number of births to one newborn over its life. Part 4 says that the population grows like $e^{r_0 t}$ when it starts between two positive multiples of $w_0$. So the growth rate comes from the one equation @eq:pfo-lotka for one number, and we do not have to solve @eq:pfo-age.
 
 ::: example ex:pfo-constant-death (A constant death rate)
 Let $\mu > 0$ be constant, so $S(a) = e^{-\mu a}$. First let $\beta = \beta_0$ be constant at all ages. This $\beta$ is not zero for large ages, but the integral in @eq:pfo-lotka converges for $r > -\mu$, and the equation reads $\frac{\beta_0}{r + \mu} = 1$. So $r_0 = \beta_0 - \mu$, births minus deaths.
@@ -45,7 +45,7 @@ $$ R_0 = 0.1 \, \frac{e^{-0.15} - e^{-0.45}}{0.01} = 2.2308 . $$
 More than two births follow one birth, but only after about $30$ years. With $\sigma = r + 0.01$ the equation @eq:pfo-lotka is $0.1 (e^{-15\sigma} - e^{-45\sigma}) = \sigma$. Its positive root is $\sigma = 0.03845$, so $r_0 = 0.0284$. The population grows by the factor $e^{r_0} = 1.0289$ in a year, and it doubles in $\frac{\log 2}{r_0} = 24.4$ years.
 :::
 
-The two formulas in @eq:pfo-age-solution must fit together on the diagonal $a = t$. A $C^1$ solution has $g(0) = B(0)$, so $g(0) = \int \beta g$. If the initial population does not satisfy this, then $u$ jumps across the diagonal, and the jump travels up the life line of the first newborn. The next section says in what sense such a function is still a solution.
+The two formulas in @eq:pfo-age-solution must fit together on the diagonal $a = t$. A $C^1$ solution has $g(0) = B(0)$, so $g(0) = \int \beta g$. It also needs $g'(0) + \mu(0)g(0) = \int \beta(a) \big( g'(a) + \mu(a)g(a) \big) \, da$, which comes from @eq:pfo-age at $(0, 0)$ and the derivative of @eq:pfo-births at $t = 0$. If the initial population does not satisfy the first condition, then $u$ jumps across the diagonal, and the jump travels up the life line of the first newborn. The next section says in what sense such a function is still a solution, for the equation $u_t + b \cdot \nabla u = 0$ on the whole space.
 
 ::: check chk:pfo-population
 1. Let $\mu = 0$ and let no one be born after $t = 0$. What is $u(a, t)$?

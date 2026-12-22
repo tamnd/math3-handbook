@@ -163,7 +163,7 @@ The function `Errors` in `examples/N9/transport` gives these values. The first t
 | $1/20$ | 0.03775 | 0.08729 | 0.0784 | 0.1254 |
 | $1/40$ | 0.01942 | 0.04656 | 0.0559 | 0.0889 |
 | $1/80$ | 0.00985 | 0.02410 | 0.0397 | 0.0630 |
-| $1/160$ | 0.00496 | 0.01227 | 0.0282 | 0.0446 |
+| $1/160$ | 0.00496 | 0.01227 | 0.0281 | 0.0446 |
 | $1/320$ | 0.00249 | 0.00619 | 0.0199 | 0.0315 |
 
 For the bump the factor tends to $2$, the order $1$ of @thm:pfo-upwind. For the step it is near $\sqrt2 = 1.414$, the order $\frac12$ of @exr:pfo-spread. The smaller Courant number has the larger error, as the factor $1 - \lambda$ in both bounds predicts.

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Euler wrote the balance of mass of a moving fluid as a partial differential equation in a memoir that was printed in 1757. It is the continuity equation of @sec:pfo-continuity, in three space variables [@euler1757]. General methods for equations of the first order came later. Lagrange gave the reduction of a linear equation of the first order to a system of ordinary equations in a memoir for the year 1779, printed in 1781 [@lagrange1779]. His method is @exr:pfo-lagrange1779. Monge gave the geometric form: a solution is a surface made of curves, and he called these curves characteristics. Demidov follows this history through the eighteenth and nineteenth centuries [@demidov1982].
+Euler wrote the balance of mass of a moving fluid as a partial differential equation in a memoir that was printed in 1757. It is the continuity equation of @sec:pfo-continuity, in three space variables [@euler1757]. General methods for equations of the first order came later. Lagrange gave the reduction of an equation of the first order, linear in the derivatives, to a system of ordinary equations in a memoir for the year 1779, printed in 1781 [@lagrange1779]. His method is @exr:pfo-lagrange1779. Monge gave the geometric form: a solution is a surface made of curves, and he called these curves characteristics. Demidov follows this history through the eighteenth and nineteenth centuries [@demidov1982].
 
 The integral equation behind @eq:pfo-lotka is in a paper of Sharpe and Lotka of 1911 on the age distribution of a population [@sharpe1911]. McKendrick wrote the partial differential equation @eq:pfo-age in 1926, in a paper on medical problems [@mckendrick1926].
 
@@ -12,7 +12,7 @@ Courant, Friedrichs and Lewy published their paper on difference equations in 19
 
 ## Where it goes
 
-Chapter 8 solves the wave equation, and @exr:pfo-two-transports shows its first step: in one space dimension the wave operator is a product of two transport operators. Chapter 9 treats the fully nonlinear equations $F(x, u, \nabla u) = 0$. There the slope $\nabla u$ must be carried along the characteristics too, and the system has $2n + 1$ equations. Chapter 10 starts where @thm:pfo-breaking ends, and follows the solution after the time $T$, when it has jumps.
+Chapter 6 solves the wave equation, and @exr:pfo-two-transports shows its first step: in one space dimension the wave operator is a product of two transport operators. Chapter 9 treats the fully nonlinear equations $F(x, u, \nabla u) = 0$. There the slope $\nabla u$ must be carried along the characteristics too, and the system has $2n + 1$ equations. Chapter 10 starts where @thm:pfo-breaking ends, and follows the solution after the time $T$, when it has jumps.
 
 The upwind scheme is the simplest of the methods in which a grid follows the flow of information. Its errors look like diffusion: a step becomes smooth over a width of order $\sqrt{h}$ (@exr:pfo-spread). Schemes with better accuracy at jumps are the subject of books on finite volumes [@leveque2002].
 

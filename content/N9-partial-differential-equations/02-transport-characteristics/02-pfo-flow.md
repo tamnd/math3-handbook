@@ -44,7 +44,7 @@ The flow of @ex:pfo-shear at the times $0$, $1$ and $3$. A row of particles on t
 A stationary equation $b(x) \cdot \nabla u = 0$ has no time in it, but the method is the same: $u$ is constant along the solutions of $x' = b(x)$. These curves in $\mathbb{R}^n$ are then called characteristic curves too.
 
 ::: example ex:pfo-rotation (Rotation)
-Consider $xu_y - yu_x = 0$ in the plane. The velocity is $(-y, x)$, with the paths $(r \cos s, r \sin s)$. So $u$ is constant on each circle about the origin, and every $C^1$ solution on the plane has the form $u(x, y) = f(\sqrt{x^2 + y^2})$ with $f(r) = u(r, 0)$. The values on the half-line $x \ge 0$, $y = 0$ may be prescribed, as each circle meets it once. The values on the whole $x$-axis may not: a circle meets the axis in two points, and $u(-r, 0) = u(r, 0)$ is forced.
+Consider $xu_y - yu_x = 0$ in the plane. The velocity is $(-y, x)$, with the paths $(r \cos s, r \sin s)$. So $u$ is constant on each circle about the origin, and every $C^1$ solution on the plane has the form $u(x, y) = f(\sqrt{x^2 + y^2})$ with $f(r) = u(r, 0)$. The values $f(r)$ on the half-line $x = r \ge 0$, $y = 0$ may be prescribed, as each circle meets it once. For a $C^1$ solution, $f$ must be of class $C^1$ with $f'(0) = 0$, since $u$ is differentiable at the origin and $u(-r, 0) = u(r, 0)$. The values on the whole $x$-axis may not: a circle meets the axis in two points, and $u(-r, 0) = u(r, 0)$ is forced.
 :::
 
 ::: pitfall pit:pfo-global (A flow that comes from infinity)

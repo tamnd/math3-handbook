@@ -79,7 +79,7 @@ for k := 0; k < steps; k++ {
 return v
 ```
 
-For the bump $g(x) = e^{-4x^2}$ we have $M = 8$. With $b = 1$, $\lambda = 0.8$ and $t = 1$ the largest errors for $h = \frac{1}{20}, \frac{1}{40}, \frac{1}{80}$ are $0.0378$, $0.0194$ and $0.0099$. The bounds @eq:pfo-upwind-error are $0.04$, $0.02$ and $0.01$. The error halves with $h$: the scheme has the order $1$.
+For the bump $g(x) = e^{-4x^2}$ we have $M = 8$. With $b = 1$, $\lambda = 0.8$ and $t = 1$ the largest errors for $h = \frac{1}{20}, \frac{1}{40}, \frac{1}{80}$ are $0.0377$, $0.0194$ and $0.0099$. The bounds @eq:pfo-upwind-error are $0.04$, $0.02$ and $0.01$. The error halves with $h$: the scheme has the order $1$.
 
 ## The Courant number and the data that a value sees
 

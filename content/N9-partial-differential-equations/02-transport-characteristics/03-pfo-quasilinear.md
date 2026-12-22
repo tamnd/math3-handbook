@@ -45,7 +45,7 @@ So the first $n - 1$ columns span the tangent space of the surface, and the dire
 @fig:pfo-noncharacteristic shows what can go wrong for $u_x + \frac12 u_y = 0$, whose solutions are constant on the lines of slope $\frac12$. A curve that crosses these lines gives one value to each of them. A curve that follows one of them gives many values to one line, and none to the others.
 
 ::: figure fig:pfo-noncharacteristic {fig=n9-pfo-noncharacteristic width=0.95}
-The characteristic lines of $u_x + \frac12 u_y = 0$. (a) The thick curve crosses each line once and in a direction different from the line, so its values determine $u$. (b) The thick curve is one of the lines. Its values must be constant, and they say nothing about $u$ on the other lines.
+The characteristic lines of $u_x + \frac12 u_y = 0$. (a) The thick curve crosses each line that it meets once, and in a direction different from the line. So its values determine $u$ on these lines. (b) The thick curve is one of the lines. Its values must be constant, and they say nothing about $u$ on the other lines.
 :::
 
 ::: theorem thm:pfo-local (Local existence and uniqueness)

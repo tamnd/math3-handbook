@@ -27,7 +27,7 @@ def clip(c0):
 
 
 ALT = ("Two panels with the same family of thin parallel lines of slope 1/2. (a) A thick curve runs from bottom to top "
-       "and crosses each line once; the crossing points are marked. (b) The thick curve is one of the lines.")
+       "and crosses seven of the lines, each once; the crossing points are marked. (b) The thick curve is one of the lines.")
 
 
 @figure("n9-pfo-noncharacteristic", size=(FULL * 0.95, 1.9), panels=2, alt=ALT)

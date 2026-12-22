@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.06pt" height="129.88pt" viewBox="0 0 345.06 129.88">
 <!-- figure n9-pfo-noncharacteristic from figs/N9/n9-pfo-noncharacteristic.py, function data; fig:pfo-noncharacteristic -->
-<metadata id="m3-figure">{"name": "n9-pfo-noncharacteristic", "source": "figs/N9/n9-pfo-noncharacteristic.py", "function": "data", "labels": ["fig:pfo-noncharacteristic"], "sha256": "c3b00625eb80d9915acf956bf6905619ef46acb59b7c99ad5c6c9e71391e93b8", "alt": "Two panels with the same family of thin parallel lines of slope 1/2. (a) A thick curve runs from bottom to top and crosses each line once; the crossing points are marked. (b) The thick curve is one of the lines."}</metadata>
+<metadata id="m3-figure">{"name": "n9-pfo-noncharacteristic", "source": "figs/N9/n9-pfo-noncharacteristic.py", "function": "data", "labels": ["fig:pfo-noncharacteristic"], "sha256": "546e74d379d36649ce1a16176b69565239493a7f3aaecfe266351570f152fd3a", "alt": "Two panels with the same family of thin parallel lines of slope 1/2. (a) A thick curve runs from bottom to top and crosses seven of the lines, each once; the crossing points are marked. (b) The thick curve is one of the lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -31,7 +31,7 @@ Mass. The map $\varphi_t$ is a $C^1$ diffeomorphism of $\mathbb{R}^n$ with $J_t 
 $$ \int_{\varphi_t(A)} \rho(x, t) \, dx = \int_A \rho(\varphi_t(\xi), t) \, J_t(\xi) \, d\xi = \int_A \rho_0(\xi) \, d\xi . $$
 :::
 
-Why is $b$ of class $C^2$ here, and only $C^1$ in @thm:pfo-transport? The solution contains a derivative of the flow. If $b$ is only of class $C^1$, then $J_t$ is continuous but may have no derivative in $x$, and $\rho$ is then no $C^1$ function. The formula @eq:pfo-mass still holds for the $\rho$ of @eq:pfo-density.
+Why is $b$ of class $C^2$ here, and only $C^1$ in @thm:pfo-transport? The solution contains a derivative of the flow. If $b$ is only of class $C^1$, then $J_t$ is continuous but may have no derivative in $x$, and then $\rho$ need not be of class $C^1$. The formula @eq:pfo-mass still holds for the $\rho$ of @eq:pfo-density.
 
 The set $A$ moves with the particles. So @eq:pfo-mass says that the mass of a cloud does not change while its shape does.
 

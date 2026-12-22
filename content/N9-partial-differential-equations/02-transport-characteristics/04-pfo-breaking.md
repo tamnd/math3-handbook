@@ -52,7 +52,7 @@ $$ \frac{\partial}{\partial x} a(u) \Big|_{(\Phi_t(\xi), t)} = \frac{F'(\xi)}{1 
 The function $p \mapsto \frac{p}{1 + tp}$ is continuous and increasing on $[m, \infty)$, since $1 + tm > 0$ and its derivative is $(1 + tp)^{-2}$. So the infimum over $\xi$ is $\frac{m}{1 + tm} = \frac{-1/T}{1 - t/T} = -\frac{1}{T - t}$.
 :::
 
-For $a(u) = u$ part 3 says that the most negative slope of $u$ is $-\frac{1}{T - t}$. The values of $u$ stay between $\inf g$ and $\sup g$, but the slope tends to $-\infty$. So the solution does not blow up as the solution of $y' = y^2$ does; its graph becomes vertical.
+For $a(u) = u$ part 3 says that the most negative slope of $u$ is $-\frac{1}{T - t}$. For $0 < T < \infty$ the values of $u$ stay between $\inf g$ and $\sup g$, but the infimum of the slope tends to $-\infty$ as $t \to T$. So the solution does not blow up as the solution of $y' = y^2$ does; its graph becomes steeper without bound.
 
 ::: definition def:pfo-catastrophe (Gradient catastrophe)
 Let $u$ be a $C^1$ solution on $\mathbb{R} \times [0, T)$ with $T < \infty$. It has a **gradient catastrophe** at the time $T$ if $u$ is bounded, and $u_x$ is unbounded on $\mathbb{R} \times [t_0, T)$ for every $t_0 < T$.
