@@ -7614,6 +7614,9 @@ symbols:
     meaning: a distribution on a manifold, with the plane \mathcal{D}_p at the point p
     concept: distribution-on-manifold
     volume: G4
+    local:
+      - scope: N13
+        meaning: the set of all dyadic cubes
   # G4 Manifolds, Chapter 12
   - latex: 'SU(.)'
     meaning: the special unitary group, the unitary n \times n matrices of determinant 1, as SU(2)
@@ -11913,6 +11916,19 @@ symbols:
     meaning: the Lorentz form of \mathbb{R}^{n+1}, the sum of the products of the first n coordinates minus the product of the last ones
     concept: hyperbolic-space
     volume: G8
+  # N13 Harmonic Analysis, Chapter 1
+  - latex: '\widetilde{M}f'
+    meaning: the uncentred maximal function of f
+    concept: hardy-littlewood-maximal-function
+    volume: N13
+  - latex: 'd_f'
+    meaning: the distribution function of f
+    concept: distribution-function-measurable
+    volume: N13
+  - latex: 'L^{p,\infty}'
+    meaning: the weak L^p space
+    concept: weak-lp-space
+    volume: N13
   # A10 Homological Algebra, Chapter 2
   - latex: '\operatorname{cyl}(.)'
     meaning: 'the cylinder of a morphism f from A to B of complexes, with A^i + A^(i+1) + B^i in degree i'

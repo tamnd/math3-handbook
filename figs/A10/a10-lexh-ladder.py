@@ -9,7 +9,7 @@ from math import cos, radians, sin
 
 from mhb.figlib import FULL, figure
 
-R, r, h = 1.9, 0.11, 1.0
+R, r, h = 2.3, 0.05, 1.0
 
 
 def at(t):
@@ -37,13 +37,13 @@ def ladder(c):
     names = ("i-1", "i", "i+1")
     for k, d in enumerate(names):
         T = 360 * k
-        piece(c, T + 240, T + 259, width=0.9)
-        piece(c, T + 281, T + 300, width=0.9)
+        piece(c, T + 237, T + 260, width=0.9)
+        piece(c, T + 280, T + 303, width=0.9)
         for t, X in ((224, "A"), (270, "B"), (316, "C")):
             c.label(at(T + t), f"H^{{{d}}}({X})", pos="center", size="small")
         if k < 2:
-            piece(c, T + 331, T + 556, color="accent", width=0.9)
+            piece(c, T + 331, T + 571, color="accent", width=0.9)
             x, y = at(T + 450)
             c.label((x, y), r"\delta", pos="center", color="accent", halo=True)
-    piece(c, 90, 196, color="muted", width=0.7, dash="dashed")
+    piece(c, 90, 211, color="muted", width=0.7, dash="dashed")
     piece(c, 1051, 1170, color="muted", width=0.7, dash="dashed")
