@@ -39,12 +39,12 @@ $$ R(z) f(x) = -i \int_0^1 e^{iz(x - t)} \Big( \frac{e^{iz}}{1 - e^{iz}} + \chi_
 an integral operator with a bounded kernel, hence compact. The eigenvectors solve $-i u' = \lambda u$ with $u(1) = u(0)$, so they are $e^{2\pi i k x}$ with $\lambda = 2\pi k$, $k \in \mathbb{Z}$, and they form a complete orthonormal system. Then $-\Delta_{\mathrm{per}} = P_0^2 = \int \lambda^2 \, dE_{P_0}$ is the periodic operator $-u''$, with $u$ and $u'$ periodic, the negative of the periodic Laplacian $\Delta_{\mathrm{per}}$. It has the eigenvalues $4\pi^2 k^2$, of multiplicity $2$ for $k \ge 1$ with eigenvectors $e^{\pm 2\pi i k x}$, and it has compact resolvent by the theorem.
 :::
 
-The same argument applies to every regular Sturm-Liouville operator on a compact interval with separated or periodic boundary conditions: its resolvent is an integral operator with a continuous kernel, so it has an orthonormal basis of eigenfunctions. @sec:sadj-link-n4 describes the self-adjoint boundary conditions and the Green functions, from which N4 proves the expansion directly; here it follows from @thm:spub-compact-resolvent.
+The same argument applies to every regular Sturm-Liouville operator on a compact interval with separated or periodic boundary conditions. Its resolvent is an integral operator with a continuous kernel, so it has an orthonormal basis of eigenfunctions.
 
 ::: example ex:spub-heat-interval (The heat operator on an interval)
 On $L^2(0, \pi)$ the change of scale $x \mapsto x/\pi$ turns @ex:spub-dirichlet-interval into the Dirichlet operator $A$ with eigenvalues $k^2$ and eigenvectors $\sqrt{2/\pi} \sin kx$. By @thm:spub-compact-resolvent, for $t > 0$,
 $$ e^{-tA} u(x) = \int_0^\pi p_t(x, y) u(y) \, dy , \qquad p_t(x, y) = \frac{2}{\pi} \sum_{k \ge 1} e^{-k^2 t} \sin kx \sin ky . $$
-The series converges uniformly, since $\sum e^{-k^2 t} < \infty$, so the sum may be taken out of the integral. For $u = 1$, $\langle \sin kx, 1 \rangle = (1 - (-1)^k)/k$, and $e^{-tA} 1 = \frac{4}{\pi} \sum_{k \text{ odd}} k^{-1} e^{-k^2 t} \sin kx$. At $t = 0$ this is the Fourier sine series of the constant $1$, which converges in $L^2$ but not uniformly. For $t > 0$ the terms decay like $e^{-k^2 t}$, and for large $t$ the first term $\frac{4}{\pi} e^{-t} \sin x$ dominates. In general $\lVert e^{-tA} \rVert = e^{-t}$, the value at the lowest eigenvalue.
+The series converges uniformly, since $\sum e^{-k^2 t} < \infty$, so the sum may be taken out of the integral. For $u = 1$, $\langle \sin kx, 1 \rangle = (1 - (-1)^k)/k$, and $e^{-tA} 1 = \frac{4}{\pi} \sum_{k \text{ odd}} k^{-1} e^{-k^2 t} \sin kx$. At $t = 0$ this is the Fourier sine series of the constant $1$, which converges in $L^2$ but not uniformly. For large $t$ the first term $\frac{4}{\pi} e^{-t} \sin x$ dominates. In general $\lVert e^{-tA} \rVert = e^{-t}$, the value at the lowest eigenvalue.
 :::
 
 ::: pitfall

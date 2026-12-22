@@ -51,7 +51,7 @@ assert EDGES[-1] > XMAX > EDGES[-2]
 assert max(b[2] for b in BARS) < YMAX
 
 ALT = ("Two panels. Left: a curve that falls steeply from a spike at 0 and then decays slowly towards 0 by 10, with "
-       "a histogram of nine bars, the first wide and the others narrow, whose tops follow the curve closely. Right: an increasing "
+       "a histogram of nine bars, the first narrow and the others wider to the right, whose tops follow the curve closely. Right: an increasing "
        "curve that rises quickly from 0 and levels off at 1 over root 2, about 0.71, marked by a dashed line.")
 
 

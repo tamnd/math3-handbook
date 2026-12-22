@@ -2,7 +2,7 @@
 title: Integrals of unbounded functions
 ---
 
-Let $E$ be a projection-valued measure on $\mathbb{R}$, $\mathbb{C}$ or $\mathbb{R}^n$ (@def:spbd-pvm), with the spectral measures $\mu_x(\Omega) = \langle x, E(\Omega) x \rangle = \lVert E(\Omega) x \rVert^2$. By @prop:spbd-pvm-integral, a bounded Borel function $f$ has the integral $I(f) = \int f \, dE \in B(\mathcal{H})$ with
+Let $E$ be a projection-valued measure on $\mathbb{R}$, $\mathbb{C}$ or $\mathbb{R}^n$ (@def:spbd-pvm), with the spectral measures $\mu_x(\Omega) = \langle x, E(\Omega) x \rangle = \lVert E(\Omega) x \rVert^2$. Chapter 3 works on $\mathbb{R}$ and $\mathbb{C}$; on $\mathbb{R}^n$ the definitions and proofs are the same. By @prop:spbd-pvm-integral, a bounded Borel function $f$ has the integral $I(f) = \int f \, dE \in B(\mathcal{H})$ with
 $$ \lVert I(f) x \rVert^2 = \int |f|^2 \, d\mu_x . $$ {#eq:spub-bounded-norm}
 For unbounded $f$ the right side may be infinite, and it tells where $I(f)$ can be defined. Two facts are used often. First, for bounded $g$, $E(\Omega) I(g) = I(\chi_\Omega g)$, so by @eq:spub-bounded-norm
 $$ \mu_{I(g) x}(\Omega) = \lVert I(\chi_\Omega g) x \rVert^2 = \int_\Omega |g|^2 \, d\mu_x , \qquad \text{that is,} \qquad d\mu_{I(g) x} = |g|^2 \, d\mu_x . $$ {#eq:spub-measure-change}

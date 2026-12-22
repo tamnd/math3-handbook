@@ -17,7 +17,7 @@ $$ A (1 - V) y = i (1 + V) y \qquad \text{for every } y \in \mathcal{H} . $$ {#e
 The map $\varphi(t) = (t - i)/(t + i)$ takes $\mathbb{R}$ one to one onto the unit circle $\mathbb{T}$ without $1$, with inverse $\psi(w) = i (1 + w)/(1 - w)$. Once the theorem is proved, @prop:spub-spectrum-support shows that $\varphi$ takes $\sigma(A)$ onto $\sigma(V) \setminus \{ 1 \}$ (@fig:spub-cayley). Let $\tilde \psi \colon \mathbb{C} \to \mathbb{R}$ be $\psi$ on $\mathbb{T} \setminus \{ 1 \}$ and $0$ elsewhere. It is Borel, and $\tilde \psi \circ \varphi$ is the identity of $\mathbb{R}$.
 
 ::: figure fig:spub-cayley {fig=n12-spub-cayley width=0.95}
-The Cayley map $\varphi(t) = (t - i)/(t + i)$. (a) The real line, with the spectrum $[0, \infty)$ of $-\frac{d^2}{dx^2}$ in bold and the points $-1$, $0$, $1$, $3$. (b) The unit circle. $\varphi$ takes $[0, \infty)$ onto the lower half circle from $-1$ to $1$, and $-1$, $0$, $1$ to $i$, $-1$, $-i$. The point $1$, the image of $\pm \infty$, is open: it is never an eigenvalue of the Cayley transform.
+The Cayley map $\varphi(t) = (t - i)/(t + i)$. (a) The real line, with the spectrum $[0, \infty)$ of $-\frac{d^2}{dx^2}$ in bold and the points $-1$, $0$, $1$, $3$. (b) The unit circle. $\varphi$ takes $[0, \infty)$ onto the lower half circle from $-1$ to $1$, and $-1$, $0$, $1$ to $i$, $-1$, $-i$. The point $1$, the image of $\pm \infty$, is drawn as an open dot: it is never an eigenvalue of the Cayley transform.
 :::
 
 ::: theorem thm:spub-spectral (Spectral theorem for self-adjoint operators)
@@ -36,14 +36,14 @@ in the sense of @prop:spub-integral. In particular $D(A) = \{ x : \int \lambda^2
 
 @thm:spub-spectral is the **spectral theorem for unbounded self-adjoint operators**. We call $E = E_A$ the projection-valued measure of $A$, or its resolution of the identity, and $\mu_x$ the spectral measures of $A$. When $A$ is bounded, the uniqueness shows that $E$ is the measure of @thm:spbd-spectral.
 
-The proof gives two more facts. First, $1$ is never an eigenvalue of $V$, but it lies in $\sigma(V) = \operatorname{supp} F$ exactly when $A$ is unbounded (@exr:spub-bounded-support). Second, a bounded operator $B$ that commutes with $(A + i)^{-1}$ and $(A - i)^{-1}$ commutes with $V$ and $V^* = V^{-1}$, so by the argument of part 4 of @thm:spbd-borel-calculus with every $\int g \, dF$, $g$ bounded and Borel, and hence with every $E(\Omega)$.
+The proof gives two more facts. First, $1$ is never an eigenvalue of $V$, but it lies in $\sigma(V) = \operatorname{supp} F$ exactly when $A$ is unbounded (@exr:spub-bounded-support). Second, let $B$ be a bounded operator that commutes with $(A + i)^{-1}$ and $(A - i)^{-1}$. Then $B$ commutes with $V$ and $V^* = V^{-1}$, so $B$ commutes, by the argument of part 4 of @thm:spbd-borel-calculus, with every $\int g \, dF$, $g$ bounded and Borel, and hence with every $E(\Omega)$.
 
 ::: example ex:spub-diagonal (Diagonal operators)
 Let $(\lambda_n)$ be real and let $A$ be the multiplication by $\lambda_n$ on $\ell^2$, with $D(A) = \{ x : \sum \lambda_n^2 |x_n|^2 < \infty \}$. Then $E(\Omega) x = \sum_{\lambda_n \in \Omega} x_n \delta_n$, since this is a projection-valued measure whose integral against $\lambda$ has the domain and the values of $A$. The spectral measure of $x$ is $\sum_n |x_n|^2 \delta_{\lambda_n}$, and $x \in D(A)$ means that its second moment is finite.
 :::
 
 ::: pitfall
-@thm:spub-spectral needs self-adjointness, not only symmetry. A closed symmetric operator that is not self-adjoint, such as the closure of $A_c$ in @ex:sadj-momentum-theta, has a Cayley transform that is an isometry but not unitary, and it is not $\int \lambda \, dE$ for any projection-valued measure, since such integrals are self-adjoint (@prop:spub-integral).
+@thm:spub-spectral needs self-adjointness, not only symmetry. A closed symmetric operator that is not self-adjoint, such as the closure of $A_c$ in @ex:sadj-momentum-theta, has a Cayley transform that is an isometry but not unitary. It is not $\int \lambda \, dE$ for any projection-valued measure, since such integrals are self-adjoint (@prop:spub-integral).
 :::
 
 ::: check chk:spub-theorem
