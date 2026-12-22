@@ -12,7 +12,7 @@ A square under three linear displacements. (a) The shear $u(x) = (s x_2, 0)$ wit
 
 We have $|\operatorname{sym}(p \otimes q)|^2 = \frac12 |p|^2 |q|^2 + \frac12 (p \cdot q)^2$ and $\operatorname{tr}(p \otimes q) = p \cdot q$, and so
 $$ A (p \otimes q) : (p \otimes q) = \mu \, |p|^2 |q|^2 + (\lambda + \mu) (p \cdot q)^2 . $$ {#eq:esy-lame-hadamard}
-With $s = (p \cdot q)^2 / (|p|^2 |q|^2) \in [0, 1]$ the least value for $|p| = |q| = 1$ is at $s = 0$ or at $s = 1$. So the Legendre-Hadamard condition holds if and only if $\mu > 0$ and $\lambda + 2\mu > 0$, with the constant $a_0 = \min(\mu, \lambda + 2\mu)$. Divided by the density of the material, $\mu$ and $\lambda + 2\mu$ are the squares of the speeds of the two kinds of waves in the body, with a displacement across the direction of the wave and along it.
+With $s = (p \cdot q)^2 / (|p|^2 |q|^2) \in [0, 1]$ the least value for $|p| = |q| = 1$ is at $s = 0$ or at $s = 1$. So the Legendre-Hadamard condition holds if and only if $\mu > 0$ and $\lambda + 2\mu > 0$, with the constant $a_0 = \min(\mu, \lambda + 2\mu)$. Divided by the density of the material, $\mu$ and $\lambda + 2\mu$ are the squares of the speeds of the two kinds of waves in the body. In the first kind the points move across the direction of the wave, in the second kind along it.
 
 For constant $\lambda$ and $\mu$ the existence of solutions now follows from @cor:esy-existence. But a machine part consists of several materials, and then $\lambda$ and $\mu$ jump. Neither @cor:esy-existence nor Gårding's inequality applies. The energy bounds the strain, and we need a bound of the gradient by the strain.
 
