@@ -12,7 +12,7 @@ If the fibres of a submersion are discrete, then $H_p = T_pM$, and a Riemannian 
 ::: proof
 *Part 1.* Two points of $\tilde{M}$ with different images have disjoint neighbourhoods, the preimages of such in $M$. Two points with the same image lie in disjoint sheets. So $\tilde{M}$ is Hausdorff.
 
-Cover $M$ by countably many connected evenly covered chart domains $U_1, U_2, \dots$. The open set $U_i \cap U_j$ has countably many components, and over each of them a sheet over $U_i$ meets one sheet over $U_j$. So from one sheet we reach only countably many sheets by chains in which neighbours meet. Their union is open, and so is the union of all other sheets. Since $\tilde{M}$ is connected, these are all sheets, and $\tilde{M}$ is second countable.
+Cover $M$ by countably many connected evenly covered chart domains $U_1, U_2, \dots$. The open set $U_i \cap U_j$ has countably many components, and over each of them each sheet over $U_i$ meets exactly one sheet over $U_j$. So from one sheet we reach only countably many sheets by chains in which neighbours meet. Their union is open, and so is the union of all other sheets. Since $\tilde{M}$ is connected, these are all sheets, and $\tilde{M}$ is second countable.
 
 The charts must be $x \circ \pi|_V$ for sheets $V$ over chart domains $U$ with charts $x$. The changes of charts are those of $M$. The metric must be $\pi^*g$. A deck transformation $\varphi$ is locally $(\pi|_{V'})^{-1} \circ \pi|_V$ for two sheets. So it is smooth, and $\varphi^*\pi^*g = (\pi \circ \varphi)^*g = \pi^*g$.
 

@@ -39,7 +39,7 @@ This is **Hadamard's variation formula**. Only the normal part of $V$ on the bou
 ::: example ex:eei-disc-grows (The disc grows)
 Let $U$ be the unit disc and $V(x) = x$. Then $U_t$ is the disc of radius $1 + t$, and $\lambda_1(U_t) = \frac{j_{0,1}^2}{(1 + t)^2}$. The derivative at $0$ is $-2 j_{0,1}^2 = -11.566$. The formula says the same in other words:
 $$ \int_{\partial U} (\partial_\nu \varphi)^2 \; x \cdot \nu \, dS = 2 \lambda . $$ {#eq:eei-rellich}
-The scaling $\lambda_k((1 + t)U) = (1 + t)^{-2} \lambda_k(U)$ holds for each $U$, so @eq:eei-rellich holds for each $U$ and $\lambda$ as in @prop:eei-hadamard. A program that computes $\varphi$ can use it as a test. For the disc $\partial_\nu \varphi$ is constant on the circle, and its value is $-\sqrt{\lambda / \pi} = -1.357$.
+The scaling $\lambda_k((1 + t)U) = (1 + t)^{-2} \lambda_k(U)$ holds for each $U$, so @eq:eei-rellich holds for each $U$ and $\lambda$ as in @prop:eei-hadamard. A program that computes $\varphi$ can use it as a test. For the disc $\partial_\nu \varphi$ is constant on the circle, and its value is $-\sqrt{\lambda / \pi} = -1.357$. For a field $V$ that also changes the shape see @fig:eei-hadamard.
 :::
 
 ::: figure fig:eei-hadamard {fig=n11-eei-hadamard width=0.95}

@@ -15,7 +15,7 @@ For Grandi's series $1 - 1 + 1 - \dots$ the Abel mean is $\sum (-1)^n r^n = \fra
 
 ## The Poisson kernel is a good kernel
 
-::: proposition prop:fejr-poisson-good (Abel means are Poisson integrals)
+::: proposition prop:fejr-poisson-good (Abel means are Poisson integrals) {lean="none: Mathlib has no Abel means of Fourier series and no Poisson kernel on the circle"}
 Let $f$ be integrable on the circle and $0 \le r < 1$.
 
 1. $A_r f = P_r * f$, with the Poisson kernel $P_r(t) = \sum_{n} r^{|n|} e^{int} = \dfrac{1 - r^2}{1 - 2r \cos t + r^2}$ of @def:harm-poisson-kernel.
@@ -31,7 +31,7 @@ The closed form is @eq:harm-kernel.
 Part 2. Positivity and the mean are parts 1 and 2 of @prop:harm-kernel-properties. The denominator $(1 - r)^2 + 2r (1 - \cos t)$ is at least $2r (1 - \cos \delta)$ when $\delta \le |t| \le \pi$. So $\int_{\delta \le |t| \le \pi} P_r \le \frac{2\pi (1 - r^2)}{2r(1 - \cos \delta)} \to 0$ as $r \to 1$.
 :::
 
-::: corollary cor:fejr-dirichlet-problem (Abel means and the Dirichlet problem)
+::: corollary cor:fejr-dirichlet-problem (Abel means and the Dirichlet problem) {lean="none: Mathlib has no Poisson integral for the disc and no Dirichlet problem"}
 1. If $f$ is continuous on the circle, then $A_r f \to f$ uniformly as $r \to 1$. The function $u$ with $u(re^{i\theta}) = A_r f(\theta)$ for $r < 1$ and $u(e^{i\theta}) = f(\theta)$ is harmonic in the open unit disc and continuous on the closed disc.
 2. If $f \in L^p(\mathbb{T})$ with $1 \le p < \infty$, then $\lVert A_r f - f \rVert_p \to 0$.
 3. If $f$ is bounded with one-sided limits at $\theta$, then $A_r f(\theta) \to \frac12 \big( f(\theta+) + f(\theta-) \big)$.
@@ -59,7 +59,7 @@ For $0 < \theta < \pi$ the value lies strictly between $0$ and $1$, so the Abel 
 
 ## Cesàro and Abel
 
-::: proposition prop:fejr-cesaro-abel (Cesàro summable series are Abel summable)
+::: proposition prop:fejr-cesaro-abel (Cesàro summable series are Abel summable) {lean="none: Mathlib has no Cesàro or Abel summability of series"}
 If $\sum a_n$ is Cesàro summable to $s$, then it is Abel summable to $s$.
 :::
 

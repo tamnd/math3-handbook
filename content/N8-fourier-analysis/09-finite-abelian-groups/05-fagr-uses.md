@@ -6,7 +6,7 @@ title: Uses
 
 Translations of a group commute with each other, and the characters are eigenvectors of all of them at once: $\chi(x - a) = \overline{\chi(a)} \chi(x)$. So a linear map that commutes with every translation should be diagonal in the characters.
 
-::: proposition prop:fagr-circulant (Maps that commute with translations)
+::: proposition prop:fagr-circulant (Maps that commute with translations) {lean="none: Mathlib has no circulant operators diagonalized by characters"}
 Let $T$ be a linear map of the space of functions on $G$. The map $T$ commutes with all translations $(\tau_a f)(x) = f(x - a)$ if and only if there is a function $c$ on $G$ with
 $$ (Tf)(x) = \sum_{y \in G} c(x - y) f(y) . $$ {#eq:fagr-circulant}
 Then every character $\chi$ is an eigenvector of $T$, with the eigenvalue
@@ -33,7 +33,7 @@ $$ (W_n f)(a) = \sum_{x} (-1)^{a \cdot x} f(x) = 2^n \hat f(\chi_a) . $$ {#eq:fa
 The matrix $W_3$, with the rows and columns numbered by three bits. Cells with $-1$ are shaded. The heavy lines cut it into the blocks $W_2$, $W_2$, $W_2$ and $-W_2$.
 :::
 
-::: proposition prop:fagr-walsh (The Walsh-Hadamard transform)
+::: proposition prop:fagr-walsh (The Walsh-Hadamard transform) {lean="none: Mathlib has no Walsh-Hadamard transform"}
 1. $W_n$ is symmetric, and $W_n^2 = 2^n I$. So $f = 2^{-n} W_n (W_n f)$.
 2. Order the lists as binary numbers, with $x_1$ as the first digit. Then $W_0 = (1)$ and
 $$ W_n = \begin{pmatrix} W_{n-1} & W_{n-1} \\ W_{n-1} & -W_{n-1} \end{pmatrix} . $$ {#eq:fagr-walsh-blocks}

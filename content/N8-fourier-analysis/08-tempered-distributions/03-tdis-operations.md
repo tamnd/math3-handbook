@@ -10,7 +10,7 @@ So the derivative of $\operatorname{sgn}$ should be $2\delta$. All operations on
 
 Let $A : \mathcal{S}(\mathbb{R}^n) \to \mathcal{S}(\mathbb{R}^n)$ be linear, and suppose that for each $N$ there are $C$ and $M$ with $q_N(A\varphi) \le C q_M(\varphi)$ for all $\varphi$. If $T$ is tempered with the bound $|T(\varphi)| \le C' q_N(\varphi)$, then $|T(A \varphi)| \le C C' q_M(\varphi)$. So $\varphi \mapsto T(A\varphi)$ is again tempered. We use four maps $A$.
 
-::: proposition prop:tdis-operations (Derivatives, products, translations, linear maps)
+::: proposition prop:tdis-operations (Derivatives, products, translations, linear maps) {lean="none: Mathlib has derivatives and products with functions of temperate growth, but not translations and linear changes of variables of tempered distributions"}
 Let $T \in \mathcal{S}'(\mathbb{R}^n)$, let $\beta$ be a multi-index, $g$ a function of temperate growth, $h \in \mathbb{R}^n$, and $B$ an invertible real $n \times n$ matrix. The following are tempered distributions.
 
 1. The derivative $\partial^\beta T$, with $(\partial^\beta T)(\varphi) = (-1)^{|\beta|} \, T(\partial^\beta \varphi)$.
@@ -39,7 +39,7 @@ For a function $f$ and $\varphi \in \mathcal{S}(\mathbb{R}^n)$ the convolution i
 $$ (T * \varphi)(x) = T\big( \varphi(x - \cdot) \big) , \qquad x \in \mathbb{R}^n . $$ {#eq:tdis-convolution}
 For example $\delta_a * \varphi = \varphi(\cdot - a)$. We write $\tilde \varphi(y) = \varphi(-y)$.
 
-::: proposition prop:tdis-convolution-smooth (Convolution is smooth)
+::: proposition prop:tdis-convolution-smooth (Convolution is smooth) {lean="none: Mathlib has no convolution of a tempered distribution with a Schwartz function"}
 Let $T \in \mathcal{S}'(\mathbb{R}^n)$ and $\varphi \in \mathcal{S}(\mathbb{R}^n)$.
 
 1. The function $T * \varphi$ has derivatives of all orders and is of temperate growth. For each $\beta$, $\partial^\beta (T * \varphi) = T * \partial^\beta \varphi = (\partial^\beta T) * \varphi$.

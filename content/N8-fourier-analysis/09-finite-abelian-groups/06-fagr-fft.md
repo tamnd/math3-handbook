@@ -6,7 +6,7 @@ Write $\omega_N = e^{2\pi i/N}$. This section computes the plain sums
 $$ A_k = \sum_{j=0}^{N-1} a_j \, \omega_N^{-jk} , \qquad k = 0, \dots, N - 1 , $$ {#eq:fagr-plain}
 so $\hat a(k) = \frac1N A_k$ in the notation of Section 9.3. The idea is that half of the exponents repeat. If $N = 2m$, then $\omega_N^2 = \omega_m$ and $\omega_N^m = -1$. So the even indices $j$ see only the waves of $\mathbb{Z}/m\mathbb{Z}$, and so do the odd ones after a factor $\omega_N^{-k}$ is taken out. A2 set this step as an exercise, @exr:cip-fft, with the unitary scaling.
 
-::: theorem thm:fagr-fft (The radix-2 transform)
+::: theorem thm:fagr-fft (The radix-2 transform) {lean="none: Mathlib has no fast Fourier transform"}
 Let $N = 2m$, and let $E_k$ and $O_k$ be the plain sums of length $m$ of $(a_0, a_2, \dots, a_{N-2})$ and of $(a_1, a_3, \dots, a_{N-1})$. Then for $0 \le k < m$
 $$ A_k = E_k + \omega_N^{-k} O_k , \qquad A_{k + m} = E_k - \omega_N^{-k} O_k . $$ {#eq:fagr-step}
 For $N = 2^n$ the repeated use of this step computes all $A_k$ with $\frac N2 \log_2 N$ complex multiplications and $N \log_2 N$ complex additions and subtractions.

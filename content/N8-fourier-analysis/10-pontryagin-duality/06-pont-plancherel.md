@@ -4,7 +4,7 @@ title: Plancherel and inversion
 
 By @prop:pont-gelfand the group $\hat G$ has a Haar measure, up to a factor. The inversion formula fixes the factor.
 
-::: theorem thm:pont-inversion (Inversion on $G$)
+::: theorem thm:pont-inversion (Inversion on $G$) {lean="none: Mathlib has no Fourier inversion on a locally compact abelian group"}
 Let $G$ be an LCA group with the Haar measure $dx$. There is exactly one Haar measure $d\chi$ on $\hat G$ such that every $f \in L^1(G)$ with $\hat f \in L^1(\hat G)$ satisfies
 $$ f(x) = \int_{\hat G} \hat f(\chi) \, \chi(x) \, d\chi $$ {#eq:pont-inversion}
 for almost every $x \in G$, and for every $x$ if $f$ is continuous.
@@ -12,7 +12,7 @@ for almost every $x \in G$, and for every $x$ if $f$ is continuous.
 
 The measure $d\chi$ is the dual measure of $dx$. If we replace $dx$ by $c \, dx$, then $\hat f$ is multiplied by $c$, so $d\chi$ is replaced by $c^{-1} d\chi$.
 
-::: theorem thm:pont-plancherel (Plancherel's theorem on $G$)
+::: theorem thm:pont-plancherel (Plancherel's theorem on $G$) {lean="none: Mathlib has no Plancherel theorem on a locally compact abelian group"}
 Let $G$ be an LCA group, and give $\hat G$ the dual measure. If $f \in L^1(G) \cap L^2(G)$, then $\hat f \in L^2(\hat G)$ and
 $$ \int_G |f(x)|^2 \, dx = \int_{\hat G} |\hat f(\chi)|^2 \, d\chi . $$ {#eq:pont-plancherel}
 The map $f \mapsto \hat f$ extends in exactly one way to a unitary operator from $L^2(G)$ onto $L^2(\hat G)$.
