@@ -1,0 +1,8 @@
+key: forney1966
+type: book
+authors: [G. David Forney Jr.]
+title: Concatenated Codes
+publisher: M.I.T. Press
+year: 1966
+open: false
+note: Introduces concatenated codes and shows that they reach every rate below capacity with a decoder of polynomial cost.
