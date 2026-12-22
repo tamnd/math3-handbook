@@ -1,7 +1,7 @@
 ---
 title: "Các con lắc, một chuỗi và một phân tử"
 source: content/C8-classical-mechanics/04-small-oscillations/04-sosc-examples.md
-source_hash: "00000000"
+source_hash: "f9570aa0"
 translator: agent
 reviewed_by: ""
 ---

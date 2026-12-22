@@ -1,7 +1,7 @@
 ---
 title: "Ràng buộc và nhân tử"
 source: content/C8-classical-mechanics/03-variational-principles/05-varp-constraints.md
-source_hash: "00000000"
+source_hash: "1dd12ef0"
 translator: agent
 reviewed_by: ""
 ---

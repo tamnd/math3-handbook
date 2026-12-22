@@ -1,7 +1,7 @@
 ---
 title: "Đường đi xuống nhanh nhất"
 source: content/C8-classical-mechanics/03-variational-principles/01-varp-opening.md
-source_hash: "00000000"
+source_hash: "6791f4db"
 translator: agent
 reviewed_by: ""
 ---

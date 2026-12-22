@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C8-classical-mechanics/04-small-oscillations/exercises.md
-source_hash: "00000000"
+source_hash: "9c383ac7"
 translator: agent
 reviewed_by: ""
 ---

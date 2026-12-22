@@ -1,7 +1,7 @@
 ---
 title: "Một đối xứng ẩn"
 source: content/C8-classical-mechanics/05-symmetry-noether/08-symn-hidden.md
-source_hash: "00000000"
+source_hash: "42af3d95"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ động lượng"
 source: content/C8-classical-mechanics/05-symmetry-noether/04-symn-momentum-map.md
-source_hash: "00000000"
+source_hash: "b07d319b"
 translator: agent
 reviewed_by: ""
 ---

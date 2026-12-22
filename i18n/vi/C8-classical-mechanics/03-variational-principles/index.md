@@ -1,7 +1,7 @@
 ---
 title: "Các nguyên lý biến phân"
 source: content/C8-classical-mechanics/03-variational-principles/index.md
-source_hash: "00000000"
+source_hash: "3b675ec1"
 translator: agent
 reviewed_by: ""
 ---

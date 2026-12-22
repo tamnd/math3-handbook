@@ -1,7 +1,7 @@
 ---
 title: "Cộng hưởng tham số"
 source: content/C8-classical-mechanics/04-small-oscillations/07-sosc-parametric.md
-source_hash: "00000000"
+source_hash: "0cf2835f"
 translator: agent
 reviewed_by: ""
 ---

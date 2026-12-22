@@ -2607,6 +2607,21 @@ The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$
 | energy function; residual; drift | hàm năng lượng; phần dư; sự trôi |
 | electric / magnetic field; charge; electric potential | điện trường / từ trường; điện tích; thế điện |
 | pulley; cart; cheek (of a pendulum clock) | ròng rọc; xe; má |
+| curve of fastest descent; cycloid (Chapter 3) | đường đoản thời; đường xicloit |
+| variation with fixed ends; stationary curve | biến phân với hai đầu cố định; đường cong dừng |
+| action functional; conjugate point | phiếm hàm tác dụng; điểm liên hợp |
+| normal mode; normal frequency; zero mode (Chapter 4) | dao động chuẩn; tần số chuẩn; dao động không |
+| coupled oscillators; beats; stiffness (of a spring) | các dao động tử ghép; hiện tượng phách; độ cứng |
+| parametric resonance; monodromy matrix | cộng hưởng tham số; ma trận đơn đạo |
+| cyclic coordinate; tangent lift (Chapter 5) | tọa độ cyclic; nâng tiếp xúc |
+| momentum map; Routh's function; mechanical similarity | ánh xạ động lượng; hàm Routh; đồng dạng cơ học |
+| body frame; space frame (Chapter 6) | hệ quy chiếu gắn với vật; hệ quy chiếu không gian |
+| inertia tensor; principal moment of inertia | tensor quán tính; mômen quán tính chính |
+| heavy top; Lagrange top; sleeping top | con quay nặng; con quay Lagrange; con quay ngủ |
+| precession; regular precession; nutation; cusp (of a path) | tiến động; tiến động đều; chương động; điểm lùi |
+| polhode; herpolhode; flip (of a thrown book) | đường polhode; đường herpolhode; lần lật |
+
+"Inertia tensor" is tensor quán tính, not tenxơ quán tính, because all other tensor terms of the registry use the spelling "tensor".
 
 ### 5.15 Fourier analysis (N8)
 

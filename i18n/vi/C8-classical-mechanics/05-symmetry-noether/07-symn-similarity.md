@@ -1,7 +1,7 @@
 ---
 title: "Đồng dạng và định lý virial"
 source: content/C8-classical-mechanics/05-symmetry-noether/07-symn-similarity.md
-source_hash: "00000000"
+source_hash: "f3865613"
 translator: agent
 reviewed_by: ""
 ---

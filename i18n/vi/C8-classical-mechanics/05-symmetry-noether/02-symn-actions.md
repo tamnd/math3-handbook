@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm tác động lên Q"
 source: content/C8-classical-mechanics/05-symmetry-noether/02-symn-actions.md
-source_hash: "00000000"
+source_hash: "85a34405"
 translator: agent
 reviewed_by: ""
 ---

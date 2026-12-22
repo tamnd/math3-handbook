@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C8-classical-mechanics/04-small-oscillations/summary.md
-source_hash: "00000000"
+source_hash: "f74a5d2c"
 translator: agent
 reviewed_by: ""
 ---

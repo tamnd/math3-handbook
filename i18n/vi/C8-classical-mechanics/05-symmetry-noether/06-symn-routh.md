@@ -1,7 +1,7 @@
 ---
 title: "Rút gọn theo một tọa độ cyclic"
 source: content/C8-classical-mechanics/05-symmetry-noether/06-symn-routh.md
-source_hash: "00000000"
+source_hash: "607017a1"
 translator: agent
 reviewed_by: ""
 ---

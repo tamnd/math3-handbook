@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C8-classical-mechanics/04-small-oscillations/solutions.md
-source_hash: "00000000"
+source_hash: "ea72f45f"
 translator: agent
 reviewed_by: ""
 ---
