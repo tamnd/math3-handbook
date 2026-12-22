@@ -2,7 +2,7 @@
 title: The Gaussian integers
 ---
 
-The extension $\mathbb{Z} \subseteq \mathbb{Z}[i]$ is the model for the theorems of Sections 5.4 and 5.5. It is integral, since $i$ is a root of $x^2 + 1$, and $\mathbb{Z}[i]$ is the integral closure of $\mathbb{Z}$ in $\mathbb{Q}(i)$ by @prop:intx-quadratic with $d = -1$. A4 found the Gaussian primes (A4, @thm:ufd-gaussian-primes), and @sec:lclz-fibres computed the fibre rings $\mathbb{F}_p[x]/(x^2 + 1)$. This section reads the same data as lying over and incomparability, and counts the primes over $p$ with their multiplicities.
+The extension $\mathbb{Z} \subseteq \mathbb{Z}[i]$ is the model for the theorems of @sec:intx-going-up and @sec:intx-going-down. It is integral, since $i$ is a root of $x^2 + 1$, and $\mathbb{Z}[i]$ is the integral closure of $\mathbb{Z}$ in $\mathbb{Q}(i)$ by @prop:intx-quadratic with $d = -1$. A4 found the Gaussian primes (A4, @thm:ufd-gaussian-primes), and @sec:lclz-fibres computed the fibre rings $\mathbb{F}_p[x]/(x^2 + 1)$. This section reads the same data as lying over and incomparability, and counts the primes over $p$ with their multiplicities.
 
 ## The fibres as ideals
 
