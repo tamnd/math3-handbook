@@ -14,8 +14,14 @@ $$ \alpha = \beta K \circ \eta . $$ {#eq:kan-left}
 We write $\operatorname{Lan}_K F$ for $L$, and we call $\eta$ the unit.
 :::
 
+::: lean def:kan-left
+:::
+
 ::: definition def:kan-right (Right Kan extension)
 A **right Kan extension** of $F$ along $K$ is a functor $R \colon \mathcal{D} \to \mathcal{E}$ with a natural transformation $\varepsilon \colon R \circ K \Rightarrow F$ such that for each functor $S \colon \mathcal{D} \to \mathcal{E}$ and each $\alpha \colon S \circ K \Rightarrow F$ there is exactly one $\beta \colon S \Rightarrow R$ with $\alpha = \varepsilon \circ \beta K$. We write $\operatorname{Ran}_K F$ for $R$, and we call $\varepsilon$ the counit.
+:::
+
+::: lean def:kan-right
 :::
 
 @fig:kan-left draws the triangle of a left Kan extension, and an instance where $\mathcal{D}$ is the category $\mathsf{2}$ with one morphism $0 \to 1$ that is not an identity.
@@ -44,6 +50,9 @@ with the unit $\eta$. Dually, if each $F$ has a right Kan extension along $K$, t
 
 ::: proof
 For a transformation $\alpha \colon F \Rightarrow K^\ast S$, a transformation $\beta \colon \operatorname{Lan}_K F \Rightarrow S$ with $K^\ast \beta \circ \eta_F = \alpha$ is exactly the $\beta$ of @eq:kan-left. So $(\operatorname{Lan}_K F, \eta_F)$ is a universal arrow from $F$ to $K^\ast$ (@def:adj-universal-arrow), and @thm:adj-universal-arrows gives the functor and the adjunction. The statement on right Kan extensions is the dual statement.
+:::
+
+::: lean thm:kan-adjoint
 :::
 
 Conversely, the unit of an adjunction is a universal arrow. So if $K^\ast$ has a left adjoint $L$ with the unit $\eta$, then each $(L(F), \eta_F)$ is a left Kan extension of $F$ along $K$.

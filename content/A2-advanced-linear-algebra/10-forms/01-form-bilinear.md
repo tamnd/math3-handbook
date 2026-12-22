@@ -26,6 +26,9 @@ A Hermitian inner product is not bilinear, because it is conjugate linear in the
 Let $v_1, \dots, v_n$ be a basis of $V$. The **matrix of the form** $B$ in this basis is the $n \times n$ matrix $A$ with the entries $a_{ij} = B(v_i, v_j)$.
 :::
 
+::: lean def:form-matrix
+:::
+
 If $x$ and $y$ are the coordinate vectors of $u$ and $v$, then bilinearity gives
 $$ B(u, v) = \sum_{i,j} x_iy_jB(v_i, v_j) = x^{\mathsf T}Ay . $$ {#eq:form-matrix}
 So every $n \times n$ matrix $A$ over $F$ gives a bilinear form on $F^n$, and every bilinear form on $V$ comes from exactly one matrix in a given basis. The form is symmetric exactly when $A^{\mathsf T} = A$, and skew-symmetric exactly when $A^{\mathsf T} = -A$. The matrix of the signed area in the standard basis is $\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$.
@@ -38,6 +41,9 @@ The new matrix is $P^{\mathsf T}AP$. For a linear operator the rule is $P^{-1}AP
 
 ::: definition def:form-congruent (Congruent matrices)
 Two $n \times n$ matrices $A$ and $A'$ over $F$ are **congruent matrices** when $A' = P^{\mathsf T}AP$ for an invertible matrix $P$.
+:::
+
+::: lean def:form-congruent
 :::
 
 Congruence is an equivalence relation, and two matrices are congruent exactly when they are the matrices of one bilinear form in two bases. Congruent matrices have the same rank, because $P$ and $P^{\mathsf T}$ are invertible. The determinant can change: $\det(P^{\mathsf T}AP) = (\det P)^2\det A$. So it changes by a nonzero square of $F$. Over $\mathbb{R}$ its sign does not change, and over $\mathbb{C}$ it carries no information.
@@ -56,6 +62,9 @@ A bilinear form gives a linear map $\beta : V \to V^*$ into the dual space of Ch
 
 ::: definition def:form-nondegenerate (Nondegenerate form)
 The **radical** of a symmetric or skew-symmetric form $B$ is the subspace $\operatorname{rad} B$ of the vectors $u$ with $B(u, v) = 0$ for every $v$ in $V$. The form is **nondegenerate** when $\operatorname{rad} B = 0$.
+:::
+
+::: lean def:form-nondegenerate
 :::
 
 The radical is the kernel of $\beta$, and also the null space of $A$ in coordinates. So for finite-dimensional $V$ these are equivalent: $B$ is nondegenerate, $\beta : V \to V^*$ is an isomorphism, and $\det A \neq 0$. The dot product is nondegenerate. The form $x_1y_1$ on $F^2$ is degenerate, with the radical spanned by $(0, 1)$. The rank of the form is the rank of $A$, which is $n - \dim \operatorname{rad} B$.

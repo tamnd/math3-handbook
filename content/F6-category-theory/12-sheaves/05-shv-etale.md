@@ -10,6 +10,9 @@ This section glues the stalks of a presheaf into one space over $X$. Its continu
 Let $F$ be a presheaf on $X$. Its **étalé space** $\operatorname{Et}(F)$ is the disjoint union of the stalks $F_x$ over $x \in X$, with the map $\pi \colon \operatorname{Et}(F) \to X$ that sends $F_x$ to $x$. Its topology has the basis of the sets $\{ [s]_x : x \in U \}$ for the open sets $U$ and the sections $s \in F(U)$.
 :::
 
+::: lean def:shv-etale
+:::
+
 These sets form a basis. If a germ $g$ lies in the sets of $s \in F(U)$ and $t \in F(V)$, then $g = [s]_x = [t]_x$, so $s$ and $t$ agree on an open set $W$ around $x$. The set of $s|_W$ contains $g$ and lies in both. Each section $s \in F(U)$ gives the map $\hat{s} \colon U \to \operatorname{Et}(F)$, $x \mapsto [s]_x$, with $\pi \circ \hat{s} = 1_U$. It is continuous, since the preimage of the set of $t \in F(V)$ is the set of the points where $s$ and $t$ have the same germ, which is open by @eq:shv-germ.
 
 The map $\pi$ is continuous, and it is a *local homeomorphism*: each germ has an open neighbourhood, the set of some $s \in F(U)$, that $\pi$ maps bijectively onto the open set $U$. Since $\pi$ also maps basic open sets to open sets, this bijection is a [[homeomorphism|homeomorphism]], with the inverse $\hat{s}$.
