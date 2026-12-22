@@ -40,7 +40,7 @@ $$ f(y) - f(x) - \langle \nabla f(x), y - x \rangle = \int_0^1 \langle \nabla f(
 By the Cauchy-Schwarz inequality and the Lipschitz condition, the integrand is at most $L t \lVert y - x \rVert^2$, and $\int_0^1 L t \, dt = \frac{L}{2}$.
 :::
 
-The **descent lemma** needs no convexity. @fig:cvxf-strong-smooth shows the two bounds together: at each point $x$ the graph of a function that is $\mu$-strongly convex and L-smooth lies between two parabolas that touch it at $x$, with the curvatures $\mu$ and $L$.
+The **descent lemma** needs no convexity. @fig:cvxf-strong-smooth shows the two bounds together. At each point $x$, the graph of a function that is $\mu$-strongly convex and L-smooth lies between two parabolas that touch it at $x$, with the curvatures $\mu$ and $L$.
 
 ::: figure fig:cvxf-strong-smooth {fig=c4-cvxf-strong-smooth width=0.8}
 The function $f(x) = \log(1 + e^x) + \frac{1}{10} x^2$ is strongly convex with $\mu = 0.2$ and L-smooth with $L = 0.45$. At $x = 1$ its graph lies between the lower parabola of @eq:cvxf-strong-lower and the upper parabola of @eq:cvxf-descent. Both touch the graph at $x = 1$, and both have the tangent line there, drawn thin, as their common tangent.

@@ -10,6 +10,9 @@ There are as many shapes of diagrams as small categories, but two shapes are eno
 A category $\mathcal{C}$ is a **complete category** when every diagram $D \colon J \to \mathcal{C}$ with $J$ small has a limit. It is a **cocomplete category** when every such diagram has a colimit. It has finite limits when every finite diagram has a limit.
 :::
 
+::: lean def:lim-complete
+:::
+
 The shape must be small, and the complete categories of interest are large. Chapter 7 shows that a small category with all small limits is a preorder.
 
 ## The construction
@@ -33,6 +36,9 @@ $$ \pi_u \circ s \circ h = q_j = D(u) \circ q_i = \pi_u \circ t \circ h . $$
 Two morphisms into a product with the same components are equal, so $s \circ h = t \circ h$. So there is exactly one $m \colon T \to L$ with $e \circ m = h$, and then $p_i \circ m = \pi_i \circ h = q_i$.
 
 For uniqueness, let $m' \colon T \to L$ satisfy $p_i \circ m' = q_i$ for all $i$. Then $e \circ m'$ has the components $q_i$, so $e \circ m' = h$. Since $e$ is a monomorphism, $m' = m$. For a finite diagram both products are finite, which proves the last claim.
+:::
+
+::: lean thm:lim-products-equalizers
 :::
 
 @fig:lim-construction draws the two parallel morphisms.
@@ -73,6 +79,9 @@ With the [[initial-topology|initial topology]], each $p_i$ is continuous, so $(L
 The case of colimits is the same with the [[final-topology|final topology]]. A map out of $S$ is continuous exactly when each composite with $s_i$ is continuous (G1, @thm:tmap-final-universal).
 :::
 
+::: lean thm:lim-top
+:::
+
 For a product, the initial topology of the projections is the product topology. For an equalizer it is the subspace topology, and for a coequalizer the final topology of one map is the quotient topology. So @thm:lim-top contains the three universal properties of G1 that the earlier sections used.
 
 The algebraic categories follow from @thm:lim-products-equalizers and its dual.
@@ -99,6 +108,9 @@ Let $P$ be a poset, as a category. The following are equivalent.
 A cone over a diagram $D \colon J \to P$ with apex $t$ exists exactly when $t$ is a lower bound of the set of values $\{D(i)\}$, and it is then unique. A morphism of cones from $t$ to $t'$ exists exactly when $t \le t'$. So a limit of $D$ is a greatest lower bound of the set of values. Each subset $A \subseteq P$ is the set of values of the discrete diagram on $A$. So 1 and 2 are equivalent.
 
 Assume 2. Let $A \subseteq P$, and let $U$ be the set of its upper bounds. Let $b$ be the greatest lower bound of $U$. Each $a \in A$ is a lower bound of $U$, so $a \le b$, and $b$ is an upper bound of $A$. Each upper bound $c$ of $A$ lies in $U$, so $b \le c$. So $b$ is the least upper bound of $A$, and 3 holds. Condition 3 implies 2 by definition. The dual argument shows that 3 and 4 are equivalent, since colimits are least upper bounds.
+:::
+
+::: lean prop:lim-complete-lattice
 :::
 
 The subsets of a set, ordered by inclusion, form a complete lattice, with intersections and unions as the bounds. The open sets of a space form a complete lattice too, but its greatest lower bound is the interior of the intersection, not the intersection. The poset $\mathbb{R}$ is not complete, since $\mathbb{R}$ itself has no greatest lower bound. The extended line $[-\infty, \infty]$ is complete, by the [[least-upper-bound|least upper bound]] property of $\mathbb{R}$.

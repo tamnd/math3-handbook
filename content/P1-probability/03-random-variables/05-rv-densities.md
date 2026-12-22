@@ -14,6 +14,9 @@ $$ F_X(x) = \int_{-\infty}^{x} f(t) \, dt \qquad \text{for each } x \in \mathbb{
 We write $f_X$ for a density of $X$, and say that $X$ has a density, or that $X$ is continuous. A density is also called a probability density.
 :::
 
+::: lean def:density
+:::
+
 The integral is an improper [[riemann-integral]] over a half-line (N1, Chapter 12). The function $f$ may also be unbounded near finitely many points, as long as the improper integrals converge. Letting $x \to \infty$ and using part 3 of @thm:cdf-properties gives $\int_{-\infty}^{\infty} f(t) \, dt = 1$.
 
 ::: proposition prop:rv-density-facts (Probabilities from a density)

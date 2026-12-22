@@ -1,7 +1,7 @@
 ---
 title: Phân phối
 source: content/P1-probability/03-random-variables/02-rv-distributions.md
-source_hash: "3653c268"
+source_hash: "251313f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Sau phép chuyển này, ta không cần đến các kết cục nữa. Để t�
 Cho $X$ là một biến ngẫu nhiên trên $(\Omega, \mathcal{F}, \mathbb{P})$. **Phân phối** của $X$, còn gọi là luật của nó, là hàm $\mu_X$ trên các tập Borel cho bởi
 $$ \mu_X(B) = \mathbb{P}(X \in B) = \mathbb{P}\big(X^{-1}(B)\big), \qquad B \in \mathcal{B}(\mathbb{R}) . $$
 Khi $\mu_X = \mu$, ta nói $X$ có phân phối $\mu$ và viết $X \sim \mu$.
+:::
+
+::: lean def:distribution
 :::
 
 Các giá trị $\mu_X(B)$ tồn tại vì $X$ đo được: mỗi $X^{-1}(B)$ là một biến cố. Đây là lý do thứ hai cho định nghĩa ở @sec:rv-random-variables.
@@ -57,6 +60,9 @@ Cho $\mu$ là một độ đo xác suất trên $(\mathbb{R}, \mathcal{B}(\mathb
 
 ::: proof
 Với mọi tập Borel $B$, nghịch ảnh $X^{-1}(B) = B$ thuộc $\mathcal{B}(\mathbb{R})$, nên $X$ đo được, và $\mu_X(B) = \mu(X^{-1}(B)) = \mu(B)$.
+:::
+
+::: lean prop:rv-canonical
 :::
 
 Đó là lý do một cuốn sách xác suất có thể nói “cho $X$ là một biến ngẫu nhiên có phân phối $\mu$” mà không cần nêu tên một không gian xác suất: luôn có một không gian như vậy. Ở @sec:rv-quantiles, ta xây dựng một không gian khác, trên không gian đều $[0, 1]$, mà máy tính có thể dùng.

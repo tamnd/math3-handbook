@@ -1,7 +1,7 @@
 ---
 title: Giới hạn của một biểu đồ
 source: content/F6-category-theory/05-limits/04-lim-general.md
-source_hash: "af7be8c3"
+source_hash: "e490004c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tích, bộ cân bằng, tích thớ và vật cuối có chung một hình dạ
 
 ::: definition def:lim-diagram (Biểu đồ)
 Cho $\mathcal{C}$ là một phạm trù và $J$ là một phạm trù nhỏ. Một **biểu đồ trong một phạm trù** $\mathcal{C}$ có hình dạng $J$ là một hàm tử $D \colon J \to \mathcal{C}$. Biểu đồ là hữu hạn khi $J$ có hữu hạn cấu xạ.
+:::
+
+::: lean def:lim-diagram
 :::
 
 Hình dạng cho biết biểu đồ có những vật và cấu xạ nào, và hàm tử $D$ vẽ chúng trong $\mathcal{C}$. Sau đây là các hình dạng của các mục trước.
@@ -29,6 +32,9 @@ Cho $D \colon J \to \mathcal{C}$ là một biểu đồ. Một **nón trên mộ
 Một **đối nón trên một biểu đồ** $D$ là một vật $S$ cùng các cấu xạ $s_i \colon D(i) \to S$ sao cho $s_j \circ D(u) = s_i$ với mỗi $u \colon i \to j$.
 :::
 
+::: lean def:lim-cone
+:::
+
 Các nón trên $D$ và các cấu xạ giữa chúng tạo thành một phạm trù, với phép hợp thành của $\mathcal{C}$. Một nón trên một biểu đồ $D \colon J \to \mathcal{C}$ là một đối nón trên biểu đồ $D^{\mathrm{op}} \colon J^{\mathrm{op}} \to \mathcal{C}^{\mathrm{op}}$.
 
 Một nón có đỉnh $T$ là một phép biến đổi tự nhiên. Cho $\Delta T \colon J \to \mathcal{C}$ là hàm tử hằng, với $\Delta T(i) = T$ và $\Delta T(u) = 1_T$. Một phép biến đổi tự nhiên $t \colon \Delta T \Rightarrow D$ có các thành phần $t_i \colon T \to D(i)$, và hình vuông của nó ứng với $u \colon i \to j$ có dạng $D(u) \circ t_i = t_j \circ 1_T$. Đây là điều kiện của một nón.
@@ -37,6 +43,9 @@ Một nón có đỉnh $T$ là một phép biến đổi tự nhiên. Cho $\Delt
 
 ::: definition def:lim-limit (Giới hạn và đối giới hạn)
 Một **giới hạn của một biểu đồ** $D \colon J \to \mathcal{C}$ là một nón $(L, p)$ trên $D$ sao cho với mỗi nón $(T, t)$ trên $D$ có đúng một cấu xạ $u \colon T \to L$ với $p_i \circ u = t_i$ với mọi vật $i$ của $J$. Một **đối giới hạn của một biểu đồ** $D$ là một đối nón $(S, s)$ sao cho với mỗi đối nón $(T, t)$ có đúng một $v \colon S \to T$ với $v \circ s_i = t_i$ với mọi $i$.
+:::
+
+::: lean def:lim-limit
 :::
 
 Vậy một giới hạn là một vật cuối của phạm trù các nón trên $D$, và một đối giới hạn là một vật đầu của phạm trù các đối nón. Ta viết $\lim D$ cho đỉnh của một giới hạn, và $\operatorname{colim} D$ cho đỉnh của một đối giới hạn. Các cấu xạ $p_i$ là các phép chiếu của giới hạn, và các $s_i$ là các phép nhúng của đối giới hạn, ngay cả khi chúng không phải là phép chiếu hay phép nhúng giữa các tập. @fig:lim-cone vẽ một nón, một giới hạn và phép phân tích cho hình dạng cospan.
@@ -55,6 +64,9 @@ Cho $(L, p)$ và $(L', p')$ là các giới hạn của cùng một biểu đồ
 Hai giới hạn là các vật cuối của phạm trù các nón trên $D$. Theo @prop:lim-terminal-unique, có đúng một cấu xạ giữa các nón $m \colon (L', p') \to (L, p)$, và nó là một đẳng cấu giữa các nón. Nghịch đảo của nó là một cấu xạ giữa các nón, nên nó là một đẳng cấu của $\mathcal{C}$. Trường hợp đối giới hạn là mệnh đề đối ngẫu.
 :::
 
+::: lean thm:lim-unique
+:::
+
 Định lý không nói rằng hai giới hạn bằng nhau, và cũng không nói rằng giữa $L$ và $L'$ chỉ có một đẳng cấu. Nó nói rằng có một đẳng cấu tương thích với các phép chiếu, và chỉ một. Với một tích $X \times X$ của một tập $X$ có từ hai phần tử trở lên, phép hoán đổi hai tọa độ là một đẳng cấu của $X \times X$ không tương thích với các phép chiếu.
 
 ## Giới hạn như các biểu diễn
@@ -67,6 +79,9 @@ Cho $\mathcal{C}$ là một phạm trù nhỏ địa phương, và cho $D \colon
 
 ::: proof
 Một phần tử phổ dụng của $\operatorname{Cone}(-, D)$ là một vật $L$ cùng một phần tử $p \in \operatorname{Cone}(L, D)$ sao cho mỗi phần tử $t \in \operatorname{Cone}(T, D)$ bằng $\operatorname{Cone}(u, D)(p) = p \circ u$ với đúng một $u \colon T \to L$ (@def:yon-universal-element). Đây là điều kiện của @def:lim-limit. Theo @prop:yon-universal, một phần tử phổ dụng cho đẳng cấu tự nhiên $u \mapsto p \circ u$.
+:::
+
+::: lean prop:lim-representation
 :::
 
 Với mệnh đề này, @thm:lim-unique là một trường hợp riêng của @thm:yon-unique. Mệnh đề cũng nói rằng $\operatorname{Hom}(T, \lim D)$ là tập các nón có đỉnh $T$. Theo nghĩa này, giới hạn là vật của mọi nón.
@@ -85,6 +100,9 @@ Cho $D \colon J \to \mathsf{Set}$ là một biểu đồ, với $J$ nhỏ.
 ::: proof
 1. Mỗi $p_i$ là một ánh xạ, và $D(u) \circ p_i = p_j$ chính là điều kiện tương thích, nên $(L, p)$ là một nón. Cho $(T, t)$ là một nón. Với $\tau \in T$, họ $(t_i(\tau))_i$ tương thích, vì $D(u)(t_i(\tau)) = t_j(\tau)$. Nên $m(\tau) = (t_i(\tau))_i$ là một ánh xạ $T \to L$ với $p_i \circ m = t_i$. Nó là ánh xạ duy nhất như vậy, vì các phương trình này xác định mỗi tọa độ của $m(\tau)$.
 2. Các ánh xạ $s_i$ tạo thành một đối nón, vì $(i, x) \sim (j, D(u)(x))$. Cho $(T, t)$ là một đối nón. Quan hệ $t_i(x) = t_j(y)$ trên các cặp $(i, x)$ và $(j, y)$ là một quan hệ tương đương, và nó chứa các cặp sinh, vì $t_j(D(u)(x)) = t_i(x)$. Nên $v([(i, x)]) = t_i(x)$ xác định tốt, với $v \circ s_i = t_i$. Nó là ánh xạ duy nhất như vậy, vì mọi lớp đều có dạng $s_i(x)$ nào đó.
+:::
+
+::: lean prop:lim-set
 :::
 
 Với một cospan, điều này cho tích thớ của @ex:lim-pullbacks, và với một cặp song song, nó cho bộ cân bằng và bộ đối cân bằng của @ex:lim-equalizers và @ex:lim-coequalizers.

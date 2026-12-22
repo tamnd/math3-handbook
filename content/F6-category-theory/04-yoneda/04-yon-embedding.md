@@ -12,12 +12,18 @@ A morphism $h \colon X \to X'$ gives the natural transformation $\operatorname{H
 Let $\mathcal{C}$ be small. The **Yoneda embedding** is the functor $\mathsf{y} \colon \mathcal{C} \to [\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ with $\mathsf{y}(X) = \operatorname{Hom}(-, X)$ and $\mathsf{y}(h) = \operatorname{Hom}(-, h)$.
 :::
 
+::: lean def:yon-embedding
+:::
+
 ::: theorem thm:yon-embedding (The Yoneda embedding is fully faithful)
 Let $\mathcal{C}$ be small. The functor $\mathsf{y}$ is fully faithful: for all objects $X$ and $X'$, the map $h \mapsto \operatorname{Hom}(-, h)$ is a bijection from $\operatorname{Hom}(X, X')$ to $\operatorname{Nat}(\operatorname{Hom}(-, X), \operatorname{Hom}(-, X'))$.
 :::
 
 ::: proof
 By @cor:yon-hom, each natural transformation $\operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, X')$ is $\operatorname{Hom}(-, h)$ for exactly one $h \colon X \to X'$. This says that the map is surjective and injective.
+:::
+
+::: lean thm:yon-embedding
 :::
 
 So $\mathcal{C}$ is equivalent to the full subcategory of $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ on the presheaves isomorphic to some $\operatorname{Hom}(-, X)$, which are the representable presheaves. This follows from @thm:eqv-criterion, since $\mathsf{y}$ is fully faithful and each such presheaf is isomorphic to an object in its image. A small category is, up to equivalence, a full subcategory of a category of functors to $\mathsf{Set}$, as a group is a group of permutations.
@@ -38,6 +44,9 @@ Let $\mathcal{C}$ be a locally small category, and let $X$ and $X'$ be objects. 
 
 ::: proof
 If $h$ is an isomorphism, $\operatorname{Hom}(-, h^{-1})$ is an inverse of $\operatorname{Hom}(-, h)$. Conversely, let $\alpha$ be a natural isomorphism with inverse $\beta$. By @cor:yon-hom, $\alpha = \operatorname{Hom}(-, h)$ and $\beta = \operatorname{Hom}(-, k)$ for some $h \colon X \to X'$ and $k \colon X' \to X$. Then $\operatorname{Hom}(-, k \circ h) = \beta \circ \alpha$ is the identity, which is $\operatorname{Hom}(-, 1_X)$. By the uniqueness in @cor:yon-hom, $k \circ h = 1_X$. In the same way $h \circ k = 1_{X'}$.
+:::
+
+::: lean cor:yon-iso
 :::
 
 So an object is fixed up to isomorphism by the morphisms into it, with their composites. The morphisms out of it do the same, by @cor:yon-covariant applied in the same way. This is the precise form of the sentence at the start of the chapter.

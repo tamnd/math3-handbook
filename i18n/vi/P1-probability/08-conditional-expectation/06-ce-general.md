@@ -1,7 +1,7 @@
 ---
 title: Định nghĩa tổng quát
 source: content/P1-probability/08-conditional-expectation/06-ce-general.md
-source_hash: "a8ab0630"
+source_hash: "b5fde472"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Cho $X$ là một biến ngẫu nhiên, và cho $Y$ là một biến ngẫu nhi�
 2. $\mathbb{E}[Y \, \mathbf{1}_{\{X \in B\}}] = \mathbb{E}[Z \, \mathbf{1}_{\{X \in B\}}]$ với mọi tập Borel $B$.
 
 Một $Z$ như vậy cũng được gọi là một phiên bản của $\mathbb{E}[Y \mid X]$.
+:::
+
+::: lean def:ce-general
 :::
 
 ::: theorem thm:conditional-expectation-exists (Sự tồn tại và duy nhất của kỳ vọng có điều kiện)

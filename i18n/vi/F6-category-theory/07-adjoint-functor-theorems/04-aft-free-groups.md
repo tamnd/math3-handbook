@@ -1,7 +1,7 @@
 ---
 title: Nhóm tự do không cần từ
 source: content/F6-category-theory/07-adjoint-functor-theorems/04-aft-free-groups.md
-source_hash: "7c596724"
+source_hash: "8b4aeb18"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Phạm trù $\mathsf{Grp}$ đầy đủ và $U$ bảo toàn giới hạn, theo @
 Cho $g \colon S \to K$ là một ánh xạ vào một nhóm $K$, và đặt $K' = \langle g(S) \rangle$. Theo @prop:aft-size-bound, $|K'| \le \kappa$, nên có một song ánh $\beta$ từ $K'$ lên một tập con $A$ của $M$. Chuyển cấu trúc nhóm của $K'$ sang $A$, gọi $H$ là kết quả và đặt $f = \beta \circ g$. Khi đó $(H, f) \in \Sigma$, và $g = \varphi \circ f$ với $\varphi$ là hợp thành của $\beta^{-1}$ và phép bao hàm $K' \to K$. Vậy $\Sigma$ là một tập nghiệm tại $S$, và @thm:aft-general cho một liên hợp trái.
 :::
 
+::: lean prop:aft-free-group
+:::
+
 Ở đây chứng minh của @thm:aft-general có thể được làm tường minh. Đặt $P = \prod_{(H, f) \in \Sigma} H$, và cho $p \colon S \to P$ là ánh xạ có các thành phần $f$. Đặt $F = \langle p(S) \rangle \subseteq P$. Với một ánh xạ $g \colon S \to K$, chọn $(H, f)$ và $\varphi$ như trong chứng minh. Khi đó thu hẹp của $\varphi \circ \pi_{(H, f)}$ lên $F$ là một đồng cấu gửi $p(s)$ tới $g(s)$. Hai đồng cấu trùng nhau trên $p(S)$ thì trùng nhau trên $F$. Vậy $(F, p)$ là một mũi tên phổ dụng từ $S$ tới $U$.
 
 Ánh xạ $p$ là đơn ánh. Với $s \ne t$, có một cặp $(H, f) \in \Sigma$ với $H \cong \mathbb{Z}/2$, $f(s) = 1$ và $f(t) = 0$. Khi đó các thành phần của $p(s)$ và $p(t)$ tại $(H, f)$ khác nhau.
@@ -58,6 +61,9 @@ Phép bao hàm $I \colon \mathsf{Ab} \to \mathsf{Grp}$ có một liên hợp tr�
 Một tích các nhóm abel là abel, và một nhóm con của một nhóm abel cũng vậy. Vậy các tích và các bộ cân bằng trong $\mathsf{Grp}$ của các nhóm abel nằm trong $\mathsf{Ab}$, và chúng là các tích và các bộ cân bằng ở đó, vì $\mathsf{Ab}$ là một phạm trù con đầy. Theo @thm:lim-products-equalizers, $\mathsf{Ab}$ đầy đủ, và $I$ bảo toàn giới hạn, vì các giới hạn của nó được dựng từ các tích và các bộ cân bằng theo cùng một cách trong cả hai phạm trù.
 
 Cho $G$ là một nhóm. Một đồng cấu $f \colon G \to A$ vào một nhóm abel phân tích qua ảnh $f(G)$ của nó, một nhóm abel có nhiều nhất $|G|$ phần tử. Vậy các cặp $(B, f)$ gồm một nhóm abel $B$ có tập nền là một tập con của $G$ và một đồng cấu $f \colon G \to B$ lập thành một tập nghiệm tại $G$. Theo @thm:aft-general, $I$ có một liên hợp trái.
+:::
+
+::: lean prop:aft-abelianization
 :::
 
 Theo @thm:adj-unique, liên hợp trái này là $G \mapsto G^{\mathrm{ab}}$ của @prop:adj-abelianization. Cùng lập luận đó cho [[free-abelian-group|nhóm abel tự do]], và [[free-module|môđun tự do]] trên một vành $R$: một môđun con sinh bởi một tập $T$ có nhiều nhất $\max(|T|, |R|, \aleph_0)$ phần tử. Nó cũng cho vành tự do và vị nhóm tự do, mà không cần mô tả các phần tử của chúng. Trong mỗi trường hợp, @thm:aft-general chứng minh sự tồn tại, và một lập luận riêng tìm ra dạng chuẩn.

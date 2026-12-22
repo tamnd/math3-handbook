@@ -144,6 +144,8 @@ symbols:
         meaning: the spectral norm of a matrix, its largest singular value
       - scope: N2
         meaning: the Euclidean norm of a vector of R^n, and the operator norm of a linear map or a matrix
+      - scope: G6/04-hodge-decomposition
+        meaning: the norm of a square integrable 1-form
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -721,6 +723,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: D5/03-hamming-golay
+        meaning: the 6 x 6 matrix of signs in the generator matrix [I | S] of the extended ternary Golay code
       - scope: C3/13-preconditioning
         meaning: 'the Schur complement $B A^{-1} B^{\mathsf T}$'
       - scope: C3/03-lu-cholesky
@@ -1636,6 +1640,8 @@ symbols:
         meaning: the potential energy, as U(r) for a central field
       - scope: C8/02-lagrangian-mechanics
         meaning: the potential energy U(q) of a mechanical system
+      - scope: A9
+        meaning: the universal enveloping algebra of a Lie algebra L
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -2081,6 +2087,8 @@ symbols:
         meaning: the Euclidean group of the plane, as E(2)
       - meaning: the group of the points of an elliptic curve E with coordinates in a field K, with the point O, as E(K)
         scope: T4
+      - scope: G6/04-hodge-decomposition
+        meaning: the Dirichlet energy of a function u, the integral of u_x^2 + u_y^2, as E(u)
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -2610,6 +2618,8 @@ symbols:
         meaning: 'the logistic loss $\log(1 + e^{-m})$ of the margin $m$'
       - scope: A7/03-noetherian-artinian
         meaning: the length of a module M, the length of a composition series
+      - scope: D4/12-thresholds
+        meaning: the largest size of a minimal element of an up-set F, as ell(F)
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -3257,6 +3267,8 @@ symbols:
     meaning: the number of lattice points on the boundary of a lattice polygon
     volume: D11
     local:
+      - scope: D5/03-hamming-golay
+        meaning: the 12 x 12 bordered circulant in the generator matrix [I | B] of the extended Golay code
       - scope: C3/05-singular-value-decomposition
         meaning: the upper bidiagonal matrix of the Golub-Kahan reduction
       - scope: C5/03-pca
@@ -3665,6 +3677,8 @@ symbols:
         scope: G4
       - scope: C4/10-proximal-methods
         meaning: the augmented Lagrangian L_rho(x, z, y) of the ADMM problem, and L_0 its Lagrange function
+      - scope: A9
+        meaning: the part of degree m of the free Lie algebra on a set X, as L_m(X)
   - latex: '\operatorname{At}(.)'
     meaning: the set of the atoms of a Boolean algebra
     concept: boolean-atom
@@ -6707,6 +6721,8 @@ symbols:
         meaning: the total energy T + U of a motion
       - scope: C8/02-lagrangian-mechanics
         meaning: the energy function of a Lagrangian, the sum of v^i dL/dv^i minus L
+      - scope: G6/04-hodge-decomposition
+        meaning: the closure of the forms df with f smooth of compact support
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -6915,6 +6931,9 @@ symbols:
     meaning: the Lagrange function of a problem with constraints, L(x, lambda, nu) = f(x) + sum of lambda_i g_i(x) + sum of nu_j h_j(x)
     concept: lagrange-function
     volume: C4
+    local:
+      - scope: A9
+        meaning: the free Lie algebra on a set X; with an index m, its part of degree m
   # N6 Measure, Chapter 10
   - latex: 'L^1_{\mathrm{loc}}(\mathbb{R}^n)'
     meaning: the space of locally integrable functions on \mathbb{R}^n
@@ -6939,6 +6958,8 @@ symbols:
     local:
       - meaning: the rate of a jump from x to y, and the rate out of x
         scope: P3/12-markov-processes
+      - scope: D4/12-thresholds
+        meaning: the expectation threshold of an up-set F, the largest p at which F is p-small, as q(F)
   - latex: 'd^*'
     meaning: the optimal value of the dual problem, the supremum of q(lambda, nu) over lambda >= 0
     concept: lagrange-dual-problem
@@ -7590,6 +7611,9 @@ symbols:
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
     volume: P3
+    local:
+      - scope: G6/04-hodge-decomposition
+        meaning: the completion of the smooth 1-forms with compact support on a Riemann surface X, as L^2(X)
   - latex: '\mathbb{P}_Y'
     meaning: the law of Y
     volume: P3
@@ -8035,6 +8059,19 @@ symbols:
     meaning: the period map of a closed 1-form omega, from H_1(X, Z) to C, as per_omega
     concept: period-of-closed-form
     volume: G6
+  # G6 Riemann Surfaces, Chapter 4
+  - latex: 'A^1_c(.)'
+    meaning: the smooth complex 1-forms with compact support on a Riemann surface X, as A^1_c(X)
+    concept: square-integrable-form
+    volume: G6
+  - latex: '\mathcal{H}(.)'
+    meaning: the space of the harmonic differentials of finite norm on a Riemann surface X, as \mathcal{H}(X)
+    concept: harmonic-differential
+    volume: G6
+  - latex: 'E^\star'
+    meaning: the closure of the forms star df with f of compact support, in the square integrable 1-forms; E is the closure of the forms df
+    concept: square-integrable-form
+    volume: G6
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'
     meaning: the ratio cut of a partition of the vertices, the sum of w(A_j, complement of A_j) / |A_j|
@@ -8130,6 +8167,15 @@ symbols:
     volume: D4
   - latex: 'v_{.}'
     meaning: the number of vertices of a graph H, as v_H
+    volume: D4
+  # D4 Probabilistic Method, Chapter 12
+  - latex: 'p_c(.)'
+    meaning: the critical probability of an up-set F, the p with mu_p(F) = 1/2, as p_c(F)
+    concept: critical-probability
+    volume: D4
+  - latex: 'q_f(.)'
+    meaning: the fractional expectation threshold of an up-set F, as q_f(F)
+    concept: fractional-expectation-threshold
     volume: D4
   # A8 Representations of Finite Groups, Chapter 6
   - latex: 'H \backslash G / K'
@@ -8535,6 +8581,31 @@ symbols:
     meaning: a linear code of length n, dimension k and minimum distance d over the field with q elements
     concept: linear-code
     volume: D5
+  # D5 Coding Theory, Chapter 3
+  - latex: '\operatorname{Ham}(r, q)'
+    meaning: the Hamming code of redundancy r over the field with q elements
+    concept: hamming-code
+    volume: D5
+  - latex: '\widehat{C}'
+    meaning: the extended code of a linear code C, with one more letter that makes the sum of the letters 0
+    concept: extended-code
+    volume: D5
+  - latex: '\mathcal{G}_{24}'
+    meaning: the extended binary Golay code, of length 24
+    concept: golay-code
+    volume: D5
+  - latex: '\mathcal{G}_{23}'
+    meaning: the binary Golay code, of length 23
+    concept: golay-code
+    volume: D5
+  - latex: '\mathcal{G}_{12}'
+    meaning: the extended ternary Golay code, of length 12
+    concept: ternary-golay-code
+    volume: D5
+  - latex: '\mathcal{G}_{11}'
+    meaning: the ternary Golay code, of length 11
+    concept: ternary-golay-code
+    volume: D5
   # A9 Lie Algebras, Chapter 5
   - latex: 'x_s'
     meaning: the semisimple part of an element x of a semisimple Lie algebra
@@ -8565,3 +8636,20 @@ symbols:
     meaning: the constraint force m x'' - F along a motion
     concept: constraint-force
     volume: C8
+  # A9 Lie Algebras, Chapter 10
+  - latex: '\iota'
+    meaning: the map from a Lie algebra to its universal enveloping algebra
+    concept: universal-enveloping-algebra
+    volume: A9
+  - latex: 'U_p(.)'
+    meaning: the span in U(L) of the products of at most p elements of L
+    concept: filtered-algebra
+    volume: A9
+  - latex: '\operatorname{gr} .'
+    meaning: the associated graded algebra of a filtered algebra A
+    concept: associated-graded-algebra
+    volume: A9
+  - latex: '\ell_m'
+    meaning: the dimension of the part of degree m of the free Lie algebra on n letters
+    concept: free-lie-algebra
+    volume: A9

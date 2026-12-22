@@ -12,6 +12,9 @@ $$ a \circ \eta_X = 1_X , \qquad a \circ \mu_X = a \circ T(a) . $$
 A morphism of algebras $f \colon (X, a) \to (Y, b)$ is a morphism $f \colon X \to Y$ with $f \circ a = b \circ T(f)$.
 :::
 
+::: lean def:mnd-algebra
+:::
+
 The first law says that evaluating a single element gives back the element. The second says that we can evaluate a nested expression in two ways: flatten it with $\mu_X$ and then evaluate, or evaluate the inner expressions and then the outer one. @fig:mnd-algebra traces both laws for the sum on $\mathbb{Z}/3\mathbb{Z}$.
 
 ::: figure fig:mnd-algebra {fig=f6-mnd-algebra width=0.95}

@@ -19,6 +19,9 @@ Let $X$ and $Y$ be discrete random variables on one probability space, with the 
 $$ p_{Y \mid X}(y \mid x) = \mathbb{P}(Y = y \mid X = x) = \frac{p_{X,Y}(x, y)}{p_X(x)} . $$
 :::
 
+::: lean def:conditional-pmf
+:::
+
 We write $p_{Y \mid X}(\cdot \mid x)$ when we think of it as a function of $y$ for a fixed $x$.
 
 ::: proposition prop:ce-conditional-pmf (A conditional probability mass function is a probability mass function)
@@ -57,6 +60,9 @@ Once we have a conditional law, we can take its mean. In the four tosses, the co
 ::: definition def:conditional-expectation-value (Conditional expectation given a value)
 Let $X$ and $Y$ be discrete, and let $p_X(x) > 0$. If $\sum_y |y| \, p_{Y \mid X}(y \mid x) < \infty$, the conditional expectation of $Y$ given $X = x$ is the number
 $$ \mathbb{E}[Y \mid X = x] = \sum_y y \, p_{Y \mid X}(y \mid x) . $$
+:::
+
+::: lean def:conditional-expectation-value
 :::
 
 It is the expectation of @def:expectation-discrete for the probability $\mathbb{P}(\cdot \mid X = x)$. So it is linear in $Y$, and the law of the unconscious statistician holds: $\mathbb{E}[h(Y) \mid X = x] = \sum_y h(y) \, p_{Y \mid X}(y \mid x)$ when this series converges absolutely. If $Y$ has an expectation, then each $\mathbb{E}[Y \mid X = x]$ exists, because $|y| \, p_{Y \mid X}(y \mid x) \le |y| \, p_Y(y) / p_X(x)$.

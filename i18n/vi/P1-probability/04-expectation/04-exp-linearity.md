@@ -1,7 +1,7 @@
 ---
 title: Tính tuyến tính và kỳ vọng của một hàm
 source: content/P1-probability/04-expectation/04-exp-linearity.md
-source_hash: "152baecc"
+source_hash: "823b0262"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ $$ \sum_{y} |y| \, p_Y(y) = \sum_{y} \sum_{x : g(x) = y} |g(x)| \, p_X(x) = \sum
 Phần 2. Chứng minh tổng quát ở N6. Ta chứng minh trường hợp $g$ khả vi trên một khoảng mở $J$ chứa các giá trị của $X$, với $g' > 0$ và $g'$ liên tục. Khi đó $g$ tăng ngặt, và theo @thm:density-transform, biến $Y = g(X)$ có mật độ $f_Y(y) = f_X(h(y)) \, h'(y)$ trên $g(J)$, trong đó $h$ là hàm ngược của $g$. Phép đổi biến $y = g(x)$, $x = h(y)$ cho
 $$ \int_{g(J)} |y| \, f_Y(y) \, dy = \int_{g(J)} |y| \, f_X(h(y)) \, h'(y) \, dy = \int_J |g(x)| \, f_X(x) \, dx , $$
 và đẳng thức tương tự khi không có dấu giá trị tuyệt đối.
+:::
+
+::: lean thm:lotus
 :::
 
 ::: example ex:exp-lotus-examples (Kỳ vọng của các hàm)
