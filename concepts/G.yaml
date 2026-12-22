@@ -8453,6 +8453,88 @@
   home: G8/04-curvature/08-rcur-groups
   prerequisites: [riemannian-submersion, sectional-curvature]
   mathlib: none
+
+# G8 Riemannian Geometry, Chapter 5: Jacobi fields and conjugate points.
+- id: jacobi-field
+  term:
+    en: Jacobi field
+    vi: trường Jacobi
+  forms:
+    en: [Jacobi fields]
+    vi: [các trường Jacobi]
+  home: G8/05-jacobi-fields/02-jac-equation
+  prerequisites: [riemann-curvature-tensor, riemannian-geodesic]
+  mathlib: none
+- id: riemannian-jacobi-equation
+  term:
+    en: Jacobi equation along a Riemannian geodesic
+    vi: phương trình Jacobi dọc theo một đường trắc địa Riemann
+  forms:
+    en: [Jacobi equations along Riemannian geodesics]
+    vi: [phương trình Jacobi dọc theo các đường trắc địa Riemann]
+  home: G8/05-jacobi-fields/02-jac-equation
+  prerequisites: [jacobi-field, jacobi-equation]
+  mathlib: none
+- id: conjugate-point-geodesic
+  term:
+    en: conjugate point along a geodesic
+    vi: điểm liên hợp dọc theo một đường trắc địa
+  forms:
+    en: [conjugate points along a geodesic]
+    vi: [các điểm liên hợp dọc theo một đường trắc địa]
+  home: G8/05-jacobi-fields/04-jac-conjugate
+  prerequisites: [jacobi-field, riemannian-exponential-map]
+  mathlib: none
+- id: conjugate-locus
+  term:
+    en: conjugate locus
+    vi: quỹ tích liên hợp
+  forms:
+    en: [conjugate loci]
+    vi: [các quỹ tích liên hợp]
+  home: G8/05-jacobi-fields/04-jac-conjugate
+  prerequisites: [conjugate-point-geodesic]
+  mathlib: none
+- id: radial-curvature-equation
+  term:
+    en: radial curvature equation
+    vi: phương trình độ cong xuyên tâm
+  forms:
+    en: [radial curvature equations]
+    vi: [các phương trình độ cong xuyên tâm]
+  home: G8/05-jacobi-fields/06-jac-volume
+  prerequisites: [jacobi-field]
+  mathlib: none
+- id: riemannian-volume-density-polar
+  term:
+    en: volume density in geodesic polar coordinates
+    vi: mật độ thể tích trong tọa độ cực trắc địa
+  forms:
+    en: [volume densities in geodesic polar coordinates]
+    vi: [các mật độ thể tích trong tọa độ cực trắc địa]
+  home: G8/05-jacobi-fields/06-jac-volume
+  prerequisites: [jacobi-field, riemannian-exponential-map]
+  mathlib: none
+- id: cartan-local-isometry-theorem
+  term:
+    en: Cartan's theorem on local isometries
+    vi: định lý Cartan về các phép đẳng cự địa phương
+  forms:
+    en: [theorem of Cartan on local isometries]
+    vi: [định lý của Cartan về các phép đẳng cự địa phương]
+  home: G8/05-jacobi-fields/07-jac-cartan
+  prerequisites: [jacobi-field, parallel-transport]
+  mathlib: none
+- id: focal-point
+  term:
+    en: focal point of a submanifold
+    vi: tiêu điểm của một đa tạp con
+  forms:
+    en: [focal points of a submanifold]
+    vi: [các tiêu điểm của một đa tạp con]
+  home: G8/05-jacobi-fields/08-jac-killing
+  prerequisites: [conjugate-point-geodesic, second-fundamental-form-submanifold]
+  mathlib: none
 - id: sheaf-on-basis
   term:
     en: sheaf on a basis
@@ -8580,3 +8662,112 @@
   home: G13/02-spectrum-of-a-ring/05-aff-nilpotents
   prerequisites: [affine-scheme, nilradical]
   mathlib: none
+- id: scheme
+  term:
+    en: scheme
+    vi: lược đồ
+  forms:
+    en: [schemes]
+    vi: [các lược đồ]
+  home: G13/03-schemes-and-gluing/02-schm-schemes
+  prerequisites: [locally-ringed-space, affine-scheme]
+  mathlib: AlgebraicGeometry.Scheme
+- id: open-subscheme
+  term:
+    en: open subscheme
+    vi: lược đồ con mở
+  forms:
+    en: [open subschemes]
+    vi: [các lược đồ con mở]
+  home: G13/03-schemes-and-gluing/02-schm-schemes
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.Scheme.Opens
+- id: ring-valued-point
+  term:
+    en: A-valued point
+    vi: điểm với giá trị trong A
+  forms:
+    en: [A-valued points]
+    vi: [các điểm với giá trị trong A]
+  home: G13/03-schemes-and-gluing/03-schm-points
+  prerequisites: [scheme]
+  mathlib: none
+- id: gluing-of-schemes
+  term:
+    en: gluing of schemes
+    vi: phép dán các lược đồ
+  forms:
+    en: [gluing data for schemes]
+    vi: [dữ liệu dán các lược đồ]
+  home: G13/03-schemes-and-gluing/04-schm-gluing
+  prerequisites: [scheme, gluing-varieties]
+  mathlib: AlgebraicGeometry.Scheme.GlueData
+- id: projective-space-over-ring
+  term:
+    en: projective n-space over a ring
+    vi: không gian xạ ảnh n chiều trên một vành
+  forms:
+    en: [projective n-spaces over rings]
+    vi: [các không gian xạ ảnh n chiều trên các vành]
+  home: G13/03-schemes-and-gluing/04-schm-gluing
+  prerequisites: [gluing-of-schemes, projective-space-over-field, standard-affine-piece]
+- id: affine-communication-lemma
+  term:
+    en: affine communication lemma
+    vi: bổ đề liên lạc afin
+  forms:
+    en: []
+    vi: []
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [scheme, ring-localization]
+  mathlib: none
+- id: reduced-scheme
+  term:
+    en: reduced scheme
+    vi: lược đồ rút gọn
+  forms:
+    en: [reduced schemes]
+    vi: [các lược đồ rút gọn]
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [scheme, reduced-ring]
+  mathlib: AlgebraicGeometry.IsReduced
+- id: noetherian-scheme
+  term:
+    en: Noetherian scheme
+    vi: lược đồ Noether
+  forms:
+    en: [Noetherian schemes]
+    vi: [các lược đồ Noether]
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [scheme, noetherian-ring, noetherian-space]
+  mathlib: AlgebraicGeometry.IsNoetherian
+- id: integral-scheme
+  term:
+    en: integral scheme
+    vi: lược đồ nguyên
+  forms:
+    en: [integral schemes]
+    vi: [các lược đồ nguyên]
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [reduced-scheme, integral-domain, irreducible-space]
+  mathlib: AlgebraicGeometry.IsIntegral
+- id: function-field-of-scheme
+  term:
+    en: function field of an integral scheme
+    vi: trường hàm của một lược đồ nguyên
+  forms:
+    en: [function fields of integral schemes]
+    vi: [các trường hàm của các lược đồ nguyên]
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [integral-scheme, generic-point, function-field-variety]
+  mathlib: AlgebraicGeometry.Scheme.functionField
+- id: quasi-separated-scheme
+  term:
+    en: quasi-separated scheme
+    vi: lược đồ tựa tách
+  forms:
+    en: [quasi-separated schemes]
+    vi: [các lược đồ tựa tách]
+  home: G13/03-schemes-and-gluing/07-schm-qcqs
+  prerequisites: [scheme]
+  mathlib: QuasiSeparatedSpace
