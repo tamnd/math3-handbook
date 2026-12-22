@@ -11806,8 +11806,12 @@ symbols:
     meaning: 'the subcomplex p of a decreasing filtration of a complex C'
     volume: A10
   - latex: 'Z_r^{p,q}'
-    meaning: 'the elements of F^pC in the degree p + q whose differential is in F^(p+r)C'
+    meaning: 'the subobject of the first page at (p, q) that lives to page r'
+    concept: page-spectral-sequence
     volume: A10
+    local:
+      - scope: A10/09-double-filtered
+        meaning: 'the elements of F^pC in the degree p + q whose differential is in F^(p+r)C'
   - latex: '{}^{I}F^p'
     meaning: 'the part of a total complex in the columns p and higher'
     volume: A10
