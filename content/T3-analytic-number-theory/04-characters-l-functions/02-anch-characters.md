@@ -77,7 +77,7 @@ For @eq:anch-orthogonality-chi, choose $a'$ with $aa' \equiv 1$ modulo $q$. Then
 For @eq:anch-orthogonality-n multiply two rows of a table (@fig:anch-orthogonality).
 
 ::: figure fig:anch-orthogonality {fig=t3-anch-orthogonality width=0.9}
-Left: the table of the six characters modulo $7$ with $\chi_j(3^k) = e(\frac{jk}{6})$. The columns are the powers of $3$, and each cell shows the direction of the value. Right: the products $\chi_1(n) \overline{\chi_3(n)}$ of two rows. The six directions add to $0$.
+Left: the table of the six characters modulo $7$ with $\chi_j(3^k) = e(\frac{jk}{6})$. The columns are the powers of $3$, and each cell shows the direction of the value. Right: the rows of $\chi_1$ and $\bar\chi_3$, and their products under the line. The six directions add to $0$.
 :::
 
 The second relation is the tool of Chapter 5. For every sequence $c_n$ for which the sums converge absolutely, and for $\gcd(a, q) = 1$,

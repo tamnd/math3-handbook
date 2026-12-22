@@ -18,7 +18,7 @@ title: Summary
 | Symbol | Meaning | Section |
 |---|---|---|
 | $\chi_0$ | the principal character modulo $q$ | 4.2 |
-| $\chi^*$, $q^*$ | the primitive character that induces $\chi$, and its modulus | 4.3 |
+| $\chi^*$, $f$ | the primitive character that induces $\chi$, and its modulus, the conductor | 4.3 |
 | $\varphi^*(q)$ | the number of primitive characters modulo $q$ | 4.3 |
 | $\chi_D$ | the real primitive character of the discriminant $D$ | 4.4 |
 | $g(\chi)$ | the Gauss sum of $\chi$ | 4.5 |
