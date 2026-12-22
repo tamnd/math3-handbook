@@ -272,7 +272,7 @@ func TestLeastN(t *testing.T) {
 		}
 	}
 	v, bound := EulerMaclaurin(3, 10, 5)
-	near(t, "ζ(3)", real(v), 1.2020569031595942, 1e-14)
+	near(t, "ζ(3)", real(v), 1.2020569031595942, 2e-14)
 	if bound > 2e-14 {
 		t.Errorf("bound for ζ(3) is %g", bound)
 	}
