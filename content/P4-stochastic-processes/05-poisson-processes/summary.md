@@ -21,7 +21,7 @@ title: Summary
 | $\hat N$, $\hat\Lambda$ | the marked process and its intensity | @sec:ppp-campbell |
 | $h$, $I(t)$ | the pulse of one electron; the current of shot noise at the time $t$ | @sec:ppp-campbell |
 | $\lambda(t)$, $m(t)$ | the rate function of a nonhomogeneous Poisson process; the integral of a rate function from $0$ to $t$ | @sec:ppp-nonhomogeneous |
-| $\nu$ | the law of the marks when it does not depend on the point | @sec:ppp-campbell |
-| $\rho$, $\nu$ | the jump law, and the Lévy measure | @sec:ppp-levy |
+| $\nu$ | the Lévy measure of a Lévy process, and a law of marks | @sec:ppp-campbell, @sec:ppp-levy |
+| $\rho$ | the jump law | @sec:ppp-levy |
 | $\psi(u)$ | the exponent of a Lévy process | @sec:ppp-levy |
 | $U_t$, $R$ | the surplus of an insurer at the time $t$; the adjustment coefficient of the ruin probability | @sec:ppp-levy |
