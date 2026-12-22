@@ -344,6 +344,8 @@ symbols:
         meaning: the join of two sets, A on the even numbers and B on the odd numbers
       - scope: F6/09-abelian-categories
         meaning: the biproduct of two objects of a preadditive category
+      - scope: C9
+        meaning: the xor of two words of the same length, their sum modulo 2 bit by bit
   - latex: '\mathbb{F}_2'
     meaning: the field with the two elements 0 and 1, where 1 + 1 = 0
     concept: field
@@ -1809,6 +1811,8 @@ symbols:
         meaning: the heat kernel on the circle H_t, the sum over n of e^{-n^2 t} e^{in theta}
       - scope: N8/06-plancherel
         meaning: the n-th Hermite polynomial of the physicists, (-1)^n e^{x^2} (d/dx)^n e^{-x^2}, as H_n
+      - scope: C9/01-security-definitions
+        meaning: the hybrids H_0, ..., H_k of a hybrid argument
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -2090,6 +2094,8 @@ symbols:
         scope: A5/10-computing-galois-groups
       - meaning: the character space of a commutative Banach algebra A
         scope: N7/11-banach-algebras
+      - scope: C9
+        meaning: the total variation distance of two laws, Delta(X, Y)
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -4373,6 +4379,8 @@ symbols:
         meaning: the factor of a geometric drift
       - scope: C8/02-lagrangian-mechanics
         meaning: the multipliers lambda_1, ..., lambda_k of the constraint force
+      - scope: C9
+        meaning: the security parameter, which every algorithm gets as the word 1^lambda
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5456,6 +5464,8 @@ symbols:
     local:
       - meaning: the coordinate σ-algebra on the continuous paths
         scope: P3/13-brownian-motion
+      - scope: C9
+        meaning: the challenger of a security game
   - latex: '\mathrm{N}_0'
     meaning: the least reducibility candidate, the strongly normalizing terms with no reduction that ends in an abstraction
     concept: reducibility-candidate
@@ -7725,6 +7735,9 @@ symbols:
     meaning: the algebra of measurable cylinders of E^T
     concept: cylinder-sigma-algebra
     volume: P4
+    local:
+      - scope: C9
+        meaning: an adversary
   - latex: '\mu_0'
     meaning: the finitely additive function on the cylinder algebra that a projective family gives
     concept: kolmogorov-extension-theorem
@@ -8544,3 +8557,34 @@ symbols:
     meaning: the constraint force m x'' - F along a motion
     concept: constraint-force
     volume: C8
+  # C9 Cryptography, Chapter 1
+  - latex: '(\mathrm{Gen}, \mathrm{Enc}, \mathrm{Dec})'
+    macro: '(\mathrm{Gen}, \mathrm{Enc}, \mathrm{Dec})'
+    meaning: a cipher, with its algorithms for keys, encryption and decryption
+    concept: symmetric-cipher
+    volume: C9
+  - latex: '. \leftarrow .'
+    macro: '\leftarrow'
+    meaning: a random choice, uniform from a finite set S in x <- S, by the law D in x <- D
+    concept: security-game
+    volume: C9
+  - latex: '\Pr[.]'
+    macro: '\Pr'
+    meaning: the probability of an event in a security game
+    concept: security-game
+    volume: C9
+  - latex: '\mathrm{Adv}(.)'
+    macro: '\mathrm{Adv}()'
+    meaning: the advantage of an adversary or of a distinguisher
+    concept: adversary-advantage
+    volume: C9
+  - latex: '1^\lambda'
+    macro: '1^\lambda'
+    meaning: the word of lambda ones, the security parameter in unary form
+    concept: efficient-adversary
+    volume: C9
+  - latex: '\mathcal{B}'
+    macro: '\mathcal{B}'
+    meaning: a reduction, an adversary that runs another adversary
+    concept: security-reduction
+    volume: C9

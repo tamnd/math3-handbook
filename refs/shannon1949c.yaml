@@ -1,0 +1,12 @@
+key: shannon1949c
+type: article
+authors: [Claude E. Shannon]
+title: Communication theory of secrecy systems
+journal: Bell System Technical Journal
+volume: 28
+number: 4
+year: 1949
+pages: 656-715
+doi: 10.1002/j.1538-7305.1949.tb00928.x
+open: false
+note: Defines perfect secrecy, proves the bound on the number of keys, and introduces the unicity distance.
