@@ -575,6 +575,8 @@ symbols:
         meaning: 'the length of a register'
       - scope: N9/01-examples-classification
         meaning: a linear differential operator
+      - scope: N9/09-hamilton-jacobi
+        meaning: the Lagrangian of a Hamiltonian H, its convex conjugate
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -767,6 +769,8 @@ symbols:
         meaning: a Hamiltonian function on a phase space
       - scope: C8/08-canonical-transformations
         meaning: 'the Hamiltonian, a function on the phase space'
+      - scope: N9/09-hamilton-jacobi
+        meaning: the Hamiltonian, a function of the slope p
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -4834,6 +4838,8 @@ symbols:
         meaning: 'a bound on the rates'
       - scope: A9/09-dynkin-classification
         meaning: the highest root of an irreducible root system
+      - scope: N9/09-hamilton-jacobi
+        meaning: the constant of uniform convexity of the Hamiltonian H
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -5583,6 +5589,8 @@ symbols:
     local:
       - scope: T4/10-complex-multiplication
         meaning: the discriminant of an imaginary quadratic field K
+      - scope: N9/09-hamilton-jacobi
+        meaning: the distance from a point to the closed set K
   # P2 Statistics, Chapter 8
   - latex: 'W^{+}'
     meaning: the signed-rank statistic, the sum of the ranks of the sizes |X_i| over the positive X_i
