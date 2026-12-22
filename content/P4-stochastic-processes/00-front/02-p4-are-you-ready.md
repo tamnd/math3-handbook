@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from P3 Probability Theory. It has 15 questions. Do them with a pencil and no computer, with a table of the normal law at hand. Most people need about 45 minutes. The answers are at the back of the book, in @sec:p4-answers, and each answer names the section of P3 that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 and 2 are needed from Chapter 1 on, and Question 2 again in Chapter 11. Question 3 is needed for Chapters 2 and 7. Questions 4 and 5 are needed for Chapter 13, and Question 6 for Chapter 5. Question 7 is needed for Chapter 9. Question 8 is needed for Chapters 3 and 12, and Question 9 for Chapters 12 and 13. Question 10 is needed for Chapter 8, and Question 11 for Chapters 2 and 4. Questions 12 and 13 are needed for Chapters 5, 6 and 7. Questions 14 and 15 are needed for Chapters 9 to 13.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1 and 2 are needed from Chapter 1 on, and Question 2 again in Chapters 11 and 13. Question 3 is needed for Chapters 2, 7 and 13. Questions 4 and 5 are needed for Chapter 13, and Question 6 for Chapter 5. Question 7 is needed for Chapter 9. Question 8 is needed for Chapters 3 and 12, and Question 9 for Chapters 12 and 13. Question 10 is needed for Chapter 8, and Question 11 for Chapters 2 and 4. Questions 12 and 13 are needed for Chapters 5, 6 and 7. Questions 14 and 15 are needed for Chapters 9 to 13.
 
 ## Independence and the strong law
 

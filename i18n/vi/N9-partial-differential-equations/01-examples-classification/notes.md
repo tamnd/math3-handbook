@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N9-partial-differential-equations/01-examples-classification/notes.md
-source_hash: "50977f3e"
+source_hash: "c3c2e83e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Phương trình đạo hàm riêng đi vào toán học cùng với dây rung. D'Alembert tìm ra phương trình sóng và nghiệm của nó dưới dạng hai sóng chạy, trong một bài viết của Viện Hàn lâm Berlin năm 1747 [@dalembert1747]. Fourier suy ra phương trình truyền nhiệt từ sự cân bằng nhiệt và định luật của ông cho thông lượng, rồi giải nó bằng chuỗi lượng giác, trong cuốn sách năm 1822 của ông [@fourier1822].
 
-Năm 1842, Cauchy đã dùng chuỗi trội để chứng minh rằng một số bài toán giải tích có nghiệm giải tích. Kovalevskaya, một học trò của Weierstrass, đã độc lập tìm ra định lý tổng quát. Bà công bố nó năm 1875 như một phần của luận án tiến sĩ [@kovalevskaya1875]. Bài báo dùng phương trình truyền nhiệt để chỉ ra rằng chuỗi hình thức có thể phân kỳ, như trong @prop:pcl-heat-diverges. Vậy mặt phải không đặc trưng. Cuốn sách của Cooke đi theo các bài báo của bà [@cooke1984].
+Năm 1842, Cauchy đã dùng chuỗi trội để chứng minh rằng một số bài toán giải tích có nghiệm giải tích [@cauchy1842]. Kovalevskaya, một học trò của Weierstrass, đã độc lập tìm ra định lý tổng quát. Bà công bố nó năm 1875 như một phần của luận án tiến sĩ [@kovalevskaya1875]. Bài báo dùng phương trình truyền nhiệt để chỉ ra rằng chuỗi hình thức có thể phân kỳ, như trong @prop:pcl-heat-diverges. Vậy mặt phải không đặc trưng. Cuốn sách của Cooke đi theo các bài báo của bà [@cooke1984].
 
 Năm 1902, Hadamard đặt câu hỏi những bài toán nào của vật lý có đúng một nghiệm [@hadamard1902]. Các bài giảng của ông tại Yale chứa ví dụ của @prop:pcl-hadamard và lý thuyết đặc trưng cho các phương trình cấp $2$ [@hadamard1923]. Phương trình Lewy năm 1957 làm các chuyên gia bất ngờ, vì họ đã nghĩ rằng các phương trình tuyến tính trơn có nghiệm địa phương [@lewy1957].
 

@@ -3748,3 +3748,22 @@
     vi: []
   home: P4/12-continuous-martingales/07-ctm-dynkin
   prerequisites: [brownian-motion, continuous-time-martingale]
+
+- id: donsker-invariance-principle
+  term:
+    en: Donsker's invariance principle
+    vi: nguyên lý bất biến Donsker
+  forms:
+    en: [Donsker's theorem, functional central limit theorem]
+    vi: [định lý Donsker, định lý giới hạn trung tâm phiếm hàm]
+  home: P4/13-donsker/04-dnsk-donsker
+  prerequisites: [brownian-motion, tight-family]
+- id: skorokhod-embedding
+  term:
+    en: Skorokhod embedding
+    vi: phép nhúng Skorokhod
+  forms:
+    en: [Skorokhod embedding theorem, Skorokhod embeddings]
+    vi: [định lý nhúng Skorokhod]
+  home: P4/13-donsker/06-dnsk-skorokhod
+  prerequisites: [brownian-motion, stopping-time]
