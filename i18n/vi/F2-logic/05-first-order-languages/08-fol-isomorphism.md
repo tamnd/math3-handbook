@@ -34,7 +34,7 @@ Cho $\mathfrak{A} \subseteq \mathfrak{B}$, cho $\varphi$ là một công thức 
 :::
 
 ::: proof
-Một phép gán cho $\mathfrak{A}$ cũng là một phép gán cho $\mathfrak{B}$, vì $A \subseteq B$. Bằng quy nạp theo hạng thức, $t^{\mathfrak{A}}[s] = t^{\mathfrak{B}}[s]$ với mỗi hạng thức $t$: điều này đúng với các biến và các ký hiệu hằng theo mệnh đề 1, và nó đi qua các ký hiệu hàm theo mệnh đề 2. Với một công thức nguyên tử $R(t_1, \dots, t_n)$ bộ các giá trị nằm trong $A^n$, và theo mệnh đề 3 nó thuộc $R^{\mathfrak{A}}$ đúng khi nó thuộc $R^{\mathfrak{B}}$. Các đẳng thức và $\bot$ như nhau trong cả hai. Các phép nối suy ra bằng quy nạp.
+Một phép gán cho $\mathfrak{A}$ cũng là một phép gán cho $\mathfrak{B}$, vì $A \subseteq B$. Bằng quy nạp theo hạng thức, $t^{\mathfrak{A}}[s] = t^{\mathfrak{B}}[s]$ với mỗi hạng thức $t$: điều này đúng với các biến và các ký hiệu hằng theo mục 1, và nó đi qua các ký hiệu hàm theo mục 2. Với một công thức nguyên tử $R(t_1, \dots, t_n)$ bộ các giá trị nằm trong $A^n$, và theo mục 3 nó thuộc $R^{\mathfrak{A}}$ đúng khi nó thuộc $R^{\mathfrak{B}}$. Các đẳng thức và $\bot$ như nhau trong cả hai. Các phép nối suy ra bằng quy nạp.
 :::
 
 ::: lean prop:fol-substructure-qf
@@ -76,9 +76,9 @@ Nói riêng, các cấu trúc đẳng cấu thỏa mãn cùng các câu.
 :::
 
 ::: proof
-Trước hết, $h(t^{\mathfrak{A}}[s]) = t^{\mathfrak{B}}[h \circ s]$ với mỗi hạng thức $t$, bằng quy nạp theo $t$: với một biến cả hai vế là $h(s(x))$, với một ký hiệu hằng dùng mệnh đề 1, và với $f(t_1, \dots, t_n)$ dùng mệnh đề 2 và giả thiết quy nạp. Giờ dùng quy nạp theo $\varphi$, cho mọi $s$ cùng một lúc.
+Trước hết, $h(t^{\mathfrak{A}}[s]) = t^{\mathfrak{B}}[h \circ s]$ với mỗi hạng thức $t$, bằng quy nạp theo $t$: với một biến cả hai vế là $h(s(x))$, với một ký hiệu hằng dùng mục 1, và với $f(t_1, \dots, t_n)$ dùng mục 2 và giả thiết quy nạp. Giờ dùng quy nạp theo $\varphi$, cho mọi $s$ cùng một lúc.
 
-Với $R(t_1, \dots, t_n)$, mệnh đề 3 và sự kiện về hạng thức cho khẳng định. Với $t_1 = t_2$: $t_1^{\mathfrak{A}}[s] = t_2^{\mathfrak{A}}[s]$ đúng khi và chỉ khi $h(t_1^{\mathfrak{A}}[s]) = h(t_2^{\mathfrak{A}}[s])$, vì $h$ đơn ánh, và điều này là $t_1^{\mathfrak{B}}[h \circ s] = t_2^{\mathfrak{B}}[h \circ s]$. Các phép nối suy ra từ giả thiết quy nạp.
+Với $R(t_1, \dots, t_n)$, mục 3 và sự kiện về hạng thức cho khẳng định. Với $t_1 = t_2$: $t_1^{\mathfrak{A}}[s] = t_2^{\mathfrak{A}}[s]$ đúng khi và chỉ khi $h(t_1^{\mathfrak{A}}[s]) = h(t_2^{\mathfrak{A}}[s])$, vì $h$ đơn ánh, và điều này là $t_1^{\mathfrak{B}}[h \circ s] = t_2^{\mathfrak{B}}[h \circ s]$. Các phép nối suy ra từ giả thiết quy nạp.
 
 Với $\forall x \, \psi$: lưu ý rằng $h \circ (s(x \mid a)) = (h \circ s)(x \mid h(a))$. Vậy $\mathfrak{A} \models \forall x \, \psi[s]$ có nghĩa là $\mathfrak{A} \models \psi[s(x \mid a)]$ với mỗi $a \in A$, mà theo giả thiết quy nạp có nghĩa là $\mathfrak{B} \models \psi[(h \circ s)(x \mid h(a))]$ với mỗi $a \in A$. Vì $h$ toàn ánh, $h(a)$ chạy khắp $B$ khi $a$ chạy khắp $A$, nên điều này có nghĩa là $\mathfrak{B} \models \psi[(h \circ s)(x \mid b)]$ với mỗi $b \in B$, tức là $\mathfrak{B} \models \forall x \, \psi[h \circ s]$. Trường hợp $\exists x \, \psi$ giống vậy.
 :::
@@ -86,7 +86,7 @@ Với $\forall x \, \psi$: lưu ý rằng $h \circ (s(x \mid a)) = (h \circ s)(x
 ::: lean thm:fol-isomorphism-invariance
 :::
 
-Chứng minh dùng mỗi tính chất của $h$ ở một chỗ. Mệnh đề về quan hệ xử lý các ký hiệu quan hệ, tính đơn ánh xử lý $=$, và tính toàn ánh xử lý các lượng từ. Các bài kiểm thử của examples/F2/fol kiểm tra định lý trên cấu trúc $\mathfrak{A}$, được chuyển đi bởi một song ánh của $\{0, 1, 2, 3\}$, cho một danh sách công thức và mọi phép gán.
+Chứng minh dùng mỗi tính chất của $h$ ở một chỗ. Mục về quan hệ xử lý các ký hiệu quan hệ, tính đơn ánh xử lý $=$, và tính toàn ánh xử lý các lượng từ. Các bài kiểm thử của examples/F2/fol kiểm tra định lý trên cấu trúc $\mathfrak{A}$, được chuyển đi bởi một song ánh của $\{0, 1, 2, 3\}$, cho một danh sách công thức và mọi phép gán.
 
 Định lý là công cụ chính để chỉ ra rằng hai cấu trúc không đẳng cấu: tìm một câu đúng trong cấu trúc này và sai trong cấu trúc kia. @fig:fol-zq-orders cho thấy hai ví dụ với các thứ tự.
 

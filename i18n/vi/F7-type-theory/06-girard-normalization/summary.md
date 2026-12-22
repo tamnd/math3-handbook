@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Mệnh đề của Tait cho $\forall X.A$ sẽ định nghĩa tập của một kiểu từ các tập của các thể hiện của nó, trong đó có chính kiểu ấy (@eq:girsn-tait-forall, @fig:girsn-circle). Chỉ cần xét các hạng thức thuần theo phong cách Curry (@lem:girsn-erasure).
+- Mục của Tait cho $\forall X.A$ sẽ định nghĩa tập của một kiểu từ các tập của các thể hiện của nó, trong đó có chính kiểu ấy (@eq:girsn-tait-forall, @fig:girsn-circle). Chỉ cần xét các hạng thức thuần theo phong cách Curry (@lem:girsn-erasure).
 - Một ứng viên khả quy là một tập hạng thức có CR1, CR2 và CR3 (@def:girsn-neutral, @def:girsn-candidate). SN là ứng viên lớn nhất và $\mathrm{N}_0$ là ứng viên nhỏ nhất, và các ứng viên đóng dưới mũi tên và dưới các giao khác rỗng (@prop:girsn-sn-candidate, @prop:girsn-arrow, @prop:girsn-forall, @fig:girsn-lattice). `Least` tìm $\mathrm{N}_0$ bên trong một tập hạng thức hữu hạn.
 - Một kiểu được diễn giải là một ứng viên, với $\forall X$ là phép giao trên mọi ứng viên (@def:girsn-interpretation, @thm:girsn-candidates), và phép thế trong kiểu khớp với diễn giải (@prop:girsn-substitution).
 - Mọi hạng thức có kiểu nằm trong diễn giải của kiểu của nó (@thm:girsn-adequacy), nên mọi hạng thức của Hệ F là chuẩn hóa mạnh (@thm:girsn-girard, @fig:girsn-opening). `Longest` tính $\nu$, độ dài của phép rút gọn dài nhất.

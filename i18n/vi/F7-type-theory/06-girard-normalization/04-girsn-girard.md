@@ -46,7 +46,7 @@ Nếu quy tắc cuối là ${\forall}\mathrm{E}$, thì $B = A[X := C]$ với $\G
 ::: lean thm:girsn-adequacy
 :::
 
-Trường hợp ${\forall}\mathrm{E}$ là chỗ tính phi vị từ đi vào. Ứng viên $[\![C]\!]\rho$ có thể là diễn giải của một kiểu lớn hơn $\forall X.A$, thậm chí của chính $\forall X.A$, và phép giao bao được nó vì phép giao chạy trên mọi ứng viên. Mệnh đề @eq:girsn-tait-forall của Tait thất bại đúng tại chỗ này.
+Trường hợp ${\forall}\mathrm{E}$ là chỗ tính phi vị từ đi vào. Ứng viên $[\![C]\!]\rho$ có thể là diễn giải của một kiểu lớn hơn $\forall X.A$, thậm chí của chính $\forall X.A$, và phép giao bao được nó vì phép giao chạy trên mọi ứng viên. Mục @eq:girsn-tait-forall của Tait thất bại đúng tại chỗ này.
 
 @fig:girsn-adequacy theo dõi phép quy nạp trên một phép suy dẫn của $\vdash \lambda x.x : \mathrm{Nat} \to \mathrm{Nat}$, mà quy tắc cuối lấy $C = \mathrm{Nat}$.
 

@@ -125,7 +125,7 @@ Hãy giải thích các số đếm cho các quan hệ tương đương bằng F
 :::
 
 ::: exercise exr:fol-homomorphism-positive {level=3}
-Cho $h \colon A \to B$ là một hàm song ánh thỏa mãn các mệnh đề 1 và 2 của @def:fol-isomorphism, và chỉ một chiều của mệnh đề 3: nếu $(a_1, \dots, a_n) \in R^{\mathfrak{A}}$, thì $(h(a_1), \dots, h(a_n)) \in R^{\mathfrak{B}}$.
+Cho $h \colon A \to B$ là một hàm song ánh thỏa mãn các mục 1 và 2 của @def:fol-isomorphism, và chỉ một chiều của mục 3: nếu $(a_1, \dots, a_n) \in R^{\mathfrak{A}}$, thì $(h(a_1), \dots, h(a_n)) \in R^{\mathfrak{B}}$.
 
 1. Cho $\varphi$ được dựng từ các công thức nguyên tử khác $\bot$ chỉ bằng $\wedge$, $\vee$, $\forall$ và $\exists$. Hãy chứng minh rằng $\mathfrak{A} \models \varphi[s]$ kéo theo $\mathfrak{B} \models \varphi[h \circ s]$.
 2. Hãy cho một ví dụ về một $h$ như vậy và một công thức có $\neg$ đúng trong $\mathfrak{A}$ và sai trong $\mathfrak{B}$.
@@ -160,9 +160,9 @@ Một câu *phổ dụng* là một câu $\forall x_1 \cdots \forall x_n \, \the
 Bài tập này viết định nghĩa của sự thỏa mãn bằng dãy thay cho phép gán. Hãy đọc định nghĩa sự thỏa mãn trong bài báo nguồn, và so sánh nó với @def:fol-satisfaction. Cho $\mathfrak{A}$ là một cấu trúc, và cho một *dãy* là một hàm $\mathbb{N} \to A$, sao cho dãy $(a_0, a_1, a_2, \dots)$ gán $a_i$ cho biến $v_i$.
 
 1. Hãy chỉ ra rằng $s \mapsto (s(v_0), s(v_1), \dots)$ là một song ánh từ các phép gán lên các dãy.
-2. Hãy viết các mệnh đề 6 và 7 của @def:fol-satisfaction cho dãy: một dãy thỏa mãn $\forall v_i \, \varphi$ khi mỗi dãy khác nó nhiều nhất tại vị trí $i$ đều thỏa mãn $\varphi$.
+2. Hãy viết các mục 6 và 7 của @def:fol-satisfaction cho dãy: một dãy thỏa mãn $\forall v_i \, \varphi$ khi mỗi dãy khác nó nhiều nhất tại vị trí $i$ đều thỏa mãn $\varphi$.
 3. Hãy chỉ ra rằng một câu được thỏa mãn bởi mọi dãy hoặc không bởi dãy nào.
-4. Hãy giải thích vì sao chân lý không thể định nghĩa bằng một phép đệ quy chỉ trên các câu: mệnh đề nào sẽ cần đến chân lý của một công thức không phải là câu?
+4. Hãy giải thích vì sao chân lý không thể định nghĩa bằng một phép đệ quy chỉ trên các câu: mục nào sẽ cần đến chân lý của một công thức không phải là câu?
 :::
 
 ::: exercise exr:fol-many-sorted {level=4 source=enderton2001}

@@ -61,7 +61,7 @@ Cố định một cấu trúc $\mathfrak{A}$ và một phép gán $s$.
 
 1. Định nghĩa một phép gán chân trị $v$ bởi $v(p_i) = 1$ khi $\mathfrak{A} \models \varphi_i[s]$, và $v(p_i) = 0$ trong trường hợp ngược lại. Quy nạp theo $\theta$, như trong @lem:plf-substitution-values, chỉ ra rằng $\mathfrak{A}$ thỏa mãn công thức sau khi thay dưới $s$ đúng khi $\overline{v}(\theta) = 1$. Vì $\theta$ là một hằng đúng, $\overline{v}(\theta) = 1$.
 2. Nếu $\mathfrak{A} \models \varphi[s(x \mid a)]$ với mỗi $a \in A$, thì điều đó đúng với một $a$ nào đó, vì $A$ không rỗng.
-3. Các mệnh đề 4, 6 và 7 của @def:fol-satisfaction biến công thức thứ nhất thành “không phải với mỗi $a$, $\varphi$ đúng dưới $s(x \mid a)$”, và công thức thứ hai thành “với một $a$ nào đó, $\varphi$ sai dưới $s(x \mid a)$”. Hai điều này như nhau theo luật phủ định của F1 (@prop:negate-forall). Công thức thứ hai giống vậy với @prop:negate-exists.
+3. Các mục 4, 6 và 7 của @def:fol-satisfaction biến công thức thứ nhất thành “không phải với mỗi $a$, $\varphi$ đúng dưới $s(x \mid a)$”, và công thức thứ hai thành “với một $a$ nào đó, $\varphi$ sai dưới $s(x \mid a)$”. Hai điều này như nhau theo luật phủ định của F1 (@prop:negate-forall). Công thức thứ hai giống vậy với @prop:negate-exists.
 4. Đây là @prop:exists-forall-implies-forall-exists của F1, áp dụng cho vị từ “$\mathfrak{A} \models \varphi[s(x \mid a)(y \mid b)]$” của $a$ và $b$.
 5. Giả sử $\mathfrak{A}$ thỏa mãn $\forall x \, (\varphi \to \psi)$ và $\forall x \, \varphi$ dưới $s$. Với mỗi $a$, cả $\varphi \to \psi$ và $\varphi$ đều đúng dưới $s(x \mid a)$, nên $\psi$ đúng dưới $s(x \mid a)$.
 6. Nếu $\mathfrak{A} \models \varphi[s]$, thì $\mathfrak{A} \models \varphi[s(x \mid a)]$ với mỗi $a$ theo @thm:fol-coincidence, vì $s$ và $s(x \mid a)$ trùng nhau trên $\operatorname{FV}(\varphi)$.
@@ -89,7 +89,7 @@ Với mỗi cấu trúc $\mathfrak{A}$ và mỗi $n \geq 1$:
 :::
 
 ::: proof
-Theo mệnh đề 7 của @def:fol-satisfaction, áp dụng $n$ lần, $\mathfrak{A} \models \lambda_n$ khi có $a_1, \dots, a_n \in A$ thỏa mãn mỗi $\neg (x_i = x_j)$, tức là $a_i \neq a_j$ với $i < j$. Các phần tử như vậy tồn tại đúng khi $A$ có ít nhất $n$ phần tử. Các phần 2 và 3 suy ra từ phần 1.
+Theo mục 7 của @def:fol-satisfaction, áp dụng $n$ lần, $\mathfrak{A} \models \lambda_n$ khi có $a_1, \dots, a_n \in A$ thỏa mãn mỗi $\neg (x_i = x_j)$, tức là $a_i \neq a_j$ với $i < j$. Các phần tử như vậy tồn tại đúng khi $A$ có ít nhất $n$ phần tử. Các phần 2 và 3 suy ra từ phần 1.
 :::
 
 ::: lean prop:fol-at-least-n
