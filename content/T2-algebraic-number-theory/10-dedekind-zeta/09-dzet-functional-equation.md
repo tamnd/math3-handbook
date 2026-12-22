@@ -37,7 +37,7 @@ Therefore $\zeta_K(2) = \frac{\pi^2}{6} \cdot \frac{4\pi^2}{25\sqrt5} = \frac{2\
 
 By the Euler product $\zeta_K$ has no zero with $\operatorname{Re} s > 1$. The *generalized Riemann hypothesis* is the conjecture that every zero $s$ of $\zeta_K$ with $0 < \operatorname{Re} s < 1$ has $\operatorname{Re} s = \frac12$, for each number field $K$. It is open even for $K = \mathbb{Q}$. Programs for class groups use it (Chapter 6).
 
-The class number formula compares $h_KR_K$ with $\sqrt{\lvert d_K\rvert}$. The residue is the quotient, up to $w_K$ and powers of $2$ and $\pi$, and for large discriminants it has little influence [@brauer1947a].
+The class number formula compares $h_KR_K$ with $\sqrt{\lvert d_K\rvert}$. The residue is the quotient, up to $w_K$ and powers of $2$ and $\pi$, and under the condition below its logarithm is small against $\log\sqrt{\lvert d_K\rvert}$ [@brauer1947a].
 
 ::: theorem thm:dzet-brauer-siegel (Brauer and Siegel)
 Let $K_1, K_2, \dots$ be Galois extensions of $\mathbb{Q}$ with degrees $n_i$ and discriminants $d_i$ such that $n_i/\log\lvert d_i\rvert \to 0$. Then

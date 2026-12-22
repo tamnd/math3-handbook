@@ -24,7 +24,7 @@ Let $d$ be a fundamental discriminant. For all integers $k$
 $$ G_d(k) = \sum_{a=1}^{\lvert d\rvert}\chi_d(a)\,e\!\left(\frac{ak}{\lvert d\rvert}\right) = \chi_d(k)\sqrt d . $$
 :::
 
-T1 finds the square of this sum for an odd prime $\lvert d\rvert$ (@thm:rcp-gauss-sum-square). The square does not know the sign. For us the sign decides whether the class number comes out positive. Ours compares two elements of $\mathbb{Z}[\zeta_p]$ close to the prime over $p$.
+T1 finds the square of this sum for an odd prime $\lvert d\rvert$ (@thm:rcp-gauss-sum-square). The square does not know the sign. For us the sign decides whether the class number comes out positive. Our proof compares two elements of $\mathbb{Z}[\zeta_p]$ close to the prime over $p$.
 
 ::: proof
 *From $k = 1$ to coprime $k$.* If $\gcd(k, d) = 1$, then $ak$ runs through all classes with $a$. So $G_d(k) = \chi_d(k)G_d(1)$.
@@ -33,14 +33,14 @@ T1 finds the square of this sum for an odd prime $\lvert d\rvert$ (@thm:rcp-gaus
 $$ G_d(k) = \eta\,G_{d_1}(k)G_{d_2}(k), \qquad \eta = \chi_{d_1}(\lvert d_2\rvert)\,\chi_{d_2}(\lvert d_1\rvert) . $$ {#eq:dzet-gauss-product}
 We claim that $\eta = -1$ if $d_1$ and $d_2$ are both negative, and $\eta = 1$ otherwise. Both sides of the claim are multiplicative in $d_1$ and in $d_2$. So it is enough to check prime discriminants (@lem:qfld-prime-discriminants). For odd primes $p \neq q$ the number $\eta = \left(\frac qp\right)\left(\frac pq\right)$ is $-1$ exactly when $p \equiv q \equiv 3 \pmod 4$, by quadratic reciprocity. For $p^*$ and $-4$, $8$, $-8$ it is $\left(\frac{-1}{p}\right)$, $\left(\frac2p\right)\left(\frac2p\right) = 1$ and $\left(\frac2p\right)\left(\frac{-2}{p}\right) = \left(\frac{-1}{p}\right)$. In each case the claim holds. If $d_1$ and $d_2$ are both negative, then $\sqrt{d_1}\sqrt{d_2} = i^2\sqrt{d_1d_2} = -\sqrt d$. So always $\eta\sqrt{d_1}\sqrt{d_2} = \sqrt d$, and the theorem for $d_1$ and $d_2$ gives the theorem for $d$. It remains to prove it for prime discriminants.
 
-*The prime $2$.* For $d = -4$ we have $G_d(1) = i - (-i) = 2i$. For $d = 8$ the characters of $1, 3, 5, 7$ are $1, -1, -1, 1$, and $G_d(1) = 4\cos\frac{\pi}{4} = 2\sqrt2$. For $d = -8$ they are $1, 1, -1, -1$, and $G_d(1) = 4i\sin\frac{\pi}{4} = 2\sqrt2\,i$. Let $k$ be even. The number $\lvert d\rvert/2$ is $2$ or $4$, and $\chi_d(a + \lvert d\rvert/2) = -\chi_d(a)$ for odd $a$, while $e(ak/\lvert d\rvert)$ does not change. So $G_d(k) = 0$.
+*The prime $2$.* For $d = -4$ we have $G_d(1) = i - (-i) = 2i$. For $d = 8$ the values of $\chi_d$ at $1, 3, 5, 7$ are $1, -1, -1, 1$, and $G_d(1) = 4\cos\frac{\pi}{4} = 2\sqrt2$. For $d = -8$ they are $1, 1, -1, -1$, and $G_d(1) = 4i\sin\frac{\pi}{4} = 2\sqrt2\,i$. Let $k$ be even. The number $\lvert d\rvert/2$ is $2$ or $4$, and $\chi_d(a + \lvert d\rvert/2) = -\chi_d(a)$ for odd $a$, while $e(ak/\lvert d\rvert)$ does not change. So $G_d(k) = 0$.
 
 *An odd prime $p$.* Let $d = p^*$, $\zeta = e(1/p)$, $q = (p-1)/2$ and $g = G_d(1) = \sum_{a=1}^{p-1}\left(\frac ap\right)\zeta^a$. For $p \mid k$ the sum $G_d(k)$ is $\sum\left(\frac ap\right) = 0$. For $k = 1$ we compare $g$ with the product
 $$ P = \prod_{j=1}^{q}(\zeta^{2j-1} - \zeta^{-(2j-1)}) . $$
 
 *The value of $P$.* The factors are $\zeta^c - \zeta^{-c} = 2i\sin(2\pi c/p)$ for the odd $c$ from $1$ to $p - 2$. The absolute value of a factor is $\lvert 1 - \zeta^{2c}\rvert = \lvert 1 - \zeta^{-2c}\rvert$, and the numbers $\pm2c$ run through all classes other than $0$. So $\lvert P\rvert^2 = \prod_{a=1}^{p-1}\lvert 1 - \zeta^a\rvert = p$. The sine is negative for the odd $c$ between $p/2$ and $p$. For $p = 4u + 1$ and for $p = 4u + 3$ there are $u$ such $c \leq p - 2$. So $P/\lvert P\rvert$ is $i^{2u}(-1)^u = 1$ in the first case and $i^{2u+1}(-1)^u = i$ in the second. Hence $P = \sqrt{p^*}$.
 
-*The sign.* By @thm:rcp-gauss-sum-square $g^2 = p^* = P^2$, so $g = P$ or $g = -P$. Let $\lambda = 1 - \zeta$. By @lem:cyfd-lambda $(p) = (\lambda)^{2q}$ in $\mathbb{Z}[\zeta]$. We compute modulo $\lambda^{q+1}$, which divides $p$. Euler's criterion gives $\left(\frac ap\right) \equiv a^q \pmod p$, and $\zeta^a = (1 - \lambda)^a = \sum_j\binom aj(-\lambda)^j$. So
+*The sign.* By @thm:rcp-gauss-sum-square $g^2 = p^* = P^2$, so $g = P$ or $g = -P$. Let $\lambda = 1 - \zeta$. For $p \nmid a$ each of $1 - \zeta^a$ and $\lambda$ divides the other in $\mathbb{Z}[\zeta]$, and $\prod_{a=1}^{p-1}(1 - \zeta^a) = p$. So $(p) = (\lambda)^{2q}$ (@lem:cyfd-lambda). We compute modulo $\lambda^{q+1}$, which divides $p$. Euler's criterion gives $\left(\frac ap\right) \equiv a^q \pmod p$, and $\zeta^a = (1 - \lambda)^a = \sum_j\binom aj(-\lambda)^j$. So
 $$ q!\,g \equiv \sum_{j=0}^{q}(-\lambda)^j\sum_{a=1}^{p-1}q!\binom aja^q \pmod{\lambda^{q+1}} . $$
 Here $q!\binom aj$ is a polynomial in $a$ with integer coefficients of degree $j$. Modulo $p$ the sum of $a^i$ over $1 \leq a \leq p - 1$ is $0$ for $0 < i < p - 1$ and $-1$ for $i = p - 1$. The exponents that occur are at least $q$ and at most $q + j$. So only $j = q$ gives something, namely the term $a^{q}\cdot a^{q}$, and $q!\,g \equiv -(-\lambda)^q$.
 
@@ -61,7 +61,7 @@ Let $d$ be a fundamental discriminant.
 ::: proof
 By @thm:dzet-gauss-sum $\chi_d(m)\sqrt d = \sum_a\chi_d(a)e(am/\lvert d\rvert)$. We divide by $m$ and add over all $m \geq 1$:
 $$ \sqrt d\,L(1, \chi_d) = \sum_{0 < a < \lvert d\rvert}\chi_d(a)\sum_{m=1}^{\infty}\frac{e(am/\lvert d\rvert)}{m} = -\sum_{0 < a < \lvert d\rvert}\chi_d(a)\operatorname{Log}\bigl(1 - e(a/\lvert d\rvert)\bigr) . $$
-The inner series converges, since $e(a/\lvert d\rvert) \neq 1$ (N5, @ex:cps-boundary), and its sum is the value of the logarithm by Abel's theorem (N1, @thm:abel). With $x = a/\lvert d\rvert$ we have $1 - e(x) = -2i\sin(\pi x)\,e^{\pi ix} = 2\sin(\pi x)\,e^{i(\pi x - \pi/2)}$, and $\pi x - \pi/2$ lies between $-\pi/2$ and $\pi/2$. So
+The inner series converges, since $z = e(a/\lvert d\rvert) \neq 1$ (N5, @ex:cps-boundary). For $0 < t < 1$ we have $\sum z^mt^m/m = -\operatorname{Log}(1 - tz)$. Abel's theorem (N1, @thm:abel) for the real and the imaginary part gives the value at $t = 1$, since $\operatorname{Log}$ is continuous at $1 - z$. With $x = a/\lvert d\rvert$ we have $1 - e(x) = -2i\sin(\pi x)\,e^{\pi ix} = 2\sin(\pi x)\,e^{i(\pi x - \pi/2)}$, and $\pi x - \pi/2$ lies between $-\pi/2$ and $\pi/2$. So
 $$ \operatorname{Log}(1 - e(x)) = \log 2 + \log\sin(\pi x) + i\left(\pi x - \frac{\pi}{2}\right) . $$
 The sum of all $\chi_d(a)$ is $G_d(0) = 0$. So the constants $\log 2$ and $-i\pi/2$ drop out, and
 $$ \sqrt d\,L(1, \chi_d) = -\sum_{0 < a < \lvert d\rvert}\chi_d(a)\log\sin\frac{\pi a}{\lvert d\rvert} - \frac{\pi i}{\lvert d\rvert}\sum_{0 < a < \lvert d\rvert}a\,\chi_d(a) . $$ {#eq:dzet-two-sums}
@@ -77,7 +77,7 @@ The terms $a\chi_{-23}(a)$ for $0 < a < 23$. The bars above the axis add up to $
 :::
 
 ::: example ex:dzet-real (Two real fields)
-1. For $d = 5$ the characters of $1, 2, 3, 4$ are $1, -1, -1, 1$. The formula gives
+1. For $d = 5$ the values of $\chi_d$ at $1, 2, 3, 4$ are $1, -1, -1, 1$. The formula gives
 $$ h\log\varepsilon = \log\frac{\sin 72^\circ}{\sin 36^\circ} = \log(2\cos 36^\circ) = \log\frac{1 + \sqrt5}{2} . $$
 Since $\varepsilon = (1 + \sqrt5)/2$, we get $h = 1$.
 2. For $d = 229$ the sum of the $228$ logarithms gives $h\log\varepsilon = 8.137\ldots$. The fundamental unit is $\varepsilon = (15 + \sqrt{229})/2$ with $\log\varepsilon = 2.712\ldots$. So $h = 3$. An error below $1$ in the sum would still show this, because $h$ is an integer.

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Dirichlet proved his theorem on primes in progressions in 1837 with L-functions [@dirichlet1837]. In the next two years he found the class number formula for binary quadratic forms [@dirichlet1839]. In our language these are the formulas of @sec:dzet-quadratic. Dedekind edited Dirichlet's lectures [@dedekind1871]. He introduced the zeta function of a number field in a supplement to them, and explained his ideals to a wider public in [@dedekind1877].
+Dirichlet proved his theorem on primes in progressions in 1837 with L-functions [@dirichlet1837]. In the next two years he found the class number formula for binary quadratic forms [@dirichlet1839]. In our language these are the formulas of @sec:dzet-quadratic. Dedekind edited Dirichlet's lectures [@dedekind1871]. In 1871, in Supplement X of the second edition (Section 167), he introduced the zeta function of a number field and its limit at $1$. He explained his ideals to a wider public in [@dedekind1877].
 
 Landau proved in 1903 that the number of prime ideals of norm at most $x$ grows like $x/\log x$ in every number field [@landau1903]. Hecke continued $\zeta_K$ to the whole plane in 1917 [@hecke1917]. A year earlier Bauer had compared two fields by the primes that split in them [@bauer1916]. Perlis studied fields with the same zeta function in 1977 [@perlis1977].
 

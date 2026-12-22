@@ -12,22 +12,22 @@ Let $I(X)$ be the number of nonzero ideals of $\mathbb{Z}[i]$ with norm at most 
 
 ## The second count: the primes
 
-Let $a_m$ be the number of ideals of norm $m$ in $\mathbb{Z}[i]$. Unique factorization into prime ideals gives $a_{mm'} = a_ma_{m'}$ for coprime $m$ and $m'$. A prime $p \equiv 1 \pmod 4$ has two prime ideals of norm $p$, so $a_{p^k} = k + 1$. A prime $p \equiv 3 \pmod 4$ has one prime ideal of norm $p^2$, so $a_{p^k}$ is $1$ for even $k$ and $0$ for odd $k$. For $p = 2$ we have $a_{2^k} = 1$. With the character $\chi_{-4}$ of @def:qfld-character, which is $1$, $0$, $-1$, $0$ on the classes $1$, $2$, $3$, $4$ modulo $4$, the three cases are one formula:
-$$ a_m = \sum_{d \mid m} \chi_{-4}(d) . $$ {#eq:dzet-gauss-coefficients}
+Let $a_m$ be the number of ideals of norm $m$ in $\mathbb{Z}[i]$. Unique factorization into prime ideals gives $a_{mm'} = a_ma_{m'}$ for coprime $m$ and $m'$. A prime $p \equiv 1 \pmod 4$ has two prime ideals of norm $p$, so $a_{p^k} = k + 1$. A prime $p \equiv 3 \pmod 4$ has one prime ideal of norm $p^2$, so $a_{p^k}$ is $1$ for even $k$ and $0$ for odd $k$. For $p = 2$ we have $a_{2^k} = 1$. Let $\chi_{-4}$ be $1$, $0$, $-1$, $0$ on the classes $1$, $2$, $3$, $4$ modulo $4$. Then the three cases are one formula:
+$$ a_m = \sum_{b \mid m} \chi_{-4}(b) . $$ {#eq:dzet-gauss-coefficients}
 Both sides are multiplicative, and for $m = p^k$ the sum is $1 + \chi_{-4}(p) + \dots + \chi_{-4}(p)^k$.
 
-Now we add over all $m \leq X$. The number $d$ divides $\lfloor X/d \rfloor$ of the $m \leq X$, so $I(X) = \sum_{d \leq X} \chi_{-4}(d)\lfloor X/d \rfloor$. We split the sum at $\sqrt X$.
+Now we add over all $m \leq X$. The number $b$ divides $\lfloor X/b \rfloor$ of the $m \leq X$, so $I(X) = \sum_{b \leq X} \chi_{-4}(b)\lfloor X/b \rfloor$. We split the sum at $\sqrt X$.
 
-- For $d \leq \sqrt X$ we replace $\lfloor X/d \rfloor$ by $X/d$. This changes the sum by at most $\sqrt X$.
-- For $d > \sqrt X$ we count the pairs $(d, e)$ with $de \leq X$ and fix $e$ first. Here $e < \sqrt X$. The sum of $\chi_{-4}(d)$ over an interval has absolute value at most $1$. So this part has absolute value at most $\sqrt X$.
+- For $b \leq \sqrt X$ we replace $\lfloor X/b \rfloor$ by $X/b$. This changes the sum by at most $\sqrt X$.
+- For $b > \sqrt X$ we count the pairs $(b, e)$ with $be \leq X$ and fix $e$ first. Here $e < \sqrt X$. The sum of $\chi_{-4}(b)$ over an interval has absolute value at most $1$. So this part has absolute value at most $\sqrt X$.
 
-Hence $I(X) = X\sum_{d \leq \sqrt X} \chi_{-4}(d)/d + E$ with $\lvert E \rvert \leq 2\sqrt X$. We divide by $X$ and let $X$ grow. The first count gives the limit $\pi/4$, and the second count gives $1 - \frac13 + \frac15 - \cdots$. This proves @eq:dzet-leibniz.
+Hence $I(X) = X\sum_{b \leq \sqrt X} \chi_{-4}(b)/b + E$ with $\lvert E \rvert \leq 2\sqrt X$. We divide by $X$ and let $X$ grow. The first count gives the limit $\pi/4$, and the second count gives $1 - \frac13 + \frac15 - \cdots$. This proves @eq:dzet-leibniz.
 
 ## What the formula contains
 
 The number $\pi/4$ is the area of a disc divided by the number of units. In another imaginary quadratic field $K$ of discriminant $d$ three more facts enter. The lattice $\mathcal{O}_K$ has a cell of area $\sqrt{\lvert d \rvert}/2$ and not $1$. There are $w$ roots of unity and not $4$. And there are $h$ ideal classes, each with its own lattice. This suggests
 $$ \sum_{m=1}^{\infty} \frac{\chi_d(m)}{m} = \frac{2\pi h}{w\sqrt{\lvert d \rvert}} . $$ {#eq:dzet-imaginary}
-For $d = -4$ we have $h = 1$ and $w = 4$, and the right side is $\pi/4$. The left side needs only the splitting of the primes. The right side contains the class number.
+For $d = -4$ we have $h = 1$ and $w = 4$, and the right side is $\pi/4$. The function $\chi_d$ is the character of Chapter 8 (@def:qfld-character), and it needs only the splitting of the primes. But the right side contains the class number.
 
 ::: example ex:dzet-two-series (Two more series)
 For $d = -3$ we have $h = 1$ and $w = 6$, so the formula says

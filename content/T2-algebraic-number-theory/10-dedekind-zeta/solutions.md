@@ -165,9 +165,9 @@ The program of @alg:dzet-ideal-count gives $I_K(10^5)$, and @eq:dzet-hr with $X 
 | polynomial | $x^3 - 2$ | $x^3 - x - 1$ | $x^3 + x^2 - 2x - 1$ | $x^3 - x^2 - 3x - 3$ |
 | --- | --- | --- | --- | --- |
 | $I_K(10^5)$ | $81471$ | $36820$ | $30037$ | $114204$ |
-| $h_KR_K \approx$ | $1.3475$ | $0.2810$ | $0.5257$ | $3.1482$ |
+| $h_KR_K \approx$ | $1.3475$ | $0.2810$ | $0.5256$ | $3.1482$ |
 
-The regulators are $1.347\ldots$ and $0.281\ldots$ for the first two fields and $0.525\ldots$ for the third (@ex:unth-pure-cubics, @exr:unth-minus-23, @prop:unth-real-cubic). So the class numbers should be $1$.
+The regulators are $1.347\ldots$ and $0.281\ldots$ for the first two fields and $0.525\ldots$ for the third. For the fourth, which is $\mathbb{Q}(\sqrt[3]{10})$, it is $3.148\ldots$ (@ex:unth-pure-cubics, @exr:unth-minus-23, @prop:unth-real-cubic). So the class numbers should be $1$.
 :::
 
 ::: solution exr:dzet-lean

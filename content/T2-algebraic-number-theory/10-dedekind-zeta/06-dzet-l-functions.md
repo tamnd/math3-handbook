@@ -29,7 +29,7 @@ A *character modulo $m$* is a character $\chi$ of the group $(\mathbb{Z}/m\mathb
 
 Let $m' \mid m$ and let $\psi$ be a character modulo $m'$. Then $\chi(a) = \psi(a)$ for $\gcd(a, m) = 1$ defines a character modulo $m$. We say that $\chi$ *comes from* $\psi$, and from the modulus $m'$. Since $(\mathbb{Z}/m\mathbb{Z})^{\times}$ maps onto $(\mathbb{Z}/m'\mathbb{Z})^{\times}$, different $\psi$ give different $\chi$. A character $\chi$ comes from $m'$ exactly when $\chi(a) = 1$ for all $a \equiv 1 \pmod{m'}$ that are prime to $m$.
 
-Suppose that $\chi$ comes from $m_1$ and from $m_2$. Then it comes from $m_0 = \gcd(m_1, m_2)$. To see this, let $a \equiv 1 \pmod{m_0}$ be prime to $m$. There is an integer $b$ with $b \equiv 1 \pmod{m_1}$ and $b \equiv a \pmod{m_2}$, and we can choose it prime to $m$. Then $\chi(b) = 1$, and $\chi(a) = \chi(b)$ since $a/b \equiv 1 \pmod{m_2}$. So there is a least modulus $m_\chi$ from which $\chi$ comes, and it divides all others. It is the *conductor* of $\chi$. The character modulo $m_\chi$ behind $\chi$ is written $\chi^*$, and a character with $\chi = \chi^*$ is called *primitive*. We have $\chi^*(a) = \chi(a)$ for $\gcd(a, m) = 1$. For other $a$ the value $\chi(a)$ is $0$, but $\chi^*(a)$ can be different from $0$. For $\chi = 1$ the conductor is $1$, and $\chi^*(a) = 1$ for all $a$.
+Suppose that $\chi$ comes from $m_1$ and from $m_2$. Then it comes from $m_0 = \gcd(m_1, m_2)$. To see this, let $a \equiv 1 \pmod{m_0}$ be prime to $m$. There is an integer $b$ with $b \equiv 1 \pmod{m_1}$ and $b \equiv a \pmod{m_2}$, and it is prime to $m_1$ and $m_2$. A class prime to $m' = \operatorname{lcm}(m_1, m_2)$ contains numbers prime to $m$, so we can choose $b$ prime to $m$. Then $\chi(b) = 1$, and $\chi(a) = \chi(b)$ since $a/b \equiv 1 \pmod{m_2}$. So there is a least modulus $m_\chi$ from which $\chi$ comes, and it divides all others. It is the *conductor* of $\chi$. The character modulo $m_\chi$ behind $\chi$ is written $\chi^*$, and a character with $\chi = \chi^*$ is called *primitive*. We have $\chi^*(a) = \chi(a)$ for $\gcd(a, m) = 1$. For other $a$ the value $\chi(a)$ is $0$, but $\chi^*(a)$ can be different from $0$. For $\chi = 1$ the conductor is $1$, and $\chi^*(a) = 1$ for all $a$.
 
 ## L-functions
 
@@ -88,14 +88,14 @@ $$ \sum_p\frac{\chi(p)}{p^s} = \ell_\chi(s) + O(1) . $$ {#eq:dzet-log-l}
 
 *The character $1$.* Here $L(s, 1) = \zeta(s)\prod_{p \mid m}(1 - p^{-s})$. The function $(s-1)\zeta(s)$ is continuous and positive on $[1, 2]$ with the value $1$ at $s = 1$. So the real number $\ell_1(s) = \log L(s, 1)$ is $\log\frac{1}{s-1} + O(1)$.
 
-*A character $\chi \neq 1$.* We have $L(1, \chi) \neq 0$ by @cor:dzet-nonvanishing. So for $s$ in some interval $(1, 1 + \delta)$ the number $L(s, \chi)$ lies in a disc around $L(1, \chi)$ that does not contain $0$. On this disc there is a continuous and bounded logarithm $\lambda$. The function $\ell_\chi(s) - \lambda(L(s, \chi))$ is continuous, and its values are integral multiples of $2\pi i$. So it is constant, and $\ell_\chi$ is bounded on $(1, 1 + \delta)$. For $1 + \delta \leq s < 2$ we have $\lvert\ell_\chi(s)\rvert \leq \sum_p\sum_k p^{-k(1+\delta)}$. So $\ell_\chi(s) = O(1)$.
+*A character $\chi \neq 1$.* We have $L(1, \chi) \neq 0$ by @cor:dzet-nonvanishing. So for $s$ in some interval $(1, 1 + \delta)$ the number $L(s, \chi)$ lies in the disc around $L(1, \chi)$ of radius $\frac12\lvert L(1, \chi)\rvert$. On this disc there is a continuous and bounded logarithm $\lambda$. The series $\ell_\chi$ converges uniformly for $s \geq s_0 > 1$. So $\ell_\chi(s) - \lambda(L(s, \chi))$ is continuous, and its values are integral multiples of $2\pi i$. So it is constant, and $\ell_\chi$ is bounded on $(1, 1 + \delta)$. For $1 + \delta \leq s < 2$ we have $\lvert\ell_\chi(s)\rvert \leq \sum_p\sum_k p^{-k(1+\delta)}$. So $\ell_\chi(s) = O(1)$.
 
 *The class of $a$.* By part 3 of @lem:dzet-characters for the element $pa^{-1}$, the sum $\sum_\chi\chi(a)^{-1}\chi(p)$ is $\varphi(m)$ for $p \equiv a \pmod m$, and it is $0$ for all other primes. So
 $$ \sum_{p \equiv a \, (m)}\frac{1}{p^s} = \frac{1}{\varphi(m)}\sum_\chi\chi(a)^{-1}\sum_p\frac{\chi(p)}{p^s} = \frac{1}{\varphi(m)}\log\frac{1}{s-1} + O(1) . $$
 The right side is not bounded for $s \to 1$. A finite sum would be bounded.
 :::
 
-The main term is the same for each class $a$. So no class is preferred, and @fig:dzet-progressions shows this for $m = 20$. That the numbers of primes up to $x$ in the classes are equal in the limit is a deeper theorem, proved by de la Vallée Poussin [@vallee1896].
+The main term is the same for each class $a$. So no class is preferred, and @fig:dzet-progressions shows this for $m = 20$. That the ratios of the numbers of primes up to $x$ in two classes tend to $1$ is a deeper theorem, proved by de la Vallée Poussin [@vallee1896].
 
 ::: figure fig:dzet-progressions {fig=t2-dzet-progressions width=0.85}
 The $1227$ primes below $10000$ other than $2$ and $5$, in the eight classes modulo $20$ that are prime to $20$. The dashed line is the mean $1227/8$. The primes that end in $7$ are those of the classes $7$ and $17$.

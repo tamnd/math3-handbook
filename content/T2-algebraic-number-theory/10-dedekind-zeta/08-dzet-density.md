@@ -72,7 +72,7 @@ Let $K = \mathbb{Q}(\sqrt[3]2)$, and let $L$ be its Galois closure. By @prop:ram
 
 Complete splitting is one possible shape. In a Galois extension each unramified prime has a [[frobenius-element|Frobenius element]], up to conjugation, and it splits completely when this element is $1$. Chebotarev's theorem treats all elements in the same way. A5 states it with the natural density (@thm:cgal-chebotarev). For a Galois extension $K/\mathbb{Q}$ with the group $G$ and a conjugacy class $C$ of $G$, the primes whose Frobenius elements lie in $C$ have the density $\lvert C\rvert/\lvert G\rvert$.
 
-By @prop:dzet-natural-density they have the same Dirichlet density. For $C = \{1\}$ this is @thm:dzet-split-density. For $K = \mathbb{Q}(\zeta_m)$ the Frobenius element of $p$ is $\sigma_p$, and the statement is @thm:dzet-dirichlet. So this chapter proves two cases of Chebotarev's theorem, for the Dirichlet density. The general case was proved by Chebotarev [@chebotarev1926].
+By @prop:dzet-natural-density they have the same Dirichlet density. For $C = \{1\}$ this is @thm:dzet-split-density. For $K = \mathbb{Q}(\zeta_m)$ the Frobenius element of $p$ sends $\zeta_m$ to $\zeta_m^p$, and the statement is @thm:dzet-dirichlet. So this chapter proves two cases of Chebotarev's theorem, for the Dirichlet density. The general case was proved by Chebotarev [@chebotarev1926].
 
 ::: check chk:dzet-density
 1. Which density have the primes that end in $1$ or in $9$? In which quadratic field do they split?

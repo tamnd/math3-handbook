@@ -27,25 +27,25 @@ $$ v(F_1) = 2^{r_1}\pi^{r_2}R_K . $$
 
 *Part 2.* Multiplication by $t$ adds $(\log t)e$ to the left side of @eq:dzet-log-coordinates. So $c_i(tx) = c_i(x)$.
 
-*Part 3, coordinates.* For $c \in \mathbb{R}^r$ let $E_i(c) = \prod_{k=1}^{r} \lvert\sigma_i(\varepsilon_k)\rvert^{c_k} > 0$. The $i$-th coordinate of $\sum c_kv_k$ is $e_i\log E_i(c)$. So $x \in F_1$ means that $\lvert x_i\rvert = \rho E_i(c)$ for all $i$, with $0 < \rho \leq 1$, $c \in [0,1)^r$ and $\rho^n = \mathcal{N}(x)$. What is left is a sign for each real coordinate and an angle for each complex one. For a choice of signs $s = (s_1, \dots, s_{r_1})$ let
-$$ \Phi_s(\rho, c, \theta) = \bigl(s_1\rho E_1(c), \dots, s_{r_1}\rho E_{r_1}(c), \ \rho E_{r_1+1}(c)e^{2\pi i\theta_1}, \dots, \rho E_{r_1+r_2}(c)e^{2\pi i\theta_{r_2}}\bigr) . $$
-This depends on $1 + r + r_2 = n$ real variables. The map $\Phi_s$ is defined and smooth on all of $\mathbb{R}^n$. The set $F_1$ is the disjoint union of the $2^{r_1}$ sets
-$$ F_s = \{ \Phi_s(\rho, c, \theta) : 0 < \rho \leq 1, \ c \in [0,1)^r, \ \theta \in [0,1)^{r_2} \} . $$
+*Part 3, coordinates.* For $c \in \mathbb{R}^r$ let $E_i(c) = \prod_{k=1}^{r} \lvert\sigma_i(\varepsilon_k)\rvert^{c_k} > 0$. The $i$-th coordinate of $\sum c_kv_k$ is $e_i\log E_i(c)$. So $x \in F_1$ means that $\lvert x_i\rvert = \rho E_i(c)$ for all $i$, with $0 < \rho \leq 1$, $c \in [0,1)^r$ and $\rho^n = \mathcal{N}(x)$. What is left is a sign for each real coordinate and an angle for each complex one. For a choice of signs $\eta = (\eta_1, \dots, \eta_{r_1})$ let
+$$ \Phi_\eta(\rho, c, \theta) = \bigl(\eta_1\rho E_1(c), \dots, \eta_{r_1}\rho E_{r_1}(c), \ \rho E_{r_1+1}(c)e^{2\pi i\theta_1}, \dots, \rho E_{r_1+r_2}(c)e^{2\pi i\theta_{r_2}}\bigr) . $$
+This depends on $1 + r + r_2 = n$ real variables. The map $\Phi_\eta$ is defined and smooth on all of $\mathbb{R}^n$. The set $F_1$ is the disjoint union of the $2^{r_1}$ sets
+$$ F_\eta = \{ \Phi_\eta(\rho, c, \theta) : 0 < \rho \leq 1, \ c \in [0,1)^r, \ \theta \in [0,1)^{r_2} \} . $$
 
 *Part 3, the Jacobian.* Let $y_i = \rho E_i(c)$ and $l_i = e_i\log y_i$. The vector $l$ is $(\log\rho)e + \sum c_kv_k$. So its derivative with respect to $\log\rho, c_1, \dots, c_r$ is the matrix with the columns $e, v_1, \dots, v_r$. Add all rows to the last row. It becomes $(n, 0, \dots, 0)$, and the determinant is $n$ times an $r \times r$ determinant whose absolute value is $R_K$ (@def:unth-regulator). Since $dl_i = e_i\,dy_i/y_i$ and $d(\log\rho) = d\rho/\rho$, we get
 $$ \left\lvert\det\frac{\partial(y_1, \dots, y_{r+1})}{\partial(\rho, c_1, \dots, c_r)}\right\rvert = \frac{y_1 \cdots y_{r+1}}{2^{r_2}} \cdot \frac{nR_K}{\rho} . $$
-In polar coordinates with the angle $2\pi\theta_j$, each complex coordinate has the area element $2\pi y_i\,dy_i\,d\theta_j$. So the Jacobian of $\Phi_s$ has the absolute value
+In polar coordinates with the angle $2\pi\theta_j$, each complex coordinate has the area element $2\pi y_i\,dy_i\,d\theta_j$. So the Jacobian of $\Phi_\eta$ has the absolute value
 $$ (2\pi)^{r_2} \cdot \frac{\prod_i y_i^{e_i}}{2^{r_2}} \cdot \frac{nR_K}{\rho} = \pi^{r_2}nR_K\rho^{n-1} , $$ {#eq:dzet-jacobian}
 because $\prod_i y_i^{e_i} = \rho^n$. It is not $0$ for $\rho > 0$.
 
-*Part 3, the boundary.* Let $W = [0,1]^n$. The map $\Phi_s$ is one to one on the interior $W^\circ$: the point $x$ determines $\rho$, then the $c_k$, then the $\theta_j$. By the inverse function theorem (N2, @thm:inverse-function) the set $\Phi_s(W^\circ)$ is open, and it lies in $F_s$. The set $\Phi_s(W)$ is compact and contains $F_s$. So $F_s$ is bounded, and its boundary lies in $\Phi_s(W \setminus W^\circ)$. This is the union of the images of the $2n$ faces of $W$. Each face is a cube of dimension $n - 1$. On $W$ the derivative of $\Phi_s$ is bounded, and $W$ is convex, so $\Phi_s$ is a Lipschitz map there. Hence $F_s$ has a Lipschitz boundary. The boundary of $F_1$ lies in the union of the boundaries of the $F_s$, so $F_1$ has a Lipschitz boundary too.
+*Part 3, the boundary.* Let $W = [0,1]^n$. The map $\Phi_\eta$ is one to one on the interior $W^\circ$: the point $x$ determines $\rho$, then the $c_k$, then the $\theta_j$. By the inverse function theorem (N2, @thm:inverse-function) the set $\Phi_\eta(W^\circ)$ is open, and it lies in $F_\eta$. The set $\Phi_\eta(W)$ is compact and contains $F_\eta$. So $F_\eta$ is bounded, and its boundary lies in $\Phi_\eta(W \setminus W^\circ)$. This is the union of the images of the $2n$ faces of $W$. Each face is a cube of dimension $n - 1$. On $W$ the derivative of $\Phi_\eta$ is bounded, and $W$ is convex, so $\Phi_\eta$ is a Lipschitz map there. Hence $F_\eta$ has a Lipschitz boundary. The boundary of $F_1$ lies in the union of the boundaries of the $F_\eta$, so $F_1$ has a Lipschitz boundary too.
 
-*Part 3, the volume.* The sets $F_s$ and $\Phi_s(W)$ differ by a set of content zero. By the change of variables (N2, @cor:cov-boundary) and @eq:dzet-jacobian
-$$ v(F_s) = v(\Phi_s(W)) = \int_W \pi^{r_2}nR_K\rho^{n-1} = \pi^{r_2}R_K . $$
+*Part 3, the volume.* The sets $F_\eta$ and $\Phi_\eta(W)$ differ by a set of content zero. By the change of variables (N2, @cor:cov-boundary) and @eq:dzet-jacobian
+$$ v(F_\eta) = v(\Phi_\eta(W)) = \int_W \pi^{r_2}nR_K\rho^{n-1} = \pi^{r_2}R_K . $$
 There are $2^{r_1}$ choices of the signs.
 :::
 
-The set $F_1$ comes close to $0$, where the logarithm is not a Lipschitz map. The coordinate $\rho$ avoids it, since $\Phi_s$ is smooth also at $\rho = 0$.
+The set $F_1$ comes close to $0$, where the logarithm is not a Lipschitz map. The coordinate $\rho$ avoids it, since $\Phi_\eta$ is smooth also at $\rho = 0$.
 
 ::: example ex:dzet-cones (Three cones)
 1. For $K = \mathbb{Q}$ we have $r = 0$, and $F_1$ is $[-1, 1]$ without $0$. Its volume is $2 = 2^1\pi^0 \cdot 1$.
@@ -82,7 +82,7 @@ $$ \frac{2^{r_1}\pi^{r_2}R_K}{2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\ma
 The error is at most a constant times $t^{n-1} = (X\operatorname{N}\mathfrak{b})^{1-1/n}$. We divide by $w_K$. There are finitely many classes (@thm:fcls-finite), so one constant $A$ is enough for all of them. The last statement is the sum over the $h_K$ classes.
 :::
 
-The main term does not depend on the class. So for large $X$ each of the $h_K$ classes contains the same share of the ideals.
+The main term does not depend on the class. So in the limit each of the $h_K$ classes contains the same share of the ideals.
 
 ::: example ex:dzet-cbrt2-count (The ideals of $\mathbb{Z}[\sqrt[3]2]$)
 Let $K = \mathbb{Q}(\sqrt[3]2)$. Here $r_1 = r_2 = 1$, $w_K = 2$, $d_K = -108$ and $R_K = 1.347\ldots$ (@ex:unth-pure-cubics), and $h_K = 1$. So $\kappa_K = 2\pi \cdot 1.347\ldots/\sqrt{108} = 0.8146\ldots$. A computer finds the number of ideals of norm at most $X$:
