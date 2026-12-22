@@ -36,7 +36,7 @@ là khớp. Khi đó các số chiều cộng lại với nhau. Ánh xạ thứ 
 
 *Các quy tắc cho số giao.* Ta chứng tỏ rằng các quy tắc xác định $i_p(f, g)$ mà không cần định nghĩa. Nếu $f$ và $g$ có một nhân tử chung đi qua $p$ thì đây là quy tắc 1. Nếu không thì số $n = i_p(f, g)$ hữu hạn, và ta dùng quy nạp theo $n$. Theo quy tắc 3 cho $p$ là gốc tọa độ. Nếu $n = 0$ thì quy tắc 2 quyết định. Cho $n \ge 1$. Khi đó $f$ và $g$ triệt tiêu tại gốc tọa độ.
 
-*Bước 1.* Giả sử $f(x, 0)$ và $g(x, 0)$ đều khác không, với bậc $r$ và $s$. Theo quy tắc 4 cho $r \le s$. Trừ khỏi $g$ một bội $cx^{s - r}f$ với $c \in k$, sao cho các số hạng cao nhất của $f(x, 0)$ và $g(x, 0)$ triệt tiêu nhau. Đa thức mới khác $0$, vì $f$ không chia hết $g$. Theo quy tắc 7 số giao vẫn như cũ. Tổng của các bậc giảm, hoặc hạn chế mới lên $y = 0$ bằng $0$. Vậy sau hữu hạn bước một hạn chế bằng $0$.
+*Bước 1.* Giả sử $f(x, 0)$ và $g(x, 0)$ đều khác không, với bậc $r$ và $s$. Theo quy tắc 4 cho $r \le s$. Trừ khỏi $g$ một bội $cx^{s - r}f$ với $c \in k$, sao cho các hạng tử cao nhất của $f(x, 0)$ và $g(x, 0)$ triệt tiêu nhau. Đa thức mới khác $0$, vì $f$ không chia hết $g$. Theo quy tắc 7 số giao vẫn như cũ. Tổng của các bậc giảm, hoặc hạn chế mới lên $y = 0$ bằng $0$. Vậy sau hữu hạn bước một hạn chế bằng $0$.
 
 *Bước 2.* Theo quy tắc 4 cho $f(x, 0) = 0$, vậy $f = yf_1$. Khi đó $g(x, 0) \ne 0$, vì $y$ không phải là nhân tử chung. Theo quy tắc 4 và 6
 $$ i_p(f, g) = i_p(y, g) + i_p(f_1, g) . $$

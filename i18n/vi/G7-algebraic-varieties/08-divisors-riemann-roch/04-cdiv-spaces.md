@@ -80,7 +80,7 @@ func Basis(e, n int) []Monomial {
 }
 ```
 
-Các hàm không có cực điểm ngoài $O$ là các hàm $A(x) + B(x)y$, vì $k[x, y]/(y^2 - h)$ là vành tọa độ của phần afin. Các hàm được liệt kê có các cấp cực điểm khác nhau, nên chúng độc lập tuyến tính, và các số hạng cao nhất của $A$ và $B$ không thể triệt tiêu nhau. Điều này chứng minh rằng đầu ra là một cơ sở. Các cấp cực điểm xuất hiện là mọi số chẵn và mọi số lẻ từ $2m + 1$ trở đi. Thiếu $m$ số lẻ $1, 3, \dots, 2m - 1$, và
+Các hàm không có cực điểm ngoài $O$ là các hàm $A(x) + B(x)y$, vì $k[x, y]/(y^2 - h)$ là vành tọa độ của phần afin. Các hàm được liệt kê có các cấp cực điểm khác nhau, nên chúng độc lập tuyến tính, và các hạng tử cao nhất của $A$ và $B$ không thể triệt tiêu nhau. Điều này chứng minh rằng đầu ra là một cơ sở. Các cấp cực điểm xuất hiện là mọi số chẵn và mọi số lẻ từ $2m + 1$ trở đi. Thiếu $m$ số lẻ $1, 3, \dots, 2m - 1$, và
 $$ l(nO) = n + 1 - m \qquad \text{với } n \ge 2m . $$ {#eq:cdiv-hyperelliptic-count}
 Với $m = 2$ các số chiều là $1, 1, 2, 2, 3, 4, 5$ khi $n = 0, \dots, 6$. Các phép kiểm thử của chương trình kiểm tra những số này bằng một cách thứ hai. Chúng tính hạng của ma trận các giá trị của mọi $x^iy^j$ với $2i + ej \le n$ và $j \le 3$ tại nhiều hơn $n$ điểm trên $\mathbb{F}_{101}$. Một hàm trong $L(nO)$ có nhiều hơn $n$ không điểm thì bằng $0$, nên hạng này là $l(nO)$.
 

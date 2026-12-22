@@ -61,7 +61,7 @@ reviewed_by: ""
 ::: solution exr:bzt-parabola-circle
 Với $z = 0$ phương trình thứ nhất cho $x = 0$, và $[0 : 1 : 0]$ không nằm trên đường conic thứ hai. Vậy mọi điểm chung là các điểm $(t, t^2)$ của mặt phẳng afin. Đường conic thứ nhất là trơn, và $x - t_0$ là một phần tử đơn trị hóa tại $(t_0, t_0^2)$. Vậy theo @prop:bzt-order số giao ở đó là cấp của không điểm $t_0$ của $q(t) = t^4 + t^2 - 1$.
 
-Với $u = t^2$ ta có $u^2 + u - 1$, có biệt thức $5$ và số hạng hằng $-1$. Nếu $\operatorname{char} k \ne 2, 5$ thì có hai giá trị $u \neq 0$, mỗi giá trị có hai căn $t$. Vậy có bốn điểm với số giao $1$. Trong đặc số $5$ ta có $q = (t^2 - 2)^2$, và hai điểm $(t, 2)$ với $t^2 = 2$ có số giao $2$. Trong đặc số $2$ ta có $q = (t^2 + t + 1)^2$, và lại có hai điểm với số giao $2$. Tổng là $4$ trong mọi trường hợp.
+Với $u = t^2$ ta có $u^2 + u - 1$, có biệt thức $5$ và hạng tử tự do $-1$. Nếu $\operatorname{char} k \ne 2, 5$ thì có hai giá trị $u \neq 0$, mỗi giá trị có hai căn $t$. Vậy có bốn điểm với số giao $1$. Trong đặc số $5$ ta có $q = (t^2 - 2)^2$, và hai điểm $(t, 2)$ với $t^2 = 2$ có số giao $2$. Trong đặc số $2$ ta có $q = (t^2 + t + 1)^2$, và lại có hai điểm với số giao $2$. Tổng là $4$ trong mọi trường hợp.
 :::
 
 ::: solution exr:bzt-contact
@@ -123,7 +123,7 @@ $$ \tfrac{1}{2}\bigl((m + n)(m + n + 1) - n(n + 1) - m(m + 1)\bigr) = mn , $$
 
    Bây giờ cho $f_m$ và $g_n$ không có nhân tử chung, và cho $af + bg \in M^{m + n}$. Giả sử $a \notin M^n$. Cho $a_i$ là phần thấp nhất của $a$, với $i < n$. Số hạng $a_if_m \ne 0$ có bậc $i + m < m + n$. Vậy nó phải bị triệt tiêu: $b$ có một phần thấp nhất $b_j$ với $j + n = i + m$ và $a_if_m + b_jg_n = 0$. (Nếu $b$ có các số hạng bậc nhỏ hơn thì $b_jg_n$ sẽ là số hạng duy nhất có bậc của nó, mà bậc này nhỏ hơn $m + n$.) Vậy $g_n$ chia hết $a_if_m$, và do đó chia hết $a_i$. Nhưng $i < n$, một mâu thuẫn. Vậy $a \in M^n$, và tương tự $b \in M^m$.
 
-   Cho có một tiếp tuyến chung. Các đa thức có số hạng hằng khác không là khả nghịch trong $P/M^{m + n}$. Vậy $P/(I + M^{m + n})$ là một thương của $\mathcal{O}/I\mathcal{O}$, và $i_0(f, g) \ge \dim P/(I + M^{m + n}) > mn$. Nếu không có tiếp tuyến chung thì cùng lập luận đó cho $i_0(f, g) \ge mn$.
+   Cho có một tiếp tuyến chung. Các đa thức có hạng tử tự do khác không là khả nghịch trong $P/M^{m + n}$. Vậy $P/(I + M^{m + n})$ là một thương của $\mathcal{O}/I\mathcal{O}$, và $i_0(f, g) \ge \dim P/(I + M^{m + n}) > mn$. Nếu không có tiếp tuyến chung thì cùng lập luận đó cho $i_0(f, g) \ge mn$.
 3. Cho $P_t$ là không gian các dạng bậc $t$, có số chiều $t + 1$ với $t \ge -1$. Với $t \ge m + n - 1$ xét ánh xạ $P_{t - m} \times P_{t - n} \to P_t$, $(a, b) \mapsto af_m + bg_n$. Hạt nhân của nó gồm các cặp $(cg_n, -cf_m)$ với $c \in P_{t - m - n}$. Vậy ảnh có số chiều $(t - m + 1) + (t - n + 1) - (t - m - n + 1) = t + 1$, và ánh xạ là toàn ánh.
 
    Cho $h = af_m + bg_n$ là một dạng bậc $t \ge m + n - 1$. Khi đó $h - (af + bg)$ chỉ có các số hạng bậc ít nhất $t + 1$. Vậy $M^t \subseteq I + M^{t + 1}$. Cho $N = (M^t\mathcal{O} + I\mathcal{O})/I\mathcal{O}$. Đây là một môđun hữu hạn sinh với $N = MN$, vậy $N = 0$ theo bổ đề Nakayama (@thm:jrad-nakayama). Với $t = m + n - 1$ ta được $M^{m + n - 1}\mathcal{O} \subseteq I\mathcal{O}$. Do đó $\mathcal{O}/I\mathcal{O} = \mathcal{O}/(I + M^{m + n})\mathcal{O} = P/(I + M^{m + n})$, và theo các phần 1 và 2 số chiều của nó là $mn$.
@@ -140,7 +140,7 @@ Với $n = 3$ và $m = 2$ đây lại là định lý Pascal.
 ::: solution exr:bzt-segre
 Cho $z_{ij}$ là các tọa độ, với $z_{ij} = x_iy_j$ trên $\Sigma_{a, b}$. Phép thế đưa các dạng bậc $m$ theo các $z_{ij}$ đến các đa thức có bậc $m$ theo các $x_i$ và bậc $m$ theo các $y_j$. Nó là toàn ánh: một đơn thức $x_{i_1} \cdots x_{i_m}y_{j_1} \cdots y_{j_m}$ là ảnh của $z_{i_1j_1} \cdots z_{i_mj_m}$. Một dạng theo các $z_{ij}$ triệt tiêu trên $\Sigma_{a, b}$ khi và chỉ khi ảnh của nó là $0$, vì $k$ vô hạn. Do đó
 $$ P(m) = \binom{m + a}{a}\binom{m + b}{b} , $$
-với số hạng cao nhất $m^{a + b}/(a!\,b!)$. Vậy số chiều là $a + b$, và
+với hạng tử cao nhất $m^{a + b}/(a!\,b!)$. Vậy số chiều là $a + b$, và
 $$ \deg \Sigma_{a, b} = \frac{(a + b)!}{a!\,b!} = \binom{a + b}{a} . $$
 Với $a = 1$ và $b = n$ đây là $n + 1$. Với $a = b = 1$ nó là bậc $2$ của mặt bậc hai.
 :::

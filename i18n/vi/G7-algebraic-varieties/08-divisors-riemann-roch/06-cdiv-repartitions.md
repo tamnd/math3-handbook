@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Ta muốn tìm số hạng còn thiếu trong định lý Riemann. Ta đặt một câu hỏi về các cực điểm của hàm. Tại hữu hạn điểm $p$ của $C$ ta cho trước phần chính của một hàm. Có hàm nào trong $k(C)$ với đúng các phần chính này và không có cực điểm nào khác không?
 
-Trên đường thẳng câu trả lời luôn là có. Chọn các phần chính $\sum_{j \ge 1} c_{a,j}(t - a)^{-j}$ tại hữu hạn điểm $a$, và chọn một đa thức không có số hạng hằng làm phần chính tại $\infty$. Tổng của mọi biểu thức này là hàm cần tìm (@fig:cdiv-repartition). Đây là phép phân tích thành phân thức đơn giản.
+Trên đường thẳng câu trả lời luôn là có. Chọn các phần chính $\sum_{j \ge 1} c_{a,j}(t - a)^{-j}$ tại hữu hạn điểm $a$, và chọn một đa thức không có hạng tử tự do làm phần chính tại $\infty$. Tổng của mọi biểu thức này là hàm cần tìm (@fig:cdiv-repartition). Đây là phép phân tích thành phân thức đơn giản.
 
 ::: figure fig:cdiv-repartition {fig=g7-cdiv-repartition width=0.95}
 Các phần chính tại bốn điểm $0$, $1$, $3$ và $4$ của đường thẳng, và một hàm có tất cả các phần chính đó. Hàm này là tổng $\frac{1}{t} - \frac{1}{t - 1} + \frac{1}{(t - 3)^2} - \frac{1}{t - 4}$. Trên một đường cong có giống dương, một hàm như thế không nhất thiết tồn tại.

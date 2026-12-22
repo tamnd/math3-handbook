@@ -125,7 +125,7 @@ Do đó chỉ cần xét mỗi $X_i$, và ta có thể giả sử rằng $X$ b�
 ::: solution exr:vdim-nilpotent
 *Các phương trình.* Một ma trận $A$ là lũy linh khi và chỉ khi đa thức đặc trưng của nó là $T^n$, tức là khi mọi trị riêng của nó bằng $0$. Vậy $N$ là tập không điểm chung của $n$ hệ số của $T^{n - 1}, \dots, 1$ trong $\det(T - A)$. Đó là các đa thức theo các phần tử của $A$. Vậy $N$ là đóng, nó chứa ma trận không, và mỗi thành phần có số chiều ít nhất là $n^2 - n$ theo @cor:vdim-many-equations.
 
-*Các tham số.* Cho $U$ là không gian các ma trận tam giác trên chặt. Nó có số chiều $n(n - 1)/2$. Một ma trận lũy linh có một dạng tam giác với các trị riêng $0$ trên đường chéo. Vậy cấu xạ
+*Các tham số.* Cho $U$ là không gian các ma trận tam giác trên ngặt. Nó có số chiều $n(n - 1)/2$. Một ma trận lũy linh có một dạng tam giác với các trị riêng $0$ trên đường chéo. Vậy cấu xạ
 $$ \psi : \mathrm{GL}_n(k) \times U \to N , \qquad (g, u) \mapsto gug^{-1} $$
 là toàn ánh. Nguồn của nó bất khả quy, vì là một tập con mở của một không gian afin. Vậy $N$ bất khả quy.
 
