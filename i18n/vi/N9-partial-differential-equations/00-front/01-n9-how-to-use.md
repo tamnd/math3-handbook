@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N9-partial-differential-equations/00-front/01-n9-how-to-use.md
-source_hash: "7d0ae76b"
+source_hash: "7f5f0482"
 translator: agent
 reviewed_by: ""
 ---

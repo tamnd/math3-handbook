@@ -1,0 +1,13 @@
+key: isakov2017
+type: book
+authors: [Victor Isakov]
+title: Inverse Problems for Partial Differential Equations
+edition: 3
+publisher: Springer
+address: Cham
+series: Applied Mathematical Sciences 127
+year: 2017
+isbn: 978-3-319-51657-8
+doi: 10.1007/978-3-319-51658-5
+open: false
+note: A research text on problems that are not well posed, such as the Cauchy problem for elliptic equations and the backward heat equation, and on the conditions that make them stable.
