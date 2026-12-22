@@ -1,7 +1,7 @@
 ---
 title: Họ mũ
 source: content/P2-statistics/03-point-estimation/06-pest-exponential-families.md
-source_hash: "7ae89d0d"
+source_hash: "8b04abe8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ f(x; \theta) = h(x) \exp\Big( \sum_{j=1}^k \eta_j(\theta) \, T_j(x) - B(\thet
 với mọi $x$ và $\theta$, với các hàm $h \ge 0$, $T_1, \dots, T_k$ của $x$ và $\eta_1, \dots, \eta_k$, $B$ của $\theta$ nào đó. Khi ta dùng chính $\eta = (\eta_1, \dots, \eta_k)$ làm tham số, họ ở dạng tự nhiên của nó
 $$ f(x; \eta) = h(x) \exp\big( \eta \cdot T(x) - A(\eta) \big) , \qquad A(\eta) = \ln \int h(x) \, e^{\eta \cdot T(x)} \, dx , $$
 với một tổng thay cho tích phân đối với các hàm khối xác suất. Khi đó $\eta$ là **tham số tự nhiên**, và $A$ là **lôgarit hằng số chuẩn hóa**. Không gian tham số tự nhiên là tập các $\eta$ với $A(\eta) < \infty$.
+:::
+
+::: lean def:pest-exponential-family
 :::
 
 Hàm $A$ không phải là một lựa chọn tự do. Nó là lôgarit của hằng số làm cho $f$ thành một hàm khối xác suất hoặc hàm mật độ, nên nó được xác định bởi $h$ và $T$. Tập mà trên đó $h(x) > 0$ là như nhau với mọi tham số. Đây là một hạn chế mạnh, và ta quay lại nó trong @pit:pest-expfam-support.
@@ -44,6 +47,9 @@ và vectơ các tổng $\big( \sum_i T_1(X_i), \dots, \sum_i T_k(X_i) \big)$ đ�
 
 ::: proof
 Tích của các hàm mũ là hàm mũ của tổng, điều này cho công thức. Nó có dạng $g(t(x); \theta) \, h_n(x)$ của @thm:pest-factorization, với $t(x)$ là vectơ các tổng, $h_n(x) = \prod_i h(x_i)$ và $g(t; \theta) = \exp\big( \sum_j \eta_j(\theta) t_j - n B(\theta) \big)$.
+:::
+
+::: lean prop:pest-expfam-sufficient
 :::
 
 Vậy với mọi $n$, dữ liệu được làm gọn về $k$ số: $\sum_i X_i$ cho các mô hình Bernoulli, Poisson và mũ, $(\sum_i X_i, \sum_i X_i^2)$ cho mô hình chuẩn, và $(\sum_i \ln X_i, \sum_i X_i)$ cho mô hình gamma.

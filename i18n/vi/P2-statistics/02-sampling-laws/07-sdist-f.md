@@ -1,7 +1,7 @@
 ---
 title: Phân phối F của Snedecor
 source: content/P2-statistics/02-sampling-laws/07-sdist-f.md
-source_hash: "8368cc75"
+source_hash: "0db365d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Tom và Lan vận hành hai máy cắt thanh thép. Hai máy có cùng độ ch�
 Cho $U$ và $V$ độc lập, với $U \sim \chi^2(m)$ và $V \sim \chi^2(n)$. Phân phối của
 $$ F = \frac{U / m}{V / n} $$
 là **phân phối F** với $m$ và $n$ bậc tự do. Ta viết $F \sim F(m, n)$, và $F_{m,n,\alpha}$ cho điểm trên của nó, với $\mathbb{P}(F > F_{m,n,\alpha}) = \alpha$.
+:::
+
+::: lean def:sdist-f
 :::
 
 Thứ tự của $m$ và $n$ là quan trọng: $m$ thuộc về tử số và $n$ thuộc về mẫu số. Mỗi đại lượng $\frac Um$ và $\frac Vn$ có kỳ vọng 1, nên $F$ gần 1 khi $m$ và $n$ lớn.
@@ -53,6 +56,9 @@ Vậy $F_{1,k,\alpha} = t_{k,\alpha/2}^2$ và $F_{m,n,1-\alpha} = \frac{1}{F_{n,
 Với phần 1, viết $T = \frac{Z}{\sqrt{V/k}}$. Khi đó $T^2 = \frac{Z^2/1}{V/k}$, trong đó $Z^2 \sim \chi^2(1)$ (@prop:sdist-chi-squared-additive) độc lập với $V \sim \chi^2(k)$. Đây chính là định nghĩa của $F(1, k)$. Với phần 2, $\frac1F = \frac{V/n}{U/m}$ là một tỉ số cùng dạng, với vai trò của $U$ và $V$ đổi chỗ cho nhau.
 
 Về các điểm: $\mathbb{P}(T^2 > t_{k,\alpha/2}^2) = \mathbb{P}(|T| > t_{k,\alpha/2}) = \alpha$, theo tính đối xứng của $t(k)$. Và $\mathbb{P}(F < \frac{1}{F_{n,m,\alpha}}) = \mathbb{P}(\frac1F > F_{n,m,\alpha}) = \alpha$, nên $\frac{1}{F_{n,m,\alpha}}$ là điểm có xác suất $1 - \alpha$ ở phía trên nó.
+:::
+
+::: lean prop:sdist-t-squared-f
 :::
 
 Chẳng hạn $t_{10,0.025}^2 = 2.2281^2 = 4.965 = F_{1,10,0.05}$. Các bảng $F$ chỉ cho các điểm trên với $\alpha$ nhỏ; phần 2 cho các điểm dưới.

@@ -1,7 +1,7 @@
 ---
 title: Thặng dư
 source: content/N5-complex-analysis/06-residues/01-res-residues.md
-source_hash: "23926775"
+source_hash: "2837f6f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $$ \operatorname{Res}\Big( \frac{g}{h}, a \Big) = \frac{g(a)}{h'(a)} . $$ {#eq:r
 Phần 1. Chuỗi @eq:res-laurent là $f(z) = \frac{c_{-1}}{z - a} + \sum_{n \ge 0} c_n (z - a)^n$, nên $(z - a) f(z) = c_{-1} + \sum_{n \ge 0} c_n (z - a)^{n+1}$. Chuỗi lũy thừa ở vế phải liên tục tại $a$, và giá trị của nó tại đó là $c_{-1}$.
 
 Phần 2. Chuỗi Taylor của $h$ tại $a$ bắt đầu bằng $h'(a)(z - a)$, nên $h(z) = (z - a) h_1(z)$ với $h_1$ chỉnh hình gần $a$ và $h_1(a) = h'(a) \ne 0$. Khi đó $(z - a) \frac{g(z)}{h(z)} = \frac{g(z)}{h_1(z)} \to \frac{g(a)}{h'(a)}$. Nếu $g(a) \ne 0$, cực điểm là đơn và áp dụng được phần 1. Nếu $g(a) = 0$, điểm bất thường là bỏ được, và cả hai vế bằng $0$.
+:::
+
+::: lean prop:res-simple-pole
 :::
 
 ::: example ex:res-quartic (Các cực điểm của $1/(1 + z^4)$)

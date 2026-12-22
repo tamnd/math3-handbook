@@ -1,7 +1,7 @@
 ---
 title: "Mảng hậu tố"
 source: content/D12-algorithms/10-strings/06-str-suffix-array.md
-source_hash: "f1ac2923"
+source_hash: "d63cab09"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Thứ tự là thứ tự của một cuốn từ điển. Với các từ $u \n
 Cho $s$ là một từ có độ dài $n$. **Mảng hậu tố** của $s$ là hoán vị $\mathrm{sa}$ của $\{0, \dots, n - 1\}$ sao cho
 $$ s[\mathrm{sa}[0]:] < s[\mathrm{sa}[1]:] < \dots < s[\mathrm{sa}[n-1]:] . $$
 Nghịch đảo của nó là hạng: $\mathrm{rank}[i] = r$ khi $\mathrm{sa}[r] = i$.
+:::
+
+::: lean def:str-suffix-array
 :::
 
 Các hậu tố là phân biệt, vì chúng có độ dài khác nhau, nên thứ tự là chặt và mảng là duy nhất. Với $s = \text{banana}$, các hậu tố đã sắp xếp là a, ana, anana, banana, na, nana, và $\mathrm{sa} = (5, 3, 1, 0, 4, 2)$. @fig:str-suffix-array liệt kê chúng cùng với mảng lcp của mục sau. Mảng chiếm $n$ từ bộ nhớ. Nó không lưu chữ cái nào, vì mỗi hậu tố được cho bởi vị trí bắt đầu của nó.

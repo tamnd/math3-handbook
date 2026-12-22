@@ -77,6 +77,9 @@ Let $a, b, c, d$ be real with $ad - bc = 1$. Then $T(z) = \frac{az + b}{cz + d}$
 By @eq:conf-im, $T$ maps $\mathbb{H}$ into $\mathbb{H}$, and so does its inverse, which has the real matrix $\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$ of determinant $1$. Conversely, let $F$ be an automorphism of $\mathbb{H}$. Then $C \circ F \circ C^{-1}$ is an automorphism of $\mathbb{D}$, so it is a Möbius map by @thm:conf-disc-automorphisms, and $F$ is a Möbius map. It maps $\mathbb{H}$ onto $\mathbb{H}$, so by continuity it maps the boundary $\mathbb{R} \cup \{\infty\}$ onto itself. Then $F$ sends $0, 1, \infty$ to three points of $\mathbb{R} \cup \{\infty\}$, and the matrix of @alg:conf-three-points is real. By @eq:conf-im its determinant $\delta$ is positive, since $F(i) \in \mathbb{H}$, and the matrix divided by $\sqrt\delta$ has determinant $1$. The last claim is part 3 of @thm:conf-mobius-group.
 :::
 
+::: lean prop:conf-half-plane-automorphisms
+:::
+
 So the automorphisms of $\mathbb{H}$ correspond to the real $2 \times 2$ matrices of determinant $1$, with $M$ and $-M$ identified. The map $S(z) = -\frac{1}{z}$, with the matrix $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, and the translation $z \mapsto z + 1$ have integer matrices. The maps with integer matrices of determinant $1$ are the modular transformations of number theory.
 
 ::: check chk:conf-disc

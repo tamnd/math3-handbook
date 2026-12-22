@@ -1,7 +1,7 @@
 ---
 title: Định lý Hurwitz
 source: content/N5-complex-analysis/07-argument-principle/05-argp-hurwitz.md
-source_hash: "56740d03"
+source_hash: "7c34c65a"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Cho $U$ là một miền, và cho $f_n$ chỉnh hình trên $U$ với $f_n \to f
 Phần 1. Giới hạn $f$ chỉnh hình theo @thm:cif-weierstrass. Đường tròn là compact và $|f|$ liên tục và dương trên nó, nên $\delta = \min_{C(a, r)} |f| > 0$. Sự hội tụ là đều trên đường tròn, nên có $N$ với $|f_n(z) - f(z)| < \delta \le |f(z)|$ với $z \in C(a, r)$ và $n \ge N$. Theo @thm:argp-rouche, $f_n$ và $f$ có cùng số không điểm trong $D(a, r)$.
 
 Phần 2. Giả sử $f(a) = 0$. Vì $f$ không đồng nhất bằng $0$ trên miền $U$, các không điểm của nó là cô lập (@prop:cif-zeros-isolated), nên có $r > 0$ với $\bar D(a, r) \subseteq U$ và $f$ không có không điểm nào trên $\bar D(a, r)$ ngoài $a$. Theo phần 1, $f_n$ có một không điểm trong $D(a, r)$ với $n$ lớn, mâu thuẫn.
+:::
+
+::: lean thm:argp-hurwitz
 :::
 
 Ta gọi @thm:argp-hurwitz là **định lý Hurwitz về không điểm**. Phần 1 với $r$ nhỏ nói rằng các không điểm của $f_n$ hội tụ tới các không điểm của $f$, và mỗi không điểm của $f$ hút về số không điểm của $f_n$ bằng cấp của nó.

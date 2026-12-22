@@ -1,7 +1,7 @@
 ---
 title: Tính vững
 source: content/P2-statistics/04-maximum-likelihood/05-mle-consistency.md
-source_hash: "a417a7bd"
+source_hash: "3554fc89"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ D(f \,\|\, g) = E_f \Big[ \ln \frac{f(X)}{g(X)} \Big] = \int f(x) \ln \frac{f
 trong đó $X$ có phân phối $f$, tích phân chạy trên tập mà $f > 0$, và $D(f \,\|\, g) = \infty$ khi $g = 0$ trên một tập có $f$-xác suất dương.
 :::
 
+::: lean def:mle-kl
+:::
+
 Độ phân kỳ không phải là một khoảng cách theo nghĩa hình học. Nói chung $D(f \,\|\, g) \neq D(g \,\|\, f)$, và nó không thỏa mãn bất đẳng thức tam giác. Solomon Kullback và Richard Leibler nghiên cứu nó năm 1951, trong một bài báo có tên “On information and sufficiency” [@kullback1951]. Tính chất đầu tiên của nó là tính chất ta cần.
 
 ::: theorem thm:mle-gibbs (Bất đẳng thức Gibbs)
@@ -28,6 +31,9 @@ $$ E_f Y = \int_{\{f > 0\}} f(x) \frac{g(x)}{f(x)} \, dx = \int_{\{f > 0\}} g(x)
 Lôgarit là hàm lõm, nên bất đẳng thức Jensen (@thm:jensen) cho
 $$ -D(f \,\|\, g) = E_f \ln Y \le \ln E_f Y \le \ln 1 = 0 . $$
 Lôgarit lõm chặt, nên bất đẳng thức thứ nhất là đẳng thức chỉ khi $Y$ là hằng số, $Y = c$ với xác suất 1. Bất đẳng thức thứ hai là đẳng thức chỉ khi $E_f Y = 1$, điều buộc $c = 1$. Vậy $D = 0$ kéo theo $g = f$ ở những nơi $f > 0$, trừ một tập có $f$-xác suất 0. Chiều ngược lại là hiển nhiên.
+:::
+
+::: lean thm:mle-gibbs
 :::
 
 ::: example ex:mle-kl-exponential

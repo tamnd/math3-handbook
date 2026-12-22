@@ -12,12 +12,18 @@ A sample is a list of random variables $X_1, \ldots, X_n$. In most of this book 
 Let $X_1, \ldots, X_n$ be a sample. A **statistic** is a random variable $T = g(X_1, \ldots, X_n)$, where $g$ is a fixed function from $\mathbb{R}^n$ to $\mathbb{R}^m$ that does not depend on unknown parameters.
 :::
 
+::: lean def:sdist-statistic
+:::
+
 A statistic is a number, or a list of numbers, that we can compute once we see the data. The sample mean and the [[sample-variance|sample variance]] of Chapter 1 (@def:desc-sample-variance) are statistics:
 $$ \overline{X} = \frac1n \sum_{i=1}^n X_i , \qquad S^2 = \frac{1}{n - 1} \sum_{i=1}^n (X_i - \overline{X})^2 . $$ {#eq:sdist-mean-variance}
 So are the largest value $\max_i X_i$, the median, and the pair $(\overline{X}, S^2)$. When we need the size of the sample, we write $\overline{X}_n$ and $S_n^2$. The function $g$ must be measurable; all functions in this book are.
 
 ::: definition def:sdist-sampling-distribution (Sampling distribution)
 The **sampling distribution** of a statistic $T$ is the law of $T$ as a random variable: the probabilities $\mathbb{P}(T \in B)$ for the sets $B$ of values.
+:::
+
+::: lean def:sdist-sampling-distribution
 :::
 
 The sampling distribution depends on the law of the sample and on $n$. For a fixed law, it tells how $T$ varies from one sample to the next.
@@ -40,6 +46,9 @@ The mean is linear, so $\mathbb{E}[\overline{X}] = \frac1n \sum_i \mathbb{E}[X_i
 $$ \operatorname{Var}(\overline{X}) = \frac{1}{n^2} \sum_{i=1}^n \operatorname{Var}(X_i) = \frac{n\sigma^2}{n^2} = \frac{\sigma^2}{n} . $$
 :::
 
+::: lean prop:sdist-mean-of-mean
+:::
+
 P1 met this result as @ex:jd-sample-mean. The standard deviation of $\overline{X}$ is $\frac{\sigma}{\sqrt n}$, the standard error of the mean. To halve the standard error, Lan must weigh four times as many bags.
 
 ::: proposition prop:sdist-unbiased-s2 (The sample variance is unbiased)
@@ -50,6 +59,9 @@ Let $X_1, \ldots, X_n$ be i.i.d. with the variance $\sigma^2 < \infty$, and let 
 Let $\mu$ be the mean. Write $X_i - \mu = (X_i - \overline{X}) + (\overline{X} - \mu)$, square, and add over $i$. The cross terms add to $2(\overline{X} - \mu) \sum_i (X_i - \overline{X}) = 0$, because $\sum_i (X_i - \overline{X}) = n\overline{X} - n\overline{X} = 0$. So
 $$ \sum_{i=1}^n (X_i - \overline{X})^2 = \sum_{i=1}^n (X_i - \mu)^2 - n (\overline{X} - \mu)^2 . $$ {#eq:sdist-sum-squares}
 Take expectations. Each $\mathbb{E}[(X_i - \mu)^2]$ is $\sigma^2$, and $\mathbb{E}[(\overline{X} - \mu)^2] = \operatorname{Var}(\overline{X}) = \frac{\sigma^2}{n}$ by @prop:sdist-mean-of-mean. The right side has the mean $n\sigma^2 - \sigma^2 = (n - 1)\sigma^2$. Divide by $n - 1$.
+:::
+
+::: lean prop:sdist-unbiased-s2
 :::
 
 The proof explains the divisor $n - 1$. The deviations from $\overline{X}$, which sits in the middle of the data, are on average smaller than the deviations from $\mu$. The loss is one variance of $\overline{X}$ for each of the $n$ terms, $\sigma^2$ in all. Chapter 3 calls an estimator with the right mean unbiased.

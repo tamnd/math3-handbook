@@ -55,6 +55,9 @@ Let $f$ be entire, and suppose there are constants $A$, $B$ and an integer $N \g
 By @thm:cif-analytic, $f(z) = \sum_n a_n z^n$ on all of $\mathbb{C}$. For $n > N$, the estimate on $C(0, R)$ gives $|a_n| \le (A + B R^N)/R^n$, which tends to $0$ as $R \to \infty$. So $a_n = 0$ for $n > N$.
 :::
 
+::: lean prop:cif-polynomial-growth
+:::
+
 ## The fundamental theorem of algebra
 
 S23 states that every polynomial of degree at least $1$ has a complex root, the fundamental theorem of algebra. Liouville's theorem gives a short proof, which we call **Liouville's proof of the fundamental theorem** to tell it apart from the statement.

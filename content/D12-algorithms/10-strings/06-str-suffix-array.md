@@ -14,6 +14,9 @@ $$ s[\mathrm{sa}[0]:] < s[\mathrm{sa}[1]:] < \dots < s[\mathrm{sa}[n-1]:] . $$
 Its inverse is the rank: $\mathrm{rank}[i] = r$ when $\mathrm{sa}[r] = i$.
 :::
 
+::: lean def:str-suffix-array
+:::
+
 The suffixes are distinct, since they have different lengths, so the order is strict and the array is unique. For $s = \text{banana}$ the sorted suffixes are a, ana, anana, banana, na, nana, and $\mathrm{sa} = (5, 3, 1, 0, 4, 2)$. @fig:str-suffix-array lists them with the lcp array of the next section. The array takes $n$ words of memory. It stores no letters, since each suffix is given by its start.
 
 ::: figure fig:str-suffix-array {fig=d12-str-suffix-array width=0.8}

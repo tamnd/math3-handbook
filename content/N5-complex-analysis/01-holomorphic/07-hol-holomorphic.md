@@ -49,6 +49,9 @@ $$ u u_x - v u_y = 0, \qquad v u_x + u u_y = 0 . $$
 This is a linear system for $(u_x, u_y)$ with the determinant $u^2 + v^2 = c \neq 0$. So $u_x = u_y = 0$ on $U$, and $u$ is constant by @thm:hol-zero-derivative applied as in the first case.
 :::
 
+::: lean prop:hol-modulus-constant
+:::
+
 So a holomorphic function on a region with values on a circle is constant, and @exr:hol-line-constant shows the same for values on a line. A real-valued holomorphic function on a region is constant. Holomorphic functions are rigid in a way that real differentiable functions are not.
 
 ## Harmonic real and imaginary parts
@@ -59,6 +62,9 @@ The mixed partial derivatives of $v$ are equal by Schwarz's theorem (@thm:schwar
 
 ::: corollary cor:hol-harmonic-parts (Real and imaginary parts are harmonic)
 Let $f = u + iv \in H(U)$, and suppose that $u$ and $v$ have continuous second partial derivatives. Then $u$ and $v$ are harmonic on $U$: each is a [[harmonic-function]] in the sense of N2 (@def:harmonic), with $\Delta u = \Delta v = 0$.
+:::
+
+::: lean cor:hol-harmonic-parts
 :::
 
 Chapter 4 shows that the hypothesis on second derivatives holds for every holomorphic function: a holomorphic function has derivatives of all orders. Then the real part of each holomorphic function is harmonic. Chapter 8 goes the other way and finds, for a harmonic $u$ on a disc, a harmonic $v$ with $u + iv$ holomorphic.

@@ -59,6 +59,9 @@ Let $f \colon U \to V$ be a conformal map of $U$ onto $V$. Then $f^{-1} \colon V
 Let $b = f(a)$. The derivative $f'$ is continuous (@cor:cif-smooth), so $f$ is of class $C^1$ as a map of $\mathbb{R}^2$, and $Df(a)$ is the multiplication by $f'(a) \ne 0$, which is invertible. By the inverse function theorem (@thm:inverse-function) $f$ has a $C^1$ inverse near $b$, and this inverse is $f^{-1}$, since $f$ is injective. Its derivative at $b$ is the inverse of $Df(a)$, the multiplication by $\frac{1}{f'(a)}$. A real linear map that is the multiplication by a complex number satisfies the Cauchy-Riemann equations, so $f^{-1}$ is complex differentiable at $b$ with the derivative $\frac{1}{f'(a)}$.
 :::
 
+::: lean prop:conf-inverse
+:::
+
 ::: example ex:conf-plane-disc (The plane and the disc)
 The plane $\mathbb{C}$ and the unit disc $\mathbb{D}$ are not conformally equivalent. A holomorphic map $f \colon \mathbb{C} \to \mathbb{D}$ is a bounded entire function, so it is constant by Liouville's theorem (@thm:cif-liouville), and it is not a bijection. Yet $z \mapsto \frac{z}{1 - |z|}$ is a homeomorphism of $\mathbb{D}$ onto $\mathbb{C}$.
 :::

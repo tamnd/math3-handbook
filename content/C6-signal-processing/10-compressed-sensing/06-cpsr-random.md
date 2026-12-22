@@ -70,7 +70,7 @@ By @eq:cpsr-rows we have $\frac{m \delta^2}{24} \ge s \log \frac{9eN}{s} + \log 
 With $s = 2k$ and $\delta < \frac13$ this meets the hypothesis of the milestone. Fix $\delta$ and $\eta$, and let $2k \le N$. Then $m \ge C k \log \frac Nk$ random measurements are enough for all $k$-sparse vectors, with probability at least $1 - \eta$. The constant $C$ depends only on $\delta$ and $\eta$. The number of measurements is proportional to the number $k$ of the unknown values, and the length $N$ enters only through its logarithm.
 
 ::: example ex:cpsr-rows (What the proof asks for, and what is needed)
-Let $N = 256$, $k = 8$ and $\eta = 0.01$. For $\delta = \frac13$ the condition @eq:cpsr-rows with $s = 16$ asks for $m \ge 21\,777$. This is $85$ times $N$, and the theorem says nothing about our $64 \times 256$ matrix. Even with the best condition $\delta = \frac{1}{\sqrt2}$ of Section 10.5 it asks for $4840$ rows.
+Let $N = 256$, $k = 8$ and $\eta = 0.01$. For $\delta = \frac13$ the condition @eq:cpsr-rows with $s = 16$ asks for $m \ge 21\,777$. This is $85$ times $N$, and the theorem says nothing about our $64 \times 256$ matrix. Even with the best condition $\delta = \frac{1}{\sqrt2}$ of @sec:cpsr-stable it asks for $4840$ rows.
 
 For large $N$ the theorem becomes useful. Let $N = 10^6$, $k = 10$ and $\delta = \frac13$. Then it asks for $61\,698$ rows, which is $6$ percent of $N$.
 

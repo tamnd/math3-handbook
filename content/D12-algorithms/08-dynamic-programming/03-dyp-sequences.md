@@ -57,6 +57,9 @@ A sequence $z$ is a *subsequence* of $x$ if $z$ comes from $x$ by deleting some 
 Let $x = x_1 \cdots x_m$ and $y = y_1 \cdots y_n$ be words over an alphabet. A **longest common subsequence** of $x$ and $y$ is a word of largest length that is a subsequence of both $x$ and $y$. Write $\operatorname{lcs}(x, y)$ for its length.
 :::
 
+::: lean def:dyp-lcs
+:::
+
 The subproblems are the pairs of prefixes. Let $x_{\le i} = x_1 \cdots x_i$ and $c(i, j) = \operatorname{lcs}(x_{\le i}, y_{\le j})$.
 
 ::: theorem thm:dyp-lcs (The recurrence for common subsequences)
@@ -72,6 +75,9 @@ An empty word has only the empty subsequence, so the first line holds. Let $i, j
 Let $x_i = y_j$. If $z_k \ne x_i$, or $z$ is empty, then $z x_i$ is a longer common subsequence, which is false. So $z_k = x_i = y_j$. We may take the term $z_k$ from position $i$ of $x$ and from position $j$ of $y$, since both are the last letters. Then $z_1 \cdots z_{k-1}$ is a common subsequence of $x_{\le i-1}$ and $y_{\le j-1}$, so $k - 1 \le c(i-1, j-1)$. Conversely, a common subsequence of the shorter prefixes, followed by $x_i$, is one of $x_{\le i}$ and $y_{\le j}$. So $c(i, j) = c(i-1, j-1) + 1$.
 
 Let $x_i \ne y_j$. The last term of $z$ cannot use both $x_i$ and $y_j$. If it does not use $x_i$, then $z$ is a common subsequence of $x_{\le i-1}$ and $y_{\le j}$. If it does not use $y_j$, then $z$ is one of $x_{\le i}$ and $y_{\le j-1}$. So $k$ is at most the maximum, and the maximum is at most $k$, since a common subsequence of shorter prefixes is one of $x_{\le i}$ and $y_{\le j}$.
+:::
+
+::: lean thm:dyp-lcs
 :::
 
 ::: algorithm alg:dyp-lcs (Longest common subsequence)

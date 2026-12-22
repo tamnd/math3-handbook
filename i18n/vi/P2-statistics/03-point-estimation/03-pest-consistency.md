@@ -1,7 +1,7 @@
 ---
 title: Tính vững
 source: content/P2-statistics/03-point-estimation/03-pest-consistency.md
-source_hash: "f4f60779"
+source_hash: "50615a56"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \lim_{n \to \infty} P_\theta \big( |T_n - g(\theta)| > \varepsilon \big) = 0 
 Nó **vững mạnh** khi $T_n \to g(\theta)$ hầu chắc chắn dưới $P_\theta$, với mọi $\theta$ (@def:almost-sure-convergence).
 :::
 
+::: lean def:pest-consistent
+:::
+
 Tính vững mạnh kéo theo tính vững (@prop:as-implies-probability). Trong cuốn sách này, “vững” không kèm từ bổ nghĩa nghĩa là loại thứ nhất. Điều kiện phải đúng với mọi $\theta$, như với tính không chệch, vì ta không biết $\theta$ nào là thật. Tính vững là một đòi hỏi yếu: nó không nói gì về độ lớn của sai số với một $n$ cho trước.
 
 ## Tính vững từ sai số bình phương trung bình
@@ -36,6 +39,9 @@ Nếu $\operatorname{MSE}_{T_n}(\theta) \to 0$ khi $n \to \infty$ với mọi $\
 Cố định $\theta$ và $\varepsilon > 0$. Bất đẳng thức Markov (@thm:markov-inequality) áp dụng cho $(T_n - g(\theta))^2$ cho
 $$ P_\theta \big( |T_n - g(\theta)| > \varepsilon \big) \le P_\theta \big( (T_n - g(\theta))^2 \ge \varepsilon^2 \big) \le \frac{\operatorname{MSE}_{T_n}(\theta)}{\varepsilon^2} \to 0 . $$
 Theo @thm:pest-bias-variance, sai số bình phương trung bình là tổng của hai số hạng $\operatorname{Var}_\theta T_n \ge 0$ và $b_{T_n}(\theta)^2 \ge 0$, và một tổng của hai số hạng không âm tiến về 0 khi và chỉ khi cả hai số hạng đều tiến về 0.
+:::
+
+::: lean prop:pest-mse-consistent
 :::
 
 ::: example ex:pest-mse-consistent-cases
@@ -60,6 +66,9 @@ Cho $U_n$ và $V_n$ là các biến ngẫu nhiên với $U_n \to a$ và $V_n \to
 Cho $\varepsilon > 0$. Theo tính liên tục, có một $\delta > 0$ sao cho $|h(u, v) - h(a, b)| \le \varepsilon$ mỗi khi $|u - a| < \delta$ và $|v - b| < \delta$. Vậy biến cố $\{|h(U_n, V_n) - h(a, b)| > \varepsilon\}$ nằm trong $\{|U_n - a| \ge \delta\} \cup \{|V_n - b| \ge \delta\}$, và
 $$ \mathbb{P} \big( |h(U_n, V_n) - h(a, b)| > \varepsilon \big) \le \mathbb{P}(|U_n - a| \ge \delta) + \mathbb{P}(|V_n - b| \ge \delta) \to 0 . $$
 Với hội tụ hầu chắc chắn, cố định một kết cục $\omega$ với $U_n(\omega) \to a$ và $V_n(\omega) \to b$. Khi đó $h(U_n(\omega), V_n(\omega)) \to h(a, b)$ theo tính liên tục, và những kết cục như vậy có xác suất 1. Nhiều dãy hơn chỉ cần nhiều số hạng hơn trong phép hợp.
+:::
+
+::: lean lem:pest-continuous-map
 :::
 
 ::: example ex:pest-variance-consistent

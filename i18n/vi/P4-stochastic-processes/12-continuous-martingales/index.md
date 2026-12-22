@@ -1,7 +1,7 @@
 ---
 title: "Martingale thời gian liên tục, tính Markov mạnh và nguyên lý phản xạ"
 source: content/P4-stochastic-processes/12-continuous-martingales/index.md
-source_hash: "928d7eb8"
+source_hash: "1194fbec"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,8 +13,6 @@ Phần lớn lý thuyết chuyển từ P3 sang thời gian liên tục bằng c
 ::: figure fig:ctm-map {fig=p4-ctm-map width=1.0}
 Sơ đồ của chương. Hàng trên là các công cụ, hàng dưới là các kết quả về chuyển động Brown. Một mũi tên có nghĩa là “được dùng cho”. Trong các công cụ khác, tính Markov mạnh chỉ cần đến các thời điểm dừng của @sec:ctm-filtrations. Chứng minh trong @sec:ctm-dynkin rằng chuyển động Brown tiến ra vô cùng khi $d \ge 3$ cũng dùng tính Markov mạnh.
 :::
-
-Các ví dụ Go nêu một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Các chương trình vẽ hình dùng bộ sinh của numpy.
 
 ## Mục tiêu
 

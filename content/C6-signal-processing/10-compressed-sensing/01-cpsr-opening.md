@@ -28,7 +28,7 @@ The running vector, its $64$ measurements, the solution of smallest Euclidean no
 
 The $64$ data are a quarter of the length of $x$. If someone told us the $8$ places, then $8$ equations would be enough to find the $8$ values. So we pay with $56$ more equations for not knowing the places.
 
-Nobody chose the matrix with care. This is the main point of the chapter: a random matrix is a good measurement matrix, and one does not have to adapt it to the signal. We need three steps. First we ask which matrices make basis pursuit work (Sections 10.2 to 10.4). Then we allow noise and vectors that are only nearly sparse (Section 10.5). Then we prove that random matrices have the property when $m$ is large enough, and that no matrix has it when $m$ is too small (Sections 10.6 and 10.7).
+Nobody chose the matrix with care. This is the main point of the chapter: a random matrix is a good measurement matrix, and one does not have to adapt it to the signal. We need three steps. First we ask which matrices make basis pursuit work (Sections 10.2 to 10.4). Then we allow noise and vectors that are only nearly sparse (@sec:cpsr-stable). Then we prove that random matrices have the property when $m$ is large enough, and that no matrix has it when $m$ is too small (Sections 10.6 and 10.7).
 
 ::: check chk:cpsr-opening
 1. A $64 \times 256$ matrix has rank $64$. What is the dimension of its null space?

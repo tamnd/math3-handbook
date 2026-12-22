@@ -165,6 +165,8 @@ symbols:
         meaning: the number of automorphisms of a graph H, as a_H
       - scope: A9/08-weyl-group
         meaning: the integer 2(alpha_i, alpha_j)/(alpha_j, alpha_j) of two simple roots, as a_{ij}
+      - scope: C6/07-wavelets
+        meaning: the averages at the scale j, as a_j[k]
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -258,6 +260,8 @@ symbols:
         meaning: the Legendre polynomial of degree l, as P_l
       - scope: N9/11-fourier-fundamental
         meaning: the part of degree m of a polynomial P of degree m, as P_m
+      - scope: C6/07-wavelets
+        meaning: the orthogonal projection on V_j, as P_j
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -1095,6 +1099,8 @@ symbols:
         meaning: a family r = (r_p) of germs of meromorphic functions, one at each point
       - scope: D5/13-list-decoding
         meaning: 'the multiplicity of the interpolation polynomial at the received points'
+      - scope: G7/08-divisors-riemann-roch
+        meaning: a repartition, a family (r_p) of rational functions, one for each point of a curve
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -1355,6 +1361,8 @@ symbols:
         meaning: the linear map that sends an image to its forward differences along the rows and the columns
       - scope: C6/04-filters
         meaning: 'the wanted amplitude of a filter'
+      - scope: G7/08-divisors-riemann-roch
+        meaning: a divisor on a smooth projective curve
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1681,6 +1689,8 @@ symbols:
         meaning: two divisors are linearly equivalent, D - E is the divisor of a function
       - scope: G6/06-riemann-roch
         meaning: two divisors are linearly equivalent
+      - scope: G7/08-divisors-riemann-roch
+        meaning: two divisors on a curve are linearly equivalent, D - E is the divisor of a function
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -1931,6 +1941,8 @@ symbols:
         meaning: the Lie algebra L(C) with the generators e_i, f_i, h_i and the Serre relations of a Cartan matrix C
       - scope: T2/10-dedekind-zeta
         meaning: the Dirichlet L-function of a character chi, as L(s, \chi)
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the Riemann-Roch space L(D) of a divisor D on a curve, the rational functions f with div f + D >= 0, and 0
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -2198,6 +2210,8 @@ symbols:
         meaning: the complex vector space of the holomorphic differentials on a Riemann surface X, as Omega(X)
       - scope: G6/06-riemann-roch
         meaning: the meromorphic differentials with divisor at least D, and 0, for a divisor D, as Omega(D); Omega(X) is the space of the holomorphic differentials
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the linear forms on the repartitions that are 0 on R(D) and on the rational functions, for a divisor D
   - latex: '\Theta(.)'
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
     concept: big-theta-notation
@@ -2265,6 +2279,8 @@ symbols:
         meaning: 'the error evaluator polynomial'
       - scope: C6/05-z-transform
         meaning: 'the frequency in continuous time'
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the union of the spaces Omega(D) of linear forms on the repartitions of a curve
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -2537,6 +2553,8 @@ symbols:
         meaning: the spread of a function f in L^2(R), the standard deviation of the density |f|^2/||f||^2, as \Delta(f)
       - scope: G6/10-fuchsian-groups
         meaning: the triangle group Delta(p, q, r) with the angles pi/p, pi/q, pi/r
+      - scope: C6/06-time-frequency
+        meaning: the spread of a function g in L^2(R), the standard deviation of the density |g|^2/||g||^2, as \Delta(g)
   - latex: 'G[.]'
     meaning: the subgraph of G induced by a set S of vertices, as G[S]
     concept: induced-subgraph
@@ -2576,6 +2594,8 @@ symbols:
         meaning: 'the exponent of a Lévy process, E[exp(iuX_t)] = exp(t psi(u))'
       - scope: C8/11-perturbation-kam
         meaning: the slow angle at a resonance
+      - scope: C6/07-wavelets
+        meaning: the wavelet
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -3035,6 +3055,8 @@ symbols:
         meaning: the map to a projective space given by a basis of L(D), as \varphi_D, and the canonical map \varphi_K, given by a basis of \Omega(X)
       - scope: N9/07-separation-eigenfunctions
         meaning: the eigenfunction for the Dirichlet eigenvalue number k, with norm 1, as \varphi_k
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the map of a curve to a projective space given by a basis of L(D), as \varphi_D
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -3074,6 +3096,10 @@ symbols:
         meaning: 'the length of a time step, or a function of the distance to 0 whose Laplacian is 0 away from 0'
       - scope: P4/13-donsker
         meaning: 'a real functional on C[0, 1]'
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the polynomial of a curve y^2 = h(x)
+      - scope: C6/07-wavelets
+        meaning: the low-pass filter of the scaling function
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -3871,6 +3897,8 @@ symbols:
         meaning: the silhouette of the point x_i in a partition
       - meaning: the syndrome of a word, as s(y) = H y^T
         scope: D5/02-linear-codes
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the defect s(D) = deg D + 1 - l(D) of a divisor D on a curve
   # D11 Olympiad Combinatorics, Chapter 10
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
@@ -4228,6 +4256,8 @@ symbols:
         meaning: the Cartan matrix of a base of a root system, with the pairing of alpha_i and alpha_j in place (i, j)
       - scope: N8/11-uncertainty
         meaning: the creation operator x - (1/(2 pi)) d/dx of the harmonic oscillator
+      - scope: G7/08-divisors-riemann-roch
+        meaning: a smooth projective curve
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -5172,6 +5202,10 @@ symbols:
         meaning: 'the motion after a stopping time at the time t, as W_t'
       - scope: N9/11-fourier-fundamental
         meaning: the wave kernel at the time t, a positive measure on R^n, as W_t
+      - scope: C6/06-time-frequency
+        meaning: the Wigner distribution of f, as W_f(x, \xi)
+      - scope: C6/07-wavelets
+        meaning: the details between V_j and V_{j+1}, as W_j
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -5503,6 +5537,8 @@ symbols:
         meaning: the quasi-Newton approximation B_k to the Hessian matrix at step k
       - scope: G5
         meaning: the group B_n(C) of the boundaries of degree n of a chain complex
+      - scope: C6/07-wavelets
+        meaning: the smallest polynomial for p vanishing moments, as B_p
   - latex: 'B_{.}(.)'
     meaning: the Bernoulli polynomial of degree k, as B_k(x)
     concept: bernoulli-number
@@ -6134,6 +6170,8 @@ symbols:
         meaning: the order m_{ij} of the product of the simple reflections s_i and s_j
       - scope: G6/09-uniformization
         meaning: the hyperbolic metric of the disc or of the half plane, as m_{\mathbb{D}} and m_H
+      - scope: C6/07-wavelets
+        meaning: the transforms of h and g, divided by the root of 2, as m_0 and m_1
   - latex: '\operatorname{Tr}_{.}(.)'
     meaning: the field trace of β, the trace of multiplication by β
     concept: field-trace
@@ -6174,6 +6212,8 @@ symbols:
         meaning: the normalized Hermite function, h_n divided by its L^2 norm, as e_n
       - scope: P4/09-gaussian-processes
         meaning: the k-th eigenfunction of a covariance function
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the ramification index e_p of a morphism of curves at the point p
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -7162,6 +7202,9 @@ symbols:
     meaning: the index of a map f, the order of its cokernel over the order of its kernel
     concept: index-of-map
     volume: A6
+    local:
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the index of speciality i(D) of a divisor D on a curve
   # F5 Computability, Chapter 2
   - latex: '\sqcup'
     meaning: the blank symbol of a tape
@@ -7217,6 +7260,8 @@ symbols:
         meaning: the short-time Fourier transform with the window g, as V_g f(x, \xi)
       - scope: P4/11-brownian-paths
         meaning: the sum of the absolute increments of a path over steps of 2^{-n} up to t, as V_n(t)
+      - scope: C6/06-time-frequency
+        meaning: the short-time Fourier transform with the window g, as V_g f(x, \xi)
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -7287,6 +7332,8 @@ symbols:
         meaning: the mean matrix of a branching process with several types
       - scope: P4/12-continuous-martingales
         meaning: 'a martingale in continuous time, or the process of the maximum of a Brownian motion'
+      - scope: G7/08-divisors-riemann-roch
+        meaning: a finitely generated field of transcendence degree 1 over k
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -7784,6 +7831,8 @@ symbols:
         meaning: a canonical divisor, the divisor of a nonzero meromorphic differential
       - scope: C8/11-perturbation-kam
         meaning: the kick strength of the rotor
+      - scope: G7/08-divisors-riemann-roch
+        meaning: a canonical divisor of a curve
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -8324,6 +8373,10 @@ symbols:
         meaning: the weight enumerator x^8 + 14x^4y^4 + y^8 of the extended Hamming code of length 8
       - scope: N9/05-heat-equation
         meaning: the flat function exp(-1/t^2) for t > 0 and 0 for t <= 0
+      - scope: G7/08-divisors-riemann-roch
+        meaning: a morphism of curves
+      - scope: C6/07-wavelets
+        meaning: the scaling function
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -8741,6 +8794,10 @@ symbols:
         meaning: the fundamental solution 1/(4 pi|x|) of -Delta on R^3
       - scope: P4/13-donsker
         meaning: 'the distribution function of the standard normal law'
+      - scope: C6/06-time-frequency
+        meaning: the analysis map of a frame, from a vector f to its coefficients <phi_n, f>
+      - scope: C6/07-wavelets
+        meaning: the infinite product, the transform of the scaling function
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -9509,6 +9566,8 @@ symbols:
         meaning: the ideal class group of a number field K, the nonzero fractional ideals of O_K modulo the principal ones
       - scope: T2/08-quadratic-fields
         meaning: the ideal class group of a number field K, the nonzero fractional ideals of O_K modulo the principal ones
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the group of the classes of divisors on a smooth projective curve C; Cl^0(C) is the part of degree 0
   - latex: 'l(.)'
     meaning: the dimension l(D) of the Riemann-Roch space L(D)
     concept: riemann-roch-space
@@ -10026,6 +10085,10 @@ symbols:
         meaning: the last zero of a Brownian motion before the time 1
       - scope: P4/13-donsker
         meaning: 'the last zero of a path on [0, 1], as a functional g(x)'
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the genus of a smooth projective curve
+      - scope: C6/07-wavelets
+        meaning: the high-pass filter of the wavelet
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -10171,6 +10234,8 @@ symbols:
     local:
       - scope: C5/07-k-means
         meaning: the Voronoi cell of the centre m_j, the points with no nearer centre
+      - scope: C6/07-wavelets
+        meaning: the space of the scale j
   # D5 Coding Theory, Chapter 7
   - latex: '\operatorname{RS}_q[n, k]'
     meaning: the Reed-Solomon code with n points and dimension k over F_q
@@ -10509,6 +10574,9 @@ symbols:
     meaning: the set of the positive roots of a root system Phi for a base
     concept: positive-root
     volume: A9
+    local:
+      - scope: C6/06-time-frequency
+        meaning: the pseudoinverse of the analysis map of the short-time transform of records
   - latex: '\Phi^-'
     meaning: the set of the negative roots of a root system Phi for a base
     concept: positive-root
@@ -10571,10 +10639,16 @@ symbols:
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
     concept: laurent-tail-divisor
     volume: G6
+    local:
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the repartitions of a curve, the families (r_p) of rational functions, almost all regular at p
   - latex: '\mathcal{R}(.)'
     meaning: the families (r_p) in R of order at least -D(p) at each point p, for a divisor D
     concept: laurent-tail-divisor
     volume: G6
+    local:
+      - scope: G7/08-divisors-riemann-roch
+        meaning: the repartitions in R(D), those whose poles the divisor D allows
   - latex: '\mathcal{T}(.)'
     meaning: the space T(D) of the Laurent tail divisors for a divisor D on a compact Riemann surface
     concept: laurent-tail-divisor
@@ -11431,3 +11505,46 @@ symbols:
     meaning: the completed Dedekind zeta function of a number field K
     concept: dedekind-zeta-function
     volume: T2
+  # G7 Algebraic Varieties, Chapter 8
+  - latex: 'n_{.}(.)'
+    meaning: the coefficient n_p(D) of a point p in a divisor D on a curve
+    concept: divisor-on-curve
+    volume: G7
+  # C6 Signal Processing, Chapter 6
+  - latex: 'g_{x, \xi}'
+    meaning: the window g moved to the time x and the frequency xi
+    concept: short-time-fourier-transform
+    volume: C6
+  - latex: 'g_\sigma'
+    meaning: the Gaussian window with the spread sigma and the norm 1
+    concept: short-time-fourier-transform
+    volume: C6
+  - latex: '\tilde\varphi_{.}'
+    meaning: the vectors of the dual frame
+    concept: dual-frame
+    volume: C6
+  - latex: 'f_+'
+    meaning: the analytic signal f + iHf of a real function f
+    concept: analytic-signal
+    volume: C6
+  - latex: '\nu_f(.)'
+    meaning: the instantaneous frequency of f, as \nu_f(t)
+    concept: instantaneous-frequency
+    volume: C6
+  # C6 Signal Processing, Chapter 7
+  - latex: 'f_{j, k}'
+    meaning: the function f at the scale j, moved by k, as 2^{j/2} f(2^j x - k)
+    concept: multiresolution-analysis
+    volume: C6
+  - latex: 'd_j[k]'
+    meaning: the details at the scale j
+    concept: fast-wavelet-transform
+    volume: C6
+  - latex: '\tilde h'
+    meaning: the low-pass filter of the analysis in a pair of biorthogonal filters
+    concept: biorthogonal-wavelet
+    volume: C6
+  - latex: '\tilde\psi'
+    meaning: the wavelet of the analysis in a biorthogonal pair
+    concept: biorthogonal-wavelet
+    volume: C6

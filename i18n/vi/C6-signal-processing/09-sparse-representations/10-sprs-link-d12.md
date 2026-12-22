@@ -1,12 +1,12 @@
 ---
 title: "Các bài toán NP-khó"
 source: content/C6-signal-processing/09-sparse-representations/10-sprs-link-d12.md
-source_hash: "95455063"
+source_hash: "544ecf27"
 translator: agent
 reviewed_by: ""
 ---
 
-Ta diễn đạt lại Mục 9.6 bằng ngôn ngữ của D12.
+Ta diễn đạt lại @sec:sprs-hardness bằng ngôn ngữ của D12.
 
 ## Nghiệm thưa và tính NP-khó {#sec:sprs-d12-link link=D12}
 

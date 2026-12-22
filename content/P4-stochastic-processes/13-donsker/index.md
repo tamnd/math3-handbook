@@ -10,8 +10,6 @@ Walks with $n = 10$, $100$ and $10^4$ steps, drawn on the time interval $[0, 1]$
 
 We prove this milestone of the volume in two ways. The first proof uses compactness in the space of continuous paths. The second one finds the walk inside a Brownian path. Then we use the theorem to find limit laws, and we use the embedding to prove the law of the iterated logarithm.
 
-The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy.
-
 ## Goals
 
 After this chapter you can:

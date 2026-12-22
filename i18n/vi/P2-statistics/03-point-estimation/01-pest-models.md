@@ -1,7 +1,7 @@
 ---
 title: Mô hình thống kê
 source: content/P2-statistics/03-point-estimation/01-pest-models.md
-source_hash: "842d59d6"
+source_hash: "e7b1ea31"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Bài toán con cá có hình dạng của mọi bài toán trong cuốn sách n�
 
 ::: definition def:pest-model (Mô hình thống kê)
 Cho $X$ là một đối tượng ngẫu nhiên nhận giá trị trong một tập $\mathcal{X}$, gọi là không gian mẫu. Một **mô hình thống kê** cho $X$ là một họ $\{P_\theta : \theta \in \Theta\}$ các phân phối trên $\mathcal{X}$. Chỉ số $\theta$ là tham số, và tập $\Theta$ là không gian tham số. Mô hình là tham số khi $\Theta$ là một tập con của $\mathbb{R}^k$ với một $k$ nào đó. Ta giả định rằng $X$ có phân phối $P_\theta$ với một giá trị của $\theta$, gọi là giá trị thật, mà ta không biết.
+:::
+
+::: lean def:pest-model
 :::
 
 Ta viết $P_\theta(X \in B)$ cho một xác suất, và $E_\theta$ và $\operatorname{Var}_\theta$ cho kỳ vọng và phương sai, khi $X$ có phân phối $P_\theta$. Chỉ số dưới nhắc ta rằng mỗi số này là một hàm của $\theta$.
@@ -49,6 +52,9 @@ Một mô hình có thể có hai giá trị tham số với cùng một phân p
 
 ::: definition def:pest-identifiable (Mô hình khả định)
 Một mô hình $\{P_\theta : \theta \in \Theta\}$ là một **mô hình khả định** khi ánh xạ $\theta \mapsto P_\theta$ là đơn ánh: nếu $\theta \ne \theta'$ thì $P_\theta \ne P_{\theta'}$, nên có một biến cố $B$ với $P_\theta(X \in B) \ne P_{\theta'}(X \in B)$.
+:::
+
+::: lean def:pest-identifiable
 :::
 
 Sáu mô hình của @ex:pest-models-list đều khả định. Với mô hình chuẩn, phân phối $\mathcal{N}(\mu, \sigma^2)$ có kỳ vọng $\mu$ và phương sai $\sigma^2$, nên hai cặp khác nhau cho hai phân phối với các mômen khác nhau. Với mô hình bắt thả, kỳ vọng $\frac{nM}{N}$ của $K$ thay đổi theo $N$.
