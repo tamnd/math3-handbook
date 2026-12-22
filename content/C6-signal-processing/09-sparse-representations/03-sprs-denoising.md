@@ -4,7 +4,7 @@ title: Removing noise by a threshold
 
 A smoothing filter removes noise, but it also blurs the jumps. We now use a basis in which the signal has few large coefficients. The noise spreads over all coefficients evenly.
 
-Let $y = f + \sigma z$, where $f \in \mathbb{R}^N$ is the signal, $\sigma > 0$ and $z_1, \dots, z_N$ are independent standard normal variables. This is white noise in the sense of Section 1.7. Let $g_1, \dots, g_N$ be an orthonormal basis of $\mathbb{R}^N$, and let $\theta_i = \langle g_i, f \rangle$. The coefficients of $y$ are $c_i = \theta_i + \sigma w_i$ with $w_i = \langle g_i, z \rangle$. Each $w_i$ is a sum of independent normal variables with the variance $\sum_n g_i(n)^2 = 1$, so it is standard normal too (@ex:jd-normal-sum).
+Let $y = f + \sigma z$, where $f \in \mathbb{R}^N$ is the signal, $\sigma > 0$ and $z_1, \dots, z_N$ are independent standard normal variables. This is white noise (@def:ltis-white-noise). Let $g_1, \dots, g_N$ be an orthonormal basis of $\mathbb{R}^N$, and let $\theta_i = \langle g_i, f \rangle$. The coefficients of $y$ are $c_i = \theta_i + \sigma w_i$ with $w_i = \langle g_i, z \rangle$. Each $w_i$ is a sum of independent normal variables with the variance $\sum_n g_i(n)^2 = 1$, so it is standard normal too (@ex:jd-normal-sum).
 
 If we know a level that the noise seldom exceeds, we can set to $0$ what lies below it.
 
@@ -46,7 +46,7 @@ For example, let $N = 1024$, $\sigma = 1$, and let $20$ coefficients be $8$ and 
 
 ## The program
 
-In practice $\sigma$ is unknown. The finest level holds half of the coefficients, and for a signal with few jumps nearly all of them are almost pure noise. For a normal variable with standard deviation $\sigma$ the median of the size is $0.6745\,\sigma$. So the [[median]] of the sizes on this level, divided by $0.6745$, is an estimate of $\sigma$.
+In practice $\sigma$ is unknown. The finest level holds half of the coefficients, and for a signal with few jumps nearly all of them are almost pure noise. For a normal variable with mean $0$ and standard deviation $\sigma$ the median of the size is $0.6745\,\sigma$. So the [[median]] of the sizes on this level, divided by $0.6745$, is an estimate of $\sigma$.
 
 ::: algorithm alg:sprs-denoise (Wavelet thresholding with an estimated level)
 `Haar` returns the coefficients in the Haar basis of $\mathbb{R}^n$ for a power $n$ of $2$. First comes the coefficient of the constant vector, which is not changed, and the finest level fills the second half.

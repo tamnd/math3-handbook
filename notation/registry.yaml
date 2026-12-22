@@ -1327,6 +1327,8 @@ symbols:
         meaning: the annihilation operator x + (1/(2 pi)) d/dx of the harmonic oscillator
       - scope: D5/13-list-decoding
         meaning: 'the bound for the weighted degree of the interpolation polynomial'
+      - scope: C6/08-image-processing
+        meaning: the linear map that sends an image to its forward differences along the rows and the columns
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -2146,6 +2148,8 @@ symbols:
         meaning: the hybrids H_0, ..., H_k of a hybrid argument
       - scope: D5/08-berlekamp-welch
         meaning: 'the Hankel matrix of the syndromes S_1, ..., S_{2 nu - 1}'
+      - scope: C6/10-compressed-sensing
+        meaning: the n by n matrix of the numbers y_{i+j} in Prony's method, as H_n
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -3162,6 +3166,8 @@ symbols:
         meaning: the heat kernel on the circle H_t(theta), the sum over n of e^{-n^2 t} e^{in theta}
       - scope: A7/09-hilbert-samuel
         meaning: the Hilbert function of a graded module M, the length of the piece of degree n
+      - scope: C6/10-compressed-sensing
+        meaning: the vector that keeps the k entries of u of largest size, as H_k(u)
   - latex: '\partial^{.}'
     meaning: the partial derivative of the multi-index alpha
     concept: multi-index
@@ -4223,6 +4229,8 @@ symbols:
         scope: T4/11-congruent-numbers
       - scope: G6/07-abel-jacobi
         meaning: the Abel-Jacobi map, and its extension to divisors
+      - scope: N9/10-conservation-laws
+        meaning: the function whose minimum over y gives the solution at (x, t)
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -5206,6 +5214,8 @@ symbols:
         meaning: the expected complete-data log-likelihood Q(theta | theta') of the E step of EM
       - scope: C6/02-sampling
         meaning: the uniform quantizer, the nearest multiple of the step Δ to x
+      - scope: N9/10-conservation-laws
+        meaning: the flux of the entropy of Kruzkov with the constant k
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -5232,6 +5242,8 @@ symbols:
         meaning: the objective of alternating least squares in the factors
       - scope: C5/04-ridge-lasso
         meaning: the objective of the lasso, F(b) = ||y - X b||^2/(2n) + lambda ||b||_1
+      - scope: N9/10-conservation-laws
+        meaning: the flux between two cells with the values a and b
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -5693,6 +5705,8 @@ symbols:
         meaning: the Fourier transform of f in L^1(R) or in L^2(R), as \hat f(\xi), and in Section 11.6 the discrete transform on Z/NZ, as \hat f(k)
       - scope: N8/12-applications-to-differential-equations
         meaning: the Fourier transform of a function or of a tempered distribution f on R^n
+      - scope: C6/08-image-processing
+        meaning: the Fourier transform of a function on the plane, as \hat f(\xi), and in Section 8.5 the discrete Fourier transform of an image, as \hat f[k, l]
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -5899,6 +5913,8 @@ symbols:
         meaning: the number that measures how singular a plane curve is at a point q, as \delta_q
       - scope: D5/12-expander-codes
         meaning: the relative distance of the inner code, as delta_0
+      - scope: C6/10-compressed-sensing
+        meaning: the restricted isometry constant of order k of a matrix, as \delta_k
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -8651,6 +8667,8 @@ symbols:
         meaning: the number of renewals up to t
       - scope: P4/12-continuous-martingales
         meaning: "the martingale of Dynkin's formula, or the count of a Poisson process"
+      - scope: N9/10-conservation-laws
+        meaning: the countable set of points x with more than one minimum point at the time t
   # P3 Probability Theory, Chapter 13
   - latex: '\mathbb{W}'
     meaning: the Wiener measure on the space of continuous paths
@@ -9913,6 +9931,8 @@ symbols:
         meaning: a value of the map F = (F_1, ..., F_n) of the integrals
       - scope: P4/08-branching-processes
         meaning: the generating function of the number of children
+      - scope: N9/10-conservation-laws
+        meaning: the flux of a conservation law, a function of the value u
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -10520,6 +10540,8 @@ symbols:
     local:
       - scope: N9/06-wave-equation
         meaning: the value that a scheme computes at the grid point x = j delta and the time k tau
+      - scope: N9/10-conservation-laws
+        meaning: the computed mean over the cell number j at the time k tau
   - latex: 'R_0'
     meaning: the mean number of births to one newborn over its life
     volume: N9
@@ -11068,3 +11090,70 @@ symbols:
     meaning: the Hasse derivative of a polynomial Q(x, y), as Q^{[u,v]}
     concept: hasse-derivative
     volume: D5
+  # C6 Signal Processing, Chapter 8
+  - latex: 'G_s'
+    meaning: 'the Gaussian of width s in the plane with the integral 1, exp(-|x|^2/(2 s^2))/(2 pi s^2)'
+    concept: gaussian-filter
+    volume: C6
+  - latex: '\nabla f[i,j]'
+    meaning: 'the gradient of an image at a pixel, the pair of the central differences along the row and the column'
+    concept: edge-detection
+    volume: C6
+  - latex: 'S_f'
+    meaning: 'the power spectrum of a random image f, the discrete Fourier transform of its covariance'
+    concept: deconvolution
+    volume: C6
+  - latex: '\operatorname{TV}(.)'
+    meaning: 'the discrete total variation of an image, the sum of the lengths of its difference vectors'
+    concept: discrete-total-variation
+    volume: C6
+  - latex: 'c_k'
+    meaning: 'the k-th vector of the discrete cosine transform of type II'
+    concept: dct-type-two
+    volume: C6
+    local:
+      - scope: C3/11-gmres
+        meaning: the cosine of the Givens rotation G_k
+  - latex: 'Rf'
+    meaning: 'the Radon transform of a function on the plane, its integrals over all lines, as Rf(\varphi, s)'
+    concept: radon-transform
+    volume: C6
+  - latex: '\theta^\perp'
+    meaning: 'the direction (-sin phi, cos phi) of the lines at the angle phi of the Radon transform'
+    concept: radon-transform
+    volume: C6
+  # C6 Signal Processing, Chapter 10
+  - latex: 'h_S'
+    meaning: the vector that agrees with h on the index set S and is 0 elsewhere
+    volume: C6
+  - latex: 'S^c'
+    meaning: the set of the indices that are not in S
+    volume: C6
+  - latex: 'C_0'
+    meaning: the constant of the inexact sparsity in the bound for stable recovery
+    concept: restricted-isometry-constant
+    volume: C6
+  - latex: 'C_1'
+    meaning: the constant of the data error in the bound for stable recovery
+    concept: restricted-isometry-constant
+    volume: C6
+  - latex: '\lVert w \rVert_A'
+    meaning: the smallest 1-norm of a vector z with Az = w
+    volume: C6
+  # N9 Partial Differential Equations, Chapter 10
+  - latex: 'u_-'
+    meaning: the limit of u from the left at a jump
+    concept: rankine-hugoniot-condition
+    volume: N9
+  - latex: 'u_+'
+    meaning: the limit of u from the right at a jump
+    concept: rankine-hugoniot-condition
+    volume: N9
+  - latex: '[q]'
+    meaning: the jump of q across a curve, the right limit minus the left limit
+    concept: rankine-hugoniot-condition
+    volume: N9
+  - latex: 'u^\varepsilon'
+    meaning: the solution with the viscosity ε
+    concept: cole-hopf-transformation
+    volume: N9
