@@ -96,7 +96,7 @@ func level(n int, s float64) float64 {
 // both rates and the change time, for sorted points x inside (a, b). With k
 // points before C the profile is convex in C, so only the ends of the gaps
 // between points can be best. At C = x[i] the point x[i] counts after the
-// change or, for C just past x[i], before it. The gain is convex in k too, so
+// change or, for C right after x[i], before it. The gain is convex in k too, so
 // a split of two points at one time is never the only best one.
 func FitTwoLevel(x []float64, a, b float64) TwoLevel {
 	n := len(x)
