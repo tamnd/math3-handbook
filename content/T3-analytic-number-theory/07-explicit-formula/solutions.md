@@ -224,7 +224,7 @@ The function `PsiFromZeros` in `examples/T3/explicit/psi.go` computes the sum, a
 go test -count=1 -timeout 30m -v -run TestExerciseCompute ./T3/explicit -args -long
 ```
 
-The largest error is $4.945$, at $x = 823.1$. This point is $0.1$ to the right of the prime $823$, and $\frac12 \log 823 = 3.36$ is already half of the jump. At a distance of at least $\frac12$ from all prime powers the largest error is $4.017$, at $x = 823.5$. There $\frac xT = 1.52$. So the sharpness $\frac xT$ is larger than $\frac12$, and the sum with $300$ pairs still sees the jump at $823$ as a slope. For small $x$, where $\frac xT$ is much smaller than $\frac12$, the errors at this distance are small.
+The largest error is $4.945$, at $x = 823.1$. This point is $0.1$ to the right of the prime $823$, and $\frac12 \log 823 = 3.36$ is already half of the jump. At a distance of at least $\frac12$ from all prime powers the largest error is $4.017$, at $x = 823.5$. There $\frac xT = 1.52$. So the sharpness $\frac xT$ is larger than $\frac12$, and the sum with $300$ pairs still sees the jump at $823$ as a slope. For $x \le 100$, where $\frac xT < 0.19$, the largest error at this distance is $0.486$.
 :::
 
 ::: solution exr:anxf-lean
