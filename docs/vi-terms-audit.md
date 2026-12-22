@@ -2350,6 +2350,20 @@ A9 Chapter 4 (the Killing form and Cartan's criteria) chose these words. The reg
 | conjugation; automorphism | phép liên hợp; tự đẳng cấu |
 | companion matrix; algebraically independent | ma trận đồng hành; độc lập đại số |
 
+A9 Chapter 5 (semisimple algebras and Weyl's theorem) chose these words. The registry gives phân tích Jordan trừu tượng, phần tử nửa đơn của đại số Lie, phần tử Casimir and định lý Weyl về tính hoàn toàn khả quy.
+
+| English | Vietnamese |
+|---|---|
+| semisimple part; nilpotent part | phần nửa đơn; phần lũy linh |
+| faithful module; trivial module | môđun trung thành; môđun tầm thường |
+| submodule of codimension one | môđun con có đối chiều một |
+| invariant complement; projection | phần bù bất biến; phép chiếu |
+| Whitehead's first / second lemma | bổ đề thứ nhất / thứ hai của Whitehead |
+| Levi's theorem; Ado's theorem | định lý Levi; định lý Ado |
+| averaging over a group | lấy trung bình trên một nhóm |
+| unitary trick; simply connected | thủ thuật unita; đơn liên |
+| hermitian inner product; skew-hermitian | tích trong Hermite; phản Hermite |
+
 ### 5.14 Classical mechanics (C8)
 
 The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$, C8 Chapter 2) stays as it is, because "hàm Lagrange" is the Lagrange function of N2. "Tác động" is the action of a group, and "tác dụng" is the action integral.
