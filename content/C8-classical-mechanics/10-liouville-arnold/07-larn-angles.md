@@ -9,7 +9,7 @@ We have angles on each torus and actions across the tori. We shift the angles on
 ::: theorem thm:larn-action-angle (Action-angle variables)
 Let $F_1, \dots, F_n$ be integrals in involution of $H$ on $(N, \omega)$, and let $\mathcal{T}$ be a compact regular component of $M_{f^0}$. There are an open set $W \supseteq \mathcal{T}$, an open set $D \subseteq \mathbb{R}^n$ and a diffeomorphism $(\varphi, I) \colon W \to T^n \times D$ such that
 $$ \omega = \sum_{j = 1}^nd\varphi_j \wedge dI_j , $$ {#eq:larn-canonical}
-$I$ is a function of $F$, and $H$ is a function $E(I)$ of $I$. In these coordinates Hamilton's equations are
+$I$ is a function of $F$, and $H$ is a function $E(I)$ of $I$. If $\omega = -d\lambda$ on $N$, one can take for $I_j$ the actions @eq:larn-action-integral. In these coordinates Hamilton's equations are
 $$ I_j' = 0 , \qquad \varphi_j' = \nu_j(I) = \frac{\partial E}{\partial I_j}(I) , $$ {#eq:larn-equations}
 with the solutions $I = \text{const}$, $\varphi(t) = \varphi(0) + t\nu(I)$.
 :::
@@ -45,7 +45,7 @@ By @ex:cano-polar and the canonical map $(q, p) \mapsto (q/\sqrt\nu, \sqrt\nu\,p
 
 ## A generating function
 
-Classical books find the angles from a function $S$. This is the method of Chapter 9.
+Classical books find the angles from a function $S$. This is the method of Chapter 9 (@def:hjac-generating-function and @prop:hjac-separation).
 
 ::: proposition prop:larn-generating (The angles from $S$)
 Let $N = T^*Q$, and let $x \in W$ be a point near which $(q, I) = (q^1, \dots, q^n, I_1, \dots, I_n)$ are coordinates of $N$. Near $x$ there is a smooth function $S(q, I)$ with
@@ -60,7 +60,7 @@ Near $x$ the angles have smooth values in $\mathbb{R}$. By @eq:larn-canonical, $
 Along the whole curve $\gamma_j$ the function $S$ grows by $2\pi I_j$, by @eq:larn-action-integral. So $S$ has many values on the torus. Its derivatives $\varphi_j$ grow by $2\pi$, as they should.
 
 ::: pitfall pit:larn-folds (The positions are not coordinates on the whole torus)
-A torus has folds over $Q$: the points where the projection to $Q$ is not a local diffeomorphism. For $n = 1$ they are the turning points. There $q$ is not a coordinate on the torus, and $\partial S/\partial q$ jumps between two branches. So a proof of @thm:larn-action-angle that uses only $S$ has a gap at the folds. The proof above does not use $q$.
+A torus has folds over $Q$: the points where the projection to $Q$ is not a local diffeomorphism. For $n = 1$ they are the turning points. There $q$ is not a coordinate on the torus. The function $S(q)$ has two branches that meet there, and $\partial^2S/\partial q^2$ is not bounded. So a proof of @thm:larn-action-angle that uses only $S$ has a gap at the folds. The proof above does not use $q$.
 :::
 
 ## The period of one degree of freedom
@@ -70,7 +70,7 @@ Let $n = 1$, and let the regular component of $H = E$ be a closed curve for each
 $$ T(E) = 2\pi\,\frac{dI}{dE}(E) . $$ {#eq:larn-period}
 :::
 
-You prove this in @exr:larn-period. In particular $dI/dE > 0$ here, so $E(I)$ has the derivative $\nu = 2\pi/T \ne 0$. For the oscillator $I = E/\nu$ gives $T = 2\pi/\nu$. The same relation holds for the area: $T$ is the rate at which the enclosed area grows with the energy.
+You prove this in @exr:larn-period. In particular $dI/dE > 0$ here, so $E(I)$ has the derivative $\nu = 2\pi/T \ne 0$. For the oscillator $I = E/\nu$ gives $T = 2\pi/\nu$. For curves around a minimum of $H$ the same relation holds for the area: $T$ is the rate at which the enclosed area grows with the energy.
 
 @fig:larn-action-angle shows the action-angle variables of the pendulum. Lines of constant $\varphi$ divide each period into equal times.
 
@@ -91,6 +91,15 @@ For $H = p^2/(2m) + U(q)$ with turning points $a < b$ the action is $\frac1\pi\i
 :::
 
 ```go file=examples/C8/actionangle/actionangle.go region=action
+c, d := (a+b)/2, (b-a)/2
+sum := 0.0
+for j := 0; j < n; j++ {
+    s := (float64(j) + 0.5) * math.Pi / float64(n)
+    q := c - d*math.Cos(s)
+    p := math.Sqrt(math.Max(0, 2*m*(e-u(q))))
+    sum += p * d * math.Sin(s)
+}
+return sum / float64(n)
 ```
 
 The integrand in $s$ extends to a smooth function of period $2\pi$. This is why the midpoint rule is so good here. The maximum with $0$ protects against a negative number from rounding errors in $a$ and $b$. If $U'(a) = 0$, as on a separatrix, the turning point is not reached in finite time. The integral still exists, but the rule converges more slowly.
@@ -102,6 +111,7 @@ The integrand in $s$ extends to a smooth function of period $2\pi$. This is why 
 :::
 
 ```go file=examples/C8/actionangle/actionangle.go region=frequency
+return 2 * math.Pi * (action(e+h) - action(e-h)) / (2 * h)
 ```
 
 The error is about $\frac{2\pi}6h^2I'''(E)$, plus rounding errors of the size $10^{-16}/h$. For a period we need no motion and no clock, only two areas. Near a separatrix $I'''$ is large, and $h$ must be small against the distance from it.

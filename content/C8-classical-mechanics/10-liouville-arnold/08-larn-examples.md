@@ -34,6 +34,13 @@ The integral $K$ is computed with two means. For $0 < b_0 \le a_0$ let $a_{j + 1
 :::
 
 ```go file=examples/C8/actionangle/actionangle.go region=agm
+a, b := 1.0, math.Sqrt((1-x)*(1+x))
+n := 0
+for a-b > 1e-15*a && n < 60 {
+    a, b = (a+b)/2, math.Sqrt(a*b)
+    n++
+}
+return math.Pi / (2 * a), n
 ```
 
 The new difference is $\frac12(\sqrt a - \sqrt b)^2 \le (a - b)^2/(8b)$. So the number of correct digits about doubles in each step. For $\kappa = 1$ the start is $b = 0$, and $a$ would go to $0$. The integral diverges there.
@@ -108,7 +115,7 @@ The set of the pairs $(E, M)$ is connected, so $I_r = \sqrt m\,k\,(-2E)^{-1/2} -
 
 For the running orbit $m = k = 1$, $E = -0.28$ and $M = 1.2$. So $I_r + I_\theta = 1/\sqrt{0.56} = 1.336306$ and $I_r = 0.136306$. The frequency is $0.56^{3/2} = 0.419066$, which is $2\pi/14.993321$.
 
-In space there is a third action. With spherical coordinates the actions are $I_r$, $I_\vartheta = M - \lvert M_3\rvert$ and $I_\varphi = M_3$, and the energy depends only on $I_r + I_\vartheta + \lvert I_\varphi\rvert$ [@goldsteinpoolesafko2002, Chapter 10]. So for $M_3 > 0$ all three frequencies are equal. In other angles most of them are $0$. The Delaunay variables of Chapter 9 have the actions $\Lambda = I_r + I_\vartheta + \lvert I_\varphi\rvert$, $M$ and $M_3$. In them the energy is $-mk^2/(2\Lambda^2)$, and the frequency vector is $(2\pi/T, 0, 0)$. Both descriptions are right. They differ by a matrix in $GL(3, \mathbb{Z})$, as in claim 3 of @thm:larn-liouville-arnold. In the plane the change is $(\varphi_r, \varphi_\theta) \mapsto (\varphi_r, \varphi_\theta - \varphi_r)$, with the actions $(I_r + I_\theta, I_\theta)$.
+In space there is a third action. With spherical coordinates the actions are $I_r$, $I_\vartheta = M - \lvert M_3\rvert$ and $I_\varphi = M_3$, and the energy depends only on $I_r + I_\vartheta + \lvert I_\varphi\rvert$ [@goldsteinpoolesafko2002, Chapter 10]. So for $M_3 > 0$ all three frequencies are equal. In other angles most of them are $0$. The Delaunay variables of @def:hjac-delaunay have the actions $\Lambda = I_r + I_\vartheta + \lvert I_\varphi\rvert$, $M$ and $M_3$. In them the energy is $-mk^2/(2\Lambda^2)$, and the frequency vector is $(2\pi/T, 0, 0)$. Both descriptions are right. They differ by a matrix in $\mathrm{GL}_3(\mathbb{Z})$, as in claim 3 of @thm:larn-liouville-arnold. In the plane the change is $(\varphi_r, \varphi_\theta) \mapsto (\varphi_r, \varphi_\theta - \varphi_r)$, with the actions $(I_r + I_\theta, I_\theta)$.
 
 There is a reason for this degeneracy. The Kepler problem has more integrals than $n$, for example the Runge-Lenz vector (@def:nwtn-runge-lenz), so its orbits lie on sets smaller than the tori.
 

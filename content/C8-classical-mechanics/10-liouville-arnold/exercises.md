@@ -65,7 +65,7 @@ Show that the Lagrange top is a Liouville integrable system. Use Euler angles wh
 :::
 
 ::: exercise exr:larn-delaunay {level=3}
-Chapter 9 shows that on an open set of states of the Kepler problem there are coordinates $(\ell, g, h, \Lambda, M, M_3)$ with angles $\ell, g, h$ modulo $2\pi$, with $\omega = d\ell \wedge d\Lambda + dg \wedge dM + dh \wedge dM_3$ and $H = -mk^2/(2\Lambda^2)$. The values of $(\Lambda, M, M_3)$ fill the set $\lvert M_3\rvert < M < \Lambda$. Show that they are action-angle variables. Find the frequency map, all resonances $z$, and the smallest closed sets on the tori that contain an orbit. Show that $\Lambda$, $M$ and $M_3$ are the integrals $\frac1{2\pi}\oint\lambda$, up to constants.
+By @prop:hjac-delaunay, on an open set of states of the Kepler problem there are coordinates $(\ell, g, h, \Lambda, M, M_3)$ with angles $\ell, g, h$ modulo $2\pi$, with $\omega = d\ell \wedge d\Lambda + dg \wedge dM + dh \wedge dM_3$ and $H = -mk^2/(2\Lambda^2)$. The values of $(\Lambda, M, M_3)$ fill the set $\lvert M_3\rvert < M < \Lambda$. Show that they are action-angle variables. Find the frequency map, all resonances $z$, and the smallest closed sets on the tori that contain an orbit. Show that $\Lambda$, $M$ and $M_3$ are the integrals $\frac1{2\pi}\oint\lambda$, up to constants.
 :::
 
 ::: exercise exr:larn-liouville-note {level=4 source=liouville1855}

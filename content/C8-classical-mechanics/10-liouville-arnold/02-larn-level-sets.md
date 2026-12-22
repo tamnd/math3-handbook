@@ -29,7 +29,7 @@ Let $H = \frac12p^2 - \cos q$ on the cylinder $T^*S^1$. For $-1 < E < 1$ the lev
 For two oscillators with $\nu_1 = \nu_2 = 1$ the set $M_f$ is the product of the two circles $p_i^2 + (q^i)^2 = 2f_i$. This is a torus in $\mathbb{R}^4$, inside a sphere. @fig:larn-level-set shows it after a projection to $\mathbb{R}^3$.
 
 ::: figure fig:larn-level-set {fig=c8-larn-level-set width=0.95}
-The level set $F_1 = \frac14$, $F_2 = \frac14$ of two oscillators, seen in $\mathbb{R}^3$ by the stereographic projection of the unit sphere of $\mathbb{R}^4$. (a) The torus with the two closed orbits of $F_1$ and $F_2$ through one point. (b) One motion for the frequencies $1$ and $2$. It closes on the torus.
+The level set $F_1 = \frac14$, $F_2 = \frac14$ of two oscillators, seen in $\mathbb{R}^3$ by the stereographic projection of the unit sphere of $\mathbb{R}^4$. (a) The torus with the two closed orbits of $F_1$ and $F_2$ through one point. (b) One motion of $H = F_1 + 2F_2$, with the frequencies $1$ and $2$. It closes on the torus.
 :::
 
 ## Commuting fields

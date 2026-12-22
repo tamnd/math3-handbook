@@ -80,7 +80,7 @@ $$ \frac1{2\pi}v_j^i = (\Psi^*\omega)(\partial_{\varphi_j}, \partial_{f_i}) = -d
 Take the mean over $\varphi_j$ from $0$ to $2\pi$. The last term gives $0$, as $c_i$ is periodic, and the mean of $b_j$ is $I_j$. This proves @eq:larn-action-derivative. The vectors $v_j$ are independent, so the determinant is not $0$. Finally, the Hamiltonian field of $I_j \circ F$ is $\sum_i\frac{\partial I_j}{\partial f_i}X_{F_i} = \frac1{2\pi}\sum_iv_j^iX_{F_i}$, which is $\partial_{\varphi_j}$.
 :::
 
-Among all functions of the integrals, the actions are those whose flows have the period $2\pi$. This explains the factor $\frac1{2\pi}$ in the definition.
+Among all functions of the integrals, the actions for all choices of the angles are, up to constants, exactly those whose flows have the least period $2\pi$ on each orbit. This explains the factor $\frac1{2\pi}$ in the definition.
 
 ::: pitfall pit:larn-primitive (The primitive matters)
 If $\lambda$ is replaced by $\lambda + \beta$ with a closed form $\beta$, then $I_j$ changes by $\frac1{2\pi}\oint_{\gamma_j}\beta$. This is a constant on $B$, since the curves $\gamma_j(f)$ are homotopic (@thm:drc-homotopy-invariance). It can be different from $0$: for the cylinder $T^*S^1$ and $\beta = d\varphi$ it is $1$. So actions are fixed up to constants and $\mathrm{GL}_n(\mathbb{Z})$. On a general $N$, where $\omega$ is only closed, the next section finds a primitive near $\mathcal{T}$.

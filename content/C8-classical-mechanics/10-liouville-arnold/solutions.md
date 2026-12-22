@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:larn-examples
 1. The actions are $p_1, p_2$, and $E = \frac12(I_1^2 + I_2^2)$. So $\nu(I) = I$, and the determinant is $1$. The system is nondegenerate. The tori with $z_1p_1 + z_2p_2 = 0$ for some integers, not both $0$, are resonant.
-2. For a circular orbit $dH$ and $dM$ are dependent, by @ex:larn-central. The level component is a circle and not a torus of dimension 2.
+2. For a circular orbit $dH$ and $dM$ are dependent, by @ex:larn-central. For a stable circular orbit the level component is a circle and not a torus of dimension 2.
 3. The orbits are ellipses about the center. In one turn of $\theta$ the distance has two minima. So the growth of $\theta$ in one radial period is $\pi$, and $\nu_\theta/\nu_r = \frac12$.
 :::
 
@@ -162,6 +162,8 @@ Then $d\varphi \wedge dI = \bigl( \frac{2\pi}T\,dt + (\dots)\,dE \bigr) \wedge \
 :::
 
 ::: solution exr:larn-top
+Here $I_1$ and $I_3$ are the principal moments of @def:rigb-heavy-top, not actions.
+
 For $0 < \theta < \pi$ the Euler angles $(\varphi, \theta, \psi)$ are coordinates of $SO(3)$, and $p_\varphi = M_z$, $p_\psi = M_3$ by @eq:rigb-top-integrals. By @eq:rigb-top-energy
 $$ H = \frac{p_\theta^2}{2I_1} + \frac{(p_\varphi - p_\psi\cos\theta)^2}{2I_1\sin^2\theta} + mgl\cos\theta + \frac{p_\psi^2}{2I_3} . $$
 Neither $\varphi$ nor $\psi$ occurs in $H$. So $\{p_\varphi, H\} = \{p_\psi, H\} = \{p_\varphi, p_\psi\} = 0$ there. The functions $H$, $M_3$ and $M_z$ are smooth on all of $T^*SO(3)$, and so are their brackets. The set with $0 < \theta < \pi$ is dense, so the brackets vanish everywhere by continuity.
@@ -198,7 +200,7 @@ Differentiate $H(q, w(q, a)) = E(a)$ with respect to $a_j$. This gives $\sum_i\f
 
 Fix $x$ and vary $x' \in T_x\mathcal{E}$. If $dH$ and $dJ$ are dependent at $(x, x')$, then the derivatives of the two quadratic forms $\lvert x'\rvert^2$ and $\langle Bx', x'\rangle$ on the plane $T_x\mathcal{E}$ are dependent at $x'$. If $B$ restricted to this plane is not a multiple of the metric, then this happens only for $x'$ on the two principal axes. These are two lines in the plane.
 
-Suppose that it is a multiple, $\langle By, y\rangle = c\lvert y\rvert^2$ for $y \perp Bx$. Then the form $\langle(B - c)y, y\rangle$ on $\mathbb{R}^3$ vanishes on a plane. So it is a product of two linear forms. A product of two linear forms has a kernel, and it has not two eigenvalues of the same sign. So $c$ is the middle eigenvalue $1/a_2$. The form $(\frac1{a_1} - c)y_1^2 - (c - \frac1{a_3})y_3^2$ vanishes on exactly two planes. So $Bx$ has one of two directions up to the sign, and there are four such points $x$.
+Suppose that it is a multiple, $\langle By, y\rangle = c\lvert y\rvert^2$ for $y \perp Bx$. Then the form $\langle(B - c)y, y\rangle$ on $\mathbb{R}^3$ vanishes on a plane. So it is a product of two linear forms. The matrix of such a product is singular, and it does not have two positive or two negative eigenvalues. So $c$ is the middle eigenvalue $1/a_2$. The form $(\frac1{a_1} - c)y_1^2 - (c - \frac1{a_3})y_3^2$ vanishes on exactly two planes. So $Bx$ has one of two directions up to the sign, and there are four such points $x$.
 
 So the dependent points lie over these four points or on two lines in each other tangent plane. This set has measure zero by Fubini's theorem. The system is integrable. The level sets with $H = E > 0$ are compact, since $\mathcal{E}$ is compact and $\lvert x'\rvert$ is fixed. So each regular component is a torus $T^2$, and the geodesic flow on it is quasi-periodic.
 :::

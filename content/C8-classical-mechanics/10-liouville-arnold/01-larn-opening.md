@@ -40,7 +40,7 @@ On $T^*\mathbb{R}^n$ let $H = \lvert p \rvert^2/(2m)$ and $F_i = p_i$. All brack
 ::: example ex:larn-oscillators (Oscillators)
 On $\mathbb{R}^{2n}$ let
 $$ H = \sum_{i = 1}^nF_i , \qquad F_i = \tfrac12\bigl( p_i^2 + \nu_i^2(q^i)^2 \bigr) , \qquad \nu_i > 0 . $$ {#eq:larn-oscillators}
-Each $F_i$ depends only on its own pair $(q^i, p_i)$, so all brackets vanish. The differentials are dependent exactly where some pair $(q^i, p_i)$ is $(0, 0)$. This is a finite union of linear subspaces of dimension $2n - 2$, which has measure zero. In normal coordinates every system of small oscillations about a nondegenerate minimum has this form after linearization.
+Each $F_i$ depends only on its own pair $(q^i, p_i)$, so all brackets vanish. The differentials are dependent exactly where some pair $(q^i, p_i)$ is $(0, 0)$. This is a finite union of linear subspaces of dimension $2n - 2$, which has measure zero. In normal coordinates (@thm:sosc-normal-modes) every system of small oscillations about a nondegenerate minimum has this form after linearization.
 :::
 
 ::: example ex:larn-central (The central field)
@@ -50,7 +50,7 @@ Since $\theta$ does not occur in $H$, $\{M, H\} = 0$. As $dM = dp_\theta$, the d
 :::
 
 ::: example ex:larn-top (The symmetric top)
-The heavy symmetric top of @def:rigb-heavy-top has the configuration space $SO(3)$, so $n = 3$. Its integrals are $H$, the component $M_3$ of the angular momentum along the axis of the body, and the component $M_z$ along the vertical (@prop:rigb-top-integrals). They are in involution, and they are independent outside a set of measure zero. You prove this in @exr:larn-top. They are dependent on the steady precessions, and also at the sleeping top of @prop:rigb-sleeping-top. The free rigid body is integrable too, with $H$, $\lvert\mathbf{M}\rvert^2$ and $M_z$.
+The heavy symmetric top of @def:rigb-heavy-top has the configuration space $SO(3)$, so $n = 3$. Its integrals are $H$, the component $M_3$ of the angular momentum along the axis of the body, and the component $M_z$ along the vertical (@prop:rigb-top-integrals). They are in involution, and they are independent outside a set of measure zero. You prove this in @exr:larn-top. They are dependent on the steady precessions, and also at the sleeping top of @prop:rigb-sleeping-top. The free rigid body is integrable too (@prop:rigb-integrals). If its principal moments (@def:rigb-principal-moments) are not all equal, take $H$, $\lvert\mathbf{M}\rvert^2$ and $M_z$. If they are all equal, take $H$, $M_3$ and $M_z$.
 :::
 
 What about the double pendulum? For $n = 2$ we need one more integral besides $H$. At low energies its motion is close to that of two oscillators. At higher energies the runs of @fig:lagm-chaos show motions that separate exponentially fast, and we will see that no motion on the tori of this chapter does so. This is numerical evidence, not a proof. For parameters near a limit case that is integrable, Dullin proves with Melnikov's method that the double pendulum is chaotic [@dullin1994]. We do not use this result.

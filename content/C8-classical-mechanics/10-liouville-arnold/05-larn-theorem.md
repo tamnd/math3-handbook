@@ -67,10 +67,10 @@ Both sides are linear in $u$, so the claim holds for all finite sums of such fun
 If an orbit does not meet an open set $V \ne \varnothing$, take a continuous $u \ge 0$ that is $0$ outside $V$ and positive somewhere in it. Its time average is $0$ for all $T$, but $\bar u > 0$. This is a contradiction.
 :::
 
-The case $n = 2$ in discrete time is Weyl's theorem on equal distribution [@weyl1916]. If $\langle z, \nu\rangle = 0$ with $z \ne 0$, then the function $\langle z, \varphi\rangle$ modulo $2\pi$ is constant on each orbit. So no orbit is dense, and the statement fails for $u = e^{i\langle z, \varphi\rangle}$. The word nonresonant is therefore exactly the right one. The proof gives no speed for all $u$. The bound @eq:larn-weyl-rate is poor when some $\lvert\langle z, \nu\rangle\rvert$ is small. These small divisors return in Chapter 11.
+For sequences in place of flows, such averages are the subject of Weyl's theorem on equal distribution [@weyl1916]. If $\langle z, \nu\rangle = 0$ with $z \ne 0$, then the function $\langle z, \varphi\rangle$ modulo $2\pi$ is constant on each orbit. So no orbit is dense, and the statement fails for $u = e^{i\langle z, \varphi\rangle}$. The proof gives no speed for all $u$. The bound @eq:larn-weyl-rate is poor when some $\lvert\langle z, \nu\rangle\rvert$ is small. These small divisors return in Chapter 11.
 
 ::: check chk:larn-theorem
 1. A torus of dimension 3 has $\nu = (1, \sqrt2, 1 + \sqrt2)$. Is $\nu$ resonant? Is an orbit closed or dense?
-2. Find $A \in GL(2, \mathbb{Z})$ that carries $\nu = (2, 3)$ to $(1, 0)$.
+2. Find $A \in \mathrm{GL}_2(\mathbb{Z})$ that carries $\nu = (2, 3)$ to $(1, 0)$.
 3. For $\nu = (1, \sqrt2)$, find the time average of $\cos^2\varphi_1 \sin^2\varphi_2$ along any orbit.
 :::

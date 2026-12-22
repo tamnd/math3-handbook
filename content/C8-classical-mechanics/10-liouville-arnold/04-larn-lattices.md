@@ -10,7 +10,7 @@ $\Gamma$ is a closed subgroup of $\mathbb{R}^n$ that does not depend on the poin
 :::
 
 ::: proof
-$\Gamma$ is the stabilizer of $x_0$ (@def:act-stabilizer), so it is a subgroup. It is closed as the inverse image of a point under the continuous map $\Theta$. Let $y = g^\sigma(x_0)$ be another point; by @lem:larn-open-orbit every point has this form. If $\tau \in \Gamma$, then $g^\tau(y) = g^\sigma(g^\tau(x_0)) = y$. By symmetry the stabilizers of $x_0$ and $y$ are equal. Finally, $\Theta$ is injective on a ball about $0$, since it is a local diffeomorphism. No $\tau \ne 0$ in this ball has $\Theta(\tau) = \Theta(0) = x_0$.
+First, $0 \in \Gamma$. For $\tau, \sigma \in \Gamma$ we have $g^{\tau - \sigma}(x_0) = g^{-\sigma}(g^\tau(x_0)) = g^{-\sigma}(x_0) = x_0$. So $\Gamma$ is a subgroup. It is closed as the inverse image of a point under the continuous map $\Theta$. Let $y = g^\sigma(x_0)$ be another point; by @lem:larn-open-orbit every point has this form. If $\tau \in \Gamma$, then $g^\tau(y) = g^\sigma(g^\tau(x_0)) = y$. By symmetry the stabilizers of $x_0$ and $y$ are equal. Finally, $\Theta$ is injective on a ball about $0$, since it is a local diffeomorphism. No $\tau \ne 0$ in this ball has $\Theta(\tau) = \Theta(0) = x_0$.
 :::
 
 ## All discrete subgroups of $\mathbb{R}^n$

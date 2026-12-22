@@ -20,6 +20,11 @@ func TestK(t *testing.T) {
 	if n > 5 {
 		t.Errorf("K took %d steps, want at most 5", n)
 	}
+	am, gm := 1.0, math.Sqrt(0.5)
+	for _, want := range []float64{1.570796, 1.840302, 1.854049, 1.854075} {
+		near(t, "pi/(2a)", math.Pi/(2*am), want, 5e-7)
+		am, gm = (am+gm)/2, math.Sqrt(am*gm)
+	}
 	k, _ = K(0)
 	near(t, "K(0)", k, math.Pi/2, 1e-15)
 	// The table of the means.
@@ -68,7 +73,7 @@ func TestPendulum(t *testing.T) {
 		near(t, "T by quadrature", per, r[2], 5e-7)
 		k, _ := K(math.Sqrt((1 + e) / 2))
 		near(t, "T by K", 4*k, per, 1e-11)
-		near(t, "2 pi dI/dE", PeriodFromAction(act, e, 1e-4), per, 1e-6)
+		near(t, "2 pi dI/dE", PeriodFromAction(act, e, 1e-4), r[2], 5e-7)
 		near(t, "I with 16 nodes", PendulumAction(e, 16), act(e), 1e-11)
 		// I = (8/pi) times the integral of x^2 cos^2 u/sqrt(1 - x^2 sin^2 u).
 		x2, sum, n := (1+e)/2, 0.0, 400
