@@ -6,7 +6,7 @@ against the roots of z^2 - a1 z - a2 at the points that the figure shows and on 
 import numpy as np
 
 from mhb.figlib import figure
-from mhb.figlib.style import tint
+from mhb.figlib.tikz import tint
 
 from _ltis import Ax
 from _ztrf import cross, roots

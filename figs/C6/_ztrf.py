@@ -5,7 +5,7 @@ import math
 
 import numpy as np
 
-from mhb.figlib.style import tint
+from mhb.figlib.tikz import tint
 
 
 def cross(c, p, s=0.035, color="ink", width=1.0):

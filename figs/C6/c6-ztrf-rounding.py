@@ -45,8 +45,8 @@ def rounding(cs):
                 xticks=[(0.8, "0.8"), (1.2, "1.2")], yticks=[(-0.2, "-0.2"), (0.2, "0.2")])
         ax.curve([(math.cos(t), math.sin(t)) for t in np.linspace(-0.336, 0.336, 60)], color="muted", width=0.9)
         for p in POLES:
-            c.point(at(ax, p), hollow=True, color="accent", r=2.4)
+            c.circle(at(ax, p), 0.04, color="accent", width=0.9)
         for q in got:
-            cross(c, at(ax, q), s=0.035)
+            cross(c, at(ax, q), s=0.024)
         c.label(ax(1, 0), "1", pos="below right", size="scriptsize")
         c.caption = words

@@ -53,7 +53,7 @@ def notch(cs):
     a.point(ax(60, gain(60, 0.99)), color="accent", r=2.2)
     a.label(ax(60, gain(60, 0.99)), "0.6178", pos="right", size="scriptsize", gap=4)
     a.caption = "the gain"
-    bx = Ax(b, (0, 60), (-0.6, 0.8), 2.1, 1.35, xticks=[(20, "20"), (40, "40")], yticks=[(0.5, "0.5"), (-0.5, "-0.5")],
+    bx = Ax(b, (0, 60), (-0.6, 0.8), 2.1, 1.35, xticks=[(30, "30"), (60, "60")], yticks=[(0.5, "0.5"), (-0.5, "-0.5")],
             xlabel=r"\mathrm{ms}", over=0.06)
     bx.curve([(1000 * k / RATE, v) for k, v in enumerate(OUT[0.99])][::2], color="accent", width=1.2)
     bx.curve([(1000 * k / RATE, v) for k, v in enumerate(OUT[0.9][:160])], color="ink", width=1.0, dash="dashed")

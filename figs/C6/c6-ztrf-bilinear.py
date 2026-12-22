@@ -10,7 +10,7 @@ import math
 import numpy as np
 
 from mhb.figlib import FULL, figure
-from mhb.figlib.style import tint
+from mhb.figlib.tikz import tint
 
 from _ltis import Ax
 from _ztrf import at, cross, disc, ring

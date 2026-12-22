@@ -50,7 +50,7 @@ A section keeps two numbers and needs five multiplications per sample, so order 
 Now round only the numbers $a_j$. (The taps have a common factor, which we keep outside.) In the direct form these are $7.7714, -26.4727, 51.6260, \dots, -0.8353$ with four decimals. The largest pole moves from the modulus $0.9932$ to $1.1839$, and the filter is unstable. In the sections the largest modulus is still $0.9932$. See @fig:ztrf-rounding.
 
 ::: figure fig:ztrf-rounding {fig=c6-ztrf-rounding width=1}
-The poles of the filter of order 8 near $z = 1$, with a part of the unit circle. Circles: the exact poles. Crosses: the poles after rounding to four decimals. (a) The direct form. Three rounded poles lie outside the circle, and one lies at $1$. (b) The sections. The crosses lie on the circles of the exact poles.
+The poles of the filter of order 8 near $z = 1$, with a part of the unit circle. Circles: the exact poles. Crosses: the poles after rounding to four decimals. (a) The direct form. Three rounded poles lie outside the circle, and one lies at $1$. (b) The sections. The crosses lie in the circles of the exact poles.
 :::
 
 ## How far a pole moves
