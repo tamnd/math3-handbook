@@ -18,7 +18,7 @@ Số chiều của nó như một không gian vectơ phức được ký hiệu 
 
 Cho $D = \sum_p n_p \, p$. Một hàm $f \neq 0$ nằm trong $L(D)$ nếu $\operatorname{ord}_p f \geq - n_p$ với mỗi $p$. Tại nơi $n_p > 0$, ta cho phép một cực điểm cấp không quá $n_p$. Tại nơi $n_p < 0$, ta đòi một không điểm cấp ít nhất $- n_p$. Tại mọi điểm khác, $f$ phải chỉnh hình. Vì $\operatorname{ord}_p(f + g) \geq \min(\operatorname{ord}_p f, \operatorname{ord}_p g)$ khi $f$, $g$ và $f + g$ khác $0$, nên $L(D)$ là một không gian vectơ. Nếu $D \leq E$ thì $L(D) \subseteq L(E)$. Với $D = 0$, nó gồm các hàm chỉnh hình, nên $L(0) = \mathbb{C}$ và $l(0) = 1$.
 
-::: theorem thm:divl-dimension-bound (Các chặn đầu tiên cho l(D))
+::: theorem thm:divl-dimension-bound (Các cận đầu tiên cho l(D))
 Cho $D$ và $E$ là các ước trên mặt Riemann compact $X$.
 
 1. Nếu $D \sim E$ thì $l(D) = l(E)$.
@@ -34,7 +34,7 @@ Cho $D$ và $E$ là các ước trên mặt Riemann compact $X$.
 4. Đặt $d = \deg D$, và chọn một điểm $p$ bất kỳ. Theo phần 2, $L(D - (d + 1) p) = 0$. Theo phần 3, mỗi bước trong $d + 1$ bước đi từ $D - (d + 1) p$ đến $D$ làm số chiều tăng thêm không quá $1$. Vậy $l(D) \leq d + 1$, và đặc biệt $L(D)$ có số chiều hữu hạn.
 :::
 
-Vậy $l(D)$ chỉ phụ thuộc vào lớp của $D$. Chặn trong phần 4 đạt được trên mặt cầu. Theo @exr:divl-dimension-equality, trên mọi mặt khác, không có ước bậc dương nào đạt chặn đó.
+Vậy $l(D)$ chỉ phụ thuộc vào lớp của $D$. Cận trong phần 4 đạt được trên mặt cầu. Theo @exr:divl-dimension-equality, trên mọi mặt khác, không có ước bậc dương nào đạt cận đó.
 
 ## Mặt cầu
 
@@ -90,7 +90,7 @@ $$ l(n \infty) = 1, 1, 2, 2, 3, 4, 5 \qquad \text{với } n = 0, 1, \dots, 6 . $
 Các hàm $x^i y^j$ trên $y^2 = x^5 - 1$ được vẽ thành các điểm $(i, j)$, bên cạnh mỗi điểm là cấp $2i + 5j$ của cực điểm tại $\infty$. Đường xiên là $2i + 5j = 7$. Sáu điểm nằm trên đường đó và bên trái nó là cơ sở $1, x, x^2, x^3, y, xy$ của $L(7 \infty)$.
 :::
 
-Với $n = 3$, chặn của @thm:divl-dimension-bound là $4$, nhưng $l(3 \infty) = 2$. Với $n \geq 2g - 1$, cơ sở @eq:divl-hyperelliptic-basis có $n + 1 - g$ phần tử, nên chặn kia lớn hơn đúng $g$. @exr:divl-compute kiểm tra điều này với $g = 2$, và Chương 6 giải thích nó trên mọi mặt compact.
+Với $n = 3$, cận của @thm:divl-dimension-bound là $4$, nhưng $l(3 \infty) = 2$. Với $n \geq 2g - 1$, cơ sở @eq:divl-hyperelliptic-basis có $n + 1 - g$ phần tử, nên cận kia lớn hơn đúng $g$. @exr:divl-compute kiểm tra điều này với $g = 2$, và Chương 6 giải thích nó trên mọi mặt compact.
 
 ::: algorithm alg:divl-basis (Một cơ sở của $L(n \infty)$ trên $y^2 = h(x)$)
 Đầu vào: giống $g \geq 1$ của mặt $y^2 = h(x)$ với $\deg h = 2g + 1$, và một số nguyên $n$.

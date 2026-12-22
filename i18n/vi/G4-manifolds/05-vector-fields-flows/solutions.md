@@ -97,7 +97,7 @@ $$ X\big( Y(fg) \big) = X(f \, Yg + g \, Yf) = (Xf)(Yg) + f \, X(Yg) + (Xg)(Yf) 
 ::: solution exr:vff-linear-growth
 Cho $\gamma \colon J \to \mathbb{R}^n$ là một đường cong tích phân cực đại, và giả sử $b = \sup J < \infty$. Với $0 \le t < b$, đặt $u(t) = 1 + \lVert \gamma(t) \rVert$. Từ $\gamma(t) = \gamma(0) + \int_0^t X(\gamma(r)) \, dr$,
 $$ u(t) \le u(0) + C \int_0^t u(r) \, dr = U(t) . $$
-Khi đó $U' = Cu \le CU$, nên $(e^{-Ct} U)' \le 0$, và $u(t) \le U(t) \le u(0) e^{Ct} \le u(0) e^{Cb}$. Vậy $\gamma(t)$ nằm trong quả cầu đóng bán kính $u(0)e^{Cb}$ với $0 \le t < b$, một tập compact. Điều này mâu thuẫn với @prop:vff-escape. Vậy $\sup J = \infty$. Trường $-X$ thỏa cùng chặn đó, và các đường cong của nó là $t \mapsto \gamma(-t)$, nên cũng có $\inf J = -\infty$.
+Khi đó $U' = Cu \le CU$, nên $(e^{-Ct} U)' \le 0$, và $u(t) \le U(t) \le u(0) e^{Ct} \le u(0) e^{Cb}$. Vậy $\gamma(t)$ nằm trong quả cầu đóng bán kính $u(0)e^{Cb}$ với $0 \le t < b$, một tập compact. Điều này mâu thuẫn với @prop:vff-escape. Vậy $\sup J = \infty$. Trường $-X$ thỏa cùng cận đó, và các đường cong của nó là $t \mapsto \gamma(-t)$, nên cũng có $\inf J = -\infty$.
 :::
 
 ::: solution exr:vff-reparametrize

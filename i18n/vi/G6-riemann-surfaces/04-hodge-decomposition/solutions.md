@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:hodg-examples
 1. Mọi góc trở thành một đỉnh $q$, vì một cạnh độ dài $1$ không bị cắt ở chỗ nào khác. Mỗi hình vuông trong $3$ hình vuông có $4$ cạnh, được dán theo từng cặp, nên có $6$ cạnh. Khi đó $\chi = 1 - 6 + 3 = -2$ và $g = 2$.
 2. Ta có $2g - 2 = 2$. Dạng $dz$ không có không điểm ngoài $q$ và có một không điểm cấp $2$ tại $q$.
-3. Ta có $J(\varphi) = \int_{-1}^1 x^2 / 4 \, dx = 1/6$. Với $\varepsilon = 0.1$, chặn bằng $0.1 / (2 \arctan 10) \approx 0.034$.
+3. Ta có $J(\varphi) = \int_{-1}^1 x^2 / 4 \, dx = 1/6$. Với $\varepsilon = 0.1$, cận bằng $0.1 / (2 \arctan 10) \approx 0.034$.
 :::
 
 ::: answer chk:hodg-harmonic

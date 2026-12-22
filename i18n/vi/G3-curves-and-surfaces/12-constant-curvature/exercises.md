@@ -112,7 +112,7 @@ example (a b c d : ℝ) (ha : 0 < a) (ha' : a < Real.pi) (hb : 0 < b) (hb' : b <
   sorry
 ```
 
-Chặn trên dùng những giả thiết nào, và chặn dưới dùng những giả thiết nào?
+Cận trên dùng những giả thiết nào, và cận dưới dùng những giả thiết nào?
 :::
 
 ::: lean exr:ccs-lean

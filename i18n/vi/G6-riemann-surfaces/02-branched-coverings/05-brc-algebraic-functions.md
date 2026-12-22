@@ -37,7 +37,7 @@ Cho $F$ như trong @eq:brc-algebraic, bất khả quy. Tồn tại một mặt R
 
 *Tính compact.* Bỏ khỏi $\mathbb{P}^1$ các đĩa mở quanh các điểm của $S \cup \{ \infty \}$, và gọi phần còn lại là $K$. Khi đó $K$ được phủ bởi hữu hạn đĩa đóng, mỗi đĩa nằm trong một đĩa được phủ đều, nên $x^{-1}(K)$ là một hợp hữu hạn các đĩa đóng và là tập compact. Phần còn lại của $X$ nằm trong hữu hạn đĩa đóng $|t| \le r$. Vậy $X$ compact, và nó liên thông vì $X_0$ trù mật trong nó.
 
-*Các hàm.* Trong bản đồ $t$ tại một điểm mới, $x = s + t^{k_i}$, hoặc $x = t^{-k_i}$ nếu $s = \infty$, nên $x$ là phân hình với $e = k_i$. Chặn trên của các nghiệm cho $|y| \le C |t|^{-M}$ gần $t = 0$ với $C$ và $M$ nào đó, nên $t^M y$ bị chặn và $y$ có nhiều nhất là một cực điểm tại $t = 0$ (@thm:laur-riemann-removable). Hàm phân hình $F(x, y)$ triệt tiêu trên tập trù mật $X_0$, nên nó bằng $0$. Phía trên $\mathbb{C} \setminus S$, các thớ của $x$ có $n$ điểm với $e = 1$, nên $\deg x = n$.
+*Các hàm.* Trong bản đồ $t$ tại một điểm mới, $x = s + t^{k_i}$, hoặc $x = t^{-k_i}$ nếu $s = \infty$, nên $x$ là phân hình với $e = k_i$. Cận trên của các nghiệm cho $|y| \le C |t|^{-M}$ gần $t = 0$ với $C$ và $M$ nào đó, nên $t^M y$ bị chặn và $y$ có nhiều nhất là một cực điểm tại $t = 0$ (@thm:laur-riemann-removable). Hàm phân hình $F(x, y)$ triệt tiêu trên tập trù mật $X_0$, nên nó bằng $0$. Phía trên $\mathbb{C} \setminus S$, các thớ của $x$ có $n$ điểm với $e = 1$, nên $\deg x = n$.
 :::
 
 ::: definition def:brc-algebraic-function (Mặt Riemann của một hàm đại số)

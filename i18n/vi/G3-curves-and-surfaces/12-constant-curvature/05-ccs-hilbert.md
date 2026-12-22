@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các mặt có $K = -1$ của @sec:ccs-revolution đều có cạnh. Hilbert chứng minh vào năm 1901 rằng điều này luôn xảy ra [@hilbert1901]: mặt phẳng hyperbolic, vốn không có cạnh, không phải là một mặt trong không gian. Đây là **định lý Hilbert**. Mục này định nghĩa các mặt đầy đủ. Nó chứng tỏ rằng các đường tiệm cận của một mặt có $K = -1$ tạo thành một lưới các hình thoi mà góc của chúng là nghiệm của phương trình sine-Gordon. Sau đó nó chứng minh định lý từ một chặn trên cho diện tích của các hình thoi. Hai sự kiện về mặt đầy đủ được phát biểu mà không chứng minh.
+Các mặt có $K = -1$ của @sec:ccs-revolution đều có cạnh. Hilbert chứng minh vào năm 1901 rằng điều này luôn xảy ra [@hilbert1901]: mặt phẳng hyperbolic, vốn không có cạnh, không phải là một mặt trong không gian. Đây là **định lý Hilbert**. Mục này định nghĩa các mặt đầy đủ. Nó chứng tỏ rằng các đường tiệm cận của một mặt có $K = -1$ tạo thành một lưới các hình thoi mà góc của chúng là nghiệm của phương trình sine-Gordon. Sau đó nó chứng minh định lý từ một cận trên cho diện tích của các hình thoi. Hai sự kiện về mặt đầy đủ được phát biểu mà không chứng minh.
 
 ## Mặt đầy đủ
 
@@ -122,10 +122,10 @@ chính là tổng đã cho. Mỗi giá trị của $\theta$ nằm trong $(0, \pi
 ::: lean prop:ccs-net-area
 :::
 
-Chặn này không phụ thuộc vào kích thước của $R$. Một hình vuông lớn của lưới có diện tích nhỏ hơn $2\pi$, trong khi một đĩa bán kính $r$ trong mặt phẳng hyperbolic có diện tích $2\pi(\cosh r - 1)$, theo @eq:ccs-polar-metric. @fig:ccs-net-area so sánh hai diện tích này. Chứng minh của Hilbert biến điều này thành một mâu thuẫn.
+Cận này không phụ thuộc vào kích thước của $R$. Một hình vuông lớn của lưới có diện tích nhỏ hơn $2\pi$, trong khi một đĩa bán kính $r$ trong mặt phẳng hyperbolic có diện tích $2\pi(\cosh r - 1)$, theo @eq:ccs-polar-metric. @fig:ccs-net-area so sánh hai diện tích này. Chứng minh của Hilbert biến điều này thành một mâu thuẫn.
 
 ::: figure fig:ccs-net-area {fig=g3-ccs-net-area width=0.8}
-Diện tích của hình vuông $[-L, 0]^2$ của lưới của nghiệm kink, $\pi - 8\arctan e^{-L} + 4\arctan e^{-2L}$, luôn nhỏ hơn $\pi$ và nhỏ hơn chặn $2\pi$ của @prop:ccs-net-area. Diện tích $2\pi(\cosh r - 1)$ của một đĩa hyperbolic bán kính $r$ vượt quá $2\pi$ tại $r = \operatorname{arcosh} 2 \approx 1.32$.
+Diện tích của hình vuông $[-L, 0]^2$ của lưới của nghiệm kink, $\pi - 8\arctan e^{-L} + 4\arctan e^{-2L}$, luôn nhỏ hơn $\pi$ và nhỏ hơn cận $2\pi$ của @prop:ccs-net-area. Diện tích $2\pi(\cosh r - 1)$ của một đĩa hyperbolic bán kính $r$ vượt quá $2\pi$ tại $r = \operatorname{arcosh} 2 \approx 1.32$.
 :::
 
 ## Định lý

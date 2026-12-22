@@ -48,7 +48,7 @@ Trường hợp $s < s_0$ cũng vậy, với các cận tích phân đổi chỗ
 
 Cùng định lý đó đúng với một ẩn là ma trận, như trong $F' = K(s)F$ với $F(s) \in \mathbb{R}^{3 \times 3}$. Ta đọc $F$ như một vectơ gồm chín số, và các tích $K F$ tuyến tính theo nó. Đó là cách mục tiếp theo dùng định lý.
 
-Hai đặc điểm phân biệt trường hợp tuyến tính với trường hợp tổng quát. Nghiệm tồn tại trên toàn bộ khoảng $[a, b]$, dù dài đến đâu, vì chặn @eq:scv-picard-bound không dùng hộp nào quanh $X_0$. Và hằng số $M$ chặn $A$, trong khi N1 cần một hằng số Lipschitz của vế phải; với một vế phải tuyến tính, hai thứ này là một.
+Hai đặc điểm phân biệt trường hợp tuyến tính với trường hợp tổng quát. Nghiệm tồn tại trên toàn bộ khoảng $[a, b]$, dù dài đến đâu, vì cận @eq:scv-picard-bound không dùng hộp nào quanh $X_0$. Và hằng số $M$ chặn $A$, trong khi N1 cần một hằng số Lipschitz của vế phải; với một vế phải tuyến tính, hai thứ này là một.
 
 ::: example ex:scv-picard-exponential (Các phép lặp với một ma trận hằng)
 Cho $A$ là một ma trận hằng, $\mathbf{c} = \mathbf{0}$ và $s_0 = 0$. Khi đó $X_1(s) = X_0 + sAX_0$, $X_2(s) = X_0 + sAX_0 + \frac{s^2}{2}A^2X_0$, và theo quy nạp
@@ -67,7 +67,7 @@ Cho $U \subseteq \mathbb{R}^n$ mở, $J$ là một khoảng mở và $\mathbf{f}
 ::: lean thm:scv-picard-lindelof
 :::
 
-Phần thứ nhất có chứng minh của @thm:picard-lindelof, với độ dài của vectơ thay cho giá trị tuyệt đối, và các chặn của Bước 3 ở trên. Phần thứ hai, sự phụ thuộc trơn vào các giá trị ban đầu, cần nhiều công sức hơn; cuốn N4 chứng minh nó. Cuốn sách này dùng định lý trong Chương 8, nơi các đường trắc địa là nghiệm của một hệ không tuyến tính, và sự phụ thuộc trơn làm cho ánh xạ mũ trơn. Trong Mathlib, giả thiết của định lý là cấu trúc `IsPicardLindelof`.
+Phần thứ nhất có chứng minh của @thm:picard-lindelof, với độ dài của vectơ thay cho giá trị tuyệt đối, và các cận của Bước 3 ở trên. Phần thứ hai, sự phụ thuộc trơn vào các giá trị ban đầu, cần nhiều công sức hơn; cuốn N4 chứng minh nó. Cuốn sách này dùng định lý trong Chương 8, nơi các đường trắc địa là nghiệm của một hệ không tuyến tính, và sự phụ thuộc trơn làm cho ánh xạ mũ trơn. Trong Mathlib, giả thiết của định lý là cấu trúc `IsPicardLindelof`.
 
 ::: check chk:scv-linear-ode
 1. Tính ba phép lặp Picard đầu tiên cho $y' = 2sy$, $y(0) = 1$, và đoán nghiệm.

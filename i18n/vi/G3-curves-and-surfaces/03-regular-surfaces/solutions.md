@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:rsf-numeric
-1. Phép kiểm tra không nói gì giữa các điểm lưới. Hàm $a$ có thể bằng $0$ tại một điểm nằm giữa chúng, và phép kiểm tra cũng không nói gì về việc bản đồ có đơn ánh hay không. Một chứng minh cần một chặn cho các đạo hàm của $a$, hoặc một phép tính bằng tay.
+1. Phép kiểm tra không nói gì giữa các điểm lưới. Hàm $a$ có thể bằng $0$ tại một điểm nằm giữa chúng, và phép kiểm tra cũng không nói gì về việc bản đồ có đơn ánh hay không. Một chứng minh cần một cận cho các đạo hàm của $a$, hoặc một phép tính bằng tay.
 2. Dữ liệu cho sai số $25.8/n^2$, chẳng hạn $6.46 \cdot 10^{-4} \cdot 200^2 = 25.8$. Nó nhỏ hơn $10^{-6}$ khi $n > 5100$, tức là với khoảng $2n^2 \approx 5 \cdot 10^7$ ô. Ở cỡ này, sai số làm tròn trong tổng cũng bắt đầu đáng kể.
 :::
 
