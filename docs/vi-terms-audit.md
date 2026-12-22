@@ -2823,6 +2823,30 @@ D5 Chapter 5 (finite fields for coding) chose these words. The registry gives đ
 | state; period; cycle (of a shift register) | trạng thái; chu kỳ; chu trình |
 | package; tests; unitary | gói; phép thử; unita |
 
+D5 Chapter 6 (cyclic codes) chose these words. The registry gives mã cyclic, đa thức sinh, đa thức kiểm tra, cụm lỗi (a cyclic burst is cụm lỗi cyclic), tập xác định của mã cyclic, lũy đẳng sinh and mã thặng dư bậc hai. A cyclic code is mã cyclic, not mã vòng, as the D5 lead decided: it goes with nhóm cyclic and môđun cyclic, and vòng already names a cycle and a ring. The registry entries changed with this chapter. The fixed name of the CRC keeps its usual word: phép kiểm tra dư thừa vòng (CRC).
+
+| English | Vietnamese |
+|---|---|
+| cyclic shift; multiplier $\mu_u$; zeros of a code | phép dịch vòng; phép nhân vị trí; không điểm |
+| cell (of a register); XOR gate; circuit | ô nhớ; cổng XOR; mạch |
+| check bits; remainder; reversed generator polynomial | bit kiểm tra; số dư; đa thức sinh đảo ngược |
+| minimal ideal; unit (of a ring); monic divisor | iđêan tối tiểu; phần tử khả nghịch; ước monic |
+| non-squares modulo $p$; least odd weight | các phần tử không phải bình phương modulo $p$; trọng số lẻ nhỏ nhất |
+| full space; zero code; Mathieu group | toàn không gian; mã không; nhóm Mathieu |
+| square root bound; Euler's criterion; quadratic reciprocity | cận căn bậc hai; tiêu chuẩn Euler; luật thuận nghịch bậc hai |
+
+D5 Chapter 7 (Reed-Solomon and BCH codes) chose these words. The registry gives mã giá trị, mã Reed-Solomon, mã Reed-Solomon tổng quát, cận BCH, mã BCH, khoảng cách thiết kế, mã con trên trường con, mã nối tiếp and mã xen kẽ.
+
+| English | Vietnamese |
+|---|---|
+| evaluation map; multiplier (of a column); run of exponents | ánh xạ lấy giá trị; hệ số nhân; dãy số mũ liên tiếp |
+| start b of a BCH code; step | số mũ đầu; bước nhảy |
+| outer code; inner code; ensemble of Wozencraft | mã ngoài; mã trong; tập hợp Wozencraft |
+| alternant code; Goppa code; algebraic geometry codes | mã alternant; mã Goppa; mã hình học đại số |
+| convolutional code; extractor; erasure | mã chập; bộ trích xuất; lỗi xóa |
+| telemetry; compact disc; frame; delay | dữ liệu đo xa; đĩa compact; khung; độ trễ |
+| geometric sum; transform | tổng cấp số nhân; phép biến đổi |
+
 ### 5.17 Partial differential equations (N9)
 
 The N9 front matter chose these words. The registry has no N9 concepts yet; it gives phương trình truyền nhiệt, toán tử Laplace, hàm Green, tính chất giá trị trung bình, phân bố ôn hòa, hàm làm trơn and định lý divergence, and the front matter follows it. When the N9 chapters make some of the words below registry concepts, the registry term rules.
