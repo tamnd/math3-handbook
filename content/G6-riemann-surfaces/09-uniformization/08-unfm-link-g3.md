@@ -13,8 +13,3 @@ $$ K A = \int_X K \, dA = 2 \pi \chi(X) = 2 \pi (2 - 2g) . $$ {#eq:unfm-gauss-bo
 So the sign of $K$ is the sign of $\chi(X)$: positive for the sphere, $0$ for the tori, and negative for $g \geq 2$. This agrees with @thm:unfm-curvature-metric and @prop:unfm-list. For $K = -1$ we get $A = 2 \pi (2g - 2)$. So the area of the hyperbolic metric is known before we have a polygon for the group. For $y^2 = x^5 - 1$ it is $4 \pi$, and for the Klein quartic it is $8 \pi$.
 
 For a surface that is not compact, @eq:unfm-gauss-bonnet can fail. The disc has $\chi = 1$ and the curvature $-1$, and the plane has $\chi = 1$ and the curvature $0$. Their areas are infinite.
-
-::: check chk:unfm-link-g3
-1. Let $X$ be compact with a conformal metric with $K = 1$. Find the area of $X$.
-2. Can a torus have a conformal metric with $K < 0$ at each point?
-:::

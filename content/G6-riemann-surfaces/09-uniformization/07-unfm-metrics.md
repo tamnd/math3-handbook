@@ -117,5 +117,5 @@ The covering of $\mathbb{C} \setminus \{ 0, 1 \}$ by the disc. (a) Geodesic tria
 ::: check chk:unfm-metrics
 1. Find the curvature of the metric $\frac{4 |dz|}{1 - |z|^2}$ on $\mathbb{D}$.
 2. Compute $d(i, 1 + 2i)$ in $H$.
-3. Which entire functions $f$ have a nonconstant entire $g$ with $e^f + e^g = 1$?
+3. Let $f$ and $g$ be entire functions with $e^f + e^g = 1$. Show that both are constant.
 :::
