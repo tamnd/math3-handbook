@@ -12,6 +12,9 @@ $$ \varepsilon^*(T, Z) = \min \Bigl\{ \frac{m}{n} : \sup_{Z_m} \lVert T(Z_m) - T
 If $T(Z_m)$ is not defined for some $Z_m$, the supremum is taken as $\infty$.
 :::
 
+::: lean def:linm-breakdown-point
+:::
+
 For a regression a point is a pair $(x_i, y_i)$.
 
 ::: theorem thm:linm-breakdown (The breakdown of least squares and of the median)
@@ -22,6 +25,9 @@ For a regression a point is a pair $(x_i, y_i)$.
 ::: proof
 1. The estimator $\hat\beta = (X^{\mathsf T} X)^{-1} X^{\mathsf T} y$ is linear in $y$, and $y + t e_i$ adds $t x_i$ to $X^{\mathsf T} y$. The row $x_i$ has the entry 1 of the intercept, so the change $t (X^{\mathsf T} X)^{-1} x_i$ is $t$ times a fixed nonzero vector. One replaced point is enough.
 2. @exr:linm-breakdown-median asks for the proof, a count of the points on each side of the median.
+:::
+
+::: lean thm:linm-breakdown
 :::
 
 For the cars, a typing error of 162 in the fuel economy of the first car, a Chevrolet Chevelle Malibu, moves the slope of @eq:linm-line by 0.30. We want a fit closer to the median that keeps most of the efficiency of the mean.
@@ -36,6 +42,9 @@ $$ \rho_c(r) = \begin{cases} \frac12 r^2 , & \lvert r \rvert \le c , \\ c \lvert
 Its derivative is $\psi_c(r) = \max(-c, \min(c, r))$.
 :::
 
+::: lean def:linm-huber
+:::
+
 @fig:linm-huber compares it with the squared and the absolute loss.
 
 ::: figure fig:linm-huber {fig=c5-linm-huber width=0.85}
@@ -47,10 +56,16 @@ The function $\rho_c$ is [[convex-function|convex]] and continuously differentia
 $$ \sum_{i=1}^{n} \psi_c(y_i - x_i^{\mathsf T} \beta)\, x_i = 0 . $$ {#eq:linm-huber-equations}
 :::
 
+::: lean prop:linm-huber-convex
+:::
+
 @exr:linm-huber-convex asks for the proof.
 
 ::: definition def:linm-m-estimator (M-estimator)
 Let $\rho : \mathbb{R} \to [0, \infty)$ be even, with $\rho(0) = 0$, and nondecreasing on $[0, \infty)$, and let $s > 0$ be a scale. An **M-estimator** of $\beta$ is a minimizer of $\sum_i \rho\bigl( (y_i - x_i^{\mathsf T} \beta)/s \bigr)$.
+:::
+
+::: lean def:linm-m-estimator
 :::
 
 The loss $r^2/2$ gives least squares, $\lvert r \rvert$ gives least absolute deviations, and $\rho_k$ gives Huber's estimator. The M stands for maximum likelihood type, since $\rho = -\log f$ gives the maximum likelihood estimator for an error density $f$.
@@ -67,6 +82,9 @@ Write $w(r) = \psi_c(r)/r = \min(1, c/\lvert r \rvert)$, with $w(0) = 1$. Then @
 Let $\rho$ be a loss with the derivative $\psi$, and let $w(r) = \psi(r)/r$, extended to $r = 0$ by continuity, be positive. Start from $\beta^0$, for example the least squares fit. **Iteratively reweighted least squares**, or IRLS, repeats for $t = 0, 1, \ldots$: compute the residuals $r_i^t = y_i - x_i^{\mathsf T} \beta^t$ and the weights $w_i = w(r_i^t)$, and let $\beta^{t+1}$ minimize $\sum_i w_i (y_i - x_i^{\mathsf T} \beta)^2$.
 :::
 
+::: lean def:linm-irls
+:::
+
 A fixed point satisfies $\sum_i \psi(r_i)\, x_i = 0$, so for the Huber loss it minimizes $F$ by @prop:linm-huber-convex.
 
 ::: theorem thm:linm-irls-descent (IRLS lowers the Huber objective)
@@ -81,6 +99,9 @@ with equality at $r = r_0$.
 Put $r_0 = r_i^t$ and $r = y_i - x_i^{\mathsf T} \beta$, and add over $i$. The sum of the right sides is a function $G(\beta)$ with $F \le G$ everywhere and $F(\beta^t) = G(\beta^t)$. Up to a constant, $G(\beta)$ is $\frac12 \sum_i w_i (y_i - x_i^{\mathsf T} \beta)^2$, so $\beta^{t+1}$ minimizes $G$. Then
 $$ F(\beta^{t+1}) \le G(\beta^{t+1}) \le G(\beta^t) = F(\beta^t) . $$
 All $w_i > 0$ and $X$ has rank $p$, so $G$ is strictly convex and $\beta^{t+1}$ is its only minimizer. If $F(\beta^{t+1}) = F(\beta^t)$, then $G(\beta^t) = G(\beta^{t+1})$, so $\beta^t$ also minimizes $G$, and $\beta^t = \beta^{t+1}$.
+:::
+
+::: lean thm:linm-irls-descent
 :::
 
 The function $G$ is a quadratic majorizer of $F$, and @exr:linm-irls-general extends the proof to every loss with a concave $g$.

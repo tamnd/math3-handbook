@@ -1,7 +1,7 @@
 ---
 title: "Hoa hướng dương"
 source: content/D4-probabilistic-method/12-thresholds/06-kkc-sunflowers.md
-source_hash: "7295862f"
+source_hash: "8aa05c1d"
 translator: agent
 reviewed_by: ""
 ---

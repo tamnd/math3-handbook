@@ -4553,7 +4553,7 @@
 - id: inertia-tensor
   term:
     en: inertia tensor
-    vi: tenxơ quán tính
+    vi: tensor quán tính
   forms:
     en: [inertia tensors]
   home: C8/06-rigid-bodies/03-rigb-inertia
@@ -4594,3 +4594,375 @@
     en: [heavy tops, Lagrange top, Lagrange tops]
   home: C8/06-rigid-bodies/07-rigb-top
   prerequisites: [rigid-body, principal-moments-of-inertia]
+- id: phase-space
+  term:
+    en: phase space
+    vi: không gian pha
+  forms:
+    en: [phase spaces]
+  home: C8/07-hamiltonian-mechanics/04-hmec-symplectic
+  prerequisites: [cotangent-bundle, symplectic-form, configuration-space]
+- id: conjugate-momentum
+  term:
+    en: conjugate momentum
+    vi: động lượng liên hợp
+  forms:
+    en: [conjugate momenta, canonical momentum, canonical momenta]
+  home: C8/07-hamiltonian-mechanics/01-hmec-opening
+  prerequisites: [lagrangian-function, cotangent-bundle]
+- id: legendre-map
+  term:
+    en: Legendre map
+    vi: ánh xạ Legendre
+  forms:
+    en: [Legendre maps, fiber derivative]
+  home: C8/07-hamiltonian-mechanics/01-hmec-opening
+  prerequisites: [lagrangian-function, cotangent-bundle, conjugate-momentum]
+- id: hyperregular-lagrangian
+  term:
+    en: hyperregular Lagrangian
+    vi: Lagrangian siêu chính quy
+  forms:
+    en: [hyperregular Lagrangians]
+  home: C8/07-hamiltonian-mechanics/01-hmec-opening
+  prerequisites: [legendre-map, local-diffeomorphism]
+- id: hamiltonian-function
+  term:
+    en: Hamiltonian function
+    vi: hàm Hamilton
+  forms:
+    en: [Hamiltonian functions, Hamilton function]
+  home: C8/07-hamiltonian-mechanics/03-hmec-equations
+  prerequisites: [legendre-map, hyperregular-lagrangian]
+- id: hamilton-equations
+  term:
+    en: Hamilton's equations
+    vi: phương trình Hamilton
+  home: C8/07-hamiltonian-mechanics/03-hmec-equations
+  prerequisites: [hamiltonian-function]
+- id: liouville-volume
+  term:
+    en: Liouville volume
+    vi: thể tích Liouville
+  forms:
+    en: [Liouville volumes, Liouville measure]
+  home: C8/07-hamiltonian-mechanics/05-hmec-liouville
+  prerequisites: [phase-space, symplectic-form]
+- id: poincare-recurrence-theorem
+  term:
+    en: Poincaré's recurrence theorem
+    vi: định lý hồi quy Poincaré
+  forms:
+    en: [Poincaré recurrence theorem]
+  home: C8/07-hamiltonian-mechanics/06-hmec-recurrence
+  prerequisites: [liouville-volume]
+- id: canonical-transformation
+  term:
+    en: canonical transformation
+    vi: phép biến đổi chính tắc
+  forms:
+    en: [canonical transformations, canonical map, canonical maps]
+    vi: [các phép biến đổi chính tắc, ánh xạ chính tắc]
+  home: C8/08-canonical-transformations/01-cano-opening
+  prerequisites: [symplectic-form, hamiltonian-vector-field]
+- id: canonical-coordinates
+  term:
+    en: canonical coordinates
+    vi: tọa độ chính tắc
+  forms:
+    en: [canonical coordinate]
+  home: C8/08-canonical-transformations/01-cano-opening
+  prerequisites: [canonical-transformation, symplectic-form]
+- id: poisson-bracket
+  term:
+    en: Poisson bracket
+    vi: móc Poisson
+  forms:
+    en: [Poisson brackets]
+    vi: [các móc Poisson]
+  home: C8/08-canonical-transformations/02-cano-poisson
+  prerequisites: [hamiltonian-vector-field, lie-bracket-vector-fields]
+- id: poisson-theorem-integrals
+  term:
+    en: "Poisson's theorem"
+    vi: định lý Poisson
+  home: C8/08-canonical-transformations/03-cano-integrals
+  prerequisites: [poisson-bracket, first-integral]
+- id: cotangent-lift
+  term:
+    en: cotangent lift
+    vi: nâng đối tiếp xúc
+  forms:
+    en: [cotangent lifts]
+    vi: [các nâng đối tiếp xúc]
+  home: C8/08-canonical-transformations/04-cano-tests
+  prerequisites: [cotangent-bundle, canonical-transformation]
+- id: symplectic-euler-method
+  term:
+    en: symplectic Euler method
+    vi: phương pháp Euler symplectic
+  forms:
+    en: [symplectic Euler]
+  home: C8/08-canonical-transformations/06-cano-integrators
+  prerequisites: [euler-method, symplectic-integrator]
+- id: stormer-verlet-method
+  term:
+    en: Störmer-Verlet method
+    vi: phương pháp Störmer-Verlet
+  forms:
+    en: [Störmer-Verlet, Verlet method, leapfrog method]
+  home: C8/08-canonical-transformations/06-cano-integrators
+  prerequisites: [symplectic-euler-method]
+- id: symplectic-integrator
+  term:
+    en: symplectic integrator
+    vi: phương pháp tích phân symplectic
+  forms:
+    en: [symplectic integrators]
+    vi: [các phương pháp tích phân symplectic]
+  home: C8/08-canonical-transformations/06-cano-integrators
+  prerequisites: [canonical-transformation, euler-method]
+- id: generating-function-canonical
+  term:
+    en: generating function of a canonical transformation
+    vi: hàm sinh của phép biến đổi chính tắc
+  forms:
+    en: [generating functions of canonical transformations]
+    vi: [các hàm sinh của phép biến đổi chính tắc]
+  home: C8/09-hamilton-jacobi/01-hjac-opening
+  prerequisites: [canonical-transformation]
+- id: hamilton-jacobi-equation
+  term:
+    en: Hamilton-Jacobi equation
+    vi: phương trình Hamilton-Jacobi
+  forms:
+    en: [Hamilton-Jacobi equations]
+    vi: [các phương trình Hamilton-Jacobi]
+  home: C8/09-hamilton-jacobi/02-hjac-equation
+  prerequisites: [hamiltonian-function, generating-function-canonical]
+- id: complete-integral
+  term:
+    en: complete integral
+    vi: tích phân đầy đủ
+  forms:
+    en: [complete integrals]
+    vi: [các tích phân đầy đủ]
+  home: C8/09-hamilton-jacobi/02-hjac-equation
+  prerequisites: [hamilton-jacobi-equation]
+- id: hamilton-principal-function
+  term:
+    en: "Hamilton's principal function"
+    vi: hàm chính Hamilton
+  home: C8/09-hamilton-jacobi/03-hjac-principal-function
+  prerequisites: [action-functional, hamilton-jacobi-equation]
+- id: hamilton-characteristic-function
+  term:
+    en: "Hamilton's characteristic function"
+    vi: hàm đặc trưng Hamilton
+  home: C8/09-hamilton-jacobi/03-hjac-principal-function
+  prerequisites: [hamilton-principal-function]
+- id: separation-of-variables-hj
+  term:
+    en: additive separation of variables
+    vi: tách biến cộng tính
+  home: C8/09-hamilton-jacobi/04-hjac-separation
+  prerequisites: [complete-integral]
+- id: delaunay-variables
+  term:
+    en: Delaunay variables
+    vi: các biến Delaunay
+  forms:
+    en: [Delaunay variable]
+    vi: [biến Delaunay]
+  home: C8/09-hamilton-jacobi/05-hjac-kepler
+  prerequisites: [complete-integral, kepler-problem]
+- id: elliptic-coordinates
+  term:
+    en: elliptic coordinates
+    vi: tọa độ eliptic
+  forms:
+    en: [elliptic coordinate]
+  home: C8/09-hamilton-jacobi/06-hjac-two-centers
+  prerequisites: [separation-of-variables-hj]
+- id: integrals-in-involution
+  term:
+    en: integrals in involution
+    vi: các tích phân đầu giao hoán Poisson
+  forms:
+    en: [integral in involution]
+    vi: [tích phân đầu giao hoán Poisson]
+  home: C8/10-liouville-arnold/01-larn-opening
+  prerequisites: [first-integral, poisson-bracket]
+- id: liouville-integrable-system
+  term:
+    en: Liouville integrable system
+    vi: hệ khả tích Liouville
+  forms:
+    en: [Liouville integrable systems, integrable Hamiltonian system, integrable Hamiltonian systems]
+    vi: [các hệ khả tích Liouville]
+  home: C8/10-liouville-arnold/01-larn-opening
+  prerequisites: [integrals-in-involution, hamiltonian-system]
+- id: liouville-arnold-theorem
+  term:
+    en: Liouville-Arnold theorem
+    vi: định lý Liouville-Arnold
+  forms:
+    en: [theorem of Liouville and Arnold]
+    vi: [định lý của Liouville và Arnold]
+  home: C8/10-liouville-arnold/05-larn-theorem
+  prerequisites: [liouville-integrable-system, torus, group-action]
+- id: invariant-torus
+  term:
+    en: invariant torus
+    vi: xuyến bất biến
+  forms:
+    en: [invariant tori]
+    vi: [các xuyến bất biến]
+  home: C8/10-liouville-arnold/05-larn-theorem
+  prerequisites: [liouville-arnold-theorem]
+- id: quasi-periodic-motion
+  term:
+    en: quasi-periodic motion
+    vi: chuyển động tựa tuần hoàn
+  forms:
+    en: [quasi-periodic motions]
+    vi: [các chuyển động tựa tuần hoàn]
+  home: C8/10-liouville-arnold/05-larn-theorem
+  prerequisites: [torus]
+- id: action-angle-variables
+  term:
+    en: action-angle variables
+    vi: biến tác dụng-góc
+  forms:
+    en: [action variables, angle variables]
+    vi: [biến tác dụng, biến góc]
+  home: C8/10-liouville-arnold/07-larn-angles
+  prerequisites: [liouville-arnold-theorem, symplectic-form]
+- id: resonant-torus
+  term:
+    en: resonant torus
+    vi: xuyến cộng hưởng
+  forms:
+    en: [resonant tori]
+    vi: [các xuyến cộng hưởng]
+  home: C8/10-liouville-arnold/08-larn-examples
+  prerequisites: [invariant-torus]
+- id: frequency-map
+  term:
+    en: frequency map
+    vi: ánh xạ tần số
+  forms:
+    en: [frequency maps]
+    vi: [các ánh xạ tần số]
+  home: C8/10-liouville-arnold/08-larn-examples
+  prerequisites: [action-angle-variables]
+# C9 Cryptography
+# Chapter 1
+- id: symmetric-cipher
+  term:
+    en: symmetric cipher
+    vi: hệ mã đối xứng
+  forms:
+    en: [secret-key cipher, symmetric ciphers]
+  home: C9/01-security-definitions/01-secd-opening
+  prerequisites: [function]
+- id: index-of-coincidence
+  term:
+    en: index of coincidence
+    vi: chỉ số trùng hợp
+  forms:
+    en: [indices of coincidence]
+  home: C9/01-security-definitions/01-secd-opening
+  prerequisites: [symmetric-cipher, conditional-probability]
+- id: kerckhoffs-principle
+  term:
+    en: Kerckhoffs's principle
+    vi: nguyên lý Kerckhoffs
+  home: C9/01-security-definitions/01-secd-opening
+  prerequisites: [symmetric-cipher]
+- id: perfect-secrecy
+  term:
+    en: perfect secrecy
+    vi: độ mật hoàn hảo
+  forms:
+    en: [perfectly secret]
+  home: C9/01-security-definitions/02-secd-perfect
+  prerequisites: [symmetric-cipher, conditional-probability]
+- id: one-time-pad
+  term:
+    en: one-time pad
+    vi: đệm dùng một lần
+  forms:
+    en: [one-time pads]
+  home: C9/01-security-definitions/02-secd-perfect
+  prerequisites: [perfect-secrecy, group]
+- id: security-game
+  term:
+    en: security game
+    vi: trò chơi an toàn
+  forms:
+    en: [security games]
+  home: C9/01-security-definitions/03-secd-games
+  prerequisites: [symmetric-cipher]
+- id: adversary-advantage
+  term:
+    en: advantage of an adversary
+    vi: lợi thế của kẻ tấn công
+  home: C9/01-security-definitions/03-secd-games
+  prerequisites: [security-game]
+- id: distinguisher
+  term:
+    en: distinguisher
+    vi: bộ phân biệt
+  forms:
+    en: [distinguishers]
+  home: C9/01-security-definitions/04-secd-distinguish
+  prerequisites: [adversary-advantage, total-variation-distance]
+- id: hybrid-argument
+  term:
+    en: hybrid argument
+    vi: lập luận lai
+  forms:
+    en: [hybrid arguments]
+  home: C9/01-security-definitions/04-secd-distinguish
+  prerequisites: [distinguisher]
+- id: efficient-adversary
+  term:
+    en: efficient adversary
+    vi: kẻ tấn công hiệu quả
+  forms:
+    en: [efficient adversaries]
+  home: C9/01-security-definitions/05-secd-efficient
+  prerequisites: [security-game, running-time]
+- id: negligible-function
+  term:
+    en: negligible function
+    vi: hàm không đáng kể
+  forms:
+    en: [negligible functions]
+  home: C9/01-security-definitions/05-secd-efficient
+  prerequisites: [big-o-notation]
+- id: computational-indistinguishability
+  term:
+    en: computational indistinguishability
+    vi: tính không phân biệt được về mặt tính toán
+  forms:
+    en: [computationally indistinguishable]
+  home: C9/01-security-definitions/05-secd-efficient
+  prerequisites: [distinguisher, efficient-adversary, negligible-function]
+- id: security-reduction
+  term:
+    en: security reduction
+    vi: phép quy dẫn chứng minh an toàn
+  forms:
+    en: [security reductions]
+  home: C9/01-security-definitions/06-secd-reductions
+  prerequisites: [security-game, adversary-advantage, efficient-adversary]
+- id: semantic-security
+  term:
+    en: semantic security
+    vi: độ an toàn ngữ nghĩa
+  forms:
+    en: [semantically secure]
+  home: C9/01-security-definitions/06-secd-reductions
+  prerequisites: [security-reduction, efficient-adversary, negligible-function]
