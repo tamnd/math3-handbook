@@ -30,6 +30,9 @@ So the rank of $\langle 2, 2, 2 \rangle$ is at most 7.
 Expand each product and keep the entry of $A$ on the left in each term. For $C_{12}$, $M_3 + M_5 = A_{11}B_{12} - A_{11}B_{22} + A_{11}B_{22} + A_{12}B_{22} = A_{11}B_{12} + A_{12}B_{22}$, and @exr:tp-strassen-expand does the other three entries in the same way. No step changes the order of two factors, so the proof holds in every ring. Each $M_k$ is $u_k(A)\,v_k(B)$ for linear forms $u_k$ and $v_k$, and @eq:tp-strassen-sums writes $AB = \sum_{k=1}^{7} u_k(A)\, v_k(B)\, W_k$ for fixed matrices $W_k$ with entries $0$ and $\pm 1$. This is @eq:tp-bilinear-algorithm with $r = 7$.
 :::
 
+::: lean prop:tp-strassen
+:::
+
 @fig:tp-strassen-products draws the seven pure tensors $u_k \otimes v_k \otimes W_k$. The figure script checks that their sum is @eq:tp-matmul-tensor for $m = n = p = 2$, which is a second proof of @prop:tp-strassen.
 
 ::: figure fig:tp-strassen-products {fig=a2-tp-strassen-products width=1}

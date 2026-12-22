@@ -2577,6 +2577,21 @@ A9 Chapter 6 (Cartan subalgebras and the root space decomposition) chose these w
 | reflection; hyperplane | phép phản xạ; siêu phẳng |
 | real span; euclidean space | không gian sinh thực; không gian euclid |
 
+A9 Chapter 7 (root systems) chose these words. The registry gives hệ nghiệm, hạng của hệ nghiệm, hệ nghiệm đối ngẫu, cơ sở của hệ nghiệm, nghiệm đơn, nghiệm dương, buồng Weyl, chiều cao của nghiệm, dàn nghiệm and hệ nghiệm bất khả quy. In prose a base is "cơ sở nghiệm", so that it is not mixed up with a basis of the vector space, "cơ sở".
+
+| English | Vietnamese |
+|---|---|
+| fundamental chamber; regular vector | buồng cơ bản; vectơ chính quy |
+| mirror; sector | gương; hình quạt |
+| half plane; half space | nửa mặt phẳng; nửa không gian |
+| orthogonal union; disjoint union | hợp trực giao; hợp rời |
+| decomposable root; reducible root system | nghiệm phân tích được; hệ nghiệm khả quy |
+| reduced; crystallographic | thu gọn; tinh thể học |
+| pairing; root string without gaps | phép ghép cặp; dây nghiệm không có chỗ trống |
+| neighbor (of a root) | nghiệm kề |
+| cuboctahedron | khối lập phương-bát diện |
+| dihedral group | nhóm nhị diện |
+
 A9 Chapter 10 (the universal enveloping algebra and the PBW theorem) chose these words. The registry gives đại số bao phổ dụng, đại số lọc, đại số phân bậc liên kết, định lý Poincaré-Birkhoff-Witt, cơ sở PBW and đại số Lie tự do.
 
 | English | Vietnamese |

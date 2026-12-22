@@ -19,6 +19,9 @@ A **linear functional** on $V$ is a linear map $\varphi \colon V \to F$.
 The **dual space** of $V$ is the space $V^{*} = \operatorname{Hom}(V, F)$ of the linear functionals on $V$.
 :::
 
+::: lean def:dual-space
+:::
+
 By @def:fld-hom-space, $V^{*}$ is a vector space: $(\varphi + \psi)(v) = \varphi(v) + \psi(v)$ and $(c\varphi)(v) = c\,\varphi(v)$. Its zero is the functional that sends each vector to 0. A functional is also called a covector or a linear form.
 
 ::: example ex:dual-rows (Functionals on F^n are rows)

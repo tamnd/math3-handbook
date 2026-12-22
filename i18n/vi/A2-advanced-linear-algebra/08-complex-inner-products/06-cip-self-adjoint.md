@@ -1,7 +1,7 @@
 ---
 title: Toán tử tự liên hợp
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/06-cip-self-adjoint.md
-source_hash: "26b4246b"
+source_hash: "6e897beb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một số phức $z$ là số thực khi $\overline{z} = z$. Với các toán t
 
 ::: definition def:cip-self-adjoint (Toán tử tự liên hợp)
 Một toán tử $T$ trên một không gian tích trong phức hữu hạn chiều là **tự liên hợp** khi $T^* = T$, tức là khi $\langle Tu, v \rangle = \langle u, Tv \rangle$ với mọi $u$ và $v$. Một ma trận phức vuông $A$ với $A^* = A$ là một **ma trận Hermite**.
+:::
+
+::: lean def:cip-self-adjoint
 :::
 
 Theo @sec:cip-adjoint, một toán tử là tự liên hợp khi và chỉ khi ma trận của nó trong một cơ sở trực chuẩn là ma trận Hermite. Một ma trận Hermite có đường chéo thực, và $a_{jk} = \overline{a_{kj}}$. Ánh xạ $-iD$ của @ex:cip-derivative là tự liên hợp.
@@ -42,6 +45,9 @@ nên $(\lambda - \mu)\langle u, v \rangle = 0$, và $\langle u, v \rangle = 0$.
 Phần 2. Với mỗi toán tử $S$ và mọi $u$ và $w$, đẳng thức phân cực cho toán tử đúng:
 $$ \langle u, Sw \rangle = \frac14\sum_{k=0}^{3} i^k\,\langle x_k, Sx_k \rangle, \qquad x_k = i^ku + w . $$ {#eq:cip-operator-polarization}
 Chứng minh giống như của @prop:cip-polarization: khai triển, nhân với $i^k$ rồi cộng lại. Bây giờ áp dụng @eq:cip-operator-polarization cho $S = T$ và cho $S = T^*$. Với mọi $x$, $\langle x, T^*x \rangle = \langle Tx, x \rangle = \overline{\langle x, Tx \rangle} = \langle x, Tx \rangle$, vì $\langle x, Tx \rangle$ là số thực. Vậy hai vế phải bằng nhau, và $\langle u, T^*w \rangle = \langle u, Tw \rangle$ với mọi $u$ và $w$. Do đó $T^* = T$.
+:::
+
+::: lean thm:cip-self-adjoint-real
 :::
 
 Tương tự, $\langle v, Tv \rangle = 0$ với mọi $v$ cho $T = 0$. Trên $\mathbb{R}$ cả hai điều này đều sai: phép quay một phần tư vòng $R$ của $\mathbb{R}^2$ có $\langle v, Rv \rangle = 0$ với mọi $v$.

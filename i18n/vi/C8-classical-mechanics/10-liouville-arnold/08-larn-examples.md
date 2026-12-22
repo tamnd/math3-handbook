@@ -1,7 +1,7 @@
 ---
 title: "Con lắc, các trường xuyên tâm và cộng hưởng"
 source: content/C8-classical-mechanics/10-liouville-arnold/08-larn-examples.md
-source_hash: "cbb4c3a4"
+source_hash: "42b8a916"
 translator: agent
 reviewed_by: ""
 ---
@@ -157,7 +157,7 @@ Các dao động tử không ghép cặp có $E = \sum\nu_jI_j$. Ánh xạ tần
 Hai dao động tử có các tần số phụ thuộc vào biên độ: $E = I_1 + \frac32I_2 - \frac18(I_1^2 + I_2^2)$. (a) Các xuyến với $\nu_2/\nu_1 = a/b$ có $a, b \le 6$, trong mặt phẳng các tác dụng. Các đường đậm hơn có $a + b$ nhỏ hơn. (b) Ánh xạ tần số đưa chúng thành các đường thẳng qua $0$. Bốn đường trong số đó được ghi $\nu_2/\nu_1$.
 :::
 
-Điều gì còn lại của các xuyến này nếu hệ bị nhiễu một chút? Các xuyến cộng hưởng mong manh, và nhiều xuyến khác tồn tại tiếp. Đây là chủ đề của Chương 11, và điều kiện không suy biến là một giả thiết ở đó.
+Điều gì còn lại của các xuyến này nếu hệ bị nhiễu một chút? Các xuyến cộng hưởng mong manh (@prop:kam-resonance-pendulum), và nhiều xuyến khác tồn tại tiếp (@thm:kam-kam). Điều kiện không suy biến là một giả thiết ở đó (@def:kam-nondegenerate).
 
 ::: check chk:larn-examples
 1. Tìm $\nu(I)$ cho hạt tự do trên $T^2$ với $H = \frac12(p_1^2 + p_2^2)$. Hệ có không suy biến không? Những xuyến nào cộng hưởng?

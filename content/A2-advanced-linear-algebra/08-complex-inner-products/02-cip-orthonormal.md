@@ -50,6 +50,9 @@ $$ \langle u, v \rangle = \frac14 \sum_{k=0}^{3} i^k\,\lVert i^k u + v \rVert^2 
 Put $a = \langle u, v \rangle$. By @eq:cip-expand and @eq:cip-first-slot, $\lVert i^k u + v \rVert^2 = \lVert u \rVert^2 + \lVert v \rVert^2 + i^{-k}a + i^k\overline{a}$. Multiply by $i^k$ and add over $k = 0, 1, 2, 3$. Since $\sum_k i^k = 0$ and $\sum_k i^{2k} = 0$, only $\sum_k a = 4a$ remains.
 :::
 
+::: lean prop:cip-polarization
+:::
+
 The identity has a use that @sec:cip-unitary needs. Let $T$ be a linear map with $\lVert Tv \rVert = \lVert v \rVert$ for every $v$. Then $\lVert T(i^k u + v) \rVert = \lVert i^k u + v \rVert$, so polarization gives $\langle Tu, Tv \rangle = \langle u, v \rangle$. A linear map that keeps lengths keeps inner products.
 
 ## Orthonormal bases and coordinates
@@ -80,6 +83,9 @@ with equality if and only if $v$ is in the span of $e_1, \dots, e_m$.
 
 ::: proof
 Let $U$ be the span of the list. By Pythagoras, $\lVert v \rVert^2 = \lVert P_Uv \rVert^2 + \lVert v - P_Uv \rVert^2$, and $\lVert P_Uv \rVert^2 = \sum_k |\langle e_k, v \rangle|^2$ by @eq:cip-parseval in $U$. Equality holds if and only if $v = P_Uv$.
+:::
+
+::: lean prop:cip-bessel
 :::
 
 Bessel's inequality matters in spaces of functions, where no finite part of the list $e_k$ of @ex:cip-functions is a basis. @sec:cip-fourier uses it there.

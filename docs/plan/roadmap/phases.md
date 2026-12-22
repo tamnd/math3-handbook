@@ -27,7 +27,7 @@ The page totals are budgets, and books tend to grow past their plans as they are
 1. **The graph comes first.** A university volume is released after its university prerequisites. The pilot is the one exception: A2 comes before F1 and N1, with open promises (C009) that phase 2 closes (graph.md, section 5).
 2. **Then the dependents.** Inside a wave, the volume with more dependents comes first, so that the volumes above can start their plans early. The dependents of each volume are in graph.md, section 5.
 3. **A wave starts when its prerequisites are in review.** A volume of wave k needs volumes of the waves before it; it starts its plan when those are in review, not when they are released.
-4. **The applied volumes give way.** Shelf C gives only to shelf X (graph.md, section 4). When a C volume and a volume with many dependents compete for a writer, the other volume goes first, except where a path of paths.md needs the C volume early.
+4. **The applied volumes give way.** Outside itself, shelf C gives almost only to shelf X (graph.md, section 4). When a C volume and a volume with many dependents compete for a writer, the other volume goes first, except where a path of paths.md needs the C volume early.
 5. **Research is written last and dated.** Each research volume carries `state: YYYY-MM` in its front matter, the month its survey of the literature was closed. `mhb check` warns when a released research volume is more than three years past that date, and the yearly review renews its "Recent research" part.
 
 ## Phase 4: year two

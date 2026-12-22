@@ -1,7 +1,7 @@
 ---
 title: Lại nói về định thức
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/03-wedge-determinant.md
-source_hash: "440b9ad4"
+source_hash: "144a85dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Với các ánh xạ tuyến tính $S : U \to V$ và $T : V \to W$, $\Lambda^k (
 Ánh xạ $(v_1, \dots, v_k) \mapsto T v_1 \wedge \dots \wedge T v_k$ là $k$-tuyến tính vì $T$ tuyến tính và tích ngoài là $k$-tuyến tính, và nó thay phiên vì hai $v_i$ bằng nhau cho hai $T v_i$ bằng nhau. Tính chất phổ dụng của @def:wedge-exterior-power cho $\Lambda^k T$. Cả hai vế của $\Lambda^k(TS) = \Lambda^k T \circ \Lambda^k S$ đều biến $u_1 \wedge \dots \wedge u_k$ thành $TSu_1 \wedge \dots \wedge TSu_k$, và các tích ngoài sinh ra $\Lambda^k U$, nên hai ánh xạ tuyến tính trùng nhau. Cùng lập luận đó cho $\Lambda^k \mathrm{id} = \mathrm{id}$.
 :::
 
+::: lean prop:wedge-induced
+:::
+
 ## Lũy thừa cao nhất
 
 Cho $\dim V = n$. Theo @thm:wedge-basis, không gian $\Lambda^n V$ có số chiều $\binom{n}{n} = 1$. Một ánh xạ tuyến tính từ một đường thẳng vào chính nó là phép nhân với một số. Vậy với một toán tử $T$ trên $V$, có đúng một số $d$ với $\Lambda^n T(\omega) = d\, \omega$ với mọi $\omega \in \Lambda^n V$, và định nghĩa của nó không dùng cơ sở nào.
@@ -30,6 +33,9 @@ Vậy số $d$ ở trên là $\det A$, và $\det A$ như nhau với các ma tr�
 
 ::: proof
 Cột $j$ của $A$ chứa các tọa độ của $T e_j$. Theo @eq:wedge-coords với $k = n$, chỉ có một tập $S = \{1, \dots, n\}$, và $A_S = A$, nên $T e_1 \wedge \dots \wedge T e_n = \det A \; e_1 \wedge \dots \wedge e_n$. Vì $e_1 \wedge \dots \wedge e_n$ sinh ra $\Lambda^n V$, ánh xạ $\Lambda^n T$ là phép nhân với $\det A$, và đây là @eq:wedge-det-top. Số $d$ được định nghĩa không cần cơ sở, nên mọi cơ sở cho cùng một $\det A$.
+:::
+
+::: lean thm:wedge-det-top
 :::
 
 Ta định nghĩa định thức $\det T$ của một toán tử $T$ là số này. Vậy các ma trận đồng dạng có cùng định thức, vì định thức thuộc về toán tử. @fig:wedge-det-volume minh họa định lý trong mặt phẳng: hình vuông đơn vị đi tới một hình bình hành có diện tích có dấu bằng $\det T$.
@@ -47,6 +53,9 @@ Cho $S$ và $T$ là các toán tử trên $V$, với $\dim V = n$.
 
 ::: proof
 Theo @prop:wedge-induced, $\Lambda^n(ST) = \Lambda^n S \circ \Lambda^n T$. Vế phải nhân với $\det T$ rồi nhân với $\det S$, nên $\det(ST) = \det S \det T$, và $\Lambda^n \mathrm{id} = \mathrm{id}$ cho $\det \mathrm{id} = 1$. Nếu $T$ khả nghịch thì $\det T \det T^{-1} = \det \mathrm{id} = 1$, nên $\det T \ne 0$. Nếu $T$ không khả nghịch thì $T e_1, \dots, T e_n$ phụ thuộc với một cơ sở $e_i$, nên tích ngoài của chúng $\det T \; e_1 \wedge \dots \wedge e_n$ bằng 0 theo phần 4 của @prop:wedge-alternating-rules.
+:::
+
+::: lean cor:wedge-det-rules
 :::
 
 Trong A1, quy tắc tích @thm:det-product cần đến các ma trận sơ cấp và một lập luận riêng cho các ma trận suy biến. Ở đây nó là một trường hợp của $\Lambda^k(ST) = \Lambda^k S \circ \Lambda^k T$.

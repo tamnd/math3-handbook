@@ -8,6 +8,9 @@ A direct sum $V = U \oplus W$ cuts each vector into a part in $U$ and a part in 
 Let $U$ be a subspace of $V$. A subspace $W$ of $V$ is a **complement** of $U$ when $V = U \oplus W$.
 :::
 
+::: lean def:inv-complement
+:::
+
 ::: theorem thm:inv-complement-exists (Complements exist)
 Let $V$ be finite-dimensional. Each subspace $U$ of $V$ has a complement, and each complement of $U$ has dimension $\dim V - \dim U$.
 :::
@@ -33,6 +36,9 @@ Let $V = U \oplus W$. Each vector splits in one way as $v = u + w$, with $u$ in 
 A linear map $P \colon V \to V$ is a **projection** when $P^2 = P$.
 :::
 
+::: lean def:inv-projection
+:::
+
 ::: theorem thm:inv-projection-correspondence (Projections and complements)
 1. Let $V = U \oplus W$, and let $P$ be the projection onto $U$ along $W$. Then $P$ is a projection, with image $U$ and kernel $W$.
 2. Let $P$ be a projection on $V$. Then $V = \operatorname{im} P \oplus \ker P$, and $P$ is the projection onto $\operatorname{im} P$ along $\ker P$.
@@ -49,6 +55,9 @@ So the projections on $V$ match the pairs $(U, W)$ with $V = U \oplus W$.
 3. $(I - P)^2 = I - 2P + P^2 = I - P$. Next, $(I - P)v = v$ for $v$ in $\ker P$, and $(I - P)v = v - Pv$ is in $\ker P$ by part 2, so the image of $I - P$ is $\ker P$. Finally, $(I - P)v = 0$ exactly when $Pv = v$, and this holds exactly when $v$ is in $\operatorname{im} P$.
 
 Parts 1 and 2 build a projection from a pair and a pair from a projection. Each construction undoes the other, so the match is one to one.
+:::
+
+::: lean thm:inv-projection-correspondence
 :::
 
 @fig:inv-projection-pair shows the two projections: $v = Pv + (I - P)v$ is the splitting of $v$ along $U \oplus W$.
