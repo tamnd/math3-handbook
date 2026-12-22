@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:rsurf-projective-curves
 1. For the Fermat curve, $z = 0$ gives $x^d + y^d = 0$, so the $d$ points $(1 : \eta : 0)$ with $\eta^d = -1$. For the Klein quartic, $z = 0$ gives $x^3 y = 0$, so the points $(1 : 0 : 0)$ and $(0 : 1 : 0)$.
-2. The partial derivatives $y$, $x$ and $-2z$ vanish together only at $0$. The point $(1 : t^2 : t)$ lies on the conic, and $t = z/x$ recovers $t$. A point with $x \neq 0$ is $(1 : z^2 : z)$, and a point with $x = 0$ has $z = 0$, so it is $(0 : 1 : 0)$.
+2. The partial derivatives $y$, $x$ and $-2z$ vanish together only at $0$. The point $(t^2 : 1 : t)$ lies on the conic, and $z/y$ recovers $t$. A point with $y \neq 0$ is $(z^2 : 1 : z)$ when scaled to $y = 1$, and a point with $y = 0$ has $z = 0$, so it is $(1 : 0 : 0)$.
 3. Over $\mathbb{F}_2$, $a^3 = a$ and $-1 = 1$, so the equation reads $x + y + z = 0$. Its points are $(1 : 1 : 0)$, $(1 : 0 : 1)$ and $(0 : 1 : 1)$, three in all.
 :::
 
@@ -78,7 +78,7 @@ title: Solutions
 ::: solution exr:rsurf-circle
 1. $F_x = 2x$ and $F_y = 2y$ vanish together only at $(0, 0)$, where $F = -1$.
 2. Put $t = x + iy$. Then $t (x - iy) = x^2 + y^2 = 1$, so $t \neq 0$ and $x - iy = 1/t$. Solving gives the formula for $x$ and $y$. Conversely these $x, y$ satisfy $x^2 + y^2 = ((t + t^{-1})^2 - (t - t^{-1})^2)/4 = 1$.
-3. A polynomial in $x$ and $y$ is holomorphic on $C$, since in the chart $x$ the coordinate $y$ is a holomorphic function of $x$, and the same holds in the chart $y$. So $x + iy$ is holomorphic, and it is bijective, so it is biholomorphic by Section 1.5.
+3. A polynomial in $x$ and $y$ is holomorphic on $C$, since in the chart $x$ the coordinate $y$ is a holomorphic function of $x$, and the same holds in the chart $y$. So $x + iy$ is holomorphic, and it is bijective, so it is biholomorphic by Section 1.5. Here $C$ is connected: the inverse in part 2 is continuous, so $C$ is the continuous image of $\mathbb{C} \setminus \{ 0 \}$.
 :::
 
 ::: solution exr:rsurf-fermat
@@ -126,7 +126,7 @@ title: Solutions
 ::: solution exr:rsurf-aut-c
 1. $F^{-1}$ is continuous, so $F^{-1}(\{ |w| \le R \})$ is compact and lies in some disc $|z| \le R'$. For $|z| > R'$, $|F(z)| > R$.
 2. For small $w \neq 0$, $F(1/w) \neq 0$ by part 1, so $g(w) = 1/F(1/w)$ is holomorphic, and $g(w) \to 0$ as $w \to 0$. By @thm:laur-riemann-removable, $g$ extends with $g(0) = 0$. So $F$ extended by $F(\infty) = \infty$ is holomorphic in the chart $1/z$.
-3. The extension is a bijective holomorphic map of $\mathbb{P}^1$, a Möbius map $(az + b)/(cz + d)$. It fixes $\infty$, so $c = 0$, and $F(z) = (a/d) z + b/d$.
+3. By @prop:rsurf-meromorphic-maps, $F$ is a meromorphic function on $\mathbb{P}^1$, so it is rational by @prop:rsurf-sphere-functions. It has no pole in $\mathbb{C}$, so it is a polynomial, and it is not constant. If its degree were at least $2$, then $F'$ would have a zero $z_0$, and $F$ would have multiplicity at least $2$ at $z_0$. By @thm:rsurf-local-normal-form, $F$ would not be injective. So $F(z) = a z + b$ with $a \neq 0$.
 :::
 
 ::: solution exr:rsurf-triangulable

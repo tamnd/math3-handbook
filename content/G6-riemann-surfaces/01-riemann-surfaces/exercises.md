@@ -102,7 +102,7 @@ This exercise finds $\operatorname{Aut}(\mathbb{C})$ a second way. Let $F$ be an
 
 1. Show that $|F(z)| \to \infty$ as $|z| \to \infty$. Use the compactness of $F^{-1}$ of a closed disc.
 2. Deduce with @thm:laur-riemann-removable, applied to $1/F(1/w)$, that $F$ extends to a holomorphic map $\mathbb{P}^1 \to \mathbb{P}^1$ with $F(\infty) = \infty$.
-3. Conclude from part 1 of @thm:rsurf-automorphisms that $F(z) = a z + b$ with $a \neq 0$.
+3. Show that $F$ is a polynomial, by @prop:rsurf-meromorphic-maps and @prop:rsurf-sphere-functions. Conclude with @thm:rsurf-local-normal-form that $F(z) = a z + b$ with $a \neq 0$.
 :::
 
 ::: exercise exr:rsurf-triangulable {level=3}

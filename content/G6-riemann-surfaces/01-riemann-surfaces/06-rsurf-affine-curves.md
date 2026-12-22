@@ -2,7 +2,7 @@
 title: Smooth affine plane curves
 ---
 
-The surface of $\sqrt{z}$ was the set $w^2 = z$ in $\mathbb{C}^2$. Many more surfaces arise in the same way, as the zero sets of polynomials in two variables. This section shows that such a zero set is a Riemann surface when it has no singular point, and studies the curves $y^2 = h(x)$.
+The surface of $\sqrt{z}$ was the set $w^2 = z$ in $\mathbb{C}^2$. Many more surfaces arise in the same way, as the zero sets of polynomials in two variables. This section shows that each connected component of such a zero set is a Riemann surface when there is no singular point, and studies the curves $y^2 = h(x)$.
 
 ## Curves without singular points
 
@@ -10,9 +10,9 @@ The surface of $\sqrt{z}$ was the set $w^2 = z$ in $\mathbb{C}^2$. Many more sur
 Let $F \in \mathbb{C}[x, y]$ be a polynomial that is not constant, and let $C = \{ (x, y) \in \mathbb{C}^2 : F(x, y) = 0 \}$. A point of $C$ is singular if $F_x$ and $F_y$ both vanish there. The set $C$ is a **smooth affine plane curve** if it has no singular point, that is, if $F$, $F_x$ and $F_y$ have no common zero in $\mathbb{C}^2$.
 :::
 
-The parabola $y = x^2$ and the circle $x^2 + y^2 = 1$ are smooth. The curve $y^2 = x^3$ has a singular point at $(0, 0)$, a cusp, and $y^2 = x^2 (x + 1)$ has one at $(0, 0)$, a node. A curve is not empty: if $F$ has degree $m \ge 1$ in $y$, then for most values of $x$ the polynomial $F(x, y)$ has a root $y$.
+The parabola $y = x^2$ and the circle $x^2 + y^2 = 1$ are smooth. The curve $y^2 = x^3$ has a singular point at $(0, 0)$, a cusp, and $y^2 = x^2 (x + 1)$ has one at $(0, 0)$, a node. A curve is not empty: if $F$ has degree $m \ge 1$ in $y$, then for most values of $x$ the polynomial $F(x, y)$ has a root $y$. If $m = 0$, exchange $x$ and $y$.
 
-::: theorem thm:rsurf-affine-curve (Smooth affine curves are Riemann surfaces)
+::: theorem thm:rsurf-affine-curve (Components of smooth affine curves are Riemann surfaces)
 Let $C$ be a smooth affine plane curve, given by $F$, and let $(a, b) \in C$.
 
 1. If $F_y(a, b) \neq 0$, there are a disc $D$ about $a$, a neighbourhood $W$ of $(a, b)$ in $\mathbb{C}^2$ and a holomorphic $g \colon D \to \mathbb{C}$ such that $C \cap W$ is the graph of $g$, and $g' = -F_x / F_y$ on the graph. The map $(x, y) \mapsto x$ is a complex chart on $C \cap W$.
@@ -23,10 +23,12 @@ Let $C$ be a smooth affine plane curve, given by $F$, and let $(a, b) \in C$.
 ::: proof
 Part 1. Write $x = x_1 + i x_2$, $y = y_1 + i y_2$ and $F = u + i v$, so that $F$ becomes a smooth map $\mathbb{R}^4 \to \mathbb{R}^2$. By the Cauchy-Riemann equations in each variable, the derivative of $F$ in the variables $(y_1, y_2)$ is the matrix of multiplication by the complex number $F_y = \alpha + i \beta$,
 $$ B = \begin{pmatrix} \alpha & -\beta \\ \beta & \alpha \end{pmatrix} , \qquad \det B = \alpha^2 + \beta^2 = |F_y|^2 . $$
-In the same way the derivative $A$ in $(x_1, x_2)$ is multiplication by $F_x$. At $(a, b)$ the matrix $B$ is invertible. By @thm:implicit-function, there are open sets $D \ni a$ and $W \ni (a, b)$ and a smooth $g$ on $D$ with $C \cap W$ the graph of $g$, and $Dg = -B^{-1} A$. This is multiplication by $-F_x/F_y$, a complex-linear map. A smooth map whose derivative is complex-linear at each point satisfies the Cauchy-Riemann equations, so $g$ is holomorphic with $g' = -F_x/F_y$. Shrink $D$ to a disc. The projection to $x$ maps $C \cap W$ homeomorphically onto $D$, with the inverse $x \mapsto (x, g(x))$.
+In the same way the derivative $A$ in $(x_1, x_2)$ is multiplication by $F_x$. At $(a, b)$ the matrix $B$ is invertible. By @thm:implicit-function, there are open sets $D \ni a$ and $W \ni (a, b)$ and a smooth $g$ on $D$ with $C \cap W$ the graph of $g$, and $Dg = -B^{-1} A$. This is multiplication by $-F_x/F_y$, a complex-linear map. A smooth map whose derivative is complex-linear at each point satisfies the Cauchy-Riemann equations, so $g$ is holomorphic with $g' = -F_x/F_y$. Shrink $D$ to a disc, and $W$ to its part over this disc. The projection to $x$ maps $C \cap W$ homeomorphically onto $D$, with the inverse $x \mapsto (x, g(x))$.
 
 Part 2 is part 1 with the variables exchanged. Part 3. Since $C$ has no singular point, the charts cover $C$. Two charts by $x$ agree on their overlap, so their transition map is the identity. On the overlap of a chart by $x$ and a chart by $y$, the transition map is $x \mapsto g(x)$, which is holomorphic. The set $C$ is a subspace of $\mathbb{C}^2$, so it is Hausdorff with a countable base. It is locally homeomorphic to discs, so its connected components are open in $C$, and each of them is a Riemann surface. In a chart by $x$ the function $x$ is the identity and $y$ is $g$, so both are holomorphic.
 :::
+
+A smooth affine plane curve need not be connected. For example, $x (x - 1) = 0$ consists of two disjoint lines.
 
 No smooth affine plane curve is compact. Indeed, a compact component $K$ would carry the holomorphic functions $x$ and $y$, both constant by @thm:rsurf-compact-constant. Then $K$ would be a point, but $K$ is open in $C$ and homeomorphic to discs near each point. Section 1.7 adds points at infinity to make the curve compact.
 
@@ -61,7 +63,7 @@ The values of $y$ over a path in the $x$-plane can be followed numerically. The 
 2. Put $t = 0$ and $y = y_0$.
 3. While $t < 1$, put $s = \min(t + h, 1)$. A step from $(t, y)$ to $s$ predicts $Y = y - (F_x/F_y)(x(t), y) \, (x(s) - x(t))$, and then replaces $Y$ by $Y - F(x(s), Y)/F_y(x(s), Y)$ at most $20$ times, until $|F(x(s), Y)| < \tau$.
 4. Compute $Y_1$ by one step from $t$ to $s$, and $Y_2$ by two steps through $(t + s)/2$.
-5. If a step failed to reach $|F| < \tau$, or $|Y_1 - Y_2| > \sqrt{\tau}$, halve $h$ and return to step 3. Otherwise put $t = s$ and $y = Y_2$, and double $h$ if it is below the first step.
+5. If a step met $F_y = 0$ or failed to reach $|F| < \tau$, or if $|Y_1 - Y_2| > \sqrt{\tau}$, halve $h$. Then stop with an error if $h < 10^{-9}$, since the path is too close to a point where $F_y = 0$, and return to step 3 if not. Otherwise put $t = s$ and $y = Y_2$, and double $h$ if it is below the first step.
 6. return $y$, the end of the continuation of $y_0$ along $x(t)$.
 :::
 

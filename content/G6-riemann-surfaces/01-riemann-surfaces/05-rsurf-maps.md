@@ -12,7 +12,7 @@ Let $X$ and $Y$ be Riemann surfaces. A continuous map $F \colon X \to Y$ is a **
 
 As for functions, it is enough to check one atlas of $X$ and one of $Y$. A holomorphic function on $X$ is a holomorphic map to $\mathbb{C}$, and a composite of holomorphic maps is holomorphic. The charts of $X$ are biholomorphic maps onto open sets of $\mathbb{C}$. The quotient map $\pi \colon \mathbb{C} \to \mathbb{C}/\Lambda$ is holomorphic, and so is the map $E$ of @ex:rsurf-cylinder, which is biholomorphic.
 
-A holomorphic map $F$ that is constant on an open set of $X$ is constant. Indeed, let $q$ be the value, and let $A$ be the interior of $F^{-1}(q)$. If $x$ lies in the closure of $A$, then $F(x) = q$ by continuity. In charts at $x$ and at $q$, the function $\psi \circ F \circ \varphi^{-1}$ is constant on an open part of a disc, so on the whole disc by @thm:cif-identity. So $A$ is open and closed, and it is $X$ since $X$ is connected.
+A holomorphic map $F$ that is constant on a nonempty open set of $X$ is constant. Indeed, let $q$ be the value, and let $A$ be the interior of $F^{-1}(q)$. If $x$ lies in the closure of $A$, then $F(x) = q$ by continuity. In charts at $x$ and at $q$, the function $\psi \circ F \circ \varphi^{-1}$ is constant on an open part of a disc, so on the whole disc by @thm:cif-identity. So $A$ is open and closed, and it is $X$ since $X$ is connected.
 
 ::: theorem thm:rsurf-local-normal-form (Local normal form)
 Let $F \colon X \to Y$ be a holomorphic map that is not constant, and let $p \in X$. There are a unique integer $k \ge 1$, a chart $z$ centred at $p$ and a chart $w$ centred at $F(p)$ such that $F$ reads

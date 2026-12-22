@@ -2,11 +2,11 @@
 title: Smooth projective plane curves
 ---
 
-An affine curve is never compact, because it runs off to infinity. The projective plane adds a line at infinity to $\mathbb{C}^2$, and the closure of a curve in it adds finitely many points. This section shows that the result is a compact Riemann surface when the curve has no singular point, finds two of the running surfaces this way, and closes up $y^2 = x^5 - 1$ by a second chart.
+An affine curve is never compact, because it runs off to infinity. The projective plane adds a line at infinity to $\mathbb{C}^2$, and the closure of a curve in it adds finitely many points. This section shows that the result is compact when it has no singular point, and that its components are compact Riemann surfaces. Chapter 2 shows that it is connected. We find two of the running surfaces this way, and close up $y^2 = x^5 - 1$ by a second chart.
 
 ## The projective plane
 
-The projective plane $\mathbb{P}^2$ is the [[complex-projective-space]] $\mathbb{C}P^2$ of G5, the space of complex lines through $0$ in $\mathbb{C}^3$. The line through $(x, y, z) \neq 0$ is written $(x : y : z)$, so that $(x : y : z) = (\lambda x : \lambda y : \lambda z)$ for $\lambda \neq 0$. These are the [[homogeneous-coordinates]] of the point. It is a compact Hausdorff space with a countable base, a quotient of the unit sphere $S^5$. It is covered by the three open sets $U_x$, $U_y$ and $U_z$ where one coordinate is not $0$. On $U_z$ the map $(x : y : z) \mapsto (x/z, y/z)$ is a homeomorphism onto $\mathbb{C}^2$, the affine part, and the line $z = 0$ is the line at infinity. In the same way $\mathbb{P}^1$ is the space of lines in $\mathbb{C}^2$. Its point $(1 : t)$ is the number $t$ of @ex:rsurf-sphere, and $(0 : 1)$ is $\infty$.
+The projective plane $\mathbb{P}^2$ is the [[complex-projective-space]] $\mathbb{C}P^2$ of G5, the space of complex lines through $0$ in $\mathbb{C}^3$. The line through $(x, y, z) \neq 0$ is written $(x : y : z)$, so that $(x : y : z) = (\lambda x : \lambda y : \lambda z)$ for $\lambda \neq 0$. These are the [[homogeneous-coordinates]] of the point. It is a compact Hausdorff space with a countable base, a quotient of the unit sphere $S^5$. It is covered by the three open sets $U_x$, $U_y$ and $U_z$ where one coordinate is not $0$. On $U_z$ the map $(x : y : z) \mapsto (x/z, y/z)$ is a homeomorphism onto $\mathbb{C}^2$, the affine part, and the line $z = 0$ is the line at infinity. In the same way $\mathbb{P}^1$ is the space of lines in $\mathbb{C}^2$. Its point $(t : 1)$ is the number $t$ of @ex:rsurf-sphere, and $(1 : 0)$ is $\infty$.
 
 A homogeneous polynomial $F(x, y, z)$ of degree $d$ satisfies $F(\lambda x, \lambda y, \lambda z) = \lambda^d F(x, y, z)$. So the zero set $C = \{ F = 0 \}$ in $\mathbb{P}^2$ is well defined. Differentiating this identity in $\lambda$ at $\lambda = 1$ gives Euler's identity [@euler1755],
 $$ x F_x + y F_y + z F_z = d \, F . $$ {#eq:rsurf-euler}
@@ -17,7 +17,7 @@ Let $F(x, y, z)$ be a homogeneous polynomial of degree $d \ge 1$, and let $C$ be
 
 By @eq:rsurf-euler, a common zero of the three partial derivatives is a zero of $F$. So the condition says that $C$ has no singular point.
 
-::: theorem thm:rsurf-projective-curve (Smooth projective curves are compact Riemann surfaces)
+::: theorem thm:rsurf-projective-curve (Components of smooth projective curves are compact Riemann surfaces)
 Let $C$ be a smooth projective plane curve given by $F$ of degree $d$.
 
 1. In the affine coordinates $(x, y)$ of $U_z$, the set $C \cap U_z$ is the zero set of $f(x, y) = F(x, y, 1)$. It is a smooth affine plane curve, or empty if $f$ is constant. The same holds for $U_x$ and $U_y$.
@@ -70,10 +70,10 @@ The real points of the Klein quartic in the chart $z = 1$, the curve $x^3 y + y^
 
 The closure of $y^2 = x^5 - 1$ in $\mathbb{P}^2$ is $y^2 z^3 = x^5 - z^5$, with the one point $(0 : 1 : 0)$ at infinity. In the chart $y = 1$ near that point the equation is $z^3 = x^5 - z^5$, whose partial derivatives all vanish at $(0, 0)$. So the closure is singular there, and Chapter 8 measures how singular it is. A second chart avoids the problem. Put
 $$ u = \frac{1}{x} , \qquad v = \frac{y}{x^3} , \qquad v^2 = \frac{x^5 - 1}{x^6} = u - u^6 . $$ {#eq:rsurf-second-chart}
-The curve $v^2 = u - u^6$ is again of the form of @prop:rsurf-hyperelliptic-chart, since $u - u^6$ has the six distinct roots $0$ and the fifth roots of unity. Glue $y^2 = x^5 - 1$ minus the points with $x = 0$ to $v^2 = u - u^6$ minus the points with $u = 0$, by the biholomorphic map $(x, y) \mapsto (1/x, y/x^3)$. Its inverse is $(u, v) \mapsto (1/u, v/u^3)$. The result is $y^2 = x^5 - 1$ with the one point $(u, v) = (0, 0)$ added over $x = \infty$, which matches the swap of the two values of $y$ along a large loop in Section 1.6. It is compact, as the union of the parts $|x| \le 1$ and $|u| \le 1$, which are closed and bounded. It is Hausdorff by @exr:rsurf-infinity. So it is a compact Riemann surface, which we keep calling $y^2 = x^5 - 1$.
+The curve $v^2 = u - u^6$ is again of the form of @prop:rsurf-hyperelliptic-chart, since $u - u^6$ has the six distinct roots $0$ and the fifth roots of unity. Glue $y^2 = x^5 - 1$ minus the points with $x = 0$ to $v^2 = u - u^6$ minus the points with $u = 0$, by the biholomorphic map $(x, y) \mapsto (1/x, y/x^3)$. Its inverse is $(u, v) \mapsto (1/u, v/u^3)$. The result is $y^2 = x^5 - 1$ with the one point $(u, v) = (0, 0)$ added over $x = \infty$, which matches the swap of the two values of $y$ along a large loop in Section 1.6. It is compact, as the union of the parts $|x| \le 1$ and $|u| \le 1$, which are closed and bounded. It is Hausdorff by @exr:rsurf-infinity. Both pieces are connected by @prop:rsurf-hyperelliptic-chart, and they overlap, so the result is connected. It has a countable base, as the union of two open sets that have one. So it is a compact Riemann surface, which we keep calling $y^2 = x^5 - 1$.
 
 ::: check chk:rsurf-projective-curves
 1. Find the points at infinity of the Fermat curve of degree $d$, and of the Klein quartic.
-2. Show that the conic $xy = z^2$ is smooth, and that $t \mapsto (1 : t^2 : t)$, with $\infty \mapsto (0 : 1 : 0)$, is a bijection from $\mathbb{P}^1$ onto it.
+2. Show that the conic $xy = z^2$ is smooth, and that $t \mapsto (t^2 : 1 : t)$, with $\infty \mapsto (1 : 0 : 0)$, is a bijection from $\mathbb{P}^1$ onto it.
 3. Count the points of the Fermat cubic $x^3 + y^3 = z^3$ over $\mathbb{F}_2$.
 :::

@@ -29,5 +29,5 @@ The genus is a topological invariant, but it does not fix the complex structure.
 ::: check chk:rsurf-genus
 1. Find the genus of the compact Riemann surfaces $\mathbb{P}^1$ and $\mathbb{C}/(\mathbb{Z} + \mathbb{Z} i)$, and the rank of $H_1$ of each.
 2. Count the vertices, edges and faces of the octahedron, and check that the sphere has genus $0$.
-3. The surface $y^2 = h(x)$ with $\deg h = 3$ has four branch points over $\mathbb{P}^1$. Repeat the count by sheets and find its genus.
+3. The surface $y^2 = h(x)$, with $\deg h = 3$ and distinct roots, has four branch points over $\mathbb{P}^1$. Repeat the count by sheets and find its genus.
 :::
