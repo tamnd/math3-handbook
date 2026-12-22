@@ -22,7 +22,7 @@ Chương trình của chương tính các thặng dư bằng công thức hình 
 
 Sau chương này bạn có thể:
 
-- tính thặng dư tại các cực điểm đơn, tại các cực điểm cấp cao hơn và tại vô cùng;
+- tính thặng dư tại các cực điểm đơn, tại các cực điểm cấp cao hơn và ở vô cực;
 - phát biểu và chứng minh định lý thặng dư, và tính các tích phân dọc đường cong đóng từ các thặng dư;
 - tính các tích phân lượng giác, tích phân của hàm hữu tỉ và tích phân Fourier trên đường thẳng, với các ước lượng làm cho các cung phụ triệt tiêu;
 - dùng các chu tuyến có vết lõm và chu tuyến lỗ khóa cho các cực điểm trên đường thẳng, cho các lũy thừa và lôgarit;

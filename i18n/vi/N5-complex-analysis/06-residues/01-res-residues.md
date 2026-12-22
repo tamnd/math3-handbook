@@ -72,11 +72,11 @@ Công thức cần $m - 1$ đạo hàm, và một chuỗi ngắn thường nhanh
 $$ \pi \cot \pi z = \frac{1}{z} - \frac{\pi^2}{3} z - \frac{\pi^4}{45} z^3 - \dots , \qquad 0 < |z| < 1 . $$ {#eq:res-cot-series}
 Chương 5 viết mọi hệ số bằng các số Bernoulli (@prop:laur-bernoulli). Từ @eq:res-cot-series, hàm $\frac{\pi \cot \pi z}{z^2}$ có một cực điểm cấp $3$ tại $0$, và thặng dư của nó là hệ số của $z$ trong $\pi \cot \pi z$, tức là $-\frac{\pi^2}{3}$. Công thức @eq:res-higher-pole sẽ cần hai đạo hàm của $\pi z \cot \pi z$.
 
-## Thặng dư tại vô cùng
+## Thặng dư ở vô cực
 
 Một hàm chỉnh hình trên $|z| > R$ có một chuỗi Laurent $f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$ ở đó, và tích phân của nó trên một đường tròn $C(0, \rho)$ với $\rho > R$ là $2\pi i \, c_{-1}$, như trên. Đường tròn chạy ngược chiều kim đồng hồ quanh $0$, và vì vậy nó chạy theo chiều kim đồng hồ quanh điểm $\infty$ của mặt phẳng mở rộng. Điều này giải thích dấu trong định nghĩa tiếp theo.
 
-::: definition def:res-residue-infinity (Thặng dư tại vô cùng)
+::: definition def:res-residue-infinity (Thặng dư ở vô cực)
 Cho $f$ chỉnh hình trên $|z| > R$. Thặng dư của $f$ tại $\infty$ là
 $$ \operatorname{Res}(f, \infty) = -\frac{1}{2\pi i} \oint_{C(0, \rho)} f(z) \, dz = -c_{-1} , \qquad \rho > R . $$ {#eq:res-residue-infinity}
 :::

@@ -1,5 +1,5 @@
 ---
-title: Điểm vô cùng
+title: Điểm ở vô cực
 source: content/N5-complex-analysis/05-laurent/06-laur-infinity.md
 source_hash: "717e20c5"
 translator: agent
@@ -12,9 +12,9 @@ Chương 1 đã thêm điểm $\infty$ vào mặt phẳng và tạo ra [[riemann
 (a) Phần bên ngoài $|z| > 2$ của đĩa bán kính $2$, với các điểm $2.5$, $3i$ và $-4 - 2i$. (b) Ảnh $0 < |w| < 0.5$ của nó qua $w = 1/z$, với các ảnh $0.4$, $-i/3$ và $-0.2 + 0.1i$. Các điểm xa $0$ đi tới các điểm gần $0$, và đường tròn $|z| = 2$ đi tới đường tròn $|w| = 0.5$.
 :::
 
-## Điểm kỳ dị tại vô cùng
+## Điểm kỳ dị ở vô cực
 
-::: definition def:laur-infinity (Điểm kỳ dị tại vô cùng)
+::: definition def:laur-infinity (Điểm kỳ dị ở vô cực)
 Cho $f$ chỉnh hình trên $\{ |z| > R \}$ với một $R \ge 0$ nào đó. Khi đó $f$ có một điểm kỳ dị cô lập tại $\infty$. Đặt $g(w) = f(1/w)$ với $0 < |w| < 1/R$. Điểm kỳ dị của $f$ tại $\infty$ là bỏ được, là một cực điểm cấp $m$ hay là cốt yếu khi điểm kỳ dị của $g$ tại $0$ là như vậy.
 :::
 
@@ -33,7 +33,7 @@ Nếu $f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$ là chuỗi Laurent trên $|z| > 
 
 Chuỗi Taylor $f(z) = \sum_{n \ge 0} a_n z^n$ của một hàm nguyên hội tụ trên toàn mặt phẳng (@thm:cif-analytic). Nó cũng là chuỗi Laurent trên $|z| > 0$. Vậy phần chính của $f$ tại $\infty$ là $\sum_{n \ge 1} a_n z^n$, và ba loại cho ngay định lý sau.
 
-::: theorem thm:laur-entire-polynomial (Hàm nguyên tại vô cùng)
+::: theorem thm:laur-entire-polynomial (Hàm nguyên ở vô cực)
 Cho $f$ là hàm nguyên.
 
 1. Điểm $\infty$ là một điểm kỳ dị bỏ được của $f$ khi và chỉ khi $f$ là hằng.

@@ -12,7 +12,7 @@ Hàm $f(z) = z^2$ của một biến phức $z = x + iy$ là ánh xạ $(x, y) \
 (a) Lưới các đường $x = k/4$ và $y = k/4$, $k = 0, \dots, 6$, trong mặt phẳng $z$. (b) Ảnh của nó qua $z \mapsto z^2$. Đường $x = a$ biến thành parabol $u = a^2 - v^2/4a^2$, và đường $y = b$ biến thành parabol $u = v^2/4b^2 - b^2$. Điểm $1 + i$ biến thành $2i$, tại đó ảnh của $x = 1$ và của $y = 1$ cắt nhau theo góc vuông.
 :::
 
-Chương này xây dựng số phức như các cặp số thực, với một phép nhân vừa quay vừa co giãn, và thêm một điểm ở vô cùng để biến mặt phẳng thành một mặt cầu compact. Sau đó chương định nghĩa đạo hàm phức bằng tỉ sai phân của N1 với một số gia phức. Sự tồn tại của nó tương đương với các phương trình Cauchy-Riemann, các phương trình này nói rằng đạo hàm thực là một phép quay và một phép co giãn.
+Chương này xây dựng số phức như các cặp số thực, với một phép nhân vừa quay vừa co giãn, và thêm một điểm ở vô cực để biến mặt phẳng thành một mặt cầu compact. Sau đó chương định nghĩa đạo hàm phức bằng tỉ sai phân của N1 với một số gia phức. Sự tồn tại của nó tương đương với các phương trình Cauchy-Riemann, các phương trình này nói rằng đạo hàm thực là một phép quay và một phép co giãn.
 
 ## Mục tiêu
 

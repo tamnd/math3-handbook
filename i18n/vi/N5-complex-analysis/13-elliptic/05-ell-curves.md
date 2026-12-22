@@ -13,7 +13,7 @@ Phương trình vi phân @eq:ell-differential-equation nói rằng điểm $(\wp
 ::: definition def:ell-elliptic-curve (Đường cong eliptic)
 Cho $g_2, g_3 \in \mathbb{C}$ với $g_2^3 - 27 g_3^2 \ne 0$. **Đường cong eliptic** với các bất biến này là tập
 $$ E = \{ (x, y) \in \mathbb{C}^2 : y^2 = 4x^3 - g_2 x - g_3 \} \cup \{ O \} , $$
-trong đó $O$ là một điểm bổ sung, *điểm vô cùng*.
+trong đó $O$ là một điểm bổ sung, *điểm ở vô cực*.
 :::
 
 ::: lean def:ell-elliptic-curve

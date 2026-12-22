@@ -60,7 +60,7 @@ reviewed_by: ""
 
 ::: solution exr:frob-rodrigues-small
 1. $\frac{1}{8} \frac{d^2}{dt^2} (t^4 - 2t^2 + 1) = \frac18 (12 t^2 - 4) = \frac12 (3t^2 - 1)$. Và $\frac{1}{48} \frac{d^3}{dt^3} (t^6 - 3t^4 + 3t^2 - 1) = \frac{1}{48} (120 t^3 - 72 t) = \frac12 (5t^3 - 3t)$.
-2. Hàm $(t^2 - 1)^n$ là hàm chẵn, và đạo hàm cấp $n$ của nó có tính chẵn lẻ của $n$: nếu $g(-t) = g(t)$ thì $g^{(n)}(-t) = (-1)^n g^{(n)}(t)$. Số hạng dẫn đầu $t^{2n}$ của $(t^2 - 1)^n$ có đạo hàm cấp $n$ là $\frac{(2n)!}{n!} t^n$, nên hệ số dẫn đầu của $P_n$ là $\frac{(2n)!}{2^n n! \, n!}$.
+2. Hàm $(t^2 - 1)^n$ là hàm chẵn, và đạo hàm cấp $n$ của nó có tính chẵn lẻ của $n$: nếu $g(-t) = g(t)$ thì $g^{(n)}(-t) = (-1)^n g^{(n)}(t)$. Hạng tử cao nhất $t^{2n}$ của $(t^2 - 1)^n$ có đạo hàm cấp $n$ là $\frac{(2n)!}{n!} t^n$, nên hệ số dẫn đầu của $P_n$ là $\frac{(2n)!}{2^n n! \, n!}$.
 :::
 
 ::: solution exr:frob-indicial-three

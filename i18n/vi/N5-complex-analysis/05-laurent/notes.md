@@ -18,4 +18,4 @@ Chương 6 gọi hệ số $c_{-1}$ là thặng dư và dùng nó để tính t�
 
 ## Sách khác
 
-[@ahlfors1979, Chapters 4 and 5] chứng minh các định lý của Riemann và của Casorati và Weierstrass theo cùng cách và trình bày chuỗi Laurent cùng với phân thức đơn giản. [@steinshakarchi2003, Chapter 3] trình bày các điểm kỳ dị cùng với điểm vô cùng.
+[@ahlfors1979, Chapters 4 and 5] chứng minh các định lý của Riemann và của Casorati và Weierstrass theo cùng cách và trình bày chuỗi Laurent cùng với phân thức đơn giản. [@steinshakarchi2003, Chapter 3] trình bày các điểm kỳ dị cùng với điểm ở vô cực.
