@@ -56,7 +56,7 @@ Cho $1 \le p < \infty$ và $\operatorname{rank} B \le k$. Hãy chứng minh $\lV
 
 ::: exercise exr:eym-torgerson {level=3}
 1. Hãy chứng tỏ các điểm $Y = Q_r \Lambda_r^{1/2}$ của @thm:eym-torgerson có trung bình 0, tức là $\mathbf{1}^{\mathsf T} Y = 0$.
-2. Bốn điểm tạo thành một chu trình, trong đó các điểm kề nhau cách nhau 1 và các điểm đối diện cách nhau 2. Hãy kiểm tra rằng đây là một metric. Hãy viết $D$, tính $B$ và các trị riêng của nó, và kết luận rằng không có các điểm nào trong bất kỳ $\mathbb{R}^k$ nào có các khoảng cách này.
+2. Bốn điểm tạo thành một chu trình, trong đó các điểm kề nhau cách nhau 1 và các điểm đối diện cách nhau 2. Hãy kiểm tra rằng đây là một mêtric. Hãy viết $D$, tính $B$ và các trị riêng của nó, và kết luận rằng không có các điểm nào trong bất kỳ $\mathbb{R}^k$ nào có các khoảng cách này.
 :::
 
 ::: exercise exr:eym-direction-stability {level=3}

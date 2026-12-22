@@ -122,7 +122,7 @@ Với chuẩn 2, $\lVert A - B \rVert_2 = \sigma_1(A - B) \ge \sigma_{k+1}(A)$, 
 
 ::: solution exr:eym-torgerson
 1. Ta có $B \mathbf{1} = 0$. Các vectơ riêng $q_1, \dots, q_r$ ứng với các trị riêng khác không, nên chúng trực giao với $\mathbf{1}$, một vectơ riêng ứng với trị riêng 0. Vậy $\mathbf{1}^{\mathsf T} Q_r = 0$ và $\mathbf{1}^{\mathsf T} Y = \mathbf{1}^{\mathsf T} Q_r \Lambda_r^{1/2} = 0$.
-2. Khoảng cách giữa các điểm khác nhau là dương. Ba điểm bất kỳ trong bốn điểm tạo thành hai cặp kề nhau và một cặp đối diện, với các cạnh 1, 1 và 2. Vì $2 \le 1 + 1$, bất đẳng thức tam giác đúng, nên đây là một metric. Với các điểm xếp theo thứ tự của chu trình,
+2. Khoảng cách giữa các điểm khác nhau là dương. Ba điểm bất kỳ trong bốn điểm tạo thành hai cặp kề nhau và một cặp đối diện, với các cạnh 1, 1 và 2. Vì $2 \le 1 + 1$, bất đẳng thức tam giác đúng, nên đây là một mêtric. Với các điểm xếp theo thứ tự của chu trình,
 $$ D = \begin{pmatrix} 0 & 1 & 4 & 1 \\ 1 & 0 & 1 & 4 \\ 4 & 1 & 0 & 1 \\ 1 & 4 & 1 & 0 \end{pmatrix} . $$
 Mọi trung bình hàng và trung bình chung đều bằng $\frac32$, nên $b_{ij} = -\frac12 (d_{ij} - \frac32)$. Vậy $B$ là ma trận vòng có hàng đầu tiên $(\frac34, \frac14, -\frac54, \frac14)$. Các vectơ riêng của nó là $(1, \omega, \omega^2, \omega^3)$ với $\omega = 1, \mathrm{i}, -1, -\mathrm{i}$. Các trị riêng là $\frac34 + \frac14 \omega - \frac54 \omega^2 + \frac14 \omega^3$, tức là 0, 2, $-1$ và 2. Trị riêng $-1$ âm, nên theo @thm:eym-torgerson không có các điểm nào trong bất kỳ $\mathbb{R}^k$ nào có các khoảng cách này.
 :::
