@@ -27,7 +27,7 @@ From this book you need:
 - Chapter 3: morphisms, products of projective spaces and [[birational-equivalence|birational]] maps.
 - Chapter 5: the projective tangent space and smooth forms (@prop:tspc-smooth-form).
 - Chapter 7: Bézout's theorem for conics (@sec:cubs-six-points only).
-- Chapter 9: the [[blow-up-at-point|blow-up]] of a point and the classes of curves on the plane blown up at points (@sec:cubs-six-points and @sec:cubs-configuration only).
+- Chapter 9: the blow-up of a point and the classes of curves on the plane blown up at points (@sec:cubs-six-points and @sec:cubs-configuration only).
 - Chapter 10: every cubic surface contains a line (@thm:grsm-lines-surfaces).
 
 From A3 you need the action of a group on a finite set.
