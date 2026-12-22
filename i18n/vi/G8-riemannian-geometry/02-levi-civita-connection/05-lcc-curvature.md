@@ -50,7 +50,7 @@ Hình vẽ gợi ý rằng $R$ đo phép vận chuyển quanh các vòng nhỏ. 
 ## Khi nào có khung song song
 
 ::: definition def:lcc-flat (Liên thông phẳng)
-Một **liên thông phẳng** là một liên thông có độ cong bằng $0$. Với một mặt, G3 gọi trường hợp độ cong bằng $0$ là “mặt dẹt”.
+Một **liên thông phẳng** là một liên thông có độ cong bằng $0$. Với một mặt có mêtric của nó, G3 gọi trường hợp này là “mặt dẹt”.
 :::
 
 ::: theorem thm:lcc-flat (Độ cong bằng 0 và các khung song song)
