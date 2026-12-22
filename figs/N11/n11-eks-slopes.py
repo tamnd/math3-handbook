@@ -1,4 +1,4 @@
-"""N11, Chapter 10, fig:eks-slopes. The upper contact set of u = (1 - |x|^2)(1 + 2.2 x_1^2) on the unit disk, and its slopes.
+"""N11, Chapter 10, fig:eks-slopes. The upper contact set of u = (1 - |x|^2)(1 + 2.2 x_1^2), and its slopes.
 
 The program finds the contact set by a direct test against a grid of the disk, and the set of slopes p for which the
 largest value of u - p x is inside the disk. It checks that the area of the slopes is the integral of |det D^2 u| over
@@ -87,9 +87,9 @@ assert abs(AREA - MASS) < 0.03 * AREA, (AREA, MASS)
 M = u(TOP, 0)
 assert min(RAD) > M / 2
 
-ALT = ("(a) A disk with a white ellipse in its middle. The rest of the disk is shaded, dark in the left half and light "
-       "in the right half. (b) One region in the plane of slopes with a light left half and a dark right half, and a "
-       "small circle about the origin inside it.")
+ALT = ("(a) A disk with a white ellipse in its middle. The left half of the rest is gray and the right half has a color. "
+       "(b) One region in the plane of slopes. Its left half has the color and its right half is gray. A small circle "
+       "about the origin is inside it.")
 
 
 @figure("n11-eks-slopes", size=(FULL * 0.9, 2.3), panels=2, share=False, aspect="equal", alt=ALT)
