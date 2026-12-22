@@ -27,7 +27,7 @@ Mặt cầu $x^2 + y^2 + z^2 = 1$ bị cắt bởi các mặt bậc $1$, $2$ và
 *Phần 2, khác rỗng.* Nón $C(X) \subseteq \mathbb{A}^{n + 1}$ bất khả quy, và số chiều của nó là $r + 1$ (@lem:vdim-cone). Đa thức $F$ là một hàm trên $C(X)$ triệt tiêu tại gốc tọa độ, nhưng không triệt tiêu ở mọi nơi. Cho $W$ là một thành phần của tập không điểm của nó chứa gốc tọa độ. Theo phần 1 số chiều của nó là $r$. Nếu $r \ge 1$ thì $W$ có một điểm khác gốc tọa độ, và điểm này cho một điểm của $X \cap V(F)$. Nếu $r = 0$ thì $X$ là một điểm, và $F$ khác $0$ ở đó.
 :::
 
-Chứng minh của phần 1 cần đến việc mọi xích cực đại gồm các iđêan nguyên tố trong $k[X]$ có cùng độ dài. Định lý iđêan chính nói rằng $W$ *lớn* nhất có thể bên dưới $X$. Chỉ có độ dài bằng nhau của các xích mới biến điều này thành con số $\dim W$.
+Chứng minh của phần 1 cần đến việc mọi xích tối đại gồm các iđêan nguyên tố trong $k[X]$ có cùng độ dài. Định lý iđêan chính nói rằng $W$ *lớn* nhất có thể bên dưới $X$. Chỉ có độ dài bằng nhau của các xích mới biến điều này thành con số $\dim W$.
 
 ::: corollary cor:vdim-many-equations (Nhiều phương trình)
 Cho $X$ bất khả quy có số chiều $r$.
