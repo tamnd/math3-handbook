@@ -533,6 +533,8 @@ symbols:
         meaning: a positive linear functional on C_c(X), or a bounded linear functional on C_0(X)
       - scope: G2/04-wallpaper-groups
         meaning: the lattice of the translation vectors of a group
+      - scope: G6/07-abel-jacobi
+        meaning: the lattice of the vectors \Pi(c) in \mathbb{C}^g
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -3510,6 +3512,8 @@ symbols:
     local:
       - scope: G3
         meaning: an angle function of the unit tangent of a plane curve
+      - scope: G6/07-abel-jacobi
+        meaning: the Riemann theta function
   - latex: '\psi(.)'
     meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
     concept: chebyshev-function
@@ -3624,6 +3628,8 @@ symbols:
         meaning: the Ackermann-Péter function, A(0, n) = n + 1, A(m + 1, 0) = A(m, 1), A(m + 1, n + 1) = A(m, A(m + 1, n))
       - meaning: the number of integer points of x^2 + 2y^2 + 8z^2 = m, Tunnell's first count, as A(m)
         scope: T4/11-congruent-numbers
+      - scope: G6/07-abel-jacobi
+        meaning: the Abel-Jacobi map, and its extension to divisors
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -4945,6 +4951,9 @@ symbols:
     meaning: the angle of parallelism Pi(d) at the distance d, with tan(Pi(d)/2) = e^{-d}
     concept: angle-of-parallelism
     volume: G2
+    local:
+      - scope: G6/07-abel-jacobi
+        meaning: the vector of the integrals of \omega_1, \dots, \omega_g over c
   # G2 Classical Geometry, Chapter 11
   - latex: '\iota_{.}'
     meaning: the inversion in a generalized circle C, as \iota_C, or in the circle with the centre a and the radius r, as \iota_{a,r}
@@ -7771,6 +7780,8 @@ symbols:
     local:
       - scope: C8/02-lagrangian-mechanics
         meaning: the vector field on TQ whose integral curves are the lifts of the motions
+      - scope: G6/07-abel-jacobi
+        meaning: the period matrix, with Z_{kj} = \int_{b_k} \omega_j
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -8049,6 +8060,15 @@ symbols:
   - latex: 'E^\star'
     meaning: the closure of the forms star df with f of compact support, in the square integrable 1-forms; E is the closure of the forms df
     concept: square-integrable-form
+    volume: G6
+  # G6 Riemann Surfaces, Chapter 7
+  - latex: '\operatorname{Jac} .'
+    meaning: the Jacobian C^g/Lambda of a compact Riemann surface X
+    concept: jacobian-riemann-surface
+    volume: G6
+  - latex: '\operatorname{Sym}^{.} .'
+    meaning: the symmetric power of order d of a compact Riemann surface X, the effective divisors of degree d
+    concept: symmetric-power-surface
     volume: G6
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'
