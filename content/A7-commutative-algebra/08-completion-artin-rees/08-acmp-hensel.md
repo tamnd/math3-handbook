@@ -22,7 +22,7 @@ Since $a_{n+1} - a_n \in \mathfrak{m}^{2^n}$ and $A$ is complete, there is a $b 
 For uniqueness let $f(b) = f(b') = 0$ with $b \equiv b' \equiv a \pmod{\mathfrak{m}}$, and put $h = b' - b \in \mathfrak{m}$. By @eq:acmp-taylor, $0 = h(f'(b) + gh)$. The second factor is not in $\mathfrak{m}$, so it is a unit, and $h = 0$.
 :::
 
-Here $a$ modulo $\mathfrak{m}$ is a simple root of $f$ over the residue field. This is the statement for monic $f$, and the proof does not use that $f$ is monic. For $\mathbb{Z}_p$ it is the classical lemma of Hensel. The condition $f'(a) \notin \mathfrak{m}$ matters: $x^2 - 5$ has the root $0$ modulo $5$, and no root in $\mathbb{Z}_5$. The lemma also shows a difference between a ring and its completion. In $\mathbb{Z}_{(5)}$ the polynomial $x^2 + 1$ has the simple root $2$ modulo $5$ and no root.
+Here $a$ modulo $\mathfrak{m}$ is a simple root of $f$ over the residue field. Many books state the lemma for monic $f$, but the proof does not use this. For $\mathbb{Z}_p$ it is the classical lemma of Hensel. The condition $f'(a) \notin \mathfrak{m}$ matters: $x^2 - 5$ has the root $0$ modulo $5$, and no root in $\mathbb{Z}_5$. The lemma also shows a difference between a ring and its completion. In $\mathbb{Z}_{(5)}$ the polynomial $x^2 + 1$ has the simple root $2$ modulo $5$ and no root.
 
 ::: algorithm alg:acmp-newton (Newton's method modulo $p^n$)
 Input: a polynomial $f$ over $\mathbb{Z}$, a prime $p$, an integer $a$ with $f(a) \equiv 0$ and $f'(a) \not\equiv 0 \pmod p$, and $n \ge 1$. Output: the root $b$ of $f$ modulo $p^n$ with $b \equiv a \pmod p$.
@@ -50,7 +50,7 @@ For $f = x^2 + 1$ and $p = 5$, start with $a = 2$. The first step works modulo $
 Newton's method for $x^2 + 1$ from the root $2$ modulo $5$. Each row shows the base-5 digits of $a_n$, with the lowest digit on the right. The correct digits are shaded. Their number doubles in each step: $1$, $2$, $4$, $8$.
 :::
 
-The lemma gives new elements of complete rings. In $k[[x]]$ with $2 \neq 0$ in $k$, the polynomial $T^2 - (1 + x)$ has the simple root $1$ modulo $(x)$. So $1 + x$ has a square root in $k[[x]]$, as @ex:acmp-quotient needs. In $\mathbb{Z}_p$ the polynomial $x^{p-1} - 1$ has $p - 1$ simple roots modulo $p$. So $\mathbb{Z}_p$ contains $p - 1$ roots of unity, one for each nonzero residue.
+The lemma gives new elements of complete rings. In $k[[x]]$ with $2 \neq 0$ in $k$, the polynomial $T^2 - (1 + x)$ has the simple root $1$ modulo $(x)$. So $1 + x$ has a square root in $k[[x]]$, as @ex:acmp-quotient needs. In $\mathbb{Z}_p$ the polynomial $x^{p-1} - 1$ has $p - 1$ simple roots modulo $p$. So $\mathbb{Z}_p$ contains $p - 1$ different roots of $x^{p-1} - 1$, one for each nonzero residue.
 
 ## Cohen's structure theorem
 

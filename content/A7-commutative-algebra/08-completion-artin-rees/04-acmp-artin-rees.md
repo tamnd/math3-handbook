@@ -53,14 +53,14 @@ $$ I^nN \subseteq N \cap I^nM \subseteq I^{n-c}N \qquad \text{for all } n \ge c 
 The filtration $(I^nM)$ is stable, so $M^* = \bigoplus I^nM\,t^n$ is a finitely generated $A[It]$-module by @lem:acmp-stable-finite. Put $N^* = \bigoplus (N \cap I^nM)\,t^n$. It is closed under $A[It]$, since $I^i(N \cap I^nM) \subseteq N \cap I^{i+n}M$. So it is a submodule of $M^*$. By @prop:acmp-rees-noetherian the ring $A[It]$ is Noetherian, so $N^*$ is finitely generated (A4, @prop:noeth-fg-module). By @lem:acmp-stable-finite, now for the finitely generated module $N$, the filtration $(N \cap I^nM)$ is stable. This is @eq:acmp-artin-rees, and @eq:acmp-sandwich follows since $N \cap I^cM \subseteq N$.
 :::
 
-This statement is the **Artin-Rees lemma**. By @eq:acmp-sandwich the topology that $N$ inherits from $M$ is the $I$-adic topology of $N$. This part is an equality of topologies, and the bounded shift $c$ says more.
+This statement is the **Artin-Rees lemma**. By @eq:acmp-sandwich the topology that $N$ inherits from $M$ is the $I$-adic topology of $N$. We call the least $c$ in @eq:acmp-artin-rees the shift.
 
 ::: example ex:acmp-artin-rees (The shift for a principal ideal)
 Let $M = A = \mathbb{Z}$, $I = (2)$ and $N = (12)$. Then $N \cap I^n = (12)$ for $n \le 2$, and $N \cap I^n = (3 \cdot 2^n) = I^{n-2}N$ for $n \ge 2$. The shift is $c = 2$, the exponent of $2$ in $12$ (@fig:acmp-artin-rees). Now let $A = k[x_1, \dots, x_m]$, $I = (x_1, \dots, x_m)$ and $N = (f)$, where $f \neq 0$ has lowest terms of degree $d$. The lowest terms of a product $gf$ are the product of the lowest terms, since $A$ is a domain. So $gf \in I^n$ exactly when $g \in I^{n-d}$, for $n \ge d$, and $N \cap I^n = I^{n-d}N$. The shift is the order of $f$ at the origin.
 :::
 
 ::: figure fig:acmp-artin-rees {fig=a7-acmp-artin-rees width=0.8}
-Two filtrations of $N = (12)$ in $\mathbb{Z}$ for $I = (2)$. The left column shows the induced filtration $N \cap I^n$, and the right column the stable filtration $I^nN$. From $n = 2$ on, each entry on the left equals the entry two steps higher on the right.
+Two filtrations of $N = (12)$ in $\mathbb{Z}$ for $I = (2)$. The left column shows the induced filtration $N \cap I^n$, and the right column the filtration $I^nN$. From $n = 2$ on, each entry on the left equals the entry two steps higher on the right.
 :::
 
 Both hypotheses are needed. Take $M = \mathbb{Q}$ over $\mathbb{Z}$, $I = (2)$ and $N = \mathbb{Z}$. Then $I^nM = \mathbb{Q}$, so $N \cap I^nM = \mathbb{Z}$ for all $n$, and this filtration is not stable. Here $M$ is not finitely generated. A ring that is not Noetherian appears in @ex:acmp-roots-of-x.

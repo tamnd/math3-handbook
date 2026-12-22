@@ -17,7 +17,7 @@ $$ N = \{ x \in M : (1 - a)x = 0 \text{ for some } a \in I \} . $$
 1. Let $c$ be as in @thm:acmp-artin-rees for $N \subseteq M$. Since $N \subseteq I^{c+1}M$,
 $$ N = N \cap I^{c+1}M = I(N \cap I^cM) = IN . $$
 The module $N$ is finitely generated, by A4, @prop:noeth-fg-module. Apply the determinant trick (@lem:intx-determinant-trick) to the identity map of $N$. It gives $a_1, \dots, a_m \in I$ with $(1 + a_1 + \dots + a_m)N = 0$, so $r = -(a_1 + \dots + a_m)$ has $(1 - r)N = 0$. This proves one inclusion of the last claim. For the other, let $x = ax$ with $a \in I$. Then $x = a^nx \in I^nM$ for every $n$.
-2. We have $IN = N$ with $I \subseteq J(A)$, so $J(A)N = N$, and $N = 0$ by Nakayama's lemma (A6, @thm:jrad-nakayama). In a local ring the Jacobson radical is the maximal ideal, which contains every $I \neq A$.
+2. We have $IN = N$, and $I$ lies in the Jacobson radical. So $N = 0$ by Nakayama's lemma (A6, @thm:jrad-nakayama). In a local ring the Jacobson radical is the maximal ideal, which contains every $I \neq A$.
 3. Take $M = A$. In part 1, $1 - r \neq 0$ since $1 \notin I$. In a domain $(1 - r)N = 0$ then gives $N = 0$.
 :::
 

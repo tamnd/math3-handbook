@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:acmp-opening
 1. By @eq:acmp-four-squares, $182^2 + 1 = 53 \cdot 625$. So $(182 + 625s)^2 + 1 \equiv 625(53 + 364s) \pmod{5^5}$. We need $53 + 364s \equiv 3 + 4s \equiv 0 \pmod 5$, so $s = 3$, and the root is $182 + 1875 = 2057$.
-2. The squares modulo $4$ are $0$ and $1$, and $-1 \equiv 3$. For $p = 2$ the coefficient $2x$ of $s$ is $0$ modulo $2$, so the linear equation for $s$ has no solution.
+2. The squares modulo $4$ are $0$ and $1$, and $-1 \equiv 3$. For $p = 2$ start with $1^2 + 1 = 2$. The coefficient $2x$ of $s$ is $0$ modulo $2$, so the equation for $s$ is $1 + 0 \cdot s \equiv 0 \pmod 2$, which has no solution.
 3. No. If $x^2 = 5$, then $x \equiv 0 \pmod 5$, so $x^2 \equiv 0 \pmod{25}$, but $5 \not\equiv 0 \pmod{25}$.
 :::
 
@@ -122,7 +122,7 @@ So $f = (x - p)g$. The kernel of $\varphi$ is $(x - p)$, and $\varphi$ is onto.
 
 ::: solution exr:acmp-krull
 1. Let $c$ be as in @eq:acmp-artin-rees. Since $N \subseteq I^nM$ for all $n$, $N = N \cap I^{c+1}M = I(N \cap I^cM) = IN$.
-2. $N$ is finitely generated, since $A$ is Noetherian. With $N = (y_1, \dots, y_q)$ and $y_i = \sum_j p_{ij}y_j$, $p_{ij} \in I$, multiply the relations by the adjugate of $1 - (p_{ij})$. The determinant $\delta = \det(1 - (p_{ij}))$ kills every $y_j$, and $\delta \equiv 1 \pmod I$. So $r = 1 - \delta \in I$ has $(1 - r)N = 0$. So each $x \in N$ satisfies $(1 - r)x = 0$. Conversely, if $x = ax$ with $a \in I$, then $x = a^nx \in I^nM$ for all $n$, so $x \in N$. If $I \subseteq J(A)$, then $1 - r$ is a unit, so $N = 0$. In a local ring every ideal $I \neq A$ lies in the maximal ideal $J(A)$. If $A$ is a domain, $M = A$ and $I \neq A$, then $1 - r \neq 0$, since $1 \notin I$. So $(1 - r)N = 0$ forces $N = 0$.
+2. $N$ is finitely generated, since $A$ is Noetherian. With $N = (y_1, \dots, y_q)$ and $y_i = \sum_j p_{ij}y_j$, $p_{ij} \in I$, multiply the relations by the adjugate of $1 - (p_{ij})$. The determinant $\delta = \det(1 - (p_{ij}))$ kills every $y_j$, and $\delta \equiv 1 \pmod I$. So $r = 1 - \delta \in I$ has $(1 - r)N = 0$. So each $x \in N$ satisfies $(1 - r)x = 0$. Conversely, if $x = ax$ with $a \in I$, then $x = a^nx \in I^nM$ for all $n$, so $x \in N$. If $I$ lies in the Jacobson radical, then $1 - r$ is a unit, so $N = 0$. In a local ring every ideal $I \neq A$ lies in the maximal ideal, which is the Jacobson radical. If $A$ is a domain, $M = A$ and $I \neq A$, then $1 - r \neq 0$, since $1 \notin I$. So $(1 - r)N = 0$ forces $N = 0$.
 3. Here $x^2 = x$, so $I^n = I$ for $n \ge 1$, and $N = I = (x)$. The element $r = x$ has $(1 - x)x = 0$. The completion is $\hat{A} = A/I = k$. In fact $A \cong k \times k$, and the completion keeps the factor where $x = 0$.
 :::
 
@@ -148,7 +148,7 @@ So $f = (x - p)g$. The kernel of $\varphi$ is $(x - p)$, and $\varphi$ is onto.
 :::
 
 ::: solution exr:acmp-compute
-The results are $7$, $57$, $182$, $2057$ and $14557$. The digits of $14557$ are $2, 1, 2, 1, 3, 4$, since $14557 = 2 + 5 + 2 \cdot 25 + 125 + 3 \cdot 625 + 4 \cdot 3125$, and the shorter results are the partial sums $7$, $57$, $182$ and $2057$. For $n = 1000$ the number $e$ takes the values $1, 2, 4, \dots, 512, 1000$. These are ten steps, with one evaluation of $f$ and $f'$ in each.
+The results are $7$, $57$, $182$, $2057$ and $14557$. The digits of $14557$ are $2, 1, 2, 1, 3, 4$, since $14557 = 2 + 5 + 2 \cdot 25 + 125 + 3 \cdot 625 + 4 \cdot 3125$, and the shorter results are the partial sums $7$, $57$, $182$ and $2057$. For $n = 1000$ the number $e$ takes the values $1, 2, 4, \dots, 512, 1000$. These are ten steps of the algorithm, with one evaluation of $f$ and $f'$ in each.
 :::
 
 ::: solution exr:acmp-lean

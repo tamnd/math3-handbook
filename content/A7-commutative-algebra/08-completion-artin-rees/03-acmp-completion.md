@@ -37,7 +37,7 @@ For every ring $A$, the completion of $A[x_1, \dots, x_n]$ at $(x_1, \dots, x_n)
 :::
 
 ::: proof
-Let $\mathfrak{a} = (x_1, \dots, x_n)$. The ideal $\mathfrak{a}^m$ consists of the polynomials whose terms all have degree at least $m$. So each class modulo $\mathfrak{a}^m$ has one representative of degree less than $m$. A compatible sequence is a sequence of polynomials $f_m$ of degree less than $m$, where $f_m$ is $f_{m+1}$ without its terms of degree $m$. This is the same as one formal sum of terms, a power series $f$ with the truncations $f_m$ (@fig:acmp-power-series). The terms of degree less than $m$ of a sum or a product depend only on such terms of the factors, so the operations agree.
+Let $\mathfrak{a} = (x_1, \dots, x_n)$. The ideal $\mathfrak{a}^m$ consists of the polynomials whose terms all have degree at least $m$. So each class modulo $\mathfrak{a}^m$ has one representative of degree less than $m$. A compatible sequence is a sequence of polynomials $s_m$ of degree less than $m$, where $s_m$ is $s_{m+1}$ without its terms of degree $m$. This is the same as one formal sum of terms, a power series $f$ with the truncations $s_m$ (@fig:acmp-power-series). The terms of degree less than $m$ of a sum or a product depend only on such terms of the factors, so the operations agree.
 :::
 
 ::: figure fig:acmp-power-series {fig=a7-acmp-power-series width=0.75}
@@ -47,7 +47,7 @@ The power series $1/(1 - x) = 1 + x + x^2 + \cdots$ in $k[[x]]$. Its truncations
 We compute with a power series up to a fixed degree. The inverse of $f = f_0 + f_1x + \cdots$ exists exactly when $f_0$ is a unit. Its coefficients come from $f g = 1$, one after the other.
 
 ::: algorithm alg:acmp-power-series (The inverse of a truncated power series)
-Input: $f$ modulo $x^m$ over the field $\mathbb{F}_p$, with $f_0 \neq 0$. Output: $g$ modulo $x^m$ with $fg = 1$.
+Input: a prime $p$, an integer $m \ge 1$, and $f$ modulo $x^m$ over the field $\mathbb{F}_p$, with $f_0 \neq 0$. Output: $g$ modulo $x^m$ with $fg = 1$.
 
 1. Put $g_0 = f_0^{-1}$.
 2. For $n = 1, \dots, m - 1$ put $g_n = -g_0(f_1g_{n-1} + f_2g_{n-2} + \dots + f_ng_0)$.
@@ -73,7 +73,7 @@ Input: a prime $p$, integers $a$ and $b$ with $p \nmid b$, and $n \ge 0$. Output
 2. Replace $a$ with $(a - bc)/p$.
 :::
 
-The step is correct, since $a/b = c + p\,a'/b$ with $a' = (a - bc)/p$. For $1/3$ in $\mathbb{Z}_5$ the values of $a$ are $1, -1, -2, -1, -2, \dots$, and the digits are $2, 3, 1, 3, 1, \dots$. The digits of a fraction are periodic from some point on, because $a$ takes only finitely many values. A square root of $-1$ in $\mathbb{Z}_5$ is not rational, so its digits $2, 1, 2, 1, 3, 4, \dots$ are not periodic.
+The step is correct, since $a/b = c + p\,a'/b$ with $a' = (a - bc)/p$. For $1/3$ in $\mathbb{Z}_5$ the values of $a$ are $1, -1, -2, -1, -2, \dots$, and the digits are $2, 3, 1, 3, 1, \dots$. The digits of a fraction are periodic from some point on: since $|a'| \le \max(|a|, |b|)$, the number $a$ takes only finitely many values. Conversely, digits that are periodic from some point on give a fraction. If a block of $l$ digits with the value $u$ repeats, its sum is $u(1 + p^l + p^{2l} + \cdots) = u/(1 - p^l)$, and the digits before it only add an integer and a factor $p^j$. A square root of $-1$ in $\mathbb{Z}_5$ is not rational, so its digits $2, 1, 2, 1, 3, 4, \dots$ never become periodic.
 
 ## The completion is complete
 
@@ -97,7 +97,7 @@ The sum $\eta_i = \sum_{j \ge n} y_{ij}$ defines an element of $\hat{M}$. Then $
 By @eq:acmp-same-quotients the towers of $M$ and $\hat{M}$ are the same, and $\hat{M}$ maps isomorphically to the limit of its own tower. For $\hat{A}$ note that $I^n\hat{A} = (I\hat{A})^n$.
 :::
 
-In a Noetherian ring every ideal is finitely generated, so there the proposition always applies. For an ideal that is not finitely generated, $\hat{M}$ can fail to be complete.
+In a Noetherian ring every ideal is finitely generated, so there the proposition always applies. For an ideal that is not finitely generated, $\hat{M}$ can fail to be complete. We do not prove this here.
 
 ::: proposition prop:acmp-local (Completion at a maximal ideal)
 Let $\mathfrak{m}$ be a maximal ideal of a ring $A$, and $\hat{A}$ the $\mathfrak{m}$-adic completion.

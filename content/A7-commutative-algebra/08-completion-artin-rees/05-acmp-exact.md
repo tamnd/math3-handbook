@@ -31,7 +31,7 @@ For part 2, the filtration $(N \cap I^nM)$ of $N$ is stable by @thm:acmp-artin-r
 
 An exact sequence $N \to M \to L$ of finitely generated modules over a Noetherian ring stays exact too. Cut it into short exact sequences at the image of $N$ in $M$ and the image of $M$ in $L$.
 
-Part 2 needs finite generation. For $\mathbb{Z} \subset \mathbb{Q}$ and $I = (p)$, the completion of $\mathbb{Z}$ is $\mathbb{Z}_p$, but $p^n\mathbb{Q} = \mathbb{Q}$ gives $\hat{\mathbb{Q}} = 0$. So $\hat{\mathbb{Z}} \to \hat{\mathbb{Q}}$ is not injective.
+Part 2 needs finite generation. For $\mathbb{Z} \subset \mathbb{Q}$ and $I = (p)$, the completion of $\mathbb{Z}$ is $\mathbb{Z}_p$, but $p^n\mathbb{Q} = \mathbb{Q}$ gives the completion $0$ for $\mathbb{Q}$. So the map $\mathbb{Z}_p \to 0$ of the completions is not injective.
 
 ## Completion as a tensor product
 
@@ -53,7 +53,7 @@ Let $A$ be Noetherian. Then $K$ is finitely generated, so $\alpha_K$ is onto by 
 ::: example ex:acmp-quotient (Completing a quotient ring)
 Let $A$ be Noetherian and $J$ an ideal of $A$. With $M = A/J$ the proposition gives $\widehat{A/J} \cong \hat{A} \otimes_A A/J \cong \hat{A}/J\hat{A}$, by A6, @thm:tnsm-quotient. Take $A = k[x, y]$, $I = (x, y)$ and $J = (y^2 - x^2(1 + x))$, the node. By @prop:acmp-power-series its completion at the origin is $k[[x, y]]/(y^2 - x^2(1 + x))$. Let $2 \neq 0$ in $k$. By @sec:acmp-hensel the ring $k[[x]]$ contains a power series $w$ with $w^2 = 1 + x$ and constant term $1$. So
 $$ y^2 - x^2(1 + x) = (y - xw)(y + xw) $$
-in $k[[x, y]]$. The node is one curve, and $k[x, y]/J$ is a domain. Its completion is not a domain, since it sees the two branches at the origin.
+in $k[[x, y]]$. Neither factor lies in the ideal, since each has order $1$ and the nonzero elements of the ideal have order at least $2$. The node is one curve, and $k[x, y]/J$ is a domain. Its completion is not a domain, since it sees the two branches at the origin.
 :::
 
 Let $A$ be Noetherian and $N \to M$ an injective map of finitely generated modules. By @thm:acmp-exact and @prop:acmp-tensor the map $\hat{A} \otimes_A N \to \hat{A} \otimes_A M$ is injective. Chapter 12 extends this to all modules: $\hat{A}$ is a flat $A$-module in the sense of A6, @def:injf-flat.

@@ -17,8 +17,8 @@ title: Summary
 | --- | --- | --- |
 | $\hat{A}$, $\hat{M}$ | the $I$-adic completions of a ring and a module | @sec:acmp-completion |
 | $\mathbb{Z}_p$ | the ring of $p$-adic integers | @sec:acmp-completion |
-| $k[[x]]$ | the ring of power series over $k$ | @sec:acmp-completion |
-| $A[[x_1, \dots, x_n]]$ | the ring of power series over a ring $A$ | @sec:acmp-noetherian |
+| $k[[x]]$ | the ring of power series over $k$ | @sec:acmp-opening |
+| $A[[x_1, \dots, x_n]]$ | the ring of power series over a ring $A$ | @sec:acmp-completion |
 | $A[It]$ | the Rees algebra of an ideal $I$ | @sec:acmp-artin-rees |
 | $\operatorname{gr}_I(A)$ | the associated graded ring $\bigoplus I^n/I^{n+1}$ | @sec:acmp-noetherian |
-| $\operatorname{in}(a)$ | the initial form of an element $a$ | @sec:acmp-noetherian |
+| $\operatorname{in}(f)$ | the initial form of an element $f$ | @sec:acmp-noetherian |

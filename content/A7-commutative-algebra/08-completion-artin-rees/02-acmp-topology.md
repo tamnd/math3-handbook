@@ -18,7 +18,7 @@ Let $(M_n)$ be a filtration of $M$. A subset $U \subseteq M$ is open when for ea
 The **$I$-adic topology** on an $A$-module $M$ is the topology given by the filtration $M_n = I^nM$. For $M = A$ it is the $I$-adic topology of the ring $A$.
 :::
 
-In $A$ multiplication is continuous as well: $(x + I^n)(y + I^n) \subseteq xy + I^n$. @fig:acmp-filtration shows the neighbourhoods $I^nM$ of $0$.
+In $A$ multiplication is continuous as well: $(x + I^n)(y + I^n) \subseteq xy + I^n$. The map $A \times M \to M$ is continuous for the same reason. @fig:acmp-filtration shows the neighbourhoods $I^nM$ of $0$.
 
 ::: figure fig:acmp-filtration {fig=a7-acmp-filtration width=0.6}
 The submodules $M \supseteq IM \supseteq I^2M \supseteq I^3M$ drawn as shrinking discs around $0$. The points are integers, for $M = \mathbb{Z}$ and $I = (5)$. The number $125$ is nearer to $0$ than $25$, and $25$ is nearer than $5$.
