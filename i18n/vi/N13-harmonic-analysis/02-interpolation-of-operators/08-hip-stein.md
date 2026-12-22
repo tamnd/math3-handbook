@@ -24,7 +24,7 @@ $$ \lVert T_\theta f \rVert_q \le e^{c \sqrt{\theta (1 - \theta)}} \, M_0^{1-\th
 Điểm mới là thừa số $e^{c|y|}$ trên các cạnh (@fig:hip-strip). Ta loại bỏ nó bằng một hàm nhỏ khi $|y|$ lớn và có giá trị $1$ tại $\theta$.
 
 ::: figure fig:hip-strip {fig=n13-hip-strip width=0.8}
-Dải của định lý Stein, với các cận trên hai cạnh của nó. Thừa số $e^{\kappa (z - \theta)^2}$ bằng $1$ tại điểm $\theta$, và phần tô cho thấy môđun của nó giảm thế nào khi $|y|$ lớn.
+Dải của định lý Stein, với các cận trên hai cạnh của nó. Thừa số $e^{\kappa (z - \theta)^2}$ bằng $1$ tại điểm $\theta$, và độ đậm nhạt của phần tô cho thấy môđun của nó giảm thế nào khi $|y|$ lớn.
 :::
 
 ::: proof

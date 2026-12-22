@@ -15,7 +15,7 @@ Cho $1 \le p, q, r \le \infty$ với $1 + \frac1q = \frac1p + \frac1r$. Nếu $f
 ::: proof
 Cố định $g \in L^r$, và đặt $Tf = f * g$. Theo @prop:lsp-young-convolution, $T$ có chuẩn không quá $\lVert g \rVert_r$ từ $L^1$ đến $L^r$, và tích phân hội tụ tuyệt đối hầu khắp nơi. Theo bất đẳng thức Hölder $|f * g| \le \lVert f \rVert_{r'} \lVert g \rVert_r$ ở mọi nơi, nên $T$ có chuẩn không quá $\lVert g \rVert_r$ từ $L^{r'}$ đến $L^\infty$. Do đó $T$ tuyến tính trên $L^1 + L^{r'}$. Điểm ứng với tham số $\theta$ giữa hai điểm này là
 $$ \frac1p = 1 - \theta + \frac{\theta}{r'} = 1 - \frac{\theta}{r} , \qquad \frac1q = \frac{1 - \theta}{r} = \frac1p + \frac1r - 1 . $$
-Với $0 \le \theta \le 1$ điều này cho mỗi $p$ với $1 \le p \le r'$, và đó là mọi số mũ mà với chúng có một $q$ nào đó. Vậy @thm:hip-riesz-thorin chứng minh khẳng định.
+Với $0 \le \theta \le 1$ điều này cho mỗi $p$ với $1 \le p \le r'$, và đó là tất cả các số mũ mà với chúng có một $q$ nào đó. Vậy @thm:hip-riesz-thorin chứng minh khẳng định.
 :::
 
 ## Tiêu chuẩn Schur
@@ -35,7 +35,7 @@ Cho $1 < p < \infty$. Toán tử $Tf(y) = \int_0^\infty \frac{f(x)}{x + y} \, dx
 :::
 
 ::: proof
-*Cận trên.* Nhân này thuần nhất: với $0 < a < 1$, phép thế $x = y t$ và @eq:res-keyhole với $1 - a$ thay cho $a$ cho, vì $\sin \pi (1 - a) = \sin \pi a$,
+*Cận trên.* Nhân này thuần nhất. Cho $0 < a < 1$. Vì $\sin \pi (1 - a) = \sin \pi a$, phép thế $x = y t$ và @eq:res-keyhole (với $1 - a$ thay cho $a$) cho
 $$ \int_0^\infty \frac{x^{-a}}{x + y} \, dx = y^{-a} \int_0^\infty \frac{t^{-a}}{1 + t} \, dt = \frac{\pi}{\sin \pi a} \, y^{-a} . $$
 Ta dùng $u(x) = v(x) = x^{-1/(p p')}$ trong @prop:hip-schur. Khi đó $u^{p'} = x^{-1/p}$ và $v^p = y^{-1/p'}$. Hai điều kiện đúng với $A^{p'} = \frac{\pi}{\sin(\pi/p)}$ và $B^p = \frac{\pi}{\sin(\pi/p')}$. Hai số này bằng nhau, vì $\frac{\pi}{p'} = \pi - \frac{\pi}{p}$. Vậy $AB = \frac{\pi}{\sin(\pi/p)}$.
 

@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Cho $0 < a < n$. Ta nghiên cứu toán tử
 $$ T_a f(x) = \int_{\mathbb{R}^n} \frac{f(y)}{|x - y|^{n - a}} \, dy . $$ {#eq:hip-fractional}
-Với $n = 3$ và $a = 2$, sai khác một hằng số, đây là điện thế của mật độ điện tích $f$. Nhân $|x|^{a - n}$ thuộc $L^{n/(n-a)}$ yếu và không thuộc $L^r$ nào, nên không áp dụng được bất đẳng thức Young. Với những $p$ và $q$ nào thì $T_a$ bị chặn từ $L^p$ đến $L^q$? Phép co giãn chỉ để lại một ứng viên.
+Với $n = 3$ và $a = 2$, sai khác một hằng số, đây là điện thế của mật độ điện tích $f$. Nhân $|x|^{a - n}$ thuộc $L^{n/(n-a)}$ yếu và không thuộc $L^r$ nào, nên không áp dụng được bất đẳng thức Young. Với những $p$ và $q$ nào thì $T_a$ bị chặn từ $L^p$ đến $L^q$? Phép đổi tỉ lệ chỉ để lại một ứng viên.
 
-::: example ex:hip-scaling (Hàm bướu được co giãn)
+::: example ex:hip-scaling (Hàm bướu sau phép đổi tỉ lệ)
 Cho $f \ge 0$ là một hàm bướu, liên tục với giá compact và khác $0$, và cho $f_\lambda(x) = f(\lambda x)$ với $\lambda > 0$. Phép thế $y \mapsto y / \lambda$ cho $T_a f_\lambda(x) = \lambda^{-a} (T_a f)(\lambda x)$. Vậy
 $$ \frac{\lVert T_a f_\lambda \rVert_q}{\lVert f_\lambda \rVert_p} = \lambda^{-a - \frac nq + \frac np} \, \frac{\lVert T_a f \rVert_q}{\lVert f \rVert_p} . $$
 Nếu số mũ của $\lambda$ khác $0$, thì tỉ số không bị chặn. Vậy một cận chỉ có thể đúng nếu $\frac1q = \frac1p - \frac an$.
@@ -35,7 +35,7 @@ $$ (n - a) \, \omega_n \, Mf(x) \Big( \int_0^r s^{a-1} \, ds + r^n \int_r^\infty
 *Phần xa.* Với $p = 1$ nó không quá $r^{a-n} \lVert f \rVert_1$. Với $p > 1$ ta dùng bất đẳng thức Hölder và tọa độ cực. Điều kiện $p < \frac na$ nói rằng $(n - a) p' > n$, nên
 $$ \int_{\{|y| \ge r\}} |f(x - y)| \, |y|^{a-n} \, dy \le \lVert f \rVert_p \Big( n \omega_n \int_r^\infty s^{(a - n) p' + n - 1} \, ds \Big)^{1/p'} = B \, r^{a - \frac np} \lVert f \rVert_p . $$
 
-*Bán kính.* Nếu $Mf(x) = 0$, thì $f = 0$ hầu khắp nơi, và nếu $Mf(x) = \infty$, thì không có gì để chứng minh. Trong các trường hợp khác, chọn $r$ với $r^{n/p} = \lVert f \rVert_p / Mf(x)$. Khi đó $r^a Mf(x)$ và $r^{a - n/p} \lVert f \rVert_p$ đều bằng $\lVert f \rVert_p^{ap/n} Mf(x)^{1 - ap/n}$.
+*Bán kính.* Nếu $Mf(x) = 0$, thì $f = 0$ hầu khắp nơi, và nếu $Mf(x) = \infty$, thì không có gì để chứng minh. Trong trường hợp còn lại, chọn $r$ với $r^{n/p} = \lVert f \rVert_p / Mf(x)$. Khi đó $r^a Mf(x)$ và $r^{a - n/p} \lVert f \rVert_p$ đều bằng $\lVert f \rVert_p^{ap/n} Mf(x)^{1 - ap/n}$.
 :::
 
 ::: figure fig:hip-hedberg {fig=n13-hip-hedberg width=0.75}
@@ -64,7 +64,7 @@ vì $1 + \frac{aq}{n} = q$.
 Phần 1 là **bất đẳng thức Hardy-Littlewood-Sobolev**. @fig:hip-hls cho thấy các số mũ của nó trong biểu đồ kiểu. Tại $p = 1$ không có cận mạnh, và tại $p = \frac na$ hàm $T_a f$ có thể không bị chặn (@exr:hip-hls-ends).
 
 ::: figure fig:hip-hls {fig=n13-hip-hls width=0.62}
-Các số mũ của @thm:hip-hls với $n = 3$ và $a = 2$: đoạn thẳng mở từ $(1, \frac13)$ đến $(\frac23, 0)$. Tại $(1, \frac13)$ chỉ có cận yếu đúng. Chấm là $L^{6/5} \to L^6$.
+Các số mũ của @thm:hip-hls với $n = 3$ và $a = 2$: đoạn thẳng mở từ $(1, \frac13)$ đến $(\frac23, 0)$. Tại $(1, \frac13)$ chỉ có cận yếu đúng. Dấu chấm là $L^{6/5} \to L^6$.
 :::
 
 ::: check chk:hip-fractional

@@ -15,7 +15,7 @@ Cho $\nu$ là $\sigma$-hữu hạn và $1 \le q \le \infty$. Cho $g$ là một h
 ::: proof
 Cho $Y_1 \subseteq Y_2 \subseteq \cdots$ là các tập có độ đo hữu hạn với hợp là $Y$. Một hàm $h$ đo được, bị chặn và triệt tiêu ở ngoài $Y_n$ là giới hạn đều của các hàm đơn giản cũng triệt tiêu ở đó. Vậy bất đẳng thức đã cho cũng đúng với $h$.
 
-Đặt $E_n = Y_n \cap \{ |g| \le n \}$ và $g_n = g 1_{E_n}$. Viết $\operatorname{sgn} w = w / |w|$ với $w \ne 0$ và $\operatorname{sgn} 0 = 0$. Nếu $q < \infty$, ta lấy $h = \overline{\operatorname{sgn} g_n} \, |g_n|^{q-1}$. Khi đó $\int g h = \lVert g_n \rVert_q^q$. Nếu $q > 1$, thì $\lVert h \rVert_{q'} = \lVert g_n \rVert_q^{q-1}$, còn nếu $q = 1$, thì $\lVert h \rVert_\infty \le 1$. Vậy $\lVert g_n \rVert_q \le K$, và hội tụ đơn điệu cho $\lVert g \rVert_q \le K$.
+Đặt $E_n = Y_n \cap \{ |g| \le n \}$ và $g_n = g 1_{E_n}$. Viết $\operatorname{sgn} w = w / |w|$ với $w \ne 0$ và $\operatorname{sgn} 0 = 0$. Nếu $q < \infty$, ta lấy $h = \overline{\operatorname{sgn} g_n} \, |g_n|^{q-1}$. Khi đó $\int g h = \lVert g_n \rVert_q^q$. Nếu $q > 1$, thì $\lVert h \rVert_{q'} = \lVert g_n \rVert_q^{q-1}$, còn nếu $q = 1$, thì $\lVert h \rVert_\infty \le 1$. Vậy $\lVert g_n \rVert_q \le K$, và định lý hội tụ đơn điệu cho $\lVert g \rVert_q \le K$.
 
 Cho $q = \infty$. Nếu $\{ |g| > K \}$ có độ đo dương, thì có $\delta > 0$, có $n$ và có một tập $B \subseteq E_n$ với $0 < \nu(B) < \infty$ và $|g| \ge K + \delta$ trên $B$. Với $h = \overline{\operatorname{sgn} g} \, 1_B$ ta sẽ có $\int g h \ge (K + \delta) \nu(B) = (K + \delta) \lVert h \rVert_1$, một mâu thuẫn.
 :::
@@ -27,7 +27,7 @@ Cho $0 < \theta < 1$, và cho $p$ và $q$ như trong @eq:hip-theta. Khi đó $L^
 $$ \lVert Tf \rVert_q \le M_0^{1 - \theta} M_1^{\theta} \, \lVert f \rVert_p \qquad (f \in L^p(\mu)) . $$ {#eq:hip-riesz-thorin}
 :::
 
-Chứng minh di chuyển $f$ dọc theo một đường giải tích. Hàm $|f|^{p/p_0}$ thuộc $L^{p_0}$, và $|f|^{p/p_1}$ thuộc $L^{p_1}$. Vậy ta đổi số mũ của $|f|$ từ $\frac{p}{p_0}$ sang $\frac{p}{p_1}$ dọc theo dải và để yên acgumen của $f$. Trên một đường thẳng đứng, chỉ acgumen của $|f|^{P(z)}$ thay đổi. Ở đây các vô hướng phải là phức.
+Chứng minh di chuyển $f$ dọc theo một đường giải tích. Hàm $|f|^{p/p_0}$ thuộc $L^{p_0}$, và $|f|^{p/p_1}$ thuộc $L^{p_1}$. Vậy ta đổi số mũ của $|f|$ từ $\frac{p}{p_0}$ sang $\frac{p}{p_1}$ dọc theo dải, còn acgumen của $f$ thì không đổi. Trên một đường thẳng đứng, chỉ acgumen của $|f|^{P(z)}$ thay đổi. Ở đây các vô hướng phải là phức.
 
 ::: proof
 *Trường hợp $p_0 = p_1$.* Khi đó $p = p_0$, và $Tf$ thuộc $L^{q_0}$ và thuộc $L^{q_1}$ với $f \in L^p$. Theo @eq:hip-log-convex, $\lVert Tf \rVert_q \le \lVert Tf \rVert_{q_0}^{1-\theta} \lVert Tf \rVert_{q_1}^{\theta}$, và số này không quá vế phải của @eq:hip-riesz-thorin. Từ đây trở đi $p_0 \ne p_1$, nên $1 < p < \infty$.
@@ -81,9 +81,9 @@ Với $n = 1$ số này là $0.9367$ tại $p = \frac43$ và $0.9532$ tại $p =
 Cho $T$ đưa các hàm thực vào các hàm thực, và giả sử ta chỉ biết hai cận của nó với các hàm thực. Với $f = u + iv$ ta có $\lVert Tf \rVert_{q_j} \le \lVert Tu \rVert_{q_j} + \lVert Tv \rVert_{q_j} \le 2 M_j \lVert f \rVert_{p_j}$, nên định lý đúng với thêm một thừa số $2$. Ta cần thêm một thừa số nào đó.
 
 ::: example ex:hip-real-complex (Một ma trận cỡ 2)
-Cho $A = \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$, nên $Ax = (x_1 + x_2, x_1 - x_2)$.
+Cho $A = \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$, khi đó $Ax = (x_1 + x_2, x_1 - x_2)$.
 
-*Từ $\ell^\infty$ đến $\ell^1$.* Với các số thực $|x_1 + x_2| + |x_1 - x_2| = 2 \max(|x_1|, |x_2|)$, nên chuẩn là $2$ với vô hướng thực. Với vô hướng phức, vectơ $(1, i)$ cho $2 |1 + i| = 2 \sqrt2$. Đây là chuẩn, vì $|x_1 + x_2| + |x_1 - x_2| \le \sqrt2 \, (|x_1 + x_2|^2 + |x_1 - x_2|^2)^{1/2} = 2 \, (|x_1|^2 + |x_2|^2)^{1/2}$.
+*Từ $\ell^\infty$ đến $\ell^1$.* Với các số thực ta có $|x_1 + x_2| + |x_1 - x_2| = 2 \max(|x_1|, |x_2|)$, nên chuẩn là $2$ với vô hướng thực. Với vô hướng phức, vectơ $(1, i)$ cho $2 |1 + i| = 2 \sqrt2$. Đây là chuẩn, vì $|x_1 + x_2| + |x_1 - x_2| \le \sqrt2 \, (|x_1 + x_2|^2 + |x_1 - x_2|^2)^{1/2} = 2 \, (|x_1|^2 + |x_2|^2)^{1/2}$.
 
 *Từ $\ell^2$ đến $\ell^2$* ta có $\lVert Ax \rVert_2 = \sqrt2 \, \lVert x \rVert_2$ trong cả hai trường hợp. *Từ $\ell^1$ đến $\ell^\infty$* chuẩn là $1$, môđun lớn nhất của một phần tử.
 

@@ -11,7 +11,7 @@ Cho $(X, \mu)$ và $(Y, \nu)$ là các không gian độ đo. Một toán tử $
 ::: definition def:hip-type (Kiểu của một toán tử) {lean="none: Mathlib has no name for operators of type p, q on a class of functions"}
 Cho $D$ là một không gian tuyến tính các hàm đo được trên $X$, cho $T$ là một ánh xạ từ $D$ vào tập các hàm đo được trên $Y$, và cho $1 \le p, q \le \infty$.
 
-1. Toán tử $T$ có kiểu $(p, q)$ nếu có một hằng số $M$ với $\lVert Tf \rVert_q \le M \lVert f \rVert_p$ với mọi $f \in D \cap L^p(\mu)$. Số $M$ nhỏ nhất như vậy là chuẩn của $T$ từ $L^p$ đến $L^q$.
+1. Toán tử $T$ có kiểu $(p, q)$ nếu có một hằng số $M$ sao cho $\lVert Tf \rVert_q \le M \lVert f \rVert_p$ với mọi $f \in D \cap L^p(\mu)$. Số $M$ nhỏ nhất như vậy là chuẩn của $T$ từ $L^p$ đến $L^q$.
 2. Toán tử $T$ có kiểu yếu $(p, q)$ với hằng số $M$ nếu $\lVert Tf \rVert_{q,\infty} \le M \lVert f \rVert_p$ với mọi $f \in D \cap L^p(\mu)$. Với $q = \infty$ điều này nghĩa là kiểu $(p, \infty)$, nên ta đặt $\lVert \cdot \rVert_{\infty,\infty} = \lVert \cdot \rVert_\infty$.
 3. Biểu đồ kiểu của $T$ là tập các điểm $(\frac1p, \frac1q)$ trong hình vuông $[0, 1]^2$ mà với chúng $T$ có kiểu $(p, q)$.
 :::
@@ -26,7 +26,7 @@ nên $\log \lVert f \rVert_p$ là một hàm lồi của $\frac1p$. @exr:hip-log
 ## Hai ví dụ
 
 ::: example ex:hip-convolution-diagram (Tích chập)
-Cho $g \in L^1(\mathbb{R}^n)$ và $Tf = f * g$. Theo @prop:lsp-young-convolution, $T$ có kiểu $(p, p)$ với chuẩn không quá $\lVert g \rVert_1$ với $1 \le p \le \infty$. Vậy biểu đồ kiểu chứa đường chéo từ $(0, 0)$ đến $(1, 1)$. Nếu $g$ cũng bị chặn, thì $\lVert f * g \rVert_\infty \le \lVert g \rVert_\infty \lVert f \rVert_1$ thêm vào góc $(1, 0)$, và @cor:hip-young thêm vào tam giác giữa ba điểm này.
+Cho $g \in L^1(\mathbb{R}^n)$ và $Tf = f * g$. Theo @prop:lsp-young-convolution, $T$ có kiểu $(p, p)$ với chuẩn không quá $\lVert g \rVert_1$, khi $1 \le p \le \infty$. Vậy biểu đồ kiểu chứa đường chéo từ $(0, 0)$ đến $(1, 1)$. Nếu $g$ còn bị chặn, thì $\lVert f * g \rVert_\infty \le \lVert g \rVert_\infty \lVert f \rVert_1$ bổ sung góc $(1, 0)$, và @cor:hip-young bổ sung tam giác giữa ba điểm này.
 :::
 
 Gọi $L^{p_0}(\mu) + L^{p_1}(\mu)$ là không gian các tổng $g + h$ với $g \in L^{p_0}(\mu)$ và $h \in L^{p_1}(\mu)$. Ví dụ thứ hai là biến đổi Fourier, được định nghĩa trên $L^1(\mathbb{R}^n) + L^2(\mathbb{R}^n)$ (N8, Mục 6.7). Biểu đồ kiểu của nó chứa $(1, 0)$ và $(\frac12, \frac12)$ với hằng số $1$. Theo N8, không điểm nào ở ngoài đường thẳng $\frac1p + \frac1q = 1$ thuộc biểu đồ. Theo các hàm chirp của @eq:plch-chirp, nhân với các hàm Gauss theo những biến khác, không điểm nào với $p > 2$ thuộc biểu đồ.

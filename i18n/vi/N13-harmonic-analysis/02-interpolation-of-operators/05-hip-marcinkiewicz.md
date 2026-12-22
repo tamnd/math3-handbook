@@ -27,14 +27,14 @@ Hàm $f(x) = x^{-1/2}$ trên $(0, 6)$, được cắt ở độ cao $A = 1$. Ph�
 :::
 
 ::: proof
-*Chuẩn hóa.* Ta có thể giả sử $M_0, M_1 > 0$: mỗi hằng số lớn hơn cũng dùng được, và cuối cùng ta có thể cho nó tiến tới $M_j$. Thay $T$ bằng $sT$ và $\nu$ bằng $c \nu$ với $s, c > 0$. Điều này đổi hằng số yếu $M_j$ thành $s c^{1/q_j} M_j$, và nhân chuẩn của $T$ từ $L^p$ đến $L^q$ với thừa số $s c^{1/q}$. Vì $q_0 \ne q_1$, ta có thể chọn $c$ rồi chọn $s$ với $s c^{1/q_j} M_j = 1$ với $j = 0, 1$. Khi đó $s c^{1/q} = M_0^{\theta - 1} M_1^{-\theta}$. Vậy chỉ cần chứng minh định lý với $M_0 = M_1 = 1$, và cũng với $\lVert f \rVert_p = 1$.
+*Chuẩn hóa.* Ta có thể giả sử $M_0, M_1 > 0$: mỗi hằng số lớn hơn cũng dùng được, và cuối cùng ta có thể cho nó tiến tới $M_j$. Thay $T$ bằng $sT$ và $\nu$ bằng $c \nu$ với $s, c > 0$. Điều này đổi hằng số yếu $M_j$ thành $s c^{1/q_j} M_j$, và nhân chuẩn của $T$ từ $L^p$ đến $L^q$ với thừa số $s c^{1/q}$. Vì $q_0 \ne q_1$, ta có thể chọn $c$ rồi chọn $s$ sao cho $s c^{1/q_j} M_j = 1$ với $j = 0, 1$. Khi đó $s c^{1/q} = M_0^{\theta - 1} M_1^{-\theta}$. Vậy chỉ cần chứng minh định lý với $M_0 = M_1 = 1$, và cũng với $\lVert f \rVert_p = 1$.
 
-Vì $q$ nằm ngặt giữa $q_0$ và $q_1$, nó hữu hạn, và $p \le q$ cũng hữu hạn. Dùng hàm phân phối $d_{Tf}(\alpha) = \nu\{ |Tf| > \alpha \}$ của @def:hmx-distribution, công thức bánh nhiều tầng cho $|Tf|^q$ cho
+Vì $q$ nằm ngặt giữa $q_0$ và $q_1$, nó hữu hạn, và $p \le q$ cũng hữu hạn. Dùng hàm phân phối $d_{Tf}(\alpha) = \nu\{ |Tf| > \alpha \}$ của @def:hmx-distribution và áp dụng công thức bánh nhiều tầng cho $|Tf|^q$, ta được
 $$ \lVert Tf \rVert_q^q = q \int_0^\infty \alpha^{q-1} d_{Tf}(\alpha) \, d\alpha = 2^q \, q \int_0^\infty \alpha^{q-1} d_{Tf}(2\alpha) \, d\alpha . $$ {#eq:hip-layer}
 
-*Trường hợp $p_0 = p_1$.* Ở đây $p = p_0$, và $d_{Tf}(\alpha) \le \min(\alpha^{-q_0}, \alpha^{-q_1})$. Nếu một $q_j = \infty$, thì $|Tf| \le 1$, và $d_{Tf}(\alpha) = 0$ với $\alpha \ge 1$. Dạng thứ nhất trong @eq:hip-layer, cắt tại $\alpha = 1$, cho $\lVert Tf \rVert_q^q \le \frac{q}{|q - q_0|} + \frac{q}{|q - q_1|}$, bỏ đi hạng tử ứng với một $q_j$ vô hạn. Số này không quá $C^q$, vì $r_j \ge 1$.
+*Trường hợp $p_0 = p_1$.* Ở đây $p = p_0$, và $d_{Tf}(\alpha) \le \min(\alpha^{-q_0}, \alpha^{-q_1})$. Nếu một $q_j = \infty$, thì $|Tf| \le 1$, và $d_{Tf}(\alpha) = 0$ với $\alpha \ge 1$. Dạng thứ nhất trong @eq:hip-layer, cắt tại $\alpha = 1$, cho $\lVert Tf \rVert_q^q \le \frac{q}{|q - q_0|} + \frac{q}{|q - q_1|}$, trong đó hạng tử ứng với một $q_j$ vô hạn được bỏ đi. Số này không quá $C^q$, vì $r_j \ge 1$.
 
-*Phép cắt.* Bây giờ cho $p_0 < p_1$; nếu không, ta đổi chỗ hai đầu mút. Với $\alpha > 0$ đặt $A = \alpha^\sigma$ với một số thực $\sigma \ne 0$ mà ta sẽ chọn ở dưới. Cho $g = f$ ở chỗ $|f| > A$ và $g = 0$ ở chỗ khác, và cho $h = f - g$. Đặt
+*Phép cắt.* Bây giờ cho $p_0 < p_1$; nếu không, ta đổi chỗ hai đầu mút. Với $\alpha > 0$ đặt $A = \alpha^\sigma$ với một số thực $\sigma \ne 0$ mà ta sẽ chọn ở dưới. Cho $g = f$ ở nơi $|f| > A$ và $g = 0$ ở nơi khác, và cho $h = f - g$. Đặt
 $$ G_0(\alpha) = \int_{\{|f| > A\}} |f|^{p_0} \, d\mu \le A^{p_0 - p} , \qquad G_1(\alpha) = \int_{\{|f| \le A\}} |f|^{p_1} \, d\mu \le A^{p_1 - p} \quad (p_1 < \infty) . $$
 Hai cận này đúng vì $|f|^{p_j} \le A^{p_j - p} |f|^p$ trên tập của $G_j$, và $\lVert f \rVert_p = 1$. Vậy $g \in L^{p_0}$ và $h \in L^{p_1}$. Từ $|Tf| \le |Tg| + |Th|$ ta có
 $$ d_{Tf}(2\alpha) \le d_{Tg}(\alpha) + d_{Th}(\alpha) . $$ {#eq:hip-split}
@@ -43,9 +43,9 @@ $$ d_{Tf}(2\alpha) \le d_{Tg}(\alpha) + d_{Th}(\alpha) . $$ {#eq:hip-split}
 $$ \int_0^\infty \alpha^{q-1-q_0} G_0(\alpha)^{r_0} \, d\alpha \le \int_X |f|^{p_0} \int_{\{ \alpha : \, \alpha^\sigma < |f| \}} \alpha^{e_0 - 1} \, d\alpha \, d\mu , \qquad e_0 = q - q_0 + \sigma (p_0 - p)(r_0 - 1) . $$
 Ta muốn kết quả là một bội của $\int |f|^p \, d\mu = 1$. Tích phân bên trong lấy trên $(0, |f|^{1/\sigma})$ nếu $\sigma > 0$, và trên $(|f|^{1/\sigma}, \infty)$ nếu $\sigma < 0$. Nó bằng $\frac{1}{|e_0|} |f|^{e_0/\sigma}$ nếu $e_0$ và $\sigma$ cùng dấu. Vậy ta cần $e_0 = \sigma (p - p_0)$, và điều này nghĩa là $q - q_0 = \sigma r_0 (p - p_0)$. Khi đó $e_0 = \frac{q - q_0}{r_0}$ có dấu của $\sigma$, và tích phân là $\frac{r_0}{|q - q_0|}$. Tương tự, tích phân với $G_1$ không quá
 $$ \int_X |f|^{p_1} \int_{\{ \alpha : \, \alpha^\sigma \ge |f| \}} \alpha^{e_1 - 1} \, d\alpha \, d\mu = \frac{r_1}{|q - q_1|} , \qquad \text{nếu} \quad q - q_1 = \sigma \, r_1 \, (p - p_1) . $$
-Cả hai điều kiện về $\sigma$ nói rằng
+Cả hai điều kiện về $\sigma$ đều nói rằng
 $$ \sigma = \frac{q}{p} \cdot \frac{\frac{1}{q_j} - \frac1q}{\frac{1}{p_j} - \frac1p} \qquad (j = 0, 1) . $$ {#eq:hip-sigma}
-Hai thương này bằng nhau, vì ba điểm $(\frac1p, \frac1q)$ và $(\frac{1}{p_j}, \frac{1}{q_j})$ nằm trên một đường thẳng. Vậy một $\sigma$ thỏa mãn cả hai, và $\sigma \ne 0$ vì $q_0 \ne q_1$. Theo @eq:hip-layer và cận của $d_{Tf}(2\alpha)$, $\lVert Tf \rVert_q^q \le 2^q q \big( \frac{r_0}{|q - q_0|} + \frac{r_1}{|q - q_1|} \big) = C^q$.
+Hai thương này bằng nhau, vì ba điểm $(\frac1p, \frac1q)$ và $(\frac{1}{p_j}, \frac{1}{q_j})$ nằm trên một đường thẳng. Vậy một $\sigma$ thỏa mãn cả hai, và $\sigma \ne 0$ vì $q_0 \ne q_1$. Theo @eq:hip-layer và cận của $d_{Tf}(2\alpha)$, ta có $\lVert Tf \rVert_q^q \le 2^q q \big( \frac{r_0}{|q - q_0|} + \frac{r_1}{|q - q_1|} \big) = C^q$.
 
 *Trường hợp $q_1 = \infty$.* Ta lấy $\sigma$ từ @eq:hip-sigma một lần nữa. Với $j = 1$ nó nói rằng $\sigma = \frac{p_1}{p_1 - p}$, và $\sigma = 1$ nếu $p_1 = \infty$. Vậy $\lVert h \rVert_{p_1} \le A^{(p_1 - p)/p_1} = \alpha$ nếu $p_1 < \infty$, và $|h| \le A = \alpha$ nếu $p_1 = \infty$. Do đó $|Th| \le \alpha$ hầu khắp nơi, và $d_{Th}(\alpha) = 0$. Hạng tử với $G_0$ như trước, vì $q_0 < \infty$.
 
@@ -58,7 +58,7 @@ Hai thương này bằng nhau, vì ba điểm $(\frac1p, \frac1q)$ và $(\frac{1
 
 Ở gần một đầu mút, $C$ tăng như $|q - q_j|^{-1/q}$. Nó phải tiến tới $\infty$ nếu không có cận mạnh tại đầu mút đó. Với các đầu mút $(1, 1)$ và $(2, 2)$ hằng số là
 $$ C(p) = 2 \Big( \frac{p}{p - 1} + \frac{p}{2 - p} \Big)^{1/p} \qquad (1 < p < 2) . $$
-@fig:hip-constant cho thấy nó. Nó bằng $19.469$ tại $p = 1.1$ và $7.6673$ tại $p = \frac43$. Với biến đổi Fourier trên đường thẳng, hằng số thật tại $p = \frac43$ là $0.9367$.
+@fig:hip-constant cho thấy hằng số này. Nó bằng $19.469$ tại $p = 1.1$ và $7.6673$ tại $p = \frac43$. Với biến đổi Fourier trên đường thẳng, hằng số thật tại $p = \frac43$ là $0.9367$.
 
 ::: figure fig:hip-constant {fig=n13-hip-constant width=0.7}
 Hằng số $C(p)$ với các đầu mút $(1, 1)$ và $(2, 2)$. Giá trị nhỏ nhất $6.5275$ đạt tại $p = 1.567$.

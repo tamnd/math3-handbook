@@ -93,7 +93,7 @@ và lấy căn bậc $p$ ta được @eq:hip-log-convex.
 ::: solution exr:hip-schur
 Cho $f \in L^p(\mu)$. Theo bất đẳng thức Hölder và điều kiện thứ nhất, với hầu khắp $y$
 $$ \int |K(y, x)| |f(x)| \, d\mu(x) = \int |K|^{1/p'} u \cdot |K|^{1/p} u^{-1} |f| \, d\mu \le A \, v(y) \Big( \int |K(y, x)| \, u(x)^{-p} |f(x)|^p \, d\mu(x) \Big)^{1/p} . $$
-Ta nâng lên lũy thừa $p$ và lấy tích phân theo $y$. Theo định lý Tonelli và điều kiện thứ hai, kết quả không quá
+Ta nâng bất đẳng thức này lên lũy thừa $p$ và lấy tích phân theo $y$. Theo định lý Tonelli và điều kiện thứ hai, kết quả không quá
 $$ A^p \int u(x)^{-p} |f(x)|^p \int |K(y, x)| \, v(y)^p \, d\nu(y) \, d\mu(x) \le A^p B^p \int |f|^p \, d\mu . $$
 Vậy vế trái của công thức thứ nhất hữu hạn với hầu khắp $y$. Nó ít nhất là $|Tf(y)|$, và ta suy ra điều cần chứng minh.
 :::
@@ -141,7 +141,7 @@ và vế phải tiến tới $\infty$ khi $x \to 0$.
 :::
 
 ::: solution exr:hip-paley
-Với $p = 2$ đây là định lý Plancherel. Trên $Y = \mathbb{R}^n \setminus \{0\}$ cho $d\nu = |\xi|^{-2n} \, d\xi$, một độ đo $\sigma$-hữu hạn, và cho $Tf(\xi) = |\xi|^n \hat f(\xi)$. Toán tử này tuyến tính trên $L^1(\mathbb{R}^n) + L^2(\mathbb{R}^n)$, và
+Với $p = 2$ đây là định lý Plancherel. Trên $Y = \mathbb{R}^n \setminus \{0\}$ đặt $d\nu = |\xi|^{-2n} \, d\xi$, một độ đo $\sigma$-hữu hạn, và đặt $Tf(\xi) = |\xi|^n \hat f(\xi)$. Toán tử này tuyến tính trên $L^1(\mathbb{R}^n) + L^2(\mathbb{R}^n)$, và
 $$ \int_Y |Tf|^p \, d\nu = \int_{\mathbb{R}^n} |\hat f(\xi)|^p \, |\xi|^{n(p-2)} \, d\xi . $$
 Với $p = 2$ vế phải là $\lVert f \rVert_2^2$, nên $T$ có kiểu $(2, 2)$ với hằng số $1$. Cho $f \in L^1$, $f \ne 0$ và $\alpha > 0$. Nếu $|Tf(\xi)| > \alpha$, thì $|\xi|^n > s$ với $s = \alpha / \lVert f \rVert_1$. Vậy
 $$ \nu\{ |Tf| > \alpha \} \le n \omega_n \int_{s^{1/n}}^\infty r^{-2n + n - 1} \, dr = \frac{\omega_n}{s} = \frac{\omega_n \lVert f \rVert_1}{\alpha} . $$

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chuẩn mạnh và chuẩn yếu $L^p$ của $f$ chỉ phụ thuộc vào $d_f$. Vậy ta có thể thay $f$ bằng một hàm giảm trên nửa đường thẳng, có các tập mức với cùng độ lớn.
+Chuẩn mạnh và chuẩn yếu $L^p$ của $f$ chỉ phụ thuộc vào $d_f$. Vậy ta có thể thay $f$ bằng một hàm giảm trên nửa đường thẳng, có các tập mức cùng độ lớn.
 
 ::: definition def:hip-rearrangement (Bản sắp xếp lại giảm) {lean="none: Mathlib has no rearrangement of functions"}
 Cho $\mu$ là $\sigma$-hữu hạn và $f$ là một hàm đo được trên $X$. **Bản sắp xếp lại giảm** của $f$ là hàm
@@ -36,7 +36,7 @@ Cho $f, g$ đo được, $\alpha \ge 0$ và $s, t > 0$.
 
 3. Cho $a = f^*(s)$ và $b = g^*(t)$ hữu hạn. Tập $\{ |f + g| > a + b \}$ nằm trong $\{ |f| > a \} \cup \{ |g| > b \}$, nên độ đo của nó không quá $s + t$.
 
-4. Theo định lý Tonelli $\int |fg| \, d\mu = \int_0^\infty \! \int_0^\infty \mu\big( \{ |f| > \alpha \} \cap \{ |g| > \beta \} \big) \, d\alpha \, d\beta$. Hàm dưới dấu tích phân không quá $\min(d_f(\alpha), d_g(\beta))$. Đây là độ dài của $\{ f^* > \alpha \} \cap \{ g^* > \beta \}$, vì cả hai khoảng đều bắt đầu tại $0$. Cùng công thức đó cho $f^*$ và $g^*$ kết thúc chứng minh.
+4. Theo định lý Tonelli $\int |fg| \, d\mu = \int_0^\infty \! \int_0^\infty \mu\big( \{ |f| > \alpha \} \cap \{ |g| > \beta \} \big) \, d\alpha \, d\beta$. Hàm dưới dấu tích phân không quá $\min(d_f(\alpha), d_g(\beta))$. Đây là độ dài của $\{ f^* > \alpha \} \cap \{ g^* > \beta \}$, vì cả hai khoảng đều bắt đầu tại $0$. Cùng công thức đó, áp dụng cho $f^*$ và $g^*$, kết thúc chứng minh.
 :::
 
 Theo phần 1 và phần 2, chuẩn mạnh và chuẩn yếu là hai chuẩn của $t^{1/p} f^*(t)$ đối với độ đo $\frac{dt}{t}$. Giữa chúng có cả một thang.
@@ -62,7 +62,7 @@ Cho $1 \le p < \infty$.
 
 2. Vì $f^*$ giảm, với mỗi $t > 0$
 $$ \big( t^{1/p} f^*(t) \big)^{q_1} = \frac{q_1}{p} \int_0^t \big( s^{1/p} f^*(t) \big)^{q_1} \frac{ds}{s} \le \frac{q_1}{p} \lVert f \rVert_{p,q_1}^{q_1} . $$
-Đây là trường hợp $q_2 = \infty$. Với $q_2 < \infty$ ta viết $(t^{1/p} f^*)^{q_2} = (t^{1/p} f^*)^{q_2 - q_1} (t^{1/p} f^*)^{q_1}$ và chặn thừa số thứ nhất bằng $\lVert f \rVert_{p,\infty}^{q_2 - q_1}$.
+Đây là trường hợp $q_2 = \infty$. Với $q_2 < \infty$ ta viết $(t^{1/p} f^*)^{q_2} = (t^{1/p} f^*)^{q_2 - q_1} (t^{1/p} f^*)^{q_1}$ và chặn thừa số thứ nhất bởi $\lVert f \rVert_{p,\infty}^{q_2 - q_1}$.
 
 3. Theo phần 3 của @prop:hip-rearrangement, $(f + g)^*(t) \le f^*(\frac t2) + g^*(\frac t2)$. Ta dùng bất đẳng thức Minkowski trong $L^q(\frac{dt}{t})$ và thế $t = 2s$, và phép thế này cho thừa số $2^{1/p}$.
 :::
@@ -92,7 +92,7 @@ Vậy $T$ có đúng một mở rộng thành một toán tử bị chặn từ 
 Chứng minh cắt $f$ và một hàm thử thành các mảnh gần với những bội của các hàm chỉ thị. Mỗi cặp mảnh có hai cận. Tiêu chuẩn Schur cộng các cận tốt hơn.
 
 ::: proof
-Vì $p_0 \ne p_1$ và $q_0 \ne q_1$, ta có $1 < p < \infty$ và $1 < q < \infty$. Nếu một $M_j$ bằng $0$, thì giả thiết đúng với mỗi hằng số $\varepsilon > 0$ thay cho nó, và cho $\varepsilon \to 0$ trong cận thu được thì có $Tf = 0$. Vậy ta có thể giả sử $M_0, M_1 > 0$.
+Vì $p_0 \ne p_1$ và $q_0 \ne q_1$, ta có $1 < p < \infty$ và $1 < q < \infty$. Nếu một $M_j$ bằng $0$, thì giả thiết đúng với mỗi hằng số $\varepsilon > 0$ thay cho nó, và cho $\varepsilon \to 0$ trong cận thu được, ta có $Tf = 0$. Vậy ta có thể giả sử $M_0, M_1 > 0$.
 
 *Bước 1: hai hàm chỉ thị.* Cho $E$ và $F$ có độ đo hữu hạn. Theo phần 4 và phần 2 của @prop:hip-rearrangement, với $1_F^* = 1_{(0, \nu(F))}$,
 $$ \int_F |T 1_E| \, d\nu \le \int_0^{\nu(F)} (T 1_E)^*(t) \, dt \le M_j \mu(E)^{1/p_j} \int_0^{\nu(F)} t^{-1/q_j} \, dt = K_j \, \mu(E)^{1/p_j} \nu(F)^{1/q_j'} , $$
@@ -104,11 +104,11 @@ $$ \int_F |T 1_E| \, d\nu \le \int_0^{\nu(F)} (T 1_E)^*(t) \, dt \le M_j \mu(E)^
 
 *Bước 4: ước lượng nhân.* Theo Bước 2, với $L_j = 2^{1/p_j + 1/q_j'} K_j$,
 $$ \Big| \int_Y (Tf) \, h \, d\nu \Big| \le \sum_{k, l} a_k b_l N(k, l) , \qquad N(k, l) = \min_{j = 0, 1} L_j \, 2^{k (\frac{1}{p_j} - \frac1p) + l (\frac{1}{q_j'} - \frac{1}{q'})} . $$
-Đặt $a = \frac{1}{p_0} - \frac{1}{p_1}$, $b = \frac{1}{q_1} - \frac{1}{q_0}$ và $w = ak + bl$. Theo @eq:hip-theta số mũ là $\theta w$ với $j = 0$ và $-(1 - \theta) w$ với $j = 1$. Chọn số thực $w_0$ với $2^{w_0} = L_1 / L_0$. Tại $w = w_0$ cả hai số trong giá trị nhỏ nhất là $L = L_0^{1-\theta} L_1^\theta$. Vậy $N(k, l) \le L \, 2^{-\eta |ak + bl - w_0|}$ với $\eta = \min(\theta, 1 - \theta)$. Ở đây $a$ và $b$ khác $0$. Với $l$ cố định, các số $ak + bl - w_0$ với $k \in \mathbb{Z}$ cách nhau $|a|$, nên $\sum_k N(k, l) \le L D_a$ với $D_a = 2 / (1 - 2^{-\eta |a|})$. Với $k$ cố định, tổng theo $l$ không quá $L D_b$.
+Đặt $a = \frac{1}{p_0} - \frac{1}{p_1}$, $b = \frac{1}{q_1} - \frac{1}{q_0}$ và $w = ak + bl$. Theo @eq:hip-theta số mũ là $\theta w$ với $j = 0$ và $-(1 - \theta) w$ với $j = 1$. Chọn số thực $w_0$ với $2^{w_0} = L_1 / L_0$. Tại $w = w_0$ cả hai số mà ta lấy giá trị nhỏ nhất đều là $L = L_0^{1-\theta} L_1^\theta$. Vậy $N(k, l) \le L \, 2^{-\eta |ak + bl - w_0|}$ với $\eta = \min(\theta, 1 - \theta)$. Ở đây $a$ và $b$ khác $0$. Với $l$ cố định, các số $ak + bl - w_0$ với $k \in \mathbb{Z}$ cách nhau $|a|$, nên $\sum_k N(k, l) \le L D_a$ với $D_a = 2 / (1 - 2^{-\eta |a|})$. Với $k$ cố định, tổng theo $l$ không quá $L D_b$.
 
 *Bước 5: tổng.* Theo @prop:hip-schur với các độ đo đếm và $u = v = 1$, ma trận $N$ có chuẩn không quá $LD$ trên $\ell^p$, với $D = \max(D_a, D_b)$. Vậy tổng kép không quá $L D \lVert a \rVert_{\ell^p} \lVert b \rVert_{\ell^{p'}}$. Vì $p \le q$, ta có $q' \le p'$ và $\lVert b \rVert_{\ell^{p'}} \le \lVert b \rVert_{\ell^{q'}}$. Kết hợp lại,
 $$ \Big| \int_Y (Tf) \, h \, d\nu \Big| \le 2^{1/p + 1/q'} L D \, \lVert f \rVert_p \lVert h \rVert_{q'} \qquad (f, h \ge 0) . $$
-Một $f \in S(\mu)$ phức là một tổ hợp của bốn hàm loại này với các hệ số $1, -1, i, -i$, và không hàm nào trong đó có chuẩn lớn hơn. Điều tương tự đúng với $h$. Vì thế ta mất một thừa số không quá $16$. Bây giờ @lem:hip-converse cho cận đó với $C = 16 \cdot 4^{1/p + 1/q'} D \, (q_0')^{1-\theta} (q_1')^{\theta}$. Vì $S(\mu)$ trù mật trong $L^p(\mu)$, ta suy ra mở rộng.
+Một $f \in S(\mu)$ phức là một tổ hợp của bốn hàm loại này với các hệ số $1, -1, i, -i$, và không hàm nào trong đó có chuẩn lớn hơn. Điều tương tự đúng với $h$. Vì thế ta mất một thừa số không quá $16$. Bây giờ @lem:hip-converse cho cận đó với $C = 16 \cdot 4^{1/p + 1/q'} D \, (q_0')^{1-\theta} (q_1')^{\theta}$. Vì $S(\mu)$ trù mật trong $L^p(\mu)$, ta suy ra khẳng định về mở rộng.
 :::
 
 Nếu $T$ cũng là một toán tử bị chặn trên một $L^r(\mu)$ nào đó với $r < \infty$, thì mở rộng trùng với nó trên $L^p \cap L^r$ (@rem:hip-extension). Với $q_j = 1$ hàm $T 1_E$ có thể không khả tích, và Bước 1 không còn đúng. Theo @ex:hip-limits, các điều kiện $q_0 \ne q_1$ và $p \le q$ là cần thiết.

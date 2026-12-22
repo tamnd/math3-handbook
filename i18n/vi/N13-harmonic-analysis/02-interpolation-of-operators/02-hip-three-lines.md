@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Gọi $S = \{ z \in \mathbb{C} : 0 \le \operatorname{Re} z \le 1 \}$, một dải đóng. Khi đi với một độ đo, như trong $S(\mu)$ và $S(\nu)$, chữ này vẫn chỉ các hàm đơn giản. Nguyên lý môđun cực đại chặn một hàm giải tích trên một miền bị chặn bằng các giá trị của nó trên biên. Dải này không bị chặn, nên chứng minh sau đây nhân hàm với một thừa số tiến tới $0$ ở vô cực.
+Gọi $S = \{ z \in \mathbb{C} : 0 \le \operatorname{Re} z \le 1 \}$, một dải đóng. Khi đi với một độ đo, như trong $S(\mu)$ và $S(\nu)$, chữ này vẫn chỉ các hàm đơn giản. Nguyên lý môđun cực đại chặn một hàm giải tích trên một miền bị chặn bởi các giá trị của nó trên biên. Dải này không bị chặn, nên chứng minh sau đây nhân hàm với một thừa số tiến tới $0$ ở vô cực.
 
 ::: theorem thm:hip-three-lines (Định lý ba đường thẳng)
 Cho $F$ là một hàm liên tục và bị chặn trên $S$, chỉnh hình bên trong $S$. Với $0 \le x \le 1$ đặt $M_x = \sup_{y \in \mathbb{R}} |F(x + iy)|$. Khi đó
@@ -18,15 +18,15 @@ Cho $\delta > 0$, và đặt $m_0 = M_0 + \delta$ và $m_1 = M_1 + \delta$, đ�
 $$ G(z) = F(z) \, m_0^{z - 1} m_1^{-z} , \qquad G_\varepsilon(z) = G(z) \, e^{\varepsilon (z^2 - 1)} . $$
 Với $z = x + iy$ ta có $|m_0^{z-1} m_1^{-z}| = m_0^{x-1} m_1^{-x}$. Vậy $G$ bị chặn, chẳng hạn $|G| \le K$, và $|G| \le 1$ trên hai cạnh $x = 0$ và $x = 1$ của dải.
 
-Tiếp theo, $\operatorname{Re}(z^2 - 1) = x^2 - 1 - y^2 \le -y^2$ trên $S$, nên $|G_\varepsilon(z)| \le |G(z)| \, e^{-\varepsilon y^2}$. Chọn $R$ với $K e^{-\varepsilon R^2} \le 1$. Khi đó $|G_\varepsilon| \le 1$ trên bốn cạnh của hình chữ nhật $0 \le x \le 1$, $|y| \le R$, và theo @cor:cif-maximum-boundary cũng ở bên trong nó. Với $|y| \ge R$, cùng cận đó đúng theo cách chọn $R$. Vậy $|G_\varepsilon| \le 1$ trên $S$ với mỗi $\varepsilon > 0$.
+Tiếp theo, $\operatorname{Re}(z^2 - 1) = x^2 - 1 - y^2 \le -y^2$ trên $S$, nên $|G_\varepsilon(z)| \le |G(z)| \, e^{-\varepsilon y^2}$. Chọn $R$ với $K e^{-\varepsilon R^2} \le 1$. Khi đó $|G_\varepsilon| \le 1$ trên bốn cạnh của hình chữ nhật $0 \le x \le 1$, $|y| \le R$, và theo @cor:cif-maximum-boundary cũng ở bên trong nó. Với $|y| \ge R$, cận đó cũng đúng theo cách chọn $R$. Vậy $|G_\varepsilon| \le 1$ trên $S$ với mỗi $\varepsilon > 0$.
 
-Với $z$ cố định cho $\varepsilon \to 0$. Khi đó $|G(z)| \le 1$, tức là $|F(z)| \le m_0^{1-x} m_1^{x}$. Bây giờ cho $\delta \to 0$.
+Với $z$ cố định, cho $\varepsilon \to 0$. Khi đó $|G(z)| \le 1$, tức là $|F(z)| \le m_0^{1-x} m_1^{x}$. Bây giờ cho $\delta \to 0$.
 :::
 
 Đây là **định lý ba đường thẳng** của Hadamard. Nó đúng với mỗi dải $a \le \operatorname{Re} z \le b$ sau phép thế $z \mapsto a + (b - a) z$. Vậy $x \mapsto \log M_x$ lồi trên $[0, 1]$, nếu $F$ khác $0$.
 
 ::: example ex:hip-three-lines (Hai hàm)
-Cho $m_0, m_1 > 0$ và $F(z) = m_0^{1-z} m_1^{z}$. Khi đó $M_x = m_0^{1-x} m_1^x$, nên định lý cho cận tốt nhất chỉ dùng $M_0$ và $M_1$.
+Cho $m_0, m_1 > 0$ và $F(z) = m_0^{1-z} m_1^{z}$. Khi đó $M_x = m_0^{1-x} m_1^x$, nên định lý cho cận tốt nhất trong các cận chỉ dùng $M_0$ và $M_1$.
 
 Cho $F(z) = e^{3z^2 - 2z}$. Ở đây $M_x = e^{3x^2 - 2x}$, $M_0 = 1$ và $M_1 = e$. Định lý nói rằng $M_x \le e^x$. Tại $x = \frac13$ hai vế của @eq:hip-three-lines là $0.7165$ và $1.3956$. @fig:hip-three-lines cho thấy hai đường cong.
 :::
@@ -39,7 +39,7 @@ Cận trên đúng $M_x$ của $|e^{3z^2 - 2z}|$ trên đường thẳng $\opera
 
 Định lý sai nếu không có điều kiện về độ tăng của $F$. Lấy $F(z) = e^{-i e^{\pi i z}}$. Với $z = x + iy$ ta có $-i e^{\pi i z} = e^{-\pi y} (\sin \pi x - i \cos \pi x)$, nên
 $$ |F(x + iy)| = \exp\big( e^{-\pi y} \sin \pi x \big) . $$ {#eq:hip-bad-growth}
-Trên hai cạnh của dải $|F| = 1$. Trên đường thẳng $x = \frac12$ độ lớn của nó là $\exp(e^{\pi |y|})$ với $y < 0$.
+Trên hai cạnh của dải ta có $|F| = 1$. Trên đường thẳng $x = \frac12$ độ lớn của nó là $\exp(e^{\pi |y|})$ với $y < 0$.
 
 ::: proposition prop:hip-growth (Ba đường thẳng với độ tăng) {lean="none: Mathlib has the bounded case, and its Phragmen-Lindelof file has a strip version with other hypotheses"}
 Cho $F$ là một hàm liên tục trên $S$ và chỉnh hình bên trong $S$. Giả sử có các hằng số $A \ge 0$ và $0 \le a < \pi$ với
@@ -58,5 +58,5 @@ Hàm của @eq:hip-bad-growth có $a = \pi$, nên ta không thể làm yếu $a 
 ::: check chk:hip-three-lines
 1. Cho $F(z) = \frac{1}{1 + z}$. Tìm $M_x$, và kiểm tra rằng $\log M_x$ lồi.
 2. Giả sử $F$ như trong định lý và $M_0 = 0$. Khi đó $F$ là hàm nào?
-3. Trong các hàm $e^{z^2}$ và $e^{-z^2}$, hàm nào bị chặn trên $S$? Có áp dụng được @prop:hip-growth cho hàm kia không?
+3. Trong hai hàm $e^{z^2}$ và $e^{-z^2}$, hàm nào bị chặn trên $S$? Có áp dụng được @prop:hip-growth cho hàm kia không?
 :::

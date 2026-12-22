@@ -49,7 +49,7 @@ Lấy tổng theo $i$ và dùng phương trình của $x$, ta có $\lVert Af \rV
 ::: example ex:hip-power (Ba lần chạy)
 Cho $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$, $p = 3$ và $q = 2$, với vectơ ban đầu $(1, 0)$. Các giá trị là $3.162278$, $6.089615$, $6.089672$, và giới hạn là $6.089671801$, tại $x = (0.719185, 0.856362)$. Theo phần 3 giới hạn này là chuẩn. Với các đầu mút $\ell^2 \to \ell^2$ và $\ell^\infty \to \ell^2$, @thm:hip-riesz-thorin cho cận $5.4650^{2/3} \cdot 7.6158^{1/3} = 6.1042$.
 
-Với ma trận của @ex:hip-real-complex, $p = 4$ và $q = \frac43$, lần tốt nhất trong 20 vectơ ban đầu thực cho $1.732051$, và lần tốt nhất trong 20 vectơ ban đầu phức cho $2$. Ma trận có một phần tử âm, nên một lần chạy chỉ cho một cận dưới.
+Với ma trận của @ex:hip-real-complex, $p = 4$ và $q = \frac43$, vectơ tốt nhất trong 20 vectơ ban đầu thực cho $1.732051$, và vectơ tốt nhất trong 20 vectơ ban đầu phức cho $2$. Ma trận có một phần tử âm, nên một lần chạy chỉ cho một cận dưới.
 
 Với toán tử đồng nhất từ $\ell^2$ đến $\ell^4$, vectơ ban đầu $\frac{1}{\sqrt2} (1, 1)$ không thay đổi. Giá trị của nó là $0.8409$, nhưng chuẩn là $1$. Ở đây $p < q$.
 :::
