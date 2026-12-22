@@ -16,7 +16,7 @@ Một ma trận trên một trường có hạng nhỏ hơn $s$ đúng khi mọi
 *Đầu vào:* một số nguyên tố $p$ và một ma trận $\Phi$ trên $\mathbb{F}_p[x, y]$ với $n$ hàng. *Đầu ra:* với mỗi $r$, các điểm của $\mathbb{F}_p^2$ mà tại đó đối hạt nhân của $\Phi$ có hạng $r$.
 
 1. Với mỗi điểm $v$ trong $p^2$ điểm, tính ma trận $\Phi(v)$ trên $\mathbb{F}_p$.
-2. Tìm hạng của nó bằng phép rút gọn hàng, và đặt $v$ vào danh sách với số $n - \operatorname{rank}\Phi(v)$.
+2. Tìm hạng của nó bằng phép rút gọn hàng, và đặt $v$ vào danh sách ứng với số $n - \operatorname{rank}\Phi(v)$.
 :::
 
 *Vì sao thuật toán đúng.* Đây là @eq:qcoh-rank-matrix, vì trường thặng dư của một điểm hữu tỉ là $\mathbb{F}_p$.
@@ -67,14 +67,14 @@ Với một môđun phân bậc hữu hạn sinh trên $S = k[x_0, \dots, x_n]$,
 ::: algorithm alg:qcoh-degree (Số chiều trong một bậc)
 *Đầu vào:* một trường $k$, các bậc $a_i$ và $b_j$, ma trận $\Phi$ với các phần tử $\Phi_{ij} \in S_{b_j - a_i}$, và $d \in \mathbb{Z}$. *Đầu ra:* số $\dim_k M_d$.
 
-1. Liệt kê các cặp $(i, e)$ gồm một số $i$ và một đơn thức $e$ bậc $d - a_i$. Chúng là một cơ sở của $\bigoplus_i S(-a_i)_d$.
+1. Liệt kê các cặp $(i, e)$ gồm một chỉ số $i$ và một đơn thức $e$ bậc $d - a_i$. Chúng là một cơ sở của $\bigoplus_i S(-a_i)_d$.
 2. Với mỗi $j$ và mỗi đơn thức $e$ bậc $d - b_j$, viết vectơ $(e\,\Phi_{ij})_i$ trong cơ sở này.
 3. Trả về số các cặp của bước 1 trừ đi hạng của các vectơ của bước 2.
 :::
 
 *Vì sao thuật toán đúng.* Phần bậc $d$ của một dãy khớp các môđun phân bậc là khớp. Vậy $M_d$ là đối hạt nhân của ánh xạ tuyến tính $\Phi_d$, và các vectơ của bước 2 là ảnh của một cơ sở. Hàm `Dim` trong `examples/G13/modules/` là thuật toán này trên $\mathbb{F}_p$ với $n \le 2$.
 
-Với iđêan $I = (x_1, x_2)$ của một điểm trong mặt phẳng, $\dim I_d = \binom{d + 2}{2} - 1$ với $d \ge 1$, vì $S/I = k[x_0]$. Trong cách trình bày $S(-2) \to S(-1)^2 \to I \to 0$, như trong @eq:qcoh-koszul, ánh xạ thứ nhất là đơn ánh, vì $S$ là một miền nguyên. Vậy ta được $2\binom{d + 1}{2} - \binom{d}{2}$, cùng một số. Chương trình tìm được $0, 2, 5, 9, 14, 20, 27$ với $d = 0, \dots, 6$.
+Với iđêan $I = (x_1, x_2)$ của một điểm trong mặt phẳng, $\dim I_d = \binom{d + 2}{2} - 1$ với $d \ge 1$, vì $S/I = k[x_0]$. Trong cách trình bày $S(-2) \to S(-1)^2 \to I \to 0$, như trong @eq:qcoh-koszul, ánh xạ thứ nhất là đơn ánh, vì $S$ là một miền nguyên. Vậy ta được $2\binom{d + 1}{2} - \binom{d}{2}$, đúng bằng số ấy. Chương trình tìm được $0, 2, 5, 9, 14, 20, 27$ với $d = 0, \dots, 6$.
 
 ::: check chk:qcoh-computing
 1. Tìm các tầng của đối hạt nhân của ma trận $\begin{pmatrix} x & 0 \\ 0 & y \end{pmatrix}$ trên $k[x, y]$, và số các điểm của chúng trên $\mathbb{F}_p$.

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trên $\operatorname{Spec} A$, một môđun cho một bó. Trên không gian xạ ảnh, một môđun phân bậc cho một bó. Cho $A$ là một vành bất kỳ, $n \ge 0$, và $S = A[x_0, \dots, x_n]$ với phân bậc theo bậc của đa thức. Ta viết $\mathbb{P} = \mathbb{P}^n_A$. Theo @def:schm-projective-space, nó được dán từ các lược đồ afin $U_i = \operatorname{Spec} A_i$, trong đó $A_i = A[x_0/x_i, \dots, x_n/x_i]$ là vành các phần tử bậc $0$ trong $S_{x_i}$.
 
-Trong A7, một môđun phân bậc có các bậc $n \ge 0$ (@def:hsam-graded-module). Ở đây ta cho phép các bậc âm. Một $S$-*môđun phân bậc* là một $S$-môđun với một phân tích $M = \bigoplus_{d \in \mathbb{Z}} M_d$ thành các nhóm con sao cho $S_e M_d \subseteq M_{d + e}$. Các môđun của A7 là các môđun với $M_d = 0$ với $d < 0$. Với $e \in \mathbb{Z}$, *môđun dịch chuyển* $M(e)$ là $M$ với các bậc mới $M(e)_d = M_{d + e}$.
+Trong A7, một môđun phân bậc có các bậc $n \ge 0$ (@def:hsam-graded-module). Ở đây ta cho phép các bậc âm. Một $S$-*môđun phân bậc* là một $S$-môđun với một phân tích $M = \bigoplus_{d \in \mathbb{Z}} M_d$ thành các nhóm con sao cho $S_e M_d \subseteq M_{d + e}$. Các môđun của A7 là các môđun có $M_d = 0$ với mọi $d < 0$. Với $e \in \mathbb{Z}$, *môđun dịch chuyển* $M(e)$ là $M$ với các bậc mới $M(e)_d = M_{d + e}$.
 
 Với một phần tử thuần nhất $f \in S$ có bậc $e \geq 1$, môđun $M_f$ là phân bậc trên $S_f$: phân thức $m/f^r$ với $m \in M_d$ có bậc $d - re$. Ta viết $M_{(f)}$ cho phần bậc $0$ của nó. Vậy $S_{(x_i)} = A_i$, và $M_{(x_i)}$ là một môđun trên $A_i$.
 
@@ -19,10 +19,10 @@ Cho $M$ là một $S$-môđun phân bậc. Môđun $M_{(x_ix_j)}$ là địa ph�
 :::
 
 ::: proof
-Trong $S_{x_i}$ các phần tử $x_j$ và $x_j/x_i$ khác nhau một phần tử khả nghịch. Vậy $M_{x_ix_j}$ là địa phương hóa của $M_{x_i}$ tại $x_j/x_i$. Phần tử này có bậc $0$. Vậy phép địa phương hóa có thể làm trong từng bậc, và trong bậc $0$ nó chính là khẳng định.
+Trong $S_{x_i}$ các phần tử $x_j$ và $x_j/x_i$ chỉ khác nhau một nhân tử khả nghịch. Vậy $M_{x_ix_j}$ là địa phương hóa của $M_{x_i}$ tại $x_j/x_i$. Phần tử này có bậc $0$. Vậy phép địa phương hóa có thể làm trong từng bậc, và trong bậc $0$ nó chính là khẳng định.
 :::
 
-Trên phần giao $U_i \cap U_j$, tức là tập mở $D(x_j/x_i)$ của $U_i$, bó của $M_{(x_i)}$ là bó của $M_{(x_ix_j)}$. Bó của $M_{(x_j)}$ thu hẹp thành cùng bó ấy. Vậy các bó trên các $U_i$ dán được với nhau, với ánh xạ đồng nhất của $M_{(x_ix_j)}$ làm các ánh xạ dán. Điều kiện đối chu trình trên $U_i \cap U_j \cap U_l$ đúng, vì mọi ánh xạ ở đó là ánh xạ đồng nhất của $M_{(x_ix_jx_l)}$. Theo @thm:lrs-glue-sheaves, ta được một bó.
+Trên phần giao $U_i \cap U_j$, tức là tập mở $D(x_j/x_i)$ của $U_i$, bó của $M_{(x_i)}$ là bó của $M_{(x_ix_j)}$. Bó của $M_{(x_j)}$ thu hẹp thành cùng bó ấy. Vậy các bó trên các $U_i$ dán được với nhau, khi ta lấy ánh xạ đồng nhất của $M_{(x_ix_j)}$ làm ánh xạ dán. Điều kiện đối chu trình trên $U_i \cap U_j \cap U_l$ đúng, vì mọi ánh xạ ở đó là ánh xạ đồng nhất của $M_{(x_ix_jx_l)}$. Theo @thm:lrs-glue-sheaves, ta được một bó.
 
 ::: definition def:qcoh-graded (Bó của một môđun phân bậc)
 *Bó của một môđun phân bậc* $M$ là bó tựa mạch lạc $\widetilde{M}$ trên $\mathbb{P}^n_A$ với $\Gamma(U_i, \widetilde{M}) = M_{(x_i)}$ và phép dán ở trên. **Bó xoắn Serre** là $\mathcal{O}(1) = \widetilde{S(1)}$, và ta đặt $\mathcal{O}(d) = \widetilde{S(d)}$ với mỗi $d \in \mathbb{Z}$. Với một $\mathcal{O}_{\mathbb{P}}$-môđun $\mathcal{F}$, ta viết $\mathcal{F}(d) = \mathcal{F} \otimes \mathcal{O}(d)$.
@@ -55,7 +55,7 @@ gửi một dạng $F$ đến lát cắt với giá trị $F \in x_i^d A_i$ trê
 ::: proof
 Cho $L = S_{x_0 \cdots x_n} = A[x_0^{\pm 1}, \dots, x_n^{\pm 1}]$. Nó có một $A$-cơ sở gồm mọi đơn thức $x^a = x_0^{a_0} \cdots x_n^{a_n}$ với $a \in \mathbb{Z}^{n + 1}$. Mọi môđun $x_i^dA_i$ và mọi môđun các lát cắt trên các phần giao đều là các môđun con của $L$, và phép thu hẹp là phép bao hàm. Vậy một lát cắt trên $\mathbb{P}^n_A$ là một phần tử $s$ của $L$ nằm trong mỗi $x_i^d A_i$.
 
-Môđun $x_i^d A_i$ được sinh bởi các đơn thức $x^a$ với $a_0 + \dots + a_n = d$ và $a_j \ge 0$ với mọi $j \ne i$. Vì $n \ge 1$ nên có hai chỉ số $i$ khác nhau. Cùng với nhau chúng cho $a_j \ge 0$ với mọi $j$. Vậy giao được sinh bởi các đơn thức bậc $d$ trong $S$, tức là nó bằng $S_d$.
+Môđun $x_i^d A_i$ được sinh bởi các đơn thức $x^a$ với $a_0 + \dots + a_n = d$ và $a_j \ge 0$ với mọi $j \ne i$. Vì $n \ge 1$ nên có hai chỉ số $i$ khác nhau. Kết hợp lại, chúng cho $a_j \ge 0$ với mọi $j$. Vậy giao được sinh bởi các đơn thức bậc $d$ trong $S$, tức là nó bằng $S_d$.
 :::
 
 Trường hợp $n = 0$ thì khác. Khi đó có một mảnh và một điều kiện, và không có chỉ số thứ hai nào cấm một số mũ âm của $x_0$. Vậy $\Gamma(\mathbb{P}^0_A, \mathcal{O}(d)) = A x_0^d$ với mỗi $d \in \mathbb{Z}$, cả với $d$ âm. Định lý sai ở đó với $A \ne 0$ và $d < 0$.
@@ -76,7 +76,7 @@ Cho $A \ne 0$. Trên $\mathbb{P}^1_A$, bó $\mathcal{O}(-1)$ chỉ có lát cắ
 
 ## Từ một bó đến một môđun phân bậc
 
-Một môđun các lát cắt toàn cục là không đủ để biết một bó. Tất cả các phép xoắn cùng với nhau thì đủ. Với một $\mathcal{O}_{\mathbb{P}}$-môđun $\mathcal{F}$, đặt
+Một môđun các lát cắt toàn cục là không đủ để xác định một bó. Tất cả các phép xoắn cùng với nhau thì đủ. Với một $\mathcal{O}_{\mathbb{P}}$-môđun $\mathcal{F}$, đặt
 $$ \Gamma_\ast(\mathcal{F}) = \bigoplus_{d \in \mathbb{Z}} \Gamma(\mathbb{P}^n_A, \mathcal{F}(d)) . $$ {#eq:qcoh-gamma-star}
 Một dạng $F \in S_e$ là một lát cắt của $\mathcal{O}(e)$, và $s \mapsto s \otimes F$ biến $\Gamma(\mathbb{P}, \mathcal{F}(d))$ vào $\Gamma(\mathbb{P}, \mathcal{F}(d + e))$. Vậy $\Gamma_\ast(\mathcal{F})$ là một $S$-môđun phân bậc. Theo @thm:qcoh-sections, $\Gamma_\ast(\mathcal{O}) = S$ với $n \ge 1$.
 
@@ -96,5 +96,5 @@ Với một lược đồ con đóng $Z$ của $\mathbb{P}^n_A$ với $n \ge 1$,
 1. Tìm các lát cắt của $\mathcal{O}(2)$ trên $\mathbb{P}^3_{\mathbb{Z}}$, hạng của chúng, và thu hẹp của $x_0x_1$ lên $U_0$ như một bội của cơ sở.
 2. Cho $M = S/(x_0)$ trên $\mathbb{P}^1_k$. Tính $M_{(x_0)}$ và $M_{(x_1)}$. Bó $\widetilde{M}$ là bó nào?
 3. Điểm $Z = V(x_1)$ của $\mathbb{P}^1_k$ có $\mathcal{I}_Z \cong \mathcal{O}(-1)$. Lấy tích tensor của dãy @eq:qcoh-ideal-sequence với $\mathcal{O}(-1)$, và chứng tỏ rằng ánh xạ trên các lát cắt toàn cục không phải là toàn ánh.
-4. Tìm một môđun phân bậc cho bó cấu trúc của điểm $(1 : 0)$ của $\mathbb{P}^1_k$ và là $0$ trong mọi bậc âm. Môđun nào là $\Gamma_\ast$ của bó này?
+4. Tìm một môđun phân bậc sao cho bó của nó là bó cấu trúc của điểm $(1 : 0)$ của $\mathbb{P}^1_k$ và nó là $0$ trong mọi bậc âm. Môđun nào là $\Gamma_\ast$ của bó này?
 :::

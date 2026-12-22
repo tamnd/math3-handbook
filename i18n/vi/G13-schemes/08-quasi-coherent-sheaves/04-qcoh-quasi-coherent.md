@@ -41,7 +41,7 @@ Cho $X = \operatorname{Spec} A$, cho $\mathcal{F}$ là một bó tựa mạch l�
 Mỗi điểm có một lân cận $D(g)$ nằm trong một tập $U$ như trong @eq:qcoh-presentation. Vì $X$ là tựa compact, hữu hạn tập trong số đó, $D(g_1), \dots, D(g_r)$, phủ $X$. Theo @lem:qcoh-presented cho vành $A_{g_i}$, có một $A_{g_i}$-môđun $M_i$ sao cho $\mathcal{F}|_{D(g_i)}$ là bó của $M_i$. Vậy $\Gamma(D(g_i), \mathcal{F}) = M_i$ và $\Gamma(D(fg_i), \mathcal{F}) = (M_i)_f$.
 
 1. Thu hẹp $s_i \in M_i$ của $s$ trở thành $0$ trong $(M_i)_f$. Vậy $f^{n_i} s_i = 0$ với một $n_i$ nào đó. Lấy $n$ là số lớn nhất trong $r$ số $n_i$. Khi đó $f^n s$ là $0$ trên mọi $D(g_i)$, nên nó là $0$.
-2. Thu hẹp của $t$ lên $D(fg_i)$ là một phân thức trong $(M_i)_f$. Vậy với một $n$ chung, có các $m_i \in M_i$ với $m_i|_{D(fg_i)} = f^n t|_{D(fg_i)}$. Các lát cắt $m_i$ và $m_j$ có thể khác nhau trên $D(g_i g_j)$, nhưng hiệu của chúng là $0$ trên $D(f g_i g_j)$. Phần 1 cho lược đồ afin $D(g_ig_j)$ cho một số $r_{ij}$ với $f^{r_{ij}}(m_i - m_j) = 0$ trên $D(g_ig_j)$. Gọi $r$ là số $r_{ij}$ lớn nhất. Khi đó các lát cắt $f^r m_i$ dán thành một lát cắt trên $X$. Thu hẹp của nó lên $D(f)$ là $f^{n + r} t$.
+2. Thu hẹp của $t$ lên $D(fg_i)$ là một phân thức trong $(M_i)_f$. Vậy với một $n$ chung, có các $m_i \in M_i$ với $m_i|_{D(fg_i)} = f^n t|_{D(fg_i)}$. Các lát cắt $m_i$ và $m_j$ có thể khác nhau trên $D(g_i g_j)$, nhưng hiệu của chúng là $0$ trên $D(f g_i g_j)$. Phần 1, áp dụng cho lược đồ afin $D(g_ig_j)$, cho ta một số $r_{ij}$ với $f^{r_{ij}}(m_i - m_j) = 0$ trên $D(g_ig_j)$. Gọi $r$ là số $r_{ij}$ lớn nhất. Khi đó các lát cắt $f^r m_i$ dán thành một lát cắt trên $X$. Thu hẹp của nó lên $D(f)$ là $f^{n + r} t$.
 :::
 
 ::: theorem thm:qcoh-affine (Các bó tựa mạch lạc trên các lược đồ afin)
@@ -56,7 +56,7 @@ Mỗi điểm có một lân cận $D(g)$ nằm trong một tập $U$ như trong
 3. Nếu $\mathcal{F}$ là tựa mạch lạc thì $\mathcal{F}|_U$ cũng vậy, và phần 1 cho điều kiện này. Ngược lại, điều kiện này nói rằng $\widetilde{M} \to \mathcal{F}|_U$ với $M = \Gamma(U, \mathcal{F})$ là song ánh trên mọi $D(f)$. Vậy $\mathcal{F}|_U \cong \widetilde{M}$ là tựa mạch lạc với mỗi $U$ afin.
 :::
 
-Vậy một tính chất mà ta biết cho các môđun là một tính chất của các bó tựa mạch lạc trên các lược đồ afin. Công dụng đầu tiên là các lát cắt toàn cục là khớp ở đó.
+Vậy một tính chất mà ta biết cho các môđun là một tính chất của các bó tựa mạch lạc trên các lược đồ afin. Công dụng đầu tiên là ở đó, việc lấy các lát cắt toàn cục bảo toàn tính khớp.
 
 ::: corollary cor:qcoh-sections-exact (Các lát cắt trên một tập mở afin)
 Cho $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ là một dãy khớp các bó tựa mạch lạc trên một lược đồ $X$, và $U$ là một tập mở afin. Khi đó
@@ -75,12 +75,12 @@ Trên một tập mở không afin, ánh xạ cuối cùng không nhất thiết
 ::: example ex:qcoh-dvr (Các môđun trên hai điểm)
 Cho $A$ là một vành định giá rời rạc với trường các thương $K$ và phần tử đơn trị hóa $\pi$. Khi đó $X = \operatorname{Spec} A$ có các tập mở $\varnothing$, $\{\eta\} = D(\pi)$ và $X$. Vậy một $\mathcal{O}_X$-môđun gồm một $A$-môđun $M = \mathcal{F}(X)$, một không gian vectơ $V = \mathcal{F}(\{\eta\})$ trên $K$, và một ánh xạ $A$-tuyến tính $\rho : M \to V$. Mọi bộ ba như vậy đều là một bó, vì một phủ của $X$ chứa chính $X$. Theo phần 3 của @thm:qcoh-affine, nó là tựa mạch lạc đúng khi $\rho$ cho một đẳng cấu $M_\pi = M \otimes_A K \to V$.
 
-Vậy $(A, K)$ với phép bao hàm là bó cấu trúc, và $(K, K)$ là $\widetilde{K}$. Bộ ba $(A, 0)$ không phải là tựa mạch lạc, và $(0, K)$ cũng không. Đó là hai cách sai có thể có trong @lem:qcoh-affine-extension. Trong $(A, 0)$ lát cắt $1$ triệt tiêu trên $D(\pi)$, nhưng không $\pi^n \cdot 1$ nào là $0$. Trong $(0, K)$ không $\pi^n \cdot 1$ nào mở rộng được từ $D(\pi)$ lên $X$.
+Vậy $(A, K)$ với phép bao hàm là bó cấu trúc, và $(K, K)$ là $\widetilde{K}$. Bộ ba $(A, 0)$ không phải là tựa mạch lạc, và $(0, K)$ cũng không. Đó là hai cách vi phạm kết luận của @lem:qcoh-affine-extension. Trong $(A, 0)$ lát cắt $1$ triệt tiêu trên $D(\pi)$, nhưng không $\pi^n \cdot 1$ nào là $0$. Trong $(0, K)$ không $\pi^n \cdot 1$ nào mở rộng được từ $D(\pi)$ lên $X$.
 :::
 
 ::: check chk:qcoh-quasi-coherent
 1. Với một vành định giá rời rạc $A$, mô tả hạt nhân và đối hạt nhân của cấu xạ $(0, K) \to (A, K)$ của @ex:qcoh-dvr bằng các bộ ba. Những bó nào trong số này là tựa mạch lạc?
 2. Cho $X$ là hợp rời của $\operatorname{Spec} A$ và $\operatorname{Spec} B$. Một bó tựa mạch lạc trên $X$ là gì? So sánh với các môđun trên $A \times B$.
 3. Bó hằng $\underline{\mathbb{Z}}$ trên $\operatorname{Spec}\mathbb{Z}$ có phải là một $\mathcal{O}$-môđun không? Bó $\underline{\mathbb{Q}}$ có phải là một bó tựa mạch lạc không?
-4. Chứng minh của @lem:qcoh-affine-extension dùng ở đâu việc hữu hạn tập $D(g_i)$ phủ $X$?
+4. Trong chứng minh của @lem:qcoh-affine-extension, việc hữu hạn tập $D(g_i)$ phủ $X$ được dùng ở đâu?
 :::

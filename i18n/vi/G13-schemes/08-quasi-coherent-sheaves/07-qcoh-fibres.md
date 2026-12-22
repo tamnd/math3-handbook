@@ -14,7 +14,7 @@ $$ \mathcal{F} \otimes \kappa(x) = \mathcal{F}_x \otimes_{\mathcal{O}_{X, x}} \k
 trên trường thặng dư $\kappa(x)$. Số chiều của nó là *hạng* của $\mathcal{F}$ tại $x$, viết là $\operatorname{rk}_x\mathcal{F}$.
 :::
 
-Trong tiếng Anh, thớ thặng dư được gọi là “fibre” của bó. Thớ của một cấu xạ trên một điểm vẫn được gọi là “thớ”, và thớ $\mathcal{F}_x$ của bó là môđun các mầm tại $x$. Thớ thặng dư là kéo lùi của $\mathcal{F}$ theo cấu xạ $\operatorname{Spec}\kappa(x) \to X$, theo @eq:qcoh-pullback-stalk. Với $\mathcal{F} = \widetilde{M}$, nó là $M \otimes_A \kappa(x)$. Một lát cắt $s$ gần $x$ có một giá trị $s(x)$ trong thớ thặng dư. Với $\mathcal{F} = \mathcal{O}_X$, đó là giá trị của một hàm.
+Trong tiếng Anh, thớ thặng dư của bó được gọi là “fibre”, còn thớ $\mathcal{F}_x$ của bó, tức là môđun các mầm tại $x$, được gọi là “stalk”. Thớ của một cấu xạ trên một điểm vẫn được gọi là “thớ”. Thớ thặng dư là kéo lùi của $\mathcal{F}$ theo cấu xạ $\operatorname{Spec}\kappa(x) \to X$, theo @eq:qcoh-pullback-stalk. Với $\mathcal{F} = \widetilde{M}$, nó là $M \otimes_A \kappa(x)$. Một lát cắt $s$ gần $x$ có một giá trị $s(x)$ trong thớ thặng dư. Với $\mathcal{F} = \mathcal{O}_X$, đó là giá trị của một hàm.
 
 ::: definition def:qcoh-support (Giá của một bó)
 **Giá của một bó** môđun $\mathcal{F}$ là tập $\operatorname{Supp}\mathcal{F}$ gồm các điểm $x$ với $\mathcal{F}_x \ne 0$.
@@ -42,7 +42,7 @@ Cho $\mathcal{F}$ là một bó tựa mạch lạc kiểu hữu hạn trên mộ
 :::
 
 ::: proof
-1. Cho $\operatorname{rk}_x\mathcal{F} = r < n$. Chọn các lát cắt gần $x$ mà các giá trị là một cơ sở của thớ thặng dư. Theo @prop:qcoh-nakayama, $r$ lát cắt này sinh ra $\mathcal{F}$ trên một lân cận mở $V$ của $x$. Vậy $\operatorname{rk}_y\mathcal{F} \le r < n$ với mọi $y \in V$. Tập các điểm với $\operatorname{rk}_x\mathcal{F} < n$ là mở.
+1. Cho $\operatorname{rk}_x\mathcal{F} = r < n$. Chọn các lát cắt gần $x$ có các giá trị tạo thành một cơ sở của thớ thặng dư. Theo @prop:qcoh-nakayama, $r$ lát cắt này sinh ra $\mathcal{F}$ trên một lân cận mở $V$ của $x$. Vậy $\operatorname{rk}_y\mathcal{F} \le r < n$ với mọi $y \in V$. Tập các điểm với $\operatorname{rk}_x\mathcal{F} < n$ là mở.
 2. Thớ $\mathcal{F}_x$ của bó là hữu hạn sinh. Theo bổ đề Nakayama, nó là $0$ đúng khi thớ thặng dư là $0$. Bây giờ dùng phần 1 với $n = 1$.
 :::
 
@@ -61,12 +61,12 @@ Cho $X$ là một lược đồ rút gọn, và $\mathcal{F}$ là một bó tự
 :::
 
 ::: proof
-Cho $x \in X$. Chọn các lát cắt $s_1, \dots, s_r$ gần $x$ mà các giá trị là một cơ sở của thớ thặng dư tại $x$. Theo @prop:qcoh-nakayama, chúng sinh ra $\mathcal{F}$ trên một lân cận mở afin $V = \operatorname{Spec} A$ của $x$. Ở đây ta dùng việc $\mathcal{F}$ là kiểu hữu hạn. Vậy với $M = \Gamma(V, \mathcal{F})$, ánh xạ $u : A^r \to M$, $(a_i) \mapsto \sum a_i s_i$, là toàn ánh.
+Cho $x \in X$. Chọn các lát cắt $s_1, \dots, s_r$ gần $x$ có các giá trị tạo thành một cơ sở của thớ thặng dư tại $x$. Theo @prop:qcoh-nakayama, chúng sinh ra $\mathcal{F}$ trên một lân cận mở afin $V = \operatorname{Spec} A$ của $x$. Ở đây ta dùng việc $\mathcal{F}$ là kiểu hữu hạn. Vậy với $M = \Gamma(V, \mathcal{F})$, ánh xạ $u : A^r \to M$, $(a_i) \mapsto \sum a_i s_i$, là toàn ánh.
 
 Cho $a = (a_1, \dots, a_r)$ nằm trong hạt nhân của $u$, và cho $\mathfrak{q}$ là một iđêan nguyên tố bất kỳ của $A$. Ánh xạ $\kappa(\mathfrak{q})^r \to M \otimes \kappa(\mathfrak{q})$ là toàn ánh, và cả hai không gian đều có số chiều $r$. Vậy nó là song ánh. Vectơ gồm các giá trị của các $a_i$ tại $\mathfrak{q}$ nằm trong hạt nhân của nó. Vậy $a_i \in \mathfrak{q}$ với mọi $i$. Do đó mỗi $a_i$ nằm trong mọi iđêan nguyên tố của $A$, nên nó là lũy linh (@cor:prsp-radical-primes). Lược đồ là rút gọn, nên $a_i = 0$. Do đó $u$ là một đẳng cấu, và $\mathcal{F}|_V \cong \mathcal{O}_V^r$.
 :::
 
-Chứng minh này không dùng vành Noether, cũng không dùng cách trình bày hữu hạn. Trong @fig:qcoh-constant-rank có một họ với hạng hằng và một họ có bước nhảy.
+Chứng minh này không dùng vành Noether, cũng không dùng tính trình bày hữu hạn. Trong @fig:qcoh-constant-rank có một họ với hạng hằng và một họ có bước nhảy.
 
 ::: figure fig:qcoh-constant-rank {fig=g13-qcoh-constant-rank width=0.95}
 Hai họ trên một đường thẳng. Trái: thớ thặng dư là một đường thẳng tại mỗi điểm, và họ là tự do địa phương. Phải: thớ thặng dư là một đường thẳng tại mỗi điểm trừ một điểm. Tại điểm đó nó là một mặt phẳng, và họ không tự do địa phương.
@@ -91,5 +91,5 @@ Tập các điểm có hạng ít nhất là $r$ là đóng và chứa $\eta$, n
 1. Tìm hạng của bó của $\mathbb{Z}/4 \oplus \mathbb{Z}/6 \oplus \mathbb{Z}$ tại mọi điểm của $\operatorname{Spec}\mathbb{Z}$, và tìm tập mở trong @cor:qcoh-generic-free.
 2. Cho $C$ là điểm nút $\operatorname{Spec} k[x, y]/(xy)$ và $\mathcal{F}$ là bó của $k[x, y]/(x)$. Tìm hạng tại mọi điểm. Vì sao đây không phải là phản ví dụ cho @thm:qcoh-constant-rank?
 3. Cho $\mathcal{F}$ là tựa mạch lạc và kiểu hữu hạn trên một lược đồ rút gọn liên thông, với hạng hằng địa phương. Bó $\mathcal{F}$ có phải là tự do địa phương với một hạng duy nhất không?
-4. Cho một bó kiểu hữu hạn mà linh hóa tử của nó định nghĩa một lược đồ con đóng không rút gọn và giá của nó là một điểm của mặt phẳng.
+4. Hãy đưa ra một bó kiểu hữu hạn có giá là một điểm của mặt phẳng, mà linh hóa tử của bó định nghĩa một lược đồ con đóng không rút gọn.
 :::

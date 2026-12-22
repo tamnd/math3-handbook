@@ -13,8 +13,8 @@ Cho $A$ là một vành, $X = \operatorname{Spec} A$, và $M$ là một $A$-mô�
 ::: theorem thm:qcoh-tilde (Bó của một môđun)
 Cho $M$ là một môđun trên một vành $A$, và $X = \operatorname{Spec} A$.
 
-1. Có một $\mathcal{O}_X$-môđun $\widetilde{M}$ với $\widetilde{M}(D(f)) = M_f$ với mỗi $f \in A$. Với $D(g) \subseteq D(f)$, phép thu hẹp là ánh xạ chính tắc $M_f \to M_g$.
-2. Nó là duy nhất sai khác một đẳng cấu duy nhất của các $\mathcal{O}_X$-môđun mà là đồng nhất trên các tập $D(f)$.
+1. Có một $\mathcal{O}_X$-môđun $\widetilde{M}$ sao cho $\widetilde{M}(D(f)) = M_f$ với mỗi $f \in A$. Với $D(g) \subseteq D(f)$, phép thu hẹp là ánh xạ chính tắc $M_f \to M_g$.
+2. Nó là duy nhất sai khác một đẳng cấu duy nhất của các $\mathcal{O}_X$-môđun, và đẳng cấu này là đồng nhất trên các tập $D(f)$.
 3. Ta có $\Gamma(X, \widetilde{M}) = M$, và thớ của bó tại một điểm $\mathfrak{p}$ là $M_{\mathfrak{p}}$.
 :::
 
@@ -29,7 +29,7 @@ Ta gọi $\widetilde{M}$ là **bó liên kết với một môđun** $M$. Với 
 Trong @fig:qcoh-tilde có một ví dụ.
 
 ::: figure fig:qcoh-tilde {fig=g13-qcoh-tilde width=0.95}
-Bó của môđun $M = k[t] \oplus k[t]/(t^2(t - 1))$ trên bốn tập mở cơ bản của đường thẳng. Đường thẳng dài là số hạng $k[t]$. Các dấu phía trên nó cho thấy số hạng thứ hai, một môđun có độ dài $2$ tại $t = 0$ và có độ dài $1$ tại $t = 1$. Một vòng tròn rỗng là một điểm không nằm trong tập mở. Giá trị của bó đứng ở bên phải.
+Bó của môđun $M = k[t] \oplus k[t]/(t^2(t - 1))$ trên bốn tập mở cơ bản của đường thẳng. Đường thẳng dài là số hạng $k[t]$. Các dấu phía trên nó cho thấy số hạng thứ hai, một môđun có độ dài $2$ tại $t = 0$ và có độ dài $1$ tại $t = 1$. Một vòng tròn rỗng là một điểm không nằm trong tập mở. Giá trị của bó được ghi ở bên phải.
 :::
 
 ::: example ex:qcoh-z12 (Bó của $\mathbb{Z}/12$)

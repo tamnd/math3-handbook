@@ -19,11 +19,11 @@ Bó cấu trúc $\mathcal{O}_X$ là một $\mathcal{O}_X$-môđun. Thớ $\mathc
 Những phép dựng nào với các bó nhóm abel cho ta các $\mathcal{O}_X$-môđun? Hạt nhân của một cấu xạ $\varphi$ là $U \mapsto \ker \varphi_U$, và đây là một môđun con. Với đối hạt nhân và ảnh, ta cần phép bó hóa của một tiền bó $\mathcal{P}$ các $\mathcal{O}_X$-môđun. Một lát cắt của bó hóa trên $U$ là một họ các mầm $(p_x)_{x \in U}$ mà một cách địa phương đến từ các lát cắt của $\mathcal{P}$ (@thm:shv-sheafification). Nếu $a \in \mathcal{O}_X(U)$ thì $(a_x p_x)_x$ cũng là một họ như vậy. Vậy bó hóa là một $\mathcal{O}_X$-môđun, và mỗi cấu xạ từ $\mathcal{P}$ đến một $\mathcal{O}_X$-môđun phân tích qua nó bởi một ánh xạ tuyến tính.
 
 ::: proposition prop:qcoh-abelian (Hạt nhân, đối hạt nhân, dãy khớp)
-Cho $X$ là một không gian vành. Hạt nhân, ảnh và đối hạt nhân của một cấu xạ các $\mathcal{O}_X$-môđun, lấy theo nghĩa các bó nhóm abel, là các $\mathcal{O}_X$-môđun. Các $\mathcal{O}_X$-môđun tạo thành một phạm trù abel. Một dãy các $\mathcal{O}_X$-môđun là khớp đúng khi các dãy của các thớ của bó tại mọi điểm là khớp.
+Cho $X$ là một không gian vành. Hạt nhân, ảnh và đối hạt nhân của một cấu xạ các $\mathcal{O}_X$-môđun, lấy theo nghĩa các bó nhóm abel, là các $\mathcal{O}_X$-môđun. Các $\mathcal{O}_X$-môđun tạo thành một phạm trù abel. Một dãy các $\mathcal{O}_X$-môđun là khớp đúng khi các dãy thớ của bó tại mọi điểm đều khớp.
 :::
 
 ::: proof
-Ta đã thấy khẳng định thứ nhất. Các tính chất phổ dụng của hạt nhân và đối hạt nhân đúng với các ánh xạ tuyến tính, vì các ánh xạ mà chúng cho là tuyến tính. Một cấu xạ mà là đẳng cấu của các bó nhóm abel thì có nghịch đảo tuyến tính. Vậy các tiên đề của một [[abelian-category|phạm trù abel]] suy ra từ các tiên đề ấy cho các bó nhóm abel, và phép thử trên các thớ của bó cũng vậy (@thm:shv-abelian).
+Ta đã thấy khẳng định thứ nhất. Các tính chất phổ dụng của hạt nhân và đối hạt nhân đúng với các ánh xạ tuyến tính, vì các ánh xạ mà chúng cho là tuyến tính. Một cấu xạ là đẳng cấu của các bó nhóm abel thì có nghịch đảo tuyến tính. Vậy các tiên đề của một [[abelian-category|phạm trù abel]] suy ra từ các tiên đề ấy cho các bó nhóm abel, và phép thử trên các thớ của bó cũng vậy (@thm:shv-abelian).
 :::
 
 *Tổng trực tiếp* $\bigoplus_i \mathcal{F}_i$ là bó hóa của $U \mapsto \bigoplus_i \mathcal{F}_i(U)$. Với hữu hạn số hạng, tiền bó này đã là một bó. Các thớ của nó là tổng trực tiếp của các thớ, và một cấu xạ từ nó là một họ các cấu xạ $\mathcal{F}_i \to \mathcal{G}$.
@@ -60,7 +60,7 @@ Cho $f : X \to Y$ là một cấu xạ của các không gian vành, với đồ
 Theo chiều kia, ảnh ngược $f^{-1}\mathcal{G}$ của một $\mathcal{O}_Y$-môđun chỉ là một môđun trên bó vành $f^{-1}\mathcal{O}_Y$. Đồng cấu $f^{-1}\mathcal{O}_Y \to \mathcal{O}_X$ ứng với $f^\flat$ cho phép ta mở rộng các vô hướng.
 
 ::: definition def:qcoh-pullback (Kéo lùi)
-Phép **kéo lùi của một bó môđun** $\mathcal{G}$ trên $Y$ theo $f : X \to Y$ là $\mathcal{O}_X$-môđun $f^\ast \mathcal{G} = \mathcal{O}_X \otimes_{f^{-1}\mathcal{O}_Y} f^{-1}\mathcal{G}$.
+**Kéo lùi của một bó môđun** $\mathcal{G}$ trên $Y$ theo $f : X \to Y$ là $\mathcal{O}_X$-môđun $f^\ast \mathcal{G} = \mathcal{O}_X \otimes_{f^{-1}\mathcal{O}_Y} f^{-1}\mathcal{G}$.
 :::
 
 Theo @eq:lrs-pullback-stalk và @eq:qcoh-tensor-stalk, các thớ của bó này là

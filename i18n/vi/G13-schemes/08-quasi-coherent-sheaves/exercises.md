@@ -7,11 +7,11 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:qcoh-z60 {level=1}
-Tìm hạng của bó của $\mathbb{Z}/60$ tại mọi điểm của $\operatorname{Spec}\mathbb{Z}$. Sau đó tìm mọi nhóm abel có $60$ phần tử mà bó của nó có hạng $2$ tại $(2)$. Một nhóm abel hữu hạn có được xác định bởi số phần tử của nó và bởi các hạng của bó của nó không?
+Tìm hạng của bó của $\mathbb{Z}/60$ tại mọi điểm của $\operatorname{Spec}\mathbb{Z}$. Sau đó tìm mọi nhóm abel có $60$ phần tử mà bó của nó có hạng $2$ tại $(2)$. Một nhóm abel hữu hạn có được xác định bởi số phần tử của nó và bởi các hạng của bó tương ứng không?
 :::
 
 ::: exercise exr:qcoh-cubics {level=1}
-Cho một cơ sở của các lát cắt của $\mathcal{O}(3)$ trên $\mathbb{P}^2_{\mathbb{Z}}$. Với một trường $k$, tìm số chiều của không gian các lát cắt của $\mathcal{O}(3)$ trên $\mathbb{P}^2_k$ triệt tiêu tại $(1 : 0 : 0)$.
+Hãy đưa ra một cơ sở của các lát cắt của $\mathcal{O}(3)$ trên $\mathbb{P}^2_{\mathbb{Z}}$. Với một trường $k$, tìm số chiều của không gian các lát cắt của $\mathcal{O}(3)$ trên $\mathbb{P}^2_k$ triệt tiêu tại $(1 : 0 : 0)$.
 :::
 
 ::: exercise exr:qcoh-cross-support {level=1}
@@ -48,11 +48,11 @@ Cho $X = \mathbb{A}^1_k$ và cho $U$ là một tập mở của $X$ với $U \ne
 
 1. Chứng tỏ rằng $\mathcal{J}$ là một bó iđêan, và tìm các thớ của bó này.
 2. Chứng tỏ rằng $\mathcal{J}$ không tựa mạch lạc.
-3. Chứng tỏ rằng $\mathcal{J} \subseteq \mathcal{I}_Z$ với mỗi lược đồ con đóng $Z$ có các điểm $X \setminus U$.
+3. Chứng tỏ rằng $\mathcal{J} \subseteq \mathcal{I}_Z$ với mỗi lược đồ con đóng $Z$ có tập điểm là $X \setminus U$.
 :::
 
 ::: exercise exr:qcoh-onto-iso {level=2}
-1. Cho $\varphi : \mathcal{E} \to \mathcal{F}$ là một cấu xạ toàn ánh của các bó tự do địa phương có cùng hạng hữu hạn $r$ trên một lược đồ. Chứng tỏ rằng $\varphi$ là một đẳng cấu.
+1. Cho $\varphi : \mathcal{E} \to \mathcal{F}$ là một cấu xạ toàn ánh giữa các bó tự do địa phương có cùng hạng hữu hạn $r$ trên một lược đồ. Chứng tỏ rằng $\varphi$ là một đẳng cấu.
 2. Chứng tỏ rằng điều này sai nếu thay “toàn ánh” bằng “đơn ánh”, và cũng sai với các bó tự do có hạng vô hạn.
 :::
 
@@ -129,7 +129,7 @@ Cho $k$ là một trường và $\mathcal{E}$ là tự do địa phương hạng
 ## Cùng trao đổi
 
 1. “Một môđun là một họ các không gian vectơ trên một không gian.” Điều gì đúng trong câu này, và họ các thớ thặng dư quên điều gì? Hãy dùng $\mathbb{Z}/4$ và $k[\varepsilon]/(\varepsilon)$.
-2. Trên một lược đồ afin, các lát cắt toàn cục biết bó. Trên $\mathbb{P}^n$ thì không. Hãy giải thích cho một người bạn các phép xoắn sửa chữa điều này như thế nào.
+2. Trên một lược đồ afin, các lát cắt toàn cục cho biết toàn bộ bó. Trên $\mathbb{P}^n$ thì không. Hãy giải thích cho một người bạn các phép xoắn khắc phục điều này như thế nào.
 3. Những chứng minh nào của chương này dùng việc hữu hạn tập mở là đủ? Điều gì hỏng khi có vô hạn tập mở?
 
 Dự án: lấy ma trận của @ex:qcoh-strata trên $\mathbb{F}_p$ với mọi số nguyên tố $p < 50$. Đếm các điểm trong mỗi tầng, đoán các công thức phụ thuộc vào $p$ modulo $3$, và chứng minh chúng. Sau đó chọn ma trận các dạng tuyến tính của riêng bạn, và so sánh hình vẽ với đường cong $\det\Phi = 0$.

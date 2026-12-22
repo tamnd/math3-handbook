@@ -27,6 +27,6 @@ Tương tự, mỗi môđun $M$ trên một vành có một thớ thặng dư $M
 ::: check chk:qcoh-opening
 1. Tìm số chiều các thớ thặng dư của iđêan $(x, y^2)$ của $k[x, y]$ tại mọi điểm của mặt phẳng.
 2. Tìm số chiều các thớ thặng dư của iđêan $(x, xy)$ của $k[x, y]$.
-3. Cho một $\mathbb{Z}$-môđun hữu hạn sinh mà thớ thặng dư có số chiều $3$ tại $(2)$, số chiều $1$ tại $(5)$ và số chiều $1$ tại mọi điểm khác.
+3. Hãy đưa ra một $\mathbb{Z}$-môđun hữu hạn sinh mà thớ thặng dư có số chiều $3$ tại $(2)$, số chiều $1$ tại $(5)$ và số chiều $1$ tại mọi điểm khác.
 4. Cho $\mathfrak{a} \ne 0$ là một iđêan của một miền nguyên. Số chiều thớ thặng dư của nó tại điểm tổng quát là bao nhiêu?
 :::

@@ -43,13 +43,13 @@ là khớp, trong đó ánh xạ cuối cùng lấy các hiệu. Phép địa ph
 Tính tựa compact cho tích hữu hạn thứ nhất, và tính tựa tách cho tích hữu hạn thứ hai. Một tích vô hạn không giao hoán với phép địa phương hóa, và @exr:qcoh-infinite-union biến điều này thành một phản ví dụ. Với $\mathcal{F} = \mathcal{O}_X$, định lý này chứa @lem:schm-qcqs.
 
 ::: example ex:qcoh-gaussian (Một ảnh trực tiếp có hạng 2)
-Cho $f : \operatorname{Spec}\mathbb{Z}[i] \to \operatorname{Spec}\mathbb{Z}$. Theo phần 3 của @prop:qcoh-tilde-rules, ảnh trực tiếp $f_\ast\mathcal{O}$ là bó của $\mathbb{Z}[i] = \mathbb{Z} \oplus \mathbb{Z}i$. Nó là tự do hạng $2$, mặc dù $\mathcal{O}$ có hạng $1$. Hai chiều tại một số nguyên tố $p$ thuộc về các điểm trên $p$: vành $\mathbb{Z}[i] \otimes \mathbb{F}_p$ là $\mathbb{F}_5 \times \mathbb{F}_5$ với $p = 5$, là trường $\mathbb{F}_9$ với $p = 3$, và là $\mathbb{F}_2[\varepsilon]$ với $p = 2$. Trong @fig:qcoh-direct-image có cùng hiện tượng ấy cho một phủ kép của một đường thẳng.
+Cho $f : \operatorname{Spec}\mathbb{Z}[i] \to \operatorname{Spec}\mathbb{Z}$. Theo phần 3 của @prop:qcoh-tilde-rules, ảnh trực tiếp $f_\ast\mathcal{O}$ là bó của $\mathbb{Z}[i] = \mathbb{Z} \oplus \mathbb{Z}i$. Nó là tự do hạng $2$, mặc dù $\mathcal{O}$ có hạng $1$. Cả hai chiều của thớ thặng dư tại một số nguyên tố $p$ đến từ các điểm nằm trên $p$. Thật vậy, vành $\mathbb{Z}[i] \otimes \mathbb{F}_p$ là $\mathbb{F}_5 \times \mathbb{F}_5$ với $p = 5$, là trường $\mathbb{F}_9$ với $p = 3$, và là $\mathbb{F}_2[\varepsilon]$ với $p = 2$. Trong @fig:qcoh-direct-image có cùng hiện tượng ấy cho một phủ kép của một đường thẳng.
 
 Bây giờ gọi $x$ là điểm của $\operatorname{Spec}\mathbb{Z}[i]$ với iđêan $(2 + i)$. Ảnh trực tiếp của bó chọc trời $\kappa(x)$ là bó chọc trời $\mathbb{F}_5$ tại $(5)$.
 :::
 
 ::: figure fig:qcoh-direct-image {fig=g13-qcoh-direct-image width=0.95}
-Một bó hạng $1$ trên một phủ kép $X$ của một đường thẳng, và ảnh trực tiếp của nó. Các đoạn ngắn là các thớ thặng dư của bó tại hai điểm $x_1$ và $x_2$ trên $y$. Thớ thặng dư của ảnh trực tiếp tại $y$ là tổng trực tiếp của chúng, một mặt phẳng. Tại điểm rẽ nhánh, trên $b$, có một điểm của $X$, và thớ thặng dư vẫn là một mặt phẳng.
+Một bó hạng $1$ trên một phủ kép $X$ của một đường thẳng, và ảnh trực tiếp của nó. Các đoạn ngắn là các thớ thặng dư của bó tại hai điểm $x_1$ và $x_2$ trên $y$. Thớ thặng dư của ảnh trực tiếp tại $y$ là tổng trực tiếp của chúng, một mặt phẳng. Tại điểm rẽ nhánh, trên $b$, chỉ có một điểm của $X$, và thớ thặng dư vẫn là một mặt phẳng.
 :::
 
 ## Các bó mạch lạc
@@ -115,7 +115,7 @@ Cho $X$ là một lược đồ Noether và $U$ là một lược đồ con mở
 ::: proof
 Gọi $j : U \to X$ là phép bao hàm. Mọi tập con mở của $X$ đều tựa compact, nên $j$ là tựa compact và tựa tách. Theo @thm:qcoh-direct-image, $j_\ast$ của một bó tựa mạch lạc là tựa mạch lạc.
 
-1. *Trường hợp $X$ afin.* Gọi $\mathcal{H}$ là hạt nhân của $\mathcal{G} \to j_\ast(\mathcal{G}|_U)/j_\ast\mathcal{E}$. Nó là tựa mạch lạc, và $\mathcal{H}|_U = \mathcal{E}$. Vậy $\mathcal{H}$ là bó của một môđun $H$ trên $A = \mathcal{O}_X(X)$. Phủ $U$ bởi hữu hạn tập $D(g_i)$. Môđun $\Gamma(D(g_i), \mathcal{E}) = H_{g_i}$ là hữu hạn sinh trên $A_{g_i}$. Tử số của hữu hạn phần tử sinh, lấy chung với mọi $i$, sinh ra một môđun con $H' \subseteq H$ với $H'_{g_i} = H_{g_i}$ với mọi $i$. Bó $\mathcal{F}$ của $H'$ là mạch lạc, và $\mathcal{F}|_U = \mathcal{E}$.
+1. *Trường hợp $X$ afin.* Gọi $\mathcal{H}$ là hạt nhân của $\mathcal{G} \to j_\ast(\mathcal{G}|_U)/j_\ast\mathcal{E}$. Nó là tựa mạch lạc, và $\mathcal{H}|_U = \mathcal{E}$. Vậy $\mathcal{H}$ là bó của một môđun $H$ trên $A = \mathcal{O}_X(X)$. Phủ $U$ bởi hữu hạn tập $D(g_i)$. Môđun $\Gamma(D(g_i), \mathcal{E}) = H_{g_i}$ là hữu hạn sinh trên $A_{g_i}$. Tử số của hữu hạn phần tử sinh, lấy với mọi $i$ cùng lúc, sinh ra một môđun con $H' \subseteq H$ với $H'_{g_i} = H_{g_i}$ với mọi $i$. Bó $\mathcal{F}$ của $H'$ là mạch lạc, và $\mathcal{F}|_U = \mathcal{E}$.
 
    *Trường hợp tổng quát.* Cho $X = U_1 \cup \dots \cup U_m$ với các $U_i$ afin. Ta mở rộng $\mathcal{E}$ trong $m$ bước từ $W_0 = U$ đến $W_i = W_{i - 1} \cup U_i$. Giả sử đã tìm được $\mathcal{E}_{i - 1} \subseteq \mathcal{G}|_{W_{i - 1}}$. Theo trường hợp afin, có một môđun con mạch lạc của $\mathcal{G}|_{U_i}$ trùng với $\mathcal{E}_{i - 1}$ trên $U_i \cap W_{i - 1}$. Hai môđun con này dán thành một môđun con mạch lạc $\mathcal{E}_i$ của $\mathcal{G}|_{W_i}$.
 2. Cho $s$ là một lát cắt của $\mathcal{G}$ trên một tập mở afin $U$. Môđun con $\mathcal{O}_U s$ của $\mathcal{G}|_U$ là mạch lạc. Theo phần 1, nó là thu hẹp của một môđun con mạch lạc của $\mathcal{G}$. Vậy $s$ là một lát cắt của một môđun con mạch lạc.

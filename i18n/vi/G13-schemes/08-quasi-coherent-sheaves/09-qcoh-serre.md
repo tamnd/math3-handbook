@@ -33,13 +33,13 @@ Cho $A$ là một vành Noether, $X$ là một lược đồ con đóng của $\
 
    Theo @lem:qcoh-extend với $\mathcal{L} = \mathcal{O}_X(1)$ và $f = x_j$, có một số $m$ sao cho $t_{jl} \otimes x_j^m$ là thu hẹp của một lát cắt $s_{jl} \in \Gamma(X, \mathcal{F}(m))$. Nếu điều này đúng với $m$ thì nó đúng với mỗi số lớn hơn: nhân $s_{jl}$ với các lũy thừa của $x_j$. Vậy có một $m_0$ sao cho mỗi $m \ge m_0$ dùng được cho tất cả các cặp $(j, l)$, vốn có số lượng hữu hạn. Trên $V_j$, lát cắt $x_j^m$ là một cơ sở của $\mathcal{O}_X(m)$. Vậy các $t_{jl} \otimes x_j^m$ với $l = 1, \dots, q$ sinh ra $\mathcal{F}(m)$ trên $V_j$. Các tập $V_j$ phủ $X$, nên $(n + 1)q$ lát cắt $s_{jl}$ sinh ra $\mathcal{F}(m)$.
 2. Lấy tích tensor của một cấu xạ toàn ánh $\mathcal{O}_X^r \to \mathcal{F}(m)$ với $\mathcal{O}_X(-m)$.
-3. Đặt $\mathcal{G} = i_\ast\mathcal{F}$. Trên $U_j$ nó là bó của $\Gamma(V_j, \mathcal{F})$ xem như một môđun trên $A_j$, và $A_j \to \mathcal{O}_X(V_j)$ là toàn ánh. Vậy $\mathcal{G}$ là mạch lạc. Theo @thm:qcoh-gamma-star, nó là bó của $N = \Gamma_\ast(\mathcal{G})$, nên $\Gamma(U_j, \mathcal{G}) = N_{(x_j)}$. Hữu hạn phần tử $s/x_j^d$ sinh ra các môđun này, lấy chung với mọi $j$. Gọi $M \subseteq N$ là môđun con phân bậc do hữu hạn tử số $s$ ấy sinh ra. Khi đó $\widetilde{M} \subseteq \widetilde{N} = \mathcal{G}$, và cả hai có cùng các lát cắt trên mỗi $U_j$.
+3. Đặt $\mathcal{G} = i_\ast\mathcal{F}$. Trên $U_j$ nó là bó của $\Gamma(V_j, \mathcal{F})$ xem như một môđun trên $A_j$, và $A_j \to \mathcal{O}_X(V_j)$ là toàn ánh. Vậy $\mathcal{G}$ là mạch lạc. Theo @thm:qcoh-gamma-star, nó là bó của $N = \Gamma_\ast(\mathcal{G})$, nên $\Gamma(U_j, \mathcal{G}) = N_{(x_j)}$. Chỉ cần hữu hạn phần tử $s/x_j^d$, lấy với mọi $j$ cùng lúc, để sinh ra các môđun này. Gọi $M \subseteq N$ là môđun con phân bậc do hữu hạn tử số $s$ ấy sinh ra. Khi đó $\widetilde{M} \subseteq \widetilde{N} = \mathcal{G}$, và cả hai có cùng các lát cắt trên mỗi $U_j$.
 :::
 
 Trong @fig:qcoh-serre bạn thấy một lũy thừa của $x_0$ khử một cực, như trong phần 1.
 
 ::: figure fig:qcoh-serre {fig=g13-qcoh-serre width=0.95}
-Lát cắt $t = (x_1/x_0)^3$ trên $U_0 \subset \mathbb{P}^1$ và các tích của nó với các lũy thừa của $x_0$, trên đường tròn $x_0 = \cos\theta$, $x_1 = \sin\theta$. Điểm với $x_0 = 0$ ở tại $\theta = \pi/2$. Các tích với $x_0^0$, $x_0$ và $x_0^2$ có một cực ở đó. Tích với $x_0^3$ không có cực nào, và nó là lát cắt $x_1^3$ của $\mathcal{O}(3)$.
+Lát cắt $t = (x_1/x_0)^3$ trên $U_0 \subset \mathbb{P}^1$ và các tích của nó với các lũy thừa của $x_0$, trên đường tròn $x_0 = \cos\theta$, $x_1 = \sin\theta$. Điểm với $x_0 = 0$ ứng với $\theta = \pi/2$. Các tích với $x_0^0$, $x_0$ và $x_0^2$ có một cực ở đó. Tích với $x_0^3$ không có cực nào, và nó là lát cắt $x_1^3$ của $\mathcal{O}(3)$.
 :::
 
 Nếu không có kiểu hữu hạn thì phần 1 sai: trên $\mathbb{P}^1_k$ không có một phép xoắn nào của $\bigoplus_{d \ge 1} \mathcal{O}(-d)$ là sinh bởi các lát cắt toàn cục.
@@ -47,7 +47,7 @@ Nếu không có kiểu hữu hạn thì phần 1 sai: trên $\mathbb{P}^1_k$ kh
 ::: corollary cor:qcoh-graded-presentation (Các bó mạch lạc cho bởi các ma trận)
 Cho $A$ là Noether và $\mathcal{G}$ là một bó mạch lạc trên $\mathbb{P}^n_A$. Có một dãy khớp
 $$ \bigoplus_{j = 1}^{q} \mathcal{O}(-b_j) \xrightarrow{\ \Phi\ } \bigoplus_{i = 1}^{p} \mathcal{O}(-a_i) \longrightarrow \mathcal{G} \longrightarrow 0 , $$ {#eq:qcoh-graded-presentation}
-trong đó $\Phi$ là một ma trận với một phần tử thuộc $S_{b_j - a_i}$ tại vị trí $(i, j)$.
+trong đó $\Phi$ là một ma trận mà phần tử tại vị trí $(i, j)$ thuộc $S_{b_j - a_i}$.
 :::
 
 ::: proof
