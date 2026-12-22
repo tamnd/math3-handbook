@@ -1010,6 +1010,8 @@ symbols:
         scope: A4/07-chinese-remainder-rings
       - scope: P4/03-harmonic-drift
         meaning: the i-th unit vector of the lattice
+      - scope: D5/09-reed-muller
+        meaning: the point of F_2^m with a single 1 in place i
 
   # S22 Chapter 8
   - latex: '\hat{p}'
@@ -9423,6 +9425,26 @@ symbols:
   - latex: '\operatorname{Tr}(D)'
     meaning: the words (Tr(y_1), ..., Tr(y_n)) with y in the code D
     concept: field-trace
+    volume: D5
+  # D5 Coding Theory, Chapter 9
+  - latex: '\operatorname{RM}(r, m)'
+    meaning: the Reed-Muller code of order r and length 2^m
+    concept: reed-muller-code
+    volume: D5
+  - latex: 'x_S'
+    meaning: the product of the variables x_i with i in the set S
+    concept: reed-muller-code
+    volume: D5
+  - latex: 'Q_S(b)'
+    meaning: the subcube of F_2^m through b in which the coordinates in S are free
+    concept: majority-logic-decoding
+    volume: D5
+  - latex: 'H_m'
+    meaning: the Sylvester matrix of order 2^m, with the entry (-1)^(a.x) in row a and column x
+    concept: hadamard-code
+    volume: D5
+  - latex: '\widehat{F}'
+    meaning: the Walsh-Hadamard transform of a function F on F_2^m
     volume: D5
   # A9 Lie Algebras, Chapter 5
   - latex: 'x_s'

@@ -5360,3 +5360,40 @@
     vi: thuật toán Berlekamp-Massey
   home: D5/08-berlekamp-welch/06-bwd-massey
   prerequisites: [linear-complexity, key-equation]
+# D5 Coding Theory, Chapter 9
+- id: reed-muller-code
+  term:
+    en: Reed-Muller code
+    vi: mã Reed-Muller
+  forms:
+    en: [Reed-Muller codes, RM code, RM codes]
+    vi: [các mã Reed-Muller, mã RM]
+  home: D5/09-reed-muller/02-rmc-definition
+  prerequisites: [linear-code, multivariate-polynomial-ring]
+- id: u-u-plus-v-construction
+  term:
+    en: "(u | u + v) construction"
+    vi: "phép dựng (u | u + v)"
+  forms:
+    en: [Plotkin construction]
+    vi: [phép dựng Plotkin]
+  home: D5/09-reed-muller/03-rmc-plotkin
+  prerequisites: [linear-code, minimum-distance]
+- id: majority-logic-decoding
+  term:
+    en: majority logic decoding
+    vi: giải mã theo đa số
+  forms:
+    en: ["Reed's algorithm", majority vote decoding]
+    vi: [thuật toán Reed]
+  home: D5/09-reed-muller/05-rmc-majority
+  prerequisites: [reed-muller-code]
+- id: hadamard-code
+  term:
+    en: Hadamard code
+    vi: mã Hadamard
+  forms:
+    en: [Hadamard codes]
+    vi: [các mã Hadamard]
+  home: D5/09-reed-muller/06-rmc-hadamard
+  prerequisites: [linear-code]
