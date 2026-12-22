@@ -5572,6 +5572,7 @@
     vi: [các khâu bậc hai]
   home: C6/05-z-transform/08-ztrf-realization
   prerequisites: [transfer-function, condition-number]
+
 # C6 Signal Processing, Chapter 8: Image processing.
 - id: digital-image
   term:
