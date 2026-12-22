@@ -10,7 +10,7 @@ Skolem proved @thm:csa-skolem-noether in 1927 [@skolem1927], and Noether found i
 
 ## Where it goes
 
-A10 computes $\operatorname{Br}(L/k) \cong H^2(G, L^\times)$ with Galois cohomology, and finds the Brauer groups of local and global fields. A8 uses @thm:csa-little-wedderburn and @thm:csa-skolem-noether for representations over fields that are not algebraically closed. Chapter 14 shows that Brauer equivalence is Morita equivalence: $A$ and $M_n(A)$ have the same modules.
+A10 computes $\operatorname{Br}(L/k) \cong H^2(G, L^\times)$ with Galois cohomology, and T6 finds the Brauer groups of local and global fields. A8 uses @thm:csa-little-wedderburn and @thm:csa-skolem-noether for representations over fields that are not algebraically closed. Chapter 14 shows that Brauer equivalence is Morita equivalence: $A$ and $M_n(A)$ have the same modules.
 
 In Mathlib [@mathlib2026], `QuaternionAlgebra R a b c` has $i^2 = a + bi$ and $j^2 = c$, so $(a, b)_k$ is `ℍ[k, a, 0, b]`, written `ℍ[k, a, b]`. `Quaternion.normSq` is the norm of `ℍ[R]`, the case $a = b = -1$ of @eq:csa-norm, and `Quaternion.instDivisionRing` makes `ℍ[R]` a division ring over an ordered field. `Algebra.IsCentral` and `IsSimpleRing` give @def:csa-central-simple, and `Subalgebra.centralizer` is @def:csa-centralizer. `IsBrauerEquivalent` is @def:csa-brauer-equivalence, and `BrauerGroup K` is the set of classes, still without the group law of @thm:csa-brauer-group. The instance `littleWedderburn` is @thm:csa-little-wedderburn. A search of Mathlib finds no Skolem-Noether theorem, double centralizer theorem or theorem of Frobenius.
 
