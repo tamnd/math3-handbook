@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-ztrf-notch.py in Vietnamese.
+# Alt: Bên trái, hai độ lợi cùng chạm 0 tại 50 Hz. Đường nét liền dốc lên nhanh ở cả hai phía và gần 1 tại 0 và từ 150 Hz trở đi. Đường nét đứt lên chậm. Một chấm đánh dấu 0.6178 tại 60 Hz trên đường nét liền. Bên phải, hai đầu ra: đường nét liền dao động trong khoảng 50 mili giây với độ lớn giảm dần, còn đường nét đứt là một xung ngắn gần thời điểm 0.
+"(a)~the gain": "(a)~độ lợi"
+"(b)~the output for the hum": "(b)~đầu ra khi đầu vào là tiếng ù"
