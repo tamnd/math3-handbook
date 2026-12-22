@@ -93,7 +93,7 @@ It lies in $L(3 [0])$ and vanishes at $a$ and $b$, where two rows are equal. The
 
 ::: solution exr:divl-degree-two
 1. An effective divisor of degree $2$ is $[p] + [q]$. By @prop:divl-torus-classes it is equivalent to $D$ exactly when $p + q = S(D)$.
-2. By @prop:divl-torus-spaces $l(D) = 2$, and $l(D - p) = 1$ for each $p$, since $D - p$ has degree $1$. So $|D|$ is base point free by @eq:divl-base-point-free. Let $f_0, f_1$ be a basis of $L(D)$. The divisors $E_0 = \operatorname{div} f_0 + D$ and $E_1 = \operatorname{div} f_1 + D$ have no common point, since a common point would be a base point: a combination $a_0 f_0 + a_1 f_1$ would lie in $L(D - p)$ for all $a_0, a_1$. The function $f_0/f_1$ has the divisor $E_0 - E_1$, so it has two zeros. Its degree is $2$, and it is $\varphi_D$ up to the order of the coordinates.
+2. By @prop:divl-torus-spaces $l(D) = 2$, and $l(D - p) = 1$ for each $p$, since $D - p$ has degree $1$. So $|D|$ is base point free by @eq:divl-base-point-free. Let $f_0, f_1$ be a basis of $L(D)$. The divisors $E_0 = \operatorname{div} f_0 + D$ and $E_1 = \operatorname{div} f_1 + D$ have no common point, since a common point would be a base point: a combination $a_0 f_0 + a_1 f_1$ would lie in $L(D - p)$ for all $a_0, a_1$. The function $f_0/f_1$ has the divisor $E_0 - E_1$, so it has two zeros. Its degree is $2$, and it is $\varphi_D$.
 3. By @thm:divl-linear-system-map the fibre over a point of $\mathbb{P}^1$ is a divisor $[p] + [q]$ in $|D|$. The point $p$ is a ramification point exactly when $q = p$, that is, $2p = S(D)$. This equation has four solutions in $\mathbb{C}/\Lambda$, which differ by half periods.
 :::
 
