@@ -6,7 +6,7 @@ title: Min-max and comparison
 
 The number $\frac{D(u, u)}{\lVert u \rVert^2}$ is the [[rayleigh-quotient|Rayleigh quotient]] of $u \in V(U)$, $u \ne 0$. Its minimum is $\lambda_1$ (@sec:psv-general). The other eigenvalues have a similar formula that does not mention any eigenfunction. Let $U$ be bounded, open and not empty.
 
-::: theorem thm:psv-minmax (Courant's min-max formula)
+::: theorem thm:psv-minmax (Courant's min-max formula) {lean="none: needs the Dirichlet eigenfunctions of a bounded open set, which Mathlib does not have"}
 For each $k \ge 1$
 $$ \lambda_k = \min_{\dim E = k} \ \max_{u \in E, \, u \ne 0} \frac{D(u, u)}{\lVert u \rVert^2} , $$ {#eq:psv-minmax}
 where $E$ runs over the subspaces of $V(U)$ of dimension $k$. The minimum is attained for the span of $\varphi_1, \dots, \varphi_k$.
@@ -22,7 +22,7 @@ Let $N(\lambda)$, or $N_U(\lambda)$, be the number of the $\lambda_k$ that are a
 
 ## Larger sets have lower tones
 
-::: corollary cor:psv-monotone (Domain monotonicity)
+::: corollary cor:psv-monotone (Domain monotonicity) {lean="none: needs the min-max formula for the Dirichlet eigenvalues, which Mathlib does not have"}
 Let $U$ and $U'$ be bounded, open and not empty.
 
 1. If $U \subseteq U'$, then $\lambda_k(U') \le \lambda_k(U)$ for all $k$.

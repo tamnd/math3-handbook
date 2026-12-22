@@ -9,7 +9,7 @@ $$ u(x, t) = \frac{(r + t) \gamma(r + t) + (r - t) \gamma(r - t)}{2r} + \frac{1}
 
 Away from the origin this is a sum of two waves with the factor $\frac1r$. The wave that runs to the center grows like $\frac1r$.
 
-::: proposition prop:pwv-focus (Loss of one derivative at a focus)
+::: proposition prop:pwv-focus (Loss of one derivative at a focus) {lean="none: needs Kirchhoff's formula with radial data, which Mathlib does not have"}
 Consider $u_{tt} = \Delta u$ in $\mathbb{R}^3$ with radial data.
 
 1. If $g(x) = \gamma(|x|)$ is of class $C^3$ and $h(x) = \eta(|x|)$ of class $C^2$, then $u(0, t) = \gamma(t) + t \gamma'(t) + t \eta(t)$ for $t \ge 0$.
@@ -45,7 +45,7 @@ The radial wave of @ex:pwv-focus against the distance $r$ from the center, (a) b
 
 After the focus the wave spreads over larger and larger spheres. Its energy is the integral of $\frac12 (u_t^2 + |\nabla u|^2)$, and Chapter 8 shows that it does not change. The energy sits in a shell of fixed width with an area near $4\pi t^2$. So one expects that $u$ falls like $\frac1t$. Kirchhoff's formula proves it, with a constant.
 
-::: proposition prop:pwv-decay (Decay in three dimensions)
+::: proposition prop:pwv-decay (Decay in three dimensions) {lean="none: needs Kirchhoff's formula and surface integrals on spheres, which Mathlib does not have"}
 Let $g \in C^3(\mathbb{R}^3)$ and $h \in C^2(\mathbb{R}^3)$ be $0$ outside the ball $B(0, a)$. Let $|g| \le A$, $|\nabla g| \le A_1$ and $|h| \le B$ on $\mathbb{R}^3$. Then for all $x \in \mathbb{R}^3$ and $t > 0$
 $$ |u(x, t)| \le \frac at \big( A + aA_1 + aB \big) . $$ {#eq:pwv-decay}
 The power of $t$ is the best one: if $g = 0$ and $h(x) = \eta(|x|) \ge 0$ is not $0$ everywhere, then $u(x, t) = \frac{1}{2t} \int_0^a s \, \eta(s) \, ds > 0$ for $|x| = t \ge \frac a2$.

@@ -1,7 +1,7 @@
 ---
 title: "Trạng thái dừng"
 source: content/N9-partial-differential-equations/03-laplace-equation/01-plp-opening.md
-source_hash: "b93ae88f"
+source_hash: "7276ae19"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Tập không điểm trên mặt cầu đơn vị của ba đa thức điều h�
 Những hàm điều hòa nào chỉ phụ thuộc vào khoảng cách đến gốc tọa độ? Cho $u(x) = \varphi(r)$ với $r = |x|$ và $\varphi$ lớp $C^2$. Từ $r^2 = \sum x_j^2$ ta được $\partial r/\partial x_j = x_j/r$, và hai lần áp dụng quy tắc dây chuyền cho
 $$ \Delta u = \varphi''(r) + \frac{n - 1}{r} \, \varphi'(r) , \qquad r > 0 . $$ {#eq:plp-radial-laplacian}
 
-::: proposition prop:plp-radial (Các hàm điều hòa xuyên tâm)
+::: proposition prop:plp-radial (Các hàm điều hòa xuyên tâm) {lean="none: Mathlib has no Laplacian of a radial function in R^n in terms of r"}
 Cho $0 \le a < b \le \infty$ và cho $\varphi$ lớp $C^2$ trên $(a, b)$. Hàm $u(x) = \varphi(|x|)$ điều hòa trên vỏ cầu $a < |x| < b$ khi và chỉ khi có các hằng số $A$ và $B$ sao cho
 $$ \varphi(r) = A \log r + B \ \ (n = 2) , \qquad \varphi(r) = A r^{2 - n} + B \ \ (n \ge 3) . $$ {#eq:plp-radial}
 :::
