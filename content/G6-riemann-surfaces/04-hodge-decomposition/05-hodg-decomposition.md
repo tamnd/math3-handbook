@@ -2,7 +2,7 @@
 title: The Hodge decomposition
 ---
 
-The three spaces of @eq:hodg-three-spaces now consist of forms as far as smooth forms are concerned. One step is left: a smooth element of the closure $E$ is $df$ for a function $f$ on all of $X$.
+By @prop:hodg-smooth-parts the three parts of a smooth form of finite norm in @eq:hodg-three-spaces are smooth forms. One step is left: a smooth element of the closure $E$ is $df$ for a function $f$ on all of $X$.
 
 ## Exact forms
 
@@ -96,23 +96,23 @@ So the forms of type $(0, 1)$ modulo the $\bar\partial f$ form a space of dimens
 
 ## A discrete model
 
-The same algebra works on a surface that is glued from squares. Let $V$, $E$ and $F$ be the numbers of vertices, edges and squares, with a direction for each edge. A discrete function has a value at each vertex and a discrete $1$-form a value on each edge. Let $d_0$ take a function $f$ to its differences $f(\text{end}) - f(\text{start})$ along the edges, and let $d_1$ take a $1$-form to its signed sums round the squares. Then $d_1 d_0 = 0$. With the usual inner product of $\mathbb{R}^E$, the subspaces $\operatorname{im} d_0$ and $\operatorname{im} d_1^{\mathsf T}$ are orthogonal, and what is orthogonal to both is $\ker d_1 \cap \ker d_0^{\mathsf T}$, the discrete harmonic forms. So
+The same algebra works on a surface that is glued from squares. Let $N_0$, $N_1$ and $N_2$ be the numbers of vertices, edges and squares, with a direction for each edge. A discrete function has a value at each vertex and a discrete $1$-form a value on each edge. Let $d_0$ take a function $f$ to its differences $f(\text{end}) - f(\text{start})$ along the edges, and let $d_1$ take a $1$-form to its signed sums round the squares. Then $d_1 d_0 = 0$. With the usual inner product of $\mathbb{R}^{N_1}$, the subspaces $\operatorname{im} d_0$ and $\operatorname{im} d_1^{\mathsf T}$ are orthogonal, and what is orthogonal to both is $\ker d_1 \cap \ker d_0^{\mathsf T}$, the discrete harmonic forms. So
 
-$$ \mathbb{R}^E = \operatorname{im} d_0 \oplus \operatorname{im} d_1^{\mathsf T} \oplus (\ker d_1 \cap \ker d_0^{\mathsf T}) . $$ {#eq:hodg-discrete}
+$$ \mathbb{R}^{N_1} = \operatorname{im} d_0 \oplus \operatorname{im} d_1^{\mathsf T} \oplus (\ker d_1 \cap \ker d_0^{\mathsf T}) . $$ {#eq:hodg-discrete}
 
-On a compact connected oriented surface, $\ker d_0$ and $\ker d_1^{\mathsf T}$ are the constants. So the ranks are $V - 1$ and $F - 1$, and the harmonic forms have dimension $E - (V - 1) - (F - 1) = 2 - \chi = 2g$.
+On a compact connected oriented surface, $\ker d_0$ and $\ker d_1^{\mathsf T}$ are the constants. So the ranks are $N_0 - 1$ and $N_2 - 1$, and the harmonic forms have dimension $N_1 - (N_0 - 1) - (N_2 - 1) = 2 - \chi = 2g$.
 
 ::: algorithm alg:hodg-discrete-hodge (Discrete harmonic 1-forms)
 Input: a surface glued from squares, given by the bottom and left edge of each square, its neighbours, and the ends of each edge. Output: the dimension of the space of discrete harmonic $1$-forms.
 
-1. Build the matrices $d_0$ of size $E \times V$ and $d_1$ of size $F \times E$, and check that $d_1 d_0 = 0$.
-2. Stack $d_1$ on $d_0^{\mathsf T}$ to a matrix $M$ with $E$ columns.
-3. Compute the rank $r$ of $M$ by elimination with exact fractions. Return $E - r$.
+1. Build the matrices $d_0$ of size $N_1 \times N_0$ and $d_1$ of size $N_2 \times N_1$, and check that $d_1 d_0 = 0$.
+2. Stack $d_1$ on $d_0^{\mathsf T}$ to a matrix $M$ with $N_1$ columns.
+3. Compute the rank $r$ of $M$ by elimination with exact fractions. Return $N_1 - r$.
 :::
 
 LISTING-HODGE
 
-On the $n \times n$ grid of the torus, $V = F = n^2$ and $E = 2n^2$, so the dimension is $2n^2 - 2(n^2 - 1) = 2$. On the surface $X_{1, 1}$ of @ex:hodg-l-shape, with each unit square cut into $k^2$ squares, $E = 6k^2$, $F = 3k^2$ and $V = 3k^2 - 2$. The dimension is $6k^2 - (3k^2 - 3) - (3k^2 - 1) = 4$. The tests of the package confirm both.
+On the $n \times n$ grid of the torus, $N_0 = N_2 = n^2$ and $N_1 = 2n^2$, so the dimension is $2n^2 - 2(n^2 - 1) = 2$. On the surface $X_{1, 1}$ of @ex:hodg-l-shape, with each unit square cut into $k^2$ squares, $N_1 = 6k^2$, $N_2 = 3k^2$ and $N_0 = 3k^2 - 2$. The dimension is $6k^2 - (3k^2 - 3) - (3k^2 - 1) = 4$. The tests of the package confirm both.
 
 ::: check chk:hodg-decomposition
 1. Find the harmonic differential in the class of $\omega = (1 + \cos 2 \pi x) \, dx + 2 \, dy$ on the square torus, and its norm.
