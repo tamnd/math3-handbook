@@ -38,7 +38,7 @@ The file has three keys: `shelves` (the letter and the name of each shelf, in sh
 | `budget` | The page budget of the volume. `mhb check` warns at 10 percent over and fails at 25 percent over |
 | `prerequisites` | The codes of the direct prerequisites. The volume assumes these and the volumes that they need, and nothing else |
 | `msc` | The classes of the Mathematics Subject Classification (MSC2020) that the volume covers |
-| `status` | One of `planned`, `writing`, `review`, `released`, `redirect`, `withdrawn` |
+| `status` | One of `planned`, `writing`, `review`, `released`, `redirect`, `withdrawn`. `planned`: the volume has no folder yet. `writing`: a chapter is missing. `review`: every chapter is written, but the latest release does not have them all. `released`: the latest release has every chapter. `scripts/roadmap_status.py` of math3-agent sets these four |
 | `state` | Research volumes only, once their plan is written: the month (`YYYY-MM`) when the survey of the literature was closed |
 
 The field names follow `volume.yaml` (`docs/content-format.md`, section 2): the shelf files say `pages` and `prereqs`, and the export writes `budget` and `prerequisites`.
