@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="286.54pt" height="151.69pt" viewBox="0 0 286.54 151.69">
 <!-- figure t3-anzf-growth from figs/T3/t3-anzf-growth.py, function growth; fig:anzf-growth -->
-<metadata id="m3-figure">{"name": "t3-anzf-growth", "source": "figs/T3/t3-anzf-growth.py", "function": "growth", "labels": ["fig:anzf-growth"], "sha256": "127b986f66459f1c60b03ff16707bf4b0a364d4e8fdaaacb54faf54d861ea681", "alt": "A graph for sigma from -1/2 to 3/2. A solid line falls from height 1 to height 1/2 at sigma = 0, and another solid line runs along the axis from sigma = 1 on. A dashed segment joins the points (0, 1/2) and (1, 0). A dotted line falls from (0, 1/2) to (1/2, 0) and then follows the axis. A point at sigma = 1/2 has the height 13/84, between the dotted corner at 0 and the dashed segment at 1/4."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anzf-growth", "source": "figs/T3/t3-anzf-growth.py", "function": "growth", "labels": ["fig:anzf-growth"], "sha256": "7c19a007168683b57b6fb214a7860f8dbdc903e2cb3108ba5d53fabc70dd9e6a", "alt": "A graph for sigma from -1/2 to 3/2. A solid line falls from height 1 to height 1/2 at sigma = 0, and another solid line runs along the axis from sigma = 1 on. A dashed segment joins the points (0, 1/2) and (1, 0). A dotted line falls from (0, 1/2) to (1/2, 0) and then follows the axis. A point at sigma = 1/2 has the height 13/84, between the dotted corner at 0 and the dashed segment at 1/4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -91,13 +91,6 @@
 <use xlink:href="#glyph-1-1" x="198.028" y="141.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="64.175" y="74.255"/>
-</g>
-<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -74.17 77.25 L -71.39 77.25 " transform="matrix(0.998, 0, 0, -0.998, 138.193, 153.101)"/>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="64.175" y="81.891"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="64.444" y="22.579"/>
 </g>
 <g fill="#1f2328">
@@ -108,13 +101,20 @@
 <use xlink:href="#glyph-2-2" x="62.025" y="109.926"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="143.778" y="114.096"/>
-<use xlink:href="#glyph-2-3" x="146.552" y="114.096"/>
+<use xlink:href="#glyph-2-0" x="62.025" y="79.856"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -74.17 77.25 L -68.61 77.25 " transform="matrix(0.998, 0, 0, -0.998, 217.795, 192.943)"/>
+<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -74.17 77.25 L -71.39 77.25 " transform="matrix(0.998, 0, 0, -0.998, 136.043, 158.703)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="143.778" y="121.733"/>
-<use xlink:href="#glyph-2-2" x="146.552" y="121.733"/>
+<use xlink:href="#glyph-2-1" x="62.025" y="87.493"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-0" x="143.778" y="117.462"/>
+<use xlink:href="#glyph-2-3" x="146.552" y="117.462"/>
+</g>
+<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -74.17 77.26 L -68.61 77.26 " transform="matrix(0.998, 0, 0, -0.998, 217.795, 196.309)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-4" x="143.778" y="125.099"/>
+<use xlink:href="#glyph-2-2" x="146.552" y="125.099"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-2-0" x="159.165" y="97.342"/>
