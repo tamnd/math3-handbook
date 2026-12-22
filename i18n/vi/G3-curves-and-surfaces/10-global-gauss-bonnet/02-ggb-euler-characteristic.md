@@ -1,7 +1,7 @@
 ---
 title: Đặc trưng Euler
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/02-ggb-euler-characteristic.md
-source_hash: "fac4e630"
+source_hash: "342249d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,8 +41,8 @@ Ba bước biến đổi làm mịn một phép tam giác phân. Bên trái: m�
 Cho $\mathcal{T}$ là một phép tam giác phân của một miền chính quy $R$, và cho $\mathcal{T}'$ là một phép tam giác phân của $R$ nhận được từ $\mathcal{T}$ bằng một trong các bước biến đổi sau:
 
 1. chọn một điểm $\mathbf{p}$ bên trong một tam giác $T$, và thay $T$ bằng ba tam giác, mỗi tam giác được bao bởi một cạnh của $T$ và hai cạnh mới từ $\mathbf{p}$ tới hai đầu mút của cạnh đó;
-2. chọn một điểm $\mathbf{p}$ bên trong một cạnh $e$ nằm trong hai tam giác $T_1$ và $T_2$, và thay mỗi $T_i$ bằng hai tam giác, được cắt bởi một cạnh mới từ $\mathbf{p}$ tới đỉnh của $T_i$ không nằm trên $e$;
-3. chọn một điểm $\mathbf{p}$ bên trong một cạnh $e$ trên biên của $R$, trong tam giác $T$, và thay $T$ bằng hai tam giác, được cắt bởi một cạnh mới từ $\mathbf{p}$ tới đỉnh của $T$ không nằm trên $e$.
+2. chọn một điểm $\mathbf{p}$ bên trong một cạnh $e$ nằm trong hai tam giác $T_1$ và $T_2$, và cắt đôi mỗi $T_i$ bởi một cạnh mới từ $\mathbf{p}$ tới đỉnh của nó không nằm trên $e$;
+3. chọn một điểm $\mathbf{p}$ bên trong một cạnh $e$ trên biên của $R$, trong tam giác $T$, và cắt đôi $T$ bởi một cạnh mới từ $\mathbf{p}$ tới đỉnh của nó không nằm trên $e$.
 
 Khi đó $\chi(\mathcal{T}') = \chi(\mathcal{T})$. Vậy mọi phép tam giác phân nhận được từ $\mathcal{T}$ bằng hữu hạn bước biến đổi đều có đặc trưng Euler của $\mathcal{T}$.
 :::
@@ -74,11 +74,11 @@ $$ V - E + F = 2 . $$ {#eq:ggb-euler-polyhedra}
 :::
 
 ::: proof
-Tịnh tiến $P$ để gốc tọa độ là một điểm trong của $P$. Cho $\pi(\mathbf{p}) = \mathbf{p}/\lVert \mathbf{p} \rVert$ là phép chiếu xuyên tâm lên mặt cầu đơn vị $S^2$. Mỗi tia từ gốc tọa độ gặp biên của $P$ tại đúng một điểm: nó rời tập bị chặn $P$ tại một điểm nào đó, và mỗi điểm của đoạn mở từ một điểm trong tới một điểm của một tập lồi là một điểm trong. Vậy $\pi$ ánh xạ biên của $P$ một đối một lên $S^2$.
+Tịnh tiến $P$ để gốc tọa độ là một điểm trong của $P$. Cho $\pi(\mathbf{p}) = \mathbf{p}/\lVert \mathbf{p} \rVert$ là phép chiếu xuyên tâm lên mặt cầu đơn vị $S^2$. Mỗi tia từ gốc tọa độ gặp biên của $P$ tại đúng một điểm. Thật vậy, nó rời tập bị chặn $P$ tại một điểm nào đó, và mỗi điểm của đoạn mở từ một điểm trong tới một điểm của một tập lồi là một điểm trong. Vậy $\pi$ ánh xạ biên của $P$ một đối một lên $S^2$.
 
 Cho $f$ là một mặt có $n_f$ cạnh. Nó nằm trong một mặt phẳng $\mathbf{n} \cdot \mathbf{p} = c$ với $c > 0$, vì gốc tọa độ nằm bên trong $P$ nên không nằm trên mặt phẳng này. Một cạnh của $f$ nằm trong một mặt phẳng qua gốc tọa độ, nên $\pi$ ánh xạ nó lên một cung của một đường tròn lớn, một đường trắc địa của $S^2$. Cắt $f$ thành $n_f - 2$ tam giác bằng các đường chéo từ một đỉnh của nó. Chúng nằm trong $f$, vì $f$ lồi. Ảnh của mỗi tam giác này là một tam giác trắc địa của $S^2$, và nó nằm trong nửa mặt cầu mở $\mathbf{n} \cdot \mathbf{p} > 0$. Trên nửa mặt cầu này, phép chiếu xuyên tâm lên mặt phẳng của $f$ là một bản đồ trong đó ảnh là một tam giác có các cạnh thẳng, nên ảnh là một miền đơn. Trên mặt cầu đơn vị $K = 1$, và @thm:lgb-angle-sum nói rằng các góc trong của một tam giác trắc địa $\Delta$ có tổng bằng $\pi + \iint_{\Delta} K\,dA = \pi + \operatorname{area}(\Delta)$. Các góc của $n_f - 2$ tam giác cộng lại bằng các góc của $\pi(f)$, vì các góc tại đỉnh chung cộng lại bằng góc của $\pi(f)$ tại đó. Vậy
 $$ \operatorname{area}(\pi(f)) = (\text{tổng các góc trong của } \pi(f)) - (n_f - 2)\pi . $$
-Bây giờ cộng trên mọi mặt. Ảnh của các mặt phủ $S^2$ và chỉ chồng lên nhau dọc theo các cung, có diện tích $0$, nên các diện tích cộng lại bằng $4\pi$. Tại mỗi đỉnh $\mathbf{v}$ của $P$, các mặt chứa đỉnh $\mathbf{v}$ phủ một lân cận của $\mathbf{v}$ trong biên của $P$, nên ảnh của chúng phủ một lân cận của $\pi(\mathbf{v})$, và các góc của chúng tại $\pi(\mathbf{v})$ cộng lại bằng $2\pi$. Vậy tổng của mọi góc trong là $2\pi V$. Mỗi cạnh là cạnh của đúng hai mặt, nên $\sum_f n_f = 2E$. Do đó
+Bây giờ cộng trên mọi mặt. Ảnh của các mặt phủ $S^2$ và chỉ chồng lên nhau dọc theo các cung, có diện tích $0$, nên các diện tích cộng lại bằng $4\pi$. Tại mỗi đỉnh $\mathbf{v}$ của $P$, các mặt chứa đỉnh $\mathbf{v}$ phủ một lân cận của $\mathbf{v}$ trong biên của $P$. Vậy ảnh của chúng phủ một lân cận của $\pi(\mathbf{v})$, và các góc của chúng tại $\pi(\mathbf{v})$ cộng lại bằng $2\pi$. Vậy tổng của mọi góc trong là $2\pi V$. Mỗi cạnh là cạnh của đúng hai mặt, nên $\sum_f n_f = 2E$. Do đó
 $$ 4\pi = 2\pi V - \pi \sum_f n_f + 2\pi F = 2\pi V - 2\pi E + 2\pi F , $$
 và $V - E + F = 2$.
 :::

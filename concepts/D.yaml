@@ -4665,3 +4665,266 @@
     vi: [độ lệch tuyến tính]
   home: D4/10-discrepancy/06-dsc-hereditary
   prerequisites: [discrepancy]
+- id: max-cut
+  term:
+    en: maximum cut problem
+    vi: bài toán lát cắt cực đại
+  forms:
+    en: [maximum cut, maximum cuts, max-cut]
+    vi: [lát cắt cực đại, các lát cắt cực đại]
+  home: D4/11-derandomization/01-drnd-opening
+  prerequisites: [graph-cut]
+- id: method-of-conditional-expectations
+  term:
+    en: method of conditional expectations
+    vi: phương pháp kỳ vọng có điều kiện
+  forms:
+    en: [conditional expectations method]
+    vi: [phương pháp các kỳ vọng có điều kiện]
+  home: D4/11-derandomization/02-drnd-conditional
+  prerequisites: [conditional-expectation, first-moment-method]
+- id: maker-breaker-game
+  term:
+    en: Maker-Breaker game
+    vi: trò chơi Maker-Breaker
+  forms:
+    en: [Maker-Breaker games]
+    vi: [các trò chơi Maker-Breaker]
+  home: D4/11-derandomization/03-drnd-games
+  prerequisites: [hypergraph]
+- id: pessimistic-estimator
+  term:
+    en: pessimistic estimator
+    vi: hàm ước lượng bi quan
+  forms:
+    en: [pessimistic estimators]
+    vi: [các hàm ước lượng bi quan]
+  home: D4/11-derandomization/04-drnd-pessimistic
+  prerequisites: [method-of-conditional-expectations]
+- id: k-wise-independent
+  term:
+    en: k-wise independent
+    vi: độc lập k-bộ
+  forms:
+    en: [k-wise independence, k-wise independent variables]
+    vi: [tính độc lập k-bộ]
+  home: D4/11-derandomization/05-drnd-kwise
+  prerequisites: [mutually-independent, pairwise-independent]
+- id: small-sample-space
+  term:
+    en: small sample space
+    vi: không gian mẫu nhỏ
+  forms:
+    en: [small sample spaces]
+    vi: [các không gian mẫu nhỏ]
+  home: D4/11-derandomization/05-drnd-kwise
+  prerequisites: [k-wise-independent, sample-space]
+# D5 Coding Theory, Chapter 1
+- id: hamming-weight
+  term:
+    en: Hamming weight
+    vi: trọng số Hamming
+  forms:
+    en: [weight of a vector]
+    vi: [trọng số của vectơ]
+  home: D5/01-codes-channel/02-chan-distance
+  prerequisites: [field, word]
+  mathlib: hammingNorm
+- id: hamming-ball
+  term:
+    en: Hamming ball
+    vi: quả cầu Hamming
+  forms:
+    en: [Hamming balls]
+    vi: [các quả cầu Hamming]
+  home: D5/01-codes-channel/02-chan-distance
+  prerequisites: [word, binomial-coefficient]
+- id: block-code
+  term:
+    en: block code
+    vi: mã khối
+  forms:
+    en: [block codes, q-ary code]
+    vi: [các mã khối, mã q-phân]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [word]
+- id: codeword
+  term:
+    en: codeword
+    vi: từ mã
+  forms:
+    en: [codewords]
+    vi: [các từ mã]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [block-code]
+- id: minimum-distance
+  term:
+    en: minimum distance
+    vi: khoảng cách tối thiểu
+  forms:
+    en: [minimum distance of a code]
+    vi: [khoảng cách tối thiểu của mã]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [block-code, codeword]
+- id: code-rate
+  term:
+    en: rate of a code
+    vi: tốc độ của mã
+  forms:
+    en: [code rate, information rate]
+    vi: [tốc độ mã, tốc độ thông tin]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [block-code, logarithm]
+- id: relative-distance
+  term:
+    en: relative distance
+    vi: khoảng cách tương đối
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [minimum-distance]
+- id: nearest-codeword-decoding
+  term:
+    en: nearest codeword decoding
+    vi: giải mã theo từ mã gần nhất
+  forms:
+    en: [minimum distance decoding]
+    vi: [giải mã khoảng cách tối thiểu]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [codeword]
+- id: binary-symmetric-channel
+  term:
+    en: binary symmetric channel
+    vi: kênh nhị phân đối xứng
+  forms:
+    en: [BSC]
+    vi: [kênh BSC]
+  home: D5/01-codes-channel/04-chan-channel
+  prerequisites: [finite-probability-space, word]
+- id: binary-erasure-channel
+  term:
+    en: binary erasure channel
+    vi: kênh xóa nhị phân
+  forms:
+    en: [BEC, erasure]
+    vi: [kênh BEC, ký hiệu bị xóa]
+  home: D5/01-codes-channel/04-chan-channel
+  prerequisites: [finite-probability-space, word]
+- id: binary-entropy-function
+  term:
+    en: binary entropy function
+    vi: hàm entropy nhị phân
+  home: D5/01-codes-channel/05-chan-entropy
+  prerequisites: [logarithm]
+  mathlib: Real.binEntropy
+- id: q-ary-entropy-function
+  term:
+    en: q-ary entropy function
+    vi: hàm entropy q-phân
+  home: D5/01-codes-channel/05-chan-entropy
+  prerequisites: [binary-entropy-function]
+  mathlib: Real.qaryEntropy
+# D5 Coding Theory, Chapter 2
+- id: linear-code
+  term:
+    en: linear code
+    vi: mã tuyến tính
+  forms:
+    en: [linear codes, '[n, k] code', '[n, k, d] code']
+    vi: [các mã tuyến tính, 'mã [n, k]', 'mã [n, k, d]']
+  home: D5/02-linear-codes/01-lcod-opening
+  prerequisites: [subspace, block-code]
+- id: generator-matrix
+  term:
+    en: generator matrix
+    vi: ma trận sinh
+  forms:
+    en: [generator matrices, systematic form]
+    vi: [các ma trận sinh, dạng hệ thống]
+  home: D5/02-linear-codes/02-lcod-generator
+  prerequisites: [linear-code, basis]
+- id: information-set
+  term:
+    en: information set
+    vi: tập thông tin
+  forms:
+    en: [information sets]
+    vi: [các tập thông tin]
+  home: D5/02-linear-codes/02-lcod-generator
+  prerequisites: [generator-matrix]
+- id: equivalent-codes
+  term:
+    en: equivalent codes
+    vi: các mã tương đương
+  forms:
+    en: [equivalent code]
+    vi: [mã tương đương]
+  home: D5/02-linear-codes/02-lcod-generator
+  prerequisites: [linear-code, permutation]
+- id: code-automorphism-group
+  term:
+    en: automorphism group of a code
+    vi: nhóm tự đẳng cấu của mã
+  home: D5/02-linear-codes/02-lcod-generator
+  prerequisites: [linear-code, permutation]
+- id: parity-check-matrix
+  term:
+    en: parity check matrix
+    vi: ma trận kiểm tra chẵn lẻ
+  forms:
+    en: [parity check matrices, check matrix]
+    vi: [các ma trận kiểm tra chẵn lẻ, ma trận kiểm tra]
+  home: D5/02-linear-codes/03-lcod-parity
+  prerequisites: [linear-code, null-space]
+- id: dual-code
+  term:
+    en: dual code
+    vi: mã đối ngẫu
+  forms:
+    en: [dual codes]
+    vi: [các mã đối ngẫu]
+  home: D5/02-linear-codes/04-lcod-dual
+  prerequisites: [linear-code, dot-product]
+- id: self-orthogonal-code
+  term:
+    en: self-orthogonal code
+    vi: mã tự trực giao
+  forms:
+    en: [self-orthogonal codes, doubly even code]
+    vi: [các mã tự trực giao, mã chẵn kép]
+  home: D5/02-linear-codes/04-lcod-dual
+  prerequisites: [dual-code]
+- id: self-dual-code
+  term:
+    en: self-dual code
+    vi: mã tự đối ngẫu
+  forms:
+    en: [self-dual codes]
+    vi: [các mã tự đối ngẫu]
+  home: D5/02-linear-codes/04-lcod-dual
+  prerequisites: [dual-code, self-orthogonal-code]
+- id: syndrome
+  term:
+    en: syndrome
+    vi: hội chứng
+  forms:
+    en: [syndromes]
+    vi: [các hội chứng]
+  home: D5/02-linear-codes/05-lcod-syndrome
+  prerequisites: [parity-check-matrix]
+- id: coset-leader
+  term:
+    en: coset leader
+    vi: đại diện lớp kề
+  forms:
+    en: [coset leaders]
+    vi: [các đại diện lớp kề]
+  home: D5/02-linear-codes/05-lcod-syndrome
+  prerequisites: [coset, hamming-weight]
+- id: standard-array
+  term:
+    en: standard array
+    vi: bảng chuẩn
+  forms:
+    en: [standard arrays]
+    vi: [các bảng chuẩn]
+  home: D5/02-linear-codes/05-lcod-syndrome
+  prerequisites: [coset-leader]

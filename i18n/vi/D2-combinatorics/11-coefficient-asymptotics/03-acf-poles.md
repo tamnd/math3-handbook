@@ -1,7 +1,7 @@
 ---
 title: Hàm hữu tỉ và hàm phân hình
 source: content/D2-combinatorics/11-coefficient-asymptotics/03-acf-poles.md
-source_hash: "49a6588b"
+source_hash: "8766ae3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Tốc độ tăng là phần đầu tiên của @eq:acf-shape. Với một hàm 
 
 ::: definition def:acf-dominant-singularity (Điểm kỳ dị trội)
 Cho $A(z) = \sum a_n z^n$ có bán kính hội tụ $R$ với $0 < R < \infty$. Một **điểm kỳ dị trội** của $A$ là một điểm $\zeta$ với $\lvert \zeta \rvert = R$ sao cho $A$ không thể mở rộng thành một hàm giải tích trên bất kỳ đĩa nào quanh $\zeta$.
+:::
+
+::: lean def:acf-dominant-singularity
 :::
 
 Với một hàm hữu tỉ $P/Q$ ở dạng tối giản, các điểm kỳ dị là các nghiệm của $Q$, là các [cực điểm]{.idx} của $A$, và các điểm kỳ dị trội là các nghiệm có giá trị tuyệt đối nhỏ nhất. Với một chuỗi có các hệ số không âm, chính $R$ là một điểm kỳ dị trội theo @thm:acf-pringsheim.
@@ -77,6 +80,9 @@ Số $D_n$ các [[derangement|hoán vị không điểm cố định]] của $[n
 
 ::: proof
 Theo @cor:lbl-derangements-egf, $\sum D_n z^n/n! = e^{-z}/(1 - z)$. Hàm này giải tích trừ tại $z = 1$, nơi $(1 - z) A(z) \to e^{-1}$. @thm:acf-meromorphic áp dụng được với mỗi $R' > 1$. Với khẳng định thứ hai, $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$, nên $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert \le n!/(n + 1)! = 1/(n + 1)$, nhỏ hơn $\tfrac12$ khi $n \ge 1$.
+:::
+
+::: lean prop:acf-derangements
 :::
 
 Các ví dụ này cho thấy nguyên lý thứ hai của chương. Vị trí của điểm kỳ dị trội cho $K$ trong @eq:acf-shape, và bản chất của nó cho thừa số $n^\beta$: một cực điểm đơn cho $n^0$, một cực điểm cấp $m$ cho $n^{m-1}$. @sec:acf-singularity chỉ ra rằng một căn bậc hai cho $n^{-3/2}$. Khi không có điểm kỳ dị nào, như với $e^z$, hai mục tiếp theo thay nó bằng một điểm yên ngựa.

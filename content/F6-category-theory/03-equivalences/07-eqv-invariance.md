@@ -24,6 +24,9 @@ By @thm:eqv-criterion, $F$ is fully faithful and each object of $\mathcal{D}$ is
 3. For each $W$, the map $\mathcal{C}(X, W) \to \mathcal{D}(F(X), F(W))$ is a bijection. For each object $Z$ of $\mathcal{D}$ and isomorphism $\varphi \colon F(W) \to Z$, composing with $\varphi$ is a bijection $\mathcal{D}(F(X), F(W)) \to \mathcal{D}(F(X), Z)$. So all these hom-sets have one element when all the sets $\mathcal{C}(X, W)$ have one element, and the converse holds as well. Terminal objects follow by duality.
 :::
 
+::: lean prop:eqv-preserves
+:::
+
 The proof of part 2 used each half of the criterion: faithfulness for one direction, and fullness with the isomorphisms $\varphi$, together with faithfulness, for the other.
 
 The same proof works for every property that is defined by morphisms and composition and does not mention equality of objects. The principle of invariance below makes this precise. Products, limits and adjoints in later chapters are of this kind, and an equivalence keeps them all.

@@ -1,7 +1,7 @@
 ---
 title: "Căn lũy linh và căn"
 source: content/A7-commutative-algebra/01-prime-spectrum/02-prsp-radical.md
-source_hash: "92d5a3b1"
+source_hash: "2353f704"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Một iđêan $I$ là iđêan căn đúng khi $A/I$ rút gọn. Mọi iđêan ng
 Cho $n = p_1^{e_1} \cdots p_r^{e_r}$ với các số nguyên tố phân biệt $p_i$ và mọi $e_i \ge 1$. Các iđêan nguyên tố của $\mathbb{Z}$ chứa $(n)$ là $(p_1), \dots, (p_r)$, nên $\operatorname{rad}(n) = (p_1) \cap \dots \cap (p_r) = (p_1 \cdots p_r)$. Vậy căn lũy linh của $\mathbb{Z}/n$ là iđêan sinh bởi $p_1 \cdots p_r$, và $\mathbb{Z}/n$ rút gọn đúng khi $n$ không có ước chính phương. Với $n = 12$ điều này cho $(6)$, và với $n = 72 = 2^3 \cdot 3^2$ nó lại cho $(6)$. Trong $k[x]$, căn của $(f)$ được sinh bởi tích các nhân tử bất khả quy monic phân biệt của $f$. Vậy $\operatorname{rad}(x^3 - x^2) = (x^2 - x)$.
 :::
 
-::: example ex:prsp-embedded (Một mặt phẳng với một đường thẳng béo)
+::: example ex:prsp-embedded (Một đường thẳng với một điểm nhúng)
 Cho $I = (x^2, xy)$ trong $k[x, y]$, một trong các vành của @sec:a7-rings. Một iđêan nguyên tố chứa $x^2$ thì chứa $x$. Vậy các iđêan nguyên tố chứa $I$ là các iđêan nguyên tố chứa $x$, và $\operatorname{rad}(I) = (x)$, vì $(x)$ là nguyên tố. Trong $A = k[x, y]/I$, căn lũy linh là iđêan của lớp $\bar{x}$. Nó khác $0$, vì $x \notin I$, nhưng $\bar{x}^2 = 0$. Chương 4 giải thích $I$ giữ lại gì tại gốc tọa độ ngoài đường thẳng $(x)$: một iđêan nguyên tố nhúng.
 :::
 

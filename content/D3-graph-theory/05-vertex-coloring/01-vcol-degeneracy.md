@@ -14,6 +14,9 @@ Greedy gives each vertex the least color that its earlier neighbours do not use.
 Let $d \ge 0$. A graph $G$ is $d$-degenerate, a **degenerate graph** with the bound $d$, if every subgraph of $G$ with at least one vertex has a vertex of degree at most $d$. The [degeneracy]{.idx} of $G$ is the least $d$ for which $G$ is $d$-degenerate. The **coloring number** $\operatorname{col}(G)$ is the least $k$ for which the vertices of $G$ have an order in which each vertex has fewer than $k$ neighbours before it.
 :::
 
+::: lean def:vcol-degenerate
+:::
+
 A forest is 1-degenerate, since every forest with an edge has a leaf. A $d$-regular graph is not $(d-1)$-degenerate, since the whole graph has least degree $d$. It is enough to test the [[induced-subgraph|induced subgraphs]] in the definition: a subgraph $H$ has the degrees of $G[V(H)]$ or less. So the degeneracy is the largest value of $\delta(H)$ over the induced subgraphs $H$ of $G$.
 
 The order that the coloring number asks for is built from the back. Take a vertex of least degree and put it last. Remove it, take a vertex of least degree in what is left, and put it right before the last one. Go on until no vertex is left.
@@ -87,6 +90,9 @@ For some graphs a good order gives the exact chromatic number. The first example
 
 ::: definition def:vcol-interval (Interval graph)
 An **interval graph** is a graph whose vertices are closed intervals $[a_v, b_v]$ of the real line, two of them adjacent when they intersect.
+:::
+
+::: lean def:vcol-interval
 :::
 
 Two lectures that overlap in time need different rooms, so the least number of rooms is the chromatic number of the interval graph.

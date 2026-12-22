@@ -1,7 +1,7 @@
 ---
 title: Thặng dư
 source: content/N5-complex-analysis/06-residues/01-res-residues.md
-source_hash: "ab6dcb61"
+source_hash: "23926775"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ hội tụ đều trên mỗi đường tròn $C(a, \rho)$ với $0 < \rho < r$.
 ::: definition def:res-residue (Thặng dư)
 Cho $f$ chỉnh hình trên $0 < |z - a| < r$, sao cho $a$ là một điểm bất thường cô lập của $f$ hoặc là một điểm tại đó $f$ chỉnh hình. **Thặng dư** của $f$ tại $a$ là hệ số $c_{-1}$ của @eq:res-laurent. Ta viết nó là $\operatorname{Res}(f, a)$. Với mỗi $\rho$ thỏa mãn $0 < \rho < r$,
 $$ \operatorname{Res}(f, a) = \frac{1}{2\pi i} \oint_{C(a, \rho)} f(z) \, dz . $$ {#eq:res-residue-integral}
+:::
+
+::: lean def:res-residue
 :::
 
 Thặng dư chỉ phụ thuộc vào các giá trị của $f$ gần $a$, và nó tuyến tính: $\operatorname{Res}(\alpha f + \beta g, a) = \alpha \operatorname{Res}(f, a) + \beta \operatorname{Res}(g, a)$. Nếu $f$ chỉnh hình tại $a$, hoặc có một điểm bất thường bỏ được tại đó, thì mọi hệ số với $n < 0$ bằng $0$, và thặng dư bằng $0$. Thặng dư của $\frac{1}{z - a}$ tại $a$ là $1$, và thặng dư của $\frac{1}{(z - a)^2}$ là $0$. Vậy một cực điểm cấp $2$ có thể có thặng dư $0$.
@@ -73,6 +76,9 @@ Một hàm chỉnh hình trên $|z| > R$ có một chuỗi Laurent $f(z) = \sum_
 ::: definition def:res-residue-infinity (Thặng dư tại vô cùng)
 Cho $f$ chỉnh hình trên $|z| > R$. Thặng dư của $f$ tại $\infty$ là
 $$ \operatorname{Res}(f, \infty) = -\frac{1}{2\pi i} \oint_{C(0, \rho)} f(z) \, dz = -c_{-1} , \qquad \rho > R . $$ {#eq:res-residue-infinity}
+:::
+
+::: lean def:res-residue-infinity
 :::
 
 Phép thế $z = 1/w$ biến $C(0, \rho)$ thành $C(0, 1/\rho)$ chạy theo chiều kim đồng hồ, và $dz = -dw/w^2$. Do đó $\operatorname{Res}(f, \infty) = -\operatorname{Res}\big( f(1/w)/w^2, 0 \big)$. Chẳng hạn $\operatorname{Res}(\frac1z, \infty) = -1$, mặc dù $\frac1z$ chỉnh hình tại $\infty$ theo nghĩa của Chương 5 (@def:laur-infinity). Một hàm hữu tỉ $P/Q$ với $\deg Q \ge \deg P + 2$ thỏa mãn $|f(z)| \le K/|z|^2$ với $|z|$ lớn, nên $c_{-1} = 0$ và thặng dư của nó tại $\infty$ bằng $0$.

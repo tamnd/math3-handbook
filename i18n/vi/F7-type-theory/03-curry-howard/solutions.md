@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-type-theory/03-curry-howard/solutions.md
-source_hash: "f76f089d"
+source_hash: "4357b9e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -160,7 +160,7 @@ term: λx1:(p → q) → r.λx2:q.x1 (λx3:p.x2)
 term: λx1:¬(¬¬p → p).x1 (λx2:¬¬p.abort[p] (x2 (λx3:p.x1 (λx4:¬¬p.x3))))
 ```
 
-Trong cây thứ hai, mục tiêu $p, \neg(\neg\neg p \to p), \neg\neg p \vdash \bot$ được đáp ứng bởi $x_1$. Cuộc tìm kiếm thử $x_2 : \neg\neg p$ trước, việc này đòi $\neg p$; mục tiêu đó cho một $\lambda$ cho $p$, và vì $p$ đã có trong tập, mục tiêu mới giống mục tiêu ở trên nó, nên nó thất bại ở bước 2. Điều tương tự xảy ra ở phía dưới, nơi cuộc tìm kiếm thử $x_4 : \neg\neg p$ cho mục tiêu $p$, và nó đòi $\neg p$. Đây là các thất bại duy nhất. Hạng thức được đọc như sau. Cho $x_1$ bác bỏ $\neg\neg p \to p$. Một chứng minh $x_3$ của $p$ cho chứng minh $\lambda x_4.x_3$ của $\neg\neg p \to p$, điều này mâu thuẫn với $x_1$; vậy $\neg p$ đúng. Khi đó từ $x_2 : \neg\neg p$ ta được $\bot$, và được $p$ bằng abort. Điều này chứng minh $\neg\neg p \to p$, lại mâu thuẫn với $x_1$.
+Trong cây thứ hai, mục tiêu $p, \neg(\neg\neg p \to p), \neg\neg p \vdash \bot$ được đáp ứng bởi $x_1$. Cuộc tìm kiếm thử $x_2 : \neg\neg p$ trước, việc này đòi $\neg p$. Mục tiêu đó cho một $\lambda$ cho $p$, và vì $p$ đã có trong tập, mục tiêu mới giống mục tiêu ở trên nó, nên nó thất bại ở bước 2. Điều tương tự xảy ra ở phía dưới, nơi cuộc tìm kiếm thử $x_4 : \neg\neg p$ cho mục tiêu $p$, và nó đòi $\neg p$. Đây là các thất bại duy nhất. Hạng thức được đọc như sau. Cho $x_1$ bác bỏ $\neg\neg p \to p$. Một chứng minh $x_3$ của $p$ cho chứng minh $\lambda x_4.x_3$ của $\neg\neg p \to p$, điều này mâu thuẫn với $x_1$; vậy $\neg p$ đúng. Khi đó từ $x_2 : \neg\neg p$ ta được $\bot$, và được $p$ bằng abort. Điều này chứng minh $\neg\neg p \to p$, lại mâu thuẫn với $x_1$.
 :::
 
 ::: solution exr:cuho-kripke-refute
@@ -265,5 +265,5 @@ Nếu $\varphi$ đúng dưới $v$: với một biến $p$, $t_p \in \Delta_v$, 
 
 Nếu $\Gamma, \Delta_v \vdash a_\varphi$: theo @thm:cuho-normalization có một hạng thức chuẩn tắc của $a_\varphi$. Kiểu là một nguyên tử và không có $\wedge$, $\vee$ hay $\bot$, nên theo @lem:cuho-normal-shape hạng thức là một xương sống $x\,N_1 \cdots N_k$, và đường đi trong kiểu của $x$ kết thúc tại $a_\varphi$. Một đường đi của một phép kéo theo kết thúc tại chính phép kéo theo đó hoặc tại vế phải của một trong các mũi tên của nó. Nguyên tử $a_\varphi$ là nguyên tử cuối cùng chỉ của các công thức của $\Gamma$ cho lần xuất hiện $\varphi$, và nó xuất hiện trong các công thức khác chỉ ở bên trái một mũi tên. Vậy $x$ là một trong các công thức cho $\varphi$, và các $N_i$ là các đối số của nó. Nếu $\varphi = p$, thì $N_1$ là một hạng thức của $t_p$. Không công thức nào của $\Gamma$ kết thúc bằng $t_p$, nên đầu của $N_1$ nằm trong $\Delta_v$, và $t_p \in \Delta_v$: $p$ đúng. Trường hợp $\neg p$ cũng vậy. Với $\wedge$ và $\vee$, các đối số cho các hạng thức của $a_\psi$, hoặc của $a_\chi$, hoặc của cả hai, và giả thiết quy nạp áp dụng được. Với $\forall p.\psi$, các đối số có các kiểu $t_p \to a_\psi$ và $f_p \to a_\psi$. Áp dụng cho một biến mới, chúng cho $\Gamma, \Delta_v, t_p \vdash a_\psi$ và $\Gamma, \Delta_v, f_p \vdash a_\psi$. Vì $p$ bị ràng buộc một lần, $\Delta_v$ không có $t_p$ cũng không có $f_p$, nên đây là các tập $\Delta$ của hai phép gán giá trị mở rộng $v$. Giả thiết quy nạp nói rằng $\psi$ đúng dưới cả hai, nên $\varphi$ đúng. Trường hợp $\exists p.\psi$ cũng vậy với một đối số.
 
-Tập $\Gamma$ có nhiều nhất hai công thức cho mỗi lần xuất hiện của một công thức con, mỗi công thức có nhiều nhất năm nguyên tử, nên công thức $C_1 \to \dots \to C_m \to a_\Phi$, với các công thức $C_i$ của $\Gamma$, có kích thước tuyến tính theo kích thước của $\Phi$, và nó có cư dân khi và chỉ khi $\Phi$ đúng. Mỗi công thức Boole có lượng từ có thể được đưa về dạng của bài tập trong thời gian đa thức, bằng cách đổi tên các biến bị ràng buộc và đẩy $\neg$ vào trong. Giá trị chân lý của các công thức Boole có lượng từ là PSPACE-đầy đủ, nên bài toán cư trú cho $\to$ là PSPACE-khó.
+Tập $\Gamma$ có nhiều nhất hai công thức cho mỗi lần xuất hiện của một công thức con, mỗi công thức có nhiều nhất năm nguyên tử. Do đó công thức $C_1 \to \dots \to C_m \to a_\Phi$, với các công thức $C_i$ của $\Gamma$, có kích thước tuyến tính theo kích thước của $\Phi$. Công thức này có cư dân khi và chỉ khi $\Phi$ đúng. Mỗi công thức Boole có lượng từ có thể được đưa về dạng của bài tập trong thời gian đa thức, bằng cách đổi tên các biến bị ràng buộc và đẩy $\neg$ vào trong. Giá trị chân lý của các công thức Boole có lượng từ là PSPACE-đầy đủ, nên bài toán cư trú cho $\to$ là PSPACE-khó.
 :::

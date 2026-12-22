@@ -23,6 +23,9 @@ $$ \wp'(z)^2 - 4 \wp(z)^3 = -60 G_4 z^{-2} - 140 G_6 + O(z^2) = -g_2 \wp(z) - g_
 since $g_2 \wp(z) = 60 G_4 z^{-2} + O(z^2)$. The function $F = \wp'^2 - 4\wp^3 + g_2 \wp + g_3$ is elliptic, and its only possible poles are the lattice points. At $0$ it is $O(z^2)$, so the singularity is removable and $F(0) = 0$. By periodicity the same holds at every lattice point. By @thm:ell-liouville-constant $F$ is constant, and the constant is $F(0) = 0$.
 :::
 
+::: lean thm:ell-differential-equation
+:::
+
 The same method gives more relations. Differentiate @eq:ell-differential-equation and divide by $2\wp'$, which is not the zero function:
 $$ \wp'' = 6 \wp^2 - \frac{g_2}{2} . $$ {#eq:ell-wp-second}
 Comparing coefficients in @eq:ell-wp-second gives all $G_{2k}$ for $k \ge 4$ as polynomials in $G_4$ and $G_6$. @exr:ell-g8 finds $G_8 = \frac37 G_4^2$.
@@ -43,6 +46,9 @@ Let $u$ be a half period, so $2u \in \Lambda$ and $u \notin \Lambda$. Then $-u \
 The function $\wp - e_1$ vanishes at $\frac{\omega_1}{2}$, and so does its derivative $\wp'$. So $\frac{\omega_1}{2}$ is a zero of order at least $2$. The order of $\wp - e_1$ is $2$, so by @thm:ell-zeros-poles it has no other zero in a fundamental parallelogram. In particular $\wp(\frac{\omega_1 + \omega_2}{2}) \ne e_1$ and $\wp(\frac{\omega_2}{2}) \ne e_1$. The same argument for $e_2$ shows $e_2 \ne e_3$.
 
 By @eq:ell-differential-equation each $e_j$ is a root of $4x^3 - g_2 x - g_3$, since $\wp'$ vanishes at the half periods. A cubic with three distinct roots $e_1, e_2, e_3$ and leading coefficient $4$ is @eq:ell-roots. The coefficient of $x^2$ is $0$, so $e_1 + e_2 + e_3 = 0$. Up to a positive factor, the discriminant of the cubic is $\Delta$, and it is not $0$ since the roots are distinct.
+:::
+
+::: lean prop:ell-distinct-roots
 :::
 
 For a lattice with $\bar\Lambda = \Lambda$, such as a rectangular lattice $\mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ with $\omega_1 > 0$ and $\omega_2 \in i \mathbb{R}$, the invariants $g_2$ and $g_3$ are real. In @fig:ell-wp-real the three roots are $e_1 > e_2 > e_3$, with $e_1$ the least value of $\wp$ on the real axis.

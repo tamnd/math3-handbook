@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.97pt" height="144.24pt" viewBox="0 0 197.97 144.24">
 <!-- figure s12-mov-flip-def from figs/S12/s12-mov-flip-def.py, function mov_flip_def; fig:mov-flip-def -->
-<metadata id="m3-figure">{"name": "s12-mov-flip-def", "source": "figs/S12/s12-mov-flip-def.py", "function": "mov_flip_def", "labels": ["fig:mov-flip-def"], "sha256": "b25d409e28a1b51624b0f1b3913e95b8c63629aca8887ad74ca6ed6aa972b706", "alt": "A dashed slanted line m. A point P above it and its image P prime below it. The segment from P to P prime meets m at M at a right angle, with equal marks on its two halves. A point Q on the line m is its own image."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-flip-def", "source": "figs/S12/s12-mov-flip-def.py", "function": "mov_flip_def", "labels": ["fig:mov-flip-def"], "sha256": "0e699108f2d672400377585abec049b917ed1de84df0e148cf9d61a5cdf801b2", "alt": "A dashed slanted line m. A point P above it and its image P prime below it. The segment from P to P prime meets m at M at a right angle, with equal marks on its two halves. A point Q on the line m is its own image."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

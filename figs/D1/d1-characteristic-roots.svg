@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="78.73pt" viewBox="0 0 301.87 78.73">
 <!-- figure d1-characteristic-roots from figs/D1/d1-characteristic-roots.py, function roots_fig; fig:rec-roots -->
-<metadata id="m3-figure">{"name": "d1-characteristic-roots", "source": "figs/D1/d1-characteristic-roots.py", "function": "roots_fig", "labels": ["fig:rec-roots"], "sha256": "fd25d64da80588ebb4bb98abb0ed714fdd1a29d1d84be5001fd0b01581ae9950", "alt": "Three small coordinate planes. The first has two dots on the horizontal axis near 1.6 and -0.6. The second has one dot in a ring at 2 on the horizontal axis. The third has a dashed unit circle with two dots on it, at one half plus and minus about 0.87 times i."}</metadata>
+<metadata id="m3-figure">{"name": "d1-characteristic-roots", "source": "figs/D1/d1-characteristic-roots.py", "function": "roots_fig", "labels": ["fig:rec-roots"], "sha256": "2653d145cee07b041060e30f9581d859568be75db1042a55de8d24bf7612eb6a", "alt": "Three small coordinate planes. The first has two dots on the horizontal axis near 1.6 and -0.6. The second has one dot in a ring at 2 on the horizontal axis. The third has a dashed unit circle with two dots on it, at one half plus and minus about 0.87 times i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -77,20 +77,25 @@
 <path fill="#96612c" d="M 183.44 35.14 C 183.44 34.05 182.55 33.16 181.45 33.16 C 180.36 33.16 179.46 34.05 179.46 35.14 C 179.46 36.24 180.36 37.13 181.45 37.13 C 182.55 37.13 183.44 36.24 183.44 35.14 Z M 183.44 35.14 "/>
 <path fill="#96612c" d="M 249.29 14.77 C 249.29 13.68 248.4 12.79 247.3 12.79 C 246.2 12.79 245.32 13.68 245.32 14.77 C 245.32 15.87 246.2 16.76 247.3 16.76 C 248.4 16.76 249.29 15.87 249.29 14.77 Z M 249.29 14.77 "/>
 <path fill="#96612c" d="M 249.29 55.51 C 249.29 54.41 248.4 53.52 247.3 53.52 C 246.2 53.52 245.32 54.41 245.32 55.51 C 245.32 56.61 246.2 57.5 247.3 57.5 C 248.4 57.5 249.29 56.61 249.29 55.51 Z M 249.29 55.51 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 14.66 37.94 L 4.83 37.94 C 4.28 37.94 3.84 38.38 3.84 38.93 L 3.84 44.77 C 3.84 45.32 4.28 45.76 4.83 45.76 L 14.66 45.76 C 15.21 45.76 15.66 45.32 15.66 44.77 L 15.66 38.93 C 15.66 38.38 15.21 37.94 14.66 37.94 Z M 14.66 37.94 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="5.327" y="44.258"/>
 <use xlink:href="#glyph-0-1" x="10.474" y="44.258"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 59.13 37.94 L 54.44 37.94 C 53.89 37.94 53.45 38.38 53.45 38.93 L 53.45 44.77 C 53.45 45.32 53.89 45.76 54.44 45.76 L 59.13 45.76 C 59.68 45.76 60.12 45.32 60.12 44.77 L 60.12 38.93 C 60.12 38.38 59.68 37.94 59.13 37.94 Z M 59.13 37.94 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="54.937" y="44.258"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 82.66 37.94 L 77.97 37.94 C 77.43 37.94 76.98 38.38 76.98 38.93 L 76.98 44.79 C 76.98 45.34 77.43 45.78 77.97 45.78 L 82.66 45.78 C 83.21 45.78 83.65 45.34 83.65 44.79 L 83.65 38.93 C 83.65 38.38 83.21 37.94 82.66 37.94 Z M 82.66 37.94 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="78.469" y="44.274"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 29.49 54.69 L 21.53 54.69 C 20.98 54.69 20.54 55.14 20.54 55.68 L 20.54 61.66 C 20.54 62.21 20.98 62.66 21.53 62.66 L 29.49 62.66 C 30.04 62.66 30.48 62.21 30.48 61.66 L 30.48 55.68 C 30.48 55.14 30.04 54.69 29.49 54.69 Z M 29.49 54.69 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="22.027" y="61.089"/>
 <use xlink:href="#glyph-0-3" x="27.174" y="61.089"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 29.49 7.66 L 26.68 7.66 C 26.13 7.66 25.68 8.1 25.68 8.65 L 25.68 14.63 C 25.68 15.18 26.13 15.62 26.68 15.62 L 29.49 15.62 C 30.04 15.62 30.48 15.18 30.48 14.63 L 30.48 8.65 C 30.48 8.1 30.04 7.66 29.49 7.66 Z M 29.49 7.66 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="27.174" y="14.053"/>
 </g>
@@ -112,13 +117,16 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="60.132" y="74.88"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 115.8 37.94 L 105.96 37.94 C 105.42 37.94 104.97 38.38 104.97 38.93 L 104.97 44.77 C 104.97 45.32 105.42 45.76 105.96 45.76 L 115.8 45.76 C 116.35 45.76 116.79 45.32 116.79 44.77 L 116.79 38.93 C 116.79 38.38 116.35 37.94 115.8 37.94 Z M 115.8 37.94 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="106.462" y="44.258"/>
 <use xlink:href="#glyph-0-1" x="111.609" y="44.258"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 160.26 37.94 L 155.57 37.94 C 155.03 37.94 154.58 38.38 154.58 38.93 L 154.58 44.77 C 154.58 45.32 155.03 45.76 155.57 45.76 L 160.26 45.76 C 160.81 45.76 161.25 45.32 161.25 44.77 L 161.25 38.93 C 161.25 38.38 160.81 37.94 160.26 37.94 Z M 160.26 37.94 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="156.072" y="44.258"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 183.79 37.94 L 179.11 37.94 C 178.56 37.94 178.11 38.38 178.11 38.93 L 178.11 44.79 C 178.11 45.34 178.56 45.78 179.11 45.78 L 183.79 45.78 C 184.34 45.78 184.79 45.34 184.79 44.79 L 184.79 38.93 C 184.79 38.38 184.34 37.94 183.79 37.94 Z M 183.79 37.94 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="179.604" y="44.274"/>
 </g>
@@ -141,13 +149,16 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="163.113" y="74.852"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 216.93 37.94 L 207.1 37.94 C 206.55 37.94 206.11 38.38 206.11 38.93 L 206.11 44.77 C 206.11 45.32 206.55 45.76 207.1 45.76 L 216.93 45.76 C 217.48 45.76 217.93 45.32 217.93 44.77 L 217.93 38.93 C 217.93 38.38 217.48 37.94 216.93 37.94 Z M 216.93 37.94 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="207.597" y="44.258"/>
 <use xlink:href="#glyph-0-1" x="212.744" y="44.258"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 261.4 37.94 L 256.71 37.94 C 256.16 37.94 255.72 38.38 255.72 38.93 L 255.72 44.77 C 255.72 45.32 256.16 45.76 256.71 45.76 L 261.4 45.76 C 261.95 45.76 262.39 45.32 262.39 44.77 L 262.39 38.93 C 262.39 38.38 261.95 37.94 261.4 37.94 Z M 261.4 37.94 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="257.207" y="44.258"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 284.93 37.94 L 280.24 37.94 C 279.7 37.94 279.25 38.38 279.25 38.93 L 279.25 44.79 C 279.25 45.34 279.7 45.78 280.24 45.78 L 284.93 45.78 C 285.48 45.78 285.92 45.34 285.92 44.79 L 285.92 38.93 C 285.92 38.38 285.48 37.94 284.93 37.94 Z M 284.93 37.94 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="280.739" y="44.274"/>
 </g>

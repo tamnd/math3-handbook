@@ -1,7 +1,7 @@
 ---
 title: Tập sắp thứ tự
 source: content/D2-combinatorics/09-mobius-inversion/01-mob-posets.md
-source_hash: "6d6658ac"
+source_hash: "14f12a3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,8 +16,14 @@ Ta viết $s \le t$ cho thứ tự của một tập sắp thứ tự $P$, chỗ
 Một **xích** trong một tập sắp thứ tự $P$ là một tập con $C \subseteq P$ trong đó hai phần tử bất kỳ đều so sánh được: $s \le t$ hoặc $t \le s$. Một xích hữu hạn có $k + 1$ phần tử có độ dài $k$. Một xích là tối đại nếu không thể thêm phần tử nào khác của $P$ vào nó mà kết quả vẫn là một xích.
 :::
 
+::: lean def:mob-chain
+:::
+
 ::: definition def:mob-antichain (Phản xích)
 Một **phản xích** trong một tập sắp thứ tự $P$ là một tập con $A \subseteq P$ trong đó không có hai phần tử khác nhau nào so sánh được.
+:::
+
+::: lean def:mob-antichain
 :::
 
 Ta viết một xích hữu hạn dưới dạng $u_0 < u_1 < \dots < u_k$. Độ dài của nó đếm các bước, không đếm các phần tử. Một xích và một phản xích có nhiều nhất một phần tử chung, vì hai phần tử chung sẽ vừa so sánh được vừa không so sánh được. @fig:mob-chains cho thấy một xích và một phản xích trong các ước của 36.
@@ -38,8 +44,14 @@ Phản xích lớn nhất gồm các tập con của $[n]$ có cỡ $\binom{n}{\
 Cho $P$ là một tập sắp thứ tự và $s \le t$ trong $P$. **Đoạn** $[s, t]$ là tập các $u \in P$ với $s \le u \le t$, với thứ tự của $P$.
 :::
 
+::: lean def:mob-interval
+:::
+
 ::: definition def:mob-locally-finite (Tập sắp thứ tự hữu hạn địa phương)
 Một tập sắp thứ tự là **hữu hạn địa phương** nếu mỗi đoạn của nó là một tập hữu hạn.
+:::
+
+::: lean def:mob-locally-finite
 :::
 
 Một đoạn chứa hai đầu mút của nó, và $[s, s] = \{s\}$. Mỗi đoạn $[s, t]$ là một tập sắp thứ tự với phần tử nhỏ nhất $s$ và phần tử lớn nhất $t$. Mọi tập sắp thứ tự hữu hạn đều hữu hạn địa phương, và ba tập sắp thứ tự vô hạn sau đây cũng vậy.
@@ -56,6 +68,9 @@ Các tập con của $[n]$ chia thành các tầng gồm các tập cỡ $k$, v�
 
 ::: definition def:mob-graded (Tập sắp thứ tự phân bậc)
 Một tập sắp thứ tự hữu hạn $P$ có phần tử nhỏ nhất $\hat{0}$ là **phân bậc** hạng $n$ nếu mỗi xích tối đại của $P$ có độ dài $n$. Hàm hạng $\rho$ của nó gán cho mỗi $t \in P$ độ dài của một xích tối đại của đoạn $[\hat{0}, t]$.
+:::
+
+::: lean def:mob-graded
 :::
 
 Hàm hạng được định nghĩa tốt. Lấy $t \in P$, và cố định một xích tối đại $D$ gồm các phần tử $u \ge t$. Một xích tối đại của $[\hat{0}, t]$ nối tiếp bởi $D$ là một xích tối đại của $P$, nên độ dài của nó bằng $n$ trừ độ dài của $D$, như nhau với mọi xích của $[\hat{0}, t]$. Cùng lập luận đó cho $\rho(t) = \rho(s) + 1$ mỗi khi $t$ phủ $s$, và $\rho(\hat{0}) = 0$. Vậy bạn đọc hạng của một phần tử trên biểu đồ Hasse là số bước của nó phía trên $\hat{0}$, dọc theo bất kỳ đường đi lên nào.

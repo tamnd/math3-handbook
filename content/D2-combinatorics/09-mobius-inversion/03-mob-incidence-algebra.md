@@ -11,6 +11,9 @@ Let $P$ be a locally finite poset. The **incidence algebra** $I(P)$ is the set o
 $$ (f g)(s, t) = \sum_{s \le u \le t} f(s, u) \, g(u, t) . $$ {#eq:mob-convolution}
 :::
 
+::: lean def:mob-incidence-algebra
+:::
+
 The sum in @eq:mob-convolution runs over the interval $[s, t]$, which is finite, so $f g$ is again in $I(P)$. Convolution is associative: both $(f g) h$ and $f (g h)$ give at $(s, t)$ the sum of $f(s, u) g(u, v) h(v, t)$ over the pairs $s \le u \le v \le t$. It distributes over the sum, and it is not commutative in general. The function
 $$ \delta(s, t) = \begin{cases} 1 & \text{if } s = t, \\ 0 & \text{if } s < t \end{cases} $$
 satisfies $\delta f = f \delta = f$ for each $f$, so it is the identity of $I(P)$.
@@ -21,6 +24,9 @@ For a finite poset, list the elements as $s_1, \dots, s_N$ so that $s_i < s_j$ i
 
 ::: definition def:mob-zeta (Zeta function)
 The **zeta function** of a locally finite poset $P$ is the function $\zeta \in I(P)$ with $\zeta(s, t) = 1$ for all $s \le t$.
+:::
+
+::: lean def:mob-zeta
 :::
 
 The matrix of $\zeta$ has a 1 wherever the order allows one. Its powers count chains. A multichain from $s$ to $t$ of length $k$ is a sequence $s = u_0 \le u_1 \le \dots \le u_k = t$, in which repetitions are allowed.
@@ -36,6 +42,9 @@ Let $s \le t$ in a locally finite poset, and let $k \ge 1$.
 By @eq:mob-convolution and induction on $k$, $f^k(s, t)$ is the sum of $f(u_0, u_1) f(u_1, u_2) \cdots f(u_{k-1}, u_k)$ over the multichains of length $k$ from $s$ to $t$. For $f = \zeta$ each term is 1. For $f = \zeta - \delta$ each term is 1 when all the steps are strict and 0 otherwise. A multichain $s \le u \le t$ of length 2 is a choice of $u \in [s, t]$.
 :::
 
+::: lean prop:mob-zeta-powers
+:::
+
 ## Invertible functions
 
 ::: theorem thm:mob-incidence-inverse (Invertible functions)
@@ -47,6 +56,9 @@ $$ g(s, t) = -\frac{1}{f(s, s)} \sum_{s < u \le t} f(s, u) \, g(u, t) \quad \tex
 If $f g = \delta$, then $f(s, s) g(s, s) = (f g)(s, s) = 1$, so $f(s, s) \ne 0$.
 
 Now let $f(s, s) \ne 0$ for all $s$. Define $g(s, t)$ by @eq:mob-inverse, by induction on the number of elements of $[s, t]$. The right side uses only $g(u, t)$ with $[u, t] \subset [s, t]$, which are already defined. The equation @eq:mob-inverse says $(f g)(s, t) = 0$ for $s < t$, and $g(s, s) = 1/f(s, s)$ says $(f g)(s, s) = 1$. So $f g = \delta$. In the same way, a recursion on the left side gives an $h$ with $h f = \delta$. Then $h = h (f g) = (h f) g = g$, so $g$ is a two-sided inverse. If $g'$ is another inverse, then $g' = g' (f g) = (g' f) g = g$.
+:::
+
+::: lean thm:mob-incidence-inverse
 :::
 
 For a finite poset the theorem is a fact of A1 seen anew: an upper triangular matrix is invertible exactly when its diagonal has no zero, and the inverse is again upper triangular. The new point is that the inverse has the same pattern of zeros, so it lies in $I(P)$, and that the formula works for infinite posets.

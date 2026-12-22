@@ -1,7 +1,7 @@
 ---
 title: Chu trình lẻ và thành phần lẻ
 source: content/D3-graph-theory/02-general-matchings/01-gmat-odd-components.md
-source_hash: "75c55e14"
+source_hash: "b5e8336e"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Một **thành phần lẻ** của một đồ thị $H$ là một [[connected-c
 Với một tập đỉnh $S$ của một đồ thị $G$, đặt $\operatorname{def}_G(S) = \operatorname{odd}(G - S) - \lvert S \rvert$. **Độ thiếu hụt** của $G$ là
 $$ \operatorname{def}(G) = \max_{S \subseteq V(G)} \bigl( \operatorname{odd}(G - S) - \lvert S \rvert \bigr) , $$
 trong đó $S$ chạy qua mọi tập đỉnh, kể cả tập rỗng.
+:::
+
+::: lean def:gmat-deficiency
 :::
 
 Tập rỗng cho $\operatorname{def}(G) \ge \operatorname{odd}(G) \ge 0$. Điều kiện Tutte nói rằng $\operatorname{def}(G) = 0$.

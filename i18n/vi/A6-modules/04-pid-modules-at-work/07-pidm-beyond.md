@@ -1,7 +1,7 @@
 ---
 title: Vượt ra ngoài miền iđêan chính
 source: content/A6-modules/04-pid-modules-at-work/07-pidm-beyond.md
-source_hash: "5ec10de3"
+source_hash: "fe76153a"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Phần 3 suy ra phần 1. Nếu $\mathbb{Z}^{\mathbb{N}}$ có một cơ sở $B$
 
 ## Miền Dedekind
 
-Nằm giữa các miền iđêan chính và $k[x, y]$ là vành các số nguyên của các trường số, như $\mathbb{Z}[\sqrt{-5}]$. Ở đó, các iđêan không nhất thiết là iđêan chính, nhưng mọi iđêan khác không đều xạ ảnh, và định lý Steinitz (@thm:proj-steinitz) mô tả các môđun xạ ảnh hữu hạn sinh: mỗi môđun khác không như vậy là $R^{n-1} \oplus J$ với một iđêan $J$, trong đó $n \geq 1$ là hạng của nó, và $J$ chỉ có ý nghĩa sai khác phép nhân với một phần tử khác không của trường các thương. Trên một vành như vậy, một môđun hữu hạn sinh không có xoắn là tổng trực tiếp của các iđêan, nên nó xạ ảnh [@steinitz1911]. Với một môđun hữu hạn sinh $M$ có môđun con xoắn $T$, thương $M/T$ không có xoắn, nên nó xạ ảnh, và dãy $0 \to T \to M \to M/T \to 0$ chẻ ra theo @thm:proj-equivalent. Vậy $M \cong T \oplus R^{n-1} \oplus J$ khi $M \neq T$, và định lý cấu trúc vẫn đúng với một thay đổi: phần tự do $R^n$ trở thành $R^{n-1} \oplus J$, và lớp của $J$ là một bất biến mới.
+Nằm giữa các miền iđêan chính và $k[x, y]$ là vành các số nguyên của các trường số, như $\mathbb{Z}[\sqrt{-5}]$. Ở đó, các iđêan không nhất thiết là iđêan chính, nhưng mọi iđêan khác không đều xạ ảnh, và định lý Steinitz (@thm:proj-steinitz) mô tả các môđun xạ ảnh hữu hạn sinh. Mỗi môđun khác không như vậy là $R^{n-1} \oplus J$ với một iđêan $J$, trong đó $n \geq 1$ là hạng của nó. Iđêan $J$ chỉ có ý nghĩa sai khác phép nhân với một phần tử khác không của trường các thương. Trên một vành như vậy, một môđun hữu hạn sinh không có xoắn là tổng trực tiếp của các iđêan, nên nó xạ ảnh [@steinitz1911]. Với một môđun hữu hạn sinh $M$ có môđun con xoắn $T$, thương $M/T$ không có xoắn, nên nó xạ ảnh, và dãy $0 \to T \to M \to M/T \to 0$ chẻ ra theo @thm:proj-equivalent. Vậy $M \cong T \oplus R^{n-1} \oplus J$ khi $M \neq T$, và định lý cấu trúc vẫn đúng với một thay đổi: phần tự do $R^n$ trở thành $R^{n-1} \oplus J$, và lớp của $J$ là một bất biến mới.
 
 ::: check chk:pidm-beyond
 1. Tìm $r, s \in k[x, y]$, không đồng thời bằng $0$, sao cho $r \cdot x^2 + s \cdot (xy + y^2) = 0$.

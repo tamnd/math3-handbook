@@ -1,7 +1,7 @@
 ---
 title: Một tiêu chuẩn
 source: content/F6-category-theory/03-equivalences/04-eqv-criterion.md
-source_hash: "5a2b6bc2"
+source_hash: "1c06742c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Một hàm tử $F \colon \mathcal{C} \to \mathcal{D}$ là **toàn ánh cốt yếu** khi mỗi vật $Y$ của $\mathcal{D}$ đẳng cấu với $F(X)$ với một vật $X$ nào đó của $\mathcal{C}$.
 :::
 
+::: lean def:eqv-essentially-surjective
+:::
+
 Một hàm tử toàn ánh trên các vật có tính chất này, và $M \colon \mathrm{Mat}_K \to \mathsf{FinVect}_K$ cũng vậy, dù nó không toàn ánh trên các vật: mỗi $V$ đẳng cấu với $K^{\dim V}$. Phép nhúng phạm trù con đầy của $\mathsf{FinSet}$ gồm các tập $\{0, \dots, n - 1\}$ cũng có tính chất này. Phép nhúng $\mathsf{Ab}$ vào $\mathsf{Grp}$ thì không, vì không có nhóm abel nào đẳng cấu với $S_3$.
 
 Một hàm tử đầy đủ và trung thành cũng phản ánh đẳng cấu.
@@ -24,6 +27,9 @@ Cho $F$ đầy đủ và trung thành, và cho $f \colon X \to X'$ là một c�
 
 ::: proof
 Vì $F$ đầy, $F(f)^{-1} = F(g)$ với một $g \colon X' \to X$ nào đó. Khi đó $F(g \circ f) = 1_{F(X)} = F(1_X)$, và $F$ trung thành, nên $g \circ f = 1_X$. Tương tự, $f \circ g = 1_{X'}$. Với khẳng định thứ hai, một đẳng cấu $F(X) \to F(X')$ có dạng $F(f)$ với một $f$ nào đó, vì $F$ đầy.
+:::
+
+::: lean lem:eqv-reflect
 :::
 
 ## Tiêu chuẩn
@@ -42,6 +48,9 @@ và $F(G(1_Y)) = 1 = F(1_{G(Y)})$. Vì $F$ trung thành, $G$ là một hàm tử
 Với $X$ trong $\mathcal{C}$, gọi $\eta_X \colon X \to G(F(X))$ là cấu xạ duy nhất thỏa $F(\eta_X) = \varepsilon_{F(X)}^{-1}$. Nó là một đẳng cấu theo @lem:eqv-reflect. Với $f \colon X \to X'$, tính tự nhiên của $\varepsilon$ tại $F(f)$ cho
 $$ F(G(F(f)) \circ \eta_X) = F(G(F(f))) \circ \varepsilon_{F(X)}^{-1} = \varepsilon_{F(X')}^{-1} \circ F(f) = F(\eta_{X'} \circ f) . $$
 Vì $F$ trung thành, $G(F(f)) \circ \eta_X = \eta_{X'} \circ f$, và $\eta$ là tự nhiên.
+:::
+
+::: lean thm:eqv-criterion
 :::
 
 ::: figure fig:eqv-criterion {fig=f6-eqv-criterion width=0.7}

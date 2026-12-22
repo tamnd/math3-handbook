@@ -5965,3 +5965,396 @@
     vi: [các thớ của đồng cấu vành]
   home: A7/02-localization/07-lclz-fibres
   prerequisites: [prime-spectrum, residue-field-of-prime]
+- id: lie-derived-series
+  term:
+    en: derived series of a Lie algebra
+    vi: dãy dẫn xuất của đại số Lie
+  home: A9/03-nilpotent-solvable/02-nsol-solvable
+  prerequisites: [derived-series]
+  mathlib: LieAlgebra.derivedSeries
+- id: solvable-lie-algebra
+  term:
+    en: solvable Lie algebra
+    vi: đại số Lie giải được
+  forms:
+    en: [solvable Lie algebras]
+    vi: [các đại số Lie giải được]
+  home: A9/03-nilpotent-solvable/02-nsol-solvable
+  prerequisites: [lie-derived-series, solvable-group]
+  mathlib: LieAlgebra.IsSolvable
+- id: lie-radical
+  term:
+    en: radical of a Lie algebra
+    vi: căn của đại số Lie
+  forms:
+    en: [solvable radical]
+    vi: [căn giải được]
+  home: A9/03-nilpotent-solvable/02-nsol-solvable
+  prerequisites: [solvable-lie-algebra]
+  mathlib: LieAlgebra.radical
+- id: lie-lower-central-series
+  term:
+    en: lower central series of an algebra
+    vi: dãy tâm dưới của đại số Lie
+  home: A9/03-nilpotent-solvable/03-nsol-nilpotent
+  prerequisites: [lower-central-series]
+  mathlib: LieModule.lowerCentralSeries
+- id: nilpotent-lie-algebra
+  term:
+    en: nilpotent Lie algebra
+    vi: đại số Lie lũy linh
+  forms:
+    en: [nilpotent Lie algebras]
+    vi: [các đại số Lie lũy linh]
+  home: A9/03-nilpotent-solvable/03-nsol-nilpotent
+  prerequisites: [lie-lower-central-series, nilpotent-group]
+  mathlib: LieRing.IsNilpotent
+- id: ad-nilpotent-element
+  term:
+    en: ad-nilpotent element
+    vi: phần tử ad-lũy linh
+  forms:
+    en: [ad-nilpotent, ad-nilpotent elements]
+    vi: [ad-lũy linh]
+  home: A9/03-nilpotent-solvable/03-nsol-nilpotent
+  prerequisites: [nilpotent-operator]
+- id: engel-theorem
+  term:
+    en: Engel's theorem
+    vi: định lý Engel
+  home: A9/03-nilpotent-solvable/04-nsol-engel
+  prerequisites: [nilpotent-lie-algebra, ad-nilpotent-element, flag]
+  mathlib: LieAlgebra.isNilpotent_iff_forall
+- id: lie-theorem-solvable
+  term:
+    en: Lie's theorem
+    vi: định lý Lie
+  home: A9/03-nilpotent-solvable/05-nsol-lie
+  prerequisites: [solvable-lie-algebra, eigenvector, triangularizable]
+  mathlib: LieModule.exists_nontrivial_weightSpace_of_isSolvable
+- id: semisimple-lie-algebra
+  term:
+    en: semisimple Lie algebra
+    vi: đại số Lie nửa đơn
+  forms:
+    en: [semisimple Lie algebras]
+    vi: [các đại số Lie nửa đơn]
+  home: A9/03-nilpotent-solvable/08-nsol-semisimple
+  prerequisites: [lie-radical]
+  mathlib: LieAlgebra.HasTrivialRadical
+- id: noetherian-induction
+  term:
+    en: Noetherian induction
+    vi: quy nạp Noether
+  forms:
+    en: [induction on ideals of a Noetherian ring]
+    vi: [quy nạp trên các iđêan của vành Noether]
+  home: A7/03-noetherian-artinian/02-nart-noetherian
+  prerequisites: [noetherian-ring]
+  mathlib: IsNoetherian.induction
+- id: artinian-structure-theorem
+  term:
+    en: structure theorem for Artinian rings
+    vi: định lý cấu trúc cho vành Artin
+  forms:
+    en: [structure theorem of Artinian rings]
+    vi: [định lý cấu trúc của vành Artin]
+  home: A7/03-noetherian-artinian/06-nart-structure
+  prerequisites: [artinian-ring, ring-chinese-remainder, ring-localization]
+  mathlib: MaximalSpectrum.toPiLocalizationEquiv
+- id: artinian-local-ring
+  term:
+    en: Artinian local ring
+    vi: vành địa phương Artin
+  forms:
+    en: [Artinian local rings]
+    vi: [các vành địa phương Artin]
+  home: A7/03-noetherian-artinian/07-nart-local
+  prerequisites: [artinian-ring, local-ring]
+
+# A9 Lie Algebras, Chapter 1: Lie algebras and examples.
+- id: lie-algebra-over-field
+  term:
+    en: Lie algebra over a field
+    vi: đại số Lie trên một trường
+  forms:
+    en: [Lie algebras over a field]
+  home: A9/01-lie-algebras/02-lalg-definition
+  prerequisites: [vector-space, bilinear-map]
+  mathlib: LieAlgebra
+- id: structure-constants
+  term:
+    en: structure constants
+    vi: hằng số cấu trúc
+  forms:
+    en: [structure constant]
+    vi: [các hằng số cấu trúc]
+  home: A9/01-lie-algebras/02-lalg-definition
+  prerequisites: [lie-algebra-over-field, basis]
+- id: abelian-lie-algebra
+  term:
+    en: abelian Lie algebra
+    vi: đại số Lie abel
+  forms:
+    en: [abelian Lie algebras]
+    vi: [các đại số Lie abel]
+  home: A9/01-lie-algebras/02-lalg-definition
+  prerequisites: [lie-algebra-over-field]
+  mathlib: IsLieAbelian
+- id: general-linear-lie-algebra
+  term:
+    en: general linear Lie algebra
+    vi: đại số Lie tuyến tính tổng quát
+  home: A9/01-lie-algebras/03-lalg-classical
+  prerequisites: [lie-algebra-over-field, linear-map]
+- id: special-linear-lie-algebra
+  term:
+    en: special linear Lie algebra
+    vi: đại số Lie tuyến tính đặc biệt
+  home: A9/01-lie-algebras/03-lalg-classical
+  prerequisites: [general-linear-lie-algebra, trace]
+  mathlib: LieAlgebra.SpecialLinear.sl
+- id: orthogonal-lie-algebra
+  term:
+    en: orthogonal Lie algebra
+    vi: đại số Lie trực giao
+  forms:
+    en: [orthogonal Lie algebras]
+    vi: [các đại số Lie trực giao]
+  home: A9/01-lie-algebras/03-lalg-classical
+  prerequisites: [general-linear-lie-algebra, bilinear-form]
+  mathlib: LieAlgebra.Orthogonal.so
+- id: symplectic-lie-algebra
+  term:
+    en: symplectic Lie algebra
+    vi: đại số Lie symplectic
+  forms:
+    en: [symplectic Lie algebras]
+    vi: [các đại số Lie symplectic]
+  home: A9/01-lie-algebras/03-lalg-classical
+  prerequisites: [general-linear-lie-algebra, alternating-form]
+  mathlib: LieAlgebra.Symplectic.sp
+- id: heisenberg-lie-algebra
+  term:
+    en: Heisenberg Lie algebra
+    vi: đại số Lie Heisenberg
+  forms:
+    en: [Heisenberg algebra]
+    vi: [đại số Heisenberg]
+  home: A9/01-lie-algebras/03-lalg-classical
+  prerequisites: [general-linear-lie-algebra]
+- id: lie-subalgebra
+  term:
+    en: Lie subalgebra
+    vi: đại số Lie con
+  forms:
+    en: [Lie subalgebras]
+    vi: [các đại số Lie con]
+  home: A9/01-lie-algebras/04-lalg-ideals
+  prerequisites: [lie-algebra-over-field]
+  mathlib: LieSubalgebra
+- id: lie-ideal
+  term:
+    en: Lie ideal
+    vi: iđêan Lie
+  forms:
+    en: [Lie ideals, ideal of a Lie algebra]
+    vi: [các iđêan Lie, iđêan của đại số Lie]
+  home: A9/01-lie-algebras/04-lalg-ideals
+  prerequisites: [lie-subalgebra]
+  mathlib: LieIdeal
+- id: quotient-lie-algebra
+  term:
+    en: quotient Lie algebra
+    vi: đại số Lie thương
+  home: A9/01-lie-algebras/04-lalg-ideals
+  prerequisites: [lie-ideal, quotient-space]
+- id: center-of-lie-algebra
+  term:
+    en: center of a Lie algebra
+    vi: tâm của đại số Lie
+  home: A9/01-lie-algebras/04-lalg-ideals
+  prerequisites: [lie-ideal]
+  mathlib: LieAlgebra.center
+- id: derived-algebra
+  term:
+    en: derived algebra
+    vi: đại số dẫn xuất
+  home: A9/01-lie-algebras/04-lalg-ideals
+  prerequisites: [lie-ideal]
+- id: simple-lie-algebra
+  term:
+    en: simple Lie algebra
+    vi: đại số Lie đơn
+  forms:
+    en: [simple Lie algebras]
+    vi: [các đại số Lie đơn]
+  home: A9/01-lie-algebras/04-lalg-ideals
+  prerequisites: [lie-ideal]
+  mathlib: LieAlgebra.IsSimple
+- id: lie-algebra-homomorphism
+  term:
+    en: homomorphism of Lie algebras
+    vi: đồng cấu đại số Lie
+  forms:
+    en: [Lie algebra homomorphism, isomorphism of Lie algebras]
+    vi: [đẳng cấu đại số Lie]
+  home: A9/01-lie-algebras/05-lalg-homomorphisms
+  prerequisites: [lie-algebra-over-field, linear-map]
+  mathlib: LieHom
+- id: lie-derivation
+  term:
+    en: derivation of a Lie algebra
+    vi: phép suy dẫn của đại số Lie
+  forms:
+    en: [derivations of a Lie algebra]
+    vi: [phép suy dẫn]
+  home: A9/01-lie-algebras/06-lalg-derivations
+  prerequisites: [lie-algebra-over-field]
+  mathlib: LieDerivation
+- id: inner-derivation
+  term:
+    en: inner derivation
+    vi: phép suy dẫn trong
+  forms:
+    en: [inner derivations]
+    vi: [các phép suy dẫn trong]
+  home: A9/01-lie-algebras/06-lalg-derivations
+  prerequisites: [lie-derivation]
+  mathlib: LieDerivation.ad
+- id: adjoint-representation
+  term:
+    en: adjoint representation
+    vi: biểu diễn phụ hợp
+  home: A9/01-lie-algebras/07-lalg-representations
+  prerequisites: [lie-representation]
+  mathlib: LieAlgebra.ad
+- id: lie-representation
+  term:
+    en: representation of a Lie algebra
+    vi: biểu diễn của đại số Lie
+  forms:
+    en: [representations of a Lie algebra, Lie algebra representation]
+    vi: [các biểu diễn của đại số Lie]
+  home: A9/01-lie-algebras/07-lalg-representations
+  prerequisites: [lie-algebra-homomorphism, general-linear-lie-algebra]
+- id: lie-module
+  term:
+    en: Lie module
+    vi: môđun Lie
+  forms:
+    en: [Lie modules, module of a Lie algebra]
+    vi: [các môđun Lie, môđun của đại số Lie]
+  home: A9/01-lie-algebras/07-lalg-representations
+  prerequisites: [lie-algebra-over-field]
+  mathlib: LieModule
+- id: irreducible-lie-module
+  term:
+    en: irreducible Lie module
+    vi: môđun Lie bất khả quy
+  forms:
+    en: [irreducible Lie modules]
+    vi: [các môđun Lie bất khả quy]
+  home: A9/01-lie-algebras/07-lalg-representations
+  prerequisites: [lie-module]
+  mathlib: LieModule.IsIrreducible
+- id: trace-form
+  term:
+    en: trace form
+    vi: dạng vết
+  forms:
+    en: [trace forms, trace form of a representation]
+    vi: [các dạng vết, dạng vết của một biểu diễn]
+  home: A9/04-killing-form/02-kill-trace-forms
+  prerequisites: [bilinear-form]
+  mathlib: LieModule.traceForm
+- id: invariant-bilinear-form
+  term:
+    en: invariant bilinear form
+    vi: dạng song tuyến bất biến
+  forms:
+    en: [invariant bilinear forms, invariant form, invariant forms, associative bilinear form]
+    vi: [các dạng song tuyến bất biến, dạng bất biến]
+  home: A9/04-killing-form/02-kill-trace-forms
+  prerequisites: [bilinear-form]
+- id: killing-form
+  term:
+    en: Killing form
+    vi: dạng Killing
+  forms:
+    en: [Killing forms]
+    vi: [các dạng Killing]
+  home: A9/04-killing-form/02-kill-trace-forms
+  prerequisites: [trace-form, invariant-bilinear-form]
+  mathlib: killingForm
+- id: cartan-solvability-criterion
+  term:
+    en: Cartan's criterion for solvability
+    vi: tiêu chuẩn Cartan cho tính giải được
+  forms:
+    en: [Cartan's criterion for solvable Lie algebras]
+    vi: [tiêu chuẩn giải được của Cartan]
+  home: A9/04-killing-form/04-kill-solvability
+  prerequisites: [trace-form, solvable-lie-algebra, engel-theorem]
+  mathlib: LieAlgebra.isSolvable_of_killingForm_apply_lie_eq_zero
+- id: cartan-semisimplicity-criterion
+  term:
+    en: Cartan's criterion for semisimplicity
+    vi: tiêu chuẩn Cartan cho tính nửa đơn
+  forms:
+    en: [Cartan's criterion for semisimple Lie algebras]
+    vi: [tiêu chuẩn nửa đơn của Cartan]
+  home: A9/04-killing-form/05-kill-semisimplicity
+  prerequisites: [killing-form, semisimple-lie-algebra, nondegenerate-form]
+  mathlib: LieAlgebra.hasTrivialRadical_iff_isKilling
+- id: primitive-vector
+  term:
+    en: primitive vector
+  forms:
+    en: [primitive vectors]
+  home: A9/02-sl2-representations/02-sltw-weights
+  prerequisites: [lie-module, eigenvector, special-linear-lie-algebra]
+  mathlib: IsSl2Triple.HasPrimitiveVectorWith
+- id: sl2-triple
+  term:
+    en: sl2-triple
+  forms:
+    en: [sl2-triples]
+  home: A9/02-sl2-representations/05-sltw-triples
+  prerequisites: [special-linear-lie-algebra, lie-algebra-homomorphism]
+  mathlib: IsSl2Triple
+- id: clebsch-gordan-formula
+  term:
+    en: Clebsch-Gordan formula
+  forms:
+    en: [Clebsch-Gordan rule]
+  home: A9/02-sl2-representations/06-sltw-tensor
+  prerequisites: [tensor-product, irreducible-lie-module, primitive-vector]
+- id: abstract-jordan-decomposition
+  term:
+    en: abstract Jordan decomposition
+  forms:
+    en: [abstract Jordan decompositions]
+  home: A9/05-semisimple-weyl/02-ssla-jordan
+  prerequisites: [semisimple-lie-algebra, jordan-chevalley-decomposition, lie-derivation]
+- id: semisimple-element-lie
+  term:
+    en: semisimple element of a Lie algebra
+  forms:
+    en: [semisimple elements of a Lie algebra, ad-semisimple element, ad-semisimple elements]
+  home: A9/05-semisimple-weyl/02-ssla-jordan
+  prerequisites: [semisimple-lie-algebra, diagonalizable]
+- id: casimir-element
+  term:
+    en: Casimir element
+  forms:
+    en: [Casimir elements, Casimir operator, Casimir operators]
+  home: A9/05-semisimple-weyl/04-ssla-casimir
+  prerequisites: [invariant-bilinear-form, dual-basis, lie-module]
+- id: weyl-complete-reducibility
+  term:
+    en: Weyl's theorem on complete reducibility
+  forms:
+    en: [Weyl's complete reducibility theorem]
+  home: A9/05-semisimple-weyl/05-ssla-weyl
+  prerequisites: [semisimple-lie-algebra, semisimple-module, casimir-element]

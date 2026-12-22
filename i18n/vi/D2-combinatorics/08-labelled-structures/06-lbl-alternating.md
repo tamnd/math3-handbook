@@ -1,7 +1,7 @@
 ---
 title: Hoán vị luân phiên
 source: content/D2-combinatorics/08-labelled-structures/06-lbl-alternating.md
-source_hash: "2bd77279"
+source_hash: "9cd1c0a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các phép dựng cho đến giờ đặt các phần cạnh nhau mà không có
 Một hoán vị $w = w_1 w_2 \cdots w_n$ của $[n]$ theo ký hiệu một dòng là một **hoán vị luân phiên**, hay lên-xuống, nếu
 $$ w_1 < w_2 > w_3 < w_4 > \cdots , $$
 tức là $w_i < w_{i+1}$ với $i$ lẻ và $w_i > w_{i+1}$ với $i$ chẵn. **Số zigzag Euler** $E_n$ là số hoán vị luân phiên của $[n]$, với $E_0 = E_1 = 1$.
+:::
+
+::: lean def:lbl-alternating
 :::
 
 Một hoán vị là xuống-lên nếu $w_1 > w_2 < w_3 > \cdots$. Ánh xạ $w_i \mapsto n + 1 - w_i$ biến các hoán vị lên-xuống thành các hoán vị xuống-lên, nên có $E_n$ hoán vị mỗi loại. Với $n \ge 2$, không hoán vị nào thuộc cả hai loại. Các giá trị đầu tiên là

@@ -1,7 +1,7 @@
 ---
 title: Độ bền
 source: content/D3-graph-theory/04-hamiltonicity/04-ham-toughness.md
-source_hash: "37a5c1ae"
+source_hash: "a69eca6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ t(G) = \min \frac{\lvert S \rvert}{c(G - S)} , $$
 trong đó cực tiểu chạy trên các tập đỉnh $S$ với $c(G - S) \ge 2$. Với một đồ thị đầy đủ, $t(K_n) = \infty$. Một đồ thị là *$t$-bền* nếu $t(G) \ge t$.
 :::
 
+::: lean def:ham-toughness
+:::
+
 Vậy $G$ là $t$-bền khi việc bỏ đi một tập $S$ bất kỳ để lại nhiều nhất $\lvert S \rvert / t$ thành phần, hoặc một thành phần. Một đồ thị không liên thông có $t(G) = 0$, với $S$ rỗng. Một tập $S$ với $\lvert S \rvert = \kappa(G)$ tách $G$ cho $t(G) \le \kappa(G)/2$.
 
 ::: theorem thm:ham-tough-necessary (Đồ thị Hamilton là 1-bền)
@@ -22,6 +25,9 @@ Mọi đồ thị Hamilton đều 1-bền. Mọi đồ thị có đường đi H
 
 ::: proof
 Cho $S$ là một tập đỉnh với $c(G - S) \ge 2$. Khi đó $S$ khác rỗng, vì một đồ thị Hamilton là liên thông, và @prop:conn-hamilton-components cho $c(G - S) \le \lvert S \rvert$. Vậy $\lvert S \rvert / c(G - S) \ge 1$. Với một đồ thị có đường đi Hamilton, bỏ các đỉnh của $S$ khỏi một đường đi Hamilton. Đường đi vỡ thành nhiều nhất $\lvert S \rvert + 1$ mảnh, và mỗi thành phần của $G - S$ chứa một trong số chúng.
+:::
+
+::: lean thm:ham-tough-necessary
 :::
 
 @fig:ham-toughness cho thấy một đồ thị không qua phép thử. Hai đỉnh có màu $s$ và $t$ của nó để lại ba thành phần, nên $t(G) \le 2/3$, và $G$ không có chu trình Hamilton. Nó có một đường đi Hamilton, phù hợp với phần thứ hai của định lý.

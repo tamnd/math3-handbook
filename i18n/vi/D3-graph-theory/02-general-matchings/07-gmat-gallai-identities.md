@@ -1,7 +1,7 @@
 ---
 title: Phủ cạnh và các đẳng thức Gallai
 source: content/D3-graph-theory/02-general-matchings/07-gmat-gallai-identities.md
-source_hash: "d0167752"
+source_hash: "9f4f0be4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một cặp ghép đòi nhiều cạnh không có đầu mút chung. Câu hỏi 
 
 ::: definition def:gmat-edge-cover (Phủ cạnh)
 Cho $G$ là một đồ thị không có đỉnh cô lập. Một **phủ cạnh** của $G$ là một tập cạnh $L$ sao cho mọi đỉnh của $G$ là đầu mút của một cạnh của $L$. Số phủ cạnh $\beta'(G)$ là cỡ nhỏ nhất của một phủ cạnh.
+:::
+
+::: lean def:gmat-edge-cover
 :::
 
 Một đồ thị có đỉnh cô lập thì không có phủ cạnh, nên định nghĩa loại trừ nó. Một cạnh phủ hai đỉnh, nên $\beta'(G) \ge n/2$, với dấu bằng đúng khi $G$ có cặp ghép hoàn hảo. Bốn số $\alpha$, $\beta$, $\nu$ và $\beta'$ đi thành hai cặp, một cặp cho đỉnh và một cặp cho cạnh.

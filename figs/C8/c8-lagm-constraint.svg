@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.25pt" height="183.34pt" viewBox="0 0 258.25 183.34">
 <!-- figure c8-lagm-constraint from figs/C8/c8-lagm-constraint.py, function constraint; fig:lagm-constraint -->
-<metadata id="m3-figure">{"name": "c8-lagm-constraint", "source": "figs/C8/c8-lagm-constraint.py", "function": "constraint", "labels": ["fig:lagm-constraint"], "sha256": "56b19d57006e405d846b006a1bf595bba27cda41f98f2b4034c811596e6185d0", "alt": "The lower half of a sphere, drawn with its rim and thin circles. A curve swings through the bowl from side to side. At five points of the curve an arrow points along a thin line towards the center of the sphere. The arrows at the low points are about three times as long as those near the rim."}</metadata>
+<metadata id="m3-figure">{"name": "c8-lagm-constraint", "source": "figs/C8/c8-lagm-constraint.py", "function": "constraint", "labels": ["fig:lagm-constraint"], "sha256": "7f0ae97f926aa04c21e91d97764c727387d93e7f0179489052e2520ee0207a6d", "alt": "The lower half of a sphere, drawn with its rim and thin circles. A curve swings through the bowl from side to side. At five points of the curve an arrow points along a thin line towards the center of the sphere. The arrows at the low points are two to four times as long as those near the rim."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

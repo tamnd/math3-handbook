@@ -1,7 +1,7 @@
 ---
 title: "Phương trình dạng T = x φ(T)"
 source: content/D2-combinatorics/12-lagrange-inversion/01-lgi-equations.md
-source_hash: "c12a5468"
+source_hash: "cfd5988f"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,10 +29,16 @@ với mọi $j_i \ge 1$, và vế phải chỉ chứa $t_1, \dots, t_{n-1}$. V�
 2. Đặt $\phi(w) = w/F(w) = 1/(f_1 + f_2 w + f_3 w^2 + \dots)$. Đây là một chuỗi lũy thừa hình thức, vì $f_1 \ne 0$, và $F(w) = w/\phi(w)$. Với một chuỗi $G$ có $G(0) = 0$, phương trình $F(G) = x$ trở thành $G/\phi(G) = x$, tức là $G = x \, \phi(G)$. Theo phần 1, nó có đúng một nghiệm. Hệ số $g_1 = \phi_0 = 1/f_1$ của nó khác 0, nên theo cùng cách đó $G$ có một chuỗi $H$ với $G(H(x)) = x$. Phép hợp có tính kết hợp, như với đa thức. Vậy $F = F(G(H)) = (F \circ G)(H) = H$, và $G(F(x)) = G(H(x)) = x$.
 :::
 
+::: lean thm:lgi-unique-solution
+:::
+
 Các số hạng đầu là $t_1 = \phi_0$, $t_2 = \phi_0 \phi_1$ và $t_3 = \phi_0 \phi_1^2 + \phi_0^2 \phi_2$. Mỗi tích các hệ số là một cây: $\phi_0 \phi_1^2$ là đường đi có ba nút, các nút của nó có 1, 1 và 0 con, và $\phi_0^2 \phi_2$ là gốc với hai lá. Trong @sec:lgi-plane-trees, cách đọc này trở thành chứng minh thứ hai của công thức Lagrange. Nếu $\phi_0 = 0$ thì nghiệm duy nhất là $T = 0$, vì một cây cần có một lá.
 
 ::: definition def:lgi-compositional-inverse (Nghịch đảo hợp)
 Cho $F$ là một chuỗi lũy thừa hình thức với $F(0) = 0$. Một chuỗi lũy thừa hình thức $G$ với $G(0) = 0$ và $F(G(x)) = x$ là một **nghịch đảo hợp** của $F$.
+:::
+
+::: lean def:lgi-compositional-inverse
 :::
 
 Theo @thm:lgi-unique-solution, một chuỗi $F$ với $F(0) = 0$ có nghịch đảo hợp khi và chỉ khi $f_1 \ne 0$, và nghịch đảo đó là duy nhất. Khi $f_1 = 0$, chuỗi $F(G)$ không có số hạng theo $x$, nên không có $G$ nào thỏa mãn. Chứng minh phần 2 cho thấy việc tìm nghịch đảo của $F(w) = w/\phi(w)$ và việc giải $T = x \, \phi(T)$ là cùng một bài toán. Từ nay ta viết $\psi(w) = w/\phi(w)$, để $T$ là nghịch đảo hợp của $\psi$.

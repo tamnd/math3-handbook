@@ -74,7 +74,7 @@ year: 1
 prereqs: [F1]
 pages: 550
 msc: [26A, 40A]
-status: planned
+status: released
 ```
 
 **Why read it.** At school you used derivatives and integrals as rules. Here you learn why the rules hold: from the real numbers as a complete ordered field you prove every theorem of the calculus of one variable, and you learn to read and write the ε and δ arguments that all of analysis uses.
@@ -98,7 +98,7 @@ year: 1
 prereqs: [N1, A1]
 pages: 500
 msc: [26B, 58A]
-status: planned
+status: released
 ```
 
 **Why read it.** The world has more than one variable. This volume joins calculus to linear algebra: the derivative becomes a matrix, extrema with constraints become Lagrange multipliers, and the three integral theorems of Green, Stokes and Gauss give the language of physics and engineering.
@@ -122,7 +122,7 @@ year: 2
 prereqs: [N1]
 pages: 450
 msc: [26A, 54E, 46B]
-status: planned
+status: released
 ```
 
 **Why read it.** N1 proves theorems about functions on an interval. Real analysis proves them once, for any space with a distance, so that one proof gives the existence of solutions of differential equations, the approximation of continuous functions by polynomials, and the compactness arguments that every later analysis volume uses.
@@ -146,7 +146,7 @@ year: 2
 prereqs: [N2, N3, A2]
 pages: 400
 msc: [34A, 34B, 34C, 34D]
-status: planned
+status: released
 ```
 
 **Why read it.** Most laws of science are differential equations, and most of them cannot be solved by a formula. This volume teaches when a solution exists and is unique, how it depends on its data, and how to read its long-time behaviour from a picture of the phase plane without solving the equation.
@@ -170,7 +170,7 @@ year: 2
 prereqs: [N2, N3]
 pages: 450
 msc: [30A, 30B, 30C, 30D, 30E]
-status: planned
+status: released
 ```
 
 **Why read it.** A function with one complex derivative has all of them, and its values on a circle fix its values inside. From this rigidity come the residue method that computes real integrals that resist every trick of N1, the conformal maps of physics and engineering, and the tools of analytic number theory.
@@ -194,7 +194,7 @@ year: 3
 prereqs: [N2, G1]
 pages: 450
 msc: [28A, 26A]
-status: planned
+status: released
 ```
 
 **Why read it.** The Riemann integral breaks at limits: a pointwise limit of integrable functions need not be integrable, and limits and integrals do not always commute. Lebesgue's integral repairs this. Probability, Fourier analysis, PDE and ergodic theory are all written in its language, so this volume is the door to most of the rest of the shelf.
@@ -218,7 +218,7 @@ year: 3
 prereqs: [N6, A2]
 pages: 450
 msc: [46A, 46B, 46C, 47A]
-status: planned
+status: writing
 ```
 
 **Why read it.** A differential or integral equation is a linear map between spaces of functions, so to solve it is to invert a linear map in infinite dimensions. Functional analysis tells you when that is possible. Its tools carry to PDE, quantum mechanics, probability and optimization.
@@ -242,7 +242,7 @@ year: 4
 prereqs: [N5, N7]
 pages: 400
 msc: [42A, 42B, 43A]
-status: planned
+status: writing
 ```
 
 **Why read it.** Fourier analysis writes a function as a sum of waves. With it you solve the heat equation, evaluate ζ(2), prove Weyl's equidistribution theorem, understand why a sampled signal can be recovered, and meet the transform that the fast Fourier transform computes.
@@ -290,7 +290,7 @@ year: 3
 prereqs: [N4, G1]
 pages: 400
 msc: [37B, 37C, 37E, 37G]
-status: planned
+status: released
 ```
 
 **Why read it.** Iterate the map x ↦ 4x(1 − x) and you get behaviour that no finite list of numbers predicts. Dynamical systems explain how such chaos arises from simple rules, how it is organized, and why it survives small changes to the rule; the same ideas describe planets, populations and the Mandelbrot set.

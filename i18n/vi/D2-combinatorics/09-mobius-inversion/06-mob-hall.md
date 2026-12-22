@@ -1,7 +1,7 @@
 ---
 title: Định lý Hall và vòng cổ
 source: content/D2-combinatorics/09-mobius-inversion/06-mob-hall.md
-source_hash: "8f5ebdcf"
+source_hash: "bab96f17"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Cố định một bảng chữ cái gồm $k$ chữ $0 < 1 < \dots < k - 1$. Nh
 
 ::: definition def:mob-lyndon (Từ nguyên thủy và từ Lyndon)
 Một từ $w$ độ dài $n \ge 1$ là nguyên thủy nếu nó không phải là một lũy thừa $u^m = u u \cdots u$ của một từ ngắn hơn $u$ với $m \ge 2$. Một **vòng cổ nguyên thủy** là lớp của một từ nguyên thủy theo phép quay. Một **từ Lyndon** là một từ nguyên thủy nhỏ hơn theo thứ tự từ điển so với mọi phép quay khác của nó.
+:::
+
+::: lean def:mob-lyndon
 :::
 
 Các từ $0001$, $0011$ và $0111$ là các từ Lyndon. Từ $0101 = (01)^2$ không nguyên thủy, và $0010$ nguyên thủy nhưng không phải từ Lyndon, vì phép quay $0001$ của nó nhỏ hơn. @fig:mob-lyndon cho thấy các vòng cổ nhị phân độ dài 4.

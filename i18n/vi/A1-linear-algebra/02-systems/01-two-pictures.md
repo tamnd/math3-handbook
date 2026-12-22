@@ -1,7 +1,7 @@
 ---
 title: Hai hình ảnh
 source: content/A1-linear-algebra/02-systems/01-two-pictures.md
-source_hash: "cbf939a0"
+source_hash: "e1f465f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,6 @@ Cho $m$ và $n$ là các số nguyên dương. Một **hệ phương trình tuy�
 
 $$ \begin{aligned} a_{11}x_1 + a_{12}x_2 + \dots + a_{1n}x_n &= b_1 \\ a_{21}x_1 + a_{22}x_2 + \dots + a_{2n}x_n &= b_2 \\ &\;\;\vdots \\ a_{m1}x_1 + a_{m2}x_2 + \dots + a_{mn}x_n &= b_m \end{aligned} $$
 
-<!-- mhb:allow C006 S11 is a prerequisite of S24 through S12 to S23, which are not written yet -->
 trong đó các hệ số $a_{ij}$ và các vế phải $b_i$ là những số thực cho trước. Một nghiệm của hệ là một vectơ $\mathbf{x} = (x_1, \dots, x_n)$ thuộc $\mathbb{R}^n$ thỏa mãn cả $m$ phương trình. [[solution-set|Tập nghiệm]] của hệ là tập hợp tất cả các nghiệm của nó.
 :::
 

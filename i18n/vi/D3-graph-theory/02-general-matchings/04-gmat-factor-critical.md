@@ -1,7 +1,7 @@
 ---
 title: Đồ thị tới hạn nhân tử
 source: content/D3-graph-theory/02-general-matchings/04-gmat-factor-critical.md
-source_hash: "ef582a32"
+source_hash: "cead8956"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Trong @fig:gmat-opening, mỗi thành phần lẻ chỉ thiếu một đỉnh l�
 Một đồ thị $G$ là **tới hạn nhân tử** khi $G - v$ có cặp ghép hoàn hảo với mọi đỉnh $v$ của $G$.
 :::
 
+::: lean def:gmat-factor-critical
+:::
+
 Đồ thị $K_1$, các chu trình lẻ và các đồ thị đầy đủ $K_{2k+1}$ là tới hạn nhân tử. Một đồ thị tới hạn nhân tử có số đỉnh lẻ. Nó cũng liên thông. Nếu $G$ có hai thành phần liên thông $K$ và $L$ thì $G - v$ với $v \in K$ sẽ làm $\lvert L \rvert$ chẵn, và $G - u$ với $u \in L$ sẽ làm $\lvert L \rvert$ lẻ. Một đồ thị hai phía có ít nhất hai đỉnh thì không tới hạn nhân tử: bỏ một đỉnh của phía nhỏ hơn để lại hai phía có cỡ khác nhau.
 
 Các tai mô tả những đồ thị này, như chúng mô tả các đồ thị 2-liên thông ở Chương 1. Nhắc lại từ @def:kcon-ear-decomposition rằng một tai của một đồ thị con $H$ là một đường đi có hai đầu mút trong $H$ và các đỉnh trong nằm ngoài $H$. Một tai đóng của $H$ là một chu trình có đúng một đỉnh trong $H$.
 
 ::: definition def:gmat-odd-ear (Phân tích tai lẻ)
 Một **phân tích tai lẻ** của một đồ thị $G$ là một dãy $P_0, P_1, \dots, P_k$ các đồ thị con có hợp là $G$. Ở đây $P_0$ là một đỉnh đơn lẻ, và mỗi $P_i$ với $i \ge 1$ là một tai hoặc một tai đóng của $P_0 \cup \dots \cup P_{i-1}$ có số cạnh lẻ.
+:::
+
+::: lean def:gmat-odd-ear
 :::
 
 Một tai có $\ell$ cạnh mang tới $\ell - 1$ đỉnh mới, một số chẵn. Vậy một đồ thị có phân tích tai lẻ thì có số đỉnh lẻ, và phân tích có $m - n + 1$ tai sau $P_0$. @fig:gmat-odd-ears cho thấy một phân tích tai lẻ có bốn tai.

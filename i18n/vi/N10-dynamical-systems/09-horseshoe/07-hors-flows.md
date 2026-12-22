@@ -1,7 +1,7 @@
 ---
 title: Móng ngựa trong các dòng
 source: content/N10-dynamical-systems/09-horseshoe/07-hors-flows.md
-source_hash: "227c9f2a"
+source_hash: "41b9c738"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Móng ngựa mở rộng thành một vi phôi của mặt phẳng giữ nguyên
 
 ## Tại sao là ba chiều
 
-Trong mặt phẳng, một quỹ đạo bị chặn của một dòng ôtônôm có hữu hạn điểm cân bằng có tập giới hạn là một điểm cân bằng, một quỹ đạo tuần hoàn, hoặc một hợp của các điểm cân bằng và các quỹ đạo nối chúng (@cor:pbt-general). Không dòng nào như vậy có một tập Cantor bất biến mà trên đó nó tác động như một phép dịch. Một ngoại lực tuần hoàn phá vỡ điều này. Phương trình $x'' = g(x, x', t)$ với $g$ tuần hoàn chu kỳ $T$ theo $t$ là một hệ ôtônôm ba biến $(x, x', t)$, với $t$ lấy theo môđun $T$. Ánh xạ Poincaré của nó tại các thời điểm $0, T, 2T, \ldots$ là một vi phôi của mặt phẳng, nơi Mục 9.6 đã tìm được các móng ngựa. Với phương trình Duffing chúng xuất hiện ngay khi ngoại lực thắng lực cản trong @eq:stm-duffing-threshold.
+Xét một dòng ôtônôm trong mặt phẳng có hữu hạn điểm cân bằng. Một quỹ đạo bị chặn của dòng đó có tập giới hạn là một điểm cân bằng, một quỹ đạo tuần hoàn, hoặc một hợp của các điểm cân bằng và các quỹ đạo nối chúng (@cor:pbt-general). Không dòng nào như vậy có một tập Cantor bất biến mà trên đó nó tác động như một phép dịch. Một ngoại lực tuần hoàn phá vỡ điều này. Phương trình $x'' = g(x, x', t)$ với $g$ tuần hoàn chu kỳ $T$ theo $t$ là một hệ ôtônôm ba biến $(x, x', t)$, với $t$ lấy theo môđun $T$. Ánh xạ Poincaré của nó tại các thời điểm $0, T, 2T, \ldots$ là một vi phôi của mặt phẳng, nơi Mục 9.6 đã tìm được các móng ngựa. Với phương trình Duffing chúng xuất hiện ngay khi ngoại lực thắng lực cản trong @eq:stm-duffing-threshold.
 
 Một dòng ôtônôm trong $\mathbb{R}^3$ không cần ngoại lực. Một lát cắt hoành với dòng mang một ánh xạ Poincaré của một mặt, và một điểm đồng luân hoành của ánh xạ này cho một móng ngựa theo @thm:hors-smale-birkhoff. Hai kết quả tìm được các điểm như vậy gần các quỹ đạo trở về một điểm cân bằng.
 

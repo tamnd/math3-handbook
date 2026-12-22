@@ -13,6 +13,9 @@ $$ a_n \le \frac{A(r)}{r^n} . $$ {#eq:acf-saddle-bound}
 All terms of $A(r)$ are nonnegative, so one of them is at most the sum: $a_n r^n \le A(r)$.
 :::
 
+::: lean thm:acf-saddle-bound
+:::
+
 The bound holds for every $r$, and the best one minimizes $A(r)/r^n$, or its logarithm $\log A(r) - n \log r$. At the minimum the derivative is 0, which gives the equation
 $$ a(r) = n , \qquad\text{where}\quad a(r) = \frac{r A'(r)}{A(r)} . $$ {#eq:acf-saddle-equation}
 

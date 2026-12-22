@@ -1,7 +1,7 @@
 ---
 title: Hàm chỉnh hình
 source: content/N5-complex-analysis/01-holomorphic/07-hol-holomorphic.md
-source_hash: "1e1ada96"
+source_hash: "6c45dc01"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Một đạo hàm phức tại một điểm nói lên rất ít: $|z|^2$ có đ
 Cho $U \subseteq \mathbb{C}$ mở. Một hàm $f \colon U \to \mathbb{C}$ là một **hàm chỉnh hình** trên $U$ khi nó khả vi phức tại mọi điểm của $U$. Ta viết $H(U)$ cho tập các hàm chỉnh hình trên $U$. Một hàm chỉnh hình tại một điểm $a$ khi nó chỉnh hình trên một đĩa $D(a, r)$ nào đó.
 :::
 
+::: lean def:hol-holomorphic
+:::
+
 ::: definition def:hol-entire (Hàm nguyên)
 Một **hàm nguyên** là một hàm chỉnh hình trên toàn bộ $\mathbb{C}$.
+:::
+
+::: lean def:hol-entire
 :::
 
 Các đa thức là hàm nguyên, và một hàm hữu tỉ $p/q$ chỉnh hình trên tập mở nơi $q \neq 0$. Hàm của @ex:hol-exponential-cr là hàm nguyên. Theo @prop:hol-rules, tổng, tích và hợp của các hàm chỉnh hình là chỉnh hình, và thương cũng vậy ở những nơi mẫu số không có không điểm. Vậy $H(U)$ là một vành, và là một không gian vectơ trên $\mathbb{C}$. Theo @sec:hol-complex-derivative, các hàm $\bar z$, $\operatorname{Re} z$ và $|z|$ không chỉnh hình trên bất kỳ tập mở nào.
@@ -28,6 +34,9 @@ Cho $U$ là một miền và $f \in H(U)$ với $f' = 0$ trên $U$. Khi đó $f$
 
 ::: proof
 Viết $f = u + iv$. Theo @thm:hol-cauchy-riemann, $u_x + i v_x = f' = 0$ và $v_y - i u_y = f' = 0$, nên cả bốn đạo hàm riêng của $u$ và $v$ triệt tiêu trên $U$. Cho $[p, q]$ là một đoạn trong $U$ song song với trục thực. Trên đoạn đó $u$ là một hàm của $x$ có đạo hàm $u_x = 0$, nên theo định lý giá trị trung bình của N1 ta có $u(p) = u(q)$, và điều tương tự đúng với $v$. Với các đoạn song song với trục ảo, ta dùng $u_y = v_y = 0$. Theo @prop:hol-region-polygonal, hai điểm bất kỳ của $U$ được nối bởi một đường gồm các đoạn như vậy, nên $f$ nhận cùng một giá trị tại hai điểm đó.
+:::
+
+::: lean thm:hol-zero-derivative
 :::
 
 Miền là quan trọng: hàm của @ex:hol-not-region có $f' = 0$ nhưng không phải hàm hằng. @thm:hol-zero-derivative có một loạt hệ quả, vì nhiều điều kiện trên một hàm chỉnh hình buộc đạo hàm của nó triệt tiêu.

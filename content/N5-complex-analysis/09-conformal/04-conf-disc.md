@@ -11,12 +11,18 @@ The **Cayley transform** is the Möbius map
 $$ C(z) = \frac{z - i}{z + i} , \qquad C^{-1}(w) = i \, \frac{1 + w}{1 - w} . $$ {#eq:conf-cayley}
 :::
 
+::: lean def:conf-cayley
+:::
+
 ::: proposition prop:conf-cayley (The half plane onto the disc)
 The Cayley transform maps $\mathbb{H}$ onto $\mathbb{D}$ and $\mathbb{R} \cup \{\infty\}$ onto the unit circle, with $C(i) = 0$, $C(0) = -1$, $C(1) = -i$ and $C(\infty) = 1$.
 :::
 
 ::: proof
 The number $|C(z)| = \frac{|z - i|}{|z + i|}$ is less than $1$ exactly when $z$ is closer to $i$ than to $-i$, that is, when $\operatorname{Im} z > 0$. It is $1$ exactly when $z$ is real. Since $C$ is a bijection of $\hat{\mathbb{C}}$, and $C^{-1}$ maps $\mathbb{D}$ into $\mathbb{H}$ by the same computation, $C$ maps $\mathbb{H}$ onto $\mathbb{D}$.
+:::
+
+::: lean prop:conf-cayley
 :::
 
 @fig:conf-cayley shows the image of a grid of $\mathbb{H}$. The horizontal lines $\operatorname{Im} z = t$ go to circles in $\mathbb{D}$ that touch the unit circle at $1 = C(\infty)$. The vertical lines go to arcs that meet the unit circle at right angles, since they are parts of lines that meet $\mathbb{R}$ at right angles.
@@ -42,8 +48,14 @@ $$ \varphi_a'(0) = 1 - |a|^2 , \qquad \varphi_a'(a) = \frac{1}{1 - |a|^2} . $$ {
 By @eq:conf-phi-identity, $|\varphi_a(z)| < 1$ when $|z| < 1$ and $|\varphi_a(z)| = 1$ when $|z| = 1$. A computation shows $\varphi_{-a}(\varphi_a(z)) = z$, so $\varphi_{-a}$ is the inverse of $\varphi_a$, and it maps $\mathbb{D}$ into $\mathbb{D}$ for the same reason. So $\varphi_a$ is a bijection of $\mathbb{D}$. By @eq:conf-mobius-derivative, $\varphi_a'(z) = \frac{1 - |a|^2}{(1 - \bar a z)^2}$, which gives @eq:conf-phi-derivative and is never $0$.
 :::
 
+::: lean prop:conf-phi
+:::
+
 ::: definition def:conf-disc-automorphism (Automorphisms of the disc)
 An **automorphism of the disc** is a conformal map of $\mathbb{D}$ onto $\mathbb{D}$. The turns $z \mapsto e^{i\theta} z$, the maps $\varphi_a$ and their compositions are automorphisms of the disc.
+:::
+
+::: lean def:conf-disc-automorphism
 :::
 
 The next section proves that every automorphism of the disc is $e^{i\theta} \varphi_a$ for some $\theta$ and $a$ (@thm:conf-disc-automorphisms). So the automorphisms move every point to every other point: $\varphi_{-b} \circ \varphi_a$ sends $a$ to $b$. @fig:conf-disc-automorphism shows how $\varphi_a$ moves the disc. Points near $a$ move to $0$ and spread out, and the points on the other side move close to the circle.

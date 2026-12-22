@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm phức
 source: content/N5-complex-analysis/01-holomorphic/05-hol-complex-derivative.md
-source_hash: "15506cf4"
+source_hash: "84ca8531"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h} $$ {#eq:hol-difference-quoti
 tồn tại, trong đó $h$ chạy qua các số phức $h \neq 0$ thỏa $a + h \in U$. Số $f'(a)$ là **đạo hàm phức** của $f$ tại $a$.
 :::
 
+::: lean def:hol-complex-differentiable
+:::
+
 Như trong N1, định nghĩa có thể viết ở một dạng không có phép chia.
 
 ::: proposition prop:hol-linear-approximation (Tính khả vi qua một xấp xỉ tuyến tính)
@@ -26,6 +29,9 @@ với $r(0) = 0$. Khi đó $f$ liên tục tại $a$.
 
 ::: proof
 Nếu có giới hạn, đặt $r(h) = (f(a + h) - f(a))/h - c$ với $h \neq 0$. Ngược lại, @eq:hol-linear-approximation cho $(f(a + h) - f(a))/h = c + r(h) \to c$. Khi đó $f(a + h) - f(a) = (c + r(h)) h \to 0$.
+:::
+
+::: lean prop:hol-linear-approximation
 :::
 
 Vậy gần $a$, hàm $f$ gần với ánh xạ $z \mapsto f(a) + c(z - a)$. Theo @sec:hol-polar, khi $c \neq 0$ ánh xạ này quay một góc bằng một acgumen của $c$ và co giãn với hệ số $|c|$. Đạo hàm phức đòi hỏi $f$ trông giống một phép quay và một phép co giãn gần $a$, và đó là nguồn gốc sức mạnh của nó.
@@ -42,6 +48,9 @@ Nếu $f$ khả vi phức tại $a$ và $g$ khả vi phức tại $f(a)$, thì $
 Các chứng minh của N1 cho tổng, tích và thương (@thm:derivative-rules) và cho quy tắc dây chuyền (@thm:chain-rule) chỉ dùng các phép toán của trường, tính liên tục của $f$ và $g$ tại $a$, và các quy tắc về giới hạn. Mọi điều đó đều đúng cho số phức, nên các chứng minh chuyển sang nguyên văn. Với quy tắc dây chuyền, dạng @eq:hol-linear-approximation tránh được phép chia cho $f(a + h) - f(a)$, số này có thể bằng $0$.
 :::
 
+::: lean prop:hol-rules
+:::
+
 Các hàm hằng có đạo hàm $0$, và $z' = 1$. Vậy quy tắc tích và quy nạp cho $(z^n)' = n z^{n - 1}$ với $n \ge 1$, và mỗi đa thức $p(z) = \sum_{k=0}^{n} c_k z^k$ với hệ số phức khả vi phức tại mọi điểm, với $p'(z) = \sum_{k=1}^{n} k c_k z^{k - 1}$. Một hàm hữu tỉ $p/q$ khả vi phức tại mỗi điểm mà $q \neq 0$. Chẳng hạn $(1/z)' = -1/z^2$ với $z \neq 0$.
 
 ## Một hàm không có đạo hàm phức
@@ -54,6 +63,9 @@ Hàm $f(z) = \bar z$ không khả vi phức tại bất kỳ điểm nào.
 
 ::: proof
 Tỉ sai phân là $(\overline{a + h} - \bar a)/h = \bar h / h$. Với $h$ thực nó bằng $1$, và với $h$ thuần ảo nó bằng $-1$. Vậy nó không có giới hạn khi $h \to 0$.
+:::
+
+::: lean prop:hol-conjugate-nowhere
 :::
 
 Cùng phép thử đó cho thấy $\operatorname{Re} z$, $\operatorname{Im} z$ và $|z|$ không có đạo hàm phức ở đâu cả: theo hướng thực và hướng ảo, các tỉ sai phân có các giới hạn khác nhau. Lý do mang tính hình học. @fig:hol-conjugate cho thấy một hình vuông nhỏ và ảnh của nó qua $z \mapsto \bar z$. Ảnh là một hình vuông bị phản xạ, và các đỉnh của nó chạy theo chiều ngược lại. Một ánh xạ $z \mapsto cz$ quay và co giãn, và nó không bao giờ phản xạ.

@@ -1,7 +1,7 @@
 ---
 title: Các lớp và chu kỳ
 source: content/P1-probability/12-markov/03-markov-classes.md
-source_hash: "4bcee41d"
+source_hash: "dde980f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Trên các trạng thái $1, 2, 3, 4, 5$ cho xích đi từ 1 đến 2 hoặc 3 
 Xích của @ex:markov-classes. Các hộp là ba lớp liên thông của nó. Các lớp đóng $\{3, 4\}$ và $\{5\}$ được tô bóng: một khi xích ở trong một lớp như vậy, nó ở lại đó. Lớp $\{1, 2\}$ không đóng, và xích rời nó vĩnh viễn.
 :::
 
-Các lớp và các mũi tên giữa chúng tạo thành một đồ thị có hướng không có chu trình có hướng. Nếu một mũi tên đi từ lớp $C$ đến lớp $D$ và một hành trình quay lại từ $D$ về $C$, thì các trạng thái của $C$ và $D$ sẽ liên thông với nhau, và $C$ và $D$ sẽ là một lớp. Vậy một xích hữu hạn luôn có một lớp đóng: bắt đầu trong một lớp và đi theo các mũi tên ra khỏi các lớp; không lớp nào lặp lại, nên sau hữu hạn lần di chuyển hành trình dừng trong một lớp không có mũi tên đi ra.
+Các lớp và các mũi tên giữa chúng tạo thành một đồ thị có hướng không có chu trình có hướng. Giả sử một mũi tên đi từ lớp $C$ đến lớp $D$ và một hành trình quay lại từ $D$ về $C$. Khi đó các trạng thái của $C$ và $D$ sẽ liên thông với nhau, và $C$ và $D$ sẽ là một lớp. Vậy một xích hữu hạn luôn có một lớp đóng. Ta bắt đầu trong một lớp và đi theo các mũi tên ra khỏi các lớp; không lớp nào lặp lại, nên sau hữu hạn lần di chuyển hành trình dừng trong một lớp không có mũi tên đi ra.
 
 ## Chu kỳ của một trạng thái
 

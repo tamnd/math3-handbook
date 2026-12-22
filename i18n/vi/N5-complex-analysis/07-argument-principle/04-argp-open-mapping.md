@@ -1,7 +1,7 @@
 ---
 title: Bức tranh địa phương và định lý ánh xạ mở
 source: content/N5-complex-analysis/07-argument-principle/04-argp-open-mapping.md
-source_hash: "e8bf6f19"
+source_hash: "147e7787"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Cho $U$ là một miền và $f$ chỉnh hình và khác hằng trên $U$. Khi �
 Cho $a \in V$. Nếu $f - f(a)$ bằng $0$ trên một đĩa quanh $a$, thì $f$ sẽ là hằng trên $U$ theo @thm:cif-identity. Vậy $f - f(a)$ có một không điểm với cấp hữu hạn $m \ge 1$ nào đó tại $a$. Lấy $\varepsilon$ và $\delta$ từ @thm:argp-local-form, với $\varepsilon$ đủ nhỏ để $D(a, \varepsilon) \subseteq V$. Mỗi $w$ trong $D(f(a), \delta)$ có một tạo ảnh trong $D(a, \varepsilon)$, nên $D(f(a), \delta) \subseteq f(V)$.
 :::
 
+::: lean thm:argp-open-mapping
+:::
+
 Ta gọi @thm:argp-open-mapping là **định lý ánh xạ mở cho hàm chỉnh hình**. @fig:argp-open cho thấy đĩa trong ảnh mà chứng minh cung cấp.
 
 ::: figure fig:argp-open {fig=n5-argp-open width=1}
@@ -51,6 +54,9 @@ Ta gọi @thm:argp-open-mapping là **định lý ánh xạ mở cho hàm chỉn
 
 ::: definition def:argp-univalent (Hàm đơn diệp)
 Một **hàm đơn diệp** trên một tập mở $U$ là một hàm chỉnh hình $f \colon U \to \mathbb{C}$ đơn ánh.
+:::
+
+::: lean def:argp-univalent
 :::
 
 ::: proposition prop:argp-univalent-derivative (Đạo hàm của một hàm đơn diệp)

@@ -1,7 +1,7 @@
 ---
 title: "Hàm đệ quy bộ phận và luận đề Church-Turing"
 source: content/F5-computability/04-partial-recursive/index.md
-source_hash: "2570d927"
+source_hash: "5ebdb9f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,12 +11,12 @@ Chương 3 kết thúc bằng một bài học: một lớp các hàm toàn ph�
 Định lý chính nói rằng các hàm đệ quy bộ phận đúng là các hàm tính được của Chương 1. Một chiều dịch mỗi hạng thức đệ quy thành một chương trình thanh ghi. Chiều kia mã hóa mỗi lần chạy của một chương trình bằng một số, và tìm lần chạy bằng một phép tìm kiếm. Cùng với Chương 2, điều này khép kín một vòng các phép mô phỏng, được vẽ trong @fig:murec-opening: các máy thanh ghi, các máy Turing và các hàm đệ quy bộ phận tính cùng các hàm bộ phận. Chương 5 thêm phép tính λ vào vòng này.
 
 ::: figure fig:murec-opening {fig=f5-murec-opening width=1.0}
-Vòng các phép mô phỏng. Một mũi tên từ một mô hình tới một mô hình khác nghĩa là mọi hàm bộ phận được tính trong mô hình thứ nhất đều được tính trong mô hình thứ hai, và mũi tên nêu tên kết quả chứng minh điều đó: @thm:turm-simulates-regm và @thm:turm-regm-simulates của Chương 2, @thm:murec-recursive-computable và @thm:murec-normal-form của chương này. Các mũi tên nét đứt tới và từ phép tính λ được chứng minh ở Chương 5.
+Vòng các phép mô phỏng. Một mũi tên từ một mô hình tới một mô hình khác nghĩa là mọi hàm bộ phận được tính trong mô hình thứ nhất đều được tính trong mô hình thứ hai. Mũi tên nêu tên kết quả chứng minh điều đó: @thm:turm-simulates-regm và @thm:turm-regm-simulates của Chương 2, @thm:murec-recursive-computable và @thm:murec-normal-form của chương này. Các mũi tên nét đứt tới và từ phép tính λ được chứng minh ở Chương 5.
 :::
 
 Sự trùng khớp của nhiều mô hình như vậy, được định nghĩa theo những cách khác nhau như vậy, là bằng chứng chính cho luận đề Church-Turing: các hàm tính được của Chương 1 đúng là các hàm mà một thuật toán nào đó tính. Luận đề này không phải là một định lý, và chương này nói nó khẳng định gì, điều gì ủng hộ nó, và phần còn lại của tập sách dùng nó ra sao.
 
-Mục thứ nhất định nghĩa phép tìm kiếm, và mục thứ hai định nghĩa các hàm đệ quy bộ phận, cùng với các quy tắc hợp các hàm bộ phận. Mục thứ ba dịch các hạng thức đệ quy thành các chương trình thanh ghi. Mục thứ tư mã hóa các cấu hình của một máy thanh ghi bằng các số, chứng minh rằng một bước là đệ quy nguyên thủy, và chứng minh định lý dạng chuẩn của Kleene: mọi hàm tính được đều là $U(\mu s \, T(e, x, s))$ với $T$ và $U$ đệ quy nguyên thủy cố định. Mục thứ năm rút ra từ đó sự tương đương của các mô hình, và mục thứ sáu phát biểu luận đề Church-Turing. Mục thứ bảy đọc cùng các kết quả đó trong Mathlib. Gói Go `examples/F5/mu` tính giá trị các hạng thức đệ quy bộ phận với một ngân sách, dịch chúng thành các chương trình thanh ghi, và tính $T$ và $U$ trên các mã của các lần chạy, để bạn tự kiểm tra được các con số của chương.
+Mục thứ nhất định nghĩa phép tìm kiếm, và mục thứ hai định nghĩa các hàm đệ quy bộ phận, cùng với các quy tắc hợp các hàm bộ phận. Mục thứ ba dịch các hạng thức đệ quy thành các chương trình thanh ghi. Mục thứ tư mã hóa các cấu hình của một máy thanh ghi bằng các số và chứng minh rằng một bước là đệ quy nguyên thủy. Sau đó nó chứng minh định lý dạng chuẩn của Kleene: mọi hàm tính được đều là $U(\mu s \, T(e, x, s))$ với $T$ và $U$ đệ quy nguyên thủy cố định. Mục thứ năm rút ra từ đó sự tương đương của các mô hình, và mục thứ sáu phát biểu luận đề Church-Turing. Mục thứ bảy đọc cùng các kết quả đó trong Mathlib. Gói Go `examples/F5/mu` tính giá trị các hạng thức đệ quy bộ phận với một ngân sách, dịch chúng thành các chương trình thanh ghi, và tính $T$ và $U$ trên các mã của các lần chạy. Với nó, bạn có thể tự kiểm tra các con số của chương.
 
 ## Mục tiêu
 

@@ -8,6 +8,9 @@ The clique bound $\chi(G) \ge \omega(G)$ is exact for many graphs, and it is nat
 The **girth** $g(G)$ of a graph $G$ with a cycle is the length of a shortest cycle of $G$. A forest has girth $\infty$.
 :::
 
+::: lean def:vcol-girth
+:::
+
 So a graph is triangle-free if and only if its girth is at least 4. The Petersen graph has girth 5, the cube $Q_3$ and $K_{3,3}$ have girth 4, and $K_n$ has girth 3 for $n \ge 3$. The program `Girth` in `examples/D3/coloring` runs a breadth first search from each vertex $s$. A non-tree edge $vw$ closes a cycle of length at most $\operatorname{dist}(s, v) + \operatorname{dist}(s, w) + 1$, and the least of these values over all $s$ and $vw$ is the girth.
 
 ## Mycielski's construction
@@ -16,6 +19,9 @@ J. Mycielski found in 1955 a construction that raises the chromatic number by on
 
 ::: definition def:vcol-mycielskian (Mycielski graph)
 Let $G$ be a graph with the vertices $v_1, \dots, v_n$. The **Mycielski graph** $M(G)$ has the vertices $v_1, \dots, v_n$, new vertices $u_1, \dots, u_n$ and one more vertex $w$. Its edges are the edges of $G$, an edge $u_i v_j$ for each edge $v_i v_j$ of $G$, and the edges $u_i w$ for all $i$.
+:::
+
+::: lean def:vcol-mycielskian
 :::
 
 The vertex $u_i$ is a copy of $v_i$: it has the same neighbours among $v_1, \dots, v_n$ as $v_i$. The copies are pairwise nonadjacent, and the hub $w$ is adjacent to all of them. So $M(G)$ has $2n + 1$ vertices and $3m + n$ edges. @fig:vcol-mycielski draws $M(C_5)$ in three layers.

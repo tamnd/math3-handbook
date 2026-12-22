@@ -10,6 +10,9 @@ On a disc where $f$ has no zero, $f = e^{g}$ for a holomorphic $g$, and $g' = f'
 Let $f$ be meromorphic on an open set $U$ (@def:laur-meromorphic), and not identically $0$ on any component of $U$. The **logarithmic derivative** of $f$ is the meromorphic function $f'/f$ on $U$.
 :::
 
+::: lean def:argp-log-derivative
+:::
+
 The quotient $f'/f$ is holomorphic at each point where $f$ is holomorphic and not $0$. Its other singular points lie among the zeros and the poles of $f$. These form a set with no limit point in $U$, by @prop:cif-zeros-isolated on each component and by the definition of a meromorphic function.
 
 The rules follow from the rules for derivatives. For $f$ and $g$ meromorphic and not $0$,
@@ -32,6 +35,9 @@ Let $f$ be meromorphic on $U$ and not identically $0$ near $a \in U$.
 In each case $f(z) = (z - a)^k g(z)$ on a disc about $a$, with $k \in \mathbb{Z}$ and $g$ holomorphic with no zero on the disc. For a zero of order $m$ this is @prop:cif-factor with $k = m$. For a pole of order $m$ it is @thm:laur-pole-order with $k = -m$. In the third case $k = 0$ and $g = f$. By @eq:argp-log-rules,
 $$ \frac{f'(z)}{f(z)} = \frac{k}{z - a} + \frac{g'(z)}{g(z)} , $$
 and $g'/g$ is holomorphic on the disc. So $\operatorname{Res}(f'/f, a) = k$ (@def:res-residue).
+:::
+
+::: lean prop:argp-log-derivative-residues
 :::
 
 ::: example ex:argp-log-derivative (Three logarithmic derivatives)

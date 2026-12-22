@@ -1,7 +1,7 @@
 ---
 title: Hàm khối xác suất đồng thời, mật độ đồng thời và phân phối biên
 source: content/P1-probability/07-joint-distributions/02-jd-joint-densities.md
-source_hash: "e6d1748b"
+source_hash: "2358e12b"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Trong ví dụ đồng xu, $p_X = (\frac14, \frac12, \frac14)$ trên $\{0, 1, 2\
 
 Với một điểm trong một miền của mặt phẳng, như phi tiêu của @sec:jd-random-vectors, một bảng không dùng được: mỗi điểm riêng lẻ có xác suất 0. Như với một biến, ta dùng một mật độ, lần này là một hàm hai biến, và tính xác suất như thể tích dưới đồ thị của nó.
 
-Ta cần tích phân bội hai, từ N2, Chương 10. Một hàm $f$ trên mặt phẳng là liên tục từng khúc nếu nó liên tục ngoại trừ trên hữu hạn đường thẳng và đồ thị của các hàm liên tục. Với một hàm $f \ge 0$ như vậy và một miền $B$ giới hạn bởi các đường cong như vậy, tích phân bội hai $\iint_B f(x, y) \, dx \, dy$ là thể tích dưới đồ thị của $f$ trên $B$. Nó là một tích phân lặp theo thứ tự nào cũng được, kể cả khi $B$ không bị chặn, và cho phép giá trị $\infty$. Ta chỉ dùng điều này cho $f \ge 0$ hoặc cho các tích phân hội tụ tuyệt đối.
+Ta cần tích phân bội hai. Ở đây bạn không cần lý thuyết của chúng. Bạn chỉ cần tính tích phân trên một miền bằng hai tích phân một biến, cái này sau cái kia, còn N2, Chương 10 cho các chứng minh. Một hàm $f$ trên mặt phẳng là liên tục từng khúc nếu nó liên tục ngoại trừ trên hữu hạn đường thẳng và đồ thị của các hàm liên tục. Với một hàm $f \ge 0$ như vậy và một miền $B$ giới hạn bởi các đường cong như vậy, tích phân bội hai $\iint_B f(x, y) \, dx \, dy$ là thể tích dưới đồ thị của $f$ trên $B$. Để tính nó, ta cố định $x$ và lấy tích phân theo $y$, rồi lấy tích phân kết quả theo $x$. Thứ tự kia cho cùng một giá trị. Điều này cũng đúng khi $B$ không bị chặn, và cho phép giá trị $\infty$. Ta chỉ dùng điều này cho $f \ge 0$ hoặc cho các tích phân hội tụ tuyệt đối.
 
 ::: definition def:joint-density (Mật độ đồng thời)
 Một **mật độ đồng thời** của một vectơ ngẫu nhiên $(X, Y)$ là một hàm liên tục từng khúc $f : \mathbb{R}^2 \to [0, \infty)$ sao cho

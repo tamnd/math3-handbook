@@ -12,6 +12,9 @@ Let $\lambda = (\lambda_1, \dots, \lambda_k)$ be a partition with $\lambda_1 \ge
 Let $\lambda$ be a partition with $k$ parts and let $n \ge 1$. A **semistandard tableau** of shape $\lambda$ with entries at most $n$ is a filling $T$ of the cells of the Young diagram of $\lambda$ with numbers in $\{1, \dots, n\}$. The numbers increase weakly along each row and strictly down each column: $T(i, j) \le T(i, j + 1)$ and $T(i, j) < T(i + 1, j)$.
 :::
 
+::: lean def:lgv-semistandard-tableau
+:::
+
 For the shape $(2, 1)$ and $n = 2$ there are two tableaux: the rows $1\,1$ over $2$, and $1\,2$ over $2$. A column has distinct entries, so a column of length more than $n$ cannot be filled. There are no tableaux when $k > n$.
 
 ## Tableaux as paths

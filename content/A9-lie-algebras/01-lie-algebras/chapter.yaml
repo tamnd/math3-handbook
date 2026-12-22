@@ -1,0 +1,5 @@
+title: Lie algebras and examples
+budget: 30
+concepts: [lie-algebra-over-field, structure-constants, abelian-lie-algebra, general-linear-lie-algebra, special-linear-lie-algebra, orthogonal-lie-algebra, symplectic-lie-algebra, heisenberg-lie-algebra, lie-subalgebra, lie-ideal, quotient-lie-algebra, center-of-lie-algebra, derived-algebra, simple-lie-algebra, lie-algebra-homomorphism, lie-derivation, inner-derivation, adjoint-representation, lie-representation, lie-module, irreducible-lie-module]
+figures: [a9-lalg-opening, a9-lalg-dim-two, a9-lalg-sl2-table, a9-lalg-classical-shapes, a9-lalg-heisenberg, a9-lalg-ideal-lattice, a9-lalg-so4, a9-lalg-adjoint, a9-lalg-group-commutator, a9-lalg-tangent]
+sources: [lie1888, killing1888, hawkins2000, stillwell2008, hall2015, humphreys1972, erdmannwildon2006, fultonharris1991, mathlib2026]

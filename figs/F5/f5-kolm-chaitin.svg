@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.44pt" height="131.42pt" viewBox="0 0 183.44 131.42">
 <!-- figure f5-kolm-chaitin from figs/F5/f5-kolm-chaitin.py, function chaitin; fig:kolm-chaitin -->
-<metadata id="m3-figure">{"name": "f5-kolm-chaitin", "source": "figs/F5/f5-kolm-chaitin.py", "function": "chaitin", "labels": ["fig:kolm-chaitin"], "sha256": "44681476424f81058719a2ccb0f0d69d8e7527328235f122fe52c52ef2f35193", "alt": "A schematic plot of C(x) against the length n. A band between the line n - 1 and the line n + c is shaded: more than half of the strings of each length lie in it. A horizontal line at the height L_T crosses the band. Below it, the region where the theory T can prove statements C(x) &gt; L. Above it, true statements C(x) &gt; L_T that T cannot prove."}</metadata>
+<metadata id="m3-figure">{"name": "f5-kolm-chaitin", "source": "figs/F5/f5-kolm-chaitin.py", "function": "chaitin", "labels": ["fig:kolm-chaitin"], "sha256": "6df5155ec867156e8537120cd0f4cb9818a51eeb8affa3433918d6ce9af7a807", "alt": "A schematic plot of C(x) against the length n. A band between the line n - 1 and the line n + c is shaded: more than half of the strings of each length lie in it. A horizontal line at the height L_T crosses the band. Below it, the region where the theory T can prove statements C(x) &gt; L. Above it, true statements C(x) &gt; L_T that T cannot prove."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -205,6 +205,7 @@
 <g fill="#962c8d">
 <use xlink:href="#glyph-3-0" x="114.655" y="98.359"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 116.73 104.55 L 35.71 104.55 C 35.16 104.55 34.71 105 34.71 105.54 L 34.71 113.23 C 34.71 113.78 35.16 114.22 35.71 114.22 L 116.73 114.22 C 117.28 114.22 117.72 113.78 117.72 113.23 L 117.72 105.54 C 117.72 105 117.28 104.55 116.73 104.55 Z M 116.73 104.55 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-6" x="36.204" y="111.109"/>
 </g>

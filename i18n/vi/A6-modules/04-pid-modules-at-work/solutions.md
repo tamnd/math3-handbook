@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A6-modules/04-pid-modules-at-work/solutions.md
-source_hash: "afc25ea7"
+source_hash: "e512fa7f"
 translator: agent
 reviewed_by: ""
 ---
@@ -127,7 +127,7 @@ Một nghiệm nguyên là một nghiệm theo môđun mọi $N$. Ngược lại
 
 ::: solution exr:pidm-critical-tree
 1. Hàng $u$ của $L_q$ có $1$ ở vị trí $u$ và, nếu $w \neq q$, có $-1$ ở vị trí $w$. Nếu $w = q$, hàng và cột $u$ đã là $(1)$ và các số không. Nếu $w \neq q$, cộng cột $u$ vào cột $w$, rồi cộng hàng $u$ vào hàng $w$. Hàng và cột $u$ trở thành $(1)$ và các số không, và phần tử ở vị trí $(w, w)$ trở thành $\deg w - 1$, tức là bậc của $w$ trong $T - u$. Phần còn lại là $L_q(T - u)$.
-2. Quy nạp theo số đỉnh, $L_q(T)$ có dạng Smith là $I$: với cây có một cạnh, $L_q = (1)$. Vậy $K(T) = 0$ và, theo @thm:pidm-recurrent-group, $T$ có một cấu hình hồi quy. Cấu hình $m$ với $m_v = \deg v - 1$ là hồi quy: sau khi cộng thêm $\beta$, các đỉnh bắn theo thứ tự khoảng cách đến $q$, bắt đầu từ các đỉnh kề của $q$, vì mỗi đỉnh nhận một chip từ đỉnh kề gần $q$ hơn nó và khi đó có $\deg v$ chip; mỗi đỉnh bắn một lần.
+2. Quy nạp theo số đỉnh, $L_q(T)$ có dạng Smith là $I$: với cây có một cạnh, $L_q = (1)$. Vậy $K(T) = 0$ và, theo @thm:pidm-recurrent-group, $T$ có một cấu hình hồi quy. Cấu hình $m$ với $m_v = \deg v - 1$ là hồi quy. Sau khi cộng thêm $\beta$, các đỉnh bắn theo thứ tự khoảng cách đến $q$, bắt đầu từ các đỉnh kề của $q$. Thật vậy, mỗi đỉnh nhận một chip từ đỉnh kề gần $q$ hơn nó và khi đó có $\deg v$ chip. Mỗi đỉnh bắn một lần.
 :::
 
 ::: solution exr:pidm-recurrence-module

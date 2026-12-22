@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm lôgarit
 source: content/N5-complex-analysis/07-argument-principle/01-argp-log-derivative.md
-source_hash: "4401fe55"
+source_hash: "5a3f95c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trên một đĩa nơi $f$ không có không điểm, $f = e^{g}$ với một $g
 
 ::: definition def:argp-log-derivative (Đạo hàm lôgarit)
 Cho $f$ phân hình trên một tập mở $U$ (@def:laur-meromorphic), và không đồng nhất bằng $0$ trên thành phần nào của $U$. **Đạo hàm lôgarit** của $f$ là hàm phân hình $f'/f$ trên $U$.
+:::
+
+::: lean def:argp-log-derivative
 :::
 
 Thương $f'/f$ chỉnh hình tại mỗi điểm nơi $f$ chỉnh hình và khác $0$. Các điểm bất thường khác của nó nằm trong số các không điểm và các cực điểm của $f$. Các điểm này tạo thành một tập không có điểm giới hạn trong $U$, theo @prop:cif-zeros-isolated trên mỗi thành phần và theo định nghĩa của hàm phân hình.
@@ -36,6 +39,9 @@ Cho $f$ phân hình trên $U$ và không đồng nhất bằng $0$ gần $a \in 
 Trong mỗi trường hợp, $f(z) = (z - a)^k g(z)$ trên một đĩa quanh $a$, với $k \in \mathbb{Z}$ và $g$ chỉnh hình, không có không điểm trên đĩa. Với một không điểm cấp $m$, đây là @prop:cif-factor với $k = m$. Với một cực điểm cấp $m$, đây là @thm:laur-pole-order với $k = -m$. Trong trường hợp thứ ba $k = 0$ và $g = f$. Theo @eq:argp-log-rules,
 $$ \frac{f'(z)}{f(z)} = \frac{k}{z - a} + \frac{g'(z)}{g(z)} , $$
 và $g'/g$ chỉnh hình trên đĩa. Vậy $\operatorname{Res}(f'/f, a) = k$ (@def:res-residue).
+:::
+
+::: lean prop:argp-log-derivative-residues
 :::
 
 ::: example ex:argp-log-derivative (Ba đạo hàm lôgarit)

@@ -39,7 +39,7 @@ def pairing(a, b):
     for z, (m, n) in enumerate(walk):
         a.point((m, n), r=1.4)
         a.label((m, n), str(z), pos="below left" if m == 1 and n in (1, 2) else "above right", size="footnotesize",
-                gap=1.2)
+                gap=1.2, halo=True)
     b.view(-0.2, 3.6, -0.15, 2.6)
     b.text((0.0, 2.45), "UnpairFst: $z$ in $R_1$, the point in $R_0, R_2$", pos="right", size="footnotesize",
            color="accent")

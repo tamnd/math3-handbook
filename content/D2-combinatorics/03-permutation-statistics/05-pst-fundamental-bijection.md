@@ -10,6 +10,9 @@ The statistics so far read the one-line word of $w$. An excedance compares $w_i$
 An **excedance** of $w \in S_n$ is a place $i$ with $w_i > i$. We write $\operatorname{exc}(w)$ for the number of excedances of $w$. A place $i$ with $w_i < i$ is a [deficiency]{.idx}.
 :::
 
+::: lean def:pst-excedance
+:::
+
 In the cycles of $w$, an excedance is a step $i \to w(i)$ that goes up, and a deficiency a step that goes down. A cycle of length $\ell \ge 2$ has at least one step up and one step down, and a fixed point has neither. For $n = 3$, the identity has no excedance, $132$, $213$, $321$ and $312$ have one, and $231$ has two: $w_1 = 2 > 1$ and $w_2 = 3 > 2$. So $\operatorname{exc}$ has the distribution $1, 4, 1$ on $S_3$, the row $A(3, k)$ of @sec:pst-eulerian. Also, $i$ is a deficiency of $w$ exactly when $w_i$ is an excedance of $w^{-1}$, since $w^{-1}(w_i) = i > w_i$. So the number of deficiencies of $w$ is $\operatorname{exc}(w^{-1})$.
 
 ## The fundamental bijection

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.88pt" height="128.11pt" viewBox="0 0 282.88 128.11">
 <!-- figure s12-mov-flip-diagonal from figs/S12/s12-mov-flip-diagonal.py, function mov_flip_diagonal; fig:mov-flip-diagonal -->
-<metadata id="m3-figure">{"name": "s12-mov-flip-diagonal", "source": "figs/S12/s12-mov-flip-diagonal.py", "function": "mov_flip_diagonal", "labels": ["fig:mov-flip-diagonal"], "sha256": "3b7616874025e056c28fa237ec537141f3b5102fa8e45c41774c8d89d35c1460", "alt": "Two coordinate planes with the dashed line y = x. In the first the point P(4, 1) and its image P prime(1, 4), joined by a segment at a right angle to the line, and Q(5, 3) with its image Q prime(3, 5). In the second a wrong image W(-2, 1) found by going straight across to the left."}</metadata>
+<metadata id="m3-figure">{"name": "s12-mov-flip-diagonal", "source": "figs/S12/s12-mov-flip-diagonal.py", "function": "mov_flip_diagonal", "labels": ["fig:mov-flip-diagonal"], "sha256": "6c509ca2831f10fae53df8a1878ce832aff4a0e1396d74aff1c51565e9a61596", "alt": "Two coordinate planes with the dashed line y = x. In the first the point P(4, 1) and its image P prime(1, 4), joined by a segment at a right angle to the line, and Q(5, 3) with its image Q prime(3, 5). In the second a wrong image W(-2, 1) found by going straight across to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

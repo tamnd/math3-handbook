@@ -1,7 +1,7 @@
 ---
 title: Cấp của một hàm nguyên
 source: content/N5-complex-analysis/11-entire/06-ent-order.md
-source_hash: "6c4fc86d"
+source_hash: "302b7a01"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Theo @prop:cif-polynomial-growth, một hàm nguyên với $|f(z)| \le C |z|^d$ 
 Một hàm nguyên $f$ có **cấp hữu hạn** khi có một $\lambda \ge 0$ với
 $$ M(r) \le e^{r^{\lambda}} \qquad \text{với mọi giá trị lớn của } r . $$
 Cận dưới đúng $\rho$ của mọi $\lambda$ như vậy là **cấp của hàm nguyên** $f$. Nếu không có $\lambda$ nào, $f$ có cấp $\rho = \infty$.
+:::
+
+::: lean def:ent-order
 :::
 
 Với $f$ khác hằng, $M(r) \to \infty$ theo [[liouville-theorem|định lý Liouville]], và cấp là
@@ -49,6 +52,9 @@ Công thức Jensen chặn các không điểm của một hàm có cấp hữu 
 
 ::: definition def:ent-exponent-convergence (Số mũ hội tụ)
 Cho $a_1, a_2, \dots$ là các số phức khác không với $|a_n| \to \infty$. **Số mũ hội tụ** $\lambda$ của dãy là cận dưới đúng của các số $s > 0$ với $\sum_n |a_n|^{-s} < \infty$. Nó bằng $\infty$ khi không có $s$ nào như vậy, và bằng $0$ khi dãy hữu hạn.
+:::
+
+::: lean def:ent-exponent-convergence
 :::
 
 Số mũ hội tụ của các không điểm của $\sin z$, các điểm $k\pi$ với $k \ne 0$, là $1$. Các không điểm $((k + \frac{1}{2})\pi)^2$ của $\cos \sqrt{z}$ có số mũ $\frac{1}{2}$, vì $\sum k^{-2s}$ hội tụ đúng khi $s > \frac{1}{2}$. Các số $\log n$ có số mũ $\infty$.

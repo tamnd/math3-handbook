@@ -27,6 +27,9 @@ Choose the vectors one at a time. The vector $\mathbf{v}_1$ can be any nonzero v
 A square matrix is invertible exactly when its columns form a basis, so the invertible matrices match the ordered bases, column by column. For the last form of @eq:qan-gl-order write $p^n - p^i = p^i (p - 1) [n - i]_p$ and multiply over $i$: the powers $p^i$ give $p^{0 + 1 + \dots + (n - 1)}$, and the factors $[n - i]_p$ give $[n]_p!$.
 :::
 
+::: lean thm:qan-gl-order
+:::
+
 For $n = 2$ the theorem gives $(p^2 - 1)(p^2 - p)$ invertible matrices, which is $6$ for $p = 2$ and $48$ for $p = 3$. The set of invertible $n \times n$ matrices over a field $F$, with the product of matrices, is the [general linear group]{.idx} $\mathrm{GL}_n(F)$ of A3.
 
 ## Counting subspaces

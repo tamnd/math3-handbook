@@ -48,7 +48,7 @@ year: 1
 prereqs: [F1]
 pages: 450
 msc: [05A, 05C, 68R]
-status: planned
+status: released
 ```
 
 **Why read it.** Most objects that a computer handles are finite: lists, networks, schedules, codes. This volume teaches you to count them, to solve the recurrences they give, to prove the first theorems on graphs, trees, matchings and colourings, to compute with finite probability, and to say how long an algorithm on them takes. Every later volume of this shelf and of shelf P uses these tools.
@@ -72,7 +72,7 @@ year: 2
 prereqs: [D1, A1]
 pages: 400
 msc: [05A, 06A]
-status: planned
+status: released
 ```
 
 **Why read it.** D1 taught you to count with bijections, recurrences and simple generating functions. This volume turns those tools into a method: a counting problem becomes an equation for a power series, and you solve the equation, invert it or read its singularities. After it you can count trees, partitions, permutations by their statistics, paths that do not cross and necklaces up to symmetry, and estimate how fast such counts grow.
@@ -96,7 +96,7 @@ year: 2
 prereqs: [D1, A1]
 pages: 400
 msc: [05C]
-status: planned
+status: released
 ```
 
 **Why read it.** D1 gave you graphs, trees, Hall's theorem, the five colour theorem and Euler's formula. This volume proves the theorems that D1 only states (Tutte, Brooks, the matrix-tree theorem), goes on to connectivity, edge and list colouring, extremal graphs and planarity, and shows how the eigenvalues of a matrix from A1 tell you facts about a graph.
@@ -120,7 +120,7 @@ year: 3
 prereqs: [D3, P3]
 pages: 400
 msc: [05D, 05C, 60C]
-status: planned
+status: writing
 ```
 
 **Why read it.** To show that a graph with some property exists, you often cannot build it, but you can choose a graph at random and prove that the property holds with positive probability. This volume teaches that method and its tools (moments, the local lemma, concentration), and it ends with a theorem from 2022 whose proof you can read in full.
@@ -144,7 +144,7 @@ year: 4
 prereqs: [D2, A5]
 pages: 350
 msc: [94B, 05B]
-status: planned
+status: writing
 ```
 
 **Why read it.** Every phone call, disk and QR code corrects errors with the codes of this volume. You learn how to build codes from finite fields and polynomials, how far they can be pushed (the bounds), and how to decode them fast, up to list decoding beyond half the minimum distance.
@@ -168,7 +168,7 @@ year: 1
 prereqs: [D1]
 pages: 350
 msc: [05A, 05C, 91A]
-status: planned
+status: released
 ```
 
 **Why read it.** Olympiad problems in combinatorics have no formula to look up: each needs an idea. This volume teaches the ideas that solve most of them (invariants, extremal choices, double counting, colourings, games) through about 400 problems from national olympiads and the IMO, with full solutions, so that you learn to find a proof and not only to read one. A strong school student who has read F1 and D1 can read it.
@@ -192,7 +192,7 @@ year: 2
 prereqs: [P1]
 pages: 450
 msc: [68W, 68Q, 05C]
-status: planned
+status: released
 ```
 
 **Why read it.** An algorithm is a proof that a problem can be solved, together with a bound on the cost. D1 gave you merge sort, Dijkstra, Kruskal and the O-notation; this volume teaches you to design algorithms yourself (divide and conquer, greedy, dynamic programming, flows), to prove them correct and fast with amortized and probabilistic analysis, and to recognise the problems that are probably not solvable fast at all.

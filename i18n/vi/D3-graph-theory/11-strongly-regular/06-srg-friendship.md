@@ -1,7 +1,7 @@
 ---
 title: "Định lý tình bạn"
 source: content/D3-graph-theory/11-strongly-regular/06-srg-friendship.md
-source_hash: "96d3c022"
+source_hash: "3294ddd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bây giờ ta trở lại bữa tiệc ở phần mở đầu. Một đồ thị
 
 ::: definition def:srg-windmill (Đồ thị cối xay gió)
 Với $m \ge 1$, **đồ thị cối xay gió** với $m$ cánh gồm $m$ tam giác có một đỉnh chung, là tâm của nó, và không có đỉnh chung nào khác. Nó có $2m + 1$ đỉnh.
+:::
+
+::: lean def:srg-windmill
 :::
 
 Mọi cối xay gió đều là một đồ thị tình bạn (@fig:srg-windmill). Hai đỉnh của cùng một cánh có đỉnh thứ ba của cánh làm đỉnh kề chung. Hai đỉnh của hai cánh khác nhau có tâm làm đỉnh kề chung. Tâm và một đỉnh khác $x$ có đỉnh còn lại của cánh chứa $x$.

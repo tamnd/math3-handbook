@@ -1,7 +1,7 @@
 ---
 title: Điểm vô cùng
 source: content/N5-complex-analysis/05-laurent/06-laur-infinity.md
-source_hash: "7fb9d02a"
+source_hash: "717e20c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Chương 1 đã thêm điểm $\infty$ vào mặt phẳng và tạo ra [[riemann
 
 ::: definition def:laur-infinity (Điểm bất thường tại vô cùng)
 Cho $f$ chỉnh hình trên $\{ |z| > R \}$ với một $R \ge 0$ nào đó. Khi đó $f$ có một điểm bất thường cô lập tại $\infty$. Đặt $g(w) = f(1/w)$ với $0 < |w| < 1/R$. Điểm bất thường của $f$ tại $\infty$ là bỏ được, là một cực điểm cấp $m$ hay là cốt yếu khi điểm bất thường của $g$ tại $0$ là như vậy.
+:::
+
+::: lean def:laur-infinity
 :::
 
 Nếu $f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$ là chuỗi Laurent trên $|z| > R$, thì $g(w) = \sum_n c_n w^{-n}$, và phần chính của $g$ tại $0$ đến từ các số hạng với $n \ge 1$. Vậy vai trò của hai phần đổi chỗ cho nhau. Phần chính của $f$ tại $\infty$ là $\sum_{n \ge 1} c_n z^n$, phần có các lũy thừa dương. Điểm $\infty$ là bỏ được khi $c_n = 0$ với mọi $n \ge 1$, điều mà theo @thm:laur-riemann-removable xảy ra khi và chỉ khi $f$ bị chặn khi $|z|$ lớn. Khi đó $f(z) \to c_0$ khi $z \to \infty$, và ta đặt $f(\infty) = c_0$.

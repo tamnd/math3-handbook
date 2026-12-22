@@ -4139,6 +4139,110 @@
     vi: kiểm định chéo lồng nhau
   home: C5/06-model-selection/06-msel-pitfalls
   prerequisites: [k-fold-cross-validation]
+- id: galilean-group
+  term:
+    en: Galilean group
+    vi: nhóm Galileo
+  home: C8/01-newton-two-body/01-nwtn-opening
+  prerequisites: [affine-map, orthogonal-group, group]
+- id: inertial-frame
+  term:
+    en: inertial frame
+    vi: hệ quy chiếu quán tính
+  forms:
+    en: [inertial frames]
+  home: C8/01-newton-two-body/01-nwtn-opening
+  prerequisites: [galilean-group]
+- id: newtons-equations
+  term:
+    en: Newton's equations
+    vi: phương trình Newton
+  home: C8/01-newton-two-body/01-nwtn-opening
+  prerequisites: [initial-value-problem, inertial-frame]
+- id: linear-momentum
+  term:
+    en: linear momentum
+    vi: động lượng
+  home: C8/01-newton-two-body/02-nwtn-energy
+  prerequisites: [newtons-equations, centre-of-mass]
+- id: kinetic-energy
+  term:
+    en: kinetic energy
+    vi: động năng
+  home: C8/01-newton-two-body/02-nwtn-energy
+  prerequisites: [newtons-equations]
+- id: total-energy
+  term:
+    en: total energy
+    vi: năng lượng toàn phần
+  forms:
+    en: [mechanical energy]
+    vi: [cơ năng]
+  home: C8/01-newton-two-body/02-nwtn-energy
+  prerequisites: [kinetic-energy, conservative-field, first-integral]
+- id: angular-momentum
+  term:
+    en: angular momentum
+    vi: mômen động lượng
+  home: C8/01-newton-two-body/04-nwtn-central
+  prerequisites: [cross-product, newtons-equations]
+- id: central-force
+  term:
+    en: central force
+    vi: lực xuyên tâm
+  home: C8/01-newton-two-body/04-nwtn-central
+  prerequisites: [newtons-equations, conservative-field]
+- id: effective-potential
+  term:
+    en: effective potential
+    vi: thế năng hiệu dụng
+  home: C8/01-newton-two-body/04-nwtn-central
+  prerequisites: [central-force, angular-momentum, conservative-system]
+- id: two-body-problem
+  term:
+    en: two-body problem
+    vi: bài toán hai vật
+  home: C8/01-newton-two-body/05-nwtn-two-body
+  prerequisites: [newtons-equations, centre-of-mass]
+- id: reduced-mass
+  term:
+    en: reduced mass
+    vi: khối lượng rút gọn
+  home: C8/01-newton-two-body/05-nwtn-two-body
+  prerequisites: [two-body-problem]
+- id: kepler-problem
+  term:
+    en: Kepler problem
+    vi: bài toán Kepler
+  home: C8/01-newton-two-body/06-nwtn-kepler
+  prerequisites: [central-force, two-body-problem]
+- id: kepler-laws
+  term:
+    en: Kepler's laws
+    vi: các định luật Kepler
+  home: C8/01-newton-two-body/06-nwtn-kepler
+  prerequisites: [kepler-problem, conic-section, eccentricity]
+- id: runge-lenz-vector
+  term:
+    en: Runge-Lenz vector
+    vi: vectơ Runge-Lenz
+  forms:
+    en: [Laplace-Runge-Lenz vector, eccentricity vector]
+    vi: [vectơ Laplace-Runge-Lenz, vectơ tâm sai]
+  home: C8/01-newton-two-body/07-nwtn-runge-lenz
+  prerequisites: [kepler-problem, angular-momentum, first-integral]
+- id: bertrand-theorem
+  term:
+    en: Bertrand's theorem
+    vi: định lý Bertrand
+  home: C8/01-newton-two-body/07-nwtn-runge-lenz
+  prerequisites: [central-force, effective-potential]
+- id: kepler-equation
+  term:
+    en: Kepler's equation
+    vi: phương trình Kepler
+  home: C8/01-newton-two-body/08-nwtn-kepler-equation
+  prerequisites: [kepler-problem, newton-method]
 - id: holonomic-constraint
   term:
     en: holonomic constraint

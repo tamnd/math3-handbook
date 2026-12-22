@@ -10,6 +10,9 @@ A graph that contains a nonplanar graph is nonplanar. "Contains" can mean three 
 A **subdivision** of a graph $H$ replaces each edge $uv$ of $H$ by a path from $u$ to $v$. The inner vertices of the paths are new, and different paths have no inner vertex in common. The vertices of $H$ are the [branch vertices]{.idx} of the subdivision. A graph $H$ is a **topological minor** of $G$ if $G$ has a subgraph that is a subdivision of $H$.
 :::
 
+::: lean def:kur-subdivision
+:::
+
 A path of length 1 is allowed, so $H$ is a subdivision of itself. A drawing of a subdivision of $H$ is a drawing of $H$, if we read each path as one arc. So a graph with a nonplanar topological minor is not planar. A [Kuratowski subgraph]{.idx} of $G$ is a subgraph that is a subdivision of $K_5$ or of $K_{3,3}$. @fig:kur-subdivision shows one in the Petersen graph.
 
 ::: figure fig:kur-subdivision {fig=d3-kur-subdivision width=0.42}
@@ -22,6 +25,9 @@ A subdivision of $H$ has the degrees of $H$ at the branch vertices and degree 2 
 
 ::: definition def:kur-minor (Minor)
 A graph $H$ is a **minor** of $G$ if $G$ has disjoint sets $V_h$ of vertices, one for each vertex $h$ of $H$, with two properties. Each $G[V_h]$ is connected, and for each edge $hk$ of $H$ some edge of $G$ joins $V_h$ to $V_k$. The sets $V_h$ are the [branch sets]{.idx}.
+:::
+
+::: lean def:kur-minor
 :::
 
 Contract all edges inside each branch set, delete the other vertices, and delete the edges that $H$ does not need. The result is $H$. Conversely, a sequence of deletions and contractions (@def:kcon-contraction) gives a minor, whose branch sets are the sets of vertices that merged. A minor of a minor is a minor: take the union of the branch sets.

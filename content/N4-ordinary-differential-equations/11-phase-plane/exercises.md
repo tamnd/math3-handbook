@@ -87,7 +87,7 @@ Draw the portrait of a planar system of your choice, with its nullclines and its
 :::
 
 ::: exercise exr:phpl-lean {level=2 lean=true}
-Prove in Lean, with `HasDerivAt` and `ring`, that the energy $H(x, y) = \frac12 y^2 - \cos x$ of the pendulum has the derivative $0$ along each solution of $x' = y$, $y' = -\sin x$, and deduce that it is constant along each solution defined on $\mathbb{R}$.
+Prove in Lean, with `HasDerivAt` and `ring`, that the energy $H(x, y) = \frac12 y^2 - \cos x$ of the pendulum has the derivative $0$ along each solution of $x' = y$, $y' = -\sin x$. Deduce that it is constant along each solution defined on $\mathbb{R}$.
 :::
 
 ::: lean exr:phpl-lean
@@ -133,7 +133,7 @@ This exercise proves @lem:phpl-hopf by the method of Hopf [@hopf1935]. Let $\gam
 $$ F(s, t) = \frac{\gamma(t) - \gamma(s)}{\lVert \gamma(t) - \gamma(s) \rVert} \ \text{for} \ s < t , \ (s, t) \ne (0, 1) , \qquad F(s, s) = \frac{\gamma'(s)}{\lVert \gamma'(s) \rVert} , \qquad F(0, 1) = -\frac{\gamma'(0)}{\lVert \gamma'(0) \rVert} . $$
 
 1. Show that $F \colon T \to S^1$ is continuous.
-2. Show that the winding number of $\gamma'$ is the change of a continuous angle of $F$ along the diagonal from $(0, 0)$ to $(1, 1)$, divided by $2\pi$, and that it equals the change along the two sides from $(0, 0)$ to $(0, 1)$ and from $(0, 1)$ to $(1, 1)$.
+2. Show that the winding number of $\gamma'$ is the change of a continuous angle of $F$ along the diagonal from $(0, 0)$ to $(1, 1)$, divided by $2\pi$. Show that it equals the change along the two sides from $(0, 0)$ to $(0, 1)$ and from $(0, 1)$ to $(1, 1)$.
 3. Show that on the first side $F$ lies in the closed upper half plane and runs from $(1, 0)$ to $(-1, 0)$, and on the second side in the closed lower half plane from $(-1, 0)$ to $(1, 0)$. Conclude that the winding number is $1$.
 4. How does the clockwise case follow?
 :::

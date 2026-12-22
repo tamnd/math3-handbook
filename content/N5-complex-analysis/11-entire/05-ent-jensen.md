@@ -21,6 +21,9 @@ $$ \log |g(0)| = \frac{1}{2\pi} \int_0^{2\pi} \log |g(re^{it})| \, dt = \frac{1}
 since $|\beta_{a_k}| = 1$ on the circle. At the centre, $|\beta_{a_k}(0)| = |a_k|/r$, so $\log |g(0)| = \log |f(0)| + \sum_k \log \frac{r}{|a_k|}$.
 :::
 
+::: lean thm:ent-jensen
+:::
+
 **Jensen's formula** @eq:ent-jensen also holds when $f$ has zeros on the circle, where the integral is improper but converges (@exr:ent-jensen-proof). For $f$ without zeros in the disc it is the mean value property of the harmonic function $\log |f|$. Each zero adds the positive term $\log(r/|a_k|)$ to the left side.
 
 For a polynomial the formula reduces to one fact: the mean of $\log |z - a|$ over the circle $|z| = r$ is $\log \max(r, |a|)$. @fig:ent-jensen shows an example with two zeros inside the unit circle and one outside.

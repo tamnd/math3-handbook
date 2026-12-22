@@ -1,7 +1,7 @@
 ---
 title: Phép thế
 source: content/F7-type-theory/01-untyped-lambda/03-ulc-substitution.md
-source_hash: "49d4963c"
+source_hash: "a50aa24e"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ $$ M[x := N][y := L] = M[y := L][x := N[y := L]]. $$ {#eq:ulc-substitution-lemma
 ::: proof
 Hai sự kiện đến trước, mỗi sự kiện bằng quy nạp theo kích thước của $M$. Nếu $x \notin \operatorname{FV}(M)$, thì $M[x := N] = M$. Và nếu $M =_\alpha M'$, thì $M[x := N] =_\alpha M'[x := N]$, nên phép thế được định nghĩa tốt trên các hạng thức sai khác α (@exr:ulc-substitution-alpha).
 
-Theo sự kiện thứ hai, cả hai vế chỉ thay đổi sai khác α khi $M$ được thay bằng một hạng thức tương đương α, nên theo quy ước của @sec:ulc-terms ta có thể lấy các biến ràng buộc của $M$ khác $x$ và $y$ và không tự do trong $N$ hay $L$. Với một biến ràng buộc $z$ như vậy, với $u$ bằng $x$ hoặc $y$, và với mỗi hạng thức $Q$ mà $z$ không tự do trong đó,
+Theo sự kiện thứ hai, cả hai vế chỉ thay đổi sai khác α khi $M$ được thay bằng một hạng thức tương đương α. Vậy theo quy ước của @sec:ulc-terms, ta có thể lấy các biến ràng buộc của $M$ khác $x$ và $y$ và không tự do trong $N$ hay $L$. Với một biến ràng buộc $z$ như vậy, với $u$ bằng $x$ hoặc $y$, và với mỗi hạng thức $Q$ mà $z$ không tự do trong đó,
 $$ (\lambda z.P)[u := Q] = \lambda z.(P[u := Q]), $$ {#eq:ulc-under-lambda}
 theo điều kiện 4 của @def:ulc-substitution nếu $u \in \operatorname{FV}(P)$, và theo điều kiện 3 và sự kiện thứ nhất nếu $u \notin \operatorname{FV}(P)$. Vậy không cần điều kiện 5 tại một $\lambda$ của $M$.
 

@@ -12,6 +12,9 @@ A plane tree has an order on the children of each node. Its [preorder]{.idx} lis
 The **Łukasiewicz word** of a plane tree is the sequence of the numbers of children of its nodes, in preorder. The word of a sequence of plane trees, a [plane forest]{.idx}, is the concatenation of the words of its trees.
 :::
 
+::: lean def:lgi-lukasiewicz-word
+:::
+
 A tree with $n$ nodes has $n - 1$ edges, and each edge joins a node to its parent. So the letters of its word have the sum $n - 1$. @fig:lgi-lukasiewicz shows a tree with nine nodes and the word $3\,0\,2\,0\,1\,0\,1\,1\,0$. Read the word from the left, and keep the number $p_j$ of subtrees that are still to be read after $j$ letters. At the start $p_0 = 1$, the whole tree. A letter $c$ reads one node and opens its $c$ subtrees, so $p_j = p_{j-1} + c_j - 1$.
 
 ::: figure fig:lgi-lukasiewicz {fig=d2-lgi-lukasiewicz width=1.0}
@@ -76,6 +79,9 @@ An [m-ary tree]{.idx}, for $m \ge 1$, is a plane tree in which each node has 0 o
 ::: definition def:lgi-fuss-catalan (Fuss-Catalan numbers)
 For $m \ge 1$ and $n \ge 0$, the **Fuss-Catalan number** is
 $$ C^{(m)}_n = \frac{1}{(m - 1) n + 1} \binom{mn}{n} . $$
+:::
+
+::: lean def:lgi-fuss-catalan
 :::
 
 For $m = 2$ these are the Catalan numbers $C_n$, and for $m = 3$ they are $1, 1, 3, 12, 55, 273, \dots$.

@@ -10,6 +10,9 @@ $$ \sin z = \sum_{k=0}^{\infty} \frac{(-1)^k z^{2k+1}}{(2k + 1)!} , \qquad \cos 
 The complex hyperbolic sine and cosine are $\sinh z = (e^z - e^{-z})/2$ and $\cosh z = (e^z + e^{-z})/2$.
 :::
 
+::: lean def:cps-sin-cos
+:::
+
 The series in @eq:cps-sin-cos are the parts of the series of $e^{iz}$ of odd and of even degree, as in the proof of @prop:cps-euler-formula, but now with a complex $z$. So
 $$ e^{iz} = \cos z + i \sin z , \qquad \cos z = \frac{e^{iz} + e^{-iz}}{2} , \qquad \sin z = \frac{e^{iz} - e^{-iz}}{2i} $$ {#eq:cps-sin-cos-exp}
 for all complex $z$. The cosine is even and the sine is odd. Term by term differentiation gives $\sin' = \cos$ and $\cos' = -\sin$, so both functions are holomorphic on $\mathbb{C}$. The formulas @eq:cps-sin-cos-exp also show that $\cos(iz) = \cosh z$ and $\sin(iz) = i \sinh z$.
@@ -44,6 +47,9 @@ The zeros of $\sin z$ in $\mathbb{C}$ are the numbers $k\pi$, and the zeros of $
 
 ::: proof
 By @eq:cps-sin-modulus, $\sin(x + iy) = 0$ means $\sin^2 x + \sinh^2 y = 0$. Both terms are $\ge 0$, so $\sinh y = 0$ and $\sin x = 0$. The first gives $y = 0$, and the second gives $x = k\pi$ by @prop:elem-periodic. The cosine has $\cos z = \sin(\pi/2 - z)$ by @eq:cps-addition, so its zeros are the numbers $\pi/2 - k\pi$.
+:::
+
+::: lean prop:cps-trig-zeros
 :::
 
 ## The tangent and the hyperbolic functions

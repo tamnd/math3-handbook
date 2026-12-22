@@ -1,7 +1,7 @@
 ---
 title: Cây có hướng về gốc và chu trình Euler
 source: content/D3-graph-theory/10-graphs-and-matrices/03-gmx-best.md
-source_hash: "7fa50235"
+source_hash: "31550639"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong mục này một đồ thị có hướng $D$ có thể có khuyên và nh
 
 ::: definition def:gmx-arborescence (Cây có hướng về gốc)
 Cho $r$ là một đỉnh của một đồ thị có hướng $D$. Một **cây có hướng về gốc** $r$ của $D$ là một tập $T$ các cung của $D$ không chứa chu trình có hướng. Mỗi đỉnh $v \ne r$ là đuôi của đúng một cung của $T$, và $r$ không là đuôi của cung nào. Ta viết $\tau_r(D)$ cho số các tập như vậy.
+:::
+
+::: lean def:gmx-arborescence
 :::
 
 Từ mỗi đỉnh $v \ne r$, các cung của $T$ cho một đường đi có hướng không lặp đỉnh, nên nó kết thúc tại $r$. Vậy $T$ là một cây khung của đồ thị nền, với mỗi cung hướng về $r$. Một khuyên là một chu trình có hướng, nên nó không bao giờ nằm trong $T$.

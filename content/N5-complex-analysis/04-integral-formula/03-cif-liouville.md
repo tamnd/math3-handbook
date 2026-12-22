@@ -15,6 +15,9 @@ $$ |f^{(n)}(a)| \le \frac{n! \, M_r}{r^n} , \qquad |a_n| \le \frac{M_r}{r^n} . $
 On the circle, $|f(\zeta)/(\zeta - a)^{n + 1}| \le M_r / r^{n + 1}$, and the circle has the length $2\pi r$. The length estimate @eq:cint-estimate applied to @eq:cif-coefficients gives $|a_n| \le \frac{1}{2\pi} \cdot 2\pi r \cdot M_r / r^{n + 1} = M_r / r^n$. Multiply by $n!$.
 :::
 
+::: lean thm:cif-estimates
+:::
+
 These bounds are **Cauchy's estimates**. They say that the Taylor coefficients of a function that is bounded by $M$ on a disc of radius $r$ fall at least as fast as $M r^{-n}$. A real function can be small on an interval and still have huge derivatives: $\varepsilon \sin(x/\varepsilon^2)$ is at most $\varepsilon$ in size, but its derivative at $0$ is $1/\varepsilon$. For holomorphic functions this cannot happen.
 
 ::: example ex:cif-estimates (Estimates for $e^z$)
@@ -35,6 +38,9 @@ A bounded entire function is constant.
 
 ::: proof
 Let $|f(z)| \le M$ for all $z$. For each $a$ and each $R > 0$, @eq:cif-estimates with $n = 1$ gives $|f'(a)| \le M/R$. Let $R \to \infty$: then $f'(a) = 0$. So $f' = 0$ on $\mathbb{C}$, and $f$ is constant by @thm:hol-zero-derivative.
+:::
+
+::: lean thm:cif-liouville
 :::
 
 This is **Liouville's theorem**. It fails for real functions: $\sin x$ and $1/(1 + x^2)$ are bounded on $\mathbb{R}$ and have derivatives of all orders. In the complex plane $|\sin(iy)| = \sinh |y|$ is unbounded, and $1/(1 + z^2)$ is not entire. A bounded nonconstant function on $\mathbb{R}$ cannot have a holomorphic extension to all of $\mathbb{C}$.
@@ -63,6 +69,9 @@ $$ |p(z)| \ge |c_n| |z|^n - \big( |c_{n-1}| + \dots + |c_0| \big) |z|^{n-1} = |z
 with $S = |c_{n-1}| + \dots + |c_0|$. So $|p(z)| \ge |c_n| |z|^n / 2$ when $|z| \ge R = \max(1, 2S/|c_n|)$, and there $|f(z)| \le 2/|c_n|$. On the compact disc $\bar D(0, R)$ the continuous function $f$ is bounded as well (@thm:mcont-extreme-value). So $f$ is a bounded entire function, and it is constant by @thm:cif-liouville. Then $p$ is constant, which contradicts $n \ge 1$ and $c_n \neq 0$.
 
 For the factorization, let $z_1$ be a root. Division by $z - z_1$ gives $p(z) = (z - z_1) q(z)$ with $q$ of degree $n - 1$ and the same leading coefficient. Induction on $n$ finishes the proof.
+:::
+
+::: lean thm:cif-fta
 :::
 
 The proof shows the size of $p$ at infinity and nothing about where the roots are. Chapter 7 counts the roots inside a curve with the argument principle and finds them with Rouché's theorem.

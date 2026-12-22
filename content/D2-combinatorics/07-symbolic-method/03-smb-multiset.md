@@ -30,6 +30,9 @@ Let $A$ and $B$ be formal power series with the constant term 0.
 Let $\mathcal{B}$ be a class with $b_0 = 0$. The **multiset construction** $\operatorname{MSET}(\mathcal{B})$ is the class of the finite multisets of objects of $\mathcal{B}$. Such a multiset is a choice of a multiplicity $m_\beta \ge 0$ for each $\beta \in \mathcal{B}$, with only finitely many $m_\beta \ne 0$, and its size is $\sum_\beta m_\beta \lvert \beta \rvert$.
 :::
 
+::: lean def:smb-multiset
+:::
+
 A multiset is a [[multiset-selection|multiset]] in the sense of D1, a collection in which an object may repeat and the order does not count. @fig:smb-multiset shows a multiset of trees.
 
 ::: figure fig:smb-multiset {fig=d2-smb-multiset width=0.85}
@@ -96,11 +99,17 @@ return eulerTransform(c) // n a_n = c_1 a_{n-1} + ... + c_n a_0
 Let $\mathcal{B}$ be a class with $b_0 = 0$. The **powerset construction** $\operatorname{PSET}(\mathcal{B})$ is the class of the finite subsets of $\mathcal{B}$, with the size of a subset the sum of the sizes of its elements.
 :::
 
+::: lean def:smb-powerset
+:::
+
 A subset is a multiset with each $m_\beta \in \{0, 1\}$. So the factor of $\beta$ is $1 + x^{\lvert \beta \rvert}$, and the same proof gives the next theorem, as @exr:smb-powerset-proof asks you to check.
 
 ::: theorem thm:smb-powerset (The powerset construction)
 Let $\mathcal{B}$ be a class with $b_0 = 0$. Then
 $$ \operatorname{PSET}(\mathcal{B})(x) = \prod_{n \ge 1} (1 + x^n)^{b_n} = \exp \Bigl( \sum_{k \ge 1} \frac{(-1)^{k-1}}{k} B(x^k) \Bigr) . $$ {#eq:smb-powerset}
+:::
+
+::: lean thm:smb-powerset
 :::
 
 For $\mathcal{B} = \mathcal{I}$ this is the series $\prod_n (1 + x^n)$ of the partitions into distinct parts, @eq:gf-distinct-product. With the dictionary, Euler's theorem that odd parts and distinct parts give the same count (@thm:odd-equals-distinct) says that $\operatorname{MSET}$ of the odd integers and $\operatorname{PSET}$ of all integers are isomorphic classes.

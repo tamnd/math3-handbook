@@ -1,7 +1,7 @@
 ---
 title: "Điều kiện nguyên"
 source: content/D3-graph-theory/11-strongly-regular/03-srg-integrality.md
-source_hash: "f26bea51"
+source_hash: "340025c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Giả sử $f = g$. Khi đó $2k + (n - 1)(a - c) = 0$, nên $a - c = -2k/(n - 1
 
 ::: definition def:srg-conference-graph (Đồ thị hội nghị)
 Một đồ thị chính quy mạnh với các tham số $(4c + 1, 2c, c - 1, c)$ với một $c \ge 1$ nào đó là một **đồ thị hội nghị**.
+:::
+
+::: lean def:srg-conference-graph
 :::
 
 Chu trình $C_5$ là đồ thị hội nghị với $c = 1$, và các trị riêng $\frac12(-1 \pm \sqrt5)$ của nó là số vô tỉ. @sec:srg-paley dựng một đồ thị hội nghị với mỗi số nguyên tố $p$ có $p \equiv 1 \pmod 4$. Mọi đồ thị khác trong bảng của @sec:srg-eigenvalues có trị riêng nguyên, đúng như định lý nói.

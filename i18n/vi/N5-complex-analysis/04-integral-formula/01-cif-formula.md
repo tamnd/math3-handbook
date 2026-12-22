@@ -1,7 +1,7 @@
 ---
 title: Công thức tích phân
 source: content/N5-complex-analysis/04-integral-formula/01-cif-formula.md
-source_hash: "2a6d0a03"
+source_hash: "1c2da256"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ g(\zeta) = \frac{f(\zeta) - f(z)}{\zeta - z} \quad (\zeta \neq z), \qquad g(z
 Hàm $g$ chỉnh hình trên $D(a, R) \setminus \{z\}$ theo @prop:hol-rules, và liên tục tại $z$ vì $f$ khả vi phức tại đó. Theo @thm:cint-cauchy-disc, áp dụng với một điểm ngoại lệ $p = z$, tích phân của $g$ theo $C(a, r)$ bằng $0$. Vậy
 $$ \oint_{C(a, r)} \frac{f(\zeta)}{\zeta - z} \, d\zeta = f(z) \oint_{C(a, r)} \frac{d\zeta}{\zeta - z} = 2\pi i \, n\big(C(a, r), z\big) f(z) . $$
 Chỉ số $n(C(a, r), z)$ là hằng trên đĩa $D(a, r)$, vì đĩa này liên thông và không gặp đường tròn (@thm:cint-index-integer). Tại tâm nó bằng $1$ theo @prop:cint-circle-powers. Vậy nó bằng $1$ tại $z$, và công thức được chứng minh.
+:::
+
+::: lean thm:cif-integral-formula
 :::
 
 Công thức @eq:cif-formula là **công thức tích phân Cauchy**. Đây là một phát biểu không có tương tự cho hàm thực. Một hàm khả vi trên một khoảng không được xác định bởi các giá trị của nó tại hai đầu mút, nhưng một hàm chỉnh hình trên một đĩa được xác định bởi các giá trị của nó trên đường tròn biên. Các trọng số mà công thức gán cho các giá trị trên đường tròn là các môđun $1/|\zeta - z|$ của @fig:cif-opening.
@@ -51,6 +54,9 @@ $$ f(a) = \frac{1}{2\pi} \int_0^{2\pi} f(a + re^{it}) \, dt . $$ {#eq:cif-mean-v
 
 ::: proof
 Đặt $z = a$ trong @eq:cif-formula và dùng $d\zeta = i(\zeta - a) \, dt$. Phần thực và phần ảo của một tích phân là tích phân của phần thực và phần ảo.
+:::
+
+::: lean prop:cif-mean-value
 :::
 
 Vậy giá trị tại tâm của một đường tròn là trung bình của các giá trị trên đường tròn. @fig:cif-mean-value vẽ mười hai giá trị của $e^z$ trên đường tròn đơn vị. Trung bình của chúng là một tổng hình thang cho @eq:cif-mean-value, và nó trùng với $e^0 = 1$ tới tám chữ số. @sec:cif-computing giải thích vì sao chỉ cần ít điểm như vậy mà được nhiều chữ số đến thế.

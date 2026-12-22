@@ -98,7 +98,7 @@ Use @lem:ggb-gluing.
 :::
 
 ::: exercise exr:ggb-bonnet1848 {level=4 source=bonnet1848}
-In his memoir of 1848 on the general theory of surfaces [@bonnet1848], Bonnet extends Gauss's theorem on geodesic triangles to a region bounded by any closed curve on a surface. He uses the geodesic curvature of the boundary, the curvature of the curve seen in the tangent plane, and he finds that its integral along the boundary plus the integral curvature of the region is $2\pi$ for a region of the type of a disc.
+In his memoir of 1848 on the general theory of surfaces [@bonnet1848], Bonnet extends Gauss's theorem on geodesic triangles to a region bounded by any closed curve on a surface. He uses the geodesic curvature of the boundary, the curvature of the curve seen in the tangent plane. He finds that its integral along the boundary plus the integral curvature of the region is $2\pi$ for a region of the type of a disc.
 
 1. Write Bonnet's statement in the notation of @thm:lgb-gauss-bonnet. What is the role of the corners in it?
 2. Deduce from it Gauss's theorem that the angles of a geodesic triangle add up to $\pi$ plus the integral curvature.
@@ -114,7 +114,7 @@ In the third part of his memoir on curves defined by differential equations [@po
 :::
 
 ::: exercise exr:ggb-hopf1927 {level=4 source=hopf1927}
-In "Vektorfelder in n-dimensionalen Mannigfaltigkeiten" [@hopf1927], Hopf proves that the sum of the indices of a vector field with isolated zeros on a closed manifold of any dimension is its Euler characteristic, a number defined by a cell decomposition in the same way as $V - E + F$.
+In "Vektorfelder in n-dimensionalen Mannigfaltigkeiten" [@hopf1927], Hopf proves that the sum of the indices of a vector field with isolated zeros on a closed manifold of any dimension is its Euler characteristic. This number is defined by a cell decomposition in the same way as $V - E + F$.
 
 1. On the sphere $x_1^2 + x_2^2 + x_3^2 + x_4^2 = 1$ in $\mathbb{R}^4$, show that $\mathbf{w}(\mathbf{x}) = (-x_2, x_1, -x_4, x_3)$ is tangent and has no zero. What does Hopf's theorem say about the Euler characteristic of this sphere?
 2. Find a field with no zero on the circle $x_1^2 + x_2^2 = 1$, and explain why the same idea fails on $S^2$.
