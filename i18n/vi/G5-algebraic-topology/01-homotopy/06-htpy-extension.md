@@ -60,7 +60,7 @@ Bước 4. Ta có $g q = F_1 \simeq F_0 = \mathrm{id}_X$ nhờ $F$. Tiếp theo,
 
 ## Đồ thị
 
-Một đồ thị hữu hạn là một không gian được tạo từ một tập hữu hạn các đỉnh và hữu hạn bản sao của $I$, các cạnh của nó, bằng cách dán mỗi đầu của mỗi cạnh vào một đỉnh. Một đồ thị con là một hợp của các đỉnh và các cạnh cùng các đầu của chúng. Một cây là một đồ thị liên thông trong đó không có hành trình đóng nào có độ dài dương dùng mỗi cạnh của nó một lần, và một cây cực đại của $G$ là một cây chứa mọi đỉnh của $G$. Chương 3 xét đồ thị một cách chi tiết; ở đây ta cần ba sự kiện.
+Một đồ thị hữu hạn là một không gian được tạo từ một tập hữu hạn các đỉnh và hữu hạn bản sao của $I$, các cạnh của nó, bằng cách dán mỗi đầu của mỗi cạnh vào một đỉnh. Một đồ thị con là một hợp của các đỉnh và các cạnh cùng các đầu của chúng. Một cây là một đồ thị liên thông trong đó không có hành trình đóng nào có độ dài dương dùng mỗi cạnh của nó một lần, và một cây tối đại của $G$ là một cây chứa mọi đỉnh của $G$. Chương 3 xét đồ thị một cách chi tiết; ở đây ta cần ba sự kiện.
 
 ::: lemma lem:htpy-graph-hep (Đồ thị và đồ thị con)
 Cho $G$ là một đồ thị hữu hạn và $T$ là một đồ thị con chứa mọi đỉnh của $G$. Khi đó $(G, T)$ có tính chất mở rộng đồng luân.
@@ -78,14 +78,14 @@ Một cây hữu hạn là co rút được.
 Quy nạp theo số cạnh. Một cây không có cạnh nào là một đỉnh, vì nó liên thông. Cho $T$ có một cạnh. Lấy một hành trình $v_0, v_1, \dots, v_k$ trong $T$ qua các cạnh phân biệt với $k$ lớn nhất có thể. Khi đó $v_k$ chỉ nằm trên một cạnh: một cạnh khác tại $v_k$ sẽ làm hành trình dài hơn, hoặc sẽ cho một hành trình đóng có độ dài dương qua các cạnh phân biệt. Cho $e$ là cạnh từ $u = v_{k-1}$ đến $v_k$, với $e(0) = u$, và cho $T'$ là $T$ bỏ đi $v_k$ và phần trong của $e$. Đồng luân $H(e(s), t) = e((1 - t) s)$, với $H$ cố định trên $T'$, là một phép co rút biến dạng của $T$ lên $T'$. Vậy $T \simeq T'$, và $T'$ là một cây có ít hơn một cạnh.
 :::
 
-Chứng minh cũng chỉ ra rằng một cây có $V$ đỉnh thì có $V - 1$ cạnh, vì mỗi bước bỏ đi một đỉnh và một cạnh. Một đồ thị hữu hạn liên thông có một cây cực đại: bắt đầu với một đỉnh, và thêm một cạnh từ cây đến một đỉnh mới chừng nào còn có một cạnh như vậy. Tính liên thông làm cho quá trình đi tới mọi đỉnh.
+Chứng minh cũng chỉ ra rằng một cây có $V$ đỉnh thì có $V - 1$ cạnh, vì mỗi bước bỏ đi một đỉnh và một cạnh. Một đồ thị hữu hạn liên thông có một cây tối đại: bắt đầu với một đỉnh, và thêm một cạnh từ cây đến một đỉnh mới chừng nào còn có một cạnh như vậy. Tính liên thông làm cho quá trình đi tới mọi đỉnh.
 
 ::: proposition prop:htpy-graph-wedge (Một đồ thị là một tổng nêm các đường tròn)
 Cho $G$ là một đồ thị hữu hạn liên thông có $V$ đỉnh và $E$ cạnh. Khi đó $G$ có kiểu đồng luân của một tổng nêm $E - V + 1$ đường tròn.
 :::
 
 ::: proof
-Cho $T$ là một cây cực đại của $G$. Theo @lem:htpy-graph-hep, @lem:htpy-tree và @thm:htpy-collapse, $G \simeq G/T$. Cây có $V - 1$ cạnh, nên $E - V + 1$ cạnh không thuộc $T$. Trong $G/T$ mọi đỉnh là một điểm, nên $G/T$ là $E - V + 1$ bản sao của $I$ với mọi đầu của chúng được dán vào một điểm. Mỗi bản sao trở thành một đường tròn (@prop:spq-circle), và các đường tròn chỉ gặp nhau tại điểm đó.
+Cho $T$ là một cây tối đại của $G$. Theo @lem:htpy-graph-hep, @lem:htpy-tree và @thm:htpy-collapse, $G \simeq G/T$. Cây có $V - 1$ cạnh, nên $E - V + 1$ cạnh không thuộc $T$. Trong $G/T$ mọi đỉnh là một điểm, nên $G/T$ là $E - V + 1$ bản sao của $I$ với mọi đầu của chúng được dán vào một điểm. Mỗi bản sao trở thành một đường tròn (@prop:spq-circle), và các đường tròn chỉ gặp nhau tại điểm đó.
 :::
 
 Trong đồ thị theta, cạnh $c$ là một đồ thị con chứa mọi đỉnh, và nó co rút được. Thương $\Theta / c$ là hình số tám, nên @lem:htpy-graph-hep và @thm:htpy-collapse chứng minh @prop:htpy-theta. Điều này cũng suy ra từ $V = 2$ và $E = 3$. Chữ B, vẽ với các đỉnh ở đỉnh trên, ở giữa và ở chân của nét dọc, có $V = 3$ và $E = 4$, và chữ A có $V = 5$ và $E = 5$, phù hợp với @ex:htpy-letters. Các cạnh của một tứ diện tạo thành một đồ thị với $V = 4$ và $E = 6$, nên nó có kiểu đồng luân của một tổng nêm ba đường tròn.

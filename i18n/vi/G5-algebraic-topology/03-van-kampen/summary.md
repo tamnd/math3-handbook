@@ -11,7 +11,7 @@ reviewed_by: ""
 - $\mathbb{Z}/2 \ast \mathbb{Z}/2$ là nhóm nhị diện vô hạn, và $\langle x, y \mid x^2 = y^3 \rangle$ có toàn cấu lên $\mathbb{Z}/2 \ast \mathbb{Z}/3$ và lên $S_3$ (@ex:svk-infinite-dihedral, @ex:svk-amalgam-23).
 - Lấy một phép phủ bởi các tập mở liên thông đường có các giao đôi một liên thông đường. Nhóm của các mảnh sinh ra nhóm của hợp, và khi các giao bộ ba liên thông đường thì các quan hệ duy nhất đến từ các giao (@thm:svk-van-kampen).
 - Nhóm của một tổng nêm là tích tự do của các nhóm, nên $\pi_1(S^1 \vee S^1) = F_2$ và $a b \neq b a$ (@prop:svk-wedge, @ex:svk-figure-eight).
-- Nhóm của một đồ thị liên thông là tự do trên các cạnh nằm ngoài một cây cực đại, có hạng $E - V + 1$ với một đồ thị hữu hạn (@lem:svk-maximal-tree, @thm:svk-graph-free, @cor:svk-graph-rank).
+- Nhóm của một đồ thị liên thông là tự do trên các cạnh nằm ngoài một cây tối đại, có hạng $E - V + 1$ với một đồ thị hữu hạn (@lem:svk-maximal-tree, @thm:svk-graph-free, @cor:svk-graph-rank).
 - Gắn một đĩa dọc theo một vòng giết lớp của vòng ấy, các ô chiều $3$ trở lên không thay đổi gì, và mọi nhóm là nhóm của một không gian chiều $2$ (@thm:svk-attach-cell, @prop:svk-higher-cells, @thm:svk-every-group).
 - Một đa giác có các đỉnh tạo thành một lớp có nhóm với các chữ cái là phần tử sinh và từ là quan hệ duy nhất (@lem:svk-polygon). Điều này cho nhóm của mặt xuyến, $\mathbb{R}P^2$, chai Klein và các mặt $M_g$ và $N_h$, và hình vuông $a b a b$ cần được xử lý cẩn thận (@prop:svk-surfaces).
 - Abel hóa của một nhóm cho bởi phép trình bày đến từ dạng Smith của ma trận số mũ, và nó phân biệt được các mặt (@lem:svk-abelianize, @alg:svk-abelianize, @cor:svk-abelianization-distinguishes).
@@ -28,7 +28,7 @@ reviewed_by: ""
 | $D_\infty$ | nhóm nhị diện vô hạn | @sec:svk-free-product |
 | $G_1 \ast_H G_2$ | tích tự do hỗn hợp của hai nhóm trên $H$ | @sec:svk-free-product |
 | $\Phi$ | đồng cấu từ tích tự do của các $\pi_1(U_\alpha)$ vào $\pi_1(X)$ | @sec:svk-theorem |
-| $\gamma_e$ | vòng của một đồ thị qua một cạnh $e$ nằm ngoài một cây cực đại | @sec:svk-graphs |
+| $\gamma_e$ | vòng của một đồ thị qua một cạnh $e$ nằm ngoài một cây tối đại | @sec:svk-graphs |
 | $\varphi_w$ | vòng của một từ $w$ trong một bó đường tròn | @sec:svk-cells |
 | $[a, b]$ | hoán tử $a b a^{-1} b^{-1}$ | @sec:svk-surfaces |
 | $M_g$ | mặt đóng định hướng được giống $g$, ứng với từ $[a_1, b_1] \cdots [a_g, b_g]$ | @sec:svk-surfaces |

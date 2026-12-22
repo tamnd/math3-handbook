@@ -115,7 +115,7 @@ Với các vòng $f$ và $g$ tại $x_0$, các quy tắc của một tác độn
 ::: example ex:covr-sheets-examples (Lá và nhóm con)
 Với ánh xạ lũy thừa $p_n(z) = z^n$ của @ex:covr-power, $p_n \circ \omega_1 = \omega_n$, nên $(p_n)_*$ ánh xạ phần tử sinh $[\omega_1]$ của $\pi_1(S^1) \cong \mathbb{Z}$ thành $[\omega_n] = n$ (@thm:fgrp-circle). Như thế $H = n \mathbb{Z}$, có chỉ số $n$, và $p_n$ có $n$ lá. Với đường thẳng trên đường tròn, $\mathbb{R}$ co rút được, nên $H = 0$, và thớ $\mathbb{Z}$ song ánh với $\pi_1(S^1)$. Song ánh này là bậc của @def:fgrp-loop-degree.
 
-Với cây trên hình số tám, $\Gamma$ là cây cực đại của chính nó, nên $\pi_1(\Gamma)$ tầm thường theo @thm:svk-graph-free, và $H$ cũng vậy. Tác động gửi đỉnh $1$ tới đỉnh $1 \cdot [w] = w$, nên @prop:covr-sheets cho song ánh giữa $F_2$ và các đỉnh.
+Với cây trên hình số tám, $\Gamma$ là cây tối đại của chính nó, nên $\pi_1(\Gamma)$ tầm thường theo @thm:svk-graph-free, và $H$ cũng vậy. Tác động gửi đỉnh $1$ tới đỉnh $1 \cdot [w] = w$, nên @prop:covr-sheets cho song ánh giữa $F_2$ và các đỉnh.
 :::
 
 Nhóm con $H$ phụ thuộc vào cách chọn $\tilde{x}_0$ trong thớ, nhưng chỉ sai khác một phép liên hợp.

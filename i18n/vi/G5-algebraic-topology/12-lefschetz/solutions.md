@@ -102,7 +102,7 @@ reviewed_by: ""
 
 ::: solution exr:lef-surface-maps
 1. Các nhóm hữu tỉ là $H_0 \cong \mathbb{Q}$, $H_1 \cong \mathbb{Q}^{2g}$ và $H_2 \cong \mathbb{Q}$, và $f_*$ là ánh xạ đồng nhất trên $H_0$, vì $M_g$ liên thông đường. Vậy $L(f) = 1 - \operatorname{tr} B + d$.
-2. Phép quay bảo toàn định hướng của $\mathbb{R}^3$ và gửi pháp tuyến ngoài của $M_g$ tại mỗi điểm tới pháp tuyến ngoài tại ảnh, nên nó bảo toàn định hướng của $M_g$ và $d = 1$. Với $B = -I$, ta có $\operatorname{tr} B = -2g$ và $L(f) = 2g + 2$. Đây là số điểm bất động, là các điểm của $M_g$ nằm trên đường thẳng. Gần mỗi điểm đó, $f$ quay mặt phẳng tiếp xúc một góc $\pi$, và mỗi điểm được đếm với chỉ số $1$.
+2. Phép quay bảo toàn định hướng của $\mathbb{R}^3$ và gửi pháp tuyến hướng ra ngoài của $M_g$ tại mỗi điểm tới pháp tuyến hướng ra ngoài tại ảnh, nên nó bảo toàn định hướng của $M_g$ và $d = 1$. Với $B = -I$, ta có $\operatorname{tr} B = -2g$ và $L(f) = 2g + 2$. Đây là số điểm bất động, là các điểm của $M_g$ nằm trên đường thẳng. Gần mỗi điểm đó, $f$ quay mặt phẳng tiếp xúc một góc $\pi$, và mỗi điểm được đếm với chỉ số $1$.
 3. Khi đó $L(f) = 2 - 2g \neq 0$, và @thm:lef-lefschetz áp dụng được, vì $M_g$ là một phức CW hữu hạn.
 :::
 

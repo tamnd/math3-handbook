@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:smf-rotations
-1. Ma trận đưa $\mathbf{e}_1 \mapsto \mathbf{e}_2 \mapsto \mathbf{e}_3 \mapsto \mathbf{e}_1$, nên nó giữ nguyên $(1, 1, 1)$. Vết của nó là $0 = 1 + 2\cos\theta$, nên $\theta = 2\pi/3$. Phần phản xứng $(A - A^{\mathsf T})/2$ là $\sin\theta \, K$ với $K$ là ma trận mũ của $\mathbf{n} = (1, 1, 1)/\sqrt{3}$. Vậy $A$ là phép quay một góc $2\pi/3$ quanh $(1, 1, 1)/\sqrt{3}$.
+1. Ma trận đưa $\mathbf{e}_1 \mapsto \mathbf{e}_2 \mapsto \mathbf{e}_3 \mapsto \mathbf{e}_1$, nên nó giữ nguyên $(1, 1, 1)$. Vết của nó là $0 = 1 + 2\cos\theta$, nên $\theta = 2\pi/3$. Phần phản đối xứng $(A - A^{\mathsf T})/2$ là $\sin\theta \, K$ với $K$ là ma trận mũ của $\mathbf{n} = (1, 1, 1)/\sqrt{3}$. Vậy $A$ là phép quay một góc $2\pi/3$ quanh $(1, 1, 1)/\sqrt{3}$.
 2. Nó là phép quay một góc $\pi$ quanh $\mathbf{e}_3$. Trong quả cầu, nó là cặp điểm đối nhau $\pm \pi \mathbf{e}_3$ của mặt cầu biên, mà thương dán lại với nhau. @alg:smf-axis-angle trả về $\pi \mathbf{e}_3$.
 3. Theo @eq:smf-cayley với $\theta = \pi/2$ và $\mathbf{n} = \mathbf{e}_1$, vectơ Cayley là $-\tan(\pi/4) \, \mathbf{e}_1 = (-1, 0, 0)$.
 :::

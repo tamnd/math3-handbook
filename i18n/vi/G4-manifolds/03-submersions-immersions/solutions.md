@@ -92,7 +92,7 @@ Tập $E \setminus \{(0, 0)\}$ là ảnh của $(-\pi, 0) \cup (0, \pi)$, và ha
 :::
 
 ::: solution exr:sie-tangent-on
-Hạt nhân của $dF_A(B) = B^{\mathsf{T}} A + A^{\mathsf{T}} B$: viết $B = AC$ với $C = A^{\mathsf{T}} B$. Khi đó $B^{\mathsf{T}} A = C^{\mathsf{T}} A^{\mathsf{T}} A = C^{\mathsf{T}}$ và $A^{\mathsf{T}} B = C$, nên $dF_A(B) = C^{\mathsf{T}} + C$, bằng không khi và chỉ khi $C$ phản xứng.
+Hạt nhân của $dF_A(B) = B^{\mathsf{T}} A + A^{\mathsf{T}} B$: viết $B = AC$ với $C = A^{\mathsf{T}} B$. Khi đó $B^{\mathsf{T}} A = C^{\mathsf{T}} A^{\mathsf{T}} A = C^{\mathsf{T}}$ và $A^{\mathsf{T}} B = C$, nên $dF_A(B) = C^{\mathsf{T}} + C$, bằng không khi và chỉ khi $C$ phản đối xứng.
 
 Bằng đường cong: phép nhân trái $L_A(X) = AX$ là một đẳng cấu tuyến tính của $M(n, \mathbb{R})$ biến $O(n)$ lên chính nó. Một đường cong $\gamma$ trong $O(n)$ qua $I$ với $\gamma'(0) = C$ cho đường cong $A\gamma$ qua $A$ với vận tốc $AC$, và mỗi đường cong qua $A$ đều sinh ra từ đường cong $A^{-1}\gamma$ qua $I$. Theo @prop:sie-tangent-subspace, các vận tốc cho $T_A O(n) = A \, T_I O(n)$.
 

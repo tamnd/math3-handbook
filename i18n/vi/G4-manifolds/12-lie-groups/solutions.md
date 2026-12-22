@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:lgp-closed-subgroups
 1. Với $\mathbf{x} \in \mathbb{R}^3$, $R \hat{\mathbf{w}} R^{\mathsf{T}} \mathbf{x} = R(\mathbf{w} \times R^{\mathsf{T}}\mathbf{x}) = R\mathbf{w} \times RR^{\mathsf{T}}\mathbf{x} = R\mathbf{w} \times \mathbf{x}$.
-2. Nếu $e^{tX}$ là tam giác trên với $1$ trên đường chéo với mọi $t$, thì đạo hàm $X$ của nó tại $t = 0$ là tam giác trên chặt. Ngược lại $e^{tcE} = I + tcE$. Vậy đại số Lie được sinh bởi $E$.
+2. Nếu $e^{tX}$ là tam giác trên với $1$ trên đường chéo với mọi $t$, thì đạo hàm $X$ của nó tại $t = 0$ là tam giác trên ngặt. Ngược lại $e^{tcE} = I + tcE$. Vậy đại số Lie được sinh bởi $E$.
 3. Có: $e^{i\theta} \mapsto R_{2\theta}$ trơn và bảo toàn phép nhân. Đạo hàm của nó biến $i$ thành $2J_2$, và hạt nhân của nó là $\{1, -1\}$.
 :::
 

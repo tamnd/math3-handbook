@@ -80,7 +80,7 @@ Cho $A$ là một phức con co rút được của một phức CW $X$. Khi đ�
 Cặp $(X, A)$ có tính chất mở rộng đồng luân theo @thm:cw-hep. Khi đó @thm:htpy-collapse áp dụng được.
 :::
 
-Thương $X/A$ lại là một phức CW. Các ô của nó là các ô của $X$ nằm ngoài $A$, cùng với một ô $0$ chiều, là ảnh của $A$. Các ánh xạ dán là các ánh xạ dán của $X$, tiếp theo là $q$ [@hatcher2002, Chapter 0]. Với một đồ thị liên thông và một cây cực đại, kết quả là bó đường tròn của @prop:htpy-graph-wedge.
+Thương $X/A$ lại là một phức CW. Các ô của nó là các ô của $X$ nằm ngoài $A$, cùng với một ô $0$ chiều, là ảnh của $A$. Các ánh xạ dán là các ánh xạ dán của $X$, tiếp theo là $q$ [@hatcher2002, Chapter 0]. Với một đồ thị liên thông và một cây tối đại, kết quả là bó đường tròn của @prop:htpy-graph-wedge.
 
 Một ví dụ thứ hai dùng cấu trúc của @fig:cw-skeleta trên mặt xuyến. Khung $1$ chiều của nó có $4$ đỉnh và $8$ cạnh. Ba cạnh tạo thành một đường đi qua $4$ đỉnh tạo thành một cây $A$, co rút được theo @lem:htpy-tree. Thương $T^2/A$ có $1$ đỉnh, $5$ cạnh và $4$ hình vuông, và nó có kiểu đồng luân của mặt xuyến. Số đếm đan dấu vẫn là $1 - 5 + 4 = 0$. Việc co một cây có $k$ cạnh bỏ đi $k$ đỉnh và $k$ cạnh, nên nó không bao giờ thay đổi phép đếm này.
 

@@ -47,10 +47,10 @@ Nếu $p$ là một điểm cơ sở của $|D|$ thì $L(D - p) = L(D)$ và $\va
 
 ## Các ví dụ
 
-::: example ex:divl-rational-normal-curve (Các đường cong chuẩn tắc hữu tỉ)
+::: example ex:divl-rational-normal-curve (Các đường cong hữu tỉ chuẩn tắc)
 Trên $\mathbb{P}^1$, cơ sở $1, z, \dots, z^n$ của $L(n \infty)$ với $n \geq 1$ cho
 $$ \varphi(z) = (1 : z : z^2 : \dots : z^n) , \qquad \varphi(\infty) = (0 : \dots : 0 : 1) , $$ {#eq:divl-rational-normal-curve}
-vì gần $\infty$ ánh xạ có dạng $(w^n : \dots : w : 1)$ với $w = 1/z$. Thương của hai tọa độ đầu là $z$, và thương của hai tọa độ cuối tại $\infty$ là $w$. Vậy $\varphi$ là một phép nhúng. Ảnh là *đường cong chuẩn tắc hữu tỉ* bậc $n$: một siêu phẳng cắt nó tại $n$ không điểm của một đa thức bậc không quá $n$, trong đó các không điểm bị thiếu nằm tại $\infty$. Với $n = 2$, đó là đường cônic $X_0 X_2 = X_1^2$, và với $n = 3$, đó là *đường bậc ba xoắn* trong $\mathbb{P}^3$ (@fig:divl-twisted-cubic).
+vì gần $\infty$ ánh xạ có dạng $(w^n : \dots : w : 1)$ với $w = 1/z$. Thương của hai tọa độ đầu là $z$, và thương của hai tọa độ cuối tại $\infty$ là $w$. Vậy $\varphi$ là một phép nhúng. Ảnh là *đường cong hữu tỉ chuẩn tắc* bậc $n$: một siêu phẳng cắt nó tại $n$ không điểm của một đa thức bậc không quá $n$, trong đó các không điểm bị thiếu nằm tại $\infty$. Với $n = 2$, đó là đường cônic $X_0 X_2 = X_1^2$, và với $n = 3$, đó là *đường bậc ba xoắn* trong $\mathbb{P}^3$ (@fig:divl-twisted-cubic).
 :::
 
 ::: figure fig:divl-twisted-cubic {fig=g6-divl-twisted-cubic width=0.62}

@@ -40,7 +40,7 @@ Giờ $V - E + F = 1 - 3 + 2 = 0$ và $1 - 2 + 1 = 0$, trong đó tổng thứ h
 
 Với một đồ thị, đồng điều là một phép đếm các chu trình độc lập. Lấy đồ thị theta, với hai đỉnh $u$ và $w$ và ba cạnh $e_1$, $e_2$, $e_3$, mỗi cạnh đi từ $u$ tới $w$. Xích $1$ chiều $x_1 e_1 + x_2 e_2 + x_3 e_3$ có biên $(x_1 + x_2 + x_3)(w - u)$. Vậy các chu trình là các xích có $x_1 + x_2 + x_3 = 0$, một nhóm tự do với cơ sở $e_1 - e_2$ và $e_2 - e_3$. Một đồ thị không có ô $2$ chiều nào, nên không có biên nào ở chiều $1$, và $H_1 \cong \mathbb{Z}^2$. Hai chu trình cơ sở là hai vòng của đồ thị theta, đồ thị này tương đương đồng luân với hình số tám.
 
-Với mỗi đồ thị hữu hạn liên thông, các chu trình tạo thành một nhóm tự do hạng $E - V + 1$. Đây là số cạnh nằm ngoài một cây cực đại, và cũng là hạng của nhóm tự do $\pi_1$ của đồ thị (@thm:svk-graph-free). Nhóm $H_1$ là abel hóa $\mathbb{Z}^{E - V + 1}$ của nhóm tự do này. Mục 6.6 chứng minh hệ thức này cho mỗi không gian liên thông đường.
+Với mỗi đồ thị hữu hạn liên thông, các chu trình tạo thành một nhóm tự do hạng $E - V + 1$. Đây là số cạnh nằm ngoài một cây tối đại, và cũng là hạng của nhóm tự do $\pi_1$ của đồ thị (@thm:svk-graph-free). Nhóm $H_1$ là abel hóa $\mathbb{Z}^{E - V + 1}$ của nhóm tự do này. Mục 6.6 chứng minh hệ thức này cho mỗi không gian liên thông đường.
 
 ## Kế hoạch
 

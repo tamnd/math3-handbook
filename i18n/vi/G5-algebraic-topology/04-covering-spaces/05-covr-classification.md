@@ -25,7 +25,7 @@ Cho $p \colon \tilde{X} \to X$ là một ánh xạ phủ với $\tilde{X}$ đơn
 :::
 
 ::: proposition prop:covr-hawaiian (Bông tai Hawaii)
-Với $n \ge 1$, cho $C_n \subseteq \mathbb{R}^2$ là đường tròn bán kính $1/n$ với tâm $(1/n, 0)$, và cho $W = \bigcup_{n \ge 1} C_n$, với tôpô không gian con của $\mathbb{R}^2$. Khi đó $W$ liên thông đường và liên thông đường địa phương, nhưng không nửa địa phương đơn liên. Vậy $W$ không có không gian phủ đơn liên nào.
+Với $n \ge 1$, cho $C_n \subseteq \mathbb{R}^2$ là đường tròn bán kính $1/n$ với tâm $(1/n, 0)$, và cho $W = \bigcup_{n \ge 1} C_n$, với tôpô con của $\mathbb{R}^2$. Khi đó $W$ liên thông đường và liên thông đường địa phương, nhưng không nửa địa phương đơn liên. Vậy $W$ không có không gian phủ đơn liên nào.
 :::
 
 ::: proof

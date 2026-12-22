@@ -54,7 +54,7 @@ Mỗi nhóm con $H$ của một nhóm tự do $F(S)$ là tự do. Nếu $S$ có 
 Đặt $X = \bigvee_S S^1$, để $\pi_1(X, x_0) = F(S)$. Bó đường tròn là một đồ thị, nên nó liên thông đường, liên thông đường địa phương và nửa địa phương đơn liên. Theo @thm:covr-classification có một không gian phủ liên thông đường $p \colon (X_H, \tilde{x}_H) \to (X, x_0)$ với $p_* \pi_1(X_H, \tilde{x}_H) = H$. Chứng minh của @prop:covr-schreier đúng với mọi tập $S$, nên $X_H$ là đồ thị Schreier của $H$, một đồ thị liên thông. Theo @thm:svk-graph-free nhóm của nó là tự do, và $p_*$ biến nó đẳng cấu lên $H$ (@prop:covr-injective). Nếu $|S| = k$ và chỉ số là $n$, thì $X_H$ có $n$ đỉnh, và $n k$ cạnh, vì mỗi đỉnh là điểm đầu của một mũi tên của mỗi nhãn. Theo @cor:svk-graph-rank nhóm của nó tự do với hạng $n k - n + 1 = n (k - 1) + 1$.
 :::
 
-Đây là @thm:pres-nielsen-schreier của A3, giờ đúng cả cho các nhóm con có chỉ số vô hạn. Chẳng hạn, không gian phủ của nhóm con giao hoán tử của $F_2$ là lưới nguyên trong mặt phẳng. Vô hạn cạnh của nó nằm ngoài một cây cực đại, nên nhóm con này tự do với hạng vô hạn.
+Đây là @thm:pres-nielsen-schreier của A3, giờ đúng cả cho các nhóm con có chỉ số vô hạn. Chẳng hạn, không gian phủ của nhóm con hoán tử của $F_2$ là lưới nguyên trong mặt phẳng. Vô hạn cạnh của nó nằm ngoài một cây tối đại, nên nhóm con này tự do với hạng vô hạn.
 
 ## Phép gấp
 

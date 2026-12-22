@@ -155,6 +155,6 @@ Bài báo năm 1927 của Hopf mở rộng tổng chỉ số cho các trường 
 Whitehead đặt tên cho các phức CW theo hai điều kiện trên một không gian được chia thành các ô. Bao đóng của mỗi ô chỉ gặp hữu hạn ô, đó là *tính hữu hạn bao đóng*. Một tập là đóng khi nó cắt mỗi ô đóng theo một tập đóng, đó là *tôpô yếu*.
 
 1. Hãy chứng tỏ rằng một phức CW theo nghĩa của @def:cw-complex có cả hai tính chất. Hãy dùng @thm:cw-compact-finite và phần 3 của @lem:cw-topology.
-2. Cho $Y$ là hợp của các đoạn thẳng từ $0$ đến các điểm $(1, 1/m)$ của $\mathbb{R}^2$ với $m \ge 1$, với tôpô không gian con của $\mathbb{R}^2$. Hãy chia nó thành đỉnh $0$, các điểm đầu mút và các đoạn mở. Hãy chứng tỏ rằng nó hữu hạn bao đóng. Cho $B$ chứa điểm của đoạn thứ $m$ ở khoảng cách $1/m$ từ $0$, với mỗi $m$. Hãy chứng tỏ rằng $B$ cắt mỗi ô đóng theo một tập đóng, nhưng $B$ không đóng trong $Y$.
+2. Cho $Y$ là hợp của các đoạn thẳng từ $0$ đến các điểm $(1, 1/m)$ của $\mathbb{R}^2$ với $m \ge 1$, với tôpô con của $\mathbb{R}^2$. Hãy chia nó thành đỉnh $0$, các điểm đầu mút và các đoạn mở. Hãy chứng tỏ rằng nó hữu hạn bao đóng. Cho $B$ chứa điểm của đoạn thứ $m$ ở khoảng cách $1/m$ từ $0$, với mỗi $m$. Hãy chứng tỏ rằng $B$ cắt mỗi ô đóng theo một tập đóng, nhưng $B$ không đóng trong $Y$.
 3. Hãy chia đĩa $D^2$ thành đĩa mở và các điểm của $S^1$, mỗi điểm là một ô $0$ chiều. Hãy chứng tỏ rằng tôpô yếu được thỏa mãn còn tính hữu hạn bao đóng thì không. Hãy chứng tỏ rằng $H_0$ của hợp các ô $0$ chiều là $\mathbb{Z}$, nên @lem:cell-skeleta không đúng với cách chia này.
 :::

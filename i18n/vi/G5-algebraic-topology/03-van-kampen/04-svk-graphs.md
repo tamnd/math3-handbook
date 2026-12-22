@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-C1 đã chứng minh rằng một đồ thị hữu hạn liên thông có kiểu đồng luân của một tổng nêm các đường tròn (@prop:htpy-graph-wedge). Với @prop:svk-wedge, giờ ta biết nhóm của tổng nêm ấy. Mục này xây dựng các đồ thị với số cạnh tùy ý, và tính nhóm của một đồ thị trực tiếp từ một cây cực đại, với một cơ sở tự do mà ta có thể đọc ngay trên hình vẽ.
+C1 đã chứng minh rằng một đồ thị hữu hạn liên thông có kiểu đồng luân của một tổng nêm các đường tròn (@prop:htpy-graph-wedge). Với @prop:svk-wedge, giờ ta biết nhóm của tổng nêm ấy. Mục này xây dựng các đồ thị với số cạnh tùy ý, và tính nhóm của một đồ thị trực tiếp từ một cây tối đại, với một cơ sở tự do mà ta có thể đọc ngay trên hình vẽ.
 
 ## Đồ thị và cây
 
@@ -18,32 +18,32 @@ Theo định nghĩa của tôpô thương, một tập $W \subseteq X$ là mở 
 
 Một *cây* là một đồ thị liên thông trong đó không có hành trình đóng nào có độ dài dương chạy qua các cạnh phân biệt, như trong C1. Một cây hữu hạn là co rút được (@lem:htpy-tree). Một cây có vô hạn cạnh cũng co rút được. Phép quy nạp của @lem:htpy-tree không còn kết thúc, và @exr:svk-tree-contractible cho một chứng minh khác, cho mọi cây [@hatcher2002, Section 1.A].
 
-::: definition def:svk-maximal-tree (Cây cực đại)
-Một **cây cực đại** của một đồ thị $X$ là một đồ thị con là một cây và chứa mọi đỉnh của $X$.
+::: definition def:svk-maximal-tree (Cây tối đại)
+Một **cây tối đại** của một đồ thị $X$ là một đồ thị con là một cây và chứa mọi đỉnh của $X$.
 :::
 
-Một cây $T$ trong $X$ chứa mọi đỉnh thì cực đại trong số các đồ thị con của $X$ là cây. Một cạnh của $X$ nằm ngoài $T$ có cả hai đầu mút trong $T$, nên thêm nó vào $T$ sẽ tạo ra một hành trình đóng qua các cạnh phân biệt. Chiều ngược lại là bổ đề tiếp theo, bổ đề này cũng chứng minh rằng cây cực đại tồn tại.
+Một cây $T$ trong $X$ chứa mọi đỉnh thì cực đại trong số các đồ thị con của $X$ là cây. Một cạnh của $X$ nằm ngoài $T$ có cả hai đầu mút trong $T$, nên thêm nó vào $T$ sẽ tạo ra một hành trình đóng qua các cạnh phân biệt. Chiều ngược lại là bổ đề tiếp theo, bổ đề này cũng chứng minh rằng cây tối đại tồn tại.
 
-::: lemma lem:svk-maximal-tree (Cây cực đại tồn tại)
-Mỗi đồ thị liên thông $X$ có một cây cực đại.
+::: lemma lem:svk-maximal-tree (Cây tối đại tồn tại)
+Mỗi đồ thị liên thông $X$ có một cây tối đại.
 :::
 
 ::: proof
 Sắp thứ tự các đồ thị con của $X$ là cây theo quan hệ bao hàm. Một đỉnh đơn lẻ là một trong số chúng. Hợp của một xích các cây là một cây. Nó liên thông, vì hai điểm bất kỳ của nó nằm trong một cây của xích. Nó không có chu trình, vì một hành trình đóng qua các cạnh phân biệt dùng hữu hạn cạnh, và các cạnh này đều nằm trong một cây của xích. Theo bổ đề Zorn (@thm:cho-zorn), có một cây $T$ cực đại theo quan hệ bao hàm. Giả sử một đỉnh của $X$ không nằm trong $T$. Vì $X$ liên thông, có một cạnh $e$ có một đầu mút trong $T$ và đầu mút kia $v$ nằm ngoài $T$. Nếu không, các đỉnh của $T$ cùng các cạnh giữa chúng, và các đỉnh còn lại cùng các cạnh giữa chúng, sẽ là hai đồ thị con khác rỗng rời nhau, cả hai đều đóng, có hợp là $X$. Khi đó $T \cup e$ là một cây lớn hơn $T$, điều này không thể xảy ra.
 :::
 
-Với một đồ thị hữu hạn, C1 dựng một cây cực đại bằng cách thêm từng cạnh một, không cần đến bổ đề Zorn. Một cây hữu hạn có $V$ đỉnh thì có $V - 1$ cạnh. @fig:svk-maximal-tree cho thấy một cây cực đại trong một đồ thị có $5$ đỉnh.
+Với một đồ thị hữu hạn, C1 dựng một cây tối đại bằng cách thêm từng cạnh một, không cần đến bổ đề Zorn. Một cây hữu hạn có $V$ đỉnh thì có $V - 1$ cạnh. @fig:svk-maximal-tree cho thấy một cây tối đại trong một đồ thị có $5$ đỉnh.
 
 ::: figure fig:svk-maximal-tree {fig=g5-svk-maximal-tree width=0.75}
-Một đồ thị có $5$ đỉnh và $7$ cạnh. Bốn cạnh đậm tạo thành một cây cực đại $T$. Ba cạnh mảnh $e_1$, $e_2$ và $e_3$ nằm ngoài $T$. Mỗi cạnh cho một vòng $\gamma_{e_i}$ chạy trong $T$ từ $x_0$ đến điểm đầu của $e_i$, dọc theo $e_i$, rồi quay về trong $T$. Nhóm của đồ thị là nhóm tự do trên ba vòng này.
+Một đồ thị có $5$ đỉnh và $7$ cạnh. Bốn cạnh đậm tạo thành một cây tối đại $T$. Ba cạnh mảnh $e_1$, $e_2$ và $e_3$ nằm ngoài $T$. Mỗi cạnh cho một vòng $\gamma_{e_i}$ chạy trong $T$ từ $x_0$ đến điểm đầu của $e_i$, dọc theo $e_i$, rồi quay về trong $T$. Nhóm của đồ thị là nhóm tự do trên ba vòng này.
 :::
 
 ## Nhóm của một đồ thị
 
-Cho $X$ là một đồ thị liên thông, $T$ là một cây cực đại và $x_0$ là một đỉnh. Với mỗi cạnh $e$ nằm ngoài $T$, cho $\gamma_e$ là vòng sau đây tại $x_0$. Nó chạy trong $T$ đến điểm đầu của $e$, rồi dọc theo $e$, rồi trong $T$ quay về từ điểm cuối của $e$ đến $x_0$. Các đường trong $T$ là duy nhất sai khác đồng luân giữ cố định các đầu mút. Thật vậy, $T$ co rút được (@exr:svk-tree-contractible), nên nhóm của nó tầm thường (@thm:fgrp-homotopy-invariance). Với hai đường $p$ và $p'$ trong $T$ có cùng các đầu mút, vòng $p \cdot \bar{p}'$ đồng luân không, nên $p \simeq p'$. Do đó lớp $[\gamma_e]$ chỉ phụ thuộc vào $e$.
+Cho $X$ là một đồ thị liên thông, $T$ là một cây tối đại và $x_0$ là một đỉnh. Với mỗi cạnh $e$ nằm ngoài $T$, cho $\gamma_e$ là vòng sau đây tại $x_0$. Nó chạy trong $T$ đến điểm đầu của $e$, rồi dọc theo $e$, rồi trong $T$ quay về từ điểm cuối của $e$ đến $x_0$. Các đường trong $T$ là duy nhất sai khác đồng luân giữ cố định các đầu mút. Thật vậy, $T$ co rút được (@exr:svk-tree-contractible), nên nhóm của nó tầm thường (@thm:fgrp-homotopy-invariance). Với hai đường $p$ và $p'$ trong $T$ có cùng các đầu mút, vòng $p \cdot \bar{p}'$ đồng luân không, nên $p \simeq p'$. Do đó lớp $[\gamma_e]$ chỉ phụ thuộc vào $e$.
 
 ::: theorem thm:svk-graph-free (Nhóm của một đồ thị là tự do)
-Cho $X$ là một đồ thị liên thông với một cây cực đại $T$. Khi đó $\pi_1(X, x_0)$ là nhóm tự do với cơ sở $[\gamma_e]$, với các cạnh $e$ của $X$ không nằm trong $T$.
+Cho $X$ là một đồ thị liên thông với một cây tối đại $T$. Khi đó $\pi_1(X, x_0)$ là nhóm tự do với cơ sở $[\gamma_e]$, với các cạnh $e$ của $X$ không nằm trong $T$.
 :::
 
 ::: proof
@@ -59,7 +59,7 @@ Một đồ thị hữu hạn liên thông có $V$ đỉnh và $E$ cạnh có nh
 :::
 
 ::: proof
-Một cây cực đại có $V - 1$ cạnh, nên có $E - V + 1$ cạnh nằm ngoài nó, và @thm:svk-graph-free áp dụng được. Nếu hai đồ thị có cùng $E - V$, cả hai đều có kiểu đồng luân của một tổng nêm $E - V + 1$ đường tròn (@prop:htpy-graph-wedge). Nếu chúng có cùng kiểu đồng luân, các nhóm của chúng đẳng cấu (@thm:fgrp-homotopy-invariance), và hạng của một nhóm tự do được xác định bởi nhóm (@prop:pres-rank).
+Một cây tối đại có $V - 1$ cạnh, nên có $E - V + 1$ cạnh nằm ngoài nó, và @thm:svk-graph-free áp dụng được. Nếu hai đồ thị có cùng $E - V$, cả hai đều có kiểu đồng luân của một tổng nêm $E - V + 1$ đường tròn (@prop:htpy-graph-wedge). Nếu chúng có cùng kiểu đồng luân, các nhóm của chúng đẳng cấu (@thm:fgrp-homotopy-invariance), và hạng của một nhóm tự do được xác định bởi nhóm (@prop:pres-rank).
 :::
 
 Đồ thị của @fig:svk-maximal-tree có $7 - 5 + 1 = 3$ phần tử sinh tự do. Đồ thị đầy đủ trên $4$ đỉnh có $E = 6$ và $V = 4$, nên nhóm của nó là $F_3$. Đồ thị theta có $E = 3$ và $V = 2$, và nhóm của nó là $F_2$, khớp với @ex:svk-figure-eight.
@@ -82,6 +82,6 @@ Bó đường tròn có nhóm $F(J)$, theo @thm:svk-graph-free với cây chỉ 
 
 ::: check chk:svk-graphs
 1. Hãy tìm $E - V + 1$ cho đồ thị các cạnh của một lăng trụ tam giác, có $6$ đỉnh và $9$ cạnh.
-2. Trong @fig:svk-maximal-tree, hãy thay cây bằng một cây cực đại khác. Số phần tử sinh tự do có thay đổi không?
+2. Trong @fig:svk-maximal-tree, hãy thay cây bằng một cây tối đại khác. Số phần tử sinh tự do có thay đổi không?
 3. Trong đồ thị Cayley của $F_2$, có bao nhiêu đỉnh có khoảng cách đúng bằng $3$ đến $1$, và từ rút gọn nào gọi tên đỉnh đạt được bởi hành trình $a$, $b$, $b^{-1}$, $a$?
 :::

@@ -10,7 +10,7 @@ Giờ bạn đã tính được độ cong và độ xoắn của một đườn
 
 ## G8 Hình học Riemann
 
-G8 bỏ không gian $\mathbb{R}^3$ bao quanh mặt và chỉ giữ lại metric, như Chương 7 gợi ý. Một metric Riemann trên một đa tạp có số chiều bất kỳ thay cho dạng cơ bản thứ nhất, và đạo hàm hiệp biến của Chương 8 trở thành liên thông Levi-Civita. Độ cong Gauss trở thành tenxơ độ cong và độ cong thiết diện. Đường trắc địa, ánh xạ mũ và định lý Hopf-Rinow của Chương 12 trở lại trong mọi số chiều. @sec:geo-polar-curvature đo $K$ bằng chu vi của một đường tròn trắc địa nhỏ, và trong G8 thể tích của một quả cầu nhỏ đo độ cong vô hướng theo cùng cách đó. Các định lý so sánh của Bonnet và Myers và của Cartan và Hadamard mở rộng các kết quả của Chương 12 về mặt có độ cong không đổi. G8 cần G3 và G4.
+G8 bỏ không gian $\mathbb{R}^3$ bao quanh mặt và chỉ giữ lại metric, như Chương 7 gợi ý. Một metric Riemann trên một đa tạp có số chiều bất kỳ thay cho dạng cơ bản thứ nhất, và đạo hàm hiệp biến của Chương 8 trở thành liên thông Levi-Civita. Độ cong Gauss trở thành tensor độ cong và độ cong thiết diện. Đường trắc địa, ánh xạ mũ và định lý Hopf-Rinow của Chương 12 trở lại trong mọi số chiều. @sec:geo-polar-curvature đo $K$ bằng chu vi của một đường tròn trắc địa nhỏ, và trong G8 thể tích của một quả cầu nhỏ đo độ cong vô hướng theo cùng cách đó. Các định lý so sánh của Bonnet và Myers và của Cartan và Hadamard mở rộng các kết quả của Chương 12 về mặt có độ cong không đổi. G8 cần G3 và G4.
 
 ## G4 Đa tạp
 

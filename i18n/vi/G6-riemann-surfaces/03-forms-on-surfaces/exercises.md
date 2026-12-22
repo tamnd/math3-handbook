@@ -135,7 +135,7 @@ Cho $C$ là đường cong Fermat $x^d + y^d = 1$ với $d \geq 3$, và $\zeta =
 Tính $I = \int_1^\infty dx/\sqrt{x^3 - x}$ theo hai cách, bằng gói Go `periods` hoặc bằng một chương trình của riêng bạn.
 
 1. Dùng $I = \pi/M(\sqrt{2}, 1)$. Cần bao nhiêu bước lặp của trung bình để được $10$ chữ số thập phân đúng?
-2. Chứng minh rằng phép đổi biến $x = 1 + \tan^2 s$ biến $I$ thành $\int_0^{\pi/2} 2 \, ds/\sqrt{1 + \cos^2 s}$, và dùng quy tắc hình thang với $4$, $8$ và $16$ bước bằng nhau. Vì sao nó hội tụ nhanh như vậy?
+2. Chứng minh rằng phép đổi biến $x = 1 + \tan^2 s$ biến $I$ thành $\int_0^{\pi/2} 2 \, ds/\sqrt{1 + \cos^2 s}$, và dùng công thức hình thang với $4$, $8$ và $16$ bước bằng nhau. Vì sao nó hội tụ nhanh như vậy?
 3. Dùng `Loop` trên hình vuông có tâm $-1/2$ và nửa cạnh $3/4$, đi quanh $-1$ và $0$. So sánh tích phân của $dx/y$ dọc vòng nâng của nó với $2I$.
 :::
 

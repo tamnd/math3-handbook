@@ -29,7 +29,7 @@ Vì $|K|$ không có điểm cơ sở, $\varphi_K$ là một phép nhúng khi v�
 ::: proposition prop:acrv-hyperelliptic-canonical (Trường hợp siêu eliptic)
 Cho $X$ siêu eliptic, có giống $g \geq 2$, và cho $f$ là một hàm bậc $2$ trên $X$. Trong một cơ sở thích hợp của $\Omega(X)$,
 $$ \varphi_K = (1 : f : f^2 : \dots : f^{g - 1}) . $$ {#eq:acrv-hyperelliptic-canonical}
-Vậy $\varphi_K$ là $f$ hợp với phép nhúng $\mathbb{P}^1$ thành đường cong chuẩn tắc hữu tỉ bậc $g - 1$. Mọi hàm bậc $2$ khác trên $X$ đều có dạng $(af + b)/(cf + e)$ với $ae - bc \neq 0$.
+Vậy $\varphi_K$ là $f$ hợp với phép nhúng $\mathbb{P}^1$ thành đường cong hữu tỉ chuẩn tắc bậc $g - 1$. Mọi hàm bậc $2$ khác trên $X$ đều có dạng $(af + b)/(cf + e)$ với $ae - bc \neq 0$.
 :::
 
 ::: proof

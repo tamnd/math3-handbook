@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chương 3 đã tìm ra nhóm của một đồ thị (@thm:svk-graph-free), tác động của việc dán các đĩa (@thm:svk-attach-cell), và sự kiện rằng các ô có số chiều từ $3$ trở lên không thay đổi gì (@prop:svk-higher-cells). Với một phức CW, ba kết quả này khớp vào nhau. Nhóm chỉ phụ thuộc vào khung $2$ chiều, và các ô cho một phép trình bày: một phần tử sinh cho mỗi cạnh nằm ngoài một cây cực đại, và một quan hệ cho mỗi ô $2$ chiều.
+Chương 3 đã tìm ra nhóm của một đồ thị (@thm:svk-graph-free), tác động của việc dán các đĩa (@thm:svk-attach-cell), và sự kiện rằng các ô có số chiều từ $3$ trở lên không thay đổi gì (@prop:svk-higher-cells). Với một phức CW, ba kết quả này khớp vào nhau. Nhóm chỉ phụ thuộc vào khung $2$ chiều, và các ô cho một phép trình bày: một phần tử sinh cho mỗi cạnh nằm ngoài một cây tối đại, và một quan hệ cho mỗi ô $2$ chiều.
 
 ## Các phức liên thông
 
@@ -42,7 +42,7 @@ Tính compact của các vòng và các phép đồng luân là điểm mấu ch
 
 ## Một phép trình bày từ các ô
 
-Cho $X$ là một phức CW liên thông, và cho $T$ là một cây cực đại của đồ thị $X^1$ (@lem:svk-maximal-tree). Cố định một ô $0$ chiều $x_0$. Với một đỉnh $v$, cho $p_v$ là một đường trong $T$ từ $x_0$ tới $v$. Với một cạnh $e$ từ $v$ tới $w$, vòng $\gamma_e = p_v \cdot e \cdot \bar{p}_w$ là vòng của @thm:svk-graph-free. Với một ô $2$ chiều $\beta$, chọn một đường $h_\beta$ trong $X^1$ từ $x_0$ tới $\varphi_\beta(1)$. Lớp của $h_\beta \cdot \varphi_\beta \cdot \bar{h}_\beta$ trong $\pi_1(X^1, x_0)$ là một từ $r_\beta$ theo các lớp $[\gamma_e]$, với các cạnh $e$ nằm ngoài $T$.
+Cho $X$ là một phức CW liên thông, và cho $T$ là một cây tối đại của đồ thị $X^1$ (@lem:svk-maximal-tree). Cố định một ô $0$ chiều $x_0$. Với một đỉnh $v$, cho $p_v$ là một đường trong $T$ từ $x_0$ tới $v$. Với một cạnh $e$ từ $v$ tới $w$, vòng $\gamma_e = p_v \cdot e \cdot \bar{p}_w$ là vòng của @thm:svk-graph-free. Với một ô $2$ chiều $\beta$, chọn một đường $h_\beta$ trong $X^1$ từ $x_0$ tới $\varphi_\beta(1)$. Lớp của $h_\beta \cdot \varphi_\beta \cdot \bar{h}_\beta$ trong $\pi_1(X^1, x_0)$ là một từ $r_\beta$ theo các lớp $[\gamma_e]$, với các cạnh $e$ nằm ngoài $T$.
 
 ::: proposition prop:cw-presentation (Một phép trình bày từ các ô)
 Với các ký hiệu này, $\pi_1(X, x_0)$ có phép trình bày với một phần tử sinh cho mỗi cạnh $e$ nằm ngoài $T$ và một quan hệ $r_\beta$ cho mỗi ô $2$ chiều $\beta$.
@@ -71,7 +71,7 @@ Ba quan hệ đầu cho $h_{01} = 1$, $h_{11} = h_{10}$ và $u_{11} = u_{01}$. V
 Một phức CW có số chiều không quá $1$ là một đồ thị. Tính chất mở rộng đồng luân của @thm:cw-hep giờ đây bao gồm cả các đồ thị vô hạn. Mệnh đề tiếp theo cũng dùng @exr:svk-tree-contractible đã được giải của Chương 3: mỗi cây đều co rút được.
 
 ::: proposition prop:cw-graph-bouquet (Sai khác đồng luân, một đồ thị là một bó đường tròn)
-Cho $X$ là một phức CW liên thông có số chiều không quá $1$, và cho $T$ là một cây cực đại. Khi đó $X$ có kiểu đồng luân của bó đường tròn được đánh chỉ số bởi các cạnh nằm ngoài $T$ (@def:svk-bouquet).
+Cho $X$ là một phức CW liên thông có số chiều không quá $1$, và cho $T$ là một cây tối đại. Khi đó $X$ có kiểu đồng luân của bó đường tròn được đánh chỉ số bởi các cạnh nằm ngoài $T$ (@def:svk-bouquet).
 :::
 
 ::: proof
