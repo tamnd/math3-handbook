@@ -89,7 +89,7 @@ title: Solutions
 
 ::: solution exr:sdf-zeros-pencil
 1. By @ex:sdf-genus-two $dx/y$ has no zero at an affine point, and $x \, dx/y$ has none at $\infty$. So the zeros of $x \, dx/y$ are those of the function $x$, simple zeros at $(0, i)$ and $(0, -i)$.
-2. At $\infty$ the function $x - a$ has a pole of order $2$ and $dx/y$ a double zero, so $\omega_a$ has order $0$. At the affine points the zeros are those of $x - a$. For $a^5 \neq 1$ these are two simple zeros at $(a, \pm \sqrt{a^5 - 1})$. For $a^5 = 1$, $y$ is a chart at $(a, 0)$ and $x - a = y^2/5a^4 + \cdots$, so there is one double zero at $(a, 0)$.
+2. At $\infty$ the function $x - a$ has a pole of order $2$ and $dx/y$ a double zero, so $\omega_a$ has order $0$. At the affine points the zeros are those of $x - a$. For $a^5 \neq 1$ these are two simple zeros at $(a, \pm \sqrt{a^5 - 1})$. For $a^5 = 1$, $y$ is a chart at $(a, 0)$ and $x - a = y^2/(5a^4) + \cdots$, so there is one double zero at $(a, 0)$.
 3. Let $\omega = (c_0 + c_1 x) \, dx/y$. At an affine point $p = (x_0, y_0)$ it vanishes exactly when $c_0 + c_1 x_0 = 0$, so it is a multiple of $\omega_{x_0}$. At $\infty$, $dx/y$ vanishes and $x \, dx/y$ does not, so $\omega$ vanishes exactly when $c_1 = 0$, and it is a multiple of $dx/y$.
 :::
 
@@ -97,7 +97,7 @@ title: Solutions
 Let $e = e_p$. Take charts $z$ at $p$ and $w$ at $F(p)$ with $w = z^e$, and let $\omega = \sum_{n \geq k} c_n w^n \, dw$ with $c_k \neq 0$. Then
 $$ F^* \omega = \sum_{n \geq k} e \, c_n \, z^{e(n + 1) - 1} \, dz . $$
 
-1. The first exponent is $e(k + 1) - 1$. Only the points over the poles of $\omega$ can be poles. They have no limit point $q$. By continuity $F(q)$ would be a pole of $\omega$, and the fibre of $F$ over $F(q)$ is discrete. So $F^* \omega$ is a meromorphic differential.
+1. The first exponent is $e(k + 1) - 1$. Only the points over the poles of $\omega$ can be poles. If they had a limit point $q$, then $F(q)$ would be a pole of $\omega$ by continuity, and $q$ would be a limit point of the fibre over $F(q)$. But that fibre is discrete. So $F^* \omega$ is a meromorphic differential.
 2. The exponent $e(n + 1) - 1$ is $-1$ only for $n = -1$, and the coefficient is $e \, c_{-1}$.
 3. $F^* dz = n z^{n - 1} \, dz$ has order $n - 1$ at $0$ and $-(n - 1) - 2 = -n - 1$ at $\infty$. At both points $e = n$. The formula gives $n(0 + 1) - 1 = n - 1$ and $n(-2 + 1) - 1 = -n - 1$.
 :::
@@ -143,11 +143,11 @@ The product is $c^2 (x - e_1)(x - e_3)/(x - e_2)^3 = c^2 h(x)/(x - e_2)^4$. So $
 1. On $\gamma$, $y = (1 - x^d)^{1/d}$. With $t = x^d$, $x^{r - 1} \, dx = \frac{1}{d} t^{r/d - 1} \, dt$ and $y^{s - d} = (1 - t)^{s/d - 1}$. So the integral is $\frac{1}{d} \int_0^1 t^{r/d - 1} (1 - t)^{s/d - 1} \, dt$.
 2. $\gamma$ runs from $(0, 1)$ to $(1, 0)$, $A \gamma$ from $(0, 1)$ to $(\zeta, 0)$, $B \gamma$ from $(0, \zeta)$ to $(1, 0)$, and $A B \gamma$ from $(0, \zeta)$ to $(\zeta, 0)$. In $\partial \kappa$ the point $(0, 1)$ has the coefficient $-1 + 1$, $(1, 0)$ has $1 - 1$, $(\zeta, 0)$ has $-1 + 1$ and $(0, \zeta)$ has $1 - 1$.
 3. $A^* \omega_{r,s} = \zeta^r \omega_{r,s}$ and $B^* \omega_{r,s} = \zeta^{s - d} \omega_{r,s} = \zeta^s \omega_{r,s}$. So the integral along $\kappa$ is $1 - \zeta^r - \zeta^s + \zeta^{r + s} = (1 - \zeta^r)(1 - \zeta^s)$ times the integral along $\gamma$. Along $A^j B^k \kappa$ there is the further factor $\zeta^{jr + ks}$.
-4. For $d = 3$ the one form is $\omega_{1,1} = dx/y^2$. The factors $\zeta^{j + k}$ are $1, \zeta, \zeta^2$, which generate the group $\mathbb{Z}[\zeta] = \mathbb{Z} + \mathbb{Z} \zeta$. So the lattice is $\frac{1}{3} (1 - \zeta)^2 B(\frac{1}{3}, \frac{1}{3}) \cdot \mathbb{Z}[\zeta]$.
+4. For $d = 3$ the one form is $\omega_{1,1} = dx/y^2$. The factors $\zeta^{j + k}$ are $1, \zeta, \zeta^2$, which generate the group $\mathbb{Z}[\zeta] = \mathbb{Z} + \mathbb{Z} \zeta$. Since $(1 - \zeta)^2 = - 3 \zeta$, the lattice is $\frac{1}{3} (1 - \zeta)^2 B(\frac{1}{3}, \frac{1}{3}) \cdot \mathbb{Z}[\zeta] = B(\frac{1}{3}, \frac{1}{3}) \cdot \mathbb{Z}[\zeta]$.
 :::
 
 ::: solution exr:sdf-compute
-1. $I = 2.62205755429212$. The errors of $\pi/a_n$ are about $-2.0 \cdot 10^{-2}$, $-3.7 \cdot 10^{-5}$ and $-1.3 \cdot 10^{-10}$ for $n = 1, 2, 3$, and for $n = 4$ the value is exact in double precision. So four steps are enough, and three miss the tenth decimal by one unit.
+1. $I = 2.62205755429212$. The errors of $\pi/a_n$ are about $-1.9 \cdot 10^{-2}$, $-3.7 \cdot 10^{-5}$ and $-1.3 \cdot 10^{-10}$ for $n = 1, 2, 3$, and for $n = 4$ the value is exact in double precision. So four steps are enough, and three miss the tenth decimal by one unit.
 2. With $x = 1/\cos^2 s$, $dx = 2 x \tan s \, ds$ and $x^3 - x = x (x - 1)(x + 1) = x \tan^2 s \, (x + 1)$. So $dx/\sqrt{x^3 - x} = 2 \sqrt{x/(x + 1)} \, ds = 2 \, ds/\sqrt{1 + \cos^2 s}$. The trapezoidal rule has the error $7.8 \cdot 10^{-7}$ with $4$ steps and $4.2 \cdot 10^{-13}$ with $8$ steps, and with $16$ steps only rounding errors are left. The integrand is even and has the period $\pi$. So the rule on $[0, \pi/2]$ is half of the rule on a full period with twice as many steps. It is holomorphic in a strip round the real axis, and for such periodic functions the error decreases geometrically in the number of steps.
 3. The program returns $\pm 5.24411510858424$, which is $\pm 2I$, and $y$ returns to its first value. Shrinking the loop to the segment $[-1, 0]$ gives $2 \int_{-1}^0 dx/\sqrt{x^3 - x}$, and the map $x \mapsto -1/x$ turns this into $2I$.
 :::

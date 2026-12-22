@@ -8,7 +8,7 @@ title: Summary
 - On a compact surface of genus $g$ with a nonconstant meromorphic function, each nonzero meromorphic differential has degree $2g - 2$ (@thm:sdf-degree).
 - A form of type $(1, 0)$ is closed exactly when it is holomorphic. The period of a closed form depends only on the homology class, and the form is $dF$ on $X$ exactly when all periods are $0$ (@thm:sdf-closed, @thm:sdf-period-map, @def:sdf-period).
 - The periods of $dz$ on $\mathbb{C}/\Lambda$ are $\Lambda$. A real period of $dx/y$ on a cubic with three real roots is $2 \pi/M(\sqrt{e_1 - e_3}, \sqrt{e_1 - e_2})$ (@ex:sdf-torus-periods, @eq:sdf-agm-period, @alg:sdf-agm, @alg:sdf-loop-integral).
-- The residue of a differential does not depend on the chart, and on a compact surface the residues add up to $0$. (@def:sdf-residue, @prop:sdf-residue-chart, @thm:sdf-residue-theorem).
+- The residue of a differential does not depend on the chart, and on a compact surface the residues add up to $0$ (@def:sdf-residue, @prop:sdf-residue-chart, @thm:sdf-residue-theorem).
 - The star operator turns covectors by a right angle and depends only on the complex structure. The inner product $\int \omega \wedge \star \bar{\eta}$ is defined on smooth $1$-forms with compact support. The two types are orthogonal, and $i \int \omega \wedge \bar{\omega} > 0$ for a nonzero holomorphic $\omega$ on a compact surface (@def:sdf-star, @prop:sdf-star-conformal, @def:sdf-inner-product, @thm:sdf-positivity, @prop:sdf-orthogonal).
 
 ## Symbols
@@ -16,8 +16,8 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\omega^{1,0}$ | the part of a $1$-form $\omega$ of type $(1, 0)$; the part of type $(0, 1)$ is $\omega^{0,1}$ | @sec:sdf-forms |
-| $\partial \omega$ | the part of type $(1, 0)$ of the exterior derivative, for functions and $1$-forms | @sec:sdf-forms |
-| $\bar{\partial} \omega$ | the Dolbeault operator, the part of type $(0, 1)$ of the exterior derivative | @sec:sdf-forms |
+| $\partial \omega$ | for a function $f$, $\partial f$ is the part of type $(1, 0)$ of $df$; for a $1$-form, $\partial \omega = d(\omega^{0,1})$ | @sec:sdf-forms |
+| $\bar{\partial} \omega$ | the Dolbeault operator: for a function $f$, $\bar{\partial} f$ is the part of type $(0, 1)$ of $df$; for a $1$-form, $\bar{\partial} \omega = d(\omega^{1,0})$ | @sec:sdf-forms |
 | $\Omega(X)$ | the vector space of the holomorphic differentials on $X$ | @sec:sdf-holomorphic |
 | $\operatorname{ord}_p \omega$ | the order of a meromorphic differential $\omega$ at $p$ | @sec:sdf-holomorphic |
 | $\deg(\omega)$ | the sum of the orders of $\omega$ | @sec:sdf-degree |

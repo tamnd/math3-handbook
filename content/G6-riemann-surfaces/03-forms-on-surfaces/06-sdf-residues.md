@@ -7,8 +7,9 @@ The coefficient of $1/z$ in the Laurent series of a differential does not depend
 ## The residue at a point
 
 ::: definition def:sdf-residue (Residue of a differential)
-Let $p \in X$, and let $\omega$ be a holomorphic differential on $U \setminus \{ p \}$ for a neighbourhood $U$ of $p$. Let $z$ be a chart centred at $p$ and $\omega = f(z) \, dz$ with the Laurent series $f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$ on $0 < |z| < r$. The **residue of a meromorphic differential** $\omega$ at $p$, or of any $\omega$ as here, is
+Let $p \in X$, and let $\omega$ be a holomorphic differential on $U \setminus \{ p \}$ for a neighbourhood $U$ of $p$. Let $z$ be a chart centred at $p$ and $\omega = f(z) \, dz$ with the Laurent series $f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$ on $0 < |z| < r$. The **residue of a meromorphic differential** $\omega$ at $p$ is
 $$ \operatorname{Res}_p \omega = c_{-1} . $$ {#eq:sdf-residue}
+We use the same definition when $p$ is an essential singularity.
 :::
 
 ::: proposition prop:sdf-residue-chart (The residue does not depend on the chart)
@@ -39,13 +40,13 @@ A meromorphic differential on the compact surface $X$ has finitely many poles, s
 :::
 
 ::: figure fig:sdf-residues {fig=g6-sdf-residues width=0.75}
-The proof of the residue theorem on a surface of genus $2$. Discs round the poles $p_1, p_2, p_3$ are removed. The boundary of the shaded rest $M$ runs clockwise round each pole, with $M$ on its left.
+The proof of the residue theorem on a surface of genus $2$. Discs round the poles $p_1, p_2, p_3$ are removed. The rest $M$ is shaded.
 :::
 
 This is the **residue theorem on compact surfaces**. If $D \subseteq X$ is any compact region with smooth boundary, and $\omega$ is holomorphic on a neighbourhood of $D$ except at finitely many interior points of $D$, the same proof gives
 $$ \int_{\partial D} \omega = 2 \pi i \sum_{p \in D} \operatorname{Res}_p \omega . $$ {#eq:sdf-residue-region}
 
-## Three cases
+## Two cases
 
 *The sphere.* Let $f$ be holomorphic on $\mathbb{C}$ except at finitely many points, and $\omega = f(z) \, dz$. At $\infty$, with $w = 1/z$, $\omega = - f(1/w) \, dw/w^2$. If $f(z) = \sum c_n z^n$ for large $|z|$, then $\operatorname{Res}_\infty \omega = - c_{-1}$, the number $\operatorname{Res}(f, \infty)$ of N5. So @eq:sdf-residue-theorem on $\mathbb{P}^1$ is @thm:res-sphere-sum again.
 
@@ -58,8 +59,6 @@ Let $f$ be a meromorphic function on $\mathbb{C}/\Lambda$. The residues of $f \,
 ::: proof
 The first statement is @thm:sdf-residue-theorem. At a simple pole the residue of $f \, dz$ is not $0$, since $dz$ has no zero. So one simple pole and no other would give a sum that is not $0$.
 :::
-
-*Logarithmic differentials.* For a nonzero meromorphic function $f$ on a compact surface, @eq:sdf-residue-log and the residue theorem for $df/f$ say again that $f$ has as many zeros as poles.
 
 ## A constraint on poles
 

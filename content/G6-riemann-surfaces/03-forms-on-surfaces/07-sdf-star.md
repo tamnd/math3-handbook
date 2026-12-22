@@ -6,15 +6,17 @@ On a Riemann surface lengths of tangent vectors have no meaning, but angles do, 
 
 ## The star operator on 1-forms
 
-On an oriented inner product space of dimension $n$ the [[hodge-star]] maps $\Lambda^k V$ to $\Lambda^{n - k} V$ (@def:wedge-hodge-star). For $n = 2$ and $k = 1$, let $e_1, e_2$ be a positive orthonormal basis. Then $\star e_1 = e_2$ and $\star e_2 = - e_1$: the star is the rotation by $+\pi/2$. A rotation by $\pi/2$ commutes with rotations and does not change when all lengths are multiplied by a constant. So it needs angles and an orientation, and no lengths (@fig:sdf-star).
+On an oriented inner product space of dimension $n$ the [[hodge-star]] maps $\Lambda^k V$ to $\Lambda^{n - k} V$ (@def:wedge-hodge-star). For $n = 2$ and $k = 1$, let $e_1, e_2$ be a positive orthonormal basis. Then $\star e_1 = e_2$ and $\star e_2 = - e_1$: the star is the rotation by $+\pi/2$. This needs angles and an orientation, and no lengths (@fig:sdf-star).
 
 ::: definition def:sdf-star (Star operator)
 Let $X$ be a Riemann surface. The *star operator* maps a $1$-form $\omega$ on $X$ to the $1$-form $\star \omega$ that is, in each chart $z = x + iy$,
 $$ \star (P \, dx + Q \, dy) = - Q \, dx + P \, dy . $$ {#eq:sdf-star}
+By @prop:sdf-star-conformal it does not depend on the chart.
 :::
 
 So $\star dx = dy$ and $\star dy = - dx$, $\star \star = -1$, and $\star$ is linear over the smooth functions. By linearity
 $$ \star dz = dy - i \, dx = - i \, dz , \qquad \star d\bar{z} = dy + i \, dx = i \, d\bar{z} . $$ {#eq:sdf-star-dz}
+
 ::: proposition prop:sdf-star-conformal (The star depends only on the complex structure)
 1. The form $\star \omega$ of @eq:sdf-star is the same in all charts. It is $- i \, \omega^{1,0} + i \, \omega^{0,1}$.
 2. For a holomorphic map $F \colon X \to Y$, $F^*(\star \omega) = \star F^* \omega$.
@@ -31,7 +33,7 @@ $$ \star dz = dy - i \, dx = - i \, dz , \qquad \star d\bar{z} = dy + i \, dx = 
 The star operator turns each covector $P \, dx + Q \, dy$, drawn as the arrow $(P, Q)$, by a right angle. (a) The form $\omega = x \, dx + y \, dy$ at eight points, with $\star \omega = - y \, dx + x \, dy$ in the accent colour. (b) The same two forms in the chart $w = z^2/2$ of a quarter plane. The right angles stay.
 :::
 
-For a real function $f$ in a chart, $\star df = - f_y \, dx + f_x \, dy$. So $d \star df = (f_{xx} + f_{yy}) \, dx \wedge dy$, which by @eq:sdf-laplace is $2 i \, \partial \bar{\partial} f$. So $f$ is harmonic when $\star df$ is closed. In that case a local primitive $h$ of $\star df$ satisfies $h_x = - f_y$ and $h_y = f_x$, the Cauchy-Riemann equations for $f + i h$. So $h$ is a harmonic conjugate of $f$ near each point, as in N5.
+For a real function $f$ in a chart, $\star df = - f_y \, dx + f_x \, dy$. So $d \star df = (f_{xx} + f_{yy}) \, dx \wedge dy$, which by @eq:sdf-laplace is $2 i \, \partial \bar{\partial} f$. So $f$ is harmonic when $\star df$ is closed.
 
 ## The inner product
 
@@ -65,7 +67,7 @@ Let $\omega$ have type $(1, 0)$ and $\eta$ type $(0, 1)$, both smooth with compa
 The form $\bar{\eta}$ has type $(1, 0)$, so $\star \bar{\eta} = - i \bar{\eta}$ has type $(1, 0)$ too. The wedge product of two forms of type $(1, 0)$ is $0$.
 :::
 
-So on a compact surface $\Omega(X) \cap \overline{\Omega(X)} = 0$, and the sum $\Omega(X) \oplus \overline{\Omega(X)}$ consists of closed forms. @exr:sdf-upper-bound shows that no nonzero form in this sum is $dF$ for a smooth function $F$. The first cohomology with complex coefficients has dimension $2g$, so $\dim \Omega(X) \leq g$. Chapter 4 proves that the sum fills all of the first cohomology.
+So on a compact surface $\Omega(X) \cap \overline{\Omega(X)} = 0$, and the sum $\Omega(X) \oplus \overline{\Omega(X)}$ consists of closed forms. @exr:sdf-upper-bound shows that no nonzero form in this sum is $dF$ for a smooth function $F$. Chapter 4 proves that the sum fills all of the first cohomology with complex coefficients.
 
 ::: example ex:sdf-norms (Norms on two surfaces)
 On $X = \mathbb{C}/\Lambda$, $\| dz \|^2 = 2 \int_X dx \wedge dy$, twice the area of a period parallelogram. For $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ with $\operatorname{Im}(\omega_2/\omega_1) > 0$ this is $2 \operatorname{Im}(\bar{\omega}_1 \omega_2)$. So the norm is given by the periods, which Chapter 7 extends to all compact surfaces.

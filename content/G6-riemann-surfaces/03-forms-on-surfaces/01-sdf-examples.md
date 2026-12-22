@@ -54,7 +54,7 @@ Since $u = v^2 + \cdots$, the first has a double zero at $\infty$, and the secon
 The surface $y^2 = x^5 - 1$ over the $x$-sphere, drawn flat, with $\infty$ on the right. The crosses are the five roots of $x^5 - 1$, where the two sheets meet. (a) $dx/y$ has one double zero, at the single point over $\infty$. (b) $x \, dx/y$ has two simple zeros, the points $(0, \pm i)$ over $x = 0$. Neither has a pole.
 :::
 
-If $c_0 \, dx/y + c_1 x \, dx/y = 0$, then $c_0 + c_1 x = 0$ at infinitely many points, so $c_0 = c_1 = 0$. So we have found $0$, $1$ and $2$ independent differentials without poles on surfaces of genus $0$, $1$ and $2$. The question of this chapter is how many a compact surface has. @exr:sdf-upper-bound shows that there are at most $g$ on a surface of genus $g$, and Chapter 6 that there are exactly $g$.
+If $c_0 \, dx/y + c_1 x \, dx/y = 0$, then $c_0 + c_1 x = 0$ at infinitely many points, so $c_0 = c_1 = 0$. So we have found $0$, $1$ and $2$ independent differentials without poles on surfaces of genus $0$, $1$ and $2$.
 
 ::: check chk:sdf-examples
 1. Write $z \, dz$ and $dz/z$ on $\mathbb{P}^1$ in the chart $w = 1/z$, and find their zeros and poles.

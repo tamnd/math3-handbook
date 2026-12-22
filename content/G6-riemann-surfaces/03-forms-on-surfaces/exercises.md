@@ -6,7 +6,7 @@ title: Exercises
 On $\mathbb{P}^1$ let $w = 1/z$.
 
 1. Find the order of $dz$ at $\infty$, and of $z^n \, dz$ at $0$ and at $\infty$ for each $n \in \mathbb{Z}$.
-2. Let $R = p/q$ with polynomials $p$ and $q$ without common zeros. Show that $\operatorname{ord}_\infty (R \, dz) = \deg q - \deg p - 2$.
+2. Let $R = p/q$ with polynomials $p$ and $q$ without common zeros, $p \neq 0$. Show that $\operatorname{ord}_\infty (R \, dz) = \deg q - \deg p - 2$.
 3. Deduce that $\deg (R \, dz) = -2$, without @thm:sdf-degree.
 :::
 
@@ -112,7 +112,7 @@ Let $X$ be a compact Riemann surface of genus $g$, so $H_1(X, \mathbb{Z}) \cong 
 ::: exercise exr:sdf-three-kinds {level=4 source=riemann1857}
 An Abelian integral is an integral $\int_{p_0}^p \omega$ of a meromorphic differential $\omega$ on a compact surface $X$. It is of the first kind if $\omega$ is holomorphic, of the second kind if $\omega$ has poles and only residues $0$, and of the third kind otherwise.
 
-1. Show that the value at $p$ is determined by $\omega$, $p_0$ and $p$ up to the periods of $\omega$ on $X \setminus P$, where $P$ is the set of the poles. Show that these periods contain $2 \pi i \operatorname{Res}_q \omega$ for each $q \in P$.
+1. Let $P$ be the set of the poles, and let $p_0, p \notin P$. Show that the value at $p$ is determined by $\omega$, $p_0$ and $p$ up to the periods of $\omega$ on $X \setminus P$. Show that these periods contain $2 \pi i \operatorname{Res}_q \omega$ for each $q \in P$.
 2. On $y^2 = x^3 - x$, find the kinds of $dx/y$, $x \, dx/y$ and $dx/((x - 2) y)$, with all poles and residues.
 3. Let $\omega$ be of the second kind. Show that near each pole $\int \omega$ is a single-valued meromorphic function.
 4. Read how Riemann fixes an integral on his surface by its singularities and by the real parts of its periods, and compare with the pole constraint @eq:sdf-pole-constraint.

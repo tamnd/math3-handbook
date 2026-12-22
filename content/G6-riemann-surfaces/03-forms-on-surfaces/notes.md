@@ -18,4 +18,4 @@ In Mathlib [@mathlib2026], the integral of a function round a circle is `circleI
 
 ## Other books
 
-Springer [@springer1957] treats differentials and their periods in detail, and proves the existence theorems by the method of orthogonal projection that Chapter 4 follows. Forster [@forster1981] develops the calculus of $\partial$ and $\bar{\partial}$ and the residue theorem in his Sections 9 and 10. Miranda [@miranda1995] works with differentials in charts. Donaldson [@donaldson2011] uses the forms and the inner product of Section 3.7 for his proof of the main existence theorem.
+Springer [@springer1957] treats differentials, their periods and the existence theorems in detail. Forster [@forster1981] develops the calculus of $\partial$ and $\bar{\partial}$ and the residue theorem in his Sections 9 and 10.

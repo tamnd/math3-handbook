@@ -7895,11 +7895,11 @@ symbols:
         meaning: the order of a meromorphic differential omega at a point p, as ord_p omega
   # G6 Riemann Surfaces, Chapter 3
   - latex: '\partial .'
-    meaning: the part of type (1, 0) of the exterior derivative on a Riemann surface, as partial f and partial omega
+    meaning: "on a Riemann surface: for a function f, the part of type (1, 0) of df; for a 1-form omega, d of its part of type (0, 1)"
     concept: dolbeault-operator
     volume: G6
   - latex: '\bar{\partial} .'
-    meaning: the Dolbeault operator, the part of type (0, 1) of the exterior derivative on a Riemann surface
+    meaning: "the Dolbeault operator on a Riemann surface: for a function f, the part of type (0, 1) of df; for a 1-form omega, d of its part of type (1, 0)"
     concept: dolbeault-operator
     volume: G6
   - latex: '.^{1,0}'
