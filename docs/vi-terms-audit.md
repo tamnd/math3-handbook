@@ -2446,6 +2446,16 @@ A7 Chapter 6 (Hilbert's Nullstellensatz) chose these words. The registry gives �
 | Hilbert ring; structure map | vành Hilbert; ánh xạ cấu trúc |
 | double contact; doubly exponential; Gaussian elimination | tiếp xúc kép; hàm mũ kép; phép khử Gauss |
 
+A7 Chapter 7 (Krull's principal ideal theorem) chose these words. The registry gives bổ đề tránh nguyên tố, độ cao của một iđêan, định lý iđêan chính Krull and định lý độ cao Krull. Affine is afin from this chapter on.
+
+| English | Vietnamese |
+|---|---|
+| hypersurface; cylinder; cone over $C$ | siêu mặt; mặt trụ; nón trên $C$ |
+| local homomorphism; flat (map); regular local ring | đồng cấu địa phương; phẳng (đồng cấu phẳng); vành địa phương chính quy |
+| ideal of definition; nilpotent ideal; coprime | iđêan định nghĩa; iđêan lũy linh; nguyên tố cùng nhau |
+| test for unique factorization; up to radicals | tiêu chuẩn phân tích duy nhất; nếu chỉ xét đến căn |
+| (2×2) minors; fibre bound | định thức con (cấp 2×2); chặn theo thớ |
+
 G6 Chapter 1 (Riemann surfaces and holomorphic maps) chose these words. The running surfaces of the book are the mặt xuyên suốt, as in the front matter. From Chapter 2 on, a ramification point (on the upper surface) is điểm phân nhánh and a branch point (on the lower surface) stays điểm rẽ nhánh; the ramification index is chỉ số phân nhánh.
 
 | English | Vietnamese |
