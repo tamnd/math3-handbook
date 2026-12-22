@@ -6,7 +6,7 @@ If we have many signals of one kind, for example small pieces of pictures, we ca
 
 Let $y_1, \dots, y_n \in \mathbb{R}^m$ be the data, and $Y$ the $m \times n$ matrix with these columns. We look for an $m \times N$ matrix $D$ with unit columns and an $N \times n$ matrix $X$ with $k$-sparse columns such that $DX$ is close to $Y$. This is **dictionary learning**:
 $$ \text{minimize } \lVert Y - DX \rVert_F \quad \text{subject to} \quad \lVert d_j \rVert = 1 , \ \lVert x_i \rVert_0 \le k . $$ {#eq:sprs-learning}
-Here $\lVert \cdot \rVert_F$ is the Frobenius norm, the square root of the sum of the squares of all entries. The column $x_i$ of $X$ is the *code* of $y_i$.
+Here $\lVert \cdot \rVert_F$ is the Frobenius norm, the square root of the sum of the squares of all entries. The column $x_i$ of $X$ is the *code* of $y_i$. The columns of $D$ need not span $\mathbb{R}^m$ here. So the pursuit stops also when the residual is orthogonal to all columns.
 
 For fixed $D$ each code is a sparse approximation of one vector $y_i$. For fixed $X$ the best $D$ solves a least squares problem. The learning method alternates between the two.
 
@@ -72,7 +72,7 @@ Left: the $8$ learned columns as pictures of $4 \times 4$ points, from the first
 
 In practice one keeps the best result of several starts. The method with the update @eq:sprs-update is called the method of optimal directions [@engan1999]. The K-SVD method updates one column at a time, together with its row of coefficients, by a singular value decomposition [@aharonelad2006]. This update does not increase the error either.
 
-The error can reach $0$ here because the bars have the coherence $\frac14$. Since $2 < \frac12(1 + 4)$, the coding step finds the exact codes once $D$ holds the bars (@thm:sprs-pursuit).
+The error can reach $0$ here because the bars have the coherence $\frac14$. Since $2 < \frac12(1 + 4)$, the coding step finds the exact codes once $D$ holds the bars. This is @thm:sprs-pursuit, applied in the span of the bars.
 
 ::: check chk:sprs-learning
 1. Why do we ask for unit columns in @eq:sprs-learning?

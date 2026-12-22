@@ -63,6 +63,7 @@ D[0] = C[0]
 G = inverse(D)
 assert round(SIGMA, 4) == 0.4966 and round(LEVEL, 4) == 1.8488 and int(np.count_nonzero(D[1:])) == 21
 assert round(float(np.sum((Y - F) ** 2)), 2) == 253.70 and round(float(np.sum((G - F) ** 2)), 2) == 73.47
+assert abs(C[0]) > 8 and int(np.count_nonzero(np.abs(C[1:]) > 8)) == 7
 
 ALT = ("Three panels. Left: a noisy record of a ramp, a low plateau and a high plateau. Middle: its Haar coefficients on "
        "a logarithmic axis of the index with two lines at 1.85 and -1.85. The coefficients with a large index lie "

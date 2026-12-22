@@ -12,7 +12,7 @@ Let $A$ be a dictionary and $y \in \mathbb{K}^m$. **Orthogonal matching pursuit*
 3. Set $r_n = y - A x^{(n)}$. This is the *residual*.
 :::
 
-The second step is a least squares problem, so $A x^{(n)}$ is the projection of $y$ on the span of the chosen columns. The residual is orthogonal to these columns: $\langle a_j, r_n \rangle = 0$ for $j \in S_n$ (@prop:orth-projection-matrix). This has three consequences.
+The second step is a least squares problem, so $A x^{(n)}$ is the projection of $y$ on the span of the chosen columns. The residual is orthogonal to these columns: $\langle a_j, r_n \rangle = 0$ for $j \in S_n$ (@thm:hilb-decomposition). This has three consequences.
 
 - As long as $r_n \ne 0$, some column has a nonzero product with $r_n$, since the columns span $\mathbb{K}^m$. So each step chooses a new index.
 - The new column is not in the span of the old ones, since they are orthogonal to $r_n$ and it is not. So the chosen columns are independent, and the least squares problem has one solution.
@@ -33,7 +33,8 @@ The program extends an orthonormal basis `q` of the span of the chosen columns b
 
 ```go file=examples/C6/sparse/pursuit.go region=pursuit
 // Pursuit runs orthogonal matching pursuit on y with the unit columns a,
-// for at most k steps, and stops when the residual has norm at most tol.
+// for at most k steps, and stops when the residual or its largest product with
+// a column has size at most tol.
 func Pursuit(a [][]complex128, y []complex128, k int, tol float64) []complex128 {
     r := append([]complex128(nil), y...)
     var set []int           // the chosen columns
@@ -45,6 +46,9 @@ func Pursuit(a [][]complex128, y []complex128, k int, tol float64) []complex128 
             if p := cmplx.Abs(Dot(a[j], r)); p > size {
                 best, size = j, p
             }
+        }
+        if size <= tol {
+            break // the residual is orthogonal to all columns
         }
         u, row := append([]complex128(nil), a[best]...), []complex128(nil)
         for _, qi := range q {

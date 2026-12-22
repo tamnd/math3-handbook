@@ -27,10 +27,11 @@ SIZES = [np.sort(np.abs(c))[::-1] for c in (F, np.fft.fft(F) / N ** 0.5, haar(F)
 NORM = np.linalg.norm(F)
 assert all(abs(np.linalg.norm(s) - NORM) < 1e-9 for s in SIZES)
 assert [round(float(np.linalg.norm(s[20:]) / NORM), 4) for s in SIZES] == [0.9216, 0.1959, 0.0287]
+assert round(float(SIZES[1][59]), 2) == 0.56 and round(float(SIZES[2][37]), 2) == 0.05
 
 ALT = ("Two panels. Left: a signal on [0, 1] that rises from 0 to 2.4, falls to -2 at 0.4 and jumps to 3 at 0.7. Right: "
        "the sizes of its 60 largest coefficients on a logarithmic scale. The samples stay near 3, the Fourier "
-       "coefficients fall slowly to 0.57, and the Haar coefficients fall in steps to 0.05 after 37 terms.")
+       "coefficients fall slowly to 0.56, and the Haar coefficients fall in steps to 0.05 after 37 terms.")
 
 
 @figure("c6-sprs-coefficients", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", ratios=(1, 1.35), alt=ALT)

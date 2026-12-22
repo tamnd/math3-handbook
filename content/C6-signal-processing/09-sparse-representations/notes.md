@@ -12,7 +12,7 @@ The method of optimal directions is from 1999 [@engan1999], and K-SVD from 2006 
 
 ## Where it goes
 
-The theorems of this chapter allow at most about $\frac{1}{2\mu}$ nonzero entries. For $N \ge 2m$ this is at most of the order $\sqrt m$, by the Welch bound. Chapter 10 takes random matrices and replaces the coherence by a condition on all sets of $k$ columns. Then $k$ can grow almost like $m$.
+The theorems on the two methods allow at most about $\frac{1}{2\mu}$ nonzero entries. For $N \ge 2m$ this is at most of the order $\sqrt m$, by the Welch bound. Chapter 10 takes random matrices and replaces the coherence by a condition on all sets of $k$ columns. Then $k$ can grow almost like $m$.
 
 ## Other books
 

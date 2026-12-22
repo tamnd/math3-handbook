@@ -49,7 +49,8 @@ func Apply(a [][]complex128, x []complex128) []complex128 {
 // region pursuit
 
 // Pursuit runs orthogonal matching pursuit on y with the unit columns a,
-// for at most k steps, and stops when the residual has norm at most tol.
+// for at most k steps, and stops when the residual or its largest product with
+// a column has size at most tol.
 func Pursuit(a [][]complex128, y []complex128, k int, tol float64) []complex128 {
 	r := append([]complex128(nil), y...)
 	var set []int           // the chosen columns
@@ -61,6 +62,9 @@ func Pursuit(a [][]complex128, y []complex128, k int, tol float64) []complex128 
 			if p := cmplx.Abs(Dot(a[j], r)); p > size {
 				best, size = j, p
 			}
+		}
+		if size <= tol {
+			break // the residual is orthogonal to all columns
 		}
 		u, row := append([]complex128(nil), a[best]...), []complex128(nil)
 		for _, qi := range q {

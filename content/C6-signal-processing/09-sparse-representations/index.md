@@ -24,6 +24,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From A1 you need orthogonal projections (@prop:orth-projection-matrix), least squares (@thm:least-squares-unique) and null spaces (@def:null-space). From N7 you need Parseval's identity (@thm:hilb-parseval) and the Haar system (@prop:hilb-haar-complete). From P1 you need the normal law (@def:normal-law) and the bound for a union of events (@thm:union-bound). From C4 you need soft thresholding (@def:prox-soft-thresholding) and linear programs (@def:lpsx-linear-program). Section 9.5 continues the Donoho-Stark inequality (@thm:uncp-donoho-stark).
+From A1 you need least squares (@thm:least-squares-unique) and null spaces (@def:null-space). From N7 you need orthogonal projections (@thm:hilb-decomposition), Parseval's identity (@thm:hilb-parseval) and the Haar system (@prop:hilb-haar-complete). From P1 you need the normal law (@def:normal-law) and the bound for a union of events (@thm:union-bound). From C4 you need soft thresholding (@def:prox-soft-thresholding) and linear programs (@def:lpsx-linear-program). Section 9.5 continues the Donoho-Stark inequality (@thm:uncp-donoho-stark).
 
 Here $\mathbb{K}$ is $\mathbb{R}$ or $\mathbb{C}$, and $\langle u, v \rangle = \sum_i \overline{u_i} v_i$. The norm $\lVert x \rVert$ without a subscript is the Euclidean one. A matrix $A$ has $m$ rows and $N$ columns $a_1, \dots, a_N$. For a set $S$ of indices, $A_S$ is the matrix of the columns $a_j$ with $j \in S$, and $x_S$ holds the entries of $x$ with these indices.

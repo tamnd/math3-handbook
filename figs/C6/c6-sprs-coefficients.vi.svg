@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.16pt" height="147.63pt" viewBox="0 0 357.16 147.63">
 <!-- figure c6-sprs-coefficients from figs/C6/c6-sprs-coefficients.py, function coefficients; fig:sprs-coefficients -->
-<metadata id="m3-figure">{"name": "c6-sprs-coefficients", "source": "figs/C6/c6-sprs-coefficients.py", "function": "coefficients", "labels": ["fig:sprs-coefficients"], "sha256": "f2eb1392265bc15ef9735dc9104bad0aef687472c7ba4ba34a0453ff6819f004", "alt": "Two panels. Left: a signal on [0, 1] that rises from 0 to 2.4, falls to -2 at 0.4 and jumps to 3 at 0.7. Right: the sizes of its 60 largest coefficients on a logarithmic scale. The samples stay near 3, the Fourier coefficients fall slowly to 0.57, and the Haar coefficients fall in steps to 0.05 after 37 terms."}</metadata>
+<metadata id="m3-figure">{"name": "c6-sprs-coefficients", "source": "figs/C6/c6-sprs-coefficients.py", "function": "coefficients", "labels": ["fig:sprs-coefficients"], "sha256": "de5cde8d6313ec9a0a48f58f0955158bb61fdd7bf3f177e7d56791586993fc71", "alt": "Two panels. Left: a signal on [0, 1] that rises from 0 to 2.4, falls to -2 at 0.4 and jumps to 3 at 0.7. Right: the sizes of its 60 largest coefficients on a logarithmic scale. The samples stay near 3, the Fourier coefficients fall slowly to 0.56, and the Haar coefficients fall in steps to 0.05 after 37 terms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

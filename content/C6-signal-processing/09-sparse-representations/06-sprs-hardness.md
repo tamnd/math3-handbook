@@ -30,7 +30,7 @@ The list $\{1,2,3\}, \{1,2,4\}, \{3,5,6\}, \{4,5,6\}$ has the exact cover $\{1,2
 The list $\{1,2,3\}, \{1,4,5\}, \{2,4,6\}, \{3,5,6\}$ has no exact cover, because any two of its triples share one element. The columns of $B$ are independent here, and each element lies in two triples. So $x = (\frac12, \frac12, \frac12, \frac12)$ is the only solution, and it has $4$ nonzero entries.
 :::
 
-The proposition concerns all matrices with entries $0$ and $1$. It does not say that the problem is hard for the dictionaries of Section 9.4. If $\mu$ is small and $y$ has a sufficiently sparse representation, two fast methods find it. The next two sections prove this. The Link section at the end of the chapter returns to the hardness.
+The proposition concerns matrices with entries $0$ and $1$ and three ones in each column. It does not say that the problem is hard for the dictionaries of Section 9.4. If $\mu$ is small and $y$ has a sufficiently sparse representation, two fast methods find it. The next two sections prove this. The Link section at the end of the chapter returns to the hardness.
 
 ::: check chk:sprs-hardness
 1. How does the number of sets of $k$ columns grow if we double $N$ and keep $k = 2$?

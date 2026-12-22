@@ -32,12 +32,12 @@ $$ \lVert f - f_K \rVert^2 = \sum_{|n| > K} |\hat f(n)|^2 = \frac{1}{4\pi^2} \su
 Since $K \sum_{|n| > K} n^{-2} \to 2$, the product of $K$ and this sum tends to $\frac{1}{2\pi^2} \sum_l s_l^2$.
 :::
 
-A jump touches one Haar interval on each level, so it costs one large coefficient per level. A sinusoid is spread over the whole interval, and the jump affects all of them.
+A jump touches one Haar interval on each level, so it costs one large coefficient per level. The sinusoids are spread over the whole interval, and the jump affects all of them (@fig:sprs-jump).
 
 ::: example ex:sprs-step (One step in both bases)
 Let $f = 1$ on $[0, \frac13)$ and $f = 0$ on $[\frac13, 1)$. Then $\lVert f \rVert^2 = \frac13$, and the constant term has the coefficient $\frac13$. On each level $j$ exactly one interval contains $\frac13$. The jump divides this interval in the ratio $1 : 2$ or $2 : 1$, because $2^j \cdot \frac13$ has the fractional part $\frac13$ or $\frac23$. In both cases the coefficient has the size $2^{j/2} \cdot \frac13 2^{-j}$ and the square $\frac19 2^{-j}$. So the best $k \ge 1$ terms are the constant and the levels $0, \dots, k-2$, and $\lVert f - f_k \rVert^2 = \sum_{j \ge k - 1} \frac19 2^{-j} = \frac49 \, 2^{-k}$. The function has no slopes, so the error falls much faster than $\frac1k$. For $k = 4, 8, 16$ its square is $0.027778$, $0.0017361$ and $0.0000068$.
 
-In the Fourier basis $|\hat f(n)|^2 = \frac{\sin^2(\pi n/3)}{\pi^2 n^2}$. The squared errors for $|n| \le 4, 8, 16$, that is for $9$, $17$ and $33$ terms, are $0.02275$, $0.01119$ and $0.00615$. With two jumps of height $1$, @eq:sprs-fourier-jump predicts $\frac{1}{\pi^2 K}$, and this is $0.00633$ for $K = 16$.
+In the Fourier basis $|\hat f(n)|^2 = \frac{\sin^2(\pi n/3)}{\pi^2 n^2}$. The squared errors for $|n| \le 4, 8, 16$, that is for $9$, $17$ and $33$ terms, are $0.02275$, $0.01119$ and $0.00615$. With two jumps of height $1$, @eq:sprs-fourier-jump predicts $\frac{1}{\pi^2 K}$, and this is $0.00633$ for $K = 16$. The largest coefficients in place of the lowest frequencies improve the constant, not the order: the best $17$ terms have the squared error $0.00841$ in place of $0.01119$.
 :::
 
 ::: figure fig:sprs-jump {fig=c6-sprs-jump width=0.95}

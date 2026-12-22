@@ -21,7 +21,7 @@ By @prop:prox-soft-thresholding this rule minimizes $\frac12 \lVert u - c \rVert
 
 ## Comparison with an oracle
 
-How good can such a rule be? Suppose that an *oracle* tells us which $\theta_i$ have $|\theta_i| > \sigma$. We keep $c_i$ for these indices, with the mean square error $\sigma^2$ for each. We put $0$ for the others, with the error $\theta_i^2$. The total is $\sum_i \min(\theta_i^2, \sigma^2)$. No choice of indices that is made before we see the data gives a smaller mean. Thresholding is worse only by a factor of about $2 \log N$.
+How good can such a rule be? Suppose that an *oracle* tells us which $\theta_i$ have $|\theta_i| > \sigma$. We keep $c_i$ for these indices, with the mean square error $\sigma^2$ for each. We put $0$ for the others, with the error $\theta_i^2$. The total is $\sum_i \min(\theta_i^2, \sigma^2)$. No choice of indices that is made before we see the data gives a smaller mean. Up to an extra term of the order $\sigma^2 \log N$, thresholding is worse only by a factor of about $2 \log N$.
 
 ::: theorem thm:sprs-oracle (Donoho and Johnstone)
 Let $N \ge 2$, $c_i = \theta_i + \sigma w_i$ with standard normal variables $w_1, \dots, w_N$, and $\lambda = \sigma \sqrt{2 \log N}$. Then
@@ -71,11 +71,13 @@ $$ \hat f = (5.71, 5.71, 5.12, 6.29, 10.29, 10.29, 6.29, 6.29) . $$
 The mean $7$ is kept, and the small differences are gone.
 :::
 
+@fig:sprs-threshold shows the program at work on a longer record.
+
 ::: figure fig:sprs-threshold {fig=c6-sprs-threshold width=0.95}
-Left: the signal of @fig:sprs-coefficients at $1024$ points with noise of $\sigma = 0.5$. Middle: its Haar coefficients and the level $\pm 1.85$. Seven coefficients larger than $8$ are not drawn. Right: the result, with the signal in gray.
+Left: the signal of @fig:sprs-coefficients at $1024$ points with noise of $\sigma = 0.5$. Middle: its Haar coefficients and the level $\pm 1.85$. The coefficient of the constant and seven others of a size above $8$ are not drawn. Right: the result, with the signal in gray.
 :::
 
-For the record in @fig:sprs-threshold the program estimates $\sigma$ as $0.4966$. It keeps $21$ of the $1023$ coefficients that it tests. The squared error falls from $253.7$ to $73.5$. The oracle bound @eq:sprs-oracle gives $128.4$ for its mean. The result is a staircase where the signal is a ramp.
+The program estimates $\sigma$ as $0.4966$. It keeps $21$ of the $1023$ coefficients that it tests. The squared error falls from $253.7$ to $73.5$. The oracle bound @eq:sprs-oracle with the true $\sigma$ gives $128.4$ for its mean. The result is a staircase where the signal is a ramp.
 
 ::: check chk:sprs-denoising
 1. What does the method return if all coefficients except the first are below the level?

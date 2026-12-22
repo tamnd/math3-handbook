@@ -28,7 +28,7 @@ The **mutual coherence** of a dictionary $A$ is
 $$ \mu(A) = \max_{i \ne j} |\langle a_i, a_j \rangle| . $$ {#eq:sprs-coherence}
 :::
 
-We write $\mu$ when the dictionary is fixed. By the Cauchy-Schwarz inequality (@thm:cauchy-schwarz), $0 \le \mu \le 1$. For $N > m$ we have $\mu > 0$, since $\mathbb{K}^m$ holds at most $m$ orthonormal vectors. The products of all pairs are the entries of $A^* A$, so $\mu$ costs about $mN^2$ operations. In the example with three columns, $\operatorname{spark}(A) = 3$ and $\mu = \frac{1}{\sqrt2}$.
+We write $\mu$ when the dictionary is fixed. By the Cauchy-Schwarz inequality (@thm:cip-cauchy-schwarz), $0 \le \mu \le 1$. For $N > m$ we have $\mu > 0$, since $\mathbb{K}^m$ holds at most $m$ orthonormal vectors. The products of all pairs are the entries of $A^* A$, so $\mu$ costs about $mN^2$ operations. In the example with three columns, $\operatorname{spark}(A) = 3$ and $\mu = \frac{1}{\sqrt2}$.
 
 ::: lemma lem:sprs-null-vector (Vectors of the null space are spread out)
 Let $A$ be a dictionary with coherence $\mu$, and let $Av = 0$. Then for each $i$
@@ -45,7 +45,7 @@ So $|v_i| \le \mu \sum_{j \ne i} |v_j| = \mu (\lVert v \rVert_1 - |v_i|)$. Solve
 Let $A$ be a redundant dictionary with coherence $\mu$.
 
 1. If $\lVert x \rVert_0 < \frac12 \operatorname{spark}(A)$ and $y = Ax$, then every other representation $z$ of $y$ has $\lVert z \rVert_0 > \lVert x \rVert_0$.
-2. If $2k \ge \operatorname{spark}(A)$, then two different $k$-sparse vectors have the same image under $A$.
+2. If $2k \ge \operatorname{spark}(A)$, then there are two different $k$-sparse vectors with the same image under $A$.
 3. $\operatorname{spark}(A) \ge 1 + \frac1\mu$.
 
 So a representation with fewer than $\frac12 \big( 1 + \frac1\mu \big)$ nonzero entries is the only sparsest one.
@@ -61,6 +61,8 @@ Part 2. Let $Av = 0$ with $v \ne 0$ and $\lVert v \rVert_0 = \operatorname{spark
 Part 3. Let $v \ne 0$ with $Av = 0$ and $s = \lVert v \rVert_0 = \operatorname{spark}(A)$. Add @eq:sprs-null-vector over the $s$ indices of the support: $\lVert v \rVert_1 \le \frac{s \mu}{1 + \mu} \lVert v \rVert_1$. So $s \ge \frac{1 + \mu}{\mu}$. The last claim follows from parts 1 and 3.
 :::
 
+For $N = m$ the columns of a dictionary are a basis. Then every representation is unique, so the last claim holds for $\mu > 0$ too.
+
 How small can the coherence be? Many unit vectors cannot be nearly orthogonal in pairs.
 
 ::: proposition prop:sprs-welch (Welch bound)
@@ -75,7 +77,7 @@ The bound can be attained (@exr:sprs-three-vectors). For $m = 64$ and $N = 128$ 
 ::: example ex:sprs-spikes-cosines (Spikes and cosines)
 Let the columns be the unit vectors $e_0, \dots, e_{m-1}$ of $\mathbb{R}^m$ and the vectors
 $$ c_k(n) = \sqrt{\tfrac2m} \cos\!\Big( \frac{\pi k (n + \frac12)}{m} \Big) \quad (1 \le k < m) , \qquad c_0(n) = \tfrac{1}{\sqrt m} . $$ {#eq:sprs-cosines}
-The vectors $c_k$ form an orthonormal basis of $\mathbb{R}^m$, the cosine basis that Section 8.3 uses for pictures. The largest product is $\mu = \sqrt{\frac2m} \cos \frac{\pi}{2m}$, at $n = 0$ and $k = 1$ among other places. @fig:sprs-coherence shows $m = 16$, where $\mu = 0.35185$.
+The vectors $c_k$ form an orthonormal basis of $\mathbb{R}^m$, the cosine basis that Section 8.7 uses for pictures. Let $m$ be a power of $2$. Then the largest product is $\mu = \sqrt{\frac2m} \cos \frac{\pi}{2m}$, at $n = 0$ and $k = 1$ among other places. @fig:sprs-coherence shows $m = 16$, where $\mu = 0.35185$.
 
 For $m = 64$, $\mu = 0.17672$ and $\frac12 (1 + \frac1\mu) = 3.33$. So a representation with at most $3$ nonzero entries is the only sparsest one.
 :::

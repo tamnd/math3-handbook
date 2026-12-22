@@ -117,6 +117,11 @@ func TestStep(t *testing.T) {
 		}
 	}
 	want(t, "prediction", 1/(16*math.Pi*math.Pi), 5, 0.00633)
+	e = 1.0/3 - 1.0/9 // the best 17 terms: the pairs with n not divisible by 3
+	for _, n := range []float64{1, 2, 4, 5, 7, 8, 10, 11} {
+		e -= 2 * math.Pow(math.Sin(math.Pi*n/3)/(math.Pi*n), 2)
+	}
+	want(t, "best 17", e, 5, 0.00841)
 	// The ramp t in 2^n steps: the error is 1/(sqrt 12 k).
 	x := make([]float64, 1<<12)
 	for i := range x {
@@ -294,6 +299,14 @@ func TestByHand(t *testing.T) {
 
 // The greedy method on 1000 random vectors within the bound of thm:sprs-pursuit.
 func TestPursuit(t *testing.T) {
+	// Columns that do not span the space: the method stops at the projection.
+	a := [][]complex128{col(1, 1, 0, 0), col(1, 0, 1, 0)}
+	if x := Pursuit(a, col(1, 1, 2, 3), 2, 1e-9); !near(x, col(1, 1, 2)) {
+		t.Error("outside the span:", x)
+	}
+	if x := Pursuit(a, col(1, 0, 0, 3), 2, 1e-9); !near(x, col(1, 0, 0)) {
+		t.Error("orthogonal to all columns:", x)
+	}
 	a, r := Spikes(64, Sinusoid), Rand(9)
 	for range 1000 {
 		k := 1 + r.Int(4)
