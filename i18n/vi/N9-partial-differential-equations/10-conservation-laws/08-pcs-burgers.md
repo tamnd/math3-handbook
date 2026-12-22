@@ -1,7 +1,7 @@
 ---
 title: "Độ nhớt"
 source: content/N9-partial-differential-equations/10-conservation-laws/08-pcs-burgers.md
-source_hash: "061a8417"
+source_hash: "3bfbfbbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Ta lấy tích phân phương trình như trong các mục trước. Nếu $U_x 
 $$ u = -2\varepsilon \frac{\phi_x}{\phi} . $$ {#eq:pcs-cole-hopf}
 Đây là **phép biến đổi Cole-Hopf**, được Hopf [@hopf1950] và Cole [@cole1951] tìm ra.
 
-::: proposition prop:pcs-cole-hopf (Phương trình Burgers có độ nhớt)
+::: proposition prop:pcs-cole-hopf (Phương trình Burgers có độ nhớt) {lean="none: Mathlib has no Cole-Hopf transform and no differentiation under the integral for this heat convolution"}
 Cho $\varepsilon > 0$, cho $g$ đo được với $|g| \le B$, và đặt $G(x) = \int_0^x g(y) \, dy$. Đặt $A(y; x, t) = \frac{(x - y)^2}{2t} + G(y)$ và
 $$ u^\varepsilon(x, t) = \frac{\int_{-\infty}^\infty \frac{x - y}{t} \, e^{-A(y; x, t)/(2\varepsilon)} \, dy}{\int_{-\infty}^\infty e^{-A(y; x, t)/(2\varepsilon)} \, dy} \qquad (t > 0) . $$ {#eq:pcs-cole-hopf-solution}
 Khi đó $u^\varepsilon$ có đạo hàm liên tục mọi cấp khi $t > 0$, là nghiệm của @eq:pcs-viscous-burgers ở đó, và thỏa mãn $|u^\varepsilon| \le B$. Nếu $g$ liên tục tại $x_0$ thì $u^\varepsilon(x, t) \to g(x_0)$ khi $(x, t) \to (x_0, 0)$.
@@ -38,7 +38,7 @@ Khi đó $u^\varepsilon$ có đạo hàm liên tục mọi cấp khi $t > 0$, l�
 
 Hàm $A$ trong số mũ chính là hàm @eq:pcs-action của công thức Lax-Oleinik, vì $L(q) = \frac12 q^2$. Đây là lý do cho định lý tiếp theo. Số $u^\varepsilon(x, t)$ là trung bình của $\frac{x - y}{t}$ với một trọng số lớn nhất tại nơi $A$ nhỏ nhất. Với $\varepsilon$ nhỏ, toàn bộ trọng số nằm gần điểm cực tiểu.
 
-::: theorem thm:pcs-vanishing (Độ nhớt nhỏ)
+::: theorem thm:pcs-vanishing (Độ nhớt nhỏ) {lean="none: needs the Laplace method for the integrals of the Cole-Hopf formula and the Lax-Oleinik formula, which Mathlib does not have"}
 Cho $g$ bị chặn và đo được, cho $u^\varepsilon$ là hàm @eq:pcs-cole-hopf-solution, và cho $u$ là nghiệm entropy của phương trình Burgers @eq:pcs-burgers với dữ kiện $g$, cho bởi @eq:pcs-lax-oleinik. Khi đó
 $$ u^\varepsilon(x, t) \to u(x, t) \qquad \text{khi } \varepsilon \to 0 $$ {#eq:pcs-vanishing}
 tại mỗi điểm $(x, t)$ với $t > 0$ và $x \notin N_t$, tức là tại những nơi $A(\cdot; x, t)$ có đúng một điểm cực tiểu. Với mỗi $t$, đó là mọi $x$ trừ một tập đếm được, nên chúng là hầu hết mọi điểm. Ngoài ra $\int_{-R}^R |u^\varepsilon(x, t) - u(x, t)| \, dx \to 0$ với mọi $t > 0$ và $R > 0$.
