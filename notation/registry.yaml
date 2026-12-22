@@ -1518,8 +1518,6 @@ symbols:
     local:
       - meaning: a natural transformation from a functor F to a functor G, as F => G
         scope: F6
-      - meaning: the convergence of a spectral sequence to its limit
-        scope: A10
       - meaning: parallel reduction of λ-terms, any set of redexes contracted at once
         scope: F7/01-untyped-lambda
       - meaning: the arrow of a sequent, with the formulas on the left and the formula on the right
@@ -1530,6 +1528,8 @@ symbols:
         scope: F7/07-dependent-types
       - meaning: weak convergence of laws, as \mu_n \Rightarrow \mu
         scope: P3
+      - meaning: the convergence of a spectral sequence to its limit
+        scope: A10
   - latex: '. \Leftrightarrow .'
     meaning: if and only if, the biconditional of two statements
     concept: biconditional
@@ -2023,6 +2023,8 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
+      - scope: A10/05-ext-tor
+        meaning: 'the free graded module over a polynomial ring S with its generator in degree a, as S(-a)'
       - scope: F5/02-turing-machines
         meaning: the most steps that a machine with n states takes before halting
       - scope: D1
@@ -2043,8 +2045,6 @@ symbols:
         meaning: a Steiner system, as S(t, k, v)
       - scope: A7/13-groebner-bases
         meaning: the S-polynomial of two nonzero polynomials f and g, as S(f, g)
-      - scope: A10/05-ext-tor
-        meaning: 'the free graded module over a polynomial ring S with its generator in degree a, as S(-a)'
       - scope: G13/02-spectrum-of-a-ring
         meaning: the set of the elements of a ring A that have no zero on a basic open set U of Spec A, as S(U)
   - latex: '\operatorname{mesh}(.)'
@@ -2700,12 +2700,12 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
+      - scope: A10/05-ext-tor
+        meaning: 'the class of an extension of modules in Ext^1'
       - meaning: the Ackermann code of a hereditarily finite set, as c(x)
         scope: F3/01-paradoxes-axioms
       - meaning: the covariance function of a process
         scope: P3/13-brownian-motion
-      - scope: A10/05-ext-tor
-        meaning: 'the class of an extension of modules in Ext^1'
   - latex: 'x^{\overline{n}}'
     meaning: the rising factorial, the product of the n factors x, x + 1, up to x + n - 1
     concept: rising-factorial
@@ -4766,8 +4766,6 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
-      - scope: A10/12-derived-categories
-        meaning: 'the class of a complex X whose cohomology is in two degrees, as e(X)'
       - meaning: the chosen leader of the coset with the syndrome s, as e(s)
         scope: D5/02-linear-codes
       - scope: A7/09-hilbert-samuel
@@ -4778,6 +4776,8 @@ symbols:
         meaning: the energy in the slice of a cone at the time t, as e(t)
       - scope: T2/04-ramification
         meaning: the ramification index of a prime P of L over the prime p = P \cap K of K, as e(P/p)
+      - scope: A10/12-derived-categories
+        meaning: 'the class of a complex X whose cohomology is in two degrees, as e(X)'
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -5218,6 +5218,8 @@ symbols:
     concept: givens-rotation
     volume: C3
     local:
+      - scope: A10/07-lie-hochschild
+        meaning: 'the Casimir element of sl_2, ef + fe + h^2/2'
       - scope: N7/01-banach-spaces
         meaning: the space of the convergent real sequences, with the sup norm
       - scope: P4/03-harmonic-drift
@@ -5240,8 +5242,6 @@ symbols:
         meaning: the product of all simple reflections in the order of their numbers
       - scope: D5/12-expander-codes
         meaning: the degree of the positions in a Tanner graph
-      - scope: A10/07-lie-hochschild
-        meaning: 'the Casimir element of sl_2, ef + fe + h^2/2'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -5610,6 +5610,8 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
+      - scope: A10/05-ext-tor
+        meaning: 'the Koszul complex of a sequence x_1, ..., x_n of ring elements'
       - scope: A5
         meaning: the smallest subfield of L that contains K and S, or K and α
       - scope: C3/06-eigenvalue-perturbation
@@ -5628,8 +5630,6 @@ symbols:
         meaning: the covariance function K(s, t) of a process
       - scope: P4/13-donsker
         meaning: 'the limit distribution function of the Kolmogorov statistic, as K(a)'
-      - scope: A10/05-ext-tor
-        meaning: 'the Koszul complex of a sequence x_1, ..., x_n of ring elements'
       - scope: G8/04-curvature
         meaning: the sectional curvature of the plane sigma, also written K(u, v) for a basis u, v
   - latex: 'B_{.}'
@@ -5674,14 +5674,16 @@ symbols:
     concept: topology
     volume: G1
     local:
-      - scope: A10/12-derived-categories
-        meaning: 'a triangulated category'
+      - scope: A10/11-triangulated-categories
+        meaning: a triangulated category
       - scope: G2/03-space-isometries
         meaning: the tetrahedral group, the rotation group of a regular tetrahedron with centre 0
       - meaning: the tail σ-algebra of a sequence
         scope: P3/03-independence-zero-one
       - scope: C8/10-liouville-arnold
         meaning: a regular component of a common level set of the integrals
+      - scope: A10/12-derived-categories
+        meaning: 'a triangulated category'
       - scope: G13/01-locally-ringed-spaces
         meaning: the twisted form of the constant sheaf Z on a circle
       - scope: N11/03-weak-solutions
@@ -5933,6 +5935,9 @@ symbols:
     meaning: the Baire space of sequences, the product of countably many copies of the discrete space N
     concept: baire-sequence-space
     volume: G1
+    local:
+      - scope: A10/11-triangulated-categories
+        meaning: a triangulated subcategory of a triangulated category
   # G1 Topology, Chapter 12
   - latex: '\operatorname{ev}'
     meaning: the evaluation map, ev(f, x) = f(x)
@@ -11904,79 +11909,6 @@ symbols:
   - latex: 'F^pH^n'
     meaning: 'the step p of the decreasing filtration on the limit H^n of a spectral sequence'
     volume: A10
-  - latex: 'R^1\lim .'
-    meaning: 'the first derived functor of the limit of a tower of modules'
-    concept: derived-limit
-    volume: A10
-  - latex: '\mathcal{F}|_Y'
-    meaning: 'the inverse image of a sheaf on a space X along the inclusion of a subspace Y'
-    concept: sheaf-cohomology
-    volume: A10
-  - latex: 'j_!(.)'
-    meaning: 'the sheaf on X with the stalks of a sheaf on an open set U at the points of U, and 0 elsewhere'
-    volume: A10
-  # A10 Homological Algebra, Chapter 6
-  - latex: 'I_G'
-    meaning: 'the augmentation ideal of the group ring of G'
-    concept: group-cohomology
-    volume: A10
-  - latex: '\operatorname{res}'
-    meaning: 'the restriction of a class of a group to a subgroup'
-    concept: restriction-group-cohomology
-    volume: A10
-  - latex: '\operatorname{cor}'
-    meaning: 'the corestriction from a subgroup of finite index to the group'
-    concept: corestriction
-    volume: A10
-  - latex: '\operatorname{Coind}_{.}^{.} .'
-    meaning: 'the module that is coinduced from a module B over a subgroup H of G'
-    concept: coinduced-module
-    volume: A10
-  - latex: '\operatorname{Br}(./.)'
-    meaning: 'the group of the Brauer classes of k that L splits'
-    concept: crossed-product-algebra
-    volume: A10
-  # A10 Homological Algebra, Chapter 8
-  - latex: 'Z_r^{p,q}'
-    meaning: 'the subobject of the first page at (p, q) that lives to page r'
-    concept: page-spectral-sequence
-    volume: A10
-    local:
-      - scope: A10/09-double-filtered
-        meaning: 'the elements of F^pC in the degree p + q whose differential is in F^(p+r)C'
-  - latex: 'B_r^{p,q}'
-    meaning: 'the subobject of the first page at (p, q) that is a coboundary before page r'
-    concept: page-spectral-sequence
-    volume: A10
-  # A10 Homological Algebra, Chapter 10
-  - latex: '\operatorname{inf}'
-    meaning: 'the inflation from a quotient group to the group'
-    concept: inflation-restriction-sequence
-    volume: A10
-  - latex: '\check{C}^{.}(., .)'
-    meaning: 'the Čech cochains of an open cover with values in a presheaf'
-    concept: cech-complex-cover
-    volume: A10
-  - latex: '\check{H}^{.}(., .)'
-    meaning: 'the Čech cohomology of an open cover with values in a presheaf'
-    concept: cech-complex-cover
-    volume: A10
-  # A10 Homological Algebra, Chapter 12
-  - latex: '\operatorname{Inj}.'
-    meaning: 'the full subcategory of the injective objects of an abelian category'
-    volume: A10
-  - latex: '\mathsf{mod}_{.}'
-    meaning: 'the category of the finitely generated left modules over a ring'
-    volume: A10
-  - latex: '\mathcal{T}^{\le 0}'
-    meaning: 'the left half of a t-structure on a triangulated category'
-    volume: A10
-  - latex: '\mathcal{T}^{\ge 1}'
-    meaning: 'the right half of a t-structure on a triangulated category'
-    volume: A10
-  - latex: 'tG'
-    meaning: 'the torsion subgroup of an abelian group G'
-    volume: A10
   # A10 Homological Algebra, Chapter 2
   - latex: '\operatorname{cyl}(.)'
     meaning: 'the cylinder of a morphism f from A to B of complexes, with A^i + A^(i+1) + B^i in degree i'
@@ -12014,6 +11946,13 @@ symbols:
   - latex: 'F^pC'
     meaning: 'the subcomplex p of a decreasing filtration of a complex C'
     volume: A10
+  - latex: 'Z_r^{p,q}'
+    meaning: 'the subobject of the first page at (p, q) that lives to page r'
+    concept: page-spectral-sequence
+    volume: A10
+    local:
+      - scope: A10/09-double-filtered
+        meaning: 'the elements of F^pC in the degree p + q whose differential is in F^(p+r)C'
   - latex: '{}^{I}F^p'
     meaning: 'the part of a total complex in the columns p and higher'
     volume: A10
@@ -12031,6 +11970,118 @@ symbols:
     volume: A10
   - latex: 'H_{II}^{p,q}(C)'
     meaning: 'the cohomology of the columns of a double complex C at the place (p, q)'
+    volume: A10
+  # A10 Homological Algebra, Chapter 11
+  - latex: 'K_0(\mathcal{T})'
+    meaning: 'the Grothendieck group of a triangulated category T'
+    volume: A10
+  - latex: '\mathcal{C}[S^{-1}]'
+    meaning: 'the localization of a category C at a class S of morphisms'
+    concept: localization-of-category
+    volume: A10
+  - latex: 'S_{\mathcal{N}}'
+    meaning: 'the morphisms of a triangulated category whose third object is in the subcategory N'
+    volume: A10
+  - latex: '\mathcal{T}/\mathcal{N}'
+    meaning: 'the Verdier quotient of a triangulated category T by a triangulated subcategory N'
+    concept: verdier-quotient
+    volume: A10
+  - latex: '\operatorname{hocolim} X_n'
+    meaning: 'the homotopy colimit of a sequence, the third object of the triangle of 1 - j'
+    concept: homotopy-colimit-sequence
+    volume: A10
+  # A10 Homological Algebra, Chapter 13
+  - latex: '\mathbf{R}\operatorname{Hom}_{.}(., .)'
+    meaning: 'the derived Hom of two complexes of modules'
+    concept: derived-hom
+    volume: A10
+  - latex: '. \otimes^{\mathbf{L}}_{.} .'
+    meaning: 'the derived tensor product of two complexes of modules'
+    concept: derived-tensor-product
+    volume: A10
+  - latex: 'P^\vee'
+    meaning: 'the dual complex of a perfect complex P, the derived Hom of P into the ring'
+    volume: A10
+  - latex: '\mathbf{R}\Gamma'
+    meaning: 'the total derived functor of the sections of sheaves'
+    concept: total-derived-functor
+    volume: A10
+  - latex: '\mathbf{R}f_\ast'
+    meaning: 'the total derived functor of the direct image of sheaves'
+    concept: total-derived-functor
+    volume: A10
+  - latex: '\operatorname{add} T'
+    meaning: 'the direct summands of the finite direct sums of copies of a module T'
+    concept: tilting-module
+    volume: A10
+  - latex: 'H^0(\mathcal{C})'
+    meaning: 'the homotopy category of a dg category C'
+    concept: dg-enhancement
+    volume: A10
+  - latex: 'R^1\lim .'
+    meaning: 'the first derived functor of the limit of a tower of modules'
+    concept: derived-limit
+    volume: A10
+  - latex: '\mathcal{F}|_Y'
+    meaning: 'the inverse image of a sheaf on a space X along the inclusion of a subspace Y'
+    concept: sheaf-cohomology
+    volume: A10
+  - latex: 'j_!(.)'
+    meaning: 'the sheaf on X with the stalks of a sheaf on an open set U at the points of U, and 0 elsewhere'
+    volume: A10
+  # A10 Homological Algebra, Chapter 6
+  - latex: 'I_G'
+    meaning: 'the augmentation ideal of the group ring of G'
+    concept: group-cohomology
+    volume: A10
+  - latex: '\operatorname{res}'
+    meaning: 'the restriction of a class of a group to a subgroup'
+    concept: restriction-group-cohomology
+    volume: A10
+  - latex: '\operatorname{cor}'
+    meaning: 'the corestriction from a subgroup of finite index to the group'
+    concept: corestriction
+    volume: A10
+  - latex: '\operatorname{Coind}_{.}^{.} .'
+    meaning: 'the module that is coinduced from a module B over a subgroup H of G'
+    concept: coinduced-module
+    volume: A10
+  - latex: '\operatorname{Br}(./.)'
+    meaning: 'the group of the Brauer classes of k that L splits'
+    concept: crossed-product-algebra
+    volume: A10
+  - latex: 'B_r^{p,q}'
+    meaning: 'the subobject of the first page at (p, q) that is a coboundary before page r'
+    concept: page-spectral-sequence
+    volume: A10
+  # A10 Homological Algebra, Chapter 10
+  - latex: '\operatorname{inf}'
+    meaning: 'the inflation from a quotient group to the group'
+    concept: inflation-restriction-sequence
+    volume: A10
+  - latex: '\check{C}^{.}(., .)'
+    meaning: 'the Čech cochains of an open cover with values in a presheaf'
+    concept: cech-complex-cover
+    volume: A10
+  - latex: '\check{H}^{.}(., .)'
+    meaning: 'the Čech cohomology of an open cover with values in a presheaf'
+    concept: cech-complex-cover
+    volume: A10
+  # A10 Homological Algebra, Chapter 12
+  - latex: '\operatorname{Inj}.'
+    meaning: 'the full subcategory of the injective objects of an abelian category'
+    volume: A10
+  - latex: '\mathsf{mod}_{.}'
+    meaning: 'the category of the finitely generated left modules over a ring'
+    volume: A10
+  - latex: '\mathcal{T}^{\le 0}'
+    meaning: 'the left half of a t-structure on a triangulated category'
+    volume: A10
+  - latex: '\mathcal{T}^{\ge 1}'
+    meaning: 'the right half of a t-structure on a triangulated category'
+    volume: A10
+  - latex: 'tG'
+    meaning: 'the torsion subgroup of an abelian group G'
     volume: A10
   # N11 Elliptic Equations, Chapter 1
   - latex: '. \Subset .'

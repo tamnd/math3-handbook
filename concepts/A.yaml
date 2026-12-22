@@ -8521,3 +8521,180 @@
     vi: [các phức hoàn hảo]
   home: A10/12-derived-categories/08-dcat-perfect
   prerequisites: [derived-category, projective-module, compact-object-triangulated]
+- id: triangulated-category
+  term:
+    en: triangulated category
+    vi: phạm trù tam giác
+  forms:
+    en: [triangulated categories]
+    vi: [các phạm trù tam giác]
+  home: A10/11-triangulated-categories/02-tria-axioms
+  prerequisites: [additive-category, shift-of-complex, homotopy-category-complexes]
+- id: distinguished-triangle
+  term:
+    en: distinguished triangle
+    vi: tam giác phân biệt
+  forms:
+    en: [distinguished triangles]
+    vi: [các tam giác phân biệt]
+  home: A10/11-triangulated-categories/02-tria-axioms
+  prerequisites: [triangulated-category, cone-of-morphism]
+- id: octahedral-axiom
+  term:
+    en: octahedral axiom
+    vi: tiên đề bát diện
+  forms:
+    en: [axiom of the octahedron]
+    vi: [tiên đề về bát diện]
+  home: A10/11-triangulated-categories/02-tria-axioms
+  prerequisites: [distinguished-triangle]
+- id: homological-functor
+  term:
+    en: homological functor
+    vi: hàm tử đồng điều
+  forms:
+    en: [homological functors]
+    vi: [các hàm tử đồng điều]
+  home: A10/11-triangulated-categories/04-tria-homological
+  prerequisites: [distinguished-triangle, abelian-category]
+- id: triangulated-functor
+  term:
+    en: triangulated functor
+    vi: hàm tử tam giác
+  forms:
+    en: [triangulated functors]
+    vi: [các hàm tử tam giác]
+  home: A10/11-triangulated-categories/04-tria-homological
+  prerequisites: [distinguished-triangle, additive-functor]
+- id: compact-object-triangulated
+  term:
+    en: compact object
+    vi: vật compact
+  forms:
+    en: [compact objects]
+    vi: [các vật compact]
+  home: A10/11-triangulated-categories/04-tria-homological
+  prerequisites: [triangulated-category, coproduct]
+- id: localization-of-category
+  term:
+    en: localization of a category
+    vi: địa phương hóa của một phạm trù
+  forms:
+    en: [localizations of categories]
+    vi: [địa phương hóa của các phạm trù]
+  home: A10/11-triangulated-categories/05-tria-fractions
+  prerequisites: [category, functor]
+- id: calculus-of-fractions
+  term:
+    en: calculus of fractions
+    vi: phép tính phân thức
+  forms:
+    en: [calculus of right fractions]
+    vi: [các phép tính phân thức]
+  home: A10/11-triangulated-categories/05-tria-fractions
+  prerequisites: [localization-of-category]
+- id: thick-subcategory
+  term:
+    en: thick subcategory
+    vi: phạm trù con dày
+  forms:
+    en: [thick subcategories]
+    vi: [các phạm trù con dày]
+  home: A10/11-triangulated-categories/06-tria-verdier
+  prerequisites: [triangulated-category, full-subcategory]
+- id: verdier-quotient
+  term:
+    en: Verdier quotient
+    vi: thương Verdier
+  forms:
+    en: [Verdier quotients, quotient of Verdier]
+    vi: [các thương Verdier]
+  home: A10/11-triangulated-categories/06-tria-verdier
+  prerequisites: [thick-subcategory, calculus-of-fractions]
+- id: homotopy-colimit-sequence
+  term:
+    en: homotopy colimit of a sequence
+    vi: đối giới hạn đồng luân của một dãy
+  forms:
+    en: [homotopy colimits of sequences, telescope of a sequence]
+    vi: [đối giới hạn đồng luân của các dãy]
+  home: A10/11-triangulated-categories/07-tria-limits
+  prerequisites: [distinguished-triangle, filtered-colimit]
+- id: total-derived-functor
+  term:
+    en: total derived functor
+    vi: hàm tử dẫn xuất toàn phần
+  forms:
+    en: [total derived functors]
+    vi: [các hàm tử dẫn xuất toàn phần]
+  home: A10/13-total-derived-functors/02-tdrf-universal
+  prerequisites: [derived-category, derived-functor, triangulated-functor, left-kan-extension]
+- id: adapted-class
+  term:
+    en: adapted class for a functor
+    vi: lớp tương thích với một hàm tử
+  forms:
+    en: [adapted class, adapted classes]
+    vi: [lớp tương thích, các lớp tương thích]
+  home: A10/13-total-derived-functors/02-tdrf-universal
+  prerequisites: [total-derived-functor, quasi-isomorphism]
+- id: derived-hom
+  term:
+    en: derived Hom
+    vi: Hom dẫn xuất
+  forms:
+    en: [derived Hom complex]
+    vi: [phức Hom dẫn xuất]
+  home: A10/13-total-derived-functors/04-tdrf-hom-tensor
+  prerequisites: [total-derived-functor, hom-complex, k-injective-complex]
+- id: derived-tensor-product
+  term:
+    en: derived tensor product
+    vi: tích tensor dẫn xuất
+  forms:
+    en: [derived tensor products]
+    vi: [các tích tensor dẫn xuất]
+  home: A10/13-total-derived-functors/04-tdrf-hom-tensor
+  prerequisites: [total-derived-functor, tensor-product-of-complexes]
+- id: projection-formula-derived
+  term:
+    en: projection formula in the derived category
+    vi: công thức chiếu trong phạm trù dẫn xuất
+  home: A10/13-total-derived-functors/05-tdrf-duality
+  prerequisites: [derived-tensor-product]
+- id: tilting-module
+  term:
+    en: tilting module
+    vi: môđun nghiêng
+  forms:
+    en: [tilting modules]
+    vi: [các môđun nghiêng]
+  home: A10/13-total-derived-functors/07-tdrf-tilting
+  prerequisites: [derived-hom, derived-tensor-product, endomorphism-ring]
+- id: derived-equivalence
+  term:
+    en: derived equivalence
+    vi: tương đương dẫn xuất
+  forms:
+    en: [derived equivalences, derived equivalent]
+    vi: [các tương đương dẫn xuất]
+  home: A10/13-total-derived-functors/07-tdrf-tilting
+  prerequisites: [derived-category, triangulated-functor, morita-equivalence]
+- id: tilting-complex
+  term:
+    en: tilting complex
+    vi: phức nghiêng
+  forms:
+    en: [tilting complexes]
+    vi: [các phức nghiêng]
+  home: A10/13-total-derived-functors/07-tdrf-tilting
+  prerequisites: [tilting-module, perfect-complex]
+- id: dg-enhancement
+  term:
+    en: dg enhancement
+    vi: nâng cấp dg
+  forms:
+    en: [dg enhancements]
+    vi: [các nâng cấp dg]
+  home: A10/13-total-derived-functors/08-tdrf-beyond
+  prerequisites: [triangulated-category, hom-complex]
