@@ -9,4 +9,4 @@ year: 1965
 pages: 81-85
 doi: 10.1307/mmj/1028999247
 open: true
-note: The paper behind the question how close to 1 the largest absolute value of the conjugates of an algebraic integer can be when it is not 0 and not a root of unity.
+note: The paper behind the conjecture that a nonzero algebraic integer of degree n that is not a root of unity has a conjugate of absolute value at least 1 + c/n, with a constant c > 0.

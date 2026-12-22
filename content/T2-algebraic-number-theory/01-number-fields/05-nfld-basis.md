@@ -26,7 +26,7 @@ Then $\mathcal{O}_K$ is isomorphic to a subgroup of $\mathbb{Z}^n$, and it is fr
 Let $\omega_1, \dots, \omega_n$ be an integral basis. A relation between the $\omega_i$ with rational coefficients gives one with integer coefficients, after multiplication by a common denominator. So the $\omega_i$ are independent over $\mathbb{Q}$, and $n$ independent elements form a basis of $K$.
 :::
 
-The proof gives more than the statement. The map $T$ sends $\mathcal{O}_K$ into a known lattice, so there are finitely many possible denominators. Chapter 2 makes this into an algorithm, with the determinant of the matrix $(\operatorname{Tr}(e_ie_j))$ as the measure.
+The proof gives more than the statement. The injective map $T$ sends $e_1, \dots, e_n$ to independent vectors, and these generate a subgroup of finite index in $\mathbb{Z}^n$. So the sums of the $e_i$ with integer coefficients have finite index in $\mathcal{O}_K$, and only finitely many denominators are possible. Chapter 2 makes this into an algorithm, with the determinant of the matrix $(\operatorname{Tr}(e_ie_j))$ as the measure.
 
 ::: corollary cor:nfld-ideal-rank (Ideals are free of rank $n$)
 Let $I$ be a nonzero ideal of $\mathcal{O}_K$. Then $I$ is a free abelian group of rank $n$, and the ring $\mathcal{O}_K/I$ is finite.
@@ -62,7 +62,7 @@ In @ex:nfld-cbrt10 and @eq:nfld-cbrt10-products we met the ring $R = \mathbb{Z} 
 
 Cyclotomic fields are monogenic too. The numbers $1, \zeta_5, \zeta_5^2, \zeta_5^3$ are integers and a basis of $\mathbb{Q}(\zeta_5)$ over $\mathbb{Q}$, and Chapter 9 proves that $\mathbb{Z}[\zeta_m]$ is the ring of integers of $\mathbb{Q}(\zeta_m)$ for every $m$. A list of integers that is a basis over $\mathbb{Q}$ is never proof enough, as $1, \sqrt{-3}$ shows.
 
-Does every number field have a power integral basis? Every example so far has one. But the answer is no: the field of a root of $x^3 - x^2 - 2x - 8$ has none. This is an example of Dedekind, and Chapter 4 explains it by a count of the primes above $2$. So we cannot build the theory on one generator, and the theorem above, which gives $n$ generators of the group, is the right general statement.
+Does every number field have a power integral basis? Every ring of integers that we have computed has one. But the answer is no: the field of a root of $x^3 - x^2 - 2x - 8$ has none. This is an example of Dedekind, and Chapter 4 explains it by a count of the primes above $2$. So we cannot build the theory on one generator, and the theorem above, which gives $n$ generators of the group, is the right general statement.
 
 ::: check chk:nfld-basis
 1. Is $1, \sqrt 2, \sqrt 3, \sqrt 6$ an integral basis of $\mathbb{Q}(\sqrt 2, \sqrt 3)$? Look at $(\sqrt 2 + \sqrt 6)/2$.
