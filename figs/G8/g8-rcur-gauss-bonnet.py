@@ -51,7 +51,8 @@ def gauss_bonnet(a, b):
             k = K((i + 0.5) * T / n, (j + 0.5) * T / n)
             f = 0.5 - 0.5 * k / TOP if k > 0 else 0.5 + 0.5 * k / LOW
             q = [p.at((s * T / n, t * T / n)) for s, t in ((i, j), (i + 1, j), (i + 1, j + 1), (i, j + 1))]
-            a.path(q, color=None, closed=True, fill=tint("accent", 0.05 + 0.92 * f))
+            c = tint("accent", 0.05 + 0.92 * f)
+            a.path(q, color=c, width=0.3, closed=True, fill=c)
     for c in (math.pi / 2, 3 * math.pi / 2):
         p.path([(c, 0), (c, T)], color="ink", width=0.6)
         p.path([(0, c), (T, c)], color="ink", width=0.6)
@@ -59,8 +60,8 @@ def gauss_bonnet(a, b):
     p.label((math.pi, math.pi), "K > 0", pos="center", gap=0)
     for c in ((math.pi, 0.75), (math.pi, T - 0.75)):
         p.label(c, "K < 0", pos="center", gap=0)
-    q = Plot(b, (0, 3), (-6, 15), yticks=[(-4, "-4"), (4, "4"), (4 * math.pi, r"4\pi")], W=2.8, H=2.3)
-    q.path([(0, 0), (3, 0)], color="ink", width=0.7)
+    q = Plot(b, (0, 3), (-6, 15), yticks=[(-4, "-4"), (4, "4"), (4 * math.pi, r"4\pi")], W=2.8, H=2.3,
+             origin=(0, 0))
     q.path([(0, 4 * math.pi), (3, 4 * math.pi)], color="muted", width=0.8, dash="dashed")
     q.bar(0.6, 0.6, 0, PLUS, tint("accent", 0.2))
     q.bar(1.5, 0.6, MINUS, 0, tint("accent", 0.8))

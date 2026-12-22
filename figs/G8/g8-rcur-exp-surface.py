@@ -2,12 +2,12 @@
 
 The Heisenberg group with the metric dx^2 + dy^2 + (dz - (x dy - y dx)/2)^2. The geodesic from 0 with the velocity
 (a cos p, a sin p, c), a^2 + c^2 = 1, has the horizontal part a e^{i(p + ct)}, so x + iy = a e^{ip} (e^{ict} - 1)/(ic) and
-z = ct + a^2 (ct - sin ct)/(2c^2). (a) The surface of the geodesics with velocities (cos s, 0, sin s), for t <= 2.4, with
-geodesics and circles. (b) The length of the circle of radius r divided by 2 pi r, for this surface and for the disc z = 0,
+z = ct + a^2 (ct - sin ct)/(2c^2). (a) The surface of the geodesics with velocities (cos s, 0, sin s), for t <= 2.2, with
+geodesics and circles. The dashed circle lies in the plane y = 0 of the first velocities. (b) The length of the circle of radius r divided by 2 pi r, for this surface and for the disc z = 0,
 where it is sqrt(1 + r^2/4), with the parabolas 1 - K r^2/6 for K = 1/4 and K = -3/4.
 
 The program checks by differences that the curves have unit speed, that c = <velocity, E3> is constant and that the horizontal
-part turns at the rate c. It checks both limits (1 - quotient)/r^2 -> K/6.
+part turns at the rate c. It checks both limits (1 - quotient)/r^2 -> K/6, and that the eye sees one side of the whole surface.
 """
 
 import math
@@ -62,23 +62,30 @@ TWIST = [length(r, geo) / (2 * math.pi * r) for r in RS]
 DISC = [length(r, flat) / (2 * math.pi * r) for r in RS]
 assert all(abs(d - math.sqrt(1 + r * r / 4)) < 1e-8 for d, r in zip(DISC, RS))
 assert abs((1 - TWIST[0]) / 0.01 - 1 / 24) < 5e-4 and abs((1 - DISC[0]) / 0.01 + 1 / 8) < 5e-4
-ALT = ("Two panels. On the left a disc of curves from one point. The disc is twisted, so that its two sides lean away from "
-       "a vertical plane in opposite directions. On the right two curves that start at 1 for r = 0. The one for the plane of "
+R, VIEW = 2.2, (-62, 16)
+az, el = (math.radians(v) for v in VIEW)
+EYE = np.array([math.cos(el) * math.cos(az), math.cos(el) * math.sin(az), math.sin(el)])
+SIDE = [np.cross(geo(s + 1e-4, t) - geo(s - 1e-4, t), geo(s, t + 1e-4) - geo(s, t - 1e-4)) @ EYE / t
+        for s in np.linspace(0, 2 * math.pi, 73) for t in np.linspace(0.1, R, 12)]
+assert min(SIDE) > 0 or max(SIDE) < 0
+ALT = ("Two panels. On the left a disc of curves from one point. The disc is twisted: two opposite quarters lean to the "
+       "front of a flat dashed circle and two lean behind it. On the right two curves that start at 1 for r = 0. The one for the plane of "
        "x and y goes up, the other one goes down slowly. Dashed parabolas touch both at r = 0.")
 
 
-@figure("g8-rcur-exp-surface", size=(FULL, 2.7), panels=2, ratios=(1.0, 1.0), share=False, view=(-60, 22), alt=ALT)
+@figure("g8-rcur-exp-surface", size=(FULL, 2.7), panels=2, ratios=(1.0, 1.0), share=False, view=VIEW, alt=ALT)
 def exp_surface(a, b):
     b.camera = None
     s = Scene(a)
-    R = 2.4
     P = np.array([[geo(u, t) for t in np.linspace(0, R, 13)] for u in np.linspace(0, 2 * math.pi, 49)])
     s.surface(P, color="light", edge=None, width=0.0, k=(0.2, 0.85))
     for u in np.linspace(0, 2 * math.pi, 25)[:-1]:
-        s.curve([geo(u, t) for t in np.linspace(0, R, 13)], color="accent", width=0.6)
-    for r in (0.8, 1.6, 2.4):
-        s.curve([geo(u, r) for u in np.linspace(0, 2 * math.pi, 73)], color="ink", width=0.7)
-    s.dot((0, 0, 0), r=0.05, bias=0.3)
+        s.curve([geo(u, t) for t in np.linspace(0, R, 13)], color="accent", width=0.6, bias=3)
+    for r in (0.55, 1.1, 1.65, 2.2):
+        s.curve([geo(u, r) for u in np.linspace(0, 2 * math.pi, 73)], color="ink", width=0.7, bias=3)
+    for u in np.linspace(0, 2 * math.pi, 61)[:-1]:
+        s.curve([(R * math.cos(v), 0, R * math.sin(v)) for v in (u, u + 0.03, u + 0.06)], color="ink", width=0.6)
+    s.dot((0, 0, 0), r=0.045, bias=4)
     s.draw()
     p = Plot(b, (0, 2.1), (0.75, 1.5), xlabel="r", xticks=[(1, "1"), (2, "2")], yticks=[(1, "1"), (1.25, "1.25")])
     for K, ys, c in ((-0.75, DISC, "ink"), (0.25, TWIST, "accent")):

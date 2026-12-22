@@ -71,7 +71,7 @@ On $\mathbb{R}^3$ take the metric $dx^2 + dy^2 + \big( dz - \frac{1}{2}(x \, dy 
 :::
 
 ::: figure fig:rcur-exp-surface {fig=g8-rcur-exp-surface width=1.0}
-Discs of geodesics in the Heisenberg group. (a) The surface $\exp_0(D)$ for the plane of $\partial_x$ and $\partial_z$, with its geodesics from $0$ and its circles. It twists out of the plane. (b) The length of the circle of radius $r$, divided by $2\pi r$, for this plane and for the plane of $\partial_x$ and $\partial_y$. The dashed parabolas are $1 - \frac{1}{6} K r^2$.
+Discs of geodesics in the Heisenberg group. (a) The surface $\exp_0(D)$ for the plane of $\partial_x$ and $\partial_z$, with its geodesics from $0$ and its circles. It twists out of the plane of the dashed circle. (b) The length of the circle of radius $r$, divided by $2\pi r$, for this plane and for the plane of $\partial_x$ and $\partial_y$. The dashed parabolas are $1 - \frac{1}{6} K r^2$.
 :::
 
 ::: check chk:rcur-submanifolds

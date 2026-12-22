@@ -47,8 +47,9 @@ def planes(a, b):
     for k in (0.1, 0.2, 0.3, 0.4, 0.6, 0.7, 0.8, 0.9):
         m = 2 * k - 1
         t = math.acos(abs(m)) / 2
-        for lo, hi in ((0, t), (H - t, H)):
-            pts = [(s, math.acos(max(-1.0, min(1.0, m / math.cos(2 * s)))) / 2) for s in np.linspace(lo, hi, 40)]
+        for e in (1, -1):
+            ss = [H / 2 - e * (H / 2 - t * math.sin(v)) for v in np.linspace(0, H, 40)]
+            pts = [(s, math.acos(max(-1.0, min(1.0, m / math.cos(2 * s)))) / 2) for s in ss]
             p.path(pts, color="accent" if k > 0.5 else "muted", width=0.8)
     p.path([(H / 2, 0), (H / 2, H)], color="ink", width=0.9)
     p.path([(0, H / 2), (H, H / 2)], color="ink", width=0.9)

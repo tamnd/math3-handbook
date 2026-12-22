@@ -10,11 +10,13 @@ import numpy as np
 class Plot:
     """A plot of the ranges xr and yr in a box of W x H units."""
 
-    def __init__(self, ax, xr, yr, xlabel="", ylabel="", xticks=(), yticks=(), W=3.0, H=2.0, over=0.15):
+    def __init__(self, ax, xr, yr, xlabel="", ylabel="", xticks=(), yticks=(), W=3.0, H=2.0, over=0.15,
+                 origin=None):
         self.ax, self.xr, self.yr, self.W, self.H = ax, xr, yr, W, H
         ax.axes(0, W, 0, H, xlabel=xlabel, ylabel=ylabel, xticks=[self.x(t) for t, _ in xticks],
                 xticklabels=[s for _, s in xticks], yticks=[self.y(t) for t, _ in yticks],
-                yticklabels=[s for _, s in yticks], zero="", over=over)
+                yticklabels=[s for _, s in yticks], zero="", over=over,
+                origin=(0, 0) if origin is None else self.at(origin))
 
     def x(self, t):
         return self.W * (t - self.xr[0]) / (self.xr[1] - self.xr[0])
