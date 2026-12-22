@@ -12,7 +12,7 @@ First, the symbol can have real zeros. For the Laplacian it is $-4\pi^2|\xi|^2$,
 
 Second, the solution can grow. The transform of $u$ exists only for tempered $u$. The equation $u' - u = 0$ on the line has the solutions $ce^x$, and for $c \ne 0$ the transform does not see them.
 
-For heat and waves we avoid the zeros: we transform in $x$ only and solve an ordinary equation in $t$. For the general operator we leave the real points in @sec:pfs-malgrange.
+For heat and waves we transform in $x$ only and solve an ordinary equation in $t$. For the general operator we leave the real points in @sec:pfs-malgrange.
 
 ## Fundamental solutions and their signs
 
@@ -22,8 +22,8 @@ The sign depends on the operator, and the volumes differ for the Laplacian:
 
 | Volume | Operator | Fundamental solution in $\mathbb{R}^3$ | In $\mathbb{R}^2$ |
 | --- | --- | --- | --- |
-| N7 | $\Delta$ | $-\frac{1}{4\pi|x|}$ | $\frac{1}{2\pi} \log|x|$ |
-| N8 and N9 | $-\Delta$ | $\Phi(x) = \frac{1}{4\pi|x|}$ | $\Phi(x) = -\frac{1}{2\pi} \log|x|$ |
+| N7 | $\Delta$ | $-\frac{1}{4\pi\lvert x\rvert}$ | $\frac{1}{2\pi} \log\lvert x\rvert$ |
+| N8 and N9 | $-\Delta$ | $\Phi(x) = \frac{1}{4\pi\lvert x\rvert}$ | $\Phi(x) = -\frac{1}{2\pi} \log\lvert x\rvert$ |
 
 In this chapter $\Phi$ always belongs to $-\Delta$, so $-\Delta\Phi = \delta$. For evolution equations we take the operators $\partial_t - \Delta$ and $\partial_t^2 - \Delta$, for which the solutions are positive.
 

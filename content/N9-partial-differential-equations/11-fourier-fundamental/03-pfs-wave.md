@@ -12,7 +12,7 @@ A push at the point $0$ is $h = \delta$ with $\hat h = 1$. So its effect at the 
 - for $n = 2$, the measure with the density $\frac{1}{2\pi\sqrt{t^2 - |x|^2}}$ on $|x| < t$ and $0$ elsewhere;
 - for $n = 3$, the measure $\frac{1}{4\pi t} \, dS$ on the sphere $|x| = t$, where $dS$ is its surface measure.
 
-The kernels are quite different (@fig:pfs-wave-kernels), although the formula for $S_t$ is the same in each dimension. Define $W$ on $\mathbb{R}^n \times \mathbb{R}$ by
+The kernels are different (@fig:pfs-wave-kernels), although the formula for $S_t$ is the same in each dimension. Define $W$ on $\mathbb{R}^n \times \mathbb{R}$ by
 $$ \langle W, \varphi \rangle = \int_0^\infty \int_{\mathbb{R}^n} \varphi(x, t) \, dW_t(x) \, dt , \qquad \varphi \in C_c^\infty(\mathbb{R}^n \times \mathbb{R}) . $$ {#eq:pfs-wave-solution}
 
 ::: figure fig:pfs-wave-kernels {fig=n9-pfs-wave-kernels width=0.95}
@@ -51,17 +51,16 @@ Fix $\xi$. We integrate by parts twice in $t$. The terms at large $t$ are $0$. S
 *Step 7: the support.* For $n = 1$ and $n = 2$ the density is positive on the open cone $|x| < t$ and $0$ outside its closure. For $n = 3$, a test function that is $0$ on the surface gives $\langle W, \varphi \rangle = 0$, and a test function $\varphi \ge 0$ with $\varphi(x, t) > 0$ at a point of the surface with $t > 0$ gives a positive value. The support is closed, so it contains the origin.
 :::
 
+By @fig:pfs-forward the signal has the speed at most $1$. Huygens' principle holds in $\mathbb{R}^3$ but not in $\mathbb{R}^2$, as in @prop:pwv-huygens.
+
 ::: figure fig:pfs-forward {fig=n9-pfs-forward width=0.95}
 The support of $W$ in space and time. For $n = 1$ (a) and $n = 2$ (b) it is the solid cone $|x| \le t$. For $n = 3$ (c) it is only the surface $|x| = t$, drawn here with two of the three space variables. A listener at $x$ hears the push from the time $|x|$ on in (a) and (b), and only at the time $|x|$ in (c).
 :::
 
-So the signal has the speed at most $1$, and Huygens' principle holds in $\mathbb{R}^3$ but not in $\mathbb{R}^2$, as in @prop:pwv-huygens.
-
 ::: example ex:pfs-kirchhoff (Kirchhoff's formula again)
-Let $n = 3$ and $g, h \in \mathcal{S}(\mathbb{R}^3)$. By @thm:fpde-wave the solution of $u_{tt} = \Delta u$ with $u = g$ and $u_t = h$ at $t = 0$ has $\hat u = \partial_t S_t \, \hat g + S_t \, \hat h$. The function $S_t \hat h$ is the transform of the smooth function
-$\int h(x - y) \, dW_t(y) = t \, M_h(x, t)$, where $M_h(x, t)$ is the mean of $h$ over the sphere of radius $t$ around $x$. So $u = \partial_t(t M_g) + t M_h$, which is @eq:pwv-kirchhoff. For a source $f \in C_c^\infty(\mathbb{R}^3 \times \mathbb{R})$ the solution $W * f$ is
+Let $n = 3$ and $g, h \in \mathcal{S}(\mathbb{R}^3)$. By @thm:fpde-wave the solution of $u_{tt} = \Delta u$ with $u = g$ and $u_t = h$ at $t = 0$ has $\hat u = \partial_t S_t \, \hat g + S_t \, \hat h$. The function $S_t \hat h$ is the transform of the smooth function $\int h(x - y) \, dW_t(y) = t \, M_h(x, t)$, where $M_h(x, t)$ is the mean of $h$ over the sphere of radius $t$ around $x$. So $u = \partial_t(t M_g) + t M_h$, which is @eq:pwv-kirchhoff. For a source $f \in C_c^\infty(\mathbb{R}^3 \times \mathbb{R})$ the solution $W * f$ is
 $$ (W * f)(x, t) = \int_0^\infty \frac{1}{4\pi s} \int_{|y| = s} f(x - y, t - s) \, dS(y) \, ds = \int_{\mathbb{R}^3} \frac{f(x - y, t - |y|)}{4\pi|y|} \, dy , $$
-the retarded potential @eq:pwv-retarded. Chapter 6 needed the equation for spherical means, and here one integral over a sphere is enough. In exchange, Chapter 6 asks for less: a few derivatives of the data.
+a *retarded potential*. If $f = 0$ for $t < 0$, it is @eq:pwv-retarded. Chapter 6 asks for less: a few derivatives of the data.
 :::
 
 ## No other solution without a past

@@ -8,7 +8,7 @@ To solve $u - u'' = f$ on the line, take the transform and divide by $1 + 4\pi^2
 (a) The symbols $4\pi^2\xi^2 + q$ of the operators $-\frac{d^2}{dx^2} + q$ for $q = 1$, $0$ and $-1$. (b) Their reciprocals. For $q = 1$ the reciprocal is bounded. For $q = 0$ it is not integrable near $0$, and for $q = -1$ it is not integrable near $\pm\frac{1}{2\pi} = \pm 0.159$.
 :::
 
-Yet all three equations have solutions. More is true: each linear equation $P(\partial)u = f$ with constant coefficients has one for each smooth $f$ that is $0$ outside a ball. A distribution $E$ with $P(\partial)E = \delta$ gives them all by $u = E * f$. This chapter computes $E$ for heat, waves, steady states and vibrations of one frequency, and then proves that $E$ exists for every operator.
+Yet all three equations have solutions. More is true: for each polynomial $P \ne 0$ and each smooth $f$ that is $0$ outside a ball, the equation $P(\partial)u = f$ has one. A distribution $E$ with $P(\partial)E = \delta$ gives them all by $u = E * f$. This chapter computes $E$ for heat, waves, steady states and vibrations of one frequency, and then proves that $E$ exists for every $P \ne 0$.
 
 The shape of $E$ tells what the equation does. Where $E$ is not smooth, solutions can have jumps. Where it is $0$, a source is not felt.
 

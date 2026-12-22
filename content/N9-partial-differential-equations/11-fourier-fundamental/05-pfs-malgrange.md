@@ -4,7 +4,7 @@ title: Every equation with constant coefficients
 
 ## Moving off the zeros
 
-The zeros of the symbol lie at real points $\xi$. Multiplication by an exponential moves the operator away from them. For $\lambda \in \mathbb{R}$, $\eta \in \mathbb{R}^n$ and a distribution $T$, the product rule gives $\partial_l (e^{\lambda\eta \cdot x} T) = e^{\lambda\eta \cdot x} (\partial_l + \lambda\eta_l) T$. We repeat this and get
+The zeros of the symbol lie at real points $\xi$. Multiplication by an exponential moves the operator away from them (@fig:pfs-shift). For $\lambda \in \mathbb{R}$, $\eta \in \mathbb{R}^n$ and a distribution $T$, the product rule gives $\partial_l (e^{\lambda\eta \cdot x} T) = e^{\lambda\eta \cdot x} (\partial_l + \lambda\eta_l) T$. We repeat this and get
 $$ P(\partial) \big( e^{\lambda\eta \cdot x} T \big) = e^{\lambda\eta \cdot x} \, P(\partial + \lambda\eta) T . $$ {#eq:pfs-shift}
 The symbol of $P(\partial + \lambda\eta)$ is $P(2\pi i\xi + \lambda\eta)$. In general it still has zeros for each $\lambda$, but they form a set of measure $0$. Wagner does not take the reciprocal [@wagner2009]. He takes the quotient $\overline{P}/P$ of modulus $1$, which leaves an error, and combines several values of $\lambda$ so that the errors cancel.
 
@@ -15,8 +15,6 @@ Let $\lambda_0, \dots, \lambda_m$ be different real numbers and $a_j = \prod_{l 
 ::: proof
 Let $Q$ be a polynomial of degree at most $m$. Then $Q(\lambda) = \sum_j Q(\lambda_j) \prod_{l \ne j} \frac{\lambda - \lambda_l}{\lambda_j - \lambda_l}$, because both sides have degree at most $m$ and agree at $m + 1$ points. The coefficient of $\lambda^m$ on the right is $\sum_j a_j Q(\lambda_j)$. Take $Q(\lambda) = \lambda^q$.
 :::
-
-For $m = 1$ the sum $\sum_j a_j Q(\lambda_j)$ is a difference quotient. In general it is a divided difference, which removes all lower powers.
 
 ## The theorem
 
@@ -56,7 +54,7 @@ Let $\eta = 1$, and let all $\lambda_j$ be positive. For $\lambda > 0$ and $s = 
 
 Take $P(\partial) = \frac{d}{dx}$, with $m = 1$ and $\overline{P_1(2)} = 2$. Then $\bar s = 2\lambda - s$, and $\bar s/s = -1 + \frac{2\lambda}{s}$. So $e^{\lambda x} T = -\delta + 2\lambda H(x)$. The weights remove $-\delta$, and @eq:pfs-wagner gives $E = \frac12 \cdot 2H = H$.
 
-Take $P(\partial) = \frac{d^2}{dx^2} + 1$, with $m = 2$ and $\overline{P_2(2)} = 4$ (@fig:pfs-shift). The conjugate of $s^2 + 1$ is $(2\lambda - s)^2 + 1$, so the quotient is $1 + \frac{4\lambda^2 - 4\lambda s}{s^2 + 1}$. The functions $\frac{1}{s^2 + 1}$ and $\frac{s}{s^2 + 1}$ are the transforms of $e^{-\lambda x} H(x) \sin x$ and $e^{-\lambda x} H(x) \cos x$. So $e^{\lambda x} T = \delta + 4\lambda^2 H(x) \sin x - 4\lambda H(x) \cos x$. Only $\lambda^2$ survives, and $E = H(x) \sin x$. This is the solution of @ex:pfs-oscillator.
+Take $P(\partial) = \frac{d^2}{dx^2} + 1$, with $m = 2$ and $\overline{P_2(2)} = 4$. The conjugate of $s^2 + 1$ is $(2\lambda - s)^2 + 1$, so the quotient is $1 + \frac{4\lambda^2 - 4\lambda s}{s^2 + 1}$. The functions $\frac{1}{s^2 + 1}$ and $\frac{s}{s^2 + 1}$ are the transforms of $e^{-\lambda x} H(x) \sin x$ and $e^{-\lambda x} H(x) \cos x$. So $e^{\lambda x} T = \delta + 4\lambda^2 H(x) \sin x - 4\lambda H(x) \cos x$. Only $\lambda^2$ survives, and $E = H(x) \sin x$. This is the solution of @ex:pfs-oscillator.
 
 If all $\lambda_j$ are negative, we get $-H(-x) \sin x$. So the result depends on the choice of the $\lambda_j$.
 :::

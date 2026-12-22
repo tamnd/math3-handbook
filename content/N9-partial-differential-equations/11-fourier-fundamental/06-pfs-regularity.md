@@ -7,7 +7,7 @@ title: Smooth solutions
 Weyl's lemma (@thm:plp-weyl) says that a locally integrable function that solves $\Delta u = 0$ in the weak sense is smooth. The wave equation $u_{tt} = u_{xx}$ has the weak solution $F(x - t)$ for each locally integrable $F$, with all its jumps. The fundamental solution shows the difference.
 
 ::: definition def:pfs-hypoelliptic (Hypoelliptic operator)
-The operator $P(\partial)$ on $\mathbb{R}^n$ is a **hypoelliptic operator** if the following holds for each open set $U \subseteq \mathbb{R}^n$ and each $u \in \mathcal{D}'(U)$: if $P(\partial)u$ is a smooth function on $U$, then $u$ is a smooth function on $U$.
+The operator $P(\partial)$ on $\mathbb{R}^n$ is a **hypoelliptic operator** if the following holds. Let $U \subseteq \mathbb{R}^n$ be open and $u \in \mathcal{D}'(U)$. If $P(\partial)u$ is a smooth function on $U$, then $u$ is a smooth function on $U$.
 :::
 
 ::: theorem thm:pfs-hypoelliptic (A smooth fundamental solution makes all solutions smooth)
@@ -37,9 +37,9 @@ A distribution $Q$ with @eq:pfs-parametrix is called a *parametrix*. It inverts 
 
 ## Three operators
 
-*The Laplacian.* For $n \ge 2$ the function $\Phi$ is smooth away from $0$. So $\Delta$ is hypoelliptic. In particular a distribution $u$ on $U$ with $\Delta u = 0$ is a harmonic function. This is Weyl's lemma again, now for all distributions. The proof of Chapter 3 used the mean value property, and the new one uses only the smoothness of $\Phi$.
+*The Laplacian.* For $n \ge 2$ the function $\Phi$ is smooth away from $0$. So $\Delta$ is hypoelliptic. In particular a distribution $u$ on $U$ with $\Delta u = 0$ is a harmonic function. This is Weyl's lemma again, now for all distributions.
 
-*The heat operator.* The function $E$ of @eq:pfs-heat is smooth for $t \ne 0$. Near a point $(x_0, 0)$ with $x_0 \ne 0$, each derivative of $K_t(x)$ is at most $Ct^{-N} e^{-|x|^2/(4t)}$ for small $t > 0$, with some $C$ and $N$. This tends to $0$ as $t \to 0$, uniformly for $|x| \ge \frac{|x_0|}{2}$. So all derivatives of $E$ join continuously with $0$, and $E$ is smooth away from the origin. Each distribution that solves the heat equation on an open set of $\mathbb{R}^n \times \mathbb{R}$ is a smooth function there. @prop:pht-interior asked for continuous derivatives.
+*The heat operator.* The function $E$ of @eq:pfs-heat is smooth for $t \ne 0$. Near a point $(x_0, 0)$ with $x_0 \ne 0$, each derivative of $K_t(x)$ is at most $Ct^{-N} e^{-|x|^2/(4t)}$ for small $t > 0$, with some $C$ and $N$. This tends to $0$ as $t \to 0$, uniformly for $|x| \ge \frac{|x_0|}{2}$. So all derivatives of $E$ join continuously with $0$, and $E$ is smooth away from the origin. Each distribution that solves the heat equation on an open set of $\mathbb{R}^n \times \mathbb{R}$ is a smooth function there.
 
 *The wave operator.* The support of $W$ contains the surface $|x| = t$, and $W$ is not smooth there. By the converse in @thm:pfs-hypoelliptic $\Box$ is not hypoelliptic.
 

@@ -22,7 +22,7 @@ If $f = 0$ for $t < 0$, then @eq:pfs-heat-source is Duhamel's formula @eq:pht-du
 ::: example ex:pfs-heat-transform (The heat kernel by a transform in all variables)
 We find $E$ from the division, with the dual variables $(\xi, \tau)$ of $(x, t)$. The symbol of $\partial_t - \Delta$ is $2\pi i \tau + 4\pi^2|\xi|^2$, and its only real zero is $(0, 0)$. The reciprocal is integrable near this point. For $|\xi| \le 1$ and $|\tau| \le 1$ we have $|2\pi i\tau + 4\pi^2|\xi|^2| \ge |\tau| + |\xi|^2$ up to a constant factor. The integral of the reciprocal over $\tau$ is at most a constant times $1 + \log\frac{1}{|\xi|}$, which is integrable over $\xi$. Elsewhere it is bounded. So it is the transform of a tempered fundamental solution.
 
-Which one? For $\xi \ne 0$ the reciprocal is $\int_0^\infty e^{-4\pi^2 t|\xi|^2} \, e^{-2\pi i t\tau} \, dt$. This is the transform in $t$ of the function that is $e^{-4\pi^2 t|\xi|^2}$ for $t > 0$ and $0$ for $t \le 0$. By @thm:ftr-gaussian, with $4\pi t$ in place of $\delta$, the function $K_t$ has the transform $e^{-4\pi^2 t|\xi|^2}$ in $x$. So the inverse transform in both variables is $E$.
+Which one? For $\xi \ne 0$ the reciprocal is $\int_0^\infty e^{-4\pi^2 t|\xi|^2} \, e^{-2\pi i t\tau} \, dt$. This is the transform in $t$ of the function that is $e^{-4\pi^2 t|\xi|^2}$ for $t > 0$ and $0$ for $t \le 0$. By @thm:ftr-gaussian with the number $\frac{1}{4\pi t}$ for its $\delta$, the function $K_t$ has the transform $e^{-4\pi^2 t|\xi|^2}$ in $x$. So the inverse transform in both variables is $E$.
 :::
 
 ## Is there only one?
@@ -31,7 +31,7 @@ Which one? For $\xi \ne 0$ the reciprocal is $\int_0^\infty e^{-4\pi^2 t|\xi|^2}
 Let $L$ be a differential operator with constant coefficients on $\mathbb{R}^n \times \mathbb{R}$. A **forward fundamental solution** of $L$ is a distribution $E$ with $LE = \delta$ and with support in the half-space $\{ (x, t) : t \ge 0 \}$.
 :::
 
-For the heat operator this does not determine $E$. Tychonoff's function (@thm:pht-tychonoff) solves $u_t = u_{xx}$, is smooth on $\mathbb{R}^2$, is $0$ for $t \le 0$ and is not $0$ for $t > 0$. So $E + u$ is another forward fundamental solution. It is not tempered: $E$ is the only tempered one (@exr:pfs-difference). The wave equation is better.
+For the heat operator this does not determine $E$. Tychonoff's function (@thm:pht-tychonoff) solves $u_t = u_{xx}$, is smooth on $\mathbb{R}^2$, is $0$ for $t \le 0$ and is not $0$ for $t > 0$. So $E + u$ is another forward fundamental solution. It is not tempered: $E$ is the only tempered forward one (@exr:pfs-difference). The wave equation is better.
 
 ::: check chk:pfs-heat
 1. Which $E$ belongs to the operator $\partial_t - \kappa\Delta$ with $\kappa > 0$?

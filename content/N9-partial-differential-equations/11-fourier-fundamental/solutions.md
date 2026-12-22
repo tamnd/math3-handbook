@@ -155,7 +155,7 @@ Part 1 applies to the heat operator too. A tempered solution of $u_t = \Delta u$
 
    The formula @eq:pfs-period-error gives the same digits.
 2. The error is $2.5 \cdot 10^{-6}$. It comes from the two nearest copies, with the centers $\pm 8$, and $\frac{2}{\sqrt5} e^{-64/5}$ is this number.
-3. We need $\frac{1}{\sqrt{17}} e^{-\ell^2/68} < 10^{-6}$, that is $\ell > 29.1$. With $\ell = 30$ the program gives $4.3 \cdot 10^{-7}$.
+3. We need $\frac{1}{\sqrt{17}} e^{-\ell^2/68} < 10^{-6}$, that is $\ell > 29.04$. With $\ell = 30$ the program gives $4.3 \cdot 10^{-7}$.
 :::
 
 ::: solution exr:pfs-lean

@@ -30,10 +30,10 @@ The branch $\omega \ge 0$ or the only branch of the five relations: transport wi
 
 Consider a sum of waves with $k$ near a fixed $k_0$ on the line, $u(x, t) = \int_{\mathbb{R}} a(k) \, e^{i(kx - \omega(k)t)} \, dk$, where $a$ and $k^2 a$ are integrable. Put $\omega_0 = \omega(k_0)$, $\omega_0' = \omega'(k_0)$ and $A(y) = \int a(k_0 + q) e^{iqy} \, dq$. If we replace $\omega(k_0 + q)$ by $\omega_0 + \omega_0' q$, we get
 $$ u(x, t) \approx e^{i(k_0 x - \omega_0 t)} \, A(x - \omega_0' t) . $$ {#eq:pfs-packet}
-The crests in the first factor move with the phase speed $\frac{\omega_0}{k_0}$. The envelope $|A|$ moves with the group velocity $\omega_0'$. This is an approximation, and we can bound its error. If $|\omega''| \le M$, Taylor's formula and $|e^{i\alpha} - 1| \le |\alpha|$ show that the two sides differ by at most $\frac{M|t|}{2} \int |a(k_0 + q)| \, q^2 \, dq$. So the formula is good for a long time if $a$ is concentrated near $k_0$. Later the envelope spreads (@ex:fpde-packet).
+The crests in the first factor move with the phase speed $\frac{\omega_0}{k_0}$. The envelope $|A|$ moves with the group velocity $\omega_0'$ (@fig:pfs-packet). This is an approximation, and we can bound its error. If $|\omega''| \le M$, Taylor's formula and $|e^{i\alpha} - 1| \le |\alpha|$ show that the two sides differ by at most $\frac{M|t|}{2} \int |a(k_0 + q)| \, q^2 \, dq$. So the formula is good for a long time if $a$ is concentrated near $k_0$. Later the envelope spreads (@ex:fpde-packet).
 
 ::: figure fig:pfs-packet {fig=n9-pfs-packet width=0.95}
-A packet of the Klein-Gordon equation with $\mu = 4$, $k_0 = 3$, $\omega_0 = 5$ and the envelope $e^{-x^2/8}$ at $t = 0$, that is $a(k) = \sqrt{2/\pi} \, e^{-2(k-3)^2}$. The curves are $\operatorname{Re} u$ at the times $0$, $4$ and $8$, computed from the integral. The dashed envelope is $|A(x - 0.6t)|$ of the approximation @eq:pfs-packet. The dot marks one crest, which moves with the phase speed $\frac53$ and runs through the packet. At $t = 8$ the exact $|u|$ has the maximum $0.984$ instead of $1$.
+A packet of the Klein-Gordon equation with $\mu = 4$, $k_0 = 3$, $\omega_0 = 5$ and the envelope $e^{-x^2/8}$ at $t = 0$, that is $a(k) = \sqrt{2/\pi} \, e^{-2(k-3)^2}$. The curves are $\operatorname{Re} u$ at the times $0$, $4$ and $8$, computed from the integral. The dashed envelope is $|A(x - 0.6t)|$ of the approximation @eq:pfs-packet. The dot marks one crest, which moves with about the phase speed $\frac53$ and runs through the packet. At $t = 8$ the exact $|u|$ has the maximum $0.984$ instead of $1$.
 :::
 
 ## The Klein-Gordon equation
@@ -46,14 +46,14 @@ It describes a string that springs hold to its rest position, and in quantum phy
 1. For $k \ne 0$ the phase speed $\frac{\omega(k)}{|k|}$ is larger than $1$. The group velocity $\nabla\omega(k) = \frac{k}{\omega(k)}$ has a length less than $1$, and the product of the two speeds is $1$.
 2. Let $g, h \in \mathcal{S}(\mathbb{R}^n)$ and write $\omega = \omega(2\pi\xi)$. Then
 $$ \hat u(\xi, t) = \cos(\omega t) \, \hat g(\xi) + \frac{\sin(\omega t)}{\omega} \, \hat h(\xi) $$ {#eq:pfs-klein-gordon-solution}
-is the transform in $x$ of a smooth solution of @eq:pfs-klein-gordon with $u = g$ and $u_t = h$ at $t = 0$. It is the only solution of class $C^2$ on $\mathbb{R}^n \times \mathbb{R}$ with these data and the following property: for each $T$ there is a $C$ such that $u$, $u_t$, $u_{tt}$ and the derivatives of $u$ in $x$ up to the order $2$ are at most $C(1 + |x|)^{-n-1}$ in modulus for $|t| \le T$.
+is the transform in $x$ of a smooth solution of @eq:pfs-klein-gordon with $u = g$ and $u_t = h$ at $t = 0$. It is the only solution of class $C^2$ on $\mathbb{R}^n \times \mathbb{R}$ with these data and the following property. The functions $u$, $u_t$, $u_{tt}$ and the derivatives of $u$ in $x$ up to the order $2$ fall fast. For each $T$ they are at most $C_T(1 + |x|)^{-n-1}$ in modulus for $|t| \le T$, with a constant $C_T$.
 3. The energy $\frac12 \int_{\mathbb{R}^n} \big( |u_t|^2 + |\nabla u|^2 + \mu^2|u|^2 \big) \, dx$ of this solution does not depend on $t$.
 :::
 
 ::: proof
 *Part 1.* We have $\omega > |k|$, and the derivative of $\sqrt{|k|^2 + \mu^2}$ is $\frac{k}{\omega}$.
 
-*Part 2.* The functions $\cos(\omega t)$ and $\frac{\sin(\omega t)}{\omega}$ and all their derivatives in $\xi$ and $t$ are at most $C(1 + |\xi|)^N$ for $|t| \le T$, with $C$ and $N$ that depend on $T$ and on the derivative. So $\hat u(\cdot, t)$ and its derivatives in $t$ are Schwartz functions, with seminorms bounded for $|t| \le T$. By inversion (@thm:ftr-schwartz-invariant) the same holds for $u(\cdot, t)$, and $u$ has the property in the statement. Since $\hat u_{tt} = -\omega^2 \hat u = -(4\pi^2|\xi|^2 + \mu^2)\hat u$, the equation holds.
+*Part 2.* The functions $\cos(\omega t)$ and $\frac{\sin(\omega t)}{\omega}$ and all their derivatives in $\xi$ and $t$ are at most $C(1 + |\xi|)^N$ for $|t| \le T$, with $C$ and $N$ that depend on $T$ and on the derivative. So $\hat u(\cdot, t)$ and its derivatives in $t$ are Schwartz functions, with seminorms bounded for $|t| \le T$. The inverse transform keeps such bounds (@thm:ftr-schwartz-invariant), so the same holds for $u(\cdot, t)$, and $u$ has the property in the statement. Since $\hat u_{tt} = -\omega^2 \hat u = -(4\pi^2|\xi|^2 + \mu^2)\hat u$, the equation holds.
 
 Let $u$ be any solution with the property. The bound is integrable over $\mathbb{R}^n$. So we may take the transform of the equation and differentiate twice in $t$ under the integral. By @prop:ftr-derivative $\hat u_{tt} = -\omega^2\hat u$ for each $\xi$, with $\hat u = \hat g$ and $\hat u_t = \hat h$ at $t = 0$. This has the one solution @eq:pfs-klein-gordon-solution, and $\hat u$ determines $u$.
 

@@ -2829,6 +2829,8 @@ symbols:
     concept: transition-matrix
     volume: P1
     local:
+      - scope: N9/11-fourier-fundamental
+        meaning: the differential operator with the constant coefficients of the polynomial P
       - meaning: the chromatic polynomial P(G, k) of the graph G, the number of proper colorings of G with k colors
         scope: D3
       - scope: D3/11-strongly-regular
@@ -10579,10 +10581,7 @@ symbols:
     concept: wave-energy
     volume: N9
   # N9 Partial Differential Equations, Chapter 11
-  - latex: 'P(\partial)'
-    meaning: the differential operator with the constant coefficients of the polynomial P
-    concept: pde-fundamental-solution
-    volume: N9
   - latex: '\Box'
     meaning: the wave operator with speed 1, the second derivative in t minus the Laplacian in x
+    concept: wave-equation
     volume: N9
