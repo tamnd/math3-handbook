@@ -32,7 +32,7 @@ assert max(abs(v - exact(x, 1.8)) for x, v in zip(XS, GOOD)) < 1e-12
 assert f"{min(BAD):.2f} {max(BAD):.2f}" == "-3.00 3.02"
 assert abs(STEPS * 1.05 * DELTA - 1.89) < 1e-12
 
-ALT = ("Two panels over x from -3.2 to 3.2. (a) The dots lie on a curve with two humps of the height 0.5 at x = "
+ALT = ("Two panels over x from -3 to 3. (a) The dots lie on a curve with two humps of the height 0.5 at x = "
        "-1.8 and x = 1.8. (b) The dots, joined by thin lines, jump up and down from point to point between -3 "
        "and 3 in the whole middle part, and the exact curve with its two low humps is hardly visible against "
        "them.")
@@ -40,9 +40,9 @@ ALT = ("Two panels over x from -3.2 to 3.2. (a) The dots lie on a curve with two
 
 @figure("n9-pwv-leapfrog", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def draw(left, right):
-    for c, row, t, lo, hi, ticks, name in ((left, GOOD, 1.8, 0, 0.6, [0.5], r"(a) $\lambda = 1$"),
-                                           (right, BAD, 1.89, -3.3, 3.3, [-3, 3], r"(b) $\lambda = 1.05$")):
-        c.axes(-3.2, 3.2, lo, hi, xlabel="x", ylabel="", xticks=[-2, 2], yticks=ticks, over=0.04 * (hi - lo), zero="")
+    for c, row, t, lo, hi, ticks, name in ((left, GOOD, 1.8, 0, 0.6, [0.5], r"$\lambda = 1$"),
+                                           (right, BAD, 1.89, -3.3, 3.3, [-3, 3], r"$\lambda = 1.05$")):
+        c.axes(-3.5, 3.6, lo, hi, xlabel="x", ylabel="", xticks=[-3, 3], yticks=ticks, over=0.04 * (hi - lo), zero="")
         keep = [(x, v) for x, v in zip(XS, row) if abs(x) < 3.05]
         if lo:
             c.path(keep, color="series2", width=0.4)

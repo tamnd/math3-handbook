@@ -2,10 +2,10 @@
 title: "The wave equation: the formulas of d'Alembert, Kirchhoff and Poisson"
 ---
 
-Pull a guitar string aside at one point and let it go. Which shape does the string have a moment later? Many people draw a smooth arch that swings up and down. The answer is in @fig:pwv-opening: the string is made of straight pieces at each time, and a flat piece grows between two corners that run apart.
+Pull a guitar string aside at one point and let it go. Which shape does the string have a moment later? Many people draw a smooth arch that swings up and down. The answer is in @fig:pwv-opening: the string is made of straight pieces at each time, and a new straight piece grows between two corners that run apart.
 
 ::: figure fig:pwv-opening {fig=n9-pwv-opening width=0.9}
-A string on $[0, 1]$ with fixed ends and the wave speed $c = 1$. At $t = 0$ it is pulled to the height $1$ at $x = \frac14$ and starts from rest. The heights are drawn larger than they are. The shapes at the four times come from @prop:pwv-reflection.
+A string on $[0, 1]$ with fixed ends and the wave speed $c = 1$. At $t = 0$ it is pulled to the height $1$ at $x = \frac14$ and starts from rest. The heights are drawn larger than they are, and the dashed line is the shape at $t = 0$. The shapes at the four times come from @prop:pwv-reflection.
 :::
 
 This chapter solves the [[wave-equation|wave equation]] $u_{tt} = c^2 \Delta u$ with formulas. On a line the solution is the sum of two waves that run to the left and to the right. In $\mathbb{R}^3$ the means of $u$ over spheres obey the equation of a string, and this gives the value of $u$ at each point. The formula for $\mathbb{R}^2$ comes from the one for $\mathbb{R}^3$.

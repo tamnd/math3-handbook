@@ -35,8 +35,9 @@ def draw(left, right):
     a = math.radians(35)
     left.arrow((0, 0), (1.5 * math.cos(a), 1.5 * math.sin(a)), color="ink", width=0.7)
     left.label((1.24 * math.cos(a), 1.24 * math.sin(a)), "r", pos="above left", size="footnotesize", gap=2)
-    left.caption = "(a)"
-    right.axes(-6.8, 6.8, -0.35, 1.15, xlabel="r", ylabel="", xticks=[-math.pi, math.pi], xticklabels=[r"-\pi", r"\pi"],
-               yticks=[1], over=0.1, zero="")
+    right.axes(-6.8, 6.8, -0.35, 1.15, xlabel="r", ylabel="", xticks=[], yticks=[], over=0.1, zero="")
+    for a, name, pos in ((-math.pi, r"-\pi", "above left"), (math.pi, r"\pi", "above right")):
+        right.segment((a, -0.02), (a, 0.02), color="ink", width=0.6)
+        right.label((a, 0), name, pos=pos, size="footnotesize", gap=3)
+    right.label((0, 1), "1", pos="above right", size="footnotesize", gap=3)
     right.function(mean, -6.5, 6.5, n=261, color="series2", width=1.2)
-    right.caption = "(b)"

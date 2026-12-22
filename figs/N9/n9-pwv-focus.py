@@ -30,8 +30,8 @@ ALT = ("Three panels of u against r from 0 to 9.5. (a) At time 1.5 there are two
 
 @figure("n9-pwv-focus", size=(FULL * 0.95, 1.8), panels=3, share=False, aspect="auto", alt=ALT)
 def draw(*panels):
-    parts = ((0, 1.2, [1], "(a) $t = 1.5$"), (0, 6.2, [2, 4, 5.62], "(b) $t = 2.667$"),
-             (-0.9, 0.45, [-0.75, 0.19], "(c) $t = 5$"))
+    parts = ((0, 1.2, [1], "$t = 1.5$"), (0, 6.2, [2, 4, 5.62], "$t = 2.667$"),
+             (-0.9, 0.45, [-0.75, 0.19], "$t = 5$"))
     for c, t, (lo, hi, ticks, name) in zip(panels, RANGE, parts):
         c.axes(0, 9.6, lo, hi, xlabel="r", ylabel="", xticks=[2, 5, 8], yticks=ticks, over=0.05 * (hi - lo), zero="")
         if lo == 0 and hi < 2:

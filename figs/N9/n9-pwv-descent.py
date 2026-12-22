@@ -51,14 +51,14 @@ def draw(c):
         c.path([(math.cos(a) * math.cos(b), math.cos(a) * math.sin(b), math.sin(a))
                 for a in [math.pi * i / 60 for i in range(61)]], color="series1", width=0.35)
     base = [corner(0, 0, 1), corner(1, 0, 1), corner(1, 1, 1), corner(0, 1, 1)]
-    c.path([(x, y, 0) for x, y in base], color="ink", width=0.6, closed=True, fill="accent!35")
+    c.path([(x, y, 0) for x, y in base], color="ink", width=0.6, closed=True, fill="series2!30")
     m = 10
     edge = [corner(i, 0, m) for i in range(m)] + [corner(m, i, m) for i in range(m)]
     edge += [corner(m - i, m, m) for i in range(m)] + [corner(0, m - i, m) for i in range(m)]
-    c.path([lift(p) for p in edge], color="ink", width=0.7, closed=True, fill="accent!45")
+    c.path([lift(p) for p in edge], color="ink", width=0.7, closed=True, fill="series2!45")
     for p in base:
         c.path([(p[0], p[1], 0), lift(p)], color="ink", width=0.45, dash="dashed")
     c.point((0, 0, 0), color="ink")
     c.label((0, 0, 0), "x", pos="left", size="footnotesize", gap=3)
-    c.label((base[1][0], base[1][1], GAMMA * 0.42), r"\gamma", pos="right", size="footnotesize", gap=3)
-    c.label((base[0][0], base[0][1], 0), "dy", pos="below", size="footnotesize", gap=4)
+    c.label((base[0][0], Y[1], 0.32), r"\gamma", pos="center", size="footnotesize")
+    c.label((base[0][0], base[0][1], 0), "dy", pos="left", size="footnotesize", gap=2)

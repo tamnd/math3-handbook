@@ -29,12 +29,10 @@ def draw(left, right):
     left.segment((A, 0), (B, 0), color="series1", width=2.2)
     left.point((X, T), color="ink")
     left.label((X, T), "(3, 2)", pos="above", size="footnotesize", gap=3)
-    left.caption = "(a)"
     right.axes(-1.4, 4.4, 0, 2.5, xlabel="x", ylabel="t", xticks=[1, 2], yticks=[], over=0.25, zero="")
     right.region([(K0, 0), (K1, 0), (K1 + TOP, TOP), (K0 - TOP, TOP)], color="series2")
     right.segment((K0, 0), (K0 - TOP, TOP), color="series2", width=0.9)
     right.segment((K1, 0), (K1 + TOP, TOP), color="series2", width=0.9)
     right.segment((K0, 0), (K1, 0), color="series2", width=2.2)
-    right.label((K0 - 0.75, 0.75), "x = 1 - t", pos="below left", size="scriptsize", gap=2)
+    right.label((K0 - 1.5, 1.5), "x = 1 - t", pos="below left", size="scriptsize", gap=2)
     right.label((K1 + 0.95, 0.95), "x = 2 + t", pos="below right", size="scriptsize", gap=2)
-    right.caption = "(b)"
