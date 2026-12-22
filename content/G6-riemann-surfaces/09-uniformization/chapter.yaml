@@ -1,0 +1,5 @@
+title: The uniformization theorem
+budget: 36
+concepts: [subharmonic-function-surface, perron-method-surface, green-function-surface, uniformization-theorem, hyperbolic-riemann-surface, conformal-metric]
+figures: [g6-unfm-opening, g6-unfm-poisson, g6-unfm-perron, g6-unfm-green-disc, g6-unfm-green-map, g6-unfm-quotient-list, g6-unfm-geodesics, g6-unfm-pick, g6-unfm-picard]
+sources: [picard1879, klein1882, poincare1883, koebe1907, poincare1907, perron1923, donaldson2011, saintgervais2016, mathlib2026]

@@ -6959,76 +6959,96 @@
 - id: root-system
   term:
     en: root system
+    vi: hệ nghiệm
   forms:
     en: [root systems]
+    vi: [các hệ nghiệm]
   home: A9/07-root-systems/02-rsys-axioms
   prerequisites: [inner-product, householder-reflection]
   mathlib: RootPairing.IsRootSystem
 - id: root-system-rank
   term:
     en: rank of a root system
+    vi: hạng của hệ nghiệm
   forms:
     en: [rank of the root system, ranks of root systems]
+    vi: [hạng của các hệ nghiệm, hạng của một hệ nghiệm]
   home: A9/07-root-systems/02-rsys-axioms
   prerequisites: [root-system, dimension]
 - id: dual-root-system
   term:
     en: dual root system
+    vi: hệ nghiệm đối ngẫu
   forms:
     en: [dual root systems, dual of a root system]
+    vi: [các hệ nghiệm đối ngẫu, đối ngẫu của một hệ nghiệm]
   home: A9/07-root-systems/02-rsys-axioms
   prerequisites: [root-system, coroot]
   mathlib: RootPairing.flip
 - id: root-system-base
   term:
     en: base of a root system
+    vi: cơ sở của hệ nghiệm
   forms:
     en: [base of the root system, bases of a root system]
+    vi: [cơ sở nghiệm, các cơ sở nghiệm]
   home: A9/07-root-systems/05-rsys-bases
   prerequisites: [root-system, basis]
   mathlib: RootPairing.Base
 - id: simple-root
   term:
     en: simple root
+    vi: nghiệm đơn
   forms:
     en: [simple roots]
+    vi: [các nghiệm đơn]
   home: A9/07-root-systems/05-rsys-bases
   prerequisites: [root-system-base]
 - id: positive-root
   term:
     en: positive root
+    vi: nghiệm dương
   forms:
     en: [positive roots, negative root, negative roots]
+    vi: [các nghiệm dương, nghiệm âm, các nghiệm âm]
   home: A9/07-root-systems/05-rsys-bases
   prerequisites: [root-system-base]
   mathlib: RootPairing.Base.IsPos
 - id: weyl-chamber
   term:
     en: Weyl chamber
+    vi: buồng Weyl
   forms:
     en: [Weyl chambers, fundamental chamber]
+    vi: [các buồng Weyl, buồng cơ bản]
   home: A9/07-root-systems/06-rsys-chambers
   prerequisites: [root-system, root-system-base, equivalence-relation]
 - id: root-height
   term:
     en: height of a root
+    vi: chiều cao của nghiệm
   forms:
     en: [height of the root, heights of the roots]
+    vi: [chiều cao của các nghiệm, chiều cao của một nghiệm]
   home: A9/07-root-systems/07-rsys-heights
   prerequisites: [root-system-base, positive-root]
   mathlib: RootPairing.Base.height
 - id: root-lattice
   term:
     en: root lattice
+    vi: dàn nghiệm
   forms:
     en: [root lattices]
+    vi: [các dàn nghiệm]
   home: A9/07-root-systems/07-rsys-heights
   prerequisites: [root-system-base]
 - id: irreducible-root-system
   term:
     en: irreducible root system
+    vi: hệ nghiệm bất khả quy
   forms:
     en: [irreducible root systems]
+    vi: [các hệ nghiệm bất khả quy]
   home: A9/07-root-systems/08-rsys-irreducible
   prerequisites: [root-system]
   mathlib: RootPairing.IsIrreducible
