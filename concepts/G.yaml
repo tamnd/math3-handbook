@@ -7871,20 +7871,20 @@
 - id: parallel-section
   term:
     en: parallel section
-    vi: nhát cắt song song
+    vi: lát cắt song song
   forms:
     en: [parallel sections]
-    vi: [các nhát cắt song song]
+    vi: [các lát cắt song song]
   home: G8/02-levi-civita-connection/03-lcc-curves
   prerequisites: [covariant-derivative-along-curve, parallel-transport]
   mathlib: none
 - id: metric-connection
   term:
     en: metric connection
-    vi: liên thông metric
+    vi: liên thông mêtric
   forms:
     en: [metric connections]
-    vi: [các liên thông metric]
+    vi: [các liên thông mêtric]
   home: G8/02-levi-civita-connection/04-lcc-induced
   prerequisites: [connection-vector-bundle]
   mathlib: CovariantDerivative.IsMetricCompatible
@@ -7951,10 +7951,10 @@
 - id: riemannian-hessian
   term:
     en: Hessian on a Riemannian manifold
-    vi: Hessian trên đa tạp Riemann
+    vi: dạng Hesse trên đa tạp Riemann
   forms:
     en: [Hessians on Riemannian manifolds]
-    vi: [Hessian trên một đa tạp Riemann]
+    vi: [dạng Hesse trên một đa tạp Riemann]
   home: G8/02-levi-civita-connection/08-lcc-frames
   prerequisites: [levi-civita-connection, hessian-matrix]
   mathlib: none

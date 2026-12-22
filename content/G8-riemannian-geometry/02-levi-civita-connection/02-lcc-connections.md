@@ -34,7 +34,7 @@ Let $s = 0$ on an open $U \ni p$. Take a smooth function $f$ with $f(p) = 1$ and
 Let $X_p = 0$. Take a chart $(U, (x^i))$ at $p$ with $X = X^i \partial_i$ on $U$, and a function $\chi$ with $\chi(p) = 1$ and support in $U$. The fields $\chi \partial_i$ and the functions $\chi X^i$ are defined on all of $M$ if we extend them by $0$. Now $\chi^2 X = (\chi X^i)(\chi \partial_i)$, so $(\nabla_X s)_p = (\nabla_{\chi^2 X} s)_p = X^i(p) \, (\nabla_{\chi \partial_i} s)_p = 0$.
 :::
 
-So $\nabla_v s \in E_p$ makes sense for one vector $v \in T_pM$ and a section $s$ that is defined near $p$ only. So a connection on $E$ restricts to each open set.
+So $\nabla_v s \in E_p$ makes sense for one vector $v \in T_pM$ and a section $s$ that is defined near $p$ only. In particular, a connection on $E$ restricts to each open set.
 
 ## All connections on a bundle
 
@@ -91,7 +91,7 @@ The Christoffel symbols are not the components of a tensor. For each point $p$ t
 :::
 
 ::: check chk:lcc-connections
-1. Let $\nabla$ be a connection on $TM$. Is $\nabla'_X Y = \nabla_X Y + \langle X, Y \rangle Z$ with a fixed vector field $Z$ a connection? And $\nabla'_X Y = 2 \nabla_X Y$?
+1. Let $\nabla$ be a connection on $TM$ for a Riemannian manifold $M$. Is $\nabla'_X Y = \nabla_X Y + \langle X, Y \rangle Z$ with a fixed vector field $Z$ a connection? And $\nabla'_X Y = 2 \nabla_X Y$?
 2. A real line bundle has a nowhere zero section $s$ over $U$ with $\nabla s = \omega s$. What is the connection form in the frame $e^h s$?
 3. Compute the Christoffel symbols of the trivial connection of the plane in the coordinates $(r, \theta)$ from @ex:lcc-polar.
 :::
