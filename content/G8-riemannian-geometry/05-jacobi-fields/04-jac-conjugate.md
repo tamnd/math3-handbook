@@ -9,7 +9,7 @@ Let $\gamma \colon [0, b] \to M$ be a geodesic that is not constant, and let $p 
 *The multiplicity is at most $n - 1$.* The Jacobi fields with $J(0) = 0$ form a space of dimension $n$, by the choice of $J'(0)$. The field $t\gamma'(t)$ belongs to it and vanishes only at $0$. So the fields that also vanish at $t_0$ form a proper subspace. By @exr:jac-two-zeros they are orthogonal to $\gamma'$.
 
 ::: example ex:jac-sphere (Spheres and the other model spaces)
-On $S^n$ the fields with $J(0) = 0$ and $J \perp \gamma'$ are $\sin t \, E(t)$ with $E$ parallel. All of them vanish at $t = \pi$, and none before. So the first conjugate point is $-p$, with the multiplicity $n - 1$, the largest possible. The conjugate locus of $p$ is one point. In $\mathbb{R}^n$ and $\mathbb{H}^n$ the functions $t$ and $\sinh t$ have no zero after $0$, and there are no conjugate points.
+On $S^n$, $n \ge 2$, the fields with $J(0) = 0$ and $J \perp \gamma'$ are $\sin t \, E(t)$ with $E$ parallel. All of them vanish at $t = \pi$, and none before. So the first conjugate point is $-p$, with the multiplicity $n - 1$, the largest possible. The conjugate locus of $p$ is one point. In $\mathbb{R}^n$ and $\mathbb{H}^n$ the functions $t$ and $\sinh t$ have no zero after $0$, and there are no conjugate points.
 :::
 
 ## Critical values of the exponential map
@@ -35,8 +35,6 @@ Take a basis $w_1, \dots, w_{n-1}$ of $\mathbb{R}^{n-1}$ with $w_1, \dots, w_m \
 $$ \det A(t) = (t - t_0)^m h(t) , \qquad \lim_{t \to t_0} h(t) \ne 0 , $$ {#eq:jac-order}
 and $\det A$ has no other zero near $t_0$. Near $0$ we have $A(t) = t(1 + O(t))$, so there is no zero for small $t > 0$. The zeros of $\det A$ in the compact interval $[0, b]$ have no limit point, so there are finitely many.
 :::
-
-So the symmetry of $R$ is needed: in general a smooth curve of matrices can be singular for all $t$.
 
 ## Conjugate points and shortest curves
 
@@ -64,7 +62,7 @@ So the conjugate locus touches each geodesic $\gamma_\alpha$: it is the envelope
 Geodesics from a point of the ellipsoid with the half axes $1$, $1.2$ and $1.5$, seen from the opposite side. (a) Each geodesic is drawn up to its first conjugate point. The thick curve is the conjugate locus, with four cusps. (b) The length $\rho(\alpha)$ up to the conjugate point. It has two maxima and two minima.
 :::
 
-On an ellipsoid with three different axes the conjugate locus of each point that is not umbilic has exactly four cusps, as in @fig:jac-conjugate. Itoh and Kiyohara proved this [@itohkiyohara2004]. @exr:jac-four-cusps tests it.
+On an ellipsoid with three different axes the conjugate locus of each point that is not umbilic has exactly four cusps. Itoh and Kiyohara proved this [@itohkiyohara2004]. @exr:jac-four-cusps tests it.
 
 ::: check chk:jac-conjugate
 1. Find the conjugate points of $p$ along a great circle of $S^n$ of length $5\pi$, with multiplicities.

@@ -12,8 +12,8 @@ where $R_\gamma$ also stands for its matrix on $\gamma'^\perp$ in the frame $E_1
 The function $\theta(t) = \det A(t)$ is the **volume density in geodesic polar coordinates** along $\gamma$. For the geodesic with $\gamma'(0) = \xi$ we write $\theta(t, \xi)$.
 :::
 
-It does not depend on the frame, since another frame changes $A$ to $BAB^{-1}$ with a constant orthogonal matrix $B$. Let $\exp_p$ map $B_\rho(0)$ diffeomorphically onto its image $U$, and let $\Phi(r, \xi) = \exp_p(r\xi)$ as in @prop:jac-constant. By @eq:jac-polar $d\Phi$ maps an orthonormal basis $\partial_r, E_1(0), \dots, E_{n-1}(0)$ to $\gamma'(r), J_1(r), \dots, J_{n-1}(r)$. These span a parallelepiped of volume $|\det A(r)|$. So for each continuous function $h$ with compact support in $U$
-$$ \int_U h \, dV_g = \int_{S^{n-1}} \int_0^\rho h(\exp_p(r\xi)) \, \theta(r, \xi) \, dr \, d\xi . $$ {#eq:jac-polar-volume}
+It does not depend on the frame, since another frame changes $A$ to $BAB^{-1}$ with a constant orthogonal matrix $B$. Let $\exp_p$ map $B_\rho(0)$ diffeomorphically onto its image $B_\rho(p)$, and let $\Phi(r, \xi) = \exp_p(r\xi)$ as in @prop:jac-constant. By @eq:jac-polar $d\Phi$ maps an orthonormal basis $\partial_r, E_1(0), \dots, E_{n-1}(0)$ to $\gamma'(r), J_1(r), \dots, J_{n-1}(r)$. These span a parallelepiped of volume $|\det A(r)|$. So for each continuous function $F$ with compact support in $B_\rho(p)$
+$$ \int_{B_\rho(p)} F \, dV_g = \int_{S^{n-1}} \int_0^\rho F(\exp_p(r\xi)) \, \theta(r, \xi) \, dr \, d\xi . $$ {#eq:jac-polar-volume}
 Here $d\xi$ is the measure of the unit sphere of $T_pM$, and $\theta > 0$ for $0 < r < \rho$ by the next proposition.
 
 ::: example ex:jac-densities (The model spaces of dimension 3)
@@ -58,7 +58,7 @@ In spaces of constant curvature $\varphi = \mathrm{sn}_k$ and there is equality.
 ::: example ex:jac-product-density (Rays in $S^2 \times \mathbb{R}$)
 Let $\gamma' = s \, e + c \, \partial_z$ with a unit vector $e$ tangent to $S^2$, $s > 0$ and $s^2 + c^2 = 1$. Let $E_1 \perp e$ be tangent to $S^2$, and $E_2 = c \, e - s \, \partial_z$. By @eq:rcur-product $R_\gamma E_1 = s^2 E_1$ and $R_\gamma E_2 = 0$. So the Jacobi fields are $\frac{\sin st}{s} E_1$ and $t E_2$, and
 $$ \theta(t) = \frac{t \sin st}{s} , \qquad \operatorname{Ric}(\gamma', \gamma') = s^2 . $$ {#eq:jac-product-density}
-The first conjugate point is at $t = \frac{\pi}{s}$. Up to this point $\varphi = \theta^{1/2}$ is concave, and it lies below the solution $\mathrm{sn}_{s^2/2}$ of the equation with equality (@fig:jac-density).
+The first conjugate point is at $t = \frac{\pi}{s}$. Up to this point $\varphi = \theta^{1/2}$ is concave, and it lies below the solution $\mathrm{sn}_{s^2/2}$ of the equation with equality, as in the solution of @exr:jac-hundred (@fig:jac-density).
 :::
 
 ::: figure fig:jac-density {fig=g8-jac-density width=1.0}

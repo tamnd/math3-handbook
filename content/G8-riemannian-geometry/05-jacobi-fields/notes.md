@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Jacobi's lectures on dynamics describe the envelope of the shortest lines from a point of a surface. On a sphere the lines lose the minimum property after $180^\circ$. On a spheroid close to a sphere the envelope is a small curve near the opposite point [@jacobi1866, Lecture 6]. Itoh and Kiyohara proved in 2004 that this curve has exactly four cusps for a non-umbilic point of an ellipsoid [@itohkiyohara2004]. They call the statement Jacobi's last geometric statement in [@itohkiyohara2021].
+Jacobi's lectures on dynamics describe the envelope of the shortest lines from a point of a surface. On a sphere the lines lose the minimum property after $180^\circ$. On a spheroid close to a sphere the envelope is a small curve near the opposite point [@jacobi1866, Lecture 6]. Itoh and Kiyohara proved in 2004 that on an ellipsoid with three different axes the envelope from a point that is not umbilic has exactly four cusps [@itohkiyohara2004]. They call the statement Jacobi's last geometric statement in [@itohkiyohara2021].
 
 @thm:jac-cartan has its name from Élie Cartan, whose book on Riemannian spaces appeared in 1928 [@cartan1928]. Ambrose extended it from balls to simply connected manifolds [@ambrose1956]. The equation @eq:jac-radial is an equation of Riccati for matrices.
 

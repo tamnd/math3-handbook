@@ -17,7 +17,7 @@ Let $f(s, t) = \exp_p(t(v + sw))$. The set $\mathcal{E}_p$ is open and contains 
 The lemma of Gauss is the tangential part of this statement. By @eq:jac-tangential $\langle J, \gamma' \rangle = \alpha + \beta t$, with $\alpha = 0$ and $\beta = \langle w, v \rangle$. For $t = 1$ this is @eq:rgeo-gauss.
 
 ::: figure fig:jac-dexp {fig=g8-jac-dexp width=1.0}
-(a) A square with the side $0.3$ in the tangent plane of the unit sphere, at the distance $2$ from $0$. (b) Its image under $\exp_p$. The sides along the rays keep their length. The sides across are multiplied by about $\frac{\sin 2}{2} = 0.455$.
+(a) A square with the side $0.3$ in the tangent plane of the unit sphere, with its centre at the distance $2$ from $0$. (b) Its image under $\exp_p$. The sides along the rays keep their length. The sides across are multiplied by about $\frac{\sin 2}{2} = 0.455$.
 :::
 
 ## Constant curvature

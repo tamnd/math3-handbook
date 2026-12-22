@@ -5,7 +5,7 @@ For 720 directions alpha the program solves c'' = -(Hess F(c', c')/|grad F|^2) g
 rho(alpha) of f. The angle alpha is 0 for the tangent part of the z axis. (a) 48 of these geodesics up to c(alpha) = c(rho(alpha)), and the closed curve of the points c(alpha), seen from the
 direction of -p. (b) rho(alpha).
 
-The program checks with parabolas through the extreme values that rho goes from 2.92666 to 4.69358, as in the Go package, that rho' changes its
+The program checks with parabolas through the extreme values that rho goes from 2.92666 to 4.69358, that rho' changes its
 sign 4 times, and that c' = rho' gamma' as in @eq:jac-envelope.
 """
 
