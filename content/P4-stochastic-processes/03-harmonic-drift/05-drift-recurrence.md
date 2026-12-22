@@ -82,7 +82,7 @@ This is negative for all $x \ge R$, for some $R$. With $F = \{0, \ldots, R - 1\}
 The critical value is $\frac14$. For $c = \frac14$ the chain is recurrent, but @fig:drift-birth-death shows how slowly it returns. After $10^4$ steps about $30\%$ of the walks are still away, although each comes back with the probability $1$.
 
 ::: figure fig:drift-birth-death {fig=p4-drift-birth-death width=1.0}
-The fraction of $20\,000$ walks that are back at $0$ by the time $n$, with $p_x = \min(\frac12 + \frac{c}{x}, \frac34)$, from numpy seed $12$. For $c = 0.1$ and $c = 0.25$ the walk is recurrent, and the curves rise to $1$ very slowly. For $c = 0.5$ it is transient, and the curve levels off at the return probability $\frac25$ (@ex:drift-half-exact).
+The fraction of $20\,000$ walks that are back at $0$ by the time $n$, with $p_x = \min(\frac12 + \frac{c}{x}, \frac34)$, from numpy seed $12$. For $c = 0.1$ and $c = 0.25$ the walk is recurrent, and the curves rise to $1$ slowly. For $c = 0.5$ it is transient, and the curve levels off at the return probability $\frac25$ (@ex:drift-half-exact).
 :::
 
 ::: example ex:drift-half-exact (The return probability for c = 1/2)

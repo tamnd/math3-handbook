@@ -5,7 +5,7 @@ title: Harmonic functions of a chain
 Throughout the chapter $P$ is a transition matrix on a countable set $S$, with the laws $\mathbb{P}_x$ and the hitting times $\tau_A$ of @sec:cmc-hitting. For a function $f$ on $S$ we write $Pf(x) = \sum_y P(x, y) f(y)$, the mean of $f$ after one step from $x$.
 
 ::: definition def:drift-harmonic (Harmonic function of a chain)
-Let $D \subseteq S$. A function $f : S \to \mathbb{R}$ is **harmonic on** $D$ if $\sum_y P(x, y) |f(y)| < \infty$ and $Pf(x) = f(x)$ for each $x \in D$. If $D = S$, then $f$ is a **harmonic function of a chain** with the matrix $P$.
+Let $D \subseteq S$. A function $f : S \to \mathbb{R}$ is harmonic on $D$ if $\sum_y P(x, y) |f(y)| < \infty$ and $Pf(x) = f(x)$ for each $x \in D$. If $D = S$, then $f$ is a **harmonic function of a chain** with the matrix $P$.
 :::
 
 For the simple random walk on $\mathbb{Z}^d$ the condition says that $f(x)$ is the mean of the values of $f$ at the $2d$ neighbours of $x$. A [[harmonic-function|harmonic function]] on an open set of $\mathbb{R}^d$ is equal to its mean over each small ball in the set, and this explains the name.

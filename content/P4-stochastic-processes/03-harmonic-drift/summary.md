@@ -28,7 +28,6 @@ title: Summary
 | $F$ | a finite set of states, outside which a drift condition holds | @sec:drift-transience |
 | $\alpha$ | the exponent of a test function | @sec:drift-transience |
 | $e_i$ | the $i$-th unit vector of the lattice | @sec:drift-transience |
-| $PV - V$ | the drift of $V$ | @sec:drift-recurrence |
 | $\varepsilon$ | the least size of a negative drift | @sec:drift-foster |
 | $g$ | the function whose stationary mean is bounded | @sec:drift-comparison |
 | $s$ | the bounded term of a drift condition | @sec:drift-comparison |

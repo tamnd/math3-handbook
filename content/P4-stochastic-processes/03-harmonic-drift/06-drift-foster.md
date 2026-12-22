@@ -63,7 +63,7 @@ Let a chain on $\mathbb{N}$ go from $x \ge 1$ to $x - 1$, and from $0$ to $k \ge
 
 ## The converse
 
-::: proposition prop:drift-foster-converse (Foster functions exist)
+::: proposition prop:drift-foster-converse (A drift function always exists)
 Let $P$ be irreducible and positive recurrent, and let $F \subseteq S$ be finite and nonempty. Then $V(x) = \mathbb{E}_x[\tau_F]$ is finite, and it satisfies @eq:drift-foster with $\varepsilon = 1$, with equality off $F$.
 :::
 

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-George Pólya asked in 1921 whether a random walk on a lattice returns to its start, and he found the change between two and three dimensions [@polya1921]. Joseph Doob's book of 1953 made the convergence theorems for martingales and supermartingales a standard tool [@doob1953]. In the same year F. G. Foster published the paper on the matrices of queuing processes for which the criterion of this chapter is named [@foster1953]. The second name of the criterion refers to Aleksandr Lyapunov, whose functions for differential equations are the subject of the Link section. Sean Meyn and Richard Tweedie extended drift conditions to chains on general state spaces, and their book is the standard reference [@meyn2009].
+George Pólya asked in 1921 whether a random walk on a lattice returns to its start, and he found the change between two and three dimensions [@polya1921]. Joseph Doob's book of 1953 made the convergence theorems for martingales and supermartingales a standard tool [@doob1953]. The criterion of this chapter is named after F. G. Foster's paper of the same year, on the matrices of queuing processes [@foster1953]. The second name of the criterion refers to Aleksandr Lyapunov, whose functions for differential equations are the subject of the Link section. Sean Meyn and Richard Tweedie extended drift conditions to chains on general state spaces, and their book is the standard reference [@meyn2009].
 
 ## Where it goes
 

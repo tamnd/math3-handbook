@@ -4,15 +4,17 @@ title: How far does a queue wander
 
 One server works at a counter. In each unit of time it serves one customer, if someone waits. During the same time new customers arrive, and their number has a Poisson law. How long is the line after a long time, and does it ever empty again?
 
-Let $X_n$ be the number of customers at the time $n$, and let $A_1, A_2, \ldots$ be the numbers of arrivals, independent with the Poisson law of mean $\rho > 0$. The **queue** of this chapter is the chain on $\mathbb{N} = \{0, 1, 2, \ldots\}$ with
+Let $X_n$ be the number of customers at the time $n$, and let $A_1, A_2, \ldots$ be the numbers of arrivals, independent with the Poisson law of mean $\rho > 0$. The queue of this chapter is the chain on $\mathbb{N} = \{0, 1, 2, \ldots\}$ with
 $$ X_{n+1} = \max(X_n - 1, 0) + A_{n+1} . $$ {#eq:drift-queue}
-The mean $\rho$ of the arrivals per unit of time is the load of the server. Foster studied queues of this kind in 1953 [@foster1953].
+The mean $\rho$ of the arrivals per unit of time is the load of the server. Queues of this kind led to the criterion of Section 3.6, which bears Foster's name [@foster1953].
+
+@fig:drift-opening shows one path for each of three loads.
 
 ::: figure fig:drift-opening {fig=p4-drift-opening width=1.0 panels=3}
 One path of the queue @eq:drift-queue from $0$ over $10^4$ steps, for three loads. The vertical scales differ. (a) For $\rho = 0.8$ the line is never longer than $18$. (b) For $\rho = 1$ it reaches $172$. (c) For $\rho = 1.2$ it ends at $1899$.
 :::
 
-In @fig:drift-opening the path with $\rho = 0.8$ is at $0$ about $20\%$ of the time. The path with $\rho = 1.2$ grows by about $0.2$ in each step. The path with $\rho = 1$ is hard to judge. It leaves $0$ for the last time at the step $611$, and it is at $145$ after $10^4$ steps. Does it ever come back? No simulation can answer this.
+The path with $\rho = 0.8$ is at $0$ about $20\%$ of the time. The path with $\rho = 1.2$ grows by about $0.2$ in each step. The path with $\rho = 1$ is hard to judge. It leaves $0$ for the last time at the step $611$, and it is at $145$ after $10^4$ steps. Does it ever come back? No simulation can answer this.
 
 The chain is irreducible. With the probability $e^{-\rho} > 0$ nobody arrives, and then the line gets shorter by $1$. From $0$ every length has a positive probability in one step. So the chain is transient, null recurrent or positive recurrent (@sec:cmc-positive).
 

@@ -5,7 +5,7 @@ title: Superharmonic functions and recurrence
 In @thm:drift-minimal-solution an inequality was enough. We now give the functions with this inequality a name, and we follow them along a path.
 
 ::: definition def:drift-superharmonic (Superharmonic function of a chain)
-Let $D \subseteq S$. A function $f : S \to \mathbb{R}$ is **superharmonic on** $D$ if $\sum_y P(x, y) |f(y)| < \infty$ and $Pf(x) \le f(x)$ for each $x \in D$. If $D = S$, then $f$ is a **superharmonic function of a chain** with the matrix $P$.
+Let $D \subseteq S$. A function $f : S \to \mathbb{R}$ is superharmonic on $D$ if $\sum_y P(x, y) |f(y)| < \infty$ and $Pf(x) \le f(x)$ for each $x \in D$. If $D = S$, then $f$ is a **superharmonic function of a chain** with the matrix $P$.
 :::
 
 For each $A \subseteq S$ the hitting probability $h(x) = \mathbb{P}_x(\tau_A < \infty)$ is superharmonic: it is harmonic off $A$, and on $A$ we have $Ph \le 1 = h$.
