@@ -1,7 +1,7 @@
 ---
 title: Các dãy ngẫu nhiên trong ứng dụng
 source: content/P4-stochastic-processes/01-kolmogorov-extension/08-kext-uses.md
-source_hash: "7b234e5b"
+source_hash: "0a313b6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Một dãy $(X_n)_{n \ge 1}$ nhận giá trị trong một không gian Ba Lan $S$ là hoán đổi được khi $(X_{\sigma(1)}, \ldots, X_{\sigma(n)})$ có cùng phân phối với $(X_1, \ldots, X_n)$ với mỗi $n$ và mỗi hoán vị $\sigma$ của $\{1, \ldots, n\}$. Các dãy gồm các số hạng độc lập cùng một phân phối là hoán đổi được. Các hỗn hợp của chúng cũng vậy: rút ngẫu nhiên một phân phối $\lambda$, rồi lấy các số hạng độc lập với phân phối $\lambda$.
 
-Bình Pólya của @ex:kext-polya-kernels là một hỗn hợp như vậy. Ở đây $X_n$ là lần rút thứ $n$, nên lần rút đầu tiên là $X_1$. Ví dụ đó bắt đầu từ thời điểm $0$ và gọi lần rút này là $X_0$. Các lần rút của nó hoán đổi được, vì một dãy $n$ lần rút với $k$ lần ra bi đỏ có xác suất $k! \, (n - k)! / (n + 1)!$ theo mọi thứ tự. Theo P3, @eq:mconv-beta-binomial, tỉ lệ bi đỏ dần tới một giới hạn $\Theta$ có phân phối đều. Khi biết $\Theta = \theta$, các lần rút là các đồng xu độc lập với xác suất ra đỏ bằng $\theta$ (@eq:mconv-mixture). @fig:kext-exchangeable vẽ tỉ lệ này cho mười lần chạy và phân phối của giới hạn của nó.
+Bình Pólya của @ex:kext-polya-kernels là một hỗn hợp như vậy. Ở đây $X_n$ là lần rút thứ $n$, nên lần rút đầu tiên là $X_1$. Ví dụ đó bắt đầu từ thời điểm $0$ và gọi lần rút này là $X_0$. Các lần rút của nó hoán đổi được, vì một dãy $n$ lần rút với $k$ lần ra bi đỏ có xác suất $k! \, (n - k)! / (n + 1)!$ theo mọi thứ tự. Theo @eq:mconv-beta-binomial, tỉ lệ bi đỏ dần tới một giới hạn $\Theta$ có phân phối đều. Khi biết $\Theta = \theta$, các lần rút là các đồng xu độc lập với xác suất ra đỏ bằng $\theta$ (@eq:mconv-mixture). @fig:kext-exchangeable vẽ tỉ lệ này cho mười lần chạy và phân phối của giới hạn của nó.
 
 ::: figure fig:kext-exchangeable {fig=p4-kext-exchangeable width=1.0 panels=2}
 Các lần chạy mô phỏng của bình Pólya xuất phát từ một bi đỏ và một bi đen, từ hạt giống numpy $5$. (a) Tỉ lệ bi đỏ qua $2000$ lần rút trong mười lần chạy, mỗi lần chạy ổn định tại giới hạn ngẫu nhiên riêng của nó. (b) Biểu đồ tần suất của tỉ lệ sau $2000$ lần rút trong $5000$ lần chạy, cùng hàm mật độ đều.

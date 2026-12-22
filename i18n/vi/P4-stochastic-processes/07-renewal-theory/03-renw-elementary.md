@@ -1,7 +1,7 @@
 ---
 title: Định lý đổi mới sơ cấp
 source: content/P4-stochastic-processes/07-renewal-theory/03-renw-elementary.md
-source_hash: "2a8ba10f"
+source_hash: "4f485d83"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ $$ \frac{N_t - t/\mu}{\sqrt{\sigma^2 t / \mu^3}} \to N(0, 1) \quad \text{theo ph
 ::: proof
 Cố định $u \in \mathbb{R}$, và gọi $n = n(t)$ là số nguyên nhỏ nhất với $n \ge t/\mu + u \sqrt{\sigma^2 t / \mu^3}$. Với $t$ lớn, số này dương. Tỉ số trong hệ quả nhỏ hơn $u$ khi và chỉ khi $N_t < n$, tức là $S_n > t$, vì $N_t$ là một số nguyên. Ta có $n = t/\mu + u \sqrt{\sigma^2 t/\mu^3} + O(1)$, nên $n \sim t/\mu$ và
 $$ \frac{t - n \mu}{\sigma \sqrt n} = \frac{- u \, \sigma \sqrt{t/\mu} + O(1)}{\sigma \sqrt n} \to -u . $$
-Theo định lý giới hạn trung tâm (P1, @thm:clt), các hàm phân phối của $(S_n - n \mu)/(\sigma \sqrt n)$ hội tụ về hàm phân phối của $N(0, 1)$. Chúng hội tụ đều, vì giới hạn $\Phi$ liên tục. Vậy
+Theo định lý giới hạn trung tâm (@thm:clt), các hàm phân phối của $(S_n - n \mu)/(\sigma \sqrt n)$ hội tụ về hàm phân phối của $N(0, 1)$. Chúng hội tụ đều, vì giới hạn $\Phi$ liên tục. Vậy
 $$ \mathbb{P}(S_n > t) = \mathbb{P}\Big( \frac{S_n - n \mu}{\sigma \sqrt n} > \frac{t - n \mu}{\sigma \sqrt n} \Big) \to 1 - \Phi(-u) = \Phi(u) . $$
 Đây là sự hội tụ của $\mathbb{P}(\text{tỉ số} < u)$ với mỗi $u$. Vì $\Phi$ liên tục nên ta có hội tụ theo phân phối.
 :::

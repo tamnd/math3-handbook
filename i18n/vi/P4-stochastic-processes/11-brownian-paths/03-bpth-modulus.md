@@ -1,7 +1,7 @@
 ---
 title: Môđun liên tục Lévy
 source: content/P4-stochastic-processes/11-brownian-paths/03-bpth-modulus.md
-source_hash: "d4a10b59"
+source_hash: "d4bbbf9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \frac{x}{1 + x^2} \, \varphi(x) \le \mathbb{P}(Z \ge x) \le \frac{\varphi(x)}
 :::
 
 ::: proof
-Cận trên chính là P3, @prop:brown-gaussian-tail. Đạo hàm của $\varphi(u)/u$ là $-\varphi(u) (1 + u^{-2})$, nên
+Cận trên chính là @prop:brown-gaussian-tail. Đạo hàm của $\varphi(u)/u$ là $-\varphi(u) (1 + u^{-2})$, nên
 $$ \frac{\varphi(x)}{x} = \int_x^\infty \varphi(u) \Big(1 + \frac{1}{u^2}\Big) \, du \le \Big(1 + \frac{1}{x^2}\Big) \, \mathbb{P}(Z \ge x) , $$
 và đó là cận dưới. Với $x \ge 1$ ta dùng $1 + x^2 \le 2x^2$ và $2 / \sqrt{2\pi} < 1$.
 :::
@@ -33,8 +33,8 @@ $$ \lim_{h \downarrow 0} \; \sup_{0 \le t \le 1 - h} \frac{\lvert B_{t+h} - B_t 
 Gọi $\omega(h)$ là giá trị lớn nhất của $\lvert B_t - B_s \rvert$ trên các $s, t \in [0, 1]$ với $\lvert t - s \rvert \le h$, và $M(h)$ là giá trị lớn nhất khi $\lvert t - s \rvert = h$. Vậy $M(h) \le \omega(h)$. Cho $0 < \varepsilon < 1$. Ta chứng minh rằng hầu chắc chắn $\omega(h) \le (1 + 2\varepsilon) g(h)$ và $M(h) \ge (1 - 2\varepsilon) g(h)$ với mọi $h$ đủ nhỏ. Hai giới hạn suy ra từ điều này khi lấy $\varepsilon = \frac1k$, $k = 2, 3, \ldots$, ngoài một biến cố không đáng kể.
 
 *Bước 1: các thời điểm lưới.* Chọn $\delta \in (0, \frac12)$ sao cho $(1 - \delta)(1 + \varepsilon)^2 > 1 + \delta$. Với $n \ge 2$, gọi $K_n$ là tập các cặp $0 \le i < j \le 2^n$ với $k = j - i \le 2^{n\delta}$. Có nhiều nhất $2^n \cdot 2^{n\delta}$ cặp. Với một cặp, @lem:bpth-tails cho
-$$ \mathbb{P}\Big( \lvert B_{j 2^{-n}} - B_{i 2^{-n}} \rvert > (1 + \varepsilon) \, g(k 2^{-n}) \Big) = 2 \, \mathbb{P}\Big( Z > (1 + \varepsilon) \sqrt{2 \log(2^n / k)} \Big) \le \Big(\frac{k}{2^n}\Big)^{(1 + \varepsilon)^2} \le 2^{-n (1 - \delta)(1 + \varepsilon)^2} . $$
-Bổ đề áp dụng được, vì $2 \log(2^n/k) \ge 2 n (1 - \delta) \log 2 \ge n \log 2 \ge 1$. Tổng các cận này trên $K_n$ không vượt quá $2^{n (1 + \delta) - n (1 - \delta)(1 + \varepsilon)^2}$, và tổng theo $n$ của chúng hữu hạn. Theo P1, @thm:borel-cantelli-first, hầu chắc chắn tồn tại một $N$ sao cho
+$$ \begin{aligned} \mathbb{P}\Big( \lvert B_{j 2^{-n}} - B_{i 2^{-n}} \rvert > (1 + \varepsilon) \, g(k 2^{-n}) \Big) &= 2 \, \mathbb{P}\Big( Z > (1 + \varepsilon) \sqrt{2 \log(2^n / k)} \Big) \\ &\le \Big(\frac{k}{2^n}\Big)^{(1 + \varepsilon)^2} \le 2^{-n (1 - \delta)(1 + \varepsilon)^2} . \end{aligned} $$
+Bổ đề áp dụng được, vì $2 \log(2^n/k) \ge 2 n (1 - \delta) \log 2 \ge n \log 2 \ge 1$. Tổng các cận này trên $K_n$ không vượt quá $2^{n (1 + \delta) - n (1 - \delta)(1 + \varepsilon)^2}$, và tổng theo $n$ của chúng hữu hạn. Theo @thm:borel-cantelli-first, hầu chắc chắn tồn tại một $N$ sao cho
 $$ \lvert B_{j 2^{-n}} - B_{i 2^{-n}} \rvert \le (1 + \varepsilon) \, g\big((j - i) 2^{-n}\big) \qquad \text{với mọi } n \ge N \text{ và } (i, j) \in K_n . $$ {#eq:bpth-grid-pairs}
 Trường hợp $j = i + 1$ chặn mỗi bước ở mức $l \ge N$ bởi $2 g(2^{-l})$.
 

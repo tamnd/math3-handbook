@@ -1,7 +1,7 @@
 ---
 title: "Định lý Donsker"
 source: content/P4-stochastic-processes/13-donsker/04-dnsk-donsker.md
-source_hash: "22b08a35"
+source_hash: "748598db"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ \mathbb{P}\big(\max_{k \le n} \lvert \xi_k \rvert > \varepsilon \sqrt n\big) 
 và vế phải tiến tới $0$ theo định lý hội tụ bị trội, vì $\mathbb{E}[\xi_1^2] < \infty$.
 2. Cho $0 = t_0 < t_1 < \cdots < t_m \le 1$. Xét trường hợp này là đủ, vì $\widetilde{W}_n(0) = 0$. Các số gia
 $$ D_i = \frac{S_{\lfloor n t_i \rfloor} - S_{\lfloor n t_{i-1} \rfloor}}{\sqrt n} , \qquad i = 1, \ldots, m , $$
-là các hàm của những khối bước rời nhau, nên chúng độc lập. Khối thứ $i$ có $k_i = \lfloor n t_i \rfloor - \lfloor n t_{i-1} \rfloor$ bước, và $k_i / n \to t_i - t_{i-1} > 0$. Theo định lý giới hạn trung tâm (P3, @thm:chf-clt), tổng của khối chia cho $\sqrt{k_i}$ tiến tới $N(0, 1)$ theo phân phối. Nhân với $\sqrt{k_i / n}$. Theo bổ đề Slutsky (P3, @thm:wconv-slutsky), $D_i \Rightarrow N(0, t_i - t_{i-1})$. Hàm đặc trưng của $(D_1, \ldots, D_m)$ là tích các hàm đặc trưng của các $D_i$. Nó hội tụ tới hàm đặc trưng của một vectơ gồm các biến chuẩn độc lập với các phương sai $t_i - t_{i-1}$. Vậy các vectơ hội tụ theo phân phối (P3, @thm:chf-cramer-wold). Các tổng $D_1 + \cdots + D_i$ là một hàm liên tục của vectơ này, nên
+là các hàm của những khối bước rời nhau, nên chúng độc lập. Khối thứ $i$ có $k_i = \lfloor n t_i \rfloor - \lfloor n t_{i-1} \rfloor$ bước, và $k_i / n \to t_i - t_{i-1} > 0$. Theo định lý giới hạn trung tâm (@thm:chf-clt), tổng của khối chia cho $\sqrt{k_i}$ tiến tới $N(0, 1)$ theo phân phối. Nhân với $\sqrt{k_i / n}$. Theo bổ đề Slutsky (@thm:wconv-slutsky), $D_i \Rightarrow N(0, t_i - t_{i-1})$. Hàm đặc trưng của $(D_1, \ldots, D_m)$ là tích các hàm đặc trưng của các $D_i$. Nó hội tụ tới hàm đặc trưng của một vectơ gồm các biến chuẩn độc lập với các phương sai $t_i - t_{i-1}$. Vậy các vectơ hội tụ theo phân phối (@thm:chf-cramer-wold). Các tổng $D_1 + \cdots + D_i$ là một hàm liên tục của vectơ này, nên
 $$ \frac{1}{\sqrt n} \big(S_{\lfloor n t_1 \rfloor}, \ldots, S_{\lfloor n t_m \rfloor}\big) \Rightarrow (B_{t_1}, \ldots, B_{t_m}) . $$
 Thời điểm $t_i$ nằm trong khoảng $[\frac{k}{n}, \frac{k+1}{n}]$ với $k = \lfloor n t_i \rfloor$, và $\widetilde{W}_n$ tuyến tính ở đó. Vậy $\lvert \widetilde{W}_n(t_i) - S_{\lfloor n t_i \rfloor} / \sqrt n \rvert \le \max_{k \le n} \lvert \xi_k \rvert / \sqrt n$, và với $t_i = 1$ thì hiệu bằng $0$. Theo phần 1 và @lem:dnsk-close, các vectơ $(\widetilde{W}_n(t_i))_i$ có cùng giới hạn đó.
 :::
@@ -34,7 +34,7 @@ Cặp $(\widetilde{W}_n(\frac12), \widetilde{W}_n(1))$ trong $500$ bước ngẫ
 
 ## Cực đại của một khối
 
-Để có tính chặt, ta cần cực đại của $\lvert S_k \rvert$ trong một khối bước. Bất đẳng thức Kolmogorov (P3, @thm:slaw-maximal) cho $\mathbb{P}(\max_{k \le n} \lvert S_k \rvert \ge L \sigma \sqrt n) \le L^{-2}$. Như thế là chưa đủ. Một khối có độ dài $\delta$ cần $L$ cỡ $\varepsilon / \sqrt\delta$, nên cận của nó cỡ $\delta / \varepsilon^2$, và tổng trên $\frac1\delta$ khối không tiến tới $0$. Bổ đề tiếp theo tốt hơn, vì nó dùng định lý giới hạn trung tâm ở cuối khối.
+Để có tính chặt, ta cần cực đại của $\lvert S_k \rvert$ trong một khối bước. Bất đẳng thức Kolmogorov (@thm:slaw-maximal) cho $\mathbb{P}(\max_{k \le n} \lvert S_k \rvert \ge L \sigma \sqrt n) \le L^{-2}$. Như thế là chưa đủ. Một khối có độ dài $\delta$ cần $L$ cỡ $\varepsilon / \sqrt\delta$, nên cận của nó cỡ $\delta / \varepsilon^2$, và tổng trên $\frac1\delta$ khối không tiến tới $0$. Bổ đề tiếp theo tốt hơn, vì nó dùng định lý giới hạn trung tâm ở cuối khối.
 
 ::: lemma lem:dnsk-maximal (Cực đại của một khối)
 Cho các bước có phương sai $1$.
@@ -73,14 +73,14 @@ $$ \limsup_{n \to \infty} \mathbb{P}\big(\omega_{\widetilde{W}_n}(\delta) \ge \v
 Khi $\delta \to 0$ thì $L \to \infty$, và vế phải tiến tới $0$ theo phần 2 của @lem:dnsk-maximal.
 :::
 
-Điều này chứng minh P3, @prop:brown-donsker. Trước đó @exr:bmc-chentsov1956 đã chứng minh nó dưới điều kiện mạnh hơn $\mathbb{E}[\xi_1^4] < \infty$, bằng các mômen của các số gia. Từ “bất biến” nói rằng giới hạn không đổi nếu ta thay đổi phân phối của các bước.
+Điều này chứng minh @prop:brown-donsker. Trước đó @exr:bmc-chentsov1956 đã chứng minh nó dưới điều kiện mạnh hơn $\mathbb{E}[\xi_1^4] < \infty$, bằng các mômen của các số gia. Từ “bất biến” nói rằng giới hạn không đổi nếu ta thay đổi phân phối của các bước.
 
 ::: corollary cor:dnsk-functionals (Giới hạn của các phiếm hàm)
 Cho $h : C[0, 1] \to \mathbb{R}$ là hàm Borel và liên tục tại $B$ hầu chắc chắn, tức là $\mathbb{P}(B \in D_h) = 0$. Khi đó $h(\widetilde{W}_n) \Rightarrow h(B)$, với mọi phân phối của các bước có trung bình $0$ và phương sai trong $(0, \infty)$.
 :::
 
 ::: proof
-Đây là định lý ánh xạ liên tục (P3, @thm:wconv-mapping) kết hợp với @thm:dnsk-donsker.
+Đây là định lý ánh xạ liên tục (@thm:wconv-mapping) kết hợp với @thm:dnsk-donsker.
 :::
 
 ::: example ex:dnsk-integral (Diện tích dưới một bước ngẫu nhiên)

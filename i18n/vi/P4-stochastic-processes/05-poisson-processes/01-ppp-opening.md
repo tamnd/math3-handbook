@@ -1,12 +1,12 @@
 ---
 title: Bom rơi xuống London và động đất
 source: content/P4-stochastic-processes/05-poisson-processes/01-ppp-opening.md
-source_hash: "a5bd9145"
+source_hash: "957c0932"
 translator: agent
 reviewed_by: ""
 ---
 
-Giả sử $537$ quả bom rơi tại các điểm độc lập, mỗi điểm có phân phối đều trên vùng của Clarke. Khi đó số lần trúng trong một ô vuông cố định có phân phối $\operatorname{Bin}(537, 1/576)$, rất gần với $\operatorname{Poisson}(0.9323)$ (P1, @thm:poisson-limit). Điều này giải thích bảng số liệu, nhưng mô hình có một khiếm khuyết. Các số đếm trong hai vùng rời nhau không độc lập: nếu cả $537$ quả bom rơi ở phía tây thì không quả nào rơi ở phía đông. Với hai vùng chiếm các tỉ phần $p$ và $q$ của diện tích, hiệp phương sai của hai số đếm là $-537 pq$.
+Giả sử $537$ quả bom rơi tại các điểm độc lập, mỗi điểm có phân phối đều trên vùng của Clarke. Khi đó số lần trúng trong một ô vuông cố định có phân phối $\operatorname{Bin}(537, 1/576)$, rất gần với $\operatorname{Poisson}(0.9323)$ (@thm:poisson-limit). Điều này giải thích bảng số liệu, nhưng mô hình có một khiếm khuyết. Các số đếm trong hai vùng rời nhau không độc lập: nếu cả $537$ quả bom rơi ở phía tây thì không quả nào rơi ở phía đông. Với hai vùng chiếm các tỉ phần $p$ và $q$ của diện tích, hiệp phương sai của hai số đếm là $-537 pq$.
 
 Sự phụ thuộc này đến từ tổng số cố định. Ta cho tổng số cũng ngẫu nhiên, với một phân phối Poisson. Hàm Go `Sample` rút một số $\kappa$ điểm từ $\operatorname{Poisson}(50)$ và đặt $\kappa$ điểm đều độc lập vào hình vuông đơn vị. Trong $10^4$ lần chạy với hạt giống $1$, số điểm có trung bình $49.96$ và phương sai $49.58$. Hiệp phương sai của các số đếm trong dải $x < 0.3$ và trong phần còn lại là $0.06$. Với đúng $50$ điểm, nó sẽ là $-50 \cdot 0.3 \cdot 0.7 = -10.5$. Vậy một tổng số Poisson dường như làm cho các số đếm độc lập. @sec:ppp-poisson chứng minh điều đó, và @fig:ppp-plane cho thấy một lần chạy.
 
