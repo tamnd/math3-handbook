@@ -18,9 +18,9 @@ For $g_N$ the numbers $r(m)$ for $m = 2, \dots, 2N$ are $1, 2, \dots, N, \dots, 
 
 In @fig:hlp-opening all terms of $g_N$ point in the same direction near $x = 0$, and there $|g_N|$ is close to $N$. The function $|f_N|$ has the value $N$ at $0$ too, but its mean size is near $\sqrt N$ on each short interval.
 
-The bound $2$ in @eq:hlp-ratio does not depend on $N$. We find a similar number for a sum of random signs. Throw a fair coin $N$ times and let $\varepsilon_j = 1$ or $-1$. The mean of $\big( \sum \varepsilon_j \big)^4$ is the sum of the means of $\varepsilon_i \varepsilon_j \varepsilon_k \varepsilon_l$. This mean is $0$ unless the indices agree in pairs, so at most $3N^2$ terms remain. For the exponentials the reason is the same: the integral of a product is $0$ unless the frequencies cancel, and frequencies in different octaves cancel only in pairs.
+The bound $2$ in @eq:hlp-ratio does not depend on $N$. We find a similar number for a sum of random signs. Throw a fair coin $N$ times and let $\varepsilon_j = 1$ or $-1$. The mean of $\big( \sum \varepsilon_j \big)^4$ is the sum of the means of $\varepsilon_i \varepsilon_j \varepsilon_k \varepsilon_l$. This mean is $0$ unless the indices agree in pairs, so at most $3N^2$ terms remain. For the exponentials the reason is the same: the integral of a product is $0$ unless the frequencies cancel, and powers of $2$ cancel only in pairs.
 
-So exponentials whose frequencies lie in different octaves behave as if they were independent. First we study random signs, where the independence is exact. Then we divide a function into octaves, which may hold many frequencies, and compare.
+So exponentials whose frequencies lie in different octaves behave as if they were independent.
 
 ::: check chk:hlp-opening
 1. Find $r(m)$ for $f = e_1 + e_2 + e_4$, and compute $\lVert f \rVert_4^4$ from it.

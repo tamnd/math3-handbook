@@ -10,7 +10,7 @@ The absolute values of the two sums with $16$ terms on $[0, 1]$. Left: the frequ
 
 On the left each octave $2^j \le |\xi| < 2^{j+1}$ has only one frequency. On the right the last octaves have many. Littlewood and Paley found how much of Plancherel's theorem is left. Put all frequencies with $2^{j-1} < |\xi| < 2^{j+1}$ together into one piece $\Delta_j f$. Then the function $\big( \sum_j |\Delta_j f|^2 \big)^{1/2}$ has the same norm in $L^p$ as $f$, up to constants, for $1 < p < \infty$.
 
-Each piece is simple, because it has only one scale. At the scale $2^{-j}$ a derivative acts like the factor $2^j$. So the size of the pieces shows how smooth $f$ is.
+At the scale $2^{-j}$ a derivative acts like the factor $2^j$. So the size of the pieces shows how smooth $f$ is.
 
 ## Goals
 
