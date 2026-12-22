@@ -1,7 +1,7 @@
 ---
 title: "Định lý cấu trúc"
 source: content/A7-commutative-algebra/03-noetherian-artinian/06-nart-structure.md
-source_hash: "dbcc1e3e"
+source_hash: "074d7c30"
 translator: agent
 reviewed_by: ""
 ---
