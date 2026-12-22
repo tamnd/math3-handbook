@@ -1,7 +1,7 @@
 ---
 title: "Kiểm định chéo"
 source: content/C5-data-analysis/06-model-selection/05-msel-cv.md
-source_hash: "92fee083"
+source_hash: "b9dd93a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Kiểm định chéo để riêng một phần dữ liệu huấn luyện, khớ
 ::: definition def:msel-kfold (Kiểm định chéo k phần)
 Chia các hàng $1, \dots, n$ thành $k$ phần có cỡ gần bằng nhau, và gọi $\kappa(i)$ là phần chứa hàng $i$. Gọi $\hat f^{-j}$ là mô hình khớp trên các hàng nằm ngoài phần $j$. Sai số **kiểm định chéo k phần** là
 $$ \operatorname{CV} = \frac{1}{n} \sum_{i=1}^n L\big(y_i, \hat f^{-\kappa(i)}(x_i)\big) . $$ {#eq:msel-kfold}
+:::
+
+::: lean def:msel-kfold
 :::
 
 Với $k = n$ mỗi phần là một hàng, và CV là sai số bỏ một của P2. Mỗi phép khớp dùng $n(k-1)/k$ hàng, nên CV ước lượng sai số kiểm tra của một mô hình khớp trên ít hàng hơn số hàng ta có. Với $k = 5$ hoặc $k = 10$ độ chệch này nhỏ, và $k$ phép khớp tốn ít hơn $n$ phép khớp.
@@ -81,6 +84,9 @@ $$ \hat y_{-i} = \sum_{j \ne i} S_{ij} y_j + S_{ii} \hat y_{-i} = \hat y_i - S_{
 Vậy $\hat y_i - \hat y_{-i} = S_{ii}(y_i - \hat y_{-i})$. Lấy $y_i - \hat y_{-i}$ trừ đi cả hai vế: $y_i - \hat y_i = (1 - S_{ii})(y_i - \hat y_{-i})$. Chia cho $1 - S_{ii} > 0$.
 :::
 
+::: lean thm:msel-smoother-loocv
+:::
+
 ::: algorithm alg:msel-loocv-smoother (Sai số bỏ một của một phép khớp có phạt)
 Đầu vào: $X$, $y$, $\Omega$ và $\lambda$ với $A = X^{\mathsf T} X + \lambda\Omega$ khả nghịch.
 1. phân tích $A$, và giải $A\hat b = X^{\mathsf T} y$
@@ -103,6 +109,9 @@ Lối tắt cần mọi $S_{ii}$. Kiểm định chéo tổng quát hóa chỉ c
 ::: definition def:msel-gcv (Kiểm định chéo tổng quát hóa)
 Với một bộ làm trơn tuyến tính $\hat y = Sy$ có $\operatorname{tr} S < n$, sai số **kiểm định chéo tổng quát hóa** là
 $$ \operatorname{GCV} = \frac{1}{n} \sum_{i=1}^n \Big(\frac{y_i - \hat y_i}{1 - \operatorname{tr}(S)/n}\Big)^2 . $$
+:::
+
+::: lean def:msel-gcv
 :::
 
 Nó thay mỗi $S_{ii}$ trong @eq:msel-loocv-shortcut bằng trung bình của chúng. Golub, Heath và Wahba đã chỉ ra rằng GCV là sai số bỏ một sau một phép quay dữ liệu làm cho mọi phần tử đường chéo của $S$ bằng nhau [@golub1979] (@exr:msel-gcv-rotation). Với hồi quy ridge, vết bằng $1 + \operatorname{df}(\lambda)$, và SVD cho giá trị này với mọi $\lambda$ cùng một lúc. Khi $\operatorname{tr}(S)/n$ nhỏ, GCV gần với Cp (@exr:msel-gcv-ls).

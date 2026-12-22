@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C5-data-analysis/07-k-means/exercises.md
-source_hash: "1f410812"
+source_hash: "d476032e"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,6 +102,9 @@ theorem kmc_midpoint (a b c : ℝ) :
     (a - c) ^ 2 + (b - c) ^ 2 = (a - (a + b) / 2) ^ 2 + (b - (a + b) / 2) ^ 2 + 2 * ((a + b) / 2 - c) ^ 2 := by
   sorry
 ```
+:::
+
+::: lean exr:kmc-lean-midpoint
 :::
 
 ## Cùng trao đổi

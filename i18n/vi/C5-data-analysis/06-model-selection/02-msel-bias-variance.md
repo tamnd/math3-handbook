@@ -1,7 +1,7 @@
 ---
 title: "Độ chệch và phương sai"
 source: content/C5-data-analysis/06-model-selection/02-msel-bias-variance.md
-source_hash: "006e03cd"
+source_hash: "bfbe4f1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ E\big(Y^0 - \hat f(x_0)\big)^2 = \sigma^2 + \big(f(x_0) - E \hat f(x_0)\big)^
 Đặt $c = \hat f(x_0)$ và $m = f(x_0)$. Với mọi số thực,
 $$ (y - c)^2 = (y - m)^2 + 2(y - m)(m - c) + (m - c)^2 . $$
 Với $y = Y^0$ ta có $y - m = \varepsilon^0$. Trung bình của $(y - m)^2$ là $\sigma^2$. Thừa số $m - c$ chỉ phụ thuộc vào dữ liệu huấn luyện, nên nó độc lập với $\varepsilon^0$, và trung bình của số hạng giữa là $2\,E\varepsilon^0\,E(m - c) = 0$. Số hạng cuối là sai số bình phương trung bình của $c$ như một bộ ước lượng của $m$. Theo @thm:pest-bias-variance nó bằng $\operatorname{Var} c + (m - E c)^2$.
+:::
+
+::: lean thm:msel-bias-variance
 :::
 
 Ba số hạng hành xử khác nhau. Nhiễu $\sigma^2$ không phụ thuộc vào mô hình khớp. Bình phương độ chệch $\big(f(x_0) - E\hat f(x_0)\big)^2$ đo khoảng cách từ mô hình khớp trung bình đến hàm thật, và nó thường giảm khi mô hình lớn lên. Phương sai đo mức mô hình khớp thay đổi từ tập huấn luyện này sang tập huấn luyện khác, và nó thường tăng khi mô hình lớn lên. Lấy trung bình theo các điểm $x_0$, **phân tích độ chệch và phương sai** @eq:msel-bias-variance nói rằng sai số kiểm tra kỳ vọng nhỏ nhất ở nơi tổng của hai số hạng cuối nhỏ nhất.
@@ -54,6 +57,9 @@ $$ E\hat f(x_0) - f(x_0) = \frac{1}{k} \sum_{j \in N_k(x_0)} f(x_j) - f(x_0) , \
 
 ::: proof
 Tập $N_k(x_0)$ chỉ phụ thuộc vào thiết kế, nên mô hình khớp là một bộ làm trơn tuyến tính với $s_j(x_0) = 1/k$ khi $j \in N_k(x_0)$ và $s_j(x_0) = 0$ trong trường hợp còn lại. Khi đó @eq:msel-smoother-bv cho trung bình, và phương sai là $\sigma^2 \cdot k \cdot (1/k)^2 = \sigma^2/k$.
+:::
+
+::: lean prop:msel-knn-bias-variance
 :::
 
 Phương sai giảm theo $1/k$ bất kể hàm thật là gì. Độ chệch nhỏ chừng nào $k$ láng giềng còn ở gần $x_0$, và nó tăng khi chúng chạm tới những phần của đường cong nơi $f$ khác đi. @fig:msel-knn cho thấy hai số hạng trên dữ liệu mô phỏng.

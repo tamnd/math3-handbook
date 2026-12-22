@@ -1,7 +1,7 @@
 ---
 title: "Hạ theo tọa độ"
 source: content/C5-data-analysis/04-ridge-lasso/04-rgl-coordinate.md
-source_hash: "d203d6b8"
+source_hash: "86027d1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Với các cột chuẩn hóa, mẫu số bằng 1.
 Đặt $a = \lVert x_j \rVert^2 / n > 0$ và $c = x_j^{\mathsf T} r_j / n$. Vì $y - Xb = r_j - x_j b_j$, hàm mục tiêu, xem như một hàm của $s = b_j$, là
 $$ \frac{1}{2n} \lVert r_j - x_j s \rVert^2 + \lambda \lvert s \rvert + C = a \Big( \frac12 \big( s - \tfrac{c}{a} \big)^2 + \frac{\lambda}{a} \lvert s \rvert \Big) + C' , $$
 trong đó $C$ và $C'$ không phụ thuộc vào $s$. Theo @prop:prox-soft-thresholding, biểu thức trong ngoặc có điểm cực tiểu duy nhất $S_{\lambda/a}(c/a)$. Từ @eq:prox-soft, $S_{\lambda/a}(c/a) = S_\lambda(c)/a$ với $a > 0$.
+:::
+
+::: lean prop:rgl-coordinate-update
 :::
 
 Bước cập nhật cần $x_j^{\mathsf T} r_j$. Hãy luôn cập nhật phần dư đầy đủ $r = y - Xb$. Khi đó $x_j^{\mathsf T} r_j = x_j^{\mathsf T} r + \lVert x_j \rVert^2 b_j$, và khi $b_j$ thay đổi một lượng $\delta$ thì $r$ thay đổi một lượng $-\delta x_j$. Mỗi bước cập nhật tốn $O(n)$ phép tính, và một lượt quét qua mọi tọa độ tốn $O(np)$, bằng một bước gradient.

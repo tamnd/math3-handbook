@@ -72,6 +72,9 @@ theorem jll_mgf_std_normal (t : ℝ) :
 ```
 :::
 
+::: lean exr:jll-lean-mgf
+:::
+
 ::: exercise exr:jll-chi-best {level=3}
 Let $Q \sim \chi^2(k)$ and $0 < \varepsilon < 1$.
 

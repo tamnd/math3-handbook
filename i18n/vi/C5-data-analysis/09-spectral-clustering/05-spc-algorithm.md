@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán"
 source: content/C5-data-analysis/09-spectral-clustering/05-spc-algorithm.md
-source_hash: "548b7357"
+source_hash: "cbbf4a80"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:spc-embedding (Nhúng phổ)
 Cho $W$ là một đồ thị tương tự có mọi bậc đều dương, và giả sử $\lambda_k < \lambda_{k + 1}$ với $L_{\mathrm{sym}}$. Cho $U$ là một ma trận $n \times k$ có các cột trực chuẩn là các vectơ riêng của $L_{\mathrm{sym}}$ ứng với $\lambda_1, \dots, \lambda_k$, và cho $u_i^{\mathsf T}$ là hàng $i$ của $U$. **Nhúng phổ** ánh xạ đỉnh $i$ tới $t_i = u_i / \lVert u_i \rVert$, hoặc tới $t_i = 0$ khi $u_i = 0$.
+:::
+
+::: lean def:spc-embedding
 :::
 
 Ma trận $U$ không duy nhất. Các cột của nó sinh ra tổng của các không gian riêng ứng với $\lambda_1, \dots, \lambda_k$, và tổng này duy nhất vì $\lambda_k < \lambda_{k + 1}$. Mỗi lựa chọn khác có dạng $U Q$ với $Q$ trực giao, và nó ánh xạ đỉnh $i$ tới $Q^{\mathsf T} t_i$. Một ánh xạ trực giao giữ nguyên mọi khoảng cách, nên k-means cho cùng các cụm với cả hai. Phương pháp không phụ thuộc vào các vectơ riêng mà một bộ giải tình cờ trả về.
@@ -54,6 +57,9 @@ Theo phần 4 của @thm:spc-laplacians, không gian null của $L_{\mathrm{sym}
 Hàng $i$ của $Z$ có phần tử khác không duy nhất là $\sqrt{d_i / \operatorname{vol} A_j}$, ở cột $j$, với $i \in A_j$. Vậy hàng $i$ của $U = Z Q$ là số này nhân với hàng $j$ của $Q$. Các hàng của một ma trận trực giao là trực chuẩn, nên $\lVert u_i \rVert = \sqrt{d_i / \operatorname{vol} A_j} > 0$ và $t_i = q_j$. Điều này chứng minh phần 2.
 
 Với phần 3, dữ liệu đã nhúng gồm $k$ điểm phân biệt $q_1, \dots, q_k$, cách nhau $\sqrt 2$. k-means++ chọn tâm đầu tiên trong dữ liệu. Mỗi tâm sau được chọn với xác suất tỉ lệ với bình phương khoảng cách tới tâm gần nhất đã có (@alg:kmc-plusplus). Một điểm trùng với một tâm có xác suất 0, nên mỗi lần chọn là một $q_j$ mới, và $k$ tâm là $q_1, \dots, q_k$. Bước gán đầu tiên đặt mỗi $t_i = q_j$ vào tâm ở khoảng cách 0, nên các cụm là các thành phần. Các trung bình chính là các tâm đó, và bước tiếp theo không đổi nhãn nào. Hàm mục tiêu bằng 0, giá trị nhỏ nhất của nó, nên lần tốt nhất trong nhiều lần chạy lại cho các thành phần.
+:::
+
+::: lean thm:spc-ideal
 :::
 
 Việc co giãn về độ dài 1 là quan trọng. Nếu không có nó, các hàng của một thành phần nằm trên tia đi qua $q_j$, ở các khoảng cách $\sqrt{d_i / \operatorname{vol} A_j}$ tới gốc tọa độ. Khi đó một đỉnh có bậc nhỏ nằm gần gốc tọa độ, gần các tia của mọi thành phần. Khi có vài cạnh nối các thành phần, một đỉnh như vậy dễ bị xếp sai.

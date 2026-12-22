@@ -1,7 +1,7 @@
 ---
 title: "Khai triển cơ sở"
 source: content/C5-data-analysis/02-linear-models/03-linm-basis.md
-source_hash: "0b6ff585"
+source_hash: "174bb77c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Mức tiết kiệm nhiên liệu giảm nhanh theo mã lực với các động
 
 ::: definition def:linm-basis-expansion (Khai triển cơ sở)
 Cho $h_1, \ldots, h_M$ là các hàm cố định của các biến dự báo. Một **khai triển cơ sở** mô hình hóa biến đáp ứng bằng $f(x) = \sum_{j=1}^{M} \beta_j h_j(x)$. Ma trận thiết kế của nó có phần tử $h_j(x_i)$ ở hàng $i$ và cột $j$, và mô hình là một mô hình hồi quy tuyến tính theo $\beta$.
+:::
+
+::: lean def:linm-basis-expansion
 :::
 
 ## Đa thức
@@ -65,6 +68,9 @@ Một cơ sở tốt hơn là cơ sở cục bộ. Một mô hình khớp tuyế
 
 ::: definition def:linm-regression-spline (Spline hồi quy)
 Cho $a < \xi_1 < \cdots < \xi_K < b$ là các nút, đặt $\xi_0 = a$ và $\xi_{K+1} = b$, và cho $k \ge 1$. Một spline bậc $k$ với các nút này là một hàm trên $[a, b]$ là đa thức bậc không quá $k$ trên mỗi khoảng $[\xi_j, \xi_{j+1}]$ và có $k - 1$ đạo hàm liên tục tại mỗi nút. Một **spline hồi quy** là một spline được khớp với dữ liệu bằng bình phương tối thiểu, với các nút được cố định trước.
+:::
+
+::: lean def:linm-regression-spline
 :::
 
 Với $k = 3$, đây là các [[cubic-spline|spline bậc ba]] của C1 (@def:itp-spline), vốn đặt một nút tại mỗi điểm dữ liệu. Một spline hồi quy có ít nút.
