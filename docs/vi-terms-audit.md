@@ -2518,7 +2518,7 @@ The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$
 | harmonic oscillator; parametric resonance | dao động tử điều hòa; cộng hưởng tham số |
 | double pendulum; spherical pendulum | con lắc kép; con lắc cầu |
 | rigid body; heavy symmetric top; polhode | vật rắn; con quay đối xứng nặng; đường polhode |
-| inertia tensor; angular velocity | tenxơ quán tính; vận tốc góc |
+| angular velocity | vận tốc góc |
 | canonical map / transformation | ánh xạ / phép biến đổi chính tắc |
 | generating function; separation of variables | hàm sinh; tách biến |
 | symplectic integrator | phương pháp tích phân symplectic |
@@ -2558,6 +2558,24 @@ The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$
 | heavy top; Lagrange top; sleeping top | con quay nặng; con quay Lagrange; con quay ngủ |
 | precession; regular precession; nutation; cusp (of a path) | tiến động; tiến động đều; chương động; điểm lùi |
 | polhode; herpolhode; flip (of a thrown book) | đường polhode; đường herpolhode; lần lật |
+| phase portrait; level curve; separatrix (Chapter 7) | chân dung pha; đường mức; đường phân lưu |
+| hyperregular Lagrangian; energy function | Lagrangian siêu chính quy; hàm năng lượng |
+| swings; rotations (of a pendulum) | dao động; chuyển động quay |
+| shear; fold | phép trượt; nếp gấp |
+| symplectic matrix; cotangent lift (Chapter 8) | ma trận symplectic; nâng đối tiếp xúc |
+| explicit Euler; symplectic Euler (in figures) | Euler hiện; Euler symplectic |
+| wave front; ray; envelope (Chapter 9) | mặt sóng; tia; hình bao |
+| complete integral; stationary equation | tích phân đầy đủ; phương trình dừng |
+| principal function; characteristic function | hàm chính; hàm đặc trưng |
+| nested chain; two fixed centers | chuỗi lồng nhau; hai tâm cố định |
+| ascending node; radial period | điểm nút lên; chu kỳ của khoảng cách đến tâm |
+| integrals in involution (Chapter 10) | các tích phân đầu giao hoán Poisson |
+| regular component; orbit map; stabilizer | thành phần chính quy; ánh xạ quỹ đạo; nhóm con ổn định |
+| lattice; cell (of a lattice) | dàn; ô |
+| resonant / nonresonant vector | vectơ cộng hưởng / không cộng hưởng |
+| time average; space average | trung bình theo thời gian; trung bình theo không gian |
+| arithmetic-geometric mean; modulus; node (of a quadrature rule) | trung bình cộng-nhân; môđun; điểm nút |
+| rosette orbit; ring (in the plane) | quỹ đạo hình hoa thị; vành |
 
 "Inertia tensor" is tensor quán tính, not tenxơ quán tính, because all other tensor terms of the registry use the spelling "tensor".
 
