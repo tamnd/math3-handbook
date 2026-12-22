@@ -1,7 +1,7 @@
 ---
 title: Tuổi, thời gian còn lại và nghịch lý kiểm tra
 source: content/P4-stochastic-processes/07-renewal-theory/05-renw-age.md
-source_hash: "ac84abd7"
+source_hash: "c89fd1a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,8 +49,8 @@ Cho $g(a, x) \ge 0$ là một hàm đo được của một tuổi $a$ và độ
 $$ Z(t) = \sum_{n=0}^{\infty} \mathbb{E}\big[z(t - S_n) \, \mathbf{1}_{\{S_n \le t\}}\big] , \qquad z(s) = \mathbb{E}\big[g(s, X) \, \mathbf{1}_{\{X > s\}}\big] , $$ {#eq:renw-age-z}
 và đây chính là @eq:renw-solution. Trong mỗi trường hợp dưới đây, $z$ là hiệu của hai hàm như trong @lem:renw-dri-monotone, nên @thm:renw-key áp dụng được, và giới hạn là $\frac1\mu \int_0^\infty z(s) \, ds$.
 
-1. Đặt $g = 1$ nếu $a' > a$ và $x - a' > r$ với tuổi $a'$, và $g = 0$ trong trường hợp còn lại. Khi đó $z(s) = \mathbf{1}_{\{s > a\}} \mathbb{P}(X > s + r)$. Đây là hàm giảm $\mathbb{P}(X > s + r)$ trừ đi hàm giảm $\mathbf{1}_{\{s \le a\}} \mathbb{P}(X > s + r)$, và $\int_0^\infty \mathbb{P}(X > s) \, ds = \mu$ hữu hạn. Tích phân của $z$ là $\int_{a + r}^\infty \mathbb{P}(X > s) \, ds$. Các trường hợp $r = 0$ và $a = 0$ cho hai phân phối, vì $R_t > 0$ và $\mathbb{P}(A_t > 0) \to 1$.
-2. Đặt $g = \mathbf{1}_{\{x' \le x\}}$ với độ dài $x'$. Khi đó $z(s) = \mathbb{P}(s < X \le x)$ giảm theo $s$, và tích phân của nó là $\mathbb{E}[X \mathbf{1}_{\{X \le x\}}]$.
+1. Đặt $g(b, y) = 1$ nếu $b > a$ và $y - b > r$, và $g(b, y) = 0$ trong trường hợp còn lại. Khi đó $z(s) = \mathbf{1}_{\{s > a\}} \mathbb{P}(X > s + r)$. Đây là hàm giảm $\mathbb{P}(X > s + r)$ trừ đi hàm giảm $\mathbf{1}_{\{s \le a\}} \mathbb{P}(X > s + r)$, và $\int_0^\infty \mathbb{P}(X > s) \, ds = \mu$ hữu hạn. Tích phân của $z$ là $\int_{a + r}^\infty \mathbb{P}(X > s) \, ds$. Các trường hợp $r = 0$ và $a = 0$ cho hai phân phối, vì $R_t > 0$ và $\mathbb{P}(A_t > 0) \to 1$.
+2. Đặt $g(b, y) = \mathbf{1}_{\{y \le x\}}$. Khi đó $z(s) = \mathbb{P}(s < X \le x)$ giảm theo $s$, và tích phân của nó là $\mathbb{E}[X \mathbf{1}_{\{X \le x\}}]$.
 3. Với $g = x - a$ ta được $z(s) = \mathbb{E}[(X - s)^+]$, một hàm giảm có tích phân $\frac12 \mathbb{E}[X^2]$. Với $g = x$ ta được $z(s) = \mathbb{E}[X \mathbf{1}_{\{X > s\}}]$, một hàm giảm có tích phân $\mathbb{E}[X^2]$. Vậy $\mathbb{E}[L_t] \to \mathbb{E}[X^2]/\mu$, và đẳng thức $\mathbb{E}[A_t] = \mathbb{E}[L_t] - \mathbb{E}[R_t]$ cho giới hạn thứ nhất. Giới hạn thứ ba suy ra từ @eq:renw-count-residual.
 :::
 

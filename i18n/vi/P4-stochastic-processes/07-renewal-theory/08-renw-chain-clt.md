@@ -1,7 +1,7 @@
 ---
 title: Định lý giới hạn trung tâm cho xích
 source: content/P4-stochastic-processes/07-renewal-theory/08-renw-chain-clt.md
-source_hash: "eb5da708"
+source_hash: "081c39ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Số hạng thứ nhất tiến tới $0$, vì $N_n / n \to 1/m$ hầu chắc ch
 
 *Bước 3: giới hạn.* Khi $s = 0$, mọi $Y_j$ đều bằng $0$ hầu chắc chắn, nên $\Sigma_\ell = 0$. Khi $s > 0$, định lý giới hạn trung tâm (P1, @thm:clt) cho $\Sigma_\ell / \sqrt \ell \to N(0, s^2)$ theo phân phối. Ngoài ra $\ell / n \to 1/m$. Vậy $\Sigma_\ell / \sqrt n \to N(0, s^2 / m)$. Theo Bước 1, Bước 2 và định lý Slutsky (P3, @thm:wconv-slutsky), $T_n / \sqrt n$ có cùng giới hạn.
 
-*Bước 4: các điểm xuất phát khác.* Với một phân phối ban đầu $\mu$, thời điểm chạm $\tau_x$ hữu hạn hầu chắc chắn (@prop:cmc-recurrent-closed). Với điều kiện $\tau_x = i$, quỹ đạo sau $i$ là một xích xuất phát từ $x$, và với $n > i$, $T_n$ là tổng hữu hạn $h_i$ cộng với một bản sao của $T_{n-i}$ xuất phát từ $x$. Vậy với điều kiện $\tau_x = i$, $T_n / \sqrt n$ có giới hạn $N(0, \sigma^2)$ theo Bước 1 đến Bước 3. Các hàm phân phối hội tụ tại mỗi điểm mà hàm phân phối của giới hạn liên tục. Lấy trung bình theo $i$ với các trọng số $\mathbb{P}_\mu(\tau_x = i)$, theo định lý hội tụ bị trội.
+*Bước 4: các điểm xuất phát khác.* Cho xích xuất phát từ một phân phối ban đầu bất kỳ, và viết $\mathbb{P}$ cho xác suất tương ứng. Thời điểm chạm $\tau_x$ hữu hạn hầu chắc chắn (@prop:cmc-recurrent-closed). Với điều kiện $\tau_x = i$, quỹ đạo sau $i$ là một xích xuất phát từ $x$, và với $n > i$, $T_n$ là tổng hữu hạn $h_i$ cộng với một bản sao của $T_{n-i}$ xuất phát từ $x$. Vậy với điều kiện $\tau_x = i$, $T_n / \sqrt n$ có giới hạn $N(0, \sigma^2)$ theo Bước 1 đến Bước 3. Các hàm phân phối hội tụ tại mỗi điểm mà hàm phân phối của giới hạn liên tục. Lấy trung bình theo $i$ với các trọng số $\mathbb{P}(\tau_x = i)$, theo định lý hội tụ bị trội.
 :::
 
 Chứng minh không dùng định lý hội tụ, nên xích có thể tuần hoàn. Điều kiện @eq:renw-block-variance đúng với mỗi $f$ trên một tập hữu hạn, vì ở đó các thời điểm quay lại có đuôi hình học. Trên một tập vô hạn, nó có thể sai (@exr:renw-clt-infinite).
