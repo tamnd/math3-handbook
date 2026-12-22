@@ -1,7 +1,7 @@
 ---
 title: Hải ly bận rộn
 source: content/F5-computability/02-turing-machines/07-turm-busy-beaver.md
-source_hash: "1865bf3e"
+source_hash: "679ff918"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Cả hai đều xác định với mọi $n$: máy có hàng đầu tiên đi t�
 ::: algorithm alg:turm-busy-beaver (Tìm kiếm trong các máy với $n$ trạng thái)
 1. đầu vào: $n \ge 1$ và một cận $N$ cho số bước
 2. $\sigma \leftarrow 0$, $s \leftarrow 0$
-3. với mỗi bảng trong $\bigl(4(n + 1)\bigr)^{2n}$ bảng: chạy máy từ $A$ trên băng trống nhiều nhất $N$ bước; nếu nó đi vào $H$ sau $t$ bước với $k$ chữ số một trên băng thì đặt $\sigma \leftarrow \max(\sigma, k)$ và $s \leftarrow \max(s, t)$
+3. với mỗi bảng trong $\bigl(4(n + 1)\bigr)^{2n}$ bảng: chạy máy từ $A$ trên băng trống nhiều nhất $N$ bước. Nếu nó đi vào $H$ sau $t$ bước với $k$ chữ số một trên băng thì đặt $\sigma \leftarrow \max(\sigma, k)$ và $s \leftarrow \max(s, t)$
 4. trả về $\sigma$ và $s$, với một máy cho mỗi giá trị
 :::
 

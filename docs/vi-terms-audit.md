@@ -2322,6 +2322,18 @@ A9 Chapter 3 (solvable and nilpotent algebras) chose these words. The registry g
 | Levi splitting; complete reducibility | sự tách Levi; tính hoàn toàn khả quy |
 | solvable by quadrature | giải được bằng cầu phương |
 
+A9 Chapter 4 (the Killing form and Cartan's criteria) chose these words. The registry gives dạng vết, dạng song tuyến bất biến, dạng Killing, tiêu chuẩn Cartan cho tính giải được and tiêu chuẩn Cartan cho tính nửa đơn. "Căn" is the radical of a form ($\operatorname{rad} \kappa$) and the radical of an algebra ($\operatorname{Rad} L$); the text gives the symbol with the word.
+
+| English | Vietnamese |
+|---|---|
+| orthogonal space of an ideal | không gian trực giao của một iđêan |
+| trace lemma; test operator | bổ đề vết; toán tử thử |
+| simple ideal; restriction | iđêan đơn; thu hẹp |
+| real form; negative definite | dạng thực; xác định âm |
+| complex span | không gian sinh phức |
+| conjugation; automorphism | phép liên hợp; tự đẳng cấu |
+| companion matrix; algebraically independent | ma trận đồng hành; độc lập đại số |
+
 ### 5.14 Classical mechanics (C8)
 
 The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$, C8 Chapter 2) stays as it is, because "hàm Lagrange" is the Lagrange function of N2. "Tác động" is the action of a group, and "tác dụng" is the action integral.
@@ -2354,3 +2366,22 @@ The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$
 | Poincaré's recurrence theorem | định lý hồi quy Poincaré |
 | non-squeezing theorem | định lý không nén được |
 | running system | hệ xuyên suốt |
+
+### 5.15 Fourier analysis (N8)
+
+N8 Chapter 5 chose these words. "Trapezoid rule" is công thức hình thang, as in the registry. "Rapidly decreasing" (the Schwartz condition) is giảm nhanh, a registry form of the Schwartz space.
+
+| English | Vietnamese |
+|---|---|
+| transform; inverse transform | biến đổi, phép biến đổi; biến đổi ngược |
+| translation; modulation; dilation | phép tịnh tiến; phép điều biến; phép co giãn |
+| decay (of a transform); smoothness | sự giảm; độ trơn |
+| box, triangle (functions) | hàm hộp, hàm tam giác |
+| Gaussian; Cauchy density | hàm Gauss; mật độ Cauchy |
+| half-width; step count | nửa độ rộng; số bước |
+| envelope; truncated integral | đường bao; tích phân bị cắt |
+| improper integral; Dirichlet integral | tích phân suy rộng; tích phân Dirichlet |
+| Schwartz seminorm; tempered distribution | nửa chuẩn Schwartz; phân bố tăng chậm |
+| compact support; mollifier; smoothing kernel | giá compact; hàm làm trơn; nhân làm trơn |
+| Gaussian means; round trip | trung bình Gauss; cả lượt đi và về |
+| uncertainty principle; characteristic function | nguyên lý bất định; hàm đặc trưng |

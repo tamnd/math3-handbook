@@ -1,7 +1,7 @@
 ---
 title: "Đệ quy nguyên thủy"
 source: content/F5-computability/03-primitive-recursion/02-prec-recursion.md
-source_hash: "f9078e49"
+source_hash: "98b7c7e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Lược đồ @eq:prec-schema dưới dạng một vòng lặp, với $h = \oper
 ## Số học
 
 ::: proposition prop:prec-arithmetic (Số học là đệ quy nguyên thủy)
-Các hàm sau là đệ quy nguyên thủy: $x + y$, $x \cdot y$, $x^y$ với $x^0 = 1$, $x!$, hàm đứng trước $\operatorname{pred}(x) = x \mathbin{\dot -} 1$, phép trừ cắt cụt $x \mathbin{\dot -} y$, bằng $x - y$ nếu $x \ge y$ và bằng $0$ trong trường hợp ngược lại, hàm dấu $\operatorname{sg}(x)$, bằng $0$ khi $x = 0$ và bằng $1$ trong trường hợp ngược lại, $\overline{\operatorname{sg}}(x) = 1 \mathbin{\dot -} \operatorname{sg}(x)$, $|x - y|$, $\min(x, y)$ và $\max(x, y)$.
+Các hàm $x + y$, $x \cdot y$, $x^y$ với $x^0 = 1$, và $x!$ là đệ quy nguyên thủy. Hàm đứng trước $\operatorname{pred}(x) = x \mathbin{\dot -} 1$ và phép trừ cắt cụt $x \mathbin{\dot -} y$, bằng $x - y$ nếu $x \ge y$ và bằng $0$ trong trường hợp ngược lại, cũng là đệ quy nguyên thủy. Hàm dấu $\operatorname{sg}(x)$, bằng $0$ khi $x = 0$ và bằng $1$ trong trường hợp ngược lại, và các hàm $\overline{\operatorname{sg}}(x) = 1 \mathbin{\dot -} \operatorname{sg}(x)$, $|x - y|$, $\min(x, y)$ và $\max(x, y)$ cũng vậy.
 :::
 
 ::: proof
@@ -111,7 +111,7 @@ Mọi hàm đệ quy nguyên thủy đều toàn phần và tính được bởi
 :::
 
 ::: proof
-Bằng quy nạp theo hạng thức. Các hàm ban đầu là toàn phần, và mỗi hàm được tính bởi một chương trình thanh ghi ngắn: $\operatorname{zero}$ bởi chương trình dừng ngay, $\operatorname{succ}$ bởi một chương trình chuyển $R_1$ vào $R_0$ và cộng thêm $1$, và $\operatorname{proj}^k_i$ bởi một chương trình chuyển $R_i$ vào $R_0$.
+Bằng quy nạp theo hạng thức. Các hàm ban đầu là toàn phần, và mỗi hàm được tính bởi một chương trình thanh ghi ngắn. Chương trình cho $\operatorname{zero}$ dừng ngay, một chương trình cho $\operatorname{succ}$ chuyển $R_1$ vào $R_0$ và cộng thêm $1$, và một chương trình cho $\operatorname{proj}^k_i$ chuyển $R_i$ vào $R_0$.
 
 Một hàm hợp $g \circ (f_1, \dots, f_l)$ của các hàm toàn phần tính được là toàn phần, và nó tính được theo @prop:rgm-macro.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="114.96pt" viewBox="0 0 378.1 114.96">
 <!-- figure f5-cenum-theory from figs/F5/f5-cenum-theory.py, function theory; fig:cenum-theory -->
-<metadata id="m3-figure">{"name": "f5-cenum-theory", "source": "figs/F5/f5-cenum-theory.py", "function": "theory", "labels": ["fig:cenum-theory"], "sha256": "cffa07c843de5664f5682160e4fb5c9fa9af60f44df05601db03e36762283189", "alt": "A tree of words in four columns, the derivation lengths 0 to 3. Column 0 holds MI. Column 1 holds MIU (rule 1) and MII (rule 2), both from MI. Column 2 holds MIUIU from MIU by rule 2, and MIIU (rule 1) and MIIII (rule 2) from MII. Column 3 holds MIUIUIUIU from MIUIU, MIIUIIU from MIIU, and MIIIIU, MIIIIIIII and MUI from MIIII. A note says that level 4 adds 14 theorems and that MU never appears."}</metadata>
+<metadata id="m3-figure">{"name": "f5-cenum-theory", "source": "figs/F5/f5-cenum-theory.py", "function": "theory", "labels": ["fig:cenum-theory"], "sha256": "1b9e215a91a912324d30ea7e3a6d75577455e1d11e6262baa541f9fd226bac4a", "alt": "A tree of words in four columns, the derivation lengths 0 to 3. Column 0 holds MI. Column 1 holds MIU (rule 1) and MII (rule 2), both from MI. Column 2 holds MIUIU from MIU by rule 2, and MIIU (rule 1) and MIIII (rule 2) from MII. Column 3 holds MIUIUIUIU from MIUIU, MIIUIIU from MIIU, and MIIIIU, MIIIIIIII and MUI from MIIII. A note says that level 4 adds 14 theorems and that MU never appears."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -136,7 +136,9 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="87.187" y="22.304"/>
 <use xlink:href="#glyph-1-1" x="93.024" y="22.304"/>
-<use xlink:href="#glyph-1-2" x="95.09" y="22.304"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="95.257" y="22.304"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="87.187" y="59.86"/>
@@ -149,15 +151,21 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="158.847" y="22.304"/>
 <use xlink:href="#glyph-1-1" x="164.684" y="22.304"/>
-<use xlink:href="#glyph-1-2" x="166.751" y="22.304"/>
-<use xlink:href="#glyph-1-1" x="171.349" y="22.304"/>
-<use xlink:href="#glyph-1-2" x="173.416" y="22.304"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="166.918" y="22.304"/>
+<use xlink:href="#glyph-1-1" x="171.516" y="22.304"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="173.75" y="22.304"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="158.847" y="41.082"/>
 <use xlink:href="#glyph-1-1" x="164.684" y="41.082"/>
 <use xlink:href="#glyph-1-1" x="166.751" y="41.082"/>
-<use xlink:href="#glyph-1-2" x="168.817" y="41.082"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="168.984" y="41.082"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="158.847" y="78.637"/>
@@ -172,22 +180,34 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="247.616" y="22.304"/>
 <use xlink:href="#glyph-1-1" x="253.453" y="22.304"/>
-<use xlink:href="#glyph-1-2" x="255.52" y="22.304"/>
-<use xlink:href="#glyph-1-1" x="260.118" y="22.304"/>
-<use xlink:href="#glyph-1-2" x="262.185" y="22.304"/>
-<use xlink:href="#glyph-1-1" x="266.784" y="22.304"/>
-<use xlink:href="#glyph-1-2" x="268.85" y="22.304"/>
-<use xlink:href="#glyph-1-1" x="273.449" y="22.304"/>
-<use xlink:href="#glyph-1-2" x="275.515" y="22.304"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="255.687" y="22.304"/>
+<use xlink:href="#glyph-1-1" x="260.285" y="22.304"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="262.519" y="22.304"/>
+<use xlink:href="#glyph-1-1" x="267.117" y="22.304"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="269.351" y="22.304"/>
+<use xlink:href="#glyph-1-1" x="273.95" y="22.304"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="276.183" y="22.304"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="247.616" y="41.082"/>
 <use xlink:href="#glyph-1-1" x="253.453" y="41.082"/>
 <use xlink:href="#glyph-1-1" x="255.52" y="41.082"/>
-<use xlink:href="#glyph-1-2" x="257.586" y="41.082"/>
-<use xlink:href="#glyph-1-1" x="262.185" y="41.082"/>
-<use xlink:href="#glyph-1-1" x="264.251" y="41.082"/>
-<use xlink:href="#glyph-1-2" x="266.317" y="41.082"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="257.753" y="41.082"/>
+<use xlink:href="#glyph-1-1" x="262.352" y="41.082"/>
+<use xlink:href="#glyph-1-1" x="264.418" y="41.082"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="266.651" y="41.082"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="247.616" y="59.86"/>
@@ -195,7 +215,9 @@
 <use xlink:href="#glyph-1-1" x="255.52" y="59.86"/>
 <use xlink:href="#glyph-1-1" x="257.586" y="59.86"/>
 <use xlink:href="#glyph-1-1" x="259.652" y="59.86"/>
-<use xlink:href="#glyph-1-2" x="261.719" y="59.86"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="261.886" y="59.86"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="247.616" y="78.637"/>

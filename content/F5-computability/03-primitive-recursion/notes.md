@@ -4,11 +4,11 @@ title: Notes
 
 ## History
 
-Dedekind proved in 1888 that a function on the natural numbers may be defined by giving its value at $0$ and a rule for the next value, and he defined addition, multiplication and powers in this way [@dedekind1888]. Skolem built the arithmetic of the natural numbers in 1923 from such definitions and proofs by induction, without quantifiers over all numbers [@skolem1923]. His paper is the start of what is now called primitive recursive arithmetic.
+Dedekind proved in 1888 that a function on the natural numbers may be defined by giving its value at $0$ and a rule for the next value. He defined addition, multiplication and powers in this way [@dedekind1888]. Skolem built the arithmetic of the natural numbers in 1923 from such definitions and proofs by induction, without quantifiers over all numbers [@skolem1923]. His paper is the start of what is now called primitive recursive arithmetic.
 
-Gödel used the class in 1931 to number the formulas and proofs of a formal system, and showed that "$x$ is the number of a proof of the formula with number $y$" is in it [@godel1931]. He called these functions recursive; the name primitive recursive came later, to tell them apart from wider classes, among them the μ-recursive functions of Chapter 4.
+Gödel used the class in 1931 to number the formulas and proofs of a formal system. He showed that "$x$ is the number of a proof of the formula with number $y$" is in it [@godel1931]. He called these functions recursive; the name primitive recursive came later, to tell them apart from wider classes, among them the μ-recursive functions of Chapter 4.
 
-Ackermann, working on Hilbert's program for the foundations of arithmetic, gave in 1928 a function of three arguments, whose first levels are addition, multiplication and powers, and proved that it grows too fast for the class [@ackermann1928]. Péter turned it into a function of two arguments in 1935, defined by a nested recursion, and left the class both by its growth and by a diagonal argument [@peter1935]. Robinson gave in 1948 the simple form of @def:prec-ackermann [@robinson1948], which most books use.
+Ackermann, working on Hilbert's program for the foundations of arithmetic, gave in 1928 a function of three arguments, whose first levels are addition, multiplication and powers. He proved that it grows too fast for the class [@ackermann1928]. Péter turned it into a function of two arguments in 1935, defined by a nested recursion, and left the class both by its growth and by a diagonal argument [@peter1935]. Robinson gave in 1948 the simple form of @def:prec-ackermann [@robinson1948], which most books use.
 
 Meyer and Ritchie defined the LOOP programs in 1967 [@meyer1967]. They proved @thm:prec-loop, and sorted the primitive recursive functions by the depth of the loops into a hierarchy in which the depth bounds both the growth of the values and the time of a run.
 

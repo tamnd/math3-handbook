@@ -25,12 +25,12 @@ ALT = ("Left, two rectangles labelled N, each holding a disc, A in the first and
 
 @figure("f5-rice-reduction", size=(FULL, 1.9), alt=ALT)
 def reduction(c):
-    c.view(-0.1, 8.4, -1.35, 1.0)
+    c.view(-0.1, 8.7, -1.35, 1.0)
     for x0, (cx, cy), name in ((0.0, (0.7, 0.1), "A"), (2.3, (3.1, 0.05), "B")):
         c.path([(x0, -1.25), (x0 + 1.6, -1.25), (x0 + 1.6, 0.9), (x0, 0.9)], closed=True, color="muted", width=0.5)
         c.label((x0 + 1.55, 0.85), r"\mathbb{N}", pos="below left", size="footnotesize", color="muted")
         c.circle((cx, cy), 0.6, color="accent", width=0.6, fill=tint("accent", 0.88))
-        c.label((cx - 0.62, cy + 0.45), name, pos="center", size="footnotesize", color="accent")
+        c.label((cx - 0.55, cy + 0.45), name, pos="center", size="footnotesize", color="accent")
     for p in list(LEFT.values()) + list(RIGHT.values()):
         c.point(p[:2], r=1.4)
     for x, y in F.items():
@@ -38,15 +38,15 @@ def reduction(c):
         c.arrow((p[0] + 0.05, p[1]), (q[0] - 0.06, q[1]), width=0.4, color="ink")
     c.label((1.95, 0.55), "f", pos="center", size="footnotesize")
     # the decider for A
-    c.rounded_rect(4.75, -0.75, 7.55, 0.55, 0.1, color="muted", width=0.5, dash="dashed")
-    c.label((6.15, 0.55), r"\text{decider for } A", pos="above", size="scriptsize", color="muted")
-    box(c, 5.0, -0.35, 5.6, 0.15, "f", size="footnotesize", math=True)
-    box(c, 6.15, -0.4, 7.35, 0.2, r"\text{decider for } B", size="scriptsize", math=True)
-    c.arrow((4.3, -0.1), (5.0, -0.1), width=0.5)
-    c.label((4.35, -0.1), "x", pos="above right", size="footnotesize")
-    c.arrow((5.6, -0.1), (6.15, -0.1), width=0.5)
-    c.label((5.87, -0.1), "f(x)", pos="above", size="scriptsize")
-    c.arrow((7.35, -0.1), (8.0, 0.2), width=0.5, color="accent")
-    c.arrow((7.35, -0.1), (8.0, -0.4), width=0.5, color="accent")
-    c.text((8.0, 0.2), "yes", pos="right", size="scriptsize")
-    c.text((8.0, -0.4), "no", pos="right", size="scriptsize")
+    c.rounded_rect(4.65, -0.75, 7.75, 0.55, 0.1, color="muted", width=0.5, dash="dashed")
+    c.label((6.2, 0.55), r"\text{decider for } A", pos="above", size="scriptsize", color="muted")
+    box(c, 4.85, -0.35, 5.4, 0.15, "f", size="footnotesize", math=True)
+    box(c, 5.95, -0.4, 7.55, 0.2, r"\text{decider for } B", size="scriptsize", math=True)
+    c.arrow((4.2, -0.1), (4.85, -0.1), width=0.5)
+    c.label((4.25, -0.1), "x", pos="above right", size="footnotesize")
+    c.arrow((5.4, -0.1), (5.95, -0.1), width=0.5)
+    c.label((5.67, -0.1), "f(x)", pos="above", size="scriptsize")
+    c.arrow((7.55, -0.1), (8.2, 0.2), width=0.5, color="accent")
+    c.arrow((7.55, -0.1), (8.2, -0.4), width=0.5, color="accent")
+    c.text((8.2, 0.2), "yes", pos="right", size="scriptsize")
+    c.text((8.2, -0.4), "no", pos="right", size="scriptsize")

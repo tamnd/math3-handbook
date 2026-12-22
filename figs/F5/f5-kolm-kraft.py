@@ -67,7 +67,7 @@ def kraft(c):
             c.label(place(s), r"\mathtt{" + s + "}", pos="below", size="scriptsize", color="accent")
         elif s == "111":
             c.point(place(s), r=2.0, color="muted", hollow=True)
-            c.label(place(s), r"\mathtt{111}\colon e \ge 7", pos="below", size="scriptsize", color="muted")
+            c.label(place(s), r"\mathtt{111}\colon e \ge 7", pos="below", size="scriptsize", color="muted", halo=True)
         else:
             c.point(place(s), r=1.2)
     for s in LEAVES:
