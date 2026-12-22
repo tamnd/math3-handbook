@@ -1,14 +1,14 @@
 ---
 title: Luật logarit lặp
 source: content/P4-stochastic-processes/11-brownian-paths/04-bpth-lil.md
-source_hash: "86d7639d"
+source_hash: "d56e7bc2"
 translator: agent
 reviewed_by: ""
 ---
 
 Bây giờ ta cố định điểm xuất phát và cho thời gian tăng. Đặt
 $$ \psi(t) = \sqrt{2 t \log \log t} , \qquad t > e . $$ {#eq:bpth-psi}
-Tại một thời điểm cố định $t$, xác suất để $B_t$ vượt quá $\psi(t)$ là nhỏ, nhưng quỹ đạo có rất nhiều cơ hội. P3 phát biểu câu trả lời cho tổng các biến i.i.d. mà không chứng minh (P3, @prop:slaw-lil). Ta chứng minh nó cho chuyển động Brown. Trước hết ta cần giá trị lớn nhất trên một khoảng thời gian.
+Tại một thời điểm cố định $t$, xác suất để $B_t$ vượt quá $\psi(t)$ là nhỏ, nhưng quỹ đạo có rất nhiều cơ hội. P3 phát biểu câu trả lời cho tổng các biến i.i.d. mà không chứng minh (@prop:slaw-lil). Ta chứng minh nó cho chuyển động Brown. Trước hết ta cần giá trị lớn nhất trên một khoảng thời gian.
 
 ::: lemma lem:bpth-maximal (Bất đẳng thức Lévy cho quỹ đạo)
 Với $T > 0$ và $\lambda > 0$,
@@ -16,7 +16,7 @@ $$ \mathbb{P}\Big( \sup_{0 \le s \le T} B_s \ge \lambda \Big) \le 2 \, \mathbb{P
 :::
 
 ::: proof
-Cho $0 < \mu < \lambda$. Các giá trị lưới $B(kT 2^{-j})$, $1 \le k \le 2^j$, là tổng của các biến đối xứng độc lập. Theo P3, @prop:slaw-levy-inequality, giá trị lớn nhất của chúng không nhỏ hơn $\mu$ với xác suất không vượt quá $2 \, \mathbb{P}(B_T \ge \mu)$. Do quỹ đạo liên tục, các biến cố mà giá trị lớn nhất trên lưới $j$ lớn hơn $\mu$ tăng lên biến cố $\{\sup_{s \le T} B_s > \mu\}$ khi $j \to \infty$. Vậy
+Cho $0 < \mu < \lambda$. Các giá trị lưới $B(kT 2^{-j})$, $1 \le k \le 2^j$, là tổng của các biến đối xứng độc lập. Theo @prop:slaw-levy-inequality, giá trị lớn nhất của chúng không nhỏ hơn $\mu$ với xác suất không vượt quá $2 \, \mathbb{P}(B_T \ge \mu)$. Do quỹ đạo liên tục, các biến cố mà giá trị lớn nhất trên lưới $j$ lớn hơn $\mu$ tăng lên biến cố $\{\sup_{s \le T} B_s > \mu\}$ khi $j \to \infty$. Vậy
 $$ \mathbb{P}\Big( \sup_{s \le T} B_s \ge \lambda \Big) \le \mathbb{P}\Big( \sup_{s \le T} B_s > \mu \Big) \le 2 \, \mathbb{P}(B_T \ge \mu) , $$
 và vế phải dần về $2 \, \mathbb{P}(B_T \ge \lambda)$ khi $\mu \uparrow \lambda$.
 :::
@@ -33,7 +33,7 @@ Số mũ nhỏ hơn $-1$, nên các số này có tổng hữu hạn. Theo bổ 
 
 *Cận dưới.* Cho $q \ge 2$ là một số nguyên, và đặt $D_n = B_{q^n} - B_{q^{n-1}}$. Các số gia này độc lập, và $D_n \sim N(0, \theta^2 q^n)$ với $\theta = \sqrt{1 - 1/q}$. Đặt $x_n = \sqrt{2 \log(n \log q)}$. Với mọi $n$ đủ lớn, @lem:bpth-tails cho
 $$ \mathbb{P}\big( D_n \ge \theta \, \psi(q^n) \big) = \mathbb{P}(Z \ge x_n) \ge \frac{\varphi(x_n)}{2 x_n} = \frac{1}{2 \sqrt{2\pi} \, x_n \, n \log q} . $$
-Tổng của $1 / (n \sqrt{\log n})$ là vô hạn, nên theo bổ đề Borel-Cantelli thứ hai (P1, @thm:borel-cantelli-second), hầu chắc chắn $D_n \ge \theta \psi(q^n)$ với vô hạn $n$. Cận trên cho chuyển động Brown $-B$ cho $B_{q^{n-1}} \ge -2 \psi(q^{n-1}) \ge -2 \psi(q^n) / \sqrt q$ với mọi $n$ đủ lớn, hầu chắc chắn. Vậy với vô hạn $n$
+Tổng của $1 / (n \sqrt{\log n})$ là vô hạn, nên theo bổ đề Borel-Cantelli thứ hai (@thm:borel-cantelli-second), hầu chắc chắn $D_n \ge \theta \psi(q^n)$ với vô hạn $n$. Cận trên cho chuyển động Brown $-B$ cho $B_{q^{n-1}} \ge -2 \psi(q^{n-1}) \ge -2 \psi(q^n) / \sqrt q$ với mọi $n$ đủ lớn, hầu chắc chắn. Vậy với vô hạn $n$
 $$ B_{q^n} = D_n + B_{q^{n-1}} \ge \Big( \sqrt{1 - \tfrac1q} - \tfrac{2}{\sqrt q} \Big) \psi(q^n) . $$
 Hầu chắc chắn điều này đúng với mọi số nguyên $q \ge 2$, và biểu thức trong ngoặc dần về $1$ khi $q \to \infty$. Vậy giới hạn trên không nhỏ hơn $1$. Khẳng định về giới hạn dưới chính là khẳng định về giới hạn trên cho $-B$.
 :::
@@ -46,7 +46,7 @@ $$ \limsup_{h \downarrow 0} \frac{B_{s+h} - B_s}{\sqrt{2 h \log \log(1/h)}} = 1 
 :::
 
 ::: proof
-Nhờ phép dịch của P3, @thm:brown-invariance, ta có thể lấy $s = 0$. Theo phép nghịch đảo thời gian, $X_0 = 0$, $X_t = t B_{1/t}$ là một chuyển động Brown. Với $t = 1/h$ ta có $X_{1/h} = B_h / h$, và
+Nhờ phép dịch của @thm:brown-invariance, ta có thể lấy $s = 0$. Theo phép nghịch đảo thời gian, $X_0 = 0$, $X_t = t B_{1/t}$ là một chuyển động Brown. Với $t = 1/h$ ta có $X_{1/h} = B_h / h$, và
 $$ \frac{X_{1/h}}{\psi(1/h)} = \frac{B_h}{h \sqrt{(2/h) \log \log(1/h)}} = \frac{B_h}{\sqrt{2 h \log \log(1/h)}} . $$
 Khi $h \downarrow 0$, @thm:bpth-lil áp dụng cho $X$ cho cả hai giới hạn.
 :::

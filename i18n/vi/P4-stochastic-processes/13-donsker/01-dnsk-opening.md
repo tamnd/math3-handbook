@@ -1,7 +1,7 @@
 ---
 title: "Bước ngẫu nhiên nhìn từ rất xa"
 source: content/P4-stochastic-processes/13-donsker/01-dnsk-opening.md
-source_hash: "2fc1d9a2"
+source_hash: "4fc7706c"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Khả năng tổng tiền lãi đạt tới $\sigma \sqrt n$ tại một thời 
 
 Hàng cuối thuộc về một [[brownian-motion|chuyển động Brown]] $B$ trên $[0, 1]$. Số thứ nhất của hàng này là $\mathbb{P}(\max_{t \le 1} B_t \ge 1)$ theo @cor:ctm-maximum. Số thứ hai đến từ [[arcsine-law|luật arcsin]] tại $\frac1{10}$, theo @prop:dnsk-arcsine ở dưới. Các hàng tiến gần tới hàng cuối, với cả hai trò chơi.
 
-Với các bước $\pm 1$, P3 đã chứng minh rằng các giá trị tại hữu hạn thời điểm hội tụ (P3, @prop:brown-walk-fdd). P3 cũng phát biểu mà không chứng minh rằng toàn bộ quỹ đạo hội tụ, với mọi bước có phương sai hữu hạn (P3, @prop:brown-donsker). Chương này chứng minh phát biểu đó và sử dụng nó. Giới hạn không phụ thuộc vào phân phối của các bước, nên ta có thể tính nó với loại bước nào dễ tính nhất.
+Với các bước $\pm 1$, P3 đã chứng minh rằng các giá trị tại hữu hạn thời điểm hội tụ (@prop:brown-walk-fdd). P3 cũng phát biểu mà không chứng minh rằng toàn bộ quỹ đạo hội tụ, với mọi bước có phương sai hữu hạn (@prop:brown-donsker). Chương này chứng minh phát biểu đó và sử dụng nó. Giới hạn không phụ thuộc vào phân phối của các bước, nên ta có thể tính nó với loại bước nào dễ tính nhất.
 
 Có hai con đường đến định lý. Con đường thứ nhất làm việc với các phân phối. Nó cần một không gian các quỹ đạo (@sec:dnsk-space), một điều kiện để có tính compact ở đó (@sec:dnsk-tightness), và định lý giới hạn trung tâm (@sec:dnsk-donsker). Sau đó @sec:dnsk-uses tìm các phân phối giới hạn của cực đại, của thời gian ở trên $0$ và của không điểm cuối cùng. Con đường thứ hai tìm thấy bước ngẫu nhiên bên trong quỹ đạo Brown (@sec:dnsk-skorokhod). Nó còn chuyển được cả những phát biểu đúng hầu chắc chắn, chẳng hạn luật logarit lặp (@sec:dnsk-lil).
 

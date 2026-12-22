@@ -8250,3 +8250,70 @@
   home: G8/02-levi-civita-connection/08-lcc-frames
   prerequisites: [levi-civita-connection, hessian-matrix]
   mathlib: none
+- id: sheaf-on-basis
+  term:
+    en: sheaf on a basis
+    vi: bó trên một cơ sở
+  forms:
+    en: [sheaves on a basis]
+    vi: [các bó trên một cơ sở]
+  home: G13/01-locally-ringed-spaces/02-lrs-basis
+  prerequisites: [sheaf, topological-space]
+  mathlib: none
+- id: gluing-data-sheaves
+  term:
+    en: gluing data for sheaves
+    vi: dữ liệu dán các bó
+  home: G13/01-locally-ringed-spaces/03-lrs-gluing
+  prerequisites: [sheaf]
+  mathlib: none
+- id: support-of-section
+  term:
+    en: support of a section
+    vi: giá của một lát cắt
+  forms:
+    en: [supports of sections]
+    vi: [giá của các lát cắt]
+  home: G13/01-locally-ringed-spaces/03-lrs-gluing
+  prerequisites: [sheaf, stalk, germ]
+  mathlib: none
+- id: ringed-space
+  term:
+    en: ringed space
+    vi: không gian vành
+  forms:
+    en: [ringed spaces]
+    vi: [các không gian vành]
+  home: G13/01-locally-ringed-spaces/05-lrs-ringed
+  prerequisites: [sheaf, direct-image-sheaf, space-with-functions]
+  mathlib: AlgebraicGeometry.RingedSpace
+- id: structure-sheaf
+  term:
+    en: structure sheaf
+    vi: bó cấu trúc
+  forms:
+    en: [structure sheaves]
+    vi: [các bó cấu trúc]
+  home: G13/01-locally-ringed-spaces/05-lrs-ringed
+  prerequisites: [sheaf]
+  mathlib: none
+- id: local-ring-homomorphism
+  term:
+    en: local homomorphism of local rings
+    vi: đồng cấu địa phương giữa các vành địa phương
+  forms:
+    en: [local homomorphisms of local rings]
+    vi: [các đồng cấu địa phương giữa các vành địa phương]
+  home: G13/01-locally-ringed-spaces/06-lrs-local
+  prerequisites: [local-ring, ring-homomorphism]
+  mathlib: IsLocalHom
+- id: locally-ringed-space
+  term:
+    en: locally ringed space
+    vi: không gian vành địa phương
+  forms:
+    en: [locally ringed spaces]
+    vi: [các không gian vành địa phương]
+  home: G13/01-locally-ringed-spaces/06-lrs-local
+  prerequisites: [ringed-space, stalk, local-ring-homomorphism]
+  mathlib: AlgebraicGeometry.LocallyRingedSpace

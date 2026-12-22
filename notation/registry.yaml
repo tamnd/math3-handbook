@@ -907,6 +907,8 @@ symbols:
         scope: P3/09-conditional-expectations
       - scope: C5/06-model-selection
         meaning: the fold of row i in k-fold cross-validation, as kappa(i)
+      - scope: G13
+        meaning: the residue field of the local ring at a point x
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -2064,6 +2066,8 @@ symbols:
         meaning: the set of the neighbors of the event A_i in a dependency graph of events, as Gamma(i)
       - scope: G6/10-fuchsian-groups
         meaning: the congruence groups Gamma(N) of level N, the matrices of determinant 1 congruent to 1 mod N, up to sign
+      - scope: G13
+        meaning: 'the group or ring of the sections of a sheaf F over an open set U, as \Gamma(U, \mathcal{F})'
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -2315,6 +2319,8 @@ symbols:
         meaning: the Fourier-Plancherel transform on L^2(R^n), as \mathcal{F} f
       - scope: A10
         meaning: 'a sheaf of abelian groups on a space'
+      - scope: G13
+        meaning: a sheaf on a topological space or a scheme
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
@@ -5619,6 +5625,8 @@ symbols:
         scope: P3/03-independence-zero-one
       - scope: C8/10-liouville-arnold
         meaning: a regular component of a common level set of the integrals
+      - scope: G13/01-locally-ringed-spaces
+        meaning: the twisted form of the constant sheaf Z on a circle
   - latex: '\mathbb{R}_{\ell}'
     meaning: the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis
     concept: sorgenfrey-line
@@ -5966,6 +5974,8 @@ symbols:
         meaning: the rate of the inner code, as r_0
       - scope: C6/01-lti-systems
         meaning: 'the cross-correlation r_{xy} of two signals, and the autocorrelation r_x of a signal x'
+      - scope: G13/01-locally-ringed-spaces
+        meaning: 'the matrix r_{xy} of the restriction from the smallest open set of x to that of y in a finite space'
   - latex: '\mathrm{O}^+(2,1)'
     meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
     concept: lorentz-group
@@ -8492,6 +8502,8 @@ symbols:
     local:
       - scope: T2/11-p-adic-numbers
         meaning: the closed unit ball of the completion of a number field K at a prime p, the integral closure of Z_p in it
+      - scope: G13
+        meaning: 'the structure sheaf of a ringed space X, as \mathcal{O}_X'
   - latex: '[., ., .]'
     meaning: the binary quadratic form a x^2 + b x y + c y^2
     concept: binary-quadratic-form
@@ -11067,6 +11079,9 @@ symbols:
     meaning: the affine variety in one more variable s with s f(p) = 1, a closed set that stands for D(f)
     concept: principal-open-set
     volume: G7
+    local:
+      - scope: G13
+        meaning: the open set of the points x of a locally ringed space at which a function f has a value that is not 0
   - latex: 'X(\mathbb{F}_q)'
     meaning: the set of the points of a variety X with coordinates in the finite field F_q
     volume: G7
@@ -11286,6 +11301,9 @@ symbols:
     meaning: the ring of the regular functions on an open set U of a variety X
     concept: regular-function-variety
     volume: G7
+    local:
+      - scope: G13
+        meaning: the ring of the sections of the structure sheaf of a ringed space X over an open set U
   - latex: '\mathcal{O}_{X,p}'
     meaning: the local ring of the functions that are regular near the point p of a variety X
     concept: regular-function-variety
@@ -11693,6 +11711,9 @@ symbols:
   - latex: '\mathcal{G}'
     meaning: 'a sheaf of abelian groups on a space'
     volume: A10
+    local:
+      - scope: G13
+        meaning: a second sheaf on a topological space or a scheme
   - latex: 'C^\bullet'
     meaning: 'a cochain complex, with the objects C^i and the differentials d^i'
     volume: A10
@@ -11844,6 +11865,33 @@ symbols:
     meaning: the Hessian of a function f on a Riemannian manifold
     concept: riemannian-hessian
     volume: G8
+  # G13 Schemes, Chapter 1
+  - latex: 'k[\varepsilon]'
+    meaning: the ring k[x]/(x^2) of the double point, with the class \varepsilon of x
+    volume: G13
+  - latex: 's_x'
+    meaning: the germ of a section s of a sheaf at a point x
+    concept: germ
+    volume: G13
+  - latex: '\operatorname{supp} s'
+    meaning: the support of a section s of a sheaf, the closed set of the points where its germ is not 0
+    concept: support-of-section
+    volume: G13
+  - latex: '\mathcal{O}_{X,x}'
+    meaning: the stalk of the structure sheaf of a ringed space X at a point x
+    concept: structure-sheaf
+    volume: G13
+  - latex: '\mathfrak{m}_x'
+    meaning: the maximal ideal of the local ring at a point x of a locally ringed space
+    concept: locally-ringed-space
+    volume: G13
+  - latex: 'f^\flat'
+    meaning: 'the pullback of functions that belongs to a morphism f of ringed spaces, the homomorphism of sheaves of rings from \mathcal{O}_Y to f_\ast \mathcal{O}_X'
+    concept: ringed-space
+    volume: G13
+  - latex: '\mathcal{C}_X'
+    meaning: the sheaf of the continuous real functions on a space X
+    volume: G13
   # G8 Riemannian Geometry, Chapter 1
   - latex: 'B \times_f F'
     meaning: the warped product of the Riemannian manifolds B and F with the warping function f, with the metric g_B + f^2 g_F

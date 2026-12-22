@@ -59,10 +59,10 @@ The sum of these numbers is $q$, which is 1 for $m \le 1$. For $m < 1$ the mean 
 :::
 
 ::: proof
-$S_n$ has the Poisson law with the mean $mn$ (P1, @thm:jd-poisson-sum), so $\frac1n \mathbb{P}(S_n = n - 1) = \frac1n e^{-mn} \frac{(mn)^{n-1}}{(n-1)!}$. The other claims hold for the total progeny in general.
+$S_n$ has the Poisson law with the mean $mn$ (@thm:jd-poisson-sum), so $\frac1n \mathbb{P}(S_n = n - 1) = \frac1n e^{-mn} \frac{(mn)^{n-1}}{(n-1)!}$. The other claims hold for the total progeny in general.
 :::
 
-@fig:brp-borel compares the law with simulated families. At $m = 1$ the tail is heavy. Stirling's formula (N1, @thm:stirling) gives $\mathbb{P}(N = n) \approx \frac{1}{\sqrt{2\pi}} n^{-3/2}$ for large $n$. So $N$ is finite almost surely, but its mean is infinite, and $\mathbb{P}(N > 1000) = 0.0252$.
+@fig:brp-borel compares the law with simulated families. At $m = 1$ the tail is heavy. Stirling's formula (@thm:stirling) gives $\mathbb{P}(N = n) \approx \frac{1}{\sqrt{2\pi}} n^{-3/2}$ for large $n$. So $N$ is finite almost surely, but its mean is infinite, and $\mathbb{P}(N > 1000) = 0.0252$.
 
 ::: figure fig:brp-borel {fig=p4-brp-borel width=1.0 panels=2}
 The Borel law. (a) For $m = 0.5$: the probabilities of $N = 1, \ldots, 8$ (bars) and the fractions in 10 000 simulated families (dots). (b) The tails $\mathbb{P}(N > n)$ on logarithmic scales. For $m = 0.5$ and $0.9$ the curves bend down. For $m = 1$ the curve is nearly a line of slope $-\frac12$. For $m = 1.2$ it flattens at $1 - q = 0.314$.

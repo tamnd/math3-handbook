@@ -1,12 +1,12 @@
 ---
 title: Định luật Little và hàng đợi M/G/1
 source: content/P4-stochastic-processes/07-renewal-theory/07-renw-queues.md
-source_hash: "b5c41227"
+source_hash: "062e524d"
 translator: agent
 reviewed_by: ""
 ---
 
-P3 đã chứng minh định luật Little $L = \lambda W$ cho các khách rời đi theo thứ tự đến. Kết quả đó cần giả thiết cường độ đến $\lambda$ và thời gian trung bình $W$ trong hệ thống tồn tại dưới dạng giới hạn (P3, @prop:mkv-little). Với một hàng đợi trống đi trống lại nhiều lần, lý thuyết đổi mới chứng minh rằng cả hai giới hạn đều tồn tại, và nó không cần đến thứ tự.
+P3 đã chứng minh định luật Little $L = \lambda W$ cho các khách rời đi theo thứ tự đến. Kết quả đó cần giả thiết cường độ đến $\lambda$ và thời gian trung bình $W$ trong hệ thống tồn tại dưới dạng giới hạn (@prop:mkv-little). Với một hàng đợi trống đi trống lại nhiều lần, lý thuyết đổi mới chứng minh rằng cả hai giới hạn đều tồn tại, và nó không cần đến thứ tự.
 
 ## Định luật Little
 

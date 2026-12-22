@@ -18,12 +18,12 @@ where $1/\pi(0) = \sum_{k=0}^{c-1} a^k/k! + \frac{a^c}{c! \, (1 - \rho)}$. If $\
 :::
 
 ::: proof
-After $n$ jumps the state is at most $Y_0 + n$, so $q(Y_n) \le \lambda + \mu (Y_0 + n)$ and $R = \sum_n 1/q(Y_n) = \infty$. By @thm:ctq-explosion there is no explosion. The chain is irreducible, so by @thm:ctq-invariant it is positive recurrent exactly when there is a law with $\pi Q = 0$. By P3, @prop:mkv-birth-death-stationary such a law has $\pi(k) = \pi(0) \prod_{j=1}^{k} \lambda / \mu_j$, and it exists exactly when these products have a finite sum.
+After $n$ jumps the state is at most $Y_0 + n$, so $q(Y_n) \le \lambda + \mu (Y_0 + n)$ and $R = \sum_n 1/q(Y_n) = \infty$. By @thm:ctq-explosion there is no explosion. The chain is irreducible, so by @thm:ctq-invariant it is positive recurrent exactly when there is a law with $\pi Q = 0$. By @prop:mkv-birth-death-stationary such a law has $\pi(k) = \pi(0) \prod_{j=1}^{k} \lambda / \mu_j$, and it exists exactly when these products have a finite sum.
 
 For $k \le c$ the product is $a^k / k!$. For $c < \infty$ each further factor is $\lambda / (c \mu) = \rho$, so the sum from $k = c$ on is $\frac{a^c}{c!} \sum_{i \ge 0} \rho^i$. It is finite exactly when $\rho < 1$, and then it is $\frac{a^c}{c! (1 - \rho)}$. For $c = \infty$ the sum of all $a^k/k!$ is $e^a$, so $\pi(k) = e^{-a} a^k / k!$.
 :::
 
-For the help desk $a = 2$, $c = 3$ and $\rho = \frac23$. So $1/\pi(0) = 1 + 2 + 2 + \frac{8}{6} \cdot 3 = 9$, and $\pi = \frac19 (1, 2, 2, \frac43, \frac89, \ldots)$ (@fig:ctq-mmc). For $c = 1$ the proposition gives the geometric law of P3, @thm:mkv-mm1.
+For the help desk $a = 2$, $c = 3$ and $\rho = \frac23$. So $1/\pi(0) = 1 + 2 + 2 + \frac{8}{6} \cdot 3 = 9$, and $\pi = \frac19 (1, 2, 2, \frac43, \frac89, \ldots)$ (@fig:ctq-mmc). For $c = 1$ the proposition gives the geometric law of @thm:mkv-mm1.
 
 ::: figure fig:ctq-mmc {fig=p4-ctq-mmc width=1.0 panels=3}
 The stationary law of the M/M/3 queue for three loads: (a) $\rho = 0.5$, (b) $\rho = \frac23$, the help desk, (c) $\rho = 0.9$. The darker bars are the states in which all three servers are busy, with their total probability.

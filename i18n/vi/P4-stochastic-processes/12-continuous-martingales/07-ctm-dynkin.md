@@ -1,7 +1,7 @@
 ---
 title: "Công thức Dynkin và tính hồi quy"
 source: content/P4-stochastic-processes/12-continuous-martingales/07-ctm-dynkin.md
-source_hash: "34be6a45"
+source_hash: "c51a61ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \mathbb{E}_x[f(B_\tau)] = f(x) + \mathbb{E}_x \int_0^\tau \tfrac12 \Delta f(B
 ::: proof
 *Các thời điểm cố định.* Với điểm xuất phát $x$, mật độ của $B_t$ là $p_t(y - x)$ với $p_t(z) = (2 \pi t)^{-d/2} e^{-\lvert z \rvert^2/(2t)}$. Với $t > 0$, nó thỏa mãn phương trình truyền nhiệt:
 $$ \partial_t p_t(z) = \Big(\frac{\lvert z \rvert^2}{2 t^2} - \frac{d}{2t}\Big) p_t(z) = \tfrac12 \Delta p_t(z) . $$
-Trên $[\varepsilon, T]$ với $\varepsilon > 0$, đạo hàm này bị chặn, và $f$ có giá compact. Vậy ta có thể lấy đạo hàm dưới dấu tích phân (N6, @thm:mct-parameter-derivative). Sau đó ta lấy tích phân từng phần hai lần theo mỗi tọa độ, không có số hạng biên nào:
+Trên $[\varepsilon, T]$ với $\varepsilon > 0$, đạo hàm này bị chặn, và $f$ có giá compact. Vậy ta có thể lấy đạo hàm dưới dấu tích phân (@thm:mct-parameter-derivative). Sau đó ta lấy tích phân từng phần hai lần theo mỗi tọa độ, không có số hạng biên nào:
 $$ \frac{d}{dt} \mathbb{E}_x[f(B_t)] = \int \tfrac12 \Delta p_t(y - x) \, f(y) \, dy = \int p_t(y - x) \, \tfrac12 \Delta f(y) \, dy = \mathbb{E}_x\big[\tfrac12 \Delta f(B_t)\big] . $$
 Lấy tích phân từ $\varepsilon$ đến $t$, rồi cho $\varepsilon \downarrow 0$. Vì $f$ và $\Delta f$ bị chặn và liên tục, và $B_\varepsilon \to x$, định lý hội tụ bị trội cho
 $$ \mathbb{E}_x[f(B_t)] = f(x) + \int_0^t \mathbb{E}_x\big[\tfrac12 \Delta f(B_s)\big] \, ds . $$ {#eq:ctm-dynkin-fixed}
@@ -41,7 +41,7 @@ $$ h(y) = \lvert y \rvert \;\; (d = 1) , \qquad h(y) = \ln \lvert y \rvert \;\; 
 :::
 
 ::: proof
-1. Đặt $\tau = S_r \wedge S_R$. Thời điểm này không vượt quá thời điểm mà tọa độ thứ nhất thoát khỏi $(-R, R)$, và thời điểm thoát đó có trung bình hữu hạn theo P3, @prop:brown-exit. Hàm $h$ không xác định tại $0$. Vì thế ta nhân nó với một hàm $C^2$ bằng $1$ khi $r \le \lvert y \rvert \le R$ và bằng $0$ khi $\lvert y \rvert \le \frac r2$ và khi $\lvert y \rvert \ge 2R$. Tích $f$ thuộc $C^2$ và có giá compact, và $\Delta f(B_s) = 0$ với $s \le \tau$. Theo @thm:ctm-dynkin, $h(\lvert x \rvert) = q \, h(r) + (1 - q) \, h(R)$ với $q = \mathbb{P}_x(S_r < S_R)$.
+1. Đặt $\tau = S_r \wedge S_R$. Thời điểm này không vượt quá thời điểm mà tọa độ thứ nhất thoát khỏi $(-R, R)$, và thời điểm thoát đó có trung bình hữu hạn theo @prop:brown-exit. Hàm $h$ không xác định tại $0$. Vì thế ta nhân nó với một hàm $C^2$ bằng $1$ khi $r \le \lvert y \rvert \le R$ và bằng $0$ khi $\lvert y \rvert \le \frac r2$ và khi $\lvert y \rvert \ge 2R$. Tích $f$ thuộc $C^2$ và có giá compact, và $\Delta f(B_s) = 0$ với $s \le \tau$. Theo @thm:ctm-dynkin, $h(\lvert x \rvert) = q \, h(r) + (1 - q) \, h(R)$ với $q = \mathbb{P}_x(S_r < S_R)$.
 2. Cho $R \to \infty$. Khi đó $h(R) \to \infty$, và $S_R \to \infty$ vì quỹ đạo bị chặn trên các khoảng bị chặn. Vậy $\mathbb{P}_x(S_r < \infty) = 1$ với $\lvert x \rvert > r$. Với $n \in \mathbb{N}$, quỹ đạo sau $n$ là một chuyển động Brown xuất phát từ $B_n$. Vậy hầu chắc chắn nó ở trong hình cầu $\{\lvert y \rvert \le r\}$ tại một thời điểm $t \ge n$ nào đó, và điều này đúng đồng thời với mọi $n$. Điều tương tự đúng với hình cầu có tâm khác. Mỗi tập mở khác rỗng chứa một trong đếm được hình cầu có tâm hữu tỉ và bán kính hữu tỉ.
 3. Ta có thể lấy $y = 0$. Trước hết, cho điểm xuất phát là $x \ne 0$ và $d = 2$. Một quỹ đạo thăm $0$ trước $S_R$ phải cắt mỗi mặt cầu bán kính $r < \lvert x \rvert$ trước đó, nên $\mathbb{P}_x(S_0 < S_R) \le \frac{\ln R - \ln \lvert x \rvert}{\ln R - \ln r} \to 0$ khi $r \to 0$. Cho $R \to \infty$, ta được $\mathbb{P}_x(S_0 < \infty) = 0$. Với điểm xuất phát bất kỳ, $B_{1/n} \ne 0$ hầu chắc chắn, nên quỹ đạo sau $\frac1n$ hầu chắc chắn không thăm $0$. Lấy hợp theo $n$. Với $d \ge 3$, xét hai tọa độ đầu tiên.
 4. Trong phần 1, cho $R \to \infty$. Ta được $\mathbb{P}_x(S_r < \infty) = (r/\lvert x \rvert)^{d-2}$ với $\lvert x \rvert > r$. Với $R > \max(r, \lvert x \rvert)$, thời điểm $S_R$ hữu hạn, và theo tính Markov mạnh, quỹ đạo sau $S_R$ thăm $\{\lvert y \rvert \le r\}$ với xác suất $(r/R)^{d-2}$. Vậy xác suất để $B$ ở trong hình cầu này tại những thời điểm lớn tùy ý không vượt quá $(r/R)^{d-2}$ với mọi $R$ như thế, do đó nó bằng $0$. Lấy $r = 1, 2, \ldots$.

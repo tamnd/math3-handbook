@@ -1,14 +1,14 @@
 ---
 title: "Luật logarit lặp"
 source: content/P4-stochastic-processes/13-donsker/07-dnsk-lil.md
-source_hash: "50006ea5"
+source_hash: "7e1fa6d7"
 translator: agent
 reviewed_by: ""
 ---
 
 Nếu ta theo dõi một bước ngẫu nhiên mãi mãi, nó đi xa $0$ đến đâu? Định lý giới hạn trung tâm nói rằng $S_n / \sqrt n$ có cỡ $\sigma$ tại một $n$ lớn cố định. Nhưng xét trên mọi $n$, hầu chắc chắn tỉ số này không bị chặn, vì ngày càng có nhiều cơ hội gần như độc lập để nó lớn. Đặt
 $$ \psi(t) = \sqrt{2 t \log \log t} , \qquad t > e . $$ {#eq:dnsk-psi}
-Theo @thm:bpth-lil, đây là cỡ đúng cho một chuyển động Brown. Phép nhúng chuyển kết quả này sang các bước ngẫu nhiên. Đó là khẳng định P3, @prop:slaw-lil, đã được phát biểu ở đó mà không có chứng minh.
+Theo @thm:bpth-lil, đây là cỡ đúng cho một chuyển động Brown. Phép nhúng chuyển kết quả này sang các bước ngẫu nhiên. Đó là khẳng định @prop:slaw-lil, đã được phát biểu ở đó mà không có chứng minh.
 
 ::: theorem thm:dnsk-hartman-wintner (Luật logarit lặp, Hartman và Wintner)
 Cho $\xi_1, \xi_2, \ldots$ là các biến độc lập cùng phân phối với trung bình $0$ và phương sai $\sigma^2 \in (0, \infty)$, và đặt $S_n = \xi_1 + \cdots + \xi_n$. Khi đó hầu chắc chắn
@@ -22,7 +22,7 @@ Cho $\sigma = 1$. Giới hạn trên và giới hạn dưới là các hàm Bore
 $$ \limsup_{t \to \infty} \ \sup_{t/q \le s \le tq} \frac{\lvert B_s - B_t \rvert}{\psi(t)} \le 8 \sqrt\varepsilon . $$ {#eq:dnsk-short-moves}
 Nếu $q^j \le t \le q^{j+1}$, thì tất cả các $s$ này đều nằm trong $I_j = [q^{j-1}, q^{j+2}]$. Khoảng này có độ dài $\ell = q^{j-1} (q^3 - 1) \le 7 \varepsilon q^{j-1}$. Ta dùng @cor:ctm-maximum cho $B$ và $-B$, cùng với $\mathbb{P}(Z \ge x) \le \frac12 e^{-x^2/2}$ khi $x \ge 0$ và $Z \sim N(0, 1)$. Điều này cho
 $$ \mathbb{P}\big(\max_{u \in I_j} \lvert B_u - B_{q^{j-1}} \rvert \ge \lambda\big) \le 4 \, \mathbb{P}(B_\ell \ge \lambda) \le 2 e^{-\lambda^2 / (2 \ell)} . $$
-Với $\lambda = 2 \sqrt{\ell \log j}$, cận này là $2 j^{-2}$. Theo bổ đề Borel-Cantelli (P1, @thm:borel-cantelli-first), hầu chắc chắn cực đại nhỏ hơn $\lambda$ với mọi $j$ đủ lớn. Khi đó $\lvert B_s - B_t \rvert \le 2 \lambda \le 4 \sqrt{7 \varepsilon q^{j-1} \log j}$ với các $s$ và $t$ này. Mặt khác, $\psi(t)^2 \ge 2 q^j \log \log q^j$, và $\log \log q^j = \log j + \log \log q$. Vậy giới hạn trên của tỉ số không vượt quá $4 \sqrt{7 \varepsilon / (2q)} \le \sqrt{56 \varepsilon} \le 8 \sqrt\varepsilon$.
+Với $\lambda = 2 \sqrt{\ell \log j}$, cận này là $2 j^{-2}$. Theo bổ đề Borel-Cantelli (@thm:borel-cantelli-first), hầu chắc chắn cực đại nhỏ hơn $\lambda$ với mọi $j$ đủ lớn. Khi đó $\lvert B_s - B_t \rvert \le 2 \lambda \le 4 \sqrt{7 \varepsilon q^{j-1} \log j}$ với các $s$ và $t$ này. Mặt khác, $\psi(t)^2 \ge 2 q^j \log \log q^j$, và $\log \log q^j = \log j + \log \log q$. Vậy giới hạn trên của tỉ số không vượt quá $4 \sqrt{7 \varepsilon / (2q)} \le \sqrt{56 \varepsilon} \le 8 \sqrt\varepsilon$.
 
 *Bước ngẫu nhiên và quỹ đạo có cùng cỡ.* Theo luật mạnh, $\frac{\tau_n}{n} \to 1$ hầu chắc chắn. Vậy với mỗi $\varepsilon$ và mọi $n$ đủ lớn, ta có $n/q \le \tau_n \le nq$. Theo @eq:dnsk-short-moves, giới hạn trên của $\lvert B_{\tau_n} - B_n \rvert / \psi(n)$ không vượt quá $8 \sqrt\varepsilon$. Cho $\varepsilon$ chạy qua $1, \frac12, \frac13, \ldots$. Khi đó hầu chắc chắn
 $$ \frac{S_n - B_n}{\psi(n)} \to 0 . $$ {#eq:dnsk-strong-approximation}
