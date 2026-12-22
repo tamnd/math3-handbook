@@ -20,7 +20,7 @@ lie in $L(10 \infty)$, which has dimension $9$ by @prop:divl-hyperelliptic-basis
 The curve $x^3 y + y^3 z + z^3 x = 0$ in $\mathbb{P}^2$ is smooth (@prop:rsurf-fermat-klein-smooth) and connected of genus $3$ (@prop:brc-plane-curve-genus). Here the surface is given as a projective curve from the start. With $z = 1$ the equation $y^3 + x^3 y + x = 0$ has degree $3$ in $y$, so the function $x$ has degree $3$.
 :::
 
-In all three cases we began with functions or an equation. An abstract compact Riemann surface $X$ has only its charts. This chapter proves that it is still a curve in some $\mathbb{P}^n$, the set of the common zeros of polynomials. The proof has two parts. Section 8.3 embeds $X$ by the functions in $L(D)$ for a divisor $D$ of large degree. Section 8.4 finds enough polynomials that vanish on the image. The tool for the second part is the algebra of Section 8.2: any two meromorphic functions on $X$ satisfy a polynomial equation. The same algebra shows in Section 8.5 that the field of the meromorphic functions determines $X$.
+In all three cases we began with functions or an equation. An abstract compact Riemann surface $X$ has only its charts. This chapter proves that it is still a curve in some $\mathbb{P}^n$, the set of the common zeros of polynomials. The first tool is the algebra of Section 8.2: any two meromorphic functions on $X$ satisfy a polynomial equation.
 
 ::: check chk:acrv-examples
 1. In @eq:acrv-seven, find the pole order of each function, and check that the orders $0, 2, 3, 4, 5, 6$ all occur.

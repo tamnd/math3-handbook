@@ -5188,6 +5188,8 @@ symbols:
     local:
       - scope: T4/10-complex-multiplication
         meaning: an order in an imaginary quadratic field
+      - scope: G6/08-algebraic-curves
+        meaning: the ring of the germs at the points over q of convergent power series in the affine coordinates, inside the ring \tilde{\mathcal{O}} of all holomorphic germs there
   - latex: '\mathcal{I}'
     meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
     concept: icosahedral-group

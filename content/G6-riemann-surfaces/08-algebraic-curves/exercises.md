@@ -39,7 +39,7 @@ Let $X$ have genus $g$.
 
 ::: exercise exr:acrv-not-plane {level=2}
 1. For which $g \leq 10$ is there a smooth projective plane curve of genus $g$?
-2. Let $d \geq 4$. Show that a smooth projective plane curve of degree $d$ is not hyperelliptic. In particular no surface of genus $2$ is a smooth projective plane curve.
+2. Let $d \geq 4$. Show that a smooth projective plane curve of degree $d$ is not hyperelliptic.
 :::
 
 ::: exercise exr:acrv-cusp {level=2}

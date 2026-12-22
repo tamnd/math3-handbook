@@ -120,7 +120,7 @@ For example, the cubic $y^2 = x^3 + x^2$ of @fig:acrv-projection has one node, a
 
 For every irreducible plane curve $C$ of degree $d$ the numbers $\delta_q$ are finite, and
 $$ g = \frac{(d - 1)(d - 2)}{2} - \sum_{q} \delta_q , $$ {#eq:acrv-delta-genus}
-where the sum is over the singular points. We state this general formula without proof; Kirwan calls it Noether's formula [@kirwan1992]. @alg:acrv-genus uses it. In the next example $\delta$ is computed and the genus is known, so the formula can be tested.
+where the sum is over the singular points. We state this general formula without proof; it is often called Noether's formula [@kirwan1992]. @alg:acrv-genus uses it. In the next example $\delta$ is computed and the genus is known, so the formula can be tested.
 
 ::: proposition prop:acrv-hyperelliptic-closure (The closure of a surface of genus 2)
 The projective closure $C$: $y^2 z^3 = x^5 - z^5$ of the curve $y^2 = x^5 - 1$ has one singular point, $q = (0 : 1 : 0)$. There is one point of $X$ over it, and $\delta_q = 4$.

@@ -65,7 +65,7 @@ title: Solutions
 :::
 
 ::: solution exr:acrv-genus-table
-The outputs are $6 - 4 = 2$, $3 - 2 = 1$, $10$, $1 - 1 = 0$, and an error, since $3 - 4 < 0$. By @eq:acrv-delta-genus no irreducible quartic has points with $\delta = 3$ and $\delta = 1$. A quartic with such points is reducible.
+The outputs are $6 - 4 = 2$, $3 - 2 = 1$, $10$, $1 - 1 = 0$, and an error, since $3 - 4 < 0$. By @eq:acrv-delta-genus no irreducible quartic has points with $\delta = 3$ and $\delta = 1$.
 :::
 
 ::: solution exr:acrv-two-functions
@@ -79,7 +79,7 @@ The function $f^i w^j$ lies in $L((i + j) D)$, and $i + j \leq 4d - 2$. So all $
 
 ::: solution exr:acrv-not-plane
 1. For $g = 0, 1, 3, 6, 10$, with $d = 1$ or $2$, and $3, 4, 5, 6$. The curves $x^d + y^d + z^d = 0$ are smooth, and $(d - 1)(d - 2)/2$ increases for $d \geq 2$.
-2. The genus is at least $3$. By @prop:rroc-plane-differentials, in homogeneous coordinates $\varphi_K$ is given by all monomials of degree $e = d - 3 \geq 1$. So all quotients $M L_0^{e - 1}/L_0^e = M/L_0$ of linear forms $M, L_0$ are quotients of holomorphic differentials. These quotients separate the points of $\mathbb{P}^2$, and near a point some of them are affine coordinates. So $\varphi_K$ is an embedding, and the curve is not hyperelliptic by @thm:acrv-canonical. Every surface of genus $2$ is hyperelliptic. For $d \leq 3$ the genus is at most $1$.
+2. The genus is at least $3$. By @prop:rroc-plane-differentials, in homogeneous coordinates $\varphi_K$ is given by all monomials of degree $e = d - 3 \geq 1$. So all quotients $M L_0^{e - 1}/L_0^e = M/L_0$ of linear forms $M, L_0$ are quotients of holomorphic differentials. These quotients separate the points of $\mathbb{P}^2$, and near a point some of them are affine coordinates. So $\varphi_K$ is an embedding, and the curve is not hyperelliptic by @thm:acrv-canonical.
 :::
 
 ::: solution exr:acrv-cusp
