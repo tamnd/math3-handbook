@@ -6,7 +6,7 @@ You live in a space of three dimensions with no edge and no missing points, and 
 
 You make one kind of measurement. From a point you send a thin cone of light, and you measure the area of its cross-section at a small distance $t$. In ordinary space this area is a constant times $t^2$. Here it is always smaller, at each point and in each direction. It is the ordinary area times a factor $1 - ct^2 + \cdots$, where $c$ depends on the point and the direction. In all your measurements $c$ is at least $1/3$.
 
-There is a space with $c = 1/3$ everywhere, the sphere $S^3$ of radius 1 in $\mathbb{R}^4$. The factor there is $(\sin t/t)^2$, which is 0.9967 at $t = 0.1$. Your space can be very different from a sphere, and you have measured only near each point. Can it go on forever?
+There is a space with $c = 1/3$ everywhere, the sphere $S^3$ of radius 1 in $\mathbb{R}^4$. The factor there is $(\sin t/t)^2$, which is 0.9967 at $t = 0.1$. Your space can be quite different from a sphere, and you have measured only near each point. Can it go on forever?
 
 It cannot. No two points of the space have a distance greater than $\pi$. The space is compact. And there is a number $N$ such that each closed path, run through $N$ times, can be drawn together to a point. This is the Bonnet-Myers theorem, the milestone of this book. The sphere $S^3$ shows that $\pi$ is the best number. The theorem also needs one bound $c \ge 1/3$ for all points. There are complete spaces that go on forever and still have $c > 0$ everywhere, with $c$ close to 0 far away. @fig:g8-chapter-graph shows the twelve chapters of the book in four parts and how they depend on each other.
 
@@ -82,7 +82,7 @@ Third, for which space is the statement sharp? There you see each inequality of 
 A few spaces come back in many chapters. Test each new theorem on them.
 
 - The sphere $S^n$, the flat torus $T^n$ and hyperbolic space $\mathbb{H}^n$, with the curvatures 1, 0 and $-1$.
-- The product $S^1 \times S^2$. Its Ricci curvature is at least 0 and its fundamental group is infinite, so it is just outside the milestone.
+- The product $S^1 \times S^2$. Its Ricci curvature is at least 0 and its fundamental group is infinite, so it lies at the border of the milestone.
 - The paraboloid $z = x^2 + y^2$, which is complete with positive curvature and not compact.
 - The complex projective space $\mathbb{C}P^n$ with $n \ge 2$, whose sectional curvatures fill the interval from 1 to 4.
 - The group $SU(2)$ and the space of positive definite matrices, where geometry becomes algebra.
@@ -119,4 +119,4 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - The path to N21 Optimal Transport: Chapters 1 to 7. For N34 Minimal Surfaces and Min-Max Theory and for G44 Minimal Surfaces and Scalar Curvature, read Chapter 12 too.
 - The path to G30 Lattices and Rigidity and G31 Hyperbolic 3-Manifolds: Chapters 1 to 8, 10 and 11.
 - The path to C15 General Relativity: Chapters 1 to 5, and Sections 6.1 to 6.3 and 7.1 to 7.3.
-- A course of one semester: Sections 1.1 to 1.8, 2.1 to 2.5, 2.7, 2.8 and 3.1 to 3.7 for the tools. Then Sections 4.1 to 4.6, 4.8, 5.1 to 5.7, 6.1 to 6.4, 6.6 and 6.7, and last Sections 7.1 to 7.3, 7.6 to 7.8 and 8.1 to 8.3.
+- A course of one semester: Sections 1.1 to 1.8, 2.1 to 2.5, 2.7, 2.8 and 3.1 to 3.7 for the tools. Then come Sections 4.1 to 4.6, 4.8, 5.1 to 5.7, 6.1 to 6.4, 6.6 and 6.7. Last come Sections 7.1 to 7.3, 7.6 to 7.8 and 8.1 to 8.3.

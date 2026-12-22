@@ -48,7 +48,7 @@ A surface with mean curvature 0 is to area what a geodesic is to length, and its
 
 Five books cover much of the ground of this one, each with its own order and taste.
 
-- M. P. do Carmo, *Riemannian Geometry*, is short and clear, with the same main theorems and very good exercises. Its curvature tensor has the other sign.
+- M. P. do Carmo, *Riemannian Geometry*, is short and clear, with the same main theorems and good exercises. Its curvature tensor has the other sign.
 - J. M. Lee, *Introduction to Riemannian Manifolds*, explains connections with great care, and it follows the same author's book on smooth manifolds.
 - P. Petersen, *Riemannian Geometry*, uses distance functions and the radial curvature equation where we use Jacobi fields. It has much more on Ricci curvature and on Bochner's method.
 - J. Cheeger and D. G. Ebin, *Comparison Theorems in Riemannian Geometry*, is the classical book on our Chapters 7 to 9.
