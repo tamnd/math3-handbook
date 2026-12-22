@@ -59,8 +59,8 @@ So the bound depends only on the degree, and not on the coefficients.
 :::
 
 ::: exercise exr:hbm-commutator-converse {level=3}
-Prove @prop:hbm-commutator-converse. Let $I$ be an interval with the center $0$ and the length $\ell$, and let $Cf = b \, Hf - H(bf)$. Show first with @eq:hbm-commutator-x that for almost every $x \in I$
-$$ \frac{\ell}{\pi} \, (b(x) - b_I) = x \cdot C(1_I)(x) - C(y 1_I)(x) . $$ {#eq:hbm-converse}
+Prove @prop:hbm-commutator-converse. Let $I$ be an interval with the center $0$ and the length $\ell$, and let $Sf = b \, Hf - H(bf)$. Show first with @eq:hbm-commutator-x that for almost every $x \in I$
+$$ \frac{\ell}{\pi} \, (b(x) - b_I) = x \cdot S(1_I)(x) - S(y 1_I)(x) . $$ {#eq:hbm-converse}
 :::
 
 ::: exercise exr:hbm-maximal {level=3}

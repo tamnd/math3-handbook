@@ -51,8 +51,6 @@ The subtraction is the only place that needs $I_{2N} < \infty$. For $f = 1$ all 
 
 ## Interpolation between $L^2$ and BMO
 
-A bound from $L^\infty$ to BMO is as good for interpolation as a bound on $L^\infty$.
-
 ::: theorem thm:hbm-interpolation (Interpolation with BMO) {lean="none: new; Mathlib has no BMO"}
 Let $T$ be a linear operator on $L^2(\mathbb{R}^n)$ and let $A_2$, $A_\infty > 0$ with
 $$ \lVert Tf \rVert_2 \le A_2 \lVert f \rVert_2 \quad (f \in L^2) , \qquad \lVert Tf \rVert_{\mathrm{BMO}} \le A_\infty \lVert f \rVert_\infty \quad (f \in L^2 \cap L^\infty) . $$
@@ -64,7 +62,7 @@ So $T$ has exactly one continuous extension from $L^2 \cap L^p$ to $L^p(\mathbb{
 The map $f \mapsto (Tf)^\#$ is not linear, but sublinear. We repeat the proof of Marcinkiewicz's theorem for it, because $T$ is not defined on all of $L^\infty$.
 
 ::: proof
-Let $f \in L^2 \cap L^p$ and $\alpha > 0$. Let $\lambda = \frac{\alpha}{2 A_\infty}$, let $g = f$ where $|f| > \lambda$ and $g = 0$ elsewhere, and let $h = f - g$. Both are in $L^2$, and $|h| \le \lambda$. So $(Th)^\# \le \lVert Th \rVert_{\mathrm{BMO}} \le A_\infty \lambda = \frac\alpha2$. As $(Tf)^\# \le (Tg)^\# + (Th)^\#$, @eq:hbm-sharp-upper for $p = 2$ gives
+Let $f \in L^2 \cap L^p$ and $\alpha > 0$. Let $\beta = \frac{\alpha}{2 A_\infty}$, let $g = f$ where $|f| > \beta$ and $g = 0$ elsewhere, and let $h = f - g$. Both are in $L^2$, and $|h| \le \beta$. So $(Th)^\# \le \lVert Th \rVert_{\mathrm{BMO}} \le A_\infty \beta = \frac\alpha2$. As $(Tf)^\# \le (Tg)^\# + (Th)^\#$, @eq:hbm-sharp-upper for $p = 2$ gives
 $$ |\{ (Tf)^\# > \alpha \}| \le |\{ (Tg)^\# > \tfrac\alpha2 \}| \le \frac{4}{\alpha^2} \, C_{n,2}^2 A_2^2 \int_{\{ 2 A_\infty |f| > \alpha \}} |f|^2 \, dx . $$
 We multiply by $p \alpha^{p-1}$, integrate and use Tonelli's theorem. As $p > 2$,
 $$ \lVert (Tf)^\# \rVert_p^p \le 4p \, C_{n,2}^2 A_2^2 \int |f|^2 \int_0^{2 A_\infty |f|} \alpha^{p-3} \, d\alpha \, dx = \frac{4p}{p - 2} \, C_{n,2}^2 A_2^2 (2 A_\infty)^{p-2} \lVert f \rVert_p^p . $$

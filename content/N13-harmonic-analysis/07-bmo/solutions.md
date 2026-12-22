@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:hbm-sharp
-1. The cubes that contain $rx$ are the cubes $rQ$ with $x \in Q$, and the mean oscillation of $f$ over $rQ$ is that over $Q$. So $f^\#$ has one value on $\{x \ne 0\}$. As $\lVert f^\# \rVert_\infty = \lVert f \rVert_{\mathrm{BMO}}$, this value is $\lVert f \rVert_{\mathrm{BMO}}$. The function $f$ is in no $L^{p_0}(\mathbb{R})$, and the right side of @eq:hbm-fefferman-stein is infinite.
+1. For $r \ne 0$ let $Q_r = \{ry : y \in Q\}$. The cubes that contain $rx$ are the cubes $Q_r$ with $x \in Q$, and the mean oscillation of $f$ over $Q_r$ is that over $Q$. So $f^\#$ has one value on $\{x \ne 0\}$. As $\lVert f^\# \rVert_\infty = \lVert f \rVert_{\mathrm{BMO}}$, this value is $\lVert f \rVert_{\mathrm{BMO}}$. The function $f$ is in no $L^{p_0}(\mathbb{R})$, and the right side of @eq:hbm-fefferman-stein is infinite.
 2. In $|f_{Q_j'}| \le \alpha$. The mean of $|f|$ over $Q_j$ itself is above $\alpha$, and it can be almost $2^n \alpha$. Then a mean above $2 \alpha$ over $R$ gives no lower bound for the mean of $|f - f_{Q_j}|$.
 3. By @eq:hbm-bounded the hypotheses hold with $A_2 = A_\infty = 1$. The bound is $\lVert f \rVert_p \le C \lVert f \rVert_p$, which says nothing new.
 :::
@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:hbm-paraproduct
 1. $\int \psi \, dx = 0$, that is, $\hat\psi(0) = 0$.
 2. The frequencies of $\Delta_j b \cdot \Delta_{j+i} f$ fill a ball around $0$, as on the right of @fig:hbm-paraproduct. A point $\xi$ lies in infinitely many of these balls, so there is no factor like $5$.
-3. Both are. As $\operatorname{sgn} \in \mathrm{BMO}$, @thm:hbm-paraproduct gives the first. As $\operatorname{sgn}$ is bounded, the remark after @prop:hbm-product gives the second.
+3. Both are. As $\operatorname{sgn} \in \mathrm{BMO}$, @thm:hbm-paraproduct gives the first. As $\operatorname{sgn}$ is bounded, $\Pi_f b$ is defined, and the bound after @prop:hbm-product gives the second.
 :::
 
 ::: answer chk:hbm-commutator
@@ -65,7 +65,7 @@ We have $f_Q = \theta$. On the share $\theta$ of $Q$ the distance from the mean 
 :::
 
 ::: solution exr:hbm-dilation
-The substitution $y = rx$ gives $g_Q = f_{rQ}$, and the mean of $|g - g_Q|$ over $Q$ is the mean of $|f - f_{rQ}|$ over $rQ$. If $Q$ runs through all cubes, so does $rQ$. In $L^p$ we have $\lVert g \rVert_p = r^{-n/p} \lVert f \rVert_p$. So BMO behaves like $L^\infty$ under a change of scale.
+Let $Q_r = \{ry : y \in Q\}$. The substitution $y = rx$ gives $g_Q = f_{Q_r}$, and the mean of $|g - g_Q|$ over $Q$ is the mean of $|f - f_{Q_r}|$ over $Q_r$. If $Q$ runs through all cubes, so does $Q_r$. In $L^p$ we have $\lVert g \rVert_p = r^{-n/p} \lVert f \rVert_p$. So BMO behaves like $L^\infty$ under a change of scale.
 :::
 
 ::: solution exr:hbm-linear
@@ -111,9 +111,9 @@ For $f = |x|^a$ with $a > 0$ and $s = 3$ the integral is infinite. So $f \notin 
 :::
 
 ::: solution exr:hbm-polynomial
-Write $P(x) = c \prod_{i=1}^d (x - z_i)$ with complex zeros. Then $\log |P| = \log |c| + \sum_i \log |x - z_i|$, so it is enough to bound the seminorm of $\log |x - z|$ for $z = \alpha + i \beta$. A translation makes $\alpha = 0$. For $\beta = 0$ the function is $\log |x|$. For $\beta \ne 0$ the dilation $x \mapsto \beta x$ gives $\log |\beta| + \log |x - i|$ or $\log |\beta| + \log |x + i|$. So we may take $z = i$ and
+Write $P(x) = c \prod_{i=1}^d (x - z_i)$ with complex zeros. Then $\log |P| = \log |c| + \sum_i \log |x - z_i|$, so it is enough to bound the seminorm of $\log |x - z|$ for $z = \alpha + i \beta$. A translation makes $\alpha = 0$. For $\beta = 0$ the function is $\log |x|$. For $\beta \ne 0$ the dilation $x \mapsto \beta x$ gives $\log |\beta| + \log |x - i|$. So we may take $z = i$ and
 $$ \log |x - i| = \tfrac12 \log (1 + x^2) = \max(\log |x|, 0) + g(x) , \qquad 0 \le g(x) \le \tfrac12 \log 2 . $$
-For $|x| \le 1$ this is $1 + x^2 \le 2$, and for $|x| > 1$ it is $g = \frac12 \log (1 + x^{-2})$. By @eq:hbm-lipschitz with $\varphi(s) = \max(\operatorname{Re} s, 0)$ the first term has a seminorm of at most $2 \lVert \log |x| \, \rVert_{\mathrm{BMO}}$. By @exr:hbm-bounded that of $g$ is at most $\frac14 \log 2$. Add the $d$ bounds.
+For $|x| \le 1$ we have $g = \frac12 \log (1 + x^2)$, and for $|x| > 1$ we have $g = \frac12 \log (1 + x^{-2})$. By @eq:hbm-lipschitz with $\varphi(s) = \max(\operatorname{Re} s, 0)$ the first term has a seminorm of at most $2 \lVert \log |x| \, \rVert_{\mathrm{BMO}}$. By @exr:hbm-bounded that of $g$ is at most $\frac14 \log 2$. Add the $d$ bounds.
 :::
 
 ::: solution exr:hbm-distance
@@ -134,41 +134,41 @@ Now use @eq:hbm-any-constant. So $f$ is in BMO if the seminorms for the $2^n$ gr
 
 ::: solution exr:hbm-commutator-converse
 Let $h \in L^1(\mathbb{R})$ be $0$ outside a bounded set. By part 2 of @cor:hht-pointwise for $h$ and for $yh$ we get, as in @eq:hbm-commutator-x, $x \, Hh(x) - H(yh)(x) = \frac1\pi \int h \, dy$ for almost every $x$. We use this for $h = 1_I$ and for $h = b 1_I$. For almost every $x \in I$
-$$ x \, C(1_I) - C(y 1_I) = b(x) \big( x \, H1_I - H(y 1_I) \big) - \big( x \, H(b 1_I) - H(y b 1_I) \big) = \frac1\pi \Big( b(x) \, \ell - \int_I b \, dy \Big) . $$
+$$ x \, S(1_I) - S(y 1_I) = b(x) \big( x \, H1_I - H(y 1_I) \big) - \big( x \, H(b 1_I) - H(y b 1_I) \big) = \frac1\pi \Big( b(x) \, \ell - \int_I b \, dy \Big) . $$
 This is @eq:hbm-converse.
 
-On $I$ we integrate the absolute values. By the Cauchy-Schwarz inequality and the bound of $C$
-$$ \frac\ell\pi \int_I |b - b_I| \, dx \le \lVert x 1_I \rVert_2 \, \lVert C(1_I) \rVert_2 + \ell^{1/2} \lVert C(y 1_I) \rVert_2 \le 2 M \ell^{1/2} \Big( \frac{\ell^3}{12} \Big)^{1/2} = \frac{M \ell^2}{\sqrt3} . $$
-So the mean oscillation over $I$ is at most $\frac{\pi}{\sqrt3} M$. For an interval with another center we translate $b$. The operator $H$ commutes with translations, so the translated function satisfies the hypothesis with the same $M$.
+On $I$ we integrate the absolute values. By the Cauchy-Schwarz inequality and the bound of $S$
+$$ \frac\ell\pi \int_I |b - b_I| \, dx \le \lVert x 1_I \rVert_2 \, \lVert S(1_I) \rVert_2 + \ell^{1/2} \lVert S(y 1_I) \rVert_2 \le 2 B_0 \ell^{1/2} \Big( \frac{\ell^3}{12} \Big)^{1/2} = \frac{B_0 \ell^2}{\sqrt3} . $$
+So the mean oscillation over $I$ is at most $\frac{\pi}{\sqrt3} B_0$. For an interval with another center we translate $b$. The operator $H$ commutes with translations, so the translated function satisfies the hypothesis with the same $B_0$.
 :::
 
 ::: solution exr:hbm-maximal
-As $Mf = M|f|$ and $\lVert \, |f| \, \rVert_{\mathrm{BMO}} \le 2 \lVert f \rVert_{\mathrm{BMO}}$, we may assume $f \ge 0$. Let $N = \lVert f \rVert_{\mathrm{BMO}}$. If $B \subseteq B'$ are balls, then $|f_B - f_{B'}| \le C \frac{|B'|}{|B|} N$ by part 2 of @prop:hbm-equivalent.
+As $Mf = M|f|$ and $\lVert \, |f| \, \rVert_{\mathrm{BMO}} \le 2 \lVert f \rVert_{\mathrm{BMO}}$, we may assume $f \ge 0$. If $B \subseteq B'$ are balls or cubes, then $|f_B - f_{B'}| \le C \frac{|B'|}{|B|} \lVert f \rVert_{\mathrm{BMO}}$ by part 2 of @prop:hbm-equivalent.
 
-*Finite values.* Let $r \ge 1$ and $x \in \mathbb{R}^n$. As $B_r(x) \subseteq B_{r + |x - x_0|}(x_0)$, the mean of $f$ over $B_r(x)$ is at most $(1 + |x - x_0|)^n Mf(x_0)$. For $r < 1$ the mean is at most $M(f 1_{B_1(x)})(x) < \infty$ for almost every $x$, by the weak bound @thm:ldiff-maximal-inequality. So $Mf < \infty$ almost everywhere.
+*Finite values.* Let $r \ge 1$ and $x \in \mathbb{R}^n$. As $B_r(x) \subseteq B_{r + |x - x_0|}(x_0)$, the mean of $f$ over $B_r(x)$ is at most $(1 + |x - x_0|)^n Mf(x_0)$. Now let $R > 0$ and $|x| < R$. For $r < 1$ the mean is at most $M(f 1_{B_{R+1}(0)})(x)$, and this is finite for almost every such $x$ by the weak bound @thm:ldiff-maximal-inequality. So $Mf < \infty$ almost everywhere.
 
 Now let $Q$ be a cube, $\ell = \ell(Q)$ and $c = \inf_Q Mf < \infty$. Let $M_1 f$ be the supremum over the radii $r \le \ell$, and $M_2 f$ over $r > \ell$. So $Mf = \max(M_1 f, M_2 f)$.
 
-*Large balls.* Let $x, x' \in Q$ and $r > \ell$. Then $B_r(x) \subseteq B_{r + \sqrt n \ell}(x')$, and the quotient of the measures is at most $(1 + \sqrt n)^n$. So the mean over $B_r(x)$ is at most $Mf(x') + CN$. Hence $M_2 f(x) \le c + CN$.
+*Large balls.* Let $x, x' \in Q$ and $r > \ell$. Then $B_r(x) \subseteq B_{r + \sqrt n \ell}(x')$, and the quotient of the measures is at most $(1 + \sqrt n)^n$. So the mean over $B_r(x)$ is at most $Mf(x') + C \lVert f \rVert_{\mathrm{BMO}}$. Hence $M_2 f(x) \le c + C \lVert f \rVert_{\mathrm{BMO}}$.
 
-*Small balls.* Let $g = (f - f_{3Q}) 1_{3Q}$. For $r \le \ell$ and $x \in Q$ we have $B_r(x) \subseteq 3Q$, so $M_1 f(x) \le f_{3Q} + Mg(x)$. The cube $3Q$ lies in $B_{2 \sqrt n \ell}(x')$ for each $x' \in Q$. So $f_{3Q} \le Mf(x') + CN$, and $f_{3Q} \le c + CN$.
+*Small balls.* Let $g = (f - f_{3Q}) 1_{3Q}$. For $r \le \ell$ and $x \in Q$ we have $B_r(x) \subseteq 3Q$, so $M_1 f(x) \le f_{3Q} + Mg(x)$. The cube $3Q$ lies in $B_{2 \sqrt n \ell}(x')$ for each $x' \in Q$. So $f_{3Q} \le Mf(x') + C \lVert f \rVert_{\mathrm{BMO}}$, and $f_{3Q} \le c + C \lVert f \rVert_{\mathrm{BMO}}$.
 
-Together $c \le Mf \le c + CN + Mg$ on $Q$. By @prop:ldiff-maximal-lp and @cor:hbm-lp-norms with $p = 2$
-$$ \frac{1}{|Q|} \int_Q |Mf - c| \, dx \le CN + |Q|^{-1/2} \lVert Mg \rVert_2 \le CN + C' |Q|^{-1/2} \lVert g \rVert_2 \le C'' N . $$
+Together $c \le Mf \le c + C \lVert f \rVert_{\mathrm{BMO}} + Mg$ on $Q$. By @prop:ldiff-maximal-lp and @cor:hbm-lp-norms with $p = 2$
+$$ \frac{1}{|Q|} \int_Q |Mf - c| \, dx \le C \lVert f \rVert_{\mathrm{BMO}} + C' |Q|^{-1/2} \lVert g \rVert_2 \le C'' \lVert f \rVert_{\mathrm{BMO}} . $$
 So $Mf$ is locally integrable, and @eq:hbm-any-constant gives the claim.
 :::
 
 ::: solution exr:hbm-compact-converse
-Let $C$ be the extension of $[b, H]$ to $L^2(\mathbb{R})$, let $z_k$ be the center of $I_k$ and
+Let $S$ be the extension of $[b, H]$ to $L^2(\mathbb{R})$, let $z_k$ be the center of $I_k$ and
 $$ f_k = |I_k|^{-1/2} 1_{I_k} , \qquad g_k(y) = \frac{y - z_k}{|I_k|} \, f_k(y) . $$
 Then $\lVert f_k \rVert_2 = 1$ and $\lVert g_k \rVert_2 = \frac{1}{\sqrt{12}}$. After a translation @eq:hbm-converse holds for $I_k$ with $x - z_k$ and $y - z_k$ in place of $x$ and $y$. We divide it by $|I_k|$. So on $I_k$
-$$ |b - b_{I_k}| \le \pi |I_k|^{1/2} \big( \tfrac12 |C f_k| + |C g_k| \big) . $$
+$$ |b - b_{I_k}| \le \pi |I_k|^{1/2} \big( \tfrac12 |S f_k| + |S g_k| \big) . $$
 The Cauchy-Schwarz inequality gives for the mean oscillation
-$$ \frac{1}{|I_k|} \int_{I_k} |b - b_{I_k}| \, dx \le \pi \big( \tfrac12 \lVert C f_k \rVert_2 + \lVert C g_k \rVert_2 \big) . $$
+$$ \frac{1}{|I_k|} \int_{I_k} |b - b_{I_k}| \, dx \le \pi \big( \tfrac12 \lVert S f_k \rVert_2 + \lVert S g_k \rVert_2 \big) . $$
 
-We show that $f_k$ and $g_k$ tend to $0$ weakly. Let $\varphi \in L^2(\mathbb{R})$. If $|I_k| \to 0$, or if the intervals of bounded length move to infinity, then $|\langle f_k, \varphi \rangle| \le \lVert \varphi 1_{I_k} \rVert_2 \to 0$ by dominated convergence. In the first case take a subsequence with $\sum |I_k| < \infty$. Then $\varphi 1_{I_k} \to 0$ almost everywhere. If $|I_k| \to \infty$, then $|\langle f_k, \varphi \rangle| \le |I_k|^{-1/2} \lVert \varphi \rVert_1 \to 0$ for $\varphi \in L^1 \cap L^2$. Such functions are dense in $L^2$ and $\lVert f_k \rVert_2 = 1$, so the limit is $0$ for all $\varphi$. As $|g_k| \le f_k$, the same proof works for $g_k$.
+We show that $f_k$ and $g_k$ tend to $0$ weakly. Let $\varphi \in L^2(\mathbb{R})$. If $|I_k| \to 0$, or if the intervals of bounded length move to infinity, then $|\langle f_k, \varphi \rangle| \le \lVert \varphi 1_{I_k} \rVert_2 \to 0$. In the first case this is the absolute continuity of the integral of $|\varphi|^2$. In the second it holds because the part of this integral outside $(-R, R)$ tends to $0$ for $R \to \infty$. If $|I_k| \to \infty$, then $|\langle f_k, \varphi \rangle| \le |I_k|^{-1/2} \lVert \varphi \rVert_1 \to 0$ for $\varphi \in L^1 \cap L^2$. Such functions are dense in $L^2$ and $\lVert f_k \rVert_2 = 1$, so the limit is $0$ for all $\varphi$. As $|g_k| \le f_k$, the same proof works for $g_k$.
 
-A compact operator maps weakly convergent sequences to convergent ones (@prop:fred-weak-to-norm). So $\lVert C f_k \rVert_2 \to 0$ and $\lVert C g_k \rVert_2 \to 0$, and the last bound for the mean oscillation gives the claim. In the first case each subsequence has a further subsequence with the limit $0$, so the whole sequence has it.
+A compact operator maps weakly convergent sequences to convergent ones (@prop:fred-weak-to-norm). So $\lVert S f_k \rVert_2 \to 0$ and $\lVert S g_k \rVert_2 \to 0$, and the last bound for the mean oscillation gives the claim.
 :::
 
 ::: solution exr:hbm-small-cubes
@@ -186,13 +186,13 @@ The mean of $|f - f_{3P_i}|$ over $P_i$ is at most $3^n \eta(3 \varepsilon)$. So
 :::
 
 ::: solution exr:hbm-compute-levels
-For one choice of the random values (see `TestHilbertLevels`) the program finds the dyadic seminorm $0.838$ and
+For one choice of the random values (see `TestHilbertLevels`) the program finds the dyadic seminorm $0.8377$ and
 
 | $\alpha$ | $1$ | $2$ | $3$ | $4$ |
 |---|---|---|---|---|
 | share of $\lvert Hf \rvert > \alpha$ | $0.2605$ | $0.0549$ | $0.0113$ | $0.0023$ |
 
-The bound @eq:hbm-john-nirenberg with $A = 0.838$ is below $1$ only for $\alpha > 2eA = 4.55$, so it says nothing about these $\alpha$. Each step of the length $1$ divides the share by almost $5$. The reason is in @eq:hbm-sgn. At a jump of $f$ by $2$ at the point $a$ the function $Hf$ behaves like $\frac2\pi \log |x - a|$ plus a bounded function, up to the sign. So $|Hf| > \alpha$ for $|x - a| < c e^{-\pi \alpha / 2}$. This is a factor $e^{-\pi/2} = 0.208$ for each step.
+The bound @eq:hbm-john-nirenberg with $A = 0.8377$ is below $1$ only for $\alpha > 2eA = 4.554$, so it says nothing about these $\alpha$. Each step of the length $1$ divides the share by almost $5$. The reason is in @eq:hbm-sgn. At a jump of $f$ by $2$ at the point $a$ the function $Hf$ behaves like $\frac2\pi \log |x - a|$ plus a bounded function, up to the sign. So $|Hf| > \alpha$ for $|x - a| < c e^{-\pi \alpha / 2}$. This is a factor $e^{-\pi/2} = 0.208$ for each step.
 :::
 
 ::: solution exr:hbm-lean

@@ -91,8 +91,8 @@ func TestHilbertLevels(t *testing.T) {
 	r := rand.New(rand.NewSource(7))
 	f := Hilbert(Steps(1<<16, Signs(64, r)))
 	a := Seminorm(f)
-	want(t, "seminorm", a, 0.838, 5e-4)
-	want(t, "first height with a bound below 1", 2*math.E*a, 4.55, 5e-3)
+	want(t, "seminorm", a, 0.8377, 5e-5)
+	want(t, "first height with a bound below 1", 2*math.E*a, 4.554, 5e-4)
 	for i, w := range []float64{0.2605, 0.0549, 0.0113, 0.0023} {
 		want(t, "share", Share(f, float64(i+1)), w, 5e-5)
 	}

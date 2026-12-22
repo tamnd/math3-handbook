@@ -67,9 +67,9 @@ As before the last factor is at most $C \lVert b \rVert_{\mathrm{BMO}} \lVert g 
 *Part 2.* As $\int \psi \, dx = 0$, we have $|\Delta_j b(x)| = \big| \int \psi_{2^{-j}}(y) (b(x - y) - b(x)) \, dy \big| \le C 2^{-j} \sup |\nabla b|$. Also $|\Delta_j b| \le \lVert \psi_{2^{-j}} \rVert_\infty \lVert b \rVert_1 = C 2^{jn}$. So $\sum_j \sup |\Delta_j b| < \infty$. In the same way $\lVert \Delta_k f \rVert_2$ is at most $C 2^{-k} \lVert \nabla f \rVert_2$ and at most $\lVert \psi_{2^{-k}} \rVert_2 \lVert f \rVert_1 = C 2^{kn/2}$, so $\sum_k \lVert \Delta_k f \rVert_2 < \infty$. By @prop:hlp-decomposition the sums of the pieces are $b$ and $f$. So the double sum of all $\Delta_j b \cdot \Delta_k f$ converges absolutely in $L^2$ to $bf$, and we may collect the pairs $(j, k)$ in the three groups.
 :::
 
-So only the part $\Pi_f b = \sum_k \Delta_k f \cdot \Delta_{<k-2} b$ needs that $b$ is bounded. Then $|\Delta_{<k-2} b| \le C \lVert b \rVert_\infty$, and @eq:hbm-almost-orthogonal gives the bound $C \lVert b \rVert_\infty \lVert f \rVert_2$.
+So only the part $\Pi_f b$ needs that $b$ is bounded. For $f \in L^2$ and bounded $b$ we define it by the same sum $\sum_k \Delta_k f \cdot \Delta_{<k-2} b$. The argument with $b \, 1_{B_R(0)}$ shows again that the terms have their frequencies in the annuli $G_k$. As $|\Delta_{<k-2} b| \le C \lVert b \rVert_\infty$, @eq:hbm-almost-orthogonal and @eq:hlp-l2 give the convergence in $L^2$ and the bound $\lVert \Pi_f b \rVert_2 \le C \lVert b \rVert_\infty \lVert f \rVert_2$.
 
-For $f = 1$ we have $\Delta_{<j-2} f = 1$. So formally $\Pi_b 1 = \sum_j \Delta_j b$, which is $b$ up to a constant. For this reason one subtracts paraproducts with $T1$ and $T'1$ from $T$ in the proof of the T1 theorem of @rem:hcz-t1. N37 uses paraproducts for nonlinear equations.
+For $f = 1$ we have $\Delta_{<j-2} f = 1$. So formally $\Pi_b 1 = \sum_j \Delta_j b$, which is $b$ up to a constant. For this reason one subtracts paraproducts with $T1$ and $T'1$ from $T$ in the proof of the T1 theorem of @rem:hcz-t1.
 
 ::: check chk:hbm-paraproduct
 1. Which hypothesis on $\psi$ makes $\Delta_j b$ independent of the constant in $b$?

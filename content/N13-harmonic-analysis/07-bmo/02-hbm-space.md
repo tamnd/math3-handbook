@@ -5,7 +5,7 @@ title: The space
 ::: definition def:hbm-bmo (Bounded mean oscillation) {lean="none: Mathlib has no functions of bounded mean oscillation"}
 For $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ let
 $$ \lVert f \rVert_{\mathrm{BMO}} = \sup_Q \frac{1}{|Q|} \int_Q |f - f_Q| \, dx , $$ {#eq:hbm-bmo}
-where $Q$ runs through all cubes. If this number is finite, $f$ has **bounded mean oscillation**. The space of these functions is **BMO**, or $\mathrm{BMO}(\mathbb{R}^n)$. If $Q$ runs through the dyadic cubes only, we write $\lVert f \rVert_{\mathrm{BMO}_d}$.
+where $Q$ runs through all cubes. The mean in this formula is the mean oscillation of $f$ over $Q$. If this number is finite, $f$ has **bounded mean oscillation**. The space of these functions is **BMO**, or $\mathrm{BMO}(\mathbb{R}^n)$. If $Q$ runs through the dyadic cubes only, we write $\lVert f \rVert_{\mathrm{BMO}_d}$.
 :::
 
 The number is a seminorm, and it is $0$ exactly for the functions that are constant almost everywhere. So it is a norm on the space of classes $f + \mathbb{C}$. We speak of functions in BMO, but two functions that differ by a constant are the same element.
@@ -61,7 +61,7 @@ In particular the Poisson integral of $f$ converges.
 With the norm $\lVert \cdot \rVert_{\mathrm{BMO}}$ the space of classes $f + \mathbb{C}$, $f \in \mathrm{BMO}(\mathbb{R}^n)$, is a Banach space.
 :::
 
-The proof is @exr:hbm-complete. One fixes the constants by the condition $f_{Q_0} = 0$ for one cube $Q_0$, and @eq:hbm-drift does the rest.
+The proof is @exr:hbm-complete.
 
 ## Examples
 
@@ -76,7 +76,7 @@ $$ \lVert \varphi \circ f \rVert_{\mathrm{BMO}} \le 2L \, \lVert f \rVert_{\math
 So $|f|$ is in BMO, and for real $f$ the cuts $f_N = \max(-N, \min(f, N))$ are in BMO with one bound for all $N$. A cut in the variable $x$ is different.
 
 ::: pitfall
-A product of $f \in \mathrm{BMO}$ with an indicator function can fail to be in BMO. Let $f(x) = \log x$ for $x > 0$ and $f(x) = 0$ for $x \le 0$, and let $L = \log \frac1r \ge 1$. Over $[-r, r]$ the mean of $f$ is $m = -\frac{1 + L}{2}$. The points with $f > m$ are those of $[-r, 0]$, up to a null set, since $\log x < -L \le m$ on $(0, r)$. So the mean oscillation is
+A product of a function in BMO with an indicator function can fail to be in BMO. Let $f(x) = \log x$ for $x > 0$ and $f(x) = 0$ for $x \le 0$, and let $0 < r \le \frac1e$. Over $[-r, r]$ the mean of $f$ is $m = -\frac12 (1 + \log \frac1r)$. The points with $f > m$ are those of $[-r, 0]$, up to a null set, since $\log x < -\log \frac1r \le m$ on $(0, r)$. So the mean oscillation is
 $$ \frac{1}{2r} \int_{-r}^r |f - m| \, dx = \frac{2}{2r} \int_{-r}^0 (0 - m) \, dx = \frac{1 + \log \frac1r}{2} , $$ {#eq:hbm-cut}
 and it has no bound (@fig:hbm-cut).
 :::

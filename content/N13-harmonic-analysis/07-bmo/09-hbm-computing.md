@@ -4,7 +4,7 @@ title: Computing
 
 ## The seminorm of a table
 
-A program knows a function on $[0, 1)$ from its means over $n = 2^m$ equal cells. So it sees the step function $f_m$ with these values.
+In this section the dimension is $1$, and $n$ is the number of cells. A program knows a function on $[0, 1)$ from its means over $n = 2^m$ equal cells. So it sees the step function $f_m$ with these values.
 
 ::: algorithm alg:hbm-seminorm (Dyadic seminorm of a table)
 Input: the means $f_0, \dots, f_{n-1}$ of $f$ over $n = 2^m$ equal cells of $[0, 1)$.
@@ -30,7 +30,7 @@ for size := 2; size <= n; size *= 2 {
 return best
 ```
 
-The cost is $O(n \log n)$. The result is the exact seminorm $A_m$ of $f_m$ on $\mathcal{D}([0, 1))$, up to rounding. Each value of $f_m$ is a mean of values of $f_{m+1}$, and $f_m \to f$ in $L^1(0, 1)$. So $A_m$ increases to the number $A$ of $f$. For $f = \log x$ and $n = 4096$ the program finds $\frac2e$ with an error below $10^{-8}$.
+The cost is $O(n \log n)$. The result is the exact seminorm $A_m$ of $f_m$ on $\mathcal{D}([0, 1))$, up to rounding. Each value of $f_m$ is a mean of values of $f_{m+1}$, and such means do not make the mean oscillation over a block larger. So $A_m \le A_{m+1}$. As $f_m \to f$ in $L^1(0, 1)$, the limit is the number $A$ of $f$. For $f = \log x$ and $n = 4096$ the program finds $\frac2e$ with an error below $10^{-8}$.
 
 No finite table shows that $f$ is in BMO, and the program sees dyadic intervals only. For $\log |x|$ on the line it misses the value $0.9306$ of Section 7.2.
 

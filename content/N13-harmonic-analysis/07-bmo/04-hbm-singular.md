@@ -37,7 +37,7 @@ Many proofs about BMO have these two parts. Near the cube we use the bound on $L
 
 The construction is linear in $f$, so $T$ is a linear map from $L^\infty$ to the classes of BMO. For $T = H$, $f = \operatorname{sgn}$ and $Q = [-r, r]$ one can compute the integrals, and $F_Q(x) = \frac2\pi \log |x| - \frac2\pi \log 2r$. So $H \operatorname{sgn}$ is the class of $\frac2\pi \log |x|$, in agreement with @eq:hbm-sgn.
 
-For $|f| \le 1$ @thm:hbm-john-nirenberg bounds the share of a cube $Q$ where $|Tf - (Tf)_Q| > \alpha$ by $C e^{-c \alpha / A}$, with $c$, $C > 0$ that depend only on $n$ and $\delta$. For $T = H$ this is close to @cor:hht-exponential, which has another proof. Not all of BMO comes from bounded functions under one operator $T$. But Chapter 8 shows that each $f \in \mathrm{BMO}$ is a sum of a bounded function and of Riesz transforms of bounded functions.
+For $|f| \le 1$ @thm:hbm-john-nirenberg bounds the share of a cube $Q$ where $|Tf - (Tf)_Q| > \alpha$ by $C e^{-c \alpha / A}$, with $c$, $C > 0$ that depend only on $n$ and $\delta$. For $T = H$ this is close to @cor:hht-exponential, which has another proof. Each $f \in \mathrm{BMO}$ is a sum of a bounded function and of Riesz transforms of bounded functions [@feffermanstein1972].
 
 ::: check chk:hbm-singular
 1. Why is $T(f 1_{Q^*})$ defined, although $Tf$ is not given by an integral?

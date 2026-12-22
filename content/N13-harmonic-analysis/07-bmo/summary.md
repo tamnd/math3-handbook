@@ -2,14 +2,14 @@
 title: Summary
 ---
 
-- A function has bounded mean oscillation if there is one bound for all cubes (@def:hbm-bmo). An example is $\log |x|$.
+- A function has bounded mean oscillation if its mean oscillations over all cubes have one bound (@def:hbm-bmo). An example is $\log |x|$.
 - In place of the mean any constant will do, up to a factor $2$ (@prop:hbm-equivalent). The mean over $2^j Q$ differs from the mean over $Q$ by at most $2^n j \lVert f \rVert_{\mathrm{BMO}}$.
 - The part of a cube where $|f - f_Q| > \alpha$ decays exponentially in $\alpha$ (@thm:hbm-john-nirenberg). So all exponents $p < \infty$ give equivalent seminorms (@cor:hbm-lp-norms).
 - A Calderón-Zygmund operator maps $L^\infty$ to BMO, when we define $Tf$ up to a constant (@thm:hbm-singular).
-- If $f$ is in some $L^{p_0}$ with $p_0 \le p$, then $\lVert f \rVert_p \le C \lVert f^\# \rVert_p$ (@thm:hbm-fefferman-stein). So bounds on $L^2$ and from $L^\infty$ to BMO give bounds on $L^p$ for $2 < p < \infty$ (@thm:hbm-interpolation).
-- A measure on the half-space satisfies $\int |u|^p \, d\mu \le C \lVert f \rVert_p^p$ for all Poisson extensions exactly when it is a Carleson measure (@thm:hbm-carleson). For $b \in \mathrm{BMO}$ the measure $|\nabla u|^2 \, t \, dx \, dt$ is one (@thm:hbm-bmo-carleson).
+- If $1 < p < \infty$ and $f$ is in some $L^{p_0}$ with $1 \le p_0 \le p$, then $\lVert f \rVert_p \le C \lVert f^\# \rVert_p$ (@thm:hbm-fefferman-stein). So bounds on $L^2$ and from $L^\infty$ to BMO give bounds on $L^p$ for $2 < p < \infty$ (@thm:hbm-interpolation).
+- Let $1 < p < \infty$. A measure on the half-space satisfies $\int |u|^p \, d\mu \le C \lVert f \rVert_p^p$ for all Poisson extensions exactly when it is a Carleson measure (@thm:hbm-carleson). For $b \in \mathrm{BMO}$ the measure $|\nabla u|^2 \, t \, dx \, dt$ is one (@thm:hbm-bmo-carleson).
 - The paraproduct $\Pi_b$ is bounded on $L^2$ for $b \in \mathrm{BMO}$ (@thm:hbm-paraproduct). The product $bf$ is $\Pi_b f + \Pi_f b + R(b, f)$ (@prop:hbm-product).
-- The commutator $[b, T]$ is bounded on $L^p$ for $b \in \mathrm{BMO}$ (@thm:hbm-commutator), and for $T = H$ only then (@prop:hbm-commutator-converse). For $b \in \mathrm{VMO}$ it is compact (@cor:hbm-compact).
+- The commutator $[b, T]$ is bounded on $L^p$ for $1 < p < \infty$ and $b \in \mathrm{BMO}$ (@thm:hbm-commutator), and for $T = H$ on $L^2$ only then (@prop:hbm-commutator-converse). For $b \in \mathrm{VMO}$ it is compact (@cor:hbm-compact).
 - @alg:hbm-seminorm computes the dyadic seminorm of a table, and @alg:hbm-paraproduct the three parts of a product.
 
 ## Symbols

@@ -12,7 +12,7 @@ $$ |\{ x \in Q : |f(x) - f_Q| > \alpha \}| \le e \, \exp\Big( - \frac{\alpha}{2^
 In particular we can take $A = \lVert f \rVert_{\mathrm{BMO}}$ for all cubes $Q$, and $A = \lVert f \rVert_{\mathrm{BMO}_d}$ for all dyadic cubes $Q$, if these numbers are finite and not $0$.
 :::
 
-This is the **John-Nirenberg inequality**. The idea is a repeated choice of stopping cubes. Go down from $Q$ until the mean of $|f - f_Q|$ is above $e$. The stopping cubes $Q_j$ fill at most the share $\frac1e$ of $Q$, and from $Q$ to $Q_j$ the mean of $f$ moves by at most $2^n e$. In each $Q_j$ the problem starts again (@fig:hbm-john-nirenberg). So with each step of the length $2^n e$ in $\alpha$ we lose the factor $\frac1e$.
+This is the **John-Nirenberg inequality**. The idea is a repeated choice of stopping cubes. Let $A = 1$. Go down from $Q$ until the mean of $|f - f_Q|$ is above $e$. The stopping cubes $Q_j$ fill at most the share $\frac1e$ of $Q$, and from $Q$ to $Q_j$ the mean of $f$ moves by at most $2^n e$. In each $Q_j$ the problem starts again (@fig:hbm-john-nirenberg). So with each step of the length $2^n e$ in $\alpha$ we lose the factor $\frac1e$.
 
 ::: figure fig:hbm-john-nirenberg {fig=n13-hbm-john-nirenberg width=0.95}
 The first two generations of stopping cubes in the unit square $Q$. The function is a multiple of $\log |x - p| + \log |x - q|$ with $A = 1$. For a better view the height is $1.4$ in place of $e$, so each generation fills at most the share $\frac{1}{1.4}$ of the one before. Left: the cubes $Q_j$ in $Q$. Right: the cubes of the second generation in the cubes $Q_j$.
@@ -42,15 +42,15 @@ Let $f \in \mathrm{BMO}(\mathbb{R}^n)$.
 
 1. For $1 \le p < \infty$ and $C_p = 2^n e \, (e \, \Gamma(p + 1))^{1/p}$
 $$ \lVert f \rVert_{\mathrm{BMO}} \le \sup_Q \Big( \frac{1}{|Q|} \int_Q |f - f_Q|^p \, dx \Big)^{1/p} \le C_p \, \lVert f \rVert_{\mathrm{BMO}} . $$ {#eq:hbm-lp-norms}
-2. For $0 < c < \frac{1}{2^n e \lVert f \rVert_{\mathrm{BMO}}}$ and each cube $Q$, with $a = 2^n e \, c \, \lVert f \rVert_{\mathrm{BMO}} < 1$,
+2. Let $\lVert f \rVert_{\mathrm{BMO}} > 0$. For $0 < c < \frac{1}{2^n e \lVert f \rVert_{\mathrm{BMO}}}$ and each cube $Q$, with $a = 2^n e \, c \, \lVert f \rVert_{\mathrm{BMO}} < 1$,
 $$ \frac{1}{|Q|} \int_Q e^{c |f - f_Q|} \, dx \le 1 + \frac{e a}{1 - a} . $$ {#eq:hbm-exponential}
 So $e^{c|f|}$ is integrable over each cube.
 :::
 
 ::: proof
-Let $\lVert f \rVert_{\mathrm{BMO}} > 0$, let $b = 2^n e \lVert f \rVert_{\mathrm{BMO}}$, and let $d(\alpha)$ be the share of $Q$ where $|f - f_Q| > \alpha$. By @prop:fub-layer-cake and @thm:hbm-john-nirenberg
+Let $\lVert f \rVert_{\mathrm{BMO}} > 0$, let $b = 2^n e \lVert f \rVert_{\mathrm{BMO}}$, and let $d(\alpha)$ be the share of $Q$ where $|f - f_Q| > \alpha$. By @eq:hmx-layer-cake and @thm:hbm-john-nirenberg
 $$ \frac{1}{|Q|} \int_Q |f - f_Q|^p \, dx = \int_0^\infty p \alpha^{p-1} d(\alpha) \, d\alpha \le e \int_0^\infty p \alpha^{p-1} e^{-\alpha/b} \, d\alpha = e \, \Gamma(p + 1) \, b^p . $$
-This is the right half of part 1. The left half is Hölder's inequality. In the same way the mean of $e^{c|f - f_Q|} - 1$ is
+This is the right half of part 1. The left half is Hölder's inequality. In the same way, with $t = e^{c \alpha} - 1$, the mean of $e^{c|f - f_Q|} - 1$ is
 $$ \int_0^\infty c \, e^{c \alpha} d(\alpha) \, d\alpha \le e c \int_0^\infty e^{(c - 1/b) \alpha} \, d\alpha = \frac{e c}{1/b - c} = \frac{e a}{1 - a} . $$
 Finally $e^{c|f|} \le e^{c|f_Q|} e^{c|f - f_Q|}$.
 :::

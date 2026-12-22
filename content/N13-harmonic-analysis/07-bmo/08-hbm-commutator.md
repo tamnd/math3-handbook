@@ -56,7 +56,7 @@ As $\frac ps > 1$, the maximal theorem gives $\lVert M_s g \rVert_p = \lVert M |
 The condition $b \in \mathrm{BMO}$ is also necessary. For $H$ this follows from @eq:hbm-commutator-x.
 
 ::: proposition prop:hbm-commutator-converse (The converse for the Hilbert transform) {lean="none: new; Mathlib has no Hilbert transform"}
-Let $b \in L^1_{\mathrm{loc}}(\mathbb{R})$ and $M \ge 0$ with $\lVert b \, Hf - H(bf) \rVert_2 \le M \lVert f \rVert_2$ for all $f \in L^\infty_c$. Then $b \in \mathrm{BMO}(\mathbb{R})$ and $\lVert b \rVert_{\mathrm{BMO}} \le \frac{\pi}{\sqrt 3} M$.
+Let $b \in L^1_{\mathrm{loc}}(\mathbb{R})$ and $B_0 \ge 0$ with $\lVert b \, Hf - H(bf) \rVert_2 \le B_0 \lVert f \rVert_2$ for all $f \in L^\infty_c$. Then $b \in \mathrm{BMO}(\mathbb{R})$ and $\lVert b \rVert_{\mathrm{BMO}} \le \frac{\pi}{\sqrt 3} B_0$.
 :::
 
 Here $bf \in L^1$, and $H(bf)$ is the function of Chapter 3 that is defined almost everywhere. The proof is @exr:hbm-commutator-converse. In $\mathbb{R}^n$ the same is true if the commutators of $b$ with all Riesz transforms are bounded on $L^2$ [@coifmanrochbergweiss1976].
@@ -78,13 +78,13 @@ In the paper of Sarason, and in other books, the name VMO means the larger space
 ::: example ex:hbm-vmo (One function in each gap)
 *Bounded and not in VMO.* Let $f(x) = \sin(\log |x|)$. For $r = e^{-2\pi k}$ we have $f(rx) = f(x)$. So the mean oscillation over $(0, r)$ is the same number for all $k$, and this is not $0$. As $r \to 0$, $f$ is not in VMO.
 
-*In VMO and not bounded.* Let $L(x) = \log \frac{1}{|x|}$, and let $f = \log L$ for $|x| < \frac1e$ and $f = 0$ elsewhere. For $N > 0$ let $f_N = \min(f, N)$. This is continuous with compact support, so $f_N \in \mathrm{VMO}$. With $\Lambda = e^N$ we have $f - f_N = \varphi(L)$, where $\varphi(s) = \max(\log \frac s\Lambda, 0)$ for $s > 0$ and $\varphi(s) = 0$ for $s \le 0$. The function $\varphi$ has the slope $\frac1s \le \frac1\Lambda$ for $s > \Lambda$ and $0$ for $s < \Lambda$. So @eq:hbm-lipschitz gives $\lVert f - f_N \rVert_{\mathrm{BMO}} \le \frac2\Lambda \lVert \log |x| \rVert_{\mathrm{BMO}} \to 0$, and $f \in \mathrm{VMO}$.
+*In VMO and not bounded.* Let $L(x) = \log \frac{1}{|x|}$, and let $f = \log L$ for $|x| < \frac1e$ and $f = 0$ elsewhere. For $N > 0$ let $f_N = \min(f, N)$. This is continuous with compact support, so $f_N \in \mathrm{VMO}$. With $\Lambda = e^N$ we have $f - f_N = \kappa(L)$, where $\kappa(s) = \max(\log \frac s\Lambda, 0)$ for $s > 0$ and $\kappa(s) = 0$ for $s \le 0$. The function $\kappa$ has the slope $\frac1s \le \frac1\Lambda$ for $s > \Lambda$ and $0$ for $s < \Lambda$. So @eq:hbm-lipschitz gives $\lVert f - f_N \rVert_{\mathrm{BMO}} \le \frac2\Lambda \lVert \log |x| \rVert_{\mathrm{BMO}} \to 0$, and $f \in \mathrm{VMO}$.
 :::
 
-@fig:hbm-spaces shows these two functions and one more.
+@fig:hbm-spaces shows these two functions and two more.
 
 ::: figure fig:hbm-spaces {fig=n13-hbm-spaces width=0.95}
-The spaces on the cube $(-1, 1)^n$, with one function in each gap. $L^\infty$ and VMO lie in BMO, and neither contains the other. BMO lies in $L^p$ of the cube for each $p < \infty$.
+The spaces of the restrictions to the cube $(-1, 1)^n$, with one function in each gap. $L^\infty$ and VMO lie in BMO, and neither contains the other. BMO lies in $L^p$ of the cube for each $p < \infty$. The function $\log \log \frac{1}{|x|}$ is replaced by $0$ for $|x| \ge \frac1e$, as in @ex:hbm-vmo.
 :::
 
 ::: corollary cor:hbm-compact (Compact commutators) {lean="none: new; Mathlib has no singular integrals and no VMO"}
@@ -92,13 +92,13 @@ Let $T$ be a Calderón-Zygmund operator, let $b \in \mathrm{VMO}(\mathbb{R}^n)$ 
 :::
 
 ::: proof
-*Reduction.* Let $b_i \in C_c^\infty$ with $b_i \to b$ in BMO. By @thm:hbm-commutator $[b_i, T] \to [b, T]$ in the operator norm on $L^p$. By @prop:fred-ideal a limit of compact operators is compact. So let $b \in C_c^\infty$, and let $L = \sup |\nabla b|$.
+*Reduction.* Let $b_i \in C_c^\infty$ with $b_i \to b$ in BMO. By @thm:hbm-commutator $[b_i, T] \to [b, T]$ in the operator norm on $L^p$. By @prop:fred-ideal a limit of compact operators is compact. So let $b \in C_c^\infty$, and let $G = \sup |\nabla b|$.
 
 *The kernel.* We show that for $f \in L^\infty_c$ and almost every $x$
 $$ [b, T] f(x) = \int k(x, y) f(y) \, dy , \qquad k(x, y) = (b(x) - b(y)) \, K(x, y) . $$ {#eq:hbm-commutator-kernel}
-The integral converges absolutely, because $|k(x, y)| \le L A \, |x - y|^{1 - n}$. Let $Df$ be the difference of the two sides. Divide $\mathbb{R}^n$ into cubes $P$ of side $h$. By @prop:hcz-kernel-formula for $f$ and for $bf$, $D(f 1_{\mathbb{R}^n \setminus 3P}) = 0$ almost everywhere on $P$. So $Df = D(f 1_{3P})$ there. Neither side of @eq:hbm-commutator-kernel changes if we subtract from $b$ its value at the center of $P$. After this $|b| \le C L h$ on $3P$. So the bound of $T$ on $L^2$, and @prop:hip-schur for $k$ on $P \times 3P$, give $\lVert Df \rVert_{L^2(P)} \le C L A h \, \lVert f 1_{3P} \rVert_2$. Add the squares over all $P$. Each point lies in at most $3^n$ of the cubes $3P$ up to null sets, so $\lVert Df \rVert_2 \le C' L A h \, \lVert f \rVert_2$. This holds for all $h > 0$, so $Df = 0$.
+The integral converges absolutely, because $|k(x, y)| \le G A \, |x - y|^{1 - n}$. Let $Df$ be the difference of the two sides. Divide $\mathbb{R}^n$ into cubes $P$ of side $h$. We apply @prop:hcz-kernel-formula to $f 1_{\mathbb{R}^n \setminus 3P}$ and to $b f 1_{\mathbb{R}^n \setminus 3P}$. This gives $D(f 1_{\mathbb{R}^n \setminus 3P}) = 0$ almost everywhere on $P$. So $Df = D(f 1_{3P})$ there. Neither side of @eq:hbm-commutator-kernel changes if we subtract from $b$ its value at the center of $P$. After this $|b| \le C G h$ on $3P$. So the bound of $T$ on $L^2$, and @prop:hip-schur for $k$ on $P \times 3P$, give $\lVert Df \rVert_{L^2(P)} \le C G A h \, \lVert f 1_{3P} \rVert_2$. Add the squares over all $P$. Each point lies in at most $3^n$ of the cubes $3P$ up to null sets, so $\lVert Df \rVert_2 \le C' G A h \, \lVert f \rVert_2$. This holds for all $h > 0$, so $Df = 0$.
 
-*Three parts of the kernel.* Let $0 < \varepsilon < 1 < R$, and write $k = k_1 + k_2 + k_3$ for the parts with $|x - y| \le \varepsilon$, with $|x - y| > R$, and with $\varepsilon < |x - y| \le R$. The integral of $|k_1|$ over $x$ or over $y$ is at most $C L A \varepsilon$. By @prop:hip-schur the operator with the kernel $k_1$ has at most this norm on $L^p$.
+*Three parts of the kernel.* Let $0 < \varepsilon < 1 < R$, and write $k = k_1 + k_2 + k_3$ for the parts with $|x - y| \le \varepsilon$, with $|x - y| > R$, and with $\varepsilon < |x - y| \le R$. The integral of $|k_1|$ over $x$ or over $y$ is at most $C G A \varepsilon$. By @prop:hip-schur the operator with the kernel $k_1$ has at most this norm on $L^p$.
 
 For $k_2$ we use $|k_2| \le A |x - y|^{-n} (|b(x)| + |b(y)|)$. The norm of $|w|^{-n}$ in $L^m(|w| > R)$ is $C_m R^{-n/m'}$. So by the inequalities of Hölder and Minkowski the norm of the operator with the kernel $k_2$ is at most $C A \, (R^{-n/p} \lVert b \rVert_p + R^{-n/p'} \lVert b \rVert_{p'})$.
 
@@ -109,7 +109,7 @@ So @eq:hbm-commutator-kernel defines a bounded operator on $L^p$, and it is the 
 
 For the larger space the corollary fails. Let $b(x) = \sin x$ on the line. As $b$ has the period $2\pi$ and $H$ commutes with translations, $[b, H]$ commutes with the translation by $2 \pi$. It is not $0$ by @prop:hbm-commutator-converse, because $\lVert b \rVert_{\mathrm{BMO}} > 0$. Let $f \in L^\infty_c$ with $g = [b, H] f \ne 0$, and let $f_k(x) = f(x - 2 \pi k)$. The sequence $(f_k)$ is bounded in $L^p$, and $[b, H] f_k = g(\cdot - 2\pi k)$. For $|k - l| \to \infty$ the norm of $g(\cdot - 2 \pi k) - g(\cdot - 2 \pi l)$ in $L^p$ tends to $2^{1/p} \lVert g \rVert_p$. So no subsequence converges, and $[b, H]$ is not compact.
 
-With the definition of VMO that we use, the converse of @cor:hbm-compact is true: if $[b, H]$ is compact on $L^2(\mathbb{R})$, then $b \in \mathrm{VMO}(\mathbb{R})$ [@uchiyama1978]. @exr:hbm-compact-converse gives a proof of the three limits.
+With the definition of VMO that we use, the converse of @cor:hbm-compact is true: if $[b, H]$ is compact on $L^2(\mathbb{R})$, then $b \in \mathrm{VMO}(\mathbb{R})$ [@uchiyama1978]. @exr:hbm-compact-converse proves the three limits.
 
 ::: check chk:hbm-commutator
 1. What is $[b, T]$ for $T = I$? Is this in agreement with @lem:hbm-commutator-sharp?
