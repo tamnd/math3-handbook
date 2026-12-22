@@ -1,7 +1,7 @@
 ---
 title: "Các hệ quả"
 source: content/D4-probabilistic-method/12-thresholds/05-kkc-consequences.md
-source_hash: "a28dec64"
+source_hash: "7880cd75"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ với $0 \ln 0 = 0$. Vì $\ln (m - s) \le \ln m$, vế phải ít nhất là $m 
 
 ## Chu trình Hamilton
 
-::: theorem thm:kkc-hamilton (Chu trình Hamilton)
+::: theorem thm:kkc-hamilton (Chu trình Hamilton) {lean="none: rests on cor:kkc-fknp"}
 Cho $n \ge 3$, và cho $\mathcal{F}$ là họ tăng gồm các đồ thị trên $[n]$ có một chu trình Hamilton. Khi đó
 $$ p_c(\mathcal{F}) \le \frac{32 e \big( \lfloor \log_2 n \rfloor + 1 \big)}{n - 1} . $$
 :::
@@ -45,7 +45,7 @@ Chu trình Hamilton trong $G(n, p)$, với $n p$ theo $n$ trên các trục lôg
 
 Phần mở đầu hỏi về ngưỡng của một cặp ghép hoàn hảo trong một siêu đồ thị $3$-đều ngẫu nhiên. Cùng phương pháp đó trả lời câu hỏi này, sai khác một thừa số hằng, cho siêu đồ thị $k$-đều bất kỳ.
 
-::: theorem thm:kkc-hypergraph-matching (Cặp ghép hoàn hảo của siêu đồ thị đều)
+::: theorem thm:kkc-hypergraph-matching (Cặp ghép hoàn hảo của siêu đồ thị đều) {lean="none: rests on cor:kkc-fknp"}
 Cho $k \ge 2$ và cho $n \ge k$ là một bội của $k$. Cho $\mathcal{F}$ là họ tăng gồm các siêu đồ thị $k$-đều trên $[n]$ có một cặp ghép hoàn hảo, trên tập $X$ gồm $\binom{n}{k}$ tập con có kích thước $k$. Khi đó
 $$ p_c(\mathcal{F}) \le 16 \Big( \frac{e k}{n} \Big)^{k-1} \Big( \Big\lfloor \log_2 \frac{n}{k} \Big\rfloor + 1 \Big) . $$
 :::
@@ -62,7 +62,7 @@ theo @lem:kkc-falling với $m = n/k$. Vậy luật của $M$ là $\tau$-trải 
 
 Với $k = 3$, cận có cấp $\ln n / n^2$, đúng cấp mà phần mở đầu tìm được từ các đỉnh cô lập. Với $k = 2$, nó cho $p_c \le 32 e \big( \lfloor \log_2 (n/2) \rfloor + 1 \big)/n$ cho các cặp ghép hoàn hảo của $G(n, p)$. Johansson, Kahn và Vu đã chứng minh nhiều hơn.
 
-::: proposition prop:kkc-jkv (Bài toán Shamir, phát biểu không chứng minh)
+::: proposition prop:kkc-jkv (Bài toán Shamir, phát biểu không chứng minh) {lean="none: a cited result, stated without proof in the book"}
 Với mỗi $k \ge 2$, có một hằng số $C_k$ như sau. Đặt $p = C_k \ln n / n^{k-1}$, và cho $n \to \infty$ qua các bội của $k$. Khi đó siêu đồ thị $k$-đều ngẫu nhiên trên $[n]$ có một cặp ghép hoàn hảo với xác suất dần tới $1$ [@johanssonkahnvu2008].
 :::
 
@@ -72,7 +72,7 @@ Với mỗi $k \ge 2$, có một hằng số $C_k$ như sau. Đặt $p = C_k \ln
 
 Cho $Y$ là một cây trên $[n]$ với $n \ge 2$ và bậc lớn nhất $\Delta$. Một *bản sao* của $Y$ là tập cạnh $\sigma(Y) = \{ \sigma(u) \sigma(v) : uv \in Y \}$ với một hoán vị $\sigma$ của $[n]$. Cho $\mathcal{F}$ là họ tăng gồm các đồ thị trên $[n]$ chứa một bản sao của $Y$. Các phần tử tối tiểu của nó là các bản sao, mỗi bản sao có $\ell = n - 1$ cạnh.
 
-::: proposition prop:kkc-spanning-tree (Cây khung)
+::: proposition prop:kkc-spanning-tree (Cây khung) {lean="none: rests on cor:kkc-fknp"}
 Với một cây $Y$ trên $[n]$ có $n \ge 2$ và bậc lớn nhất $\Delta$,
 $$ p_c(\mathcal{F}) \le \frac{16 e^2 \Delta \big( \lfloor \log_2 (n - 1) \rfloor + 1 \big)}{n} . $$
 :::
@@ -87,7 +87,7 @@ Vậy luật của $S$ là $\tau$-trải với $\tau = e^2 \Delta / n$, và @cor
 
 Với một đường đi, $\Delta = 2$, và cận có cấp $\ln n / n$, đúng cấp vì một đồ thị có đường đi khung thì không có đỉnh cô lập. Với một hình sao, $\Delta = n - 1$, và cận vô dụng, đúng như phải thế: hình sao cần một đỉnh bậc $n - 1$, mà đỉnh này chỉ xuất hiện khi $p$ gần $1$. Montgomery đã chứng minh cận đúng cấp trong trường hợp bậc bị chặn, điều mà Kahn đã đưa ra như một giả thuyết.
 
-::: proposition prop:kkc-montgomery (Cây khung, phát biểu không chứng minh)
+::: proposition prop:kkc-montgomery (Cây khung, phát biểu không chứng minh) {lean="none: a cited result, stated without proof in the book"}
 Với mỗi $\Delta$, có một hằng số $C_\Delta$ như sau. Với mỗi $n$, cho $Y_n$ là một cây trên $[n]$ có bậc lớn nhất nhiều nhất là $\Delta$. Khi đó đồ thị ngẫu nhiên $G(n, C_\Delta \ln n / n)$ chứa một bản sao của $Y_n$ với xác suất dần tới $1$ [@montgomery2019].
 :::
 

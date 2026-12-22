@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-fltr-specification.py in Vietnamese.
+# Alt: Hai đồ thị của một độ lợi với các tần số từ 0 đến pi. Bên trái: độ lợi nằm trong một dải xám quanh 1 cho đến tần số omega p, giảm trong dải chuyển tiếp, và nằm trong một dải xám mỏng phía trên 0 từ omega s trở đi. Bên phải: một độ lợi với các vạch chia ở mỗi phần mười của pi và mỗi phần mười của chiều cao. Nó dao động giữa 0.9 và 1.1 cho đến 0.3 pi và ở dưới 0.05 từ 0.5 pi trở đi.
+'(a)~a specification': '(a)~một yêu cầu'
+'(b)~a gain to read': '(b)~một độ lợi để đọc'

@@ -45,7 +45,7 @@ func Length(a []float64) int {
 
 Let $D_n$ be the length of a longest decreasing subsequence of $\sigma$. By the Erdős-Szekeres theorem (D1, @thm:erdos-szekeres), a sequence of $n$ distinct reals with $L_n \le r$ and $D_n \le s$ has $n \le rs$. With $r = L_n$ and $s = D_n$ this gives $L_n D_n \ge n$ for every permutation.
 
-::: proposition prop:expo-lis-size (The size of $L_n$)
+::: proposition prop:expo-lis-size (The size of $L_n$) {lean="none: random permutations and increasing subsequences; the proof is long"}
 Let $n \ge 1$.
 
 1. $\mathbb{E} L_n \ge \sqrt{n}$.
@@ -65,7 +65,7 @@ Vershik and Kerov [@vershik1977] and Logan and Shepp [@logan1977] proved that $\
 
 The bounded differences inequality applies to $L_n$. Let $U_1, \dots, U_n$ be independent and uniform on $[0, 1]$. Their values are distinct with probability 1, and their ranks form a uniform random permutation, so the length of a longest increasing subsequence of $U_1, \dots, U_n$ has the law of $L_n$. A change of one $U_i$ changes this length by at most 1. The space of the $U_i$ is not finite, but the general form [@mcdiarmid1989], or the discretization in the proof of @thm:expo-lis, gives $\mathbb{P}(|L_n - \mathbb{E} L_n| \ge u) \le 2 e^{-2u^2/n}$. This is small only for $u$ of the size $\sqrt{n}$, the size of $L_n$ itself. Talagrand's inequality does better, because $L_n$ is certifiable.
 
-::: theorem thm:expo-lis (Concentration of the longest increasing subsequence)
+::: theorem thm:expo-lis (Concentration of the longest increasing subsequence) {lean="none: rests on thm:expo-certifiable"}
 Let $n \ge 1$, let $m_n$ be the median of @prop:expo-lis-size, and let $0 < s \le n^{1/4}$. Then
 $$ \mathbb{P}\big( |L_n - m_n| \ge s n^{1/4} \big) \le 4 e^{-s^2/16} . $$ {#eq:expo-lis}
 :::

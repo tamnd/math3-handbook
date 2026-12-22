@@ -6,7 +6,7 @@ In a game the moves of the opponent are not random. Still, a conditional mean ca
 
 ## Maker-Breaker games
 
-::: definition def:drnd-maker-breaker (Maker-Breaker game)
+::: definition def:drnd-maker-breaker (Maker-Breaker game) {lean="none: games and strategies are not modeled"}
 Let $V$ be a finite set of points, and let $\mathcal{F}$ be a family of subsets of $V$, the winning sets. In the **Maker-Breaker game** on $(V, \mathcal{F})$, two players, Maker and Breaker, take turns, and Maker moves first. In each move a player claims one point that no player has claimed yet. Maker wins if Maker claims all points of some winning set. Breaker wins if all points are claimed and Maker has no winning set.
 :::
 
@@ -25,7 +25,7 @@ For a free point $y$ let the weight $w(y)$ be the sum of $2^{-f(A)}$ over the al
 2. claim a free point with the largest weight
 :::
 
-::: theorem thm:drnd-erdos-selfridge (Erdős and Selfridge)
+::: theorem thm:drnd-erdos-selfridge (Erdős and Selfridge) {lean="none: rests on def:drnd-maker-breaker"}
 Let $\mathcal{F}$ be a family of winning sets on a finite set $V$ with
 $$ \sum_{A \in \mathcal{F}} 2^{-\lvert A \rvert} < \frac12 . $$ {#eq:drnd-es-condition}
 Then the strategy of @alg:drnd-breaker wins the Maker-Breaker game on $(V, \mathcal{F})$ for Breaker.
@@ -86,7 +86,7 @@ The potential over a game of 40 moves on 40 points, with 120 random winning sets
 
 Let the points be the edges of $K_n$, and the winning sets the edge sets of the copies of $K_k$. Maker ends with about half of the edges. A random half would hold a clique of size near $2 \log_2 n$ (@thm:smm-clique-two-point). Breaker can prevent this.
 
-::: proposition prop:drnd-ramsey-game (The Ramsey game)
+::: proposition prop:drnd-ramsey-game (The Ramsey game) {lean="none: rests on thm:drnd-erdos-selfridge"}
 Let $n \ge 1$ and $k \ge 3$ be integers with $k \ge 2 \log_2 n$. In the Maker-Breaker game on the edges of $K_n$ whose winning sets are the copies of $K_k$, Breaker has a winning strategy.
 :::
 

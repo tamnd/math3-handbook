@@ -16,7 +16,7 @@ The proof of @lem:smm-clique-variance bounds $\mathbb{P}(\omega < k)$ by $2/f(k)
 
 ## The tail bound
 
-::: theorem thm:jsn-clique-tail (The lower tail of the clique number)
+::: theorem thm:jsn-clique-tail (The lower tail of the clique number) {lean="none: rests on thm:jsn-extended"}
 For all large $n$,
 $$ \mathbb{P}\big( \omega(G(n, 1/2)) < k_0 - 3 \big) \le \exp\Big( -\frac{n^2}{6 (2 \log_2 n + 1)^8} \Big) . $$ {#eq:jsn-clique-tail}
 :::
@@ -49,7 +49,7 @@ Bounds on $\log_{10} \mathbb{P}(\omega(G(200, 1/2)) < k)$ for $k = 5, \dots, 12$
 
 The complement of $G(n, 1/2)$ is again $G(n, 1/2)$, and it maps the independent sets of a graph to the cliques of its complement. So the independence number $\alpha(G(n, 1/2))$ has the same law as $\omega(G(n, 1/2))$.
 
-::: corollary cor:jsn-independence-number (The independence number of G(n, 1/2))
+::: corollary cor:jsn-independence-number (The independence number of G(n, 1/2)) {lean="none: rests on thm:jsn-clique-tail"}
 For all large $n$,
 $$ \mathbb{P}\big( k_0 - 3 \le \alpha(G(n, 1/2)) \le k_0 + 1 \big) \ge 1 - n^{-1/2} - \exp\Big( -\frac{n^2}{6 (2 \log_2 n + 1)^8} \Big) . $$
 In particular, $\alpha(G(n, 1/2)) < 2 \log_2 n + 2$ whp.

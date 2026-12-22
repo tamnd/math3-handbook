@@ -47,7 +47,7 @@ Hệ số đầu tiên của bộ lọc là $1$, nên độ lợi ở xa $\omega
 ::: example ex:ztrf-notch (Bộ lọc chặn dải hẹp tại 50 Hz)
 Với 8000 mẫu mỗi giây, tiếng ù có $\omega_0 = 2\pi \cdot \frac{50}{8000} = 0.03927$. Lấy $r = 0.99$. Độ lợi tại 60 Hz là bao nhiêu? Điểm $e^{i\omega}$ cách không điểm khoảng $d = 2\pi \cdot \frac{10}{8000} = 0.00785$. Cực điểm nằm sâu $0.01$ bên trong đường tròn, nên nó cách điểm đó khoảng $\sqrt{d^2 + 0.01^2} = 0.01272$. Không điểm kia và cực điểm kia gần như khử nhau. Vậy độ lợi vào khoảng $\frac{0.00785}{0.01272} = 0.618$, và chương trình cho $0.6178$.
 
-Với $r = 0.9$ độ lợi tại 60 Hz chỉ còn $0.0523$, và tại 200 Hz là $0.7291$. Bộ lọc này làm yếu cả các âm thấp của giọng nói. Cái giá của một dải chặn hẹp là thời gian. Sau khi tiếng ù bắt đầu, đầu ra chứa một phần tắt dần như $r^n$ (@fig:ztrf-notch). Phải mất 459 mẫu (57 ms) để $r^n$ giảm xuống $1$ phần trăm với $r = 0.99$, và 44 mẫu với $r = 0.9$.
+Với $r = 0.9$ độ lợi tại 60 Hz chỉ còn $0.0523$, và tại 200 Hz là $0.7291$. Bộ lọc này làm yếu cả các âm thấp của giọng nói. Cái giá của một dải chắn hẹp là thời gian. Sau khi tiếng ù bắt đầu, đầu ra chứa một phần tắt dần như $r^n$ (@fig:ztrf-notch). Phải mất 459 mẫu (57 ms) để $r^n$ giảm xuống $1$ phần trăm với $r = 0.99$, và 44 mẫu với $r = 0.9$.
 :::
 
 ::: figure fig:ztrf-notch {fig=c6-ztrf-notch width=1}

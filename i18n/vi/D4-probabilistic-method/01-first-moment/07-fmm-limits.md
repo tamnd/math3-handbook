@@ -1,7 +1,7 @@
 ---
 title: Đường đi Hamilton và những giới hạn của kỳ vọng
 source: content/D4-probabilistic-method/01-first-moment/07-fmm-limits.md
-source_hash: "ee569afb"
+source_hash: "01ac2a8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Một [[hamiltonian-path|đường đi Hamilton]] của một giải đấu là một thứ tự $v_1, \dots, v_n$ của mọi đấu thủ, trong đó $v_i$ thắng $v_{i+1}$ với mọi $i$. Rédei đã chứng minh rằng mọi giải đấu đều có một đường đi như vậy (@thm:dig-redei), và thực ra có một số lẻ đường đi như vậy. Một giải đấu có thể có bao nhiêu đường đi như vậy? Giải đấu bắc cầu có đúng một. Năm 1943, Szele hỏi số lớn nhất là bao nhiêu, và ông tìm ra cận dưới đầu tiên bằng một giải đấu ngẫu nhiên [@szele1943].
 
-::: proposition prop:fmm-szele (Szele)
+::: proposition prop:fmm-szele (Szele) {lean="none: a double count of Hamiltonian paths over all tournaments; the proof is long"}
 Với mọi $n \ge 1$, có một giải đấu trên $n$ đấu thủ có ít nhất $n!/2^{n-1}$ đường đi Hamilton.
 :::
 
