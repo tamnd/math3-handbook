@@ -132,7 +132,7 @@ Vậy các thớ trên $2$ và $5$ chứa phần tử lũy linh khác không. C�
 
 ::: solution exr:lclz-chevalley
 1. Iđêan $\mathfrak{m}$ là tập các $g \in A$ với $g(P) = 0$. Vậy $h \notin \mathfrak{m}$ đúng khi $h(P) \neq 0$. Vì $A$ là miền nguyên, $A_{\mathfrak{m}}$ là vành con gồm các $g/h \in K$ với $h \notin \mathfrak{m}$, tức là vành các hàm xác định tại $P$.
-2. Mỗi $A_{\mathfrak{m}}$ chứa $A$. Giả sử $f$ nằm trong mọi $A_{\mathfrak{m}}$, và gọi $J$ là iđêan gồm các $a \in A$ với $af \in A$. Với mỗi $\mathfrak{m}$, viết $f = g/h$ với $h \notin \mathfrak{m}$. Khi đó $hf = g \in A$, nên $h \in J$ và $J \not\subseteq \mathfrak{m}$. Vậy $J$ không nằm trong iđêan tối đại nào, $J = A$, và $f = 1 \cdot f \in A$. Theo Nullstellensatz (Chương 6), các iđêan tối đại của $A$ là các iđêan của các điểm, nên $A$ là vành các hàm xác định tại mọi điểm.
+2. Mỗi $A_{\mathfrak{m}}$ chứa $A$. Giả sử $f$ nằm trong mọi $A_{\mathfrak{m}}$, và gọi $J$ là iđêan gồm các $a \in A$ với $af \in A$. Với mỗi $\mathfrak{m}$, viết $f = g/h$ với $h \notin \mathfrak{m}$. Khi đó $hf = g \in A$, nên $h \in J$ và $J \not\subseteq \mathfrak{m}$. Vậy $J$ không nằm trong iđêan tối đại nào, $J = A$, và $f = 1 \cdot f \in A$. Theo định lý không điểm (Chương 6), các iđêan tối đại của $A$ là các iđêan của các điểm, nên $A$ là vành các hàm xác định tại mọi điểm.
 :::
 
 ::: solution exr:lclz-compute-360
