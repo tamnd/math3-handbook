@@ -25,7 +25,7 @@ Let $c \in \mathbb{R}$, and let $u_t + c \, u_x = 0$ on the line with $u(x, 0) =
 
 For $f \in \mathcal{S}(\mathbb{R}^n)$ we shall check the equation in the classical sense. For rougher data we let $u(t)$ be a tempered distribution for each $t$. We call the family $u(t)$, for $t$ in an interval $J$, *bounded* if there are $C$ and $N$ with $|u(t)(\psi)| \le C q_N(\psi)$ for all $t \in J$ and all $\psi \in \mathcal{S}(\mathbb{R}^n)$. Here $q_N$ is the sum of seminorms from @eq:tdis-qn. The derivative $u'(t)$ is taken after pairing: $u'(t)(\psi)$ is the derivative of the number $u(t)(\psi)$.
 
-::: lemma lem:fpde-product (A product rule)
+::: lemma lem:fpde-product (A product rule) {lean="none: Mathlib has no differentiable families of tempered distributions"}
 Let $v(t) \in \mathcal{S}'(\mathbb{R}^n)$, for $t \in J$, be a bounded family. Let $t \mapsto v(t)(\psi)$ be continuous on $J$ for each $\psi \in \mathcal{S}(\mathbb{R}^n)$ and differentiable at $s \in J$, with the derivative $v'(s)(\psi)$. Let $\varphi_t \in \mathcal{S}(\mathbb{R}^n)$ with $\frac{\varphi_t - \varphi_s}{t - s} \to \varphi_s'$ in $\mathcal{S}(\mathbb{R}^n)$ as $t \to s$. Then $t \mapsto v(t)(\varphi_t)$ has the derivative $v'(s)(\varphi_s) + v(s)(\varphi_s')$ at $s$.
 :::
 

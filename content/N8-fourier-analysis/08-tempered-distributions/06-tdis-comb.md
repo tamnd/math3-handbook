@@ -62,7 +62,7 @@ For $\varphi(x) = e^{-\pi x^2}$ and $a = 1$ both sides are $\vartheta(1) = 1.086
 
 ## Periodic distributions
 
-::: definition def:tdis-periodic (Periodic distribution)
+::: definition def:tdis-periodic (Periodic distribution) {lean="none: Mathlib has no translations of tempered distributions"}
 A **periodic distribution** on $\mathbb{R}$ is a distribution $T \in \mathcal{D}'(\mathbb{R})$ with $T(\varphi(\cdot + 1)) = T(\varphi)$ for every $\varphi \in C_c^\infty(\mathbb{R})$.
 :::
 
@@ -72,7 +72,7 @@ We define the coefficients of $T$ by
 $$ c_n(T) = T\big( \eta(x) \, e^{-2\pi i n x} \big) , \qquad n \in \mathbb{Z} . $$ {#eq:tdis-coefficients}
 For a function $F$ this is $\int_{\mathbb{R}} F \eta e^{-2\pi i n x} \, dx = \int_0^1 F(x) \, e^{-2\pi i n x} \sum_k \eta(x + k) \, dx$, the usual coefficient.
 
-::: proposition prop:tdis-periodic (Fourier series of periodic distributions)
+::: proposition prop:tdis-periodic (Fourier series of periodic distributions) {lean="none: Mathlib has no periodic distributions and no Fourier series of distributions"}
 1. Let $T$ be a periodic distribution. Then $T$ is tempered, the numbers $c_n(T)$ do not depend on the choice of $\eta$, and there are $C$ and $m$ with $|c_n(T)| \le C (1 + |n|)^m$ for all $n$. In $\mathcal{S}'(\mathbb{R})$,
 $$ T = \sum_{n \in \mathbb{Z}} c_n(T) \, e^{2\pi i n x} , \qquad \hat T = \sum_{n \in \mathbb{Z}} c_n(T) \, \delta_n . $$ {#eq:tdis-periodic-series}
 2. Let $(c_n)$ be numbers with $|c_n| \le C (1 + |n|)^m$ for some $C$ and $m$. Then $\sum_n c_n e^{2\pi i n x}$ converges in $\mathcal{S}'(\mathbb{R})$ to a periodic distribution with the coefficients $c_n$.

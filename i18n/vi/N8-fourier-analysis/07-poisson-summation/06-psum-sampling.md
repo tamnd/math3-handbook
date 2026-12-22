@@ -1,7 +1,7 @@
 ---
 title: "Định lý lấy mẫu"
 source: content/N8-fourier-analysis/07-poisson-summation/06-psum-sampling.md
-source_hash: "a257f56e"
+source_hash: "13a49d26"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Viết
 $$ \operatorname{sinc}(u) = \frac{\sin \pi u}{\pi u}, \qquad \operatorname{sinc}(0) = 1 . $$
 Nó là $1$ tại $0$ và $0$ tại mọi số nguyên khác. Theo @ex:ftr-four và @thm:plch-plancherel, $\operatorname{sinc}$ có biến đổi $\mathbf{1}_{[-1/2, 1/2]}$ trong $L^2(\mathbb{R})$.
 
-::: theorem thm:psum-sampling (Định lý lấy mẫu)
+::: theorem thm:psum-sampling (Định lý lấy mẫu) {lean="none: Mathlib has no band-limited functions and no sampling theorem"}
 Cho $f \in L^2(\mathbb{R})$ có băng tần giới hạn trong $[-\frac W2, \frac W2]$ và liên tục. Khi đó
 $$ f(x) = \sum_{n \in \mathbb{Z}} f\Big( \frac nW \Big) \operatorname{sinc}(Wx - n) \qquad (x \in \mathbb{R}) . $$ {#eq:psum-sampling}
 Chuỗi hội tụ tuyệt đối tại mọi $x$, và các tổng riêng của nó trên $|n| \le N$ hội tụ tới $f$ đều trên $\mathbb{R}$ và trong $L^2(\mathbb{R})$. Hơn nữa
@@ -96,7 +96,7 @@ Sai số lớn nhất $|f(x) - f_N(x)|$ trên một lưới có bước $0.05$ (
 
 Khi $f$ không có băng tần giới hạn, hoặc $W$ quá nhỏ, công thức tổng Poisson cho biết các mẫu chứa gì.
 
-::: corollary cor:psum-aliasing (Sự gập các tần số)
+::: corollary cor:psum-aliasing (Sự gập các tần số) {lean="none: Mathlib has Poisson summation for Schwartz functions but not under the decay hypotheses of the book"}
 Cho $f$ thỏa mãn các giả thiết của @thm:psum-poisson, và cho $W > 0$. Khi đó với mọi $\xi$ thực
 $$ \sum_{k \in \mathbb{Z}} \hat f(\xi + kW) = \frac1W \sum_{n \in \mathbb{Z}} f\Big( \frac nW \Big) e^{-2\pi i n\xi/W} . $$ {#eq:psum-folding}
 Chuỗi lấy mẫu $Sf(x) = \sum_n f(\frac nW) \operatorname{sinc}(Wx - n)$ thỏa mãn

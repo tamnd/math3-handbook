@@ -1,7 +1,7 @@
 ---
 title: "Phép biến đổi trên $L^p$"
 source: content/N8-fourier-analysis/06-plancherel/07-plch-lp.md
-source_hash: "1baff343"
+source_hash: "49cacced"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bây giờ ta có hai cận cho phép biến đổi. Với $f \in L^1(\mathbb{R}
 
 Một hàm $f \in L^p(\mathbb{R}^n)$ với $1 < p < 2$ có một biến đổi. Tách $f = f_1 + f_2$, trong đó $f_1 = f \mathbf{1}_{\{|f| > 1\}}$ và $f_2 = f \mathbf{1}_{\{|f| \le 1\}}$. Khi đó $|f_1| \le |f|^p$ và $|f_2|^2 \le |f|^p$, nên $f_1 \in L^1$ và $f_2 \in L^2$, và ta đặt $\mathcal{F} f = \hat f_1 + \mathcal{F} f_2$. Một cách tách khác cho cùng một hàm, vì hai định nghĩa trùng nhau trên $L^1 \cap L^2$ theo phần 2 của @thm:plch-plancherel. Định lý tiếp theo nói $\mathcal{F} f$ lớn đến mức nào.
 
-::: theorem thm:plch-hausdorff-young (Bất đẳng thức Hausdorff-Young)
+::: theorem thm:plch-hausdorff-young (Bất đẳng thức Hausdorff-Young) {lean="none: Mathlib has no Riesz-Thorin interpolation and no Hausdorff-Young inequality"}
 Cho $1 \le p \le 2$ và $f \in L^p(\mathbb{R}^n)$. Khi đó $\mathcal{F} f \in L^{p'}(\mathbb{R}^n)$ và
 $$ \lVert \mathcal{F} f \rVert_{p'} \le \lVert f \rVert_p . $$
 :::

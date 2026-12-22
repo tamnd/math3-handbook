@@ -1,14 +1,14 @@
 ---
 title: "Tính duy nhất và sự hội tụ tuyệt đối"
 source: content/N8-fourier-analysis/01-fourier-series/07-fser-partial-sums.md
-source_hash: "409e10f6"
+source_hash: "62403ce4"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Tính duy nhất
 
-::: theorem thm:fser-uniqueness (Tính duy nhất của các hệ số)
+::: theorem thm:fser-uniqueness (Tính duy nhất của các hệ số) {lean="none: Mathlib has uniqueness of coefficients in L2 by the Hilbert basis but not in L1"}
 Cho $f \in L^1(\mathbb{T})$ với $\hat f(n) = 0$ với mọi $n \in \mathbb{Z}$. Khi đó $f = 0$ hầu khắp nơi. Vậy hai hàm của $L^1(\mathbb{T})$ có cùng các hệ số thì bằng nhau hầu khắp nơi.
 :::
 
@@ -36,7 +36,7 @@ $$ \hat g(m) = \lim_{N \to \infty} \frac{1}{2\pi} \int_{-\pi}^{\pi} S_N f(\theta
 Theo @thm:fser-uniqueness, $f = g$ hầu khắp nơi. Nếu $f$ liên tục thì $f - g$ liên tục và bằng $0$ hầu khắp nơi, nên $f = g$ tại mọi điểm.
 :::
 
-::: corollary cor:fser-c2-convergence (Sự hội tụ cho một hàm trơn)
+::: corollary cor:fser-c2-convergence (Sự hội tụ cho một hàm trơn) {lean="none: a rate of uniform convergence of partial sums; Mathlib has no such bound"}
 Cho $f \in C^1(\mathbb{T})$ với $f'$ thuộc lớp $C^1$ từng khúc. Khi đó với $N \ge 1$
 $$ \sup_{\theta} |f(\theta) - S_N f(\theta)| \le \frac{2 \lVert f'' \rVert_1}{N} . $$
 :::

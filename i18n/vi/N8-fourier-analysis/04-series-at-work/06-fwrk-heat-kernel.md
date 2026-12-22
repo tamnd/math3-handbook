@@ -1,7 +1,7 @@
 ---
 title: "Nhân nhiệt trên đường tròn"
 source: content/N8-fourier-analysis/04-series-at-work/06-fwrk-heat-kernel.md
-source_hash: "07f02574"
+source_hash: "c4a0ea4c"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Nhân nhiệt trên đường tròn $H_t$ trên $[-\pi, \pi]$ với $t = 0.01$, 
 
 ## Một nhân tốt
 
-::: proposition prop:fwrk-heat-kernel-good (Nhân nhiệt trên đường tròn là một nhân tốt)
+::: proposition prop:fwrk-heat-kernel-good (Nhân nhiệt trên đường tròn là một nhân tốt) {lean="none: Mathlib has no heat kernel on the circle and no good kernels"}
 Họ $(H_t)_{t > 0}$ là một họ các nhân tốt khi $t \to 0$, theo nghĩa của @def:fejr-good-kernel với $t \to 0$ thay cho $n \to \infty$. Cụ thể hơn, với mọi $t > 0$:
 
 1. $\frac{1}{2\pi} \int_{-\pi}^{\pi} H_t = 1$;

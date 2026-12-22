@@ -1410,6 +1410,9 @@ symbols:
     meaning: the common logarithm, the logarithm to the base 10
     concept: common-logarithm
     volume: S18
+    local:
+      - scope: T3/02-zeta-critical-strip
+        meaning: the natural logarithm; for a complex z outside the negative axis its principal value
   - latex: '\mathrm{dB}'
     meaning: decibel, the unit of a sound level, 10 log of a ratio of intensities
     concept: decibel
@@ -1731,6 +1734,8 @@ symbols:
         meaning: two divisors are linearly equivalent
       - scope: G7/08-divisors-riemann-roch
         meaning: two divisors on a curve are linearly equivalent, D - E is the divisor of a function
+      - scope: T3
+        meaning: f is asymptotic to g, the quotient f(x)/g(x) tends to 1 as x tends to infinity
   - latex: 'a \equiv b \pmod{n}'
     meaning: a is congruent to b modulo n, that is, n divides a - b
     concept: equivalence-relation
@@ -4011,6 +4016,10 @@ symbols:
         meaning: a Brownian motion, with the value B_t at the time t
       - scope: G7/10-grassmannians
         meaning: 'the symmetric bilinear form of the Klein quadric, which is 0 for two lines that meet'
+      - scope: T3/01-dirichlet-series
+        meaning: the constant of Mertens, the limit of the sum of 1/p over p at most x minus log log x
+      - scope: T3/02-zeta-critical-strip
+        meaning: the constant in the product of Riemann's xi function over its zeros, about -0.0231
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -4054,6 +4063,8 @@ symbols:
         meaning: the center Z(L) of a Lie algebra L, the elements x with [x, y] = 0 for every y
       - scope: A9/12-weyl-character-formula
         meaning: the center of the enveloping algebra of g, as Z(g)
+      - scope: T3/02-zeta-critical-strip
+        meaning: the Hardy function, a real function of t with the absolute value of zeta(1/2 + it)
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -4293,6 +4304,8 @@ symbols:
         meaning: the Riemann theta function
       - scope: C6/01-lti-systems
         meaning: 'the phase of a filter, the angle of its frequency response at omega'
+      - scope: T3/02-zeta-critical-strip
+        meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
   - latex: '\psi(.)'
     meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
     concept: chebyshev-function
@@ -4651,6 +4664,8 @@ symbols:
         meaning: the largest increment of a path over a time h in [0, 1], as M(h)
       - scope: G7/07-bezout-theorem
         meaning: the graded module M with the degrees moved by a, as M(-a)
+      - scope: T3
+        meaning: the sum of the Möbius function mu(n) over n at most x
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -4779,6 +4794,8 @@ symbols:
         meaning: the energy in the slice of a cone at the time t, as e(t)
       - scope: T2/04-ramification
         meaning: the ramification index of a prime P of L over the prime p = P \cap K of K, as e(P/p)
+      - scope: T3/02-zeta-critical-strip
+        meaning: the exponential e^{2 pi i x}, as e(x)
       - scope: A10/12-derived-categories
         meaning: 'the class of a complex X whose cohomology is in two degrees, as e(X)'
   # F2 Logic, Chapter 3
@@ -5978,6 +5995,8 @@ symbols:
         meaning: the Fourier transform of a function or of a tempered distribution f on R^n
       - scope: C6/08-image-processing
         meaning: the Fourier transform of a function on the plane, as \hat f(\xi), and in Section 8.5 the discrete Fourier transform of an image, as \hat f[k, l]
+      - scope: T3/02-zeta-critical-strip
+        meaning: the Fourier transform of an integrable function f on the real line, the integral of f(x) e^{-2 pi i x xi} dx
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -7893,6 +7912,9 @@ symbols:
     meaning: "Kleene's T predicate: s codes the halting run of the program e on the k arguments x"
     concept: kleene-t-predicate
     volume: F5
+    local:
+      - scope: T3/02-zeta-critical-strip
+        meaning: the correction term with index k in the Euler-Maclaurin formula for zeta(s) with the cut N, as T_k(s, N)
   # F5 Computability, Chapter 5
   - latex: '. \to_\beta .'
     meaning: one step of β-reduction
@@ -9236,6 +9258,8 @@ symbols:
         meaning: 'a fraction of errors, the relative radius of a ball'
       - scope: C6/04-filters
         meaning: 'the ratio of neighboring taps of the Wiener filter in the example, 0.626789'
+      - scope: T3/02-zeta-critical-strip
+        meaning: a nontrivial zero of the zeta function
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -11187,6 +11211,8 @@ symbols:
         meaning: the modular curves X(Gamma) of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
       - scope: C6
         meaning: 'the z-transform of the signal x, as X(z)'
+      - scope: T3/02-zeta-critical-strip
+        meaning: the factor of the functional equation of zeta, with zeta(s) = X(s) zeta(1 - s)
   - latex: '\varphi^*'
     meaning: the pullback of functions along a polynomial map \varphi of varieties, g to g after \varphi
     concept: pullback-of-functions
@@ -12088,6 +12114,36 @@ symbols:
     meaning: the dual space of H_0^1(U), the bounded linear functionals on it
     concept: negative-sobolev-space
     volume: N11
+  # T3 Analytic Number Theory, Chapter 1
+  - latex: '\sigma_c'
+    meaning: the abscissa of convergence of a Dirichlet series
+    concept: abscissa-of-convergence
+    volume: T3
+  - latex: '\sigma_a'
+    meaning: the abscissa of absolute convergence of a Dirichlet series
+    concept: abscissa-of-absolute-convergence
+    volume: T3
+    local:
+      - scope: T2/04-ramification
+        meaning: 'the automorphism $\zeta_n \mapsto \zeta_n^a$'
+      - scope: T2/09-cyclotomic-fields
+        meaning: 'the automorphism $\zeta_n \mapsto \zeta_n^a$'
+  # T3 Analytic Number Theory, Chapter 2
+  - latex: '\tilde B_{.}(.)'
+    meaning: the periodic Bernoulli function, the Bernoulli polynomial B_k at the fractional part of x
+    concept: periodic-bernoulli-function
+    volume: T3
+  - latex: '\xi(.)'
+    meaning: Riemann's xi function, an entire function whose zeros are the nontrivial zeros of zeta
+    concept: riemann-xi-function
+    volume: T3
+  - latex: '\vartheta(.)'
+    meaning: the angle of the Hardy function, the argument of pi^{-s/2} Gamma(s/2) at s = 1/2 + it
+    concept: critical-line-zeta
+    volume: T3
+    local:
+      - scope: N8/07-poisson-summation
+        meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
   # A10 Homological Algebra, Chapter 2
   - latex: '\operatorname{cyl}(.)'
     meaning: 'the cylinder of a morphism f from A to B of complexes, with A^i + A^(i+1) + B^i in degree i'
