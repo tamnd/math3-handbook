@@ -64,7 +64,7 @@ have poles of the orders $0, 2, 3, 4, 5, 6, 6$ at $p$ and no other poles. They a
 $$ y_1^2 + (c x_1 + e) \, y_1 = x_1^3 + (\text{a polynomial of degree at most } 2 \text{ in } x_1) . $$
 The function $y_2 = y_1 + \frac{1}{2}(c x_1 + e)$ removes the second term on the left, and then a constant added to $x_1$ removes the term with $x_1^2$. The new functions have poles of order $2$ and $3$ as before. We call them $x$ and $y$ again, and this is @eq:rroc-cubic. The orders show that $1, x, y$ are independent, so they form a basis of $L(3p)$.
 
-*Step 2. The roots are distinct.* The sum of the roots is $0$. Suppose that the right side is $(x - a)^2 (x - b)$, and let $w = y/(x - a)$. Then $w^2 = x - b$ has its only pole at $p$, of order $2$. So $w$ has its only pole at $p$, of order $1$. This contradicts $L(p) = \mathbb{C}$.
+*Step 2. The roots are distinct.* Suppose that the right side is $(x - a)^2 (x - b)$, and let $w = y/(x - a)$. Then $w^2 = x - b$ has its only pole at $p$, of order $2$. So $w$ has its only pole at $p$, of order $1$. This contradicts $L(p) = \mathbb{C}$.
 
 *Step 3. The curve is smooth.* Let $F = Y^2 Z - X^3 - A X Z^2 - B Z^3$. If $Z = 0$ on $C$, then $X = 0$, and at $(0 : 1 : 0)$ we have $F_Z = Y^2 \neq 0$. At a point with $Z = 1$ and $F_X = F_Y = 0$ we would have $Y = 0$, and $X$ would be a multiple root of $X^3 + A X + B$. So $C$ is smooth. By @prop:brc-plane-curve-genus it is connected.
 
@@ -76,7 +76,7 @@ The function $y_2 = y_1 + \frac{1}{2}(c x_1 + e)$ removes the second term on the
 @fig:rroc-cubic shows the map. Chapter 7 proves more: every compact surface of genus $1$ is a torus $\mathbb{C}/\Lambda$. For a torus the proposition gives the equation of $\wp$ and $\wp'$ again, up to constant factors.
 
 ::: figure fig:rroc-cubic {fig=g6-rroc-cubic width=0.95}
-The map $\varphi$ of @prop:rroc-genus-one-cubic for the square torus, with $p = 0$. (a) The two closed curves on which $x$ and $y$ are real, in a fundamental square: the solid one through $p$, and the dashed one through half periods. (b) Their images in $y^2 = x^3 - x$. The solid curve is the unbounded branch, with $\varphi(p) = (0 : 1 : 0)$ at infinity, and the dashed one is the oval.
+The map $\varphi$ of @prop:rroc-genus-one-cubic for the square torus, with $p = 0$. (a) The two closed curves on which $x$ and $y$ are real, in a fundamental square: the solid one through $p$, and the dashed one halfway up. (b) Their images in $y^2 = x^3 - x$. The solid curve is the unbounded branch, with $\varphi(p) = (0 : 1 : 0)$ at infinity, and the dashed one is the oval.
 :::
 
 ## Plane curves
@@ -127,7 +127,7 @@ The pairs $(\deg D, l(D))$ allowed by the theorems in genus $4$. Filled dots sat
 :::
 
 ::: check chk:rroc-consequences
-1. Let $g \geq 1$ and $p \in X$. Find $l(K + p)$, and show that $p$ is a base point of $|K + p|$.
+1. Let $p \neq q$ in $X$. Find $l(K + p + q)$ and $l(K + p)$, and deduce that there is a differential with simple poles at $p$ and $q$ and no other poles.
 2. In genus $2$, for which degrees $d$ is $l(D)$ the same for all $D$ of degree $d$, and what is it?
 3. Let $g \geq 2$ and $l(D) \geq 2$ with $\deg D = 2$. What does Clifford's theorem say about $l(D)$?
 :::
