@@ -2,15 +2,13 @@
 title: Summation by Euler and Maclaurin
 ---
 
-Let us find $\zeta(2)$ with a pencil, from very little. Take only the first term of the series, which is $1$. The terms from $n = 2$ on are near the integral $\int_2^\infty x^{-2} \, dx = 0.5$. That gives $1.5$. Now add half of the term at $n = 2$, which is $0.125$, and then $\frac{2}{12} \cdot 2^{-3} = 0.0208333$:
+Let us find $\zeta(2)$ with a pencil. The first term is $1$. The others are near the integral $\int_2^\infty x^{-2} \, dx = 0.5$. Now add half of the term at $n = 2$, which is $0.125$, and then $\frac{2}{12} \cdot 2^{-3} = 0.0208333$:
 $$ 1 + 0.5 + 0.125 + 0.0208333 = 1.6458333 . $$ {#eq:anzf-by-hand}
-The true value is $\frac{\pi^2}{6} = 1.6449341$. The error is $0.0009$. To get this error from the series alone in the usual way, we would add more than one thousand terms. Where do the two corrections come from, and how does one know the error without the true value? The answer also works for complex $s$, also to the left of $\sigma = 1$, and it is the way to compute $\zeta$ in this chapter.
+The true value is $\frac{\pi^2}{6} = 1.6449341$. The error is $0.0009$, and the series needs more than one thousand terms for this. Where do the two corrections come from, and how does one know the error without the true value? The answer works for complex $s$ too, also to the left of $\sigma = 1$.
 
 ## The periodic Bernoulli functions
 
-The corrections come from integration by parts. We need a function whose derivative is $1$ and whose mean value is $0$, then one whose derivative is two times that function, and so on. The Bernoulli numbers $B_j$ of @prop:laur-bernoulli give them. For $k \ge 0$ let
-$$ B_k(x) = \sum_{j = 0}^{k} \binom kj B_j \, x^{k - j} . $$
-The first ones are $B_1(x) = x - \frac12$, $B_2(x) = x^2 - x + \frac16$ and $B_3(x) = x^3 - \frac32 x^2 + \frac12 x$. We use three facts.
+The corrections come from integration by parts. For this we need functions with mean value $0$, each a multiple of the derivative of the next. For $k \ge 0$ let $B_k(x) = \sum_{j = 0}^{k} \binom kj B_j \, x^{k - j}$. The first ones are $B_1(x) = x - \frac12$, $B_2(x) = x^2 - x + \frac16$ and $B_3(x) = x^3 - \frac32 x^2 + \frac12 x$. We use three facts.
 
 1. $B_k'(x) = k B_{k - 1}(x)$, since $(k - j) \binom kj = k \binom{k - 1}{j}$.
 2. $B_k(0) = B_k(1) = B_k$ for $k \ge 2$. The value at $1$ is $\sum_{j \le k} \binom kj B_j$, and the sum over $j \le k - 1$ is $0$ by @prop:laur-bernoulli.
@@ -23,7 +21,7 @@ For $k \ge 1$ the **periodic Bernoulli function** of index $k$ is $\tilde B_k(x)
 So $\tilde B_1(x) = \{x\} - \frac12$, which jumps at the integers. For $k \ge 2$ the second fact makes $\tilde B_k$ continuous, as in @fig:anzf-bernoulli.
 
 ::: figure fig:anzf-bernoulli {fig=t3-anzf-bernoulli width=0.95}
-The first four periodic Bernoulli functions on $[-1, 2]$. The first one jumps at the integers. The others are continuous, and the second and the fourth have their largest absolute value at the integers. Each picture has its own vertical scale.
+The first four periodic Bernoulli functions on $[-1, 2]$. The first one jumps at the integers. The others are continuous. Each picture has its own vertical scale.
 :::
 
 ::: lemma lem:anzf-bernoulli-fourier (The waves in a Bernoulli function)
@@ -50,12 +48,12 @@ First let $m = 1$. On $[n - 1, n]$ integrate by parts with $\tilde B_1(x) = x - 
 $$ \int_{n - 1}^{n} \tilde B_1(x) \, f'(x) \, dx = \tfrac12 \big( f(n) + f(n - 1) \big) - \int_{n - 1}^n f(x) \, dx . $$
 Add this over $n = M + 1, \dots, N$. The sum of the first terms on the right is $\sum_{n = M + 1}^N f(n) - \frac12 (f(N) - f(M))$, and $-B_1 = \frac12$. This is the formula for $m = 1$.
 
-Suppose that the formula holds for $m$ and that $f$ is of class $C^{m + 1}$. On each interval between two integers, $\frac{1}{m + 1} \tilde B_{m + 1}$ has the derivative $\tilde B_m$. It is continuous, and its value at each integer is $\frac{B_{m + 1}}{m + 1}$. So integration by parts gives
+Suppose that the formula holds for $m$ and that $f$ is of class $C^{m + 1}$. On each interval between two integers, $\frac{1}{m + 1} \tilde B_{m + 1}$ has the derivative $\tilde B_m$. It is continuous, with the value $\frac{B_{m + 1}}{m + 1}$ at each integer. So integration by parts gives
 $$ \int_M^N \tilde B_m \, f^{(m)} = \frac{B_{m + 1}}{m + 1} \big( f^{(m)}(N) - f^{(m)}(M) \big) - \frac{1}{m + 1} \int_M^N \tilde B_{m + 1} \, f^{(m + 1)} . $$
 Multiply by $\frac{(-1)^{m + 1}}{m!}$ and put this into the formula for $m$. The result is the formula for $m + 1$.
 :::
 
-The case $m = 1$ is partial summation (@thm:ands-partial-summation) with coefficients $1$. Since $B_3 = B_5 = \cdots = 0$, only $B_1$ and the numbers $B_2, B_4, \dots$ appear. The sum over $k$ does not converge as $m \to \infty$ for most functions, because $|B_{2k}|$ grows like $(2k)!/(2\pi)^{2k}$. The formula is useful because the last integral can be bounded for each $m$. C1 treats this formula for general functions, as a way to correct the trapezoidal rule.
+The case $m = 1$ is partial summation (@thm:ands-partial-summation) with coefficients $1$. For most functions the sum over $k$ does not converge as $m \to \infty$, because $|B_{2k}|$ grows like $(2k)!/(2\pi)^{2k}$. For each fixed $m$ the last integral can be bounded. C1 treats the formula as a correction of the trapezoidal rule.
 
 ## Zeta as a finite sum
 
@@ -73,9 +71,9 @@ The right side of @eq:anzf-zeta-em is meromorphic for $\sigma > -2K - 1$ with it
 For real $s > -2K - 1$ the fraction in @eq:anzf-em-bound is $1$: the error is at most the first term that we leave out. In @eq:anzf-by-hand this is $T_2 = -\frac{1}{720} \cdot 2 \cdot 3 \cdot 4 \cdot 2^{-5} = -0.00104$, against the true error $0.0009$.
 
 ::: proof
-The plan: prove the formula for $\sigma > 1$ from the last theorem, extend it by the identity theorem, and then bound the integral with @eq:anzf-bernoulli-cos.
+We prove the formula for $\sigma > 1$, extend it by the identity theorem, and then bound the integral.
 
-*Step 1: $\sigma > 1$.* Use @eq:anzf-euler-maclaurin for $f(x) = x^{-s}$ on $[N, M]$ with $m = 2K + 2$, and let $M \to \infty$. All values at $M$ tend to $0$. The derivative of order $2K + 2$ is at most a constant times $x^{-\sigma - 2K - 2}$, so the last integral converges. Add $N^{-s}$ to both sides. The value of the integral of $f$ is $\frac{N^{1 - s}}{s - 1}$, and the term with $k = 1$ and the new term $N^{-s}$ add to $\frac12 N^{-s}$. The other odd $k$ give $0$. For $k = 2j$ the term is $-\frac{B_{2j}}{(2j)!} f^{(2j - 1)}(N) = T_j$. So @eq:anzf-zeta-em holds with
+*Step 1: $\sigma > 1$.* Use @eq:anzf-euler-maclaurin for $f(x) = x^{-s}$ on $[N, M]$ with $m = 2K + 2$, and let $M \to \infty$. All values at $M$ tend to $0$, and the last integral converges. Add $N^{-s}$ to both sides. The integral of $f$ is $\frac{N^{1 - s}}{s - 1}$, and the term with $k = 1$ and the new $N^{-s}$ add to $\frac12 N^{-s}$. The other odd $k$ give $0$, since $B_k = 0$. For $k = 2j$ the term is $-\frac{B_{2j}}{(2j)!} f^{(2j - 1)}(N) = T_j$. So @eq:anzf-zeta-em holds with
 $$ R_K = T_{K + 1} - \frac{s (s + 1) \cdots (s + 2K + 1)}{(2K + 2)!} \int_N^\infty \tilde B_{2K + 2}(x) \, x^{-s - 2K - 2} \, dx . $$
 Since $\int_N^\infty x^{-s - 2K - 2} \, dx = \frac{N^{-s - 2K - 1}}{s + 2K + 1}$, the term $T_{K + 1}$ goes under the integral and gives @eq:anzf-em-remainder.
 
@@ -97,18 +95,17 @@ because $B_2 - B_2(x) = x - x^2$. At $s = 0$ the last term is $0$, and $\zeta(0)
 :::
 
 ::: example ex:anzf-zeta-hundred (Zeta at height 100)
-The following table has the true error of the finite sum at $s = \frac12 + 100i$ and the bound @eq:anzf-em-bound.
+The table has the true error of the finite sum at $s = \frac12 + 100i$ and the bound @eq:anzf-em-bound.
 
-| $N$ | $K = 1$: error | bound | $K = 5$: error | bound | $K = 10$: error | bound |
-|---|---|---|---|---|---|---|
-| $20$ | $0.0944$ | $1.11$ | $0.0135$ | $0.0516$ | $0.00133$ | $0.00325$ |
-| $40$ | $0.00404$ | $0.0981$ | $2.4 \cdot 10^{-6}$ | $1.8 \cdot 10^{-5}$ | $2.7 \cdot 10^{-10}$ | $1.1 \cdot 10^{-9}$ |
-| $60$ | $0.00089$ | $0.0237$ | $2.1 \cdot 10^{-8}$ | $1.7 \cdot 10^{-7}$ | $7 \cdot 10^{-14}$ | $1.8 \cdot 10^{-13}$ |
+| $N$ | $K = 5$: error | bound | $K = 10$: error | bound |
+|---|---|---|---|---|
+| $20$ | $0.0135$ | $0.0516$ | $0.00133$ | $0.00325$ |
+| $40$ | $2.4 \cdot 10^{-6}$ | $1.8 \cdot 10^{-5}$ | $2.7 \cdot 10^{-10}$ | $1.1 \cdot 10^{-9}$ |
 
-With $N = 40$ and $K = 10$ we get $\zeta(\frac12 + 100i) = 2.6926199 - 0.0203860i$, and $|\zeta(\frac12 + 100i)| = 2.692697$ to six places. The bound proves these digits. The true errors in the table come from a second computation with $N = 62$ and $K = 20$, whose bound is below $10^{-18}$.
+With $N = 40$ and $K = 10$ we get $\zeta(\frac12 + 100i) = 2.6926199 - 0.0203860i$, and $|\zeta(\frac12 + 100i)| = 2.692697$ to six places. The bound proves these digits. The true errors come from a second computation with $N = 62$ and $K = 20$, whose bound is below $10^{-24}$.
 :::
 
-@fig:anzf-em-error shows the errors for all $N$ up to $100$. For small $N$ a larger $K$ makes the result worse. The factor from $T_k$ to $T_{k + 1}$ is about $\big( \frac{|s| + 2k}{2\pi N} \big)^2$, so the terms fall only when $2\pi N$ is larger than $|s| + 2K$. Section 2.9 uses this to choose $N$ and $K$.
+@fig:anzf-em-error shows more errors. For small $N$ a larger $K$ makes the result worse. The factor from $T_k$ to $T_{k + 1}$ is about $\big( \frac{|s| + 2k}{2\pi N} \big)^2$, so the terms fall only when $2\pi N$ is larger than $|s| + 2K$. Section 2.9 uses this to choose $N$ and $K$.
 
 ::: figure fig:anzf-em-error {fig=t3-anzf-em-error width=0.85}
 The error of the finite sum for $\zeta(\frac12 + 100i)$ against $N$, for $K = 1$ (solid), $K = 5$ (dashed) and $K = 10$ (dotted), on a logarithmic scale. The three curves fall only to the right of $N = 100/2\pi = 15.9$, the thin vertical line.
@@ -126,14 +123,12 @@ Choose $K \ge 0$ with $a > -2K - 1$, and put $N = 1$ in @eq:anzf-zeta-em. For $\
 
 ## A sum of length |t|
 
-The next lemma drops all corrections. The price is a sum with about $|t|$ terms, and the profit is a formula with a short error that is uniform in $s$. Here it is in numbers at $s = \frac12 + 100i$, where $A(x)$ is the sum of $n^{-s}$ for $n \le x$ plus $\frac{x^{1 - s}}{s - 1}$.
+The next lemma drops all corrections and needs a sum with about $|t|$ terms. Here are numbers at $s = \frac12 + 100i$, where $A(x)$ is the sum of $n^{-s}$ for $n \le x$ plus $\frac{x^{1 - s}}{s - 1}$.
 
 | $x$ | $50$ | $100$ | $400$ | $1600$ |
 |---|---|---|---|---|
 | $\lvert \zeta(s) - A(x) \rvert$ | $0.0749$ | $0.0507$ | $0.0250$ | $0.0125$ |
 | the same times $\sqrt x$ | $0.530$ | $0.507$ | $0.500$ | $0.500$ |
-
-Without the term $\frac{x^{1 - s}}{s - 1}$ the error at $x = 1600$ would be $0.40$, since this term has the size $40/100$.
 
 ::: lemma lem:anzf-approximation (Zeta by a sum of length |t|)
 Let $\sigma_1 > 0$. For $0 < \sigma \le \sigma_1$, $s \neq 1$, $x \ge 1$ and $|t| \le 2x$,

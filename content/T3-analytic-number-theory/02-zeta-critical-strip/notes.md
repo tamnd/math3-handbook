@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-Riemann's memoir of 1859 introduced $\zeta(s)$ for complex $s$ [@riemann1859]. It has the functional equation, the function $\xi$, its product over the zeros and the hypothesis on the zeros. It gives little proof for the product. Hadamard proved it in 1893 with his theory of entire functions [@hadamard1893], and it was one of the reasons for that theory. Von Mangoldt gave a proof of Riemann's formula for the number of primes, with the zeros in it, in 1895 [@vonmangoldt1895].
+Riemann's memoir of 1859 introduced $\zeta(s)$ for complex $s$ [@riemann1859]. It has the functional equation, the function $\xi$, its product over the zeros and the hypothesis on the zeros. It gives little proof for the product. Hadamard proved it in 1893 with his theory of entire functions [@hadamard1893]. Von Mangoldt gave a proof of Riemann's formula for the number of primes, with the zeros in it, in 1895 [@vonmangoldt1895].
 
-Phragmén and Lindelöf published their extension of the maximum principle in 1908 [@phragmenlindelof1908]. In the same year Lindelöf used it to bound $\zeta$ in the critical strip [@lindelof1908]. Gram computed fifteen zeros in 1903 with the formula of Euler and Maclaurin [@gram1903]. In 1932 Siegel studied Riemann's papers in the library in Göttingen and published what he found [@siegel1932]. Riemann had computed zeros with a formula that was better than all that was known seventy years later. Apéry's theorem on $\zeta(3)$ is from 1978 [@apery1979].
+Phragmén and Lindelöf published their extension of the maximum principle in 1908 [@phragmenlindelof1908]. In the same year Lindelöf used it to bound $\zeta$ in the critical strip [@lindelof1908]. Gram computed fifteen zeros in 1903 with the formula of Euler and Maclaurin [@gram1903]. In 1932 Siegel published what he had found in Riemann's papers in Göttingen, with the formula @eq:anzf-riemann-siegel [@siegel1932]. Apéry's paper on $\zeta(3)$ appeared in 1979 [@apery1979].
 
 ## Where it goes
 

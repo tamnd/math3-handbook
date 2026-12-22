@@ -2,7 +2,7 @@
 title: Mean values to the right of the critical line
 ---
 
-We have a bound for the largest size of $\zeta(\sigma + it)$, and it is probably not sharp. The usual size is easier to find. The table has the mean of $|\zeta(\sigma + it)|^2$ over $1 \le t \le T$.
+The usual size of $\zeta(\sigma + it)$ is easier to find than the largest size. The table has the mean of $|\zeta(\sigma + it)|^2$ over $1 \le t \le T$.
 
 | $\sigma$ | $T = 10$ | $T = 100$ | $T = 1000$ | $\zeta(2\sigma)$ |
 |---|---|---|---|---|

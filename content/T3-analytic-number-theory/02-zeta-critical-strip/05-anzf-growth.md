@@ -2,7 +2,7 @@
 title: Growth in the strip
 ---
 
-A little to the right of the strip, at $\sigma = 1 + \delta$, $\zeta$ is bounded. A little to the left, at $\sigma = -\delta$, it has the size $|t|^{1/2 + \delta}$ by @eq:anzf-factor and @prop:anzf-factor-size. The exponents of $|t|$ are about $0$ and $\frac12$. It is natural to guess that the exponent at $\sigma = \frac12$ is at most the mean, $\frac14$. Such a guess is right for a rectangle, where the maximum principle gives it. A strip is not bounded, and the maximum principle needs help at infinity.
+A little to the right of the strip, at $\sigma = 1 + \delta$, $\zeta$ is bounded. A little to the left, at $\sigma = -\delta$, it has the size $|t|^{1/2 + \delta}$ by @eq:anzf-factor and @prop:anzf-factor-size. The exponents of $|t|$ are about $0$ and $\frac12$. So one may guess that the exponent at $\sigma = \frac12$ is at most the mean, $\frac14$. The tool for such a guess is the maximum principle. But a strip is not bounded, and the principle needs help at infinity.
 
 ::: example ex:anzf-pl-failure (Bounded on the edges, large inside)
 Let $f(s) = e^{\cos s}$ in the strip $-\frac\pi2 \le \sigma \le \frac\pi2$. Since $\operatorname{Re} \cos(\sigma + it) = \cos \sigma \cosh t$, on both edges $|f(s)| = 1$. On the middle line $f(it) = e^{\cosh t}$. This is $43$ at $t = 2$ and $7.2 \cdot 10^{11}$ at $t = 4$. So a function can be bounded on both edges of a strip and unbounded inside.
@@ -21,16 +21,14 @@ The same holds for the half-strip $a \le \sigma \le b$, $t \ge t_0$, if $|f(s)| 
 This is the **Phragmén-Lindelöf theorem for a strip**. In the example $b - a = \pi$, so $c$ must be smaller than $1$, and $e^{\cos s}$ has $c = 1$. So the condition on $c$ cannot be weakened.
 
 ::: proof
-We multiply $f$ by a function that is a little smaller than $1$ on the strip and that tends to $0$ faster than $f$ can grow. Then a large rectangle is enough.
-
-We may suppose $M > 0$. Let $m = \frac{a + b}{2}$, choose $d$ with $c < d < \frac{\pi}{b - a}$, and let $\varepsilon > 0$. Put $g(s) = f(s) \exp\big( -\varepsilon \cos(d(s - m)) \big)$. For $s$ in the strip, $|d(\sigma - m)| \le \frac{d(b - a)}{2} < \frac\pi2$. With $\kappa = \cos\frac{d(b - a)}{2} > 0$ we get
+We multiply $f$ by a function that is near $1$ and tends to $0$ faster than $f$ can grow. We may suppose $M > 0$. Let $m = \frac{a + b}{2}$, choose $d$ with $c < d < \frac{\pi}{b - a}$, and let $\varepsilon > 0$. Put $g(s) = f(s) \exp\big( -\varepsilon \cos(d(s - m)) \big)$. For $s$ in the strip, $|d(\sigma - m)| \le \frac{d(b - a)}{2} < \frac\pi2$. With $\kappa = \cos\frac{d(b - a)}{2} > 0$ we get
 $$ \operatorname{Re} \cos(d(s - m)) = \cos(d(\sigma - m)) \cosh(dt) \ge \kappa \cosh(dt) > 0 . $$
 So $|g| \le |f|$, and $|g(s)| \le \exp\big( C e^{c|t|} - \frac12 \varepsilon \kappa e^{d|t|} \big)$. Since $d > c$ this tends to $0$ as $|t| \to \infty$. Choose $T$ with $|g(s)| \le M$ for $|t| \ge T$. On the boundary of the rectangle $a \le \sigma \le b$, $|t| \le T$ we have $|g| \le M$, and by @thm:cif-maximum-modulus this holds inside too. So $|g(s)| \le M$ in the whole strip. For fixed $s$ let $\varepsilon \to 0$. Then $g(s) \to f(s)$, and $|f(s)| \le M$. In a half-strip, use the rectangle $t_0 \le t \le T$.
 :::
 
 ## The convexity bound
 
-To use the theorem for $\zeta$ we have two obstacles. The first is the pole at $1$. One can remove it with the factor $s - 1$. We use a half-strip $t \ge 1$, which does not contain the pole. The second is that $\zeta$ is not bounded on the left edge. We divide it by a holomorphic function whose size is the power of $t$ that we expect.
+For $\zeta$ there are two obstacles. The first is the pole at $1$. One can remove it with the factor $s - 1$, or leave it out with a half-strip $t \ge 1$, as we do. The second is that $\zeta$ is not bounded on the left edge. So we divide it by a holomorphic function of the expected size.
 
 ::: theorem thm:anzf-convexity (Convexity bound)
 Let $\varepsilon > 0$. For $0 \le \sigma \le 1$ and $|t| \ge 1$,

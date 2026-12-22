@@ -11,14 +11,14 @@ The table shows the distance from $\log \Gamma(z)$ to $S(z)$.
 | $\lvert \log\Gamma(z) - S(z) \rvert$ | $0.08106$ | $0.00833$ | $0.01636$ | $0.00833$ | $0.01964$ | $0.00589$ |
 | $1/(12 \lvert z \rvert)$ | $0.08333$ | $0.00833$ | $0.01634$ | $0.00832$ | $0.01964$ | $0.00589$ |
 
-The error is close to $\frac{1}{12|z|}$ in all directions of the table, also to the left of the imaginary axis. It cannot stay so on the negative real axis, where $\Gamma$ has poles. So a theorem must keep $z$ away from this ray.
+The error is close to $\frac{1}{12|z|}$ in all these directions. This fails near the negative real axis, where $\Gamma$ has poles, so a theorem must keep $z$ away from this ray.
 
 ## Which logarithm
 
 The plane without $(-\infty, 0]$ is simply connected, and $\Gamma$ has no zero and no pole there. By @cor:cint-log-simply-connected it has a holomorphic logarithm. We write $\log \Gamma(z)$ for the one that is real for $z > 0$.
 
 ::: pitfall pit:anzf-log-gamma (Two logarithms)
-$\log\Gamma(z)$ is not the principal value of the logarithm of the number $\Gamma(z)$. The imaginary part of $\log \Gamma(\frac12 + 10i)$ is $13.03$, and the principal value has an imaginary part in $(-\pi, \pi]$. The function $\log \Gamma$ is continuous on the cut plane, and the principal value jumps each time $\Gamma(z)$ crosses the negative real axis.
+$\log\Gamma(z)$ is not the principal value of the logarithm of the number $\Gamma(z)$. The imaginary part of $\log \Gamma(\frac12 + 10i)$ is $13.03$, and the principal value has an imaginary part in $(-\pi, \pi]$.
 :::
 
 ## The theorem
@@ -37,7 +37,7 @@ Left: the sector $|\arg z| \le \pi - \delta$ for $\delta = \frac\pi6$ and three 
 :::
 
 ::: proof
-The plan is to take the logarithm in Gauss's product and to compute the sum in it by the Euler-Maclaurin formula.
+We take the logarithm in Gauss's product and compute the sum by the Euler-Maclaurin formula.
 
 *Step 1: a finite form.* Let $L_n(z) = \log n! + z \log n - \sum_{j = 0}^n \log(z + j)$. By @eq:gz-gauss, $e^{L_n(z)} \to \Gamma(z)$. Use @eq:anzf-euler-maclaurin with $m = 2$ for $f(x) = \log(x + z)$ on $[0, n]$. Since $f'(x) = \frac{1}{x + z}$ and $f''(x) = -\frac{1}{(x + z)^2}$, the terms with $B_2$ and $\tilde B_2$ are
 $$ \frac{1}{12} \Big( \frac{1}{n + z} - \frac1z \Big) + \frac12 \int_0^n \frac{\tilde B_2(x)}{(x + z)^2} \, dx = - \frac12 \int_0^n \frac{\frac16 - \tilde B_2(x)}{(x + z)^2} \, dx = - R_n(z) , $$
@@ -77,7 +77,7 @@ Here $\log|z| = \log t + O(\frac{1}{t^2})$, and $\arg z = \frac\pi2 - \arctan\fr
 :::
 
 ::: example ex:anzf-gamma-ten (A value of the gamma function)
-At $z = \frac12 + 10i$ the formula gives $\sqrt{2\pi} \, e^{-5\pi} = 3.7775 \cdot 10^{-7}$. By @exr:gz-gamma-critical the exact value is $\sqrt{\pi/\cosh 10\pi}$, which has the same digits. On other lines the error is visible. At $\sigma = 2$ the quotient of $|\Gamma(2 + it)|$ and the main term is $1.0198$ for $t = 5$ and $1.0002$ for $t = 50$.
+At $z = \frac12 + 10i$ the formula gives $\sqrt{2\pi} \, e^{-5\pi} = 3.7775 \cdot 10^{-7}$. By @exr:gz-gamma-critical the exact value is $\sqrt{\pi/\cosh 10\pi}$, which has the same digits. At $\sigma = 2$ the quotient of $|\Gamma(2 + it)|$ and the main term is $1.0198$ for $t = 5$ and $1.0002$ for $t = 50$.
 :::
 
 ::: proposition prop:anzf-factor-size (Size of the factor)

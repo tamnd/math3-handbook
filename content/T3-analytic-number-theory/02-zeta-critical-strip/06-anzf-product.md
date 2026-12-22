@@ -2,7 +2,7 @@
 title: The product over the zeros
 ---
 
-A polynomial is known from its zeros, up to a constant. Is $\zeta$ known from its zeros too? N5 has the tool. Hadamard's theorem writes an entire function of finite order as a product over its zeros. The function $\zeta$ has a pole at $1$, and its trivial zeros belong to the gamma factor. We first remove both.
+A polynomial is known from its zeros, up to a constant. Is $\zeta$ known from its zeros too? Hadamard's theorem writes an entire function of finite order as a product over its zeros. We first remove the pole of $\zeta$ and its trivial zeros.
 
 ## Riemann's xi function
 
@@ -51,7 +51,7 @@ $\zeta$ has infinitely many nontrivial zeros.
 If there were finitely many, @eq:anzf-product would be a polynomial times $e^{A + B's}$ with a constant $B'$. Then $\log \xi(\sigma) = O(\sigma)$ for $\sigma \ge 2$, against @lem:anzf-xi-order.
 :::
 
-For a zero $\frac12 + i\gamma_\rho$ on the critical line and its conjugate, the two factors in @eq:anzf-product-pairs at $s = \frac12 + it$ multiply to $\frac{\gamma_\rho^2 - t^2}{\gamma_\rho^2 + 1/4}$. @fig:anzf-product compares such products with $\xi$. The product with $100$ pairs is still too large at $t = 10$: it gives $0.0519$, and $\xi(\frac12 + 10i) = 0.0380$. The product has the right zeros at once, but its values converge slowly.
+For a zero $\frac12 + i\gamma_\rho$ on the critical line and its conjugate, the two factors in @eq:anzf-product-pairs at $s = \frac12 + it$ multiply to $\frac{\gamma_\rho^2 - t^2}{\gamma_\rho^2 + 1/4}$. @fig:anzf-product compares such products with $\xi$. The product with $100$ pairs is still too large at $t = 10$: it gives $0.0519$, and $\xi(\frac12 + 10i) = 0.0380$.
 
 ::: figure fig:anzf-product {fig=t3-anzf-product width=0.85}
 $\xi(\frac12 + it)$ for $0 \le t \le 16$ (solid), and the product over the first $5$ (dotted), $20$ (dash-dotted) and $100$ (dashed) pairs of zeros. At $t = 0$ all curves are between $0.497$ and $0.499$, and all are $0$ at $t = 14.1347$.
@@ -59,7 +59,7 @@ $\xi(\frac12 + it)$ for $0 \le t \le 16$ (solid), and the product over the first
 
 ## The logarithmic derivative
 
-The product gives the formula on which Chapters 6 and 7 are built.
+Chapters 6 and 7 are built on the next formula.
 
 ::: corollary cor:anzf-log-derivative (The logarithmic derivative of zeta)
 For $s \neq 1$ that is not a zero of $\zeta$,

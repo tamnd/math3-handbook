@@ -79,7 +79,7 @@ We state it without proof [@titchmarsh1986, Chapter 4], [@edwards1974, Chapter 7
 | $500$ | $8$ | $1.72369$ | $1.47260$ | $1.47245$ |
 | $3000$ | $21$ | $3.42545$ | $3.55975$ | $3.55969$ |
 
-At $t = 100$ three cosines give $Z$ to within $0.004$, where the first method needs about $20$ terms for the same error. At $t = 10^{12}$ the sum has $398942$ terms. The large computations of zeros use this formula. The error bound in it has no simple constant, so for proved digits at small height the first method is better.
+At $t = 100$ three cosines give $Z$ to within $0.004$, where the first method needs about $20$ terms for the same error. At $t = 10^{12}$ the sum has $398942$ terms. The large computations of zeros use this formula. An error $O(t^{-3/4})$ without its constant proves no digits, so at small height the first method is better.
 
 ::: check chk:anzf-computing
 1. You want $\zeta(\frac12 + 2000i)$ to ten digits. Which $N$ and $K$ do you try first?

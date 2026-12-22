@@ -4,7 +4,7 @@ title: Poisson's formula for the theta function
 
 The sum $\theta(t) = \sum_{n \in \mathbb{Z}} e^{-\pi n^2 t}$ is easy for large $t$. At $t = 4$ three terms give $\theta(4) = 1 + 2e^{-4\pi} + \cdots = 1.0000070$. At $t = \frac14$ we need more terms:
 $$ \theta\big( \tfrac14 \big) \approx 1 + 2 (0.455938 + 0.043214 + 0.000851 + 0.000003) = 2.000012 . $$
-Why is this so near to $2$? The two numbers are $1.0000070$ and $2.0000139$ to seven places. The second is two times the first. N5 used this relation, $\theta(\frac1t) = \sqrt t \, \theta(t)$, in its proof of the functional equation (@prop:gz-theta), and left its proof to Fourier analysis. This section gives the proof. It needs one general formula, due to Poisson, and Chapter 4 uses that formula again.
+This is two times $\theta(4)$. N5 used the relation $\theta(\frac1t) = \sqrt t \, \theta(t)$ in its proof of the functional equation (@prop:gz-theta), and left its proof to Fourier analysis. Here it follows from a general formula of Poisson, which Chapter 4 uses again.
 
 ## A sum of shifts
 
@@ -16,9 +16,7 @@ This sum has the period $1$, since $x + 1$ gives the same terms in another order
 Left: the shifts $f(n + x)$ of $f(x) = e^{-4\pi x^2}$ (thin) and their sum $F(x)$ (thick). Right: $F(x)$ (thick) with the Fourier sum of $1$ term (dotted), $2$ terms (dashed) and $3$ terms (thin). The largest gaps are $0.5000$, $0.0441$ and $0.0009$.
 :::
 
-For an integrable function $f$ write $\hat f(\xi) = \int_{-\infty}^{\infty} f(x) \, e(-\xi x) \, dx$. For a continuous function $G$ of period $1$ the numbers
-$$ c_k = \int_0^1 G(x) \, e(-kx) \, dx \qquad (k \in \mathbb{Z}) $$
-are its Fourier coefficients. The first step is that a small set of coefficients determines $G$.
+For an integrable function $f$ write $\hat f(\xi) = \int_{-\infty}^{\infty} f(x) \, e(-\xi x) \, dx$. For a continuous function $G$ of period $1$ the numbers $c_k = \int_0^1 G(x) \, e(-kx) \, dx$ are its Fourier coefficients. If they are small, they determine $G$.
 
 ::: lemma lem:anzf-fourier-sum (A function with summable coefficients)
 Let $G$ be continuous on $\mathbb{R}$ with period $1$, and let its Fourier coefficients satisfy $\sum_k |c_k| < \infty$. Then $G(x) = \sum_{k \in \mathbb{Z}} c_k \, e(kx)$ for every real $x$.
@@ -47,7 +45,7 @@ The plan has three steps: $F$ is of class $C^2$, its Fourier coefficients are th
 
 *Step 2.* The series of $F$ converges uniformly on $[0, 1]$, so by @prop:nsp-integral-limit
 $$ \int_0^1 F(x) \, e(-kx) \, dx = \sum_{n \in \mathbb{Z}} \int_0^1 f(n + x) \, e(-kx) \, dx = \sum_{n \in \mathbb{Z}} \int_n^{n + 1} f(u) \, e(-ku) \, du = \hat f(k) . $$
-In the middle we put $u = n + x$ and used $e(-k(u - n)) = e(-ku)$.
+Here $u = n + x$.
 
 *Step 3.* Let $k \neq 0$. Integrate by parts two times over $[0, 1]$. The boundary terms cancel, because $F$, $F'$ and $e(-kx)$ have the period $1$. So
 $$ \hat f(k) = \frac{1}{(2\pi i k)^2} \int_0^1 F''(x) \, e(-kx) \, dx , \qquad |\hat f(k)| \le \frac{\max |F''|}{4\pi^2 k^2} . $$
@@ -72,19 +70,15 @@ For $a = 0$ the first formula is $\theta(\frac1t) = \sqrt t \, \theta(t)$.
 ::: proof
 Let $f(x) = e^{-\pi t x^2}$. The function and its first two derivatives are a polynomial times $e^{-\pi t x^2}$, so the theorem applies. Put $u = \sqrt{\pi t} \, x$ and use @prop:res-gaussian-fourier at $\frac{2\pi\xi}{\sqrt{\pi t}}$:
 $$ \hat f(\xi) = \frac{1}{\sqrt{\pi t}} \int_{-\infty}^\infty e^{-u^2} e^{-2\pi i \xi u/\sqrt{\pi t}} \, du = \frac{1}{\sqrt{\pi t}} \cdot \sqrt\pi \, e^{-\pi \xi^2/t} = \frac{1}{\sqrt t} \, e^{-\pi \xi^2/t} . $$
-This is the first formula, with $x = a$. By Step 1 of the proof above, the left side of @eq:anzf-theta-shift can be differentiated in $a$ term by term. On the right side the terms and their derivatives are at most a constant times $(1 + |n|) \, e^{-\pi n^2/t}$, so this side can be differentiated too. The derivatives are
-$$ -2\pi t \sum_{n \in \mathbb{Z}} (n + a) \, e^{-\pi (n + a)^2 t} = \frac{2\pi i}{\sqrt t} \sum_{n \in \mathbb{Z}} n \, e^{-\pi n^2/t} \, e(na) . $$
-Division by $-2\pi t$ gives the second formula.
+This is the first formula, with $x = a$. By Step 1 of the proof above, its left side can be differentiated in $a$ term by term. On the right side the derivatives of the terms are $O_t(|n| \, e^{-\pi n^2/t})$, so this side can be differentiated too. The derivative of a term on the left is $-2\pi t (n + a) \, e^{-\pi (n + a)^2 t}$, and on the right it has the factor $2\pi i n$. Division by $-2\pi t$ gives the second formula.
 :::
 
 ::: example ex:anzf-theta-small (Theta near 0)
-At $t = 0.01$ the terms of $\theta(t)$ with $|n| \le 26$ still leave an error above $10^{-10}$. By the corollary, $\theta(0.01) = 10 \, (1 + 2e^{-100\pi} + \cdots)$. The second term is $20 e^{-100\pi} < 10^{-135}$. So $\theta(0.01)$ is $10$ with an error below $10^{-134}$, and no computer that adds the first series in ordinary arithmetic can see the difference.
+At $t = 0.01$ the terms of $\theta(t)$ with $|n| \le 26$ still leave an error above $10^{-10}$. By the corollary, $\theta(0.01) = 10 \, (1 + 2e^{-100\pi} + \cdots)$. The second term is $20 e^{-100\pi} < 10^{-135}$. So $\theta(0.01)$ is $10$ with an error below $10^{-134}$.
 :::
 
-The two sides of the formula are in balance at $t = 1$, where $\theta(1) = 1.0864348\ldots$ The larger one of $t$ and $\frac1t$ is at least $1$, so one side of the formula always converges fast.
-
 ::: pitfall pit:anzf-poisson-hypotheses (The formula needs smooth functions)
-The formula can fail or lose its meaning if $f$ jumps. Take $f(x) = 1$ for $0 \le x < 1$ and $f(x) = 0$ elsewhere. The left side of @eq:anzf-poisson is $1$ for all $x$, and $\hat f(0) = 1$, $\hat f(n) = 0$ for $n \neq 0$, so the formula holds. Now change $f(0)$ to $5$. The integrals $\hat f(n)$ do not change, but the left side at $x = 0$ is now $5$. No integral can see one value of a function that is not continuous.
+The formula can fail if $f$ jumps. Change the value of $f(x) = e^{-\pi x^2}$ at $x = 0$ from $1$ to $5$. The integrals $\hat f(n)$ stay the same, but the left side of @eq:anzf-poisson at $x = 0$ grows by $4$.
 :::
 
 ::: check chk:anzf-poisson

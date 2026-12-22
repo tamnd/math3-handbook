@@ -54,7 +54,7 @@ $$ \frac{2\beta}{\beta^2 + \gamma_\rho^2} + \frac{2 (1 - \beta)}{(1 - \beta)^2 +
 This is again more than $0.00966$, so there is no such zero.
 :::
 
-The first zero is at $14.1347\ldots$, so the bound $14$ is near the truth. The proof used no table of zeros, only eleven values of $\zeta$ with proved errors. The same method does not go much higher, because the sum keeps room for about two more low pairs. Section 7.2 counts the zeros up to any height with the argument principle.
+The first zero is at $14.1347\ldots$, so the bound $14$ is near the truth. The proof used no table of zeros, only eleven values of $\zeta$ with proved errors. Section 7.2 counts the zeros up to any height with the argument principle.
 
 ::: check chk:anzf-values
 1. Suppose that we knew only that $\zeta$ has the zero near $14.13$. Which bound for $|\gamma_\rho|$ would Step 3 give for zeros off the line?
