@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/06-nullstellensatz/exercises.md
-source_hash: "07a43481"
+source_hash: "74948962"
 translator: agent
 reviewed_by: ""
 ---
@@ -119,7 +119,7 @@ Có một chứng minh ngắn của định lý không điểm trên một trư�
 :::
 
 ::: exercise exr:nlst-compute {level=2 compute=true}
-Cho $f = x^2 + y^2 - 1$ và $g = x - 1$ trong $\mathbb{Q}[x, y]$. Dùng @alg:nlst-certificate để chứng tỏ rằng $y^2$ nằm trong $(f, g)$, và in ra các hệ số. Tìm $y = uf + vg$ với $N = 0, 1, \dots, 4$. Sau đó chứng minh rằng $y \notin (f, g)$ với mọi $N$, và tìm $V(f, g)$ cùng $\operatorname{rad}(f, g)$.
+Cho $f = x^2 + y^2 - 1$ và $g = x - 1$ trong $\mathbb{Q}[x, y]$. Dùng @alg:nlst-certificate để chứng tỏ rằng $y^2$ nằm trong $(f, g)$, và in ra các hệ số. Tìm $y = uf + vg$ với $N = 0, 1, \dots, 4$. Sau đó chứng minh rằng $y \notin (f, g)$, nên không có chứng chỉ nào với bất kỳ $N$ nào, và tìm $V(f, g)$ cùng $\operatorname{rad}(f, g)$.
 :::
 
 ::: exercise exr:nlst-lean {level=2 lean=true}

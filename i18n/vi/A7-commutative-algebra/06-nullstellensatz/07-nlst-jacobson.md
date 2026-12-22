@@ -1,7 +1,7 @@
 ---
 title: "Vành Jacobson"
 source: content/A7-commutative-algebra/06-nullstellensatz/07-nlst-jacobson.md
-source_hash: "8186a879"
+source_hash: "fa5397a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ trong đó $\mathfrak{m}$ chạy qua các iđêan tối đại chứa $I$. Một
 
 Một trường là một vành Jacobson. Vành $\mathbb{Z}$ cũng vậy. Các iđêan nguyên tố khác không của nó là tối đại, và $(0)$ là giao của tất cả các $(p)$, vì một số nguyên khác không chỉ có hữu hạn ước nguyên tố. Một vành địa phương $(A, \mathfrak{m})$ là một vành Jacobson chỉ khi $\mathfrak{m}$ là iđêan nguyên tố duy nhất của nó. Vậy $\mathbb{Z}_{(p)}$ và $k[[x]]$ không phải là vành Jacobson.
 
-Vậy với một vành Jacobson, các điểm đóng của $\operatorname{Spec} A$ trù mật trong mọi tập con đóng $V(I)$, vì bao đóng của các điểm đóng nằm trong $V(I)$ là tập đóng của $\bigcap_{\mathfrak{m} \supseteq I}\mathfrak{m}$. @fig:nlst-jacobson minh họa điều này cho $\mathbb{Z}[x]$.
+Vậy với một vành Jacobson $A$, các điểm đóng của $\operatorname{Spec} A$ trù mật trong mọi tập con đóng $V(I)$, vì bao đóng của các điểm đóng nằm trong $V(I)$ là tập đóng của $\bigcap_{\mathfrak{m} \supseteq I}\mathfrak{m}$. @fig:nlst-jacobson minh họa điều này cho $\mathbb{Z}[x]$.
 
 ::: figure fig:nlst-jacobson {fig=a7-nlst-jacobson width=0.85}
 Các điểm đóng của $\operatorname{Spec}\mathbb{Z}[x]$, ứng với các số nguyên tố $2$, $3$, $5$ và $7$. Các điểm tô đặc trên cột phía trên $p$ là các điểm đóng $(p, x - r)$ với các thặng dư $r$ modulo $p$. Các điểm lớn hơn nằm trên đường cong của $x^2 + 1$. Một điểm rỗng phía trên $3$ hoặc $7$ là điểm đóng $(p, x^2 + 1)$, có trường thặng dư với $p^2$ phần tử. Mỗi đường cong và mỗi cột đều có vô hạn điểm đóng, và giao của các iđêan tối đại này là iđêan nguyên tố của đường cong hay của cột đó.
