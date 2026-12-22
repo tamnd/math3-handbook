@@ -9434,6 +9434,153 @@
     vi: [các nghiệm cơ bản của toán tử vi phân]
   home: N7/12-schwartz-distributions/07-lcvx-fundamental
   prerequisites: [distributional-derivative, dirac-delta-distribution]
+# N9 Partial Differential Equations, Chapter 5
+- id: similarity-solution
+  term:
+    en: similarity solution
+    vi: nghiệm tự đồng dạng
+  forms:
+    en: [similarity solutions]
+    vi: [các nghiệm tự đồng dạng]
+  home: N9/05-heat-equation/01-pht-opening
+  prerequisites: [heat-equation]
+  mathlib: none
+- id: infinite-propagation-speed
+  term:
+    en: infinite speed of propagation
+    vi: tốc độ lan truyền vô hạn
+  forms:
+    en: [infinite speed]
+    vi: [tốc độ vô hạn]
+  home: N9/05-heat-equation/02-pht-cauchy
+  prerequisites: [heat-equation, cauchy-problem]
+  mathlib: none
+- id: duhamel-principle
+  term:
+    en: Duhamel's principle
+    vi: nguyên lý Duhamel
+  home: N9/05-heat-equation/03-pht-duhamel
+  prerequisites: [heat-equation, cauchy-problem]
+  mathlib: none
+- id: space-time-cylinder
+  term:
+    en: space-time cylinder
+    vi: hình trụ không-thời gian
+  forms:
+    en: [space-time cylinders]
+    vi: [các hình trụ không-thời gian]
+  home: N9/05-heat-equation/05-pht-maximum
+  prerequisites: [heat-equation]
+  mathlib: none
+- id: parabolic-boundary
+  term:
+    en: parabolic boundary
+    vi: biên parabolic
+  forms:
+    en: [parabolic boundaries]
+    vi: [các biên parabolic]
+  home: N9/05-heat-equation/05-pht-maximum
+  prerequisites: [space-time-cylinder]
+  mathlib: none
+- id: tychonoff-heat-example
+  term:
+    en: Tychonoff's example
+    vi: ví dụ của Tychonoff
+  home: N9/05-heat-equation/07-pht-tychonoff
+  prerequisites: [heat-equation, cauchy-problem]
+  mathlib: none
+- id: smoothing-effect
+  term:
+    en: smoothing effect
+    vi: hiệu ứng làm trơn
+  forms:
+    en: [smoothing effects]
+    vi: [các hiệu ứng làm trơn]
+  home: N9/05-heat-equation/08-pht-smoothing
+  prerequisites: [heat-equation]
+  mathlib: none
+# N9 Partial Differential Equations, Chapter 4
+- id: newtonian-potential
+  term:
+    en: Newtonian potential
+    vi: thế vị Newton
+  forms:
+    en: [Newtonian potentials]
+    vi: [các thế vị Newton]
+  home: N9/04-green-poisson/01-pgn-opening
+  prerequisites: [locally-integrable-function, laplacian]
+  mathlib: none
+- id: poisson-equation
+  term:
+    en: "Poisson's equation"
+    vi: phương trình Poisson
+  forms:
+    en: [Poisson equation]
+    vi: [phương trình của Poisson]
+  home: N9/04-green-poisson/01-pgn-opening
+  prerequisites: [laplacian]
+  mathlib: none
+- id: greens-function-laplacian
+  term:
+    en: "Green's function of the Laplacian"
+    vi: hàm Green của toán tử Laplace
+  forms:
+    en: ["Green's functions of the Laplacian"]
+    vi: [các hàm Green của toán tử Laplace]
+  home: N9/04-green-poisson/02-pgn-representation
+  prerequisites: [dirichlet-problem, harmonic-function]
+  mathlib: none
+- id: method-of-images
+  term:
+    en: method of images
+    vi: phương pháp ảnh
+  forms:
+    en: [image method]
+    vi: [phương pháp ảnh điện]
+  home: N9/04-green-poisson/03-pgn-half-space
+  prerequisites: [greens-function-laplacian]
+  mathlib: none
+- id: poisson-kernel-ball
+  term:
+    en: Poisson kernel for the ball
+    vi: nhân Poisson của hình cầu
+  forms:
+    en: [Poisson kernels for balls]
+    vi: [các nhân Poisson của hình cầu]
+  home: N9/04-green-poisson/04-pgn-ball
+  prerequisites: [greens-function-laplacian, dirichlet-problem]
+  mathlib: none
+- id: kelvin-transform
+  term:
+    en: Kelvin transform
+    vi: biến đổi Kelvin
+  forms:
+    en: [Kelvin transforms]
+    vi: [phép biến đổi Kelvin]
+  home: N9/04-green-poisson/05-pgn-consequences
+  prerequisites: [harmonic-function]
+  mathlib: none
+- id: perron-method
+  term:
+    en: "Perron's method"
+    vi: phương pháp Perron
+  forms:
+    en: [Perron method]
+    vi: [phương pháp của Perron]
+  home: N9/04-green-poisson/06-pgn-perron
+  prerequisites: [dirichlet-problem, poisson-kernel-ball]
+  mathlib: none
+- id: regular-boundary-point
+  term:
+    en: regular boundary point
+    vi: điểm biên chính quy
+  forms:
+    en: [regular boundary points]
+    vi: [các điểm biên chính quy]
+  home: N9/04-green-poisson/06-pgn-perron
+  prerequisites: [perron-method]
+  mathlib: none
+
 # N8 Fourier Analysis, Chapter 12: First applications to differential equations.
 - id: heat-kernel
   term:
