@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp"
 source: content/D4-probabilistic-method/11-derandomization/02-drnd-conditional.md
-source_hash: "058577e9"
+source_hash: "9a6a9a9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mục này phát biểu phương pháp ở dạng tổng quát và áp dụng n�
 
 Cho $\Omega = \Omega_1 \times \dots \times \Omega_n$ là một tích các không gian xác suất hữu hạn, với $n \ge 1$ và xác suất tích, nên các tọa độ $\omega_1, \dots, \omega_n$ độc lập. Với các giá trị $a_1, \dots, a_j$, gọi $A(a_1, \dots, a_j)$ là biến cố $\{\omega_1 = a_1, \dots, \omega_j = a_j\}$, với $A() = \Omega$.
 
-::: definition def:drnd-conditional-method (Phương pháp kỳ vọng có điều kiện)
+::: definition def:drnd-conditional-method (Phương pháp kỳ vọng có điều kiện) {lean="none: an algorithm on probability spaces; algorithms are not modeled"}
 Cho $X \colon \Omega \to \mathbb{R}$ là một biến ngẫu nhiên trên một tích $\Omega = \Omega_1 \times \dots \times \Omega_n$ các không gian xác suất hữu hạn. **Phương pháp kỳ vọng có điều kiện** lần lượt chọn $a_1 \in \Omega_1, \dots, a_n \in \Omega_n$. Ở bước $j$, trong các giá trị $a$ với $\mathbb{P}(\omega_j = a) > 0$, nó lấy một giá trị làm cực đại
 $$ \mathbb{E}[X \mid A(a_1, \dots, a_{j-1}, a)] , $$
 và nó trả về điểm $(a_1, \dots, a_n)$. Để làm $X$ nhỏ, nó lấy một giá trị làm cực tiểu trung bình này.
@@ -32,7 +32,7 @@ Phương pháp tính nhiều nhất $\sum_j \lvert \Omega_j \rvert$ trung bình 
 
 ## Các lát cắt lớn
 
-::: theorem thm:drnd-max-cut (Các lát cắt lớn trong thời gian tuyến tính)
+::: theorem thm:drnd-max-cut (Các lát cắt lớn trong thời gian tuyến tính) {lean="none: the statement is about an algorithm and its running time, which are not modeled"}
 Cho $G$ là một đồ thị với $n$ đỉnh và $m$ cạnh. @alg:drnd-max-cut tìm một lát cắt của $G$ với ít nhất $m/2$ cạnh trong thời gian $O(n + m)$.
 :::
 
@@ -69,7 +69,7 @@ Phép kiểm thử chạy nó trên 1000 đồ thị ngẫu nhiên với ít hơ
 
 Như trong Chương 5, một công thức $k$-SAT có các biến Boole $x_1, \dots, x_n$ và các mệnh đề, mỗi mệnh đề là phép “hoặc” của $k$ literal trên $k$ biến khác nhau; một literal là $x_i$ hoặc $\neg x_i$. Một phép gán ngẫu nhiên đều vi phạm một mệnh đề với xác suất $2^{-k}$, nên trung bình nó thỏa $(1 - 2^{-k}) m$ mệnh đề.
 
-::: theorem thm:drnd-max-sat (Phần lớn các mệnh đề của một công thức)
+::: theorem thm:drnd-max-sat (Phần lớn các mệnh đề của một công thức) {lean="none: the statement is about an algorithm and its running time, which are not modeled"}
 Cho $k \ge 1$, và cho $\varphi$ là một công thức $k$-SAT với $n$ biến và $m$ mệnh đề. @alg:drnd-max-sat tìm một phép gán thỏa ít nhất $(1 - 2^{-k}) m$ mệnh đề của $\varphi$, trong thời gian $O(k n m)$.
 :::
 
@@ -98,7 +98,7 @@ Trong @fig:drnd-maxsat, tỉ lệ giảm dần về phía $7/8$ khi $m/n$ tăng,
 
 Chương 1 đã tính số trung bình các $K_k$ đơn sắc trong một phép tô màu ngẫu nhiên của $K_n$ (@eq:fmm-ramsey-mean). Phương pháp đạt được con số này.
 
-::: proposition prop:drnd-ramsey-coloring (Các phép tô màu $K_n$ bằng kỳ vọng có điều kiện)
+::: proposition prop:drnd-ramsey-coloring (Các phép tô màu $K_n$ bằng kỳ vọng có điều kiện) {lean="none: the statement is about an algorithm and its running time, which are not modeled"}
 Cho $2 \le k \le n$. Có một thuật toán tô các cạnh của $K_n$ màu đỏ và màu xanh với nhiều nhất $\binom{n}{k} 2^{1 - \binom{k}{2}}$ bản sao đơn sắc của $K_k$, trong thời gian $O\big( k^3 \binom{n}{k} \big)$. Với $k$ cố định, thời gian này là $O(n^k)$.
 :::
 

@@ -25,7 +25,7 @@ The gap on one side is simpler. By @ex:ctm-bridge the limit of $\mathbb{P}(\sqrt
 :::
 
 ::: example ex:dnsk-quakes (The times of large earthquakes)
-The catalogue of @ex:ppp-quiet-months has $457$ earthquakes in the $30$ years from $1990$ to $2019$. If they form a homogeneous Poisson process, then given their number the times are independent and uniform on the $30$ years (@prop:ppp-conditional). The largest gap between $F_n$ and the diagonal is $D_n = 0.03028$. So $\sqrt n \, D_n = 0.647$, and $1 - K(0.647) = 0.80$. The test does not reject the constant rate. It looks at the long run of the record. It does not see that some earthquakes come in pairs within a day, as Chapter 5 found.
+The catalogue of @ex:ppp-quiet-months has $457$ earthquakes in the $30$ years from $1990$ to $2019$. If they form a homogeneous Poisson process, then given their number the times are independent and uniform on the $30$ years (@prop:ppp-conditional). Rescale the $30$ years to $[0, 1]$. The largest gap between $F_n$ and the diagonal is $D_n = 0.03028$. So $\sqrt n \, D_n = 0.647$, and $1 - K(0.647) = 0.80$. The test does not reject the constant rate. It looks at the long run of the record. It does not see that some earthquakes come in pairs within a day, as Chapter 5 found.
 :::
 
 ## Parameters from the same data {#sec:dnsk-fitted link=P2}

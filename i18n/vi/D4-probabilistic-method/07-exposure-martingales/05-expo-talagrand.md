@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Talagrand
 source: content/D4-probabilistic-method/07-exposure-martingales/05-expo-talagrand.md
-source_hash: "88ec27b9"
+source_hash: "880764b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Cho $\Omega = \{1, \dots, 5\}^2$, $A = \{(1, 3), (3, 1), (5, 5)\}$ và $x = (3, 
 
 Khoảng cách lồi lớn khi mọi cách đặt trọng số lên các tọa độ đều để $x$ ở xa $A$. Bổ đề sau chứng minh một chiều của điều này.
 
-::: lemma lem:expo-weights (Trọng số cho cận dưới)
+::: lemma lem:expo-weights (Trọng số cho cận dưới) {lean="none: Cauchy-Schwarz on the convex hull; the proof is long with the API of Mathlib"}
 Cho $A \subseteq \Omega$ khác rỗng, $x \in \Omega$, và cho $a \in \mathbb{R}^N$ thỏa $a_i \ge 0$ với mỗi $i$ và $|a| = 1$. Khi đó
 $$ d_T(x, A) \ge \min_{y \in A} \sum_{i : x_i \ne y_i} a_i . $$
 :::
@@ -42,7 +42,7 @@ Cho $v = \sum_{y \in A} \mu_y u(x, y)$ với $\mu_y \ge 0$ và $\sum_y \mu_y = 1
 
 Cho $\xi = (\xi_1, \dots, \xi_N)$ là một điểm ngẫu nhiên của $\Omega$ có các tọa độ độc lập. Với $A \subseteq \Omega$, ta viết $\mathbb{P}(A)$ thay cho $\mathbb{P}(\xi \in A)$. Định lý sau là **bất đẳng thức Talagrand**.
 
-::: theorem thm:expo-talagrand (Bất đẳng thức Talagrand)
+::: theorem thm:expo-talagrand (Bất đẳng thức Talagrand) {lean="none: Talagrand's inequality is not in Mathlib; the induction is long"}
 Cho $A \subseteq \Omega$ với $\mathbb{P}(A) > 0$. Khi đó
 $$ \mathbb{E}\big[ e^{d_T(\xi, A)^2/4} \big] \le \frac{1}{\mathbb{P}(A)} , $$ {#eq:expo-talagrand-moment}
 và với mỗi $t \ge 0$,
@@ -51,7 +51,7 @@ $$ \mathbb{P}(A) \, \mathbb{P}\big( d_T(\xi, A) \ge t \big) \le e^{-t^2/4} . $$ 
 
 Chứng minh cần một sự kiện từ giải tích.
 
-::: lemma lem:expo-exponent (Một cận cho phép quy nạp)
+::: lemma lem:expo-exponent (Một cận cho phép quy nạp) {lean="none: a real inequality whose proof is a case study of a function; the proof is long"}
 Với $0 \le r \le 1$, có một $\lambda \in [0, 1]$ thỏa $r^{-\lambda} e^{(1 - \lambda)^2/4} \le 2 - r$, trong đó ta quy ước $r^{-0} = 1$ cả khi $r = 0$.
 :::
 
@@ -97,7 +97,7 @@ Một hàm $f \colon \Omega \to \{0, 1, 2, \dots\}$ là một **hàm có chứng
 
 Các tọa độ của $y$ trong $I$ chứng nhận rằng $f \ge s$, bất kể các tọa độ khác ra sao. Độ dài của một dãy con tăng dài nhất là một hàm có chứng nhận: $s$ số hạng của một dãy con tăng chứng nhận rằng độ dài ít nhất là $s$. Số cạnh của $G(n, p)$ là một hàm có chứng nhận, với chứng nhận là $s$ cặp của $s$ cạnh.
 
-::: theorem thm:expo-certifiable (Sự tập trung của hàm có chứng nhận)
+::: theorem thm:expo-certifiable (Sự tập trung của hàm có chứng nhận) {lean="none: rests on thm:expo-talagrand"}
 Cho $f$ là một hàm có chứng nhận, với $|f(x) - f(x')| \le 1$ mỗi khi $x$ và $x'$ khác nhau ở một tọa độ, và đặt $X = f(\xi)$. Với mỗi số nguyên $b \ge 1$ và mỗi $t > 0$,
 $$ \mathbb{P}\big( X \le b - t\sqrt{b} \big) \, \mathbb{P}(X \ge b) \le e^{-t^2/4} . $$ {#eq:expo-certifiable}
 :::
@@ -112,7 +112,7 @@ vì $|I| \le b$. Điều này đúng với mỗi $z \in A$, nên @lem:expo-weigh
 
 Nhắc lại rằng một [[median|trung vị]] của $X$ là một số $m$ thỏa $\mathbb{P}(X \le m) \ge 1/2$ và $\mathbb{P}(X \ge m) \ge 1/2$. Một biến $X$ nhận giá trị nguyên có một trung vị nguyên, đó là số nguyên nhỏ nhất $m$ thỏa $\mathbb{P}(X \le m) \ge 1/2$. Với số này, $\mathbb{P}(X \ge m) = 1 - \mathbb{P}(X \le m - 1) > 1/2$.
 
-::: corollary cor:expo-median (Sự tập trung quanh trung vị)
+::: corollary cor:expo-median (Sự tập trung quanh trung vị) {lean="none: rests on thm:expo-certifiable"}
 Cho $f$ và $X$ như trong @thm:expo-certifiable, cho $m$ là một trung vị nguyên của $X$, và cho $t > 0$.
 
 1. Nếu $m \ge 1$ thì $\mathbb{P}(X \le m - t\sqrt{m}) \le 2 e^{-t^2/4}$.

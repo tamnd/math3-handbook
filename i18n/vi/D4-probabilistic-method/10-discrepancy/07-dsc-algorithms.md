@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán"
 source: content/D4-probabilistic-method/10-discrepancy/07-dsc-algorithms.md
-source_hash: "eb877e85"
+source_hash: "4f3b37ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chứng minh của @thm:dsc-spencer xét cả $2^n$ phép tô màu, như @alg:ds
 
 Bansal đưa ra một thuật toán ngẫu nhiên chạy trong thời gian đa thức và tìm được một phép tô màu có độ lệch $O(\sqrt{n})$ cho $n$ tập trên $n$ điểm [@bansal2010]. Thuật toán của ông di chuyển một vectơ trong $[-1, 1]^n$ theo các bước ngẫu nhiên nhỏ. Nó chọn phân phối của mỗi bước bằng cách giải một bài toán quy hoạch nửa xác định, và bổ đề tô màu một phần cho thấy bài toán đó có nghiệm. Lovett và Meka tìm ra một bước đi đơn giản hơn, không cần quy hoạch nửa xác định và cũng không cần định lý nào về sự tồn tại của các phép tô màu [@lovettmeka2015]. Bước chính của họ là một phép tô màu một phần với các phần tử thực.
 
-::: proposition prop:dsc-lovett-meka (Lovett và Meka)
+::: proposition prop:dsc-lovett-meka (Lovett và Meka) {lean="none: a randomized algorithm with Gaussian walks; algorithms are not modeled"}
 Cho $v_1, \dots, v_m$ là các vectơ trong $\mathbb{R}^n$, cho $x_0 \in [-1, 1]^n$, và cho $c_1, \dots, c_m \ge 0$ là các số với
 $$ \sum_{i=1}^{m} \exp(-c_i^2/16) \le \frac{n}{16} . $$
 Cho $\delta > 0$. Có một thuật toán ngẫu nhiên tìm được, với xác suất ít nhất $1/10$, một điểm $x \in [-1, 1]^n$ với $\lvert (x - x_0) \cdot v_i \rvert \le c_i \lVert v_i \rVert$ với mỗi $i$ và $\lvert x_j \rvert \ge 1 - \delta$ với ít nhất $n/2$ chỉ số $j$. Thời gian chạy của nó là đa thức theo $m$, $n$ và $1/\delta$.

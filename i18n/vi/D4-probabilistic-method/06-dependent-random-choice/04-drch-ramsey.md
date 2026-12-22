@@ -1,7 +1,7 @@
 ---
 title: Số Ramsey của đồ thị hai phía thưa
 source: content/D4-probabilistic-method/06-dependent-random-choice/04-drch-ramsey.md
-source_hash: "956ce03a"
+source_hash: "387e77f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $H$ có $k$ đỉnh. Khi đó $H$ là một đồ thị con của $K_k$, nê
 
 Với các đồ thị thưa, tình hình khác hẳn. Burr và Erdős [@burrerdos1975] phỏng đoán rằng $r(H) \le c(\Delta) \, n$ với mọi đồ thị $H$ có $n$ đỉnh và bậc lớn nhất $\Delta$, trong đó $c(\Delta)$ chỉ phụ thuộc vào $\Delta$. Chvátal, Rödl, Szemerédi và Trotter đã chứng minh điều này, và một số đồ thị hai phía cần $c(\Delta) \ge 2^{c \Delta}$ với một hằng số $c > 0$ [@foxsudakov2011, Section 6]. Với đồ thị hai phía, lựa chọn ngẫu nhiên phụ thuộc cho một cận có dạng $2^{c \Delta} n$.
 
-::: theorem thm:drch-ramsey-bipartite (Đồ thị hai phía có bậc bị chặn)
+::: theorem thm:drch-ramsey-bipartite (Đồ thị hai phía có bậc bị chặn) {lean="none: rests on dependent random choice for colorings and an embedding; the proof is long"}
 Cho $H$ là một đồ thị hai phía có $n$ đỉnh và bậc lớn nhất $\Delta \ge 1$. Khi đó
 $$ r(H) \le \Delta \, 2^{\Delta + 3} \, n \le 2^{2 \Delta + 3} \, n . $$
 :::
@@ -76,7 +76,7 @@ Bước 1 chọn cùng một tập ngẫu nhiên $A$ như @thm:drch-lemma, nhưn
 Các hình lập phương $Q_3$ và $Q_4$, các từ có trọng số chẵn tô màu nhấn và các từ có trọng số lẻ vẽ bằng mực. (a) $Q_3$ có 8 đỉnh chia thành hai phần 4 đỉnh, và 12 cạnh. (b) $Q_4$ có 16 đỉnh chia thành hai phần 8 đỉnh, và 32 cạnh.
 :::
 
-::: corollary cor:drch-cube (Số Ramsey của các hình lập phương)
+::: corollary cor:drch-cube (Số Ramsey của các hình lập phương) {lean="none: rests on thm:drch-ramsey-bipartite"}
 Với mỗi $d \ge 1$,
 $$ r(Q_d) \le d \, 2^{2d + 3} . $$
 :::

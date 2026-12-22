@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề tô màu một phần"
 source: content/D4-probabilistic-method/10-discrepancy/03-dsc-partial.md
-source_hash: "b6976086"
+source_hash: "7cceb562"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Hai phép tô màu $\chi_1$ và $\chi_2$ thuộc hộp ở giữa của @fig:dsc
 
 Cận sau đây tìm ra một hộp có nhiều phép tô màu từ các trọng số đặt trên các giá trị của các tọa độ của nó.
 
-::: proposition prop:dsc-box-count (Một hộp có nhiều phép tô màu)
+::: proposition prop:dsc-box-count (Một hộp có nhiều phép tô màu) {lean="none: an entropy argument with pigeonhole over boxes; the proof is long"}
 Cho $n \ge 1$, $m \ge 1$ và $c > 0$. Cho $\chi$ là một phép tô màu ngẫu nhiên đều của $[n]$, và cho $B_1, \dots, B_m$ là các số nguyên phụ thuộc vào $\chi$. Với mỗi $i$, cho $w_i \colon \mathbb{Z} \to [0, 1]$ là một hàm với $\sum_{k \in \mathbb{Z}} w_i(k) \le 1$ và $w_i(B_i) > 0$ với mọi $\chi$. Nếu
 $$ \sum_{i=1}^{m} \mathbb{E} \left[ \log_2 \frac{1}{w_i(B_i)} \right] \le \frac{c n}{2} , $$ {#eq:dsc-box-condition}
 thì có một $b \in \mathbb{Z}^m$ thỏa $B = b$ với ít nhất $2^{(1 - c) n - 1}$ phép tô màu.
@@ -75,7 +75,7 @@ Hàm $f_n(\alpha) = \frac{1}{n} \log_2 \sum_{i \le \alpha n} \binom{n}{i}$ với
 
 Tổng $\chi(S_i)$ có độ lệch chuẩn $\sqrt{\lvert S_i \rvert} \le \sqrt{n}$. Vì vậy ta lấy các hộp có bề rộng $2 \Delta$ với $\Delta = \lambda \sqrt{n}$. Bất đẳng thức Hoeffding làm cho $B_i \ne 0$ hiếm khi xảy ra nếu $\lambda$ lớn.
 
-::: lemma lem:dsc-partial-general (Bổ đề tô màu một phần)
+::: lemma lem:dsc-partial-general (Bổ đề tô màu một phần) {lean="none: rests on prop:dsc-box-count"}
 Cho $n \ge 1$ và $m \ge 1$, cho $\mathcal{S}$ là một hệ gồm $m$ tập trên một tập $X$ có $n$ điểm, và cho $\lambda \ge 2$ với
 $$ m \, e^{-\lambda^2/2} \left( \frac{\lambda^2}{\ln 2} + 6 \right) \le \frac{n}{5} . $$ {#eq:dsc-partial-condition}
 Khi đó $X$ có một phép tô màu một phần $y$ với ít nhất $n/10$ điểm được tô màu và $\lvert y(S_i) \rvert < \lambda \sqrt{n}$ với mỗi $i$.
@@ -101,7 +101,7 @@ Cho $\chi_1$ là một phép tô màu trong hộp này. Với $n \ge 8$ ta có $
 
 Điều kiện @eq:dsc-partial-condition đòi hỏi $m e^{-\lambda^2/2}$ là một bội nhỏ của $n$. Vì vậy khi $m$ lớn hơn $n$ nhiều, số $\lambda$ phải có cỡ $\sqrt{\ln(m/n)}$. Với $m \ge n$, một cách chọn thuận tiện cho định lý sau.
 
-::: theorem thm:dsc-partial-coloring (Các phép tô màu một phần)
+::: theorem thm:dsc-partial-coloring (Các phép tô màu một phần) {lean="none: rests on lem:dsc-partial-general"}
 Cho $m \ge n \ge 1$, và cho $\mathcal{S}$ là một hệ gồm $m$ tập trên một tập $X$ có $n$ điểm. Khi đó $X$ có một phép tô màu một phần $y$ với ít nhất $n/10$ điểm được tô màu và
 $$ \lvert y(S_i) \rvert < 4 \sqrt{n \ln(2m/n)} \quad \text{với mỗi } i . $$ {#eq:dsc-partial-bound}
 :::

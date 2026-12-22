@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Paley-Zygmund
 source: content/D4-probabilistic-method/03-second-moment/02-smm-paley.md
-source_hash: "2fc5af9a"
+source_hash: "b050406f"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Vì $\mathbb{E}[X^2] \ge (\mathbb{E} X)^2$, cận này không bao giờ tệ hơ
 
 Một [[permutation|hoán vị]] $\sigma$ của $[n]$ có một điểm bất động $i$ khi $\sigma(i) = i$. Một hoán vị không có điểm bất động nào là một [[derangement|hoán vị không điểm cố định]] (@def:derangement). Cho $\sigma$ có phân phối đều trên $n!$ hoán vị, và gọi $F$ là số điểm bất động của nó.
 
-::: proposition prop:smm-fixed-points (Điểm bất động)
+::: proposition prop:smm-fixed-points (Điểm bất động) {lean="none: random permutations as a probability space and their moments; the proof is long"}
 Cho $n \ge 2$. Khi đó $\mathbb{E} F = 1$, $\mathbb{E}[F^2] = 2$ và $\operatorname{Var} F = 1$. Cận của @thm:smm-second-moment cho $\mathbb{P}(F = 0)$ bằng 1, trong khi @thm:smm-paley-zygmund cho
 $$ \mathbb{P}(F > \theta) \ge \frac{(1 - \theta)^2}{2} \quad \text{với } 0 \le \theta < 1 , \qquad \text{do đó} \quad \mathbb{P}(F \ge 1) \ge \frac{1}{2} . $$
 :::

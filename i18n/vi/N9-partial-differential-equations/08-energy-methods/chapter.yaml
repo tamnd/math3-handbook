@@ -1,0 +1,9 @@
+title: "Phương pháp năng lượng và tính duy nhất"
+budget: 31
+concepts: [energy-method, dirichlet-integral, dirichlet-principle-laplacian, wave-energy, finite-propagation-speed, backward-uniqueness, equipartition-of-energy, crank-nicolson-scheme]
+figures: [n9-pne-opening, n9-pne-dirichlet, n9-pne-hadamard, n9-pne-cone, n9-pne-influence, n9-pne-log-convex, n9-pne-damped, n9-pne-string, n9-pne-crank]
+sources: [evans2010, john1982, strauss2008, green1828, riemann1851, hadamard1906b, hilbert1904b, courant1950, friedrichslewy1928, courant1928, cranknicolson1947, weierstrass1870, mathlib2026]
+source: content/N9-partial-differential-equations/08-energy-methods/chapter.yaml
+source_hash: "e1c98f8f"
+translator: agent
+reviewed_by: ""

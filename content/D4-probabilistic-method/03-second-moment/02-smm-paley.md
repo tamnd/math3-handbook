@@ -25,7 +25,7 @@ Since $\mathbb{E}[X^2] \ge (\mathbb{E} X)^2$, this is never worse than @eq:smm-s
 
 A [[permutation|permutation]] $\sigma$ of $[n]$ has a fixed point $i$ when $\sigma(i) = i$. A permutation with no fixed point is a [[derangement|derangement]] (@def:derangement). Let $\sigma$ be uniform among the $n!$ permutations, and let $F$ be the number of its fixed points.
 
-::: proposition prop:smm-fixed-points (Fixed points)
+::: proposition prop:smm-fixed-points (Fixed points) {lean="none: random permutations as a probability space and their moments; the proof is long"}
 Let $n \ge 2$. Then $\mathbb{E} F = 1$, $\mathbb{E}[F^2] = 2$ and $\operatorname{Var} F = 1$. The bound of @thm:smm-second-moment on $\mathbb{P}(F = 0)$ is 1, while @thm:smm-paley-zygmund gives
 $$ \mathbb{P}(F > \theta) \ge \frac{(1 - \theta)^2}{2} \quad \text{for } 0 \le \theta < 1 , \qquad \text{so} \quad \mathbb{P}(F \ge 1) \ge \frac{1}{2} . $$
 :::

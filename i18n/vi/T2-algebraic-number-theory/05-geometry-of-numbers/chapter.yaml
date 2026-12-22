@@ -1,0 +1,9 @@
+title: "Hình học của các số theo Minkowski"
+budget: 31
+concepts: [euclidean-lattice, lattice-covolume, blichfeldt-lemma, minkowski-convex-body-theorem, linear-forms-theorem, canonical-embedding-number-field, minkowski-bound, hermite-theorem-discriminant]
+figures: [t2-geon-opening, t2-geon-bases, t2-geon-blichfeldt, t2-geon-minkowski, t2-geon-sharp, t2-geon-real-field, t2-geon-body, t2-geon-bound, t2-geon-discriminants]
+sources: [gauss1831a, hermite1857, minkowski1891, minkowski1896, blichfeldt1914, odlyzko1990, miccianciogoldwasser2002, peikert2016, stewarttall2015, marcus2018, neukirch1999, mathlib2026]
+source: content/T2-algebraic-number-theory/05-geometry-of-numbers/chapter.yaml
+source_hash: "7259cb28"
+translator: agent
+reviewed_by: ""

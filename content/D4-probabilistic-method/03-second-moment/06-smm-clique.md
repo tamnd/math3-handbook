@@ -14,7 +14,7 @@ Let $k_0 = k_0(n)$ be the largest $k$ with $f(k) \ge 1$. @fig:smm-clique-f shows
 The mean number $f(k)$ of cliques of size $k$ in $G(1000, 1/2)$, on the scale $\log_2$, for $k = 1, \dots, 21$. The maximum is at $k = 7$. The last $k$ with $f(k) \ge 1$ is $k_0 = 15$. The dashed line marks $2 \log_2 1000 = 19.93$.
 :::
 
-::: proposition prop:smm-clique-k0 (The point where the mean falls below 1)
+::: proposition prop:smm-clique-k0 (The point where the mean falls below 1) {lean="none: real estimates of `f(k)` near `2 log_2 n`; the proof is long"}
 1. For $1 \le k < n$,
 $$ \frac{f(k + 1)}{f(k)} = \frac{n - k}{(k + 1) \, 2^k} . $$ {#eq:smm-clique-ratio}
 If $k \ge \frac32 \log_2 n$, this ratio is at most $n^{-1/2}$.
@@ -36,7 +36,7 @@ By the first moment, $\mathbb{P}(\omega(G) \ge k) = \mathbb{P}(X_k > 0) \le f(k)
 
 ## The second moment of the clique count
 
-::: lemma lem:smm-clique-variance (The variance of the clique count)
+::: lemma lem:smm-clique-variance (The variance of the clique count) {lean="none: the variance of the clique count in `G(n, 1/2)`; the proof is long"}
 For all large $n$ and each $k$ with $\frac32 \log_2 n \le k \le 2 \log_2 n + 1$,
 $$ \mathbb{P}(\omega(G) < k) = \mathbb{P}(X_k = 0) \le \frac{2}{f(k)} + \frac{4 k^4}{n} . $$ {#eq:smm-clique-lemma}
 :::
@@ -61,7 +61,7 @@ Pairs with a small overlap are almost independent, and they cost $O(k^4/n)$. Pai
 
 ## Two values
 
-::: theorem thm:smm-clique-two-point (Two-point concentration of the clique number)
+::: theorem thm:smm-clique-two-point (Two-point concentration of the clique number) {lean="none: rests on lem:smm-clique-variance"}
 For all large $n$ there is an integer $k \in \{k_0 - 1, k_0\}$ such that
 $$ \mathbb{P}\bigl( \omega(G(n, 1/2)) \in \{k, k + 1\} \bigr) \ge 1 - 3 n^{-1/4} - \frac{4 (2 \log_2 n + 1)^4}{n} . $$
 In particular, $\omega(G(n, 1/2)) / (2 \log_2 n) \to 1$ in probability.
@@ -81,7 +81,7 @@ A random variable that takes one of two values whp shows **two-point concentrati
 
 For most $n$ the two values reduce to one. Call $n$ good when $f(k_0) \ge \ln n$ and $f(k_0 + 1) \le 1 / \ln n$.
 
-::: corollary cor:smm-clique-one-value (One value for most $n$)
+::: corollary cor:smm-clique-one-value (One value for most $n$) {lean="none: rests on thm:smm-clique-two-point"}
 For all large good $n$,
 $$ \mathbb{P}\bigl( \omega(G(n, 1/2)) = k_0 \bigr) \ge 1 - \frac{3}{\ln n} - \frac{4 (2 \log_2 n + 1)^4}{n} . $$
 The number of $n \le N$ that are not good is $O(N \ln \ln N / \ln N)$.

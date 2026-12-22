@@ -488,6 +488,8 @@ symbols:
         meaning: the function cos(2 pi t|xi|) of xi, the factor of the position in the wave equation, as C_t
       - scope: T2/09-cyclotomic-fields
         meaning: the part of the ideal classes of order p on which \sigma_a is multiplication by a^i, as C_i
+      - scope: G7/10-grassmannians
+        meaning: 'the Schubert cell of a set I of pivot columns, as C_I'
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -753,6 +755,10 @@ symbols:
         meaning: the quadratic form a p^2 + 2b pq + c q^2 of the terms of order 2; also a closed box in the balance law
       - scope: D5/13-list-decoding
         meaning: 'the interpolation polynomial Q(x, y) of a list decoder'
+      - scope: C6/04-filters
+        meaning: 'the matrix of the normal equations for a filter design, the weighted integrals of cos(j omega) cos(k omega)'
+      - scope: G7/10-grassmannians
+        meaning: 'the quadratic form of the Klein quadric in the Plücker coordinates of a line'
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -778,6 +784,8 @@ symbols:
         meaning: the adjustment coefficient of the ruin probability, and the distance to the nearest point
       - scope: P4/06-chains-queues
         meaning: 'the sum of the mean holding times along the jump chain; in Section 6.8 the routing matrix'
+      - scope: C6/04-filters
+        meaning: 'the covariance matrix of the last L input samples'
       - scope: G7/11-cubic-surfaces
         meaning: 'the part of a cubic form with degree 1 in x, y and degree 2 in z, w, for two skew lines'
   - latex: 'H'
@@ -844,6 +852,8 @@ symbols:
         meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
       - scope: T2/09-cyclotomic-fields
         meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
+      - scope: G7/10-grassmannians
+        meaning: 'a condition on lines in space in the Schubert calculus, as \sigma_1 for "meets a given line"'
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -1043,6 +1053,8 @@ symbols:
         meaning: the mutual coherence of the dictionary A
       - scope: P4/12-continuous-martingales
         meaning: 'the drift of a Brownian motion, its mean per unit of time'
+      - scope: C6/04-filters
+        meaning: 'the step of the least mean squares algorithm'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1339,6 +1351,8 @@ symbols:
         meaning: 'the bound for the weighted degree of the interpolation polynomial'
       - scope: C6/08-image-processing
         meaning: the linear map that sends an image to its forward differences along the rows and the columns
+      - scope: C6/04-filters
+        meaning: 'the wanted amplitude of a filter'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -2622,6 +2636,8 @@ symbols:
         meaning: the score of a sample of size n, the derivative of the log-likelihood in the parameter
       - scope: N9/11-fourier-fundamental
         meaning: sin(2 pi t|xi|)/(2 pi|xi|), the transform of the wave kernel, as S_t(xi)
+      - scope: C6/04-filters
+        meaning: 'the power spectral density of a wide-sense stationary sequence x at the frequency omega'
   # N1 Calculus, Chapter 9
   - latex: 'T_{.}'
     meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
@@ -2642,6 +2658,8 @@ symbols:
         meaning: the operator with the Fourier multiplier m, u -> F^{-1}(m hat u), as T_m
       - scope: P4/12-continuous-martingales
         meaning: 'the first time at which a path is at the level a or in the set A, as T_a and T_A'
+      - scope: G7/10-grassmannians
+        meaning: 'the line of the points [sa : ta] with a fixed vector a, a common transversal of three lines, as T_a'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -2985,6 +3003,8 @@ symbols:
         scope: D5/01-codes-channel
       - scope: A7/09-hilbert-samuel
         meaning: the degree of the Hilbert-Samuel polynomial of a module M
+      - scope: G7/10-grassmannians
+        meaning: 'the dimension of the Schubert cell C_I, the number of the pairs (i, j) with i in I, j not in I and i < j, as d(I)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -3223,6 +3243,8 @@ symbols:
         meaning: a base of a root system, the set of the simple roots
       - scope: C6/02-sampling
         meaning: the step of a uniform quantizer
+      - scope: G7/10-grassmannians
+        meaning: 'the determinant that decides whether four lines in space have exactly two common transversals'
       - scope: G7/11-cubic-surfaces
         meaning: 'the form of degree 5 whose zeros are the tritangent planes through a line of a cubic surface'
   # N2 Multivariable Calculus, Chapter 13
@@ -3331,6 +3353,8 @@ symbols:
         meaning: the i-th fundamental weight, as \omega_i
       - scope: G6/09-uniformization
         meaning: the harmonic function on Omega \ D with the value 1 on the boundary of the disc D and 0 on the boundary of Omega, as \omega_\Omega
+      - scope: C6/04-filters
+        meaning: 'the end omega_p of the passband, the start omega_s of the stopband, and the cutoff omega_c'
   # N2 Multivariable Calculus, Chapter 12
   - latex: 'ds'
     meaning: the arc length element of a curve, the speed times dt
@@ -3860,6 +3884,8 @@ symbols:
         meaning: a Brownian motion, with the value B_t at the time t
       - scope: P4/11-brownian-paths
         meaning: a Brownian motion, with the value B_t at the time t
+      - scope: G7/10-grassmannians
+        meaning: 'the symmetric bilinear form of the Klein quadric, which is 0 for two lines that meet'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -4274,6 +4300,8 @@ symbols:
         meaning: 'the time that a path x on [0, 1] spends above 0, as A(x)'
       - scope: C6/05-z-transform
         meaning: 'the denominator of the transfer function H, as A(z)'
+      - scope: C6/04-filters
+        meaning: the amplitude of a linear-phase filter, a real function whose size is the gain, as A(omega)
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -4401,6 +4429,8 @@ symbols:
     local:
       - scope: F5/10-arithmetical-hierarchy
         meaning: the relations with n alternating blocks of quantifiers, the first universal, in front of a decidable relation
+      - scope: G7/10-grassmannians
+        meaning: 'the plane of the lines through a point a, as \Pi_a, or of the lines in a plane h, as \Pi_h'
   - latex: '\hat{0}'
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
@@ -4421,6 +4451,8 @@ symbols:
         meaning: the Minkowski functional of a set C, p_C(x) = inf of the t > 0 with x in tC
       - scope: P4/08-branching-processes
         meaning: the probability that an individual has k children
+      - scope: G7/10-grassmannians
+        meaning: 'a Plücker coordinate of a subspace, as p_I, or of a line, as p_{ij}'
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -4447,6 +4479,8 @@ symbols:
         meaning: for an effective divisor D, the meromorphic differentials with residue 0 and a pole of order at most D(p) + 1 at each p
       - scope: A9/08-weyl-group
         meaning: the Weyl group of the root system Phi, as W(Phi)
+      - scope: C6/04-filters
+        meaning: 'the weight of an error in the design of a filter, at a frequency omega or at a point x'
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -4554,6 +4588,8 @@ symbols:
         meaning: the map I tensor M to M that sends a tensor m to am, for an ideal I of the ring
       - scope: T2/01-number-fields
         meaning: the group mu_K of the roots of unity in a number field K
+      - scope: C6/04-filters
+        meaning: 'the weights of Lagrange''s formula on the reference, one over the product of the differences'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -5389,6 +5425,8 @@ symbols:
         meaning: the Dirichlet integral of v, as D(v), and the integral of the product of the gradients of u and v, as D(u, v)
       - scope: T2/04-ramification
         meaning: the decomposition group of a prime P in a Galois extension, as D(P)
+      - scope: C6/04-filters
+        meaning: 'the wanted amplitude of a filter at the frequency omega'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -5971,6 +6009,8 @@ symbols:
         meaning: the relative distance of the inner code, as delta_0
       - scope: C6/10-compressed-sensing
         meaning: the restricted isometry constant of order k of a matrix, as \delta_k
+      - scope: C6/04-filters
+        meaning: 'the largest error delta_p in the passband and delta_s in the stopband of a specification'
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -6168,6 +6208,8 @@ symbols:
         meaning: the largest gap between two samples that follow each other
       - scope: P4/13-donsker
         meaning: 'the length of a time interval in a modulus of continuity'
+      - scope: C6/04-filters
+        meaning: 'the unit impulse, and the level of the error in the exchange method'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -7188,6 +7230,8 @@ symbols:
         meaning: the constant c_phi = r'/s of an isogeny phi, nonzero exactly when phi is separable
       - scope: G5/06-singular-homology
         meaning: the rank c_n of the free group C_n of a chain complex, and the constant path c_x at a point x
+      - scope: C6/04-filters
+        meaning: 'the autocovariance of a wide-sense stationary sequence x, as c_x[k]'
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -7768,6 +7812,8 @@ symbols:
         meaning: 'the unknown polynomials of the Berlekamp-Welch algorithm'
       - scope: P4/13-donsker
         meaning: 'an exponential variable with the mean 1'
+      - scope: C6/04-filters
+        meaning: 'the smallest largest error of a weighted approximation on a compact set'
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -7998,6 +8044,8 @@ symbols:
     local:
       - scope: A9
         meaning: the free Lie algebra on a set X; with an index m, its part of degree m
+      - scope: G7/10-grassmannians
+        meaning: 'the variety of the lines on a surface X, as \mathcal{L}(X)'
   # N6 Measure, Chapter 10
   - latex: 'L^1_{\mathrm{loc}}(\mathbb{R}^n)'
     meaning: the space of locally integrable functions on \mathbb{R}^n
@@ -8088,6 +8136,8 @@ symbols:
         meaning: 'the first time at the distance rho from 0, as S_rho'
       - scope: G7/06-plane-curves
         meaning: the space of the forms of degree d in x, y, z, with 0, as S_d
+      - scope: C6/04-filters
+        meaning: 'the power spectral density of a wide-sense stationary sequence x, as S_x'
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -8847,6 +8897,8 @@ symbols:
         meaning: 'the motion after a stopping time, with the start 0'
       - scope: N9/11-fourier-fundamental
         meaning: the forward fundamental solution of the wave operator
+      - scope: C6/04-filters
+        meaning: 'the weight of an error in the design of a filter'
       - scope: G7/11-cubic-surfaces
         meaning: 'the space of the cubic forms in three variables that are 0 at six points of the plane'
   # P3 Probability Theory, Chapter 9, symbol tables
@@ -8928,6 +8980,8 @@ symbols:
         meaning: the distance from 0
       - scope: D5/13-list-decoding
         meaning: 'a fraction of errors, the relative radius of a ball'
+      - scope: C6/04-filters
+        meaning: 'the ratio of neighboring taps of the Wiener filter in the example, 0.626789'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -9766,6 +9820,8 @@ symbols:
         meaning: the multiplier e^(-4 pi^2 i t|xi|^2) of the free Schrödinger equation, as h_t
       - scope: G7/06-plane-curves
         meaning: the determinant of the matrix of the second derivatives of a form F, as h_F
+      - scope: C6/04-filters
+        meaning: 'the taps of the learning filter at the time n'
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -11265,3 +11321,16 @@ symbols:
     meaning: the wave operator with speed 1, the second derivative in t minus the Laplacian in x
     concept: wave-equation
     volume: N9
+  # G7 Algebraic Varieties, Chapter 10
+  - latex: 'G_I'
+    meaning: the chart of a Grassmannian where the Plücker coordinate p_I is not 0
+    concept: grassmannian-variety
+    volume: G7
+  - latex: '\mathrm{Fl}(.)'
+    meaning: the variety of the chains of subspaces of given dimensions, as \mathrm{Fl}(1, 2; 4)
+    concept: flag-variety
+    volume: G7
+  - latex: 'X_I'
+    meaning: the Schubert variety of a set I of pivot columns, the closure of the cell C_I
+    concept: schubert-variety
+    volume: G7

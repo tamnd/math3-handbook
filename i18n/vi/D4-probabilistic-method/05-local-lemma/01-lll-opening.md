@@ -1,7 +1,7 @@
 ---
 title: Đồ thị phụ thuộc của các biến cố
 source: content/D4-probabilistic-method/05-local-lemma/01-lll-opening.md
-source_hash: "5603cb67"
+source_hash: "a306e3aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $A_1, \dots, A_n$ là các biến cố của một không gian xác suất. 
 
 Trong các ứng dụng của chương này, mỗi biến cố phụ thuộc vào một số biến trong một họ các biến độc lập, và đồ thị nối hai biến cố khi chúng có chung một biến.
 
-::: lemma lem:lll-variables (Biến cố của các tập biến rời nhau)
+::: lemma lem:lll-variables (Biến cố của các tập biến rời nhau) {lean="none: independence of events from disjoint sets of variables; the proof is long with the API of Mathlib"}
 Cho $X_1, \dots, X_m$ là [[independent-random-variables|các biến ngẫu nhiên độc lập]], mỗi biến có hữu hạn giá trị. Với mỗi $i \in [n]$, cho $S_i \subseteq [m]$ và cho $A_i$ là một biến cố được xác định bởi các biến $X_v$ với $v \in S_i$. Khi đó đồ thị trên $[n]$ nối $i \ne j$ khi $S_i \cap S_j \ne \emptyset$ là một đồ thị phụ thuộc của các biến cố $A_1, \dots, A_n$.
 :::
 

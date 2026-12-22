@@ -14,7 +14,7 @@ and $k/n$ times it gives the dots of @fig:gnp-sparse.
 One sample of $G(1000, 0.5/1000)$ (seed 2026). (a) The eight largest components, all trees. (b) The fraction of the vertices in components with $k$ vertices (bars) against the limit $k^{k - 1} c^{k - 1} e^{-ck} / k!$ (dots).
 :::
 
-::: theorem thm:gnp-subcritical (The subcritical phase)
+::: theorem thm:gnp-subcritical (The subcritical phase) {lean="none: exploration of components and branching estimates; the proof is long"}
 Let $0 < c < 1$, let $p = c/n$, and let $\alpha = c - 1 - \ln c$. Then $\alpha > 0$, and for every constant $K > 1/\alpha$, whp
 
 1. every component of $G(n, p)$ has at most one cycle, and
@@ -25,7 +25,7 @@ The proof first rules out components with two cycles, and then shows that no com
 
 A theta graph is two vertices joined by three internally disjoint paths. A figure eight is two cycles with one common vertex. A dumbbell is two disjoint cycles and a path that joins them.
 
-::: lemma lem:gnp-two-cycles (Two cycles in one component)
+::: lemma lem:gnp-two-cycles (Two cycles in one component) {lean="none: a structural lemma on connected graphs with long case analysis"}
 Let $F$ be a connected graph with $e_F \ge v_F + 1$. Then $F$ contains a theta graph, a figure eight or a dumbbell. Each of these with $k$ vertices has $k + 1$ edges, and its vertices can be listed as $v_1, \dots, v_k$ so that $v_1 v_2, \dots, v_{k - 1} v_k$ are edges and the two other edges are $v_1 v_a$ and $v_k v_b$ for some $a, b$.
 :::
 
@@ -59,7 +59,7 @@ The constant $1/\alpha$ is right: the largest component has $(1 + o(1)) \ln n / 
 
 ## Short cycles
 
-::: proposition prop:gnp-cycles-poisson (Short cycles are Poisson)
+::: proposition prop:gnp-cycles-poisson (Short cycles are Poisson) {lean="none: rests on the method of moments"}
 Let $c > 0$, $p = c/n$, and let $Y_k$ be the number of cycles of length $k$ in $G(n, p)$, for a fixed $k \ge 3$. Then $Y_k$ tends in law to the Poisson law with mean $\lambda_k = c^k / (2k)$. In particular $\mathbb{P}(G(n, c/n) \text{ has no triangle}) \to e^{-c^3/6}$.
 :::
 

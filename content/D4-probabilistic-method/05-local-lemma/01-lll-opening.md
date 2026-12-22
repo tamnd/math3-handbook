@@ -18,7 +18,7 @@ The complete graph on $[n]$ is a dependency graph of events for any events, sinc
 
 In the uses of this chapter each event depends on some of a family of independent variables, and the graph joins two events that share a variable.
 
-::: lemma lem:lll-variables (Events of disjoint sets of variables)
+::: lemma lem:lll-variables (Events of disjoint sets of variables) {lean="none: independence of events from disjoint sets of variables; the proof is long with the API of Mathlib"}
 Let $X_1, \dots, X_m$ be [[independent-random-variables|independent random variables]], each with finitely many values. For each $i \in [n]$ let $S_i \subseteq [m]$, and let $A_i$ be an event determined by the variables $X_v$ with $v \in S_i$. Then the graph on $[n]$ that joins $i \ne j$ when $S_i \cap S_j \ne \emptyset$ is a dependency graph of events for $A_1, \dots, A_n$.
 :::
 
