@@ -1,0 +1,12 @@
+key: steinweiss1959
+type: article
+authors: [Elias M. Stein, Guido Weiss]
+title: An extension of a theorem of Marcinkiewicz and some of its applications
+journal: Journal of Mathematics and Mechanics
+volume: 8
+number: 2
+year: 1959
+pages: 263-284
+doi: 10.1512/iumj.1959.8.58019
+open: true
+note: Extends the interpolation theorem of Marcinkiewicz to operators whose weak bounds are known only on indicator functions, and applies it to the Hilbert transform of a set.
