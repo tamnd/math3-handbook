@@ -66,6 +66,9 @@ example (F G : ℝ → ℝ) (hF : ∀ x, F x ≤ 1)
 ```
 :::
 
+::: lean exr:sim-lean
+:::
+
 ::: exercise exr:sim-envelope-compute {level=2 compute=true}
 Use the function `Reject` of `examples/P1/sampling` to sample $\operatorname{Beta}(2, 4)$ with the uniform proposal, once with the right constant $M = 2.109375$ and once with $M = 1.5$, which breaks @eq:sim-envelope near the mode. Draw $10^5$ samples each time and compare the means and the distances $D_n$ with the bound $1.36 / \sqrt n$. Which law does the second sampler draw?
 :::

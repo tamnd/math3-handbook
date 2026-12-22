@@ -66,7 +66,7 @@ The person $P$ shook the hand of every person except $P$ and the partner of $P$.
 Send $P$ and $Q$ home and look at the $2n$ people who stay. Each of them shook the hand of $P$, since only $Q$ did not, and none of them shook the hand of $Q$. So each count drops by exactly 1. The $2n - 1$ people who stay, other than Mr Smith, said $1, 2, \dots, 2n - 1$ before, so now they say $0, 1, \dots, 2n - 2$, which are different. The smaller party has $n - 1$ invited couples and satisfies the conditions, so by the induction hypothesis Mrs Smith shook $n - 1$ hands in it. In the full party she shook one more, the hand of $P$. So she shook $n$ hands.
 :::
 
-For the party of the puzzle, $n = 4$, and Mrs Smith shook 4 hands. The guess was right, but only the proof tells us why, and the proof tells more: the induction sends home the couples $8$ and $0$, then $7$ and $1$, then $6$ and $2$, then $5$ and $3$. It also fixes who shook whose hand, as @fig:atk-handshake shows.
+For the party of the puzzle, $n = 4$, and Mrs Smith shook 4 hands. The guess was right, but only the proof tells us why. The proof tells even more: the induction sends home the couples $8$ and $0$, then $7$ and $1$, then $6$ and $2$, then $5$ and $3$. It also fixes who shook whose hand, as @fig:atk-handshake shows.
 
 ::: figure fig:atk-handshake {fig=d11-atk-handshake}
 The only party that fits the puzzle. Each person is marked with the number of hands that person shook, and Mr Smith with S. Partners sit side by side, joined by a dashed line. The couples are $8$ and $0$, $7$ and $1$, $6$ and $2$, $5$ and $3$, and Mrs Smith, marked 4, with Mr Smith. Two people shook hands exactly when they are not partners and their numbers add up to at least 9, with S counted as 4.

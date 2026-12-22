@@ -1,7 +1,7 @@
 ---
 title: Đại số trên một đơn tử
 source: content/F6-category-theory/08-monads/03-mnd-algebras.md
-source_hash: "b6377511"
+source_hash: "5a257be7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một phần tử của $T(X)$ là một biểu thức hình thức theo các ph
 Cho $(T, \eta, \mu)$ là một đơn tử trên $\mathcal{C}$. Một **đại số** trên $T$ là một cặp $(X, a)$ gồm một vật $X$ và một cấu xạ $a \colon T(X) \to X$, gọi là ánh xạ cấu trúc, sao cho
 $$ a \circ \eta_X = 1_X , \qquad a \circ \mu_X = a \circ T(a) . $$
 Một cấu xạ đại số $f \colon (X, a) \to (Y, b)$ là một cấu xạ $f \colon X \to Y$ với $f \circ a = b \circ T(f)$.
+:::
+
+::: lean def:mnd-algebra
 :::
 
 Luật thứ nhất nói rằng tính giá trị của một phần tử đơn lẻ thì được lại chính phần tử đó. Luật thứ hai nói rằng ta có thể tính giá trị một biểu thức lồng nhau theo hai cách: làm phẳng nó bằng $\mu_X$ rồi tính giá trị, hoặc tính giá trị các biểu thức bên trong rồi đến biểu thức bên ngoài. @fig:mnd-algebra lần theo cả hai luật cho phép cộng trên $\mathbb{Z}/3\mathbb{Z}$.

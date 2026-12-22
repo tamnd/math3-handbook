@@ -1,0 +1,5 @@
+title: Harmonic forms and the Hodge decomposition on a surface
+budget: 36
+concepts: [harmonic-differential, square-integrable-form, weyl-lemma, hodge-decomposition-surface, differential-second-kind, differential-third-kind, dirichlet-principle]
+figures: [g6-hodg-opening, g6-hodg-harmonic-torus, g6-hodg-projection, g6-hodg-three-spaces, g6-hodg-mollify, g6-hodg-bump, g6-hodg-second-kind, g6-hodg-third-kind, g6-hodg-energy]
+sources: [green1828, riemann1851, riemann1857, weierstrass1870, schwarz1870, hilbert1900, weyl1913, weyl1940, hodge1941, courant1950, donaldson2011, forster1981, mathlib2026]

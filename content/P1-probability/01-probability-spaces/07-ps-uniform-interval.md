@@ -18,6 +18,9 @@ $$ \mathbb{P}([c, d]) = d - c \quad \text{for all } 0 \le c \le d \le 1 . $$
 A point $\omega$ chosen with this probability is a point uniform in $[0, 1]$.
 :::
 
+::: lean def:uniform-interval
+:::
+
 The definition asks for something that we have not built. It fixes the values on intervals only, and a Borel set can be far more complicated than a union of intervals. Does such a measure exist, and is it unique? Both answers are yes.
 
 ::: theorem thm:uniform-interval-exists (Existence of the uniform probability)
@@ -49,6 +52,9 @@ Let $\mathbb{P}$ be the uniform probability on $[0, 1]$.
 2. For example, $[c, d] = (c, d) \cup \{c\} \cup \{d\}$ for $c < d$, a disjoint union. By part 1 and finite additivity, $\mathbb{P}((c, d)) = \mathbb{P}([c, d]) = d - c$. The half-open intervals work in the same way.
 3. List $C = \{x_1, x_2, \ldots\}$ without repetition. Then $C$ is the disjoint union of the sets $\{x_k\}$, and countable additivity gives $\mathbb{P}(C) = \sum_k 0 = 0$. The rationals of $[0, 1]$ form a countable set.
 4. This is countable additivity, with the values of part 2.
+:::
+
+::: lean prop:ps-uniform-consequences
 :::
 
 Part 3 is a surprise at first. The rationals lie everywhere in $[0, 1]$: each interval, however short, contains one. Yet a uniform point is a rational with probability 0. The irrationals have the probability 1.
@@ -88,6 +94,9 @@ $$ \frac{\ell / 2}{\pi d / 4} = \frac{2 \ell}{\pi d} . $$
 4. | draw $x$ uniform in $[0, d/2]$ and an angle $\theta$ uniform in $[0, \pi/2]$
 5. | if $x \le \frac{\ell}{2} \sin\theta$, set $h = h + 1$
 6. return the estimate $2 \ell n / (d h)$ of $\pi$
+:::
+
+::: lean alg:buffon
 :::
 
 The Go function below runs the loop of @alg:buffon. It does not use $\pi$ to draw the angle: it draws a point of the unit square until the point falls in the quarter disc, and the angle of that point is uniform. So the program gives an honest estimate of $\pi$ that uses only the needles.

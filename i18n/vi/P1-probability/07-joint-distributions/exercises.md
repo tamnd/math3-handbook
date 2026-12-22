@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/07-joint-distributions/exercises.md
-source_hash: "40dd499f"
+source_hash: "9209570e"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,6 +78,9 @@ example {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω} {X Y : Ω → ℝ}
     cov[X, Y; μ] = 0 := by
   sorry
 ```
+:::
+
+::: lean exr:jd-lean-covariance
 :::
 
 ::: exercise exr:jd-bertrand-sim {level=2 compute=true}

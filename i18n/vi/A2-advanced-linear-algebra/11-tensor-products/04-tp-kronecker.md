@@ -1,7 +1,7 @@
 ---
 title: Tích tensor của các ánh xạ và tích Kronecker
 source: content/A2-advanced-linear-algebra/11-tensor-products/04-tp-kronecker.md
-source_hash: "c3aaa615"
+source_hash: "2242d49a"
 translator: agent
 reviewed_by: ""
 ---
@@ -125,7 +125,7 @@ $$ (I_n \otimes A + B^{\mathsf T} \otimes I_m) \operatorname{vec} X = \operatorn
 cỡ $mn$.
 
 ::: corollary cor:tp-sylvester (Khi nào phương trình Sylvester có một nghiệm duy nhất)
-Cho $A$ và $B$ là các ma trận vuông phức. Phương trình $AX + XB = C$ có đúng một nghiệm $X$ với mọi $C$ khi và chỉ khi không có trị riêng $\lambda$ nào của $A$ và trị riêng $\mu$ nào của $B$ thỏa mãn $\lambda + \mu = 0$, tức là khi $A$ và $-B$ không có trị riêng chung.
+Cho $A$ và $B$ là các ma trận vuông phức. Phương trình $AX + XB = C$ có đúng một nghiệm $X$ với mọi $C$ khi và chỉ khi không có trị riêng $\lambda$ nào của $A$ và trị riêng $\mu$ nào của $B$ thỏa mãn $\lambda + \mu = 0$. Một cách tương đương, $A$ và $-B$ không có trị riêng chung.
 :::
 
 ::: proof

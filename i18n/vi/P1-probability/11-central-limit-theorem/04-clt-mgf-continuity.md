@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh mômen và giới hạn
 source: content/P1-probability/11-central-limit-theorem/04-clt-mgf-continuity.md
-source_hash: "f6a96b80"
+source_hash: "21c9f995"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Cho $c_n$ là các số thực với $c_n \to c$. Khi đó $\big(1 + \frac{c_n}{
 Với $n$ lớn ta có $|c_n| < \frac n2$, nên $1 + \frac{c_n}{n} > \frac12$ và lôgarit xác định. Với $|y| \le \frac12$, khai triển Taylor của $\ln(1 + y)$ cho $|\ln(1 + y) - y| \le y^2$. Với $y = \frac{c_n}{n}$,
 $$ \Big| n \ln\Big(1 + \frac{c_n}{n}\Big) - c_n \Big| \le \frac{c_n^2}{n} \to 0 , $$
 vì $c_n$ bị chặn. Vậy $n \ln(1 + \frac{c_n}{n}) \to c$, và hàm mũ liên tục.
+:::
+
+::: lean lem:clt-exp-limit
 :::
 
 Cận $|\ln(1 + y) - y| \le y^2$ với $|y| \le \frac12$ suy ra từ chuỗi $\ln(1 + y) - y = -\frac{y^2}{2} + \frac{y^3}{3} - \cdots$. Các số hạng sau số hạng đầu có giá trị tuyệt đối không vượt quá $\frac{y^2}{2}(|y| + |y|^2 + \cdots) \le \frac{y^2}{2}$.

@@ -27,6 +27,7 @@ On $G = (\mathbb{Z}/2\mathbb{Z})^n$ the elements are lists $x = (x_1, \dots, x_n
 $$ \chi_a(x) = (-1)^{a \cdot x} , \qquad a \cdot x = a_1 x_1 + \dots + a_n x_n , \qquad a \in (\mathbb{Z}/2\mathbb{Z})^n . $$ {#eq:fagr-walsh-character}
 The $2^n \times 2^n$ matrix $W_n$ with the entries $(-1)^{a \cdot x}$ has only the entries $1$ and $-1$. The map $f \mapsto W_n f$ is the **Walsh-Hadamard transform**:
 $$ (W_n f)(a) = \sum_{x} (-1)^{a \cdot x} f(x) = 2^n \hat f(\chi_a) . $$ {#eq:fagr-walsh}
+@fig:fagr-walsh shows the matrix for $n = 3$.
 
 ::: figure fig:fagr-walsh {fig=n8-fagr-walsh width=0.8}
 The matrix $W_3$, with the rows and columns numbered by three bits. Cells with $-1$ are shaded. The heavy lines cut it into the blocks $W_2$, $W_2$, $W_2$ and $-W_2$.
@@ -73,7 +74,7 @@ One step is $p_{n+1}(x) = \sum_y \mu(x - y) p_n(y)$ with $\mu(0) = \frac12$ and 
 $$ \lambda_k = \frac12 + \frac14 \Big( e^{2\pi i k/N} + e^{-2\pi i k/N} \Big) = \frac{1 + \cos(2\pi k/N)}{2} = \cos^2 \frac{\pi k}{N} . $$ {#eq:fagr-walk-eigenvalue}
 Since $\hat p_0(k) = \frac1N$, inversion gives
 $$ p_n(x) = \frac1N \sum_{k=0}^{N-1} \Big( \cos \frac{\pi k}{N} \Big)^{2n} e^{2\pi i kx/N} . $$ {#eq:fagr-walk}
-The term with $k = 0$ is $\frac1N$, and all others tend to $0$. The distance from the equal distribution is measured by $d_n = \frac12 \sum_x \big| p_n(x) - \frac1N \big|$, which is the largest value of $\big| p_n(S) - \frac{|S|}{N} \big|$ over all sets $S$ of places. Here $p_n(S)$ is the probability that the walker is in $S$ after $n$ steps.
+The term with $k = 0$ is $\frac1N$, and all others tend to $0$. The distance from the equal distribution is measured by $d_n = \frac12 \sum_x \big| p_n(x) - \frac1N \big|$, which is the largest value of $\big| p_n(S) - \frac{|S|}{N} \big|$ over all sets $S$ of places. Here $p_n(S)$ is the probability that the walker is in $S$ after $n$ steps. @fig:fagr-random-walk shows three of the distributions.
 
 ::: figure fig:fagr-random-walk {fig=n8-fagr-random-walk width=1.0}
 The walk on $\mathbb{Z}/12\mathbb{Z}$ that stays with probability $\frac12$: the distribution $p_n$ after $1$, $5$ and $25$ steps. The dashed line has the height $\frac{1}{12}$. The distances $d_n$ are $0.7500$, $0.4740$ and $0.1100$.

@@ -19,6 +19,9 @@ Let $X$ be a random variable, and let $Y$ be an integrable random variable (@def
 Such a $Z$ is also called a version of $\mathbb{E}[Y \mid X]$.
 :::
 
+::: lean def:ce-general
+:::
+
 ::: theorem thm:conditional-expectation-exists (Existence and uniqueness of conditional expectation)
 Let $X$ be a random variable, and let $Y$ be integrable. Then a conditional expectation of $Y$ given $X$ exists. Two of them are equal with the probability 1. When $X$ is discrete or $(X, Y)$ has a joint density, the variable $\mathbb{E}[Y \mid X]$ of @def:conditional-expectation is one of them.
 :::

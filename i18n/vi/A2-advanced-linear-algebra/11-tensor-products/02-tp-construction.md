@@ -1,7 +1,7 @@
 ---
 title: Tích tensor
 source: content/A2-advanced-linear-algebra/11-tensor-products/02-tp-construction.md
-source_hash: "7df6b2cc"
+source_hash: "81eea504"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Tích ngoài của mục trước giải bài toán cho $F^m$ và $F^n$, nhưng nó dùng tọa độ. Bây giờ ta phát biểu tính chất mà ta muốn, không dùng cơ sở, rồi xây dựng một không gian có tính chất đó.
 
 ::: definition def:tp-tensor-product (Tích tensor)
-Cho $V$ và $W$ là các không gian vectơ trên $F$. Một **tích tensor** của $V$ và $W$ là một không gian vectơ $V \otimes W$ cùng với một ánh xạ song tuyến tính $V \times W \to V \otimes W$, viết là $(v, w) \mapsto v \otimes w$, sao cho với mọi không gian vectơ $U$ và mọi ánh xạ song tuyến tính $\beta : V \times W \to U$ có đúng một ánh xạ tuyến tính $\tilde\beta : V \otimes W \to U$ với
+Cho $V$ và $W$ là các không gian vectơ trên $F$. Một **tích tensor** của $V$ và $W$ là một không gian vectơ $V \otimes W$ cùng với một ánh xạ song tuyến tính $V \times W \to V \otimes W$, viết là $(v, w) \mapsto v \otimes w$, có tính chất sau. Với mọi không gian vectơ $U$ và mọi ánh xạ song tuyến tính $\beta : V \times W \to U$ có đúng một ánh xạ tuyến tính $\tilde\beta : V \otimes W \to U$ với
 $$ \tilde\beta(v \otimes w) = \beta(v, w) \quad \text{với mọi } v \in V, \ w \in W. $$ {#eq:tp-universal}
 Các phần tử của $V \otimes W$ được gọi là các tensor.
 :::
@@ -26,7 +26,7 @@ Cho $V$ và $W$ là các không gian vectơ trên $F$.
 ::: proof
 *Tính duy nhất.* Tính chất phổ dụng của $T$, áp dụng cho ánh xạ song tuyến tính $\otimes'$, cho một ánh xạ tuyến tính $\varphi : T \to T'$ với $\varphi(v \otimes w) = v \otimes' w$, và tính chất của $T'$ cho một ánh xạ tuyến tính $\psi$ theo chiều ngược lại. Hợp $\psi \circ \varphi$ và ánh xạ đồng nhất của $T$ đều gửi $v \otimes w$ tới $v \otimes w$, nên theo tính duy nhất trong tính chất phổ dụng của $T$ chúng bằng nhau. @exr:tp-unique yêu cầu bạn hoàn tất lập luận này.
 
-*Sự tồn tại.* Gọi $E$ là không gian vectơ có một vectơ cơ sở $\delta_{(v, w)}$ cho mỗi cặp $(v, w) \in V \times W$: các phần tử của nó là các tổng hữu hạn $\sum_k c_k \delta_{(v_k, w_k)}$, và hai tổng như vậy chỉ bằng nhau khi chúng có cùng hệ số tại mỗi cặp. Gọi $R$ là không gian con của $E$ sinh bởi mọi vectơ có một trong bốn dạng
+*Sự tồn tại.* Gọi $E$ là không gian vectơ có một vectơ cơ sở $\delta_{(v, w)}$ cho mỗi cặp $(v, w) \in V \times W$. Các phần tử của nó là các tổng hữu hạn $\sum_k c_k \delta_{(v_k, w_k)}$, và hai tổng như vậy chỉ bằng nhau khi chúng có cùng hệ số tại mỗi cặp. Gọi $R$ là không gian con của $E$ sinh bởi mọi vectơ có một trong bốn dạng
 $$ \delta_{(v + v', w)} - \delta_{(v, w)} - \delta_{(v', w)}, \quad \delta_{(cv, w)} - c\,\delta_{(v, w)}, \quad \delta_{(v, w + w')} - \delta_{(v, w)} - \delta_{(v, w')}, \quad \delta_{(v, cw)} - c\,\delta_{(v, w)}. $$
 Đặt $T = E / R$ (@def:quo-quotient-space) và gọi $v \otimes w$ là lớp của $\delta_{(v, w)}$. Ánh xạ $\otimes$ song tuyến tính vì $R$ chứa bốn hiệu trên: chẳng hạn $(v + v') \otimes w - v \otimes w - v' \otimes w$ là lớp của một phần tử của $R$, nên bằng không.
 

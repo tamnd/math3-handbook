@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S16-euclidean-geometry/08-circle-theorems/exercises.md
-source_hash: "df32a51d"
+source_hash: "349256ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -119,7 +119,7 @@ Hai đường tròn tiếp xúc với cùng một đường thẳng $\ell$ tại
 :::
 
 ::: exercise exr:cir-all-isosceles {level=4}
-Bài tập này hoàn tất @pit:cgr-all-isosceles. Cho $ABC$ là một tam giác với $AB \ne AC$, và đường phân giác của góc $\angle A$ cắt đường tròn đi qua $A$, $B$ và $C$ tại điểm thứ hai $P$, nằm khác phía với $A$ đối với đường thẳng $BC$. Gọi $E$ và $F$ là chân các đường vuông góc kẻ từ $P$ đến các đường thẳng $AB$ và $AC$.
+Bài tập này hoàn tất @pit:cgr-all-isosceles. Cho $ABC$ là một tam giác với $AB \ne AC$. Cho đường phân giác của góc $\angle A$ cắt đường tròn đi qua $A$, $B$ và $C$ tại điểm thứ hai $P$, nằm khác phía với $A$ đối với đường thẳng $BC$. Gọi $E$ và $F$ là chân các đường vuông góc kẻ từ $P$ đến các đường thẳng $AB$ và $AC$.
 
 (a) Chứng minh rằng $PB = PC$, do đó $P$ nằm trên đường trung trực của $BC$. Giải thích vì sao $P$ là giao điểm của đường phân giác và đường trung trực.
 

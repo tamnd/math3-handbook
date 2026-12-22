@@ -14,6 +14,9 @@ If $H \cong \mathcal{C}(A, -)$, then $H$ preserves limits by @thm:lim-hom-preser
 Conversely, let $\mathbf{1} = \{\ast\}$. An element $y \in H(Y)$ is a map $\mathbf{1} \to H(Y)$, so $\operatorname{el}(H)$ is the comma category $(\mathbf{1} \downarrow H)$. Since $H$ preserves limits, this category is complete, by @lem:aft-comma-complete. The pairs $(A_i, x_i)$ form a weakly initial set of it. By @thm:aft-initial, $\operatorname{el}(H)$ has an initial object, and by @thm:yon-elements this is a universal element of $H$. So $H$ is representable.
 :::
 
+::: lean thm:aft-representable
+:::
+
 The theorem uses the solution set at the single object $\mathbf{1}$, where @thm:aft-general would need one at each set $X$. Four instances follow. In the first three the representing object can be built by hand, but the theorem proves that it exists without the construction. The fourth functor is not representable.
 
 1. Let $H \colon \mathsf{Grp} \to \mathsf{Set}$ send $G$ to the set of the pairs $(a, b) \in G \times G$ with $a^2 = b^3$. Products and equalizers of groups are computed on the underlying sets (@prop:lim-grp-creates), and the relation $a^2 = b^3$ holds in a product or a subgroup exactly when it holds in each factor or in the whole group. So $H$ preserves products and equalizers, and so all limits. A pair $(a, b)$ in $G$ lies in the countable subgroup $\langle a, b \rangle$, by @prop:aft-size-bound. So the pairs $(K, (a, b))$ with $K$ a group on a subset of $\mathbb{N}$ give the set of the theorem. The representing object is the group $\langle a, b \mid a^2 = b^3 \rangle$ given by generators and relations (A3, Chapter 11).

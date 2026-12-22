@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S16-euclidean-geometry/08-circle-theorems/solutions.md
-source_hash: "f5c52d4a"
+source_hash: "05a2a167"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Hai tam giác $ACD$ và $BDC$ có cạnh chung $CD$, $\angle ACD = \angle BDC$ v
 :::
 
 ::: solution exr:cir-tangent-angle
-Theo @thm:cir-equal-tangents (c), đường thẳng $OP$ là đường trung trực của $AB$; gọi $Y$ là giao điểm của nó với $AB$, cũng là trung điểm của $AB$. Trong tam giác vuông $OAP$, các góc tại $O$ và $P$ là góc nhọn, nên chân $Y$ của đường vuông góc kẻ từ $A$ nằm giữa $O$ và $P$. (Nếu không, một trong hai tam giác $AYO$ và $AYP$ sẽ có hai góc không nhỏ hơn $90^\circ$, trái với @cor:pll-one-obtuse.) Vì $Y$ nằm giữa $A$ và $B$, nó nằm trong cả hai góc $\angle AOB$ và $\angle APB$, nên
+Theo @thm:cir-equal-tangents (c), đường thẳng $OP$ là đường trung trực của $AB$; gọi $Y$ là giao điểm của nó với $AB$, cũng là trung điểm của $AB$. Trong tam giác vuông $OAP$, các góc tại $O$ và $P$ là góc nhọn, nên chân $Y$ của đường vuông góc kẻ từ $A$ nằm giữa $O$ và $P$. Nếu không, một trong hai tam giác $AYO$ và $AYP$ sẽ có hai góc không nhỏ hơn $90^\circ$, trái với @cor:pll-one-obtuse. Vì $Y$ nằm giữa $A$ và $B$, nó nằm trong cả hai góc $\angle AOB$ và $\angle APB$, nên
 $$\angle AOB + \angle APB = (\angle AOY + \angle YOB) + (\angle APY + \angle YPB).$$
 Trong các tam giác vuông $OAP$ và $OBP$, tổng hai góc nhọn bằng $90^\circ$ (@cor:pll-angle-facts), nên $\angle AOP + \angle APO = 90^\circ$ và $\angle BOP + \angle BPO = 90^\circ$. Tổng bằng $180^\circ$.
 

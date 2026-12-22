@@ -14,6 +14,9 @@ $$ M_X(t) = \mathbb{E}[e^{tX}] , $$
 for each real number $t$ for which this expectation is finite.
 :::
 
+::: lean def:mgf
+:::
+
 We write mgf for short. The variable $e^{tX}$ is positive, so its expectation always exists in $[0, \infty]$ (@def:expectation-general), and $M_X(0) = 1$. The mgf depends only on the law of $X$. By @thm:lotus, $M_X(t) = \sum_x e^{tx} p_X(x)$ for a discrete $X$, and $M_X(t) = \int e^{tx} f_X(x) \, dx$ for an $X$ with a density. For a count $X$, $M_X(t) = G_X(e^t)$.
 
 The set $D$ of the $t$ with $M_X(t) < \infty$ is an interval that contains 0. Let $0 < s < t$ with $t \in D$. Then $e^{sX} \le 1$ where $X \le 0$, and $e^{sX} \le e^{tX}$ where $X > 0$. So $e^{sX} \le 1 + e^{tX}$, and $s \in D$. The same argument works for negative values. The interval can be all of $\mathbb{R}$, a bounded interval, or the point $\{0\}$ only.
@@ -61,6 +64,9 @@ Let $Y_0, Y_1, Y_2, \ldots$ be random variables with $Y_k \ge 0$, and let $S = \
 The general proof is in N6. Here is the case where all $Y_k$ are functions of one discrete variable $X$, with $Y_k = g_k(X)$. By @thm:lotus, $\mathbb{E}[S] = \sum_x \sum_k g_k(x) p_X(x)$. The terms are nonnegative, so the order of the two sums does not change the value, and the result is $\sum_k \sum_x g_k(x) p_X(x) = \sum_k \mathbb{E}[Y_k]$.
 :::
 
+::: lean lem:gf-series-expectation
+:::
+
 ::: theorem thm:mgf-moments (Moments from the mgf)
 Let $h > 0$, and let $M_X(t) < \infty$ for all $t$ in $(-h, h)$. Then all moments of $X$ are finite, and for $|t| < h$,
 $$ M_X(t) = \sum_{n \ge 0} \frac{\mathbb{E}[X^n]}{n!} \, t^n . $$
@@ -73,6 +79,9 @@ $$ \sum_{n \ge 0} \frac{u^n \, \mathbb{E}[|X|^n]}{n!} = \mathbb{E}[e^{u|X|}] < \
 In particular each $\mathbb{E}[|X|^n]$ is finite. Now split each term of $e^{tX} = \sum_n (tX)^n / n!$ into its positive part $P_n$ and its negative part $N_n$, so that $(tX)^n / n! = P_n - N_n$ and $P_n + N_n = u^n |X|^n / n!$. Apply @lem:gf-series-expectation to $\sum P_n$ and to $\sum N_n$. Both expectations are finite, so linearity (@thm:linearity-expectation) gives
 $$ M_X(t) = \mathbb{E}\Big[ \sum_n P_n \Big] - \mathbb{E}\Big[ \sum_n N_n \Big] = \sum_n \big( \mathbb{E}[P_n] - \mathbb{E}[N_n] \big) = \sum_n \frac{t^n \, \mathbb{E}[X^n]}{n!} . $$
 So $M_X$ is a [[power-series]] with a radius of at least $h$. By @thm:power-series-differentiable it has derivatives of all orders on $(-h, h)$, and the $n$-th derivative at 0 is $n!$ times the coefficient of $t^n$, which is $\mathbb{E}[X^n]$.
+:::
+
+::: lean thm:mgf-moments
 :::
 
 So $\mathbb{E}[X] = M_X'(0)$ and $\operatorname{Var}(X) = M_X''(0) - M_X'(0)^2$. @fig:gf-mgf-moments shows the first two terms of the series for the exponential law.
@@ -97,6 +106,9 @@ Let $X$ and $Y$ be independent random variables. Then $M_{X+Y}(t) = M_X(t) \, M_
 
 ::: proof
 By @prop:jd-functions-independent, $e^{tX}$ and $e^{tY}$ are independent. Their expectations are finite, so @thm:expectation-product-independent gives $\mathbb{E}[e^{tX} e^{tY}] = \mathbb{E}[e^{tX}] \, \mathbb{E}[e^{tY}]$, and $e^{tX} e^{tY} = e^{t(X+Y)}$. For $n$ variables, the sum $X_1 + \cdots + X_{n-1}$ is independent of $X_n$, so induction on $n$ gives the second claim.
+:::
+
+::: lean thm:mgf-sum-independent
 :::
 
 For example, let $X_1$ and $X_2$ be independent with the law $\operatorname{Exp}(1)$. The mgf of $X_1 + X_2$ is $1/(1 - t)^2$ for $t < 1$, the mgf of $\operatorname{Gamma}(2, 1)$ (@fig:gf-mgf-sum). The next section shows that this fact fixes the law of the sum.

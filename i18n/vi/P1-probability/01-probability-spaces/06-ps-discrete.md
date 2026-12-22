@@ -1,7 +1,7 @@
 ---
 title: Không gian xác suất rời rạc
 source: content/P1-probability/01-probability-spaces/06-ps-discrete.md
-source_hash: "5cbf2f6e"
+source_hash: "81174b61"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ một số thuộc $[0, \infty]$. Nếu $A = \{a_1, a_2, a_3, \ldots\}$ được
 Cho $\Omega$ là một tập đếm được, và cho $p : \Omega \to [0, \infty)$ là các trọng số có tổng bằng 1: $\sum_{\omega \in \Omega} p(\omega) = 1$. Với mỗi $A \subseteq \Omega$ ta đặt
 $$ \mathbb{P}(A) = \sum_{\omega \in A} p(\omega) . $$
 Bộ ba $(\Omega, \mathcal{P}(\Omega), \mathbb{P})$ là một **không gian xác suất rời rạc**, và $p$ là hàm trọng số của nó.
+:::
+
+::: lean def:discrete-probability-space
 :::
 
 Định nghĩa gọi bộ ba này là một không gian xác suất. Mệnh đề sau cho thấy nó xứng đáng với tên gọi đó.

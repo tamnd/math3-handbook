@@ -1,7 +1,7 @@
 ---
 title: "Trường hợp nhỏ và bảng"
 source: content/D11-olympiad-combinatorics/01-attack/02-atk-small-cases.md
-source_hash: "a4622d68"
+source_hash: "0ff1bf18"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Khi một bài toán có một tham số $n$, việc rẻ nhất có thể làm 
 ## Vòng tròn Josephus
 
 ::: example ex:atk-josephus (Vòng tròn Josephus)
-Những người được đánh số $1, 2, \dots, n$ đứng thành một vòng tròn theo thứ tự này. Đi vòng quanh vòng tròn, ta bỏ qua người 1, loại người 2, bỏ qua người 3, loại người 4, và cứ thế: cứ hai người còn đứng thì một người rời đi, và việc đếm tiếp tục quanh vòng tròn cho tới khi còn lại một người. Gọi số của người đó là $J(n)$, người sống sót. Tìm $J(n)$.
+Những người được đánh số $1, 2, \dots, n$ đứng thành một vòng tròn theo thứ tự này. Đi vòng quanh vòng tròn, ta bỏ qua người 1, loại người 2, bỏ qua người 3, loại người 4, và cứ thế. Cứ hai người còn đứng thì một người rời đi, và việc đếm tiếp tục quanh vòng tròn cho tới khi còn lại một người. Gọi số của người đó là $J(n)$, người sống sót. Tìm $J(n)$.
 :::
 
 Câu chuyện đằng sau bài toán bắt nguồn từ nhà sử học Flavius Josephus, vào thế kỷ thứ nhất; phần ghi chú kể lại nó. Trước hết hãy đọc bài toán. Cái đã cho: $n$ người và một quy tắc cố định. Cái được hỏi: một số cho mỗi $n$, nên đáp số là một công thức hay một quy tắc tính $J(n)$ từ $n$, nhanh hơn việc chơi trò chơi.

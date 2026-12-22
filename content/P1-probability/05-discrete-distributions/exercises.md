@@ -88,6 +88,9 @@ example (p : ℕ → ℝ) (r : ℝ) (k : ℕ)
 ```
 :::
 
+::: lean exr:dl-lean-poisson-limit
+:::
+
 ::: exercise exr:dl-horsekick-compute {level=2 compute=true}
 This exercise uses the package `examples/P1/horsekick`.
 

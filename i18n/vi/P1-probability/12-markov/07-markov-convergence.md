@@ -1,7 +1,7 @@
 ---
 title: Hội tụ về phân phối dừng
 source: content/P1-probability/12-markov/07-markov-convergence.md
-source_hash: "edca9e4e"
+source_hash: "c11f547d"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Các phân phối trong @fig:n-step tiến đến phân phối dừng, còn tron
 ::: definition def:total-variation (Khoảng cách biến phân toàn phần)
 **Khoảng cách biến phân toàn phần** giữa hai phân phối $\mu$ và $\nu$ trên $S$ là
 $$ d_{TV}(\mu, \nu) = \max_{B \subseteq S} |\mu(B) - \nu(B)| . $$
+:::
+
+::: lean def:total-variation
 :::
 
 Khoảng cách là hiệu lớn nhất giữa các xác suất mà hai phân phối gán cho một biến cố. Nó nằm giữa 0 và 1. Nó bằng 0 chỉ khi $\mu = \nu$, và nó bằng 1 khi hai phân phối sống trên hai tập rời nhau. Khi $S$ vô hạn, giá trị lớn nhất là một cận trên đúng, nhưng mệnh đề tiếp theo cho thấy nó đạt được.
@@ -37,6 +40,9 @@ Hàm `TV` của gói Go tính @eq:markov-tv. Trong xích thời tiết, các ph�
 Một **ghép cặp** của hai phân phối $\mu$ và $\nu$ trên $S$ là một cặp $(X, Y)$ các biến ngẫu nhiên trên cùng một không gian xác suất, với $X \sim \mu$ và $Y \sim \nu$.
 :::
 
+::: lean def:coupling
+:::
+
 Mỗi cặp phân phối có một ghép cặp: lấy $X$ và $Y$ độc lập. Các ghép cặp khác làm cho $X$ và $Y$ bằng nhau thường xuyên nhất có thể.
 
 ::: lemma lem:coupling-inequality (Bất đẳng thức ghép cặp)
@@ -47,6 +53,9 @@ Nếu $(X, Y)$ là một ghép cặp của $\mu$ và $\nu$ thì $d_{TV}(\mu, \nu
 Với mọi biến cố $B$,
 $$ \mu(B) - \nu(B) = \mathbb{P}(X \in B) - \mathbb{P}(Y \in B) \le \mathbb{P}(X \in B, Y \notin B) \le \mathbb{P}(X \ne Y) , $$
 vì $\{X \in B\}$ chứa trong hợp của $\{X \in B, Y \notin B\}$ và $\{Y \in B\}$. Đổi chỗ $X$ và $Y$ cho dấu còn lại.
+:::
+
+::: lean lem:coupling-inequality
 :::
 
 Để chặn khoảng cách giữa hai phân phối, hãy xây dựng hai biến có các phân phối này và bằng nhau với xác suất cao. Với xích Markov, các biến là hai bản sao của xích.
@@ -71,6 +80,9 @@ $$ \sum_j |\mathbb{P}(X_n = j) - \mathbb{P}(Y_n = j)| = \sum_j |\mathbb{P}(X_n =
 Theo @prop:markov-tv-formula, $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$. Bây giờ lấy $\nu = \pi$, nên $\nu P^n = \pi$. Với $tm \le n < (t + 1) m$,
 $$ d_{TV}(\mu P^n, \pi) \le (1 - \varepsilon)^t \le \frac{1}{1 - \varepsilon} \big((1 - \varepsilon)^{1/m}\big)^n , $$
 đây là khẳng định với $C = \frac{1}{1 - \varepsilon}$ và $\alpha = (1 - \varepsilon)^{1/m}$. Các hằng số $m$ và $\varepsilon$ của bổ đề đúng với mọi điểm xuất phát của xích cặp, nên $C$ và $\alpha$ không phụ thuộc vào $\mu$. Với $\mu$ là khối lượng điểm tại $i$, $|P^n(i, j) - \pi(j)| \le d_{TV}(\mu P^n, \pi) \to 0$.
+:::
+
+::: lean thm:markov-convergence
 :::
 
 Chứng minh cho nhiều hơn sự hội tụ: $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ với hai điểm xuất phát bất kỳ. @exr:markov-coupling-glue xây dựng ghép cặp của bổ đề đứng sau bất đẳng thức này. Một xích đi theo $Y$ cho đến thời điểm $T$ và theo $X$ sau đó lại là một xích từ $\nu$, và nó khác $X_n$ chỉ khi $T > n$.
