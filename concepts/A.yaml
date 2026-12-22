@@ -6216,6 +6216,67 @@
   home: A7/05-integral-extensions/04-intx-going-up
   prerequisites: [lying-over]
 
+# A7 Commutative Algebra, Chapter 6: Hilbert's Nullstellensatz.
+- id: affine-algebra
+  term:
+    en: affine algebra
+    vi: đại số affine
+  forms:
+    en: [affine algebras, affine domain, affine domains]
+    vi: [miền affine]
+  home: A7/06-nullstellensatz/02-nlst-zariski
+  prerequisites: [multivariate-polynomial-ring, finite-algebra]
+  mathlib: Algebra.FiniteType
+- id: zariski-lemma
+  term:
+    en: Zariski's lemma
+    vi: bổ đề Zariski
+  home: A7/06-nullstellensatz/02-nlst-zariski
+  prerequisites: [affine-algebra, integral-extension]
+  mathlib: finite_of_finite_type_of_isJacobsonRing
+- id: hilbert-nullstellensatz
+  term:
+    en: Hilbert's Nullstellensatz
+    vi: định lý không điểm Hilbert
+  forms:
+    en: [Nullstellensatz, weak Nullstellensatz, strong Nullstellensatz]
+    vi: [định lý không điểm, định lý không điểm yếu, định lý không điểm mạnh]
+  home: A7/06-nullstellensatz/03-nlst-weak
+  prerequisites: [zariski-lemma, affine-variety, algebraically-closed-field]
+  mathlib: MvPolynomial.vanishingIdeal_zeroLocus_eq_radical
+- id: rabinowitsch-trick
+  term:
+    en: Rabinowitsch trick
+    vi: thủ thuật Rabinowitsch
+  home: A7/06-nullstellensatz/04-nlst-strong
+  prerequisites: [hilbert-nullstellensatz]
+- id: coordinate-ring
+  term:
+    en: coordinate ring
+    vi: vành tọa độ
+  forms:
+    en: [coordinate rings]
+    vi: [các vành tọa độ]
+  home: A7/06-nullstellensatz/04-nlst-strong
+  prerequisites: [affine-variety, quotient-ring]
+- id: noether-normalization
+  term:
+    en: Noether normalization
+    vi: chuẩn hóa Noether
+  home: A7/06-nullstellensatz/05-nlst-normalization
+  prerequisites: [affine-algebra, finite-algebra, algebraically-independent]
+  mathlib: exists_finite_inj_algHom_of_fg
+- id: jacobson-ring
+  term:
+    en: Jacobson ring
+    vi: vành Jacobson
+  forms:
+    en: [Jacobson rings, Hilbert ring, Hilbert rings]
+    vi: [các vành Jacobson]
+  home: A7/06-nullstellensatz/07-nlst-jacobson
+  prerequisites: [prime-ideal, maximal-ideal]
+  mathlib: IsJacobsonRing
+
 # A7 Commutative Algebra, Chapter 11: Regular local rings.
 - id: zariski-cotangent-space
   term:

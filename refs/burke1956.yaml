@@ -1,0 +1,11 @@
+key: burke1956
+type: article
+authors: [Paul J. Burke]
+title: The output of a queuing system
+journal: Operations Research
+volume: 4
+year: 1956
+pages: 699-704
+doi: 10.1287/opre.4.6.699
+open: false
+note: Shows that in equilibrium the departures from a queue with Poisson arrivals, exponential service times and any number of servers have the same law as the arrivals.
