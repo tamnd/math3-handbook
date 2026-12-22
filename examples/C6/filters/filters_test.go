@@ -159,3 +159,113 @@ func TestLMS(t *testing.T) {
 		t.Errorf("distance %g after 500 steps", distance(h))
 	}
 }
+
+// The other numbers of the text on the window method and on the exchange method.
+func TestTelephone(t *testing.T) {
+	low := []Band{{0, 0.025 * math.Pi, 1, 1}, {0.075 * math.Pi, math.Pi, 0, 1}}
+	worst := func(h []float64) float64 {
+		e := Errors(h, low)
+		return math.Max(e[0], e[1])
+	}
+	h := KaiserLowpass(0.025*math.Pi, 0.075*math.Pi, 40)
+	near(t, "taps for 40 dB", float64(len(h)), 91, 0)
+	near(t, "attenuation for 40 dB", -lti.DB(worst(h)), 37.5, 0.05)
+	h = KaiserLowpass(0.025*math.Pi, 0.075*math.Pi, 43)
+	near(t, "taps for 43 dB", float64(len(h)), 99, 0)
+	near(t, "error for 43 dB", worst(h), 0.0096, 5e-5)
+	a, _, _, _ := Exchange(43, low, 100)
+	b, _, _, _ := Exchange(42, low, 100)
+	if worst(a) > 0.01 || worst(b) <= 0.01 {
+		t.Errorf("87 taps have the error %g, 85 taps have %g", worst(a), worst(b))
+	}
+	h, w := IdealTaps(74, math.Pi/2), KaiserWindow(74, 5.777)
+	for n := range h {
+		h[n] *= w[n]
+	}
+	near(t, "75 taps, wider window", attenuation(h), 60.60, 5e-3)
+}
+
+// The number of alternating extrema of the error for 33, 63 and 67 taps.
+func TestAlternations(t *testing.T) {
+	for i, K := range []int{16, 31, 33} {
+		h, level, _, _ := Exchange(K, bands, 200)
+		count, last := 0, 0.0
+		for _, b := range bands {
+			for j := 0; j <= 20000; j++ {
+				e := b.Want - Amplitude(h, b.A+(b.B-b.A)*float64(j)/20000)
+				if math.Abs(e) > level*(1-1e-3) && e*last <= 0 {
+					count, last = count+1, e
+				}
+			}
+		}
+		near(t, "alternating extrema", float64(count), []float64{18, 34, 36}[i], 0)
+	}
+}
+
+// The condition number of the matrix of least squares, from the power method for Q and for its inverse.
+func TestCondition(t *testing.T) {
+	for i, K := range []int{16, 41} {
+		Q := gram(K, bands)
+		largest := func(step func([]float64) []float64) (s float64) {
+			v := make([]float64, K+1)
+			for j := range v {
+				v[j] = 1 / float64(j+1)
+			}
+			for n := 0; n < 3000; n++ {
+				v, s = step(v), 0
+				for _, c := range v {
+					s += c * c
+				}
+				s = math.Sqrt(s)
+				for j := range v {
+					v[j] /= s
+				}
+			}
+			return s
+		}
+		big := largest(func(v []float64) []float64 {
+			u := make([]float64, K+1)
+			for j := range u {
+				for k := range v {
+					u[j] += Q[j][k] * v[k]
+				}
+			}
+			return u
+		})
+		small := largest(func(v []float64) []float64 { return Solve(Q, v) })
+		want := []float64{43, 4.5e4}[i]
+		near(t, "condition number", big*small, want, 0.012*want)
+	}
+}
+
+// The errors of the Wiener filter in the table: the taps −2 to 2, −4 to 4 and 0 to 2.
+func TestWienerTable(t *testing.T) {
+	r := func(k int) float64 {
+		if k == 0 {
+			return 2
+		}
+		return math.Pow(0.9, math.Abs(float64(k)))
+	}
+	for _, c := range [][3]float64{{-2, 2, 0.24608}, {-4, 4, 0.22206}, {0, 2, 0.32983}} {
+		var g []float64
+		for k := c[0]; k <= c[1]; k++ {
+			g = append(g, math.Pow(0.9, math.Abs(k)))
+		}
+		_, e := Wiener(r, g, 1)
+		near(t, "error", e, c[2], 5e-6)
+	}
+}
+
+// The other rows of the table of ex:fltr-echo.
+func TestLMSRows(t *testing.T) {
+	x := lti.NewRand(1).Noise(1000, 1)
+	d := lti.Filter(echo, nil, x)
+	for _, c := range [][3]float64{{500, 0.02, 1.6e-5}, {50, 0.4, 2.0e4}, {100, 0.4, 1.1e9}} {
+		n := int(c[0])
+		h, _ := LMS(x[:n], d[:n], 8, c[1])
+		near(t, "distance", distance(h), c[2], 0.04*c[2])
+	}
+	if h, _ := LMS(x[:500], d[:500], 8, 0.1); distance(h) > 1e-15 {
+		t.Errorf("distance %g after 500 steps", distance(h))
+	}
+}

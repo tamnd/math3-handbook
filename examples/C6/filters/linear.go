@@ -49,23 +49,35 @@ func taps(a []float64) []float64 {
 // LeastSquares returns the 2K + 1 symmetric taps with the smallest weighted square error over the bands, from the
 // linear system Qa = c with the integrals of cos jw cos kw.
 func LeastSquares(K int, bands []Band) []float64 {
-	integral := func(n int, b Band) float64 {
-		if n == 0 {
-			return b.B - b.A
+	c := make([]float64, K+1)
+	for j := range c {
+		for _, b := range bands {
+			c[j] += b.Weight * b.Want * integral(j, b)
 		}
-		return (math.Sin(float64(n)*b.B) - math.Sin(float64(n)*b.A)) / float64(n)
 	}
-	Q, c := make([][]float64, K+1), make([]float64, K+1)
+	return taps(Solve(gram(K, bands), c))
+}
+
+// integral is the integral of cos nw over the band.
+func integral(n int, b Band) float64 {
+	if n == 0 {
+		return b.B - b.A
+	}
+	return (math.Sin(float64(n)*b.B) - math.Sin(float64(n)*b.A)) / float64(n)
+}
+
+// gram returns the matrix Q of the weighted integrals of cos jw cos kw over the bands.
+func gram(K int, bands []Band) [][]float64 {
+	Q := make([][]float64, K+1)
 	for j := range Q {
 		Q[j] = make([]float64, K+1)
 		for _, b := range bands {
-			c[j] += b.Weight * b.Want * integral(j, b)
 			for k := range Q[j] {
 				Q[j][k] += b.Weight * (integral(j-k, b) + integral(j+k, b)) / 2
 			}
 		}
 	}
-	return taps(Solve(Q, c))
+	return Q
 }
 
 // Wiener returns the taps h[0], ..., h[len(c)−1] of the best filter for a record with the autocovariance r, where
