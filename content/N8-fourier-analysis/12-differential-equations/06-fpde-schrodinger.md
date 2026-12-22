@@ -4,7 +4,7 @@ title: The free Schrödinger equation
 
 In quantum mechanics a particle at the time $t$ is described by a complex function $u(\cdot, t)$ with $\int |u|^2 = 1$, and $|u(x, t)|^2$ is the density of the probability to find it at $x$. Without forces, and in suitable units, it obeys the **free Schrödinger equation**
 $$ i u_t + \Delta u = 0 . $$ {#eq:fpde-schrodinger}
-At the frequency $\xi$ this is $\hat u_t = -4\pi^2 i |\xi|^2 \hat u$. The multiplier is $h_t(\xi) = e^{-4\pi^2 i t |\xi|^2}$. It is the factor of the heat equation at the imaginary time $it$. Now $|h_t| = 1$, so no frequency is damped, and $t$ may be negative.
+At the frequency $\xi$ this is $\hat u_t = -4\pi^2 i |\xi|^2 \hat u$. The multiplier is $h_t(\xi) = e^{-4\pi^2 i t |\xi|^2}$. It is the factor of the heat equation at the imaginary time $it$. Now $|h_t| = 1$, and $t$ may be negative.
 
 ::: theorem thm:fpde-schrodinger (The free Schrödinger equation)
 Let $f \in \mathcal{S}'(\mathbb{R}^n)$.
@@ -22,7 +22,7 @@ For uniqueness let $u$ be such a family, $\chi \in \mathcal{S}(\mathbb{R}^n)$ an
 Part 3 holds because $|h_t \hat f| = |\hat f|$ in @eq:tdis-sobolev, and $H^0 = L^2$ with the same norm.
 :::
 
-The operators $T_{h_t}$ form a group: $T_{h_s} T_{h_t} = T_{h_{s + t}}$, and $T_{h_{-t}}$ undoes $T_{h_t}$. The heat equation has no such inverse, as @exr:fpde-backward shows. There is no smoothing in the scale $H^s$ either.
+The operator $T_{h_{-t}}$ undoes $T_{h_t}$. The heat equation cannot be undone like this, as @exr:fpde-backward shows.
 
 ## The kernel and the decay
 
@@ -45,7 +45,7 @@ Let $z = \varepsilon + it$ with $\varepsilon > 0$. The function $g_z * f$ has th
 On the other side, $|e^{-|x|^2/(4z)}| = e^{-\varepsilon|x|^2/(4|z|^2)} \le 1$, so $|g_z| \le (4\pi|z|)^{-n/2} \le (4\pi|t|)^{-n/2}$. As $\varepsilon \to 0$, $\arg z \to \frac\pi2 \operatorname{sgn}(t)$. By dominated convergence $(g_z * f)(x)$ tends to the right side of @eq:fpde-schrodinger-kernel for each $x$, and all these functions are at most $(4\pi|t|)^{-n/2} \lVert f \rVert_1$. So the limit in $\mathcal{S}'(\mathbb{R}^n)$ is this function too.
 :::
 
-The kernel has a constant absolute value, so it is not in $L^1(\mathbb{R}^n)$, and @thm:ftr-convolution does not apply to it. For $f \in L^1 \cap L^2$ the two facts stand side by side: $\int |u|^2$ is constant, and $\sup |u|$ falls like $|t|^{-n/2}$. So the solution must spread. The reason is that different frequencies travel at different speeds. This is called *dispersion*.
+The kernel has a constant absolute value, so it is not in $L^1(\mathbb{R}^n)$, and @thm:ftr-convolution does not apply to it. For $f \in L^1 \cap L^2$ the two facts stand side by side: $\int |u|^2$ is constant, and $\sup |u|$ falls like $|t|^{-n/2}$. So the solution must spread. Different frequencies travel at different speeds, and this is called *dispersion*.
 
 ## A wave packet
 

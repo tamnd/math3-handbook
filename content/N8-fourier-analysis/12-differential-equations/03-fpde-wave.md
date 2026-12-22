@@ -2,7 +2,7 @@
 title: The wave equation
 ---
 
-The **wave equation** is $u_{tt} = \Delta u$ for a function $u(x, t)$ with $x \in \mathbb{R}^n$ and $t \in \mathbb{R}$. It describes a string for $n = 1$, a membrane for $n = 2$ and sound for $n = 3$, in units in which the speed of the waves is $1$. The data are the position $u = f$ and the velocity $u_t = g$ at $t = 0$. At the frequency $\xi$ the equation is $\hat u_{tt} = -(2\pi|\xi|)^2 \hat u$, with the solution $\hat u(\cdot, t) = C_t \hat f + S_t \hat g$, where
+The **wave equation** is $u_{tt} = \Delta u$ for a function $u(x, t)$ with $x \in \mathbb{R}^n$ and $t \in \mathbb{R}$. It describes a string for $n = 1$, a membrane for $n = 2$ and sound for $n = 3$, in units in which the speed of the waves is $1$. The data are the position $u = f$ and the velocity $u_t = g$ at $t = 0$. At each frequency the solution is $\hat u(\cdot, t) = C_t \hat f + S_t \hat g$, where
 $$ C_t(\xi) = \cos(2\pi t |\xi|) , \qquad S_t(\xi) = \frac{\sin(2\pi t |\xi|)}{2\pi |\xi|} , \qquad S_t(0) = t . $$ {#eq:fpde-wave-factors}
 
 ## The solution
@@ -19,13 +19,11 @@ Let $f, g \in \mathcal{S}'(\mathbb{R}^n)$.
 :::
 
 ::: proof
-The plan is to move $C_t$ and $S_t$ to the test function for existence, and to test with a solution that runs backwards for uniqueness.
+The plan is to move $C_t$ and $S_t$ to the test function, and to prove uniqueness by a test with a solution that runs backwards.
 
 Existence. Let $\psi \in \mathcal{S}(\mathbb{R}^n)$. By the bounds above, $q_N(C_t \psi)$ and $q_N(S_t \psi)$ are at most $C q_N(\psi)$ for $|t| \le T$. By Taylor's formula in $t$, $C_t \psi$ and $S_t \psi$ have derivatives with respect to $t$ in $\mathcal{S}(\mathbb{R}^n)$, namely $-4\pi^2 |\xi|^2 S_t \psi$ and $C_t \psi$. So $\hat u(t)(\psi) = \hat f(C_t \psi) + \hat g(S_t \psi)$ has the second derivative $\hat u(t)(-4\pi^2 |\xi|^2 \psi)$, with the values $\hat f(\psi)$ and $\hat g(\psi)$ of the function and its derivative at $t = 0$. The inverse transform gives $u$, with $u$ and $u'$ bounded on $[-T, T]$.
 
-Uniqueness. Let $u$ be any such family, fix $t$, and let $\varphi_s = S_{t - s} \psi$. Then $\varphi_s' = -C_{t - s} \psi$ and $\varphi_s'' = -4\pi^2 |\xi|^2 \varphi_s$. By @lem:fpde-product the function $G(s) = \hat u'(s)(\varphi_s) - \hat u(s)(\varphi_s')$ has the derivative
-$$ G'(s) = \hat u''(s)(\varphi_s) - \hat u(s)(\varphi_s'') = \hat u(s)\big( -4\pi^2 |\xi|^2 \varphi_s + 4\pi^2 |\xi|^2 \varphi_s \big) = 0 . $$
-At $s = t$ we have $\varphi_t = 0$ and $\varphi_t' = -\psi$, so $G(t) = \hat u(t)(\psi)$. At $s = 0$ we get $G(0) = \hat g(S_t \psi) + \hat f(C_t \psi)$. Since $G(t) = G(0)$, the data determine $\hat u(t)$.
+Uniqueness. Let $u$ be any such family, fix $t$, and let $\varphi_s = S_{t - s} \psi$. Then $\varphi_s' = -C_{t - s} \psi$ and $\varphi_s'' = -4\pi^2 |\xi|^2 \varphi_s$. By @lem:fpde-product the function $G(s) = \hat u'(s)(\varphi_s) - \hat u(s)(\varphi_s')$ has the derivative $\hat u''(s)(\varphi_s) - \hat u(s)(\varphi_s'') = \hat u(s)(-4\pi^2 |\xi|^2 \varphi_s + 4\pi^2 |\xi|^2 \varphi_s) = 0$. At $s = t$ we have $\varphi_t = 0$ and $\varphi_t' = -\psi$, so $G(t) = \hat u(t)(\psi)$. At $s = 0$ we get $G(0) = \hat g(S_t \psi) + \hat f(C_t \psi)$. Since $G(t) = G(0)$, the data determine $\hat u(t)$.
 
 Part 2. Now $\hat u(\cdot, t) \in \mathcal{S}(\mathbb{R}^n)$, so $u(\cdot, t) \in \mathcal{S}(\mathbb{R}^n)$ and $u(x, t) = \int \hat u(\xi, t) e^{2\pi i x \cdot \xi} \, d\xi$. All derivatives in $x$ and $t$ may be taken under the integral (@thm:mct-parameter-derivative).
 :::
@@ -44,7 +42,7 @@ $$ u(x, t) = f(x - t) + \int_0^t h(x - t + 2s) \, ds = f(x - t) + \frac12 \int_{
 This is @eq:fpde-dalembert. The function of @thm:fpde-wave is a $C^2$ solution too, so it is the same.
 :::
 
-The transform shows the same formula in its own way. We have $C_t(\xi) = \frac12 (e^{2\pi i t \xi} + e^{-2\pi i t \xi})$, which is half the sum of two translations. And $S_t(\xi) = \frac{\sin 2\pi t \xi}{2\pi \xi}$ is the transform of $\frac12 \mathbf{1}_{[-t, t]}$ for $t > 0$. @fig:fpde-wave shows the two terms.
+The multipliers say the same: $C_t(\xi) = \frac12 (e^{2\pi i t \xi} + e^{-2\pi i t \xi})$ is half the sum of two translations, and $S_t$ is the transform of $\frac12 \mathbf{1}_{[-t, t]}$ for $t > 0$. @fig:fpde-wave shows the two terms.
 
 ::: figure fig:fpde-wave {fig=n8-fpde-wave width=0.95}
 The two parts of d'Alembert's formula at $t = 0$ (thin), $1$ and $2.5$. Left: $f = e^{-\pi x^2}$, $g = 0$. The bump splits into two of half the height. Right: $f = 0$, $g = e^{-\pi x^2}$. The solution rises to $\frac12$ and stays there between the two fronts.
@@ -66,21 +64,19 @@ $$ a(t) = \cos \alpha \; a(0) + \sin \alpha \; b(0) , \qquad b(t) = -\sin \alpha
 Here $a(0) = 2\pi|\xi| \hat f$ and $b(0) = \hat g$ are in $L^2(\mathbb{R}^n)$, so $a(t)$ and $b(t)$ are too. Also $\hat u(t) \in L^2(\mathbb{R}^n)$, because $|C_t| \le 1$ and $|S_t| \le |t|$. The matrix is a rotation, so $|a(t)|^2 + |b(t)|^2 = |a(0)|^2 + |b(0)|^2$ at almost every $\xi$. By Plancherel's theorem $\int |\nabla u(t)|^2 = \int |a(t)|^2$ and $\int |u'(t)|^2 = \int |b(t)|^2$. We integrate over $\xi$.
 :::
 
-So the energy at each frequency is constant, and at each frequency it moves back and forth between the two terms. The heat equation has nothing like this: there $\lVert u(\cdot, t) \rVert_2$ falls.
-
 ## Three dimensions
 
 For $n = 3$ let $M_t h(x)$ be the mean of $h$ over the sphere $|y - x| = t$. If $f$ is of class $C^3$ and $g$ of class $C^2$, then for $t > 0$ the solution is given by Kirchhoff's formula
 $$ u(x, t) = \frac{\partial}{\partial t} \big( t \, M_t f(x) \big) + t \, M_t g(x) . $$ {#eq:fpde-kirchhoff}
 We only state it here [@kirchhoff1883], [@evans2010, Section 2.4.1]. @exr:fpde-kirchhoff derives it for data in $\mathcal{S}(\mathbb{R}^3)$, and N9 proves it as stated by means over spheres.
 
-Let $f$ and $g$ vanish outside the ball of radius $r$ about $0$. The sphere of radius $t$ about $x$ meets this ball only if $t - r \le |x| \le t + r$. So outside this shell $u(x, t) = 0$ (@fig:fpde-light-cone). A listener at the distance $|x| > r$ hears nothing before the time $|x| - r$, and nothing after $|x| + r$. This is the *sharp front*: a short sound stays short.
+Let $f$ and $g$ vanish outside the ball of radius $r$ about $0$. The sphere of radius $t$ about $x$ meets this ball only if $t - r \le |x| \le t + r$. So outside this shell $u(x, t) = 0$ (@fig:fpde-light-cone). This is the *sharp front*: a listener at $x$ hears a short sound as a short sound.
 
 ::: figure fig:fpde-light-cone {fig=n8-fpde-light-cone width=0.75}
 Waves in $\mathbb{R}^3$ from data in the ball of radius $r = \frac12$, on the slice $x_2 = x_3 = 0$. The solution can be nonzero only in the shaded set $t - r \le |x| \le t + r$. The dashed lines are $|x| = t$. A listener at $x_1 = 2$ hears the wave from $t = 1.5$ to $t = 2.5$.
 :::
 
-The front is not sharp in every dimension. For $n = 1$ the first term of @eq:fpde-dalembert has a sharp front. The second does not: for $g \ge 0$ the value behind the front stays at $\frac12 \int g$, as on the right of @fig:fpde-wave. For $n = 2$ the solution uses the data in the whole disc $|y - x| \le t$, and a wave on a membrane leaves a tail. In every dimension the speed is at most $1$. We state this for $n \ge 2$, and N9 proves it from the energy in a cone.
+The front is not sharp in every dimension. For $n = 1$ the velocity term of @eq:fpde-dalembert leaves the value $\frac12 \int g$ behind the front, as on the right of @fig:fpde-wave. For $n = 2$ the solution uses the data in the whole disc $|y - x| \le t$, and a wave on a membrane leaves a tail. In every dimension the speed is at most $1$. We state this for $n \ge 2$, and N9 proves it from the energy in a cone.
 
 ::: algorithm alg:fpde-wave (The wave equation by two factors)
 1. input: samples $f_j$ and $g_j$ on $[-\frac L2, \frac L2)$ as in @alg:fpde-heat, and a time $t$

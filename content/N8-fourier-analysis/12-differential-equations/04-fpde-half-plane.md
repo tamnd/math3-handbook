@@ -2,14 +2,14 @@
 title: Laplace's equation in a half-plane
 ---
 
-Let $U = \{ (x, y) : x \in \mathbb{R}, \ y > 0 \}$ be the upper half-plane. We look for a harmonic function $u$ on $U$ with $u = f$ on the line $y = 0$: a steady temperature with a given temperature at the edge. The table of Section 12.1 gives the factor $e^{-2\pi y|\xi|}$. By part 4 of @ex:ftr-four and a change of scale it is the transform of a kernel you know from N5.
+Let $U = \{ (x, y) : x \in \mathbb{R}, \ y > 0 \}$ be the upper half-plane. We look for a harmonic function $u$ on $U$ with $u = f$ on the line $y = 0$: a steady temperature with a given temperature at the edge. The factor $e^{-2\pi y|\xi|}$ of the table is the transform of a kernel from N5, by part 4 of @ex:ftr-four and a change of scale.
 
 ::: definition def:fpde-half-plane-kernel (Poisson kernel for the half-plane)
 The **Poisson kernel for the half-plane** is the family of functions
 $$ P_y(x) = \frac{1}{\pi} \, \frac{y}{x^2 + y^2} , \qquad y > 0 , \qquad \text{with } \hat P_y(\xi) = e^{-2\pi y |\xi|} . $$ {#eq:fpde-half-plane-kernel}
 :::
 
-N5 wrote $Q_y$ for this kernel. We have $P_y > 0$, $\int P_y = \hat P_y(0) = 1$ and $P_y(x) = y^{-1} P_1(x/y)$. So @lem:fpde-means applies with $\varepsilon = y$. The product of the factors gives $P_y * P_{y'} = P_{y + y'}$. With $z = x + iy$ we have $P_y(x) = -\frac1\pi \operatorname{Im} \frac1z$, which is harmonic on $U$. @fig:fpde-half-plane shows the kernel. It falls only like $x^{-2}$, much more slowly than the heat kernel.
+N5 wrote $Q_y$ for this kernel. We have $P_y > 0$, $\int P_y = \hat P_y(0) = 1$ and $P_y(x) = y^{-1} P_1(x/y)$. So @lem:fpde-means applies with $\varepsilon = y$. The product of the factors gives $P_y * P_{y'} = P_{y + y'}$. With $z = x + iy$ we have $P_y(x) = -\frac1\pi \operatorname{Im} \frac1z$, which is harmonic on $U$. @fig:fpde-half-plane shows the kernel. It falls only like $x^{-2}$.
 
 ::: figure fig:fpde-half-plane {fig=n8-fpde-half-plane width=0.8}
 The Poisson kernel for the half-plane at the heights $y = 0.1$, $0.5$ and $1$. The values at $x = 0$ are $\frac{1}{\pi y} = 3.183$, $0.637$ and $0.318$, and each area is $1$.
@@ -29,17 +29,15 @@ For uniqueness let $w$ be the difference of two bounded solutions with the same 
 For part 3, @thm:ftr-convolution gives the formula for $f \in \mathcal{S}(\mathbb{R})$. Both sides are continuous in $f$ for the norm of $L^2$, and $\mathcal{S}(\mathbb{R})$ is dense there.
 :::
 
-Boundedness cannot be left out: $u(x, y) = y$ is harmonic, and it is $0$ on the line. In the table it belongs to $\xi = 0$, where $\hat u_{yy} = 0$ has the solutions $1$ and $y$.
+Boundedness cannot be left out: $u(x, y) = y$ is harmonic, and it is $0$ on the line.
 
 ::: remark rem:fpde-corner (Why not all tempered data)
-The function $e^{-2\pi y|\xi|}$ has a corner at $\xi = 0$, so it is not of temperate growth. Its product with a general $\hat f \in \mathcal{S}'(\mathbb{R})$ is not defined. The integral shows the same limit: for $f(x) = x^2$ the product $P_y(x - s) \, s^2$ tends to $\frac y\pi$ as $|s| \to \infty$, and the integral diverges. The heat kernel accepts all of $\mathcal{S}'(\mathbb{R})$, and $P_y$ does not.
+The function $e^{-2\pi y|\xi|}$ has a corner at $\xi = 0$, so it is not of temperate growth. Its product with a general $\hat f \in \mathcal{S}'(\mathbb{R})$ is not defined. The integral shows the same limit: for $f(x) = x^2$ the product $P_y(x - s) \, s^2$ tends to $\frac y\pi$ as $|s| \to \infty$, and the integral diverges.
 :::
 
 ## From the disc to the half-plane
 
-N5 found harmonic functions in the unit disc by @thm:harm-poisson-formula. The map $\phi(z) = \frac{z - i}{z + i}$ takes $U$ onto the disc, $i$ to $0$, and the line onto the circle without the point $1$. A point $s$ of the line goes to $e^{i\theta} = \phi(s)$, and
-$$ \frac{d\theta}{ds} = \frac{\phi'(s)}{i \, \phi(s)} = \frac{2i}{(s + i)^2} \cdot \frac{s + i}{i (s - i)} = \frac{2}{1 + s^2} . $$
-For $z \in U$ we have $1 - |\phi(z)|^2 = \frac{4y}{|z + i|^2}$ and $|\phi(s) - \phi(z)|^2 = \frac{4 |s - z|^2}{(1 + s^2) |z + i|^2}$. So the kernel of the disc turns into ours:
+N5 found harmonic functions in the unit disc by @thm:harm-poisson-formula. The map $\phi(z) = \frac{z - i}{z + i}$ takes $U$ onto the disc, $i$ to $0$, and the line onto the circle without the point $1$. A point $s$ of the line goes to $e^{i\theta} = \phi(s)$, with $\frac{d\theta}{ds} = \frac{\phi'(s)}{i \, \phi(s)} = \frac{2}{(s + i)(s - i)} = \frac{2}{1 + s^2}$. For $z \in U$ we have $1 - |\phi(z)|^2 = \frac{4y}{|z + i|^2}$ and $|\phi(s) - \phi(z)|^2 = \frac{4 |s - z|^2}{(1 + s^2) |z + i|^2}$. So the kernel of the disc turns into ours:
 $$ \frac{1}{2\pi} \, \frac{1 - |\phi(z)|^2}{|\phi(s) - \phi(z)|^2} \, d\theta = \frac1\pi \, \frac{y}{|s - z|^2} \, ds = P_y(x - s) \, ds . $$
 A harmonic function stays harmonic after a holomorphic change of variable. This is why the two formulas are one.
 
