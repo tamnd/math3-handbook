@@ -1,0 +1,8 @@
+key: gauss1831a
+type: article
+authors: [Carl Friedrich Gauss]
+title: "Review of L. A. Seeber, Untersuchungen über die Eigenschaften der positiven ternären quadratischen Formen"
+journal: Göttingische gelehrte Anzeigen
+year: 1831
+open: true
+note: In German. Dated July 9, 1831, and reprinted in Journal für die reine und angewandte Mathematik 20 (1840), 312-320, and in Volume 2 of the Werke, 188-196. Proves that the product of the three diagonal coefficients of a reduced ternary form is at most twice the determinant, and gives the meaning for lattices in space.

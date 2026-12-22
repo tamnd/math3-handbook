@@ -1,0 +1,12 @@
+key: ahmed1974
+type: article
+authors: [N. Ahmed, T. Natarajan, K. R. Rao]
+title: Discrete cosine transform
+journal: IEEE Transactions on Computers
+volume: C-23
+number: 1
+year: 1974
+pages: 90-93
+doi: 10.1109/T-C.1974.223784
+open: false
+note: "Introduces the discrete cosine transform of type II and compares it with the Karhunen-Loève transform."

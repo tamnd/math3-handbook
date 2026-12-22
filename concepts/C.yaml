@@ -5267,6 +5267,123 @@
   home: C6/02-sampling/09-smpl-rate
   prerequisites: [linear-map]
 
+# C6 Signal Processing, Chapter 8: Image processing.
+- id: digital-image
+  term:
+    en: digital image
+    vi: ảnh số
+  forms:
+    en: [digital images]
+  home: C6/08-image-processing/01-imgp-opening
+- id: pixel
+  term:
+    en: pixel
+    vi: điểm ảnh
+  forms:
+    en: [pixels]
+  home: C6/08-image-processing/01-imgp-opening
+  prerequisites: [digital-image]
+- id: separable-filter
+  term:
+    en: separable filter
+    vi: bộ lọc tách biến
+  forms:
+    en: [separable filters]
+  home: C6/08-image-processing/01-imgp-opening
+  prerequisites: [digital-image, rank-of-matrix]
+- id: gaussian-filter
+  term:
+    en: Gaussian filter
+    vi: bộ lọc Gauss
+  forms:
+    en: [Gaussian filters]
+  home: C6/08-image-processing/02-imgp-gaussian
+  prerequisites: [separable-filter]
+- id: scale-space
+  term:
+    en: scale space
+    vi: không gian tỉ lệ
+  forms:
+    en: [scale spaces]
+  home: C6/08-image-processing/02-imgp-gaussian
+  prerequisites: [gaussian-filter, heat-equation]
+- id: edge-detection
+  term:
+    en: edge detection
+    vi: phát hiện cạnh
+  forms:
+    en: [edge detector, edge detectors]
+  home: C6/08-image-processing/03-imgp-edges
+  prerequisites: [gaussian-filter, gradient]
+- id: histogram-equalization
+  term:
+    en: histogram equalization
+    vi: cân bằng biểu đồ tần số
+  home: C6/08-image-processing/04-imgp-nonlinear
+  prerequisites: [digital-image, distribution-function]
+- id: median-filter
+  term:
+    en: median filter
+    vi: bộ lọc trung vị
+  forms:
+    en: [median filters]
+  home: C6/08-image-processing/04-imgp-nonlinear
+  prerequisites: [median, digital-image]
+- id: deconvolution
+  term:
+    en: deconvolution
+    vi: giải chập
+  home: C6/08-image-processing/05-imgp-deblurring
+  prerequisites: [convolution, discrete-fourier-transform]
+- id: discrete-total-variation
+  term:
+    en: discrete total variation
+    vi: biến phân toàn phần rời rạc
+  home: C6/08-image-processing/06-imgp-total-variation
+  prerequisites: [total-variation, digital-image]
+- id: total-variation-denoising
+  term:
+    en: total variation denoising
+    vi: khử nhiễu bằng biến phân toàn phần
+  home: C6/08-image-processing/06-imgp-total-variation
+  prerequisites: [discrete-total-variation]
+- id: transform-coding
+  term:
+    en: transform coding
+    vi: mã hóa bằng biến đổi
+  home: C6/08-image-processing/07-imgp-jpeg
+  prerequisites: [orthonormal-basis]
+- id: dct-type-two
+  term:
+    en: discrete cosine transform of type II
+    vi: biến đổi côsin rời rạc loại II
+  forms:
+    en: [DCT-II]
+  home: C6/08-image-processing/07-imgp-jpeg
+  prerequisites: [orthonormal-basis, discrete-cosine-transform]
+- id: karhunen-loeve-transform
+  term:
+    en: Karhunen-Loève transform
+    vi: biến đổi Karhunen-Loève
+  forms:
+    en: [Karhunen-Loève transforms]
+  home: C6/08-image-processing/07-imgp-jpeg
+  prerequisites: [covariance-matrix, orthonormal-basis]
+- id: radon-transform
+  term:
+    en: Radon transform
+    vi: biến đổi Radon
+  forms:
+    en: [Radon transforms]
+  home: C6/08-image-processing/08-imgp-radon
+  prerequisites: [fourier-transform]
+- id: filtered-back-projection
+  term:
+    en: filtered back-projection
+    vi: chiếu ngược có lọc
+  home: C6/08-image-processing/08-imgp-radon
+  prerequisites: [radon-transform]
+
 # C6 Signal Processing, Chapter 9: Sparse representations.
 - id: sparse-vector
   term:
@@ -5313,7 +5430,7 @@
 - id: welch-bound
   term:
     en: Welch bound
-    vi: chặn Welch
+    vi: cận Welch
   home: C6/09-sparse-representations/04-sprs-dictionary
   prerequisites: [mutual-coherence, trace]
 - id: orthogonal-matching-pursuit

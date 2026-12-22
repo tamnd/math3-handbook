@@ -25,7 +25,7 @@ Xác định những vành nào là vành Noether, và nêu lý do cho mỗi và
 :::
 
 ::: exercise exr:noeth-small-varieties {level=1}
-Vẽ các đa tạp affine sau trong $\mathbb{R}^2$.
+Vẽ các đa tạp afin sau trong $\mathbb{R}^2$.
 
 1. $V(x^2 - y^2)$ và $V(x^2 + y^2)$.
 2. $V(xy, x - 1)$ và $V(xy, x^2 + y^2 - 4)$.
@@ -67,7 +67,7 @@ Cho $R = \mathbb{Z}[x]/(x^2)$, và viết $\varepsilon$ cho lớp của $x$.
 Cho $F$ là một trường.
 
 1. Chứng minh rằng $I(\{a\}) = (x_1 - a_1, \dots, x_n - a_n)$ với một điểm $a \in F^n$, và đó là một iđêan tối đại.
-2. Chứng minh rằng mọi tập hữu hạn $X \subseteq F^n$ là một đa tạp affine, với $V(I(X)) = X$.
+2. Chứng minh rằng mọi tập hữu hạn $X \subseteq F^n$ là một đa tạp afin, với $V(I(X)) = X$.
 3. Tìm hai đa thức $f, g \in \mathbb{R}[x, y]$ với $V(f, g) = \{ (0, 0), (1, 0), (0, 1) \}$.
 :::
 

@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:rotn-denjoy
 1. $F'(x) = 1 + \frac12 \cos 2\pi x$ giảm từ $\frac32$ tại $x = 0$ xuống $\frac12$ tại $x = \frac12$ rồi tăng trở lại $\frac32$. Vậy $\log F'$ giảm $\log 3$ và tăng $\log 3$, và $V = 2 \log 3 = 2.197$.
-2. Ví dụ này có một khoảng lang thang, nên theo định lý thì $\log f'$ không thể có biến phân bị chặn. Nói riêng, ngay cả phiên bản $C^1$ cũng không thuộc lớp $C^2$. Phiên bản affine thậm chí không khả vi tại các đầu mút của các cung $I_n$.
+2. Ví dụ này có một khoảng lang thang, nên theo định lý thì $\log f'$ không thể có biến phân bị chặn. Nói riêng, ngay cả phiên bản $C^1$ cũng không thuộc lớp $C^2$. Phiên bản afin thậm chí không khả vi tại các đầu mút của các cung $I_n$.
 3. Không. Nó là một phép đồng phôi, nhưng $F_{\omega, 1}'(\frac12) = 0$, nên ánh xạ ngược của nó không khả vi tại $f(\frac12)$.
 :::
 
