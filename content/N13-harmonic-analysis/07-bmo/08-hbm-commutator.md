@@ -4,7 +4,7 @@ title: Commutators
 
 Multiply a function by $b$ and apply $T$, or first apply $T$ and then multiply by $b$. How much does the order matter? For $T = H$ the difference has the kernel $\frac1\pi \cdot \frac{b(x) - b(y)}{x - y}$. If $b$ varies slowly, then $b(x) - b(y)$ is small where the kernel of $H$ is large. The exact condition for a bounded difference is $b \in \mathrm{BMO}$.
 
-Let $T$ be a Calderón-Zygmund operator and $b \in \mathrm{BMO}(\mathbb{R}^n)$. Let $L^\infty_c$ be the space of the bounded functions $f$ that are $0$ outside a bounded set. The **commutator** of $b$ and $T$ is
+Let $T$ be a Calderón-Zygmund operator and $b \in \mathrm{BMO}(\mathbb{R}^n)$. Let $L^\infty_c$ be the space of the bounded functions $f$ that are $0$ outside a bounded set. The **commutator with the function** $b$ is
 $$ [b, T] f = b \, Tf - T(b f) \qquad (f \in L^\infty_c) . $$ {#eq:hbm-commutator}
 By @cor:hbm-lp-norms $b f \in L^m$ and $b \in L^m$ of each cube for all $m < \infty$. So $T(bf)$ and $Tf$ are in $L^2$, and $[b, T] f$ is locally integrable. For a constant $c$ we have $[b + c, T] = [b, T]$. For an unbounded $b$ the two terms of the commutator need not be in $L^2$. Only the difference has a bound.
 
@@ -43,7 +43,7 @@ $$ \lVert [b, T] f \rVert_p \le C A \, \lVert b \rVert_{\mathrm{BMO}} \lVert f \
 So $[b, T]$ has exactly one bounded extension to $L^p(\mathbb{R}^n)$, with the same bound.
 :::
 
-We would like to take the $L^p$ norm of @eq:hbm-commutator-sharp and use @thm:hbm-fefferman-stein. For this we must know first that $[b, T] f$ is in some $L^{p_0}$ with $p_0 \le p$. This is clear for bounded $b$, and a cut of $b$ gives the rest.
+The $L^p$ norm of @eq:hbm-commutator-sharp and @thm:hbm-fefferman-stein give the bound, if we know first that $[b, T] f$ is in some $L^{p_0}$ with $p_0 \le p$. We begin with bounded $b$, and a cut of $b$ gives the rest.
 
 ::: proof
 *Bounded $b$.* Let $f \in L^\infty_c$ and $s = \frac{1 + p}{2}$, so $1 < s < p$. As $f$ and $bf$ are in $L^p$, @eq:hcz-weak-lp shows that $[b, T] f \in L^p$. So @thm:hbm-fefferman-stein with $p_0 = p$ and @lem:hbm-commutator-sharp give
@@ -65,7 +65,7 @@ Here $bf \in L^1$, and $H(bf)$ is the function of Chapter 3 that is defined almo
 
 ## VMO and compact commutators
 
-When is the commutator not only bounded, but compact? The smooth functions with compact support give compact commutators. So we take their closure.
+When is the commutator compact? This holds for $b \in C_c^\infty$, and so for the closure of these functions.
 
 ::: definition def:hbm-vmo (Vanishing mean oscillation) {lean="none: Mathlib has no functions of bounded mean oscillation"}
 The space **VMO**, or $\mathrm{VMO}(\mathbb{R}^n)$, is the closure of $C_c^\infty(\mathbb{R}^n)$ in $\mathrm{BMO}(\mathbb{R}^n)$. Its elements have **vanishing mean oscillation**.
@@ -80,10 +80,10 @@ In the paper of Sarason, and in other books, the name VMO means the larger space
 ::: example ex:hbm-vmo (One function in each gap)
 *Bounded and not in VMO.* Let $f(x) = \sin(\log |x|)$. For $r = e^{-2\pi k}$ we have $f(rx) = f(x)$. So the mean oscillation over $(0, r)$ is the same number for all $k$, and this is not $0$. As $r \to 0$, $f$ is not in VMO.
 
-*In VMO and not bounded.* Let $L(x) = \log \frac{1}{|x|}$, and let $f = \log L$ for $|x| < \frac1e$ and $f = 0$ elsewhere. For $N > 0$ let $f_N = \min(f, N)$. This is continuous with compact support, so $f_N \in \mathrm{VMO}$. With $\Lambda = e^N$
-$$ f - f_N = \max(\log L - N, 0) = \varphi(L) , \qquad \varphi(s) = \max \Big( \log \frac s\Lambda , 0 \Big) \ (s > 0) , \quad \varphi(s) = 0 \ (s \le 0) . $$ {#eq:hbm-loglog}
-The function $\varphi$ has the slope $\frac1s \le \frac1\Lambda$ for $s > \Lambda$ and $0$ for $s < \Lambda$. So @eq:hbm-lipschitz gives $\lVert f - f_N \rVert_{\mathrm{BMO}} \le \frac2\Lambda \lVert \log |x| \rVert_{\mathrm{BMO}} \to 0$, and $f \in \mathrm{VMO}$.
+*In VMO and not bounded.* Let $L(x) = \log \frac{1}{|x|}$, and let $f = \log L$ for $|x| < \frac1e$ and $f = 0$ elsewhere. For $N > 0$ let $f_N = \min(f, N)$. This is continuous with compact support, so $f_N \in \mathrm{VMO}$. With $\Lambda = e^N$ we have $f - f_N = \varphi(L)$, where $\varphi(s) = \max(\log \frac s\Lambda, 0)$ for $s > 0$ and $\varphi(s) = 0$ for $s \le 0$. The function $\varphi$ has the slope $\frac1s \le \frac1\Lambda$ for $s > \Lambda$ and $0$ for $s < \Lambda$. So @eq:hbm-lipschitz gives $\lVert f - f_N \rVert_{\mathrm{BMO}} \le \frac2\Lambda \lVert \log |x| \rVert_{\mathrm{BMO}} \to 0$, and $f \in \mathrm{VMO}$.
 :::
+
+@fig:hbm-spaces shows these two functions and one more in the order of the spaces.
 
 ::: figure fig:hbm-spaces {fig=n13-hbm-spaces width=0.95}
 The spaces on the cube $(-1, 1)^n$, with one function in each gap. $L^\infty$ and VMO lie in BMO, and neither contains the other. BMO lies in $L^p$ of the cube for each $p < \infty$.

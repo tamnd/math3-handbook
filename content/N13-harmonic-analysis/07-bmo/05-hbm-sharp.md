@@ -2,7 +2,7 @@
 title: The sharp function
 ---
 
-The seminorm of BMO is a supremum over all cubes. If we take the supremum only over the cubes that hold a given point, we get a function.
+If we take the supremum in the seminorm of BMO only over the cubes that hold a given point, we get a function.
 
 ::: definition def:hbm-sharp (Sharp maximal function) {lean="none: Mathlib has no sharp maximal function"}
 For $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ the **sharp maximal function** is
@@ -14,11 +14,9 @@ The mean oscillation is a continuous function of the cube, so open cubes give th
 $$ f^\#(x) \le C_n \, Mf(x) , \qquad \lVert f^\# \rVert_p \le C_{n, p} \lVert f \rVert_p \quad (1 < p \le \infty) $$ {#eq:hbm-sharp-upper}
 by @prop:ldiff-maximal-lp.
 
-::: example ex:hbm-sharp-block (An interval)
-Let $f = 1_{[0, 1]}$ on the line. If $f = 1$ on the share $\theta$ of an interval $I$, then the mean oscillation over $I$ is $2 \theta (1 - \theta) \le \frac12$. For $x \in [-1, 2]$ the interval $[0, 2]$ or $[-1, 1]$ contains $x$ and has $\theta = \frac12$, so $f^\#(x) = \frac12$. Let $x > 2$. An interval that contains $x$ and meets $[0, 1]$ has $\theta \le \frac1x < \frac12$, with equality for $[0, x]$. So $f^\#(x) = \frac2x (1 - \frac1x)$. For large $x$ this is almost $2 \widetilde{M} f(x) = \frac2x$, with the uncentred maximal function $\widetilde{M}$ of @eq:hmx-uncentred. So $f^\#$ is in $L^p$ for all $p > 1$, and not in $L^1$.
-:::
+For $p = 1$ there is no such bound. Let $f = 1_{[0, 1]}$ on the line. For $x > 2$ the mean oscillation over $[0, x]$ gives $f^\#(x) \ge \frac2x (1 - \frac1x)$, so $f^\# \notin L^1$.
 
-We want the converse of @eq:hbm-sharp-upper: a bound of $f$ by $f^\#$. It cannot hold for all $f$. For $f = 1$ we have $f^\# = 0$ and $M_d f = 1$. So the function $f$ must be small at infinity in some weak sense, and $f \in L^{p_0}$ for one finite $p_0$ is enough.
+We want the converse of @eq:hbm-sharp-upper: a bound of $f$ by $f^\#$. It cannot hold for all $f$, because for $f = 1$ we have $f^\# = 0$ and $M_d f = 1$. So $f$ must be small at infinity in some sense, and $f \in L^{p_0}$ for one finite $p_0$ is enough.
 
 ## The good lambda inequality
 
@@ -57,7 +55,7 @@ The subtraction is the only place that needs $I_{2N} < \infty$. For $f = 1$ all 
 
 ## Interpolation between $L^2$ and BMO
 
-An operator is often not bounded on $L^\infty$, but bounded from $L^\infty$ to BMO. This is as good for interpolation.
+A bound from $L^\infty$ to BMO is as good for interpolation as a bound on $L^\infty$.
 
 ::: theorem thm:hbm-interpolation (Interpolation with BMO) {lean="none: new; Mathlib has no BMO"}
 Let $T$ be a linear operator on $L^2(\mathbb{R}^n)$ and let $A_2$, $A_\infty > 0$ with
@@ -77,7 +75,7 @@ $$ \lVert (Tf)^\# \rVert_p^p \le 4p \, C_{n,2}^2 A_2^2 \int |f|^2 \int_0^{2 A_\i
 The function $Tf$ is in $L^2$, and $2 \le p$. So @thm:hbm-fefferman-stein with $p_0 = 2$ applies to $Tf$ and gives @eq:hbm-interpolation. The space $L^2 \cap L^p$ is dense in $L^p$, and @thm:cmpl-extension gives the extension.
 :::
 
-For a Calderón-Zygmund operator $T$ the bound on $L^2$ is part of the definition, and @thm:hbm-singular gives the second bound. By part 2 of that theorem it speaks of the same function $Tf$. So $T$ is bounded on $L^p$ for $2 < p < \infty$, and by @eq:hcz-transpose for $1 < p < 2$ too. This proof does not use the weak type $(1, 1)$. In Chapter 4 we went from $L^2$ down to $L^1$. Here we go up to $L^\infty$, and duality joins the two ways.
+For a Calderón-Zygmund operator $T$ the bound on $L^2$ is part of the definition, and @thm:hbm-singular gives the second bound. By part 2 of that theorem it speaks of the same function $Tf$. So $T$ is bounded on $L^p$ for $2 < p < \infty$, and by @eq:hcz-transpose for $1 < p < 2$ too. This proof does not use the weak type $(1, 1)$.
 
 ::: check chk:hbm-sharp
 1. Let $f = \log |x|$ on the line. Show that $f^\#(rx) = f^\#(x)$ for $r \ne 0$, and find $f^\#(x)$ for $x \ne 0$ in terms of $\lVert f \rVert_{\mathrm{BMO}}$. Why does this not contradict @eq:hbm-fefferman-stein?

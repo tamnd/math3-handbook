@@ -8,15 +8,13 @@ $$ \lVert f \rVert_{\mathrm{BMO}} = \sup_Q \frac{1}{|Q|} \int_Q |f - f_Q| \, dx 
 where $Q$ runs through all cubes. If this number is finite, $f$ has **bounded mean oscillation**. The space of these functions is **BMO**, or $\mathrm{BMO}(\mathbb{R}^n)$. If $Q$ runs through the dyadic cubes only, we write $\lVert f \rVert_{\mathrm{BMO}_d}$.
 :::
 
-The number is a seminorm. It is $0$ for a constant. If it is $0$, then $f$ is constant almost everywhere on each cube, so $f$ is constant. Hence $\lVert \cdot \rVert_{\mathrm{BMO}}$ is a norm on the space of classes $f + \mathbb{C}$. We speak of functions in BMO, but two functions that differ by a constant are the same element.
+The number is a seminorm, and it is $0$ exactly for the functions that are constant almost everywhere. So it is a norm on the space of classes $f + \mathbb{C}$. We speak of functions in BMO, but two functions that differ by a constant are the same element.
 
 The seminorm does not change under $f \mapsto f(\cdot - h)$ and $f \mapsto f(r \, \cdot)$, because these maps send cubes to cubes. For $f \in L^\infty$ the Cauchy-Schwarz inequality gives
 $$ \frac{1}{|Q|} \int_Q |f - f_Q| \, dx \le \Big( \frac{1}{|Q|} \int_Q |f|^2 \, dx - |f_Q|^2 \Big)^{1/2} \le \lVert f \rVert_\infty . $$ {#eq:hbm-bounded}
 So $L^\infty \subseteq \mathrm{BMO}$, and $\lVert f \rVert_{\mathrm{BMO}} \le \lVert f - c \rVert_\infty$ for each constant $c$.
 
 ## Other constants and other sets
-
-We often know a good constant for a cube, but not the mean. This is enough.
 
 ::: proposition prop:hbm-equivalent (Equivalent seminorms) {lean="none: the comparison with any constant is new; Mathlib has no BMO"}
 Let $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$.
@@ -31,7 +29,7 @@ $$ |f_{2^j Q} - f_Q| \le 2^n j \, \lVert f \rVert_{\mathrm{BMO}} . $$ {#eq:hbm-d
 ::: proof
 *Part 1.* We have $|f - f_Q| \le |f - c| + |c - f_Q|$, and $|c - f_Q|$ is at most the mean of $|f - c|$. The same proof works for balls.
 
-*Part 2.* A ball $B$ of radius $r$ lies in a cube $Q$ of side $2r$. The mean of $|f - f_Q|$ over $B$ is at most $\frac{|Q|}{|B|}$ times its mean over $Q$, and the quotient depends only on $n$. Now use part 1 for $B$ and $c = f_Q$. In the same way a cube $Q$ lies in a ball of radius $\frac12 \sqrt n \, \ell(Q)$.
+*Part 2.* A ball $B$ of radius $r$ lies in a cube $Q$ of side $2r$. The mean of $|f - f_Q|$ over $B$ is at most $\frac{|Q|}{|B|}$ times its mean over $Q$, and the quotient depends only on $n$. Now use part 1 for $B$ and $c = f_Q$. A cube $Q$ lies in a ball of radius $\frac12 \sqrt n \, \ell(Q)$ in the same way.
 
 *Part 3.* The number $|f_Q - f_R|$ is at most the mean of $|f - f_R|$ over $Q$. This is at most $\frac{|R|}{|Q|}$ times the mean over $R$. For the second claim add the $j$ inequalities for the pairs $2^{i-1} Q \subseteq 2^i Q$.
 :::
@@ -42,7 +40,7 @@ So the mean can move when the cube grows, but only by a bounded amount for each 
 Left: a square $Q$ with $2Q$ and $4Q$. Right: the means of $\log |x|$ over the squares $2^j Q$, where $Q$ has the side $1$ and the center $0$. They lie on a line with the slope $\log 2$.
 :::
 
-A sum with weights that decay turns the factor $j$ into a constant. We use the next lemma in most of the proofs of this chapter.
+Weights that decay turn the factor $j$ into a constant. Most proofs of this chapter use the next lemma.
 
 ::: lemma lem:hbm-tail (Far cubes) {lean="none: new; Mathlib has no BMO"}
 Let $f \in \mathrm{BMO}(\mathbb{R}^n)$, let $Q$ be a cube with center $z$, and let $\delta > 0$. There is $C$ that depends only on $n$ and $\delta$ with
@@ -63,7 +61,7 @@ In particular the Poisson integral of $f$ converges.
 With the norm $\lVert \cdot \rVert_{\mathrm{BMO}}$ the space of classes $f + \mathbb{C}$, $f \in \mathrm{BMO}(\mathbb{R}^n)$, is a Banach space.
 :::
 
-The proof is @exr:hbm-complete. One fixes the constants by the condition $f_{Q_0} = 0$ for one cube $Q_0$. Then @eq:hbm-drift shows that a Cauchy sequence in BMO is a Cauchy sequence in $L^1(R)$ for each cube $R$.
+The proof is @exr:hbm-complete. One fixes the constants by the condition $f_{Q_0} = 0$ for one cube $Q_0$, and @eq:hbm-drift does the rest.
 
 ## Examples
 
@@ -80,11 +78,11 @@ So $|f|$ is in BMO, and for real $f$ the cuts $f_N = \max(-N, \min(f, N))$ are i
 ::: pitfall
 A product of $f \in \mathrm{BMO}$ with an indicator function can fail to be in BMO. Let $f(x) = \log x$ for $x > 0$ and $f(x) = 0$ for $x \le 0$, and let $L = \log \frac1r \ge 1$. Over $[-r, r]$ the mean of $f$ is $m = -\frac{1 + L}{2}$. The points with $f > m$ are those of $[-r, 0]$, up to a null set, since $\log x < -L \le m$ on $(0, r)$. So the mean oscillation is
 $$ \frac{1}{2r} \int_{-r}^r |f - m| \, dx = \frac{2}{2r} \int_{-r}^0 (0 - m) \, dx = \frac{1 + \log \frac1r}{2} , $$ {#eq:hbm-cut}
-and it has no bound (@fig:hbm-cut). Near $0$ the function $\log |x|$ is large on both sides of $0$, and the cut destroys this balance.
+and it has no bound (@fig:hbm-cut).
 :::
 
 ::: figure fig:hbm-cut {fig=n13-hbm-cut width=0.95}
-The mean oscillation over $[-r, r]$ against $\log \frac1r$, for $1_{\{x > 0\}} \log x$ and for $\log |x|$. The first grows with the slope $\frac12$. The second is $\frac2e$ for each $r$.
+The mean oscillation over $[-r, r]$ against $\log \frac1r$, for $1_{\{x > 0\}} \log x$ and for $\log |x|$. For $\log \frac1r \ge 1$ the first grows with the slope $\frac12$. The second is $\frac2e$ for each $r$.
 :::
 
 ::: check chk:hbm-space

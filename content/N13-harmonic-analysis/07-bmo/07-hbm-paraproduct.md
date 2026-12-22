@@ -2,7 +2,7 @@
 title: The paraproduct
 ---
 
-A function $b \in \mathrm{BMO}$ need not be bounded, so $f \mapsto b f$ need not map $L^2$ to $L^2$. We cut $b$ and $f$ into the Littlewood-Paley pieces of Chapter 5 and ask which part of the product is responsible. The answer is the part where the frequencies of $b$ are lower than those of $f$. All the rest has a bound with $\lVert b \rVert_{\mathrm{BMO}}$.
+A function $b \in \mathrm{BMO}$ need not be bounded, so $f \mapsto b f$ need not map $L^2$ to $L^2$. We cut $b$ and $f$ into the Littlewood-Paley pieces of Chapter 5. Only the part where $b$ has lower frequencies than $f$ is responsible. All the rest has a bound with $\lVert b \rVert_{\mathrm{BMO}}$.
 
 For $b \in \mathrm{BMO}(\mathbb{R}^n)$ we define $\Delta_j b = b * \psi_{2^{-j}}$ as in @eq:hlp-pieces. The integral converges by @eq:hbm-growth. As $\int \psi \, dx = 0$, the pieces of a constant are $0$, so $\Delta_j b$ depends only on the class of $b$. Let $Q$ be the cube with the center $x$ and the side $2^{-j}$. We have $|\psi_{2^{-j}}(w)| \le C 2^{jn}$ and $|\psi_{2^{-j}}(w)| \le C 2^{-j} |w|^{-n-1}$. The first bound on $Q$, and the second with @lem:hbm-tail outside $Q$, give
 $$ |\Delta_j b(x)| = \Big| \int \psi_{2^{-j}}(x - y) \, (b(y) - b_Q) \, dy \Big| \le C \, \lVert b \rVert_{\mathrm{BMO}} . $$ {#eq:hbm-piece-bound}
@@ -73,16 +73,12 @@ $$ b f = \Pi_b f + \Pi_f b + R(b, f) . $$ {#eq:hbm-three-parts}
 $$ \Big| \int \sum_{j \in J} \Delta_j b \cdot \Delta_{j+i} f \cdot g \, dx \Big| \le \Big( \sum_{j \in J} \lVert \Delta_{j+i} f \rVert_2^2 \Big)^{1/2} \Big( \sum_j \lVert \Delta_j b \cdot \Delta_{<j+5} g \rVert_2^2 \Big)^{1/2} . $$
 As before the last factor is at most $C \lVert b \rVert_{\mathrm{BMO}} \lVert g \rVert_2$. Only the constant in @eq:hmx-cone-maximal changes, because now $|y - x| < 2^{-j} = 16 \cdot 2^{-4-j}$. So the norm of the sum over $J$ is at most $C \lVert b \rVert_{\mathrm{BMO}} (\sum_{j \in J} \lVert \Delta_{j+i} f \rVert_2^2)^{1/2}$. By @eq:hlp-l2 this gives the convergence and the bound.
 
-*Part 2.* By @prop:hlp-decomposition $\Delta_{<N} b \cdot \Delta_{<N} f \to b f$ in $L^2$ for $N \to \infty$, since $\Delta_{<N} b$ is bounded by $C \lVert b \rVert_\infty$ and converges to $b$ almost everywhere. Also $\Delta_{<-N} b \to 0$ uniformly, because $|\Delta_{<-N} b| \le \lVert \Phi_{2^{1+N}} \rVert_\infty \lVert b \rVert_1$. The same holds for $f$. So $b f$ is the limit in $L^2$ of
-$$ \Delta_{<N} b \cdot \Delta_{<N} f - \Delta_{<-N} b \cdot \Delta_{<-N} f = \sum_{-N \le j, k < N} \Delta_j b \cdot \Delta_k f + S_N , $$
-where $S_N = \Delta_{<-N} b \, (\Delta_{<N} f - \Delta_{<-N} f) + \Delta_{<-N} f \, (\Delta_{<N} b - \Delta_{<-N} b) \to 0$ in $L^2$.
-
-In the square the pairs near the diagonal give $R(b, f)$ in the limit. The pairs with $k \le j - 3$ give $\sum_{j=3-N}^{N-1} \Delta_j b \, (\Delta_{<j-2} f - \Delta_{<-N} f)$. The terms with $\Delta_{<j-2} f$ tend to $\Pi_b f$. The rest is $(\Delta_{<N} b - \Delta_{<3-N} b) \, \Delta_{<-N} f$, and it tends to $0$ in $L^2$. By symmetry the pairs with $j \le k - 3$ give $\Pi_f b$.
+*Part 2.* As $\int \psi \, dx = 0$, we have $|\Delta_j b(x)| = \big| \int \psi_{2^{-j}}(y) (b(x - y) - b(x)) \, dy \big| \le C 2^{-j} \sup |\nabla b|$. Also $|\Delta_j b| \le \lVert \psi_{2^{-j}} \rVert_\infty \lVert b \rVert_1 = C 2^{jn}$. So $\sum_j \sup |\Delta_j b| < \infty$. In the same way $\lVert \Delta_k f \rVert_2$ is at most $C 2^{-k} \lVert \nabla f \rVert_2$ and at most $\lVert \psi_{2^{-k}} \rVert_2 \lVert f \rVert_1 = C 2^{kn/2}$, so $\sum_k \lVert \Delta_k f \rVert_2 < \infty$. By @prop:hlp-decomposition the sums of the pieces are $b$ and $f$. So the double sum of all $\Delta_j b \cdot \Delta_k f$ converges absolutely in $L^2$ to $bf$, and we may collect the pairs $(j, k)$ in the three groups.
 :::
 
-So for a bounded multiplication by $b$ on $L^2$ only the part $\Pi_f b = \sum_k \Delta_k f \cdot \Delta_{<k-2} b$ needs that $b$ is bounded. There $|\Delta_{<k-2} b| \le C \lVert b \rVert_\infty$, and @eq:hbm-almost-orthogonal gives the bound $C \lVert b \rVert_\infty \lVert f \rVert_2$.
+So only the part $\Pi_f b = \sum_k \Delta_k f \cdot \Delta_{<k-2} b$ needs that $b$ is bounded. Then $|\Delta_{<k-2} b| \le C \lVert b \rVert_\infty$, and @eq:hbm-almost-orthogonal gives the bound $C \lVert b \rVert_\infty \lVert f \rVert_2$.
 
-For $f = 1$ we have $\Delta_{<j-2} f = 1$. So formally $\Pi_b 1 = \sum_j \Delta_j b$, which is $b$ up to a constant. This is why paraproducts appear in the proof of the T1 theorem of @rem:hcz-t1. From an operator $T$ one subtracts paraproducts with $T1$ and $T'1$, and the rest sends $1$ to $0$. In N37 paraproducts split the product of an unknown function and its derivative in nonlinear equations.
+For $f = 1$ we have $\Delta_{<j-2} f = 1$. So formally $\Pi_b 1 = \sum_j \Delta_j b$, which is $b$ up to a constant. For this reason one subtracts paraproducts with $T1$ and $T'1$ from $T$ in the proof of the T1 theorem of @rem:hcz-t1. N37 uses paraproducts for nonlinear equations.
 
 ::: check chk:hbm-paraproduct
 1. Which hypothesis on $\psi$ makes $\Delta_j b$ independent of the constant in $b$?

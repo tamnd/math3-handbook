@@ -2,7 +2,7 @@
 title: The inequality of John and Nirenberg
 ---
 
-If the mean of $|f - f_Q|$ over $Q$ is at most $1$, Markov's inequality bounds the part of $Q$ with $|f - f_Q| > \alpha$ by $\frac1\alpha |Q|$. For one cube nothing better is true. But a function of BMO satisfies the bound on all cubes inside $Q$ too. Because of this the part decays exponentially, as for the logarithm in @eq:hbm-log-levels.
+If the mean of $|f - f_Q|$ over $Q$ is at most $1$, Markov's inequality bounds the part of $Q$ with $|f - f_Q| > \alpha$ by $\frac1\alpha |Q|$. But a function of BMO satisfies such a bound on all cubes inside $Q$ too. Because of this the part decays exponentially, as for the logarithm in @eq:hbm-log-levels.
 
 For a cube $Q$ let $\mathcal{D}(Q)$ be the family of $Q$, its $2^n$ children (the cubes of side $\frac12 \ell(Q)$ into which we divide it), their children, and so on. If $Q$ is a dyadic cube, these are the dyadic cubes that lie in $Q$.
 
@@ -39,7 +39,7 @@ $$ F(\alpha) \le e^{-k} \le e \, \exp\Big( - \frac{\alpha}{2^n e} \Big) , $$
 since $k > \frac{\alpha}{2^n e} - 1$. For $\alpha < 2^n e$ we have $k = 0$, and the right side is above $1$. For $R = Q$ this is the claim.
 :::
 
-Why does the height $e$ appear? With another height $s > 1$ in place of $e$ the proof gives $F(\alpha) \le s^{-k}$, where $k$ is the integer part of $\frac{\alpha}{2^n s}$. The rate of decay is $\frac{\log s}{2^n s}$, and it is largest for $s = e$.
+Why the height $e$? With a height $s > 1$ the proof gives the rate of decay $\frac{\log s}{2^n s}$, and this is largest for $s = e$.
 
 ## All exponents are equivalent
 
@@ -61,13 +61,15 @@ $$ \int_0^\infty c \, e^{c \alpha} d(\alpha) \, d\alpha \le e c \int_0^\infty e^
 Finally $e^{c|f|} \le e^{c|f_Q|} e^{c|f - f_Q|}$.
 :::
 
-So a function of BMO is in $L^p$ of each cube for all $p < \infty$. The converse of part 2 holds too. If the means of $e^{c|f - f_Q|}$ have one bound $K$ for some $c > 0$, then $c \, |f - f_Q| \le e^{c|f - f_Q|}$ gives $\lVert f \rVert_{\mathrm{BMO}} \le \frac Kc$. The logarithm shows that more than an exponential bound is not possible. N11 needs a bound of the kind @eq:hbm-exponential for one step in the proof of Harnack's inequality. In N11, Section 7.7 it comes from the same choice of cubes.
+The converse of part 2 holds too. If the means of $e^{c|f - f_Q|}$ have one bound $K$ for some $c > 0$, then $c \, |f - f_Q| \le e^{c|f - f_Q|}$ gives $\lVert f \rVert_{\mathrm{BMO}} \le \frac Kc$. The logarithm shows that no bound better than an exponential one is possible. In N11, Section 7.7 the same choice of cubes gives a bound like @eq:hbm-exponential for one step in the proof of Harnack's inequality.
+
+How close is the bound to the true shares? @fig:hbm-decay compares it with three functions.
 
 ::: figure fig:hbm-decay {fig=n13-hbm-decay width=0.95}
-The share of $[0, 1)$ where $|f - f_Q| > \alpha$, on a logarithmic scale, for $Q = [0, 1)$ and three functions with $\lVert f \rVert_{\mathrm{BMO}_d} = 1$ on $\mathcal{D}(Q)$. They are a multiple of $\log x$, a multiple of the periodic Hilbert transform of a function with random values $1$ and $-1$ on $64$ equal intervals, and a multiple of a random sum of Haar functions. The straight line is the bound @eq:hbm-john-nirenberg.
+The share of $[0, 1)$ where $|f - f_Q| > \alpha$, on a logarithmic scale, for $Q = [0, 1)$ and three functions with $\lVert f \rVert_{\mathrm{BMO}_d} = 1$ on $\mathcal{D}(Q)$. The first is a multiple of $\log x$. The second is a multiple of the periodic Hilbert transform of a function with random values $1$ and $-1$ on $64$ equal intervals. The third is a multiple of a random sum of Haar functions. The straight line is the bound @eq:hbm-john-nirenberg.
 :::
 
-@fig:hbm-decay compares the bound with three functions. For $f = \log x$ on $(0, 1)$ we can take $A = \frac2e$. This is the mean oscillation over the intervals $(0, 2^{-j})$. On each other interval of $\mathcal{D}(Q)$ the function varies by at most $\log 2$, so its mean oscillation is at most $\frac12 \log 2 < \frac2e$. The bound decays with the rate $\frac{1}{2eA} = \frac14$, and the true rate is $1$.
+For $f = \log x$ on $(0, 1)$ we can take $A = \frac2e$. This is the mean oscillation over the intervals $(0, 2^{-j})$. On each other interval of $\mathcal{D}(Q)$ the function varies by at most $\log 2$, so its mean oscillation is at most $\frac12 \log 2 < \frac2e$. The bound decays with the rate $\frac{1}{2eA} = \frac14$, and the true rate is $1$.
 
 ::: check chk:hbm-john-nirenberg
 1. Let $n = 1$ and $\lVert f \rVert_{\mathrm{BMO}} = 1$. For which $\alpha$ does @eq:hbm-john-nirenberg say something?

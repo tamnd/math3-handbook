@@ -1,6 +1,6 @@
 """N13, Chapter 7, fig:hbm-tent. The tent over an interval, and the choice of intervals in the proof of thm:hbm-carleson.
 
-Right: 60 points (y, t) of a set E. The program repeats the choice of the proof: it takes a point with t >= (2/3) sup t, removes
+Right: 24 points (y, t) of a set E. The program repeats the choice of the proof: it takes a point with t >= (2/3) sup t, removes
 all points whose shadow meets the shadow of the chosen point, and so on. It checks that the chosen shadows are disjoint and that
 each point of E lies in the tent over one of the intervals of four times the length.
 """
@@ -11,9 +11,9 @@ from mhb.figlib import FULL, figure
 
 R = random.Random(11)
 E = []
-for y0, t0 in ((1.6, 0.62), (4.1, 0.4), (6.3, 0.85), (8.9, 0.3)):
-    for _ in range(15):
-        E.append((y0 + R.uniform(-0.8, 0.8), t0 * R.uniform(0.15, 1)))
+for y0, t0 in ((1.6, 0.62), (5.0, 0.9), (8.6, 0.45)):
+    for _ in range(8):
+        E.append((y0 + R.uniform(-0.8, 0.8), t0 * R.uniform(0.3, 1)))
 REST, CHOSEN = list(E), []
 while REST:
     top = max(t for _, t in REST)
@@ -44,17 +44,18 @@ def tents(left, right):
     assert abs(y) + t <= 2
     for s in (-t, t):
         left.segment((y, t), (y + s, 0), color="ink", width=0.7, dash="dashed")
-    left.point((y, t), "(y, t)", pos="above", r=1.8)
+    left.point((y, t), color="ink", r=1.8)
+    left.label((y, t), "(y, t)", pos="left", size="scriptsize", gap=3)
     left.label((y - t, 0), "y - t", pos="below", size="scriptsize", gap=3)
     left.label((y + t, 0), "y + t", pos="below", size="scriptsize", gap=3)
     left.label((-1.6, 0), "B", pos="below", size="scriptsize", gap=3)
-    right.view(-1.6, 11, -0.6, 3.6)
+    right.view(-0.6, 11.4, -0.6, 3.7)
     for x, r in CHOSEN:
         right.polygon(tent(x, 4 * r), color="muted", width=0.7)
     for x, r in CHOSEN:
         right.region(tent(x, r), color="accent", k=0.6)
         right.segment((x - r, 0), (x + r, 0), color="accent", width=1.8)
-    right.segment((-1.6, 0), (11, 0), color="ink", width=0.6)
+    right.segment((-0.6, 0), (11.4, 0), color="ink", width=0.6)
     for p in E:
         right.point(p, color="ink", r=0.8)
     left.caption = "the tent over $B$"

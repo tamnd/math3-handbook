@@ -4,9 +4,9 @@ title: Carleson measures
 
 Let $u$ be the Poisson extension of $f \in L^p(\mathbb{R}^n)$ to the half-space $\{(y, t) : y \in \mathbb{R}^n, \ t > 0\}$. For which measures $\mu$ on the half-space is $\int |u|^p \, d\mu \le C \lVert f \rVert_p^p$? For $f = 1_B$ with a ball $B$ of radius $r$, the function $u$ is not small at the points $(y, t)$ whose shadow $B_t(y)$ lies in $B$. So $\mu$ of this set must be at most a constant times $|B|$. Carleson's theorem says that this necessary condition is also sufficient.
 
-For an open set $O \subseteq \mathbb{R}^n$ the **tent** over $O$ is
+For an open set $O \subseteq \mathbb{R}^n$ the *tent* over $O$ is
 $$ \mathcal{T}(O) = \{ (y, t) : t > 0, \ B_t(y) \subseteq O \} . $$ {#eq:hbm-tent}
-For a ball this is a cone, $\mathcal{T}(B_r(x)) = \{ (y, t) : t > 0, \ |y - x| + t \le r \}$.
+For a ball this is a cone, $\mathcal{T}(B_r(x)) = \{ (y, t) : t > 0, \ |y - x| + t \le r \}$. @fig:hbm-tent shows on the left the case $n = 1$.
 
 ::: definition def:hbm-carleson-measure (Carleson measure) {lean="none: Mathlib has no Carleson measures"}
 A Borel measure $\mu$ on the half-space is a **Carleson measure** with the constant $A$ if
@@ -33,7 +33,7 @@ $$ \int |u|^p \, d\mu \le C A \, \lVert f \rVert_p^p . $$ {#eq:hbm-carleson}
 3. If $1 < p < \infty$ and $\int |u|^p \, d\mu \le A' \lVert f \rVert_p^p$ for all $f \in L^p(\mathbb{R}^n)$, then $\mu$ is a Carleson measure with the constant $A' c_0^{-p}$, where $c_0 = \int_{|z| < 1} P_1(z) \, dz$.
 :::
 
-The idea is a covering lemma for tents. A point $(y, t)$ with $|F(y, t)| > \alpha$ lies in the tent over $\{NF > \alpha\}$. We cover all these points by the tents over a few balls, whose total measure we know.
+The idea is a covering lemma for tents. We cover the points with $|F(y, t)| > \alpha$ by the tents over balls whose total measure we know.
 
 ::: proof
 *Part 1.* Let $E = \{|F| > \alpha\}$ and $O = \{NF > \alpha\}$. We may assume that $|O| < \infty$. For $(y, t) \in E$ we have $B_t(y) \subseteq O$, so $t$ is bounded on $E$. Let $R_1$ be the supremum of these $t$, and choose $(y_1, t_1) \in E$ with $t_1 \ge \frac23 R_1$. Remove from $E$ all points $(y, t)$ for which $B_t(y)$ meets $B_{t_1}(y_1)$. In the rest choose $(y_2, t_2)$ in the same way, and so on, as long as points remain.
@@ -49,7 +49,7 @@ $$ u(y, t) \ge \int_{B_t(y)} P_t(y - z) \, dz = c_0 . $$
 So $c_0^p \, \mu(\mathcal{T}(B)) \le A' \, |B|$.
 :::
 
-For the vertical line and $n = 1$ part 2 says that $\int_0^\infty |u(0, t)|^p \, dt \le C \lVert f \rVert_p^p$. The point $0$ has measure zero in $\mathbb{R}$. The values of $u$ above it still have an $L^p$ bound.
+For the vertical line part 2 says that $\int_0^\infty |u(0, t)|^p \, dt \le C \lVert f \rVert_p^p$ for $n = 1$. So the values of $u$ above one point have an $L^p$ bound.
 
 ## The gradient of the Poisson extension
 
@@ -79,11 +79,7 @@ The tent lies in $B \times (0, r]$, and $\int_0^r t \, dt = \frac12 r^2$. So the
 
 The proof follows the pattern of @thm:hbm-singular: the bound on $L^2$ near the ball, decay of the kernel far from it, and a constant that does not matter. The converse is also true. If $f(x) (1 + |x|)^{-n-1}$ is integrable and $|\nabla u|^2 \, t \, dx \, dt$ is a Carleson measure, then $f \in \mathrm{BMO}$ [@stein1993, Chapter IV]. We do not use it.
 
-::: example ex:hbm-sgn-measure (A jump)
-Let $n = 1$ and $b = \operatorname{sgn}$. Then $u(x, t) = \frac2\pi \arctan \frac xt$, and $|\nabla u|^2 = \frac{4}{\pi^2} \cdot \frac{1}{x^2 + t^2}$. In polar coordinates $x = \rho \cos \theta$, $t = \rho \sin \theta$ the tent over $(-r, r)$ is $\rho \le \frac{r}{|\cos \theta| + \sin \theta}$. So
-$$ \int_{\mathcal{T}((-r, r))} |\nabla u|^2 \, t \, dx \, dt = \frac{4}{\pi^2} \int_0^\pi \frac{r \sin \theta}{|\cos \theta| + \sin \theta} \, d\theta = \frac{4}{\pi^2} \cdot \frac{\pi r}{2} = \frac{2r}{\pi} . $$ {#eq:hbm-sgn-measure}
-This is the share $\frac1\pi$ of the length of the interval, for all $r$. Without the factor $t$ the integral of $|\nabla u|^2$ over the tent is infinite.
-:::
+For $n = 1$ and $b = \operatorname{sgn}$ we have $u(x, t) = \frac2\pi \arctan \frac xt$ and $|\nabla u|^2 = \frac{4}{\pi^2 (x^2 + t^2)}$. In polar coordinates one finds that the integral of $|\nabla u|^2 \, t$ over the tent over $(-r, r)$ is $\frac{2r}{\pi}$. Without the factor $t$ it is infinite.
 
 ::: check chk:hbm-carleson
 1. For which real $a$ is $t^a \, dy \, dt$ a Carleson measure?

@@ -146,6 +146,15 @@ func Signs(n int, r *rand.Rand) []float64 {
 	return f
 }
 
+// Steps returns the table of n cells that has the values v on equal blocks.
+func Steps(n int, v []float64) []float64 {
+	f := make([]float64, n)
+	for i := range f {
+		f[i] = v[i*len(v)/n]
+	}
+	return f
+}
+
 // Hilbert returns the Hilbert transform of a table of period 1: the
 // coefficient of the frequency k is multiplied by -i sgn k.
 func Hilbert(f []float64) []float64 {

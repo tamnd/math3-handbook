@@ -2,7 +2,7 @@
 title: Singular integrals of bounded functions
 ---
 
-Let $T$ be a Calderón-Zygmund operator with the kernel $K$ and the constants $A$ and $\delta$ (@def:hcz-operator). For $f \in L^\infty(\mathbb{R}^n)$ the integral $\int K(x, y) f(y) \, dy$ can diverge at infinity, as we saw for $\operatorname{sgn}$ in @eq:hbm-sgn. But a difference $K(x, y) - K(z, y)$ decays like $|y|^{-n-\delta}$, and this is integrable at infinity. So we can define the differences $Tf(x) - Tf(z)$, and with them the class $Tf + \mathbb{C}$.
+Let $T$ be a Calderón-Zygmund operator with the kernel $K$ and the constants $A$ and $\delta$ (@def:hcz-operator). For $f \in L^\infty(\mathbb{R}^n)$ the integral $\int K(x, y) f(y) \, dy$ can diverge at infinity, as we saw for $\operatorname{sgn}$ in @eq:hbm-sgn. But a difference $K(x, y) - K(z, y)$ decays like $|y|^{-n-\delta}$, which is integrable at infinity. So we can define $Tf$ up to a constant.
 
 For a cube $Q$ with center $z$ let $Q^* = 2 \sqrt n \, Q$, the closed cube with the center $z$ and the side $2 \sqrt n \, \ell(Q)$. For $f \in L^\infty(\mathbb{R}^n)$ and $x \in Q$ let
 $$ F_Q(x) = T(f 1_{Q^*})(x) + \int_{\mathbb{R}^n \setminus Q^*} \big( K(x, y) - K(z, y) \big) f(y) \, dy . $$ {#eq:hbm-local}
@@ -39,15 +39,9 @@ By @eq:hbm-far-part the second part of $F_Q$ is at most $\frac{n \omega_n}{2^\de
 
 The proof has the two parts of every argument about BMO. Near the cube we use the bound on $L^2$. Far from it we use that the kernel is smooth and subtract a constant.
 
-The construction is linear in $f$, so $T$ is a linear map from $L^\infty$ to the classes of BMO. For $T = H$ and $f = \operatorname{sgn}$ it gives the class of $\frac2\pi \log |x|$. To see this take $Q = [-r, r]$, where $F_Q$ and @eq:hbm-sgn with $R = 2r$ differ by
-$$ \frac1\pi \int_{|y| > 2r} \Big( \frac{1}{x - y} + \frac1y \Big) \operatorname{sgn} y \, dy = \frac1\pi \int_{2r}^\infty \Big( \frac{1}{x - y} + \frac{1}{-x - y} + \frac2y \Big) \, dy = \frac1\pi \log \Big( 1 - \frac{x^2}{4 r^2} \Big) . $$
-This cancels the last term of @eq:hbm-sgn, so $F_Q(x) = \frac2\pi \log |x| - \frac2\pi \log 2r$.
+The construction is linear in $f$, so $T$ is a linear map from $L^\infty$ to the classes of BMO. For $T = H$, $f = \operatorname{sgn}$ and $Q = [-r, r]$ one can compute the integrals, and $F_Q(x) = \frac2\pi \log |x| - \frac2\pi \log 2r$. So $H \operatorname{sgn}$ is the class of $\frac2\pi \log |x|$, in agreement with @eq:hbm-sgn.
 
-::: remark rem:hbm-exponential-class (Level sets of $Tf$)
-Let $|f| \le 1$. By @thm:hbm-john-nirenberg and @eq:hbm-singular the share of a cube $Q$ where $|Tf - (Tf)_Q| > \alpha$ is at most $C e^{-c \alpha / A}$, with $c$, $C > 0$ that depend only on $n$ and $\delta$. For $T = H$ and a bounded $f$ that is $0$ outside a set of finite measure, @cor:hht-exponential gives the integrability of $e^{c |Hf|}$ over bounded sets by another proof.
-:::
-
-Bounded functions are not the only ones that go to BMO, and not all of BMO comes from them under one operator. Chapter 8 shows that BMO is the dual of the Hardy space, and from this that each $f \in \mathrm{BMO}$ is a sum of a bounded function and of Riesz transforms of bounded functions.
+For $|f| \le 1$ @thm:hbm-john-nirenberg bounds the share of a cube $Q$ where $|Tf - (Tf)_Q| > \alpha$ by $C e^{-c \alpha / A}$, with $c$, $C > 0$ that depend only on $n$ and $\delta$. For $T = H$ this is close to @cor:hht-exponential, which has another proof. Not all of BMO comes from bounded functions under one operator $T$. But Chapter 8 shows that each $f \in \mathrm{BMO}$ is a sum of a bounded function and of Riesz transforms of bounded functions.
 
 ::: check chk:hbm-singular
 1. Why is $T(f 1_{Q^*})$ defined, although $Tf$ is not given by an integral?

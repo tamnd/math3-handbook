@@ -1,9 +1,8 @@
 """N13, Chapter 7, fig:hbm-decay. The share of [0, 1) where |f - f_Q| > alpha for three functions.
 
 Each function is given by its means on 2^14 cells and divided by its largest mean oscillation over the dyadic intervals. They are
-log x, the periodic Hilbert transform of a function with random
-values 1 and -1 on 64 equal intervals, and a random sum of Haar functions. The
-program checks that all three curves are below the bound e exp(-alpha/(2e)) of eq:hbm-john-nirenberg.
+log x, the periodic Hilbert transform of a function with random values 1 and -1 on 64 equal intervals, and a random sum of
+Haar functions. The program checks that all three curves are below the bound e exp(-alpha/(2e)) of eq:hbm-john-nirenberg.
 """
 
 import numpy as np
@@ -61,5 +60,5 @@ def decay(c):
     c.label((9, (1 - 9 / (2 * np.e)) / np.log(10)), r"e \, e^{-\alpha/(2e)}", pos="above right", size="scriptsize", gap=3)
     for pts, color, dash in zip(CURVES, ("accent", "ink", "muted"), ("solid", "dashed", "solid")):
         c.path(pts, color=color, width=1.2, dash=dash)
-    for i, (tex, a, pos) in enumerate(((r"\log x", 0, "right"), ("H", 0, "left"), (r"\mathrm{Haar}", 0, "left"))):
-        c.label(CURVES[i][-1], tex, pos="above right" if i == 0 else "above right", size="scriptsize", gap=2)
+    for pts, tex in zip(CURVES, (r"\log x", "H", r"\mathrm{Haar}")):
+        c.label(pts[-1], tex, pos="above right", size="scriptsize", gap=2)
