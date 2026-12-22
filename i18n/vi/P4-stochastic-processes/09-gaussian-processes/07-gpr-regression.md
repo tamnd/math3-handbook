@@ -17,7 +17,7 @@ $$ \hat m_y(s) = m(s) + \langle k(s), A^{-1} (y - m_n) \rangle , \qquad \hat K(s
 
 1. Ta có $X_s = \hat m_Y(s) + R_s$ với mọi $s$, trong đó $R$ là một quá trình Gauss quy tâm với hiệp phương sai $\hat K$, độc lập với $Y$.
 2. Các phân phối của các quỹ đạo $\hat m_y + R$ là một phân phối có điều kiện chính quy của $X$ khi biết $Y = y$. Vậy khi biết $Y = y$, quá trình là quá trình Gauss với kỳ vọng $\hat m_y$ và hiệp phương sai $\hat K$.
-3. Vectơ $Y$ có một mật độ trên $\mathbb{R}^n$, và logarit của mật độ đó tại $y$ là
+3. Vectơ $Y$ có một mật độ trên $\mathbb{R}^n$, và lôgarit của mật độ đó tại $y$ là
 $$ -\tfrac12 \langle y - m_n, A^{-1} (y - m_n) \rangle - \tfrac12 \ln \det A - \tfrac{n}{2} \ln(2\pi) . $$ {#eq:gpr-marginal}
 :::
 
@@ -69,7 +69,7 @@ Kỳ vọng $\hat m_y$ của @ex:gpr-toy (nét liền) với dải $1.96$ lần 
 
 ## Chọn hiệp phương sai
 
-Hiệp phương sai có các tham số $\theta$, chẳng hạn một phương sai và một độ dài. Cách chọn thông thường là cực đại hóa logarit của mật độ, tức @eq:gpr-marginal với $A = A_\theta$, tại dữ liệu $y$. Ta gọi nó là hàm log hợp lý của $\theta$. Số hạng thứ nhất thưởng cho một hiệp phương sai giải thích được dữ liệu. Số hạng $-\frac12 \ln \det A$ phạt một hiệp phương sai có thể giải thích mọi thứ. Trong @ex:gpr-toy, hàm log hợp lý bằng $-4.23$ với độ dài $1$, $-5.78$ với $0.1$ và $-34.54$ với $10$.
+Hiệp phương sai có các tham số $\theta$, chẳng hạn một phương sai và một độ dài. Cách chọn thông thường là cực đại hóa lôgarit của mật độ, tức @eq:gpr-marginal với $A = A_\theta$, tại dữ liệu $y$. Ta gọi nó là hàm log hợp lý của $\theta$. Số hạng thứ nhất thưởng cho một hiệp phương sai giải thích được dữ liệu. Số hạng $-\frac12 \ln \det A$ phạt một hiệp phương sai có thể giải thích mọi thứ. Trong @ex:gpr-toy, hàm log hợp lý bằng $-4.23$ với độ dài $1$, $-5.78$ với $0.1$ và $-34.54$ với $10$.
 
 ::: algorithm alg:gpr-fit (Khớp các tham số bằng hàm hợp lý)
 Hàm log hợp lý có thể có nhiều cực đại địa phương, nên hàm tìm kiếm từ nhiều điểm xuất phát. `Minimize` là một phương pháp giảm tựa Newton cho $-l$, trong đó $l$ là hàm log hợp lý. Cực đại tốt nhất tìm được không nhất thiết là cực đại toàn cục.

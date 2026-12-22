@@ -58,7 +58,7 @@ Hầu chắc chắn, với mọi $\varepsilon > 0$, quỹ đạo nhận một gi
 Cho $A_n$ là biến cố $B_q > 0$ với một số hữu tỉ $q \in (0, \frac1n)$ nào đó. Các $A_n$ giảm dần và $A_n \in \mathcal{F}_{1/n}$, nên $A = \bigcap_n A_n \in \mathcal{F}_{0+}$. Nếu $q \in (0, \frac1n)$ là số hữu tỉ thì $\mathbb{P}(A_n) \ge \mathbb{P}(B_q > 0) = \frac12$. Vậy $\mathbb{P}(A) = \lim_n \mathbb{P}(A_n) \ge \frac12$, và @thm:bpth-blumenthal cho $\mathbb{P}(A) = 1$. Chuyển động Brown $-B$ cho cùng kết quả với các giá trị âm. Trên giao của hai biến cố này và biến cố các quỹ đạo liên tục, mỗi khoảng $(0, \varepsilon)$ chứa cả thời điểm có giá trị dương lẫn thời điểm có giá trị âm. Giữa chúng có một không điểm.
 :::
 
-@fig:bpth-blumenthal minh họa điều này cho các quỹ đạo mô phỏng. Trên một trục thời gian theo thang logarit, nhờ phép co giãn, thương $B_t / \sqrt t$ trông giống nhau ở mọi chỗ, và nó đi qua $0$ hết lần này đến lần khác trên đường về $t = 0$.
+@fig:bpth-blumenthal minh họa điều này cho các quỹ đạo mô phỏng. Trên một trục thời gian theo thang lôgarit, nhờ phép co giãn, thương $B_t / \sqrt t$ trông giống nhau ở mọi chỗ, và nó đi qua $0$ hết lần này đến lần khác trên đường về $t = 0$.
 
 ::: figure fig:bpth-blumenthal {fig=p4-bpth-blumenthal width=1.0 panels=2}
 Ba quỹ đạo mô phỏng, từ các hạt giống numpy $1$ đến $3$, lấy mẫu tại các thời điểm $2^{-k/16}$ với $k = 0, \ldots, 960$. (a) Các quỹ đạo trên $[0, 1]$. (b) Thương $B_t / \sqrt t$ theo $\log_2 t$. Các vạch ở dưới cùng chỉ các lần đổi dấu giữa hai thời điểm lấy mẫu kề nhau. Giữa $t = 2^{-60}$ và $t = 1$, ba quỹ đạo có lần lượt $46$, $98$ và $46$ lần đổi dấu.

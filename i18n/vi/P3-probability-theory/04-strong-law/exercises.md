@@ -107,7 +107,7 @@ Bài báo “Über die Summen durch den Zufall bestimmter unabhängiger Größen
 :::
 
 ::: exercise exr:slaw-khinchin-1924 {level=4 source=khinchin1924}
-Bài báo “Über einen Satz der Wahrscheinlichkeitsrechnung” năm 1924 của Khinchin chứng minh luật logarit lặp cho các phép thử Bernoulli. Hãy đọc bài báo và phát biểu kết quả của nó cho các dấu cân đối như trong @prop:slaw-lil. Hãy theo dõi cách bài báo dùng đuôi nhị thức dọc theo các thời điểm $n_k = \lfloor \theta^k \rfloor$ với $\theta > 1$, và chứng minh nửa trên cho các dấu cân đối: với mỗi $\varepsilon > 0$, $S_n \le (1 + \varepsilon) \sqrt{2 n \log \log n}$ với mọi $n$ đủ lớn, hầu chắc chắn. Dùng @thm:slaw-maximal hoặc @prop:slaw-levy-inequality cho các thời điểm nằm giữa $n_k$ và $n_{k+1}$, cùng với cận $\mathbb{P}(S_n \ge x) \le e^{-x^2 / (2n)}$.
+Bài báo “Über einen Satz der Wahrscheinlichkeitsrechnung” năm 1924 của Khinchin chứng minh luật lôgarit lặp cho các phép thử Bernoulli. Hãy đọc bài báo và phát biểu kết quả của nó cho các dấu cân đối như trong @prop:slaw-lil. Hãy theo dõi cách bài báo dùng đuôi nhị thức dọc theo các thời điểm $n_k = \lfloor \theta^k \rfloor$ với $\theta > 1$, và chứng minh nửa trên cho các dấu cân đối: với mỗi $\varepsilon > 0$, $S_n \le (1 + \varepsilon) \sqrt{2 n \log \log n}$ với mọi $n$ đủ lớn, hầu chắc chắn. Dùng @thm:slaw-maximal hoặc @prop:slaw-levy-inequality cho các thời điểm nằm giữa $n_k$ và $n_{k+1}$, cùng với cận $\mathbb{P}(S_n \ge x) \le e^{-x^2 / (2n)}$.
 :::
 
 ::: exercise exr:slaw-table-compute {level=2 compute=true}

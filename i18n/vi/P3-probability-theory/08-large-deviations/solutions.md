@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:ldev-cramer
 1. $x = 1$ là đầu mút $s$. Phần 2 cho $\frac1n \log \mathbb{P}(S_n \ge n) \to -I(1) = -\log 2$. Thật vậy, $\mathbb{P}(S_n \ge n) = \mathbb{P}(S_n = n) = 2^{-n}$ một cách chính xác.
-2. $S_n$ là $N(0, n)$, nên $\mathbb{P}(S_n \ge nx) = 1 - \Phi(x\sqrt{n})$. Với $z > 0$, $\frac{z}{1 + z^2} \varphi(z) \le 1 - \Phi(z) \le \frac{\varphi(z)}{z}$, với $\varphi(z) = e^{-z^2/2}/\sqrt{2\pi}$. Với $z = x\sqrt{n}$, logarit của cả hai cận đều là $-nx^2/2 + O(\log n)$. Vậy giới hạn là $-x^2/2 = -I(x)$.
+2. $S_n$ là $N(0, n)$, nên $\mathbb{P}(S_n \ge nx) = 1 - \Phi(x\sqrt{n})$. Với $z > 0$, $\frac{z}{1 + z^2} \varphi(z) \le 1 - \Phi(z) \le \frac{\varphi(z)}{z}$, với $\varphi(z) = e^{-z^2/2}/\sqrt{2\pi}$. Với $z = x\sqrt{n}$, lôgarit của cả hai cận đều là $-nx^2/2 + O(\log n)$. Vậy giới hạn là $-x^2/2 = -I(x)$.
 3. Tại $x = s$, $g'(\theta) = s - \Lambda'(\theta) > 0$ với mọi $\theta$, vì $\Lambda'(\theta)$ là kỳ vọng của $\mu_\theta$, nhỏ hơn $s$ trừ khi $X_1 = s$ hầu chắc chắn. Vậy $g$ không có điểm cực đại, và không có phân phối nghiêng nào có kỳ vọng $s$. Bước 5 xử lý trường hợp này.
 :::
 

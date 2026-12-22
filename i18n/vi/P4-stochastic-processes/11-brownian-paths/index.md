@@ -16,7 +16,7 @@ Số gia lớn nhất lớn đến đâu? Trong một thời gian dài, quỹ đ
 
 Phần lớn các chứng minh dùng cùng ba công cụ. Các số gia trên các khoảng rời nhau thì độc lập, và điều này cho các cận dưới qua bổ đề Borel-Cantelli thứ hai. Đuôi Gauss cho các cận trên qua bổ đề thứ nhất. Cuối cùng, một biến cố chỉ phụ thuộc vào khoảnh khắc đầu tiên của quỹ đạo thì có xác suất $0$ hoặc $1$.
 
-Logarit $\log$ là logarit tự nhiên.
+Lôgarit $\log$ là lôgarit tự nhiên.
 
 ## Mục tiêu
 
@@ -24,7 +24,7 @@ Sau chương này, bạn có thể:
 
 - chứng minh rằng chuyển động Brown bắt đầu lại tại một thời điểm cố định, ngay cả khi được nhìn trước một khoảnh khắc vào tương lai, rồi suy ra một luật 0-1;
 - phát biểu và chứng minh môđun liên tục chính xác của Lévy trên $[0, 1]$;
-- phát biểu và chứng minh luật logarit lặp tại các thời điểm lớn, rồi chuyển nó sang các thời điểm nhỏ bằng phép nghịch đảo thời gian;
+- phát biểu và chứng minh luật lôgarit lặp tại các thời điểm lớn, rồi chuyển nó sang các thời điểm nhỏ bằng phép nghịch đảo thời gian;
 - đi từ đếm được thời điểm đến mọi thời điểm, và chỉ ra chỗ bước này thất bại;
 - chứng tỏ rằng các cực đại địa phương là ngặt và nằm trù mật, và rằng tập không điểm đóng, không bị chặn và có độ đo Lebesgue bằng 0;
 - giải thích vì sao $\int B \, dB$ không phải là một tích phân Stieltjes theo quỹ đạo.

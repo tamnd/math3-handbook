@@ -13,7 +13,7 @@ reviewed_by: ""
 - Luật mạnh Kolmogorov: nếu $\sum_n \operatorname{Var}(X_n) / n^2 < \infty$ thì $(S_n - \mathbb{E}[S_n]) / n \to 0$ hầu chắc chắn (@thm:slaw-kolmogorov). Cùng với phép cắt cụt ở mức $n$, nó chứng minh luật mạnh cho các biến độc lập cùng phân phối có kỳ vọng hữu hạn (@prop:slaw-iid-truncation).
 - Không thể bỏ giả thiết kỳ vọng hữu hạn: nếu $\mathbb{E}[\lvert X_1 \rvert] = \infty$ thì $\limsup_n \lvert S_n \rvert / n = \infty$ (@thm:slaw-converse), và các trung bình chạy của các biến Cauchy không bao giờ ổn định. Các biến không âm có kỳ vọng vô hạn có $S_n / n \to \infty$ (@prop:slaw-infinite-mean).
 - Ứng dụng: số lần đổi mới có $N_t / t \to 1/\mu$ (@prop:slaw-renewal); hàm phân phối thực nghiệm hội tụ đều (@prop:slaw-glivenko-cantelli); lượng thông tin trên mỗi ký hiệu của một nguồn tiến tới entropy của nguồn, bằng $0.7219$ bit cho một bit lệch với $p = 0.2$.
-- Luật logarit lặp cho cỡ chính xác của các dao động: $\limsup_n S_n / \sqrt{2 \sigma^2 n \log \log n} = 1$ (@prop:slaw-lil), được phát biểu ở đây và chứng minh trong P4.
+- Luật lôgarit lặp cho cỡ chính xác của các dao động: $\limsup_n S_n / \sqrt{2 \sigma^2 n \log \log n} = 1$ (@prop:slaw-lil), được phát biểu ở đây và chứng minh trong P4.
 
 ## Ký hiệu
 
