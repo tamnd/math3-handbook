@@ -254,6 +254,8 @@ symbols:
         meaning: the polydisc of radius r about 0 in C^n, as P_r
       - scope: N8/12-applications-to-differential-equations
         meaning: the Poisson kernel for the half-plane, P_y(x) = y/(pi (x^2 + y^2))
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the Legendre polynomial of degree l, as P_l
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -276,6 +278,8 @@ symbols:
     local:
       - scope: C3/11-gmres
         meaning: the set P_k^0 of the real polynomials p of degree at most k with p(0) = 1
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the homogeneous polynomials of degree l on R^3, together with 0
   - latex: '\mathcal{P}'
     meaning: the vector space of all polynomials with real coefficients
     concept: vector-space
@@ -358,6 +362,8 @@ symbols:
         meaning: the norm N(I) of a nonzero ideal I of a Dedekind domain A, the number of elements of A/I, and the norm a^2 - d b^2 of a + b sqrt(d)
       - scope: D5/12-expander-codes
         meaning: the set of the checks that are joined to at least one position of S, as N(S)
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the number of the Dirichlet eigenvalues that are at most lambda, as N(lambda)
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -1928,6 +1934,8 @@ symbols:
         meaning: the size of the small sets of a bipartite expander, as a fraction of n
       - scope: P4/10-brownian-construction
         meaning: a Hölder order
+      - scope: N9/06-wave-equation
+        meaning: the initial value of a radial wave as an even function of the distance from the origin; in Section 6 the height of a point of the upper half sphere
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -2376,6 +2384,8 @@ symbols:
         meaning: the drift function V(j) = j; in exercises the mean number of renewals of the stationary renewal process
       - scope: G7
         meaning: the set of the common zeros of an ideal J of polynomials or of polynomial functions on a variety, as V(J)
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the energy space of the open set U, as V(U)
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -2895,6 +2905,8 @@ symbols:
         meaning: the functional r -> <r, omega> of a meromorphic differential omega, as \varphi_\omega
       - scope: G6/08-algebraic-curves
         meaning: the map to a projective space given by a basis of L(D), as \varphi_D, and the canonical map \varphi_K, given by a basis of \Omega(X)
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the eigenfunction for the Dirichlet eigenvalue number k, with norm 1, as \varphi_k
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -3463,6 +3475,9 @@ symbols:
     meaning: the matrix of the standard alternating form on F^{2m}, with the blocks I_m and -I_m
     concept: symplectic-basis
     volume: A2
+    local:
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the Bessel function of the integer order m
   - latex: '\operatorname{Pf}(.)'
     meaning: the Pfaffian of an alternating matrix of even order, with \det A = \operatorname{Pf}(A)^2
     concept: alternating-form
@@ -4351,6 +4366,8 @@ symbols:
         meaning: the number of blocks through s given points, as lambda_s
       - scope: P4/09-gaussian-processes
         meaning: the k-th eigenvalue of a covariance function
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the Dirichlet eigenvalue number k, in increasing order with repetition, as \lambda_k
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -4971,6 +4988,8 @@ symbols:
         meaning: the largest size of an eigenvalue of a regular graph other than the first one
       - scope: P4/09-gaussian-processes
         meaning: the rate of an Ornstein-Uhlenbeck process
+      - scope: N9/06-wave-equation
+        meaning: the Courant number c tau / delta of the leapfrog scheme
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5158,6 +5177,8 @@ symbols:
         meaning: the energy form D(y, z) of a Sturm-Liouville problem
       - scope: G7
         meaning: the principal open set of a function f on an affine variety, the points where f is not 0, as D(f)
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the integral of the product of the gradients of u and v, as D(u, v)
       - scope: T2/04-ramification
         meaning: the decomposition group of a prime P in a Galois extension, as D(P)
   - latex: '\ell_p(.)'
@@ -5909,6 +5930,8 @@ symbols:
         meaning: the Dirac delta distribution at 0, phi -> phi(0)
       - scope: D5/07-reed-solomon-bch
         meaning: 'the designed distance of a BCH code'
+      - scope: N9/06-wave-equation
+        meaning: the step in space of a grid on the line
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -6687,6 +6710,8 @@ symbols:
         meaning: a smooth function of the time that is 0 near the ends of an interval
       - scope: C8/09-hamilton-jacobi
         meaning: 'the angle of the elliptic coordinates'
+      - scope: N9/06-wave-equation
+        meaning: the initial speed of a radial wave as an even function of the distance from the origin
       - scope: T2/08-quadratic-fields
         meaning: the least unit greater than 1 with norm 1 of a real quadratic field
   - latex: '\varepsilon'
@@ -8573,6 +8598,8 @@ symbols:
         meaning: a point of the configuration space, or its coordinates
       - scope: P4/08-branching-processes
         meaning: the extinction probability of a branching process
+      - scope: N9/06-wave-equation
+        meaning: the growth rate of the leapfrog scheme, 1 for lambda at most 1 and (lambda + sqrt(lambda^2 - 1))^2 above 1
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -9267,6 +9294,9 @@ symbols:
     meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
     concept: reproducing-kernel-hilbert-space
     volume: C5
+    local:
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the harmonic homogeneous polynomials of degree l on R^3, as \mathcal{H}_l
   - latex: 'z(.)'
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
@@ -10149,6 +10179,9 @@ symbols:
     meaning: the value of an error
     concept: error-evaluator-polynomial
     volume: D5
+    local:
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the part of degree l of a function on the sphere
   # A9 Lie Algebras, Chapter 8
   - latex: '\operatorname{Inv}(.)'
     meaning: the set of the positive roots that an element w of the Weyl group sends to negative roots
@@ -10250,6 +10283,9 @@ symbols:
     meaning: the value that a scheme computes at the grid point x = jh and the time k tau
     concept: upwind-scheme
     volume: N9
+    local:
+      - scope: N9/06-wave-equation
+        meaning: the value that a scheme computes at the grid point x = j delta and the time k tau
   - latex: 'R_0'
     meaning: the mean number of births to one newborn over its life
     volume: N9
@@ -10261,6 +10297,9 @@ symbols:
     meaning: the mean of u over the sphere of radius r with center x
     concept: spherical-mean
     volume: N9
+    local:
+      - scope: N9/06-wave-equation
+        meaning: the mean of u at the time t over the sphere of radius r with center x, also for r at most 0
   - latex: '\partial_\nu u'
     meaning: the derivative in the direction of the outward unit normal
     concept: neumann-problem-laplace
@@ -10535,6 +10574,19 @@ symbols:
     meaning: the leading coefficient of a nonzero polynomial for a monomial order
     concept: leading-term
     volume: A7
+  # N9 Partial Differential Equations, Chapter 7
+  - latex: 'j_{.,.}'
+    meaning: the positive zero number k of the Bessel function J_m, as j_{m,k}
+    concept: bessel-function
+    volume: N9
+  - latex: 'e^{t\Delta}'
+    meaning: the map from the start to the solution of the heat equation at the time t
+    concept: heat-equation
+    volume: N9
+  - latex: '\lambda_1^h'
+    meaning: the smallest eigenvalue of the five-point matrix with the step h
+    concept: dirichlet-eigenvalue
+    volume: N9
   # T2 Algebraic Number Theory, Chapter 1
   - latex: 'r_1'
     meaning: the number of real embeddings of a number field

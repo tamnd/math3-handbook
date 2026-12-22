@@ -14,7 +14,7 @@ where $\mathfrak{m}$ runs over the maximal ideals that contain $I$. A quotient o
 
 A field is a Jacobson ring. The ring $\mathbb{Z}$ is one too. Its nonzero primes are maximal, and $(0)$ is the intersection of all $(p)$, as a nonzero integer has only finitely many prime divisors. A local ring $(A, \mathfrak{m})$ is a Jacobson ring only when $\mathfrak{m}$ is its only prime. So $\mathbb{Z}_{(p)}$ and $k[[x]]$ are not Jacobson rings.
 
-So the closed points of $\operatorname{Spec} A$ are dense in every closed subset $V(I)$, since the closure of those in $V(I)$ is the closed set of $\bigcap_{\mathfrak{m} \supseteq I}\mathfrak{m}$. @fig:nlst-jacobson shows this for $\mathbb{Z}[x]$.
+So for a Jacobson ring $A$, the closed points of $\operatorname{Spec} A$ are dense in every closed subset $V(I)$, since the closure of those in $V(I)$ is the closed set of $\bigcap_{\mathfrak{m} \supseteq I}\mathfrak{m}$. @fig:nlst-jacobson shows this for $\mathbb{Z}[x]$.
 
 ::: figure fig:nlst-jacobson {fig=a7-nlst-jacobson width=0.85}
 Closed points of $\operatorname{Spec}\mathbb{Z}[x]$, for the primes $2$, $3$, $5$ and $7$. The filled points in the column over $p$ are the closed points $(p, x - r)$ for the residues $r$ modulo $p$. The larger points lie on the curve of $x^2 + 1$. A hollow point over $3$ or $7$ is the closed point $(p, x^2 + 1)$, with a residue field of $p^2$ elements. Every curve and every column has infinitely many closed points, and the intersection of these maximal ideals is the prime of the curve or column.
