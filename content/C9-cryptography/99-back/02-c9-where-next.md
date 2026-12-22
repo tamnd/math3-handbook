@@ -10,7 +10,7 @@ Chapter 1 defined an efficient adversary, and its link section named the classes
 
 ## D5 Coding Theory
 
-A code adds symbols to a text so that errors can be found and repaired. Section 3.8 read a step of AES as a code, and Section 11.9 built encryption on the fact that a random linear code is hard to decode. D5 Coding Theory studies the distance of a code, the bounds that no code can pass, and the codes with fast decoders. Learning with errors is the problem of decoding a random linear code with small errors modulo $q$.
+A code adds symbols to a text so that errors can be found and repaired. Section 3.8 read a step of AES as a code, and Section 11.9 built encryption on the assumption that a random linear code is hard to decode. D5 Coding Theory studies the distance of a code, the bounds that no code can pass, and the codes with fast decoders. Learning with errors is the problem of decoding a random linear code with small errors modulo $q$.
 
 ## N8 Fourier Analysis
 
@@ -18,15 +18,15 @@ Section 10.7 stated the Poisson summation formula for a lattice without proof. N
 
 ## T2 and the geometry of numbers
 
-Chapter 10 proved Minkowski's theorem and used it to bound the shortest vector of a lattice. Number theory uses the same theorem for the lattices that come from number fields. T2 Algebraic Number Theory is the volume of the series on number fields. The ring $\mathbb{Z}[X]/(X^n + 1)$ of Chapter 11 is an example of the rings that it studies.
+Chapter 10 proved Minkowski's theorem and used it to bound the shortest vector of a lattice. Number theory uses the same theorem for the lattices that come from number fields. T2 Algebraic Number Theory is the volume of the series on number fields. It is not written yet. The ring $\mathbb{Z}[X]/(X^n + 1)$ of Chapter 11 is an example of the rings that it studies.
 
 ## Proofs, randomness and quantum computers
 
-Three subjects of this book have volumes of their own in the plan of the series. Chapter 9 met interactive proofs, and D14 takes them up. Chapter 2 met pseudorandomness, and D16 takes it up. Sections 6.8 and 10.8 used a quantum computer as a machine that finds periods and prepares states, and C38 is the volume on quantum computing. None of the three is written yet, and this book makes no claim on what they will contain.
+Three subjects of this book have volumes of their own in the plan of the series. Chapter 9 met interactive proofs, and D14 takes them up. Chapter 2 met pseudorandomness, and D16 takes it up. Sections 5.8, 6.8 and 10.8 used a quantum computer as a machine that finds periods and prepares states, and C38 is the volume on quantum computing. None of the three is written yet, and this book makes no claim on what they will contain.
 
 ## Choosing a road
 
-If you liked the reductions of Chapters 1 and 2, read D12. If you liked the attacks on curves in Chapter 7, go back to T4 and read its last chapters. If you liked the lattices of Chapter 10, read N8 for the summation formula, and then T2. If you liked the codes of Chapter 11, read D5.
+If you liked the reductions of Chapters 1 and 2, read D12. If you liked the attacks on curves in Chapter 7, go back to T4 and read its last chapters. If you liked the lattices of Chapter 10, read N8 for the summation formula, and later T2, when it is written. If you liked the codes of Chapter 11, read D5.
 
 ## Books
 

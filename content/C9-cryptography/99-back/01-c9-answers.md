@@ -17,7 +17,7 @@ These are the answers to @sec:c9-are-you-ready at the start of the book. After e
 9. $X$ has the mean $50$ and the variance $100 \cdot \frac14 = 25$. So the bound is $25/10^2 = \frac14$. (P1, Section 4.6, @thm:chebyshev-inequality.)
 10. It is half the sum of the differences, $\frac12 \left( \frac16 + \frac1{12} + \frac1{12} \right) = \frac16$. (P1, Section 12.7, @prop:markov-tv-formula.)
 11. The number of runs has the geometric distribution with the parameter $\frac14$, so its mean is $4$. The first $8$ runs all fail with probability $(3/4)^8 = 0.100113$. (P1, Section 5.2, @prop:dl-geometric-mean-variance.)
-12. $\alpha(\alpha + 1) = \alpha^2 + \alpha = (\alpha + 1) + \alpha = 1$, since $\alpha + \alpha = 0$. Also $(\alpha + 1)^2 = \alpha^2 + 1 = \alpha$. (A5, Section 5.2, @thm:ffld-existence.)
+12. $\alpha(\alpha + 1) = \alpha^2 + \alpha = (\alpha + 1) + \alpha = 1$, since $\alpha + \alpha = 0$. Also $(\alpha + 1)^2 = \alpha^2 + 1 = \alpha$. (A5, Section 5.1, @ex:ffld-f4.)
 13. It has the four roots $1, 3, 5$ and $7$. In a field, and in any domain, a polynomial of degree $2$ has at most $2$ roots. $\mathbb{Z}/8\mathbb{Z}$ is not a domain, since $2 \cdot 4 = 0$. (A4, Section 3.1, @prop:idom-roots.)
 14. The index is the absolute value of the determinant, $4 \cdot 3 - 1 \cdot 1 = 11$. (A3, Section 8.4, @prop:fab-index-det.)
 15. The projection is $\frac{7}{17}(4, 1)$, since the inner product is $7$ and $4^2 + 1^2 = 17$. The result is $\left( -\frac{11}{17}, \frac{44}{17} \right)$, of length $\frac{11}{17}\sqrt{17} = 2.667892$. The product with $\sqrt{17}$ is $11$, the determinant of question 14. (A1, Section 10.5, @alg:gram-schmidt.)

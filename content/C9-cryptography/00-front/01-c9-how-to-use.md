@@ -12,7 +12,7 @@ The eleven chapters of this book in four parts, with short titles. The boxes of 
 
 Each web page, each payment and each message on a phone rests on a few methods of cryptography. For most of history a cipher was trusted until somebody broke it. The modern subject works in another way. It first defines security as a game between a challenger and an adversary. Then it proves that an adversary who wins the game can be turned into a program that solves a hard problem, such as factoring large numbers. The proof does not show that the problem is hard. It shows that the scheme is at least as strong as the problem, so that people can study one clean problem in place of many schemes.
 
-The book starts with secret keys. It shows how a short random key becomes a long pad, a cipher and a proof of who wrote a text. Then two people who never met agree on a key, by RSA, by the powers modulo a prime, and by elliptic curves. Signatures and zero-knowledge proofs follow. A large quantum computer would break the methods of Part II, and Part IV answers with lattices. The milestone of the book is Regev's encryption scheme from learning with errors. Its security rests on the worst case of lattice problems. The last chapter describes the standards of 2024 that grew from it.
+The book starts with secret keys. It shows how a short random key becomes a long pad, a cipher and a proof of who wrote a text. Then two people who never met agree on a key, by RSA, by the powers modulo a prime, and by elliptic curves. Signatures and zero-knowledge proofs follow. A large quantum computer would break the methods of Part II, and Part IV answers with lattices. The milestone of the book is Regev's encryption scheme from learning with errors. Its security rests on the worst case of lattice problems. The last chapter describes the three standards of 2024. Two of them rest on lattices, and the third uses only a hash function.
 
 When you finish the book, you can:
 
@@ -32,13 +32,13 @@ When you finish the book, you can:
 
 The book is for students in the fourth year of university who have finished T4 Elliptic Curves and P1 Probability. You need not have studied algorithms or complexity: Chapter 1 defines what an efficient adversary is. It is also for programmers and for adults who learn on their own. You may study with friends or a class, attack each other's toy ciphers and compare the numbers.
 
-From T4 you need Chapters 1 to 4 and 6 to 9, and Section 10.3 for the class number. The chapters hold the group law, the kernel of reduction, Hasse's bound and the structure of the group over a finite field. They also hold supersingular curves, the discrete logarithm on a curve, ECDSA, isogenies and the Weil pairing. Chapters 7 and 8 use most of them, and Chapters 1 to 6 do not use curves.
+From T4 you need Chapters 1 to 4 and 6 to 9, and Section 10.3 for the class number. The chapters hold the group law, the kernel of reduction, Hasse's bound and the structure of the group over a finite field. They also hold supersingular curves, the discrete logarithm on a curve, ECDSA, isogenies and the Weil pairing. Chapters 7 and 8 use most of them. Chapters 1 to 6 do not use curves, but Chapters 4 and 6 use two results of T4, Section 7.3, whose proofs work in every finite cyclic group.
 
 From P1 you need Chapters 1 to 6, 10, 12 and 13. These hold conditional probability, independence, expectation, the common distributions and the exponential tail bounds. They also hold the total variation distance and the methods of simulation.
 
-From T1 you need Chapters 1 and 2, Sections 3.1, 3.2, 3.4, 3.5, 4.6 and 7.4, and Chapter 11. These hold arithmetic modulo $n$, orders and primitive roots, Euler's criterion, square roots modulo a prime, the Jacobi symbol, Legendre's criterion for convergents, and the tests and methods for primes and factors.
+From T1 you need Chapters 1 and 2, Sections 3.1, 3.2, 3.4, 3.5, 4.6 and 7.4, and Chapter 11. These hold arithmetic modulo $n$, orders and primitive roots, and Euler's criterion. They also hold square roots modulo a prime and modulo $n$, the Jacobi symbol, Legendre's criterion for convergents, and the tests and methods for primes and factors.
 
-The closure of this book also holds A1 to A5, D1, F1, N1, N2, N3, N5 and the school volumes. From A5 you need finite fields and cyclotomic polynomials, from A4 quotient rings, and from A3 cyclic groups and the subgroups of $\mathbb{Z}^n$. From A1 you need the Gram-Schmidt process. D12 Algorithms, D5 Coding Theory and N8 Fourier Analysis are not in the closure. Many readers have met them, and Chapters 1, 3, 10 and 11 end with a link section to one of them. You can skip these link sections. Take the test @sec:c9-are-you-ready first. It takes about 45 minutes. Each answer names the section that teaches the skill. @sec:c9-recall lists what the book recalls from earlier volumes.
+The closure of this book also holds A1 to A5, D1, F1, N1, N2, N3, N5 and the school volumes. From A5 you need finite fields and cyclotomic polynomials, from A4 quotient rings, and from A3 cyclic groups and the subgroups of $\mathbb{Z}^n$. From A1 you need the Gram-Schmidt process. From D1 you need running times and graphs, from A2 the discrete Fourier transform, and from N5 the theta function. D12 Algorithms, D5 Coding Theory and N8 Fourier Analysis are not in the closure. Many readers have met them, and Chapters 1, 3, 10 and 11 end with a link section to one of them. You can skip these link sections. Take the test @sec:c9-are-you-ready first. It takes about 45 minutes. Each answer names the section that teaches the skill. @sec:c9-recall lists what the book recalls from earlier volumes.
 
 ## How a chapter goes
 
@@ -48,7 +48,7 @@ Each chapter has the same parts.
 2. Goals: what you can do after the chapter.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. Each section gives definitions, theorems with proofs, and worked examples. A long proof starts with its plan in numbered steps, and the proof follows the plan.
-5. Programs. Each chapter has a package in the language Go, in the folder `examples/C9` of the source of the book, with tests that check it. Each chapter also has 9 or 10 figures, each drawn by a program.
+5. Programs. Each chapter has a package in the language Go, in the folder `examples/C9` of the source of the book, with tests that check it.
 6. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 7. Notes: the history of the ideas, where they go in later mathematics, and other books.
 8. A summary.
@@ -64,7 +64,7 @@ Proofs by reduction are the main content of this book. Read each one with a penc
 
 The book keeps four rules.
 
-- The same small systems run through the book, and each chapter meets them before it meets a theorem. They are an RSA key with the modulus 1032247, a group of order 1019 modulo 2039, three elliptic curves over the field with 1019 elements, a lattice in the plane, and a small case of Regev's scheme. @sec:c9-recall describes each of them.
+- The same small systems run through the book, and a chapter that uses one meets it before a theorem. There are five of them. The first two are an RSA key with the modulus 1032247 and a group of order 1019 modulo 2039. The others are three elliptic curves over the field with 1019 elements, a lattice in the plane, and a small case of Regev's scheme. @sec:c9-recall describes each of them.
 - An attack or a computation comes before each definition. A definition of security first shows a scheme that fails it, and a theorem is followed by a check on one of the small systems.
 - Every number that the text prints is computed again by a Go program, so you can compute it again.
 - Each chapter has 9 or 10 figures, each drawn by a program in the folder `figs/C9`. A figure program that shows a computed fact checks that fact, such as a count of points, a probability or a size.
@@ -79,7 +79,7 @@ The security parameter is $\lambda$, and an efficient algorithm runs in time pol
 
 A scheme for encryption is a triple $(\mathrm{Gen}, \mathrm{Enc}, \mathrm{Dec})$. A mechanism for keys is $(\mathrm{Gen}, \mathrm{Encaps}, \mathrm{Decaps})$, an authentication code is $(\mathrm{Gen}, \mathrm{Mac}, \mathrm{Vrfy})$, and a signature scheme is $(\mathrm{Gen}, \mathrm{Sign}, \mathrm{Vrfy})$. The secret key is $sk$ and the public key is $pk$. $H$ is a hash function or a random oracle.
 
-In Chapter 5, $N = pq$ is an RSA modulus. In Chapters 6, 8 and 9, $G$ is a group of prime order $q$ with the generator $g$, written with products. Groups of points of a curve are written with sums, as in T4. In Chapters 10 and 11, $q$ is the modulus, $n$ is the dimension, and vectors are bold. The rows of a basis matrix are the basis vectors. A discrete Gaussian of width $s$ has the weights $e^{-\pi \|\mathbf{x}\|^2/s^2}$, so its standard deviation is close to $s/\sqrt{2\pi}$. The logarithm $\log_2$ is written with its base, and $\log$ without a base is the natural logarithm. A reference such as "T4, Theorem 6.7" points to a result of T4.
+In Chapter 5, $N = pq$ is an RSA modulus. In Chapters 6, 8 and 9, $G$ is a group of prime order $q$ with the generator $g$, written with products. Groups of points of a curve are written with sums, as in T4. In Chapters 10 and 11, $q$ is the modulus, $n$ is the dimension, and vectors are bold. The rows of a basis matrix are the basis vectors. A discrete Gaussian of width $s$ has the weights $e^{-\pi \|\mathbf{x}\|^2/s^2}$. Here $\|\mathbf{x}\|$ is the length of the vector $\mathbf{x}$, while $\|$ between two words joins them. For $s \ge 2$ the standard deviation on $\mathbb{Z}$ is close to $s/\sqrt{2\pi}$. The logarithm $\log_2$ is written with its base, and $\log$ without a base is the natural logarithm. A reference such as "T4, Theorem 6.9" points to a result of T4.
 
 ## The four parts
 

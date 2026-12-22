@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from T1 Elementary Number Theory, T4 Elliptic Curves, P1 Probability, A5 Galois Theory, A4 Rings, A3 Groups and A1 Linear Algebra. It has 15 questions, and each one needs only a few lines. Do them with a pencil and no computer. Most people need about 45 minutes. The answers are at the back of the book, in @sec:c9-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 8 to 11 are needed from Chapter 1 on, and question 12 from Chapter 3 on. Question 13 is needed for Chapter 4, and questions 1 to 4 for Chapters 5 and 6. Questions 5 to 7 are needed for Chapter 7, and questions 14 and 15 for Chapter 10.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 8 to 11 are needed from Chapter 1 on, and question 12 from Chapter 3 on. Question 13 is needed for Chapter 4, and questions 1 to 4 for Chapters 2, 5 and 6. Questions 5 to 7 are needed for Chapter 7, and questions 14 and 15 for Chapter 10.
 
 ## Numbers modulo n
 
