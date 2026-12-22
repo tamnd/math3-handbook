@@ -10714,6 +10714,61 @@
   home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
   prerequisites: [periodic-homogenization]
   mathlib: none
+# N11 Elliptic Equations, Chapter 10
+- id: upper-contact-set
+  term:
+    en: upper contact set
+    vi: tập tiếp xúc trên
+  forms:
+    en: [upper contact sets]
+    vi: [các tập tiếp xúc trên]
+  home: N11/10-krylov-safonov/02-eks-abp
+  prerequisites: [supporting-hyperplane, concave-function]
+  mathlib: none
+- id: alexandrov-maximum-principle
+  term:
+    en: Alexandrov maximum principle
+    vi: nguyên lý cực đại Alexandrov
+  home: N11/10-krylov-safonov/02-eks-abp
+  prerequisites: [upper-contact-set, maximum-principle-elliptic, nondivergence-form-operator]
+  mathlib: none
+- id: measure-estimate-elliptic
+  term:
+    en: measure estimate
+    vi: ước lượng độ đo
+  forms:
+    en: [measure estimates]
+    vi: [các ước lượng độ đo]
+  home: N11/10-krylov-safonov/04-eks-measure
+  prerequisites: [alexandrov-maximum-principle, elliptic-supersolution]
+  mathlib: none
+- id: krylov-safonov-theorem
+  term:
+    en: Krylov-Safonov theorem
+    vi: định lý Krylov-Safonov
+  home: N11/10-krylov-safonov/06-eks-harnack
+  prerequisites: [measure-estimate-elliptic, stopping-cubes, strong-solution-elliptic, oscillation]
+  mathlib: none
+- id: fully-nonlinear-elliptic-equation
+  term:
+    en: fully nonlinear elliptic equation
+    vi: phương trình elliptic phi tuyến hoàn toàn
+  forms:
+    en: [fully nonlinear elliptic equations]
+    vi: [các phương trình elliptic phi tuyến hoàn toàn]
+  home: N11/10-krylov-safonov/07-eks-nonlinear
+  prerequisites: [nondivergence-form-operator, uniformly-elliptic-operator]
+  mathlib: none
+- id: monotone-difference-scheme
+  term:
+    en: monotone scheme
+    vi: lược đồ đơn điệu
+  forms:
+    en: [monotone schemes]
+    vi: [các lược đồ đơn điệu]
+  home: N11/10-krylov-safonov/08-eks-computing
+  prerequisites: [nondivergence-form-operator, maximum-principle-elliptic]
+  mathlib: none
 - id: dyadic-cube
   term:
     en: dyadic cube
