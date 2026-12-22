@@ -20,7 +20,7 @@ Môn học P7 Thống kê toán học nghiên cứu quá trình thực nghiệm 
 
 ## Đọc thêm
 
-Cuốn sách năm 1977 của John Tukey là một khóa học dài về vẽ dữ liệu bằng tay, với biểu đồ thân và lá, biểu đồ hộp và làm trơn [@tukey1977]. Cuốn sách của Bernard Silverman vẫn là văn bản ngắn tốt nhất về ước lượng hạt nhân [@silverman1986]. Peter Huber (1981) là văn bản kinh điển về các ước lượng bền vững trước các giá trị bất thường [@huber1981].
+Cuốn sách năm 1977 của John Tukey là một khóa học dài về vẽ dữ liệu bằng tay, với biểu đồ thân và lá, biểu đồ hộp và làm trơn [@tukey1977]. Cuốn sách của Bernard Silverman vẫn là văn bản ngắn tốt nhất về ước lượng hạch [@silverman1986]. Peter Huber (1981) là văn bản kinh điển về các ước lượng bền vững trước các giá trị bất thường [@huber1981].
 
 ## Lean
 

@@ -1,12 +1,12 @@
 ---
-title: Biểu đồ tần số ghép nhóm và ước lượng mật độ hạt nhân
+title: Biểu đồ tần số ghép nhóm và ước lượng mật độ hạch
 source: content/P2-statistics/01-descriptive-statistics/06-desc-density.md
 source_hash: "8c63edfc"
 translator: agent
 reviewed_by: ""
 ---
 
-Khi $F$ có một hàm mật độ $f$, hình vẽ của $f$ cho thấy nhiều hơn hình vẽ của $F$: các giá trị dồn lại ở đâu, có một đỉnh hay hai đỉnh, các đuôi giảm nhanh đến đâu. Hàm phân phối thực nghiệm không có mật độ, nên ta phải làm trơn nó. Mục này nghiên cứu hai cách thường dùng, biểu đồ tần số ghép nhóm và ước lượng mật độ hạt nhân. Mỗi cách có một con số quyết định mức độ làm trơn, và mỗi cách đánh đổi độ chệch lấy phương sai.
+Khi $F$ có một hàm mật độ $f$, hình vẽ của $f$ cho thấy nhiều hơn hình vẽ của $F$: các giá trị dồn lại ở đâu, có một đỉnh hay hai đỉnh, các đuôi giảm nhanh đến đâu. Hàm phân phối thực nghiệm không có mật độ, nên ta phải làm trơn nó. Mục này nghiên cứu hai cách thường dùng, biểu đồ tần số ghép nhóm và ước lượng mật độ hạch. Mỗi cách có một con số quyết định mức độ làm trơn, và mỗi cách đánh đổi độ chệch lấy phương sai.
 
 ## Biểu đồ tần số ghép nhóm như một ước lượng
 
@@ -26,21 +26,21 @@ Ba biểu đồ tần số ghép nhóm của cùng một mẫu mô phỏng gồm
 
 Biểu đồ tần số ghép nhóm còn hai khuyết điểm nữa. Giá trị của nó phụ thuộc vào điểm bắt đầu $a$ của các khoảng chia, và dời $a$ đi $\frac{h}{2}$ có thể làm thay đổi hình dạng. Các bậc của nó tạo ra các bước nhảy trong ước lượng ở những chỗ $f$ không có bước nhảy nào.
 
-## Ước lượng mật độ hạt nhân
+## Ước lượng mật độ hạch
 
-Ước lượng hạt nhân đặt một cái bướu nhỏ và trơn tại mỗi giá trị dữ liệu và cộng các bướu lại. Bướu là một hàm mật độ $K$, gọi là hạt nhân, được co giãn theo một độ rộng $h$.
+Ước lượng hạch đặt một cái bướu nhỏ và trơn tại mỗi giá trị dữ liệu và cộng các bướu lại. Bướu là một hàm mật độ $K$, gọi là hạch, được co giãn theo một độ rộng $h$.
 
-::: definition def:desc-kde (Ước lượng mật độ hạt nhân)
-Cho $K$ là một hàm mật độ xác suất trên $\mathbb{R}$ và $h > 0$. **Ước lượng mật độ hạt nhân** từ mẫu $X_1, \ldots, X_n$ với hạt nhân $K$ và **độ rộng băng** $h$ là
+::: definition def:desc-kde (Ước lượng mật độ hạch)
+Cho $K$ là một hàm mật độ xác suất trên $\mathbb{R}$ và $h > 0$. **Ước lượng mật độ hạch** từ mẫu $X_1, \ldots, X_n$ với hạch $K$ và **độ rộng băng** $h$ là
 $$ \hat{f}_h(x) = \frac{1}{nh} \sum_{i=1}^n K\Bigl( \frac{x - X_i}{h} \Bigr) , \qquad x \in \mathbb{R} . $$
 :::
 
 ::: lean def:desc-kde
 :::
 
-Hạt nhân thường dùng là hàm mật độ chuẩn tắc $K(u) = \frac{1}{\sqrt{2\pi}} e^{-u^2/2}$. Khi đó mỗi bướu là một hàm mật độ chuẩn với kỳ vọng $X_i$ và độ lệch chuẩn $h$, và ước lượng là trung bình của chúng. Murray Rosenblatt và Emanuel Parzen đưa ra các ước lượng này và chứng minh các tính chất đầu tiên của chúng [@rosenblatt1956; @parzen1962].
+Hạch thường dùng là hàm mật độ chuẩn tắc $K(u) = \frac{1}{\sqrt{2\pi}} e^{-u^2/2}$. Khi đó mỗi bướu là một hàm mật độ chuẩn với kỳ vọng $X_i$ và độ lệch chuẩn $h$, và ước lượng là trung bình của chúng. Murray Rosenblatt và Emanuel Parzen đưa ra các ước lượng này và chứng minh các tính chất đầu tiên của chúng [@rosenblatt1956; @parzen1962].
 
-::: proposition prop:desc-kde-density (Một ước lượng hạt nhân là một hàm mật độ)
+::: proposition prop:desc-kde-density (Một ước lượng hạch là một hàm mật độ)
 Hàm $\hat{f}_h$ là một hàm mật độ xác suất với mọi mẫu. Nếu các $X_i$ có hàm mật độ $f$, thì với mọi $x$
 $$ \mathbb{E}[\hat{f}_h(x)] = \int_{\mathbb{R}} K(u) \, f(x - hu) \, du . $$
 :::
@@ -54,15 +54,15 @@ với phép đổi biến $y = x - hu$.
 ::: lean prop:desc-kde-density
 :::
 
-Kỳ vọng là một trung bình có trọng số của $f$ gần $x$, trên một cửa sổ có độ rộng khoảng $h$. Vậy ước lượng hạt nhân có cùng sự đánh đổi như biểu đồ tần số ghép nhóm. Cho $K$ đối xứng với $\int u^2 K(u) \, du = 1$, như hạt nhân chuẩn, và cho $f$ có đạo hàm cấp hai bị chặn. Khai triển Taylor của $f(x - hu)$ đến cấp hai cho một độ chệch xấp xỉ $\frac{h^2}{2} f''(x)$; số hạng cấp một triệt tiêu vì $K$ đối xứng. Phương sai xấp xỉ $\frac{f(x)}{nh} \int K^2$. Sai số bình phương trung bình xấp xỉ $C_1 h^4 + \frac{C_2}{nh}$, nhỏ nhất khi $h$ có cỡ $n^{-1/5}$.
+Kỳ vọng là một trung bình có trọng số của $f$ gần $x$, trên một cửa sổ có độ rộng khoảng $h$. Vậy ước lượng hạch có cùng sự đánh đổi như biểu đồ tần số ghép nhóm. Cho $K$ đối xứng với $\int u^2 K(u) \, du = 1$, như hạch chuẩn, và cho $f$ có đạo hàm cấp hai bị chặn. Khai triển Taylor của $f(x - hu)$ đến cấp hai cho một độ chệch xấp xỉ $\frac{h^2}{2} f''(x)$; số hạng cấp một triệt tiêu vì $K$ đối xứng. Phương sai xấp xỉ $\frac{f(x)}{nh} \int K^2$. Sai số bình phương trung bình xấp xỉ $C_1 h^4 + \frac{C_2}{nh}$, nhỏ nhất khi $h$ có cỡ $n^{-1/5}$.
 
 ## Chọn độ rộng băng
 
-Hằng số tốt nhất đứng trước $n^{-1/5}$ phụ thuộc vào $f''$, mà ta không biết. Một quy tắc kinh nghiệm tính hằng số đó cho một $f$ chuẩn với độ lệch chuẩn $\sigma$. Với hạt nhân chuẩn, kết quả là $h = (\frac43)^{1/5} \sigma n^{-1/5} \approx 1.06 \, \sigma n^{-1/5}$. Bernard Silverman đề xuất một phiên bản nhỏ hơn, có tính đến cả các giá trị nằm xa [@silverman1986]:
+Hằng số tốt nhất đứng trước $n^{-1/5}$ phụ thuộc vào $f''$, mà ta không biết. Một quy tắc kinh nghiệm tính hằng số đó cho một $f$ chuẩn với độ lệch chuẩn $\sigma$. Với hạch chuẩn, kết quả là $h = (\frac43)^{1/5} \sigma n^{-1/5} \approx 1.06 \, \sigma n^{-1/5}$. Bernard Silverman đề xuất một phiên bản nhỏ hơn, có tính đến cả các giá trị nằm xa [@silverman1986]:
 $$ h = 0.9 \, \min\Bigl( s, \frac{Q_3 - Q_1}{1.34} \Bigr) \, n^{-1/5} . $$
 Quy tắc này là một điểm khởi đầu tốt cho một phân phối có một đỉnh. Với một phân phối có hai đỉnh, nó làm trơn quá mức, và nên thử thêm một nửa và gấp đôi giá trị đó.
 
-::: algorithm alg:desc-kde (Ước lượng mật độ hạt nhân)
+::: algorithm alg:desc-kde (Ước lượng mật độ hạch)
 Đầu vào: dữ liệu $x_1, \ldots, x_n$, một độ rộng băng $h > 0$ và một lưới các điểm $z_1, \ldots, z_m$. Đầu ra: các giá trị của $\hat{f}_h$ tại các điểm lưới.
 
 1. Nếu không cho $h$, tính $s$ và các tứ phân vị, và cho $h$ là giá trị của Silverman.
@@ -80,20 +80,20 @@ for _, xi := range xs {
 return sum / (float64(len(xs)) * h)
 ```
 
-::: example ex:desc-kde-sleep (Một ước lượng hạt nhân của dữ liệu giấc ngủ)
+::: example ex:desc-kde-sleep (Một ước lượng hạch của dữ liệu giấc ngủ)
 Với dữ liệu giấc ngủ, $s = 1.23$ và các tứ phân vị tuyến tính là 1.05 và 1.7, nên $\frac{Q_3 - Q_1}{1.34} = 0.485$. Giá trị nhỏ nhất là 0.485, và $h = 0.9 \cdot 0.485 \cdot 10^{-1/5} = 0.28$. @fig:desc-kde cho thấy mười bướu, mỗi bướu có chiều cao $\frac{1}{10 \cdot 0.28 \sqrt{2\pi}} = 0.14$, và tổng của chúng. Ước lượng có một đỉnh cao gần 1.3, nơi sáu giá trị dồn lại, và một bướu nhỏ tách riêng tại 4.6.
 :::
 
 ::: figure fig:desc-kde {fig=p2-desc-kde width=1}
-(a) Ước lượng hạt nhân của dữ liệu giấc ngủ với hạt nhân chuẩn và $h = 0.28$: mười bướu, vẽ nét mảnh, và tổng của chúng, chính là ước lượng. (b) Các ước lượng hạt nhân của mẫu ở @fig:desc-histogram-bins với các độ rộng băng 0.09 (nét mảnh), 0.34 (nét đậm) và 1.4 (nét gạch chấm). Ước lượng ở giữa dùng giá trị của Silverman; mật độ thật được vẽ nét đứt.
+(a) Ước lượng hạch của dữ liệu giấc ngủ với hạch chuẩn và $h = 0.28$: mười bướu, vẽ nét mảnh, và tổng của chúng, chính là ước lượng. (b) Các ước lượng hạch của mẫu ở @fig:desc-histogram-bins với các độ rộng băng 0.09 (nét mảnh), 0.34 (nét đậm) và 1.4 (nét gạch chấm). Ước lượng ở giữa dùng giá trị của Silverman; mật độ thật được vẽ nét đứt.
 :::
 
 ::: pitfall pit:desc-kde-support (Khối lượng nằm ngoài các giá trị có thể có)
-Thời gian chờ là số dương, nhưng một hạt nhân chuẩn tại một giá trị gần 0 đặt một phần khối lượng xuống dưới 0. Khi đó ước lượng quá thấp gần 0 và dương ở chỗ $f$ bằng 0. Với dữ liệu có một cận, hãy ước lượng mật độ của một phép biến đổi, như $\ln X$ với $X$ dương, rồi biến đổi ngược lại.
+Thời gian chờ là số dương, nhưng một hạch chuẩn tại một giá trị gần 0 đặt một phần khối lượng xuống dưới 0. Khi đó ước lượng quá thấp gần 0 và dương ở chỗ $f$ bằng 0. Với dữ liệu có một cận, hãy ước lượng mật độ của một phép biến đổi, như $\ln X$ với $X$ dương, rồi biến đổi ngược lại.
 :::
 
 ::: check chk:desc-density
 1. Một biểu đồ tần số ghép nhóm của 500 giá trị có một khoảng chia độ rộng 0.2 chứa 40 giá trị. Tìm chiều cao của ước lượng trên khoảng chia đó.
 2. Tìm độ rộng băng của Silverman với $n = 1000$ giá trị chuẩn có $s = 2$ và $Q_3 - Q_1 = 2.7$.
-3. Vì sao ước lượng hạt nhân ở @fig:desc-kde (a) có tổng diện tích bằng 1, dù nó có mười bướu?
+3. Vì sao ước lượng hạch ở @fig:desc-kde (a) có tổng diện tích bằng 1, dù nó có mười bướu?
 :::

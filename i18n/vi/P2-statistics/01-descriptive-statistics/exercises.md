@@ -58,7 +58,7 @@ Tom đo thời gian phản xạ của mình mười lần, tính bằng mili gi�
 :::
 
 ::: exercise exr:desc-kde-moments {level=2}
-Cho $\hat{f}_h$ là ước lượng hạt nhân của dữ liệu $x_1, \ldots, x_n$ với hạt nhân chuẩn.
+Cho $\hat{f}_h$ là ước lượng hạch của dữ liệu $x_1, \ldots, x_n$ với hạch chuẩn.
 
 1. Chứng minh rằng $\hat{f}_h$ là hàm mật độ của $X^* + hZ$, trong đó $X^*$ là một giá trị được chọn ngẫu nhiên từ dữ liệu, $Z$ có phân phối chuẩn tắc, và $X^*$ và $Z$ độc lập.
 2. Suy ra rằng phân phối có hàm mật độ $\hat{f}_h$ có kỳ vọng $\bar{x}$ và phương sai $\hat{\sigma}_n^2 + h^2$.
