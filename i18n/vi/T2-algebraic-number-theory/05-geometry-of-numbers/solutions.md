@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:geon-bound
 1. $M_K$ là $\frac4\pi = 1.27\ldots$, $\sqrt2 = 1.41\ldots$ và $\frac2\pi\sqrt7 = 1.68\ldots$. Tất cả đều nhỏ hơn $2$. Vậy mỗi iđêan khác không $\mathfrak{a}$ chứa một phần tử có chuẩn $\pm\operatorname{N}\mathfrak{a}$, và nó là iđêan chính.
 2. Cho $v = 2$ và $w = 1 + \sqrt{-5}$, với các chuẩn $4$ và $6$. Thương là $\operatorname{Re}(v\bar w)/\operatorname{N}(v) = \frac24$, nên $q = 1$, và $w$ trở thành $-1 + \sqrt{-5}$ có cùng chuẩn. Bây giờ thương là $-\frac12$, và $q = 0$. Vậy $2$ là một phần tử ngắn nhất, với chuẩn $4 = 2 \cdot 2$. Iđêan này không phải iđêan chính.
-3. Theo @eq:geon-lower với $n = 3$, chặn là $(\frac{27}{6})^2 = 20.25$ khi $r_2 = 0$ và $\frac{\pi^2}{16} \cdot 20.25 = 12.49\ldots$ khi $r_2 = 1$. Biệt thức là một số nguyên, và khi $r_2 = 0$ nó dương.
+3. Theo @eq:geon-lower với $n = 3$, cận là $(\frac{27}{6})^2 = 20.25$ khi $r_2 = 0$ và $\frac{\pi^2}{16} \cdot 20.25 = 12.49\ldots$ khi $r_2 = 1$. Biệt thức là một số nguyên, và khi $r_2 = 0$ nó dương.
 :::
 
 ::: answer chk:geon-hermite
@@ -127,7 +127,7 @@ Vậy $V_{r_1,r_2+1}(t) = \frac\pi2F\,\frac{t^{n+2}}{(n+2)!}$. Mọi cặp $(r_1
 
 Cho $R \geq \delta$ và $\lvert x \rvert \leq R - \delta$. Theo @eq:geon-tiling, $x = \lambda + p$, và $\lvert\lambda\rvert \leq \lvert x \rvert + \lvert p \rvert \leq R$. Vậy $U$ chứa đĩa bán kính $R - \delta$, và $N(R)V \geq \pi(R - \delta)^2$. Kết hợp lại
 $$ \lvert N(R)V - \pi R^2 \rvert \leq \pi(2R\delta + \delta^2) \leq \pi(2\delta + \delta^2)R \qquad (R \geq 1, \; R \geq \delta) . $$
-Với $1 \leq R < \delta$, chặn trên của $N(R)V$ vẫn đúng, và $\pi R^2 - N(R)V \leq \pi R^2 \leq \pi\delta R$. Vậy $c = \pi(2\delta + \delta^2)/V$ là một hằng số dùng được.
+Với $1 \leq R < \delta$, cận trên của $N(R)V$ vẫn đúng, và $\pi R^2 - N(R)V \leq \pi R^2 \leq \pi\delta R$. Vậy $c = \pi(2\delta + \delta^2)/V$ là một hằng số dùng được.
 :::
 
 ::: solution exr:geon-growth

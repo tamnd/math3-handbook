@@ -23,7 +23,7 @@ Sau chương này, bạn có thể:
 - viết mỗi đơn vị của $\mathbb{Z}[\zeta_p]$ thành một lũy thừa của $\zeta_p$ nhân một đơn vị thực;
 - chứng tỏ rằng $\mathbb{Z}[\zeta_3]$ và $\mathbb{Z}[\zeta_5]$ có tính phân tích duy nhất còn $\mathbb{Z}[\zeta_{23}]$ thì không;
 - chứng minh trường hợp thứ nhất của định lý lớn Fermat cho một số nguyên tố chính quy, và toàn bộ định lý cho số mũ $3$;
-- tìm các số nguyên tố không chính quy tới một chặn từ các số Bernoulli modulo $p$;
+- tìm các số nguyên tố không chính quy tới một cận từ các số Bernoulli modulo $p$;
 - tính các tổng Jacobi, và đếm các điểm của $x^3 + y^3 = 1$ trên $\mathbb{F}_p$.
 
 ## Kiến thức cần có

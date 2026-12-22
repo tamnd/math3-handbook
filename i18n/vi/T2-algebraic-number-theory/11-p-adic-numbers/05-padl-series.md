@@ -13,7 +13,7 @@ Một chuỗi $a_0 + a_1 + a_2 + \cdots$ trong $\mathbb{Q}_p$ hội tụ khi và
 :::
 
 ::: proof
-Nếu chuỗi hội tụ thì các hiệu $a_n$ của các tổng riêng tiến tới $0$. Ngược lại $\lvert a_m + \dots + a_n \rvert \leq \max(\lvert a_m \rvert, \dots, \lvert a_n \rvert)$, nên các tổng riêng là một dãy Cauchy. Chặn cho tổng suy ra theo cùng cách. Với khẳng định cuối, cả hai tổng kép khác tổng hữu hạn trên $k, j < n$ nhiều nhất là $\max_{m \geq n}\varepsilon_m$, và số này tiến tới $0$.
+Nếu chuỗi hội tụ thì các hiệu $a_n$ của các tổng riêng tiến tới $0$. Ngược lại $\lvert a_m + \dots + a_n \rvert \leq \max(\lvert a_m \rvert, \dots, \lvert a_n \rvert)$, nên các tổng riêng là một dãy Cauchy. Cận cho tổng suy ra theo cùng cách. Với khẳng định cuối, cả hai tổng kép khác tổng hữu hạn trên $k, j < n$ nhiều nhất là $\max_{m \geq n}\varepsilon_m$, và số này tiến tới $0$.
 :::
 
 Trên các số thực, chuỗi điều hòa cho thấy điều này sai. Vậy một chuỗi lũy thừa $a_0 + a_1x + a_2x^2 + \cdots$ với $a_n \to 0$ hội tụ với mọi $x \in \mathbb{Z}_p$. Nó hội tụ đều, nên nó là một hàm liên tục trên $\mathbb{Z}_p$. Nó có thể có bao nhiêu không điểm? Một đa thức bậc $N$ có nhiều nhất $N$ không điểm. Với một chuỗi lũy thừa, các hệ số lớn nhất thay cho bậc.

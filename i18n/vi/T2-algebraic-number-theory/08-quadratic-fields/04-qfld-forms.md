@@ -86,7 +86,7 @@ Dạng đó thỏa mãn $a \leq \sqrt{\lvert d \rvert/3}$. Vậy số lớp $h(d
 ::: proof
 *Sự tồn tại.* Trong lớp, lấy một dạng $[a, b, c]$ có $a$ nhỏ nhất có thể. Bằng bước thứ nhất của @eq:qfld-steps, ta đạt được $-a < b \leq a$ mà không đổi $a$. Theo bước thứ hai, $c$ cũng là một hệ số thứ nhất, nên $c \geq a$. Nếu $a = c$ và $b < 0$ thì bước thứ hai cho $[a, -b, a]$. Vậy mọi điều kiện đều thỏa mãn.
 
-*Chặn.* Ta có $\lvert d \rvert = 4ac - b^2 \geq 4a^2 - a^2 = 3a^2$. Với mỗi $a$ có hữu hạn $b$, và $c$ được xác định bởi $a$ và $b$.
+*Cận.* Ta có $\lvert d \rvert = 4ac - b^2 \geq 4a^2 - a^2 = 3a^2$. Với mỗi $a$ có hữu hạn $b$, và $c$ được xác định bởi $a$ và $b$.
 
 *Tính duy nhất.* Cho $f = [a, b, c]$ thỏa mãn @eq:qfld-reduced. Với $x, y$ đều khác $0$, đặt $\mu = \min(\lvert x \rvert, \lvert y \rvert)$. Khi đó
 $$ f(x, y) \geq a x^2 - \lvert b \rvert\lvert xy \rvert + cy^2 \geq (a - \lvert b \rvert + c)\mu^2 \geq c . $$ {#eq:qfld-minima}
