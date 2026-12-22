@@ -4,7 +4,7 @@ title: Summary
 
 - An equation $-A : D^2 u = f$ with measurable $A$ has no weak form. For $A = I + b \, \frac{x \otimes x}{|x|^2}$ the function $|x|^\gamma - 1$ is a second solution of the Dirichlet problem with $f = 0$. It is in $W^{2,p}(B_1)$ exactly for $p < \frac{n}{2 - \gamma}$, and this limit is below $n$ (@prop:eks-nonuniqueness).
 - At a point of the upper contact set a plane touches the graph from above (@def:eks-contact). The slopes of these planes fill a ball (@lem:eks-contact), and the volume of the ball is at most the integral of $|\det D^2 u|$.
-- The Alexandrov maximum principle bounds $\max u$ by $C_n \, \frac{d}{a_0} \, \lVert f_+ \rVert_{L^n}$ for $u \in W^{2,n}_{\mathrm{loc}}(U) \cap C(\bar U)$, with an integral only over the set where $u$ is large (@thm:eks-abp). It also holds with a bounded drift (@prop:eks-abp-drift).
+- If $u \le 0$ on $\partial U$, the Alexandrov maximum principle bounds $\max u$ by $C_n \, \frac{d}{a_0} \, \lVert f_+ \rVert_{L^n}$ for $u \in W^{2,n}_{\mathrm{loc}}(U) \cap C(\bar U)$, with an integral only over the set where $u$ is large (@thm:eks-abp). It also holds with a bounded drift (@prop:eks-abp-drift).
 - For $c \ge 0$ a strong solution in $W^{2,n}_{\mathrm{loc}}(U) \cap C(\bar U)$ is unique (@cor:eks-uniqueness). In a domain of small volume $c$ may have any sign (@prop:eks-small-volume).
 - If $A$ is continuous on $\bar U$ and $\partial U$ is smooth, then $Lu = f$ with $u = 0$ on $\partial U$ has exactly one solution in $W^{2,p}(U)$ for each $f \in L^p(U)$, $p \ge n$, $p > 1$ (@thm:eks-solvability).
 - A barrier (@lem:eks-barrier) and the maximum principle show: a supersolution $u \ge 0$ that is at most $1$ somewhere in $Q_3$ is below $M$ on a set of measure at least $\mu$ in $Q_1$ (@lem:eks-measure).

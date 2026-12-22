@@ -69,7 +69,7 @@ title: Solutions
 ## Solutions to the exercises
 
 ::: solution exr:edg-hundred
-*Part 1.* $\alpha = \sqrt{1/100} = 0.1$. The inequality $|u| \le r^{0.1} \le \frac12$ holds for $r \le 2^{-10} = 0.00098$. So nearly the whole difference is made up in a disc of one thousandth of the size.
+*Part 1.* $\alpha = \sqrt{1/100} = 0.1$. The inequality $|u| \le r^{0.1} \le \frac12$ holds for $r \le 2^{-10} = 0.00098$. So half of the whole difference lies in a disc of one thousandth of the size.
 
 *Part 2.* $\frac4\pi \arctan \frac{1}{10} = 0.1269$.
 :::
@@ -160,7 +160,7 @@ Let $k \to \infty$. By Fatou's lemma $\nabla u \in L^2(B_{1/2})$. For $\varphi \
 $$ \int (1 - \xi_k) \, A \nabla u \cdot \nabla \varphi \, dx = \int \varphi \, A \nabla u \cdot \nabla \xi_k \, dx . $$
 The right side is at most $C \lVert \nabla u \rVert_{L^2(S)} \lVert \nabla \xi_k \rVert \to 0$, where $S$ is the support of $\varphi$. The left side tends to $\int A \nabla u \cdot \nabla \varphi \, dx$.
 
-*Part 3.* Take $a_0 = 1$, $a_1 = 100$ and the matrix of @prop:edg-sharp-exponent. The function $r^{-1/10} \cos \theta$ solves the equation for $r > 0$, because $a_1 (-\alpha)^2 = a_0$ again. For $\Delta$ the smallest singularity in the plane is $\log r$. With a rough matrix even a small power is possible.
+*Part 3.* Take $a_0 = 1$, $a_1 = 100$ and the matrix of @prop:edg-sharp-exponent. The function $r^{-1/10} \cos \theta$ solves the equation for $r > 0$, because $a_1 (-\alpha)^2 = a_0$ again. For $\Delta$ an isolated singularity in the plane has the size $\log r$ or at least the size $\frac1r$, and nothing lies between. With a rough matrix a small power like $r^{-1/10}$ is possible too.
 :::
 
 ::: solution exr:edg-half-space

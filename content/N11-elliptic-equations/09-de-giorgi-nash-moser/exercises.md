@@ -126,4 +126,4 @@ Prove in Lean the case $K = b = 2$ and $\beta = 1$ of @lem:edg-fast-convergence:
 2. All proofs of this chapter use only two numbers of the material. Which questions of an engineer do they answer, and which not?
 3. The exponent of @thm:edg-holder cannot be computed from the proof in a useful way. Is the theorem less valuable for this reason?
 
-Project: add a second equation solver to the program of @sec:edg-computing that takes cells of two sizes, small ones near the corners of the grains. Compare the errors of the measured exponent for the same number of unknowns.
+Project: add a second solver to the program of @sec:edg-computing that takes cells of two sizes, small ones near the corners of the grains. Compare the errors of the measured exponent for the same number of unknowns.

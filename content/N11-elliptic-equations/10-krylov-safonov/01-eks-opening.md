@@ -34,7 +34,7 @@ The limit $\frac{n}{2 - \gamma} = \frac{3(1+b)}{3+b}$ of @prop:eks-nonuniqueness
 
 Since $\gamma < 1$, the limit $\frac{n}{2 - \gamma}$ is always smaller than $n$, and it tends to $n$ as $b \to \infty$. So for each $p < n$ there is a matrix for which uniqueness fails in $W^{2,p}$. The example says nothing about $p = n$. In fact uniqueness holds there for every bounded measurable $A$ (@cor:eks-uniqueness). So $n$ is a sharp limit: for $p \ge n$ the solution is unique, and for $p < n$ it may not be.
 
-Where does $n$ come from? The determinant of $D^2 u$ is a product of $n$ second derivatives, so it is integrable if $u \in W^{2,n}$. And the determinant is a volume: it says how much the map $x \mapsto \nabla u(x)$ stretches. The next section uses this.
+Where does $n$ come from? The determinant of $D^2 u$ is a sum of products of $n$ second derivatives, so it is integrable if $u \in W^{2,n}$. And the determinant is a volume: it says how much the map $x \mapsto \nabla u(x)$ stretches. The next section uses this.
 
 In dimension $n = 1$ there is no example. The equation is $-a u'' = f$, and it is the same as $-u'' = f / a$. The ellipticity makes division by $a$ harmless.
 
