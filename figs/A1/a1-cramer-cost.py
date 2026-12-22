@@ -37,7 +37,12 @@ def xy(n, t):
     return (math.log2(n), math.log10(t))
 
 
-@figure("a1-cramer-cost", size=(4.8, 2.6), aspect="auto")
+ALT = ("Log scales: n from 2 to 256, doubling, across; seconds from 10 to the minus 7 up to 10. The cofactors, n "
+       "factorial, curve shoots up to about 20 at n = 11. Cramer climbs to about 4 at n = 256, elimination to about "
+       "0.015. Dashed lines are marked n to the 4 and n cubed.")
+
+
+@figure("a1-cramer-cost", size=(4.8, 2.6), aspect="auto", alt=ALT)
 def cramer_cost(c):
     c.axes(1, 8.2, -7, 1.6, xlabel="n", ylabel="", xticks=list(range(1, 9)),
            xticklabels=[str(2 ** k) for k in range(1, 9)], yticks=list(range(-7, 2)),

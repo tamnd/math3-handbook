@@ -43,7 +43,13 @@ def mark(c, v, a, b, **kw):
         c.angle(v, b, a, **kw)
 
 
-@figure("s16-smr-opening", size=(4.4, 1.6))
+ALT_SMR_OPENING = ("A ground line at the bottom. Left: a shaded pyramid, side view, with a dotted height H to the "
+                   "middle of its base; a dashed sun ray from its top to the ground, and a brace for shadow L from "
+                   "the base middle to there. Right: an upright stick h, its dashed ray, and a brace for its shadow "
+                   "l.")
+
+
+@figure("s16-smr-opening", size=(4.4, 1.6), alt=ALT_SMR_OPENING)
 def opening(c):
     # the pyramid: apex over the centre of a base of width 3; the shadow tip S on the ground
     base_l, base_r, H = np.array((0.0, 0.0)), np.array((3.0, 0.0)), 2.0
@@ -70,7 +76,12 @@ def opening(c):
     check(abs(H / dist(foot, S) - h / dist((x0, 0), s)) < 1e-9, "H : L = h : l")
 
 
-@figure("s16-smr-intercept", size=(4.2, 1.7), panels=2)
+ALT_SMR_INTERCEPT = ("Triangle ABC twice, A at the top, B bottom left, C bottom right, D on AB, E on AC. (a) a "
+                     "parallel cut: segment DE, level with BC. (b) two triangles on one base: segments BE and CD "
+                     "cross; triangles BDE and CDE overlap, shaded in two colours, on the base DE.")
+
+
+@figure("s16-smr-intercept", size=(4.2, 1.7), panels=2, alt=ALT_SMR_INTERCEPT)
 def intercept(a, b):
     A, B, C = np.array((1.0, 2.2)), np.array((0.0, 0.0)), np.array((3.2, 0.0))
     t = 0.4
@@ -92,7 +103,12 @@ def intercept(a, b):
     b.caption = "two triangles on one base"
 
 
-@figure("s16-smr-third-ratio", size=(2.6, 1.6))
+ALT_SMR_THIRD_RATIO = ("Triangle ABC, A at the top, B at the bottom left, C at the bottom right. D is on AB, E on "
+                       "AC and F on BC. Segments join D to E, level with BC, and E to F, slanting the same way as "
+                       "AB.")
+
+
+@figure("s16-smr-third-ratio", size=(2.6, 1.6), alt=ALT_SMR_THIRD_RATIO)
 def third_ratio(c):
     A, B, C = np.array((1.0, 2.2)), np.array((0.0, 0.0)), np.array((3.2, 0.0))
     t = 0.4
@@ -107,7 +123,12 @@ def third_ratio(c):
         c.point(p, n, pos=pos)
 
 
-@figure("s16-smr-converse-fail", size=(2.8, 1.7))
+ALT_SMR_CONVERSE_FAIL = ("Triangle ABC: A at the top right, B bottom left, C bottom right. D is on AB; E and E "
+                         "prime are on AC, E prime higher. Segment DE is level with BC; the dashed segment DE prime "
+                         "slopes up. DE and DE prime have one tick each.")
+
+
+@figure("s16-smr-converse-fail", size=(2.8, 1.7), alt=ALT_SMR_CONVERSE_FAIL)
 def converse_fail(c):
     A, B, C = np.array((2.6, 2.4)), np.array((0.0, 0.0)), np.array((3.0, 0.0))
     t = 0.55
@@ -132,7 +153,12 @@ def converse_fail(c):
         c.point(p, n, pos=pos)
 
 
-@figure("s16-smr-divide", size=(3.4, 1.5))
+ALT_SMR_DIVIDE = ("A horizontal segment AB. A ray rises from A to the right with five evenly spaced points, P1 to "
+                  "P5. Segment P5B is solid; dashed segments from P1, P2, P3 and P4, in the same direction, meet AB "
+                  "at four points; the second from A is X.")
+
+
+@figure("s16-smr-divide", size=(3.4, 1.5), alt=ALT_SMR_DIVIDE)
 def divide(c):
     A, B = np.array((0.0, 0.0)), np.array((4.0, 0.0))
     d = np.array((0.62, 0.42))                       # one step on the second ray from A

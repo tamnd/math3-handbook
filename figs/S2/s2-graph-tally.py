@@ -11,7 +11,12 @@ from s2kit import check
 ROWS = (("apple", 7), ("banana", 5), ("orange", 3), ("grapes", 6))
 
 
-@figure("s2-graph-tally", size=(WIDE, 2.0))
+ALT = ("A table with three columns, Fruit, Tally and Number. Apple: a group of 4 marks crossed by a fifth, then 2 "
+       "marks, number 7. Banana: one crossed group of 5, number 5. Orange: 3 marks, number 3. Grapes: one crossed "
+       "group of 5 and 1 mark, number 6.")
+
+
+@figure("s2-graph-tally", size=(WIDE, 2.0), alt=ALT)
 def chart(c):
     kid(c)
     check("total", sum(k for _, k in ROWS), 21)

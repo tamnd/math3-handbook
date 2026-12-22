@@ -8,7 +8,10 @@ from mhb.figlib.school import kid
 from s2kit import check, columns
 
 
-@figure("s2-carry-pitfall", size=(FULL * 0.6, 2.2), panels=2)
+ALT = ("Two copies of 47 plus 26 in columns, side by side. (a) Ben: 613 under the line. (b) Kim: 63 under the line.")
+
+
+@figure("s2-carry-pitfall", size=(FULL * 0.6, 2.2), panels=2, alt=ALT)
 def pitfall(a, b):
     kid(a)
     kid(b)

@@ -10,7 +10,12 @@ from s3kit import COIN_SIZE, check, coin
 POCKETS = ((7, 2), (5, 5), (4, 10))
 
 
-@figure("s3-tab-coins", size=(FULL, 1.5), panels=3)
+ALT = ("Three groups of coins, each coin marked with its value. (a) 7 coins of 2, in a row of 4 over a row of 3. "
+       "(b) 5 coins of 5, a little bigger, in a row of 4 with 1 under it. (c) 4 coins of 10, the biggest, in one "
+       "row.")
+
+
+@figure("s3-tab-coins", size=(FULL, 1.5), panels=3, alt=ALT)
 def coins(*panels):
     for p, (n, v) in zip(panels, POCKETS):
         kid(p)

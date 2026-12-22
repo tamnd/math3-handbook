@@ -12,7 +12,11 @@ GROUPS = (((4, 12, 0), (0, 5, 0)), ((5, 2, 0), (1, 0, 0)))
 WIDTH = max(blocks_width(*n, u=U, gap=G) for n, _ in GROUPS)
 
 
-@figure("s2-head-470-50", size=(FULL, 1.25), panels=2)
+ALT = ("(a) 4 hundreds and 12 tens: 4 flats and 12 rods, the last 5 rods white. (b) 5 hundreds and 2 tens: 5 flats, "
+       "the last one white, and 2 rods.")
+
+
+@figure("s2-head-470-50", size=(FULL, 1.25), panels=2, alt=ALT)
 def tens(a, b):
     for p, (n, new), cap in zip((a, b), GROUPS, ("4 hundreds and 12 tens", "5 hundreds and 2 tens")):
         kid(p)

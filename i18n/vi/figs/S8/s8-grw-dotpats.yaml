@@ -5,3 +5,7 @@
 'step 4': 'bước 4'
 '(a)~the triangle numbers': '(a)~các số tam giác'
 '(b)~$5 \times 4 = 20$, and $20 \div 2 = 10$': '(b)~$5 \times 4 = 20$, và $20 \div 2 = 10$'
+alt:
+  s8-grw-dots: Bốn hình chữ L bằng chấm, ghi bước 1 đến bước 4. Mỗi hình có một chấm góc màu tím ở dưới bên trái, một nhánh chấm đen đi lên và một nhánh chấm đen sang phải. Các nhánh dài 1, 2, 3 và 4 chấm, nên các bước có 3, 5, 7 và 9 chấm.
+  s8-grw-squares: Bốn hình vuông bằng chấm, ghi 1 nhân 1 = 1, 2 nhân 2 = 4, 3 nhân 3 = 9 và 4 nhân 4 = 16. Trong mỗi hình, các chấm của hình vuông trước màu đen, còn một hàng mới ở trên và một cột mới bên phải màu trắng. Giữa các hình vuông ghi +3, +5 và +7.
+  s8-grw-triangles: '(a) Các bậc thang bằng chấm ghi 1, 3, 6 và 10, có 1, 2, 3 và 4 hàng; hàng dưới cùng của mỗi hình màu trắng, các hàng khác màu đen. (b) Một hình chữ nhật 4 hàng, mỗi hàng 5 chấm, có dấu ngoặc ghi 5 và 4: một bậc thang đen 1, 2, 3, 4 chấm ở bên trái và một bậc thang trắng lấp phần còn lại. Dòng chữ: 5 nhân 4 = 20, và 20 chia 2 = 10.'

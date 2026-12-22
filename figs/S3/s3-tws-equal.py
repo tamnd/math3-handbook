@@ -10,7 +10,11 @@ from s3kit import check
 U = 0.1
 
 
-@figure("s3-tws-equal", size=(FULL, 1.3), panels=2, ratios=(4, 5))
+ALT = ("(a) A bar of 4 equal parts, each marked 6, with a brace and a question mark over it. (b) A bar of 5 equal "
+       "parts, each with a question mark, and a brace over it with 30 cm.")
+
+
+@figure("s3-tws-equal", size=(FULL, 1.3), panels=2, ratios=(4, 5), alt=ALT)
 def equal(a, b):
     kid(a)
     kid(b)

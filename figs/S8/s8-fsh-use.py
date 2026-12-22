@@ -16,7 +16,12 @@ from mhb.figlib.school import die, kid
 from s8kit_fsh import FULL_CELL, LIGHT, card, cell, check, level, mean, towers
 
 
-@figure("s8-fsh-missing", size=(3.2, 2.2))
+ALT_FSH_MISSING = ("Towers of cubes labelled test 1 to test 4. Test 1 has 6 cubes, test 2 has 8 and test 3 has 5, "
+                   "with the number over each. Test 4 is a tall tower of dashed empty places with a question mark "
+                   "on top. A dashed line labelled mean 7 runs across.")
+
+
+@figure("s8-fsh-missing", size=(3.2, 2.2), alt=ALT_FSH_MISSING)
 def missing(c):
     kid(c, "normalsize")
     known, target = [6, 8, 5], 7
@@ -33,7 +38,12 @@ def missing(c):
     level(c, target * u, -0.25, right + 0.25, r"\text{mean } 7")
 
 
-@figure("s8-fsh-jumps", size=(FULL, 1.9))
+ALT_FSH_JUMPS = ("Two number lines from 90 to 120 cm, one above the other. Kim, 3 jumps: dots at 105, 110 and 115, "
+                 "and a wedge labelled mean 110 above 110. Ben, 4 jumps: dots at 95, 100, 110 and 115, and a wedge "
+                 "labelled mean 105 above 105.")
+
+
+@figure("s8-fsh-jumps", size=(FULL, 1.9), alt=ALT_FSH_JUMPS)
 def jumps(c):
     kid(c, "normalsize")
     rows = [("Kim", [105, 115, 110], 110), ("Ben", [100, 110, 95, 115], 105)]
@@ -56,7 +66,12 @@ def jumps(c):
     c.text(((hi - lo) * s + 0.4, -1.9 - 0.1), "cm", pos="right", size="small")
 
 
-@figure("s8-fsh-pocket", size=(3.6, 2.2))
+ALT_FSH_POCKET = ("Five bars for the children A to E, with the amounts 2, 2, 3, 3 and 40 written on top. The first "
+                  "four bars are very short and bar E is very tall. A dashed line labelled mean 10 runs across, "
+                  "well above the four short bars.")
+
+
+@figure("s8-fsh-pocket", size=(3.6, 2.2), alt=ALT_FSH_POCKET)
 def pocket(c):
     kid(c, "normalsize")
     money = [2, 2, 3, 3, 40]
@@ -74,7 +89,11 @@ def pocket(c):
     level(c, float(m) * u, -0.2, right + 0.2, r"\text{mean } 10")
 
 
-@figure("s8-fsh-game", size=(FULL, 1.7))
+ALT_FSH_GAME = ("Left: a die showing 6, labelled target. Middle: five cards in a row, 2, 9, 5, 10 and 4, labelled "
+                "the hand: choose 3 cards; the cards 9, 5 and 4 are ringed. Right: (9 + 5 + 4) divided by 3 = 6.")
+
+
+@figure("s8-fsh-game", size=(FULL, 1.7), alt=ALT_FSH_GAME)
 def game(c):
     kid(c)
     target = 6
@@ -94,7 +113,11 @@ def game(c):
     c.label((x0 + 5.0, 0.55), r"(9 + 5 + 4) \div 3 = 6", pos="right", size="large")
 
 
-@figure("s8-fsh-practice", size=(FULL, 1.9), panels=2)
+ALT_FSH_PRACTICE = ("Towers of cubes standing on a line, with the number of cubes over each. (a) Four towers: A 5, "
+                    "B 9, C 2 and D 8. (b) Five towers: P 3, Q 7, R 5, S 6 and T 4.")
+
+
+@figure("s8-fsh-practice", size=(FULL, 1.9), panels=2, alt=ALT_FSH_PRACTICE)
 def practice(a, b):
     kid(a, "normalsize")
     kid(b, "normalsize")

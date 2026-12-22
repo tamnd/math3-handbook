@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-money-set.py in Vietnamese.
 '(a)~coins': '(a)~đồng xu'
 '(b)~notes': '(b)~tờ tiền'
+alt:
+  s2-money-set: '(a) Đồng xu: bốn đồng xu tròn 1, 2, 5 và 10, đồng sau to hơn đồng trước một chút. (b) Tờ tiền: ba tờ tiền 20, 50 và 100.'

@@ -43,7 +43,11 @@ def yogurt_pack(c, x, y):
     return n
 
 
-@figure("s3-eqg-around", size=(FULL, 1.5), panels=2)
+ALT = ("(a) 3 egg boxes side by side, each holding 6 eggs in 2 rows of 3. (b) 3 packs of yogurt side by side, each "
+       "holding 4 cups in 2 rows of 2.")
+
+
+@figure("s3-eqg-around", size=(FULL, 1.5), panels=2, alt=ALT)
 def around(a, b):
     kid(a)
     kid(b)

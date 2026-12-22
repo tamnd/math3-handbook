@@ -8,7 +8,12 @@ from mhb.figlib.school import kid
 from s2kit import check, columns, place_chart
 
 
-@figure("s2-carry-written", size=(FULL, 1.9), panels=2, ratios=(1.3, 0.6))
+ALT = ("(a) A place value chart with the columns hundreds, tens and ones: the hundreds are empty, the tens hold 7 "
+       "rods, the last one white, and the ones hold 3 small cubes; under it are the digits 7 and 3. (b) 47 plus 26 "
+       "in columns, with a small carried 1 over the tens and 73 under the line.")
+
+
+@figure("s2-carry-written", size=(FULL, 1.9), panels=2, ratios=(1.3, 0.6), alt=ALT)
 def written(a, b):
     kid(a)
     kid(b)

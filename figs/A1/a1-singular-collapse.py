@@ -15,7 +15,11 @@ IMG = [(M[0][0] * x + M[0][1] * y, M[1][0] * x + M[1][1] * y) for x, y in PTS]
 assert IMG == [(2, 4)] * 3
 
 
-@figure("a1-singular-collapse", size=(FULL, 2.6), panels=2)
+ALT = ("(a) A grid with dots at (minus 2, 2), (0, 1) and (2, 0) on a dashed line labelled x + 2y = 2. (b) A line "
+       "through the origin, an arrow a1 on it to (1, 2), and one large dot at (2, 4).")
+
+
+@figure("a1-singular-collapse", size=(FULL, 2.6), panels=2, alt=ALT)
 def collapse(a, b):
     a.view(-2.8, 2.8, -1.2, 3.0)
     a.grid(-3, 3, -2, 3)

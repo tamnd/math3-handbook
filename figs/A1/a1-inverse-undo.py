@@ -17,7 +17,11 @@ BACK = [[float(x) for x in r] for r in mul(AINV, A)]
 WINDOW = (-0.7, 3.4, -0.6, 2.4)
 
 
-@figure("a1-inverse-undo", size=(FULL, 1.75), panels=3)
+ALT = ("Three grids with a shaded house and its door. (a) The house upright. (b) The house squeezed into a thin "
+       "slanted shape on a slanted grid, the house dashed. (c) The house upright again, the slanted shape dashed.")
+
+
+@figure("a1-inverse-undo", size=(FULL, 1.75), panels=3, alt=ALT)
 def inverse_undo(a, b, c):
     plane(a, window=WINDOW)
     house(a)

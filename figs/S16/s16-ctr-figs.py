@@ -101,7 +101,12 @@ def folds(c, P, Q, R, out: bool):
     return H
 
 
-@figure("s16-ctr-opening", size=(4.6, 2.2), panels=2, ratios=(1.0, 1.0))
+ALT_CTR_OPENING = ("Two shaded paper triangles with dashed folds. (a) Acute: the folds cross at H inside. (b) "
+                   "Obtuse, long and thin: dotted segments extend the two short sides, and the folds meet at H far "
+                   "above the triangle.")
+
+
+@figure("s16-ctr-opening", size=(4.6, 2.2), panels=2, ratios=(1.0, 1.0), alt=ALT_CTR_OPENING)
 def opening(a, b):
     P, Q, R = A((0.0, 0.0)), A((2.2, 0.0)), A((0.8, 1.7))
     H = folds(a, P, Q, R, out=False)
@@ -116,7 +121,12 @@ def opening(a, b):
     b.caption = "obtuse"
 
 
-@figure("s16-ctr-cevians", size=(2.6, 1.6))
+ALT_CTR_CEVIANS = ("The triangle ABC with A at the top, B at the bottom left and C at the bottom right. The point D "
+                   "is on AC and E is on AB. The segments BD and CE, drawn in two colours, cross at I inside the "
+                   "triangle.")
+
+
+@figure("s16-ctr-cevians", size=(2.6, 1.6), alt=ALT_CTR_CEVIANS)
 def cevians(c):
     Pa, Pb, Pc = A((0.7, 1.5)), A((0.0, 0.0)), A((2.6, 0.0))
     D = Pa + 0.45 * (Pc - Pa)
@@ -142,7 +152,12 @@ def bisector_line(c, P, Q, M, O):
     c.segment(M - 0.25 * w, O + 0.25 * w, color="series2", dash="dashed")
 
 
-@figure("s16-ctr-circumcentre", size=(5.2, 2.0), panels=3)
+ALT_CTR_CIRCUMCENTRE = ("Three triangles in their circles, with dashed bisectors meeting at O. (a) O inside. (b) AB "
+                        "a horizontal diameter, C on the upper arc, O on AB. (c) AB a horizontal chord, C below it, "
+                        "O above AB.")
+
+
+@figure("s16-ctr-circumcentre", size=(5.2, 2.0), panels=3, alt=ALT_CTR_CIRCUMCENTRE)
 def circumcentre_fig(a, b, cc):
     r = 0.9
     for cv, angles, cap in ((a, (210, 330, 100), "acute"), (b, (180, 0, 118), "right"),
@@ -166,7 +181,12 @@ def circumcentre_fig(a, b, cc):
           "right angle at C in (b)")
 
 
-@figure("s16-ctr-incentre", size=(3.0, 1.95))
+ALT_CTR_INCENTRE = ("The triangle ABC; dashed bisectors meet at I, with arcs on the equal halves at B and C. "
+                    "Segments from I meet BC at X, CA at Y and AB at Z at right angles; the circle about I passes "
+                    "through them.")
+
+
+@figure("s16-ctr-incentre", size=(3.0, 1.95), alt=ALT_CTR_INCENTRE)
 def incentre_fig(c):
     Pa, Pb, Pc = A((0.9, 1.9)), A((0.0, 0.0)), A((3.0, 0.0))
     Ii = incentre(Pa, Pb, Pc)
@@ -188,7 +208,11 @@ def incentre_fig(c):
              (X, "X", "below"), (Y, "Y", "above right"), (Z, "Z", "above left")))
 
 
-@figure("s16-ctr-centroid", size=(3.0, 1.95))
+ALT_CTR_CENTROID = ("ABC with the midpoints D of BC, E of CA and F of AB; one, two and three ticks mark the halves "
+                    "of AB, CA and BC. The medians meet at G; FE is drawn; GFE above G and GBC below are shaded.")
+
+
+@figure("s16-ctr-centroid", size=(3.0, 1.95), alt=ALT_CTR_CENTROID)
 def centroid_fig(c):
     Pa, Pb, Pc = A((0.9, 1.9)), A((0.0, 0.0)), A((3.0, 0.0))
     D, E, F = (Pb + Pc) / 2, (Pc + Pa) / 2, (Pa + Pb) / 2
@@ -213,7 +237,12 @@ def centroid_fig(c):
              (E, "E", "above right"), (F, "F", "above left"), (G, "G", 247)))
 
 
-@figure("s16-ctr-orthocentre", size=(3.4, 2.2))
+ALT_CTR_ORTHOCENTRE = ("A large A'B'C', C'B' on top, A' at the bottom, holds ABC with A on C'B', B on C'A', C on "
+                       "B'A'; one, two and three ticks mark the equal halves. Dashed altitudes, with right-angle "
+                       "marks at A, B and C, meet at H inside ABC.")
+
+
+@figure("s16-ctr-orthocentre", size=(3.4, 2.2), alt=ALT_CTR_ORTHOCENTRE)
 def orthocentre_fig(c):
     Pa, Pb, Pc = A((1.15, 1.3)), A((0.0, 0.0)), A((2.0, 0.0))
     Qa, Qb, Qc = Pb + Pc - Pa, Pa + Pc - Pb, Pa + Pb - Pc
@@ -240,7 +269,12 @@ def orthocentre_fig(c):
              (Qb, "B'", "above right"), (Qc, "C'", "above left")))
 
 
-@figure("s16-ctr-euler", size=(3.4, 2.2))
+ALT_CTR_EULER = ("ABC with D on BC and AD drawn. Two dashed lines stand at right angles on BC, one up to A, one up "
+                 "from D. A line crosses through H on the first, G on AD and O on the second; AGH and DGO are "
+                 "shaded.")
+
+
+@figure("s16-ctr-euler", size=(3.4, 2.2), alt=ALT_CTR_EULER)
 def euler_fig(c):
     Pa, Pb, Pc = A((0.75, 2.0)), A((0.0, 0.0)), A((3.0, 0.0))
     O, H = circumcentre(Pa, Pb, Pc), orthocentre(Pa, Pb, Pc)
@@ -264,7 +298,13 @@ def euler_fig(c):
         c.point(p, n, pos=pos, color="series1")
 
 
-@figure("s16-ctr-nine-point", size=(3.4, 2.3))
+ALT_CTR_NINE_POINT = ("Triangle ABC, A at the top, B and C at the bottom. The dashed altitudes meet at H. The "
+                      "segment HO has N at its middle. A circle about N passes through 9 dots: blue at the "
+                      "midpoints of the sides, orange at the feet of the altitudes, green halfway from H to each "
+                      "vertex.")
+
+
+@figure("s16-ctr-nine-point", size=(3.4, 2.3), alt=ALT_CTR_NINE_POINT)
 def nine_point_fig(c):
     Pa, Pb, Pc = A((0.75, 2.0)), A((0.0, 0.0)), A((3.0, 0.0))
     O, H = circumcentre(Pa, Pb, Pc), orthocentre(Pa, Pb, Pc)

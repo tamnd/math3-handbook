@@ -5,3 +5,7 @@
 '(b)~drawn exactly': '(b)~vẽ chính xác'
 '(b)~equilateral $ABP$ and $ACQ$': '(b)~các tam giác đều $ABP$ và $ACQ$'
 '(c)~find the matching': '(c)~tìm phép tương ứng'
+alt:
+  s16-cgr-examples: (a) Hình cánh diều ABCD, A bên trái, C bên phải; AB, AD một vạch, CB, CD hai vạch. (b) Tam giác tô màu ABC, A ở trên; AD, AE một vạch, DB, EC hai vạch; BE và CD cắt nhau bên trong.
+  s16-cgr-all-isosceles: 'Mỗi hình: tam giác tô màu ABC, A ở trên; AP được vẽ; PD vuông góc với BC tại D; PB và PC; các đường vuông góc từ P có chân E và F. (a) E trên AB, F trên AC. (b) AB được kéo dài nét đứt qua B đến E.'
+  s16-cgr-exercises: '(a) ABCD, đường chéo AC; AB và CD một vạch, BC và DA hai vạch. (b) Tam giác tô màu ABC, ABP bên trái, ACQ ở trên bên phải; BQ và CP cắt nhau. (c) Nhãn: tìm phép tương ứng. KLM: KL một vạch, LM hai vạch, cung tại L. XYZ: ZX một vạch, ZY hai vạch, cung tại Z.'

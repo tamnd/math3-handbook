@@ -13,7 +13,11 @@ DIG = [(n // 100, n // 10 % 10, n % 10) for n in NUMS]
 WIDTH = max(blocks_width(*d, u=U, gap=G) for d in DIG)
 
 
-@figure("s2-count-compare", size=(FULL, 1.2), panels=2)
+ALT = ("Two groups of blocks side by side. (a) 389: 3 flats, 8 rods and 9 small cubes. (b) 412: 4 flats, 1 rod and "
+       "2 small cubes.")
+
+
+@figure("s2-count-compare", size=(FULL, 1.2), panels=2, alt=ALT)
 def compare(a, b):
     check("more flats is greater", DIG[1][0] > DIG[0][0], NUMS[1] > NUMS[0])
     for p, n, d in zip((a, b), NUMS, DIG):

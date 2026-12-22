@@ -23,7 +23,12 @@ def axes_up(c, x1, ymax, ystep, sy, size="normalsize"):
     c.segment((0, 0), (x1, 0), color="ink", width=0.6)
 
 
-@figure("s8-ready-pictures", size=(FULL, 2.2), panels=3, ratios=(1.1, 1.15, 1.0), share=False)
+ALT = ("Three panels. (a) A bar graph, scale 0 to 10: dog 8, cat 6, fish 3, bird 5. (b) A line graph of height in "
+       "cm, 0 to 12, against day, 0 to 8: dots at day 0, 1 cm; day 2, 3 cm; day 4, 5 cm; day 6, 9 cm; day 8, 11 cm. "
+       "(c) A shaded rectangle on squared paper, 6 squares long and 4 squares high.")
+
+
+@figure("s8-ready-pictures", size=(FULL, 2.2), panels=3, ratios=(1.1, 1.15, 1.0), share=False, alt=ALT)
 def ready(bars, line, rect):
     kid(bars)
     sy = 0.3

@@ -32,7 +32,11 @@ STYLE = {"rows": ("accent", "solid", "by rows", -0.04), "tiled": ("ink", "solid"
          "entries": ("muted", "dashed", "by entries", 0.0)}      # colour, dash, name, shift of the name
 
 
-@figure("a1-blocked-speed", size=(WIDE, 2.4), aspect="auto")
+ALT = ("Three lines over n = 128, 256, 512 and 1024, on a scale from 0 to 1. Tiled, t = 64: from 0.86 down to 0.56. "
+       "By rows: from 0.85 down to 0.5. By entries, dashed and lowest: 0.64, 0.31, 0.26 and 0.11.")
+
+
+@figure("a1-blocked-speed", size=(WIDE, 2.4), aspect="auto", alt=ALT)
 def blocked_speed(c):
     xs = [math.log2(n) for n in NS]
     c.axes(6.8, 10.3, 0, 1.0, xlabel="n", ylabel="", xticks=xs, xticklabels=[str(n) for n in NS],

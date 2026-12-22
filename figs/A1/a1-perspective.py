@@ -24,7 +24,12 @@ for x in XS:
 FAR = 400.0
 
 
-@figure("a1-perspective", size=(FULL, 1.9), panels=2, share=False, ratios=(1.1, 1))
+ALT = ("(a) The eye at the left of an axis minus z, a screen line d, and equal bars at 2 and 4; rays from the eye "
+       "to their tops cross the screen at dots 0.6 and 0.3. (b) Floor lines converge to a dot labelled vanishing "
+       "point on a dashed horizon, the cross lines crowding toward it.")
+
+
+@figure("a1-perspective", size=(FULL, 1.9), panels=2, share=False, ratios=(1.1, 1), alt=ALT)
 def perspective_fig(a, b):
     a.segment((0, 0), (4.7, 0), color="muted", width=style.AXIS, arrow="->")
     a.label((4.7, 0), "-z", pos="below left")

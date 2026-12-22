@@ -14,7 +14,11 @@ STEP = 1.6
 U = 0.75
 
 
-@figure("s2-len-practice", size=(FULL, 3.2))
+ALT = ("Three rulers from 0 to 12, one under the other, each with a thing lying on it. (a) A pencil from the 0 to "
+       "the 6. (b) A straw from the 0 to the 11. (c) A short pencil from the 2 to the 9.")
+
+
+@figure("s2-len-practice", size=(FULL, 3.2), alt=ALT)
 def practice(c):
     kid(c)
     for (name, a, b, kind), want in zip(ROWS, (6, 11, 7)):

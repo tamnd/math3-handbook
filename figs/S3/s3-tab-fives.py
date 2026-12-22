@@ -12,7 +12,12 @@ from s3kit import check, clock, squares
 U = 0.36
 
 
-@figure("s3-tab-fives", size=(FULL, 2.3), panels=2, ratios=(1, 1.25))
+ALT = ("(a) minutes: a clock with the numbers 1 to 12; outside it, in colour, the minutes 5, 10, 15 and so on up to "
+       "60 at the 12. The long hand points to the 4 and the short hand is just past the 3. (b) 6 fives, 3 tens: 3 "
+       "strips of 10 squares, each with 5 coloured and 5 white, and 10 at the end of each strip.")
+
+
+@figure("s3-tab-fives", size=(FULL, 2.3), panels=2, ratios=(1, 1.25), alt=ALT)
 def fives(a, b):
     kid(a, "normalsize")
     kid(b)

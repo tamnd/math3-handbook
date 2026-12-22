@@ -1,0 +1,10 @@
+# The alt texts of the figures of figs/S16/s16-cop-figs.py in Vietnamese.
+alt:
+  s16-cop-opening: 'Lưới: trục hoành từ âm 3 đến 3, trục tung từ âm 1 đến 6. Tam giác tô màu có A tại 6 trên trục tung, B tại âm 2 và C tại 3 trên trục hoành. H tại 1 trên trục tung, G và O trên một đường nét đứt đi chéo lên bên phải.'
+  s16-cop-axes: Hai trục cắt nhau tại O, và P ở phía trên bên phải. Các đoạn nét đứt từ P gặp trục hoành tại X và trục tung tại Y, có dấu góc vuông. OX ghi x và OY ghi y.
+  s16-cop-section: Hai trục x và y. Một đoạn thẳng đi lên từ A(x1, y1) đến B(x2, y2) qua P(x, y), AP ghi m và PB ghi n. Các đường thẳng đứng nét đứt kẻ từ A, P và B xuống x1, x và x2 trên trục hoành.
+  s16-cop-slopes: (a) Hai đường thẳng song song đi lên, mỗi đường có một tam giác hệ số góc nét đứt ghi 2 ngang, 1 dọc. (b) Một đường đi lên và một đường đi xuống vuông góc tại P. Tam giác tô màu PQR, Q trên R, QR ghi m1 trừ m2; một nét đứt nằm ngang nối P với QR.
+  s16-cop-placing: (a) Hình bình hành tô màu A(0, 0), B(a, 0), C(a + b, c), D(b, c); hai đường chéo nét đứt cắt nhau tại một điểm được đánh dấu. (b) Tam giác tô màu B(0, 0), C(2c, 0), A(2a, 2b); MN nối M(a, b) trên AB với N(a + c, b) trên AC.
+  s16-cop-varignon: (a) Tứ giác lõm ABCD, C nằm bên trong, gần giữa. (b) Tứ giác tự cắt ABCD, D và B ở trên, A và C ở dưới, AB cắt CD. Mỗi hình có PQRS tô màu đi qua các trung điểm P của AB, Q của BC, R của CD và S của DA.
+  s16-cop-centres: Hai tam giác tô màu trên hệ trục, mỗi hình có một đường nét đứt qua H, G, O. (a) A(0, a), B(b, 0), C(c, 0); H, G, O bên trong. (b) A trên trục tung, B ngay bên phải gốc tọa độ, C xa hơn; H trên trục tung ở dưới, G bên trong, O ở trên.
+  s16-cop-circle: (a) Đường tròn tâm O; bán kính OP đến P(p, q); tiếp tuyến tại P có dấu góc vuông; nét đứt OQ đến Q trên tiếp tuyến. (b) Đường tròn tâm O, A(âm r, 0), B(r, 0); P(x, y) ở trên nối với A và B, dấu góc vuông tại P.

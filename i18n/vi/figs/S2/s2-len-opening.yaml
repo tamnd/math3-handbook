@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-len-opening.py in Vietnamese.
 'Lan: 6 spans': 'Lan: 6 gang tay'
 'Dad: 4 spans': 'Bố: 4 gang tay'
+alt:
+  s2-len-opening: 'Một thanh dài là mặt bàn. Ở trên, Lan: 6 gang tay, là 6 bước nhảy nhỏ bằng nhau từ đầu này đến đầu kia; ở dưới, Bố: 4 gang tay, là 4 bước nhảy lớn hơn bằng nhau từ đầu này đến đầu kia.'

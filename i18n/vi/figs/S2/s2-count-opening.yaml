@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-count-opening.py in Vietnamese.
 '(a)~735 caps': '(a)~735 cái nắp'
 '(b)~how far to 1000?': '(b)~còn bao xa đến 1000?'
+alt:
+  s2-count-opening: '(a) 735 cái nắp: 7 túi ghi 100, 3 cốc ghi 10 và 5 cái nắp rời. (b) Còn bao xa đến 1000: một tia số từ 0 đến 1000 có một vạch ở mỗi trăm, một chấm ở 735 và một lá cờ ở 1000.'

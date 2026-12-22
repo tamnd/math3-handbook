@@ -12,7 +12,11 @@ GROUPS = (((2, 4, 6), (0, 0, 0), 246), ((2, 5, 6), (0, 1, 0), 256), ((3, 4, 6), 
 WIDTH = max(blocks_width(*n, u=U, gap=G) for n, _, _ in GROUPS)
 
 
-@figure("s2-count-ten-more", size=(FULL, 1.2), panels=3)
+ALT = ("Three groups of blocks side by side. (a) 246: 2 flats, 4 rods and 6 small cubes. (b) Ten more, 256: one "
+       "more rod, white. (c) A hundred more, 346: one more flat, white, with the 4 rods and 6 small cubes.")
+
+
+@figure("s2-count-ten-more", size=(FULL, 1.2), panels=3, alt=ALT)
 def more(a, b, c):
     for p, (n, new, v), cap in zip((a, b, c), GROUPS, ("246", "ten more: 256", "a hundred more: 346")):
         kid(p)

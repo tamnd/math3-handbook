@@ -11,7 +11,11 @@ from s2len import pencil
 N = 9
 
 
-@figure("s2-len-cubes", size=(FULL, 1.25), panels=2, ratios=(1.0, 1.0))
+ALT = ("(a) A pencil lies on top of a row of 9 small cubes and is exactly as long as the row; the label says 9 "
+       "cubes: 9 cm. (b) A rod of 10 squares lying down, with a brace under it marked 10 cm.")
+
+
+@figure("s2-len-cubes", size=(FULL, 1.25), panels=2, ratios=(1.0, 1.0), alt=ALT)
 def cubes(a, b):
     kid(a)
     kid(b)

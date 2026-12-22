@@ -8,7 +8,10 @@ from mhb.figlib.school import kid
 from s3kit import LINE, berry, check, plate
 
 
-@figure("s3-rem-left", size=(WIDE, 1.2))
+ALT = ("3 plates in a row, each with 4 strawberries in 2 rows of 2. To the right, a box with 1 strawberry in it.")
+
+
+@figure("s3-rem-left", size=(WIDE, 1.2), alt=ALT)
 def left(c):
     kid(c)
     on_plates = sum(plate(c, (k * 1.3, 0.0), 4) for k in range(3))

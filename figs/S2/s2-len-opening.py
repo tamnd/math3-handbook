@@ -12,7 +12,11 @@ LAN, DAD = 20, 30
 U = 0.07
 
 
-@figure("s2-len-opening", size=(FULL, 1.7))
+ALT = ("A long bar for the table top. Above it, Lan: 6 spans, 6 small equal hops from end to end; below it, Dad: 4 "
+       "spans, 4 bigger equal hops from end to end.")
+
+
+@figure("s2-len-opening", size=(FULL, 1.7), alt=ALT)
 def opening(c):
     kid(c)
     check("Lan", 6 * LAN, TABLE)

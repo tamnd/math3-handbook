@@ -35,7 +35,12 @@ assert col(MAPS[4][1], 0) == (1, 0) and col(MAPS[4][1], 1) == (0, 0)
 WINDOW = (-1.7, 2.2, -0.5, 2.1)
 
 
-@figure("a1-map-gallery", size=(FULL, 1.55), panels=5)
+ALT = ("Five small grids, each with the house dashed and its image shaded: (a) on its side, roof to the left; (b) "
+       "on its side, roof to the right; (c) slanted to the right; (d) twice as wide; (e) just a short segment on "
+       "the x axis.")
+
+
+@figure("a1-map-gallery", size=(FULL, 1.55), panels=5, alt=ALT)
 def gallery(*panels):
     for c, (words, M) in zip(panels, MAPS, strict=True):
         plane(c, window=WINDOW)

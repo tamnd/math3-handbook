@@ -12,7 +12,11 @@ G = 0.2
 W = blocks_width(3, 10, 13, u=U, gap=G)
 
 
-@figure("s2-col-zero-blocks", size=(FULL, 3.5), panels=3, cols=1)
+ALT = ("Three rows of blocks. (a) 403: 4 flats and 3 small cubes, no rods. (b) Break a hundred: 3 flats, 10 white "
+       "rods and 3 small cubes. (c) Break a ten: 3 flats, 9 rods and 13 small cubes, 10 of them white.")
+
+
+@figure("s2-col-zero-blocks", size=(FULL, 3.5), panels=3, cols=1, alt=ALT)
 def zero_blocks(a, b, c):
     for p, (h, t, o), new, cap in ((a, (4, 0, 3), (0, 0, 0), "403"),
                                    (b, (3, 10, 3), (0, 10, 0), "break a hundred: 3 hundreds, 10 tens, 3 ones"),

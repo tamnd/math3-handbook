@@ -63,7 +63,12 @@ def table(c, rows, cols, at, tint_block=None, names=None, cutcolor="ink"):
     return xs, ys
 
 
-@figure("a1-block-structure", size=(FULL, 2.4), panels=2, ratios=(1.25, 1))
+ALT = ("(a) Grid A, 5 by 4, cut after row 2 and column 3, marked 3 and 1 above; grid B, 4 by 4, cut after row 3 and "
+       "column 3, marked 3 and 1 at the left; grid AB, cut like A. The top-left blocks A11, B11 and (AB)11 are "
+       "shaded. (b) The shaded (AB)11, 2 by 3, = A11, 2 by 3, times B11, 3 by 3, + A12, 2 by 1, times B21, 1 by 3.")
+
+
+@figure("a1-block-structure", size=(FULL, 2.4), panels=2, ratios=(1.25, 1), alt=ALT)
 def block_structure(a, b):
     xs, _ = table(a, ROWS_A, COLS_A, (0, 0), (0, 0), "A")
     for J in range(2):

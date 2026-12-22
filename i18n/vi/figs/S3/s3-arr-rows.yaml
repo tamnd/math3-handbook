@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-arr-rows.py in Vietnamese.
 '(a)~an array': '(a)~một mảng'
 '(b)~not an array': '(b)~không phải mảng'
+alt:
+  s3-arr-rows: '(a) một mảng: 12 con tem xếp thành 3 hàng, mỗi hàng 4, thẳng hàng thẳng cột; mỗi con tem là một hình vuông nhỏ tô màu trong một khung nét đứt. (b) không phải mảng: 9 chiếc cúc áo tròn, mỗi chiếc có hai lỗ, xếp thành các hàng 4, 2 và 3 từ trên xuống, tất cả bắt đầu từ bên trái.'

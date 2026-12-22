@@ -12,7 +12,12 @@ STEP = 5 * CELL + 0.3
 WIDTH = 5 * STEP
 
 
-@figure("s2-head-opening", size=(FULL, 2.2), panels=2, cols=1)
+ALT = ("Boxes of ten for shells, each with 2 rows of 5 spaces. (a) 38 and 5 more: 3 full boxes, a fourth box with 8 "
+       "shells and 2 empty spaces, and 5 new white shells beside it. (b) 40 and 3 more, 43: 4 full boxes, the last "
+       "2 shells of the fourth box white, and a fifth box with 3 white shells.")
+
+
+@figure("s2-head-opening", size=(FULL, 2.2), panels=2, cols=1, alt=ALT)
 def opening(a, b):
     kid(a)
     kid(b)

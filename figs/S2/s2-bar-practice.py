@@ -10,7 +10,12 @@ from s2kit import check
 W = 3.4
 
 
-@figure("s2-bar-practice", size=(FULL, 1.45), panels=3)
+ALT = ("Three bar models side by side. (a) A bar cut into 248 and 315, with a question mark over the brace on top. "
+       "(b) A bar with 600 over the brace, cut into 275 and a question mark. (c) A bar of 410 over a shorter bar of "
+       "285, whose dashed end has a brace and a question mark.")
+
+
+@figure("s2-bar-practice", size=(FULL, 1.45), panels=3, alt=ALT)
 def practice(a, b, d):
     check("a", 248 + 315, 563)
     check("b", 600 - 275, 325)

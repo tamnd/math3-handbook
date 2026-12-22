@@ -6,3 +6,5 @@
 'banana': 'chuối'
 'orange': 'cam'
 'grapes': 'nho'
+alt:
+  s2-graph-tally: 'Một bảng có ba cột: Quả, Vạch đếm và Số lượng. Táo: một nhóm 4 vạch có vạch thứ năm gạch chéo, rồi 2 vạch, số lượng 7. Chuối: một nhóm 5 vạch có gạch chéo, số lượng 5. Cam: 3 vạch, số lượng 3. Nho: một nhóm 5 vạch có gạch chéo và 1 vạch, số lượng 6.'

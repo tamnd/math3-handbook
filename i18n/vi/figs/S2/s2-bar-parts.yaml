@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-bar-parts.py in Vietnamese.
 'Year 1': 'Lớp 1'
 'Year 2': 'Lớp 2'
+alt:
+  s2-bar-parts: 'Một đoạn thẳng chia thành hai phần: phần tô màu 236 bên trái, bên dưới ghi Lớp 1, và phần dài hơn 358 bên phải, bên dưới ghi Lớp 2. Một dấu ngoặc ở trên cả đoạn có một dấu chấm hỏi.'

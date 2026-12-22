@@ -28,7 +28,12 @@ assert np.allclose(bend(np.zeros(2)), 0) and not np.allclose(bend(u + v), bend(u
 WINDOW = (-2.6, 2.6, -2.2, 2.6)
 
 
-@figure("a1-not-linear", size=(FULL, 2.3), panels=2)
+ALT = ("A grey square grid lies behind both panels. (a) v to v + (1, 0.5): a square grid, shifted; an open circle "
+       "at the origin, a dot at (1, 0.5). (b) (x, y) to (x, y + x squared over 4): the vertical lines stay, the "
+       "horizontal lines become upward parabolas; a dot at the origin.")
+
+
+@figure("a1-not-linear", size=(FULL, 2.3), panels=2, alt=ALT)
 def not_linear(a, b):
     for c, f in ((a, shift), (b, bend)):
         c.view(*WINDOW)

@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-tws-check.py in Vietnamese.
 'forward': 'xuôi'
 'back': 'ngược'
+alt:
+  s3-tws-check: 'Hai hàng máy. Hàng trên, xuôi: 6 vào máy ghi nhân 3, ra 18; 18 vào máy ghi trừ 7, ra 11 ở bên phải. Hàng dưới, ngược, gồm các máy viền nét đứt và mũi tên hướng sang trái: 11 vào máy cộng 7, ra 18; 18 vào máy chia 3, ra 6 ở bên trái.'

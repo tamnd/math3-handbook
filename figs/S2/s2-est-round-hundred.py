@@ -10,7 +10,11 @@ from s2kit import check, hop, line_with_ticks
 SCALE = 0.04
 
 
-@figure("s2-est-round-hundred", size=(FULL * 0.85, 1.5))
+ALT = ("A number line from 300 to 400 with a tick at each ten and the numbers 300, 350 and 400; a dashed line goes "
+       "up from 350. A dot at 324 has an arrow back to 300, and a dot at 368 has an arrow on to 400.")
+
+
+@figure("s2-est-round-hundred", size=(FULL * 0.85, 1.5), alt=ALT)
 def round_hundred(c):
     kid(c)
     X = line_with_ticks(c, 300, 400, SCALE, 10, every=5, arrows="")

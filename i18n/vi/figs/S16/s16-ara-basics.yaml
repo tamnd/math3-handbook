@@ -9,3 +9,11 @@
 '(a)~equal areas': '(a)~diện tích bằng nhau'
 '(a)~half of $ABDC$': '(a)~một nửa của $ABDC$'
 '(b)~the height outside': '(b)~chiều cao ở ngoài'
+alt:
+  s16-ara-opening: (a) Một hình chữ L gồm ba hình vuông đơn vị tô màu, hai hình nằm cạnh nhau và một hình đặt trên hình bên trái, giữa các hình có nét đứt; một cạnh đáy ghi 1. (b) Một hình vuông lớn hơn tô màu, bên trong có dấu chấm hỏi, cạnh ghi căn bậc hai của 3.
+  s16-ara-regions: Một miền sáu cạnh có chỗ lõm ở trên, vẽ hai lần. (a) Các đường cắt từ góc dưới bên trái đến đỉnh nhọn và chỗ lõm, và từ chỗ lõm đến góc dưới bên phải và một điểm trên đáy. (b) Các đường cắt từ chỗ lõm đến góc trên bên trái, góc dưới bên trái và góc dưới bên phải.
+  s16-ara-rectangle: '(a) Một hình chữ nhật ghi 3 và 2, được kẻ thành các hình vuông đơn vị. (b) Một hình vuông có hai cạnh ghi 1, được kẻ thành 9 hình vuông nhỏ, 2 hình ở góc dưới bên trái được tô màu. Nhãn: 2/3 nhân 1/3 bằng 2/9.'
+  s16-ara-parallelogram: 'Hai hình bình hành ABCD trên đáy AB. Các đường cao nét đứt có dấu góc vuông: DD'', ghi h, và CC'' tới phần kéo dài của AB. (a) D'' giữa A và B; AD''D và BC''C tô màu. (b) D'' trên đáy của tam giác tô màu BC''C.'
+  s16-ara-triangle: (a) Tam giác tô màu ABC, C trên A, nét đứt CD và BD; hai đường chéo AD và BC cắt nhau tại M, mỗi nửa AD một vạch, mỗi nửa BC hai vạch. (b) Tam giác tô màu ABC, AB ghi b; chiều cao nét đứt CH, ghi h, vuông góc với phần kéo dài của AB.
+  s16-ara-trapezoid: Hình thang ABCD, AB ở dưới ghi a, DC ở trên ghi c, được AC chia thành hai tam giác tô màu. Một chiều cao nét đứt h kẻ từ C xuống AB, có dấu góc vuông; một chiều cao h khác dựng tại A lên tới phần kéo dài chấm chấm của DC.
+  s16-ara-same-base: '(a) AB và, ở phía trên, đường thẳng m đi qua P, Q và R; các tam giác ABP, ABQ và ABR có ba màu. (b) Tứ giác ABCD, AB kéo dài đến E, các đoạn nét đứt BD và CE, và AED được tô màu. Nhãn: CE song song với BD.'

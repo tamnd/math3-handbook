@@ -10,7 +10,12 @@ from s2kit import check
 L = 5.0
 
 
-@figure("s2-bar-find-part", size=(FULL, 1.5), panels=2)
+ALT = ("Two bars, each with a brace over it. (a) Stickers: the whole 500 is over a bar cut into a shaded part 326 "
+       "and a part with a question mark. (b) Marbles: the whole 81 is over a bar cut into a shaded part with a "
+       "question mark and a part 27.")
+
+
+@figure("s2-bar-find-part", size=(FULL, 1.5), panels=2, alt=ALT)
 def find_part(a, b):
     check("stickers", 500 - 326, 174)
     check("marbles", 81 - 27, 54)

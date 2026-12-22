@@ -48,7 +48,12 @@ assert abs(AREA - 3 * np.sqrt(2)) < 1e-12
 VIEW = (-58, 18)
 
 
-@figure("a1-singular-flat", size=(FULL, 2.4), panels=2, view=VIEW)
+ALT = ("(a) A wire cube on arrows e1, e2, e3, its bottom face shaded and hidden edges dotted. (b) A long shaded "
+       "hexagon with the arrows A e1, A e2 and A e3 lying in it from one corner, A e3 the longest, along the "
+       "middle.")
+
+
+@figure("a1-singular-flat", size=(FULL, 2.4), panels=2, view=VIEW, alt=ALT)
 def singular(a, b):
     O = np.zeros(3)
     E = np.eye(3)

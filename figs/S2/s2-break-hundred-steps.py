@@ -13,7 +13,12 @@ G = 0.2
 W = blocks_width(2, 12, 5, u=U, gap=G)
 
 
-@figure("s2-break-hundred-steps", size=(FULL, 2.6), panels=2, cols=1)
+ALT = ("(a) 325 as 3 flats, 2 rods and 5 small cubes. (b) 2 flats, 12 rods, of which 10 are white, and 5 small "
+       "cubes; 1 flat, 7 rods and 2 small cubes are crossed out, and the label says break a hundred, then take away "
+       "172.")
+
+
+@figure("s2-break-hundred-steps", size=(FULL, 2.6), panels=2, cols=1, alt=ALT)
 def steps(a, b):
     kid(a)
     kid(b)

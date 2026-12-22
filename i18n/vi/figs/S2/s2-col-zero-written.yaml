@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-col-zero-written.py in Vietnamese.
 '(a)~right': '(a)~đúng'
 '(b)~Kim': '(b)~Kim'
+alt:
+  s2-col-zero-written: 'Hai lần phép tính 403 trừ 168 theo cột. (a) Đúng: số 4 bị gạch thành 3, số 0 thành 9 và số 3 thành 13, dưới gạch ngang là 235. (b) Kim: số 4 bị gạch thành 3, số 0 thành 10 và số 3 thành 13, dưới gạch ngang là 245.'

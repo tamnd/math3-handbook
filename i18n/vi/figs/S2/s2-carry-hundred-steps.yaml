@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-carry-hundred-steps.py in Vietnamese.
 '(a)~3 hundreds, 12 tens, 6 ones': '(a)~3 trăm, 12 chục, 6 đơn vị'
 '(b)~4 hundreds, 2 tens, 6 ones': '(b)~4 trăm, 2 chục, 6 đơn vị'
+alt:
+  s2-carry-hundred-steps: (a) 3 tấm, 12 thanh và 6 khối nhỏ, có một đường nét đứt bao quanh 10 thanh. (b) 4 tấm, tấm cuối màu trắng, 2 thanh và 6 khối nhỏ.

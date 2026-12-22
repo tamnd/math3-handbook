@@ -1,0 +1,3 @@
+# The alt texts of the figures of figs/A1/a1-plane-normal.py in Vietnamese.
+alt:
+  a1-plane-normal: Các trục x, y, z với P, Q và R nằm trên chúng. Tam giác PQR tô màu ghi 2x + 3y + 6z = 6, có các mũi tên PQ và PR trên hai cạnh. Mũi tên n = (2, 3, 6) đi lên từ bên trong tam giác, có dấu góc vuông ở chân.

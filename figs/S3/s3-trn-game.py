@@ -16,7 +16,11 @@ def card(c, x, f):
     c.label((x + W / 2, H / 2), rf"{f[0]} \times {f[1]}", pos="center")
 
 
-@figure("s3-trn-game", size=(FULL, 1.3), panels=2)
+ALT = ("Four white cards in a row, each with a multiplication. (a) twins: 3 times 4 and 4 times 3. (b) not twins: 2 "
+       "times 5 and 5 times 3.")
+
+
+@figure("s3-trn-game", size=(FULL, 1.3), panels=2, alt=ALT)
 def game(a, b):
     for p, (f, g), want, cap in zip((a, b), PAIRS, (True, False), ("twins", "not twins")):
         kid(p)

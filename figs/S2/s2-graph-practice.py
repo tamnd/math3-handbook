@@ -25,7 +25,12 @@ def star(c, p, half=False, i=0, r=0.22):
     c.polygon(pts, color="ink", width=THIN, fill=tint("accent", 0.5))
 
 
-@figure("s2-graph-practice", size=(FULL, 2.3))
+ALT = ("A picture graph titled Our stickers, with a row of stars for each child: Lan 4 stars, Ben 5 stars and a "
+       "half star, Kim 2 stars, and Tom 4 stars and a half star. Under the graph, a key shows one star = 2 "
+       "stickers.")
+
+
+@figure("s2-graph-practice", size=(FULL, 2.3), alt=ALT)
 def practice(c):
     kid(c)
     check("stickers", sum(k for _, k in ROWS), 32)

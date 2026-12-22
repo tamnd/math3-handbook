@@ -10,7 +10,12 @@ from s2kit import check, hop, line_with_ticks
 SCALE = 0.2
 
 
-@figure("s2-money-change", size=(WIDE, 1.5))
+ALT = ("A number line from 30 to past 50 with a tick at each one and the numbers 30, 40 and 50. A dot at 36 is "
+       "labelled price 36 and a dot at 50 is labelled paid 50; a hop of 4 goes from 36 to 40, then a hop of 10 from "
+       "40 to 50.")
+
+
+@figure("s2-money-change", size=(WIDE, 1.5), alt=ALT)
 def change(c):
     kid(c)
     check("change", (40 - 36) + (50 - 40), 50 - 36)

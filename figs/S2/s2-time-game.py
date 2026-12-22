@@ -8,7 +8,12 @@ from mhb.figlib.school import kid
 from s2kit import LINE, check, clock
 
 
-@figure("s2-time-game", size=(FULL, 1.8))
+ALT = ("On the left, a clock showing 2:45, with the long hand at the 9 and the short hand near the 3. An arrow "
+       "under a card reading 30 minutes later points to a second clock on the right, with the long hand at the 3 "
+       "and the short hand just past the 3, and a question mark under it.")
+
+
+@figure("s2-time-game", size=(FULL, 1.8), alt=ALT)
 def later(c):
     kid(c)
     t = 2 * 60 + 45 + 30

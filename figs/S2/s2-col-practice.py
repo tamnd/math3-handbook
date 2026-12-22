@@ -8,7 +8,12 @@ from mhb.figlib.school import kid
 from s2kit import check, columns
 
 
-@figure("s2-col-practice", size=(FULL * 0.85, 2.4), panels=3)
+ALT = ("Three sums in columns, side by side. (a) 503 minus 247, with the 5 crossed out to 4, the 0 to 10 and the 3 "
+       "to 13, and 266 under the line. (b) 635 plus 287, with small carried 1s over the hundreds and the tens, and "
+       "922 under the line. (c) 700 minus 352, with 452 under the line.")
+
+
+@figure("s2-col-practice", size=(FULL * 0.85, 2.4), panels=3, alt=ALT)
 def practice(a, b, c):
     for p in (a, b, c):
         kid(p)

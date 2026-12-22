@@ -24,7 +24,11 @@ def shoe(c, x, y, left):
     c.segment((x - 0.07, y - 0.08), (x + 0.07, y - 0.08), color="ink", width=THIN)
 
 
-@figure("s3-tab-opening", size=(WIDE, 1.1))
+ALT = ("6 pairs of shoes in a row, seen from above. In each pair the two shoes stand close together, and each shoe "
+       "has two lace lines.")
+
+
+@figure("s3-tab-opening", size=(WIDE, 1.1), alt=ALT)
 def opening(c):
     kid(c)
     n = 0

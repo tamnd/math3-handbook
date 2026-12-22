@@ -20,7 +20,12 @@ R = 1.3
 VIEW = (32, 18)
 
 
-@figure("a1-span-line-plane", size=(5.1, 2.3), panels=2, view=VIEW)
+ALT = ("(a) Axes x, y, z and a line through the origin, with an arrow w1 and dots at 2 w1 and minus w1. (b) A "
+       "shaded plane with grid lines through the origin, holding the arrows w1, w2 and w1 + w2, with dashed lines "
+       "completing the parallelogram.")
+
+
+@figure("a1-span-line-plane", size=(5.1, 2.3), panels=2, view=VIEW, alt=ALT)
 def spans(a, b):
     a.axes3(AXES)
     a.path([-1.7 * W1, 2.0 * W1], color="accent", width=1.2, layer=FILL)     # under the arrow of w1

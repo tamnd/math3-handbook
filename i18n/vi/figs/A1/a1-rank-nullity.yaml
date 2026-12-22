@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-rank-nullity.py in Vietnamese.
 rank 4: hạng 4
 nullity 4: số khuyết 4
+alt:
+  a1-rank-nullity: 'Năm thanh dài 4 trên thang từ 0 đến 4, ứng với D mũ 0 đến D mũ 4, mỗi thanh chia thành phần hạng tô màu và phần số khuyết màu xám: 4 và 0, ghi hạng 4; 3 và 1; 2 và 2; 1 và 3; 0 và 4, ghi số khuyết 4.'

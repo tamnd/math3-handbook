@@ -11,7 +11,11 @@ from s2len import pencil
 LEN = 7
 
 
-@figure("s2-len-ruler", size=(WIDE, 1.3))
+ALT = ("A pencil lies on a ruler numbered 0 to 10. Its end is at the 0, and a dashed line goes down from its tip to "
+       "the 7.")
+
+
+@figure("s2-len-ruler", size=(WIDE, 1.3), alt=ALT)
 def read(c):
     kid(c)
     X = ruler(c, 10, h=1.1, size="normalsize")

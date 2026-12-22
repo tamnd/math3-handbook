@@ -24,7 +24,12 @@ def para(u, v):
     return [O, u, u + v, v]
 
 
-@figure("a1-two-bases-one-map", size=(FULL, 2.3), panels=2)
+ALT = ("(a) A square grid, the dashed unit square and a shaded parallelogram on arrows A e1, A e2. (b) A diagonal "
+       "grid, a dashed square on v1, up and right, and v2, down and right, and a shaded rectangle on A v1 = 3 v1 "
+       "and A v2 = v2. The labels give the two matrices.")
+
+
+@figure("a1-two-bases-one-map", size=(FULL, 2.3), panels=2, alt=ALT)
 def two_bases(a, b):
     E1, E2 = np.array([1, 0]), np.array([0, 1])
     plane(a, None, r=5, window=WINDOW)

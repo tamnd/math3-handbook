@@ -21,7 +21,11 @@ FARE = [("*", 2), ("+", 3)]
 GAME = [("*", 3), ("+", 1)]
 
 
-@figure("s8-iro-find", size=(FULL, 2.4))
+ALT_IRO_FIND = ("A table with input 1 to 5 and output 5, 9, 13, 17 and 21. Arcs marked +1 above join each input to "
+                "the next, and arcs marked +4 below join each output to the next. On the right: times 4, then +1.")
+
+
+@figure("s8-iro-find", size=(FULL, 2.4), alt=ALT_IRO_FIND)
 def find(c):
     kid(c)
     outs = [run(n, FIND)[-1] for n in range(1, 6)]
@@ -34,7 +38,12 @@ def find(c):
     c.label((mids[-1] + 0.95, -h), r"\times 4,\ \text{then} + 1", pos="right", size="large", color="accent")
 
 
-@figure("s8-iro-back", size=(FULL, 3.0))
+ALT_IRO_BACK = ("Top row, forwards: 10 goes into a times 3 machine, 30 comes out into a +1 machine, and 31 comes "
+                "out. Bottom row, backwards, with dashed machines and arrows going right to left: 31 goes into a "
+                "minus 1 machine, 30 comes out into a divide by 3 machine, and 10 comes out.")
+
+
+@figure("s8-iro-back", size=(FULL, 3.0), alt=ALT_IRO_BACK)
 def back(c):
     kid(c)
     vals = run(10, KIM)
@@ -49,7 +58,11 @@ def back(c):
     c.text((-0.35, -1.9), "backwards", pos="left", size="normalsize")
 
 
-@figure("s8-iro-taxi", size=(FULL, 3.0))
+ALT_IRO_TAXI = ("Top: a taxi on a road, with posts at 0 km to 5 km. Below: a table with km 1, 2, 3, 4, 5 and the "
+                "fare 5, 7, 9, 11, 13 under them. On the right: times 2, then +3.")
+
+
+@figure("s8-iro-taxi", size=(FULL, 3.0), alt=ALT_IRO_TAXI)
 def fares(c):
     kid(c)
     u = 1.0
@@ -70,7 +83,11 @@ def fares(c):
             color="accent")
 
 
-@figure("s8-iro-game", size=(FULL, 2.3))
+ALT_IRO_GAME = ("Left: a face-down card labelled my rule, with a question mark. Right: a table with input 1, 2, 5 "
+                "and 10, and output 4, 7 and 16 under the first three. Under 10 is an empty dashed box.")
+
+
+@figure("s8-iro-game", size=(FULL, 2.3), alt=ALT_IRO_GAME)
 def game(c):
     kid(c)
     ins = [1, 2, 5, 10]
@@ -85,7 +102,13 @@ def game(c):
     c.label((0.75, -0.15), "?", pos="center", size="Huge")
 
 
-@figure("s8-iro-practice", size=(FULL, 3.6))
+ALT_IRO_PRACTICE = ("(a) 4 goes into a +5 machine, then a times 2 machine, and a question mark comes out. (b) A "
+                    "table with input 1, 2, 3, 4, 10 and output 3, 7, 11, then two empty dashed boxes under 4 and "
+                    "10. (c) 4 goes through three machines, times 2, +3 and times 10, and a question mark comes "
+                    "out.")
+
+
+@figure("s8-iro-practice", size=(FULL, 3.6), alt=ALT_IRO_PRACTICE)
 def practice(c):
     kid(c)
     # (a)

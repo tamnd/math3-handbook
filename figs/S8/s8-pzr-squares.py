@@ -24,7 +24,11 @@ def good(nums, first, total):
     check("sums", {sum(nums[i] for i in ln) for ln in lines()}, {total})
 
 
-@figure("s8-pzr-opening", size=(4.0, 1.6))
+ALT_PZR_OPENING = ("On the left, an empty 3 by 3 square of 9 boxes. On the right, 9 number cards, 1 to 9, laid out "
+                   "in three rows of three.")
+
+
+@figure("s8-pzr-opening", size=(4.0, 1.6), alt=ALT_PZR_OPENING)
 def opening(c):
     kid(c, "normalsize")
     square(c, [None] * 9, at=(0, 1.5), cell=0.5)
@@ -35,7 +39,12 @@ def opening(c):
         c.label((x + 0.225, y - 0.21), str(k + 1), pos="center", size="normalsize")
 
 
-@figure("s8-pzr-square", size=(FULL, 1.9), panels=2)
+ALT_PZR_SQUARE = ("(a) A 3 by 3 square with rows 4 9 2, 3 5 7 and 8 1 6, and arrows marked 15 out from every row, "
+                  "column and diagonal, 8 in all. (b) The same square with 5 in grey in the middle and colour pairs "
+                  "4 and 6, 9 and 1, 2 and 8, 3 and 7. A key shows each pair adding to 10.")
+
+
+@figure("s8-pzr-square", size=(FULL, 1.9), panels=2, alt=ALT_PZR_SQUARE)
 def solved(a, b):
     good(LO, 1, 15)
     kid(a, "normalsize")
@@ -56,7 +65,12 @@ def solved(a, b):
     b.caption = "the two ends of each line through the middle"
 
 
-@figure("s8-pzr-practice", size=(FULL, 1.6), panels=2)
+ALT_PZR_PRACTICE = ("Two 3 by 3 squares with some boxes empty. (a) Use 1 to 9: 8 top left, 6 top right, 5 in the "
+                    "middle, 2 bottom right; the other 5 boxes are empty. (b) Use 2 to 10: 9 top left, 7 top right, "
+                    "6 in the middle, 3 bottom right; the other 5 boxes are empty.")
+
+
+@figure("s8-pzr-practice", size=(FULL, 1.6), panels=2, alt=ALT_PZR_PRACTICE)
 def practice(a, b):
     good(PA, 1, 15)
     good(PB, 2, 18)

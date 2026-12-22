@@ -18,7 +18,11 @@ def notebook(c, x, y, w=1.0, h=1.35):
         c.segment((x + 0.3, yy), (x + w - 0.12, yy), color="muted", width=THIN)
 
 
-@figure("s3-tws-opening", size=(FULL, 1.5))
+ALT = ("On the left, a 50 note. On the right, 3 notebooks in a row, each with lines for writing and a price tag of "
+       "8 at its top corner.")
+
+
+@figure("s3-tws-opening", size=(FULL, 1.5), alt=ALT)
 def opening(c):
     kid(c)
     check("cost", COUNT * PRICE, 24)

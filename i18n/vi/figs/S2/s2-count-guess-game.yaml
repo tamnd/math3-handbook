@@ -6,3 +6,5 @@
 '5. less': '5. bé hơn'
 '6. more': '6. lớn hơn'
 '7. yes': '7. đúng rồi'
+alt:
+  s2-count-guess-game: 'Bảy tia số từ 0 đến 1000, xếp từ trên xuống, mỗi tia có một vạch ở mỗi trăm. Mỗi tia có một chấm ở số được đoán và một phần tô màu ngắn dần qua từng tia: 1. bé hơn ở 500, 2. lớn hơn ở 250, 3. bé hơn ở 380, 4. lớn hơn ở 320, 5. bé hơn ở 350, 6. lớn hơn ở 335, và 7. đúng rồi ở 340.'

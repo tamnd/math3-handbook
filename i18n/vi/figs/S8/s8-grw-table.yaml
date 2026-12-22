@@ -1,3 +1,5 @@
 # The labels of figs/S8/s8-grw-table.py in Vietnamese.
 'step': 'bước'
 'sticks': 'que'
+alt:
+  s8-grw-table: 'Một bảng có hai hàng, bước và que. Bước 1 đến bước 5 có 4, 7, 10, 13 và 16 que, phía trên có các cung ghi +3 đi từ bước này sang bước sau. Tiếp theo là một cột có ba dấu chấm, và cột cuối được tô màu: bước 10, 31 que, bên dưới ghi 1 + 3 nhân 10.'

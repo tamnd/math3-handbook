@@ -32,7 +32,12 @@ def move(pts, turn: float, flip: bool, shift):
     return out
 
 
-@figure("s16-cgr-opening", size=(4.4, 1.6), panels=2)
+ALT_CGR_OPENING = ("(a) A shaded triangle of three thick rods, with a dot at each joint. (b) A dashed square with a "
+                   "dot at each corner, and beside it a shaded rhombus of four rods, leaning right, with an angle "
+                   "of about 60 degrees.")
+
+
+@figure("s16-cgr-opening", size=(4.4, 1.6), panels=2, alt=ALT_CGR_OPENING)
 def opening(a, b):
     P = [(0, 0), (1.6, 0), (0.5, 1.1)]
     a.polygon(P, fill=FILL, color="series1", width=2.2)
@@ -65,7 +70,12 @@ def marked(c, A, B, C, n, fill):
     names(c, dict(zip(n, (A, B, C))))
 
 
-@figure("s16-cgr-matching", size=(4.4, 1.6))
+ALT_CGR_MATCHING = ("Left: ABC, C on top; one tick on AB, two on BC, three on CA; one arc at A, two at B. Right: P "
+                    "on top, R bottom left, Q right; one tick on RQ, two on RP, three on PQ; two arcs at R, one at "
+                    "Q.")
+
+
+@figure("s16-cgr-matching", size=(4.4, 1.6), alt=ALT_CGR_MATCHING)
 def matching(c):
     A, B, C = T
     marked(c, A, B, C, "ABC", FILL)
@@ -75,7 +85,11 @@ def matching(c):
     check("BC = RP", dist(B, C), dist(R, P))
 
 
-@figure("s16-cgr-sas", size=(4.4, 1.5))
+ALT_CGR_SAS = ("Left: ABC, C at the top; one tick on AB, two on AC, an arc at A. Right: the tilted DEF, D at the "
+               "bottom, E at the right, F at the top left; one tick on DE, two on DF, an arc at D.")
+
+
+@figure("s16-cgr-sas", size=(4.4, 1.5), alt=ALT_CGR_SAS)
 def sas(c):
     A, B, C = (0, 0), (2.1, 0), (0.7, 1.2)
     tri(c, A, B, C, fill=FILL)
@@ -90,7 +104,12 @@ def sas(c):
     check("AB = DE", dist(A, B), dist(D, E))
 
 
-@figure("s16-cgr-bisect", size=(2.4, 1.6))
+ALT_CGR_BISECT = ("The segments AB and CD cross at M, A at the bottom left, B at the top right, C at the top, D at "
+                  "the bottom. One tick marks AM and MB, two ticks CM and MD. The triangles AMC and BMD are shaded "
+                  "and meet only at M.")
+
+
+@figure("s16-cgr-bisect", size=(2.4, 1.6), alt=ALT_CGR_BISECT)
 def bisect(c):
     M = np.array((1.0, 0.7))
     u, v = np.array((1.0, 0.55)), np.array((0.45, -0.75))
@@ -108,7 +127,11 @@ def bisect(c):
     check("AM = MB", dist(A, M), dist(M, B))
 
 
-@figure("s16-cgr-ssa", size=(3.0, 1.5))
+ALT_CGR_SSA = ("The shaded triangle ABC, base AC horizontal, B at the top right, an arc at A. BC' runs to C' "
+               "between A and C; BC' and BC have one tick each. A dashed arc about B passes through C' and C.")
+
+
+@figure("s16-cgr-ssa", size=(3.0, 1.5), alt=ALT_CGR_SSA)
 def ssa(c):
     A, B = np.array((0.0, 0.0)), np.array((2.2, 1.3))
     d = np.array((1.0, 0.0))

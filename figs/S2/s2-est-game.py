@@ -16,7 +16,12 @@ def card(c, x, d):
     c.text((x + 0.3, 0.425), str(d), size="Large")
 
 
-@figure("s2-est-game", size=(FULL, 1.5), panels=2, ratios=(0.9, 1.1))
+ALT = ("(a) Four cards make 46 + 38: the cards 4 and 6, a plus sign, then the cards 3 and 8. (b) A number line from "
+       "70 to 100 with a tick at each one: dots for Lan: 80 and Ben: 90 above the line, and a dark dot at 84 with "
+       "84 below it.")
+
+
+@figure("s2-est-game", size=(FULL, 1.5), panels=2, ratios=(0.9, 1.1), alt=ALT)
 def game(a, b):
     kid(a)
     kid(b)

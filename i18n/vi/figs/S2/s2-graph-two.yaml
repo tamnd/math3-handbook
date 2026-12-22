@@ -5,3 +5,5 @@
 'bike': 'xe đạp'
 'How we come to school': 'Chúng mình đến trường bằng cách nào'
 '= 2 children': '= 2 bạn'
+alt:
+  s2-graph-two: 'Một biểu đồ tranh có tiêu đề Chúng mình đến trường bằng cách nào, mỗi cách một hàng khuôn mặt cười: đi bộ 4 khuôn mặt, xe buýt 6 khuôn mặt, ô tô 3 khuôn mặt, xe đạp 2 khuôn mặt và nửa khuôn mặt. Dưới biểu đồ có chú thích một khuôn mặt = 2 bạn.'

@@ -10,7 +10,12 @@ from s3kit import LINE, check, rod
 U = 0.2
 
 
-@figure("s3-mt-nines", size=(FULL, 2.4), panels=2, ratios=(1, 1))
+ALT = ("(a) 4 upright rods of ten, each with its top square left white and the other 9 coloured; under them, 40 "
+       "minus 4 equals 36. (b) A column of 10 lines, from 1 times 9 equals 9 down to 10 times 9 equals 90; the "
+       "products read 9, 18, 27, 36, 45, 54, 63, 72, 81, 90.")
+
+
+@figure("s3-mt-nines", size=(FULL, 2.4), panels=2, ratios=(1, 1), alt=ALT)
 def nines(a, b):
     kid(a)
     kid(b, "normalsize")

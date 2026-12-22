@@ -12,7 +12,11 @@ def one_apple(c, x, y):
     apple(c, x, y, r=0.13)
 
 
-@figure("s3-shr-ones", size=(FULL, 1.2), panels=2, ratios=(1, 3))
+ALT = ("(a) 1 plate: one big plate with 5 apples on it, 3 over 2. (b) 5 plates: 5 smaller plates in a row with 1 "
+       "apple on each.")
+
+
+@figure("s3-shr-ones", size=(FULL, 1.2), panels=2, ratios=(1, 3), alt=ALT)
 def ones(a, b):
     kid(a)
     kid(b)

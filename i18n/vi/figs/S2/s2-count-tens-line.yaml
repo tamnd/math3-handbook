@@ -1,0 +1,3 @@
+# The alt texts of the figures of figs/S2/s2-count-tens-line.py in Vietnamese.
+alt:
+  s2-count-tens-line: Một tia số có các chấm ở 365, 375, 385, 395, 405, 415 và 425, với sáu bước nhảy +10 từ chấm này sang chấm kế tiếp. Một vạch dài ghi 400 nằm giữa 395 và 405, và bước nhảy từ 395 đến 405 nhảy qua vạch đó.

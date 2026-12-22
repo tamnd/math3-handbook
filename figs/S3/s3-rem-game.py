@@ -11,7 +11,12 @@ CARD, DIE, START = 23, 4, 4
 U = 0.42
 
 
-@figure("s3-rem-game", size=(FULL, 1.5), panels=2, ratios=(1, 2.2))
+ALT = ("(a) the turn: a card with 23 and a die with 4 dots, and under them 23 divided by 4 equals 5 r 3. (b) the "
+       "track: a row of 16 squares numbered 0 to 15; a hop labelled 3 goes from square 4 to square 7, where a "
+       "counter sits.")
+
+
+@figure("s3-rem-game", size=(FULL, 1.5), panels=2, ratios=(1, 2.2), alt=ALT)
 def game(a, b):
     kid(a)
     kid(b, "normalsize")

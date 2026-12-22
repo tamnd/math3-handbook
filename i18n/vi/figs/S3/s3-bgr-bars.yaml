@@ -4,3 +4,5 @@
 'mango': 'xoài'
 'orange': 'cam'
 'Our party fruit': 'Quả cho buổi liên hoan'
+alt:
+  s3-bgr-bars: 'Một biểu đồ cột có tiêu đề Quả cho buổi liên hoan. Thang chia bên trái từ 0 đến 10, mỗi vạch 1, mỗi số có một đường kẻ ngang. Bốn cột đứng trên đường đáy: táo cao tới 6, chuối tới 9, xoài tới 4 và cam tới 7.'

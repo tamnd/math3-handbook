@@ -2,3 +2,6 @@
 'book': 'sách'
 '(a)~shapes': '(a)~các hình'
 '(b)~tiles under a card': '(b)~gạch dưới tấm thẻ'
+alt:
+  s8-nxt-game: 'Một hàng 6 viên gạch đánh số 1 đến 6: sẫm, nhạt, trắng, sẫm, nhạt, trắng. Sau đó, một cuốn sách đóng che phần còn lại của hàng. Ở tận cùng bên phải là số 50 với một dấu chấm hỏi.'
+  s8-nxt-practice: '(a) Các hình: tam giác, tròn, tròn, vuông, tam giác, tròn, tròn, vuông, rồi ba dấu chấm. (b) Gạch dưới tấm thẻ: sẫm, nhạt, trắng, sẫm, nhạt, rồi một tấm thẻ màu xám che 3 viên gạch, rồi trắng, sẫm, nhạt, trắng.'

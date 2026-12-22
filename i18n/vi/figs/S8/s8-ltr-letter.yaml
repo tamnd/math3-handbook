@@ -3,3 +3,9 @@
 '1 table: 4 legs': '1 cái bàn: 4 chân'
 '2 tables: 8 legs': '2 cái bàn: 8 chân'
 '3 tables: 12 legs': '3 cái bàn: 12 chân'
+alt:
+  s8-ltr-swap: 'Quy tắc 3 nhân, một tấm thẻ ghi n, +1. Một mũi tên đưa thẻ n ra một chỗ nét đứt ở trên bên trái, và một mũi tên khác đưa thẻ 100 xuống vào chỗ của nó. Bên phải: = 3 nhân 100 + 1 = 301.'
+  s8-ltr-order: Hai cỗ máy nối thành hàng, nhân 3 rồi +1. Trên các mũi tên ghi n đi vào, 3n ở giữa hai máy và 3n + 1 đi ra. Dưới các mũi tên là các số 100, 300 và 301.
+  s8-ltr-cups: 'Ba phần, mỗi phần có 3 cái cốc và 1 thẻ đếm ở bên cạnh. (a) 3n + 1: mỗi cốc ghi n. (b) n = 2: 7, mỗi cốc có 2 thẻ đếm. (c) n = 5: 16, mỗi cốc có 5 thẻ đếm.'
+  s8-ltr-legs: 'Các cái bàn vẽ cạnh nhau thành ba nhóm, ghi 1 cái bàn: 4 chân, 2 cái bàn: 8 chân và 3 cái bàn: 12 chân. Mỗi cái bàn là một mặt bàn phẳng trên 4 chân.'
+  s8-ltr-back: Một tia số có ghi 0, 4, 7, 10, 13 và 16. Các chấm ở 7, 10, 13 và 16 được nối bằng các bước nhảy +3 phía trên tia số. Một bước nhảy màu xám trừ 3 phía dưới tia số lùi từ 7 về một vòng tròn ở 4, ghi bước 0.

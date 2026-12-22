@@ -26,10 +26,10 @@ assert MISS < 1e-12 and np.abs(TRIALS[-1] - (0.687829470, 3.442596155)).max() < 
 PATHS = [geodesic(GAM, [P[0], P[1], w[0], w[1]], 1.0, 400) for w in TRIALS]
 MISSES = [math.hypot(y[-1, 0] - Q[0], y[-1, 1] - Q[1]) for y in PATHS]
 LOGS = [math.log10(max(m, 1e-16)) for m in MISSES]
-ALT = ("Two panels. Left: a doughnut-shaped surface with two marked points and several grey curves that start at "
-       "the first point and miss the second; one coloured curve runs from the first point to the second. Right: a "
-       "graph of the miss against the step number, falling slowly at first and then very fast, from about 1 to "
-       "below one part in a million million.")
+ALT = ("(a) A torus with dots p and q; grey trial curves, some dashed, leave p, a few winding round the tube, and a "
+       "bold one reaches q. (b) The miss on a log scale with ticks 1, 10 to the minus 4, minus 8 and minus 12, "
+       "against step 0 to 7: near 1 for steps 0 to 3, with a bump at step 1, then falling ever faster to about 10 "
+       "to the minus 14.")
 VIEW = {"view": (-62, 42), "alt": ALT}
 
 

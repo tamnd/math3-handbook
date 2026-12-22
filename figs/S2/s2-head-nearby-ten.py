@@ -11,7 +11,12 @@ from s2kit import check
 PARTS = (((37, 47, 46), (0.0, 4.6, 3.6), 37 + 9), ((52, 32, 33), (4.6, 0.0, 1.0), 52 - 19))
 
 
-@figure("s2-head-nearby-ten", size=(FULL, 1.45), panels=2)
+ALT = ("Two empty number lines. (a) Marks at 37, 46 and 47: a big hop +10 above the line from 37 to 47, and a small "
+       "hop −1 below it back to 46. (b) Marks at 32, 33 and 52: a big hop −20 above the line from 52 back to 32, "
+       "and a small hop +1 below it on to 33.")
+
+
+@figure("s2-head-nearby-ten", size=(FULL, 1.45), panels=2, alt=ALT)
 def nearby(a, b):
     for p, (stops, xs, want) in zip((a, b), PARTS):
         kid(p)

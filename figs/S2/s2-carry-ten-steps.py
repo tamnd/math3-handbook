@@ -12,7 +12,11 @@ U = 0.15
 W = blocks_width(0, 7, 13, u=U)
 
 
-@figure("s2-carry-ten-steps", size=(FULL, 1.75), panels=2)
+ALT = ("(a) 6 tens, 13 ones: 6 rods and 13 small cubes, with a dashed line round 10 of the small cubes. (b) 7 tens, "
+       "3 ones: 7 rods, the last one white, and 3 small cubes.")
+
+
+@figure("s2-carry-ten-steps", size=(FULL, 1.75), panels=2, alt=ALT)
 def steps(a, b):
     for p in (a, b):
         kid(p)

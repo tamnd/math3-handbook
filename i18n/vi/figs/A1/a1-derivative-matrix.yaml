@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-derivative-matrix.py in Vietnamese.
 (a)~$p$ and $p'$: (a)~$p$ và $p'$
 (b)~the same step in coordinates: (b)~cùng bước ấy trong tọa độ
+alt:
+  a1-derivative-matrix: '(a) Với x từ âm 3 đến 1 và y từ âm 4 đến 8: p nét liền, p phẩy nét đứt. (b) Ma trận 4 x 4 [D]B, các hàng ghi 1, x, x bình phương, x lập phương, các phần tử 1, 2, 3 tô màu ngay trên đường chéo, còn lại là 0, nhân với cột 2, âm 1, 3, 1, bằng cột âm 1, 6, 3, 0.'

@@ -1,2 +1,4 @@
 # The labels of figs/S3/s3-rem-smaller.py in Vietnamese.
 '(a)~not finished': '(a)~chưa xong'
+alt:
+  s3-rem-smaller: '(a) chưa xong: 2 cái đĩa, mỗi đĩa 5 vật để đếm, bên phải có 7 vật rời, xếp một hàng 4 ở trên một hàng 3. (b) 3 r 2: 3 cái đĩa, mỗi đĩa 5 vật để đếm, bên phải có 2 vật rời.'

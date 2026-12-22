@@ -12,3 +12,16 @@
 '(a)~the same arc': '(a)~cùng chắn một cung'
 '(b)~a semicircle': '(b)~nửa đường tròn'
 '(b)~$\ell$ not perpendicular': '(b)~$\ell$ không vuông góc'
+alt:
+  s16-cir-opening: Dây AB ở gần đáy một đường tròn. C1, C2 và C3 trên cung phía trên, mỗi điểm được nối với A và B, có một cung tại mỗi điểm; D trên cung phía dưới được nối với A và B, có một cung rộng hơn.
+  s16-cir-chord: (a) Dây AB dưới tâm O; OA, OB, cung tại O; nét đứt OM vuông góc với AB tại M, AM và MB mỗi đoạn một vạch. (b) AB kéo dài qua B đến Y ở ngoài; X trên AB; nét đứt OX, OY.
+  s16-cir-three-points: Tam giác ABC với các đường thẳng m và n vuông góc với AB và BC tại trung điểm của chúng; mỗi nửa của AB có một vạch, mỗi nửa của BC có hai vạch. m và n cắt nhau tại O, và một đường tròn nét đứt tâm O đi qua A, B và C.
+  s16-cir-tangent: (a) Đường thẳng l chạm đường tròn tâm O tại điểm thấp nhất P, có dấu góc vuông; nét đứt OQ đến Q trên l. (b) Đường l nghiêng cắt đường tròn tại P và Q; OP, OQ; nét đứt OF vuông góc với l; PF và FQ mỗi đoạn một vạch.
+  s16-cir-equal-tangents: Một đường tròn tâm O và một điểm P ở xa bên phải. Các tiếp tuyến PA và PB, mỗi đoạn có một vạch, tiếp xúc với đường tròn tại A ở trên và B ở dưới, nơi các bán kính OA và OB có dấu góc vuông. Các đoạn nét đứt nối O với P và A với B.
+  s16-cir-inscribed: (a) O trên CB; CA, OA được vẽ; góc tại A và C ghi x, góc AOB ghi 2x. (b) AB và các bán kính OA, OB, OC; góc ở đáy của OAB, OAC, OBC ghi z, y, x. (c) Bán kính OA, OB và đường kính nét đứt CD.
+  s16-cir-far-side: Một đường tròn tâm O với dây AB ở dưới O và C trên đường tròn ở dưới AB. CA và CB, có một cung tại C, cùng các bán kính OA và OB được vẽ. Đường kính nét đứt CD, D ở trên, cắt AB tại X.
+  s16-cir-same-arc: (a) Dây AB, với C và D ở phía trên, mỗi điểm được nối với A và B, có một cung tại C và tại D. (b) Đường kính AB qua tâm O, với C ở phía trên được nối với A và B, có dấu góc vuông tại C.
+  s16-cir-cyclic: (a) ABCD trên một đường tròn, A bên trái, C bên phải, cung tại A và C. (b) Đường tròn qua A, B, D, C nằm ngoài bên phải; nét đứt AC và BD cắt nhau tại M; AC gặp đường tròn tại C'; BC', DC' được vẽ; cung tại C' và C.
+  s16-cir-tangent-chord: Đường tròn tâm O, A ở đáy, tiếp tuyến nằm ngang tại A, T bên phải. Tam giác nội tiếp ABC, B bên phải, C ở trên bên trái; OA, OB nét đứt. Cung tại góc TAB và tại C; góc OAB ghi z.
+  s16-cir-power: (a) Hai dây AB và CD cắt nhau tại P; nét đứt AC, DB; cung tại A và D. (b) Các đường thẳng từ P nằm ngoài cắt đường tròn tại C, D và A, B; nét đứt AD và CB cắt nhau. (c) PT tiếp xúc tại T; một đường từ P cắt tại A, B; nét đứt TA, TB.
+  s16-cir-all-isosceles: ABC nội tiếp đường tròn, A ở trên; hai cung bằng nhau tại A; đường phân giác đi tới P trên đường tròn. Một đường thẳng đứng nét đứt qua P vuông góc với BC. PB, PC được vẽ; E trên phần kéo dài của AB qua B, F trên AC.

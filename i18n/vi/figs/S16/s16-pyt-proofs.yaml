@@ -1,0 +1,6 @@
+# The alt texts of the figures of figs/S16/s16-pyt-proofs.py in Vietnamese.
+alt:
+  s16-pyt-opening: Một tam giác vuông có kí hiệu góc vuông ở góc dưới bên trái. Cạnh bên trái ghi 3, cạnh dưới ghi 4 và cạnh nghiêng ghi 5. 12 chấm cách đều nhau quanh tam giác, mỗi đỉnh có một chấm, chia các cạnh thành 3, 4 và 5 đoạn bằng nhau.
+  s16-pyt-similar: (a) Tam giác vuông ABC trên đáy AB, góc vuông tại C; AC là b, BC là a. Đường cao nét đứt h từ C xuống H; các dấu ngoặc đánh dấu q dưới AH và p dưới HB. Cung xanh tại A, cung cam tại B. (b) Hai tam giác ACH và CBH vẽ tách rời, góc vuông tại H; cung tại C màu cam trong ACH, màu xanh trong CBH.
+  s16-pyt-euclid: (a) Tam giác vuông ABC, cạnh huyền AB nằm ngang, C ở trên. Hình vuông ABDE ở dưới, ACFG ở trên bên trái, BCMN ở trên bên phải. Một đường nét đứt từ C qua H trên AB đến L trên ED. Tam giác GAB và CAE được tô màu. (b) Hình vuông ACFG và hình chữ nhật AHLE cùng một màu, hình vuông BCMN và hình chữ nhật HBDL một màu khác.
+  s16-pyt-garfield: (a) Hình thang PQVU, P và Q ở dưới, góc vuông tại P và Q, Z trên PQ. PU là a, PZ là b, ZQ là a, QV là b; UZ và ZV là c, góc vuông tại Z. (b) Một hình vuông, mỗi cạnh chia thành a và b; bốn tam giác vuông ở các góc bao quanh một hình vuông nghiêng cạnh c, có một đường chéo nét đứt.

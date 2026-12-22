@@ -10,7 +10,11 @@ from s2kit import check, flat
 U = 0.075
 
 
-@figure("s2-count-hundreds", size=(FULL, 1.95))
+ALT = ("Five piles of flats from left to right, with 1, 2, 3, 4 and 5 flats. Under the piles are the numbers 100, "
+       "200, 300, 400 and 500.")
+
+
+@figure("s2-count-hundreds", size=(FULL, 1.95), alt=ALT)
 def count_hundreds(c):
     kid(c)
     side = 10 * U

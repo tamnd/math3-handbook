@@ -18,7 +18,10 @@ def tens_group(c, x, n):
     return n
 
 
-@figure("s3-bts-tens", size=(WIDE, 1.6))
+ALT = ("Three frames side by side, each with 4 upright rods of ten, and the number 40 under each frame.")
+
+
+@figure("s3-bts-tens", size=(WIDE, 1.6), alt=ALT)
 def tens(c):
     kid(c)
     rods = sum(tens_group(c, g * 1.9, 4) for g in range(3))

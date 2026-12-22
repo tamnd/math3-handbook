@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-eqg-around.py in Vietnamese.
 '(a)~3 boxes of 6': '(a)~3 hộp, mỗi hộp 6'
 '(b)~3 packs of 4': '(b)~3 lốc, mỗi lốc 4'
+alt:
+  s3-eqg-around: (a) 3 hộp trứng đặt cạnh nhau, mỗi hộp có 6 quả trứng xếp 2 hàng, mỗi hàng 3. (b) 3 lốc sữa chua đặt cạnh nhau, mỗi lốc có 4 hộp xếp 2 hàng, mỗi hàng 2.

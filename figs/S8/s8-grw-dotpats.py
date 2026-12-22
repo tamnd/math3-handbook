@@ -17,7 +17,12 @@ from s8kit_grw import check, corner, square_dots, triangle_dots
 G = 0.3
 
 
-@figure("s8-grw-dots", size=(FULL, 1.9))
+ALT_GRW_DOTS = ("Four L shapes of dots, labelled step 1 to step 4. Each has a purple corner dot at the bottom left, "
+                "a black arm going up and a black arm going right. The arms are 1, 2, 3 and 4 dots long, so the "
+                "steps have 3, 5, 7 and 9 dots.")
+
+
+@figure("s8-grw-dots", size=(FULL, 1.9), alt=ALT_GRW_DOTS)
 def dots(c):
     kid(c)
     x = 0.0
@@ -28,7 +33,12 @@ def dots(c):
         x += n * G + 0.95
 
 
-@figure("s8-grw-squares", size=(FULL, 2.0))
+ALT_GRW_SQUARES = ("Four squares of dots, labelled 1 times 1 = 1, 2 times 2 = 4, 3 times 3 = 9 and 4 times 4 = 16. "
+                   "In each, the dots of the square before are black, and a new row on top and a new column on the "
+                   "right are white. Between the squares are +3, +5 and +7.")
+
+
+@figure("s8-grw-squares", size=(FULL, 2.0), alt=ALT_GRW_SQUARES)
 def squares(c):
     kid(c)
     x = 0.0
@@ -44,7 +54,13 @@ def squares(c):
         x += (n - 1) * G + 1.0
 
 
-@figure("s8-grw-triangles", size=(FULL, 2.0), panels=2, ratios=(1.7, 1), share=False)
+ALT_GRW_TRIANGLES = ("(a) Staircases of dots labelled 1, 3, 6 and 10, with 1, 2, 3 and 4 rows; the bottom row of "
+                     "each is white, the rest black. (b) A rectangle of 4 rows of 5 dots, with braces 5 and 4: a "
+                     "black staircase of 1, 2, 3, 4 dots at the left and a white one fills the rest. Label: 5 times "
+                     "4 = 20, and 20 divided by 2 = 10.")
+
+
+@figure("s8-grw-triangles", size=(FULL, 2.0), panels=2, ratios=(1.7, 1), share=False, alt=ALT_GRW_TRIANGLES)
 def triangles(a, b):
     kid(a)
     x = 0.0

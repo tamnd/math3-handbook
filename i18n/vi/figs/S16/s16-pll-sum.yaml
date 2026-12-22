@@ -1,3 +1,11 @@
 # The labels of figs/S16/s16-pll-sum.py in Vietnamese.
 '(a)~4 triangles in a hexagon': '(a)~4 tam giác trong một lục giác'
 '(b)~the exterior angles': '(b)~các góc ngoài'
+alt:
+  s16-pll-playfair: 'Hai đường thẳng nằm ngang: l ở dưới, và m ở trên, đi qua điểm P. Hai đường thẳng màu xám cắt nhau tại P, một đường chéo xuống bên trái, một đường chéo xuống bên phải, và mỗi đường đều cắt l.'
+  s16-pll-angle-sum: Tam giác ABC được tô màu, A ở dưới bên trái, B dưới bên phải, C ở trên. Đường thẳng DE qua C nằm ngang, D ở bên trái. Góc alpha được đánh dấu tại A và ở góc DCA, beta tại B và ở góc ECB, gamma ở góc ACB nằm giữa.
+  s16-pll-exterior-angle: Tam giác ABC, A ở trên, B ở dưới bên trái; BC kéo dài đến D bên phải. Tia CE đi lên giữa CA và CD. Góc alpha được đánh dấu tại A và ở góc ACE; beta tại B và ở góc ECD.
+  s16-pll-polygon: '(a) 4 tam giác trong một lục giác: ba đường chéo xuất phát từ đỉnh dưới bên trái của một lục giác lồi, 4 tam giác được tô xen kẽ hai sắc màu. (b) các góc ngoài: một ngũ giác lồi, mỗi cạnh kéo dài thêm một chút qua một đầu, cùng một chiều đi vòng, và một cung tô màu tại mỗi đỉnh trong 5 đỉnh.'
+  s16-pll-ssa: Một tia nằm ngang đi từ A sang phải. Một đoạn thẳng đi lên từ A đến B, và một cung đánh dấu góc tại A. Một đường tròn nét đứt tâm B cắt tia tại hai điểm C và C phẩy. BC và BC phẩy mỗi đoạn có một gạch.
+  s16-pll-zigzag: Hai đường thẳng nằm ngang song song, U trên đường trên, V trên đường dưới. Các đoạn thẳng đi từ U xuống X, nằm giữa hai đường ở bên phải, và từ X xuống V. Góc a được đánh dấu tại U và góc b tại V, mỗi góc tạo với đường thẳng của nó; góc tại X ghi x.
+  s16-pll-star: Một ngôi sao năm cánh gồm năm đoạn thẳng cắt nhau. Các đầu nhọn là A ở trên, E ở bên phải, D ở dưới bên phải, C ở dưới bên trái và B ở bên trái. Một cung nhỏ tô màu đánh dấu góc tại mỗi đầu nhọn.

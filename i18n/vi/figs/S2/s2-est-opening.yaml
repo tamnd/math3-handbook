@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-est-opening.py in Vietnamese.
 "(a)~Ben's work": '(a)~bài làm của Ben'
 "(b)~Lan's estimate": '(b)~phép ước lượng của Lan'
+alt:
+  s2-est-opening: '(a) Bài làm của Ben: 286 cộng 315 theo cột, không có số nhớ, dưới gạch ngang là 5911. (b) Phép ước lượng của Lan: một tia số từ 0 đến 1000 có một vạch ở mỗi trăm, với hai bước nhảy +300, từ 0 đến 300 và từ 300 đến một chấm ở 600.'

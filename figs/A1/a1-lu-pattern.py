@@ -38,7 +38,12 @@ assert all(x != 0 for row in KINV for x in row)
 PANELS = [(K, "$K$"), (L, "$L$"), (U, "$U$"), (KINV, "$K^{-1}$")]
 
 
-@figure("a1-lu-pattern", size=(FULL, 1.6), panels=4)
+ALT = ("Four 10 by 10 squares, with the nonzero entries as filled cells. (a) K: a band of three diagonals. (b) L: "
+       "the main diagonal and the one below it. (c) U: the main diagonal and the one above it. (d) K inverse: every "
+       "cell filled.")
+
+
+@figure("a1-lu-pattern", size=(FULL, 1.6), panels=4, alt=ALT)
 def lu_pattern(*panels):
     for c, (M, words) in zip(panels, PANELS, strict=True):
         for i in range(N):

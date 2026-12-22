@@ -1,3 +1,12 @@
 # The labels of figs/S16/s16-iso-figs.py in Vietnamese.
 'railway': 'đường sắt'
 '(b)~$\triangle DEF$ and $G$': '(b)~$\triangle DEF$ và $G$'
+alt:
+  s16-iso-opening: Một đường thẳng nằm ngang r, ghi đường sắt, có điểm S trên đó. A ở phía trên bên trái, B ở phía trên bên phải và thấp hơn. SA và SB mỗi đoạn có một gạch. Một đường nét đứt cắt đường sắt tại S, đi lên giữa A và B.
+  s16-iso-converse: 'Cùng một tam giác vẽ hai lần, A ở trên. (a) tam giác ABC: B ở dưới bên trái, C ở dưới bên phải. (b) tam giác ACB: C ở dưới bên trái, B ở dưới bên phải. Ở cả hai hình, các cung giống nhau đánh dấu hai góc ở đáy.'
+  s16-iso-larger-side: 'Tam giác ABC: A ở trên bên trái, B ở dưới bên trái, C ở dưới bên phải. D nằm trên AC, gần C; AB và AD mỗi đoạn có một gạch. Một đoạn nét đứt BD. Các cung giống nhau đánh dấu góc ABD và góc ADB; một cung khác đánh dấu góc tại C.'
+  s16-iso-triangle-inequality: 'Tam giác ABC: A ở dưới bên trái, C ở dưới bên phải, B ở trên, gần C hơn. Một đoạn nét đứt kéo dài AB qua B đến D ở trên bên phải. BD và BC mỗi đoạn có một gạch. Đoạn thẳng CD; các cung giống nhau đánh dấu góc BDC và góc BCD.'
+  s16-iso-shortest: Một đường thẳng nằm ngang l, P ở phía trên. Một đoạn thẳng đứng đi từ P xuống F trên l, có kí hiệu góc vuông tại F. Q nằm trên l, bên phải F, và một đoạn thẳng xiên nối P với Q.
+  s16-iso-rhs: '(a) Tam giác vuông ABC: A ở trên, góc vuông tại C ở dưới bên trái, B ở dưới bên phải; AC có hai gạch, AB một gạch. (b) Tam giác vuông DEF đặt cùng chiều: DF có hai gạch, DE một gạch. G nằm bên trái F trên đường thẳng EF; các đoạn nét đứt GF và GD, GD có một gạch.'
+  s16-iso-perp-bisector: Một đoạn thẳng nằm ngang AB với M ở chính giữa; AM và MB mỗi đoạn có một gạch. Một đường thẳng đứng m đi qua M, có kí hiệu góc vuông. P nằm trên m, phía trên M. PA và PB mỗi đoạn có hai gạch.
+  s16-iso-angle-bisector: Một góc đỉnh O, ở dưới bên trái, giữa tia OA đi sang phải và tia OB đi lên chếch sang phải. Tia OD nằm giữa, có hai cung giống nhau ở hai bên tại O. Từ P trên OD, các đoạn thẳng đi đến F trên OA và G trên OB, mỗi đoạn có một gạch và kí hiệu góc vuông.

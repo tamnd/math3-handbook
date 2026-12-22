@@ -38,7 +38,11 @@ def sticks(c, n, at=(0, 0), s=0.5):
     return count
 
 
-@figure("s8-mile-sticks", size=(2.9, 0.95), panels=3, ratios=(1, 1.4, 1.8))
+ALT_MILE_STICKS = ("Three shapes made of sticks, side by side. (a) Step 1: 2 squares, one on top of the other. (b) "
+                   "Step 2: 2 rows of 2 squares. (c) Step 3: 2 rows of 3 squares. Squares that touch share a stick.")
+
+
+@figure("s8-mile-sticks", size=(2.9, 0.95), panels=3, ratios=(1, 1.4, 1.8), alt=ALT_MILE_STICKS)
 def pattern(*cv):
     for k, c in enumerate(cv, start=1):
         kid(c, "normalsize")
@@ -47,7 +51,11 @@ def pattern(*cv):
         c.caption = f"step {k}"
 
 
-@figure("s8-mile-grid", size=(1.95, 1.7))
+ALT_MILE_GRID = ("A grid numbered 0 to 6 across and 0 to 5 up, with three dots. A is 1 across and 1 up. B is 5 "
+                 "across and 1 up. C is 5 across and 4 up.")
+
+
+@figure("s8-mile-grid", size=(1.95, 1.7), alt=ALT_MILE_GRID)
 def grid(c):
     kid(c, "normalsize")
     nx, ny = 6, 5
@@ -71,7 +79,11 @@ SPORTS = [("football", 12, "series1"), ("swimming", 6, "series2"), ("tennis", 3,
           ("running", 3, "series4")]
 
 
-@figure("s8-mile-pie", size=(1.95, 1.5))
+ALT_MILE_PIE = ("A pie chart with four slices and no numbers. Football fills the right half. Swimming is the bottom "
+                "left quarter. Tennis and running share the top left quarter, an eighth each.")
+
+
+@figure("s8-mile-pie", size=(1.95, 1.5), alt=ALT_MILE_PIE)
 def pie(c):
     kid(c, "normalsize")
     total = sum(n for _, n, _ in SPORTS)

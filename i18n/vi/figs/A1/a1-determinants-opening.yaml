@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-determinants-opening.py in Vietnamese.
 (a)~$\det A = 5$, counterclockwise: (a)~$\det A = 5$, ngược chiều kim đồng hồ
 (b)~$\det B = -3$, clockwise: (b)~$\det B = -3$, theo chiều kim đồng hồ
+alt:
+  a1-determinants-opening: Hai lưới xiên. (a) Hình bình hành tô màu dựng trên các mũi tên A e1, thoai thoải hơn, và A e2, ghi 5; một cung mũi tên quay ngược chiều kim đồng hồ từ A e1 sang A e2. (b) Hình bình hành dựng trên B e1, dốc hơn, và B e2, ghi âm 3; một cung mũi tên quay theo chiều kim đồng hồ từ B e1 sang B e2.

@@ -14,7 +14,12 @@ def card(c):
     c.rounded_rect(-0.3, -1.45, W + 0.3, 1.35, 0.15, color="ink", width=0.6, fill="white")
 
 
-@figure("s2-bar-game", size=(FULL, 1.55), panels=3)
+ALT = ("Three cards side by side. (a) A bar with 90 over a brace, cut into 35 and a question mark. (b) A bar of 70 "
+       "over a shorter bar of 45, whose dashed end has a brace and a question mark. (c) A bar with 60 over a brace, "
+       "cut into a question mark and 25.")
+
+
+@figure("s2-bar-game", size=(FULL, 1.55), panels=3, alt=ALT)
 def game(a, b, d):
     check("a", 90 - 35, 55)
     check("b", 70 - 45, 25)

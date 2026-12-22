@@ -1,3 +1,5 @@
 # The labels of figs/S16/s16-mile.py in Vietnamese.
 '(a)~question 2': '(a)~câu 2'
 '(b)~question 12': '(b)~câu 12'
+alt:
+  s16-mile-figures: '(a) câu 2: một hình dạng cánh diều, A bên trái, B ở trên, C bên phải, D ở dưới; AB và AD có một gạch, CB và CD có hai gạch; đường chéo AC nét đứt. (b) câu 12: một hình thang, cạnh dài AB ở dưới, cạnh ngắn DC ở trên, hai đường chéo cắt nhau tại O.'

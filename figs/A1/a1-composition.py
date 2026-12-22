@@ -22,7 +22,12 @@ ROWS = [
 WINDOW = (-1.8, 2.2, -0.4, 2.2)
 
 
-@figure("a1-composition", size=(FULL, 3.4), panels=6, cols=3)
+ALT = ("Six grids with axes, each with a shaded house and its door. (a) and (d) show it upright; in the others the "
+       "step before is drawn dashed. (b) The house lies on its side, roof to the left. (c) That shape is sheared, "
+       "its top pushed to the right. (e) The upright house is sheared to the right. (f) It leans to the upper left.")
+
+
+@figure("a1-composition", size=(FULL, 3.4), panels=6, cols=3, alt=ALT)
 def composition(*panels):
     stages = [s for row in ROWS for s in row]
     for c, (now, prev, words) in zip(panels, stages, strict=True):

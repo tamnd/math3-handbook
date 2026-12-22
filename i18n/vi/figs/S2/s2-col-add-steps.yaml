@@ -2,3 +2,5 @@
 '(a)~ones': '(a)~đơn vị'
 '(b)~tens': '(b)~chục'
 '(c)~hundreds': '(c)~trăm'
+alt:
+  s2-col-add-steps: '468 cộng 357 theo cột, viết ba lần cạnh nhau, mỗi lần một cột được tô màu. (a) Tô cột đơn vị: số 1 nhớ ở trên hàng chục, kết quả mới có 5. (b) Tô cột chục: số 1 nhớ ở trên hàng chục và hàng trăm, kết quả có 25. (c) Tô cột trăm: kết quả đầy đủ là 825.'

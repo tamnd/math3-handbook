@@ -19,7 +19,12 @@ assert all(COLS[k] == ((M[0][0], M[1][0]), (M[0][1], M[1][1])) for k, M in (("A"
 WINDOW = (-1.2, 4.6, -1.0, 3.6)
 
 
-@figure("a1-determinants-opening", size=(FULL, 2.3), panels=2)
+ALT = ("Two slanted grids. (a) A shaded parallelogram on arrows A e1, the flatter, and A e2, marked 5; a curved "
+       "arrow turns counterclockwise from A e1 to A e2. (b) A parallelogram on B e1, the steeper, and B e2, marked "
+       "minus 3; a curved arrow turns clockwise from B e1 to B e2.")
+
+
+@figure("a1-determinants-opening", size=(FULL, 2.3), panels=2, alt=ALT)
 def opening(a, b):
     for c, M, name in ((a, A, "A"), (b, B, "B")):
         plane(c, M, r=4, window=WINDOW)

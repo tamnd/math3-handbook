@@ -12,7 +12,11 @@ OPEN = {3: 35, 12: 65}
 W, H, GX, GY = 1.3, 1.65, 0.3, 0.3
 
 
-@figure("s2-head-game-100", size=(FULL, 1.55))
+ALT = ("16 cards in 2 rows of 8. 14 cards lie face down; two are turned over, 35 in the top row and 65 in the "
+       "bottom row.")
+
+
+@figure("s2-head-game-100", size=(FULL, 1.55), alt=ALT)
 def game(c):
     kid(c)
     rest = sorted(CARDS)

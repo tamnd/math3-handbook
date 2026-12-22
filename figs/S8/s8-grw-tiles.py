@@ -19,7 +19,12 @@ def rule(n):
     return 1 + 4 * n
 
 
-@figure("s8-grw-opening", size=(FULL, 2.2))
+ALT_GRW_OPENING = ("Three crosses of square tiles, labelled step 1, step 2 and step 3. Each has a middle tile and "
+                   "four arms, 1, 2 and 3 tiles long. On the right, a dashed empty box with a question mark is "
+                   "labelled step 10.")
+
+
+@figure("s8-grw-opening", size=(FULL, 2.2), alt=ALT_GRW_OPENING)
 def opening(c):
     kid(c)
     x = 0.0
@@ -36,7 +41,12 @@ def opening(c):
     c.text((x + 1.0, -(3.5 + 0.2) * S), "step 10", pos="below", size="normalsize")
 
 
-@figure("s8-grw-stays", size=(FULL, 2.3))
+ALT_GRW_STAYS = ("The three crosses of steps 1, 2 and 3, each with a dark middle tile and light arms. Under them: 1 "
+                 "+ 4 times 1 = 5, 1 + 4 times 2 = 9 and 1 + 4 times 3 = 13. A key on the right says dark: stays, "
+                 "light: grows.")
+
+
+@figure("s8-grw-stays", size=(FULL, 2.3), alt=ALT_GRW_STAYS)
 def stays(c):
     kid(c)
     x = 0.0

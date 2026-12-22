@@ -11,7 +11,11 @@ PARTS = (125, 168, 107)
 U = 0.022
 
 
-@figure("s2-bar-two-steps", size=(FULL, 1.5))
+ALT = ("One bar with 400 over a brace on top, cut into three parts: 125 with morning under it, 168 with afternoon "
+       "under it, and a question mark with left under it.")
+
+
+@figure("s2-bar-two-steps", size=(FULL, 1.5), alt=ALT)
 def two_steps(c):
     kid(c)
     check("sold", 125 + 168, 293)

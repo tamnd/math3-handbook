@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-csq-cm.py in Vietnamese.
 '4 cm': '4 cm'
 '3 cm': '3 cm'
+alt:
+  s3-csq-cm: Một hình chữ nhật được các đường kẻ chia thành 3 hàng, mỗi hàng 4 ô vuông bằng nhau. Dưới cạnh dài ghi 4 cm, bên trái cạnh ngắn ghi 3 cm.

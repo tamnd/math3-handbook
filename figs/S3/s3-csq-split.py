@@ -12,7 +12,12 @@ TOP = [(i, j) for i in range(2) for j in range(3)]
 BOTTOM = [(i, j) for i in range(2, 4) for j in range(6)]
 
 
-@figure("s3-csq-split", size=(FULL, 1.6), panels=2)
+ALT = ("(a) An L of squares: 2 rows of 3 standing on 2 rows of 6, lined up at the left. (b) The same L, with a "
+       "thick line between the top part and the bottom part; the top part is lighter and has a tag 6, and the "
+       "bottom part has a tag 12.")
+
+
+@figure("s3-csq-split", size=(FULL, 1.6), panels=2, alt=ALT)
 def split(a, b):
     kid(a)
     kid(b)

@@ -40,7 +40,11 @@ def meet(p, u, q, v):
     return np.asarray(p, float) + t[0] * np.asarray(u, float)
 
 
-@figure("s16-cgr-examples", size=(4.4, 1.7), panels=2)
+ALT_CGR_EXAMPLES = ("(a) Kite ABCD, A left, C right; one tick on AB, AD, two on CB, CD. (b) Shaded ABC, A on top; "
+                    "one tick on AD, AE, two on DB, EC; BE and CD cross inside.")
+
+
+@figure("s16-cgr-examples", size=(4.4, 1.7), panels=2, alt=ALT_CGR_EXAMPLES)
 def examples(a, b):
     A, B, C, D = (0.0, 0.0), (0.9, 0.6), (2.4, 0.0), (0.9, -0.6)
     a.polygon([A, B, C, D], fill=FILL)
@@ -91,7 +95,12 @@ def isosceles_picture(c, A, B, C, P):
     return D, E, F
 
 
-@figure("s16-cgr-all-isosceles", size=(4.8, 2.4), panels=2)
+ALT_CGR_ALL_ISOSCELES = ("Each panel: shaded ABC, A on top; AP drawn; PD at a right angle to BC at D; PB and PC; "
+                         "perpendiculars from P with feet E and F. (a) E on AB, F on AC. (b) AB extended dashed "
+                         "past B to E.")
+
+
+@figure("s16-cgr-all-isosceles", size=(4.8, 2.4), panels=2, alt=ALT_CGR_ALL_ISOSCELES)
 def all_isosceles(a, b):
     A, B, C = np.array((0.7, 2.0)), np.array((0.0, 0.0)), np.array((2.8, 0.0))
     isosceles_picture(a, A, B, C, np.array((1.3, 0.75)))
@@ -105,7 +114,12 @@ def all_isosceles(a, b):
     b.caption = "drawn exactly"
 
 
-@figure("s16-cgr-exercises", size=(FULL, 1.8), panels=3)
+ALT_CGR_EXERCISES = ("(a) ABCD, diagonal AC; one tick on AB and CD, two on BC and DA. (b) Shaded ABC, ABP at left, "
+                     "ACQ upper right; BQ and CP cross. (c) Label: find the matching. KLM: one tick on KL, two on "
+                     "LM, arc at L. XYZ: one on ZX, two on ZY, arc at Z.")
+
+
+@figure("s16-cgr-exercises", size=(FULL, 1.8), panels=3, alt=ALT_CGR_EXERCISES)
 def exercises(a, b, c):
     A, B, C, D = (0.0, 0.0), (1.7, 0.0), (2.2, 1.0), (0.5, 1.0)
     a.polygon([A, B, C, D], fill=FILL)

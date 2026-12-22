@@ -18,7 +18,12 @@ def short_minute_hand(c, n0: int, k: float = 0.9):
             pts[1] = pts[0] + k * (pts[1] - pts[0])
 
 
-@figure("s3-ready-pictures", size=(FULL, 1.9), panels=3, ratios=(1.6, 0.85, 0.95))
+ALT = ("(a) blocks: 3 big flats, 4 rods and 6 small cubes. (b) a clock: the short hand is between the 4 and the 5, "
+       "and the long coloured hand points to the 7. (c) coins: 10, 10 and 5 in the top row, 2 and 1 in the bottom "
+       "row.")
+
+
+@figure("s3-ready-pictures", size=(FULL, 1.9), panels=3, ratios=(1.6, 0.85, 0.95), alt=ALT)
 def ready(a, b, c):
     for p in (a, b, c):
         kid(p)

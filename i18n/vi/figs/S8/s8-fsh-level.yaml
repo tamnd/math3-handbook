@@ -22,3 +22,9 @@
 'game 5': 'trận 5'
 '(a)~what they picked': '(a)~số táo đã hái'
 '(b)~a fair share': '(b)~chia công bằng'
+alt:
+  s8-fsh-opening: '(a) Số táo đã hái: bốn chồng táo đứng trên một đường kẻ, Kim 7 quả, Ben 3 quả, Mai 6 quả và Sam 4 quả. (b) Chia công bằng: cũng bốn bạn đó, mỗi bạn một chồng 5 quả táo.'
+  s8-fsh-level: '(a) Các tháp ghi Kim: 7, Ben: 3, Mai: 6 và Sam: 4. 2 khối trên cùng của tháp Kim và khối trên cùng của tháp Mai được khoanh. Các mũi tên đưa chúng tới những chỗ trống nét đứt trên đỉnh tháp Ben và tháp Sam. (b) Bốn tháp, mỗi tháp ghi 5, cao tới một đường nét đứt ở mức 5; các khối đã chuyển được khoanh trên tháp Ben và tháp Sam.'
+  s8-fsh-goals: Năm vị trí trên một đường kẻ, ghi trận 1 đến trận 5, với các tháp 2, 0, 3, 1 và 4 khối, số được ghi phía trên mỗi tháp. Trận 2 chỉ có số 0, không có khối nào. Một đường nét đứt, ghi trung bình cộng 2, chạy ngang ở độ cao 2 khối.
+  s8-fsh-gaps: Bốn tháp khối, Kim 7, Ben 3, Mai 6 và Sam 4, với một đường nét đứt ghi trung bình cộng 5 cắt ngang. Trên đường đó, tháp Kim có 2 khối ghi +2 và tháp Mai có 1 khối ghi +1. Dưới đường đó, tháp Ben có 2 chỗ trống nét đứt ghi trừ 2 và tháp Sam có 1 chỗ ghi trừ 1.
+  s8-fsh-seesaw: Một cái thước dài có vạch từ 0 đến 10. Bốn quả cân hình vuông giống nhau đặt trên thước, ở trên các số 3, 4, 6 và 7. Dưới thước, một cái nêm hình tam giác đỡ thước ở số 5.

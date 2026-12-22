@@ -17,7 +17,12 @@ def part(c, x0, x1, fill, top, inside):
     c.label(((x0 + x1) / 2, H / 2), str(inside), pos="center", size="Large")
 
 
-@figure("s3-bts-grid", size=(WIDE, 1.5))
+ALT = ("A rectangle with 4 at its left side, split into a wide coloured part with 20 over it and a narrow white "
+       "part with 3 over it. 80 is written in the wide part and 12 in the narrow part. At the right: 80 plus 12 "
+       "equals 92.")
+
+
+@figure("s3-bts-grid", size=(WIDE, 1.5), alt=ALT)
 def grid(c):
     kid(c)
     part(c, 0, W1, LIGHT, TENS, A * TENS)

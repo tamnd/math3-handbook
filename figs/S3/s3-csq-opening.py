@@ -10,7 +10,11 @@ from s3kit import check, squares
 U = 0.5
 
 
-@figure("s3-csq-opening", size=(FULL, 1.5))
+ALT = ("Two bars of chocolate made of squares of the same size, with the names under them. On the left, Lan's bar: "
+       "long and thin, 2 rows of 7. On the right, Ben's bar: a square, 4 rows of 4.")
+
+
+@figure("s3-csq-opening", size=(FULL, 1.5), alt=ALT)
 def opening(c):
     kid(c)
     w, h = squares(c, 2, 7, at=(0.0, 1.0), u=U)

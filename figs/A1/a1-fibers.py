@@ -18,7 +18,12 @@ for w in WS:
 WINDOW = (-3.4, 3.6, -1.9, 2.1)
 
 
-@figure("a1-fibers", size=(3.2, 2.0))
+ALT = ("Axes x and y with six parallel lines sloping down to the right, crossing the x axis at dots at minus 2, "
+       "minus 1, 0, 1, 2 and 3. The bold line through the origin is labelled ker T; the line through 3 is labelled "
+       "w = 3.")
+
+
+@figure("a1-fibers", size=(3.2, 2.0), alt=ALT)
 def fibers(c):
     c.view(*WINDOW)
     c.axes(-3.2, 3.2, -1.7, 1.7, xlabel="", xticks=list(WS), yticks=(), zero="")

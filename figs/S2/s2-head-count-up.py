@@ -11,7 +11,11 @@ from s2kit import check
 STOPS = (28, 30, 60, 63)
 
 
-@figure("s2-head-count-up", size=(FULL, 1.75))
+ALT = ("An empty number line with marks at 28, 30, 60 and 63. Three hops go to the right: +2 from 28 to 30, a big "
+       "hop +30 from 30 to 60, and +3 from 60 to 63. A brace under the line from 28 to 63 reads 2 + 30 + 3 = 35.")
+
+
+@figure("s2-head-count-up", size=(FULL, 1.75), alt=ALT)
 def countup(c):
     kid(c)
     hops = [b - a for a, b in zip(STOPS, STOPS[1:])]

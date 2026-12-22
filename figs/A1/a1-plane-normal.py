@@ -24,7 +24,12 @@ def right_mark(c, at, d1, d2, size=0.22):
     c.path([a, b, at + size * d2 / np.linalg.norm(d2)], width=0.5)     # on top: the mark touches the arrow
 
 
-@figure("a1-plane-normal", size=(3.5, 2.5), view=(35, 14))
+ALT = ("Axes x, y, z with P, Q and R on them. The shaded triangle PQR is labelled 2x + 3y + 6z = 6, with arrows PQ "
+       "and PR on two sides. The arrow n = (2, 3, 6) rises from inside the triangle, with a right-angle mark at its "
+       "foot.")
+
+
+@figure("a1-plane-normal", size=(3.5, 2.5), view=(35, 14), alt=ALT)
 def plane_normal(c):
     assert abs(N @ (R - Q)) < 1e-12
     c.axes3((3.6, 2.9, 2.4))

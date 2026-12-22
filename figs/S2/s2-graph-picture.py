@@ -11,7 +11,11 @@ from s2kit import check
 ROWS = (("apple", 7), ("banana", 5), ("orange", 3), ("grapes", 6))
 
 
-@figure("s2-graph-picture", size=(FULL, 2.1))
+ALT = ("A picture graph titled Our favourite fruit, with one row for each fruit and the pictures lined up in "
+       "columns: apple 7 pictures, banana 5, orange 3 and grapes 6.")
+
+
+@figure("s2-graph-picture", size=(FULL, 2.1), alt=ALT)
 def picture(c):
     kid(c)
     check("total", sum(k for _, k in ROWS), 21)

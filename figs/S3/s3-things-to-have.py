@@ -8,7 +8,12 @@ from mhb.figlib.school import die, kid
 from s3kit import check, coin, group, ruler, squares
 
 
-@figure("s3-things-to-have", size=(FULL, 2.9))
+ALT = ("Six things in two rows, each with its name under it. Top row: counters, 3 plates with 4 counters each; "
+       "squared paper with a block of 3 rows of 4 squares; a die showing 5. Bottom row: cards 3, 7, 4 and 9; coins "
+       "1, 2, 5 and 10; a ruler from 0 to 4.")
+
+
+@figure("s3-things-to-have", size=(FULL, 2.9), alt=ALT)
 def things(c):
     kid(c)
     # top row: counters on plates, squared paper, a die

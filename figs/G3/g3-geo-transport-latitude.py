@@ -45,10 +45,10 @@ for t, (A, B) in zip(ts, FRAME):
 FLAT = np.array(FLAT)
 assert np.abs(FLAT - FLAT[0]).max() < 1e-8
 IDX = [100 * k for k in range(NT + 1)]
-ALT = ("Two panels. Left: a ball with a circle of latitude in its northern half and a cone resting on the ball along "
-       "that circle. Short arrows tangent to the ball sit at twelve points of the circle; they turn slowly as one "
-       "goes round, so the last arrow does not match the first. Right: the cone cut open and flattened into a fan "
-       "shape; on its arc the same arrows all point the same way.")
+ALT = ("(a) A sphere with a cone resting on it along a blue circle of latitude; orange tangent arrows stand on the "
+       "circle. At a black dot one orange arrow points up and left, and a teal arrow points down, nearly the "
+       "opposite way. (b) The flat cone, a sector over half a disk, its angle marked 2π sin v0; all its arrows "
+       "point the same way, the teal one at the right end too.")
 H = 0.32
 
 

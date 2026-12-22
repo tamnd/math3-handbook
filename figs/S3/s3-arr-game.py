@@ -11,7 +11,12 @@ U = 0.4
 ROLLS = (("Lan", 3, 4), ("Ben", 2, 5))
 
 
-@figure("s3-arr-game", size=(FULL, 1.8), panels=2)
+ALT = ("Two panels, each with two dice, one over the other, at the left of a grid of 4 rows of 6 squares. (a) Lan's "
+       "dice show 3 and 4; 3 rows of 4 squares are coloured at the top left. (b) Ben's dice show 2 and 5; 2 rows of "
+       "5 squares are coloured at the top left.")
+
+
+@figure("s3-arr-game", size=(FULL, 1.8), panels=2, alt=ALT)
 def game(*panels):
     for p, (name, r, k) in zip(panels, ROLLS):
         kid(p)

@@ -24,7 +24,12 @@ check("bead 40", kind(40), "P")
 check("white beads in 40", sum(kind(m) == "W" for m in range(1, 41)), 13)
 
 
-@figure("s8-nxt-opening", size=(FULL, 0.75))
+ALT_NXT_OPENING = ("A string of 11 beads in a row, in the order purple, purple, white, again and again, ending with "
+                   "two purple beads. After them is a dashed ring with a question mark, and the string goes on as a "
+                   "dashed line.")
+
+
+@figure("s8-nxt-opening", size=(FULL, 0.75), alt=ALT_NXT_OPENING)
 def opening(c):
     kid(c)
     # the string stops at the ring of the empty place, so it does not run through the "?"
@@ -35,7 +40,11 @@ def opening(c):
     c.segment((q + 0.45, 0), (q + 1.4, 0), color="muted", width=0.6, dash="dashed")
 
 
-@figure("s8-nxt-core", size=(FULL, 1.0))
+ALT_NXT_CORE = ("12 beads on a string, in the order purple, purple, white, four times. Under each group of 3 beads "
+                "is a brace labelled core.")
+
+
+@figure("s8-nxt-core", size=(FULL, 1.0), alt=ALT_NXT_CORE)
 def core(c):
     kid(c)
     step = 0.62
@@ -45,7 +54,11 @@ def core(c):
         c.brace((b, -0.4), (a, -0.4), "core", math=False, size="normalsize")
 
 
-@figure("s8-nxt-groups", size=(FULL, 1.25))
+ALT_NXT_GROUPS = ("20 beads on a string, numbered 1 to 20 underneath. They sit in boxes of 3, each purple, purple, "
+                  "white; the last box holds only beads 19 and 20, both purple. Bead 20 is ringed.")
+
+
+@figure("s8-nxt-groups", size=(FULL, 1.25), alt=ALT_NXT_GROUPS)
 def groups(c):
     kid(c)
     step = 0.62

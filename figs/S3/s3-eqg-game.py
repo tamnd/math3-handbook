@@ -10,7 +10,12 @@ from s3kit import check, group
 PLATES, EACH = 5, 2
 
 
-@figure("s3-eqg-game", size=(FULL, 1.7), panels=2, ratios=(0.75, 1.6))
+ALT = ("(a) roll: two dice, one showing 5 dots with the word plates under it, and one showing 2 dots with the word "
+       "cakes under it. (b) plates and cakes: 5 plates in a row with 2 cakes on each, and 5 times 2 equals 10 under "
+       "them.")
+
+
+@figure("s3-eqg-game", size=(FULL, 1.7), panels=2, ratios=(0.75, 1.6), alt=ALT)
 def game(a, b):
     kid(a)
     kid(b)

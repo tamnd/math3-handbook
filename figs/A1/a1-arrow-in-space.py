@@ -13,7 +13,12 @@ A = (1, 2, 2)
 assert math.sqrt(sum(x * x for x in A)) == 3
 
 
-@figure("a1-arrow-in-space", size=(3.2, 2.3), view=(48, 20))
+ALT = ("Axes x, y, z from O and a bold arrow a = (1, 2, 2). Dashed lines under it: a floor rectangle with the side "
+       "1 on the x axis and the side 2 along the y axis, its diagonal from O, and an upright edge marked 2 from its "
+       "far corner to the tip.")
+
+
+@figure("a1-arrow-in-space", size=(3.2, 2.3), view=(48, 20), alt=ALT)
 def arrow_in_space(c):
     x, y, z = A
     c.axes3((2.2, 3.0, 2.7))

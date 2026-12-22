@@ -10,7 +10,11 @@ from s3kit import check, group
 PLATES, EACH = 4, 3
 
 
-@figure("s3-eqg-opening", size=(WIDE, 1.3))
+ALT = ("4 plates in a row, each with 3 cakes in a line. Under the plates, from left to right, the numbers 3, 6, 9 "
+       "and 12.")
+
+
+@figure("s3-eqg-opening", size=(WIDE, 1.3), alt=ALT)
 def opening(c):
     kid(c)
     gap = 1.25

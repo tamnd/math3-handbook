@@ -3,3 +3,5 @@ seconds: giây
 cofactors, $n!$: phần bù đại số, $n!$
 Cramer: Cramer
 elimination: phép khử
+alt:
+  a1-cramer-cost: 'Thang lôgarit: trục ngang n từ 2 đến 256, mỗi vạch gấp đôi; trục đứng giây từ 10 mũ âm 7 đến 10. Đường phần bù đại số, n giai thừa, vọt lên tới khoảng 20 tại n = 11. Đường Cramer lên tới khoảng 4 tại n = 256, đường phép khử tới khoảng 0.015. Các đường nét đứt ghi n mũ 4 và n mũ 3.'

@@ -12,3 +12,9 @@
 '(b)~three tables': '(b)~ba bảng'
 'km': 'km'
 'fare': 'giá cước'
+alt:
+  s8-drw-read: Một đồ thị đường thẳng, trục ngang là km từ 0 đến 8, trục đứng là giá cước từ 0 đến 20. Các chấm trên đường thẳng đi từ (0, 3) đến (8, 19), mỗi km cao thêm 2. Một đường dẫn liền đi từ 6 km lên đến đường thẳng rồi sang 15. Một đường dẫn đứt đi từ 11 sang đến đường thẳng rồi xuống 4 km.
+  s8-drw-two: Hai đường thẳng trên cùng một lưới, trục ngang là km từ 0 đến 5, trục đứng là giá cước từ 0 đến 16. Đường A, k + 5, có các vòng tròn từ 5 đến 10 và đi lên chậm. Đường B, 3k + 1, có các chấm tô kín từ 1 đến 16 và đi lên dốc. Hai đường cắt nhau ở điểm ghi (2, 7).
+  s8-drw-join: '(a) Một lưới, trục ngang là hình vuông từ 1 đến 5, trục đứng là que: năm chấm rời nhau ở 4, 7, 10, 13 và 16, không được nối. (b) Một lưới, trục ngang là giờ từ 0 đến 10, trục đứng là cm từ 0 đến 20: các chấm đi từ 20 xuống 0, mỗi giờ thấp đi 2, được nối thành một đường thẳng. Bên cạnh có hai cây nến cao 20 cm và 10 cm, ghi 0 giờ và 5 giờ.'
+  s8-drw-game: Một lưới ô vuông, trục ngang từ 0 đến 6, trục đứng từ 0 đến 20. Một đường thẳng bắt đầu ở một chấm trên trục đi lên, ghi 3, và đi lên về bên phải. Một chấm thứ hai trên đường thẳng ghi (4, 15), có các đường dẫn nét đứt xuống 4 và sang 15.
+  s8-drw-practice: '(a) Một lưới, đầu vào từ 0 đến 6, đầu ra từ 0 đến 20: một đường thẳng qua các chấm ở 2, 5, 8, 11, 14, 17 và 20. (b) Một lưới, đầu vào từ 1 đến 5: P là các chấm tím tô kín ở 2, 4, 6, 8, 10; Q là các vòng tròn ở 1, 2, 4, 7, 11; R là các chấm đen nhỏ ở 4, 7, 10, 13, 16.'

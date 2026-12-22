@@ -16,7 +16,11 @@ def tag(c, x, y, price):
     c.label((x, y), str(price), pos="center", math=False)
 
 
-@figure("s3-tws-game", size=(FULL, 1.4))
+ALT = ("From left to right: a pencil with a price tag of 4 over it and the word pencil under it; a rubber with a "
+       "price tag of 3 and the word rubber; and two dice showing 3 and 5.")
+
+
+@figure("s3-tws-game", size=(FULL, 1.4), alt=ALT)
 def game(c):
     kid(c)
     check("costs", [ROLL[0] * PENCIL + ROLL[1] * RUBBER, ROLL[1] * PENCIL + ROLL[0] * RUBBER], [27, 29])

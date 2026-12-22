@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-two-bases-one-map.py in Vietnamese.
 '(a)~standard basis: $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$': '(a)~cơ sở chính tắc: $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$'
 '(b)~basis $\mathbf{v}_1, \mathbf{v}_2$: $\begin{bmatrix} 3 & 0 \\ 0 & 1 \end{bmatrix}$': '(b)~cơ sở $\mathbf{v}_1, \mathbf{v}_2$: $\begin{bmatrix} 3 & 0 \\ 0 & 1 \end{bmatrix}$'
+alt:
+  a1-two-bases-one-map: (a) Lưới ô vuông, hình vuông đơn vị nét đứt và hình bình hành tô màu dựng trên các mũi tên A e1, A e2. (b) Lưới chéo, hình vuông nét đứt dựng trên v1, chếch lên bên phải, và v2, chếch xuống bên phải, và hình chữ nhật tô màu dựng trên A v1 = 3 v1 và A v2 = v2. Các nhãn ghi hai ma trận.

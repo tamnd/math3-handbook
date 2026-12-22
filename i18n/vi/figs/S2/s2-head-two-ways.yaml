@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-head-two-ways.py in Vietnamese.
 '(a) Lan': '(a) Lan'
 '(b) Kim': '(b) Kim'
+alt:
+  s2-head-two-ways: 'Hai tia số trống từ 58 đến 94, tia này ở trên tia kia. (a) Lan: bước nhảy lớn +30 từ 58 đến 88, rồi +2 đến 90, rồi +4 đến 94. (b) Kim: bước nhảy +2 từ 58 đến 60, rồi bước lớn +30 đến 90, rồi +4 đến 94.'

@@ -11,7 +11,12 @@ LAN, BEN = 132, 87
 U = 0.05
 
 
-@figure("s2-bar-compare", size=(WIDE, 1.6))
+ALT = ("Two bars that start at the same place on the left. Lan's bar, on top, is longer and shows 132. Ben's bar, "
+       "below, shows 87, and after it a dashed box reaches to the end of Lan's bar, with a brace under it and a "
+       "question mark.")
+
+
+@figure("s2-bar-compare", size=(WIDE, 1.6), alt=ALT)
 def compare(c):
     kid(c)
     check("difference", LAN - BEN, 45)

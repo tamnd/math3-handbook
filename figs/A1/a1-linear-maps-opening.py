@@ -16,7 +16,12 @@ assert apply(A, [(1, 0), (0, 1)]) == [(1.25, -0.25), (0.5, 1.0)]
 WINDOW = (-1.0, 4.2, -1.0, 2.9)
 
 
-@figure("a1-linear-maps-opening", size=(FULL, 2.2), panels=2)
+ALT = ("(a) A round face with two eyes, a triangle nose and a smile, on a square grid, with arrows e1 and e2. (b) "
+       "The face as a tilted oval with the same features, on a slanted grid, with arrows A e1, right and slightly "
+       "down, and A e2, up and to the right.")
+
+
+@figure("a1-linear-maps-opening", size=(FULL, 2.2), panels=2, alt=ALT)
 def opening(a, b):
     for c, M in ((a, None), (b, A)):
         plane(c, M, r=5, window=WINDOW)

@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-shr-deal.py in Vietnamese.
 '(a)~after 2 rounds': '(a)~sau 2 lượt'
 '(b)~at the end': '(b)~lúc kết thúc'
+alt:
+  s3-shr-deal: '(a) sau 2 lượt: một cái hộp có 6 quả dâu tây xếp 2 hàng, mỗi hàng 3, và 3 cái đĩa, mỗi đĩa 2 quả. (b) lúc kết thúc: cái hộp trống, còn 3 cái đĩa mỗi đĩa có 4 quả.'

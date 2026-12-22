@@ -22,7 +22,12 @@ def plates(c, n, size, loose):
     return n * size + loose
 
 
-@figure("s3-rem-practice", size=(FULL, 2.6), panels=4, cols=2)
+ALT = ("Four panels in two rows. (a) 3 plates with 3 counters each, and 2 loose counters to the right. (b) 4 plates "
+       "with 3 counters each, and 2 loose counters. (c) 7 socks: 3 pairs and 1 sock alone at the right. (d) 4 rows "
+       "of 4 solid counters, and under them a short row of 2 white ring counters.")
+
+
+@figure("s3-rem-practice", size=(FULL, 2.6), panels=4, cols=2, alt=ALT)
 def practice(a, b, c, d):
     for p in (a, b, c, d):
         kid(p)

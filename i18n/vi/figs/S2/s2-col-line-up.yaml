@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-col-line-up.py in Vietnamese.
 '(a)~wrong': '(a)~sai'
 '(b)~right': '(b)~đúng'
+alt:
+  s2-col-line-up: '(a) Sai: 307, với 46 viết thẳng dưới chữ số 3 và 0, dưới gạch ngang là 767. (b) Đúng: 307, với 46 viết thẳng dưới chữ số 0 và 7, có số 1 nhớ nhỏ ở trên hàng chục, dưới gạch ngang là 353.'

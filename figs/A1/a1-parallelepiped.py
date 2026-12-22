@@ -17,7 +17,11 @@ VIEW = (-62, 20)
 FOOT = np.array([W[0], W[1], 0])
 
 
-@figure("a1-parallelepiped", size=(2.65, 2.4), view=VIEW)
+ALT = ("A slanted box on arrows u, v and w from one corner. The base on u and v is shaded and marked 4. A dashed "
+       "segment marked 1.5 drops from the tip of w to the base. The hidden edges are dotted.")
+
+
+@figure("a1-parallelepiped", size=(2.65, 2.4), view=VIEW, alt=ALT)
 def parallelepiped(c):
     base = [np.zeros(3), U, U + V, V]
     c.polygon3(base, k=0.85, opacity=0.85, edge=None)

@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-money-bar.py in Vietnamese.
 'ball 46': 'quả bóng 46'
 'book 38': 'quyển sách 38'
+alt:
+  s2-money-bar: 'Một đoạn thẳng chia thành hai phần: phần tô màu quả bóng 46 bên trái và phần ngắn hơn quyển sách 38 bên phải. Dấu ngoặc ở trên cả đoạn có một dấu chấm hỏi.'

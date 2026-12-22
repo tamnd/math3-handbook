@@ -26,7 +26,11 @@ def hand(c, x, y):
     return n + 1
 
 
-@figure("s3-tab-practice", size=(FULL, 2.8), panels=4, cols=2)
+ALT = ("Four panels in two rows. (a) 4 pairs of socks in a row. (b) 6 upright rods of ten. (c) 3 hands, each with 5 "
+       "fingers. (d) 7 coins of 5, in a row of 4 over a row of 3.")
+
+
+@figure("s3-tab-practice", size=(FULL, 2.8), panels=4, cols=2, alt=ALT)
 def practice(a, b, c, d):
     for p in (a, b, c, d):
         kid(p)
