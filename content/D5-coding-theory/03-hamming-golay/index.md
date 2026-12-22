@@ -8,7 +8,7 @@ Draw three circles that overlap, and write four data bits in the four places whe
 The $[7, 4]$ code in three circles, with the positions in small type. The word shown is $y = 0110111$. The circles of the checks 1 and 4 hold an odd number of 1s, and the circle of the check 2 holds an even number. Only position 5 lies in the two odd circles and outside the third.
 :::
 
-The three answers, odd or even, have $2^3 = 8$ combinations, one for each of 8 cases: no error, and an error at one of the 7 positions. This chapter looks for all codes with this property. There are two families, the trivial codes and the Hamming codes, and two exceptions, which M. J. E. Golay found in 1949. The exceptions correct three errors in 23 bits, and two errors in 11 letters of a ternary alphabet.
+The three answers, odd or even, have $2^3 = 8$ combinations, one for each of 8 cases: no error, and an error at one of the 7 positions. This chapter looks for all codes with this property. There are two families, the trivial codes and the Hamming codes, and two exceptions, which M. J. E. Golay published in 1949. The exceptions correct three errors in 23 bits, and two errors in 11 letters of a ternary alphabet.
 
 ## Goals
 
