@@ -10585,5 +10585,4 @@ symbols:
     volume: N9
   - latex: '\Box'
     meaning: the wave operator with speed 1, the second derivative in t minus the Laplacian in x
-    concept: wave-equation
     volume: N9

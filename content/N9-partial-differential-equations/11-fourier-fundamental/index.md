@@ -22,7 +22,6 @@ After this chapter you can:
 - decide from a fundamental solution whether all solutions are smooth;
 - compute the speed of crests and packets from the relation between frequency and wave number, and solve periodic problems by the fast Fourier transform.
 
-
 ## Prerequisites
 
 From N7 you need distributions with their derivatives and supports, fundamental solutions (@def:lcvx-fundamental) and the convolution $E * f$ (@prop:lcvx-solve). From N8 you need tempered distributions with their transforms (@prop:tdis-rules, @thm:tdis-isomorphism), the transform of a Gaussian (@thm:ftr-gaussian) and the factors of the wave equation (@eq:fpde-wave-factors). From Chapters 4, 5 and 6 you need the function $\Phi$ (@def:pgn-phi), the heat kernel (@prop:pht-kernel), and the formulas of Kirchhoff and Poisson (@thm:pwv-kirchhoff, @thm:pwv-poisson).
