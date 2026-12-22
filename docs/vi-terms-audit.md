@@ -3492,7 +3492,7 @@ T2 Chapters 1 to 5, 8, 9 and 11 chose these words.
 | ideal class group; class number | nhóm lớp iđêan; số lớp |
 | ramified; totally ramified; inert; splits | rẽ nhánh; rẽ nhánh hoàn toàn; quán tính; phân rã |
 | residue degree | bậc thặng dư |
-| lattice; covolume; Minkowski bound | dàn; đối thể tích; chặn Minkowski |
+| lattice; covolume; Minkowski bound | dàn; đối thể tích; cận Minkowski |
 | reduced form; genus | dạng rút gọn; giống |
 | root of unity; character | căn của đơn vị; đặc trưng |
 | valuation; place; completion | định giá; chỗ của một trường số; bổ sung đầy đủ |

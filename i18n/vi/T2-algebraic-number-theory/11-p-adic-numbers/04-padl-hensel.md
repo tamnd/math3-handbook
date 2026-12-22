@@ -27,7 +27,7 @@ với $g, g_1 \in \mathbb{Z}_p$ phụ thuộc vào $x$ và $h$.
 
 *Một bước.* Đặt $h = -f(a)/f'(a)$. Khi đó $\lvert h \rvert = td < d \leq 1$, nên $a_1 = a + h$ nằm trong $\mathbb{Z}_p$. Theo @eq:padl-taylor, $f(a_1) = gh^2$, nên $\lvert f(a_1) \rvert \leq t^2d^2$. Ngoài ra $\lvert f'(a_1) \rvert = \lvert f'(a) + g_1h \rvert = d$, vì $\lvert g_1h \rvert < d$. Vậy $a_1$ thỏa mãn giả thiết với cùng $d$ và với $t^2$ hoặc nhỏ hơn thay cho $t$.
 
-*Mọi bước.* Theo quy nạp, dãy được xác định, $\lvert f'(a_n) \rvert = d$, $\lvert f(a_n) \rvert \leq d^2t^{2^n}$ và $\lvert a_{n + 1} - a_n \rvert \leq dt^{2^n}$. Vậy $(a_n)$ là một dãy Cauchy. Giới hạn $\xi$ của nó nằm trong $\mathbb{Z}_p$. Hàm $f$ liên tục, nên $f(\xi) = 0$ và $\lvert f'(\xi) \rvert = d$. Với $m > n$, bất đẳng thức tam giác mạnh cho $\lvert a_m - a_n \rvert \leq dt^{2^n}$, và $m \to \infty$ cho chặn của $\lvert \xi - a_n \rvert$.
+*Mọi bước.* Theo quy nạp, dãy được xác định, $\lvert f'(a_n) \rvert = d$, $\lvert f(a_n) \rvert \leq d^2t^{2^n}$ và $\lvert a_{n + 1} - a_n \rvert \leq dt^{2^n}$. Vậy $(a_n)$ là một dãy Cauchy. Giới hạn $\xi$ của nó nằm trong $\mathbb{Z}_p$. Hàm $f$ liên tục, nên $f(\xi) = 0$ và $\lvert f'(\xi) \rvert = d$. Với $m > n$, bất đẳng thức tam giác mạnh cho $\lvert a_m - a_n \rvert \leq dt^{2^n}$, và $m \to \infty$ cho cận của $\lvert \xi - a_n \rvert$.
 
 *Khoảng cách.* Nếu $t = 0$ thì $\xi = a$. Nếu không, $\lvert a_1 - a \rvert = td$ và $\lvert \xi - a_1 \rvert \leq dt^2 < td$. Vậy $\lvert \xi - a \rvert = td$ theo @eq:padl-isosceles, và đây là $\lvert f(a)/f'(a) \rvert$.
 

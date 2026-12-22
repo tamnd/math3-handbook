@@ -21,7 +21,7 @@ Sau chương này, bạn có thể:
 - liệt kê mọi giá trị tuyệt đối trên $\mathbb{Q}$, và chứng minh rằng danh sách là đầy đủ;
 - tính toán với các số $p$-adic bằng các chữ số của chúng;
 - tìm một nghiệm của một đa thức trong $\mathbb{Z}_p$ từ một xấp xỉ tốt, và nói phương pháp Newton hội tụ nhanh như thế nào;
-- chặn số không điểm của một chuỗi lũy thừa $p$-adic, và dùng chặn đó để giải $x^2 + 7 = 2^n$;
+- chặn số không điểm của một chuỗi lũy thừa $p$-adic, và dùng cận đó để giải $x^2 + 7 = 2^n$;
 - quyết định xem một đường cônic $ax^2 + by^2 + cz^2 = 0$ có điểm hữu tỉ hay không bằng cách nhìn vào $\mathbb{R}$ và hữu hạn trường $\mathbb{Q}_p$;
 - liệt kê mọi giá trị tuyệt đối trên một trường số, và đọc ra các nguyên tố trên $p$ và các tích $ef$ từ một cách phân tích trên $\mathbb{Q}_p$.
 

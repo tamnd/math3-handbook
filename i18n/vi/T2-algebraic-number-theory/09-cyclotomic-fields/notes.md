@@ -14,7 +14,7 @@ Ngày 1 tháng 3 năm 1847, Lamé công bố một chứng minh tổng quát ở
 
 ## Đi tiếp từ đây
 
-Chương 5 cho các chặn dùng để chứng minh rằng một nhóm lớp là tầm thường, và Chương 6 chứng minh rằng nó luôn hữu hạn. Chương 7 tìm hạng của nhóm các đơn vị. Chương 10 chứng minh công thức số lớp, mà tiêu chuẩn Kummer dựa vào. Trong T4, đường cong $x^3 + y^3 = 1$ là một đường cong eliptic, và chặn $\lvert A \rvert < 2\sqrt p$ của Mục 9 là một trường hợp của một định lý về mọi đường cong eliptic.
+Chương 5 cho các cận dùng để chứng minh rằng một nhóm lớp là tầm thường, và Chương 6 chứng minh rằng nó luôn hữu hạn. Chương 7 tìm hạng của nhóm các đơn vị. Chương 10 chứng minh công thức số lớp, mà tiêu chuẩn Kummer dựa vào. Trong T4, đường cong $x^3 + y^3 = 1$ là một đường cong eliptic, và cận $\lvert A \rvert < 2\sqrt p$ của Mục 9 là một trường hợp của một định lý về mọi đường cong eliptic.
 
 Trong Mathlib [@mathlib2026], @thm:cyfd-integers cho các lũy thừa của số nguyên tố là `IsCyclotomicExtension.Rat.isIntegralClosure_adjoin_singleton_of_prime_pow`, và `IsCyclotomicExtension.Rat.discr_prime_pow` là biệt thức. Các tên `IsCyclotomicExtension.Rat.three_pid` và `IsCyclotomicExtension.Rat.five_pid` ứng với @prop:cyfd-euclidean, và @thm:cyfd-three cho các số nguyên là `fermatLastTheoremThree`. Chúng tôi không tìm thấy định nghĩa nào của số nguyên tố chính quy ở đó.
 

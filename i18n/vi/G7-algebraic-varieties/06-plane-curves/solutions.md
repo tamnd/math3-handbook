@@ -125,7 +125,7 @@ Chọn một phần afin với $p_1$ là gốc, và đặt $M = (x, y) \subset k
 $$ \rho : W' \to k[x, y]/M^{m_1} , \qquad F \mapsto F(x, y, 1) \bmod M^{m_1} . $$
 Không gian đích có số chiều $\frac{1}{2}m_1(m_1 + 1)$. Vậy chỉ cần $\rho$ là toàn ánh. Với $j \ge 2$ cho $L_j$ là một đường thẳng đi qua $p_j$ không chứa $p_1$. Đặt $G = \prod_{j \ge 2} L_j^{m_j}$, một dạng bậc $s = m_2 + \cdots + m_r$ với $G(p_1) \ne 0$. Với mỗi dạng $H$ bậc $d - s$ tích $GH$ nằm trong $W'$. Theo giả thiết $d - s \ge m_1 - 1$. Vậy các đa thức $H(x, y, 1)$ là mọi đa thức bậc nhiều nhất $d - s$, và chúng cho mọi lớp modulo $M^{m_1}$. Lớp của $G(x, y, 1)$ là một phần tử khả nghịch trong $k[x, y]/M^{m_1}$, vì số hạng hằng của nó khác $0$. Vậy các lớp của các tích $GH$ cũng là mọi lớp, và $\rho$ là toàn ánh.
 
-Với chặn này lấy hai điểm với $m_1 = m_2 = 2$. Chặn là $d \ge 3$, và với $d = 2$ đối chiều là $5$ chứ không phải $6$ theo @pit:pcrv-dependent.
+Với cận này lấy hai điểm với $m_1 = m_2 = 2$. Cận là $d \ge 3$, và với $d = 2$ đối chiều là $5$ chứ không phải $6$ theo @pit:pcrv-dependent.
 :::
 
 ::: solution exr:pcrv-hesse
@@ -177,9 +177,9 @@ Tất cả có $12 + 16 = 28$ tiếp tuyến kép, và $12$ trong số đó ch�
 :::
 
 ::: solution exr:pcrv-harnack
-Chứng minh sau đây là đầy đủ, trừ hai sự kiện từ tôpô trong bài tập. Chặn này là của Harnack [@harnack1876].
+Chứng minh sau đây là đầy đủ, trừ hai sự kiện từ tôpô trong bài tập. Cận này là của Harnack [@harnack1876].
 
-*Bước 1: một chặn cho các cấp.* Trên $\mathbb{C}$ cho $F$ là đường cong trơn và $G$ là một dạng bậc $e$ mà $F$ không chia hết. Theo @exr:pcrv-product $F$ bất khả quy. Vậy $F$ và $G$ chỉ có hữu hạn điểm chung, và sau một phép đổi tọa độ không điểm nào trong số đó có $z = 0$. Cho $f$ và $g$ là các khử thuần nhất hóa và $B = \mathbb{C}[x, y]/(f, g)$. Đặt $S_n = 0$ với $n < 0$. Với $n \ge d + e$ hạt nhân của
+*Bước 1: một cận cho các cấp.* Trên $\mathbb{C}$ cho $F$ là đường cong trơn và $G$ là một dạng bậc $e$ mà $F$ không chia hết. Theo @exr:pcrv-product $F$ bất khả quy. Vậy $F$ và $G$ chỉ có hữu hạn điểm chung, và sau một phép đổi tọa độ không điểm nào trong số đó có $z = 0$. Cho $f$ và $g$ là các khử thuần nhất hóa và $B = \mathbb{C}[x, y]/(f, g)$. Đặt $S_n = 0$ với $n < 0$. Với $n \ge d + e$ hạt nhân của
 $$ S_{n - d} \oplus S_{n - e} \to S_n , \qquad (P, Q) \mapsto PF + QG $$
 gồm các cặp $(RG, -RF)$ với $R \in S_{n - d - e}$, vì $F$ và $G$ không có nhân tử chung. Vậy đối hạt nhân của nó có số chiều $\dim S_n - \dim S_{n - d} - \dim S_{n - e} + \dim S_{n - d - e} = de$. Các đa thức bậc nhiều nhất $n$ là các khử thuần nhất hóa của các dạng trong $S_n$. Vậy ảnh của chúng trong $B$ có số chiều nhiều nhất $de$. Điều này đúng với mọi $n$ lớn, vậy $\dim B \le de$.
 
@@ -190,11 +190,11 @@ $$ \sum_p \operatorname{ord}_p(G) = \dim B \le de . $$
 
 Gần một điểm $p \in O$ chọn một đường thẳng thực $\ell$ đi qua $p$ không phải là tiếp tuyến. Theo định lý hàm ẩn đường cong thực có gần $p$ một tham số hóa giải tích thực $\gamma(t)$ trong một phần afin, với $\gamma(0) = p$ và $\gamma'(0) \ne 0$. Phần tuyến tính của $f$ tại $p$ triệt tiêu trên $\gamma'(0)$, vì $f(\gamma(t)) = 0$. Vậy $\gamma'(0)$ là hướng của tiếp tuyến, và $\ell(\gamma(t))$ có một không điểm đơn tại $t = 0$. Hàm $\ell$ là một phần tử đơn trị hóa, vậy $g = u\ell^r$ với $r = \operatorname{ord}_p(G)$ và $u(p) \ne 0$. Do đó $g(\gamma(t))$ có một không điểm cấp đúng $r$ tại $t = 0$. Vậy $G$ đổi dấu trên $\widetilde{O}$ tại $p$ khi và chỉ khi $r$ lẻ. Trên một đường cong đóng số lần đổi dấu của một hàm liên tục có hữu hạn không điểm là chẵn. Phép nâng ánh xạ $\widetilde{O}$ song ánh lên $O$. Vậy số các điểm $p \in O$ có cấp lẻ là chẵn, và khẳng định được chứng minh.
 
-*Bước 3: chặn.* Đặt $c = \frac{1}{2}(d - 1)(d - 2)$ và giả sử có ít nhất $c + 2$ thành phần. Các thành phần khác nhau không gặp nhau. Vậy theo sự kiện thứ hai nhiều nhất một trong số chúng không phải là một oval. Chọn các oval $O_1, \dots, O_{c + 1}$ và thêm một thành phần $O'$. Chọn một điểm trên mỗi $O_i$ và $d - 3$ điểm trên $O'$. Số các điểm này là
+*Bước 3: cận.* Đặt $c = \frac{1}{2}(d - 1)(d - 2)$ và giả sử có ít nhất $c + 2$ thành phần. Các thành phần khác nhau không gặp nhau. Vậy theo sự kiện thứ hai nhiều nhất một trong số chúng không phải là một oval. Chọn các oval $O_1, \dots, O_{c + 1}$ và thêm một thành phần $O'$. Chọn một điểm trên mỗi $O_i$ và $d - 3$ điểm trên $O'$. Số các điểm này là
 $$ c + 1 + d - 3 = \tfrac{1}{2}d(d - 1) - 1 = \dim S_{d - 2} - 1 . $$
 Mỗi điểm thực cho một điều kiện tuyến tính với các hệ số thực. Vậy có một dạng thực $G \ne 0$ bậc $d - 2$ triệt tiêu tại tất cả các điểm đó. Vì $d - 2 < d$, dạng $F$ không chia hết $G$. Trên mỗi oval $O_i$ tổng các cấp là chẵn và khác $0$, vậy nó ít nhất là $2$. Cùng với các điểm trên $O'$ ta được
 $$ \sum_p \operatorname{ord}_p(G) \ge 2(c + 1) + (d - 3) = d(d - 2) + 1 . $$
-Điều này mâu thuẫn với chặn $de$ của bước 1 với $e = d - 2$. Vậy có nhiều nhất $c + 1$ thành phần.
+Điều này mâu thuẫn với cận $de$ của bước 1 với $e = d - 2$. Vậy có nhiều nhất $c + 1$ thành phần.
 :::
 
 ::: solution exr:pcrv-compute

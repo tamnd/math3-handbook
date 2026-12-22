@@ -85,7 +85,7 @@ Cho $K$ là một trường bậc hai ảo có biệt thức $d_K$. Mỗi lớp 
 ::: proof
 Cố định một phép nhúng của $K$ vào $\mathbb{C}$. Khi đó $\mathcal{O}_K$ là một dàn với cơ sở $1, \omega$. Diện tích của nó là phần ảo của $\omega$, sai khác dấu, và số này là $\sqrt{\lvert d_K \rvert}/2$ trong cả hai trường hợp của @ex:nfld-quadratic. Cho trước một lớp, chọn một iđêan $\mathfrak{a}$ của $\mathcal{O}_K$ trong lớp nghịch đảo. Nó là một dàn có diện tích $\operatorname{N}\mathfrak{a} \cdot \sqrt{\lvert d_K \rvert}/2$. Theo A7, @lem:dede-short-vector, nó chứa $\alpha \neq 0$ với
 $$ \operatorname{N}(\alpha) = \lvert \alpha \rvert^2 \leq \frac{2}{\sqrt 3} \cdot \operatorname{N}\mathfrak{a} \cdot \frac{\sqrt{\lvert d_K \rvert}}{2} = \operatorname{N}\mathfrak{a}\,\sqrt{\lvert d_K \rvert/3} . $$
-Vì $\alpha \in \mathfrak{a}$, iđêan $\mathfrak{b} = \alpha\mathfrak{a}^{-1}$ nằm trong $\mathcal{O}_K$. Nó thuộc lớp đã cho, và $\operatorname{N}\mathfrak{b} = \operatorname{N}(\alpha)/\operatorname{N}\mathfrak{a}$ thỏa mãn chặn trên đó. Chỉ có hữu hạn iđêan như vậy theo @prop:idfn-finite.
+Vì $\alpha \in \mathfrak{a}$, iđêan $\mathfrak{b} = \alpha\mathfrak{a}^{-1}$ nằm trong $\mathcal{O}_K$. Nó thuộc lớp đã cho, và $\operatorname{N}\mathfrak{b} = \operatorname{N}(\alpha)/\operatorname{N}\mathfrak{a}$ thỏa mãn cận trên đó. Chỉ có hữu hạn iđêan như vậy theo @prop:idfn-finite.
 :::
 
 Chương 6 dùng hình học của các số để chứng minh rằng $\operatorname{Cl}(K)$ hữu hạn với mọi trường số $K$.
