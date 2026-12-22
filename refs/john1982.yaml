@@ -4,8 +4,10 @@ authors: [Fritz John]
 title: Partial Differential Equations
 edition: 4
 publisher: Springer
+address: New York
 series: Applied Mathematical Sciences 1
 year: 1982
+isbn: 978-0-387-90609-6
 doi: 10.1007/978-1-4684-9333-7
 open: false
-note: Chapter 1 treats a single equation of the first order, with the method of characteristics for quasilinear equations and the general nonlinear case.
+note: A compact graduate text. Chapters 1 to 3 treat equations of the first order, second-order equations in two variables, characteristic surfaces and the Cauchy-Kovalevskaya theorem.

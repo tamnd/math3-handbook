@@ -2209,6 +2209,22 @@ D4 Chapter 11 (derandomization) chose these words. The registry gives phương p
 | maximal independent set | tập độc lập tối đại |
 | biased game; k in a row | trò chơi lệch; trò chơi k ô liên tiếp |
 
+D4 Chapter 12 (thresholds and the Kahn-Kalai conjecture) chose these words. The registry gives xác suất tới hạn, ngưỡng kỳ vọng, ngưỡng kỳ vọng phân số, độ đo trải, định lý Park-Pham and hoa hướng dương. An up-set is họ tăng here, glossed once as tập trên to tie it to Chapter 8. Logarithm is lôgarit, as in the rest of D4 vi. A preprint is bản tiền ấn phẩm, and refereed is bình duyệt.
+
+| English | Vietnamese |
+|---|---|
+| cover; cost; weak cover | phủ; chi phí; phủ yếu |
+| nontrivial up-set; ground set; transversal | họ tăng không tầm thường; tập nền; tập ngang |
+| minimal fragment; counting lemma; halving | mảnh tối tiểu; bổ đề đếm; phép chia đôi |
+| linear forest; unit (contracted path); cyclic order | rừng tuyến tính; khối; thứ tự vòng |
+| copy; star; spanning path | bản sao; hình sao; đường đi khung |
+| sunflower conjecture; spread lemma; well spread | giả thuyết hoa hướng dương; bổ đề trải; trải tốt |
+| linear programming duality; feasible | đối ngẫu quy hoạch tuyến tính; chấp nhận được |
+| infimum; supremum | cận dưới đúng; cận trên đúng |
+| weight function; local property; influence | hàm trọng số; tính chất địa phương; độ ảnh hưởng |
+| phase transition; forbidden pattern; falling factorial | chuyển pha; mẫu bị cấm; lũy thừa giảm |
+| Shamir's problem; lower set; stated (block title) | bài toán Shamir; tập dưới; phát biểu không chứng minh |
+
 ### 5.11 Type theory (F7)
 
 F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
@@ -2413,6 +2429,20 @@ A9 Chapter 5 (semisimple algebras and Weyl's theorem) chose these words. The reg
 | unitary trick; simply connected | thủ thuật unita; đơn liên |
 | hermitian inner product; skew-hermitian | tích trong Hermite; phản Hermite |
 
+A9 Chapter 6 (Cartan subalgebras and the root space decomposition) chose these words. The registry gives đại số con xuyến, trọng của môđun, không gian trọng, đại số con Cartan, nghiệm của đại số Lie, không gian nghiệm, phân tích không gian nghiệm, đối nghiệm and dây nghiệm. "Nghiệm" is a root of a Lie algebra, as in "hệ nghiệm"; it is also the root of an equation, which is where the name comes from.
+
+| English | Vietnamese |
+|---|---|
+| maximal toral subalgebra | đại số con xuyến tối đại |
+| centralizer; normalizer | tâm hóa tử; chuẩn hóa tử |
+| root vector; string through a root | vectơ nghiệm; dây qua một nghiệm |
+| multiplicity; parity | bội; tính chẵn lẻ |
+| matrix unit; common eigenvector | đơn vị ma trận; vectơ riêng chung |
+| rank of a semisimple Lie algebra | hạng của đại số Lie nửa đơn |
+| conjugacy theorem | định lý liên hợp |
+| reflection; hyperplane | phép phản xạ; siêu phẳng |
+| real span; euclidean space | không gian sinh thực; không gian euclid |
+
 A9 Chapter 10 (the universal enveloping algebra and the PBW theorem) chose these words. The registry gives đại số bao phổ dụng, đại số lọc, đại số phân bậc liên kết, định lý Poincaré-Birkhoff-Witt, cơ sở PBW and đại số Lie tự do.
 
 | English | Vietnamese |
@@ -2495,6 +2525,36 @@ N8 Chapter 5 chose these words. "Trapezoid rule" is công thức hình thang, as
 | compact support; mollifier; smoothing kernel | giá compact; hàm làm trơn; nhân làm trơn |
 | Gaussian means; round trip | trung bình Gauss; cả lượt đi và về |
 | uncertainty principle; characteristic function | nguyên lý bất định; hàm đặc trưng |
+
+N8 Chapter 6 chose these words. "Dominated convergence" is hội tụ bị trội and "approximate identity" is đơn vị xấp xỉ, as in the registry.
+
+| English | Vietnamese |
+|---|---|
+| multiplication formula; Fourier inversion | công thức nhân; phép nghịch đảo Fourier |
+| autocorrelation; energy spectrum | hàm tự tương quan; phổ năng lượng |
+| multiplier (of an operator) | hàm nhân |
+| kernel (of an integral) | nhân |
+| principal value | giá trị chính |
+| Rodrigues' formula; generating function | công thức Rodrigues; hàm sinh |
+| three-term recurrence; raising operator | hệ thức truy hồi ba số hạng; toán tử nâng chỉ số |
+| harmonic oscillator; chirp | dao động tử điều hòa; hàm chirp |
+| conjugate exponent; interpolation | số mũ liên hợp; phép nội suy |
+| strict (inequality) | ngặt |
+| overflow; underflow | tràn số; tràn dưới |
+
+N8 Chapter 7 chose these words. The theta law is "quy luật biến đổi của hàm theta", and "functional equation" stays for zeta. A frequency that sampling moves into the band "bị gập lại", in agreement with C1.
+
+| English | Vietnamese |
+|---|---|
+| copy (of a function, moved by an integer) | bản tịnh tiến |
+| folding of frequencies; aliasing formula | sự gập các tần số; công thức chồng phổ |
+| hexagonal lattice; cell | dàn lục giác; ô |
+| sample; sampling point; sampling series | mẫu; điểm lấy mẫu; chuỗi lấy mẫu |
+| reconstruction; rate | dựng lại; tốc độ |
+| quadratic Gauss sum; parity | tổng Gauss bậc hai; tính chẵn lẻ |
+| tent; bump | hàm lều; bướu |
+| cardinal function (Whittaker) | hàm chính yếu |
+| Dirac comb | lược Dirac |
 
 ### 5.16 Coding theory (D5)
 
