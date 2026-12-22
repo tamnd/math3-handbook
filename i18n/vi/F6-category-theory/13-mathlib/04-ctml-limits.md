@@ -1,7 +1,7 @@
 ---
 title: Giới hạn trong Mathlib
 source: content/F6-category-theory/13-mathlib/04-ctml-limits.md
-source_hash: "e043b3f1"
+source_hash: "fb0882ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ structure IsPullback {P X Y Z : C} (fst : P ⟶ X) (snd : P ⟶ Y) (f : X ⟶ Z)
   isLimit' : Nonempty (IsLimit (PullbackCone.mk _ _ w))
 ```
 
-Phát biểu `IsPullback fst snd f g` nói rằng hình vuông giao hoán, qua `CommSq`, và nón của nó là một giới hạn. Trường `isLimit'` bọc dữ liệu `IsLimit` trong `Nonempty`, để `IsPullback` là một mệnh đề. Một phát biểu như vậy có thể được truyền đi và kết hợp, như trong bổ đề dán @prop:lim-pasting, mà không cần các lựa chọn mà dữ liệu mang theo.
+Phát biểu `IsPullback fst snd f g` nói rằng hình vuông giao hoán, qua `CommSq`, và nón của nó là một giới hạn. Trường `isLimit'` bọc dữ liệu `IsLimit` trong `Nonempty`, để `IsPullback` là một mệnh đề. Một phát biểu như vậy có thể được truyền đi và kết hợp, như trong bổ đề dán (@prop:lim-pasting), mà không cần các lựa chọn mà dữ liệu mang theo.
 
 ::: check chk:ctml-limits
 1. Trong `IsLimit t`, `HasLimit F` và `IsPullback fst snd f g`, những cái nào là mệnh đề?

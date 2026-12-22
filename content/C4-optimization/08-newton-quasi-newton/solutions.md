@@ -103,7 +103,7 @@ Fix a step $k$ and write $x = x_k$, $g = \nabla f(x)$, $H = \nabla^2 f(x)$ and $
 $$ \frac{\lVert g \rVert^2}{M} \le \lambda^2 \le \frac{\lVert g \rVert^2}{\mu} , \qquad \lVert p \rVert \le \frac{\lVert g \rVert}{\mu} , \qquad \lVert p \rVert^2 \le \frac{p^{\mathsf T} H p}{\mu} = \frac{\lambda^2}{\mu} . $$
 If $g = 0$, then $p = 0$, the test accepts $t = 1$, and both parts hold. So assume $g \ne 0$.
 
-Part 1. The bound $\nabla^2 f \preceq M I$ gives, as in the descent lemma @thm:cvxf-descent-lemma,
+Part 1. The bound $\nabla^2 f \preceq M I$ gives, as in the descent lemma (@thm:cvxf-descent-lemma),
 $$ f(x + t p) \le f(x) + t g^{\mathsf T} p + \frac{M}{2} t^2 \lVert p \rVert^2 \le f(x) - t \lambda^2 + \frac{M}{2\mu} t^2 \lambda^2 . $$
 The right side is at most $f(x) - \alpha t \lambda^2$ when $t \le 2 (1 - \alpha) \mu / M$. Since $\alpha < \frac12$, this holds for every $t \le \mu / M$. So the line search stops. If it accepts $t = 1$, then $t \ge \beta \mu / M$. If not, the last rejected step $t / \beta$ is larger than $\mu / M$, so again $t > \beta \mu / M$. The accepted step gives
 $$ f(x_{k+1}) \le f(x) - \alpha t \lambda^2 \le f(x) - \alpha \beta \frac{\mu}{M} \cdot \frac{\lVert g \rVert^2}{M} \le f(x) - \alpha \beta \eta^2 \frac{\mu}{M^2} = f(x) - \gamma $$

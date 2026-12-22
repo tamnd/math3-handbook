@@ -22,7 +22,7 @@ $$ \lvert \sigma_i(A + E) - \sigma_i(A) \rvert \le \lVert E \rVert_2 . $$ {#eq:s
 :::
 
 ::: proof
-Let $m \ge n$; otherwise transpose. The map $J$ of @eq:svdc-jw is linear, so $J(A + E) = J(A) + J(E)$. By @prop:svdc-jordan-wielandt the eigenvalues of $J(A)$ in decreasing order start with $\sigma_1(A) \ge \dots \ge \sigma_n(A) \ge 0$, and all the others are at most 0. So the $i$-th largest eigenvalue of $J(A)$ is $\sigma_i(A)$ for $i \le n$, and the same holds for $A + E$. Also $\lVert J(E) \rVert_2 = \sigma_1(E) = \lVert E \rVert_2$, since the eigenvalues of $J(E)$ are $\pm \sigma_i(E)$ and zeros. Weyl's theorem @cor:man-weyl for the symmetric matrices $J(A)$ and $J(E)$ gives the claim.
+Let $m \ge n$; otherwise transpose. The map $J$ of @eq:svdc-jw is linear, so $J(A + E) = J(A) + J(E)$. By @prop:svdc-jordan-wielandt the eigenvalues of $J(A)$ in decreasing order start with $\sigma_1(A) \ge \dots \ge \sigma_n(A) \ge 0$, and all the others are at most 0. So the $i$-th largest eigenvalue of $J(A)$ is $\sigma_i(A)$ for $i \le n$, and the same holds for $A + E$. Also $\lVert J(E) \rVert_2 = \sigma_1(E) = \lVert E \rVert_2$, since the eigenvalues of $J(E)$ are $\pm \sigma_i(E)$ and zeros. Weyl's theorem (@cor:man-weyl) for the symmetric matrices $J(A)$ and $J(E)$ gives the claim.
 :::
 
 The bound is absolute: it allows every singular value to move by the same amount. Large singular values are determined to high relative accuracy, and a singular value below $\lVert E \rVert_2$ may be zero. A backward stable SVD computes the exact SVD of $A + E$ with $\lVert E \rVert_2$ a modest multiple of $u \lVert A \rVert_2$. So it finds each $\sigma_i$ with an error of about $u \sigma_1$, and this is the level where the values in @fig:svdc-opening flatten out.
