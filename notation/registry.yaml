@@ -1394,6 +1394,8 @@ symbols:
         meaning: 'the wanted amplitude of a filter'
       - scope: G7/08-divisors-riemann-roch
         meaning: a divisor on a smooth projective curve
+      - scope: T3/04-characters-l-functions
+        meaning: a fundamental discriminant, the modulus of chi_D with a sign
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1410,6 +1412,8 @@ symbols:
     volume: S18
     local:
       - scope: T3/02-zeta-critical-strip
+        meaning: the natural logarithm; for a complex z outside the negative axis its principal value
+      - scope: T3/04-characters-l-functions
         meaning: the natural logarithm; for a complex z outside the negative axis its principal value
   - latex: '\mathrm{dB}'
     meaning: decibel, the unit of a sound level, 10 log of a ratio of intensities
@@ -1984,6 +1988,8 @@ symbols:
         meaning: the Dirichlet L-function of a character chi, as L(s, \chi)
       - scope: G7/08-divisors-riemann-roch
         meaning: the Riemann-Roch space L(D) of a divisor D on a curve, the rational functions f with div f + D >= 0, and 0
+      - scope: T3/04-characters-l-functions
+        meaning: the L-function of a character chi modulo q, as L(s, \chi)
       - scope: G8/03-geodesics-exponential-map
         meaning: the length of a piecewise smooth curve c in the Riemannian metric, as L(c)
   - latex: 'U(.)'
@@ -2123,6 +2129,8 @@ symbols:
         meaning: the character of the quadratic field with discriminant d, as \chi_d; it tells how the primes split
       - scope: T2/09-cyclotomic-fields
         meaning: the trivial character of the group of units of F_p, as \chi_0
+      - scope: T3/04-characters-l-functions
+        meaning: \chi_0 is the principal character modulo q, and \chi_D is the real primitive character of the fundamental discriminant D
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -2204,6 +2212,8 @@ symbols:
         meaning: the value of a character of a finite abelian group, or of a Dirichlet character
       - scope: N8/10-pontryagin-duality
         meaning: the value of a character of a locally compact abelian group at a point
+      - scope: T3/04-characters-l-functions
+        meaning: a character modulo q, as chi(n)
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -3187,6 +3197,8 @@ symbols:
         scope: T4/11-congruent-numbers
       - scope: C6/05-z-transform
         meaning: 'the numerator of the transfer function H, as B(z)'
+      - scope: T3/04-characters-l-functions
+        meaning: the constant in the product of \xi(s, \chi) over its zeros, as B(\chi)
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
@@ -4044,6 +4056,8 @@ symbols:
         meaning: the center of the enveloping algebra of g, as Z(g)
       - scope: T3/02-zeta-critical-strip
         meaning: the Hardy function, a real function of t with the absolute value of zeta(1/2 + it)
+      - scope: T3/04-characters-l-functions
+        meaning: the Hardy function of a character, a real function with the absolute value of L(1/2 + it, \chi), as Z(t, \chi)
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -4236,6 +4250,8 @@ symbols:
         meaning: the Gauss sum of a character chi of the group of units of F_p, as g(chi)
       - scope: P4/13-donsker
         meaning: 'the last zero of a path x on [0, 1], as g(x)'
+      - scope: T3/04-characters-l-functions
+        meaning: the Gauss sum of a character chi modulo q, the sum of chi(n) e(n/q), as g(\chi)
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -4285,6 +4301,8 @@ symbols:
         meaning: 'the phase of a filter, the angle of its frequency response at omega'
       - scope: T3/02-zeta-critical-strip
         meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
+      - scope: T3/04-characters-l-functions
+        meaning: the theta function of an even or an odd character, as \theta(t, \chi)
   - latex: '\psi(.)'
     meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
     concept: chebyshev-function
@@ -4543,6 +4561,8 @@ symbols:
     local:
       - scope: F5/04-partial-recursive
         meaning: the code of the integer n, 2n for n >= 0 and -2n - 1 for n < 0
+      - scope: T3/04-characters-l-functions
+        meaning: the Hurwitz zeta function, the sum of (n + a)^{-s} over n >= 0, as zeta(s, a)
   - latex: '\Pi_{.}'
     meaning: the lattice of the set partitions of [n], ordered by refinement, as Pi_n
     concept: partition-lattice
@@ -4602,6 +4622,8 @@ symbols:
         meaning: the Weyl group of the root system Phi, as W(Phi)
       - scope: C6/04-filters
         meaning: 'the weight of an error in the design of a filter, at a frequency omega or at a point x'
+      - scope: T3/04-characters-l-functions
+        meaning: the root number of a primitive character, g(\chi)/(i^a sqrt(q)), as W(\chi)
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -4774,6 +4796,8 @@ symbols:
       - scope: T2/04-ramification
         meaning: the ramification index of a prime P of L over the prime p = P \cap K of K, as e(P/p)
       - scope: T3/02-zeta-critical-strip
+        meaning: the exponential e^{2 pi i x}, as e(x)
+      - scope: T3/04-characters-l-functions
         meaning: the exponential e^{2 pi i x}, as e(x)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
@@ -5603,8 +5627,6 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
-      - scope: G13
-        meaning: the function field of an integral scheme X, the stalk at its generic point, as K(X)
       - scope: A5
         meaning: the smallest subfield of L that contains K and S, or K and α
       - scope: C3/06-eigenvalue-perturbation
@@ -5623,6 +5645,8 @@ symbols:
         meaning: the covariance function K(s, t) of a process
       - scope: P4/13-donsker
         meaning: 'the limit distribution function of the Kolmogorov statistic, as K(a)'
+      - scope: G13
+        meaning: the function field of an integral scheme X, the stalk at its generic point, as K(X)
       - scope: G8/04-curvature
         meaning: the sectional curvature of the plane sigma, also written K(u, v) for a basis u, v
   - latex: 'B_{.}'
@@ -6478,6 +6502,8 @@ symbols:
     local:
       - scope: G7/12-spaces-with-functions
         meaning: 'a line bundle on a variety'
+      - scope: T3/04-characters-l-functions
+        meaning: the logarithm of q(|t| + 2)
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -7874,6 +7900,8 @@ symbols:
     local:
       - scope: T3/02-zeta-critical-strip
         meaning: the correction term with index k in the Euler-Maclaurin formula for zeta(s) with the cut N, as T_k(s, N)
+      - scope: T3/04-characters-l-functions
+        meaning: the correction term with index k in the Euler-Maclaurin formula for the Hurwitz zeta function, as T_k(s, x)
   # F5 Computability, Chapter 5
   - latex: '. \to_\beta .'
     meaning: one step of β-reduction
@@ -9217,6 +9245,8 @@ symbols:
         meaning: 'the ratio of neighboring taps of the Wiener filter in the example, 0.626789'
       - scope: T3/02-zeta-critical-strip
         meaning: a nontrivial zero of the zeta function
+      - scope: T3/04-characters-l-functions
+        meaning: a zero of L(s, \chi) in the critical strip
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -10224,6 +10254,8 @@ symbols:
         meaning: 'the offered load \lambda/\mu'
       - scope: N9/02-transport-characteristics
         meaning: the coefficients of a quasilinear equation, or an age
+      - scope: T3/04-characters-l-functions
+        meaning: 0 for an even character and 1 for an odd one
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -11162,14 +11194,14 @@ symbols:
     meaning: the set of the points of a variety X with coordinates in the finite field F_q
     volume: G7
     local:
-      - scope: G13
-        meaning: the set of the points of a scheme X with values in a ring A, the morphisms from Spec A to X, as X(A); for a scheme Y over a field k, Y(k) is the set of the k-morphisms only
       - scope: G6/10-fuchsian-groups
         meaning: the modular curves X(Gamma) of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
       - scope: C6
         meaning: 'the z-transform of the signal x, as X(z)'
       - scope: T3/02-zeta-critical-strip
         meaning: the factor of the functional equation of zeta, with zeta(s) = X(s) zeta(1 - s)
+      - scope: G13
+        meaning: the set of the points of a scheme X with values in a ring A, the morphisms from Spec A to X, as X(A); for a scheme Y over a field k, Y(k) is the set of the k-morphisms only
   - latex: '\varphi^*'
     meaning: the pullback of functions along a polynomial map \varphi of varieties, g to g after \varphi
     concept: pullback-of-functions
@@ -11948,44 +11980,6 @@ symbols:
     meaning: the Hessian of a function f on a Riemannian manifold
     concept: riemannian-hessian
     volume: G8
-  # G8 Riemannian Geometry, Chapter 3
-  - latex: 'UM'
-    meaning: the unit tangent bundle of a Riemannian manifold M, the tangent vectors of length 1
-    concept: geodesic-flow
-    volume: G8
-  - latex: '\exp_p'
-    meaning: the exponential map of a Riemannian manifold at the point p, the end point at the time 1 of the geodesic with the velocity v
-    concept: riemannian-exponential-map
-    volume: G8
-  - latex: '\operatorname{inj}(p)'
-    meaning: the injectivity radius of a Riemannian manifold at the point p
-    concept: injectivity-radius
-    volume: G8
-  # G8 Riemannian Geometry, Chapter 4
-  - latex: 'R_{ijkl}'
-    meaning: the components of the curvature tensor in a chart, <R(d_i, d_j) d_k, d_l>
-    concept: riemann-curvature-tensor
-    volume: G8
-  - latex: '\operatorname{Ric}'
-    meaning: the Ricci curvature, the trace of X -> R(X, Y)Z as a bilinear form in Y and Z
-    concept: ricci-curvature
-    volume: G8
-  - latex: '\operatorname{scal}'
-    meaning: the scalar curvature, the trace of the Ricci curvature
-    concept: scalar-curvature
-    volume: G8
-  - latex: 'h \odot k'
-    meaning: the 4-linear form with the symmetries of a curvature tensor that two symmetric bilinear forms h and k give
-    concept: weyl-curvature-tensor
-    volume: G8
-  - latex: '\mathrm{II}(X, Y)'
-    meaning: the second fundamental form of a submanifold, the normal part of the derivative of Y along X
-    concept: second-fundamental-form-submanifold
-    volume: G8
-  - latex: '\vec{H}'
-    meaning: the mean curvature vector of a submanifold, the trace of its second fundamental form
-    concept: mean-curvature-vector
-    volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'
     meaning: the ring k[x]/(x^2) of the double point, with the class \varepsilon of x
@@ -12049,18 +12043,6 @@ symbols:
     meaning: 'the canonical morphism from a locally ringed space X to Spec \Gamma(X, \mathcal{O}_X)'
     concept: affine-scheme
     volume: G13
-
-  # G13 Schemes, Chapter 3
-  - latex: '\mathbb{A}^n_A'
-    meaning: affine n-space over a ring A, the spectrum of the polynomial ring in n variables over A
-    volume: G13
-  - latex: '\mathbb{P}^n_A'
-    meaning: projective n-space over a ring A, the scheme that is glued from n + 1 affine n-spaces over A
-    concept: projective-space-over-ring
-    volume: G13
-  - latex: 'Y_0'
-    meaning: the space of the closed points of a scheme Y of finite type over an algebraically closed field
-    volume: G13
   # N13 Harmonic Analysis, Chapter 2
   - latex: 'L^{p,q}(\mu)'
     meaning: the Lorentz space
@@ -12094,6 +12076,9 @@ symbols:
     meaning: Riemann's xi function, an entire function whose zeros are the nontrivial zeros of zeta
     concept: riemann-xi-function
     volume: T3
+    local:
+      - scope: T3/04-characters-l-functions
+        meaning: the completed L-function of a primitive character, as \xi(s, \chi)
   - latex: '\vartheta(.)'
     meaning: the angle of the Hardy function, the argument of pi^{-s/2} Gamma(s/2) at s = 1/2 + it
     concept: critical-line-zeta
@@ -12101,3 +12086,61 @@ symbols:
     local:
       - scope: N8/07-poisson-summation
         meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
+  # T3 Analytic Number Theory, Chapter 4
+  - latex: '\bar\chi'
+    meaning: the conjugate of a character chi, with the values \overline{\chi(n)}
+    concept: dirichlet-character
+    volume: T3
+  - latex: '\varphi^*(.)'
+    meaning: the number of the primitive characters modulo q
+    concept: primitive-dirichlet-character
+    volume: T3
+  # G8 Riemannian Geometry, Chapter 3
+  - latex: 'UM'
+    meaning: the unit tangent bundle of a Riemannian manifold M, the tangent vectors of length 1
+    concept: geodesic-flow
+    volume: G8
+  - latex: '\exp_p'
+    meaning: the exponential map of a Riemannian manifold at the point p, the end point at the time 1 of the geodesic with the velocity v
+    concept: riemannian-exponential-map
+    volume: G8
+  - latex: '\operatorname{inj}(p)'
+    meaning: the injectivity radius of a Riemannian manifold at the point p
+    concept: injectivity-radius
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 4
+  - latex: 'R_{ijkl}'
+    meaning: the components of the curvature tensor in a chart, <R(d_i, d_j) d_k, d_l>
+    concept: riemann-curvature-tensor
+    volume: G8
+  - latex: '\operatorname{Ric}'
+    meaning: the Ricci curvature, the trace of X -> R(X, Y)Z as a bilinear form in Y and Z
+    concept: ricci-curvature
+    volume: G8
+  - latex: '\operatorname{scal}'
+    meaning: the scalar curvature, the trace of the Ricci curvature
+    concept: scalar-curvature
+    volume: G8
+  - latex: 'h \odot k'
+    meaning: the 4-linear form with the symmetries of a curvature tensor that two symmetric bilinear forms h and k give
+    concept: weyl-curvature-tensor
+    volume: G8
+  - latex: '\mathrm{II}(X, Y)'
+    meaning: the second fundamental form of a submanifold, the normal part of the derivative of Y along X
+    concept: second-fundamental-form-submanifold
+    volume: G8
+  - latex: '\vec{H}'
+    meaning: the mean curvature vector of a submanifold, the trace of its second fundamental form
+    concept: mean-curvature-vector
+    volume: G8
+  # G13 Schemes, Chapter 3
+  - latex: '\mathbb{A}^n_A'
+    meaning: affine n-space over a ring A, the spectrum of the polynomial ring in n variables over A
+    volume: G13
+  - latex: '\mathbb{P}^n_A'
+    meaning: projective n-space over a ring A, the scheme that is glued from n + 1 affine n-spaces over A
+    concept: projective-space-over-ring
+    volume: G13
+  - latex: 'Y_0'
+    meaning: the space of the closed points of a scheme Y of finite type over an algebraically closed field
+    volume: G13
