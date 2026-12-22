@@ -39,14 +39,14 @@ ALT = ("A horizontal line separates two regions. Parallel thin fronts come from 
 
 @figure("n9-phj-snell", size=(FULL * 0.75, 2.1), alt=ALT)
 def draw(c):
-    c.polygon([(-X, 0), (X, 0), (X, Y), (-X, Y)], fill="series2!14", color="series2!14", width=0.2)
+    c.polygon([(-X, 0), (X, 0), (X, Y), (-X, Y)], fill="muted!15", color="muted!15", width=0.2)
     for k in range(-7, 8):
         x0 = k * TAU * C1 / S1
         assert abs(u(x0, 0) - k * TAU) < 1e-12
         for s, kk, y0, y1 in ((S1, K1, -Y, 0), (S2, K2, 0, Y)):
             seg = clip((x0, 0), (kk, -s), y0, y1)
             if seg:
-                c.segment(*seg, color="series1", width=0.6)
+                c.segment(*seg, color="muted", width=0.6)
     c.segment((-X, 0), (X, 0), color="ink", width=1.2)
     c.segment((0, -1.0), (0, 1.1), color="muted", width=0.7, dash="dashed")
     for x0 in (-1.2, 0, 1.2):

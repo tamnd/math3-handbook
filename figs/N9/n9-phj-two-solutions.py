@@ -25,8 +25,8 @@ ALT = ("Two panels. (a) The plane with a horizontal x axis and a vertical t axis
 
 @figure("n9-phj-two-solutions", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def draw(left, right):
-    left.axes(-2.1, 2.1, 0, TM, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[], over=0.2)
-    left.polygon([(0, 0), (TM / 2, TM), (-TM / 2, TM)], fill="series1!14", color="series1!14", width=0.3)
+    left.axes(-2.1, 2.1, 0, TM, xlabel="x", ylabel="t", xticks=[-1, 1], yticks=[], over=0.2)
+    left.polygon([(0, 0), (TM / 2, TM), (-TM / 2, TM)], fill="accent!12", color="accent!12", width=0.3)
     for sgn in (-1, 1):
         for k in range(1, 6):
             t0 = k * 0.4
@@ -35,10 +35,9 @@ def draw(left, right):
         for x in (0.2, 0.4, 0.6, 0.8, 1.0, 1.4, 1.8):
             left.segment((sgn * x, 0), (sgn * x, min(2 * x, TM)), color="muted", width=0.6)
         left.segment((0, 0), (sgn * TM / 2, TM), color="ink", width=1.0)
-        left.label((sgn * 0.45, 1.7), "1" if sgn > 0 else "-1", pos="center", color="series1", halo=True)
-        left.label((sgn * 1.6, 1.2), "0", pos="center", color="series1", halo=True)
+        left.label((sgn * 0.45, 1.7), "1" if sgn > 0 else "-1", pos="center", color="ink", halo=True)
+        left.label((sgn * 1.6, 1.2), "0", pos="center", color="ink", halo=True)
     left.segment((0, 0), (0, TM), color="accent", width=1.6)
-    left.label((0, TM), "t", pos="above", gap=3)
     right.axes(-2.1, 2.1, -1.3, 0.5, xlabel="x", ylabel="", xticks=[], yticks=[], over=0.2)
     right.segment((-2, 0), (2, 0), color="ink", width=1.6)
     right.path([(-2, 0), (-1, 0), (0, -1), (1, 0), (2, 0)], color="accent", width=1.6)

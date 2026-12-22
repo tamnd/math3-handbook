@@ -22,7 +22,7 @@ for t in (1, 2):
         assert abs(min((x - y) ** 2 / (2 * t) - abs(y) for y in YS) - b(x, t)) < 1e-12
 
 XM = 3.0
-COL = {0: "ink", 1: "series1", 2: "accent"}
+COL = {0: "ink", 1: "muted", 2: "accent"}
 ALT = ("Two panels with three graphs each, for the times 0, 1 and 2. (a) The graph at the time 0 has a sharp corner at "
        "the bottom. The later graphs are round there and lower at the sides. (b) All three graphs have a sharp corner at "
        "the top, and each later graph is the first one moved down.")
@@ -31,7 +31,7 @@ ALT = ("Two panels with three graphs each, for the times 0, 1 and 2. (a) The gra
 @figure("n9-phj-corner", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def draw(left, right):
     left.axes(-3.4, 3.9, 0, 3.2, xlabel="x", ylabel="u", xticks=[-2, 2], yticks=[1, 2], over=0.2)
-    right.axes(-3.4, 3.9, -4.1, 0.3, xlabel="x", ylabel="u", xticks=[], yticks=[-1, -2], over=0.2)
+    right.axes(-3.4, 3.9, -4.1, 0.3, xlabel="x", ylabel="u", xticks=[], yticks=[-2, -3], over=0.2, bare="0")
     for t in (0, 1, 2):
         n = 120
         xs = [-XM + 2 * XM * k / n for k in range(n + 1)]

@@ -50,10 +50,10 @@ ALT = ("Three axes x, y and z in space. A thick curve rises over the y axis. Fro
        "start to the right and rise. Each carries four small tilted pieces of planes, which are tangent to the curve.")
 
 
-@figure("n9-phj-strip", size=(FULL * 0.8, 2.7), view=(-62, 24), alt=ALT)
+@figure("n9-phj-strip", size=(FULL * 0.8, 2.7), view=(-48, 18), alt=ALT)
 def draw(c):
     c.arrow3((0, 0, 0), (2.3, 0, 0), color="muted", label="x", pos="right")
-    c.arrow3((0, 0, 0), (0, 2.4, 0), color="muted", label="y", pos="above")
+    c.arrow3((0, 0, 0), (0, 3.2, 0), color="muted", label="y", pos="right")
     c.arrow3((0, 0, 0), (0, 0, 1.6), color="muted", label="z", pos="above")
     for eta in reversed(ETAS):
         for s in (0, 0.15, 0.3, 0.45):

@@ -34,7 +34,7 @@ ALT = ("A thick parabola that opens upward, and thirteen thin straight lines. Ea
 
 @figure("n9-phj-envelope", size=(FULL * 0.7, 2.3), aspect="auto", alt=ALT)
 def draw(c):
-    c.axes(X0, X1, U0, U1, xlabel="x", ylabel="u", xticks=[-1, 1], yticks=[], over=0.2)
+    c.axes(X0, X1, U0, U1, xlabel="x", ylabel="u", xticks=[-1, 1], yticks=[], over=0.2, bare="0")
     for a in AS:
-        c.segment(*clip(a), color="series1", width=0.6)
+        c.segment(*clip(a), color="muted", width=0.6)
     c.function(lambda x: x * x, X0, X1, n=200, color="accent", width=1.6)

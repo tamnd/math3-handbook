@@ -32,7 +32,7 @@ ALT = ("A triangle with a horizontal base and its top at the point (x, t). Thin 
 
 @figure("n9-phj-cone", size=(FULL * 0.7, 2.1), aspect="auto", alt=ALT)
 def draw(c):
-    c.polygon([(-R, 0), (R, 0), (0, T)], fill="series1!14", color="series1!14", width=0.3)
+    c.polygon([(-R, 0), (R, 0), (0, T)], fill="accent!12", color="accent!12", width=0.3)
     c.segment((-2.5, 0), (2.5, 0), color="ink", width=0.8)
     for y in (-2, -1.5, -1, -0.5, 0, 0.5, 1.5, 2):
         c.segment((y, 0), (0, T), color="muted", width=0.5)

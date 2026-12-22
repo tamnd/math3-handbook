@@ -59,10 +59,10 @@ ALT = ("A thick ellipse twice as wide as high. One thin smooth oval runs around 
 
 @figure("n9-phj-opening", size=(FULL * 0.85, 2.1), alt=ALT)
 def opening(c):
-    c.path(OUT, color="series1", width=0.6)
+    c.path(OUT, color="muted", width=0.6)
     for s in (0.25, 0.5, 0.75):
         for arc in arcs(s):
-            c.path(arc, color="series1", width=0.6)
+            c.path(arc, color="muted", width=0.6)
     c.path(ELL + ELL[:1], color="ink", width=1.6)
     c.segment((-1.5, 0), (1.5, 0), color="accent", width=1.6)
     c.point((0, 0), color="accent", r=1.7)
