@@ -44,7 +44,7 @@ and its solutions are the [[harmonic-function|harmonic functions]]. With a sourc
 These words from physics suggest the equations. No proof in this volume uses them.
 
 ::: example ex:pcl-models-check (Solutions of the model equations)
-In the plane, $x^2 - y^2$ and $e^x \cos y$ are harmonic: the second derivatives are $2$ and $-2$, and $e^x \cos y$ and $-e^x \cos y$. For each $a \in \mathbb{R}$ the function $e^{-k a^2 t} \sin ax$ solves $u_t = k u_{xx}$, since both sides are $-k a^2 u$. The function $\sin(ax) \cos(act)$ solves $u_{tt} = c^2 u_{xx}$, since both sides are $-a^2 c^2 u$. So a sine goes to $0$ in the heat equation, faster for larger $a$, and oscillates for all time in the wave equation.
+In the plane, $x^2 - y^2$ and $e^x \cos y$ are harmonic: the second derivatives are $2$ and $-2$, and $e^x \cos y$ and $-e^x \cos y$. For each $a \in \mathbb{R}$ the function $e^{-k a^2 t} \sin ax$ solves $u_t = k u_{xx}$, since both sides are $-k a^2 u$. The function $\sin(ax) \cos(act)$ solves $u_{tt} = c^2 u_{xx}$, since both sides are $-a^2 c^2 u$. So a sine goes to $0$ in the heat equation, faster for larger $|a|$, and oscillates for all time in the wave equation.
 :::
 
 ## A map of equations

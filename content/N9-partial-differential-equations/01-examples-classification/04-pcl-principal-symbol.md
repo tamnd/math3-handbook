@@ -16,7 +16,7 @@ $$ \sigma(x, \xi) = \sum_{|\alpha| = m} a_\alpha(x) \xi^\alpha , \qquad x \in U 
 The symbol replaces $\partial_{x_j}$ by the number $\xi_j$ in the terms of the highest order. Some books use $i \xi_j$, which multiplies $\sigma$ by $i^m$. For @eq:pcl-linear-n the symbol is the quadratic form $\sigma(x, \xi) = \sum a_{ij}(x) \xi_i \xi_j$ with the matrix $M(x) = (a_{ij}(x))$. Since $M(x)$ is real and symmetric, its eigenvalues are real.
 
 ::: definition def:pcl-types-n (Types in $n$ variables)
-At a point $x$ let $n_+$, $n_-$ and $n_0$ be the numbers of positive, negative and zero eigenvalues of $M(x)$, counted with multiplicity. The equation @eq:pcl-linear-n is
+Let $n \ge 2$. At a point $x$ let $n_+$, $n_-$ and $n_0$ be the numbers of positive, negative and zero eigenvalues of $M(x)$, counted with multiplicity. The equation @eq:pcl-linear-n is
 
 1. elliptic at $x$ if $n_+ = n$ or $n_- = n$;
 2. hyperbolic at $x$ if $n_0 = 0$ and one of $n_+$ and $n_-$ is $1$ and the other is $n - 1$;
@@ -69,7 +69,7 @@ The Cauchy data of $u$ on $S$ are $u$ and its normal derivative $\partial_\nu u 
 ::: proposition prop:pcl-cauchy-data (Cauchy data and second derivatives)
 Let the coefficients of @eq:pcl-linear-n and $f$ be continuous near a point $P$ of $S$.
 
-1. If $S$ is not characteristic at $P$, and $u$ and $w$ are solutions of class $C^2$ near $P$ with the same Cauchy data on $S$, then all their second derivatives at $P$ are equal.
+1. Let $S$ be not characteristic at $P$, and let $u$ and $w$ be solutions of class $C^2$ near $P$ with the same Cauchy data on $S$. Then all their second derivatives at $P$ are equal.
 2. If $S$ is characteristic at $P$, there is a function $z$ of class $C^2$ with zero Cauchy data on $S$ and $(Lz)(P) = 0$, whose second derivatives at $P$ are not all $0$. So the data and the equation at $P$ do not give the second derivatives there.
 :::
 

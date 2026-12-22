@@ -8,7 +8,7 @@ The Cauchy-Kovalevskaya theorem needs a surface that is not characteristic, and 
 
 The line $t = 0$ is characteristic for the heat equation. The equation $u_t = u_{xx}$ gives all derivatives of $u$ in $t$ at $t = 0$, since $\partial_t^k u = \partial_x^{2k} u$. So there is one formal power series in $t$. Kovalevskaya showed that it can diverge [@kovalevskaya1875].
 
-::: proposition prop:pcl-heat-diverges (Kovalevskaya's example)
+::: proposition prop:pcl-heat-diverges (A divergent series for the heat equation)
 Let $u_0(x) = \frac{1}{1 + x^2}$. The series
 $$ \sum_{k=0}^{\infty} \frac{t^k}{k!} u_0^{(2k)}(x) $$ {#eq:pcl-heat-series}
 diverges for each real $x$ and each $t \ne 0$. So there is no function $u$ that is real analytic near a point $(x, 0)$ and satisfies $u_t = u_{xx}$ there with $u(x, 0) = u_0(x)$.
@@ -41,7 +41,7 @@ has no solution of class $C^2$ on any nonempty open subset of $\mathbb{R}^3$ [@l
 Could there be a second solution with the same data that is only smooth? For a noncharacteristic surface the answer is no.
 
 ::: remark rem:pcl-holmgren (Holmgren's uniqueness theorem, stated)
-Let $L$ be a linear operator of order $m$ with real analytic coefficients on an open set $U \subseteq \mathbb{R}^n$, and let $S \subset U$ be a surface of class $C^\infty$ that is not characteristic at a point $P$. Let $u$ be of class $C^m$ near $P$ with $Lu = 0$, and let $u$ and all its derivatives of order less than $m$ be $0$ on $S$. Then $u = 0$ near $P$. Holmgren proved this in 1901 [@holmgren1901]. Proofs are in [@john1982, Chapter 3] and [@hormander1983, Chapter VIII].
+Let $L$ be a linear operator of order $m$ with real analytic coefficients on an open set $U \subseteq \mathbb{R}^n$. Let $S \subset U$ be a surface of class $C^\infty$ that is not characteristic at a point $P$. Let $u$ be of class $C^m$ near $P$ with $Lu = 0$, and let $u$ and all its derivatives of order less than $m$ be $0$ on $S$. Then $u = 0$ near $P$. Holmgren proved this in 1901 [@holmgren1901]. Proofs are in [@john1982, Chapter 3] and [@hormander1983, Chapter VIII].
 :::
 
 So Hadamard's problem has at most one solution of class $C^2$. It has the second property of @def:pcl-well-posed, and not the first and the third. For the heat equation Holmgren's theorem says nothing about the line $t = 0$, which is characteristic. Chapter 5 constructs a smooth solution of the heat equation on $\mathbb{R} \times \mathbb{R}$ that is $0$ for $t \le 0$ and is not $0$ for $t > 0$.

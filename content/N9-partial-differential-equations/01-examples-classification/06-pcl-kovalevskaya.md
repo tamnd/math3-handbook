@@ -11,11 +11,11 @@ $$ P_r = \{ x \in \mathbb{C}^n : |x_j| < r \text{ for } j = 1, \dots, n \} , \qq
 for $v \colon P_r \to \mathbb{C}^N$. For a matrix function $A$ of size $N \times N$ let $\lVert A \rVert_r = \sup_{x \in P_r} \max_i \sum_l |A_{il}(x)|$. Then $\lVert Av \rVert_r \le \lVert A \rVert_r \lVert v \rVert_r$.
 
 ::: lemma lem:pcl-loss (A derivative costs a part of the radius)
-Let $v \colon P_r \to \mathbb{C}^N$ be holomorphic with $\lVert v \rVert_r < \infty$, and let $0 < \varepsilon < r$. Then each $v_{x_j}$ is holomorphic on $P_r$, and $\lVert v_{x_j} \rVert_{r - \varepsilon} \le \frac{1}{\varepsilon} \lVert v \rVert_r$.
+Let $v \colon P_r \to \mathbb{C}^N$ be holomorphic, and let $0 < \varepsilon < r$. Then each $v_{x_j}$ is holomorphic on $P_r$. If $\lVert v \rVert_r < \infty$, then $\lVert v_{x_j} \rVert_{r - \varepsilon} \le \frac{1}{\varepsilon} \lVert v \rVert_r$.
 :::
 
 ::: proof
-Let $x \in P_{r - \varepsilon}$ and $0 < \rho < \varepsilon$. As a function of the variable $x_j$ only, each component $v_i$ is holomorphic on an open set that contains the closed disc of radius $\rho$ about $x_j$. Cauchy's estimate (@thm:cif-estimates) gives $|\partial_{x_j} v_i(x)| \le \lVert v \rVert_r / \rho$. Let $\rho \to \varepsilon$. For the first claim, let $x$ be near a point $x^0 \in P_r$. By @thm:cif-derivative-formula, with a fixed small circle $\Gamma$ about $x^0_j$,
+First we prove the bound. Let $\lVert v \rVert_r < \infty$, $x \in P_{r - \varepsilon}$ and $0 < \rho < \varepsilon$. As a function of the variable $x_j$ only, each component $v_i$ is holomorphic on an open set that contains the closed disc of radius $\rho$ about $x_j$. Cauchy's estimate (@thm:cif-estimates) gives $|\partial_{x_j} v_i(x)| \le \lVert v \rVert_r / \rho$. Let $\rho \to \varepsilon$. For the first claim, let $x$ be near a point $x^0 \in P_r$. By @thm:cif-derivative-formula, with a fixed small circle $\Gamma$ about $x^0_j$,
 $$ v_{x_j}(x) = \frac{1}{2\pi i} \oint_\Gamma \frac{v(x_1, \dots, \zeta, \dots, x_n)}{(\zeta - x_j)^2} \, d\zeta , $$
 with $\zeta$ in the place $j$. The integrand is continuous in $(\zeta, x)$ and holomorphic in each $x_l$. So the integral is continuous in $x$, and it is holomorphic in each $x_l$ by @prop:cif-integral-holomorphic.
 :::

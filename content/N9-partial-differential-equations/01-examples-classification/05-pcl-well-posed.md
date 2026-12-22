@@ -29,7 +29,7 @@ Consider $\Delta u = 0$ in $U$ with $\partial_\nu u = h$ on $\partial U$. If $u$
 :::
 
 ::: example ex:pcl-heat-circle (The heat equation on the circle)
-Let $X$ be the set of real continuous functions on the circle whose Fourier series converges absolutely, with the distance $\max |f - g|$. Let $Y$ be the set of continuous functions on $\mathbb{T} \times [0, \infty)$ that solve $u_t = u_{\theta\theta}$ for $t > 0$, with the distance $\sup |u - v|$. By @thm:fwrk-heat there is exactly one solution for each $f \in X$. Part 3 of that theorem, applied to $f - g$, gives $\sup |u - v| \le \max |f - g|$. So the problem is well posed.
+Let $X$ be the set of real continuous functions on the circle whose Fourier series converges absolutely, with the distance $\max |f - g|$. Let $Y$ be the set of bounded continuous functions on $\mathbb{T} \times [0, \infty)$ that solve $u_t = u_{\theta\theta}$ for $t > 0$, with the distance $\sup |u - v|$. By @thm:fwrk-heat there is exactly one solution for each $f \in X$. It is bounded by $\max |f|$, by part 3 of that theorem. The same part, applied to $f - g$, gives $\sup |u - v| \le \max |f - g|$. So the problem is well posed.
 :::
 
 ## Hadamard's example
@@ -46,7 +46,7 @@ $$ u_n(x, y) = \frac{e^{-\sqrt n}}{n} \sin nx \, \sinh ny . $$
 2. For each $k \ge 0$, $\sup_x |g_n^{(k)}(x)| \to 0$ as $n \to \infty$.
 3. For each $y \ne 0$, $\sup_x |u_n(x, y)| \to \infty$ as $n \to \infty$.
 
-Let the distance on $X$ use the sup norms of $g$ and of finitely many derivatives. Let convergence in $Y$ imply uniform convergence on one line $y = y_0$ with $0 < |y_0| < \delta$. Then the Cauchy problem @eq:pcl-hadamard-problem on the strip $|y| < \delta$ is not well posed.
+Let $X$ contain $0$ and all $g_n$, with a distance that uses the sup norms of $g$ and of finitely many derivatives. Let $Y$ contain $0$ and all $u_n$, and let convergence in $Y$ imply uniform convergence on one line $y = y_0$ with $0 < |y_0| < \delta$. Then the Cauchy problem @eq:pcl-hadamard-problem on the strip $|y| < \delta$ is not well posed.
 :::
 
 ::: proof
