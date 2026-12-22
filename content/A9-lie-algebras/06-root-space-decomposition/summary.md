@@ -15,6 +15,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
+| $\varepsilon_i$ | the function that gives the i-th entry of a diagonal matrix, a weight of the diagonal matrices | @sec:rtsp-weights |
 | $V_\mu$ | the weight space of mu in a module V, for a toral subalgebra H | @sec:rtsp-weights |
 | $L_\alpha$ | the weight space of alpha in the adjoint module, the root space when alpha is a root | @sec:rtsp-weights |
 | $C_L(K)$ | the centralizer of a subset K of a Lie algebra L | @sec:rtsp-cartan |
