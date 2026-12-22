@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Với các lớp Gauss có hiệp phương sai chung, log tỉ số chênh @eq:clf-lda-odds là một hàm affine của $x$. Cách thứ hai để ước lượng bộ phân loại Bayes lấy điều này làm mô hình, và khớp nó mà không cần mô hình nào cho các mật độ $f_k$.
+Với các lớp Gauss có hiệp phương sai chung, log tỉ số chênh @eq:clf-lda-odds là một hàm afin của $x$. Cách thứ hai để ước lượng bộ phân loại Bayes lấy điều này làm mô hình, và khớp nó mà không cần mô hình nào cho các mật độ $f_k$.
 
 ## Mô hình
 

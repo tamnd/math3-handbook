@@ -1,0 +1,12 @@
+key: cole1951
+type: article
+authors: [Julian D. Cole]
+title: On a quasi-linear parabolic equation occurring in aerodynamics
+journal: Quarterly of Applied Mathematics
+volume: 9
+number: 3
+year: 1951
+pages: 225-236
+doi: 10.1090/qam/42889
+open: false
+note: Reduces Burgers' equation with viscosity to the heat equation, and studies its solutions.

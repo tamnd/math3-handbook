@@ -4,7 +4,7 @@ title: Large girth and large chromatic number
 
 A graph of large girth looks like a tree near each vertex: the ball of radius $r$ around a vertex is a tree when the girth is more than $2r + 1$. Trees need two colors. In 1959 P. Erdős proved that a graph can look like a tree near every vertex and still need many colors [@erdos1959]. His proof keeps the promise of the notes of D1, Chapter 13. It uses a random graph and only the finite probability of D1, Chapter 15.
 
-::: theorem thm:vcol-erdos-girth (Erdős's theorem on girth and chromatic number)
+::: theorem thm:vcol-erdos-girth (Erdős's theorem on girth and chromatic number) {lean="none: Mathlib has the random graph G(V, p), but not the bounds on short cycles and independent sets in it"}
 For all integers $k \ge 1$ and $g \ge 3$, there is a graph with girth more than $g$ and chromatic number more than $k$.
 :::
 
@@ -14,7 +14,7 @@ Fix $n$ and a number $p$ with $0 < p < 1$. Let $N = \binom{n}{2}$. The space $\m
 $$ p^m (1 - p)^{N - m} . $$
 Think of a coin, thrown once for each pair of vertices, that makes the pair an edge with the probability $p$. By the binomial theorem the weights add up to $(p + (1 - p))^N = 1$, so this is a finite probability space as in D1.
 
-::: lemma lem:vcol-random-pairs (Fixed pairs in a random graph)
+::: lemma lem:vcol-random-pairs (Fixed pairs in a random graph) {lean="none: Mathlib has the random graph G(V, p) and the probability of one graph, but not the probability that all pairs of a set are edges"}
 Let $F$ be a set of $f$ pairs of vertices. In $\mathcal{G}(n, p)$, the probability that all pairs of $F$ are edges is $p^f$, and the probability that no pair of $F$ is an edge is $(1 - p)^f$.
 :::
 

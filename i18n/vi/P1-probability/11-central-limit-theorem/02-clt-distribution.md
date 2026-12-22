@@ -53,13 +53,13 @@ Với định lý giới hạn trung tâm, điều này có nghĩa là $|\mathbb
 Hàm phân phối của $Z_n = \frac{S_n}{\sqrt n}$, trong đó $S_n$ là tổng của $n$ dấu $\pm 1$ độc lập với các xác suất $\frac12$, với $n = 4, 16, 64$, cùng $\Phi$ (nét đứt). Các khoảng cách lớn nhất đến $\Phi$ là $0.1875$, $0.098$ và $0.050$. Mỗi khoảng cách nằm ở bước nhảy tại 0, và bằng một nửa bước nhảy đó, $\frac12 \mathbb{P}(S_n = 0)$.
 :::
 
-## Phép biến đổi affine
+## Phép biến đổi afin
 
 Ta thường biết giới hạn của một dãy và muốn giới hạn của một dãy đã đổi thang. Chẳng hạn, định lý cho $Z_n$ cho phân phối của $\overline{X}_n$ với $n$ lớn, và @sec:clt-general dùng một phép đổi thang với thừa số thay đổi theo $n$. Quy tắc đúng như ta chờ đợi, với một sự kiện về hàm phân phối trong chứng minh.
 
 Một hàm phân phối $F$ có nhiều nhất đếm được bước nhảy. Thật vậy, các bước nhảy là các phần rời nhau của $[0, 1]$, nên với mỗi $k$ có nhiều nhất $k$ bước nhảy có độ lớn lớn hơn $\frac1k$. Do đó các điểm liên tục của $F$ trù mật: mỗi khoảng chứa một điểm như vậy.
 
-::: proposition prop:clt-affine (Phép biến đổi affine giữ hội tụ theo phân phối)
+::: proposition prop:clt-affine (Phép biến đổi afin giữ hội tụ theo phân phối)
 Cho $Z_n \xrightarrow{d} Z$. Cho $a_n \to a$ và $b_n \to b$ là các số thực với $a_n > 0$ và $a > 0$. Khi đó $a_n Z_n + b_n \xrightarrow{d} aZ + b$.
 :::
 

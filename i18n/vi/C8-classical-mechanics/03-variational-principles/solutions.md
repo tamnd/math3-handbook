@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:varp-geodesics
 1. Từ $L = \frac12(r'^2 + r^2\theta'^2)$ ta được $r'' - r\theta'^2 = 0$ và $(r^2\theta')' = 0$, tức là $\theta'' + \frac2r r'\theta' = 0$. Vậy $\Gamma^r_{\theta\theta} = -r$ và $\Gamma^\theta_{r\theta} = \Gamma^\theta_{\theta r} = 1/r$. Các ký hiệu khác bằng $0$.
-2. Với góc $\varphi$ và $z$, mêtric là $d\varphi^2 + dz^2$. Vậy $\varphi'' = z'' = 0$, và $\varphi$ và $z$ là các hàm affine của $t$. Các chuyển động là trạng thái nghỉ, các đường tròn, các đường thẳng đứng và các đường xoắn ốc. Một đường trắc địa từ $(1, 0, 0)$ đến $(1, 0, 1)$ quay một góc $2\pi k$ với một số nguyên $k$. Có vô số đường như vậy, với các độ dài $\sqrt{1 + 4\pi^2k^2}$.
+2. Với góc $\varphi$ và $z$, mêtric là $d\varphi^2 + dz^2$. Vậy $\varphi'' = z'' = 0$, và $\varphi$ và $z$ là các hàm afin của $t$. Các chuyển động là trạng thái nghỉ, các đường tròn, các đường thẳng đứng và các đường xoắn ốc. Một đường trắc địa từ $(1, 0, 0)$ đến $(1, 0, 1)$ quay một góc $2\pi k$ với một số nguyên $k$. Có vô số đường như vậy, với các độ dài $\sqrt{1 + 4\pi^2k^2}$.
 3. Mêtric Jacobi là $2gy(dx^2 + dy^2)$, và thời gian đi xuống là độ dài theo $(dx^2 + dy^2)/(2gy)$. Hai thừa số là nghịch đảo của nhau. Các đường trắc địa của mêtric thứ nhất là các đường bay tự do, tức là các parabol và các đường thẳng đứng. Các đường trắc địa của mêtric thứ hai chứa các đường xicloit.
 :::
 

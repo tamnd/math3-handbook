@@ -1,0 +1,9 @@
+key: natterer2001
+type: book
+authors: [Frank Natterer]
+title: The mathematics of computerized tomography
+publisher: SIAM
+year: 2001
+doi: 10.1137/1.9780898719284
+open: false
+note: "The Radon transform, its inversion, sampling and the algorithms; the main source of C6, Section 8.8."

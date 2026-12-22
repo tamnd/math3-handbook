@@ -44,7 +44,7 @@ A1 hiểu $|\det A|$ là hệ số mà $A$ nhân vào diện tích và thể tí
 $$ J_{\mathbf{f}^{-1}}(\mathbf{b}) \, J_{\mathbf{f}}(\mathbf{a}) = I . $$
 Do đó $J_{\mathbf{f}}(\mathbf{a})$ khả nghịch, và $J_{\mathbf{f}^{-1}}(\mathbf{b}) = J_{\mathbf{f}}(\mathbf{a})^{-1}$ (@def:inverse-matrix). Với một biến đây là quy tắc $(f^{-1})'(b) = 1/f'(a)$. Lập luận này giả thiết rằng $\mathbf{f}^{-1}$ khả vi. Chương 8 chứng minh rằng điều này đúng gần $\mathbf{a}$ khi $\mathbf{f}$ thuộc lớp $C^1$ và $\det J_{\mathbf{f}}(\mathbf{a}) \ne 0$.
 
-::: example ex:chain-affine (Ánh xạ affine)
+::: example ex:chain-affine (Ánh xạ afin)
 Cho $\mathbf{f}(\mathbf{x}) = A\mathbf{x} + \mathbf{c}$ với một ma trận $A$ cỡ $m \times n$. Khi đó $\mathbf{f}(\mathbf{a} + \mathbf{h}) = \mathbf{f}(\mathbf{a}) + A\mathbf{h}$ với phần dư $\mathbf{0}$, nên $J_{\mathbf{f}}(\mathbf{a}) = A$ tại mọi điểm. Với $g \colon \mathbb{R}^m \to \mathbb{R}$, hàm $g(A\mathbf{x} + \mathbf{c})$ có gradient $A^{\mathsf T} \nabla g(A\mathbf{x} + \mathbf{c})$, là chuyển vị của hàng $\nabla g^{\mathsf T} A$. Chẳng hạn, $\nabla \big( \sin(2x + 3y) \big) = \cos(2x + 3y) \, (2, 3)$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Tô màu cạnh và đồ thị đường
 source: content/D3-graph-theory/06-edge-coloring/01-ecol-line-graphs.md
-source_hash: "a01a3858"
+source_hash: "922973b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Cận trên này còn xa sự thật. Một clique của $L(G)$ là một tập 
 
 Chương 1 đã chứng minh định lý Menger cho cạnh (@thm:kcon-menger-edge), và @exr:kcon-line-graph đã yêu cầu một chứng minh thứ hai từ dạng cho đỉnh. Đây là chứng minh đó.
 
-::: proposition prop:ecol-menger-edge (Định lý Menger cho cạnh từ định lý Menger cho đỉnh)
+::: proposition prop:ecol-menger-edge (Định lý Menger cho cạnh từ định lý Menger cho đỉnh) {lean="none: needs the line graph and Menger's theorem, and Menger's theorem is not in Mathlib"}
 Cho $x$ và $y$ là hai đỉnh khác nhau của $G$. Cho $G'$ là $G$ thêm hai đỉnh mới $x'$ và $y'$ và hai cạnh mới $a = x'x$ và $b = yy'$. Khi đó:
 
 1. một tập $F$ gồm các cạnh của $G$ gặp mọi đường đi từ $x$ đến $y$ trong $G$ khi và chỉ khi $F$ tách $a$ khỏi $b$ trong $L(G')$;

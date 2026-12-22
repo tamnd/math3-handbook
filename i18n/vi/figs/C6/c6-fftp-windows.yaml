@@ -1,0 +1,6 @@
+# The labels of figs/C6/c6-fftp-windows.py in Vietnamese.
+# Alt: Bốn khung, mỗi khung cho một cửa sổ: chữ nhật, Hann, Blackman và Kaiser. Mỗi khung có một hình nhỏ của cửa sổ và một đường cong của biến đổi của nó theo đêxiben, với khoảng cách đến đỉnh từ 0 đến 12 ngăn. Búp chính rộng dần từ khung này sang khung khác, và các búp phụ thấp dần. Các đường nét đứt ở các mức -13, -31, -58 và -63 đêxiben.
+"(a)~rectangular": "(a)~chữ nhật"
+"(b)~Hann": "(b)~Hann"
+"(c)~Blackman": "(c)~Blackman"
+'(d)~Kaiser, $\beta = 8.6$': '(d)~Kaiser, $\beta = 8.6$'

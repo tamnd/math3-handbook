@@ -12,7 +12,7 @@ Let $H$ have $k$ vertices. Then $H$ is a subgraph of $K_k$, so $r(H) \le R(k, k)
 
 For sparse graphs the situation is different. Burr and Erdős [@burrerdos1975] conjectured that $r(H) \le c(\Delta) \, n$ for every graph $H$ with $n$ vertices and maximum degree $\Delta$, where $c(\Delta)$ depends only on $\Delta$. Chvátal, Rödl, Szemerédi and Trotter proved it, and some bipartite graphs need $c(\Delta) \ge 2^{c \Delta}$ for a constant $c > 0$ [@foxsudakov2011, Section 6]. For bipartite graphs, dependent random choice gives a bound of the form $2^{c \Delta} n$.
 
-::: theorem thm:drch-ramsey-bipartite (Bipartite graphs with bounded degree)
+::: theorem thm:drch-ramsey-bipartite (Bipartite graphs with bounded degree) {lean="none: rests on dependent random choice for colorings and an embedding; the proof is long"}
 Let $H$ be a bipartite graph with $n$ vertices and maximum degree $\Delta \ge 1$. Then
 $$ r(H) \le \Delta \, 2^{\Delta + 3} \, n \le 2^{2 \Delta + 3} \, n . $$
 :::
@@ -72,7 +72,7 @@ The [[hypercube-graph|hypercube]] $Q_d$ has the $2^d$ binary words of length $d$
 The cubes $Q_3$ and $Q_4$, with the words of even weight in the accent color and the words of odd weight in ink. (a) $Q_3$ has 8 vertices in parts of 4, and 12 edges. (b) $Q_4$ has 16 vertices in parts of 8, and 32 edges.
 :::
 
-::: corollary cor:drch-cube (Ramsey numbers of cubes)
+::: corollary cor:drch-cube (Ramsey numbers of cubes) {lean="none: rests on thm:drch-ramsey-bipartite"}
 For each $d \ge 1$,
 $$ r(Q_d) \le d \, 2^{2d + 3} . $$
 :::

@@ -16,7 +16,7 @@ $$ f(\mathbf{b}) - f(\mathbf{a}) = \nabla f(\mathbf{c}) \cdot (\mathbf{b} - \mat
 :::
 
 ::: proof
-Đặt $\varphi(t) = f(\mathbf{a} + t(\mathbf{b} - \mathbf{a}))$ với $t \in [0, 1]$. Ánh xạ $t \mapsto \mathbf{a} + t(\mathbf{b} - \mathbf{a})$ là ánh xạ affine với vận tốc $\mathbf{b} - \mathbf{a}$, nên theo @eq:chain-along-curve $\varphi$ khả vi với $\varphi'(t) = \nabla f(\mathbf{a} + t(\mathbf{b} - \mathbf{a})) \cdot (\mathbf{b} - \mathbf{a})$. Theo @thm:mean-value có một $\tau \in (0, 1)$ với $\varphi(1) - \varphi(0) = \varphi'(\tau)$. Lấy $\mathbf{c} = \mathbf{a} + \tau(\mathbf{b} - \mathbf{a})$.
+Đặt $\varphi(t) = f(\mathbf{a} + t(\mathbf{b} - \mathbf{a}))$ với $t \in [0, 1]$. Ánh xạ $t \mapsto \mathbf{a} + t(\mathbf{b} - \mathbf{a})$ là ánh xạ afin với vận tốc $\mathbf{b} - \mathbf{a}$, nên theo @eq:chain-along-curve $\varphi$ khả vi với $\varphi'(t) = \nabla f(\mathbf{a} + t(\mathbf{b} - \mathbf{a})) \cdot (\mathbf{b} - \mathbf{a})$. Theo @thm:mean-value có một $\tau \in (0, 1)$ với $\varphi(1) - \varphi(0) = \varphi'(\tau)$. Lấy $\mathbf{c} = \mathbf{a} + \tau(\mathbf{b} - \mathbf{a})$.
 :::
 
 @fig:chain-mvt-segment cho thấy đoạn thẳng trong một tập lồi. Với một ánh xạ $\mathbf{f}$ nhận giá trị trong $\mathbb{R}^m$, ta có thể áp dụng mệnh đề cho từng thành phần, nhưng mỗi thành phần sẽ có điểm $\mathbf{c}_i$ riêng của nó. Nói chung không tồn tại một điểm chung cho mọi thành phần.
@@ -39,7 +39,7 @@ $$ \lVert \mathbf{f}(\mathbf{b}) - \mathbf{f}(\mathbf{a}) \rVert \le M \lVert \m
 ::: proof
 Đặt $\mathbf{v} = \mathbf{f}(\mathbf{b}) - \mathbf{f}(\mathbf{a})$. Nếu $\mathbf{v} = \mathbf{0}$ thì không có gì phải chứng minh. Ngược lại, đặt
 $$ \varphi(t) = \mathbf{v} \cdot \mathbf{f}(\mathbf{a} + t(\mathbf{b} - \mathbf{a})), \qquad 0 \le t \le 1 . $$
-Đây là hợp của đường đi affine, ánh xạ $\mathbf{f}$ và hàm tuyến tính $\mathbf{y} \mapsto \mathbf{v} \cdot \mathbf{y}$. Theo @thm:chain-rule-rn nó khả vi, với $\varphi'(t) = \mathbf{v} \cdot D\mathbf{f}(\mathbf{x}_t)(\mathbf{b} - \mathbf{a})$, trong đó $\mathbf{x}_t = \mathbf{a} + t(\mathbf{b} - \mathbf{a})$. Theo @thm:mean-value có một $\tau \in (0, 1)$ với $\varphi(1) - \varphi(0) = \varphi'(\tau)$. Vế trái là $\mathbf{v} \cdot \mathbf{v} = \lVert \mathbf{v} \rVert^2$. Ở vế phải, bất đẳng thức Cauchy-Schwarz và @eq:rn-operator-inequality cho
+Đây là hợp của đường đi afin, ánh xạ $\mathbf{f}$ và hàm tuyến tính $\mathbf{y} \mapsto \mathbf{v} \cdot \mathbf{y}$. Theo @thm:chain-rule-rn nó khả vi, với $\varphi'(t) = \mathbf{v} \cdot D\mathbf{f}(\mathbf{x}_t)(\mathbf{b} - \mathbf{a})$, trong đó $\mathbf{x}_t = \mathbf{a} + t(\mathbf{b} - \mathbf{a})$. Theo @thm:mean-value có một $\tau \in (0, 1)$ với $\varphi(1) - \varphi(0) = \varphi'(\tau)$. Vế trái là $\mathbf{v} \cdot \mathbf{v} = \lVert \mathbf{v} \rVert^2$. Ở vế phải, bất đẳng thức Cauchy-Schwarz và @eq:rn-operator-inequality cho
 $$ \lVert \mathbf{v} \rVert^2 = \mathbf{v} \cdot D\mathbf{f}(\mathbf{x}_\tau)(\mathbf{b} - \mathbf{a}) \le \lVert \mathbf{v} \rVert \, \lVert D\mathbf{f}(\mathbf{x}_\tau) \rVert \, \lVert \mathbf{b} - \mathbf{a} \rVert \le \lVert \mathbf{v} \rVert \, M \, \lVert \mathbf{b} - \mathbf{a} \rVert . $$
 Chia cho $\lVert \mathbf{v} \rVert > 0$.
 :::

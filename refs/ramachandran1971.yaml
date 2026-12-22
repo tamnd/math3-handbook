@@ -1,0 +1,12 @@
+key: ramachandran1971
+type: article
+authors: [G. N. Ramachandran, A. V. Lakshminarayanan]
+title: "Three-dimensional reconstruction from radiographs and electron micrographs: application of convolutions instead of Fourier transforms"
+journal: Proceedings of the National Academy of Sciences
+volume: 68
+number: 9
+year: 1971
+pages: 2236-2240
+doi: 10.1073/pnas.68.9.2236
+open: false
+note: Filtered back-projection with the kernel of the ramp filter on a band.

@@ -1,0 +1,10 @@
+# The labels of figs/A7/a7-grob-flow.py in Vietnamese.
+'$G$: the $f_i$ that are not $0$': '$G$: các $f_i$ khác $0$'
+'is a pair left?': 'còn cặp nào không?'
+'$G$ is a Gröbner basis': '$G$ là cơ sở Gröbner'
+"$r$ = remainder of $S(g, g')$": "$r$ = phần dư của $S(g, g')$"
+'is $r = 0$?': '$r = 0$?'
+'append $r$ to $G$': 'thêm $r$ vào $G$'
+'no': 'không'
+'yes': 'có'
+'new pairs': 'các cặp mới'

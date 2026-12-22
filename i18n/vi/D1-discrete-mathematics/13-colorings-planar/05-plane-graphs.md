@@ -1,7 +1,7 @@
 ---
 title: Đồ thị phẳng đã vẽ và công thức Euler
 source: content/D1-discrete-mathematics/13-colorings-planar/05-plane-graphs.md
-source_hash: "0a689f9e"
+source_hash: "4630e1e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Mỗi cạnh có hai phía, và mỗi phía nằm trong đúng một mặt, nên
 
 Ta cần một sự kiện từ hình học của mặt phẳng. Một đa giác khép kín là một đường cong khép kín gồm hữu hạn đoạn thẳng và không tự cắt.
 
-::: theorem thm:col-jordan (Định lý đường cong Jordan cho đa giác)
+::: theorem thm:col-jordan (Định lý đường cong Jordan cho đa giác) {lean="none: Mathlib has no Jordan curve theorem, not even for polygons; the elementary proof is long"}
 Một đa giác khép kín chia phần còn lại của mặt phẳng thành đúng hai miền, một miền trong bị chặn và một miền ngoài không bị chặn. Mọi cung gấp khúc từ một điểm bên trong tới một điểm bên ngoài đều gặp đa giác.
 :::
 
@@ -52,7 +52,7 @@ Chứng minh cho đa giác là sơ cấp nhưng dài; xem [@diestel2017, Section
 
 Số đỉnh, số cạnh và số mặt của một khối đa diện lồi thỏa mãn $v - e + f = 2$; một hình lập phương có $8 - 12 + 6 = 2$. Điều tương tự đúng với mọi đồ thị phẳng đã vẽ liên thông. Trong hình ở trên, $7 - 9 + 4 = 2$.
 
-::: theorem thm:euler-formula (Công thức Euler)
+::: theorem thm:euler-formula (Công thức Euler) {lean="none: rests on thm:col-jordan for the faces of a drawing"}
 Cho $G$ là một đồ thị phẳng đã vẽ liên thông có $v$ đỉnh, $e$ cạnh và $f$ mặt. Khi đó
 $$ v - e + f = 2 . $$ {#eq:col-euler}
 :::

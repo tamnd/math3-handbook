@@ -1,0 +1,5 @@
+# The labels of figs/C6/c6-fftp-periodogram.py in Vietnamese.
+# Alt: Ba khung với các tần số từ 0 đến một phần hai. Bên trái, 256 mẫu: một đường lởm chởm nhảy giữa 0 và khoảng 5. Ở giữa, 4096 mẫu: nhiều bước nhảy hơn hẳn, cao bằng hoặc cao hơn. Bên phải, trung bình của 16 chu kỳ đồ: một đường nằm gần đường nét đứt ở mức 1.
+'(a)~$256$ samples': '(a)~$256$ mẫu'
+'(b)~$4096$ samples': '(b)~$4096$ mẫu'
+'(c)~mean of $16$ segments': '(c)~trung bình của $16$ đoạn'

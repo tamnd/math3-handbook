@@ -15,7 +15,7 @@ The disjoint union of $K_4$ and $C_5$ has $\chi = \omega = 4$, but it is not per
 
 Bipartite graphs are perfect, since an induced subgraph $H$ is bipartite, with $\chi(H) = \omega(H) \le 2$. Their complements are perfect too.
 
-::: corollary cor:vcol-bipartite-complement (Complements of bipartite graphs)
+::: corollary cor:vcol-bipartite-complement (Complements of bipartite graphs) {lean="none: Mathlib has no perfect graphs; the proof needs Kőnig's theorem on edge covers"}
 If $H$ is bipartite, then $\overline{H}$ is perfect.
 :::
 
@@ -42,7 +42,7 @@ So in a perfect elimination order, the later neighbours of each vertex form a cl
 
 Let $a$ and $b$ be nonadjacent vertices of a connected graph. A set $S$ of vertices, without $a$ and $b$, is an [$a$-$b$ separator]{.idx} if $a$ and $b$ lie in different components of $G - S$. It is a minimal $a$-$b$ separator if no proper subset of $S$ is one.
 
-::: lemma lem:vcol-separator-clique (Minimal separators are cliques)
+::: lemma lem:vcol-separator-clique (Minimal separators are cliques) {lean="none: Mathlib has no chordal graphs and no minimal separators; the proof is long"}
 In a chordal graph, every minimal $a$-$b$ separator is a clique.
 :::
 
@@ -52,7 +52,7 @@ Let $S$ be a minimal $a$-$b$ separator of a chordal graph $G$. Let $A$ and $B$ b
 Suppose that $x, y \in S$ are not adjacent. Let $P$ be a shortest path from $x$ to $y$ with all inner vertices in $A$, and let $Q$ be such a path with its inner vertices in $B$. Each has at least two edges. Together they form a cycle of length at least 4. It has no chord: $P$ and $Q$ are shortest, no edge joins $A$ to $B$, and $xy$ is not an edge. This contradicts the choice of $G$.
 :::
 
-::: lemma lem:vcol-dirac-simplicial (Dirac's lemma)
+::: lemma lem:vcol-dirac-simplicial (Dirac's lemma) {lean="none: Mathlib has no chordal graphs and no simplicial vertices; the proof is long"}
 Every chordal graph has a simplicial vertex. If it is not complete, it has two nonadjacent simplicial vertices.
 :::
 
@@ -64,7 +64,7 @@ The chordal graph $G_A = G[A \cup S]$ has fewer vertices than $G$. If it is comp
 
 G. A. Dirac proved the lemma in 1961 [@dirac1961].
 
-::: theorem thm:vcol-chordal-peo (Chordal graphs and elimination orders)
+::: theorem thm:vcol-chordal-peo (Chordal graphs and elimination orders) {lean="none: Mathlib has no chordal graphs and no perfect elimination orders; the proof is long"}
 A graph is chordal if and only if it has a perfect elimination order.
 :::
 
@@ -74,7 +74,7 @@ Let $G$ be chordal. By @lem:vcol-dirac-simplicial, $G$ has a simplicial vertex $
 Conversely, let $v_1, \dots, v_n$ be a perfect elimination order, and let $C$ be a cycle of length at least 4. Let $v_i$ be the vertex of $C$ that comes first in the order. Its two neighbours on $C$ come later, so they are adjacent. They are not consecutive on $C$, since $C$ has length at least 4. So their edge is a chord of $C$.
 :::
 
-::: theorem thm:vcol-chordal-perfect (Chordal graphs are perfect)
+::: theorem thm:vcol-chordal-perfect (Chordal graphs are perfect) {lean="none: Mathlib has no perfect graphs and no greedy coloring in a given order"}
 Let $v_1, \dots, v_n$ be a perfect elimination order of $G$. Greedy coloring in the order $v_n, v_{n-1}, \dots, v_1$ uses $\omega(G)$ colors. In particular, every chordal graph is perfect.
 :::
 
@@ -120,7 +120,7 @@ for i := n; i > 0; i-- {
 return order
 ```
 
-::: theorem thm:vcol-lexbfs (Rose, Tarjan and Lueker)
+::: theorem thm:vcol-lexbfs (Rose, Tarjan and Lueker) {lean="none: a statement about the output of the LexBFS algorithm, and Mathlib has no model of it"}
 A graph $G$ is chordal if and only if the reverse of the order from @alg:vcol-lexbfs is a perfect elimination order.
 :::
 
@@ -134,13 +134,13 @@ A chordal graph with eight vertices. (a) The numbers give a perfect elimination 
 
 We state two theorems without proof. C. Berge conjectured both in 1961 [@berge1961].
 
-::: theorem thm:vcol-perfect-graph (The perfect graph theorem)
+::: theorem thm:vcol-perfect-graph (The perfect graph theorem) {lean="none: the perfect graph theorem is not in Mathlib; the proof is long"}
 A graph is perfect if and only if its complement is perfect.
 :::
 
 L. Lovász proved this in 1972 [@lovasz1972b]. An induced odd cycle $C_{2r+1}$ with $r \ge 2$ is called an [odd hole]{.idx}, and the complement of one is an [odd antihole]{.idx}. A perfect graph contains neither, by the remark after @def:vcol-perfect and by the perfect graph theorem.
 
-::: theorem thm:vcol-strong-perfect (The strong perfect graph theorem)
+::: theorem thm:vcol-strong-perfect (The strong perfect graph theorem) {lean="none: the strong perfect graph theorem is not in Mathlib; its proof has about 150 pages"}
 A graph is perfect if and only if it contains no odd hole and no odd antihole.
 :::
 

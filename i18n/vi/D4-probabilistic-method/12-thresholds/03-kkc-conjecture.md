@@ -1,7 +1,7 @@
 ---
 title: "Giả thuyết và dạng phân số của nó"
 source: content/D4-probabilistic-method/12-thresholds/03-kkc-conjecture.md
-source_hash: "58339955"
+source_hash: "a39f7b35"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Chi phí của nó tại $p$ là $\sum_{T \subseteq X} g(T) \, p^{|T|}$. Họ t�
 
 Chi phí của một phủ yếu cố định không giảm theo $p$. Vậy nếu $\mathcal{F}$ là $p$-nhỏ yếu thì nó là $p'$-nhỏ yếu với mỗi $p' \le p$. Hàm chỉ thị của một phủ $\mathcal{G}$, tức là hàm bằng $1$ trên $\mathcal{G}$ và bằng $0$ ở chỗ khác, là một phủ yếu có cùng chi phí. Vậy mỗi họ tăng $p$-nhỏ đều là $p$-nhỏ yếu.
 
-::: proposition prop:kkc-fractional (Ngưỡng phân số nằm ở giữa)
+::: proposition prop:kkc-fractional (Ngưỡng phân số nằm ở giữa) {lean="none: `q_f ≤ p_c` needs a duality argument; the proof is long"}
 Với mỗi họ tăng không tầm thường $\mathcal{F}$, ta có $q(\mathcal{F}) \le q_f(\mathcal{F}) \le p_c(\mathcal{F})$.
 :::
 
@@ -56,7 +56,7 @@ Họ $\mathcal{H}$ là $\tau$-trải khi độ đo đều trên $\mathcal{H}$ l�
 
 Với $T = \emptyset$, điều kiện trở thành $1 \le 1$. Với một điểm $x$, nó nói rằng một phần tử ngẫu nhiên chứa $x$ với xác suất nhiều nhất là $\tau$. Với $T$ lớn hơn, cận giảm theo $|T|$, như với một tập có các điểm được chọn độc lập với xác suất $\tau$.
 
-::: proposition prop:kkc-spread-bound (Một độ đo trải chặn các ngưỡng)
+::: proposition prop:kkc-spread-bound (Một độ đo trải chặn các ngưỡng) {lean="none: a double count with the spread measure; the proof is long"}
 Cho $\mathcal{F}$ là một họ tăng không tầm thường mà họ các phần tử tối tiểu $\mathcal{H}$ của nó mang một độ đo $\tau$-trải. Khi đó mọi phủ yếu của $\mathcal{F}$ có chi phí ít nhất là $1$ tại mỗi $p \ge \tau$. Nói riêng, $q_f(\mathcal{F}) \le \tau$ và $q(\mathcal{F}) < \tau$.
 :::
 

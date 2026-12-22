@@ -9882,10 +9882,10 @@
 - id: dirichlet-eigenvalue
   term:
     en: Dirichlet eigenvalue
-    vi: giá trị riêng Dirichlet
+    vi: trị riêng Dirichlet
   forms:
     en: [Dirichlet eigenvalues]
-    vi: [các giá trị riêng Dirichlet]
+    vi: [các trị riêng Dirichlet]
   home: N9/07-separation-eigenfunctions/05-psv-general
   prerequisites: [energy-space, poincare-inequality-zero, compact-operator, complete-orthonormal-system]
   mathlib: none
@@ -9908,4 +9908,177 @@
     vi: [định luật Weyl]
   home: N9/07-separation-eigenfunctions/08-psv-weyl
   prerequisites: [domain-monotonicity, dirichlet-eigenvalue]
+  mathlib: none
+- id: forward-fundamental-solution
+  term:
+    en: forward fundamental solution
+    vi: nghiệm cơ bản tiến
+  forms:
+    en: [forward fundamental solutions]
+    vi: [các nghiệm cơ bản tiến]
+  home: N9/11-fourier-fundamental/02-pfs-heat
+  prerequisites: [pde-fundamental-solution]
+  mathlib: none
+- id: helmholtz-equation
+  term:
+    en: Helmholtz equation
+    vi: phương trình Helmholtz
+  forms:
+    en: [Helmholtz equations]
+    vi: [các phương trình Helmholtz]
+  home: N9/11-fourier-fundamental/04-pfs-helmholtz
+  prerequisites: [wave-equation]
+  mathlib: none
+- id: sommerfeld-radiation-condition
+  term:
+    en: "Sommerfeld's radiation condition"
+    vi: điều kiện bức xạ Sommerfeld
+  forms:
+    en: ["Sommerfeld's condition", radiation condition]
+    vi: [điều kiện Sommerfeld, điều kiện bức xạ]
+  home: N9/11-fourier-fundamental/04-pfs-helmholtz
+  prerequisites: [helmholtz-equation]
+  mathlib: none
+- id: malgrange-ehrenpreis-theorem
+  term:
+    en: Malgrange-Ehrenpreis theorem
+    vi: định lý Malgrange-Ehrenpreis
+  forms:
+    en: [theorem of Malgrange and Ehrenpreis]
+    vi: [định lý của Malgrange và Ehrenpreis]
+  home: N9/11-fourier-fundamental/05-pfs-malgrange
+  prerequisites: [pde-fundamental-solution]
+  mathlib: none
+- id: hypoelliptic-operator
+  term:
+    en: hypoelliptic operator
+    vi: toán tử hypoelliptic
+  forms:
+    en: [hypoelliptic, hypoelliptic operators]
+    vi: [hypoelliptic]
+  home: N9/11-fourier-fundamental/06-pfs-regularity
+  prerequisites: [pde-fundamental-solution]
+  mathlib: none
+- id: dispersion-relation
+  term:
+    en: dispersion relation
+    vi: hệ thức tán sắc
+  forms:
+    en: [dispersion relations]
+    vi: [các hệ thức tán sắc]
+  home: N9/11-fourier-fundamental/07-pfs-dispersion
+  prerequisites: []
+  mathlib: none
+- id: klein-gordon-equation
+  term:
+    en: Klein-Gordon equation
+    vi: phương trình Klein-Gordon
+  forms:
+    en: [Klein-Gordon]
+    vi: [Klein-Gordon]
+  home: N9/11-fourier-fundamental/07-pfs-dispersion
+  prerequisites: [wave-equation, dispersion-relation]
+  mathlib: none
+# N9 Partial Differential Equations, Chapter 10: Conservation laws, shocks and entropy solutions.
+- id: scalar-conservation-law
+  term:
+    en: scalar conservation law
+    vi: luật bảo toàn vô hướng
+  forms:
+    en: [scalar conservation laws]
+    vi: [các luật bảo toàn vô hướng]
+  home: N9/10-conservation-laws/01-pcs-opening
+  prerequisites: [partial-derivative, method-of-characteristics]
+  mathlib: none
+- id: burgers-equation
+  term:
+    en: "Burgers' equation"
+    vi: phương trình Burgers
+  home: N9/10-conservation-laws/01-pcs-opening
+  prerequisites: [scalar-conservation-law]
+  mathlib: none
+- id: integral-solution
+  term:
+    en: integral solution
+    vi: nghiệm tích phân
+  forms:
+    en: [integral solutions]
+    vi: [các nghiệm tích phân]
+  home: N9/10-conservation-laws/02-pcs-integral
+  prerequisites: [scalar-conservation-law]
+  mathlib: none
+- id: rankine-hugoniot-condition
+  term:
+    en: Rankine-Hugoniot condition
+    vi: điều kiện Rankine-Hugoniot
+  home: N9/10-conservation-laws/02-pcs-integral
+  prerequisites: [integral-solution]
+  mathlib: none
+- id: rarefaction-wave
+  term:
+    en: rarefaction wave
+    vi: sóng loãng
+  forms:
+    en: [rarefaction waves]
+    vi: [các sóng loãng]
+  home: N9/10-conservation-laws/03-pcs-nonunique
+  prerequisites: [integral-solution, convex-function]
+  mathlib: none
+- id: entropy-condition
+  term:
+    en: entropy condition
+    vi: điều kiện entropy
+  home: N9/10-conservation-laws/03-pcs-nonunique
+  prerequisites: [rankine-hugoniot-condition]
+  mathlib: none
+- id: shock-wave
+  term:
+    en: shock
+    vi: sóng xung kích
+  forms:
+    en: [shocks, shock wave, shock waves]
+    vi: [các sóng xung kích]
+  home: N9/10-conservation-laws/03-pcs-nonunique
+  prerequisites: [rankine-hugoniot-condition, entropy-condition]
+  mathlib: none
+- id: entropy-solution
+  term:
+    en: entropy solution
+    vi: nghiệm entropy
+  forms:
+    en: [entropy solutions]
+    vi: [các nghiệm entropy]
+  home: N9/10-conservation-laws/04-pcs-entropy
+  prerequisites: [integral-solution, entropy-condition]
+  mathlib: none
+- id: lax-oleinik-formula
+  term:
+    en: Lax-Oleinik formula
+    vi: công thức Lax-Oleinik
+  home: N9/10-conservation-laws/06-pcs-lax-oleinik
+  prerequisites: [entropy-solution, hopf-lax-formula]
+  mathlib: none
+- id: riemann-problem
+  term:
+    en: Riemann problem
+    vi: bài toán Riemann
+  forms:
+    en: [Riemann problems]
+    vi: [các bài toán Riemann]
+  home: N9/10-conservation-laws/07-pcs-riemann
+  prerequisites: [entropy-solution, rarefaction-wave, shock-wave]
+  mathlib: none
+- id: cole-hopf-transformation
+  term:
+    en: Cole-Hopf transformation
+    vi: phép biến đổi Cole-Hopf
+  home: N9/10-conservation-laws/08-pcs-burgers
+  prerequisites: [burgers-equation, heat-equation]
+  mathlib: none
+- id: godunov-scheme
+  term:
+    en: Godunov scheme
+    vi: lược đồ Godunov
+  home: N9/10-conservation-laws/09-pcs-godunov
+  prerequisites: [riemann-problem, upwind-scheme]
   mathlib: none

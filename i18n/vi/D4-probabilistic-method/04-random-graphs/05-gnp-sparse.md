@@ -1,7 +1,7 @@
 ---
 title: Đồ thị ngẫu nhiên thưa
 source: content/D4-probabilistic-method/04-random-graphs/05-gnp-sparse.md
-source_hash: "b1f1468c"
+source_hash: "0cb31d1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ và nhân nó với $k/n$ ta được các chấm của @fig:gnp-sparse.
 Một mẫu của $G(1000, 0.5/1000)$ (hạt giống 2026). (a) Tám thành phần lớn nhất, tất cả đều là cây. (b) Tỉ lệ các đỉnh nằm trong các thành phần có $k$ đỉnh (cột) so với giới hạn $k^{k - 1} c^{k - 1} e^{-ck} / k!$ (chấm).
 :::
 
-::: theorem thm:gnp-subcritical (Pha dưới tới hạn)
+::: theorem thm:gnp-subcritical (Pha dưới tới hạn) {lean="none: exploration of components and branching estimates; the proof is long"}
 Cho $0 < c < 1$, đặt $p = c/n$ và $\alpha = c - 1 - \ln c$. Khi đó $\alpha > 0$, và với mọi hằng số $K > 1/\alpha$, whp
 
 1. mọi thành phần của $G(n, p)$ có nhiều nhất một chu trình, và
@@ -29,7 +29,7 @@ Chứng minh trước hết loại bỏ các thành phần có hai chu trình, r
 
 Một đồ thị theta là hai đỉnh được nối bởi ba đường đi rời trong. Một hình số tám là hai chu trình có một đỉnh chung. Một quả tạ là hai chu trình rời nhau cùng một đường đi nối chúng.
 
-::: lemma lem:gnp-two-cycles (Hai chu trình trong một thành phần)
+::: lemma lem:gnp-two-cycles (Hai chu trình trong một thành phần) {lean="none: a structural lemma on connected graphs with long case analysis"}
 Cho $F$ là một đồ thị liên thông với $e_F \ge v_F + 1$. Khi đó $F$ chứa một đồ thị theta, một hình số tám hoặc một quả tạ. Mỗi hình như vậy có $k$ đỉnh thì có $k + 1$ cạnh, và các đỉnh của nó có thể liệt kê thành $v_1, \dots, v_k$ sao cho $v_1 v_2, \dots, v_{k - 1} v_k$ là các cạnh và hai cạnh còn lại là $v_1 v_a$ và $v_k v_b$ với $a, b$ nào đó.
 :::
 
@@ -63,7 +63,7 @@ Hằng số $1/\alpha$ là đúng: whp thành phần lớn nhất có $(1 + o(1)
 
 ## Chu trình ngắn
 
-::: proposition prop:gnp-cycles-poisson (Các chu trình ngắn có phân phối Poisson)
+::: proposition prop:gnp-cycles-poisson (Các chu trình ngắn có phân phối Poisson) {lean="none: rests on the method of moments"}
 Cho $c > 0$, $p = c/n$, và gọi $Y_k$ là số chu trình độ dài $k$ trong $G(n, p)$, với một $k \ge 3$ cố định. Khi đó $Y_k$ hội tụ theo phân phối tới phân phối Poisson với trung bình $\lambda_k = c^k / (2k)$. Đặc biệt $\mathbb{P}(G(n, c/n) \text{ không có tam giác}) \to e^{-c^3/6}$.
 :::
 

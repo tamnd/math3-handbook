@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chương 4 đã viết bài toán đối ngẫu của một bài toán quy hoạch tuyến tính (@eq:ldual-lp-dual) và chứng minh đối ngẫu yếu cho nó. Đối ngẫu mạnh đến từ điều kiện Slater, hoặc từ nhận xét rằng các ràng buộc affine chỉ cần một điểm chấp nhận được. Mục này chứng minh đối ngẫu mạnh cho bài toán quy hoạch tuyến tính một cách trực tiếp, hai lần: một lần từ bổ đề Farkas và một lần từ bảng đơn hình cuối cùng của phương pháp đơn hình. Chứng minh thứ hai tính ra nghiệm đối ngẫu.
+Chương 4 đã viết bài toán đối ngẫu của một bài toán quy hoạch tuyến tính (@eq:ldual-lp-dual) và chứng minh đối ngẫu yếu cho nó. Đối ngẫu mạnh đến từ điều kiện Slater, hoặc từ nhận xét rằng các ràng buộc afin chỉ cần một điểm chấp nhận được. Mục này chứng minh đối ngẫu mạnh cho bài toán quy hoạch tuyến tính một cách trực tiếp, hai lần: một lần từ bổ đề Farkas và một lần từ bảng đơn hình cuối cùng của phương pháp đơn hình. Chứng minh thứ hai tính ra nghiệm đối ngẫu.
 
 ## Bài toán đối ngẫu
 

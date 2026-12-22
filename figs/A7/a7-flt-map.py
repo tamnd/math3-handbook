@@ -35,9 +35,9 @@ ALT = ("Eight rounded boxes. Upper row, with the heading finitely presented modu
 
 COL = "accent"
 H = 0.44
-BOX = {"proj": (2.7, 2.75, 1.5, "projective"), "free": (5.0, 2.75, 1.6, "locally free"), "flat": (7.1, 2.75, 1.0, "flat"),
-       "ff": (1.1, 1.2, 1.9, "faithfully flat"), "fl": (3.5, 1.2, 1.0, "flat"), "gd": (5.6, 1.2, 1.6, "going down"),
-       "dim": (8.5, 1.2, 2.3, "dimension formula"), "loc": (1.1, 0.0, 1.9, "flat local map")}
+BOX = {"proj": (2.7, 2.75, 1.5, "projective"), "free": (5.0, 2.75, 2.1, "locally free"), "flat": (7.1, 2.75, 1.0, "flat"),
+       "ff": (1.25, 1.2, 2.25, "faithfully flat"), "fl": (3.5, 1.2, 1.0, "flat"), "gd": (5.6, 1.2, 1.6, "going down"),
+       "dim": (8.5, 1.2, 2.3, "dimension formula"), "loc": (1.25, 0.0, 2.25, "flat local map")}
 
 
 @figure("a7-flt-map", size=(WIDE, 2.3), alt=ALT)

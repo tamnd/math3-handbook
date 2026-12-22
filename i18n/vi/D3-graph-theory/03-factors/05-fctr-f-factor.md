@@ -1,7 +1,7 @@
 ---
 title: Định lý f-nhân tử của Tutte
 source: content/D3-graph-theory/03-factors/05-fctr-f-factor.md
-source_hash: "ef728db4"
+source_hash: "d752bf53"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Một $k$-nhân tử là một $f$-nhân tử với $f(v) = k$ với mọi $v$. 
 Trái: một đỉnh $v$ có bốn cạnh và $f(v) = 2$. Phải: cấu kiện của nó, với bốn đỉnh ngoài $o_1, \dots, o_4$ và $4 - 2 = 2$ đỉnh trong rỗng. Các đỉnh trong lấy $o_1$ và $o_3$ trong cặp ghép. Các đỉnh $o_2$ và $o_4$ phải được ghép dọc theo cạnh của chúng, nên $v$ giữ lại hai cạnh $e_2$ và $e_4$.
 :::
 
-::: theorem thm:fctr-gadget (Cấu kiện của Tutte)
+::: theorem thm:fctr-gadget (Cấu kiện của Tutte) {lean="none: Mathlib has no f-factors; the gadget graph and its matchings are a long proof"}
 Giả sử $f(v) \le \deg_G(v)$ với mọi đỉnh $v$. Khi đó $G$ có một $f$-nhân tử khi và chỉ khi $G_f$ có một cặp ghép hoàn hảo.
 :::
 
@@ -91,7 +91,7 @@ Sau đó `blossom.Max` tìm cặp ghép cho cấu kiện, và các cạnh có ha
 
 Định lý Tutte áp dụng cho $G_f$ cho một điều kiện trên chính $G$. Với một tập đỉnh $X$, viết $f(X) = \sum_{v \in X} f(v)$. Với hai tập rời nhau $S$ và $T$, gọi một thành phần $C$ của $G - S - T$ là *lẻ* khi $f(C)$ cộng với số cạnh giữa $C$ và $T$ là lẻ, và cho $q(S, T)$ là số thành phần lẻ.
 
-::: theorem thm:fctr-f-factor (Định lý $f$-nhân tử của Tutte)
+::: theorem thm:fctr-f-factor (Định lý $f$-nhân tử của Tutte) {lean="none: Tutte's f-factor theorem is not in Mathlib; the proof is long"}
 Một đồ thị $G$ có một $f$-nhân tử khi và chỉ khi
 $$ f(S) - f(T) + \sum_{v \in T} \deg_{G - S}(v) - q(S, T) \ge 0 $$
 với mọi cặp tập đỉnh rời nhau $S$ và $T$.
@@ -103,7 +103,7 @@ Với $f(v) = 1$ với mọi $v$ và $T = \emptyset$, điều kiện nói rằng
 
 Một đồ thị đơn có các bậc $d_1, \dots, d_n$ là một $f$-nhân tử của $K_n$ với $f(v_i) = d_i$. Với $K_n$, điều kiện của @thm:fctr-f-factor có một dạng đơn giản. Erdős và Gallai tìm ra nó trước tiên, bằng cách khác.
 
-::: theorem thm:fctr-erdos-gallai (Erdős và Gallai)
+::: theorem thm:fctr-erdos-gallai (Erdős và Gallai) {lean="none: the Erdős-Gallai theorem is not in Mathlib; the proof is long"}
 Cho $d_1 \ge d_2 \ge \dots \ge d_n \ge 0$ là các số nguyên. Chúng là các bậc của một đồ thị đơn khi và chỉ khi $d_1 + \dots + d_n$ chẵn và với mỗi $k = 1, \dots, n$
 $$ \sum_{i \le k} d_i \le k(k - 1) + \sum_{i > k} \min(d_i, k) . $$
 :::

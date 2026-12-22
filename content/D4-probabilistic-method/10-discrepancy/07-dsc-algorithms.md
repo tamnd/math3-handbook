@@ -8,7 +8,7 @@ The proof of @thm:dsc-spencer looks at all $2^n$ colorings, as @alg:dsc-partial-
 
 Bansal gave a randomized algorithm that runs in polynomial time and finds a coloring with discrepancy $O(\sqrt{n})$ for $n$ sets on $n$ points [@bansal2010]. His algorithm moves a vector in $[-1, 1]^n$ in small random steps. It chooses the law of each step by solving a semidefinite program, and the partial coloring lemma shows that the program has a solution. Lovett and Meka found a simpler walk, which needs no semidefinite program and no theorem on the existence of colorings [@lovettmeka2015]. Their main step is a partial coloring with real entries.
 
-::: proposition prop:dsc-lovett-meka (Lovett and Meka)
+::: proposition prop:dsc-lovett-meka (Lovett and Meka) {lean="none: a randomized algorithm with Gaussian walks; algorithms are not modeled"}
 Let $v_1, \dots, v_m$ be vectors in $\mathbb{R}^n$, let $x_0 \in [-1, 1]^n$, and let $c_1, \dots, c_m \ge 0$ be numbers with
 $$ \sum_{i=1}^{m} \exp(-c_i^2/16) \le \frac{n}{16} . $$
 Let $\delta > 0$. A randomized algorithm finds, with probability at least $1/10$, a point $x \in [-1, 1]^n$ with $\lvert (x - x_0) \cdot v_i \rvert \le c_i \lVert v_i \rVert$ for each $i$ and $\lvert x_j \rvert \ge 1 - \delta$ for at least $n/2$ indices $j$. Its running time is polynomial in $m$, $n$ and $1/\delta$.
