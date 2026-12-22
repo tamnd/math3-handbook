@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý đối hợp
 source: content/D2-combinatorics/01-involutions/05-invol-garsia-milne.md
-source_hash: "a8c6eb9e"
+source_hash: "bac392d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Giả sử hai tập có dấu $A$ và $B$ có cùng tổng có dấu, và mỗi
 
 ## Nguyên lý
 
-::: theorem thm:invol-garsia-milne (Nguyên lý đối hợp)
+::: theorem thm:invol-garsia-milne (Nguyên lý đối hợp) {lean="none: the iteration of four maps and its termination is a long proof"}
 Cho $A$ và $B$ là các tập có dấu hữu hạn, và cho $f: A \to B$ là một song ánh với $\operatorname{sgn} f(a) = \operatorname{sgn} a$ với mọi $a$. Cho $\alpha$ và $\beta$ là các phép đối hợp đổi dấu của $A$ và của $B$ có các điểm bất động đều dương. Với $a \in \operatorname{Fix} \alpha$, áp dụng $f$, rồi lần lượt các ánh xạ $\beta$, $f^{-1}$, $\alpha$, $f$, cho đến lần đầu tiên một phần tử của $\operatorname{Fix} \beta$ xuất hiện sau một bước $f$. Quá trình này dừng, và ánh xạ $\Phi$ gửi $a$ tới phần tử đó là một song ánh $\operatorname{Fix} \alpha \to \operatorname{Fix} \beta$.
 :::
 
