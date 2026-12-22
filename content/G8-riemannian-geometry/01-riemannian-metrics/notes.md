@@ -18,4 +18,4 @@ Chapter 2 constructs the Levi-Civita connection of each metric of this chapter, 
 
 Lee treats the model spaces, submersions and invariant metrics in [@lee2018, Chapters 2 and 3]. Petersen starts from many examples, with warped products and submersions, in [@petersen2016, Chapter 1]. Do Carmo has a short treatment with the bi-invariant metric on a compact group [@docarmo1992, Chapter 1], and Gallot, Hulin and Lafontaine many examples with solved exercises [@gallot2004, Chapter 2].
 
-MATHLIBPAR
+Mathlib has smooth metrics on vector bundles as `Bundle.ContMDiffRiemannianMetric`, and the distance as `Manifold.riemannianEDist`, with the class `IsRiemannianManifold` [@mathlib2026]. The process of @prop:rmet-frames is `InnerProductSpace.gramSchmidt`, in one inner product space. For the half-plane, `UpperHalfPlane.dist_eq` gives the distance $2\operatorname{arsinh} \frac{|z - w|}{2\sqrt{\operatorname{Im} z \, \operatorname{Im} w}}$, which agrees with @eq:rmet-half-space-distance. The invariant integral of @prop:rmet-biinvariant is a case of `MeasureTheory.Measure.haar`. We found no Riemannian submersions in Mathlib.
