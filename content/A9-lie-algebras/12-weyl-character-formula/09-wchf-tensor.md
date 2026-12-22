@@ -10,7 +10,7 @@ Let $V$ be a module of finite dimension, and let $n_\tau$ be the number of the s
 $$ A_\rho \cdot \operatorname{ch} V = \sum_{\tau \in \Lambda^+} n_\tau A_{\tau + \rho} . $$ {#eq:wchf-decompose}
 Each $A_{\tau + \rho}$ contains exactly one strictly dominant weight, $\tau + \rho$. So $n_\tau$ is the coefficient of $e^{\tau + \rho}$ in $A_\rho \cdot \operatorname{ch} V$. For a tensor product we can say more.
 
-::: lemma lem:wchf-tensor (A character times an alternating sum)
+::: lemma lem:wchf-tensor (A character times an alternating sum) {lean="none: needs the Weyl character formula and alternating sums, which Mathlib does not have"}
 Let $V$ be a module of finite dimension and $\mu \in \Lambda^+$. Then
 $$ \operatorname{ch} V \cdot A_{\mu + \rho} = \sum_{\nu} (\dim V_\nu)\, A_{\mu + \rho + \nu} , $$
 where the sum is over the weights $\nu$ of $V$.
@@ -33,7 +33,7 @@ For $\mathfrak{sl}_2$ let $m \geq n \geq 0$. The weights of $V(n)$ are $\nu = n,
 
 ## Small products for $\mathfrak{sl}_3$
 
-::: proposition prop:wchf-tensor-sl3 (Two tensor products)
+::: proposition prop:wchf-tensor-sl3 (Two tensor products) {lean="none: a computation of characters of modules of sl3; needs the Weyl character formula, which Mathlib does not have"}
 For $\mathfrak{sl}_3$,
 $$ \mathbb{C}^3 \otimes \mathbb{C}^3 \cong L(2, 0) \oplus L(0, 1), \qquad \mathbb{C}^3 \otimes (\mathbb{C}^3)^* \cong L(1, 1) \oplus L(0, 0) . $$
 The dimensions are $9 = 6 + 3$ and $9 = 8 + 1$.

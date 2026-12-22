@@ -1,7 +1,7 @@
 ---
 title: "Đại số Lie tự do"
 source: content/A9-lie-algebras/10-enveloping-pbw/06-pbw-free.md
-source_hash: "e36129c5"
+source_hash: "980caeb5"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Vậy $\mathcal{L}_4$ sinh bởi $[x, [x, w]]$, $[y, [x, w]]$ và $[y, [y, w]]$:
 
 Cho $X$ có $n$ phần tử, và cho $\ell_m = \dim \mathcal{L}_m(X)$. Việc đếm các đơn thức có thứ tự cho mọi $\ell_m$. Hàm Möbius $\mu(d)$ là $(-1)^s$ khi $d$ là tích của $s$ số nguyên tố khác nhau, nên $\mu(1) = 1$, và là $0$ khi bình phương của một số nguyên tố chia hết $d$.
 
-::: proposition prop:pbw-witt (Công thức Witt)
+::: proposition prop:pbw-witt (Công thức Witt) {lean="none: needs the PBW theorem for free Lie algebras and Möbius inversion; Mathlib does not state Witt's formula"}
 Cho $X$ có $n \ge 1$ phần tử, trên một trường $k$ bất kỳ. Trong các chuỗi lũy thừa với hệ số nguyên
 $$ \prod_{d \ge 1} \frac{1}{(1 - t^d)^{\ell_d}} = \frac{1}{1 - nt} . $$ {#eq:pbw-witt-product}
 Với mỗi $m \ge 1$

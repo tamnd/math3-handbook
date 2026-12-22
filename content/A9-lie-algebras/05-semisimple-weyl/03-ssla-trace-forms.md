@@ -8,7 +8,7 @@ Chapter 4 used the trace form of the adjoint module. Other modules give trace fo
 
 An $L$-module $V$ is called faithful when only $x = 0$ acts as $0$ on $V$. So $x \mapsto x_V$ is an isomorphism from $L$ to a subalgebra of $\mathfrak{gl}(V)$. Recall $\beta_V(x, y) = \operatorname{tr}(x_Vy_V)$ (@def:kill-trace-form).
 
-::: proposition prop:ssla-trace-nondegenerate (Trace forms of faithful modules)
+::: proposition prop:ssla-trace-nondegenerate (Trace forms of faithful modules) {lean="none: needs Cartan's criterion, which Mathlib has only in an auxiliary form"}
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$, and let $V$ be a faithful $L$-module of finite dimension. Then the trace form $\beta_V$ is nondegenerate.
 :::
 
@@ -60,7 +60,7 @@ So the dual vectors of $H_1$ and $H_2$ are $\tfrac13(2H_1 + H_2) = \tfrac13\oper
 
 For an invariant form, the matrices of $\operatorname{ad} x$ in the two bases are closely related.
 
-::: lemma lem:ssla-dual-action (The adjoint map in dual bases)
+::: lemma lem:ssla-dual-action (The adjoint map in dual bases) {lean="none: a computation in dual bases for the Casimir element, which Mathlib does not have"}
 Let $L$ be a Lie algebra over a field $k$ with a nondegenerate symmetric invariant bilinear form $\beta$. Let $x_1, \dots, x_d$ be a basis with the dual basis $y_1, \dots, y_d$. Let $x \in L$ and $[x, x_i] = \sum_j a_{ij}x_j$. Then $[x, y_i] = -\sum_j a_{ji}y_j$.
 :::
 
