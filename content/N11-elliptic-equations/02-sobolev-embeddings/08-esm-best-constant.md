@@ -45,7 +45,7 @@ Since $\int \rho_\varepsilon = 1$, Tonelli's theorem gives $\lVert \nabla u_\var
 
 The best constant belongs to the ball. There $|E| = \omega_n r^n$ and $S(\partial E) = n \omega_n r^{n-1}$, so the quotient of the two sides is
 $$ \frac{|E|^{(n-1)/n}}{S(\partial E)} = \frac{1}{n \, \omega_n^{1/n}} . $$ {#eq:esm-ball-quotient}
-In the plane this is $\frac{1}{2\sqrt\pi} = 0.282$, and @eq:esm-isoperimetric has $\frac{1}{2\sqrt2} = 0.354$. For plane curves @thm:fwrk-isoperimetric proves the best constant with Fourier series. In all dimensions the number in @eq:esm-ball-quotient is the best constant for sets, and also for functions in the inequality of @thm:esm-sobolev with $p = 1$. For functions no $u \in W^{1,1}(\mathbb{R}^n)$ gives equality: the best function would be $1$ on a ball and $0$ outside, and this jump is not in $W^{1,1}$.
+In the plane this is $\frac{1}{2\sqrt\pi} = 0.282$, and @eq:esm-isoperimetric has $\frac{1}{2\sqrt2} = 0.354$. For plane curves @thm:fwrk-isoperimetric proves the best constant with Fourier series. In all dimensions the number in @eq:esm-ball-quotient is the best constant for sets, and also for functions in the inequality of @thm:esm-sobolev with $p = 1$. For functions no $u \ne 0$ in $W^{1,1}(\mathbb{R}^n)$ gives equality: the best function would be $1$ on a ball and $0$ outside, and this jump is not in $W^{1,1}$.
 
 ::: check chk:esm-best-constant
 Compute $S_4$ from @eq:esm-best-constant. Which function in @eq:esm-extremals with $x_0 = 0$ and $u(0) = 1$ has the value $\frac12$ at $|x| = 1$ for $n = 4$?
