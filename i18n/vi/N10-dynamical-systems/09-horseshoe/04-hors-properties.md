@@ -1,7 +1,7 @@
 ---
 title: Các tính chất của tập hyperbolic
 source: content/N10-dynamical-systems/09-horseshoe/04-hors-properties.md
-source_hash: "75cddc6b"
+source_hash: "23dce9fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Một điểm bất động hyperbolic có một đa tạp ổn định địa p
 ## Đa tạp ổn định và không ổn định địa phương
 
 Với $\varepsilon > 0$ và một điểm $p$, *tập ổn định địa phương* và *tập không ổn định địa phương* là
-$$ W^s_\varepsilon(p) = \{ q : d(f^n(q), f^n(p)) \le \varepsilon \text{ for all } n \ge 0 \} , \qquad W^u_\varepsilon(p) = \{ q : d(f^{-n}(q), f^{-n}(p)) \le \varepsilon \text{ for all } n \ge 0 \} . $$ {#eq:hors-local-sets}
+$$ \begin{gathered} W^s_\varepsilon(p) = \{ q : d(f^n(q), f^n(p)) \le \varepsilon \text{ với mọi } n \ge 0 \} , \\ W^u_\varepsilon(p) = \{ q : d(f^{-n}(q), f^{-n}(p)) \le \varepsilon \text{ với mọi } n \ge 0 \} . \end{gathered} $$ {#eq:hors-local-sets}
 
 ::: proposition prop:hors-local-manifolds (Đa tạp địa phương của một tập hyperbolic)
 Cho $\Lambda$ là một tập hyperbolic của một vi phôi $C^1$ $f$. Có một $\varepsilon > 0$ sao cho với mỗi $p \in \Lambda$ tập $W^s_\varepsilon(p)$ là một đĩa nhúng $C^1$ đi qua $p$, tiếp xúc với $E^s_p$, và $d(f^n(q), f^n(p)) \to 0$ theo hàm mũ với mỗi $q$ trong nó. Điều tương tự đúng cho $W^u_\varepsilon(p)$, với $E^u_p$ và $f^{-1}$. Các đĩa phụ thuộc liên tục vào $p$.

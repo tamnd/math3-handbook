@@ -1,7 +1,7 @@
 ---
 title: "Khai triển theo hàm riêng"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/06-strm-expansion.md
-source_hash: "7e859b1e"
+source_hash: "da108ce1"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,8 +28,8 @@ Khi đó:
 Phần thứ nhất là công thức nghiệm với $g = w f$. Nếu $K f = 0$ thì $w f = L(K f) = 0$, và $f = 0$ vì $w > 0$. Phần thứ hai suy ra từ định lý Fubini và $G(t, s) = G(s, t)$: cả hai vế đều bằng $\int\!\!\int G(t, s) f(s) g(t) w(s) w(t) \, ds \, dt$.
 
 Với phần thứ ba, áp dụng @thm:cip-cauchy-schwarz cho tích trong có trọng của $G(t, \cdot)$ và $f$:
-$$ |K f(t)| \le \Big( \int_a^b G(t, s)^2 \, w(s) \, ds \Big)^{1/2} \| f \|_w , \qquad |K f(t) - K f(t')| \le \Big( \int_a^b \big( G(t, s) - G(t', s) \big)^2 w(s) \, ds \Big)^{1/2} \| f \|_w . $$
-Chặn thứ nhất cho $M$. Vì $G$ liên tục đều trên hình vuông, tích phân thứ hai nhỏ khi $|t - t'|$ nhỏ, đều theo $s$. Vậy các hàm $K f_n$ bị chặn và đồng liên tục, và @thm:asc-arzela-ascoli cho dãy con cần tìm.
+$$ \begin{gathered} |K f(t)| \le \Big( \int_a^b G(t, s)^2 \, w(s) \, ds \Big)^{1/2} \| f \|_w , \\[6pt] |K f(t) - K f(t')| \le \Big( \int_a^b \big( G(t, s) - G(t', s) \big)^2 w(s) \, ds \Big)^{1/2} \| f \|_w . \end{gathered} $$
+Cận thứ nhất cho $M$. Vì $G$ liên tục đều trên hình vuông, tích phân thứ hai nhỏ khi $|t - t'|$ nhỏ, đều theo $s$. Vậy các hàm $K f_n$ bị chặn và đồng liên tục, và @thm:asc-arzela-ascoli cho dãy con cần tìm.
 :::
 
 Phần thứ ba là một dạng mạnh hơn của @thm:asc-integral-operator. Ở đó toán tử tác động trên $C[a, b]$ với chuẩn sup. Ở đây chuẩn yếu hơn $\| \cdot \|_w$ là đủ ở phía $f$. Điều này quan trọng, vì với một $f$ liên tục tổng quát, khai triển theo hàm riêng hội tụ theo $\| \cdot \|_w$, chứ không theo chuẩn sup.
@@ -51,11 +51,11 @@ Dịch $q$ sao cho $\lambda_1 > 0$. Điều này không thay đổi các $\varph
 
 Phần 1. Gọi $V$ là tập các hàm liên tục $f$ với $\langle f, \varphi_k \rangle_w = 0$ với mọi $k$. Với $f \in V$, $\langle K f, \varphi_k \rangle_w = \langle f, K \varphi_k \rangle_w = \langle f, \varphi_k \rangle_w / \lambda_k = 0$, nên $K$ ánh xạ $V$ vào $V$. Đặt
 $$ m = \sup \big\{ |\langle K f, f \rangle_w| : f \in V , \ \| f \|_w = 1 \big\} , $$
-một số hữu hạn theo chặn $M$. Với $f, g \in V$ có chuẩn $1$, tính đối xứng của $K$ cho $4 \langle K f, g \rangle_w = \langle K(f + g), f + g \rangle_w - \langle K(f - g), f - g \rangle_w \le m \big( \| f + g \|_w^2 + \| f - g \|_w^2 \big) = 4 m$. Với $g = K f / \| K f \|_w$, điều này cho thấy $\| K f \|_w \le m \| f \|_w$ trên $V$. Nếu $m = 0$ thì $K f = 0$ và do đó $f = 0$ với mỗi $f \in V$, và phần 1 đúng.
+một số hữu hạn theo cận $M$. Với $f, g \in V$ có chuẩn $1$, tính đối xứng của $K$ cho $4 \langle K f, g \rangle_w = \langle K(f + g), f + g \rangle_w - \langle K(f - g), f - g \rangle_w \le m \big( \| f + g \|_w^2 + \| f - g \|_w^2 \big) = 4 m$. Với $g = K f / \| K f \|_w$, điều này cho thấy $\| K f \|_w \le m \| f \|_w$ trên $V$. Nếu $m = 0$ thì $K f = 0$ và do đó $f = 0$ với mỗi $f \in V$, và phần 1 đúng.
 
 Giả sử $m > 0$, và chọn $f_n \in V$ với $\| f_n \|_w = 1$ và $\langle K f_n, f_n \rangle_w \to \mu$, trong đó $|\mu| = m$. Theo @prop:strm-green-compact, ta có thể giả sử rằng $K f_n \to g$ đều. Khi đó
 $$ \| K f_n - \mu f_n \|_w^2 = \| K f_n \|_w^2 - 2 \mu \langle K f_n, f_n \rangle_w + \mu^2 \le 2 m^2 - 2 \mu \langle K f_n, f_n \rangle_w \to 0 . $$
-Vậy $\mu f_n \to g$ theo $\| \cdot \|_w$, và $\| g \|_w = |\mu| = m > 0$. Chặn $M$ cho $K(\mu f_n) \to K g$ đều, trong khi $K(\mu f_n) = \mu K f_n \to \mu g$. Do đó $K g = \mu g$ với $g \ne 0$, và $g$ là một hàm riêng với trị riêng $1/\mu$. Ngoài ra $\langle g, \varphi_k \rangle_w = \lim \mu \langle f_n, \varphi_k \rangle_w = 0$ với mọi $k$. Nhưng theo @thm:strm-oscillation và @prop:strm-simple, $g$ là một bội của một $\varphi_j$ nào đó, và $\langle g, \varphi_j \rangle_w = 0$ buộc $g = 0$. Mâu thuẫn này cho thấy $m = 0$.
+Vậy $\mu f_n \to g$ theo $\| \cdot \|_w$, và $\| g \|_w = |\mu| = m > 0$. Cận $M$ cho $K(\mu f_n) \to K g$ đều, trong khi $K(\mu f_n) = \mu K f_n \to \mu g$. Do đó $K g = \mu g$ với $g \ne 0$, và $g$ là một hàm riêng với trị riêng $1/\mu$. Ngoài ra $\langle g, \varphi_k \rangle_w = \lim \mu \langle f_n, \varphi_k \rangle_w = 0$ với mọi $k$. Nhưng theo @thm:strm-oscillation và @prop:strm-simple, $g$ là một bội của một $\varphi_j$ nào đó, và $\langle g, \varphi_j \rangle_w = 0$ buộc $g = 0$. Mâu thuẫn này cho thấy $m = 0$.
 
 Phần 3. Đặt $h = L f / w$, một hàm liên tục. Theo phần 1 của @prop:strm-green-compact, $f = K h$, và $c_k = \langle K h, \varphi_k \rangle_w = \langle h, \varphi_k \rangle_w / \lambda_k = d_k / \lambda_k$. Theo @prop:cip-bessel, $\sum_k d_k^2 \le \| h \|_w^2$. Với $t$ cố định, các hệ số của $G(t, \cdot)$ là $\langle G(t, \cdot), \varphi_k \rangle_w = K \varphi_k(t) = \varphi_k(t) / \lambda_k$, và bất đẳng thức Bessel một lần nữa cho
 $$ \sum_k \frac{\varphi_k(t)^2}{\lambda_k^2} \le \int_a^b G(t, s)^2 \, w(s) \, ds \le M^2 . $$

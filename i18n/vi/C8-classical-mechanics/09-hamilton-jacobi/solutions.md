@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/solutions.md
-source_hash: "37d4fd83"
+source_hash: "11ff9ecd"
 translator: agent
 reviewed_by: ""
 ---
@@ -161,7 +161,7 @@ vì $\partial_{P_j}G = O(x^3)$ và $\partial_xG = O(x^2)$. Tích phân hội t�
 1. Công thức $\cosh(\xi + i\eta) = \cosh\xi\cos\eta + i\sinh\xi\sin\eta$ cho $x + iy = c\cosh(\xi + i\eta)$. Đạo hàm của nó là $c\sinh(\xi + i\eta)$, với bình phương của giá trị tuyệt đối là $D = c^2(\cosh^2\xi - \cos^2\eta)$. Vậy $dx^2 + dy^2 = D(d\xi^2 + d\eta^2)$, và động năng là $(p_\xi^2 + p_\eta^2)/(2D)$. Theo @eq:hjac-elliptic-distances $D = r_1r_2$. Vậy
 $$ -\frac{k_1}{r_1} - \frac{k_2}{r_2} = -\frac{k_1r_2 + k_2r_1}D = \frac{-c(k_1 + k_2)\cosh\xi + c(k_1 - k_2)\cos\eta}D . $$
 2. Đây là trường hợp 2 của @prop:hjac-separation với
-$$ A_1 = \tfrac12p_\xi^2 - c(k_1 + k_2)\cosh\xi , \quad A_2 = \tfrac12p_\eta^2 + c(k_1 - k_2)\cos\eta , \quad B_1 = c^2\cosh^2\xi , \quad B_2 = -c^2\cos^2\eta . $$
+$$ \begin{gathered} A_1 = \tfrac12p_\xi^2 - c(k_1 + k_2)\cosh\xi , \quad A_2 = \tfrac12p_\eta^2 + c(k_1 - k_2)\cos\eta , \\ B_1 = c^2\cosh^2\xi , \quad B_2 = -c^2\cos^2\eta . \end{gathered} $$
 Với $\beta = -F$ các phương trình @eq:hjac-quotient là @eq:hjac-two-centers-momenta.
 3. Ngoài đoạn thẳng, cho $F = -(A_1 - HB_1) = A_2 - HB_2$. Các hàm $A_1$ và $B_1$ chỉ phụ thuộc $(\xi, p_\xi)$, còn $A_2$, $B_2$ chỉ phụ thuộc $(\eta, p_\eta)$. Vậy $\{A_1, HD\} = \{A_1, A_1 + A_2\} = 0$ và $\{B_1, HD\} = \{B_1, A_1\}$, trong đó $HD = A_1 + A_2$ và $D = B_1 + B_2$. Theo quy tắc tích
 $$ D\{A_1, H\} = -H\{A_1, B_1\} , \qquad D\{B_1, H\} = \{B_1, A_1\} . $$
@@ -198,7 +198,7 @@ Công thức cho $W$ không thay đổi khi đổi chỗ $q$ và $q_0$. Vậy ph
 $$ 1 - \sum_i\frac{x_i^2}{a_i - \mu} = \frac{\mu(\mu - \mu_1)(\mu - \mu_2)}{\prod_i(\mu - a_i)} , \qquad x_i^2 = \frac{a_i(a_i - \mu_1)(a_i - \mu_2)}{\prod_{j \ne i}(a_i - a_j)} . $$
 Công thức thứ hai có được bằng cách so sánh các thặng dư tại $\mu = a_i$.
 2. Lôgarit của công thức cho $x_i^2$ cho $\partial x_i/\partial\mu_k = -\frac12x_i/(a_i - \mu_k)$. Vậy
-$$ \frac{\partial x}{\partial\mu_1} \cdot \frac{\partial x}{\partial\mu_2} = \frac14\sum_i\frac{x_i^2}{(a_i - \mu_1)(a_i - \mu_2)} = \frac{\phi(\mu_1) - \phi(\mu_2)}{4(\mu_1 - \mu_2)} = 0 , \qquad \Bigl\lvert \frac{\partial x}{\partial\mu_k} \Bigr\rvert^2 = \tfrac14\sum_i\frac{x_i^2}{(a_i - \mu_k)^2} = \tfrac14\phi'(\mu_k) . $$
+$$ \begin{gathered} \frac{\partial x}{\partial\mu_1} \cdot \frac{\partial x}{\partial\mu_2} = \frac14\sum_i\frac{x_i^2}{(a_i - \mu_1)(a_i - \mu_2)} = \frac{\phi(\mu_1) - \phi(\mu_2)}{4(\mu_1 - \mu_2)} = 0 , \\ \Bigl\lvert \frac{\partial x}{\partial\mu_k} \Bigr\rvert^2 = \tfrac14\sum_i\frac{x_i^2}{(a_i - \mu_k)^2} = \tfrac14\phi'(\mu_k) . \end{gathered} $$
 Lấy đạo hàm của công thức thứ nhất trong phần 1 tại các không điểm của nó: $\phi'(\mu_1) = -\mu_1(\mu_1 - \mu_2)/\prod_i(\mu_1 - a_i) = -\mu_1(\mu_2 - \mu_1)/\prod_i(a_i - \mu_1)$. Vậy $\lvert\partial x/\partial\mu_1\rvert^2 = (\mu_2 - \mu_1)/A(\mu_1)$. Theo cách đó $\lvert\partial x/\partial\mu_2\rvert^2 = -(\mu_2 - \mu_1)/A(\mu_2)$. Cả hai đều dương, vì $A(\mu_1) > 0 > A(\mu_2)$. Các tọa độ là trực giao, nên $H$ là một nửa tổng của các $p_k^2$ chia cho các bình phương này, và đó là công thức đã cho.
 3. Đây là trường hợp 2 của @prop:hjac-separation với $B_1 = -\mu_1$ và $B_2 = \mu_2$. Cả hai phần cho cùng phương trình $\frac12A(\mu)p^2 + E\mu = \beta$, cho $(\mu_1, p_1)$ và cho $(\mu_2, p_2)$. Vậy
 $$ S = \sum_{k = 1}^2\int\sqrt{\frac{2(\beta - E\mu_k)}{A(\mu_k)}}\,d\mu_k = \sum_{k = 1}^2\int\sqrt{\frac{\mu_k(E\mu_k - \beta)}{2\prod_i(a_i - \mu_k)}}\,d\mu_k , $$

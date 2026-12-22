@@ -1,7 +1,7 @@
 ---
 title: Các biến ngẫu nhiên độc lập
 source: content/P1-probability/07-joint-distributions/03-jd-independence.md
-source_hash: "f0591ac5"
+source_hash: "1be1c652"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Các tọa độ $U$ và $V$ của @ex:jd-min-max-cdf độc lập và có phân
 $$ \mathbb{P}(X \in B_1, Y \in B_2) = \sum_{x \in B_1 \cap S_1} \sum_{y \in B_2 \cap S_2} p_X(x) \, p_Y(y) = \mathbb{P}(X \in B_1) \, \mathbb{P}(Y \in B_2) . $$
 
 2. Giả sử các biến độc lập. Với một hình chữ nhật, tích phân lặp của một tích tách thành tích của hai tích phân:
-$$ \int_a^b \!\! \int_c^d f_X(x) f_Y(y) \, dy \, dx = \int_a^b f_X \cdot \int_c^d f_Y = \mathbb{P}(a < X \le b) \, \mathbb{P}(c < Y \le d) = \mathbb{P}(a < X \le b, c < Y \le d) . $$
+$$ \begin{aligned} \int_a^b \!\! \int_c^d f_X(x) f_Y(y) \, dy \, dx &= \int_a^b f_X \cdot \int_c^d f_Y = \mathbb{P}(a < X \le b) \, \mathbb{P}(c < Y \le d) \\ &= \mathbb{P}(a < X \le b, c < Y \le d) . \end{aligned} $$
 Vậy $f_X(x) f_Y(y)$ thỏa mãn @def:joint-density. Ngược lại, cho $f = g(x) h(y)$ là một mật độ đồng thời, và đặt $c = \int h$. Tổng thể tích là $\int g \cdot \int h = 1$, nên $\int g = 1/c$. Theo @prop:jd-marginal-density, $f_X(x) = g(x) \int h = c\,g(x)$ và $f_Y(y) = h(y) / c$. Khi đó
 $$ F_{X,Y}(x, y) = \int_{-\infty}^x g \cdot \int_{-\infty}^y h = \int_{-\infty}^x f_X \cdot \int_{-\infty}^y f_Y = F_X(x) F_Y(y) , $$
 và @thm:jd-independence-criterion cho tính độc lập.

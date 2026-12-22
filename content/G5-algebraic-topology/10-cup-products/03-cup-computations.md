@@ -7,7 +7,7 @@ This section computes cup products on the Delta complexes of Section 6.3, with p
 ## The torus
 
 Take the Delta complex of the torus $T$ from @prop:shom-torus: one vertex $v$, the edges $a$, $b$, $c$ and the triangles $\sigma$, $\tau$ of @fig:cup-torus-delta, with
-$$ \sigma = [(0,0), (1,0), (1,1)] , \quad (d_0 \sigma, d_1 \sigma, d_2 \sigma) = (b, c, a) , \qquad \tau = [(0,0), (0,1), (1,1)] , \quad (d_0 \tau, d_1 \tau, d_2 \tau) = (a, c, b) . $$
+$$ \begin{gathered} \sigma = [(0,0), (1,0), (1,1)] , \quad (d_0 \sigma, d_1 \sigma, d_2 \sigma) = (b, c, a) , \\ \tau = [(0,0), (0,1), (1,1)] , \quad (d_0 \tau, d_1 \tau, d_2 \tau) = (a, c, b) . \end{gathered} $$
 So $\partial \sigma = \partial \tau = a + b - c$. For a $2$-simplex the front edge is $d_2$ and the back edge is $d_0$. The front and back edges of $\sigma$ are $a$ and $b$, and those of $\tau$ are $b$ and $a$.
 
 ::: figure fig:cup-torus-delta {fig=g5-cup-torus-delta width=0.8}

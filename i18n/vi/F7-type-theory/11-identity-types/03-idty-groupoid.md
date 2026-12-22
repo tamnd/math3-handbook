@@ -1,7 +1,7 @@
 ---
 title: Các đường lập thành một grupoit
 source: content/F7-type-theory/11-identity-types/03-idty-groupoid.md
-source_hash: "295c140f"
+source_hash: "e6f81173"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,7 +93,9 @@ Với $u : P\,x$, $p : \mathrm{Id}_A(x, y)$ và $q : \mathrm{Id}_A(y, z)$:
 
 1. $\mathrm{transport}^P(\mathrm{refl}_x, u) \equiv u$;
 2. có một đường $\mathrm{transport}^P(\mathrm{trans}(p, q), u) = \mathrm{transport}^P(q, \mathrm{transport}^P(p, u))$;
-3. có các đường $\mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) = u$ và $\mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) = v$ với $v : P\,y$, nên $\mathrm{transport}^P(p, {-})$ có một nghịch đảo sai khác các đường.
+3. có các đường
+   $$ \begin{aligned} \mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) &= u, \\ \mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) &= v \end{aligned} $$
+   với $v : P\,y$, nên $\mathrm{transport}^P(p, {-})$ có một nghịch đảo sai khác các đường.
 :::
 
 ::: proof

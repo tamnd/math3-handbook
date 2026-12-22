@@ -93,7 +93,7 @@ One parallel reduct of a term is special: the one that contracts all of its rede
 
 ::: definition def:ulc-development (Complete development)
 The **complete development** $M^*$ of a term $M$ is defined by recursion on $M$:
-$$ x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \qquad ((\lambda x.M) N)^* = M^*[x := N^*], \qquad (M N)^* = M^* N^* \text{ if } M \text{ is not a } \lambda\text{-abstraction}. $$
+$$ \begin{gathered} x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \\ ((\lambda x.M) N)^* = M^*[x := N^*], \\ (M N)^* = M^* N^* \text{ if } M \text{ is not a } \lambda\text{-abstraction}. \end{gathered} $$
 :::
 
 ::: lean def:ulc-development

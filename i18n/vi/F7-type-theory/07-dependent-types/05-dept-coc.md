@@ -1,7 +1,7 @@
 ---
 title: "Phép tính các cấu trúc"
 source: content/F7-type-theory/07-dependent-types/05-dept-coc.md
-source_hash: "da182540"
+source_hash: "6c729fd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Trong $\lambda C$ loại $*$ đóng vai trò của `Prop`, và các kiểu dữ 
 ```
 
 Hệ F nằm bên trong $\lambda C$ (@prop:dept-system-f), và logic bậc cao cũng vậy. Một vị từ trên $A$ là một hạng thức $P : A \to *$, nhờ $(*, \square)$, một vị từ trên các vị từ có kind $(A \to *) \to *$, nhờ $(\square, \square)$, và một lượng từ trên các vị từ dùng $(\square, *)$. Các phép nối có các cách mã hóa của Hệ F (@sec:sysf-logic):
-$$ \bot := \Pi C{:}*.\,C, \qquad A \wedge B := \Pi C{:}*.\,(A \to B \to C) \to C, \qquad \exists x{:}A.\,P\,x := \Pi C{:}*.\,(\Pi x{:}A.\,P\,x \to C) \to C. $$ {#eq:dept-hol}
+$$ \begin{gathered} \bot := \Pi C{:}*.\,C, \qquad A \wedge B := \Pi C{:}*.\,(A \to B \to C) \to C, \\ \exists x{:}A.\,P\,x := \Pi C{:}*.\,(\Pi x{:}A.\,P\,x \to C) \to C. \end{gathered} $$ {#eq:dept-hol}
 
 Leibniz gọi hai vật là bằng nhau khi mọi tính chất của vật này là một tính chất của vật kia. Trong $\lambda C$ đây là một định nghĩa:
 $$ \mathrm{Eq} := \lambda A{:}*.\,\lambda x{:}A.\,\lambda y{:}A.\,\Pi P{:}A \to *.\,P\,x \to P\,y, \qquad \mathrm{refl} := \lambda A{:}*.\,\lambda x{:}A.\,\lambda P{:}A \to *.\,\lambda h{:}P\,x.\,h. $$ {#eq:dept-leibniz}

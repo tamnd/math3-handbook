@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D1-discrete-mathematics/08-partitions-stirling/solutions.md
-source_hash: "5308c47e"
+source_hash: "1b895774"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ptn-small-bell
-1. Đây là phần 1 của @chk:ptn-bell: hàng đó là $877, 1080, 1335, 1657, 2066, 2589, 3263, 4140$, với $B_7 = 877$ và $B_8 = 4140$.
+1. Đây là phần 1 của @chk:ptn-bell: hàng đó là $877$, $1080$, $1335$, $1657$, $2066$, $2589$, $3263$, $4140$, với $B_7 = 877$ và $B_8 = 4140$.
 2. $B_6 = \sum_{i=0}^{5} \binom{5}{i} B_i = 1 \cdot 1 + 5 \cdot 1 + 10 \cdot 2 + 10 \cdot 5 + 5 \cdot 15 + 1 \cdot 52 = 203$.
 3. Một sơ đồ vần là một phân hoạch của năm dòng thơ, nên có $B_5 = 52$ sơ đồ. Với đúng hai vần, có $S(5, 2) = 15$ sơ đồ.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N10-dynamical-systems/09-horseshoe/solutions.md
-source_hash: "aabbd8ba"
+source_hash: "8251d266"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,7 +113,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:hors-compute
-1. `Orbit` trả về $(-2.74903, -1.70164, 1.27972, 2.85183)$ với $0011$, $(-2.04250, 1.65198, 1.65822, 2.74590)$ với $0111$ và $(-2.85366, -2.32300, -1.25241, 2.73458)$ với $0001$, với các phần dư nhỏ hơn $10^{-15}$.
+1. `Orbit` trả về
+$$ \begin{gathered} (-2.74903, -1.70164, 1.27972, 2.85183) \quad \text{với } 0011 , \\ (-2.04250, 1.65198, 1.65822, 2.74590) \quad \text{với } 0111 , \\ (-2.85366, -2.32300, -1.25241, 2.73458) \quad \text{với } 0001 , \end{gathered} $$
+với các phần dư nhỏ hơn $10^{-15}$.
 2. `Periodic` trả về $2^n$ với mọi $n \le 12$, tới $4096$, và $2^n$ với $b = -0.3$ và $n \le 4$.
 3. $74847$ hộp với $4$ mã khi $n = 1$, $6433$ hộp với $16$ mã khi $n = 2$, và $1755$ hộp với $64$ mã khi $n = 3$, không hộp nào chưa quyết định. Với $a = 4$, dưới ngưỡng $4.0020$, `Orbit` trả về lỗi `ErrSmall`.
 :::

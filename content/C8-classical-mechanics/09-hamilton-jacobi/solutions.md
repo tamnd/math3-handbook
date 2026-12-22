@@ -157,7 +157,7 @@ since $\partial_{P_j}G = O(x^3)$ and $\partial_xG = O(x^2)$. The integral conver
 1. The formula $\cosh(\xi + i\eta) = \cosh\xi\cos\eta + i\sinh\xi\sin\eta$ gives $x + iy = c\cosh(\xi + i\eta)$. Its derivative is $c\sinh(\xi + i\eta)$, with the square of the absolute value $D = c^2(\cosh^2\xi - \cos^2\eta)$. So $dx^2 + dy^2 = D(d\xi^2 + d\eta^2)$, and the kinetic energy is $(p_\xi^2 + p_\eta^2)/(2D)$. By @eq:hjac-elliptic-distances $D = r_1r_2$. So
 $$ -\frac{k_1}{r_1} - \frac{k_2}{r_2} = -\frac{k_1r_2 + k_2r_1}D = \frac{-c(k_1 + k_2)\cosh\xi + c(k_1 - k_2)\cos\eta}D . $$
 2. This is case 2 of @prop:hjac-separation with
-$$ A_1 = \tfrac12p_\xi^2 - c(k_1 + k_2)\cosh\xi , \quad A_2 = \tfrac12p_\eta^2 + c(k_1 - k_2)\cos\eta , \quad B_1 = c^2\cosh^2\xi , \quad B_2 = -c^2\cos^2\eta . $$
+$$ \begin{gathered} A_1 = \tfrac12p_\xi^2 - c(k_1 + k_2)\cosh\xi , \quad A_2 = \tfrac12p_\eta^2 + c(k_1 - k_2)\cos\eta , \\ B_1 = c^2\cosh^2\xi , \quad B_2 = -c^2\cos^2\eta . \end{gathered} $$
 With $\beta = -F$ the equations @eq:hjac-quotient are @eq:hjac-two-centers-momenta.
 3. Off the segment let $F = -(A_1 - HB_1) = A_2 - HB_2$. The functions $A_1$ and $B_1$ depend only on $(\xi, p_\xi)$, and $A_2$, $B_2$ only on $(\eta, p_\eta)$. So $\{A_1, HD\} = \{A_1, A_1 + A_2\} = 0$ and $\{B_1, HD\} = \{B_1, A_1\}$, where $HD = A_1 + A_2$ and $D = B_1 + B_2$. By the product rule
 $$ D\{A_1, H\} = -H\{A_1, B_1\} , \qquad D\{B_1, H\} = \{B_1, A_1\} . $$
@@ -194,7 +194,7 @@ The formula for $W$ does not change when $q$ and $q_0$ are exchanged. So the sec
 $$ 1 - \sum_i\frac{x_i^2}{a_i - \mu} = \frac{\mu(\mu - \mu_1)(\mu - \mu_2)}{\prod_i(\mu - a_i)} , \qquad x_i^2 = \frac{a_i(a_i - \mu_1)(a_i - \mu_2)}{\prod_{j \ne i}(a_i - a_j)} . $$
 The second formula compares the residues at $\mu = a_i$.
 2. The logarithm of the formula for $x_i^2$ gives $\partial x_i/\partial\mu_k = -\frac12x_i/(a_i - \mu_k)$. So
-$$ \frac{\partial x}{\partial\mu_1} \cdot \frac{\partial x}{\partial\mu_2} = \frac14\sum_i\frac{x_i^2}{(a_i - \mu_1)(a_i - \mu_2)} = \frac{\phi(\mu_1) - \phi(\mu_2)}{4(\mu_1 - \mu_2)} = 0 , \qquad \Bigl\lvert \frac{\partial x}{\partial\mu_k} \Bigr\rvert^2 = \tfrac14\sum_i\frac{x_i^2}{(a_i - \mu_k)^2} = \tfrac14\phi'(\mu_k) . $$
+$$ \begin{gathered} \frac{\partial x}{\partial\mu_1} \cdot \frac{\partial x}{\partial\mu_2} = \frac14\sum_i\frac{x_i^2}{(a_i - \mu_1)(a_i - \mu_2)} = \frac{\phi(\mu_1) - \phi(\mu_2)}{4(\mu_1 - \mu_2)} = 0 , \\ \Bigl\lvert \frac{\partial x}{\partial\mu_k} \Bigr\rvert^2 = \tfrac14\sum_i\frac{x_i^2}{(a_i - \mu_k)^2} = \tfrac14\phi'(\mu_k) . \end{gathered} $$
 Differentiate the first formula of part 1 at its zeros: $\phi'(\mu_1) = -\mu_1(\mu_1 - \mu_2)/\prod_i(\mu_1 - a_i) = -\mu_1(\mu_2 - \mu_1)/\prod_i(a_i - \mu_1)$. So $\lvert\partial x/\partial\mu_1\rvert^2 = (\mu_2 - \mu_1)/A(\mu_1)$. In the same way $\lvert\partial x/\partial\mu_2\rvert^2 = -(\mu_2 - \mu_1)/A(\mu_2)$. Both are positive, since $A(\mu_1) > 0 > A(\mu_2)$. The coordinates are orthogonal, so $H$ is half the sum of the $p_k^2$ divided by these squares, which is the given formula.
 3. This is case 2 of @prop:hjac-separation with $B_1 = -\mu_1$ and $B_2 = \mu_2$. Both parts give the same equation $\frac12A(\mu)p^2 + E\mu = \beta$, for $(\mu_1, p_1)$ and for $(\mu_2, p_2)$. So
 $$ S = \sum_{k = 1}^2\int\sqrt{\frac{2(\beta - E\mu_k)}{A(\mu_k)}}\,d\mu_k = \sum_{k = 1}^2\int\sqrt{\frac{\mu_k(E\mu_k - \beta)}{2\prod_i(a_i - \mu_k)}}\,d\mu_k , $$

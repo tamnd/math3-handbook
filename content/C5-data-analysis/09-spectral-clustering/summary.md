@@ -14,7 +14,7 @@ title: Summary
 ## Symbols
 
 | Symbol | Meaning | Section |
-| --- | --- | --- |
+| ------ | ------ | --- |
 | $W$ | the matrix of the weights $w_{ij}$ of a similarity graph | @sec:spc-graphs |
 | $d_i$ | the degree of vertex i, the sum of the weights at i | @sec:spc-graphs |
 | $D$ | the diagonal matrix of the degrees | @sec:spc-graphs |

@@ -169,7 +169,7 @@ The second example says that $P^k$ is a transition matrix, as shown after @eq:ma
 The test `TestPageRankDamping` of the Go package gives these results.
 
 | $d$ | steps | PageRank of the pages 0 to 5 |
-| --- | --- | --- |
+| --- | --- | ------ |
 | $0.5$ | 25 | $0.2389, 0.1532, 0.2502, 0.1220, 0.1138, 0.1220$ |
 | $0.85$ | 52 | $0.3347, 0.1747, 0.3381, 0.0526, 0.0473, 0.0526$ |
 | $0.99$ | 73 | $0.3949, 0.1978, 0.3951, 0.0042, 0.0038, 0.0042$ |

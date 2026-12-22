@@ -160,7 +160,7 @@ Each line shows the conclusion of its rule, with the formulas in the order that 
 :::
 
 ::: solution exr:cutel-growth-g4ip
-`seq -growth 12` gives the column $1, 9, 27, 75, 195, 483, 1155, 2691, 6147, 13827, 30723, 67587, 147459$. The quotients $(g_n - 3)/2^n = 3n$ suggest
+`seq -growth 12` gives the column $1$, $9$, $27$, $75$, $195$, $483$, $1155$, $2691$, $6147$, $13827$, $30723$, $67587$, $147459$. The quotients $(g_n - 3)/2^n = 3n$ suggest
 $$ g_n = 3n \cdot 2^n + 3 \qquad (n \geq 1), $$
 and it holds for every $n$ from $1$ to $12$: for example $g_{12} = 36 \cdot 4096 + 3 = 147459$. It does not hold for $n = 0$, where the derivation is one axiom. The ratio $g_n / (10 \cdot 2^n - 9)$ tends to infinity like $3n/10$, so the prover's derivations are larger than the cut-free derivations of @prop:cutel-growth by a factor that grows with $n$. This is a measurement of one prover on one family; we do not prove the formula.
 :::

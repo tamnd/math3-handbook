@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D1-discrete-mathematics/10-connectivity/solutions.md
-source_hash: "a70013bf"
+source_hash: "065b916f"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,7 +116,9 @@ Với một cách chia các đỉnh thành hai phía, ta đếm số cạnh nố
 :::
 
 ::: solution exr:conn-hierholzer-compute
-1. Với thứ tự các cạnh của `Complete(7).Edges()`, `Circuit` cho $(0, 6, 5, 4, 6, 3, 5, 2, 4, 3, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 0)$. 21 cặp phần tử đứng cạnh nhau chính là 21 cạnh của $K_7$, mỗi cạnh một lần.
+1. Với thứ tự các cạnh của `Complete(7).Edges()`, `Circuit` cho
+$$ (0, 6, 5, 4, 6, 3, 5, 2, 4, 3, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 0) . $$
+21 cặp phần tử đứng cạnh nhau chính là 21 cạnh của $K_7$, mỗi cạnh một lần.
 2. Một vòng là $(0, 6, 6, 5, 5, 4, 4, 6, 3, 5, 2, 4, 3, 3, 2, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 1, 0, 0)$: các quân là $06, 66, 65, \dots, 10, 00$.
 3. Ở Königsberg cả bốn bậc đều lẻ, nên `Trail` trả về `nil`. Một cây cầu mới giữa $C$ và $D$ chỉ để lại $A$ và $B$ có bậc lẻ, và `Trail` trả về một đường đi không lặp cạnh từ đỉnh này tới đỉnh kia.
 :::

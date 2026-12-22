@@ -109,7 +109,9 @@ title: Solutions
 :::
 
 ::: solution exr:hors-compute
-1. `Orbit` returns $(-2.74903, -1.70164, 1.27972, 2.85183)$ for $0011$, $(-2.04250, 1.65198, 1.65822, 2.74590)$ for $0111$ and $(-2.85366, -2.32300, -1.25241, 2.73458)$ for $0001$, with residuals below $10^{-15}$.
+1. `Orbit` returns
+$$ \begin{gathered} (-2.74903, -1.70164, 1.27972, 2.85183) \quad \text{for } 0011 , \\ (-2.04250, 1.65198, 1.65822, 2.74590) \quad \text{for } 0111 , \\ (-2.85366, -2.32300, -1.25241, 2.73458) \quad \text{for } 0001 , \end{gathered} $$
+with residuals below $10^{-15}$.
 2. `Periodic` returns $2^n$ for every $n \le 12$, up to $4096$, and $2^n$ for $b = -0.3$ and $n \le 4$.
 3. $74847$ boxes with $4$ codes for $n = 1$, $6433$ boxes with $16$ codes for $n = 2$, and $1755$ boxes with $64$ codes for $n = 3$, none undecided. For $a = 4$, below the threshold $4.0020$, `Orbit` returns the error `ErrSmall`.
 :::

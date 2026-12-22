@@ -238,13 +238,13 @@ Let $I \neq 0$ be an ideal. It is a sum of weight spaces of $H$. If it contained
 
 ::: solution exr:dynk-gabriel
 1. Let $K_1 = \ker f$ and $K_2 = \ker(g \circ f)$. Then $K_1 \subseteq K_2$. Choose $A$ and $B$ with $K_2 = K_1 \oplus A$ and $V_1 = K_2 \oplus B$. The map $f$ is injective on $A \oplus B$, and $f(A) \subseteq \ker g$. If $b \in B$ and $g(f(b)) = 0$, then $b \in K_2$ and $b = 0$. So $g$ is injective on $f(B)$, and $f(B) \cap \ker g = 0$. Choose $C$ with $\ker g = f(A) \oplus C$ and $D$ with $V_2 = \ker g \oplus f(B) \oplus D$. Then $g$ is injective on $f(B) \oplus D$. Choose $F$ with $V_3 = g(f(B)) \oplus g(D) \oplus F$. So the representation is the direct sum of the six representations
-$$ K_1 \to 0 \to 0, \quad A \to f(A) \to 0, \quad B \to f(B) \to g(f(B)), \quad 0 \to C \to 0, \quad 0 \to D \to g(D), \quad 0 \to 0 \to F . $$
+$$ \begin{gathered} K_1 \to 0 \to 0, \quad A \to f(A) \to 0, \quad B \to f(B) \to g(f(B)), \\ 0 \to C \to 0, \quad 0 \to D \to g(D), \quad 0 \to 0 \to F . \end{gathered} $$
 All maps in them that are not $0$ by necessity are isomorphisms. A basis of $K_1$, $A$, $B$, $C$, $D$ or $F$ splits each of them into copies of one representation of the table.
 
 2. In each of the six representations the spaces have dimension $0$ or $1$. Suppose that one of them is a direct sum of two. Then each vertex with the space $k$ belongs to one of the two summands. If two such vertices are joined, the map between them is not $0$, so they belong to the same summand. The vertices with the space $k$ follow each other without a gap. So they all belong to one summand, and the other one is $0$. The positive roots of $A_3$ are $\varepsilon_i - \varepsilon_j = \alpha_i + \dots + \alpha_{j-1}$ for $i < j \leq 4$. Their coefficients are the six dimension vectors.
 
 3. Now let $f \colon V_1 \to V_2$ and $g \colon V_3 \to V_2$. Put $P = f(V_1)$, $Q = g(V_3)$ and $J = P \cap Q$. Choose $P'$, $Q'$ and $R$ with $P = J \oplus P'$, $Q = J \oplus Q'$ and $V_2 = J \oplus P' \oplus Q' \oplus R$. Choose in $V_1$ a complement of $\ker f$. The map $f$ sends it isomorphically to $J \oplus P'$, so it is $A_1 \oplus A_2$ with $f(A_1) = J$ and $f(A_2) = P'$. In the same way $V_3 = \ker g \oplus B_1 \oplus B_2$ with $g(B_1) = J$ and $g(B_2) = Q'$. So the representation is the sum of
-$$ \ker f \to 0 \leftarrow 0, \quad 0 \to 0 \leftarrow \ker g, \quad 0 \to R \leftarrow 0, \quad A_2 \to P' \leftarrow 0, \quad 0 \to Q' \leftarrow B_2, \quad A_1 \to J \leftarrow B_1 . $$
+$$ \begin{gathered} \ker f \to 0 \leftarrow 0, \quad 0 \to 0 \leftarrow \ker g, \quad 0 \to R \leftarrow 0, \\ A_2 \to P' \leftarrow 0, \quad 0 \to Q' \leftarrow B_2, \quad A_1 \to J \leftarrow B_1 . \end{gathered} $$
 All maps are isomorphisms where both spaces are not $0$. In the last one we take a basis of $J$ and its preimages in $A_1$ and $B_1$. We get copies of six representations with the dimension vectors of the table. They are indecomposable by the argument of part 2.
 :::
 

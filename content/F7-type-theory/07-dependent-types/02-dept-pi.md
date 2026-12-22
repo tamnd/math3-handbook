@@ -6,7 +6,7 @@ With dependent types a type can contain variables, so besides $\Gamma \vdash t :
 
 ::: definition def:dept-pi (Π-type)
 Let $\Gamma \vdash A : \mathrm{Type}$, and let $B$ be a type in the context $\Gamma, x : A$. The **Π-type** $\Pi x{:}A.B$ is the type of the functions that send each $a : A$ to a term of $B[x := a]$. Its rules of formation, introduction and elimination are
-$$ \dfrac{\Gamma \vdash A : \mathrm{Type} \quad \Gamma, x : A \vdash B : \mathrm{Type}}{\Gamma \vdash \Pi x{:}A.B : \mathrm{Type}}\ \Pi\mathrm{F} \qquad \dfrac{\Gamma, x : A \vdash b : B}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \Pi\mathrm{I} \qquad \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \Pi\mathrm{E} $$
+$$ \begin{gathered} \dfrac{\Gamma \vdash A : \mathrm{Type} \quad \Gamma, x : A \vdash B : \mathrm{Type}}{\Gamma \vdash \Pi x{:}A.B : \mathrm{Type}}\ \Pi\mathrm{F} \qquad \dfrac{\Gamma, x : A \vdash b : B}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \Pi\mathrm{I} \\[8pt] \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \Pi\mathrm{E} \end{gathered} $$
 and its rule of computation is the β-rule $(\lambda x{:}A.b)\,a \to_\beta b[x := a]$. The variable $x$ is bound in $B$ and in $b$.
 :::
 

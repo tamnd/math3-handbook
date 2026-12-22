@@ -1,7 +1,7 @@
 ---
 title: Tiền điều kiện
 source: content/C1-numerical-analysis/08-iterative-methods/07-itm-preconditioning.md
-source_hash: "6c2bd59d"
+source_hash: "30a40208"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Ma trận $M^{-1} A$ không đối xứng, nên ta không thể áp dụng trự
 
 ::: proposition prop:itm-pcg (Phương pháp gradient liên hợp có tiền điều kiện)
 Cho $A$ và $M$ đối xứng xác định dương. Bắt đầu từ $x_0 = 0$, $r_0 = b$, $z_0 = M^{-1} r_0$, $p_0 = z_0$, và tính với $k = 0, 1, \dots$
-$$ \alpha_k = \frac{r_k^{\mathsf T} z_k}{p_k^{\mathsf T} A p_k} , \quad x_{k + 1} = x_k + \alpha_k p_k , \quad r_{k + 1} = r_k - \alpha_k A p_k , \quad z_{k + 1} = M^{-1} r_{k + 1} , \quad \beta_k = \frac{r_{k + 1}^{\mathsf T} z_{k + 1}}{r_k^{\mathsf T} z_k} , \quad p_{k + 1} = z_{k + 1} + \beta_k p_k . $$ {#eq:itm-pcg}
+$$ \begin{gathered} \alpha_k = \frac{r_k^{\mathsf T} z_k}{p_k^{\mathsf T} A p_k} , \quad x_{k + 1} = x_k + \alpha_k p_k , \quad r_{k + 1} = r_k - \alpha_k A p_k , \\[4pt] z_{k + 1} = M^{-1} r_{k + 1} , \quad \beta_k = \frac{r_{k + 1}^{\mathsf T} z_{k + 1}}{r_k^{\mathsf T} z_k} , \quad p_{k + 1} = z_{k + 1} + \beta_k p_k . \end{gathered} $$ {#eq:itm-pcg}
 Với mọi phân tích $M = C C^{\mathsf T}$, các vectơ $C^{\mathsf T} x_k$ là các bước lặp của phương pháp gradient liên hợp cho $\hat{A} y = C^{-1} b$. Vậy, với $\hat{\kappa} = \kappa(M^{-1} A)$,
 $$ \lVert x^{*} - x_k \rVert_A \le 2 \left( \frac{\sqrt{\hat{\kappa}} - 1}{\sqrt{\hat{\kappa}} + 1} \right)^{k} \lVert x^{*} \rVert_A . $$
 :::

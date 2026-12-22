@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A7-commutative-algebra/13-groebner-bases/solutions.md
-source_hash: "30fcf3ac"
+source_hash: "7f638779"
 translator: agent
 reviewed_by: ""
 ---
@@ -154,7 +154,7 @@ Trình tự này là quan trọng. Một cặp chỉ có thể được bỏ qua
 1. Nếu $\mathrm{LM}(g)$ chỉ chứa $x_{l + 1}, \dots, x_n$, thì mọi đơn thức nhỏ hơn cũng vậy, theo tính chất khử. Đây là chỗ duy nhất mà chứng minh của @thm:grob-elimination dùng lex. Phần còn lại đúng từng chữ một, với thứ tự đã cho thu hẹp trên các đơn thức theo $x_{l + 1}, \dots, x_n$.
 2. Hai đơn thức khác nhau được so sánh muộn nhất là bởi grevlex, nên thứ tự này là toàn phần. Nó có tính bắc cầu, vì nó so sánh các cặp gồm một bậc và một đơn thức theo kiểu từ điển. Phép nhân với một đơn thức cộng cùng một số vào cả hai bậc và không làm đổi kết quả so sánh theo grevlex, và điều đó cho tính chất 1. Bậc theo $x_1, \dots, x_l$ ít nhất là $0$, và $1$ là nhỏ nhất theo grevlex, và điều đó cho tính chất 2. Một đơn thức chứa một trong các biến $x_1, \dots, x_l$ có bậc dương theo chúng. Vậy nó lớn hơn một đơn thức không chứa chúng.
 3. Cho $h_1 = x^2 - y$, $h_2 = xy - z$ và $h_3 = y^2 - xz$. Theo phần 2 của @exr:grob-reduced, $I = (h_1, h_2)$. Theo grevlex, các đơn thức cao nhất là $x^2$, $xy$, $y^2$. Ta có
-$$ S(h_1, h_2) = xz - y^2 = -h_3 , \qquad S(h_2, h_3) = x^2z - yz = z h_1 , \qquad S(h_1, h_3) = x^3z - y^3 = xz h_1 - y h_3 . $$
+$$ \begin{gathered} S(h_1, h_2) = xz - y^2 = -h_3 , \qquad S(h_2, h_3) = x^2z - yz = z h_1 , \\ S(h_1, h_3) = x^3z - y^3 = xz h_1 - y h_3 . \end{gathered} $$
 Vậy $h_3 \in I$, và cả ba đều là các biểu diễn chuẩn. Trong biểu diễn cuối cùng, các tích có các đơn thức cao nhất $x^3z$ và $y^3$, và $x^3z$ có bậc $4$. Cơ sở này rút gọn. Không phần tử nào của nó nằm trong $k[y, z]$. Nhưng $I_1 = (y^3 - z^2)$ khác $0$. Vậy @thm:grob-elimination không đúng với grevlex.
 :::
 

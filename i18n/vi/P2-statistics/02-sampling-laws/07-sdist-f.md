@@ -1,7 +1,7 @@
 ---
 title: Phân phối F của Snedecor
 source: content/P2-statistics/02-sampling-laws/07-sdist-f.md
-source_hash: "0db365d7"
+source_hash: "d03e7fd9"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $$ f_{m,n}(x) = \frac{(m/n)^{m/2} x^{m/2 - 1}}{2^{(m+n)/2} \Gamma(\frac m2)\Gamm
 Tích phân gamma cho $\Gamma(\frac{m+n}{2}) \, 2^{(m+n)/2} (1 + \frac mn x)^{-(m+n)/2}$, và $\mathrm{B}(a, b) = \frac{\Gamma(a)\Gamma(b)}{\Gamma(a + b)}$ (@eq:cl-beta-gamma) cho @eq:sdist-f-density.
 
 Với phân phối beta, để ý rằng $Y = \frac{mF}{mF + n} = \frac{U}{U + V}$. Ánh xạ $x \mapsto y = \frac{mx}{mx + n}$ tăng từ $(0, \infty)$ lên $(0, 1)$, với ánh xạ ngược $x = \frac nm \frac{y}{1 - y}$ và $\frac{dx}{dy} = \frac nm \frac{1}{(1 - y)^2}$. Ngoài ra $1 + \frac mn x = \frac{1}{1 - y}$. Vậy $Y$ có mật độ
-$$ f_{m,n}\Big(\frac nm \frac{y}{1 - y}\Big) \frac nm \frac{1}{(1 - y)^2} = \frac{1}{\mathrm{B}(\frac m2, \frac n2)} \Big(\frac{y}{1 - y}\Big)^{m/2 - 1} (1 - y)^{(m+n)/2} \frac{1}{(1 - y)^2} = \frac{y^{m/2 - 1}(1 - y)^{n/2 - 1}}{\mathrm{B}(\frac m2, \frac n2)} , $$
+$$ \begin{aligned} f_{m,n}\Big(\frac nm \frac{y}{1 - y}\Big) \frac nm \frac{1}{(1 - y)^2} &= \frac{1}{\mathrm{B}(\frac m2, \frac n2)} \Big(\frac{y}{1 - y}\Big)^{m/2 - 1} (1 - y)^{(m+n)/2} \frac{1}{(1 - y)^2} \\ &= \frac{y^{m/2 - 1}(1 - y)^{n/2 - 1}}{\mathrm{B}(\frac m2, \frac n2)} , \end{aligned} $$
 và đây là mật độ của $\operatorname{Beta}(\frac m2, \frac n2)$ (@def:beta-law).
 :::
 

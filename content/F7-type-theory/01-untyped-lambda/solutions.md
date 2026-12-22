@@ -116,7 +116,7 @@ $$ (\lambda y.\lambda z.K z(y z))K \to_\beta (\lambda y.\lambda z.(\lambda y.z)(
 Both take $4$ steps. Row 13, normal order:
 $$ (\lambda x.x x)(\lambda y.(\lambda z.z)y) \to_\beta (\lambda y.(\lambda z.z)y)(\lambda y.(\lambda z.z)y) \to_\beta (\lambda z.z)(\lambda y.(\lambda z.z)y) \to_\beta \lambda y.(\lambda z.z)y \to_\beta \lambda y.y, $$
 in $4$ steps. Applicative order reduces the argument first: $(\lambda x.x x)(\lambda y.y) \to_\beta (\lambda y.y)(\lambda y.y) \to_\beta \lambda y.y$, in $3$ steps. Row 19 has one redex at each step, so the two strategies agree:
-$$ (\lambda n.\lambda f.\lambda x.f(n f x))(\lambda f.\lambda x.f x) \to_\beta \lambda f.\lambda x.f((\lambda f.\lambda x.f x)f x) \to_\beta \lambda f.\lambda x.f((\lambda x.f x)x) \to_\beta \lambda f.\lambda x.f(f x), $$
+$$ \begin{aligned} (\lambda n.\lambda f.\lambda x.f(n f x))(\lambda f.\lambda x.f x) &\to_\beta \lambda f.\lambda x.f((\lambda f.\lambda x.f x)f x) \\ &\to_\beta \lambda f.\lambda x.f((\lambda x.f x)x) \to_\beta \lambda f.\lambda x.f(f x), \end{aligned} $$
 in $3$ steps. The commands `go run ./F7/ulc/cmd/ulc 'S K K'` and `go run ./F7/ulc/cmd/ulc -a 'S K K'`, run in `examples`, print these traces, and so do the commands for the other two rows.
 :::
 

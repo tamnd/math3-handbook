@@ -20,7 +20,7 @@ This argument uses quadratic reciprocity, because the rule for $5$ does. It is c
 Now take $x^3 \equiv 2 \pmod p$. The number of solutions for the primes from $5$ to $43$ is as follows.
 
 | $p$ | 5 | 7 | 11 | 13 | 17 | 19 | 23 | 29 | 31 | 37 | 41 | 43 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | solutions | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 1 | 3 | 0 | 1 | 3 |
 
 There are three kinds of primes now. One kind is easy. If $p \equiv 2 \pmod 3$, then $3$ is prime to the order $p - 1$ of the group $\mathbb{F}_p^\times$. So cubing is a bijection of $\mathbb{F}_p$, and there is one solution. If $p \equiv 1 \pmod 3$, then $\mathbb{F}_p$ contains three cube roots of $1$, and there are three solutions or none.

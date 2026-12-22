@@ -6,7 +6,7 @@ By @lem:ri-lower-upper each upper sum is an upper bound of the set of all lower 
 
 ::: definition def:ri-lower-upper-integral (Lower and upper integral)
 Let $f$ be bounded on $[a, b]$. The **lower integral** and the **upper integral** of $f$ on $[a, b]$ are
-$$ L(f) = \sup \{ L(f, P) : P \text{ a partition of } [a, b] \} , \qquad U(f) = \inf \{ U(f, P) : P \text{ a partition of } [a, b] \} . $$
+$$ \begin{gathered} L(f) = \sup \{ L(f, P) : P \text{ a partition of } [a, b] \} , \\ U(f) = \inf \{ U(f, P) : P \text{ a partition of } [a, b] \} . \end{gathered} $$
 :::
 
 ::: proposition prop:ri-lower-le-upper (The lower integral is at most the upper integral)

@@ -1,7 +1,7 @@
 ---
 title: Một phép tính không có vòng lặp
 source: content/F7-type-theory/04-cut-elimination/06-cutel-g4ip.md
-source_hash: "cbc06cd9"
+source_hash: "faf4e756"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Quy tắc $\mathrm{L}{\to}{\to}$ là quy tắc loại bỏ vòng lặp. Nó nói
 ## Phép tìm kiếm dừng
 
 Ta gán cho mỗi công thức một trọng số:
-$$ w(p) = w(\bot) = 1, \quad w(A \wedge B) = w(A) + w(B) + 2, \quad w(A \vee B) = w(A) + w(B) + 1, \quad w(A \to B) = w(A) + w(B) + 1. $$
+$$ \begin{gathered} w(p) = w(\bot) = 1, \quad w(A \wedge B) = w(A) + w(B) + 2, \\ w(A \vee B) = w(A) + w(B) + 1, \quad w(A \to B) = w(A) + w(B) + 1. \end{gathered} $$
 Cho $M$ và $N$ là hai đa tập hữu hạn gồm các số. Ta viết $N \prec M$ nếu $N$ nhận được từ $M$ bằng cách bỏ đi ít nhất một phần tử, và thêm vào, với mỗi phần tử bị bỏ, hữu hạn phần tử nhỏ hơn nó. *Trọng số* của một dãy suy diễn $\Gamma \Rightarrow C$ là đa tập các trọng số của các công thức của $\Gamma$ và của $C$.
 
 ::: theorem thm:cutel-g4ip-terminates (G4ip dừng)

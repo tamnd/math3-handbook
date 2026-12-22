@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-type-theory/04-cut-elimination/solutions.md
-source_hash: "a6186568"
+source_hash: "8159276b"
 translator: agent
 reviewed_by: ""
 ---
@@ -164,7 +164,7 @@ Mỗi dòng cho thấy kết luận của quy tắc của nó, với các công 
 :::
 
 ::: solution exr:cutel-growth-g4ip
-`seq -growth 12` cho cột $1, 9, 27, 75, 195, 483, 1155, 2691, 6147, 13827, 30723, 67587, 147459$. Các thương $(g_n - 3)/2^n = 3n$ gợi ý
+`seq -growth 12` cho cột $1$, $9$, $27$, $75$, $195$, $483$, $1155$, $2691$, $6147$, $13827$, $30723$, $67587$, $147459$. Các thương $(g_n - 3)/2^n = 3n$ gợi ý
 $$ g_n = 3n \cdot 2^n + 3 \qquad (n \geq 1), $$
 và công thức đúng với mọi $n$ từ $1$ đến $12$: chẳng hạn $g_{12} = 36 \cdot 4096 + 3 = 147459$. Nó không đúng với $n = 0$, khi phép suy dẫn chỉ là một tiên đề. Tỉ số $g_n / (10 \cdot 2^n - 9)$ tiến ra vô cực như $3n/10$, nên các phép suy dẫn của bộ chứng minh lớn hơn các phép suy dẫn không có cắt của @prop:cutel-growth một thừa số tăng theo $n$. Đây là một phép đo của một bộ chứng minh trên một họ; ta không chứng minh công thức này.
 :::

@@ -119,7 +119,7 @@ Let $\varphi$ be a formula in which only variables, $\neg$ and $\leftrightarrow$
 
 ::: exercise exr:plf-post {level=4 source=post1921}
 Emil Post studied the propositional part of *Principia Mathematica*. Its formulas use $\neg$ and $\vee$, with $\varphi \to \psi$ an abbreviation for $\neg \varphi \vee \psi$. The theorems are the formulas derived from five axioms by two rules. The axioms are
-$$ (p \vee p) \to p, \quad q \to (p \vee q), \quad (p \vee q) \to (q \vee p), \quad (p \vee (q \vee r)) \to (q \vee (p \vee r)), \quad (q \to r) \to ((p \vee q) \to (p \vee r)) . $$
+$$ \begin{gathered} (p \vee p) \to p, \quad q \to (p \vee q), \quad (p \vee q) \to (q \vee p), \\ (p \vee (q \vee r)) \to (q \vee (p \vee r)), \quad (q \to r) \to ((p \vee q) \to (p \vee r)) . \end{gathered} $$
 The rules are substitution (from $\varphi$ derive $\varphi[\psi/p]$) and modus ponens (from $\varphi$ and $\varphi \to \psi$ derive $\psi$).
 
 1. Prove that each axiom is a tautology.

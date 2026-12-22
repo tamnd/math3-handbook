@@ -1,7 +1,7 @@
 ---
 title: "Một quy luật modulo 20"
 source: content/T2-algebraic-number-theory/04-ramification/01-ramk-opening.md
-source_hash: "c7e8d6d2"
+source_hash: "64fe1a4b"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Lập luận này dùng luật thuận nghịch bậc hai, vì quy tắc cho $5$
 Bây giờ lấy $x^3 \equiv 2 \pmod p$. Số nghiệm với các số nguyên tố từ $5$ tới $43$ như sau.
 
 | $p$ | 5 | 7 | 11 | 13 | 17 | 19 | 23 | 29 | 31 | 37 | 41 | 43 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | số nghiệm | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 1 | 3 | 0 | 1 | 3 |
 
 Bây giờ có ba loại số nguyên tố. Một loại thì dễ. Nếu $p \equiv 2 \pmod 3$ thì $3$ nguyên tố cùng nhau với cấp $p - 1$ của nhóm $\mathbb{F}_p^\times$. Vậy phép lấy lập phương là một song ánh của $\mathbb{F}_p$, và có đúng một nghiệm. Nếu $p \equiv 1 \pmod 3$ thì $\mathbb{F}_p$ chứa ba căn bậc ba của $1$, và có ba nghiệm hoặc không có nghiệm nào.

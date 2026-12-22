@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu cho bài toán quy hoạch tuyến tính"
 source: content/C4-optimization/05-linear-programming/06-lpsx-duality.md
-source_hash: "87c27b78"
+source_hash: "6f28407f"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Khi đó bài toán @eq:lpsx-standard được gọi là bài toán gốc. Giá 
 :::
 
 Bài toán đối ngẫu có một biến cho mỗi phương trình của bài toán gốc và một ràng buộc cho mỗi biến của bài toán gốc. Với một bài toán có bất đẳng thức, cách ghép cặp này vẫn đúng. Bài toán gốc và bài toán đối ngẫu
-$$ \text{cực tiểu hóa } \langle c, x \rangle \ \text{ với ràng buộc } \ Ax \ge b , \ x \ge 0 \qquad \text{và} \qquad \text{cực đại hóa } \langle b, y \rangle \ \text{ với ràng buộc } \ A^{\mathsf T} y \le c , \ y \ge 0 $$ {#eq:lpsx-dual-inequality}
+$$ \begin{gathered} \text{cực tiểu hóa } \langle c, x \rangle \ \text{ với ràng buộc } \ Ax \ge b , \ x \ge 0 \\ \text{và} \qquad \text{cực đại hóa } \langle b, y \rangle \ \text{ với ràng buộc } \ A^{\mathsf T} y \le c , \ y \ge 0 \end{gathered} $$ {#eq:lpsx-dual-inequality}
 là một cặp, vì các biến bù của $Ax - s = b$ thêm các cột $-e_i$ vào ma trận, và các ràng buộc $-y_i \le 0$ của chúng cho $y \ge 0$. Tổng quát, các quy tắc như sau, cho một bài toán gốc cực tiểu hóa.
 
 | Bài toán gốc | Bài toán đối ngẫu |

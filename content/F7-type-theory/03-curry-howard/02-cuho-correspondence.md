@@ -7,7 +7,7 @@ This section matches the derivations of natural deduction with the typed terms o
 ## Two systems side by side
 
 Here are the rules for implication in F2 and the typing rules for $\lambda$ and application in Chapter 2:
-$$ \dfrac{\begin{matrix} [A]^{n} \\ \vdots \\ B \end{matrix}}{A \to B}\ {\to}\mathrm{I}^{n} \qquad \dfrac{A \to B \quad A}{B}\ {\to}\mathrm{E} \qquad\qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} $$
+$$ \begin{gathered} \dfrac{\begin{matrix} [A]^{n} \\ \vdots \\ B \end{matrix}}{A \to B}\ {\to}\mathrm{I}^{n} \qquad \dfrac{A \to B \quad A}{B}\ {\to}\mathrm{E} \\[8pt] \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} \end{gathered} $$
 If we erase the terms and the contexts from the typing rules, we get the rules of logic. The terms record what the derivation does. A variable $x$ in the context is an assumption, and the rule var, which derives $\Gamma \vdash x : A$ when $x : A$ is in $\Gamma$, is the leaf $A$ of a derivation. The rule ${\to}\mathrm{I}$ removes $x$ from the context, and the $\lambda$ binds it: this is the discharge of the assumptions with the label $n$. The rule ${\to}\mathrm{E}$ is modus ponens, and the application $M N$ records which derivation of $A \to B$ and which derivation of $A$ it combines.
 
 The name of a variable plays the part of a label. Two assumptions of the same formula with different labels can be discharged by different rules, and the variables keep them apart. The formula $p \to p \to p$ has two derivations that differ only in their labels: in one, the rule ${\to}\mathrm{I}^{1}$ at the bottom discharges the leaf $p$; in the other, the upper rule ${\to}\mathrm{I}^{2}$ discharges it. They are the terms $\lambda x{:}p.\lambda y{:}p.x$ and $\lambda x{:}p.\lambda y{:}p.y$, which are different functions.
@@ -16,7 +16,7 @@ The name of a variable plays the part of a label. Two assumptions of the same fo
 
 ::: definition def:cuho-proof-term (Proof term)
 A [[proof-term|proof term]] is a term in the style of Church of Chapter 2 whose types are formulas, built by the grammar
-$$ M ::= x \mid \lambda x{:}A.M \mid M N \mid \langle M, N \rangle \mid \operatorname{fst} M \mid \operatorname{snd} M \mid \operatorname{inl}_B M \mid \operatorname{inr}_A M \mid \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \mid \operatorname{abort}_A M. $$
+$$ \begin{aligned} M ::= {} & x \mid \lambda x{:}A.M \mid M N \mid \langle M, N \rangle \mid \operatorname{fst} M \mid \operatorname{snd} M \mid \operatorname{inl}_B M \mid \operatorname{inr}_A M \\ &\mid \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \mid \operatorname{abort}_A M. \end{aligned} $$
 The typing rules are var, ${\to}\mathrm{I}$ and ${\to}\mathrm{E}$ of @def:stlc-typing, the rules of @sec:stlc-rules for products and sums with $A \wedge B$ written for $A \times B$ and $A \vee B$ for $A + B$, and one rule for $\bot$:
 $$ \dfrac{\Gamma \vdash M : \bot}{\Gamma \vdash \operatorname{abort}_A M : A}\ {\bot}\mathrm{E} $$
 A proof term of $A$ in the context $\Gamma$ is a term $M$ with $\Gamma \vdash M : A$.

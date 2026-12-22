@@ -10,7 +10,7 @@ Classically $\neg\neg A$ and $A$ are equivalent, but intuitionistically $\neg\ne
 
 ::: definition def:cuho-negative (Negative translation)
 The **negative translation** $A^{\mathrm{N}}$ of a formula $A$ is defined by induction on $A$:
-$$ p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedge B)^{\mathrm{N}} = A^{\mathrm{N}} \wedge B^{\mathrm{N}}, \qquad (A \to B)^{\mathrm{N}} = A^{\mathrm{N}} \to B^{\mathrm{N}}, \qquad (A \vee B)^{\mathrm{N}} = \neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}}). $$
+$$ \begin{gathered} p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedge B)^{\mathrm{N}} = A^{\mathrm{N}} \wedge B^{\mathrm{N}}, \\ (A \to B)^{\mathrm{N}} = A^{\mathrm{N}} \to B^{\mathrm{N}}, \qquad (A \vee B)^{\mathrm{N}} = \neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}}). \end{gathered} $$
 For a set $\Gamma$ of formulas, $\Gamma^{\mathrm{N}}$ is the set of the translations of its formulas.
 :::
 
@@ -38,7 +38,7 @@ func Negative(a *Prop) *Prop {
 ```
 
 The translation of the excluded middle $p \vee \neg p$ is $\neg(\neg\neg\neg p \wedge \neg\neg\neg\neg p)$, and the search of @sec:cuho-inhabitation finds the term
-$$ \lambda x_1{:}\neg\neg\neg p \wedge \neg\neg\neg\neg p.\operatorname{fst} x_1 (\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(\operatorname{snd} x_1 (\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))). $$
+$$ \begin{aligned} &\lambda x_1{:}\neg\neg\neg p \wedge \neg\neg\neg\neg p.\operatorname{fst} x_1 \\ &\quad (\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(\operatorname{snd} x_1 (\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))). \end{aligned} $$
 The translation of $\neg\neg p \to p$ is $\neg\neg\neg\neg p \to \neg\neg p$, with the term $\lambda x_1{:}\neg\neg\neg\neg p.\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(x_1(\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))$.
 
 The step that makes the translation work is a lemma about double negation. A formula $B$ is *stable* if $\vdash_{\mathrm{i}} \neg\neg B \to B$.

@@ -20,7 +20,7 @@ Decide whether the sets have distinct representatives. Give the representatives,
 ::: exercise exr:match-gs-run {level=1}
 1. Run @alg:gale-shapley on the lists of @fig:stable-blocking with the receivers as proposers. Show that the result is the matching of @fig:gale-shapley-rounds.
 2. Four proposers $a$, $b$, $c$, $d$ and four receivers $1$, $2$, $3$, $4$ have the lists
-$$ a\colon 1, 2, 3, 4 \quad b\colon 1, 4, 3, 2 \quad c\colon 2, 1, 3, 4 \quad d\colon 4, 2, 3, 1 \qquad 1\colon d, c, b, a \quad 2\colon a, c, d, b \quad 3\colon b, a, d, c \quad 4\colon c, b, a, d . $$
+$$ \begin{gathered} a\colon 1, 2, 3, 4 \quad b\colon 1, 4, 3, 2 \quad c\colon 2, 1, 3, 4 \quad d\colon 4, 2, 3, 1 \\ 1\colon d, c, b, a \quad 2\colon a, c, d, b \quad 3\colon b, a, d, c \quad 4\colon c, b, a, d . \end{gathered} $$
 Run the algorithm with $a$, $b$, $c$, $d$ as proposers, and count the proposals. Then run it with $1$, $2$, $3$, $4$ as proposers. Are the two results the same?
 :::
 

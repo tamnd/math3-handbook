@@ -13,7 +13,7 @@ The problem @eq:lpsx-standard is then called the primal problem. Its value is $p
 :::
 
 The dual has one variable for each equation of the primal and one constraint for each variable of the primal. For a problem with inequalities the same pairing holds. The primal and the dual
-$$ \text{minimize } \langle c, x \rangle \ \text{ s.t. } \ Ax \ge b , \ x \ge 0 \qquad \text{and} \qquad \text{maximize } \langle b, y \rangle \ \text{ s.t. } \ A^{\mathsf T} y \le c , \ y \ge 0 $$ {#eq:lpsx-dual-inequality}
+$$ \begin{gathered} \text{minimize } \langle c, x \rangle \ \text{ s.t. } \ Ax \ge b , \ x \ge 0 \\ \text{and} \qquad \text{maximize } \langle b, y \rangle \ \text{ s.t. } \ A^{\mathsf T} y \le c , \ y \ge 0 \end{gathered} $$ {#eq:lpsx-dual-inequality}
 are a pair, since the surplus variables of $Ax - s = b$ add the columns $-e_i$ to the matrix, and their constraints $-y_i \le 0$ make $y \ge 0$. In general the rules are these, for a primal problem that minimizes.
 
 | Primal | Dual |

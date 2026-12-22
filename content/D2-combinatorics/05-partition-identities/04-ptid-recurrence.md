@@ -70,7 +70,7 @@ for m := 1; m <= n; m++ {
 ```
 
 The tests compare `Numbers` with the product of the series $1/(1 - q^j)$ for $n \le 1000$, and with the number of partitions listed one by one for $n \le 30$. They also check the values
-$$ p(100) = 190569292 , \quad p(200) = 3972999029388 , \quad p(1000) = 24061467864032622473692149727991 . $$
+$$ \begin{gathered} p(100) = 190569292 , \quad p(200) = 3972999029388 , \\ p(1000) = 24061467864032622473692149727991 . \end{gathered} $$
 D1 computed $p(n)$ in `examples/D1/partitions` by the product. That program and this one agree, and the theorem of the previous section explains why.
 
 ## MacMahon's table
