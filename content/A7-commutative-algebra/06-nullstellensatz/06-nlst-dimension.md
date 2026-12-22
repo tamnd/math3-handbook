@@ -2,11 +2,9 @@
 title: The dimension of an affine algebra
 ---
 
-Chapter 1 defined the dimension of a ring by chains of prime ideals. A5 defined the transcendence degree of a field extension by counting independent elements. For an affine domain the two numbers agree. In this section $A$ is an affine domain over a field $k$, and $K$ is its field of fractions. If $A = k[a_1, \dots, a_n]$, then $K = k(a_1, \dots, a_n)$. By A5, @thm:aclo-degree-invariant, some of the $a_i$ form a transcendence basis of $K$ over $k$. So $d = \operatorname{trdeg}_k K$ is at most $n$.
+For an affine domain, the dimension by chains of primes (Chapter 1) equals the transcendence degree of its field of fractions (A5). In this section $A = k[a_1, \dots, a_n]$ is an affine domain over a field $k$, and $K = k(a_1, \dots, a_n)$ is its field of fractions. By A5, @thm:aclo-degree-invariant, some of the $a_i$ form a transcendence basis of $K$ over $k$. So $d = \operatorname{trdeg}_k K$ is at most $n$.
 
 ## Two lemmas
-
-The first lemma compares $A$ with a quotient. It gives the upper bound for the length of chains.
 
 ::: lemma lem:nlst-dimension-drop (The transcendence degree drops)
 Let $A$ be an affine domain over $k$ and $\mathfrak{p} \neq (0)$ a prime ideal of $A$. The field of fractions of $A/\mathfrak{p}$ has a smaller transcendence degree over $k$ than the field of fractions of $A$.
@@ -19,8 +17,6 @@ Suppose that $e = d$. Then $g_1, \dots, g_d$ form a transcendence basis of $K$ o
 $$ c_0 + c_1 h + \dots + c_s h^s = 0 , \qquad c_i \in k[g_1, \dots, g_d] , $$
 with $c_s \neq 0$. Choose one with $s$ as small as possible. Then $s \geq 1$. Also $c_0 \neq 0$, since otherwise we could divide by $h$ in the domain $A$. Modulo $\mathfrak{p}$ the relation says that the class of $c_0$ is $0$. But $c_0$ is a nonzero polynomial in $g_1, \dots, g_d$, and their classes are algebraically independent, a contradiction. So $e < d$.
 :::
-
-The second lemma says that the degree drops by exactly one when no prime is skipped. Here normalization and going down do the work.
 
 ::: lemma lem:nlst-height-one (Primes of height one)
 Let $A$ be an affine domain over $k$ whose field of fractions has transcendence degree $d$ over $k$. Let $\mathfrak{p}$ be a prime ideal of height $1$. Then the field of fractions of $A/\mathfrak{p}$ has transcendence degree $d - 1$ over $k$.
@@ -50,7 +46,7 @@ Let $d = \operatorname{trdeg}_k K$, and let $\mathfrak{p}_0 \subsetneq \mathfrak
 Let the chain be maximal. We show $m = d$ by induction on $d$. If $d = 0$, then $A$ is algebraic, hence integral, over the field $k$. So $A$ is a field by @prop:intx-field, and $m = 0$. Let $d \geq 1$. We have $\mathfrak{p}_0 = (0)$. If $m = 0$, then $(0)$ is a maximal ideal and $A$ is a field. By @thm:nlst-zariski it is a finite extension of $k$, so $d = 0$, a contradiction. So $m \geq 1$, and $\mathfrak{p}_1$ has height $1$, since no prime lies strictly between $(0)$ and $\mathfrak{p}_1$. By @lem:nlst-height-one the affine domain $A/\mathfrak{p}_1$ has transcendence degree $d - 1$. The primes $\mathfrak{p}_1/\mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_m/\mathfrak{p}_1$ form a maximal chain in it. By induction $m - 1 = d - 1$.
 :::
 
-This keeps the promise of A5, where the dimension of a variety was announced as a transcendence degree. For an irreducible variety $X$ over an algebraically closed field, $\dim k[X]$ is the transcendence degree of the field of fractions of $k[X]$, the largest number of algebraically independent functions on $X$.
+For an irreducible variety $X$ over an algebraically closed field, $\dim k[X]$ is the largest number of algebraically independent functions on $X$.
 
 ::: corollary cor:nlst-polynomial-dimension (Dimension of a polynomial ring)
 Let $k$ be a field and $P = k[x_1, \dots, x_n]$.
@@ -66,11 +62,11 @@ Let $k$ be a field and $P = k[x_1, \dots, x_n]$.
 3. By @cor:intx-dimension, $\dim A = \dim k[y_1, \dots, y_d]$, which is $d$ by part 1. By @prop:nlst-finite-field-normalization some such $d$ is at most $n$.
 :::
 
+@fig:nlst-chain draws the chain of @eq:prsp-poly-chain for $n = 3$, with the variables in the order $z$, $y$, $x$.
+
 ::: figure fig:nlst-chain {fig=a7-nlst-chain width=0.8}
 A maximal chain of primes in $k[x, y, z]$ and the varieties that belong to it. The primes $(0) \subsetneq (z) \subsetneq (y, z) \subsetneq (x, y, z)$ grow, and the varieties shrink from the space to a plane, a line and a point. The chain has length $3$.
 :::
-
-Chapter 1 could only show that $\dim k[x_1, \dots, x_n] \geq n$, by the chain of @eq:prsp-poly-chain, which @fig:nlst-chain draws for $n = 3$.
 
 ::: example ex:nlst-plane-primes (All primes of $k[x, y]$)
 By the corollary a prime of $k[x, y]$ has height $0$, $1$ or $2$. Those of height $0$ and $1$ are $(0)$ and the ideals $(f)$ with $f$ irreducible. A prime of height $2$ is maximal, since $\dim k[x, y] = 2$. If $k$ is algebraically closed, it is $(x - a, y - b)$ for a point $(a, b)$. So @fig:prsp-spec-plane shows all points of $\operatorname{Spec} k[x, y]$, as Chapter 1 claimed. They are the plane, the irreducible curves and the closed points.
@@ -92,11 +88,11 @@ We prove part 2 first. Let $s$ be the length of such a chain from $\mathfrak{p}$
 For part 1, take a chain from $(0)$ to $\mathfrak{p}$ of length $\operatorname{ht}\mathfrak{p}$. No prime can be added to it, so part 2 gives $\operatorname{ht}\mathfrak{p} = \dim A - \dim A/\mathfrak{p}$.
 :::
 
-A ring in which all such chains between two given primes have the same finite length is called *catenary*. The proposition sharpens @eq:prsp-height-dim, which gave only the inequality $\operatorname{ht}\mathfrak{p} + \dim A/\mathfrak{p} \leq \dim A$.
+A ring in which all such chains between two given primes have the same finite length is called *catenary*. The proposition turns the inequality @eq:prsp-height-dim into an equality for affine domains.
 
-The domain condition matters. Let $A = k[x, y, z]/(xy, xz)$, the ring of the plane $x = 0$ together with the line $y = z = 0$. Chapter 1 found its minimal primes $(x)$ and $(y, z)$. The quotients by them are $k[y, z]$ and $k[x]$, of dimensions $2$ and $1$. So $\dim A = 2$. The maximal ideal $\mathfrak{m} = (x - 1, y, z)$ contains only the minimal prime $(y, z)$, and it has height $1$. So $\operatorname{ht}\mathfrak{m} + \dim A/\mathfrak{m} = 1 < 2$, and $A$ has maximal chains of the lengths $1$ and $2$ (@exr:nlst-plane-line).
+The domain condition matters. The ring $k[x, y, z]/(xy, xz)$ of a plane and a line has maximal chains of the lengths $2$ and $1$, and @eq:nlst-height-dim fails at the points of the line outside the plane (@exr:nlst-plane-line).
 
-For an ideal $I$ of any affine algebra $A$, a chain of primes of $A/I$ is a chain of primes of $A$, so $\dim A/I \leq \dim A$. For the dimension $0$, part 3 of the corollary gives a simple answer. An affine algebra $A \neq 0$ has dimension $0$ exactly when it is a finite algebra over $k$. This links the affine algebras to the Artinian rings of Chapter 3.
+For an ideal $I$ of an affine algebra $A$ we have $\dim A/I \leq \dim A$, since the primes of $A/I$ are primes of $A$. By part 3 of the corollary, an affine algebra $A \neq 0$ has dimension $0$ exactly when it is a finite algebra over $k$.
 
 ::: check chk:nlst-dimension
 1. What is the dimension of $k[x, y, z]/(xz - y^2)$? Name a maximal chain of primes in it that starts with $(0)$ and contains the class of $(x, y)$.

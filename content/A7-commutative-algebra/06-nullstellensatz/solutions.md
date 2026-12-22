@@ -80,6 +80,7 @@ For $k = \mathbb{F}_2$ the step from $r(a) = 0$ for all $a$ to $r = 0$ fails. Th
 1. From $J \subseteq \operatorname{rad}(J)$ we get $V(\operatorname{rad}(J)) \subseteq V(J)$. Let $a \in V(J)$ and $f \in \operatorname{rad}(J)$, with $f^N \in J$. Then $f(a)^N = 0$, so $f(a) = 0$. This proves equality. The same step shows that $f^N \in I(X)$ implies $f \in I(X)$, so $I(X)$ is radical.
 2. Let $X = V(J)$. Every element of $J$ vanishes on $X$, so $J \subseteq I(X)$ and $V(I(X)) \subseteq V(J) = X$. The inclusion $X \subseteq V(I(X))$ holds by definition. So $V(I(X)) = X$. For a radical ideal $J$, @thm:nlst-strong gives $I(V(J)) = J$.
 3. A polynomial vanishes on $X \cup Y$ exactly when it vanishes on $X$ and on $Y$. A point is a zero of $I(X) + I(Y)$ exactly when it is a zero of both ideals. So $V(I(X) + I(Y)) = X \cap Y$, and @thm:nlst-strong gives $I(X \cap Y) = \operatorname{rad}(I(X) + I(Y))$. For the parabola and the line, $I(X) + I(Y) = (y - x^2, y) = (x^2, y)$. It does not contain $x$. The intersection is the origin, with the ideal $(x, y)$.
+4. Let $X \subseteq Y$. A polynomial that vanishes on $Y$ vanishes on $X$, so $I(Y) \subseteq I(X)$. Let $J \subseteq J'$. A zero of $J'$ is a zero of $J$, so $V(J') \subseteq V(J)$. Now let $X$ be irreducible. It is not empty, so $1 \notin I(X)$. If $fg \in I(X)$, then $X$ is the union of $X \cap V(f)$ and $X \cap V(g)$. One of them is $X$, so $f \in I(X)$ or $g \in I(X)$. Conversely, let $I(X)$ be prime. Then $X \neq \emptyset$. Suppose that $X = W_1 \cup W_2$ with varieties $W_1$ and $W_2$. By part 3, $I(W_1)\,I(W_2) \subseteq I(W_1) \cap I(W_2) = I(X)$. So $I(W_i) \subseteq I(X)$ for some $i$. As $W_i \subseteq X$, the two ideals are equal, and $W_i = X$ by part 2. Last, @thm:nlst-weak says that the maximal ideals are the $\mathfrak{m}_a$, and $\mathfrak{m}_a = I(\{a\})$.
 :::
 
 ::: solution exr:nlst-radical
@@ -138,7 +139,7 @@ So $A \cong \mathbb{Q}[u, v][z]/(z^3 + (u + v)z^2 + uvz - 1)$. The polynomial is
 2. Put $z = 1/t$. From $f_3 = 0$ we get $y = t^{d-1}$. From $f_2 = 0$ we get $x = y^d t^{d-1} = t^{d(d-1) + (d-1)} = t^{d^2-1}$. So $a = d^2 - 1$ and $b = d - 1$.
 3. The substitution turns the certificate into
 $$ 1 = g_1(t^{d^2-1}, t^{d-1}, 1/t) \cdot t^{d(d^2-1)} . $$
-So $t^{-(d^3-d)}$ occurs in the first factor. A monomial $x^\alpha y^\beta z^\gamma$ becomes $t^{(d^2-1)\alpha + (d-1)\beta - \gamma}$. Hence some monomial of $g_1$ has $\gamma \geq d^3 - d$, and $\deg g_1 \geq d^3 - d$. So $\deg(g_1f_1) \geq d^3$. For $d \geq 3$ this is the bound $\max(3, d)^3$ of @eq:nlst-kollar, so that bound cannot be improved for $n = 3$.
+So $t^{-(d^3-d)}$ occurs in the first factor. A monomial $x^\alpha y^\beta z^\gamma$ becomes $t^{(d^2-1)\alpha + (d-1)\beta - \gamma}$. Hence some monomial of $g_1$ has $\gamma \geq d^3 - d$, and $\deg g_1 \geq d^3 - d$. So $\deg(g_1f_1) \geq d^3$. For $d \geq 3$ this is the bound $\max(3, d)^3$ of @eq:nlst-kollar, so that bound cannot be improved for $n = 3$. For $d = 2$ the example needs degree $8$, and the bound is $27$.
 :::
 
 ::: solution exr:nlst-hilbert
@@ -160,7 +161,7 @@ We have $p(c_1) = \lambda_1 \prod_{i \neq 1}(c_1 - c_i) \neq 0$, so $p \neq 0$. 
 :::
 
 ::: solution exr:nlst-compute
-For $h = y^2$ there is nothing with $N = 0$. With $N = 1$ the program prints $a = 1$ and $b = -x - 1$. Indeed
+For $h = y^2$ there is nothing with $N = 0$. With $N = 1$ the program prints $u = 1$ and $v = -x - 1$. Indeed
 $$ (x^2 + y^2 - 1) - (x + 1)(x - 1) = y^2 . $$
 For $h = y$ it finds nothing with $N \leq 4$. This proves nothing about larger $N$. For a proof, set $x = 1$. This sends $f$ to $y^2$ and $g$ to $0$, so every element of $(f, g)$ becomes a multiple of $y^2$. The polynomial $y$ stays $y$, which is not such a multiple.
 

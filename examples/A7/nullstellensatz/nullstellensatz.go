@@ -249,9 +249,9 @@ func first(r map[int]*big.Rat) int {
 	return j
 }
 
-// Combination returns polynomials a and b of total degree at most N with h = a f + b g, or ok = false when there are
+// Combination returns polynomials a and b of total degree at most N with h = u f + v g, or ok = false when there are
 // none.
-func Combination(h, f, g Poly, N int) (a, b Poly, ok bool) {
+func Combination(h, f, g Poly, N int) (u, v Poly, ok bool) {
 	// region certificate
 	mons := Monomials(vars(f, g, h), N) // the monomials of total degree at most N
 	var cols []Poly                     // the products (monomial)*f, then (monomial)*g
@@ -262,19 +262,19 @@ func Combination(h, f, g Poly, N int) (a, b Poly, ok bool) {
 	}
 	c, ok := solve(cols, h) // one linear equation for each monomial that occurs
 	if !ok {
-		return nil, nil, false // no a and b of degree at most N
+		return nil, nil, false // no u and v of degree at most N
 	}
-	a, b = make(Poly), make(Poly)
+	u, v = make(Poly), make(Poly)
 	for i, m := range mons {
-		a.add(m, c[i])
-		b.add(m, c[len(mons)+i])
+		u.add(m, c[i])
+		v.add(m, c[len(mons)+i])
 	}
-	return a, b, true
+	return u, v, true
 	// endregion
 }
 
-// Certificate returns a and b of total degree at most N with 1 = a f + b g, or ok = false when there are none.
-func Certificate(f, g Poly, N int) (a, b Poly, ok bool) {
+// Certificate returns u and v of total degree at most N with 1 = u f + v g, or ok = false when there are none.
+func Certificate(f, g Poly, N int) (u, v Poly, ok bool) {
 	return Combination(New(Term{1, Mono{}}), f, g, N)
 }
 

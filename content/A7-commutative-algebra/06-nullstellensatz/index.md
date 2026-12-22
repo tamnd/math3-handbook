@@ -8,7 +8,7 @@ The equation $x^2 + y^2 + 1 = 0$ has no real solution, since the left side is at
 The solutions of $x^2 + y^2 + 1 = 0$. The real plane, on the left, contains none. On the right is a slice of $\mathbb{C}^2$, the points $(s, it)$ with $s$ and $t$ real. There the equation reads $t^2 - s^2 = 1$, a hyperbola through $(0, i)$ and $(0, -i)$.
 :::
 
-The answer of this chapter is Hilbert's Nullstellensatz, the theorem of zeros. Over an algebraically closed field, a system $f_1 = \dots = f_m = 0$ has no solution only when some combination $g_1 f_1 + \dots + g_m f_m$ equals $1$. A polynomial that vanishes at every solution has a power in the ideal. So the varieties of A4 and the radical ideals of a polynomial ring are two descriptions of the same objects. The proof rests on a fact about fields, Zariski's lemma. The same methods give the dimension of a variety, and the finite residue fields of $\mathbb{Z}[x_1, \dots, x_n]$.
+The answer is Hilbert's Nullstellensatz, the theorem of zeros. Over an algebraically closed field, a system $f_1 = \dots = f_m = 0$ has no solution only when some combination $g_1 f_1 + \dots + g_m f_m$ equals $1$. A polynomial that vanishes at every solution has a power in the ideal. The proof rests on a fact about fields, Zariski's lemma, which also leads to the dimension of a variety.
 
 ## Goals
 
@@ -25,4 +25,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From A4 you need [[multivariate-polynomial-ring|polynomial rings in several variables]] (Chapter 5) and [[affine-variety|affine varieties]] with the [[hilbert-basis-theorem|Hilbert basis theorem]] (Chapter 11). From A5 you need the [[algebraically-closed-field|algebraic closure]], [[algebraically-independent|algebraic independence]] and the [[transcendence-degree|transcendence degree]] (Chapter 11). From this book you need the [[prime-spectrum|spectrum]] and the [[krull-dimension|Krull dimension]] (Chapter 1), localization at the powers of one element (Chapter 2), and [[finite-algebra|finite algebras]] over a field (Chapter 3). Chapter 5 is used in every section, mainly [[integral-extension|integral extensions]], fields in an integral extension, lying over and going down.
+From A4 you need [[multivariate-polynomial-ring|polynomial rings in several variables]] (Chapter 5) and [[affine-variety|affine varieties]] with the [[hilbert-basis-theorem|Hilbert basis theorem]] (Chapter 11). From A5 you need the [[algebraically-closed-field|algebraic closure]], [[algebraically-independent|algebraic independence]] and the [[transcendence-degree|transcendence degree]] (Chapter 11). From this book you need the [[prime-spectrum|spectrum]] and the [[krull-dimension|Krull dimension]] (Chapter 1), localization at one element (Chapter 2), and [[finite-algebra|finite algebras]] over a field (Chapter 3). You also need [[integral-extension|integral extensions]] with lying over and going down (Chapter 5).

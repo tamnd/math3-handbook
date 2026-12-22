@@ -2,23 +2,25 @@
 title: Effective forms
 ---
 
-The Nullstellensatz says that a system without solutions has a certificate $1 = g_1 f_1 + \dots + g_m f_m$. The proof does not say how to find the $g_i$. To compute with it we need a bound for their degrees.
+To compute a certificate $1 = g_1 f_1 + \dots + g_m f_m$ we need a bound for the degrees of the $g_i$.
 
 ## Linear algebra in bounded degree
 
-Fix $N$, and look for $g_i$ of total degree at most $N$. The number of monomials of degree at most $N$ in $n$ variables is $\binom{n + N}{n}$. So there are $m\binom{n + N}{n}$ unknown coefficients, and @eq:nlst-certificate is one linear equation for each monomial. This is what @alg:nlst-certificate solves.
+Fix $N$, and look for $g_i$ of total degree at most $N$. The number of monomials of degree at most $N$ in $n$ variables is $\binom{n + N}{n}$. So there are $m\binom{n + N}{n}$ unknown coefficients, and @eq:nlst-certificate is one linear equation for each monomial.
 
-The linear equations have their coefficients in the field $k$ of the $f_i$. A linear system over $k$ that has a solution in a larger field also has one in $k$, since Gaussian elimination gives the same answer over both fields. So the least $N$ does not change when $k$ is replaced by $\overline{k}$. This gives a second proof of part 3 of @cor:nlst-any-field, from the theorem over $\overline{k}$.
+Gaussian elimination gives the same answer over $k$ and over $\overline{k}$. So the least $N$ does not change when $k$ is replaced by $\overline{k}$. This proves part 3 of @cor:nlst-any-field again.
 
-If a bound $N$ is known in advance from the number of variables and the degrees of the $f_i$, the search becomes a decision procedure. Solve one linear system. If it has no solution, the polynomials have a common zero over $\overline{k}$.
+If a bound $N$ is known in advance, one linear system decides whether the polynomials have a common zero over $\overline{k}$.
 
 ## Two bounds
 
 Let $f_1, \dots, f_m \in k[x_1, \dots, x_n]$ have total degrees at most $d$ and no common zero in $\overline{k}^n$. In 1926 Hermann proved that there is a certificate with
 $$ \deg(g_i f_i) \leq 2 (2d)^{2^{n-1}} \quad \text{for all } i $$ {#eq:nlst-hermann}
-[@hermann1926]. The bound is doubly exponential in $n$. Kollár proved in 1988 that there is always a certificate with
+[@hermann1926]. The bound is doubly exponential in $n$. Kollár proved in 1988 that for $n \geq 2$ there is always a certificate with
 $$ \deg(g_i f_i) \leq \max(3, d)^n $$ {#eq:nlst-kollar}
 [@kollar1988]. We state both bounds as the introduction of [@krickpardosombra2001] reports them, and we do not prove them. For $n = 3$ and $d = 3$ the first bound is $2 \cdot 6^4 = 2592$, and the second is $27$.
+
+Kollár's bound needs $n \geq 2$. Over $\mathbb{Q}$ every certificate $1 = g_1 x^4 + g_2 (x - 1)^4$ has $\deg(g_1 x^4) \geq 7$. Indeed, the derivative shows that $(x - 1)^3$ divides $4g_1 + x g_1'$, which is not zero, so $\deg g_1 \geq 3$.
 
 ## A system that needs large degrees
 
@@ -36,14 +38,16 @@ $$ g_1(t^{d-1}, 1/t) \cdot t^{d(d-1)} = 1 . $$
 So the term $t^{-d(d-1)}$ occurs in $g_1(t^{d-1}, 1/t)$. A monomial $x^i y^j$ becomes $t^{(d-1)i - j}$. So some monomial of $g_1$ has $(d - 1)i - j = -d(d-1)$, hence $j \geq d(d-1)$. This proves $\deg g_1 \geq d^2 - d$ and $\deg(g_1 f_1) \geq d^2$. For $d \geq 3$ this is Kollár's bound exactly.
 :::
 
-The substitution has a geometric meaning. The points $(t^{d-1}, 1/t)$ run along the curve $f_2 = 0$. As $t$ tends to $0$, the value $f_1 = t^{d(d-1)}$ tends to $0$ as well. So the two curves come closer and closer, but they meet only at infinity. The factor $g_1$ must grow fast enough to make up for the small value of $f_1$. The same idea with $n$ variables gives systems of degree $d$ that need $\deg(g_1 f_1) \geq d^n$. @exr:nlst-degree-three treats $n = 3$. Examples of this kind are due to Masser and Philippon, as [@krickpardosombra2001] reports.
+The points $(t^{d-1}, 1/t)$ run along the curve $f_2 = 0$, and $f_1 = t^{d(d-1)}$ tends to $0$ there as $t$ tends to $0$. So the two curves meet only at infinity, and $g_1$ must grow fast enough to make up for the small value of $f_1$. In $n$ variables the same idea gives systems of degree $d$ that need $\deg(g_1 f_1) \geq d^n$, as in @exr:nlst-degree-three for $n = 3$. Examples of this kind are due to Masser and Philippon, as [@krickpardosombra2001] reports.
 
-The tests in `examples/A7/nullstellensatz` confirm the example for $d = 2$ and $d = 3$. For $f_1 = x^2$ and $f_2 = 1 - xy$ there is no certificate with $N = 1$, and one with $N = 2$. For $f_1 = x^3$ and $f_2 = 1 - xy^2$ the search fails for $N \leq 5$ and succeeds for $N = 6$.
+The tests in `examples/A7/nullstellensatz` confirm this. For $d = 2$ there is no certificate with $N = 1$, and one with $N = 2$. For $d = 3$ the least $N$ is $6$.
 
-Bounded search is slow, since the linear systems are large. Chapter 13 computes certificates in another way. A Gröbner basis of the ideal $(f_1, \dots, f_m)$ contains a constant exactly when the ideal is the whole ring. With @lem:nlst-rabinowitsch it also decides whether a polynomial lies in the radical of an ideal.
+Bounded search is slow. Chapter 13 computes certificates with a Gröbner basis of $(f_1, \dots, f_m)$, which contains a nonzero constant exactly when the ideal is the whole ring. With @lem:nlst-rabinowitsch it also decides whether a polynomial lies in the radical of an ideal.
+
+@fig:nlst-map shows how the results of the chapter depend on each other.
 
 ::: figure fig:nlst-map {fig=a7-nlst-map width=0.95}
-The main results of the chapter. An arrow from one box to another means that the first result is used to prove the second. The accent marks Zariski's lemma. All results in the second and third columns use it, directly or through the box before them. Noether normalization is proved without it.
+The main results of the chapter. An arrow from one box to another means that the first result is used to prove the second. The accent marks Zariski's lemma, which all results in the second and third columns use. Noether normalization is proved without it.
 :::
 
 ::: check chk:nlst-effective

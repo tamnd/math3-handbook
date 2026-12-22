@@ -28,6 +28,7 @@ Prove @prop:nlst-varieties in steps, for an algebraically closed field $k$.
 1. Show that $V(J) = V(\operatorname{rad}(J))$ for every ideal $J$, and that $I(X)$ is a radical ideal for every $X \subseteq k^n$.
 2. Prove that $V$ and $I$ are inverse to each other on radical ideals and varieties.
 3. For varieties $X$ and $Y$ show that $I(X \cup Y) = I(X) \cap I(Y)$ and $I(X \cap Y) = \operatorname{rad}(I(X) + I(Y))$. Show by the parabola $y = x^2$ and the line $y = 0$ that the radical is needed.
+4. Show that the maps reverse inclusions, that $X$ is irreducible exactly when $I(X)$ is prime, and that points correspond to maximal ideals.
 :::
 
 ::: exercise exr:nlst-radical {level=2}
@@ -114,7 +115,7 @@ There is a short proof of the Nullstellensatz over an uncountable field such as 
 :::
 
 ::: exercise exr:nlst-compute {level=2 compute=true}
-Let $f = x^2 + y^2 - 1$ and $g = x - 1$ in $\mathbb{Q}[x, y]$. Use @alg:nlst-certificate to show that $y^2$ lies in $(f, g)$, and print the coefficients. Search for $y = af + bg$ with $N = 0, 1, \dots, 4$. Then prove that $y \notin (f, g)$ for every $N$, and find $V(f, g)$ and $\operatorname{rad}(f, g)$.
+Let $f = x^2 + y^2 - 1$ and $g = x - 1$ in $\mathbb{Q}[x, y]$. Use @alg:nlst-certificate to show that $y^2$ lies in $(f, g)$, and print the coefficients. Search for $y = uf + vg$ with $N = 0, 1, \dots, 4$. Then prove that $y \notin (f, g)$ for every $N$, and find $V(f, g)$ and $\operatorname{rad}(f, g)$.
 :::
 
 ::: exercise exr:nlst-lean {level=2 lean=true}

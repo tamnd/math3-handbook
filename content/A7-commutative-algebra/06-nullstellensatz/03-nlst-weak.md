@@ -22,11 +22,13 @@ Let $k$ be an algebraically closed field and $P = k[x_1, \dots, x_n]$.
 3. A certificate excludes common zeros, as @sec:nlst-opening showed. If there is no common zero, the ideal $J = (f_1, \dots, f_m)$ has $V(J) = \emptyset$. By part 2 it is not proper, so $1 \in J$.
 :::
 
+@fig:nlst-maximal shows the bijection for the plane.
+
 ::: figure fig:nlst-maximal {fig=a7-nlst-maximal width=0.85}
 Points and maximal ideals of $k[x, y]$ for an algebraically closed field $k$. Each point $(a, b)$ of the plane, on the left, is matched with the ideal $(x - a, y - b)$ of the polynomials that vanish there, on the right. There are no other maximal ideals.
 :::
 
-@fig:nlst-maximal shows the bijection for the plane. A4 asked in @sec:noeth-varieties which ideals have a zero, and the theorem is the answer. It also completes the picture of $\operatorname{Spec} k[x, y]$ in @fig:prsp-spec-plane. Its closed points are the points of the plane.
+The theorem answers the question of A4, @sec:noeth-varieties, which ideals have a zero.
 
 ## Other fields
 
@@ -35,18 +37,18 @@ For a field $k$ that is not algebraically closed, zeros appear in the algebraic 
 ::: corollary cor:nlst-any-field (Zeros over the algebraic closure)
 Let $k$ be any field, $\overline{k}$ an algebraic closure of $k$, and $P = k[x_1, \dots, x_n]$.
 
-1. Every maximal ideal of $P$ is the set of all $f \in P$ with $f(a) = 0$, for some point $a \in \overline{k}^n$.
+1. Every maximal ideal of $P$ is the set of all $f \in P$ with $f(a) = 0$, for some point $a \in \overline{k}^n$. Conversely, for every $a \in \overline{k}^n$ this set is a maximal ideal.
 2. Every proper ideal of $P$ has a zero in $\overline{k}^n$.
 3. If $f_1, \dots, f_m \in P$ have no common zero in $\overline{k}^n$, then $1 = g_1 f_1 + \dots + g_m f_m$ with $g_i \in P$.
 :::
 
 ::: proof
-1. Let $\mathfrak{m}$ be maximal. By @prop:nlst-residue-fields, $P/\mathfrak{m}$ is a finite extension of $k$. By A5, @thm:aclo-uniqueness, there is a homomorphism $\tau : P/\mathfrak{m} \to \overline{k}$ over $k$. Let $a_i$ be the image under $\tau$ of the class of $x_i$. Then $f(a_1, \dots, a_n)$ is the image of the class of $f$. As $\tau$ is injective, it is $0$ exactly when $f \in \mathfrak{m}$.
+1. Let $\mathfrak{m}$ be maximal. By @prop:nlst-residue-fields, $P/\mathfrak{m}$ is a finite extension of $k$. By A5, @thm:aclo-uniqueness, there is a homomorphism $\tau : P/\mathfrak{m} \to \overline{k}$ over $k$. Let $a_i$ be the image under $\tau$ of the class of $x_i$. Then $f(a_1, \dots, a_n)$ is the image of the class of $f$. As $\tau$ is injective, it is $0$ exactly when $f \in \mathfrak{m}$. Conversely, the evaluation $f \mapsto f(a)$ has the image $k[a_1, \dots, a_n]$. This is a domain that is integral over $k$, so it is a field by @prop:intx-field, and the kernel is maximal.
 2. A proper ideal lies in a maximal ideal, so part 1 gives a zero.
 3. By part 2 the ideal $(f_1, \dots, f_m)$ of $P$ is not proper.
 :::
 
-Part 3 has its coefficients in $k$, although the zeros are looked for in $\overline{k}$. If rational polynomials have no common complex zero, they have a certificate with rational coefficients.
+If rational polynomials have no common complex zero, part 3 gives a certificate with rational coefficients.
 
 ::: example ex:nlst-real-plane (The maximal ideals of $\mathbb{R}[x, y]$)
 By the corollary, a maximal ideal $\mathfrak{m}$ of $\mathbb{R}[x, y]$ is the set of the real polynomials that vanish at a point $a \in \mathbb{C}^2$. A real polynomial that vanishes at $a$ also vanishes at the conjugate point $\bar{a}$. So $a$ and $\bar{a}$ give the same ideal.
@@ -58,33 +60,33 @@ Hence the maximal ideals of $\mathbb{R}[x, y]$ are the real points and the pairs
 
 ## Searching for a certificate
 
-If the degrees of the unknown $g_i$ are at most $N$, then @eq:nlst-certificate is a system of linear equations for their coefficients. There is one equation for each monomial on the right side. So we can search for a certificate with $N = 0, 1, 2, \dots$ in turn.
+If the $g_i$ have degree at most $N$, then @eq:nlst-certificate is a system of linear equations for their coefficients. So we can try $N = 0, 1, 2, \dots$ in turn.
 
 ::: algorithm alg:nlst-certificate (A certificate of bounded degree)
-Input: polynomials $f, g, h \in \mathbb{Q}[x_1, \dots, x_n]$ and a bound $N$. Output: polynomials $a, b$ of total degree at most $N$ with $h = af + bg$, or the answer that there are none. For $h = 1$ this is a certificate that $f$ and $g$ have no common zero.
+Input: polynomials $f, g, h \in \mathbb{Q}[x_1, \dots, x_n]$ with $n \leq 4$, and a bound $N$. Output: polynomials $u, v$ of total degree at most $N$ with $h = uf + vg$, or the answer that there are none. For $h = 1$ this is a certificate that $f$ and $g$ have no common zero.
 
 ```go file=examples/A7/nullstellensatz/nullstellensatz.go region=certificate
 mons := Monomials(vars(f, g, h), N) // the monomials of total degree at most N
 var cols []Poly                     // the products (monomial)*f, then (monomial)*g
 for _, p := range []Poly{f, g} {
-	for _, m := range mons {
-		cols = append(cols, p.Shift(m))
-	}
+    for _, m := range mons {
+        cols = append(cols, p.Shift(m))
+    }
 }
 c, ok := solve(cols, h) // one linear equation for each monomial that occurs
 if !ok {
-	return nil, nil, false // no a and b of degree at most N
+    return nil, nil, false // no u and v of degree at most N
 }
-a, b = make(Poly), make(Poly)
+u, v = make(Poly), make(Poly)
 for i, m := range mons {
-	a.add(m, c[i])
-	b.add(m, c[len(mons)+i])
+    u.add(m, c[i])
+    v.add(m, c[len(mons)+i])
 }
-return a, b, true
+return u, v, true
 ```
 :::
 
-The tests in `examples/A7/nullstellensatz` find $a = -1$ and $b = y$ for $xy - 1$ and $x$ with $N = 1$, which is @eq:nlst-first-certificate, and nothing with $N = 0$. By part 3 of the corollary the search ends for every pair without a common zero in $\overline{\mathbb{Q}}^n$. For a pair with a common zero it would run forever, unless a bound for $N$ is known. @sec:nlst-effective returns to this.
+The tests in `examples/A7/nullstellensatz` find $u = -1$ and $v = y$ for $xy - 1$ and $x$ with $N = 1$, and nothing with $N = 0$. By part 3 of the corollary the search ends for every pair without a common zero in $\overline{\mathbb{Q}}^n$. For other pairs it runs forever, unless a bound for $N$ is known (@sec:nlst-effective).
 
 ::: check chk:nlst-weak
 1. Which point of $\mathbb{C}^2$ belongs to the maximal ideal $(x + y - 3, x - y - 1)$ of $\mathbb{C}[x, y]$?
