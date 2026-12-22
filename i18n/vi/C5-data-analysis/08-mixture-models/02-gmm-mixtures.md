@@ -1,7 +1,7 @@
 ---
 title: "Hỗn hợp hữu hạn"
 source: content/C5-data-analysis/08-mixture-models/02-gmm-mixtures.md
-source_hash: "ed7f1f5e"
+source_hash: "cf7aba61"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ $$ f(x) = \sum_{j=1}^{k} \pi_j f_j(x) $$ {#eq:gmm-mixture}
 là một **hỗn hợp hữu hạn** với các thành phần $f_j$ và các trọng số $\pi_j$. Một **mô hình hỗn hợp** là một họ các mật độ như vậy trong đó mỗi $f_j$ chạy qua một họ có tham số.
 :::
 
+::: lean def:gmm-mixture
+:::
+
 Một hỗn hợp là phân phối của một phép thử hai giai đoạn. Trước hết rút một nhãn $z \in \{1, \dots, k\}$ với $P(z = j) = \pi_j$. Sau đó rút $x$ từ $f_z$. Cặp $(x, z)$ có mật độ đồng thời $\pi_z f_z(x)$, và lấy tổng theo $z$ cho @eq:gmm-mixture dưới dạng [[marginal-distribution|mật độ biên]] của $x$. Nhãn là một **biến ẩn**: nó là một phần của mô hình, và nó không được quan sát.
 
 ::: definition def:gmm-gaussian-mixture (Hỗn hợp Gauss)
 Một **hỗn hợp Gauss** với $k$ thành phần trên $\mathbb{R}^p$ có mật độ
 $$ f(x; \theta) = \sum_{j=1}^{k} \pi_j \, f(x; \mu_j, \Sigma_j) , \qquad f(x; \mu, \Sigma) = \frac{\exp\big( -\tfrac12 (x - \mu)^{\mathsf T} \Sigma^{-1} (x - \mu) \big)}{(2\pi)^{p/2} \det(\Sigma)^{1/2}} , $$ {#eq:gmm-density}
 với tham số $\theta = (\pi_1, \dots, \pi_k, \mu_1, \dots, \mu_k, \Sigma_1, \dots, \Sigma_k)$, trong đó mỗi $\mu_j \in \mathbb{R}^p$ và mỗi $\Sigma_j$ là đối xứng và [[positive-definite|xác định dương]]. Họ các mật độ này là **mô hình hỗn hợp Gauss**.
+:::
+
+::: lean def:gmm-gaussian-mixture
 :::
 
 Số mũ trong @eq:gmm-density bằng $-\frac12$ nhân với bình phương [[mahalanobis-distance|khoảng cách Mahalanobis]] từ $x$ đến $\mu_j$ ứng với $\Sigma_j$, như trong @def:dmx-mahalanobis. Các tập mức của mỗi thành phần là các ellipsoid. Mô hình có
@@ -40,6 +46,9 @@ Với mọi hoán vị $\sigma$, $f(x; \theta^\sigma) = f(x; \theta)$ với mọ
 
 ::: proof
 Tổng trong @eq:gmm-density không phụ thuộc vào thứ tự các số hạng của nó, nên mật độ là như nhau. Hàm log hợp lý là một hàm của mật độ tại các điểm mẫu, nên nó cũng như nhau. Nếu $\sigma \ne \tau$, thì có một $j$ với $\sigma(j) \ne \tau(j)$, và khi đó thành phần thứ $j$ của $\theta^\sigma$ khác thành phần tương ứng của $\theta^\tau$, vì các cặp đôi một khác nhau.
+:::
+
+::: lean prop:gmm-label-switching
 :::
 
 Đây là **hoán đổi nhãn**. Nó không gây hại cho một phép khớp riêng lẻ. Nó có ảnh hưởng khi ta so sánh các phép khớp hoặc lấy trung bình trên chúng: thành phần 1 của một lần chạy có thể là thành phần 2 của một lần chạy khác.
@@ -63,6 +72,9 @@ Vì vậy $\ell(\theta) \ge c - p \log s$, trong đó $c$ không phụ thuộc v
 Với phần 2, cho $\Sigma$ có mọi trị riêng đều ít nhất là $\varepsilon$. Khi đó $\det \Sigma \ge \varepsilon^p$, vì định thức là tích của các trị riêng, và số mũ trong @eq:gmm-density nhiều nhất là 0, vì $\Sigma^{-1}$ xác định dương. Vì vậy $f(x; \mu, \Sigma) \le (2\pi\varepsilon)^{-p/2}$. Mật độ hỗn hợp là một trung bình của các giá trị như vậy với các trọng số $\pi_j$, nên nó có cùng cận đó. Lấy logarit và cộng trên $n$ điểm.
 :::
 
+::: lean thm:gmm-unbounded
+:::
+
 @fig:gmm-unbounded cho thấy phần 1 trên các thời gian chờ. Thời gian chờ đầu tiên là 80 phút, và 13 thời gian chờ đúng bằng 80, vì các thời gian chờ được ghi theo số phút nguyên. Mỗi điểm trong 13 điểm đó được thêm $-\log s$, nên đường cong tăng $13 \log 10 \approx 29.93$ cho mỗi lần $s$ giảm 10 lần.
 
 ::: figure fig:gmm-unbounded {fig=c5-gmm-unbounded width=0.85}
@@ -77,6 +89,9 @@ Một gai nhọn trên một điểm là một mô hình tồi cho dữ liệu �
 Với một hỗn hợp @eq:gmm-mixture và một điểm $x$ có $f(x) > 0$, **độ trách nhiệm** của thành phần $j$ đối với $x$ là
 $$ \gamma_j(x) = P(z = j \mid x) = \frac{\pi_j f_j(x)}{\sum_{l=1}^{k} \pi_l f_l(x)} . $$ {#eq:gmm-responsibility}
 Với một mẫu, ta viết $\gamma_{ij} = \gamma_j(x_i)$, và $N_j = \sum_{i=1}^n \gamma_{ij}$ cho số đếm mềm của thành phần $j$.
+:::
+
+::: lean def:gmm-responsibility
 :::
 
 Các độ trách nhiệm của một điểm đều ít nhất là 0 và có tổng bằng 1, nên chúng là một nhãn mềm. Nhãn có độ trách nhiệm lớn nhất là một cụm cứng. Trong 299 thời gian chờ, có 19 thời gian chờ có cả hai độ trách nhiệm nằm giữa 0.1 và 0.9.

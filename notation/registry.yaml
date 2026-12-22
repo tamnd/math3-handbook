@@ -328,6 +328,8 @@ symbols:
         scope: D4/06-dependent-random-choice
       - scope: N7/10-compact-spectral-theorem
         meaning: the number N(t) of eigenvalues lambda <= t of a string or a membrane
+      - scope: P4/05-poisson-processes
+        meaning: the count of a point process in A
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -555,6 +557,8 @@ symbols:
         meaning: the lattice of the translation vectors of a group
       - scope: C8/09-hamilton-jacobi
         meaning: 'the Delaunay momentum sqrt(m k a) of a Kepler ellipse'
+      - scope: P4/05-poisson-processes
+        meaning: the intensity measure of a point process
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -669,6 +673,8 @@ symbols:
         meaning: "Routh's function, the Lagrangian without the cyclic coordinate; also a rotation in SO(3)"
       - scope: C8/06-rigid-bodies
         meaning: the rotation that takes body components to space components, the position of a rigid body
+      - scope: P4/05-poisson-processes
+        meaning: the adjustment coefficient of the ruin probability, and the distance to the nearest point
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -2248,6 +2254,8 @@ symbols:
         meaning: the velocity of a cyclic coordinate, solved from the value of its momentum
       - scope: C8/06-rigid-bodies
         meaning: the Euler angle of the turn of the body about its own third axis
+      - scope: P4/05-poisson-processes
+        meaning: 'the exponent of a Lévy process, E[exp(iuX_t)] = exp(t psi(u))'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -2684,6 +2692,8 @@ symbols:
         meaning: 'the step of a numerical method, and a diffeomorphism of the configuration space whose cotangent lift is hat h'
       - scope: C8/09-hamilton-jacobi
         meaning: 'the longitude of the ascending node'
+      - scope: P4/05-poisson-processes
+        meaning: the pulse of one electron in shot noise
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -3592,6 +3602,8 @@ symbols:
     local:
       - scope: C4/08-newton-quasi-newton
         meaning: the Newton decrement lambda(x) of f at x, the square root of \nabla f(x)^T \nabla^2 f(x)^{-1} \nabla f(x)
+      - scope: P4/05-poisson-processes
+        meaning: the rate function of a nonhomogeneous Poisson process
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -3677,6 +3689,8 @@ symbols:
         scope: P3/08-large-deviations
       - scope: A8
         meaning: a character of a group G, as \psi(g)
+      - scope: P4/05-poisson-processes
+        meaning: the exponent of a Lévy process
   - latex: 's_p(.)'
     meaning: the sum of the digits of n in base p
     concept: legendre-formula
@@ -4731,6 +4745,8 @@ symbols:
         meaning: the intersection of the prime ideals in a set Y of points of a spectrum, as I(Y)
       - scope: C8/03-variational-principles
         meaning: the second variation of the action of the oscillator, as in I(h)
+      - scope: P4/05-poisson-processes
+        meaning: the current of shot noise at the time t
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -5014,6 +5030,8 @@ symbols:
         scope: D4/01-first-moment
       - scope: D4/04-random-graphs
         meaning: the maximum density of a subgraph of a graph H, the largest e_K / v_K over its subgraphs K, as m(H)
+      - scope: P4/05-poisson-processes
+        meaning: the integral of a rate function from 0 to t, as m(t)
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -5199,6 +5217,8 @@ symbols:
         meaning: the rate (I_3 - I_1) Omega_3/I_1 at which the angular velocity of a symmetric free body turns in the body
       - scope: C8/10-liouville-arnold
         meaning: the modulus of the complete elliptic integral of the first kind
+      - scope: P4/05-poisson-processes
+        meaning: the number of points of a point process
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -6468,6 +6488,8 @@ symbols:
         meaning: the length of the angular momentum vector
       - scope: C8/07-hamiltonian-mechanics
         meaning: a constant value of the angular momentum p_theta
+      - scope: P4/05-poisson-processes
+        meaning: the space of the marks, and M_t a Poisson process of rate 1
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -6940,6 +6962,8 @@ symbols:
         meaning: a closed cube in an open set of states
       - scope: C8/09-hamilton-jacobi
         meaning: 'the Hamiltonian function in the new canonical coordinates, K(P) for a complete integral'
+      - scope: P4/05-poisson-processes
+        meaning: the kernel of the laws of the marks of a Poisson process
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -7466,6 +7490,9 @@ symbols:
     meaning: the conductor of an elliptic curve over Q
     concept: curve-conductor
     volume: T4
+    local:
+      - scope: P4/05-poisson-processes
+        meaning: a point process, a random counting measure; N(A) is its count in A
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -7980,6 +8007,8 @@ symbols:
         meaning: the load of a queue, the mean number of arrivals in one step
       - scope: G6/02-branched-coverings
         meaning: the monodromy representation of a branched covering, from pi_1 of the base minus the branch points to S_n
+      - scope: P4/05-poisson-processes
+        meaning: the jump law of a compound Poisson process
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -9196,6 +9225,8 @@ symbols:
     local:
       - scope: C8/10-liouville-arnold
         meaning: the frequency vector of a quasi-periodic motion
+      - scope: P4/05-poisson-processes
+        meaning: the Lévy measure of a Lévy process, and a law of marks
   - latex: '\chi'
     meaning: the function whose gradient changes the vector potential of a magnetic field
     volume: C8
@@ -9242,3 +9273,18 @@ symbols:
   - latex: '\Delta\theta'
     meaning: the growth of the angle in one radial period
     volume: C8
+  # P4 Stochastic Processes, Chapter 5
+  - latex: 'L_N(f)'
+    meaning: 'the Laplace functional E[exp(-int f dN)] of a point process N'
+    volume: P4
+  - latex: '\hat N'
+    meaning: the point process of the points with their marks
+    concept: marking-theorem
+    volume: P4
+  - latex: '\hat\Lambda'
+    meaning: the intensity measure of a marked Poisson process
+    concept: marking-theorem
+    volume: P4
+  - latex: 'U_t'
+    meaning: the surplus of an insurer at the time t
+    volume: P4

@@ -12,6 +12,9 @@ Let $\varphi$ be a feature map of the kernel $k$ into an inner product space, fo
 Let $K$ be the Gram matrix of $x_1, \dots, x_n$, and let $K_c = J K J$. Let $K_c = \sum_j \mu_j u_j u_j^{\mathsf T}$ with $\mu_1 \ge \mu_2 \ge \dots \ge 0$ and orthonormal $u_j$. **Kernel principal component analysis** gives point $i$ the score $t_{ij} = \sqrt{\mu_j} \, u_{ij}$ on component $j$, for each $j$ with $\mu_j > 0$.
 :::
 
+::: lean def:krn-kpca
+:::
+
 ::: proposition prop:krn-centring (Principal components in the feature space)
 1. $(K_c)_{il} = \langle \tilde\varphi_i, \tilde\varphi_l \rangle$, so $K_c$ is positive semidefinite.
 2. For $\mu_j > 0$ let $v_j = \mu_j^{-1/2} \sum_i u_{ij} \tilde\varphi_i$. The $v_j$ are orthonormal, $\sum_i \langle \tilde\varphi_i, v_j \rangle \tilde\varphi_i = \mu_j v_j$, and $\langle \tilde\varphi_i, v_j \rangle = t_{ij}$.
@@ -21,6 +24,9 @@ Let $K$ be the Gram matrix of $x_1, \dots, x_n$, and let $K_c = J K J$. Let $K_c
 For part 1, expand $\langle \varphi(x_i) - \bar\varphi, \varphi(x_l) - \bar\varphi \rangle$. It is $K_{il} - r_i - r_l + r$, with the row means $r_i = \frac1n \sum_s K_{is}$ and their mean $r$, and this is the entry $(J K J)_{il}$. A Gram matrix of vectors is positive semidefinite by part 1 of @prop:krn-closure.
 
 For part 2, let $T c = \sum_i c_i \tilde\varphi_i$ for $c \in \mathbb{R}^n$, and let $T^{\mathsf T} v$ be the vector with the entries $\langle \tilde\varphi_i, v \rangle$. Part 1 says $T^{\mathsf T} T = K_c$, and $v_j = \mu_j^{-1/2} T u_j$. Then $\langle v_j, v_l \rangle = (\mu_j \mu_l)^{-1/2} u_j^{\mathsf T} K_c u_l$, which is 1 if $j = l$ and 0 otherwise. Next, $T^{\mathsf T} v_j = \mu_j^{-1/2} K_c u_j = \sqrt{\mu_j} \, u_j$, which is the vector of scores. Finally $\sum_i \langle \tilde\varphi_i, v_j \rangle \tilde\varphi_i = T T^{\mathsf T} v_j = \sqrt{\mu_j} \, T u_j = \mu_j v_j$.
+:::
+
+::: lean prop:krn-centring
 :::
 
 So $v_j$ is an eigenvector of the map $v \mapsto \sum_i \langle \tilde\varphi_i, v \rangle \tilde\varphi_i$, which is $n$ times the covariance of the centred features, with eigenvalue $\mu_j$. This is principal component analysis in the feature space, as in @alg:eym-pca, computed without the features. The sum of the variances is $\operatorname{tr} K_c / n$, and component $j$ explains the share $\mu_j / \operatorname{tr} K_c$. A new point $x$ gets the score $\langle \varphi(x) - \bar\varphi, v_j \rangle$, a combination of the numbers $k(x, x_i)$.
