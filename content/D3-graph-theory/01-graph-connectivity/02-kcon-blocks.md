@@ -30,7 +30,7 @@ A graph with twelve vertices and five blocks: the triangle $B_1$, the 2-connecte
 
 Each edge lies in a block, and the next proposition shows that this block is unique.
 
-::: proposition prop:kcon-blocks-meet (Two blocks meet in at most one vertex)
+::: proposition prop:kcon-blocks-meet (Two blocks meet in at most one vertex) {lean="none: Mathlib has no blocks of a graph; a block library over subgraphs is a long proof"}
 Two different blocks $B_1$ and $B_2$ of $G$ share at most one vertex. If they share a vertex $v$, then $v$ is a cut vertex of $G$. Conversely, each cut vertex of $G$ lies in at least two blocks.
 :::
 
@@ -53,7 +53,7 @@ The **block-cutvertex tree** of a graph $G$ is the bipartite graph on the blocks
 ::: lean def:kcon-block-graph
 :::
 
-::: theorem thm:kcon-block-tree (The blocks form a tree)
+::: theorem thm:kcon-block-tree (The blocks form a tree) {lean="none: Mathlib has no blocks and no block-cutvertex graph; the tree proof is long"}
 If $G$ is connected, its block-cutvertex graph is a [[tree|tree]].
 :::
 
@@ -73,7 +73,7 @@ D1 found the bridges with one [[depth-first-search|depth-first search]] (@alg:df
 $$ \mathrm{low}(u) = \min\bigl( \{\mathrm{pre}(u)\} \cup \{\mathrm{pre}(w) : uw \text{ a back edge up}\} \cup \{\mathrm{low}(v) : v \text{ a child of } u\} \bigr) , $$ {#eq:kcon-low}
 so the search computes it at the end of the visit of $u$.
 
-::: proposition prop:kcon-lowpoint (The low-point test)
+::: proposition prop:kcon-lowpoint (The low-point test) {lean="none: a statement about a run of depth-first search, and Mathlib has no model of this algorithm"}
 Run depth-first search on a connected graph from the root $r$. Then:
 
 1. the root $r$ is a cut vertex if and only if it has at least two children;

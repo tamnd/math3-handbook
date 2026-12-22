@@ -22,4 +22,4 @@ David Levin, Yuval Peres và Elizabeth Wilmer (2017) đã viết cuốn giáo tr
 
 ## Lean
 
-Mathlib có khoảng cách biến phân toàn phần của hai độ đo dưới tên `MeasureTheory.tvDist`, cùng với tính đối xứng và bất đẳng thức tam giác của nó, và @exr:mixt-lean-tv dùng nó. Các nhân khả nghịch là `ProbabilityTheory.Kernel.IsReversible`, và các trị riêng thực của một ma trận đối xứng là `Matrix.IsHermitian.eigenvalues`. Theo chúng tôi biết, Mathlib chưa có thời gian trộn, thời điểm đạt phân phối dừng mạnh hay độ dẫn của xích [@mathlib2026].
+Mathlib có khoảng cách biến phân toàn phần của hai độ đo dưới tên `MeasureTheory.tvDist`, cùng với tính đối xứng và bất đẳng thức tam giác của nó, và @exr:mixt-lean-tv dùng nó. Các nhân khả nghịch là `ProbabilityTheory.Kernel.IsReversible`, và các trị riêng thực của một ma trận đối xứng là `Matrix.IsHermitian.eigenvalues`. Theo như ta biết, Mathlib chưa có thời gian trộn, thời điểm đạt phân phối dừng mạnh hay độ dẫn của xích [@mathlib2026].

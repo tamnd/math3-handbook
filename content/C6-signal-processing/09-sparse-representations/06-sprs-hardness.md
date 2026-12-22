@@ -17,7 +17,7 @@ Every solution of $Bx = \mathbf{1}$ has $\lVert x \rVert_0 \ge q$. There is a so
 ::: proof
 Let $Bx = \mathbf{1}$ and $S = \operatorname{supp} x$. Each row $i$ has an entry $b_{ij} \ne 0$ with $j \in S$, because otherwise $(Bx)_i = 0$. So the triples $T_j$ with $j \in S$ cover $M$. Together they have at most $3 |S|$ elements, hence $3|S| \ge 3q$. If $|S| = q$, then $q$ triples cover $3q$ elements, so no element is covered two times. The triples are disjoint and form an exact cover.
 
-Conversely, let $T_j$, $j \in S$, be an exact cover. Set $x_j = 1$ for $j \in S$ and $x_j = 0$ for the others. Each row of $Bx$ then has the value $1$, and $\lVert x \rVert_0 = |S| = q$.
+Conversely, let $T_j$, $j \in S$, be an exact cover. Set $x_j = 1$ for $j \in S$ and $x_j = 0$ for the others. Each entry of $Bx$ is then $1$, and $\lVert x \rVert_0 = |S| = q$.
 :::
 
 The columns of $B$ have the norm $\sqrt3$. Dividing $B$ by $\sqrt3$ and multiplying $x$ by $\sqrt3$ gives unit columns and the same supports. So a program that finds the sparsest solution for every matrix also decides every puzzle of this kind.

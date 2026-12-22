@@ -1,0 +1,12 @@
+key: marrhildreth1980
+type: article
+authors: [D. Marr, E. Hildreth]
+title: Theory of edge detection
+journal: Proceedings of the Royal Society of London. Series B
+volume: 207
+number: 1167
+year: 1980
+pages: 187-217
+doi: 10.1098/rspb.1980.0020
+open: false
+note: Finds edges at the zeros of the Laplacian of an image smoothed with a Gaussian.

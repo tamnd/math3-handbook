@@ -1147,6 +1147,18 @@ P4 Chapter 10 (the construction of Brownian motion) chose these words. The regis
 | section (of the sheet); slab; fast sine transform | lát cắt; lớp; biến đổi sin nhanh |
 | step function; string with fixed ends; pre-Brownian motion | hàm bậc thang; sợi dây có hai đầu cố định; chuyển động tiền Brown |
 
+P4 Chapter 12 (martingales in continuous time) chose these words. The registry gives martingale thời gian liên tục, bộ lọc liên tục phải, các điều kiện thông thường, quỹ đạo càdlàg, nguyên lý phản xạ cho chuyển động Brown, luật arcsin and công thức Dynkin. A mean exit time is thời gian thoát trung bình, since a mean is a length of time, as in Chapter 3. "Has no zero in" is không triệt tiêu trong, which avoids "không có không điểm".
+
+| English | Vietnamese |
+|---|---|
+| natural filtration; past of a stopping time | bộ lọc tự nhiên; quá khứ của một thời điểm dừng |
+| exponential martingale; exponential bound | martingale mũ; cận mũ |
+| exit probability; last zero; zero set | xác suất thoát; không điểm cuối cùng; tập không điểm |
+| perfect set; derivative under the integral | tập hoàn hảo; lấy đạo hàm dưới dấu tích phân |
+| bridge step; end value; round trip | bước cầu; giá trị cuối; chuyến khứ hồi |
+| transience (of Brownian motion); annulus | tính tạm thời; hình vành khăn |
+| exit point; regular boundary point | điểm thoát; điểm biên chính quy |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
@@ -2476,7 +2488,7 @@ A7 Chapter 5 (integral extensions) chose these words. The registry gives phần 
 | $\mathbb{Z}$-span; strict step (Mathlib) | bao tuyến tính trên $\mathbb{Z}$; bước ngặt |
 | squarefree; Nullstellensatz | không có nhân tử bình phương; Nullstellensatz |
 
-A7 Chapter 6 (Hilbert's Nullstellensatz) chose these words. The registry gives đại số affine, bổ đề Zariski, định lý không điểm Hilbert (định lý không điểm yếu, mạnh), thủ thuật Rabinowitsch, vành tọa độ, chuẩn hóa Noether and vành Jacobson. The home chapter follows the registry, so the rule of A7 Chapter 2 that Nullstellensatz stays in German ends here: the index gives the German name once, and the running text of A7 Chapters 1 and 2, the front matter and the back matter now say định lý không điểm too. An English book title keeps its word.
+A7 Chapter 6 (Hilbert's Nullstellensatz) chose these words. The registry gives đại số afin, bổ đề Zariski, định lý không điểm Hilbert (định lý không điểm yếu, mạnh), thủ thuật Rabinowitsch, vành tọa độ, chuẩn hóa Noether and vành Jacobson. The home chapter follows the registry, so the rule of A7 Chapter 2 that Nullstellensatz stays in German ends here: the index gives the German name once, and the running text of A7 Chapters 1 and 2, the front matter and the back matter now say định lý không điểm too. An English book title keeps its word.
 
 | English | Vietnamese |
 |---|---|
@@ -2509,6 +2521,58 @@ A7 Chapter 8 (completion and the Artin-Rees lemma) chose these words. The regist
 | monic; simple root; determinant trick; adjugate | đơn khởi; nghiệm đơn; mẹo định thức; ma trận phụ hợp |
 | idempotent; nonzerodivisor; germs of smooth functions | lũy đẳng; phần tử không là ước của không; mầm các hàm trơn |
 | carries; digits; base; Cohen's structure theorem | số nhớ; chữ số; cơ số; định lý cấu trúc của Cohen |
+
+A7 Chapter 9 (Hilbert-Samuel functions and dimension theory) chose these words. The registry gives hàm Hilbert, đa thức Hilbert, chuỗi Hilbert, iđêan định nghĩa, hàm and đa thức Hilbert-Samuel, định lý chiều cho vành địa phương, hệ tham số and bội của vành địa phương. A cusp in A7 is a curve or its point, so it is đường cong lùi or điểm lùi, and not the cusp of a modular group in G6.
+
+| English | Vietnamese |
+|---|---|
+| node (curve; point); cusp (curve; point) | đường cong nút; điểm nút; đường cong lùi; điểm lùi |
+| piece of degree $n$; layer; form | thành phần bậc $n$; tầng; dạng |
+| generated in degree $1$; order at the origin; lowest form | được sinh trong bậc $1$; cấp tại gốc tọa độ; dạng bậc thấp nhất |
+| tangent cone; cone over $X$; general line | nón tiếp xúc; nón trên $X$; đường thẳng tổng quát |
+| leading coefficient; pole of order $r$; numerator | hệ số cao nhất; cực điểm cấp $r$; tử số |
+| multiplicity; intersection multiplicity | bội; bội giao |
+| Koszul complex; Pascal's rule; cokernel | phức Koszul; quy tắc Pascal; đối hạt nhân |
+
+A7 Chapter 10 (valuation rings and Dedekind domains) chose these words. The registry gives vành định giá, nhóm giá trị, định giá rời rạc, vành định giá rời rạc, phần tử đơn trị hóa, miền Dedekind, iđêan phân, iđêan khả nghịch and nhóm lớp iđêan. The value of a valuation is giá trị, and the number of residue classes of an ideal is its chuẩn.
+
+| English | Vietnamese |
+|---|---|
+| dominates; ordered abelian group; trivial valuation | trội hơn; nhóm abel sắp thứ tự; định giá tầm thường |
+| principal fractional ideal; class group; group of divisor classes | iđêan phân chính; nhóm lớp; nhóm các lớp ước |
+| ideal prime factor (Kummer); squarefree | nhân tử nguyên tố lý tưởng; không có nhân tử bình phương |
+| Hermite form; short vector; dual basis | dạng Hermite; vectơ ngắn; cơ sở đối ngẫu |
+| Steinitz class; Prüfer domain; torsion submodule | lớp Steinitz; miền Prüfer; môđun con xoắn |
+
+A7 Chapter 11 (regular local rings) chose these words. The registry gives vành địa phương chính quy, vành chính quy, chiều nhúng, không gian đối tiếp xúc Zariski, hệ tham số chính quy and tiêu chuẩn Jacobi.
+
+| English | Vietnamese |
+|---|---|
+| smooth, singular, regular point; singular locus | điểm trơn, kỳ dị, chính quy; tập kỳ dị |
+| linear part; leading form; tangent direction | phần tuyến tính; dạng đầu; phương tiếp xúc |
+| corner; sheet; branch; simple point | mũi nhọn; lá; nhánh; điểm đơn |
+| lift; circular (argument); free resolution | phần tử nâng; luẩn quẩn; giải thức tự do |
+
+A7 Chapter 12 (flatness) chose these words. The registry gives đồng cấu vành phẳng, hệ thức tầm thường, tiêu chuẩn phương trình cho tính phẳng, môđun tự do địa phương and môđun phẳng trung thành.
+
+| English | Vietnamese |
+|---|---|
+| ideal criterion; local criterion | tiêu chuẩn iđêan; tiêu chuẩn địa phương |
+| locally free of rank $r$; constant rank; finitely presented | tự do địa phương có hạng $r$; hạng hằng; có biểu diễn hữu hạn |
+| direct limit; directed set; good (module) | giới hạn thuận; tập định hướng; tốt |
+| base; total space; projective family; dimension formula | đáy; không gian toàn phần; họ xạ ảnh; công thức chiều |
+| chart of a blow-up; monomial map; multiplicative relation | bản đồ của phép nổ; ánh xạ đơn thức; hệ thức nhân |
+
+A7 Chapter 13 (Gröbner bases) chose these words. The registry gives thứ tự đơn thức, iđêan khởi đầu, thuật toán chia nhiều biến, cơ sở Gröbner (rút gọn), S-đa thức, tiêu chuẩn and thuật toán Buchberger, iđêan khử and đơn thức chuẩn. A leading term, monomial or coefficient is hạng tử, đơn thức or hệ số cao nhất in every chapter of A7, as in A4, and the registry entry leading-term changed from hạng tử dẫn đầu to hạng tử cao nhất with this chapter.
+
+| English | Vietnamese |
+|---|---|
+| leading term; leading monomial; leading coefficient | hạng tử cao nhất; đơn thức cao nhất; hệ số cao nhất |
+| lexicographic; graded; graded reverse lexicographic order | thứ tự từ điển; thứ tự từ điển phân bậc; thứ tự từ điển ngược phân bậc |
+| remainder; quotient; standard representation | phần dư; thương; biểu diễn chuẩn |
+| ideal membership; radical membership | tính thuộc iđêan; tính thuộc căn |
+| cancellation; elimination of variables; staircase | triệt tiêu; khử biến; cầu thang |
+| initial form; twisted cubic | dạng khởi đầu; đường bậc ba xoắn |
 
 G6 Chapter 1 (Riemann surfaces and holomorphic maps) chose these words. The running surfaces of the book are the mặt xuyên suốt, as in the front matter. From Chapter 2 on, a ramification point (on the upper surface) is điểm phân nhánh and a branch point (on the lower surface) stays điểm rẽ nhánh; the ramification index is chỉ số phân nhánh.
 

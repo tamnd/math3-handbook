@@ -1,7 +1,7 @@
 ---
 title: "Cách vẽ lò xo của Tutte"
 source: content/D3-graph-theory/12-kuratowski/04-kur-tutte-embedding.md
-source_hash: "649a366f"
+source_hash: "867937e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ D1 vẽ các cạnh bằng các cung gấp khúc. Mục này chỉ ra rằng cá
 
 ## Cách vẽ lồi
 
-::: definition def:kur-convex-drawing (Cách vẽ lồi)
+::: definition def:kur-convex-drawing (Cách vẽ lồi) {lean="none: needs the faces of straight-line drawings, which Mathlib does not have"}
 Một **cách vẽ lồi** của một đồ thị $G$ là một hình vẽ trong đó mỗi cạnh là một đoạn thẳng và mỗi mặt trong là phần bên trong của một đa giác lồi. Mặt ngoài phải là phần bên ngoài của một đa giác lồi.
 :::
 
@@ -18,7 +18,7 @@ Cho $G$ là một đồ thị liên thông, và cho $C$ là một chu trình $c_
 $$ \deg(v)\, p_v = \sum_{w \in N(v)} p_w \qquad \text{với mỗi đỉnh trong } v . $$ {#eq:kur-barycentre}
 Vậy mỗi đỉnh trong nằm tại [trọng tâm]{.idx} của các đỉnh kề của nó. Hai tọa độ cho hai hệ phương trình tuyến tính có cùng một ma trận.
 
-::: proposition prop:kur-barycentre-solution (Các phương trình lò xo có một nghiệm)
+::: proposition prop:kur-barycentre-solution (Các phương trình lò xo có một nghiệm) {lean="none: needs the spring equations and the faces of a drawing; the proof is long"}
 Cho $G$ liên thông. Khi đó @eq:kur-barycentre có đúng một nghiệm. Nếu $G$ là 3-liên thông, mọi đỉnh trong nằm hẳn bên trong đa giác.
 :::
 
@@ -32,7 +32,7 @@ Bây giờ cho $G$ là 3-liên thông, và cho $\ell$ là một hàm tuyến tí
 
 Phần còn lại của định lý Tutte cần một lập luận dài hơn về thứ tự của các đỉnh kề quanh mỗi đỉnh, và ta chỉ phát biểu nó.
 
-::: theorem thm:kur-tutte-embedding (Định lý Tutte)
+::: theorem thm:kur-tutte-embedding (Định lý Tutte) {lean="none: Tutte's embedding theorem is not in Mathlib, and it needs the faces of drawings"}
 Cho $G$ là một đồ thị phẳng 3-liên thông, và cho $C$ là biên của một mặt của một hình vẽ nào đó của $G$. Đặt các đỉnh của $C$ trên một đa giác lồi theo thứ tự của chúng, và giải @eq:kur-barycentre. Khi đó các đoạn $p_v p_w$ ứng với các cạnh $vw$ tạo thành một cách vẽ lồi của $G$ với $C$ là mặt ngoài.
 :::
 
@@ -89,7 +89,7 @@ Các cách vẽ Tutte. (a) Khối lập phương: hình vuông trong là hình v
 
 ## Cạnh thẳng cho mọi đồ thị phẳng
 
-::: theorem thm:kur-fary (Định lý Fáry)
+::: theorem thm:kur-fary (Định lý Fáry) {lean="none: Fáry's theorem is not in Mathlib, and it needs straight-line drawings"}
 Mọi đồ thị phẳng có một hình vẽ trong đó mọi cạnh là một đoạn thẳng.
 :::
 
@@ -103,7 +103,7 @@ I. Fáry chứng minh điều này năm 1948 bằng một phép quy nạp trực
 
 Với một đồ thị phẳng 3-liên thông, các mặt không phụ thuộc vào hình vẽ. Một chu trình $C$ của một đồ thị phẳng đã vẽ 3-liên thông bao một mặt khi và chỉ khi $C$ là một chu trình cảm sinh và $G - V(C)$ liên thông [@diestel2017, Chapter 4]. Điều kiện này không nhắc tới hình vẽ, và nó cho định lý sau của H. Whitney.
 
-::: theorem thm:kur-whitney-unique (Định lý Whitney về hình vẽ duy nhất)
+::: theorem thm:kur-whitney-unique (Định lý Whitney về hình vẽ duy nhất) {lean="none: needs the faces of plane drawings, which Mathlib does not have"}
 Trong mọi hình vẽ của một đồ thị phẳng 3-liên thông, cùng các chu trình đó bao các mặt.
 :::
 

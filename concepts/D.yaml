@@ -5572,3 +5572,69 @@
     vi: [lật bit]
   home: D5/12-expander-codes/05-expc-flipping
   prerequisites: [tanner-graph]
+# D5 Coding Theory, Chapter 13
+- id: decoding-radius
+  term:
+    en: decoding radius
+    vi: bán kính giải mã
+  forms:
+    en: [decoding radii]
+    vi: [các bán kính giải mã]
+  home: D5/13-list-decoding/01-ldec-opening
+  prerequisites: [bounded-distance-decoding]
+- id: list-decoding
+  term:
+    en: list decoding
+    vi: giải mã danh sách
+  forms:
+    en: [list decodable, list decodable code, list decodable codes, list decoder, list decoders]
+    vi: [giải mã được theo danh sách, mã giải mã được theo danh sách, bộ giải mã danh sách]
+  home: D5/13-list-decoding/01-ldec-opening
+  prerequisites: [decoding-radius]
+- id: johnson-bound
+  term:
+    en: Johnson bound
+    vi: cận Johnson
+  home: D5/13-list-decoding/02-ldec-johnson
+  prerequisites: [list-decoding, minimum-distance]
+- id: list-decoding-capacity
+  term:
+    en: list decoding capacity
+    vi: dung lượng giải mã danh sách
+  home: D5/13-list-decoding/03-ldec-capacity
+  prerequisites: [list-decoding, q-ary-entropy-function]
+- id: weighted-degree
+  term:
+    en: weighted degree
+    vi: bậc có trọng số
+  forms:
+    en: [weighted degrees]
+    vi: [các bậc có trọng số]
+  home: D5/13-list-decoding/04-ldec-sudan
+- id: sudan-algorithm
+  term:
+    en: Sudan's algorithm
+    vi: thuật toán Sudan
+  home: D5/13-list-decoding/04-ldec-sudan
+  prerequisites: [list-decoding, weighted-degree, reed-solomon-code]
+- id: hasse-derivative
+  term:
+    en: Hasse derivative
+    vi: đạo hàm Hasse
+  forms:
+    en: [Hasse derivatives]
+    vi: [các đạo hàm Hasse]
+  home: D5/13-list-decoding/05-ldec-multiplicity
+  mathlib: Polynomial.hasseDeriv
+- id: point-multiplicity
+  term:
+    en: multiplicity at a point
+    vi: bội tại một điểm
+  home: D5/13-list-decoding/05-ldec-multiplicity
+  prerequisites: [hasse-derivative, root-multiplicity]
+- id: guruswami-sudan-algorithm
+  term:
+    en: Guruswami-Sudan algorithm
+    vi: thuật toán Guruswami-Sudan
+  home: D5/13-list-decoding/06-ldec-gs
+  prerequisites: [sudan-algorithm, point-multiplicity]

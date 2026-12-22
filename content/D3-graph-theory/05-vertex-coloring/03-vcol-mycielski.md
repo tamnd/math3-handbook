@@ -30,7 +30,7 @@ The vertex $u_i$ is a copy of $v_i$: it has the same neighbours among $v_1, \dot
 The Mycielski graph $M(C_5)$. The bottom row is the cycle $C_5$, the middle row holds the copies $u_i$, each joined to the two neighbours of $v_i$, and the top vertex $w$ is joined to all copies. The colors are those of the first part of the proof of @thm:vcol-mycielski: each $u_i$ has the color of $v_i$, and $w$ has a new color.
 :::
 
-::: theorem thm:vcol-mycielski (Mycielski's theorem)
+::: theorem thm:vcol-mycielski (Mycielski's theorem) {lean="none: Mathlib has no Mycielski graph; the proof for the chromatic number is long"}
 Let $G$ be a graph with at least one edge. Then $\chi(M(G)) = \chi(G) + 1$ and $\omega(M(G)) = \omega(G)$. In particular, if $G$ has no triangle, then $M(G)$ has no triangle.
 :::
 
@@ -42,7 +42,7 @@ Suppose that $M(G)$ has a proper coloring $c'$ with $k$ colors. Rename the color
 For the cliques, the graph $M(G)$ contains $G$, so $\omega(M(G)) \ge \omega(G)$. Let $K$ be a clique of $M(G)$. If $w \in K$, then the other vertices of $K$ are copies, which are pairwise nonadjacent, so $\lvert K \rvert \le 2 \le \omega(G)$. If $w \notin K$, then $K$ contains at most one copy $u_i$. If it contains one, then $v_i \notin K$, since $u_i v_i$ is not an edge, and the other vertices of $K$ are neighbours of $v_i$. Replace $u_i$ by $v_i$. The result is a clique of $G$ of the same size. In all cases $\lvert K \rvert \le \omega(G)$.
 :::
 
-::: corollary cor:vcol-triangle-free (Triangle-free graphs with many colors)
+::: corollary cor:vcol-triangle-free (Triangle-free graphs with many colors) {lean="none: rests on Mycielski's theorem"}
 For every $k \ge 2$, there is a triangle-free graph with chromatic number $k$.
 :::
 
@@ -54,7 +54,7 @@ The first step gives $M(K_2) = C_5$. The second gives $M(C_5)$, the **Grötzsch 
 
 The Mycielski graphs from $M(C_5)$ on have girth 4. In $M(C_5)$ the vertices $v_1, v_2, v_3, u_2$ form a cycle of length 4, because $u_2$ is adjacent to $v_1$ and $v_3$, and each later graph contains the one before. The construction keeps triangles away, and does not keep 4-cycles away. A. A. Zykov found another construction six years earlier [@zykov1949].
 
-::: theorem thm:vcol-zykov (Zykov's construction)
+::: theorem thm:vcol-zykov (Zykov's construction) {lean="none: the proof for the chromatic number of the construction is long"}
 Let $H_1, \dots, H_k$ be disjoint triangle-free graphs with $\chi(H_i) = i$. For each choice of vertices $x_1 \in H_1, \dots, x_k \in H_k$, add a new vertex adjacent to $x_1, \dots, x_k$. The result is triangle-free with chromatic number $k + 1$.
 :::
 

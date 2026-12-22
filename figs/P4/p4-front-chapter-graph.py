@@ -3,12 +3,12 @@
 An arrow from one chapter to another says that the second chapter uses the first. The program computes the arrows
 from the list of chapter uses below, checks that the uses form no cycle, and checks that each reading path of the
 front matter holds every chapter that it uses. Some paths take a few sections of a chapter, so the program works
-with these sections as separate units. These are Sections 7.1 to 7.3 and 7.8, Sections 9.1 to 9.6, Sections 11.1,
-11.2 and 11.7, and Sections 12.1 to 12.6. It leaves out the arrow from chapter a to chapter b only when the other
-chapters that b uses already need all that b needs of a. Chapter 10 uses all of Chapter 1, but that arrow is left
-out, since Sections 9.1 to 9.6 use all of Chapter 1 too. Chapter 13 uses all of Chapter 11, and Chapter 12 uses only
-a part of it, so the arrow from Chapter 11 to Chapter 13 stays. Chapter 10 uses only Sections 9.4 to 9.6 of Chapter
-9, and Chapter 12 uses only Sections 11.2 and 11.7 of Chapter 11, so these two arrows are dashed. The program also
+with these sections as separate units. These are Sections 7.1 to 7.3 and 7.8, Sections 9.1 to 9.6, Sections 11.1, 11.2
+and 11.7, Section 11.4, and Sections 12.1 to 12.6. It leaves out the arrow from chapter a to chapter b only when the
+other chapters that b uses already need all that b needs of a. Chapter 10 uses all of Chapter 1, but that arrow is
+left out, since Sections 9.1 to 9.6 use all of Chapter 1 too. Chapter 13 uses Section 11.4, and Chapter 12 does not,
+so the arrow from Chapter 11 to Chapter 13 stays. Chapter 10 uses only Sections 9.4 to 9.6 of Chapter 9, Chapter 12
+only Sections 11.2 and 11.7, and Chapter 13 only Sections 11.4 and 11.7, so these arrows are dashed. The program also
 checks that no arrow crosses a box, that no two arrows share an end, and that only one pair of arrows cross.
 """
 
@@ -21,19 +21,20 @@ TITLES = {1: "1 Kolmogorov", 2: "2 Chains", 3: "3 Harmonic", 4: "4 Mixing", 5: "
 PART = {1: "I", 2: "II", 3: "II", 4: "II", 5: "III", 6: "III", 7: "III", 8: "III", 9: "IV", 10: "IV", 11: "IV",
         12: "IV", 13: "V"}
 # The units that each unit uses, from docs/plan/51_p4.md, Section 5, step 3, and the section plans of Section 3.
-# "7a" is Sections 7.1 to 7.3 and 7.8 (renewal processes, the elementary renewal theorem and the central limit
-# theorem for chains), and "7" is Sections 7.4 to 7.7. "9a" is Sections 9.1 to 9.6, and "9" is Sections 9.7 and 9.8.
-# "11a" is Sections 11.1, 11.2 and 11.7 (the Markov property, Blumenthal's law and the zero set), and "11" is the
-# rest of Chapter 11. "12a" is Sections 12.1 to 12.6, and "12" is Sections 12.7 and 12.8.
-# Chapter 2 uses Section 1.7, Chapter 4 the convergence theorem of Chapter 2, and Chapter 7 the excursions and the
-# convergence theorem of Chapter 2. Section 7.7 uses the Poisson arrivals of Chapter 5. Chapter 8 uses Chapter 2.
-# Chapter 10 uses Chapter 1 and Sections 9.4 to 9.6. Chapter 11 uses Chapter 10. Chapter 12 uses Sections 11.2
-# and 11.7, and Chapter 13 uses Chapters 10, 11 and 12 and Section 9.5. Section 13.7 uses the law of the iterated
-# logarithm of Section 11.4, so Chapter 13 uses all of Chapter 11. The Link sections are not counted as uses.
+# "7a" is Sections 7.1 to 7.3 and 7.8 (renewal processes, the elementary renewal theorem and the central limit theorem
+# for chains), and "7" is Sections 7.4 to 7.7. "9a" is Sections 9.1 to 9.6, and "9" is Sections 9.7 and 9.8. "11a" is
+# Sections 11.1, 11.2 and 11.7 (the Markov property, Blumenthal's law and the zero set), "11b" is Section 11.4 (the
+# law of the iterated logarithm), and "11" is the rest of Chapter 11. "12a" is Sections 12.1 to 12.6, and "12" is
+# Sections 12.7 and 12.8. Chapter 2 uses Section 1.7, Chapter 4 the convergence theorem of Chapter 2, and Chapter 7
+# the excursions and the convergence theorem of Chapter 2. Section 7.7 uses the Poisson arrivals of Chapter 5. Chapter
+# 8 uses Chapter 2. Chapter 10 uses Chapter 1 and Sections 9.4 to 9.6. Chapter 11 uses Chapter 10. Chapter 12 uses
+# Sections 11.2 and 11.7, and Chapter 13 uses Chapters 10 and 12, Sections 11.4 and 11.7, and Section 9.5. The Link
+# sections are not counted as uses.
 USES = {1: [], 2: [1], 3: [2], 4: [2], 5: [1], 6: [2, 5], "7a": [2], 7: ["7a", 5], 8: [2], "9a": [1], 9: ["9a"],
-        10: [1, "9a"], "11a": [10], 11: ["11a"], "12a": ["11a"], 12: ["12a"], 13: [10, 11, 12, "9a"]}
-CHAPTER = {u: int(str(u).rstrip("a")) for u in USES}
-SPLIT = {("7a", 7), ("9a", 9), ("11a", 11), ("12a", 12)}
+        10: [1, "9a"], "11a": [10], "11b": ["11a"], 11: ["11b"], "12a": ["11a"], 12: ["12a"],
+        13: [10, "11a", "11b", 12, "9a"]}
+CHAPTER = {u: int(str(u).rstrip("ab")) for u in USES}
+SPLIT = {("7a", 7), ("9a", 9), ("11a", "11b"), ("11b", 11), ("12a", 12)}
 
 
 def closure(units):
@@ -99,11 +100,12 @@ def reaches(edges, a, b):
 
 assert all(reaches(ARROWS, a, b) for a, b in EDGES)   # every use is shown by a path of arrows
 DASHED = {e for e in ARROWS if NEED[e] != own(e[0])}
-assert DASHED == {(9, 10), (11, 12)}   # Chapter 10 uses only Sections 9.4 to 9.6, Chapter 12 only 11.2 and 11.7
+# Chapter 10 uses only Sections 9.4 to 9.6, Chapter 12 only 11.2 and 11.7, Chapter 13 only 11.4 and 11.7.
+assert DASHED == {(9, 10), (11, 12), (11, 13)}
 
 # The layout: five slots in a row and one row for each depth, in centimeters. Chapter 1 stands by itself in the top row.
 # Chapters 2, 8, 5 and 9 form the second row, Chapters 3, 4, 7, 6 and 10 the third, Chapter 11 the fourth, and
-# Chapters 12 and 13 the fifth. The two dashed arrows go down, since a short arrow along a row would not show its
+# Chapters 12 and 13 the fifth. The dashed arrows go down, since a short arrow along a row would not show its
 # dashes. The boxes of a row do not overlap, each box is wide enough for its title, and every arrow goes down or
 # right along a row to the next box. Chapters 6 and 7 both use Chapters 2 and 5, so two of these four arrows must
 # cross. The gap below the second row is wider to give that crossing room.
@@ -184,8 +186,8 @@ ALT = ("Thirteen boxes, one for each chapter, in five rows. Chapter 1 stands by 
        "Chapter 2 right to Chapter 8. Chapter 2 has arrows down to Chapters 3, 4, 7 and 6 in the third row, and "
        "Chapter 5 has arrows down to Chapters 7 and 6. On the right, a column of arrows goes down from Chapter 9 to "
        "Chapter 10 and on to Chapter 11, and the arrow from 9 to 10 is dashed. The arrows from Chapter 2 to Chapter 6 "
-       "and from Chapter 5 to Chapter 7 cross. Chapter 11 has a dashed arrow down to Chapter 12 and a solid arrow "
-       "down to Chapter 13, both in the bottom row, and Chapter 12 has an arrow right to Chapter 13. Each box names "
+       "and from Chapter 5 to Chapter 7 cross. Chapter 11 has dashed arrows down to Chapter 12 and to "
+       "Chapter 13, both in the bottom row, and Chapter 12 has an arrow right to Chapter 13. Each box names "
        "its part on a second line, and the boxes of each part share a color.")
 
 

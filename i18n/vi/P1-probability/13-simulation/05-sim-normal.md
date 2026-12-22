@@ -48,7 +48,7 @@ Lấy $V_1$ và $V_2$ đều trên $(-1, 1)$, độc lập, cho đến khi $S = 
 
 ## Các phân phối chuẩn khác
 
-Phân phối chuẩn tắc cho mọi phân phối chuẩn khác qua các ánh xạ affine (@thm:normal-affine): $\mu + \sigma Z$ có phân phối $\mathcal N(\mu, \sigma^2)$. Các cặp có một hệ số tương quan cho trước cũng được tạo theo cách tương tự.
+Phân phối chuẩn tắc cho mọi phân phối chuẩn khác qua các ánh xạ afin (@thm:normal-affine): $\mu + \sigma Z$ có phân phối $\mathcal N(\mu, \sigma^2)$. Các cặp có một hệ số tương quan cho trước cũng được tạo theo cách tương tự.
 
 ::: example ex:sim-bivariate-normal (Một ví dụ mẫu: các cặp chuẩn tương quan)
 Cho $Z_1$ và $Z_2$ độc lập và có phân phối chuẩn tắc, cho $-1 < \rho < 1$, và đặt $X = Z_1$ và $Y = \rho Z_1 + \sqrt{1 - \rho^2} \, Z_2$. Khi đó $\operatorname{Var}(Y) = \rho^2 + (1 - \rho^2) = 1$ theo @thm:variance-of-sum, và $\operatorname{Cov}(X, Y) = \rho$ theo @prop:jd-covariance-rules. Vậy $(X, Y)$ là cặp chuẩn hai chiều chuẩn tắc với hệ số tương quan $\rho$ của @def:bivariate-normal.

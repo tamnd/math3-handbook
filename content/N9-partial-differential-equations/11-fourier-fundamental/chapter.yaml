@@ -1,0 +1,5 @@
+title: Fourier transform methods and fundamental solutions
+budget: 26
+concepts: [forward-fundamental-solution, helmholtz-equation, sommerfeld-radiation-condition, malgrange-ehrenpreis-theorem, hypoelliptic-operator, dispersion-relation, klein-gordon-equation]
+figures: [n9-pfs-opening, n9-pfs-forward, n9-pfs-wave-kernels, n9-pfs-laplace, n9-pfs-helmholtz, n9-pfs-shift, n9-pfs-dispersion, n9-pfs-packet]
+sources: [evans2010, hormander1983, schwartz1950, malgrange1956, ehrenpreis1954, wagner2009, sommerfeld1912, lewy1957, folland1995, klein1926, gordon1926, mathlib2026]

@@ -3421,9 +3421,10 @@
 - id: affine-variety
   term:
     en: affine variety
-    vi: đa tạp affine
+    vi: đa tạp afin
   forms:
     en: [affine varieties]
+    vi: [đa tạp affine]
   home: A4/11-noetherian-rings/05-noeth-varieties
   prerequisites: [multivariate-polynomial-ring, ideal]
 - id: primary-ideal
@@ -6306,10 +6307,10 @@
 - id: affine-algebra
   term:
     en: affine algebra
-    vi: đại số affine
+    vi: đại số afin
   forms:
     en: [affine algebras, affine domain, affine domains]
-    vi: [miền affine]
+    vi: [miền afin, đại số affine, miền affine]
   home: A7/06-nullstellensatz/02-nlst-zariski
   prerequisites: [multivariate-polynomial-ring, finite-algebra]
   mathlib: Algebra.FiniteType
@@ -6684,10 +6685,10 @@
 - id: leading-term
   term:
     en: leading term of a polynomial
-    vi: hạng tử dẫn đầu của đa thức
+    vi: hạng tử cao nhất của đa thức
   forms:
     en: [leading terms of a polynomial]
-    vi: [các hạng tử dẫn đầu của đa thức]
+    vi: [các hạng tử cao nhất của đa thức]
   home: A7/13-groebner-bases/02-grob-orders
   prerequisites: [monomial-order]
 - id: initial-ideal
