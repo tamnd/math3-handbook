@@ -14,7 +14,7 @@ Keller proved a relation between the two mean conductivities of a mixture in the
 
 ## Where it goes
 
-Chapter 10 proves the estimate for equations that are not in divergence form. There no test function helps, and the proof uses touching parabolas and cubes. Chapter 11 uses @thm:edg-holder and @thm:edg-boundary for quasilinear equations: a bound for $\nabla u$ is then enough for smooth solutions. Chapter 12 shows that one equation is essential.
+Chapter 10 proves the estimate for equations that are not in divergence form. There no test function helps, and the proof uses touching parabolas and cubes. Chapter 11 uses @thm:edg-holder and @lem:edg-caccioppoli for quasilinear equations: a bound for $\nabla u$ is then enough for smooth solutions. Chapter 12 shows that one equation is essential.
 
 N17 continues with minimizers. N22 studies the same estimates for the heat equation, as Nash did.
 

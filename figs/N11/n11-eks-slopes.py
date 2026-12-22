@@ -87,9 +87,9 @@ assert abs(AREA - MASS) < 0.03 * AREA, (AREA, MASS)
 M = u(TOP, 0)
 assert min(RAD) > M / 2
 
-ALT = ("(a) A disk with two shaded regions, one on the left and one on the right, and a white ellipse between them. "
-       "(b) One shaded region in the plane of slopes, cut by a vertical line into two halves, with a small circle about "
-       "the origin inside it.")
+ALT = ("(a) A disk with a white ellipse in its middle. The rest of the disk is shaded, dark in the left half and light "
+       "in the right half. (b) One region in the plane of slopes with a light left half and a dark right half, and a "
+       "small circle about the origin inside it.")
 
 
 @figure("n11-eks-slopes", size=(FULL * 0.9, 2.3), panels=2, share=False, aspect="equal", alt=ALT)
@@ -98,18 +98,14 @@ def draw(one, two):
     half = [(math.cos(t), math.sin(t)) for t in arc] + [(TOP * math.cos(t), SEMI * math.sin(t)) for t in arc[::-1]]
     one.path(half, color=None, closed=True, fill=tint("accent", 0.55), layer=0)
     one.path([(-x, y) for x, y in half], color=None, closed=True, fill=tint("ink", 0.75), layer=0)
-    for y in (SEMI, -SEMI):
-        one.segment((0, y), (0, math.copysign(1, y)), color="white", width=0.8)
     one.circle((0, 0), 1, color="ink", width=1.0)
     one.points([(TOP, 0), (-TOP, 0)], color="ink")
     one.label((0, 1), "u = 0", pos="above", size="footnotesize")
     rim = [(r * math.cos(a), r * math.sin(a)) for r, a in zip(RAD, ANG)]
-    up, down = rim[45], rim[135]
     # grad u maps the right half (x_1 > TOP) to negative first slopes
-    two.path([q for q in rim if q[0] >= 0] and rim[135:] + rim[:46], color=None, closed=True, fill=tint("ink", 0.75), layer=0)
+    two.path(rim[135:] + rim[:46], color=None, closed=True, fill=tint("ink", 0.75), layer=0)
     two.path(rim[45:136], color=None, closed=True, fill=tint("accent", 0.55), layer=0)
     two.path(rim, color="ink", width=0.8, closed=True)
-    two.segment(up, down, color="white", width=0.8)
     two.circle((0, 0), M / 2, color="ink", width=1.2)
     two.point((0, 0), color="ink", r=1.4)
     two.label((M / 2 * 0.72, -M / 2 * 0.72), r"B_{M/d}", pos="below right", size="footnotesize")

@@ -36,7 +36,7 @@ The left side of @eq:eks-slopes has the volume $\omega_n (M/d)^n$. The right sid
 
 For $\varphi \in C^1(U; \mathbb{R}^n)$, a measurable set $E \subseteq U$ and a continuous function $g \colon \mathbb{R}^n \to [0, \infty)$
 $$ \int_{\varphi(E)} g(p) \, dp \le \int_E g(\varphi(x)) \, |\det D\varphi(x)| \, dx . $$ {#eq:eks-area}
-To see this, let $U_0 = \{ \det D\varphi \ne 0 \}$. By @thm:cvar-sard the points outside $U_0$ have an image of measure $0$. By @thm:inverse-function each point of $U_0$ has a ball on which $\varphi$ is a diffeomorphism onto its image, and countably many such balls $B_1, B_2, \dots$ cover $U_0$. Cut $E \cap U_0$ into disjoint measurable parts $E_k \subset B_k$. On each part @thm:cvar-change-of-variables gives equality, and $\varphi(E)$ is the union of the images, up to a null set. The images are measurable by @cor:cvar-c1-measurable. They may overlap, so the sum gives only an inequality.
+To see this, let $U_0 = \{ \det D\varphi \ne 0 \}$. By @thm:cvar-sard the points outside $U_0$ have an image of measure $0$. By @thm:inverse-function each point of $U_0$ has a ball on which $\varphi$ is a diffeomorphism onto its image, and countably many such balls $V_1, V_2, \dots$ cover $U_0$. Cut $E \cap U_0$ into disjoint measurable parts $E_k \subset V_k$. On each part @thm:cvar-change-of-variables gives equality, and $\varphi(E)$ is the union of the images, up to a null set. The images are measurable by @cor:cvar-c1-measurable. They may overlap, so the sum gives only an inequality.
 
 We use @eq:eks-area with $\varphi = \nabla u$ and $D \varphi = D^2 u$. The equation enters by an inequality between the determinant and the trace. For symmetric matrices $A$ and $M$ with $A > 0$ and $M \ge 0$
 $$ \det A \, \det M \le \Big( \frac{\operatorname{tr}(AM)}{n} \Big)^n . $$ {#eq:eks-det-trace}
@@ -69,17 +69,17 @@ Let first $\varepsilon \to 0$ and then $\delta \to 0$.
 The last part shows why the space is $W^{2,n}$: the error of the mollification must go to $0$ in $L^n$. It also shows what is not needed. We do not suppose that $D^2 u$ is in $L^n$ up to the boundary, and the boundary of $U$ is arbitrary.
 
 ::: example ex:eks-ball (The ball)
-Let $u = 1 - |x|^2$ in $U = B_1$. It is concave, so every point is a contact point. The slopes $\nabla u = -2x$ fill the ball $B_2$, whose volume is $2^n \omega_n$. On the other side $|\det D^2 u| = 2^n$, and the integral over $B_1$ is the same number. @eq:eks-slopes promises only the ball of radius $\frac Md = \frac12$. So the constant in @eq:eks-abp is not the best one: with $A = I$ and $f = 2n$ the right side of @eq:eks-abp is $C_n \cdot 2 \cdot 2n \, \omega_n^{1/n} = 4$, and the maximum is $1$.
+Let $u = 1 - |x|^2$ in $U = B_1$. It is concave, so every point is a contact point. The slopes $\nabla u = -2x$ fill the ball $B_2$, whose volume is $2^n \omega_n$. On the other side $|\det D^2 u| = 2^n$, and the integral over $B_1$ is the same number. @eq:eks-slopes promises only the ball of radius $\frac Md = \frac12$. So @eq:eks-abp is not sharp for this function: with $A = I$ and $f = 2n$ its right side is $C_n \cdot 2 \cdot 2n \, \omega_n^{1/n} = 4$, and the maximum is $1$. In dimension $1$ the constant can be halved (@exr:eks-one-dimension).
 :::
 
-A function with two maxima shows that the contact set can have a gap (@fig:eks-slopes).
+A function with two maxima shows that the contact set can have a hole (@fig:eks-slopes).
 
 ::: figure fig:eks-slopes {fig=n11-eks-slopes width=0.9}
-The function $u = (1 - |x|^2)(1 + 2.2 \, x_1^2)$ in the unit disc has two maxima. (a) Its upper contact set has two parts. In the white ellipse between them no plane touches from above. (b) The slopes $\nabla u$ on the two parts, with the same shades. The small circle has the radius $\frac Md$ of @lem:eks-contact.
+The function $u = (1 - |x|^2)(1 + 2.2 \, x_1^2)$ in the unit disc has two maxima. (a) Its upper contact set is the disc without the white ellipse, where no plane touches from above. The two shades mark its left and right halves. (b) The slopes $\nabla u$ on the two halves, with the same shades. The small circle has the radius $\frac Md$ of @lem:eks-contact.
 :::
 
 ::: example ex:eks-bumps (No bound with a small exponent)
-Can another norm of $f$ replace the $L^n$ norm? Let $\varphi \in C_c^\infty(B_1)$ with $\varphi(0) = 1$, and let $u_\varepsilon(x) = \varphi(x / \varepsilon)$. Then $\max u_\varepsilon = 1$, but
+Can another norm of $f$ replace the $L^n$ norm? Let $\varphi \in C_c^\infty(B_1)$ with $0 \le \varphi \le 1$ and $\varphi(0) = 1$, and let $u_\varepsilon(x) = \varphi(x / \varepsilon)$. Then $\max u_\varepsilon = 1$, but
 $$ \lVert \Delta u_\varepsilon \rVert_{L^p(B_1)} = \varepsilon^{\frac np - 2} \, \lVert \Delta \varphi \rVert_{L^p(B_1)} \to 0 \qquad \text{for } p < \tfrac n2 . $$
 So even for the Laplace operator there is no bound with $p < \frac n2$. For $-\Delta$ each $p > \frac n2$ is enough, because then $W^{2,p}$ lies in $C(\bar U)$ (@thm:esm-embedding and @thm:ecz-solvability). For a constant that depends on $A$ only by $a_0$ and $a_1$, the exponent cannot be smaller than $n$ by a fixed amount: @prop:eks-nonuniqueness excludes each $p < n$ if $\frac{a_1}{a_0}$ is large.
 :::

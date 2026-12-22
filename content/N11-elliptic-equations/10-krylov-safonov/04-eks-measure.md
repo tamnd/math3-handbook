@@ -53,9 +53,9 @@ The statement is the **measure estimate**. Functions in $W^{2,n}_{\mathrm{loc}}(
 ::: proof
 Let $B = B_{2 \sqrt n}$ and $w = \varphi - u$. The closure of $B$ is in $Q_{4 \sqrt n}$, and $w \le 0$ on $\partial B$, because there $\varphi \le 0 \le u$. At a point of $Q_3$ with $u \le 1$ we have $w \ge 2 - 1 = 1$, and $Q_3 \subset B$. Almost everywhere in $B$
 $$ -A : D^2 w \le C_\varphi \, \mathbf{1}_{Q_1} + f_- . $$
-We apply @thm:eks-abp to $w$ in $B$ with $m = 0$. The diameter of $B$ is $4 \sqrt n$. With $C_3 = \frac{4 \sqrt n}{a_0} C_n$ and Minkowski's inequality
-$$ 1 \le \max_{\bar B} w \le C_3 \Big( C_\varphi \, |\{ w > 0 \} \cap Q_1|^{1/n} + \lVert f_- \rVert_{L^n(B)} \Big) . $$
-Let $\varepsilon_0 = \frac{1}{2 C_3}$. Then the last term contributes at most $\frac12$. Where $w > 0$, we have $u < \varphi \le M$. So $\frac12 \le C_3 C_\varphi \, |\{ u < M \} \cap Q_1|^{1/n}$, and @eq:eks-measure holds with the smaller one of $\frac12$ and $(2 C_3 C_\varphi)^{-n}$ as $\mu$.
+We apply @thm:eks-abp to $w$ in $B$ with $m = 0$. The diameter of $B$ is $4 \sqrt n$. With $C_* = \frac{4 \sqrt n}{a_0} C_n$ and Minkowski's inequality
+$$ 1 \le \max_{\bar B} w \le C_* \Big( C_\varphi \, |\{ w > 0 \} \cap Q_1|^{1/n} + \lVert f_- \rVert_{L^n(B)} \Big) . $$
+Let $\varepsilon_0 = \frac{1}{2 C_*}$. Then the last term contributes at most $\frac12$. Where $w > 0$, we have $u < \varphi \le M$. So $\frac12 \le C_* C_\varphi \, |\{ u < M \} \cap Q_1|^{1/n}$, and @eq:eks-measure holds with the smaller one of $\frac12$ and $(2 C_* C_\varphi)^{-n}$ as $\mu$.
 :::
 
 The integral in @eq:eks-abp runs only over the set where the function is positive. This is where the measure comes from. A bound with the norm over all of $B$ would say nothing.

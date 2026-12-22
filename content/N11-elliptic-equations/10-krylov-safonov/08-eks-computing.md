@@ -181,7 +181,7 @@ func Contact(xs, ys []float64, u [][]float64, edge []Point, ps, qs []float64) (e
 
 The first loop makes the program fast: $m$ values of $p_1$ and $m$ values of $p_2$ on a grid with $m^2$ points need about $m^3$ steps, and not $m^4$.
 
-This gives a test of @sec:eks-abp in numbers. For $u = 1 - |x|^2$ on the unit disc the area of the slopes that are counted is $12.485$, and the exact value is $4 \pi = 12.566$. For the function of @fig:eks-slopes the area of the slopes is $61.9$ and the integral of $|\det D^2 u|$ over the contact set is $63.2$, on a grid of $200 \times 200$ cells. The contact set has $63$ percent of the disc.
+This gives a test of @sec:eks-abp in numbers. For $u = 1 - |x|^2$ on the unit disc the area of the slopes that are counted is $12.485$, and the exact value is $4 \pi = 12.566$. For the function of @fig:eks-slopes the area of the slopes is $61.9$ and the integral of $|\det D^2 u|$ over the contact set is $63.2$, on a grid of $200 \times 200$ cells. The program counts $63$ percent of the disc as the contact set. The exact part is $1 - \frac{1.2}{2.2 \sqrt2}$, about $61$ percent.
 
 ## A random walk {#sec:eks-p4-link link=P4}
 

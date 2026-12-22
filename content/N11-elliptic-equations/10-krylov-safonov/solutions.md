@@ -27,7 +27,7 @@ $$ \min_{\bar U} u \ge - \max_{\partial U} u_- - C_n \, \frac{d}{a_0} \, \lVert 
 ::: answer chk:eks-measure
 1. Let $x_0 \le y$; the other case is symmetric. On $[-2, y]$ the graph lies above the segment from $(-2, 0)$ to $(y, u(y))$. So $1 \ge u(x_0) \ge \frac{x_0 + 2}{y + 2} \, u(y)$ and $u(y) \le \frac{y + 2}{x_0 + 2} \le \frac{3.5}{0.5} = 7$.
 2. $\varphi$ is not bounded and not of class $C^2$ at $0$. There is no $M$, and $-A : D^2 \varphi \to -\infty$ at $0$ although $w = \varphi - u$ has its maximum $\infty$ there. So the maximum principle does not apply to $w$.
-3. Yes. The proof gives $\frac12 \le C_3 C_\varphi \, |\{ u < M \} \cap Q_1|^{1/p}$ with the new constant $C_3$. So $\varepsilon_0$ and $\mu$ are other positive numbers, and the norm of $f_-$ is the one of $L^p$. It is only important that the integral in the bound runs over the set where $w > 0$.
+3. Yes. The proof gives $\frac12 \le C_* C_\varphi \, |\{ u < M \} \cap Q_1|^{1/p}$ with the new constant $C_*$. So $\varepsilon_0$ and $\mu$ are other positive numbers, and the norm of $f_-$ is the one of $L^p$. It is only important that the integral in the bound runs over the set where $w > 0$.
 :::
 
 ::: answer chk:eks-covering
@@ -64,7 +64,7 @@ $\gamma = 1 - \frac36 = \frac12$ and $p < \frac{4}{3/2} = \frac83$. In general t
 ::: solution exr:eks-cosine
 $u$ is even, so look at $y \ge 0$. For $y > \frac\pi2$ we have $u'' > 0$, and $y$ is no contact point. For $0 \le y \le \frac\pi2$ let $l$ be the tangent at $y$. On $[-\frac\pi2, \frac\pi2]$ the function is concave, so $u \le l$. On $[\frac\pi2, 3]$ it is convex, so $u - l$ is largest at an end. So on the right side everything depends on the end $3$. The condition is
 $$ q(y) = \cos y - (3 - y) \sin y - \cos 3 \ge 0 . $$
-On the left side $l \ge u(y) \ge 0 \ge u$ holds for $x \le -\frac\pi2$, since $l$ decreases. We have $q'(y) = -(3 - y) \cos y < 0$ for $y < \frac\pi2$, $q(0) > 0$ and $q(\frac\pi2) < 0$. So there is one zero $y_*$, and a calculator gives $q(0.87) = 0.007$ and $q(0.88) = -0.007$. The contact set is $[-y_*, y_*]$ with $y_* = 0.87$.
+On the left side $l \ge u(y) \ge 0 \ge u$ holds for $x \le -\frac\pi2$, since $l$ decreases. We have $q'(y) = -(3 - y) \cos y < 0$ for $y < \frac\pi2$, $q(0) > 0$ and $q(\frac\pi2) < 0$. So there is one zero $y_*$, and a calculator gives $q(0.87) = 0.007$ and $q(0.875) = -0.00004$. The contact set is $[-y_*, y_*]$ with $y_* = 0.87$.
 
 The slopes $-\sin y$ at contact points fill $[-0.77, 0.77]$. Here $m = 0$, $M = 1$ and $d = 6$, so @eq:eks-slopes promises only $(-\frac16, \frac16)$.
 :::
@@ -182,13 +182,13 @@ So $T$ is a contraction and has exactly one fixed point. The equation $Tu = u$ s
 
 ::: solution exr:eks-hitting
 1. Suppose that $w(x_0) < \frac1M$ for some $x_0 \in Q_3$. Then $x_0 \notin F$. Let $W = \varphi - M w$ in the open set $B \setminus F$, with $\varphi$ from @lem:eks-barrier. On $\partial B$ we have $W = \varphi \le 0$, and on $F$ we have $W = \varphi - M \le 0$. But $W(x_0) > 2 - 1 = 1$. As in the proof of @lem:eks-measure, @thm:eks-abp gives
-$$ 1 \le C_3 C_\varphi \, |Q_1 \setminus F|^{1/n} . $$
-So $|Q_1 \setminus F| \ge (C_3 C_\varphi)^{-n} \ge \mu$, and $|F| \le 1 - \mu$.
+$$ 1 \le C_* C_\varphi \, |Q_1 \setminus F|^{1/n} . $$
+So $|Q_1 \setminus F| \ge (C_* C_\varphi)^{-n} \ge \mu$, and $|F| \le 1 - \mu$.
 2. Part 1 has a more general form. Let $v \ge 0$ be continuous on $Q_{4 \sqrt n}$, let $F'$ be closed, $v \ge M$ on $F'$, and let $v$ solve an equation $A' : D^2 v = 0$ outside of $F'$, with the bounds $a_0$ and $a_1$. If $\min_{Q_3} v \le 1$, then $|\{ v < M \} \cap Q_1| \ge \mu$. The proof is the one of the lemma for $W = \varphi - v$ in $B \setminus F'$: where $W > 0$, we have $v < \varphi \le M$.
 
    The cube $Q_{4 \sqrt n}$ lies in $\bar B_{2n}$. Let $\lambda \ge 1$ with $\lambda \min_{Q_3} w \le 1$. We show $|\{ \lambda w > M^k \} \cap Q_1| \le (1 - \mu)^k$ for all $k \ge 1$ with $M^k \le \lambda$. The proof of @eq:eks-induction works without change: the function $v(y) = M^{-(k-1)} \lambda w(y_0 + 2^{-i} y)$ is equal to $M^{-(k-1)} \lambda \ge M$ at the points that belong to $F$. If $M^k < \lambda$, then $F$ is a part of $\{ \lambda w > M^k \}$, and so $\eta \le (1 - \mu)^k$.
 
-   This bounds $k$, so it bounds $\lambda$. In particular $\min_{Q_3} w > 0$, because for $w(x) = 0$ every $\lambda$ would be allowed. Take now $\lambda = (\min_{Q_3} w)^{-1}$ and the largest $k \ge 0$ with $M^k < \lambda$. Then $\lambda \le M^{k+1}$ and $k \le \frac{\log \eta}{\log(1 - \mu)}$. With $\varepsilon$ from the proof of @thm:eks-weak-harnack
+   This bounds $k$, so it bounds $\lambda$. In particular $\min_{Q_3} w > 0$, because for $w(x) = 0$ every $\lambda$ would be allowed. If $\min_{Q_3} w = 1$, there is nothing to show. If not, take $\lambda = (\min_{Q_3} w)^{-1}$ and the largest $k \ge 0$ with $M^k < \lambda$. Then $\lambda \le M^{k+1}$ and $k \le \frac{\log \eta}{\log(1 - \mu)}$. With $\varepsilon$ from the proof of @thm:eks-weak-harnack
 $$ \min_{Q_3} w \ge \frac{1}{M^{k+1}} \ge \frac{1}{M} \, \eta^{1/\varepsilon} = c . $$
 3. One of the sets $\{ u \ge \frac12 \}$ and $\{ u \le \frac12 \}$ has at least the measure $\frac12$ in $Q_1$. In the first case @eq:eks-decay for $R = 1$, $f = 0$ and each $t < \frac12$ gives $\frac12 \le C \, (N / t)^\varepsilon$ with $N = \min_{Q_3} u$. For $t \to \frac12$ this is $u \ge c = \frac12 (2C)^{-1/\varepsilon}$ on $Q_3$. In the second case use $1 - u$, and get $u \le 1 - c$ on $Q_3$. So in both cases the oscillation on $Q_3$ is at most $1 - c$. This is @eq:eks-osc without Harnack's inequality, and it needs only a lower bound for sets of positive measure. In the words of paths: from each point of $Q_3$ a set that fills half of $Q_1$ is hit with a probability that is not small.
 :::
@@ -240,7 +240,7 @@ With the tolerance $10^{-8}$ and four random fields the oscillations in the four
 | 3 | $0.0736$ | $0.1468$ | $0.2896$ | $0.5538$ |
 | 4 | $0.0733$ | $0.1462$ | $0.2888$ | $0.5545$ |
 
-The logarithms to the base $2$ of the quotients are about $1.00$, $0.98$ and $0.94$, with the mean $0.97$. So one reads off an exponent close to $1$, much better than the small $\gamma$ of @thm:eks-holder. There are two reasons. In the plane solutions have Hölder continuous first derivatives for all $A$ [@nirenberg1953]. And a field that is random and independent at each point averages out: on a large scale the random walk with these weights looks like one with a constant matrix. The theorem is about the worst field, and a random field is far from the worst one.
+The logarithms to the base $2$ of the quotients are about $1.00$, $0.98$ and $0.94$, with the mean $0.97$. So one reads off an exponent close to $1$, much better than the small $\gamma$ of @thm:eks-holder. There are two reasons. In the plane solutions have Hölder continuous first derivatives for all $A$ [@nirenberg1953b]. And a field that is random and independent at each point averages out: on a large scale the random walk with these weights looks like one with a constant matrix. The theorem is about the worst field, and a random field is far from the worst one.
 :::
 
 ::: solution exr:eks-lean-means
