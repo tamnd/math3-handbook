@@ -16,9 +16,9 @@ So the product of the two classes is the class of $[A, B, (B^2 - d)/(4A)]$.
 
 The proof is @exr:qfld-composition. The operation on classes is called **composition of forms**. The classes of forms of discriminant $d$ with it are the **form class group**. By @thm:qfld-forms it is isomorphic to $\operatorname{Cl}^+(K)$. Its identity is the class of the principal form. The inverse of the class of $[a, b, c]$ is the class of $[a, -b, c]$.
 
-The formula contains an old identity. Suppose that $e = 1$. Then we can shift both forms so that they have the same middle coefficient $B$, and they become $[a_1, B, a_2C]$ and $[a_2, B, a_1C]$. The product of the two values is a value of $[a_1a_2, B, C]$:
-$$ (a_1x_1^2 + Bx_1y_1 + a_2Cy_1^2)(a_2x_2^2 + Bx_2y_2 + a_1Cy_2^2) = a_1a_2X^2 + BXY + CY^2 , $$ {#eq:qfld-united}
-where $X = x_1x_2 - Cy_1y_2$ and $Y = a_1x_1y_2 + a_2x_2y_1 + By_1y_2$. For $a_1 = a_2 = 1$ and $B = 0$ it is the identity for the product of two numbers $x^2 + Cy^2$.
+The formula contains an old identity. Suppose that $e = 1$. The number $(B + \sqrt d)/2$ lies in $\mathfrak{a}_1\mathfrak{a}_2$, so it lies in $\mathfrak{a}_1$ and in $\mathfrak{a}_2$. Hence $B \equiv b_1 \pmod{2a_1}$ and $B \equiv b_2 \pmod{2a_2}$. So we can shift both forms to the same middle coefficient $B$. With $c = (B^2 - d)/(4a_1a_2)$ they become $[a_1, B, a_2c]$ and $[a_2, B, a_1c]$. The product of the two values is a value of $[a_1a_2, B, c]$:
+$$ (a_1x_1^2 + Bx_1y_1 + a_2cy_1^2)(a_2x_2^2 + Bx_2y_2 + a_1cy_2^2) = a_1a_2X^2 + BXY + cY^2 , $$ {#eq:qfld-united}
+where $X = x_1x_2 - cy_1y_2$ and $Y = a_1x_1y_2 + a_2x_2y_1 + By_1y_2$. For $a_1 = a_2 = 1$ and $B = 0$ it is the identity for the product of two numbers $x^2 + cy^2$.
 
 ::: algorithm alg:qfld-compose (Composition of two classes)
 Input: two forms of the same fundamental discriminant, with positive first coefficients. Output: a form in the product of their classes, with positive first coefficient.

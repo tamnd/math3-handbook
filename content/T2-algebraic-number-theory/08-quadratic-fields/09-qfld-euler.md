@@ -29,19 +29,19 @@ The values $n^2 + n + 41$ for $0 \leq n \leq 45$. A filled point is a prime, and
 :::
 
 ::: example ex:qfld-lucky (The lucky numbers of Euler)
-The fundamental discriminants $1 - 4q$ with class number $1$ in the range $\lvert d \rvert < 10000$ are $-7, -11, -19, -43, -67, -163$. They give $q = 2, 3, 5, 11, 17, 41$. For $q = 41$ the values $n^2 + n + 41$ run from $41$ to $39 \cdot 40 + 41 = 1601$, and all $40$ of them are primes (@fig:qfld-euler). For $q = 7$ the field has $d = -27$, which is not fundamental, and $n = 1$ gives $9$. For $q = 6$ we have $h(-23) = 3$, and $n = 0$ gives $6$.
+The fundamental discriminants $1 - 4q$ with $q \geq 2$ and class number $1$ in the range $\lvert d \rvert < 10000$ are $-7, -11, -19, -43, -67, -163$. They give $q = 2, 3, 5, 11, 17, 41$. For $q = 41$ the values $n^2 + n + 41$ run from $41$ to $39 \cdot 40 + 41 = 1601$, and all $40$ of them are primes (@fig:qfld-euler). For $q = 7$ the number $1 - 4q = -27$ is not a fundamental discriminant, and $n = 1$ gives $9$. For $q = 6$ we have $h(-23) = 3$, and $n = 0$ gives $6$.
 :::
 
 ## How class numbers grow
 
-Is there a polynomial $n^2 + n + q$ with a longer run? By the theorem this asks for more fields with class number $1$. The answer took more than a century, and we state it without a proof.
+Is there a larger $q$, with $1 - 4q$ fundamental, for which $n^2 + n + q$ is a prime for all $0 \leq n \leq q - 2$? By the theorem this asks for another field with class number $1$. The answer took more than a century, and we state it without a proof.
 
 ::: theorem thm:qfld-class-number-one (Heegner, Baker, Stark)
 There are exactly nine imaginary quadratic fields with class number $1$. Their discriminants are
 $$ -3, \ -4, \ -7, \ -8, \ -11, \ -19, \ -43, \ -67, \ -163 . $$
 :::
 
-The proofs are in [@heegner1952], [@baker1966] and [@stark1967]. @fig:qfld-class-numbers shows the class numbers for $-1000 < d < 0$. There are $305$ fundamental discriminants in this range. The largest class number is $36$, at $d = -959$. All nine fields of the theorem are on the left. The class number is $2$ for the $18$ discriminants
+Proofs are due to Heegner [@heegner1952], Baker [@baker1966] and Stark [@stark1967]. @fig:qfld-class-numbers shows the class numbers for $-1000 < d < 0$. There are $305$ fundamental discriminants in this range. The largest class number is $36$, at $d = -959$. All nine fields of the theorem are on the left. The class number is $2$ for the $18$ discriminants
 $$ \begin{gathered} -15, -20, -24, -35, -40, -51, -52, -88, -91, \\ -115, -123, -148, -187, -232, -235, -267, -403, -427 , \end{gathered} $$
 and for no other one down to $-10000$.
 
