@@ -37,7 +37,7 @@ When you finish the book, you can:
 
 ## Who this book is for
 
-The book is for students in the first year of a graduate program who have finished N7 Functional Analysis, N10 Dynamical Systems and P3 Probability Theory. It is also for adults who learn on their own. N27 Smooth Dynamical Systems and D8 Additive Combinatorics use it. Five research volumes use it too: F17 on Borel combinatorics, N37 on pointwise convergence, N43 on ergodic Ramsey theory, N45 on von Neumann algebras, and N47 on random Schrödinger operators.
+The book is for students in the first year of a graduate program who have finished N7 Functional Analysis, N10 Dynamical Systems and P3 Probability Theory. It is also for adults who learn on their own. N27 Smooth Dynamical Systems and D8 Additive Combinatorics use it. Six research volumes use it too: F17 on Borel combinatorics, N37 on pointwise convergence, N43 on ergodic Ramsey theory, N45 on von Neumann algebras, N47 on random Schrödinger operators, and X8 on homogeneous dynamics.
 
 You do not need complex analysis, differential geometry or Fourier transforms on the line. You need these parts of earlier books.
 
@@ -65,7 +65,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, many of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-A few theorems are stated without proof, because their proofs need other tools or a book of their own. The convergence theorem of Host and Kra and the theorem of Lindenstrauss for tempered Følner sequences are two of them. The text marks each of them and says where to find its proof. Chapter 9 proves the theorems of Sinai and of Ornstein from one lemma that is stated with its source. Chapters 5, 6 and 11 end with a section whose title starts with "Link". It shows where the chapter meets another book: N10, T1 Number Theory and N43. No later section of this book uses a Link section.
+A few theorems are stated without proof, because their proofs need other tools or a book of their own. The convergence theorem of Host and Kra and the theorem of Lindenstrauss for tempered Følner sequences are two of them. The text marks each of them and says where to find its proof. Chapter 9 proves the theorems of Sinai and of Ornstein from one lemma that is stated with its source. Chapters 5, 6 and 11 end with a section whose title starts with "Link". It shows where the chapter meets another book: N10, T1 Elementary Number Theory and N43. No later section of this book uses a Link section.
 
 ## How to read
 
@@ -102,7 +102,7 @@ Part I, Chapters 1 to 3, has the systems and the averages. Chapter 1 defines the
 
 Part II, Chapters 4 to 6, goes deeper into the examples. Chapter 4 orders systems by the way in which they mix. Chapter 5 takes a continuous map and studies all its invariant measures at once, and it proves Weyl's theorem on polynomials. Chapter 6 applies everything so far to the digits of continued fractions.
 
-Part III, Chapters 7 to 9, asks when two systems are the same. Chapter 7 attaches a unitary operator to a system and reads its spectrum. Chapter 8 defines the entropy and computes it. Chapter 9 proves the theorem of Ornstein: two Bernoulli shifts of finite entropy are the same system exactly if they have the same entropy.
+Part III, Chapters 7 to 9, asks when two systems are the same. Chapter 7 attaches a unitary operator to a system and reads its spectrum. Chapter 8 defines the entropy and computes it. Chapter 9 proves the theorem of Ornstein: two Bernoulli shifts with finitely many symbols are the same system exactly if they have the same entropy.
 
 Part IV, Chapters 10 and 11, takes a system apart. Chapter 10 splits it into ergodic parts and builds the measures on the fibers of a factor. Chapter 11 climbs from factor to factor until it reaches the whole system, and so it proves the milestone.
 

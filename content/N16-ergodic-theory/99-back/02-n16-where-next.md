@@ -24,6 +24,14 @@ A group that acts on a space with a measure gives an algebra of operators. N45 a
 
 Take a system with a function on it, and read the values of the function along an orbit as the potential of an electron that moves on the integers. If the system is ergodic, then almost every orbit gives the same spectrum. The milestone of N47 is the theorem of Avila and Jitomirskaya on the Ten Martini problem: for an irrational rotation and the cosine this spectrum is a Cantor set. N47 needs N12 Spectral Theory as well.
 
+## X8 Homogeneous Dynamics
+
+The rotations and the cat map live on the torus, which is the quotient of $\mathbb{R}^d$ by the lattice $\mathbb{Z}^d$. X8 replaces $\mathbb{R}^d$ by a group of matrices. Its milestone is the theorem of Ratner (1991): each ergodic measure of a unipotent flow on such a quotient comes from a closed orbit of a subgroup. Facts on the values of quadratic forms at integer points follow from it. X8 needs G12 Lie Groups and T8 Diophantine Approximation as well.
+
+## F17 Descriptive Set Theory and Borel Combinatorics
+
+This book leaves out sets of measure 0 whenever it can. F17 asks what remains true if no point may be left out and each choice must be a Borel set. Its milestone is the theorem of Marks (2016) on colorings of infinite graphs: some regular Borel graphs without cycles need one color more than the theorem of Brooks allows. F17 needs F9 Forcing and D3 Graph Theory as well.
+
 ## N51 Amenability and Property (T)
 
 Chapter 12 met the groups that have good averages. N51 studies them in depth, together with the groups at the other end, which have property (T). Its milestone is property (T) for the group $\operatorname{Aut}(F_n)$ with $n \ge 5$, proved with the help of a computer. It needs N26 Abstract Harmonic Analysis.

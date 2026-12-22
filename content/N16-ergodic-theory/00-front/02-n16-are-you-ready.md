@@ -27,7 +27,7 @@ Here $m$ is Lebesgue measure on $[0, 1)$.
 
 10. Throw a fair coin again and again. Which of these two events is a tail event: "the symbol 1 comes infinitely often", or "the first 1 comes at an odd place"? Find the probability of each. What does Kolmogorov's 0-1 law say?
 11. Let $f \in L^1[0, 1)$, and let $f_n(x)$ be the mean of $f$ over the dyadic interval of length $2^{-n}$ that contains $x$. In which two senses does $f_n$ converge to $f$? Let $f$ be the indicator function of a set $A$ of positive measure. What does this say about the share of $A$ in small dyadic intervals?
-12. A Markov chain on the states 0 and 1 has the matrix with the rows $(0.7, 0.3)$ and $(0.6, 0.4)$. Find its stationary law. If the chain starts with this law, what is the probability of the path $0, 1, 0$?
+12. A Markov chain on the states 0 and 1 has the matrix with the rows $(0.7, 0.3)$ and $(0.6, 0.4)$. Each row belongs to the state from which the chain starts a step. Find its stationary law. If the chain starts with this law, what is the probability of the path $0, 1, 0$?
 
 ## Dynamical systems
 
