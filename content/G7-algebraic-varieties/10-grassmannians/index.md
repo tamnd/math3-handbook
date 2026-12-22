@@ -2,15 +2,15 @@
 title: Grassmannians
 ---
 
-Take four lines in space, in no special position. How many straight lines meet all four of them? The answer is two (@fig:grsm-opening). It is hard to see this in a picture, and it is not easy to calculate it with equations of lines either. The problem becomes a short calculation when we look at it in another space, where each point stands for a line.
+Take four lines in space, in no special position. How many straight lines meet all four of them? The answer is two (@fig:grsm-opening). The problem becomes a short calculation in another space, where each point stands for a line.
 
 ::: figure fig:grsm-opening {fig=g7-grsm-opening width=0.72}
-Four lines in space, drawn thin, and the two lines that meet all of them, drawn thick. The eight dots are the common points. This is @ex:grsm-golden after a change of coordinates.
+Four lines in space, drawn thin, and the two lines that meet all of them, drawn thick. The eight dots are the common points. These are the lines of @ex:grsm-golden after a projective map that moves all points of the picture to a finite place.
 :::
 
 This space is the Grassmannian. Its points are all linear subspaces of one dimension in a given vector space, and it is a projective variety. For the lines of $\mathbb{P}^3$ it is a quadric in $\mathbb{P}^5$. To meet a given line is then one linear equation, so the four lines give four linear equations and one of degree two.
 
-With varieties of subspaces we can use dimensions to answer questions about lines. The best example of this chapter is a theorem about all surfaces of degree $3$: each of them contains a line. The proof does not solve an equation. It looks at one surface with three lines and compares dimensions. At the end we cut the Grassmannian into cells, count its points over finite fields, and calculate with conditions such as "meets a line" as in a ring.
+With dimensions we also prove that every surface of degree $3$ contains a line. The proof does not solve an equation. It looks at one surface with three lines and compares dimensions. At the end we cut the Grassmannian into cells, count its points over finite fields, and calculate with conditions such as "meets a line" as in a ring.
 
 ## Goals
 

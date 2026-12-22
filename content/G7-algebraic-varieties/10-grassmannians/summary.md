@@ -16,12 +16,14 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathrm{Gr}(r, n)$ | the variety of the $r$-dimensional subspaces of $k^n$ | @sec:grsm-variety |
+| $\mathrm{Gr}(r, n)$ | the Grassmannian, the variety of the $r$-dimensional subspaces of $k^n$ | @sec:grsm-variety |
 | $p_I$, $p_{ij}$ | the Plücker coordinates of a subspace, of a line | @sec:grsm-variety |
 | $G_I$ | the chart $p_I \ne 0$ | @sec:grsm-variety |
-| $Q$, $B$ | the form of the Klein quadric and its bilinear form | @sec:grsm-klein |
+| $Q$ | the quadratic form of the Klein quadric | @sec:grsm-klein |
+| $B$ | the symmetric bilinear form of $Q$ | @sec:grsm-klein |
 | $\Pi_a$, $\Pi_h$ | the lines through the point $a$, the lines in the plane $h$ | @sec:grsm-klein |
 | $\mathrm{Fl}(r_1, \dots, r_m; n)$ | the variety of the chains of subspaces of these dimensions | @sec:grsm-incidence |
 | $\mathcal{L}(X)$ | the variety of the lines on the surface $X$ | @sec:grsm-lines |
-| $C_I$, $X_I$ | the Schubert cell and the Schubert variety | @sec:grsm-schubert |
-| $\Delta$ | the number that decides whether four lines have exactly two transversals | @sec:grsm-four-lines |
+| $C_I$ | the Schubert cell of the subspaces with the pivots $I$ | @sec:grsm-schubert |
+| $X_I$ | the Schubert variety, the closure of $C_I$ | @sec:grsm-schubert |
+| $\Delta$ | the determinant that decides whether four lines have exactly two transversals | @sec:grsm-four-lines |

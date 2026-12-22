@@ -85,7 +85,7 @@ $$ \prod_{i = 0}^d \big( (d - i)\alpha + i\beta \big) , $$
 where this symmetric polynomial in $\alpha$ and $\beta$ is written as a polynomial in $s = \alpha + \beta$ and $p = \alpha\beta$.
 
 1. Show that the product has as many factors as $\mathrm{Gr}(2, n + 1)$ has dimensions.
-2. Show that multiplication by $p$ means "lies in a hyperplane": the coefficient of the class of a point in $p \cdot f(s, p)$ for $\mathbb{P}^n$ is the coefficient of the class of a point in $f(s, p)$ for $\mathbb{P}^{n - 1}$, if $f$ has the right degree.
+2. Show that multiplication by $p$ means "lies in a hyperplane". That is, the coefficient of the class of a point in $p \cdot f(s, p)$ for $\mathbb{P}^n$ is equal to the one in $f(s, p)$ for $\mathbb{P}^{n - 1}$, if $f$ has the right degree.
 3. Find the number of the lines in a general cubic surface in $\mathbb{P}^3$.
 4. Find the number of the lines in a general hypersurface of degree $5$ in $\mathbb{P}^4$.
 :::

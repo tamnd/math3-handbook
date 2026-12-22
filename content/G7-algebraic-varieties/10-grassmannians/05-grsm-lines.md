@@ -8,7 +8,7 @@ A plane in $\mathbb{P}^3$ contains a $\mathbb{P}^2$ of lines. The quadric $x_0x_
 
 Let $F \ne 0$ be a form of degree $d \ge 1$ in $x_0, x_1, x_2, x_3$, and let $X = V(F) \subset \mathbb{P}^3$. A line $L$ lies in $X$ if and only if the restriction of $F$ to $L$ is $0$. This restriction is a form of degree $d$ in two variables, with $d + 1$ coefficients. So we have $d + 1$ conditions on the four parameters of $L$. We expect a family of dimension $3 - d$: a surface of degree $3$ should have finitely many lines, and one of degree $4$ should have none.
 
-Again this is a guess. The **variety of lines on a surface** $X = V(F)$ is the set $\mathcal{L}(X)$ of the lines $L \in \mathrm{Gr}(2, 4)$ with $L \subset X$. It is a fibre of a projection of the incidence variety
+This is a guess. The **variety of lines on a surface** $X = V(F)$ is the set $\mathcal{L}(X)$ of the lines $L \in \mathrm{Gr}(2, 4)$ with $L \subset X$. It is a fibre of a projection of the incidence variety
 $$ J = \{ (L, [F]) \in \mathrm{Gr}(2, 4) \times \mathbb{P}(S_d) : F = 0 \text{ on } L \} \ \to \ \mathbb{P}(S_d) $$ {#eq:grsm-lines-incidence}
 of @prop:grsm-incidence, so it is a closed subset of $\mathrm{Gr}(2, 4)$. Here $S = k[x_0, x_1, x_2, x_3]$. To say something about it, we need at least one surface that we know completely.
 
@@ -23,8 +23,6 @@ The three lines of the surface $xyz = w^3$ are the sides of a triangle in the pl
 :::
 
 ## Every cubic surface contains a line
-
-One surface with finitely many lines is enough to decide the question for all surfaces of degree $3$.
 
 ::: theorem thm:grsm-lines-surfaces (Lines on surfaces)
 Let $S_d$ be the space of the forms of degree $d$ in four variables over $k$.
@@ -52,7 +50,7 @@ The form $F$ may have multiple factors or several factors. For $F = w^3$ the sta
 Part 3 is about the points of an open set, and not about all surfaces of degree $d \ge 4$. The surface $x^d + w^d = y^d + z^d$ contains the line $x = y$, $w = z$ for every $d$. A plane together with any surface of degree $d - 1$ is a surface of degree $d$ with infinitely many lines. The set $\pi(J)$ of all surfaces with a line has dimension at most $N + 3 - d$. So its codimension in $\mathbb{P}(S_d)$ is at least $d - 3$.
 :::
 
-A real picture shows less than the theorem says. The theorem is about lines over an algebraically closed field. A cubic surface with real coefficients contains a line over $\mathbb{C}$, and we do not see this line if its equations are not real. Over a finite field the same can happen: @exr:grsm-f2-cubic asks for a smooth cubic surface over $\mathbb{F}_2$ that contains no line with equations over $\mathbb{F}_2$.
+The theorem is about lines over an algebraically closed field. @exr:grsm-f2-cubic asks for a smooth cubic surface over $\mathbb{F}_2$ that contains no line with equations over $\mathbb{F}_2$.
 
 ## Other degrees and dimensions
 

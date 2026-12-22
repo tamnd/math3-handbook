@@ -6,7 +6,7 @@ title: Incidence varieties
 
 How large is the set of all lines in $\mathbb{P}^3$ that meet a given curve? A line has four parameters. To find the lines through a point of the curve, we first choose the point, with one parameter, and then a line through it, with two parameters. That makes three. But this chooses pairs, a point *and* a line, and not lines. A line that meets the curve in two points is counted twice.
 
-It is best to take the pairs seriously. Consider all pairs of a point and a line through it:
+So we study the pairs themselves. First take all pairs of a point and a line through it:
 $$ I = \{ (x, L) \in \mathbb{P}^3 \times \mathrm{Gr}(2, 4) : x \in L \} . $$
 It has two projections (@fig:grsm-incidence). Over a point $x$ lies the plane $\Pi_x$ of all lines through $x$. Over a line $L$ lies the line itself. Both ways of counting give the same dimension: $3 + 2 = 5$ and $4 + 1 = 5$.
 

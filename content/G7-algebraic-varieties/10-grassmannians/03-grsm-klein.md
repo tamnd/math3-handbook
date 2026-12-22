@@ -2,7 +2,7 @@
 title: The Klein quadric
 ---
 
-For lines in $\mathbb{P}^3$ there are six coordinates and one equation. So all geometry of lines in space is geometry of points on one quadric in $\mathbb{P}^5$. This section writes the dictionary.
+For lines in $\mathbb{P}^3$ there are six coordinates and one equation. So the geometry of lines in space is the geometry of points on one quadric in $\mathbb{P}^5$.
 
 ## When do two lines meet?
 
@@ -54,7 +54,7 @@ This is a form of degree $2$ in $s$ and $t$. For the golden ratio matrix it is $
 
 For a fixed line $L$ with the coordinates $p$, the condition $B(p, x) = 0$ is one linear equation in $x$, and it is not $0$. So the lines that meet $L$ form the intersection of the Klein quadric with a hyperplane of $\mathbb{P}^5$. This hyperplane contains the point $p$ itself. The derivatives of $Q$ at $p$ are the coefficients of the linear form $B(p, x)$. So the hyperplane is the projective tangent space of the quadric at $p$ (@def:tspc-projective). Points of the quadric with the same tangent space are equal. @exr:grsm-cone shows that the intersection has one singular point, namely $p$.
 
-Not every hyperplane arises in this way. Hyperplanes of $\mathbb{P}^5$ have the form $B(q, x) = 0$ with a point $q \in \mathbb{P}^5$. If $q$ is not on the quadric, the hyperplane is not tangent to it at any point. So by @prop:tspc-transversal it cuts out a smooth variety, a family of lines of dimension $3$. In the nineteenth century the families of lines with one linear equation were called linear complexes.
+Not every hyperplane arises in this way. Hyperplanes of $\mathbb{P}^5$ have the form $B(q, x) = 0$ with a point $q \in \mathbb{P}^5$. If $q$ is not on the quadric, the hyperplane is not tangent to it at any point. So by @prop:tspc-transversal it cuts out a smooth variety, a family of lines of dimension $3$.
 
 ::: check chk:grsm-klein
 1. Do the lines with the coordinates $(1, 0, 0, 0, 1, 0)$ and $(0, 0, 1, 0, 1, 0)$ exist, in the order of @ex:grsm-four-equations? Do they meet?

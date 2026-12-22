@@ -55,7 +55,7 @@ In step 2 the answer is right: a space of dimension at least $3$ gives a project
 
 ## Rules for special positions
 
-There is an older way to find the number two. Move the lines into a special position in which we can see the answer.
+There is an older way to find the number two: move the lines into a special position in which we can see the answer.
 
 ::: proposition prop:grsm-rules (Conditions on lines in space)
 Let $M, M'$ be lines, $P, P'$ points and $H, H'$ planes in $\mathbb{P}^3$.
