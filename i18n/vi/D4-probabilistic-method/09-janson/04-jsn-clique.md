@@ -1,7 +1,7 @@
 ---
 title: Đuôi dưới của số clique
 source: content/D4-probabilistic-method/09-janson/04-jsn-clique.md
-source_hash: "f6433a2b"
+source_hash: "69a113f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Chứng minh của @lem:smm-clique-variance chặn $\mathbb{P}(\omega < k)$ bở
 
 ## Cận cho đuôi
 
-::: theorem thm:jsn-clique-tail (Đuôi dưới của số clique)
+::: theorem thm:jsn-clique-tail (Đuôi dưới của số clique) {lean="none: rests on thm:jsn-extended"}
 Với mọi $n$ đủ lớn,
 $$ \mathbb{P}\big( \omega(G(n, 1/2)) < k_0 - 3 \big) \le \exp\Big( -\frac{n^2}{6 (2 \log_2 n + 1)^8} \Big) . $$ {#eq:jsn-clique-tail}
 :::
@@ -53,7 +53,7 @@ Các cận cho $\log_{10} \mathbb{P}(\omega(G(200, 1/2)) < k)$ với $k = 5, \do
 
 Đồ thị bù của $G(n, 1/2)$ vẫn là $G(n, 1/2)$, và phép lấy bù biến các tập độc lập của một đồ thị thành các clique của đồ thị bù. Vậy số độc lập $\alpha(G(n, 1/2))$ có cùng phân phối với $\omega(G(n, 1/2))$.
 
-::: corollary cor:jsn-independence-number (Số độc lập của G(n, 1/2))
+::: corollary cor:jsn-independence-number (Số độc lập của G(n, 1/2)) {lean="none: rests on thm:jsn-clique-tail"}
 Với mọi $n$ đủ lớn,
 $$ \mathbb{P}\big( k_0 - 3 \le \alpha(G(n, 1/2)) \le k_0 + 1 \big) \ge 1 - n^{-1/2} - \exp\Big( -\frac{n^2}{6 (2 \log_2 n + 1)^8} \Big) . $$
 Nói riêng, whp $\alpha(G(n, 1/2)) < 2 \log_2 n + 2$.

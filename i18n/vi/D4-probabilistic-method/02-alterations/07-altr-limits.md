@@ -1,14 +1,14 @@
 ---
 title: Giới hạn của phép xóa
 source: content/D4-probabilistic-method/02-alterations/07-altr-limits.md
-source_hash: "58c7daa4"
+source_hash: "9ed35383"
 translator: agent
 reviewed_by: ""
 ---
 
 Số Ramsey $R(3, k)$ là số $n$ nhỏ nhất sao cho mỗi đồ thị trên $n$ đỉnh có một tam giác hoặc một tập độc lập gồm $k$ đỉnh. Một đồ thị ngẫu nhiên với $p$ nhỏ có ít tam giác, và phương pháp xóa bỏ chúng đi. Ta cũng có thể bỏ một đỉnh khỏi mỗi tập độc lập lớn, nhưng cái giá quá đắt trừ khi các tập như vậy hiếm. Vậy $p$ phải nhỏ vì các tam giác và lớn vì các tập độc lập.
 
-::: proposition prop:altr-r3k (Phép xóa cho $R(3, k)$)
+::: proposition prop:altr-r3k (Phép xóa cho $R(3, k)$) {lean="none: an asymptotic random construction; the proof is long"}
 Với mọi $k \ge 11$,
 $$ R(3, k) > \frac{1}{300} \left( \frac{k}{\ln k} \right)^{3/2} . $$
 :::

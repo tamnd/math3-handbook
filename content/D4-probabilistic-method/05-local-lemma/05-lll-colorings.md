@@ -8,7 +8,7 @@ In this section the random choice is one color for each vertex. The bad events a
 
 Recall from D3 that a list assignment $L$ gives each vertex $v$ of a graph a set $L(v)$ of colors. An $L$-coloring is a proper coloring with $c(v) \in L(v)$ for each $v$ (@def:lcol-list-assignment). If a color of $L(v)$ appears in the lists of few neighbors of $v$, then a random choice from the lists rarely clashes.
 
-::: theorem thm:lll-list-coloring (Lists with few clashes)
+::: theorem thm:lll-list-coloring (Lists with few clashes) {lean="none: rests on the local lemma, and list colorings are not in Mathlib"}
 Let $G$ be a finite graph, $d \ge 1$ an integer and $L$ a list assignment for $G$ with $|L(v)| \ge 2ed$ for each vertex $v$. Suppose that for each vertex $v$ and each color $c \in L(v)$, at most $d$ neighbors $u$ of $v$ have $c \in L(u)$. Then $G$ has an [[list-coloring|$L$-coloring]].
 :::
 
@@ -34,7 +34,7 @@ The graph $K_{3,3}$ with lists of 6 colors from $\{1, \dots, 18\}$, in which eac
 
 A [[directed-graph|directed graph]] in which each vertex has out-degree at least 1 has a directed cycle: follow arcs until a vertex repeats. N. Alon and N. Linial used the local lemma to find a cycle of even length when the out-degrees are large and the in-degrees are not much larger [@alonlinial1989].
 
-::: proposition prop:lll-even-cycle (Even cycles)
+::: proposition prop:lll-even-cycle (Even cycles) {lean="none: rests on the local lemma"}
 Let $D$ be a finite directed graph in which each vertex has [[out-degree|out-degree]] at least $\delta \ge 1$ and in-degree at most $\Delta$. If
 $$ e \, (\Delta \delta + 1) \, 2^{-\delta} \le 1 , $$ {#eq:lll-even-cycle}
 then $D$ has a directed cycle of even length.

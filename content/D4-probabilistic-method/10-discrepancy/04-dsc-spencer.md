@@ -4,7 +4,7 @@ title: Six standard deviations
 
 @thm:dsc-partial-coloring colors a tenth of the points and keeps every sum of order $\sqrt{n}$ when $m = n$. We apply it again to the points that remain, and again. The rounds shrink fast, so the bounds of the rounds have a finite sum of order $\sqrt{n}$.
 
-::: theorem thm:dsc-spencer (Spencer)
+::: theorem thm:dsc-spencer (Spencer) {lean="none: rests on thm:dsc-partial-coloring"}
 Let $m \ge n \ge 1$, and let $\mathcal{S}$ be a system of $m$ sets on $[n]$. Then
 $$ \operatorname{disc}(\mathcal{S}) < 120 \sqrt{n} + 78 \sqrt{n \ln(m/n)} . $$ {#eq:dsc-spencer-bound}
 In particular, $n$ sets on $n$ points have discrepancy less than $120 \sqrt{n}$.

@@ -1,7 +1,7 @@
 ---
 title: "Một cận dưới cho không gian mẫu"
 source: content/D4-probabilistic-method/11-derandomization/06-drnd-lower.md
-source_hash: "217baf35"
+source_hash: "34f94e85"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Không gian đa thức có $p^k$ điểm, khoảng $n^k$ với $n$ biến. Một
 
 ## Cận
 
-::: theorem thm:drnd-sample-lower (Kích thước của một không gian độc lập k-bộ)
+::: theorem thm:drnd-sample-lower (Kích thước của một không gian độc lập k-bộ) {lean="none: a linear algebra rank argument; the proof is long"}
 Cho $k, n \ge 1$, và cho $X_1, \dots, X_n$ là các biến ngẫu nhiên độc lập $k$-bộ trên một không gian xác suất hữu hạn. Giả sử không có $X_j$ nào là hằng trên tập $\Omega'$ các điểm có xác suất dương. Khi đó
 $$ \lvert \Omega' \rvert \ge \sum_{i=0}^{\lfloor k/2 \rfloor} \binom{n}{i} . $$ {#eq:drnd-sample-lower}
 :::

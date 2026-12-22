@@ -62,7 +62,7 @@ The test of the package takes a 5-uniform family of 15 random edges on 20 points
 
 ## A random hypergraph
 
-::: theorem thm:fmm-property-b-upper (Erdős)
+::: theorem thm:fmm-property-b-upper (Erdős) {lean="none: a random choice of edges and an optimization in `n`, with an asymptotic constant; the proof is long"}
 For every $k \ge 2$, $m(k) < k^2 2^k$. Moreover $m(k) \le (1 + o(1)) \frac{\sqrt e \ln 2}{2} k^2 2^k$ as $k \to \infty$.
 :::
 
@@ -110,7 +110,7 @@ For $k = 3$ there is a small and famous example. On the residues modulo 7, take 
 The plane with 7 points and 7 lines as a 3-uniform hypergraph without property B. (a) The lines $\{i, i + 1, i + 3\}$ modulo 7: the three sides, the three medians and the circle. (b) A coloring with one monochromatic line, the blue line $\{0, 1, 3\}$. Of all 128 colorings, none has fewer than one monochromatic line.
 :::
 
-::: proposition prop:fmm-m3 (The value of $m(3)$)
+::: proposition prop:fmm-m3 (The value of $m(3)$) {lean="none: `m(3) ≤ 7` is a finite check, but `m(3) ≥ 7` ranges over all vertex sets"}
 The seven lines of @fig:fmm-fano form a 3-uniform hypergraph without property B, and $m(3) = 7$.
 :::
 

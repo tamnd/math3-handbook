@@ -6,7 +6,7 @@ D3 proved Erdős's theorem (@thm:vcol-erdos-girth): for all $k$ and $g$ there is
 
 The first step needs the mean number of short cycles. D3 bounded it by $n^i p^i$ for each length $i$. Here is the exact value.
 
-::: proposition prop:altr-short-cycles (Short cycles in a random graph)
+::: proposition prop:altr-short-cycles (Short cycles in a random graph) {lean="none: counts of cycles in `G(n, p)`, which needs a theory of copies in random graphs"}
 Let $3 \le \ell \le n$. The mean number of cycles of length $\ell$ in $G(n, p)$ is
 $$ \frac{n^{\underline{\ell}} \, p^\ell}{2 \ell} , \qquad n^{\underline{\ell}} = n (n - 1) \cdots (n - \ell + 1) . $$ {#eq:altr-cycles-mean}
 So the mean number $X_g$ of cycles of length at most $g$ satisfies
@@ -35,7 +35,7 @@ edges. For $g = 4$ the graph has no $C_3$ and no $C_4$, and it has about $n^{4/3
 
 The same proof works for set systems. A $k$-uniform hypergraph is a family of $k$-sets, its edges, from a set of vertices. Its chromatic number is the least number of colors in a coloring of the vertices in which no edge is monochromatic. A cycle of length $\ell \ge 2$ is a sequence of distinct vertices $v_1, \dots, v_\ell$ and distinct edges $e_1, \dots, e_\ell$ with $v_i, v_{i+1} \in e_i$, where $v_{\ell + 1} = v_1$. A cycle of length 2 is a pair of edges that share two vertices.
 
-::: proposition prop:altr-hypergraph-girth (Erdős and Hajnal)
+::: proposition prop:altr-hypergraph-girth (Erdős and Hajnal) {lean="none: cycles in hypergraphs and a random construction; the proof is long"}
 For all integers $k \ge 2$, $g \ge 2$ and $r \ge 2$, there is a $k$-uniform hypergraph with no cycle of length at most $g$ and chromatic number more than $r$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Siêu đồ thị và k-SAT
 source: content/D4-probabilistic-method/05-local-lemma/03-lll-property-b.md
-source_hash: "201f5661"
+source_hash: "acb653a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Chương 1 đã chỉ ra rằng một siêu đồ thị $k$-đều có ít hơn 
 
 ## Tính chất B
 
-::: theorem thm:lll-property-b (Tính chất B từ ít giao)
+::: theorem thm:lll-property-b (Tính chất B từ ít giao) {lean="none: rests on cor:lll-symmetric"}
 Cho $k \ge 2$, và cho $H$ là một siêu đồ thị $k$-đều hữu hạn trong đó mỗi cạnh gặp không quá $d$ cạnh khác. Nếu
 $$ e (d + 1) \le 2^{k - 1} , $$ {#eq:lll-property-b}
 thì $H$ có tính chất B.
@@ -46,7 +46,7 @@ return Resample(n, 2, events, maxSteps, rng)
 
 Một công thức $k$-SAT có các biến Boole $x_1, \dots, x_n$ và một danh sách các mệnh đề. Mỗi mệnh đề là một phép “hoặc” của $k$ literal trên $k$ biến khác nhau, trong đó một literal là một biến $x_j$ hoặc phủ định $\neg x_j$ của nó. Một phép gán các giá trị 0 và 1 cho các biến thỏa mãn công thức khi mỗi mệnh đề có một literal đúng. Một mệnh đề bị vi phạm bởi đúng một trong $2^k$ phép gán cho các biến của nó.
 
-::: theorem thm:lll-ksat (Các công thức thỏa được)
+::: theorem thm:lll-ksat (Các công thức thỏa được) {lean="none: rests on cor:lll-symmetric"}
 Cho $k \ge 2$. Nếu mỗi mệnh đề của một công thức $k$-SAT có chung biến với không quá $d$ mệnh đề khác và
 $$ e (d + 1) \le 2^{k} , $$ {#eq:lll-ksat}
 thì công thức thỏa được.

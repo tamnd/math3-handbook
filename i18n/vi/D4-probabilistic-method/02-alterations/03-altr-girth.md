@@ -1,7 +1,7 @@
 ---
 title: Lại bàn về chu vi vòng lớn và sắc số lớn
 source: content/D4-probabilistic-method/02-alterations/03-altr-girth.md
-source_hash: "59c5095e"
+source_hash: "58aecb86"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ D3 đã chứng minh định lý Erdős (@thm:vcol-erdos-girth): với mọi $k$
 
 Bước đầu tiên cần số trung bình các chu trình ngắn. D3 đã chặn nó bởi $n^i p^i$ với mỗi độ dài $i$. Sau đây là giá trị chính xác.
 
-::: proposition prop:altr-short-cycles (Chu trình ngắn trong một đồ thị ngẫu nhiên)
+::: proposition prop:altr-short-cycles (Chu trình ngắn trong một đồ thị ngẫu nhiên) {lean="none: counts of cycles in `G(n, p)`, which needs a theory of copies in random graphs"}
 Cho $3 \le \ell \le n$. Số trung bình các chu trình độ dài $\ell$ trong $G(n, p)$ là
 $$ \frac{n^{\underline{\ell}} \, p^\ell}{2 \ell} , \qquad n^{\underline{\ell}} = n (n - 1) \cdots (n - \ell + 1) . $$ {#eq:altr-cycles-mean}
 Vậy số trung bình $X_g$ các chu trình độ dài nhiều nhất $g$ thỏa
@@ -39,7 +39,7 @@ cạnh. Với $g = 4$, đồ thị không có $C_3$ và không có $C_4$, và n�
 
 Cùng chứng minh đó dùng được cho các hệ tập. Một siêu đồ thị $k$-đều là một họ các tập $k$ phần tử, gọi là các cạnh của nó, lấy từ một tập đỉnh. Sắc số của nó là số màu nhỏ nhất trong một cách tô các đỉnh mà không cạnh nào đơn sắc. Một chu trình độ dài $\ell \ge 2$ là một dãy các đỉnh phân biệt $v_1, \dots, v_\ell$ và các cạnh phân biệt $e_1, \dots, e_\ell$ với $v_i, v_{i+1} \in e_i$, trong đó $v_{\ell + 1} = v_1$. Một chu trình độ dài 2 là một cặp cạnh có chung hai đỉnh.
 
-::: proposition prop:altr-hypergraph-girth (Erdős và Hajnal)
+::: proposition prop:altr-hypergraph-girth (Erdős và Hajnal) {lean="none: cycles in hypergraphs and a random construction; the proof is long"}
 Với mọi số nguyên $k \ge 2$, $g \ge 2$ và $r \ge 2$, có một siêu đồ thị $k$-đều không có chu trình nào độ dài nhiều nhất $g$ và có sắc số lớn hơn $r$.
 :::
 
