@@ -3659,7 +3659,7 @@ C6 Chapters 1 to 5 chose these words.
 | transfer function; region of convergence; minimum phase | hàm truyền; miền hội tụ; pha tối thiểu |
 | resonator; notch filter; all-pass filter | bộ cộng hưởng; bộ lọc chặn dải hẹp; bộ lọc toàn thông |
 
-### 5.21 Schemes (G13)
+### 5.27 Schemes (G13)
 
 These words were decided before Chapter 1. They hold for the whole volume.
 
@@ -3674,7 +3674,7 @@ These words were decided before Chapter 1. They hold for the whole volume.
 | open, closed immersion of schemes | phép nhúng mở, phép nhúng đóng; one sentence gives the English word. In G4 and G8 an immersion is phép dìm |
 | unit of a ring; unit of an adjunction; unit ideal | phần tử khả nghịch; đơn vị của phép liên hợp; iđêan đơn vị |
 
-### 5.22 Riemannian geometry (G8)
+### 5.28 Riemannian geometry (G8)
 
 These words were decided before Chapter 1. They hold for the whole volume.
 
