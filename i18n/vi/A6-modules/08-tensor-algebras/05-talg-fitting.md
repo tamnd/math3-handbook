@@ -17,7 +17,7 @@ Cho $M$ được sinh bởi $m_1, \dots, m_n$, với môđun các quan hệ $K$.
 $$ \operatorname{Fitt}_0(M) \subseteq \operatorname{Fitt}_1(M) \subseteq \operatorname{Fitt}_2(M) \subseteq \dots \subseteq R . $$
 :::
 
-Trong thực tế, ta dùng một ma trận trình bày $A$ (@def:modh-presentation), các cột của nó sinh ra $K$.
+Trong thực tế, ta dùng một ma trận trình bày, ký hiệu là $A$ (@def:modh-presentation), các cột của nó sinh ra $K$.
 
 ::: lemma lem:talg-fitting-matrix (Định thức con của một ma trận trình bày)
 Giả sử các cột của một ma trận $A$ cỡ $n \times k$ sinh ra các quan hệ $K$ của $m_1, \dots, m_n$. Khi đó $\operatorname{Fitt}_j(M) = I_{n-j}(A)$ với $0 \leq j < n$. Với các ma trận $B$ và $C$, $I_r(BC) \subseteq I_r(B)$, và $I_r(PB) = I_r(B)$ với mỗi ma trận khả nghịch $P$.

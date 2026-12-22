@@ -29,7 +29,7 @@ $$ R^k \xrightarrow{\ A\ } R^n \to M \to 0 . $$
 
 Trên $\mathbb{Z}$ mọi môđun hữu hạn sinh đều có một ma trận trình bày: hạt nhân $K$ là một nhóm con của $\mathbb{Z}^n$, và nó hữu hạn sinh theo A3 (@cor:fab-subgroup-fg). Trên một vành tổng quát, $K$ không nhất thiết hữu hạn sinh (@exr:modh-not-finitely-generated). Chương 11 chỉ ra rằng nó hữu hạn sinh mỗi khi $R$ là một vành Noether.
 
-## Thay đổi trình bày
+## Thay đổi trình bày của một môđun
 
 Các ma trận khác nhau có thể trình bày cùng một môđun. Các phép biến đổi hàng và cột của A1 thay đổi ma trận nhưng giữ nguyên môđun.
 

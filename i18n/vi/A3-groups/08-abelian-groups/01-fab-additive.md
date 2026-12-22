@@ -44,7 +44,7 @@ Nếu $G$ được sinh bởi $g_1, \dots, g_n$, ánh xạ $\varphi$ ở trên c
 
 Vậy việc nghiên cứu các nhóm abel hữu hạn sinh là việc nghiên cứu các nhóm con $K$ của $\mathbb{Z}^n$. Chẳng hạn, $\mathbb{Z}/2 \times \mathbb{Z}/3$ với các phần tử sinh $(1, 0)$ và $(0, 1)$ có các quan hệ $(2, 0)$ và $(0, 3)$ cùng mọi tổ hợp của chúng, nên $K = 2\mathbb{Z} \times 3\mathbb{Z}$.
 
-Ta vẽ $\mathbb{Z}^n$ như tập các điểm có tọa độ nguyên trong $\mathbb{R}^n$. Một nhóm con của $\mathbb{Z}^2$ được căng bởi hai vectơ không song song là một dàn điểm nằm trong dàn $\mathbb{Z}^2$; ta gọi nó là một *dàn con*. Trong @fig:fab-opening của phần mở đầu, dàn con $L$ được căng bởi $(3, 1)$ và $(1, 2)$. Ánh xạ $(x, y) \mapsto x + 2y \bmod 5$ là một đồng cấu từ $\mathbb{Z}^2$ lên $\mathbb{Z}/5$ biến cả hai vectơ thành $0$, và hạt nhân của nó là $L$, như @sec:fab-structure chứng tỏ. Vậy $\mathbb{Z}^2 / L \cong \mathbb{Z}/5$. Các nhãn trong hình là các lớp kề của $L$.
+Ta vẽ $\mathbb{Z}^n$ như tập các điểm có tọa độ nguyên trong $\mathbb{R}^n$. Một nhóm con của $\mathbb{Z}^2$ được căng bởi hai vectơ không song song là một lưới điểm nằm trong lưới $\mathbb{Z}^2$; ta gọi nó là một *dàn con*. Trong @fig:fab-opening của phần mở đầu, dàn con $L$ được căng bởi $(3, 1)$ và $(1, 2)$. Ánh xạ $(x, y) \mapsto x + 2y \bmod 5$ là một đồng cấu từ $\mathbb{Z}^2$ lên $\mathbb{Z}/5$ biến cả hai vectơ thành $0$, và hạt nhân của nó là $L$, như @sec:fab-structure chứng tỏ. Vậy $\mathbb{Z}^2 / L \cong \mathbb{Z}/5$. Các nhãn trong hình là các lớp kề của $L$.
 
 ## Xoắn
 
