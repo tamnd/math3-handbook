@@ -1,7 +1,7 @@
 ---
 title: "Thể tích"
 source: content/G8-riemannian-geometry/01-riemannian-metrics/08-rmet-volume.md
-source_hash: "7d6b25cd"
+source_hash: "3449f193"
 translator: agent
 reviewed_by: ""
 ---
