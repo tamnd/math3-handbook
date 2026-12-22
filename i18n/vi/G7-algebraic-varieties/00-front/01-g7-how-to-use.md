@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G7-algebraic-varieties/00-front/01-g7-how-to-use.md
-source_hash: "1e59e281"
+source_hash: "478a6c68"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ $k$ là trường cơ sở. Nó đóng đại số, với đặc số bất kỳ
 
 $V(J)$ là tập không điểm của một iđêan $J$, và $I(X)$ là iđêan của một tập điểm $X$. Như trong A4, một đa tạp là một tập không điểm, và nó có thể có nhiều thành phần. Vì vậy từ “bất khả quy” được viết ra mỗi khi cần đến. $k[X]$ là vành các hàm đa thức trên một đa tạp afin $X$, và $k(X)$ là trường các hàm hữu tỉ trên một đa tạp bất khả quy. $\mathcal{O}_X(U)$ là vành các hàm chính quy trên một tập mở $U$, $\mathcal{O}_{X, p}$ là vành địa phương tại điểm $p$, và $\mathfrak{m}_p$ là iđêan tối đại của nó. $\varphi^*$ là phép kéo lùi các hàm theo một cấu xạ $\varphi$. $T_pX$ là không gian tiếp xúc tại $p$, với cùng ký hiệu như trong G4.
 
-Với các đường cong phẳng, $F$ và $G$ là các dạng, còn $f$ và $g$ là các đa thức mà chúng cho trên một mảnh afin của mặt phẳng. $m_p(F)$ là bội của một đường cong tại $p$, và $i_p(F, G)$ là số giao của hai đường cong tại $p$. Trong các Chương 8 và 9, $g$ là giống của một đường cong. $D$ là một ước trên một đường cong, $\deg D$ là bậc của nó, $L(D)$ là không gian hàm của nó và $\ell(D)$ là số chiều của không gian này. $W$ là một ước chính tắc, mà G6 viết là $K$. $E$ là một đường cong ngoại lệ của một phép nổ. $\mathrm{Gr}(r, n)$ là đa tạp Grassmann của các không gian con $r$ chiều của $k^n$, nên các đường thẳng của $\mathbb{P}^3$ tạo thành $\mathrm{Gr}(2, 4)$. Trong Chương 11, $a_i$, $b_i$ và $c_{ij}$ là 27 đường thẳng. Một tham chiếu như “A7, Mục 1.5” chỉ đến một mục của A7.
+Với các đường cong phẳng, $F$ và $G$ là các dạng, còn $f$ và $g$ là các đa thức mà chúng cho trên một mảnh afin của mặt phẳng. $m_p(F)$ là bội của một đường cong tại $p$, và $i_p(F, G)$ là số giao của hai đường cong tại $p$. Trong các Chương 8 và 9, $g$ là giống của một đường cong. $D$ là một ước trên một đường cong, $\deg D$ là bậc của nó, $L(D)$ là không gian hàm của nó và $l(D)$ là số chiều của không gian này. Trong hai chương này $K$ là một ước chính tắc, như trong G6. Trong một vài chương trước đó $K$ là một trường. $E$ là một đường cong ngoại lệ của một phép nổ. $\mathrm{Gr}(r, n)$ là đa tạp Grassmann của các không gian con $r$ chiều của $k^n$, nên các đường thẳng của $\mathbb{P}^3$ tạo thành $\mathrm{Gr}(2, 4)$. Trong Chương 11, $a_i$, $b_i$ và $c_{ij}$ là 27 đường thẳng. Một tham chiếu như “A7, Mục 1.5” chỉ đến một mục của A7.
 
 ## Bốn phần
 
