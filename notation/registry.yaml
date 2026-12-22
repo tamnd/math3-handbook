@@ -905,6 +905,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: N13/02-interpolation
+        meaning: the closed strip where Re z is between 0 and 1
       - scope: D5/03-hamming-golay
         meaning: the 6 x 6 matrix of signs in the generator matrix [I | S] of the extended ternary Golay code
       - scope: C3/13-preconditioning
@@ -8048,6 +8050,8 @@ symbols:
     local:
       - scope: N8/10-pontryagin-duality
         meaning: the function x -> the conjugate of f(-x) on an abelian group
+      - scope: N13/02-interpolation
+        meaning: the decreasing rearrangement of f
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
@@ -11597,3 +11601,8 @@ symbols:
     meaning: the Picard group of a variety, the classes of its line bundles
     concept: picard-group-variety
     volume: G7
+  # N13 Harmonic Analysis, Chapter 2
+  - latex: 'L^{p,q}(\mu)'
+    meaning: the Lorentz space
+    concept: lorentz-space
+    volume: N13
