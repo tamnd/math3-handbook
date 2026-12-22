@@ -12,7 +12,7 @@ Lấy khối bằng 1 trên khoảng $[0, 1]$ và bằng 0 ở chỗ khác. Các
 
 Vậy hai chặn bị mất, một cho giá trị lớn nhất và một cho tích phân. Giữa chúng còn lại bao nhiêu? Với mỗi độ cao $\alpha > 0$, tập mà trên đó hàm mới có giá trị tuyệt đối lớn hơn $\alpha$ có độ dài $2/\sinh(\pi\alpha)$. Độ dài này là 0.17 với $\alpha = 1$ và nhỏ hơn 0.008 với $\alpha = 2$. Vậy các giá trị lớn là hiếm, và tích phân của $|\,\cdot\,|^p$ hữu hạn với mỗi $p$ thỏa mãn $1 < p < \infty$.
 
-Cột mốc của cuốn sách này là định lý của Calderón và Zygmund. Nó nói rằng điều này đúng với mọi tín hiệu, với một hằng số cho mỗi $p$, và trong mọi số chiều. Nó đúng cho một lớp rộng các toán tử, các tích phân kỳ dị. Các hạch của chúng lớn ở gần một điểm đến mức các tích phân chỉ hội tụ nhờ sự triệt tiêu.
+Cột mốc của cuốn sách này là định lý của Calderón và Zygmund. Nó nói rằng điều này đúng với mọi tín hiệu, với một hằng số cho mỗi $p$, và trong mọi số chiều. Nó đúng cho một lớp rộng các toán tử, các tích phân kỳ dị. Các nhân của chúng lớn ở gần một điểm đến mức các tích phân chỉ hội tụ nhờ sự triệt tiêu.
 
 Bây giờ lấy một bức ảnh trong mặt phẳng. Giữ lại các sóng có tần số nằm trong một hình vuông quanh 0, và xóa các sóng khác. Với mỗi $p$ giữa 1 và $\infty$, chuẩn $L^p$ tăng nhiều nhất một thừa số hằng số. Tiếp theo, đặt một hình tròn vào chỗ của hình vuông. Khi đó chỉ với $p = 2$ mới có một hằng số như vậy. Chứng minh dùng một tập có diện tích 0 chứa một đoạn thẳng độ dài 1 theo mọi phương. Con đường từ sự kiện thứ nhất đến sự kiện thứ hai là con đường đi qua cuốn sách này, và @fig:n13-chapter-graph cho thấy nó.
 
