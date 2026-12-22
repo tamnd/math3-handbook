@@ -2488,6 +2488,22 @@ G6 Chapter 5 (divisors and line bundles) chose these words. A line bundle is ph�
 | skyscraper sheaf; subsheaf; sheaf cohomology | bó chọc trời; bó con; đối đồng điều bó |
 | stereographic projection; partial fractions | phép chiếu nổi; phân thức đơn giản |
 
+G6 Chapter 6 (the Riemann-Roch theorem) chose these words. The registry gives bất đẳng thức Riemann, ước đuôi Laurent (Miranda's Laurent tail divisor), đối đồng điều thứ nhất của ước, đối ngẫu Serre, định lý Riemann-Roch, định lý Clifford về các ước đặc biệt, khoảng trống Weierstrass (dãy khoảng trống for the gap sequence) and điểm Weierstrass. A residue pairing is phép ghép cặp thặng dư, and the words of G6 Chapter 5 (phép dìm, phép nhúng, không có điểm cơ sở) carry over.
+
+| English | Vietnamese |
+|---|---|
+| germ; Laurent tail; obstruction; excess | mầm; đuôi Laurent; vật cản; phần dôi |
+| cutoff function; test family; Mittag-Leffler problem | hàm cắt; họ thử; bài toán Mittag-Leffler |
+| residue pairing; regular part; weight | phép ghép cặp thặng dư; phần chính quy; trọng số |
+| semigroup of pole orders; gap sequence | nửa nhóm các cấp cực điểm; dãy khoảng trống |
+| flex; order of contact; Wronskian | điểm uốn; cấp tiếp xúc; định thức Wronski |
+| Vandermonde determinant; row operations; leading coefficient | định thức Vandermonde; phép biến đổi hàng; hệ số cao nhất |
+| special divisor; fundamental square; unbounded branch | ước đặc biệt; hình vuông cơ bản; nhánh không bị chặn |
+| nonsingular cubic; function field; characteristic | đường bậc ba không kỳ dị; trường hàm; đặc số |
+| exact sequence; codimension; reciprocity | dãy khớp; đối chiều; luật thuận nghịch |
+| alternating sum; nondegenerate; removable singularity | tổng đan dấu; không suy biến; điểm kỳ dị bỏ được |
+| Fermat quartic; coordinate points | đường bậc bốn Fermat; các điểm tọa độ |
+
 ### 5.13 Lie algebras (A9)
 
 A9 Chapter 1 (Lie algebras and examples) chose these words. The registry gives đại số Lie trên một trường, hằng số cấu trúc, đại số Lie abel, đại số Lie tuyến tính tổng quát, đại số Lie tuyến tính đặc biệt, đại số Lie trực giao, đại số Lie symplectic, đại số Lie Heisenberg, đại số Lie con, iđêan Lie, đại số Lie thương, tâm của đại số Lie, đại số dẫn xuất, đại số Lie đơn, đồng cấu đại số Lie, phép suy dẫn của đại số Lie, phép suy dẫn trong, biểu diễn phụ hợp, biểu diễn của đại số Lie, môđun Lie and môđun Lie bất khả quy.
