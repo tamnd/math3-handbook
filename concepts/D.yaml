@@ -4665,3 +4665,57 @@
     vi: [độ lệch tuyến tính]
   home: D4/10-discrepancy/06-dsc-hereditary
   prerequisites: [discrepancy]
+- id: max-cut
+  term:
+    en: maximum cut problem
+    vi: bài toán lát cắt cực đại
+  forms:
+    en: [maximum cut, maximum cuts, max-cut]
+    vi: [lát cắt cực đại, các lát cắt cực đại]
+  home: D4/11-derandomization/01-drnd-opening
+  prerequisites: [graph-cut]
+- id: method-of-conditional-expectations
+  term:
+    en: method of conditional expectations
+    vi: phương pháp kỳ vọng có điều kiện
+  forms:
+    en: [conditional expectations method]
+    vi: [phương pháp các kỳ vọng có điều kiện]
+  home: D4/11-derandomization/02-drnd-conditional
+  prerequisites: [conditional-expectation, first-moment-method]
+- id: maker-breaker-game
+  term:
+    en: Maker-Breaker game
+    vi: trò chơi Maker-Breaker
+  forms:
+    en: [Maker-Breaker games]
+    vi: [các trò chơi Maker-Breaker]
+  home: D4/11-derandomization/03-drnd-games
+  prerequisites: [hypergraph]
+- id: pessimistic-estimator
+  term:
+    en: pessimistic estimator
+    vi: hàm ước lượng bi quan
+  forms:
+    en: [pessimistic estimators]
+    vi: [các hàm ước lượng bi quan]
+  home: D4/11-derandomization/04-drnd-pessimistic
+  prerequisites: [method-of-conditional-expectations]
+- id: k-wise-independent
+  term:
+    en: k-wise independent
+    vi: độc lập k-bộ
+  forms:
+    en: [k-wise independence, k-wise independent variables]
+    vi: [tính độc lập k-bộ]
+  home: D4/11-derandomization/05-drnd-kwise
+  prerequisites: [mutually-independent, pairwise-independent]
+- id: small-sample-space
+  term:
+    en: small sample space
+    vi: không gian mẫu nhỏ
+  forms:
+    en: [small sample spaces]
+    vi: [các không gian mẫu nhỏ]
+  home: D4/11-derandomization/05-drnd-kwise
+  prerequisites: [k-wise-independent, sample-space]

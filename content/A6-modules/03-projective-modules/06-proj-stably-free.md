@@ -46,7 +46,7 @@ Over the polynomial ring $\mathbb{R}[x, y, z]$ itself no such example exists. Se
 Let $k$ be a field. Every finitely generated projective module over $k[x_1, \dots, x_n]$ is free.
 :::
 
-We state it without proof. For $n = 1$ it is @thm:proj-pid-free. For larger $n$ it says that the phenomenon of the sphere needs the relation $x^2 + y^2 + z^2 = 1$: in the polynomial ring, a unimodular row is the first row of an invertible matrix, and its kernel is free (@exr:proj-unimodular-completion).
+We state it without proof. For $n = 1$ it is @thm:proj-pid-free. For larger $n$ it says that the phenomenon of the sphere needs the relation $x^2 + y^2 + z^2 = 1$. In the polynomial ring, a unimodular row is the first row of an invertible matrix, and its kernel is free (@exr:proj-unimodular-completion).
 
 ::: check chk:proj-stably-free
 1. Over $R = \mathbb{Z}$, is the row $(2, 3)$ unimodular? Find a basis of its kernel.

@@ -733,7 +733,7 @@ P3 Chapter 3 chose these words. They are not registry concepts.
 | head, tail (of a coin) | mặt ngửa, mặt sấp |
 | longest run (of heads) | chuỗi (mặt ngửa) liên tiếp dài nhất |
 | derandomization | khử ngẫu nhiên |
-| cut (of a graph), max cut | lát cắt, lát cắt lớn |
+| cut (of a graph), large cut | lát cắt, lát cắt lớn; the maximum cut problem is bài toán lát cắt cực đại (registry `max-cut`) |
 | tail variable | biến đuôi |
 | exchangeable event, symmetric set | biến cố khả hoán (a form of the registry term σ-đại số khả hoán), tập đối xứng; an exchangeable sequence is a dãy hoán đổi được (registry `exchangeable`) |
 | recurrence (of a random walk) | tính hồi quy |
@@ -2177,6 +2177,22 @@ D4 Chapter 10 (discrepancy) chose these words. The registry gives độ lệch, 
 | arithmetic progression; step | cấp số cộng; công sai |
 | seed; incidence | hạt giống; quan hệ liên thuộc |
 
+D4 Chapter 11 (derandomization) chose these words. The registry gives phương pháp kỳ vọng có điều kiện, bài toán lát cắt cực đại (lát cắt cực đại in prose; a largest cut is lát cắt lớn nhất and a large cut lát cắt lớn, as in D1 and P3), trò chơi Maker-Breaker, hàm ước lượng bi quan, độc lập k-bộ and không gian mẫu nhỏ.
+
+| English | Vietnamese |
+|---|---|
+| side (of a cut); placed neighbor; tie | phía; láng giềng đã đặt; hòa |
+| clause; literal; assignment; satisfy | mệnh đề; literal; phép gán; thỏa |
+| tree of partial assignments; prefix; possible (prefix) | cây các phép gán bộ phận; tiền tố; khả dĩ |
+| Maker, Breaker (players); move; claim; round | Maker, Breaker; nước đi; chiếm; vòng |
+| winning set; alive, dead (set); free point; position | tập thắng; sống, chết; điểm tự do; vị trí |
+| potential (of a position) | hàm thế |
+| estimator; exponential moment; union bound | hàm ước lượng; mômen mũ; cận hợp |
+| set balancing; randomized rounding; fractional solution | cân bằng hệ tập; làm tròn ngẫu nhiên; nghiệm phân số |
+| parity; Horner's rule; Bertrand's postulate | tính chẵn lẻ; quy tắc Horner; định đề Bertrand |
+| maximal independent set | tập độc lập tối đại |
+| biased game; k in a row | trò chơi lệch; trò chơi k ô liên tiếp |
+
 ### 5.11 Type theory (F7)
 
 F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
@@ -2276,3 +2292,36 @@ A9 Chapter 3 (solvable and nilpotent algebras) chose these words. The registry g
 | Cartan subalgebra; Cartan's criteria | đại số con Cartan; tiêu chuẩn Cartan |
 | Levi splitting; complete reducibility | sự tách Levi; tính hoàn toàn khả quy |
 | solvable by quadrature | giải được bằng cầu phương |
+
+### 5.14 Classical mechanics (C8)
+
+The front matter of C8 chose these words. "Lagrangian" (the function $L$ on $TQ$, C8 Chapter 2) stays as it is, because "hàm Lagrange" is the Lagrange function of N2. "Tác động" is the action of a group, and "tác dụng" is the action integral.
+
+| English | Vietnamese |
+|---|---|
+| Lagrangian; Hamiltonian function | Lagrangian; hàm Hamilton |
+| Hamiltonian vector field / flow / system | trường vectơ / dòng / hệ Hamilton |
+| action; action variables | tác dụng; biến tác dụng |
+| angle variables; action-angle variables | biến góc; biến tác dụng-góc |
+| momentum; angular momentum | động lượng; mômen động lượng |
+| momentum map (C8); moment map (G16) | ánh xạ động lượng; ánh xạ mômen |
+| Poisson bracket; Legendre map | móc Poisson; ánh xạ Legendre |
+| conserved quantity; equations of motion | đại lượng bảo toàn; phương trình chuyển động |
+| phase space; configuration space | không gian pha; không gian cấu hình |
+| constraint; cyclic coordinate | ràng buộc; tọa độ cyclic |
+| stationary curve; stationary rotation | đường cong dừng; phép quay dừng |
+| normal mode; normal frequency | dao động chuẩn; tần số chuẩn |
+| harmonic oscillator; parametric resonance | dao động tử điều hòa; cộng hưởng tham số |
+| double pendulum; spherical pendulum | con lắc kép; con lắc cầu |
+| rigid body; heavy symmetric top; polhode | vật rắn; con quay đối xứng nặng; đường polhode |
+| inertia tensor; angular velocity | tenxơ quán tính; vận tốc góc |
+| canonical map / transformation | ánh xạ / phép biến đổi chính tắc |
+| generating function; separation of variables | hàm sinh; tách biến |
+| symplectic integrator | phương pháp tích phân symplectic |
+| reduction by a symmetry | phép rút gọn bằng một phép đối xứng |
+| torus; quasi-periodic; integrable system | xuyến; tựa tuần hoàn; hệ khả tích |
+| averaging; adiabatic invariant | trung bình hóa; bất biến đoạn nhiệt |
+| small divisors; kicked rotor | mẫu số nhỏ; rôto bị kích |
+| Poincaré's recurrence theorem | định lý hồi quy Poincaré |
+| non-squeezing theorem | định lý không nén được |
+| running system | hệ xuyên suốt |

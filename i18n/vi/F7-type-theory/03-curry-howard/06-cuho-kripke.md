@@ -1,7 +1,7 @@
 ---
 title: Mô hình Kripke
 source: content/F7-type-theory/03-curry-howard/06-cuho-kripke.md
-source_hash: "0632aa08"
+source_hash: "9c9941ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Bằng quy nạp theo $A$. Với một biến đây là điều kiện đặt l�
 Lấy hai thế giới $w_0 \leq w_1$, với $V(w_0) = \emptyset$ và $V(w_1) = \{p\}$. Tại $w_0$ sự kiện $p$ chưa được xác lập, nhưng sẽ được. Khi đó $w_0 \nVdash p$, và $w_0 \nVdash \neg p$ vì $w_1 \Vdash p$. Vậy $w_0 \nVdash p \vee \neg p$. Trong cùng mô hình đó, không thế giới nào cưỡng bức $\neg p$, nên $w_0 \Vdash \neg\neg p$; vì $w_0 \nVdash p$, nên $w_0 \nVdash \neg\neg p \to p$. Với luật Peirce, $w_0 \nVdash p \to q$ vì $w_1 \Vdash p$ và $w_1 \nVdash q$, và $w_1 \Vdash p$; nên cả hai thế giới đều cưỡng bức $(p \to q) \to p$, và $w_0$ không cưỡng bức $p$. @fig:cuho-kripke vẽ mô hình này cùng với hai mô hình khác.
 
 ::: figure fig:cuho-kripke {fig=f7-cuho-kripke width=1.0}
-Ba mô hình Kripke, vẽ với thứ tự đi lên. Mỗi thế giới cho thấy các biến của nó, và các công thức dưới mỗi mô hình không được cưỡng bức tại gốc của nó. Trái: $w_0 \leq w_1$ với $p$ tại $w_1$, mô hình này bác bỏ $p \vee \neg p$, $\neg\neg p \to p$ và luật Peirce. Giữa: một gốc $w_0$ với hai thế giới ở trên nó, $p$ tại một thế giới và không có gì tại thế giới kia, mô hình này bác bỏ $\neg p \vee \neg\neg p$: gốc không cưỡng bức $\neg p$, vì thế giới bên trái, và cũng không cưỡng bức $\neg\neg p$, vì thế giới bên phải. Phải: một gốc với $p$ và $q$ tại một thế giới ở trên nó và $p$ và $r$ tại thế giới kia, mô hình này bác bỏ $(p \to q \vee r) \to (p \to q) \vee (p \to r)$.
+Ba mô hình Kripke, vẽ với thứ tự đi lên. Mỗi thế giới cho thấy các biến của nó, và các công thức dưới mỗi mô hình không được cưỡng bức tại gốc của nó. Trái: $w_0 \leq w_1$ với $p$ tại $w_1$, mô hình này bác bỏ $p \vee \neg p$, $\neg\neg p \to p$ và luật Peirce. Giữa: một gốc $w_0$ với hai thế giới ở trên nó, $p$ tại một thế giới và không có gì tại thế giới kia, mô hình này bác bỏ $\neg p \vee \neg\neg p$. Gốc không cưỡng bức $\neg p$, vì thế giới bên trái, và cũng không cưỡng bức $\neg\neg p$, vì thế giới bên phải. Phải: một gốc với $p$ và $q$ tại một thế giới ở trên nó và $p$ và $r$ tại thế giới kia, mô hình này bác bỏ $(p \to q \vee r) \to (p \to q) \vee (p \to r)$.
 :::
 
 ## Tính đúng đắn
@@ -62,7 +62,7 @@ Quy tắc RAA không đúng đắn đối với các mô hình Kripke: mô hình
 Chương trình thử mọi mô hình nhỏ. Nó lấy các thứ tự là các cây có gốc $w_0$, điều này là đủ theo @exr:cuho-unravel, và nó lấy $V$ được cho bởi một tập thế giới đóng lên trên cho mỗi biến.
 
 ::: algorithm alg:cuho-kripke (Tìm một phản mô hình)
-Đầu vào: một công thức $A$ và một số $m$. Đầu ra: một mô hình Kripke có thứ tự là một cây với nhiều nhất $m$ thế giới và gốc của nó không cưỡng bức $A$, với ít thế giới nhất có thể, hoặc câu trả lời rằng không có mô hình nào cỡ đó.
+Đầu vào: một công thức $A$ và một số $m$. Đầu ra: một mô hình Kripke có thứ tự là một cây với nhiều nhất $m$ thế giới và gốc của nó không cưỡng bức $A$, với ít thế giới nhất có thể, hoặc câu trả lời rằng không có mô hình nào như thế.
 
 1. Với $n = 1, 2, \dots, m$:
 2. Với mỗi cây trên các thế giới $w_0, \dots, w_{n-1}$, cho bởi một cha $w_j$ với $j < i$ cho mỗi $w_i$ với $i \geq 1$:
@@ -223,7 +223,7 @@ w0 {}; w1 > w0 {}; w2 > w0 {}; w3 > w1 {}; w4 > w1, w2 {p}
 @fig:cuho-canonical vẽ mô hình. Thế giới $w_2$ biết $\neg\neg p$ nhưng không biết $p$, và $w_4$ ở trên nó biết $p$; nên $w_2$ không cưỡng bức $\neg\neg p \to p$, và $w_0$ ở dưới nó cũng không. Đây lại là phản mô hình hai thế giới, nằm bên trong một mô hình lớn hơn.
 
 ::: figure fig:cuho-canonical {fig=f7-cuho-canonical width=0.8}
-Mô hình chính tắc của $\neg\neg p \to p$. Mỗi thế giới là một lý thuyết nguyên tố của năm công thức con, vẽ thành một hộp chứa các công thức của nó, và một đoạn thẳng nối hai thế giới khi thế giới dưới là một tập con của thế giới trên mà không có thế giới nào ở giữa. Các thế giới không cưỡng bức $\neg\neg p \to p$, $w_0$ và $w_2$, được đánh dấu. Chỉ $w_4$ chứa $p$.
+Mô hình chính tắc của $\neg\neg p \to p$. Mỗi thế giới là một lý thuyết nguyên tố của năm công thức con, vẽ thành một hộp chứa các công thức của nó. Một đoạn thẳng nối hai thế giới khi thế giới dưới là một tập con của thế giới trên mà không có thế giới nào ở giữa. Các thế giới không cưỡng bức $\neg\neg p \to p$, $w_0$ và $w_2$, được đánh dấu. Chỉ $w_4$ chứa $p$.
 :::
 
 Định lý cho một phương pháp quyết định thứ hai, dùng được cho mọi công thức: theo chứng minh của định lý, $A$ suy dẫn được khi và chỉ khi mọi thế giới của mô hình chính tắc của $A$ đều cưỡng bức $A$.

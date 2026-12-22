@@ -6042,3 +6042,233 @@
   home: A9/03-nilpotent-solvable/08-nsol-semisimple
   prerequisites: [lie-radical]
   mathlib: LieAlgebra.HasTrivialRadical
+- id: noetherian-induction
+  term:
+    en: Noetherian induction
+    vi: quy nạp Noether
+  forms:
+    en: [induction on ideals of a Noetherian ring]
+    vi: [quy nạp trên các iđêan của vành Noether]
+  home: A7/03-noetherian-artinian/02-nart-noetherian
+  prerequisites: [noetherian-ring]
+  mathlib: IsNoetherian.induction
+- id: artinian-structure-theorem
+  term:
+    en: structure theorem for Artinian rings
+    vi: định lý cấu trúc cho vành Artin
+  forms:
+    en: [structure theorem of Artinian rings]
+    vi: [định lý cấu trúc của vành Artin]
+  home: A7/03-noetherian-artinian/06-nart-structure
+  prerequisites: [artinian-ring, ring-chinese-remainder, ring-localization]
+  mathlib: MaximalSpectrum.toPiLocalizationEquiv
+- id: artinian-local-ring
+  term:
+    en: Artinian local ring
+    vi: vành địa phương Artin
+  forms:
+    en: [Artinian local rings]
+    vi: [các vành địa phương Artin]
+  home: A7/03-noetherian-artinian/07-nart-local
+  prerequisites: [artinian-ring, local-ring]
+
+# A9 Lie Algebras, Chapter 1: Lie algebras and examples.
+- id: lie-algebra-over-field
+  term:
+    en: Lie algebra over a field
+  forms:
+    en: [Lie algebras over a field]
+  home: A9/01-lie-algebras/02-lalg-definition
+  prerequisites: [vector-space, bilinear-map]
+  mathlib: LieAlgebra
+- id: structure-constants
+  term:
+    en: structure constants
+  forms:
+    en: [structure constant]
+  home: A9/01-lie-algebras/02-lalg-definition
+  prerequisites: [lie-algebra-over-field, basis]
+- id: abelian-lie-algebra
+  term:
+    en: abelian Lie algebra
+  forms:
+    en: [abelian Lie algebras]
+  home: A9/01-lie-algebras/02-lalg-definition
+  prerequisites: [lie-algebra-over-field]
+  mathlib: IsLieAbelian
+- id: general-linear-lie-algebra
+  term:
+    en: general linear Lie algebra
+  home: A9/01-lie-algebras/03-lalg-classical
+  prerequisites: [lie-algebra-over-field, linear-map]
+- id: special-linear-lie-algebra
+  term:
+    en: special linear Lie algebra
+  home: A9/01-lie-algebras/03-lalg-classical
+  prerequisites: [general-linear-lie-algebra, trace]
+  mathlib: LieAlgebra.SpecialLinear.sl
+- id: orthogonal-lie-algebra
+  term:
+    en: orthogonal Lie algebra
+  forms:
+    en: [orthogonal Lie algebras]
+  home: A9/01-lie-algebras/03-lalg-classical
+  prerequisites: [general-linear-lie-algebra, bilinear-form]
+  mathlib: LieAlgebra.Orthogonal.so
+- id: symplectic-lie-algebra
+  term:
+    en: symplectic Lie algebra
+  forms:
+    en: [symplectic Lie algebras]
+  home: A9/01-lie-algebras/03-lalg-classical
+  prerequisites: [general-linear-lie-algebra, alternating-form]
+  mathlib: LieAlgebra.Symplectic.sp
+- id: heisenberg-lie-algebra
+  term:
+    en: Heisenberg Lie algebra
+  forms:
+    en: [Heisenberg algebra]
+  home: A9/01-lie-algebras/03-lalg-classical
+  prerequisites: [general-linear-lie-algebra]
+- id: lie-subalgebra
+  term:
+    en: Lie subalgebra
+  forms:
+    en: [Lie subalgebras]
+  home: A9/01-lie-algebras/04-lalg-ideals
+  prerequisites: [lie-algebra-over-field]
+  mathlib: LieSubalgebra
+- id: lie-ideal
+  term:
+    en: Lie ideal
+  forms:
+    en: [Lie ideals, ideal of a Lie algebra]
+  home: A9/01-lie-algebras/04-lalg-ideals
+  prerequisites: [lie-subalgebra]
+  mathlib: LieIdeal
+- id: quotient-lie-algebra
+  term:
+    en: quotient Lie algebra
+  home: A9/01-lie-algebras/04-lalg-ideals
+  prerequisites: [lie-ideal, quotient-space]
+- id: center-of-lie-algebra
+  term:
+    en: center of a Lie algebra
+  home: A9/01-lie-algebras/04-lalg-ideals
+  prerequisites: [lie-ideal]
+  mathlib: LieAlgebra.center
+- id: derived-algebra
+  term:
+    en: derived algebra
+  home: A9/01-lie-algebras/04-lalg-ideals
+  prerequisites: [lie-ideal]
+- id: simple-lie-algebra
+  term:
+    en: simple Lie algebra
+  forms:
+    en: [simple Lie algebras]
+  home: A9/01-lie-algebras/04-lalg-ideals
+  prerequisites: [lie-ideal]
+  mathlib: LieAlgebra.IsSimple
+- id: lie-algebra-homomorphism
+  term:
+    en: homomorphism of Lie algebras
+  forms:
+    en: [Lie algebra homomorphism, isomorphism of Lie algebras]
+  home: A9/01-lie-algebras/05-lalg-homomorphisms
+  prerequisites: [lie-algebra-over-field, linear-map]
+  mathlib: LieHom
+- id: lie-derivation
+  term:
+    en: derivation of a Lie algebra
+  forms:
+    en: [derivations of a Lie algebra]
+  home: A9/01-lie-algebras/06-lalg-derivations
+  prerequisites: [lie-algebra-over-field]
+  mathlib: LieDerivation
+- id: inner-derivation
+  term:
+    en: inner derivation
+  forms:
+    en: [inner derivations]
+  home: A9/01-lie-algebras/06-lalg-derivations
+  prerequisites: [lie-derivation]
+  mathlib: LieDerivation.ad
+- id: adjoint-representation
+  term:
+    en: adjoint representation
+  home: A9/01-lie-algebras/07-lalg-representations
+  prerequisites: [lie-representation]
+  mathlib: LieAlgebra.ad
+- id: lie-representation
+  term:
+    en: representation of a Lie algebra
+  forms:
+    en: [representations of a Lie algebra, Lie algebra representation]
+  home: A9/01-lie-algebras/07-lalg-representations
+  prerequisites: [lie-algebra-homomorphism, general-linear-lie-algebra]
+- id: lie-module
+  term:
+    en: Lie module
+  forms:
+    en: [Lie modules, module of a Lie algebra]
+  home: A9/01-lie-algebras/07-lalg-representations
+  prerequisites: [lie-algebra-over-field]
+  mathlib: LieModule
+- id: irreducible-lie-module
+  term:
+    en: irreducible Lie module
+  forms:
+    en: [irreducible Lie modules]
+  home: A9/01-lie-algebras/07-lalg-representations
+  prerequisites: [lie-module]
+  mathlib: LieModule.IsIrreducible
+- id: trace-form
+  term:
+    en: trace form
+    vi: dạng vết
+  forms:
+    en: [trace forms, trace form of a representation]
+    vi: [các dạng vết, dạng vết của một biểu diễn]
+  home: A9/04-killing-form/02-kill-trace-forms
+  prerequisites: [bilinear-form]
+  mathlib: LieModule.traceForm
+- id: invariant-bilinear-form
+  term:
+    en: invariant bilinear form
+    vi: dạng song tuyến bất biến
+  forms:
+    en: [invariant bilinear forms, invariant form, invariant forms, associative bilinear form]
+    vi: [các dạng song tuyến bất biến, dạng bất biến]
+  home: A9/04-killing-form/02-kill-trace-forms
+  prerequisites: [bilinear-form]
+- id: killing-form
+  term:
+    en: Killing form
+    vi: dạng Killing
+  forms:
+    en: [Killing forms]
+    vi: [các dạng Killing]
+  home: A9/04-killing-form/02-kill-trace-forms
+  prerequisites: [trace-form, invariant-bilinear-form]
+  mathlib: killingForm
+- id: cartan-solvability-criterion
+  term:
+    en: Cartan's criterion for solvability
+    vi: tiêu chuẩn Cartan cho tính giải được
+  forms:
+    en: [Cartan's criterion for solvable Lie algebras]
+    vi: [tiêu chuẩn giải được của Cartan]
+  home: A9/04-killing-form/04-kill-solvability
+  prerequisites: [trace-form, solvable-lie-algebra, engel-theorem]
+  mathlib: LieAlgebra.isSolvable_of_killingForm_apply_lie_eq_zero
+- id: cartan-semisimplicity-criterion
+  term:
+    en: Cartan's criterion for semisimplicity
+    vi: tiêu chuẩn Cartan cho tính nửa đơn
+  forms:
+    en: [Cartan's criterion for semisimple Lie algebras]
+    vi: [tiêu chuẩn nửa đơn của Cartan]
+  home: A9/04-killing-form/05-kill-semisimplicity
+  prerequisites: [killing-form, semisimple-lie-algebra, nondegenerate-form]
+  mathlib: LieAlgebra.hasTrivialRadical_iff_isKilling

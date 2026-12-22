@@ -1,18 +1,18 @@
 ---
 title: Dạng chuẩn Smith bằng tay
 source: content/A6-modules/04-pid-modules-at-work/01-pidm-by-hand.md
-source_hash: "ad448220"
+source_hash: "cfff9aec"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Các công cụ
 
-Cho $R$ là một miền iđêan chính. Theo @thm:snf-smith, mọi ma trận $A$ cỡ $n \times k$ trên $R$ đều tương đương với một ma trận $D = PAQ$ có dạng chuẩn Smith, với $P$ và $Q$ khả nghịch, và @alg:snf-smith tìm ra $D$, $P$ và $Q$ khi $R$ là $\mathbb{Z}$ hoặc $F[x]$. Các phần tử trên đường chéo $d_1 \mid d_2 \mid \dots$ của $D$ cho ta môđun mà $A$ biểu diễn:
+Cho $R$ là một miền iđêan chính. Theo @thm:snf-smith, mọi ma trận $A$ cỡ $n \times k$ trên $R$ đều tương đương với một ma trận $D = PAQ$ có dạng chuẩn Smith, với $P$ và $Q$ khả nghịch. Bằng tay hay bằng chương trình, @alg:snf-smith tìm ra $D$, $P$ và $Q$ khi $R$ là $\mathbb{Z}$ hoặc $F[x]$. Các phần tử trên đường chéo $d_1 \mid d_2 \mid \dots$ của $D$ cho ta môđun mà $A$ biểu diễn:
 $$ R^n / AR^k \cong R/(d_1) \oplus \dots \oplus R/(d_r) \oplus R^{n - r} , $$ {#eq:pidm-presented}
 trong đó $r$ là hạng của $D$. Một hạng tử $R/(d_i)$ với $d_i$ khả nghịch thì bằng $0$.
 
-Mục này chạy thuật toán bằng tay trên năm ma trận. Ta dùng các phép biến đổi sơ cấp của A4, chúng cho một ma trận tương đương với ma trận ban đầu theo nghĩa của @def:snf-equivalent: đổi chỗ hai hàng hoặc hai cột, cộng một bội của một hàng (hoặc cột) vào một hàng (hoặc cột) khác, và nhân một hàng hoặc một cột với một phần tử khả nghịch. Ta viết $R_i$ cho hàng $i$ và $C_j$ cho cột $j$, nên $R_2 - 4R_1$ nghĩa là “trừ $4$ lần hàng $1$ khỏi hàng $2$”. Tích của các phép biến đổi hàng, áp dụng lên $I_n$ theo cùng thứ tự, là $P$, và tích của các phép biến đổi cột, áp dụng lên $I_k$, là $Q$.
+Mục này chạy thuật toán bằng tay trên năm ma trận. Ta dùng các phép biến đổi sơ cấp của A4, chúng cho một ma trận tương đương với ma trận ban đầu theo nghĩa của @def:snf-equivalent. Các phép đó đổi chỗ hai hàng hoặc hai cột, cộng một bội của một hàng (hoặc cột) vào một hàng (hoặc cột) khác, hoặc nhân một hàng hoặc một cột với một phần tử khả nghịch. Ta viết $R_i$ cho hàng $i$ và $C_j$ cho cột $j$, nên $R_2 - 4R_1$ nghĩa là “trừ $4$ lần hàng $1$ khỏi hàng $2$”. Tích của các phép biến đổi hàng, áp dụng lên $I_n$ theo cùng thứ tự, là $P$, và tích của các phép biến đổi cột, áp dụng lên $I_k$, là $Q$.
 
 Để kiểm tra một kết quả, hãy dùng @prop:snf-minors. Cho $\Delta_j(A)$ là một ước chung lớn nhất của các định thức con cỡ $j \times j$ của $A$. Khi đó $d_1 d_2 \cdots d_j \sim \Delta_j(A)$, nên $d_1 \sim \Delta_1$ và $d_j \sim \Delta_j / \Delta_{j-1}$ chừng nào $\Delta_{j-1} \neq 0$. @fig:pidm-opening cho thấy lần chạy đầu tiên, trên ma trận của @ex:pidm-diag-246.
 

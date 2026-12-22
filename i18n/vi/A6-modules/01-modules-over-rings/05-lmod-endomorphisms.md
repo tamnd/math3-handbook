@@ -1,7 +1,7 @@
 ---
 title: Vành tự đồng cấu
 source: content/A6-modules/01-modules-over-rings/05-lmod-endomorphisms.md
-source_hash: "17152f10"
+source_hash: "5397cebf"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ for _, a := range mats {
 vecs := NullSpace(f, eqs, n*n)
 ```
 
-Chi phí là một lần khử Gauss trên $sn^2$ hàng và $n^2$ cột. Các phép thử của gói kiểm tra các số chiều đã tìm trong @sec:lmod-concrete: $4$ với ma trận đơn vị cỡ $2$, $2$ với một ma trận lũy linh $N \neq 0$ cỡ $2$, $5$ với $\operatorname{diag}(1, 1, 2)$, và $1$ với cặp $E_{12}$, $E_{21}$.
+Chi phí là một lần khử Gauss trên $sn^2$ hàng và $n^2$ cột. Các phép thử của gói kiểm tra các số chiều đã tìm trong @sec:lmod-concrete. Đó là $4$ với ma trận đơn vị cỡ $2$, $2$ với một ma trận lũy linh $N \neq 0$ cỡ $2$, $5$ với $\operatorname{diag}(1, 1, 2)$, và $1$ với cặp $E_{12}$, $E_{21}$.
 
 ## Các tự đồng cấu của chính vành
 

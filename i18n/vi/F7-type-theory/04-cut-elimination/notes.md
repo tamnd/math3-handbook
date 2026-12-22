@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F7-type-theory/04-cut-elimination/notes.md
-source_hash: "bc5a14fe"
+source_hash: "d0f657e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Gentzen đưa ra các phép tính dãy suy diễn LJ và LK trong luận án c�
 
 Các phép tính không có quy tắc cấu trúc ra đời muộn hơn. Năm 1944, Ketonen nhận thấy rằng các quy tắc của logic cổ điển có thể được làm cho khả nghịch, và Kleene, trong cuốn sách năm 1952 của ông, đưa ra các phép tính G3 trong đó phép làm yếu và phép co được gắn sẵn vào các quy tắc [@kleene1952]. Troelstra và Schwichtenberg đặt tên G3ip và G3cp cho các dạng dùng ở đây và chứng minh tính chấp nhận được bảo toàn chiều cao cho chúng [@troelstra2000]. Craig chứng minh định lý nội suy của ông cho logic vị từ năm 1957 [@craig1957]. Maehara đưa ra chứng minh từ các phép suy dẫn không có phép cắt bằng cách chia vế trái, và Schütte chuyển nó sang logic trực giác.
 
-Việc tìm kiếm trong LJ có thể lặp vô hạn, và ba người đã tìm ra cách khắc phục ở @sec:cutel-g4ip. Vorob'ev mô tả một phép tính loại này vào những năm 1950, Dyckhoff đưa ra G4ip, trong bài báo của ông gọi là LJT, cùng với một chứng minh rằng mọi quá trình tìm kiếm trong nó đều dừng [@dyckhoff1992], và Hudelmaier dùng một phép tính cùng loại cho một thủ tục quyết định với bộ nhớ $O(n \log n)$ [@hudelmaier1993].
+Việc tìm kiếm trong LJ có thể lặp vô hạn, và ba người đã tìm ra cách khắc phục ở @sec:cutel-g4ip. Vorob'ev mô tả một phép tính loại này vào những năm 1950. Dyckhoff đưa ra G4ip, trong bài báo của ông gọi là LJT, cùng với một chứng minh rằng mọi quá trình tìm kiếm trong nó đều dừng [@dyckhoff1992]. Hudelmaier dùng một phép tính cùng loại cho một thủ tục quyết định với bộ nhớ $O(n \log n)$ [@hudelmaier1993].
 
 ## Đi tiếp từ đây
 

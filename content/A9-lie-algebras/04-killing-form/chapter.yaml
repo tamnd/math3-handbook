@@ -1,0 +1,5 @@
+title: The Killing form and Cartan's criteria
+budget: 26
+concepts: [trace-form, invariant-bilinear-form, killing-form, cartan-solvability-criterion, cartan-semisimplicity-criterion]
+figures: [a9-kill-opening, a9-kill-b2, a9-kill-perp, a9-kill-gram-sl3, a9-kill-gl2, a9-kill-constants, a9-kill-proof-chain, a9-kill-simple-ideals, a9-kill-derivations, a9-kill-signature]
+sources: [killing1888, cartan1894, hawkins2000, humphreys1972, erdmannwildon2006, jacobson1962, mathlib2026]

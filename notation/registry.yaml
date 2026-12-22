@@ -581,6 +581,9 @@ symbols:
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
     volume: A1
+    local:
+      - scope: A9
+        meaning: the orthogonal space of a subspace U of a Lie algebra under a symmetric invariant form
   - latex: 'P'
     meaning: the projection matrix on a subspace
     concept: projection-matrix
@@ -1458,6 +1461,8 @@ symbols:
         meaning: the segment of the points (1 - t) x + t y with 0 <= t <= 1
       - scope: A8/11-modular-representations
         meaning: the span of the commutators ab - ba in an algebra A, as [A, A]
+      - scope: A9
+        meaning: the bracket [x, y] of two elements of a Lie algebra; for subspaces I and J, the span [I, J] of the brackets [x, y] with x in I and y in J
   - latex: '(., .)'
     meaning: the open interval from a to b
     concept: interval
@@ -1498,6 +1503,8 @@ symbols:
         meaning: the eccentricity of a conic, the ratio PF / dist(P, d) of the distances to the focus and to the directrix
       - scope: A8
         meaning: the averaging element (1/|G|) sum_g g of the group algebra k[G]
+      - scope: A9
+        meaning: the element E_12 of sl_2, with [h, e] = 2e
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -2449,6 +2456,8 @@ symbols:
         meaning: the step size of a one-step method
       - scope: G5/06-singular-homology
         meaning: the Hurewicz homomorphism from pi_1(X, x_0) to H_1(X)
+      - scope: A9
+        meaning: the element E_11 - E_22 of sl_2, with [h, e] = 2e and [h, f] = -2f
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -2515,6 +2524,8 @@ symbols:
         meaning: the binary length of a natural number x, with ell(0) = 0
       - scope: C4/11-stochastic-gradient
         meaning: 'the logistic loss $\log(1 + e^{-m})$ of the margin $m$'
+      - scope: A7/03-noetherian-artinian
+        meaning: the length of a module M, the length of a composition series
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -3185,6 +3196,8 @@ symbols:
         meaning: the zeta function exp(sum N_n T^n / n) of E over F_q, with N_n = #E(F_{q^n})
       - scope: A8
         meaning: the center of the group algebra, as Z(C[G])
+      - scope: A9
+        meaning: the center Z(L) of a Lie algebra L, the elements x with [x, y] = 0 for every y
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -4815,6 +4828,8 @@ symbols:
         meaning: 'the ratio $L/\mu$ with the constant $L$ of the terms'
       - scope: C5/04-ridge-lasso
         meaning: the constant of the restricted eigenvalue condition of the lasso
+      - scope: A9
+        meaning: the Killing form of a Lie algebra, tr(ad x ad y)
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -5472,6 +5487,9 @@ symbols:
     meaning: 'an annotation, a term c with its type A given, written (c : A) in the rules'
     concept: bidirectional-type-checking
     volume: F7
+    local:
+      - scope: A7/03-noetherian-artinian
+        meaning: the ideal of the x with xa in P, for an ideal P and a ring element a
   # F7 Type Theory, Chapter 10
   - latex: '\triangle'
     meaning: 'the third sort of the system λU⁻ of Hurkens, with the axiom □ : △'
@@ -6228,6 +6246,9 @@ symbols:
     meaning: the Lie algebra of SO(n), the skew-symmetric n \times n matrices with the commutator
     concept: lie-algebra-of-group
     volume: G4
+    local:
+      - scope: A9
+        meaning: the orthogonal Lie algebra so(V, beta) of the x with beta(xv, w) + beta(v, xw) = 0, for a symmetric form beta
   - latex: '\mathfrak{su}(.)'
     meaning: the Lie algebra of SU(n), the skew-Hermitian n \times n matrices of trace 0
     concept: lie-algebra-of-group
@@ -6583,6 +6604,8 @@ symbols:
     local:
       - scope: N8/03-l2-theory
         meaning: the n-th Fourier-Stieltjes coefficient of a measure mu on the circle, the integral of e^{-in theta} d mu, as \hat\mu(n)
+      - scope: A9
+        meaning: the skew-symmetric 3 \times 3 matrix \hat{v} of a vector v in R^3, with \hat{v} w = v \times w
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -7218,6 +7241,8 @@ symbols:
         scope: P3
       - scope: G5/07-exact-sequences-excision
         meaning: the map x -> (i_* x, -j_* x) of the Mayer-Vietoris sequence in homology
+      - scope: D4/11-derandomization
+        meaning: the potential of a position of a Maker-Breaker game, the sum of 2^{-f(A)} over the alive winning sets
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -8065,4 +8090,71 @@ symbols:
   - latex: '\operatorname{Rad} L'
     meaning: the radical of a Lie algebra L of finite dimension, its largest solvable ideal
     concept: lie-radical
+    volume: A9
+  # A9 Lie Algebras, Chapter 1
+  - latex: '\mathfrak{gl}(.)'
+    meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
+    concept: general-linear-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{gl}_n'
+    meaning: the general linear Lie algebra of all n \times n matrices over k, with the bracket xy - yx
+    concept: general-linear-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{sl}_n'
+    meaning: the special linear Lie algebra of the n \times n matrices of trace 0
+    concept: special-linear-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{so}_n'
+    meaning: the orthogonal Lie algebra of the skew-symmetric n \times n matrices, x^T = -x
+    concept: orthogonal-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{sp}(., .)'
+    meaning: the symplectic Lie algebra sp(V, beta) of the x with beta(xv, w) + beta(v, xw) = 0, for an alternating form beta
+    concept: symplectic-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{sp}_{2n}'
+    meaning: the symplectic Lie algebra of the 2n \times 2n matrices x with x^T J_n + J_n x = 0
+    concept: symplectic-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{b}_n'
+    meaning: the Lie algebra of the upper triangular n \times n matrices
+    concept: lie-subalgebra
+    volume: A9
+  - latex: '\mathfrak{n}_n'
+    meaning: the Lie algebra of the strictly upper triangular n \times n matrices; n_3 is the Heisenberg algebra
+    concept: heisenberg-lie-algebra
+    volume: A9
+  - latex: 'c_{ij}^{k}'
+    meaning: the structure constants of a basis x_1, ..., x_n, with [x_i, x_j] the sum of c_ij^k x_k over k
+    concept: structure-constants
+    volume: A9
+  - latex: 'L/I'
+    meaning: the quotient Lie algebra of L by an ideal I, with [x + I, y + I] = [x, y] + I
+    concept: quotient-lie-algebra
+    volume: A9
+  - latex: '\operatorname{ad} .'
+    meaning: the map ad x of a Lie algebra L to itself, y \mapsto [x, y]
+    concept: adjoint-representation
+    volume: A9
+  - latex: '\operatorname{Der} .'
+    meaning: the Lie algebra Der L of the derivations of a Lie algebra L
+    concept: lie-derivation
+    volume: A9
+  # A7 Commutative Algebra, Chapter 3
+  - latex: '(A, \mathfrak{m}, k)'
+    meaning: a local ring A with maximal ideal m and residue field k
+    concept: local-ring
+    volume: A7
+  - latex: 'f'
+    meaning: the element E_21 of sl_2, with [h, f] = -2f and [e, f] = h
+    concept: special-linear-lie-algebra
+    volume: A9
+  # A9 Lie Algebras, Chapter 4
+  - latex: '\beta_V'
+    meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
+    concept: trace-form
+    volume: A9
+  - latex: '\operatorname{rad} \kappa'
+    meaning: the radical of the Killing form, the elements orthogonal to the whole Lie algebra
+    concept: killing-form
     volume: A9
