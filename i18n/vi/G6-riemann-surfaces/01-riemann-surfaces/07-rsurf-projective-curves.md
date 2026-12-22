@@ -1,7 +1,7 @@
 ---
 title: Đường cong phẳng xạ ảnh trơn
 source: content/G6-riemann-surfaces/01-riemann-surfaces/07-rsurf-projective-curves.md
-source_hash: "5cb41114"
+source_hash: "be4147de"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Các điểm thực của đường bậc bốn Klein trong bản đồ $z = 1$,
 
 Bao đóng của $y^2 = x^5 - 1$ trong $\mathbb{P}^2$ là $y^2 z^3 = x^5 - z^5$, với một điểm duy nhất $(0 : 1 : 0)$ tại vô cùng. Trong bản đồ $y = 1$ gần điểm đó, phương trình là $z^3 = x^5 - z^5$, có mọi đạo hàm riêng triệt tiêu tại $(0, 0)$. Vậy bao đóng kỳ dị tại đó, và Chương 8 đo mức độ kỳ dị của nó. Một bản đồ thứ hai tránh được vấn đề này. Đặt
 $$ u = \frac{1}{x} , \qquad v = \frac{y}{x^3} , \qquad v^2 = \frac{x^5 - 1}{x^6} = u - u^6 . $$ {#eq:rsurf-second-chart}
-Đường cong $v^2 = u - u^6$ lại có dạng của @prop:rsurf-hyperelliptic-chart, vì $u - u^6$ có sáu nghiệm phân biệt là $0$ và các căn bậc năm của đơn vị. Dán $y^2 = x^5 - 1$ bỏ đi các điểm với $x = 0$ với $v^2 = u - u^6$ bỏ đi các điểm với $u = 0$, bằng ánh xạ song chỉnh hình $(x, y) \mapsto (1/x, y/x^3)$. Ánh xạ ngược của nó là $(u, v) \mapsto (1/u, v/u^3)$. Kết quả là $y^2 = x^5 - 1$ cùng với một điểm $(u, v) = (0, 0)$ thêm vào phía trên $x = \infty$, khớp với việc hai giá trị của $y$ đổi chỗ dọc một đường đóng lớn ở Mục 1.6. Kết quả này compact, vì là hợp của các phần $|x| \le 1$ và $|u| \le 1$, đều đóng và bị chặn. Nó Hausdorff theo @exr:rsurf-infinity. Theo @prop:rsurf-hyperelliptic-chart cả hai mảnh đều liên thông, và chúng chồng lên nhau, nên kết quả liên thông. Nó có cơ sở đếm được, vì là hợp của hai tập mở có cơ sở đếm được. Vậy nó là một mặt Riemann compact, mà ta tiếp tục gọi là $y^2 = x^5 - 1$.
+Đường cong $v^2 = u - u^6$ lại có dạng của @prop:rsurf-hyperelliptic-chart, vì $u - u^6$ có sáu nghiệm phân biệt là $0$ và các căn bậc năm của đơn vị. Dán $y^2 = x^5 - 1$ bỏ đi các điểm với $x = 0$ với $v^2 = u - u^6$ bỏ đi các điểm với $u = 0$, bằng ánh xạ song chỉnh hình $(x, y) \mapsto (1/x, y/x^3)$. Ánh xạ ngược của nó là $(u, v) \mapsto (1/u, v/u^3)$. Kết quả là $y^2 = x^5 - 1$ cùng với một điểm $(u, v) = (0, 0)$ thêm vào phía trên $x = \infty$, khớp với việc hai giá trị của $y$ đổi chỗ dọc một đường đóng lớn ở Mục 1.6. Kết quả này compact, vì là hợp của các phần $|x| \le 1$ và $|u| \le 1$, đều đóng và bị chặn. Nó Hausdorff theo @exr:rsurf-infinity. Theo @prop:rsurf-hyperelliptic-chart cả hai đường cong đều liên thông, và một mặt liên thông bỏ đi hữu hạn điểm vẫn liên thông. Hai mảnh chồng lên nhau, nên kết quả liên thông. Nó có cơ sở đếm được, vì là hợp của hai tập mở có cơ sở đếm được. Vậy nó là một mặt Riemann compact, mà ta tiếp tục gọi là $y^2 = x^5 - 1$.
 
 ::: check chk:rsurf-projective-curves
 1. Tìm các điểm tại vô cùng của đường cong Fermat bậc $d$, và của đường bậc bốn Klein.

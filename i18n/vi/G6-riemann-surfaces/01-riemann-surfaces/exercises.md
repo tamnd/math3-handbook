@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G6-riemann-surfaces/01-riemann-surfaces/exercises.md
-source_hash: "4a70191b"
+source_hash: "05f4bc08"
 translator: agent
 reviewed_by: ""
 ---
@@ -120,7 +120,7 @@ Cho $X$ là một mặt Riemann compact.
 ::: exercise exr:rsurf-rado {level=4 source=rado1925}
 Bài tập này phác thảo định lý Radó: mỗi mặt Riemann $X$ có một cơ sở đếm được.
 
-1. Cho $Y$ là một không gian Hausdorff liên thông, đồng phôi địa phương với $\mathbb{R}^2$, và $f \colon Y \to \mathbb{C}$ là một ánh xạ liên tục có các thớ rời rạc. Chứng tỏ rằng $Y$ có một cơ sở đếm được. Hãy lấy họ đếm được các thành phần compact tương đối của tạo ảnh của các đĩa hữu tỉ.
+1. Cho $Y$ là một không gian Hausdorff liên thông, đồng phôi địa phương với $\mathbb{R}^2$, và $f \colon Y \to \mathbb{C}$ là một ánh xạ liên tục có các thớ rời rạc. Chứng tỏ rằng $Y$ có một cơ sở đếm được. Hãy lấy họ các thành phần có cơ sở đếm được của tạo ảnh của các đĩa hữu tỉ, và chứng tỏ rằng họ này đếm được.
 2. Cho $D \subset X$ là một đĩa tọa độ đóng. Thừa nhận một hàm điều hòa khác hằng $u$ trên $X \setminus D$, có từ phương pháp Perron của Chương 9.
 3. Dạng $\partial u$ là một vi phân chỉnh hình. Tích phân nó trên phủ phổ dụng của $X \setminus D$ để được một hàm chỉnh hình, và áp dụng phần 1. Suy ra rằng $X$ có một cơ sở đếm được.
 :::

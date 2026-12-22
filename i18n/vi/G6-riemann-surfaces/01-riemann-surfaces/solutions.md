@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G6-riemann-surfaces/01-riemann-surfaces/solutions.md
-source_hash: "5a850ad0"
+source_hash: "e0eda183"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ reviewed_by: ""
 
 ::: solution exr:rsurf-order-rational
 1. Ta có $f = (z - 1)(z + 1)/z^3$, nên $\operatorname{ord}_1 f = \operatorname{ord}_{-1} f = 1$ và $\operatorname{ord}_0 f = -3$. Mọi điểm khác của $\mathbb{C}$ có cấp $0$.
-2. Ta có $f(1/w) = (w^{-2} - 1) w^3 = w (1 - w^2)$, nên $\operatorname{ord}_\infty f = 1$, đúng bằng $\deg q - \deg p = 3 - 2$.
+2. Ta có $f(1/w) = (w^{-2} - 1) w^3 = w (1 - w^2)$, nên $\operatorname{ord}_\infty f = 1$, đúng bằng $3 - 2$, bậc của mẫu số trừ bậc của tử số.
 3. Ta có $1 + 1 - 3 + 1 = 0$.
 :::
 

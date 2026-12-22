@@ -1,14 +1,14 @@
 ---
 title: Giống
 source: content/G6-riemann-surfaces/01-riemann-surfaces/08-rsurf-genus.md
-source_hash: "0e1f05fc"
+source_hash: "d4a4d4ae"
 translator: agent
 reviewed_by: ""
 ---
 
 Trước hết, một mặt Riemann compact là một mặt compact. G5 đã phân loại các mặt compact sai khác phép đồng phôi. Mục này tìm xem mặt nào trong số đó mang một cấu trúc phức, và gọi tên con số duy nhất phân biệt chúng.
 
-Cho $X$ là một mặt Riemann compact. Nó liên thông và Hausdorff, và các bản đồ của nó biến nó thành một đa tạp tôpô chiều $2$. Vậy nó là một mặt đóng theo nghĩa của G5. Theo định lý Radó (@thm:cw-rado), nó đồng phôi với mặt $X_W$ của một họ $W$ các tam giác, và theo @lem:cw-one-polygon, với mặt $X_w$ của một từ $w$. Có một con đường thứ hai tới một phép tam giác phân, tránh được định lý Radó. Cấu trúc trơn của $X$ từ Mục 1.2 có một phép tam giác phân trơn theo @thm:pou-triangulation, và @exr:rsurf-triangulable thực hiện điều này. Khi đó theo @thm:cw-classification, $X$ đồng phôi với đúng một trong các mặt $S^2$, các mặt $M_g$ với $g \ge 1$, và các mặt $N_h$ với $h \ge 1$.
+Cho $X$ là một mặt Riemann compact. Nó liên thông và Hausdorff, và các bản đồ của nó biến nó thành một đa tạp tôpô chiều $2$. Vậy nó là một mặt đóng theo nghĩa của G5. Theo định lý Radó về phép tam giác phân (@thm:cw-rado), nó đồng phôi với mặt $X_W$ của một họ $W$ các tam giác, và theo @lem:cw-one-polygon, với mặt $X_w$ của một từ $w$. Có một con đường thứ hai tới một phép tam giác phân, tránh được định lý này. Cấu trúc trơn của $X$ từ Mục 1.2 có một phép tam giác phân trơn theo @thm:pou-triangulation, và @exr:rsurf-triangulable thực hiện điều này. Khi đó theo @thm:cw-classification, $X$ đồng phôi với đúng một trong các mặt $S^2$, các mặt $M_g$ với $g \ge 1$, và các mặt $N_h$ với $h \ge 1$.
 
 Các mặt $N_h$ không xuất hiện. Theo @prop:rsurf-orientable, $X$ có một tập bản đồ định hướng. Trên một đa tạp trơn, một tập bản đồ định hướng cho một định hướng đồng điều, như G5, Mục 11.7 chứng tỏ, nên $X$ định hướng được theo nghĩa của G5, Chương 11. Theo @thm:pdual-top-homology, $H_2(X) \cong \mathbb{Z}$. Cùng định lý đó cho $H_2(N_h) = 0$, vì $N_h$ không định hướng được. Đồng điều là một bất biến tôpô, nên $X$ không đồng phôi với bất kỳ $N_h$ nào. Điều này chứng minh nửa đầu của định nghĩa sau.
 

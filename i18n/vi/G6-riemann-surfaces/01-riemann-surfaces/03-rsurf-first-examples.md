@@ -1,7 +1,7 @@
 ---
 title: Các ví dụ đầu tiên
 source: content/G6-riemann-surfaces/01-riemann-surfaces/03-rsurf-first-examples.md
-source_hash: "37276a0d"
+source_hash: "09ed561c"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ \varphi_0 \colon \mathbb{C} \to \mathbb{C}, \ \varphi_0(z) = z , \qquad \varp
 Cả hai là phép đồng phôi lên $\mathbb{C}$, và ánh xạ chuyển $\varphi_1 \circ \varphi_0^{-1}(z) = 1/z$ trên $\mathbb{C} \setminus \{ 0 \}$ là chỉnh hình. Không gian này là một không gian mêtric compact, nên nó Hausdorff và có cơ sở đếm được, và nó liên thông. Vậy $\mathbb{P}^1$ là một mặt Riemann compact.
 :::
 
-Mặt cầu cũng có cấu trúc trơn của G4, cho bởi hai phép chiếu nổi. Theo @prop:smf-stereographic-transition, ánh xạ chuyển của chúng là $\mathbf{u} \mapsto \mathbf{u}/\lVert \mathbf{u} \rVert^2$, viết theo ký hiệu phức là $z \mapsto 1/\bar{z}$. Nó trơn nhưng không chỉnh hình. Phép chiếu $\varphi_N$ từ cực bắc là bản đồ $\varphi_0$ của N5 (@def:hol-stereographic), và phép chiếu từ cực nam là $\overline{\varphi_1}$. Vậy các bản đồ phức là $\varphi_N$ và liên hợp của $\varphi_S$, và cấu trúc trơn là như nhau. @fig:rsurf-sphere-charts vẽ hai bản đồ.
+Mặt cầu cũng có cấu trúc trơn của G4, cho bởi hai phép chiếu nổi. Theo @prop:smf-stereographic-transition, ánh xạ chuyển của chúng là $\mathbf{u} \mapsto \mathbf{u}/\lVert \mathbf{u} \rVert^2$, viết theo ký hiệu phức là $z \mapsto 1/\bar{z}$. Nó trơn nhưng không chỉnh hình. Phép chiếu $\varphi_N$ từ cực bắc là bản đồ $\varphi_0$, theo công thức của N5 (@def:hol-stereographic), và phép chiếu từ cực nam là $\overline{\varphi_1}$. Vậy các bản đồ phức là $\varphi_N$ và liên hợp của $\varphi_S$, và cấu trúc trơn là như nhau. @fig:rsurf-sphere-charts vẽ hai bản đồ.
 
 ::: figure fig:rsurf-sphere-charts {fig=g6-rsurf-sphere-charts width=0.9}
 Mặt cầu Riemann với hai bản đồ của nó. (a) Bản đồ $z$ phủ mặt cầu bỏ đi cực bắc $\infty$, và bản đồ $w$ phủ mặt cầu bỏ đi cực nam $0$. (b) Ánh xạ chuyển $w = 1/z$ biến đường tròn $|z| = 2$ thành đường tròn $|w| = \frac{1}{2}$, đảo chiều của nó, và biến đường tròn đơn vị thành chính nó như một tập hợp.
