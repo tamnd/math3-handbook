@@ -31,7 +31,6 @@ If $f$ is real, we may take the real parts of the $c_j a_j$. Each $\operatorname
 ::: proposition prop:hhs-complete (The space $H^1$ is complete) {lean="none: new; Mathlib has no atomic Hardy space"}
 1. $H^1(\mathbb{R}^n)$ is a Banach space, with $\lVert f \rVert_1 \le \lVert f \rVert_{H^1}$ and $\int f \, dx = 0$ for $f \in H^1$.
 2. The series @eq:hhs-decomposition converges in $H^1$. So the finite sums of multiples of atoms are dense in $H^1$.
-3. For $r > 0$ and $h \in \mathbb{R}^n$ the function $g(x) = f(rx - h)$ has the norm $\lVert g \rVert_{H^1} = r^{-n} \lVert f \rVert_{H^1}$.
 :::
 
 ::: proof
@@ -40,8 +39,6 @@ If $f$ is real, we may take the real parts of the $c_j a_j$. Each $\operatorname
 For completeness let $\sum_i \lVert f_i \rVert_{H^1} < \infty$. By @thm:nsp-absolute-series it is enough to show that $\sum_i f_i$ converges in $H^1$. For each $i$ choose a decomposition $f_i = \sum_j c_{ij} a_{ij}$ with $\sum_j |c_{ij}| \le \lVert f_i \rVert_{H^1} + 2^{-i}$. All terms $c_{ij} a_{ij}$ together form an atomic decomposition, because $\sum_{i,j} |c_{ij}| < \infty$. Its sum $f$ is in $H^1$, and $f = \sum_i f_i$ in $L^1$. The function $f - \sum_{i \le m} f_i$ has the decomposition with the terms for $i > m$. So its norm is at most $\sum_{i > m} (\lVert f_i \rVert_{H^1} + 2^{-i}) \to 0$.
 
 *Part 2.* The rest $\sum_{j > m} c_j a_j$ is an atomic decomposition, so its norm is at most $\sum_{j > m} |c_j|$.
-
-*Part 3.* If $a$ is an atom on $Q$, then $r^n a(rx - h)$ is an atom on the cube $\frac1r(Q + h)$. So each decomposition of $f$ gives one of $g$ with the factor $r^{-n}$, and the inverse map gives the other inequality.
 :::
 
 ::: example ex:hhs-telescoping (A sum that telescopes)

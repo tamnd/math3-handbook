@@ -112,7 +112,17 @@ func (f Step) HilbertL1(cells int) float64 {
 	// endregion
 }
 
-// Blocks returns the step function 1 on (0, 1) and -1 on (n, n+1), n > 1.
+// Blocks returns the step function 1 on (0, 1) and -1 on (n, n+1), n >= 1.
 func Blocks(n float64) Step {
+	if n == 1 {
+		return Step{X: []float64{0, 1, 2}, V: []float64{1, -1}}
+	}
 	return Step{X: []float64{0, 1, n, n + 1}, V: []float64{1, 0, -1}}
+}
+
+// Tails returns the part of the norm of Hf for f = Blocks(n) that comes from
+// |x| > 2n. There Hf does not change its sign.
+func Tails(n float64) float64 {
+	f := Blocks(n)
+	return math.Abs(f.Primitive(-2*n)) + math.Abs(f.Primitive(2*n))
 }

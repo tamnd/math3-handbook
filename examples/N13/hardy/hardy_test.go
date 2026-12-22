@@ -32,7 +32,22 @@ func TestNorms(t *testing.T) {
 			t.Errorf("N = %v: %d zeros", n, len(f.Zeros(64)))
 		}
 	}
-	near(t, "N = 1", 4*Step{X: []float64{0, 1, 2}, V: []float64{1, -1}}.Primitive(1+math.Sqrt2/2), 2.2444, 5e-5)
+	near(t, "N = 1", Blocks(1).HilbertL1(64), 2.2444, 5e-5)
+	near(t, "N = 1", Blocks(1).HilbertL1(64), 8/math.Pi*math.Log(1+math.Sqrt2), 1e-10)
+}
+
+// The tails |x| > 2N have the limit log(3)/pi.
+func TestTails(t *testing.T) {
+	for _, n := range []float64{1, 10, 100, 1e3, 1e4, 1e5, 1e6} {
+		t.Logf("N = %v: norm %.4f, tails %.4f", n, Blocks(n).HilbertL1(64), Tails(n))
+		if n >= 1e3 {
+			near(t, "tails", Tails(n), math.Log(3)/math.Pi, 1e-3)
+		}
+	}
+	near(t, "tails, N = 1", Tails(1), 0.5494, 5e-5)
+	near(t, "tails, N = 10", Tails(10), 0.3555, 5e-5)
+	near(t, "tails, N = 100", Tails(100), 0.3502, 5e-5)
+	near(t, "limit", math.Log(3)/math.Pi, 0.3497, 5e-5)
 }
 
 // The exact tails agree with a sum over a fine grid.
@@ -77,6 +92,15 @@ func checkPieces(t *testing.T, f []float64) []Piece {
 	return pieces
 }
 
+// By hand: the table 3, -1, -1, -1 of the question in Section 8.9.
+func TestByHand(t *testing.T) {
+	p := checkPieces(t, []float64{3, -1, -1, -1})
+	if len(p) != 2 || p[0].Values[0] != 2 || p[1].Values[0] != 1 || Total(p) != 2 {
+		t.Errorf("pieces %v", p)
+	}
+}
+
+// block is 2^m - 1 on the first cell and -1 on the others.
 func block(m int) []float64 {
 	n := 1 << m
 	f := make([]float64, n)
@@ -115,12 +139,21 @@ func TestAtoms(t *testing.T) {
 		worstS = math.Max(worstS, total/Square(f))
 	}
 	t.Logf("largest quotients: %.3f (maximal), %.3f (square)", worstM, worstS)
-	if worstM > 12 || worstS > 12 {
+	if worstM > 3.2 || worstS > 2.9 {
 		t.Error("the sum of the coefficients is too large")
 	}
 	for m := 1; m <= 14; m++ {
 		f := block(m)
 		p := checkPieces(t, f)
+		if len(p) != m {
+			t.Errorf("m = %d: %d atoms", m, len(p))
+		}
+		for _, q := range p {
+			near(t, "coefficient", q.Coef, 1, 1e-12)
+			if q.Lo != 0 {
+				t.Error("interval does not begin at 0")
+			}
+		}
 		t.Logf("m = %d: %d atoms, sum %.6f, L1 %.4f, maximal %.4f", m, len(p), Total(p), 2-math.Exp2(float64(1-m)), Maximal(f))
 	}
 }
