@@ -1,0 +1,12 @@
+key: kollar1988
+type: article
+authors: [János Kollár]
+title: Sharp effective Nullstellensatz
+journal: Journal of the American Mathematical Society
+volume: 1
+number: 4
+year: 1988
+pages: 963-975
+doi: 10.1090/S0894-0347-1988-0944576-7
+open: true
+note: Proves a bound for the degrees in the Nullstellensatz that is simply exponential in the number of variables, and best possible for degrees at least 3.

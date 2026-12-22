@@ -5,7 +5,7 @@ title: How to use this book
 Throw a stone with the speed 1.2 at right angles to the line to a star of mass $M$, from the distance 1, in units with $GM = 1$. The stone does not escape. Its energy is $1.2^2/2 - 1 = -0.28$, so it moves on an ellipse with the star at a focus. The ellipse has the semi-major axis 1.785714 and the eccentricity 0.44, and the stone returns after the time 14.9933. Why an ellipse, and why does the orbit close? N4 can integrate the equations of motion, and the numbers agree with the ellipse to many digits. It cannot say why. This book answers with the geometry of the equations. The laws of motion are equations on manifolds, a symmetry gives a conserved quantity, and enough conserved quantities force the motion onto a torus, where it is regular. @fig:c8-chapter-graph shows the eleven chapters of the book and how they depend on each other.
 
 ::: figure fig:c8-chapter-graph {fig=c8-front-chapter-graph width=0.95}
-The eleven chapters of this book in four parts, with short titles. The boxes of each part share a color. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses every chapter from which a path of solid arrows reaches it. Past a dashed arrow, you need only what the named sections use. A dashed arrow says that only some sections are used. Chapter 7 uses Sections 3.1 to 3.3, Chapter 9 uses Sections 8.1 to 8.3, and Chapter 10 uses Sections 9.1 to 9.4.
+The eleven chapters of this book in four parts, with short titles. The boxes of each part share a color. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses every chapter from which a path of solid arrows reaches it. Past a dashed arrow, you need only what the named sections use. A dashed arrow says that only some sections are used. Chapter 9 uses Sections 8.1 to 8.3, and Chapter 10 uses Sections 9.1 to 9.4. Chapter 9 also uses Chapters 1 and 3.
 :::
 
 ## Why read it
@@ -95,7 +95,7 @@ You can read the book in order. The paths below are shorter, and each one leads 
 
 - The core, for every reader: Chapters 1 to 3.
 - The Lagrangian path: the core, then Chapters 4, 5 and 6.
-- The Hamiltonian path: Chapters 1 and 2, Sections 3.1 to 3.3, Chapter 7, Sections 8.1 to 8.3 and 9.1 to 9.4, and Chapter 10. Read the definition of the action in Section 3.4 before Section 9.3.
+- The Hamiltonian path: Chapters 1 and 2, Sections 3.1 to 3.3, Chapter 7, Sections 8.1 to 8.3 and 9.1 to 9.4, and Chapter 10. Before Section 9.3, read the definition of the action in Section 3.4 and that of the reduced action in Section 3.7.
 - The path to the milestone: Chapters 1, 2, 3, 5, 7 and 8, Sections 9.1 to 9.4, and Chapter 10. Section 8.4 uses the momentum map of Chapter 5.
 - The path to C14 Quantum Mechanics: the same as the path to the milestone. C14 uses the Hamiltonian function, the Poisson brackets, the momentum map of $SO(3)$ and the action variables.
 - The path to C18 Continuum Mechanics and Fields: Chapters 1 to 5 and 7.

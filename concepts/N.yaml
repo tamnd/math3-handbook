@@ -8901,6 +8901,294 @@
   home: N8/08-tempered-distributions/07-tdis-sobolev
   prerequisites: [fourier-transform-distribution, lp-space, hilbert-space]
   mathlib: TemperedDistribution.MemSobolev
+# N9 Partial Differential Equations, Chapter 3
+- id: spherical-mean
+  term:
+    en: spherical mean
+    vi: trung bình cầu
+  forms:
+    en: [spherical means]
+    vi: [các trung bình cầu]
+  home: N9/03-laplace-equation/02-plp-mean-values
+  prerequisites: [continuous-map, lebesgue-measure]
+  mathlib: none
+- id: strong-maximum-principle-harmonic
+  term:
+    en: strong maximum principle for harmonic functions
+    vi: nguyên lý cực đại mạnh cho hàm điều hòa
+  home: N9/03-laplace-equation/03-plp-maximum
+  prerequisites: [harmonic-function, spherical-mean]
+  mathlib: none
+- id: hopf-boundary-lemma
+  term:
+    en: Hopf's boundary point lemma
+    vi: bổ đề điểm biên của Hopf
+  forms:
+    en: [Hopf's lemma]
+    vi: [bổ đề Hopf]
+  home: N9/03-laplace-equation/04-plp-hopf
+  prerequisites: [harmonic-function]
+  mathlib: none
+- id: neumann-problem-laplace
+  term:
+    en: Neumann problem for the Laplace equation
+    vi: bài toán Neumann cho phương trình Laplace
+  forms:
+    en: [Neumann problem]
+    vi: [bài toán Neumann]
+  home: N9/03-laplace-equation/04-plp-hopf
+  prerequisites: [harmonic-function, hopf-boundary-lemma]
+  mathlib: none
+- id: weyl-lemma-laplacian
+  term:
+    en: Weyl's lemma for the Laplacian
+    vi: bổ đề Weyl cho toán tử Laplace
+  home: N9/03-laplace-equation/07-plp-weyl
+  prerequisites: [harmonic-function, spherical-mean, mollifier, locally-integrable-function]
+  mathlib: none
+- id: subharmonic-function
+  term:
+    en: subharmonic function
+    vi: hàm điều hòa dưới
+  forms:
+    en: [subharmonic functions, subharmonic]
+    vi: [các hàm điều hòa dưới, điều hòa dưới]
+  home: N9/03-laplace-equation/08-plp-subharmonic
+  prerequisites: [spherical-mean, harmonic-function]
+  mathlib: none
+- id: harmonic-lift
+  term:
+    en: harmonic lift
+    vi: nâng điều hòa
+  forms:
+    en: [harmonic lifts]
+    vi: [các nâng điều hòa]
+  home: N9/03-laplace-equation/08-plp-subharmonic
+  prerequisites: [subharmonic-function, dirichlet-problem]
+  mathlib: none
+- id: transport-equation
+  term:
+    en: transport equation
+    vi: phương trình vận tải
+  forms:
+    en: [transport equations]
+    vi: [các phương trình vận tải]
+  home: N9/02-transport-characteristics/01-pfo-opening
+  prerequisites: [directional-derivative, vector-field]
+  mathlib: none
+- id: characteristic-curve-pde
+  term:
+    en: characteristic curve
+    vi: đường cong đặc trưng
+  forms:
+    en: [characteristic curves]
+    vi: [các đường cong đặc trưng]
+  home: N9/02-transport-characteristics/02-pfo-flow
+  prerequisites: [transport-equation, vector-field]
+  mathlib: none
+- id: method-of-characteristics
+  term:
+    en: method of characteristics
+    vi: phương pháp đường đặc trưng
+  home: N9/02-transport-characteristics/02-pfo-flow
+  prerequisites: [characteristic-curve-pde, ode-flow]
+  mathlib: none
+- id: noncharacteristic-data
+  term:
+    en: noncharacteristic
+    vi: không đặc trưng
+  forms:
+    en: [noncharacteristic data]
+    vi: [dữ kiện không đặc trưng]
+  home: N9/02-transport-characteristics/03-pfo-quasilinear
+  prerequisites: [characteristic-curve-pde]
+  mathlib: none
+- id: gradient-catastrophe
+  term:
+    en: gradient catastrophe
+    vi: thảm họa gradient
+  forms:
+    en: [gradient catastrophes]
+    vi: [các thảm họa gradient]
+  home: N9/02-transport-characteristics/04-pfo-breaking
+  prerequisites: [method-of-characteristics]
+  mathlib: none
+- id: courant-number
+  term:
+    en: Courant number
+    vi: số Courant
+  forms:
+    en: [Courant numbers]
+    vi: [các số Courant]
+  home: N9/02-transport-characteristics/08-pfo-upwind
+  prerequisites: [transport-equation]
+  mathlib: none
+- id: upwind-scheme
+  term:
+    en: upwind scheme
+    vi: sơ đồ ngược dòng
+  forms:
+    en: [upwind schemes]
+    vi: [các sơ đồ ngược dòng]
+  home: N9/02-transport-characteristics/08-pfo-upwind
+  prerequisites: [transport-equation, courant-number]
+  mathlib: none
+# N9 Partial Differential Equations, Chapter 1
+- id: order-of-pde
+  term:
+    en: order of a partial differential equation
+    vi: cấp của phương trình đạo hàm riêng
+  home: N9/01-examples-classification/01-pcl-opening
+  prerequisites: [partial-derivative, multi-index]
+  mathlib: none
+- id: quasilinear-pde
+  term:
+    en: quasilinear equation
+    vi: phương trình tựa tuyến tính
+  forms:
+    en: [quasilinear equations]
+    vi: [các phương trình tựa tuyến tính]
+  home: N9/01-examples-classification/01-pcl-opening
+  prerequisites: [order-of-pde]
+  mathlib: none
+- id: elliptic-pde
+  term:
+    en: elliptic equation
+    vi: phương trình elliptic
+  forms:
+    en: [elliptic equations]
+    vi: [các phương trình elliptic]
+  home: N9/01-examples-classification/03-pcl-two-variables
+  prerequisites: [order-of-pde, quadratic-form]
+  mathlib: none
+- id: parabolic-pde
+  term:
+    en: parabolic equation
+    vi: phương trình parabolic
+  forms:
+    en: [parabolic equations]
+    vi: [các phương trình parabolic]
+  home: N9/01-examples-classification/03-pcl-two-variables
+  prerequisites: [order-of-pde, quadratic-form]
+  mathlib: none
+- id: hyperbolic-pde
+  term:
+    en: hyperbolic equation
+    vi: phương trình hyperbolic
+  forms:
+    en: [hyperbolic equations]
+    vi: [các phương trình hyperbolic]
+  home: N9/01-examples-classification/03-pcl-two-variables
+  prerequisites: [order-of-pde, quadratic-form]
+  mathlib: none
+- id: principal-symbol
+  term:
+    en: principal symbol
+    vi: ký hiệu chính
+  forms:
+    en: [principal symbols]
+    vi: [các ký hiệu chính]
+  home: N9/01-examples-classification/04-pcl-principal-symbol
+  prerequisites: [order-of-pde, multi-index]
+  mathlib: none
+- id: characteristic-surface
+  term:
+    en: characteristic surface
+    vi: mặt đặc trưng
+  forms:
+    en: [characteristic surfaces]
+    vi: [các mặt đặc trưng]
+  home: N9/01-examples-classification/04-pcl-principal-symbol
+  prerequisites: [principal-symbol]
+  mathlib: none
+- id: cauchy-problem
+  term:
+    en: Cauchy problem
+    vi: bài toán Cauchy
+  forms:
+    en: [Cauchy problems]
+    vi: [các bài toán Cauchy]
+  home: N9/01-examples-classification/05-pcl-well-posed
+  prerequisites: [order-of-pde, initial-value-problem]
+  mathlib: none
+- id: well-posed-problem
+  term:
+    en: well-posed problem
+    vi: bài toán đặt đúng
+  forms:
+    en: [well-posed problems]
+    vi: [các bài toán đặt đúng]
+  home: N9/01-examples-classification/05-pcl-well-posed
+  prerequisites: [cauchy-problem, metric-space]
+  mathlib: none
+- id: cauchy-kovalevskaya-theorem
+  term:
+    en: Cauchy-Kovalevskaya theorem
+    vi: định lý Cauchy-Kovalevskaya
+  home: N9/01-examples-classification/06-pcl-kovalevskaya
+  prerequisites: [cauchy-problem, characteristic-surface, holomorphic-function]
+  mathlib: none
+- id: lca-group
+  term:
+    en: locally compact abelian group
+    vi: nhóm abel compact địa phương
+  forms:
+    en: [locally compact abelian groups, LCA group, LCA groups]
+    vi: [các nhóm abel compact địa phương, nhóm LCA]
+  home: N8/10-pontryagin-duality/02-pont-lca
+  prerequisites: [topological-group, locally-compact]
+  mathlib: none
+- id: circle-group
+  term:
+    en: circle group
+    vi: nhóm đường tròn
+  forms:
+    en: [circle groups]
+    vi: [các nhóm đường tròn]
+  home: N8/10-pontryagin-duality/02-pont-lca
+  prerequisites: [topological-group]
+  mathlib: Circle
+- id: dual-group
+  term:
+    en: Pontryagin dual
+    vi: đối ngẫu Pontryagin
+  forms:
+    en: [Pontryagin duals]
+    vi: [các đối ngẫu Pontryagin]
+  home: N8/10-pontryagin-duality/03-pont-dual
+  prerequisites: [lca-group, circle-group, compact-open-topology]
+  mathlib: PontryaginDual
+- id: fourier-transform-lca
+  term:
+    en: Fourier transform on LCA groups
+    vi: biến đổi Fourier trên nhóm abel compact địa phương
+  forms:
+    en: [Fourier transform on a locally compact abelian group, Fourier transforms on locally compact abelian groups]
+    vi: [các biến đổi Fourier trên nhóm abel compact địa phương]
+  home: N8/10-pontryagin-duality/04-pont-fourier
+  prerequisites: [lca-group, dual-group, haar-measure]
+  mathlib: none
+- id: positive-definite-function
+  term:
+    en: positive definite function
+    vi: hàm xác định dương
+  forms:
+    en: [positive definite functions]
+    vi: [các hàm xác định dương]
+  home: N8/10-pontryagin-duality/05-pont-positive-definite
+  prerequisites: [lca-group]
+  mathlib: none
+- id: pontryagin-duality-theorem
+  term:
+    en: Pontryagin duality theorem
+    vi: định lý đối ngẫu Pontryagin
+  forms:
+    en: [Pontryagin's duality theorem]
+    vi: [định lý đối ngẫu của Pontryagin]
+  home: N8/10-pontryagin-duality/07-pont-duality
+  prerequisites: [dual-group, circle-group]
+  mathlib: none
+
 - id: finite-abelian-character
   term:
     en: character of a finite abelian group
@@ -8962,6 +9250,57 @@
   prerequisites: [discrete-fourier-transform]
   mathlib: none
 
+# N8 Fourier Analysis, Chapter 11: Uncertainty principles.
+- id: heisenberg-uncertainty-principle
+  term:
+    en: Heisenberg uncertainty principle
+    vi: nguyên lý bất định Heisenberg
+  forms:
+    en: ["Heisenberg's inequality", "Heisenberg's uncertainty principle"]
+    vi: [bất đẳng thức Heisenberg]
+  home: N8/11-uncertainty/02-uncp-heisenberg
+  prerequisites: [fourier-transform, plancherel-theorem, schwartz-space]
+  mathlib: none
+- id: hardy-uncertainty-principle
+  term:
+    en: "Hardy's uncertainty principle"
+    vi: nguyên lý bất định Hardy
+  forms:
+    en: ["Hardy's theorem on Gaussian bounds"]
+    vi: []
+  home: N8/11-uncertainty/04-uncp-hardy
+  prerequisites: [fourier-transform, entire-function]
+  mathlib: none
+- id: exponential-type
+  term:
+    en: entire function of exponential type
+    vi: hàm nguyên kiểu mũ
+  forms:
+    en: [entire functions of exponential type, exponential type, exponential types]
+    vi: [các hàm nguyên kiểu mũ, kiểu mũ]
+  home: N8/11-uncertainty/05-uncp-paley-wiener
+  prerequisites: [entire-function]
+  mathlib: none
+- id: paley-wiener-theorem
+  term:
+    en: Paley-Wiener theorem
+    vi: định lý Paley-Wiener
+  forms:
+    en: []
+    vi: []
+  home: N8/11-uncertainty/05-uncp-paley-wiener
+  prerequisites: [exponential-type, plancherel-theorem]
+  mathlib: none
+- id: short-time-fourier-transform
+  term:
+    en: short-time Fourier transform
+    vi: biến đổi Fourier thời gian ngắn
+  forms:
+    en: [short-time Fourier transforms]
+    vi: [các biến đổi Fourier thời gian ngắn]
+  home: N8/11-uncertainty/07-uncp-gabor
+  prerequisites: [fourier-transform, plancherel-theorem]
+  mathlib: none
 - id: seminorm
   term:
     en: seminorm
@@ -9095,3 +9434,188 @@
     vi: [các nghiệm cơ bản của toán tử vi phân]
   home: N7/12-schwartz-distributions/07-lcvx-fundamental
   prerequisites: [distributional-derivative, dirac-delta-distribution]
+# N9 Partial Differential Equations, Chapter 5
+- id: similarity-solution
+  term:
+    en: similarity solution
+    vi: nghiệm tự đồng dạng
+  forms:
+    en: [similarity solutions]
+    vi: [các nghiệm tự đồng dạng]
+  home: N9/05-heat-equation/01-pht-opening
+  prerequisites: [heat-equation]
+  mathlib: none
+- id: infinite-propagation-speed
+  term:
+    en: infinite speed of propagation
+    vi: tốc độ lan truyền vô hạn
+  forms:
+    en: [infinite speed]
+    vi: [tốc độ vô hạn]
+  home: N9/05-heat-equation/02-pht-cauchy
+  prerequisites: [heat-equation, cauchy-problem]
+  mathlib: none
+- id: duhamel-principle
+  term:
+    en: Duhamel's principle
+    vi: nguyên lý Duhamel
+  home: N9/05-heat-equation/03-pht-duhamel
+  prerequisites: [heat-equation, cauchy-problem]
+  mathlib: none
+- id: space-time-cylinder
+  term:
+    en: space-time cylinder
+    vi: hình trụ không-thời gian
+  forms:
+    en: [space-time cylinders]
+    vi: [các hình trụ không-thời gian]
+  home: N9/05-heat-equation/05-pht-maximum
+  prerequisites: [heat-equation]
+  mathlib: none
+- id: parabolic-boundary
+  term:
+    en: parabolic boundary
+    vi: biên parabolic
+  forms:
+    en: [parabolic boundaries]
+    vi: [các biên parabolic]
+  home: N9/05-heat-equation/05-pht-maximum
+  prerequisites: [space-time-cylinder]
+  mathlib: none
+- id: tychonoff-heat-example
+  term:
+    en: Tychonoff's example
+    vi: ví dụ của Tychonoff
+  home: N9/05-heat-equation/07-pht-tychonoff
+  prerequisites: [heat-equation, cauchy-problem]
+  mathlib: none
+- id: smoothing-effect
+  term:
+    en: smoothing effect
+    vi: hiệu ứng làm trơn
+  forms:
+    en: [smoothing effects]
+    vi: [các hiệu ứng làm trơn]
+  home: N9/05-heat-equation/08-pht-smoothing
+  prerequisites: [heat-equation]
+  mathlib: none
+# N9 Partial Differential Equations, Chapter 4
+- id: newtonian-potential
+  term:
+    en: Newtonian potential
+    vi: thế vị Newton
+  forms:
+    en: [Newtonian potentials]
+    vi: [các thế vị Newton]
+  home: N9/04-green-poisson/01-pgn-opening
+  prerequisites: [locally-integrable-function, laplacian]
+  mathlib: none
+- id: poisson-equation
+  term:
+    en: "Poisson's equation"
+    vi: phương trình Poisson
+  forms:
+    en: [Poisson equation]
+    vi: [phương trình của Poisson]
+  home: N9/04-green-poisson/01-pgn-opening
+  prerequisites: [laplacian]
+  mathlib: none
+- id: greens-function-laplacian
+  term:
+    en: "Green's function of the Laplacian"
+    vi: hàm Green của toán tử Laplace
+  forms:
+    en: ["Green's functions of the Laplacian"]
+    vi: [các hàm Green của toán tử Laplace]
+  home: N9/04-green-poisson/02-pgn-representation
+  prerequisites: [dirichlet-problem, harmonic-function]
+  mathlib: none
+- id: method-of-images
+  term:
+    en: method of images
+    vi: phương pháp ảnh
+  forms:
+    en: [image method]
+    vi: [phương pháp ảnh điện]
+  home: N9/04-green-poisson/03-pgn-half-space
+  prerequisites: [greens-function-laplacian]
+  mathlib: none
+- id: poisson-kernel-ball
+  term:
+    en: Poisson kernel for the ball
+    vi: nhân Poisson của hình cầu
+  forms:
+    en: [Poisson kernels for balls]
+    vi: [các nhân Poisson của hình cầu]
+  home: N9/04-green-poisson/04-pgn-ball
+  prerequisites: [greens-function-laplacian, dirichlet-problem]
+  mathlib: none
+- id: kelvin-transform
+  term:
+    en: Kelvin transform
+    vi: biến đổi Kelvin
+  forms:
+    en: [Kelvin transforms]
+    vi: [phép biến đổi Kelvin]
+  home: N9/04-green-poisson/05-pgn-consequences
+  prerequisites: [harmonic-function]
+  mathlib: none
+- id: perron-method
+  term:
+    en: "Perron's method"
+    vi: phương pháp Perron
+  forms:
+    en: [Perron method]
+    vi: [phương pháp của Perron]
+  home: N9/04-green-poisson/06-pgn-perron
+  prerequisites: [dirichlet-problem, poisson-kernel-ball]
+  mathlib: none
+- id: regular-boundary-point
+  term:
+    en: regular boundary point
+    vi: điểm biên chính quy
+  forms:
+    en: [regular boundary points]
+    vi: [các điểm biên chính quy]
+  home: N9/04-green-poisson/06-pgn-perron
+  prerequisites: [perron-method]
+  mathlib: none
+
+# N8 Fourier Analysis, Chapter 12: First applications to differential equations.
+- id: heat-kernel
+  term:
+    en: heat kernel
+    vi: nhân nhiệt
+  forms:
+    en: [heat kernels]
+    vi: [các nhân nhiệt]
+  home: N8/12-applications-to-differential-equations/02-fpde-heat
+  prerequisites: [heat-equation, fourier-transform]
+- id: wave-equation
+  term:
+    en: wave equation
+    vi: phương trình sóng
+  home: N8/12-applications-to-differential-equations/03-fpde-wave
+  prerequisites: [laplacian, fourier-transform-distribution]
+- id: poisson-kernel-half-plane
+  term:
+    en: Poisson kernel for the half-plane
+    vi: nhân Poisson cho nửa mặt phẳng
+  home: N8/12-applications-to-differential-equations/04-fpde-half-plane
+  prerequisites: [poisson-kernel, fourier-transform]
+- id: fourier-multiplier
+  term:
+    en: Fourier multiplier
+    vi: nhân tử Fourier
+  forms:
+    en: [Fourier multipliers]
+    vi: [các nhân tử Fourier]
+  home: N8/12-applications-to-differential-equations/05-fpde-multipliers
+  prerequisites: [fourier-transform-distribution, temperate-growth]
+  mathlib: TemperedDistribution.fourierMultiplierCLM
+- id: free-schrodinger-equation
+  term:
+    en: free Schrödinger equation
+    vi: phương trình Schrödinger tự do
+  home: N8/12-applications-to-differential-equations/06-fpde-schrodinger
+  prerequisites: [laplacian, fourier-multiplier]

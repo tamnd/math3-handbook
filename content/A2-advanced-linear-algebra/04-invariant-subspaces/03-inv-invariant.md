@@ -8,6 +8,9 @@ From now on, $T$ is an operator on $V$: a linear map from $V$ to $V$. An eigenve
 A subspace $U$ of $V$ is an **invariant subspace** of $T$, or is invariant under $T$, when $Tu$ is in $U$ for each $u$ in $U$.
 :::
 
+::: lean def:inv-invariant-subspace
+:::
+
 ::: example ex:inv-first-invariant (First examples)
 1. The subspaces $\{0\}$ and $V$ are invariant under each operator.
 2. The kernel $\ker T$ is invariant: for $u$ in $\ker T$, $Tu = 0$ is in $\ker T$.
@@ -45,6 +48,9 @@ Chapter 7 calls $U$ the cyclic subspace of $v$ and builds the rational canonical
 Let $U$ be invariant under $T$. The **restriction** of $T$ to $U$ is the operator $T|_U \colon U \to U$ given by $T|_U(u) = Tu$.
 :::
 
+::: lean def:inv-restriction
+:::
+
 The restriction is linear because $T$ is, and it is an operator on $U$ because $U$ is invariant. Its eigenvectors are the eigenvectors of $T$ that lie in $U$. In the opening example, the restriction of $A$ to the plane $z = 0$ has the matrix $\begin{bmatrix} 1 & -1 \\ 1 & 1 \end{bmatrix}$ in the basis $e_1, e_2$.
 
 ::: example ex:inv-rotations (Rotations)
@@ -70,6 +76,9 @@ If $U$ and $W$ are invariant under $T$, then $U + W$ and $U \cap W$ are invarian
 
 ::: proof
 $T(u + w) = Tu + Tw$ is in $U + W$. If $v$ is in $U$ and in $W$, then $Tv$ is in both. For $u$ in $U$, $(T - \lambda I)u = Tu - \lambda u$ is in $U$, and $T^2 u = T(Tu)$ is in $U$.
+:::
+
+::: lean prop:inv-sum-intersection
 :::
 
 ::: pitfall pit:inv-not-fixed (Invariant does not mean fixed)

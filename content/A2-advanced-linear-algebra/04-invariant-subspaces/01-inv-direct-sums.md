@@ -8,6 +8,9 @@ A1, @sec:subspace-sums, joined two subspaces $U$ and $W$ into the sum $U + W$, a
 Let $V_1, \dots, V_k$ be subspaces of $V$. Their sum $V_1 + \dots + V_k$ is the set of all vectors $v_1 + \dots + v_k$ with $v_j$ in $V_j$ for each $j$. The sum is a **direct sum of subspaces** when each vector of it can be written as $v_1 + \dots + v_k$, with $v_j$ in $V_j$, in only one way. Then we write the sum as $V_1 \oplus \dots \oplus V_k$, and call $v_j$ the part of the vector in $V_j$.
 :::
 
+::: lean def:inv-direct-sum-family
+:::
+
 The sum is a subspace: it contains $0 = 0 + \dots + 0$, and sums and multiples of vectors of this form have the same form. For $k = 2$ the definition is the direct sum of A1. The next theorem gives five ways to test a sum. The third one is the test of A1, applied to one subspace at a time.
 
 ::: theorem thm:inv-direct-sum-many (Tests for a direct sum)
@@ -56,6 +59,9 @@ So far the subspaces lived in one space $V$. We can also start with spaces that 
 Let $V_1, \dots, V_k$ be vector spaces over $F$. Their **external direct sum** $V_1 \oplus \dots \oplus V_k$ is the set of lists $(v_1, \dots, v_k)$ with $v_j$ in $V_j$, with the sum and the multiples taken entry by entry.
 :::
 
+::: lean def:inv-external-direct-sum
+:::
+
 Each rule of a vector space holds entry by entry, so the external direct sum is a vector space, with zero $(0, \dots, 0)$. The space $F^n$ is the external direct sum of $n$ copies of $F$. If $\mathcal{B}_j$ is a basis of $V_j$, the lists with one entry from $\mathcal{B}_j$ and all other entries $0$ form a basis. So the dimension is $\dim V_1 + \dots + \dim V_k$.
 
 ::: proposition prop:inv-internal-external (Internal and external sums)
@@ -64,6 +70,9 @@ Let $V_1, \dots, V_k$ be subspaces of $V$. The map $\sigma(v_1, \dots, v_k) = v_
 
 ::: proof
 The map is linear because the sum in $V$ is. Its image is the set of all sums $v_1 + \dots + v_k$. Its kernel is the set of lists with $v_1 + \dots + v_k = 0$. A linear map is one-to-one exactly when its kernel is $\{0\}$, and the kernel is $\{0\}$ exactly when test 2 holds.
+:::
+
+::: lean prop:inv-internal-external
 :::
 
 So a direct sum of subspaces is a copy of the external direct sum, by the map $\sigma$. This is why both get the same symbol $\oplus$. In the rest of the book, the context says which one we mean.

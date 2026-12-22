@@ -244,7 +244,7 @@ year: 4
 prereqs: [A7, G1]
 pages: 450
 msc: [14A, 14H, 14N]
-status: planned
+status: writing
 ```
 
 **Why read it.** The solutions of polynomial equations form shapes with their own geometry. This volume teaches you to work with these varieties: to find their dimension, to see where they are singular and to count their intersections, up to the 27 lines on every smooth cubic surface.

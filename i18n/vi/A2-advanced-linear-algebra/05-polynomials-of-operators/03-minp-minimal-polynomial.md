@@ -1,7 +1,7 @@
 ---
 title: Đa thức tối tiểu
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/03-minp-minimal-polynomial.md
-source_hash: "b5560f78"
+source_hash: "a4b97bd5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,8 +16,14 @@ Cho $m$ là một đa thức chuẩn hóa có bậc nhỏ nhất trong các đa 
 Nếu $p = qm$ thì $p(T) = q(T) m(T) = 0$. Ngược lại, cho $p(T) = 0$ và thực hiện phép chia: $p = qm + r$ với $\deg r < \deg m$. Khi đó $r(T) = p(T) - q(T) m(T) = 0$, nên $r$ triệt tiêu $T$. Theo cách chọn $m$, $r = 0$. Nếu $m'$ là một đa thức chuẩn hóa thứ hai cùng bậc triệt tiêu $T$ thì $m \mid m'$, và hai đa thức chuẩn hóa cùng bậc với $m \mid m'$ thì bằng nhau.
 :::
 
+::: lean lem:minp-killing
+:::
+
 ::: definition def:minp-minimal-polynomial (Đa thức tối tiểu)
 **Đa thức tối tiểu** $m_T$ của $T$ là đa thức chuẩn hóa có bậc nhỏ nhất với $m_T(T) = 0$. Đa thức tối tiểu $m_A$ của một ma trận vuông $A$ được định nghĩa theo cùng cách.
+:::
+
+::: lean def:minp-minimal-polynomial
 :::
 
 Các ma trận đồng dạng có cùng đa thức tối tiểu, vì $p(S^{-1} A S) = S^{-1} p(A) S$. Vậy $m_T$ là đa thức tối tiểu của ma trận của $T$ trong một cơ sở bất kỳ. Bậc của $m_T$ ít nhất là $1$, vì $V \neq \{0\}$ nên $I \neq 0$.
@@ -48,6 +54,9 @@ Phần 1 là phép đếm số chiều ở trên cùng với @lem:minp-killing. 
 
 ::: definition def:minp-nilpotent (Toán tử lũy linh)
 Một toán tử $N$ là một **toán tử lũy linh** khi $N^k = 0$ với một $k \geq 1$ nào đó.
+:::
+
+::: lean def:minp-nilpotent
 :::
 
 Nếu $N^k = 0$ thì $m_N$ chia hết $x^k$, nên $m_N = x^j$ với một $j \leq k$ nào đó. Theo phần 2 của @thm:minp-minimal-polynomial, trị riêng duy nhất của $N$ là $0$. Mục tiếp theo chỉ ra rằng $j \leq n$, nên $N^n = 0$ với mọi $N$ lũy linh trên một không gian số chiều $n$. Phép dịch và phép lấy đạo hàm của @ex:minp-nilpotent-shift là lũy linh với $j = n$.

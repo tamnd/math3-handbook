@@ -9,4 +9,4 @@ year: 1972
 pages: 652-656
 doi: 10.1109/tit.1972.1054893
 open: false
-note: Constructs the first explicit family of binary codes whose rate and relative distance both stay above zero as the length grows.
+note: Constructs a family of binary codes whose rate and relative distance both stay above zero as the length grows, among the first explicit families of this kind.
