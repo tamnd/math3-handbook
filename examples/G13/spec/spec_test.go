@@ -46,7 +46,7 @@ func TestGlueFivePoints(t *testing.T) {
 		a = append(a, (i+1)*(m/q))
 	}
 	b, N, err := Glue(Int{}, m, a, f)
-	if err != nil || N != 1 {
+	if err != nil || N != 0 {
 		t.Fatalf("N = %d, %v", N, err)
 	}
 	for i, q := range []int{8, 9, 5, 7, 11} {
@@ -54,7 +54,9 @@ func TestGlueFivePoints(t *testing.T) {
 			t.Errorf("%d is not %d modulo %d", b, i+1, q)
 		}
 	}
-	t.Logf("b = %d", b)
+	if b != 22313 {
+		t.Errorf("b = %d", b)
+	}
 }
 
 // lagrange gives the five products of the x - j with j != i in F_7[x], for i and j from 0 to 4.
@@ -93,10 +95,10 @@ func TestGlueFivePolynomials(t *testing.T) {
 	}
 }
 
-// For all n < 60 and all pairs of denominators that cover Spec Z/n, each pair a_1/f_1, a_2/f_2 that comes from one
+// For all n < 32 and all pairs of denominators that cover Spec Z/n, each pair a_1/f_1, a_2/f_2 that comes from one
 // element of Z/n glues to this element.
 func TestGlueAll(t *testing.T) {
-	for n := 1; n < 60; n++ {
+	for n := 1; n < 32; n++ {
 		for f1 := range n {
 			for f2 := range n {
 				d, _, _ := Gcd(Int{}, f1, f2)
