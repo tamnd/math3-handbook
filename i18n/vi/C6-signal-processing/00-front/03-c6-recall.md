@@ -1,20 +1,20 @@
 ---
 title: "Những gì C6 nhắc lại từ các cuốn trước"
 source: content/C6-signal-processing/00-front/03-c6-recall.md
-source_hash: "3c6a1f9f"
+source_hash: "10be274a"
 translator: agent
 reviewed_by: ""
 ---
 
-Cuốn sách này không định nghĩa lại những gì N8, C3, P1, C4 và phần còn lại của bao đóng của nó đã định nghĩa. Trang này liệt kê những gì nó nhắc lại, mỗi nhóm ý tưởng một đoạn ngắn, theo thứ tự các chương dùng chúng lần đầu. Mỗi đoạn nêu các nhãn của những cuốn trước, nên bạn có thể mở chính định nghĩa hay định lý đó. Trang này kết thúc bằng năm tín hiệu đi suốt cuốn sách. Một chương trình Python ngắn đã kiểm tra các con số của những tín hiệu này.
+Cuốn sách này không định nghĩa lại những gì N8, C3, P1, C4 và phần còn lại của bao đóng của nó đã định nghĩa. Trang này liệt kê những kết quả chính mà nó nhắc lại, mỗi nhóm ý tưởng một đoạn ngắn, theo thứ tự các chương dùng chúng lần đầu. Mỗi đoạn nêu các nhãn của những cuốn trước, nên bạn có thể mở chính định nghĩa hay định lý đó. Trang này kết thúc bằng bốn tín hiệu và một bộ lọc đi suốt cuốn sách. Một chương trình Python ngắn đã kiểm tra các con số của chúng.
 
 ## Dùng từ Chương 1 trở đi
 
-**Biến đổi Fourier trên đường thẳng.** Với $f \in L^1(\mathbb{R})$, biến đổi Fourier là $\hat f(\xi) = \int f(x)\, e^{-2\pi i x\xi}\, dx$ (@def:ftr-fourier-transform). Dời $f$ đi một đoạn $h$ thì $\hat f(\xi)$ được nhân với $e^{-2\pi i h\xi}$, và một thừa số $e^{2\pi i x\eta}$ dời $\hat f$ đi một đoạn $\eta$ (@prop:ftr-rules). Biến đổi của tích chập của hai hàm khả tích là tích của hai biến đổi (@thm:ftr-convolution). Hàm Gauss $e^{-\pi x^2}$ là biến đổi của chính nó (@thm:ftr-gaussian). Nếu $f$ và $\hat f$ đều khả tích thì $f(x) = \int \hat f(\xi)\, e^{2\pi i x\xi}\, d\xi$ với hầu hết $x$ (@thm:ftr-inversion).
+**Biến đổi Fourier trên đường thẳng.** Với $f \in L^1(\mathbb{R})$, biến đổi Fourier là $\hat f(\xi) = \int f(x)\, e^{-2\pi i x\xi}\, dx$ (@def:ftr-fourier-transform). Dời $f$ đi một đoạn $h$ thì $\hat f(\xi)$ được nhân với $e^{-2\pi i h\xi}$, và một thừa số $e^{2\pi i x\eta}$ dời $\hat f$ đi một đoạn $\eta$ (@prop:ftr-rules). Biến đổi của tích chập của hai hàm khả tích là tích của hai biến đổi (@thm:ftr-convolution). Hàm Gauss $e^{-\pi x^2}$ là biến đổi của chính nó (@thm:ftr-gaussian). Nếu $f$ và $\hat f$ đều khả tích thì $f(x) = \int \hat f(\xi)\, e^{2\pi i x\xi}\, d\xi$ với hầu hết $x$ (@thm:ftr-inversion). Tất cả điều này cũng đúng trên $\mathbb{R}^n$, với $x \cdot \xi$ thay cho $x\xi$, và các Chương 6 đến 8 dùng nó trong mặt phẳng.
 
 **Phép biến đổi trong $L^2$.** Phép biến đổi trên không gian Schwartz (@def:ftr-schwartz) có đúng một mở rộng liên tục lên $L^2(\mathbb{R})$ (@def:plch-transform-l2). Mở rộng này tuyến tính, là toàn ánh và giữ nguyên tích vô hướng, nên $\|\mathcal{F}f\|_2 = \|f\|_2$ (@thm:plch-plancherel). Với $f \in L^2(\mathbb{R})$, tự tương quan tại $x$ bằng $\int |\mathcal{F}f(\xi)|^2 e^{2\pi i x\xi}\, d\xi$ (@prop:plch-autocorrelation).
 
-**Chuỗi Fourier trong $L^2$.** Mỗi dãy $(c_n)$ có tổng bình phương hữu hạn là dãy hệ số Fourier của đúng một hàm trong $L^2(\mathbb{T})$, và ánh xạ giữa hai không gian giữ nguyên chuẩn (@thm:ltwo-riesz-fischer). Chương 1 đọc nó theo chiều ngược lại: một tín hiệu có năng lượng hữu hạn có một biến đổi $\hat x(\omega)$ trong $L^2$ của một chu kỳ.
+**Chuỗi Fourier trong $L^2$.** Mỗi dãy $(c_n)$ có tổng bình phương hữu hạn là dãy hệ số Fourier của đúng một hàm trong $L^2(\mathbb{T})$, và ánh xạ giữa hai không gian giữ nguyên chuẩn (@thm:ltwo-riesz-fischer). Vậy một tín hiệu $x$ có năng lượng hữu hạn cho một hàm $\hat x(\omega) = \sum_n x[n]\, e^{-in\omega}$ trong $L^2$ của một chu kỳ. Số $x[n]$ là hệ số Fourier có chỉ số $-n$ của hàm đó.
 
 **Không gian Hilbert.** Một phiếm hàm tuyến tính bị chặn trên một không gian Hilbert là tích vô hướng với một vectơ cố định (@thm:hilb-riesz-frechet). Một họ trực chuẩn là một hệ trực chuẩn đầy đủ khi chỉ có $0$ trực giao với cả họ (@def:hilb-complete-system). Khi đó mỗi vectơ là tổng của các phần của nó dọc theo họ, và tổng bình phương các hệ số bằng bình phương chuẩn của nó (@thm:hilb-parseval).
 
@@ -22,7 +22,7 @@ Cuốn sách này không định nghĩa lại những gì N8, C3, P1, C4 và ph�
 
 **Giới hạn Banach.** Một giới hạn Banach là một phiếm hàm tuyến tính trên các dãy bị chặn $x_1, x_2, \dots$, không đổi khi bỏ số hạng đầu tiên. Nó không âm trên các dãy không âm và nhận giá trị $1$ tại dãy hằng $1$ (@def:hahn-banach-limit). Các giới hạn Banach tồn tại, và mỗi giới hạn như vậy trùng với giới hạn thông thường trên các dãy hội tụ (@thm:hahn-banach-limit-exists). Chương 1 dùng một giới hạn Banach để dựng một hệ mà không tích chập nào mô tả được.
 
-**Kỳ vọng, phương sai và hiệp phương sai.** P1 đã định nghĩa kỳ vọng (@def:expectation-discrete), phương sai (@def:variance), tính độc lập (@def:independent-random-variables), và hiệp phương sai cùng với từ không tương quan (@def:covariance). Phương sai của một tổng bằng tổng các phương sai khi các biến không tương quan từng đôi (@thm:variance-of-sum). Hệ số tương quan của hai biến ngẫu nhiên là hiệp phương sai của chúng chia cho tích hai độ lệch chuẩn (@def:correlation). Tương quan của hai tín hiệu trong Chương 1 là một khái niệm khác, và mỗi lần cuốn sách đều nói nó dùng khái niệm nào.
+**Kỳ vọng, phương sai và hiệp phương sai.** P1 đã định nghĩa kỳ vọng, cho các biến rời rạc (@def:expectation-discrete), cho các mật độ (@def:expectation-density) và trong trường hợp tổng quát (@def:expectation-general). Cuốn đó cũng định nghĩa phương sai (@def:variance), tính độc lập (@def:independent-random-variables), và hiệp phương sai cùng với từ không tương quan (@def:covariance). Phương sai của một tổng bằng tổng các phương sai khi các biến không tương quan từng đôi (@thm:variance-of-sum). Hệ số tương quan của hai biến ngẫu nhiên có phương sai hữu hạn và dương là hiệp phương sai của chúng chia cho tích hai độ lệch chuẩn (@def:correlation). Tương quan của hai tín hiệu trong Chương 1 là một khái niệm khác, và mỗi lần cuốn sách đều nói nó dùng khái niệm nào.
 
 **Đêxiben.** Một công suất $P_1$ cao hơn một công suất $P_2$ là $10 \log_{10}(P_1/P_2)$ đêxiben (@def:lsc-decibel). Một bộ lọc nhân biên độ của một âm với $g$ thì nhân công suất của âm đó với $g^2$. Vì vậy độ lợi của nó là $20 \log_{10} g$ đêxiben.
 
@@ -38,33 +38,35 @@ Cuốn sách này không định nghĩa lại những gì N8, C3, P1, C4 và ph�
 
 ## Dùng từ Chương 3 trở đi
 
-**Biến đổi Fourier rời rạc.** A2 đã định nghĩa nó với thừa số $1/\sqrt N$ (@def:cip-dft). Ở dạng đó nó là một ma trận unita (@prop:cip-dft-unitary). N8 có cùng đẳng thức trên mọi nhóm abel hữu hạn (@thm:fagr-plancherel). Cuốn sách này viết phép biến đổi không có thừa số, nên $\sum_k |X[k]|^2 = N \sum_n |x[n]|^2$.
+**Biến đổi Fourier rời rạc.** A2 đã định nghĩa nó với thừa số $1/\sqrt N$ (@def:cip-dft). Ở dạng đó nó là một ma trận unita (@prop:cip-dft-unitary), nên nó giữ nguyên tổng bình phương các độ lớn. N8 đặt thừa số $1/|G|$ vào phép biến đổi trên một nhóm abel hữu hạn $G$, và ở đó $\frac{1}{|G|} \sum_x |f(x)|^2 = \sum_\chi |\hat f(\chi)|^2$ (@thm:fagr-plancherel). Cuốn sách này viết phép biến đổi không có thừa số, nên $\sum_k |X[k]|^2 = N \sum_n |x[n]|^2$.
 
 **Phép biến đổi nhanh.** Với $N$ chẵn, một phép biến đổi có độ dài $N$ được lấy từ hai phép biến đổi có độ dài $N/2$, cho các số hạng có chỉ số chẵn và có chỉ số lẻ (@thm:fagr-fft, @alg:fagr-fft). Với $N = 2^p$, việc này cần $\frac N2 \log_2 N$ phép toán cánh bướm, mỗi phép gồm một phép nhân phức và hai phép cộng phức (@def:tgi-butterfly, @thm:tgi-fft-count).
 
 **Tích chập vòng.** Biến đổi của tích chập vòng (@def:tgi-circular-convolution) của hai danh sách có độ dài $N$ là tích của hai biến đổi, theo từng phần tử (@thm:tgi-convolution). Nếu hai danh sách có độ dài $L$ và $M$, và ta thêm các số không để cả hai có độ dài $N \ge L + M - 1$, thì tích chập vòng chứa tích chập thông thường (@prop:tgi-zero-padding). Một ánh xạ tuyến tính của các hàm trên một nhóm abel hữu hạn giao hoán với mọi phép tịnh tiến đúng khi nó là một tích chập, và khi đó mọi đặc trưng là một vectơ riêng (@prop:fagr-circulant).
 
-**Chồng phổ trong các hệ số.** Cho $f(x) = \sum_k c_k e^{ikx}$ với tổng các $|c_k|$ hữu hạn. Hệ số mà ta tính từ $N$ mẫu cách đều là $\sum_m c_{k + mN}$ (@thm:tgi-aliasing).
+**Chồng phổ trong các hệ số.** Cho $f(x) = \sum_k c_k e^{ikx}$ với tổng các $|c_k|$ hữu hạn. Lấy $N$ mẫu của $f$ tại các điểm $2\pi j/N$, và gọi $X[k]$ là biến đổi rời rạc của chúng. Khi đó $\frac1N X[k] = \sum_m c_{k + mN}$ (@thm:tgi-aliasing).
 
 **Nhân Dirichlet.** Nhân này là $D_N(t) = \sum_{n=-N}^{N} e^{int}$ (@def:fejr-dirichlet-kernel). Chương 3 gặp các bản sao đã dời của những tổng như vậy trong biến đổi của các cửa sổ.
 
-**Gradient liên hợp.** Với một ma trận đối xứng xác định dương có số điều kiện $\kappa > 1$, sai số theo chuẩn năng lượng sau $k$ bước không vượt quá $2\sigma^k$ lần sai số ban đầu, với $\sigma = (\sqrt\kappa - 1)/(\sqrt\kappa + 1)$ (@alg:cgm-cg, @cor:cgm-kappa-bound). Các giá trị riêng tụ thành cụm thì có lợi: nếu mọi giá trị riêng nằm gần một trong $m$ tâm dương thì $m$ bước đã làm cho sai số nhỏ (@prop:cgm-cluster). Một bộ tiền điều kiện $M$ thay các giá trị riêng của $A$ bằng các giá trị riêng của $M^{-1}A$ (@def:itm-preconditioner, @alg:pcd-pcg). Nếu $c_1\, x^{\mathsf T}Mx \le x^{\mathsf T}Ax \le c_2\, x^{\mathsf T}Mx$ với mọi $x$, trong đó $0 < c_1 \le c_2$ và $A$, $M$ đối xứng xác định dương, thì các giá trị riêng này nằm trong $[c_1, c_2]$ (@thm:pcd-equivalence).
+**Gradient liên hợp.** Số điều kiện của một ma trận khả nghịch là $\kappa = \|A\|_2\, \|A^{-1}\|_2$ (@def:condition-number). Với một ma trận đối xứng xác định dương có $\kappa > 1$, sai số theo chuẩn năng lượng sau $k$ bước không vượt quá $2\sigma^k$ lần sai số ban đầu, với $\sigma = (\sqrt\kappa - 1)/(\sqrt\kappa + 1)$ (@alg:cgm-cg, @cor:cgm-kappa-bound). Các giá trị riêng tụ thành cụm thì có lợi. Giả sử mỗi giá trị riêng $\lambda$ thỏa $|\lambda - c_i| \le \delta c_i$ với một trong $m$ tâm $c_i > 0$, trong đó $0 < \delta < 1$. Khi đó sau $m$ bước, sai số không vượt quá $C\delta$ lần sai số ban đầu, và $C$ phụ thuộc vào các giá trị riêng và các tâm (@prop:cgm-cluster). Một bộ tiền điều kiện $M$ thay các giá trị riêng của $A$ bằng các giá trị riêng của $M^{-1}A$ (@def:itm-preconditioner, @alg:pcd-pcg). Nếu $c_1\, x^{\mathsf T}Mx \le x^{\mathsf T}Ax \le c_2\, x^{\mathsf T}Mx$ với mọi $x$, trong đó $0 < c_1 \le c_2$ và $A$, $M$ đối xứng xác định dương, thì các giá trị riêng này nằm trong $[c_1, c_2]$ (@thm:pcd-equivalence).
 
 **Sai số làm tròn.** Đơn vị làm tròn $u$ chặn sai số tương đối của một phép toán (@def:flp-unit-roundoff). Một tích của $n$ thừa số $(1 + \delta_i)^{\pm 1}$ với $|\delta_i| \le u$ và $nu < 1$ có dạng $1 + \theta$ với $|\theta| \le nu/(1 - nu)$ (@lem:bks-gamma-rules). Một thuật toán ổn định ngược khi đầu ra của nó là đáp án đúng cho dữ liệu với một thay đổi tương đối nhỏ (@def:nla-backward-stable).
 
-**Phân phối chuẩn và phân phối mũ.** Nếu $X$ có phân phối chuẩn với trung bình $\mu$ và phương sai $\sigma^2$, và $a \ne 0$, thì $aX + b$ có phân phối chuẩn với trung bình $a\mu + b$ và phương sai $a^2\sigma^2$ (@def:normal-law, @thm:normal-affine). Phân phối mũ với tham số $\lambda$ có mật độ $\lambda e^{-\lambda x}$ với $x \ge 0$ (@def:exponential-law). Chương 3 tìm thấy nó trong phổ của nhiễu trắng.
+**Phân phối chuẩn và phân phối mũ.** Nếu $X$ có phân phối chuẩn với trung bình $\mu$ và phương sai $\sigma^2$, và $a \ne 0$, thì $aX + b$ có phân phối chuẩn với trung bình $a\mu + b$ và phương sai $a^2\sigma^2$ (@def:normal-law, @thm:normal-affine). Phân phối mũ với tham số $\lambda$ có mật độ $\lambda e^{-\lambda x}$ với $x \ge 0$ (@def:exponential-law). Chương 3 tìm thấy nó trong phổ của nhiễu trắng có các giá trị chuẩn.
+
+**Đại số Wiener.** Đó là tập các hàm $\sum_n c_n e^{int}$ với $\sum_n |c_n| < \infty$ (N7, Mục 11.1). Nếu một hàm như vậy không có không điểm thì $1/f$ cũng thuộc tập đó (@thm:gelf-wiener). Chương 3 dùng tập này cho các hệ Toeplitz.
 
 ## Dùng từ Chương 4 trở đi
 
 **Hiện tượng Gibbs.** Sóng vuông nhảy từ $-1$ lên $1$. Giá trị lớn nhất của các tổng riêng Fourier của nó dần đến $1.17898$ khi số số hạng tăng, chứ không dần đến $1$ (@thm:fejr-gibbs). Vậy phần vọt lố luôn ở gần 9 phần trăm của bước nhảy. Chương 4 gặp nó trong mọi bộ lọc bị cắt đột ngột.
 
-**Tích chập trên đường tròn.** Với $f$ và $g$ khả tích trên đường tròn, các hệ số Fourier của $f * g$ là tích của các hệ số của $f$ và của $g$ (@def:fser-convolution, @thm:fser-convolution).
+**Tích chập trên đường tròn.** Với $f$ và $g$ khả tích trên đường tròn, đặt $(f * g)(x) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(x - y)\, g(y)\, dy$. Khi đó các hệ số Fourier của $f * g$ là tích của các hệ số của $f$ và của $g$ (@def:fser-convolution, @thm:fser-convolution).
 
-**Định lý đồng nhất.** Hai hàm chỉnh hình trên một miền mà trùng nhau trên một tập có điểm giới hạn trong miền đó thì bằng nhau (@thm:cif-identity). Chương 4 dùng nó để chỉ ra rằng không bộ lọc nhân quả ổn định nào loại bỏ được cả một dải tần.
+**Định lý đồng nhất.** Hai hàm chỉnh hình trên một miền mà trùng nhau trên một tập có điểm giới hạn trong miền đó thì bằng nhau (@thm:cif-identity). Chương 4 dùng nó để chỉ ra rằng một bộ lọc nhân quả ổn định loại bỏ cả một dải tần thì là bộ lọc không.
 
-**Đa thức tốt nhất.** Cho $f$ liên tục trên $[a, b]$, và cho $p$ là một đa thức bậc không quá $n$. Sai số lớn nhất $|f - p|$ nhỏ nhất có thể đúng khi $f - p$ đạt độ lớn cực đại với dấu xen kẽ tại $n + 2$ điểm của đoạn đó, và $p$ như vậy là duy nhất (@thm:bap-equioscillation). Một sai số có dấu xen kẽ tại $n + 2$ điểm cho một cận dưới đúng với mọi đa thức bậc đó (@prop:bap-de-la-vallee-poussin). Chương 4 mở rộng cả hai kết quả cho một hợp các đoạn và cho các trọng số.
+**Đa thức tốt nhất.** Cho $f$ liên tục trên $[a, b]$, và cho $p$ là một đa thức bậc không quá $n$. Sai số lớn nhất $|f - p|$ nhỏ nhất có thể đúng khi $f - p$ đạt độ lớn cực đại với dấu xen kẽ tại $n + 2$ điểm của đoạn đó, và $p$ như vậy là duy nhất (@thm:bap-equioscillation). Một sai số có dấu xen kẽ tại $n + 2$ điểm cho một cận dưới đúng với mọi đa thức bậc đó (@prop:bap-de-la-vallee-poussin). Thuật toán Remez tìm các điểm này theo từng bước (C1, Mục 4.4). Chương 4 mở rộng cả ba cho một hợp các đoạn và cho các trọng số.
 
-**Bình phương tối thiểu.** Vectơ làm cho $\|Ax - b\|_2$ nhỏ nhất thỏa hệ phương trình chuẩn $A^{\mathsf T}Ax = A^{\mathsf T}b$ (@def:normal-equations). C3 tính nó bằng một phân tích QR mà không lập $A^{\mathsf T}A$ (@alg:qrl-lsq).
+**Bình phương tối thiểu.** Một vectơ $x$ làm cho $\|Ax - b\|_2$ nhỏ nhất đúng khi nó thỏa hệ phương trình chuẩn $A^{\mathsf T}Ax = A^{\mathsf T}b$ (@def:normal-equations, @thm:normal-equations). Nếu các cột của $A$ độc lập tuyến tính thì có đúng một vectơ như vậy. C3 tính nó bằng một phân tích QR mà không lập $A^{\mathsf T}A$ (@alg:qrl-lsq).
 
 **Các bước theo một gradient có nhiễu.** Phương pháp hạ gradient ngẫu nhiên đi mỗi bước theo gradient của một số hạng của một tổng, chọn ngẫu nhiên (@def:sgd-method). Bộ lọc biết học của Chương 4 cũng làm như vậy, mỗi lần với một mẫu.
 
@@ -88,7 +90,7 @@ Cuốn sách này không định nghĩa lại những gì N8, C3, P1, C4 và ph�
 
 **Hệ Haar.** Các hàm Haar lập thành một hệ trực chuẩn đầy đủ của $L^2[0, 1]$, và một tổng riêng đến một thang mịn cho các trung bình trên những khoảng ngắn (@prop:hilb-haar-complete). Chương 7 chuyển chúng ra cả đường thẳng.
 
-**Tính liên tục Hölder.** Một hàm liên tục Hölder với số mũ $\alpha \in (0, 1]$ khi $|f(x) - f(y)| \le C|x - y|^\alpha$ với một hằng số $C$ và mọi $x, y$ (@def:mcont-holder). Chương 7 đọc số mũ này từ độ lớn của các hệ số sóng con.
+**Tính liên tục Hölder.** Một hàm liên tục Hölder với số mũ $\alpha \in (0, 1]$ khi $|f(x) - f(y)| \le C|x - y|^\alpha$ với một hằng số $C$ và mọi $x, y$ (@def:mcont-holder). Chương 7 chứng minh rằng các hệ số sóng con của một hàm như vậy giảm với một tốc độ phụ thuộc vào $\alpha$, và phát biểu một chiều ngược lại không hoàn toàn.
 
 ## Dùng từ Chương 8 trở đi
 
@@ -100,9 +102,9 @@ Cuốn sách này không định nghĩa lại những gì N8, C3, P1, C4 và ph�
 
 **Chỉnh hóa Tikhonov.** Phương pháp này làm cho $\|Ax - b\|_2^2 + \lambda^2 \|x\|_2^2$ nhỏ nhất với $\lambda > 0$ (@def:svdc-tikhonov). Trong phân tích giá trị kỳ dị, nó nhân phần thứ $i$ của nghiệm với $\sigma_i^2/(\sigma_i^2 + \lambda^2)$, nên nó hoạt động như một bộ lọc (@thm:svdc-filter). Nó có ích khi dữ liệu thỏa điều kiện Picard rời rạc (@def:svdc-picard).
 
-**Đối ngẫu.** Cho $f$ trên $\mathbb{R}^n$ và $g$ trên $\mathbb{R}^m$ là các hàm lồi nhận giá trị thực, và cho $A$ là một ma trận $m \times n$. Nếu cận dưới đúng của $f(x) + g(Ax)$ hữu hạn thì nó bằng giá trị lớn nhất của $-f^*(A^{\mathsf T}y) - g^*(-y)$ (@thm:ldual-fenchel). C4 cũng chứng minh tính đối ngẫu mạnh dưới điều kiện Slater (@thm:ldual-strong-duality).
+**Đối ngẫu.** Cho $f$ trên $\mathbb{R}^n$ và $g$ trên $\mathbb{R}^m$ là các hàm lồi nhận giá trị thực, và cho $A$ là một ma trận $m \times n$. Hàm liên hợp của $f$ là $f^*(y) = \sup_x (\langle y, x\rangle - f(x))$ (@def:cvxf-conjugate). Nếu cận dưới đúng của $f(x) + g(Ax)$ hữu hạn thì nó bằng giá trị lớn nhất của $-f^*(A^{\mathsf T}y) - g^*(-y)$ (@thm:ldual-fenchel). C4 cũng chứng minh tính đối ngẫu mạnh dưới điều kiện Slater (@thm:ldual-strong-duality).
 
-**Các phương pháp gần kề.** Toán tử gần kề của $\lambda f$ đưa $v$ đến điểm làm cho $f(x) + \frac{1}{2\lambda}\|x - v\|^2$ nhỏ nhất (@def:prox-operator). Với một hàm $f$ chính thường, lồi và đóng, vectơ $v$ là tổng các giá trị tại $v$ của các toán tử gần kề của $f$ và của $f^*$ (@prop:prox-moreau-decomposition). Phương pháp gradient gần kề đi một bước gradient cho phần trơn và một bước gần kề cho phần còn lại (@def:prox-gradient-method, @alg:prox-ista). FISTA thêm quán tính (@def:prox-fista, @alg:prox-fista). Cho $f$ lồi và $L$-trơn, cho $g$ chính thường, lồi và đóng, và giả sử $f + g$ có một điểm cực tiểu $x^*$. Khi đó sai số về giá trị của FISTA sau $k$ bước không vượt quá $2L\|x_0 - x^*\|^2/(k + 1)^2$ (@thm:prox-fista-rate). Phương pháp nhân tử hướng luân phiên tách một bài toán thành hai bài toán dễ hơn (@def:prox-admm, @thm:prox-admm-convergence).
+**Các phương pháp gần kề.** Toán tử gần kề của $\lambda f$ đưa $v$ đến điểm làm cho $f(x) + \frac{1}{2\lambda}\|x - v\|^2$ nhỏ nhất (@def:prox-operator). Với một hàm $f$ chính thường, lồi và đóng, vectơ $v$ là tổng các giá trị tại $v$ của các toán tử gần kề của $f$ và của $f^*$ (@prop:prox-moreau-decomposition). Phương pháp gradient gần kề đi một bước gradient cho phần trơn và một bước gần kề cho phần còn lại (@def:prox-gradient-method, @alg:prox-ista). FISTA thêm quán tính (@def:prox-fista), và chương trình của C4 còn khởi động lại quán tính khi giá trị tăng (@alg:prox-fista). Cho $f$ lồi và $L$-trơn, cho $g$ chính thường, lồi và đóng, và giả sử $f + g$ có một điểm cực tiểu $x^*$. Khi đó sai số về giá trị của FISTA không có các lần khởi động lại này, sau $k \ge 1$ bước, không vượt quá $2L\|x_0 - x^*\|^2/(k + 1)^2$ (@thm:prox-fista-rate). Phương pháp nhân tử hướng luân phiên tách một bài toán thành hai bài toán dễ hơn (@def:prox-admm, @thm:prox-admm-convergence).
 
 **Biến phân toàn phần.** Biến phân toàn phần của một hàm trên một đoạn là cận trên đúng của các tổng thay đổi $|f(x_{i+1}) - f(x_i)|$ trên mọi phép chia đoạn (@def:bv-variation). Chương 8 định nghĩa một dạng rời rạc cho các bức ảnh.
 
@@ -116,19 +118,21 @@ Cuốn sách này không định nghĩa lại những gì N8, C3, P1, C4 và ph�
 
 **Các cận cho biến ngẫu nhiên.** Xác suất của một hợp không vượt quá tổng các xác suất (@thm:union-bound). Một biến không âm nhận giá trị ít nhất $a > 0$ với xác suất không quá $\mathbb{E}[X]/a$ (@thm:markov-inequality). Một biến có phương sai hữu hạn lệch khỏi trung bình của nó từ $t > 0$ trở lên với xác suất không quá $\operatorname{Var}(X)/t^2$ (@thm:chebyshev-inequality).
 
+**Không gian null.** Không gian null của một ma trận gồm các $x$ với $Ax = 0$ (@def:null-space). Chương 9 hỏi nó chứa những vectơ thưa nào.
+
 ## Dùng trong Chương 10
 
 **Các chặn dạng mũ.** Hàm sinh mômen của $X$ là $M(t) = \mathbb{E}[e^{tX}]$, với mỗi $t$ mà giá trị này hữu hạn (@def:mgf). Với các biến độc lập, hàm sinh mômen của tổng là tích các hàm sinh mômen (@thm:mgf-sum-independent), vì kỳ vọng của một tích các biến độc lập khả tích là tích các kỳ vọng (@thm:expectation-product-independent). Với phân phối chuẩn, nó bằng $e^{\mu t + \sigma^2t^2/2}$ (@prop:mgf-normal). Chặn Chernoff là $\mathbb{P}(X \ge a) \le e^{-ta}M(t)$ với mỗi $t \ge 0$ mà $M(t) < \infty$ (@thm:chernoff-bound). Với $a \le X \le b$ và trung bình $0$, ta có $M(t) \le e^{t^2(b - a)^2/8}$ (@lem:lln-hoeffding-lemma). Bất đẳng thức Hoeffding chặn các tổng của những biến độc lập bị chặn (@thm:hoeffding).
 
 **Phân phối khi bình phương.** Đó là phân phối gamma với các tham số $\frac k2$ và $\frac12$ (@def:cl-chi-squared), và tổng bình phương của $k$ biến chuẩn tắc độc lập có phân phối này. Chương 10 cần một chặn cho các đuôi của nó.
 
-**Không gian null và lưới.** Không gian null của một ma trận gồm các $x$ với $Ax = 0$ (@def:null-space). Một ε-lưới của một tập là một tập điểm sao cho mỗi điểm của tập ban đầu cách một trong các điểm đó một khoảng nhỏ hơn $\varepsilon$ (@def:cpt-epsilon-net). Chương 10 kiểm tra một ma trận ngẫu nhiên trên một lưới rồi chuyển chặn đó sang cả mặt cầu.
+**Lưới.** Một ε-lưới của một tập là một tập điểm sao cho mỗi điểm của tập ban đầu cách một trong các điểm đó một khoảng nhỏ hơn $\varepsilon$ (@def:cpt-epsilon-net). Chương 10 kiểm tra một ma trận ngẫu nhiên trên một lưới rồi chuyển chặn đó sang cả mặt cầu.
 
 **Ma trận Vandermonde.** Ma trận với các phần tử $x_i^j$ khả nghịch đúng khi các nút của nó khác nhau từng đôi (@def:itp-vandermonde, @prop:itp-vandermonde-det). Phương pháp Prony ở Mục 10.7 dựa trên điều này.
 
 ## Các tín hiệu đi suốt cuốn sách
 
-Năm tín hiệu nhỏ đi suốt cuốn sách.
+Bốn tín hiệu nhỏ và một bộ lọc đi suốt cuốn sách.
 
 - **Âm thuần** 440 Hz, lấy mẫu 8000 lần mỗi giây. Các mẫu của nó lặp lại sau 200 số, tức 11 chu kỳ. Trong một bản ghi gồm 1024 mẫu, nó nằm ở $440 \cdot 1024/8000 = 56.32$ bước của phép biến đổi rời rạc, giữa hai tần số của phép biến đổi. Chương 3 đọc nó từ phép biến đổi.
 - **Bộ lọc đệ quy** $y[n] = 0.9\, y[n-1] + 0.1\, x[n]$. Nó giữ nguyên một hằng số, làm trễ các tín hiệu chậm 9 mẫu, và độ lợi của nó tại $\omega = \pi$ là $1/19$, tức $-25.575$ đêxiben. Chương 1 làm trơn một bản ghi có nhiễu bằng bộ lọc này.

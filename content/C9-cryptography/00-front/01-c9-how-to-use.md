@@ -54,7 +54,7 @@ Each chapter has the same parts.
 8. A summary.
 9. Eighteen exercises on a ladder of four steps, and twenty in Chapter 10. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from research papers. One exercise asks you to compute with the program of the chapter, and one asks you to write a proof in Lean. Every exercise has a solution or a hint.
 
-A few theorems are stated without proof, because their proofs need more than this book can hold. Coppersmith's theorem on small roots in Chapter 5 and the quantum step in Regev's theorem in Chapter 10 are among them. The text marks each of these theorems and says where to find its proof.
+A few theorems are stated without proof, because their proofs need more than this book can hold. Coppersmith's theorem on small roots in Chapter 5, and Minkowski's theorem and the quantum step in Regev's theorem in Chapter 10, are among them. The text marks each of these theorems and says where to find its proof.
 
 Lean is a computer program that checks every step of a proof, and F1, Chapter 12 teaches how to read it. The Lean library Mathlib has finite fields, the Legendre and Jacobi symbols, convergents, the group of an elliptic curve, lattices and Minkowski's theorem. It has no cipher, no security game, no signature and no learning with errors. So the Lean exercises of this book work with the algebra, the counting and the inequalities inside the proofs.
 

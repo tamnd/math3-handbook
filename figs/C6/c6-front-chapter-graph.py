@@ -14,10 +14,10 @@ TITLES = {1: "1 LTI systems", 2: "2 Sampling", 3: "3 DFT and FFT", 4: "4 Filters
           6: "6 Time-frequency", 7: "7 Wavelets", 8: "8 Images", 9: "9 Sparsity", 10: "10 Sparse recovery"}
 PART = {1: "I", 2: "I", 3: "I", 4: "II", 5: "II", 6: "III", 7: "III", 8: "III", 9: "IV", 10: "IV"}
 # The units that each unit uses, from docs/plan/57_c6.md, Section 5. A number is a chapter without the sections that
-# are units of their own, and a string is such a section. "5a" is Sections 5.1, 5.2, 5.4 and 5.5, and "7b" is Sections
+# are units of their own, and a string is such a section. "5a" is Sections 5.1, 5.4 and 5.5, and "7b" is Sections
 # 7.8 and 7.9. "10p" is Prony's method in Section 10.7, and "10i" is the phantom in Section 10.8.
 USES = {"1.1": [], 1: ["1.1"], "1.7": [1], 2: [1], 3: [1, 2], "4.1": [1], "4.7": [1, 3], 4: [1, 3, "4.1", "4.7"],
-        "5.3": [1, "4.1"], "5a": [1, "4.1", "4.7", "5.3"], "5.6": ["5a"], 5: ["5a", "5.6", 4],
+        "5.2": [1], "5.3": [1, "4.1", "5.2"], "5a": [1, "4.1", "4.7", "5.2", "5.3"], "5.6": ["5a"], 5: ["5a", "5.6", 4],
         6: [1, 3], "6.6": [6], 7: [1, 2], "7.7": [7, "5.6"], "7b": [7, "7.7"],
         "8.6": [1, 2], "8.8": [1, 2, "8.6"], 8: [1, 2, 4, "4.7", "8.6", "8.8"],
         "9.1": ["1.1"], "9.2": [7, "9.1"], "9.3": [7, "1.7", "9.1"], "9.4": ["9.1"], "9.7": ["9.4"], "9.8": ["9.7"],
@@ -50,7 +50,7 @@ CORE = chapters(1, 2, 3)
 FILTERS = CORE | chapters(4, 5)
 PATHS = {"core": CORE, "filters": FILTERS, "images": CORE | chapters(4, 8), "wavelets": FILTERS | chapters(6, 7),
          "milestone": {"1.1", "9.1", "9.4", "9.7", "9.8", 10},
-         "one semester": chapters(1, 2, 3, 4) | {"5a", "5.3", "5.6", 6, 7, "7.7"}}
+         "one semester": chapters(1, 2, 3, 4) | {"5a", "5.2", "5.3", "5.6", 6, 7, "7.7"}}
 assert all(closure(p) == p for p in PATHS.values())
 
 

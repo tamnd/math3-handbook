@@ -12,7 +12,7 @@ The ten chapters of this book in four parts, with short titles. The boxes of eac
 
 A phone call, a photograph and a medical scan all reach us as lists of numbers. Between the microphone and the ear, programs remove noise, change the sampling rate and make the lists shorter. The methods look different, but a few ideas carry them all. The first idea is that a linear system which treats all moments alike is, with few exceptions, a convolution, and the Fourier transform turns a convolution into a product. The second idea is that sampling folds the spectrum, so a signal whose frequencies all lie below half the sampling rate can be recovered from its samples. The third idea is that most sounds and pictures need few large numbers when we describe them with the right vectors.
 
-The book follows these ideas in order. Part I studies systems, samples and the fast Fourier transform. Part II designs filters. Part III asks how a signal can be described in time and in frequency at once, builds wavelets, and works on pictures. Part IV studies signals with few nonzero numbers. The milestone of the book is a theorem of compressed sensing from 2006. It says that a vector with few nonzero entries can be recovered exactly from few suitable measurements, by minimizing the sum of the absolute values. Candès, Romberg and Tao, and Donoho, found theorems of this kind. Chapter 10 proves one of them and shows that random matrices satisfy its condition with high probability.
+The book follows these ideas in order. Part I studies systems, samples and the fast Fourier transform. Part II designs filters. Part III asks how a signal can be described in time and in frequency at once, builds wavelets, and works on pictures. Part IV studies signals with few nonzero numbers. The milestone of the book is a theorem of compressed sensing, a subject that began with papers of Candès, Romberg and Tao and of Donoho in 2006. It says that a vector with few nonzero entries can be recovered exactly from few suitable measurements, by minimizing the sum of the absolute values. Chapter 10 proves a later theorem of this kind with a short proof, and shows that random matrices with enough rows satisfy its condition with high probability.
 
 When you finish the book, you can:
 
@@ -22,24 +22,25 @@ When you finish the book, you can:
 - design a filter by a window, by least squares or with the smallest largest error, and compute the best linear filter against noise;
 - pass between a difference equation, its poles and zeros and its frequency response, test stability without finding roots, and factor a power spectrum;
 - compute and invert a short-time Fourier transform, work with frames, and prove that no orthonormal basis of Gabor type is well located in both time and frequency;
-- build an orthonormal wavelet basis from a filter, compute with it in linear time, and prove Daubechies's theorem;
+- build an orthonormal wavelet basis from a filter, compute with it in linear time, and prove that $p$ vanishing moments need a filter with $2p$ taps and that such a filter exists for each $p$ (Daubechies);
 - blur, sharpen, restore and compress an image, and reconstruct a picture from its projections;
 - measure how sparse a signal is, remove noise by a threshold, and prove when greedy methods and $\ell^1$ minimization find the sparsest representation;
-- prove that $\ell^1$ minimization recovers every sparse vector when the matrix has the restricted isometry property with a small enough constant, and prove that random matrices have this property with high probability.
+- prove that $\ell^1$ minimization recovers every sparse vector when the matrix has the restricted isometry property with a small enough constant;
+- prove that random matrices with enough rows have this property with high probability.
 
 ## Who this book is for
 
 The book is for students in the fourth year of university who have finished N8 Fourier Analysis, C3 Numerical Linear Algebra, P1 Probability and C4 Optimization. You need not have studied electrical engineering or image processing. It is also for engineers who want the proofs behind their tools, and for adults who learn on their own. You may study with friends or a class, listen to the filters together and compare the pictures.
 
-From N8 you need the core, which is Chapters 1, 2, 3, 5 and 6. You also need Sections 4.2, 4.5, 4.6, 7.1 to 7.3 and 7.6, Chapter 9, and Sections 11.1, 11.2, 11.6 and 11.7. They hold the Fourier series and the Fourier transform, Plancherel's theorem, the sampling theorem and the transform on finite groups. Chapter 6 starts from Sections 11.1, 11.2 and 11.7, and Section 9.5 uses Section 11.6.
+From N8 you need the core, which is Chapters 1, 2, 3, 5 and 6. You also need Sections 4.2, 4.5, 4.6, 7.1 to 7.3 and 7.6, Chapter 9, and Sections 11.1, 11.2, 11.6 and 11.7. They hold the Fourier series and the Fourier transform, Plancherel's theorem, the sampling theorem and the transform on finite groups. Chapter 6 starts from Sections 11.1, 11.2 and 11.7, and Section 9.5 uses Section 11.6. The path to C6 in N8 does not name Sections 4.2, 11.1, 11.2 and 11.6, so read these four too.
 
-From C3 you need Chapters 1, 2, 4, 5, 12 and 13. They hold condition numbers, rounding errors, least squares, the singular value decomposition and conjugate gradients.
+From C3 you need Chapters 1, 2, 4, 5, 12 and 13. They hold condition numbers, rounding errors, least squares, the singular value decomposition, conjugate gradients and preconditioning.
 
 From P1 you need Chapters 1 to 7, 9 and 10. They hold expectation, variance, the normal law, independence, moment generating functions and the exponential tail bounds. Chapters 1 to 4 and 8 use them for noise and random signals, Chapter 9 for the largest of many noisy numbers, and Chapter 10 for random matrices.
 
 From C4 you need Chapters 1 to 7, 10 and 11. They hold convex functions, linear programs, duality and the proximal methods. Chapter 4 uses the stochastic gradient method, and Chapters 8 to 10 use the others.
 
-The closure of this book also holds N1, N2, N3, N5, N6, N7, C1, A1, A2, D1, F1, F3, G1 and the school volumes except S22. From N5 you need Laurent series, residues and Rouché's theorem for Chapter 5. From N6 and N7 you need the $L^p$ spaces and Hilbert spaces, and from C1 the fast Fourier transform and the approximation of functions by polynomials. N4 Ordinary Differential Equations, C5 Data Analysis and D12 Algorithms are not in the closure. Five link sections point to them: Sections 1.9 and 5.9 to N4, Sections 8.9 and 9.10 to D12, and Section 10.9 to C5. You can skip these link sections. Take the test @sec:c6-are-you-ready first. It takes about 45 minutes. Each answer names the section that teaches the skill. @sec:c6-recall lists what the book recalls from earlier volumes.
+The closure of this book also holds N1, N2, N3, N5, N6, N7, C1, A1, A2, D1, F1, F3, G1 and the school volumes except S22. From N5 you need the identity theorem for Chapter 4, and Laurent series, residues and Rouché's theorem for Chapter 5. From N6 you need the $L^p$ spaces and Fubini's theorem, and from N7 Hilbert spaces, Banach limits and the Wiener algebra. From C1 you need rounding errors, interpolation, the best approximation by polynomials, the fast Fourier transform, preconditioners and linear difference equations. N4 Ordinary Differential Equations, C5 Data Analysis and D12 Algorithms are not in the closure. Five link sections point to them: Sections 1.9 and 5.9 to N4, Sections 8.9 and 9.10 to D12, and Section 10.9 to C5. You can skip these link sections. Take the test @sec:c6-are-you-ready first. Allow about 45 minutes. Each answer names the section that teaches the skill. @sec:c6-recall lists what the book recalls from earlier volumes.
 
 ## How a chapter goes
 
@@ -61,18 +62,18 @@ Lean is a computer program that checks every step of a proof, and F1, Chapter 12
 
 ## How to read
 
-Read with a pencil, and with a program that can draw a graph. When a section describes a filter, find its taps, its gain at the frequencies 0 and $\pi$, and what it does to a jump. When it states a bound, compare the bound with the example that follows. After you read a proof, close the book and write it again in your own words.
+Read with a pencil, and with a program that can draw a graph. When a section describes a filter, find its taps, which are the numbers of its impulse response. Find its gain, the factor for the size of a tone, at the frequencies 0 and $\pi$, and what it does to a jump. When it states a bound, compare the bound with the example that follows. After you read a proof, close the book and write it again in your own words.
 
 The book keeps four rules.
 
-- The same small signals run through the book, and a chapter that uses one meets it before a theorem. There are five of them: a tone of 440 Hz, a recursive filter, a block signal of eight numbers, a noisy record and a vector with 8 nonzero entries. @sec:c6-recall describes each of them.
+- The same small examples run through the book, and a chapter that uses one meets it before a theorem. There are four signals: a tone of 440 Hz, a block signal of eight numbers, a noisy record and a vector with 8 nonzero entries. The fifth example is a recursive filter. @sec:c6-recall describes each of them.
 - A sound, a picture or a computation comes before each definition. Every method of design is followed by a filter with its measured errors, and a bound by a case where you can compare it with the truth.
 - Every number that the text prints is computed again by a Go program, so you can compute it again.
 - Each chapter has 9 or 10 figures, each drawn by a program in the folder `figs/C6`. A figure program that shows a computed fact checks that fact, such as an attenuation, an energy or a count of recovered vectors.
 
 You can check some numbers of the book now. The recursive filter $y[n] = 0.9\, y[n-1] + 0.1\, x[n]$ leaves a constant as it is, and it multiplies the fastest signal $(-1)^n$ by $1/19 = 0.0526316$. If we hold each sample until the next one comes, the spectrum is multiplied by a factor. At half the sampling rate the size of the factor is $2/\pi$, a loss of 3.92 decibels. The block signal $(3, 5, 4, 8, 13, 11, 7, 5)$ has the averages $(4, 6, 12, 6)$, then $(5, 9)$ and then $7$. A vector of length 256 can have its 8 nonzero entries in $\binom{256}{8} = 409663695276000$ different sets of places, and Chapter 10 finds the right set from 64 numbers in an experiment.
 
-The pictures of the book are made by formulas in its own programs: discs, bars, gratings and a phantom of ellipses. So you can make each of them again. Every program that needs randomness takes a seed, so it prints the same numbers each time.
+The pictures of the book are made by formulas in its own programs: discs, bars, gratings and a phantom of ellipses, a test picture that stands for a slice of a body. So you can make each of them again. Every program that needs randomness takes a seed, so it prints the same numbers each time.
 
 ## Notation
 
@@ -102,5 +103,5 @@ You can read the book in order. The paths below are shorter. The program of @fig
 - The path to filters: the core, then Chapters 4 and 5.
 - The path to images: the core, then Chapters 4 and 8.
 - The path to wavelets: the path to filters, then Chapters 6 and 7.
-- The path to the milestone: Section 1.1, Sections 9.1, 9.4, 9.7 and 9.8, and Chapter 10. Leave out Prony's method in Section 10.7, which uses Section 5.3, and the phantom in Section 10.8, which uses Sections 8.6 and 8.8.
+- The path to the milestone: Section 1.1, Sections 9.1, 9.4, 9.7 and 9.8, and Chapter 10. Leave out Prony's method in Section 10.7, which uses Sections 5.2 and 5.3, and the phantom in Section 10.8, which uses Sections 8.6 and 8.8.
 - A course of one semester: Chapters 1 to 4, Sections 5.1 to 5.6, Chapter 6 without Section 6.6, and Sections 7.1 to 7.7.

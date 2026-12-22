@@ -1,12 +1,12 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/C6-signal-processing/99-back/02-c6-where-next.md
-source_hash: "7ae6571e"
+source_hash: "fa0ddafa"
 translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn mô tả được một hệ tuyến tính bằng đáp ứng xung và bằng đáp ứng tần số của nó, và quyết định được nó có ổn định không. Bạn lấy mẫu được một tín hiệu và chặn được phần bị mất, đọc được một phổ tính bằng máy, và thiết kế được một bộ lọc cho một mục đích cho trước. Bạn cắt được một âm thanh thành từng đoạn, dựng được một cơ sở sóng con từ một bộ lọc, và phục hồi hoặc nén được một bức ảnh. Bạn đã chứng minh rằng phép cực tiểu hóa $\ell^1$ tìm ra một vectơ thưa từ ít phép đo khi ma trận có tính đẳng cự hạn chế, và rằng các ma trận ngẫu nhiên có tính chất này. Các kỹ năng này mở ra nhiều con đường.
+Giờ bạn mô tả được một hệ tuyến tính bằng đáp ứng xung và bằng đáp ứng tần số của nó, và quyết định được nó có ổn định không. Bạn lấy mẫu được một tín hiệu và chặn được phần bị mất, đọc được một phổ tính bằng máy, và thiết kế được một bộ lọc cho một mục đích cho trước. Bạn cắt được một âm thanh thành từng đoạn, dựng được một cơ sở sóng con từ một bộ lọc, và phục hồi hoặc nén được một bức ảnh. Bạn đã chứng minh rằng phép cực tiểu hóa $\ell^1$ tìm ra một vectơ thưa từ ít phép đo khi ma trận có tính đẳng cự hạn chế, và rằng các ma trận ngẫu nhiên có đủ nhiều hàng có tính chất này với xác suất cao. Các kỹ năng này mở ra nhiều con đường.
 
 ## C5 Phân tích dữ liệu
 
@@ -22,11 +22,11 @@ Chương 7 đã chỉ ra rằng các sóng con lập thành một cơ sở của
 
 ## N24 Phương trình tích phân
 
-Mục 3.6 đã giải các hệ Toeplitz hữu hạn. N24 là cuốn sách về các phương trình tích phân, và nó nghiên cứu các ma trận Toeplitz vô hạn như những toán tử. Cuốn đó chỉ cần N8 và bao đóng của nó. Cuốn này chưa được viết.
+Mục 3.6 đã giải các hệ Toeplitz hữu hạn. N24 là cuốn sách về các phương trình tích phân, và kế hoạch của nó có các ma trận Toeplitz vô hạn như những toán tử. Cuốn đó chỉ cần N8 và bao đóng của nó. Cuốn này chưa được viết.
 
 ## C24 Lý thuyết điều khiển
 
-Các Chương 1, 4 và 5 coi một hệ là đã cho và định hình đầu ra của nó bằng một bộ lọc. Lý thuyết điều khiển đưa đầu ra trở lại đầu vào để lái hệ. C24 là cuốn sách của bộ sách về chủ đề này. Cuốn này chưa được viết, và cuốn sách bạn đang đọc không khẳng định gì về nội dung của nó.
+Các Chương 1, 4 và 5 coi một hệ là đã cho và định hình đầu ra của nó bằng một bộ lọc. Lý thuyết điều khiển đưa đầu ra trở lại đầu vào để lái hệ. C24 là cuốn sách của bộ sách về chủ đề này. Cuốn đó cần N10, C4 và P4. Cuốn này chưa được viết, và cuốn sách bạn đang đọc không khẳng định gì về nội dung của nó.
 
 ## Chọn một con đường
 

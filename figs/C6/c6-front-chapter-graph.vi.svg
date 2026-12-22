@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="160.65pt" viewBox="0 0 377.57 160.65">
 <!-- figure c6-front-chapter-graph from figs/C6/c6-front-chapter-graph.py, function chapter_graph; fig:c6-chapter-graph -->
-<metadata id="m3-figure">{"name": "c6-front-chapter-graph", "source": "figs/C6/c6-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:c6-chapter-graph"], "sha256": "7c5ba662ab86d92a78b55e004c006697ed98f1fdb6ed11c437d34a714ae40b4a", "alt": "Ten boxes, one for each chapter, and arrows between them. Solid arrows lead from Chapter 1 to 2, from 2 to 3 and 7, from 3 to 4 and 6, and from 4 to 5 and 8. Dashed arrows with numbers of sections lead from 5 to 7, from 7 to 9, and from 5, 8 and 9 to 10. Each box names its part, and the boxes of each part share a color."}</metadata>
+<metadata id="m3-figure">{"name": "c6-front-chapter-graph", "source": "figs/C6/c6-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:c6-chapter-graph"], "sha256": "6b2d150a84335100ec9e3062f8e0d68007f40720f2c87280394e03937b721942", "alt": "Ten boxes, one for each chapter, and arrows between them. Solid arrows lead from Chapter 1 to 2, from 2 to 3 and 7, from 3 to 4 and 6, and from 4 to 5 and 8. Dashed arrows with numbers of sections lead from 5 to 7, from 7 to 9, and from 5, 8 and 9 to 10. Each box names its part, and the boxes of each part share a color."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

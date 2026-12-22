@@ -1,14 +1,14 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/C6-signal-processing/00-front/02-c6-are-you-ready.md
-source_hash: "b4e4e294"
+source_hash: "3334e9ac"
 translator: agent
 reviewed_by: ""
 ---
 
-Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách này dùng từ N8 Giải tích Fourier, C3 Đại số tuyến tính số, P1 Xác suất, C4 Tối ưu hóa, N5 Giải tích phức và A1 Đại số tuyến tính. Nó có 15 câu hỏi, và mỗi câu chỉ cần vài dòng. Hãy làm với một cây bút chì và không dùng máy tính. Hầu hết mọi người cần khoảng 45 phút. Các đáp án ở cuối sách, trong @sec:c6-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
+Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách này dùng từ N8 Giải tích Fourier, C3 Đại số tuyến tính số, P1 Xác suất, C4 Tối ưu hóa, C1 Giải tích số, N5 Giải tích phức và A1 Đại số tuyến tính. Nó có 15 câu hỏi, và mỗi câu chỉ cần vài dòng. Hãy làm với một cây bút chì và không dùng máy tính. Hãy dành khoảng 45 phút. Các đáp án ở cuối sách, trong @sec:c6-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của nó nêu tên trước khi đến chương của cuốn sách này cần mục đó. Các câu 1, 4 và 8 cần từ Chương 1 trở đi, và câu 2 cần từ Chương 2 trở đi. Các câu 3, 5, 7 và 9 cần cho Chương 3, câu 6 cần cho Chương 4, và câu 14 cần cho Chương 5. Các câu 11 đến 13 cần cho các Chương 8 đến 10, và các câu 10 và 15 cần cho các Chương 9 và 10.
+Nếu bạn làm đúng 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của nó nêu tên trước khi đến chương của cuốn sách này cần mục đó. Các câu 1, 4 và 8 cần từ Chương 1 trở đi, và câu 2 cần từ Chương 2 trở đi. Các câu 3, 5, 7 và 9 cần cho Chương 3, câu 6 cần cho Chương 4, và câu 14 cần cho Chương 5. Các câu 11 và 13 cần cho các Chương 8 đến 10, và các câu 10, 12 và 15 cần cho các Chương 9 và 10.
 
 ## Biến đổi Fourier
 

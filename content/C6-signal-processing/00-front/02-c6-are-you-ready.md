@@ -2,9 +2,9 @@
 title: Are you ready?
 ---
 
-This test checks the skills that this book uses from N8 Fourier Analysis, C3 Numerical Linear Algebra, P1 Probability, C4 Optimization, N5 Complex Analysis and A1 Linear Algebra. It has 15 questions, and each one needs only a few lines. Do them with a pencil and no computer. Most people need about 45 minutes. The answers are at the back of the book, in @sec:c6-answers, and each answer names the section that teaches the skill.
+This test checks the skills that this book uses from N8 Fourier Analysis, C3 Numerical Linear Algebra, P1 Probability, C4 Optimization, C1 Numerical Analysis, N5 Complex Analysis and A1 Linear Algebra. It has 15 questions, and each one needs only a few lines. Do them with a pencil and no computer. Allow about 45 minutes. The answers are at the back of the book, in @sec:c6-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 4 and 8 are needed from Chapter 1 on, and question 2 from Chapter 2 on. Questions 3, 5, 7 and 9 are needed for Chapter 3, question 6 for Chapter 4, and question 14 for Chapter 5. Questions 11 to 13 are needed for Chapters 8 to 10, and questions 10 and 15 for Chapters 9 and 10.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 4 and 8 are needed from Chapter 1 on, and question 2 from Chapter 2 on. Questions 3, 5, 7 and 9 are needed for Chapter 3, question 6 for Chapter 4, and question 14 for Chapter 5. Questions 11 and 13 are needed for Chapters 8 to 10, and questions 10, 12 and 15 for Chapters 9 and 10.
 
 ## The Fourier transform
 

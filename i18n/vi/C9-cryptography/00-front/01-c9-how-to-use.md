@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C9-cryptography/00-front/01-c9-how-to-use.md
-source_hash: "f6df590a"
+source_hash: "68a00d20"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Mỗi chương có cùng các phần.
 8. Một bản tóm tắt.
 9. Mười tám bài tập trên một thang bốn bậc, và hai mươi bài trong Chương 10. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần một lựa chọn phương pháp hoặc hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu. Một bài tập yêu cầu bạn tính toán bằng chương trình của chương, và một bài yêu cầu bạn viết một chứng minh bằng Lean. Mọi bài tập đều có lời giải hoặc gợi ý.
 
-Một vài định lý được phát biểu mà không có chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý Coppersmith về các nghiệm nhỏ trong Chương 5 và bước lượng tử của định lý Regev trong Chương 10 nằm trong số đó. Cuốn sách đánh dấu mỗi định lý như vậy và nói có thể tìm chứng minh của nó ở đâu.
+Một vài định lý được phát biểu mà không có chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý Coppersmith về các nghiệm nhỏ trong Chương 5, định lý Minkowski và bước lượng tử của định lý Regev trong Chương 10 nằm trong số đó. Cuốn sách đánh dấu mỗi định lý như vậy và nói có thể tìm chứng minh của nó ở đâu.
 
 Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện Mathlib của Lean có trường hữu hạn, ký hiệu Legendre và ký hiệu Jacobi, phân số hội tụ, nhóm của một đường cong eliptic, các dàn và định lý Minkowski. Nó không có hệ mã nào, không có trò chơi an toàn, không có chữ ký và không có bài toán học với lỗi. Vì vậy các bài tập Lean của cuốn sách này làm việc với phần đại số, phần đếm và các bất đẳng thức bên trong các chứng minh.
 

@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-You can now describe a linear system by its impulse response and by its frequency response, and decide if it is stable. You can sample a signal and bound what is lost, read a computed spectrum, and design a filter for a given purpose. You can cut a sound into pieces, build a wavelet basis from a filter, and restore or compress a picture. You proved that $\ell^1$ minimization finds a sparse vector from few measurements when the matrix has the restricted isometry property, and that random matrices have it. These skills open several roads.
+You can now describe a linear system by its impulse response and by its frequency response, and decide if it is stable. You can sample a signal and bound what is lost, read a computed spectrum, and design a filter for a given purpose. You can cut a sound into pieces, build a wavelet basis from a filter, and restore or compress a picture. You proved that $\ell^1$ minimization finds a sparse vector from few measurements when the matrix has the restricted isometry property, and that random matrices with enough rows have it with high probability. These skills open several roads.
 
 ## C5 Data Analysis
 
@@ -18,11 +18,11 @@ Chapter 7 showed that wavelets form a basis of $L^2(\mathbb{R})$, and Chapter 6 
 
 ## N24 Integral Equations
 
-Section 3.6 solved finite Toeplitz systems. N24 is the volume on integral equations, and it studies infinite Toeplitz matrices as operators. It needs only N8 and its closure. It is not written yet.
+Section 3.6 solved finite Toeplitz systems. N24 is the volume on integral equations, and its plan includes infinite Toeplitz matrices as operators. It needs only N8 and its closure. It is not written yet.
 
 ## C24 Control Theory
 
-Chapters 1, 4 and 5 took a system as given and shaped its output with a filter. Control theory feeds the output back to the input to steer the system. C24 is the volume of the series on this subject. It is not written yet, and this book makes no claim on what it will contain.
+Chapters 1, 4 and 5 took a system as given and shaped its output with a filter. Control theory feeds the output back to the input to steer the system. C24 is the volume of the series on this subject. It needs N10, C4 and P4. It is not written yet, and this book makes no claim on what it will contain.
 
 ## Choosing a road
 
