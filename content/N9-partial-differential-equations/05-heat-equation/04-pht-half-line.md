@@ -62,7 +62,7 @@ Let the surface go $12 \, \mathrm{K}$ up and down around its mean. At the depth 
 :::
 
 ::: figure fig:pht-cellar {fig=n9-pht-cellar width=0.95}
-The yearly wave @eq:pht-cellar with $B = 1$ and $\frac1\beta = 3.5 \, \mathrm{m}$. (a) The temperature at the depths $0$, $3.5$ and $7$ meters over two years. (b) The temperature against the depth at four times of the year, between the curves $\pm e^{-\beta x}$. The depth grows downward.
+The yearly wave @eq:pht-cellar with $B = 1$ and $\frac1\beta = 3.5 \, \mathrm{m}$. (a) The temperature at the depths $0$, $3.5$ and $7$ meters over two years. (b) The temperature against the depth at the times $0$, $\frac14$, $\frac12$ and $\frac34$ of a year, where the surface has the values $1$, $0$, $-1$ and $0$, between the curves $\pm e^{-\beta x}$. The depth grows downward.
 :::
 
 Fourier treated this problem in his book of 1822 [@fourier1822]. The solution has no start, since it is defined for all times. Another start at $t = 0$ changes little in the end. A difference of at most $A$ in the start adds a solution with the surface at $0$. By @prop:pht-half-line there is one that is at most $A \operatorname{erf}\big( \frac{x}{\sqrt{4kt}} \big)$, and this tends to $0$.

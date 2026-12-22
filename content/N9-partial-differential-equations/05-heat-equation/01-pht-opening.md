@@ -20,7 +20,7 @@ with a number $\alpha$ and a function $v$ on $\mathbb{R}^n$, the profile.
 
 At all times the graph of such a solution is the same curve, up to a stretching of the two axes. This was a guess about the form of the solution, and now we compute. Let $\alpha = \frac n2$, and look for a profile that depends only on the distance, $v(y) = w(|y|)$. With $r = \frac{|x|}{\sqrt t}$ we get
 $$ u_t = -t^{-n/2 - 1} \Big( \frac n2 w + \frac r2 w' \Big) , \qquad \Delta u = t^{-n/2 - 1} \Big( w'' + \frac{n-1}{r} w' \Big) , $$
-where the second formula is the Laplacian of a radial function (@eq:plp-radial-laplacian). So $u$ solves @eq:pht-heat for $x \ne 0$ if and only if $w'' + \frac{n-1}{r} w' + \frac r2 w' + \frac n2 w = 0$. Multiply by $r^{n-1}$. Then the left side is a derivative:
+where the second formula follows from the chain rule, used twice for $r = |x| t^{-1/2}$ (the same computation gives @eq:plp-radial-laplacian). So $u$ solves @eq:pht-heat for $x \ne 0$ if and only if $w'' + \frac{n-1}{r} w' + \frac r2 w' + \frac n2 w = 0$. Multiply by $r^{n-1}$. Then the left side is a derivative:
 $$ \Big( r^{n-1} w' + \tfrac12 r^n w \Big)' = 0 . $$ {#eq:pht-profile}
 The function in the brackets is constant. If $w$ and $w'$ stay bounded as $r \to 0$ and $n \ge 2$, the constant is $0$. For $n = 1$ it is $w'(0)$, which is $0$ for a smooth even profile. So $w' = -\frac r2 w$, and $w(r) = b \, e^{-r^2/4}$. The total amount $1$ fixes the number $b$, since $\int_{\mathbb{R}^n} e^{-|y|^2/4} \, dy = (4\pi)^{n/2}$ by @prop:cvar-gaussian and the substitution $y = 2z$.
 

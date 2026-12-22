@@ -12,7 +12,7 @@ Tychonoff's paper of 1935 contains the example of @sec:pht-tychonoff and a theor
 
 ## Where it goes
 
-Chapter 6 studies the wave equation, which has a finite speed and does not smooth its data. Chapter 7 defines weak derivatives, and Chapter 8 the weak solutions of elliptic equations. Chapter 10 returns to the kernel with the Fourier transform, and also finds the kernel of the Schrödinger equation. Chapter 11 solves the heat equation on a bounded set with an energy method, for general data. The probabilistic side of the kernel belongs to P4 and P6.
+Chapter 6 studies the wave equation, which has a finite speed and does not smooth its data. Chapter 7 solves the heat equation on a rod, and then on every bounded open set, with series of eigenfunctions. Chapter 8 studies the heat equation with an energy, and shows that the past is unique on a bounded set. Chapter 10 uses the kernel for conservation laws with a small viscosity. Chapter 11 returns to the kernel with the Fourier transform. The probabilistic side of the kernel belongs to P4 and P6.
 
 ## Other books
 

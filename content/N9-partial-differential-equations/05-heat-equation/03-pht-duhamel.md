@@ -20,7 +20,7 @@ The source $f(x, s) = e^{-x^2}$ for $0 \le s \le 2$, and the temperature at $t =
 :::
 
 ::: example ex:pht-duhamel (Two sources)
-Let $n = 1$. For $f(x, t) = \cos x$ the start $\cos x$ at the time $s$ has become $e^{-(t - s)} \cos x$. So $u(x, t) = \int_0^t e^{-(t-s)} \, ds \, \cos x = (1 - e^{-t}) \cos x$. As $t \to \infty$ this tends to $\cos x$, the solution of $-u_{xx} = \cos x$.
+Let $n = 1$. For $f(x, t) = \cos x$ the start $\cos x$ at the time $s$ has become $e^{-(t - s)} \cos x$. So $u(x, t) = \int_0^t e^{-(t-s)} \, ds \, \cos x = (1 - e^{-t}) \cos x$. As $t \to \infty$ this tends to $\cos x$, a solution of $-u_{xx} = \cos x$.
 
 For $f(x, t) = e^{-x^2}$, @eq:pht-gaussian-solution gives $u(0, t) = \int_0^t \frac{dr}{\sqrt{1 + 4r}} = \frac12 \big( \sqrt{1 + 4t} - 1 \big)$ with $r = t - s$. At $t = 2$ this is $1$. The temperature at $0$ grows without a bound, like $\sqrt t$.
 :::
@@ -70,7 +70,7 @@ So $\partial_t u_\varepsilon \to \Delta u + f$ uniformly on $[t_0, T]$, and $|u_
 
 The theorem asks for one derivative of $f$ in $x$ and for none in $t$. If $f$ is only continuous, $u$ may fail to have second derivatives. The formula still makes sense then, and it is taken as the definition of a solution in a weaker sense.
 
-By linearity, the problem $u_t = \Delta u + f$ with $u(x, 0) = g(x)$ has the solution
+Let $g$ be as in @thm:pht-cauchy and continuous, let $0 < T < T_a$, and let $f$ be as in @thm:pht-duhamel. By linearity, for $t \le T$ the problem $u_t = \Delta u + f$ with $u(x, 0) = g(x)$ has the solution
 $$ u(x, t) = \int_{\mathbb{R}^n} K_t(x - y) g(y) \, dy + \int_0^t \int_{\mathbb{R}^n} K_{t-s}(x - y) f(y, s) \, dy \, ds . $$ {#eq:pht-full-solution}
 
 ::: check chk:pht-duhamel

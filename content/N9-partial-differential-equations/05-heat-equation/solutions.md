@@ -38,7 +38,7 @@ title: Solutions
 ::: answer chk:pht-growth
 1. Let $\sigma = S - t$, so $\Phi_S = \sigma^{-1/2} e^{x^2/(4\sigma)}$. Then $\partial_t \Phi_S = \big( \frac{1}{2\sigma} + \frac{x^2}{4\sigma^2} \big) \Phi_S$. Also $\partial_x \Phi_S = \frac{x}{2\sigma} \Phi_S$, and $\partial_x^2 \Phi_S = \big( \frac{1}{2\sigma} + \frac{x^2}{4\sigma^2} \big) \Phi_S$.
 2. The bound from below, $u \ge -Ae^{a|x|^2}$, which is the bound from above for $-u$. It holds because $u$ is bounded.
-3. Yes. Since $|x| \le e^{x^2}$, both $u$ and the data satisfy the bounds, and @cor:pht-well-posed applies.
+3. Yes. Choose $a > 0$ with $4aT < 1$. There is a number $A$ with $|x| \le Ae^{ax^2}$ for all $x$. So both $u$ and the data satisfy the bounds, and @cor:pht-well-posed applies.
 :::
 
 ::: answer chk:pht-tychonoff
@@ -72,7 +72,7 @@ Both are $\big( \frac{x^2}{4t^2} - \frac{1}{2t} \big) K_t(x)$. For the second on
 :::
 
 ::: solution exr:pht-polynomial
-They are $x^2 + 2t$, $x^3 + 6xt$ and $x^4 + 12x^2 t + 12t^2$. For the last one $u_t = 12x^2 + 24t = u_{xx}$. A polynomial $q$ satisfies $|q(x, t)| \le Be^{x^2}$ for all $x$ and $0 \le t \le T$, with a number $B$ that depends on $T$. So it lies in $\mathcal{E}_T$, where the solution is unique, for every $T$.
+They are $x^2 + 2t$, $x^3 + 6xt$ and $x^4 + 12x^2 t + 12t^2$. For the last one $u_t = 12x^2 + 24t = u_{xx}$. Let $T > 0$ and choose $a > 0$ with $4aT < 1$. A polynomial $q$ satisfies $|q(x, t)| \le Be^{ax^2}$ for all $x$ and $0 \le t \le T$, with a number $B$. So the data satisfy the hypothesis of the corollary, and $q$ lies in $\mathcal{E}_T$, where the solution is unique. This holds for every $T$.
 :::
 
 ::: solution exr:pht-gaussian-width
@@ -190,7 +190,7 @@ Since $(|x| + 1)^2 \le 2x^2 + 2$, this is a bound of the form @eq:pht-growth-sol
 | $16$ | $4.19 \cdot 10^{-4}$ | $2.11 \cdot 10^{-7}$ | $1.01 \cdot 10^{-3}$ | $2.36 \cdot 10^{-2}$ |
 | $32$ | $1.04 \cdot 10^{-4}$ | $1.32 \cdot 10^{-8}$ | $2.53 \cdot 10^{-4}$ | $1.29 \cdot 10^{-2}$ |
 | $64$ | $2.61 \cdot 10^{-5}$ | $8.22 \cdot 10^{-10}$ | $6.33 \cdot 10^{-5}$ | $6.79 \cdot 10^{-3}$ |
-| $128$ | $6.51 \cdot 10^{-6}$ | $5.13 \cdot 10^{-11}$ | $1.58 \cdot 10^{-5}$ | $3.48 \cdot 10^{-3}$ |
+| $128$ | $6.51 \cdot 10^{-6}$ | $5.14 \cdot 10^{-11}$ | $1.58 \cdot 10^{-5}$ | $3.48 \cdot 10^{-3}$ |
 
 The logarithms to the base $2$ of the quotients give the orders $2$, $4$, $2$ and, slowly, $1$.
 

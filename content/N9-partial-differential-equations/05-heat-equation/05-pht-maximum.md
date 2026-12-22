@@ -51,7 +51,7 @@ Let $u_1, u_2$ have the regularity of @thm:pht-maximum. Suppose that $\partial_t
 Let $w = u_1 - u_2$, so $w_t - \Delta w = f_1 - f_2$. The function $w - Ft$ satisfies $(w - Ft)_t - \Delta (w - Ft) \le 0$. By the theorem $w - Ft \le \max_{\Gamma_T} (w - Ft) \le \max_{\Gamma_T} |g_1 - g_2|$, so $w \le \max_{\Gamma_T} |g_1 - g_2| + TF$. The same holds for $-w$, which gives part 1. Part 2 is the case $F = 0$ with equal data. In part 3, $w_t \le \Delta w$ and $w \le 0$ on $\Gamma_T$, so $w \le 0$ everywhere.
 :::
 
-So the initial and boundary value problem has at most one solution, and a small error in the data gives an error that is not larger. The existence of a solution for a general $U$ needs other tools, and Chapter 11 gives them. Part 3 is the most useful in practice, because we can compare an unknown solution with one that we know.
+So the initial and boundary value problem has at most one solution, and a small error in the data gives an error that is not larger. The existence of a solution for a general $U$ needs other tools, and Chapter 7 gives them. Part 3 is the most useful in practice, because we can compare an unknown solution with one that we know.
 
 ::: example ex:pht-rod (A rod between two cold ends)
 A rod $0 < x < 1$ has the start $g$ with $0 \le g \le M$ and $g(0) = g(1) = 0$, and its ends stay at $0$. How fast does it cool? The function

@@ -22,7 +22,7 @@ Let $U \subset \mathbb{R}^n$ be open, and let $u$ have continuous derivatives $u
 ::: proof
 The plan. Step 1 multiplies $u$ by a cut-off function and writes the product as an integral of the heat kernel. Step 2 sees that the singularity of the kernel is never met, so we may differentiate. Step 3 lets $x$ become complex and uses Cauchy's estimates.
 
-Step 1. Fix $(x_0, t_0)$ with $x_0 \in U$ and $0 < t_0 \le T$. Choose $r > 0$ such that the closed ball $|x - x_0| \le 3r$ lies in $U$, and put $t_1 = \frac{t_0}{4}$, $t_2 = \frac{t_0}{2}$. Take smooth functions $\eta(y)$, which is $1$ for $|y - x_0| \le 2r$ and $0$ for $|y - x_0| \ge 3r$, and $\theta(s)$, which is $0$ for $s \le t_1$ and $1$ for $s \ge t_2$. @prop:lsp-mollify gives them. Let $\zeta(y, s) = \eta(y) \theta(s)$ and $v = \zeta u$, with $v = 0$ where $\zeta = 0$. Then
+Step 1. Fix $(x_0, t_0)$ with $x_0 \in U$ and $0 < t_0 \le T$. Choose $r > 0$ such that the closed ball $|x - x_0| \le 3r$ lies in $U$, and put $t_1 = \frac{t_0}{4}$, $t_2 = \frac{t_0}{2}$. Take smooth functions $\eta(y)$, which is $1$ for $|y - x_0| \le 2r$ and $0$ for $|y - x_0| \ge 3r$, and $\theta(s)$, which is $0$ for $s \le t_1$ and $1$ for $s \ge t_2$. They exist. Let $\varphi$ be a mollifier (@def:lsp-mollifier). For $\eta$ take $\mathbf{1}_A * \varphi_{r/2}$, where $A$ is the ball $|y - x_0| \le \frac52 r$. For $\theta$ take $\mathbf{1}_I * \varphi_{t_0/8}$ in one dimension, where $I = [\frac38 t_0, 2T]$, and use it for $s \le T$. Both are smooth by the text after @prop:lsp-mollify. Let $\zeta(y, s) = \eta(y) \theta(s)$ and $v = \zeta u$, with $v = 0$ where $\zeta = 0$. Then
 $$ v_s - \Delta v = \zeta_s u - 2 \nabla\zeta \cdot \nabla u - u \Delta\zeta = F(y, s) , $$ {#eq:pht-cutoff}
 since $u_s = \Delta u$. The function $F$ is continuous on $\mathbb{R}^n \times [0, T]$ and $0$ outside a compact subset of $U \times (0, T]$, so it is bounded. It is also $0$ where $\zeta$ is constant, in particular for $|y - x_0| < 2r$ and $s > t_2$.
 
@@ -48,7 +48,7 @@ for each multi-index $\alpha$. By Taylor's formula at $x_0$ (@thm:taylor-higher-
 
 In $t$ the solution is smooth but not analytic in general. Tychonoff's example shows it: $u(0, t) = \varphi(t)$ has the Taylor series $0$ at $t = 0$, and it is not $0$ for $t > 0$. The kernel says the same in another way. For $x \ne 0$ the function $K_t(x)$, continued by $0$ for $t \le 0$, is smooth in $t$ and not analytic at $t = 0$.
 
-For bounded data one also has bounds. The integral of $|\partial_{x_i} K_t|$ is $\frac{1}{\sqrt{\pi t}}$, so the solution of @thm:pht-cauchy satisfies
+For bounded data one also has bounds. The integral of $|\partial_{x_i} K_t|$ is $\frac{1}{\sqrt{\pi t}}$ (@eq:pht-kernel-gradient), so the solution of @thm:pht-cauchy satisfies
 $$ |u_{x_i}(x, t)| \le \frac{\sup |g|}{\sqrt{\pi t}} . $$ {#eq:pht-gradient}
 The slope may be infinite at the start, but it is finite at once and gets smaller.
 
@@ -72,7 +72,7 @@ In half a unit of time, backward, the error has grown by the factor $e^8 = 2981$
 
 So the backward problem is not well posed in any norm that sees only a finite number of derivatives. Forward, the equation forgets the short waves, and nobody can get them back from inexact data. In Newton's law of motion with a force that depends on the position, $t \to -t$ gives an equation of the same form. Here it changes $u_t = \Delta u$ to $u_t = -\Delta u$, a different equation. The heat equation knows the direction of time.
 
-On a bounded set with the values $0$ at the edge the past is at least unique when it exists. This is proved with an energy in [@evans2010, Section 2.3]. In practice, one who sharpens a blurred picture solves the heat equation backward. One must then add a condition that keeps the short waves small.
+On a bounded set with the values $0$ at the edge the past is at least unique when it exists. Chapter 8 proves this with an energy, as in [@evans2010, Section 2.3]. In practice, one who sharpens a blurred picture solves the heat equation backward. One must then add a condition that keeps the short waves small.
 
 ::: check chk:pht-smoothing
 1. Is there a solution of $u_t = u_{xx}$ on $\mathbb{R} \times (0, 1]$ with $u(x, 1) = |x|$? And with $u(x, 1) = x^2$?

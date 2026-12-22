@@ -74,7 +74,7 @@ Dependence. By uniqueness $u_1 - u_2$ is given by @eq:pht-solution with the data
 With a source $f$ as in @thm:pht-duhamel the result is the same, and @eq:pht-full-solution gives the solution. That theorem bounds the second term by $T \sup |f|$, so $u \in \mathcal{E}_T$. Two solutions with the same source have a difference that solves the equation without a source, so the proof of uniqueness does not change. In @eq:pht-stability the term $T \sup |f_1 - f_2|$ is added on the right side.
 :::
 
-Take bounded continuous data with the distance $\sup |g_1 - g_2|$. Then the Cauchy problem is well posed in the sense of @def:pcl-well-posed for every $T$, and the constant in the estimate is $1$. Data that grow like $e^{a|x|^2}$ have a solution for a finite time only, and @pit:pht-blow-up shows that no better result holds.
+Let $X$ be the set of bounded continuous functions on $\mathbb{R}^n$, and $Y$ the set of bounded functions in $\mathcal{E}_T$, both with the distance $\sup |u_1 - u_2|$. Then the Cauchy problem is well posed in the sense of @def:pcl-well-posed for every $T$, and the constant in the estimate is $1$. Data that grow like $e^{a|x|^2}$ have a solution for a finite time only, and @pit:pht-blow-up shows that no better result holds.
 
 The class $\mathcal{E}_T$ belongs to the answer. "Bounded" is a smaller class, and also gives uniqueness. Without any bound on the growth, uniqueness is false.
 

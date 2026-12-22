@@ -30,7 +30,7 @@ belongs to one dimension of space. For the same scheme on a grid in $\mathbb{R}^
 ::: example ex:pht-schemes (Nearly the same step)
 Take $N = 20$ and the start $1$ for $0.3 \le jh \le 0.7$ and $0$ elsewhere. After $20$ steps with $\lambda = 0.45$ the values lie between $0$ and $0.709$. With $\lambda = 0.55$ they lie between $-1.48$ and $2.73$, and after $40$ steps between $-68.8$ and $70.5$. @fig:pht-schemes shows both.
 
-The fastest growing pattern on this grid is $\sin \frac{(N-1)j\pi}{N}$, which changes its sign at each step in $j$. The scheme multiplies it by $1 - 4\lambda \cos^2 \frac{\pi}{2N} = -1.186$ in each step, and $1.186^{20} = 30.6$. So part 3 of the proposition explains the picture.
+The fastest growing pattern on this grid is $\sin \frac{(N-1)j\pi}{N}$, which changes its sign at each step in $j$. The scheme multiplies it by $1 - 4\lambda \cos^2 \frac{\pi}{2N} = -1.1865$ in each step, and $1.1865^{20} = 30.6$. So part 3 of the proposition explains the picture.
 :::
 
 ::: figure fig:pht-schemes {fig=n9-pht-schemes width=0.95}
@@ -121,7 +121,7 @@ Test both schemes with $g(x) = \sin \pi x$ and the solution $u = e^{-\pi^2 t} \s
 With $\tau = 0.4 h^2$ the errors fall by the factor $4$ when $h$ is halved: the order is $2$ in $h$. With $\tau = h$ the implicit scheme needs only $16$ steps for $N = 80$, in place of $3200$. It stays stable, but the error is of the order $\tau$, and it falls by a factor near $2$ only. For $N = 10$ and $\tau = 0.4h^2$ the bound @eq:pht-scheme-error is $5.5 \cdot 10^{-2}$, well above the true errors.
 
 ::: example ex:pht-sixth (A lucky step)
-For the explicit scheme the two parts of the error have opposite signs. By Taylor's formula one step has the relative error $\frac\tau2 u_{tt} - \frac{h^2}{12} u_{xxxx}$ plus smaller terms, and $u_{tt} = u_{xxxx}$. The two terms cancel if $\tau = \frac{h^2}{6}$. With $\lambda = \frac16$ the program finds the errors $4.99 \cdot 10^{-6}$, $3.10 \cdot 10^{-7}$, $1.93 \cdot 10^{-8}$ and $1.21 \cdot 10^{-9}$ for the same four $N$. The factor is now $16$, so the order is $4$ in $h$.
+For the explicit scheme the two parts of the error have opposite signs. By Taylor's formula the error of one step, divided by $\tau$, is $\frac\tau2 u_{tt} - \frac{h^2}{12} u_{xxxx}$ plus smaller terms, and $u_{tt} = u_{xxxx}$. The two terms cancel if $\tau = \frac{h^2}{6}$. With $\lambda = \frac16$ the program finds the errors $4.99 \cdot 10^{-6}$, $3.10 \cdot 10^{-7}$, $1.93 \cdot 10^{-8}$ and $1.21 \cdot 10^{-9}$ for the same four $N$. The factor is now $16$, so the order is $4$ in $h$.
 :::
 
 ::: check chk:pht-schemes

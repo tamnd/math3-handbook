@@ -25,7 +25,7 @@ for mu, x in zip(MUS, CROSS):
     assert abs(bound(x) - barrier(mu)(x)) < 1e-12
 assert CROSS == sorted(CROSS)
 
-ALT = ("Logarithmic plot over x from 0 to 7. The dashed curve starts at 1 and rises. Three solid curves of one shape start at "
+ALT = ("Logarithmic plot over x from 0 to 6.6. The dashed curve starts at 1 and rises. Three solid curves of one shape start at "
        "0.14, 0.014 and 0.0014, rise faster, and cross the dashed curve at x = 2.8, 4.1 and 5.1.")
 
 
@@ -42,5 +42,5 @@ def growth(c):
         end = min(6.6, math.sqrt(2 * (6 * L10 - math.log(mu * math.sqrt(2)))))
         c.function(barrier(mu), 0, end, n=300, color=col, width=1.0)
         c.point((x, bound(x)), color=col, r=1.6)
-        c.label((end, barrier(mu)(end)), names[mu], pos="above left" if mu == 0.1 else "above", size="scriptsize", color=col, gap=3)
+        c.label((end, barrier(mu)(end)), names[mu], pos={0.1: "above left", 0.01: "above", 0.001: "above right"}[mu], size="scriptsize", color=col, gap=3)
     c.label((6.1, bound(6.1)), r"e^{x^2/4}", pos="below right", size="footnotesize", gap=2)

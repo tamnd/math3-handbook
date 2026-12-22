@@ -58,7 +58,7 @@ As a function of $s = \frac1t$ the exponent $8x^2 s - \frac{s^2}{2}$ has its max
 Part 4. If such constants existed, then @thm:pht-growth for $u$ and for $-u$ would give $u = 0$ on $\mathbb{R} \times [0, T]$, against part 2.
 :::
 
-So the Cauchy problem on $\mathbb{R}$ has infinitely many solutions for every start $g$: if $u_1$ is one, then $u_1 + bu$ is another for each number $b$. All of them are smooth. The bound on the growth in @cor:pht-well-posed is a real condition.
+So a Cauchy problem on $\mathbb{R}$ that has one solution has infinitely many: if $u_1$ is one, then $u_1 + bu$ is another for each number $b$. All of them are smooth. The bound on the growth in @cor:pht-well-posed is a real condition.
 
 The exponent $4$ in part 3 is not the best one. For $e^{-1/t^p}$ with $p > 1$ in place of $e^{-1/t^2}$ the same proof gives a bound $\exp(C|x|^{q})$ with $q = \frac{2p}{p - 1}$. For large $p$ this is as near to $2$ as we like. So among the powers of $|x|$ the exponent $2$ is the border between uniqueness and its failure (@exr:pht-tychonoff-1935).
 
@@ -75,13 +75,13 @@ Take $t = 0.3$. Then $u(0, t) = e^{-1/0.09} = 1.5 \cdot 10^{-5}$. The numbers of
 | $k = 40$ | $3.60$ | $-71.2$ | $-7.68 \cdot 10^9$ |
 | all | $3.60$ | $0.204$ | $0.729$ |
 
-The terms are large and have both signs, and they cancel nearly completely. With ordinary floating point numbers of $16$ digits the last column would be wrong. @fig:pht-tychonoff shows the partial sums.
+The terms are large and have both signs, and they cancel nearly completely. At $x = 5$ the largest term is about $2.7 \cdot 10^{11}$, and the sum is $0.729$. So about $12$ digits are lost in the addition, even if every term is exact to the last digit. @fig:pht-tychonoff shows the partial sums.
 
 At the fixed time $0.3$ the sum itself stays small. Where is the growth, then? It is in short bursts at small times. The largest value of $u(x, t)$ over $0 < t \le 1$ is about $23$ for $x = 3$, at $t = 0.16$, and about $5 \cdot 10^3$ for $x = 4$, at $t = 0.084$. The farther out, the earlier and the higher is the burst. No bound $Ae^{a|x|^2}$ can hold for all times at once.
 :::
 
 ::: figure fig:pht-tychonoff {fig=n9-pht-tychonoff width=0.85}
-Partial sums of @eq:pht-tychonoff at $t = 0.3$ against $x$, with the terms up to $k = 5$, $10$, $20$ and $40$ (thin), and the sum of the series (thick). The vertical scale is logarithmic for values larger than $1$ and linear from $-1$ to $1$. The bend of a thin curve away from the thick one moves to the right as terms are added.
+Partial sums of @eq:pht-tychonoff at $t = 0.3$ against $x$, with the terms up to $k = 5$, $10$, $20$ and $40$ (thin), and the sum of the series (thick). The vertical scale is linear from $-1$ to $1$ and logarithmic beyond, in both directions. The bend of a thin curve away from the thick one moves to the right as terms are added.
 :::
 
 Where does the heat come from? Not from inside the rod: the rod has no source, and each piece of it obeys the equation. For small $t$ the solution oscillates wildly far out, with hot and cold places next to each other, and as $t \to 0$ they move to infinity. One may say that the heat comes in from infinity. A real rod is finite, so this solution has no meaning for it. Mathematics has to exclude it by a condition, and physics does it with the word "bounded".
