@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D2-combinatorics/07-symbolic-method/exercises.md
-source_hash: "8263e03b"
+source_hash: "fa2703fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Gọi $a_{n,k}$ là số hợp thành của $n$ với các phần trong $\{1, 2\
 
 1. Chứng minh rằng $\sum_{n,k} a_{n,k} x^n u^k = 1/(1 - x - u x^2)$.
 2. Chứng minh rằng $a_{n,k} = \binom{n-k}{k}$, và suy ra $F_{n+1} = \sum_{k} \binom{n-k}{k}$.
+:::
+
+::: lean exr:smb-parts-one-two
 :::
 
 ::: exercise exr:smb-odd-parts {level=2 lean=true}

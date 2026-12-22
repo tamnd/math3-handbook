@@ -74,6 +74,9 @@ In Mathlib a complex number $z$ has the norm `‖z‖`, the modulus of @def:hol-
 Find the Mathlib lemmas with `exact?` or in the documentation.
 :::
 
+::: lean exr:hol-lean
+:::
+
 ::: exercise exr:hol-cr-polar {level=3}
 Let $f$ be complex differentiable at $a = r_0(\cos\theta_0 + i \sin\theta_0) \neq 0$, and write $f(r\cos\theta + i r\sin\theta) = U(r, \theta) + i V(r, \theta)$.
 

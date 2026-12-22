@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/01-categories/exercises.md
-source_hash: "c7f744d3"
+source_hash: "cb038bf6"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ example {C : Type*} [Category C] {X Y Z : C} (f : X ⟶ Y) [IsIso f] (g h : Z �
 ```
 
 Viết theo ký hiệu $g \circ f$ của cuốn sách, phát biểu này cho luật giản ước nào trong hai luật giản ước của @def:cat-mono-epi?
+:::
+
+::: lean exr:cat-lean-iso-mono
 :::
 
 ::: exercise exr:cat-mono-divisible {level=3}

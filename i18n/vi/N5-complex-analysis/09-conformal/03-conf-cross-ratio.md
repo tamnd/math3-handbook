@@ -1,7 +1,7 @@
 ---
 title: Tỉ số kép
 source: content/N5-complex-analysis/09-conformal/03-conf-cross-ratio.md
-source_hash: "e70a77f1"
+source_hash: "fec5b1e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Cho $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ phân biệt, và cho $z \in \hat{\math
 $$ (z, z_1, z_2, z_3) = \frac{z - z_1}{z - z_3} : \frac{z_2 - z_1}{z_2 - z_3} . $$ {#eq:conf-cross-ratio}
 :::
 
+::: lean def:conf-cross-ratio
+:::
+
 Các sách sắp thứ tự bốn điểm theo những cách khác nhau. Giá trị của @def:conf-cross-ratio là ảnh của $z$ qua ánh xạ gửi $z_1, z_2, z_3$ tới $0, 1, \infty$, và mỗi thứ tự khác cho một trong sáu giá trị có liên hệ với nhau.
 
 ::: theorem thm:conf-cross-ratio (Tính bất biến của tỉ số kép)
@@ -67,6 +70,9 @@ Phép đối xứng qua trục thực gửi $z$ tới $\bar z$, và nó giữ c�
 ::: definition def:conf-symmetric-points (Điểm đối xứng)
 Cho $C$ là một đường tròn trong $\hat{\mathbb{C}}$ qua các điểm phân biệt $z_1, z_2, z_3$. Hai điểm $z, z^*$ là các **điểm đối xứng** qua $C$ nếu
 $$ (z^*, z_1, z_2, z_3) = \overline{(z, z_1, z_2, z_3)} . $$ {#eq:conf-symmetric}
+:::
+
+::: lean def:conf-symmetric-points
 :::
 
 Với $C = \mathbb{R} \cup \{\infty\}$, lấy $z_1, z_2, z_3 = 0, 1, \infty$. Khi đó tỉ số kép là ánh xạ đồng nhất, và $z^* = \bar z$. Trong trường hợp tổng quát $S$ ánh xạ $C$ tới $\mathbb{R} \cup \{\infty\}$, và $z, z^*$ đối xứng đúng khi $S(z^*) = \overline{S(z)}$. Định nghĩa không phụ thuộc vào việc chọn ba điểm, vì một cách chọn khác thay đổi $S$ bởi một ánh xạ Möbius giữ cố định $\mathbb{R} \cup \{\infty\}$, và một ánh xạ như vậy có ma trận thực theo @prop:conf-three-points. Với một đường tròn tâm $c$ và bán kính $R$, điểm đối xứng là

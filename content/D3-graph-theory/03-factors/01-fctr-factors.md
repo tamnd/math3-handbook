@@ -10,16 +10,25 @@ A perfect matching is a spanning subgraph in which each vertex has degree 1. Thi
 A **factor** of a graph $G$ is a spanning subgraph of $G$, that is, a subgraph $H$ with $V(H) = V(G)$.
 :::
 
+::: lean def:fctr-factor
+:::
+
 A factor is given by its set of edges, and we often identify the two.
 
 ::: definition def:fctr-k-factor ($k$-factor)
 Let $k \ge 0$. A **k-factor** of $G$ is a factor of $G$ in which every vertex has degree $k$.
 :::
 
+::: lean def:fctr-k-factor
+:::
+
 The edges of a 1-factor form a perfect matching, and each perfect matching is the edge set of a 1-factor. A 2-factor is a set of disjoint cycles that together pass through all vertices. A Hamiltonian cycle is a 2-factor with one cycle. A $k$-factor of a graph with $n$ vertices has $kn/2$ edges, so $kn$ is even. In particular a graph with an odd number of vertices has no 1-factor.
 
 ::: definition def:fctr-factorization (Factorization)
 A *factorization* of $G$ is a set of factors of $G$ whose edge sets partition $E(G)$. A **1-factorization** is a factorization into 1-factors, and a **2-factorization** is a factorization into 2-factors. A graph is *1-factorable* or *2-factorable* when it has one.
+:::
+
+::: lean def:fctr-factorization
 :::
 
 A graph with a $k$-factorization is regular, and its degree is a multiple of $k$. A 1-factorization of an $r$-regular graph is the same as an edge coloring with $r$ colors: each color class is a perfect matching. So an $r$-regular graph $G$ is 1-factorable if and only if $\chi'(G) = r$. Chapter 6 studies edge colorings in this light.

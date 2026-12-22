@@ -2,4 +2,4 @@ title: Linear codes and syndrome decoding
 budget: 22
 concepts: [linear-code, generator-matrix, information-set, equivalent-codes, code-automorphism-group, parity-check-matrix, dual-code, self-orthogonal-code, self-dual-code, syndrome, coset-leader, standard-array]
 figures: [d5-lcod-opening, d5-lcod-systematic, d5-lcod-columns, d5-lcod-dual, d5-lcod-cosets, d5-lcod-syndrome, d5-lcod-count, d5-lcod-isd]
-sources: [hamming1950, berlekamp1978, garey1979, karp1972, macwilliams1977, roth2006, vanlint1999, huffmanpless2003]
+sources: [hamming1950, berlekamp1978, garey1979, karp1972, macwilliams1977, roth2006, vanlint1999, huffmanpless2003, slepian1956, mceliece1978]

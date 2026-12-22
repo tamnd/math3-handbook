@@ -1,7 +1,7 @@
 ---
 title: Phạm trù và biểu đồ giao hoán
 source: content/F6-category-theory/01-categories/02-cat-definition.md
-source_hash: "6709861a"
+source_hash: "0ad983a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Các dữ liệu này thỏa mãn hai tiên đề.
 Ta cũng đòi hỏi các tập $\mathcal{C}(X, Y)$ rời nhau với các cặp $(X, Y)$ khác nhau, để mỗi cấu xạ có một nguồn và một đích.
 :::
 
+::: lean def:cat-category
+:::
+
 Tập $\mathcal{C}(X, Y)$ là **tập hom** từ $X$ đến $Y$. Nhiều sách viết nó là $\operatorname{Hom}(X, Y)$, với tên của phạm trù làm chỉ số dưới khi phạm trù chưa rõ. Cấu xạ còn được gọi là *mũi tên*, và với phần lớn các phạm trù trong chương này, chúng là các ánh xạ thuộc một loại nào đó. Lớp các vật có thể quá lớn để là một tập, như lớp của mọi tập. @sec:cat-size quay lại điểm này.
 
 Cấu xạ hợp thành $g \circ f$ chỉ được định nghĩa khi đích của $f$ là nguồn của $g$. Nó được đọc là “$g$ sau $f$”, như với hàm: trước hết là $f$, rồi đến $g$. Ta cũng viết $gf$ thay cho $g \circ f$. Mathlib viết theo thứ tự ngược lại: `f ≫ g` của Mathlib là $g \circ f$ của ta.
@@ -36,6 +39,9 @@ Các tiên đề là các đẳng thức giữa các cấu xạ, và hình vẽ 
 
 ::: definition def:cat-commutative-diagram (Biểu đồ giao hoán)
 Một biểu đồ trong một phạm trù là một tập các vật và các cấu xạ giữa chúng, được vẽ thành các điểm và các mũi tên. Một **biểu đồ giao hoán** là một biểu đồ trong đó hai đường đi bất kỳ theo các mũi tên có cùng điểm đầu và cùng điểm cuối thì có cùng cấu xạ hợp thành.
+:::
+
+::: lean def:cat-commutative-diagram
 :::
 
 Ta nói một biểu đồ *giao hoán* khi nó là một biểu đồ giao hoán. Một tam giác với $f \colon X \to Y$, $g \colon Y \to Z$ và $h \colon X \to Z$ giao hoán khi $h = g \circ f$. Một hình vuông với $f \colon A \to B$, $g \colon B \to D$, $u \colon A \to C$ và $v \colon C \to D$ giao hoán khi $g \circ f = v \circ u$. Một đường đi độ dài không tại một vật là cấu xạ đồng nhất của vật đó, nên một vòng $e \colon X \to X$ trong một biểu đồ giao hoán phải là $1_X$, trừ khi ta nói rằng vòng đó được loại ra.
@@ -77,6 +83,9 @@ Cho $X$ là một vật của một phạm trù. Nếu $e \colon X \to X$ và $e
 
 ::: proof
 Hợp thành hai cấu xạ đó: $e' \circ e = e$, vì $e'$ là một cấu xạ đồng nhất, và $e' \circ e = e'$, vì $e$ là một cấu xạ đồng nhất. Vậy $e = e'$.
+:::
+
+::: lean prop:cat-identity-unique
 :::
 
 Đây là chứng minh rằng một nhóm có duy nhất một phần tử đơn vị, và nó chỉ dùng mũi tên. Đó là chứng minh đầu tiên trong cuốn sách này đúng trong mọi phạm trù cùng một lúc.

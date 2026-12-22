@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N5-complex-analysis/01-holomorphic/exercises.md
-source_hash: "1a032edb"
+source_hash: "ac04a0b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ Trong Mathlib, một số phức $z$ có chuẩn `‖z‖`, chính là môđun c
 3. đẳng thức hình bình hành của @exr:hol-parallelogram.
 
 Tìm các bổ đề Mathlib bằng `exact?` hoặc trong tài liệu.
+:::
+
+::: lean exr:hol-lean
 :::
 
 ::: exercise exr:hol-cr-polar {level=3}

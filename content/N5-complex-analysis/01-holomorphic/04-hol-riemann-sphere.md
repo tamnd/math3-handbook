@@ -10,6 +10,9 @@ The function $1/z$ is not defined at $0$, and $|1/z|$ grows without bound as $z 
 The **extended complex plane** is the set $\hat{\mathbb{C}} = \mathbb{C} \cup \{ \infty \}$, where $\infty$ is a new point.
 :::
 
+::: lean def:hol-extended-plane
+:::
+
 We use the rules $z + \infty = \infty$ for $z \in \mathbb{C}$, $z \cdot \infty = \infty$ and $z / 0 = \infty$ for $z \neq 0$, and $z / \infty = 0$ for $z \in \mathbb{C}$. The expressions $\infty + \infty$, $0 \cdot \infty$, $0/0$ and $\infty/\infty$ stay undefined. There is one point $\infty$, not a point $+\infty$ and a point $-\infty$: in the plane every direction leads to the same point at infinity.
 
 ## Stereographic projection
@@ -25,12 +28,18 @@ The **stereographic projection** is the map $P \colon \hat{\mathbb{C}} \to S$ wi
 $$ P(z) = \frac{1}{|z|^2 + 1} \big( 2x, \; 2y, \; |z|^2 - 1 \big) \qquad \text{for } z = x + iy \in \mathbb{C} . $$ {#eq:hol-stereographic}
 :::
 
+::: lean def:hol-stereographic
+:::
+
 The formula comes from the line $N + t((x, y, 0) - N) = (tx, ty, 1 - t)$, which lies on $S$ when $t^2|z|^2 + (1 - t)^2 = 1$, that is for $t = 0$ and for $t = 2/(|z|^2 + 1)$. The map $P$ is a bijection from $\hat{\mathbb{C}}$ onto $S$. Its inverse sends $N$ to $\infty$ and a point $X \neq N$ of $S$ to
 $$ P^{-1}(X) = \frac{X_1 + i X_2}{1 - X_3} . $$ {#eq:hol-stereographic-inverse}
 The unit circle stays fixed, the disc $\mathbb{D}$ goes to the lower half of $S$, and $0$ goes to the south pole.
 
 ::: definition def:hol-riemann-sphere (Riemann sphere)
 The **Riemann sphere** is the extended plane $\hat{\mathbb{C}}$ with the distance $\chi(z, w) = |P(z) - P(w)|$, the Euclidean distance of the images on $S$. The distance $\chi$ is the **chordal distance**.
+:::
+
+::: lean def:hol-riemann-sphere
 :::
 
 The chordal distance is a metric, since $P$ is injective and the Euclidean distance is a metric. A computation with @eq:hol-stereographic gives
@@ -43,6 +52,9 @@ The metric space $(\hat{\mathbb{C}}, \chi)$ is compact.
 
 ::: proof
 By definition $P$ is an [[isometry]] from $(\hat{\mathbb{C}}, \chi)$ onto $S$ with the Euclidean distance. The sphere $S$ is closed and bounded in $\mathbb{R}^3$, so it is compact by the Heine-Borel theorem (@thm:cpt-heine-borel). Compactness is kept by isometries.
+:::
+
+::: lean prop:hol-sphere-compact
 :::
 
 So each sequence of complex numbers has a subsequence that converges in $\hat{\mathbb{C}}$, to a complex number or to $\infty$. A limit $f(z) \to L$ as $z \to \infty$ means $f(1/w) \to L$ as $w \to 0$, and $f(z) \to \infty$ means $|f(z)| \to \infty$.

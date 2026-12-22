@@ -1,7 +1,7 @@
 ---
 title: Không điểm và số nguyên tố
 source: content/N5-complex-analysis/12-gamma-zeta/08-gz-primes.md
-source_hash: "1184dd4d"
+source_hash: "63d8bf4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,11 +30,17 @@ $$ |P(\sigma)| \le \frac{8}{(\sigma - 1)^3} \cdot C^4 (\sigma - 1)^4 \cdot C' = 
 và biểu thức này dần tới $0$ khi $\sigma \to 1^+$. Điều này mâu thuẫn với $|P(\sigma)| \ge 1$.
 :::
 
+::: lean thm:gz-no-zeros-line
+:::
+
 ## Định lý số nguyên tố
 
 ::: theorem thm:gz-prime-number (Định lý số nguyên tố)
 Khi $x \to \infty$,
 $$ \pi(x) \sim \frac{x}{\ln x} , \quad \text{tức là,} \quad \lim_{x \to \infty} \frac{\pi(x) \ln x}{x} = 1 . $$
+:::
+
+::: lean thm:gz-prime-number
 :::
 
 Hadamard [@hadamard1896] và de la Vallée Poussin [@vallee1896] chứng minh định lý này năm 1896, độc lập với nhau. Cả hai chứng minh đều dựa trên @thm:gz-no-zeros-line, cùng với các cận của $\zeta$ gần đường thẳng $\operatorname{Re} s = 1$ và một tích phân chu tuyến của $\zeta'(s)/\zeta(s)$. Tập sách về lý thuyết số giải tích đưa ra một chứng minh đầy đủ. Tại $x = 10^6$, $\pi(x) = 78498$ và $x / \ln x \approx 72382$, nên tỉ số là $1.08$. Nó dần tới $1$ một cách chậm chạp.

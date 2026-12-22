@@ -1,7 +1,7 @@
 ---
 title: Lôgarit
 source: content/N5-complex-analysis/02-complex-power-series/06-cps-logarithm.md
-source_hash: "9e05a24a"
+source_hash: "b8c09a21"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Thật vậy, $e^w = z$ nghĩa là $e^{\operatorname{Re} w} = |z|$, và $\operat
 
 ::: definition def:cps-branch-log (Nhánh của lôgarit)
 Cho $U \subseteq \mathbb{C} \setminus \{0\}$ là tập mở. Một **nhánh của lôgarit** trên $U$ là một hàm liên tục $L \colon U \to \mathbb{C}$ với $e^{L(z)} = z$ với mọi $z \in U$.
+:::
+
+::: lean def:cps-branch-log
 :::
 
 ## Hai sự kiện về các nhánh
@@ -30,6 +33,9 @@ Khi $h \to 0$, $w_h \to w$ nhờ tính liên tục của $L$. Thương $(e^{w_h}
 2. Hàm $k(z) = (L_1(z) - L(z))/(2\pi i)$ liên tục trên $U$. Các giá trị của nó là số nguyên, vì $e^{L_1(z)} = e^{L(z)}$ và @thm:cps-exp-periodic. Một hàm liên tục nhận giá trị nguyên trên một tập liên thông là hàm hằng (@prop:mcon-constant).
 :::
 
+::: lean thm:cps-branches
+:::
+
 Vậy một nhánh trên một miền được xác định bởi giá trị của nó tại một điểm.
 
 ## Lôgarit chính
@@ -41,6 +47,9 @@ và nhảy một lượng $2\pi$ khi đi qua nửa trục thực âm (@def:hol-a
 ::: definition def:cps-principal-log (Lôgarit chính)
 **Lôgarit chính** là hàm trên $\mathbb{C} \setminus \{0\}$ với
 $$ \operatorname{Log} z = \ln |z| + i \operatorname{Arg} z . $$ {#eq:cps-principal-log}
+:::
+
+::: lean def:cps-principal-log
 :::
 
 Theo @eq:cps-all-logs, $e^{\operatorname{Log} z} = z$ với mọi $z \ne 0$. Trên mặt phẳng có vết cắt, $\operatorname{Log}$ liên tục, vì $\ln |z|$ và $\operatorname{Arg} z$ liên tục. Vậy nó là một nhánh của lôgarit trên $\mathbb{C}^-$, và theo @thm:cps-branches nó chỉnh hình ở đó, với đạo hàm $1/z$. Trên nửa trục thực dương nó là lôgarit tự nhiên. Nó là hàm ngược của hàm mũ trên dải của @prop:cps-exp-strip: $\operatorname{Log}(e^w) = w$ khi và chỉ khi $-\pi < \operatorname{Im} w \le \pi$.
@@ -84,6 +93,9 @@ $$ g'(z) = \sum_{n=1}^{\infty} (-1)^{n+1} z^{n-1} = \frac{1}{1 + z} . $$
 Đặt $h(z) = (1 + z) e^{-g(z)}$ trên đĩa. Khi đó $h'(z) = e^{-g(z)} - (1 + z) g'(z) e^{-g(z)} = 0$. Một hàm có đạo hàm $0$ trên một miền là hàm hằng (@thm:hol-zero-derivative), nên $h(z) = h(0) = 1$, và $e^{g(z)} = 1 + z$. Vậy $g(z)$ là một nhánh của lôgarit của $1 + z$ trên đĩa.
 
 Với $|z| < 1$, điểm $1 + z$ nằm trong mặt phẳng có vết cắt, nên $\operatorname{Log}(1 + z)$ là một nhánh thứ hai như vậy. Cả hai triệt tiêu tại $z = 0$, nên chúng trùng nhau theo @thm:cps-branches.
+:::
+
+::: lean prop:cps-log-series
 :::
 
 Với $-z$ thay cho $z$, mệnh đề cho $-\operatorname{Log}(1 - z) = \sum_{n \ge 1} z^n/n$ với $|z| < 1$.

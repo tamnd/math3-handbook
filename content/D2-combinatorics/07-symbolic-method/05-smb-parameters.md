@@ -11,6 +11,9 @@ Let $\mathcal{A}$ be a class and let $\chi$ be a function from $\mathcal{A}$ to 
 $$ A(x, u) = \sum_{\alpha \in \mathcal{A}} x^{\lvert \alpha \rvert} u^{\chi(\alpha)} = \sum_{n, k \ge 0} a_{n,k} \, x^n u^k . $$ {#eq:smb-bgf}
 :::
 
+::: lean def:smb-bgf
+:::
+
 There are finitely many objects of size $n$, so the coefficient of $x^n$ is a polynomial $A_n(u) = \sum_k a_{n,k} u^k$, and $A(x, 1) = A(x)$. To find $A(x, u)$, mark the parts that $\chi$ counts. Each such part gets the weight $u$ beside its $x$. When $\chi$ adds up over the components of a sum, a product or a sequence, the proofs of @thm:smb-sum-product and @thm:smb-sequence go through with $x^{\lvert \alpha \rvert}$ replaced by $x^{\lvert \alpha \rvert} u^{\chi(\alpha)}$.
 
 For example, a composition is a sequence of parts, and to count the parts, mark each part by $u$:

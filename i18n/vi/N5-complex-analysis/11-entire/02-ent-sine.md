@@ -1,7 +1,7 @@
 ---
 title: Tích của hàm sin
 source: content/N5-complex-analysis/11-entire/02-ent-sine.md
-source_hash: "04d7ceeb"
+source_hash: "9e0f052f"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ h'(z) = -\sum_{n \in \mathbb{Z}} \frac{1}{(z - n)^2} . $$
 Chương 6 đã chứng minh $\sum_{n \in \mathbb{Z}} (n + a)^{-2} = \pi^2/\sin^2 \pi a$ với $a$ thực (@eq:res-shifted-squares). Chứng minh chỉ dùng việc $a$ không phải là số nguyên, nên công thức đúng với mỗi $a \in \mathbb{C} \setminus \mathbb{Z}$. Với $a = -z$ nó cho $h'(z) = -\pi^2/\sin^2 \pi z$, chính là đạo hàm của $\pi \cot \pi z$. Vậy $\pi \cot \pi z - h(z)$ là hằng trên miền $\mathbb{C} \setminus \mathbb{Z}$ (@thm:hol-zero-derivative). Cả hai hàm đều lẻ, nên hằng số $c$ thỏa $c = -c$, và $c = 0$.
 :::
 
+::: lean prop:ent-cotangent
+:::
+
 @fig:ent-cotangent cho thấy các tổng riêng phần. Chúng hội tụ chậm: phần đuôi $\sum_{n > N} \frac{2x}{x^2 - n^2}$ gần bằng $-\frac{2x}{N}$.
 
 ::: figure fig:ent-cotangent {fig=n5-ent-cotangent width=0.56}
@@ -44,6 +47,9 @@ $$ \frac{S'(z)}{S(z)} = \frac{1}{z} + \sum_{n=1}^{\infty} \frac{-2z/n^2}{1 - z^2
 Đặt $q = S/\sin \pi z$ trên $\mathbb{C} \setminus \mathbb{Z}$. Khi đó
 $$ q' = q \Big( \frac{S'}{S} - \frac{\pi \cos \pi z}{\sin \pi z} \Big) = 0 , $$
 nên $q$ là một hằng số $c$ trên miền này. Khi $z \to 0$, cả $S(z)/(\pi z)$ và $\sin(\pi z)/(\pi z)$ đều dần tới $1$, nên $c = 1$. Vậy $S = \sin \pi z$ ngoài các số nguyên, và tại các số nguyên cả hai vế đều bằng $0$.
+:::
+
+::: lean thm:ent-sine-product
 :::
 
 ## Wallis và Euler

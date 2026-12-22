@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D2-combinatorics/02-lgv/exercises.md
-source_hash: "ddd795f3"
+source_hash: "5ca69fe3"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Chứng minh $\det(C_{i+j+1})_{i,j=0}^{n-1} = 1$ với các nguồn $A_i = (-2i,
 
 ::: exercise exr:lgv-other-involution {level=3 lean=true}
 Chứng minh @thm:lgv-lemma bằng một phép đối hợp khác. Cố định một thứ tự tôpô. Trong một họ có hai đường đi gặp nhau, gọi $v$ là đỉnh đầu tiên theo thứ tự này nằm trên hai đường đi trở lên. Gọi $i < j$ là hai chỉ số nhỏ nhất của các đường đi qua $v$, và tráo các phần đuôi của $P_i$ và $P_j$ tại $v$. Chứng tỏ rằng ánh xạ này là một phép đối hợp giữ nguyên trọng số và đổi dấu.
+:::
+
+::: lean exr:lgv-other-involution
 :::
 
 ::: exercise exr:lgv-macmahon-two {level=3 compute=true}

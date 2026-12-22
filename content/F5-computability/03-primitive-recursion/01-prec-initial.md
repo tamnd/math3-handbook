@@ -2,7 +2,7 @@
 title: "Initial functions and composition"
 ---
 
-A register program is a list of instructions, and its meaning is a run. There is another way to describe an algorithm: give a few functions that are computable at a glance, and a few rules that build new functions from old ones, each rule turning an algorithm for the old functions into one for the new. A function belongs to the class when a finite list of rule applications produces it. Such a list is a program too, but it is a definition rather than a machine. It has no registers, no states and no time.
+A register program is a list of instructions, and its meaning is a run. There is another way to describe an algorithm: give a few functions that are computable at a glance, and a few rules that build new functions from old ones. Each rule turns an algorithm for the old functions into one for the new. A function belongs to the class when a finite list of rule applications produces it. Such a list is a program too, but it is a definition rather than a machine. It has no registers, no states and no time.
 
 In this chapter every function is total, with arguments and values in $\mathbb{N}$, and has at least one argument. We write $x$ for a tuple $(x_1, \dots, x_k)$ of arguments, and $\max x$ for the largest of $x_1, \dots, x_k$.
 
@@ -29,7 +29,7 @@ The constants come from zero and the successor. The constant function $c$ of $k$
 $$ \underbrace{\operatorname{succ} \circ \cdots \circ \operatorname{succ}}_{c} \circ \operatorname{zero} \circ \operatorname{proj}^k_1 . $$
 We write it as $c$ too.
 
-Composition by itself does not get far. Every function built from the initial functions by composition is a constant $c$ or has the form $x_i + c$, by induction on the construction: the initial functions have these forms, and putting such functions into such a function gives such a function again. Addition $x + y$ is not of either form. The second rule, in @sec:prec-recursion, is a loop.
+Composition by itself does not get far. Every function built from the initial functions by composition is a constant $c$ or has the form $x_i + c$. The proof is by induction on the construction: the initial functions have these forms, and putting such functions into such a function gives such a function again. Addition $x + y$ is not of either form. The second rule, in @sec:prec-recursion, is a loop.
 
 ## Terms
 

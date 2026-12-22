@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F5-computability/03-primitive-recursion/solutions.md
-source_hash: "e6a11ec6"
+source_hash: "b87e470c"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Công thức $2n^2 + 7n + 5$ bằng $5$ tại $n = 0$, và nó tăng $2(2n + 1) 
 :::
 
 ::: solution exr:prec-loop-depth-one
-Ta chứng tỏ: với mọi chương trình $P$ có độ sâu nhiều nhất $1$ có $c_P \ge 1$ sao cho nếu mọi thanh ghi nhiều nhất là $B \ge 1$ khi $P$ bắt đầu, thì mọi thanh ghi nhiều nhất là $c_P B$ khi nó kết thúc. Với $R_i \leftarrow 0$ và $R_i \leftarrow R_j$, $c = 1$. Với $R_i \leftarrow R_i + 1$, $B + 1 \le 2B$, nên $c = 2$. Với một danh sách lệnh, nhân các hằng số với nhau. Với một vòng lặp $\mathrm{LOOP}\ R_i\ \mathrm{DO}\ Q\ \mathrm{END}$ với $Q$ có độ sâu $0$ và $q$ lệnh: một lượt tăng thanh ghi lớn nhất nhiều nhất $q$, vì chỉ các lệnh tăng làm nó tăng và một lệnh sao chép không vượt quá nó. Vòng lặp thực hiện nhiều nhất $B$ lượt, nên lúc kết thúc mọi thanh ghi nhiều nhất là $B + qB$, và $c = 1 + q$.
+Ta chứng tỏ rằng mọi chương trình $P$ có độ sâu nhiều nhất $1$ có một hằng số $c_P \ge 1$ với tính chất sau. Nếu mọi thanh ghi nhiều nhất là $B \ge 1$ lúc bắt đầu, thì mọi thanh ghi nhiều nhất là $c_P B$ lúc kết thúc. Với $R_i \leftarrow 0$ và $R_i \leftarrow R_j$, $c = 1$. Với $R_i \leftarrow R_i + 1$, $B + 1 \le 2B$, nên $c = 2$. Với một danh sách lệnh, nhân các hằng số với nhau. Với một vòng lặp $\mathrm{LOOP}\ R_i\ \mathrm{DO}\ Q\ \mathrm{END}$ với $Q$ có độ sâu $0$ và $q$ lệnh: một lượt tăng thanh ghi lớn nhất nhiều nhất $q$, vì chỉ các lệnh tăng làm nó tăng và một lệnh sao chép không vượt quá nó. Vòng lặp thực hiện nhiều nhất $B$ lượt, nên lúc kết thúc mọi thanh ghi nhiều nhất là $B + qB$, và $c = 1 + q$.
 
 Lúc bắt đầu, các thanh ghi chứa $x_1, \dots, x_k$ và các số không, tất cả nhiều nhất là $B = \max x + 1$. Vậy $f(x) \le c_P (\max x + 1)$. Nếu một chương trình có độ sâu $1$ tính $x \cdot y$, thì $n^2 \le c_P (n + 1)$ với mọi $n$, điều này sai với $n = c_P + 1$, khi $n^2 = c_P n + n > c_P n + c_P$.
 :::
@@ -133,12 +133,12 @@ Nếu vế trái đúng, lần chạy kết thúc với $v$ trong vòng $K(m, v)
 
 ::: solution exr:prec-ackermann1928
 1. Bài báo định nghĩa $\varphi(a, b, 0) = a + b$, $\varphi(a, 0, 1) = 0$, $\varphi(a, 0, 2) = 1$, $\varphi(a, 0, n) = a$ với $n \ge 3$, và $\varphi(a, b + 1, n + 1) = \varphi(a, \varphi(a, b, n + 1), n)$. Mức $1$ cộng $a$ vào giá trị trước, bắt đầu từ $0$, nên $\varphi(a, b, 1) = a \cdot b$. Mức $2$ nhân với $a$, bắt đầu từ $1$, nên $\varphi(a, b, 2) = a^b$. Mức $3$ nâng $a$ lên lũy thừa giá trị trước, bắt đầu từ $a$, nên $\varphi(a, b, 3)$ là một tháp gồm $b + 1$ bản sao của $a$.
-2. Một cách sơ lược, Ackermann chứng tỏ rằng mọi hàm được xây dựng bằng các phép đệ quy của chương này bị chặn bởi một mức cố định của $\varphi$, bằng quy nạp theo định nghĩa của nó, và bản thân $\varphi$ thì không, vì mức của nó là một đối số. Đây là kế hoạch của @thm:prec-ackermann-dominates, với các mức của $\varphi$ thay cho các hàng của $A$.
+2. Một cách sơ lược, Ackermann chứng tỏ rằng mọi hàm được xây dựng bằng các phép đệ quy của chương này bị chặn bởi một mức cố định của $\varphi$, bằng quy nạp theo định nghĩa của nó. Bản thân hàm $\varphi$ thì không, vì mức của nó là một đối số. Đây là kế hoạch của @thm:prec-ackermann-dominates, với các mức của $\varphi$ thay cho các hàng của $A$.
 :::
 
 ::: solution exr:prec-peter1935
-1. Péter viết các hàng dưới dạng các hàm $\varphi_m$ và bắt đầu từ $\varphi_0(n) = 2n + 1$, với $\varphi_{m + 1}(0) = \varphi_m(1)$ và $\varphi_{m + 1}(n + 1) = \varphi_m(\varphi_{m + 1}(n))$ [@peter1935, p. 56]. Robinson giữ hai đẳng thức cuối, viết các hàng thành một hàm hai đối số, và thay hàng đầu tiên bởi $A(0, n) = n + 1$ [@robinson1948]. Với những lựa chọn này, mỗi hàng là phép lặp của hàng trước nó, bắt đầu tại $1$, như trong @eq:prec-ackermann-iterate, các hàng $1$ và $2$ thành $n + 2$ và $2n + 3$, và các chứng minh của @sec:prec-ackermann chỉ cần ba đẳng thức.
-2. Một lập luận đường chéo cần một danh sách các hàm đệ quy nguyên thủy và một cách tính giá trị của hàm thứ $e$ tại $x$. @thm:prec-diagonal lấy danh sách từ các mã của các hạng thức và tính giá trị bằng một chương trình với một ngăn xếp. Péter viết trước các định nghĩa về tính tính được năm 1936, nên bà không thể viện dẫn một chương trình: bà phải chứng tỏ rằng hàm đường chéo của bà được cho bởi các đẳng thức của một phép đệ quy, thuộc một loại tổng quát hơn đệ quy nguyên thủy. Ý tưởng, thay đổi giá trị thứ $e$ của hàm thứ $e$, là như nhau.
+1. Péter viết các hàng dưới dạng các hàm $\varphi_m$ và bắt đầu từ $\varphi_0(n) = 2n + 1$, với $\varphi_{m + 1}(0) = \varphi_m(1)$ và $\varphi_{m + 1}(n + 1) = \varphi_m(\varphi_{m + 1}(n))$ [@peter1935, p. 56]. Robinson giữ hai đẳng thức cuối, viết các hàng thành một hàm hai đối số, và thay hàng đầu tiên bởi $A(0, n) = n + 1$ [@robinson1948]. Với những lựa chọn này, mỗi hàng là phép lặp của hàng trước nó, bắt đầu tại $1$, như trong @eq:prec-ackermann-iterate. Các hàng $1$ và $2$ thành $n + 2$ và $2n + 3$, và các chứng minh của @sec:prec-ackermann chỉ cần ba đẳng thức.
+2. Một lập luận đường chéo cần một danh sách các hàm đệ quy nguyên thủy và một cách tính giá trị của hàm thứ $e$ tại $x$. @thm:prec-diagonal lấy danh sách từ các mã của các hạng thức và tính giá trị bằng một chương trình với một ngăn xếp. Péter viết trước các định nghĩa về tính tính được năm 1936, nên bà không thể viện dẫn một chương trình. Bà phải chứng tỏ rằng hàm đường chéo của bà được cho bởi các đẳng thức của một phép đệ quy, thuộc một loại tổng quát hơn đệ quy nguyên thủy. Ý tưởng, thay đổi giá trị thứ $e$ của hàm thứ $e$, là như nhau.
 :::
 
 ::: solution exr:prec-compute

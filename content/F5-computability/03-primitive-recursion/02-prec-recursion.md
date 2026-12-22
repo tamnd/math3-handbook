@@ -25,7 +25,7 @@ The **primitive recursive functions** form the smallest class of functions that 
 ## Arithmetic
 
 ::: proposition prop:prec-arithmetic (Arithmetic is primitive recursive)
-The following functions are primitive recursive: $x + y$, $x \cdot y$, $x^y$ with $x^0 = 1$, $x!$, the predecessor $\operatorname{pred}(x) = x \mathbin{\dot -} 1$, the truncated subtraction $x \mathbin{\dot -} y$, which is $x - y$ if $x \ge y$ and $0$ otherwise, the sign $\operatorname{sg}(x)$, which is $0$ for $x = 0$ and $1$ otherwise, $\overline{\operatorname{sg}}(x) = 1 \mathbin{\dot -} \operatorname{sg}(x)$, $|x - y|$, $\min(x, y)$ and $\max(x, y)$.
+The functions $x + y$, $x \cdot y$, $x^y$ with $x^0 = 1$, and $x!$ are primitive recursive. So are the predecessor $\operatorname{pred}(x) = x \mathbin{\dot -} 1$ and the truncated subtraction $x \mathbin{\dot -} y$, which is $x - y$ if $x \ge y$ and $0$ otherwise. So are the sign $\operatorname{sg}(x)$, which is $0$ for $x = 0$ and $1$ otherwise, and the functions $\overline{\operatorname{sg}}(x) = 1 \mathbin{\dot -} \operatorname{sg}(x)$, $|x - y|$, $\min(x, y)$ and $\max(x, y)$.
 :::
 
 ::: proof
@@ -107,7 +107,7 @@ Every primitive recursive function is total and computable by a register program
 :::
 
 ::: proof
-By induction on terms. The initial functions are total, and each is computed by a short register program: $\operatorname{zero}$ by the program that halts at once, $\operatorname{succ}$ by a program that moves $R_1$ into $R_0$ and adds $1$, and $\operatorname{proj}^k_i$ by a program that moves $R_i$ into $R_0$.
+By induction on terms. The initial functions are total, and each is computed by a short register program. The program for $\operatorname{zero}$ halts at once, one for $\operatorname{succ}$ moves $R_1$ into $R_0$ and adds $1$, and one for $\operatorname{proj}^k_i$ moves $R_i$ into $R_0$.
 
 A composition $g \circ (f_1, \dots, f_l)$ of total computable functions is total, and it is computable by @prop:rgm-macro.
 

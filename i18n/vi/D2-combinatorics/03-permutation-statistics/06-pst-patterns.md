@@ -1,7 +1,7 @@
 ---
 title: Mẫu
 source: content/D2-combinatorics/03-permutation-statistics/06-pst-patterns.md
-source_hash: "43b38758"
+source_hash: "df748644"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hoán vị $41532$ có các phần tử $1, 5, 3$ ở các vị trí 2, 3 và 4,
 
 ::: definition def:pst-pattern (Mẫu)
 Cho $p \in S_k$ và $w \in S_n$. Ta nói $w$ chứa mẫu $p$ nếu có các vị trí $i_1 < i_2 < \dots < i_k$ sao cho $w_{i_a} < w_{i_b}$ đúng khi $p_a < p_b$, với mọi $a, b \in [k]$. Ngược lại, $w$ **tránh** $p$. Ta viết $\operatorname{Av}_n(p)$ cho tập các $w \in S_n$ tránh $p$.
+:::
+
+::: lean def:pst-pattern
 :::
 
 Vậy $w$ chứa $p$ khi có $k$ phần tử của $w$ chuẩn hóa thành $p$, theo nghĩa của @ex:pst-records. Mọi $w$ đều chứa $1$, và $w$ tránh $21$ chỉ khi nó là hoán vị đồng nhất. Hàm `Contains(w, p)` của `examples/D2/permstat` kiểm tra việc chứa mẫu bằng tìm kiếm.

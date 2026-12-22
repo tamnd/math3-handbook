@@ -1,7 +1,7 @@
 ---
 title: Đẳng cấu phạm trù
 source: content/F6-category-theory/03-equivalences/02-eqv-isomorphism.md
-source_hash: "f6f7759c"
+source_hash: "2045e972"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Ta xét trước khái niệm giống nhau theo nghĩa chặt. Đó là khái ni
 Một hàm tử $F \colon \mathcal{C} \to \mathcal{D}$ là một **đẳng cấu phạm trù** khi có một hàm tử $G \colon \mathcal{D} \to \mathcal{C}$ với $G \circ F = 1_{\mathcal{C}}$ và $F \circ G = 1_{\mathcal{D}}$. Khi đó $\mathcal{C}$ và $\mathcal{D}$ đẳng cấu với nhau, và ta viết $\mathcal{C} \cong \mathcal{D}$.
 :::
 
+::: lean def:eqv-isomorphism
+:::
+
 Định nghĩa này cũng có nghĩa với các phạm trù lớn, chẳng hạn $\mathsf{Ab}$, dù $\mathsf{Cat}$ chỉ chứa các phạm trù nhỏ. Các đẳng thức ở đây là đẳng thức giữa các hàm tử: $G(F(X)) = X$ với mỗi vật và $G(F(f)) = f$ với mỗi cấu xạ.
 
 ::: proposition prop:eqv-iso-bijective (Đẳng cấu phạm trù là song ánh)
@@ -24,6 +27,9 @@ Một hàm tử $F \colon \mathcal{C} \to \mathcal{D}$ là một đẳng cấu p
 Nếu $G$ là một nghịch đảo thì $G$ là ánh xạ ngược của $F$ trên các vật, và $f \mapsto F(f)$ có ánh xạ ngược $g \mapsto G(g)$ trên mỗi tập hom. Ngược lại, cho $F$ là song ánh trên các vật và đầy đủ và trung thành. Gọi $G$ là ánh xạ ngược trên các vật. Với $g \colon Y \to Y'$ trong $\mathcal{D}$, gọi $G(g)$ là cấu xạ duy nhất $f \colon G(Y) \to G(Y')$ với $F(f) = g$. Khi đó $F(G(g' \circ g)) = g' \circ g = F(G(g') \circ G(g))$, và $F$ trung thành, nên $G(g' \circ g) = G(g') \circ G(g)$. Tương tự, $G(1_Y) = 1_{G(Y)}$. Vậy $G$ là một hàm tử, và theo cách dựng, cả hai hợp thành đều là hàm tử đồng nhất.
 :::
 
+::: lean prop:eqv-iso-bijective
+:::
+
 ## Ví dụ
 
 ::: proposition prop:eqv-ab-zmod (Nhóm abel là Z-môđun)
@@ -32,6 +38,9 @@ Các phạm trù $\mathsf{Ab}$ và $\mathsf{Mod}_{\mathbb{Z}}$ đẳng cấu v�
 
 ::: proof
 Một nhóm abel $A$ là một $\mathbb{Z}$-môđun với đúng một phép nhân vô hướng: $n a = a + \dots + a$ gồm $n$ số hạng khi $n > 0$, $0 a = 0$, và $(-n) a = -(n a)$. Thật vậy, các tiên đề của môđun buộc $1 a = a$ và $(m + n) a = m a + n a$, và theo quy nạp, các điều này xác định $n a$ với mọi $n$. Ngược lại, phép nhân này thỏa mãn các tiên đề; chẳng hạn $n(a + b) = n a + n b$ đúng vì $A$ giao hoán. Vậy quy tắc biến $A$ thành môđun này là một song ánh từ các nhóm abel đến các $\mathbb{Z}$-môđun, với ánh xạ ngược là ánh xạ quên. Một đồng cấu nhóm $f$ thỏa mãn $f(n a) = n f(a)$, theo quy nạp trên $n$, nên nó là $\mathbb{Z}$-tuyến tính. Một ánh xạ $\mathbb{Z}$-tuyến tính là một đồng cấu. Vậy các tập hom bằng nhau, và ta áp dụng được @prop:eqv-iso-bijective.
+:::
+
+::: lean prop:eqv-ab-zmod
 :::
 
 ::: example ex:eqv-isomorphisms (Thêm các đẳng cấu phạm trù)
@@ -51,6 +60,9 @@ Các phạm trù $\mathrm{Mat}_K$ và $\mathsf{FinVect}_K$ không đẳng cấu 
 
 ::: proof
 Trong $\mathrm{Mat}_K$, hai vật đẳng cấu thì bằng nhau, vì một ma trận khả nghịch là ma trận vuông. Trong $\mathsf{FinVect}_K$, các không gian $K$ và $\{(x, x) : x \in K\} \subseteq K^2$ khác nhau và đẳng cấu với nhau. Một đẳng cấu phạm trù $F \colon \mathsf{FinVect}_K \to \mathrm{Mat}_K$ sẽ biến chúng thành hai vật khác nhau của $\mathrm{Mat}_K$, và hai vật này đẳng cấu với nhau theo @prop:fnt-preserves-iso. Điều đó không thể xảy ra.
+:::
+
+::: lean prop:eqv-mat-not-iso
 :::
 
 Cùng lập luận đó chỉ ra rằng $\mathsf{FinSet}$ không đẳng cấu với phạm trù con đầy của nó trên các tập $\{0, \dots, n - 1\}$. Trong cả hai trường hợp, sự khác biệt nằm ở các bản sao: một phạm trù giữ nhiều bản sao đẳng cấu của một vật, còn phạm trù kia chỉ giữ một bản sao. Mục tiếp theo đưa ra một khái niệm giống nhau bỏ qua sự khác biệt này.

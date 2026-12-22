@@ -1,7 +1,7 @@
 ---
 title: Các bất đẳng thức và luật số lớn
 source: content/P1-probability/10-laws-of-large-numbers/index.md
-source_hash: "b25f70ef"
+source_hash: "ee6a8dff"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,4 +29,4 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 4, bạn cần kỳ vọng, phương sai và các bất đẳng thức Markov và Chebyshev (@thm:markov-inequality, @thm:chebyshev-inequality). Từ Chương 2, bạn cần tính độc lập và bổ đề thứ nhất của Borel và Cantelli (@thm:borel-cantelli-first). Từ Chương 7, bạn cần các biến ngẫu nhiên độc lập (@def:independent-random-variables) và các sự kiện rằng kỳ vọng của tích các biến độc lập là tích các kỳ vọng và các phương sai của chúng cộng lại (@thm:expectation-product-independent, @thm:variance-of-sum). @sec:lln-exponential-bounds dùng hàm sinh mômen của Chương 9 (@def:mgf). Từ giáo trình giải tích, bạn cần giới hạn của dãy số, định lý Taylor (@thm:taylor-lagrange) và tính liên tục đều (@def:uniformly-continuous).
+Từ Chương 1, bạn cần các $\sigma$-đại số, tính liên tục của xác suất và chặn hợp (@def:sigma-algebra, @thm:continuity-of-probability, @thm:union-bound). Từ Chương 4, bạn cần kỳ vọng, phương sai và các bất đẳng thức Markov và Chebyshev (@thm:markov-inequality, @thm:chebyshev-inequality). Từ Chương 2, bạn cần tính độc lập và bổ đề thứ nhất của Borel và Cantelli (@thm:borel-cantelli-first). Từ Chương 7, bạn cần các biến ngẫu nhiên độc lập (@def:independent-random-variables) và các sự kiện rằng kỳ vọng của tích các biến độc lập là tích các kỳ vọng và các phương sai của chúng cộng lại (@thm:expectation-product-independent, @thm:variance-of-sum). Các ví dụ và bài tập dùng phân phối nhị thức và phân phối Poisson của Chương 5 (@def:binomial, @def:poisson). @sec:lln-exponential-bounds dùng hàm sinh mômen của Chương 9 (@def:mgf). Từ giáo trình giải tích, bạn cần giới hạn của dãy số, định lý Taylor (@thm:taylor-lagrange) và tính liên tục đều (@def:uniformly-continuous).

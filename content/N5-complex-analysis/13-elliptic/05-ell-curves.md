@@ -12,6 +12,9 @@ $$ E = \{ (x, y) \in \mathbb{C}^2 : y^2 = 4x^3 - g_2 x - g_3 \} \cup \{ O \} , $
 where $O$ is one extra point, the *point at infinity*.
 :::
 
+::: lean def:ell-elliptic-curve
+:::
+
 The condition on $g_2$ and $g_3$ says that the cubic $4x^3 - g_2 x - g_3$ has three distinct roots. Then the curve has no singular point: the two partial derivatives of $y^2 - 4x^3 + g_2 x + g_3$ are $2y$ and $-(12 x^2 - g_2)$, and they vanish together only at a multiple root of the cubic. @exr:ell-real-cubics looks at a curve where this fails.
 
 For real $g_2$ and $g_3$ we can draw the real points. @fig:ell-cubic shows two cases. If the cubic has three real roots $e_1 > e_2 > e_3$, the real points form an oval over $[e_3, e_2]$ and an unbounded branch over $[e_1, \infty)$. If it has one real root, they form one piece.

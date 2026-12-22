@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi Möbius
 source: content/N5-complex-analysis/09-conformal/02-conf-mobius.md
-source_hash: "04adb638"
+source_hash: "a6266aa7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các ánh xạ của mục này là thương của hai đa thức bậc nhất. 
 Cho $a, b, c, d \in \mathbb{C}$ với $ad - bc \ne 0$. **Phép biến đổi Möbius** với các hệ số này là ánh xạ $T \colon \hat{\mathbb{C}} \to \hat{\mathbb{C}}$ với
 $$ T(z) = \frac{az + b}{cz + d} . $$ {#eq:conf-mobius}
 Nếu $c \ne 0$, ta đặt $T(-d/c) = \infty$ và $T(\infty) = \frac{a}{c}$. Nếu $c = 0$, ta đặt $T(\infty) = \infty$. Ta viết $T_M$ cho ánh xạ có ma trận $M = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$.
+:::
+
+::: lean def:conf-mobius
 :::
 
 Điều kiện $ad - bc \ne 0$ nói rằng [[determinant|định thức]] của $M$ khác $0$. Nó loại trừ các ánh xạ hằng: nếu $ad = bc$, tử số và mẫu số tỉ lệ với nhau. Các giá trị tại $\infty$ và tại $-d/c$ là các giới hạn của $T(z)$, nên $T$ liên tục trên $\hat{\mathbb{C}}$ với khoảng cách dây cung của Chương 1. Ở nơi $cz + d \ne 0$,

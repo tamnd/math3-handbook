@@ -1,12 +1,12 @@
 ---
 title: "Các hàm ban đầu và phép hợp"
 source: content/F5-computability/03-primitive-recursion/01-prec-initial.md
-source_hash: "c743c708"
+source_hash: "2daa2df4"
 translator: agent
 reviewed_by: ""
 ---
 
-Một chương trình thanh ghi là một danh sách các lệnh, và ý nghĩa của nó là một lần chạy. Có một cách khác để mô tả một thuật toán: đưa ra vài hàm tính được chỉ bằng một cái nhìn, và vài quy tắc xây dựng hàm mới từ hàm cũ, mỗi quy tắc biến một thuật toán cho các hàm cũ thành một thuật toán cho hàm mới. Một hàm thuộc lớp này khi một danh sách hữu hạn các lần áp dụng quy tắc tạo ra nó. Một danh sách như vậy cũng là một chương trình, nhưng nó là một định nghĩa chứ không phải một cái máy. Nó không có thanh ghi, không có trạng thái và không có thời gian.
+Một chương trình thanh ghi là một danh sách các lệnh, và ý nghĩa của nó là một lần chạy. Có một cách khác để mô tả một thuật toán: đưa ra vài hàm tính được chỉ bằng một cái nhìn, và vài quy tắc xây dựng hàm mới từ hàm cũ. Mỗi quy tắc biến một thuật toán cho các hàm cũ thành một thuật toán cho hàm mới. Một hàm thuộc lớp này khi một danh sách hữu hạn các lần áp dụng quy tắc tạo ra nó. Một danh sách như vậy cũng là một chương trình, nhưng nó là một định nghĩa chứ không phải một cái máy. Nó không có thanh ghi, không có trạng thái và không có thời gian.
 
 Trong chương này mọi hàm đều toàn phần, với các đối số và giá trị trong $\mathbb{N}$, và có ít nhất một đối số. Ta viết $x$ cho một bộ $(x_1, \dots, x_k)$ các đối số, và $\max x$ cho số lớn nhất trong $x_1, \dots, x_k$.
 
@@ -33,7 +33,7 @@ Các hằng đến từ hàm không và hàm kế tiếp. Hàm hằng $c$ có $k
 $$ \underbrace{\operatorname{succ} \circ \cdots \circ \operatorname{succ}}_{c} \circ \operatorname{zero} \circ \operatorname{proj}^k_1 . $$
 Ta cũng viết nó là $c$.
 
-Riêng phép hợp thì không đi được xa. Mọi hàm được xây dựng từ các hàm ban đầu bằng phép hợp là một hằng $c$ hoặc có dạng $x_i + c$, bằng quy nạp theo cách xây dựng: các hàm ban đầu có các dạng này, và đặt các hàm như vậy vào một hàm như vậy lại cho một hàm như vậy. Phép cộng $x + y$ không có dạng nào trong hai dạng đó. Quy tắc thứ hai, trong @sec:prec-recursion, là một vòng lặp.
+Riêng phép hợp thì không đi được xa. Mọi hàm được xây dựng từ các hàm ban đầu bằng phép hợp là một hằng $c$ hoặc có dạng $x_i + c$. Chứng minh là bằng quy nạp theo cách xây dựng: các hàm ban đầu có các dạng này, và đặt các hàm như vậy vào một hàm như vậy lại cho một hàm như vậy. Phép cộng $x + y$ không có dạng nào trong hai dạng đó. Quy tắc thứ hai, trong @sec:prec-recursion, là một vòng lặp.
 
 ## Các hạng thức
 

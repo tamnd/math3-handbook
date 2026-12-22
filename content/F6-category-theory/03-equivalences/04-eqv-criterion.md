@@ -11,6 +11,9 @@ To check the definition, one must build the inverse equivalence $G$ and both nat
 A functor $F \colon \mathcal{C} \to \mathcal{D}$ is **essentially surjective** when each object $Y$ of $\mathcal{D}$ is isomorphic to $F(X)$ for some object $X$ of $\mathcal{C}$.
 :::
 
+::: lean def:eqv-essentially-surjective
+:::
+
 A functor that is surjective on objects has this property, and so does $M \colon \mathrm{Mat}_K \to \mathsf{FinVect}_K$, which is not surjective on objects: each $V$ is isomorphic to $K^{\dim V}$. The inclusion of the full subcategory of $\mathsf{FinSet}$ on the sets $\{0, \dots, n - 1\}$ has the property too. The inclusion of $\mathsf{Ab}$ in $\mathsf{Grp}$ does not, since no abelian group is isomorphic to $S_3$.
 
 A fully faithful functor also reflects isomorphisms.
@@ -21,6 +24,9 @@ Let $F$ be fully faithful and $f \colon X \to X'$ a morphism such that $F(f)$ is
 
 ::: proof
 Since $F$ is full, $F(f)^{-1} = F(g)$ for some $g \colon X' \to X$. Then $F(g \circ f) = 1_{F(X)} = F(1_X)$, and $F$ is faithful, so $g \circ f = 1_X$. In the same way $f \circ g = 1_{X'}$. For the second claim, an isomorphism $F(X) \to F(X')$ is $F(f)$ for some $f$, since $F$ is full.
+:::
+
+::: lean lem:eqv-reflect
 :::
 
 ## The criterion
@@ -40,6 +46,9 @@ and $F(G(1_Y)) = 1 = F(1_{G(Y)})$. Since $F$ is faithful, $G$ is a functor. By c
 For $X$ in $\mathcal{C}$, let $\eta_X \colon X \to G(F(X))$ be the one morphism with $F(\eta_X) = \varepsilon_{F(X)}^{-1}$. It is an isomorphism by @lem:eqv-reflect. For $f \colon X \to X'$, the naturality of $\varepsilon$ at $F(f)$ gives
 $$ F(G(F(f)) \circ \eta_X) = F(G(F(f))) \circ \varepsilon_{F(X)}^{-1} = \varepsilon_{F(X')}^{-1} \circ F(f) = F(\eta_{X'} \circ f) . $$
 Since $F$ is faithful, $G(F(f)) \circ \eta_X = \eta_{X'} \circ f$, and $\eta$ is natural.
+:::
+
+::: lean thm:eqv-criterion
 :::
 
 ::: figure fig:eqv-criterion {fig=f6-eqv-criterion width=0.7}

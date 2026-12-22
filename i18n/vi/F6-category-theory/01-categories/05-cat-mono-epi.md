@@ -1,7 +1,7 @@
 ---
 title: Đơn cấu và toàn cấu
 source: content/F6-category-theory/01-categories/05-cat-mono-epi.md
-source_hash: "5e719234"
+source_hash: "c7b519d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $\mathcal{C}$ là một phạm trù.
 
 1. Một cấu xạ $m \colon X \to Y$ là một **đơn cấu** khi $m \circ g = m \circ h$ kéo theo $g = h$, với mọi vật $W$ và mọi $g, h \colon W \to X$.
 2. Một cấu xạ $e \colon X \to Y$ là một **toàn cấu** khi $g \circ e = h \circ e$ kéo theo $g = h$, với mọi vật $Z$ và mọi $g, h \colon Y \to Z$.
+:::
+
+::: lean def:cat-mono-epi
 :::
 
 Ta cũng nói $m$ là *mono* hay *monic*, và $e$ là *epi* hay *epic*. Một đơn cấu giản ước được bên trái, và một toàn cấu giản ước được bên phải (@fig:cat-mono-epi).
@@ -67,6 +70,9 @@ Cho $m \colon X \to Y$ là đơn ánh, và giả sử $m \circ g = m \circ h$. K
 Khi đó $g \neq h$, nên $m \circ g \neq m \circ h$. Hai ánh xạ này biến phần tử sinh của $T$ thành $m(x)$ và $m(x')$, và chúng được xác định bởi giá trị đó. Vậy $m(x) \neq m(x')$.
 :::
 
+::: lean thm:cat-mono-concrete
+:::
+
 Với toàn cấu, không có chứng minh chung như vậy, và các câu trả lời khác nhau. Trong $\mathsf{Set}$, một toàn cấu là toàn ánh: nếu $e \colon X \to Y$ bỏ sót $y$, thì ánh xạ $g \colon Y \to \{0, 1\}$ bằng $1$ tại $y$ và bằng $0$ ở mọi chỗ khác, cùng với ánh xạ hằng $h = 0$, thỏa mãn $g \circ e = h \circ e$ nhưng $g \neq h$. Cùng ý đó dùng được trong $\mathsf{Vect}_K$, với ánh xạ thương $Y \to Y / e(X)$ và ánh xạ không, và trong $\mathsf{Ab}$, với $Y \to Y/e(X)$. Trong $\mathsf{Top}$, nó dùng được với đích $\{0, 1\}$ mang tôpô thô, vì mọi ánh xạ vào một không gian thô đều liên tục. Trong $\mathsf{Ring}$, nó không dùng được.
 
 ::: theorem thm:cat-epi-ring (Phép nhúng Z vào Q là một toàn cấu)
@@ -81,6 +87,9 @@ $$ f(m/n) = f(m) f(n)^{-1} = g(m) g(n)^{-1} = g(m/n) $$
 với mọi $m$ và mọi $n \neq 0$. Vậy $f = g$. @fig:cat-z-to-q vẽ hai nửa của lập luận này.
 :::
 
+::: lean thm:cat-epi-ring
+:::
+
 ::: figure fig:cat-z-to-q {fig=f6-cat-z-to-q width=0.9}
 Vì sao $\mathbb{Z} \to \mathbb{Q}$ là một toàn cấu vành. Bên trái: $f$ và $g$ đi từ $\mathbb{Q}$ bằng nhau sau phép nhúng $i$. Bên phải: giá trị tại $3/4$ được xác định bởi các giá trị tại $3$ và $4$, vì $f(3/4) = f(3) f(4)^{-1}$. Chương trình kiểm tra công thức này cho đồng cấu $q \mapsto (q, q)$ vào $\mathbb{Q} \times \mathbb{Q}$ trên các phân số nhỏ.
 :::
@@ -93,6 +102,9 @@ Trong $\mathsf{Haus}$, một ánh xạ liên tục $e \colon X \to Y$ có ảnh 
 
 ::: proof
 Cho $g, h \colon Y \to Z$ với $Z$ Hausdorff và $g \circ e = h \circ e$. Đặt $E = \{y : g(y) = h(y)\}$. Nếu $y \notin E$ thì hai điểm $g(y) \neq h(y)$ có các lân cận mở rời nhau $U$ và $V$. Tập $W = g^{-1}(U) \cap h^{-1}(V)$ mở, chứa $y$, và không giao với $E$. Vậy $E$ đóng. Nó chứa $e(X)$, là một tập trù mật, nên $E = Y$ và $g = h$.
+:::
+
+::: lean prop:cat-epi-hausdorff
 :::
 
 Trong $\mathsf{Top}$, cùng phép nhúng $\mathbb{Q} \to \mathbb{R}$ đó không phải là toàn cấu, do không gian thô $\{0, 1\}$ ở trên. Một cấu xạ có là toàn cấu hay không phụ thuộc vào phạm trù. Một phạm trù nhỏ hơn có ít mũi tên thử $g$, $h$ hơn, nên giản ước dễ hơn.
@@ -115,12 +127,18 @@ $$ g_2(h)(\infty) = \sigma(g_1(h)(K)) = \sigma(hK) = hK \neq \infty = g_1(h)(\in
 Vậy $g_1 \neq g_2$, và $f$ không phải là một toàn cấu.
 :::
 
+::: lean thm:cat-epi-grp
+:::
+
 ## Đơn cấu chẻ và toàn cấu chẻ
 
 Một hàm có nghịch đảo trái là đơn ánh, và một hàm có nghịch đảo phải là toàn ánh. Dạng mũi tên của các sự kiện này mạnh hơn đơn cấu và toàn cấu.
 
 ::: definition def:cat-split (Đơn cấu chẻ và toàn cấu chẻ)
 Một cấu xạ $m \colon X \to Y$ là một **đơn cấu chẻ** khi có $r \colon Y \to X$ với $r \circ m = 1_X$. Khi đó $r$ là một *phép co rút* của $m$. Một cấu xạ $e \colon X \to Y$ là một **toàn cấu chẻ** khi có $s \colon Y \to X$ với $e \circ s = 1_Y$. Khi đó $s$ là một *lát cắt* của $e$.
+:::
+
+::: lean def:cat-split
 :::
 
 Một đơn cấu chẻ là một đơn cấu: từ $m \circ g = m \circ h$, hợp thành với $r$ để được $g = h$. Tương tự, một toàn cấu chẻ là một toàn cấu. Trong định nghĩa, $r$ là một toàn cấu chẻ với lát cắt $m$. Các hàm `Retraction` và `Section` của `fincat` tìm $r$ hoặc $s$ trong tập hom theo chiều ngược lại.
@@ -144,6 +162,9 @@ Cho $m \colon X \to Y$ là đơn ánh, và cố định $x_0 \in X$. Định ngh
 Giả sử có tiên đề chọn (F3, @def:zfc-choice), và cho $e \colon X \to Y$ là toàn ánh. Các thớ $e^{-1}(y)$ tạo thành một tập các tập khác rỗng. Một hàm chọn chọn ra $s(y) \in e^{-1}(y)$, và khi đó $e \circ s = 1_Y$. Ngược lại, cho $\mathcal{F}$ là một tập các tập khác rỗng. Đặt $X = \{(A, a) : A \in \mathcal{F}, a \in A\}$ và $e(A, a) = A$. Khi đó $e \colon X \to \mathcal{F}$ là toàn ánh. Một lát cắt $s$ có $s(A) = (A, a)$ với $a \in A$, và $A \mapsto a$ là một hàm chọn.
 :::
 
+::: lean prop:cat-split-choice
+:::
+
 Tập rỗng là ngoại lệ đối với đơn cấu: ánh xạ $\varnothing \to \{0\}$ là đơn ánh, nhưng không có ánh xạ nào $\{0\} \to \varnothing$.
 
 ## Đơn cấu và toàn cấu chẻ cùng lúc
@@ -158,6 +179,9 @@ Cho $f \colon X \to Y$ là một đơn cấu và là một toàn cấu chẻ. Kh
 Cho $s$ là một lát cắt, tức là $f \circ s = 1_Y$. Khi đó
 $$ f \circ (s \circ f) = (f \circ s) \circ f = f = f \circ 1_X . $$
 Vì $f$ là một đơn cấu nên $s \circ f = 1_X$. Vậy $s$ là một nghịch đảo của $f$. Phát biểu thứ hai có cùng chứng minh, với mọi phép hợp thành được đảo ngược.
+:::
+
+::: lean thm:cat-split-iso
 :::
 
 Câu cuối của chứng minh là một trường hợp đầu tiên của tính đối ngẫu, chủ đề của @sec:cat-constructions.

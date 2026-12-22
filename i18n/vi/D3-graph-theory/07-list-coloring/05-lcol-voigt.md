@@ -1,7 +1,7 @@
 ---
 title: "Giới hạn của định lý"
 source: content/D3-graph-theory/07-list-coloring/05-lcol-voigt.md
-source_hash: "9d08e55a"
+source_hash: "a854f2b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ Một đồ thị phẳng hai phía không có tam giác, nên nó 4-chọn đư
 
 ::: definition def:lcol-orientation (Định hướng)
 Một **định hướng** của một đồ thị $G$ là một đồ thị có hướng $D$ trên $V(G)$ có, với mỗi cạnh $uv$ của $G$, đúng một trong hai cung $uv$ và $vu$, và không có cung nào khác. Ta viết $\deg^{+}_D(v)$ cho bậc ra của $v$ trong $D$.
+:::
+
+::: lean def:lcol-orientation
 :::
 
 Cận $\operatorname{ch}(G) \le \operatorname{col}(G)$ của @prop:lcol-choice-bounds dùng một thứ tự của các đỉnh, và mỗi đỉnh chỉ thấy các đỉnh đứng trước. Một định hướng là một công cụ tổng quát hơn. Định hướng mỗi cạnh từ đầu mút đứng sau tới đầu mút đứng trước. Khi đó $\deg^{+}_D(v)$ là số láng giềng đứng trước, và các danh sách kích thước $\deg^{+}_D(v) + 1$ là đủ. Một định hướng xuất phát từ một thứ tự không có chu trình có hướng nào. Alon và Tarsi đã tìm ra một điều kiện cho phép có chu trình có hướng [@alon1992].

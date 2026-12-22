@@ -1,7 +1,7 @@
 ---
 title: Các định lý Liouville
 source: content/N5-complex-analysis/13-elliptic/02-ell-liouville.md
-source_hash: "3c7c8f25"
+source_hash: "2d3f1250"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một hàm eliptic không có cực điểm là hằng.
 
 ::: proof
 Cho $f$ là hàm eliptic không có cực điểm. Khi đó $f$ là hàm nguyên, và nói riêng liên tục trên tập compact $\bar P_0$, nên $|f| \le C$ ở đó. Mọi giá trị của $f$ là một giá trị trên $P_0$, nên $|f| \le C$ trên $\mathbb{C}$. Theo định lý Liouville (@thm:cif-liouville), $f$ là hằng.
+:::
+
+::: lean thm:ell-liouville-constant
 :::
 
 ::: corollary cor:ell-same-poles (Các phần chính bằng nhau)

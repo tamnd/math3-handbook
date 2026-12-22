@@ -60,6 +60,9 @@ Let $P_n(x) = \prod_{i=0}^{n-1} (1 + q^i x)$. Show that $P_n(x) = (1 + x) \, P_{
 2. Show that $\sum_{k=0}^{n} (-1)^k \binom{n}{k}_q = 0$ for odd $n$. Compute the sum for $n = 2$ and $n = 4$.
 :::
 
+::: lean exr:qan-alternating-sum
+:::
+
 ::: exercise exr:qan-euler-products {level=3}
 1. Let $F(x) = \prod_{i \ge 0} (1 + q^i x) = \sum_k a_k x^k$. Show that $F(x) = (1 + x) F(qx)$, deduce $(1 - q^k) a_k = q^{k-1} a_{k-1}$, and prove @eq:qan-euler-distinct again.
 2. Prove @eq:qan-euler-all in the same way from $G(x) = \prod_{i \ge 0} (1 - q^i x)^{-1}$.

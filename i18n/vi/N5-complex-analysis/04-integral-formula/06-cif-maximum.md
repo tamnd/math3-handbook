@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý môđun cực đại
 source: content/N5-complex-analysis/04-integral-formula/06-cif-maximum.md
-source_hash: "636fa2cb"
+source_hash: "491a714f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ |f(a)| \le \frac{1}{2\pi} \int_0^{2\pi} |f(a + re^{it})| \, dt \le |f(a)| . $
 Vậy tích phân ở giữa bằng $|f(a)|$, và hàm liên tục $|f(a)| - |f(a + re^{it})| \ge 0$ có tích phân bằng $0$. Vậy nó triệt tiêu với mọi $t$, và $|f| = |f(a)|$ trên mỗi đường tròn $C(a, r)$. Do đó $|f|$ là hằng trên đĩa $D(a, R)$, và $f$ là hằng trên đĩa đó theo @prop:hol-modulus-constant. Theo @thm:cif-identity, $f$ là hằng trên $U$.
 :::
 
+::: lean thm:cif-maximum-modulus
+:::
+
 Đây là **nguyên lý môđun cực đại**. Một hàm chỉnh hình khác hằng không có môđun lớn nhất bên trong miền của nó. Với một miền bị chặn, nguyên lý cho biết nơi đạt giá trị lớn nhất: trên biên.
 
 ::: corollary cor:cif-maximum-boundary (Cực đại nằm trên biên)
@@ -28,6 +31,9 @@ Cho $U$ là một miền bị chặn, và cho $f$ liên tục trên bao đóng $
 
 ::: proof
 Bao đóng $\bar U$ đóng và bị chặn, nên compact (@thm:cpt-heine-borel), và $|f|$ đạt giá trị lớn nhất tại một điểm $b$ nào đó của $\bar U$ (@thm:mcont-extreme-value). Nếu $b \in U$, thì $|f|$ có một cực đại địa phương tại $b$, và $f$ là hằng trên $U$ theo @thm:cif-maximum-modulus. Theo tính liên tục, nó là hằng trên $\bar U$, và giá trị lớn nhất cũng đạt được trên $\partial U$, tập này khác rỗng vì $U$ bị chặn và $\mathbb{C}$ liên thông.
+:::
+
+::: lean cor:cif-maximum-boundary
 :::
 
 Vậy một cận trên biên là một cận bên trong: nếu $|f| \le M$ trên $\partial U$, thì $|f| \le M$ trên $U$. Đây là cách chứng minh phần lớn các bất đẳng thức cho hàm chỉnh hình, từ bổ đề Schwarz ở Chương 9 tới các định lý tăng trưởng của Chương 11.
@@ -50,6 +56,9 @@ Cho $U$ là một miền và $f$ chỉnh hình trên $U$ không có không đi�
 
 ::: proof
 Hàm $1/f$ chỉnh hình trên $U$, và $|1/f|$ có một cực đại địa phương tại nơi $|f|$ có một cực tiểu địa phương. Áp dụng @thm:cif-maximum-modulus.
+:::
+
+::: lean cor:cif-minimum-modulus
 :::
 
 Nguyên lý cực tiểu cho một chứng minh thứ hai của @thm:cif-fta. Cho $p$ là một đa thức khác hằng. Vì $|p(z)| \to \infty$ khi $|z| \to \infty$, giá trị nhỏ nhất của $|p|$ trên một đĩa đóng lớn đạt được bên trong đĩa. Theo @cor:cif-minimum-modulus, $p$ phải có một không điểm ở đó.

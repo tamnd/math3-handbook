@@ -1,7 +1,7 @@
 ---
 title: Các đối tượng Catalan và bổ đề vòng
 source: content/D2-combinatorics/01-involutions/06-invol-catalan.md
-source_hash: "024e70fa"
+source_hash: "7de2f2d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,16 +14,25 @@ D1 đã tìm thấy các số Catalan trong bốn họ: cây nhị phân, đư�
 Một **đường Dyck** nửa độ dài $n$ là một từ gồm các chữ $U$ và $D$, với $n$ chữ mỗi loại, sao cho mỗi tiền tố có số chữ $U$ ít nhất bằng số chữ $D$. Xem như một đường đi trong mặt phẳng, nó dùng các bước $U = (1, 1)$ và $D = (1, -1)$ từ $(0, 0)$ đến $(2n, 0)$ và không bao giờ đi xuống dưới trục hoành.
 :::
 
+::: lean def:invol-dyck-path
+:::
+
 Đây là định nghĩa của @sec:catalan-numbers. Ta nói "nửa độ dài $n$" thay cho độ dài $2n$, để chỉ số khớp với $C_n$. Theo @prop:gf-dyck-count, có $C_n$ đường Dyck nửa độ dài $n$.
 
 ::: definition def:invol-plane-tree (Cây phẳng)
 Một **cây phẳng** là một [[rooted-tree|cây có gốc]] trong đó các con của mỗi đỉnh được sắp theo một thứ tự, từ trái sang phải. Một cách tương đương, một cây phẳng là một gốc cùng với một danh sách hữu hạn $(T_1, \dots, T_k)$ các cây phẳng, $k \ge 0$, là các cây con của các con của gốc theo thứ tự.
 :::
 
+::: lean def:invol-plane-tree
+:::
+
 D1 gọi các cây này là cây có thứ tự. Một cây phẳng không phải là một cây nhị phân. Một đỉnh của một cây phẳng có thể có bao nhiêu con cũng được, và một con duy nhất không phải là con trái hay con phải. Có một cây phẳng không có cạnh nào, một cây có một cạnh, hai cây có hai cạnh (một đường đi, và một gốc có hai con), và năm cây có ba cạnh.
 
 ::: definition def:invol-noncrossing-partition (Phân hoạch không cắt nhau)
 Một phân hoạch của $[n]$ thành các khối là một **phân hoạch không cắt nhau** nếu không có $a < b < c < d$ nào sao cho $a$ và $c$ nằm trong một khối còn $b$ và $d$ nằm trong một khối khác.
+:::
+
+::: lean def:invol-noncrossing-partition
 :::
 
 Đặt các điểm $1, \dots, n$ theo thứ tự trên một đường tròn và vẽ mỗi khối thành đa giác trên các điểm của nó. Khi đó phân hoạch không cắt nhau đúng khi không có hai đa giác nào gặp nhau. Trong 15 phân hoạch của $[4]$, chỉ có $\{1, 3\}, \{2, 4\}$ là cắt nhau, và @fig:invol-noncrossing cho thấy 14 phân hoạch còn lại. Các phân hoạch không cắt nhau được Kreweras nghiên cứu đầu tiên như một họ [@kreweras1972].
@@ -59,6 +68,9 @@ Cho $n \ge 0$. Mỗi ánh xạ sau đây là một song ánh, và mỗi họ có
 Vậy cách đọc sau đây đảo ngược ánh xạ. Giữ một ngăn xếp các khối mở cùng số chỗ còn trống trong mỗi khối. Tại chữ $D$ thứ $i$, gọi $b$ là số chữ $U$ ngay trước nó. Nếu $b > 0$, thì $i$ mở một khối mới có $b$ phần tử, khối này được đặt lên đỉnh ngăn xếp nếu $b > 1$. Nếu $b = 0$, thì $i$ gia nhập khối ở đỉnh ngăn xếp, và khối đó rời ngăn xếp khi nó đầy. Điều kiện tiền tố làm cho ngăn xếp khác rỗng khi cần đến nó. Cách đọc chỉ đặt $i$ vào khối ở đỉnh, nên nó không tạo ra chỗ cắt nhau nào. Thật vậy, nếu $a < a' < i < d$ với $a, i \in B$ và $a', d \in B'$, thì $B'$ nằm trên $B$ trong ngăn xếp khi $i$ tới, vì $d$ vẫn còn thiếu. Vậy mỗi đường Dyck đến từ đúng một phân hoạch không cắt nhau.
 
 Giờ cả bốn họ đều có kích thước bằng số đường Dyck, tức là $C_n$ theo @prop:gf-dyck-count.
+:::
+
+::: lean thm:invol-catalan-bijections
 :::
 
 @fig:invol-plane-tree-dyck cho thấy ánh xạ 1 với một cây có năm cạnh. Mỗi cạnh cho một cặp ghép đôi: chữ $U$ của nó và chữ $D$ quay về cùng độ cao.
@@ -133,6 +145,9 @@ $$ C_n = \frac{1}{2n + 1} \binom{2n + 1}{n} = \frac{1}{n + 1} \binom{2n}{n} . $$
 Cho $W$ là tập các từ có $n + 1$ chữ $U = +1$ và $n$ chữ $D = -1$, nên $\lvert W \rvert = \binom{2n+1}{n}$ và mỗi từ có tổng 1. Đếm các cặp $(w, r)$ với $w \in W$, $0 \le r \le 2n$, và phép quay của $w$ đi $r$ là tốt. Theo bổ đề vòng với $k = 1$, mỗi $w$ có đúng một $r$ như vậy, nên có $\binom{2n+1}{n}$ cặp. Mặt khác, một từ tốt $g$ là phép quay đi $r$ của đúng một từ, là phép quay của $g$ đi $2n + 1 - r$, với mỗi giá trị trong $2n + 1$ giá trị của $r$. Vậy số từ tốt là $\binom{2n+1}{n}/(2n + 1)$.
 
 Một từ tốt bắt đầu bằng $U$, và phần còn lại luôn ở độ cao ít nhất 1 và kết thúc ở độ cao 1. Vậy các từ tốt là các từ $UP$ với $P$ là một đường Dyck nửa độ dài $n$. Cuối cùng, $\frac{1}{2n+1}\binom{2n+1}{n} = \frac{(2n)!}{n!\,(n+1)!} = \frac{1}{n+1}\binom{2n}{n}$.
+:::
+
+::: lean cor:invol-catalan-third-proof
 :::
 
 Cùng phép đếm đó với $a$ chữ $+1$ và $b$ chữ $-1$ lại cho [[ballot-problem|định lý lá phiếu]] của D1.

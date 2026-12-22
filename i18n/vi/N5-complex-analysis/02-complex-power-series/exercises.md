@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N5-complex-analysis/02-complex-power-series/exercises.md
-source_hash: "513faab9"
+source_hash: "348b5763"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ Viết mỗi số dưới dạng $x + iy$, chính xác và với ba chữ số t
 1. Trong Lean với Mathlib, phát biểu và chứng minh rằng $e^{z + 2\pi i n} = e^z$ với mỗi số nguyên $n$, từ `Complex.exp_periodic` và `Function.Periodic.int_mul`.
 2. Tìm phát biểu của `Complex.exp_eq_one_iff`, và so sánh nó với @thm:cps-exp-periodic.
 3. Tìm phát biểu của `Complex.log_exp`. Giả thiết nào tương ứng với dải của @prop:cps-exp-strip?
+:::
+
+::: lean exr:cps-lean
 :::
 
 ::: exercise exr:cps-holomorphic-recentering {level=3}

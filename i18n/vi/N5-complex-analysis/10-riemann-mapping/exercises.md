@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N5-complex-analysis/10-riemann-mapping/exercises.md
-source_hash: "9b32eeba"
+source_hash: "c8e19462"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,4 +86,7 @@ Cho $U$ là phần trong của một đường cong Jordan $J$, và $g \colon \m
 
 ::: exercise exr:rmt-lean {level=2 lean=true}
 Chứng minh trong Lean với Mathlib dạng của định lý Arzelà-Ascoli được dùng trong định lý Montel. Trên một không gian compact, cho một tập các hàm liên tục bị chặn nhận giá trị trong $\mathbb{C}$, bị chặn bởi $R$ tại mỗi điểm và đồng liên tục. Chứng tỏ rằng bao đóng của nó là compact. Dùng `BoundedContinuousFunction.arzela_ascoli`. Sau đó chứng tỏ rằng một giới hạn đều địa phương của các hàm chỉnh hình trên một tập mở là chỉnh hình, bằng `TendstoLocallyUniformlyOn.differentiableOn`.
+:::
+
+::: lean exr:rmt-lean
 :::

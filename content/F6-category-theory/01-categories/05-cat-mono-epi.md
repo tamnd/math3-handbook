@@ -13,6 +13,9 @@ Let $\mathcal{C}$ be a category.
 2. A morphism $e \colon X \to Y$ is an **epimorphism** when $g \circ e = h \circ e$ implies $g = h$, for every object $Z$ and all $g, h \colon Y \to Z$.
 :::
 
+::: lean def:cat-mono-epi
+:::
+
 We also say that $m$ is *mono* or *monic*, and that $e$ is *epi* or *epic*. A monomorphism cancels on the left, and an epimorphism cancels on the right (@fig:cat-mono-epi).
 
 ::: figure fig:cat-mono-epi {fig=f6-cat-mono-epi width=0.9}
@@ -63,6 +66,9 @@ For the converse, let $m$ be a monomorphism, and let $x \neq x'$ in $X$. Choose 
 Then $g \neq h$, so $m \circ g \neq m \circ h$. These two maps send the generator of $T$ to $m(x)$ and $m(x')$, and they are determined by that value. So $m(x) \neq m(x')$.
 :::
 
+::: lean thm:cat-mono-concrete
+:::
+
 For epimorphisms there is no such uniform proof, and the answers differ. In $\mathsf{Set}$ an epimorphism is surjective: if $e \colon X \to Y$ misses $y$, then the map $g \colon Y \to \{0, 1\}$ that is $1$ at $y$ and $0$ elsewhere, and the constant map $h = 0$, satisfy $g \circ e = h \circ e$ but $g \neq h$. The same idea works in $\mathsf{Vect}_K$, with the quotient map $Y \to Y / e(X)$ and the zero map, and in $\mathsf{Ab}$, with $Y \to Y/e(X)$. In $\mathsf{Top}$ it works with the target $\{0, 1\}$ given the indiscrete topology, since every map into an indiscrete space is continuous. In $\mathsf{Ring}$ it fails.
 
 ::: theorem thm:cat-epi-ring (The inclusion of Z in Q is an epimorphism)
@@ -77,6 +83,9 @@ $$ f(m/n) = f(m) f(n)^{-1} = g(m) g(n)^{-1} = g(m/n) $$
 for all $m$ and $n \neq 0$. So $f = g$. @fig:cat-z-to-q draws the two halves of this argument.
 :::
 
+::: lean thm:cat-epi-ring
+:::
+
 ::: figure fig:cat-z-to-q {fig=f6-cat-z-to-q width=0.9}
 Why $\mathbb{Z} \to \mathbb{Q}$ is an epimorphism of rings. Left: $f$ and $g$ from $\mathbb{Q}$ agree after the inclusion $i$. Right: the value at $3/4$ is fixed by the values at $3$ and $4$, as $f(3/4) = f(3) f(4)^{-1}$. The program checks this formula for the homomorphism $q \mapsto (q, q)$ into $\mathbb{Q} \times \mathbb{Q}$ on small fractions.
 :::
@@ -89,6 +98,9 @@ In $\mathsf{Haus}$, a continuous map $e \colon X \to Y$ whose image is dense in 
 
 ::: proof
 Let $g, h \colon Y \to Z$ with $Z$ Hausdorff and $g \circ e = h \circ e$. Let $E = \{y : g(y) = h(y)\}$. If $y \notin E$, then $g(y) \neq h(y)$ have disjoint open neighbourhoods $U$ and $V$. The set $W = g^{-1}(U) \cap h^{-1}(V)$ is open, contains $y$, and misses $E$. So $E$ is closed. It contains $e(X)$, which is dense, so $E = Y$ and $g = h$.
+:::
+
+::: lean prop:cat-epi-hausdorff
 :::
 
 In $\mathsf{Top}$ the same inclusion $\mathbb{Q} \to \mathbb{R}$ is not an epimorphism, by the indiscrete space $\{0, 1\}$ above. Whether a morphism is epi depends on the category. A smaller category has fewer test arrows $g$, $h$, so cancellation is easier.
@@ -111,12 +123,18 @@ $$ g_2(h)(\infty) = \sigma(g_1(h)(K)) = \sigma(hK) = hK \neq \infty = g_1(h)(\in
 So $g_1 \neq g_2$, and $f$ is not an epimorphism.
 :::
 
+::: lean thm:cat-epi-grp
+:::
+
 ## Split monomorphisms and split epimorphisms
 
 A function with a left inverse is injective, and a function with a right inverse is surjective. The arrow forms of these facts are stronger than mono and epi.
 
 ::: definition def:cat-split (Split monomorphism and split epimorphism)
 A morphism $m \colon X \to Y$ is a **split monomorphism** when there is $r \colon Y \to X$ with $r \circ m = 1_X$. Then $r$ is a *retraction* of $m$. A morphism $e \colon X \to Y$ is a **split epimorphism** when there is $s \colon Y \to X$ with $e \circ s = 1_Y$. Then $s$ is a *section* of $e$.
+:::
+
+::: lean def:cat-split
 :::
 
 A split monomorphism is a monomorphism: from $m \circ g = m \circ h$, compose with $r$ to get $g = h$. In the same way a split epimorphism is an epimorphism. In the definition, $r$ is a split epimorphism with section $m$. The functions `Retraction` and `Section` of `fincat` search the hom-set back for $r$ or $s$.
@@ -140,6 +158,9 @@ Let $m \colon X \to Y$ be injective, and fix $x_0 \in X$. Define $r(y)$ as the u
 Assume the axiom of choice (F3, @def:zfc-choice), and let $e \colon X \to Y$ be surjective. The fibres $e^{-1}(y)$ form a set of nonempty sets. A choice function picks $s(y) \in e^{-1}(y)$, and then $e \circ s = 1_Y$. Conversely, let $\mathcal{F}$ be a set of nonempty sets. Let $X = \{(A, a) : A \in \mathcal{F}, a \in A\}$ and let $e(A, a) = A$. Then $e \colon X \to \mathcal{F}$ is surjective. A section $s$ has $s(A) = (A, a)$ with $a \in A$, and $A \mapsto a$ is a choice function.
 :::
 
+::: lean prop:cat-split-choice
+:::
+
 The empty set is the exception for monomorphisms: the map $\varnothing \to \{0\}$ is injective, but there is no map $\{0\} \to \varnothing$.
 
 ## Mono and split epi together
@@ -154,6 +175,9 @@ Let $f \colon X \to Y$ be a monomorphism and a split epimorphism. Then $f$ is an
 Let $s$ be a section, so $f \circ s = 1_Y$. Then
 $$ f \circ (s \circ f) = (f \circ s) \circ f = f = f \circ 1_X . $$
 Since $f$ is a monomorphism, $s \circ f = 1_X$. So $s$ is an inverse of $f$. The second statement has the same proof with every composite reversed.
+:::
+
+::: lean thm:cat-split-iso
 :::
 
 The last sentence of the proof is a first case of duality, the subject of @sec:cat-constructions.

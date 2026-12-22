@@ -1,7 +1,7 @@
 ---
 title: Cực điểm và hàm phân hình
 source: content/N5-complex-analysis/05-laurent/04-laur-poles.md
-source_hash: "3144ed0a"
+source_hash: "2130d61e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tại một cực điểm, phần chính là một đa thức theo $1/(z - a)$. 
 
 ::: definition def:laur-order (Cấp của cực điểm)
 Cho $f$ có một cực điểm tại $a$. **Cấp của cực điểm** của $f$ tại $a$ là số $m \ge 1$ lớn nhất với $c_{-m} \ne 0$ trong @eq:laur-punctured. Một cực điểm cấp $1$ là một **cực điểm đơn**, và một cực điểm cấp $2$ là một cực điểm kép.
+:::
+
+::: lean def:laur-order
 :::
 
 ::: theorem thm:laur-pole-order (Cực điểm và cấp của chúng)
@@ -27,6 +30,9 @@ Cho $a$ là một điểm bất thường cô lập của $f$, chỉnh hình tr�
 2. Nếu $a$ là một cực điểm cấp $m$, phần 1 cho một $s > 0$ với $|g(z)| \ge |g(a)|/2$ trên $D(a, s)$, nhờ tính liên tục. Khi đó $|f(z)| \ge \frac{|g(a)|}{2 |z - a|^m} \to \infty$. Ngược lại, cho $|f(z)| \to \infty$. Khi đó $|f| \ge 1$ trên một $D'(a, s)$ nào đó, nên $h = 1/f$ chỉnh hình ở đó với $|h| \le 1$. Theo @thm:laur-riemann-removable nó mở rộng được lên $D(a, s)$, với $h(a) = 0$ vì $h(z) \to 0$. Hàm $h$ không có không điểm nào khác, nên nó không đồng nhất bằng $0$. Theo @prop:cif-factor, $h(z) = (z - a)^m k(z)$ với $m \ge 1$, $k$ chỉnh hình trên $D(a, s)$ và $k(a) \ne 0$. Vì $h$ không có không điểm trên $D'(a, s)$, $k$ cũng vậy, nên $1/k$ chỉnh hình trên $D(a, s)$. Khi đó $f = (1/k)/(z - a)^m$, và phần 1 chứng tỏ rằng $a$ là một cực điểm cấp $m$.
 :::
 
+::: lean thm:laur-pole-order
+:::
+
 Chứng minh của phần 2 cũng cho thấy các cực điểm của $f$ và các không điểm của $1/f$ tương ứng với nhau thế nào.
 
 ::: proposition prop:laur-reciprocal (Cực điểm và không điểm của nghịch đảo)
@@ -35,6 +41,9 @@ Cho $m \ge 1$. Nếu $f$ có một cực điểm cấp $m$ tại $a$, thì $1/f$
 
 ::: proof
 Nếu $f = g/(z - a)^m$ như trong @thm:laur-pole-order, thì $1/f = (z - a)^m/g$ gần $a$, nơi $g \ne 0$. Các đạo hàm của $(z - a)^m/g$ tại $a$ có cấp dưới $m$ đều triệt tiêu, và đạo hàm cấp $m$ là $m!/g(a) \ne 0$. Với khẳng định thứ hai, viết $h = (z - a)^m k$ theo @prop:cif-factor, và áp dụng phần 1 của @thm:laur-pole-order với $g = 1/k$.
+:::
+
+::: lean prop:laur-reciprocal
 :::
 
 @fig:laur-pole cho thấy sự tăng trưởng với hai cấp. Dọc một tia đi vào một cực điểm cấp $m$, $|f(z)|$ hành xử như $|c_{-m}|/|z - a|^m$, nên trên thang lôgarit đồ thị của nó gần một đường thẳng có hệ số góc $-m$.
@@ -63,6 +72,9 @@ Chương 6 dùng công thức này nhiều lần.
 
 ::: definition def:laur-meromorphic (Hàm phân hình)
 Cho $U$ mở. Một hàm $f$ là **phân hình** trên $U$ khi có một tập $P \subseteq U$ không có điểm giới hạn trong $U$ sao cho $f$ chỉnh hình trên $U \setminus P$ và có một cực điểm tại mỗi điểm của $P$.
+:::
+
+::: lean def:laur-meromorphic
 :::
 
 Tập $U \setminus P$ mở, vì $P$ không có điểm giới hạn trong $U$. Mỗi hàm chỉnh hình là phân hình, với $P$ rỗng. Theo @eq:laur-quotient, nếu $g$ và $h$ chỉnh hình trên một miền $U$ và $h$ không đồng nhất bằng $0$, thì $g/h$ phân hình trên $U$, sau khi ta bỏ đi các điểm bất thường bỏ được của nó. Các cực điểm của nó nằm trong số các không điểm của $h$, mà theo @prop:cif-zeros-isolated không có điểm giới hạn trong $U$. Các hàm hữu tỉ, $\tan z = \sin z/\cos z$ và $\cot z$ phân hình trên $\mathbb{C}$. Tổng, tích và đạo hàm của các hàm phân hình là phân hình, sau khi ta bỏ đi các điểm bất thường bỏ được.

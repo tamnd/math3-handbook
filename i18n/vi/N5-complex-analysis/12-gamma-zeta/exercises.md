@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N5-complex-analysis/12-gamma-zeta/exercises.md
-source_hash: "cd7e5c71"
+source_hash: "f2b1a90f"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ Mathlib phát biểu công thức phản xạ thành `Complex.Gamma_mul_Gamma_on
 1. Chứng minh $\Gamma(\frac12)^2 = \pi$ trong Lean từ bổ đề này.
 2. Chứng minh $\Gamma(\frac14) \Gamma(\frac34) = \pi \sqrt 2$ cho hàm gamma thực, từ `Real.Gamma_mul_Gamma_one_sub`.
 3. Bổ đề không có giả thiết $s \notin \mathbb{Z}$. Giải thích tại sao nó vẫn đúng trong Mathlib, nơi $\Gamma(-n) = 0$ và $\frac{\pi}{0} = 0$.
+:::
+
+::: lean exr:gz-lean
 :::
 
 ::: exercise exr:gz-monodromy-proof {level=3}

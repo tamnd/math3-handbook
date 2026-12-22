@@ -1,7 +1,7 @@
 ---
 title: "Các chương trình LOOP"
 source: content/F5-computability/03-primitive-recursion/04-prec-loop.md
-source_hash: "b9969552"
+source_hash: "85026bd1"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Một hàm $f \colon \mathbb{N}^k \to \mathbb{N}$ là đệ quy nguyên thủy k
 *Các hàm đệ quy nguyên thủy có chương trình LOOP.* Bằng quy nạp theo hạng thức, ta xây dựng, với mỗi hạng thức $t$ có số ngôi $k$, một chương trình $P_t$ tính $t$ và, thêm vào đó, giữ nguyên $R_1, \dots, R_k$. Cho $P_t$ nêu tên các thanh ghi $R_0, \dots, R_{m_t}$.
 
 - $\operatorname{zero}$ là $R_0 \leftarrow 0$; $\operatorname{succ}$ là $R_0 \leftarrow R_1$, $R_0 \leftarrow R_0 + 1$; $\operatorname{proj}^k_i$ là $R_0 \leftarrow R_i$.
-- Để chạy một chương trình $P$ như một chương trình con trên các thanh ghi cho trước, đổi tên các thanh ghi của nó thành các thanh ghi mới, xóa tất cả chúng, sao chép các đối số vào $R_1, \dots, R_k$ đã đổi tên, chạy nó, và sao chép $R_0$ đã đổi tên của nó tới nơi cần giá trị. Việc xóa làm cho chương trình con bắt đầu như một lần chạy theo @def:prec-loop-program, bất kể các lượt trước để lại gì trong các thanh ghi của nó.
+- Để chạy một chương trình $P$ như một chương trình con trên các thanh ghi cho trước, đổi tên các thanh ghi của nó thành các thanh ghi mới và xóa tất cả chúng. Sao chép các đối số vào $R_1, \dots, R_k$ đã đổi tên, chạy chương trình, và sao chép $R_0$ đã đổi tên của nó tới nơi cần giá trị. Việc xóa làm cho chương trình con bắt đầu như một lần chạy theo @def:prec-loop-program, bất kể các lượt trước để lại gì trong các thanh ghi của nó.
 - Với $g \circ (f_1, \dots, f_l)$: chạy $P_{f_1}, \dots, P_{f_l}$ như các chương trình con trên $R_1, \dots, R_k$ và lưu các giá trị của chúng vào các thanh ghi mới $S_1, \dots, S_l$; rồi chạy $P_g$ như một chương trình con trên $S_1, \dots, S_l$, với giá trị đi tới $R_0$.
 - Với $\operatorname{Rec}(f, g)$ có số ngôi $k + 1$: chạy $P_f$ như một chương trình con trên $R_1, \dots, R_k$ với giá trị đi tới một thanh ghi mới $H$; đặt một thanh ghi mới $Y \leftarrow 0$; rồi
 $$ \mathrm{LOOP}\ R_{k + 1}\ \mathrm{DO}\ \ H \leftarrow P_g(R_1, \dots, R_k, Y, H);\ \ Y \leftarrow Y + 1\ \ \mathrm{END}, $$

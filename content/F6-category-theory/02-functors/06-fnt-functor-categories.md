@@ -14,6 +14,9 @@ by the square of $\beta$ and then the square of $\alpha$. The identity transform
 Let $\mathcal{C}$ be small and $\mathcal{D}$ locally small. The **functor category** $[\mathcal{C}, \mathcal{D}]$ has the functors $\mathcal{C} \to \mathcal{D}$ as objects and the natural transformations as morphisms, with vertical composition and the identity transformations.
 :::
 
+::: lean def:fnt-functor-category
+:::
+
 The laws of a category hold component by component, since they hold in $\mathcal{D}$. The conditions on size make each hom-set a set. A natural transformation is a family of morphisms indexed by the set of objects of $\mathcal{C}$, so the transformations from $F$ to $G$ form a subset of the product of the sets $\mathcal{D}(F(X), G(X))$. By @thm:fnt-componentwise-iso, the isomorphisms of $[\mathcal{C}, \mathcal{D}]$ are the natural isomorphisms.
 
 ::: example ex:fnt-functor-categories (Functor categories)
@@ -33,6 +36,9 @@ The two agree, since this equation is the naturality square of $\beta$ for the m
 
 ::: definition def:fnt-horizontal (Horizontal composition)
 The **horizontal composition** of $\alpha \colon F \Rightarrow G$ and $\beta \colon H \Rightarrow K$ is the natural transformation $\beta \ast \alpha \colon H \circ F \Rightarrow K \circ G$ with the components $(\beta \ast \alpha)_X = K(\alpha_X) \circ \beta_{F(X)}$.
+:::
+
+::: lean def:fnt-horizontal
 :::
 
 It is natural: for $f \colon X \to Y$, the square of $\beta \ast \alpha$ splits into the square of $\alpha$ under $K$ and the square of $\beta$ at $F(f)$. Two cases have their own names. For a functor $H$ and $\alpha \colon F \Rightarrow G$, the whiskering $H\alpha = 1_H \ast \alpha$ has the components $H(\alpha_X)$. For $\beta \colon H \Rightarrow K$ and a functor $F$, the whiskering $\beta F = \beta \ast 1_F$ has the components $\beta_{F(X)}$. The definition says $\beta \ast \alpha = K\alpha \circ \beta F$.
@@ -58,6 +64,9 @@ $$ (\delta \circ \gamma) \ast (\beta \circ \alpha) = (\delta \ast \beta) \circ (
 Both sides go from $I \circ F$ to $K \circ H$. At an object $X$, the left side is
 $$ K(\beta_X \circ \alpha_X) \circ \delta_{F(X)} \circ \gamma_{F(X)} = K(\beta_X) \circ K(\alpha_X) \circ \delta_{F(X)} \circ \gamma_{F(X)} . $$
 The right side is $K(\beta_X) \circ \delta_{G(X)} \circ J(\alpha_X) \circ \gamma_{F(X)}$. The naturality square of $\delta$ for $\alpha_X$ is $K(\alpha_X) \circ \delta_{F(X)} = \delta_{G(X)} \circ J(\alpha_X)$, so the two sides are equal.
+:::
+
+::: lean thm:fnt-interchange
 :::
 
 The law says that a diagram of functors and natural transformations has one composite, whatever the order in which its pieces are composed. Categories, functors and natural transformations form a structure with three levels, a 2-category. Chapter 13 meets this structure again in Mathlib.

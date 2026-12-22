@@ -1,7 +1,7 @@
 ---
 title: Điểm giảm và chỉ số chính
 source: content/D2-combinatorics/03-permutation-statistics/03-pst-major-index.md
-source_hash: "e4c9d623"
+source_hash: "fcc14139"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,15 @@ Một điểm giảm là một chỗ hoán vị đi xuống. Số điểm giảm
 Một **điểm giảm** của $w \in S_n$ là một vị trí $i \in [n - 1]$ với $w_i > w_{i+1}$. [Tập điểm giảm]{.idx} $\operatorname{Des}(w)$ là tập các điểm giảm, và $\operatorname{des}(w) = |\operatorname{Des}(w)|$. Một vị trí $i \in [n - 1]$ với $w_i < w_{i+1}$ là một [điểm tăng]{.idx}.
 :::
 
+::: lean def:pst-descent
+:::
+
 ::: definition def:pst-major-index (Chỉ số chính)
 **Chỉ số chính** của $w$ là tổng các điểm giảm của nó,
 $$ \operatorname{maj}(w) = \sum_{i \in \operatorname{Des}(w)} i . $$
+:::
+
+::: lean def:pst-major-index
 :::
 
 Vẽ $w$ thành một đường đi qua các điểm $(i, w_i)$, như trong @fig:pst-major-index. Các điểm giảm là các bước đi xuống, và chỉ số chính cộng các vị trí của chúng. Với $w = 25317846$ tập điểm giảm là $\{2, 3, 6\}$, nên $\operatorname{des}(w) = 3$ và $\operatorname{maj}(w) = 11$. Ở đây $\operatorname{inv}(w) = 9$, nên hai thống kê khác nhau trên $w$.
@@ -51,6 +57,9 @@ Với $n = 3$ và $v = 21$, có $d = 1$, các khe cho $213$ (tăng 0), $321$ (t�
 
 ::: definition def:pst-mahonian (Thống kê Mahon)
 Một thống kê hoán vị là **thống kê Mahon** nếu nó cùng phân phối với $\operatorname{inv}$ trên $S_n$ với mọi $n$.
+:::
+
+::: lean def:pst-mahonian
 :::
 
 ::: corollary cor:pst-mahonian (Số Mahon)

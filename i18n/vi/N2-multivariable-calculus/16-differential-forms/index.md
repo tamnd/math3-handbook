@@ -1,7 +1,7 @@
 ---
 title: Bước đầu về dạng vi phân
 source: content/N2-multivariable-calculus/16-differential-forms/index.md
-source_hash: "fe3b191b"
+source_hash: "a446ec83"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,3 +29,9 @@ Sau chương này, bạn có thể:
 - tính kéo lùi, và viết công thức đổi biến dưới dạng tính bất biến của một tích phân qua phép kéo lùi;
 - lấy tích phân một dạng trên một hình lập phương kỳ dị, tính biên của một hình lập phương, và chứng minh định lý Stokes cho các hình lập phương;
 - phát biểu bổ đề Poincaré, và chỉ ra bằng dạng góc rằng một dạng đóng không nhất thiết là khớp.
+
+## Kiến thức cần có
+
+Từ Chương 4 đến 6, bạn cần đạo hàm toàn phần (@def:total-derivative), quy tắc dây chuyền (@thm:chain-rule-rn) và định lý Schwarz về các đạo hàm riêng hỗn hợp (@thm:schwarz). Từ Chương 10 và 11, bạn cần định lý Fubini trên các hình hộp (@thm:fubini-box) và định lý đổi biến (@thm:change-of-variables).
+
+Từ Chương 12, bạn cần tích phân đường (@def:line-integral-vector), định lý gradient (@thm:gradient-theorem), các tập hình sao và bổ đề Poincaré cho trường vectơ (@def:star-shaped, @thm:poincare-lemma). Bạn cũng cần dạng góc (@prop:angle-form-not-exact). Từ Chương 13, bạn cần định lý Green (@thm:green-general), và từ Chương 14, tích phân thông lượng (@def:flux-integral). Từ Chương 15, bạn cần định lý Stokes và định lý Gauss (@thm:stokes-surface, @thm:gauss-general), cùng các quy tắc $\operatorname{curl} \nabla f = \mathbf{0}$ và $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$ (@prop:curl-grad-zero, @prop:div-curl-zero). Từ A1, bạn cần định thức như một thể tích có dấu (@def:determinant, @thm:det-volume).

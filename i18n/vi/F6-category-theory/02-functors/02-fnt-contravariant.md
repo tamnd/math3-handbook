@@ -1,7 +1,7 @@
 ---
 title: Hàm tử phản biến
 source: content/F6-category-theory/02-functors/02-fnt-contravariant.md
-source_hash: "75750f43"
+source_hash: "b5b0d15c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một số cách dựng đảo ngược chiều các mũi tên. Một ánh xạ 
 
 ::: definition def:fnt-contravariant (Hàm tử phản biến)
 Một **hàm tử phản biến** từ $\mathcal{C}$ đến $\mathcal{D}$ là một hàm tử $F \colon \mathcal{C}^{\mathrm{op}} \to \mathcal{D}$.
+:::
+
+::: lean def:fnt-contravariant
 :::
 
 Viết cụ thể ra, một hàm tử phản biến gán cho mỗi vật $X$ một vật $F(X)$, và cho mỗi $f \colon X \to Y$ của $\mathcal{C}$ một cấu xạ $F(f) \colon F(Y) \to F(X)$, sao cho
@@ -48,6 +51,9 @@ Cho $\mathcal{C}$ là một phạm trù nhỏ địa phương, và cho $X$ là m
 
 1. **Hàm tử Hom** $\operatorname{Hom}(X, -) \colon \mathcal{C} \to \mathsf{Set}$ biến $Y$ thành $\operatorname{Hom}(X, Y)$, và biến $g \colon Y \to Y'$ thành ánh xạ $h \mapsto g \circ h$.
 2. Hàm tử Hom $\operatorname{Hom}(-, X) \colon \mathcal{C}^{\mathrm{op}} \to \mathsf{Set}$ biến $Y$ thành $\operatorname{Hom}(Y, X)$, và biến $f \colon Y' \to Y$ thành ánh xạ $h \mapsto h \circ f$, từ $\operatorname{Hom}(Y, X)$ đến $\operatorname{Hom}(Y', X)$.
+:::
+
+::: lean def:fnt-hom-functors
 :::
 
 Các luật chính là tính kết hợp và các luật đơn vị của $\mathcal{C}$: $(g' \circ g) \circ h = g' \circ (g \circ h)$ và $1 \circ h = h$. Dấu gạch ngang đánh dấu vị trí của biến.

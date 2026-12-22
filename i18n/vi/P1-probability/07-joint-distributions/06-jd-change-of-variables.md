@@ -1,7 +1,7 @@
 ---
 title: Hàm của hai biến và nghịch lý Bertrand
 source: content/P1-probability/07-joint-distributions/06-jd-change-of-variables.md
-source_hash: "2a1161a8"
+source_hash: "419f9161"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một mũi phi tiêu rơi tại điểm $(X, Y)$, trong đó $X$ và $Y$ độc 
 
 ## Đổi biến trong mặt phẳng {#sec:jd-plane-link link=N2}
 
-Phần này dùng phép đổi biến trong tích phân bội hai từ N2, Chương 11. Không có phần nào sau đó trong P1 phụ thuộc vào phần này.
+Phần này dùng phép đổi biến trong tích phân bội hai từ N2, Chương 11. Về sau trong P1, chỉ phép biến đổi Box-Muller của @sec:sim-normal dùng nó.
 
 Cho $D$ và $E$ là các tập mở của mặt phẳng, và cho $T : D \to E$ là một song ánh với ánh xạ ngược $S : E \to D$. Viết $S(u, v) = (x(u, v), y(u, v))$, và giả sử $T$ và $S$ có các đạo hàm riêng liên tục. Định thức Jacobi của $S$ là
 $$ J_S(u, v) = \frac{\partial x}{\partial u} \frac{\partial y}{\partial v} - \frac{\partial x}{\partial v} \frac{\partial y}{\partial u} . $$

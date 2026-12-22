@@ -8,6 +8,9 @@ Sections 5.3 and 5.4 showed that $\chi(G)$ can be far above $\omega(G)$. This se
 A graph $G$ is **perfect** if $\chi(H) = \omega(H)$ for every induced subgraph $H$ of $G$.
 :::
 
+::: lean def:vcol-perfect
+:::
+
 The disjoint union of $K_4$ and $C_5$ has $\chi = \omega = 4$, but it is not perfect: its induced subgraph $C_5$ has $\chi = 3$ and $\omega = 2$. No perfect graph contains an odd cycle $C_{2r+1}$ with $r \ge 2$ as an induced subgraph.
 
 Bipartite graphs are perfect, since an induced subgraph $H$ is bipartite, with $\chi(H) = \omega(H) \le 2$. Their complements are perfect too.
@@ -30,6 +33,9 @@ A [chord]{.idx} of a cycle $C$ in $G$ is an edge of $G$ that joins two vertices 
 
 ::: definition def:vcol-chordal (Chordal graph)
 A graph is **chordal** if every cycle of length at least 4 in it has a chord. A vertex $v$ is **simplicial** if its neighbours form a clique. A **perfect elimination order** of $G$ is an order $v_1, \dots, v_n$ of its vertices in which each $v_i$ is simplicial in the induced subgraph $G[\{v_i, \dots, v_n\}]$.
+:::
+
+::: lean def:vcol-chordal
 :::
 
 So in a perfect elimination order, the later neighbours of each vertex form a clique. Every induced subgraph of a chordal graph is chordal. Trees and complete graphs are chordal, and so are the interval graphs of Section 5.1 (@exr:vcol-interval-chordal). The cycle $C_n$ with $n \ge 4$ is not chordal.

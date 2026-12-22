@@ -1,7 +1,7 @@
 ---
 title: 2-nhân tử
 source: content/D3-graph-theory/03-factors/03-fctr-two-factors.md
-source_hash: "48659195"
+source_hash: "53f30396"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ Phân tích 2-nhân tử tốt nhất chỉ dùng các chu trình Hamilton.
 
 ::: definition def:fctr-hamiltonian-decomposition (Phân tích Hamilton)
 Một **phân tích Hamilton** của một đồ thị là một phân tích 2-nhân tử trong đó mỗi 2-nhân tử là một chu trình Hamilton.
+:::
+
+::: lean def:fctr-hamiltonian-decomposition
 :::
 
 Đồ thị đầy đủ $K_{2k+1}$ là $2k$-chính quy, và Walecki tìm ra một phân tích Hamilton của nó vào những năm 1880. Đặt $2k$ đỉnh trên một đường tròn và một đỉnh $\infty$ ở tâm. Một đường zíc zắc gồm các dây cung song song cắt qua đường tròn, khép lại qua $\infty$, là một chu trình Hamilton. $k$ phép quay của nó dùng mỗi cạnh đúng một lần, như trong @fig:fctr-walecki.

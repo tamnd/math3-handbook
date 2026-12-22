@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N5-complex-analysis/08-harmonic/exercises.md
-source_hash: "ddb03f5f"
+source_hash: "ce34c45b"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,4 +102,7 @@ Cho $u$ điều hòa và bị chặn trên đĩa thủng $D'(0, 1)$.
 
 ::: exercise exr:harm-lean {level=2 lean=true}
 Mathlib phát biểu tính chất giá trị trung bình dưới dạng `InnerProductSpace.HarmonicOnNhd.circleAverage_eq`. Nếu $f$ điều hòa trên một lân cận của `closedBall c |R|` thì `circleAverage f c R = f c`. Dùng nó để chứng tỏ rằng với hai hàm điều hòa $u$ và $w$ trên một lân cận như vậy, trung bình trên đường tròn của $u - w$ bằng $u(c) - w(c)$.
+:::
+
+::: lean exr:harm-lean
 :::

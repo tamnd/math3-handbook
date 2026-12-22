@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/03-equivalences/exercises.md
-source_hash: "f0c59d18"
+source_hash: "568e501d"
 translator: agent
 reviewed_by: ""
 ---
@@ -120,6 +120,9 @@ example {C D E : Type*} [Category C] [Category D] [Category E] (F : C ⥤ D) (G 
 ```
 
 Mathlib có kết quả này dưới tên `Functor.Faithful.comp`. Cấu trúc `Equivalence` của Mathlib, viết là `C ≌ D`, chứa các hàm tử và các đẳng cấu tự nhiên `unitIso` và `counitIso`.
+:::
+
+::: lean exr:eqv-lean-faithful
 :::
 
 ## Cùng trao đổi

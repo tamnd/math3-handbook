@@ -45,7 +45,6 @@ Let $m$ and $n$ be positive integers. A **linear system** of $m$ equations in th
 
 $$ \begin{aligned} a_{11}x_1 + a_{12}x_2 + \dots + a_{1n}x_n &= b_1 \\ a_{21}x_1 + a_{22}x_2 + \dots + a_{2n}x_n &= b_2 \\ &\;\;\vdots \\ a_{m1}x_1 + a_{m2}x_2 + \dots + a_{mn}x_n &= b_m \end{aligned} $$
 
-<!-- mhb:allow C006 S11 is a prerequisite of S24 through S12 to S23, which are not written yet -->
 where the coefficients $a_{ij}$ and the right sides $b_i$ are given real numbers. A solution of the system is a vector $\mathbf{x} = (x_1, \dots, x_n)$ in $\mathbb{R}^n$ that satisfies all $m$ equations. The [[solution-set|solution set]] of the system is the set of all its solutions.
 :::
 

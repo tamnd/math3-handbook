@@ -12,6 +12,9 @@ Let $U \subseteq \mathbb{C}$ be open and let $f \colon U \to \mathbb{C}$ be diff
 Let $U \subseteq \mathbb{C}$ be open. A function $f \colon U \to \mathbb{C}$ is *conformal at* $a \in U$ if $f$ is differentiable at $a$ as a map of $\mathbb{R}^2$ and the linear map $Df(a)$ is invertible. Also, for all nonzero $v_1, v_2 \in \mathbb{C}$ the angle from $Df(a) v_1$ to $Df(a) v_2$ is the angle from $v_1$ to $v_2$. A **conformal map** on $U$ is a function that is conformal at every point of $U$.
 :::
 
+::: lean def:conf-conformal
+:::
+
 The angle in the definition has a sign. A map that keeps the size of each angle and reverses its sign, such as $z \mapsto \bar z$, is not conformal in this sense. Some books call such maps anticonformal.
 
 ::: theorem thm:conf-holomorphic-conformal (Holomorphic maps are conformal)
@@ -22,6 +25,9 @@ Let $U$ be open, let $f \colon U \to \mathbb{C}$ be differentiable at $a \in U$ 
 Write $L = Df(a)$. If $f$ is complex differentiable at $a$, then $L v = f'(a) v$ for all $v$ (@thm:hol-cauchy-riemann), and $f'(a) \ne 0$ since $L$ is invertible. Then $\frac{L v_2}{L v_1} = \frac{v_2}{v_1}$, so the angles are kept.
 
 Conversely, let $L$ keep angles, and put $w = L(1) \ne 0$. The angle from $1$ to $i$ is $\frac{\pi}{2}$, so $\frac{L(i)}{w}$ has the argument $\frac{\pi}{2}$, and $L(i) = t i w$ for some $t > 0$. The angle from $1$ to $1 + i$ is $\frac{\pi}{4}$. Since $L(1 + i) = w (1 + ti)$, the number $1 + ti$ has the argument $\frac{\pi}{4}$, so $t = 1$. Then $L(x + iy) = x w + y i w = w (x + iy)$ for real $x$ and $y$. So $L$ is the multiplication by $w$, and $f$ is complex differentiable at $a$ with $f'(a) = w$ (@def:hol-complex-differentiable).
+:::
+
+::: lean thm:conf-holomorphic-conformal
 :::
 
 So a [[holomorphic-function]] is conformal at each point where its derivative is not $0$. @fig:conf-angles shows the map $z \mapsto z^2$ near $a = 1 + 0.5i$. The two lines through $a$ go to two parabolas through $a^2$, and the parabolas meet at the same angle as the lines.
@@ -38,6 +44,9 @@ A conformal map need not be injective: the exponential is conformal on $\mathbb{
 
 ::: definition def:conf-equivalent (Conformal equivalence)
 Two regions $U$ and $V$ are **conformally equivalent** if there is a bijective holomorphic map $f \colon U \to V$ with $f'(z) \ne 0$ for all $z \in U$. Such a map is a conformal map of $U$ onto $V$. A conformal map of $U$ onto itself is an *automorphism* of $U$.
+:::
+
+::: lean def:conf-equivalent
 :::
 
 Chapter 7 proves that an injective holomorphic function has a derivative with no zeros, so the condition $f' \ne 0$ follows from the others. Here we keep it in the definition.

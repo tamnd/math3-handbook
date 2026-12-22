@@ -1,7 +1,7 @@
 ---
 title: Đa tập, tập và vòng
 source: content/D2-combinatorics/07-symbolic-method/03-smb-multiset.md
-source_hash: "f362e5c4"
+source_hash: "5e5327cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Cho $A$ và $B$ là các chuỗi lũy thừa hình thức có số hạng tự d
 
 ::: definition def:smb-multiset (Phép dựng đa tập)
 Cho $\mathcal{B}$ là một lớp với $b_0 = 0$. **Phép dựng đa tập** $\operatorname{MSET}(\mathcal{B})$ là lớp các đa tập hữu hạn gồm các đối tượng của $\mathcal{B}$. Một đa tập như vậy là một cách chọn một bội $m_\beta \ge 0$ cho mỗi $\beta \in \mathcal{B}$, chỉ với hữu hạn $m_\beta \ne 0$, và kích thước của nó là $\sum_\beta m_\beta \lvert \beta \rvert$.
+:::
+
+::: lean def:smb-multiset
 :::
 
 Một đa tập là một [[multiset-selection|đa tập]] theo nghĩa của D1, một tập hợp trong đó một đối tượng có thể lặp lại và thứ tự không được tính. @fig:smb-multiset cho thấy một đa tập các cây.
@@ -100,11 +103,17 @@ return eulerTransform(c) // n a_n = c_1 a_{n-1} + ... + c_n a_0
 Cho $\mathcal{B}$ là một lớp với $b_0 = 0$. **Phép dựng tập con** $\operatorname{PSET}(\mathcal{B})$ là lớp các tập con hữu hạn của $\mathcal{B}$, với kích thước của một tập con là tổng các kích thước của các phần tử của nó.
 :::
 
+::: lean def:smb-powerset
+:::
+
 Một tập con là một đa tập với mỗi $m_\beta \in \{0, 1\}$. Vậy thừa số của $\beta$ là $1 + x^{\lvert \beta \rvert}$, và cùng chứng minh đó cho định lý tiếp theo, như @exr:smb-powerset-proof yêu cầu bạn kiểm tra.
 
 ::: theorem thm:smb-powerset (Phép dựng tập con)
 Cho $\mathcal{B}$ là một lớp với $b_0 = 0$. Khi đó
 $$ \operatorname{PSET}(\mathcal{B})(x) = \prod_{n \ge 1} (1 + x^n)^{b_n} = \exp \Bigl( \sum_{k \ge 1} \frac{(-1)^{k-1}}{k} B(x^k) \Bigr) . $$ {#eq:smb-powerset}
+:::
+
+::: lean thm:smb-powerset
 :::
 
 Với $\mathcal{B} = \mathcal{I}$, đây là chuỗi $\prod_n (1 + x^n)$ của các phân hoạch thành các phần phân biệt, @eq:gf-distinct-product. Với từ điển này, định lý Euler nói rằng các phần lẻ và các phần phân biệt cho cùng số đếm (@thm:odd-equals-distinct) có nghĩa là $\operatorname{MSET}$ của các số nguyên lẻ và $\operatorname{PSET}$ của mọi số nguyên là các lớp đẳng cấu.

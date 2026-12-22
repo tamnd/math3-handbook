@@ -1,12 +1,12 @@
 ---
 title: "Các máy đều đệ quy"
 source: content/F5-computability/04-partial-recursive/04-murec-from-machines.md
-source_hash: "d77ecfb7"
+source_hash: "372fa2b4"
 translator: agent
 reviewed_by: ""
 ---
 
-Chiều ngược lại của @thm:murec-recursive-computable cần một cách để nói về một lần chạy của một chương trình thanh ghi bằng các hàm đệ quy. Cách đó là cách của F2, nơi Gödel đánh số các công thức và các chứng minh: gán cho mỗi cấu hình một số, và cho mỗi lần chạy một số. Khi đó “$s$ là số của một lần chạy dừng của $P_e$ trên $x$” là một vị từ đệ quy nguyên thủy của $e$, $x$ và $s$, và giá trị của lần chạy là một hàm đệ quy nguyên thủy của $s$. Một phép tìm kiếm duy nhất theo $s$ tìm ra lần chạy.
+Chiều ngược lại của @thm:murec-recursive-computable cần một cách để nói về một lần chạy của một chương trình thanh ghi bằng các hàm đệ quy. Cách đó là cách của F2, nơi Gödel đánh số các công thức và các chứng minh: gán cho mỗi cấu hình một số, và cho mỗi lần chạy một số. Khi đó “$s$ là số của một lần chạy dừng của $P_e$ trên $x$” là một vị từ đệ quy nguyên thủy của $e$, $x$ và $s$. Giá trị của lần chạy là một hàm đệ quy nguyên thủy của $s$. Một phép tìm kiếm duy nhất theo $s$ tìm ra lần chạy.
 
 ## Cấu hình dưới dạng số
 
@@ -150,7 +150,7 @@ Một hàm tính được $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ là
 Vế phải của @eq:murec-normal-form là **dạng chuẩn Kleene** của $\varphi^{(k)}_e$. Phép tìm kiếm là toàn bộ sự khác biệt giữa các hàm đệ quy nguyên thủy và các hàm đệ quy bộ phận. @fig:murec-normal-form vẽ hình dạng này. Phép tìm kiếm là vô vọng nếu dùng làm cách tính: để tìm lần chạy của Add trên $1, 0$, nó sẽ thử mọi số nhỏ hơn một số có $210$ chữ số. Định lý nói về những gì định nghĩa được, không nói về tốc độ.
 
 ::: figure fig:murec-normal-form {fig=f5-murec-normal-form width=1.0}
-Dạng chuẩn $U(\mu s \, [\, T_k(e, x, s) \,])$ như một dây chuyền. Phép tìm kiếm đưa $s = 0, 1, 2, \dots$ cùng với $e$ và $x$ cố định vào phép thử đệ quy nguyên thủy $T_k$, dừng ở số $s$ đầu tiên vượt qua phép thử, và chuyển nó cho hàm đệ quy nguyên thủy $U$, hàm đọc ra giá trị. Mọi thứ trừ vòng lặp quanh $T_k$ đều đệ quy nguyên thủy.
+Dạng chuẩn $U(\mu s \, [\, T_k(e, x, s) \,])$ như một dây chuyền. Phép tìm kiếm đưa $s = 0, 1, 2, \dots$ cùng với $e$ và $x$ cố định vào phép thử đệ quy nguyên thủy $T_k$. Nó dừng ở số $s$ đầu tiên vượt qua phép thử, và chuyển nó cho hàm đệ quy nguyên thủy $U$, hàm đọc ra giá trị. Mọi thứ trừ vòng lặp quanh $T_k$ đều đệ quy nguyên thủy.
 :::
 
 ::: proposition prop:murec-one-mu (Một phép tìm kiếm là đủ)

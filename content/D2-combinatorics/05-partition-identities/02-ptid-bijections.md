@@ -22,6 +22,9 @@ So for each $n$, the partitions of $n$ in which no part occurs $k$ or more times
 The numerator $(q^k; q^k)_\infty$ is the product of the factors $1 - q^m$ over the multiples $m$ of $k$. They cancel the factors of $(q; q)_\infty$ with $k \mid j$, and the factors with $k \nmid j$ remain. On the left, each factor is $(1 - q^{kj})/(1 - q^j) = 1 + q^j + \dots + q^{(k-1)j}$, which lets the part $j$ occur $0, 1, \dots, k - 1$ times. On the right, the parts are the numbers not divisible by $k$, with no bound on their number.
 :::
 
+::: lean prop:ptid-k-regular
+:::
+
 Glaisher's map writes the number of copies of a part in base $k$. Each positive integer $b$ is $a k^i$ for exactly one $a$ with $k \nmid a$ and one $i \ge 0$: divide $b$ by $k$ as long as the quotient is an integer. Each number $c \ge 0$ has exactly one expansion $c = c_0 + c_1 k + c_2 k^2 + \dots$ with digits $0 \le c_i < k$.
 
 ::: theorem thm:ptid-glaisher (Glaisher's bijection)
@@ -83,6 +86,9 @@ Each cell lies in exactly one angle, so $S(\lambda)$ is a partition of $n$. We s
 Next, $S$ is injective. If $S(\lambda)$ has one part $d_1$, then $\lambda = 1 + \dots + 1$ with $d_1$ parts. Otherwise $(d_3, d_4, \dots) = S(\lambda^-)$ determines $\lambda^-$, by induction. Then $m_1 = d_2 - (\ell_3 - 1)$, where $\ell_3 - 1$ is the number of parts of $\lambda^-$, and $\lambda$ has $d_1 - d_2 - 1 = \ell - \ell_3$ parts equal to 1. These numbers determine $\lambda$. By @thm:odd-equals-distinct, the two classes are finite sets of the same size, so the injective map $S$ is a bijection.
 
 For the runs, note that $d_1 - d_2 - 1$ is the number of parts 1 of $\lambda$, and $d_2 - d_3 - 1 = m_1 - m_2 = (\lambda_1 - \lambda_2)/2$. So there is a gap after $d_1$ exactly when 1 is a part, and a gap after $d_2$ exactly when $\lambda_1 > \lambda_2$. The number of runs is 1 plus the number of gaps. By induction, the number of runs of $S(\lambda^-)$ is the number of different parts of $\lambda^-$, and $\lambda^-$ has the different parts of $\lambda_2, \dots, \lambda_{\ell_3}$ less 2. Adding the two gaps counts the part 1 and the part $\lambda_1$ when it differs from $\lambda_2$. The cases with $\ell_3 \le 1$ have at most two parts in the image and follow in the same way.
+:::
+
+::: lean thm:ptid-sylvester
 :::
 
 The proof of injectivity used the count of @thm:odd-equals-distinct to get a bijection. @exr:ptid-sylvester-bijection builds the inverse map directly, so the theorem gives a second proof of that count. The function `Sylvester` follows the recursive description:
