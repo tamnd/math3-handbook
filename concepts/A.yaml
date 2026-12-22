@@ -6912,3 +6912,67 @@
   home: A9/10-enveloping-pbw/06-pbw-free
   prerequisites: [lie-algebra-over-field, free-algebra]
   mathlib: FreeLieAlgebra
+# A9 Lie Algebras, Chapter 11: highest weight modules.
+- id: weight-lattice
+  term:
+    en: weight lattice
+    vi: dàn trọng
+  forms:
+    en: [weight lattices]
+    vi: [các dàn trọng]
+  home: A9/11-highest-weight-modules/02-hwm-weights
+  prerequisites: [weight-of-module, coroot, root-lattice]
+- id: fundamental-weight
+  term:
+    en: fundamental weight
+    vi: trọng cơ bản
+  forms:
+    en: [fundamental weights]
+    vi: [các trọng cơ bản]
+  home: A9/11-highest-weight-modules/02-hwm-weights
+  prerequisites: [weight-lattice, root-system-base]
+- id: dominant-weight
+  term:
+    en: dominant weight
+    vi: trọng trội
+  forms:
+    en: [dominant weights, dominant integral weight, dominant integral weights]
+    vi: [các trọng trội]
+  home: A9/11-highest-weight-modules/02-hwm-weights
+  prerequisites: [weight-lattice, fundamental-weight, weyl-chamber]
+- id: highest-weight-vector
+  term:
+    en: highest weight vector
+    vi: vectơ trọng cao nhất
+  forms:
+    en: [highest weight vectors, maximal vector, maximal vectors]
+    vi: [các vectơ trọng cao nhất]
+  home: A9/11-highest-weight-modules/03-hwm-highest
+  prerequisites: [weight-space, root-space]
+- id: highest-weight-module
+  term:
+    en: highest weight module
+    vi: môđun trọng cao nhất
+  forms:
+    en: [highest weight modules]
+    vi: [các môđun trọng cao nhất]
+  home: A9/11-highest-weight-modules/03-hwm-highest
+  prerequisites: [highest-weight-vector, universal-enveloping-algebra]
+- id: verma-module
+  term:
+    en: Verma module
+    vi: môđun Verma
+  forms:
+    en: [Verma modules]
+    vi: [các môđun Verma]
+  home: A9/11-highest-weight-modules/04-hwm-verma
+  prerequisites: [highest-weight-module, extension-of-scalars, pbw-theorem]
+- id: kostant-partition-function
+  term:
+    en: Kostant partition function
+    vi: hàm phân hoạch Kostant
+  forms:
+    en: [Kostant partition functions]
+    vi: [các hàm phân hoạch Kostant]
+  home: A9/11-highest-weight-modules/04-hwm-verma
+  prerequisites: [lie-algebra-root, verma-module]
