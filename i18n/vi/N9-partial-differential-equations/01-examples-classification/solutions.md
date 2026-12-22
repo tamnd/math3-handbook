@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:pcl-kovalevskaya
 1. Ta có $C = 3$ và $T = \frac{1}{3e} = 0.123$.
 2. Ở Bước 1. Một đạo hàm tốn thừa số $1/\varepsilon = k/\delta$, nên $k$ lần dùng $L$ tốn nhiều nhất $(Ck/\delta)^k$, và $k!$ bù lại được điều này. Với các đạo hàm cấp $2$, chi phí sẽ tăng như $k^{2k}$. Ở Bước 4, cấp không đóng vai trò gì.
-3. Có. Khi viết thành $u_{xx} = u_t$, phương trình được giải theo đạo hàm cấp hai theo $x$, và vế phải có cấp $1$ theo $t$. Đường thẳng $x = 0$ không đặc trưng. Hệ quả @cor:pcl-second-order, với $x$ đóng vai trò thời gian, cho một nghiệm chỉnh hình gần mỗi điểm của đường thẳng.
+3. Có. Khi viết thành $u_{xx} = u_t$, phương trình được giải theo đạo hàm cấp hai theo $x$, và vế phải có cấp $1$ theo $t$. Đường thẳng $x = 0$ không đặc trưng. Áp dụng @cor:pcl-second-order với $x$ đóng vai trò thời gian, ta được một nghiệm chỉnh hình gần mỗi điểm của đường thẳng.
 :::
 
 ::: answer chk:pcl-limits
@@ -157,7 +157,7 @@ và nó dần tới $\infty$ khi $t \ne 0$. Các số hạng không dần tới 
 ::: solution exr:pcl-ultrahyperbolic
 1. Các dấu là $(+, +, -, -)$, với $n = 4$. Phương trình không eliptic, không parabolic vì $n_0 = 0$, và không hyperbolic vì $n_+ = n_- = 2$. Nó không thuộc loại nào trong ba loại. Mặt phẳng $x_1 - y_1 = 0$ có pháp tuyến $(1, 0, -1, 0)$ với $\sigma = 1 - 1 = 0$, nên nó là đặc trưng. Mặt phẳng $y_2 = 0$ có $\sigma = -1$, nên nó không đặc trưng.
 2. Hàm $u_n = \frac{e^{-\sqrt n}}{n} \sin(n y_1) \sinh(n y_2)$ có $(u_n)_{y_1 y_1} = -n^2 u_n$ và $(u_n)_{y_2 y_2} = n^2 u_n$, và nó không phụ thuộc vào $x$. Vậy nó là nghiệm của phương trình. Dữ kiện của nó trên $y_2 = 0$ là $u = 0$ và $u_{y_2} = e^{-\sqrt n} \sin n y_1$. Đó là dữ kiện của @prop:pcl-hadamard, và nghiệm có cùng độ lớn. Vậy chứng minh ở đó áp dụng được nguyên văn.
-3. Mệnh đề @prop:pcl-cauchy-data đúng trên $y_2 = 0$. Với dữ kiện giải tích, @cor:pcl-second-order cho một nghiệm gần mặt phẳng. Định lý Holmgren cho tính duy nhất trong $C^2$. Chương này không nói với những dữ kiện không giải tích nào thì có nghiệm, hay những dữ kiện nào khác cho một bài toán đặt chỉnh.
+3. Trên mặt phẳng $y_2 = 0$, ta áp dụng được @prop:pcl-cauchy-data. Với dữ kiện giải tích, @cor:pcl-second-order cho một nghiệm gần mặt phẳng. Định lý Holmgren cho tính duy nhất trong $C^2$. Chương này không nói với những dữ kiện không giải tích nào thì có nghiệm, hay những dữ kiện nào khác cho một bài toán đặt chỉnh.
 :::
 
 ::: solution exr:pcl-majorants
