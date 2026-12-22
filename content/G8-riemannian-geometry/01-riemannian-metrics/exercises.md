@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:rmet-sphere-matrix {level=1}
-Compute the matrix $(g_{ij})$ of the round metric of $S^2$ in the spherical coordinates $(\theta, \varphi) \mapsto (\sin\theta\cos\varphi, \sin\theta\sin\varphi, \cos\theta)$. Then find the matrix in the stereographic coordinates $u + iv = \cot\frac{\theta}{2} \, e^{i\varphi}$ by @eq:rmet-change.
+Compute the matrix $(g_{ij})$ of the round metric of $S^2$ in the spherical coordinates $(\theta, \varphi) \mapsto (\sin\theta\cos\varphi, \sin\theta\sin\varphi, \cos\theta)$. Pass to the stereographic coordinates $u + iv = \cot\frac{\theta}{2} \, e^{i\varphi}$ by @eq:rmet-change.
 :::
 
 ::: exercise exr:rmet-three-circles {level=1}
@@ -54,12 +54,12 @@ Let $g$ be a Riemannian metric on $S^2$ such that each rotation in $SO(3)$ is an
 ::: exercise exr:rmet-berger {level=3}
 Let $X_1 = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}$, $X_2 = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ and $X_3 = \begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix}$, a basis of the tangent space of $SU(2)$ at the unit element.
 
-1. Show that each left-invariant metric on $SU(2)$ is isometric to a left-invariant metric for which $X_1, X_2, X_3$ are orthogonal. So up to isometry the metric is given by the three positive numbers $|X_1|, |X_2|, |X_3|$.
+1. Show that each left-invariant metric on $SU(2)$ is isometric to a left-invariant metric for which $X_1, X_2, X_3$ are orthogonal.
 2. The Berger metrics are those with $|X_1| = \epsilon$ and $|X_2| = |X_3| = 1$. Show that the right translations by the diagonal matrices of $SU(2)$ are isometries, and that $\frac12 H$ is a Riemannian submersion onto $S^2(\frac12)$ for each $\epsilon$. Find the length of the fibres.
 :::
 
 ::: exercise exr:rmet-cpn-isotropic {level=3}
-Show that each matrix of $U(n + 1)$ gives an isometry of $\mathbb{C}P^n$ with the Fubini-Study metric. Show that these isometries are transitive on the unit tangent vectors, so that $\mathbb{C}P^n$ is homogeneous and isotropic.
+Show that each matrix of $U(n + 1)$ gives an isometry of $\mathbb{C}P^n$, and that these isometries are transitive on the unit tangent vectors. So $\mathbb{C}P^n$ is homogeneous and isotropic.
 :::
 
 ::: exercise exr:rmet-isothermal {level=4 source=gauss1825}
@@ -75,14 +75,14 @@ Let $g = dr^2 + f(r)^2 d\theta^2$, $0 < r < L$, be a metric that closes to a smo
 :::
 
 ::: exercise exr:rmet-grid-error {level=2 compute=true}
-Compute the distance from $(-1, 1)$ to $(1, 1)$ in the half-plane by @alg:rmet-length-grid with $m = 5$ on the square $[-1.25, 1.25] \times [0.5, 3]$ with $50$, $100$ and $200$ steps on a side. Compare with $\operatorname{arcosh} 3$. Then take $m = 10$ with $200$ steps. By which factor does the error become smaller?
+Compute the distance from $(-1, 1)$ to $(1, 1)$ in the half-plane by @alg:rmet-length-grid with $m = 5$ and the grids of @sec:rmet-computing. Compare with $\operatorname{arcosh} 3$. Then take $m = 10$ with $200$ steps. By which factor does the error become smaller?
 :::
 
 ::: exercise exr:rmet-lean-speed {level=2 lean=true}
-The curve $c(t) = \big( \frac{2t}{1 + t^2}, \frac{1 - t^2}{1 + t^2} \big)$ runs on the unit circle. Show by hand that its speed is $\frac{2}{1 + t^2}$. Then prove in Lean that the two coordinates have the derivatives that you found, and that the sum of the squares of these is $\big( \frac{2}{1 + t^2} \big)^2$.
+The curve $c(t) = \big( \frac{2t}{1 + t^2}, \frac{1 - t^2}{1 + t^2} \big)$ runs on the unit circle. Show by hand that its speed is $\frac{2}{1 + t^2}$. Then prove your two derivatives and the sum of their squares in Lean.
 :::
 
 ## Talk about it
 
-- An animal lives on a flat torus, and it can measure lengths, angles and triangles only within one metre. Which measurements would tell it that its world is not a plane? How far must it walk?
-- Which of the metrics in this chapter can you see as surfaces in the room around you? For which of them is a picture not possible, and what do you use in its place?
+- An animal lives on a flat torus, and it can measure lengths and angles within one metre. Can it find out that its world is not a plane? How far must it walk?
+- Which of the metrics in this chapter can you see as surfaces in the room around you? What do you use for the others?

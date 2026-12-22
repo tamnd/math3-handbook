@@ -11604,7 +11604,3 @@ symbols:
     meaning: the Lorentz form of \mathbb{R}^{n+1}, the sum of the products of the first n coordinates minus the product of the last ones
     concept: hyperbolic-space
     volume: G8
-  - latex: '|dV_g|'
-    meaning: the Riemannian density, the positive function of n tangent vectors that gives the volume of their parallelepiped
-    concept: riemannian-density
-    volume: G8

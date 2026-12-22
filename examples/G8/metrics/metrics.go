@@ -61,7 +61,6 @@ func HalfPlaneDistance(p, q Point) float64 {
 // midpoint rule with n parts on each side.
 func Length(g Metric, corners []Point, n int) float64 {
 	sum := 0.0
-	//region length
 	for i := 1; i < len(corners); i++ {
 		p, q := corners[i-1], corners[i]
 		v := Point{(q[0] - p[0]) / float64(n), (q[1] - p[1]) / float64(n)}
@@ -70,7 +69,6 @@ func Length(g Metric, corners []Point, n int) float64 {
 			sum += g.Norm(Point{p[0] + s*v[0], p[1] + s*v[1]}, v)
 		}
 	}
-	//endregion
 	return sum
 }
 
@@ -158,7 +156,6 @@ func (gr Grid) Distance(g Metric, p, q [2]int) (float64, []Point) {
 	dist[start] = 0
 	pq := &queue{{0, start}}
 	steps := Steps(gr.M)
-	//region grid
 	for pq.Len() > 0 {
 		top := heap.Pop(pq).(item)
 		if top.k == goal {
@@ -182,7 +179,6 @@ func (gr Grid) Distance(g Metric, p, q [2]int) (float64, []Point) {
 			}
 		}
 	}
-	//endregion
 	var path []Point
 	for k := goal; k >= 0; k = from[k] {
 		path = append([]Point{gr.At(k%w, k/w)}, path...)
@@ -194,7 +190,6 @@ func (gr Grid) Distance(g Metric, p, q [2]int) (float64, []Point) {
 // shortest nonzero vector, b is a shortest vector outside the line of a, and
 // 0 <= 2<a, b> <= |a|^2 <= |b|^2.
 func Reduce(a, b Point) (Point, Point) {
-	//region lattice
 	for {
 		if dot(b, b) < dot(a, a) {
 			a, b = b, a
@@ -210,7 +205,6 @@ func Reduce(a, b Point) (Point, Point) {
 		b = Point{-b[0], -b[1]}
 	}
 	return a, b
-	//endregion
 }
 
 func dot(a, b Point) float64 { return a[0]*b[0] + a[1]*b[1] }

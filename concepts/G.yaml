@@ -7901,10 +7901,10 @@
 - id: flat-torus
   term:
     en: flat torus
-    vi: hình xuyến phẳng
+    vi: xuyến phẳng
   forms:
     en: [flat tori]
-    vi: [các hình xuyến phẳng]
+    vi: [các xuyến phẳng]
   home: G8/01-riemannian-metrics/05-rmet-quotients
   prerequisites: [riemannian-metric, covering-space-action]
   mathlib: none
