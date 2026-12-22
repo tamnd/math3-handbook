@@ -1023,6 +1023,21 @@ The P4 front and back matter chose these words. The registry gives phân phối 
 | spin system, giant component, Dirichlet process | hệ spin, thành phần khổng lồ, quá trình Dirichlet |
 | P10, P13, P17, C13, C23, C24 (titles) | P10 Thấm và các mô hình lưới, P13 Hệ hạt tương tác và tính phổ quát KPZ, P17 Thống kê Bayes phi tham số, C13 Phương pháp Monte Carlo, C23 Toán sinh học, C24 Lý thuyết điều khiển |
 
+P4 Chapter 1 (the Kolmogorov extension theorem) chose these words. Separable stays khả li, as in section 2.1, and well defined is xác định tốt.
+
+| English | Vietnamese |
+| --- | --- |
+| projective family, premeasure, outer measure | họ xạ ảnh, tiền độ đo, độ đo ngoài |
+| Ulam's lemma, Hewitt-Savage law | bổ đề Ulam, luật Hewitt-Savage |
+| lower triangular, Cholesky factor | tam giác dưới, nhân tử Cholesky |
+| (continuous) modification, separable version | bản sửa đổi (liên tục), phiên bản khả li |
+| jointly measurable, marginal (law) | đo được đồng thời, phân phối biên |
+| continuity from below, restriction (map) | tính liên tục từ dưới, phép thu hẹp |
+| limit path, base (of a cylinder), window, box | quỹ đạo giới hạn, đáy, cửa sổ, hộp |
+| trace (of the Borel sets) | vết |
+| red ball, black ball; draw; run (of a simulation) | bi đỏ, bi đen; lần rút; lần chạy |
+| Go test | phép thử Go |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
@@ -2303,6 +2318,22 @@ A9 Chapter 1 (Lie algebras and examples) chose these words. The registry gives �
 | pure tensor; dual basis | tensor thuần; cơ sở đối ngẫu |
 | universal enveloping algebra; universal cover | đại số bao phổ dụng; phủ phổ dụng |
 | infinitesimal transformation | phép biến đổi vô cùng bé |
+
+A9 Chapter 2 (the representations of $\mathfrak{sl}_2$) chose these words. The registry gives vectơ nguyên thủy, bộ ba sl2 and công thức Clebsch-Gordan. "Dây" is the string of a primitive vector, and "hình móc" is a hook of cells, because "móc" is the bracket.
+
+| English | Vietnamese |
+|---|---|
+| weight; weight space; weight diagram | trọng; không gian trọng; biểu đồ trọng |
+| multiplicity (of a weight); parity | bội; tính chẵn lẻ |
+| highest weight vector; maximal vector | vectơ trọng cao nhất; vectơ cực đại |
+| ladder; ladder operator; string | chiếc thang; toán tử bậc thang; dây |
+| irreducible summand; complement | hạng tử bất khả quy; phần bù |
+| unimodal; antichain | đơn đỉnh; đối xích |
+| principal triple; central operator | bộ ba chính; toán tử trung tâm |
+| Casimir element; Verma module | phần tử Casimir; môđun Verma |
+| hook; box (of partitions) | hình móc; hộp |
+| Hermite reciprocity | luật thuận nghịch Hermite |
+| spin; angular momentum; full turn | spin; mômen động lượng; vòng quay trọn |
 
 A9 Chapter 3 (solvable and nilpotent algebras) chose these words. The registry gives dãy dẫn xuất của đại số Lie, đại số Lie giải được, căn của đại số Lie, dãy tâm dưới của đại số Lie, đại số Lie lũy linh, phần tử ad-lũy linh, định lý Engel, định lý Lie and đại số Lie nửa đơn.
 

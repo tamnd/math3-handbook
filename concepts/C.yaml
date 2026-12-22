@@ -4243,3 +4243,84 @@
     vi: phương trình Kepler
   home: C8/01-newton-two-body/08-nwtn-kepler-equation
   prerequisites: [kepler-problem, newton-method]
+- id: holonomic-constraint
+  term:
+    en: holonomic constraint
+    vi: ràng buộc holonom
+  forms:
+    en: [holonomic constraints]
+  home: C8/02-lagrangian-mechanics/01-lagm-opening
+  prerequisites: [regular-level-set, regular-value]
+- id: configuration-space
+  term:
+    en: configuration space
+    vi: không gian cấu hình
+  forms:
+    en: [configuration spaces]
+  home: C8/02-lagrangian-mechanics/01-lagm-opening
+  prerequisites: [holonomic-constraint, embedded-submanifold]
+- id: generalized-coordinates
+  term:
+    en: generalized coordinates
+    vi: tọa độ suy rộng
+  home: C8/02-lagrangian-mechanics/01-lagm-opening
+  prerequisites: [configuration-space, smooth-chart]
+- id: virtual-displacement
+  term:
+    en: virtual displacement
+    vi: dịch chuyển ảo
+  forms:
+    en: [virtual displacements]
+  home: C8/02-lagrangian-mechanics/02-lagm-dalembert
+  prerequisites: [configuration-space, tangent-vector-manifold]
+- id: constraint-force
+  term:
+    en: constraint force
+    vi: lực ràng buộc
+  forms:
+    en: [constraint forces, ideal constraint]
+    vi: [ràng buộc lý tưởng]
+  home: C8/02-lagrangian-mechanics/02-lagm-dalembert
+  prerequisites: [virtual-displacement, lagrange-multiplier]
+- id: dalembert-principle
+  term:
+    en: d'Alembert's principle
+    vi: nguyên lý d'Alembert
+  home: C8/02-lagrangian-mechanics/02-lagm-dalembert
+  prerequisites: [virtual-displacement, constraint-force]
+- id: lagrange-equations
+  term:
+    en: Lagrange's equations
+    vi: phương trình Lagrange
+  home: C8/02-lagrangian-mechanics/03-lagm-equations
+  prerequisites: [dalembert-principle, generalized-coordinates, conservative-field]
+- id: lagrangian-function
+  term:
+    en: Lagrangian
+    vi: Lagrangian
+  forms:
+    en: [Lagrangian function, Lagrangians]
+  home: C8/02-lagrangian-mechanics/04-lagm-tq
+  prerequisites: [tangent-bundle]
+- id: lagrangian-system
+  term:
+    en: Lagrangian system
+    vi: hệ Lagrangian
+  forms:
+    en: [Lagrangian systems]
+  home: C8/02-lagrangian-mechanics/04-lagm-tq
+  prerequisites: [lagrangian-function, lagrange-equations]
+- id: natural-mechanical-system
+  term:
+    en: natural mechanical system
+    vi: hệ cơ học tự nhiên
+  forms:
+    en: [natural mechanical systems]
+  home: C8/02-lagrangian-mechanics/04-lagm-tq
+  prerequisites: [lagrangian-system, riemannian-metric]
+- id: coriolis-force
+  term:
+    en: Coriolis force
+    vi: lực Coriolis
+  home: C8/02-lagrangian-mechanics/06-lagm-rotating
+  prerequisites: [lagrange-equations, cross-product]
