@@ -555,13 +555,10 @@ symbols:
         meaning: a positive linear functional on C_c(X), or a bounded linear functional on C_0(X)
       - scope: G2/04-wallpaper-groups
         meaning: the lattice of the translation vectors of a group
-<<<<<<< HEAD
-      - scope: P4/05-poisson-processes
-        meaning: the intensity measure of a point process
-=======
       - scope: C8/09-hamilton-jacobi
         meaning: 'the Delaunay momentum sqrt(m k a) of a Kepler ellipse'
->>>>>>> origin/main
+      - scope: P4/05-poisson-processes
+        meaning: the intensity measure of a point process
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -2691,15 +2688,12 @@ symbols:
         meaning: the variation field of a family of curves, or the step of a method
       - scope: C8/05-symmetry-noether
         meaning: a map of the configuration space, as h_s in a one-parameter group
-<<<<<<< HEAD
-      - scope: P4/05-poisson-processes
-        meaning: the pulse of one electron in shot noise
-=======
       - scope: C8/08-canonical-transformations
         meaning: 'the step of a numerical method, and a diffeomorphism of the configuration space whose cotangent lift is hat h'
       - scope: C8/09-hamilton-jacobi
         meaning: 'the longitude of the ascending node'
->>>>>>> origin/main
+      - scope: P4/05-poisson-processes
+        meaning: the pulse of one electron in shot noise
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -5221,13 +5215,10 @@ symbols:
         meaning: the constant sin^2(theta) phi' of the spherical pendulum
       - scope: C8/06-rigid-bodies
         meaning: the rate (I_3 - I_1) Omega_3/I_1 at which the angular velocity of a symmetric free body turns in the body
-<<<<<<< HEAD
-      - scope: P4/05-poisson-processes
-        meaning: the number of points of a point process
-=======
       - scope: C8/10-liouville-arnold
         meaning: the modulus of the complete elliptic integral of the first kind
->>>>>>> origin/main
+      - scope: P4/05-poisson-processes
+        meaning: the number of points of a point process
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -6495,13 +6486,10 @@ symbols:
         meaning: the monodromy matrix of a periodic linear equation
       - scope: C8/05-symmetry-noether
         meaning: the length of the angular momentum vector
-<<<<<<< HEAD
-      - scope: P4/05-poisson-processes
-        meaning: the space of the marks, and M_t a Poisson process of rate 1
-=======
       - scope: C8/07-hamiltonian-mechanics
         meaning: a constant value of the angular momentum p_theta
->>>>>>> origin/main
+      - scope: P4/05-poisson-processes
+        meaning: the space of the marks, and M_t a Poisson process of rate 1
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -6970,15 +6958,12 @@ symbols:
         meaning: the vector mX - tP of a system of points, printed bold
       - scope: C8/06-rigid-bodies
         meaning: the complete elliptic integral of the first kind, as K(k)
-<<<<<<< HEAD
-      - scope: P4/05-poisson-processes
-        meaning: the kernel of the laws of the marks of a Poisson process
-=======
       - scope: C8/07-hamiltonian-mechanics
         meaning: a closed cube in an open set of states
       - scope: C8/09-hamilton-jacobi
         meaning: 'the Hamiltonian function in the new canonical coordinates, K(P) for a complete integral'
->>>>>>> origin/main
+      - scope: P4/05-poisson-processes
+        meaning: the kernel of the laws of the marks of a Poisson process
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -9204,27 +9189,6 @@ symbols:
     meaning: the energy of a Lagrange top without the constant part M_3^2/(2 I_3)
     concept: heavy-top
     volume: C8
-<<<<<<< HEAD
-  # P4 Stochastic Processes, Chapter 5
-  - latex: 'L_N(f)'
-    meaning: 'the Laplace functional E[exp(-int f dN)] of a point process N'
-    volume: P4
-  - latex: '\hat N'
-    meaning: the point process of the points with their marks
-    concept: marking-theorem
-    volume: P4
-  - latex: '\hat\Lambda'
-    meaning: the intensity measure of a marked Poisson process
-    concept: marking-theorem
-    volume: P4
-  - latex: '\nu'
-    meaning: the Lévy measure of a Lévy process, and a law of marks
-    concept: levy-process
-    volume: P4
-  - latex: 'U_t'
-    meaning: the surplus of an insurer at the time t
-    volume: P4
-=======
   # D5 Coding Theory, Chapter 4
   - latex: 'A_q(., .)'
     meaning: the largest number of words in a code of length n over q letters with all distances at least d, as A_q(n, d)
@@ -9261,6 +9225,8 @@ symbols:
     local:
       - scope: C8/10-liouville-arnold
         meaning: the frequency vector of a quasi-periodic motion
+      - scope: P4/05-poisson-processes
+        meaning: the Lévy measure of a Lévy process, and a law of marks
   - latex: '\chi'
     meaning: the function whose gradient changes the vector potential of a magnetic field
     volume: C8
@@ -9307,4 +9273,18 @@ symbols:
   - latex: '\Delta\theta'
     meaning: the growth of the angle in one radial period
     volume: C8
->>>>>>> origin/main
+  # P4 Stochastic Processes, Chapter 5
+  - latex: 'L_N(f)'
+    meaning: 'the Laplace functional E[exp(-int f dN)] of a point process N'
+    volume: P4
+  - latex: '\hat N'
+    meaning: the point process of the points with their marks
+    concept: marking-theorem
+    volume: P4
+  - latex: '\hat\Lambda'
+    meaning: the intensity measure of a marked Poisson process
+    concept: marking-theorem
+    volume: P4
+  - latex: 'U_t'
+    meaning: the surplus of an insurer at the time t
+    volume: P4
