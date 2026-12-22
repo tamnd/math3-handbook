@@ -2459,7 +2459,7 @@ G6 Chapter 1 (Riemann surfaces and holomorphic maps) chose these words. The runn
 | line at infinity; affine part | đường thẳng tại vô cùng; phần afin |
 | conic; cubic; oval | đường cônic; đường bậc ba; ôvan |
 | resultant; cellular chain complex; alternating sum | kết thức; phức xích tế bào; tổng đan dấu |
-| $j$-invariant; Weierstrass representation; uniformization | bất biến $j$; biểu diễn Weierstrass; đều hóa |
+| $j$-invariant; Weierstrass representation; uniformization | bất biến $j$; biểu diễn Weierstrass; đơn trị hóa |
 | Perron's method; holomorphic differential | phương pháp Perron; vi phân chỉnh hình |
 | relatively compact; critical value; half period | compact tương đối; giá trị tới hạn; nửa chu kỳ |
 | Euler's identity; parking garage | đồng nhất thức Euler; bãi đỗ xe nhiều tầng |
@@ -2531,7 +2531,7 @@ G6 Chapter 6 (the Riemann-Roch theorem) chose these words. The registry gives b�
 | alternating sum; nondegenerate; removable singularity | tổng đan dấu; không suy biến; điểm kỳ dị bỏ được |
 | Fermat quartic; coordinate points | đường bậc bốn Fermat; các điểm tọa độ |
 
-G6 Chapter 7 (the Abel-Jacobi theorem) chose these words. The Jacobian of a compact Riemann surface is Jacobi của một mặt Riemann compact in its definition, as in the registry, and đa tạp Jacobi elsewhere. The uniformization theorem is định lý đều hóa, a cubic is đường bậc ba and a conic is đường cônic, as in the earlier chapters.
+G6 Chapter 7 (the Abel-Jacobi theorem) chose these words. The Jacobian of a compact Riemann surface is Jacobi của một mặt Riemann compact in its definition, as in the registry, and đa tạp Jacobi elsewhere. The uniformization theorem is định lý đơn trị hóa, as in the registry, N5 and G3, in all of G6 vi now (the front matter and Chapters 1 and 7 said định lý đều hóa before). A cubic is đường bậc ba and a conic is đường cônic, as in the earlier chapters.
 
 | English | Vietnamese |
 |---|---|
