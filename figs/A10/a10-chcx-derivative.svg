@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.57pt" height="187.17pt" viewBox="0 0 332.57 187.17">
 <!-- figure a10-chcx-derivative from figs/A10/a10-chcx-derivative.py, function derivative; fig:chcx-derivative -->
-<metadata id="m3-figure">{"name": "a10-chcx-derivative", "source": "figs/A10/a10-chcx-derivative.py", "function": "derivative", "labels": ["fig:chcx-derivative"], "sha256": "9c8fca8b75e9929718db9b94bd1b20bc108d492a070bcd6d2d082a89973baee2", "alt": "Two panels with two columns of dots each. Left column: the monomials from 1 to x to the 9. Right column: the forms from dx to x to the 8 dx. Over the rational numbers each monomial except 1 is joined to the form with exponent one less, and only the dot of 1 is coloured. Over the field with three elements the monomials with exponent 0, 3, 6 and 9 have no line and are coloured, and so are the forms with exponent 2, 5 and 8."}</metadata>
+<metadata id="m3-figure">{"name": "a10-chcx-derivative", "source": "figs/A10/a10-chcx-derivative.py", "function": "derivative", "labels": ["fig:chcx-derivative"], "sha256": "5e64159d7dd2575b2cd7d25d486bb90ce7894dd4163156c7d9a18a192639e4a7", "alt": "Two panels with two columns of dots each. Left column: the monomials from 1 to x to the 9. Right column: the forms from dx to x to the 8 dx. Over the rational numbers each monomial except 1 is joined to the form with exponent one less, and only the dot of 1 is colored. Over the field with three elements the monomials with exponent 0, 3, 6 and 9 have no line and are colored, and so are the forms with exponent 2, 5 and 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
