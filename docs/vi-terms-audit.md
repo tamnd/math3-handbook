@@ -3837,7 +3837,7 @@ N13 fixed these words from its plan, before its chapters. The words of N3, N5, N
 | truncated singular integral; maximal Hilbert transform | tích phân kỳ dị cắt cụt; biến đổi Hilbert cực đại |
 | periodic conjugate function; discrete Hilbert transform | hàm liên hợp tuần hoàn; biến đổi Hilbert rời rạc |
 | Carleson operator; X theorem, X inequality | toán tử Carleson; định lý X, bất đẳng thức X |
-| Calderón-Zygmund decomposition, kernel, operator | phân tích, hạch, toán tử Calderón-Zygmund |
+| Calderón-Zygmund decomposition, kernel, operator | phân tích, nhân, toán tử Calderón-Zygmund |
 | Hörmander's condition; cancellation condition; size condition | điều kiện Hörmander; điều kiện triệt tiêu; điều kiện về độ lớn |
 | method of rotations; Riesz transform; T1 theorem | phương pháp quay; biến đổi Riesz; định lý T1 |
 | Rademacher functions; Littlewood-Paley decomposition | các hàm Rademacher; phân tích Littlewood-Paley |
