@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế từ các mã Golay"
 source: content/D5-coding-theory/11-assmus-mattson/05-asm-golay.md
-source_hash: "69c1f203"
+source_hash: "afcc538a"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Giá của các từ trọng số 6 của mã tam phân $\mathcal{G}_{12}$ tạo
 Mã tự đối ngẫu với $d = 6$ và các trọng số khác không $6, 9, 12$ (@prop:macw-golay-weights). Với $t = 5$, chỉ có trọng số 6 không vượt quá $12 - 5 = 7$. Vậy $s = 1 = d - t$. Trong @eq:asm-v0 với $q = 3$, vế trái là $w - \lfloor (w + 1)/2 \rfloor = \lfloor w/2 \rfloor$, và số này nhỏ hơn 6 khi $w \le 11$. Vậy $v_0 = 11$, và @prop:asm-qary cho một 5-thiết kế từ trọng số 6. Mỗi giá thuộc về hai từ, nên $b = 264/2 = 132$ và $\lambda = 132 \cdot 6 / \binom{12}{5} = 1$.
 :::
 
-Trọng số 9 cho $440/2 = 220 = \binom{12}{9}$ khối, tức là mọi tập chín vị trí. Trọng số 12 lớn hơn $v_0$, và cả 24 từ của nó có cùng một giá. Nếu bỏ một điểm khỏi $S(5, 6, 12)$, ta được một $S(4, 5, 11)$.
+Trọng số 9 cho $440/2 = 220 = \binom{12}{9}$ khối, tức là mọi tập chín vị trí. Trọng số 12 lớn hơn $v_0$, và cả 24 từ của nó có cùng một giá. Nếu bỏ điểm cuối khỏi $S(5, 6, 12)$, ta được một $S(4, 5, 11)$ với 66 khối. Đó là giá của các từ trọng số 5 của $\mathcal{G}_{11}$, vì $\mathcal{G}_{12}$ không có từ trọng số 5, nên chữ được thêm vào của một từ như vậy khác 0.
 
 ::: example ex:asm-hamming-family (Hai họ vô hạn)
 Cho $r \ge 2$ và $n = 2^r - 1$. Mọi từ khác không của mã đối ngẫu của $\operatorname{Ham}(r, 2)$ đều có trọng số $2^{r-1}$ (@thm:hgol-simplex-weights). Vậy $s \le 1 = d - t$ với $t = 2$, và các từ có mỗi trọng số khác không tạo thành một 2-thiết kế. Hai từ trọng số 3 có chung nhiều nhất một vị trí, nên trọng số 3 cho một $S(2, 3, 2^r - 1)$.
