@@ -21,7 +21,7 @@ Let $B$ be a Brownian motion with every path continuous, let $U$ be uniform on $
 :::
 
 ::: figure fig:bmc-modification {fig=p4-bmc-modification width=1.0 panels=2}
-A simulated Brownian path $B$ in (a) and its modification $B'$ in (b), from numpy seed $3$. The path of $B'$ has the value $B_U + 1$ at the random time $U$, here $U = 0.639$, and it agrees with $B$ at all other times.
+A simulated Brownian path $B$ in (a) and its modification $B'$ in (b), from numpy seed $3$. The path of $B'$ has the value $B_U + 1$ at the random time $U$, here $U = 0.832$, and it agrees with $B$ at all other times.
 :::
 
 A grid of fixed times misses the jump with probability $1$. The jump is visible to one who looks at all times, and continuity in the time variable excludes it.

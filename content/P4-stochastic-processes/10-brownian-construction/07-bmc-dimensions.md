@@ -23,7 +23,7 @@ For a unit vector $u$ take an orthogonal $Q$ with the first row $u$.
 :::
 
 ::: figure fig:bmc-planar {fig=p4-bmc-planar width=1.0 panels=2}
-A simulated planar Brownian path on $[0, 1]$ with $2^{14}$ steps, from numpy seed $8$. (a) The path, with its start at $0$ and its end marked. (b) The same path rotated by $60$ degrees about $0$. By @prop:bmc-rotation both pictures come from the same law.
+A simulated planar Brownian path on $[0, 1]$ with $2^{12}$ steps, from numpy seed $8$. (a) The path, with its start at $0$ and its end marked. (b) The same path rotated by $60$ degrees about $0$. By @prop:bmc-rotation both pictures come from the same law.
 :::
 
 ::: example ex:bmc-direction (The direction is uniform)

@@ -132,7 +132,7 @@ Simulate three Brownian paths with $2^{20}$ steps on $[0, 1]$.
 :::
 
 ::: exercise exr:bmc-lean {level=2 lean=true}
-Mathlib calls a process with the finite-dimensional laws of Brownian motion a pre-Brownian motion. Its times are the numbers $t \ge 0$ of the type `ℝ≥0`. Prove that a Gaussian process with the mean $0$ and the covariance $\min(s, t)$ is one, and find the law of its increments.
+Mathlib calls a process with the finite-dimensional laws of Brownian motion a pre-Brownian motion. Its times are the numbers $t \ge 0$ of the type `ℝ≥0`. Prove that a Gaussian process with the mean $0$ and the covariance $\min(s, t)$ is one, and that its increments have the variance $\lvert s - t \rvert$, which is `nndist s t` in Lean.
 
 ```lean
 import Mathlib.Probability.BrownianMotion.Basic
@@ -147,7 +147,7 @@ example (X : ℝ≥0 → Ω → ℝ) (hX : IsGaussianProcess X P)
   sorry
 
 example (X : ℝ≥0 → Ω → ℝ) (hX : IsPreBrownianReal X P) (s t : ℝ≥0) :
-    HasLaw (X s - X t) (gaussianReal 0 (max (s - t) (t - s))) P := by
+    HasLaw (X s - X t) (gaussianReal 0 (nndist s t)) P := by
   sorry
 ```
 :::

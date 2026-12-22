@@ -176,7 +176,7 @@ The seeds $5$ and $6$ give at $n = 20$ the values $1.554$, $2.050$, $4.984$, $19
 :::
 
 ::: solution exr:bmc-lean
-The theorem of Mathlib asks for the covariance only for $s \le t$, where the minimum is $s$. The second statement is a lemma of the library. In `ℝ≥0` a difference is $0$ if it would be negative, so the maximum of $s - t$ and $t - s$ is $\lvert t - s \rvert$.
+The theorem of Mathlib asks for the covariance only for $s \le t$, where the minimum is $s$. The second statement is a lemma of the library. There `nndist s t` is the distance $\lvert s - t \rvert$ as an element of `ℝ≥0`, which is the type that `gaussianReal` needs for a variance.
 
 ```lean
 import Mathlib.Probability.BrownianMotion.Basic
@@ -192,7 +192,7 @@ example (X : ℝ≥0 → Ω → ℝ) (hX : IsGaussianProcess X P)
   rw [hcov, min_eq_left (by exact_mod_cast hst)]
 
 example (X : ℝ≥0 → Ω → ℝ) (hX : IsPreBrownianReal X P) (s t : ℝ≥0) :
-    HasLaw (X s - X t) (gaussianReal 0 (max (s - t) (t - s))) P :=
+    HasLaw (X s - X t) (gaussianReal 0 (nndist s t)) P :=
   hX.hasLaw_sub s t
 ```
 :::

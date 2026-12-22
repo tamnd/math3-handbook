@@ -22,7 +22,7 @@ func WalkPath(rng *rand.Rand, n int) []float64 {
 
 This program makes no error at the grid times, but it says nothing about the times between them. So we ask: does a process with the finite-dimensional laws of Brownian motion have continuous paths?
 
-@fig:bmc-opening gives some hope. The largest step between neighbours is $0.723$ on the grid with $16$ steps, $0.154$ with $256$ steps and $0.0179$ with $65\,536$ steps. One step over the time $2^{-n}$ has the standard deviation $2^{-n/2}$, and the largest of $2^n$ steps is larger by a factor of the order $\sqrt n$. Both effects together still tend to $0$.
+@fig:bmc-opening gives some hope. The largest step between neighbours is $0.723$ on the grid with $16$ steps, $0.153$ with $256$ steps and $0.0179$ with $65\,536$ steps. One step over the time $2^{-n}$ has the standard deviation $2^{-n/2}$, and the largest of $2^n$ steps is larger by a factor of the order $\sqrt n$. Both effects together still tend to $0$.
 
 Two facts stand against a quick answer. First, the path has uncountably many times, and a grid sees finitely many of them. Section 1.6 showed that an event of the product σ-algebra on $\mathbb{R}^{[0, \infty)}$ is decided by the values at countably many times (@thm:kext-countable-coordinates). So the set of the continuous paths is not an event there, and the process of Chapter 1 does not even let us ask for its probability (@prop:kext-continuous-not-measurable).
 
