@@ -3202,3 +3202,27 @@ N9 Chapter 5 (the heat equation) chose these words. The registry gives nghiệm 
 | multi-index; locally uniformly; monotone convergence | đa chỉ số; đều địa phương; hội tụ đơn điệu |
 | Gaussian integral; ratio test; Weierstrass test; Cauchy's estimates | tích phân Gauss; tiêu chuẩn tỉ số; tiêu chuẩn Weierstrass; các ước lượng Cauchy |
 | independent increments | số gia độc lập |
+### 5.18 Algebraic geometry (G7)
+
+G7 Chapter 1 chose these words. The volume writes afin, as P3 Chapter 8 does.
+
+| English | Vietnamese |
+|---|---|
+| affine variety; affine space; affine piece | đa tạp afin; không gian afin; mảnh afin |
+| Nullstellensatz | Nullstellensatz in running text; định lý không điểm in links, as in A7 |
+| node; cusp; nodal cubic; cuspidal cubic | điểm nút; điểm lùi; đường bậc ba có điểm nút; đường bậc ba có điểm lùi |
+| zero set; common zero; vanish on a set | tập không điểm; không điểm chung; triệt tiêu trên một tập |
+| the dictionary (points and ideals) | từ điển |
+| component; hypersurface | thành phần; siêu mặt |
+| polynomial map; pullback | ánh xạ đa thức; kéo lùi của hàm, and phép kéo lùi for the map |
+| dominant | trội |
+| isomorphism onto a closed subvariety | đẳng cấu lên một đa tạp con đóng |
+| principal open set | tập mở chính |
+| finer topology; diagonal; graph (of a map) | tôpô mịn hơn; đường chéo; đồ thị |
+| cofinite topology | tôpô đối hữu hạn |
+| special linear group; general linear group | nhóm tuyến tính đặc biệt; nhóm tuyến tính tổng quát |
+| resultant; Sylvester matrix; leading coefficient | kết thức; ma trận Sylvester; hệ số cao nhất |
+| idempotent; nilpotent element; reduced ring | phần tử lũy đẳng; phần tử lũy linh; vành rút gọn |
+| cyclic matrix; Jordan block | ma trận cyclic, as vectơ cyclic; khối Jordan |
+| weight (of a monomial) | trọng số |
+| Eisenstein's criterion; Chinese remainder theorem | tiêu chuẩn Eisenstein; định lý phần dư Trung Hoa |
