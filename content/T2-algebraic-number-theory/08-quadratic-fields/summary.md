@@ -17,7 +17,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $q^*$ | $(-1)^{(q-1)/2}q$ for an odd prime $q$ | @sec:qfld-character |
+| $q^*$ | the prime $q$ with the sign $(-1)^{(q-1)/2}$ | @sec:qfld-character |
 | $\chi_d$ | the character of the quadratic field with discriminant $d$ | @sec:qfld-character |
 | $[a, b, c]$ | the form $ax^2 + bxy + cy^2$ | @sec:qfld-forms |
 | $\operatorname{Cl}^+(K)$ | the narrow class group of $K$ | @sec:qfld-forms |

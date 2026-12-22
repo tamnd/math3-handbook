@@ -10578,24 +10578,6 @@ symbols:
     meaning: the ideal that an ideal of O_K generates in the ring of integers of an extension L of K
     concept: extended-ideal
     volume: T2
-<<<<<<< HEAD
-  # T2 Algebraic Number Theory, Chapter 8
-  - latex: 'q^*'
-    meaning: the prime discriminant (-1)^{(q-1)/2} q of an odd prime q
-    concept: fundamental-discriminant
-    volume: T2
-  - latex: '\operatorname{Cl}^+(.)'
-    meaning: the narrow class group of a quadratic field K, the nonzero fractional ideals modulo the principal ideals with a generator of positive norm
-    concept: narrow-class-group
-    volume: T2
-  - latex: '[\mathfrak{a}]^+'
-    meaning: the narrow class of a fractional ideal of a quadratic field
-    concept: narrow-class-group
-    volume: T2
-  - latex: 'h^+(.)'
-    meaning: the order of the narrow class group of the quadratic field with discriminant d
-    concept: narrow-class-group
-=======
   # T2 Algebraic Number Theory, Chapter 4
   - latex: '\mathfrak{f}'
     meaning: the conductor of an order R in a number field K, the x of K with x O_K contained in R
@@ -10623,5 +10605,17 @@ symbols:
     volume: T2
   - latex: 'q^*'
     meaning: 'the prime $q$ with the sign $(-1)^{(q-1)/2}$'
->>>>>>> t2-ch4-d41c
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 8
+  - latex: '\operatorname{Cl}^+(.)'
+    meaning: the narrow class group of a quadratic field K, the nonzero fractional ideals modulo the principal ideals with a generator of positive norm
+    concept: narrow-class-group
+    volume: T2
+  - latex: '[\mathfrak{a}]^+'
+    meaning: the narrow class of a fractional ideal of a quadratic field
+    concept: narrow-class-group
+    volume: T2
+  - latex: 'h^+(.)'
+    meaning: the order of the narrow class group of the quadratic field with discriminant d
+    concept: narrow-class-group
     volume: T2
