@@ -30,7 +30,7 @@ The first claim holds for $i = 0, 1$, and @eq:ffc-euclid carries it from $i - 1$
 For the second, $i = 1$ is clear, since $t_1 = 1$ and $r_0 = a$. Comparing leading terms in the division gives $\deg Q_i = \deg r_{i-1} - \deg r_i$. We claim that $\deg t_{i+1} = \deg t_i + \deg Q_i$ for $1 \le i \le h$. For $i = 1$ this holds, since $t_2 = -Q_1$. Let $i \ge 2$. Then $\deg Q_i \ge 1$, and by induction $\deg t_{i-1} \le \deg t_i$. So $Q_i t_i$ has a larger degree than $t_{i-1}$, and it gives the degree of $t_{i+1}$. Hence $\deg t_{i+1} + \deg r_i = \deg t_i + \deg r_{i-1}$, and all these sums are $\deg a$.
 :::
 
-If $b$ divides $a$, then $h = 1$ and the claim covers $i = 1, 2$. If $\deg b > \deg a$ with $a \ne 0$, the first step only exchanges $a$ and $b$. Then $t_2 = 0$, and the equality fails for $i = 2$. For $b = 0$ there is nothing to divide.
+If $\deg b > \deg a$ with $a \ne 0$, the first step only exchanges $a$ and $b$. Then $t_2 = 0$, and the equality fails for $i = 2$.
 
 Stopped in the middle, the algorithm gives $r_i \equiv t_i b \pmod a$ with $r_i$ and $t_i$ of small degree. Chapter 8 decodes in this way.
 
@@ -58,7 +58,7 @@ The degrees in the run of @ex:ffc-euclid. In row $i$ the bar of $t_i$ and the ba
 Let $x_1, \dots, x_n$ be distinct elements of $\mathbb{F}_q$, and let $y_1, \dots, y_n \in \mathbb{F}_q$. By @prop:dual-lagrange there is one polynomial of degree less than $n$ with the values $y_i$ at the $x_i$. In the [[lagrange-basis|Lagrange basis]] it is
 $$ \sum_{i=1}^{n} \frac{y_i}{P_i(x_i)}\, P_i , \qquad P_i = \prod_{j \ne i} (x - x_j) . $$ {#eq:ffc-interpolation}
 
-The function `Interpolate` first computes $P = \prod_j (x - x_j)$ with about $n^2/2$ products. Then $P_i = P/(x - x_i)$ takes one division by a linear polynomial, with at most $n$ products. The value $P_i(x_i)$ takes $n$ more, and so does the sum. The total is $O(n^2)$ operations.
+The function `Interpolate` first computes $P = \prod_j (x - x_j)$ with about $n^2/2$ products. Then each $P_i = P/(x - x_i)$, its value at $x_i$ and its part of the sum take about $n$ products each. The total is $O(n^2)$ operations.
 
 ## Roots
 
@@ -72,9 +72,7 @@ A decoder finds a polynomial whose roots name the wrong positions. In a small fi
 5. | $w_i \leftarrow w_i g^i$ for $i = 1, \dots, d$
 :::
 
-This is the **Chien search**. At step $k$ the memory holds $w_i = f_i g^{ik}$, so the sum is $f(g^k)$. Each element costs $d$ products and $d$ sums, as with Horner's rule. The gain is in hardware, because cell $i$ always multiplies by the same constant $g^i$.
-
-The search looks only at nonzero elements. The element 0 is a root exactly when $f_0 = 0$, and `Roots` adds this test.
+This is the **Chien search**. At step $k$ we have $w_i = f_i g^{ik}$, so the sum is $f(g^k)$. Each element costs $d$ products and $d$ sums, as with Horner's rule. The gain is in hardware, since cell $i$ always multiplies by the same constant $g^i$. The search does not test the element 0, which is a root exactly when $f_0 = 0$.
 
 ::: example ex:ffc-chien (Three roots in the field with sixteen elements)
 Let $f = x^3 + x^2 + \alpha^{12} x + \alpha^5$ over $\mathbb{F}_{16}$. The search finds the roots $\alpha^2$, $\alpha^7$ and $\alpha^{11}$ (@fig:ffc-chien).
@@ -84,11 +82,11 @@ Let $f = x^3 + x^2 + \alpha^{12} x + \alpha^5$ over $\mathbb{F}_{16}$. The searc
 The values $f(\alpha^k)$ of the polynomial of @ex:ffc-chien for $k = 0, \dots, 14$. The height is the logarithm of the value, and the values 0 lie on the lowest line. The three roots are marked.
 :::
 
-For a large field there is a second method. By @prop:ffld-roots-xq, $x^q - x$ is the product of $x - a$ over all $a \in \mathbb{F}_q$. So $\gcd(f, x^q - x)$ is the product of $x - a$ over the distinct roots of $f$ in $\mathbb{F}_q$. Repeated squaring finds $x^q \bmod f$ with at most $2 \log_2 q$ products modulo $f$, as in @prop:ffld-rabin. The degree of the gcd is the number of roots, although no root is known yet. Berlekamp [@berlekamp1967] factors $f$ completely.
+For a large field there is a second method. By @prop:ffld-roots-xq, $x^q - x$ is the product of $x - a$ over all $a \in \mathbb{F}_q$. So $\gcd(f, x^q - x)$ is the product of $x - a$ over the distinct roots of $f$ in $\mathbb{F}_q$. Repeated squaring finds $x^q \bmod f$, as in @prop:ffld-rabin. The degree of the gcd is the number of roots. Berlekamp [@berlekamp1967] factors $f$ completely.
 
 ## Faster products {#sec:ffc-link-d12 link=D12}
 
-Term by term, the product of two polynomials of degree less than $n$ takes up to $n^2$ products in the field. Fast Fourier transforms over a finite field need far fewer. D12 uses them for the polynomials of lattice cryptography.
+Term by term, the product of two polynomials of degree less than $n$ takes up to $n^2$ products in the field. D12 treats the fast Fourier transform, which needs far fewer.
 
 ::: check chk:ffc-polynomials
 1. Euclid's algorithm runs on $a$ of degree 10, and $r_3$ has degree 4. What is the degree of $t_4$?

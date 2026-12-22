@@ -2,7 +2,7 @@
 title: Primitive polynomials and logarithms
 ---
 
-In both fields of @ex:ffc-bytes the byte $\texttt{02}$ is the class of $x$. In the field of QR codes its powers are all 255 nonzero bytes, but in the field of AES there are only 51 of them.
+In both fields of @ex:ffc-bytes the byte $\texttt{02}$ is the class of $x$. It has 255 powers in the field of QR codes, but only 51 in the field of AES.
 
 ## Primitive polynomials
 
@@ -20,7 +20,7 @@ There are $\varphi(q^m - 1)/m$ primitive polynomials of degree $m$ over $\mathbb
 Let $g$ be a generator. By @eq:ffc-minpoly the roots of its minimal polynomial are its $m$ distinct conjugates $g^{q^i}$. Since $\gcd(q^i, q^m - 1) = 1$, each of them is a generator. So the $\varphi(q^m - 1)$ generators fall into classes of $m$ conjugates, one class for each primitive polynomial of degree $m$.
 :::
 
-For $q = 2$ and $m = 1$ the generator is 1, and the only primitive polynomial is $x + 1$. For bytes, $\varphi(255) = 2 \cdot 4 \cdot 16 = 128$, so 16 of the 30 irreducible polynomials of degree 8 over $\mathbb{F}_2$ are primitive (@fig:ffc-primitive).
+For $q = 2$ and $m = 1$ the only primitive polynomial is $x + 1$. For bytes, $\varphi(255) = 2 \cdot 4 \cdot 16 = 128$, so 16 of the 30 irreducible polynomials of degree 8 over $\mathbb{F}_2$ are primitive (@fig:ffc-primitive).
 
 ::: figure fig:ffc-primitive {fig=d5-ffc-primitive width=1}
 The numbers of irreducible (hollow) and of primitive polynomials (filled) of degree $m$ over $\mathbb{F}_2$, on a logarithmic scale. They agree for $m = 2, 3, 5, 7$, where $2^m - 1$ is prime. For $m = 11$ they are 186 and 176, since $2^{11} - 1 = 23 \cdot 89$.
@@ -53,12 +53,12 @@ The test does not assume that $f$ is irreducible. It proves it. Condition 1 fail
 Repeated squaring finds each power with at most $2 \log_2 N$ products modulo $f$.
 
 ::: example ex:ffc-aes-qr (Two polynomials for bytes)
-Here $N = 255 = 3 \cdot 5 \cdot 17$, so the test looks at $x^{85}$, $x^{51}$ and $x^{15}$. Modulo $x^8 + x^4 + x^3 + x + 1$ the program finds $x^{51} = 1$. So this polynomial is not primitive, and the order of $x$ is 51. Modulo $x^8 + x^4 + x^3 + x^2 + 1$ none of the three powers is 1, and $x^{255} = 1$. So the polynomial of QR codes is primitive.
+Here $N = 255 = 3 \cdot 5 \cdot 17$, so the test looks at $x^{85}$, $x^{51}$ and $x^{15}$. Modulo $x^8 + x^4 + x^3 + x + 1$ the program finds $x^{51} = 1$. So this polynomial is not primitive, and $x$ has order 51, since $x^3$ and $x^{17}$ are not 1. The polynomial of QR codes passes the test, so it is primitive.
 :::
 
 ## Tables of logarithms
 
-Let $g$ be a generator of $\mathbb{F}_q^\times$. For $a \ne 0$ the [[discrete-logarithm-field|discrete logarithm]] $\operatorname{ind}_g(a)$ is the exponent $k$ with $g^k = a$ and $0 \le k < q - 1$ (@def:ffld-generator). Then $ab = g^{\operatorname{ind}_g(a) + \operatorname{ind}_g(b)}$ for nonzero $a$ and $b$. The element 0 has no logarithm, and a program must treat it as a separate case.
+Let $g$ be a generator of $\mathbb{F}_q^\times$. For $a \ne 0$ the [[discrete-logarithm-field|discrete logarithm]] $\operatorname{ind}_g(a)$ is the exponent $k$ with $g^k = a$ and $0 \le k < q - 1$ (@def:ffld-generator). Then $ab = g^{\operatorname{ind}_g(a) + \operatorname{ind}_g(b)}$ for nonzero $a$ and $b$. The element 0 has no logarithm, so it is a separate case.
 
 ::: algorithm alg:ffc-tables (Multiplication by tables)
 1. input: a field with $q$ elements and a generator $g$
@@ -79,11 +79,11 @@ for k := range n {
 }
 ```
 
-The tables cost $q - 1$ slow products once. After that a product takes one addition of integers and three lookups.
+The tables cost $q - 1$ slow products once. Then a product takes one addition of integers and three lookups.
 
 ## Sums of logarithms
 
-If elements are stored by their logarithms, one more table gives the sums.
+If elements are stored by their logarithms, one more table gives sums.
 
 ::: definition def:ffc-zech (Zech logarithm)
 Let $g$ be a generator of $\mathbb{F}_q^\times$, and let $i$ be a residue modulo $q - 1$ with $g^i \ne -1$. The **Zech logarithm** $Z(i)$ is the residue modulo $q - 1$ with $g^{Z(i)} = 1 + g^i$.

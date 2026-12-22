@@ -2,7 +2,7 @@
 title: Cyclotomic cosets and the factors of x^n - 1
 ---
 
-Chapter 6 studies codes that are closed under rotation. Each of them belongs to a divisor of $x^n - 1$ over $\mathbb{F}_q$. So we need the irreducible factors of this polynomial and their roots.
+In Chapter 6 a code that is closed under rotation belongs to a divisor of $x^n - 1$ over $\mathbb{F}_q$. So we need the irreducible factors and their roots.
 
 In this section $n \ge 1$ and $\gcd(n, q) = 1$. Otherwise the roots are not distinct: if $q$ is a power of $p$ and $n = p n'$, then $x^n - 1 = (x^{n'} - 1)^p$. @exr:ffc-repeated-roots treats this case.
 
@@ -13,7 +13,7 @@ Let $\gcd(n, q) = 1$. The **cyclotomic coset** of $q$ modulo $n$ that contains $
 $$ K_s = \{ s, qs, q^2 s, \dots \} \subseteq \mathbb{Z}/n\mathbb{Z} . $$
 :::
 
-Many books write $C_s$, but in this volume $C$ is a code. Multiplication by $q$ is a permutation of $\mathbb{Z}/n\mathbb{Z}$, and the cosets are its cycles. So they partition $\mathbb{Z}/n\mathbb{Z}$. They are not the cosets of a subgroup, and their sizes can differ.
+Many books write $C_s$, but in this volume $C$ is a code. Multiplication by $q$ is a permutation of $\mathbb{Z}/n\mathbb{Z}$, and the cosets are its cycles. So they partition $\mathbb{Z}/n\mathbb{Z}$. They are not the cosets of a subgroup.
 
 ::: algorithm alg:ffc-cosets (Cyclotomic cosets)
 1. input: $q$ and $n$ with $\gcd(n, q) = 1$
@@ -68,7 +68,7 @@ and the $M_s$ are distinct monic irreducible polynomials over $\mathbb{F}_q$. So
 The cosets partition the exponents $0, \dots, n - 1$. Group the linear factors of @eq:ffc-xn-linear by cosets. By @prop:ffc-coset-degree the factors of one coset $K_s$ have the product $M_s$. Minimal polynomials are irreducible, and different cosets give polynomials without a common root.
 :::
 
-A5 factored the cyclotomic polynomial $\Phi_n$ modulo a prime $q$ into $\varphi(n)/e$ factors of degree $e$, the order of $q$ modulo $n$ (@thm:cycl-mod-q). That theorem gives the degrees. The theorem here also gives the roots of each factor, and codes need them.
+A5 factored the cyclotomic polynomial $\Phi_n$ modulo a prime $q$ into $\varphi(n)/e$ factors of degree $e$, the order of $q$ modulo $n$ (@thm:cycl-mod-q). The theorem here also gives the roots of each factor, and codes need them.
 
 ::: example ex:ffc-xn (Three factorizations)
 1. Modulo 7 the cosets of 2 are $\{0\}$, $\{1, 2, 4\}$ and $\{3, 6, 5\}$. If $\alpha^3 = \alpha + 1$ in $\mathbb{F}_8$, then $M_1 = x^3 + x + 1$ and $M_3 = x^3 + x^2 + 1$. So $x^7 - 1 = (x + 1)(x^3 + x + 1)(x^3 + x^2 + 1)$ over $\mathbb{F}_2$.

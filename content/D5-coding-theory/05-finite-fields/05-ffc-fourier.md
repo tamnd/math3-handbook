@@ -2,8 +2,6 @@
 title: The Fourier transform over a finite field
 ---
 
-The discrete Fourier transform of A2 needs a root of unity of order $n$ and the division by $n$. A finite field can offer both, and then there is no rounding.
-
 In this section $F = \mathbb{F}_{q^m}$, the length $n$ divides $q^m - 1$, and $\alpha \in F$ has order $n$. The characteristic does not divide $q^m - 1$, so $n$ is invertible in $F$.
 
 ## The transform and its inverse
@@ -25,7 +23,7 @@ So the transform is a bijection from $F^n$ to $F^n$.
 The sum over $j$ is $\sum_k v_k \sum_j \alpha^{(k-i)j}$. For $k = i$ the inner sum is $n$. For $k \ne i$ let $\beta = \alpha^{k-i}$. Then $\beta \ne 1$ and $\beta^n = 1$, so the inner sum is $(\beta^n - 1)/(\beta - 1) = 0$. So the double sum is $n v_i$. The formula shows that the transform is one to one, and $F^n$ is finite.
 :::
 
-The [[discrete-fourier-transform|discrete Fourier transform]] of A2 has $e^{-2\pi i/N}$ in place of $\alpha$ and the factor $1/\sqrt{N}$ on both sides (@def:cip-dft). That choice makes the transform unitary. Over a finite field there are no lengths to keep, and the whole factor goes into the inverse.
+The [[discrete-fourier-transform|discrete Fourier transform]] of A2 has $e^{-2\pi i/N}$ in place of $\alpha$ and the factor $1/\sqrt{N}$ on both sides (@def:cip-dft). That choice makes the transform unitary. Over a finite field the whole factor goes into the inverse, and there is no rounding.
 
 ::: algorithm alg:ffc-fourier (Fourier transform over a finite field)
 1. input: $v \in F^n$ and $\alpha \in F$ of order $n$
@@ -75,7 +73,7 @@ The transform also measures the weight. Continue $V$ to a periodic sequence with
 Let $V$ be the transform of $v \in F^n$. The weight $\operatorname{wt}(v)$ is the linear complexity of the periodic sequence $V$.
 :::
 
-For $v = 0$ both numbers are 0. Chapter 8 proves the theorem and uses it to find the errors in a received word. The word of @ex:ffc-spectrum has weight 3, so its 15 values obey a recurrence with three terms.
+For $v = 0$ both numbers are 0. Chapter 8 proves the theorem and uses it to decode. The word of @ex:ffc-spectrum has weight 3, so its 15 values obey a recurrence with three terms.
 
 ::: check chk:ffc-fourier
 1. Let $n = 1$. What is the transform of $v = (v_0)$?
