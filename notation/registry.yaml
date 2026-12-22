@@ -6580,6 +6580,9 @@ symbols:
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
     volume: C3
+    local:
+      - scope: A7/09-hilbert-samuel
+        meaning: the m-adic completion of a local ring A with maximal ideal m
   - latex: 'Z_{.}'
     meaning: 'the preconditioned vectors $z_1, \dots, z_k$ of flexible GMRES'
     concept: flexible-gmres
@@ -9503,8 +9506,8 @@ symbols:
     volume: A7
   # A7 Commutative Algebra, Chapter 9
   - latex: '\operatorname{gr}_{.}(.)'
-    meaning: the associated graded ring of an ideal I of A, the sum of the layers I^n/I^{n+1}
-    concept: associated-graded-ring
+    meaning: the associated graded ring of A for an ideal I, the sum of the I^n/I^{n+1}
+    concept: adic-topology
     volume: A7
   - latex: '\operatorname{HS}_{.}(.)'
     meaning: the Hilbert series of a graded module M, the sum of the H_M(n) t^n
