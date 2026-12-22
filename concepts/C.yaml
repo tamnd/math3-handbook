@@ -4421,7 +4421,7 @@
 - id: security-reduction
   term:
     en: security reduction
-    vi: phép quy dẫn an toàn
+    vi: phép quy dẫn chứng minh an toàn
   forms:
     en: [security reductions]
   home: C9/01-security-definitions/06-secd-reductions

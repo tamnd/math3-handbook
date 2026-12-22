@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.85pt" height="181.27pt" viewBox="0 0 337.85 181.27">
-<!-- figure c9-secd-negligible from figs/C9/c9-secd-negligible.py, function negligible; no label -->
-<metadata id="m3-figure">{"name": "c9-secd-negligible", "source": "figs/C9/c9-secd-negligible.py", "function": "negligible", "labels": [], "sha256": "9061fa8652dd4bd503e4aa7df1e5852afdf8537fca5f637b5f44216124780489", "alt": "Three falling curves over n from 1 to more than one hundred thousand, both scales logarithmic. The line n to the minus 10 falls evenly. The curve 2 to the minus n falls under it at n = 59 and drops out of the picture. The curve 2 to the minus square root of n stays above it for a long time and crosses it at n = 20520."}</metadata>
+<!-- figure c9-secd-negligible from figs/C9/c9-secd-negligible.py, function negligible; fig:secd-negligible -->
+<metadata id="m3-figure">{"name": "c9-secd-negligible", "source": "figs/C9/c9-secd-negligible.py", "function": "negligible", "labels": ["fig:secd-negligible"], "sha256": "9061fa8652dd4bd503e4aa7df1e5852afdf8537fca5f637b5f44216124780489", "alt": "Three falling curves over n from 1 to more than one hundred thousand, both scales logarithmic. The line n to the minus 10 falls evenly. The curve 2 to the minus n falls under it at n = 59 and drops out of the picture. The curve 2 to the minus square root of n stays above it for a long time and crosses it at n = 20520."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

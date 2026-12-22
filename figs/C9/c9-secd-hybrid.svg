@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.5pt" height="133.27pt" viewBox="0 0 356.5 133.27">
-<!-- figure c9-secd-hybrid from figs/C9/c9-secd-hybrid.py, function hybrid; no label -->
-<metadata id="m3-figure">{"name": "c9-secd-hybrid", "source": "figs/C9/c9-secd-hybrid.py", "function": "hybrid", "labels": [], "sha256": "be4b2e0c4e8baf0e4d95907c2a9b8a89e399db3ac61ddbf18c942bf8f9e23162", "alt": "Four boxes in a row, H0 to H3. Each box shows three bits; a shaded bit is biased, and box number i has i shaded bits. Under the boxes stand 0.5, 0.55, 0.6 and 0.648. The arrows between them carry the steps 0.050, 0.050 and 0.048, and a brace over the row carries the whole, 0.148."}</metadata>
+<!-- figure c9-secd-hybrid from figs/C9/c9-secd-hybrid.py, function hybrid; fig:secd-hybrid -->
+<metadata id="m3-figure">{"name": "c9-secd-hybrid", "source": "figs/C9/c9-secd-hybrid.py", "function": "hybrid", "labels": ["fig:secd-hybrid"], "sha256": "be4b2e0c4e8baf0e4d95907c2a9b8a89e399db3ac61ddbf18c942bf8f9e23162", "alt": "Four boxes in a row, H0 to H3. Each box shows three bits; a shaded bit is biased, and box number i has i shaded bits. Under the boxes stand 0.5, 0.55, 0.6 and 0.648. The arrows between them carry the steps 0.050, 0.050 and 0.048, and a brace over the row carries the whole, 0.148."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

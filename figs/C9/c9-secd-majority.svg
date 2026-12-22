@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.21pt" height="165.17pt" viewBox="0 0 339.21 165.17">
-<!-- figure c9-secd-majority from figs/C9/c9-secd-majority.py, function majority; no label -->
-<metadata id="m3-figure">{"name": "c9-secd-majority", "source": "figs/C9/c9-secd-majority.py", "function": "majority", "labels": [], "sha256": "88552dd74a59bf1bb73681f9e6d54d63e8b4dce8b603a6395f1e5e7313724387", "alt": "Two falling lines over the number of runs from 1 to 1500, with the error on a logarithmic scale. The upper one, dashed, is Hoeffding's bound; it crosses the level 2 to the minus 40 at 1387 runs. The lower one, the exact error, crosses it at 1217 runs."}</metadata>
+<!-- figure c9-secd-majority from figs/C9/c9-secd-majority.py, function majority; fig:secd-majority -->
+<metadata id="m3-figure">{"name": "c9-secd-majority", "source": "figs/C9/c9-secd-majority.py", "function": "majority", "labels": ["fig:secd-majority"], "sha256": "88552dd74a59bf1bb73681f9e6d54d63e8b4dce8b603a6395f1e5e7313724387", "alt": "Two falling lines over the number of runs from 1 to 1500, with the error on a logarithmic scale. The upper one, dashed, is Hoeffding's bound; it crosses the level 2 to the minus 40 at 1387 runs. The lower one, the exact error, crosses it at 1217 runs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

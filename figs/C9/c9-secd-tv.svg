@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.75pt" height="158.01pt" viewBox="0 0 323.75 158.01">
-<!-- figure c9-secd-tv from figs/C9/c9-secd-tv.py, function tv; no label -->
-<metadata id="m3-figure">{"name": "c9-secd-tv", "source": "figs/C9/c9-secd-tv.py", "function": "tv", "labels": [], "sha256": "3347512d9b908f63d8bebf82925099b14359c80c7ee845609dce68ab05dbb410", "alt": "Pairs of bars over the number of ones from 0 to 10. The dark bars of the biased bits lie further right than the light bars of the fair bits. From 6 to 10, on a shaded strip, the biased bars are the higher ones, and there the distinguisher says 1."}</metadata>
+<!-- figure c9-secd-tv from figs/C9/c9-secd-tv.py, function tv; fig:secd-tv -->
+<metadata id="m3-figure">{"name": "c9-secd-tv", "source": "figs/C9/c9-secd-tv.py", "function": "tv", "labels": ["fig:secd-tv"], "sha256": "3347512d9b908f63d8bebf82925099b14359c80c7ee845609dce68ab05dbb410", "alt": "Pairs of bars over the number of ones from 0 to 10. The dark bars of the biased bits lie further right than the light bars of the fair bits. From 6 to 10, on a shaded strip, the biased bars are the higher ones, and there the distinguisher says 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -57,7 +57,7 @@ The Vigenère cipher has a uniform key of $t$ letters, and the messages have $n$
 
 ::: exercise exr:secd-runs {level=2}
 1. How many runs does @thm:secd-amplify need for $\varepsilon = 0.01$ and $\delta = 2^{-128}$, and for $\varepsilon = 0.05$ and $\delta = 2^{-40}$?
-2. An algorithm finds a secret key with probability $\varepsilon$ in each run, and a test tells whether a key is right. Show that $n \ge \log(1/\delta)/\varepsilon$ independent runs find the key except with probability $\delta$. Compare the numbers for $\varepsilon = 0.1$ and $\delta = 2^{-40}$ with 1387.
+2. An algorithm finds a secret key with probability $\varepsilon$ in each run, and a test tells whether a key is right. Show that $n \ge \log(1/\delta)/\varepsilon$ independent runs find the key except with probability at most $\delta$. Compare the numbers for $\varepsilon = 0.1$ and $\delta = 2^{-40}$ with 1387.
 3. Why does the vote need $1/\varepsilon^2$ runs, but the search only $1/\varepsilon$?
 :::
 

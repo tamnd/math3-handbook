@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.5pt" height="157.97pt" viewBox="0 0 319.5 157.97">
-<!-- figure c9-secd-vigenere from figs/C9/c9-secd-vigenere.py, function vigenere; no label -->
-<metadata id="m3-figure">{"name": "c9-secd-vigenere", "source": "figs/C9/c9-secd-vigenere.py", "function": "vigenere", "labels": [], "sha256": "ca1c897a530b03092c580fcfbc95d9709d1ca7c5b90d563b44421ab813efd43d", "alt": "Vertical bars over the guessed period from 1 to 15. The bars at 5, 10 and 15 reach the upper dashed line at 0.0655, the value of English. All the others stay near 0.045, a little above the lower dashed line at 0.0385, the value of random letters."}</metadata>
+<!-- figure c9-secd-vigenere from figs/C9/c9-secd-vigenere.py, function vigenere; fig:secd-vigenere -->
+<metadata id="m3-figure">{"name": "c9-secd-vigenere", "source": "figs/C9/c9-secd-vigenere.py", "function": "vigenere", "labels": ["fig:secd-vigenere"], "sha256": "ca1c897a530b03092c580fcfbc95d9709d1ca7c5b90d563b44421ab813efd43d", "alt": "Vertical bars over the guessed period from 1 to 15. The bars at 5, 10 and 15 reach the upper dashed line at 0.0655, the value of English. All the others stay near 0.045, a little above the lower dashed line at 0.0385, the value of random letters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

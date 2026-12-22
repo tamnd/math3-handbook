@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.86pt" height="154.42pt" viewBox="0 0 308.86 154.42">
-<!-- figure c9-secd-biased from figs/C9/c9-secd-biased.py, function biased; no label -->
-<metadata id="m3-figure">{"name": "c9-secd-biased", "source": "figs/C9/c9-secd-biased.py", "function": "biased", "labels": [], "sha256": "c594a1a1d4bf7ee5cb82b09c97e1c5aee474abe08205c2db3e3458d8ebf489c3", "alt": "A curve over the length from 1 to 200 bits. It starts at 0.1, rises fast, and bends toward 1. Dots mark 0.256 at 10 bits, 0.685 at 100 bits and 0.846 at 200 bits. A dashed line, the bound n over 10, leaves the picture at 10 bits."}</metadata>
+<!-- figure c9-secd-biased from figs/C9/c9-secd-biased.py, function biased; fig:secd-biased -->
+<metadata id="m3-figure">{"name": "c9-secd-biased", "source": "figs/C9/c9-secd-biased.py", "function": "biased", "labels": ["fig:secd-biased"], "sha256": "c594a1a1d4bf7ee5cb82b09c97e1c5aee474abe08205c2db3e3458d8ebf489c3", "alt": "A curve over the length from 1 to 200 bits. It starts at 0.1, rises fast, and bends toward 1. Dots mark 0.256 at 10 bits, 0.685 at 100 bits and 0.846 at 200 bits. A dashed line, the bound n over 10, leaves the picture at 10 bits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
