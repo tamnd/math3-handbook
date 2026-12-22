@@ -51,6 +51,8 @@ def picture(a, b):
     e1 = np.cross(e2, p)
     s.surface(grid(sphere, 0, math.pi, 0, 2 * math.pi, 18, 36), color="light", width=0.05, k=(0.35, 0.95))
     s.draw()
+    a.path([math.cos(t) * c.right + math.sin(t) * c.up for t in np.linspace(0, 2 * math.pi, 181)[:-1]], closed=True,
+           color="muted", width=0.6)  # the edge of the sphere
     ts = np.linspace(-1.2, 1.2, 97)
     for x in sorted(LINES, key=lambda x: -abs(x)):
         main = abs(x) < 1e-9
