@@ -2,7 +2,7 @@
 title: Division that depends on the order
 ---
 
-Throughout this chapter $k$ is a field and $P = k[x_1, \dots, x_n]$ with $n \ge 1$. In examples the variables are $x, y, z$, and we write $x > y > z$ for their order. We follow A4, Chapter 11: a *monomial* is a product $x^\alpha = x_1^{\alpha_1} \cdots x_n^{\alpha_n}$ with $\alpha \in \mathbb{N}^n$, with coefficient $1$. A *term* is $c x^\alpha$ with $c \in k$ nonzero.
+Throughout this chapter $k$ is a field and $P = k[x_1, \dots, x_n]$ with $n \ge 1$. In examples the variables are $x, y, z$, and we write $x > y > z$ for their order. We follow A4, Chapter 11: a *monomial* is a product $x^\alpha = x_1^{\alpha_1} \cdots x_n^{\alpha_n}$ with $\alpha \in \mathbb{N}^n$, with coefficient $1$. A *term* is $c x^\alpha$ with $c \in k$ nonzero. An example with coefficients other than $0$ and $\pm 1$ is over $\mathbb{Q}$, unless the text says something else.
 
 ## One variable
 
@@ -20,7 +20,7 @@ What went wrong? Subtract the two equations. The difference of the remainders is
 $$ x - y = y(xy - 1) - x(y^2 - 1) . $$ {#eq:grob-hidden}
 The leading term $x$ of this element is not divisible by $xy$ or by $y^2$. So the division does not see that $x - y$ lies in $I$, and its remainder is $x - y$ itself.
 
-The cure is to add $x - y$ to the list. With $x - y$ and $y^2 - 1$ the remainder of $f$ is $2y + 1$, in every order. This chapter shows why, and how to find the missing elements for any ideal.
+The cure is to add $x - y$ to the list. With $x - y$ and $y^2 - 1$ the remainder of $f$ is $2y + 1$, in both orders of the two divisors. This chapter shows why, and how to find the missing elements for any ideal.
 
 ::: check chk:grob-opening
 1. Check @eq:grob-second by multiplying out.

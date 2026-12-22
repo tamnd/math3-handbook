@@ -51,7 +51,7 @@ func TestOrders(t *testing.T) {
 		slices.SortFunc(ms, func(f, g Poly) int { return o(g[0].E, f[0].E) })
 		want(t, name, format(ms, "x y z"), expected)
 	}
-	// The leading monomials of the figure of the orders.
+	// The leading monomials of x*z + y^3 + z^2 in the three orders.
 	for name, expected := range map[string]string{
 		"lex": "x*z", "grlex": "y^3", "grevlex": "y^3",
 	} {
@@ -109,6 +109,24 @@ func TestReduced(t *testing.T) {
 	} {
 		o := orders[c.order]
 		want(t, c.order+": "+c.in, format(o.Reduced(parse(t, o, c.vars, c.in)), c.vars), c.out)
+	}
+}
+
+// TestUnsorted gives generators that are sorted for a different order.
+func TestUnsorted(t *testing.T) {
+	const in, vars = "x*z - y^2, y^3 - x", "x y z"
+	for from, p := range orders {
+		fs := parse(t, p, vars, in)
+		before := format(fs, vars)
+		for to, o := range orders {
+			got := format(o.Reduced(fs), vars)
+			want(t, from+" to "+to, got, format(o.Reduced(parse(t, o, vars, in)), vars))
+			if to == "grevlex" {
+				want(t, from+" to "+to, got, "x^2*z^2 - x*y, x*y*z - x, y^2 - x*z")
+			}
+		}
+		want(t, from+": eliminate", format(Eliminate(1, fs), vars), "y^3*z - y^2")
+		want(t, from+": input", format(fs, vars), before)
 	}
 }
 

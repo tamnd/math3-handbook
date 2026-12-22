@@ -136,6 +136,8 @@ $$ \frac{L_{ij}}{L_{il}}\, S(g_i, g_l) + \frac{L_{ij}}{L_{lj}}\, S(g_l, g_j) = S
 Insert the two expressions for the good pairs. Every product is then smaller than $(L_{ij}/L_{il}) L_{il} = L_{ij}$ or $(L_{ij}/L_{lj}) L_{lj} = L_{ij}$. So $(i, j)$ is good. A pair and its reverse are good together, since $S(g_j, g_i) = -S(g_i, g_j)$.
 
 The leading monomials are $x^2, x^3, xy, xz, y^3$. Check the five pairs $(1, 2)$, $(1, 3)$, $(1, 4)$, $(3, 4)$ and $(3, 5)$. The others follow in this order. Since $x^2$ divides $x^3y$ and $x^3z$, the pairs $(2, 3)$ and $(2, 4)$ follow from $(1, 2)$ with $(1, 3)$ and $(1, 4)$. Since $xy$ divides $x^2y^3$ and $xy^3z$, the pair $(1, 5)$ follows from $(1, 3)$ and $(3, 5)$, and $(4, 5)$ from $(3, 4)$ and $(3, 5)$. Since $x^2$ divides $x^3y^3$, the pair $(2, 5)$ follows from $(1, 2)$ and $(1, 5)$.
+
+The sequence matters. A pair may be skipped only because of pairs that are already known to be good. For $x,\ x - y,\ x - z$ in lex each pair would follow from the other two. But $S(x, x - y) = y$ is not divisible by $x$, so the set is not a Gröbner basis.
 :::
 
 ::: solution exr:grob-reduced
@@ -164,7 +166,15 @@ A guide. Section 5 studies least common multiples, and Section 6 gives the simpl
 1. Divide $f$ and $g$ by their leading coefficients, so that $f = u - f'$ and $g = v - g'$ with $u = \mathrm{LM}(f)$ and $v = \mathrm{LM}(g)$. No variable occurs in both $u$ and $v$, so $L = uv$, and
 $$ S(f, g) = vf - ug = (g + g')f - (f + f')g = g' f - f' g . $$
 If $f' = 0$ or $g' = 0$, at most one product is left, and the representation is standard. Otherwise the leading monomials are $\mathrm{LM}(g')u$ and $\mathrm{LM}(f')v$. If they were equal, $u$ would divide $\mathrm{LM}(f')v$, and so $\mathrm{LM}(f')$, since $u$ and $v$ have no common variable. But $\mathrm{LM}(f') < u$. So they are different, the larger one is $\mathrm{LM}(S(f, g))$, and the representation is standard.
-2. Let $g_1 = x^2 + x - 2y$, $g_2 = xz - z$ and $g_3 = z^2 + y - 2z$. The pair $(1, 2)$ gives $g_4 = yz - z$. The pair $(1, 3)$ is skipped. The pair $(2, 3)$ gives $g_5 = xy - y$, up to sign. The pair $(3, 4)$ gives $g_6 = y^2 - y$. All other pairs give $0$ or are skipped. The leading monomials are $x^2, xz, z^2, yz, xy, y^2$. The skipped pairs are $(1, 3)$, $(1, 4)$, $(1, 6)$, $(2, 6)$, $(3, 5)$ and $(3, 6)$, six of the fifteen. The six polynomials form the reduced basis, and the standard monomials $1, x, y, z$ give a basis of $k[x, y, z]/I$. This is the basis that the thesis finds.
+2. Let $g_1 = x^2 + x - 2y$, $g_2 = xz - z$ and $g_3 = z^2 + y - 2z$. An arrow means division by the elements found so far. Three pairs give new elements:
+$$ S(g_1, g_2) = 2xz - 2yz \to -2(yz - z) , \qquad g_4 = yz - z , $$
+$$ S(g_2, g_3) = -xy + 2xz - z^2 \to -(xy - y) , \qquad g_5 = xy - y , $$
+$$ S(g_3, g_4) = y^2 - 2yz + z^2 \to y^2 - y , \qquad g_6 = y^2 - y . $$
+Here a remainder joins the list after division by its leading coefficient. The leading monomials are $x^2, xz, z^2, yz, xy, y^2$. The rule skips the six pairs $(1, 3)$, $(1, 4)$, $(1, 6)$, $(2, 6)$, $(3, 5)$ and $(3, 6)$, where the leading monomials have no common variable. The other six pairs give $0$:
+$$ S(g_1, g_5) = 2xy - 2y^2 \to 2y - 2y = 0 , \qquad S(g_2, g_4) = xz - yz \to z - z = 0 , $$
+$$ S(g_4, g_5) = -xz + yz \to -z + z = 0 , \qquad S(g_5, g_6) = xy - y^2 \to y - y = 0 , $$
+$$ S(g_2, g_5) = -yz + yz = 0 , \qquad S(g_4, g_6) = -yz + yz = 0 . $$
+This accounts for all fifteen pairs. No term of any $g_i$ is divisible by the leading monomial of another one, so the six polynomials form the reduced basis. The standard monomials $1, x, y, z$ give a basis of $\mathbb{Q}[x, y, z]/I$. This is the basis that the thesis finds.
 :::
 
 ::: solution exr:grob-mayr-meyer

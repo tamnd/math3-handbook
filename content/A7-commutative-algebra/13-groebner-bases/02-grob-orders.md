@@ -17,7 +17,7 @@ If $x^\beta$ divides $x^\alpha$, then $x^\alpha \ge x^\beta$: multiply $x^{\alph
 - *Graded lexicographic order* (grlex): $x^\alpha > x^\beta$ when $|\alpha| > |\beta|$, or $|\alpha| = |\beta|$ and $x^\alpha > x^\beta$ in lex.
 - *Graded reverse lexicographic order* (grevlex): $x^\alpha > x^\beta$ when $|\alpha| > |\beta|$, or $|\alpha| = |\beta|$ and the last nonzero entry of $\alpha - \beta$ is negative.
 
-Each rule reads only $\alpha - \beta$ and the sign of one number, which changes with the sign of $\alpha - \beta$. The set of $\alpha - \beta$ with $x^\alpha > x^\beta$ is closed under addition, so the relation is transitive. Property 1 holds because $\gamma$ cancels, and property 2 because $\alpha - 0$ has no negative entry. In all three, $x_1 > x_2 > \dots > x_n$.
+Each rule reads only $\alpha - \beta$ and the sign of one number, which changes with the sign of $\alpha - \beta$. The relation is transitive, because the set of $\alpha - \beta$ with $x^\alpha > x^\beta$ is closed under addition. To see this for lex, let $u$ and $v$ lie in the set. The first nonzero entry of $u + v$ is at the smaller of the two positions where $u$ and $v$ have theirs, and it is positive. For grlex and grevlex the degrees add. If both degrees are $0$, grlex is the case of lex. In grevlex the last nonzero entry of $u + v$ is then at the larger of the two positions, and it is negative. Property 1 holds because $\gamma$ cancels, and property 2 because $\alpha - 0$ has no negative entry. In all three, $x_1 > x_2 > \dots > x_n$.
 
 In lex, $x > y^{100}$. A graded order compares degrees first, so there $y^{100} > x$. In two variables grlex and grevlex are equal: for equal degrees the entries of $\alpha - \beta$ are $a, -a$, and both rules ask whether $a > 0$. From three variables on they differ. In grlex $xz > y^2$, since $xz$ has the larger power of $x$. In grevlex $y^2 > xz$, since $y^2$ has the smaller power of $z$. @fig:grob-orders shows this.
 
@@ -33,7 +33,7 @@ Fix a monomial order on $P$. Every nonempty set of monomials has a least element
 Let $M$ be a nonempty set of monomials. By Dickson's lemma (A4, @thm:noeth-dickson), finitely many elements $m_1, \dots, m_s$ of $M$ generate the ideal $(M)$. Every $m \in M$ is a multiple of some $m_i$ (A4, @lem:noeth-monomial-membership), so $m \ge m_i$. The least of $m_1, \dots, m_s$ is therefore the least element of $M$. An infinite decreasing sequence would be a set without a least element.
 :::
 
-In lex there are infinitely many monomials below $x$, namely all powers of $y$. The proposition still says that every descent stops, but it gives no bound for the number of steps. Property 2 is needed: if $1 > x$, then $1 > x > x^2 > \cdots$ never ends.
+In lex on $k[x, y]$ there are infinitely many monomials below $x$, namely all powers of $y$. The proposition still says that every descent stops, but it gives no bound for the number of steps. Property 2 is needed: if $1 > x$, then $1 > x > x^2 > \cdots$ never ends.
 
 ## Leading terms
 

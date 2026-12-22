@@ -80,8 +80,8 @@ Let $G$ be a Gröbner basis of an ideal $I \ne P$.
 ::: exercise exr:grob-buchberger-thesis {level=4 source=buchberger1965}
 Read how Sections 5 and 6 of Buchberger's thesis come from all products of monomials to pairs of generators, and which pairs may be skipped.
 
-1. Prove his first rule: if $\mathrm{LM}(f)$ and $\mathrm{LM}(g)$ have no common variable, then $S(f, g)$ has a standard representation by $f$ and $g$.
-2. The first example of the thesis is the ideal $(x^2 - 2y + x,\ xz - z,\ z^2 - 2z + y)$, with other names of the variables. Run the algorithm in grlex, and list the pairs that the rule skips. Find the reduced Gröbner basis and a basis of $k[x, y, z]/I$.
+1. Prove his rule: if $\mathrm{LM}(f)$ and $\mathrm{LM}(g)$ have no common variable, then $S(f, g)$ has a standard representation by $f$ and $g$.
+2. The first example of the thesis is the ideal $(x^2 - 2y + x,\ xz - z,\ z^2 - 2z + y)$, of $\mathbb{Q}[x, y, z]$, with other names of the variables. Run the algorithm in grlex, and list the pairs that the rule skips. Find the reduced Gröbner basis and a basis of $\mathbb{Q}[x, y, z]/I$.
 :::
 
 ::: exercise exr:grob-mayr-meyer {level=4 source=mayrmeyer1982}

@@ -27,6 +27,8 @@ Fix any monomial order, and let $I$ be an ideal of $P$.
 
 The order need not be graded: lex is allowed in part 2. For the staircase of @fig:grob-staircase, part 1 gives $\dim_k P/I = 8$. In Chapter 9 a comparison of terms in one degree gave part 2 (@sec:hsam-hilbert). We had to know all leading monomials in $I$. Now a Gröbner basis finds them.
 
+If $I$ is not homogeneous but the order is graded, there is a weaker statement. The standard monomials of degree at most $d$ give a basis of the image in $P/I$ of the polynomials of degree at most $d$. For the remainder of $f$ then has degree at most $\deg f$. In lex this can fail. For $I = (x - y^2)$ in $k[x, y]$ the standard monomials of degree at most $1$ are $1, y$, but the classes of $1, x, y$ are independent.
+
 ## The twisted cubic
 
 Let $I = (f_1, f_2, f_3)$ in $k[x, y, z, w]$ with
@@ -44,10 +46,10 @@ and @fig:grob-twisted-cubic shows the count.
 Left, the powers of $y$ and $z$. The shaded region belongs to $(y^2, yz, z^2)$, and only $1$, $y$ and $z$ lie outside. Right, the standard monomials of degree $3$. Each row holds one of $1, y, z$ times the monomials in $x$ and $w$, so there are $4 + 3 + 3 = 10$.
 :::
 
-In lex the same generators have the leading monomials $xz$, $xw$, $yw$, and they again form a Gröbner basis. Now a standard monomial involves only $x, y$, or only $y, z$, or only $z, w$. For $d \ge 1$ each pair gives $d + 1$ monomials, and $y^d$ and $z^d$ are counted twice. So the number is $3(d + 1) - 2 = 3d + 1$ again. The initial ideal depends on the order, but its Hilbert function does not.
+In lex the same generators have the leading monomials $xz$, $xw$, $yw$, and they again form a Gröbner basis. For $S(f_2, f_3) = xz^2 - y^2z = -z f_1$ and $S(f_1, f_3) = xz^3 - y^3w = -z^2 f_1 + y^2 f_3$ are standard representations, and @chk:grob-hilbert treats the pair $f_1, f_2$. Now a standard monomial involves only $x, y$, or only $y, z$, or only $z, w$. For $d \ge 1$ each pair gives $d + 1$ monomials, and $y^d$ and $z^d$ are counted twice. So the number is $3(d + 1) - 2 = 3d + 1$ again. The initial ideal depends on the order, but its Hilbert function does not.
 
 ::: algorithm alg:grob-hilbert (Hilbert function by a Gröbner basis)
-Input: the number $n \ge 1$ of variables, homogeneous polynomials `fs` with rational coefficients that generate $I$, and a degree $d \ge 0$. Output: $H_{P/I}(d)$, by part 2 of @prop:grob-macaulay and the count of @alg:hsam-monomial.
+Input: the number $n \ge 1$ of variables, homogeneous polynomials `fs` with rational coefficients that generate $I$, with their terms in any order, and a degree $d \ge 0$. Output: $H_{P/I}(d)$, by part 2 of @prop:grob-macaulay and the count of @alg:hsam-monomial.
 
 ```go file=examples/A7/groebner/groebner.go region=hilbert
 // Hilbert returns the dimension in degree d >= 0 of the quotient of the
