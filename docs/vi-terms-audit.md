@@ -2592,3 +2592,21 @@ Chapters 1 and 2 of D5 chose these words. The registered concepts are in `concep
 | information set decoding; guess | giải mã theo tập thông tin; lần đoán |
 | three-dimensional matching | bài toán ghép bộ ba |
 | NP-hard; NP-complete | NP-khó; NP-đầy đủ |
+
+D5 Chapter 3 chose these words.
+
+| English | Vietnamese |
+|---|---|
+| trivial perfect code | mã hoàn hảo tầm thường |
+| redundancy | độ dư |
+| proportional vectors | vectơ tỉ lệ với nhau |
+| class (of vectors) | lớp |
+| unit word; check letter | từ đơn vị; chữ cái kiểm tra |
+| bordered circulant; matrix of signs | ma trận tuần hoàn có viền; ma trận dấu |
+| weight distribution; equidistant | phân bố trọng số; cách đều |
+| regular simplex; regular tetrahedron | đơn hình đều; tứ diện đều |
+| complete decoder; inner code | bộ giải mã đầy đủ; mã trong |
+| probe; football pool | tàu thăm dò; trò cá cược bóng đá |
+| discriminant; Lloyd's theorem | biệt thức; định lý Lloyd |
+| squares modulo $p$ | các bình phương modulo $p$ |
+| design; Steiner system | thiết kế; hệ Steiner |
