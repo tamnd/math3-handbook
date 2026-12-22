@@ -24,4 +24,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 you need the existence of a process with given finite-dimensional distributions. From P3 you need [[gaussian-random-vector|Gaussian vectors]] (Chapter 7), their conditional laws (Chapter 9), [[bochner-theorem|Bochner's theorem]] (Chapter 6), the [[gaussian-process|Gaussian process]] and [[brownian-motion|Brownian motion]] (Chapter 13). From A1 you need the [[cholesky-factorization|Cholesky factorization]].
+From Chapter 1 you need the existence of a process with given finite-dimensional distributions. From P3 you need [[gaussian-random-vector|Gaussian vectors]] (Chapter 7), their conditional laws (Chapter 9), [[bochner-theorem|Bochner's theorem]] (Chapter 6), the [[gaussian-process|Gaussian process]] and [[brownian-motion|Brownian motion]] (Chapter 13). From A1 you need the Cholesky factorization (Chapter 12).

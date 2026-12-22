@@ -44,7 +44,7 @@ func Fractional(h float64) Cov {
 	}
 }
 
-// region: sample
+// region sample
 
 // Factor returns a lower triangular L with L L^T = K for a symmetric positive
 // semidefinite K. A pivot of size at most tol counts as 0 and gives a zero column.
@@ -88,7 +88,7 @@ func Sample(t []float64, k Cov, rng *rand.Rand) ([]float64, error) {
 
 // endregion
 
-// region: posterior
+// region posterior
 
 // Posterior is the law of a centered Gaussian process with the covariance
 // function k, given its noisy values at the times t.
@@ -207,7 +207,7 @@ func LogLikelihoodGrid(y, r []float64) float64 {
 	return l
 }
 
-// region: fit
+// region fit
 
 // Fit maximizes the log marginal likelihood l over the logarithms of the
 // parameters. It searches from start and from restarts-1 random points near

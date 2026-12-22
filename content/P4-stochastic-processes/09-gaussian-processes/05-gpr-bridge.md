@@ -32,7 +32,7 @@ It also shows that $y \mapsto Q_y(C)$ is measurable. This is @def:cexp-regular.
 3. Let $f$ be bounded on $\mathbb{R}^n$ with the Lipschitz constant $L$. By the independence, the conditional mean of $f(X_{t_1}, \ldots, X_{t_n})$ given $|B_1| \le \varepsilon$ is its mean. On this event $|B_{t_i} - X_{t_i}| = t_i |B_1| \le \varepsilon$. So the conditional mean of $f(B_{t_1}, \ldots, B_{t_n})$ differs from $\mathbb{E}[f(X_{t_1}, \ldots, X_{t_n})]$ by at most $L \varepsilon \sqrt{n}$. Now use @thm:wconv-portmanteau.
 :::
 
-A regular conditional law can be changed at one $y$ without any effect on its definition. The family $Q_y$ is the version that depends continuously on $y$, and part 3 shows that at $y = 0$ it agrees with the limit of conditions of positive probability.
+A regular conditional law can be changed at one $y$ without any effect on its definition. The family $Q_y$ is the version that depends continuously on $y$, and part 3 shows that at $y = 0$ it agrees with the limit of conditions of positive probability. @fig:gpr-bridge shows bridges.
 
 ::: figure fig:gpr-bridge {fig=p4-gpr-bridge width=1.0 panels=2}
 Four simulated paths from numpy seed $2$. (a) Brownian motion on $[0, 1]$. (b) The bridges $B_t - t B_1$ made from the same four paths. The bands are $\pm 1.96$ standard deviations, $\sqrt{t}$ in (a) and $\sqrt{t(1-t)}$ in (b).
@@ -72,7 +72,7 @@ $$ \mathbb{E}[D_t D_u] = \tfrac12 \big( \mathbb{E}[D_t^2] + \mathbb{E}[D_u^2] - 
 3. The first claim is $\frac12(s + t - |s - t|) = \min(s, t)$. For the second, the covariance is $K_H(1, n+1) - K_H(1, n)$, which is @eq:gpr-fbm-increments. The function $x \mapsto x^{2H}$ on $[0, \infty)$ is strictly convex for $2H > 1$, linear for $2H = 1$ and strictly concave for $2H < 1$.
 :::
 
-For $H = 0.8$ the covariance of the first two unit increments is $\frac12(2^{1.6} - 2) \approx 0.516$, and for $H = 0.3$ it is $-0.242$. For $H = \frac12$ the finite-dimensional distributions are those of Brownian motion.
+For $H = 0.8$ the covariance of the first two unit increments is $\frac12(2^{1.6} - 2) \approx 0.516$, and for $H = 0.3$ it is $-0.242$. For $H = \frac12$ the finite-dimensional distributions are those of Brownian motion (@fig:gpr-fbm).
 
 ::: figure fig:gpr-fbm {fig=p4-gpr-fbm width=1.0 panels=3}
 A simulated path of fractional Brownian motion on $[0, 1]$ for (a) $H = 0.3$, (b) $H = 0.5$, (c) $H = 0.8$, at $512$ steps and with the same normal numbers, from numpy seed $11$. A small $H$ gives a rough path that turns back often, and a large $H$ a smoother path that keeps its direction for longer.

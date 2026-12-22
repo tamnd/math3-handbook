@@ -80,7 +80,7 @@ with independent noise of the variance $\theta_{11}^2$. The terms stand for the 
 | one month ahead: mean absolute error | $0.29$ ppm | $0.28$ ppm |
 | months inside the band | $107$ of $120$ | $109$ of $120$ |
 
-An error is the measured value minus the prediction, and the bands are for noisy values. The rule was to take the best likelihood. So our forecast made at the end of 2015 is the first column, and it fails: its mean error is above the $2.03$ ppm of the formula of Section 9.1, and its band holds $50$ of the $120$ months.
+An error is the measured value minus the prediction, and the bands are for noisy values. The rule was to take the best likelihood. So our forecast made at the end of 2015 is the first column, and it fails (@fig:gpr-mauna-loa). Its mean error is above the $2.03$ ppm of the formula of Section 9.1, and its band holds $50$ of the $120$ months.
 
 ::: figure fig:gpr-mauna-loa {fig=p4-gpr-mauna-loa width=1.0 panels=2}
 The prediction for 2016 to 2025 from the months to December 2015 with its band of $95$ percent, and the held-out months (dots). (a) At the best maximum the measured values leave the band at the top. (b) At the second maximum the band is wider and holds $117$ of the $120$ months.

@@ -10,7 +10,7 @@ So we do not choose a formula. We take the values as one path of a process $(X_t
 
 If the process is Gaussian, then its mean and the function $K$ fix all its finite-dimensional distributions. The law of a future value given the past values is again normal, and its mean and its variance are found by solving one linear system. The variance gives the band. An honest band of $95$ percent contains about $95$ of $100$ later values, and only later values can test this.
 
-This plan needs answers to three questions.
+This plan needs answers to three questions (@fig:gpr-map).
 
 - Which functions $K$ are allowed? Section 9.2 gives the condition, and Section 9.3 describes all continuous ones that depend only on $s - t$.
 - What do the paths look like, and which processes have a short memory? Sections 9.4 to 9.6 study the Ornstein-Uhlenbeck process, the Brownian bridge and fractional Brownian motion, and expand a path in a series.

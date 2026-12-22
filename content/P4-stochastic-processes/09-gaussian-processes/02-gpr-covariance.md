@@ -48,6 +48,8 @@ By @thm:gpr-existence there are centered Gaussian processes $X$ and $Y$ with the
 :::
 
 ::: example ex:gpr-four-covariances (Four covariance functions)
+@fig:gpr-kernels shows paths for each.
+
 1. Brownian motion has $\min(s, t)$ on $[0, \infty)$.
 2. Let $\lambda > 0$. On $\mathbb{R}$ we have $e^{-\lambda |s - t|} = e^{-\lambda s} \min(e^{2 \lambda s}, e^{2 \lambda t}) \, e^{-\lambda t}$. This is part 4 with $g(t) = e^{2 \lambda t}$ and $f(t) = e^{-\lambda t}$.
 3. The function $st$ is the covariance of $tZ$ with $Z$ standard normal. By parts 1 to 3, $e^{st} = \sum_k (st)^k / k!$ is a covariance function on $\mathbb{R}$. Let $\ell > 0$. Then
@@ -62,7 +64,7 @@ A centered Gaussian process with this covariance has $\operatorname{Var}(X_{t+1}
 Three simulated paths on $[0, 3]$ for each of the four covariance functions: (a) $\min(s, t)$, (b) $e^{-|s - t|}$, (c) the squared exponential with $\ell = \frac12$, (d) the periodic one with $\ell = 1$. Each panel uses the same normal numbers, from numpy seed $9$.
 :::
 
-The four examples are the parts for Mauna Loa: a squared exponential with a long length for the trend, and a product of a periodic function with a slowly falling one for a season that changes its shape over the decades.
+The four examples give the parts for Mauna Loa. A squared exponential with a long length serves for the trend. A periodic function times a slowly falling one serves for a season that changes its shape over the decades.
 
 ## Sampling on a grid
 

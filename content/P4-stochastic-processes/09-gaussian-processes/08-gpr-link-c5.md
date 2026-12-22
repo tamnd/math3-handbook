@@ -4,7 +4,7 @@ title: "Link: kernels in C5"
 
 This section reads the formulas of this chapter in the language of C5. Nothing later depends on it.
 
-## Kernel ridge regression {#sec:gpr-link-c5 link=C5}
+## Kernel ridge regression {#sec:gpr-ridge-link link=C5}
 
 C5 Chapter 11 starts from a [[positive-definite-kernel|positive definite kernel]] on a set $\mathcal{X}$, which is a symmetric function with nonnegative quadratic forms (@def:krn-kernel). This is @def:gpr-covariance-function with $\mathcal{X} = T$. So by @thm:gpr-existence the positive definite kernels are exactly the covariance functions of Gaussian processes. C5 proves the rules for sums, products and limits with matrices (@prop:krn-closure). @prop:gpr-closure proves them with random variables. C5 says definite also for forms that can be $0$, which are semidefinite here.
 

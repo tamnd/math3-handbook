@@ -755,6 +755,8 @@ symbols:
         meaning: a Hamiltonian function on a phase space
       - scope: C8/08-canonical-transformations
         meaning: 'the Hamiltonian, a function on the phase space'
+      - scope: P4/09-gaussian-processes
+        meaning: the Hurst index of fractional Brownian motion
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -963,6 +965,8 @@ symbols:
         meaning: the mean gap of a renewal process
       - scope: N9/02-transport-characteristics
         meaning: the death rate as a function of the age
+      - scope: P4/09-gaussian-processes
+        meaning: the spectral measure of a stationary process
 
   # S22 Chapter 5
   - latex: 'z'
@@ -2283,6 +2287,8 @@ symbols:
         meaning: the canonical bundle K_X of a Riemann surface X, with the holomorphic differentials as its sections
       - scope: C8/08-canonical-transformations
         meaning: the kick of a splitting method, as K_a
+      - scope: P4/09-gaussian-processes
+        meaning: the covariance function K_H of fractional Brownian motion with the Hurst index H
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -2573,6 +2579,8 @@ symbols:
         meaning: the width of the Gaussian kernel
       - scope: C8/06-rigid-bodies
         meaning: the rate of growth of a small error at the middle axis, for a unit angular velocity
+      - scope: P4/09-gaussian-processes
+        meaning: the standard deviation of an Ornstein-Uhlenbeck process
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -4247,6 +4255,8 @@ symbols:
         meaning: 'the left unitor of a monoidal category, from $I \otimes A$ to $A$'
       - scope: C5/09-spectral-clustering
         meaning: the j-th smallest eigenvalue of a graph Laplacian, as lambda_j
+      - scope: P4/09-gaussian-processes
+        meaning: the k-th eigenvalue of a covariance function
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -4760,6 +4770,8 @@ symbols:
         meaning: 'a bound on the rates'
       - scope: A9/09-dynkin-classification
         meaning: the highest root of an irreducible root system
+      - scope: P4/09-gaussian-processes
+        meaning: the parameters of a covariance
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -4839,6 +4851,8 @@ symbols:
         meaning: the arrival rate of a queue; in the section on chains 1 - a - b for the two-state chain
       - scope: N9/02-transport-characteristics
         meaning: the Courant number b tau / h of an explicit scheme
+      - scope: P4/09-gaussian-processes
+        meaning: the rate of an Ornstein-Uhlenbeck process
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5065,6 +5079,8 @@ symbols:
         meaning: the complete elliptic integral of the first kind with the modulus kappa
       - scope: P4/07-renewal-theory
         meaning: the generating function of the number of arrivals during a service
+      - scope: P4/09-gaussian-processes
+        meaning: the covariance function K(s, t) of a process
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -5287,6 +5303,8 @@ symbols:
         meaning: the maximum density of a subgraph of a graph H, the largest e_K / v_K over its subgraphs K, as m(H)
       - scope: P4/05-poisson-processes
         meaning: the integral of a rate function from 0 to t, as m(t)
+      - scope: P4/09-gaussian-processes
+        meaning: the mean m(t) of a process at the time t
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -5298,6 +5316,8 @@ symbols:
         meaning: the Ramsey number of a graph H, the least N such that every 2-coloring of the edges of K_N has a monochromatic copy of H, as r(H)
       - scope: G6/06-riemann-roch
         meaning: the rank r(D) of the periods of the differentials of W(D), for an effective divisor D
+      - scope: P4/09-gaussian-processes
+        meaning: the covariance r(h) of a stationary process at the difference h
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -5704,6 +5724,8 @@ symbols:
         meaning: the evaluation chi -> chi(x) at a point x of G, a character of the dual group, as e_x; on the circle also the wave e_n(theta) = e^{i n theta}
       - scope: N8/11-uncertainty
         meaning: the normalized Hermite function, h_n divided by its L^2 norm, as e_n
+      - scope: P4/09-gaussian-processes
+        meaning: the k-th eigenfunction of a covariance function
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -6800,6 +6822,8 @@ symbols:
         meaning: the group Z_n(C) of the cycles of degree n of a chain complex
       - scope: C8/08-canonical-transformations
         meaning: 'the time-dependent vector field of the Moser argument, as Z_t'
+      - scope: P4/09-gaussian-processes
+        meaning: the k-th coefficient of the Karhunen-Loève expansion
   - latex: '\operatorname{lev}_{.}'
     meaning: 'the level of fill of position $(i, j)$'
     concept: level-of-fill
@@ -7400,6 +7424,8 @@ symbols:
         meaning: the dual group of a finite abelian group G, its characters under multiplication, as \hat G
       - scope: N8/10-pontryagin-duality
         meaning: the dual group of a locally compact abelian group G, as \hat G
+      - scope: P4/09-gaussian-processes
+        meaning: the mean \hat m_y and the covariance \hat K of a process given its noisy values
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -9249,6 +9275,8 @@ symbols:
         meaning: the length of a pendulum
       - scope: C8/09-hamilton-jacobi
         meaning: 'the mean anomaly, the angle that belongs to the Delaunay momentum Lambda'
+      - scope: P4/09-gaussian-processes
+        meaning: the length of the squared exponential covariance
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem

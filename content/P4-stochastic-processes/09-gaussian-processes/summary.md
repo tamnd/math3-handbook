@@ -19,9 +19,8 @@ title: Summary
 | $r(h)$ | the covariance of a stationary process at the difference $h$ | @sec:gpr-stationary |
 | $\ell$ | the length of the squared exponential covariance | @sec:gpr-covariance |
 | $\mu$ | the spectral measure | @sec:gpr-stationary |
-| $\sigma^2$, $\lambda$ | the variance and the rate of an Ornstein-Uhlenbeck process | @sec:gpr-ou |
+| $\sigma$, $\lambda$ | the standard deviation and the rate of an Ornstein-Uhlenbeck process | @sec:gpr-ou |
 | $H$, $K_H$ | the Hurst index and the covariance of fractional Brownian motion | @sec:gpr-bridge |
 | $\lambda_k$, $e_k$, $Z_k$ | the eigenvalues, the eigenfunctions and the coefficients of the expansion | @sec:gpr-karhunen |
-| $A$, $k(s)$ | the covariance matrix of the noisy values, and their covariances with $X_s$ | @sec:gpr-regression |
 | $\hat m_y$, $\hat K$ | the mean and the covariance given the values $y$ | @sec:gpr-regression |
 | $\theta$ | the parameters of a covariance | @sec:gpr-regression |

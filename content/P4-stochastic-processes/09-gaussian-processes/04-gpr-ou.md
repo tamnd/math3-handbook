@@ -32,7 +32,7 @@ As $X_s$ is $\mathcal{F}_s$-measurable and $W$ is independent of $\mathcal{F}_s$
 
 The proof of part 2 uses twice that uncorrelated variables are independent. This holds because all variables are coordinates of one Gaussian vector. It is false for normal variables that are not jointly Gaussian.
 
-The recursion @eq:gpr-ou-step gives an exact simulation on a grid, with no error from the size $h$ of the step. It also describes the process from a fixed start. If $X_0 = x_0$ and the variables $W$ are as before, then $X_t \sim \mathcal{N}(e^{-\lambda t} x_0, \sigma^2 (1 - e^{-2 \lambda t}))$. The start is forgotten at the rate $\lambda$, and the law tends to $\mathcal{N}(0, \sigma^2)$. A start with the law $\mathcal{N}(0, \sigma^2)$, independent of the later $W$, gives the stationary process of @def:gpr-ou.
+The recursion @eq:gpr-ou-step gives an exact simulation on a grid, with no error from the size $h$ of the step. It also describes the process from a fixed start. If $X_0 = x_0$ and the variables $W$ are as before, then $X_t \sim \mathcal{N}(e^{-\lambda t} x_0, \sigma^2 (1 - e^{-2 \lambda t}))$. The start is forgotten at the rate $\lambda$, and the law tends to $\mathcal{N}(0, \sigma^2)$ (@fig:gpr-ou). A start with the law $\mathcal{N}(0, \sigma^2)$, independent of the later $W$, gives the stationary process of @def:gpr-ou.
 
 ::: figure fig:gpr-ou {fig=p4-gpr-ou width=1.0}
 Three simulated paths of @eq:gpr-ou-step with $\sigma = \lambda = 1$, started at $4$, $0$ and $-4$, from numpy seed $4$. The dashed curves are the means $\pm 4 e^{-t}$. At $t = 3$ the factor $e^{-3} \approx 0.05$ is left of the start, and the paths look alike. The band is the interval $\pm 1.96$ of the stationary law.

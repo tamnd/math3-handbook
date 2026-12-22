@@ -254,9 +254,9 @@ func TestDecade2006(t *testing.T) {
 		t.Fatalf("%d months to 2005, want 574", len(y))
 	}
 	for _, c := range []struct {
-		p                     []float64
-		l, mean, err, half    float64
-		inside                int
+		p                  []float64
+		l, mean, err, half float64
+		inside             int
 	}{
 		{[]float64{81.95, 76.89, 2.729, 127.4, 1.487, 0.6966, 1.143, 1, 0.1934, 0.1333, 0.1935},
 			-128.22, 1.84, 4.63, 3.53, 94},
