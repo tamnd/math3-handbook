@@ -91,7 +91,7 @@ $$ \frac{1}{n} \sum_{d \mid \gcd(n, j)} \varphi(d) \binom{n/d}{j/d} . $$
 :::
 
 ::: exercise exr:pol-alcohols {level=3}
-1. Giải thích chi tiết @eq:pol-radicals, kể cả nguyên tử hiđro cỡ 0.
+1. Giải thích chi tiết @eq:pol-radicals, kể cả nguyên tử hiđrô cỡ 0.
 2. Tính $r_1, \dots, r_6$ từ phương trình.
 3. Vẽ 8 gốc pentyl, và cho biết những gốc nào cho cùng một ankan.
 4. Đếm các gốc trong đó mọi nguyên tử cacbon có nhiều nhất 2 láng giềng cacbon. Chúng là những gốc nào?
