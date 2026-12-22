@@ -43,9 +43,9 @@ def universal(c):
         math=True, size="footnotesize")
     c.arrow((4.45, 1.45), (4.45, 0.95), width=0.6)
     c.text((4.48, 1.2), "no", pos="right", size="scriptsize")
-    box(c, 3.9, 0.45, 5.05, 0.95, r"p_{r+1} \mid G?", accent=True, math=True, size="footnotesize")
-    c.arrow((3.9, 0.7), (3.6, 0.7), width=0.6)
-    c.text((3.75, 0.72), "yes", pos="above", size="scriptsize")
+    box(c, 3.95, 0.45, 5.05, 0.95, r"p_{r+1} \mid G?", accent=True, math=True, size="footnotesize")
+    c.arrow((3.95, 0.7), (3.6, 0.7), width=0.6)
+    c.text((3.775, 0.72), "yes", pos="above", size="scriptsize")
     box(c, 1.6, 0.4, 3.6, 1.0, r"\mathrm{dec}(r, j)\colon\ G \leftarrow G / p_{r+1},\ \ell \leftarrow \ell + 1",
         math=True, size="footnotesize")
     c.arrow((5.05, 0.7), (5.3, 0.7), width=0.6)

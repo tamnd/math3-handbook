@@ -47,7 +47,7 @@ year: 1
 prereqs: [S24]
 pages: 350
 msc: [03B, 03E]
-status: planned
+status: released
 ```
 
 **Why read it.** Every later volume of Math 3.0 speaks in proofs, and this volume teaches you to read them line by line and to write your own. You also write your first short proofs that a computer checks, in Lean.
@@ -71,7 +71,7 @@ year: 2
 prereqs: [F1]
 pages: 400
 msc: [03B, 03C]
-status: planned
+status: released
 ```
 
 **Why read it.** F1 used logic; this volume makes logic itself the object of study. You learn what a proof is as a mathematical object, and why every consistent first-order theory has a model, a fact that gives nonstandard numbers and infinitesimals with no extra cost.
@@ -95,7 +95,7 @@ year: 2
 prereqs: [F1]
 pages: 350
 msc: [03E]
-status: planned
+status: released
 ```
 
 **Why read it.** Every object of mathematics can be built from sets by a short list of axioms, and this volume shows how. You learn to count past infinity with ordinals, to compare infinite sizes with cardinals, and to know when a proof uses the axiom of choice.
@@ -119,7 +119,7 @@ year: 2
 prereqs: [F1, A1]
 pages: 350
 msc: [03B, 68V]
-status: planned
+status: released
 ```
 
 **Why read it.** Every theorem of Math 3.0 has a Lean twin, and this volume makes you able to read, change and write them. You learn to state mathematics so that a machine checks it, to find what Mathlib already knows, and to take part in a formal project.
@@ -143,7 +143,7 @@ year: 3
 prereqs: [F2]
 pages: 400
 msc: [03D, 68Q]
-status: planned
+status: released
 ```
 
 **Why read it.** Some problems have no algorithm, and this volume proves it. You learn why no program decides whether programs halt, why no consistent theory of arithmetic proves all truths, and why no algorithm decides whether a polynomial equation has an integer solution.
@@ -167,7 +167,7 @@ year: 3
 prereqs: [A4, G1]
 pages: 450
 msc: [18A, 18C, 18E]
-status: planned
+status: released
 ```
 
 **Why read it.** The same constructions return in algebra, topology and logic: products, quotients, free objects, duals. Category theory names them once, so you prove a fact once and use it everywhere; it is the language of A10, G13 and most of research mathematics.
@@ -191,7 +191,7 @@ year: 3
 prereqs: [F2, F4]
 pages: 400
 msc: [03B, 68N]
-status: planned
+status: released
 ```
 
 **Why read it.** Lean checks proofs because a proof is a program and a proposition is a type. This volume explains that idea from the lambda calculus to the logic of Lean, so that you know exactly what Lean trusts when it accepts your proof.

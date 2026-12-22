@@ -1,7 +1,7 @@
 ---
 title: "Định lý Cohen"
 source: content/A7-commutative-algebra/03-noetherian-artinian/03-nart-cohen.md
-source_hash: "acb04378"
+source_hash: "35ee7bf9"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một chiều đúng theo định nghĩa. Với chiều kia, giả sử $A$ khô
 
 Thứ nhất, $\Sigma$ có một phần tử tối đại. Cho $(I_j)$ là một xích trong $\Sigma$ và $I = \bigcup_j I_j$. Nếu $I$ có các phần tử sinh $c_1, \dots, c_m$, thì tất cả chúng nằm trong cùng một $I_j$, và khi đó $I_j = I$ sẽ hữu hạn sinh. Vậy $I \in \Sigma$, và bổ đề Zorn cho một phần tử tối đại $P$ của $\Sigma$.
 
-Thứ hai, $P$ là nguyên tố. Nó là iđêan thực sự, vì $A = (1)$ hữu hạn sinh. Giả sử $a, b \notin P$ và $ab \in P$. Iđêan $P + (a)$ lớn hơn $P$, nên nó có hữu hạn phần tử sinh, chẳng hạn $p_1, \dots, p_n \in P$ và $a$. Iđêan $(P : a) = \{ x \in A : xa \in P \}$ chứa $P$ và $b$, nên nó cũng có hữu hạn phần tử sinh. Khi đó
+Thứ hai, $P$ là nguyên tố. Nó là iđêan thực sự, vì $A = (1)$ hữu hạn sinh nên không nằm trong $\Sigma$. Giả sử $a, b \notin P$ và $ab \in P$. Iđêan $P + (a)$ lớn hơn $P$, nên nó có hữu hạn phần tử sinh, chẳng hạn $p_1, \dots, p_n \in P$ và $a$. Iđêan $(P : a) = \{ x \in A : xa \in P \}$ chứa $P$ và $b$, nên nó cũng có hữu hạn phần tử sinh. Khi đó
 $$ P = (p_1, \dots, p_n) + a \, (P : a) , $$ {#eq:nart-cohen}
 và vế phải có hữu hạn phần tử sinh, mâu thuẫn.
 :::

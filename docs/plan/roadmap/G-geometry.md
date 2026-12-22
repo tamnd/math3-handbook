@@ -96,7 +96,7 @@ year: 2
 prereqs: [N3, F3]
 pages: 400
 msc: [54A, 54B, 54C, 54D, 54E]
-status: planned
+status: released
 ```
 
 **Why read it.** Continuity, limits and compactness appear in every branch of mathematics. This volume gives you their general setting, so that one proof covers the real line, spaces of functions and the spaces of geometry at the same time, and you learn to see which property of a space makes a theorem true.
@@ -120,7 +120,7 @@ year: 2
 prereqs: [A2, A3, G24]
 pages: 350
 msc: [51M, 51N]
-status: planned
+status: released
 ```
 
 **Why read it.** Euclidean, spherical, projective and hyperbolic geometry look like four different subjects. This volume shows you that each one is the study of what a group of transformations keeps, and you will move between them, from the isometries of the plane to the hyperbolic disc, where the parallel postulate fails.
@@ -146,7 +146,7 @@ year: 2
 prereqs: [N2, A2]
 pages: 400
 msc: [53A]
-status: planned
+status: released
 ```
 
 **Why read it.** Can a flat map of the Earth keep all distances? Gauss showed that it cannot, because curvature is a property that a surface carries inside itself. In this volume you compute curvature, find the shortest paths on a surface, and see the Gauss-Bonnet theorem tie the local curvature to the shape of the whole surface.
@@ -172,7 +172,7 @@ year: 3
 prereqs: [G1, A2, N2]
 pages: 500
 msc: [58A, 57R]
-status: planned
+status: released
 ```
 
 **Why read it.** Spheres, tori, groups of matrices and the configuration spaces of mechanics are all manifolds: spaces that look like R^n near each point. This volume teaches you calculus on them without coordinates, and the integration of differential forms, so that Stokes' theorem holds in every dimension.
@@ -196,7 +196,7 @@ year: 3
 prereqs: [G1, A4]
 pages: 500
 msc: [55N, 55M, 55Q, 57M]
-status: planned
+status: released
 ```
 
 **Why read it.** How do you prove that a sphere is not a torus, or that every continuous map of a disc to itself has a fixed point? You attach algebra to spaces: groups that do not change when the space is deformed. This volume builds the fundamental group, covering spaces, homology and cohomology, and you will compute them for the spaces of the rest of mathematics.
@@ -220,7 +220,7 @@ year: 4
 prereqs: [N5, G4, G5]
 pages: 400
 msc: [30F, 14H]
-status: planned
+status: writing
 ```
 
 **Why read it.** A Riemann surface is where a many-valued function, such as the square root, becomes a single-valued one. This volume shows you that compact Riemann surfaces and smooth projective curves are the same objects, and you will use the Riemann-Roch theorem to count the functions with given poles.

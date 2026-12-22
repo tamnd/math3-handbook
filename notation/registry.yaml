@@ -584,6 +584,8 @@ symbols:
     local:
       - scope: A9
         meaning: the orthogonal space of a subspace U of a Lie algebra under a symmetric invariant form
+      - meaning: the dual code of a linear code, the words orthogonal to all codewords
+        scope: D5/02-linear-codes
   - latex: 'P'
     meaning: the projection matrix on a subspace
     concept: projection-matrix
@@ -636,6 +638,8 @@ symbols:
         meaning: the subgroup p_* pi_1 of a covering space, the image of its fundamental group
       - meaning: the upper half-plane Im z > 0
         scope: G6
+      - meaning: a parity check matrix of a linear code
+        scope: D5/02-linear-codes
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -655,6 +659,8 @@ symbols:
         meaning: the reflection in the line \ell, as \sigma_\ell
       - scope: N8
         meaning: the N-th Fejér mean of f, the mean of the partial sums S_0 f, ..., S_N f, as \sigma_N f
+      - scope: G6/02-branched-coverings
+        meaning: the local monodromy round the branch point b_i, as sigma_i
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -1693,6 +1699,8 @@ symbols:
         meaning: the Turing degree of a set A, the class of the sets B with B equiv_T A
       - scope: T4/09-isogenies
         meaning: the degree of an isogeny phi, the degree of the rational function x(phi(P)) of x(P)
+      - scope: G6/02-branched-coverings
+        meaning: the degree of a nonconstant holomorphic map f of compact Riemann surfaces, the sum of the multiplicities over a point
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -3065,6 +3073,8 @@ symbols:
         meaning: the group of K-automorphisms of a field extension L/K, as Aut(L/K)
       - meaning: the group of the automorphisms of a Riemann surface X, as Aut(X)
         scope: G6
+      - meaning: the permutations of the positions that map a binary code C onto itself
+        scope: D5/02-linear-codes
   - latex: 'c_g'
     meaning: conjugation by g, the map x to g x g^(-1)
     concept: conjugate-element
@@ -3177,6 +3187,8 @@ symbols:
     local:
       - scope: C5/07-k-means
         meaning: the silhouette of the point x_i in a partition
+      - meaning: the syndrome of a word, as s(y) = H y^T
+        scope: D5/02-linear-codes
   # D11 Olympiad Combinatorics, Chapter 10
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
@@ -3839,6 +3851,9 @@ symbols:
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
+    local:
+      - meaning: the chosen leader of the coset with the syndrome s, as e(s)
+        scope: D5/02-linear-codes
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -5044,6 +5059,8 @@ symbols:
     local:
       - scope: C4/08-newton-quasi-newton
         meaning: the quadratic model m_k(p) of f around the point x_k
+      - scope: G6/02-branched-coverings
+        meaning: the order m_i of the stabilizers over the branch point y_i of X to X/G
   - latex: '\operatorname{Tr}_{.}(.)'
     meaning: the field trace of β, the trace of multiplication by β
     concept: field-trace
@@ -5072,6 +5089,8 @@ symbols:
         meaning: the start error e_0 = (x_0 - abar)^2 of SGD on the mean example
       - scope: A8/09-young-tableaux
         meaning: the polytabloid e_t = kappa_t {t} of a tableau t, the signed sum of the tabloids of the column permutations of t
+      - scope: G6
+        meaning: the multiplicity e_p of a holomorphic map at a point p, the k of the local form z to z^k
       - scope: N8
         meaning: the wave e^{i n theta} on the circle, as e_n
   - latex: '\operatorname{Res}(.)'
@@ -7479,6 +7498,8 @@ symbols:
         meaning: the parameter rho > 0 of the augmented Lagrangian in ADMM
       - scope: C4/11-stochastic-gradient
         meaning: 'the factor of SVRG for one epoch'
+      - scope: G6/02-branched-coverings
+        meaning: the monodromy representation of a branched covering, from pi_1 of the base minus the branch points to S_n
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -7625,6 +7646,8 @@ symbols:
         meaning: 'a bound on the root mean square of the stochastic gradients'
       - scope: C8/01-newton-two-body
         meaning: the gravitational constant
+      - scope: D5/02-linear-codes
+        meaning: a generator matrix of a linear code
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -8301,4 +8324,9 @@ symbols:
   - latex: 'h_q(.)'
     meaning: the q-ary entropy function h_q(x) = x log_q (q - 1) - x log_q x - (1 - x) log_q (1 - x)
     concept: q-ary-entropy-function
+    volume: D5
+  # D5 Coding Theory, Chapter 2
+  - latex: '[n, k, d]_q'
+    meaning: a linear code of length n, dimension k and minimum distance d over the field with q elements
+    concept: linear-code
     volume: D5
