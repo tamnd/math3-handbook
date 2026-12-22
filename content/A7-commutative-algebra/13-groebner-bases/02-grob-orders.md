@@ -55,6 +55,6 @@ The leading monomials of generators need not generate $\operatorname{in}(I)$. Fo
 
 ::: check chk:grob-orders
 1. Write $x^3$, $xyz$, $y^4$, $xz^2$, $y^2z$ from the largest to the smallest in lex, grlex and grevlex.
-2. Find $\mathrm{LT}(f)$ for $f = 3x^2z - 5xy^2 + 7z^4$ in the three orders.
-3. Order the monomials of $k[x, y]$ by degree, but with the smaller degree first and $1$ the largest. Which property of @def:grob-monomial-order fails?
+2. Find $\mathrm{LT}(f)$ for $f = 3x^2z^2 - 5xy^3 + 7x^3$ in the three orders.
+3. On the monomials of $k[x, y]$, call $x^\alpha$ larger than $x^\beta$ when its degree is smaller, with lex to decide between equal degrees. Which property of @def:grob-monomial-order fails?
 :::

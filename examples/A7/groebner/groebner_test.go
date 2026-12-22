@@ -1,6 +1,7 @@
 package groebner
 
 import (
+	"fmt"
 	"math/big"
 	"math/rand"
 	"slices"
@@ -87,6 +88,18 @@ func TestReduced(t *testing.T) {
 		{"lex", "x y", "x^2, 1 - x*y", "1"},
 		{"lex", "t x", "x^2, 1 - t*x", "1"},
 		{"lex", "t x y", "x^2*y, 1 - t*x", "t*x - 1, y"},
+		// The staircase, the four points on a circle, and the exercises.
+		{"grlex", "x y", "x^3 - y^2, x*y^2 - x", "x^3 - y^2, y^4 - y^2, x*y^2 - x"},
+		{"lex", "x y", "x^2 + y^2 - 5, x*y - 2", "x + 1/2*y^3 - 5/2*y, y^4 - 5*y^2 + 4"},
+		{"lex", "t x y", "x - t^2 + 1, y - t^3 + t", "t^2 - x - 1, t*x - y, t*y - x^2 - x, x^3 + x^2 - y^2"},
+		{"lex", "t x y", "t*x, x^2 - t*x^2, y - t*y", "t*x, t*y - y, x^2, x*y"},
+		{"lex", "t x y", "t*x, y - t*y", "t*x, t*y - y, x*y"},
+		{"lex", "t x y", "x - t - 1, y - t^2", "t - x + 1, x^2 - 2*x - y + 1"},
+		{"lex", "x y", "2*x + 4*y, x + y", "x, y"},
+		{"lex", "x y", "x^2 + 1, x^2 + y^2", "x^2 + 1, y^2 - 1"},
+		{"lex", "t x y", "x^2, y^3, 1 - t*x - t*y", "1"},
+		{"lex", "x y z w", "x - y^3, y - z^3, z - w^3", "x - w^27, y - w^9, z - w^3"},
+		{"grevlex", "x y z w", "x - y^3, y - z^3, z - w^3", "y^3 - x, z^3 - y, w^3 - z"},
 		// Edge cases: the zero ideal, the unit ideal, repeats and a generator 0.
 		{"lex", "x y", "0", ""},
 		{"lex", "x y", "0, 0", ""},
@@ -96,6 +109,51 @@ func TestReduced(t *testing.T) {
 	} {
 		o := orders[c.order]
 		want(t, c.order+": "+c.in, format(o.Reduced(parse(t, o, c.vars, c.in)), c.vars), c.out)
+	}
+}
+
+// TestRemainders checks the divisions of the text and of the exercises.
+func TestRemainders(t *testing.T) {
+	for _, c := range []struct{ order, vars, f, gs, out string }{
+		{"lex", "x y", "x^3 + 2*x*y + y", "x^2 - y, x*y - 1", "x, 3, y + 3"},
+		{"lex", "x y", "x^3 + 2*x*y + y", "x*y - 1, x^2 - y", "3, x, y + 3"},
+		{"lex", "x y z", "x^2", "x - y, x - z", "x + y, 0, y^2"},
+		{"lex", "x y z", "x^2", "x - z, x - y", "x + z, 0, z^2"},
+		{"grlex", "x y", "x^2*y + x*y^2 + y^2", "x - y, y^2 - 1", "x*y + 2*y^2, 2*y + 1, 2*y + 1"},
+		{"grlex", "x y", "x^2*y^2", "x*y - 1, y^2 - 1", "x*y + 1, 0, 1"},
+		{"grlex", "x y", "x^2*y^2", "y^2 - 1, x*y - 1", "x^2, 0, x^2"},
+		{"grlex", "x y", "x^4 + y^5", "x^3 - y^2, x*y^2 - x, y^4 - y^2", "x, 1, y, x + y^3"},
+		{"grlex", "x y", "x^3*y^2 - y^2", "x^3 - y^2, x*y^2 - x, y^4 - y^2", "y^2, 0, 1, 0"},
+	} {
+		o := orders[c.order]
+		q, r := o.Divide(parse(t, o, c.vars, c.f)[0], parse(t, o, c.vars, c.gs))
+		want(t, c.f+" by "+c.gs, format(append(q, r), c.vars), c.out)
+	}
+}
+
+// TestPairs replays runs of the algorithm: it lists the pairs with a new
+// remainder and the pairs with coprime leading monomials.
+func TestPairs(t *testing.T) {
+	for _, c := range []struct{ order, in, added, coprime string }{
+		{"lex", "x^2 - y, x^3 - z", "12 13 24", "15 25 45"},
+		{"grlex", "x^2 - 2*y + x, x*z - z, z^2 - 2*z + y", "12 23 34", "13 14 35 16 26 36"},
+	} {
+		o := orders[c.order]
+		g := parse(t, o, "x y z", c.in)
+		var added, coprime []string
+		for j := 1; j < len(g); j++ {
+			for i := 0; i < j; i++ {
+				pair := fmt.Sprint(i+1) + fmt.Sprint(j+1)
+				if _, r := o.Divide(o.SPoly(g[i], g[j]), g); len(r) > 0 {
+					g, added = append(g, r), append(added, pair)
+				}
+				if e, f := g[i][0].E, g[j][0].E; e[0]*f[0]+e[1]*f[1]+e[2]*f[2] == 0 {
+					coprime = append(coprime, pair)
+				}
+			}
+		}
+		want(t, c.in, strings.Join(added, " "), c.added)
+		want(t, c.in, strings.Join(coprime, " "), c.coprime)
 	}
 }
 
@@ -109,6 +167,7 @@ func TestEliminate(t *testing.T) {
 		{1, "x y", "x*y - 1", ""},
 		{0, "x y", "x - y", "x - y"},
 		{1, "t x y", "t*x, x^2 - t*x^2, y - t*y", "x^2, x*y"},
+		{1, "x y", "x*y - 1, y^2 - 1", "y^2 - 1"},
 		{2, "x y z", "x + y + z - 6, x - y, x - z", "z - 2"},
 	} {
 		want(t, c.in, format(Eliminate(c.l, parse(t, Lex, c.vars, c.in)), c.vars), c.out)
