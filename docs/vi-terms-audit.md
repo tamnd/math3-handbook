@@ -3747,7 +3747,7 @@ N13 fixed these words from its plan, before its chapters. The words of N3, N5, N
 | Rademacher functions; Littlewood-Paley decomposition | các hàm Rademacher; phân tích Littlewood-Paley |
 | square function | hàm bình phương; the school function $x^2$ stays hàm số bậc hai |
 | vector-valued maximal inequality; band-limited function | bất đẳng thức cực đại cho hàm giá trị vectơ; hàm có băng tần giới hạn |
-| lacunary sequence, series; gap | dãy, chuỗi có khoảng hở (lacunary); khoảng hở |
+| lacunary sequence, series; gap | dãy thưa, chuỗi thưa; khoảng hở |
 | sparse family; sparse sequence | họ thưa; dãy thưa, as in N6 and P4 |
 | Lᵖ multiplier; ball multiplier; transference of multipliers | nhân tử Lᵖ; nhân tử hình cầu; phép chuyển các nhân tử |
 | Bessel potential space; Riesz potential | không gian thế vị Bessel; thế vị Riesz |
