@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:cubs-theorem
-1. In several places. There are five tritangent planes through a line, because the zeros of $\Delta$ are simple. No section has a multiple factor, so a tritangent plane has three different lines. And the lines through a point lie in one plane.
+1. In several places. There are five tritangent planes through a line, because the zeros of $\Delta$ are simple. No section has a multiple factor, so a tritangent plane has three different lines. And the lines of $S$ through a point lie in one plane.
 2. If a line lies on $S$, then the complex conjugate line does, too. So the lines that are not real come in pairs, and their number is even. Since $27$ is odd, the number of the real lines is odd.
 3. Let $l_3$ be the third line in the plane $H$ of $l_1$ and $l_2$. Each line outside $H$ meets exactly one of the three lines. So the lines that meet neither $l_1$ nor $l_2$ are the $8$ lines outside $H$ that meet $l_3$.
 :::
@@ -191,7 +191,7 @@ The sum is $1 + 15 + 20 = 36$.
 ::: solution exr:cubs-four-parameters
 *Part 1.* A projective map $T$ with $T(S) = S$ permutes the $27$ lines. There are only finitely many permutations. So it is enough to show that $T$ is the identity if $T$ sends each of the $27$ lines to itself.
 
-Let $l = b_2$ and $m = b_1$ be the skew lines, with the equations $z = w = 0$ and $x = y = 0$. The five transversals of $l$ and $m$ lie in different tritangent planes through $l$, since $m$ meets each of these planes in one point and is not in it. So they meet $l$ in five different points by part 3 of @thm:cubs-five-planes. The map $T$ fixes these points, and so it fixes all points of $l$. The same holds for $m$. So $T$ is given by a diagonal matrix with the entries $\alpha, \alpha, \beta, \beta$.
+Let $l = b_2$ and $m = b_1$ be the skew lines, with the equations $z = w = 0$ and $x = y = 0$. The five transversals of $l$ and $m$ lie in different tritangent planes through $l$, by the proof of @prop:cubs-transversals. So they meet $l$ in five different points by part 3 of @thm:cubs-five-planes. The map $T$ fixes these points, and so it fixes all points of $l$. The same holds for $m$. So $T$ is given by a diagonal matrix with the entries $\alpha, \alpha, \beta, \beta$.
 
 The line $c_{12}$ is one of the transversals, and it also meets $c_{34}$. The line $c_{34}$ does not meet $b_1$ or $b_2$. So the common point of $c_{12}$ and $c_{34}$ is a point $[v + v']$ with $v \ne 0$ on $l$ and $v' \ne 0$ on $m$. The map $T$ fixes it, so $\alpha = \beta$. Hence $T$ is the identity.
 
@@ -211,7 +211,7 @@ The group acts on the set of the lines, and all lines form one orbit. So the ele
 ::: solution exr:cubs-real-lines
 *Part 1.* The lines that are not real form pairs, so their number is even. Since $27$ is odd, there is a real line. A line that is equal to its conjugate line has real equations.
 
-*Part 2.* A real plane whose two other lines are not exchanged contains two real lines, and there are $5 - 2t - n$ such planes. The lines in the other planes are not real. So $2(5 - 2t - n)$ real lines meet $l$.
+*Part 2.* A real plane whose two other lines are not exchanged contains two real lines, and there are $5 - 2t - n$ such planes. The two lines other than $l$ in the other planes are not real. So $2(5 - 2t - n)$ real lines meet $l$.
 
 *Part 3.* By @thm:cubs-group the symmetries join all lines, so we can take $l = a_6$. The five planes $H_j$ through $a_6$ contain the lines $b_j$ and $c_{j6}$ for $j \le 5$. For a line $m$ that does not meet $a_6$ let $J(m)$ be the set of the numbers $j \le 5$ such that $m$ meets $c_{j6}$. It meets $b_j$ for the other $j$. By @prop:cubs-meeting we have
 $$ J(a_i) = \{i\} , \qquad J(c_{ij}) = \{1, \dots, 5\} \setminus \{i, j\} , \qquad J(b_6) = \{1, \dots, 5\} . $$
@@ -227,7 +227,7 @@ For $n = 0$ and $t = 0, 1, 2$ this is $27$, $15$, $7$. For $n = 2$ and $t = 0, 1
 ::: solution exr:cubs-monodromy
 *Part 1.* The proof of @thm:cubs-six-points gives for each choice of two skew lines, of one of their transversals and of an order of the four others a map $S \to \mathbb{P}^2$ and an ordered six $(a_1, \dots, a_6)$. The choice can be found again from the six: the two skew lines are $b_2$ and $b_1$, the transversal is $c_{12}$, and the four others are $a_3, \dots, a_6$. So the $27 \cdot 16 \cdot 5 \cdot 24 = 51840$ choices give different ordered sixes. By @thm:cubs-group there are only $51840$ ordered sixes, so each one occurs.
 
-*Part 2.* The cubics through the six points are the solutions of six linear equations for ten coefficients. For points in $V$ these equations have rank $6$ by @lem:cubs-dimension. Let $V'$ be the open subset of $V$ where a given minor of size $6$ and one given coordinate of each point are not $0$. We set these six coordinates to $1$. Here Cramer's rule gives a basis of the solutions. After multiplication by the minor its coefficients are polynomials in the coordinates of the points. A matrix in $\mathrm{GL}_4(k)$ changes this basis into any other basis. So the pairs in $V' \times \mathrm{GL}_4(k)$ give all surfaces that come from points of $V'$, in all coordinates, with their ordered sixes. By part 1 the images of the sets $V' \times \mathrm{GL}_4(k)$ cover $M$. Each $V'$ is an open subset of $(\mathbb{P}^2)^6$, so it is irreducible, and the product with the open subset $\mathrm{GL}_4(k)$ of $\mathbb{A}^{16}$ is irreducible, too. Each two nonempty sets $V'$ have a common point, because $V$ is irreducible.
+*Part 2.* The cubics through the six points are the solutions of six linear equations for ten coefficients. For points in $V$ these equations have rank $6$ by @lem:cubs-dimension. Let $V'$ be the open subset of $V$ where a given minor of size $6$ and one given coordinate of each point are not $0$. We set these six coordinates to $1$. Here Cramer's rule gives a basis of the solutions. After multiplication by the minor its coefficients are polynomials in the coordinates of the points. The matrices in $\mathrm{GL}_4(k)$ change this basis into all bases of the space. So the pairs in $V' \times \mathrm{GL}_4(k)$ give all surfaces that come from points of $V'$, in all coordinates, with their ordered sixes. By part 1 the images of the sets $V' \times \mathrm{GL}_4(k)$ cover $M$. Each $V'$ is an open subset of $(\mathbb{P}^2)^6$, so it is irreducible, and the product with the open subset $\mathrm{GL}_4(k)$ of $\mathbb{A}^{16}$ is irreducible, too. Each two nonempty sets $V'$ have a common point, because $V$ is irreducible.
 
 *Part 3.* Let $U$ be the set of the smooth complex cubic surfaces. We show first that the $27$ lines move continuously with the surface.
 

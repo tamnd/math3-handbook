@@ -1,0 +1,11 @@
+key: dumasheckenbachsaunderswelker2003
+type: incollection
+authors: [Jean-Guillaume Dumas, Frank Heckenbach, David Saunders, Volkmar Welker]
+title: Computing Simplicial Homology Based on Efficient Smith Normal Form Algorithms
+booktitle: Algebra, Geometry and Software Systems
+publisher: Springer
+year: 2003
+pages: 177-206
+doi: 10.1007/978-3-662-05148-1_10
+open: false
+note: Describes algorithms for the homology of simplicial complexes over the integers through the Smith normal form of sparse matrices.
