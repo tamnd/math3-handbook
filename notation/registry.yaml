@@ -6552,6 +6552,8 @@ symbols:
     local:
       - scope: G7/12-spaces-with-functions
         meaning: 'a line bundle on a variety'
+      - scope: N16
+        meaning: the transfer operator of a map of an interval
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -12449,3 +12451,27 @@ symbols:
     meaning: 'the n-th syzygy in the resolution P, as Omega_n(P)'
     concept: syzygy-module
     volume: A10
+  # N16 Ergodic Theory, Chapter 1
+  - latex: 'R_\alpha'
+    meaning: the rotation of the circle by alpha, or the translation of the torus by the vector alpha
+    volume: N16
+  - latex: 'e_k'
+    meaning: the wave e^(2 pi i k.x) on the torus, for an integer vector k
+    volume: N16
+  - latex: '\Sigma_k'
+    meaning: the space of the one-sided sequences of k symbols
+    volume: N16
+  - latex: '\Sigma_k^{\pm}'
+    meaning: the space of the two-sided sequences of k symbols
+    volume: N16
+  - latex: '[w]'
+    meaning: the cylinder of a word w, the set of the sequences that begin with w
+    volume: N16
+  - latex: '\widehat{T}'
+    meaning: the map of the natural extension of a system with the map T
+    concept: natural-extension
+    volume: N16
+  - latex: 'U_T'
+    meaning: the Koopman operator of a map T, which sends f to the composite of f and T
+    concept: koopman-operator
+    volume: N16
