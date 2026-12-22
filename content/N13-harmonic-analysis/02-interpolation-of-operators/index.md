@@ -18,7 +18,7 @@ After this chapter you can:
 
 - read from a type diagram which bounds follow from two others;
 - prove the three lines theorem, and say which growth it allows;
-- prove the theorem of Riesz and Thorin, and deduce the inequalities of Hausdorff and Young;
+- prove the theorem of Riesz and Thorin, and deduce the Hausdorff-Young inequality and Young's inequality for convolutions;
 - bound an operator by the Schur test, and find the exact norm for the kernel $\frac{1}{x + y}$;
 - prove the theorem of Marcinkiewicz, and say how its constant grows at the end points;
 - work with the decreasing rearrangement and with Lorentz spaces;

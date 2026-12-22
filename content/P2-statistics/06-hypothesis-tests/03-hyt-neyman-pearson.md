@@ -10,6 +10,9 @@ For discrete data, the tests of @def:hyt-test cannot reach every size, as the bi
 A **randomized test** is a function $\phi$ from the sample space to $[0, 1]$. On the data $x$, it rejects $H_0$ with probability $\phi(x)$, by an independent draw. Its power function is $\beta(\theta) = E_\theta \phi(X)$, and its size is the supremum of $\beta$ over $\Theta_0$.
 :::
 
+::: lean def:hyt-randomized
+:::
+
 A test of @def:hyt-test is the case $\phi = \mathbf 1_R$.
 
 ## The lemma
@@ -30,6 +33,9 @@ Part 2 first. For each $x$, the product $(\phi^*(x) - \phi(x))(f_1(x) - k f_0(x)
 $$ E_1 \phi^* - E_1 \phi \ge k\,(E_0 \phi^* - E_0 \phi) = k\,(\alpha - E_0 \phi) \ge 0 . $$
 
 Part 1. Under $f_0$, the event $\{L = \infty\}$ has probability 0, so $L(X)$ is a random variable with values in $[0, \infty)$ almost surely. Let $G(c) = P_0(L(X) > c)$. It is nonincreasing and right-continuous, with $G(c) \to 0$ as $c \to \infty$. Let $k = \inf\{c \ge 0 : G(c) \le \alpha\}$. By right continuity, $G(k) \le \alpha$. If $k > 0$, then $G(c) > \alpha$ for $c < k$, so $P_0(L(X) \ge k) = \lim_{c \uparrow k} G(c) \ge \alpha$. If $k = 0$, then $P_0(L(X) \ge 0) = 1 \ge \alpha$. In both cases $G(k) \le \alpha \le G(k) + P_0(L(X) = k)$. Put $\gamma = \frac{\alpha - G(k)}{P_0(L(X) = k)}$ if the denominator is positive, and $\gamma = 0$ otherwise. Then $E_0 \phi^* = G(k) + \gamma P_0(L(X) = k) = \alpha$.
+:::
+
+::: lean thm:hyt-neyman-pearson
 :::
 
 Neyman and Pearson proved the result in their paper of 1933, as the way to find the best region for a test of a simple hypothesis [@neyman1933]. The paper did not name it. Neyman began to call it a lemma in 1938, and the name **Neyman-Pearson lemma** was in print by 1945 [@miller2026n].

@@ -1,7 +1,7 @@
 ---
 title: "Cân bằng các tập"
 source: content/D4-probabilistic-method/10-discrepancy/01-dsc-opening.md
-source_hash: "f0ea2e25"
+source_hash: "ca363ecd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \chi(S) = \sum_{j \in S} \chi(j) , $$ {#eq:dsc-set-sum}
 với $\chi(\emptyset) = 0$. Ta gọi số sau là **độ lệch** của $\chi$ trên $\mathcal{S}$: $\operatorname{disc}(\mathcal{S}, \chi) = \max_i \lvert \chi(S_i) \rvert$, và độ lệch của $\mathcal{S}$ là
 $$ \operatorname{disc}(\mathcal{S}) = \min_{\chi} \operatorname{disc}(\mathcal{S}, \chi) , $$
 cực tiểu lấy trên mọi $2^{\lvert X \rvert}$ phép tô màu.
+:::
+
+::: lean def:dsc-discrepancy
 :::
 
 Tổng $\chi(S)$ là số điểm của $S$ có màu $+1$ trừ đi số điểm có màu $-1$. Vậy $\chi(S) \equiv \lvert S \rvert \pmod 2$, và một tập có kích thước lẻ có $\lvert \chi(S) \rvert \ge 1$ với mọi phép tô màu. Trong D1, ký hiệu $\chi(G)$ là sắc số của một đồ thị. Trong chương này $\chi$ luôn là một phép tô màu bằng dấu, và $\chi(S)$ là tổng @eq:dsc-set-sum.

@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/07-kpit-examples.md
-source_hash: "deb763ee"
+source_hash: "8651aa2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ x^i w^j , \qquad x^i y w^j , \qquad x^i z w^j . $$
 Ảnh của chúng là $s^{3i} t^{3j}$, $s^{3i + 2} t^{3j + 1}$ và $s^{3i + 1} t^{3j + 2}$. Đây là các đơn thức đôi một khác nhau, vì số mũ của $s$ theo môđun $3$ cho biết loại đơn thức, và sau đó $i$ và $j$ được xác định. Vậy một tổ hợp nằm trong $\mathfrak{P}$ thì bằng không, và $\mathfrak{P} = I$. Vành $R/\mathfrak{P}$ đẳng cấu với một vành con của miền nguyên $k[s, t]$, nên $\mathfrak{P}$ là nguyên tố.
 2. Vành $B = k[s^3, s^2 t, s t^2, t^3] \cong R/\mathfrak{P}$ chứa $k[s^3, t^3]$, một vành đa thức theo hai biến, và $s$ và $t$ nguyên trên vành này. Vậy $B$ nguyên trên $k[s^3, t^3]$, và $\dim B = 2$ theo @cor:intx-dimension và @cor:nlst-polynomial-dimension. Theo @eq:nlst-height-dim, $\operatorname{ht}(\mathfrak{P}) = 4 - 2 = 2$.
 3. Cho $\mathfrak{m} = (x, y, z, w)$. Iđêan $\mathfrak{P}$ không chứa dạng khác không nào có bậc dưới $2$, và các dạng bậc $2$ của nó là các tổ hợp của ba định thức con, vốn độc lập tuyến tính. Mọi phần tử của $\mathfrak{m}\mathfrak{P}$ chỉ có các hạng tử bậc từ $3$ trở lên. Vậy phép lấy phần bậc $2$ ánh xạ $\mathfrak{P}/\mathfrak{m}\mathfrak{P}$ lên một không gian có chiều $3$. Nếu $\mathfrak{P} = (g_1, g_2)$ thì các lớp của $g_1$ và $g_2$ sẽ sinh ra $\mathfrak{P}/\mathfrak{m}\mathfrak{P}$, điều này không thể xảy ra.
+:::
+
+::: lean prop:kpit-twisted-cubic
 :::
 
 Các định thức con của một ma trận cỡ $2 \times n$ gồm các dạng tuyến tính là các dạng bậc hai, và một chương trình ngắn liệt kê chúng.

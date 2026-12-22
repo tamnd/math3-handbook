@@ -41,6 +41,9 @@ $$ \hat{\boldsymbol{\beta}}_\lambda = (X^{\mathsf T}X + \lambda I_p)^{-1}X^{\mat
 It is the unique minimum of $\lVert\mathbf{Y} - X\mathbf{b}\rVert^2 + \lambda\lVert\mathbf{b}\rVert^2$.
 :::
 
+::: lean def:ols-ridge
+:::
+
 The matrix $X^{\mathsf T}X + \lambda I$ is positive definite, so it is invertible even when $X$ has a smaller rank. The penalty $\lambda\lVert\mathbf{b}\rVert^2$ pulls the coefficients towards 0. The penalty depends on the units of the columns, so in practice we centre $\mathbf{Y}$ and the columns, scale each column to the same length, and leave the intercept out of the penalty. Arthur Hoerl and Robert Kennard proposed it in 1970 [@hoerl1970].
 
 The singular value decomposition shows what the penalty does. Let $X = UDV^{\mathsf T}$ with $U$ of size $n \times p$ with orthonormal columns $\mathbf{u}_j$, $V$ orthogonal with the columns $\mathbf{v}_j$, and $D = \operatorname{diag}(d_1, \dots, d_p)$ with $d_1 \ge \dots \ge d_p > 0$ (@thm:svd).

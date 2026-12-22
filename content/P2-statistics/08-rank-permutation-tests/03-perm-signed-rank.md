@@ -14,6 +14,9 @@ $$ W^+ = \sum_{i : X_i > 0} R_i^+ . $$
 The **Wilcoxon signed-rank test** of $H_0 : \theta = 0$ rejects when $W^+$ is far from $\frac{n(n+1)}{4}$.
 :::
 
+::: lean def:perm-signed-rank
+:::
+
 ::: theorem thm:perm-signed-rank-null (The null law of the signed-rank statistic)
 Under $H_0$, $W^+$ has the law of $\sum_{k=1}^n k B_k$, where $B_1, \dots, B_n$ are independent Bernoulli variables with the parameter $\frac12$. Its probability generating function is
 $$ E z^{W^+} = 2^{-n} \prod_{k=1}^n (1 + z^k) , $$
@@ -89,6 +92,9 @@ So the test of $H_0 : \theta = \theta_0$ uses the number of Walsh averages above
 
 ::: definition def:perm-hodges-lehmann (Hodges-Lehmann estimator)
 The **Hodges-Lehmann estimator** of the centre $\theta$ of a symmetric law is the median of the Walsh averages $\frac{X_i + X_j}{2}$, $1 \le i \le j \le n$.
+:::
+
+::: lean def:perm-hodges-lehmann
 :::
 
 For Darwin's data the 120 Walsh averages have the median 25 eighths of an inch, which is 3.1 inches (@fig:perm-walsh). The mean is 20.9 and the median 24. The estimator lies between the two: like the median, it resists a few wild values, and like the mean, it uses all the data. Hodges and Lehmann proposed it in 1963 [@hodges1963].

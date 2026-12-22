@@ -28,6 +28,9 @@ The random graph $G(n, p)$ (@def:gnp-model) is this space. Its ground set is the
 Let $n \ge 0$, and let $\mathcal{A}$ be a family of subsets of $[n]$. Then $\mathcal{A}$ is an **up-set** when $S \in \mathcal{A}$ and $S \subseteq T \subseteq [n]$ imply $T \in \mathcal{A}$. It is a **down-set** when $S \in \mathcal{A}$ and $T \subseteq S$ imply $T \in \mathcal{A}$. A function $f \colon \mathcal{P}([n]) \to \mathbb{R}$ is *increasing* when $S \subseteq T$ implies $f(S) \le f(T)$, and *decreasing* when $S \subseteq T$ implies $f(S) \ge f(T)$.
 :::
 
+::: lean def:corr-up-set
+:::
+
 In the language of probability an up-set is an *increasing event* and a down-set is a *decreasing event*. A family is an up-set exactly when its indicator $\mathbf{1}_{\mathcal{A}}$ is an increasing function. The complement $\mathcal{P}([n]) \setminus \mathcal{A}$ of an up-set is a down-set, since a set below a set outside $\mathcal{A}$ is again outside $\mathcal{A}$. Unions and intersections of up-sets are up-sets. A function $f$ is decreasing exactly when $-f$ is increasing.
 
 ::: example ex:corr-upsets (Up-sets of the cube)

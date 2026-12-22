@@ -1,0 +1,12 @@
+key: swan1969
+type: article
+authors: [Richard G. Swan]
+title: Groups of cohomological dimension one
+journal: Journal of Algebra
+volume: 12
+number: 4
+year: 1969
+pages: 585-610
+doi: 10.1016/0021-8693(69)90030-1
+open: false
+note: Proves that every group of cohomological dimension one is free, without the condition of Stallings that the group is finitely generated.

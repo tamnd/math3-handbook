@@ -12,6 +12,9 @@ Let $\mathcal{F}$ be a set of distribution functions on $\mathbb{R}$ that contai
 A **statistical functional** is a map $T : \mathcal{F} \to \mathbb{R}$. When the data are an [[iid-sample|i.i.d. sample]] from $F \in \mathcal{F}$, the number $\theta = T(F)$ is the parameter that $T$ describes.
 :::
 
+::: lean def:boot-functional
+:::
+
 ::: example ex:boot-functionals (Four functionals)
 1. The mean: $T(F) = \int x \, dF(x)$, on the laws with $\int |x| \, dF(x) < \infty$. For a law with the density $f$ it is $\int x f(x) \, dx$, and for a law on the points $a_1, \dots, a_k$ with the masses $p_1, \dots, p_k$ it is $\sum_j a_j p_j$.
 2. The variance: $T(F) = \int (x - \mu_F)^2 \, dF(x)$, where $\mu_F$ is the mean of $F$.
@@ -25,6 +28,9 @@ A parameter that is not a function of $F$ cannot be estimated from i.i.d. data, 
 
 ::: definition def:boot-plug-in (Plug-in estimate)
 The **plug-in principle** estimates $\theta = T(F)$ by $\hat\theta = T(F_n)$, the same functional applied to the empirical distribution function. The number $T(F_n)$ is the plug-in estimate of $\theta$.
+:::
+
+::: lean def:boot-plug-in
 :::
 
 For the mean, $T(F_n) = \sum_i x_i \cdot \frac1n = \bar x$. For the variance, the mean of $F_n$ is $\bar x$, so
@@ -49,6 +55,9 @@ The plug-in estimate of the variance $\frac{\sigma^2}{n}$ of $\bar X_n$ is $\fra
 
 ::: proof
 By @def:desc-sample-variance, $\hat\sigma_n^2 = \frac{n-1}{n} S_n^2$, and $E\, S_n^2 = \sigma^2$ (Chapter 3). So $E\, \hat\sigma_n^2 = \frac{n-1}{n} \sigma^2$, and the bias of @def:pest-bias is $\frac{n-1}{n}\sigma^2 - \sigma^2 = -\frac{\sigma^2}{n}$. The variance of $\bar X_n$ is the functional $F \mapsto \frac1n \operatorname{Var}_F(X)$, and its plug-in value is $\frac1n \hat\sigma_n^2$.
+:::
+
+::: lean prop:boot-plug-in-variance
 :::
 
 The bias is of order $\frac1n$, and the standard error of $\hat\sigma_n^2$ is of order $\frac{1}{\sqrt n}$. So for large $n$ the bias is small compared with the random error. This pattern is common for smooth functionals, and Section 7 uses it to remove the bias.

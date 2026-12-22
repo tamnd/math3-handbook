@@ -22,6 +22,9 @@ $$ \operatorname{Cov}\hat{\boldsymbol{\beta}} = A(\sigma^2 I)A^{\mathsf T} = \si
 For the residuals, $(I - H)X = 0$ gives $\mathbf{e} = (I - H)\mathbf{Y} = (I - H)\boldsymbol{\varepsilon}$. So $E\mathbf{e} = \mathbf{0}$ and $\operatorname{Cov}\mathbf{e} = \sigma^2(I - H)(I - H)^{\mathsf T} = \sigma^2(I - H)$, by @prop:ols-hat-properties.
 :::
 
+::: lean thm:ols-moments
+:::
+
 So $\hat{\boldsymbol{\beta}}$ is an unbiased estimator of $\boldsymbol{\beta}$ (@def:pest-bias). The covariance matrix depends on the design through $(X^{\mathsf T}X)^{-1}$ and on the noise through $\sigma^2$. The residuals do not have equal variances: a point with a large $h_{ii}$ has a residual with a small variance. @sec:ols-diagnostics returns to this fact.
 
 ## An unbiased estimator of the variance
@@ -38,6 +41,9 @@ is an unbiased estimator of $\sigma^2$.
 By the proof of @thm:ols-moments, $\mathbf{e} = (I - H)\boldsymbol{\varepsilon}$. Since $I - H$ is symmetric and idempotent, $\operatorname{RSS} = \boldsymbol{\varepsilon}^{\mathsf T}(I - H)\boldsymbol{\varepsilon} = \sum_{i,j} (I - H)_{ij} \varepsilon_i \varepsilon_j$. Now $E\varepsilon_i\varepsilon_j = \sigma^2$ when $i = j$ and 0 otherwise. So
 $$ E\operatorname{RSS} = \sigma^2 \sum_i (I - H)_{ii} = \sigma^2 \operatorname{tr}(I - H) = (n - p)\sigma^2 , $$
 by @prop:ols-hat-properties.
+:::
+
+::: lean prop:ols-rss-expectation
 :::
 
 The divisor $n - p$ counts the dimensions left for the residuals after the fit uses $p$ of them. For $p = 1$ and $X = \mathbf{1}$, the fitted values are all $\bar Y$, and $s^2$ is the sample variance with the divisor $n - 1$. The square root $s$ estimates $\sigma$, and we call it the residual standard error. The standard error of $\hat\beta_j$ is $\operatorname{se}_j = s\sqrt{c_{jj}}$, where $c_{jj}$ is the entry $(j, j)$ of $(X^{\mathsf T}X)^{-1}$.

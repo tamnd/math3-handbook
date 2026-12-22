@@ -53,6 +53,9 @@ Under an alternative hypothesis, the vectors that enter a test statistic have a 
 Let $\mathbf{Y} \sim \mathcal{N}_r(\boldsymbol{\mu}, I_r)$ and $\lambda = \lVert\boldsymbol{\mu}\rVert^2$. The law of $\lVert\mathbf{Y}\rVert^2$ is the **noncentral chi-squared distribution** with $r$ degrees of freedom and the noncentrality $\lambda$, written $\chi^2(r, \lambda)$. If $U \sim \chi^2(q, \lambda)$ and $W \sim \chi^2(m)$ are independent, the law of $\frac{U/q}{W/m}$ is the **noncentral F distribution** $F(q, m, \lambda)$.
 :::
 
+::: lean def:nlm-noncentral-chi-squared
+:::
+
 For $\lambda = 0$ these are the laws $\chi^2(r)$ and $F(q, m)$ of Chapter 2.
 
 ::: proposition prop:nlm-noncentral-mean (Properties of the noncentral chi-squared law)

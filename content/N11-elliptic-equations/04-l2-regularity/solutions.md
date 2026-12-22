@@ -45,7 +45,7 @@ title: Solutions
 
 ::: answer chk:edq-corners
 1. The domain has the angle $\frac{3\pi}{2}$ at the corners of the hole. So the smallest exponent is $\frac23$. At the corners of the hexagon it is $\frac32$.
-2. For $\alpha \ge 1$ the gradient is bounded, and all $p$ are allowed. For $\alpha < 1$ we need $p(1 - \alpha) < 2$. The second derivatives have the size $r^{\alpha - 2}$, for $\alpha \ne 1$. For $\alpha < 2$ we need $p < \frac{2}{2 - \alpha}$. For $\alpha \ge 2$ all $p$ are allowed.
+2. For $\alpha \ge 1$ the gradient is bounded, and all $p$ are allowed. For $\alpha < 1$ we need $p(1 - \alpha) < 2$. The second derivatives have the size $r^{\alpha - 2}$, for $\alpha \ne 1$. For $\alpha < 2$, $\alpha \ne 1$, we need $p < \frac{2}{2 - \alpha}$. For $\alpha \ge 2$ all $p$ are allowed.
 3. $\Delta v = -2n$, $|D^2 v|^2 = 4n$, $\partial_\nu v = -2$ and $H = n - 1$. With $|\partial B_1| = n |B_1|$ both sides are $4n^2 |B_1|$.
 4. The function $s$ does not vanish near the boundary of $S_\omega$. If we multiply it by $\eta$, the Laplacian is not $0$ any more. Moreover $\eta s \notin H^2$, and the identity needs $H_0^2$.
 :::
@@ -120,7 +120,7 @@ So $C = 2^{2\alpha} = \frac1\vartheta$. The exponent $\alpha$ is small if $\frac
 :::
 
 ::: solution exr:edq-curvature-neumann
-In the proof of @lem:edq-curvature only the boundary term changes. Let $\tau$ be the unit tangent vector, and let $\partial_\tau \nu = H \tau$: for a disc of the radius $R$ both sides are $\frac1R \tau$. Now $\nabla v = (\partial_\tau v) \, \tau$ on $\partial U$, so
+In the proof of @lem:edq-curvature only the boundary term changes. Let $\tau$ be the unit tangent vector. Then $\partial_\tau \nu = H \tau$: for a disc of the radius $R$ both sides are $\frac1R \tau$. Now $\nabla v = (\partial_\tau v) \, \tau$ on $\partial U$, so
 $$ X \cdot \nu = \Delta v \, \partial_\nu v - (D^2 v) \nabla v \cdot \nu = -\partial_\tau v \, (D^2 v) \tau \cdot \nu . $$
 Differentiate $\nabla v \cdot \nu = 0$ along the boundary: $(D^2 v) \tau \cdot \nu + \nabla v \cdot H \tau = 0$. So $(D^2 v) \tau \cdot \nu = -H \, \partial_\tau v$ and $X \cdot \nu = H (\partial_\tau v)^2$.
 

@@ -1,7 +1,7 @@
 ---
 title: Phơi bày cạnh và phơi bày đỉnh
 source: content/D4-probabilistic-method/07-exposure-martingales/02-expo-exposure.md
-source_hash: "f1829c09"
+source_hash: "eccaf03a"
 translator: agent
 reviewed_by: ""
 ---
@@ -119,6 +119,9 @@ Cho $f$ là một hàm thực trên các đồ thị có tập đỉnh $[n]$.
 
 1. Hàm $f$ là một **hàm Lipschitz theo cạnh** nếu $|f(H) - f(H')| \le 1$ với mọi đồ thị $H$ và $H'$ khác nhau đúng ở một cặp.
 2. Hàm $f$ là một **hàm Lipschitz theo đỉnh** nếu $|f(H) - f(H')| \le 1$ với mọi đồ thị $H$ và $H'$ trùng nhau trên mọi cặp không chứa đỉnh $v$, với một $v \in [n]$ nào đó.
+:::
+
+::: lean def:expo-lipschitz
 :::
 
 Một hàm Lipschitz theo đỉnh thì Lipschitz theo cạnh, vì mỗi cặp chứa một đỉnh. Số cạnh là Lipschitz theo cạnh nhưng không Lipschitz theo đỉnh khi $n \ge 3$. Sắc số là Lipschitz theo đỉnh. Thật vậy, nếu $H$ và $H'$ trùng nhau ngoài đỉnh $v$, ta tô $H' - v$ như $H - v$ và cho $v$ một màu mới, nên $\chi(H') \le \chi(H - v) + 1 \le \chi(H) + 1$. Lập luận này cũng áp dụng cho số clique và số độc lập. Đây là các [[lipschitz-map|ánh xạ Lipschitz]] với hằng số 1 (N3, @def:mcont-lipschitz) đối với khoảng cách đếm số cặp hoặc số đỉnh mà tại đó hai đồ thị khác nhau.

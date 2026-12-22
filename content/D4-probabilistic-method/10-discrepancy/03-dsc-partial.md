@@ -8,6 +8,9 @@ A random coloring has some large sums because it gives every point a color at on
 A **partial coloring** of a finite set $X$ is a map $y \colon X \to \{-1, 0, 1\}$. The points $j$ with $y(j) \ne 0$ are colored, and the points with $y(j) = 0$ are not. For $S \subseteq X$ let $y(S) = \sum_{j \in S} y(j)$.
 :::
 
+::: lean def:dsc-partial-coloring
+:::
+
 A coloring is a partial coloring with no zeros. Two colorings $\chi_1$ and $\chi_2$ give the partial coloring
 $$ y = \frac{\chi_1 - \chi_2}{2} , \qquad y(S) = \frac{\chi_1(S) - \chi_2(S)}{2} . $$ {#eq:dsc-half-difference}
 The value $y(j)$ is 0 where $\chi_1$ and $\chi_2$ agree, and it is $\chi_1(j)$ where they differ. So $y$ colors exactly $d_H(\chi_1, \chi_2)$ points, where $d_H$ is the [[hamming-distance|Hamming distance]] (@def:ms-hamming-distance) of the two sign vectors. If $\chi_1(S)$ and $\chi_2(S)$ are close for each set, then every $y(S)$ is small. If also $\chi_1$ and $\chi_2$ are far apart, then $y$ colors many points.
@@ -59,6 +62,9 @@ $$ \sum_{0 \le i \le \alpha n} \binom{n}{i} \le 2^{h(\alpha) n} . $$
 Let $x = \alpha/(1 - \alpha)$. Then $0 < x \le 1$, so $x^{i - \alpha n} \ge 1$ for each $i \le \alpha n$. Thus
 $$ \sum_{0 \le i \le \alpha n} \binom{n}{i} \le \sum_{i=0}^{n} \binom{n}{i} x^{i - \alpha n} = x^{-\alpha n} (1 + x)^n . $$
 Here $1 + x = 1/(1 - \alpha)$ and $x^{-\alpha n} = \alpha^{-\alpha n} (1 - \alpha)^{\alpha n}$. So the right side is $\alpha^{-\alpha n} (1 - \alpha)^{-(1 - \alpha) n} = 2^{h(\alpha) n}$.
+:::
+
+::: lean prop:dsc-binomial-sum
 :::
 
 The number $\sum_{i \le \alpha n} \binom{n}{i}$ counts the points of the Hamming cube $\{-1, 1\}^n$ at distance at most $\alpha n$ from a given point. For $\alpha = 1/10$ we get $h(0.1) = 0.469$, to three places. So fewer than $2^{0.469 n}$ colorings lie within distance $n/10$ of a given coloring. @fig:dsc-binomial compares $h$ with the exact sums.

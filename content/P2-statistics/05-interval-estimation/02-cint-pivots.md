@@ -8,6 +8,9 @@ The interval of @ex:cint-uniform-max came from a quantity, $\frac{M}{\theta}$, w
 A **pivot** is a function $Q(X, \theta)$ of the data and the parameter whose law under $P_\theta$ is the same for every $\theta \in \Theta$, and is known.
 :::
 
+::: lean def:cint-pivot
+:::
+
 A pivot is not a statistic, since it contains $\theta$. For a normal sample with known $\sigma$, $\frac{\sqrt n(\bar X_n - \mu)}{\sigma}$ is a pivot with the law $\mathcal N(0, 1)$. With $\sigma$ unknown, replace it by $S_n$: by @cor:sdist-t-normal-sample, $\frac{\sqrt n(\bar X_n - \mu)}{S_n}$ has the law $t(n - 1)$ for every $\mu$ and $\sigma$.
 
 ::: theorem thm:cint-pivot-interval (Intervals from a pivot)
@@ -20,6 +23,9 @@ is a confidence set with the exact level $1 - \alpha$. If $\theta \mapsto Q(x, \
 For every $\theta$, the events $\{\theta \in C(X)\}$ and $\{a \le Q(X, \theta) \le b\}$ are the same. Under $P_\theta$ the variable $Q(X, \theta)$ has the distribution function $G$, which is continuous, so $P(Q = a) = 0$ and
 $$ P_\theta(\theta \in C(X)) = G(b) - G(a) = 1 - \alpha_2 - \alpha_1 = 1 - \alpha . $$
 If $Q(x, \cdot)$ is continuous and strictly increasing, then the set of $\theta$ with $a \le Q(x, \theta) \le b$ is the interval between the solutions of $Q(x, \theta) = a$ and $Q(x, \theta) = b$, cut to $\Theta$. A decreasing $Q$ is the same with the ends exchanged.
+:::
+
+::: lean thm:cint-pivot-interval
 :::
 
 The usual choice is $\alpha_1 = \alpha_2 = \frac\alpha2$, the equal tails. @fig:cint-pivot shows the step from the law of the pivot to the interval for the $t$ pivot.

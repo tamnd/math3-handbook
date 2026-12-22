@@ -8,6 +8,9 @@ A Noetherian ring has no infinite strictly rising chain of ideals (A4, @def:noet
 A topological space $X$ is a **Noetherian topological space** if every descending chain $F_1 \supseteq F_2 \supseteq \dots$ of closed subsets of $X$ stops, that is, $F_n = F_{n + 1} = \dots$ for some $n$.
 :::
 
+::: lean def:prsp-noetherian-space
+:::
+
 As for rings, $X$ is Noetherian exactly when every nonempty set of closed subsets has a minimal element. Every subset of a Noetherian space is Noetherian, since a falling chain of closed sets $Y \cap F_n$ of $Y$ gives the falling chain $\overline{Y \cap F_n}$ in $X$, and $Y \cap \overline{Y \cap F_n} = Y \cap F_n$.
 
 ::: proposition prop:prsp-noetherian-space (The spectrum of a Noetherian ring)
@@ -16,6 +19,9 @@ If $A$ is a Noetherian ring, then $\operatorname{Spec} A$ is a Noetherian topolo
 
 ::: proof
 Let $Z_1 \supseteq Z_2 \supseteq \dots$ be closed subsets of $\operatorname{Spec} A$. By @thm:prsp-correspondence, $I(Z_1) \subseteq I(Z_2) \subseteq \dots$ is a rising chain of ideals. It stops, as $A$ is Noetherian, and $Z_n = V(I(Z_n))$ since $Z_n$ is closed. So the chain of the $Z_n$ stops too.
+:::
+
+::: lean prop:prsp-noetherian-space
 :::
 
 The proof uses only rising chains of radical ideals, so the converse fails. Let $A = k[x_1, x_2, \dots]/(x_1^2, x_2^2, \dots)$. Every prime contains each $x_i$, since $x_i^2 = 0$, so $\operatorname{Spec} A$ is the single point $(x_1, x_2, \dots)$ and is Noetherian. But the chain $(x_1) \subsetneq (x_1, x_2) \subsetneq \dots$ never stops, since setting $x_1 = \dots = x_n = 0$ shows $x_{n + 1} \notin (x_1, \dots, x_n)$.
@@ -28,6 +34,9 @@ Let $X$ be a Noetherian topological space. Then $X$ is a union $Z_1 \cup \dots \
 The existence is the argument of A4, @prop:noeth-components, by Noetherian induction. Let $\mathcal{S}$ be the set of the closed subsets of $X$ that are not finite unions of irreducible closed sets. Suppose that $\mathcal{S}$ is not empty, and let $F$ be a minimal element. Then $F \neq \emptyset$, since $\emptyset$ is the empty union. And $F$ is not irreducible, so $F = F_1 \cup F_2$ with closed sets $F_1, F_2$ smaller than $F$. By minimality they are not in $\mathcal{S}$, so they are finite unions of irreducible closed sets, and so is $F$. This contradicts $F \in \mathcal{S}$.
 
 Drop repeated sets, then each $Z_i$ that lies strictly in another. Let $Z$ be a component. Then $Z = (Z \cap Z_1) \cup \dots \cup (Z \cap Z_r)$, a union of closed subsets of $Z$. As $Z$ is irreducible, $Z \subseteq Z_i$ for some $i$, and $Z = Z_i$ since $Z$ is a component. Conversely, $Z_i$ lies in some component, which is some $Z_j$ by what we proved. Then $Z_i \subseteq Z_j$ gives $i = j$, so $Z_i$ is a component.
+:::
+
+::: lean thm:prsp-components
 :::
 
 With @cor:prsp-minimal-components and @prop:prsp-noetherian-space this gives a statement about rings. Let $A$ be a Noetherian ring and $I$ an ideal. The components of $V(I)$ match the primes minimal over $I$, and $V(I)$ is Noetherian as a subset of $\operatorname{Spec} A$. So $I$ has finitely many minimal primes $\mathfrak{p}_1, \dots, \mathfrak{p}_r$ over it. In particular $A$ has finitely many minimal primes. Every prime that contains $I$ contains one of the $\mathfrak{p}_i$ by @prop:prsp-minimal-exist, so @cor:prsp-radical-primes gives

@@ -28,6 +28,9 @@ $$ 1 = \sum_i g_i(x_1, \dots, x_n, 1/f)\, f_i . $$
 Let $N$ be at least the degree in $t$ of every $g_i$. Multiplying by $f^N$ clears the denominators. So $f^N = \sum_i G_i f_i$ with $G_i = f^N g_i(x_1, \dots, x_n, 1/f) \in P$, and $f^N \in J$.
 :::
 
+::: lean lem:nlst-rabinowitsch
+:::
+
 In algebra the surface $tf = 1$ of @fig:nlst-rabinowitsch is the isomorphism $P[t]/(1 - tf) \cong P[1/f]$ of @prop:lclz-away-quotient.
 
 ::: figure fig:nlst-rabinowitsch {fig=a7-nlst-rabinowitsch width=0.75}
@@ -44,6 +47,9 @@ In other words, if $f$ vanishes at every common zero of $J$, then $f^N \in J$ fo
 
 ::: proof
 One inclusion is @eq:nlst-easy-inclusion. Let $f \in I(V(J))$. Suppose that $(a, c) \in k^n \times k$ is a zero of the ideal $(J, 1 - tf)$ of $P[t]$. Then $a \in V(J)$, so $f(a) = 0$, and $1 - c f(a) = 1 \neq 0$, a contradiction. So this ideal has no zero in $k^{n+1}$. By part 2 of @thm:nlst-weak it contains $1$. By @lem:nlst-rabinowitsch, $f \in \operatorname{rad}(J)$.
+:::
+
+::: lean thm:nlst-strong
 :::
 
 The theorem fails over $\mathbb{R}$, for example for $J = (x^2 + y^2 + 1)$, where $V(J) = \emptyset$. For any field $k$ it holds in a changed form. If $f \in P$ vanishes at every zero of $J$ in $\overline{k}^n$, then $f \in \operatorname{rad}(J)$. The proof is the same, with part 2 of @cor:nlst-any-field in place of @thm:nlst-weak.
@@ -66,6 +72,9 @@ Let $X = V(S)$. Then $S \subseteq I(X)$, so $V(I(X)) \subseteq V(S) = X$, and $X
 2. This is part 1 of @thm:nlst-weak. A maximal ideal is prime, so it is radical.
 :::
 
+::: lean prop:nlst-varieties
+:::
+
 Over every field, $X \mapsto I(X)$ is injective, and $X$ is irreducible exactly when $I(X)$ is prime, by the same argument. @fig:nlst-dictionary shows four pairs of the dictionary.
 
 ::: figure fig:nlst-dictionary {fig=a7-nlst-dictionary width=0.85}
@@ -79,6 +88,9 @@ A4 wrote each variety as a finite union of irreducible varieties (A4, @prop:noet
 ::: definition def:nlst-coordinate-ring (Coordinate ring)
 Let $k$ be a field and $X \subseteq k^n$ an affine variety. The **coordinate ring** of $X$ is
 $$ k[X] = k[x_1, \dots, x_n]/I(X) . $$
+:::
+
+::: lean def:nlst-coordinate-ring
 :::
 
 Two polynomials have the same class in $k[X]$ exactly when they take the same values on $X$. So $k[X]$ is the ring of the functions $X \to k$ that are given by polynomials. The classes of $x_1, \dots, x_n$ are the coordinate functions, and they generate it. The ring $k[X]$ is a reduced affine algebra, and it is a domain exactly when $X$ is irreducible.

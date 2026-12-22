@@ -38,6 +38,9 @@ $$ \alpha_n + \alpha_1 r + \alpha_2 r^2 + \dots + \alpha_{n-1} r^{n-1} . $$
 Since $0 \leq \alpha_i < r$, the exponents $\alpha_n, \alpha_1, \dots, \alpha_{n-1}$ are the digits of this number in base $r$. So different monomials of $f$ give different degrees. The largest degree $s$ occurs for one monomial only, and its coefficient in $f$ is the constant $c$.
 :::
 
+::: lean lem:nlst-monic
+:::
+
 ::: algorithm alg:nlst-normalize (A linear change that makes $f$ monic in $x_n$)
 Input: a nonzero $f \in \mathbb{Q}[x_1, \dots, x_n]$ of total degree $e$, with $n \leq 4$. Output: integers $c_1, \dots, c_{n-1}$ and the polynomial $g$ that the substitution $x_i \mapsto x_i + c_i x_n$ makes from $f$, with a constant coefficient at $x_n^e$.
 
@@ -72,12 +75,18 @@ $$ 0 = f(b_1 + c_1 a_n, \dots, b_{n-1} + c_{n-1} a_n, a_n) = c\,a_n^e + (\text{t
 with coefficients in $A'$. Dividing by $c$ shows that $a_n$ is integral over $A'$. So $A = A'[a_n]$ is a finite algebra over $A'$. By induction, $A'$ is finite over a polynomial ring $k[y_1, \dots, y_d]$ with $d \leq n - 1$, where the $y_j$ are linear combinations of the $b_i$, hence of the $a_i$. A finite algebra over a finite algebra is finite, so $A$ is finite over $k[y_1, \dots, y_d]$.
 :::
 
+::: lean thm:nlst-noether-normalization
+:::
+
 ::: proposition prop:nlst-finite-field-normalization (Normalization over any field)
 Let $k$ be any field and $A = k[a_1, \dots, a_n]$ an affine algebra with $A \neq 0$. There are $y_1, \dots, y_d \in A$ with $0 \leq d \leq n$ that are algebraically independent over $k$, such that $A$ is a finite algebra over $k[y_1, \dots, y_d]$.
 :::
 
 ::: proof
 Repeat the proof of the theorem with part 2 of @lem:nlst-monic. In the induction step put $b_i = a_i - a_n^{r^i}$ for $i < n$. The relation $f(a_1, \dots, a_n) = 0$ becomes an equation for $a_n$ with coefficients in $A' = k[b_1, \dots, b_{n-1}]$ and a nonzero constant leading coefficient $c$. Its degree $s$ in $a_n$ is positive, since $c \neq 0$ in $A$. The rest is unchanged, except that the $y_j$ are polynomials in the $a_i$ and need not be linear.
+:::
+
+::: lean prop:nlst-finite-field-normalization
 :::
 
 ::: example ex:nlst-f2 (No linear normalization over $\mathbb{F}_2$)
@@ -94,6 +103,9 @@ is onto, and every point of $k^d$ has only finitely many preimages.
 
 ::: proof
 The field $k$ is infinite (if it were finite, $1 + \prod_{c \in k}(x - c)$ would have no root in $k$, against A5, @def:aclo-closed). By @thm:nlst-noether-normalization, $A = k[X]$ is finite over a polynomial ring $P' = k[y_1, \dots, y_d]$, where $y_j$ is the class of a linear form $\ell_j$. Let $b \in k^d$, and let $\mathfrak{n}_b \subseteq P'$ be its maximal ideal. The points $a \in X$ are the maximal ideals of $A$, and the maximal ideal of $a$ meets $P'$ in the polynomials that vanish at $\pi(a)$. So the points over $b$ are the maximal ideals of $A$ that lie over $\mathfrak{n}_b$. By @thm:intx-lying-over there is a prime of $A$ over $\mathfrak{n}_b$, and it is maximal by @prop:intx-field. So $\pi$ is onto. The maximal ideals over $\mathfrak{n}_b$ are the maximal ideals of $A/\mathfrak{n}_b A$. This is a finite algebra over $P'/\mathfrak{n}_b = k$, so it has finitely many maximal ideals, by @prop:nart-finite-algebra.
+:::
+
+::: lean prop:nlst-projection
 :::
 
 ::: check chk:nlst-normalization

@@ -10235,6 +10235,86 @@
   home: N11/02-sobolev-embeddings/07-esm-limit
   prerequisites: [riesz-potential]
   mathlib: none
+- id: unbounded-operator
+  term:
+    en: unbounded operator
+    vi: toán tử không bị chặn
+  forms:
+    en: [unbounded operators]
+    vi: [các toán tử không bị chặn]
+  home: N12/01-unbounded-operators/02-ubd-domains
+  prerequisites: [hilbert-space, linear-map, subspace, bounded-operator]
+  mathlib: LinearPMap
+- id: densely-defined-operator
+  term:
+    en: densely defined operator
+    vi: toán tử có miền xác định trù mật
+  forms:
+    en: [densely defined operators, densely defined]
+    vi: [các toán tử có miền xác định trù mật, có miền xác định trù mật]
+  home: N12/01-unbounded-operators/02-ubd-domains
+  prerequisites: [unbounded-operator, dense-subset]
+  mathlib: none
+- id: graph-norm
+  term:
+    en: graph norm
+    vi: chuẩn đồ thị
+  forms:
+    en: [graph norms]
+    vi: [các chuẩn đồ thị]
+  home: N12/01-unbounded-operators/03-ubd-closed
+  prerequisites: [unbounded-operator, closed-operator, graph-of-function]
+  mathlib: none
+- id: closable-operator
+  term:
+    en: closable operator
+    vi: toán tử đóng hóa được
+  forms:
+    en: [closable operators, closable]
+    vi: [các toán tử đóng hóa được, đóng hóa được]
+  home: N12/01-unbounded-operators/04-ubd-closable
+  prerequisites: [unbounded-operator, closed-operator]
+  mathlib: LinearPMap.IsClosable
+- id: operator-closure
+  term:
+    en: closure of an operator
+    vi: bao đóng của toán tử
+  forms:
+    en: [closure of the operator, closures of operators]
+    vi: [bao đóng của các toán tử]
+  home: N12/01-unbounded-operators/04-ubd-closable
+  prerequisites: [closable-operator, closure]
+  mathlib: LinearPMap.closure
+- id: operator-core
+  term:
+    en: core of an operator
+    vi: lõi của toán tử
+  forms:
+    en: [operator core, operator cores, core of the operator]
+    vi: [lõi của các toán tử]
+  home: N12/01-unbounded-operators/04-ubd-closable
+  prerequisites: [operator-closure, graph-norm]
+  mathlib: LinearPMap.HasCore
+- id: spectrum-closed-operator
+  term:
+    en: spectrum of a closed operator
+    vi: phổ của toán tử đóng
+  forms:
+    en: [spectra of closed operators]
+    vi: [phổ của các toán tử đóng]
+  home: N12/01-unbounded-operators/05-ubd-spectrum
+  prerequisites: [closed-operator, spectrum-of-operator, resolvent-set, resolvent-of-operator]
+  mathlib: none
+- id: essential-range
+  term:
+    en: essential range
+    vi: miền giá trị cốt yếu
+  forms:
+    en: [essential ranges]
+    vi: [các miền giá trị cốt yếu]
+  home: N12/01-unbounded-operators/06-ubd-multiplication
+  prerequisites: [measure-zero, almost-everywhere, essential-supremum]
+  mathlib: none
 # N11 Elliptic Equations, Chapter 3
 - id: divergence-form-operator
   term:
@@ -10850,4 +10930,84 @@
     vi: [định lý của David và Journé]
   home: N13/04-singular-integrals/08-hcz-vector
   prerequisites: [calderon-zygmund-operator]
+  mathlib: none
+- id: rademacher-functions
+  term:
+    en: Rademacher functions
+    vi: các hàm Rademacher
+  forms:
+    en: [Rademacher function]
+    vi: [hàm Rademacher]
+  home: N13/05-littlewood-paley/02-hlp-khinchin
+  prerequisites: [lebesgue-measure]
+  mathlib: none
+- id: khinchin-inequality
+  term:
+    en: "Khinchin's inequality"
+    vi: bất đẳng thức Khinchin
+  forms:
+    en: [inequality of Khinchin]
+    vi: [bất đẳng thức của Khinchin]
+  home: N13/05-littlewood-paley/02-hlp-khinchin
+  prerequisites: [rademacher-functions]
+  mathlib: none
+- id: littlewood-paley-decomposition
+  term:
+    en: Littlewood-Paley decomposition
+    vi: phân tích Littlewood-Paley
+  forms:
+    en: [Littlewood-Paley decompositions]
+    vi: [các phân tích Littlewood-Paley]
+  home: N13/05-littlewood-paley/03-hlp-decomposition
+  prerequisites: [schwartz-space, fourier-multiplier]
+  mathlib: none
+- id: square-function
+  term:
+    en: square function
+    vi: hàm bình phương
+  forms:
+    en: [square functions]
+    vi: [các hàm bình phương]
+  home: N13/05-littlewood-paley/03-hlp-decomposition
+  prerequisites: [littlewood-paley-decomposition]
+  mathlib: none
+- id: littlewood-paley-theorem
+  term:
+    en: Littlewood-Paley theorem
+    vi: định lý Littlewood-Paley
+  forms:
+    en: [theorem of Littlewood and Paley]
+    vi: [định lý của Littlewood và Paley]
+  home: N13/05-littlewood-paley/03-hlp-decomposition
+  prerequisites: [square-function]
+  mathlib: none
+- id: fefferman-stein-vector-inequality
+  term:
+    en: vector-valued maximal inequality
+    vi: bất đẳng thức cực đại giá trị vectơ
+  forms:
+    en: [vector-valued maximal inequalities]
+    vi: [các bất đẳng thức cực đại giá trị vectơ]
+  home: N13/05-littlewood-paley/05-hlp-vector-maximal
+  prerequisites: [hardy-littlewood-maximal-function]
+  mathlib: none
+- id: bernstein-inequality-band
+  term:
+    en: "Bernstein's inequality for band-limited functions"
+    vi: bất đẳng thức Bernstein cho hàm có băng tần giới hạn
+  forms:
+    en: []
+    vi: []
+  home: N13/05-littlewood-paley/07-hlp-norms
+  prerequisites: [fourier-transform]
+  mathlib: none
+- id: lacunary-sequence
+  term:
+    en: lacunary sequence
+    vi: dãy thưa
+  forms:
+    en: [lacunary sequences]
+    vi: [các dãy thưa]
+  home: N13/05-littlewood-paley/08-hlp-lacunary
+  prerequisites: [fourier-series]
   mathlib: none

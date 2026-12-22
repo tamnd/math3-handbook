@@ -21,6 +21,9 @@ The module $N$ is finitely generated, by A4, @prop:noeth-fg-module. Apply the de
 3. Take $M = A$. In part 1, $1 - r \neq 0$ since $1 \notin I$. In a domain $(1 - r)N = 0$ then gives $N = 0$.
 :::
 
+::: lean thm:acmp-krull-intersection
+:::
+
 Part 2 is the statement usually called the **Krull intersection theorem**. Part 3 has the same proof for a module $M$ over a domain in which $ax = 0$ implies $a = 0$ or $x = 0$. Some condition on $I$ is needed. In $\mathbb{Z}/6$ with $I = (3)$, the intersection is $N = (3)$, and $r = 3$ satisfies $(1 - 3) \cdot 3 = -6 = 0$. The completion of $\mathbb{Z}/6$ at $(3)$ is $\mathbb{Z}/3$, so it forgets $N$.
 
 ::: corollary cor:acmp-embeds (A Noetherian local ring embeds in its completion)
@@ -33,6 +36,9 @@ Let $A$ be a Noetherian local ring with maximal ideal $\mathfrak{m}$, and let $\
 
 ::: proof
 Part 1 is part 2 of the theorem, since the kernel is $\bigcap \mathfrak{m}^nM$. For part 2 apply the theorem to $M/N$, whose submodule $\mathfrak{m}^n(M/N)$ is $(N + \mathfrak{m}^nM)/N$. For part 3 let $a \in J\hat{A} \cap A$. The map $\hat{A} \to A/\mathfrak{m}^n$ sends $J\hat{A}$ to $(J + \mathfrak{m}^n)/\mathfrak{m}^n$. So $a \in J + \mathfrak{m}^n$ for all $n$, and $a \in J$ by part 2.
+:::
+
+::: lean cor:acmp-embeds
 :::
 
 Part 3 lets us decide in $\hat{A}$ whether an element of $A$ lies in an ideal, where computations with power series are possible.
