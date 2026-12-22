@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:lcc-induced
 1. The identity. By rule 4, $(\nabla_X \mathrm{id})(s) = \nabla_X s - \nabla_X s = 0$.
 2. $(\nabla_{\partial_i} dx^k)(\partial_j) = \partial_i(\delta^k_j) - dx^k(\Gamma^l_{ij} \partial_l) = -\Gamma^k_{ij}$. So $\nabla_{\partial_i} dx^k = -\Gamma^k_{ij} \, dx^j$.
-3. $P_c$ is orthogonal by @prop:lcc-metric. Take an oriented orthonormal frame along $c$ that has the same value at both ends. In it the determinant of the transport from $c(a)$ to $c(t)$ is continuous in $t$, is $\pm 1$, and starts at $1$. So $\det P_c = 1$.
+3. $P_c$ is orthogonal by @prop:lcc-metric. Take an oriented orthonormal frame along $c$. In it the determinant of the transport from $c(a)$ to $c(t)$ is continuous in $t$, is $\pm 1$, and starts at $1$. So it is $1$ at the end. The two frames at $c(a) = c(b)$ differ by a map of determinant $1$, so $\det P_c = 1$.
 :::
 
 ::: answer chk:lcc-curvature
@@ -88,7 +88,7 @@ The first is a connection, since $\langle X, Y \rangle \partial_x$ is linear ove
 ::: solution exr:lcc-stereographic-frame
 1. Write $\theta^1 = e^u dx$ and $\theta^2 = e^u dy$ with $u = \log 2 - \log(1 + x^2 + y^2)$. Then $d\theta^1 = -u_y e^u \, dx \wedge dy$ and $d\theta^2 = u_x e^u \, dx \wedge dy$. The form $\omega^2_1 = u_x \, dy - u_y \, dx$ satisfies @eq:lcc-cartan-first. So
 $$ \omega^2_1 = \frac{2(y \, dx - x \, dy)}{1 + x^2 + y^2} , \qquad d\omega^2_1 = (u_{xx} + u_{yy}) \, dx \wedge dy = -\frac{4 \, dx \wedge dy}{(1 + x^2 + y^2)^2} = -\theta^1 \wedge \theta^2 . $$
-2. Suppose that a frame exists on all of $S^2$. Then $\omega^2_1$ is a $1$-form on $S^2$, and $\int_{S^2} d\omega^2_1 = 0$ by @thm:stk-stokes. But $\theta^1 \wedge \theta^2$ is $\pm$ the area form with a constant sign. So the integral is $\pm 4\pi$, a contradiction.
+2. By @eq:lcc-sphere-curvature, $d\omega^2_1 = \Omega^2_1 = -\theta^1 \wedge \theta^2$ for each orthonormal frame, since a change of the orientation changes both sides by the factor $-1$. Suppose that a frame exists on all of $S^2$. Then $\omega^2_1$ is a $1$-form on $S^2$, and $\int_{S^2} d\omega^2_1 = 0$ by @thm:stk-stokes. But $\theta^1 \wedge \theta^2$ is $\pm$ the area form with a constant sign. So the integral is $\pm 4\pi$, a contradiction.
 :::
 
 ::: solution exr:lcc-critical-hessian
@@ -129,35 +129,35 @@ Use the coordinates $(\sigma, \tau)$ on the plane of the square, with $p = (0, 0
 $$ \Omega(\partial_\sigma, \partial_\tau) = -\partial_\tau \big( \omega(\partial_\sigma) \big) , \qquad \omega(\partial_\sigma)(\sigma, \tau) = -\int_0^\tau \Omega(\partial_\sigma, \partial_\tau)(\sigma, \tau') \, d\tau' . $$
 So on the side $\tau = t$ we have $\omega(\partial_\sigma) = -t \, \Omega_p(X, Y)$ up to terms of the second order. Transport along the first two sides and along the last one is the identity in this frame. On the third side the curve has the velocity $-\partial_\sigma$, so $\dot{y} = \omega(\partial_\sigma) y$ for the time $s$. This gives $y \mapsto y - st \, \Omega_p(X, Y) y$ up to terms of the third order.
 
-The other direction gives the inverse map, $1 + st \, R(X, Y)$ up to the third order. On the sphere with $X = \partial_\varphi$ and $Y = \partial_\theta$, @eq:lcc-sphere-curvature gives $e_1 \mapsto e_1 + st \sin\varphi \, e_2$. This is the turn of @fig:lcc-loop.
+The other direction gives the inverse map, $1 + st \, R(X, Y)$ up to the third order. For the first direction, on the sphere with $X = \partial_\varphi$ and $Y = \partial_\theta$, @eq:lcc-sphere-curvature gives $e_1 \mapsto e_1 + st \sin\varphi \, e_2$. This is the turn of @fig:lcc-loop.
 :::
 
 ::: solution exr:lcc-lie-group
 1. For left-invariant fields $\langle Y, Z \rangle$ is constant, and $c \langle [X, Y], Z \rangle + c \langle Y, [X, Z] \rangle = 0$, as in the proof of @prop:lcc-biinvariant. So $\nabla^c$ is metric. The torsion is $c[X, Y] - c[Y, X] - [X, Y] = (2c - 1)[X, Y]$.
 2. By Jacobi's identity $[X, [Y, Z]] - [Y, [X, Z]] = [[X, Y], Z]$. So
 $$ R(X, Y) Z = c^2 [[X, Y], Z] - c[[X, Y], Z] = (c^2 - c) [[X, Y], Z] . $$
-It vanishes for every $G$ exactly if $c = 0$ or $c = 1$. For $c = \frac{1}{2}$ it is $-\frac{1}{4} [[X, Y], Z]$.
+It vanishes for $c = 0$ and $c = 1$. For no other $c$ does it vanish on every $G$, since $[[X, Y], Z] \ne 0$ for some $X, Y, Z$ on $\mathrm{SU}(2)$. For $c = \frac{1}{2}$ it is $-\frac{1}{4} [[X, Y], Z]$.
 3. For $c = 0$ a basis of left-invariant fields is parallel. For $c = 1$ take right-invariant fields. Let $Z = h^j E_j$ with left-invariant $E_j$, and let $X$ be left-invariant. Then $\nabla^1_X Z = (Xh^j) E_j + h^j [X, E_j] = [X, Z]$. This is $0$ for a right-invariant $Z$, because the flows of $X$ and $Z$ are right and left multiplications, which commute.
 :::
 
 ::: solution exr:lcc-ambrose-singer
 1. The bundle $F^*E$ over the square is trivial, with a connection form $\omega$. Transport around the boundary is $e^{-\int \omega}$ over the boundary, and $\int_{\partial} \omega = \int F^* \Omega$ by the theorem of Stokes. Three sides are constant curves with the transport $1$. So $P_c^{\pm 1} = \exp \int F^*\Omega$, where the sign depends on the direction of the top side.
-2. A curve from $q$ followed after $c$ is a curve from $p$. This gives the first claim. So the spaces $\mathfrak{h}_q$ form a subbundle of $\operatorname{End} E$ that transport keeps. By @prop:lcc-from-transport, $\nabla_X$ maps its sections to its sections. So for a section $A$ of it the curvature of $\operatorname{End} E$ gives $[R(X, Y), A]$, by rule 4 of @prop:lcc-induced, with values in the subbundle. So $[R(u, v), A] \in \mathfrak{h}_q$ for $A \in \mathfrak{h}_q$. Conjugate by $P_c$: then $[P_c^{-1} R(u, v) P_c, A] \in \mathfrak{h}_p$ for $A \in \mathfrak{h}_p$.
-3. Take the frame of @exr:lcc-small-square for the connection on $F^*E$, on the coordinates $(\sigma, \tau) \in [0, 1]^2$. In it $\omega(\partial_\tau) = 0$ and $\omega(\partial_\sigma) = -\int_0^\tau \Omega(\partial_\sigma, \partial_\tau) \, d\tau'$. The frame is carried from $p$ along curves, so in the frame each value of $\Omega$ is a map $P^{-1} R(u, v) P \in \mathfrak{h}_p$. So $\omega(\partial_\sigma) \in \mathfrak{h}_p$. On the top side the transport from $\sigma = 0$ is the matrix $Y(\sigma)$ with $Y' = -\omega(\partial_\sigma) Y$ and $Y(0) = 1$. This curve has the velocity $-\omega(\partial_\sigma) Y$, a right-invariant field with values in $\mathfrak{h}_p$. So it stays in $H$. The sides $\sigma = 0$ and $\sigma = 1$ are constant curves in $M$, and the frame is constant along them. So $P_c = Y(1) \in H$.
-4. Here $\mathfrak{h}_p \subseteq \mathfrak{so}(2)$, which has dimension $1$. If $R = 0$, then $\operatorname{Hol}_p$ is $\{ 1 \}$. If $R \ne 0$ at some point, then $\mathfrak{h}_p = \mathfrak{so}(2)$ and $\operatorname{Hol}_p = \mathrm{SO}(2)$.
+2. A curve from $q$ followed after $c$ is a curve from $p$. This gives the first claim. Carry a basis of $\mathfrak{h}_q$ along the rays from $q$ in a chart. This is a smooth frame of the spaces $\mathfrak{h}_x$ near $q$. So they form a smooth subbundle of $\operatorname{End} E$ that transport keeps. By @prop:lcc-from-transport, $\nabla_X$ maps its sections to its sections. So for a section $A$ of it the curvature of $\operatorname{End} E$ gives $[R(X, Y), A]$, by rule 4 of @prop:lcc-induced, with values in the subbundle. So $[R(u, v), A] \in \mathfrak{h}_q$ for $A \in \mathfrak{h}_q$. Conjugate by $P_c$: then $[P_c^{-1} R(u, v) P_c, A] \in \mathfrak{h}_p$ for $A \in \mathfrak{h}_p$.
+3. Take the frame of @exr:lcc-small-square for the connection on $F^*E$, on the coordinates $(\sigma, \tau) \in [0, 1]^2$. In it $\omega(\partial_\tau) = 0$ and $\omega(\partial_\sigma) = -\int_0^\tau \Omega(\partial_\sigma, \partial_\tau) \, d\tau'$. The frame is carried from $p$ along curves, so in the frame each value of $\Omega$ is a map $P^{-1} R(u, v) P \in \mathfrak{h}_p$. So $\omega(\partial_\sigma) \in \mathfrak{h}_p$. On the top side the transport from $\sigma = 0$ is the matrix $Y(\sigma)$ with $Y' = -\omega(\partial_\sigma) Y$ and $Y(0) = 1$. By part 2 and @prop:lgp-subalgebra the group $H$ exists: it is the leaf through $1$ of the planes $g \, \mathfrak{h}_p$ (the full proof is in [@lee2013]). The inverse satisfies $(Y^{-1})' = Y^{-1} \omega(\partial_\sigma)$, so its velocity lies in these planes. So $Y^{-1}$ stays in the leaf $H$, and so does $Y$. The sides $\sigma = 0$ and $\sigma = 1$ are constant curves in $M$, and the frame is constant along them. So $P_c = Y(1) \in H$.
+4. Part 3 also covers a piecewise smooth curve. A change of the parameter that stops at the corners makes it smooth, and $P_c$ stays the same. Here $\mathfrak{h}_p \subseteq \mathfrak{so}(2)$, which has dimension $1$. If $R = 0$, then $\operatorname{Hol}_p$ is $\{ 1 \}$. If $R \ne 0$ at some point, then $\mathfrak{h}_p = \mathfrak{so}(2)$ and $\operatorname{Hol}_p = \mathrm{SO}(2)$.
 :::
 
 ::: solution exr:lcc-weyl
 1. Put $X \langle Y, Z \rangle = \langle \nabla^\varphi_X Y, Z \rangle + \langle Y, \nabla^\varphi_X Z \rangle - 2\varphi(X) \langle Y, Z \rangle$ in the proof of @thm:lcc-levi-civita. It works with $X \langle Y, Z \rangle + 2\varphi(X) \langle Y, Z \rangle$ in place of $X \langle Y, Z \rangle$. As in @exr:lcc-conformal the result is
 $$ \nabla^\varphi_X Y = \nabla_X Y + \varphi(X) Y + \varphi(Y) X - \langle X, Y \rangle \varphi^\sharp , $$
 where $\varphi^\sharp$ is the field with $\langle \varphi^\sharp, Z \rangle = \varphi(Z)$. Conversely this connection has both properties.
-2. For parallel $V$ and $W$ along $c$, $\frac{d}{dt} \langle V, W \rangle = -2\varphi(c') \langle V, W \rangle$. So all inner products are multiplied by $e^{-2\int_c \varphi}$. Angles stay, and lengths are multiplied by $e^{-\int_c \varphi}$.
+2. For parallel $V$ and $W$ along $c$, $\frac{d}{dt} \langle V, W \rangle = -2\varphi(c') \langle V, W \rangle$. So all inner products are multiplied by $e^{-2\int_c \varphi}$. Angles stay, and lengths are multiplied by $e^{-\int_c \varphi}$. Conversely, let transport for $\nabla'$ multiply $g$ by a factor. By @prop:lcc-from-transport for the section $g$ of $T^*M \otimes T^*M$, $\nabla'_X g = \mu(X) \, g$ with a number $\mu(X)$ at each point. In an orthonormal frame $\mu(X) = \frac{1}{n} \sum_i (\nabla'_X g)(e_i, e_i)$, so $\mu$ is a smooth $1$-form. By part 1, $\nabla' = \nabla^\varphi$ with $\varphi = -\frac{1}{2} \mu$. No other $\varphi$ is possible, since $\nabla^\varphi g$ determines $\varphi$.
 3. $\nabla^\varphi_X(e^{2u} g) = (2Xu - 2\varphi(X)) \, e^{2u} g$. So the form is $\varphi - du$, and $d(\varphi - du) = d\varphi$.
 4. If $d\varphi = 0$, then $\varphi = du$ near each point. By part 3 the form that belongs to $e^{2u} g$ is $0$. So $\nabla^\varphi$ is metric for $e^{2u} g$ and has no torsion. Conversely, if $\nabla^\varphi$ is the connection of $e^{2u} g$, then $\varphi - du = 0$ there.
 :::
 
 ::: solution exr:lcc-ellipsoid
-1. With $400$ steps the two numbers agree to six decimals.
+1. With $300$ steps the two numbers agree to six decimals.
 
 | $p$ | Angle | $p$ | Angle |
 | --- | --- | --- | --- |
@@ -167,7 +167,9 @@ where $\varphi^\sharp$ is the field with $\langle \varphi^\sharp, Z \rangle = \v
 | 1.2 | 0.656210 | 2.2 | 0.380879 |
 | 1.4 | 0.847387 | 2.4 | 0.229550 |
 
-2. It is largest for $p = 1.6$. The curvature of the ellipsoid is largest at the ends of the longest axis, at $\varphi = \pi/2 = 1.571$ and $\theta = 0$ or $\theta = \pi$. There $K = 2^2/(1.5^2 \cdot 1^2) = 1.778$. The curve with $p = 1.6$ is the one nearest to such a point.
+2. It is largest for $p = 1.6$. The curvature of the ellipsoid is largest at the ends of the longest axis, at $\varphi = \pi/2 = 1.571$ and $\theta = 0$ or $\theta = \pi$. There $K = 2^2/(1.5^2 \cdot 1^2) = 1.778$. For the integral you need more, since $dA$ also changes. On this ellipsoid
+$$ K \, dA = \frac{\sin\varphi}{3h^3} \, d\varphi \, d\theta , \qquad h^2 = \sin^2\varphi \Big( \frac{\cos^2\theta}{4} + \frac{\sin^2\theta}{2.25} \Big) + \cos^2\varphi . $$
+For each $\theta$ the first factor is symmetric about $\varphi = \pi/2$ and falls on both sides, since $\sin\varphi$ falls and $h$ grows. The ten discs differ only by a shift in $\varphi$. So the disc with $p$ nearest to $\pi/2$ has the largest angle, and this is $p = 1.6$.
 :::
 
 ::: solution exr:lcc-lean

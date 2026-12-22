@@ -60,7 +60,7 @@ The error of the program for one round of the circle at $60^\circ$ on the sphere
 
 ## Two tests
 
-On a surface, transport around the boundary of a disc turns each vector by $\int K \, dA$ (@thm:lgb-holonomy). On the sphere this is @eq:lcc-latitude-angle. On the ellipsoid of @fig:lcc-transport take the curves $(\varphi, \theta) = (1.2 + r \cos t, \, 0.5 + r \sin t)$. The program computes the angle by transport with $400$ steps, and the integral of $K$ over the disc by a separate sum.
+On an oriented surface, transport around the positively oriented boundary of a simple region turns each vector by $\int K \, dA$, up to multiples of $2\pi$ (@thm:lgb-holonomy). On the sphere this is @eq:lcc-latitude-angle. On the ellipsoid of @fig:lcc-transport take the curves $(\varphi, \theta) = (1.2 + r \cos t, \, 0.5 + r \sin t)$. The program computes the angle by transport with $300$ steps, and the integral of $K$ over the disc by a separate sum.
 
 | $r$ | Angle by transport | Integral of $K$ |
 | --- | --- | --- |

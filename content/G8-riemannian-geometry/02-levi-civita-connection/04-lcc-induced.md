@@ -65,5 +65,5 @@ $$ \omega = \frac{\bar{z} \, dz}{1 + |z|^2} . $$ {#eq:lcc-tautological-form}
 ::: check chk:lcc-induced
 1. Let $\nabla$ be a connection on $E$. Which section of $\operatorname{End} E$ is always parallel?
 2. Compute $\nabla(dx^k)$ on $T^*M$ from the Christoffel symbols of a connection on $TM$.
-3. Let $c$ be a closed curve in an oriented surface, and let $\nabla$ be a metric connection on the tangent bundle. Why is $P_c$ a rotation?
+3. Let $c$ be a closed curve in an oriented surface with a Riemannian metric, and let $\nabla$ be a metric connection on the tangent bundle. Why is $P_c$ a rotation?
 :::

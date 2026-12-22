@@ -18,7 +18,7 @@ Let $\nabla$ be a connection on $E \to M$, and let $c \colon I \to M$ be a smoot
 The map $D_t$ is the **covariant derivative along a curve**.
 
 ::: proof
-Uniqueness. By rule 1 and a bump function on $I$, as in @lem:lcc-local, the value $(D_t s)(t_0)$ depends only on $s$ near $t_0$. Take a frame $s_1, \dots, s_r$ of $E$ near $c(t_0)$ with the connection forms $\omega^i_j$, and write $s(t) = y^j(t) \, s_j(c(t))$. The rules force
+Uniqueness. By rule 1 and a bump function on $I$, as in @lem:lcc-local, the value $(D_t s)(t_0)$ depends only on $s$ near $t_0$. Take a frame $s_1, \dots, s_r$ of $E$ near $c(t_0)$ with the connection forms $\omega^i_j$, and write $s(t) = y^j(t) \, s_j(c(t))$ for $t$ near $t_0$. The curve may leave the domain of the frame. So multiply each $s_j$ by a bump function on $M$ that is $1$ near $c(t_0)$, and use rule 2 for the product. Near $t_0$ the rules force
 $$ D_t s = \big( \dot{y}^i + \omega^i_j(c'(t)) \, y^j \big) \, s_i(c(t)) . $$ {#eq:lcc-along-curve}
 
 Existence. On an interval that $c$ maps into the domain of a frame, define $D_t s$ by @eq:lcc-along-curve. It is additive, and rule 1 is the product rule. Rule 2 is @eq:lcc-local-formula and the chain rule. On the intersection of two such intervals the definitions agree, by uniqueness.
@@ -31,7 +31,7 @@ The curve may stand still. Along a constant curve, $s$ is a curve in one vector 
 ## Parallel transport
 
 ::: definition def:lcc-parallel (Parallel section)
-A **parallel section** along $c$ is a section $s$ along $c$ with $D_t s = 0$. A section $s$ of $E$ over an open set is parallel when $\nabla_X s = 0$ for each vector field $X$.
+A **parallel section** along $c$ is a section $s$ along $c$ with $D_t s = 0$. Along a piecewise smooth curve it is a continuous section that is parallel on each smooth piece. A section $s$ of $E$ over an open set is parallel when $\nabla_X s = 0$ for each vector field $X$.
 :::
 
 ::: figure fig:lcc-transport {fig=g8-lcc-transport width=1.0}
@@ -50,7 +50,7 @@ The matrix is continuous on a compact interval, so the right side is Lipschitz i
 A linear combination of solutions is a solution, so $P_c$ is linear. Transport along the reversed curve is the inverse of $P_c$, since $s(a + b - t)$ is parallel along it.
 :::
 
-The map $P_c$ is parallel transport along $c$, as for surfaces in G3 (@def:geo-parallel-transport). A change of the parameter multiplies both sides of @eq:lcc-parallel-equation by the same factor, so $P_c$ depends only on the path and its direction. If $c$ is followed by $c_1$, the transport along both is $P_{c_1} P_c$. The solution depends smoothly on parameters in the coefficients (@lem:vff-smooth-dependence).
+The map $P_c$ is parallel transport along $c$, as for surfaces in G3 (@def:geo-parallel-transport). A change of the parameter multiplies both sides of @eq:lcc-parallel-equation by the same factor, so $P_c$ depends only on the path and its direction. If $c$ is followed by $c_1$, the transport along both is $P_{c_1} P_c$. The solution depends smoothly on parameters in the coefficients. To see this, add $t$ and the parameters as unknowns with the derivatives $1$ and $0$. Then @eq:lcc-parallel-equation becomes a vector field, and its flow is smooth on an open domain (@thm:vff-fundamental-flows). The equation is linear, so each solution reaches the end of the interval, and the domain contains all these times.
 
 ::: proposition prop:lcc-from-transport (The connection from its transport)
 Let $c$ be a smooth curve with $c(0) = p$ and $c'(0) = v$, and let $P_t$ be the transport along $c$ from $E_p$ to $E_{c(t)}$. For each section $s$ of $E$ near $p$

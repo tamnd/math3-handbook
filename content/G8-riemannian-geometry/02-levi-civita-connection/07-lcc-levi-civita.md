@@ -80,6 +80,12 @@ Let $g' = e^{2u} g$. In @eq:lcc-koszul the derivatives of the factor $e^{2u}$ gi
 $$ \nabla'_X Y = \nabla_X Y + (Xu) Y + (Yu) X - \langle X, Y \rangle \operatorname{grad} u . $$ {#eq:lcc-conformal}
 Here the inner product and the gradient belong to $g$. @exr:lcc-conformal asks for the details.
 
+::: example ex:lcc-conformal-half-plane (The half-plane from the flat metric)
+Let $g = dx^2 + dy^2$ on $y > 0$ and $u = -\log y$, so $g' = (dx^2 + dy^2)/y^2$. Then $\nabla_{\partial_i} \partial_j = 0$, $\partial_x u = 0$, $\partial_y u = -1/y$ and $\operatorname{grad} u = -\frac{1}{y} \partial_y$. So @eq:lcc-conformal gives
+$$ \nabla'_{\partial_x} \partial_x = \frac{1}{y} \partial_y , \qquad \nabla'_{\partial_x} \partial_y = -\frac{1}{y} \partial_x , \qquad \nabla'_{\partial_y} \partial_y = -\frac{2}{y} \partial_y + \frac{1}{y} \partial_y = -\frac{1}{y} \partial_y . $$
+These are the symbols @eq:lcc-half-plane-gamma.
+:::
+
 ::: pitfall pit:lcc-torsion-frame
 In a frame that does not come from a chart, no torsion does not mean symmetric symbols. For an orthonormal frame $\nabla_{e_i} e_j - \nabla_{e_j} e_i = [e_i, e_j]$, and the bracket need not vanish. Use @eq:lcc-christoffel only for coordinate fields.
 :::

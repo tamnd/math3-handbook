@@ -256,6 +256,8 @@ symbols:
         meaning: the polydisc of radius r about 0 in C^n, as P_r
       - scope: N8/12-applications-to-differential-equations
         meaning: the Poisson kernel for the half-plane, P_y(x) = y/(pi (x^2 + y^2))
+      - scope: G8/02-levi-civita-connection
+        meaning: parallel transport along a curve c for a connection on a vector bundle, as P_c
       - scope: N9/07-separation-eigenfunctions
         meaning: the Legendre polynomial of degree l, as P_l
       - scope: N9/11-fourier-fundamental
@@ -3877,6 +3879,8 @@ symbols:
         meaning: the triangular graph T(m), the line graph of the complete graph K_m
       - scope: A7/10-valuations-dedekind
         meaning: the torsion submodule of a module M over a domain, as T(M)
+      - scope: G8/02-levi-civita-connection
+        meaning: the torsion of a connection on the tangent bundle, T(X, Y) = nabla_X Y - nabla_Y X - [X, Y]
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)

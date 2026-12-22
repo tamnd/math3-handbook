@@ -21,7 +21,7 @@ Let $\nabla$ be a connection on $\pi \colon E \to M$ with $n = \dim M$.
 :::
 
 ::: proof
-Work over a frame, with the coordinates $y^i$ on the fibres and $\eta = dy + \omega y$ as in @eq:lcc-eta. By @eq:lcc-along-curve a section along a curve is parallel exactly if $\eta$ vanishes on its velocity. So $H_e = \ker \eta_e$, and this gives 2. On $V_e$ the map $\eta$ is $\dot{y} \mapsto \dot{y}$, the identity of $E_p$. So $\eta_e$ is onto, its kernel has dimension $n$, and it is a complement of $V_e$. This is 1. The vertical part of a vector is its value under $\eta$. By @eq:dfm-invariant-formula and @eq:lcc-d-eta, $\eta([X^h, Y^h]) = -d\eta(X^h, Y^h) = -\Omega(X, Y) \, y$, because $\eta$ vanishes on $X^h$ and $Y^h$. This is 3.
+Work over a frame, with the coordinates $y^i$ on the fibres and $\eta = dy + \omega y$ as in @eq:lcc-eta. By @eq:lcc-along-curve a section along a curve is parallel exactly if $\eta$ vanishes on its velocity. So $H_e \subseteq \ker \eta_e$. On $V_e$ the map $\eta$ is $\dot{y} \mapsto \dot{y}$, the identity of $E_p$. So $\eta_e$ is onto, its kernel has dimension $n$, and it is a complement of $V_e$. Conversely, let $w \in \ker \eta_e$. Take a curve with the velocity $d\pi(w)$ at $p$ and the parallel section along it through $e$, with the velocity $w'$. Then $w - w'$ is vertical and in $\ker \eta_e$, so $w = w' \in H_e$. Hence $H_e = \ker \eta_e$, and this gives 1 and 2. The vertical part of a vector is its value under $\eta$. By @eq:dfm-invariant-formula and @eq:lcc-d-eta, $\eta([X^h, Y^h]) = -d\eta(X^h, Y^h) = -\Omega(X, Y) \, y$, because $\eta$ vanishes on $X^h$ and $Y^h$. The lifts of the fields of a frame of $TM$ span $H$ near each point. So $H$ is involutive exactly if all these values are $0$. This is 3.
 :::
 
 ## Holonomy
@@ -48,6 +48,8 @@ Over a connected open set $U$ with a parallel frame, a section is parallel exact
 
 Let $M$ be connected, let $q \colon \tilde{M} \to M$ be its universal cover (@thm:covr-universal), and choose $\tilde{p}$ over $p$. By @thm:covr-deck-group each $\gamma = [c] \in \pi_1(M, p)$ gives a deck transformation, which we write $x \mapsto \gamma x$. It takes $\tilde{p}$ to the end of the lift of $c$ from $\tilde{p}$. Let $\rho \colon \pi_1(M, p) \to \mathrm{GL}(r)$ be a homomorphism. The group acts on $\tilde{M} \times \mathbb{R}^r$ by
 $$ \gamma \cdot (x, v) = (\gamma x, \rho(\gamma) v) , \qquad E_\rho = (\tilde{M} \times \mathbb{R}^r) / \pi_1(M, p) . $$ {#eq:lcc-flat-bundle}
+
+Transport needs a piecewise smooth curve. Each path is homotopic with fixed ends to such a curve: divide it into finitely many pieces that lie in balls of charts, and replace each piece by a segment in its chart. So we take piecewise smooth curves in all homotopy classes below.
 
 ::: theorem thm:lcc-flat-bundles (Flat bundles)
 Let $M$ be connected and $p \in M$.

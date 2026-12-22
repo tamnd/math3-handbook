@@ -26,7 +26,7 @@ Prove @prop:lcc-metric.
 In stereographic coordinates the round metric is $4(dx^2 + dy^2)/(1 + x^2 + y^2)^2$.
 
 1. Find $\omega^2_1$ for the frame with $\theta^1 = 2 \, dx/(1 + x^2 + y^2)$ and $\theta^2 = 2 \, dy/(1 + x^2 + y^2)$, and compute $d\omega^2_1$.
-2. For each orthonormal frame of the sphere $d\omega^2_1 = \pm \, \theta^1 \wedge \theta^2$ with a constant sign. Conclude that $S^2$ has no orthonormal frame on the whole sphere.
+2. Show that $d\omega^2_1 = -\theta^1 \wedge \theta^2$ for each orthonormal frame of the sphere. Conclude that $S^2$ has no orthonormal frame on the whole sphere.
 :::
 
 ::: exercise exr:lcc-critical-hessian {level=2}
@@ -91,7 +91,7 @@ The theorem of Ambrose and Singer [@kobayashinomizu1963, Chapter II, Section 8].
 Weyl's connections [@weyl1918]. Let $\varphi$ be a $1$-form on $(M, g)$.
 
 1. Show that there is exactly one connection $\nabla^\varphi$ with no torsion and $\nabla^\varphi_X g = -2\varphi(X) \, g$. Compute $\nabla^\varphi_X Y - \nabla_X Y$.
-2. Show that transport for $\nabla^\varphi$ keeps angles. By which factor does a length change along a curve $c$?
+2. Show that transport for $\nabla^\varphi$ keeps angles. By which factor does a length change along a curve $c$? Conversely, let $\nabla'$ be a connection with no torsion whose transport along each curve multiplies $g$ by a factor. Show that $\nabla' = \nabla^\varphi$ for exactly one $\varphi$.
 3. Which $1$-form belongs to the same connection and the metric $e^{2u} g$? Show that $d\varphi$ does not change.
 4. Prove that $d\varphi = 0$ exactly if $\nabla^\varphi$ is, near each point, the Levi-Civita connection of a metric $e^{2u} g$.
 :::
