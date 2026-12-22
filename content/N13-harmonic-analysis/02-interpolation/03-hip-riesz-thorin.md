@@ -4,7 +4,7 @@ title: The theorem of Riesz and Thorin
 
 A bound on $\lVert Tf \rVert_q$ is a bound on the numbers $\int (Tf) h \, d\nu$ with $\lVert h \rVert_{q'} \le 1$. By the next lemma, simple functions $h$ are enough.
 
-::: lemma lem:hip-converse (Converse of Hölder's inequality)
+::: lemma lem:hip-converse (Converse of Hölder's inequality) {lean="none: Mathlib has isGreatest_Lp for finite sums, but not this statement for measures"}
 Let $\nu$ be $\sigma$-finite and $1 \le q \le \infty$. Let $g$ be measurable on $Y$ and integrable over each set of finite measure, and suppose that $\big| \int g h \, d\nu \big| \le K \lVert h \rVert_{q'}$ for all $h \in S(\nu)$. Then $\lVert g \rVert_q \le K$.
 :::
 
