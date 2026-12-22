@@ -52,7 +52,7 @@ Let $\operatorname{char} k = 0$.
 :::
 
 ::: figure fig:blw-near {fig=g7-blw-near width=0.85}
-The points of the curve $y^2z^3 = x^5$ that are singular, and their infinitely near points. The number in each circle is the multiplicity $m$, and the number beside it is $m(m - 1)/2$. The sum is $6 = (5 - 1)(5 - 2)/2$.
+The points of the curve $y^2z^3 = x^5$ that are singular, and their infinitely near points. The number in each circle is the multiplicity $m$, and the number above it is $m(m - 1)/2$. The sum is $6 = (5 - 1)(5 - 2)/2$.
 :::
 
 ## The computation

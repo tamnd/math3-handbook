@@ -7,9 +7,9 @@ in the marked point.
 
 import numpy as np
 
-from mhb.figlib import figure, style
+from mhb.figlib import figure, style, tint
 
-H, C, N = 0.95, 1.75, 48
+H, C, N = 0.95, 1.75, 36
 O = np.array([-1.0, 0, 0])
 on = lambda p: abs(p[0]**2 + p[1]**2 - p[2]**2 - 1) < 1e-12
 for s in np.linspace(-H, H, 9):
@@ -23,7 +23,7 @@ def pt(a, z):
     return np.array([r * np.cos(a), r * np.sin(a), z])
 
 
-Q = pt(np.radians(-62), -0.72)
+Q = pt(np.radians(-82), -0.72)
 assert on(Q)
 u = -C / Q[2]
 Q1 = O + u * (Q - O)
@@ -36,24 +36,26 @@ ALT = ("A surface with the shape of a cooling tower above a plane. Two thick str
 
 @figure("g7-blw-quadric", size=(4.6, 3.1), view=(-128, 20), alt=ALT)
 def quadric(cv):
-    A, Z = np.linspace(0, 2 * np.pi, N + 1), np.linspace(-H, H, 7)
-    for a, b in zip(A, A[1:]):
-        for z0, z1 in zip(Z, Z[1:]):
-            cv.polygon3([pt(a, z0), pt(b, z0), pt(b, z1), pt(a, z1)][:3], fill="series1", k=0.8, opacity=0.6, edge=None)
-            cv.polygon3([pt(a, z0), pt(b, z1), pt(a, z1)], fill="series1", k=0.8, opacity=0.6, edge=None)
-        for z in (-H, H):
-            cv.segment3(pt(a, z), pt(b, z), color="series1", width=style.VECTOR)
-    x0, x1, y0, y1 = -1.7, 2.9, -3.1, 2.4
-    cv.polygon3([(x0, y0, -C), (x1, y0, -C), (x1, y1, -C), (x0, y1, -C)], fill="muted", k=0.88, opacity=0.6)
-    near = 0.02 * cv.camera.eye
+    x0, x1, y0, y1 = -1.7, 2.9, -3.4, 2.4
+    cv.path([(x0, y0, -C), (x1, y0, -C), (x1, y1, -C), (x0, y1, -C)], color="muted", fill=tint("muted", 0.88), closed=True,
+            width=style.CTRL)
+    cv.path([(-1, y0, -C), (-1, y1, -C)], color="series2", width=1.6)
     for y, col in ((1, "series3"), (-1, "series4")):
-        end = np.array([-1, y * H, H])
-        cv.segment3(end + near, np.array([-1, -y * H, -H]) + near, color=col, width=1.6)
-        cv.segment3(np.array([-1, -y * H, -H]), np.array([-1, -y * C, -C]), color=col, width=0.8, dash="dashed")
-    cv.segment3((-1, y0, -C + 0.01), (-1, y1, -C + 0.01), color="series2", width=1.6)
-    cv.segment3(O, Q1, color="ink", width=0.6, dash="dashed")
+        cv.path([(-1, -y * H, -H), (-1, -y * C, -C)], color=col, width=0.8, dash="dashed")
+    cv.path([Q, Q1], color="ink", width=0.6, dash="dashed")
+    # The surface, from the back to the front.
+    A, Z = np.linspace(0, 2 * np.pi, N + 1), np.linspace(-H, H, 13)
+    face = lambda i, j: [pt(A[i], Z[j]), pt(A[i + 1], Z[j]), pt(A[i + 1], Z[j + 1]), pt(A[i], Z[j + 1])]
+    faces = [face(i, j) for i in range(N) for j in range(len(Z) - 1)]
+    for f in sorted(faces, key=lambda f: np.mean(f, axis=0) @ cv.camera.eye):
+        cv.path(f, color=None, fill=tint("series1", 0.8), opacity=0.7, closed=True)
+    for z in (-H, H):
+        cv.path([pt(a, z) for a in A], color="series1", width=style.VECTOR)
+    for y, col in ((1, "series3"), (-1, "series4")):
+        cv.path([(-1, -y * H, -H), (-1, y * H, H)], color=col, width=1.6)
+    cv.path([O, Q], color="ink", width=0.6, dash="dashed")
     cv.point(O, "o", pos="above", gap=5)
-    cv.point(Q, "q", pos="above right")
+    cv.point(Q, "q", pos="above")
     cv.point(Q1, color="ink")
     cv.point(P2, "p_2", pos="below", color="series3")
     cv.point(P3, "p_3", pos="below", color="series4")
