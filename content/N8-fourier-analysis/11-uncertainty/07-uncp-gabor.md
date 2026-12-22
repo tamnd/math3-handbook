@@ -57,13 +57,13 @@ A longer window gives a sharper frequency and a less sharp time. By @thm:uncp-he
 
 ## Gabor's lattice
 
-In 1946 Gabor proposed to write a signal as a sum of atoms on a lattice, $g_{m, n}(t) = e^{2\pi i n t} g(t - m)$ with $m, n \in \mathbb{Z}$ and a Gaussian $g$ [@gabor1946]. There is one atom for each cell of area $1$ (@fig:uncp-gabor). It is natural to ask for an orthonormal basis of this form. For the box $g = \mathbf{1}_{[0, 1)}$ the atoms are one: they are the Fourier bases of the intervals $[m, m + 1)$. But $\Delta(\hat g) = \infty$.
+In 1946 Gabor proposed to write a signal as a sum of atoms on a lattice, $g_{m, n}(t) = e^{2\pi i n t} g(t - m)$ with $m, n \in \mathbb{Z}$ and a Gaussian $g$ [@gabor1946]. There is one atom for each cell of area $1$ (@fig:uncp-gabor). It is natural to ask for an orthonormal basis of this form. For the box $g = \mathbf{1}_{[0, 1)}$ the atoms form such a basis: they are the Fourier bases of the intervals $[m, m + 1)$. But $\Delta(\hat g) = \infty$.
 
 ::: figure fig:uncp-gabor {fig=n8-uncp-gabor width=0.95}
 Left: the real parts of the atoms $g_{0,0}$ and $g_{2,3}$ for the Gaussian window. Right: Gabor's lattice. Each box has its centre at $(m, n)$ and the half-sides $\Delta(g) = \Delta(\hat g) = 0.2821$, and the two atoms on the left are filled.
 :::
 
-The theorem of Balian and Low says that this is no accident. If the functions $e^{2\pi i n t} g(t - m)$, $m, n \in \mathbb{Z}$, form an orthonormal basis of $L^2(\mathbb{R})$, then $\lVert tg \rVert \, \lVert \xi \hat g \rVert = \infty$. So the window has an infinite spread in time or in frequency. We state it without proof. Balian [@balian1981] and Low [@low1985] found it independently, and [@benedetto1994] gives a proof. In particular the Gaussian atoms on this lattice are not an orthonormal basis.
+The theorem of Balian and Low says that this is no accident. If the functions $e^{2\pi i n t} g(t - m)$, $m, n \in \mathbb{Z}$, form an orthonormal basis of $L^2(\mathbb{R})$, then $\lVert tg \rVert \, \lVert \xi \hat g \rVert = \infty$. So the window has an infinite spread in time or in frequency. We state it without proof. Balian [@balian1981] and Low [@low1985] found it independently. Their proofs had a gap, which was closed later, and [@benedetto1994] gives a proof. In particular the Gaussian atoms on this lattice are not an orthonormal basis.
 
 ::: check chk:uncp-gabor
 1. Let $f(t) = e^{2\pi i \nu t}$. Find $|V_g f(x, \xi)|^2$ for the Gaussian window.

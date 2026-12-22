@@ -35,7 +35,7 @@ title: Solutions
 :::
 
 ::: answer chk:uncp-finite
-1. The functions that are not $0$ at exactly one point $j_0$. Then $\hat f(k) = \frac1N f(j_0) e^{-2\pi i j_0 k/N}$ is never $0$, so the support of $\hat f$ is the whole group.
+1. The functions that are nonzero at one point $j_0$ only. Then $\hat f(k) = \frac1N f(j_0) e^{-2\pi i j_0 k/N}$ is never $0$, so the support of $\hat f$ is the whole group.
 2. No, since $3 \cdot 3 = 9 < 12$.
 3. The condition $2 \cdot 10 \cdot m < 1000$ allows $m \le 49$.
 :::
@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:uncp-gabor
 1. $V_g f(x, \xi)$ is the transform of $g(t - x)$ at $\xi - \nu$, so $|V_g f(x, \xi)|^2 = \sqrt2 \, e^{-2\pi (\xi - \nu)^2}$ for every $x$.
 2. $|V_g u(x, \xi)| = |V_g f(x - 5, \xi)|$, by the change of variable $t \to t + 5$.
-3. They are not an orthonormal basis. For $m = 0$, $\int_0^1 e^{\pi i t} \, dt = \frac{2i}{\pi} \ne 0$, so the functions for $n = 0$ and $n = 1$ are not orthogonal.
+3. They are not an orthonormal basis. For $m = 0$, $\int_0^1 e^{\pi i t} \, dt = \frac{2i}{\pi} \ne 0$, so the functions for $n = 0$ and $n = 1$ are not orthogonal. Also, the frequencies are $\frac n2$, not $n$, so the lattice is not the one of the theorem.
 :::
 
 ## Solutions
@@ -61,7 +61,7 @@ The even numbers are the subgroup with $d = 2$, so by @prop:uncp-subgroups $\hat
 :::
 
 ::: solution exr:uncp-triangle
-$\lVert f \rVert^2 = 2 \int_0^1 (1 - x)^2 \, dx = \frac23$ and $\lVert xf \rVert^2 = 2 \int_0^1 x^2 (1 - x)^2 \, dx = \frac{1}{15}$. The derivative is $\pm 1$ on $(-1, 1)$, so $\lVert f' \rVert^2 = 2$. Both means are $0$, since $f$ is even. So
+$\lVert f \rVert^2 = 2 \int_0^1 (1 - x)^2 \, dx = \frac23$ and $\lVert xf \rVert^2 = 2 \int_0^1 x^2 (1 - x)^2 \, dx = \frac{1}{15}$. Here $\hat f(\xi) = \big(\frac{\sin \pi\xi}{\pi\xi}\big)^2$, so $\xi\hat f \in L^2(\mathbb{R})$ and @lem:uncp-derivative applies. The derivative is $\pm 1$ on $(-1, 1)$, so $\lVert f' \rVert^2 = 2$. Both means are $0$, since $f$ is even. So
 $$ \Delta(f) \Delta(\hat f) = \frac32 \cdot \frac{1}{\sqrt{15}} \cdot \frac{\sqrt2}{2\pi} = \frac{1}{4\pi} \cdot 3 \sqrt{\frac{2}{15}} = \frac{1}{4\pi} \sqrt{\frac65} . $$
 :::
 
@@ -96,7 +96,7 @@ The square of the width of the band is proportional to $\frac{a^2 + c^2}{a} = a 
 ::: solution exr:uncp-heisenberg-hermite
 Let $\lambda_n = 2\pi(2n + 1)$. Since $\langle e_n, A f \rangle = \langle A e_n, f \rangle = \lambda_n \langle e_n, f \rangle$, Parseval's identity for the basis $(e_n)$ gives
 $$ \langle f, A f \rangle = \sum_{n \ge m} \lambda_n |\langle e_n, f \rangle|^2 \ge \lambda_m \sum_{n \ge m} |\langle e_n, f \rangle|^2 = \lambda_m \lVert f \rVert^2 . $$
-Divide by $4\pi^2$ and use @eq:uncp-energy. Equality holds when all coefficients with $n > m$ are $0$, that is for the multiples of $h_m$. For $m = 0$ and the scaling of Section 11.3 this is @thm:uncp-heisenberg for Schwartz functions.
+Divide by $4\pi^2$ and use @eq:uncp-energy. Equality holds exactly when all coefficients with $n > m$ are $0$, that is for the multiples of $h_m$. For $m = 0$ and the scaling of Section 11.3 this is @thm:uncp-heisenberg for Schwartz functions.
 :::
 
 ::: solution exr:uncp-donoho-equality
@@ -132,7 +132,7 @@ If $\hat f = 0$ on $(-\infty, 0)$, take $F(z) = \int_0^\infty \hat f(\xi) e^{2\p
 :::
 
 ::: solution exr:uncp-compute
-With $A = 20$ and $N = 10^5$ the products are $0.0795775$, $0.1125395$, $0.087173$ and $0.238732$. The ratios to the bound are $1$, $\sqrt2$, $\sqrt{6/5} = 1.0954$ and $3$. The last one is the case $n = 1$ of @exr:uncp-hermite-spread.
+With $R = 20$ and $N = 10^5$ the products are $0.0795775$, $0.1125395$, $0.087173$ and $0.238732$. The ratios to the bound are $1$, $\sqrt2$, $\sqrt{6/5} = 1.0954$ and $3$. The last one is the case $n = 1$ of @exr:uncp-hermite-spread.
 :::
 
 ::: solution exr:uncp-lean

@@ -13,15 +13,15 @@ import (
 )
 
 // Spreads returns the spreads of f and of its transform, from the values of f
-// at the n+1 points -a + j h, h = 2a/n. Both means are assumed to be 0. The
+// at the n+1 points -r + j h, h = 2r/n. Both means are assumed to be 0. The
 // second spread is the norm of f' over 2 pi, with difference quotients in
 // place of f'.
-func Spreads(f func(float64) float64, a float64, n int) (dx, dxi float64) {
+func Spreads(f func(float64) float64, r float64, n int) (dx, dxi float64) {
 	// region spreads
-	h := 2 * a / float64(n)
+	h := 2 * r / float64(n)
 	var n0, n1, n2 float64
 	for j := 0; j <= n; j++ {
-		x := -a + float64(j)*h
+		x := -r + float64(j)*h
 		y := f(x)
 		n0 += h * y * y
 		n1 += h * x * x * y * y

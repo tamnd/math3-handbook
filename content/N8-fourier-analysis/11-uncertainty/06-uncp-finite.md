@@ -60,7 +60,7 @@ for k := range f {
 return s, t
 ```
 
-Rounding errors make $0$ into about $10^{-17}$, so the tolerance is needed. With $\tau = 10^{-9}$ the program finds the supports of @fig:uncp-finite. For $N = 7$ it runs through all $2^7 - 1$ indicator functions of nonempty sets. The least sum of the two sizes is $8 = p + 1$.
+Rounding errors turn a $0$ into a small nonzero number, so the tolerance is needed. With $\tau = 10^{-9}$ the program finds the supports of @fig:uncp-finite. For $N = 7$ it runs through all $2^7 - 1$ indicator functions of nonempty sets. The least sum of the two sizes is $8 = p + 1$.
 
 ::: check chk:uncp-finite
 1. Which $f$ on $\mathbb{Z}/N\mathbb{Z}$ have $|\operatorname{supp} f| = 1$? What is $\operatorname{supp} \hat f$?

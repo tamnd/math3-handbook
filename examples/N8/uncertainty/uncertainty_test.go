@@ -88,6 +88,8 @@ func TestClosedForms(t *testing.T) {
 		m += x * x * y
 	}
 	want(t, "moved Gaussian", m/n, 6, 9.079577)
+	// exr:uncp-moved: the right side of eq:uncp-heisenberg for this function.
+	want(t, "moved Gaussian, bound", 4*pi*math.Sqrt(m/n*(25+1/(4*pi))), 1, 189.6)
 }
 
 // ex:uncp-sinc and fig:uncp-paley-wiener: ln F(iy) at y = 2.

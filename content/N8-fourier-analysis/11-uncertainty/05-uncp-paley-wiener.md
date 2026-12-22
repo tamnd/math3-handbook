@@ -20,7 +20,7 @@ Let $f \in L^2(\mathbb{R})$ and $M \ge 0$. The following are equivalent.
 In this case $|F(x + iy)| \le \sqrt{2M} \, \lVert f \rVert \, e^{2\pi M |y|}$ for all real $x, y$.
 :::
 
-This is the **Paley-Wiener theorem**. In the words of Section 7.6 (@def:psum-band-limited), the functions band-limited to $[-M, M]$ are the square integrable functions on the line that extend to type $2\pi M$. The bound at the end is stronger than @eq:uncp-type: it has no $\varepsilon$, and it has $|y|$ in place of $|z|$.
+This is the **Paley-Wiener theorem**. In the words of Section 7.6 (@def:psum-band-limited), the functions band-limited to $[-M, M]$, $M > 0$, are the square integrable functions on the line that extend to type $2\pi M$. The bound at the end is stronger than @eq:uncp-type: it has no $\varepsilon$, and it has $|y|$ in place of $|z|$.
 
 ::: proof
 From 1 to 2 we write $F$ as an integral. From 2 to 1 we compute $\hat f$ by integrals along the imaginary axis, on which $e^{-2\pi i x \xi}$ decays.
@@ -39,7 +39,7 @@ So the arc contributes at most $\frac{\pi R}{2} K e^{(\alpha - \beta) R} \to 0$.
 
 Let $t > \alpha$ and $\varepsilon > 0$, and take $w = \varepsilon + it$ and $w = -\varepsilon + it$. Then
 $$ \int_{\mathbb{R}} f(x) \, e^{-\varepsilon |x|} e^{-itx} \, dx = \Psi(\varepsilon + it) - \Psi(-\varepsilon + it) = 2 \int_0^\infty F(-is) \, e^{-ts} \sin(\varepsilon s) \, ds . $$ {#eq:uncp-pw-jump}
-Since $|\sin \varepsilon s| \le \varepsilon s$, the right side is at most $2 \varepsilon K \int_0^\infty s \, e^{-(t - \alpha)s} \, ds = \frac{2 \varepsilon K}{(t - \alpha)^2}$. So for $f_\varepsilon(x) = f(x) e^{-\varepsilon|x|}$ we have $\hat f_\varepsilon(\xi) \to 0$ as $\varepsilon \to 0$, for each $\xi > \frac{\alpha}{2\pi}$. On the other hand $f_\varepsilon \to f$ in $L^2(\mathbb{R})$ by dominated convergence, so $\hat f_\varepsilon \to \hat f$ in $L^2(\mathbb{R})$. A sequence of them converges almost everywhere (@prop:lsp-riesz-subsequence), so $\hat f = 0$ almost everywhere on $(\frac{\alpha}{2\pi}, \infty)$.
+Since $|\sin \varepsilon s| \le \varepsilon s$, the right side is at most $2 \varepsilon K \int_0^\infty s \, e^{-(t - \alpha)s} \, ds = \frac{2 \varepsilon K}{(t - \alpha)^2}$. So for $f_\varepsilon(x) = f(x) e^{-\varepsilon|x|}$ we have $\hat f_\varepsilon(\xi) \to 0$ as $\varepsilon \to 0$, for each $\xi > \frac{\alpha}{2\pi}$. On the other hand $f_\varepsilon \to f$ in $L^2(\mathbb{R})$ by dominated convergence, so $\hat f_\varepsilon \to \hat f$ in $L^2(\mathbb{R})$. Convergence in $L^2$ implies convergence in measure (@prop:lsp-modes), so a sequence of them converges almost everywhere (@prop:lsp-riesz-subsequence), so $\hat f = 0$ almost everywhere on $(\frac{\alpha}{2\pi}, \infty)$.
 
 As $\alpha > 2\pi M$ was arbitrary, $\hat f = 0$ almost everywhere on $(M, \infty)$. The same argument for $F(-z)$ covers $(-\infty, -M)$.
 :::

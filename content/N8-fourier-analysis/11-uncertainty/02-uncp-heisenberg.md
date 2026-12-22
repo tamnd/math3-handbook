@@ -23,7 +23,7 @@ Let $f \in L^2(\mathbb{R})$ with $\xi \hat f \in L^2(\mathbb{R})$. Let $g \in L^
 :::
 
 ::: proof
-By the Cauchy-Schwarz inequality for $\frac{1}{1 + |\xi|}$ and $(1 + |\xi|) |\hat f|$, $\hat f$ is integrable. So $f$ is almost everywhere the inverse transform of $\hat f$, given by the integral, which is continuous. We take $f$ to be this function. Since $e^{2\pi i b \xi} - e^{2\pi i a \xi} = 2\pi i \xi \int_a^b e^{2\pi i x \xi} \, dx$, and the last integral is the conjugate of the transform of $\mathbf{1}_{[a, b]}$,
+By the Cauchy-Schwarz inequality for $\frac{1}{1 + |\xi|}$ and $(1 + |\xi|) |\hat f|$, $\hat f$ is integrable. So, by the two parts of @thm:plch-plancherel, $f$ is almost everywhere the inverse transform of $\hat f$, given by the integral, which is continuous. We take $f$ to be this function. Since $e^{2\pi i b \xi} - e^{2\pi i a \xi} = 2\pi i \xi \int_a^b e^{2\pi i x \xi} \, dx$, and the last integral is the conjugate of the transform of $\mathbf{1}_{[a, b]}$,
 $$ f(b) - f(a) = \int_{\mathbb{R}} \overline{\widehat{\mathbf{1}_{[a, b]}}(\xi)} \; 2\pi i \xi \hat f(\xi) \, d\xi = \langle \widehat{\mathbf{1}_{[a, b]}}, \hat g \rangle = \langle \mathbf{1}_{[a, b]}, g \rangle = \int_a^b g(x) \, dx , $$
 by part 1 of @thm:plch-plancherel.
 :::
@@ -40,7 +40,7 @@ $$ \Delta(f) \, \Delta(\hat f) \ge \frac{1}{4\pi} . $$ {#eq:uncp-heisenberg-spre
 ::: proof
 We integrate by parts on $[-R, R]$, show that the boundary terms tend to $0$, and then translate and modulate to obtain the second form.
 
-Neither factor in @eq:uncp-heisenberg is $0$, since $xf = 0$ almost everywhere only for $f = 0$. So the inequality holds if one factor is $\infty$. Let both be finite, and take $f$ and $g$ as in @lem:uncp-derivative. A product of absolutely continuous functions on $[-R, R]$ is absolutely continuous. So $x|f|^2$ is the integral of its derivative $|f|^2 + 2x \operatorname{Re}(\overline f g)$ (@thm:ldiff-ftc), and
+Neither factor in @eq:uncp-heisenberg is $0$, since $xf = 0$ almost everywhere only for $f = 0$, and $\hat f \ne 0$ by @thm:plch-plancherel. So the inequality holds if one factor is $\infty$. Let both be finite, and take $f$ and $g$ as in @lem:uncp-derivative. A product of absolutely continuous functions on $[-R, R]$ is absolutely continuous. So $x|f|^2$ is the integral of its derivative $|f|^2 + 2x \operatorname{Re}(\overline f g)$ (@thm:ldiff-ftc), and
 $$ R \big( |f(R)|^2 + |f(-R)|^2 \big) = \int_{-R}^{R} |f|^2 \, dx + 2 \operatorname{Re} \int_{-R}^R x \, \overline{f} \, g \, dx . $$ {#eq:uncp-boundary}
 The functions $|f|^2$ and $x \overline f g$ are integrable, since $f$, $xf$ and $g$ are in $L^2(\mathbb{R})$. So the right side has a limit $L$ as $R \to \infty$, and $L \ge 0$ because of the left side. If $L > 0$, then $|f(R)|^2 + |f(-R)|^2 \ge \frac{L}{2R}$ for all large $R$. This contradicts the integrability of $|f|^2$. So $L = 0$, and
 $$ \lVert f \rVert^2 = -2 \operatorname{Re} \langle xf, g \rangle \le 2 \, \lVert xf \rVert \, \lVert g \rVert = 4\pi \, \lVert xf \rVert \, \lVert \xi \hat f \rVert . $$ {#eq:uncp-cs}
@@ -62,7 +62,7 @@ Let equality hold in @eq:uncp-heisenberg. Both factors are finite, and @eq:uncp-
 
 Conversely, let $f(x) = e^{-\pi a x^2}$. Then $|f|^2 = e^{-2\pi a x^2}$ is a multiple of the normal density of variance $\frac{1}{4\pi a}$, so $\lVert xf \rVert^2 = \frac{1}{4\pi a} \lVert f \rVert^2$. The transform is a multiple of $e^{-\pi \xi^2 / a}$, so $\lVert \xi \hat f \rVert^2 = \frac{a}{4\pi} \lVert f \rVert^2$. The product of the roots is $\frac{1}{4\pi} \lVert f \rVert^2$.
 
-Part 2 follows from part 1 for the function $k$ in the proof of @thm:uncp-heisenberg.
+Part 2 follows from part 1 for the function $k$ in the proof of @thm:uncp-heisenberg. For the converse, note that the moved Gaussian has the means $h$ and $\eta$, so its $k$ is a multiple of $e^{-\pi a x^2}$.
 :::
 
 So a moved Gaussian has equality in the second form, but not in the first.
@@ -70,7 +70,7 @@ So a moved Gaussian has equality in the second form, but not in the first.
 ## Examples and computation
 
 ::: example ex:uncp-exponential (The two-sided exponential)
-Let $f(x) = e^{-|x|}$. Then $\lVert f \rVert^2 = 1$ and $\lVert xf \rVert^2 = 2 \int_0^\infty x^2 e^{-2x} \, dx = \frac12$. Here $g(x) = -\operatorname{sgn}(x) e^{-|x|}$, so $2\pi \lVert \xi \hat f \rVert = \lVert g \rVert = 1$. Both means are $0$, and
+Let $f(x) = e^{-|x|}$. Then $\lVert f \rVert^2 = 1$ and $\lVert xf \rVert^2 = 2 \int_0^\infty x^2 e^{-2x} \, dx = \frac12$. By @ex:ftr-four, $\xi \hat f(\xi) = \frac{2\xi}{1 + 4\pi^2\xi^2}$ is in $L^2(\mathbb{R})$. So @lem:uncp-derivative applies, with $g(x) = -\operatorname{sgn}(x) e^{-|x|}$, and $2\pi \lVert \xi \hat f \rVert = \lVert g \rVert = 1$. Both means are $0$, and
 $$ \Delta(f) \, \Delta(\hat f) = \frac{1}{\sqrt2} \cdot \frac{1}{2\pi} = \frac{\sqrt2}{4\pi} = 0.1125395 . $$
 This is $\sqrt2$ times the bound $\frac{1}{4\pi} = 0.0795775$. @fig:uncp-heisenberg shows the spreads as boxes in the plane of $x$ and $\xi$.
 :::
@@ -84,18 +84,18 @@ For the box $\mathbf{1}_{[-1/2, 1/2]}$, $\Delta(f) = \frac{1}{\sqrt{12}}$. But $
 The integral for $\lVert \xi \hat f \rVert$ converges slowly when $f$ has a corner. The algorithm uses $\lVert f' \rVert = 2\pi \lVert \xi \hat f \rVert$ and difference quotients instead.
 
 ::: algorithm alg:uncp-spreads (The two spreads by quadrature)
-1. input: $f$ with both means $0$ and small outside $[-A, A]$, and a number $N$
-2. set $h = \frac{2A}{N}$, $x_j = -A + jh$ and $y_j = f(x_j)$ for $j = 0, \dots, N$
+1. input: $f$ with both means $0$ and small outside $[-R, R]$, and a number $N$
+2. set $h = \frac{2R}{N}$, $x_j = -R + jh$ and $y_j = f(x_j)$ for $j = 0, \dots, N$
 3. set $n_0 = h \sum_j |y_j|^2$ and $n_1 = h \sum_j x_j^2 |y_j|^2$
 4. set $n_2 = \frac1h \sum_{j < N} |y_{j+1} - y_j|^2$
 5. return $\sqrt{n_1 / n_0}$ and $\frac{1}{2\pi} \sqrt{n_2 / n_0}$
 :::
 
 ```go file=examples/N8/uncertainty/uncertainty.go region=spreads
-h := 2 * a / float64(n)
+h := 2 * r / float64(n)
 var n0, n1, n2 float64
 for j := 0; j <= n; j++ {
-    x := -a + float64(j)*h
+    x := -r + float64(j)*h
     y := f(x)
     n0 += h * y * y
     n1 += h * x * x * y * y
@@ -107,7 +107,7 @@ for j := 0; j <= n; j++ {
 return math.Sqrt(n1 / n0), math.Sqrt(n2/n0) / (2 * math.Pi)
 ```
 
-With $A = 20$ and $N = 100000$ the products are $0.0795775$ for the Gaussian and $0.1125395$ for $e^{-|x|}$. For the box the second output grows without bound: it is $2.2508$ for $h = 10^{-2}$ and $22.508$ for $h = 10^{-4}$.
+With $R = 20$ and $N = 100000$ the products are $0.0795775$ for the Gaussian and $0.1125395$ for $e^{-|x|}$. For the box the second output grows without bound: it is $2.2508$ for $h = 10^{-2}$ and $22.508$ for $h = 10^{-4}$.
 
 ::: check chk:uncp-heisenberg
 1. How do $\Delta(f)$ and $\Delta(\hat f)$ change when $f(x)$ is replaced by $f(2x)$?
