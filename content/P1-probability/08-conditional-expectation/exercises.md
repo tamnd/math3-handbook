@@ -73,6 +73,9 @@ example {Ω : Type*} [m₀ : MeasurableSpace Ω] (P : Measure Ω) [IsProbability
 ```
 :::
 
+::: lean exr:ce-lean-tower
+:::
+
 ::: exercise exr:ce-prediction {level=2}
 Let $\mathbb{E}[X^2]$ and $\mathbb{E}[Y^2]$ be finite, with $\operatorname{Var}(X) > 0$.
 

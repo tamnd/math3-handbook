@@ -8,6 +8,9 @@ An equivalence of categories (@def:eqv-equivalence) has two natural isomorphisms
 An **adjoint equivalence** between $\mathcal{C}$ and $\mathcal{D}$ is an adjunction $F \dashv G$, with $F \colon \mathcal{C} \to \mathcal{D}$, whose unit $\eta$ and counit $\varepsilon$ are natural isomorphisms.
 :::
 
+::: lean def:adj-adjoint-equivalence
+:::
+
 An adjoint equivalence is an equivalence of categories, with the triangle identities as an extra condition. Inverting the triangle identities gives $F(\eta_X)^{-1} \circ \varepsilon_{F(X)}^{-1} = 1$ and $\eta_{G(Y)}^{-1} \circ G(\varepsilon_Y)^{-1} = 1$. These are the triangle identities for the unit $\varepsilon^{-1} \colon 1 \Rightarrow F \circ G$ and the counit $\eta^{-1} \colon G \circ F \Rightarrow 1$, so in an adjoint equivalence $G \dashv F$ as well.
 
 ::: theorem thm:adj-adjoint-equivalence (Every equivalence is an adjoint equivalence)
@@ -20,6 +23,9 @@ The functor $G$ is part of an equivalence, with the inverse equivalence $F$ and 
 Let $X$ be an object of $\mathcal{C}$. We show that $(F(X), \eta_X)$ is a universal arrow from $X$ to $G$. Let $f \colon X \to G(Y)$. A morphism $h \colon F(X) \to Y$ satisfies $G(h) \circ \eta_X = f$ exactly when $G(h) = f \circ \eta_X^{-1}$. Since $G$ is fully faithful, exactly one $h$ has this property.
 
 By @thm:adj-universal-arrows, the universal arrows $\eta_X$ give a left adjoint of $G$ with the unit $\eta$, and its functor is the only one that makes $\eta$ natural. The given $F$ makes $\eta$ natural, so the left adjoint is $F$. Let $\varepsilon'$ be the counit of this adjunction. By @thm:adj-unit-counit the counit is fixed by the bijection $\varphi(h) = G(h) \circ \eta_X$, so it is unique. Since $G$ is fully faithful, $\varepsilon'$ is a natural isomorphism by @thm:adj-reflective. By the remark before the theorem, $G \dashv F$.
+:::
+
+::: lean thm:adj-adjoint-equivalence
 :::
 
 In particular, an inverse equivalence of $F$ is both a left adjoint and a right adjoint of $F$. By @thm:adj-unique, it is unique up to a natural isomorphism. Here are three instances.
@@ -38,6 +44,9 @@ Let $F \dashv G$ be an adjunction with $F \colon \mathcal{C} \to \mathcal{D}$, t
 
 ::: proof
 Let $X$ be in $\mathcal{C}_1$. The first triangle identity says $\varepsilon_{F(X)} \circ F(\eta_X) = 1_{F(X)}$. Since $F(\eta_X)$ is an isomorphism, $\varepsilon_{F(X)} = F(\eta_X)^{-1}$ is an isomorphism too, so $F(X)$ is in $\mathcal{D}_1$. In the same way the second triangle identity gives $\eta_{G(Y)} = G(\varepsilon_Y)^{-1}$ for $Y$ in $\mathcal{D}_1$, so $G(Y)$ is in $\mathcal{C}_1$. The restrictions of $\eta$ and $\varepsilon$ are natural isomorphisms between the restricted functors, and they satisfy the triangle identities, since these hold in $\mathcal{C}$ and $\mathcal{D}$. So they form an adjoint equivalence.
+:::
+
+::: lean prop:adj-fixed
 :::
 
 For a Galois connection, @prop:adj-galois-closure says more: every element $f(x)$ is in $\mathcal{D}_1$ and every $g(y)$ is in $\mathcal{C}_1$. For the images of a map, $\mathcal{C}_1$ is the set of the unions of fibres and $\mathcal{D}_1$ is the set of the subsets of the image, as in @fig:adj-galois. For the zero sets and the vanishing ideals of polynomials over an algebraically closed field, $\mathcal{C}_1$ consists of the zero sets of sets of polynomials. Hilbert's Nullstellensatz says that $\mathcal{D}_1$ consists of the radical ideals. For a reflective subcategory, $\varepsilon$ is an isomorphism everywhere, and $\mathcal{C}_1$ is the full subcategory of the objects isomorphic to objects of $\mathcal{A}$. For the abelianization, $\mathcal{C}_1$ holds the abelian groups.

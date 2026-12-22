@@ -105,6 +105,9 @@ example {C : Type*} [Category C] {T T' : C} (hT : IsTerminal T) (hT' : IsTermina
 Then find the one-line proof by `IsTerminal.uniqueUpToIso`.
 :::
 
+::: lean exr:lim-lean-terminal
+:::
+
 ## Talk about it
 
 - A product of groups, of rings and of spaces was defined three times in earlier volumes. Explain to a friend what @def:lim-product adds, and what it does not tell us: it does not say that a product exists, or what its elements are.

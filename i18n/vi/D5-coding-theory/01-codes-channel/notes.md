@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/D5-coding-theory/01-codes-channel/notes.md
-source_hash: "a176e6d5"
+source_hash: "a5ca5672"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hamming làm việc tại Bell Telephone Laboratories. Các máy tính rơle đ�
 
 M. J. E. Golay công bố một ghi chú dài một trang năm 1949 [@golay1949]. Nó đưa ra mã nhị phân độ dài 23 với $2^{12}$ từ mã sửa được ba lỗi và mã tam phân độ dài 11 với $3^6$ từ mã sửa được hai lỗi. Cả hai đạt dấu bằng trong phép đếm các quả cầu rời nhau, như $2^{12} \cdot V_2(23, 3) = 2^{23}$ cho thấy. Chương 3 xây dựng chúng.
 
-Dạng chứng minh trong @sec:chan-shannon theo dạng trong sách của van Lint [@vanlint1999], cuốn sách cũng chặn số lỗi bằng bất đẳng thức Chebyshev.
+Van Lint cũng chứng minh định lý Shannon cho kênh nhị phân đối xứng [@vanlint1999, Chapter 2].
 
 ## Đi tiếp từ đây
 

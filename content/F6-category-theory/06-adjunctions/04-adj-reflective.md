@@ -8,6 +8,9 @@ In @prop:adj-abelianization the right adjoint is the inclusion of the abelian gr
 Let $\mathcal{A}$ be a full subcategory of a category $\mathcal{C}$, with the inclusion functor $I \colon \mathcal{A} \to \mathcal{C}$. Then $\mathcal{A}$ is a **reflective subcategory** of $\mathcal{C}$ when $I$ has a left adjoint $R \colon \mathcal{C} \to \mathcal{A}$. We call $R(X)$ the reflection of $X$ in $\mathcal{A}$.
 :::
 
+::: lean def:adj-reflective
+:::
+
 By @thm:adj-universal-arrows, $\mathcal{A}$ is reflective exactly when each object $X$ of $\mathcal{C}$ has a morphism $\eta_X \colon X \to R(X)$ into an object of $\mathcal{A}$ with one property. Each morphism from $X$ to an object of $\mathcal{A}$ factors through $\eta_X$ in exactly one way. The next theorem shows that the reflection does not change the objects of $\mathcal{A}$. It holds for every adjunction whose right adjoint is fully faithful.
 
 ::: theorem thm:adj-reflective (Fully faithful adjoints)
@@ -22,6 +25,9 @@ Let $F \dashv G$ be an adjunction, with $F \colon \mathcal{C} \to \mathcal{D}$, 
 $$ \varphi(b \circ \varepsilon_Y) = G(b) \circ \varphi(\varepsilon_Y) = G(b) . $$
 So the map $b \mapsto G(b)$ from $\mathcal{D}(Y, Y')$ to $\mathcal{C}(G(Y), G(Y'))$ is the map $\varepsilon_Y^\ast \colon b \mapsto b \circ \varepsilon_Y$, followed by the bijection $\varphi$. Thus $G$ is fully faithful exactly when $\varepsilon_Y^\ast \colon \mathcal{D}(Y, Y') \to \mathcal{D}(F(G(Y)), Y')$ is a bijection for all $Y$ and $Y'$. If $\varepsilon_Y$ is an isomorphism, then composition with $\varepsilon_Y^{-1}$ is the inverse of $\varepsilon_Y^\ast$. Conversely, let each $\varepsilon_Y^\ast$ be a bijection. With $Y' = F(G(Y))$ there is an $s \colon Y \to F(G(Y))$ with $s \circ \varepsilon_Y = 1_{F(G(Y))}$. Then $(\varepsilon_Y \circ s) \circ \varepsilon_Y = \varepsilon_Y = 1_Y \circ \varepsilon_Y$, and since $\varepsilon_Y^\ast$ is one to one for $Y' = Y$, $\varepsilon_Y \circ s = 1_Y$. So $\varepsilon_Y$ is an isomorphism with the inverse $s$.
 2. Let $a \colon X \to X'$ in $\mathcal{C}$. The unit is $\eta_{X'} = \varphi(1_{F(X')})$. Put $k = 1$, $f = \eta_{X'}$ and $u = a$ in @eq:adj-natural-inverse: $\varphi^{-1}(\eta_{X'} \circ a) = F(a)$. So $a \mapsto F(a)$ is the map $a \mapsto \eta_{X'} \circ a$, followed by the bijection $\varphi^{-1}$. As in part 1, these maps are bijections for all $X$ and $X'$ exactly when each $\eta_{X'}$ is an isomorphism.
+:::
+
+::: lean thm:adj-reflective
 :::
 
 For a reflective subcategory, @thm:adj-reflective says that the counit $\varepsilon_A \colon R(I(A)) \to A$ is an isomorphism for each object $A$ of $\mathcal{A}$. By the second triangle identity, $I(\varepsilon_A) \circ \eta_{A} = 1_A$, so $\eta_A$ is an isomorphism too. An object already in $\mathcal{A}$ is its own reflection.
@@ -44,6 +50,9 @@ For ${\sim}$ in $E$, the quotient map $X \to X/{\sim}$ is constant on each class
 Let $f \colon X \to H$ be continuous, and let $x \sim_f x'$ when $f(x) = f(x')$. By @thm:spq-quotient-universal, $f$ induces a continuous injection $X/{\sim_f} \to H$, so $X/{\sim_f}$ is a Hausdorff space, and ${\sim_f}$ is in $E$. So $R \subseteq {\sim_f}$, and $f$ is constant on each class of $R$. By @thm:spq-quotient-universal again, $f = \bar f \circ q$ for exactly one continuous $\bar f$.
 :::
 
+::: lean prop:adj-hausdorff
+:::
+
 The fourth reflection is the Stone-Čech compactification of G1. Let $\mathsf{CHaus}$ be the full subcategory of $\mathsf{Top}$ of the compact Hausdorff spaces. G1 builds $\beta X$ for a completely regular space $X$, but the construction works for every space.
 
 ::: proposition prop:adj-stone-cech (Compact Hausdorff spaces are reflective)
@@ -52,6 +61,9 @@ Let $X$ be a topological space, let $J$ be the set of the continuous maps $X \to
 
 ::: proof
 Read the existence part of the proof of @thm:tych-stone-cech for this $X$. That proof uses the complete regularity of $X$ only to show that $e$ is an embedding. The rest, the compactness of $\beta X$, the construction of $\bar f = e_K^{-1} \circ \varphi$ and its uniqueness from the density of $e(X)$, holds for every space $X$. So $(\beta X, e)$ is a universal arrow from $X$ to the inclusion $\mathsf{CHaus} \to \mathsf{Top}$, and @thm:adj-universal-arrows gives the left adjoint $\beta$.
+:::
+
+::: lean prop:adj-stone-cech
 :::
 
 When $X$ is completely regular, $e$ is an embedding and $\beta X$ is the [[stone-cech-compactification|Stone-Čech compactification]] of G1. When $X$ is not, the unit $e$ can identify points. @fig:adj-stone-cech shows the extreme case of a finite space. A finite Hausdorff space is discrete, and a continuous map into a discrete space is constant on each [[top-component|component]] (G1, @thm:tcon-image). A finite space has finitely many components, each of them closed, so each of them is open too. So a map from $X$ to a compact Hausdorff space is continuous exactly when it is constant on the components, and the reflection of a finite space is its discrete set of components.

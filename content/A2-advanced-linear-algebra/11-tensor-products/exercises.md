@@ -137,7 +137,7 @@ Make $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ a complex vector space by the 
 :::
 
 ::: exercise exr:tp-winograd {level=4 source=winograd1971}
-Prove that the tensor $\langle 2, 2, 2 \rangle$ of @eq:tp-matmul-tensor has rank exactly 7: no bilinear algorithm multiplies two $2 \times 2$ matrices with six products. Follow Winograd's paper. One way starts from a decomposition with six terms, chooses a product whose linear form in $A$ is not zero, and restricts $A$ to the kernel of that form, so that a bilinear map with fewer products is left. A count of the outputs that this map must still produce gives the contradiction.
+Prove that the tensor $\langle 2, 2, 2 \rangle$ of @eq:tp-matmul-tensor has rank exactly 7: no bilinear algorithm multiplies two $2 \times 2$ matrices with six products. Follow Winograd's paper. One way starts from a decomposition with six terms and chooses a product whose linear form in $A$ is not zero. It then restricts $A$ to the kernel of that form, so that a bilinear map with fewer products is left. A count of the outputs that this map must still produce gives the contradiction.
 :::
 
 ::: exercise exr:tp-alphatensor {level=4 source=fawzi2022 compute=true}

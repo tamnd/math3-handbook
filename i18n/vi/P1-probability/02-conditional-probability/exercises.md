@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/02-conditional-probability/exercises.md
-source_hash: "897c0b1d"
+source_hash: "2eedf42c"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ example {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
 ```
 
 So sánh phát biểu này với @thm:bayes cho phân hoạch $A, A^c$. Phát biểu Lean không chứa phần nào của @thm:bayes?
+:::
+
+::: lean exr:cp-bayes-lean
 :::
 
 ::: exercise exr:cp-secretary-sim {level=2 compute=true}

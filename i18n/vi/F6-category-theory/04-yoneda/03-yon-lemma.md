@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Yoneda
 source: content/F6-category-theory/04-yoneda/03-yon-lemma.md
-source_hash: "7af5e5f0"
+source_hash: "b37793e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \theta \colon \operatorname{Nat}(\operatorname{Hom}(-, X), F) \to F(X) , \qqu
 là một song ánh. Nghịch đảo của nó biến $x \in F(X)$ thành phép biến đổi $\alpha^x$ với các thành phần $\alpha^x_Y(f) = F(f)(x)$, với $f \colon Y \to X$.
 2. Cho $\mathcal{C}$ nhỏ. Khi đó $\theta$ tự nhiên theo $X$ và theo $F$. Với $h \colon X' \to X$, và với một cấu xạ tiền bó $\beta \colon F \Rightarrow G$,
 $$ \theta(\alpha \circ \operatorname{Hom}(-, h)) = F(h)(\theta(\alpha)) , \qquad \theta(\beta \circ \alpha) = \beta_X(\theta(\alpha)) . $$
+:::
+
+::: lean thm:yon-lemma
 :::
 
 Ở đây $\operatorname{Hom}(-, h) \colon \operatorname{Hom}(-, X') \Rightarrow \operatorname{Hom}(-, X)$ là phép biến đổi $g \mapsto h \circ g$. Nó tự nhiên, vì $h \circ (g \circ f) = (h \circ g) \circ f$.
@@ -70,6 +73,9 @@ Cho $\mathcal{C}$ là một phạm trù nhỏ địa phương. Mỗi phép biế
 Theo @thm:yon-lemma, $\alpha = \alpha^h$ với đúng một $h \in \operatorname{Hom}(X, Y)$, cụ thể là $h = \alpha_X(1_X)$. Với $f \colon Z \to X$, $\alpha^h_Z(f) = \operatorname{Hom}(f, Y)(h) = h \circ f$. Vậy $\alpha^h = \operatorname{Hom}(-, h)$.
 :::
 
+::: lean cor:yon-hom
+:::
+
 ## Dạng hiệp biến
 
 Mỗi phát biểu về $\mathcal{C}$ có một phát biểu đối ngẫu về $\mathcal{C}^{\mathrm{op}}$ (@thm:cat-duality). Một hàm tử $G \colon \mathcal{C} \to \mathsf{Set}$ là một tiền bó trên $\mathcal{C}^{\mathrm{op}}$, và $\operatorname{Hom}_{\mathcal{C}^{\mathrm{op}}}(-, A) = \operatorname{Hom}_{\mathcal{C}}(A, -)$. Vậy bổ đề có một dạng thứ hai.
@@ -80,6 +86,9 @@ Cho $\mathcal{C}$ là một phạm trù nhỏ địa phương, cho $G \colon \ma
 
 ::: proof
 Áp dụng @thm:yon-lemma cho tiền bó $G$ trên $\mathcal{C}^{\mathrm{op}}$ và vật $A$. Một cấu xạ $f \colon A \to Y$ của $\mathcal{C}$ là một cấu xạ $Y \to A$ của $\mathcal{C}^{\mathrm{op}}$, và $G$ biến nó thành $G(f)$.
+:::
+
+::: lean cor:yon-covariant
 :::
 
 Dạng hiệp biến trả lời một câu hỏi về các phép toán. Cho $U \colon \mathsf{Grp} \to \mathsf{Set}$ là hàm tử quên. Một phép biến đổi tự nhiên $\tau \colon U \Rightarrow U$ là một ánh xạ $\tau_G \colon G \to G$ cho mỗi nhóm, với $\psi(\tau_G(g)) = \tau_{G'}(\psi(g))$ cho mỗi đồng cấu $\psi$. Các ánh xạ $g \mapsto g^n$ là những phép toán như vậy. Còn phép toán nào khác không? Theo @ex:yon-representable, $U \cong \operatorname{Hom}(\mathbb{Z}, -)$. Vậy theo @cor:yon-covariant, các phép toán tương ứng với các phần tử của $U(\mathbb{Z}) = \mathbb{Z}$, và phép toán ứng với $n$ là $g \mapsto g^n$. Mọi phép toán một biến trên tất cả các nhóm, giao hoán với mọi đồng cấu, đều là một lũy thừa.

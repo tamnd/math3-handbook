@@ -13,6 +13,9 @@ Two events $A$ and $B$ of a probability space are **independent** when
 $$\mathbb{P}(A \cap B) = \mathbb{P}(A) \, \mathbb{P}(B).$$
 :::
 
+::: lean def:independent-events-general
+:::
+
 When $\mathbb{P}(B) > 0$, divide by $\mathbb{P}(B)$: the events $A$ and $B$ are independent exactly when $\mathbb{P}(A \mid B) = \mathbb{P}(A)$. So in the dice example $A$ and $S_7$ are independent, and $A$ and $S_8$ are not.
 
 ::: example ex:cp-independence-examples (Independent and not)
@@ -33,6 +36,9 @@ For three events $A$, $B$, $C$ we could ask that each pair be independent. That 
 A family $(A_i)_{i \in I}$ of events is **mutually independent** when for every finite nonempty set $J \subseteq I$ of indices
 $$\mathbb{P}\Big(\bigcap_{j \in J} A_j\Big) = \prod_{j \in J} \mathbb{P}(A_j).$$
 The family is **pairwise independent** when $A_i$ and $A_j$ are independent for all $i \ne j$ in $I$.
+:::
+
+::: lean def:mutually-independent
 :::
 
 For three events, mutual independence asks for four equations: one for each of the three pairs, and $\mathbb{P}(A \cap B \cap C) = \mathbb{P}(A) \, \mathbb{P}(B) \, \mathbb{P}(C)$. The family may be infinite, as the tosses of a coin in the next section; the definition still tests only finite subfamilies. When we say that events are independent with no other word, we mean mutually independent.
@@ -68,6 +74,9 @@ It is enough to replace one event at a time. If the family stays independent whe
 So let $k \in I$, and let $J \subseteq I$ be finite. If $k \notin J$, nothing changes in the equation for $J$. If $k \in J$, put $C = \bigcap_{j \in J, j \ne k} A_j$, an intersection of the other events of $J$ (with $C = \Omega$ when $J = \{k\}$). The set $C$ is the disjoint union of $C \cap A_k$ and $C \cap A_k^c$, so
 $$\mathbb{P}(C \cap A_k^c) = \mathbb{P}(C) - \mathbb{P}(C \cap A_k) = \prod_{j \ne k} \mathbb{P}(A_j) - \mathbb{P}(A_k) \prod_{j \ne k} \mathbb{P}(A_j) = \mathbb{P}(A_k^c) \prod_{j \ne k} \mathbb{P}(A_j),$$
 where the products run over $j \in J$, and we used the independence of the old family twice. This is the product rule for $J$ with $A_k^c$ in place of $A_k$.
+:::
+
+::: lean prop:cp-independent-complements
 :::
 
 ::: example ex:cp-reliability (Series and parallel)

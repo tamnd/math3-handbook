@@ -65,7 +65,7 @@ title: Solutions
 
 ::: solution exr:rsurf-order-rational
 1. $f = (z - 1)(z + 1)/z^3$, so $\operatorname{ord}_1 f = \operatorname{ord}_{-1} f = 1$ and $\operatorname{ord}_0 f = -3$. All other points of $\mathbb{C}$ have order $0$.
-2. $f(1/w) = (w^{-2} - 1) w^3 = w (1 - w^2)$, so $\operatorname{ord}_\infty f = 1$, which is $\deg q - \deg p = 3 - 2$.
+2. $f(1/w) = (w^{-2} - 1) w^3 = w (1 - w^2)$, so $\operatorname{ord}_\infty f = 1$, which is $3 - 2$, the degree of the denominator minus the degree of the numerator.
 3. $1 + 1 - 3 + 1 = 0$.
 :::
 

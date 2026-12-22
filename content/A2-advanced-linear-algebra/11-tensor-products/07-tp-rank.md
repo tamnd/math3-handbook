@@ -62,7 +62,7 @@ Times of the school product `Plain` and of `Strassen` with the cutoff 64, from t
 ## The exponent of matrix multiplication
 
 ::: definition def:tp-omega (Exponent of matrix multiplication)
-The **exponent of matrix multiplication** over a field $F$ is the number $\omega$, the infimum of all $\tau$ such that two $n \times n$ matrices over $F$ can be multiplied with $O(n^{\tau})$ additions, subtractions and multiplications in $F$.
+The **exponent of matrix multiplication** over a field $F$ is the infimum $\omega$ of all $\tau$ such that two $n \times n$ matrices over $F$ can be multiplied with $O(n^{\tau})$ additions, subtractions and multiplications in $F$.
 :::
 
 The product has $n^2$ entries and each needs at least one operation, so $2 \le \omega \le 3$. Strassen's algorithm gives $\omega \le \log_2 7$. The same proof works for every bilinear algorithm.

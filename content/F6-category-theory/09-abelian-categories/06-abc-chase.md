@@ -24,6 +24,9 @@ For part 1, let $x \in A_3$ with $a_3(x) = 0$. Then $a_4(f_3(x)) = g_3(a_3(x)) =
 Part 2 is the dual chase, and @exr:abc-prove-five carries it out. Part 3 follows from parts 1 and 2, since a bijective homomorphism of modules is an isomorphism.
 :::
 
+::: lean thm:abc-five
+:::
+
 @fig:abc-five shows the six steps of the chase in part 1.
 
 ::: figure fig:abc-five {fig=f6-abc-five width=0.95}
@@ -58,6 +61,9 @@ To define $\delta$, let $z \in \ker c$. Since $p$ is epi, $z = p(y)$ for some $y
 Exactness at $\ker c$: for $y \in \ker b$ we may lift $p(y)$ by $y$, and then $b(y) = 0$ gives $x = 0$, so $\delta(p(y)) = 0$. Conversely, let $\delta(z) = 0$, so $x = a(w)$ for some $w \in A$. Then $b(y - i(w)) = i'(x) - i'(a(w)) = 0$, so $y - i(w) \in \ker b$, and $p(y - i(w)) = p(y) = z$.
 
 Exactness at $\operatorname{coker} a$: the class of $\delta(z)$ maps to the class of $i'(x) = b(y)$ in $\operatorname{coker} b$, which is $0$. Conversely, let $x \in A'$ with $i'(x) = b(y)$ for some $y \in B$. Then $c(p(y)) = p'(b(y)) = p'(i'(x)) = 0$, so $z = p(y) \in \ker c$, and $\delta(z) = x + \operatorname{im} a$ by the definition. Exactness at $\ker b$ and at $\operatorname{coker} b$, and the last two statements, are chases of the same kind, and @exr:abc-prove-snake carries them out.
+:::
+
+::: lean thm:abc-snake
 :::
 
 @fig:abc-snake shows the construction of $\delta$, and an instance where $\delta$ is an isomorphism.
