@@ -225,3 +225,39 @@ func TestE8Roots(t *testing.T) {
 		t.Errorf("%d points and %d roots", len(points), len(roots))
 	}
 }
+
+// TestSigns generates all roots of each type from the simple roots. It fails if a root has coefficients of both signs,
+// or if the number of the roots is not l times the Coxeter number.
+func TestSigns(t *testing.T) {
+	for _, s := range systems() {
+		a := Pairings(s.simple)
+		var roots [][]int
+		found := map[string]bool{}
+		add := func(b []int) {
+			if k := fmt.Sprint(b); !found[k] {
+				found[k] = true
+				roots = append(roots, b)
+			}
+		}
+		for i := range a {
+			b := make([]int, len(a))
+			b[i] = 1
+			add(b)
+		}
+		for n := 0; n < len(roots); n++ {
+			plus, minus := false, false
+			for _, x := range roots[n] {
+				plus, minus = plus || x > 0, minus || x < 0
+			}
+			if plus == minus {
+				t.Fatalf("%s: the root %v does not have one sign", s.name, roots[n])
+			}
+			for i := range a {
+				add(Apply(a, []int{i}, roots[n]))
+			}
+		}
+		if len(roots) != len(a)*s.h {
+			t.Errorf("%s: %d roots, want %d", s.name, len(roots), len(a)*s.h)
+		}
+	}
+}

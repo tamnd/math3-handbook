@@ -29,6 +29,12 @@ for k := len(a); k > 0; k-- {
 }
 ```
 
+::: example ex:wgrp-chain-d4 (The chain for $D_4$)
+The simple roots are $\varepsilon_1 - \varepsilon_2$, $\varepsilon_2 - \varepsilon_3$, $\varepsilon_3 - \varepsilon_4$ and $\varepsilon_3 + \varepsilon_4$. For $k = 4$ the point is $v = \tfrac12(1, 1, 1, 1)$. It is orthogonal to the first three simple roots, and $\langle v, \alpha_4\rangle = 1$. The elements of $W(D_4)$ permute the coordinates and change an even number of signs. So the orbit consists of the vectors $\tfrac12(\pm1, \pm1, \pm1, \pm1)$ with an even number of minus signs. There are $1 + 6 + 1 = 8$ of them.
+
+The first three simple reflections exchange neighboring coordinates, so $W_3$, $W_2$ and $W_1$ are $S_4$, $S_3$ and $S_2$. For $k = 3$ we can take the point $(0, 0, 0, -1)$, and its orbit has $4$ points. For $k = 2$ and $k = 1$ the orbits have $3$ and $2$ points in the same way. So $\lvert W(D_4)\rvert = 8 \cdot 4 \cdot 3 \cdot 2 = 192$. This agrees with $2^3 \cdot 4!$ from @prop:wgrp-classical.
+:::
+
 ## The exceptional types
 
 Chapter 9 constructs $F_4$, $E_6$, $E_7$ and $E_8$. For this section we need only their simple roots, as data:
@@ -39,7 +45,7 @@ Chapter 9 constructs $F_4$, $E_6$, $E_7$ and $E_8$. For this section we need onl
 
 The numbers $\langle\alpha_i, \alpha_j\rangle$ of these vectors are integers. Our program applies the simple reflections until nothing new appears. It finds $48$, $72$, $126$ and $240$ vectors, and the coefficients of each vector have one sign.
 
-This is enough to know that we have root systems with these bases. Every vector $w\alpha_i$ in the set $\Phi$ is an integer combination of $\Delta$. By @eq:wgrp-conjugate its reflection is $ws_iw^{-1}$, which preserves $\Phi$. This gives (R1) and (R3). The number $\langle w\alpha_i, w'\alpha_j\rangle = \langle w'^{-1}w\alpha_i, \alpha_j\rangle$ is an integer, and this is (R4). If $\alpha_i$ and $c\alpha_i = w\alpha_j$ are both in $\Phi$, then $c$ is an integer, and so is $1/c$, since $w^{-1}\alpha_i = \tfrac1c\alpha_j$. So $c = \pm1$, and (R2) follows.
+This is enough to know that we have root systems with these bases. Every vector $w\alpha_i$ in the set $\Phi$ is an integer combination of $\Delta$. The computation of @eq:wgrp-conjugate uses only that $w$ keeps the inner product. So the reflection in $w\alpha_i$ is $ws_iw^{-1}$, which preserves $\Phi$. This gives (R1) and (R3). The number $\langle w\alpha_i, w'\alpha_j\rangle = \langle w'^{-1}w\alpha_i, \alpha_j\rangle$ is an integer, and this is (R4). For (R2) it is enough to treat a simple root, since every element of $\Phi$ is $w\alpha_i$ and we can apply $w^{-1}$. If $\alpha_i$ and $c\alpha_i = w\alpha_j$ are both in $\Phi$, then $c$ is an integer, and so is $1/c$, since $w^{-1}\alpha_i = \tfrac1c\alpha_j$. So $c = \pm1$, and (R2) follows.
 
 Now @alg:wgrp-order gives the orders. For $E_8$ the sizes of the eight orbits are $240, 56, 27, 16, 10, 3, 2, 2$, and their product is $696729600$. For $F_4$ the sizes are $24, 8, 3, 2$ with the product $1152$. The table collects the orders, together with the number $N$ of positive roots and a number $h_W$ that we define next.
 
@@ -78,7 +84,7 @@ Let $\Delta$ be a base of a root system $\Phi$. Any two products of all the simp
 So $h_W$ depends only on $\Phi$. Our test computes the order for twenty random orders of the factors in each irreducible type of rank at most $8$, and it finds no other value.
 
 ::: proposition prop:wgrp-coxeter-table (Coxeter numbers)
-The Coxeter numbers of the irreducible root systems are as follows.
+The irreducible root systems of the following types have these Coxeter numbers.
 
 | Type | $A_n$ | $B_n$, $C_n$ | $D_n$, $n \geq 3$ | $G_2$ | $F_4$ | $E_6$ | $E_7$ | $E_8$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -104,12 +110,12 @@ We use the bases of @prop:rsys-classical.
 Chapter 9 proves that this list of types is complete. So the equation holds for every irreducible root system. There is also a proof with the eigenvalues of $c$, without the list.
 
 ::: theorem thm:wgrp-coxeter-roots (Roots and the Coxeter number, without proof)
-Let $\Phi$ be an irreducible root system of rank $\ell$ with $N$ positive roots. Then $2N = \ell h_W$. A proof is in [@armstrong2009, Section 2.7]; see also [@humphreys1990, Chapter 3].
+Let $\Phi$ be an irreducible root system of rank $\ell$ with $N$ positive roots. Then $2N = \ell h_W$. Steinberg gave a proof that treats all types at once [@steinberg1959]. A short derivation from Coxeter's theorem on the eigenvalues of $c$ is in [@armstrong2009, Section 2.7], where Coxeter's theorem is stated without proof.
 :::
 
 The word irreducible is necessary. In $A_1 \times A_2$ the element $s_1s_2s_3$ has the order $6$, but $2N = 8$ and $\ell = 3$.
 
-The order of $W$ is also the product of the degrees of $\ell$ polynomials on $E$, by Chevalley's theorem on the polynomials that do not change under $W$. For $A_2$ the degrees are $2$ and $3$. We do not use this [@humphreys1990, Chapter 3].
+The order of $W$ is also the product of the degrees of $\ell$ polynomials on $E$, by Chevalley's theorem on the polynomials that do not change under $W$. For $A_2$ the degrees are $2$ and $3$. We do not use this. The product formula is in [@humphreys1990, Section 3.9].
 
 ::: check chk:wgrp-orders
 1. Compute the sizes of the orbits in @alg:wgrp-order for $A_3$ by hand, and check the order $24$.

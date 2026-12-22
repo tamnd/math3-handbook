@@ -19,7 +19,7 @@ By @eq:wgrp-equivariant it is enough to treat chambers.
 
 *Transitive.* Let $C = C(\Delta)$ and $\gamma \in C$, and let $\gamma'$ be a point of a chamber $C'$. Since $W$ is finite, we can choose $w \in W$ such that $(w\gamma', \gamma)$ is as large as possible. For each $i$ this gives
 $$ (w\gamma', \gamma) \geq (s_iw\gamma', \gamma) = (w\gamma', \gamma) - \langle w\gamma', \alpha_i\rangle(\alpha_i, \gamma) . $$ {#eq:wgrp-largest}
-Here $(\alpha_i, \gamma) > 0$, so $\langle w\gamma', \alpha_i\rangle \geq 0$. The vector $w\gamma'$ is regular, so $\langle w\gamma', \alpha_i\rangle > 0$ for all $i$. So $w\gamma' \in C$, and $wC' = C$. If also $w''C'' = C$, then $w''^{-1}w$ sends $C'$ to $C''$.
+Here $(\alpha_i, \gamma) > 0$, so $\langle w\gamma', \alpha_i\rangle \geq 0$. The vector $w\gamma'$ is regular, that is, it lies on no mirror. So $\langle w\gamma', \alpha_i\rangle > 0$ for all $i$. So $w\gamma' \in C$, and $wC' = C$. If also $w''C'' = C$, then $w''^{-1}w$ sends $C'$ to $C''$.
 
 *Free.* Let first $wC = C$. By @eq:wgrp-equivariant and @prop:rsys-chambers-bases, $w\Delta = \Delta$. So $w\alpha_i$ is positive for every $i$, and $\ell(ws_i) > \ell(w)$ for every $i$ by @prop:wgrp-length-inversions. But if $w \neq e$, a shortest word of $w$ has a last letter $s_i$, and then $\ell(ws_i) < \ell(w)$. So $w = e$. Now let $wC' = C'$ for any chamber $C'$. There is $u \in W$ with $C' = uC$, so $u^{-1}wu$ sends $C$ to $C$. So $u^{-1}wu = e$ and $w = e$.
 
@@ -40,13 +40,17 @@ The eight chambers of $B_2$ with $\alpha_1 = \varepsilon_1 - \varepsilon_2$ and 
 The twelve chambers of $G_2$. A label such as $121$ stands for $s_1s_2s_1$. The two ways around the origin from $C$ meet at the opposite chamber, where $121212$ and $212121$ are the same element.
 :::
 
-Which chambers are neighbors? By Section 8.3 the mirror of $\alpha_i$ is the only one that separates $C$ and $s_iC$. We apply $w$. Then the mirror of $w\alpha_i$ is the only one that separates $wC$ and $ws_iC$. So a step to a neighboring chamber multiplies the label by $s_i$ on the right. This is different from the action of the reflection $s_i$ on the plane, which sends $wC$ to $s_iwC$ and multiplies on the left.
+Call two chambers neighbors if exactly one mirror separates them. By Section 8.3 the mirror of $\alpha_i$ is the only one that separates $C$ and $s_iC$. We apply $w$. Then the mirror of $w\alpha_i$ is the only one that separates $wC$ and $ws_iC$. So $wC$ and $ws_iC$ are neighbors, and the step from one to the other multiplies the label by $s_i$ on the right. This is different from the action of the reflection $s_i$ on the plane, which sends $wC$ to $s_iwC$ and multiplies on the left.
 
 A word $(i_1, \dots, i_k)$ therefore describes a path of chambers from $C$ to $wC$, called a gallery:
 $$ C, \quad s_{i_1}C, \quad s_{i_1}s_{i_2}C, \quad \dots, \quad s_{i_1}s_{i_2}\cdots s_{i_k}C = wC . $$ {#eq:wgrp-gallery}
 We read the word from left to right along the path. In step $a$ the path crosses the mirror of the root $s_{i_1}\cdots s_{i_{a-1}}(\alpha_{i_a})$.
 
-How many mirrors separate $C$ from $wC$? Let $\gamma \in C$ and $\beta \in \Phi^+$. Then $(w\gamma, \beta) = (\gamma, w^{-1}\beta)$ is negative exactly when $\beta \in \operatorname{Inv}(w^{-1})$. So the number is $n(w^{-1}) = \ell(w^{-1}) = \ell(w)$. Every path from $C$ to $wC$ has to cross each of these mirrors. If the word is a shortest one, there are only $\ell(w)$ steps. So the gallery crosses each of these mirrors once, and it crosses no other mirror (@fig:wgrp-gallery).
+How many mirrors separate $C$ from $wC$? Let $\gamma \in C$ and $\beta \in \Phi^+$. Then $(w\gamma, \beta) = (\gamma, w^{-1}\beta)$ is negative exactly when $\beta \in \operatorname{Inv}(w^{-1})$. So the number is $n(w^{-1}) = \ell(w^{-1}) = \ell(w)$.
+
+In particular $C$ and $uC$ are neighbors exactly when $\ell(u) = 1$, so when $u$ is a simple reflection. We apply $w$. The neighbors of $wC$ are exactly the $\ell$ chambers $ws_1C, \dots, ws_\ell C$, one for each simple root.
+
+Now take a word of $w$. Every path from $C$ to $wC$ has to cross each of these mirrors. If the word is a shortest one, there are only $\ell(w)$ steps. So the gallery crosses each of these mirrors once, and it crosses no other mirror (@fig:wgrp-gallery).
 
 ::: figure fig:wgrp-gallery {fig=a9-wgrp-gallery width=1}
 Two galleries from $C$ to $s_1s_2C$ in $A_2$. (a) The shortest word $s_1s_2$ crosses two mirrors, each once. (b) The word $s_2s_1s_2s_1$ has the same product and four crossings. It crosses the mirror of $\alpha_2$, drawn thick, at the first and at the last step. These are the two letters that @ex:wgrp-shorten omits.
@@ -79,6 +83,16 @@ These $s_i$ fix $v$. Conversely, if $wv = v$, then the claim in the last proof w
 
 ::: example ex:wgrp-sorting (Sorting)
 For $A_n$ the closed chamber consists of the vectors with $v_1 \geq v_2 \geq \dots \geq v_{n+1}$, and $W$ permutes the coordinates. So the point of the orbit of $v$ in $\overline{C}$ is the sorted vector. It is unique, but a permutation that sorts $v$ is not unique when $v$ has equal coordinates. The stabilizer of $v = (3, 3, 1, -7)$ is $\{e, (1\ 2)\}$, generated by the one exchange of neighbors that fixes $v$. The orbit has $24/2 = 12$ points.
+:::
+
+How do we find the point in $\overline{C}$ in practice? Look for a simple root with $(v, \alpha_i) < 0$ and replace $v$ by $s_iv$. Repeat this until there is no such root. For $\gamma \in C$ each step makes $(v, \gamma)$ larger, and the orbit is finite, so this stops.
+
+::: example ex:wgrp-descent (Into the closed chamber of $B_3$)
+Here $s_1$ and $s_2$ exchange neighboring coordinates, and $s_3$ changes the sign of the last one. We start at $v = (1, -3, 2)$ and use $s_2, s_1, s_3, s_2, s_1$ in this order:
+$$ (1, -3, 2) \to (1, 2, -3) \to (2, 1, -3) \to (2, 1, 3) \to (2, 3, 1) \to (3, 2, 1) . $$
+The first reflection acts first, so it is the last letter of the word: $wv = (3, 2, 1)$ with $w = s_1s_2s_3s_1s_2$.
+
+We find $\ell(w)$ without this word. The point $wv$ is in $C$. So for a positive root $\beta$ the root $w\beta$ is negative exactly when $(wv, w\beta) = (v, \beta)$ is negative. So $\operatorname{Inv}(w)$ consists of the positive roots with a negative inner product with $(1, -3, 2)$. They are $\varepsilon_1 - \varepsilon_3$, $\varepsilon_2 - \varepsilon_3$, $\varepsilon_2$, $\varepsilon_1 + \varepsilon_2$ and $\varepsilon_2 + \varepsilon_3$. So $\ell(w) = 5$, and our word is a shortest one.
 :::
 
 If $v \in C$, no simple reflection fixes $v$. So the stabilizer is $\{e\}$, and by the orbit-stabilizer theorem (@thm:act-orbit-stabilizer) the orbit has $\lvert W\rvert$ points. The vector with $\langle v, \alpha_j\rangle = 1$ for all $j$ is of this kind. For a point on a mirror the orbit is smaller, as in @ex:wgrp-orbit-a2.
