@@ -79,7 +79,7 @@ So the recursion is $y[n] = \frac12 x[n-1] + \frac14 x[n-2] + \frac32 y[n-1] - \
 :::
 
 ::: solution exr:ztrf-triangle
-The quotient $H = \frac{1}{A}$ is in lowest terms, so @thm:ztrf-stability asks for all roots of $P(z) = z^2 - a_1 z - a_2$ in the open disc. (If $a_2 = 0$ or $a_1 = a_2 = 0$, then $P$ has extra roots at $0$, which do not matter.) The first test number is $\gamma_2 = -a_2$, and the first condition is $|a_2| < 1$. The new coefficient is
+The quotient $H = \frac{1}{A}$ is in lowest terms, so @thm:ztrf-stability asks for all roots of $P(z) = z^2 - a_1 z - a_2$ in the open disc. (If $a_2 = 0$, then $P$ has extra roots at $0$, which do not matter.) The first test number is $\gamma_2 = -a_2$, and the first condition is $|a_2| < 1$. The new coefficient is
 $$ \frac{-a_1 - (-a_2)(-a_1)}{1 - a_2^2} = \frac{-a_1 (1 + a_2)}{1 - a_2^2} = \frac{-a_1}{1 - a_2} . $$
 Since $1 - a_2 > 0$, the second condition is $|a_1| < 1 - a_2$.
 :::

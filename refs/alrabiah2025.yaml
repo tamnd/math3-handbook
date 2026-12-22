@@ -1,0 +1,11 @@
+key: alrabiah2025
+type: article
+authors: [Omar Alrabiah, Zeyu Guo, Venkatesan Guruswami, Ray Li, Zihan Zhang]
+title: Random Reed-Solomon codes achieve list-decoding capacity with linear-sized alphabets
+journal: Advances in Combinatorics
+volume: 2025
+number: 8
+year: 2025
+doi: 10.19086/aic.2025.8
+open: true
+note: Proves that Reed-Solomon codes with random points over a field of size linear in the length have short lists up to capacity.

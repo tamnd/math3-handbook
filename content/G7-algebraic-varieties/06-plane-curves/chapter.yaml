@@ -1,0 +1,5 @@
+title: Plane curves and their singularities
+budget: 29
+concepts: [algebraic-plane-curve, multiplicity-of-curve-point, tangent-lines-at-singular-point, ordinary-multiple-point, analytic-equivalence-singularities, double-point-type, hessian-curve, linear-system-of-curves]
+figures: [g7-pcrv-opening, g7-pcrv-lowest, g7-pcrv-trefoil, g7-pcrv-line-order, g7-pcrv-double, g7-pcrv-real-node, g7-pcrv-hessian, g7-pcrv-cubics, g7-pcrv-pencil, g7-pcrv-monoid]
+sources: [fulton1969, brieskornknorrer1986, reid1988, shafarevich2013, newton1704, cramer1750, euler1750, plucker1839, hesse1844, harnack1876, mathlib2026]

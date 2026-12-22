@@ -1,0 +1,10 @@
+# The labels of figs/A7/a7-grob-map.py in Vietnamese.
+'monomial orders': 'thứ tự đơn thức'
+'division': 'phép chia'
+'Gröbner bases': 'cơ sở Gröbner'
+"Buchberger's algorithm": 'thuật toán Buchberger'
+'membership': 'thuộc iđêan'
+'elimination': 'khử biến'
+'Hilbert functions': 'hàm Hilbert'
+'zeros, radicals': 'nghiệm, căn'
+'intersections, quotients': 'giao, thương'

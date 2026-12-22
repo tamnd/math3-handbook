@@ -1,0 +1,3 @@
+# The labels of figs/C6/c6-fftp-rounding.py in Vietnamese.
+# Alt: Sai số tương đối theo độ dài, từ 2 mũ 4 đến 2 mũ 16, với các trục lôgarit. Các chấm đi lên chậm từ khoảng 0.7 đến khoảng 1.6 nhân mười mũ trừ 7, ngay phía trên đường chấm chấm của đơn vị làm tròn, và nằm dưới đường nét đứt, đường này lại nằm dưới đường liền của cận.
+"bound": "cận"

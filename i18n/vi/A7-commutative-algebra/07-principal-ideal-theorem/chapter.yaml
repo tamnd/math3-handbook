@@ -1,0 +1,9 @@
+title: "Định lý iđêan chính Krull"
+budget: 28
+concepts: [prime-avoidance, ideal-height, krull-principal-ideal-theorem, krull-height-theorem]
+figures: [a7-kpit-opening, a7-kpit-avoidance, a7-kpit-height, a7-kpit-hypersurface, a7-kpit-cutting, a7-kpit-converse, a7-kpit-nagata, a7-kpit-fibre, a7-kpit-map]
+sources: [krull1928b, krull1938, beachyweakley1984, nagata1962, matsumura1986, atiyahmacdonald1969, eisenbud1995, mathlib2026]
+source: content/A7-commutative-algebra/07-principal-ideal-theorem/chapter.yaml
+source_hash: "87211f01"
+translator: agent
+reviewed_by: ""

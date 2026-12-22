@@ -5267,6 +5267,103 @@
   home: C6/02-sampling/09-smpl-rate
   prerequisites: [linear-map]
 
+# C6 Chapter 3 The discrete Fourier transform and the FFT
+- id: frequency-bin
+  term:
+    en: frequency bin
+    vi: ngăn tần số
+  forms:
+    en: [frequency bins]
+    vi: [các ngăn tần số]
+  home: C6/03-discrete-fourier-transform/01-fftp-opening
+  prerequisites: [discrete-fourier-transform]
+- id: spectral-window
+  term:
+    en: window function
+    vi: hàm cửa sổ
+  forms:
+    en: [window functions, Hann window, Hann windows, Hamming window, Hamming windows]
+    vi: [cửa sổ Hann, cửa sổ Hamming]
+  home: C6/03-discrete-fourier-transform/02-fftp-windows
+  prerequisites: [frequency-bin]
+- id: kaiser-window
+  term:
+    en: Kaiser window
+    vi: cửa sổ Kaiser
+  forms:
+    en: [Kaiser windows]
+    vi: [các cửa sổ Kaiser]
+  home: C6/03-discrete-fourier-transform/02-fftp-windows
+  prerequisites: [spectral-window]
+- id: spectral-leakage
+  term:
+    en: spectral leakage
+    vi: rò rỉ phổ
+  home: C6/03-discrete-fourier-transform/02-fftp-windows
+  prerequisites: [spectral-window, dirichlet-kernel]
+- id: mixed-radix-transform
+  term:
+    en: mixed-radix fast Fourier transform
+    vi: biến đổi Fourier nhanh cơ số hỗn hợp
+  forms:
+    en: [mixed-radix transform, mixed-radix transforms]
+    vi: [biến đổi cơ số hỗn hợp]
+  home: C6/03-discrete-fourier-transform/03-fftp-factoring
+  prerequisites: [discrete-fourier-transform]
+- id: bluestein-algorithm
+  term:
+    en: Bluestein's algorithm
+    vi: thuật toán Bluestein
+  home: C6/03-discrete-fourier-transform/04-fftp-bluestein
+  prerequisites: [discrete-fourier-transform, circular-convolution]
+- id: overlap-add-method
+  term:
+    en: overlap-add method
+    vi: phương pháp chồng và cộng
+  home: C6/03-discrete-fourier-transform/05-fftp-overlap
+  prerequisites: [circular-convolution, zero-padding]
+- id: toeplitz-matrix
+  term:
+    en: Toeplitz matrix
+    vi: ma trận Toeplitz
+  forms:
+    en: [Toeplitz matrices]
+    vi: [các ma trận Toeplitz]
+  home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
+  prerequisites: [matrix]
+- id: circulant-matrix
+  term:
+    en: circulant matrix
+    vi: ma trận tuần hoàn
+  forms:
+    en: [circulant matrices]
+    vi: [các ma trận tuần hoàn]
+  home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
+  prerequisites: [toeplitz-matrix, circular-convolution]
+- id: circulant-preconditioner
+  term:
+    en: circulant preconditioner
+    vi: tiền điều kiện tuần hoàn
+  forms:
+    en: [circulant preconditioners]
+    vi: [các tiền điều kiện tuần hoàn]
+  home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
+  prerequisites: [circulant-matrix, preconditioner, conjugate-gradient]
+- id: periodogram
+  term:
+    en: periodogram
+    vi: chu kỳ đồ
+  forms:
+    en: [periodograms]
+    vi: [các chu kỳ đồ]
+  home: C6/03-discrete-fourier-transform/08-fftp-periodogram
+  prerequisites: [discrete-fourier-transform, exponential-distribution]
+- id: welch-method
+  term:
+    en: Welch's method
+    vi: phương pháp Welch
+  home: C6/03-discrete-fourier-transform/08-fftp-periodogram
+  prerequisites: [periodogram, spectral-window]
 # C6 Chapter 5 The z-transform
 - id: z-transform
   term:

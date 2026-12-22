@@ -10,11 +10,11 @@ Giờ bạn có thể đi lại giữa các phương trình, iđêan, điểm v�
 
 ## G13 Lược đồ
 
-Chương 12 mô tả một đa tạp như một không gian với các hàm, được dán từ các mảnh affine, và mục cuối của nó nêu những gì mô tả này bỏ qua. Một lược đồ có một điểm cho mỗi iđêan nguyên tố, và nó có thể mang các hàm lũy linh, chúng ghi nhớ rằng một điểm được đếm hai lần. Nó cũng có thể sống trên $\mathbb{Z}$, nên vành các số nguyên và một đường cong phẳng trở thành những không gian cùng loại. G13 dựng ngôn ngữ này từ các mảnh affine của Mục 12.3 và phép dán của Mục 12.4. Mục 3.5 đã chứng minh rằng các đa tạp xạ ảnh là đầy đủ. Cột mốc của G13 là cùng định lý đó cho các lược đồ: các cấu xạ xạ ảnh là riêng. Nó cũng cần F6 Lý thuyết phạm trù.
+Chương 12 mô tả một đa tạp như một không gian với các hàm, được dán từ các mảnh afin, và mục cuối của nó nêu những gì mô tả này bỏ qua. Một lược đồ có một điểm cho mỗi iđêan nguyên tố, và nó có thể mang các hàm lũy linh, chúng ghi nhớ rằng một điểm được đếm hai lần. Nó cũng có thể sống trên $\mathbb{Z}$, nên vành các số nguyên và một đường cong phẳng trở thành những không gian cùng loại. G13 dựng ngôn ngữ này từ các mảnh afin của Mục 12.3 và phép dán của Mục 12.4. Mục 3.5 đã chứng minh rằng các đa tạp xạ ảnh là đầy đủ. Cột mốc của G13 là cùng định lý đó cho các lược đồ: các cấu xạ xạ ảnh là riêng. Nó cũng cần F6 Lý thuyết phạm trù.
 
 ## A11 Nhóm đại số
 
-Các nhóm $\mathrm{GL}_n$ và $\mathrm{SL}_n$ của Mục 1.7 là các đa tạp có phép nhân là một cấu xạ. A11 nghiên cứu các đa tạp affine có một phép nhân như vậy. Các đa tạp cờ của Mục 10.4 và các ô của Mục 10.6 trở lại như các thương của một nhóm và như các ô Bruhat của nó. Cột mốc của nó là phép phân loại các nhóm reductive tách theo dữ liệu nghiệm của chúng. Nó cũng cần A9 Đại số Lie và A10 Đại số đồng điều.
+Các nhóm $\mathrm{GL}_n$ và $\mathrm{SL}_n$ của Mục 1.7 là các đa tạp có phép nhân là một cấu xạ. A11 nghiên cứu các đa tạp afin có một phép nhân như vậy. Các đa tạp cờ của Mục 10.4 và các ô của Mục 10.6 trở lại như các thương của một nhóm và như các ô Bruhat của nó. Cột mốc của nó là phép phân loại các nhóm reductive tách theo dữ liệu nghiệm của chúng. Nó cũng cần A9 Đại số Lie và A10 Đại số đồng điều.
 
 ## G29 Kỳ dị và G23 Stack và moduli
 

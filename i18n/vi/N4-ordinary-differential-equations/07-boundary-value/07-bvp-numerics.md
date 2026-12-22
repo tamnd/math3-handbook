@@ -26,7 +26,7 @@ dọc theo $y = y(\cdot\,; m)$.
 ::: proof
 Viết phương trình thành hệ $x_1' = x_2$, $x_2' = f(t, x_1, x_2)$ với giá trị ban đầu $(\alpha, m)$. Theo @thm:dep-differentiable, nghiệm thuộc lớp $C^1$ theo giá trị ban đầu, và đạo hàm của nó theo hướng $(0, 1)$ là nghiệm của hệ biến phân $z_1' = z_2$, $z_2' = f_y z_1 + f_{y'} z_2$ với $z(a) = (0, 1)$. Đây là @eq:bvp-variational với $z = z_1$, và $F'(m) = z_1(b)$.
 
-Với một phương trình tuyến tính, $y(t; m) - y(t; 0)$ là nghiệm của phương trình thuần nhất với các giá trị ban đầu $0$ và $m$, nên nó bằng $m z(t)$, và $F(m) = F(0) + m z(b)$. Nếu $z(b) \ne 0$, $F$ có đúng một nghiệm. Nếu $z(b) = 0$, thì $z$ là một nghiệm khác không của bài toán thuần nhất với $y(a) = y(b) = 0$, và @thm:bvp-alternative loại trừ một nghiệm duy nhất. Cát tuyến qua hai điểm của đồ thị một hàm affine với $F(m_0) \ne F(m_1)$ chính là đồ thị đó, nên nghiệm của nó là nghiệm của $F$.
+Với một phương trình tuyến tính, $y(t; m) - y(t; 0)$ là nghiệm của phương trình thuần nhất với các giá trị ban đầu $0$ và $m$, nên nó bằng $m z(t)$, và $F(m) = F(0) + m z(b)$. Nếu $z(b) \ne 0$, $F$ có đúng một nghiệm. Nếu $z(b) = 0$, thì $z$ là một nghiệm khác không của bài toán thuần nhất với $y(a) = y(b) = 0$, và @thm:bvp-alternative loại trừ một nghiệm duy nhất. Cát tuyến qua hai điểm của đồ thị một hàm afin với $F(m_0) \ne F(m_1)$ chính là đồ thị đó, nên nghiệm của nó là nghiệm của $F$.
 :::
 
 ::: algorithm alg:bvp-shooting (Phương pháp bắn với phương pháp cát tuyến)

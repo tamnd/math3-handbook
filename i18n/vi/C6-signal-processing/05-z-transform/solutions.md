@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C6-signal-processing/05-z-transform/solutions.md
-source_hash: "4c02bcf6"
+source_hash: "59757b33"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Vậy bộ lọc đệ quy là $y[n] = \frac12 x[n-1] + \frac14 x[n-2] + \frac32
 :::
 
 ::: solution exr:ztrf-triangle
-Thương $H = \frac{1}{A}$ ở dạng tối giản, nên @thm:ztrf-stability đòi hỏi mọi nghiệm của $P(z) = z^2 - a_1 z - a_2$ nằm trong hình tròn mở. (Nếu $a_2 = 0$ hoặc $a_1 = a_2 = 0$ thì $P$ có thêm các nghiệm tại $0$, và chúng không ảnh hưởng gì.) Số thử đầu tiên là $\gamma_2 = -a_2$, và điều kiện thứ nhất là $|a_2| < 1$. Hệ số mới là
+Thương $H = \frac{1}{A}$ ở dạng tối giản, nên @thm:ztrf-stability đòi hỏi mọi nghiệm của $P(z) = z^2 - a_1 z - a_2$ nằm trong hình tròn mở. (Nếu $a_2 = 0$ thì $P$ có thêm các nghiệm tại $0$, và chúng không ảnh hưởng gì.) Số thử đầu tiên là $\gamma_2 = -a_2$, và điều kiện thứ nhất là $|a_2| < 1$. Hệ số mới là
 $$ \frac{-a_1 - (-a_2)(-a_1)}{1 - a_2^2} = \frac{-a_1 (1 + a_2)}{1 - a_2^2} = \frac{-a_1}{1 - a_2} . $$
 Vì $1 - a_2 > 0$ nên điều kiện thứ hai là $|a_1| < 1 - a_2$.
 :::
