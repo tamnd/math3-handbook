@@ -38,7 +38,7 @@ Points of the Klein quadric, drawn as a surface on the left, are lines of space 
 The two kinds of planes in the Klein quadric. Left, lines through a point $a$. Right, lines in a plane $h$. In each family any two lines meet, and each family is a projective plane of lines.
 :::
 
-So the Klein quadric contains two families of planes, one for the points and one for the planes of $\mathbb{P}^3$. Two planes of the same family have exactly one common point: through two different points $a \ne b$ there is one line, and two planes $h \ne h'$ meet in one line. Two planes $\Pi_a$ and $\Pi_h$ of different families are disjoint if $a \notin h$. If $a \in h$, their intersection is a pencil, a line of $\mathbb{P}^5$.
+So the Klein quadric contains two families of planes, one for the points and one for the planes of $\mathbb{P}^3$. Two different planes of the same family have exactly one common point: through two different points $a \ne b$ there is one line, and two planes $h \ne h'$ meet in one line. Two planes $\Pi_a$ and $\Pi_h$ of different families are disjoint if $a \notin h$. If $a \in h$, their intersection is a pencil, a line of $\mathbb{P}^5$.
 
 ## The lines that meet a given line
 
