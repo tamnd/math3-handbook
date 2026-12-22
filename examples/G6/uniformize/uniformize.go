@@ -1,7 +1,7 @@
 // Package uniformize computes Green's function of a plane region on a grid of
 // squares by raising a subharmonic function, and distances in the hyperbolic
 // plane, the algorithms of G6 Chapter 9. Green is a discrete form of Perron's
-// method (alg:unfm-discrete-perron), and Distance uses the half plane
+// method (alg:unfm-discrete-perron), and Distance uses the half-plane
 // (alg:unfm-hyperbolic-distance).
 package uniformize
 
@@ -49,8 +49,8 @@ func Green(n int, inside func(x, y float64) bool, tol float64) ([][]float64, int
 
 // region distance
 
-// Distance returns the hyperbolic distance of two points of the upper half
-// plane.
+// Distance returns the hyperbolic distance of two points of the upper
+// half-plane.
 func Distance(z, w complex128) float64 {
 	rho := cmplx.Abs(z-w) / cmplx.Abs(z-cmplx.Conj(w))
 	return 2 * math.Atanh(rho)
@@ -58,7 +58,7 @@ func Distance(z, w complex128) float64 {
 
 // endregion
 
-// ToDisc maps the upper half plane onto the unit disc with i going to 0.
+// ToDisc maps the upper half-plane onto the unit disc with i going to 0.
 func ToDisc(z complex128) complex128 {
 	return (z - 1i) / (z + 1i)
 }

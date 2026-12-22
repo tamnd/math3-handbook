@@ -20,4 +20,4 @@ In Mathlib [@mathlib2026] we found covering maps `IsCoveringMap`, the example `C
 
 ## Other books
 
-Donaldson [@donaldson2011] proves the theorem from an existence theorem for harmonic forms with Hilbert space methods. The book [@saintgervais2016] gives several proofs in modern language, among them those of Koebe and Poincaré, with their history.
+Donaldson [@donaldson2011] deduces the theorem from an existence theorem for the equation $\Delta \varphi = \rho$, where $\rho$ is a $2$-form with integral $0$. He proves the existence with Hilbert space methods. The book [@saintgervais2016] gives several proofs in modern language, among them those of Koebe and Poincaré, with their history.

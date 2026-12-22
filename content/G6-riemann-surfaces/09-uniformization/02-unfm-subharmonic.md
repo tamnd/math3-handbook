@@ -64,7 +64,7 @@ The Poisson modification of $u = |x|$ in the disc $B = \{ |z| \leq 1 \}$. (a) Th
 ::: example ex:unfm-abs-x (The modification of $|x|$)
 On the unit circle $|x| = |\cos \theta|$. This function has the Fourier series $\frac{2}{\pi} + \frac{4}{\pi} \sum_{k \geq 1} \frac{(-1)^{k + 1}}{4 k^2 - 1} \cos 2 k \theta$. So
 $$ u_B(r e^{i \theta}) = \frac{2}{\pi} + \frac{4}{\pi} \sum_{k \geq 1} \frac{(-1)^{k + 1}}{4 k^2 - 1} \, r^{2k} \cos 2 k \theta . $$
-At the centre $u = 0$ and $u_B = \frac{2}{\pi} \approx 0.637$. The modification has removed the edge of $|x|$ inside $B$ and made a new, weaker edge on the circle.
+At the centre $u = 0$ and $u_B = \frac{2}{\pi} \approx 0.637$. The modification has removed the edge of $|x|$ inside $B$ and made a new edge on the circle.
 :::
 
 ::: check chk:unfm-subharmonic

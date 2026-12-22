@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D4-probabilistic-method/12-thresholds/solutions.md
-source_hash: "07b4e046"
+source_hash: "739eee71"
 translator: agent
 reviewed_by: ""
 ---
@@ -123,7 +123,7 @@ Mã đã được kiểm tra với Lean 4.36.0 và Mathlib. Trên `Finset`, th�
 :::
 
 ::: solution exr:kkc-compute-ratio
-Phép kiểm thử `TestQBelowPc` của `examples/D4/thresholds/` làm việc này, với bộ sinh PCG khởi tạo bằng hạt giống $(5, 6)$ và từ $4$ đến $8$ điểm. Trên $50$ họ của nó, tỉ số $p_c / (q \ln \ell)$ lớn nhất là $1.72$, nhỏ hơn $46.2$ hơn $26$ lần. Các hạt giống khác cho các số khác. Họ các tập chứa $\{1, 2\}$ cho $1/\ln 2 \approx 1.44$, như trong @sec:kkc-open.
+Phép kiểm thử `TestQBelowPc` của `examples/D4/thresholds/` làm việc này, với bộ sinh PCG khởi tạo bằng hạt giống $(5, 6)$ và từ $4$ đến $8$ điểm. Trên $50$ họ của nó, tỉ số $p_c / (q \ln \ell)$ lớn nhất là $1.72$, nhỏ hơn $46.2$ hơn $26$ lần. Các hạt giống khác cho các số khác. Họ các tập chứa $\{1, 2\}$ cho $1/\ln 2 \approx 1.44$, theo bảng của @sec:kkc-expectation.
 :::
 
 ::: hint exr:kkc-fragment-uniform

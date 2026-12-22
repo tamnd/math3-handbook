@@ -54,7 +54,7 @@ Let $X$ have small cutoffs. Let $S$ be a bounded smooth real function on $X$ wit
 :::
 
 ::: proof
-In a chart $d \star dS = \Delta S \, dx \wedge dy$. Let $|S| \leq M$, and let $\chi$ be a smooth function with compact support and values in $[0, 1]$. The form $\chi^2 (S + M) \star dS$ has compact support, so by Stokes' theorem (@thm:stk-stokes)
+In a chart $d \star dS = \Delta S \, dx \wedge dy$. Let $|S| \leq M$, and let $\chi$ be a smooth function with compact support and values in $[0, 1]$. The form $\chi^2 (S + M) \star dS$ has compact support, so by Stokes's theorem (@thm:stk-stokes)
 $$ 0 = \int_X \chi^2 \, dS \wedge \star dS + \int_X 2 \chi (S + M) \, d\chi \wedge \star dS + \int_X \chi^2 (S + M) \, d \star dS . $$
 The last integral is not negative. So by the Cauchy-Schwarz inequality
 $$ \| \chi \, dS \|^2 \leq 4 M \, \| d\chi \| \, \| \chi \, dS \| , \qquad \text{that is} \quad \| \chi \, dS \| \leq 4 M \| d\chi \| . $$
@@ -80,11 +80,11 @@ off $p$. So $\Delta S \geq 0$, also at $p$ by continuity. By @lem:unfm-liouville
 $$ \chi = 1 \text{ on } D , \qquad \chi = \beta(w) \text{ on } \Omega \setminus D , \qquad \chi = 0 \text{ on } X \setminus \Omega . $$
 Then $\chi = 1$ on $K$ and for $|z| \leq r_2$, and $\chi = 0$ near $\partial \Omega$, where $w$ tends to $0$. So $\chi$ is smooth with compact support.
 
-Let $\varphi \colon X \to [0, 1]$ be smooth, $0$ for $|z| \leq r_1$ and $1$ outside $\{ |z| < r_2 \}$, and let $\mathrm{B}(t) = \int_0^t \beta'(s)^2 \, ds$. Then $\mathrm{B}(t) = 0$ for $t \leq \frac{1}{8}$, and $\mathrm{B}(t) = \mathrm{B}(1) \leq c^2$ for $t \geq \frac{1}{2}$. Where $\varphi \neq 1$ on $\Omega \setminus D$ we have $\beta'(w) = 0$. The form $\varphi \, \mathrm{B}(w) \star dw$ has compact support in $\Omega \setminus D$, and $d \star dw = 0$. By Stokes' theorem
+Let $\varphi \colon X \to [0, 1]$ be smooth, $0$ for $|z| \leq r_1$ and $1$ outside $\{ |z| < r_2 \}$, and let $\mathrm{B}(t) = \int_0^t \beta'(s)^2 \, ds$. Then $\mathrm{B}(t) = 0$ for $t \leq \frac{1}{8}$, and $\mathrm{B}(t) = \mathrm{B}(1) \leq c^2$ for $t \geq \frac{1}{2}$. Where $\varphi \neq 1$ on $\Omega \setminus D$ we have $\beta'(w) = 0$. The form $\varphi \, \mathrm{B}(w) \star dw$ has compact support in $\Omega \setminus D$, and $d \star dw = 0$. By Stokes's theorem
 $$ \| d\chi \|^2 = \int \varphi \, \beta'(w)^2 \, dw \wedge \star dw = - \int \mathrm{B}(w) \, d\varphi \wedge \star dw = - \mathrm{B}(1) \int d\varphi \wedge \star dw , $$
-since $w \geq \frac{1}{2}$ on the support of $d\varphi$. Now $d\varphi \wedge \star dw = d(w - 1) \wedge \star d\varphi$, and by Stokes' theorem again
+since $w \geq \frac{1}{2}$ on the support of $d\varphi$. Now $d\varphi \wedge \star dw = d(w - 1) \wedge \star d\varphi$, and by Stokes's theorem again
 $$ \| d\chi \|^2 = \mathrm{B}(1) \int (w - 1) \, d \star d\varphi \leq c^2 \varepsilon \int_{r_1 \leq |z| \leq r_2} |\Delta \varphi| \, dx \, dy . $$ {#eq:unfm-cutoff-energy}
-The function $\varphi$ was chosen before $K$ and $\varepsilon$. So $\| d\chi \|$ is as small as we like, and $X$ has small cutoffs, a contradiction.
+The choice of $\varphi$ depends only on $r_1$ and $r_2$, and not on $K$ and $\varepsilon$. So $\| d\chi \|$ is as small as we like, and $X$ has small cutoffs, a contradiction.
 
 *A bound for the family.* Let $q$ be the maximum of $\omega$ on the circle $|z| = r'$. By the claim $q < 1$. Let $v \in \mathcal{F}_p$, let $M$ be its maximum on the circle $|z| = r$, and let $\Omega = \Omega_n$ contain a compact set outside which $v = 0$. By the comparison principle on $\Omega \setminus D$, $v \leq M \omega_\Omega \leq M \omega$ there. So $v \leq M q$ for $|z| = r'$. For each $\eta > 0$ the function $v + \log |z| + \eta \log(|z|/r')$ is subharmonic for $0 < |z| < r'$. It tends to $- \infty$ at $p$, and it is at most $M q + \log r'$ for $|z| = r'$. By the comparison principle, with $\eta \to 0$,
 $$ v + \log |z| \leq M q + \log r' \qquad (0 < |z| \leq r') . $$ {#eq:unfm-green-bound}
