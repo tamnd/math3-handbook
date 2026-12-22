@@ -1,7 +1,7 @@
 ---
 title: "Ma trận Cartan"
 source: content/A9-lie-algebras/09-dynkin-classification/02-dynk-cartan-matrix.md
-source_hash: "7d65f2f4"
+source_hash: "5c226ed6"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,13 +76,13 @@ Theo (B1), $f$ là một đẳng cấu tuyến tính. Cho $(c_{ij})$ là ma tr�
 
 *Các nghiệm dương.* Ta chứng minh bằng quy nạp theo $h \geq 1$: với các số nguyên $k_i \geq 0$ có $\sum k_i = h$, vectơ $\sum k_i\alpha_i$ là nghiệm khi và chỉ khi $\sum k_i\alpha'_i$ là nghiệm. Với $h = 1$ cả hai là nghiệm đơn. Giả sử khẳng định đúng với mọi tổng không vượt quá $h$.
 
-Cho $\beta = \sum k_j\alpha_j$ là một nghiệm có chiều cao $h$. Theo giả thiết quy nạp $f(\beta)$ là một nghiệm. Cố định $i$. Ta khẳng định rằng $\beta + \alpha_i \in \Phi$ khi và chỉ khi $f(\beta) + \alpha'_i \in \Phi'$. Nếu $\beta = \alpha_i$, cả hai đều sai theo (R2). Nếu không, cho $r$ và $q$ là hai số của dây của $\beta$ dọc theo $\alpha_i$. Vì $\beta$ không là bội của $\alpha_i$, nó có một hệ số dương tại một nghiệm đơn khác. Vậy $\beta - j\alpha_i$ với $j \geq 1$ chỉ có thể là nghiệm nếu nó dương, và khi đó chiều cao của nó nhỏ hơn $h$. Theo giả thiết quy nạp $\beta - j\alpha_i$ là nghiệm khi và chỉ khi $f(\beta) - j\alpha'_i$ là nghiệm. Vậy $r$ cũng là số ấy của dây của $f(\beta)$ dọc theo $\alpha'_i$. Ngoài ra
+Cho $\beta = \sum k_j\alpha_j$ là một nghiệm có chiều cao $h$. Theo giả thiết quy nạp $f(\beta)$ là một nghiệm. Cố định $i$. Ta khẳng định rằng $\beta + \alpha_i \in \Phi$ khi và chỉ khi $f(\beta) + \alpha'_i \in \Phi'$. Nếu $\beta = \alpha_i$, cả hai đều sai theo (R2). Nếu không, cho $r$ và $q$ là hai số của dây của $\beta$ dọc theo $\alpha_i$. Vì $\beta$ không là bội của $\alpha_i$, nó có một hệ số dương tại một nghiệm đơn khác. Vậy $\beta - j\alpha_i$ với $j \geq 1$ chỉ có thể là nghiệm nếu nó dương, và khi đó chiều cao của nó nhỏ hơn $h$. Theo giả thiết quy nạp $\beta - j\alpha_i$ là nghiệm khi và chỉ khi $f(\beta) - j\alpha'_i$ là nghiệm. Vậy $r$ cũng là số tương ứng của dây của $f(\beta)$ dọc theo $\alpha'_i$. Ngoài ra
 $$ \langle\beta, \alpha_i\rangle = \sum_j k_jc_{ji} = \langle f(\beta), \alpha'_i\rangle . $$
 Theo @prop:rsys-strings, $q = r - \langle\beta, \alpha_i\rangle$ là cùng một số cho cả hai dây. Vectơ $\beta + \alpha_i$ là nghiệm khi và chỉ khi $q \geq 1$, và điều này chứng minh khẳng định.
 
 Theo phần 2 của @prop:rsys-add-simple, mọi nghiệm dương có chiều cao $h + 1$ là $\beta + \alpha_i$ với một nghiệm $\beta$ có chiều cao $h$ và một $i$ nào đó, và điều tương tự đúng trong $\Phi'$. Vậy mệnh đề đúng với $h + 1$.
 
-*Mọi nghiệm và các phép ghép cặp của chúng.* Phép quy nạp chứng tỏ rằng $f$ đưa các nghiệm dương của $\Phi$ lên các nghiệm dương của $\Phi'$. Cùng với các nghiệm đối ta được $f(\Phi) = \Phi'$. Cho $\alpha, \beta \in \Phi$. Nếu $\beta = \pm\alpha$, thì $\langle\beta, \alpha\rangle = \pm2 = \langle f(\beta), f(\alpha)\rangle$. Nếu không thì $\langle\beta, \alpha\rangle = r - q$ theo @prop:rsys-strings. Vì $f(\beta + i\alpha) = f(\beta) + if(\alpha)$ và $f(\Phi) = \Phi'$, hai dây có cùng $r$ và cùng $q$. Vậy các phép ghép cặp khớp nhau.
+*Mọi nghiệm và các phép ghép cặp của chúng.* Phép quy nạp chứng tỏ rằng $f$ đưa tập các nghiệm dương của $\Phi$ lên toàn bộ tập các nghiệm dương của $\Phi'$. Cùng với các nghiệm đối ta được $f(\Phi) = \Phi'$. Cho $\alpha, \beta \in \Phi$. Nếu $\beta = \pm\alpha$, thì $\langle\beta, \alpha\rangle = \pm2 = \langle f(\beta), f(\alpha)\rangle$. Nếu không thì $\langle\beta, \alpha\rangle = r - q$ theo @prop:rsys-strings. Vì $f(\beta + i\alpha) = f(\beta) + if(\alpha)$ và $f(\Phi) = \Phi'$, hai dây có cùng $r$ và cùng $q$. Vậy các phép ghép cặp khớp nhau.
 :::
 
 Chứng minh này cũng là một phương pháp: nó tìm mọi nghiệm dương từ ma trận, hết chiều cao này đến chiều cao khác. Chiều ngược lại dễ. Một đẳng cấu $f$ gửi một cơ sở nghiệm đến một cơ sở nghiệm có cùng ma trận Cartan, vì nó giữ nguyên các phép ghép cặp.

@@ -13,7 +13,7 @@ Có bao nhiêu đại số Lie đơn? Vô số, nhưng danh sách của chúng n
 Các sơ đồ Dynkin liên thông: bốn dãy ở bên trái và năm sơ đồ riêng lẻ ở bên phải. Các đỉnh được đánh số như trong sách của Bourbaki. Một mũi tên chỉ về phía nghiệm ngắn hơn.
 :::
 
-Chương này chứng minh rằng danh sách ấy đầy đủ. Trước hết một cơ sở nghiệm của hệ nghiệm trở thành một ma trận các số nguyên, và ma trận trở thành một đồ thị. Sau đó hình học phẳng và một bất đẳng thức chỉ để lại chín kiểu đồ thị. Cuối cùng ta trở về từ các đồ thị đến các đại số. Cho bước này ta cần một định lý của Serre, được phát biểu mà không chứng minh. Kết quả là cột mốc của tập này.
+Chương này chứng minh rằng danh sách ấy đầy đủ. Trước hết một cơ sở nghiệm của hệ nghiệm trở thành một ma trận các số nguyên, và ma trận trở thành một đồ thị. Sau đó hình học phẳng và một bất đẳng thức chỉ để lại chín kiểu đồ thị. Cuối cùng ta trở về từ các đồ thị đến các đại số. Ở bước này ta cần một định lý của Serre, được phát biểu mà không kèm chứng minh. Kết quả là cột mốc của tập này.
 
 ## Mục tiêu
 
@@ -34,4 +34,4 @@ Từ Chương 7 bạn cần [[root-system|hệ nghiệm]], [[root-system-base|c�
 
 ## Quy ước
 
-Như trong Chương 7, $\Phi$ là một hệ nghiệm trong một không gian euclid $E$, và $\langle v, \alpha \rangle = 2(v, \alpha)/(\alpha, \alpha)$ tuyến tính theo $v$. Một cơ sở nghiệm $\Delta$ đi kèm với một thứ tự $\alpha_1, \dots, \alpha_n$ của các phần tử của nó, và $n$ là hạng. Mọi đại số Lie đều hữu hạn chiều, trừ khi bài viết nói khác. Ta đánh số các nghiệm đơn của mỗi kiểu như Bourbaki [@bourbaki1968]. Trong $B_n$, $C_n$, $D_n$ đây là thứ tự của @prop:rsys-classical, và trong $G_2$ nghiệm $\alpha_1$ ngắn.
+Như trong Chương 7, $\Phi$ là một hệ nghiệm trong một không gian euclid $E$, và $\langle v, \alpha \rangle = 2(v, \alpha)/(\alpha, \alpha)$ tuyến tính theo $v$. Một cơ sở nghiệm $\Delta$ đi kèm với một thứ tự $\alpha_1, \dots, \alpha_n$ của các phần tử của nó, và $n$ là hạng. Mọi đại số Lie đều hữu hạn chiều, trừ khi có nói khác. Ta đánh số các nghiệm đơn của mỗi kiểu như Bourbaki [@bourbaki1968]. Trong $B_n$, $C_n$, $D_n$ đây là thứ tự của @prop:rsys-classical, và trong $G_2$ nghiệm $\alpha_1$ ngắn.

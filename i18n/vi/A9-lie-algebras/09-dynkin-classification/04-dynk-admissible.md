@@ -64,7 +64,7 @@ Các đồ thị của @fig:dynk-forbidden bị loại vì những lý do sau.
 
 - Một chu trình mâu thuẫn với quy tắc 3.
 - Một đỉnh có bốn cạnh đơn mâu thuẫn với quy tắc 4. Một đỉnh có hai cạnh kép, hoặc có một cạnh ba và thêm một cạnh nữa, cũng vậy.
-- Một đỉnh rẽ nhánh là một đỉnh có ba đỉnh kề. Nếu có hai đỉnh như vậy với chỉ các cạnh đơn giữa chúng, hãy lấy hai đỉnh gần nhau nhất. Xích giữa chúng có thêm hai cạnh ở mỗi đầu. Theo quy tắc 5 ta co nó lại thành một đỉnh có bốn cạnh, trái với quy tắc 4.
+- Một đỉnh rẽ nhánh là một đỉnh có ba đỉnh kề. Nếu có hai đỉnh như vậy mà giữa chúng chỉ có các cạnh đơn, hãy lấy hai đỉnh gần nhau nhất. Xích giữa chúng có thêm hai cạnh ở mỗi đầu. Theo quy tắc 5 ta co nó lại thành một đỉnh có bốn cạnh, trái với quy tắc 4.
 - Nếu có hai cạnh kép, hãy lấy hai cạnh kép gần nhau nhất, và co xích giữa chúng lại. Ta được một đỉnh có hai cạnh kép, tức là lại có bốn cạnh.
 :::
 

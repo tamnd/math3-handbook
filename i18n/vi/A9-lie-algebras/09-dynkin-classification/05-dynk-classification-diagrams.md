@@ -1,7 +1,7 @@
 ---
 title: "Phép phân loại các sơ đồ"
 source: content/A9-lie-algebras/09-dynkin-classification/05-dynk-classification-diagrams.md
-source_hash: "4b2c7f42"
+source_hash: "3c760d34"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,10 +11,10 @@ Các quy tắc để lại bốn dạng: một xích, một xích có một cạ
 
 ## Các cây có ba nhánh
 
-Với các số nguyên $p, q, r \geq 1$ cho $T_{p,q,r}$ là cây có ba nhánh gồm các cạnh đơn gặp nhau tại một đỉnh chung. Các nhánh có $p$, $q$ và $r$ đỉnh, và ta đếm đỉnh chung trong mỗi nhánh. Vậy $T_{p,q,r}$ có $p + q + r - 2$ đỉnh. Nếu một trong ba số là $1$, nó là một xích. Nếu không, đỉnh chung là một đỉnh rẽ nhánh. @fig:dynk-tpqr cho thấy $T_{5,3,2}$ và điều kiện mà ta sẽ tìm ra.
+Với các số nguyên $p, q, r \geq 1$ cho $T_{p,q,r}$ là cây có ba nhánh gồm các cạnh đơn gặp nhau tại một đỉnh chung. Các nhánh có $p$, $q$ và $r$ đỉnh, và ta đếm đỉnh chung trong mỗi nhánh. Vậy $T_{p,q,r}$ có $p + q + r - 2$ đỉnh. Nếu một trong ba số là $1$, cây là một xích. Nếu không, đỉnh chung là một đỉnh rẽ nhánh. @fig:dynk-tpqr cho thấy $T_{5,3,2}$ và điều kiện mà ta sẽ tìm ra.
 
 ::: figure fig:dynk-tpqr {fig=a9-dynk-tpqr width=1}
-(a) Cây $T_{5,3,2}$, tức là $E_8$, với các nhánh có $5$, $3$ và $2$ đỉnh. (b) Các cặp $(p, q)$ với $p \geq q \geq 2$ cho các cây $T_{p,q,2}$. Miền tô màu là $1/p + 1/q + 1/2 > 1$, và các chấm trong đó là các sơ đồ kiểu D và E. Các vòng tròn nhỏ trên đường cong là $(4, 4)$ và $(6, 3)$.
+(a) Cây $T_{5,3,2}$, tức là $E_8$, với các nhánh có $5$, $3$ và $2$ đỉnh. (b) Các cặp $(p, q)$ với $p \geq q \geq 2$ cho các cây $T_{p,q,2}$. Miền được tô màu là $1/p + 1/q + 1/2 > 1$, và các chấm trong đó là các sơ đồ kiểu D và E. Các vòng tròn nhỏ trên đường cong là $(4, 4)$ và $(6, 3)$.
 :::
 
 ## Định lý
@@ -63,7 +63,7 @@ Từ $p \geq q \geq r$ ta được $3/r > 1$, nên $r = 2$. Khi đó $1/p + 1/q 
 
 Bất đẳng thức @eq:dynk-pqr không chỉ là điều kiện cần. Hãy gán cho $T_{p,q,r}$ ma trận với $2$ trên đường chéo và $-1$ cho mỗi cạnh, và cho $x_p$ là định thức của nó khi $q$ và $r$ cố định. Với $p = 1$ ta có một xích gồm $q + r - 1$ đỉnh, nên $x_1 = q + r$. Bây giờ bỏ đầu mút của nhánh thứ nhất. Theo khai triển @eq:dynk-leaf, $x_p = 2x_{p-1} - x_{p-2}$ với $p \geq 3$. Với $p = 2$ đỉnh chung là đỉnh kề của đầu mút. Khi bỏ cả hai, còn lại hai xích gồm $q - 1$ và $r - 1$ đỉnh, nên $x_2 = 2(q + r) - qr$. Vậy mỗi bước cộng thêm cùng một số $q + r - qr$, và $x_p = qr + p(q + r - qr)$. Đó là
 $$ \det T_{p,q,r} = pqr\left(\frac1p + \frac1q + \frac1r - 1\right) . $$ {#eq:dynk-tpqr-det}
-Giả sử bất đẳng thức đúng. Hãy dựng cây từ xích gồm nhánh thứ hai và nhánh thứ ba, rồi thêm lần lượt từng đỉnh của nhánh thứ nhất. Mỗi bước cho một xích hoặc một cây $T_{k,q,r}$ với $k \leq p$. Mọi định thức của chúng đều dương, vì $1/k \geq 1/p$. Vậy ma trận xác định dương theo tiêu chuẩn các định thức con chính dẫn đầu (@thm:positive-definite-tests), và một nửa của nó chứa các tích trong của một tập chấp nhận được.
+Giả sử bất đẳng thức đúng. Hãy dựng cây từ xích gồm nhánh thứ hai và nhánh thứ ba, rồi thêm lần lượt từng đỉnh của nhánh thứ nhất. Mỗi bước cho một xích hoặc một cây $T_{k,q,r}$ với $k \leq p$. Mọi định thức của chúng đều dương, vì $1/k \geq 1/p$. Vậy ma trận xác định dương theo tiêu chuẩn các định thức con chính ở góc trên bên trái (@thm:positive-definite-tests), và một nửa của nó chứa các tích trong của một tập chấp nhận được.
 
 Với $(5, 3, 2)$ đây là $6 + 10 + 15 - 30 = 1$, định thức của $E_8$. Ba bộ ba có tổng bằng $1$ là $(3, 3, 3)$, $(4, 4, 2)$ và $(6, 3, 2)$, và các cây của chúng có định thức $0$. Cũng các bộ ba ấy mô tả các phép lát mặt phẳng bằng những tam giác bằng nhau với các góc $\pi/p$, $\pi/q$, $\pi/r$. Các bộ ba có tổng lớn hơn $1$ thuộc về mặt cầu và các khối đa diện đều theo cùng cách đó.
 
@@ -110,13 +110,13 @@ Phép tìm kiếm tìm ra các kiểu của định lý và không gì khác. Đ
 ::: example ex:dynk-finite-type (Mọi ma trận kiểu hữu hạn là một ma trận Cartan)
 Cho $C$ có kiểu hữu hạn. Cho $S$ là ma trận đối xứng với $2$ trên đường chéo và $-\sqrt{c_{ij}c_{ji}}$ ở các vị trí khác. Trước hết giả sử đồ thị của $C$ không có chu trình. Trong khai triển của một định thức con chính chỉ còn lại các tích theo các cặp $c_{ij}c_{ji}$, nên $S$ và $C$ có cùng các định thức con chính. Vậy $S$ xác định dương, và $\tfrac12S$ chứa các tích trong của một tập chấp nhận được.
 
-Bây giờ giả sử có một chu trình, và lấy một chu trình ngắn nhất. Phần tương ứng của $C$ có thêm hai số hạng trong định thức, $-P_1$ và $-P_2$, là các tích của những $|c_{ij}|$ theo hai chiều quanh chu trình. Với $S$ cả hai được thay bằng $-\sqrt{P_1P_2}$. Vì $P_1 + P_2 \geq 2\sqrt{P_1P_2}$, định thức của $S$ ít nhất bằng định thức của $C$, nên nó dương. Các định thức con nhỏ hơn khớp nhau như trước. Vậy phần này của $S$ xác định dương và cho một tập chấp nhận được có một chu trình, trái với quy tắc 3.
+Bây giờ giả sử có một chu trình, và lấy một chu trình ngắn nhất. Phần tương ứng của $C$ có thêm hai số hạng trong định thức, $-P_1$ và $-P_2$, trong đó $P_1$ và $P_2$ là các tích của những $|c_{ij}|$ theo hai chiều quanh chu trình. Với $S$ cả hai được thay bằng $-\sqrt{P_1P_2}$. Vì $P_1 + P_2 \geq 2\sqrt{P_1P_2}$, định thức của $S$ ít nhất bằng định thức của $C$, nên nó dương. Các định thức con nhỏ hơn khớp nhau như trước. Vậy phần này của $S$ xác định dương và cho một tập chấp nhận được có một chu trình, trái với quy tắc 3.
 
-Vậy chứng minh của @thm:dynk-diagrams áp dụng được cho $C$. Nếu đồ thị liên thông, $C$ là một phép đánh số lại của ma trận của một trong chín kiểu. Theo Mục 9.6 mỗi ma trận trong đó là một ma trận Cartan, và một ma trận có nhiều thành phần được ghép từ các khối như vậy.
+Vậy chứng minh của @thm:dynk-diagrams áp dụng được cho $C$. Nếu đồ thị liên thông, $C$ thu được từ ma trận của một trong chín kiểu bằng một phép đánh số lại. Theo Mục 9.6 mỗi ma trận trong đó là một ma trận Cartan, và một ma trận có nhiều thành phần được ghép từ các khối như vậy.
 :::
 
 ::: check chk:dynk-classification-diagrams
 1. Tìm các bộ ba $(p, q, r)$ với $p \geq q \geq r \geq 2$ và $1/p + 1/q + 1/r > 1$ sao cho $T_{p,q,r}$ có đúng $7$ đỉnh.
 2. Vì sao xích gồm năm đỉnh với cạnh kép giữa đỉnh thứ hai và đỉnh thứ ba không phải là đồ thị Coxeter của một cơ sở nghiệm?
-3. Có bao nhiêu ma trận là phép đánh số lại của ma trận Cartan của $D_4$?
+3. Có bao nhiêu ma trận thu được từ ma trận Cartan của $D_4$ bằng một phép đánh số lại?
 :::

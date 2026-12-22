@@ -15,7 +15,7 @@ Bây giờ ta có mọi phần: danh sách các sơ đồ, một hệ nghiệm c
 Một **đại số Lie ngoại lệ** là một đại số Lie đơn hữu hạn chiều trên $\mathbb{C}$ có hệ nghiệm thuộc kiểu $E_6$, $E_7$, $E_8$, $F_4$ hoặc $G_2$. Với các kiểu này ta viết $\mathfrak{e}_6$, $\mathfrak{e}_7$, $\mathfrak{e}_8$, $\mathfrak{f}_4$ và $\mathfrak{g}_2$ cho đại số $L(C)$ của ma trận Cartan $C$.
 :::
 
-Theo @thm:dynk-serre năm đại số $L(C)$ là nửa đơn với hệ nghiệm bất khả quy đã cho. Theo @thm:rsys-simple-irreducible chúng là đơn. Vậy các đại số Lie ngoại lệ tồn tại, và trong cuốn sách này sự tồn tại của chúng dựa vào định lý Serre.
+Theo @thm:dynk-serre năm đại số $L(C)$ là các đại số nửa đơn với hệ nghiệm bất khả quy đã cho. Theo @thm:rsys-simple-irreducible chúng là các đại số đơn. Vậy các đại số Lie ngoại lệ tồn tại, và trong cuốn sách này sự tồn tại của chúng dựa vào định lý Serre.
 
 ## Định lý
 
@@ -34,15 +34,15 @@ Một đại số có hạng $\ell$ với $N$ nghiệm dương có số chiều 
 :::
 
 ::: proof
-*Kiểu của một đại số.* Cho $L$ là đơn. Chọn một đại số con xuyến tối đại $H$. Hệ nghiệm $\Phi$ của $L$ đối với $H$ là bất khả quy theo @thm:rsys-simple-irreducible. Theo @thm:dynk-root-systems nó thuộc đúng một trong chín kiểu, dù ta dùng cơ sở nghiệm nào.
+*Kiểu của một đại số.* Cho $L$ là một đại số đơn. Chọn một đại số con xuyến tối đại $H$. Hệ nghiệm $\Phi$ của $L$ đối với $H$ là bất khả quy theo @thm:rsys-simple-irreducible. Theo @thm:dynk-root-systems nó thuộc đúng một trong chín kiểu, dù ta dùng cơ sở nghiệm nào.
 
 *Kiểu không phụ thuộc vào $H$.* Cho $f \colon L \to L'$ là một đẳng cấu của các đại số Lie đơn. Cho $H'$ là một đại số con xuyến tối đại bất kỳ của $L'$, với hệ nghiệm $\Phi'$. Trường hợp $L' = L$ và $f = \mathrm{id}$ cũng được bao gồm. Ảnh $f(H)$ là một đại số con xuyến tối đại của $L'$. Theo @prop:rtsp-toral-cartan, $f(H)$ và $H'$ là các đại số con Cartan của $L'$. Theo @thm:rtsp-conjugacy có một tự đẳng cấu $g$ của $L'$ với $g(f(H)) = H'$. Đặt $a = g \circ f$. Khi đó $a \colon L \to L'$ là một đẳng cấu với $a(H) = H'$.
 
 Với một nghiệm $\beta \in \Phi$ và $x \in L_\beta$, $h' \in H'$ ta có $[h', a(x)] = a([a^{-1}(h'), x]) = \beta(a^{-1}(h'))a(x)$. Vậy $\beta \mapsto \beta \circ a^{-1}$ là một song ánh từ $\Phi$ đến $\Phi'$, và nó đến từ một ánh xạ tuyến tính $H^* \to H'^*$. Đẳng cấu $a$ mang dạng Killing của $L$ đến dạng Killing của $L'$. Các tích trong trên các không gian sinh thực của các nghiệm đến từ các dạng Killing, nên ánh xạ tuyến tính ấy giữ nguyên chúng. Vậy $\Phi$ và $\Phi'$ đẳng cấu với nhau. Ta thấy rằng các đại số đẳng cấu có cùng kiểu, với mọi cách chọn các đại số con xuyến tối đại.
 
-*Danh sách có một đại số cho mỗi kiểu.* Bốn dãy cổ điển là đơn và có các hệ nghiệm $A_n$, $B_n$, $C_n$ và $D_n$ theo @prop:rtsp-classical-roots và Mục 7.9. Các điều kiện đặt lên $n$ là các điều kiện của @thm:dynk-diagrams. Năm kiểu còn lại thuộc về các đại số ngoại lệ.
+*Danh sách có một đại số cho mỗi kiểu.* Bốn dãy cổ điển gồm các đại số đơn và có các hệ nghiệm $A_n$, $B_n$, $C_n$ và $D_n$ theo @prop:rtsp-classical-roots và Mục 7.9. Các điều kiện đặt lên $n$ là các điều kiện của @thm:dynk-diagrams. Năm kiểu còn lại thuộc về các đại số ngoại lệ.
 
-*Sự tồn tại và tính duy nhất với một $L$ cho trước.* Cho $L$ là đơn thuộc kiểu $X$, và cho $L'$ là đại số thuộc kiểu $X$ trong danh sách. Các hệ nghiệm của chúng đẳng cấu với nhau theo @thm:dynk-root-systems. Vậy $L \cong L'$ theo @thm:dynk-isomorphism. Nếu $L$ cũng đẳng cấu với $L''$ trong danh sách, thì $L''$ cũng thuộc kiểu $X$, nên $L'' = L'$.
+*Sự tồn tại và tính duy nhất với một $L$ cho trước.* Cho $L$ là một đại số đơn thuộc kiểu $X$, và cho $L'$ là đại số thuộc kiểu $X$ trong danh sách. Các hệ nghiệm của chúng đẳng cấu với nhau theo @thm:dynk-root-systems. Vậy $L \cong L'$ theo @thm:dynk-isomorphism. Nếu $L$ cũng đẳng cấu với $L''$ trong danh sách, thì $L''$ cũng thuộc kiểu $X$, nên $L'' = L'$.
 
 *Số chiều.* Phân tích không gian nghiệm cho $\dim L = \ell + |\Phi| = \ell + 2N$. Với các kiểu ngoại lệ số nghiệm lần lượt là $12$, $48$, $72$, $126$ và $240$.
 :::
@@ -62,7 +62,7 @@ Cuốn sách này chứng minh phép phân loại, trừ hai định lý chỉ �
 
 Mọi thứ khác đều được chứng minh ở đây: phép phân loại các sơ đồ, chín hệ nghiệm và sự tương ứng giữa chúng.
 
-Với một số sự lặp lại, chỉ cần số chiều là đủ. Các đại số $\mathfrak{sl}_9$ và $\mathfrak{so}_9$ có các số chiều $80$ và $36$. Nhưng $\mathfrak{so}_{13}$, $\mathfrak{sp}_{12}$ và $\mathfrak{e}_6$ đều có số chiều $78$, và $\mathfrak{so}_{2n+1}$ và $\mathfrak{sp}_{2n}$ luôn có cùng số chiều. Để phân biệt chúng ta cần hệ nghiệm.
+Với một số trường hợp, chỉ cần số chiều là đủ để loại trừ sự lặp lại. Các đại số $\mathfrak{sl}_9$ và $\mathfrak{so}_9$ có các số chiều $80$ và $36$. Nhưng $\mathfrak{so}_{13}$, $\mathfrak{sp}_{12}$ và $\mathfrak{e}_6$ đều có số chiều $78$, và $\mathfrak{so}_{2n+1}$ và $\mathfrak{sp}_{2n}$ luôn có cùng số chiều. Để phân biệt chúng, ta cần hệ nghiệm.
 
 Có những cách khác để dựng các đại số ngoại lệ. Cách lâu đời nhất liên quan đến $\mathfrak{g}_2$. Các octonion là một đại số có số chiều $8$ với một phép nhân không kết hợp. Các phép suy dẫn của nó tạo thành một đại số Lie đơn có số chiều $14$, và đó là $\mathfrak{g}_2$. Khẳng định tương ứng cho các nhóm là của Cartan, năm 1914 [@baez2002]. @exr:dynk-octonions chứng minh điều ấy và không dùng định lý Serre cho sự tồn tại. Các đại số ngoại lệ khác cũng có liên hệ với các octonion [@baez2002].
 
@@ -85,14 +85,14 @@ Khẳng định thứ nhất và thứ ba nằm trong Chương 1 (@prop:lalg-so4
 Hệ nghiệm của $\mathfrak{so}_6$ là $D_3$ với cơ sở nghiệm $\varepsilon_1 - \varepsilon_2$, $\varepsilon_2 - \varepsilon_3$, $\varepsilon_2 + \varepsilon_3$. Nghiệm thứ nhất được nối với hai nghiệm kia bằng các cạnh đơn, và hai nghiệm này trực giao với nhau. Vậy sơ đồ là một xích gồm ba đỉnh, tức là sơ đồ $A_3$. Theo @thm:dynk-cartan-determines và @thm:dynk-isomorphism, $\mathfrak{so}_6 \cong \mathfrak{sl}_4$.
 :::
 
-Vậy mỗi sơ đồ trông như một trường hợp mới trong @fig:dynk-low-rank là một trường hợp cũ. Chứng minh không cho một ánh xạ tường minh. Với $\mathfrak{so}_6$ lũy thừa ngoài bậc hai của $\mathbb{C}^4$ cho một ánh xạ như vậy (@exr:dynk-so6). $\mathfrak{so}_2$ có số chiều $1$ và không nửa đơn.
+Vậy mỗi sơ đồ trông như một trường hợp mới trong @fig:dynk-low-rank thực ra là một trường hợp cũ. Chứng minh không cho một ánh xạ tường minh. Với $\mathfrak{so}_6$ lũy thừa ngoài bậc hai của $\mathbb{C}^4$ cho một ánh xạ như vậy (@exr:dynk-so6). $\mathfrak{so}_2$ có số chiều $1$ và không nửa đơn.
 
 ::: figure fig:dynk-low-rank {fig=a9-dynk-low-rank width=0.95}
 Các sơ đồ bằng nhau trong hạng nhỏ. $B_2$ và $C_2$ chỉ khác nhau ở việc đổi chỗ các số. $D_2$ và $A_1 \times A_1$ là hai đỉnh không có cạnh nào. Trong $D_3$ và $A_3$ đỉnh $1$ của $D_3$ là đỉnh giữa của xích.
 :::
 
 ::: check chk:dynk-classification
-1. Một đại số Lie đơn có hạng $4$ và số chiều $36$. Những đại số nào là khả dĩ, và bạn có thể quyết định giữa chúng như thế nào?
+1. Một đại số Lie đơn có hạng $4$ và số chiều $36$. Đó có thể là những đại số nào, và bạn có thể phân biệt chúng như thế nào?
 2. Bước nào của chứng minh sẽ hỏng trên $\mathbb{R}$?
 3. Tìm mọi đại số Lie nửa đơn có số chiều $11$, sai khác đẳng cấu.
 :::

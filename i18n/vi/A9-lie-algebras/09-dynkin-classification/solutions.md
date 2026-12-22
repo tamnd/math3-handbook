@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A9-lie-algebras/09-dynkin-classification/solutions.md
-source_hash: "4c082f49"
+source_hash: "2b023822"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ reviewed_by: ""
 ::: answer chk:dynk-classification-diagrams
 1. $p + q + r = 9$ và $r = 2$ cho $(5, 2, 2)$ và $(4, 3, 2)$. Đó là $D_7$ và $E_7$.
 2. Ở đây $p = 2$ và $q = 3$, nên $(p - 1)(q - 1) = 2$. Trong bước 3 của chứng minh của @thm:dynk-diagrams số này phải nhỏ hơn $2$.
-3. Ma trận được xác định bởi số của đỉnh giữa, vì mọi cạnh là cạnh đơn. Vậy có $4$ ma trận. Đó là $4!/6$, trong đó $6$ là số các phép đối xứng của sơ đồ.
+3. Ma trận được xác định bởi số thứ tự của đỉnh giữa, vì mọi cạnh là cạnh đơn. Vậy có $4$ ma trận. Đó là $4!/6$, trong đó $6$ là số các phép đối xứng của sơ đồ.
 :::
 
 ::: answer chk:dynk-construction
@@ -72,7 +72,7 @@ Mỗi ma trận là chuyển vị của ma trận kia. Nghiệm đối ngẫu c�
 :::
 
 ::: solution exr:dynk-det-an
-Với $n = 1$ định thức là $2$, và với $n = 2$ nó là $4 - 1 = 3$. Với $n$ lớn hơn hãy dùng các phép biến đổi hàng không làm thay đổi định thức. Cộng $\tfrac12$ lần hàng $1$ vào hàng $2$. Phần tử đường chéo $2$ của hàng $2$ trở thành $2 - \tfrac12 = \tfrac32$, và phần tử đứng trước nó trở thành $0$. Cộng $\tfrac23$ lần hàng mới $2$ vào hàng $3$. Phần tử đường chéo của hàng này trở thành $2 - \tfrac23 = \tfrac43$. Cộng $\tfrac34$ lần hàng mới $3$ vào hàng $4$, và được $2 - \tfrac34 = \tfrac54$. Bây giờ ma trận là tam giác trên. Vậy các định thức là $2$, rồi $2 \cdot \tfrac32 = 3$, rồi $3 \cdot \tfrac43 = 4$, và $4 \cdot \tfrac54 = 5$. Trong mỗi trường hợp chúng là $n + 1$.
+Với $n = 1$ định thức là $2$, và với $n = 2$ nó là $4 - 1 = 3$. Với $n$ lớn hơn hãy dùng các phép biến đổi hàng không làm thay đổi định thức. Cộng $\tfrac12$ lần hàng $1$ vào hàng $2$. Phần tử đường chéo $2$ của hàng $2$ trở thành $2 - \tfrac12 = \tfrac32$, và phần tử đứng trước nó trở thành $0$. Cộng $\tfrac23$ lần hàng $2$ mới vào hàng $3$. Phần tử đường chéo của hàng này trở thành $2 - \tfrac23 = \tfrac43$. Cộng $\tfrac34$ lần hàng $3$ mới vào hàng $4$, và được $2 - \tfrac34 = \tfrac54$. Bây giờ ma trận là tam giác trên. Vậy các định thức là $2$, rồi $2 \cdot \tfrac32 = 3$, rồi $3 \cdot \tfrac43 = 4$, và $4 \cdot \tfrac54 = 5$. Trong mỗi trường hợp chúng là $n + 1$.
 :::
 
 ::: solution exr:dynk-rank-two-dim
@@ -123,9 +123,9 @@ Có $12$ nghiệm, nên các nghiệm dương là $\alpha_1$, $\alpha_2$, $\alph
 ::: solution exr:dynk-so6
 1. $\Lambda^4V$ được sinh bởi $e_1 \wedge e_2 \wedge e_3 \wedge e_4$, nên $B$ được xác định, và nó song tuyến tính. Ta có $(v \wedge w) \wedge (v' \wedge w') = (v' \wedge w') \wedge (v \wedge w)$, vì ta chuyển hai vectơ qua hai vectơ khác và thực hiện bốn phép đổi chỗ. Vậy $B$ đối xứng. Trong cơ sở $e_i \wedge e_j$ với $i < j$, mỗi vectơ có $B = \pm1$ với vectơ của hai chỉ số còn lại và $B = 0$ với mọi vectơ khác. Vậy $B$ không suy biến.
 
-2. Ma trận $x$ tác động trên $\Lambda^4V$ bằng tổng trên bốn thừa số, và đó là phép nhân với $\operatorname{tr}(x) = 0$. Tác động tuân theo quy tắc tích, nên $x\omega \wedge \omega' + \omega \wedge x\omega' = x(\omega \wedge \omega') = 0$.
+2. Ma trận $x$ tác động lên $\Lambda^4V$ bằng tổng trên bốn thừa số, và đó là phép nhân với $\operatorname{tr}(x) = 0$. Tác động tuân theo quy tắc tích, nên $x\omega \wedge \omega' + \omega \wedge x\omega' = x(\omega \wedge \omega') = 0$.
 
-3. Theo phần 2, tác động cho một đồng cấu từ $\mathfrak{sl}_4$ đến đại số $\mathfrak{so}(\Lambda^2V, B)$ gồm các ánh xạ tuyến tính thỏa mãn phương trình của phần 2. Hạt nhân của nó là một iđêan. Hạt nhân không là toàn bộ $\mathfrak{sl}_4$, vì $E_{12}(e_2 \wedge e_3) = e_1 \wedge e_3 \neq 0$. Vì $\mathfrak{sl}_4$ đơn, hạt nhân là $0$. Không gian $\Lambda^2V$ có số chiều $6$. Trên $\mathbb{C}$ hai dạng đối xứng không suy biến bất kỳ trên nó chỉ khác nhau một phép đổi cơ sở, nên $\mathfrak{so}(\Lambda^2V, B) \cong \mathfrak{so}_6$. Cả hai đại số có số chiều $15$, nên ánh xạ đơn ánh này là một đẳng cấu.
+3. Theo phần 2, tác động cho một đồng cấu từ $\mathfrak{sl}_4$ đến đại số $\mathfrak{so}(\Lambda^2V, B)$ gồm các ánh xạ tuyến tính thỏa mãn phương trình của phần 2. Hạt nhân của nó là một iđêan. Hạt nhân không là toàn bộ $\mathfrak{sl}_4$, vì $E_{12}(e_2 \wedge e_3) = e_1 \wedge e_3 \neq 0$. Vì $\mathfrak{sl}_4$ đơn, hạt nhân là $0$. Không gian $\Lambda^2V$ có số chiều $6$. Trên $\mathbb{C}$ hai dạng đối xứng không suy biến bất kỳ trên nó chỉ khác nhau một phép đổi cơ sở, nên $\mathfrak{so}(\Lambda^2V, B) \cong \mathfrak{so}_6$. Cả hai đại số có số chiều $15$, nên đơn ánh này là một đẳng cấu.
 :::
 
 ::: solution exr:dynk-serre-sl3
@@ -141,13 +141,13 @@ Các nghiệm của $B_2$ là $\pm\varepsilon_1 \pm \varepsilon_2$, $\pm\varepsi
 - $\alpha_1 + 2\alpha_2 = \varepsilon_1 + \varepsilon_2$ là một nghiệm. Vậy $[e_2, [e_2, e_1]] \neq 0$.
 - $\alpha_1 + 3\alpha_2 = \varepsilon_1 + 2\varepsilon_2$ không là nghiệm. Vậy $[e_2, [e_2, [e_2, e_1]]] = 0$.
 
-Phần tử $h_1$ tác động trên $e_2$ bằng $\langle\alpha_2, \alpha_1\rangle = c_{21} = -1$, và $h_2$ tác động trên $e_1$ bằng $\langle\alpha_1, \alpha_2\rangle = c_{12} = -2$. Trong @ex:dynk-serre-sp4 hai số này là $-2$ và $-1$. Hai đại số đẳng cấu với nhau, nhưng đẳng cấu ấy đổi chỗ các số $1$ và $2$ của các nghiệm đơn.
+Phần tử $h_1$ tác động lên $e_2$ bằng $\langle\alpha_2, \alpha_1\rangle = c_{21} = -1$, và $h_2$ tác động lên $e_1$ bằng $\langle\alpha_1, \alpha_2\rangle = c_{12} = -2$. Trong @ex:dynk-serre-sp4 hai số này là $-2$ và $-1$. Hai đại số đẳng cấu với nhau, nhưng đẳng cấu ấy đổi chỗ các số $1$ và $2$ của các nghiệm đơn.
 :::
 
 ::: solution exr:dynk-diagrams
 1. Theo quy tắc 3 không có chu trình. Giả sử có hai trong số những chỗ sau: các cạnh bội, hoặc các đỉnh có ba đỉnh kề. Như trong lời giải phần 3 của @exr:dynk-rules, xích giữa hai chỗ gần nhau nhất có ít nhất bốn cạnh đến các đỉnh khác, trái với phần 2 của bài tập ấy. Vậy có nhiều nhất một chỗ như vậy. Không đỉnh nào có bốn đỉnh kề, theo quy tắc 4. Nếu có một cạnh ba, thì không có cạnh nào khác gặp nó theo quy tắc 4, và đồ thị là một cặp. Nếu có một cạnh kép, thì đồ thị là một xích. Nếu có một đỉnh có ba đỉnh kề, thì đồ thị là $T_{p,q,r}$. Nếu không có chỗ nào như vậy, thì nó là một xích gồm các cạnh đơn.
 
-2. Cho $x = \sum c_u u$, chỉ với các cạnh đơn. Khi đó $2(x, u) = 2c_u - \sum c_{u'}$, trong đó tổng lấy trên các đỉnh kề $u'$ của $u$. Nếu mọi số này là $0$, thì $(x, x) = \sum c_u(x, u) = 0$. Vậy ta cần các hệ số sao cho mọi đỉnh có một nửa tổng của các đỉnh kề của nó. Ta viết mỗi nhánh bắt đầu ngay cạnh tâm và đi ra đến đầu mút.
+2. Cho $x = \sum c_u u$, chỉ với các cạnh đơn. Khi đó $2(x, u) = 2c_u - \sum c_{u'}$, trong đó tổng lấy trên các đỉnh kề $u'$ của $u$. Nếu mọi số này là $0$, thì $(x, x) = \sum c_u(x, u) = 0$. Vậy ta cần các hệ số sao cho hệ số của mỗi đỉnh bằng một nửa tổng các hệ số của những đỉnh kề nó. Ta viết mỗi nhánh bắt đầu ngay cạnh tâm và đi ra đến đầu mút.
 
 | Cây | Tâm | Nhánh thứ nhất | Nhánh thứ hai | Nhánh thứ ba |
 | --- | --- | --- | --- | --- |
@@ -209,7 +209,7 @@ Mọi số này là số nguyên và khác $0$. Bảy vectơ $\varepsilon_i - \v
 :::
 
 ::: solution exr:dynk-octonions
-Ta dùng các quy tắc $x \times (y \times z) = (x \cdot z)y - (x \cdot y)z$ và $u \cdot (x \times u') = -x \cdot (u \times u')$. Ta cũng dùng, với mọi ma trận $3 \times 3$ là $A$,
+Ta dùng các quy tắc $x \times (y \times z) = (x \cdot z)y - (x \cdot y)z$ và $u \cdot (x \times u') = -x \cdot (u \times u')$. Ta cũng dùng, với mọi ma trận cỡ $3 \times 3$, ký hiệu là $A$,
 $$ A^\mathsf{T}(v \times v') + Av \times v' + v \times Av' = \operatorname{tr}(A)\,(v \times v') . $$
 Ta gọi đây là quy tắc vết. Tích của vế trái với một vectơ $v''$ là $\det(v, v', Av'') + \det(Av, v', v'') + \det(v, Av', v'')$, và đó là $\operatorname{tr}(A)\det(v, v', v'')$.
 
@@ -236,9 +236,9 @@ Các vectơ $(0, 0, u, 0)$ là những $X$ với $pX = X$ và $Xp = 0$. Vậy $D
 - $[D_x, D_{x'}]$ gửi $p$ đến $(0, 0, 0, 2x \times x')$. Vậy nó là $D^{2x \times x'} + D_B$ với một $B$ nào đó.
 - $[D_x, D^y] = D_B$ với $B = (x \cdot y)I - 3xy^\mathsf{T}$. Nó gửi $p$ đến $0$. Trên $(0, 0, u, 0)$ nó cho $-2(y \cdot u)x - y \times (x \times u) = (x \cdot y)u - 3(y \cdot u)x$ trong thành phần thứ ba.
 
-Cho $H$ là tập các $D_A$ với một ma trận đường chéo $A$ có vết $0$, và cho $a_1, a_2, a_3$ là các phần tử của nó. Khi đó $H$ abel và có số chiều $2$. Nó tác động trên $D_{E_{ij}}$ bằng $a_i - a_j$, trên $D_{e_i}$ bằng $a_i$ và trên $D^{e_i}$ bằng $-a_i$. Tất cả $6 + 3 + 3 = 12$ hàm này trên $H$ khác $0$ và khác nhau từng đôi một. Vậy chỉ các phần tử của $H$ giao hoán với $H$. Vậy $H$ là một đại số con xuyến tối đại, và $\mathfrak{g}$ là tổng của $H$ và $12$ đường thẳng với các hàm khác nhau.
+Cho $H$ là tập các $D_A$ với một ma trận đường chéo $A$ có vết $0$, và cho $a_1, a_2, a_3$ là các phần tử của nó. Khi đó $H$ abel và có số chiều $2$. Nó tác động lên $D_{E_{ij}}$ bằng $a_i - a_j$, lên $D_{e_i}$ bằng $a_i$ và lên $D^{e_i}$ bằng $-a_i$. Tất cả $6 + 3 + 3 = 12$ hàm này trên $H$ khác $0$ và khác nhau từng đôi một. Vậy chỉ các phần tử của $H$ giao hoán với $H$. Vậy $H$ là một đại số con xuyến tối đại, và $\mathfrak{g}$ là tổng của $H$ và $12$ đường thẳng với các hàm khác nhau.
 
-Cho $I \neq 0$ là một iđêan. Nó là một tổng các không gian trọng của $H$. Nếu nó chỉ chứa các phần tử của $H$, thì với $h \neq 0$ trong $I$ một hàm nào đó sẽ có giá trị $\lambda(h) \neq 0$, và đường thẳng của hàm ấy sẽ nằm trong $I$. Vậy $I$ chứa một trong $12$ đường thẳng. Nếu nó chứa $D_{E_{ij}}$, nó chứa $[D_{E_{ij}}, D_{e_j}] = D_{e_i}$. Nếu nó chứa một $D_{e_i}$ nào đó, nó chứa mọi $D_x$ nhờ tác động của $\mathfrak{sl}_3$. Khi đó nó chứa $[D_x, D^y]$ với mọi $x$ và $y$. Với $x = e_i$, $y = e_j$ và $i \neq j$ đó là $-3D_{E_{ij}}$, và với $i = j$ đó là $D_B$ với $B = I_3 - 3E_{ii}$, trong đó $I_3$ là ma trận đơn vị. Các phần tử này sinh ra bản sao của $\mathfrak{sl}_3$. Cuối cùng $[D_A, D^y] = D^{-A^\mathsf{T}y}$ cho mọi $D^y$. Vậy $I = \mathfrak{g}$. Nếu $I$ chứa một $D^{e_i}$ nào đó, cùng lập luận ấy áp dụng được sau $\tau$. Vậy $\mathfrak{g}$ đơn. Nó có hạng $2$ và $12$ nghiệm, nên kiểu của nó là $G_2$. Theo @thm:dynk-classification nó đẳng cấu với $\mathfrak{g}_2$.
+Cho $I \neq 0$ là một iđêan. Nó là một tổng các không gian trọng của $H$. Nếu nó chỉ chứa các phần tử của $H$, thì với $h \neq 0$ trong $I$ một hàm nào đó sẽ có giá trị $\lambda(h) \neq 0$, và đường thẳng của hàm ấy sẽ nằm trong $I$. Vậy $I$ chứa một trong $12$ đường thẳng. Nếu nó chứa $D_{E_{ij}}$, nó chứa $[D_{E_{ij}}, D_{e_j}] = D_{e_i}$. Nếu nó chứa một $D_{e_i}$ nào đó, nó chứa mọi $D_x$ nhờ tác động của $\mathfrak{sl}_3$. Khi đó nó chứa $[D_x, D^y]$ với mọi $x$ và $y$. Với $x = e_i$, $y = e_j$ và $i \neq j$ đó là $-3D_{E_{ij}}$, và với $i = j$ đó là $D_B$ với $B = I_3 - 3E_{ii}$, trong đó $I_3$ là ma trận đơn vị. Các phần tử này sinh ra bản sao của $\mathfrak{sl}_3$. Cuối cùng $[D_A, D^y] = D^{-A^\mathsf{T}y}$ cho mọi $D^y$. Vậy $I = \mathfrak{g}$. Nếu $I$ chứa một $D^{e_i}$ nào đó, cùng lập luận ấy áp dụng được sau khi dùng $\tau$. Vậy $\mathfrak{g}$ đơn. Nó có hạng $2$ và $12$ nghiệm, nên kiểu của nó là $G_2$. Theo @thm:dynk-classification nó đẳng cấu với $\mathfrak{g}_2$.
 :::
 
 ::: solution exr:dynk-gabriel

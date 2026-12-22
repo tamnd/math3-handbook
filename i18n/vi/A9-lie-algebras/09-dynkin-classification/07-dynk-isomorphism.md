@@ -13,7 +13,7 @@ Mọi đại số Lie nửa đơn cho một hệ nghiệm. Ta có thể đi ngư
 
 Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$ với một đại số con xuyến tối đại $H$, hệ nghiệm $\Phi$ và một cơ sở nghiệm $\alpha_1, \dots, \alpha_n$ của $\Phi$. Với mỗi $i$ ta lấy bản sao của $\mathfrak{sl}_2$ ứng với nghiệm $\alpha_i$ (@thm:rtsp-sl2-of-root):
 $$ e_i \in L_{\alpha_i}, \qquad f_i \in L_{-\alpha_i}, \qquad h_i = h_{\alpha_i} = [e_i, f_i] . $$
-Theo Chương 6, $\beta(h_i) = \langle\beta, \alpha_i\rangle$ với mọi nghiệm $\beta$. Vậy $h_i$ tác động trên $L_{\alpha_j}$ bằng số $\langle\alpha_j, \alpha_i\rangle = c_{ji}$. Hãy để ý thứ tự của các chỉ số: chỉ số của $h$ là chỉ số thứ hai.
+Theo Chương 6, $\beta(h_i) = \langle\beta, \alpha_i\rangle$ với mọi nghiệm $\beta$. Vậy $h_i$ tác động lên $L_{\alpha_j}$ bằng phép nhân với số $\langle\alpha_j, \alpha_i\rangle = c_{ji}$. Hãy để ý thứ tự của các chỉ số: chỉ số của $h$ là chỉ số thứ hai.
 
 ::: definition def:dynk-serre-relations (Các hệ thức Serre)
 Cho $C = (c_{ij})$ là ma trận Cartan của một cơ sở nghiệm có $n$ phần tử. Theo định nghĩa, các **hệ thức Serre** của $C$ là các hệ thức sau cho $3n$ phần tử $e_i, f_i, h_i$, với mọi $i$ và $j$ từ $1$ đến $n$.
@@ -37,13 +37,13 @@ Các phần tử $e_i, f_i, h_i$ của $L$ thỏa mãn các hệ thức Serre c�
 
 Với (S4) hãy xét dây của $\alpha_j$ dọc theo $\alpha_i$. Vì $\alpha_j - \alpha_i$ không là nghiệm, $r = 0$, và $q = -\langle\alpha_j, \alpha_i\rangle = -c_{ji}$ theo @prop:rsys-strings. Vậy $\alpha_j + (1 - c_{ji})\alpha_i$ không là nghiệm. Nó cũng khác $0$, nên không gian nghiệm của nó là $0$, và không gian này chứa $(\operatorname{ad} e_i)^{1 - c_{ji}}(e_j)$. Với các $f_i$ hãy thay mỗi nghiệm bằng nghiệm đối của nó.
 
-*Chúng sinh ra $L$.* Cho $K$ là đại số con mà chúng sinh ra. Phần tử $h_\alpha$ là một bội của $t_\alpha$, và các $\alpha_i$ tạo thành một cơ sở của $H^*$. Vậy các $h_i$ tạo thành một cơ sở của $H$, và $H \subseteq K$. Ta chứng minh $L_\beta \subseteq K$ với mọi nghiệm dương $\beta$ bằng quy nạp theo chiều cao. Với một nghiệm đơn $L_{\alpha_i} = \mathbb{C}e_i$. Nếu $\beta$ không đơn, thì $\beta = \beta' + \alpha_i$ với một nghiệm dương $\beta'$ theo @prop:rsys-add-simple. Theo phần 3 của @prop:rtsp-string, $L_\beta = [L_{\alpha_i}, L_{\beta'}] \subseteq K$. Cùng lập luận ấy với các $f_i$ cho $L_{-\beta} \subseteq K$. Vậy $K = L$.
+*Chúng sinh ra $L$.* Cho $K$ là đại số con mà chúng sinh ra. Phần tử $h_\alpha$ là một bội của $t_\alpha$, và các $\alpha_i$ tạo thành một cơ sở của $H^*$. Vậy các $h_i$ tạo thành một cơ sở của $H$, và $H \subseteq K$. Ta chứng minh $L_\beta \subseteq K$ với mọi nghiệm dương $\beta$ bằng quy nạp theo chiều cao. Với một nghiệm đơn $L_{\alpha_i} = \mathbb{C}e_i$. Nếu $\beta$ không là nghiệm đơn, thì $\beta = \beta' + \alpha_i$ với một nghiệm dương $\beta'$ theo @prop:rsys-add-simple. Theo phần 3 của @prop:rtsp-string, $L_\beta = [L_{\alpha_i}, L_{\beta'}] \subseteq K$. Cùng lập luận ấy với các $f_i$ cho $L_{-\beta} \subseteq K$. Vậy $K = L$.
 :::
 
 ::: example ex:dynk-serre-sp4 (Thứ tự của các chỉ số trong $\mathfrak{sp}_4$)
 Trong $\mathfrak{sp}_4$ lấy cơ sở nghiệm $\alpha_1 = \varepsilon_1 - \varepsilon_2$ và $\alpha_2 = 2\varepsilon_2$ của $C_2$. Với $1' = 3$ và $2' = 4$ như trong Chương 6, ta chọn
 $$ e_1 = E_{12} - E_{43}, \quad e_2 = E_{24}, \quad f_1 = E_{21} - E_{34}, \quad f_2 = E_{42} . $$
-Khi đó $h_1 = E_{11} - E_{22} - E_{33} + E_{44}$ và $h_2 = E_{22} - E_{44}$. Ta tính được $[h_1, e_2] = -2e_2$ và $[h_2, e_1] = -e_1$. Ma trận Cartan có $c_{12} = \langle\alpha_1, \alpha_2\rangle = -1$ và $c_{21} = \langle\alpha_2, \alpha_1\rangle = -2$. Vậy $h_1$ tác động trên $e_2$ bằng $c_{21}$, chứ không bằng $c_{12}$.
+Khi đó $h_1 = E_{11} - E_{22} - E_{33} + E_{44}$ và $h_2 = E_{22} - E_{44}$. Ta tính được $[h_1, e_2] = -2e_2$ và $[h_2, e_1] = -e_1$. Ma trận Cartan có $c_{12} = \langle\alpha_1, \alpha_2\rangle = -1$ và $c_{21} = \langle\alpha_2, \alpha_1\rangle = -2$. Vậy $h_1$ tác động lên $e_2$ bằng $c_{21}$, chứ không bằng $c_{12}$.
 
 Cùng thứ tự ấy xuất hiện trong (S4). Ta có $[e_1, e_2] = E_{14} + E_{23}$ và $[e_1, [e_1, e_2]] = 2E_{13}$, khác $0$. Móc thứ ba với $e_1$ là $0$. Vậy số mũ cho $i = 1$, $j = 2$ là $3 = 1 - c_{21}$. Với $\mathfrak{sl}_3$ cả hai phần tử là $-1$, và một thứ tự sai sẽ không lộ ra.
 :::

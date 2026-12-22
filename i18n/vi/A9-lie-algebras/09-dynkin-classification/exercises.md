@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 
-Trừ khi một bài tập nói khác, $\Phi$ là một hệ nghiệm trong không gian euclid $E$ với cơ sở nghiệm $\alpha_1, \dots, \alpha_n$ và ma trận Cartan $C$. Các số của những đỉnh là các số của @fig:dynk-opening.
+Trừ khi một bài tập nói khác, $\Phi$ là một hệ nghiệm trong không gian euclid $E$ với cơ sở nghiệm $\alpha_1, \dots, \alpha_n$ và ma trận Cartan $C$. Các đỉnh được đánh số như trong @fig:dynk-opening.
 
 ::: exercise exr:dynk-b3-c3 {level=1}
 Viết ra các ma trận Cartan của $B_3$ và $C_3$ từ các cơ sở nghiệm của @prop:rsys-classical. Kiểm tra rằng mỗi ma trận là chuyển vị của ma trận kia, và giải thích điều này bằng hệ nghiệm đối ngẫu.
@@ -46,7 +46,7 @@ Chứng tỏ rằng nghiệm cao nhất của $G_2$ là $3\alpha_1 + 2\alpha_2$ 
 :::
 
 ::: exercise exr:dynk-so6 {level=2}
-Cho $V = \mathbb{C}^4$, và cho $\mathfrak{sl}_4$ tác động trên [[exterior-power|lũy thừa ngoài]] bậc hai $\Lambda^2V$ (@def:wedge-exterior-power) bằng $x(v \wedge w) = xv \wedge w + v \wedge xw$.
+Cho $V = \mathbb{C}^4$, và cho $\mathfrak{sl}_4$ tác động lên [[exterior-power|lũy thừa ngoài]] bậc hai $\Lambda^2V$ (@def:wedge-exterior-power) bằng $x(v \wedge w) = xv \wedge w + v \wedge xw$.
 
 1. Chứng tỏ rằng $\omega \wedge \omega' = B(\omega, \omega')\,e_1 \wedge e_2 \wedge e_3 \wedge e_4$ định nghĩa một dạng song tuyến tính đối xứng $B$ trên $\Lambda^2V$, và $B$ không suy biến.
 2. Chứng tỏ rằng $B(x\omega, \omega') + B(\omega, x\omega') = 0$ với mọi $x \in \mathfrak{sl}_4$.
@@ -58,7 +58,7 @@ Chứng tỏ rằng $e_1 = E_{12}$, $e_2 = E_{23}$, $f_1 = E_{21}$, $f_2 = E_{32
 :::
 
 ::: exercise exr:dynk-serre-so5 {level=2}
-Cho $e_1, e_2$ là các vectơ nghiệm của $\mathfrak{so}_5$ ứng với các nghiệm đơn $\alpha_1 = \varepsilon_1 - \varepsilon_2$ và $\alpha_2 = \varepsilon_2$ của $B_2$. Hãy quyết định bằng các nghiệm và không dùng ma trận xem những phần tử nào sau đây là $0$: $[e_1, [e_1, e_2]]$, $[e_2, [e_2, e_1]]$, $[e_2, [e_2, [e_2, e_1]]]$. Tìm các số $[h_1, e_2]/e_2$ và $[h_2, e_1]/e_1$, và so sánh với @ex:dynk-serre-sp4.
+Cho $e_1, e_2$ là các vectơ nghiệm của $\mathfrak{so}_5$ ứng với các nghiệm đơn $\alpha_1 = \varepsilon_1 - \varepsilon_2$ và $\alpha_2 = \varepsilon_2$ của $B_2$. Hãy xác định bằng các nghiệm và không dùng ma trận xem những phần tử nào sau đây là $0$: $[e_1, [e_1, e_2]]$, $[e_2, [e_2, e_1]]$, $[e_2, [e_2, [e_2, e_1]]]$. Tìm các số $[h_1, e_2]/e_2$ và $[h_2, e_1]/e_1$, và so sánh với @ex:dynk-serre-sp4.
 :::
 
 ::: exercise exr:dynk-diagrams {level=3}
@@ -98,7 +98,7 @@ $$ (a, b, u, w)(a', b', u', w') = (aa' + u \cdot w', \ bb' + w \cdot u', \ au' +
 
 1. Với $A \in \mathfrak{sl}_3$ và $x, y \in \mathbb{C}^3$ chứng tỏ rằng các ánh xạ sau là phép suy dẫn: $D_A(a, b, u, w) = (0, 0, Au, -A^\mathsf{T}w)$, $D_x(a, b, u, w) = (-x \cdot w, x \cdot w, (a - b)x, x \times u)$ và $D^y(a, b, u, w) = (-y \cdot u, y \cdot u, y \times w, (a - b)y)$.
 2. Chứng tỏ rằng mọi phép suy dẫn của $\mathbb{O}$ là một tổng $D_A + D_x + D^y$. Vậy $\operatorname{Der}(\mathbb{O})$ có số chiều $14$.
-3. Chứng tỏ rằng $\operatorname{Der}(\mathbb{O})$ là đơn thuộc kiểu $G_2$.
+3. Chứng tỏ rằng $\operatorname{Der}(\mathbb{O})$ là một đại số đơn thuộc kiểu $G_2$.
 :::
 
 ::: exercise exr:dynk-gabriel {level=4 source=gabriel1972}
