@@ -62,7 +62,7 @@ func Runs(eps float64, bits int) int {
 ```
 
 ::: example ex:secd-majority (How many runs)
-Let $\varepsilon = 0.1$ and $\delta = 2^{-40}$. Then $n \ge 40 \log 2 / 0.02 = 1386.3$, so 1387 runs are enough. The bound @eq:secd-amplify is then $8.97 \cdot 10^{-13}$, and $2^{-40} = 9.09 \cdot 10^{-13}$. The exact error with 1387 runs is $2.6 \cdot 10^{-14}$, and 1217 runs are enough. @fig:secd-majority compares the exact error with the bound. The cost grows with $1/\varepsilon^2$ and only with the logarithm of $1/\delta$.
+Let $\varepsilon = 0.1$ and $\delta = 2^{-40}$. Then $n \ge 40 \log 2 / 0.02 = 1386.3$, so 1387 runs are enough. The bound @eq:secd-amplify is then $8.97 \cdot 10^{-13}$, and $2^{-40} = 9.09 \cdot 10^{-13}$. The exact error with 1387 runs is $2.6 \cdot 10^{-14}$, and 1217 is the least number of runs that is enough. @fig:secd-majority compares the exact error with the bound. The cost grows with $1/\varepsilon^2$ and only with the logarithm of $1/\delta$.
 :::
 
 ::: figure fig:secd-majority {fig=c9-secd-majority width=0.86}

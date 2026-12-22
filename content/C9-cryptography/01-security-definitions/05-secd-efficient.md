@@ -47,7 +47,7 @@ Rule 3 needs the common bound $\nu$. Let $\mu_i(\lambda) = 1$ if $\lambda = i$, 
 A cipher is secure for one message if for each efficient adversary $\mathcal{A}$ the advantage $\mathrm{Adv}(\mathcal{A})$ in the one-message game of @def:secd-one-message, as a function of $\lambda$, is negligible. In the game all algorithms get $1^\lambda$, and $\mathcal{A}$ chooses $m_0, m_1 \in \{0, 1\}^{\ell(\lambda)}$.
 :::
 
-A perfectly secret cipher is secure for one message by @prop:secd-perfect-game. Chapter 2 builds such ciphers with $\ell(\lambda)$ far above $\lambda$, from an assumption. The same weakening applies to two laws.
+A perfectly secret cipher is secure for one message by @prop:secd-perfect-game. From an assumption, Chapters 2 and 3 build ciphers that are secure for one message with $\ell(\lambda)$ far above $\lambda$. The same weakening applies to two laws.
 
 ::: definition def:secd-indistinguishable (Computational indistinguishability)
 Let $X = (X_\lambda)$ and $Y = (Y_\lambda)$ be families of random variables, where $X_\lambda$ and $Y_\lambda$ are words of at most polynomial length in $\lambda$. They are **computationally indistinguishable** if for each efficient distinguisher $\mathcal{D}$ the function

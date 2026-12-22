@@ -21,6 +21,7 @@ title: Summary
 | $x \leftarrow S$ | a random choice, uniform from a finite set $S$ | @sec:secd-opening |
 | $m \oplus k$ | the xor of two words of the same length, their sum modulo 2 bit by bit | @sec:secd-perfect |
 | $\Pr[A]$ | the probability of an event in a security game | @sec:secd-games |
+| $\mathsf{G}$ | a security game | @sec:secd-reductions |
 | $\mathcal{A}$, $\mathcal{C}$ | an adversary and the challenger of a security game | @sec:secd-games |
 | $\mathrm{Adv}(\mathcal{A})$ | the advantage of an adversary or of a distinguisher | @sec:secd-games |
 | $\Delta(X, Y)$ | the total variation distance of two laws | @sec:secd-distinguish |

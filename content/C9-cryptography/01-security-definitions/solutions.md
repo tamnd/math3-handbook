@@ -146,7 +146,7 @@ For $\lvert \mathcal{K} \rvert = 2^{128}$ and $\lvert \mathcal{M} \rvert = 2^{25
 ::: hint exr:secd-unicity
 1. A wrong key gives a uniform word, which is meaningful with probability $2^{rn}/26^n$. The expectation is linear, so no independence of the keys is needed.
 2. Drop the $-1$ and take logarithms to the base 2: the bound is $2^{\log_2 26! - n(\log_2 26 - r)}$, and the $-1$ makes the inequality strict. With $\log_2 26! = 88.38$ and $\log_2 26 = 4.700$ you get $n_0 = 88.38/3.200 = 27.6$, so 28 letters.
-3. $n_0$ is about 168 letters. The text of this chapter has 541.
+3. $n_0 = 168.5$, so 169 letters. The text of this chapter has 541.
 4. The pad has $26^n$ keys, so $\log_2 26^n - n(\log_2 26 - r) = rn$ grows with $n$. For $r > 0$ no length is enough. For the weakness, note that two keys that differ only on letters missing from the text decrypt the ciphertext to the same word. In 28 letters many letters are missing. So the estimate should count texts and not keys.
 :::
 

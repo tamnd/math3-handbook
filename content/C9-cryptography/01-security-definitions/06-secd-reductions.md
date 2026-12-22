@@ -52,7 +52,7 @@ Step 3. In the world $b = 1$, $\mathcal{A}$ gets an encryption of $m$ under a fr
 If the cipher is secure for one message and $\mathcal{A}$ is efficient, then $\mathcal{B}$ is efficient. So $\mathrm{Adv}(\mathcal{B})$ is negligible, and so is @eq:secd-semantic.
 :::
 
-The loss is 2 and the cost is one sample of the source with one value of $f$. In the original form the source also gives $\mathcal{A}$ and $\mathcal{A}'$ a hint about $m$. The theorem holds for that form with the same proof, and there the converse holds too (@exr:secd-semantic-sampler).
+The loss is 2 and the cost is one sample of the source with one value of $f$. In a stronger form the source also gives $\mathcal{A}$ and $\mathcal{A}'$ a hint about $m$. The theorem holds for that form with the same proof, and there the converse holds too (@exr:secd-semantic-sampler).
 
 What does such a proof say about a real system? It says that an attack inside the model gives an attack on the assumption, with the stated loss. It leaves four things open.
 

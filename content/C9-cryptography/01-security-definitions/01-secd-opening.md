@@ -33,7 +33,7 @@ A substitution permutes the $n_j$, so it does not change $I$. For $n$ independen
 The Vigenère cipher tries to hide the counts. Its key is a word of $t$ letters. It adds the letters of the key to the letters of the message modulo 26, and starts the key again when it ends. With the key PRIME the index of our text falls to $0.0441$. But the letters at the places $i, i + 5, i + 10, \ldots$ all moved by the same key letter, so each such column is a shift cipher and keeps the index of English.
 
 ::: algorithm alg:secd-coincidence (The period of a Vigenère text)
-1. input: a ciphertext $s$, a largest period $D$, and a bound $\beta$ between $0.0385$ and $0.0655$
+1. input: a ciphertext $s$, a largest period $D$, at most half the length of $s$, and a bound $\beta$ between $0.0385$ and $0.0655$
 2. for $d = 1, 2, \ldots, D$:
 3. $\quad$ cut $s$ into $d$ columns, where column $i$ holds the letters at the places $i, i + d, i + 2d, \ldots$
 4. $\quad$ compute the index of coincidence @eq:secd-coincidence of each column, and the mean $\mu_d$ of the $d$ numbers

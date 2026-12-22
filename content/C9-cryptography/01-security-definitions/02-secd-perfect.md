@@ -73,7 +73,7 @@ Part 1. Fix a message $m_0$ and a ciphertext $c$ with $\Pr[\mathrm{Enc}(K, m_0) 
 Part 2 is @exr:secd-shannon-second, with a full solution.
 :::
 
-The proof is an attack. When there are fewer keys than messages, decrypt $c$ under every key. The messages that never appear are excluded. The ciphers in daily use have keys of 128 or 256 bits, so none of them is perfectly secret. The rest of the chapter finds a weaker definition that short keys can reach.
+The proof is an attack. When there are fewer keys than messages, decrypt $c$ under every key. The messages that never appear are excluded. The ciphers in daily use have keys of 128 or 256 bits, so none of them is perfectly secret for longer messages. The rest of the chapter finds a weaker definition that short keys can reach.
 
 ::: pitfall pit:secd-perfect (Perfect secrecy covers one ciphertext)
 @def:secd-perfect-secrecy speaks of one ciphertext and of an adversary who only listens. Whoever flips a bit of $c$ in the pad on bits flips the same bit of the message. Chapter 4 treats this attack.

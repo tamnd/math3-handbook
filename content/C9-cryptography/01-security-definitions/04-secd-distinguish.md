@@ -49,7 +49,7 @@ func Best(p, q []float64) (set []bool, advantage float64) {
 ```
 
 ::: example ex:secd-biased (The biased pad)
-Let $X$ be $n$ independent bits with $\Pr[1] = 0.6$, and let $Y$ be $n$ fair bits. A word with $j$ ones has the probabilities $0.6^j\, 0.4^{n - j}$ and $2^{-n}$. So $B$ depends on $j$ only: it holds the words with many ones. For $n = 10$ it is the set of words with 6 ones or more, shown in @fig:secd-tv. For $n = 100$ it starts at 56 ones, so your rule was the best one. The distances are $0.1$ for one bit, $0.256150$ for 10 bits and $0.685472$ for 100 bits. With 100 bits you guess right with probability $1/2 + 0.685472/2 = 0.842736$.
+Let $X$ be $n$ independent bits with $\Pr[1] = 0.6$, and let $Y$ be $n$ fair bits. A word with $j$ ones has the probabilities $0.6^j\, 0.4^{n - j}$ and $2^{-n}$. So $B$ depends on $j$ only: it holds the words with many ones. For $n = 10$ it is the set of words with 6 ones or more, shown in @fig:secd-tv. For $n = 100$ it starts at 56 ones, so your rule was the best one. The distances are $0.1$ for one bit, $0.256150$ for 10 bits and $0.685472$ for 100 bits. If both sources are equally likely, 100 bits let you guess right with probability $1/2 + 0.685472/2 = 0.842736$.
 
 Use the biased bits as a pad for one bit. The ciphertext of 0 is 1 with probability $0.6$, and the ciphertext of 1 is 1 with probability $0.4$. The difference is $0.2$ and the advantage in the one-message game is $0.1$.
 :::

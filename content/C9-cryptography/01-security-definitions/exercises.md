@@ -91,7 +91,7 @@ How many letters of a substitution cipher determine the text? Shannon's estimate
 :::
 
 ::: exercise exr:secd-semantic-sampler {level=4 source=goldwassermicali1984}
-Goldwasser and Micali [@goldwassermicali1984] let the adversary know something about the message. Let a sampler $M(1^\lambda)$ be efficient and return $(m, h, y)$, a message $m \in \{0, 1\}^{\ell(\lambda)}$, a hint $h$ and a goal $y$. The adversary $\mathcal{A}$ gets $1^\lambda$, $\mathrm{Enc}(k, m)$ and $h$, the simulator $\mathcal{A}'$ gets $1^\lambda$ and $h$, and both want $y$. The cipher is semantically secure with hints if each efficient $\mathcal{A}$ has an efficient $\mathcal{A}'$ with this property: for each sampler the two probabilities of success differ by a negligible function.
+Let the adversary know something about the message, which strengthens the definition of Goldwasser and Micali [@goldwassermicali1984]. Let a sampler $M(1^\lambda)$ be efficient and return $(m, h, y)$, a message $m \in \{0, 1\}^{\ell(\lambda)}$, a hint $h$ and a goal $y$. The adversary $\mathcal{A}$ gets $1^\lambda$, $\mathrm{Enc}(k, m)$ and $h$, the simulator $\mathcal{A}'$ gets $1^\lambda$ and $h$, and both want $y$. The cipher is semantically secure with hints if each efficient $\mathcal{A}$ has an efficient $\mathcal{A}'$ with this property: for each sampler the two probabilities of success differ by a negligible function.
 
 1. Show that security for one message gives semantic security with hints.
 2. Show the converse. Let the sampler run the first part of an adversary of the one-message game.
