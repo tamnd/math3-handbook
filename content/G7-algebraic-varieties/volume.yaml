@@ -3,7 +3,7 @@ title: Algebraic Varieties
 slug: algebraic-varieties
 level: undergraduate
 year: 4
-budget: 450
+budget: 467
 prerequisites: [A7, G1]
 lean_lib: G7
 chapters:
