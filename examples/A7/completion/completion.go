@@ -1,5 +1,6 @@
 // Package completion computes in adic completions to finite precision: roots of polynomials modulo p^n by Newton's
-// method, power series over F_p truncated at a degree, and the p-adic digits of a fraction.
+// method, power series over F_p truncated at a degree, and the p-adic digits of a fraction. Mul, Inverse and Digits
+// compute with int64: they need a prime p < 2^31, and |a|, |b| < 2^31 in Digits, |f[i]| < 2^31 in Mul and Inverse.
 package completion
 
 import "math/big"
@@ -36,13 +37,15 @@ func Newton(f []int64, a0, prime int64, n int) (*big.Int, bool) {
 	return a, true
 }
 
-// Mul returns the product of two power series over F_p modulo x^n, where n is the length of the shorter one.
+// Mul returns the product of two power series over F_p modulo x^n, where n is the length of the shorter one. The
+// coefficients lie in 0, ..., p-1.
 func Mul(f, g []int64, p int64) []int64 {
 	h := make([]int64, min(len(f), len(g)))
 	for n := range h {
 		for i := 0; i <= n; i++ {
 			h[n] = (h[n] + f[i]*g[n-i]) % p
 		}
+		h[n] = (h[n] + p) % p // the operator % of Go keeps the sign of a negative number
 	}
 	return h
 }

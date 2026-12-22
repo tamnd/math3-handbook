@@ -64,6 +64,9 @@ func TestInverse(t *testing.T) {
 	if h := Mul(f, g, 3); !slices.Equal(h, []int64{1, 0, 0, 0}) {
 		t.Errorf("product with the inverse: got %v", h)
 	}
+	if h := Mul([]int64{-1, 2}, []int64{1, 0}, 3); !slices.Equal(h, []int64{2, 2}) { // -1 + 2x is 2 + 2x modulo 3
+		t.Errorf("(-1 + 2x) * 1 = %v", h)
+	}
 	if _, ok := Inverse([]int64{0, 1}, 3); ok {
 		t.Errorf("x should have no inverse")
 	}
