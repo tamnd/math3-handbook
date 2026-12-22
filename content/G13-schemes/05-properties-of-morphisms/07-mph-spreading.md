@@ -12,7 +12,7 @@ Modulo $2$ we have $x^3$, and modulo $3$ we have $x^3 - 2 = (x + 1)^3$. These tw
 The fibres of $x^3 = 2$ over $\operatorname{Spec}\mathbb{Z}$. The fibres over $2$ and $3$ are triple points. Over each other prime there are three points over the algebraic closure. A frame holds conjugate points, that is, one point of the fibre. The generic fibre on the right decides the picture for all but finitely many primes.
 :::
 
-For $x^n = 2$ with $n \ge 2$ the bad primes are those that divide $2n$. If $p$ does not divide $2n$, then $nx^{n - 1}$ and $x^n - 2$ have no common zero, and there are $n$ different points over $\overline{\mathbb{F}_p}$. Over $2$ the polynomial is $x^n$. If $p$ divides $n$, with $n = pm$, then modulo $p$ it is $(x^m - 2)^p$. So the good primes are the points of the open set $\operatorname{Spec}\mathbb{Z}[1/2n]$.
+For $x^n = 2$ with $n \ge 2$ the bad primes are those that divide $2n$. If $p$ does not divide $2n$, then $nx^{n - 1}$ and $x^n - 2$ have no common zero, and there are $n$ different points over $\overline{\mathbb{F}_p}$. Over $2$ the polynomial is $x^n$. If $p$ divides $n$, with $n = pm$, then modulo $p$ it is $(x^m - 2)^p$. So the good primes are the closed points of the open set $\operatorname{Spec}\mathbb{Z}[1/2n]$.
 
 A statement about the generic fibre that uses finitely many polynomials holds after we invert finitely many denominators. The method of proof, and each result of this kind, is called **spreading out**.
 

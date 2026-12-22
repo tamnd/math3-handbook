@@ -47,7 +47,7 @@ In particular $\dim\mathcal{O}_{X,x} = \dim X$ for a closed point $x$.
 ::: proof
 All numbers depend on the space or on the rings modulo nilpotent elements, so let $X$ be reduced. Then $X$ is integral.
 
-1. Let $U = \operatorname{Spec} A$ be a nonempty affine open set. Then $A$ is an affine domain with the field of fractions $K$ (@prop:schm-function-field), and $\dim A = \operatorname{trdeg}_k K$ by @thm:nlst-dimension. All affine open sets have the same dimension. Now use part 2 of @prop:mph-dimension-local.
+1. Let $U = \operatorname{Spec} A$ be a nonempty affine open set. Then $A$ is an affine domain with the field of fractions $K$ (@prop:schm-function-field), and $\dim A = \operatorname{trdeg}_k K$ by @thm:nlst-dimension. All nonempty affine open sets have the same dimension. Now use part 2 of @prop:mph-dimension-local.
 2. Let $x$ be the prime $\mathfrak{p}$ of $A$, for an affine open set $U$ around $x$. By @prop:nlst-catenary we have $\operatorname{ht}\mathfrak{p} + \dim A/\mathfrak{p} = \dim A$. Here $\operatorname{ht}\mathfrak{p} = \dim\mathcal{O}_{X,x}$, and $\dim A/\mathfrak{p}$ is the transcendence degree of the field of fractions $\kappa(x)$ of $A/\mathfrak{p}$. For a closed point it is $0$ by @prop:mph-closed-points.
 3. Let $x$ be the generic point of $Z$. With the reduced structure $Z$ is an integral scheme with the function field $\kappa(x)$. So $\dim Z = \operatorname{trdeg}_k\kappa(x)$ by part 1, and part 3 of @prop:mph-dimension-local gives the rest.
 :::
