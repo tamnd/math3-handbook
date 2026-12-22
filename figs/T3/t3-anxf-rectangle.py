@@ -25,8 +25,8 @@ def rectangle(c):
     for x, s, pos in ((1, "1", "below right"), (0, "0", "below left"), (-2, "-2", "below"), (-4, "-4", "below")):
         c.point((x, 0), s, pos=pos, size="footnotesize")
     for g in G:
-        c.point((0.5, float(g)), color="series2", r=1.8)
-        c.point((0.5, -float(g)), color="series2", r=1.8)
+        c.point((0.5, float(g)), color="accent", r=1.8)
+        c.point((0.5, -float(g)), color="accent", r=1.8)
     c.label((B, H), r"b + iT_1", pos="right", size="footnotesize")
     c.label((B, -H), r"b - iT_1", pos="right", size="footnotesize")
     c.label((U, H), r"-U + iT_1", pos="above", size="footnotesize")

@@ -200,11 +200,11 @@ The first part of $E$ contains the constants, the last logarithm, the term with 
 *The square of the sum.* The function $s(u)$ is real. We write it as a sum over the different zeros with the factors $m_\rho$ and multiply $s \bar s$ out. The pairs of equal zeros give
 $$ (U - \log 2) \sum_{|\gamma_\rho| \le X^2} \frac{m_\rho^2}{|\rho|^2} . $$
 The series over all zeros converges, because $m_\rho = O(\log|\gamma_\rho|)$ by @lem:anxf-unit-interval. For two different zeros $\big| \int_{\log 2}^U e^{i(\gamma_\rho - \gamma_{\rho'})u} \, du \big| \le \min\big( U, \frac{2}{|\gamma_\rho - \gamma_{\rho'}|} \big)$. So after the division by $U$ the other pairs give at most
-$$ \sum_{\rho \neq \rho'} \frac{m_\rho m_{\rho'}}{|\rho \rho'|} \min\Big( 1, \frac{2}{U |\gamma_\rho - \gamma_{\rho'}|} \Big) . $$ {#eq:anxf-off-diagonal}
+$$ \sum_{\rho \neq \rho'} \frac{m_\rho m_{\rho'}}{|\rho \rho'|} \min\Big( 1, \frac{2}{U |\gamma_\rho - \gamma_{\rho'}|} \Big) . $$
 
 *This tends to $0$.* For $U \ge 1$ each term is at most its value at $U = 1$. We show that the series at $U = 1$ converges. Fix $\rho$ with the height $\gamma_\rho$. There are $O(\log n)$ zeros with $n \le |\gamma_{\rho'}| < n + 1$. Those with $|\gamma_{\rho'} - \gamma_\rho| \le \frac12 |\gamma_\rho|$ add to $O\big( \frac{\log|\gamma_\rho|}{|\gamma_\rho|} \sum_{j \le |\gamma_\rho|} \frac1j \big)$. The smaller ones and the ones with the other sign add to at most this size, and the larger ones to $O\big( \sum_{n > |\gamma_\rho|} \frac{\log n}{n^2} \big)$. So the sum over $\rho'$ is $O\big( \frac{\log^2|\gamma_\rho|}{|\gamma_\rho|} \big)$, and $\sum_\rho \frac{\log^2|\gamma_\rho|}{|\gamma_\rho|^2}$ converges.
 
-Now let $\varepsilon > 0$. Finitely many terms of the series at $U = 1$ have a sum that differs from the whole by less than $\varepsilon$. Each of these finitely many terms of @eq:anxf-off-diagonal tends to $0$ for $U \to \infty$. So the whole sum is less than $2\varepsilon$ for large $U$.
+Now let $\varepsilon > 0$. Finitely many terms of the series at $U = 1$ have a sum that differs from the whole by less than $\varepsilon$. In the sum with $U$ each of these finitely many terms tends to $0$ for $U \to \infty$. So the whole sum is less than $2\varepsilon$ for large $U$.
 
 *The end.* So $\frac1U \int |s|^2 \, du$ tends to $\sum \frac{m_\rho^2}{|\rho|^2}$. By the Cauchy-Schwarz inequality the mixed term $\frac2U \int |s E| \, du$ is $O\big( \frac{1}{\sqrt U} \big)$. If all zeros are simple, then the limit is $0.0462$ by @exr:anxf-square-sum. The convergence is slow: for $X = 10^6$ the mean is still $0.156$, because small $x$ add a bounded amount to the integral.
 :::
