@@ -56,4 +56,4 @@ def pentagon(c):
             u = (0.3 if (p, q) not in (("L", "B"), ("B", "R")) else 0.28)
             s, e = (x0 + u * (x1 - x0), y0 + u * (y1 - y0)), (x1 - u * (x1 - x0), y1 - u * (y1 - y0))
         c.arrow(s, e, color="accent", width=1.0)
-        c.label(((s[0] + e[0]) / 2, (s[1] + e[1]) / 2), t, pos=side, size="small")
+        c.label(((s[0] + e[0]) / 2, (s[1] + e[1]) / 2), t, pos=side, size="small", gap=6)

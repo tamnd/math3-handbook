@@ -49,7 +49,7 @@ def heisenberg(c):
             if S not in GONE:
                 c.region(box, color="accent", k=0.8)
             c.polygon(box, color="muted", width=0.5)
-            c.label((q * DX, y), "".join(rf"{v}^\ast" for v in S) or "1", pos="center")
+            c.label((q * DX, y), " ".join(rf"{v}^\ast" for v in S) or "1", pos="center")
         c.label((q * DX, 0.85), rf"C^{q}(\mathfrak{{h}}, k)", pos="center")
         c.label((q * DX, -2 * DY - 0.85), rf"\dim H^{q} = {BETTI[q]}", pos="center", size="small")
     for S, T, v in ARROWS:
