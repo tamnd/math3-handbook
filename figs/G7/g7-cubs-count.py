@@ -21,11 +21,11 @@ def count(cv):
         a, b = C[(i + 1) % 3], C[(i + 2) % 3]
         d = b - a
         for s in range(N):
-            p = a + (0.1 + 0.8 * s / (N - 1)) * d
+            p = a + (0.16 + 0.68 * s / (N - 1)) * d
             seen.add(tuple(np.round(p, 6)))
             turn = np.radians(64 + 9 * ((3 * s) % 5))                # the directions change, so no two lines look parallel
             e = d / np.linalg.norm(d)
-            v = 0.36 * np.array([np.cos(turn) * e[0] - np.sin(turn) * e[1], np.sin(turn) * e[0] + np.cos(turn) * e[1]])
+            v = 0.27 * np.array([np.cos(turn) * e[0] - np.sin(turn) * e[1], np.sin(turn) * e[0] + np.cos(turn) * e[1]])
             cv.segment(p - v, p + v, color="ink", width=0.7)
             cv.point(p, color="ink", r=1.3)
         cv.segment(a - 0.13 * d, b + 0.13 * d, color="accent", width=1.8)

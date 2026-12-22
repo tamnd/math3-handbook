@@ -32,6 +32,7 @@ ALT = ("Three square tables with three rows and three columns each. Above each t
 @figure("g7-cubs-opening", size=(FULL, 2.55), panels=3, alt=ALT)
 def opening(cvs):
     for cv, pair in zip(cvs, PAIRS):
+        cv.view(-0.75, 3.55, -3.55, 2.85)
         for a, b in itertools.product(range(3), repeat=2):
             cv.polygon([(a, -b), (a + 1, -b), (a + 1, -b - 1), (a, -b - 1)], fill="accent" if a == b == 0 else None,
                        color="ink", width=0.6)
@@ -42,7 +43,7 @@ def opening(cvs):
         cv.label((0, -3), r"\omega'", pos="below left", gap=1)
         X = [0.15 + 0.9 * n for n in range(4)]
         for n, (i, j) in enumerate(pair):
-            h, s = 0.38 + 0.32 * (j - i - 1), np.linspace(0, 1, 30)
+            h, s = 0.38 + 0.26 * (j - i - 1), np.linspace(0, 1, 30)
             cv.path([(X[i] + u * (X[j] - X[i]), 1.62 + 4 * h * u * (1 - u)) for u in s], color="ink", width=1.0)
         for n in range(4):
             cv.point((X[n], 1.62), color="ink", r=1.8)
