@@ -1,7 +1,7 @@
 ---
 title: "Không còn mã hoàn hảo nào khác"
 source: content/D5-coding-theory/03-hamming-golay/07-hgol-perfect.md
-source_hash: "9a80f948"
+source_hash: "eb0dec38"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ tập năm vị trí, tức là tất cả các tập như vậy. Vậy từ đ�
 
 ## Trong thực tế
 
-Hai tàu thăm dò Voyager đã dùng mã $\mathcal{G}_{24}$ tại Sao Mộc và Sao Thổ, trong các năm 1979 đến 1981. Mã này bảo vệ dữ liệu của các thiết bị khác ngoài máy ảnh, cùng với một mã thứ hai là mã trong. Mã Golay thêm một bit kiểm tra cho mỗi bit dữ liệu. Với Sao Thiên Vương và Sao Hải Vương, một mã Reed-Solomon đã thay thế nó, mã này thêm khoảng một bit kiểm tra cho mỗi năm bit dữ liệu. Các mã Reed-Solomon là chủ đề của Chương 7.
+Hai tàu thăm dò Voyager đã dùng mã $\mathcal{G}_{24}$ tại Sao Mộc và Sao Thổ, trong các năm 1979 đến 1981. Mã này bảo vệ dữ liệu của các thiết bị khác ngoài máy ảnh, cùng với một mã thứ hai là mã trong. Mã Golay thêm một bit kiểm tra cho mỗi bit dữ liệu. Với Sao Thiên Vương và Sao Hải Vương, một mã Reed-Solomon đã thay thế nó, mã này thêm khoảng một bit kiểm tra cho mỗi bảy bit dữ liệu. Các mã Reed-Solomon là chủ đề của Chương 7.
 
 ## Những gì chương này chưa đề cập
 

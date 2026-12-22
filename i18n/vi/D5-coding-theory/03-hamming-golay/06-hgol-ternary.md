@@ -1,7 +1,7 @@
 ---
 title: "Mã Golay tam phân"
 source: content/D5-coding-theory/03-hamming-golay/06-hgol-ternary.md
-source_hash: "b8b5cfec"
+source_hash: "bfcf78a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Chữ cái cuối cùng của một từ thuộc $\mathcal{G}_{12}$ được xá
 :::
 
 ::: pitfall pit:hgol-signs (Dấu là quan trọng)
-Trên $\mathbb{F}_3$, không thể tùy ý đổi riêng lẻ các phần tử 1 và 2 của $S$ cho nhau. Nếu mọi phần tử 2 của @eq:hgol-ternary-matrix đều được thay bằng 1 thì các hàng 0 và 1 có tích $4 = 1$, và mã không còn tự đối ngẫu.
+Trên $\mathbb{F}_3$, không thể thay các phần tử 2 của $S$ bằng 1. Nếu mọi phần tử 2 của @eq:hgol-ternary-matrix đều được thay bằng 1 thì các hàng 0 và 1 có tích $4 = 1$, và mã không còn tự đối ngẫu.
 :::
 
 ::: check chk:hgol-ternary
