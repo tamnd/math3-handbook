@@ -123,7 +123,7 @@ Cho $U$ là ellipsoid có tâm $0$ và các bán trục $1$, $0.8$ và $0.6$. Th
 Hai giá trị này đến từ hai hệ phương trình khác nhau. Chúng trùng nhau đến ngày càng nhiều chữ số, đúng như tính đối xứng trong @prop:pgn-symmetry dự đoán. Thế khi không có biên là $\Phi(b - a) = 0.1345$. Mặt biên lạnh lấy đi $70$ phần trăm của thế này. Ở bên trong, sai số nhỏ hơn nhiều so với trên biên, vì các sai số trên biên có cả hai dấu và trung bình của chúng nhỏ.
 :::
 
-Các điện tích nên nằm ở đâu? Với hình cầu và một cực $a$, câu trả lời là điểm ảnh, và một điện tích là đủ. Nếu mặt chứa các điện tích nằm xa hơn điểm ảnh đó, thì không có điện tích nào với các số $q_j$ nhỏ có thể xấp xỉ tốt dữ kiện $\Phi(y - a)$. Thế của các điện tích điều hòa đến tận mặt đó, còn $h_a$ thì không. Nếu dữ kiện thác triển được thành một hàm điều hòa trên toàn không gian thì một mặt lớn hơn sẽ tốt hơn (@exr:pgn-ellipsoid-square).
+Các điện tích nên nằm ở đâu? Với hình cầu và một cực $a$, câu trả lời là điểm ảnh, và một điện tích là đủ. Nếu mặt chứa các điện tích bao quanh điểm ảnh đó, thì không có điện tích nào với các số $q_j$ nhỏ có thể xấp xỉ tốt dữ kiện $\Phi(y - a)$. Thế của các điện tích điều hòa đến tận mặt đó, còn $h_a$ thì không. Nếu dữ kiện thác triển được thành một hàm điều hòa trên toàn không gian thì một mặt lớn hơn sẽ tốt hơn (@exr:pgn-ellipsoid-square).
 
 ::: check chk:pgn-computing
 1. Công thức với $g = 1$ cho giá trị $0.23$ tại một điểm $x$ nào đó. Bạn kết luận được gì?
