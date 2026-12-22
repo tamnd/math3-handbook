@@ -7041,3 +7041,66 @@
     vi: [các hàm phân hoạch Kostant]
   home: A9/11-highest-weight-modules/04-hwm-verma
   prerequisites: [lie-algebra-root, verma-module]
+- id: formal-character
+  term:
+    en: formal character
+    vi: đặc trưng hình thức
+  forms:
+    en: [formal characters]
+    vi: [các đặc trưng hình thức]
+  home: A9/12-weyl-character-formula/02-wchf-characters
+  prerequisites: [highest-weight-module]
+- id: weyl-vector
+  term:
+    en: Weyl vector
+    vi: vectơ Weyl
+  forms:
+    en: [Weyl vectors]
+    vi: [các vectơ Weyl]
+  home: A9/12-weyl-character-formula/03-wchf-denominator
+  prerequisites: [weight-lattice, weyl-group]
+- id: weyl-denominator
+  term:
+    en: Weyl denominator
+    vi: mẫu thức Weyl
+  forms:
+    en: [denominator identity]
+    vi: [đồng nhất thức mẫu thức]
+  home: A9/12-weyl-character-formula/03-wchf-denominator
+  prerequisites: [weyl-vector, formal-character]
+- id: infinitesimal-character
+  term:
+    en: infinitesimal character
+    vi: đặc trưng vô cùng bé
+  forms:
+    en: [infinitesimal characters]
+    vi: [các đặc trưng vô cùng bé]
+  home: A9/12-weyl-character-formula/04-wchf-infinitesimal
+  prerequisites: [verma-module]
+- id: harish-chandra-theorem
+  term:
+    en: "Harish-Chandra's theorem"
+    vi: định lý Harish-Chandra
+  home: A9/12-weyl-character-formula/04-wchf-infinitesimal
+  prerequisites: [infinitesimal-character, weyl-vector]
+- id: freudenthal-formula
+  term:
+    en: "Freudenthal's formula"
+    vi: công thức Freudenthal
+  forms:
+    en: [Freudenthal multiplicity formula]
+    vi: [công thức bội Freudenthal]
+  home: A9/12-weyl-character-formula/05-wchf-freudenthal
+  prerequisites: [weyl-vector, casimir-element]
+- id: weyl-character-formula
+  term:
+    en: Weyl character formula
+    vi: công thức đặc trưng Weyl
+  home: A9/12-weyl-character-formula/06-wchf-character-formula
+  prerequisites: [weyl-denominator, formal-character, verma-module]
+- id: weyl-dimension-formula
+  term:
+    en: Weyl dimension formula
+    vi: công thức số chiều Weyl
+  home: A9/12-weyl-character-formula/07-wchf-dimension
+  prerequisites: [weyl-character-formula]
