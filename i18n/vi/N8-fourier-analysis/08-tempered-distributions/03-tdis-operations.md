@@ -1,7 +1,7 @@
 ---
 title: "Các phép toán"
 source: content/N8-fourier-analysis/08-tempered-distributions/03-tdis-operations.md
-source_hash: "3bee03ed"
+source_hash: "18289077"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Ta kiểm tra cận cho mỗi $A$. Với $\partial^\beta$, $q_N(\partial^\beta \
 Nếu $T = f$ là một hàm, phần 2 là @eq:tdis-function, và các phần 3 và 4 là các phép đổi biến. Trong phần 1, $\int \partial_j (f \varphi) \, dx = 0$, vì $f \varphi$ và đạo hàm của nó theo $x_j$ khả tích. Điều này cho $-\int f \, \partial_j \varphi = \int (\partial_j f) \, \varphi$. Cuối cùng, $(\partial_j (gT))(\varphi) = -T(g \, \partial_j \varphi) = -T(\partial_j(g \varphi)) + T((\partial_j g) \varphi)$, và đây là quy tắc tích.
 :::
 
-Trên $C_c^\infty(\mathbb{R}^n)$ đạo hàm này là đạo hàm của N7. Theo @eq:tdis-sign-derivative, $\operatorname{sgn}' = 2\delta$ trong $\mathcal{S}'(\mathbb{R})$. Đây là bốn tích trên $\mathbb{R}$:
+Trên $C_c^\infty(\mathbb{R}^n)$ đạo hàm này là đạo hàm của @def:lcvx-derivative. Theo @eq:tdis-sign-derivative, $\operatorname{sgn}' = 2\delta$ trong $\mathcal{S}'(\mathbb{R})$. Đây là bốn tích trên $\mathbb{R}$:
 $$ x \, \delta = 0 , \qquad x \, \delta' = -\delta , \qquad x \operatorname{pv} \tfrac1x = 1 , \qquad g \, \delta_a = g(a) \, \delta_a . $$ {#eq:tdis-products}
 Với tích thứ hai, $(x \delta')(\varphi) = -(x\varphi)'(0) = -\varphi(0)$. Với tích thứ ba, $\operatorname{pv} \frac1x$ tại $x \varphi$ là $\int_0^\infty (\varphi(x) + \varphi(-x)) \, dx = \int \varphi$.
 

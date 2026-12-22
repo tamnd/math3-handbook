@@ -81,7 +81,7 @@ $Q$ là đa tạp cấu hình, có số chiều $n$, với các tọa độ đ�
 $$\{f, g\} = \sum_{i=1}^n \left( \frac{\partial f}{\partial q^i} \frac{\partial g}{\partial p_i} - \frac{\partial f}{\partial p_i} \frac{\partial g}{\partial q^i} \right).$$
 Vì vậy $df/dt = \{f, H\}$ dọc theo một chuyển động, và $[X_f, X_g] = -X_{\{f, g\}}$ cho các trường.
 
-Dòng của một trường là $\varphi_t$, như trong N4; G4 viết $\theta_t$. $R(t)$ là một phép quay, $\mathbb{I}$ là tenxơ quán tính với các mômen chính $I_1$, $I_2$, $I_3$, và $\Omega$ là vận tốc góc trong vật. Trong các Chương 10 và 11, $I = (I_1, \dots, I_n)$ là các biến tác dụng, $\varphi$ là các biến góc và $\nu(I)$ là vectơ tần số. Ký hiệu $\omega$ đứng một mình luôn chỉ dạng symplectic, nên các tần số được viết là $\nu$. $S$ là một hàm sinh hoặc hàm Hamilton-Jacobi. Một tham chiếu như “G4, Định lý 8.8” chỉ đến một kết quả của G4.
+Dòng của một trường là $\varphi_t$, như trong N4; G4 viết $\theta_t$. $R(t)$ là một phép quay, $\mathbb{I}$ là tensor quán tính với các mômen chính $I_1$, $I_2$, $I_3$, và $\Omega$ là vận tốc góc trong vật. Trong các Chương 10 và 11, $I = (I_1, \dots, I_n)$ là các biến tác dụng, $\varphi$ là các biến góc và $\nu(I)$ là vectơ tần số. Ký hiệu $\omega$ đứng một mình luôn chỉ dạng symplectic, nên các tần số được viết là $\nu$. $S$ là một hàm sinh hoặc hàm Hamilton-Jacobi. Một tham chiếu như “G4, Định lý 8.8” chỉ đến một kết quả của G4.
 
 ## Bốn phần
 

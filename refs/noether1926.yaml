@@ -1,0 +1,10 @@
+key: noether1926
+type: article
+authors: [Emmy Noether]
+title: Der Endlichkeitssatz der Invarianten endlicher linearer Gruppen der Charakteristik p
+journal: Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse
+year: 1926
+pages: 28-35
+url: https://eudml.org/doc/59193
+open: true
+note: Proves that the invariants of a finite linear group in characteristic p are finitely generated, with the help of normalization.
