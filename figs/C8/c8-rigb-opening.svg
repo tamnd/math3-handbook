@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.35pt" height="131.04pt" viewBox="0 0 354.35 131.04">
 <!-- figure c8-rigb-opening from figs/C8/c8-rigb-opening.py, function opening; fig:rigb-opening -->
-<metadata id="m3-figure">{"name": "c8-rigb-opening", "source": "figs/C8/c8-rigb-opening.py", "function": "opening", "labels": ["fig:rigb-opening"], "sha256": "3232b5d90efd4124ffe9edd945c6fdbacc839bcb254d1b6fccaa0904e58dae9d", "alt": "Four pictures of a flat box in a row. An arrow is fixed in the box along its axis of middle length. At t = 0 it points up, along the dashed vertical direction of M_s. In the second and third picture it is tilted by 65 and 115 degrees, and at the time T_f it points down."}</metadata>
+<metadata id="m3-figure">{"name": "c8-rigb-opening", "source": "figs/C8/c8-rigb-opening.py", "function": "opening", "labels": ["fig:rigb-opening"], "sha256": "57d52d90e4120aa701d4877359ee816da8fb890a886a79d0852dfc3275d250af", "alt": "Four pictures of a flat box in a row. An arrow is fixed in the box along its axis of middle length. At t = 0 it points up, along the dashed vertical direction of M_s. In the second and third picture it is tilted by 65 and 115 degrees, and at the time T_f it points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -148,9 +148,9 @@
 <use xlink:href="#glyph-1-0" x="323.005" y="125.215"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="30.441" y="8.58"/>
+<use xlink:href="#glyph-2-0" x="124.43" y="8.58"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="37.554" y="10.241"/>
+<use xlink:href="#glyph-1-1" x="131.544" y="10.241"/>
 </g>
 </svg>

@@ -19,7 +19,7 @@ In this section $I_1$ and $I_3$ belong to the point of support and not to the ce
 
 For a Lagrange top $U = mgl\cos\theta$ with the Euler angle $\theta$ of the axis. By @eq:rigb-euler-omega the Lagrangian is, for $0 < \theta < \pi$,
 $$ L = \tfrac12I_1\bigl(\theta'^2 + \varphi'^2\sin^2\theta\bigr) + \tfrac12I_3\bigl(\psi' + \varphi'\cos\theta\bigr)^2 - mgl\cos\theta . $$ {#eq:rigb-top-lagrangian}
-The angles $\varphi$ and $\psi$ do not occur. In the words of Chapter 5, they are cyclic, so $\partial L/\partial\varphi'$ and $\partial L/\partial\psi'$ are constant.
+The angles $\varphi$ and $\psi$ do not occur. They are cyclic (@def:symn-cyclic), so $\partial L/\partial\varphi'$ and $\partial L/\partial\psi'$ are constant (@prop:symn-cyclic).
 
 ::: proposition prop:rigb-top-integrals (Three integrals of the Lagrange top)
 Along each motion of a Lagrange top, the energy $E = T + U$, the component $M_3 = I_3\Omega_3$ of the angular momentum along the axis of the body, and its component $M_z = \mathbf{M}_s \cdot \mathbf{e}_3 = \mathbf{M} \cdot \boldsymbol{\gamma}$ along the vertical are constant. For $0 < \theta < \pi$,
@@ -87,7 +87,7 @@ $$ \frac{p^2}{8I_1}s^2 \le V + 2\eta , \qquad \frac{1}{2I_1}\Bigl\lvert\mathbf{x
 at all times. Since $p^2 \ge p_0^2/2 > 0$ for $p$ near $p_0$, $s$ stays small, then $\mathbf{y}$, and then $\mathbf{x}$. So $\boldsymbol{\gamma}$ stays near $\mathbf{e}_3$ and $\boldsymbol{\Omega}$ near $\Omega_3\mathbf{e}_3$.
 :::
 
-Books often state the strict inequality [@arnold1989, §31]. The equality case is stable too, because of the term with $s^2$.
+Arnold states the strict inequality [@arnold1989, §31]. The equality case is stable too, because of the term with $s^2$.
 
 ::: example ex:rigb-sleeping-top (Above and below the threshold)
 Let $I_1 = 1$, $I_3 = \frac12$ and $mgl = 1$. The threshold is $M_3^2 = 4$, that is, $\Omega_3 = 4$. Take $M_z = M_3$. With $w = \tan^2(\theta/2)$ the effective potential is

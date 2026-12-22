@@ -21,7 +21,7 @@ Conversely, if $\boldsymbol{\Omega}$ solves @eq:rigb-euler and $R' = R\hat{\bold
 :::
 
 ::: proof
-Fix $\mathbf{w} \in \mathbb{R}^3$. The rotations $h_s(R) = e^{s\hat{\mathbf{w}}}R$ are a one-parameter group of symmetries. By Noether's theorem of Chapter 5, the derivative of $L$ with respect to the velocity in the direction $\frac{d}{ds}\big|_{s=0}h_s(R) = \hat{\mathbf{w}}R$ is constant along a motion. We compute it. By @eq:rigb-cross-rotation, $\hat{\mathbf{w}}R = R\hat{\mathbf{u}}$ with $\mathbf{u} = R^{\mathsf T}\mathbf{w}$. So the velocity $R' + s\hat{\mathbf{w}}R$ has the angular velocity $\boldsymbol{\Omega} + s\mathbf{u}$, and
+Fix $\mathbf{w} \in \mathbb{R}^3$. The rotations $h_s(R) = e^{s\hat{\mathbf{w}}}R$ are a one-parameter group of symmetries (@def:symn-symmetry). By Noether's theorem (@thm:symn-noether), the derivative of $L$ with respect to the velocity in the direction $\frac{d}{ds}\big|_{s=0}h_s(R) = \hat{\mathbf{w}}R$ is constant along a motion. We compute it. By @eq:rigb-cross-rotation, $\hat{\mathbf{w}}R = R\hat{\mathbf{u}}$ with $\mathbf{u} = R^{\mathsf T}\mathbf{w}$. So the velocity $R' + s\hat{\mathbf{w}}R$ has the angular velocity $\boldsymbol{\Omega} + s\mathbf{u}$, and
 $$ \frac{d}{ds}\Big|_{s=0}\tfrac12\,\mathbb{I}(\boldsymbol{\Omega} + s\mathbf{u}) \cdot (\boldsymbol{\Omega} + s\mathbf{u}) = \mathbb{I}\boldsymbol{\Omega} \cdot R^{\mathsf T}\mathbf{w} = \mathbf{M}_s \cdot \mathbf{w} . $$
 This is constant for each $\mathbf{w}$, so $\mathbf{M}_s$ is constant. Now differentiate $\mathbf{M}_s = R\mathbf{M}$:
 $$ \mathbf{0} = R'\mathbf{M} + R\mathbf{M}' = R\bigl(\boldsymbol{\Omega} \times \mathbf{M} + \mathbf{M}'\bigr) . $$

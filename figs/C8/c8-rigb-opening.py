@@ -61,4 +61,4 @@ def opening(c):
             box()
         s = (r"t = 0", f"t = {k / N:.2f}\\,T_f", f"t = {k / N:.2f}\\,T_f", r"t = T_f")[m]
         c.label(at + [0, 0, -1.2], s, pos="below", size="footnotesize", gap=3)
-    c.label([0, 0, 1.15], r"\mathbf{M}_s", pos="above", size="footnotesize", gap=3)
+    c.label(2.15 * c.camera.right + [0, 0, 1.15], r"\mathbf{M}_s", pos="above", size="footnotesize", gap=3)

@@ -12,9 +12,9 @@ By @prop:rigb-integrals the vector $\mathbf{M}(t)$ stays on the sphere $\lvert\m
 A **polhode** is the curve in the body frame along which $\mathbf{M}(t)$ moves, for a solution of Euler's equations that is not constant. The curves of $\boldsymbol{\Omega} = \mathbb{I}^{-1}\mathbf{M}$ have the same name.
 :::
 
-Let $I_1 < I_2 < I_3$ and $\lvert\mathbf{M}\rvert = \mu > 0$. On the sphere, $2E$ lies between $\mu^2/I_3$, at $\pm\mu\mathbf{e}_3$, and $\mu^2/I_1$, at $\pm\mu\mathbf{e}_1$. @fig:rigb-polhodes shows the curves. Those with $2E > \mu^2/I_2$ go around the first axis, and those with $2E < \mu^2/I_2$ go around the third axis. For $2E = \mu^2/I_2$, subtract $\lvert\mathbf{M}\rvert^2/I_2$ from $2E$:
+Let $I_1 < I_2 < I_3$ and $\mathbf{M} \ne \mathbf{0}$. On the sphere, $2E$ lies between $\lvert\mathbf{M}\rvert^2/I_3$, at $\pm\lvert\mathbf{M}\rvert\mathbf{e}_3$, and $\lvert\mathbf{M}\rvert^2/I_1$, at $\pm\lvert\mathbf{M}\rvert\mathbf{e}_1$. @fig:rigb-polhodes shows the curves. Those with $2E > \lvert\mathbf{M}\rvert^2/I_2$ go around the first axis, and those with $2E < \lvert\mathbf{M}\rvert^2/I_2$ go around the third axis. For $2E = \lvert\mathbf{M}\rvert^2/I_2$, subtract $\lvert\mathbf{M}\rvert^2/I_2$ from $2E$:
 $$ \Bigl(\frac1{I_1} - \frac1{I_2}\Bigr)M_1^2 = \Bigl(\frac1{I_2} - \frac1{I_3}\Bigr)M_3^2 . $$ {#eq:rigb-separatrix}
-These are two planes through the second axis. They cut the sphere in two great circles, which meet at $\pm\mu\mathbf{e}_2$. The four arcs between the two points are the [[separatrix|separatrices]].
+These are two planes through the second axis. They cut the sphere in two great circles, which meet at $\pm\lvert\mathbf{M}\rvert\mathbf{e}_2$. The four arcs between the two points are the [[separatrix|separatrices]].
 
 ::: figure fig:rigb-polhodes {fig=c8-rigb-polhodes width=0.7}
 The polhodes of the body $I = (1, 2, 3)$ on the sphere $\lvert\mathbf{M}\rvert = 1$. The curves around the first and the third axis are closed. The four thick arcs are the separatrices of @eq:rigb-separatrix, and they lead from one end of the middle axis to the other.
@@ -44,14 +44,14 @@ Let $B$ be the ball of radius $c/2$ about $\mathbf{p}$ and $G$ the set of its po
 
 How fast does an error grow? Near $(0, c, 0)$ put $\Omega_2 = c$ in the first and the third equation. The linear equations for $\Omega_1$ and $\Omega_3$ have the solutions $e^{\pm\sigma\lvert c\rvert t}$ with
 $$ \sigma = \sqrt{\frac{(I_3 - I_2)(I_2 - I_1)}{I_1I_3}} . $$ {#eq:rigb-rate}
-For $I = (1, 2, 3)$ this is $\sigma = 1/\sqrt3 = 0.57735$. In one turn, of duration $2\pi/c$, the growing part of an error gets multiplied by $e^{2\pi\sigma} \approx 38$. @fig:rigb-stability compares the three axes.
+For $I = (1, 2, 3)$ this is $\sigma = 1/\sqrt3 = 0.57735$. In one turn, of duration $2\pi/\lvert c\rvert$, the growing part of an error gets multiplied by $e^{2\pi\sigma} \approx 38$. @fig:rigb-stability compares the three axes.
 
 ::: figure fig:rigb-stability {fig=c8-rigb-stability width=0.8}
 The distance of $\boldsymbol{\Omega}(t)$ from the axis, for $I = (1, 2, 3)$ and an error of $10^{-3}$ at the start. Near the middle axis it soon grows in parallel to the line $10^{-3}e^{\sigma t}$ (dashed), until it is large. Near the other two axes it stays below $2 \cdot 10^{-3}$.
 :::
 
 ::: pitfall pit:rigb-stable-meaning (Stable in the body, not in the group)
-The theorem speaks about $\boldsymbol{\Omega}$ in the body. It does not say that $R(t)$ stays near the rotation it would have without the error. If the start is $(c + \varepsilon, 0, 0)$, the body turns a little faster, and after the time $\pi/\varepsilon$ it is half a turn ahead. What stays small is the angle between the axis of the body and the fixed vector $\mathbf{M}_s$.
+The theorem speaks about $\boldsymbol{\Omega}$ in the body. It does not say that $R(t)$ stays near the rotation it would have without the error. If the start is $(c + \varepsilon, 0, 0)$ with $c, \varepsilon > 0$, the body turns a little faster, and after the time $\pi/\varepsilon$ it is half a turn ahead. What stays small is the angle between the axis of the body and the fixed vector $\mathbf{M}_s$.
 :::
 
 ::: example ex:rigb-equal-moments (Two equal moments)
@@ -76,7 +76,7 @@ $$ \mathbf{y} \cdot \mathbf{M}_s = \mathbf{v} \cdot \mathbb{I}\boldsymbol{\Omega
 So $\mathbf{y} \cdot \mathbf{M}_s \le \sqrt{2E}$, with equality only for $\mathbf{v} = \mathbf{w}$. The ellipsoid lies on one side of $\Pi$ and meets it only at $\mathbf{x}$. By @prop:rigb-velocities the body point at $\mathbf{x}$ has the velocity $\boldsymbol{\Omega}_s \times \mathbf{x} = \mathbf{0}$.
 :::
 
-The point of contact draws a curve on the ellipsoid. This is the polhode of $\boldsymbol{\Omega}$, divided by $\sqrt{2E}$. On the plane it draws another curve, the herpolhode, as in @fig:rigb-poinsot. The polhode is closed, but the herpolhode is in general not, so the body does not return to its position.
+The point of contact draws a curve on the ellipsoid. This is the polhode of $\boldsymbol{\Omega}$, divided by $\sqrt{2E}$. On the plane it draws another curve, the herpolhode, as in @fig:rigb-poinsot. Except on a separatrix the polhode is closed. The herpolhode is in general not closed, and then the body does not return to its position.
 
 ::: figure fig:rigb-poinsot {fig=c8-rigb-poinsot width=0.8}
 The inertia ellipsoid of the body $I = (1, 2, 3)$ rolls on the fixed plane $\Pi$. The dot is the point of contact, and the vector $\mathbf{M}_s$ is normal to the plane. The thick closed curve on the ellipsoid is the polhode. The curve in the plane is the herpolhode.

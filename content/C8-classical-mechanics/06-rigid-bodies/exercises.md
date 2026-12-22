@@ -106,5 +106,5 @@ Kovalevskaya's top has $I_1 = I_2 = 2I_3$ about the fixed point, and its center 
 
 1. Write @eq:rigb-heavy for $z = \Omega_1 + i\Omega_2$, $\zeta = \gamma_1 + i\gamma_2$, $\Omega_3$ and $\gamma_3$.
 2. Show that $\lvert z^2 - \mu\zeta\rvert^2 = (\Omega_1^2 - \Omega_2^2 - \mu\gamma_1)^2 + (2\Omega_1\Omega_2 - \mu\gamma_2)^2$ is constant.
-3. Test this by a computation for $I = (2, 2, 1)$ and $\mu = 1$, and then for $I = (2, 2, 1.1)$.
+3. Test this by a computation for $I = (2, 2, 1)$ and $\mu = 1$, and then for $I = (2, 2, 1.1)$ with the same $mgl = 1$ and the same function.
 :::

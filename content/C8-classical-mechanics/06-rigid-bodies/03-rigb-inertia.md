@@ -19,7 +19,7 @@ For a unit vector $\mathbf{n}$ the number $\mathbb{I}\mathbf{n} \cdot \mathbf{n}
 
 The angular momentum has the same matrix. In space, $\mathbf{M}_s = \sum_i m_i\,\mathbf{x}_i \times \mathbf{x}_i'$ (@def:nwtn-angular-momentum). By @prop:rigb-velocities and @eq:rigb-cross-rotation it is $R\sum_i m_i\,\mathbf{b}_i \times (\boldsymbol{\Omega} \times \mathbf{b}_i)$. The identity $\mathbf{b} \times (\boldsymbol{\Omega} \times \mathbf{b}) = \lvert\mathbf{b}\rvert^2\boldsymbol{\Omega} - (\mathbf{b} \cdot \boldsymbol{\Omega})\mathbf{b}$ gives
 $$ \mathbf{M}_s = R\,\mathbf{M} , \qquad \mathbf{M} = \mathbb{I}\,\boldsymbol{\Omega} . $$ {#eq:rigb-momentum}
-The vector $\mathbf{M}$ is the angular momentum in the body frame. It is parallel to $\boldsymbol{\Omega}$ only for special directions, and the rest of the chapter is about this fact.
+The vector $\mathbf{M}$ is the angular momentum in the body frame. In general it is not parallel to $\boldsymbol{\Omega}$, and the rest of the chapter is about this fact.
 
 ::: definition def:rigb-principal-moments (Principal moments of inertia)
 The eigenvalues $I_1, I_2, I_3$ of $\mathbb{I}$ are the **principal moments of inertia** of the body about $\mathbf{0}$. The lines of an orthonormal basis of eigenvectors are its principal axes.
@@ -27,7 +27,7 @@ The eigenvalues $I_1, I_2, I_3$ of $\mathbb{I}$ are the **principal moments of i
 
 By @cor:principal-axes such a basis exists. We turn the body coordinates so that the axes are the coordinate axes. Then $\mathbb{I} = \operatorname{diag}(I_1, I_2, I_3)$ and $2T = I_1\Omega_1^2 + I_2\Omega_2^2 + I_3\Omega_3^2$.
 
-By @eq:rigb-kinetic, $\mathbb{I}\mathbf{w} \cdot \mathbf{w} \ge 0$, and it is $0$ only if all $\mathbf{b}_i$ are parallel to $\mathbf{w}$. So for a rigid body in the sense of @def:rigb-rigid-body the matrix $\mathbb{I}$ is positive definite, and $I_1, I_2, I_3 > 0$. If the mass lies on one line through $\mathbf{0}$, one moment is $0$ and $\mathbb{I}$ has no inverse. The formulas of this section hold for such a body, but Euler's equations below need $I_i > 0$.
+By @eq:rigb-kinetic, $\mathbb{I}\mathbf{w} \cdot \mathbf{w} \ge 0$, and it is $0$ only if all $\mathbf{b}_i$ are parallel to $\mathbf{w}$. So for a rigid body in the sense of @def:rigb-rigid-body the matrix $\mathbb{I}$ is positive definite, and $I_1, I_2, I_3 > 0$. If the mass lies on one line through $\mathbf{0}$, at least one moment is $0$ and $\mathbb{I}$ has no inverse. The formulas of this section hold for such a body, but Euler's equations below need $I_i > 0$.
 
 ## Computing moments
 

@@ -17,6 +17,7 @@ var body = Vec{1, 2, 3}
 // The rate of growth near the middle axis, from two states of a computed motion.
 func TestGrowthRate(t *testing.T) {
 	near(t, "rate", GrowthRate(body, 1), 0.57735, 5e-6)
+	near(t, "one turn", math.Exp(2*math.Pi*GrowthRate(body, 1)), 38, 0.5)
 	// The growing direction: I3 w3 has the size of sqrt(I1 I3) w1, and the opposite sign.
 	w := Vec{1e-8, 1, -1e-8 / math.Sqrt(3)}
 	for i := 0; i < 10000; i++ {
@@ -24,19 +25,17 @@ func TestGrowthRate(t *testing.T) {
 	}
 	near(t, "measured rate", math.Log(w[0]/1e-8)/10, 0.57735, 1e-5)
 	for axis := 0; axis < 3; axis += 2 {
-		w := Vec{1e-3, 1e-3, 1e-3}
+		w := Vec{1e-3 / math.Sqrt2, 1e-3 / math.Sqrt2, 1e-3 / math.Sqrt2}
 		w[axis] = 1
 		worst := 0.0
 		for i := 0; i < 100000; i++ {
 			w = EulerStep(body, w, 1e-3)
-			for j := range w {
-				if j != axis {
-					worst = math.Max(worst, math.Abs(w[j]))
-				}
-			}
+			d := w
+			d[axis] -= 1
+			worst = math.Max(worst, math.Sqrt(Dot(d, d)))
 		}
 		t.Logf("axis %d: largest error %.4g", axis+1, worst)
-		if worst > 2.01e-3 {
+		if worst > 2e-3 {
 			t.Errorf("axis %d: error %g", axis+1, worst)
 		}
 	}
@@ -66,6 +65,9 @@ func TestFlipTime(t *testing.T) {
 		t.Logf("eps %g: formula %.6f, computed %.6f %.6f %.6f, log %.6f", c.eps, f, ts[0], ts[1], ts[2],
 			2*math.Sqrt(3)*math.Log(4/c.eps))
 		near(t, "formula", f, c.want, 0.005)
+		if c.eps == 1e-3 {
+			near(t, "formula, all digits", f, 28.731424, 5e-7)
+		}
 		for i, x := range ts {
 			near(t, "computed", x, float64(i+1)*f, 1e-4)
 		}

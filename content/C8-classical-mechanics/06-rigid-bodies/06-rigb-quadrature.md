@@ -6,7 +6,7 @@ Two integrals of three equations leave one equation with one unknown. It says ho
 
 ## One equation for the middle component
 
-Let $I_1 < I_2 < I_3$. Eliminate $\Omega_2$ and one other component from @eq:rigb-integrals:
+Let $I_1 < I_2 < I_3$. Eliminate $\Omega_3$ from @eq:rigb-integrals, and then eliminate $\Omega_1$:
 $$ \begin{aligned} I_1(I_3 - I_1)\Omega_1^2 &= 2EI_3 - \lvert\mathbf{M}\rvert^2 - I_2(I_3 - I_2)\Omega_2^2 , \\ I_3(I_3 - I_1)\Omega_3^2 &= \lvert\mathbf{M}\rvert^2 - 2EI_1 - I_2(I_2 - I_1)\Omega_2^2 . \end{aligned} $$ {#eq:rigb-eliminate}
 Define $A, B \ge 0$ by
 $$ A^2 = \frac{2EI_3 - \lvert\mathbf{M}\rvert^2}{I_2(I_3 - I_2)} , \qquad B^2 = \frac{\lvert\mathbf{M}\rvert^2 - 2EI_1}{I_2(I_2 - I_1)} . $$ {#eq:rigb-ab}

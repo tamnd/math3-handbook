@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:rigb-computing
 1. $R' = R\hat{\boldsymbol{\Omega}}$ has $\hat{\boldsymbol{\Omega}}$ on the right, since $\boldsymbol{\Omega}$ holds body components. With the components in space the factor $e^{h\hat{\boldsymbol{\Omega}}_s}$ would stand on the left.
-2. $t = \pi$ gives $q_{k+1} = \cos\frac\pi2 + \sin\frac\pi2\,\mathbf{e}_3 = \mathbf{e}_3$. By @thm:lgp-su2-so3 this is $R(\mathbf{e}_3, \pi)$, a half turn.
+2. $r = \pi$ gives $q_{k+1} = \cos\frac\pi2 + \sin\frac\pi2\,\mathbf{e}_3 = \mathbf{e}_3$. By @thm:lgp-su2-so3 this is $R(\mathbf{e}_3, \pi)$, a half turn.
 3. No. The two tests say that $\boldsymbol{\Omega}(100)$ is near the right polhode. The point can still be ahead or behind on the curve.
 :::
 
@@ -186,5 +186,5 @@ $$ 2z' = -i\Omega_3z + i\mu\gamma_3 , \qquad \zeta' = -i\Omega_3\zeta + i\gamma_
 2. $(z^2)' = 2zz' = -i\Omega_3z^2 + i\mu\gamma_3z$. Subtract $\mu\zeta' = -i\Omega_3\mu\zeta + i\mu\gamma_3z$. The terms with $\gamma_3$ cancel, and
 $$ (z^2 - \mu\zeta)' = -i\Omega_3\,(z^2 - \mu\zeta) . $$
 So $(\lvert z^2 - \mu\zeta\rvert^2)' = 2\operatorname{Re}\bigl(-i\Omega_3\lvert z^2 - \mu\zeta\rvert^2\bigr) = 0$, since $\Omega_3$ is real. The real and imaginary parts of $z^2 - \mu\zeta$ are the two numbers in the brackets.
-3. The function `Heavy` is the field, and `Kovalevskaya` is the integral. For $I = (2, 2, 1)$, $\mu = 1$, the start $\boldsymbol{\Omega} = (0.5, 0.3, 1.2)$, $\boldsymbol{\gamma} = (0.6, 0, 0.8)$ and the step $10^{-3}$, the value is $0.2836$, and it changes by less than $10^{-9}$ over the time $100$. With $I_3 = 1.1$ it changes by more than $0.1$, so the condition $I_1 = 2I_3$ matters. Together with $E$, $M_z$ and $\lvert\boldsymbol{\gamma}\rvert^2 = 1$ it is the fourth integral.
+3. The function `Heavy` is the field, and `Kovalevskaya` is the integral. For $I = (2, 2, 1)$, $\mu = 1$, the start $\boldsymbol{\Omega} = (0.5, 0.3, 1.2)$, $\boldsymbol{\gamma} = (0.6, 0, 0.8)$ and the step $10^{-3}$, the value is $0.2836$, and it changes by less than $10^{-9}$ over the time $100$. With $I_3 = 1.1$, the same $mgl = 1$ and the same function, it changes by more than $0.1$, so the condition $I_1 = 2I_3$ matters. Together with $E$, $M_z$ and $\lvert\boldsymbol{\gamma}\rvert^2 = 1$ it is the fourth integral.
 :::

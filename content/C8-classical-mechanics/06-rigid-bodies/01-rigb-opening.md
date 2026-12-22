@@ -44,7 +44,7 @@ $$ R\mathbf{e}_3 = (\sin\theta\sin\varphi, \; -\sin\theta\cos\varphi, \; \cos\th
 So $\theta$ is its angle from the vertical.
 
 ::: figure fig:rigb-euler-angles {fig=c8-rigb-euler-angles width=0.65}
-The Euler angles $\varphi = 50°$, $\theta = 40°$, $\psi = 60°$. The angle $\varphi$ turns $\mathbf{e}_1$ to the dashed line where the two horizontal disks meet, $\theta$ tilts the axis about this line, and $\psi$ turns the body about its own axis.
+The Euler angles $\varphi = 50°$, $\theta = 40°$, $\psi = 60°$. The angle $\varphi$ turns $\mathbf{e}_1$ to the dashed line where the horizontal disk and the tilted disk meet, $\theta$ tilts the axis about this line, and $\psi$ turns the body about its own axis.
 :::
 
 ::: proposition prop:rigb-euler-chart (Where Euler angles are coordinates)

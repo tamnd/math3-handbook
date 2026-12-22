@@ -845,7 +845,7 @@ symbols:
       - scope: D4/09-janson
         meaning: the sum of the probabilities P(A_i) of the events B_i \subseteq R of Janson's setting, the mean of their count
       - scope: C8/06-rigid-bodies
-        meaning: the length of the angular momentum of a free body
+        meaning: the number mgl/I_3 of Kovalevskaya's top
 
   # S22 Chapter 5
   - latex: 'z'
