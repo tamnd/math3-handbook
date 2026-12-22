@@ -2,7 +2,7 @@
 title: Backward in time
 ---
 
-You find a body with the temperature $0$ everywhere. Its surface was always kept at $0$. Could it have been warm an hour ago? The past of a heat flow does not depend continuously on the present (@ex:pht-backward), so small errors now are large errors then. But the question is about uniqueness, and here the answer is good.
+You find a body with the temperature $0$ everywhere. Its surface was always kept at $0$. Could it have been warm an hour ago? The past of a heat flow does not depend continuously on the present (@ex:pht-backward). But it is unique.
 
 ::: definition def:pne-backward (Backward uniqueness)
 A problem of evolution has **backward uniqueness** if two of its solutions on $[0, T]$ that agree at the time $T$ agree at all times $0 \le t \le T$.
@@ -13,7 +13,7 @@ Let $U$ be bounded with a smooth boundary, let $T > 0$, and let $u_1$ and $u_2$ 
 :::
 
 ::: proof
-The plan: for the difference $w = u_1 - u_2$ let $y(t) = \int_U w(x, t)^2 \, dx$. We show that $\log y$ is convex where $y > 0$. A convex function on a bounded interval cannot fall to $-\infty$ at its end, so $y$ cannot reach $0$.
+The plan: for the difference $w = u_1 - u_2$ let $y(t) = \int_U w(x, t)^2 \, dx$. We show that $\log y$ is convex where $y > 0$. A convex function cannot fall to $-\infty$ in a finite time.
 
 *Step 1: two derivatives.* We have $w_t = \Delta w$ in $U$ and $w = 0$ on $\partial U$ for all $t$, so also $w_t = 0$ on $\partial U$. By @eq:pne-heat-energy
 $$ y' = 2 \int_U w \, \Delta w \, dx = -2 \int_U |\nabla w|^2 \, dx . $$ {#eq:pne-first-derivative}
@@ -33,10 +33,10 @@ The proof uses $\nabla w$ and $\nabla w_t$ on the boundary, and this is why we a
 
 The tangent @eq:pne-tangent says more than uniqueness. By @eq:pne-first-derivative its slope at $t_1 = 0$ is $-2Q$, where $Q = D(w) / \lVert w \rVert^2$ is the Rayleigh quotient of the start. So a heat flow does not die faster than $e^{-Qt}$:
 $$ e^{-Qt} \, \lVert w(\cdot, 0) \rVert \le \lVert w(\cdot, t) \rVert \le e^{-\lambda_1 t} \, \lVert w(\cdot, 0) \rVert . $$ {#eq:pne-two-sided}
-Since $L' = -2 D(w)/\lVert w \rVert^2$ increases, the Rayleigh quotient falls in time: the shape becomes smoother. @fig:pne-log-convex shows this.
+Since $L' = -2 D(w)/\lVert w \rVert^2$ increases, the Rayleigh quotient falls in time (@fig:pne-log-convex).
 
 ::: figure fig:pne-log-convex {fig=n9-pne-log-convex width=0.8}
-The logarithm of $\lVert u(\cdot, t) \rVert$ for three solutions of the heat equation on $(0, 1)$ with the values $0$ at the ends. Each start has the norm $1$: $\sqrt2 \sin \pi x$, $\sqrt2 \sin 3\pi x$, and the mixture $\sqrt2 \, (0.1 \sin \pi x + \sqrt{0.99} \sin 3\pi x)$. The first two give lines with the slopes $-\pi^2$ and $-9\pi^2$, and the mixture gives a convex curve that turns from one slope to the other.
+The logarithm of $\lVert u(\cdot, t) \rVert$ for three solutions of the heat equation on $(0, 1)$ with the values $0$ at the ends. Each start has the norm $1$: $\sqrt2 \sin \pi x$, $\sqrt2 \sin 3\pi x$, and the mixture $\sqrt2 \, (0.1 \sin \pi x + \sqrt{0.99} \sin 3\pi x)$. The slopes of the lines are $-\pi^2$ and $-9\pi^2$.
 :::
 
 Convexity also puts $L$ below its chord from $t = 0$ to $t = T$, that is
@@ -44,7 +44,6 @@ $$ \lVert w(\cdot, t) \rVert \le \lVert w(\cdot, 0) \rVert^{1 - t/T} \, \lVert w
 Suppose that we know a bound $\lVert w(\cdot, 0) \rVert \le M$ and measure the present with an error $\lVert w(\cdot, T) \rVert \le \delta$. Then the past at the time $t > 0$ is known up to $M^{1 - t/T} \delta^{t/T}$. This tends to $0$ with $\delta$, but slowly for small $t$, and at $t = 0$ it gives nothing.
 
 ::: check chk:pne-backward
-1. Let $w = e^{-\pi^2 t} \sin \pi x$ on $(0, 1)$. Compute $y$, $y'$ and $y''$, and check @eq:pne-log-convex.
-2. Does the proof work with $\partial_\nu u_1 = \partial_\nu u_2$ in place of $u_1 = u_2$ on $\partial U$?
-3. Let $M = 1$, $T = 1$ and $\delta = 10^{-6}$. How well is the past known at $t = \frac12$ and at $t = \frac{1}{10}$?
+1. Does the proof work with $\partial_\nu u_1 = \partial_\nu u_2$ in place of $u_1 = u_2$ on $\partial U$?
+2. Let $M = 1$, $T = 1$ and $\delta = 10^{-6}$. How well is the past known at $t = \frac12$ and at $t = \frac{1}{10}$?
 :::

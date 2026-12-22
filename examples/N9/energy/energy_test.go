@@ -76,15 +76,18 @@ func TestCrankMaximum(t *testing.T) {
 	if lo < 0 || hi > 1 {
 		t.Errorf("mu = 1: values from %g to %g", lo, hi)
 	}
-	lo, hi = bounds(CrankNicolson(block(20), 10, 1))
-	t.Logf("Crank-Nicolson, mu = 10, 1 step: %.4f to %.4f", lo, hi)
-	for _, mu := range []float64{2, 2.5, 4, 5} {
-		for k := 1; k < 5; k++ {
-			a, b := bounds(CrankNicolson(block(20), mu, k))
-			c, d := bounds(heat.Explicit(block(20), mu, k))
-			t.Logf("mu = %g, k = %d: %.4f to %.4f, explicit %.1f to %.1f", mu, k, a, b, c, d)
-		}
-	}
+	// The narrow start of fig:pne-crank, with mu = 10, after two steps.
+	g := make([]float64, 21)
+	g[9], g[10], g[11] = 1, 1, 1
+	u := CrankNicolson(g, 10, 2)
+	lo, hi = bounds(u)
+	near(t, "Crank-Nicolson, least", lo, -0.1215, 5e-5)
+	near(t, "Crank-Nicolson, largest", hi, 0.4223, 5e-5)
+	near(t, "norm at the start", Norm(g, 0.05), 0.3873, 5e-5)
+	near(t, "norm after two steps", Norm(u, 0.05), 0.1803, 5e-5)
+	lo, hi = bounds(heat.Explicit(g, 10, 2))
+	near(t, "explicit, least", lo, -280, 1e-9)
+	near(t, "explicit, largest", hi, 281, 1e-9)
 }
 
 func TestDecayRate(t *testing.T) {
@@ -94,19 +97,19 @@ func TestDecayRate(t *testing.T) {
 	u := CrankNicolson(block(n), mu, 200)
 	v := CrankNicolson(u, mu, 100)
 	rate := math.Log(Norm(u, 1.0/n)/Norm(v, 1.0/n)) / (100 * tau)
-	t.Logf("rate %.4f", rate)
 	near(t, "rate", rate, math.Pi*math.Pi, 0.01*math.Pi*math.Pi)
 }
 
 func TestCrankOrder(t *testing.T) {
-	// g = sin(pi x), tau = delta, time 0.2.
-	for _, n := range []int{10, 20, 40, 80} {
+	// g = sin(pi x), tau = delta, time 0.2: the numbers of the text.
+	want := []float64{2.14e-2, 5.08e-3, 1.25e-3, 3.13e-4}
+	for i, n := range []int{10, 20, 40, 80} {
 		u := CrankNicolson(sine(n, 1), float64(n), n/5)
 		worst := 0.0
 		for j, v := range sine(n, 1) {
 			worst = math.Max(worst, math.Abs(u[j]-v*math.Exp(-0.2*math.Pi*math.Pi)))
 		}
-		t.Logf("n = %d: %.3e", n, worst)
+		near(t, "largest error", worst, want[i], 0.005*want[i])
 	}
 }
 
@@ -128,21 +131,38 @@ func TestLeapfrogEnergy(t *testing.T) {
 	lo, hi := Energies(g, next, 1, delta, tau, 100000)
 	t.Logf("energy from %.15f to %.15f, difference %.2e", lo, hi, hi-lo)
 	near(t, "energy", hi, lo, 1e-10*lo)
-	near(t, "energy", lo, 8.0/3, 0.05)
+	near(t, "energy", lo, 2.637867, 1e-6)
 	// With a Courant number above 1 the energy is constant, but not positive.
 	saw := make([]float64, 21)
 	for j := 1; j < 20; j++ {
 		saw[j] = 1 - 2*float64(j%2)
 	}
-	lo, _ = Energies(make([]float64, 21), saw, 1, 0.05, 0.06, 1)
-	t.Logf("first energy, lambda = 1.2: %.3f", lo)
 	minus := append([]float64(nil), saw...)
 	for j := range minus {
 		minus[j] = -minus[j]
 	}
 	lo, _ = Energies(minus, saw, 1, 0.05, 0.06, 1)
-	t.Logf("sawtooth energy, lambda = 1.2: %.3f", lo)
 	if lo >= 0 {
 		t.Errorf("sawtooth energy %g is not negative", lo)
+	}
+}
+
+// TestAboveOne has the numbers of exr:pne-leapfrog-energy.
+func TestAboveOne(t *testing.T) {
+	const n = 100
+	for _, lambda := range []float64{0.9, 1, 1.05} {
+		g := make([]float64, n+1)
+		for j := 1; j < n; j++ {
+			x := float64(j) / n
+			g[j] = math.Min(4*x, 4*(1-x)/3)
+		}
+		next := append([]float64(nil), g...)
+		for j := 1; j < n; j++ {
+			next[j] += lambda * lambda / 2 * (g[j+1] - 2*g[j] + g[j-1])
+		}
+		for _, steps := range []int{10, 20, 30, 40, 50, 60, 80, 100, 200, 1000, 100000} {
+			lo, hi := Energies(g, next, 1, 1.0/n, lambda/n, steps)
+			t.Logf("lambda = %g, steps %d: %.6f to %.6f, difference %.2e", lambda, steps, lo, hi, hi-lo)
+		}
 	}
 }

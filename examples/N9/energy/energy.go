@@ -1,6 +1,6 @@
 // Package energy has two schemes that keep or decrease an energy, for N9,
 // Chapter 8: CrankNicolson is alg:pne-crank, for the heat equation, and
-// Energies is alg:pne-energy, the discrete energy of the leapfrog scheme.
+// Energy is alg:pne-energy, the discrete energy of the leapfrog scheme.
 package energy
 
 import (
@@ -33,25 +33,32 @@ func Norm(u []float64, delta float64) float64 {
 
 // region energy
 
-// Energies does the given number of leapfrog steps for u_tt = c^2 u_xx from
-// the rows old and now, and returns the smallest and largest energy.
-func Energies(old, now []float64, c, delta, tau float64, steps int) (lo, hi float64) {
-	old, now = append([]float64(nil), old...), append([]float64(nil), now...)
-	lambda, n := c*tau/delta, len(now)-1
-	lo, hi = math.Inf(1), math.Inf(-1)
-	for ; steps > 0; steps-- {
-		e := 0.0
-		for j := 0; j < n; j++ {
-			v := (now[j] - old[j]) / tau
-			e += v*v + c*c*(now[j+1]-now[j])*(old[j+1]-old[j])/(delta*delta)
-		}
-		lo, hi = math.Min(lo, e*delta/2), math.Max(hi, e*delta/2)
-		for j := 1; j < n; j++ {
-			old[j] = 2*now[j] - old[j] + lambda*lambda*(now[j+1]-2*now[j]+now[j-1])
-		}
-		old, now = now, old
+// Energy returns the discrete energy of two rows of the leapfrog scheme.
+func Energy(old, now []float64, c, delta, tau float64) float64 {
+	sum := 0.0
+	for j := 0; j < len(now)-1; j++ {
+		v := (now[j] - old[j]) / tau
+		sum += v*v + c*c/(delta*delta)*(now[j+1]-now[j])*(old[j+1]-old[j])
 	}
-	return lo, hi
+	return delta / 2 * sum
 }
 
 // endregion
+
+// Energies does the given number of leapfrog steps from the rows old and
+// now, and returns the smallest and the largest energy of two rows.
+func Energies(old, now []float64, c, delta, tau float64, steps int) (lo, hi float64) {
+	old, now = append([]float64(nil), old...), append([]float64(nil), now...)
+	lambda := c * tau / delta
+	lo = Energy(old, now, c, delta, tau)
+	hi = lo
+	for ; steps > 0; steps-- {
+		for j := 1; j < len(now)-1; j++ {
+			old[j] = 2*now[j] - old[j] + lambda*lambda*(now[j+1]-2*now[j]+now[j-1])
+		}
+		old, now = now, old
+		e := Energy(old, now, c, delta, tau)
+		lo, hi = math.Min(lo, e), math.Max(hi, e)
+	}
+	return lo, hi
+}
