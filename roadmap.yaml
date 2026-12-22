@@ -923,7 +923,7 @@ volumes:
     budget: 450
     prerequisites: [N8]
     msc: ["42B", "42A"]
-    status: planned
+    status: writing
   - code: N14
     title: Operator Algebras
     slug: operator-algebras
