@@ -18,8 +18,8 @@ def at(s, h):
 
 
 ALT = ("Two panels. Left: a slanted line through a point x, with a short dotted gap around x and an arrow for the direction. "
-       "Right: seven parallel slanted lines and a dashed line orthogonal to them through 0. A point x lies on one of the "
-       "lines, and x' is the point where this line meets the dashed one.")
+       "Right: five parallel slanted lines and a dashed line orthogonal to them through 0. A point x lies on the "
+       "top line, and x' is the point where this line meets the dashed one.")
 
 
 @figure("n13-hcz-rotations", size=(FULL * 0.95, 1.9), panels=2, share=True, alt=ALT)
@@ -37,13 +37,13 @@ def rotations(left, right):
     left.arrow(at(0.9, -0.5), at(1.6, -0.5), color="ink", width=1.0)
     left.label(at(1.25, -0.5), r"\theta", pos="below right", size="small", gap=3)
     left.caption = r"one line without $|t| < \varepsilon$"
-    for k in range(-3, 4):
-        right.segment(at(-2, 0.35 * k), at(2, 0.35 * k), color="accent", width=1.3 if k == 2 else 0.7)
-    right.segment(at(0, -1.3), at(0, 1.3), color="muted", width=0.8, dash="dashed")
+    for k in range(-2, 3):
+        right.segment(at(-2, 0.45 * k), at(2, 0.45 * k), color="accent", width=1.3 if k == 2 else 0.7)
+    right.segment(at(0, -1.2), at(0, 1.25), color="muted", width=0.8, dash="dashed")
     right.point(at(0, 0), color="ink", r=1.6)
-    right.label(at(0, 0), "0", pos="below right", size="scriptsize", gap=3)
-    right.point(at(0, 0.7), color="ink", r=1.8)
-    right.label(at(0, 0.7), "x'", pos="above left", size="small", gap=3)
-    right.point(at(1.3, 0.7), color="ink", r=1.8)
-    right.label(at(1.3, 0.7), r"x = x' + s\theta", pos="above left", size="scriptsize", gap=3)
+    right.label(at(0, 0), "0", pos=-20, size="scriptsize", gap=3)
+    right.point(at(0, 0.9), color="ink", r=1.8)
+    right.label(at(0, 0.9), "x'", pos=160, size="small", gap=3)
+    right.point(at(1.3, 0.9), color="ink", r=1.8)
+    right.label(at(1.3, 0.9), r"x = x' + s\theta", pos="above left", size="scriptsize", gap=3)
     right.caption = r"all lines in the direction $\theta$"

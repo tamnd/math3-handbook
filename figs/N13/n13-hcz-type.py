@@ -24,4 +24,4 @@ def kind(c):
         c.point(p, color="accent", hollow=True, r=2.2)
     c.label((1, 1), r"L^1 \to L^{1,\infty}", pos="right", size="footnotesize", gap=5)
     c.label((1, 0.86), r"H^1 \to L^1", pos="right", size="footnotesize", gap=5)
-    c.label((0.1, 0.1), r"L^\infty \to \mathrm{BMO}", pos="right", size="footnotesize", gap=5)
+    c.label((0.08, 0.08), r"L^\infty \to \mathrm{BMO}", pos="right", size="footnotesize", gap=3)

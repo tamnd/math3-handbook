@@ -91,7 +91,10 @@ def riesz(left, right):
     left.polygon([(X0, Y0), (X1, Y0), (X1, Y1), (X0, Y1)], color="muted", width=0.6)
     left.caption = r"$R_1 f$ in the plane"
     T = 1.5
-    right.axes(X0, X1, -T, T, xlabel="x_1", ylabel="", xticks=[-1, 1, 2], yticks=[-1, 1], over=0.12, zero="")
+    right.axes(X0, X1, -T, T, xlabel="x_1", ylabel="", xticks=[-1, 1], yticks=[-1, 1], over=0.12, zero="",
+               bare=("x-1", "x1"))
+    right.label((-1, 0), "-1", pos="above", size="footnotesize", gap=2.5)
+    right.label((1, 0), "1", pos="below right", size="footnotesize", gap=2.5)
     for x in (0, 1):
         right.segment((x, -T), (x, T), color="muted", width=0.7, dash="dashed")
     e = cross(T, 0.5, 0.5, 1)
@@ -104,7 +107,7 @@ def riesz(left, right):
         w = [(1 - math.cos(math.pi * u)) / 2 if fa and fb else (u ** 3 if fa else 1 - (1 - u) ** 3) for u in us]
         return [(a + (b - a) * t, R(a + (b - a) * t, 0.5)) for t in w]
 
-    right.curve(part(1 - e, e, True, True), color="accent", width=1.2)
-    right.curve(part(g, X1, True, False), color="accent", width=1.2)
-    right.curve(part(X0, 1 - g, False, True), color="accent", width=1.2)
+    right.curve(part(1 - e, e, True, True), color="ink", width=1.2)
+    right.curve(part(g, X1, True, False), color="ink", width=1.2)
+    right.curve(part(X0, 1 - g, False, True), color="ink", width=1.2)
     right.caption = r"$R_1 f$ on the line $x_2 = \frac12$"

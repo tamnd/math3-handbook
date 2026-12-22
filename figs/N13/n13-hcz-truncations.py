@@ -33,13 +33,17 @@ ALT = ("Two panels. Left: two waves with the period 2 pi. The solid one goes bet
 
 @figure("n13-hcz-truncations", size=(FULL * 0.95, 2.2), panels=2, share=False, aspect="auto", ratios=(1.5, 1), alt=ALT)
 def truncations(left, right):
-    left.axes(0, END, -4.4, 2.5, xlabel="", ylabel="", xticks=[math.pi, 2 * math.pi, 3 * math.pi, 4 * math.pi],
-              xticklabels=[r"\pi", r"2\pi", r"3\pi", r"4\pi"], yticks=[-4, -2, 2], over=0.4)
+    left.axes(0, END, -4.4, 2.5, xlabel="", ylabel="", xticks=(), yticks=[-4, -2, 2], over=0.4)
+    for k, tex in enumerate((r"\pi", r"2\pi", r"3\pi", r"4\pi"), 1):
+        left.segment((k * math.pi, -0.09), (k * math.pi, 0.09), color="ink", width=0.6)
+        left.label((k * math.pi, 0), tex, pos="above right" if k % 2 else "above left", size="footnotesize", gap=2.5)
     left.function(lambda t: value(t).real, 0, END, color="series1", width=1.2)
     left.function(lambda t: value(t).imag, 0, END, color="series2", width=1.2, dash="dashed")
     left.caption = r"$T_\varepsilon f(0)$ against $\log\frac1\varepsilon$"
-    right.axes(-2.9, 2.9, -4.4, 1, xlabel="", ylabel="", xticks=[-2, 2], yticks=[-4, -2], over=0.3, zero="")
-    right.curve([(value(t).real, value(t).imag) for t in [2 * math.pi * k / 120 for k in range(121)]], color="accent",
+    right.axes(-2.9, 2.9, -4.4, 1, xlabel="", ylabel="", xticks=[-2, 2], yticks=[-4, -2], over=0.3, zero="",
+               bare=("y-4",))
+    right.label((0, -4), "-4", pos="below left", size="footnotesize", gap=3)
+    right.curve([(value(t).real, value(t).imag) for t in [2 * math.pi * k / 120 for k in range(121)]], color="series4",
                 width=1.2)
     for t, tex, pos in FOUR:
         right.point((value(t).real, value(t).imag), color="ink", r=1.8)

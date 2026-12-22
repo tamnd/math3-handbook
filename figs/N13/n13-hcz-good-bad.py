@@ -35,7 +35,10 @@ def good_bad(*panels):
     for c, H, name in zip(panels, (F, G, B), ("f", "g", "b")):
         for lo, s in RUNS:
             c.region([(lo, -1.6), (lo + s, -1.6), (lo + s, 4.3), (lo, 4.3)], color="muted", k=0.85)
-        c.axes(0, 8, -1.6, 4.3, xlabel="", ylabel="", xticks=[2, 4, 8], yticks=[-1, 1, 2, 3, 4], over=0.25, zero="")
+        c.axes(0, 8, -1.6, 4.3, xlabel="", ylabel="", xticks=[2, 4, 8], yticks=[-1, 1, 2, 3, 4], over=0.25, zero="",
+               bare=("x4",) if name == "b" else ())
+        if name == "b":
+            c.label((4, 0), "4", pos="above right", size="footnotesize", gap=1.5)
         c.segment((0, 1), (8, 1), color="muted", width=0.8, dash="dashed")
         for k, v in enumerate(H):
             c.segment((k, float(v)), (k + 1, float(v)), color="accent", width=1.6)

@@ -49,7 +49,11 @@ def pieces(y0, y1):
 
 @figure("n13-hcz-cancellation", size=(FULL * 0.95, 2.2), panels=2, share=False, aspect="auto", ratios=(1, 1), alt=ALT)
 def cancellation(left, right):
-    left.axes(-3, 3, -1.6, 1.8, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[-1, 1], over=0.2, zero="")
+    left.axes(-3, 3, -1.6, 1.8, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[-1, 1], over=0.2, zero="",
+              bare=("x-2", "x-1", "x1", "x2", "y1"))
+    for x in (-2, -1, 1, 2):
+        left.label((x, 0), str(x), pos="above left" if x == -1 else "above right" if x == 1 else "above", size="footnotesize",
+                   gap=2.5)
     for p in pieces(-1.6, 1.8):
         left.curve(p[::8] + [p[-1]], color="series1", width=1.2)
     for a, b, y in ((-3, -1, 0), (-1, 0, 1), (0, 1, -1), (1, 3, 0)):
