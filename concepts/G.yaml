@@ -7836,6 +7836,7 @@
     vi: [lớp của đường cong trên mặt phẳng được nổ, số tự giao, các số tự giao]
   home: G7/09-blowing-up/08-blw-classes
   prerequisites: [exceptional-curve, strict-transform]
+  mathlib: none
 - id: space-with-functions
   term:
     en: space with functions
