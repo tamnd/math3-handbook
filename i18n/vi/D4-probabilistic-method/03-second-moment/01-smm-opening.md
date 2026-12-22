@@ -1,7 +1,7 @@
 ---
 title: Một trung bình lớn là chưa đủ
 source: content/D4-probabilistic-method/03-second-moment/01-smm-opening.md
-source_hash: "09246766"
+source_hash: "090affb1"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ \mathbb{P}\bigl(\lvert X - \mathbb{E} X \rvert \ge \varepsilon \, \mathbb{E} 
 Nếu $X = 0$ thì $\lvert X - \mathbb{E} X \rvert = \mathbb{E} X$, nên biến cố $\{X = 0\}$ là một phần của biến cố $\{\lvert X - \mathbb{E} X \rvert \ge \mathbb{E} X\}$. Điều này cho bất đẳng thức thứ nhất. Bất đẳng thức Chebyshev với $t = \varepsilon \, \mathbb{E} X > 0$ cho @eq:smm-concentration, và $\varepsilon = 1$ cho bất đẳng thức thứ hai của @eq:smm-second-moment.
 :::
 
+::: lean thm:smm-second-moment
+:::
+
 Bây giờ cho $X = X_n$ phụ thuộc vào một tham số $n$, như số bản sao của $K_4$ trong $G(n, p)$. Một biến cố $E_n$ xảy ra **với xác suất cao**, viết tắt là whp, khi $\mathbb{P}(E_n) \to 1$ khi $n \to \infty$. Nếu $\operatorname{Var} X_n = o((\mathbb{E} X_n)^2)$ thì @eq:smm-second-moment cho $X_n > 0$ whp. Và @eq:smm-concentration cho thấy $X_n / \mathbb{E} X_n$ [[convergence-in-probability|hội tụ theo xác suất]] tới 1 (@def:convergence-in-probability).
 
 **Phương pháp mômen bậc hai** chứng minh rằng một số đếm dương whp qua ba bước. Thứ nhất, viết $X$ thành một tổng các biến chỉ thị và tính $\mathbb{E} X$. Thứ hai, chặn $\operatorname{Var} X$. Thứ ba, chỉ ra rằng $\operatorname{Var} X = o((\mathbb{E} X)^2)$ và áp dụng @thm:smm-second-moment. Cùng với phương pháp mômen bậc nhất, nó thường tìm ra một ngưỡng, nơi xác suất có một cấu trúc nhảy từ 0 lên 1.
@@ -39,6 +42,9 @@ $$ \mu = \sum_{i \in I} \mathbb{P}(A_i) , \qquad \Delta = \sum_{(i, j) : \, i \s
 trong đó $\Delta$ là một tổng trên các cặp có thứ tự. Ở đây $i \sim j$ được đọc là “$i$ và $j$ có thể phụ thuộc”.
 :::
 
+::: lean def:smm-delta
+:::
+
 Một quan hệ lớn hơn cũng được phép, và nó cho một $\Delta$ lớn hơn. Trong đồ thị ngẫu nhiên $G(n, p)$, biến cố $A_S$ để một tập đỉnh $S$ sinh ra một bản sao của $K_4$ chỉ phụ thuộc vào các cạnh bên trong $S$. Quan hệ tự nhiên là $S \sim T$ khi $S \ne T$ và hai tập có chung một cạnh, tức là khi $\lvert S \cap T \rvert \ge 2$.
 
 ::: proposition prop:smm-variance-indicators (Phương sai của một số đếm)
@@ -49,6 +55,9 @@ Do đó, nếu $\mu > 0$ thì $\mathbb{P}(X = 0) \le 1/\mu + \Delta / \mu^2$.
 
 ::: proof
 Tính tuyến tính của kỳ vọng cho $\mathbb{E} X = \mu$. Trong công thức cho $\operatorname{Var} X$ ở trên, mỗi phương sai bằng $\mathbb{P}(A_i)(1 - \mathbb{P}(A_i)) \le \mathbb{P}(A_i)$, và tổng của chúng không vượt quá $\mu$. Với một cặp $i \ne j$ mà $i \not\sim j$, các biến cố độc lập, nên hiệp phương sai bằng 0. Với một cặp mà $i \sim j$, hiệp phương sai bằng $\mathbb{P}(A_i \cap A_j) - \mathbb{P}(A_i) \mathbb{P}(A_j) \le \mathbb{P}(A_i \cap A_j)$. Tổng của các số hạng này không vượt quá $\Delta$. Điều này chứng minh @eq:smm-var-delta. Khẳng định cuối cùng là @eq:smm-second-moment với $\mathbb{E} X = \mu$.
+:::
+
+::: lean prop:smm-variance-indicators
 :::
 
 Vậy số đếm dương whp khi

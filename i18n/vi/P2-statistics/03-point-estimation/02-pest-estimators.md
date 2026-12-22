@@ -1,7 +1,7 @@
 ---
 title: Ước lượng
 source: content/P2-statistics/03-point-estimation/02-pest-estimators.md
-source_hash: "2bebf8a1"
+source_hash: "5bee5716"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Một nhà máy đánh số các máy của mình $1, 2, \dots, N$ theo thứ t�
 Cho $\{P_\theta : \theta \in \Theta\}$ là một mô hình cho dữ liệu $X$, và cho $g(\theta)$ là số mà ta muốn biết. Một **ước lượng** của $g(\theta)$ là một thống kê $T = t(X)$ được dùng để đoán $g(\theta)$. Ở đây $t$ là một hàm đã biết trên không gian mẫu, và nó không phụ thuộc vào $\theta$. Giá trị $t(x)$ tại dữ liệu quan sát được là giá trị ước lượng.
 :::
 
+::: lean def:pest-estimator
+:::
+
 Định nghĩa đòi hỏi rất ít: hằng số $T = 7$ là một ước lượng. Chất lượng của một ước lượng không nằm trong định nghĩa. Nó đến từ phân phối của $T$ dưới mỗi $P_\theta$, mà Chương 2 gọi là [[sampling-distribution|phân phối mẫu]] của $T$ (@def:sdist-sampling-distribution). Một ước lượng của $\theta$ thường được viết là $\hat\theta$, và $\hat\theta_n$ khi ta muốn chỉ ra cỡ $n$ của mẫu.
 
 ::: definition def:pest-bias (Độ chệch và ước lượng không chệch)
 Cho $T$ là một ước lượng của $g(\theta)$ với $E_\theta |T| < \infty$ với mỗi $\theta$. **Độ chệch của ước lượng** $T$ là hàm
 $$ b_T(\theta) = E_\theta T - g(\theta) , \qquad \theta \in \Theta . $$
 Ước lượng là một **ước lượng không chệch** khi $b_T(\theta) = 0$ với mọi $\theta \in \Theta$.
+:::
+
+::: lean def:pest-bias
 :::
 
 ::: example ex:pest-mean-variance-bias
@@ -49,6 +55,9 @@ Nếu $T$ không chệch cho $\theta$ thì nói chung $h(T)$ không không chệ
 $$ \operatorname{MSE}_T(\theta) = E_\theta \big( T - g(\theta) \big)^2 , \qquad \theta \in \Theta . $$
 :::
 
+::: lean def:pest-mse
+:::
+
 Căn bậc hai của phương sai của $T$ là [[standard-error|sai số chuẩn]] của $T$. Định lý tiếp theo tách sai số bình phương trung bình thành một phần từ độ chệch và một phần từ phương sai.
 
 ::: theorem thm:pest-bias-variance (Độ chệch và phương sai)
@@ -60,6 +69,9 @@ $$ \operatorname{MSE}_T(\theta) = \operatorname{Var}_\theta T + b_T(\theta)^2 . 
 Cố định $\theta$ và đặt $m = E_\theta T$. Khi đó $T - g(\theta) = (T - m) + b_T(\theta)$, trong đó $b_T(\theta) = m - g(\theta)$ là một số. Bình phương và lấy kỳ vọng:
 $$ E_\theta (T - g(\theta))^2 = E_\theta (T - m)^2 + 2 b_T(\theta) \, E_\theta (T - m) + b_T(\theta)^2 . $$
 Số hạng ở giữa bằng 0, vì $E_\theta(T - m) = 0$. Số hạng đầu tiên là $\operatorname{Var}_\theta T$ (@def:variance).
+:::
+
+::: lean thm:pest-bias-variance
 :::
 
 Vậy một ước lượng có thể thất bại theo hai cách. Các giá trị của nó có thể có tâm nằm lệch khỏi mục tiêu, hoặc chúng có thể phân tán rộng quanh tâm của chúng. @fig:pest-bias-variance biểu diễn bốn trường hợp. Với một ước lượng không chệch, sai số bình phương trung bình chính là phương sai.

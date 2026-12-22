@@ -10,16 +10,25 @@ A graph is a family of 2-sets. Many problems need larger sets, such as the lines
 A **hypergraph** $H = (V, E)$ is a finite set $V$ of points, also called vertices, with a set $E$ of nonempty subsets of $V$, called edges. Let $k \ge 1$. The hypergraph $H$ is a **k-uniform hypergraph** when every edge has exactly $k$ points. A **uniform hypergraph** is a hypergraph that is $k$-uniform for some $k$.
 :::
 
+::: lean def:fmm-hypergraph
+:::
+
 A 2-uniform hypergraph is a simple graph. The lines of the plane through 7 points in @fig:fmm-fano form a 3-uniform hypergraph with 7 edges. All $k$-subsets of a set of $n$ points form the complete $k$-uniform hypergraph, with $\binom{n}{k}$ edges.
 
 ::: definition def:fmm-property-b (Property B)
 A hypergraph $H = (V, E)$ has **property B** if there is a coloring of $V$ in two colors, red and blue, such that no edge is monochromatic. Such a coloring is good for $H$.
 :::
 
+::: lean def:fmm-property-b
+:::
+
 The name honors F. Bernstein (1908). A graph has property B exactly when it is a [[bipartite-graph|bipartite graph]]. Removing edges keeps property B, so we ask how few edges a $k$-uniform hypergraph without property B can have.
 
 ::: definition def:fmm-m-k (The number $m(k)$)
 For $k \ge 2$, let $m(k)$ be the least number of edges of a $k$-uniform hypergraph without property B.
+:::
+
+::: lean def:fmm-m-k
 :::
 
 The triangle has no 2-coloring of its vertices in which every edge has both colors, and every graph with at most 2 edges is a forest, which is bipartite. So $m(2) = 3$. The complete $k$-uniform hypergraph on $2k - 1$ points has no property B: in any coloring, one color has at least $k$ points, and these contain an edge. So $m(k) \le \binom{2k-1}{k} < 4^k$.
@@ -36,6 +45,9 @@ $$
 \mathbb{E} X = |E| \, 2^{1-k} < 1.
 $$
 By @eq:fmm-first-moment, $\mathbb{P}(X = 0) > 0$. So some coloring has no monochromatic edge, and $H$ has property B.
+:::
+
+::: lean thm:fmm-property-b-lower
 :::
 
 The proof gives more than a coloring. A random coloring is good with probability at least $1 - |E| \, 2^{1-k}$. If we draw colorings until one is good, the number of draws has a geometric law, with the mean at most $1/(1 - |E| \, 2^{1-k})$.
@@ -62,7 +74,7 @@ The test of the package takes a 5-uniform family of 15 random edges on 20 points
 
 ## A random hypergraph
 
-::: theorem thm:fmm-property-b-upper (Erdős)
+::: theorem thm:fmm-property-b-upper (Erdős) {lean="none: a random choice of edges and an optimization in `n`, with an asymptotic constant; the proof is long"}
 For every $k \ge 2$, $m(k) < k^2 2^k$. Moreover $m(k) \le (1 + o(1)) \frac{\sqrt e \ln 2}{2} k^2 2^k$ as $k \to \infty$.
 :::
 
@@ -110,7 +122,7 @@ For $k = 3$ there is a small and famous example. On the residues modulo 7, take 
 The plane with 7 points and 7 lines as a 3-uniform hypergraph without property B. (a) The lines $\{i, i + 1, i + 3\}$ modulo 7: the three sides, the three medians and the circle. (b) A coloring with one monochromatic line, the blue line $\{0, 1, 3\}$. Of all 128 colorings, none has fewer than one monochromatic line.
 :::
 
-::: proposition prop:fmm-m3 (The value of $m(3)$)
+::: proposition prop:fmm-m3 (The value of $m(3)$) {lean="none: `m(3) ≤ 7` is a finite check, but `m(3) ≥ 7` ranges over all vertex sets"}
 The seven lines of @fig:fmm-fano form a 3-uniform hypergraph without property B, and $m(3) = 7$.
 :::
 

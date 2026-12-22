@@ -6,7 +6,7 @@ Chapter 1 showed that a $k$-uniform hypergraph with fewer than $2^{k - 1}$ edges
 
 ## Property B
 
-::: theorem thm:lll-property-b (Property B from few intersections)
+::: theorem thm:lll-property-b (Property B from few intersections) {lean="none: rests on cor:lll-symmetric"}
 Let $k \ge 2$, and let $H$ be a finite $k$-uniform hypergraph in which each edge meets at most $d$ other edges. If
 $$ e (d + 1) \le 2^{k - 1} , $$ {#eq:lll-property-b}
 then $H$ has property B.
@@ -42,7 +42,7 @@ return Resample(n, 2, events, maxSteps, rng)
 
 A formula of $k$-SAT has Boolean variables $x_1, \dots, x_n$ and a list of clauses. Each clause is an "or" of $k$ literals on $k$ different variables, where a literal is a variable $x_j$ or its negation $\neg x_j$. An assignment of the values 0 and 1 to the variables satisfies the formula when each clause has a true literal. A clause is violated by exactly one of the $2^k$ assignments of its variables.
 
-::: theorem thm:lll-ksat (Satisfiable formulas)
+::: theorem thm:lll-ksat (Satisfiable formulas) {lean="none: rests on cor:lll-symmetric"}
 Let $k \ge 2$. If each clause of a formula of $k$-SAT shares a variable with at most $d$ other clauses and
 $$ e (d + 1) \le 2^{k} , $$ {#eq:lll-ksat}
 then the formula is satisfiable.

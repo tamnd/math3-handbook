@@ -1,7 +1,7 @@
 ---
 title: Bổ đề
 source: content/D4-probabilistic-method/06-dependent-random-choice/02-drch-lemma.md
-source_hash: "8081fc55"
+source_hash: "c770af3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \mathbb{E} \bigl[ \lvert A \rvert - Z \bigr] \ge \frac{d^t}{n^{t-1}} - \binom
 Một biến ngẫu nhiên nhận một giá trị không nhỏ hơn trung bình của nó với xác suất dương. Vậy ta có thể cố định một cách chọn $T$ với $\lvert A \rvert - Z \ge a$.
 
 Bỏ một đỉnh khỏi mỗi tập xấu nằm trong $A$, và gọi $U$ là tập còn lại. Có không quá $Z$ đỉnh bị bỏ, nên $\lvert U \rvert \ge \lvert A \rvert - Z \ge a$. Mỗi tập xấu nằm trong $A$ đã mất một đỉnh, nên không có $r$ đỉnh nào của $U$ tạo thành một tập xấu. Vậy mỗi $r$ đỉnh của $U$ có ít nhất $m$ đỉnh kề chung.
+:::
+
+::: lean thm:drch-lemma
 :::
 
 Số $\lvert A \rvert - Z$ là một số nguyên. Vậy chứng minh cho một tập $U$ có cỡ ít nhất bằng vế trái của @eq:drch-condition làm tròn lên, và cỡ này có thể là $a + 1$.

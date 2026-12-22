@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Phép **giải mã khoảng cách giới hạn** một mã Reed-Solomon trả về từ mã duy nhất ở khoảng cách không quá $t = \lfloor (n - k)/2 \rfloor$, hoặc báo thất bại.
+- Phép giải mã khoảng cách giới hạn một mã Reed-Solomon trả về từ mã duy nhất ở khoảng cách không quá $t = \lfloor (n - k)/2 \rfloor$, hoặc báo thất bại.
 - Thuật toán Berlekamp-Welch: giải $N(\alpha_i) = y_i E(\alpha_i)$ với $E$ monic bậc $t$ và $\deg N < t + k$. Khi có nhiều nhất $t$ lỗi, mọi nghiệm đều có $N/E = f$, và $E$ bằng 0 tại các điểm bị sai.
 - Các hội chứng là $S_j = \sum_l Y_l X_l^j$. Đa thức định vị lỗi và đa thức định giá lỗi thỏa mãn $\Lambda S \equiv \Omega \pmod{x^{2t}}$.
 - Có ba cách dẫn tới $\Lambda$: ma trận Hankel khả nghịch lớn nhất, thuật toán Euclid áp dụng cho $x^{2t}$ và $S$, và thanh ghi ngắn nhất cho các hội chứng.

@@ -10,7 +10,7 @@ Let $A_1, \dots, A_m$ be events in a probability space, and let $X$ be the numbe
 $$ S_r = \sum_{I \subseteq [m], \; \lvert I \rvert = r} \mathbb{P}\Big( \bigcap_{i \in I} A_i \Big) , $$ {#eq:jsn-sieve-sums}
 and let $S_0 = 1$. The number of $r$-sets of events that occur is $\binom{X}{r}$, so $S_r = \mathbb{E} \binom{X}{r}$.
 
-::: theorem thm:jsn-brun (Brun's sieve)
+::: theorem thm:jsn-brun (Brun's sieve) {lean="none: Bonferroni bounds and the Poisson limit; the proof is long"}
 1. With the notation above, for each integer $t \ge 0$,
 $$ \sum_{j=0}^{2t+1} (-1)^j S_j \le \mathbb{P}(X = 0) \le \sum_{j=0}^{2t} (-1)^j S_j . $$ {#eq:jsn-bonferroni}
 2. Let $\lambda \ge 0$. For each $n$ let $X_n$ be the number of events that occur in a finite family, with the sums $S_r(n)$. If $S_r(n) \to \lambda^r / r!$ for each $r \ge 1$, then $\mathbb{P}(X_n = k) \to e^{-\lambda} \lambda^k / k!$ for each $k \ge 0$.
@@ -27,7 +27,7 @@ Part 1 is @thm:bonferroni for probabilities, and for $t = 0$ its lower bound is 
 
 Let $H$ be a graph with $v$ vertices, $e \ge 1$ edges and $a_H$ automorphisms. As in Chapter 4, $K_n$ holds $N_H = n^{\underline{v}} / a_H$ copies of $H$, and $X_H$ is the number of copies in $G(n, p)$.
 
-::: theorem thm:jsn-balanced-poisson (Copies at the threshold)
+::: theorem thm:jsn-balanced-poisson (Copies at the threshold) {lean="none: rests on thm:jsn-brun"}
 Let $H$ be strictly balanced (@def:gnp-balanced), let $c > 0$ be a constant, let $p = c \, n^{-v/e}$, and let $\lambda = c^e / a_H$. Then $X_H$ tends in law to the Poisson law with mean $\lambda$.
 :::
 
@@ -53,7 +53,7 @@ The number of triangles in $1000$ samples of $G(200, 3/200)$ (seed 7), as bars, 
 
 ## Isolated vertices again
 
-::: proposition prop:jsn-isolated (Isolated vertices by the sieve)
+::: proposition prop:jsn-isolated (Isolated vertices by the sieve) {lean="none: rests on thm:jsn-brun"}
 Let $c$ be a real constant, let $p = (\ln n + c)/n$, and let $X$ be the number of isolated vertices of $G(n, p)$. Then $S_r \to e^{-cr} / r!$ for each $r \ge 1$, and $X$ tends in law to the Poisson law with mean $e^{-c}$.
 :::
 

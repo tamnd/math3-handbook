@@ -1,7 +1,7 @@
 ---
 title: Tập thống trị
 source: content/D4-probabilistic-method/02-alterations/04-altr-dominating.md
-source_hash: "fa7d6244"
+source_hash: "b099c57e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,12 @@ reviewed_by: ""
 Một tập $D$ gồm các đỉnh của một đồ thị $G$ là một **tập thống trị** nếu mỗi đỉnh của $G$ nằm trong $D$ hoặc có một láng giềng trong $D$. [Số thống trị]{.idx} $\gamma(G)$ là cỡ nhỏ nhất của một tập thống trị của $G$.
 :::
 
+::: lean def:altr-dominating-set
+:::
+
 Tập mọi đỉnh là tập thống trị, nên $\gamma(G) \le n$. Cho $\Delta$ là bậc lớn nhất. Mỗi đỉnh thống trị nhiều nhất $\Delta + 1$ đỉnh, nên $\gamma(G) \ge n / (\Delta + 1)$. Một tập ngẫu nhiên thống trị phần lớn các đỉnh khi các đỉnh của nó có nhiều láng giềng, và một bước sửa thêm vào các đỉnh mà nó bỏ sót.
 
-::: theorem thm:altr-dominating (Tập thống trị từ một tập ngẫu nhiên)
+::: theorem thm:altr-dominating (Tập thống trị từ một tập ngẫu nhiên) {lean="none: a random set with a real probability and the estimate `(1 - p)^(δ + 1) ≤ exp(-p(δ + 1))`; the proof is long"}
 Cho $G$ là một đồ thị có $n$ đỉnh và bậc nhỏ nhất $\delta$. Khi đó
 $$ \gamma(G) \le \frac{n \bigl( 1 + \ln(\delta + 1) \bigr)}{\delta + 1} . $$ {#eq:altr-dominating}
 :::
@@ -116,7 +119,7 @@ for left > 0 {
 return d
 ```
 
-::: proposition prop:altr-greedy-dominating (Cận của phương pháp tham lam)
+::: proposition prop:altr-greedy-dominating (Cận của phương pháp tham lam) {lean="none: an algorithm and its analysis; algorithms are not modeled"}
 Cho $G$ có $n$ đỉnh và bậc nhỏ nhất $\delta$. @alg:altr-greedy-dominating trả về một tập thống trị có ít hơn
 $$ 1 + \frac{n \bigl( 1 + \ln(\delta + 1) \bigr)}{\delta + 1} $$
 đỉnh.
@@ -138,7 +141,7 @@ Tập thống trị của các đồ thị $G(400, q)$, tính như một phần 
 
 Với $\delta$ cố định, cận của @thm:altr-dominating gần với giá trị thực đối với một số đồ thị. N. Alon chứng minh điều này bằng một cách dựng ngẫu nhiên [@alon1990].
 
-::: proposition prop:altr-dominating-sharp (Alon)
+::: proposition prop:altr-dominating-sharp (Alon) {lean="none: a random construction with an asymptotic bound; the proof is long"}
 Với mỗi $\delta \ge 1$, có các đồ thị $G$ với bậc nhỏ nhất $\delta$, và với số đỉnh $n$ lớn tùy ý, sao cho
 $$ \gamma(G) \ge (1 + o(1)) \frac{n \ln(\delta + 1)}{\delta + 1} , $$
 trong đó $o(1)$ tiến về 0 khi $\delta \to \infty$.

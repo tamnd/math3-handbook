@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Paley-Zygmund
 source: content/D4-probabilistic-method/03-second-moment/02-smm-paley.md
-source_hash: "2fc5af9a"
+source_hash: "6fc866cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ \mathbb{E}[X \mathbf{1}_B] \le \sqrt{\mathbb{E}[X^2] \, \mathbb{E}[\mathbf{1}
 Cộng hai cận lại, ta được $(1 - \theta) \, \mathbb{E} X \le \sqrt{\mathbb{E}[X^2] \, \mathbb{P}(B)}$. Cả hai vế đều không âm. Bình phương hai vế và chia cho $\mathbb{E}[X^2] > 0$, ta được @eq:smm-paley-zygmund.
 :::
 
+::: lean thm:smm-paley-zygmund
+:::
+
 Kết quả này là **bất đẳng thức Paley-Zygmund** [@paleyzygmund1932]. Với $\theta = 0$, nó nói rằng
 $$ \mathbb{P}(X > 0) \ge \frac{(\mathbb{E} X)^2}{\mathbb{E}[X^2]} , \qquad \text{do đó} \qquad \mathbb{P}(X = 0) \le \frac{\operatorname{Var} X}{\mathbb{E}[X^2]} . $$ {#eq:smm-pz-zero}
 Vì $\mathbb{E}[X^2] \ge (\mathbb{E} X)^2$, cận này không bao giờ tệ hơn @eq:smm-second-moment, và nó nhỏ hơn 1. Với các bản sao của $K_4$ trong $G(100, p)$, nó là đường cong thấp hơn của @fig:smm-chebyshev, và tại $c = 2$ nó cho $0.371$ thay vì $0.589$.
@@ -29,7 +32,7 @@ Vì $\mathbb{E}[X^2] \ge (\mathbb{E} X)^2$, cận này không bao giờ tệ hơ
 
 Một [[permutation|hoán vị]] $\sigma$ của $[n]$ có một điểm bất động $i$ khi $\sigma(i) = i$. Một hoán vị không có điểm bất động nào là một [[derangement|hoán vị không điểm cố định]] (@def:derangement). Cho $\sigma$ có phân phối đều trên $n!$ hoán vị, và gọi $F$ là số điểm bất động của nó.
 
-::: proposition prop:smm-fixed-points (Điểm bất động)
+::: proposition prop:smm-fixed-points (Điểm bất động) {lean="none: random permutations as a probability space and their moments; the proof is long"}
 Cho $n \ge 2$. Khi đó $\mathbb{E} F = 1$, $\mathbb{E}[F^2] = 2$ và $\operatorname{Var} F = 1$. Cận của @thm:smm-second-moment cho $\mathbb{P}(F = 0)$ bằng 1, trong khi @thm:smm-paley-zygmund cho
 $$ \mathbb{P}(F > \theta) \ge \frac{(1 - \theta)^2}{2} \quad \text{với } 0 \le \theta < 1 , \qquad \text{do đó} \quad \mathbb{P}(F \ge 1) \ge \frac{1}{2} . $$
 :::

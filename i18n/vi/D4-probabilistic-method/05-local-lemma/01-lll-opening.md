@@ -1,7 +1,7 @@
 ---
 title: Đồ thị phụ thuộc của các biến cố
 source: content/D4-probabilistic-method/05-local-lemma/01-lll-opening.md
-source_hash: "5603cb67"
+source_hash: "a2985e3a"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,11 +18,14 @@ Một biến cố $A$ là *độc lập toàn phần* với một họ $(B_j)_{j
 Cho $A_1, \dots, A_n$ là các biến cố của một không gian xác suất. Một đồ thị $D$ trên tập đỉnh $[n]$ là một **đồ thị phụ thuộc của các biến cố** $A_1, \dots, A_n$ khi mỗi $A_i$ độc lập toàn phần với họ $(A_j)_{j \in J_i}$. Ở đây $J_i$ là tập các $j \ne i$ không kề với $i$ trong $D$. Ta viết $\Gamma(i)$ cho tập các đỉnh kề với $i$ trong $D$.
 :::
 
+::: lean def:lll-dependency-graph
+:::
+
 Đồ thị đầy đủ trên $[n]$ là một đồ thị phụ thuộc của các biến cố bất kỳ, vì khi đó mỗi $J_i$ đều rỗng. Thêm cạnh vào một đồ thị phụ thuộc cho ta một đồ thị phụ thuộc khác. Đồ thị không có cạnh nào là một đồ thị phụ thuộc khi và chỉ khi các biến cố độc lập toàn phần (@chk:lll-opening). Bổ đề cần một đồ thị phụ thuộc có bậc nhỏ.
 
 Trong các ứng dụng của chương này, mỗi biến cố phụ thuộc vào một số biến trong một họ các biến độc lập, và đồ thị nối hai biến cố khi chúng có chung một biến.
 
-::: lemma lem:lll-variables (Biến cố của các tập biến rời nhau)
+::: lemma lem:lll-variables (Biến cố của các tập biến rời nhau) {lean="none: independence of events from disjoint sets of variables; the proof is long with the API of Mathlib"}
 Cho $X_1, \dots, X_m$ là [[independent-random-variables|các biến ngẫu nhiên độc lập]], mỗi biến có hữu hạn giá trị. Với mỗi $i \in [n]$, cho $S_i \subseteq [m]$ và cho $A_i$ là một biến cố được xác định bởi các biến $X_v$ với $v \in S_i$. Khi đó đồ thị trên $[n]$ nối $i \ne j$ khi $S_i \cap S_j \ne \emptyset$ là một đồ thị phụ thuộc của các biến cố $A_1, \dots, A_n$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Phép chia nhỏ trong đồ thị dày
 source: content/D4-probabilistic-method/06-dependent-random-choice/06-drch-subdivisions.md
-source_hash: "166d8ee4"
+source_hash: "c4e2b433"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Phép chia nhỏ bậc 1 của $F$ là đồ thị hai phía. Một phần là $
 
 Bollobás và Thomason, và độc lập là Komlós và Szemerédi, đã chứng minh rằng $c p^2 n$ cạnh buộc một đồ thị có $n$ đỉnh phải chứa một phép chia nhỏ của $K_p$. Vậy một đồ thị có $\varepsilon n^2$ cạnh chứa một phép chia nhỏ của một đồ thị đầy đủ cấp $\sqrt{n}$, nhưng các đường đi có thể dài. Erdős hỏi liệu $\varepsilon n^2$ cạnh có buộc phải có một phép chia nhỏ bậc 1 của một đồ thị đầy đủ cấp $c \sqrt{n}$ không, với $c$ chỉ phụ thuộc vào $\varepsilon$ [@foxsudakov2011, Section 3.2]. Lựa chọn ngẫu nhiên phụ thuộc cho một chứng minh ngắn.
 
-::: theorem thm:drch-subdivision (Phép chia nhỏ bậc 1 của đồ thị đầy đủ)
+::: theorem thm:drch-subdivision (Phép chia nhỏ bậc 1 của đồ thị đầy đủ) {lean="none: rests on dependent random choice and an embedding; the proof is long"}
 Cho $G$ là một đồ thị có $n$ đỉnh và ít nhất $\varepsilon n^2$ cạnh, trong đó $\varepsilon > 0$. Khi đó $G$ chứa phép chia nhỏ bậc 1 của $K_k$ với mọi số nguyên $k$ thỏa $1 \le k \le \varepsilon^{3/2} \sqrt{n}$.
 :::
 

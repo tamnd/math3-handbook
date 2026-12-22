@@ -10,6 +10,9 @@ A word such as abcabcab repeats with a step of 3. Each letter equals the letter 
 Let $w$ be a word of length $n$, and let $p \ge 1$. Then $p$ is a **period** of $w$ if $w_i = w_{i+p}$ for all $i$ with $0 \le i < n - p$.
 :::
 
+::: lean def:str-period
+:::
+
 Each $p \ge n$ is a period, since the condition is then empty. The word abcabcab has the periods 3, 6, 8 and all larger numbers. A period need not divide the length: abcabcab is not a power of abc. Periods are borders seen from the other side.
 
 ::: proposition prop:str-period-border (Periods and borders)
@@ -20,6 +23,9 @@ Let $w$ be a word of length $n$, and let $1 \le p \le n$. Then $p$ is a period o
 The condition $w_i = w_{i+p}$ for all $i < n - p$ says that $w[0:n-p] = w[p:n]$. This word is a suffix of $w$, and it is a prefix exactly when the condition holds. It is proper because $p \ge 1$. The rest follows from @prop:str-border-chain, which lists the border lengths of $w = w[0:n]$ as $\pi^*(n)$.
 :::
 
+::: lean prop:str-period-border
+:::
+
 The Go function `Periods` walks down the chain $\pi(n), \pi(\pi(n)), \dots$ and returns the periods $n - \pi(n) < n - \pi(\pi(n)) < \dots < n$. For abcabcab the prefix function gives $\pi(8) = 5$ and $\pi(5) = 2$ and $\pi(2) = 0$, so the periods are 3, 6 and 8. The least period also answers a question about powers. A word $w$ is a power $u^k$ with $k \ge 2$ exactly when its least period $r$ divides $n$ and $r < n$ (@exr:str-all-periods).
 
 ## Two periods
@@ -28,6 +34,9 @@ If $w$ has the periods $p$ and $q$, does it have the period $\gcd(p, q)$? For lo
 
 ::: theorem thm:str-fine-wilf (Fine and Wilf)
 Let $w$ be a word of length $n$ with the periods $p$ and $q$. If $n \ge p + q - \gcd(p, q)$, then $\gcd(p, q)$ is a period of $w$.
+:::
+
+::: lean thm:str-fine-wilf
 :::
 
 The result is the **theorem of Fine and Wilf**. The proof follows the Euclidean algorithm. It replaces the pair $(p, q)$ by $(p - q, q)$ and the word by a shorter one, until the two periods are equal.

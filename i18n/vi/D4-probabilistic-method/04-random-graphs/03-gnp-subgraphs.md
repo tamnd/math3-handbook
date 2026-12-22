@@ -1,7 +1,7 @@
 ---
 title: Ngưỡng của các đồ thị con
 source: content/D4-probabilistic-method/04-random-graphs/03-gnp-subgraphs.md
-source_hash: "eb7e94c3"
+source_hash: "8b83c767"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $H$ là một đồ thị với $v_H \ge 1$. *Mật độ* của nó là $d(
 $$ m(H) = \max \Big\{ \frac{e_{H'}}{v_{H'}} : H' \subseteq H, \ v_{H'} \ge 1 \Big\} . $$ {#eq:gnp-max-density}
 :::
 
+::: lean def:gnp-max-density
+:::
+
 Vậy $m(H) \ge d(H)$, và $m(H)$ là giá trị lớn nhất của $e_H(S)/\lvert S \rvert$ trên các tập đỉnh khác rỗng $S$, trong đó $e_H(S)$ là số cạnh nằm trong $S$.
 
 ::: definition def:gnp-balanced (Đồ thị cân bằng và đồ thị cân bằng chặt)
@@ -24,6 +27,9 @@ Cho $H$ là một đồ thị có ít nhất một cạnh.
 
 1. $H$ là một **đồ thị cân bằng** nếu $m(H) = d(H)$, tức là không có đồ thị con nào đặc hơn $H$.
 2. $H$ là một **đồ thị cân bằng chặt** nếu $d(H') < d(H)$ với mọi đồ thị con $H' \ne H$ có $v_{H'} \ge 1$.
+:::
+
+::: lean def:gnp-balanced
 :::
 
 ::: example ex:gnp-balanced-families (Cây, chu trình và đồ thị đầy đủ)
@@ -42,7 +48,7 @@ bản sao, với $n^{\underline{v}} = n (n - 1) \cdots (n - v + 1)$. Với $n \g
 $$ \frac{n^{v_H}}{2^{v_H} \, v_H!} \le N_H \le n^{v_H} . $$ {#eq:gnp-copies-count}
 Gọi $X_H$ là số bản sao của $H$ trong $G(n, p)$. Khi đó $\mathbb{E} X_H = N_H \, p^{e_H}$.
 
-::: theorem thm:gnp-subgraph-threshold (Ngưỡng của một đồ thị con)
+::: theorem thm:gnp-subgraph-threshold (Ngưỡng của một đồ thị con) {lean="none: first and second moments of subgraph counts in `G(n, p)`; the proof is long"}
 Cho $H$ là một đồ thị có ít nhất một cạnh, và đặt $m = m(H)$. Khi đó $n^{-1/m}$ là một hàm ngưỡng cho tính chất $G(n, p)$ chứa một bản sao của $H$:
 
 1. nếu $p \, n^{1/m} \to 0$ thì $\mathbb{P}(X_H > 0) \to 0$;

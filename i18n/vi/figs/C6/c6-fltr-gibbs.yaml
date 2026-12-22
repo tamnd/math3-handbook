@@ -1,0 +1,5 @@
+# The labels of figs/C6/c6-fltr-gibbs.py in Vietnamese.
+# Alt: Ba đồ thị của một biên độ từ 0 đến pi, giảm từ 1 xuống 0 tại pi/2. Với 21 hệ số, nó dao động thành các sóng rộng quanh 1 và 0. Với 101 và 401 hệ số, các sóng hẹp hơn và dồn lại ở bước nhảy. Giá trị cao nhất vẫn ở gần 1.09 trong cả ba đồ thị.
+'(a)~21 taps': '(a)~21 hệ số'
+'(b)~101 taps': '(b)~101 hệ số'
+'(c)~401 taps': '(c)~401 hệ số'

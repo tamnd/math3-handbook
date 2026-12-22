@@ -8,6 +8,9 @@ No two subsets of $\{1, 2, 4, \dots, 2^{k - 1}\}$ have the same sum, since each 
 A set $\{x_1, \dots, x_k\}$ of $k$ positive integers is a **set with distinct subset sums** when its $2^k$ subsets have $2^k$ different sums. Here the empty subset has the sum 0.
 :::
 
+::: lean def:smm-distinct-sums
+:::
+
 For example, $\{3, 5, 6, 7\}$ has distinct subset sums, and $\{1, 2, 3\}$ does not, since $1 + 2 = 3$. What is the least $n$ such that $[n]$ contains a set of $k$ integers with distinct subset sums? We call it the least largest element for $k$. The powers of 2 show that it is at most $2^{k - 1}$. @fig:smm-subset-sums shows sets with smaller largest elements.
 
 ::: figure fig:smm-subset-sums {fig=d4-smm-subset-sums width=1}
@@ -18,7 +21,7 @@ For example, $\{3, 5, 6, 7\}$ has distinct subset sums, and $\{1, 2, 3\}$ does n
 
 The first bound comes from counting. All $2^k$ sums of a set in $[n]$ lie in $\{0, 1, \dots, kn\}$, and they are different, so $2^k \le kn + 1$. Thus $n \ge (2^k - 1)/k$, and taking logarithms gives $k \le \log_2 n + \log_2 \log_2 n + O(1)$. But most sums lie near the middle. A random subset has a sum with mean $\frac12 \sum x_i$ and a standard deviation of the order $n \sqrt{k}$, not $nk$. Chebyshev's inequality makes this precise.
 
-::: theorem thm:smm-subset-sums (Erdős and Moser)
+::: theorem thm:smm-subset-sums (Erdős and Moser) {lean="none: a second moment bound with real estimates; the proof is long"}
 If $\{x_1, \dots, x_k\} \subseteq [n]$ has distinct subset sums, then
 $$ n \ge \frac{2^{k + 1} - 3}{3 \sqrt{3k}} . $$ {#eq:smm-subset-bound}
 So $k \le \log_2 n + \frac12 \log_2 \log_2 n + O(1)$.

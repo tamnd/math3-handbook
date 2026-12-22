@@ -4,7 +4,7 @@ title: Jumps in two bases
 
 Many signals are smooth except at a few jumps. A row of a picture jumps at the edges of the objects. We compare how fast the error falls in the Haar basis and in the Fourier basis.
 
-A best approximation $f_k$ of $f \in L^2[0,1]$ in an orthonormal basis keeps $k$ coefficients of largest size, as in Section 9.1. The Haar system is an orthonormal basis of $L^2[0,1]$ (@prop:hilb-haar-complete). Its function $\psi_{j,l}$ has the height $2^{j/2}$ on the left half of the interval $[l 2^{-j}, (l+1) 2^{-j})$ and $-2^{j/2}$ on the right half.
+A best approximation $f_k$ of $f \in L^2[0,1]$ in an orthonormal basis keeps $k$ coefficients of largest size, as in @sec:sprs-opening. The Haar system is an orthonormal basis of $L^2[0,1]$ (@prop:hilb-haar-complete). Its function $\psi_{j,l}$ has the height $2^{j/2}$ on the left half of the interval $[l 2^{-j}, (l+1) 2^{-j})$ and $-2^{j/2}$ on the right half.
 
 ::: proposition prop:sprs-piecewise (Functions with jumps)
 Let $f : [0,1) \to \mathbb{R}$ have finitely many jumps, and let $f$ be Lipschitz on each interval between them.

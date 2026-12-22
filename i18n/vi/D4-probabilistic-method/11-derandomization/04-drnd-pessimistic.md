@@ -1,7 +1,7 @@
 ---
 title: "Hàm ước lượng bi quan"
 source: content/D4-probabilistic-method/11-derandomization/04-drnd-pessimistic.md
-source_hash: "0e66accd"
+source_hash: "24ea34e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Cho $a_1, \dots, a_n$ là các lựa chọn ngẫu nhiên độc lập, mỗi lựa chọn có hữu hạn giá trị, và cho $B$ là một biến cố xấu. Như trong @sec:drnd-conditional, $A(a_1, \dots, a_j)$ là biến cố $j$ lựa chọn đầu tiên có các giá trị đã cho. Một tiền tố $(a_1, \dots, a_j)$ là khả dĩ nếu biến cố này có xác suất dương.
 
-::: definition def:drnd-pessimistic (Hàm ước lượng bi quan)
+::: definition def:drnd-pessimistic (Hàm ước lượng bi quan) {lean="none: conditional probabilities of prefixes in the method of conditional expectations, which is not modeled"}
 Một **hàm ước lượng bi quan** cho $B$ là một họ các hàm $U_j(a_1, \dots, a_j)$, với $0 \le j \le n$, xác định trên các tiền tố khả dĩ, có hai tính chất.
 
 1. Cận trên: $\mathbb{P}(B \mid A(a_1, \dots, a_j)) \le U_j(a_1, \dots, a_j)$ với mọi tiền tố khả dĩ.
@@ -21,7 +21,7 @@ Một **hàm ước lượng bi quan** cho $B$ là một họ các hàm $U_j(a_1
 
 Xác suất có điều kiện $\mathbb{P}(B \mid A(a_1, \dots, a_j))$ là một hàm ước lượng bi quan, vì nó là một trung bình có trọng số của các giá trị tiếp theo của nó, như trong @eq:drnd-average. Một hàm ước lượng có ích nếu các giá trị của nó dễ tính.
 
-::: proposition prop:drnd-estimator (Dùng một hàm ước lượng)
+::: proposition prop:drnd-estimator (Dùng một hàm ước lượng) {lean="none: rests on def:drnd-pessimistic"}
 Cho $U$ là một hàm ước lượng bi quan cho $B$ với $U_0 < 1$. Lần lượt chọn $a_1, \dots, a_n$, mỗi lần một giá trị cho một tiền tố khả dĩ và không làm $U$ tăng. Khi đó kết quả $(a_1, \dots, a_n)$ không thuộc $B$.
 :::
 
@@ -35,7 +35,7 @@ Các hàm ước lượng của chương này là các trung bình có điều k
 
 Chương 10 tô màu ngẫu nhiên một hệ tập và nhận được một độ lệch nhỏ (@thm:dsc-random), nhờ bất đẳng thức Hoeffding và cận hợp. Hai bước này cho một hàm ước lượng bi quan.
 
-::: theorem thm:drnd-set-balancing (Cân bằng hệ tập một cách tất định)
+::: theorem thm:drnd-set-balancing (Cân bằng hệ tập một cách tất định) {lean="none: the statement is about an algorithm and its operation count, which are not modeled"}
 Cho $S_1, \dots, S_m$ là các tập con của $[n]$, với $n, m \ge 1$, và đặt $t = \sqrt{2 n \ln(2m)}$. Có một thuật toán tất định tìm một phép tô màu $\chi \colon [n] \to \{-1, 1\}$ với $\lvert \chi(S_i) \rvert < t$ với mọi $i$. Nó dùng $O(nm)$ phép toán trên số thực.
 :::
 

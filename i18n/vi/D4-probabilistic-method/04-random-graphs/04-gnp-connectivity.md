@@ -1,7 +1,7 @@
 ---
 title: Đỉnh cô lập và tính liên thông
 source: content/D4-probabilistic-method/04-random-graphs/04-gnp-connectivity.md
-source_hash: "a22044e7"
+source_hash: "52ac20d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một đồ thị liên thông trên $n \ge 2$ đỉnh không có đỉnh cô l�
 
 Một số đếm $X$ các biến cố hiếm thường dần tới một phân phối Poisson. Một cách chứng minh là so sánh các mômen giai thừa $\mathbb{E}[X^{\underline{r}}]$ với $\lambda^r$, tức các mômen giai thừa của phân phối Poisson với trung bình $\lambda$. Ở đây $X^{\underline{r}}$ đếm các bộ $r$ phần tử có thứ tự gồm các đối tượng phân biệt.
 
-::: proposition prop:gnp-factorial-moments (Phương pháp mômen giai thừa)
+::: proposition prop:gnp-factorial-moments (Phương pháp mômen giai thừa) {lean="none: the method of moments for the Poisson law; the proof is long"}
 Cho $\lambda > 0$, và cho $X_n$ là các biến ngẫu nhiên nhận giá trị trong $\{0, 1, 2, \dots\}$ và có các mômen hữu hạn. Nếu $\mathbb{E}[X_n^{\underline{r}}] \to \lambda^r$ với mọi số nguyên $r \ge 1$ thì $\mathbb{P}(X_n = k) \to e^{-\lambda} \lambda^k / k!$ với mọi $k \ge 0$.
 :::
 
@@ -28,7 +28,7 @@ và với $t$ lẻ điều tương tự đúng với $\ge$. Cho $t \to \infty$ q
 
 ## Đỉnh cô lập
 
-::: theorem thm:gnp-isolated-poisson (Đỉnh cô lập)
+::: theorem thm:gnp-isolated-poisson (Đỉnh cô lập) {lean="none: rests on prop:gnp-factorial-moments"}
 Cho $c$ là một hằng số thực, cho $p = (\ln n + c)/n$, và gọi $X$ là số đỉnh cô lập của $G(n, p)$. Khi đó $\mathbb{E}[X^{\underline{r}}] \to e^{-cr}$ với mỗi $r \ge 1$, và $X$ hội tụ theo phân phối tới phân phối Poisson với trung bình $e^{-c}$. Nói riêng, $\mathbb{P}(X = 0) \to e^{-e^{-c}}$.
 :::
 
@@ -48,7 +48,7 @@ Các đỉnh cô lập của $G(1000, (\ln n + c)/n)$ trong 1000 mẫu (hạt gi
 
 ## Tính liên thông
 
-::: theorem thm:gnp-connectivity (Tính liên thông của G(n, p))
+::: theorem thm:gnp-connectivity (Tính liên thông của G(n, p)) {lean="none: rests on thm:gnp-isolated-poisson and a count of small components; the proof is long"}
 Cho $c$ là một hằng số thực và $p = (\ln n + c)/n$. Khi đó
 $$ \mathbb{P}(G(n, p) \text{ liên thông}) \to e^{-e^{-c}} . $$ {#eq:gnp-connectivity}
 Nếu $c = c(n) \to \infty$ thì xác suất dần tới 1, và nếu $c = c(n) \to -\infty$ thì nó dần tới 0.
@@ -85,7 +85,10 @@ Cho $Q = (Q_n)$ là một tính chất tăng không tầm thường. Một hàm 
 Một hàm ngưỡng mà, sai khác một thừa số hằng, không phải là ngưỡng sắc được gọi là một [ngưỡng thô]{.idx}.
 :::
 
-::: corollary cor:gnp-connectivity-sharp (Tính liên thông có ngưỡng sắc)
+::: lean def:gnp-sharp-threshold
+:::
+
+::: corollary cor:gnp-connectivity-sharp (Tính liên thông có ngưỡng sắc) {lean="none: rests on thm:gnp-connectivity"}
 Hàm $\ln n / n$ là một ngưỡng sắc cho tính liên thông, và cũng cho tính chất không có đỉnh cô lập.
 :::
 

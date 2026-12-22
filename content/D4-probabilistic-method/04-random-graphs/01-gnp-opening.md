@@ -13,6 +13,9 @@ Let $n \ge 1$ and $N = \binom{n}{2}$.
 A property of graphs on $[n]$ is a set $Q$ of graphs with the vertex set $[n]$. We write $\mathbb{P}_p(Q) = \mathbb{P}(G(n, p) \in Q)$.
 :::
 
+::: lean def:gnp-model
+:::
+
 The binomial model is due to E. N. Gilbert and the uniform model to P. Erdős and A. Rényi. The name [Erdős-Rényi random graph]{.idx} often means the first one, where the pairs are independent.
 
 ## The number of edges
@@ -21,7 +24,7 @@ The number $e(G(n, p))$ of edges is a sum of $N$ independent indicators with mea
 $$ \mathbb{E}\, e(G(n, p)) = pN , \qquad \operatorname{Var} e(G(n, p)) = N p (1 - p) . $$ {#eq:gnp-edges}
 When $pN$ is large, the standard deviation is small next to the mean, and $G(n, p)$ looks like $G(n, m)$ with $m$ near $pN$.
 
-::: lemma lem:gnp-conditional (The binomial model given its number of edges)
+::: lemma lem:gnp-conditional (The binomial model given its number of edges) {lean="none: conditional laws of `G(n, p)`; Mathlib has no API for them"}
 For $0 < p < 1$ and $0 \le m \le N$, the law of $G(n, p)$ given $e(G(n, p)) = m$ is the law of $G(n, m)$.
 :::
 
@@ -41,7 +44,7 @@ The theorems are about $n \to \infty$, with $p = p(n)$ and $m = m(n)$. An event 
 
 The models can disagree: "exactly $m$ edges" holds in $G(n, m)$ with probability 1, and in $G(n, p)$ with $pN = m$ with probability about $1 / \sqrt{2 \pi m (1 - p)}$. They agree for properties $Q$ that are increasing: adding edges to a graph in $Q$ gives a graph in $Q$.
 
-::: lemma lem:gnp-process (Adding one edge)
+::: lemma lem:gnp-process (Adding one edge) {lean="none: the random graph process is not modeled"}
 Let $0 \le m < N$, and let $G'$ be $G(n, m)$ with one more edge, chosen uniformly from the $N - m$ pairs that are not edges. Then $G'$ has the law of $G(n, m + 1)$. So $\mathbb{P}(G(n, m) \in Q) \le \mathbb{P}(G(n, m + 1) \in Q)$ for an increasing property $Q$.
 :::
 
@@ -53,7 +56,7 @@ the same for all $F$. Since $G'$ contains $G(n, m)$, $G(n, m) \in Q$ gives $G' \
 
 The proof puts $G(n, m)$ inside $G(n, m + 1)$ on one probability space, a [[coupling|coupling]] (@def:coupling).
 
-::: proposition prop:gnp-models (From one model to the other)
+::: proposition prop:gnp-models (From one model to the other) {lean="none: asymptotic comparison of the two models; the proof is long"}
 Let $\omega = \omega(n) \to \infty$, and let $Q = (Q_n)$ be a sequence of properties.
 
 1. Let $0 < p < 1$ depend on $n$. If $\mathbb{P}(G(n, k) \in Q_n) \to 1$ uniformly for the integers $k$ with $\lvert k - pN \rvert \le \omega \sqrt{pN}$, then $\mathbb{P}_p(Q_n) \to 1$.

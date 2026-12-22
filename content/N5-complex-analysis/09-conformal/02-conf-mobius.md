@@ -39,6 +39,9 @@ So the Möbius maps are closed under composition and inversion. Each one has a m
 3. If $N = \lambda M$, the vectors $Nv$ and $Mv$ are proportional. Conversely, let $T_M = T_N$. Then $P = M^{-1} N$ has $T_P = T_I$. The map $T_P$ fixes $0$, $\infty$ and $1$, so $P \binom01$ is a multiple of $\binom01$, $P \binom10$ is a multiple of $\binom10$, and $P$ is diagonal, $P = \operatorname{diag}(\lambda, \mu)$. Then $T_P(1) = \frac{\lambda}{\mu} = 1$, so $P = \lambda I$ and $N = \lambda M$. If $\det M = 1$, then $\lambda M$ has determinant $1$ exactly when $\lambda^2 = 1$.
 :::
 
+::: lean thm:conf-mobius-group
+:::
+
 In the language of algebra, the Möbius maps form a group under composition, and this group is the group of invertible matrices modulo the nonzero scalar matrices. The program of the chapter stores a Möbius map as a $2 \times 2$ complex matrix, composes maps by the [[matrix-product]] and inverts them with the matrix of part 2.
 
 ## Four kinds of factors

@@ -13,6 +13,9 @@ Let $H$ be a graph with $v_H \ge 1$. Its *density* is $d(H) = e_H / v_H$, and it
 $$ m(H) = \max \Big\{ \frac{e_{H'}}{v_{H'}} : H' \subseteq H, \ v_{H'} \ge 1 \Big\} . $$ {#eq:gnp-max-density}
 :::
 
+::: lean def:gnp-max-density
+:::
+
 So $m(H) \ge d(H)$, and $m(H)$ is the largest $e_H(S)/\lvert S \rvert$ over nonempty vertex sets $S$, with $e_H(S)$ the number of edges inside $S$.
 
 ::: definition def:gnp-balanced (Balanced and strictly balanced graphs)
@@ -20,6 +23,9 @@ Let $H$ be a graph with at least one edge.
 
 1. $H$ is a **balanced graph** if $m(H) = d(H)$, that is, no subgraph is denser than $H$.
 2. $H$ is a **strictly balanced graph** if $d(H') < d(H)$ for every subgraph $H' \ne H$ with $v_{H'} \ge 1$.
+:::
+
+::: lean def:gnp-balanced
 :::
 
 ::: example ex:gnp-balanced-families (Trees, cycles and complete graphs)
@@ -38,7 +44,7 @@ copies, with $n^{\underline{v}} = n (n - 1) \cdots (n - v + 1)$. For $n \ge 2 v_
 $$ \frac{n^{v_H}}{2^{v_H} \, v_H!} \le N_H \le n^{v_H} . $$ {#eq:gnp-copies-count}
 Let $X_H$ be the number of copies of $H$ in $G(n, p)$. Then $\mathbb{E} X_H = N_H \, p^{e_H}$.
 
-::: theorem thm:gnp-subgraph-threshold (The threshold of a subgraph)
+::: theorem thm:gnp-subgraph-threshold (The threshold of a subgraph) {lean="none: first and second moments of subgraph counts in `G(n, p)`; the proof is long"}
 Let $H$ be a graph with at least one edge, and let $m = m(H)$. Then $n^{-1/m}$ is a threshold function for the property that $G(n, p)$ contains a copy of $H$:
 
 1. if $p \, n^{1/m} \to 0$, then $\mathbb{P}(X_H > 0) \to 0$;

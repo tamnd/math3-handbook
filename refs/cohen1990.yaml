@@ -1,0 +1,12 @@
+key: cohen1990
+type: article
+authors: [Albert Cohen]
+title: Ondelettes, analyses multirésolutions et filtres miroirs en quadrature
+journal: Annales de l'Institut Henri Poincaré. Analyse non linéaire
+volume: 7
+number: 5
+year: 1990
+pages: 439-459
+doi: 10.1016/S0294-1449(16)30286-4
+open: true
+note: In French. Finds which conjugate mirror filters belong to a multiresolution analysis.

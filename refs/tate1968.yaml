@@ -1,0 +1,12 @@
+key: tate1968
+type: article
+authors: [John Tate]
+title: Residues of differentials on curves
+journal: Annales scientifiques de l'École Normale Supérieure
+volume: 1
+number: 1
+year: 1968
+pages: 149-159
+doi: 10.24033/asens.1162
+open: true
+note: Defines the residue of a differential by the trace of a commutator of two linear maps, and proves the residue theorem in every characteristic. The volume belongs to the fourth series.

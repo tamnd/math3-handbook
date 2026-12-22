@@ -27,7 +27,7 @@ Mặt cầu $x^2 + y^2 + z^2 = 1$ bị cắt bởi các mặt bậc $1$, $2$ và
 *Phần 2, khác rỗng.* Nón $C(X) \subseteq \mathbb{A}^{n + 1}$ bất khả quy, và số chiều của nó là $r + 1$ (@lem:vdim-cone). Đa thức $F$ là một hàm trên $C(X)$ triệt tiêu tại gốc tọa độ, nhưng không triệt tiêu ở mọi nơi. Cho $W$ là một thành phần của tập không điểm của nó chứa gốc tọa độ. Theo phần 1 số chiều của nó là $r$. Nếu $r \ge 1$ thì $W$ có một điểm khác gốc tọa độ, và điểm này cho một điểm của $X \cap V(F)$. Nếu $r = 0$ thì $X$ là một điểm, và $F$ khác $0$ ở đó.
 :::
 
-Chứng minh của phần 1 cần đến việc mọi xích cực đại gồm các iđêan nguyên tố trong $k[X]$ có cùng độ dài. Định lý iđêan chính nói rằng $W$ *lớn* nhất có thể bên dưới $X$. Chỉ có độ dài bằng nhau của các xích mới biến điều này thành con số $\dim W$.
+Chứng minh của phần 1 cần đến việc mọi xích tối đại gồm các iđêan nguyên tố trong $k[X]$ có cùng độ dài. Định lý iđêan chính nói rằng $W$ *lớn* nhất có thể bên dưới $X$. Chỉ có độ dài bằng nhau của các xích mới biến điều này thành con số $\dim W$.
 
 ::: corollary cor:vdim-many-equations (Nhiều phương trình)
 Cho $X$ bất khả quy có số chiều $r$.
@@ -37,14 +37,14 @@ Cho $X$ bất khả quy có số chiều $r$.
 :::
 
 ::: proof
-Quy nạp theo $m$, không có gì phải chứng minh với $m = 0$. Cho $W$ là một thành phần của tập không điểm chung của $m$ phương trình. Nó nằm trong một thành phần $W'$ của tập không điểm của $m - 1$ phương trình đầu, và $\dim W' \ge r - m + 1$. Khi đó $W$ là một thành phần của tập không điểm của phương trình cuối trên $W'$. Vậy $W = W'$, hoặc $\dim W = \dim W' - 1$ theo @thm:vdim-hypersurface. Đây là chặn trong cả hai phần. Nếu $X$ là xạ ảnh và $m \le r$ thì có một $W'$ theo quy nạp, và $\dim W' \ge 1$. Vậy dạng cuối cùng có một không điểm trên $W'$.
+Quy nạp theo $m$, không có gì phải chứng minh với $m = 0$. Cho $W$ là một thành phần của tập không điểm chung của $m$ phương trình. Nó nằm trong một thành phần $W'$ của tập không điểm của $m - 1$ phương trình đầu, và $\dim W' \ge r - m + 1$. Khi đó $W$ là một thành phần của tập không điểm của phương trình cuối trên $W'$. Vậy $W = W'$, hoặc $\dim W = \dim W' - 1$ theo @thm:vdim-hypersurface. Đây là cận trong cả hai phần. Nếu $X$ là xạ ảnh và $m \le r$ thì có một $W'$ theo quy nạp, và $\dim W' \ge 1$. Vậy dạng cuối cùng có một không điểm trên $W'$.
 :::
 
-Với $X = \mathbb{P}^n$ điều này nói rằng $n$ dạng có bậc dương theo $n + 1$ biến luôn có một không điểm chung khác $0$. Chẳng hạn hai đường cong $V(F)$ và $V(G)$ trong $\mathbb{P}^2$ luôn gặp nhau. Nó cũng cho một chặn dưới cho số các phương trình: một đường cong trong $\mathbb{P}^3$ hoặc trong $\mathbb{A}^3$ cần ít nhất hai phương trình.
+Với $X = \mathbb{P}^n$ điều này nói rằng $n$ dạng có bậc dương theo $n + 1$ biến luôn có một không điểm chung khác $0$. Chẳng hạn hai đường cong $V(F)$ và $V(G)$ trong $\mathbb{P}^2$ luôn gặp nhau. Nó cũng cho một cận dưới cho số các phương trình: một đường cong trong $\mathbb{P}^3$ hoặc trong $\mathbb{A}^3$ cần ít nhất hai phương trình.
 
 ## Hai đa tạp con
 
-Trong đại số tuyến tính hai không gian con có số chiều $r$ và $s$ trong $k^n$ gặp nhau theo số chiều ít nhất là $r + s - n$. Với các đa tạp chặn này vẫn đúng. Một mẹo thay cặp $X$, $Y$ bằng một đa tạp: giao $X \cap Y$ cũng là giao của $X \times Y$ với đường chéo. @fig:vdim-diagonal cho thấy điều này với các tập hữu hạn trên một đường thẳng.
+Trong đại số tuyến tính hai không gian con có số chiều $r$ và $s$ trong $k^n$ gặp nhau theo số chiều ít nhất là $r + s - n$. Với các đa tạp, cận này vẫn đúng. Một mẹo thay cặp $X$, $Y$ bằng một đa tạp: giao $X \cap Y$ cũng là giao của $X \times Y$ với đường chéo. @fig:vdim-diagonal cho thấy điều này với các tập hữu hạn trên một đường thẳng.
 
 ::: figure fig:vdim-diagonal {fig=g7-vdim-diagonal width=0.55}
 Hai tập con hữu hạn của một đường thẳng, được vẽ như các tập con $X$ và $Y$ của hai trục. Các điểm của $X \times Y$ trên đường chéo thuộc về các điểm của $X \cap Y$.
@@ -69,7 +69,7 @@ Cho $X$ và $Y$ là các tập con đóng bất khả quy của $\mathbb{A}^n$, 
 Phần 2 không đúng trong $\mathbb{A}^n$: hãy nghĩ đến các đường thẳng song song. Nó cũng không đúng nếu ta thay $\mathbb{P}^2$ bằng mặt $\mathbb{P}^1 \times \mathbb{P}^1$, ở đó các đường thẳng $\{ p \} \times \mathbb{P}^1$ và $\{ q \} \times \mathbb{P}^1$ rời nhau với $p \ne q$. Vậy $\mathbb{P}^1 \times \mathbb{P}^1$ không đẳng cấu với $\mathbb{P}^2$. Ngay cả phần 1 cũng có thể sai trong một đa tạp có một điểm xấu (@exr:vdim-two-surfaces).
 :::
 
-Chặn này không phải lúc nào cũng là một đẳng thức. Hai mặt phẳng $z = 0$ và $w = 0$ trong $\mathbb{P}^3$ gặp nhau theo một đường thẳng, đúng như chặn nói. Nếu $Y = X$ thì số chiều của $X \cap Y$ là $r$, và chặn chỉ cho $2r - n$.
+Cận này không phải lúc nào cũng là một đẳng thức. Hai mặt phẳng $z = 0$ và $w = 0$ trong $\mathbb{P}^3$ gặp nhau theo một đường thẳng, đúng như cận nói. Nếu $Y = X$ thì số chiều của $X \cap Y$ là $r$, và cận chỉ cho $2r - n$.
 
 ::: check chk:vdim-cutting
 1. Cho $X = V(xy) \subseteq \mathbb{A}^2$ và $f = x$. Số chiều của $V(f) \subseteq X$ là gì? Giả thiết nào của @thm:vdim-hypersurface không đúng?

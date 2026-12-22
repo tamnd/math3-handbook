@@ -26,7 +26,7 @@ Trên $\mathbb{C}$, các đường cong xạ ảnh trơn của Chương 8 là c�
 
 ## A28 Hạng tensor
 
-Các phép nhúng Segre và Veronese của Chương 3 và các ma trận có hạng bị chặn của Mục 4.6 là những ví dụ đầu tiên của A28. Nó hỏi một tensor cần bao nhiêu hạng tử đơn giản, và định lý về số chiều của các thớ cho một chặn dưới đối với một tensor tổng quát. Cột mốc của nó là định lý Alexander và Hirschowitz về các tổng lũy thừa của các dạng tuyến tính. Nó cần A9 và D14 Độ phức tạp tính toán.
+Các phép nhúng Segre và Veronese của Chương 3 và các ma trận có hạng bị chặn của Mục 4.6 là những ví dụ đầu tiên của A28. Nó hỏi một tensor cần bao nhiêu hạng tử đơn giản, và định lý về số chiều của các thớ cho một cận dưới đối với một tensor tổng quát. Cột mốc của nó là định lý Alexander và Hirschowitz về các tổng lũy thừa của các dạng tuyến tính. Nó cần A9 và D14 Độ phức tạp tính toán.
 
 ## A30 Đại số cụm
 
