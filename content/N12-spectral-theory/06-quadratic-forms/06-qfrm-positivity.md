@@ -75,7 +75,7 @@ and the linear terms satisfy $\langle f, \min(u, v) \rangle + \langle f, \max(u,
 When the heat operators have continuous kernels, the inequality holds for the kernels at every point. On $(0, \pi)$ the kernel $p_t(x, y)$ of @ex:spub-heat-interval is continuous, and for $f \ge 0$ concentrating at $y$ the proposition gives $0 \le p_t(x, y) \le K_t(x - y)$ (@fig:qfrm-heat-domination). For small $t$ the two kernels are close away from the ends, since the heat has not yet felt the boundary.
 
 ::: figure fig:qfrm-heat-domination {fig=n12-qfrm-heat-domination width=0.95}
-The Dirichlet heat kernel $p_t(x, \pi/4)$ of $(0, \pi)$ (solid) and the free kernel $K_t(x - \pi/4)$ (dashed), for $t = 0.05$, $0.2$ and $0.5$. The Dirichlet kernel is $0$ at the ends and stays below the free one. At $t = 0.05$ the two nearly agree, and at $t = 0.5$ the Dirichlet kernel is close to its first term $\frac2\pi e^{-t} \sin x \sin \frac\pi4$.
+The Dirichlet heat kernel $p_t(x, \pi/4)$ of $(0, \pi)$ (solid) and the free kernel $K_t(x - \pi/4)$ (dashed), for $t = 0.05$, $0.2$ and $0.5$. The Dirichlet kernel is $0$ at the ends and stays below the free one. At $t = 0.05$ the two nearly agree. Later the heat leaves through the ends: the integral $\int_0^\pi p_t(x, \pi/4) \, dx$ is $0.99$, $0.79$ and $0.55$ for the three times, while the free kernel keeps the integral $1$ over the line.
 :::
 
 ::: pitfall
