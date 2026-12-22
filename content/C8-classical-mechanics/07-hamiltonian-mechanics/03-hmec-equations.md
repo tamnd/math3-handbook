@@ -48,7 +48,7 @@ where the derivatives of $L$ are taken at $(t, q, V)$.
 
 Part 3 is @thm:lagm-energy in new variables. If $H$ does not contain $q^i$, the second half gives $p_i' = 0$ at once: the momentum of a cyclic coordinate is a [[first-integral|first integral]].
 
-N4 studied the systems $\mathbf{x}' = J\nabla H(\mathbf{x})$ with $J = \begin{pmatrix} 0 & I \\ -I & 0 \end{pmatrix}$ on open sets of $\mathbb{R}^{2n}$ (@def:lyap-hamiltonian). For $\mathbf{x} = (q, p)$ these are the equations @eq:hmec-hamilton with an $H$ that does not depend on $t$. N4 took their form as given. Now we know where it comes from: every hyperregular Lagrangian gives such a system in each natural chart.
+N4 studied the systems $\mathbf{x}' = J\nabla H(\mathbf{x})$ with $J = \begin{pmatrix} 0 & I \\ -I & 0 \end{pmatrix}$ on open sets of $\mathbb{R}^{2n}$ (@def:lyap-hamiltonian). For $\mathbf{x} = (q, p)$ these are the equations @eq:hmec-hamilton with an $H$ that does not depend on $t$. N4 took their form as given. Now we know where it comes from: every hyperregular Lagrangian that does not depend on $t$ gives such a system in each natural chart.
 
 ::: example ex:hmec-pendulum (The pendulum from L to H)
 Let $\nu > 0$ be the angular frequency of the small swings of a pendulum of mass $m$ and length $\ell$. Then $L = \frac12m\ell^2q'^2 + m\ell^2\nu^2\cos q$, as in @ex:lagm-pendulum, since the acceleration of gravity is $\ell\nu^2$. We compute in four steps.
@@ -56,15 +56,15 @@ Let $\nu > 0$ be the angular frequency of the small swings of a pendulum of mass
 1. The momentum is $p = m\ell^2q'$, the angular momentum about the pivot.
 2. The way back is $q' = p/(m\ell^2)$.
 3. So $H = pq' - L = \dfrac{p^2}{2m\ell^2} - m\ell^2\nu^2\cos q$.
-4. Hamilton's equations are $q' = p/(m\ell^2)$ and $p' = -m\ell^2\nu^2\sin q$. Together they give $q'' = -\nu^2\sin q$, which is @eq:nwtn-pendulum.
+4. Hamilton's equations are $q' = p/(m\ell^2)$ and $p' = -m\ell^2\nu^2\sin q$. Together they give $q'' = -\nu^2\sin q$. In units of time with $\nu = 1$ this is @eq:nwtn-pendulum.
 
 We measure time in units of $1/\nu$, momentum in units of $m\ell^2\nu$, and energy in units of $m\ell^2\nu^2$. Then $H = \frac12p^2 - \cos q$, with $q' = p$ and $p' = -\sin q$. This is the system of @fig:hmec-opening.
 :::
 
 ::: example ex:hmec-time (A Lagrangian that depends on time)
-Let $L = e^{ct}\bigl( \frac12mv^2 - U(q) \bigr)$ on the line, with constants $m > 0$ and $c$. Then $p = e^{ct}mv$ and
+Let $L = e^{ct}\bigl( \frac12mv^2 - U(q) \bigr)$ on the line, with constants $m > 0$ and $c > 0$. Then $p = e^{ct}mv$ and
 $$ H = e^{-ct}\frac{p^2}{2m} + e^{ct}U(q) . $$ {#eq:hmec-time}
-Hamilton's equations are $q' = e^{-ct}p/m$ and $p' = -e^{ct}U'(q)$. We eliminate $p$ and get $mq'' = -U'(q) - cmq'$. This is a point with friction. So friction can have a Hamiltonian function, but $H$ depends on time and $p$ is not $mv$. The energy $\frac12mv^2 + U$ is $e^{-ct}H$, and it is not constant.
+Hamilton's equations are $q' = e^{-ct}p/m$ and $p' = -e^{ct}U'(q)$. We eliminate $p$ and get $mq'' = -U'(q) - cmq'$. This is a point with friction. So friction can have a Hamiltonian function, but $H$ depends on time and $p$ is not $mv$. The energy $\frac12mv^2 + U$ is $e^{-ct}H$, and it decreases while the point moves.
 :::
 
 ::: check chk:hmec-equations

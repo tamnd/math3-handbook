@@ -4,11 +4,11 @@ title: Notes
 
 ## History
 
-Hamilton published his method in two essays on dynamics. In the first he describes the motions by one function of their ends and their energy, the integral of the living force [@hamilton1834]. The second one gives the equations of @thm:hmec-hamilton-equations, from a variation of the integral of $L$ [@hamilton1835].
+Hamilton published his method in two essays on dynamics. In the first he describes the motions by one function of their ends and their energy, the integral of the living force [@hamilton1834]. The second one gives the equations of @thm:hmec-hamilton-equations. Hamilton derives them from Lagrange's equations, with the derivatives of the kinetic energy in the velocities as new variables. Then he studies the integral of $L$ [@hamilton1835].
 
 Liouville's note of 1838 has neither mechanics nor a phase space. He studied one equation of order $n$. He took the determinant of the derivatives of the solution with respect to its constants. It is constant when the equation does not contain the derivative of order $n - 1$ [@liouville1838, pp. 342-349]. He used it for the method of variation of constants (@exr:hmec-liouville1838).
 
-Poincaré's theorem is in his memoir on the three-body problem [@poincare1890, §8]. He proved it with regions of equal volume in a bounded region, as in this chapter. He then applied it to the restricted problem, where one body has no mass and the other two move on circles. The small body comes back infinitely often as near to its first state as we wish, except for exceptional initial states. For the general problem of three bodies he did not claim it (@exr:hmec-poincare1890).
+Poincaré's theorem is in his memoir on the three-body problem [@poincare1890, §8]. He proved it with regions of equal volume in a bounded region, as in this chapter. He then applied it to the restricted problem, where one body has no mass and the other two move on circles. If the constant of energy keeps the small body in a bounded region, it comes back infinitely often as near to its first state as we wish, except for exceptional initial states. For the general problem of three bodies he did not claim it (@exr:hmec-poincare1890).
 
 ## Where it goes
 

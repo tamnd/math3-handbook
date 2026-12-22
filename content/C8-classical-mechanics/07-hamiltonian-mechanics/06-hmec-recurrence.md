@@ -2,7 +2,7 @@
 title: Poincaré's recurrence theorem
 ---
 
-A bounded region has room for only finitely many disjoint copies of a cube. A map that keeps the volume moves the cube to such copies. So two of the images must meet, and from this it follows that a state comes back. The argument solves no equation of motion.
+A bounded region has room for only finitely many disjoint sets of the same positive volume. A map that keeps the volume moves a cube to such sets. So two of the images must meet, and from this it follows that a state comes back. The argument solves no equation of motion.
 
 ## The theorem
 

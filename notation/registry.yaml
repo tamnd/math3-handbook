@@ -7478,6 +7478,8 @@ symbols:
         meaning: the angle from one nearest point of an orbit to the next
       - scope: D4/11-derandomization
         meaning: the potential of a position of a Maker-Breaker game, the sum of 2^{-f(A)} over the alive winning sets
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: a map of a region of a phase space that keeps the volume
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -8654,9 +8656,19 @@ symbols:
     meaning: the open set of the states at the time s whose motion is defined up to the time t
     concept: phase-space
     volume: C8
-  - latex: 'p_i'
-    meaning: the component i of the conjugate momentum, the derivative of L in v^i
-    concept: conjugate-momentum
+  - latex: '\Phi_t'
+    meaning: the flow of a Hamiltonian field when H does not depend on t
+    concept: phase-space
+    volume: C8
+  - latex: '\operatorname{vol}'
+    meaning: the Liouville volume of a region of a phase space
+    concept: liouville-volume
+    volume: C8
+  - latex: '\nu'
+    meaning: the angular frequency of an oscillator
+    volume: C8
+  - latex: '\chi'
+    meaning: the function whose gradient changes the vector potential of a magnetic field
     volume: C8
   - latex: 'U_M'
     meaning: the effective potential energy M^2/(2 m r^2) + U(r) of a central field for the angular momentum M

@@ -4,7 +4,7 @@ title: The area-preserving maps of N10
 
 N10 studies maps of the plane that keep area. This section shows how the flows of this chapter give such maps.
 
-## Area-preserving maps {#sec:hmec-link-n10 link=N10}
+## Area-preserving maps {#sec:hmec-link-n10-maps link=N10}
 
 For one degree of freedom, the flow $\Phi_t$ over a fixed time is an area-preserving map in the sense of @def:apm-area-preserving. The lemma @lem:apm-flow-omega is part 1 of @thm:hmec-liouville in $\mathbb{R}^{2n}$ for an $H$ without $t$. The matrices $X$ with $X^{\mathsf T}JX = J$ are the [[symplectic-matrix|symplectic matrices]] of @def:apm-symplectic-matrix. If $H$ depends on $t$ with a period $\tau$, the map $\Phi_{\tau,0}$ keeps area too, and its iterates give the state after each period.
 

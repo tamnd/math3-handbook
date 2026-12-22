@@ -23,8 +23,10 @@ title: Summary
 | $\nu$, $\ell$ | the angular frequency of small swings, and the length of a pendulum | @sec:hmec-equations |
 | $\lambda$, $\omega$ | the tautological one-form, and $\omega = -d\lambda$ | @sec:hmec-symplectic |
 | $X_H$ | the Hamiltonian vector field | @sec:hmec-symplectic |
-| $\Phi_{t,s}$, $\Phi_t$ | the motion from the time $s$ to the time $t$, and the flow | @sec:hmec-liouville |
+| $\Phi_{t,s}$, $P_{t,s}$ | the map of the states from the time $s$ to the time $t$, and the open set of the states where it is defined | @sec:hmec-liouville |
+| $\Phi_t$ | the flow, when $H$ does not depend on $t$ | @sec:hmec-liouville |
 | $\operatorname{vol}$ | the Liouville volume | @sec:hmec-liouville |
 | $c$ | the damping constant | @sec:hmec-liouville |
 | $\Phi$, $V$, $K$ | a map that keeps volume, the volume of a box, a cube or a ball | @sec:hmec-recurrence |
+| $U_M$ | the effective potential energy for the angular momentum $M$ | @sec:hmec-examples |
 | $\mathbf{A}$, $\phi$, $e$, $\chi$ | the potentials, the charge, and the function that changes them | @sec:hmec-examples |

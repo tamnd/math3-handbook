@@ -5,7 +5,7 @@ title: The volume of phase space is constant
 Take a small disk of states of the pendulum, and let each of them move for the time $t$. The disk becomes a long, bent strip. @fig:hmec-liouville shows it at four times. The strip has the area of the disk.
 
 ::: figure fig:hmec-liouville {fig=c8-hmec-liouville width=0.95}
-A disk of states of the pendulum $H = \frac12p^2 - \cos q$ at the times $0$, $1.5$, $3$ and $5$. Its center is $(0, 1.4)$ and its radius is $0.5$. The thin curves are levels of $H$, and the dashed one is the separatrix. The states with more energy move ahead, so the region is drawn out. Its area is $\pi/4$ at all times.
+A disk of states of the pendulum $H = \frac12p^2 - \cos q$ at the times $0$, $1.5$, $3$ and $5$. Its center is $(0, 1.4)$ and its radius is $0.5$. The thin curves are levels of $H$, and the dashed one is the separatrix. The states with more energy need more time for a turn and fall behind, so the region is drawn out. Its area is $\pi/4$ at all times.
 :::
 
 ## The Liouville volume
@@ -44,7 +44,7 @@ In $\mathbb{R}^{2n}$ part 2 has a shorter proof. The [[divergence|divergence]] o
 $$ \sum_{i=1}^n \Bigl( \frac{\partial}{\partial q^i}\frac{\partial H}{\partial p_i} - \frac{\partial}{\partial p_i}\frac{\partial H}{\partial q^i} \Bigr) = 0 . $$ {#eq:hmec-divergence}
 So @prop:dep-volume gives the claim for an $H$ without $t$. This proof shows less. For $n > 1$ part 1 is stronger than part 2: the linear map $(q^1, q^2, p_1, p_2) \mapsto (2q^1, \frac12q^2, p_1, p_2)$ has determinant $1$, but it carries $\omega$ to $2\,dq^1 \wedge dp_1 + \frac12\,dq^2 \wedge dp_2$.
 
-The theorem answers the question at the start of this chapter. For $L = \frac12W(q)v^2$ on the line, the motions satisfy $v' = -\frac12(W'/W)v^2$. In the plane of $q$ and $v$ the divergence is $-(W'/W)v$, so the areas change where $W' \ne 0$. In the plane of $q$ and $p = Wv$ they never change.
+The theorem answers the question at the start of this chapter. For $L = \frac12W(q)v^2$ on the line, the motions satisfy $v' = -\frac12(W'/W)v^2$. In the plane of $q$ and $v$ the divergence is $-(W'/W)v$, so the areas can change where $W' \ne 0$ and $v \ne 0$. In the plane of $q$ and $p = Wv$ they never change.
 
 ## Friction shrinks the volume
 

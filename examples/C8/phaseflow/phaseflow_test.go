@@ -47,6 +47,7 @@ func TestLegendreSteps(t *testing.T) {
 	for i, w := range []float64{0, 2, 2.166667, 2.154504, 2.154434692} {
 		near(t, "step", at[i], w, 5e-7)
 	}
+	near(t, "step 5", at[4], 2.154434692, 5e-10)
 	t.Log(at)
 }
 
@@ -127,6 +128,19 @@ func TestDisk(t *testing.T) {
 		more, c := PhaseArea(disk, flow, 40, 0.02)
 		t.Log(fmt.Sprintf("t=%g area %.6f length %.3f gap %.4f; %d points %.6f; %d points %.6f",
 			tm, a, length, gap, len(few), b, len(more), c))
+		want := map[float64][2]float64{0: {0.785397, 3.14}, 1.5: {0.785397, 3.38}, 3: {0.785396, 5.42}, 5: {0.785394, 6.82}}
+		if w, ok := want[tm]; ok {
+			near(t, "table area", a, w[0], 5e-7)
+			near(t, "table length", length, w[1], 5e-3)
+		}
+		if tm == 5 {
+			near(t, "gap", gap, 0.008, 5e-4)
+			near(t, "40 points", b, 0.7744, 5e-5)
+			near(t, "refined", c, 0.7853, 5e-5)
+			if len(more) != 500 {
+				t.Errorf("refined points %d", len(more))
+			}
+		}
 	}
 	const c = 0.2
 	for _, tm := range []float64{1.5, 3, 5} {
@@ -142,6 +156,9 @@ func TestReturn(t *testing.T) {
 		k := FirstReturn(x, y, r)
 		if float64(k) > 1/(math.Pi*r*r) {
 			t.Errorf("r = %g: return %d after the bound", r, k)
+		}
+		if r == 0.07 && k != 34 {
+			t.Errorf("first return %d", k)
 		}
 		t.Log(r, k, 1/(math.Pi*r*r))
 	}
