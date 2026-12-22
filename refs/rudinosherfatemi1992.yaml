@@ -1,0 +1,12 @@
+key: rudinosherfatemi1992
+type: article
+authors: [Leonid I. Rudin, Stanley Osher, Emad Fatemi]
+title: Nonlinear total variation based noise removal algorithms
+journal: Physica D
+volume: 60
+number: 1-4
+year: 1992
+pages: 259-268
+doi: 10.1016/0167-2789(92)90242-F
+open: false
+note: Removes noise by the least total variation under constraints on the noise.

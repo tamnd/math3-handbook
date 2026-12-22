@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C6-signal-processing/00-front/01-c6-how-to-use.md
-source_hash: "3a436083"
+source_hash: "a4c38f52"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Mỗi chương có cùng các phần.
 6. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 7. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 8. Một bản tóm tắt.
-9. Mười tám bài tập trên một thang bốn bậc, và hai mươi bài trong Chương 10. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần một lựa chọn phương pháp hoặc hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu. Một bài tập yêu cầu bạn tính toán bằng chương trình của chương, và một bài yêu cầu bạn viết một chứng minh bằng Lean. Mọi bài tập đều có lời giải hoặc gợi ý.
+9. Mười tám bài tập trên một thang bốn bậc, và hai mươi mốt bài trong Chương 10. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần một lựa chọn phương pháp hoặc hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo nghiên cứu. Một bài tập yêu cầu bạn tính toán bằng chương trình của chương, và một bài yêu cầu bạn viết một chứng minh bằng Lean. Mọi bài tập đều có lời giải hoặc gợi ý.
 
 Một vài định lý được phát biểu mà không có chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý Landau về mật độ của các mẫu trong Chương 2, định lý Hudson về phân phối Wigner trong Chương 6 và kết quả về các hàng ngẫu nhiên của ma trận Fourier trong Chương 10 nằm trong số đó. Cuốn sách đánh dấu mỗi định lý như vậy và nói có thể tìm chứng minh của nó ở đâu.
 
