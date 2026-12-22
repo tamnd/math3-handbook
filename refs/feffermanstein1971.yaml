@@ -1,0 +1,12 @@
+key: feffermanstein1971
+type: article
+authors: [C. Fefferman, E. M. Stein]
+title: Some maximal inequalities
+journal: American Journal of Mathematics
+volume: 93
+number: 1
+year: 1971
+pages: 107-115
+doi: 10.2307/2373450
+open: false
+note: Proves bounds for the maximal function of a sequence of functions, and the bound with a weight w on the left and its maximal function on the right.

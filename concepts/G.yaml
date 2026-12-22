@@ -8520,3 +8520,63 @@
   home: G13/01-locally-ringed-spaces/06-lrs-local
   prerequisites: [ringed-space, stalk, local-ring-homomorphism]
   mathlib: AlgebraicGeometry.LocallyRingedSpace
+- id: residue-field-of-point
+  term:
+    en: residue field of a point
+    vi: trường thặng dư của một điểm
+  forms:
+    en: [residue fields of points]
+    vi: [các trường thặng dư của các điểm]
+  home: G13/02-spectrum-of-a-ring/02-aff-points
+  prerequisites: [prime-spectrum, residue-field-of-prime]
+  mathlib: none
+- id: affine-line-over-integers
+  term:
+    en: affine line over the integers
+    vi: đường thẳng afin trên các số nguyên
+  forms:
+    en: []
+    vi: []
+  home: G13/02-spectrum-of-a-ring/02-aff-points
+  prerequisites: [prime-spectrum, zariski-topology]
+  mathlib: none
+- id: structure-sheaf-of-spectrum
+  term:
+    en: structure sheaf of a spectrum
+    vi: bó cấu trúc của một phổ
+  forms:
+    en: [structure sheaves of spectra]
+    vi: [các bó cấu trúc của các phổ]
+  home: G13/02-spectrum-of-a-ring/03-aff-structure-sheaf
+  prerequisites: [prime-spectrum, ring-localization, sheaf-on-basis, structure-sheaf]
+  mathlib: none
+- id: affine-scheme
+  term:
+    en: affine scheme
+    vi: lược đồ afin
+  forms:
+    en: [affine schemes]
+    vi: [các lược đồ afin]
+  home: G13/02-spectrum-of-a-ring/03-aff-structure-sheaf
+  prerequisites: [structure-sheaf-of-spectrum, locally-ringed-space]
+  mathlib: AlgebraicGeometry.IsAffine
+- id: dual-numbers-ring
+  term:
+    en: dual numbers
+    vi: các số đối ngẫu
+  forms:
+    en: [ring of dual numbers]
+    vi: [vành các số đối ngẫu]
+  home: G13/02-spectrum-of-a-ring/05-aff-nilpotents
+  prerequisites: [quotient-ring]
+  mathlib: DualNumber
+- id: infinitesimal-thickening
+  term:
+    en: infinitesimal thickening
+    vi: phép làm dày vô cùng bé
+  forms:
+    en: [infinitesimal thickenings]
+    vi: [các phép làm dày vô cùng bé]
+  home: G13/02-spectrum-of-a-ring/05-aff-nilpotents
+  prerequisites: [affine-scheme, nilradical]
+  mathlib: none
