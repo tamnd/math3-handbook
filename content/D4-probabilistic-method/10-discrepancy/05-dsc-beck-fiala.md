@@ -4,7 +4,7 @@ title: The theorem of Beck and Fiala
 
 The bounds so far depend on the number of points. Some systems are sparse: each point lies in only a few sets, although the sets may be large. The degree of a point is the number of sets that contain it. Beck and Fiala found a bound that depends only on the largest degree $t$. The proof moves a vector with real entries in $[-1, 1]^n$ to a corner of the cube, and it uses linear algebra in place of probability.
 
-::: theorem thm:dsc-beck-fiala (Beck and Fiala)
+::: theorem thm:dsc-beck-fiala (Beck and Fiala) {lean="none: iterative rounding with linear algebra; the proof is long"}
 Let $t \ge 1$, and let $\mathcal{S} = (S_1, \dots, S_m)$ be a set system on $[n]$ in which each point lies in at most $t$ sets. Then $\operatorname{disc}(\mathcal{S}) \le 2t - 1$.
 :::
 

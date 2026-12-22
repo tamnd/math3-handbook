@@ -1,7 +1,7 @@
 ---
 title: "Hoa hướng dương"
 source: content/D4-probabilistic-method/12-thresholds/06-kkc-sunflowers.md
-source_hash: "8aa05c1d"
+source_hash: "0523b7f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Chứng minh của @thm:kkc-erdos-rado mất thừa số $w!$ vì ở mỗi bư�
 
 Ở dạng sắc nhất, bổ đề trải nói như sau. Nếu một họ các tập có kích thước $w$ là $\tau$-trải thì một tập ngẫu nhiên có mật độ $C \tau \ln w$, với một hằng số $C$ lớn, chứa một phần tử với xác suất gần $1$. Với xác suất $1/2$ thay cho một xác suất gần $1$, đây là @cor:kkc-fknp, và chứng minh của @lem:kkc-fragment là một dạng sắc hơn của cùng phép đếm đó.
 
-::: theorem thm:kkc-alwz (Alweiss, Lovett, Wu và Zhang, phát biểu không chứng minh)
+::: theorem thm:kkc-alwz (Alweiss, Lovett, Wu và Zhang, phát biểu không chứng minh) {lean="none: a cited result, stated without proof in the book"}
 Có một hằng số $C$ sao cho, với mọi $r \ge 2$ và $w \ge 3$, một họ gồm nhiều hơn $(C r^3 \ln w \ln \ln w)^w$ tập khác nhau có kích thước $w$ chứa một hoa hướng dương có $r$ cánh hoa [@alweiss2021].
 :::
 

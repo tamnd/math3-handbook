@@ -102,7 +102,7 @@ $$ \tau = -\theta' = 1 + 2\operatorname{Re} \frac{q}{1 - q} = \operatorname{Re} 
 ::: solution exr:ztrf-notch-60
 Ở đây $\omega_0 = 2\pi \cdot \frac{60}{8000} = 0.047124$, và $2\cos\omega_0 = 1.997780$. Bộ lọc đệ quy là
 $$ y[n] = x[n] - 1.997780\, x[n-1] + x[n-2] + 1.977802\, y[n-1] - 0.9801\, y[n-2] . $$
-Độ lợi tại 50 Hz là $0.6178$, gần như bằng độ lợi tại 60 Hz của bộ lọc chặn dải hẹp tại 50 Hz. Lũy thừa $r^n$ nhỏ hơn $0.01$ kể từ $n = 459$ với $r = 0.99$, và kể từ $n = 919$ với $r = 0.995$. Một dải chặn hẹp bằng một nửa cần gấp đôi thời gian.
+Độ lợi tại 50 Hz là $0.6178$, gần như bằng độ lợi tại 60 Hz của bộ lọc chặn dải hẹp tại 50 Hz. Lũy thừa $r^n$ nhỏ hơn $0.01$ kể từ $n = 459$ với $r = 0.99$, và kể từ $n = 919$ với $r = 0.995$. Một dải chắn hẹp bằng một nửa cần gấp đôi thời gian.
 :::
 
 ::: solution exr:ztrf-causal-or-stable

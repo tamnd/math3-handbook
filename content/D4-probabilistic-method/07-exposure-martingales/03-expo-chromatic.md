@@ -81,7 +81,7 @@ The test `TestChromaticEdgeLipschitz` changes one random pair in each of 100 gra
 
 In a sparse random graph the small sets of vertices span few edges. A graph that needs four colors has a part with many edges, so small sets need at most three colors.
 
-::: lemma lem:expo-three-colorable (Small sets are 3-colorable)
+::: lemma lem:expo-three-colorable (Small sets are 3-colorable) {lean="none: a first moment bound on dense small subgraphs of `G(n, p)`; the proof is long"}
 Let $\alpha > 5/6$ and $c > 0$ be fixed, and let $p = n^{-\alpha}$. Then whp every set of at most $c \sqrt{n}$ vertices of $G(n, p)$ spans a 3-colorable graph.
 :::
 
@@ -97,7 +97,7 @@ Since $\alpha > 5/6$, the exponent $5/4 - 3\alpha/2$ is negative, and $q \to 0$.
 
 ## The theorem of Shamir and Spencer
 
-::: theorem thm:expo-shamir-spencer (Four values for sparse graphs)
+::: theorem thm:expo-shamir-spencer (Four values for sparse graphs) {lean="none: rests on lem:expo-three-colorable and martingale concentration"}
 Let $\alpha > 5/6$ be fixed, and let $p = n^{-\alpha}$. Then there are integers $u = u(n)$ with
 $$ \mathbb{P}\big( u \le \chi(G(n, p)) \le u + 3 \big) \to 1 \qquad \text{as } n \to \infty . $$
 :::

@@ -15,10 +15,10 @@ chapters:
   - 06-wave-equation
   - 07-separation-eigenfunctions
   - 08-energy-methods
-  - 09-hamilton-jacobi
+  - 09-hamilton-jacobi-equation
   - 10-conservation-laws
   - 11-fourier-fundamental
 source: content/N9-partial-differential-equations/volume.yaml
-source_hash: "7bded155"
+source_hash: "9f9998d8"
 translator: agent
 reviewed_by: ""

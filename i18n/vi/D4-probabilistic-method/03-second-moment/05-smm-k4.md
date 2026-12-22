@@ -1,7 +1,7 @@
 ---
 title: Ngưỡng của K_4
 source: content/D4-probabilistic-method/03-second-moment/05-smm-k4.md
-source_hash: "1a938fe5"
+source_hash: "eb799cdb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trung bình có bậc $n^4 p^6 = (p \, n^{2/3})^6$. Vậy nó dần tới 0 khi 
 
 ## Định lý
 
-::: theorem thm:smm-k4-threshold (Ngưỡng của $K_4$)
+::: theorem thm:smm-k4-threshold (Ngưỡng của $K_4$) {lean="none: needs copies of `K_4` in `G(n, p)` and their variance; the proof is long"}
 Cho $X$ là số bản sao của $K_4$ trong $G(n, p)$, với $p = p(n)$.
 
 1. Nếu $p \, n^{2/3} \to 0$ thì $X = 0$ whp.

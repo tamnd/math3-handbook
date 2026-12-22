@@ -755,6 +755,8 @@ symbols:
         meaning: the quadratic form a p^2 + 2b pq + c q^2 of the terms of order 2; also a closed box in the balance law
       - scope: D5/13-list-decoding
         meaning: 'the interpolation polynomial Q(x, y) of a list decoder'
+      - scope: C6/04-filters
+        meaning: 'the matrix of the normal equations for a filter design, the weighted integrals of cos(j omega) cos(k omega)'
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -780,6 +782,8 @@ symbols:
         meaning: the adjustment coefficient of the ruin probability, and the distance to the nearest point
       - scope: P4/06-chains-queues
         meaning: 'the sum of the mean holding times along the jump chain; in Section 6.8 the routing matrix'
+      - scope: C6/04-filters
+        meaning: 'the covariance matrix of the last L input samples'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1045,6 +1049,8 @@ symbols:
         meaning: the mutual coherence of the dictionary A
       - scope: P4/12-continuous-martingales
         meaning: 'the drift of a Brownian motion, its mean per unit of time'
+      - scope: C6/04-filters
+        meaning: 'the step of the least mean squares algorithm'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1341,6 +1347,8 @@ symbols:
         meaning: 'the bound for the weighted degree of the interpolation polynomial'
       - scope: C6/08-image-processing
         meaning: the linear map that sends an image to its forward differences along the rows and the columns
+      - scope: C6/04-filters
+        meaning: 'the wanted amplitude of a filter'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -2624,6 +2632,8 @@ symbols:
         meaning: the score of a sample of size n, the derivative of the log-likelihood in the parameter
       - scope: N9/11-fourier-fundamental
         meaning: sin(2 pi t|xi|)/(2 pi|xi|), the transform of the wave kernel, as S_t(xi)
+      - scope: C6/04-filters
+        meaning: 'the power spectral density of a wide-sense stationary sequence x at the frequency omega'
   # N1 Calculus, Chapter 9
   - latex: 'T_{.}'
     meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
@@ -3333,6 +3343,8 @@ symbols:
         meaning: the i-th fundamental weight, as \omega_i
       - scope: G6/09-uniformization
         meaning: the harmonic function on Omega \ D with the value 1 on the boundary of the disc D and 0 on the boundary of Omega, as \omega_\Omega
+      - scope: C6/04-filters
+        meaning: 'the end omega_p of the passband, the start omega_s of the stopband, and the cutoff omega_c'
   # N2 Multivariable Calculus, Chapter 12
   - latex: 'ds'
     meaning: the arc length element of a curve, the speed times dt
@@ -4276,6 +4288,8 @@ symbols:
         meaning: 'the time that a path x on [0, 1] spends above 0, as A(x)'
       - scope: C6/05-z-transform
         meaning: 'the denominator of the transfer function H, as A(z)'
+      - scope: C6/04-filters
+        meaning: the amplitude of a linear-phase filter, a real function whose size is the gain, as A(omega)
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -4449,6 +4463,8 @@ symbols:
         meaning: for an effective divisor D, the meromorphic differentials with residue 0 and a pole of order at most D(p) + 1 at each p
       - scope: A9/08-weyl-group
         meaning: the Weyl group of the root system Phi, as W(Phi)
+      - scope: C6/04-filters
+        meaning: 'the weight of an error in the design of a filter, at a frequency omega or at a point x'
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -4556,6 +4572,8 @@ symbols:
         meaning: the map I tensor M to M that sends a tensor m to am, for an ideal I of the ring
       - scope: T2/01-number-fields
         meaning: the group mu_K of the roots of unity in a number field K
+      - scope: C6/04-filters
+        meaning: 'the weights of Lagrange''s formula on the reference, one over the product of the differences'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -5395,6 +5413,8 @@ symbols:
         meaning: the Dirichlet integral of v, as D(v), and the integral of the product of the gradients of u and v, as D(u, v)
       - scope: T2/04-ramification
         meaning: the decomposition group of a prime P in a Galois extension, as D(P)
+      - scope: C6/04-filters
+        meaning: 'the wanted amplitude of a filter at the frequency omega'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -5977,6 +5997,8 @@ symbols:
         meaning: the relative distance of the inner code, as delta_0
       - scope: C6/10-compressed-sensing
         meaning: the restricted isometry constant of order k of a matrix, as \delta_k
+      - scope: C6/04-filters
+        meaning: 'the largest error delta_p in the passband and delta_s in the stopband of a specification'
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -6174,6 +6196,8 @@ symbols:
         meaning: the largest gap between two samples that follow each other
       - scope: P4/13-donsker
         meaning: 'the length of a time interval in a modulus of continuity'
+      - scope: C6/04-filters
+        meaning: 'the unit impulse, and the level of the error in the exchange method'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -7194,6 +7218,8 @@ symbols:
         meaning: the constant c_phi = r'/s of an isogeny phi, nonzero exactly when phi is separable
       - scope: G5/06-singular-homology
         meaning: the rank c_n of the free group C_n of a chain complex, and the constant path c_x at a point x
+      - scope: C6/04-filters
+        meaning: 'the autocovariance of a wide-sense stationary sequence x, as c_x[k]'
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -7774,6 +7800,8 @@ symbols:
         meaning: 'the unknown polynomials of the Berlekamp-Welch algorithm'
       - scope: P4/13-donsker
         meaning: 'an exponential variable with the mean 1'
+      - scope: C6/04-filters
+        meaning: 'the smallest largest error of a weighted approximation on a compact set'
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -8094,6 +8122,8 @@ symbols:
         meaning: 'the first time at the distance rho from 0, as S_rho'
       - scope: G7/06-plane-curves
         meaning: the space of the forms of degree d in x, y, z, with 0, as S_d
+      - scope: C6/04-filters
+        meaning: 'the power spectral density of a wide-sense stationary sequence x, as S_x'
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -8853,6 +8883,8 @@ symbols:
         meaning: 'the motion after a stopping time, with the start 0'
       - scope: N9/11-fourier-fundamental
         meaning: the forward fundamental solution of the wave operator
+      - scope: C6/04-filters
+        meaning: 'the weight of an error in the design of a filter'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -8932,6 +8964,8 @@ symbols:
         meaning: the distance from 0
       - scope: D5/13-list-decoding
         meaning: 'a fraction of errors, the relative radius of a ball'
+      - scope: C6/04-filters
+        meaning: 'the ratio of neighboring taps of the Wiener filter in the example, 0.626789'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -9773,6 +9807,8 @@ symbols:
         meaning: the multiplier e^(-4 pi^2 i t|xi|^2) of the free Schrödinger equation, as h_t
       - scope: G7/06-plane-curves
         meaning: the determinant of the matrix of the second derivatives of a form F, as h_F
+      - scope: C6/04-filters
+        meaning: 'the taps of the learning filter at the time n'
       - scope: T2/06-class-group
         meaning: the class number of a number field $K$, the order of $\operatorname{Cl}(K)$, as h_K
   - latex: "p'"

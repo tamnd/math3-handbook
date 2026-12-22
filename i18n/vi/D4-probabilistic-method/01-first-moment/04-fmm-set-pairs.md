@@ -1,7 +1,7 @@
 ---
 title: Thứ tự ngẫu nhiên
 source: content/D4-probabilistic-method/01-first-moment/04-fmm-set-pairs.md
-source_hash: "fd1a18f7"
+source_hash: "64af9722"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Giả sử ta có các cặp $(A_1, B_1), \dots, (A_h, B_h)$ gồm các tập hữu hạn với $A_i \cap B_i = \emptyset$ với mỗi $i$, và $A_i \cap B_j \ne \emptyset$ với mọi $i \ne j$. Có thể có bao nhiêu cặp khi $|A_i| = a$ và $|B_i| = b$ với mọi $i$? Lấy một tập con $a$ phần tử bất kỳ $A$ của $\{1, \dots, a + b\}$ và phần bù $B$ của nó. $\binom{a+b}{a}$ cặp này thỏa mãn điều kiện, vì $A_i \cap B_j = \emptyset$ nghĩa là $A_i \subseteq A_j$, mà với các tập cùng kích thước thì điều đó nghĩa là $i = j$. Bollobás đã chứng minh rằng không họ nào làm tốt hơn [@bollobas1965].
 
-::: theorem thm:fmm-set-pairs (Bollobás)
+::: theorem thm:fmm-set-pairs (Bollobás) {lean="none: the random-permutation proof is long, and Mathlib does not have the theorem"}
 Cho $(A_1, B_1), \dots, (A_h, B_h)$ là các cặp tập hữu hạn với $|A_i| = a$ và $|B_i| = b$ với mọi $i$. Nếu $A_i \cap B_j = \emptyset$ khi và chỉ khi $i = j$, thì
 $$
 h \le \binom{a + b}{a}.

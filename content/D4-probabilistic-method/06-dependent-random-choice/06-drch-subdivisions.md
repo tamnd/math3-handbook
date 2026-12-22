@@ -12,7 +12,7 @@ The 1-subdivision of $F$ is bipartite. One part is $V(F)$, and the other part ho
 
 Bollobás and Thomason, and independently Komlós and Szemerédi, proved that $c p^2 n$ edges force a subdivision of $K_p$ in a graph with $n$ vertices. So a graph with $\varepsilon n^2$ edges has a subdivision of a complete graph of order $\sqrt{n}$, but the paths can be long. Erdős asked whether $\varepsilon n^2$ edges force a 1-subdivision of a complete graph of order $c \sqrt{n}$, with $c$ depending only on $\varepsilon$ [@foxsudakov2011, Section 3.2]. Dependent random choice gives a short proof.
 
-::: theorem thm:drch-subdivision (1-subdivisions of complete graphs)
+::: theorem thm:drch-subdivision (1-subdivisions of complete graphs) {lean="none: rests on dependent random choice and an embedding; the proof is long"}
 Let $G$ be a graph with $n$ vertices and at least $\varepsilon n^2$ edges, where $\varepsilon > 0$. Then $G$ contains the 1-subdivision of $K_k$ for every integer $k$ with $1 \le k \le \varepsilon^{3/2} \sqrt{n}$.
 :::
 

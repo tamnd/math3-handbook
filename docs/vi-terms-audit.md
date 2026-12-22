@@ -1147,6 +1147,15 @@ P4 Chapter 10 (the construction of Brownian motion) chose these words. The regis
 | section (of the sheet); slab; fast sine transform | lát cắt; lớp; biến đổi sin nhanh |
 | step function; string with fixed ends; pre-Brownian motion | hàm bậc thang; sợi dây có hai đầu cố định; chuyển động tiền Brown |
 
+P4 Chapter 11 (path properties of Brownian motion) chose these words. The registry gives định lý môđun liên tục Lévy, luật 0-1 Blumenthal, điểm tăng and tập không điểm của chuyển động Brown. Strict is ngặt, as in Chapter 9; a null event is biến cố không đáng kể and fair signs are dấu cân đối, as elsewhere in the audit.
+
+| English | Vietnamese |
+|---|---|
+| strict local maximum; point of decrease; sign change; nowhere monotone | cực đại địa phương ngặt; điểm giảm; lần đổi dấu; không đâu đơn điệu |
+| logarithmic clock; double logarithm; local law of the iterated logarithm | đồng hồ logarit; logarit kép; luật logarit lặp địa phương |
+| germ σ-algebra; right limit of the filtration; exceptional times | σ-đại số mầm; giới hạn phải của bộ lọc; thời điểm ngoại lệ |
+| grid times; mesh (of a grid); seed; Go test | thời điểm lưới; bước lưới; hạt giống; phép thử Go |
+
 P4 Chapter 12 (martingales in continuous time) chose these words. The registry gives martingale thời gian liên tục, bộ lọc liên tục phải, các điều kiện thông thường, quỹ đạo càdlàg, nguyên lý phản xạ cho chuyển động Brown, luật arcsin and công thức Dynkin. A mean exit time is thời gian thoát trung bình, since a mean is a length of time, as in Chapter 3. "Has no zero in" is không triệt tiêu trong, which avoids "không có không điểm".
 
 | English | Vietnamese |
@@ -3245,6 +3254,20 @@ D5 Chapter 12 (expander codes) chose these words. The chapter gives đồ thị 
 | soft decisions; belief propagation; spatially coupled code | quyết định mềm; lan truyền niềm tin; mã ghép nối không gian |
 | memoryless symmetric channel; receiver; digital television | kênh nhị phân đối xứng không nhớ; máy thu; truyền hình số |
 
+D5 Chapter 13 (list decoding) chose these words. The registry gives bán kính giải mã, giải mã danh sách, cận Johnson, dung lượng giải mã danh sách, bậc có trọng số, thuật toán Sudan, đạo hàm Hasse, bội tại một điểm and thuật toán Guruswami-Sudan. Named bounds say cận (cận Johnson, cận Elias-Bassalygo, cận Singleton). Bounded distance decoding stays giải mã khoảng cách giới hạn, as in Chapter 8, and a Hamming distance is not bold here. A radius is bán kính whether it counts errors or a fraction of errors, as the English does.
+
+| English | Vietnamese |
+|---|---|
+| agreement; number of agreements; list size; Johnson radius | sự trùng khớp; số vị trí trùng khớp; kích thước danh sách; bán kính Johnson |
+| unique decoding; unique decoding radius; exact radius; estimate | giải mã duy nhất; bán kính giải mã duy nhất; bán kính đúng; ước lượng |
+| interpolation with multiplicity; double zero; zeros of high multiplicity | nội suy có bội; không điểm kép; các không điểm có bội cao |
+| folding; folded code; folded Reed-Solomon code | phép gấp; mã gấp; mã Reed-Solomon gấp |
+| root multiplicity; total degree; constant term; rank-nullity theorem | bội nghiệm; bậc toàn phần; hệ số tự do; định lý hạng và số khuyết |
+| root finding; search for factors; node, leaf, branch (of the search tree) | tìm nghiệm; việc tìm các nhân tử; nút, lá, nhánh |
+| soft information; list recovery; extractor; inner decoder | thông tin mềm; khôi phục danh sách; bộ trích xuất; bộ giải mã trong |
+| algebraic geometry codes; checksum; constant word; logarithmic scale | mã hình học đại số; tổng kiểm tra; từ hằng; thang logarit |
+| survey; preprint; milestone | bài tổng quan; bản thảo; cột mốc |
+
 ### 5.17 Partial differential equations (N9)
 
 The N9 front matter chose these words. The registry has no N9 concepts yet; it gives phương trình truyền nhiệt, toán tử Laplace, hàm Green, tính chất giá trị trung bình, phân bố ôn hòa, hàm làm trơn and định lý divergence, and the front matter follows it. When the N9 chapters make some of the words below registry concepts, the registry term rules.
@@ -3332,6 +3355,49 @@ N9 Chapter 5 (the heat equation) chose these words. The registry gives nghiệm 
 | multi-index; locally uniformly; monotone convergence | đa chỉ số; đều địa phương; hội tụ đơn điệu |
 | Gaussian integral; ratio test; Weierstrass test; Cauchy's estimates | tích phân Gauss; tiêu chuẩn tỉ số; tiêu chuẩn Weierstrass; các ước lượng Cauchy |
 | independent increments | số gia độc lập |
+
+N9 Chapter 6 (the wave equation) chose these words. The registry gives công thức d'Alembert, miền phụ thuộc, miền ảnh hưởng, công thức Kirchhoff, phương pháp hạ chiều, công thức Poisson cho phương trình sóng, nguyên lý Huygens and thế trễ.
+
+| English | Vietnamese |
+|---|---|
+| leapfrog scheme; plucked string; standing wave; plane wave | lược đồ nhảy cóc; dây được gảy; sóng đứng; sóng phẳng |
+| parallelogram rule; method of reflection; free end | quy tắc hình bình hành; phương pháp phản xạ; đầu tự do |
+| equation of Euler, Poisson and Darboux; focus; loss of one derivative | phương trình Euler, Poisson và Darboux; tiêu điểm; mất một đạo hàm |
+| telegraph equation; balanced cable; echo; pitch; tone color | phương trình điện báo; cáp cân bằng; tiếng vọng; cao độ; âm sắc |
+| cylindrical wave; spherical wave; light ray; area element | sóng trụ; sóng cầu; tia sáng; phần tử diện tích |
+
+N9 Chapter 7 (separation of variables and eigenfunctions) chose these words. The registry gives phương pháp tách biến, trị riêng Dirichlet, tập nút, hàm điều hòa cầu, không gian năng lượng, bất đẳng thức Poincaré với giá trị biên bằng không, tính đơn điệu theo miền and luật Weyl. A Dirichlet eigenvalue is trị riêng Dirichlet, and the registry now says so too. A trial function (of the min-max principle) is hàm thử nghiệm, apart from a test function, hàm thử; Chapter 8 follows this.
+
+| English | Vietnamese |
+|---|---|
+| product solution; nodal line; mode; lattice point | nghiệm dạng tích; đường nút; dạng dao động; điểm nguyên |
+| trial function; trial space | hàm thử nghiệm; không gian thử nghiệm |
+| Fejér means; corner conditions; Laplace's series; addition theorem | trung bình Fejér; điều kiện góc; chuỗi Laplace; định lý cộng |
+| inverse iteration; conjugate gradients; five-point matrix | phép lặp nghịch đảo; phương pháp gradient liên hợp; ma trận năm điểm |
+| L-shaped region; re-entrant corner; isospectral | miền hình chữ L; góc lõm; đẳng phổ |
+| Weyl's inequality; orthogonal complement; square integrable | bất đẳng thức Weyl; phần bù trực giao; khả tích bình phương |
+
+N9 Chapter 8 (energy methods) chose these words. The registry gives phương pháp năng lượng, tích phân Dirichlet, nguyên lý Dirichlet cho phương trình Laplace, năng lượng của sóng, tốc độ lan truyền hữu hạn, tính duy nhất ngược thời gian, sự chia đều năng lượng and lược đồ Crank-Nicolson. A backward cone is nón ngược thời gian, as the backward problem of Chapter 5 is bài toán ngược thời gian.
+
+| English | Vietnamese |
+|---|---|
+| kinetic energy; potential energy; elastic energy | động năng; thế năng; năng lượng đàn hồi |
+| damped wave; damping (coefficient); critical damping; damper | sóng tắt dần; hệ số tắt dần; tắt dần tới hạn; bộ giảm chấn |
+| decay rate; energy flow; heat flow; heat content; heat conductivity | tốc độ suy giảm; dòng năng lượng; dòng nhiệt; nhiệt lượng; hệ số dẫn nhiệt |
+| insulated walls; cold walls; corner (of a plucked string) | thành cách nhiệt; thành lạnh; điểm gãy |
+| in the mean; classical solution; problem of evolution | theo trung bình bình phương; nghiệm cổ điển; bài toán tiến hóa |
+| Caccioppoli's inequality; Robin condition; characteristic triangle; half step | bất đẳng thức Caccioppoli; điều kiện Robin; tam giác đặc trưng; nửa bước |
+
+N9 Chapter 9 (the Hamilton-Jacobi equation) chose these words. The registry gives bài toán Cauchy cho phương trình Hamilton-Jacobi, dải đặc trưng, bao hình của nghiệm, phương trình eikonal, công thức Hopf-Lax and hàm nửa lõm. A Lagrangian stays Lagrangian, as in the N9 front matter; a Hamiltonian is hàm Hamilton, and a shock is sóng xung kích. A memoir (of Hamilton, of Clairaut) is công trình.
+
+| English | Vietnamese |
+|---|---|
+| superlinear; semiconcave; semiconcavity | siêu tuyến tính; nửa lõm; tính nửa lõm |
+| focal point; focal curve; osculating circle; signed curvature | tiêu điểm; đường tiêu; đường tròn mật tiếp; độ cong có dấu |
+| zigzag function; wedge; lower envelope; fire front | hàm răng cưa; hình nêm; bao dưới; mặt lửa |
+| corner that points up; corner that points down | điểm gãy hướng lên; điểm gãy hướng xuống |
+| fast sweeping; Hopf-Lax solution | phương pháp quét nhanh; nghiệm Hopf-Lax |
+| Snell's law of refraction; Young's inequality; Rademacher's theorem | định luật khúc xạ Snell; bất đẳng thức Young; định lý Rademacher |
 ### 5.18 Algebraic geometry (G7)
 
 G7 Chapters 1 to 4 chose these words. The volume writes afin, as P3 Chapter 8 does.

@@ -1,7 +1,7 @@
 ---
 title: Sự xảy ra rời nhau
 source: content/D4-probabilistic-method/08-correlation-inequalities/06-corr-bk.md
-source_hash: "34074ee9"
+source_hash: "aa9efc20"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Cho $n = 4$ và cho $\mathcal{A}$ là tập trên gồm các tập có ít nhấ
 
 ## Bất đẳng thức van den Berg-Kesten
 
-::: theorem thm:corr-bk (Bất đẳng thức van den Berg-Kesten)
+::: theorem thm:corr-bk (Bất đẳng thức van den Berg-Kesten) {lean="none: the van den Berg-Kesten inequality is not in Mathlib; the proof is long"}
 Cho $n \ge 0$, cho $p = (p_1, \dots, p_n)$ với mỗi $p_i$ thuộc $[0, 1]$, và cho $\mathcal{A}, \mathcal{B}$ là các tập trên gồm các tập con của $[n]$. Khi đó
 $$ \mu_p(\mathcal{A} \square \mathcal{B}) \le \mu_p(\mathcal{A}) \, \mu_p(\mathcal{B}) . $$ {#eq:corr-bk}
 :::
