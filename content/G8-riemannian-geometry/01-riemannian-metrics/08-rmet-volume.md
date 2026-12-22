@@ -17,7 +17,7 @@ The integral is $\ge 0$ for $f \ge 0$. If $F \colon N \to M$ is an isometry, the
 ::: proof
 *Two charts agree.* Let the support of $f$ lie in the domains of the charts $x$ and $y$, and let $J = \big( \frac{\partial x^i}{\partial y^j} \big)$. By @eq:rmet-change, $\sqrt{\det(\tilde{g}_{ij})} = |\det J| \sqrt{\det(g_{ij})}$. The change of variables in $\mathbb{R}^n$ has the same factor $|\det J|$ (@thm:change-of-variables). So the right side of @eq:rmet-density-chart is the same in both charts.
 
-*Existence.* Let $f$ have compact support $K$. Take charts $x_\alpha$ on open sets $U_\alpha$ that cover $M$, and a partition of unity $(\rho_\alpha)$ with $\operatorname{supp} \rho_\alpha \subseteq U_\alpha$ (@thm:pou-partition-exists). Only finitely many $\rho_\alpha$ are not $0$ on $K$. Define
+*Existence.* Let $f$ have compact support $K$. Take charts $x_\alpha$ on open sets $U_\alpha$ that cover $M$, and a partition of unity $(\rho_\alpha)$ with $\operatorname{supp} \rho_\alpha \subseteq U_\alpha$ (@thm:pou-partition-exists). Only finitely many $\rho_\alpha$ are not identically $0$ on $K$. Define
 $$ \int_M f \, dV_g = \sum_\alpha I_\alpha(\rho_\alpha f) , $$ {#eq:rmet-density-sum}
 where $I_\alpha$ is the right side of @eq:rmet-density-chart for the chart $x_\alpha$. This is linear in $f$, and it is $\ge 0$ for $f \ge 0$. If the support of $f$ lies in the domain of a chart $x$ with the integral $I$, then $I_\alpha(\rho_\alpha f) = I(\rho_\alpha f)$ by the first step. The sum is $I(\sum_\alpha \rho_\alpha f) = I(f)$, which is @eq:rmet-density-chart.
 

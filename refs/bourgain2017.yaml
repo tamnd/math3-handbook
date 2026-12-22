@@ -1,0 +1,12 @@
+key: bourgain2017
+type: article
+authors: [Jean Bourgain]
+title: "Decoupling, exponential sums and the Riemann zeta function"
+journal: Journal of the American Mathematical Society
+volume: 30
+number: 1
+year: 2017
+pages: 205-224
+doi: 10.1090/jams/860
+open: false
+note: Proves a bound for the zeta function on the critical line with the exponent 13/84.

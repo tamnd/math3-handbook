@@ -88,7 +88,7 @@ N5 introduced the [[poisson-kernel|Poisson kernel]] (@def:harm-poisson-kernel). 
 $$ P_r(\theta) = \sum_{n \in \mathbb{Z}} r^{|n|} e^{i n \theta} = \frac{1 - r^2}{1 - 2 r \cos \theta + r^2} , $$
 by @eq:harm-kernel.
 
-::: proposition prop:fser-poisson-coefficients (Coefficients of the Poisson kernel)
+::: proposition prop:fser-poisson-coefficients (Coefficients of the Poisson kernel) {lean="none: Mathlib has no Poisson kernel on the circle"}
 For $0 \le r < 1$ and $n \in \mathbb{Z}$, $\hat P_r(n) = r^{|n|}$. In particular $P_r > 0$ and $\frac{1}{2\pi} \int_{-\pi}^{\pi} P_r = 1$.
 :::
 

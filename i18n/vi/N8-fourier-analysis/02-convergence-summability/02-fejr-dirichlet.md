@@ -1,7 +1,7 @@
 ---
 title: "Nhân Dirichlet"
 source: content/N8-fourier-analysis/02-convergence-summability/02-fejr-dirichlet.md
-source_hash: "d29a7a60"
+source_hash: "36dfbff7"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $$ D_N(t) = \sum_{n=-N}^{N} e^{int} = 1 + 2 \sum_{k=1}^{N} \cos kt . $$
 
 Đó là nhân của @eq:baire-dirichlet-kernel trong N3, và Chương 1 đã viết $S_N f = D_N * f$.
 
-::: proposition prop:fejr-dirichlet-formula (Các tổng riêng dưới dạng một tích chập)
+::: proposition prop:fejr-dirichlet-formula (Các tổng riêng dưới dạng một tích chập) {lean="none: Mathlib has no Dirichlet kernel and no partial sums as a convolution"}
 Cho $f$ khả tích trên đường tròn và $N \ge 0$.
 
 1. $S_N f = D_N * f$, tức là $S_N f(\theta) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta - t) D_N(t) \, dt$ với mọi $\theta$.

@@ -1,7 +1,7 @@
 ---
 title: "Nhóm đối ngẫu"
 source: content/N8-fourier-analysis/10-pontryagin-duality/03-pont-dual.md
-source_hash: "c2f727d0"
+source_hash: "686a63fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Lân cận $W(K, \varepsilon)$ của đặc trưng tầm thường của $\mathb
 
 ## Đối ngẫu của đường thẳng, đường tròn và các số nguyên
 
-::: theorem thm:pont-dual-examples (Bốn đối ngẫu)
+::: theorem thm:pont-dual-examples (Bốn đối ngẫu) {lean="none: Mathlib has no identification of the duals of R, Z, the circle and Z/n as topological groups"}
 1. Các đặc trưng của $\mathbb{R}$ là $\chi_\xi(x) = e^{2\pi i x\xi}$, $\xi \in \mathbb{R}$, và $\xi \mapsto \chi_\xi$ là một đẳng cấu nhóm tôpô $\mathbb{R} \cong \hat{\mathbb{R}}$.
 2. Các đặc trưng của $\mathbb{T}$ là $e_n(\theta) = e^{in\theta}$, $n \in \mathbb{Z}$, và $n \mapsto e_n$ là một đẳng cấu nhóm tôpô $\mathbb{Z} \cong \hat{\mathbb{T}}$.
 3. Các đặc trưng của $\mathbb{Z}$ là $n \mapsto e^{in\theta}$, $\theta \in \mathbb{T}$, và điều này cho một đẳng cấu nhóm tôpô $\mathbb{T} \cong \hat{\mathbb{Z}}$.
@@ -57,7 +57,7 @@ Bốn nhóm và các đối ngẫu của chúng. Một mũi tên đi từ một 
 
 Với $\ell^1(\mathbb{Z})$, N7 đã tìm ra rằng các đặc trưng của đại số Banach này là các điểm của đường tròn (@prop:gelf-l1-characters). Đường tròn có mặt ở đó với tư cách đối ngẫu của $\mathbb{Z}$, và điều tương tự đúng cho mỗi $G$. Ta gọi một phiếm hàm tuyến tính $\varphi \ne 0$ trên $L^1(G)$ với $\varphi(f * g) = \varphi(f) \varphi(g)$ là một [[banach-algebra-character|đặc trưng của đại số]] $L^1(G)$. N7 giả thiết có đơn vị ở đây. Ta chỉ có đơn vị khi $G$ rời rạc, nên ta chứng minh trực tiếp những gì cần dùng.
 
-::: proposition prop:pont-gelfand (Các đặc trưng của $G$ và của $L^1(G)$)
+::: proposition prop:pont-gelfand (Các đặc trưng của $G$ và của $L^1(G)$) {lean="none: Mathlib has no characters of the algebra L1 of a group and no Gelfand transform for it"}
 1. Với $\chi \in \hat G$ ánh xạ $\varphi_\chi(f) = \int_G f(x) \overline{\chi(x)} \, dx$ là một đặc trưng của đại số $L^1(G)$. Mỗi đặc trưng của $L^1(G)$ là $\varphi_\chi$ với đúng một $\chi \in \hat G$.
 2. Tôpô compact-mở của $\hat G$ là tôpô yếu-sao của các phiếm hàm $\varphi_\chi$.
 3. Đối ngẫu $\hat G$ là một nhóm LCA.

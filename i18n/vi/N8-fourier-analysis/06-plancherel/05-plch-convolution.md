@@ -1,7 +1,7 @@
 ---
 title: "Tích, tích chập và hàm tự tương quan"
 source: content/N8-fourier-analysis/06-plancherel/05-plch-convolution.md
-source_hash: "60eb57f0"
+source_hash: "47016d1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các quy tắc của @prop:ftr-rules cho phép tịnh tiến, phép điều bi�
 $$ \mathcal{F}\big(f(\cdot - h)\big)(\xi) = e^{-2\pi i h \cdot \xi} \mathcal{F} f(\xi) , \quad \mathcal{F}\big(e^{2\pi i x \cdot \eta} f\big)(\xi) = \mathcal{F} f(\xi - \eta) , \quad \mathcal{F} \overline{f}(\xi) = \overline{\mathcal{F} f(-\xi)} , $$ {#eq:plch-rules}
 hầu khắp nơi. Thật vậy, theo phần 2 của @thm:plch-plancherel chúng đúng trên $L^1 \cap L^2$, tập này chứa tập trù mật $\mathcal{S}(\mathbb{R}^n)$. Mỗi vế là một hàm liên tục của $f$ với giá trị trong $L^2$, theo phần 1. Vậy mỗi quy tắc mở rộng được lên $L^2$.
 
-::: proposition prop:plch-product (Biến đổi của một tích)
+::: proposition prop:plch-product (Biến đổi của một tích) {lean="none: Mathlib has no transform of a product of two L2 functions as a convolution"}
 Cho $f, g \in L^2(\mathbb{R}^n)$. Khi đó $f g \in L^1(\mathbb{R}^n)$, tích phân
 $$ (\mathcal{F} f * \mathcal{F} g)(\xi) = \int \mathcal{F} f(\zeta) \, \mathcal{F} g(\xi - \zeta) \, d\zeta $$
 hội tụ tuyệt đối với mọi $\xi$, và $\widehat{f g}(\xi) = (\mathcal{F} f * \mathcal{F} g)(\xi)$ với mọi $\xi$.
@@ -30,7 +30,7 @@ Với $f \in L^2(\mathbb{R}^n)$, hàm tự tương quan của $f$ là
 $$ A_f(x) = \int \overline{f(y)} \, f(y + x) \, dy = \langle f, f(\cdot + x) \rangle . $$ {#eq:plch-autocorrelation}
 Nó đo xem $f$ giống phép tịnh tiến của chính nó đến mức nào. Theo bất đẳng thức Cauchy-Schwarz nó được xác định với mọi $x$, với $|A_f(x)| \le A_f(0) = \lVert f \rVert_2^2$. Nó liên tục, theo tính liên tục của phép tịnh tiến trong $L^2$ (@prop:lsp-translation).
 
-::: proposition prop:plch-autocorrelation (Hàm tự tương quan và $|\hat f|^2$)
+::: proposition prop:plch-autocorrelation (Hàm tự tương quan và $|\hat f|^2$) {lean="none: Mathlib has no autocorrelation of a function"}
 Cho $f \in L^2(\mathbb{R}^n)$. Khi đó $|\mathcal{F} f|^2 \in L^1(\mathbb{R}^n)$, và với mọi $x$
 $$ A_f(x) = \int |\mathcal{F} f(\xi)|^2 \, e^{2\pi i x \cdot \xi} \, d\xi . $$ {#eq:plch-autocorrelation-transform}
 Nếu hơn nữa $A_f \in L^1(\mathbb{R}^n)$, thì $\hat A_f = |\mathcal{F} f|^2$ hầu khắp nơi.
