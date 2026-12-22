@@ -2268,3 +2268,71 @@
     vi: [các phương trình S-đơn vị]
   home: T2/07-unit-theorem/07-unth-s-units
   prerequisites: [s-unit]
+# T2 Algebraic Number Theory, Chapter 10
+- id: dirichlet-series
+  term:
+    en: Dirichlet series
+    vi: chuỗi Dirichlet
+  forms:
+    vi: [các chuỗi Dirichlet]
+  home: T2/10-dedekind-zeta/02-dzet-series
+  prerequisites: [series, absolute-convergence]
+  mathlib: LSeries
+- id: lipschitz-boundary-cover
+  term:
+    en: Lipschitz boundary
+    vi: biên Lipschitz
+  forms:
+    en: [Lipschitz boundaries]
+    vi: [các biên Lipschitz]
+  home: T2/10-dedekind-zeta/03-dzet-counting
+  prerequisites: [lipschitz-map]
+- id: ideal-counting-function
+  term:
+    en: ideal counting function
+    vi: hàm đếm iđêan
+  forms:
+    en: [ideal counting functions]
+    vi: [các hàm đếm iđêan]
+  home: T2/10-dedekind-zeta/04-dzet-ideals
+  prerequisites: [norm-of-ideal, ideal-class-group]
+- id: dedekind-zeta-function
+  term:
+    en: Dedekind zeta function
+    vi: hàm zeta Dedekind
+  forms:
+    en: [Dedekind zeta functions]
+    vi: [các hàm zeta Dedekind]
+  home: T2/10-dedekind-zeta/05-dzet-formula
+  prerequisites: [dirichlet-series, norm-of-ideal, number-field]
+  mathlib: NumberField.dedekindZeta
+- id: analytic-class-number-formula
+  term:
+    en: analytic class number formula
+    vi: công thức giải tích cho số lớp
+  forms:
+    en: [class number formula]
+    vi: [công thức số lớp]
+  home: T2/10-dedekind-zeta/05-dzet-formula
+  prerequisites: [dedekind-zeta-function, ideal-class-group, field-discriminant]
+  mathlib: NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT
+- id: dirichlet-l-function
+  term:
+    en: Dirichlet L-function
+    vi: hàm L Dirichlet
+  forms:
+    en: [Dirichlet L-functions]
+    vi: [các hàm L Dirichlet]
+  home: T2/10-dedekind-zeta/06-dzet-l-functions
+  prerequisites: [dirichlet-series, dirichlet-character]
+  mathlib: DirichletCharacter.LFunction
+- id: dirichlet-density
+  term:
+    en: Dirichlet density
+    vi: mật độ Dirichlet
+  forms:
+    en: [Dirichlet densities]
+    vi: [các mật độ Dirichlet]
+  home: T2/10-dedekind-zeta/08-dzet-density
+  prerequisites: [dirichlet-series, prime-number]
+  mathlib: NumberField.Set.HasDirichletDensity

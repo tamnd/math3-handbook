@@ -1935,6 +1935,8 @@ symbols:
         meaning: the irreducible quotient L(lambda) of the Verma module of highest weight lambda
       - scope: A9/09-dynkin-classification
         meaning: the Lie algebra L(C) with the generators e_i, f_i, h_i and the Serre relations of a Cartan matrix C
+      - scope: T2/10-dedekind-zeta
+        meaning: the Dirichlet L-function of a character chi, as L(s, \chi)
       - scope: G7/08-divisors-riemann-roch
         meaning: the Riemann-Roch space L(D) of a divisor D on a curve, the rational functions f with div f + D >= 0, and 0
   - latex: 'U(.)'
@@ -2831,6 +2833,8 @@ symbols:
         meaning: the neighbourhood filter of a point x
       - meaning: the kernel of the AR(1) chain
         scope: P3/12-markov-processes
+      - scope: T2/10-dedekind-zeta
+        meaning: the product of the absolute values of the coordinates of a point of R^n, with a complex coordinate squared, so that it extends the norm of K
   - latex: '\Phi(.)'
     meaning: the distribution function of the standard normal distribution
     concept: standard-normal-distribution
@@ -5369,6 +5373,8 @@ symbols:
         scope: T4
       - meaning: the inertia group I_G(theta) of a character theta of a normal subgroup
         scope: A8/06-mackey-theory
+      - scope: T2/10-dedekind-zeta
+        meaning: the number of the ideals of norm at most X, in the ring of integers of K as I_K(X), or in an ideal class C as I_C(X)
   # C1 Numerical Analysis, Chapter 3
   - latex: 'f[.]'
     meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k
@@ -8215,6 +8221,8 @@ symbols:
         meaning: the speed a(g(x)) of the value that starts at x
       - scope: C6/02-sampling
         meaning: the sampling rate, the number of samples per unit of time
+      - scope: T2/10-dedekind-zeta
+        meaning: the cone in R^n that contains a generator of each principal ideal, up to roots of unity
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -9757,6 +9765,9 @@ symbols:
     meaning: the signed column sum of a tableau t, the sum of sign(q) q over the column group of t, as kappa_t
     concept: polytabloid
     volume: A8
+    local:
+      - scope: T2/10-dedekind-zeta
+        meaning: the density of the ideals of one class of a number field K, as \kappa_K
   - latex: '\operatorname{ht}(.)'
     meaning: the height of a border strip gamma, its number of rows minus one
     concept: border-strip
@@ -11444,6 +11455,22 @@ symbols:
     volume: T2
   - latex: 'E_1'
     meaning: the group of the units of norm 1 of a number field
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 10
+  - latex: '\zeta_{.}(.)'
+    meaning: the Dedekind zeta function of a number field K, as \zeta_K(s)
+    concept: dedekind-zeta-function
+    volume: T2
+  - latex: '\chi^*'
+    meaning: the primitive character that belongs to a Dirichlet character chi
+    concept: dirichlet-character
+    volume: T2
+  - latex: 'G_d(.)'
+    meaning: the Gauss sum of the character \chi_d at an integer k
+    volume: T2
+  - latex: '\Lambda_K(.)'
+    meaning: the completed Dedekind zeta function of a number field K
+    concept: dedekind-zeta-function
     volume: T2
   # G7 Algebraic Varieties, Chapter 8
   - latex: 'n_{.}(.)'
