@@ -11698,8 +11698,12 @@ symbols:
     meaning: 'the higher direct image functor of degree i of a continuous map f'
     volume: A10
   - latex: 'A^G'
-    meaning: 'the invariants of a G-module A, the elements that G fixes'
-    volume: A10
+    meaning: the ring of the invariants of a group G in a ring A
+    concept: quotient-variety
+    volume: G7
+    local:
+      - scope: A10
+        meaning: 'the invariants of a G-module A, the elements that G fixes'
   - latex: 'A_G'
     meaning: 'the coinvariants of a G-module A, its largest quotient on which G fixes every element'
     volume: A10
