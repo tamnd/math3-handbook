@@ -1,0 +1,12 @@
+key: langweil1954
+type: article
+authors: [Serge Lang, André Weil]
+title: Number of points of varieties in finite fields
+journal: American Journal of Mathematics
+volume: 76
+number: 4
+pages: 819-827
+year: 1954
+doi: 10.2307/2372655
+open: false
+note: Estimates the number of points of an irreducible projective variety over a finite field, with an error term that depends only on the dimensions and the degree.

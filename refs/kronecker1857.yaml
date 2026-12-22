@@ -1,0 +1,11 @@
+key: kronecker1857
+type: article
+authors: [Leopold Kronecker]
+title: Zwei Sätze über Gleichungen mit ganzzahligen Coefficienten
+journal: Journal für die reine und angewandte Mathematik
+volume: 53
+year: 1857
+pages: 173-175
+doi: 10.1515/crll.1857.53.173
+open: false
+note: In German. Two theorems on monic equations with integer coefficients. If all roots have absolute value 1, they are roots of unity. If all roots are real and between -2 and 2, they are values 2 cos(a) with a rational multiple a of a right angle.
