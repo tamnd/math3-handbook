@@ -159,7 +159,7 @@ def tones(S, cam, x, y):
     side = N @ e > 0
     N = np.where(side[..., None], N, -N)
     L = np.array(LIGHT) / np.linalg.norm(LIGHT)
-    b = np.clip(N @ (L[0] * cam.right + L[1] * cam.up + L[2] * e), 0, 0.9999)
+    b = np.clip(N @ (L[0] * cam.right + L[1] * cam.up + L[2] * e), 0.001, 0.999)   # not 0: a dark point is no hole
     v = np.where(side, 1 + BACK + FRONT * b, 1 + BACK * b)
     return np.where(np.isfinite(t), v, 0.0)
 
