@@ -38,6 +38,9 @@ $$ \Big| n \ln\Big(1 + \frac{c_n}{n}\Big) - c_n \Big| \le \frac{c_n^2}{n} \to 0 
 because $c_n$ is bounded. So $n \ln(1 + \frac{c_n}{n}) \to c$, and the exponential function is continuous.
 :::
 
+::: lean lem:clt-exp-limit
+:::
+
 The bound $|\ln(1 + y) - y| \le y^2$ for $|y| \le \frac12$ follows from the series $\ln(1 + y) - y = -\frac{y^2}{2} + \frac{y^3}{3} - \cdots$. Its terms after the first have the absolute values at most $\frac{y^2}{2}(|y| + |y|^2 + \cdots) \le \frac{y^2}{2}$.
 
 ## Two examples

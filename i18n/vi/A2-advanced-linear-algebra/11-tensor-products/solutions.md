@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A2-advanced-linear-algebra/11-tensor-products/solutions.md
-source_hash: "fe9dad9d"
+source_hash: "79df922f"
 translator: agent
 reviewed_by: ""
 ---
@@ -136,7 +136,7 @@ Ma trận $R \otimes R'$ có các khối $r_{ij} R'$, bằng không ở dưới 
 :::
 
 ::: solution exr:tp-strassen-speed
-Các con số phụ thuộc vào máy tính. Trên máy chủ của @fig:tp-strassen-speed, với ngưỡng cắt 64, điểm giao nằm giữa 1024 và 1536. Một ngưỡng cắt nhỏ hơn làm tích Strassen chậm hơn, vì phần lớn công việc hơn rơi vào các phép cộng những khối nhỏ; một ngưỡng cắt lớn hơn dời điểm giao xuống một chút, miễn là các khối tại ngưỡng cắt vẫn vừa trong bộ nhớ đệm. Cộng vào các ma trận cấp phát trước loại bỏ phần lớn việc cấp phát, và mức tăng tốc tại $n = 2048$ tiến gần hơn tới hệ số $(8/7)^5 \approx 1.95$ mà việc đếm phép nhân cho ra. Một báo cáo cẩn thận nêu rõ bộ xử lý, phiên bản Go, số lần chạy và cách đo thời gian (phép thử lấy kết quả tốt nhất trong ba lần).
+Các con số phụ thuộc vào máy tính. Trên máy chủ của @fig:tp-strassen-speed, với ngưỡng cắt 64, điểm giao nằm giữa 1024 và 1536. Một ngưỡng cắt nhỏ hơn làm tích Strassen chậm hơn, vì phần lớn công việc hơn rơi vào các phép cộng những khối nhỏ. Một ngưỡng cắt lớn hơn dời điểm giao xuống một chút, miễn là các khối tại ngưỡng cắt vẫn vừa trong bộ nhớ đệm. Cộng vào các ma trận cấp phát trước loại bỏ phần lớn việc cấp phát, và mức tăng tốc tại $n = 2048$ tiến gần hơn tới hệ số $(8/7)^5 \approx 1.95$ mà việc đếm phép nhân cho ra. Một báo cáo cẩn thận nêu rõ bộ xử lý, phiên bản Go, số lần chạy và cách đo thời gian (phép thử lấy kết quả tốt nhất trong ba lần).
 :::
 
 ::: solution exr:tp-lean-finrank

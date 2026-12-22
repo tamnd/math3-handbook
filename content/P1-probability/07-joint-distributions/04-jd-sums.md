@@ -14,6 +14,9 @@ $$ (f * g)(s) = \int_{-\infty}^{\infty} f(x) \, g(s - x) \, dx , \qquad s \in \m
 at each $s$ where the integral converges.
 :::
 
+::: lean def:jd-convolution
+:::
+
 The substitution $j \mapsto k - j$ shows that $p * q = q * p$, and the same holds for densities with $x \mapsto s - x$.
 
 ::: proposition prop:jd-convolution-pmf (The pmf of a sum)
@@ -44,6 +47,9 @@ $$ \mathbb{P}(X + Y = k) = \sum_{j=0}^{k} e^{-\lambda} \frac{\lambda^j}{j!} \, e
 by the binomial theorem. For $n$ variables use induction on $n$. The sum $S = X_1 + \cdots + X_{n-1}$ is a function of $(X_1, \ldots, X_{n-1})$, so it is independent of $X_n$ by @prop:jd-functions-independent. By induction $S \sim \operatorname{Poisson}(\lambda_1 + \cdots + \lambda_{n-1})$, and the case of two variables finishes the proof.
 :::
 
+::: lean thm:jd-poisson-sum
+:::
+
 In the same way, independent $\operatorname{Bin}(m, p)$ and $\operatorname{Bin}(n, p)$ variables add up to a $\operatorname{Bin}(m + n, p)$ variable (@exr:jd-binomial-sum).
 
 ## The density of a sum
@@ -61,6 +67,9 @@ $$ \mathbb{P}(X + Y \le t) = \int_{-\infty}^{\infty} f_X(x) \Big( \int_{-\infty}
 where we put $y = s - x$ in the inner integral, for fixed $x$. The integrand $f_X(x) f_Y(s - x)$ is at least 0, so we can exchange the order of the two integrals:
 $$ \mathbb{P}(X + Y \le t) = \int_{-\infty}^{t} \Big( \int_{-\infty}^{\infty} f_X(x) f_Y(s - x) \, dx \Big) ds = \int_{-\infty}^{t} (f_X * f_Y)(s) \, ds . $$
 This holds for each $t$, so $f_X * f_Y$ is a density of $X + Y$ (@def:density).
+:::
+
+::: lean thm:convolution-density
 :::
 
 ::: example ex:jd-uniform-sum (A worked example: the sum of two uniform numbers)

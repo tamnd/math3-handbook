@@ -12,7 +12,7 @@ The operator $\bar{\partial}$ is named after Dolbeault, who in 1953 built a coho
 
 ## Where it goes
 
-Chapter 4 completes the inner product of Section 3.7 to a Hilbert space, and finds a harmonic form in each cohomology class. This gives functions and differentials with given poles on every compact surface, so the hypothesis of @thm:sdf-degree falls away. Chapter 6 proves $\dim \Omega(X) = g$. Chapter 7 collects the periods of a basis of $\Omega(X)$ in a lattice in $\mathbb{C}^g$, as $\Lambda$ came from $dz$ on a torus.
+Chapter 4 completes the inner product of Section 3.7 to a Hilbert space, and finds a harmonic form in each cohomology class. This gives functions and differentials with given poles on every compact surface, so the hypothesis of @thm:sdf-degree falls away. Chapter 4 proves $\dim \Omega(X) = g$. Chapter 7 collects the periods of a basis of $\Omega(X)$ in a lattice in $\mathbb{C}^g$, as $\Lambda$ came from $dz$ on a torus.
 
 In Mathlib [@mathlib2026], the integral of a function round a circle is `circleIntegral`, with the notation `∮ z in C(c, R), f z`. The period of $dz/z$ in @exr:sdf-lean is `circleIntegral.integral_sub_inv_of_mem_ball`. Differential forms on a normed space have the exterior derivative `extDeriv`. We did not find differential forms on manifolds in it.
 

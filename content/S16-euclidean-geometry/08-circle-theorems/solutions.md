@@ -103,7 +103,7 @@ The triangles $ACD$ and $BDC$ have the common side $CD$, $\angle ACD = \angle BD
 :::
 
 ::: solution exr:cir-tangent-angle
-By @thm:cir-equal-tangents (c), the line $OP$ is the perpendicular bisector of $AB$; let it meet $AB$ at the midpoint $Y$. In the right triangle $OAP$ the angles at $O$ and $P$ are acute, so the foot $Y$ of the perpendicular from $A$ is between $O$ and $P$. (If it were not, one of the triangles $AYO$ and $AYP$ would have two angles of at least $90^\circ$, against @cor:pll-one-obtuse.) As $Y$ is between $A$ and $B$, it is inside both angles $\angle AOB$ and $\angle APB$, so
+By @thm:cir-equal-tangents (c), the line $OP$ is the perpendicular bisector of $AB$; let it meet $AB$ at the midpoint $Y$. In the right triangle $OAP$ the angles at $O$ and $P$ are acute, so the foot $Y$ of the perpendicular from $A$ is between $O$ and $P$. If it were not, one of the triangles $AYO$ and $AYP$ would have two angles of at least $90^\circ$, against @cor:pll-one-obtuse. As $Y$ is between $A$ and $B$, it is inside both angles $\angle AOB$ and $\angle APB$, so
 $$\angle AOB + \angle APB = (\angle AOY + \angle YOB) + (\angle APY + \angle YPB).$$
 In the right triangles $OAP$ and $OBP$ the acute angles add up to $90^\circ$ (@cor:pll-angle-facts), so $\angle AOP + \angle APO = 90^\circ$ and $\angle BOP + \angle BPO = 90^\circ$. The sum is $180^\circ$.
 

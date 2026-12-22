@@ -71,6 +71,9 @@ If $g$ is decreasing, $\{Y \le y\} = \{X \ge h(y)\}$, and the same steps give th
 The function $F_Y$ is continuous on $\mathbb{R}$: inside $J$ it is differentiable, and at an end point of $J$ it tends to 0 or 1 by the continuity of probability. It has a continuous derivative except at the at most two end points of $J$, so by the converse in @prop:rv-density-facts this derivative is a density of $Y$.
 :::
 
+::: lean thm:density-transform
+:::
+
 The factor $\lvert h'(y) \rvert$ is the stretch of the map. Where $g$ squeezes a long interval into a short one, the same probability sits on less length, so the density goes up. A good check of a result is that it integrates to 1.
 
 ::: example ex:rv-exponential-from-uniform (A worked example: exponential from uniform)

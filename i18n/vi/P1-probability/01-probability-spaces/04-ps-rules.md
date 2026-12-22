@@ -1,7 +1,7 @@
 ---
 title: Các hệ quả của tiên đề
 source: content/P1-probability/01-probability-spaces/04-ps-rules.md
-source_hash: "695af17e"
+source_hash: "1dc5df47"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ Các tập $B_n$ có cùng hợp với các tập $A_n$. Mỗi $B_n \subseteq A_
 Bây giờ tính cộng tính đếm được và tính đơn điệu (@thm:probability-properties, phần 3, với $B_n \subseteq A_n$) cho
 $$ \mathbb{P}\left(\bigcup_{n} A_n\right) = \mathbb{P}\left(\bigcup_{n} B_n\right) = \sum_{n} \mathbb{P}(B_n) \le \sum_{n} \mathbb{P}(A_n) . $$
 Với hữu hạn biến cố, ta đặt $A_k = \varnothing$ với mọi chỉ số sau chỉ số cuối cùng.
+:::
+
+::: lean thm:union-bound
 :::
 
 Phương pháp của chứng minh này, thay các biến cố bằng các mảnh rời nhau có cùng hợp, là công cụ chính của chương này. Ta dùng lại nó cho tính liên tục ở @sec:ps-continuity.

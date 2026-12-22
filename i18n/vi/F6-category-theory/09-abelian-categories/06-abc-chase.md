@@ -1,7 +1,7 @@
 ---
 title: Săn biểu đồ
 source: content/F6-category-theory/09-abelian-categories/06-abc-chase.md
-source_hash: "97555792"
+source_hash: "fd03b931"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ với các hàng khớp.
 Với phần 1, cho $x \in A_3$ với $a_3(x) = 0$. Khi đó $a_4(f_3(x)) = g_3(a_3(x)) = 0$, nên $f_3(x) = 0$ vì $a_4$ là đơn cấu. Theo tính khớp tại $A_3$, $x = f_2(y)$ với một $y \in A_2$ nào đó. Khi đó $g_2(a_2(y)) = a_3(f_2(y)) = 0$, nên theo tính khớp tại $B_2$, $a_2(y) = g_1(z')$ với một $z' \in B_1$ nào đó. Vì $a_1$ là toàn cấu, $z' = a_1(z)$ với một $z \in A_1$ nào đó. Khi đó $a_2(f_1(z)) = g_1(a_1(z)) = a_2(y)$, nên $f_1(z) = y$ vì $a_2$ là đơn cấu. Vậy $x = f_2(f_1(z)) = 0$, và $a_3$ là đơn cấu.
 
 Phần 2 là phép săn đối ngẫu, và @exr:abc-prove-five thực hiện nó. Phần 3 suy ra từ các phần 1 và 2, vì một đồng cấu môđun song ánh là một đẳng cấu.
+:::
+
+::: lean thm:abc-five
 :::
 
 @fig:abc-five cho thấy sáu bước của phép săn trong phần 1.
@@ -62,6 +65,9 @@ là khớp, trong đó các ánh xạ còn lại đến từ $i$, $p$, $i'$ và 
 Tính khớp tại $\ker c$: với $y \in \ker b$, ta có thể nâng $p(y)$ bằng $y$, và khi đó $b(y) = 0$ cho $x = 0$, nên $\delta(p(y)) = 0$. Ngược lại, cho $\delta(z) = 0$, nên $x = a(w)$ với một $w \in A$ nào đó. Khi đó $b(y - i(w)) = i'(x) - i'(a(w)) = 0$, nên $y - i(w) \in \ker b$, và $p(y - i(w)) = p(y) = z$.
 
 Tính khớp tại $\operatorname{coker} a$: lớp của $\delta(z)$ được gửi đến lớp của $i'(x) = b(y)$ trong $\operatorname{coker} b$, và lớp này bằng $0$. Ngược lại, cho $x \in A'$ với $i'(x) = b(y)$ với một $y \in B$ nào đó. Khi đó $c(p(y)) = p'(b(y)) = p'(i'(x)) = 0$, nên $z = p(y) \in \ker c$, và $\delta(z) = x + \operatorname{im} a$ theo định nghĩa. Tính khớp tại $\ker b$ và tại $\operatorname{coker} b$, cùng hai khẳng định cuối, là các phép săn cùng loại, và @exr:abc-prove-snake thực hiện chúng.
+:::
+
+::: lean thm:abc-snake
 :::
 
 @fig:abc-snake cho thấy cách dựng $\delta$, và một ví dụ trong đó $\delta$ là một đẳng cấu.

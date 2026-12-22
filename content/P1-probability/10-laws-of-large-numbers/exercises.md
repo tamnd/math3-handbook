@@ -117,6 +117,9 @@ example {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure
 Then explain in words how `MeasureTheory.tendstoInMeasure_of_tendsto_ae` turns this result into the weak law. The Mathlib theorem asks only for pairwise independence. Compare this with @thm:strong-law.
 :::
 
+::: lean exr:lln-lean-strong-law
+:::
+
 ::: exercise exr:lln-strong-law-details {level=3}
 Let $Y_1, Y_2, \ldots$ be i.i.d. with $\mathbb{E}[Y_i] = 0$, $\mathbb{E}[Y_i^2] = \sigma^2$ and $\mathbb{E}[Y_i^4] = K < \infty$, and let $T_n = Y_1 + \cdots + Y_n$.
 

@@ -1,7 +1,7 @@
 ---
 title: Biến ngẫu nhiên
 source: content/P1-probability/03-random-variables/01-rv-random-variables.md
-source_hash: "35d03054"
+source_hash: "f40f4edd"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,14 @@ Ta viết $\{X \in B\}$ cho tập $X^{-1}(B) = \{\omega \in \Omega : X(\omega) \
 Cho $(\Omega, \mathcal{F})$ là một không gian đo được. Một hàm $X : \Omega \to \mathbb{R}$ là một **hàm đo được** nếu $X^{-1}(B) \in \mathcal{F}$ với mọi tập Borel $B \in \mathcal{B}(\mathbb{R})$.
 :::
 
+::: lean def:rv-measurable-function
+:::
+
 ::: definition def:random-variable (Biến ngẫu nhiên)
 Cho $(\Omega, \mathcal{F}, \mathbb{P})$ là một không gian xác suất. Một **biến ngẫu nhiên** là một hàm đo được $X : \Omega \to \mathbb{R}$. Như vậy với mọi tập Borel $B$, $\{X \in B\}$ là một biến cố và $\mathbb{P}(X \in B)$ có nghĩa.
+:::
+
+::: lean def:random-variable
 :::
 
 Định nghĩa đòi hỏi điều kiện cho mọi tập Borel, và có rất nhiều tập Borel. Kết quả sau cho thấy chỉ cần các nửa đường thẳng $(-\infty, x]$ là đủ. Vậy điều kiện “$\{X \le x\}$ là một biến cố với mọi $x$” là điều kiện đúng đắn. Đó chính là điều kiện để các số $\mathbb{P}(X \le x)$ tồn tại, và từ nó suy ra mọi biến cố $\{X \in B\}$ khác.
@@ -69,6 +75,9 @@ Với giá trị lớn nhất, $\max(X, Y) \le x$ khi và chỉ khi $X \le x$ v�
 Với tổng, ta dùng điều kiện với dấu $<$ của @exr:rv-halflines-other. Ta khẳng định rằng
 $$ \{X + Y < x\} = \bigcup_{q \in \mathbb{Q}} \big(\{X < q\} \cap \{Y < x - q\}\big) . $$
 Nếu $X(\omega) < q$ và $Y(\omega) < x - q$ thì $X(\omega) + Y(\omega) < x$. Ngược lại, nếu $X(\omega) + Y(\omega) < x$ thì $X(\omega) < x - Y(\omega)$, và có một số hữu tỉ $q$ nằm giữa hai số này. Khi đó $X(\omega) < q$ và $Y(\omega) < x - q$. Hợp được lấy trên tập đếm được $\mathbb{Q}$, nên nó là một biến cố.
+:::
+
+::: lean prop:rv-sums
 :::
 
 Các tích, như $XY$ và $X^2$, cũng là biến ngẫu nhiên (@exr:rv-products), và $g(X)$ cũng vậy với mọi hàm $g$ liên tục hoặc đơn điệu (@sec:rv-transformations). Trong thực hành, mọi hàm của các biến ngẫu nhiên mà bạn viết ra được bằng các phép toán thông thường đều là biến ngẫu nhiên.
