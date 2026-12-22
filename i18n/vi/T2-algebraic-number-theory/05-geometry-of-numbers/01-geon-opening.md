@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một iđêan $\mathfrak{a}$ của $\mathcal{O}_K$ là iđêan chính khi và chỉ khi nó chứa một phần tử có chuẩn $\pm\operatorname{N}\mathfrak{a}$ (@prop:idfn-norm-principal). Mọi phần tử khác không khác của $\mathfrak{a}$ có chuẩn với giá trị tuyệt đối lớn hơn, là một bội của $\operatorname{N}\mathfrak{a}$. Vậy chuẩn nhỏ nhất trong $\mathfrak{a}$ cho biết $\mathfrak{a}$ cách một iđêan chính bao xa. Trong mục này ta tìm một chặn trên của nó bằng một hình vẽ.
+Một iđêan $\mathfrak{a}$ của $\mathcal{O}_K$ là iđêan chính khi và chỉ khi nó chứa một phần tử có chuẩn $\pm\operatorname{N}\mathfrak{a}$ (@prop:idfn-norm-principal). Mọi phần tử khác không khác của $\mathfrak{a}$ có chuẩn với giá trị tuyệt đối lớn hơn, là một bội của $\operatorname{N}\mathfrak{a}$. Vậy chuẩn nhỏ nhất trong $\mathfrak{a}$ cho biết $\mathfrak{a}$ cách một iđêan chính bao xa. Trong mục này ta tìm một cận trên của nó bằng một hình vẽ.
 
 ## Một iđêan là một dàn
 
@@ -30,7 +30,7 @@ A7 và @prop:idfn-class-bound xử lý các trường bậc hai ảo theo một 
 2. Với $K = \mathbb{Q}(\sqrt2)$, một phép nhúng không tạo thành mẫu nào, vì các số $a + b\sqrt2$ trù mật trên đường thẳng. Tất cả các phép nhúng cùng nhau cho một dàn trong $\mathbb{R}^n$ (@sec:geon-embedding).
 3. Khi đó chuẩn không còn là bình phương của một khoảng cách. Ta cần một vật lồi mà trên đó chuẩn nhỏ, và thể tích của nó (@sec:geon-bodies).
 
-Kết quả là @thm:geon-small-element, một chặn giống @eq:geon-opening-bound cho mọi trường số. Hệ quả đầu tiên của nó nói về trường chứ không phải về các iđêan của trường. Iđêan $\mathcal{O}_K$ có chuẩn $1$, và chuẩn của $\alpha \neq 0$ trong nó có giá trị tuyệt đối ít nhất là $1$. Vậy hằng số của trường không thể nhỏ hơn $1$, và điều này buộc biệt thức phải lớn.
+Kết quả là @thm:geon-small-element, một cận giống @eq:geon-opening-bound cho mọi trường số. Hệ quả đầu tiên của nó nói về trường chứ không phải về các iđêan của trường. Iđêan $\mathcal{O}_K$ có chuẩn $1$, và chuẩn của $\alpha \neq 0$ trong nó có giá trị tuyệt đối ít nhất là $1$. Vậy hằng số của trường không thể nhỏ hơn $1$, và điều này buộc biệt thức phải lớn.
 
 ::: check chk:geon-opening
 1. Iđêan $(3, 1 + \sqrt{-5})$ của $\mathbb{Z}[\sqrt{-5}]$ có chuẩn $3$. Tìm một phần tử khác $0$ có chuẩn nhỏ nhất trong nó.

@@ -490,6 +490,8 @@ symbols:
         meaning: the function cos(2 pi t|xi|) of xi, the factor of the position in the wave equation, as C_t
       - scope: T2/09-cyclotomic-fields
         meaning: the part of the ideal classes of order p on which \sigma_a is multiplication by a^i, as C_i
+      - scope: G7/10-grassmannians
+        meaning: 'the Schubert cell of a set I of pivot columns, as C_I'
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -757,6 +759,8 @@ symbols:
         meaning: 'the interpolation polynomial Q(x, y) of a list decoder'
       - scope: C6/04-filters
         meaning: 'the matrix of the normal equations for a filter design, the weighted integrals of cos(j omega) cos(k omega)'
+      - scope: G7/10-grassmannians
+        meaning: 'the quadratic form of the Klein quadric in the Plücker coordinates of a line'
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -850,6 +854,8 @@ symbols:
         meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
       - scope: T2/09-cyclotomic-fields
         meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
+      - scope: G7/10-grassmannians
+        meaning: 'a condition on lines in space in the Schubert calculus, as \sigma_1 for "meets a given line"'
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -2654,6 +2660,8 @@ symbols:
         meaning: the operator with the Fourier multiplier m, u -> F^{-1}(m hat u), as T_m
       - scope: P4/12-continuous-martingales
         meaning: 'the first time at which a path is at the level a or in the set A, as T_a and T_A'
+      - scope: G7/10-grassmannians
+        meaning: 'the line of the points [sa : ta] with a fixed vector a, a common transversal of three lines, as T_a'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -2999,6 +3007,8 @@ symbols:
         scope: D5/01-codes-channel
       - scope: A7/09-hilbert-samuel
         meaning: the degree of the Hilbert-Samuel polynomial of a module M
+      - scope: G7/10-grassmannians
+        meaning: 'the dimension of the Schubert cell C_I, the number of the pairs (i, j) with i in I, j not in I and i < j, as d(I)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -3237,6 +3247,8 @@ symbols:
         meaning: a base of a root system, the set of the simple roots
       - scope: C6/02-sampling
         meaning: the step of a uniform quantizer
+      - scope: G7/10-grassmannians
+        meaning: 'the determinant that decides whether four lines in space have exactly two common transversals'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -3874,6 +3886,8 @@ symbols:
         meaning: a Brownian motion, with the value B_t at the time t
       - scope: P4/11-brownian-paths
         meaning: a Brownian motion, with the value B_t at the time t
+      - scope: G7/10-grassmannians
+        meaning: 'the symmetric bilinear form of the Klein quadric, which is 0 for two lines that meet'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -4417,6 +4431,8 @@ symbols:
     local:
       - scope: F5/10-arithmetical-hierarchy
         meaning: the relations with n alternating blocks of quantifiers, the first universal, in front of a decidable relation
+      - scope: G7/10-grassmannians
+        meaning: 'the plane of the lines through a point a, as \Pi_a, or of the lines in a plane h, as \Pi_h'
   - latex: '\hat{0}'
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
@@ -4437,6 +4453,8 @@ symbols:
         meaning: the Minkowski functional of a set C, p_C(x) = inf of the t > 0 with x in tC
       - scope: P4/08-branching-processes
         meaning: the probability that an individual has k children
+      - scope: G7/10-grassmannians
+        meaning: 'a Plücker coordinate of a subspace, as p_I, or of a line, as p_{ij}'
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -8032,6 +8050,8 @@ symbols:
     local:
       - scope: A9
         meaning: the free Lie algebra on a set X; with an index m, its part of degree m
+      - scope: G7/10-grassmannians
+        meaning: 'the variety of the lines on a surface X, as \mathcal{L}(X)'
   # N6 Measure, Chapter 10
   - latex: 'L^1_{\mathrm{loc}}(\mathbb{R}^n)'
     meaning: the space of locally integrable functions on \mathbb{R}^n
@@ -11310,6 +11330,19 @@ symbols:
     meaning: the wave operator with speed 1, the second derivative in t minus the Laplacian in x
     concept: wave-equation
     volume: N9
+  # G7 Algebraic Varieties, Chapter 10
+  - latex: 'G_I'
+    meaning: the chart of a Grassmannian where the Plücker coordinate p_I is not 0
+    concept: grassmannian-variety
+    volume: G7
+  - latex: '\mathrm{Fl}(.)'
+    meaning: the variety of the chains of subspaces of given dimensions, as \mathrm{Fl}(1, 2; 4)
+    concept: flag-variety
+    volume: G7
+  - latex: 'X_I'
+    meaning: the Schubert variety of a set I of pivot columns, the closure of the cell C_I
+    concept: schubert-variety
+    volume: G7
   # T2 Algebraic Number Theory, Chapter 6
   - latex: 'h_K'
     meaning: the class number of a number field $K$, the order of $\operatorname{Cl}(K)$

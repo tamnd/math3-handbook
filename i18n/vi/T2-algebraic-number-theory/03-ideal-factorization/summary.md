@@ -9,7 +9,7 @@ reviewed_by: ""
 - $\mathcal{O}_K$ là một miền Dedekind, nên mọi iđêan khác không là tích của các nguyên tố của $K$ theo đúng một cách. Mỗi nguyên tố của $K$ chứa một số nguyên tố, và trường thặng dư của nó hữu hạn (@prop:idfn-primes).
 - Chứa là chia hết (@prop:idfn-divides). Tổng là ước chung lớn nhất, và giao là bội chung nhỏ nhất.
 - $\operatorname{N}\mathfrak{a}$ là số phần tử của $\mathcal{O}_K/\mathfrak{a}$ (@def:idfn-norm). Nó là giá trị tuyệt đối của định thức của một cơ sở (@prop:idfn-norm-determinant), nó là $\lvert\operatorname{N}(\alpha)\rvert$ với $\mathfrak{a} = (\alpha)$ (@prop:idfn-norm-principal), và nó có tính nhân (@thm:idfn-norm-multiplicative).
-- Chỉ có hữu hạn iđêan có chuẩn nhỏ hơn một chặn cho trước (@prop:idfn-finite).
+- Chỉ có hữu hạn iđêan có chuẩn nhỏ hơn một cận cho trước (@prop:idfn-finite).
 - Mỗi iđêan có một ma trận ở dạng chuẩn Hermite (@def:idfn-hermite). Tổng, tích, giao và thương là các phép rút gọn hàng (@alg:idfn-ideal). Trong một trường bậc hai có thể liệt kê mọi iđêan (@prop:idfn-quadratic-ideals).
 - $\operatorname{Cl}(K)$ là nhóm các iđêan modulo các iđêan chính, ở cuối một dãy khớp bắt đầu bằng các phần tử khả nghịch (@prop:idfn-exact). Nếu $\mathfrak{a}^m$ là iđêan chính và cấp của $\operatorname{Cl}(K)$ hữu hạn và nguyên tố cùng nhau với $m$, thì $\mathfrak{a}$ là iđêan chính (@lem:idfn-power-principal).
 - Với một trường bậc hai ảo, mỗi lớp có một iđêan có chuẩn nhiều nhất $\sqrt{\lvert d_K\rvert/3}$ (@prop:idfn-class-bound). Các nhóm lớp cho $-5$, $-13$ và $-26$ có các cấp $2$, $2$ và $6$.

@@ -1,5 +1,5 @@
 ---
-title: "Chặn Minkowski"
+title: "Cận Minkowski"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/07-geon-bound.md
 source_hash: "162c28f4"
 translator: agent
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Với một trường số $K$ có bậc $n$ và ký số $(r_1, r_2)$, đặt
 $$ M_K = \Bigl( \frac4\pi \Bigr)^{r_2}\frac{n!}{n^n}\sqrt{\lvert d_K \rvert} . $$ {#eq:geon-mk}
-Số này là **chặn Minkowski** của $K$. Nó chỉ phụ thuộc vào $n$, $r_2$ và $d_K$.
+Số này là **cận Minkowski** của $K$. Nó chỉ phụ thuộc vào $n$, $r_2$ và $d_K$.
 
 ::: theorem thm:geon-small-element (Một phần tử nhỏ trong mỗi iđêan)
 Mọi iđêan khác không $\mathfrak{a}$ của $\mathcal{O}_K$ chứa một phần tử $\alpha \neq 0$ với
@@ -25,9 +25,9 @@ $$ t^n = n!\,\Bigl( \frac4\pi \Bigr)^{r_2}\sqrt{\lvert d_K \rvert} \cdot \operat
 Vật này compact, lồi và đối xứng. Theo @cor:geon-compact, nó chứa $j_K(\alpha)$ với một $\alpha \neq 0$ nào đó trong $\mathfrak{a}$. Theo @eq:geon-norm và phần 2 của @lem:geon-volume, $\lvert\operatorname{N}(\alpha)\rvert \leq (t/n)^n = t^n/n^n$, và đây là $M_K\operatorname{N}\mathfrak{a}$.
 :::
 
-Thương $\lvert\operatorname{N}(\alpha)\rvert/\operatorname{N}\mathfrak{a}$ là một số nguyên dương. Vậy định lý nói rằng ta có thể làm cho số nguyên này nhiều nhất là $\lfloor M_K \rfloor$, với một chặn cho mọi iđêan của $K$. Đây là điều Chương 6 cần cho nhóm lớp.
+Thương $\lvert\operatorname{N}(\alpha)\rvert/\operatorname{N}\mathfrak{a}$ là một số nguyên dương. Vậy định lý nói rằng ta có thể làm cho số nguyên này nhiều nhất là $\lfloor M_K \rfloor$, với một cận cho mọi iđêan của $K$. Đây là điều Chương 6 cần cho nhóm lớp.
 
-::: algorithm alg:geon-bound (Chặn Minkowski)
+::: algorithm alg:geon-bound (Cận Minkowski)
 Đầu vào: bậc $n$, số $r_2$ và biệt thức $d_K$. Đầu ra: $M_K$ dưới dạng một số dấu phẩy động.
 
 ```go file=examples/T2/lattice/lattice.go region=bound
@@ -53,10 +53,10 @@ func Bound(n, r2 int, d int64) float64 {
 | $\mathbb{Q}(\sqrt{10})$ | $2$ | $0$ | $40$ | $3.162$ |
 | $\mathbb{Q}(\sqrt[3]2)$ | $3$ | $1$ | $-108$ | $2.940$ |
 
-Với $\mathbb{Q}(\sqrt{-5})$, đây là chặn @eq:geon-opening-bound thu được từ các đĩa. Với các trường bậc hai, $M_K$ là $\frac2\pi\sqrt{\lvert d_K \rvert}$ hoặc $\frac12\sqrt{d_K}$ (@fig:geon-bound). Một trường thực có hằng số tốt hơn.
+Với $\mathbb{Q}(\sqrt{-5})$, đây là cận @eq:geon-opening-bound thu được từ các đĩa. Với các trường bậc hai, $M_K$ là $\frac2\pi\sqrt{\lvert d_K \rvert}$ hoặc $\frac12\sqrt{d_K}$ (@fig:geon-bound). Một trường thực có hằng số tốt hơn.
 
 ::: figure fig:geon-bound {fig=t2-geon-bound width=0.85}
-Chặn Minkowski của các trường bậc hai với $\lvert d_K \rvert \leq 200$, mỗi trường một chấm. Đường cong trên là $\frac2\pi\sqrt{\lvert d \rvert}$ cho các trường ảo, và đường cong dưới là $\frac12\sqrt d$ cho các trường thực. Dưới đường thẳng $M_K = 2$, mọi iđêan khác không chứa một phần tử với $\lvert\operatorname{N}(\alpha)\rvert = \operatorname{N}\mathfrak{a}$, nên mọi iđêan là iđêan chính.
+Cận Minkowski của các trường bậc hai với $\lvert d_K \rvert \leq 200$, mỗi trường một chấm. Đường cong trên là $\frac2\pi\sqrt{\lvert d \rvert}$ cho các trường ảo, và đường cong dưới là $\frac12\sqrt d$ cho các trường thực. Dưới đường thẳng $M_K = 2$, mọi iđêan khác không chứa một phần tử với $\lvert\operatorname{N}(\alpha)\rvert = \operatorname{N}\mathfrak{a}$, nên mọi iđêan là iđêan chính.
 :::
 
 ::: example ex:geon-two-ideals (Hai iđêan)
