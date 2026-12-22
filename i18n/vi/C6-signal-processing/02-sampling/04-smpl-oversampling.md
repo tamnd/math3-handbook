@@ -10,7 +10,7 @@ Mẫu thật có những sai số nhỏ, và đôi khi một mẫu bị mất. �
 
 ## Điểm yếu của sinc
 
-Cho tốc độ bằng $1$, và cho mỗi mẫu có một sai số với độ lớn không quá $\varepsilon$. Tại một điểm $t$, chuỗi lấy mẫu thay đổi không quá $\varepsilon \sum_n |\operatorname{sinc}(t - n)|$. Nếu $t$ không nguyên thì $|\sin \pi(t - n)| = |\sin \pi t|$ với mọi $n$. Vậy tổng này là $\frac{|\sin \pi t|}{\pi} \sum_n \frac{1}{|t - n|} = \infty$. Tại $t = \frac12$, các số hạng có $|n| \le 10$ cho $2.75$, và các số hạng có $|n| \le 1000$ cho $5.65$. Nếu mỗi sai số là $\varepsilon$ mang dấu của $\operatorname{sinc}(\frac12 - n)$ thì các sai số cộng dồn lại mà không có chặn nào.
+Cho tốc độ bằng $1$, và cho mỗi mẫu có một sai số với độ lớn không quá $\varepsilon$. Tại một điểm $t$, chuỗi lấy mẫu thay đổi không quá $\varepsilon \sum_n |\operatorname{sinc}(t - n)|$. Nếu $t$ không nguyên thì $|\sin \pi(t - n)| = |\sin \pi t|$ với mọi $n$. Vậy tổng này là $\frac{|\sin \pi t|}{\pi} \sum_n \frac{1}{|t - n|} = \infty$. Tại $t = \frac12$, các số hạng có $|n| \le 10$ cho $2.75$, và các số hạng có $|n| \le 1000$ cho $5.65$. Nếu mỗi sai số là $\varepsilon$ mang dấu của $\operatorname{sinc}(\frac12 - n)$ thì các sai số cộng dồn lại mà không có cận nào.
 
 ::: definition def:smpl-oversampling (Lấy mẫu vượt mức)
 Cho $f$ có băng tần giới hạn trong $[-\frac W2, \frac W2]$. Lấy mẫu $f$ ở một tốc độ $F = \lambda W$ với $\lambda > 1$ là **lấy mẫu vượt mức** với thừa số $\lambda$.

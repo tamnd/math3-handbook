@@ -84,9 +84,9 @@ return q, u
 | $\lambda$ | 8 | 16 | 32 | 64 | 128 |
 | --- | --- | --- | --- | --- | --- |
 | sai số lớn nhất | 0.2126 | 0.0832 | 0.0264 | 0.0081 | 0.0051 |
-| chặn $C/\lambda$ | 0.6623 | 0.3311 | 0.1656 | 0.0828 | 0.0414 |
+| cận $C/\lambda$ | 0.6623 | 0.3311 | 0.1656 | 0.0828 | 0.0414 |
 
-Các sai số nằm dưới chặn khá xa, vì các trạng thái hay đổi dấu và phần lớn sai số triệt tiêu nhau.
+Các sai số nằm dưới cận khá xa, vì các trạng thái hay đổi dấu và phần lớn sai số triệt tiêu nhau.
 
 ::: figure fig:smpl-sigma-delta {fig=c6-smpl-sigma-delta width=0.95}
 (a) Hàm $f$ và các bit của các mẫu của nó tại $\lambda = 16$, vẽ bằng các chấm ở $1$ và $-1$. (b) Hàm đó (nét đứt) và các bit sau khi lọc (nét liền).

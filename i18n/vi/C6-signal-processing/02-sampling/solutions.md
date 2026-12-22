@@ -24,7 +24,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:smpl-oversampling
-1. Có. Các độ lớn $|\operatorname{sinc}(\frac n2)| = \frac{2}{\pi|n|}$ trên các $n$ lẻ có tổng vô hạn. Các sai số có độ lớn $\varepsilon$ mang dấu của $\operatorname{sinc}(\frac n2)$ cộng dồn lại mà không có chặn nào. Một $\hat g$ trơn hơn trong chứng minh của @thm:smpl-missing sửa được điều này.
+1. Có. Các độ lớn $|\operatorname{sinc}(\frac n2)| = \frac{2}{\pi|n|}$ trên các $n$ lẻ có tổng vô hạn. Các sai số có độ lớn $\varepsilon$ mang dấu của $\operatorname{sinc}(\frac n2)$ cộng dồn lại mà không có cận nào. Một $\hat g$ trơn hơn trong chứng minh của @thm:smpl-missing sửa được điều này.
 2. Với một $E$ vô hạn, hàm $V$ không còn là một đa thức sai khác một thừa số. Nó có thể bằng $0$ trên cả tập $\frac\pi\lambda < |\omega| \le \pi$ mà không cần $v = 0$. Chẳng hạn, cho $E$ là tập mọi số nguyên và $v$ là các mẫu của $f$.
 :::
 
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:smpl-sigma-delta
 1. Các bit là $1, 1, -1, 1, 1, 1, -1, 1$ với các trạng thái $-\frac12, -1, \frac12, 0$ rồi lại như thế một lần nữa. Trung bình là $\frac{6 - 2}{8} = \frac12$.
-2. Mỗi bước cộng $x[n] - q[n] \ge 1.1 - 1 = 0.1$ vào trạng thái. Vậy trạng thái tăng mãi mà không có chặn nào. Mỗi bước, một bit không trả được quá $1$.
+2. Mỗi bước cộng $x[n] - q[n] \ge 1.1 - 1 = 0.1$ vào trạng thái. Vậy trạng thái tăng mãi mà không có cận nào. Mỗi bước, một bit không trả được quá $1$.
 :::
 
 ::: answer chk:smpl-irregular
@@ -182,5 +182,5 @@ theorem smpl_sinc_int (n : ℤ) (hn : n ≠ 0) : Real.sinc (Real.pi * n) = 0 := 
   rw [Real.sinc_of_ne_zero h, mul_comm, Real.sin_int_mul_pi, zero_div]
 ```
 
-Mathlib chứng minh chặn thứ nhất từ $|\sin x| \le |x|$. Mệnh đề thứ ba dùng định nghĩa của `Real.sinc` ở ngoài $0$.
+Mathlib chứng minh cận thứ nhất từ $|\sin x| \le |x|$. Mệnh đề thứ ba dùng định nghĩa của `Real.sinc` ở ngoài $0$.
 :::
