@@ -34,7 +34,7 @@ Bài kiểm tra này kiểm tra cột mốc của cuốn sách: bạn có thể 
 
 ## Tiệm cận và nghịch đảo
 
-13. Các hợp thành của $n$ thành các phần 1 và 2 có hàm sinh $1/(1 - x - x^2)$. Tìm cực điểm trội của nó, và đưa ra một công thức tiệm cận cho số các hợp thành. Sau đó so sánh số $a_4$ các phân hoạch tập hợp có thứ tự của $[4]$ với ước lượng $n! / \bigl(2 (\log 2)^{n+1}\bigr)$. Cuối cùng, dùng chặn điểm yên ngựa cho $e^x$ để chứng minh rằng $n! \ge (n/e)^n$.
+13. Các hợp thành của $n$ thành các phần 1 và 2 có hàm sinh $1/(1 - x - x^2)$. Tìm cực điểm trội của nó, và đưa ra một công thức tiệm cận cho số các hợp thành. Sau đó so sánh số $a_4$ các phân hoạch tập hợp có thứ tự của $[4]$ với ước lượng $n! / \bigl(2 (\log 2)^{n+1}\bigr)$. Cuối cùng, dùng cận điểm yên ngựa cho $e^x$ để chứng minh rằng $n! \ge (n/e)^n$.
 14. Cho $T(x) = x \, (1 + T(x))^3$. Dùng công thức nghịch đảo Lagrange để tìm $[x^n] \, T$ và $[x^3] \, T^2$, và cho biết $[x^n] \, T$ đếm cái gì. Sau đó đếm các cây phẳng có hai nút với 3 con, một nút với 1 con, và không có nút nào khác có con.
 15. Dùng phương trình $T = x e^T$ và công thức nghịch đảo Lagrange để chứng minh lại công thức Cayley. Sau đó đếm các rừng có gốc trên $[5]$ với 2 cây, và các cây trên $[6]$ trong đó các đỉnh $1, \dots, 6$ có bậc lần lượt là $3, 2, 2, 1, 1, 1$.
 

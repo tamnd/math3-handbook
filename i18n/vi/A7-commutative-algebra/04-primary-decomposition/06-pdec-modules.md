@@ -1,7 +1,7 @@
 ---
 title: "Môđun"
 source: content/A7-commutative-algebra/04-primary-decomposition/06-pdec-modules.md
-source_hash: "1542000b"
+source_hash: "6f95b121"
 translator: agent
 reviewed_by: ""
 ---

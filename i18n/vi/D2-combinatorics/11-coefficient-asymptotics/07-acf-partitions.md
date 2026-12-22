@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các số phân hoạch $p(n)$ của Chương 5 tăng nhanh hơn mọi lũy thừa của $n$ và chậm hơn mọi $K^n$ với $K > 1$. Hàm sinh $P(z) = \prod_m 1/(1 - z^m)$ của chúng có bán kính 1, nên tốc độ tăng là 1, và mọi điểm của đường tròn đơn vị nơi có một $z^m = 1$ đều là một điểm kỳ dị. Các phương pháp của @sec:acf-poles và @sec:acf-singularity không áp dụng được. Chặn điểm yên ngựa của @sec:acf-saddle-bound đã cho chặn trên $\log p(n) \le \pi\sqrt{2n/3}$, và mục này chỉ ra rằng chặn đó có đúng bậc và đúng hằng số.
+Các số phân hoạch $p(n)$ của Chương 5 tăng nhanh hơn mọi lũy thừa của $n$ và chậm hơn mọi $K^n$ với $K > 1$. Hàm sinh $P(z) = \prod_m 1/(1 - z^m)$ của chúng có bán kính 1, nên tốc độ tăng là 1, và mọi điểm của đường tròn đơn vị nơi có một $z^m = 1$ đều là một điểm kỳ dị. Các phương pháp của @sec:acf-poles và @sec:acf-singularity không áp dụng được. Cận điểm yên ngựa của @sec:acf-saddle-bound đã cho chặn trên $\log p(n) \le \pi\sqrt{2n/3}$, và mục này chỉ ra rằng chặn đó có đúng bậc và đúng hằng số.
 
 ## Một chặn dưới
 
