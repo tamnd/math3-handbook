@@ -74,6 +74,15 @@ func Length(g Metric, corners []Point, n int) float64 {
 	return sum
 }
 
+// Revolution returns the metric (a + b cos v)^2 du^2 + b^2 dv^2 of the torus of
+// revolution with the radii a > b.
+func Revolution(a, b float64) Metric {
+	return func(p Point) (E, F, G float64) {
+		c := a + b*math.Cos(p[1])
+		return c * c, 0, b * b
+	}
+}
+
 // Curve samples the curve c on [a, b] at n + 1 points.
 func Curve(c func(t float64) Point, a, b float64, n int) []Point {
 	pts := make([]Point, n+1)
@@ -191,10 +200,11 @@ func Reduce(a, b Point) (Point, Point) {
 			a, b = b, a
 		}
 		m := math.Round(dot(a, b) / dot(a, a))
-		if m == 0 {
+		c := Point{b[0] - m*a[0], b[1] - m*a[1]}
+		if dot(c, c) >= dot(b, b) {
 			break
 		}
-		b = Point{b[0] - m*a[0], b[1] - m*a[1]}
+		b = c
 	}
 	if dot(a, b) < 0 {
 		b = Point{-b[0], -b[1]}
