@@ -36,10 +36,6 @@ Left: the closed points of $\operatorname{Spec}\mathbb{C}[x]$ are the complex nu
 
 The pictures hide two things. The generic point has no place in them. It is not at the side of the plane, since it lies in every nonempty open set. Also, the topology is not the one of the paper. A closed set other than the whole space is a finite set of closed points. So the closed points of the unit disk are dense in $\operatorname{Spec}\mathbb{C}[x]$, and no two nonempty open sets are disjoint.
 
-::: example ex:aff-real-values (Values of a real polynomial)
-Take $f = x^3 + x$ in $\mathbb{R}[x]$. At the point $(x - a)$ its value is $a^3 + a \in \mathbb{R}$. At the point $(x^2 + 1)$ its value is the class of $x(x^2 + 1)$ in $\mathbb{R}[x]/(x^2 + 1)$, and this is $0$. So $f$ has two zeros on the line over $\mathbb{R}$, the points $(x)$ and $(x^2 + 1)$, and the degrees of their residue fields are $1$ and $2$. Their sum is the degree of $f$. In G7 we needed $\mathbb{C}$ to have three zeros. Here the point $(x^2 + 1)$ keeps the two missing roots, but it does not say which root is $i$. At the point $(x^2 - 2x + 2)$ we have $x^2 = 2x - 2$, so $x^3 = 2x^2 - 2x = 2x - 4$, and $f$ has the value $3x - 4 \ne 0$.
-:::
-
 ## The affine line over the integers
 
 The space $\operatorname{Spec}\mathbb{Z}[x]$ is the **affine line over the integers**. By @exr:prsp-dim-zx it has four kinds of points. In the table $p$ is a prime number, $f \in \mathbb{Z}[x]$ is a primitive irreducible polynomial of positive degree, and $g \in \mathbb{Z}[x]$ is monic with an irreducible reduction $\bar g$ modulo $p$.

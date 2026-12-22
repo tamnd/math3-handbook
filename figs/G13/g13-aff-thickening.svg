@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357pt" height="136.78pt" viewBox="0 0 357 136.78">
-<!-- figure g13-aff-thickening from figs/G13/g13-aff-thickening.py, function thickening; no label -->
-<metadata id="m3-figure">{"name": "g13-aff-thickening", "source": "figs/G13/g13-aff-thickening.py", "function": "thickening", "labels": [], "sha256": "2e1cb85ce283d8568f92ec23760bf6d18a3b922a23fe40976d0379075d04a549", "alt": "Left, three lines, each with a point at the origin. The first point is alone, with the ring k. The second carries a short bar, with the ring k[x]/(x^2). The third carries a longer bar, with the ring k[x]/(x^3). Right, the plane with a point p, a small shaded disk around it, and three arrows from p in different directions."}</metadata>
+<!-- figure g13-aff-thickening from figs/G13/g13-aff-thickening.py, function thickening; fig:aff-thickening -->
+<metadata id="m3-figure">{"name": "g13-aff-thickening", "source": "figs/G13/g13-aff-thickening.py", "function": "thickening", "labels": ["fig:aff-thickening"], "sha256": "0745ac7ac16c8a032fda72cfbc3a653067f19b690087c4bdef61cff5155250c3", "alt": "Left, three lines, each with a point at the origin. The first point is alone, with the ring k. The second carries a short bar, with the ring k[x]/(x^2). The third carries a longer bar, with the ring k[x]/(x^3). Right, the plane with a point p, a small shaded disk around it, and three arrows from p in different directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,7 +124,7 @@
 <path fill="#6e962c" stroke-width="0.889" stroke="#6e962c" stroke-miterlimit="10" d="M 3.96 0 L 1.48 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(-0.665, -0.745, -0.745, 0.665, 253.912, 32.01)"/>
 <path fill="#1f2328" d="M 280 59.36 C 280 58.42 279.25 57.67 278.31 57.67 C 277.38 57.67 276.62 58.42 276.62 59.36 C 276.62 60.29 277.38 61.05 278.31 61.05 C 279.25 61.05 280 60.29 280 59.36 Z M 280 59.36 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="275.772" y="74.387"/>
+<use xlink:href="#glyph-0-7" x="275.772" y="84.434"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-8" x="205.941" y="13.056"/>

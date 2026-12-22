@@ -86,7 +86,7 @@ func Glue[E any](R Euclid[E], m E, a, f []E) (b E, N int, err error) {
 	A := quotient[E]{R, m}
 	limit := maxPower
 	if R.IsZero(m) {
-		limit = 0 // A is a domain, so a power of f_i f_j does not help
+		limit = 1 // A is a domain, so a power of f_i f_j helps only when it is 0
 	}
 	// region glue
 	for N = 0; !A.agree(a, f, N); N++ { // (f_i f_j)^N (a_i f_j - a_j f_i) = 0 for all i, j

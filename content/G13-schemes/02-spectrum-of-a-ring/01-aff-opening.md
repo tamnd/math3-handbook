@@ -14,12 +14,6 @@ Sums and products of numbers give sums and products of values, because $\mathbb{
 
 A polynomial $f$ has a zero of order $m$ at $a$ when $(t - a)^m$ divides $f$ and $(t - a)^{m + 1}$ does not. In the same way $90$ has a zero of order $2$ at the prime $3$. The value of $90$ at $3$ cannot show this. The class of $90$ in $\mathbb{Z}/9$ is also $0$, and its class in $\mathbb{Z}/27$ is $9 \ne 0$. So the finer rings $\mathbb{Z}/3^m$ hold what the value forgets, as the ring $k[x]/(x^2)$ did in @sec:lrs-opening.
 
-::: example ex:aff-digits (Digits are Taylor coefficients)
-The expansion of a polynomial at $a$ is $f = c_0 + c_1(t - a) + c_2(t - a)^2 + \dots$, where $c_0 = f(a)$ and the classes of $f$ modulo $(t - a)^m$ are the partial sums. For a number $n \ge 0$ and a prime $p$, this is the expansion in base $p$. For $p = 3$,
-$$ 90 = 0 + 0 \cdot 3 + 1 \cdot 3^2 + 0 \cdot 3^3 + 1 \cdot 3^4 , $$
-and the first digit that is not $0$ belongs to $3^2$, because the order of the zero is $2$. The likeness has a limit. The Taylor coefficients of $f + g$ are the sums of the coefficients. The digits of $m + n$ are not the sums of the digits, because of the carries. The integers modulo $9$ contain no copy of the field $\mathbb{F}_3$, and $k[x]/(x^2)$ contains a copy of $k$.
-:::
-
 ## Poles
 
 A rational function such as $(t - 7)/(t - 2)^2(t - 3)$ is a function outside its poles $2$ and $3$. The rational number
@@ -41,5 +35,4 @@ There is one more point. The field $\mathbb{Q}$ is a field of values too: the ho
 1. Find the zeros of $100$ with their orders, and the values of $100$ at $3$ and at $7$.
 2. Find the zeros and the poles of $45/14$, with their orders, and the value at $11$.
 3. Two numbers have the same values at $2$, $3$ and $5$. What can you say about them? What can you say if they have the same values at all primes?
-4. Find the first three digits of $90$ in base $2$. What do they say about the order of the zero at $2$?
 :::

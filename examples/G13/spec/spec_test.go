@@ -114,6 +114,9 @@ func TestGlueAll(t *testing.T) {
 			}
 		}
 	}
+	if b, N, err := Glue(Int{}, 0, []int{3, 5}, []int{1, 0}); b != 3 || N != 1 || err != nil { // D(0) is empty
+		t.Errorf("an empty set in the cover: %d, N = %d, %v", b, N, err)
+	}
 	if b, _, err := Glue(Int{}, 1, nil, nil); b != 0 || err != nil {
 		t.Errorf("the zero ring: %d, %v", b, err)
 	}

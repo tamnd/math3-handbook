@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.06pt" height="188.14pt" viewBox="0 0 378.06 188.14">
-<!-- figure g13-aff-zx from figs/G13/g13-aff-zx.py, function zx; no label -->
-<metadata id="m3-figure">{"name": "g13-aff-zx", "source": "figs/G13/g13-aff-zx.py", "function": "zx", "labels": [], "sha256": "b029070795cec505ba9e42f1d374b682056471408a4c281e81dbaed5170eb46d", "alt": "A horizontal line, Spec Z, with the points 2, 3, 5 and 7 and at the left the point (0). Over each prime p a vertical line with p small dots, the points (p, x - r). A curve with two branches is x^2 + 1 = 0. It has one point with a ring around it over 2, one large hollow point over 3 and over 7, and two points over 5, r = 2 and r = 3. Small squares mark the zeros of 2x - 1: r = 2 over 3, r = 3 over 5 and r = 4 over 7, and none over 2. Over (0) stands a dashed line with a point for (x^2 + 1)."}</metadata>
+<!-- figure g13-aff-zx from figs/G13/g13-aff-zx.py, function zx; fig:aff-zx -->
+<metadata id="m3-figure">{"name": "g13-aff-zx", "source": "figs/G13/g13-aff-zx.py", "function": "zx", "labels": ["fig:aff-zx"], "sha256": "f8063623c585787449c0b62eeb4e407d8927c72ee992d57651304a5bc85a56fa", "alt": "A horizontal line, Spec Z, with the points 2, 3, 5 and 7 and at the left the point (0). Over each prime p a vertical line with p small dots, the points (p, x - r). A curve with two branches is x^2 + 1 = 0. It has one point with a ring around it over 2, one large hollow point over 3 and over 7, and two points over 5, r = 2 and r = 3. Small squares mark the zeros of 2x - 1: r = 2 over 3, r = 3 over 5 and r = 4 over 7, and none over 2. Over (0) stands a dashed line with a point for (x^2 + 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -206,13 +206,13 @@
 <use xlink:href="#glyph-3-0" x="98.661" y="13.453"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="76.887" y="85.427"/>
+<use xlink:href="#glyph-4-0" x="69.945" y="85.427"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-1" x="81.448" y="85.427"/>
+<use xlink:href="#glyph-4-1" x="74.506" y="85.427"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-2" x="87.876" y="85.427"/>
+<use xlink:href="#glyph-4-2" x="80.935" y="85.427"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-10" x="163.498" y="181.387"/>
@@ -245,22 +245,22 @@
 <use xlink:href="#glyph-3-2" x="238.509" y="13.408"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="244.232" y="98.64"/>
+<use xlink:href="#glyph-4-0" x="243.019" y="110.294"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-1" x="248.793" y="98.64"/>
+<use xlink:href="#glyph-4-1" x="247.58" y="110.294"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-3" x="255.222" y="98.64"/>
+<use xlink:href="#glyph-4-3" x="254.009" y="110.294"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="244.232" y="72.228"/>
+<use xlink:href="#glyph-4-0" x="243.019" y="60.574"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-1" x="248.793" y="72.228"/>
+<use xlink:href="#glyph-4-1" x="247.58" y="60.574"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-4" x="255.222" y="72.228"/>
+<use xlink:href="#glyph-4-4" x="254.009" y="60.574"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-12" x="303.317" y="181.419"/>

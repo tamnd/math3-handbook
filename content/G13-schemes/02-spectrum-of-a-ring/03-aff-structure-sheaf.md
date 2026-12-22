@@ -50,16 +50,6 @@ $$ \frac{x}{1 - y} = \frac{1 + y}{x} \in A_{x(1 - y)} . $$
 The second formula seems to have a pole at the point $(0, -1)$. But there $1 - y$ has the value $2$. If $1 + 1 \ne 0$ in $k$, the first formula shows that $s$ is defined at $(0, -1)$ and has the value $0$. For $k = \mathbb{R}$ the number $s$ is the place where the line through $q$ and $(x, y)$ meets the $x$-axis.
 :::
 
-In this example one fraction describes the function on its whole domain. This does not always happen, and so we need gluing.
-
-::: example ex:aff-no-denominator (A function without a common formula)
-Let $k$ be a field, and let $A$ be the subring of the polynomial ring $B = k[a, b, c, d]$ that is generated over $k$ by
-$$ x = ac , \quad y = bc , \quad u = ad , \quad v = bd . $$
-Then $xv = abcd = yu$. On $D(x)$ we have the function $u/x$, and on $D(y)$ we have the function $v/y$. On $D(x) \cap D(y) = D(xy)$ they are equal, since $xv = yu$. If functions glue, there is one function $s$ on $U = D(x) \cup D(y)$.
-
-There is no formula $s = h/g$ with $h, g \in A$ such that $g$ has no zero on $U$. If $g$ were such an element, then by @lem:aff-basic-inclusion $g$ would divide a power of $x = ac$ and a power of $y = bc$, in $A$ and so in $B$. By unique factorization in $B$, $g$ is a constant times a power $c^j$. All generators of $A$ have the same degree in $a, b$ as in $c, d$, so all monomials in elements of $A$ have this property. Hence $j = 0$ and $g$ is a constant. Then $s \in A$. But $s = u/x = d/c$ in the field of fractions of $B$, and this is not a polynomial.
-:::
-
 ## Fractions that agree glue
 
 We come to the main theorem of the section. First a case with numbers. The integers $6$, $10$ and $15$ have no common prime factor, so the sets $D(6)$, $D(10)$ and $D(15)$ cover $\operatorname{Spec}\mathbb{Z}$. The relation
@@ -118,7 +108,7 @@ Let $A$ be a ring and $X = \operatorname{Spec} A$.
 The ring $A_{\mathfrak{p}}$ is local with the maximal ideal $\mathfrak{p}A_{\mathfrak{p}}$ (@prop:lclz-local). Its residue field is $\kappa(x)$, and the class of the germ of $f \in A$ in it is $f(x)$.
 :::
 
-The same proof works for a module. With $M(U)$ in place of $\mathcal{O}(U)$ it gives a sheaf of abelian groups on $X$ with the values $M_f$ on the sets $D(f)$ and with the stalks $M_{\mathfrak{p}}$. Chapter 8 studies these sheaves.
+The same proof works for a module. With $M(U)$ in place of $\mathcal{O}(U)$ it gives a sheaf of abelian groups on $X$ with the values $M_f$ on the sets $D(f)$ and with the stalks $M_{\mathfrak{p}}$. Chapter 8 studies these sheaves. For the ring of an affine variety, the equation $\Gamma(X, \mathcal{O}_X) = A$ is @thm:mrat-affine-regular of G7: a function that is regular at every point is a polynomial.
 
 ::: definition def:aff-affine-scheme (Structure sheaf and affine scheme)
 The sheaf $\mathcal{O}_X$ of @thm:aff-structure-sheaf is the **structure sheaf of a spectrum** $X = \operatorname{Spec} A$. From now on $\operatorname{Spec} A$ means the locally ringed space $(\operatorname{Spec} A, \mathcal{O}_{\operatorname{Spec} A})$. An **affine scheme** is a locally ringed space that is isomorphic to $\operatorname{Spec} A$ for some ring $A$. A *morphism of affine schemes* is a morphism of locally ringed spaces.
@@ -140,23 +130,8 @@ The sets $D(g)$ with $D(g) \subseteq D(f)$ form a basis of $D(f)$ that is closed
 Every nonempty open set of $\operatorname{Spec}\mathbb{Z}$ leaves out a finite set of primes $p_1, \dots, p_r$, so it is $D(n)$ for $n = p_1 \cdots p_r$. Its functions are the fractions $a/n^m$. For $n = 6$ we find the ring $\mathbb{Z}[1/6]$ of @sec:aff-opening, which contains $7/12$. The stalk at $(p)$ is the ring $\mathbb{Z}_{(p)}$ of the fractions without $p$ in the denominator. The stalk at $(0)$ is $\mathbb{Q}$, since every nonzero denominator is allowed on some open set.
 :::
 
-If $A$ is an integral domain, all rings of functions lie in one field, and the abstract sheaf becomes concrete.
-
-::: proposition prop:aff-domain (Functions on the spectrum of a domain)
-Let $A$ be an integral domain with field of fractions $K$, let $X = \operatorname{Spec} A$, and let $U \subseteq X$ be open and not empty. The restriction maps to the stalk $K$ at the generic point are injective, and with them
-$$ \mathcal{O}_X(U) = \bigcap_{x \in U} \mathcal{O}_{X,x} \subseteq K . $$ {#eq:aff-domain}
-:::
-
-::: proof
-The point $\eta$ of the prime $(0)$ is in each nonempty open set, and $\mathcal{O}_{X,\eta} = A_{(0)} = K$. If $f \ne 0$, then $A_f \to K$ is injective. Let $s \in \mathcal{O}_X(U)$ have the germ $0$ at $\eta$. Then for each $D(f) \subseteq U$ with $f \ne 0$ the restriction of $s$ to $D(f)$ is $0$, and these sets cover $U$. So $s = 0$. The germ of $s$ at $\eta$ comes from its germ at each $x \in U$, so it lies in $A_{\mathfrak{p}_x} \subseteq K$.
-
-Conversely, let $c \in K$ lie in $A_{\mathfrak{p}_x}$ for all $x \in U$. For each $x \in U$ write $c = a/g$ with $g \notin \mathfrak{p}_x$, and choose $D(f) \subseteq U$ with $x \in D(f)$. On $D(fg)$ the fraction $a/g$ is a function with the image $c$ in $K$. So $U$ is covered by open sets on which $c$ is a function. On the overlaps two of these functions have the same image $c$ in $K$, so they are equal. By the sheaf condition they glue to a function on $U$ with the image $c$.
-:::
-
-For $U = X$ we get back the equation $A = \bigcap_{\mathfrak{p}} A_{\mathfrak{p}}$. So a rational function on an affine scheme that is defined at each point is an element of the ring. For affine varieties this is @thm:mrat-affine-regular of G7: a function that is regular at every point is a polynomial function.
-
 ::: pitfall pit:aff-section-formula (A function on an open set need not be a fraction)
-On $D(f)$ each function is one fraction $a/f^n$. On another open set $U$ a function is a family of fractions on a cover of $U$ by basic open sets. @ex:aff-no-denominator shows that one fraction can fail to be enough, and in @sec:aff-gallery we will see an open set $U$ on which there are fewer functions than you may expect. Also, $\mathcal{O}_X(U)$ is not the localization of $A$ at the elements without a zero on $U$. That rule is right on the basis, and it is wrong for $U = D(x) \cup D(y)$ in @ex:aff-no-denominator.
+On $D(f)$ each function is one fraction $a/f^n$. On another open set $U$ a function is a family of fractions on a cover of $U$ by basic open sets, equal on the overlaps. So do not describe $\mathcal{O}_X(U)$ by fractions before you have found a cover. In @sec:aff-gallery the open set $D(x) \cup D(y)$ of a plane has fewer functions than you may expect.
 :::
 
 ::: check chk:aff-structure-sheaf

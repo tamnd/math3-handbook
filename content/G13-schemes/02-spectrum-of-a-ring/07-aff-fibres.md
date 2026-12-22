@@ -49,26 +49,16 @@ The ring $F = B \otimes_A \kappa(y)$ is a vector space of dimension $n$ over $\k
 
 For $\mathbb{Z}[i]$ we have $n = 2$. So a fibre is of one of three kinds: two points with $e = 1$ and degree $1$, one point with $e = 1$ and degree $2$, or one point with $e = 2$ and degree $1$. By @prop:ufd-gaussian-mod-p and @thm:ufd-gaussian-primes the first kind occurs for $p \equiv 1$ modulo $4$, the second for $p \equiv 3$ modulo $4$, and the third only for $p = 2$. The next section counts the same points with a program that knows nothing about Gaussian integers.
 
-::: example ex:aff-squaring-fibres (The fibres of the squaring map)
-Let $k$ be a field and $k[t] \to k[x]$, $t \mapsto x^2$. The $k[t]$-module $k[x]$ is free with the basis $1, x$, so $n = 2$. Over $t = c$ with $c \in k$ the ring is $k[x]/(x^2 - c)$, one of the four cases of @ex:lrs-parabola: two points, a double point, or one point of degree $2$. Over the generic point the ring is $k(x)$ as an algebra over $k(t)$ with $t = x^2$, one point of degree $2$.
-
-If $1 + 1 = 0$ in $k$ and $k$ is algebraically closed, then $x^2 - c = (x - \sqrt{c})^2$. So each fibre over a closed point is a double point. The map is a bijection on closed points, and it is even a homeomorphism. It is not an isomorphism, since $x$ is not a polynomial in $x^2$. The fibres show this at each point, and the map of sets does not show it anywhere.
-:::
-
 ## When fibres are empty or jump
 
 The proposition needs that $B$ is free. Otherwise the number in @eq:aff-degree can change from fibre to fibre.
 
 ::: example ex:aff-half-fibres (A curve that misses a point)
-Let $B = \mathbb{Z}[x]/(2x - 1)$. Since $x$ is an inverse of $2$, this ring is $\mathbb{Z}[1/2]$ (@prop:lclz-away-quotient), and $\operatorname{Spec} B \to \operatorname{Spec}\mathbb{Z}$ is the inclusion of the open set $D(2)$. Over an odd prime $p$ the fibre has the ring $\mathbb{F}_p$, one point. Over $2$ the ring is $\mathbb{F}_2[x]/(-1) = 0$, so the fibre is the empty scheme. This agrees with @ex:aff-half. So $\operatorname{Spec} B$ is a closed subset of the affine line over $\mathbb{Z}$, and its image in $\operatorname{Spec}\mathbb{Z}$ is not closed. A finitely generated abelian group in which only $0$ has finite order is free. For a free group all fibres have the same dimension by @prop:aff-fibre-degree. So $\mathbb{Z}[1/2]$ is not finitely generated as a group.
+Let $B = \mathbb{Z}[x]/(2x - 1)$. Since $x$ is an inverse of $2$, this ring is $\mathbb{Z}[1/2]$ (@prop:lclz-away-quotient), and $\operatorname{Spec} B \to \operatorname{Spec}\mathbb{Z}$ is the inclusion of the open set $D(2)$. Over an odd prime $p$ the fibre has the ring $\mathbb{F}_p$, one point. Over $2$ the ring is $\mathbb{F}_2[x]/(-1) = 0$, so the fibre is the empty scheme. This agrees with @ex:aff-half. So $\operatorname{Spec} B$ is a closed subset of the affine line over $\mathbb{Z}$, and its image in $\operatorname{Spec}\mathbb{Z}$ is not closed.
 :::
 
 ::: example ex:aff-jump (A fibre that is a whole line)
 Let $B = k[t, x]/(tx)$ over $k[t]$. Over $t = c$ with $c \ne 0$ the ring is $k[x]/(cx) = k$, one point. Over $t = 0$ the ring is $k[x]$, a whole line. The space $\operatorname{Spec} B$ consists of the two axes $t = 0$ and $x = 0$ of the plane, and the first axis lies over one point. Chapter 11 studies the condition of flatness, which forbids such jumps.
-:::
-
-::: pitfall pit:aff-fibre-nilpotent (A reduced ring can have a fibre with nilpotents)
-The ring $\mathbb{Z}[i]$ is an integral domain, and the ring of its fibre over $2$ is $\mathbb{F}_2[\varepsilon]$. If you compute the fibre as a set, you find one point over $2$ and one point over $3$, and you do not see a difference. The ring shows it: over $3$ the sum @eq:aff-degree is $1 \cdot 2$, and over $2$ it is $2 \cdot 1$. So write down the ring $B \otimes_A \kappa(y)$ first, and find its primes after that.
 :::
 
 ::: check chk:aff-fibres

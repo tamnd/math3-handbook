@@ -9,7 +9,7 @@ In G7 a morphism from a variety $X$ to $\mathbb{A}^n$ is the same as $n$ regular
 ::: example ex:aff-squaring (The squaring map)
 Let $\varphi : \mathbb{C}[t] \to \mathbb{C}[x]$ be the homomorphism of $\mathbb{C}$-algebras with $\varphi(t) = x^2$. A polynomial $g(t)$ goes to $g(x^2)$. The prime $(x - a)$ goes to $\{ g : g(a^2) = 0 \} = (t - a^2)$. So on closed points the map is $a \mapsto a^2$, and a function $g$ is carried back to $g(x^2)$, its composite with the squaring map. The generic point goes to the generic point, since $\varphi$ is injective.
 
-Now replace $\mathbb{C}[t] \to \mathbb{C}[x]$ by $\mathbb{Z} \to \mathbb{Z}[i]$. The prime $(2 + i)$ goes to $(2 + i) \cap \mathbb{Z} = (5)$, because $5 = (2 + i)(2 - i)$ is in it and $1$ is not. The number $n \in \mathbb{Z}$ is carried back to $n \in \mathbb{Z}[i]$. Its value at $(5)$ is in $\mathbb{F}_5$, and its value at $(2 + i)$ is in $\mathbb{Z}[i]/(2 + i) \cong \mathbb{F}_5$.
+The homomorphism $\mathbb{Z} \to \mathbb{Z}[i]$ behaves in the same way. The prime $(2 + i)$ goes to $(2 + i) \cap \mathbb{Z} = (5)$, and the function $n$ is carried back to $n$. Both residue fields are $\mathbb{F}_5$.
 :::
 
 In the reversed direction every arrow of rings gives an arrow of spaces (@fig:aff-duality). The theorem says that this gives all morphisms, and that the source can be any locally ringed space.
@@ -88,13 +88,10 @@ Let $X$ be a locally ringed space.
 
 1. A homomorphism $\mathbb{Z}[t] \to B$ is given by the image of $t$, which can be any element. So the morphisms $X \to \operatorname{Spec}\mathbb{Z}[t]$ are the global functions on $X$. This is the reason why we call $\operatorname{Spec}\mathbb{Z}[t]$ a line.
 2. The morphisms from $X$ to $\operatorname{Spec}\mathbb{Z}[x, y]/(x^2 + y^2 - 1)$ are the pairs $(a, b)$ of functions on $X$ with $a^2 + b^2 = 1$. For $X = \operatorname{Spec}\mathbb{F}_5$ there are four such pairs, $(0, \pm 1)$ and $(\pm 1, 0)$. For $X = \operatorname{Spec}\mathbb{Q}$ one of them is $(3/5, 4/5)$.
-3. The point $(3/5, 4/5)$ is not a morphism from $\operatorname{Spec}\mathbb{Z}$, but it is one from $D(5) = \operatorname{Spec}\mathbb{Z}[1/5]$. At each prime $p \ne 5$ it has a value, the point $(3/5, 4/5)$ of the circle over $\mathbb{F}_p$. For $p = 7$ we have $1/5 = 3$, so the value is $(2, 5)$, and $4 + 25 = 29 = 1$ in $\mathbb{F}_7$.
 :::
 
 ::: example ex:aff-field-points (Maps from the spectrum of a field)
 Let $K$ be a field. A morphism $\operatorname{Spec} K \to \operatorname{Spec} A$ is a homomorphism $\varphi : A \to K$. Its image is the point $x$ with $\mathfrak{p}_x = \ker\varphi$. Then $\varphi$ is the composite of $A \to \kappa(x)$ and a homomorphism of fields $\kappa(x) \to K$, which is determined by $\varphi$. So the morphisms from $\operatorname{Spec} K$ are the pairs of a point $x$ and an embedding $\kappa(x) \to K$.
-
-For $A = \mathbb{R}[x]$ and $K = \mathbb{C}$, let us count only the homomorphisms that are the inclusion on $\mathbb{R}$. Over a real point $(x - a)$ there is one, and over a point such as $(x^2 + 1)$ there are two, $x \mapsto i$ and $x \mapsto -i$. For $K = \mathbb{R}$ the point $(x^2 + 1)$ has none. So the point is there, but it has no coordinates in $\mathbb{R}$.
 :::
 
 ::: check chk:aff-duality

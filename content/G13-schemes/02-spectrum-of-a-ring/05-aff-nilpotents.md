@@ -29,33 +29,21 @@ The ring of **dual numbers** over a ring $R$ is $R[\varepsilon] = R[x]/(x^2)$, w
 Let $I$ be a nilpotent ideal of a ring $A$, that is, $I^n = 0$ for some $n \ge 1$. Then $\operatorname{Spec} A$ is an **infinitesimal thickening** of its closed subscheme $\operatorname{Spec} A/I$. It is a thickening of *first order* if $I^2 = 0$.
 :::
 
-A nilpotent ideal lies in each prime ideal, so $V(I) = \operatorname{Spec} A$. A closed subscheme and its thickening have the same points and the same open sets, and they differ only in their functions. The scheme $\operatorname{Spec} k[\varepsilon]$ is a thickening of first order of $\operatorname{Spec} k$, with $I = (\varepsilon)$. The scheme $\operatorname{Spec}\mathbb{Z}/9$ is a thickening of first order of $\operatorname{Spec}\mathbb{F}_3$, with $I = (3)$. The second one is not of the form $k[\varepsilon]$, since $3 \cdot 1 \ne 0$ in $\mathbb{Z}/9$.
+A nilpotent ideal lies in each prime ideal, so $V(I) = \operatorname{Spec} A$. A closed subscheme and its thickening have the same points and the same open sets, and they differ only in their functions. The scheme $\operatorname{Spec} k[\varepsilon]$ is a thickening of first order of $\operatorname{Spec} k$, with $I = (\varepsilon)$. The scheme $\operatorname{Spec}\mathbb{Z}/9$ is a thickening of first order of $\operatorname{Spec}\mathbb{F}_3$, with $I = (3)$. The ring $\mathbb{Z}/9$ is not of the form $k[\varepsilon]$, since $3 \cdot 1 \ne 0$ in it.
 
 ::: example ex:aff-thickenings (Thickenings of a point)
-1. *On the line.* The closed subscheme $\operatorname{Spec} k[x]/(x^n)$ of the line has one point. The restriction of a polynomial $c_0 + c_1x + c_2x^2 + \dots$ to it is $c_0 + \dots + c_{n - 1}x^{n - 1}$. So it remembers the Taylor polynomial of degree at most $n - 1$. For growing $n$ these subschemes form a chain, each contained in the next one.
+1. *On the line.* The closed subscheme $\operatorname{Spec} k[x]/(x^n)$ of the line has one point. The restriction of a polynomial $c_0 + c_1x + c_2x^2 + \dots$ to it is $c_0 + \dots + c_{n - 1}x^{n - 1}$. This is the Taylor polynomial of degree at most $n - 1$.
 2. *In the plane.* Let $\mathfrak{m} = (x, y) \subseteq k[x, y]$. The ring $k[x, y]/\mathfrak{m}^2$ has the basis $1, x, y$, and the restriction of $F$ to its spectrum is
 $$ F(0, 0) + F_x(0, 0) \, x + F_y(0, 0) \, y . $$
 This thickening remembers the value at the origin and all derivatives of first order.
-3. *A direction.* Let $(u, v) \ne (0, 0)$ in $k^2$. The homomorphism $k[x, y] \to k[\varepsilon]$ with $x \mapsto u\varepsilon$, $y \mapsto v\varepsilon$ is onto. Its kernel contains $\mathfrak{m}^2$ and the linear form $vx - uy$. So it gives a closed subscheme $\operatorname{Spec} k[\varepsilon]$ inside the thickening in part 2. The restriction of $F$ to it is $F(0, 0) + (uF_x(0, 0) + vF_y(0, 0)) \varepsilon$, a value and one derivative in the direction $(u, v)$. Proportional vectors give the same subscheme. The thickening in part 2 contains one such subscheme for each line through the origin (@fig:aff-thickening).
+3. *A direction.* Let $(u, v) \ne (0, 0)$ in $k^2$. The homomorphism $k[x, y] \to k[\varepsilon]$ with $x \mapsto u\varepsilon$, $y \mapsto v\varepsilon$ is onto. Its kernel contains $\mathfrak{m}^2$ and the linear form $vx - uy$. So it gives a closed subscheme $\operatorname{Spec} k[\varepsilon]$ inside the thickening in part 2. The restriction of $F$ to it is $F(0, 0) + (uF_x(0, 0) + vF_y(0, 0)) \varepsilon$, a value and one derivative in the direction $(u, v)$. The thickening in part 2 contains one such subscheme for each line through the origin (@fig:aff-thickening).
 :::
 
 ::: figure fig:aff-thickening {fig=g13-aff-thickening width=0.95}
-Left: the point $0$ on the line and two of its thickenings, with their rings. Right: a point in the plane, its thickening of first order, and three closed subschemes $\operatorname{Spec} k[\varepsilon]$ in it. Each of these has one point and one direction. All schemes on the left have the same space, so the size in the picture stands for the ring.
+Left: the point $0$ on the line and two of its thickenings, with their rings. Right: a point in the plane, its thickening of first order, and three closed subschemes $\operatorname{Spec} k[\varepsilon]$ in it. All schemes on the left have the same space, so the size of a bar stands for the ring.
 :::
 
-By @thm:aff-adjunction a morphism from $\operatorname{Spec} k[\varepsilon]$ to a plane curve is a pair of dual numbers that solves the equation. This gives the tangent vectors without any limit.
-
-::: proposition prop:aff-tangent-vectors (Maps from the double point)
-Let $k$ be a field, $F \in k[x, y]$ and $A = k[x, y]/(F)$. The homomorphisms of $k$-algebras $A \to k[\varepsilon]$ correspond to the pairs of a point $(a, b) \in k^2$ with $F(a, b) = 0$ and a vector $(u, v) \in k^2$ with $F_x(a, b) u + F_y(a, b) v = 0$.
-:::
-
-::: proof
-Such a homomorphism sends $x$ to $a + u\varepsilon$ and $y$ to $b + v\varepsilon$ for some $a, b, u, v \in k$, and the condition is $F(a + u\varepsilon, b + v\varepsilon) = 0$. For a monomial $x^my^n$ we have $(a + u\varepsilon)^m = a^m + ma^{m - 1}u\varepsilon$ because $\varepsilon^2 = 0$, and the same for $y$. So the monomial goes to $a^mb^n + (ma^{m - 1}b^nu + na^mb^{n - 1}v)\varepsilon$. Take the sum over all terms of $F$:
-$$ F(a + u\varepsilon, b + v\varepsilon) = F(a, b) + \left( F_x(a, b) u + F_y(a, b) v \right) \varepsilon . $$ {#eq:aff-taylor}
-This is $0$ exactly when both coefficients are $0$.
-:::
-
-For the parabola $F = y - x^2$ at the origin the condition is $v = 0$, so the vectors are the multiples of $(1, 0)$. For $F = xy$ at the origin there is no condition: all vectors of the plane are allowed. This agrees with the tangent spaces of G7. Chapter 10 builds the differentials of a morphism on this computation.
+So a morphism from $\operatorname{Spec} k[\varepsilon]$ to a scheme should be a point with a tangent vector. For plane curves @ex:lrs-tangent finds the equation of these vectors. Chapter 10 builds the differentials of a morphism on this computation.
 
 ## A line with an embedded point
 
@@ -76,18 +64,6 @@ In $A$ the function $x$ is not $0$, but $xy = 0$. On $D(y)$ the element $y$ is a
 ::: figure fig:aff-embedded {fig=g13-aff-embedded width=0.95}
 Three closed subschemes of the plane with the same points, the line $x = 0$. Left: the line. Middle: the ideal $(x^2, xy)$ gives the line with one thickened point. Right: the ideal $(x^2)$ thickens the line at every point. An arrow stands for a derivative that a function on the subscheme remembers.
 :::
-
-The next result says where such functions come from. For affine schemes, "zero at every point" and "nilpotent" are the same condition. So the picture with a line and an arrow never hides a function that is $0$ on the line and has no power equal to $0$.
-
-::: proposition prop:aff-restrict (When a function is zero on a basic open set)
-Let $X = \operatorname{Spec} A$ and $s, f \in A$. If $s$ is $0$ on $D(f)$, then $f^n s = 0$ in $A$ for some $n \ge 0$. If $s$ has the value $0$ at all points of $D(f)$, then $f s$ is nilpotent.
-:::
-
-::: proof
-The restriction of $s$ to $D(f)$ is $s/1 \in A_f$. It is $0$ exactly when a power of $f$ kills $s$. For the second claim, $fs$ has the value $0$ at the points of $D(f)$ because of $s$, and at the other points because of $f$. So it is nilpotent by @thm:prsp-nilradical.
-:::
-
-In @ex:aff-embedded the function $x$ is $0$ on $D(y)$, and $n = 1$ is enough. In $k[x, y]/(x^2, xy^3)$ it is $n = 3$.
 
 ## Intersections remember contact
 
