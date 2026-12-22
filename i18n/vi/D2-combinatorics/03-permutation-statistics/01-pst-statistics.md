@@ -1,7 +1,7 @@
 ---
 title: Thống kê và phân phối của chúng
 source: content/D2-combinatorics/03-permutation-statistics/01-pst-statistics.md
-source_hash: "3d144813"
+source_hash: "02474ebe"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Ta viết một hoán vị $w$ của $[n]$ theo ký pháp một dòng, $w = w_1 
 Một **thống kê hoán vị** là một hàm $\operatorname{st}$ gán cho mỗi hoán vị $w$ của mỗi $[n]$ một số nguyên không âm $\operatorname{st}(w)$. Phân phối của nó trên $S_n$ là danh sách các số $|\{w \in S_n : \operatorname{st}(w) = k\}|$ với $k = 0, 1, 2, \dots$, và đa thức sinh của nó là
 $$ \sum_{w \in S_n} q^{\operatorname{st}(w)} = \sum_{k \ge 0} |\{w \in S_n : \operatorname{st}(w) = k\}| \, q^k . $$ {#eq:pst-gen-poly}
 Hai thống kê là [cùng phân phối]{.idx} trên $S_n$ nếu chúng có cùng đa thức sinh.
+:::
+
+::: lean def:pst-statistic
 :::
 
 Ba thống kê đến từ các chu trình và các giá trị:

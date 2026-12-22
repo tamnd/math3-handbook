@@ -8,6 +8,9 @@ Remove edges and vertices from a graph with $\chi(G) = k$ as long as the chromat
 Let $k \ge 1$. A graph $G$ is $k$-critical, a **critical graph** with $k$ colors, if $\chi(G) = k$ and $\chi(H) < k$ for every proper subgraph $H$ of $G$.
 :::
 
+::: lean def:vcol-critical
+:::
+
 The 1-critical graph is $K_1$, and the 2-critical graph is $K_2$. A 3-critical graph contains an odd cycle by @thm:col-two-colorable, so it is an odd cycle. For $k \ge 4$ no such list is known. The graph $K_k$ is $k$-critical, and @fig:vcol-critical shows three 4-critical graphs.
 
 ::: figure fig:vcol-critical {fig=d3-vcol-critical width=1.0}

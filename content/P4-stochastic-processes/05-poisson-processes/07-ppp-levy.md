@@ -65,9 +65,7 @@ $$ \mathbb{P}(U_t < 0 \text{ for some } t) = \frac{\lambda \mu}{c} \, e^{-Ru} , 
 :::
 
 ::: proof
-*The walk.* Between claims the surplus grows, so ruin can only happen at a claim. Let $G_i$ be the exponential gaps of the Poisson process. After $n$ claims the surplus is $u - S_n$ with
-$$ S_n = \sum_{i=1}^{n} (\xi_i - c G_i) , \qquad S_0 = 0 . $$
-So ruin is the event $\{\tau < \infty\}$ for $\tau = \min\{n : S_n > u\}$. By the strong law (@prop:slaw-iid-truncation), $S_n / n \to \mu - c/\lambda < 0$, so $S_n \to -\infty$ almost surely.
+*The walk.* Between claims the surplus grows, so ruin can only happen at a claim. Let $G_i$ be the exponential gaps of the Poisson process. After $n$ claims the surplus is $u - S_n$ with $S_n = \sum_{i=1}^{n} (\xi_i - c G_i)$ and $S_0 = 0$. So ruin is the event $\{\tau < \infty\}$ for $\tau = \min\{n : S_n > u\}$. By the strong law (@prop:slaw-iid-truncation), $S_n / n \to \mu - c/\lambda < 0$, so $S_n \to -\infty$ almost surely.
 
 *A martingale.* We have $0 < R < 1/\mu$, $1 - R\mu = \lambda\mu/c$ and $\lambda + cR = c/\mu$. For the exponential laws of mean $\mu$ and of rate $\lambda$,
 $$ \mathbb{E}[e^{R\xi_1}] = \frac{1}{1 - R\mu} = \frac{c}{\lambda \mu} , \qquad \mathbb{E}[e^{-RcG_1}] = \frac{\lambda}{\lambda + cR} = \frac{\lambda \mu}{c} . $$

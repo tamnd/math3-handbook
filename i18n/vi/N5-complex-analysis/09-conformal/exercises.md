@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N5-complex-analysis/09-conformal/exercises.md
-source_hash: "6a916b4f"
+source_hash: "44b059c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -135,4 +135,7 @@ Mathlib phát biểu bổ đề Schwarz dưới dạng `Complex.norm_le_norm_of_
 1. Phát biểu @thm:conf-schwarz-lemma với $R = 1$ trong Lean và chứng minh nó bằng bổ đề này.
 2. Tại sao chỉ cần $f$ ánh xạ đĩa mở vào đĩa đóng là đủ?
 3. Phát biểu và chứng minh $|f'(0)| \le 1$ bằng `Complex.norm_deriv_le_one_of_mapsTo_ball`.
+:::
+
+::: lean exr:conf-lean
 :::

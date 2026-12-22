@@ -10,6 +10,9 @@ Whitney described the 2-connected graphs in two ways: by cycles through pairs of
 An [ear]{.idx} of a subgraph $H$ of $G$ is a path of $G$ whose two ends are different vertices of $H$ and whose other vertices and edges are not in $H$. An **ear decomposition** of $G$ is a sequence $P_0, P_1, \dots, P_k$ in which $P_0$ is a cycle, each $P_i$ with $i \ge 1$ is an ear of $P_0 \cup \dots \cup P_{i-1}$, and $P_0 \cup \dots \cup P_k = G$.
 :::
 
+::: lean def:kcon-ear-decomposition
+:::
+
 An ear can be a single edge between two vertices of $H$. A [closed ear]{.idx} of $H$ is a cycle of $G$ that has exactly one vertex in $H$ and no edge in $H$. A [closed-ear decomposition]{.idx} allows ears and closed ears after $P_0$.
 
 Each ear adds one fewer new vertex than edges, and the cycle $P_0$ has as many vertices as edges. So an ear decomposition of a graph with $n$ vertices and $m$ edges has $m - n + 1$ paths, with $P_0$ counted. The same count holds for a closed-ear decomposition. @fig:kcon-ears shows the $15 - 10 + 1 = 6$ paths of an ear decomposition of the Petersen graph.

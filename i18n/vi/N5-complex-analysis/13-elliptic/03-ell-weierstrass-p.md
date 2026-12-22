@@ -1,7 +1,7 @@
 ---
 title: Hàm Weierstrass
 source: content/N5-complex-analysis/13-elliptic/03-ell-weierstrass-p.md
-source_hash: "95fef671"
+source_hash: "9131248a"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,12 +19,18 @@ $$ \sum_{\max(|m|, |n|) > N} |m \omega_1 + n \omega_2|^{-s} \le \frac{8}{(s - 2)
 Nhóm các điểm dàn thành các vành: vành $k \ge 1$ chứa $8k$ điểm $m \omega_1 + n \omega_2$ với $\max(|m|, |n|) = k$. Trên vành $k$ ta có $|\omega| \ge h k$ theo @lem:ell-lattice-bound, và $|\omega| \le k (|\omega_1| + |\omega_2|) = C k$. Vậy vành $k$ đóng góp một lượng nằm giữa $8k (C k)^{-s}$ và $8k (h k)^{-s}$. Tổng của $k^{1 - s}$ hội tụ khi và chỉ khi $s > 2$. Với phần đuôi, $\sum_{k > N} k^{1-s} \le \int_N^\infty x^{1 - s} \, dx = \frac{N^{2 - s}}{s - 2}$, điều này cho @eq:ell-tail.
 :::
 
+::: lean prop:ell-lattice-sum
+:::
+
 ## Định nghĩa
 
 ::: definition def:ell-wp (Hàm Weierstrass)
 **Hàm ℘ Weierstrass** của dàn $\Lambda$ là
 $$ \wp(z) = \frac{1}{z^2} + {\sum_{\omega \in \Lambda}}' \left( \frac{1}{(z - \omega)^2} - \frac{1}{\omega^2} \right) . $$ {#eq:ell-wp}
 Khi cần nhấn mạnh dàn, ta viết $\wp(z; \Lambda)$.
+:::
+
+::: lean def:ell-wp
 :::
 
 Các hằng số bị trừ đi $1/\omega^2$ làm cho các số hạng nhỏ. Với $|\omega| \ge 2|z|$,
@@ -49,6 +55,9 @@ Hàm $\wp$ chẵn và là hàm eliptic đối với $\Lambda$, cấp $2$. Đạo
 Khi đó $\wp(z + \omega_1) - \wp(z)$ có đạo hàm $0$ trên tập liên thông $\mathbb{C} \setminus \Lambda$, nên nó là một hằng số $c$. Tại $z = -\omega_1/2$, không phải một điểm dàn, ta được $c = \wp(\omega_1/2) - \wp(-\omega_1/2) = 0$, vì $\wp$ chẵn. Lập luận tương tự áp dụng cho $\omega_2$. Trong mỗi hình bình hành cơ bản, $\wp$ có một cực điểm kép và $\wp'$ có một cực điểm bội ba, nên cấp của chúng là $2$ và $3$.
 :::
 
+::: lean thm:ell-wp-elliptic
+:::
+
 @fig:ell-wp-real cho thấy $\wp$ của dàn vuông $\mathbb{Z} + \mathbb{Z} i$ trên hai đường thẳng nằm ngang. Trên trục thực, $\wp$ thực, vì dàn đối xứng qua phép liên hợp phức và do đó $\wp(\bar z) = \overline{\wp(z)}$. Trên đường thẳng $\operatorname{Im} z = \frac12$ nó cũng thực, vì $\overline{\wp(x + \frac{i}{2})} = \wp(x - \frac{i}{2}) = \wp(x + \frac{i}{2})$ theo tính tuần hoàn.
 
 ::: figure fig:ell-wp-real {fig=n5-ell-wp-real width=1}
@@ -66,6 +75,9 @@ Các đường mức của $\log |\wp|$ đối với dàn có cơ sở $1$ và $
 ::: definition def:ell-eisenstein (Chuỗi Eisenstein)
 Với số nguyên $k \ge 3$, **chuỗi Eisenstein** trọng số $k$ của dàn $\Lambda$ là
 $$ G_k(\Lambda) = {\sum_{\omega \in \Lambda}}' \frac{1}{\omega^k} . $$ {#eq:ell-eisenstein}
+:::
+
+::: lean def:ell-eisenstein
 :::
 
 Chuỗi hội tụ tuyệt đối theo @prop:ell-lattice-sum. Với $k$ lẻ, các số hạng của $\omega$ và $-\omega$ triệt tiêu nhau, nên $G_k = 0$. Một phép đổi tỉ lệ nhân chuỗi với một lũy thừa: $G_k(c\Lambda) = c^{-k} G_k(\Lambda)$ với $c \ne 0$.

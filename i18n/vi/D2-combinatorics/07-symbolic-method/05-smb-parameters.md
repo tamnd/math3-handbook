@@ -1,7 +1,7 @@
 ---
 title: Tham số
 source: content/D2-combinatorics/07-symbolic-method/05-smb-parameters.md
-source_hash: "8f1442b1"
+source_hash: "677632db"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một phép đếm theo kích thước cho biết có bao nhiêu đối tượng
 ::: definition def:smb-bgf (Hàm sinh hai biến)
 Cho $\mathcal{A}$ là một lớp và cho $\chi$ là một hàm từ $\mathcal{A}$ vào các số nguyên $k \ge 0$, một tham số. Gọi $a_{n,k}$ là số đối tượng cỡ $n$ có $\chi = k$. **Hàm sinh hai biến** của $\mathcal{A}$ và $\chi$ là
 $$ A(x, u) = \sum_{\alpha \in \mathcal{A}} x^{\lvert \alpha \rvert} u^{\chi(\alpha)} = \sum_{n, k \ge 0} a_{n,k} \, x^n u^k . $$ {#eq:smb-bgf}
+:::
+
+::: lean def:smb-bgf
 :::
 
 Có hữu hạn đối tượng cỡ $n$, nên hệ số của $x^n$ là một đa thức $A_n(u) = \sum_k a_{n,k} u^k$, và $A(x, 1) = A(x)$. Để tìm $A(x, u)$, đánh dấu các phần mà $\chi$ đếm. Mỗi phần như vậy nhận trọng số $u$ bên cạnh $x$ của nó. Khi $\chi$ cộng lại qua các thành phần của một tổng, một tích hay một dãy, các chứng minh của @thm:smb-sum-product và @thm:smb-sequence vẫn đúng khi thay $x^{\lvert \alpha \rvert}$ bởi $x^{\lvert \alpha \rvert} u^{\chi(\alpha)}$.

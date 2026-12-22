@@ -3028,6 +3028,60 @@
     vi: [các quá trình chính tắc, quá trình tọa độ]
   home: P4/01-kolmogorov-extension/05-kext-canonical
   prerequisites: [kolmogorov-extension-theorem, stochastic-process]
+- id: harmonic-function-chain
+  term:
+    en: harmonic function of a chain
+    vi: hàm điều hòa của xích
+  forms:
+    en: [harmonic functions of a chain, harmonic for the chain]
+    vi: [các hàm điều hòa của xích, điều hòa đối với xích]
+  home: P4/03-harmonic-drift/02-drift-harmonic
+  prerequisites: [transition-matrix, harmonic-function]
+- id: minimal-nonnegative-solution
+  term:
+    en: minimal nonnegative solution
+    vi: nghiệm không âm nhỏ nhất
+  forms:
+    en: [minimal nonnegative solutions]
+    vi: [các nghiệm không âm nhỏ nhất]
+  home: P4/03-harmonic-drift/02-drift-harmonic
+  prerequisites: [hitting-time]
+- id: superharmonic-function-chain
+  term:
+    en: superharmonic function of a chain
+    vi: hàm siêu điều hòa của xích
+  forms:
+    en: [superharmonic functions of a chain, superharmonic for the chain]
+    vi: [các hàm siêu điều hòa của xích, siêu điều hòa đối với xích]
+  home: P4/03-harmonic-drift/03-drift-superharmonic
+  prerequisites: [harmonic-function-chain, supermartingale]
+- id: liouville-property-chain
+  term:
+    en: Liouville property of a chain
+    vi: tính chất Liouville của xích
+  forms:
+    en: [Liouville property for a chain]
+    vi: [tính chất Liouville đối với xích]
+  home: P4/03-harmonic-drift/03-drift-superharmonic
+  prerequisites: [harmonic-function-chain]
+- id: drift-of-function
+  term:
+    en: drift of a function
+    vi: độ trôi của hàm
+  forms:
+    en: [drifts of a function]
+    vi: [độ trôi của một hàm]
+  home: P4/03-harmonic-drift/05-drift-recurrence
+  prerequisites: [superharmonic-function-chain]
+- id: foster-lyapunov-criterion
+  term:
+    en: Foster-Lyapunov criterion
+    vi: tiêu chuẩn Foster-Lyapunov
+  forms:
+    en: [Foster's criterion, drift criterion]
+    vi: [tiêu chuẩn Foster, tiêu chuẩn độ trôi]
+  home: P4/03-harmonic-drift/06-drift-foster
+  prerequisites: [drift-of-function, positive-recurrent-state]
 # P4 Stochastic Processes, Chapter 5
 - id: point-process
   term:

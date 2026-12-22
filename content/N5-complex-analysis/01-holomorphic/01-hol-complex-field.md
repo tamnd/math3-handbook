@@ -12,6 +12,9 @@ $$ (a, b) + (c, d) = (a + c, \; b + d), \qquad (a, b)(c, d) = (ac - bd, \; ad + 
 An element of $\mathbb{C}$ is a complex number.
 :::
 
+::: lean def:hol-complex-field
+:::
+
 The pairs $(a, 0)$ add and multiply as the real numbers $a$ do, by @eq:hol-product. So we write $a$ for $(a, 0)$, and $\mathbb{R}$ becomes a subset of $\mathbb{C}$. We write $i$ for the pair $(0, 1)$. Then @eq:hol-product gives $i^2 = (0, 1)(0, 1) = (-1, 0) = -1$, and $(a, b) = a + bi$. To multiply, we multiply out and replace $i^2$ by $-1$. For $z = a + bi$ we call $a = \operatorname{Re} z$ the real part and $b = \operatorname{Im} z$ the imaginary part. Both are real numbers. A number with real part $0$ is purely imaginary.
 
 ::: theorem thm:hol-field (The complex numbers form a field)
@@ -21,6 +24,9 @@ $$ \frac{1}{z} = \frac{a - bi}{a^2 + b^2} . $$ {#eq:hol-inverse}
 
 ::: proof
 The sum is the sum of vectors in $\mathbb{R}^2$, so it is associative and commutative, with $0 = (0, 0)$ and $-(a, b) = (-a, -b)$. The product is commutative, since $ac - bd$ and $ad + bc$ do not change when we exchange $(a, b)$ and $(c, d)$. The number $1 = (1, 0)$ is neutral. Associativity and the distributive law are identities between polynomials in six real variables; we expand both sides and compare. For example, both $((a + bi)(c + di))(e + fi)$ and $(a + bi)((c + di)(e + fi))$ have the real part $ace - bde - adf - bcf$. For $z \neq 0$ we have $a^2 + b^2 > 0$, and $(a + bi)(a - bi) = a^2 + b^2$, so @eq:hol-inverse is an inverse.
+:::
+
+::: lean thm:hol-field
 :::
 
 ::: example ex:hol-quotient (A quotient)
@@ -34,11 +40,17 @@ $$ \frac{2 + 3i}{1 - i} = \frac{(2 + 3i)(1 + i)}{(1 - i)(1 + i)} = \frac{-1 + 5i
 For $z = a + bi$, the number $\bar z = a - bi$ is the conjugate of $z$. The map $z \mapsto \bar z$ is **complex conjugation**.
 :::
 
+::: lean def:hol-conjugate
+:::
+
 Conjugation is the reflection of $\mathbb{R}^2$ in the real axis. It keeps sums and products: $\overline{z + w} = \bar z + \bar w$ and $\overline{zw} = \bar z \, \bar w$, by @eq:hol-product. It is its own inverse, and it fixes exactly the real numbers. The real and imaginary parts are
 $$ \operatorname{Re} z = \frac{z + \bar z}{2}, \qquad \operatorname{Im} z = \frac{z - \bar z}{2i} . $$ {#eq:hol-re-im}
 
 ::: definition def:hol-modulus (Modulus)
 The **modulus of a complex number** $z = a + bi$ is the real number $|z| = \sqrt{a^2 + b^2}$.
+:::
+
+::: lean def:hol-modulus
 :::
 
 The modulus is the Euclidean length of the vector $(a, b)$, and $|z - w|$ is the distance of the points $z$ and $w$ of the plane. For a real number the modulus is the [[absolute-value]] of N1. The proof of @thm:hol-field showed the rule
@@ -60,6 +72,9 @@ $$ |z + w|^2 = (z + w)(\bar z + \bar w) = |z|^2 + 2 \operatorname{Re}(z \bar w) 
 by parts 2 and 3. The right side is $(|z| + |w|)^2$. The second inequality follows from the first applied to $z = (z - w) + w$ and to $w = (w - z) + z$.
 :::
 
+::: lean thm:hol-triangle
+:::
+
 The identity in the proof of part 4 is the law of cosines, since $\operatorname{Re}(z \bar w)$ is the dot product of the vectors $z$ and $w$ of $\mathbb{R}^2$.
 
 ## No order
@@ -72,6 +87,9 @@ No order on $\mathbb{C}$ makes it an ordered field.
 
 ::: proof
 In an ordered field each square is at least $0$, and $1 = 1^2 > 0$. So $-1 = i^2 \ge 0$, and adding $1$ gives $0 \ge 1$, which is false.
+:::
+
+::: lean prop:hol-no-order
 :::
 
 So each inequality in this book is between real numbers: moduli, real parts, imaginary parts or arguments.

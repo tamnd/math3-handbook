@@ -1,7 +1,7 @@
 ---
 title: Thác triển giải tích
 source: content/N5-complex-analysis/12-gamma-zeta/01-gz-continuation.md
-source_hash: "cfc2cdc0"
+source_hash: "eccb4c71"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một hàm chỉnh hình thường được cho bởi một công thức chỉ c
 
 ::: definition def:gz-function-element (Phần tử hàm)
 Một **phần tử hàm** là một cặp $(f, D)$, trong đó $D$ là một đĩa mở và $f$ chỉnh hình trên $D$. Một phần tử hàm $(g, E)$ là một **thác triển giải tích trực tiếp** của $(f, D)$ nếu $D \cap E \ne \emptyset$ và $f = g$ trên $D \cap E$.
+:::
+
+::: lean def:gz-function-element
 :::
 
 Giao của hai đĩa là lồi, nên nó liên thông. Theo [[identity-theorem|định lý đồng nhất]] (@thm:cif-identity), đĩa $E$ và các giá trị của $f$ trên một đĩa nhỏ trong $D \cap E$ xác định $g$. Vậy với một $E$ cho trước có nhiều nhất một thác triển trực tiếp. Quan hệ này đối xứng, nhưng không bắc cầu: $(g, E)$ có thể thác triển $(f, D)$ và $(h, F)$ có thể thác triển $(g, E)$, trong khi $f \ne h$ trên $D \cap F$. Trong @ex:gz-log-chain một dãy các thác triển trực tiếp của lôgarit quay về đĩa đầu tiên với các giá trị mới.

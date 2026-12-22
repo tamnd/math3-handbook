@@ -10,6 +10,9 @@ A partition of D1 is a weakly decreasing sequence of numbers. A plane partition 
 Let $a, b, c \ge 1$. A **plane partition** in the $a \times b \times c$ box is an $a \times b$ array $\pi = (\pi_{ij})$ of integers with $0 \le \pi_{ij} \le c$ that decrease weakly along each row and down each column: $\pi_{ij} \ge \pi_{i,j+1}$ and $\pi_{ij} \ge \pi_{i+1,j}$. We write $\operatorname{PP}(a, b, c)$ for the number of them.
 :::
 
+::: lean def:lgv-plane-partition
+:::
+
 Each row of $\pi$ is a partition with at most $b$ parts, each at most $c$, as in @def:integer-partition, if we drop the zeros. So for $a = 1$ the count is the number of such partitions, $\operatorname{PP}(1, b, c) = \binom{b + c}{b}$ (@exr:lgv-one-row). The array
 $$ \pi = \begin{pmatrix} 2 & 2 & 1 \\ 2 & 1 & 0 \end{pmatrix} $$
 is a plane partition in the $2 \times 3 \times 2$ box. Put $\pi_{ij}$ unit cubes on the square $(i, j)$ of the floor of the box, as in @fig:lgv-cubes. The conditions say that the cubes are pushed into the back corner: with each cube, the stack contains the cubes behind it, to its left and below it.

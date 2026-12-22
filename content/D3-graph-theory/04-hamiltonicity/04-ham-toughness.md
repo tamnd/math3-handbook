@@ -10,6 +10,9 @@ $$ t(G) = \min \frac{\lvert S \rvert}{c(G - S)} , $$
 where the minimum runs over the sets $S$ of vertices with $c(G - S) \ge 2$. For a complete graph, $t(K_n) = \infty$. A graph is *$t$-tough* if $t(G) \ge t$.
 :::
 
+::: lean def:ham-toughness
+:::
+
 So $G$ is $t$-tough when the removal of any set $S$ leaves at most $\lvert S \rvert / t$ components, or one component. A graph that is not connected has $t(G) = 0$, with $S$ empty. A set $S$ with $\lvert S \rvert = \kappa(G)$ that separates $G$ gives $t(G) \le \kappa(G)/2$.
 
 ::: theorem thm:ham-tough-necessary (Hamiltonian graphs are 1-tough)
@@ -18,6 +21,9 @@ Every Hamiltonian graph is 1-tough. Every traceable graph satisfies $c(G - S) \l
 
 ::: proof
 Let $S$ be a set of vertices with $c(G - S) \ge 2$. Then $S$ is not empty, since a Hamiltonian graph is connected, and @prop:conn-hamilton-components gives $c(G - S) \le \lvert S \rvert$. So $\lvert S \rvert / c(G - S) \ge 1$. For a traceable graph, remove the vertices of $S$ from a Hamiltonian path. The path falls into at most $\lvert S \rvert + 1$ pieces, and each component of $G - S$ contains one of them.
+:::
+
+::: lean thm:ham-tough-necessary
 :::
 
 @fig:ham-toughness shows a graph that fails the test. Its two colored vertices $s$ and $t$ leave three components, so $t(G) \le 2/3$, and $G$ has no Hamiltonian cycle. It does have a Hamiltonian path, in line with the second part of the theorem.

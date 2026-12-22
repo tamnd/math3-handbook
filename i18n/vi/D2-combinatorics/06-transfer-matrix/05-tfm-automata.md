@@ -1,7 +1,7 @@
 ---
 title: Ôtômat hữu hạn và mẫu
 source: content/D2-combinatorics/06-transfer-matrix/05-tfm-automata.md
-source_hash: "5ec8fca6"
+source_hash: "ed114cb0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ Cố định một bảng chữ cái hữu hạn $\Sigma$ gồm $q$ chữ cái. 
 Một **ôtômat hữu hạn** trên $\Sigma$ gồm một tập hữu hạn $S$ các trạng thái, một trạng thái đầu $s_0 \in S$, một tập $F \subseteq S$ các trạng thái chấp nhận, và một hàm $\delta : S \times \Sigma \to S$, các phép chuyển. Ôtômat đọc một từ $a_1 a_2 \cdots a_n$ từ trạng thái $s_0$ qua các trạng thái $s_i = \delta(s_{i-1}, a_i)$, và nó chấp nhận từ đó khi $s_n \in F$.
 :::
 
+::: lean def:tfm-automaton
+:::
+
 Ta vẽ một ôtômat thành một đồ thị có hướng với một cạnh $s \to \delta(s, a)$ mang nhãn $a$ cho mỗi trạng thái $s$ và mỗi chữ cái $a$. Mỗi trạng thái có $q$ cạnh đi ra, mỗi chữ cái một cạnh, nên một từ cũng chính là một hành trình từ $s_0$ có cùng độ dài. Các ôtômat như vậy được gọi là tất định, và chúng là loại duy nhất ta dùng.
 
 ::: definition def:tfm-regular-language (Ngôn ngữ chính quy)
 Một ngôn ngữ là một **ngôn ngữ chính quy** khi nó là tập các từ được một ôtômat hữu hạn nào đó chấp nhận.
+:::
+
+::: lean def:tfm-regular-language
 :::
 
 Các từ không có hai số một kề nhau tạo thành một ngôn ngữ chính quy. Ôtômat của nó có các trạng thái 0 và 1 của @fig:tfm-state-graph, tức là chữ cái cuối, cả hai đều là trạng thái chấp nhận, và một trạng thái thứ ba không chấp nhận mà ôtômat đi vào tại lần gặp 11 đầu tiên và không bao giờ rời đi. Trạng thái đầu là 0, như thể từ đó đứng sau một số 0.
@@ -87,6 +93,9 @@ Các từ tránh $w$ là các hành trình từ 0 ở lại trong các trạng t
 Cho $w$ là một từ độ dài $k$. **Đa thức tương quan** của $w$ là
 $$ c_w(x) = \sum_{i=0}^{k-1} c_i x^i , $$
 trong đó $c_i = 1$ khi $k - i$ chữ cái cuối của $w$ là $k - i$ chữ cái đầu của nó, và $c_i = 0$ trong trường hợp ngược lại.
+:::
+
+::: lean def:tfm-correlation-polynomial
 :::
 
 Vậy $c_i = 1$ khi $w$ khớp với bản sao của chính nó dịch sang phải $i$ vị trí, trên phần chúng chồng lên nhau. Luôn có $c_0 = 1$. Với 0110, bản sao dịch 3 vị trí chồng lên ở chữ cái 0, nên $c_{0110}(x) = 1 + x^3$. Với 0101, bản sao dịch 2 vị trí chồng lên ở 01, nên $c_{0101}(x) = 1 + x^2$. Với 0000 mọi độ dịch đều được và $c(x) = 1 + x + x^2 + x^3$.

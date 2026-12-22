@@ -10,8 +10,14 @@ The determinant of the path matrix is a signed sum over the permutations. This s
 Let $G$ be a finite acyclic directed graph with sources $a_1, \dots, a_k$ and sinks $b_1, \dots, b_k$. A **path family** is a pair $(\sigma, \mathbf{P})$ of a permutation $\sigma$ of $[k]$ and a list $\mathbf{P} = (P_1, \dots, P_k)$ in which $P_i$ is a path from $a_i$ to $b_{\sigma(i)}$. Its sign is $\operatorname{sgn} \sigma$ and its weight is $w(\mathbf{P}) = w(P_1) w(P_2) \cdots w(P_k)$.
 :::
 
+::: lean def:lgv-path-family
+:::
+
 ::: definition def:lgv-nonintersecting (Nonintersecting path family)
 A path family is **nonintersecting** if no two of its paths have a common vertex. Two paths that have a common vertex meet there.
+:::
+
+::: lean def:lgv-nonintersecting
 :::
 
 Paths that meet may cross or only touch, and a common vertex can be an end of a path. In @fig:lgv-opening the three paths do not meet, so they form a nonintersecting family with $\sigma$ the identity.

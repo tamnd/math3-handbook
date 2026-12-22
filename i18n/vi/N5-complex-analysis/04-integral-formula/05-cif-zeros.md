@@ -1,7 +1,7 @@
 ---
 title: Không điểm và định lý đồng nhất
 source: content/N5-complex-analysis/04-integral-formula/05-cif-zeros.md
-source_hash: "29db30fb"
+source_hash: "2b7520b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Cho $f$ chỉnh hình gần $a$ với $f(a) = 0$. Theo @thm:cif-analytic, $f(z) 
 Cho $f$ chỉnh hình trên một tập mở $U$, cho $a \in U$, và giả sử $f$ không đồng nhất bằng $0$ trên bất kỳ đĩa nào tâm $a$. **Cấp của không điểm** của $f$ tại $a$ là số $m \ge 0$ nhỏ nhất với $f^{(m)}(a) \neq 0$. Một không điểm cấp $1$ là một không điểm đơn. Ta nói $f$ có một không điểm cấp $m$ tại $a$ khi $m \ge 1$.
 :::
 
+::: lean def:cif-order-of-zero
+:::
+
 ::: proposition prop:cif-factor (Tách một không điểm)
 Cho $f$ chỉnh hình trên $U$ với một không điểm cấp $m$ tại $a$. Khi đó $f(z) = (z - a)^m g(z)$ với $g$ chỉnh hình trên $U$ và $g(a) \neq 0$. Có một đĩa $D(a, r)$ trên đó $f$ không có không điểm nào ngoài $a$.
 :::
 
 ::: proof
 Gần $a$, $f(z) = \sum_{n \ge m} a_n (z - a)^n = (z - a)^m \sum_{k \ge 0} a_{m + k} (z - a)^k$ với $a_m \neq 0$. Đặt $g(z) = f(z)/(z - a)^m$ với $z \neq a$ và $g(a) = a_m$. Khi đó $g$ chỉnh hình trên $U \setminus \{a\}$, và gần $a$ nó là chuỗi lũy thừa $\sum_k a_{m + k} (z - a)^k$, nên nó cũng chỉnh hình tại $a$. Vì $g$ liên tục với $g(a) \neq 0$, nó không có không điểm trên một đĩa $D(a, r)$ nào đó, và ở đó $f(z) = 0$ chỉ tại $z = a$.
+:::
+
+::: lean prop:cif-factor
 :::
 
 Chẳng hạn, $\sin z$ có một không điểm đơn tại $0$, vì $\sin' 0 = 1$, và $1 - \cos z = z^2/2 - z^4/24 + \dots$ có một không điểm cấp $2$. Hàm $z^3 \sin z$ có một không điểm cấp $4$ tại $0$, vì cấp cộng lại khi nhân.
@@ -40,6 +46,9 @@ Cho $A$ là tập các điểm $a \in U$ với $f^{(n)}(a) = 0$ với mọi $n \
 Nếu $c \in U$ là một điểm giới hạn của các không điểm, thì $f(c) = 0$ theo tính liên tục, và $c$ sẽ là một không điểm cấp hữu hạn. Theo @prop:cif-factor, có một đĩa tâm $c$ không chứa không điểm nào khác, mâu thuẫn.
 :::
 
+::: lean prop:cif-zeros-isolated
+:::
+
 Vậy trong mỗi tập compact $K \subseteq U$, một hàm chỉnh hình khác không trên một miền chỉ có hữu hạn không điểm: vô hạn không điểm sẽ có một điểm giới hạn trong $K$ theo @thm:cpt-sequential-equivalence. Tập mọi không điểm là đếm được, vì $U$ là hợp đếm được của các tập compact.
 
 ## Định lý đồng nhất
@@ -50,6 +59,9 @@ Cho $U$ là một miền, và cho $f$ và $g$ chỉnh hình trên $U$. Nếu $f 
 
 ::: proof
 Các không điểm của $f - g$ chứa $E$, nên chúng có một điểm giới hạn trong $U$. Theo @prop:cif-zeros-isolated, $f - g$ đồng nhất bằng $0$.
+:::
+
+::: lean thm:cif-identity
 :::
 
 Đây là **định lý đồng nhất**. Một hàm chỉnh hình trên một miền được xác định bởi các giá trị của nó trên một đoạn thẳng, trên một đĩa nhỏ, hoặc trên một dãy hội tụ gồm các điểm phân biệt có giới hạn nằm trong miền. Đặc biệt mỗi hàm trên $\mathbb{R}$ có nhiều nhất một mở rộng chỉnh hình lên một miền chứa $\mathbb{R}$, nên $e^z$, $\sin z$ và $\cos z$ của Chương 2 là các mở rộng duy nhất có thể của các hàm thực.

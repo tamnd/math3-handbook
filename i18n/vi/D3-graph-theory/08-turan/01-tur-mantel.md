@@ -1,7 +1,7 @@
 ---
 title: "Định lý Mantel"
 source: content/D3-graph-theory/08-turan/01-tur-mantel.md
-source_hash: "e3d4bbe9"
+source_hash: "71b5a6a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Một đồ thị không có tam giác vẫn có thể có nhiều cạnh: đồ
 Cho $H$ là một đồ thị. Một đồ thị $G$ là [không chứa $H$]{.idx} nếu không đồ thị con nào của $G$ đẳng cấu với $H$. **Số cực trị** $\operatorname{ex}(n, H)$ là số cạnh lớn nhất của một đồ thị không chứa $H$ trên $n$ đỉnh. Một đồ thị không chứa $H$ trên $n$ đỉnh với $\operatorname{ex}(n, H)$ cạnh là một [đồ thị cực trị]{.idx} cho $H$.
 :::
 
+::: lean def:tur-extremal-number
+:::
+
 Ở đây “đồ thị con” không có nghĩa là đồ thị con cảm sinh. Một đồ thị chứa $C_4$ nếu nó có bốn đỉnh $a, b, c, d$ với các cạnh $ab$, $bc$, $cd$, $da$, bất kể $ac$ và $bd$ có là cạnh hay không. Mọi đồ thị trên $n$ đỉnh có nhiều nhất $\binom{n}{2}$ cạnh, nên $\operatorname{ex}(n, H) \le \binom{n}{2}$, với đẳng thức khi $H$ có nhiều hơn $n$ đỉnh.
 
 ## Ba cách chứng minh
 
 ::: theorem thm:tur-mantel (Định lý Mantel)
 Một đồ thị trên $n$ đỉnh không có tam giác có nhiều nhất $\lfloor n^2/4 \rfloor$ cạnh. Đồ thị duy nhất không có tam giác và có $\lfloor n^2/4 \rfloor$ cạnh là $K_{\lfloor n/2 \rfloor, \lceil n/2 \rceil}$. Vậy $\operatorname{ex}(n, K_3) = \lfloor n^2/4 \rfloor$.
+:::
+
+::: lean thm:tur-mantel
 :::
 
 Cách chứng minh thứ nhất nhìn vào hai đầu mút của một cạnh. Nếu $uv$ là một cạnh của một đồ thị không có tam giác, thì không đỉnh nào kề với cả $u$ và $v$, như @fig:tur-mantel cho thấy. Vậy các lân cận $N(u)$ và $N(v)$ rời nhau, và $\deg u + \deg v \le n$.

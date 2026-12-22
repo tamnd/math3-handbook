@@ -18,9 +18,7 @@ Let $Z_1, Z_2, \ldots$ be independent with $Z_j \sim \operatorname{Poisson}(m_j)
 :::
 
 ::: proof
-If some $m_j = \infty$, both sides are infinite. So let all $m_j$ be finite, and put $T_n = Z_1 + \cdots + Z_n$ and $M_n = m_1 + \cdots + m_n$. By @prop:chf-sum and @prop:chf-table, $T_n$ has the characteristic function $\prod_{j \le n} \exp(m_j(e^{it} - 1)) = \exp(M_n(e^{it} - 1))$. This is the one of $\operatorname{Poisson}(M_n)$, so $T_n \sim \operatorname{Poisson}(M_n)$ by @thm:chf-uniqueness. The events $\{T_n \le k\}$ decrease to $\{\sum_j Z_j \le k\}$, so
-$$ \mathbb{P}\Big(\sum_j Z_j \le k\Big) = \lim_{n \to \infty} \sum_{i=0}^{k} e^{-M_n} \frac{M_n^i}{i!} . $$
-Let $M = \lim M_n$. If $M < \infty$, the limit is the sum with $M$ in place of $M_n$. If $M = \infty$, it is $0$ for each $k$, so $\sum_j Z_j = \infty$ almost surely.
+If some $m_j = \infty$, both sides are infinite. So let all $m_j$ be finite, and put $T_n = Z_1 + \cdots + Z_n$ and $M_n = m_1 + \cdots + m_n$. By @prop:chf-sum and @prop:chf-table, $T_n$ has the characteristic function $\prod_{j \le n} \exp(m_j(e^{it} - 1)) = \exp(M_n(e^{it} - 1))$. This is the one of $\operatorname{Poisson}(M_n)$, so $T_n \sim \operatorname{Poisson}(M_n)$ by @thm:chf-uniqueness. The events $\{T_n \le k\}$ decrease to $\{\sum_j Z_j \le k\}$, so $\mathbb{P}(\sum_j Z_j \le k) = \lim_n \sum_{i=0}^{k} e^{-M_n} M_n^i / i!$. Let $M = \lim M_n$. If $M < \infty$, the limit is the sum with $M$ in place of $M_n$. If $M = \infty$, it is $0$ for each $k$, so $\sum_j Z_j = \infty$ almost surely.
 :::
 
 ## Existence and uniqueness

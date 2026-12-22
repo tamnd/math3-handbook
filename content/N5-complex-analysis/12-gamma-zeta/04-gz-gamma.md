@@ -22,6 +22,9 @@ $$ \int_{1/n}^{n} t^{z} e^{-t} \, dt = \Big[ -t^{z} e^{-t} \Big]_{1/n}^{n} + z \
 and the boundary terms tend to $0$ for $\operatorname{Re} z > 0$. This is $\Gamma(z + 1) = z \Gamma(z)$. The conjugate of $t^{z - 1}$ is $t^{\bar z - 1}$, since $\ln t$ is real, which gives the last identity.
 :::
 
+::: lean prop:gz-gamma-holomorphic
+:::
+
 The value $\Gamma(\frac12)$ comes from the Gaussian integral (@thm:gaussian-integral). The substitution $t = u^2$ gives
 $$ \Gamma\big( \tfrac12 \big) = \int_0^\infty t^{-1/2} e^{-t} \, dt = 2 \int_0^\infty e^{-u^2} \, du = \sqrt\pi . $$ {#eq:gz-gamma-half}
 
@@ -34,6 +37,9 @@ $$ \Gamma(z) = \frac{\Gamma(z + n + 1)}{z (z + 1) \cdots (z + n)} , \qquad \oper
 
 ::: proof
 For each $n \ge 0$ the right side of @eq:gz-gamma-shift is holomorphic on the half plane $\operatorname{Re} z > -n - 1$ minus the points $0, -1, \dots, -n$. By $\Gamma(z + 1) = z \Gamma(z)$, applied $n + 1$ times, it equals $\Gamma$ on $\operatorname{Re} z > 0$. The formulas for $n$ and $n + 1$ agree on the common domain, by the identity theorem, since this domain is connected and contains the right half plane. So together they define one holomorphic function on $\mathbb{C} \setminus \{0, -1, -2, \dots\}$. The identity $\Gamma(z + 1) = z \Gamma(z)$ holds on the right half plane, so it holds on the whole connected domain. Any other continuation agrees with this one by the identity theorem.
+:::
+
+::: lean thm:gz-gamma-continuation
 :::
 
 The theorem uses a functional equation to cross the boundary of the half plane. The integral itself diverges for $\operatorname{Re} z \le 0$, so it gives no information there, but the equation does.

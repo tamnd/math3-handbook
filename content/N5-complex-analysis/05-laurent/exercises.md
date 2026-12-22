@@ -108,3 +108,6 @@ Let $f$ be holomorphic on $A(a; r, R)$ with Laurent coefficients $c_n$. Let $A(a
 ::: exercise exr:laur-lean {level=2 lean=true}
 In Mathlib, `Complex.differentiableOn_update_limUnder_of_bddAbove` is Riemann's theorem. If $f$ is complex differentiable on $s \setminus \{c\}$, $s$ is a neighbourhood of $c$ and $\|f\|$ is bounded there, then $f$, given its limit as the value at $c$, is complex differentiable on $s$. Use it, with the bound `Complex.sin_bound`, to show that $\sin z / z$ with this value at $0$ is complex differentiable on the unit disc.
 :::
+
+::: lean exr:laur-lean
+:::

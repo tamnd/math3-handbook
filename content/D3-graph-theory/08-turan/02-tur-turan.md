@@ -10,8 +10,14 @@ Mantel's extremal graph has two parts. To avoid $K_{r+1}$, we take $r$ parts.
 A graph is a **complete multipartite graph** if its vertex set has a partition into independent sets, the parts, such that any two vertices in different parts are adjacent. With $r$ parts it is a [complete $r$-partite graph]{.idx}, and with the part sizes $n_1, \dots, n_r$ we write it $K_{n_1, \dots, n_r}$.
 :::
 
+::: lean def:tur-complete-multipartite
+:::
+
 ::: definition def:tur-turan-graph (Turán graph)
 Let $n \ge 0$ and $r \ge 1$. The **Turán graph** $T_r(n)$ is the complete $r$-partite graph on $n$ vertices whose part sizes differ by at most 1. Its number of edges is $t_r(n)$.
+:::
+
+::: lean def:tur-turan-graph
 :::
 
 Write $n = qr + s$ with $0 \le s < r$. Then $T_r(n)$ has $s$ parts of size $q + 1$ and $r - s$ parts of size $q$. If $n < r$, some parts are empty and $T_r(n) = K_n$. @fig:tur-turan-graph shows three Turán graphs on ten vertices. The graph $T_2(n)$ is Mantel's graph $K_{\lfloor n/2 \rfloor, \lceil n/2 \rceil}$.
@@ -34,10 +40,16 @@ The Turán graphs on ten vertices with two, three and four parts. More parts giv
 3. Let two parts have sizes $a \ge b + 2$. Move one vertex from the part of size $a$ to the part of size $b$. The vertex loses $b$ neighbours and gains $a - 1$, so the edge count grows by $a - 1 - b \ge 1$. So a complete $r$-partite graph with the most edges has part sizes that differ by at most 1. These sizes are determined by $n$ and $r$, so the graph is $T_r(n)$.
 :::
 
+::: lean prop:tur-edge-count
+:::
+
 ## Turán's theorem
 
 ::: theorem thm:tur-turan (Turán's theorem)
 Let $r \ge 1$. A graph on $n$ vertices with no $K_{r+1}$ has at most $t_r(n)$ edges. So $\operatorname{ex}(n, K_{r+1}) = t_r(n) \le \left(1 - \frac{1}{r}\right) \frac{n^2}{2}$.
+:::
+
+::: lean thm:tur-turan
 :::
 
 For $r = 2$ this is Mantel's theorem, since $t_2(n) = \lfloor n^2/4 \rfloor$.
@@ -58,6 +70,9 @@ The proof shows that an extremal graph contains a $K_r$ whose vertices are joine
 Let $u$ and $v$ be two vertices of a graph $G$ that are not adjacent. The **Zykov symmetrization** of $u$ to $v$ removes all edges at $u$, and joins $u$ to every neighbour of $v$. Then $u$ and $v$ have the same neighbours.
 :::
 
+::: lean def:tur-symmetrization
+:::
+
 @fig:tur-symmetrization shows one step. Two facts make it useful. First, the step changes the number of edges by $\deg v - \deg u$, since $u$ is not a neighbour of $v$. Second, it creates no new clique. A clique of the new graph that contains $u$ does not contain $v$, since $u$ and $v$ are not adjacent. Put $v$ in place of $u$, and we get a clique of $G$ of the same size.
 
 ::: figure fig:tur-symmetrization {fig=d3-tur-symmetrization width=0.75}
@@ -76,6 +91,9 @@ $$ (\deg y - \deg x) + (\deg y - \deg z + 1) \ge 1 , $$
 again a contradiction.
 
 So the classes of the relation are independent sets, and any two vertices in different classes are adjacent: $G$ is complete multipartite. It has no $K_{r+1}$, so it has at most $r$ parts. By @prop:tur-edge-count it is $T_r(n)$. This proves Turán's theorem again, and it shows that every graph with no $K_{r+1}$ and $t_r(n)$ edges is $T_r(n)$.
+:::
+
+::: lean thm:tur-turan-unique
 :::
 
 The proof is an algorithm, if we run the steps on any graph with no $K_{r+1}$. Each step adds at least one edge, so the loop stops after at most $\binom{n}{2}$ steps.

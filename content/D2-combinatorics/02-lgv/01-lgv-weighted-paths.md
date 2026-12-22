@@ -18,6 +18,9 @@ $$ m(u, v) = \sum_{P \colon u \to v} w(P) , $$
 the sum over all paths from $u$ to $v$. For sources $a_1, \dots, a_k$ and sinks $b_1, \dots, b_k$, the **path matrix** is the $k \times k$ matrix $M = \bigl( m(a_i, b_j) \bigr)_{i,j=1}^{k}$.
 :::
 
+::: lean def:lgv-path-matrix
+:::
+
 When all weights are 1, $m(u, v)$ is the number of paths from $u$ to $v$. Weights that are variables keep track of the steps that a path takes, as the weights of a weighted set did in Chapter 1.
 
 ::: example

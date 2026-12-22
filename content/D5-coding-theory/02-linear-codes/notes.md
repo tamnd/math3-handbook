@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-Hamming's paper of 1950 already describes a code by its parity checks, and reads the place of the error from the checks that fail [@hamming1950]. D. Slepian studied the binary linear codes as subgroups of $\mathbb{F}_2^n$ in 1956. He used the standard array and showed that it gives the best decoder for the binary symmetric channel. Such codes were later called group codes.
+Hamming's paper of 1950 already describes a code by its parity checks, and reads the place of the error from the checks that fail [@hamming1950]. D. Slepian studied the binary linear codes as subgroups of $\mathbb{F}_2^n$ in 1956 and called them group alphabets [@slepian1956]. He used the standard array and proved that it gives the best decoder for the binary symmetric channel.
 
-E. R. Berlekamp, R. J. McEliece and H. C. A. van Tilborg proved in 1978 that the decoding of linear codes is NP-hard [@berlekamp1978]. They start from three-dimensional matching, a problem of the list of R. M. Karp [@karp1972]. McEliece's cryptosystem of the same year uses a hidden Goppa code of length 1024 with 50 errors added on purpose.
+E. R. Berlekamp, R. J. McEliece and H. C. A. van Tilborg proved in 1978 that the decoding of linear codes is NP-hard [@berlekamp1978]. They start from three-dimensional matching, a problem of the list of R. M. Karp [@karp1972]. McEliece's cryptosystem of the same year uses a hidden Goppa code of length 1024 with 50 errors added on purpose [@mceliece1978].
 
 ## Where it goes
 

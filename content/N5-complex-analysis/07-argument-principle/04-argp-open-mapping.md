@@ -35,6 +35,9 @@ Let $U$ be a region and $f$ holomorphic and not constant on $U$. Then $f(V)$ is 
 Let $a \in V$. If $f - f(a)$ were $0$ on a disc about $a$, then $f$ would be constant on $U$ by @thm:cif-identity. So $f - f(a)$ has a zero of some finite order $m \ge 1$ at $a$. Take $\varepsilon$ and $\delta$ from @thm:argp-local-form, with $\varepsilon$ so small that $D(a, \varepsilon) \subseteq V$. Each $w$ in $D(f(a), \delta)$ has a preimage in $D(a, \varepsilon)$, so $D(f(a), \delta) \subseteq f(V)$.
 :::
 
+::: lean thm:argp-open-mapping
+:::
+
 We call @thm:argp-open-mapping the **open mapping theorem for holomorphic functions**. @fig:argp-open shows the disc in the image that the proof provides.
 
 ::: figure fig:argp-open {fig=n5-argp-open width=1}
@@ -47,6 +50,9 @@ The theorem gives the maximum modulus principle again (@thm:cif-maximum-modulus)
 
 ::: definition def:argp-univalent (Univalent function)
 A **univalent function** on an open set $U$ is a holomorphic function $f \colon U \to \mathbb{C}$ that is injective.
+:::
+
+::: lean def:argp-univalent
 :::
 
 ::: proposition prop:argp-univalent-derivative (The derivative of a univalent function)

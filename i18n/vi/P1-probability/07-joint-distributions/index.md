@@ -1,7 +1,7 @@
 ---
 title: Phân phối đồng thời
 source: content/P1-probability/07-joint-distributions/index.md
-source_hash: "74f0ec90"
+source_hash: "8c0cadd8"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,4 +26,4 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần tính liên tục của xác suất (@thm:continuity-of-probability), các biến cố độc lập toàn phần (@def:mutually-independent), các biến ngẫu nhiên cùng với hàm phân phối, hàm khối xác suất và mật độ của chúng (@def:random-variable, @def:distribution-function, @def:pmf, @def:density), và kỳ vọng cùng các quy tắc của nó (@def:expectation-general, @thm:linearity-expectation, @thm:lotus, @def:variance). Chương 5 và Chương 6 cho các phân phối có tên. Tích phân bội hai trên các miền đơn giản lấy từ N2, Chương 10, và mỗi lần dùng ta sẽ nói rõ ta dùng gì.
+Bạn cần tính liên tục của xác suất (@thm:continuity-of-probability), các biến cố độc lập toàn phần (@def:mutually-independent), các biến ngẫu nhiên cùng với hàm phân phối, hàm khối xác suất và mật độ của chúng (@def:random-variable, @def:distribution-function, @def:pmf, @def:density), và kỳ vọng cùng các quy tắc của nó (@def:expectation-general, @thm:linearity-expectation, @thm:lotus, @def:variance). Chương 5 và Chương 6 cho các phân phối có tên. Hai mục dùng kết quả của N2, là tập sách không thuộc kiến thức cần có của cuốn này. @sec:jd-joint-densities giới thiệu tích phân bội hai trên các miền đơn giản, từ N2, Chương 10, và nhắc lại mọi điều mà các mục sau cần. @sec:jd-change-of-variables lấy công thức đổi biến từ N2, Chương 11.

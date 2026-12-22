@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N5-complex-analysis/03-cauchy-theorem/exercises.md
-source_hash: "8e4428b4"
+source_hash: "5293bf19"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,6 +78,9 @@ Mathlib viết tích phân trên $C(c, R)$ là `∮ z in C(c, R), f z`.
 1. Dùng `circleIntegral.integral_sub_center_inv` để chứng minh rằng $\oint_{C(c, 1)} \frac{dz}{z - c} = 2\pi i$ với mỗi $c \in \mathbb{C}$.
 2. Dùng `circleIntegral.integral_sub_zpow_of_ne` để chứng minh rằng $\oint_{C(c, R)} (z - c)^2 \, dz = 0$, với số mũ là một số nguyên.
 3. Vì sao bổ đề thứ hai không cần điều kiện nào trên $R$?
+:::
+
+::: lean exr:cint-lean
 :::
 
 ::: exercise exr:cint-goursat-rectangle {level=3}

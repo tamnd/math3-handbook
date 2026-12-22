@@ -1,7 +1,7 @@
 ---
 title: Xích Markov
 source: content/P1-probability/12-markov/index.md
-source_hash: "cfeb1cf5"
+source_hash: "20f71d70"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,6 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 1, bạn cần tính liên tục của xác suất (@thm:continuity-of-probability). Từ Chương 2, bạn cần xác suất có điều kiện và công thức xác suất toàn phần (@def:conditional-probability, @thm:total-probability). Từ Chương 4, bạn cần kỳ vọng, tính tuyến tính của nó và công thức đuôi cho kỳ vọng (@def:expectation-general, @thm:linearity-expectation, @prop:tail-formula). Từ Chương 5, bạn cần phân phối hình học và phân phối nhị thức (@def:geometric, @def:binomial). @sec:markov-ergodic dùng luật mạnh số lớn từ Chương 10 (@thm:strong-law).
+Từ Chương 1, bạn cần tính liên tục của xác suất (@thm:continuity-of-probability). Từ Chương 2, bạn cần xác suất có điều kiện và công thức xác suất toàn phần (@def:conditional-probability, @thm:total-probability). Từ Chương 3, bạn cần phép biến đổi phân vị (@thm:quantile-transform). Từ Chương 4, bạn cần kỳ vọng, tính tuyến tính của nó và công thức đuôi cho kỳ vọng (@def:expectation-general, @thm:linearity-expectation, @prop:tail-formula). Từ Chương 5, bạn cần phân phối hình học và phân phối nhị thức (@def:geometric, @def:binomial). @sec:markov-ergodic dùng luật mạnh số lớn từ Chương 10 (@thm:strong-law).
 
 Từ D1, bạn cần các hành trình và các đồ thị liên thông (@def:walk, @def:connected), bậc và bổ đề bắt tay (@def:degree, @thm:handshake), đồ thị hai phía (@def:bipartite-graph) và các hệ thức truy hồi tuyến tính với hệ số hằng (@def:linear-recurrence). Từ F1, bạn cần các quan hệ tương đương (@def:equivalence-relation) và định lý Bézout (@thm:bezout). Từ N1, bạn cần chuỗi hình học (@prop:ser-geometric) và công thức Stirling (@thm:stirling). Các ma trận từ A1 hữu ích trong một mục liên kết, nhưng chương này không cần đến chúng.

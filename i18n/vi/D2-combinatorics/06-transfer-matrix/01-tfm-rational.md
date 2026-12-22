@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh hữu tỉ
 source: content/D2-combinatorics/06-transfer-matrix/01-tfm-rational.md
-source_hash: "55652b7b"
+source_hash: "10f2c410"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một số số đếm là các đa thức theo $n$ phụ thuộc vào số dư 
 
 ::: definition def:tfm-quasipolynomial (Tựa đa thức)
 Một hàm $f$ từ các số nguyên $n \ge 0$ vào các số phức là một **tựa đa thức** nếu có một số nguyên $N \ge 1$ và các đa thức $f_0, \dots, f_{N-1}$ với $f(n) = f_i(n)$ mỗi khi $n \equiv i \pmod N$. Số $N$ là một chu kỳ của $f$, và bậc lớn nhất của các $f_i$ là bậc của $f$.
+:::
+
+::: lean def:tfm-quasipolynomial
 :::
 
 Một hàm tuần hoàn, như $(-1)^n$ hay $\zeta^n$ với một căn của đơn vị $\zeta$, là một tựa đa thức bậc 0. Các tích của nó với các đa thức, như $n (-1)^n$, và các tổng của những tích như vậy cũng thế. Định lý tiếp theo nói rằng đó là tất cả các ví dụ mà một hàm hữu tỉ có thể cho.

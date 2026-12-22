@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="203.4pt" viewBox="0 0 377.57 203.4">
 <!-- figure n2-front-chapter-graph from figs/N2/n2-front-chapter-graph.py, function chapter_graph; fig:n2-chapter-graph -->
-<metadata id="m3-figure">{"name": "n2-front-chapter-graph", "source": "figs/N2/n2-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:n2-chapter-graph"], "sha256": "484f9a43b4dbb8ddf8762a94324ace006a86487ca79a1d518dbae95590ec0dab", "alt": "Four rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I is a wide band along the bottom. Above it, Part II is on the left and Part III on the right, with an arrow from Part II to Part III. Part IV is a wide band along the top, and arrows go straight up to it from Part II and from Part III."}</metadata>
+<metadata id="m3-figure">{"name": "n2-front-chapter-graph", "source": "figs/N2/n2-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:n2-chapter-graph"], "sha256": "9695961bcf923004f45847bc939b0a3840b45e45350d69c43f421b91cdedeffd", "alt": "Four rounded boxes, one for each part of the book, with the numbers and titles of its chapters. Part I is a wide band along the bottom. Above it, Part II is on the left and Part III on the right, with an arrow from Part II to Part III. Part IV is a wide band along the top, and arrows go straight up to it from Part II and from Part III."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

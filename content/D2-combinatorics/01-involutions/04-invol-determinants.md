@@ -48,6 +48,9 @@ $$ \sum_{\sigma} \operatorname{sgn} \sigma \; x_1^{\sigma(1) - 1} \cdots x_n^{\s
 by @thm:det-formula.
 :::
 
+::: lean thm:invol-vandermonde-tournaments
+:::
+
 @fig:invol-tournament shows one pair of the involution for $n = 4$. Of the $2^6 = 64$ tournaments on $[4]$, the $4! = 24$ transitive ones survive, and the other 40 cancel in 20 pairs.
 
 ::: figure fig:invol-tournament {fig=d2-invol-tournament width=0.8}

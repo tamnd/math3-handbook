@@ -10,6 +10,9 @@ Some of the most useful equivalences reverse the arrows. A space and its dual, a
 A **dual equivalence** between $\mathcal{C}$ and $\mathcal{D}$ is an equivalence of categories $\mathcal{C}^{\mathrm{op}} \simeq \mathcal{D}$. Then $\mathcal{C}$ and $\mathcal{D}$ are **dually equivalent**.
 :::
 
+::: lean def:eqv-dual
+:::
+
 Written out, a dual equivalence is a pair of contravariant functors $F \colon \mathcal{C} \to \mathcal{D}$ and $G \colon \mathcal{D} \to \mathcal{C}$ with natural isomorphisms $1_{\mathcal{C}} \cong G \circ F$ and $1_{\mathcal{D}} \cong F \circ G$. The composite of two contravariant functors is covariant, so both composites are functors in the usual sense. By the criterion, a contravariant functor is part of a dual equivalence exactly when each map $\mathcal{C}(X, Y) \to \mathcal{D}(F(Y), F(X))$ is a bijection and each object of $\mathcal{D}$ is isomorphic to some $F(X)$.
 
 ## Spaces of finite dimension
@@ -20,6 +23,9 @@ The functor $V \mapsto V^{*}$, $T \mapsto T'$ is a dual equivalence of $\mathsf{
 
 ::: proof
 Let $D \colon \mathsf{FinVect}_K^{\mathrm{op}} \to \mathsf{FinVect}_K$ be the dual space functor, and take $D$ itself, read as a contravariant functor the other way, as the candidate inverse. Both composites send $V$ to $V^{**}$ and $T$ to $T''$. The evaluation maps $E_V \colon V \to V^{**}$ are natural by @thm:fnt-double-dual, and they are isomorphisms in finite dimension (A2, @thm:dual-double-dual). So $E$ is a natural isomorphism $1 \Rightarrow D \circ D^{\mathrm{op}}$ of functors on $\mathsf{FinVect}_K$. Read in the opposite category, the inverses $E_V^{-1}$ give a natural isomorphism $1 \Rightarrow D^{\mathrm{op}} \circ D$ on $\mathsf{FinVect}_K^{\mathrm{op}}$. @fig:eqv-dual-vect shows the naturality square of $E$.
+:::
+
+::: lean thm:eqv-dual-vect
 :::
 
 The two directions of linear algebra meet here. Chapter 2 showed that over $\mathbb{Q}$ no family of isomorphisms $V \to V^{*}$ is natural (@thm:fnt-no-natural-dual). The theorem says something different: the category is equivalent to its opposite, and the equivalence is the dual. A subspace $U \subseteq V$ goes to a quotient $V^{*} \to U^{*}$, an injective map goes to a surjective one, and the kernel of $T$ corresponds to the cokernel of $T'$.
@@ -44,6 +50,9 @@ The contravariant functor $\mathcal{P} \colon \mathsf{FinSet} \to \mathsf{FinBoo
 *Each finite Boolean algebra is a power set.* Let $B$ be finite. An atom is a minimal element of $B \setminus \{0\}$. Let $A$ be the set of atoms and $h(b) = \{a \in A : a \le b\}$. For an atom $a$ and any $b$, the element $a \wedge b$ is $0$ or $a$, since $a \wedge b \le a$. If $a \wedge b = 0$, then $a = a \wedge (b \vee b') = a \wedge b'$. So $a$ lies below $b$ or $b'$, and not below both, since $b \wedge b' = 0$. Hence $h(b') = A \setminus h(b)$. Also $a \le b \wedge c$ exactly when $a \le b$ and $a \le c$, so $h(b \wedge c) = h(b) \cap h(c)$. By De Morgan, $h$ keeps $\vee$ too, and $h(0) = \varnothing$, $h(1) = A$. So $h$ is a homomorphism $B \to \mathcal{P}(A)$.
 
 Each element $b \ne 0$ has an atom below it, since $B$ is finite. If $b \ne c$, then $b \wedge c' \ne 0$ or $c \wedge b' \ne 0$, since otherwise $b \le c \le b$. An atom below $b \wedge c'$ lies in $h(b)$ and not in $h(c)$, so $h$ is injective. For $S \subseteq A$, let $s$ be the join of $S$. An atom $a \notin S$ meets each $t \in S$ in $0$, since $a \wedge t$ is $0$ or equal to both $a$ and $t$. So $a \wedge s = 0$ by distributivity, and $h(s) = S$. Thus $h$ is an isomorphism $B \cong \mathcal{P}(A)$, and $\mathcal{P}$ reaches every object up to isomorphism.
+:::
+
+::: lean thm:eqv-boolean
 :::
 
 So a finite Boolean algebra has $2^n$ elements, and a homomorphism $\mathcal{P}(X) \to \mathcal{P}(Y)$ is the inverse image of exactly one map $Y \to X$. There are $|X|^{|Y|}$ of them. @fig:eqv-boolean shows one.

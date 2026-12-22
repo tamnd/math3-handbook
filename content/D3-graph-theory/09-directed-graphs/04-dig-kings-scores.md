@@ -10,6 +10,9 @@ A tournament ranks its players, but often no ranking is fair: in a directed cycl
 A **king** of a tournament $T$ is a vertex $v$ that reaches every other vertex along a directed path of length at most 2. So for each $w \ne v$, either $v \to w$, or $v \to x \to w$ for some vertex $x$.
 :::
 
+::: lean def:dig-king
+:::
+
 H. G. Landau studied the pecking order of hens in 1953 [@landau1953]. He noticed that the hen with the most wins is always a king.
 
 ::: theorem thm:dig-landau-king (Landau's king theorem)
@@ -30,6 +33,9 @@ A tournament on six vertices. The king $v$ has the largest score, 3. It beats $a
 
 ::: definition def:dig-score-sequence (Score sequence)
 The **score sequence** of a tournament on $n$ vertices is the list of its scores in increasing order, $s_1 \le s_2 \le \dots \le s_n$.
+:::
+
+::: lean def:dig-score-sequence
 :::
 
 The scores satisfy a simple necessary condition. Any $k$ vertices play $\binom{k}{2}$ games among themselves, and each of these games gives a point to one of the $k$. So the $k$ smallest scores add up to at least $\binom{k}{2}$. Landau proved that this condition is enough.

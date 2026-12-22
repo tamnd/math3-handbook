@@ -10,6 +10,9 @@ $$ z^a = e^{a \operatorname{Log} z} . $$ {#eq:cps-principal-power}
 The **principal square root** is $\sqrt{z} = z^{1/2} = e^{\frac12 \operatorname{Log} z} = \sqrt{|z|} \, e^{i \operatorname{Arg}(z)/2}$, with $\sqrt{0} = 0$.
 :::
 
+::: lean def:cps-power
+:::
+
 A branch $e^{aL(z)}$ of the power is holomorphic on $U$, as a composition of holomorphic functions, and the chain rule gives
 $$ \frac{d}{dz} e^{a L(z)} = \frac{a}{z} \, e^{a L(z)} = a \, e^{(a - 1) L(z)} . $$
 So the derivative of $z^a$ is $a z^{a-1}$, where both powers use the same branch. The principal power is holomorphic on the slit plane $\mathbb{C}^-$.

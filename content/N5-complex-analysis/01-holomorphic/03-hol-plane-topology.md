@@ -20,6 +20,9 @@ The functions of complex analysis live on open sets, and most theorems need open
 A **region** is a nonempty open [[connected-set]] $U \subseteq \mathbb{C}$.
 :::
 
+::: lean def:hol-region
+:::
+
 The plane, the disc $\mathbb{D}$, the half plane $\operatorname{Re} z > 0$, the annulus $1 < |z| < 2$ and the slit plane $\mathbb{C} \setminus (-\infty, 0]$ are regions. The set $\{ z : |z| \neq 1 \}$ is open but not a region: the open sets $\mathbb{D}$ and $\{|z| > 1\}$ separate it. Many books call a region a domain. In a region we can walk from any point to any other along segments.
 
 ::: proposition prop:hol-region-polygonal (Regions are connected by polygonal paths)

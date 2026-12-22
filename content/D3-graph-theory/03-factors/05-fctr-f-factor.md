@@ -10,6 +10,9 @@ A $k$-factor asks for the same degree at every vertex. Often each vertex has its
 Let $G$ be a graph and $f$ a function from $V(G)$ to the nonnegative integers. An **f-factor** of $G$ is a factor $H$ of $G$ with $\deg_H(v) = f(v)$ for every vertex $v$.
 :::
 
+::: lean def:fctr-f-factor
+:::
+
 A $k$-factor is an $f$-factor with $f(v) = k$ for all $v$. If $f(v) > \deg_G(v)$ for some $v$, there is no $f$-factor. Otherwise Tutte's gadget turns $G$ into a graph $G_f$ as follows.
 
 - Each vertex $v$ of degree $d$ becomes $d$ *outer* vertices, one for each edge at $v$, and $d - f(v)$ *inner* vertices.

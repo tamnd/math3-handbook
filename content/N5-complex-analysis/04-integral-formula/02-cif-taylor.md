@@ -21,6 +21,9 @@ $$ f(z) = \frac{1}{2\pi i} \oint_{C(a, r)} \sum_{n = 0}^{\infty} \frac{f(\zeta) 
 with $a_n(r)$ the integral of @eq:cif-coefficients over $C(a, r)$. So on $D(a, r)$ the function $f$ is the sum of a power series, and by @prop:cps-coefficients its coefficients are $a_n(r) = f^{(n)}(a)/n!$. This does not depend on $r$, so one series serves for all $z$ in $D(a, R)$.
 :::
 
+::: lean thm:cif-analytic
+:::
+
 This is the theorem that makes complex analysis different from real analysis. For a real function, a derivative at each point does not give a second derivative, and even a function with all derivatives need not be the sum of its Taylor series (@ex:ps-flat). For a complex function, one complex derivative at each point of an open set gives all of them.
 
 ::: corollary cor:cif-smooth (Derivatives of all orders)
@@ -29,6 +32,9 @@ A holomorphic function on an open set $U$ has complex derivatives of all orders 
 
 ::: proof
 Near each point $f$ is a power series, and a power series has derivatives of all orders in its disc (@cor:cps-smooth). The partial derivatives of $u$ and $v$ come from $f' = u_x + i v_x = v_y - i u_y$ by @thm:hol-cauchy-riemann, applied again to $f'$, $f''$ and so on. So all of them are continuous, and @cor:hol-harmonic-parts applies without its extra hypothesis.
+:::
+
+::: lean cor:cif-smooth
 :::
 
 So the words holomorphic and analytic name the same functions on open sets. One direction is @cor:cps-analytic-holomorphic, and the other is @thm:cif-analytic.

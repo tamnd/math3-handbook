@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ bảo giác
 source: content/N5-complex-analysis/09-conformal/01-conf-conformal.md
-source_hash: "3925a06f"
+source_hash: "962cfe21"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $U \subseteq \mathbb{C}$ mở và cho $f \colon U \to \mathbb{C}$ khả vi t
 Cho $U \subseteq \mathbb{C}$ mở. Một hàm $f \colon U \to \mathbb{C}$ là *bảo giác tại* $a \in U$ nếu $f$ khả vi tại $a$ như một ánh xạ của $\mathbb{R}^2$ và ánh xạ tuyến tính $Df(a)$ khả nghịch. Ngoài ra, với mọi $v_1, v_2 \in \mathbb{C}$ khác không, góc từ $Df(a) v_1$ đến $Df(a) v_2$ bằng góc từ $v_1$ đến $v_2$. Một **ánh xạ bảo giác** trên $U$ là một hàm bảo giác tại mọi điểm của $U$.
 :::
 
+::: lean def:conf-conformal
+:::
+
 Góc trong định nghĩa có dấu. Một ánh xạ giữ nguyên độ lớn của mỗi góc và đổi dấu của nó, như $z \mapsto \bar z$, không bảo giác theo nghĩa này. Một số sách gọi những ánh xạ như vậy là phản bảo giác.
 
 ::: theorem thm:conf-holomorphic-conformal (Ánh xạ chỉnh hình là bảo giác)
@@ -26,6 +29,9 @@ Cho $U$ mở, cho $f \colon U \to \mathbb{C}$ khả vi tại $a \in U$ như mộ
 Viết $L = Df(a)$. Nếu $f$ khả vi phức tại $a$, thì $L v = f'(a) v$ với mọi $v$ (@thm:hol-cauchy-riemann), và $f'(a) \ne 0$ vì $L$ khả nghịch. Khi đó $\frac{L v_2}{L v_1} = \frac{v_2}{v_1}$, nên các góc được bảo toàn.
 
 Ngược lại, cho $L$ bảo toàn góc, và đặt $w = L(1) \ne 0$. Góc từ $1$ đến $i$ là $\frac{\pi}{2}$, nên $\frac{L(i)}{w}$ có acgumen $\frac{\pi}{2}$, và $L(i) = t i w$ với một $t > 0$ nào đó. Góc từ $1$ đến $1 + i$ là $\frac{\pi}{4}$. Vì $L(1 + i) = w (1 + ti)$, số $1 + ti$ có acgumen $\frac{\pi}{4}$, nên $t = 1$. Khi đó $L(x + iy) = x w + y i w = w (x + iy)$ với $x$ và $y$ thực. Vậy $L$ là phép nhân với $w$, và $f$ khả vi phức tại $a$ với $f'(a) = w$ (@def:hol-complex-differentiable).
+:::
+
+::: lean thm:conf-holomorphic-conformal
 :::
 
 Vậy một [[holomorphic-function|hàm chỉnh hình]] là bảo giác tại mỗi điểm nơi đạo hàm của nó khác $0$. @fig:conf-angles cho thấy ánh xạ $z \mapsto z^2$ gần $a = 1 + 0.5i$. Hai đường thẳng qua $a$ đi tới hai parabol qua $a^2$, và các parabol gặp nhau theo cùng góc như các đường thẳng.
@@ -42,6 +48,9 @@ Một ánh xạ bảo giác không nhất thiết đơn ánh: hàm mũ bảo gi�
 
 ::: definition def:conf-equivalent (Tương đương bảo giác)
 Hai miền $U$ và $V$ là **tương đương bảo giác** nếu có một ánh xạ chỉnh hình song ánh $f \colon U \to V$ với $f'(z) \ne 0$ với mọi $z \in U$. Một ánh xạ như vậy là một ánh xạ bảo giác từ $U$ lên $V$. Một ánh xạ bảo giác từ $U$ lên chính nó là một *tự đẳng cấu* của $U$.
+:::
+
+::: lean def:conf-equivalent
 :::
 
 Chương 7 chứng minh rằng một hàm chỉnh hình đơn ánh có đạo hàm không có không điểm, nên điều kiện $f' \ne 0$ suy ra từ các điều kiện khác. Ở đây ta giữ nó trong định nghĩa.

@@ -1,7 +1,7 @@
 ---
 title: Các phân phối liên tục kinh điển
 source: content/P1-probability/06-continuous-distributions/index.md
-source_hash: "22c1cd2d"
+source_hash: "a2c76b44"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,4 +27,4 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 1, bạn cần xác suất đều trên một khoảng (@def:uniform-interval). Từ Chương 3, bạn cần mật độ, hàm phân phối, mật độ của một hàm đơn điệu và phép biến đổi phân vị (@def:density, @thm:cdf-properties, @thm:density-transform, @thm:quantile-transform). Từ Chương 4, bạn cần kỳ vọng của một biến có mật độ, luật của nhà thống kê vô thức, phương sai và công thức đuôi (@def:expectation-density, @thm:lotus, @prop:variance-formula, @prop:tail-formula). Từ Chương 5, bạn cần phân phối hình học và tính không nhớ của nó (@def:geometric, @thm:geometric-memoryless, @prop:dl-slots-limit). Từ giáo trình giải tích, bạn cần tích phân suy rộng, tích phân Gauss (@thm:gaussian-integral), hàm gamma (@def:gamma-function) và công thức Simpson (@def:simpson-rule, @thm:simpson-error).
+Từ Chương 1, bạn cần xác suất đều trên một khoảng (@def:uniform-interval). Từ Chương 2, bạn cần quy tắc cho phần bù của các biến cố độc lập (@prop:cp-independent-complements). Từ Chương 3, bạn cần mật độ, hàm phân phối, mật độ của một hàm đơn điệu và phép biến đổi phân vị (@def:density, @thm:cdf-properties, @thm:density-transform, @thm:quantile-transform). Từ Chương 4, bạn cần kỳ vọng của một biến có mật độ, luật của nhà thống kê vô thức, phương sai và công thức đuôi (@def:expectation-density, @thm:lotus, @prop:variance-formula, @prop:tail-formula). Từ Chương 5, bạn cần phân phối hình học và tính không nhớ của nó (@def:geometric, @thm:geometric-memoryless, @prop:dl-slots-limit). Từ giáo trình giải tích, bạn cần tích phân suy rộng, tích phân Gauss (@thm:gaussian-integral), hàm gamma (@def:gamma-function) và công thức Simpson (@def:simpson-rule, @thm:simpson-error).

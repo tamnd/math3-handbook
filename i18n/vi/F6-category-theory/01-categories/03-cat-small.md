@@ -1,7 +1,7 @@
 ---
 title: Những phạm trù nhỏ mà bạn viết ra được
 source: content/F6-category-theory/01-categories/03-cat-small.md
-source_hash: "b7eb077f"
+source_hash: "546286e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một vị nhóm là một nhóm không có nghịch đảo. Ta cố định đ�
 
 ::: definition def:cat-monoid (Vị nhóm)
 Một **vị nhóm** là một tập $M$ với một phép nhân có tính kết hợp $M \times M \to M$ và một phần tử $1 \in M$ sao cho $1 m = m = m 1$ với mọi $m \in M$. Một đồng cấu vị nhóm $\varphi \colon M \to N$ thỏa mãn $\varphi(mn) = \varphi(m) \varphi(n)$ và $\varphi(1) = 1$.
+:::
+
+::: lean def:cat-monoid
 :::
 
 Các ví dụ về vị nhóm là $(\mathbb{N}, +, 0)$ và $(\mathbb{Z}, \cdot, 1)$. Các ví dụ khác là các từ trên một bảng chữ cái với phép ghép nối và từ rỗng làm $1$, các ánh xạ $X \to X$ của một tập với phép hợp thành, và các ma trận $n \times n$ trên một trường với phép nhân ma trận. Mọi nhóm đều là một vị nhóm.
@@ -61,6 +64,9 @@ Loại phạm trù nhỏ thứ hai có nhiều nhất một mũi tên giữa hai
 Một **tiền thứ tự** trên một tập $P$ là một quan hệ $\le$ có tính phản xạ và bắc cầu. Một thứ tự bộ phận là một tiền thứ tự có thêm tính phản đối xứng (F1).
 :::
 
+::: lean def:cat-preorder
+:::
+
 Quan hệ chia hết trên $\mathbb{Z}$ là một tiền thứ tự nhưng không phải một thứ tự bộ phận, vì $2$ là ước của $-2$ và $-2$ là ước của $2$. Quan hệ $|x| \le |y|$ trên $\mathbb{C}$ là một ví dụ khác.
 
 ::: example ex:cat-preorder-category (Phạm trù của một tiền thứ tự)
@@ -75,6 +81,9 @@ Cho $\mathcal{C}$ là một phạm trù mỏng có các vật tạo thành một
 
 ::: proof
 Cấu xạ đồng nhất $1_X$ cho $X \le X$. Nếu $X \le Y$ và $Y \le Z$ thì một cấu xạ $X \to Y$ và một cấu xạ $Y \to Z$ hợp thành một cấu xạ $X \to Z$, nên $X \le Z$. Vì $\mathcal{C}$ mỏng, nó có một cấu xạ $X \to Y$ cho mỗi cặp có $X \le Y$ và không có cấu xạ nào cho các cặp khác. Đó là phạm trù của tiền thứ tự.
+:::
+
+::: lean prop:cat-thin
 :::
 
 Trong một phạm trù mỏng, mọi biểu đồ đều giao hoán, vì hai đường đi có cùng các đầu mút cho các cấu xạ hợp thành có cùng các đầu mút. Vì vậy các biểu đồ trong một tập sắp thứ tự bộ phận chỉ cho biết những mũi tên nào tồn tại. Đó là lý do chỉ sự tồn tại mới có ý nghĩa trong phần (d) của @fig:cat-opening.
@@ -148,6 +157,9 @@ Ví dụ thứ ba là đại số tuyến tính khi đã bỏ đi các không gi
 Cho $K$ là một trường. **Phạm trù ma trận** $\mathrm{Mat}_K$ có các số tự nhiên $0, 1, 2, \dots$ làm vật. Một cấu xạ $A \colon m \to n$ là một ma trận cỡ $n \times m$ trên $K$. Hợp thành của $A \colon m \to n$ và $B \colon n \to p$ là tích $BA$, và cấu xạ đồng nhất của $n$ là ma trận đơn vị $I_n$.
 :::
 
+::: lean def:cat-matrices
+:::
+
 Các tiên đề là tính kết hợp của phép nhân ma trận và $I_n A = A = A I_m$ (A1). Thứ tự của các cỡ được chọn sao cho một ma trận $A \colon m \to n$ tác động lên các cột $K^m \to K^n$, và cấu xạ hợp thành $B \circ A$ là tích $BA$ theo đúng thứ tự đó. Với mỗi cỡ có đúng một ma trận có $0$ hàng hoặc $0$ cột, đó là ma trận rỗng, nên vật $0$ có đúng một cấu xạ đến mỗi vật và đúng một cấu xạ từ mỗi vật. Trong $\mathrm{Mat}_K$, các vật là các số chứ không phải các không gian, và các cấu xạ là các bảng số chứ không phải các ánh xạ. Chương 3 chỉ ra rằng $\mathrm{Mat}_K$ và phạm trù các không gian hữu hạn chiều trên $K$ giống nhau ở mọi tính chất mà phạm trù nhìn thấy được.
 
 ## Phạm trù rời rạc và phạm trù hữu hạn
@@ -156,6 +168,9 @@ Các tiên đề là tính kết hợp của phép nhân ma trận và $I_n A = 
 
 ::: definition def:cat-discrete (Phạm trù rời rạc)
 Một **phạm trù rời rạc** là một phạm trù mà các cấu xạ duy nhất của nó là các cấu xạ đồng nhất. Mỗi tập $S$ cho một phạm trù rời rạc có tập vật $S$, có tập hom $\{1_x\}$ từ $x$ đến $x$ và tập hom $\varnothing$ từ $x$ đến $y \neq x$.
+:::
+
+::: lean def:cat-discrete
 :::
 
 Một phạm trù rời rạc là phạm trù của tiền thứ tự cho bởi quan hệ bằng nhau. Các ví dụ nhỏ nhất có tên riêng, và @fig:cat-finite vẽ chúng.

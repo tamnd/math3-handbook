@@ -19,6 +19,9 @@ $$ \Bigl\lvert U \setminus \bigcup_{i=1}^n A_i \Bigr\rvert = \sum_{J \subseteq [
 The pair $(x, T)$ lies in $\Omega$ exactly when $x \in A_T$. So for each $J \subseteq [n]$ the pairs with $T = J$ are the elements of $A_J$, and the signed sum of $\Omega$ is the right side. The map keeps $x$, so it keeps $P(x)$ and its least element $i_0$. The set $T \triangle \{i_0\}$ is again a subset of $P(x)$. Toggling $i_0$ twice gives $T$ back, so $\iota$ is an involution, and off its fixed points it changes $\lvert T \rvert$ by one. If $P(x) \neq \varnothing$, then $(x, T)$ is not fixed. If $P(x) = \varnothing$, then $T = \varnothing$ is the only choice. So the fixed points are the pairs $(x, \varnothing)$ with $P(x) = \varnothing$, all positive, and @thm:invol-signed-sum gives the formula.
 :::
 
+::: lean prop:invol-inclusion-exclusion
+:::
+
 The proof uses the pattern of @sec:invol-signed-sets. The element $x$ determines a place, its least property, and the involution changes $T$ at that place. Changing $T$ does not move the place, since the place depends only on $x$. @fig:invol-toggle shows the pairs for three elements.
 
 ::: figure fig:invol-toggle {fig=d2-invol-toggle width=0.95}
@@ -39,6 +42,9 @@ $$ D_n = \sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)! . $$
 
 ::: proof
 This is @prop:invol-inclusion-exclusion with $U$ the permutations of $[n]$ and $A_i$ the permutations that fix $i$. To count the pairs with $\lvert T \rvert = k$, choose the set $T$ in $\binom{n}{k}$ ways and then a permutation that fixes each point of $T$, which is a permutation of the other $n - k$ points.
+:::
+
+::: lean prop:invol-derangement-involution
 :::
 
 For $n = 3$ the signed sum is $6 - 3 \cdot 2 + 3 \cdot 1 - 1 = 2$, and the two derangements are $231$ and $312$. Of the 16 pairs in $\Omega_3$, the involution matches 14 in seven pairs. For instance, the identity has the fixed points $1, 2, 3$, and the involution pairs $(123, T)$ with $(123, T \triangle \{1\})$ for each $T$.

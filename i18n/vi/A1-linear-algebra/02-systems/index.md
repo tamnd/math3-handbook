@@ -1,7 +1,7 @@
 ---
 title: Hệ phương trình tuyến tính
 source: content/A1-linear-algebra/02-systems/index.md
-source_hash: "b18dbff6"
+source_hash: "ad8bf1da"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,5 +31,4 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-<!-- mhb:allow C006 S11 is a prerequisite of S24 through S12 to S23, which are not written yet -->
 Bạn cần [[vector>|vectơ]], [[linear-combination>|tổ hợp tuyến tính]], [[line>|đường thẳng]] và [[plane>|mặt phẳng]] của Chương 1, cùng với [[linear-equation|phương trình tuyến tính]] và [[solution-set|tập nghiệm]] của đại số phổ thông (S11). @sec:networks dùng định luật Ohm cho một điện trở; mục đó nhắc lại định luật này.

@@ -8,8 +8,14 @@ A complex derivative at one point says little: $|z|^2$ has one at $0$ and nowher
 Let $U \subseteq \mathbb{C}$ be open. A function $f \colon U \to \mathbb{C}$ is a **holomorphic function** on $U$ when it is complex differentiable at each point of $U$. We write $H(U)$ for the set of holomorphic functions on $U$. A function is holomorphic at a point $a$ when it is holomorphic on some disc $D(a, r)$.
 :::
 
+::: lean def:hol-holomorphic
+:::
+
 ::: definition def:hol-entire (Entire function)
 An **entire function** is a function that is holomorphic on all of $\mathbb{C}$.
+:::
+
+::: lean def:hol-entire
 :::
 
 Polynomials are entire, and a rational function $p/q$ is holomorphic on the open set where $q \neq 0$. The function of @ex:hol-exponential-cr is entire. By @prop:hol-rules, sums, products and compositions of holomorphic functions are holomorphic, and so are quotients where the denominator has no zero. So $H(U)$ is a ring, and a vector space over $\mathbb{C}$. The functions $\bar z$, $\operatorname{Re} z$ and $|z|$ are holomorphic on no open set, by @sec:hol-complex-derivative.
@@ -24,6 +30,9 @@ Let $U$ be a region and $f \in H(U)$ with $f' = 0$ on $U$. Then $f$ is constant.
 
 ::: proof
 Write $f = u + iv$. By @thm:hol-cauchy-riemann, $u_x + i v_x = f' = 0$ and $v_y - i u_y = f' = 0$, so all four partial derivatives of $u$ and $v$ vanish on $U$. Let $[p, q]$ be a segment in $U$ parallel to the real axis. On it $u$ is a function of $x$ with derivative $u_x = 0$, so $u(p) = u(q)$ by the mean value theorem of N1, and the same holds for $v$. For segments parallel to the imaginary axis we use $u_y = v_y = 0$. By @prop:hol-region-polygonal, any two points of $U$ are joined by a path of such segments, so $f$ takes the same value at both.
+:::
+
+::: lean thm:hol-zero-derivative
 :::
 
 The region matters: the function of @ex:hol-not-region has $f' = 0$ but is not constant. @thm:hol-zero-derivative has a list of consequences, since many conditions on a holomorphic function force its derivative to vanish.

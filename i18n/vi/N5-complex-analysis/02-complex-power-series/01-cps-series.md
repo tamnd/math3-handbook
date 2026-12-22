@@ -1,7 +1,7 @@
 ---
 title: Chuỗi các hàm phức
 source: content/N5-complex-analysis/02-complex-power-series/01-cps-series.md
-source_hash: "e2d32cd8"
+source_hash: "33164024"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Nếu mỗi $f_n$ liên tục trên $E$ thì $f$ liên tục trên $E$.
 
 ::: proof
 Với mỗi $z$, chuỗi hội tụ tuyệt đối nhờ so sánh với $\sum M_n$. Phần đuôi của $\sum f_k(z)$ sau $n$ số hạng có môđun không quá $\sum_{k > n} M_k$, và điều đó cho @eq:cps-m-test. Vế phải không phụ thuộc $z$ và dần tới $0$, nên sự hội tụ là đều. Khẳng định cuối suy ra từ @thm:nsp-uniform-limit.
+:::
+
+::: lean prop:cps-m-test
 :::
 
 Tiêu chuẩn M đòi hỏi các cận cho giá trị tuyệt đối. Nó không nhận ra được một chuỗi hội tụ đều chỉ nhờ các số hạng triệt tiêu lẫn nhau, và @exr:cps-fejer cho một chuỗi như vậy. Tuy nhiên, với chuỗi lũy thừa, tiêu chuẩn M là công cụ chính.

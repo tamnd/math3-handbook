@@ -33,6 +33,9 @@ Fix an alphabet of $k$ letters $0 < 1 < \dots < k - 1$. As in Chapter 7, a rotat
 A word $w$ of length $n \ge 1$ is primitive if it is not a power $u^m = u u \cdots u$ of a shorter word $u$ with $m \ge 2$. A **primitive necklace** is the class of a primitive word under rotation. A **Lyndon word** is a primitive word that is smaller in the dictionary order than each of its other rotations.
 :::
 
+::: lean def:mob-lyndon
+:::
+
 The words $0001$, $0011$ and $0111$ are Lyndon words. The word $0101 = (01)^2$ is not primitive, and $0010$ is primitive but not a Lyndon word, since its rotation $0001$ is smaller. @fig:mob-lyndon shows the binary necklaces of length 4.
 
 ::: figure fig:mob-lyndon {fig=d2-mob-lyndon width=1.0}

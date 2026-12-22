@@ -30,6 +30,9 @@ Sort the numbers $k \in [n]$ by $d = n/\gcd(k, n)$, a divisor of $n$. Write $k =
 By @eq:mob-classical with $f = \varphi$ and $g(n) = n$, $\varphi(n) = \sum_{d \mid n} \mu(n/d) \, d$, which is the first formula after the change $d \mapsto n/d$. Only the squarefree $d$ count, and $\mu(d)/d$ is the product of the numbers $-1/p$ over the primes $p \mid d$. So the sum of $\mu(d)/d$ over the squarefree divisors expands the product $\prod_{p \mid n} (1 - 1/p)$.
 :::
 
+::: lean prop:mob-totient-sum
+:::
+
 ## Subspaces
 
 In $L_n(p)$, an interval $[U, W]$ with $\dim W - \dim U = k$ is isomorphic to $L_k(p)$. To see this, take a basis of $U$ and extend it to a basis of $W$. The $k$ new vectors span a subspace $Y$ with $U \cap Y = \{\mathbf{0}\}$ and $U + Y = W$. The map $Z \mapsto Z \cap Y$ sends $[U, W]$ to the subspaces of $Y$, and $X \mapsto U + X$ goes back. Both keep the order, and $U + (Z \cap Y) = Z$ for each $Z \supseteq U$, since a vector $z \in Z$ is $u + y$ with $u \in U$, $y \in Y$, and then $y = z - u \in Z$. So $\mu(U, W)$ depends only on $k$, and we compute $\mu(\{\mathbf{0}\}, \mathbb{F}_p^k)$.

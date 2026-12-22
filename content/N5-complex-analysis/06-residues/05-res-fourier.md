@@ -85,6 +85,9 @@ $$ \int_{-R}^{R} e^{-x^2} \, dx - e^{b^2} \int_{-R}^{R} e^{-x^2} e^{-i\xi x} \, 
 The first integral tends to $\sqrt\pi$, and $e^{-b^2} = e^{-\xi^2/4}$.
 :::
 
+::: lean prop:res-gaussian-fourier
+:::
+
 ::: figure fig:res-rectangle {fig=n5-res-rectangle width=0.6}
 The rectangle with the vertices $\pm R$ and $\pm R + ib$, here with $R = 3$ and $b = 0.8$, run counterclockwise. On the vertical sides $|e^{-z^2}| \le e^{-R^2 + b^2} \approx 2.3 \cdot 10^{-4}$. The integral along the top side is $e^{b^2} \approx 1.896$ times the Fourier integral of the Gaussian at $\xi = 2b = 1.6$.
 :::

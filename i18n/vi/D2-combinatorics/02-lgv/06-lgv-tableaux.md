@@ -1,7 +1,7 @@
 ---
 title: Bảng Young nửa chuẩn
 source: content/D2-combinatorics/02-lgv/06-lgv-tableaux.md
-source_hash: "54138be3"
+source_hash: "db3644d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\lambda = (\lambda_1, \dots, \lambda_k)$ là một phân hoạch với $\la
 
 ::: definition def:lgv-semistandard-tableau (Bảng Young nửa chuẩn)
 Cho $\lambda$ là một phân hoạch có $k$ phần và cho $n \ge 1$. Một **bảng Young nửa chuẩn** có hình dạng $\lambda$ với các phần tử nhiều nhất là $n$ là một cách điền $T$ vào các ô của biểu đồ Young của $\lambda$ bằng các số trong $\{1, \dots, n\}$. Các số tăng không ngặt dọc theo mỗi hàng và tăng ngặt xuống theo mỗi cột: $T(i, j) \le T(i, j + 1)$ và $T(i, j) < T(i + 1, j)$.
+:::
+
+::: lean def:lgv-semistandard-tableau
 :::
 
 Với hình dạng $(2, 1)$ và $n = 2$ có hai bảng: các hàng $1\,1$ trên $2$, và $1\,2$ trên $2$. Một cột có các phần tử đôi một khác nhau, nên một cột dài hơn $n$ không thể điền được. Không có bảng nào khi $k > n$.

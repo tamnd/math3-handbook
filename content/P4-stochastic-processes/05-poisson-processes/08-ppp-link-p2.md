@@ -9,9 +9,7 @@ This section uses the chi-squared test of P2 on the bombs and on the earthquakes
 The [[goodness-of-fit-test|goodness-of-fit test]] of P2 compares observed counts $O_1, \ldots, O_k$ in $k$ cells with expected counts $E_1, \ldots, E_k$ by Pearson's statistic $X^2 = \sum_j (O_j - E_j)^2 / E_j$. When the cell probabilities are given, $X^2$ has approximately the law $\chi^2(k - 1)$ under the model (@prop:hyt-pearson-lr). Each parameter that is estimated from the counts by maximum likelihood takes away one more degree of freedom (@prop:hyt-pearson-df).
 
 ::: example ex:ppp-clarke-test (Clarke's squares)
-The model says that the $576$ counts are independent with the law $\operatorname{Poisson}(\lambda)$, by @def:ppp-poisson. There are $6$ classes, and $\lambda$ is estimated from the data, so the number of degrees of freedom is $6 - 1 - 1 = 4$. The table of the opening gives
-$$ X^2 = \frac{(229 - 226.74)^2}{226.74} + \cdots + \frac{(1 - 1.57)^2}{1.57} = 1.17 . $$
-The probability of a larger value under $\chi^2(4)$ is $e^{-x/2}(1 + x/2)$ at $x = 1.169$, which is $0.883$. With $5$ degrees of freedom, as if $\lambda$ were known, it would be $0.948$.
+The model says that the $576$ counts are independent with the law $\operatorname{Poisson}(\lambda)$, by @def:ppp-poisson. There are $6$ classes, and $\lambda$ is estimated from the data, so the number of degrees of freedom is $6 - 1 - 1 = 4$. The table of the opening gives $X^2 = 1.17$. The probability of a larger value under $\chi^2(4)$ is $e^{-x/2}(1 + x/2)$ at $x = 1.169$, which is $0.883$. With $5$ degrees of freedom, as if $\lambda$ were known, it would be $0.948$.
 
 Two details need care. The last class has the expected count $1.57$, which is small for the limit law. With the last two classes joined, "$4$ or more" has the counts $8$ and $8.71$. Then $X^2 = 1.018$ with $5 - 1 - 1 = 3$ degrees of freedom, and the p-value is $0.797$. Also, @prop:hyt-pearson-df asks for the estimate from the grouped counts. Here it is $0.929$, close to the mean $0.932$ of the raw counts.
 :::

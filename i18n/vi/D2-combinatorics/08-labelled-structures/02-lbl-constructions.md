@@ -1,7 +1,7 @@
 ---
 title: Phép dựng gán nhãn
 source: content/D2-combinatorics/08-labelled-structures/02-lbl-constructions.md
-source_hash: "b6abc1a1"
+source_hash: "6a073f11"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tích của Chương 7 đặt hai đối tượng cạnh nhau. Với các đối
 
 ::: definition def:lbl-labelled-product (Tích gán nhãn)
 Cho $\mathcal{A}$ và $\mathcal{B}$ là các lớp gán nhãn, và cho $\alpha \in \mathcal{A}_k$ và $\beta \in \mathcal{B}_m$. Một tích gán nhãn của $\alpha$ và $\beta$ là một cặp $(\iota_S(\alpha), \iota_T(\beta))$, trong đó $S$ và $T$ chia $[k + m]$ thành hai tập với $\lvert S \rvert = k$ và $\lvert T \rvert = m$. **Tích gán nhãn** $\mathcal{A} \star \mathcal{B}$ là lớp mọi tích gán nhãn của các đối tượng của $\mathcal{A}$ và $\mathcal{B}$, với kích thước $k + m$.
+:::
+
+::: lean def:lbl-labelled-product
 :::
 
 Một tích gán nhãn của $\alpha$ và $\beta$ là một đối tượng trên $[k + m]$, nên $\mathcal{A} \star \mathcal{B}$ là một lớp gán nhãn. @fig:lbl-relabel cho thấy một trong các tích của một hoán vị vòng cỡ 3 và một cạnh cỡ 2.
@@ -27,6 +30,9 @@ $$ c_n = \sum_{k=0}^{n} \binom{n}{k} a_k b_{n-k} . $$ {#eq:lbl-product}
 
 ::: proof
 Một tích gán nhãn xác định $S$, là tập các nhãn của phần thứ nhất của nó, và nó xác định $\alpha$ và $\beta$, là các phép rút gọn của hai phần của nó. Vậy các bộ ba $(\alpha, \beta, S)$ khác nhau cho các tích khác nhau. Với $\lvert \alpha \rvert = k$ và $\lvert \beta \rvert = n - k$ có $\binom{n}{k}$ cách chọn $S$, và điều này cho @eq:lbl-product. Theo @prop:gf-binomial-convolution, dãy $c_n$ có hàm sinh mũ $A(x) B(x)$.
+:::
+
+::: lean thm:lbl-product
 :::
 
 Tích có tính kết hợp sai khác đẳng cấu. Một tích của $k$ đối tượng chia các nhãn thành $k$ tập theo một thứ tự cố định, và tích của $k$ lớp có chuỗi $A_1(x) \cdots A_k(x)$. Tích với $\mathcal{U}$, lớp các bình, thêm một tập nhãn không mang cấu trúc nào. Chẳng hạn, một hoán vị là một hoán vị không điểm cố định của một tập nhãn nào đó cùng với một bình các điểm cố định, nên $\mathcal{P} \cong \mathcal{D} \star \mathcal{U}$. Đây là phương trình $1/(1 - x) = D(x) \exp x$ mà D1 đã dùng cho các hoán vị không điểm cố định.

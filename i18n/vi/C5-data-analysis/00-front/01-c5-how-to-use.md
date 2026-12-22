@@ -52,7 +52,7 @@ Hãy làm việc theo nhóm nếu có thể. Hai người bạn chạy một ch�
 4. Mỗi phương pháp được viết bằng mã giả và thành một chương trình trong ngôn ngữ Go.
 5. Các câu hỏi “Tự kiểm tra” ở cuối mỗi mục, với đáp án ở cuối chương.
 6. Ghi chú, với lịch sử của các ý tưởng và các sách khác, và một bản tóm tắt.
-7. Mười tám bài tập. Một sao (★) là một áp dụng trực tiếp của một mục, hai sao (★★) cần hai mục hay một lựa chọn phương pháp, ba sao (★★★) cần một ý tưởng, và bốn sao (★★★★) đến từ các bài báo nghiên cứu. Các bài đánh dấu (Tính toán) yêu cầu bạn chạy và sửa một chương trình trên một tập dữ liệu. Một bài tập bằng Lean, mà F1, Chương 12 dạy bạn cách đọc. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
+7. Mười tám bài tập. Một sao (★) là một áp dụng trực tiếp của một mục, hai sao (★★) cần hai mục hay một lựa chọn phương pháp, ba sao (★★★) cần một ý tưởng, và bốn sao (★★★★) đến từ các bài báo nghiên cứu. Các bài đánh dấu (Tính trên máy) yêu cầu bạn chạy và sửa một chương trình trên một tập dữ liệu. Một bài tập bằng Lean, mà F1, Chương 12 dạy bạn cách đọc. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
 Các Mục 8.7 và 10.7 dẫn đến P3 Lý thuyết xác suất, và Mục 11.3 dẫn đến N6 Độ đo. Đây là các mục Liên kết tới những cuốn sách không phải là kiến thức cần có, và không có gì về sau phụ thuộc vào chúng.
 

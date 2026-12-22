@@ -28,7 +28,7 @@ When you finish the book, you can:
 
 The book is for students in the second year of university who have finished F1 Proofs and A1 Linear Algebra. It is also for adults who learn on their own and want the group theory that the rest of mathematics uses. It is the first book of algebra in the second year. A4 Rings, A5 Galois Theory, G2 Classical Geometry and D8 Additive Combinatorics start from it.
 
-You need all of F1: proofs, sets and functions, equivalence relations and quotient sets, induction, divisibility and congruences. You need Chapters 2, 3, 7 and 10 of A1: matrices and their products, determinants, the sign of a permutation and orthogonal matrices. Many readers have also read D1 Discrete Mathematics and A2 Advanced Linear Algebra. This book does not need them, but it says where they meet it. Take the test @sec:a3-are-you-ready first. It takes about 40 minutes. Each answer names the section of F1 or A1 that teaches the skill, so a wrong answer tells you what to read before you start.
+You need all of F1: proofs, sets and functions, equivalence relations and quotient sets, induction, divisibility and congruences. You need Chapters 2 to 7 and 10 of A1: matrices and their products, subspaces, bases, linear maps with their kernels and images, determinants, the sign of a permutation and orthogonal matrices. Many readers have also read D1 Discrete Mathematics and A2 Advanced Linear Algebra. This book does not need them, but it says where they meet it. Take the test @sec:a3-are-you-ready first. It takes about 40 minutes. Each answer names the section of F1 or A1 that teaches the skill, so a wrong answer tells you what to read before you start.
 
 ## How a chapter goes
 
