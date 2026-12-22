@@ -1,0 +1,13 @@
+key: bellchueluecha2021
+type: article
+authors: [Tolson Bell, Suchakree Chueluecha, Lutz Warnke]
+title: Note on sunflowers
+journal: Discrete Mathematics
+volume: 344
+number: 7
+year: 2021
+pages: "112367"
+doi: 10.1016/j.disc.2021.112367
+url: https://arxiv.org/abs/2009.09327
+open: true
+note: Improves the sunflower bound to (C p log w)^w for families of sets of size w, by a random partition into 2p classes and linearity of expectation.
