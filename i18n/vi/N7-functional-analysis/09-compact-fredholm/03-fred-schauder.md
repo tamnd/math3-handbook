@@ -18,10 +18,10 @@ Vậy $A' \nu$ là độ đo có mật độ $c \, y$, trong đó $c = \int_0^1 
 Cho $X$ và $Y$ là các không gian Banach, và cho $T \in B(X, Y)$. Khi đó $T$ compact khi và chỉ khi $T'$ compact.
 :::
 
-Đây là **định lý Schauder về toán tử liên hợp**. Chứng minh chiều thuận biến các phiếm hàm trong hình cầu đơn vị của $Y^*$ thành các hàm liên tục trên một không gian metric compact, và dùng định lý Arzelà-Ascoli.
+Đây là **định lý Schauder về toán tử liên hợp**. Chứng minh chiều thuận biến các phiếm hàm trong hình cầu đơn vị của $Y^*$ thành các hàm liên tục trên một không gian mêtric compact, và dùng định lý Arzelà-Ascoli.
 
 ::: proof
-Cho $T$ compact, và cho $L$ là bao đóng của $T(B_X)$, trong đó $B_X$ là hình cầu đơn vị đóng của $X$. Khi đó $L$ là một không gian metric compact, và $\lVert y \rVert \le \lVert T \rVert$ với $y \in L$. Cho $(g_n)$ là một dãy trong hình cầu đơn vị đóng của $Y^*$, và cho $u_n$ là thu hẹp của $g_n$ lên $L$. Khi đó $|u_n(y)| \le \lVert T \rVert$ và $|u_n(y) - u_n(y')| \le \lVert y - y' \rVert$ với $y, y' \in L$. Vậy $\{ u_n \}$ bị chặn và đồng liên tục trong $C(L)$. Theo @thm:asc-arzela-ascoli, áp dụng cho phần thực và phần ảo khi vô hướng phức, một dãy con $(u_{n_k})$ hội tụ đều trên $L$, nên nó là một dãy Cauchy với chuẩn sup trên $L$. Bây giờ
+Cho $T$ compact, và cho $L$ là bao đóng của $T(B_X)$, trong đó $B_X$ là hình cầu đơn vị đóng của $X$. Khi đó $L$ là một không gian mêtric compact, và $\lVert y \rVert \le \lVert T \rVert$ với $y \in L$. Cho $(g_n)$ là một dãy trong hình cầu đơn vị đóng của $Y^*$, và cho $u_n$ là thu hẹp của $g_n$ lên $L$. Khi đó $|u_n(y)| \le \lVert T \rVert$ và $|u_n(y) - u_n(y')| \le \lVert y - y' \rVert$ với $y, y' \in L$. Vậy $\{ u_n \}$ bị chặn và đồng liên tục trong $C(L)$. Theo @thm:asc-arzela-ascoli, áp dụng cho phần thực và phần ảo khi vô hướng phức, một dãy con $(u_{n_k})$ hội tụ đều trên $L$, nên nó là một dãy Cauchy với chuẩn sup trên $L$. Bây giờ
 $$ \lVert T' g_{n_k} - T' g_{n_j} \rVert = \sup_{\lVert x \rVert \le 1} | g_{n_k}(T x) - g_{n_j}(T x) | \le \sup_{y \in L} | u_{n_k}(y) - u_{n_j}(y) | . $$
 Vậy $(T' g_{n_k})$ là một dãy Cauchy trong không gian Banach $X^*$, và nó hội tụ. Do đó $T'$ compact.
 
