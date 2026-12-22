@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Remez described in 1934 the exchange of points that leads to the best uniform approximation by a polynomial [@remez1934]. Parks and McClellan used an exchange method in 1972 to design filters with linear phase, with the ends of the bands fixed in advance [@parksmcclellan1972]. A paper by Kaiser and Schafer of 1980 treats Kaiser's window for spectra [@kaiserschafer1980].
+Remez described in 1934 the exchange of points that leads to the best uniform approximation by a polynomial [@remez1934]. Parks and McClellan used an exchange method in 1972 to design filters with linear phase, with the ends of the bands fixed in advance [@parksmcclellan1972]. Kaiser and Schafer treated Kaiser's window for spectra in 1980 [@kaiserschafer1980].
 
 Wiener wrote his work on the prediction and the smoothing of time series during the Second World War. It appeared as a book in 1949 [@wiener1949]. Widrow and Hoff presented the rule of @alg:fltr-lms in 1960, for a machine that learns to classify patterns [@widrowhoff1960].
 

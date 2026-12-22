@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.1pt" height="173.74pt" viewBox="0 0 268.1 173.74">
 <!-- figure c6-fltr-lengths from figs/C6/c6-fltr-lengths.py, function lengths; fig:fltr-lengths -->
-<metadata id="m3-figure">{"name": "c6-fltr-lengths", "source": "figs/C6/c6-fltr-lengths.py", "function": "lengths", "labels": ["fig:fltr-lengths"], "sha256": "7e7994f2f18089952500df2cc14c5dc444b4d020b90cbec0840a7a00d5ae6620", "alt": "A plot of the attenuation in decibels from 0 to 80 against the number of taps from 15 to 83. The three designs give nearly straight rows of points. The exchange method is highest and reaches 60 decibels with 67 taps, the window needs 75 taps, and least squares needs 83."}</metadata>
+<metadata id="m3-figure">{"name": "c6-fltr-lengths", "source": "figs/C6/c6-fltr-lengths.py", "function": "lengths", "labels": ["fig:fltr-lengths"], "sha256": "dc2ae09372de5aab3e1bc24d793d0c8537a4dfe60adf0c2ff9ab150ee962633f", "alt": "A plot of the attenuation in decibels from 0 to 80 against the number of taps from 15 to 83. The three designs give nearly straight rows of points. The exchange method is highest and reaches 60 decibels with 67 taps, the window needs 75 taps, and least squares needs 83."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -217,45 +217,45 @@
 <use xlink:href="#glyph-0-10" x="33.322" y="8.486"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-0" x="119.656" y="65.945"/>
+<use xlink:href="#glyph-1-0" x="99.862" y="67.954"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-1" x="122.721" y="65.945"/>
+<use xlink:href="#glyph-1-1" x="102.927" y="67.954"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-2" x="126.12" y="65.945"/>
-<use xlink:href="#glyph-1-3" x="129.095" y="65.945"/>
-<use xlink:href="#glyph-1-4" x="132.834" y="65.945"/>
-<use xlink:href="#glyph-1-5" x="136.011" y="65.945"/>
-<use xlink:href="#glyph-1-6" x="139.778" y="65.945"/>
-<use xlink:href="#glyph-1-0" x="143.253" y="65.945"/>
+<use xlink:href="#glyph-1-2" x="106.326" y="67.954"/>
+<use xlink:href="#glyph-1-3" x="109.301" y="67.954"/>
+<use xlink:href="#glyph-1-4" x="113.04" y="67.954"/>
+<use xlink:href="#glyph-1-5" x="116.216" y="67.954"/>
+<use xlink:href="#glyph-1-6" x="119.983" y="67.954"/>
+<use xlink:href="#glyph-1-0" x="123.459" y="67.954"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-7" x="141.43" y="85.853"/>
-<use xlink:href="#glyph-1-8" x="146.622" y="85.853"/>
-<use xlink:href="#glyph-1-5" x="148.506" y="85.853"/>
-<use xlink:href="#glyph-1-9" x="152.273" y="85.853"/>
-<use xlink:href="#glyph-1-10" x="155.79" y="85.853"/>
+<use xlink:href="#glyph-1-7" x="233.984" y="44.803"/>
+<use xlink:href="#glyph-1-8" x="239.176" y="44.803"/>
+<use xlink:href="#glyph-1-5" x="241.059" y="44.803"/>
+<use xlink:href="#glyph-1-9" x="244.827" y="44.803"/>
+<use xlink:href="#glyph-1-10" x="248.344" y="44.803"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-7" x="159.251" y="85.853"/>
+<use xlink:href="#glyph-1-7" x="251.805" y="44.803"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-11" x="177.391" y="78.994"/>
-<use xlink:href="#glyph-1-0" x="179.226" y="78.994"/>
-<use xlink:href="#glyph-1-4" x="182.333" y="78.994"/>
-<use xlink:href="#glyph-1-12" x="185.509" y="78.994"/>
-<use xlink:href="#glyph-1-13" x="188.22" y="78.994"/>
+<use xlink:href="#glyph-1-11" x="169.424" y="95.69"/>
+<use xlink:href="#glyph-1-0" x="171.259" y="95.69"/>
+<use xlink:href="#glyph-1-4" x="174.366" y="95.69"/>
+<use xlink:href="#glyph-1-12" x="177.542" y="95.69"/>
+<use xlink:href="#glyph-1-13" x="180.253" y="95.69"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-12" x="192.154" y="78.994"/>
-<use xlink:href="#glyph-1-14" x="194.865" y="78.994"/>
-<use xlink:href="#glyph-1-15" x="198.361" y="78.994"/>
-<use xlink:href="#glyph-1-4" x="202.052" y="78.994"/>
-<use xlink:href="#glyph-1-16" x="205.228" y="78.994"/>
+<use xlink:href="#glyph-1-12" x="184.187" y="95.69"/>
+<use xlink:href="#glyph-1-14" x="186.898" y="95.69"/>
+<use xlink:href="#glyph-1-15" x="190.394" y="95.69"/>
+<use xlink:href="#glyph-1-4" x="194.085" y="95.69"/>
+<use xlink:href="#glyph-1-16" x="197.261" y="95.69"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-1-0" x="207.765" y="78.994"/>
-<use xlink:href="#glyph-1-12" x="210.872" y="78.994"/>
+<use xlink:href="#glyph-1-0" x="199.798" y="95.69"/>
+<use xlink:href="#glyph-1-12" x="202.905" y="95.69"/>
 </g>
 </svg>

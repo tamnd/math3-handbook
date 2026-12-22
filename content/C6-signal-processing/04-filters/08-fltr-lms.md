@@ -6,7 +6,7 @@ The Wiener filter needs the covariances. In a loudspeaker telephone they are not
 
 ## One step for each sample
 
-All numbers in this section are real. We collect the last $L$ input samples in the column $x_n = (x[n], x[n-1], \dots, x[n-L+1])^{\mathsf T}$. A filter with the taps $h \in \mathbb{R}^L$ gives the output $h^{\mathsf T} x_n$. We want to make $f(h) = \frac12\, \mathbb{E}\, (d[n] - h^{\mathsf T} x_n)^2$ small. The gradient of $f$ is $-\mathbb{E}\big[ (d[n] - h^{\mathsf T} x_n)\, x_n \big]$, and we cannot compute this mean. Stochastic gradient descent replaces a mean by one sample (@def:sgd-method), here the present one.
+All numbers here are real. We collect the last $L$ input samples in the column $x_n = (x[n], x[n-1], \dots, x[n-L+1])^{\mathsf T}$. A filter with the taps $h \in \mathbb{R}^L$ gives the output $h^{\mathsf T} x_n$. We want to make $f(h) = \frac12\, \mathbb{E}\, (d[n] - h^{\mathsf T} x_n)^2$ small. The gradient of $f$ is $-\mathbb{E}\big[ (d[n] - h^{\mathsf T} x_n)\, x_n \big]$, and we cannot compute this mean. Stochastic gradient descent replaces a mean by one sample (@def:sgd-method), here the present one.
 
 ::: definition def:fltr-lms (Least mean squares algorithm)
 Let $\mu > 0$ be the step, and let $h_0 \in \mathbb{R}^L$. The **least mean squares algorithm**, or LMS algorithm, computes for $n = 0, 1, 2, \dots$

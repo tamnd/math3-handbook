@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="155.15pt" viewBox="0 0 378.1 155.15">
 <!-- figure c6-fltr-lms from figs/C6/c6-fltr-lms.py, function lms; fig:fltr-lms -->
-<metadata id="m3-figure">{"name": "c6-fltr-lms", "source": "figs/C6/c6-fltr-lms.py", "function": "lms", "labels": ["fig:fltr-lms"], "sha256": "ff70f1e861e7e4f47aded27ce33a454dbba5199fb038e1ab0c97c16915c03426", "alt": "Two plots of a distance on a logarithmic scale against the number of steps. Left: for the step 0.02 the distance falls to about 0.00002 after 500 steps, for 0.1 it falls to 0.00001 before 200 steps, and for 0.4 it grows out of the plot. Right: with noise in the record the curve for 0.1 falls fast and stays near 0.09, and the curve for 0.02 falls slowly and stays near 0.03."}</metadata>
+<metadata id="m3-figure">{"name": "c6-fltr-lms", "source": "figs/C6/c6-fltr-lms.py", "function": "lms", "labels": ["fig:fltr-lms"], "sha256": "590dd0526c6620e0bc48b67ee10f43be3863917234f71733fa1d71297d6d247d", "alt": "Two plots of a distance on a logarithmic scale against the number of steps. Left: for the step 0.02 the distance falls to about 0.00002 after 500 steps, for 0.1 it falls to 0.00001 before 200 steps, and for 0.4 it grows out of the plot. Right: with noise in the record the curve for 0.1 falls fast and stays near 0.09, and the curve for 0.02 falls slowly and stays near 0.03."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -264,10 +264,10 @@
 <use xlink:href="#glyph-0-3" x="339.465" y="61.041"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-2" x="296.535" y="117.963"/>
-<use xlink:href="#glyph-0-5" x="299.76" y="117.963"/>
-<use xlink:href="#glyph-0-2" x="301.286" y="117.963"/>
-<use xlink:href="#glyph-0-0" x="304.511" y="117.963"/>
+<use xlink:href="#glyph-0-2" x="286.809" y="111.224"/>
+<use xlink:href="#glyph-0-5" x="290.034" y="111.224"/>
+<use xlink:href="#glyph-0-2" x="291.56" y="111.224"/>
+<use xlink:href="#glyph-0-0" x="294.785" y="111.224"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="261.992" y="147.203"/>
