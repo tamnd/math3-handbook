@@ -65,7 +65,7 @@ Let $s\colon A \to B$ be a quasi-isomorphism of complexes, and let $I$ be a comp
 The long exact sequence of homotopy classes for the cone $E$ of $s$ (@cor:lexh-hom-sequence) has the given map between $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(E, I)$ and $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(E, I[1])$. The cone $E$ is acyclic (@cor:lexh-cone-qis), so both groups are $0$ by @lem:resl-acyclic-maps.
 :::
 
-Now let $u\colon C \to I$ and $u'\colon C \to I'$ be two quasi-isomorphisms to bounded below complexes of injective objects. The proposition gives one class $g\colon I \to I'$ in $\mathsf{K}(\mathcal{A})$ with $gu = u'$, and it is an isomorphism in $\mathsf{K}(\mathcal{A})$. A morphism $C \to C'$ gives in the same way one class $I \to I'$. Chapter 11 builds the derived category from these two facts.
+Now let $u\colon C \to I$ and $u'\colon C \to I'$ be two quasi-isomorphisms to bounded below complexes of injective objects. The proposition gives one class $g\colon I \to I'$ in $\mathsf{K}(\mathcal{A})$ with $gu = u'$, and it is an isomorphism in $\mathsf{K}(\mathcal{A})$. A morphism $C \to C'$ gives in the same way one class $I \to I'$. Chapter 12 builds the derived category from these two facts.
 
 ::: example ex:resl-two-term (A complex with two terms)
 Let $C$ be $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$ in the degrees $0$ and $1$. We follow the proof.

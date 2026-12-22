@@ -10,7 +10,7 @@ Buchsbaum added enough projectives and enough injectives as axioms for a categor
 
 ## Where it goes
 
-Chapter 4 applies functors to resolutions, and rests on @thm:resl-comparison and @thm:resl-horseshoe. Chapter 5 reads extensions from the arrow $\theta_1$ of the horseshoe. Chapter 11 rests on @thm:resl-injective-qis.
+Chapter 4 applies functors to resolutions, and rests on @thm:resl-comparison and @thm:resl-horseshoe. Chapter 5 reads extensions from the arrow $\theta_1$ of the horseshoe. Chapter 12 rests on @thm:resl-injective-qis.
 
 Mathlib [@mathlib2026] has the classes `EnoughProjectives` and `EnoughInjectives`, the structures `ProjectiveResolution` and `InjectiveResolution`, and `InjectiveResolution.homotopyEquiv` for @cor:resl-unique. Its `projectiveDimension` gives the zero object the value $-\infty$, and we give it $0$. The class `IsGrothendieckAbelian` is @def:resl-grothendieck-category.
 
