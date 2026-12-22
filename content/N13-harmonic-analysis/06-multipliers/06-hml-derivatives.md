@@ -60,7 +60,7 @@ The right side is in $L^p$, with the norm at most $C \big( \lVert u \rVert_p + \
 For $p = 1$ and $p = \infty$ the proof breaks down, because $b_j$ is in general not in $\mathcal{M}_1$. For $n \ge 2$ and $k \ge 1$ the result fails too [@stein1970, Chapter V]. @exr:hml-l1 shows one reason: $\Delta u \in L^1$ does not control $\partial_1^2 u$ in $L^1$.
 :::
 
-The operator $T_{b_j}$ is a tool of the theory of elliptic equations. If $P(\xi)$ is a polynomial with $|P(\xi)| \ge c \langle \xi \rangle^k$ and of degree $k$, then $u = T_{1/P} f$ has all derivatives of order at most $k$ in $L^p$ when $f \in L^p$. N11 extends this to equations with variable coefficients and to domains.
+The same argument works for elliptic equations. If $P(\xi)$ is a polynomial with $|P(\xi)| \ge c \langle \xi \rangle^k$ and of degree $k$, then $u = T_{1/P} f$ has all derivatives of order at most $k$ in $L^p$ when $f \in L^p$. N11 extends this to equations with variable coefficients and to domains.
 
 ::: check chk:hml-derivatives
 1. For which $p$ with $1 < p < \infty$ is $\delta_0 \in H^{-2,p}(\mathbb{R})$?

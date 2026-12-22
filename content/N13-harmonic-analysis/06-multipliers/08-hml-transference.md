@@ -29,13 +29,13 @@ By Hölder's inequality and the bound for $T_m$,
 $$ \Big| \varepsilon^{\frac n2} \int T_m (P g_{\varepsilon / p}) \; \overline{Q g_{\varepsilon / p'}} \, dx \Big| \le \lVert m \rVert_{\mathcal{M}_p} \Big( \varepsilon^{\frac n2} \int |P|^p g_\varepsilon \, dx \Big)^{\frac1p} \Big( \varepsilon^{\frac n2} \int |Q|^{p'} g_\varepsilon \, dx \Big)^{\frac{1}{p'}} . $$
 Let $\varepsilon \to 0$. By @eq:hml-transfer-limit and @eq:hml-gauss-mean the integral of $\tilde T_m P \, \overline Q$ over $\mathbb{T}^n$ has an absolute value at most $\lVert m \rVert_{\mathcal{M}_p} \lVert P \rVert_p \lVert Q \rVert_{p'}$. The polynomials $Q$ are dense in $L^{p'}(\mathbb{T}^n)$. This gives @eq:hml-transference.
 
-*The cases $p = 1$ and $p = \infty$.* By rule 3 of @prop:hml-rules $\lVert m \rVert_{\mathcal{M}_q} \le \lVert m \rVert_{\mathcal{M}_p}$ for $1 < q < \infty$. So @eq:hml-transference holds for $q$, with $\lVert m \rVert_{\mathcal{M}_p}$ on the right. For $q \to p$ the norms of the bounded functions $P$ and $\tilde T_m P$ in $L^q(\mathbb{T}^n)$ tend to those in $L^p(\mathbb{T}^n)$.
+*The cases $p = 1$ and $p = \infty$.* By rules 2 and 3 of @prop:hml-rules $\lVert m \rVert_{\mathcal{M}_q} \le \lVert m \rVert_{\mathcal{M}_p}$ for $1 < q < \infty$. So @eq:hml-transference holds for $q$, with $\lVert m \rVert_{\mathcal{M}_p}$ on the right. For $q \to p$ the norms of the bounded functions $P$ and $\tilde T_m P$ in $L^q(\mathbb{T}^n)$ tend to those in $L^p(\mathbb{T}^n)$.
 :::
 
 ::: example ex:hml-partial-sums (Partial sums on the circle)
 The partial sum $S_N f = \sum_{|k| \le N} \hat f(k) e_k$ belongs to the numbers $m(k) = 1$ for $|k| \le N$ and $m(k) = 0$ else. The indicator function of $(-N - \frac12, N + \frac12)$ has these values at the integers, and its jumps are not at integers. By @prop:hml-polygon and @thm:hml-transference
 $$ \lVert S_N f \rVert_{L^p(\mathbb{T})} \le N_p \, \lVert f \rVert_{L^p(\mathbb{T})} \qquad (N \ge 0, \; 1 < p < \infty) . $$ {#eq:hml-partial-sums}
-The constant does not depend on $N$. It is smaller than the constant $B_p + 1$ of @thm:hht-partial-sums. For $p = 4$ it is $\cot \frac\pi8 = 1 + \sqrt2 = 2.4142$.
+The constant does not depend on $N$. For $p = 4$ it is $\cot \frac\pi8 = 1 + \sqrt2 = 2.4142$, while the proof of @thm:hht-partial-sums gives $B_4 + 1 = 2 \cot \frac\pi8 + 1 = 5.8284$.
 :::
 
 ::: corollary cor:hml-square-sums (Sums over squares) {lean="none: new; Mathlib has convergence of Fourier series in L2 only"}

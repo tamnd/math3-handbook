@@ -28,7 +28,7 @@ $$ |g_j|^2 \le \Big( \sum_i |\delta_{j,i}| \Big) \sum_i |\delta_{j,i}| \, |S_{J_
 
 *All octaves.* The pairs $(j, i)$ form a finite list. @lem:hlp-intervals for the intervals $J_{j,i}$ and the functions $|\delta_{j,i}|^{1/2} f_j$ gives
 $$ \Big\lVert \Big( \sum_j |g_j|^2 \Big)^{1/2} \Big\rVert_p \le (2A)^{1/2} C \Big\lVert \Big( \sum_j \sum_i |\delta_{j,i}| \, |f_j|^2 \Big)^{1/2} \Big\rVert_p \le 2AC \Big\lVert \Big( \sum_j |f_j|^2 \Big)^{1/2} \Big\rVert_p , $$
-where $C$ depends only on $p$. Let $F = S_{(0, \infty)} f$. With the operators $D_j$ of @thm:hlp-sharp we have $D_j F = f_j$ and $D_j T_{m_k} f = g_j$ for $|j| \le k$, and $D_j T_{m_k} f = 0$ for $|j| > k$. The upper bound of that theorem for $F$, its lower bound for $T_{m_k} f$ and @prop:hml-polygon give
+where $C$ depends only on $p$. The symbol $m_k$ is a finite sum of cuts, so $T_{m_k} f \in L^2 \cap L^p$ by @prop:hml-polygon. Let $F = S_{(0, \infty)} f$. With the operators $D_j$ of @thm:hlp-sharp we have $D_j F = f_j$ and $D_j T_{m_k} f = g_j$ for $|j| \le k$, and $D_j T_{m_k} f = 0$ for $|j| > k$. The upper bound of that theorem for $F$, its lower bound for $T_{m_k} f$ and @prop:hml-polygon for $F$ give
 $$ \lVert T_{m_k} f \rVert_p \le C \Big\lVert \Big( \sum_j |g_j|^2 \Big)^{1/2} \Big\rVert_p \le CA \Big\lVert \Big( \sum_j |f_j|^2 \Big)^{1/2} \Big\rVert_p \le CA \lVert F \rVert_p \le CA \lVert f \rVert_p . $$
 None of the constants depends on $k$.
 :::
@@ -38,13 +38,13 @@ $$ |m(\xi)| \le A , \qquad |\xi \, m'(\xi)| \le A \qquad (\xi \ne 0) , $$ {#eq:h
 because then the integral is at most $A \log 2$.
 
 ::: example ex:hml-marcinkiewicz (Four symbols on the line)
-1. *Signs.* Let $m = \varepsilon_j$ for $2^j \le |\xi| < 2^{j+1}$, with any $\varepsilon_j \in \{1, -1\}$. The variation over a closed octave is at most $2$, for the jump at its end. So all these symbols have norms below one constant $C_p$. The theorem contains the upper bound that we used for the pieces.
+1. *Signs.* Let $m = \varepsilon_j$ for $2^j \le |\xi| < 2^{j+1}$, with any $\varepsilon_j \in \{1, -1\}$. The variation over a closed octave is at most $2$, for the jump at its end. So all these symbols have norms below one constant $C_p$.
 2. *Imaginary powers.* Let $m(\xi) = |\xi|^{is}$ with $s \in \mathbb{R}$. Then $|m| = 1$ and $|\xi m'(\xi)| = |s|$. So the norm is at most $C_p (1 + |s|)$.
 3. *Smooth cuts.* Let $m(\xi) = \frac{1}{1 + \xi^2}$. The variation over $\mathbb{R}$ is $2$, so @prop:hml-bounded-variation is enough.
 4. *A chirp.* Let $m(\xi) = e^{i\xi^2}$. Then $|\xi m'(\xi)| = 2\xi^2$, which has no bound. The theorem says nothing, and by @prop:hml-chirp the symbol is not a multiplier for $p \ne 2$.
 :::
 
-The condition is not necessary: the symbol $e^{i|\xi|}$ of @ex:hml-wave does not satisfy it. But like the norm it is invariant under dilations. A bound on $|m|$ and $|m'|$ is not, and it is not enough. Suppose that $|m|, |m'| \le 1$ implies $\lVert m \rVert_{\mathcal{M}_p} \le C$. By rule 4 we can replace $m(\xi)$ by $m(\xi / t)$ with a large $t$. So $\lVert m \rVert_{\mathcal{M}_p} \le C$ holds if $|m| \le 1$ and $m'$ has any bound. We can then multiply $e^{i\xi^2}$ by smooth cuts $\chi(\xi / R)$, let $R \to \infty$ and use rule 5. This contradicts @prop:hml-chirp for $p \ne 2$.
+The condition is not necessary: the symbol $e^{i|\xi|}$ of @ex:hml-wave does not satisfy it. But like the norm it is invariant under dilations. A bound on $|m|$ and $|m'|$ is not invariant, and it is not enough. By rule 4 it would give the same bound for all smooth $m$ with $|m| \le 1$ and $m'$ bounded, so for $\chi(\xi / R) e^{i\xi^2}$ with a smooth cut $0 \le \chi \le 1$, $\chi(0) = 1$. For $p \ne 2$ rule 5 with $R \to \infty$ contradicts @prop:hml-chirp.
 
 ::: check chk:hml-marcinkiewicz
 1. Does $m(\xi) = \sin(\log |\xi|)$ satisfy the condition of the theorem? Does $m(\xi) = \sin \xi$?

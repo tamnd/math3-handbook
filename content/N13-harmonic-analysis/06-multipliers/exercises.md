@@ -70,7 +70,7 @@ Let $1 < p < \infty$ and $f \in L^p(\mathbb{T}^n)$.
 Let $\chi \ne 0$ be a smooth function with compact support in $\mathbb{R}^n \setminus \{0\}$, and let $m_t(\xi) = e^{it|\xi|^2} \chi(\xi)$ for $t \ge 1$.
 
 1. Show that $\lVert m_t \rVert_{\mathcal{M}_p} \ge c \, t^{n |\frac1p - \frac12|}$ with $c > 0$ independent of $t$.
-2. Suppose that the condition @eq:hml-mikhlin for all $|\beta| \le k$ implies $\lVert m \rVert_{\mathcal{M}_p} \le C_{p,n} A$ for all $1 < p < \infty$. Show that $k \ge \frac n2$. For which $n$ is the number $[\frac n2] + 1$ the best possible?
+2. Suppose that the condition @eq:hml-mikhlin for all $|\beta| \le k$ implies $\lVert m \rVert_{\mathcal{M}_p} \le C_{p,n} A$ for all $1 < p < \infty$. Show that $k \ge \frac n2$. For which $n$ does this show that the number $[\frac n2] + 1$ is the best possible?
 :::
 
 ::: exercise exr:hml-subspace {level=4 source=deleeuw1965}

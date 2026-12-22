@@ -8,7 +8,7 @@ $$ \lVert T_m f \rVert_p \le C \lVert f \rVert_p \qquad (f \in L^2(\mathbb{R}^n)
 The least $C$ is the norm $\lVert m \rVert_{\mathcal{M}_p}$, and $\mathcal{M}_p = \mathcal{M}_p(\mathbb{R}^n)$ is the space of these $m$. Functions that are equal almost everywhere are the same element of $\mathcal{M}_p$.
 :::
 
-For $p < \infty$ the space $L^2 \cap L^p$ is dense in $L^p$. So $T_m$ has exactly one extension to a bounded operator on $L^p$, with the same norm (@thm:cmpl-extension). We call it $T_m$ again. It is enough to test Schwartz functions: for each $f \in L^2 \cap L^p$ there are $f_k \in \mathcal{S}$ that tend to $f$ in both norms. For $p = \infty$ we take $f_k \to f$ in $L^2$ with $\lVert f_k \rVert_\infty \le \lVert f \rVert_\infty$. The bound passes to the limit by Fatou's lemma on a subsequence.
+For $p < \infty$ the space $L^2 \cap L^p$ is dense in $L^p$. So $T_m$ has exactly one extension to a bounded operator on $L^p$, with the same norm (@thm:cmpl-extension). We call it $T_m$ again. It is enough to test Schwartz functions: for each $f \in L^2 \cap L^p$ there are $f_k \in \mathcal{S}$ that tend to $f$ in both norms. For $p = \infty$ we take $f_k \to f$ in $L^2$ with $\lVert f_k \rVert_\infty \le \lVert f \rVert_\infty$. Then $T_m f_k \to T_m f$ in $L^2$, so a subsequence converges almost everywhere. By Fatou's lemma the bound for the $f_k$ gives the bound for $f$, and for $p = \infty$ it holds at almost every point.
 
 ::: proposition prop:hml-rules (Rules for multipliers) {lean="none: new; Mathlib has the product rule on Schwartz functions but no norm on Lp"}
 Let $1 \le p \le \infty$.
@@ -20,7 +20,7 @@ Let $1 \le p \le \infty$.
 5. If $m_k \to m$ almost everywhere and $\lVert m_k \rVert_{\mathcal{M}_p} \le C$ for all $k$, then $\lVert m \rVert_{\mathcal{M}_p} \le C$.
 :::
 
-@exr:hml-rules and @exr:hml-between ask for the proofs. They are short, but the rules carry the chapter. Rule 5 lets us prove a bound for simple symbols and pass to the limit. In rule 4 the matrix $L$ can be a multiple of the identity. So a bound for the symbol $m$ is also a bound for all its dilates $m(t\xi)$, $t > 0$. An example is the indicator function of a ball: all balls of $\mathbb{R}^n$ give the same norm in $\mathcal{M}_p$.
+@exr:hml-rules and @exr:hml-between ask for the proofs. Rule 5 lets us prove a bound for simple symbols and pass to the limit. In rule 4 the matrix $L$ can be a multiple of the identity. So a bound for the symbol $m$ is also a bound for all its dilates $m(t\xi)$, $t > 0$. An example is the indicator function of a ball: all balls of $\mathbb{R}^n$ give the same norm in $\mathcal{M}_p$.
 
 Rule 2 is the reason why @ex:hml-chirp decides the case $p > 2$ too. The adjoint of $T_m$ has the symbol $\overline m$, and rule 3 follows from interpolation between $p$ and $p'$. For $p = 2$ the norm is least, and for $p = 1$ or $p = \infty$ it is greatest. In this extreme case we know all multipliers.
 

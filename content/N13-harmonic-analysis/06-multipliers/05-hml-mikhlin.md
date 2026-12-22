@@ -2,7 +2,7 @@
 title: "The theorem of Mikhlin and Hörmander"
 ---
 
-In $\mathbb{R}^n$ an octave $2^j \le |\xi| < 2^{j+1}$ is a shell, and an analogue of variation needs derivatives of $m$. How many? The kernel of $T_m$ must be integrable, uniformly in the octave, away from $0$. A function $K$ on $\mathbb{R}^n$ is integrable at infinity if $|x|^k K \in L^2$ with $k > \frac n2$, by the Cauchy-Schwarz inequality. By Plancherel's theorem this asks for $k$ derivatives of $m$ in $L^2$. The least integer above $\frac n2$ is $[\frac n2] + 1$.
+In $\mathbb{R}^n$ an octave $2^j \le |\xi| < 2^{j+1}$ is a shell, and an analogue of variation needs derivatives of $m$. How many? We cut $m$ into pieces, one for each octave. The kernels of the pieces must be integrable, with one bound for all octaves. A function $K$ on $\mathbb{R}^n$ is integrable at infinity if $|x|^k K \in L^2$ with $k > \frac n2$, by the Cauchy-Schwarz inequality. By Plancherel's theorem this asks for $k$ derivatives of $m$ in $L^2$. The least integer above $\frac n2$ is $[\frac n2] + 1$.
 
 ::: theorem thm:hml-mikhlin (Mikhlin and Hörmander) {lean="none: new; Mathlib has no singular integrals"}
 Let $k = [\frac n2] + 1$, let $m$ have continuous derivatives of order at most $k$ on $\mathbb{R}^n \setminus \{0\}$, and let $A \ge 0$. Suppose that $|m| \le A$ and
@@ -11,7 +11,7 @@ Then for $1 < p < \infty$ we have $m \in \mathcal{M}_p(\mathbb{R}^n)$ with $\lVe
 $$ |\partial^\beta m(\xi)| \le A \, |\xi|^{-|\beta|} \qquad (\xi \ne 0, \; |\beta| \le k) . $$ {#eq:hml-mikhlin}
 :::
 
-This is the **Mikhlin multiplier theorem**. The condition @eq:hml-mikhlin is due to Mikhlin, and Hörmander found that the mean square over each octave can take the place of the supremum. The shell $R < |\xi| < 2R$ has a measure of size $R^n$, so @eq:hml-mikhlin implies @eq:hml-octave-condition with $A$ replaced by $C_n A$. Both conditions do not change if $m(\xi)$ is replaced by $m(t\xi)$.
+This is the **Mikhlin multiplier theorem**. Mikhlin proved a theorem with a condition of this form in 1956 [@mikhlin1956]. Hörmander's version of 1960 has the order $[\frac n2] + 1$, and the mean square over each octave takes the place of the supremum [@hormander1960]. The shell $R < |\xi| < 2R$ has a measure of size $R^n$, so @eq:hml-mikhlin implies @eq:hml-octave-condition with $A$ replaced by $C_n A$. Both conditions do not change if $m(\xi)$ is replaced by $m(t\xi)$.
 
 The idea of the proof is to show that the kernel of $T_m$ satisfies Hörmander's condition @eq:hcz-hormander. The kernel of $m$ itself is only a distribution. So we cut $m$ into smooth pieces $m_j$, one for each octave, and estimate each kernel $K_j$ in $L^1$.
 

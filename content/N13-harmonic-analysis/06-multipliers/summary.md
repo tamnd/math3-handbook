@@ -5,7 +5,7 @@ title: Summary
 - A bounded $m$ is a multiplier on $L^p$ if $\lVert T_m f \rVert_p \le C \lVert f \rVert_p$. The norms are equal for $p$ and $p'$ and least for $p = 2$. They do not change under linear changes of $\xi$, and bounds pass to limits (@prop:hml-rules).
 - $\mathcal{M}_1$ consists of the transforms of measures (@prop:hml-one). The symbol $e^{i\xi^2}$ is a multiplier only for $p = 2$ (@prop:hml-chirp).
 - Cuts at half-spaces, intervals and polygons have bounds that do not depend on their size or place (@prop:hml-polygon). On the line bounded variation is enough (@prop:hml-bounded-variation).
-- If $m$ is bounded and its variation over each dyadic interval is at most $A$, then $\lVert m \rVert_{\mathcal{M}_p} \le C_p A$ (@thm:hml-marcinkiewicz).
+- If $|m| \le A$ and the variation of $m$ over each dyadic interval is at most $A$, then $\lVert m \rVert_{\mathcal{M}_p} \le C_p A$ (@thm:hml-marcinkiewicz).
 - In $\mathbb{R}^n$ the condition $|\partial^\beta m| \le A |\xi|^{-|\beta|}$ for $|\beta| \le [\frac n2] + 1$ is enough, or its mean square over each octave (@thm:hml-mikhlin).
 - For $1 < p < \infty$ the spaces $H^{k,p}$ and $W^{k,p}$ are equal, and the derivatives $\partial_j^k$ control all others (@thm:hml-bessel-potential).
 - If each variable has its own scale, derivatives of order at most one in each variable and dyadic rectangles are the right condition (@thm:hml-product). It gives the bounds for the heat equation (@eq:hml-heat-estimate).

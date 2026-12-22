@@ -33,7 +33,7 @@ Left: the frequencies in one half-plane. The norm of this cut in $\mathcal{M}_p$
 :::
 
 ::: pitfall
-The number of sides does enter. Regular polygons with $k$ sides tend to a disc for $k \to \infty$, but the bound of part 3 tends to infinity. So rule 5 gives nothing for the disc.
+The number of sides does enter. Regular polygons with $k$ sides tend to a disc for $k \to \infty$, but for $p \ne 2$ we have $N_p > 1$, and the bound of part 3 tends to infinity. So rule 5 gives nothing for the disc.
 :::
 
 On the line we can add up cuts instead of multiplying them. For a function $m$ on $\mathbb{R}$ let $V(m)$ be the least upper bound of $\sum_{i=1}^N |m(t_i) - m(t_{i-1})|$ over all finite lists $t_0 < \dots < t_N$ of real numbers. If $V(m) < \infty$, then the limits $m(-\infty)$ and $m(\infty)$ exist. In this case the real and the imaginary part of $m$ have bounded variation on each interval in the sense of @def:bv-bounded-variation. By @thm:bv-jordan they are differences of monotone functions, so $m$ is continuous outside a countable set.
@@ -58,7 +58,7 @@ The condition $V(m) < \infty$ is not necessary. The next symbol has modulus $1$ 
 ::: example ex:hml-wave (The symbol of the wave equation)
 Let $m(\xi) = e^{i|\xi|}$ and $\tau = \frac{1}{2\pi}$. On the line $m(\xi) = \cos \xi + i \operatorname{sgn} \xi \, \sin \xi$. The symbols $\cos \xi$ and $\sin \xi$ are $\frac12 (e^{2\pi i \tau \xi} + e^{-2\pi i \tau \xi})$ and $\frac{1}{2i} (e^{2\pi i \tau \xi} - e^{-2\pi i \tau \xi})$, and $i \operatorname{sgn} \xi$ is $-1$ times the symbol of $H$. So
 $$ T_m f(x) = \tfrac12 \big( f(x + \tau) + f(x - \tau) \big) - \tfrac{1}{2i} \big( Hf(x + \tau) - Hf(x - \tau) \big) . $$ {#eq:hml-wave}
-Hence $\lVert T_m f \rVert_p \le (1 + N_p) \lVert f \rVert_p$ for $1 < p < \infty$. In $\mathbb{R}^n$ with $n \ge 2$ the symbol $e^{i|\xi|}$ is a multiplier only for $p = 2$. We state this without proof; Peral's paper finds the exact exponents for the wave equation [@peral1980]. Waves from all points of a sphere meet at its center at one time, and there the solution is large.
+Hence $\lVert T_m f \rVert_p \le (1 + N_p) \lVert f \rVert_p$ for $1 < p < \infty$. In $\mathbb{R}^n$ with $n \ge 2$ the symbol $e^{i|\xi|}$ is a multiplier only for $p = 2$ [@peral1980]. We state this without proof; Peral's paper finds the exact exponents for the wave equation. Waves from all points of a sphere meet at its center at one time, and there the solution is large.
 :::
 
 ::: check chk:hml-half-spaces

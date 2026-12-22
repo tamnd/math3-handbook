@@ -69,7 +69,7 @@ All norms are $1$. The symbols are the transforms of the measures $\delta_{-a}$,
 :::
 
 ::: solution exr:hml-fejer
-For $S_N$ take the indicator function of $(-N - \frac12, N + \frac12)$, which gives the bound $N_p$ for $1 < p < \infty$ (@ex:hml-partial-sums). For $\sigma_N$ the coefficient $\hat f(k)$ appears in $S_j$ for $|k| \le j \le N - 1$. So its factor is $1 - \frac{|k|}{N}$ for $|k| < N$ and $0$ else, and $m(\xi) = \max \big( 0, 1 - \frac{|\xi|}{N} \big)$ is continuous. This function is the transform of $\frac{\sin^2 \pi N x}{N \pi^2 x^2} \ge 0$. By @ex:hml-positive its norm is $m(0) = 1$ for all $p$. So $\lVert \sigma_N f \rVert_p \le \lVert f \rVert_p$ for $1 \le p \le \infty$ and trigonometric polynomials $f$, with no jump and no constant.
+For $S_N$ take the indicator function of $(-N - \frac12, N + \frac12)$, which gives the bound $N_p$ for $1 < p < \infty$ (@ex:hml-partial-sums). For $\sigma_N$ the coefficient $\hat f(k)$ appears in $S_j$ for $|k| \le j \le N - 1$. So its factor is $1 - \frac{|k|}{N}$ for $|k| < N$ and $0$ else, and $m(\xi) = \max \big( 0, 1 - \frac{|\xi|}{N} \big)$ is continuous. This function is the transform of $\frac{\sin^2 \pi N x}{N \pi^2 x^2} \ge 0$. By @ex:hml-positive its norm is $m(0) = 1$ for all $p$. So $\lVert \sigma_N f \rVert_p \le \lVert f \rVert_p$ for $1 \le p \le \infty$ and trigonometric polynomials $f$, with the constant $1$, also for $p = 1$ and $p = \infty$.
 :::
 
 ::: solution exr:hml-resolvent
@@ -89,7 +89,9 @@ So its absolute value is at most $\lVert g \rVert_{p'} \lVert m \rVert_{\mathcal
 :::
 
 ::: solution exr:hml-between
-By rule 2 the operator $T_m$ has the norm $K = \lVert m \rVert_{\mathcal{M}_p}$ on $L^p$ and on $L^{p'}$. The point $\frac12$ is in the middle between $\frac1p$ and $\frac{1}{p'}$. So @thm:hip-riesz-thorin gives $\lVert m \rVert_\infty = \lVert m \rVert_{\mathcal{M}_2} \le K$. For $q$ between $p$ and $2$ we have $\frac1q = \frac{1 - \theta}{2} + \frac\theta p$ with the given $\theta$. The same theorem for $L^2$ and $L^p$ gives the claim. Its right side is at most $K$, and $\lVert m \rVert_\infty \le \lVert m \rVert_{\mathcal{M}_q}$ is the first step for $q$ in place of $p$. This is rule 3.
+By rule 2 the bound $\lVert T_m f \rVert_r \le K \lVert f \rVert_r$ with $K = \lVert m \rVert_{\mathcal{M}_p}$ holds for $r = p$ and $r = p'$ on $L^2 \cap L^r$. So it holds for the simple functions that are $0$ outside a set of finite measure. By @rem:hip-extension this is enough for @thm:hip-riesz-thorin, also when $p$ or $p'$ is $\infty$. The bounds pass to $L^2 \cap L^q$, because simple functions approximate in both norms.
+
+The point $\frac12$ is in the middle between $\frac1p$ and $\frac{1}{p'}$. So the theorem gives $\lVert m \rVert_\infty = \lVert m \rVert_{\mathcal{M}_2} \le K$. For $q = 2$ and $q = p$ the two sides of the claim are equal. For $q$ strictly between $p$ and $2$ we have $\frac1q = \frac{1 - \theta}{2} + \frac\theta p$ with the given $\theta$. The same theorem for $L^2$ and $L^p$ gives the claim. Its right side is at most $K$, and $\lVert m \rVert_\infty \le \lVert m \rVert_{\mathcal{M}_q}$ is the first step for $q$ in place of $p$. This is rule 3.
 :::
 
 ::: solution exr:hml-one
@@ -109,7 +111,7 @@ So $\partial_1 \partial_2 u = T_m (\partial_1^2 u + \partial_2^2 u)$, and the tr
 :::
 
 ::: solution exr:hml-homogeneous
-Differentiate $m(t\xi) = m(\xi)$ in $\xi$. This gives $t^{|\beta|} (\partial^\beta m)(t\xi) = \partial^\beta m(\xi)$. With $t = |\xi|^{-1}$ we get $|\partial^\beta m(\xi)| = |\xi|^{-|\beta|} |(\partial^\beta m)(\xi / |\xi|)| \le A |\xi|^{-|\beta|}$, where $A$ is the largest value for $|\beta| \le k$ on the unit sphere. @thm:hml-mikhlin gives the first claim. If $m \in \mathcal{M}_1$, then by @prop:hml-one $m$ is equal almost everywhere to a function $h$ that is continuous on $\mathbb{R}^n$. Both are continuous outside $0$, so they are equal there. For $\xi \ne 0$ we have $m(\xi) = m(t\xi) \to h(0)$ for $t \to 0$. So $m$ is constant.
+The first claim is part 1 of @ex:hml-mikhlin. If $m \in \mathcal{M}_1$, then by @prop:hml-one $m$ is equal almost everywhere to a function $h$ that is continuous on $\mathbb{R}^n$. Both are continuous outside $0$, so they are equal there. For $\xi \ne 0$ we have $m(\xi) = m(t\xi) \to h(0)$ for $t \to 0$. So $m$ is constant.
 :::
 
 ::: solution exr:hml-chirp
@@ -144,7 +146,7 @@ For general $\kappa$ let $v(x, t) = u(\sqrt\kappa \, x, t)$. Then $\Delta v = \k
 :::
 
 ::: solution exr:hml-boxes
-1. The indicator function of the box with $|\xi_i| < N_i + \frac12$ has a norm at most $N_p^n$ by @prop:hml-polygon, for all $N$. It is continuous at the integers. So @thm:hml-transference gives $\lVert S_N f \rVert_p \le N_p^n \lVert f \rVert_p$. For a trigonometric polynomial $P$ we have $S_N P = P$ when $\min_i N_i$ is large. The rest is the proof of @cor:hml-square-sums.
+1. The proof of @cor:hml-square-sums works, with the box $|\xi_i| < N_i + \frac12$. For a trigonometric polynomial $P$ we have $S_N P = P$ when $\min_i N_i$ is large.
 2. Let $P$ have $l$ sides. For $R > 0$ the set $RP$ is the common part of $l$ half-planes. For $R' > R$ close to $R$ the sets $R'P$ and $RP$ contain the same points of $\mathbb{Z}^2$, and none of them is on the boundary of $R'P$. So the sum over $k \in RP$ belongs to the indicator function of $R'P$, which is continuous at the integers, and its norm on $L^p$ is at most $\big( \frac12 (1 + N_p) \big)^l$. Each $k \in \mathbb{Z}^2$ is in $RP$ for large $R$, because $0$ is an interior point. Again the density of trigonometric polynomials gives the claim.
 :::
 
@@ -152,7 +154,7 @@ For general $\kappa$ let $v(x, t) = u(\sqrt\kappa \, x, t)$. Then $\Delta v = \k
 1. By rule 2 let $1 \le p \le 2$. Let $K_t$ be the inverse transform of $m_t$. The inverse transform of $e^{it|\xi|^2}$ in the sense of distributions is a function of modulus $(\pi / t)^{n/2}$, by the Gaussian formula of @ex:hml-chirp. So $K_t$ is the convolution of this function with $\check\chi$, the inverse transform of $\chi$, and $\lVert K_t \rVert_\infty \le (\pi / t)^{n/2} \lVert \check\chi \rVert_1$. Moreover $\lVert K_t \rVert_2 = \lVert \chi \rVert_2$. From $\int |K_t|^2 \le \lVert K_t \rVert_\infty^{2 - p} \int |K_t|^p$ we get
 $$ \lVert K_t \rVert_p \ge c \, t^{\frac n2 (2 - p) \frac1p} = c \, t^{n (\frac1p - \frac12)} . $$
 Let $f \in \mathcal{S}$ with $\hat f = 1$ on the support of $\chi$. Then $T_{m_t} f = K_t$, and $\lVert f \rVert_p$ does not depend on $t$.
-2. On the support of $\chi$ the derivatives of $m_t$ of order $|\beta|$ are at most $C t^{|\beta|}$. So @eq:hml-mikhlin for $|\beta| \le k$ holds with $A = C t^k$. The assumption gives $c \, t^{n(\frac1p - \frac12)} \le C t^k$ for all $t \ge 1$, hence $k \ge n \big( \frac1p - \frac12 \big)$ for all $p > 1$. For $p \to 1$ we get $k \ge \frac n2$. For odd $n$ the least such integer is $[\frac n2] + 1$, so this number is the best possible. For even $n$ the argument does not exclude $k = \frac n2$.
+2. On the support of $\chi$ the derivatives of $m_t$ of order $|\beta|$ are at most $C t^{|\beta|}$. So @eq:hml-mikhlin for $|\beta| \le k$ holds with $A = C t^k$. The assumption gives $c \, t^{n(\frac1p - \frac12)} \le C t^k$ for all $t \ge 1$, hence $k \ge n \big( \frac1p - \frac12 \big)$ for all $p > 1$. For $p \to 1$ we get $k \ge \frac n2$. For odd $n$ the least such integer is $[\frac n2] + 1$, so this number is the best possible. For even $n$ it is $\frac n2 = [\frac n2]$, and the example does not decide if this order is enough.
 :::
 
 ::: solution exr:hml-subspace
@@ -171,7 +173,7 @@ The function `Room` of the package takes for $M$ the least power of $2$ above $2
 | $4$ | $1.3062$ | $1.5374$ | $1.8317$ | $1.3336$ | $1.6396$ | $1.9092$ |
 | $8$ | $1.3889$ | $1.7306$ | $2.1060$ | $1.4790$ | $1.9568$ | $2.4091$ |
 
-For the square $N_p^2$ is an upper bound for all $N$. It is $5.83$ for $p = 4$ and $\cot^2 \frac{\pi}{16} = 25.27$ for $p = 8$, and at most $\big( \frac{24}{\pi} \big)^2 = 58.4$ for $p = 6$. All results for the disc are lower bounds for the norm of the unit disc in $\mathcal{M}_p(\mathbb{R}^2)$, by @prop:hml-lower-bound and rule 4, up to rounding errors. So the largest one in each column is the best. By Section 12.7 the true norm is infinite for all these $p$.
+For the square $N_p^2$ is an upper bound for all $N$. It is $5.83$ for $p = 4$ and $\cot^2 \frac{\pi}{16} = 25.27$ for $p = 8$. By rule 3 the second number is a bound for $p = 6$ too. All results for the disc are lower bounds for the norm of the unit disc in $\mathcal{M}_p(\mathbb{R}^2)$, by @prop:hml-lower-bound and rule 4, up to rounding errors. So the largest one in each column is the best. By Section 12.7 the true norm is infinite for all these $p$.
 :::
 
 ::: solution exr:hml-lean

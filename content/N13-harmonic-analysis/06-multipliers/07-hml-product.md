@@ -11,7 +11,7 @@ By rule 4 the change of scale in $\tau$ keeps the norm. The function $m$ is smoo
 :::
 
 ::: figure fig:hml-heat {fig=n13-hml-heat width=0.62}
-The modulus of $m = \xi_1^2 / (\xi_1^2 + i\xi_2)$: white is near $0$, and the darkest shade is near $1$. The levels are parabolas. On the dashed parabola $\xi_2 = \xi_1^2$ the modulus is $\frac{1}{\sqrt2}$, and the derivative $\partial_1 m$ has the size $\frac{1}{\xi_1}$ and not $\frac{1}{|\xi|}$.
+The modulus of $m = \xi_1^2 / (\xi_1^2 + i\xi_2)$: white is near $0$, and the darkest shade is near $1$. The levels are parabolas. On the dashed parabola $\xi_2 = \xi_1^2$ the modulus is $\frac{1}{\sqrt2}$, and the derivative $\partial_1 m$ has the modulus $\frac{1}{|\xi_1|}$, which for large $|\xi_1|$ is much larger than $\frac{1}{|\xi|}$.
 :::
 
 But $\xi_1 \partial_1 m$ is bounded, because it is continuous outside $0$ and has the same invariance as $m$. So the change of $\xi_1$ by a factor $2$ gives a bounded change of $m$, and the same is true for $\xi_2$. We need a theorem that treats each variable on its own scale. The octaves of $|\xi|$ give way to dyadic rectangles (@fig:hml-octaves).
@@ -28,7 +28,7 @@ $$ \int_{I_\beta} |\partial^\beta m(\xi)| \, d\xi_\beta \le A \qquad \text{for a
 Then $m \in \mathcal{M}_p(\mathbb{R}^n)$ with $\lVert m \rVert_{\mathcal{M}_p} \le C_{p,n} A$. This holds with another $C_{p,n}$ if $|\xi^\beta \partial^\beta m(\xi)| \le A$ for all $\beta \in \{0, 1\}^n$ and all $\xi$ with all $\xi_i \ne 0$.
 :::
 
-The last sentence follows because $\int_{I_i} |\xi_i|^{-1} d\xi_i = \log 2$. The proof is that of @thm:hml-marcinkiewicz, with two changes. The square function must see rectangles, and the steps come from an integral of mixed derivatives. For the first change we apply the one-dimensional pieces in each variable, and use products of random signs.
+The last sentence follows because $\int_{I_i} |\xi_i|^{-1} d\xi_i = \log 2$. The proof is that of @thm:hml-marcinkiewicz, with two changes. The square function must have one piece for each rectangle, and the steps come from an integral of mixed derivatives. For the first change we apply the one-dimensional pieces in each variable, and use products of random signs.
 
 For $j \in \mathbb{Z}^n$ let $D_j$ be the operator with the symbol $1$ on the set $2^{j_i} \le |\xi_i| < 2^{j_i + 1}$, $i = 1, \dots, n$, and $0$ elsewhere. This set consists of $2^n$ dyadic rectangles.
 
@@ -71,10 +71,10 @@ The second formula holds because of the choice of $\eta_Q$ and @eq:hml-product-c
 
 *All rectangles.* On each $R$ we have $m_k = \sum_l \delta_{R,l} 1_{R_l}$, with $R_l \subset R$ and $\sum_l |\delta_{R,l}| \le 2^n A$. This is @eq:hml-steps with $2^n A$ in place of $2A$. Let $f_R = S_R f$ and $g_R = S_R T_{m_k} f$. As in @eq:hml-weights, the Cauchy-Schwarz inequality and @eq:hml-rectangle-list give
 $$ \Big\lVert \Big( \sum_R |g_R|^2 \Big)^{1/2} \Big\rVert_p \le 2^n A C \, \Big\lVert \Big( \sum_R |f_R|^2 \Big)^{1/2} \Big\rVert_p . $$
-Let $F$ have the transform $1_{(0, \infty)^n} \hat f$. For $R$ with the numbers $j$ we have $D_j F = f_R$ and $D_j T_{m_k} f = g_R$. So @lem:hml-rectangles for $T_{m_k} f$ and for $F$, together with $\lVert F \rVert_p \le C \lVert f \rVert_p$ from @prop:hml-polygon, gives $\lVert T_{m_k} f \rVert_p \le CA \lVert f \rVert_p$.
+Let $F$ have the transform $1_{(0, \infty)^n} \hat f$. The symbol $m_k$ is a finite sum of cuts, so $T_{m_k} f \in L^2 \cap L^p$ by @prop:hml-polygon. For $R$ with the numbers $j$ we have $D_j F = f_R$ and $D_j T_{m_k} f = g_R$. So @lem:hml-rectangles for $T_{m_k} f$ and for $F$, together with $\lVert F \rVert_p \le C \lVert f \rVert_p$ from the same proposition, gives $\lVert T_{m_k} f \rVert_p \le CA \lVert f \rVert_p$.
 :::
 
-For $n \le 2$ the condition @eq:hml-mikhlin implies the last condition of @thm:hml-product, since $|\xi_i| \le |\xi|$ and $[\frac n2] + 1 = n$. For $n \ge 3$ neither theorem contains the other. Mikhlin's theorem needs only $[\frac n2] + 1$ derivatives, but each must be small compared with $|\xi|^{-|\beta|}$. @thm:hml-product needs $n$ derivatives, one in each variable, but each is compared with its own $|\xi_i|^{-1}$.
+For $n \le 2$ the condition @eq:hml-mikhlin implies the last condition of @thm:hml-product, since $|\xi_i| \le |\xi|$ and $[\frac n2] + 1 = n$. For $n \ge 3$ neither theorem contains the other. Mikhlin's theorem needs only $[\frac n2] + 1$ derivatives, but each must be at most a constant times $|\xi|^{-|\beta|}$. @thm:hml-product needs $n$ derivatives, one in each variable, but only $|\xi^\beta \partial^\beta m|$ must be bounded.
 
 For the symbol $m$ of @ex:hml-heat the functions $\xi_1 \partial_1 m$, $\xi_2 \partial_2 m$ and $\xi_1 \xi_2 \partial_1 \partial_2 m$ are invariant under $(\xi_1, \xi_2) \mapsto (\lambda \xi_1, \lambda^2 \xi_2)$ and continuous outside $0$. So they are bounded by their values on the compact curve $\xi_1^4 + \xi_2^2 = 1$. By @thm:hml-product $m$ is a multiplier for $1 < p < \infty$, and
 $$ \lVert \partial_1^2 u \rVert_p \le C_p \lVert \partial_t u - \partial_1^2 u \rVert_p , \qquad \lVert \partial_t u \rVert_p \le (1 + C_p) \lVert \partial_t u - \partial_1^2 u \rVert_p $$ {#eq:hml-heat-estimate}

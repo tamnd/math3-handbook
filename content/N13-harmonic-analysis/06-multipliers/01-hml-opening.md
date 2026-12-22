@@ -26,9 +26,9 @@ For $p > 2$ the ratio is small, but this does not help. The image $g = T_m f$ go
 Let $1 \le p \le \infty$ with $p \ne 2$, and let $q \ne 0$ be a real quadratic form on $\mathbb{R}^n$. For the symbol $m = e^{iq(\xi)}$ there is no constant $C$ with $\lVert T_m f \rVert_p \le C \lVert f \rVert_p$ for all $f \in \mathcal{S}(\mathbb{R}^n)$.
 :::
 
-@exr:hml-chirp gives the proof. The solution of Schrödinger's equation at a fixed time has such a symbol (@thm:fpde-schrodinger). So data in $L^p$ do not give a solution in $L^p$ with a bound, except for $p = 2$.
+@exr:hml-chirp gives the proof. The solution of Schrödinger's equation at a fixed time $t \ne 0$ has such a symbol (@thm:fpde-schrodinger). So data in $L^p$ do not give a solution in $L^p$ with a bound, except for $p = 2$.
 
-What is wrong with $e^{i\xi^2}$? It has modulus $1$ and it is smooth, but its derivative grows. On the octave $2^j \le \xi < 2^{j+1}$ it turns around the circle about $4^j / 2$ times. The sign function has only one jump. The theorems of this chapter make this difference precise. The indicator function of a disc in the plane has only one jump on each line, and so no theorem about the line excludes it. Section 12.7 shows that it is not a multiplier for $p \ne 2$.
+What is wrong with $e^{i\xi^2}$? It has modulus $1$ and it is smooth, but its derivative grows. On the octave $2^j \le \xi < 2^{j+1}$ it turns around the circle about $4^j / 2$ times. The sign function has only one jump. The theorems of this chapter make this difference precise. The indicator function of a disc in the plane has at most two jumps on each line, and so no theorem about the line excludes it. Section 12.7 shows that it is not a multiplier for $p \ne 2$.
 
 ::: check chk:hml-opening
 1. For which $p$ is $\lVert T_m f \rVert_p \le \lVert f \rVert_p$ for all Gaussians $f$ in @ex:hml-chirp?
