@@ -1,0 +1,9 @@
+key: weyl1928
+type: book
+authors: [Hermann Weyl]
+title: Gruppentheorie und Quantenmechanik
+publisher: S. Hirzel
+address: Leipzig
+year: 1928
+open: false
+note: In German. An appendix proves the uncertainty inequality by integration by parts and the Cauchy-Schwarz inequality; Weyl credits Pauli for the inequality.

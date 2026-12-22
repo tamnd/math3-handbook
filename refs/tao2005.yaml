@@ -1,0 +1,12 @@
+key: tao2005
+type: article
+authors: [Terence Tao]
+title: An uncertainty principle for cyclic groups of prime order
+journal: Mathematical Research Letters
+volume: 12
+number: 1
+year: 2005
+pages: 121-127
+doi: 10.4310/MRL.2005.v12.n1.a11
+open: true
+note: Proves that the supports of a nonzero function on a cyclic group of prime order p and of its transform have sizes with a sum of at least p + 1.
