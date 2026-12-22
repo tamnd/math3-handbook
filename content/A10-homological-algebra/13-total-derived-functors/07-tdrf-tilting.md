@@ -77,6 +77,30 @@ Input: a finite quiver without closed paths, with zero relations, and two repres
 The second step ends, because the kernel lives on later vertices. The program finds the dimension $5$ of $\operatorname{End}_R(T)$ and the zeros of condition 2.
 
 ```go file=examples/A10/tdrf/quiver.go region=ext
+    var dims, ranks []int
+    amb, sub := m, whole(m) // sub is the module to cover, inside amb
+    var last []Gen
+    for {
+        gens := q.generators(amb, sub, p) // step 1
+        if len(gens) == 0 {
+            break
+        }
+        dim := 0 // of Hom(sum of P_v, N) = sum of N_v
+        for _, g := range gens {
+            dim += n.Dim[g.Vertex]
+        }
+        if len(dims) > 0 {
+            ranks = append(ranks, q.rank(last, gens, n, p)) // step 3
+        }
+        dims = append(dims, dim)
+        amb, sub = q.cover(amb, gens, p) // step 2
+        last = gens
+    }
+    ext := append([]int(nil), dims...)
+    for i, r := range ranks { // the matrix from term i to term i+1
+        ext[i] -= r
+        ext[i+1] -= r
+    }
 ```
 
 ## Derived equivalences
