@@ -12,14 +12,14 @@ $$ \sup_{t > 0} \int |k_t(y)| \, |f(x - y)| \, dy \le \lVert \psi \rVert_1 \, Mf
 In particular $\sup_{t > 0} |f * k_t| \le \lVert \psi \rVert_1 \, Mf$ wherever $Mf$ is finite.
 :::
 
-The idea is to cut $\psi$ into horizontal layers. Each layer is a ball around $0$, and for a ball the claim is the definition of $Mf$.
+We cut $\psi$ into horizontal layers. Each layer is a ball around $0$, and for a ball the claim is the definition of $Mf$.
 
 ::: proof
 The function $\psi_t$ is a radial majorant of $k_t$ with the same integral as $\psi$. So it is enough to prove $\int \psi(y) |f(x - y)| \, dy \le \lVert \psi \rVert_1 Mf(x)$ for each radial majorant. For $s > 0$ let $L_s = \{y \ne 0 : \psi(y) > s\}$. As $\psi_0$ decreases, $L_s$ is empty, or it is an open or closed ball around $0$ without its center. Its measure is at most $\frac1s \lVert \psi \rVert_1$, so its radius is finite. Spheres have measure $0$, so $\int_{L_s} |f(x - y)| \, dy \le |L_s| \, Mf(x)$. Now $\psi(y) = \int_0^\infty 1_{L_s}(y) \, ds$ for $y \ne 0$, and Tonelli's theorem gives
 $$ \int \psi(y) |f(x - y)| \, dy = \int_0^\infty \int_{L_s} |f(x - y)| \, dy \, ds \le Mf(x) \int_0^\infty |L_s| \, ds = \lVert \psi \rVert_1 \, Mf(x) . $$ {#eq:hmx-layers}
 :::
 
-The Gaussian $k(x) = e^{-\pi |x|^2}$ is its own radial majorant with the integral $1$. So $\sup_t |f * k_t| \le Mf$. On the other hand the kernel $1_{[1, 2]}$ on the line has the majorant $1_{[-2, 2]}$, so its constant is $4$ although its integral is $1$.
+The Gaussian $k(x) = e^{-\pi |x|^2}$ is its own radial majorant with the integral $1$. So $\sup_t |f * k_t| \le Mf$. The kernel $1_{[1, 2]}$ on the line has the majorant $1_{[-2, 2]}$, so its constant is $4$ although its integral is $1$.
 
 ## The Poisson kernel
 

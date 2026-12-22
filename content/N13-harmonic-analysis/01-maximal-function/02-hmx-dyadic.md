@@ -62,7 +62,7 @@ By Hölder's inequality the last integral is at most $\lVert f \rVert_p \lVert g
 For a general $f \in L^p(\mu)$ let $f_i = |f| \, 1_{B_i(0)}$. Since $\mu(B_i(0)) < \infty$, Hölder's inequality shows that $f_i \in L^1(\mu)$. The $f_i$ grow to $|f|$. So their means over each cube grow to the mean of $|f|$, and $M_d^\mu f_i$ grows to $M_d^\mu f$. Monotone convergence carries the bound over.
 :::
 
-The constant $1$ in part 1 is best possible, since for $f = 1_{[0, 1)}$ and $\alpha < 1$ close to $1$ both sides are close to $1$. The constant $p'$ grows like $\frac{1}{p - 1}$ for $p \to 1$, and @exr:hmx-dyadic-constant shows that this growth cannot be avoided.
+The constant $1$ in part 1 is best possible, as $f = 1_{[0, 1)}$ shows for $\alpha \to 1$. The constant $p'$ grows like $\frac{1}{p - 1}$ for $p \to 1$, and by @exr:hmx-dyadic-constant this cannot be avoided.
 
 ## The stopping cubes
 

@@ -31,7 +31,7 @@ for i := 2; i < 2*n; i++ {
 return t[n:]
 ```
 
-For the table $0, 0, 1, 4, 0, 0, 3, 0$ the means over pairs are $0, \frac52, 0, \frac32$, over the halves $\frac54$ and $\frac34$, and over the whole $1$. The result is $\frac54, \frac54, \frac52, 4, 1, 1, 3, \frac32$. At the height $2$ the set $\{M_d f > 2\}$ is $[2, 4) \cup [6, 7)$ of length $3$, and $\int f = 8$ over it. So the weak bound says $2 \cdot 3 \le 8$.
+For the table $0, 0, 1, 4, 0, 0, 3, 0$ the means over pairs are $0, \frac52, 0, \frac32$, over the halves $\frac54$ and $\frac34$, and over the whole $1$. The result is $\frac54, \frac54, \frac52, 4, 1, 1, 3, \frac32$. At the height $2$ the set $\{M_d f > 2\}$ is $[2, 4) \cup [6, 7)$ of length $3$, and $\int f = 8$ over it. The weak bound says $2 \cdot 3 \le 8$.
 
 ## The set in the shadow
 

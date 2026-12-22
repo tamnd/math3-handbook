@@ -23,7 +23,7 @@ because $2^k \le 2\ell$. Hence $M_c f(x) \le 4^n \alpha$. This is the first clai
 
 A ball $B_r(x)$ lies in the cube with center $x$ and side $2r$, and this cube lies in the closed ball of radius $r \sqrt n$. So for all $x$
 $$ Mf(x) \le \frac{2^n}{\omega_n} M_c f(x) , \qquad M_c f(x) \le \frac{\omega_n n^{n/2}}{2^n} Mf(x) . $$ {#eq:hmx-balls-cubes}
-With @thm:hmx-dyadic this proves the weak bound for $Mf$ again, with the constant $16^n / \omega_n$, and also the $L^p$ bounds. The constant is larger than $3^n$. The gain is that @eq:hmx-compare names the cubes that do the work, and Section 1.6 uses this for weights.
+With @thm:hmx-dyadic this proves the bounds for $Mf$ again. The constants are larger than in N6, but @eq:hmx-compare names the cubes that do the work, and Section 1.6 uses this for weights.
 
 ## Shifted grids
 

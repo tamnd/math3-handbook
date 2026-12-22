@@ -4,7 +4,7 @@ title: Any measure
 
 Let $\mu$ be a Radon measure on $\mathbb{R}^n$, and let $f \in L^1_{\mathrm{loc}}(\mu)$. The centred maximal function for $\mu$ is
 $$ M_\mu f(x) = \sup_{r} \frac{1}{\mu(B_r(x))} \int_{B_r(x)} |f| \, d\mu , $$ {#eq:hmx-measure-maximal}
-where $r$ runs through the radii with $\mu(B_r(x)) > 0$. If $\mu \ne 0$, there are such radii for every $x$. Vitali's lemma replaces a ball $B$ by $3B$, and $\mu(3B)$ can be far larger than $\mu(B)$. We need a covering that uses the balls themselves. The theorem of Besicovitch gives one, if each point to be covered is the center of its own ball.
+where $r$ runs through the radii with $\mu(B_r(x)) > 0$. If $\mu \ne 0$, there are such radii for every $x$. Vitali's lemma replaces a ball $B$ by $3B$, and $\mu(3B)$ can be far larger than $\mu(B)$. We need a covering by the balls themselves. The theorem of Besicovitch gives one, if each point to be covered is the center of its own ball.
 
 ## An example first
 
@@ -12,7 +12,7 @@ The condition on the centers is necessary. Let $\mu$ be the measure on the plane
 
 *Uncentred discs.* The closed disc with the diameter from $0$ to $x_j$ holds no other of the masses. A slightly larger open disc with the same center holds $0$ and $x_j$ and still no other mass. The mean of $f$ over it is $\frac12$. So the uncentred maximal function is at least $\frac12$ at all $N + 1$ points, and a weak bound with the constant $C$ gives $N + 1 \le \frac{C}{\alpha}$ for each $\alpha < \frac12$. Hence $C \ge \frac{N + 1}{2}$, and no constant works for all $N$.
 
-*Centred discs.* A disc with center $x_j$ that holds $0$ has a radius above $1$. So it holds each $x_i$ at an angle of at most $60°$ from $x_j$, and these are $1 + 2q$ points with $q = \lfloor N/6 \rfloor$, for $N \ge 2$. With the mass at $0$ we get $M_\mu f(x_j) = \frac{1}{2 + 2q}$. As $N + 1 \le 6q + 6$, we have $\alpha \, \mu\{M_\mu f > \alpha\} \le \frac{N + 1}{2 + 2q} \le 3$ for $\alpha < M_\mu f(x_j)$. This bound does not depend on $N$. For $N = 12$ the uncentred constant is at least $6.5$, and the centred quotient is $\frac{13}{6}$.
+*Centred discs.* A disc with center $x_j$ that holds $0$ has a radius above $1$. So it holds each $x_i$ at an angle of at most $60°$ from $x_j$, and these are $1 + 2q$ points with $q = \lfloor N/6 \rfloor$, for $N \ge 2$. With the mass at $0$ we get $M_\mu f(x_j) = \frac{1}{2 + 2q}$. As $N + 1 \le 6q + 6$, we have $\alpha \, \mu\{M_\mu f > \alpha\} \le \frac{N + 1}{2 + 2q} \le 3$ for $\alpha < M_\mu f(x_j)$. This bound does not depend on $N$.
 
 ## The covering theorem
 
@@ -28,8 +28,7 @@ We may assume $A \ne \emptyset$. Let $R = \sup_A r(x)$. If $R = \infty$, some ba
 
 *The choice.* Put $A_1 = A$. If $A_k \ne \emptyset$, choose $x_k \in A_k$ with $r(x_k) > \frac34 \sup_{A_k} r$. Write $r_k = r(x_k)$ and $B_k = \bar{B}(x_k)$, and let $A_{k+1} = A_k \setminus B_k$. If $A_{k+1}$ is empty, stop. For $i < k$ the point $x_k$ lies in $A_{i+1} \subseteq A_i$, so
 $$ |x_i - x_k| > r_i , \qquad r_k < \tfrac43 r_i \qquad (i < k) . $$
-The balls with centers $x_k$ and radii $\frac13 r_k$ are disjoint, because for $i < k$
-$$ |x_i - x_k| > r_i = \tfrac13 r_i + \tfrac23 r_i > \tfrac13 r_i + \tfrac12 r_k . $$
+The balls with centers $x_k$ and radii $\frac13 r_k$ are disjoint, because $|x_i - x_k| > r_i = \frac13 r_i + \frac23 r_i > \frac13 r_i + \frac12 r_k$ for $i < k$.
 
 *The balls cover $A$.* This is clear if the choice stops. Otherwise the disjoint balls with radii $\frac13 r_k$ lie in one bounded set, so the sum of $r_k^n$ is finite, and $r_k \to 0$. If a point $x \in A$ were in no $B_k$, then $x \in A_k$ for each $k$, and $r(x) < \frac43 r_k \to 0$. This is impossible.
 

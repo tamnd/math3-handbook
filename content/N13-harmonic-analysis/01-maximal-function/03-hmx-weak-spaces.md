@@ -9,9 +9,9 @@ Let $\mu$ be a measure on $X$, and let $f$ be a measurable function on $X$ with 
 $$ d_f(\alpha) = \mu\{x \in X : |f(x)| > \alpha\} , \qquad \alpha > 0 . $$ {#eq:hmx-distribution}
 :::
 
-The function $d_f$ has values in $[0, \infty]$. It decreases, and it is continuous from the right, since the sets $\{|f| > \alpha + \frac1i\}$ grow to $\{|f| > \alpha\}$. It does not see where $f$ is large, but only on how much of the space. In terms of $d_f$, the formula @eq:hmx-layer-cake for a σ-finite measure is
+The function $d_f$ has values in $[0, \infty]$. It decreases, and it is continuous from the right, since the sets $\{|f| > \alpha + \frac1i\}$ grow to $\{|f| > \alpha\}$. In terms of $d_f$, the formula @eq:hmx-layer-cake for a σ-finite measure is
 $$ \int |f|^p \, d\mu = p \int_0^\infty \alpha^{p-1} d_f(\alpha) \, d\alpha \qquad (0 < p < \infty) . $$ {#eq:hmx-power}
-So $d_f$ determines every norm $\lVert f \rVert_p$. For $p = 1$ it says that the area below the graph of $|f|$ is the area below the graph of $d_f$. @fig:hmx-distribution shows this for a step function. One area is cut into columns, the other into layers.
+So $d_f$ determines every norm $\lVert f \rVert_p$. For $p = 1$ it says that the area below the graph of $|f|$ is the area below the graph of $d_f$. @fig:hmx-distribution shows this for a step function.
 
 ::: figure fig:hmx-distribution {fig=n13-hmx-distribution width=0.95}
 Left: a step function $f$ on the line with the values $1$, $3$, $2$ and the lengths $2$, $1$, $1.5$ of its steps. Right: its distribution function, with the values $4.5$, $2.5$ and $1$. Both areas are $8$. The dark part belongs to the heights from $1$ to $2$, and its area is $2.5$ in both pictures.
