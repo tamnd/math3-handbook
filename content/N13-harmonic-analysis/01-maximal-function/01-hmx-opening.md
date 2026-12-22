@@ -22,15 +22,15 @@ At $\alpha = \frac14$ the two lengths are $3$ and $7$, as in @fig:hmx-opening.
 
 ## What the block shows
 
-The norm of the block in $L^1$ is $1$. So @eq:hmx-block-centred and @eq:hmx-block-uncentred say that a [[weak-type-inequality|weak type inequality]] $|\{Mf > \alpha\}| \le \frac{C}{\alpha} \lVert f \rVert_1$ needs $C \ge 1$ for centred intervals, and $C \ge 2$ for all intervals. We prove in this chapter that $2$ is enough for all intervals. For centred intervals the best constant is known too, and it is a strange number: @exr:hmx-melas.
+The norm of the block in $L^1$ is $1$. So a [[weak-type-inequality|weak type inequality]] $|\{Mf > \alpha\}| \le \frac{C}{\alpha} \lVert f \rVert_1$ needs $C \ge 1$ for centred intervals, and $C \ge 2$ for all intervals. We prove that $2$ is enough for all intervals. For centred intervals the best constant is known too, and it is a strange number: @exr:hmx-melas.
 
-The function $Mf$ of the block falls like $\frac{1}{2x}$, so its integral is infinite. By @prop:ldiff-maximal-not-integrable this happens for each $f \ne 0$. So the weak bound cannot become a bound of the integral, and $M$ maps $L^1$ out of $L^1$.
+The integral of $Mf$ over the line is infinite here. By @prop:ldiff-maximal-not-integrable this happens for each $f \ne 0$. So $M$ maps no $f \ne 0$ of $L^1$ into $L^1$.
 
 Three questions lead through the chapter.
 
-1. *Which means?* Balls, cubes and dyadic cubes give comparable bounds (Sections 1.2 and 1.4), and so do averages with a decreasing kernel (Section 1.8). Rectangles of all shapes do not (Section 1.7).
-2. *Which measure?* The proof of N6 uses that $|B_{3r}| = 3^n |B_r|$, and @eq:hmx-two-means uses that $|B_{2r}| = 2^n |B_r|$. A general measure has no such property. Dyadic cubes do not need it (Section 1.2), and centred balls do not need it either (Section 1.5). For uncentred balls the weak bound fails.
-3. *What is left at $p = 1$?* The weak bound remains (Section 1.3). Section 1.6 finds the functions whose maximal function is integrable on a ball.
+1. *Which means?* Balls, cubes and dyadic cubes give comparable bounds, and so do averages with a decreasing kernel. Rectangles of all shapes do not.
+2. *Which measure?* The proof of N6 and @eq:hmx-two-means use that $|B_{2r}| = 2^n |B_r|$. A general measure has no such property. Dyadic cubes and centred balls do not need it, but for uncentred balls the weak bound can fail.
+3. *What is left at $p = 1$?* The weak bound remains. We also find the functions whose maximal function is integrable on a ball.
 
 ::: check chk:hmx-opening
 1. Find $Mf(x)$ and $\widetilde{M}f(x)$ at $x = 5$ for $f = 1_{[0, 1]}$.

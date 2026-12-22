@@ -2,11 +2,9 @@
 title: Dyadic cubes
 ---
 
-Two balls can overlap in many ways, and so N6 needed the covering lemma of Vitali. We now choose a family of cubes that never overlap in part. Then the largest cubes on which a mean is high are disjoint by themselves.
+Two balls can overlap in many ways, and so N6 needed the covering lemma of Vitali. We now choose cubes that never overlap in part. Then the largest cubes on which a mean is high are disjoint by themselves.
 
-Let $k$ be an integer. The cubes of generation $k$ are
-$$ Q = 2^{-k}\big( j + [0, 1)^n \big) , \qquad j \in \mathbb{Z}^n . $$ {#eq:hmx-dyadic-cube}
-A **dyadic cube** is a cube of some generation. Write $\mathcal{D}_k$ for the set of all cubes of generation $k$, and $\mathcal{D}$ for the set of all dyadic cubes. The cubes of $\mathcal{D}_k$ have the side $2^{-k}$, so a larger $k$ means smaller cubes.
+Let $k$ be an integer. The cubes of generation $k$ are $2^{-k} ( j + [0, 1)^n )$ with $j \in \mathbb{Z}^n$. They have the side $2^{-k}$, so a larger $k$ means smaller cubes. A **dyadic cube** is a cube of some generation. Write $\mathcal{D}_k$ for the set of all cubes of generation $k$, and $\mathcal{D}$ for the set of all dyadic cubes.
 
 ::: proposition prop:hmx-dyadic-cubes (Dyadic cubes)
 1. For each $k$ the cubes of $\mathcal{D}_k$ are disjoint, and their union is $\mathbb{R}^n$.
@@ -33,13 +31,11 @@ where $Q$ runs through the dyadic cubes with $x \in Q$ and $\mu(Q) > 0$. For Leb
 
 For $f = 1_{[0, 1)}$ on the line, let $2^{k-1} \le x < 2^k$ with $k \ge 1$. The smallest dyadic interval that holds $x$ and meets the block is $[0, 2^k)$. So $M_d f(x) = 2^{-k}$ there, a number between $\frac{1}{2x}$ and $\frac1x$. For $x < 0$ no dyadic interval holds $x$ and meets the block, so $M_d f(x) = 0$, while $Mf(x) = \frac{1}{2(1 - x)}$.
 
-::: pitfall
-There is no constant $C$ with $Mf \le C M_d f$ at each point, as the block shows at each $x < 0$. Section 1.4 compares the sizes of the sets where the two functions are large.
-:::
+So there is no constant $C$ with $Mf \le C M_d f$ at each point. Section 1.4 compares the sizes of the sets where the two functions are large.
 
 ## The weak bound and the $L^p$ bound
 
-Fix a height $\alpha$. The largest dyadic cubes on which the mean of $|f|$ is above $\alpha$ are disjoint, and they fill the set where $M_d^\mu f > \alpha$. So the sum over these cubes gives the weak bound, with no loss.
+Fix a height $\alpha$. The largest dyadic cubes with a mean of $|f|$ above $\alpha$ are disjoint, and they fill the set where $M_d^\mu f > \alpha$. A sum over these cubes gives the weak bound, with no loss.
 
 For the integral of a power we use the layer-cake formula. Let $\mu$ be σ-finite, $g \ge 0$ measurable and $0 < p < \infty$. In $\int g^p \, d\mu = \int_0^\infty \mu\{g^p > t\} \, dt$ (@prop:fub-layer-cake) put $t = \alpha^p$. This gives
 $$ \int g^p \, d\mu = p \int_0^\infty \alpha^{p-1} \mu\{g > \alpha\} \, d\alpha . $$ {#eq:hmx-layer-cake}
@@ -70,14 +66,14 @@ The constant $1$ in part 1 is best possible, since for $f = 1_{[0, 1)}$ and $\al
 
 ## The stopping cubes
 
-The maximal cubes of the proof have one more property for Lebesgue measure. Let $f \in L^1(\mathbb{R}^n)$. The mean of $|f|$ over a cube $Q$ is at most $\lVert f \rVert_1 / |Q|$, so the cubes with a mean above $\alpha$ have bounded sides, and the maximal ones exist without the bound $2^N$. We call them the stopping cubes of $f$ at the height $\alpha$: going down from large cubes to their children, we stop when the mean gets above $\alpha$ for the first time. The parent $Q'$ of a stopping cube $Q$ has a mean of at most $\alpha$, and $|Q'| = 2^n |Q|$. So
+The maximal cubes have one more property for Lebesgue measure. Let $f \in L^1(\mathbb{R}^n)$. The mean of $|f|$ over a cube $Q$ is at most $\lVert f \rVert_1 / |Q|$, so the cubes with a mean above $\alpha$ have bounded sides, and the maximal ones exist. We call them the stopping cubes of $f$ at the height $\alpha$: going down from large cubes to their children, we stop when the mean gets above $\alpha$ for the first time. The parent $Q'$ of a stopping cube $Q$ has a mean of at most $\alpha$, and $|Q'| = 2^n |Q|$. So
 $$ \alpha < \frac{1}{|Q|} \int_Q |f| \, dx \le 2^n \alpha . $$ {#eq:hmx-stopping}
 Outside the stopping cubes each dyadic cube has a mean of at most $\alpha$. The cubes that hold $x$ shrink nicely to $x$ (@prop:ldiff-nicely), so there
 $$ |f(x)| \le \alpha \qquad \text{for almost every } x \text{ outside the stopping cubes.} $$ {#eq:hmx-stopping-outside}
 In @fig:hmx-dyadic the cubes of the larger height lie in those of the smaller height.
 
 ::: figure fig:hmx-dyadic {fig=n13-hmx-dyadic width=0.95}
-A function on $[0, 1)^2$ that is constant on $1024$ small squares and large near an arc (left), and its stopping cubes. There are $15$ at the height $1$ and $22$ at the height $2$. The mean over each is above $\alpha$ and at most $4\alpha$.
+A function on $[0, 1)^2$ that is constant on $1024$ small squares (left, darker where it is larger), and its stopping cubes. There are $15$ at the height $1$ and $22$ at the height $2$. The mean over each is above $\alpha$ and at most $4\alpha$.
 :::
 
 Chapter 4 cuts a function along these cubes into a good part and a bad part.

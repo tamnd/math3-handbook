@@ -33,8 +33,7 @@ $$ |x_i - x_k| > r_i = \tfrac13 r_i + \tfrac23 r_i > \tfrac13 r_i + \tfrac12 r_k
 
 *The balls cover $A$.* This is clear if the choice stops. Otherwise the disjoint balls with radii $\frac13 r_k$ lie in one bounded set, so the sum of $r_k^n$ is finite, and $r_k \to 0$. If a point $x \in A$ were in no $B_k$, then $x \in A_k$ for each $k$, and $r(x) < \frac43 r_k \to 0$. This is impossible.
 
-*The count.* Fix $k$, and let $I$ be the set of the $i < k$ for which $B_i$ meets $B_k$. For $i \in I$ we have $|x_i - x_k| \le r_i + r_k$. Scale and shift so that $x_k = 0$ and $r_k = 1$. Then for $i \in I$
-$$ \tfrac34 < r_i < |x_i| \le r_i + 1 . $$
+*The count.* Fix $k$, and let $I$ be the set of the $i < k$ for which $B_i$ meets $B_k$. For $i \in I$ we have $|x_i - x_k| \le r_i + r_k$. Scale and shift so that $x_k = 0$ and $r_k = 1$. Then $\frac34 < r_i < |x_i| \le r_i + 1$ for $i \in I$.
 
 *Balls with $r_i \le 9$.* The balls with centers $x_i$ and radii $\frac14 < \frac13 r_i$ are disjoint. They lie in the ball with center $0$ and radius $11$, since $|x_i| + \frac14 \le 10 + \frac14$. Comparing volumes, there are at most $44^n$ such $i$.
 
@@ -64,8 +63,8 @@ Let $\mu$ be a Radon measure on $\mathbb{R}^n$, and let $N_n$ be the number of @
 ::: proof
 *Part 1.* Let $\nu$ be the measure $\mu$ or the measure with the density $|f|$ for $\mu$. If $x_i \to x$, then each point of the open ball $B_r(x)$ lies in $B_r(x_i)$ for all large $i$. So Fatou's lemma gives $\nu(B_r(x)) \le \liminf_i \nu(B_r(x_i))$. Thus $x \mapsto \nu(B_r(x))$ is lower semicontinuous, and it is a Borel function. The quotient in @eq:hmx-measure-maximal is then a Borel function on the Borel set $\{x : \mu(B_r(x)) > 0\}$. For fixed $x$ both $\mu(B_r(x))$ and the integral are continuous from the left in $r$, so rational radii give the same supremum. A supremum of countably many Borel functions is a Borel function.
 
-*Part 2.* Let $\rho > 0$ and $A = \{M_\mu f > \alpha\} \cap B_\rho(0)$. For $x \in A$ there is $r$ with $\int_{B_r(x)} |f| \, d\mu > \alpha \, \mu(B_r(x)) > 0$. As $s$ grows to $r$, the closed balls of radius $s$ grow to the open ball $B_r(x)$, and the integrals and the measures converge. So some closed ball $\bar{B}(x)$ with center $x$ satisfies
-$$ \mu(\bar{B}(x)) < \frac1\alpha \int_{\bar{B}(x)} |f| \, d\mu . $$
+*Part 2.* Let $\rho > 0$ and $A = \{M_\mu f > \alpha\} \cap B_\rho(0)$. For $x \in A$ there is $r$ with $\int_{B_r(x)} |f| \, d\mu > \alpha \, \mu(B_r(x)) > 0$. As $s$ grows to $r$, the closed balls of radius $s$ grow to the open ball $B_r(x)$, and the integrals and the measures converge. So some closed ball $\bar{B}(x)$ with center $x$ has $\alpha \, \mu(\bar{B}(x)) < \int_{\bar{B}(x)} |f| \, d\mu$.
+
 Apply @thm:hmx-besicovitch to $A$ and these balls. The balls of one family $\mathcal{G}_i$ are disjoint, so the sum of their integrals is at most $\lVert f \rVert_1$, and
 $$ \mu(A) \le \sum_{i=1}^{N_n} \sum_{\bar{B} \in \mathcal{G}_i} \mu(\bar{B}) \le \frac1\alpha \sum_{i=1}^{N_n} \sum_{\bar{B} \in \mathcal{G}_i} \int_{\bar{B}} |f| \, d\mu \le \frac{N_n}{\alpha} \lVert f \rVert_1 . $$
 Now let $\rho \to \infty$.
@@ -78,8 +77,6 @@ The $p$-th root is the claim.
 :::
 
 ## Derivatives of measures
-
-N6 differentiated a measure on the line by Lebesgue measure (@prop:ldiff-measure-derivative). Now both measures may be general.
 
 ::: corollary cor:hmx-differentiation (Differentiation of Radon measures)
 Let $\mu$ be a Radon measure on $\mathbb{R}^n$.
@@ -99,8 +96,6 @@ The points $x$ with $\mu(B_r(x)) = 0$ for some $r > 0$ lie in a ball with ration
 
 Let $\varepsilon > 0$. The measure $\nu_s$ is finite on compact sets, so it is a Radon measure (@thm:rmk-regular). As $\nu_s(B_\rho(0) \setminus Z) = 0$, there is an open set $U \supseteq B_\rho(0) \setminus Z$ with $\nu_s(U) < \varepsilon$. For each $x \in D$ there is a ball $B_r(x) \subseteq U$ with $\nu_s(B_r(x)) > \alpha \, \mu(B_r(x))$. As in the proof of @thm:hmx-radon, there is then a closed ball in $U$ with center $x$ and the same property. @thm:hmx-besicovitch covers $D$ by $N_n$ families of disjoint balls of this kind. So $D$ lies in a Borel set of $\mu$-measure at most $\frac{N_n}{\alpha} \nu_s(U) < \frac{N_n \varepsilon}{\alpha}$. This holds for each $\varepsilon$, so $D$ is a subset of a null set. Finally take countably many $\alpha \to 0$ and $\rho \to \infty$.
 :::
-
-The corollary holds for the length on a curve, for a sum of point masses, and for the measure on Cantor's set.
 
 ::: check chk:hmx-besicovitch
 1. In the example take $N = 6$. Find the masses in a disc with center $x_1$ and a radius slightly above $1$.

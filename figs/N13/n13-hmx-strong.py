@@ -53,13 +53,12 @@ ALT = ("The unit square and three nested star-shaped sets around it. Each has fo
 
 @figure("n13-hmx-strong", size=(FULL * 0.95, 2.9), alt=ALT)
 def strong(c):
-    for a, k in zip(reversed(HEIGHTS), (0.15, 0.3, 0.5)):
+    for a, k in zip(reversed(HEIGHTS), (0.85, 0.65, 0.4)):
         c.region(boundary(a), color="accent", k=k)
     for a in HEIGHTS:
         c.polygon(boundary(a), color="accent", width=0.8)
     c.polygon([(0, 0), (1, 0), (1, 1), (0, 1)], fill="white", color="ink", width=0.8)
-    c.axes(-7.6, 8.4, -7.6, 8.4, xlabel="x_1", ylabel="x_2", xticks=[-7, -3, 2, 4, 8], yticks=[-7, -3, 2, 4, 8],
+    c.axes(-7.6, 9.0, -7.6, 8.4, xlabel="x_1", ylabel="x_2", xticks=[-7, -3, 2, 4, 8], yticks=[-7, 2, 4, 8],
            over=0.6, zero="")
-    for a, tex in zip(HEIGHTS, (r"\tfrac12", r"\tfrac14", r"\tfrac18")):
-        r = math.sqrt(1 / a)
-        c.label((r, r), tex, pos="above right", size="scriptsize", color="accent", gap=1.5)
+    for x, tex in ((1.5, "1/2"), (3, "1/4"), (6, "1/8")):
+        c.label((x, 0.5), tex, size="scriptsize", color="ink")

@@ -10085,10 +10085,10 @@
 - id: dyadic-cube
   term:
     en: dyadic cube
-    vi: khối lập phương nhị phân
+    vi: hình lập phương nhị phân
   forms:
     en: [dyadic cubes]
-    vi: [các khối lập phương nhị phân]
+    vi: [các hình lập phương nhị phân]
   home: N13/01-maximal-function/02-hmx-dyadic
   prerequisites: [lebesgue-measure]
   mathlib: none

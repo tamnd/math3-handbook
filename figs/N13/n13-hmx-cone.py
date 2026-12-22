@@ -50,15 +50,15 @@ ALT = ("Two panels. Left: the half-plane above a line with the interval from 0 t
 @figure("n13-hmx-cone", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", ratios=(1, 1), alt=ALT)
 def cone(left, right):
     h = 1.3
-    left.region([(0.5, 0), (0.5 + h, h), (0.5 - h, h)], color="muted", k=0.2)
+    left.region([(0.5, 0), (0.5 + h, h), (0.5 - h, h)], color="muted", k=0.8)
     left.segment((0.5, 0), (0.5 + h, h), color="muted", width=0.7, dash="dashed")
     left.segment((0.5, 0), (0.5 - h, h), color="muted", width=0.7, dash="dashed")
     left.axes(-0.95, 1.95, 0, h, xlabel="y", ylabel="", xticks=[0, 0.5, 1], xticklabels=["0", r"\tfrac12", "1"],
               yticks=[], over=0.12, zero="", origin=(-0.95, 0))
     left.label((-0.95, h + 0.12), "t", pos="left", size="footnotesize", gap=3)
     for s, tex in zip(LEVELS, (r"\tfrac14", r"\tfrac12", r"\tfrac34")):
-        left.curve(arc(s), color="accent", width=1.1)
-        left.label((0.5, max(t for _, t in arc(s))), tex, pos="above", size="scriptsize", color="accent", gap=2)
+        left.curve(arc(s), color="series3", width=1.1)
+        left.label((0.5, max(t for _, t in arc(s))), tex, pos="above", size="scriptsize", color="series3", gap=2)
     left.segment((0, 0), (1, 0), color="ink", width=2.2)
     left.caption = r"the cone and the arcs $u = s$"
     right.axes(0, h, 0, 1.08, xlabel="t", ylabel="", xticks=[0.25, 0.5, 1], xticklabels=[r"\tfrac14", r"\tfrac12", "1"],

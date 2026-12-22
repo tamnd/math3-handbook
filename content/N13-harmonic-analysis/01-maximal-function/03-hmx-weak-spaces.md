@@ -2,7 +2,7 @@
 title: How large is a function?
 ---
 
-The weak bound speaks about the measure of the set where $Mf$ is above a height. We now treat this measure as a function of the height.
+We now treat the measure of the set where $Mf$ is above a height as a function of the height.
 
 ::: definition def:hmx-distribution (Distribution function)
 Let $\mu$ be a measure on $X$, and let $f$ be a measurable function on $X$ with real, infinite or complex values. The **distribution function of a measurable function** $f$ is
@@ -35,11 +35,9 @@ Let $f(x) = |x|^{-n}$ on $\mathbb{R}^n$. Then $|f| > \alpha$ exactly on the ball
 The number $\lVert f \rVert_{p,\infty}$ is not a norm, although we write it like one. On $(0, 1)$ let $f(x) = \frac1x$ and $g(x) = \frac{1}{1 - x}$. Both have the weak $L^1$ number $1$. But $f + g = \frac{1}{x(1 - x)} \ge 4$ on the whole interval, so $\lVert f + g \rVert_{1,\infty} \ge 4 > 1 + 1$.
 :::
 
-For $p \ge 1$ there is a triangle inequality with the factor $2$, namely $\lVert f + g \rVert_{p,\infty} \le 2 \big( \lVert f \rVert_{p,\infty} + \lVert g \rVert_{p,\infty} \big)$. It follows from @eq:hmx-distribution-sum with $\beta = \alpha$. For $p > 1$ there is also a norm of comparable size, by @exr:hmx-weak-complete.
+For $p \ge 1$ there is a triangle inequality with the factor $2$, by @eq:hmx-distribution-sum with $\beta = \alpha$. For $p > 1$ there is also a norm of comparable size, by @exr:hmx-weak-complete.
 
 ## A weak bound gives strong bounds below
-
-On a set of finite measure a function of weak $L^p$ is in $L^q$ for each $q < p$. The next inequality says how large its norm is there.
 
 ::: proposition prop:hmx-kolmogorov (Kolmogorov's inequality)
 Let $0 < q < p < \infty$, let $f \in L^{p,\infty}(\mu)$, and let $E$ be a measurable set with $\mu(E) < \infty$. Then
@@ -52,11 +50,9 @@ For $f \in L^1(\mathbb{R}^n)$ and $0 < q < 1$ it follows that $\int_E (Mf)^q \, 
 
 ## Operators
 
-Let $T$ be an operator that maps the functions of $L^p(\mu)$ to measurable functions on a measure space with the measure $\nu$. It has **strong type** $(p, q)$ if there is a constant $C$ with
-$$ \lVert Tf \rVert_{L^q(\nu)} \le C \lVert f \rVert_{L^p(\mu)} \qquad \text{for all } f \in L^p(\mu) . $$ {#eq:hmx-strong-type}
-It has weak type $(p, q)$ if the same holds with $\lVert Tf \rVert_{q,\infty}$ on the left. Strong type $(p, q)$ implies weak type $(p, q)$ with the same constant. In these words, $M$ and each $M_d^\mu$ have strong type $(p, p)$ for $1 < p \le \infty$ and weak type $(1, 1)$, and $M$ does not have strong type $(1, 1)$.
+Let $T$ be an operator that maps the functions of $L^p(\mu)$ to measurable functions on a measure space with the measure $\nu$. It has **strong type** $(p, q)$ if there is a constant $C$ with $\lVert Tf \rVert_{L^q(\nu)} \le C \lVert f \rVert_{L^p(\mu)}$ for all $f \in L^p(\mu)$, and weak type $(p, q)$ if this holds with $\lVert Tf \rVert_{q,\infty}$ on the left. Strong type $(p, q)$ implies weak type $(p, q)$ with the same constant. In these words, $M$ and each $M_d^\mu$ have strong type $(p, p)$ for $1 < p \le \infty$ and weak type $(1, 1)$, and $M$ does not have strong type $(1, 1)$.
 
-The proof of part 2 of @thm:hmx-dyadic turned a weak bound at $p = 1$ and a trivial bound at $p = \infty$ into strong bounds between them. Chapter 2 does this for any two exponents.
+The proof of part 2 of @thm:hmx-dyadic turned a weak bound at $p = 1$ and a trivial bound at $p = \infty$ into the bounds between them. Chapter 2 does this for any two exponents.
 
 ::: check chk:hmx-weak-spaces
 1. Find $d_f$ for $f(x) = e^{-x}$ on $(0, \infty)$, and check @eq:hmx-power for $p = 1$.

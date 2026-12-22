@@ -6,7 +6,7 @@ A table $a_0, \dots, a_{N-1}$ of numbers $a_j \ge 0$ stands for the step functio
 
 ## The dyadic maximal function
 
-Let $N = 2^m$. The dyadic intervals in $[0, N)$ of length at least $1$ form a binary tree with $2N - 1$ nodes: the root is $[0, N)$, and the leaves are the $N$ steps. The definition asks at each leaf for the maximum of the means over the $m + 1$ nodes above it. For each leaf by itself this takes $N(m + 1)$ steps in all. But two leaves share most of their nodes. So we go up the tree once for the means and down once for the maxima.
+Let $N = 2^m$. The dyadic intervals in $[0, N)$ of length at least $1$ form a binary tree with $2N - 1$ nodes: the root is $[0, N)$, and the leaves are the $N$ steps. The definition asks at each leaf for the maximum of the means over the $m + 1$ nodes above it. Two leaves share most of their nodes. So we go up the tree once for the means and down once for the maxima.
 
 ::: algorithm alg:hmx-dyadic (Dyadic maximal function of a table)
 1. input: numbers $a_0, \dots, a_{N-1} \ge 0$ with $N = 2^m$
@@ -46,9 +46,9 @@ For $\{M_+ f > \alpha\}$ we use the function $F(x) = \int_0^x f \, dy - \alpha x
 
 In step 3 a slope $a_j - \alpha \le 0$ means that $F$ falls on the step, from $F_j$, and it is below $T$ after the length $\frac{F_j - T}{\alpha - a_j}$. For $F_j = T$ and $a_j = \alpha$ the quotient is read as $1$, since then $F$ is constant on the step. To the right of $N$ the function $F$ falls, so no point there is in the shadow. To the left of $0$ we have $F(x) = -\alpha x$, which is below $T$ for $x > -\frac{T}{\alpha}$.
 
-The function `RisingSun` of the package does this. For the same table and $\alpha = 2$ the result is the two shadows of @fig:hmx-rising-sun. The tests check the equality @eq:hmx-rising-sun for random tables of length $256$ to $12$ digits. The set for $M_-$ comes from the table in reverse order. By @eq:hmx-uncentred-line the union of both sets is $\{\widetilde{M}f > \alpha\}$, so the uncentred maximal function has exact level sets too.
+For the same table and $\alpha = 2$ the function `RisingSun` of the package finds the two shadows of @fig:hmx-rising-sun. The tests check the equality @eq:hmx-rising-sun for random tables to $12$ digits. The set for $M_-$ comes from the table in reverse order. By @eq:hmx-uncentred-line the union of both sets is $\{\widetilde{M}f > \alpha\}$.
 
-The centred function has no equality like @eq:hmx-rising-sun, and we compute its values point by point. At one point $x$ the mean over $(x - r, x + r)$ is monotone in $r$ between two radii at which $x - r$ or $x + r$ is an integer. So $Mf(x)$ is the largest of at most $N + 2$ means. The program does this on a fine grid of points, and @exr:hmx-compute uses it.
+The centred function has no such equality, and we compute its values point by point. The mean over $(x - r, x + r)$ is monotone in $r$ between two radii at which $x - r$ or $x + r$ is an integer. So $Mf(x)$ is the largest of at most $N + 2$ means. @exr:hmx-compute uses this.
 
 ::: check chk:hmx-computing
 1. Apply @alg:hmx-dyadic to the table $2, 0, 0, 6$.

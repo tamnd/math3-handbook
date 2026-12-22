@@ -6,7 +6,7 @@ If the variables have different scales, the natural sets for a mean are not ball
 
 For $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ the **strong maximal function** is
 $$ M_s f(x) = \sup_{R \ni x} \frac{1}{|R|} \int_R |f(y)| \, dy . $$ {#eq:hmx-strong-maximal}
-A long thin rectangle around $x$ is in no ball of comparable measure around $x$. So there is no bound like @eq:hmx-two-means, and the unit square will show that $M_s$ has no weak bound at $p = 1$.
+A long thin rectangle around $x$ is in no ball of comparable measure around $x$, so there is no bound like @eq:hmx-two-means.
 
 ## One coordinate at a time
 
@@ -36,14 +36,12 @@ Let $1 < p \le \infty$ and let $f$ be a measurable function on $\mathbb{R}^n$ wi
 :::
 
 ::: proof
-As in the proof of @cor:hmx-differentiation, we may assume that $f \in L^p(\mathbb{R}^n)$ with $p < \infty$. Let $\Lambda f(x)$ be the upper limit of $\frac{1}{|R|} \int_R |f - f(x)| \, dy$ for $R \ni x$ and $\operatorname{diam} R \to 0$. For $g \in C_c(\mathbb{R}^n)$ again $\Lambda f \le M_s(f - g) + |f - g|$. By @thm:hmx-strong and Markov\'s inequality, $\{\Lambda f > 2\alpha\}$ lies in a set of measure at most $\alpha^{-p}(C_p^{np} + 1) \lVert f - g \rVert_p^p$. Such $g$ are dense in $L^p(\mathbb{R}^n)$ (@thm:lsp-dense), so this is a null set for each $\alpha$.
+As in the proof of @cor:hmx-differentiation, we may assume that $f \in L^p(\mathbb{R}^n)$ with $p < \infty$. Let $\Lambda f(x)$ be the upper limit of $\frac{1}{|R|} \int_R |f - f(x)| \, dy$ for $R \ni x$ and $\operatorname{diam} R \to 0$. For $g \in C_c(\mathbb{R}^n)$ again $\Lambda f \le M_s(f - g) + |f - g|$. By @thm:hmx-strong and Markov's inequality, $\{\Lambda f > 2\alpha\}$ lies in a set of measure at most $\alpha^{-p}(C_p^{np} + 1) \lVert f - g \rVert_p^p$. Such $g$ are dense in $L^p(\mathbb{R}^n)$ (@thm:lsp-dense), so this is a null set for each $\alpha$.
 :::
 
 ## The unit square
 
-At $p = 1$ the iteration breaks down after the first step, since $M^{(1)}|f|$ is not integrable. The loss is real. Let $f = 1_{[0, 1]^2}$. A mean of $f$ over $I_1 \times I_2$ is the product of two means of the block $1_{[0, 1]}$, so
-$$ M_s f(x_1, x_2) = m(x_1) \, m(x_2) , \qquad m = \widetilde{M} 1_{[0, 1]} . $$
-By Section 1.1, $m = 1$ on $[0, 1]$, $m(t) = \frac1t$ for $t > 1$ and $m(t) = \frac{1}{1 - t}$ for $t < 0$. Also $|\{m > \beta\}| = \frac2\beta - 1$ for $0 < \beta < 1$. Let $0 < \alpha < 1$. For fixed $x_2$ with $m(x_2) > \alpha$, the set of the $x_1$ with $m(x_1) > \alpha / m(x_2)$ has the length $\frac{2 m(x_2)}{\alpha} - 1$. We integrate over the set where $m(x_2) > \alpha$, of length $\frac2\alpha - 1$:
+At $p = 1$ the iteration breaks down after the first step, since $M^{(1)}|f|$ is not integrable. The loss is real. Let $f = 1_{[0, 1]^2}$. A mean of $f$ over $I_1 \times I_2$ is the product of two means of the block $1_{[0, 1]}$, so $M_s f(x_1, x_2) = m(x_1) \, m(x_2)$ with $m = \widetilde{M} 1_{[0, 1]}$. By Section 1.1, $m = 1$ on $[0, 1]$, $m(t) = \frac1t$ for $t > 1$ and $m(t) = \frac{1}{1 - t}$ for $t < 0$. Also $|\{m > \beta\}| = \frac2\beta - 1$ for $0 < \beta < 1$. Let $0 < \alpha < 1$. For fixed $x_2$ with $m(x_2) > \alpha$, the set of the $x_1$ with $m(x_1) > \alpha / m(x_2)$ has the length $\frac{2 m(x_2)}{\alpha} - 1$. We integrate over the set where $m(x_2) > \alpha$, of length $\frac2\alpha - 1$:
 $$ |\{M_s f > \alpha\}| = \frac2\alpha \Big( 1 + 2 \int_1^{1/\alpha} \frac{dt}{t} \Big) - \Big( \frac2\alpha - 1 \Big) = 1 + \frac4\alpha \log \frac1\alpha . $$ {#eq:hmx-square}
 So $\alpha \, |\{M_s f > \alpha\}|$ grows like $4 \log \frac1\alpha$ for $\alpha \to 0$, while $\lVert f \rVert_1 = 1$. There is no weak bound of type $(1, 1)$. @fig:hmx-strong shows three of the sets. Far along an axis they become thin, but they reach as far as $\frac1\alpha$.
 
@@ -51,7 +49,7 @@ So $\alpha \, |\{M_s f > \alpha\}|$ grows like $4 \log \frac1\alpha$ for $\alpha
 The unit square and the sets where $M_s 1_{[0,1]^2}$ is above $\frac12$, $\frac14$ and $\frac18$. Their areas are $6.55$, $23.18$ and $67.54$. In each quadrant outside the square the boundary is a part of a hyperbola.
 :::
 
-Jessen, Marcinkiewicz and Zygmund proved that the means over rectangles converge almost everywhere if $|f| (\log^+ |f|)^{n-1}$ is integrable over bounded sets [@jessen1935]. In the plane one sees the reason from @thm:hmx-llogl: for such $f$ the function $M^{(1)}|f|$ is still integrable over bounded sets, and the second step can use the weak bound. We do not prove the theorem.
+Jessen, Marcinkiewicz and Zygmund proved that the means over rectangles converge almost everywhere if $|f| (\log^+ |f|)^{n-1}$ is integrable over bounded sets [@jessen1935]. By @thm:hmx-llogl, each logarithm pays for one more step of the iteration. We do not prove the theorem.
 
 ## All directions
 

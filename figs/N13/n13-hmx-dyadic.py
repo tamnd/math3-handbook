@@ -69,12 +69,12 @@ def dyadic(f, one, two):
     for i in range(M):
         for j in range(M):
             if F[i][j] > 0:
-                f.region(square(i, j, 1), color="ink", k=min(0.85, 0.06 + 0.8 * F[i][j] / top))
+                f.region(square(i, j, 1), color="ink", k=round(0.95 - 0.87 * (F[i][j] / top) ** 0.8, 3))
     f.caption = r"$f$"
     for c, cubes, a in ((one, CUBES[0], 1), (two, CUBES[1], 2)):
         for q in cubes:
             c.polygon(square(*q), fill=None, color="accent", width=0.8)
-            c.region(square(*q), color="accent", k=0.35)
+            c.region(square(*q), color="accent", k=0.65)
         c.caption = rf"$\alpha = {a}$"
     for q in CUBES[0]:
         two.polygon(square(*q), color="muted", width=0.5, dash="dashed")

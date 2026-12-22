@@ -2,9 +2,7 @@
 title: From cubes to balls
 ---
 
-We have the best weak bound for $M_d$. To carry it over to centred means we compare sets, since we cannot compare the functions at each point. For a cube $Q$ let $2Q$ be the cube with the same center and twice the side. Let
-$$ M_c f(x) = \sup_{Q} \frac{1}{|Q|} \int_Q |f| \, dy $$ {#eq:hmx-cube-maximal}
-be the maximal function on the cubes $Q$ with center $x$ and sides parallel to the axes.
+We have the best weak bound for $M_d$. To carry it over to centred means we compare sets, since we cannot compare the functions at each point. For a cube $Q$ let $2Q$ be the cube with the same center and twice the side. Let $M_c f(x)$ be the supremum of the means of $|f|$ over the cubes with center $x$ and sides parallel to the axes.
 
 ::: proposition prop:hmx-compare (Centred cubes and dyadic cubes)
 Let $1 \le p < \infty$, $f \in L^p(\mathbb{R}^n)$ and $\alpha > 0$. Let $Q_1, Q_2, \dots$ be the maximal dyadic cubes on which the mean of $|f|$ is above $\alpha$. Then
@@ -29,7 +27,7 @@ With @thm:hmx-dyadic this proves the weak bound for $Mf$ again, with the constan
 
 ## Shifted grids
 
-A small cube can lie across a face that belongs to dyadic cubes of all sizes. The interval $(-\varepsilon, \varepsilon)$ is in no dyadic interval at all. A second grid whose end points are far from those of the first repairs this. The same shift for all generations would not do, so the shift changes its sign from one generation to the next. @fig:hmx-shifted shows both grids.
+A small cube can lie across a face that belongs to dyadic cubes of all sizes. The interval $(-\varepsilon, \varepsilon)$ is in no dyadic interval at all. A second grid whose end points are far from those of the first repairs this. The sign of its shift changes from one generation to the next. @fig:hmx-shifted shows both grids.
 
 For $\tau \in \{0, \frac13\}^n$ let $\mathcal{D}^\tau_k$ be the set of the cubes $2^{-k} \big( j + (-1)^k \tau + [0, 1)^n \big)$ with $j \in \mathbb{Z}^n$, and let $\mathcal{D}^\tau$ be the union over all $k \in \mathbb{Z}$. Then $\mathcal{D}^0 = \mathcal{D}$.
 
@@ -48,9 +46,7 @@ For $\tau \in \{0, \frac13\}^n$ let $\mathcal{D}^\tau_k$ be the set of the cubes
 The end points of the grids with the shifts $0$ (top) and $\frac13$ (bottom), for four generations. The interval $I = [-0.1, 0.1]$ holds the point $0$, which is an end point of each generation of the first grid. In the second grid $I$ lies in $[-\frac16, \frac13)$, and the length $\frac12$ of this interval is less than $6 \cdot 0.2$.
 :::
 
-By part 1, @thm:hmx-dyadic holds for each grid $\mathcal{D}^\tau$, with its maximal function $M^\tau$ and the same proof. By part 2, a mean over a cube $Q$ that holds $x$ is at most $6^n$ times the mean over a cube $Q' \ni x$ of one of the grids. So
-$$ \sup_{Q \ni x} \frac{1}{|Q|} \int_Q |f| \, dy \le 6^n \max_\tau M^\tau f(x) . $$ {#eq:hmx-grids-pointwise}
-So $2^n$ dyadic maximal functions control all cubes at each point. @exr:hmx-two-shifts shows that one grid is not enough.
+By part 1, @thm:hmx-dyadic holds for each grid $\mathcal{D}^\tau$, with its maximal function $M^\tau$ and the same proof. By part 2, a mean over a cube $Q$ that holds $x$ is at most $6^n$ times the mean over a cube $Q' \ni x$ of one of the grids. So $6^n \max_\tau M^\tau f(x)$ is a bound for the means of $|f|$ over all cubes that hold $x$, and $2^n$ dyadic maximal functions control all cubes at each point. @exr:hmx-two-shifts shows that one grid is not enough.
 
 ## One side of a point
 

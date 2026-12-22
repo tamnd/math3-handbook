@@ -80,9 +80,9 @@ ALT = ("Two panels. Left: five discs of nearly equal size around a common point,
 @figure("n13-hmx-besicovitch", size=(FULL * 0.95, 2.4), panels=2, share=False, ratios=(2, 3), alt=ALT)
 def besicovitch(left, right):
     for (x, y), r in zip(CENTERS, RADII):
-        left.circle((x, y), r, color="accent", width=0.9)
+        left.circle((x, y), r, color="ink", width=0.9)
         left.segment((0, 0), (x, y), color="muted", width=0.6)
-        left.point((x, y), color="accent", r=1.5)
+        left.point((x, y), color="ink", r=1.5)
     left.point((0, 0), "p", pos="below right", size="scriptsize", r=1.8, halo=True)
     names = ("series1", "series2", "series3", "series4", "series5")
     dashes = ("solid", "dashed", "dotted", "solid", "dashed")

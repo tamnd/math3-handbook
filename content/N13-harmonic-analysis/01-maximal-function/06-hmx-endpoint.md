@@ -4,7 +4,7 @@ title: The end point and two weights
 
 For $f \ne 0$ the maximal function falls only like $|x|^{-n}$ at infinity, so it is never integrable on $\mathbb{R}^n$. The next example shows that this is not the only reason.
 
-Let $f(x) = \frac{1}{x \log^2 x}$ on $(0, \frac12)$ and $f = 0$ elsewhere. A primitive of $f$ is $\frac{1}{|\log x|}$, so $\lVert f \rVert_1 = \frac{1}{\log 2}$. By @exr:ldiff-maximal-log, $Mf(x) \ge \frac{1}{2x \, |\log x|}$ for $0 < x < \frac14$, and the integral of this function over $(0, \frac14)$ is infinite. So $Mf$ is not integrable near $0$, although $f$ is integrable. What is missing is a logarithm. The integral of $f \log f$ near $0$ behaves like that of $\frac{1}{x \, |\log x|}$, and it is infinite too.
+Let $f(x) = \frac{1}{x \log^2 x}$ on $(0, \frac12)$ and $f = 0$ elsewhere. A primitive of $f$ is $\frac{1}{|\log x|}$, so $\lVert f \rVert_1 = \frac{1}{\log 2}$. By @exr:ldiff-maximal-log, $Mf(x) \ge \frac{1}{2x \, |\log x|}$ for $0 < x < \frac14$, and the integral of this function over $(0, \frac14)$ is infinite. So $Mf$ is not integrable near $0$, although $f$ is integrable. What is missing is a logarithm: the integral of $f \log f$ near $0$ is infinite too.
 
 ## Integrability on a ball
 
@@ -38,8 +38,6 @@ $$ \begin{aligned} \int |f| \log^+ \frac{|f|}{\alpha_0} \, dx &= \int_{\alpha_0}
 In the last step we put $\alpha = c\beta$ and used @eq:hmx-inside-outside. The right side is finite. Since $\log^+ t \le \log^+ \frac{t}{\alpha_0} + \log \alpha_0$, the function $|f| \log^+ |f|$ is integrable.
 :::
 
-So integrability of $Mf$ on a ball costs one logarithm. For the Hilbert transform cancellation can take the place of the logarithm (Chapter 8).
-
 ## A bound with a weight
 
 A weight is a function $w \ge 0$ in $L^1_{\mathrm{loc}}(\mathbb{R}^n)$. We write $w(E) = \int_E w \, dx$. Chapter 9 finds the weights for which $M$ is bounded on $L^p$ of the measure $w \, dx$. If a different weight is allowed on the right side, no condition on $w$ is needed.
@@ -54,8 +52,8 @@ $$ \int (Mf)^p \, w \, dx \le 2^p C p' \int |f|^p \, Mw \, dx . $$ {#eq:hmx-weig
 ::: proof
 If $w = 0$ almost everywhere, there is nothing to prove. Otherwise $Mw(x) > 0$ for each $x$. The function $Mw$ is lower semicontinuous, since it is a supremum of the continuous functions $x \mapsto |B_r|^{-1} \int_{B_r(x)} w$. So it has a positive minimum on each compact set. We may assume that the right side is finite, and then $f$ is integrable over each bounded set.
 
-*The weak bound.* Suppose first that $f \in L^1(\mathbb{R}^n)$. Let $Q_j$ be the stopping cubes of $f$ at the height $\alpha$. By @prop:hmx-compare the set $\{M_c f > 4^n \alpha\}$ lies in the union of the cubes $2Q_j$. Let $y \in Q_j$. The cube $2Q_j$ lies in the closed ball with center $y$ and radius $\frac32 \sqrt n \, \ell(Q_j)$, so with $c = \omega_n \big( \frac{3\sqrt n}{4} \big)^n$
-$$ \frac{w(2Q_j)}{|2Q_j|} \le c \, Mw(y) \qquad (y \in Q_j) . $$
+*The weak bound.* Suppose first that $f \in L^1(\mathbb{R}^n)$. Let $Q_j$ be the stopping cubes of $f$ at the height $\alpha$. By @prop:hmx-compare the set $\{M_c f > 4^n \alpha\}$ lies in the union of the cubes $2Q_j$. Let $y \in Q_j$. The cube $2Q_j$ lies in the closed ball with center $y$ and radius $\frac32 \sqrt n \, \ell(Q_j)$, so $w(2Q_j) \le c \, |2Q_j| \, Mw(y)$ with $c = \omega_n \big( \frac{3\sqrt n}{4} \big)^n$.
+
 The mean of $|f|$ over $Q_j$ is above $\alpha$. We write $w(2Q_j)$ as a constant times $|Q_j|$, replace $|Q_j|$ by $\frac1\alpha \int_{Q_j} |f|$, and take the constant into the integral:
 $$ w(2Q_j) = 2^n |Q_j| \, \frac{w(2Q_j)}{|2Q_j|} \le \frac{2^n}{\alpha} \int_{Q_j} |f(y)| \, \frac{w(2Q_j)}{|2Q_j|} \, dy \le \frac{2^n c}{\alpha} \int_{Q_j} |f| \, Mw \, dy . $$
 The $Q_j$ are disjoint, so $w(\{M_c f > 4^n \alpha\}) \le \frac{2^n c}{\alpha} \int |f| \, Mw \, dx$. By @eq:hmx-balls-cubes, $Mf \le \frac{2^n}{\omega_n} M_c f$. This gives @eq:hmx-weighted-weak with $C = \frac{16^n c}{\omega_n} = (12 \sqrt n)^n$.

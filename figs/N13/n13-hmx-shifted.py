@@ -43,14 +43,14 @@ ALT = ("Two groups of four lines with ticks. In the upper group the ticks are th
 @figure("n13-hmx-shifted", size=(FULL * 0.95, 2.35), aspect="auto", alt=ALT)
 def shifted(c):
     a, b = float(I[0]), float(I[1])
-    c.region([(a, -5.3), (b, -5.3), (b, 4.0), (a, 4.0)], color="accent", k=0.22)
+    c.region([(a, -5.3), (b, -5.3), (b, 4.0), (a, 4.0)], color="accent", k=0.78)
     c.label((0, 4.0), "I", pos="above", size="scriptsize", color="accent", gap=2)
     for tau, y0 in ((Fr(0), 3.4), (Fr(1, 3), -1.4)):
         for k in range(4):
             y = y0 - k
             c.segment((float(X0) - 0.05, y), (float(X1) + 0.05, y), color="ink", width=0.7)
             for x in ends(k, tau):
-                c.tick((float(x), y), direction=(1, 0), length=6, color="ink", width=0.8)
+                c.tick((float(x), y), direction=(0, 1), length=6, color="ink", width=0.8)
             c.label((float(X0) - 0.05, y), rf"2^{{-{k}}}" if k else "1", pos="left", size="scriptsize", gap=3)
     p, q = (float(x) for x in holder(1, Fr(1, 3)))
     c.segment((p, -2.4), (q, -2.4), color="accent", width=2.4)

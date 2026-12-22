@@ -2,7 +2,7 @@
 title: Kernels and boundary values
 ---
 
-A ball mean of $f$ is a convolution with the function $\frac{1}{\omega_n r^n} 1_{B_r(0)}$. We show that $Mf$ also controls the convolutions with other kernels at all scales $t$, if the kernel lies below a decreasing function of $|x|$.
+A ball mean of $f$ is a convolution with $\frac{1}{\omega_n r^n} 1_{B_r(0)}$. We show that $Mf$ also controls the convolutions with other kernels at all scales $t$, if the kernel lies below a decreasing function of $|x|$.
 
 For a function $k$ on $\mathbb{R}^n$ and $t > 0$ let $k_t(x) = t^{-n} k(x/t)$. This keeps the integral. A function $\psi$ is a **radial majorant** of $k$ if $|k(x)| \le \psi(x)$ for all $x$ and $\psi(x) = \psi_0(|x|)$ with a decreasing function $\psi_0 : (0, \infty) \to [0, \infty)$.
 
@@ -37,19 +37,16 @@ For $1 \le p \le \infty$ and $f \in L^p(\mathbb{R}^n)$ the Poisson extension of 
 
 ::: proposition prop:hmx-poisson (Properties of the Poisson kernel)
 1. $P_t > 0$, $\int P_t \, dx = 1$, and $\hat{P_t}(\xi) = e^{-2\pi t |\xi|}$.
-2. $P_s * P_t = P_{s + t}$ for $s, t > 0$.
-3. For $f \in L^p(\mathbb{R}^n)$, $1 \le p \le \infty$, the function $u$ is harmonic in $\mathbb{R}^{n+1}_+$.
-4. For $f \in L^p(\mathbb{R}^n)$, $\sup_{t > 0} |u(x, t)| \le Mf(x)$ for each $x$.
+2. For $f \in L^p(\mathbb{R}^n)$, $1 \le p \le \infty$, the function $u$ is harmonic in $\mathbb{R}^{n+1}_+$.
+3. For $f \in L^p(\mathbb{R}^n)$, $\sup_{t > 0} |u(x, t)| \le Mf(x)$ for each $x$.
 :::
 
 ::: proof
 *Part 1.* We computed that $P_t$ is a mean of positive Gaussians. Each of them has the integral $1$, and the weight $\frac{1}{\sqrt\pi} e^{-u} u^{-1/2}$ has the integral $\frac{1}{\sqrt\pi} \Gamma(\frac12) = 1$. So $\int P_t = 1$ by Tonelli's theorem, and Fubini's theorem lets us take the transform under the integral. This gives @eq:hmx-subordination.
 
-*Part 2.* Both sides are continuous integrable functions with the transform $e^{-2\pi(s + t)|\xi|}$. This transform is integrable, so Fourier inversion (@thm:ftr-inversion) shows that both sides are equal.
+*Part 2.* Let $X = (x, t)$ and $N = n + 1$. For $X \ne 0$ we have $\Delta |X|^{-N} = 2N |X|^{-N-2}$ and $\partial_t |X|^{-N} = -N t |X|^{-N-2}$. So $\Delta ( t |X|^{-N} ) = t \, \Delta |X|^{-N} + 2 \, \partial_t |X|^{-N} = 0$, and $P_t(x)$ is harmonic in $(x, t)$. For $(x, t)$ in a small ball in the half-space, $P_t(x - y)$ and its derivatives up to order $2$ are at most $C (1 + |y|)^{-n-1}$. This function is in $L^{p'}$ for each $p'$, so we may differentiate under the integral (@thm:mct-parameter-derivative), and $\Delta u = 0$.
 
-*Part 3.* Let $X = (x, t)$ and $N = n + 1$. For $X \ne 0$ we have $\Delta |X|^{-N} = 2N |X|^{-N-2}$ and $\partial_t |X|^{-N} = -N t |X|^{-N-2}$. So $\Delta ( t |X|^{-N} ) = t \, \Delta |X|^{-N} + 2 \, \partial_t |X|^{-N} = 0$, and $P_t(x)$ is harmonic in $(x, t)$. For $(x, t)$ in a small ball in the half-space, $P_t(x - y)$ and its derivatives up to order $2$ are at most $C (1 + |y|)^{-n-1}$. This function is in $L^{p'}$ for each $p'$, so we may differentiate under the integral (@thm:mct-parameter-derivative), and $\Delta u = 0$.
-
-*Part 4.* $P_t = (P_1)_t$, and $P_1$ is its own radial majorant with the integral $1$. Use @thm:hmx-majorant.
+*Part 3.* $P_t = (P_1)_t$, and $P_1$ is its own radial majorant with the integral $1$. Use @thm:hmx-majorant.
 :::
 
 There is also a bound from below. For $|x| < t$ we have $P_t(x) \ge c_n 2^{-(n+1)/2} t^{-n}$, so the mean of $|f|$ over $B_t(x)$ is at most a constant times $P_t * |f|(x)$. Hence for $f \ge 0$ the functions $Mf$ and $\sup_t P_t * f$ are comparable at each point. Chapter 8 builds the Hardy space on this link.
@@ -65,8 +62,6 @@ Let $1 \le p \le \infty$, $f \in L^p(\mathbb{R}^n)$, and let $u$ be its Poisson 
 $$ \sup_{|y - x| < \beta t} |u(y, t)| \le C_\beta \, Mf(x) , \qquad C_\beta = (2 + 2\beta^2)^{(n+1)/2} . $$ {#eq:hmx-cone-maximal}
 2. At each [[lebesgue-point|Lebesgue point]] $x$ of $f$, and so for almost every $x$, $u$ has the nontangential limit $f(x)$.
 :::
-
-The proof moves the point from $y$ to the axis of the cone, at the price of the factor $C_\beta$. Then only the kernel $P_t$ at $x$ remains.
 
 ::: proof
 *A comparison of kernels.* Let $|y - x| < \beta t$. For each $z$ we have $|x - z|^2 \le 2|y - z|^2 + 2\beta^2 t^2$, so $t^2 + |x - z|^2 \le (2 + 2\beta^2)(t^2 + |y - z|^2)$. Hence
@@ -92,12 +87,6 @@ Part 2 needs no dense class, and so it holds for $p = \infty$ too. For the block
 ::: figure fig:hmx-cone {fig=n13-hmx-cone width=0.95}
 Left: the half-plane, with a cone $|y - \frac12| < t$ over the point $\frac12$ and the arcs on which the Poisson extension $u$ of $1_{[0,1]}$ has the values $\frac14$, $\frac12$ and $\frac34$. Right: the largest and the smallest value of $u(y, t)$ in the cone at the height $t$. At $t = \frac14$ they are $0.705$ and $0.648$, and both go to $1$ for $t \to 0$.
 :::
-
-::: pitfall
-A path to $(x, 0)$ outside every cone can miss the limit. On the line let $f = 1$ on the intervals $[2^{-i}, 2^{-i} + 4^{-i}]$ for $i \ge 1$, and $f = 0$ elsewhere. In $[0, r]$ they have a length of at most $\frac43 r^2$, so $0$ is a Lebesgue point with $f(0) = 0$. But at the height $8^{-i}$ over the midpoint of the $i$-th interval the extension is at least $\frac2\pi \arctan 2^{i-1}$, and this goes to $1$.
-:::
-
-For a general $k$ with a radial majorant in $L^1$ and $\int k = a$, the argument of @cor:hmx-differentiation shows that $f * k_t \to a f$ almost everywhere for $f \in L^p$, $1 \le p < \infty$.
 
 ::: check chk:hmx-kernels
 1. Find $c_2$, and write down $P_t(x)$ for $n = 2$.
