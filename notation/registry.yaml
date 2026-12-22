@@ -2775,6 +2775,8 @@ symbols:
         meaning: the neighbourhood filter of a point x
       - meaning: the kernel of the AR(1) chain
         scope: P3/12-markov-processes
+      - scope: T2/10-dedekind-zeta
+        meaning: the product of the absolute values of the coordinates of a point of R^n, with a complex coordinate squared, so that it extends the norm of K
   - latex: '\Phi(.)'
     meaning: the distribution function of the standard normal distribution
     concept: standard-normal-distribution
@@ -5246,6 +5248,8 @@ symbols:
         scope: T4
       - meaning: the inertia group I_G(theta) of a character theta of a normal subgroup
         scope: A8/06-mackey-theory
+      - scope: T2/10-dedekind-zeta
+        meaning: the number of the ideals of norm at most X, in the ring of integers of K as I_K(X), or in an ideal class C as I_C(X)
   # C1 Numerical Analysis, Chapter 3
   - latex: 'f[.]'
     meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k
@@ -8047,6 +8051,8 @@ symbols:
         meaning: the speed a(g(x)) of the value that starts at x
       - scope: C6/02-sampling
         meaning: the sampling rate, the number of samples per unit of time
+      - scope: T2/10-dedekind-zeta
+        meaning: the cone in R^n that contains a generator of each principal ideal, up to roots of unity
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -9556,6 +9562,9 @@ symbols:
     meaning: the signed column sum of a tableau t, the sum of sign(q) q over the column group of t, as kappa_t
     concept: polytabloid
     volume: A8
+    local:
+      - scope: T2/10-dedekind-zeta
+        meaning: the density of the ideals of one class of a number field K, as \kappa_K
   - latex: '\operatorname{ht}(.)'
     meaning: the height of a border strip gamma, its number of rows minus one
     concept: border-strip
@@ -11068,3 +11077,23 @@ symbols:
     meaning: the Hasse derivative of a polynomial Q(x, y), as Q^{[u,v]}
     concept: hasse-derivative
     volume: D5
+  # T2 Algebraic Number Theory, Chapter 10
+  - latex: '\zeta_{.}(.)'
+    meaning: the Dedekind zeta function of a number field K, as \zeta_K(s)
+    concept: dedekind-zeta-function
+    volume: T2
+  - latex: 'L(., \chi)'
+    meaning: the Dirichlet L-function of a character chi at s
+    concept: dirichlet-l-function
+    volume: T2
+  - latex: '\chi^*'
+    meaning: the primitive character that belongs to a Dirichlet character chi
+    concept: dirichlet-character
+    volume: T2
+  - latex: 'G_d(.)'
+    meaning: the Gauss sum of the character \chi_d at an integer k
+    volume: T2
+  - latex: '\Lambda_K(.)'
+    meaning: the completed Dedekind zeta function of a number field K
+    concept: dedekind-zeta-function
+    volume: T2
