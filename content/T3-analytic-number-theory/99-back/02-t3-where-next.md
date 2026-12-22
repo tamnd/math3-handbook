@@ -14,7 +14,7 @@ The functional equation of $L(s, \chi)$ came from a theta function in Section 4.
 
 ## T18 The Riemann Zeta Function
 
-Chapters 2, 6, 7 and 12 are the first steps into the theory of $\zeta(s)$. T18 goes on to the region of Vinogradov and Korobov, to moments on the critical line, to the density theorems of Ingham, of Huxley, and of Guth and Maynard, and to the correlation of the zeros. It also needs P9 Random Matrices.
+Chapters 2, 6, 7 and 12 are the first steps into the theory of $\zeta(s)$. T18 goes on to the region of Vinogradov and Korobov and to moments on the critical line. It proves the density theorems of Ingham, of Huxley, and of Guth and Maynard, and it studies the correlation of the zeros. It also needs P9 Random Matrices.
 
 ## T19 The Circle Method
 
@@ -37,7 +37,7 @@ Section 2.2 proved Poisson's formula for a few functions only, and Section 9.7 p
 Five books cover much of the ground of this one, each with its own order and taste.
 
 - H. Davenport, *Multiplicative Number Theory*, goes from Dirichlet to the theorem of Bombieri and Vinogradov in short chapters. It is the best book to read beside this one.
-- H. L. Montgomery and R. C. Vaughan, *Multiplicative Number Theory I: Classical Theory*, has more detail on every subject of Chapters 1 to 8, and very many exercises.
+- H. L. Montgomery and R. C. Vaughan, *Multiplicative Number Theory I: Classical Theory*, has more detail on every subject of Chapters 1 to 8, and a large stock of exercises.
 - H. Iwaniec and E. Kowalski, *Analytic Number Theory*, is the reference for the whole field, with modular forms and exponential sums.
 - E. C. Titchmarsh, *The Theory of the Riemann Zeta-Function*, with notes by D. R. Heath-Brown, is the book for Chapters 2, 9 and 12.
 - G. Tenenbaum, *Introduction to Analytic and Probabilistic Number Theory*, treats mean values and the distribution of arithmetic functions, which Chapter 1 only starts.

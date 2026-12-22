@@ -14,7 +14,7 @@ The twelve chapters of this book, with short titles, in frames for the four part
 
 ## Why read it
 
-The primes are defined by multiplication, and most questions about them are about size: how many are there up to $x$, how far apart are they, how are they shared among the classes modulo $q$? Algebra alone does not answer such questions. Dirichlet and Riemann found the way. Put the primes into a function of a complex variable, and read their number from the zeros and poles of this function.
+The primes are defined by multiplication, and most questions about them are about size: how many are there up to $x$, how far apart are they, how are they shared among the classes modulo $q$? Algebra does not answer such questions. Dirichlet and Riemann found the way. Put the primes into a function of a complex variable, and read their number from the zeros and poles of this function.
 
 The method has a price. The zeros are hard to find, and for some of them we know only that they are not too near a certain line. This book shows how much follows from the little that is known. It also shows how a mean over many moduli can replace what is not known about one modulus.
 
@@ -34,12 +34,12 @@ When you finish the book, you can:
 
 ## Who this book is for
 
-The book is for students in the first year of a graduate program who have finished T1 Elementary Number Theory and N5 Complex Analysis. It is also for adults who learn on their own. T7 Modular Forms, T9 Sieve Methods, T18 The Riemann Zeta Function and T19 The Circle Method start from it.
+The book is for students in the first year of a graduate program who have finished T1 Elementary Number Theory and N5 Complex Analysis. Adults who study at home can use it too, since every exercise has a solution or a hint. T7 Modular Forms, T9 Sieve Methods, T18 The Riemann Zeta Function and T19 The Circle Method start from it.
 
 You do not need the Lebesgue integral, Fourier analysis or number fields. Where the book needs a fact of Fourier analysis, it proves it. You need these parts of earlier books.
 
-- From T1: congruences and the Chinese remainder theorem in Chapter 1, primitive roots in Chapter 2, the Legendre and Jacobi symbols in Chapters 3 and 4, and above all Chapter 5 on arithmetic functions and Chapter 10 on the bounds of Chebyshev.
-- From N5: contour integrals and residues in Chapters 3 to 7, the lemma of Schwarz in Section 9.5, Jensen's formula and Hadamard's theorem in Chapter 11, and the gamma and zeta functions in Chapter 12.
+- From T1: congruences and the Chinese remainder theorem in Chapter 1, primitive roots in Chapter 2, and the Legendre and Jacobi symbols in Chapters 3 and 4. Above all you need Chapter 5 on arithmetic functions and Chapter 10 on the bounds of Chebyshev.
+- From N5: contour integrals and residues in Chapters 3 to 7, and the lemma of Schwarz in Section 9.5. You also need Jensen's formula and Hadamard's theorem in Chapter 11, and the gamma and zeta functions in Chapter 12.
 - From N3: uniform convergence in Chapter 7, the Riemann-Stieltjes integral in Chapter 12, and the density of trigonometric polynomials in Chapter 14.
 - From N2: Fubini's theorem on a box, and the derivative of an integral with a parameter.
 - From N1: harmonic numbers and Euler's constant.
@@ -78,11 +78,11 @@ A few numbers come back in many chapters. Test each new theorem on them.
 - The primes below one million, and their classes modulo a small $q$.
 - The first zero of the zeta function, $\frac12 + 14.1347\ldots i$. Its wave is the largest one in the primes.
 - The character modulo 4 that is 1 at $4k + 1$ and $-1$ at $4k + 3$. Its L-function has the value $\pi/4$ at 1.
-- The discriminant $-163$. Its L-function has an unusually small value at 1, and a zero very near the real axis.
+- The discriminant $-163$. Its L-function has an unusually small value at 1, and a zero at the height 0.2029, close to the real axis.
 
 ## Notation
 
-$\log$ is the natural logarithm, as in T1. The letter $p$ is always a prime, and $n$, $m$ and $d$ are positive integers. A complex variable is $s = \sigma + it$, with real $\sigma$ and $t$. A zero of $\zeta(s)$ or $L(s, \chi)$ in the critical strip is $\rho = \beta_\rho + i\gamma_\rho$. The index stays, since $\gamma$ alone is Euler's constant.
+$\log$ is the natural logarithm, as in T1. The letter $p$ is always a prime, and $n$, $m$ and $d$ are positive integers. A complex variable is $s = \sigma + it$, with real $\sigma$ and $t$. A zero of $\zeta(s)$ or $L(s, \chi)$ in the critical strip is $\rho = \beta_\rho + i\gamma_\rho$. The index stays, since $\gamma$ with no index is Euler's constant.
 
 $\Lambda$, $\mu$, $\tau$, $\varphi$ and $\omega$ are the functions of T1: von Mangoldt's function, the Möbius function, the number of divisors, Euler's function and the number of prime divisors. $\pi(x)$ is the number of primes up to $x$, $\theta(x)$ is the sum of $\log p$ over them, and $\psi(x)$ is the sum of $\Lambda(n)$ for $n \le x$. The logarithmic integral $\operatorname{li}(x)$ is the integral of $1/\log t$ from 2 to $x$. For the class of $a$ modulo $q$ we write $\pi(x; q, a)$ and $\psi(x; q, a)$.
 
@@ -104,9 +104,9 @@ Part IV, Chapters 9 to 12, replaces what is not known about one zero by a mean o
 
 You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:t3-chapter-graph checks this section by section.
 
-- The milestone: Sections 1.1 to 1.6, 2.1 to 2.6, 2.8, 3.1, 3.2, 4.1 to 4.8, 5.1, 5.2, 5.4 and 6.1 to 6.7. Then go on with Sections 7.2 to 7.7, 8.2, 8.3, 8.5, 8.6, 9.1, 9.2, 9.6, 10.1 to 10.3, 10.5, 10.8 and 11.1 to 11.4.
+- The milestone: Sections 1.1 to 1.6, 2.1 to 2.6, 2.8, 3.1, 3.2, 4.1 to 4.8, 5.1, 5.2 and 5.4. Then come Sections 6.1 to 6.7, 7.2 to 7.7, 8.2, 8.3, 8.5 and 8.6. The last part is Sections 9.1, 9.2, 9.6, 10.1 to 10.3, 10.5, 10.8 and 11.1 to 11.4.
 - The path to T9 Sieve Methods: the path of the milestone, with Sections 1.7, 1.8, 10.4, 10.6, 10.7 and 11.5 to 11.8.
 - The path to T7 Modular Forms: Sections 1.1 to 1.6, 2.1 to 2.5, 4.1 to 4.7, 7.2, 9.1, 9.2 and 9.8.
-- The path to T18 The Riemann Zeta Function: Sections 1.1 to 1.7, 2.1 to 2.8, 3.1, 3.2, 4.1 to 4.8, 5.1, 5.2, 5.4 and 6.1 to 6.8. Then go on with Sections 7.2 to 7.8, 9.1, 9.2, 9.4, 9.5, 10.1 to 10.3, 10.6, 12.1 and 12.3 to 12.6.
+- The path to T18 The Riemann Zeta Function: Sections 1.1 to 1.7, 2.1 to 2.8, 3.1, 3.2, 4.1 to 4.8, 5.1, 5.2 and 5.4. Then come Sections 6.1 to 6.8, 7.2 to 7.8, 9.1, 9.2, 9.4 and 9.5. The last part is Sections 10.1 to 10.3, 10.6, 12.1 and 12.3 to 12.6.
 - The path to T19 The Circle Method: the path of the milestone up to Section 8.6, and Sections 9.1 to 9.3, 9.6 and 9.7.
 - A course of one semester: Chapters 1 to 3, and Sections 4.1 to 4.8, 5.1 to 5.6, 6.1 to 6.4 and 7.1 to 7.6. It ends with the prime number theorem with an error term.
