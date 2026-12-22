@@ -50,7 +50,7 @@ $$ \hat\psi(\xi) = m_1(\pi\xi) \, \hat\varphi\big( \tfrac\xi2 \big) = -e^{-i\pi\
 The function $\psi_{j, k}$ of Shannon occupies exactly the octave $2^{j - 1} < |\xi| \le 2^j$, but it decays only like $\frac{1}{|x|}$. So its spread is infinite. For Haar it is the other way round: $\psi$ lives on $[0, 1)$, but $|\hat\psi(\xi)|$ is of the size $\frac{1}{|\xi|}$ and $\Delta(\hat\psi) = \infty$.
 :::
 
-These are the same two extremes as in Section 6.6. There the Balian-Low theorem said that no orthonormal basis of moved and modulated windows lies between them. For wavelets there is no such obstacle. With a smooth function in place of the box for $\hat\varphi$, Meyer found an orthonormal wavelet $\psi$ in the Schwartz space [@daubechies1992, Chapter 4]. In Section 7.7 we shall meet continuous wavelets with compact support.
+These are the same two extremes as in @sec:tfrq-balian-low. There the Balian-Low theorem said that no orthonormal basis of moved and modulated windows lies between them. For wavelets there is no such obstacle. With a smooth function in place of the box for $\hat\varphi$, Meyer found an orthonormal wavelet $\psi$ in the Schwartz space [@daubechies1992, Chapter 4]. In @sec:wvlt-daubechies we shall meet continuous wavelets with compact support.
 
 The difference lies in the shape of the boxes (@fig:wvlt-tilings). The box of $\psi_{j, k}$ has the width $2^{-j}$ and the height $2^{j - 1}$ on each side of the frequency $0$. Fine scales see high frequencies for a short time, and coarse scales see low frequencies for a long time. This suits signals with short clicks and long slow parts. A long tone of high frequency suits it badly.
 

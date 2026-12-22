@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán nhanh"
 source: content/C6-signal-processing/07-wavelets/04-wvlt-fast.md
-source_hash: "6b3b1da4"
+source_hash: "effc774a"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Ba bước của phép biến đổi. Mỗi hộp là một bộ lọc, ở đâ
 $$ 2LN \Big( 1 + \frac12 + \frac14 + \dots \Big) = 4LN $$ {#eq:wvlt-cost}
 phép tính. Biến đổi Fourier nhanh cần khoảng $5 N \log_2 N$. Với $L = 4$ và $N = 2^{20}$, đó là $100N$ so với $16N$.
 
-*Hai đầu của một bản ghi.* Một bản ghi $x[0], \dots, x[N - 1]$ với $N$ chẵn không có giá trị nào ở bên phải đầu cuối của nó. Cách đơn giản nhất là kéo dài nó với chu kỳ $N$. Khi đó @eq:wvlt-down cho các dãy có chu kỳ $\frac N2$, và @eq:wvlt-pair đúng cho các biến đổi rời rạc tại các điểm $\omega = \frac{2\pi k}{N}$. Vậy một bước là một ma trận trực giao cỡ $N$, và năng lượng được giữ nguyên. Cái giá là một bước nhảy giả nếu $x[0]$ và $x[N - 1]$ khác nhau. Kéo dài bằng phép phản xạ thì không có bước nhảy như vậy, nhưng cách đó cần các bộ lọc đối xứng của Mục 7.8.
+*Hai đầu của một bản ghi.* Một bản ghi $x[0], \dots, x[N - 1]$ với $N$ chẵn không có giá trị nào ở bên phải đầu cuối của nó. Cách đơn giản nhất là kéo dài nó với chu kỳ $N$. Khi đó @eq:wvlt-down cho các dãy có chu kỳ $\frac N2$, và @eq:wvlt-pair đúng cho các biến đổi rời rạc tại các điểm $\omega = \frac{2\pi k}{N}$. Vậy một bước là một ma trận trực giao cỡ $N$, và năng lượng được giữ nguyên. Cái giá là một bước nhảy giả nếu $x[0]$ và $x[N - 1]$ khác nhau. Kéo dài bằng phép phản xạ thì không có bước nhảy như vậy, nhưng cách đó cần các bộ lọc đối xứng của @sec:wvlt-lifting.
 
 ::: algorithm alg:wvlt-fast (Biến đổi sóng con nhanh của một bản ghi)
 1. đầu vào: một bản ghi thực $x$ có độ dài $N$, một bộ lọc thực $h[0], \dots, h[L - 1]$, và số bước $s$ sao cho $2^s$ chia hết $N$
@@ -72,7 +72,7 @@ func Back(a, d, h []float64) []float64 {
 ```
 
 ::: example ex:wvlt-four-taps (Một bước với bốn hệ số, và ngược lại)
-Lấy bộ lọc bốn hệ số của Daubechies, được dựng trong Mục 7.7:
+Lấy bộ lọc bốn hệ số của Daubechies, được dựng trong @sec:wvlt-daubechies:
 $$ h = \tfrac{1}{4\sqrt2} \big( 1 + \sqrt3, \ 3 + \sqrt3, \ 3 - \sqrt3, \ 1 - \sqrt3 \big) = (0.482963, \ 0.836516, \ 0.224144, \ -0.129410) . $$ {#eq:wvlt-four}
 Khi đó $(g[-2], g[-1], g[0], g[1]) = (h[3], -h[2], h[1], -h[0])$. Với tín hiệu khối $x = (3, 5, 4, 8, 13, 11, 7, 5)$ có chu kỳ $8$,
 $$ a[0] = 3 h[0] + 5 h[1] + 4 h[2] + 8 h[3] = 5.4928 . $$

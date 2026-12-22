@@ -42,7 +42,7 @@ Let $a_1, \dots, a_{11}$ be the corners of a regular simplex with center $0$ in 
 The null space is spanned by $(1, \dots, 1)$. A set of $k$ entries has the share $\frac{k}{11}$ of the 1-norm, so the null space property holds exactly for $k \le 5$. The coherence $\mu = \frac{1}{10}$ gives $k < 5.5$, which is the whole truth here.
 :::
 
-The gain comes with random matrices. For the running $64 \times 256$ matrix the coherence, computed after scaling the columns, is $0.568$. Then $\frac12 \big( 1 + \frac1\mu \big) = 1.38$, and the old theorem covers only vectors with one nonzero entry. Even the smallest coherence that the Welch bound allows, $\mu = 0.108$, gives only $k \le 5$. A small isometry constant can hold for a $k$ that is almost proportional to $m$. We prove this in Section 10.6.
+The gain comes with random matrices. For the running $64 \times 256$ matrix the coherence, computed after scaling the columns, is $0.568$. Then $\frac12 \big( 1 + \frac1\mu \big) = 1.38$, and the old theorem covers only vectors with one nonzero entry. Even the smallest coherence that the Welch bound allows, $\mu = 0.108$, gives only $k \le 5$. A small isometry constant can hold for a $k$ that is almost proportional to $m$. We prove this in @sec:cpsr-random.
 
 ::: check chk:cpsr-exact
 1. Where does the proof use that $S_0$ holds the *largest* entries of $h$?

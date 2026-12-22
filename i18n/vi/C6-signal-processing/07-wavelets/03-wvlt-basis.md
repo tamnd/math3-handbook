@@ -1,7 +1,7 @@
 ---
 title: "Sóng con"
 source: content/C6-signal-processing/07-wavelets/03-wvlt-basis.md
-source_hash: "8555cd20"
+source_hash: "619ee932"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ $$ \hat\psi(\xi) = m_1(\pi\xi) \, \hat\varphi\big( \tfrac\xi2 \big) = -e^{-i\pi\
 Hàm $\psi_{j, k}$ của Shannon chiếm đúng quãng tám $2^{j - 1} < |\xi| \le 2^j$, nhưng nó chỉ giảm như $\frac{1}{|x|}$. Vậy độ trải của nó là vô hạn. Với Haar thì ngược lại: $\psi$ sống trên $[0, 1)$, nhưng $|\hat\psi(\xi)|$ có cỡ $\frac{1}{|\xi|}$ và $\Delta(\hat\psi) = \infty$.
 :::
 
-Đây cũng là hai thái cực trong Mục 6.6. Ở đó định lý Balian-Low nói rằng không có cơ sở trực chuẩn nào gồm các cửa sổ được dời và điều biến nằm giữa chúng. Với sóng con thì không có trở ngại như vậy. Thay hàm hộp $\hat\varphi$ bằng một hàm trơn, Meyer tìm được một sóng con trực chuẩn $\psi$ trong không gian Schwartz [@daubechies1992, Chapter 4]. Trong Mục 7.7 ta sẽ gặp các sóng con liên tục có giá compact.
+Đây cũng là hai thái cực trong @sec:tfrq-balian-low. Ở đó định lý Balian-Low nói rằng không có cơ sở trực chuẩn nào gồm các cửa sổ được dời và điều biến nằm giữa chúng. Với sóng con thì không có trở ngại như vậy. Thay hàm hộp $\hat\varphi$ bằng một hàm trơn, Meyer tìm được một sóng con trực chuẩn $\psi$ trong không gian Schwartz [@daubechies1992, Chapter 4]. Trong @sec:wvlt-daubechies ta sẽ gặp các sóng con liên tục có giá compact.
 
 Sự khác biệt nằm ở hình dạng của các hộp (@fig:wvlt-tilings). Hộp của $\psi_{j, k}$ có bề rộng $2^{-j}$ và chiều cao $2^{j - 1}$ ở mỗi phía của tần số $0$. Các tỉ lệ mịn thấy những tần số cao trong thời gian ngắn, và các tỉ lệ thô thấy những tần số thấp trong thời gian dài. Điều này hợp với các tín hiệu có những tiếng tách ngắn và những đoạn chậm dài. Nó không hợp với một âm thuần dài có tần số cao.
 

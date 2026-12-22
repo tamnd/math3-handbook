@@ -1,7 +1,7 @@
 ---
 title: "Khung gồm các cửa sổ đã dời"
 source: content/C6-signal-processing/06-time-frequency/05-tfrq-gabor.md
-source_hash: "8f830b50"
+source_hash: "6e74a291"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Nếu $bA \le G \le bB$ hầu khắp nơi thì ta suy ra bất đẳng thức c�
 Theo @eq:tfrq-painless, $\langle f, \Phi^* \Phi f \rangle = \langle f, \frac1b G f \rangle$ với mọi $f$. Trong một không gian Hilbert phức, hai toán tử bị chặn có tính chất này thì bằng nhau, theo đẳng thức phân cực. Vậy $(\Phi^* \Phi)^{-1}$ là phép nhân với $\frac bG$. Vì $G$ có chu kỳ $a$, phép nhân này biến $g_{na, mb}$ thành $e^{2\pi i m b t} \, b \, \frac{g(t - na)}{G(t - na)} = \tilde g_{na, mb}(t)$.
 :::
 
-Vậy một khung loại này là chặt đúng khi $G$ là hằng số. Đó là điều kiện cộng chồng @eq:tfrq-cola của Mục 6.3 với $v = w$. Nếu $\inf G > 0$, ta có thể làm cho điều này xảy ra: cửa sổ $g_0 = \sqrt{\frac bG} \, g$ có $\sum_n |g_0(t - na)|^2 = b$, nên hệ Gabor của nó là một khung chặt với $A = 1$.
+Vậy một khung loại này là chặt đúng khi $G$ là hằng số. Đó là điều kiện cộng chồng @eq:tfrq-cola của @sec:tfrq-discrete với $v = w$. Nếu $\inf G > 0$, ta có thể làm cho điều này xảy ra: cửa sổ $g_0 = \sqrt{\frac bG} \, g$ có $\sum_n |g_0(t - na)|^2 = b$, nên hệ Gabor của nó là một khung chặt với $A = 1$.
 
 ::: example ex:tfrq-cosine-bump (Một khung chặt từ một bướu côsin)
 Cho $g(t) = \cos \pi t$ với $|t| \le \frac12$ và $g(t) = 0$ trong trường hợp còn lại. Giá có độ dài $1$, nên ta lấy $b = 1$. Với $a = \frac12$, có hai cửa sổ đã dời chồng lên nhau tại hầu hết mọi vị trí, và

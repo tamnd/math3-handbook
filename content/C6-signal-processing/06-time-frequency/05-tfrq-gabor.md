@@ -34,7 +34,7 @@ If $bA \le G \le bB$ almost everywhere, the frame inequality follows. Conversely
 By @eq:tfrq-painless $\langle f, \Phi^* \Phi f \rangle = \langle f, \frac1b G f \rangle$ for all $f$. Two bounded operators on a complex Hilbert space with this property are equal, by the polarization identity. So $(\Phi^* \Phi)^{-1}$ is the multiplication by $\frac bG$. Since $G$ has the period $a$, it sends $g_{na, mb}$ to $e^{2\pi i m b t} \, b \, \frac{g(t - na)}{G(t - na)} = \tilde g_{na, mb}(t)$.
 :::
 
-So a frame of this kind is tight exactly when $G$ is constant. This is the overlap-add condition @eq:tfrq-cola of Section 6.3 with $v = w$. If $\inf G > 0$, we can force it: the window $g_0 = \sqrt{\frac bG} \, g$ has $\sum_n |g_0(t - na)|^2 = b$, so its Gabor system is a tight frame with $A = 1$.
+So a frame of this kind is tight exactly when $G$ is constant. This is the overlap-add condition @eq:tfrq-cola of @sec:tfrq-discrete with $v = w$. If $\inf G > 0$, we can force it: the window $g_0 = \sqrt{\frac bG} \, g$ has $\sum_n |g_0(t - na)|^2 = b$, so its Gabor system is a tight frame with $A = 1$.
 
 ::: example ex:tfrq-cosine-bump (A tight frame from a cosine bump)
 Let $g(t) = \cos \pi t$ for $|t| \le \frac12$ and $g(t) = 0$ otherwise. The support has length $1$, so we take $b = 1$. With $a = \frac12$, two moved windows overlap at almost every place, and

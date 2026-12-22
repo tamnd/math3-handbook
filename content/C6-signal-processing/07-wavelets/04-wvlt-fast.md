@@ -26,7 +26,7 @@ Three steps of the transform. Each box is a filter, here $\bar h[n] = \overline{
 $$ 2LN \Big( 1 + \frac12 + \frac14 + \dots \Big) = 4LN $$ {#eq:wvlt-cost}
 operations. The fast Fourier transform needs about $5 N \log_2 N$. For $L = 4$ and $N = 2^{20}$ this is $100N$ against $16N$.
 
-*The ends of a record.* A record $x[0], \dots, x[N - 1]$ with even $N$ has no values to the right of its end. The simplest way is to continue it with the period $N$. Then @eq:wvlt-down gives sequences with the period $\frac N2$, and @eq:wvlt-pair holds for the discrete transforms at the points $\omega = \frac{2\pi k}{N}$. So one step is an orthogonal matrix of size $N$, and the energy is kept. The price is a false jump if $x[0]$ and $x[N - 1]$ differ. A continuation by reflection has no such jump, but it needs the symmetric filters of Section 7.8.
+*The ends of a record.* A record $x[0], \dots, x[N - 1]$ with even $N$ has no values to the right of its end. The simplest way is to continue it with the period $N$. Then @eq:wvlt-down gives sequences with the period $\frac N2$, and @eq:wvlt-pair holds for the discrete transforms at the points $\omega = \frac{2\pi k}{N}$. So one step is an orthogonal matrix of size $N$, and the energy is kept. The price is a false jump if $x[0]$ and $x[N - 1]$ differ. A continuation by reflection has no such jump, but it needs the symmetric filters of @sec:wvlt-lifting.
 
 ::: algorithm alg:wvlt-fast (Fast wavelet transform of a record)
 1. input: a real record $x$ of length $N$, a real filter $h[0], \dots, h[L - 1]$, and a number $s$ of steps such that $2^s$ divides $N$
@@ -68,7 +68,7 @@ func Back(a, d, h []float64) []float64 {
 ```
 
 ::: example ex:wvlt-four-taps (One step with four taps and back)
-Take the four-tap filter of Daubechies, which Section 7.7 constructs:
+Take the four-tap filter of Daubechies, which @sec:wvlt-daubechies constructs:
 $$ h = \tfrac{1}{4\sqrt2} \big( 1 + \sqrt3, \ 3 + \sqrt3, \ 3 - \sqrt3, \ 1 - \sqrt3 \big) = (0.482963, \ 0.836516, \ 0.224144, \ -0.129410) . $$ {#eq:wvlt-four}
 Then $(g[-2], g[-1], g[0], g[1]) = (h[3], -h[2], h[1], -h[0])$. For the block signal $x = (3, 5, 4, 8, 13, 11, 7, 5)$ with the period $8$,
 $$ a[0] = 3 h[0] + 5 h[1] + 4 h[2] + 8 h[3] = 5.4928 . $$
