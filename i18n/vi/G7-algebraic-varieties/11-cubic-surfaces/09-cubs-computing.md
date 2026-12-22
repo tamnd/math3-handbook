@@ -1,7 +1,7 @@
 ---
 title: "Tìm các đường thẳng"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/09-cubs-computing.md
-source_hash: "945e8c19"
+source_hash: "bcc69b52"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Nếu cả $27$ đường thẳng của $S$ là các đường thẳng trên $\m
 ::: proof
 Cho $l$ là một trong các đường thẳng. Có $q + 1$ mặt phẳng trên $\mathbb{F}_q$ chứa $l$, và mỗi điểm ở ngoài $l$ nằm trong đúng một mặt phẳng trong số đó. Một điểm $p$ của $l$ nằm trên đường conic còn lại của mặt phẳng $H$ khi và chỉ khi $p$ là điểm kỳ dị của thiết diện cắt bởi $H$, tức là khi $H = \mathbb{T}_pS$. Vậy mỗi điểm của $S$ trên $\mathbb{F}_q$ nằm trên đúng một trong $q + 1$ đường conic còn lại, và ta đếm các điểm của các đường conic này.
 
-Theo giả thiết, năm mặt phẳng tiếp xúc tại ba điểm chứa $l$ và các đường thẳng của chúng xác định trên $\mathbb{F}_q$. Mỗi mặt phẳng này cho $2q + 1$ điểm trên hai đường thẳng. Các đường conic khác, $q - 4$ đường tất cả, là bất khả quy. Một đường conic như vậy có $q + 1$ điểm. Với $q$ lẻ đây là @prop:pvar-count-conic. Với $q$ chẵn ta dùng điểm $N = [e : d : b]$ trong chứng minh của @lem:cubs-conic, nơi ba đạo hàm bằng $0$. Nó không nằm trên đường conic. Trên một đường thẳng đi qua $N$ và một điểm khác $[v]$, dạng này có các giá trị $q_0(sN + tv) = s^2q_0(N) + t^2q_0(v)$. Mỗi phần tử của $\mathbb{F}_q$ có đúng một căn bậc hai trong $\mathbb{F}_q$, nên có đúng một không điểm trên mỗi đường trong $q + 1$ đường thẳng đi qua $N$. Tổng là
+Theo giả thiết, năm mặt phẳng tiếp xúc tại ba điểm chứa $l$ và các đường thẳng của chúng xác định trên $\mathbb{F}_q$. Mỗi mặt phẳng này cho $2q + 1$ điểm trên hai đường thẳng. Các đường conic khác, $q - 4$ đường tất cả, là bất khả quy. Một đường conic như vậy có $q + 1$ điểm. Với $q$ lẻ đây là @prop:pvar-count-conic. Với $q$ chẵn ta dùng điểm $N = [e : d : b]$ trong chứng minh của @lem:cubs-conic, nơi ba đạo hàm bằng $0$. Nó không nằm trên đường conic. Trên một đường thẳng đi qua $N$ và một điểm khác $[v]$, dạng $q_0$ của đường conic có các giá trị $q_0(sN + tv) = s^2q_0(N) + t^2q_0(v)$. Mỗi phần tử của $\mathbb{F}_q$ có đúng một căn bậc hai trong $\mathbb{F}_q$, nên có đúng một không điểm trên mỗi đường trong $q + 1$ đường thẳng đi qua $N$. Tổng là
 $$ 5(2q + 1) + (q - 4)(q + 1) = q^2 + 7q + 1 . $$ {#eq:cubs-points}
 :::
 

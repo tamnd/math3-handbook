@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/solutions.md
-source_hash: "f0eac776"
+source_hash: "06fbd4d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cubs-theorem
-1. Ở nhiều chỗ. Có năm mặt phẳng tiếp xúc tại ba điểm chứa một đường thẳng, vì các không điểm của $\Delta$ là đơn. Không thiết diện nào có nhân tử bội, nên một mặt phẳng tiếp xúc tại ba điểm có ba đường thẳng khác nhau. Và các đường thẳng của mặt đi qua một điểm đều nằm trong một mặt phẳng.
+1. Ở nhiều chỗ. Có năm mặt phẳng tiếp xúc tại ba điểm chứa một đường thẳng, vì các không điểm của $\Delta$ là đơn. Không thiết diện nào có nhân tử bội, nên một mặt phẳng tiếp xúc tại ba điểm có ba đường thẳng khác nhau. Và các đường thẳng của $S$ đi qua một điểm đều nằm trong một mặt phẳng.
 2. Nếu một đường thẳng nằm trên $S$, thì đường thẳng liên hợp phức của nó cũng vậy. Vậy các đường thẳng không thực đi thành từng cặp, và số của chúng là số chẵn. Vì $27$ là số lẻ, số các đường thẳng thực là số lẻ.
 3. Gọi $l_3$ là đường thẳng thứ ba trong mặt phẳng $H$ của $l_1$ và $l_2$. Mỗi đường thẳng ở ngoài $H$ cắt đúng một trong ba đường. Vậy các đường thẳng không cắt $l_1$ và cũng không cắt $l_2$ là $8$ đường ở ngoài $H$ cắt $l_3$.
 :::
@@ -195,7 +195,7 @@ Tổng là $1 + 15 + 20 = 36$.
 ::: solution exr:cubs-four-parameters
 *Phần 1.* Một ánh xạ xạ ảnh $T$ với $T(S) = S$ hoán vị $27$ đường thẳng. Chỉ có hữu hạn hoán vị. Vậy chỉ cần chứng tỏ rằng $T$ là phép đồng nhất nếu $T$ chuyển mỗi đường trong $27$ đường thẳng thành chính nó.
 
-Cho $l = b_2$ và $m = b_1$ là các đường thẳng chéo nhau, với các phương trình $z = w = 0$ và $x = y = 0$. Năm đường cắt chung của $l$ và $m$ nằm trong những mặt phẳng tiếp xúc tại ba điểm khác nhau chứa $l$. Thật vậy, $m$ cắt mỗi mặt phẳng này tại một điểm và không nằm trong nó. Vậy năm đường cắt chung này cắt $l$ tại năm điểm khác nhau theo phần 3 của @thm:cubs-five-planes. Ánh xạ $T$ cố định các điểm này, nên nó cố định mọi điểm của $l$. Điều tương tự đúng với $m$. Vậy $T$ được cho bởi một ma trận chéo với các phần tử $\alpha, \alpha, \beta, \beta$.
+Cho $l = b_2$ và $m = b_1$ là các đường thẳng chéo nhau, với các phương trình $z = w = 0$ và $x = y = 0$. Năm đường cắt chung của $l$ và $m$ nằm trong những mặt phẳng tiếp xúc tại ba điểm khác nhau chứa $l$, theo chứng minh của @prop:cubs-transversals. Vậy năm đường cắt chung này cắt $l$ tại năm điểm khác nhau theo phần 3 của @thm:cubs-five-planes. Ánh xạ $T$ cố định các điểm này, nên nó cố định mọi điểm của $l$. Điều tương tự đúng với $m$. Vậy $T$ được cho bởi một ma trận chéo với các phần tử $\alpha, \alpha, \beta, \beta$.
 
 Đường thẳng $c_{12}$ là một trong các đường cắt chung, và nó cũng cắt $c_{34}$. Đường thẳng $c_{34}$ không cắt $b_1$ và cũng không cắt $b_2$. Vậy điểm chung của $c_{12}$ và $c_{34}$ là một điểm $[v + v']$ với $v \ne 0$ trên $l$ và $v' \ne 0$ trên $m$. Ánh xạ $T$ cố định nó, nên $\alpha = \beta$. Do đó $T$ là phép đồng nhất.
 
@@ -215,7 +215,7 @@ Nhóm tác động lên tập các đường thẳng, và mọi đường thẳn
 ::: solution exr:cubs-real-lines
 *Phần 1.* Các đường thẳng không thực lập thành các cặp, nên số của chúng là số chẵn. Vì $27$ là số lẻ, có một đường thẳng thực. Một đường thẳng bằng đường thẳng liên hợp của nó thì có các phương trình thực.
 
-*Phần 2.* Nếu hai đường thẳng còn lại của một mặt phẳng thực không bị đổi chỗ, thì cả hai đều là đường thẳng thực. Có $5 - 2t - n$ mặt phẳng như vậy. Các đường thẳng còn lại trong những mặt phẳng khác không thực. Vậy có $2(5 - 2t - n)$ đường thẳng thực cắt $l$.
+*Phần 2.* Nếu hai đường thẳng còn lại của một mặt phẳng thực không bị đổi chỗ, thì cả hai đều là đường thẳng thực. Có $5 - 2t - n$ mặt phẳng như vậy. Trong mỗi mặt phẳng khác, hai đường thẳng khác $l$ không phải là đường thẳng thực. Vậy có $2(5 - 2t - n)$ đường thẳng thực cắt $l$.
 
 *Phần 3.* Theo @thm:cubs-group các phép đối xứng nối mọi đường thẳng với nhau, nên ta có thể lấy $l = a_6$. Năm mặt phẳng $H_j$ đi qua $a_6$ lần lượt chứa các đường thẳng $b_j$ và $c_{j6}$ với $j \le 5$. Với một đường thẳng $m$ không cắt $a_6$, gọi $J(m)$ là tập các số $j \le 5$ sao cho $m$ cắt $c_{j6}$. Với các số $j$ còn lại, đường thẳng này cắt $b_j$. Theo @prop:cubs-meeting ta có
 $$ J(a_i) = \{i\} , \qquad J(c_{ij}) = \{1, \dots, 5\} \setminus \{i, j\} , \qquad J(b_6) = \{1, \dots, 5\} . $$
@@ -231,7 +231,7 @@ Với $n = 0$ và $t = 0, 1, 2$ số này là $27$, $15$, $7$. Với $n = 2$ và
 ::: solution exr:cubs-monodromy
 *Phần 1.* Ta chọn hai đường thẳng chéo nhau, một trong các đường cắt chung của chúng và một thứ tự của bốn đường cắt chung còn lại. Với mỗi lựa chọn như vậy, chứng minh của @thm:cubs-six-points cho một ánh xạ $S \to \mathbb{P}^2$ và một bộ sáu có thứ tự $(a_1, \dots, a_6)$. Từ bộ sáu này ta tìm lại được lựa chọn: hai đường thẳng chéo nhau là $b_2$ và $b_1$, đường cắt chung là $c_{12}$, và bốn đường còn lại là $a_3, \dots, a_6$. Vậy $27 \cdot 16 \cdot 5 \cdot 24 = 51840$ lựa chọn cho các bộ sáu có thứ tự khác nhau. Theo @thm:cubs-group chỉ có $51840$ bộ sáu có thứ tự, nên mỗi bộ đều xảy ra.
 
-*Phần 2.* Các dạng bậc ba triệt tiêu tại sáu điểm là các nghiệm của sáu phương trình tuyến tính với ẩn là mười hệ số. Với các điểm trong $V$ các phương trình này có hạng $6$ theo @lem:cubs-dimension. Gọi $V'$ là tập con mở của $V$ mà trên đó một định thức con cho trước cỡ $6$ và một tọa độ cho trước của mỗi điểm đều khác $0$. Ta cho sáu tọa độ này bằng $1$. Khi đó quy tắc Cramer cho một cơ sở của các nghiệm. Sau khi nhân với định thức con, các hệ số của cơ sở này là các đa thức theo tọa độ của các điểm. Các ma trận trong $\mathrm{GL}_4(k)$ đổi cơ sở này thành mọi cơ sở khác. Vậy các cặp trong $V' \times \mathrm{GL}_4(k)$ cho mọi mặt đến từ các điểm của $V'$, trong mọi tọa độ, cùng với các bộ sáu có thứ tự của chúng. Theo phần 1 các ảnh của các tập $V' \times \mathrm{GL}_4(k)$ phủ $M$. Mỗi $V'$ là một tập con mở của $(\mathbb{P}^2)^6$, nên nó bất khả quy, và tích của nó với tập con mở $\mathrm{GL}_4(k)$ của $\mathbb{A}^{16}$ cũng bất khả quy. Hai tập $V'$ khác rỗng bất kỳ có một điểm chung, vì $V$ bất khả quy.
+*Phần 2.* Các dạng bậc ba triệt tiêu tại sáu điểm là các nghiệm của sáu phương trình tuyến tính với ẩn là mười hệ số. Với các điểm trong $V$ các phương trình này có hạng $6$ theo @lem:cubs-dimension. Gọi $V'$ là tập con mở của $V$ mà trên đó một định thức con cho trước cỡ $6$ và một tọa độ cho trước của mỗi điểm đều khác $0$. Ta cho sáu tọa độ này bằng $1$. Khi đó quy tắc Cramer cho một cơ sở của các nghiệm. Sau khi nhân với định thức con, các hệ số của cơ sở này là các đa thức theo tọa độ của các điểm. Các ma trận trong $\mathrm{GL}_4(k)$ đổi cơ sở này thành mọi cơ sở của không gian. Vậy các cặp trong $V' \times \mathrm{GL}_4(k)$ cho mọi mặt đến từ các điểm của $V'$, trong mọi tọa độ, cùng với các bộ sáu có thứ tự của chúng. Theo phần 1 các ảnh của các tập $V' \times \mathrm{GL}_4(k)$ phủ $M$. Mỗi $V'$ là một tập con mở của $(\mathbb{P}^2)^6$, nên nó bất khả quy, và tích của nó với tập con mở $\mathrm{GL}_4(k)$ của $\mathbb{A}^{16}$ cũng bất khả quy. Hai tập $V'$ khác rỗng bất kỳ có một điểm chung, vì $V$ bất khả quy.
 
 *Phần 3.* Gọi $U$ là tập các mặt bậc ba phức trơn. Trước hết ta chứng tỏ rằng $27$ đường thẳng chuyển động liên tục theo mặt.
 

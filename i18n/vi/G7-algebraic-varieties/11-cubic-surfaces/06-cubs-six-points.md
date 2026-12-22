@@ -1,7 +1,7 @@
 ---
 title: "Sáu điểm của mặt phẳng"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/06-cubs-six-points.md
-source_hash: "53f9298e"
+source_hash: "236d5a85"
 translator: agent
 reviewed_by: ""
 ---

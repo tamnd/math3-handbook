@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/summary.md
-source_hash: "644603fe"
+source_hash: "8c91ee27"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,4 +26,4 @@ reviewed_by: ""
 | $\psi$ | ánh xạ hữu tỉ từ $\mathbb{P}^1 \times \mathbb{P}^1$ đến $S$ cho bởi hai đường thẳng chéo nhau | @sec:cubs-rational |
 | $W$ | không gian các dạng bậc ba bằng $0$ tại sáu điểm | @sec:cubs-six-points |
 | $a_i$, $b_j$, $c_{ij}$ | các đường thẳng theo ký hiệu Schläfli, $27$ đường tất cả | @sec:cubs-six-points |
-| $s$ | phép đối xứng đổi chỗ $a_1$ và $c_{23}$ | @sec:cubs-configuration |
+| $s$ | phép đối xứng đổi chỗ $a_1$ và $c_{23}$, và năm cặp nữa (@eq:cubs-exchange) | @sec:cubs-configuration |

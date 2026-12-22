@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/exercises.md
-source_hash: "d0cdc1e6"
+source_hash: "b8f3095b"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Chứng minh rằng mặt Cayley @eq:cubs-cayley chứa đúng chín đường t
 :::
 
 ::: exercise exr:cubs-three-lines {level=3}
-Chứng minh phần 3 của @prop:cubs-three-lines. Tức là, xét một điểm $p$ của một mặt bậc ba trơn. Nó nằm trên đúng ba đường thẳng của $S$ khi và chỉ khi nó có bội $3$ trên thiết diện cắt bởi mặt phẳng tiếp xúc tại đó.
+Chứng minh phần 3 của @prop:cubs-three-lines. Tức là, xét một điểm $p$ của một mặt bậc ba trơn $S$. Nó nằm trên đúng ba đường thẳng của $S$ khi và chỉ khi nó có bội $3$ trên thiết diện cắt bởi mặt phẳng tiếp xúc tại đó.
 :::
 
 ::: exercise exr:cubs-multiple-root {level=3}
@@ -80,7 +80,7 @@ Cho $S$ là một mặt bậc ba trơn có các hệ số thực. Phép liên h�
 
 1. Chứng minh rằng $S$ có một đường thẳng thực $l$.
 2. Phép liên hợp hoán vị năm mặt phẳng tiếp xúc tại ba điểm chứa $l$. Gọi $t$ là số các cặp mặt phẳng mà nó đổi chỗ. Gọi $n$ là số các mặt phẳng thực có hai đường thẳng còn lại bị đổi chỗ. Hãy biểu diễn số các đường thẳng thực cắt $l$ theo $t$ và $n$.
-3. Có $16$ đường thẳng không cắt $l$. Mỗi đường trong số đó cắt một đường thẳng trong mỗi mặt phẳng của năm mặt phẳng này. Chứng minh rằng hai cách chọn năm đường thẳng như vậy luôn khác nhau ở một số chẵn mặt phẳng, và cả $16$ cách chọn có tính chất này đều xảy ra.
+3. Có $16$ đường thẳng không cắt $l$. Trong mỗi mặt phẳng của năm mặt phẳng này, mỗi đường trong số đó cắt đúng một trong hai đường thẳng còn lại. Chứng minh rằng hai cách chọn năm đường thẳng như vậy luôn khác nhau ở một số chẵn mặt phẳng. Chứng minh thêm rằng cả $16$ cách chọn khác với một cách trong số đó ở một số chẵn mặt phẳng đều xảy ra.
 4. Suy ra rằng $S$ có $27$, $15$, $7$ hoặc $3$ đường thẳng thực.
 :::
 

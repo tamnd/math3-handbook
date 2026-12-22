@@ -1,7 +1,7 @@
 ---
 title: "Hai đường thẳng chéo nhau"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/05-cubs-rational.md
-source_hash: "b0207a9d"
+source_hash: "f97a6305"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Gọi $H_1, \dots, H_5$ là các mặt phẳng tiếp xúc tại ba điểm ch�
 
 ## Một ánh xạ đến một mặt bậc hai
 
-Lấy một điểm $p$ của $S$ không nằm trên $l$ và cũng không nằm trên $m$. Có đúng một đường thẳng đi qua $p$ cắt cả $l$ và $m$. Nó cắt $S$ tại một điểm của $l$, tại một điểm của $m$ và tại $p$. Vậy một điểm của $S$ cho một điểm của $l$ và một điểm của $m$. Ngược lại, hai điểm, một điểm trên $l$ và một điểm trên $m$, xác định một đường thẳng, và điểm thứ ba của đường thẳng này trên $S$ là $p$ (@fig:cubs-skew). Một cặp điểm của hai đường thẳng là một điểm của $\mathbb{P}^1 \times \mathbb{P}^1$. Bây giờ ta viết điều này bằng các phương trình.
+Lấy một điểm $p$ của $S$ không nằm trên $l$ và cũng không nằm trên $m$. Có đúng một đường thẳng đi qua $p$ cắt cả $l$ và $m$. Nếu đường thẳng này không nằm trong $S$, thì nó cắt $S$ tại một điểm của $l$, tại một điểm của $m$ và tại $p$. Vậy một điểm của $S$ cho một điểm của $l$ và một điểm của $m$. Ngược lại, hai điểm, một điểm trên $l$ và một điểm trên $m$, xác định một đường thẳng. Nếu đường thẳng này không nằm trong $S$, thì điểm thứ ba của nó trên $S$ là $p$ (@fig:cubs-skew). Một cặp điểm của hai đường thẳng là một điểm của $\mathbb{P}^1 \times \mathbb{P}^1$. Bây giờ ta viết điều này bằng các phương trình.
 
 ::: figure fig:cubs-skew {fig=g7-cubs-skew width=0.78}
 Hai đường thẳng chéo nhau $l$ và $m$ của một mặt bậc ba trơn, với năm đường cắt chung $n_1, \dots, n_5$ của chúng trên mặt. Đường nét đứt nối một điểm của $l$ với một điểm của $m$, và $p$ là điểm thứ ba của nó trên mặt.

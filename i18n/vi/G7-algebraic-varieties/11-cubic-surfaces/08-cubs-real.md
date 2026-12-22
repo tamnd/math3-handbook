@@ -1,7 +1,7 @@
 ---
 title: "Các đường thẳng thực và các mặt đặc biệt"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/08-cubs-real.md
-source_hash: "4b8a9a5d"
+source_hash: "7985059e"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Phương trình thứ nhất mô tả một $\mathbb{P}^3$, nên đây là một
 Cho $\rho \in k$ với $\rho^2 + \rho = 1$. Các đường thẳng của mặt chéo Clebsch, $27$ đường tất cả, là
 
 - $15$ đường thẳng $x_i + x_j = x_k + x_l = x_m = 0$, trong đó $i, j, k, l, m$ là năm chỉ số theo một thứ tự nào đó;
-- $12$ đường thẳng gồm đường có $x_{i - 1} + x_{i + 1} = \rho x_i$ với mọi $i$ (chỉ số modulo $5$), và các đường có được từ nó bằng một hoán vị của các tọa độ.
+- $12$ đường thẳng có được từ đường thẳng với $x_{i - 1} + x_{i + 1} = \rho x_i$ với mọi $i$ (chỉ số modulo $5$) bằng một hoán vị của các tọa độ.
 
 Trên $\mathbb{R}$ cả $27$ đường thẳng đều thực.
 :::

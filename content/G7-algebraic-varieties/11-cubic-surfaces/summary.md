@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A plane section of a smooth cubic surface has no multiple factor. All lines through a point lie in the tangent plane, so there are at most three (@prop:cubs-plane-sections, @prop:cubs-three-lines).
+- A plane section of a smooth cubic surface has no multiple factor. All lines of the surface through a point lie in the tangent plane there, so there are at most three (@prop:cubs-plane-sections, @prop:cubs-three-lines).
 - Each line lies in exactly five tritangent planes, the simple zeros of a form $\Delta$ of degree $5$. So it meets exactly ten others (@thm:cubs-five-planes).
 - Every smooth cubic surface over an algebraically closed field contains exactly $27 = 3 + 8 + 8 + 8$ lines, in every characteristic (@thm:cubs-27).
 - Two skew lines give a birational equivalence with $\mathbb{P}^1 \times \mathbb{P}^1$. So smooth cubic surfaces are rational (@thm:cubs-rational).
@@ -22,4 +22,4 @@ title: Summary
 | $\psi$ | the rational map from $\mathbb{P}^1 \times \mathbb{P}^1$ to $S$ that two skew lines give | @sec:cubs-rational |
 | $W$ | the space of the cubic forms that are $0$ at six points | @sec:cubs-six-points |
 | $a_i$, $b_j$, $c_{ij}$ | the $27$ lines in Schläfli's notation | @sec:cubs-six-points |
-| $s$ | the symmetry that exchanges $a_1$ and $c_{23}$ | @sec:cubs-configuration |
+| $s$ | the symmetry that exchanges $a_1$ and $c_{23}$, and five more pairs (@eq:cubs-exchange) | @sec:cubs-configuration |
