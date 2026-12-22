@@ -32,7 +32,7 @@ Khi học xong cuốn sách, bạn có thể:
 - quyết định một cấu xạ có afin, hữu hạn, tựa hữu hạn, kiểu hữu hạn, tách hay riêng hay không;
 - dùng các tiêu chuẩn định giá, và mở rộng một điểm trên một trường thành một điểm trên một vành định giá;
 - dựng Proj của một vành phân bậc, và chứng minh rằng một cấu xạ xạ ảnh là riêng;
-- đi lại giữa các môđun và các bó tựa nhất quán, và giữa các môđun phân bậc và các bó trên không gian xạ ảnh;
+- đi lại giữa các môđun và các bó tựa mạch lạc, và giữa các môđun phân bậc và các bó trên không gian xạ ảnh;
 - tính các nhóm lớp và các nhóm Picard, và biến một phân thớ đường cùng các lát cắt thành một cấu xạ đến $\mathbb{P}^n$;
 - tính các vi phân, và quyết định một cấu xạ có trơn hay étale hay không;
 - nhận ra các họ phẳng, và tính giới hạn phẳng của một họ bằng một cơ sở Gröbner;
@@ -61,7 +61,7 @@ Mỗi chương có cùng các phần.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng.
 4. Các mục. Một ý tưởng mới được thấy lần đầu trong một ví dụ với các con số. Sau đó là các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Một định nghĩa về một tính chất của cấu xạ đi cùng một phép thử trên các mảnh afin, một ví dụ, và một cấu xạ không có tính chất đó. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
 5. Thuật toán. Mỗi chương đưa ra các thuật toán với chương trình trong ngôn ngữ Go. Ví dụ là các thớ của một phương trình trên các số nguyên tố, các rút gọn của một điểm hữu tỉ, iđêan của một giới hạn phẳng và các điểm của một đa tạp Grassmann trên một trường hữu hạn. Các chương trình nằm trong thư mục `examples/G13` của mã nguồn cuốn sách, với các phép kiểm thử đối chiếu các con số của chúng.
-6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có lược đồ, tích thớ, các tiêu chuẩn định giá, bó tựa nhất quán và cấu xạ phẳng. Mỗi chương nối các định lý của nó với Mathlib khi chúng có ở đó, và nói định lý nào không có. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
+6. Lean. Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh. Thư viện Mathlib của nó có lược đồ, tích thớ, các tiêu chuẩn định giá, bó tựa mạch lạc và cấu xạ phẳng. Mỗi chương nối các định lý của nó với Mathlib khi chúng có ở đó, và nói định lý nào không có. Mỗi chương có một bài tập bằng Lean. F1, Chương 12 dạy cách đọc Lean.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, với đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, chúng đi đến đâu trong toán học sau này, và các sách khác.
 9. Một bản tóm tắt.
@@ -108,7 +108,7 @@ Phần I, các Chương 1 đến 3, là về bó, vành và lược đồ. Chư�
 
 Phần II, các Chương 4 đến 7, là về các cấu xạ, và nó chứa cột mốc. Chương 4 dựng các tích thớ, và cùng với chúng là phép rút gọn modulo một số nguyên tố, phép mở rộng trường và các thớ của một cấu xạ. Chương 5 phân loại các cấu xạ theo các thớ và ảnh của chúng, và nghiên cứu số chiều và phép chuẩn hóa. Chương 6 định nghĩa các cấu xạ tách và các cấu xạ riêng, và chứng minh rằng có thể kiểm tra cả hai trên các vành định giá. Chương 7 dựng một lược đồ từ một vành phân bậc, chứng minh cột mốc và nổ một lược đồ con đóng.
 
-Phần III, các Chương 8 và 9, là về các bó môđun. Chương 8 cho thấy các bó tựa nhất quán đối với lược đồ cũng như các môđun đối với vành, và chứng minh rằng một bó nhất quán trên không gian xạ ảnh có đủ lát cắt sau một phép xoắn. Chương 9 nghiên cứu các bó hạng 1. Chúng hợp nhất các lớp iđêan của số học với các ước của hình học, và chúng mô tả mọi ánh xạ đến không gian xạ ảnh.
+Phần III, các Chương 8 và 9, là về các bó môđun. Chương 8 cho thấy các bó tựa mạch lạc đối với lược đồ cũng như các môđun đối với vành, và chứng minh rằng một bó mạch lạc trên không gian xạ ảnh có đủ lát cắt sau một phép xoắn. Chương 9 nghiên cứu các bó hạng 1. Chúng hợp nhất các lớp iđêan của số học với các ước của hình học, và chúng mô tả mọi ánh xạ đến không gian xạ ảnh.
 
 Phần IV, các Chương 10 đến 12, là về các họ và các hàm tử. Chương 10 định nghĩa đạo hàm không cần giới hạn và tìm xem những cấu xạ nào là trơn. Chương 11 nói những họ lược đồ nào là họ tốt, và dựng lại các đối tượng trên một trường nhỏ từ các đối tượng trên một trường lớn hơn. Chương 12 mô tả một lược đồ bằng các điểm của nó trong mọi vành, và dùng điều này để dựng các đa tạp Grassmann, các lược đồ nhóm và các không gian tiếp xúc.
 
