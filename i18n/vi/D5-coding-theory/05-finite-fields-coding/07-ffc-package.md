@@ -1,7 +1,7 @@
 ---
 title: "Gói gf"
 source: content/D5-coding-theory/05-finite-fields-coding/07-ffc-package.md
-source_hash: "dbdf6525"
+source_hash: "716aaeb0"
 translator: agent
 reviewed_by: ""
 ---
