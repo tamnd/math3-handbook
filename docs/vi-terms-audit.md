@@ -3711,7 +3711,7 @@ N11 fixed these words from its plan, before its chapters. The words of N7, N8 an
 | Sobolev exponent; embedding; Riesz potential | số mũ Sobolev; phép nhúng; thế vị Riesz |
 | X inequality (Morrey, Poincaré-Wirtinger, Korn, Gårding, ...) | bất đẳng thức X, with no của |
 | uniformly elliptic; elliptic system | eliptic đều; hệ eliptic |
-| divergence form; nondivergence form | dạng phân kỳ; dạng không phân kỳ |
+| divergence form; nondivergence form | dạng divergence; dạng không divergence, as định lý divergence; phân kỳ stays for series |
 | negative Sobolev space; dual space | không gian Sobolev cấp âm; không gian đối ngẫu |
 | transmission condition; natural boundary condition | điều kiện truyền qua; điều kiện biên tự nhiên |
 | finite element method; biharmonic equation | phương pháp phần tử hữu hạn; phương trình song điều hòa |
@@ -3724,7 +3724,7 @@ N11 fixed these words from its plan, before its chapters. The words of N7, N8 an
 | method of moving planes; Bernstein's gradient method; monotone iteration | phương pháp mặt phẳng di động; phương pháp gradient Bernstein; phép lặp đơn điệu |
 | Hölder space; Campanato's characterization | không gian Hölder; cách đặc trưng Campanato |
 | a priori estimate; Schauder estimate | ước lượng tiên nghiệm; ước lượng Schauder |
-| freezing the coefficients; method of continuity; bootstrapping | đóng băng hệ số; phương pháp liên tục; lập luận bootstrap |
+| freezing the coefficients; method of continuity; bootstrapping | đóng băng hệ số; phương pháp liên tục; lập luận bootstrap (at the first use explained as nâng dần tính chính quy) |
 | stopping cubes; dyadic cube | các hình lập phương dừng; hình lập phương nhị phân |
 | reverse Hölder inequality; weak Harnack inequality | bất đẳng thức Hölder ngược; bất đẳng thức Harnack yếu |
 | principal eigenvalue; Neumann eigenvalue; nodal domain | trị riêng chính; trị riêng Neumann; miền nút, as tập nút in N9 |
@@ -3749,7 +3749,7 @@ T3 fixed these words from its plan, before its chapters. The words of T1, T2 and
 | critical strip; critical line | dải tới hạn; đường tới hạn |
 | trivial zero; nontrivial zero; exceptional zero | không điểm tầm thường; không điểm không tầm thường; không điểm ngoại lệ |
 | zero-free region; zero density estimate; density hypothesis | miền không chứa không điểm; ước lượng mật độ không điểm; giả thuyết mật độ |
-| convexity bound; subconvexity bound | cận theo tính lồi; cận tốt hơn cận theo tính lồi |
+| convexity bound; subconvexity bound | cận theo tính lồi; cận dưới mức lồi (explained at its first use) |
 | generalized Riemann hypothesis; Lindelöf hypothesis | giả thuyết Riemann tổng quát, as in T1; giả thuyết Lindelöf |
 | Riemann's xi function; argument function S(T) | hàm xi Riemann; hàm acgumen S(T) |
 | logarithmic integral; periodic Bernoulli function | tích phân lôgarit; hàm Bernoulli tuần hoàn |
@@ -3759,9 +3759,9 @@ T3 fixed these words from its plan, before its chapters. The words of T1, T2 and
 | conductor of a character; root number of a character | dẫn tử của đặc trưng, as in T2 (the conductor of an elliptic curve is độ dẫn); số gốc của đặc trưng |
 | prime number theorem for arithmetic progressions; prime number race | định lý số nguyên tố cho cấp số cộng; cuộc đua số nguyên tố |
 | explicit formula; Perron's formula; Mellin inversion | công thức tường minh; công thức Perron; phép nghịch đảo Mellin |
-| effective, ineffective constant | hằng số tính được, hằng số không tính được |
+| effective, ineffective constant | hằng số hữu hiệu, hằng số không hữu hiệu; tính được stays for computability |
 | exponential sum; type I sum; type II sum | tổng mũ, as in N8 and N10; tổng loại I; tổng loại II |
 | Weyl differencing; Vaughan's identity | phép lấy hiệu Weyl; đồng nhất thức Vaughan |
 | large sieve inequality; large sieve for characters | bất đẳng thức sàng lớn; sàng lớn cho đặc trưng |
-| well-spaced points; Dirichlet polynomial | các điểm tách nhau; đa thức Dirichlet |
+| well-spaced points; Dirichlet polynomial | các điểm tách nhau (the definition says the distance $\delta$); đa thức Dirichlet |
 | level of distribution; modulus, moduli | mức phân bố; môđun |
