@@ -2,7 +2,7 @@
 title: Root systems
 ---
 
-Take a finite set of vectors in the plane, and let each vector have a mirror: the line through $0$ orthogonal to it. Suppose that each mirror sends the set to itself, and that the differences between a vector and its images are integer multiples of the vectors. How many such sets are there? Up to a change of scale there are four (@fig:rsys-opening).
+Take a finite set of vectors in the plane, and let each vector have a mirror: the line through $0$ orthogonal to it. Suppose that each mirror sends the set to itself, and that it moves every vector of the set by an integer multiple of the vector to which it belongs. Suppose also that the set is not contained in one line, and that a line through $0$ contains at most two of the vectors. How many such sets are there? There are four, up to linear maps that keep these integers (@fig:rsys-opening).
 
 ::: figure fig:rsys-opening {fig=a9-rsys-opening width=1}
 The four root systems of rank $2$: (a) $A_1 \times A_1$ with $4$ roots, (b) $A_2$ with $6$, (c) $B_2$ with $8$, (d) $G_2$ with $12$. Long roots are drawn in ink, and short roots in color.
