@@ -97,7 +97,7 @@ $$ x_0 = \frac{1}{1 + \varepsilon} \, w + \frac{\varepsilon}{1 + \varepsilon} \,
 là một điểm của đoạn thẳng từ $c$ đến $w$, khác $w$. Theo @lem:cvxs-segment nó sẽ là một điểm trong của $C$. Vậy có các điểm $y_k \notin \overline{C}$ với $y_k \to x_0$. Bao đóng là đóng và lồi, và @thm:cvxs-separation cho $a_k \ne 0$ với $\langle a_k, z \rangle < \langle a_k, y_k \rangle$ với mọi $z \in \overline{C}$. Co giãn để $\lVert a_k \rVert = 1$. Theo @thm:bolzano-weierstrass-rn một dãy con của các $a_k$ hội tụ đến một $a$ nào đó với $\lVert a \rVert = 1$. Ở giới hạn, $\langle a, z \rangle \le \langle a, x_0 \rangle$ với mọi $z \in C$.
 :::
 
-Một siêu phẳng tựa có thể chạm tập dọc theo cả một mặt, như một mặt của hình lập phương. Từ định lý siêu phẳng tựa ta có sự tách của hai tập lồi rời nhau bất kỳ, không chặt và không cần điều kiện đóng nào.
+Một siêu phẳng tựa có thể chạm tập dọc theo cả một mặt, như một mặt của hình lập phương. Từ định lý siêu phẳng tựa ta có sự tách của hai tập lồi rời nhau bất kỳ, không ngặt và không cần điều kiện đóng nào.
 
 ::: proposition prop:cvxs-disjoint-separation (Tách hai tập lồi rời nhau)
 Cho $C_1, C_2 \subseteq \mathbb{R}^n$ khác rỗng, lồi và rời nhau. Khi đó có $a \ne 0$ với
