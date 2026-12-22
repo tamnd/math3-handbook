@@ -1,7 +1,7 @@
 ---
 title: Lớp một và lớp hai
 source: content/D3-graph-theory/06-edge-coloring/04-ecol-classes.md
-source_hash: "45fcac3d"
+source_hash: "6af33fe2"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Một đồ thị $G$ có $n$ đỉnh và $m$ cạnh là một **đồ thị qu�
 
 Một đồ thị quá đầy có một số lẻ đỉnh, vì khi $n$ chẵn tổng các bậc cho $2m \le \Delta n$.
 
-::: theorem thm:ecol-overfull (Đồ thị quá đầy thuộc lớp hai)
+::: theorem thm:ecol-overfull (Đồ thị quá đầy thuộc lớp hai) {lean="none: needs the chromatic index and a count of color classes; the proof is long"}
 Cho $G$ là một đồ thị đơn. Nếu $G$ có một đồ thị con quá đầy $H$ với $\Delta(H) = \Delta(G)$, thì $G$ thuộc lớp hai. Nói riêng, mọi đồ thị chính quy có một số lẻ đỉnh đều thuộc lớp hai.
 :::
 
@@ -50,7 +50,7 @@ Nhiều đồ thị lớp hai là quá đầy hoặc chứa một đồ thị co
 
 Chương 3 đã hứa rằng đồ thị Petersen không có phân tích 1-nhân tử. Một đồ thị bậc ba thuộc lớp một khi và chỉ khi nó có một phân tích 1-nhân tử.
 
-::: theorem thm:ecol-petersen-class-two (Đồ thị Petersen thuộc lớp hai)
+::: theorem thm:ecol-petersen-class-two (Đồ thị Petersen thuộc lớp hai) {lean="none: D1 has the Petersen graph, but a check of all edge colorings with three colors by decide is too slow"}
 Đồ thị Petersen $P$ có $\chi'(P) = 4$.
 :::
 
@@ -77,7 +77,7 @@ Một **snark** là một đồ thị bậc ba không có cầu và thuộc lớ
 
 Theo @sec:ecol-tait, định lý bốn màu nói rằng không snark nào là phẳng. Snark cũng khó nhận ra.
 
-::: theorem thm:ecol-holyer (Holyer)
+::: theorem thm:ecol-holyer (Holyer) {lean="none: NP-completeness needs a model of computation and reductions, which Mathlib does not have"}
 Bài toán quyết định một đồ thị bậc ba có một cách tô màu cạnh bằng ba màu hay không là NP-đầy đủ.
 :::
 

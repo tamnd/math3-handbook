@@ -1,7 +1,7 @@
 ---
 title: Đa thức sắc độ
 source: content/D3-graph-theory/05-vertex-coloring/06-vcol-chromatic-polynomial.md
-source_hash: "0b92c75e"
+source_hash: "8753db6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ $$ P(C_4, k) = k (k - 1)^3 - k (k - 1)(k - 2) = k (k - 1)(k^2 - 3k + 3) = k^4 - 
 Với $k = 2$ công thức này cho hai cách tô màu luân phiên quanh chu trình.
 :::
 
-::: proposition prop:vcol-tree-polynomial (Cây và chu trình)
+::: proposition prop:vcol-tree-polynomial (Cây và chu trình) {lean="none: Mathlib has no chromatic polynomial, and the D3 count of colorings is a number, not a polynomial"}
 Mọi cây $T$ có $n$ đỉnh đều có $P(T, k) = k (k - 1)^{n-1}$. Với $n \ge 3$, chu trình $C_n$ có
 $$ P(C_n, k) = (k - 1)^n + (-1)^n (k - 1) . $$ {#eq:vcol-cycle-polynomial}
 :::
@@ -63,7 +63,7 @@ Các đồ thị khác nhau có thể có cùng một đa thức: mọi cây có
 
 ## Các hệ số
 
-::: proposition prop:vcol-polynomial-coefficients (Các hệ số)
+::: proposition prop:vcol-polynomial-coefficients (Các hệ số) {lean="none: Mathlib has no chromatic polynomial, so its coefficients are not available"}
 Cho $G$ có $n \ge 1$ đỉnh và $m$ cạnh, và viết $P(G, k) = \sum_{i=0}^{n} c_i k^i$. Khi đó:
 
 1. $c_n = 1$ và $c_{n-1} = -m$;
@@ -81,7 +81,7 @@ Vậy đa thức sắc độ không có nghiệm âm. Với $x < 0$, mọi số 
 
 Giá trị tại $-1$ cũng đếm một thứ. Một phép định hướng của $G$ là [không chu trình]{.idx} nếu nó không có chu trình có hướng nào.
 
-::: theorem thm:vcol-stanley (Định lý Stanley)
+::: theorem thm:vcol-stanley (Định lý Stanley) {lean="none: needs the chromatic polynomial at a negative value and acyclic orientations, which Mathlib does not have"}
 Với mọi đồ thị $G$ có $n$ đỉnh, $(-1)^n P(G, -1)$ là số phép định hướng không chu trình của $G$.
 :::
 

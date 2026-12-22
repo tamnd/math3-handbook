@@ -10,7 +10,7 @@ A set $K$ is a kernel exactly when each vertex $v$ satisfies the rule
 $$ v \in K \iff \text{no arc goes from } v \text{ into } K . $$ {#eq:dig-kernel-rule}
 Indeed, the direction from left to right says that $K$ is independent, and the other direction says that each vertex outside $K$ has an arc into $K$.
 
-::: proposition prop:dig-acyclic-kernel (Acyclic graphs have one kernel)
+::: proposition prop:dig-acyclic-kernel (Acyclic graphs have one kernel) {lean="none: the Digraph library of Mathlib has no kernels and no cycles"}
 Every directed acyclic graph has exactly one kernel.
 :::
 
@@ -20,7 +20,7 @@ Take a topological order $v_1, \dots, v_n$ by @thm:dig-topological-order, so eve
 
 In particular each sink lies in the kernel. The function `AcyclicKernel` in `examples/D3/digraph` follows the proof. M. Richardson extended the existence part to a much larger class in 1953 [@richardson1953]. We state his theorem without proof. @exr:dig-richardson-strong proves the case of a strong graph.
 
-::: theorem thm:dig-richardson (Richardson's theorem)
+::: theorem thm:dig-richardson (Richardson's theorem) {lean="none: Richardson's theorem is not in Mathlib; the proof is long"}
 Every directed graph with no directed cycle of odd length has a kernel.
 :::
 
@@ -39,7 +39,7 @@ A **semi-kernel** of a directed graph $D$ is an independent set $S$ such that ev
 
 Every kernel is a semi-kernel. Chvátal and Lovász used the arcs the other way round, with paths from $S$ to the other vertices. The two forms are the same theorem, applied to $D$ and to $D$ with all arcs reversed.
 
-::: theorem thm:dig-semi-kernel (Chvátal and Lovász)
+::: theorem thm:dig-semi-kernel (Chvátal and Lovász) {lean="none: Mathlib has no semi-kernels; the proof is long"}
 Every directed graph has a semi-kernel.
 :::
 

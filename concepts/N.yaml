@@ -9909,6 +9909,76 @@
   home: N9/07-separation-eigenfunctions/08-psv-weyl
   prerequisites: [domain-monotonicity, dirichlet-eigenvalue]
   mathlib: none
+- id: forward-fundamental-solution
+  term:
+    en: forward fundamental solution
+    vi: nghiệm cơ bản tiến
+  forms:
+    en: [forward fundamental solutions]
+    vi: [các nghiệm cơ bản tiến]
+  home: N9/11-fourier-fundamental/02-pfs-heat
+  prerequisites: [pde-fundamental-solution]
+  mathlib: none
+- id: helmholtz-equation
+  term:
+    en: Helmholtz equation
+    vi: phương trình Helmholtz
+  forms:
+    en: [Helmholtz equations]
+    vi: [các phương trình Helmholtz]
+  home: N9/11-fourier-fundamental/04-pfs-helmholtz
+  prerequisites: [wave-equation]
+  mathlib: none
+- id: sommerfeld-radiation-condition
+  term:
+    en: "Sommerfeld's radiation condition"
+    vi: điều kiện bức xạ Sommerfeld
+  forms:
+    en: ["Sommerfeld's condition", radiation condition]
+    vi: [điều kiện Sommerfeld, điều kiện bức xạ]
+  home: N9/11-fourier-fundamental/04-pfs-helmholtz
+  prerequisites: [helmholtz-equation]
+  mathlib: none
+- id: malgrange-ehrenpreis-theorem
+  term:
+    en: Malgrange-Ehrenpreis theorem
+    vi: định lý Malgrange-Ehrenpreis
+  forms:
+    en: [theorem of Malgrange and Ehrenpreis]
+    vi: [định lý của Malgrange và Ehrenpreis]
+  home: N9/11-fourier-fundamental/05-pfs-malgrange
+  prerequisites: [pde-fundamental-solution]
+  mathlib: none
+- id: hypoelliptic-operator
+  term:
+    en: hypoelliptic operator
+    vi: toán tử hypoelliptic
+  forms:
+    en: [hypoelliptic, hypoelliptic operators]
+    vi: [hypoelliptic]
+  home: N9/11-fourier-fundamental/06-pfs-regularity
+  prerequisites: [pde-fundamental-solution]
+  mathlib: none
+- id: dispersion-relation
+  term:
+    en: dispersion relation
+    vi: hệ thức tán sắc
+  forms:
+    en: [dispersion relations]
+    vi: [các hệ thức tán sắc]
+  home: N9/11-fourier-fundamental/07-pfs-dispersion
+  prerequisites: []
+  mathlib: none
+- id: klein-gordon-equation
+  term:
+    en: Klein-Gordon equation
+    vi: phương trình Klein-Gordon
+  forms:
+    en: [Klein-Gordon]
+    vi: [Klein-Gordon]
+  home: N9/11-fourier-fundamental/07-pfs-dispersion
+  prerequisites: [wave-equation, dispersion-relation]
+  mathlib: none
 # N9 Partial Differential Equations, Chapter 10: Conservation laws, shocks and entropy solutions.
 - id: scalar-conservation-law
   term:

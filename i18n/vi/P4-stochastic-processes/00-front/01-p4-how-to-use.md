@@ -1,15 +1,15 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P4-stochastic-processes/00-front/01-p4-how-to-use.md
-source_hash: "6ea6becb"
+source_hash: "d705a852"
 translator: agent
 reviewed_by: ""
 ---
 
-Lấy một đồng xu cân đối, bước lên một bước mỗi lần được mặt ngửa và bước xuống một bước mỗi lần được mặt sấp. Sau một triệu bước, thu nhỏ thời gian một triệu lần và không gian một nghìn lần. Quỹ đạo bạn thấy trông giống quỹ đạo của các hạt từ hạt phấn hoa trong nước. Thay đồng xu bằng các bước có phân phối bất kỳ với trung bình 0 và phương sai 1, và giới hạn vẫn có cùng phân phối. Giới hạn này là chuyển động Brown, và định lý nói điều đó là nguyên lý bất biến Donsker, cột mốc của cuốn sách này. Một quá trình ngẫu nhiên là một đại lượng ngẫu nhiên thay đổi theo thời gian: thời tiết của từng ngày, số khách trong một hàng đợi, quy mô của một dòng họ, hay vị trí của một hạt. Cuốn sách này dựng các quá trình chính, chứng minh các quy luật dài hạn của chúng, và kết thúc với chuyển động Brown, quá trình mà mọi bước ngẫu nhiên đều trông giống khi nhìn từ xa. @fig:p4-chapter-graph cho thấy mười ba chương của cuốn sách và cách chúng phụ thuộc vào nhau.
+Lấy một đồng xu cân đối, bước lên một bước mỗi lần được mặt ngửa và bước xuống một bước mỗi lần được mặt sấp. Sau một triệu bước, thu nhỏ thời gian một triệu lần và không gian một nghìn lần. Quỹ đạo bạn thấy trông giống quỹ đạo của các hạt từ hạt phấn hoa trong nước. Thay đồng xu bằng các bước có phân phối bất kỳ với trung bình 0 và phương sai 1, và giới hạn vẫn có cùng phân phối. Giới hạn này là chuyển động Brown, và định lý nói điều đó là nguyên lý bất biến Donsker, cột mốc của cuốn sách này. Một quá trình ngẫu nhiên là một đại lượng ngẫu nhiên thay đổi theo thời gian: thời tiết của từng ngày, số khách trong một hàng đợi, quy mô của một dòng họ, hay vị trí của một hạt. Cuốn sách này dựng các quá trình chính, chứng minh các quy luật dài hạn của chúng, và kết thúc với chuyển động Brown, quá trình mà mọi bước ngẫu nhiên có trung bình 0 và phương sai hữu hạn đều trông giống khi nhìn từ xa. @fig:p4-chapter-graph cho thấy mười ba chương của cuốn sách và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:p4-chapter-graph {fig=p4-front-chapter-graph width=0.95}
-Mười ba chương của cuốn sách trong năm phần, với tên ngắn. Mỗi khung ghi tên phần của nó, và các khung của cùng một phần có cùng một màu. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mọi chương mà từ đó có một đường đi theo các mũi tên đến nó, và một mũi tên suy ra được từ một đường đi như vậy thì không được vẽ. Một mũi tên nét đứt nói rằng chương thứ hai chỉ dùng một phần của chương thứ nhất. Chương 10 chỉ dùng các Mục 9.4 đến 9.6 của Chương 9, và Chương 12 chỉ dùng các Mục 11.2 và 11.7 của Chương 11. Chương 13 dùng toàn bộ Chương 11, nên mũi tên từ Chương 11 đến nó được vẽ, dù một đường đi qua Chương 12 cũng nối hai chương này.
+Mười ba chương của cuốn sách trong năm phần, với tên ngắn. Mỗi khung ghi tên phần của nó, và các khung của cùng một phần có cùng một màu. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mọi chương mà từ đó có một đường đi theo các mũi tên đến nó, và một mũi tên suy ra được từ một đường đi như vậy thì không được vẽ. Một mũi tên nét đứt nói rằng chương thứ hai chỉ dùng một phần của chương thứ nhất. Chương 10 chỉ dùng các Mục 9.4 đến 9.6 của Chương 9, và Chương 12 chỉ dùng các Mục 11.2 và 11.7 của Chương 11. Chương 13 chỉ dùng các Mục 11.4 và 11.7. Chương 12 không dùng Mục 11.4, nên mũi tên từ Chương 11 đến Chương 13 được vẽ, dù một đường đi qua Chương 12 cũng nối hai chương này.
 :::
 
 ## Vì sao nên đọc

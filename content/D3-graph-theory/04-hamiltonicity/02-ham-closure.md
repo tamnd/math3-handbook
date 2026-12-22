@@ -8,7 +8,7 @@ The proof of Ore's theorem adds edges until the graph is about to become Hamilto
 
 The crossing lemma gives more than Ore's theorem. It says that one edge between two vertices with a large degree sum does not matter.
 
-::: theorem thm:ham-closure (Bondy and Chvátal)
+::: theorem thm:ham-closure (Bondy and Chvátal) {lean="none: rests on the crossing lemma"}
 Let $G$ have $n \ge 3$ vertices, and let $u$ and $v$ be two vertices that are not adjacent, with $\deg(u) + \deg(v) \ge n$. Then $G$ is Hamiltonian if and only if $G + uv$ is Hamiltonian.
 :::
 
@@ -27,7 +27,7 @@ Let $G$ have $n$ vertices. Add an edge $uv$ between two vertices that are not ad
 
 The definition depends on a choice of the order of the edges. The next proposition shows that the result does not.
 
-::: proposition prop:ham-closure-unique (The closure is well defined)
+::: proposition prop:ham-closure-unique (The closure is well defined) {lean="none: Mathlib has no Hamiltonian closure; the proof that it is unique is long"}
 Every order of adding edges gives the same graph $\operatorname{cl}(G)$.
 :::
 
@@ -37,7 +37,7 @@ Let two orders add the edges $e_1, \dots, e_r$ and $f_1, \dots, f_s$, and let $G
 
 Each step adds an edge with the condition of @thm:ham-closure, so the theorem passes along the whole chain.
 
-::: corollary cor:ham-dirac-again (Closure criterion)
+::: corollary cor:ham-dirac-again (Closure criterion) {lean="none: rests on thm:ham-closure"}
 A graph $G$ with $n \ge 3$ vertices is Hamiltonian if and only if $\operatorname{cl}(G)$ is Hamiltonian. In particular, $G$ is Hamiltonian if $\operatorname{cl}(G) = K_n$.
 :::
 
@@ -83,7 +83,7 @@ A pass takes time proportional to $n^2$, and each pass except the last adds an e
 
 Ore's condition looks at pairs of vertices. Chvátal found a condition that looks only at the list of degrees [@chvatal1972b]. Sort the degrees of $G$ as $d_1 \le d_2 \le \dots \le d_n$.
 
-::: theorem thm:ham-chvatal-degree (Chvátal's theorem)
+::: theorem thm:ham-chvatal-degree (Chvátal's theorem) {lean="none: rests on the closure theorem and a long count of degrees"}
 Let $G$ have $n \ge 3$ vertices and degrees $d_1 \le \dots \le d_n$. Suppose that for every $i$ with $1 \le i < n/2$,
 $$ d_i \le i \implies d_{n-i} \ge n - i . $$
 Then $G$ is Hamiltonian.
@@ -123,7 +123,7 @@ The test confirms that the closure of every graph that passes `Chvatal` is compl
 
 Chvátal's condition is the best possible of its kind. If a sequence fails it, some graph whose degrees are at least as large term by term is not Hamiltonian [@chvatal1972b]. An earlier condition of Pósa [@posa1962] is a special case.
 
-::: corollary cor:ham-posa (Pósa's theorem)
+::: corollary cor:ham-posa (Pósa's theorem) {lean="none: rests on Chvátal's theorem"}
 Let $G$ have $n \ge 3$ vertices. Suppose that for every $k$ with $1 \le k < (n - 1)/2$, fewer than $k$ vertices have degree at most $k$, and that at most $(n - 1)/2$ vertices have degree at most $(n - 1)/2$. Then $G$ is Hamiltonian.
 :::
 

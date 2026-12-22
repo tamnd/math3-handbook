@@ -40,7 +40,7 @@ The Petersen graph with the five branch sets of a $K_5$ minor, one color for eac
 
 A family of graphs is **minor-closed** if it contains every minor of each of its graphs.
 
-::: theorem thm:kur-minor-closed (Planar graphs are minor-closed)
+::: theorem thm:kur-minor-closed (Planar graphs are minor-closed) {lean="none: needs graph minors and planarity, which Mathlib does not have"}
 Every minor of a planar graph is planar.
 :::
 
@@ -50,7 +50,7 @@ A drawing of $G$ contains a drawing of $G - v$ and of $G - e$. So by the remark 
 
 For two graphs with maximum degree 3 the two notions agree. The proof uses the following lemma on three vertices in a connected graph.
 
-::: lemma lem:kur-tripod (Three vertices in a connected graph)
+::: lemma lem:kur-tripod (Three vertices in a connected graph) {lean="none: Mathlib has no internally disjoint paths; the proof is long"}
 Let $D$ be a connected graph and $a, b, c$ vertices of $D$. Then $D$ has a vertex $z$ and three paths from $z$ to $a$, $b$ and $c$ that meet only at $z$. A path may have length 0.
 :::
 
@@ -58,7 +58,7 @@ Let $D$ be a connected graph and $a, b, c$ vertices of $D$. Then $D$ has a verte
 Take a path $P$ from $a$ to $b$ in $D$, and a shortest path $Q$ from $c$ to a vertex of $P$. Let $z$ be the end of $Q$ on $P$. The two parts of $P$ from $z$ to $a$ and to $b$, and $Q$ from $z$ to $c$, meet only at $z$, since $Q$ has only $z$ on $P$.
 :::
 
-::: theorem thm:kur-k5-k33-minor (Minors and subdivisions of the Kuratowski graphs)
+::: theorem thm:kur-k5-k33-minor (Minors and subdivisions of the Kuratowski graphs) {lean="none: needs graph minors and subdivisions, which Mathlib does not have"}
 1. If $K_{3,3}$ is a minor of $G$, then $G$ has a subdivision of $K_{3,3}$.
 2. If $K_5$ is a minor of $G$, then $G$ has a subdivision of $K_5$ or of $K_{3,3}$.
 
@@ -75,7 +75,7 @@ Otherwise some $V_v$ is not a star, and $y \ne z$ lies on one of the three paths
 The last claim follows, since a Kuratowski subgraph gives a minor by the remarks above.
 :::
 
-::: lemma lem:kur-contraction (Contraction keeps Kuratowski subgraphs)
+::: lemma lem:kur-contraction (Contraction keeps Kuratowski subgraphs) {lean="none: needs edge contraction and subdivisions, which Mathlib does not have"}
 If $G/e$ has a Kuratowski subgraph, then so does $G$.
 :::
 

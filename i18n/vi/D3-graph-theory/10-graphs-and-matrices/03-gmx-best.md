@@ -1,7 +1,7 @@
 ---
 title: Cây có hướng về gốc và chu trình Euler
 source: content/D3-graph-theory/10-graphs-and-matrices/03-gmx-best.md
-source_hash: "31550639"
+source_hash: "19e0bb09"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Từ mỗi đỉnh $v \ne r$, các cung của $T$ cho một đường đi có h�
 
 Ma trận Laplace bậc ra của $D$ là $L^{+} = D^{+} - A$. Ở đây $A$ đếm các cung từ $i$ tới $j$ với $i \ne j$, và $D^{+}$ là ma trận đường chéo của các bậc ra, cả hai đều không tính khuyên. Mỗi hàng của $L^{+}$ có tổng bằng 0, nhưng $L^{+}$ không nhất thiết đối xứng. Đặt $L^{+}_r$ là $L^{+}$ sau khi xóa hàng và cột của $r$.
 
-::: theorem thm:gmx-directed-matrix-tree (Định lý ma trận-cây cho đồ thị có hướng)
+::: theorem thm:gmx-directed-matrix-tree (Định lý ma trận-cây cho đồ thị có hướng) {lean="none: the matrix-tree theorem for directed graphs is not in Mathlib; the proof is long"}
 Với mỗi đỉnh $r$ của một đồ thị có hướng $D$, $\tau_r(D) = \det L^{+}_r$.
 :::
 
@@ -47,7 +47,7 @@ Bên trái: một đồ thị có hướng trên $r, 1, 2, 3$ và ma trận $L^{
 
 Cho $D$ là một đồ thị có hướng có đồ thị nền liên thông, với $\deg^{+}(v) = \deg^{-}(v)$ tại mỗi đỉnh, như trong @thm:dig-euler-directed. Ở đây một khuyên được tính trong cả hai bậc. Ta đếm các chu trình Euler của $D$ như các dãy cung vòng quanh. Vậy hai chu trình là một nếu chu trình này là một phép xoay vòng của chu trình kia. Đặt $\operatorname{ec}(D)$ là số các chu trình đó. **Định lý BEST** được đặt theo tên N. G. de Bruijn, T. van Aardenne-Ehrenfest, C. A. B. Smith và W. T. Tutte [@vanaardenne1951; @smith1941].
 
-::: theorem thm:gmx-best (Định lý BEST)
+::: theorem thm:gmx-best (Định lý BEST) {lean="none: the BEST theorem is not in Mathlib, and it needs Euler circuits of directed graphs"}
 Cho $D$ là một đồ thị có hướng như trên. Khi đó với mỗi đỉnh $r$,
 $$ \operatorname{ec}(D) = \tau_r(D) \prod_{v} \big(\deg^{+}(v) - 1\big)! . $$ {#eq:gmx-best}
 :::
@@ -72,7 +72,7 @@ Cho $T$ và các thứ tự, bắt đầu bằng $e_0$, và tại mỗi đỉnh 
 
 Một chu trình Euler của đồ thị de Bruijn $B(k, n)$ trong @def:dig-de-bruijn-graph cho một dãy de Bruijn, và mỗi dãy đến từ đúng một chu trình. Vậy số dãy de Bruijn, sai khác một phép xoay vòng, là $\operatorname{ec}(B(k, n))$.
 
-::: proposition prop:gmx-de-bruijn-count (Số dãy de Bruijn)
+::: proposition prop:gmx-de-bruijn-count (Số dãy de Bruijn) {lean="none: rests on the BEST theorem"}
 Với $k \ge 2$ và $n \ge 2$ có đúng $(k!)^{k^{n-1}}/k^n$ dãy de Bruijn ứng với $k$ và $n$, sai khác một phép xoay vòng.
 :::
 

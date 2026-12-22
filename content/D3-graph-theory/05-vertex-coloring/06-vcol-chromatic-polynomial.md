@@ -43,7 +43,7 @@ $$ P(C_4, k) = k (k - 1)^3 - k (k - 1)(k - 2) = k (k - 1)(k^2 - 3k + 3) = k^4 - 
 For $k = 2$ this gives the two colorings that alternate around the cycle.
 :::
 
-::: proposition prop:vcol-tree-polynomial (Trees and cycles)
+::: proposition prop:vcol-tree-polynomial (Trees and cycles) {lean="none: Mathlib has no chromatic polynomial, and the D3 count of colorings is a number, not a polynomial"}
 Every tree $T$ with $n$ vertices has $P(T, k) = k (k - 1)^{n-1}$. For $n \ge 3$, the cycle $C_n$ has
 $$ P(C_n, k) = (k - 1)^n + (-1)^n (k - 1) . $$ {#eq:vcol-cycle-polynomial}
 :::
@@ -59,7 +59,7 @@ Different graphs can have the same polynomial: all trees with $n$ vertices do.
 
 ## The coefficients
 
-::: proposition prop:vcol-polynomial-coefficients (The coefficients)
+::: proposition prop:vcol-polynomial-coefficients (The coefficients) {lean="none: Mathlib has no chromatic polynomial, so its coefficients are not available"}
 Let $G$ have $n \ge 1$ vertices and $m$ edges, and write $P(G, k) = \sum_{i=0}^{n} c_i k^i$. Then:
 
 1. $c_n = 1$ and $c_{n-1} = -m$;
@@ -77,7 +77,7 @@ So the chromatic polynomial has no negative root. For $x < 0$, every term $c_i x
 
 The value at $-1$ also counts something. An orientation of $G$ is [acyclic]{.idx} if it has no directed cycle.
 
-::: theorem thm:vcol-stanley (Stanley's theorem)
+::: theorem thm:vcol-stanley (Stanley's theorem) {lean="none: needs the chromatic polynomial at a negative value and acyclic orientations, which Mathlib does not have"}
 For every graph $G$ with $n$ vertices, $(-1)^n P(G, -1)$ is the number of acyclic orientations of $G$.
 :::
 

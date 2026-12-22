@@ -1,7 +1,7 @@
 ---
 title: Đồ thị dày có đồ thị con liên thông cao
 source: content/D3-graph-theory/01-graph-connectivity/07-kcon-mader.md
-source_hash: "a70d8ce9"
+source_hash: "aeaa9e7b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hai bản sao rời nhau của $K_{100}$ có $\delta = 99$ và $\kappa = 0$, nh�
 
 [Bậc trung bình]{.idx} của một đồ thị có $n$ đỉnh và $m$ cạnh là $2m/n$, theo bổ đề bắt tay (@thm:handshake). Với một đồ thị con $H$ ta viết $n_H$ và $m_H$ cho số đỉnh và số cạnh của nó.
 
-::: theorem thm:kcon-mader (Định lý Mader)
+::: theorem thm:kcon-mader (Định lý Mader) {lean="none: needs the vertex connectivity of subgraphs; the extremal proof is long"}
 Cho $k \ge 1$. Mọi đồ thị $G$ có bậc trung bình ít nhất $4k$ đều có một đồ thị con $(k + 1)$-liên thông $H$ với $m_H/n_H > m/n - k$.
 :::
 

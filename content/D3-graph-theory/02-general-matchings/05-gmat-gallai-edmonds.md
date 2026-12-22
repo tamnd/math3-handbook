@@ -19,7 +19,7 @@ We write $D$, $A$ and $C$ when the graph is clear, and $c(D)$ for the number of 
 The Gallai-Edmonds sets of a graph with eleven vertices. The set $D$ has the triangle $d_1 d_2 d_3$ and the single vertices $d_4$ and $d_5$. The set $A$ is $\{a_1, a_2\}$, and $C$ is the 4-cycle $c_1 c_2 c_3 c_4$.
 :::
 
-::: theorem thm:gmat-gallai-edmonds (Gallai-Edmonds structure theorem)
+::: theorem thm:gmat-gallai-edmonds (Gallai-Edmonds structure theorem) {lean="none: rests on Gallai's lemma and the Tutte-Berge formula; the proof is long"}
 Let $G$ be a graph with $n$ vertices and the sets $D$, $A$ and $C$.
 
 1. Every component of $G[D]$ is factor-critical.
@@ -30,7 +30,7 @@ Let $G$ be a graph with $n$ vertices and the sets $D$, $A$ and $C$.
 
 Here a near-perfect matching of a graph with an odd number of vertices covers all but one vertex. The proof removes the vertices of $A$ one at a time. The next lemma says that this changes neither $D$ nor $C$.
 
-::: lemma lem:gmat-stability (Stability lemma)
+::: lemma lem:gmat-stability (Stability lemma) {lean="none: needs the Gallai-Edmonds sets D, A and C, which are not in Mathlib"}
 Let $a \in A(G)$. Then $\nu(G - a) = \nu(G) - 1$, and
 $$ D(G - a) = D(G), \qquad A(G - a) = A(G) - a, \qquad C(G - a) = C(G) . $$
 :::
