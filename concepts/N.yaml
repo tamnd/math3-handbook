@@ -9386,6 +9386,7 @@
     vi: [các hiệu ứng làm trơn]
   home: N9/05-heat-equation/08-pht-smoothing
   prerequisites: [heat-equation]
+  mathlib: none
 # N9 Partial Differential Equations, Chapter 4
 - id: newtonian-potential
   term:
