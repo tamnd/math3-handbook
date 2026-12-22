@@ -1,0 +1,5 @@
+title: Continuous-time Markov chains and queues
+budget: 30
+concepts: [explosion-time, minimal-chain, yule-process, kolmogorov-backward-equation, kolmogorov-forward-equation, uniformized-chain, mmc-queue, time-reversed-chain, burke-theorem, jackson-network]
+figures: [p4-ctq-opening, p4-ctq-construction, p4-ctq-explosion, p4-ctq-yule, p4-ctq-backward, p4-ctq-ergodic, p4-ctq-mmc, p4-ctq-erlang, p4-ctq-reversal, p4-ctq-jackson]
+sources: [erlang1909, kolmogorov1931b, feller1940, kendall1953, burke1956, jackson1957, norris1997, mathlib2026]

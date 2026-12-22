@@ -2,7 +2,7 @@
 title: Fundamental solutions
 ---
 
-Let $L = \sum_{|\alpha| \le m} a_\alpha \partial^\alpha$ be a differential operator with constant coefficients on $\mathbb{R}^n$, and $P(\xi) = \sum_\alpha a_\alpha (2\pi i \xi)^\alpha$. In N7 a fundamental solution of $L$ is a distribution $E$ with $LE = \delta$, and $u = E * f$ then solves $Lu = f$ for $f \in C_c^\infty(\mathbb{R}^n)$. For a tempered $E$, @prop:tdis-rules and $\hat \delta = 1$ turn the equation into
+Let $L = \sum_{|\alpha| \le m} a_\alpha \partial^\alpha$ be a differential operator with constant coefficients on $\mathbb{R}^n$, and $P(\xi) = \sum_\alpha a_\alpha (2\pi i \xi)^\alpha$. In N7 a fundamental solution of $L$ (@def:lcvx-fundamental) is a distribution $E$ with $LE = \delta$, and $u = E * f$ then solves $Lu = f$ for $f \in C_c^\infty(\mathbb{R}^n)$. For a tempered $E$, @prop:tdis-rules and $\hat \delta = 1$ turn the equation into
 $$ P(\xi) \, \hat E = 1 . $$ {#eq:tdis-division}
 So we have to divide by a polynomial. If $1/P$ is locally integrable and $(1 + |\xi|^2)^{-m} / P$ is integrable for some $m$, then $1/P$ is a tempered distribution, and $\hat E = 1/P$ is a solution. If $1/P$ is not integrable near a zero of $P$, more work is needed.
 
@@ -35,7 +35,7 @@ The kernels $\frac{e^{-r}}{4\pi r}$ of $1 - \Delta$ (solid) and $\frac{1}{4\pi r
 
 Now let $a \to 0$. On $\mathbb{R}^3$ the functions $\frac{1}{4\pi|x|}$ and $\frac{1}{4\pi^2|\xi|^2}$ are locally integrable, since $r^{-1}$ and $r^{-2}$ are integrable near $0$ against $r^2 \, dr$. They bound $E_a$ and $\hat E_a$ from above. By dominated convergence $E_a \to \frac{1}{4\pi|x|}$ and $\hat E_a \to \frac{1}{4\pi^2|\xi|^2}$ in $\mathcal{S}'(\mathbb{R}^3)$. The transform is weak-star continuous (@thm:tdis-isomorphism), so
 $$ \widehat{\frac{1}{4\pi |x|}} = \frac{1}{4\pi^2 |\xi|^2} , \qquad -\Delta \, \frac{1}{4\pi|x|} = \delta \quad \text{on } \mathbb{R}^3 . $$ {#eq:tdis-newton}
-This is the fundamental solution that N7 finds with Gauss's theorem. N7 writes it for $\Delta$, as $\Delta \big( -\frac{1}{4\pi|x|} \big) = \delta$.
+This is the fundamental solution that N7 finds with Gauss's theorem (@thm:lcvx-fundamental-laplace). N7 writes it for $\Delta$, as $\Delta \big( -\frac{1}{4\pi|x|} \big) = \delta$.
 
 The method has two limits. On $\mathbb{R}^2$ and on $\mathbb{R}$ the function $\frac{1}{4\pi^2|\xi|^2}$ is not integrable near $0$, so it is not a distribution by @eq:tdis-function. Fundamental solutions exist, $-\frac{1}{2\pi} \log |x|$ and $-\frac12 |x|$ for $-\Delta$, but the division does not give them. Also, $4\pi^2|\xi|^2$ vanishes at $0$, so the solution on $\mathbb{R}^3$ is not unique. @exr:tdis-liouville shows that two tempered solutions differ by a polynomial.
 
