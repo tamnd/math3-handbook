@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.82pt" height="171.52pt" viewBox="0 0 342.82 171.52">
 <!-- figure t3-anch-real-line from figs/T3/t3-anch-real-line.py, function real_line; fig:anch-real-line -->
-<metadata id="m3-figure">{"name": "t3-anch-real-line", "source": "figs/T3/t3-anch-real-line.py", "function": "real_line", "labels": ["fig:anch-real-line"], "sha256": "1d1c0c36d970dc59941300a72a6d490e1e2ce312a927d097b03a7fa57eed4495", "alt": "Four curves for sigma from 0 to 2. The solid one rises from 0.5 to 0.92, the dashed one from 0.33 to 0.78, and the dotted one from 0 to 0.71. The dash-dotted one falls from 1 to a minimum of about 0.07 near sigma = 0.5 and then rises slowly to about 0.61. Dots mark the heights at sigma = 1: 0.785, 0.605, 0.430 and 0.246."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anch-real-line", "source": "figs/T3/t3-anch-real-line.py", "function": "real_line", "labels": ["fig:anch-real-line"], "sha256": "0cc5d58ce22a923b501503181ffd8380aefcc4bd1284f34b4f6e6f6bc9892f2b", "alt": "Four curves for sigma from 0 to 2. The solid one rises from 0.5 to 0.92, the dashed one from 0.33 to 0.78, and the dotted one from 0 to 0.71. The dash-dotted one falls from 1 to a minimum of about 0.07 near sigma = 0.5 and then rises slowly to about 0.66. Dots mark the heights at sigma = 1: 0.785, 0.605, 0.430 and 0.246."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

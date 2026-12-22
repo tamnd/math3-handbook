@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="96.3pt" viewBox="0 0 377.37 96.3">
 <!-- figure t3-anch-table from figs/T3/t3-anch-table.py, function table; fig:anch-table -->
-<metadata id="m3-figure">{"name": "t3-anch-table", "source": "figs/T3/t3-anch-table.py", "function": "table", "labels": ["fig:anch-table"], "sha256": "7d0b285a75fc12b6ccb2e332885a4a6437cf0b61e46eaa52db6c9f02c7db1ab2", "alt": "Two tables of small circles with four rows each. Left: the values at n = 1 to 5 of the characters modulo 5. In the row chi(2) = i the arrows point right, up, down and left, and a dot stands at n = 5. Right: the values at n = 1 to 8 modulo 8. All arrows point right or left, and dots stand at the even n."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anch-table", "source": "figs/T3/t3-anch-table.py", "function": "table", "labels": ["fig:anch-table"], "sha256": "2ce4f2dc66148bd648701c89f35a78c8966cc6cf3bb1f8da93ab0d548854f657", "alt": "Two tables of small circles with four rows each. Left: the values at n = 1 to 5 of the characters modulo 5. In the row chi(2) = i the arrows point right, up, down and left, and a dot stands at n = 5. Right: the values at n = 1 to 8 modulo 8. All arrows point right or left, and dots stand at the even n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

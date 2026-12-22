@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.26pt" height="143.79pt" viewBox="0 0 358.26 143.79">
 <!-- figure t3-anch-orthogonality from figs/T3/t3-anch-orthogonality.py, function table; fig:anch-orthogonality -->
-<metadata id="m3-figure">{"name": "t3-anch-orthogonality", "source": "figs/T3/t3-anch-orthogonality.py", "function": "table", "labels": ["fig:anch-orthogonality"], "sha256": "12d6388d5002f1cf6878878aa1fb4ac3a550445ec66b8dd9b236ba79d9524f84", "alt": "Left: a table of six rows and six columns of small circles with arrows. In row j the arrow turns by j sixths of a full turn from one column to the next. Right: the row chi_1, the row of the conjugates of chi_3, and under a line the row of their products. The products have three directions at angles of 120 degrees, each of them twice."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anch-orthogonality", "source": "figs/T3/t3-anch-orthogonality.py", "function": "table", "labels": ["fig:anch-orthogonality"], "sha256": "aaeb16b79730c61234b21c5356bf5796fee0c1d607a3bd13b1a457b9b21fc627", "alt": "Left: a table of six rows and six columns of small circles with arrows. In row j the arrow turns by j sixths of a full turn from one column to the next. Right: the row chi_1, the row of the conjugates of chi_3, and under a line the row of their products. The products have three directions at angles of 120 degrees, each of them twice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
