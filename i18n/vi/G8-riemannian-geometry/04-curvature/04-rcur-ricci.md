@@ -59,7 +59,7 @@ Cả hai điều kiện đều cần thiết. Với $n = 2$, giả thiết của
 
 Theo các tính đối xứng 1 và 3, có đúng một ánh xạ tuyến tính $\hat{R} \colon \Lambda^2 T_pM \to \Lambda^2 T_pM$ với
 $$ \langle \hat{R}(x \wedge y), z \wedge w \rangle = R(x, y, w, z) , \qquad \langle x \wedge y, z \wedge w \rangle = \langle x, z \rangle \langle y, w \rangle - \langle x, w \rangle \langle y, z \rangle . $$ {#eq:rcur-operator}
-Đây là **toán tử độ cong**. Nó đối xứng, nên có một cơ sở trực chuẩn gồm các vectơ riêng của nó. Với $x, y$ trực chuẩn, ta có $K(x, y) = \langle \hat{R}(x \wedge y), x \wedge y \rangle$. Vậy các độ cong thiết diện tại $p$ nằm giữa giá trị riêng nhỏ nhất và giá trị riêng lớn nhất của $\hat{R}$. Với độ cong hằng, $\hat{R} = k \cdot 1$. Trong $S^2 \times S^2$, các giá trị riêng là $1, 1, 0, 0, 0, 0$. Với $n \ge 4$, không phải mọi phần tử đơn vị của $\Lambda^2 T_pM$ đều là một tích $x \wedge y$, nên các độ cong thiết diện không nhất thiết đạt tới hai giá trị riêng ở hai đầu.
+Đây là **toán tử độ cong**. Nó đối xứng, nên có một cơ sở trực chuẩn gồm các vectơ riêng của nó. Với $x, y$ trực chuẩn, ta có $K(x, y) = \langle \hat{R}(x \wedge y), x \wedge y \rangle$. Vậy các độ cong thiết diện tại $p$ nằm giữa trị riêng nhỏ nhất và trị riêng lớn nhất của $\hat{R}$. Với độ cong hằng, $\hat{R} = k \cdot 1$. Trong $S^2 \times S^2$, các trị riêng là $1, 1, 0, 0, 0, 0$. Với $n \ge 4$, không phải mọi phần tử đơn vị của $\Lambda^2 T_pM$ đều là một tích $x \wedge y$, nên các độ cong thiết diện không nhất thiết đạt tới hai trị riêng ở hai đầu.
 
 ## Ba phần của tensor
 
