@@ -774,6 +774,8 @@ symbols:
     concept: singular-value
     volume: A1
     local:
+      - scope: T2/04-ramification
+        meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
       - scope: F6/10-monoidal-closed
         meaning: 'the braiding of a braided monoidal category, from $A \otimes B$ to $B \otimes A$'
       - scope: S22
@@ -1420,6 +1422,8 @@ symbols:
     concept: function
     volume: F1
     local:
+      - scope: T2/04-ramification
+        meaning: the residue degree of a prime P of L over the prime p = P \cap K of K, as f(P/p)
       - scope: C3/03-lu-cholesky
         meaning: the bound of Wilkinson for the growth factor of complete pivoting, as f(n)
       - scope: C5/08-mixture-models
@@ -4370,6 +4374,8 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
+      - scope: T2/04-ramification
+        meaning: the ramification index of a prime P of L over the prime p = P \cap K of K, as e(P/p)
       - meaning: the chosen leader of the coset with the syndrome s, as e(s)
         scope: D5/02-linear-codes
       - scope: A7/09-hilbert-samuel
@@ -5063,6 +5069,8 @@ symbols:
     concept: fisher-information
     volume: P2
     local:
+      - scope: T2/04-ramification
+        meaning: the inertia group of a prime P in a Galois extension, as I(P)
       - scope: A4/11-noetherian-rings
         meaning: the ideal of the polynomials that vanish at every point of a set X, as I(X)
       - meaning: the rate function of Cramér's theorem, the Legendre transform of \Lambda
@@ -5092,6 +5100,8 @@ symbols:
     concept: kullback-leibler-divergence
     volume: P2
     local:
+      - scope: T2/04-ramification
+        meaning: the decomposition group of a prime P in a Galois extension, as D(P)
       - scope: F7/12-lean-kernel
         meaning: the axioms of a declaration d of Lean, the axioms that its closure under dependencies uses
       - scope: C5/07-k-means
@@ -9481,6 +9491,8 @@ symbols:
     meaning: the function whose stationary mean a drift condition bounds
     volume: P4
     local:
+      - scope: T2/04-ramification
+        meaning: the number of primes over a given prime
       - scope: C8/07-hamiltonian-mechanics
         meaning: the Legendre transform of a convex function f
       - scope: C8/09-hamilton-jacobi
@@ -10417,4 +10429,32 @@ symbols:
   - latex: '\operatorname{disc} .'
     meaning: the discriminant of a polynomial f, as disc f, or of the basis of powers 1, a, ..., a^(n-1), as disc Z[a]
     concept: polynomial-discriminant
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 4
+  - latex: '\mathfrak{f}'
+    meaning: the conductor of an order R in a number field K, the x of K with x O_K contained in R
+    concept: conductor-of-order
+    volume: T2
+  - latex: '\mathcal{O}_L^{\vee}'
+    meaning: the dual of the ring O_L for the trace from L to K, the inverse of the different
+    concept: different-ideal
+    volume: T2
+  - latex: '\mathfrak{D}_{.}'
+    meaning: the different of an extension L of K, as D_(L/K), or of a number field K over Q, as D_K
+    concept: different-ideal
+    volume: T2
+  - latex: 'L^D'
+    meaning: the fixed field of the decomposition group of a prime of L
+    concept: decomposition-group
+    volume: T2
+  - latex: 'L^I'
+    meaning: the fixed field of the inertia group of a prime of L
+    concept: inertia-group-prime
+    volume: T2
+  - latex: '\operatorname{Frob}_{.}'
+    meaning: the Frobenius element of an unramified prime P of a Galois extension, as Frob_P
+    concept: frobenius-element
+    volume: T2
+  - latex: 'q^*'
+    meaning: 'the prime $q$ with the sign $(-1)^{(q-1)/2}$'
     volume: T2
