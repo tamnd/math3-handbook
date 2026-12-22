@@ -28,7 +28,7 @@ To use $(q, p)$ in place of $(q, v)$ we must be able to go back. In a natural ch
 $$ \begin{pmatrix} I & 0 \\ * & W \end{pmatrix} , \qquad \text{with the determinant} \quad \det W . $$ {#eq:hmec-fl-derivative}
 
 ::: definition def:hmec-hyperregular (Regular and hyperregular Lagrangians)
-A Lagrangian $L$ on $Q$ is **regular** if $W$ is invertible at every point of $TQ$. It is a **hyperregular Lagrangian** if $\mathbb{F}L \colon TQ \to T^*Q$ is a diffeomorphism. If $L$ depends on $t$, this must hold at each time.
+A Lagrangian $L$ on $Q$ is called regular if $W$ is invertible at every point of $TQ$. It is a **hyperregular Lagrangian** if $\mathbb{F}L \colon TQ \to T^*Q$ is a diffeomorphism. If $L$ depends on $t$, this must hold at each time.
 :::
 
 By @eq:hmec-fl-derivative and the inverse function theorem (@thm:inverse-function), $L$ is regular exactly when $\mathbb{F}L$ is a [[local-diffeomorphism|local diffeomorphism]]. So a hyperregular $L$ is regular, but the converse is false.

@@ -6,7 +6,7 @@ A bounded region has room for only finitely many disjoint sets of the same posit
 
 ## The theorem
 
-Volumes in this section are contents of Jordan measurable sets in $\mathbb{R}^d$ (@def:jordan-measurable). We write $\Phi^k$ for the $k$-th iterate of $\Phi$.
+Volumes in this section are contents of Jordan measurable sets in $\mathbb{R}^d$ (@def:jordan-measurable). We write $\Phi^k$ for the $k$-th iterate of $\Phi$. The next theorem is **Poincaré's recurrence theorem**.
 
 ::: theorem thm:hmec-poincare-recurrence (Poincaré's recurrence theorem)
 Let $D \subseteq \mathbb{R}^d$ be open and bounded. Let $\Phi \colon D \to D$ be injective and of class $C^1$ with $\lvert \det D\Phi\rvert = 1$ on $D$. Let $U \subseteq D$ be open and not empty.

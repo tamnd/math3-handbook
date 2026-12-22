@@ -4363,7 +4363,7 @@
   forms:
     en: [Hamiltonian functions, Hamilton function]
   home: C8/07-hamiltonian-mechanics/03-hmec-equations
-  prerequisites: [legendre-map, hyperregular-lagrangian, legendre-transform]
+  prerequisites: [legendre-map, hyperregular-lagrangian]
 - id: hamilton-equations
   term:
     en: Hamilton's equations

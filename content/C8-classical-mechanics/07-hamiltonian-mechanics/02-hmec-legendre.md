@@ -12,7 +12,7 @@ Let $f \colon \mathbb{R}^n \to \mathbb{R}$ be of class $C^1$. In this section we
 - $f$ grows faster than every linear function: $f(v)/\lvert v\rvert \to \infty$ as $\lvert v\rvert \to \infty$.
 
 ::: definition def:hmec-legendre-transform (Transform of a convex function)
-The [[legendre-transform|Legendre transform]] of $f$ is the function
+The Legendre transform of $f$ is the function
 $$ g(p) = \sup_{v \in \mathbb{R}^n} \bigl( p \cdot v - f(v) \bigr) , \qquad p \in \mathbb{R}^n . $$ {#eq:hmec-transform}
 :::
 
