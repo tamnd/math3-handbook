@@ -15,7 +15,7 @@ assert len({w[:2] for w in WORDS}) == 9 == 3 ** (4 - 3 + 1)
 
 ALT = ("Nine codewords of length 4 over the digits 0, 1, 2, each a column of four cells. The two upper cells of each "
        "column are tinted and marked as kept, and they show the nine pairs 00, 01, 02, 10, 11, 12, 20, 21, 22. The two "
-       "lower cells are grey and marked as deleted.")
+       "lower cells are gray and marked as deleted.")
 
 
 @figure("d5-cbd-singleton", size=(FULL, 1.75), alt=ALT)

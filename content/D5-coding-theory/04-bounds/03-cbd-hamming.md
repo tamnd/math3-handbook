@@ -18,7 +18,7 @@ Let $C$ be a code with $M = A_q(n, d)$ words and all distances at least $d$. Sup
 The 64 binary words of length 6, with the first three bits as the row and the last three bits as the column. The 8 codewords have thick frames, and each ball of radius 1 has 7 cells with the same number. The balls cover 56 words.
 :::
 
-In @fig:cbd-hamming we have $n = 6$ and $d = 3$, so $t = 1$ and $64/7 \approx 9.1$. The Hamming bound allows 9 codewords, but no such code exists: $A_2(6, 3) = 8$. The 8 words outside the balls do not form a ball.
+In @fig:cbd-hamming we have $n = 6$ and $d = 3$, so $t = 1$ and $64/7 \approx 9.1$. The Hamming bound allows 9 codewords, but no such code exists: $A_2(6, 3) = 8$. The 8 words outside the balls contain no ball of radius 1.
 
 ::: example ex:cbd-hamming-ten (Length 10, distance 5)
 Here $t = 2$ and $V_2(10, 2) = 1 + 10 + 45 = 56$. So $A_2(10, 5) \le 1024/56 \approx 18.3$, and $A_2(10, 5) \le 18$ since the size is an integer. The Singleton bound gives only 64. The next section gives a better bound for this case than both.

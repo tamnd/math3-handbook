@@ -73,7 +73,7 @@ Suppose that some $d - 1$ or fewer of the columns are dependent. Then in a relat
 The theorem says "at least $d$", because the choice may do better than we ask. The two cases that it leaves out are easy. For $d = 1$ every code will do, and for $k = n$ the only code is $\mathbb{F}_q^n$, with $d = 1$.
 
 ::: figure fig:cbd-varshamov {fig=d5-cbd-varshamov width=1}
-The choice of columns for $q = 2$, $r = 4$ and $d = 4$, after five columns $h_1, \dots, h_5$. The grey columns are 0 and the sums of two chosen columns, so they are blocked. Three columns are free.
+The choice of columns for $q = 2$, $r = 4$ and $d = 4$, after five columns $h_1, \dots, h_5$. The gray columns are 0 and the sums of two chosen columns, so they are blocked. Three columns are free.
 :::
 
 ::: algorithm alg:cbd-varshamov (Columns of a check matrix)

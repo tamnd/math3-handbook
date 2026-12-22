@@ -16,7 +16,7 @@ assert all(dist(p, q) > R for i, p in enumerate(CENTERS) for q in CENTERS[:i])
 assert all(dist(X, p) > R for p in CENTERS)
 assert sum(dist(p, q) < 2 * R for i, p in enumerate(CENTERS) for q in CENTERS[:i]) >= 4
 
-ALT = ("A grey rectangle for all words. Five tinted discs of equal radius d minus 1 have the centers c1 to c5, in the "
+ALT = ("A gray rectangle for all words. Five tinted discs of equal radius d minus 1 have the centers c1 to c5, in the "
        "order of the choice. The discs overlap, but no center lies in the disc of another one. A hollow point x lies "
        "outside all five discs and is marked as the next choice.")
 

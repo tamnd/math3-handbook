@@ -43,7 +43,7 @@ def name(x):
 
 
 ALT = ("Sixteen cells in two rows of eight, one for each binary column with 4 entries. Five cells with a thick frame "
-       "and the names h1 to h5 are the columns 1000, 0100, 0010, 0001 and 1110. Eight more cells are grey: the zero "
+       "and the names h1 to h5 are the columns 1000, 0100, 0010, 0001 and 1110. Eight more cells are gray: the zero "
        "column and seven sums of two chosen columns. The three white cells 1101, 1011 and 0111 are free.")
 
 
