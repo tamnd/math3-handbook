@@ -1,7 +1,7 @@
 ---
 title: "Phản ví dụ của De Giorgi"
 source: content/N11-elliptic-equations/12-elliptic-systems/05-esy-counterexample.md
-source_hash: "6f0536a7"
+source_hash: "16de8d06"
 translator: agent
 reviewed_by: ""
 ---

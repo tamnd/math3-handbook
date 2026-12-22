@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N11-elliptic-equations/12-elliptic-systems/solutions.md
-source_hash: "28ab4fc5"
+source_hash: "fe360019"
 translator: agent
 reviewed_by: ""
 ---

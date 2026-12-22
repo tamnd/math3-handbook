@@ -73,7 +73,7 @@ The first sum is what we had for one equation. The second one contains the gradi
 :::
 
 ::: remark rem:esy-close (Coefficients close to a constant)
-Weak coupling does no harm. Let $a > 0$, $0 < \gamma_0 < 1$, and let $|A(x) \xi - a \xi| \le \varepsilon a |\xi|$ for all $\xi$ and almost all $x$. If $\varepsilon$ is small, depending only on $n$, $N$ and $\gamma_0$, then every weak solution of $\operatorname{div}(A \nabla u) = 0$ is Hölder continuous with the exponent $\gamma_0$ on compact sets. For the proof compare $u$ with solutions for $a \nabla$, as in Step 1 of the proof of @thm:esy-linear, with $\varepsilon^2$ in place of $R_0^{2\gamma}$ and $b = n - 2 + 2\gamma_0$. Then use Poincaré's inequality and @thm:esc-campanato. So in every example like De Giorgi's the ratio $\frac{a_1}{a_0}$ is away from $1$.
+Weak coupling does no harm. Let $a > 0$, $0 < \gamma_0 < 1$, and let $|A(x) \xi - a \xi| \le \varepsilon a |\xi|$ for all $\xi$ and almost all $x$. If $\varepsilon$ is small, depending only on $n$, $N$ and $\gamma_0$, then every weak solution of $\operatorname{div}(A \nabla u) = 0$ is Hölder continuous with the exponent $\gamma_0$ on compact sets. For the proof compare $u$ with solutions $v$ of $\operatorname{div}(a \nabla v) = 0$, as in Step 1 of the proof of @thm:esy-linear, with $\varepsilon^2$ in place of $R_0^{2\gamma}$ and $b = n - 2 + 2\gamma_0$. Then use Poincaré's inequality and @thm:esc-campanato. So in every example like De Giorgi's the ratio $\frac{a_1}{a_0}$ is away from $1$.
 :::
 
 For $n = 2$ the formula gives $\gamma < 1$, and the solution is Hölder continuous. This is no accident, as we will see in @sec:esy-plane.
