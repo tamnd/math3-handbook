@@ -69,7 +69,7 @@ A nonzero series is $x^nu$, where $n$ is the smallest exponent with a nonzero co
 - $\mathbb{Z}_{(5)}$ has all three properties.
 - $\mathbb{Z}[1/5]$ is a principal ideal domain, so it is Dedekind. It contains neither $2/3$ nor $3/2$, so it is not a valuation ring and not a DVR.
 - $\mathbb{Z}[\sqrt{-3}]$ is not integrally closed, since $-3 \equiv 1 \pmod 4$. So it has none of the properties.
-- $k[x, y]$ contains neither $x/y$ nor $y/x$, so it is not a valuation ring. It has dimension at least $2$, so it is not Dedekind.
+- $k[x, y]$ contains neither $x/y$ nor $y/x$, so it is not a valuation ring and not a DVR. It has dimension at least $2$, so it is not Dedekind.
 - The ring of @ex:dede-lex is a valuation ring. It is not Noetherian, so it is neither a DVR nor Dedekind.
 :::
 
@@ -127,7 +127,7 @@ If $A$ is a field, then $I = A$ and the empty product is the only product. Let $
 :::
 
 ::: solution exr:dede-class-group
-1. Subtracting an element of $A$ from $\alpha$, we may assume $\alpha = a + b\sqrt{-5}$ with $|a|, |b| \le \tfrac12$. If $|b| \le \tfrac38$, take $t = 1$ and $\gamma = 0$, since $N(\alpha) \le \tfrac14 + 5 \cdot \tfrac{9}{64} = \tfrac{61}{64}$. Otherwise $\tfrac34 < |2b| \le 1$. Take $t = 2$. Subtracting $\pm\sqrt{-5}$ and an integer from $2\alpha$ leaves $a' + b'\sqrt{-5}$ with $|a'| \le \tfrac12$ and $|b'| \le \tfrac14$, of norm at most $\tfrac14 + \tfrac{5}{16} = \tfrac{9}{16}$. If $\delta \in A$ was subtracted from $\alpha$ at the start, add $t\delta$ to $\gamma$.
+1. Subtracting an element of $A$ from $\alpha$, we may assume $\alpha = a + b\sqrt{-5}$ with $|a|, |b| \le \tfrac12$. If $|b| \le \tfrac38$, take $t = 1$ and $\gamma = 0$, since $N(\alpha) \le \tfrac14 + 5 \cdot \tfrac{9}{64} = \tfrac{61}{64}$. Otherwise $\tfrac34 < |2b| \le 1$. Take $t = 2$. Subtracting $\pm\sqrt{-5}$ and an integer from $2\alpha$ leaves $a' + b'\sqrt{-5}$ with $|a'| \le \tfrac12$ and $|b'| \le \tfrac14$, of norm at most $\tfrac14 + \tfrac{5}{16} = \tfrac{9}{16}$. If $\varepsilon \in A$ was subtracted from $\alpha$ at the start, add $t\varepsilon$ to $\gamma$.
 2. Let $\delta \in I$. Choose $t$ and $\gamma$ for $\alpha = \delta/\beta$. Then $t\delta - \gamma\beta$ lies in $I$, and its norm is less than $N(\beta)$. So it is $0$, and $t\delta \in \beta A$. As $t$ divides $2$, $2\delta \in \beta A$.
 3. By part 2, $J = 2\beta^{-1}I$ is an ideal of $A$. It lies in the class of $I$ and contains $2\beta^{-1}\beta = 2$. So $J$ divides $(2) = P^2$, and $J$ is $A$, $P$ or $(2)$. Hence every class is $[A]$ or $[P]$. The ideal $P$ is not principal, since no element has norm $2$. So the order is $2$.
 :::
@@ -164,7 +164,7 @@ By @prop:dede-quadratic-primes there is a prime of norm $p$ exactly when $-5$ is
 | 23 | $(23, \sqrt{-5} \pm 8)$ | no | 3 |
 | 29 | $(3 + 2\sqrt{-5})$, $(3 - 2\sqrt{-5})$ | yes | 9 |
 
-For $p \ne 2, 5$ the table suggests this rule. There are primes of norm $p$ when $p \equiv 1, 3, 7, 9 \pmod{20}$, and they are principal when $p \equiv 1, 9 \pmod{20}$. One half is easy: if $p = a^2 + 5b^2$, then $p \equiv a^2 \pmod 5$, so $p \equiv \pm 1 \pmod 5$. The first prime number in the class of $1$ is $41 = 6^2 + 5$.
+For $p \ne 2, 5$ the table suggests this rule. There are primes of norm $p$ when $p \equiv 1, 3, 7, 9 \pmod{20}$, and they are principal when $p \equiv 1, 9 \pmod{20}$. One half is easy: if $p = a^2 + 5b^2$, then $p \equiv a^2 \pmod 5$, so $p \equiv \pm 1 \pmod 5$. Also $p$ is odd, so one of $a$, $b$ is even and the other is odd, and $p \equiv a^2 + b^2 \equiv 1 \pmod 4$. Together, $p \equiv 1$ or $9 \pmod{20}$. The first prime number in the class of $1$ is $41 = 6^2 + 5$.
 :::
 
 ::: solution exr:dede-lean

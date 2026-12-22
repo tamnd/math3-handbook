@@ -116,6 +116,22 @@ func TestNotDedekind(t *testing.T) {
 	}
 }
 
+// TestRefuses checks that Factor returns an error when p is not a prime number, and that Mul panics for ideals of
+// different rings.
+func TestRefuses(t *testing.T) {
+	for _, p := range []int64{-3, 0, 1, 4, 6, 9, 25} {
+		if f, err := Factor(p, -5); err == nil {
+			t.Errorf("p = %d: got %v, want an error", p, f)
+		}
+	}
+	defer func() {
+		if recover() == nil {
+			t.Error("Mul of ideals of different rings: want a panic")
+		}
+	}()
+	Mul(pp, Generated(-6, Elem{2, 0}, Elem{0, 1}))
+}
+
 func TestPrincipal(t *testing.T) {
 	want := map[int64][]Elem{2: nil, 3: nil, 5: {{0, 1}}, 7: nil, 23: nil, 29: {{3, 2}}}
 	for _, p := range []int64{2, 3, 5, 7, 11, 13, 17, 19, 23, 29} {

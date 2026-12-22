@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172.44pt" height="173.88pt" viewBox="0 0 172.44 173.88">
 <!-- figure a7-dede-lex from figs/A7/a7-dede-lex.py, function lex; fig:dede-lex -->
-<metadata id="m3-figure">{"name": "a7-dede-lex", "source": "figs/A7/a7-dede-lex.py", "function": "lex", "labels": ["fig:dede-lex"], "sha256": "e1d491f6aa04699e2a418ed71a37a6fd9f3d0e51c0f0b5df6531754f7dacc5d1", "alt": "A grid of integer points from -2 to 2 in both directions. The region of the values at least 0 is shaded: the origin, the points above it, and everything to its right. Its points are filled, the other points are hollow. The origin is labeled 0, the point to its right v(x), and the points above it v(y) and v(y^2)."}</metadata>
+<metadata id="m3-figure">{"name": "a7-dede-lex", "source": "figs/A7/a7-dede-lex.py", "function": "lex", "labels": ["fig:dede-lex"], "sha256": "dfbb809ebf00458eaaafaa16dd8124dee3c07fd01ab9fd2c6c15acaf40118d2e", "alt": "A grid of integer points from -2 to 2 in both directions. The region of the values at least 0 is shaded: the origin, the points above it, and everything to its right. Its points are filled, the other points are hollow. The origin is labeled 0, the point to its right v(x), and the points above it v(y) and v(y^2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -75,27 +75,27 @@
 <use xlink:href="#glyph-0-4" x="126.602" y="88.794"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="83.242" y="56.004"/>
+<use xlink:href="#glyph-0-1" x="83.891" y="63.047"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="87.039" y="56.004"/>
-<use xlink:href="#glyph-0-5" x="89.867" y="56.004"/>
+<use xlink:href="#glyph-0-2" x="87.689" y="63.047"/>
+<use xlink:href="#glyph-0-5" x="90.517" y="63.047"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="94.157" y="56.004"/>
+<use xlink:href="#glyph-0-4" x="94.807" y="63.047"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="83.242" y="38.496"/>
+<use xlink:href="#glyph-0-1" x="83.891" y="31.018"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="87.039" y="38.496"/>
-<use xlink:href="#glyph-0-5" x="89.867" y="38.496"/>
+<use xlink:href="#glyph-0-2" x="87.689" y="31.018"/>
+<use xlink:href="#glyph-0-5" x="90.517" y="31.018"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="94.157" y="35.517"/>
+<use xlink:href="#glyph-1-0" x="94.807" y="28.038"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="97.424" y="38.496"/>
+<use xlink:href="#glyph-0-4" x="98.074" y="31.018"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-6" x="166.594" y="95.929"/>

@@ -2,7 +2,7 @@
 title: Dedekind domains
 ---
 
-A curve without singular points and a ring of algebraic integers share three properties, which we now take as axioms.
+The coordinate ring of an affine curve without singular points and a ring of algebraic integers share three properties, which we now take as axioms.
 
 ::: definition def:dede-dedekind (Dedekind domain)
 A **Dedekind domain** is a Noetherian integrally closed domain of dimension at most $1$.
@@ -47,7 +47,7 @@ By @thm:intx-finite-closure, $B$ is a finitely generated $A$-module and a Noethe
 For $A = \mathbb{Z}$ this proves what Chapter 5 announced: the ring of integers $\mathcal{O}_L$ of every number field $L$ is a Dedekind domain. For $A = k[x]$ it gives the coordinate rings of many curves (@exr:dede-hyperelliptic).
 
 ::: remark rem:dede-inseparable (Extensions that are not separable)
-The proof uses separability only through @thm:intx-finite-closure. By the theorem of Krull and Akizuki, which we do not prove or use, $B$ is a Dedekind domain for every finite extension $L/K$ [@swansonhuneke2006, Theorem 4.9.2]. Without separability $B$ need not be a finitely generated $A$-module.
+The proof uses separability only through @thm:intx-finite-closure. For any finite extension $L/K$, with $A$ not a field, choose $b_1, \dots, b_n \in B$ that generate $L$ over $K$. The ring $A' = A[b_1, \dots, b_n]$ is a finitely generated $A$-module. So it is a Noetherian domain of dimension $1$ with field of fractions $L$, and $B$ is its integral closure. By the theorem of Krull and Akizuki, which we do not prove or use, the integral closure of a Noetherian domain of dimension $1$ is Noetherian of dimension $1$ [@swansonhuneke2006, Theorem 4.9.2]. So $B$ is a Dedekind domain. Without separability $B$ need not be a finitely generated $A$-module.
 :::
 
 ::: check chk:dede-dedekind

@@ -66,8 +66,11 @@ func (i Ideal) Contains(e Elem) bool {
 	return e.Y%i.C == 0 && (e.X-e.Y/i.C*i.B)%i.A == 0
 }
 
-// Mul returns the product of two ideals of the same ring.
+// Mul returns the product of two ideals of the same ring Z[√D]. It panics when the rings are different.
 func Mul(i, j Ideal) Ideal {
+	if i.D != j.D {
+		panic("dedekind: the ideals belong to different rings")
+	}
 	d := i.D
 	// region product
 	w := []Elem{ // the products of the basis elements
@@ -81,8 +84,12 @@ func Mul(i, j Ideal) Ideal {
 }
 
 // Factor returns the prime factors of (p) in Z[√d], with repetition, for a prime number p and a squarefree d != 0, 1.
-// It returns an error when Z[√d] is not a Dedekind domain, which happens for d = 1 mod 4.
+// It returns an error when p is not a prime number, and when Z[√d] is not a Dedekind domain, which happens for
+// d = 1 mod 4.
 func Factor(p, d int64) ([]Ideal, error) {
+	if !prime(p) {
+		return nil, fmt.Errorf("dedekind: p = %d is not a prime number", p)
+	}
 	if d == 0 || d == 1 || !squarefree(d) {
 		return nil, fmt.Errorf("dedekind: d = %d is not a squarefree number different from 0 and 1", d)
 	}
@@ -99,6 +106,15 @@ func Factor(p, d int64) ([]Ideal, error) {
 	}
 	return []Ideal{Generated(d, Elem{p, 0})}, nil // no root: (p) is prime
 	// endregion
+}
+
+func prime(p int64) bool {
+	for q := int64(2); q*q <= p; q++ {
+		if p%q == 0 {
+			return false
+		}
+	}
+	return p >= 2
 }
 
 func squarefree(d int64) bool {

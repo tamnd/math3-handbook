@@ -335,7 +335,7 @@ symbols:
       - scope: P4/05-poisson-processes
         meaning: the count of a point process in A
       - scope: A7/10-valuations-dedekind
-        meaning: the norm N(I) of a nonzero ideal I of a Dedekind domain A, the number of elements of A/I
+        meaning: the norm N(I) of a nonzero ideal I of a Dedekind domain A, the number of elements of A/I, and the norm a^2 - d b^2 of a + b sqrt(d)
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -7514,6 +7514,9 @@ symbols:
     meaning: the binary quadratic form a x^2 + b x y + c y^2
     concept: binary-quadratic-form
     volume: T4
+    local:
+      - scope: A7/10-valuations-dedekind
+        meaning: the Hermite form of an ideal of Z[sqrt(d)], the lattice with the basis a, b + c sqrt(d), as [a, b, c]
   # T4 Elliptic Curves, Chapter 11
   - latex: '\mathcal{T}_{.}'
     meaning: the set of the triples (a, b, c) of rationals with a^2 + b^2 = c^2 and ab/2 = n, as \mathcal{T}_n

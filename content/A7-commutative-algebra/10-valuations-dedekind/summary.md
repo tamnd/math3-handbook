@@ -16,8 +16,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
+| $N(\alpha)$ | the norm $a^2 - db^2$ of an element $\alpha = a + b\sqrt d$ of $\mathbb{Z}[\sqrt d]$ | @sec:dede-opening |
 | $v(\alpha)$ | the value of $\alpha$ under a valuation $v$, with $v(0) = \infty$ | @sec:dede-valuation |
 | $v_{\mathfrak{p}}(I)$ | the exponent of a nonzero prime $\mathfrak{p}$ in $I$, and $v_{\mathfrak{p}}(\alpha) = v_{\mathfrak{p}}(\alpha A)$ | @sec:dede-dedekind, @sec:dede-fractional |
+| $[a, b, c]$ | the Hermite form of an ideal of $\mathbb{Z}[\sqrt d]$, the lattice with the basis $a$, $b + c\sqrt d$ | @sec:dede-fractional |
 | $I^{-1}$ | the inverse $\{\beta \in K : \beta I \subseteq A\}$ of a nonzero fractional ideal | @sec:dede-fractional |
 | $\operatorname{Cl}(A)$ | the ideal class group of a Dedekind domain | @sec:dede-class-group |
 | $[I]$ | the class of a nonzero fractional ideal $I$ in $\operatorname{Cl}(A)$ | @sec:dede-class-group |

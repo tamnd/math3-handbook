@@ -26,6 +26,8 @@ Let $I$ be an invertible fractional ideal of $A$. Then $I$ is a finitely generat
 As $1 \in II^{-1}$, there are $\alpha_i \in I$ and $\beta_i \in I^{-1}$ with $\alpha_1\beta_1 + \dots + \alpha_n\beta_n = 1$. For $\alpha \in I$ we have $\alpha = \sum_i (\alpha\beta_i)\alpha_i$ with $\alpha\beta_i \in A$. So the $\alpha_i$ generate $I$. The maps $I \to A^n$, $\alpha \mapsto (\alpha\beta_i)_i$, and $A^n \to I$, $(c_i)_i \mapsto \sum_i c_i\alpha_i$, compose to the identity of $I$. So $I$ is a direct summand of $A^n$, and it is projective (A6, @thm:proj-equivalent).
 :::
 
+Conversely, a projective nonzero fractional ideal $I$ is invertible. Every homomorphism $f \colon I \to A$ is multiplication by an element of $I^{-1}$, since $f(\alpha)/\alpha$ is the same for all nonzero $\alpha \in I$. So a dual basis (A6, @exr:proj-dual-basis) gives $\alpha_i \in I$ and $\beta_i \in I^{-1}$ with $\sum_i \alpha_i\beta_i = 1$.
+
 ::: theorem thm:dede-invertible (Dedekind domains by invertible ideals)
 A domain $A$ is a Dedekind domain if and only if every nonzero fractional ideal of $A$ is invertible.
 :::
@@ -57,7 +59,7 @@ The empty product is $A$. For a field, $A$ is the only nonzero fractional ideal,
 ::: proof
 1. *Existence.* Suppose that some nonzero ideal is not such a product. As $A$ is Noetherian, there is a maximal one among these, $I$. Since $A$ is the empty product, $I \ne A$, so $I \subseteq \mathfrak{m}$ for a maximal ideal $\mathfrak{m} \ne 0$. Then $I \subseteq \mathfrak{m}^{-1}I \subseteq A$. If $\mathfrak{m}^{-1}I = I$, multiplying by $I^{-1}\mathfrak{m}$ gives $A = \mathfrak{m}$, which is false. So $\mathfrak{m}^{-1}I$ is larger than $I$, and it is a product of nonzero primes. Then so is $I = \mathfrak{m} \cdot \mathfrak{m}^{-1}I$, a contradiction.
 
-   *Uniqueness.* Let $\mathfrak{p}_1 \cdots \mathfrak{p}_r = \mathfrak{q}_1 \cdots \mathfrak{q}_s$. If $r = 0$, the product is $A$, so $s = 0$. If $r > 0$, then $\mathfrak{p}_1$ contains $\mathfrak{q}_1 \cdots \mathfrak{q}_s$, so it contains some $\mathfrak{q}_j$. Both are maximal, so $\mathfrak{p}_1 = \mathfrak{q}_j$. Multiply by $\mathfrak{p}_1^{-1}$ and use induction on $r$.
+   *Uniqueness.* Let $\mathfrak{p}_1 \cdots \mathfrak{p}_r = \mathfrak{q}_1 \cdots \mathfrak{q}_s$. If $r = 0$, the product is $A$, so $s = 0$. If $r > 0$, the product is not $A$, so $s > 0$. Then $\mathfrak{p}_1$ contains $\mathfrak{q}_1 \cdots \mathfrak{q}_s$, so it contains some $\mathfrak{q}_j$. Both are maximal, so $\mathfrak{p}_1 = \mathfrak{q}_j$. Multiply by $\mathfrak{p}_1^{-1}$ and use induction on $r$.
 
 2. Choose a nonzero $a \in A$ with $aI \subseteq A$. Then $I = (aI)(a)^{-1}$ is a quotient of two products of primes, by part 1. Two such expressions for $I$ become equal products in part 1 after multiplying by a common product of primes. So the exponents are unique. For the formula, localize at $\mathfrak{p}$. For a prime $\mathfrak{q} \ne \mathfrak{p}$, $\mathfrak{q} \not\subseteq \mathfrak{p}$, so $\mathfrak{q}A_{\mathfrak{p}} = A_{\mathfrak{p}}$. Hence $IA_{\mathfrak{p}} = (\mathfrak{p}A_{\mathfrak{p}})^{n_{\mathfrak{p}}} = \{\alpha \in K : v_{\mathfrak{p}}(\alpha) \ge n_{\mathfrak{p}}\}$. The elements of $I$ generate $IA_{\mathfrak{p}}$ over $A_{\mathfrak{p}}$, so the smallest value on $I$ is $n_{\mathfrak{p}}$.
 :::
@@ -102,10 +104,10 @@ The ideal $Q = (3, 1 + \sqrt{-5})$ as a lattice of filled points, with its two g
 
 ## Ideals as lattices
 
-Let $d$ be an integer that is not a square. A nonzero ideal of $\mathbb{Z}[\sqrt d]$ is a sublattice of $\mathbb{Z} \oplus \mathbb{Z}\sqrt d$ of finite index. By A4, @prop:snf-sublattice-count, it has exactly one basis $a$, $b + c\sqrt d$ with $a, c > 0$ and $0 \le b < a$, and its index is $ac$. We call it the Hermite form $[a, b, c]$. For example $P = [2, 1, 1]$, $Q = [3, 1, 1]$, $Q' = [3, 2, 1]$ and $(2) = [2, 0, 2]$. A product of two ideals is spanned over $\mathbb{Z}$ by the four products of basis elements, so the computer can check $P^2 = (2)$ by row operations.
+Let $d$ be an integer that is not a square. A nonzero ideal of $\mathbb{Z}[\sqrt d]$ is a sublattice of $\mathbb{Z} \oplus \mathbb{Z}\sqrt d$ of finite index. By A4, @prop:snf-sublattice-count, after exchanging the two coordinates, it has exactly one basis $a$, $b + c\sqrt d$ with $a, c > 0$ and $0 \le b < a$, and its index is $ac$. We call it the Hermite form $[a, b, c]$. For example $P = [2, 1, 1]$, $Q = [3, 1, 1]$, $Q' = [3, 2, 1]$ and $(2) = [2, 0, 2]$. A product of two ideals is spanned over $\mathbb{Z}$ by the four products of basis elements, so the computer can check $P^2 = (2)$ by row operations.
 
 ::: algorithm alg:dede-lattice (Products of ideals of $\mathbb{Z}[\sqrt d]$)
-Input: ideals $I$ and $J$ in Hermite form. Output: the Hermite form of $IJ$.
+Input: nonzero ideals $I$ and $J$ in Hermite form. Output: the Hermite form of $IJ$.
 
 ```go file=examples/A7/dedekind/dedekind.go region=product
 w := []Elem{ // the products of the basis elements

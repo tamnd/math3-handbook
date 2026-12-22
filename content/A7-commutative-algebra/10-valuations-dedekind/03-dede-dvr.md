@@ -66,15 +66,13 @@ So $\beta\mathfrak{m}$ is an ideal of $A$. Suppose that $\beta\mathfrak{m} \subs
 
 *3 implies 4.* This is @lem:dede-powers.
 
-*4 implies 1.* If $\mathfrak{m} = \mathfrak{m}^2$, then $\mathfrak{m} = 0$ by Nakayama's lemma (A6, @thm:jrad-nakayama), which is false. Take $\pi \in \mathfrak{m}$ with $\pi \notin \mathfrak{m}^2$. By 4, $(\pi) = \mathfrak{m}^n$ for some $n$. As $\pi$ is not a unit, $n \ge 1$, and $n \ge 2$ is excluded by the choice of $\pi$. So $\mathfrak{m} = (\pi)$, and @lem:dede-powers applies. For nonzero $a = u\pi^n$ in $A$ put $v(a) = n$. Then $v(ab) = v(a) + v(b)$, and $a, b \in (\pi^n)$ gives $a + b \in (\pi^n)$. So $v(a/b) = v(a) - v(b)$ is well defined and is a valuation on $K$, with $v(\pi) = 1$. An element $u\pi^n$ of $K$ with $u \in A^\times$ and $n \in \mathbb{Z}$ lies in $A$ exactly when $n \ge 0$, since $\pi^{-1} \notin A$. So $A$ is the ring of $v$.
+*4 implies 1.* If $\mathfrak{m} = \mathfrak{m}^2$, then $\mathfrak{m} = 0$ by Nakayama's lemma (A6, @thm:jrad-nakayama), which is false. Take $\pi \in \mathfrak{m}$ with $\pi \notin \mathfrak{m}^2$. By 4, $(\pi) = \mathfrak{m}^n$ for some $n$. As $\pi$ is not a unit, $n \ge 1$, and $n \ge 2$ is excluded by the choice of $\pi$. So $\mathfrak{m} = (\pi)$, and @lem:dede-powers applies. For nonzero $a = u\pi^n$ in $A$ put $v(a) = n$. Then $v(ab) = v(a) + v(b)$, and $a, b \in (\pi^n)$ gives $a + b \in (\pi^n)$. So $v(a/b) = v(a) - v(b)$ is well defined and is a valuation on $K$, with $v(\pi) = 1$. An element $u\pi^n$ of $K$ with $u \in A^\times$ and $n \in \mathbb{Z}$ lies in $A$ exactly when $n \ge 0$. Indeed, if $n < 0$ and $u\pi^n \in A$, then $\pi^{-1} = u^{-1}\pi^{-n-1} \cdot u\pi^n \in A$, which is false, as $\pi$ is not a unit. So $A$ is the ring of $v$.
 :::
-
-In the last step, the case $n < 0$ reads: if $u\pi^n \in A$, then $\pi^{-1} = u^{-1}\pi^{-n-1} \cdot u\pi^n \in A$. That is false, as $\pi$ is not a unit.
 
 The steps from 3 to 1 use only that $\mathfrak{m}$ is principal and not zero. Therefore a Noetherian valuation ring $V$ that is not a field is a DVR: its maximal ideal is finitely generated, so it is principal by @prop:dede-valuation-local.
 
 ::: example ex:dede-cusp (The hypotheses are needed)
-- The cusp. Let $R = k[x^2, x^3]$, $\mathfrak{n} = (x^2, x^3)$ and $A = R_{\mathfrak{n}}$. This is a Noetherian local domain of dimension $1$, since $R \subset k[x]$ is integral. It is not a DVR: $x = x^3/x^2$ is integral over $A$ and is not in $A$. The maximal ideal needs two generators, because $\mathfrak{n}/\mathfrak{n}^2$ has the basis $x^2, x^3$ over $k$.
+- The cusp. Let $R = k[x^2, x^3]$, $\mathfrak{n} = (x^2, x^3)$ and $A = R_{\mathfrak{n}}$. This is a Noetherian local domain of dimension $1$, since $R \subset k[x]$ is integral. It is not a DVR: $x = x^3/x^2$ is integral over $A$ and is not in $A$. If $x = f/s$ with $f, s \in R$ and $s(0) \ne 0$, then $f = sx$ has a nonzero coefficient at $x$, which no element of $R$ has. The maximal ideal needs two generators, because $\mathfrak{n}/\mathfrak{n}^2$ has the basis $x^2, x^3$ over $k$.
 - Dimension $2$. The ring $k[x, y]_{(x, y)}$ is Noetherian, local and integrally closed, and it is not a DVR.
 - Not Noetherian. The valuation ring of @ex:dede-lex has the principal maximal ideal $(y)$, and it is not a DVR.
 :::

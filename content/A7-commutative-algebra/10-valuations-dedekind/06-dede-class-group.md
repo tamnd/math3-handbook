@@ -72,16 +72,16 @@ For $d \equiv 1 \pmod 4$ the ring $\mathbb{Z}[\sqrt d]$ is not a Dedekind domain
 
 ## The class group of $\mathbb{Z}[\sqrt{-5}]$
 
-View $\mathbb{Z}[\sqrt{-5}]$ in the complex plane. A nonzero ideal $I$ is a lattice, and the square of the absolute value of $\alpha$ is $N(\alpha)$. The *area* of a lattice is the area of the parallelogram on a basis. For the whole ring it is $\sqrt 5$, and for $I$ it is $\sqrt 5\,N(I)$.
+View $\mathbb{Z}[\sqrt{-5}]$ in the complex plane. A nonzero ideal $I$ is a lattice, and the square of the absolute value of $\alpha$ is $N(\alpha)$. In $\mathbb{Z}[\sqrt d]$ with $d > 0$ the norm is not the square of an absolute value, so the argument below covers only $d < 0$. The *area* of a lattice is the area of the parallelogram on a basis. For the whole ring it is $\sqrt 5$, and for $I$ it is $\sqrt 5\,N(I)$.
 
 ::: lemma lem:dede-short-vector (A short vector in a lattice)
-Let $\Lambda = \mathbb{Z}\alpha_1 + \mathbb{Z}\alpha_2 \subset \mathbb{C}$ be a lattice of area $S > 0$. A nonzero $\alpha \in \Lambda$ of smallest absolute value satisfies $|\alpha|^2 \le \frac{2}{\sqrt 3}S$.
+Let $\Lambda = \mathbb{Z}\alpha_1 + \mathbb{Z}\alpha_2 \subset \mathbb{C}$ be a lattice of area $\Delta > 0$. A nonzero $\alpha \in \Lambda$ of smallest absolute value satisfies $|\alpha|^2 \le \frac{2}{\sqrt 3}\Delta$.
 :::
 
 ::: proof
-Since $\alpha$ is shortest, $\alpha/m \notin \Lambda$ for $m \ge 2$. So its coordinates in the basis $\alpha_1, \alpha_2$ are coprime, and $\alpha$ is part of a basis $\alpha, \beta$ of $\Lambda$. Let $h$ be the distance of $\beta$ from the line $\mathbb{R}\alpha$, so $S = |\alpha|h$. Adding a multiple of $\alpha$ to $\beta$, we may assume that the foot of the perpendicular from $\beta$ to the line is at distance at most $|\alpha|/2$ from $0$. Then
+Since $\alpha$ is shortest, $\alpha/m \notin \Lambda$ for $m \ge 2$. So its coordinates in the basis $\alpha_1, \alpha_2$ are coprime, and $\alpha$ is part of a basis $\alpha, \beta$ of $\Lambda$. Let $h$ be the distance of $\beta$ from the line $\mathbb{R}\alpha$, so $\Delta = |\alpha|h$. Adding a multiple of $\alpha$ to $\beta$, we may assume that the foot of the perpendicular from $\beta$ to the line is at distance at most $|\alpha|/2$ from $0$. Then
 $$ |\alpha|^2 \le |\beta|^2 \le \tfrac14|\alpha|^2 + h^2 , $$
-so $h \ge \frac{\sqrt 3}{2}|\alpha|$, and $S = |\alpha|h \ge \frac{\sqrt 3}{2}|\alpha|^2$.
+so $h \ge \frac{\sqrt 3}{2}|\alpha|$, and $\Delta = |\alpha|h \ge \frac{\sqrt 3}{2}|\alpha|^2$.
 :::
 
 So every nonzero ideal $I$ of $\mathbb{Z}[\sqrt{-5}]$ contains a nonzero $\alpha$ with

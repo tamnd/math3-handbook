@@ -25,13 +25,13 @@ assert len(set(TABLE.values())) == len(TABLE)
 assert all((n % m == 0) == all(a <= b for a, b in zip(TABLE[m], TABLE[n])) for m in range(1, 60) for n in range(1, 60))
 
 ALT = ("Seven rounded boxes. Top row, with arrows from left to right: valuation ring, DVR, Dedekind domain. The first "
-       "arrow is marked Noetherian, not a field, the second marked at every nonzero prime. An arrow both ways runs "
+       "arrow is marked Noetherian, not a field, the second marked Noetherian, at every nonzero prime. An arrow both ways runs "
        "from Dedekind domain down to: nonzero ideals are invertible. In the lower row arrows run from right to left: "
        "invertible ideals, unique factorization, class group, torsion-free modules.")
 
 COL = "accent"
 TOP, LOW, H = 1.55, 0.0, 0.56
-BOX = {"val": (0.9, TOP, 1.75, ["valuation ring"]), "dvr": (4.35, TOP, 1.2, ["DVR"]),
+BOX = {"val": (0.9, TOP, 1.75, ["valuation ring"]), "dvr": (4.0, TOP, 1.2, ["DVR"]),
        "ded": (7.9, TOP, 1.9, ["Dedekind domain"]), "inv": (7.9, LOW, 1.9, ["nonzero ideals", "are invertible"]),
        "fac": (5.4, LOW, 1.9, ["unique factorization", "of ideals"]), "cl": (3.05, LOW, 1.5, ["class group"]),
        "mod": (0.9, LOW, 1.75, ["torsion-free", "modules"])}
@@ -53,7 +53,7 @@ def chapter_map(c):
             c.text(((p + q) / 2, y + 0.16 - 0.32 * k), line, pos="center", size="scriptsize", color="muted")
 
     across("val", "dvr", ["Noetherian,", "not a field"])
-    across("dvr", "ded", ["at every", "nonzero prime"])
+    across("dvr", "ded", ["Noetherian, at", "every nonzero prime"])
     c.arrow((7.9, TOP - H / 2 - 0.05), (7.9, LOW + H / 2 + 0.05), color=COL, width=0.8, both=True)
     across("inv", "fac")
     across("fac", "cl")

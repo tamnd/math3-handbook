@@ -54,7 +54,7 @@ The $2$-adic valuation on $\mathbb{Q}$. Each number stands above its value in th
 ::: proposition prop:dede-value-group (Valuation rings come from valuations)
 1. Let $v$ be a valuation on $K$. Then $V = \{\alpha \in K : v(\alpha) \ge 0\}$ is a valuation ring of $K$. Its units are the $\alpha$ with $v(\alpha) = 0$, and its maximal ideal is $\{\alpha : v(\alpha) > 0\}$.
 2. Let $V$ be a valuation ring of $K$. Order the group $K^\times/V^\times$ by $\alpha V^\times \le \beta V^\times$ when $\beta/\alpha \in V$. This is an ordered abelian group, and $K^\times \to K^\times/V^\times$ is a valuation with valuation ring $V$.
-3. Two valuations $v$, $v'$ on $K$ with the same valuation ring differ by an isomorphism of ordered groups $v(K^\times) \cong v'(K^\times)$.
+3. Let $v$ and $v'$ be valuations on $K$ with the same valuation ring. Then there is an isomorphism of ordered groups $\varphi \colon v(K^\times) \to v'(K^\times)$ with $v' = \varphi \circ v$ on $K^\times$.
 :::
 
 ::: proof
@@ -70,11 +70,11 @@ Let $K = k(x, y)$. For a nonzero polynomial $f = \sum c_{ij}x^iy^j$ let $v(f)$ b
 
 Let $V$ be the valuation ring. Every positive value is at least $(0, 1)$, so the maximal ideal is $(y)$. But $v(x) > nv(y)$ for all $n$, so $x$ is divisible by every power of $y$ (@fig:dede-lex). In
 $$ (x) \subset (x/y) \subset (x/y^2) \subset \cdots $$
-each step is strict, so $V$ is not Noetherian. The elements whose value has positive first coordinate form a prime $\mathfrak{p}$, the union of this chain, and $0 \subset \mathfrak{p} \subset (y)$. So $\dim V \ge 2$. @exr:dede-lex describes $V$ by substitution.
+each step is strict, so $V$ is not Noetherian. Together with $0$, the elements whose value has positive first coordinate form a prime $\mathfrak{p}$, the union of this chain, and $0 \subset \mathfrak{p} \subset (y)$. So $\dim V \ge 2$. @exr:dede-lex describes $V$ by substitution.
 :::
 
 ::: figure fig:dede-lex {fig=a7-dede-lex width=0.6}
-The value group $\mathbb{Z}^2$ with the lexicographic order, where $x$ has value $(1, 0)$ and $y$ has value $(0, 1)$. The filled points in the shaded region are the values at least $0$: the origin, the points above it, and everything to its right. The hollow points are negative. The value of $x$ lies above all the values of $y, y^2, y^3$ and so on.
+The value group $\mathbb{Z}^2$ with the lexicographic order, where $x$ has value $(1, 0)$ and $y$ has value $(0, 1)$. The filled points in the shaded region are the values at least $0$: the origin, the points above it, and everything to its right. The hollow points are negative. The value of $x$ is larger than all the values of $y, y^2, y^3$ and so on.
 :::
 
 ## Every local ring lies under a valuation ring
