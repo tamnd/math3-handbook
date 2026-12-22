@@ -40,7 +40,7 @@ So on a compact surface a harmonic differential that is $df$ for a global functi
 
 ## Holomorphic and antiholomorphic parts
 
-By the formulas of Chapter 3, $\star$ multiplies forms of type $(1, 0)$ by $-i$ and forms of type $(0, 1)$ by $i$. So the two parts of a $1$-form $\omega$ are
+By @prop:sdf-star-conformal, $\star$ multiplies forms of type $(1, 0)$ by $-i$ and forms of type $(0, 1)$ by $i$. So the two parts of a $1$-form $\omega$ are
 
 $$ \omega^{1, 0} = \tfrac{1}{2} (\omega + i \star \omega) , \qquad \omega^{0, 1} = \tfrac{1}{2} (\omega - i \star \omega) . $$ {#eq:hodg-parts-star}
 
@@ -49,19 +49,19 @@ A smooth $1$-form $\omega$ on $X$ is harmonic if and only if $\omega = \alpha + 
 :::
 
 ::: proof
-Let $\omega$ be harmonic. By @eq:hodg-parts-star the form $\omega^{1, 0}$ is closed. In a chart it is $f \, dz$, and $0 = d(f \, dz) = \bar\partial f \wedge dz$ gives $\partial f / \partial \bar z = 0$. So $f$ is holomorphic and $\alpha = \omega^{1, 0}$ is in $\Omega(X)$. In the same way $\omega^{0, 1}$ is closed, and its conjugate $\beta$ is a closed form of type $(1, 0)$, so $\beta \in \Omega(X)$.
+Let $\omega$ be harmonic. By @eq:hodg-parts-star the form $\omega^{1, 0}$ is closed, so $\alpha = \omega^{1, 0}$ is in $\Omega(X)$ by @thm:sdf-closed. In the same way $\omega^{0, 1}$ is closed, and its conjugate $\beta$ is a closed form of type $(1, 0)$, so $\beta \in \Omega(X)$.
 
-Conversely, let $\alpha \in \Omega(X)$. Then $d\alpha = 0$ and $d \star \alpha = - i \, d\alpha = 0$, so $\alpha$ is harmonic. The equations @eq:hodg-harmonic are linear, and $\star \bar\omega = \overline{\star \omega}$, so $\bar\omega$ is harmonic when $\omega$ is, and $\alpha + \bar\beta$ is harmonic. Since $\alpha$ has type $(1, 0)$ and $\bar\beta$ type $(0, 1)$, they are the two parts of $\omega$, which are unique. Last, $\star \star \omega = - \omega$ is closed when $\omega$ is, so $\star \omega$ is harmonic.
+Conversely, let $\alpha \in \Omega(X)$. Then $d\alpha = 0$ by the same theorem and $d \star \alpha = - i \, d\alpha = 0$, so $\alpha$ is harmonic. The equations @eq:hodg-harmonic are linear, and $\star \bar\omega = \overline{\star \omega}$, so $\bar\omega$ is harmonic when $\omega$ is, and $\alpha + \bar\beta$ is harmonic. Since $\alpha$ has type $(1, 0)$ and $\bar\beta$ type $(0, 1)$, they are the two parts of $\omega$, which are unique. Last, $\star \star \omega = - \omega$ is closed when $\omega$ is, so $\star \omega$ is harmonic.
 :::
 
-For example, $\mathbb{P}^1$ has no holomorphic differential but $0$. So it has no harmonic differential but $0$. The surface $X_{a, b}$ of @ex:hodg-l-shape has the harmonic differentials $dz$ and $d\bar z$, and so $dx$ and $dy$. We shall see that there are two more dimensions of them.
+For example, $\mathbb{P}^1$ has no holomorphic differential but $0$ (@prop:sdf-sphere-dz). So it has no harmonic differential but $0$. The surface $X_{a, b}$ of @ex:hodg-l-shape has the harmonic differentials $dz$ and $d\bar z$, and so $dx$ and $dy$. We shall see that there are two more dimensions of them.
 
 ::: proposition prop:hodg-torus (Harmonic differentials on a torus)
 The harmonic differentials on $X = \mathbb{C}/\Lambda$ are the forms $a \, dx + b \, dy$ with $a, b \in \mathbb{C}$. Each class in $H^1(X; \mathbb{C})$ contains exactly one of them.
 :::
 
 ::: proof
-The forms $dx$ and $dy$ are invariant under translations, so they are forms on $X$, and they are harmonic. Let $\alpha \in \Omega(X)$. Then $\alpha / dz$ is a holomorphic function on the compact surface $X$, so $\alpha = c \, dz$ by @thm:rsurf-compact-constant. By @prop:hodg-harmonic-split the harmonic differentials are the $c \, dz + c' \, d\bar z$, and these are the combinations of $dx$ and $dy$ (@fig:hodg-harmonic-torus).
+The forms $dx$ and $dy$ are invariant under translations, so they are forms on $X$, and they are harmonic. Each $\alpha \in \Omega(X)$ is $c \, dz$ with $c \in \mathbb{C}$ by @prop:sdf-torus-dz. By @prop:hodg-harmonic-split the harmonic differentials are the $c \, dz + c' \, d\bar z$, and these are the combinations of $dx$ and $dy$ (@fig:hodg-harmonic-torus).
 
 The space $H^1(X; \mathbb{C})$ has dimension $2$. The form $a \, dx + b \, dy$ has the period $a \operatorname{Re} \lambda + b \operatorname{Im} \lambda$ along the segment from $0$ to $\lambda \in \Lambda$. If it is $0$ for two $\lambda$ that are independent over $\mathbb{R}$, then $a = b = 0$. So the map from the harmonic differentials to $H^1(X; \mathbb{C})$ is injective between spaces of dimension $2$, and it is bijective.
 :::

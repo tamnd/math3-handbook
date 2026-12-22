@@ -30,7 +30,7 @@ The inequality @eq:hodg-riemann-inequality is Riemann's half of the Riemann-Roch
 
 For $g = 0$ the function has one simple pole, so it is a biholomorphic map $X \to \mathbb{P}^1$ (@cor:brc-simple-pole). Every compact Riemann surface of genus $0$ is $\mathbb{P}^1$. For $g = 1$ the order is $2$, as for $\wp$. Order $1$ is not possible for $g \ge 1$, by the same corollary. On the surface of $y^2 = x^5 - 1$ of genus $2$, the function $x$ has a pole of order $2$ at $\infty$, below the bound $3$. For most points of this surface the order $3$ is needed, as Chapter 6 shows.
 
-Several results of Chapters 2 and 3 were stated for compact surfaces with a nonconstant meromorphic function. They now hold for all compact Riemann surfaces. In particular the zeros minus the poles of each nonzero meromorphic differential number $2g - 2$.
+Several results of Chapters 2 and 3, such as @thm:sdf-degree, were stated for compact surfaces with a nonconstant meromorphic function. They now hold for all compact Riemann surfaces.
 
 ## Points and charts
 

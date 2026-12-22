@@ -2,7 +2,7 @@
 title: Square integrable forms
 ---
 
-Let $X$ be a Riemann surface, compact or not. Write $A^1_c(X)$ for the complex vector space of the smooth $1$-forms on $X$ with compact support. Chapter 3 gave it the inner product $\langle \omega, \eta \rangle = \int_X \omega \wedge \star \bar\eta$, which is linear in the first slot, and the norm $\| \omega \|$. In a chart, $\omega \wedge \star \bar\eta = (P \bar R + Q \bar S) \, dx \wedge dy$ for $\omega = P \, dx + Q \, dy$ and $\eta = R \, dx + S \, dy$. This space is not complete, so a sequence of forms whose energies tend to the infimum may have no limit in it. We add the limits.
+Let $X$ be a Riemann surface, compact or not. Write $A^1_c(X)$ for the complex vector space of the smooth $1$-forms on $X$ with compact support. It has the inner product $\langle \omega, \eta \rangle = \int_X \omega \wedge \star \bar\eta$ of @def:sdf-inner-product, which is linear in the first slot, and the norm $\| \omega \|$. In a chart, $\omega \wedge \star \bar\eta = (P \bar R + Q \bar S) \, dx \wedge dy$ for $\omega = P \, dx + Q \, dy$ and $\eta = R \, dx + S \, dy$ (@eq:sdf-pointwise). This space is not complete, so a sequence of forms whose energies tend to the infimum may have no limit in it. We add the limits.
 
 ## The completion
 

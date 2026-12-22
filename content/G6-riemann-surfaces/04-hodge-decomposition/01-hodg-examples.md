@@ -54,6 +54,6 @@ The plan has three steps.
 
 ::: check chk:hodg-examples
 1. In @ex:hodg-l-shape, let $a = b = 1$. Cut $P$ into three unit squares, and count the vertices, edges and squares of the glued surface. Find the genus again.
-2. A nonzero holomorphic differential on a compact surface of genus $g$ has $2g - 2$ zeros, counted with order, when the surface has a nonconstant meromorphic function. Check this for $dz$ on $X_{a, b}$.
+2. By @thm:sdf-degree a nonzero holomorphic differential on a compact surface of genus $g$ has $2g - 2$ zeros, counted with order, when the surface has a nonconstant meromorphic function. Check this for $dz$ on $X_{a, b}$.
 3. Compute $J(\varphi)$ of @ex:hodg-weierstrass for $\varphi(x) = (1 + x)/2$, and find an $\varepsilon$ for which $\varphi_\varepsilon$ does better.
 :::

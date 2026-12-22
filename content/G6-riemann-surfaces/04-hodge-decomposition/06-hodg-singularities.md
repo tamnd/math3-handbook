@@ -44,9 +44,9 @@ A **differential of the second kind** on a Riemann surface is a meromorphic diff
 A **differential of the third kind** on a Riemann surface is a meromorphic differential with at least one residue that is not $0$.
 :::
 
-Holomorphic differentials are the first kind. The theorem gives, for each $p$ and $n \ge 1$, a differential of the second kind with the principal part $dz/z^{n+1}$ at $p$, namely $- \sigma / n$. On a compact surface two differentials with the same poles and principal parts differ by an element of $\Omega(X)$. So each of these differentials is unique up to $g$ parameters.
+Holomorphic differentials are the first kind (@exr:sdf-three-kinds). The theorem gives, for each $p$ and $n \ge 1$, a differential of the second kind with the principal part $dz/z^{n+1}$ at $p$, namely $- \sigma / n$. On a compact surface two differentials with the same poles and principal parts differ by an element of $\Omega(X)$. So each of these differentials is unique up to $g$ parameters.
 
-The residue theorem of Chapter 3 says that the residues of a meromorphic differential on a compact surface have the sum $0$. This is the only condition: given distinct points $p_1, \dots, p_k$ and numbers $c_1, \dots, c_k$ with $c_1 + \dots + c_k = 0$, take a point $q$ not among them. The sum of $c_i$ times the differential with the residues $1$ at $p_i$ and $-1$ at $q$ has the residues $c_i$, and its residue at $q$ is $0$.
+By @thm:sdf-residue-theorem the residues of a meromorphic differential on a compact surface have the sum $0$. This is the only condition: given distinct points $p_1, \dots, p_k$ and numbers $c_1, \dots, c_k$ with $c_1 + \dots + c_k = 0$, take a point $q$ not among them. The sum of $c_i$ times the differential with the residues $1$ at $p_i$ and $-1$ at $q$ has the residues $c_i$, and its residue at $q$ is $0$.
 
 ## Two examples
 

@@ -6349,7 +6349,7 @@
     en: [differentials of the second kind]
     vi: [các vi phân loại hai]
   home: G6/04-hodge-decomposition/06-hodg-singularities
-  prerequisites: [riemann-surface, residue, pole]
+  prerequisites: [meromorphic-differential, residue-of-differential]
   mathlib: none
 - id: differential-third-kind
   term:
@@ -6359,7 +6359,7 @@
     en: [differentials of the third kind]
     vi: [các vi phân loại ba]
   home: G6/04-hodge-decomposition/06-hodg-singularities
-  prerequisites: [riemann-surface, residue, pole]
+  prerequisites: [meromorphic-differential, residue-of-differential]
   mathlib: none
 - id: dirichlet-principle
   term:

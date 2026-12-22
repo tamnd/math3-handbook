@@ -74,13 +74,13 @@ Let $X$ be a compact Riemann surface of genus $g$.
 
 ::: proof
 1. The first statement is @prop:hodg-closed-split. So $\mathcal{H}(X) \to H^1(X; \mathbb{C})$ is an isomorphism. The complex dimension of the right side is the real dimension of $H^1(X)$. By de Rham's theorem (@thm:drc-de-rham) this is the rank of $H_1(X, \mathbb{Z})$, which is $2g$ by @eq:rsurf-euler-genus.
-2. By @prop:hodg-harmonic-split each harmonic differential is $\alpha + \bar\beta$ in exactly one way. The two parts are orthogonal, since forms of type $(1, 0)$ are orthogonal to forms of type $(0, 1)$. Conjugation maps $\Omega(X)$ to $\overline{\Omega(X)}$ and takes a basis to a basis. So both spaces have the same dimension $d$, and $2d = 2g$.
-3. By de Rham's theorem each homomorphism is the period map of a closed form, whose class is unique. By part 1 the class contains exactly one harmonic differential, and part 2 gives $\alpha$ and $\beta$.
+2. By @prop:hodg-harmonic-split each harmonic differential is $\alpha + \bar\beta$ in exactly one way. The two parts are orthogonal by @prop:sdf-orthogonal. Conjugation maps $\Omega(X)$ to $\overline{\Omega(X)}$ and takes a basis to a basis. So both spaces have the same dimension $d$, and $2d = 2g$.
+3. By de Rham's theorem each homomorphism is the period map of a closed form, whose class is unique by @thm:sdf-period-map. By part 1 the class contains exactly one harmonic differential, and part 2 gives $\alpha$ and $\beta$.
 :::
 
 G4 states de Rham's theorem without proof. We use it for the dimension of $H^1(X)$ and for the existence of a closed form with given periods, and nowhere else in the existence proofs.
 
-So the topology of $X$ fixes the number of holomorphic differentials. The genus $0$ gives $\Omega(\mathbb{P}^1) = 0$, and a torus has $\Omega = \mathbb{C} \, dz$. On the surface of $y^2 = x^5 - 1$ the forms $dx/y$ and $x \, dx/y$ are a basis of $\Omega(X)$. The surface $X_{a, b}$ of @ex:hodg-l-shape has a holomorphic differential that is not a multiple of $dz$. In general the $g$ differentials $x^k \, dx/y$, $0 \le k \le g - 1$, are a basis on a hyperelliptic surface, since they are independent.
+So the topology of $X$ fixes the number of holomorphic differentials. The genus $0$ gives $\Omega(\mathbb{P}^1) = 0$, and a torus has $\Omega = \mathbb{C} \, dz$. The surface $X_{a, b}$ of @ex:hodg-l-shape has a holomorphic differential that is not a multiple of $dz$. On a hyperelliptic surface the $g$ differentials $x^k \, dx/y$, $0 \le k \le g - 1$, are a basis, since they are independent (@prop:sdf-hyperelliptic-differentials). For $y^2 = x^5 - 1$ they are $dx/y$ and $x \, dx/y$.
 
 ::: corollary cor:hodg-dbar (When a form is ∂̄f)
 Let $X$ be a compact Riemann surface and $\eta$ a smooth form of type $(0, 1)$ on $X$. Then $\eta = \bar\partial f$ for a smooth function $f$ on $X$ if and only if $\int_X \eta \wedge \omega = 0$ for all $\omega \in \Omega(X)$.
@@ -89,7 +89,7 @@ Let $X$ be a compact Riemann surface and $\eta$ a smooth form of type $(0, 1)$ o
 ::: proof
 For $\omega \in \Omega(X)$ and smooth $f$, $\bar\partial f \wedge \omega = df \wedge \omega = d(f \omega)$, since $\partial f \wedge \omega = 0$ and $d\omega = 0$. So $\int_X \bar\partial f \wedge \omega = 0$ by Stokes's theorem.
 
-Conversely, take the parts of type $(0, 1)$ in $\eta = h + df_1 + \star df_2$. The part of $h$ is $\bar\theta$ with $\theta \in \Omega(X)$, and $\star$ multiplies the part $\bar\partial f_2$ of $df_2$ by $i$. So $\eta = \bar\theta + \bar\partial (f_1 + i f_2)$. If $\int_X \eta \wedge \theta = 0$, then $\int_X \bar\theta \wedge \theta = 0$ by the first part. But $i \int_X \theta \wedge \bar\theta = \| \theta \|^2$, so $\theta = 0$.
+Conversely, take the parts of type $(0, 1)$ in $\eta = h + df_1 + \star df_2$. The part of $h$ is $\bar\theta$ with $\theta \in \Omega(X)$, and $\star$ multiplies the part $\bar\partial f_2$ of $df_2$ by $i$. So $\eta = \bar\theta + \bar\partial (f_1 + i f_2)$. If $\int_X \eta \wedge \theta = 0$, then $\int_X \bar\theta \wedge \theta = 0$ by the first part. But $i \int_X \theta \wedge \bar\theta = \| \theta \|^2$ by @thm:sdf-positivity, so $\theta = 0$.
 :::
 
 So the forms of type $(0, 1)$ modulo the $\bar\partial f$ form a space of dimension $g$. Chapter 6 uses this count for the Riemann-Roch theorem.
