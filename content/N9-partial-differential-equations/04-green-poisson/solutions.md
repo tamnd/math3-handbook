@@ -126,7 +126,7 @@ For $n = 3$ there are four charges: $1$ at $x$, $-\frac{1}{|x|}$ at $\tilde x = 
 :::
 
 ::: solution exr:pgn-kelvin
-Let $\rho = |x|$. Then $J_{ij} = \partial_j \sigma_i = \rho^{-2} \big( \delta_{ij} - \frac{2 x_i x_j}{\rho^2} \big)$, with $\delta_{ij}$ equal to $1$ for $i = j$ and $0$ otherwise. The matrix in brackets is a reflection, so $J$ is symmetric and $J J^{\mathsf T} = \rho^{-4} I$. The radial Laplacian (@prop:plp-radial) gives $\Delta \rho^{-2} = (-2)(n - 4) \rho^{-4}$. Hence
+Let $\rho = |x|$. Then $J_{ij} = \partial_j \sigma_i = \rho^{-2} \big( \delta_{ij} - \frac{2 x_i x_j}{\rho^2} \big)$, with $\delta_{ij}$ equal to $1$ for $i = j$ and $0$ otherwise. The matrix in brackets is a reflection, so $J$ is symmetric and $J J^{\mathsf T} = \rho^{-4} I$. The radial Laplacian (@eq:plp-radial-laplacian) gives $\Delta \rho^{-2} = (-2)(n - 4) \rho^{-4}$. Hence
 $$ \Delta \sigma_i = x_i \, \Delta \rho^{-2} + 2 \, \partial_i \rho^{-2} = \big( {-2(n - 4)} - 4 \big) x_i \rho^{-4} = (4 - 2n) \, x_i \rho^{-4} . $$
 
 Let $w(x) = u(\sigma(x))$, and write $\nabla u$ and $\Delta u$ for the values at $\sigma(x)$. The chain rule gives
@@ -152,7 +152,7 @@ The last integral is finite, since the power $n$ is larger than the dimension $n
 :::
 
 ::: solution exr:pgn-exterior-ball
-1. Let $w$ be the difference of two solutions, and let $\varepsilon > 0$. For large $S$ we have $|w| \le \varepsilon$ on $|x| = S$, and $w = 0$ on $|x| = 1$. The maximum principle on $1 < |x| < S$ gives $|w| \le \varepsilon$ there. Let $S \to \infty$ and then $\varepsilon \to 0$.
+1. This is part 2 of @exr:plp-exterior.
 2. Let $v$ solve the Dirichlet problem in the unit ball with the data $g$ (@thm:pgn-dirichlet-ball). Let $u = \mathcal{K}v$, so $u(x) = \frac{1}{|x|} v\big( \frac{x}{|x|^2} \big)$ for $|x| \ge 1$. It is harmonic for $|x| > 1$, continuous for $|x| \ge 1$, and equal to $g$ for $|x| = 1$. Since $|v| \le \max|g|$, it tends to $0$ at infinity.
    For $|y| = 1$, @eq:pgn-ratio gives $\big| \frac{x}{|x|^2} - y \big| = \frac{|x - y|}{|x|}$. So
 $$ u(x) = \frac{1}{|x|} \cdot \frac{1 - |x|^{-2}}{4\pi} \int \frac{|x|^3 g(y)}{|x - y|^3} \, dS(y) = \frac{|x|^2 - 1}{4\pi} \int_{|y| = 1} \frac{g(y)}{|x - y|^3} \, dS(y) . $$
@@ -168,7 +168,7 @@ $$ u(x) = \frac{1}{|x|} \cdot \frac{1 - |x|^{-2}}{4\pi} \int \frac{|x|^3 g(y)}{|
 1. We may take $\alpha < \pi$. Let $s = \frac12$ and $\beta = r^{1/2} \cos\frac\theta2$. This is the real part of $\sqrt z$, so it is harmonic away from the ray $\theta = \pi$. In $U \cap B(0, \rho)$ we have $|\theta| \le \pi - \alpha$, and the same holds for all points of $\bar U \cap B(0, \rho)$ except $0$. There $\cos\frac\theta2 \ge \cos\frac{\pi - \alpha}{2} > 0$. So $\beta$ is continuous, $0$ at $0$ and positive elsewhere on $\bar U \cap \bar B(0, \frac\rho2)$. It is a barrier near $0$, and @lem:pgn-barrier shows that $0$ is regular.
 2. Rotate so that the segment is $\theta = \pi$, $0 \le r \le \rho$. Take $s = \frac14$ and $\beta = r^{1/4} \cos\frac\theta4$. It is harmonic away from the ray $\theta = \pi$, so on $U \cap B(0, \rho)$. It is an even function of $\theta$, so its limits from both sides of the ray agree, and $\beta$ is continuous on $\mathbb{R}^2$. Since $\cos\frac\theta4 \ge \cos\frac\pi4 > 0$, it is positive except at $0$. So it is a barrier near $0$.
 
-In $\mathbb{R}^3$ this fails: @ex:pgn-spine contains a segment that ends at $0$.
+In $\mathbb{R}^3$ this fails: in @ex:pgn-spine the complement of $U$ contains a segment that ends at $0$, and $0$ is not regular.
 :::
 
 ::: solution exr:pgn-green-essay
@@ -201,7 +201,7 @@ In each case the error inside is smaller than the error on the boundary, as @eq:
 :::
 
 ::: solution exr:pgn-lean-radial
-The first derivative of $s \mapsto s^{-1}$ is $-(s^2)^{-1}$ for all real $s$ in Mathlib, where $0^{-1} = 0$. The second derivative at $r > 0$ is $\frac{2}{r^3}$.
+The first derivative of $s \mapsto s^{-1}$ is $-(s^2)^{-1}$ for all real $s$ in Mathlib, where $0^{-1} = 0$.
 
 ```lean
 import Mathlib.Analysis.Calculus.Deriv.Add

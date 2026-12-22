@@ -99,7 +99,7 @@ In Lean with Mathlib, prove that $w(r) = \frac1r$ satisfies $w'' + \frac2r w' = 
 
 ## Talk about it
 
-- The Green's function is symmetric: a source at $x$ warms $y$ as much as a source at $y$ warms $x$. Is this plausible for a point in a narrow corner? What would you tell someone who does not believe it?
+- The Green's function is symmetric: a source at $x$ warms $y$ as much as a source at $y$ warms $x$. Is this plausible for a point in a narrow bay? What would you tell someone who does not believe it?
 - A computer can solve the Dirichlet problem for almost every region. What is Poisson's formula still good for?
 - Teach the method of images to someone with a mirror and a lamp. What does the mirror show correctly, and where does the picture fail?
 - Project: extend the program to a cube, and place charges outside its corners and edges. How does the error on the boundary change, and where is it largest?

@@ -48,7 +48,7 @@ func Poisson(g func(Point) float64, x Point, m int) float64 {
 | $32$ | $0.8291796$ | $< 10^{-14}$ | $0.9463$ | $4.3 \cdot 10^{-2}$ |
 
 ::: pitfall pit:pgn-near-boundary (Close to the sphere)
-When $x$ is near the sphere, the kernel is a narrow peak of width about $1 - |x|$. A rule whose points are farther apart than this does not see the peak. At the height $0.95$ the value for $m = 4$ is wrong by $0.77$, although the program gives no warning. A test with $g = 1$ shows the fault, since the result must be $1$. For a point near the sphere, compute $u(x) = g(x_0) + \int K(x, y) (g(y) - g(x_0)) \, dS(y)$ with the nearest point $x_0$ of the sphere. The peak is then multiplied by a small number, as in step 4 of the proof of @thm:pgn-poisson-ball.
+When $x$ is near the sphere, the kernel is a narrow peak of width about $1 - |x|$. A rule whose points are farther apart than this does not see the peak. A test with $g = 1$ shows the fault, since the result must be $1$. For a point near the sphere, compute $u(x) = g(x_0) + \int K(x, y) (g(y) - g(x_0)) \, dS(y)$ with the nearest point $x_0$ of the sphere. The peak is then multiplied by a small number, as in step 4 of the proof of @thm:pgn-poisson-ball.
 :::
 
 ## Charges outside the region

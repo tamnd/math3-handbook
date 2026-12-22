@@ -14,10 +14,10 @@ Zaremba and Lebesgue found regions for which the problem has no solution [@zarem
 
 ## Where it goes
 
-Chapter 5 finds the kernel of the heat equation, which plays the part of $\Phi$. Chapter 6 solves the wave equation, again with integrals over spheres. Chapter 7 returns to $-\Delta u = f$ with weak solutions, for which no regular boundary is needed. Chapter 8 uses the Green's function to show that the inverse of $-\Delta$ is a compact operator. Chapter 11 finds a fundamental solution for each operator with constant coefficients. N11 Elliptic Equations proves that $u$ is of class $C^2$ up to a smooth boundary, which we used as a hypothesis in @eq:pgn-green-solution.
+Chapter 5 finds the kernel of the heat equation, which plays the part of $\Phi$. Chapter 6 solves the wave equation, again with integrals over spheres. Chapter 7 finds the eigenfunctions of $-\Delta$ on each bounded open set, and no regular boundary is needed. Chapter 8 returns to $-\Delta u = f$ and finds $u$ as the function with the least energy. Chapter 11 finds a fundamental solution for each operator with constant coefficients. N11 Elliptic Equations proves that $u$ is of class $C^2$ up to a smooth boundary, which we used as a hypothesis in @eq:pgn-green-solution.
 
 ## Other books
 
-[@evans2010, Section 2.2.4] derives the Green's functions of the half-space and the ball in the same way. [@john1982, Chapter 4] treats Poisson's formula and Perron's method in a few pages. [@gilbargtrudinger2001, Sections 2.4 to 2.9] has all topics of this chapter, with Wiener's criterion. [@morters2010, Chapter 3] solves the Dirichlet problem with Brownian motion.
+[@evans2010, Section 2.2.4] derives the Green's functions of the half-space and the ball in the same way. [@john1982, Chapter 4] treats Poisson's formula and Perron's method in a few pages. [@gilbargtrudinger2001, Sections 2.4 to 2.9] treats Green's functions, Poisson's formula, Perron's method and Wiener's criterion. [@morters2010, Chapter 3] solves the Dirichlet problem with Brownian motion.
 
 Mathlib has Poisson's formula in the disc, as `HarmonicOnNhd.circleAverage_poissonKernel_smul` and `HarmonicContOnCl.circleAverage_poissonKernel_smul`. It has the divergence theorem on a box, as `MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable` [@mathlib2026]. The Newtonian potential, Poisson's formula for a ball in $\mathbb{R}^n$ and Perron's method are not in Mathlib.

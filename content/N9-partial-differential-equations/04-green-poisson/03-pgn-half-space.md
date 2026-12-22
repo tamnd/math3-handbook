@@ -34,7 +34,7 @@ $$ u(x) = \int_{\mathbb{R}^{n-1}} P(x, y) \, g(y) \, dy = \frac{2 x_n}{n\omega_n
 Then $u$ is harmonic on $\mathbb{R}^n_+$, $|u| \le \sup |g|$, and $u(x) \to g(y_0)$ as $x \to (y_0, 0)$, for each $y_0 \in \mathbb{R}^{n-1}$. Among the bounded functions this is the only harmonic function on $\mathbb{R}^n_+$ with these boundary values.
 :::
 
-@exr:pgn-half-space asks for the proof. The existence part has the same steps as the proof of @thm:pgn-poisson-ball for the ball, which the next section gives in full. The uniqueness part uses a reflection. If $w$ is the difference of two bounded solutions, it is $0$ on the plane. Its odd extension $w(x^*) = -w(x)$ is harmonic on $\mathbb{R}^n$ by @prop:pgn-reflection. That proposition depends on the formula for the ball and not on this section. The extension is bounded, so it is constant by Liouville's theorem, and the constant is $0$.
+@exr:pgn-half-space asks for the proof. The existence part has the same steps as the proof of @thm:pgn-poisson-ball for the ball, which the next section gives in full. The uniqueness part uses @prop:pgn-reflection, whose proof depends on the formula for the ball and not on this section.
 
 Without the word "bounded" the claim is false: the function $x_n$ is harmonic, and it is $0$ on the plane.
 

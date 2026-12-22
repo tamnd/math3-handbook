@@ -39,7 +39,7 @@ which is the claim.
 If $u$ vanishes near $\partial U$, only the first integral remains, and the formula is @eq:pgn-delta again. If $u$ is harmonic, only the second one remains.
 
 ::: pitfall pit:pgn-too-many-data (The formula is not a solution)
-For harmonic $u$ the formula needs $u$ and $\partial_\nu u$ on the boundary. By @cor:plp-uniqueness the values of $u$ already determine $u$, and so they determine $\partial_\nu u$. If we put two functions that do not fit together into the right side, the result is harmonic in $U$, but it does not have these boundary values.
+For harmonic $u$ the formula needs $u$ and $\partial_\nu u$ on the boundary. By @cor:plp-uniqueness the values of $u$ already determine $u$, and so they determine $\partial_\nu u$. Now put two functions that do not fit together into the right side. The result is harmonic in $U$, but its values and its normal derivative on the boundary are not both the given ones.
 :::
 
 ## The Green's function
@@ -74,9 +74,9 @@ Let $U$ be a bounded open set that has a Green's function $G$.
 3. Let $\partial U$ be smooth, and let each $h_x$ be of class $C^2$ on an open set that contains $\bar U$. Then $G(x, y) = G(y, x)$ for all $x \ne y$ in $U$.
 :::
 
-@exr:pgn-symmetry asks for the proof. Part 1 follows from uniqueness for the Dirichlet problem, and part 2 from the maximum principle. Part 3 uses the second identity on $U$ without two small balls. If $U$ is not connected, a source in one component does not heat the others, and $G(x, y) = 0$ for $x$ and $y$ in different components.
+@exr:pgn-symmetry asks for the proof. If $U$ is not connected, a source in one component does not heat the others, and $G(x, y) = 0$ for $x$ and $y$ in different components.
 
-The symmetry has a surprising meaning. A source at $x$ makes the point $y$ as warm as the same source at $y$ would make $x$. This holds even if $x$ lies in a narrow corner and $y$ in the middle.
+The symmetry has a surprising meaning. A source at $x$ makes the point $y$ as warm as the same source at $y$ would make $x$. This holds even if $x$ lies in a narrow bay and $y$ in the middle.
 
 For $n \ge 3$ the function $\Phi$ is positive on $\partial U$, so $h_x \ge 0$ and
 $$ 0 \le G(x, y) \le \Phi(y - x) . $$ {#eq:pgn-green-bound}

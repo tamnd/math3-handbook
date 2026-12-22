@@ -11,7 +11,7 @@ title: Summary
 - The formula gives Harnack's inequality with the best constants (@prop:pgn-harnack) and the reflection principle (@prop:pgn-reflection). The Kelvin transform exchanges the inside and the outside of a sphere (@prop:pgn-kelvin).
 - The supremum of all subharmonic functions below the data is harmonic (@thm:pgn-perron). A barrier makes a boundary point regular (@lem:pgn-barrier).
 - The Dirichlet problem has a solution for all continuous data if and only if all boundary points are regular. An exterior ball at each boundary point is enough (@thm:pgn-regular).
-- An isolated boundary point and the tip of a thin spine are not regular (@ex:pgn-punctured-ball, @ex:pgn-spine). Wiener's criterion decides all cases (@rem:pgn-wiener).
+- An isolated boundary point and the tip of a thin spine are not regular (@ex:pgn-punctured-ball, @ex:pgn-spine). For $n \ge 3$ Wiener's criterion decides all cases (@rem:pgn-wiener).
 - Charges outside a region give a function that is exactly harmonic, and the error on the boundary bounds the error inside (@alg:pgn-charges, @eq:pgn-error-bound).
 
 ## Symbols
