@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Hilbert proved the syzygy theorem and found the series of @eq:exto-hilbert-series in 1890, for ideals of forms and their invariants [@hilbert1890]. Künneth computed the Betti numbers and the torsion of a product of manifolds in 1923 [@kunneth1923]. Baer studied the classes of extensions of abelian groups and their sum in 1934 [@baer1934].
+Hilbert proved the syzygy theorem in 1890, in his paper on ideals of forms and their invariants [@hilbert1890]. The series of @eq:exto-hilbert-series has his name. Künneth found the Betti numbers of a product of manifolds in 1923 [@kunneth1923] and the torsion in 1924 [@kunneth1924]. Baer studied the classes of extensions of abelian groups and their sum in 1934 [@baer1934].
 
 Eilenberg and Mac Lane brought topology and extensions together in 1942. They named the group $\operatorname{Ext}$ and proved the universal coefficient theorem for cohomology [@eilenbergmaclane1942]. The book of Cartan and Eilenberg made both functors into derived functors over any ring, and it has the global dimension of a polynomial ring [@cartaneilenberg1956]. Yoneda described $\operatorname{Ext}^n$ without resolutions [@yoneda1954]. The complex of @sec:exto-koszul has its name from Koszul's work on Lie algebras [@koszul1950], and @thm:exto-cyclic-test is due to Auslander [@auslander1955]. See also [@weibel1999].
 

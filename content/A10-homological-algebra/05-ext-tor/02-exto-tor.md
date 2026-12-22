@@ -26,7 +26,7 @@ We could also resolve $M$. The next theorem says that the result is the same, an
 ::: theorem thm:exto-tor-balance (Balance of Tor)
 Let $P \to M$ be a flat resolution of the right module $M$, and $Q \to N$ a flat resolution of the left module $N$. Then the morphisms
 $$ P \otimes_R N \leftarrow P \otimes_R Q \to M \otimes_R Q $$ {#eq:exto-tor-balance}
-are quasi-isomorphisms. So $\operatorname{Tor}_i^R(M, N) \cong H_i(P \otimes_R N) \cong H_i(M \otimes_R Q)$ for all $i$, naturally in $M$ and $N$.
+are quasi-isomorphisms. So $\operatorname{Tor}_i^R(M, N) \cong H_i(P \otimes_R N) \cong H_i(M \otimes_R Q)$ for all $i$. For a fixed $P$ the first isomorphism is natural in $N$, and for a fixed $Q$ the composite is natural in $M$. A lift of a homomorphism to the resolutions gives a commutative square, too.
 :::
 
 ::: proof
@@ -34,7 +34,7 @@ The complex $P \otimes_R Q$ is the total complex of the double complex $P_p \oti
 
 All terms are in degrees $\leq 0$. Read the double complexes in the opposite category of abelian groups. There they lie in degrees $\geq 0$, and the signs of the total complex are the same, since $(-1)^{-p} = (-1)^p$. So @cor:chcx-rows-qis applies, and $P \otimes_R Q \to M \otimes_R Q$ is a quasi-isomorphism. In the same way, with columns, $P \otimes_R Q \to P \otimes_R N$ is one, since each $P_p$ is flat.
 
-If $Q$ is a projective resolution, $H_i(M \otimes_R Q)$ is $\operatorname{Tor}_i^R(M, N)$ by definition. So $H_i(P \otimes_R N) \cong \operatorname{Tor}_i^R(M, N)$ for every flat $P$. With this $P$ fixed, the first statement gives the claim for every flat $Q$. The morphisms in @eq:exto-tor-balance commute with lifts of homomorphisms of $M$ and $N$, so the isomorphisms are natural.
+If $Q$ is a projective resolution, $H_i(M \otimes_R Q)$ is $\operatorname{Tor}_i^R(M, N)$ by definition. So $H_i(P \otimes_R N) \cong \operatorname{Tor}_i^R(M, N)$ for every flat $P$. With this $P$ fixed, the first statement gives the claim for every flat $Q$. For projective resolutions every homomorphism has a lift (@thm:resl-comparison). The morphisms in @eq:exto-tor-balance commute with lifts of homomorphisms of $M$ and $N$, and this gives the last claims.
 :::
 
 In @fig:exto-balance the walk is a staircase. For $i = 1$ take a cycle in $P_1 \otimes N$. Lift it to $P_1 \otimes Q_0$, map it to $P_0 \otimes Q_0$, lift the result to $P_0 \otimes Q_1$, and map it to $M \otimes Q_1$.

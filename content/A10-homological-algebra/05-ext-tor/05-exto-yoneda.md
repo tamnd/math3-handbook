@@ -40,7 +40,7 @@ Here $S \to P_{n-2}$ is $[b, x] \mapsto d_{n-1}x$, or $\varepsilon x$ to $A$ if 
 Now let $c(X) = c(X')$. Then $h' - h = gd_n$ for some $g\colon P_{n-1} \to B$. The map $[b, x] \mapsto [b - gx, x]$ sends $(\bar hk, -k)$ to $[\bar hk + gk, -k] = [\bar h'k, -k] = 0$. So it gives a morphism $X(h) \to X(h')$ that is the identity on $B$ and on all $P_j$. Hence $X$, $X(h)$, $X(h')$ and $X'$ are equivalent.
 :::
 
-So the classes of extensions of length $n$ can serve as a definition of $\operatorname{Ext}^n$ in an abelian category that has no projective and no injective objects.
+So the classes of extensions of length $n$, when they form a set, can serve as a definition of $\operatorname{Ext}^n$ in an abelian category that has no projective and no injective objects.
 
 ## The splice and the product
 

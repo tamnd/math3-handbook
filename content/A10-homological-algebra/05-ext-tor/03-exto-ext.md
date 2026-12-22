@@ -47,7 +47,7 @@ $$ \operatorname{Hom}(\mathbb{Z}/n, B) = {}_nB, \qquad \operatorname{Ext}^1(\mat
 So $\operatorname{Ext}^1(\mathbb{Z}/4, \mathbb{Z}) = \mathbb{Z}/4$. In @eq:exto-ext-long for $M = \mathbb{Z}/4$ and the sequence @eq:exto-opening the cokernel of $\operatorname{Hom}(\mathbb{Z}/4, \mathbb{Z}) \to \operatorname{Hom}(\mathbb{Z}/4, \mathbb{Z}/6)$ is the kernel of $6$ on $\operatorname{Ext}^1(\mathbb{Z}/4, \mathbb{Z})$. This is the set $\{0, 2\}$ in $\mathbb{Z}/4$.
 :::
 
-For $m, n \geq 1$ put $d = \gcd(m, n)$. By @prop:exto-tor-z and @eq:exto-ext-cyclic all four groups of $\mathbb{Z}/m$ and $\mathbb{Z}/n$ are isomorphic to $\mathbb{Z}/d$: the tensor product, $\operatorname{Tor}_1$, $\operatorname{Hom}$ and $\operatorname{Ext}^1$. This is an accident of finite cyclic groups.
+For $m, n \geq 1$ put $d = \gcd(m, n)$. By @prop:exto-tor-z and @eq:exto-ext-cyclic all four groups of $\mathbb{Z}/m$ and $\mathbb{Z}/n$ are isomorphic to $\mathbb{Z}/d$: the tensor product, $\operatorname{Tor}_1$, $\operatorname{Hom}$ and $\operatorname{Ext}^1$. The same is true for all finite abelian groups, since all four functors commute with finite direct sums. It fails for $\mathbb{Z}$.
 
 ::: algorithm alg:exto-abelian (Tor and Ext of finitely generated abelian groups)
 Input: integer matrices whose columns are the relations of $A$ and of $B$. Output: $A \otimes B$, $\operatorname{Tor}_1(A, B)$, $\operatorname{Hom}(A, B)$ and $\operatorname{Ext}^1(A, B)$.

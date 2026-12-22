@@ -53,7 +53,7 @@ $$ 0 \to \operatorname{Hom}(B_{n-1}, M) \to \operatorname{Hom}(C_n, M) \to \oper
 and the outer complexes have zero differentials. Up to a sign, the connecting map $\operatorname{Hom}(Z_n, M) \to \operatorname{Hom}(B_n, M)$ is the restriction: extend $f\colon Z_n \to M$ to $C_n$ and compose with $d$. By the projective resolution $0 \to B_n \to Z_n \to H_n(C) \to 0$ its kernel is $\operatorname{Hom}(H_n(C), M)$ and its cokernel is $\operatorname{Ext}_R^1(H_n(C), M)$. The long exact sequence gives @eq:exto-uct-cohomology. Composition with $\rho$ sends $\operatorname{Hom}(H_n(C), M)$ to classes in $H^n(\operatorname{Hom}^\bullet(C, M))$ and splits the second map.
 :::
 
-For $M = \mathbb{Z}/n$ and $R = \mathbb{Z}$ the sequence @eq:exto-uct-homology is @eq:lexh-bockstein of @sec:lexh-bockstein. The theorem adds that it splits.
+For $M = \mathbb{Z}/m$ and $R = \mathbb{Z}$ the sequence @eq:exto-uct-homology is @eq:lexh-bockstein of @sec:lexh-bockstein. The theorem adds that it splits.
 
 ::: example ex:exto-not-natural (The splittings are not natural)
 Let $C$ be the complex $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$ in the homology degrees $1$ and $0$, and let $C'$ be $\mathbb{Z}$ in degree $1$. The identity in degree $1$ is a morphism $f\colon C \to C'$. We have $H_1(C) = 0$ and $H_0(C') = 0$, so $f$ is $0$ on homology. But $H_1(C \otimes \mathbb{Z}/2) \to H_1(C' \otimes \mathbb{Z}/2)$ is the identity of $\mathbb{Z}/2$. With a natural splitting, $f \otimes \mathbb{Z}/2$ would act on the two summands by the maps that $f$ induces on homology, and so it would be $0$.

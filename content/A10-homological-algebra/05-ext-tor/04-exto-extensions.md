@@ -118,7 +118,7 @@ func (e Extension) Add(a, b [2]int) [2]int {
     return [2]int{y, x % e.N}
 }
 
-// BaerSum returns the K of the Baer sum of e and f, which have the same M > 1
+// BaerSum returns the K of the Baer sum of e and f, which have the same M
 // and the same N. A pair (a, b) with a[0] = b[0] is an element of the sum.
 func BaerSum(e, f Extension) int {
     var a, b [2]int

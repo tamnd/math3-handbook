@@ -55,8 +55,9 @@ def baer(c):
         c.path([(x0 + 0.08 + (x1 - x0 - 0.16) * t / n, 0.1 + 0.62 * 4 * (t / n) * (1 - t / n)) for t in range(n + 1)],
                width=0.9, arrow="->")
     (x0, y0), (x1, y1) = xy(walk[2]), xy(walk[3])
-    c.path([(x0 - 0.12, y0 - 0.1), (x0 - 0.62, -1.0), (x0 - 1.5, -2.15), (GAP + DX, -2.45), (GAP - 0.55, -2.0),
-            (x1 + 0.85, -1.15), (x1 + 0.13, y1 - 0.03)], width=0.9, arrow="->", smooth=True)
+    n, p0, p1, p2 = 40, (x0 - 0.1, y0 - 0.12), (x0 - 1.6, -4.3), (x1 + 0.12, y1 - 0.1)
+    c.path([tuple((1 - t / n) ** 2 * a + 2 * t / n * (1 - t / n) * b + (t / n) ** 2 * d for a, b, d in zip(p0, p1, p2))
+            for t in range(n + 1)], width=0.9, arrow="->")
     c.label(xy((0, 0, 0)), "(0, 0)", pos="left", size="small")
     c.label(xy(walk[1]), "(e, e')", pos="left", size="small")
     c.label(xy(walk[2]), "(2e, 2e')", pos="left", size="small")

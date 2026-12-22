@@ -124,7 +124,7 @@ $$ \frac{(p + q)(p + q + 1)}{2} = \frac{p(p + 1)}{2} + \frac{q(q + 1)}{2} + pq .
 :::
 
 ::: solution exr:exto-multiplicity
-Let $K$ be the kernel of $x$ on $M$. It is finitely generated. A finitely generated module has finite length exactly when only maximal ideals contain its annihilator. If a prime ideal $\mathfrak{p}$ contains the annihilator of $K$, then $x \in \mathfrak{p}$ and $M_{\mathfrak{p}} \neq 0$. By Nakayama's lemma $(M/xM)_{\mathfrak{p}} \neq 0$, so $\mathfrak{p}$ is maximal. Hence $K$ has finite length.
+Let $K$ be the kernel of $x$ on $M$. It is finitely generated. A finitely generated module has finite length exactly when every prime ideal that contains its annihilator is maximal. If a prime ideal $\mathfrak{p}$ contains the annihilator of $K$, then $x \in \mathfrak{p}$ and $M_{\mathfrak{p}} \neq 0$. By Nakayama's lemma $(M/xM)_{\mathfrak{p}} \neq 0$, so $\mathfrak{p}$ is maximal. Hence $K$ has finite length.
 
 Let $T_n$ be the kernel of $x^n$ on $M$. The $T_n$ increase, so $T_n = T$ for all large $n$. The multiplication by $x^n$ gives a surjection $M/xM \to x^nM/x^{n+1}M$. An element $m$ is in its kernel when $x^nm = x^{n+1}m'$, that is, when $m \in T_n + xM$. So the kernel is $(T + xM)/xM \cong T/(T \cap xM)$. If $xm \in T$, then $m \in T_{n+1} = T$, so $T \cap xM = xT$. It follows that
 $$ \ell(M/x^{n+1}M) - \ell(M/x^nM) = \ell(x^nM/x^{n+1}M) = \ell(M/xM) - \ell(T/xT) . $$
@@ -173,5 +173,16 @@ The last module is $S(-n)$ for $n = 4, 5, 7, 8$. For $n = 3$ and $n = 6$ it is $
 :::
 
 ::: solution exr:exto-lean
-LEANHERE
+The group `ZMod n` is cyclic, and Mathlib counts the kernel of multiplication by $m$ on a finite cyclic group. The rest is the size of `ZMod n` and the order of the two numbers in the gcd.
+
+```lean
+import Mathlib
+
+theorem card_ker (m n : ℕ) [NeZero n] :
+    Nat.card {x : ZMod n // m • x = 0} = Nat.gcd m n := by
+  have h := IsAddCyclic.card_nsmulAddMonoidHom_ker (G := ZMod n) m
+  rw [Nat.card_zmod] at h
+  rw [Nat.gcd_comm, ← h]
+  rfl
+```
 :::
