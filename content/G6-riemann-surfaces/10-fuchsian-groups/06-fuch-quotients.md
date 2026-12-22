@@ -57,7 +57,7 @@ Over $j = 1728$ the index is $1$ at $\nu_2$ points and $2$ at all others. So $\s
 $$ 2g - 2 = - 2 \mu + \frac{\mu - \nu_2}{2} + \frac{2 (\mu - \nu_3)}{3} + \mu - \nu_\infty = \frac{\mu}{6} - \frac{\nu_2}{2} - \frac{2 \nu_3}{3} - \nu_\infty . $$
 :::
 
-For $\Gamma(7)$ we have $\mu = 168$ and no elliptic points. The group is normal, and $T^h \in \Gamma(7)$ exactly for $7 \mid h$. So each cusp has the width $7$, and $\nu_\infty = \frac{168}{7} = 24$. So $X(7)$ has the genus $1 + 14 - 12 = 3$. It is known that $X(7)$ is the Klein quartic $x^3 y + y^3 z + z^3 x = 0$ [@klein1879; @elkies1999]. We state this without proof.
+For $\Gamma(7)$ we have $\mu = 168$ and no elliptic points. The group is normal, and $T^h \in \Gamma(7)$ exactly for $7 \mid h$. So each cusp has the width $7$, and $\nu_\infty = \frac{168}{7} = 24$. So $X(7)$ has the genus $1 + 14 - 12 = 3$. It is known that $X(7)$ is the Klein quartic $x^3 y + y^3 z + z^3 x = 0$ [@klein1879; @elkies1999]. We state this without proof here, and @exr:fuch-klein-modular leads to a proof.
 
 For $\Gamma_0(N)$ the numbers can be counted in a finite set. Let $\mathbb{P}^1(\mathbb{Z}/N)$ be the set of the classes $(c : d)$ of pairs $c, d \in \mathbb{Z}/N$ with $\gcd(c, d, N) = 1$, where $(uc : ud) = (c : d)$ for the units $u$ of $\mathbb{Z}/N$.
 
@@ -75,11 +75,13 @@ The points of $X(\Gamma)$ over $j = 1728$ are the orbits of the points $Mi$. The
 3. The squares in $\mathbb{F}_{11}$ are $0, 1, 3, 4, 5, 9$. So $-1 = 10$ is not a square, and neither is the discriminant $-3 = 8$ of $x^2 - x + 1$. The genus is $1 + 1 - 0 - 0 - 1 = 1$.
 :::
 
+@fig:fuch-x011 shows the $12$ copies of $F$.
+
 ::: figure fig:fuch-x011 {fig=g6-fuch-x011 width=0.95}
 A fundamental domain of $\Gamma_0(11)$ that consists of $12$ images of the modular domain $F$: the set $F$ itself (dark) and the sets $S T^k(F)$ with $-5 \leq k \leq 5$, which reach the real axis at the cusp $0$.
 :::
 
-@fig:fuch-x011 shows the $12$ copies of $F$. By [@cremona1997] the curve $X_0(11)$ has the equation $y^2 + y = x^3 - x^2 - 10x - 20$. We do not prove this.
+By [@cremona1997] the curve $X_0(11)$ has the equation $y^2 + y = x^3 - x^2 - 10x - 20$. We do not prove this.
 
 ::: algorithm alg:fuch-genus (The genus of $X_0(N)$)
 Input: an integer $N \geq 1$.

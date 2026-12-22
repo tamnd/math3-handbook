@@ -15,7 +15,7 @@ A *fundamental polygon* of $\Gamma$ is a geodesic polygon $P$, perhaps with vert
 Add to $P$ its vertices at infinity and glue the sides. The result is a closed surface. It is orientable, since each $g_s$ reverses the direction in which we go round $P$ (@prop:cw-word-surface). Let $g$ be its genus. The vertices at infinity give finitely many points of it. Let $v \in H$ be a vertex of $P$ with the cycle $v_1, \dots, v_n$, and let $m = |\Gamma_v|$. The polygons round $v$ are the $hP$ with $h v_k = v$ for some $k$, and for each $k$ there are $m$ such $h$. They fill the angle $2 \pi$ once. So the angle sum of the cycle is $\frac{2 \pi}{m}$.
 
 ::: definition def:fuch-signature (Signature)
-Let $\Gamma$ have a fundamental polygon $P$. The **signature of the Fuchsian group** $\Gamma$ is $(g; m_1, \dots, m_r; s)$, where $g$ is the genus of the closed surface above, $m_1, \dots, m_r$ are the numbers $|\Gamma_v| \geq 2$ for the vertex cycles in $H$, and $s$ is the number of cycles of vertices at infinity. If $s = 0$, we write $(g; m_1, \dots, m_r)$.
+Let $\Gamma$ have a fundamental polygon $P$. The **signature of the Fuchsian group** $\Gamma$ is $(g; m_1, \dots, m_r; s)$, where $g$ is the genus of the closed surface above. The $m_i$ are the numbers $|\Gamma_v| \geq 2$ for the vertex cycles in $H$, and $s$ is the number of cycles of vertices at infinity. If $s = 0$, we write $(g; m_1, \dots, m_r)$.
 :::
 
 The surface without the $s$ points is $H/\Gamma$, and the $m_i$ are the orders of the elliptic points in $H/\Gamma$. So the signature belongs to $\Gamma$, not to $P$.

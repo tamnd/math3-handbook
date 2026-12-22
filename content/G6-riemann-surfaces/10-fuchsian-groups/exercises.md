@@ -49,7 +49,7 @@ Let $H/\Gamma$ be compact.
 :::
 
 ::: exercise exr:fuch-prove-dirichlet {level=3}
-Prove @thm:fuch-dirichlet for a centre $p$ with a stabilizer of order $m > 1$ in this form: $D_p$ is closed and convex, its images cover $H$, and an interior point of $D_p$ lies in $gD_p$ exactly for $g \in \Gamma_p$. How do you get a fundamental domain from $D_p$?
+Prove this form of @thm:fuch-dirichlet for a centre $p$ with a stabilizer of order $m > 1$. The set $D_p$ is closed and convex, its images cover $H$, and an interior point of $D_p$ lies in $gD_p$ exactly for $g \in \Gamma_p$. How do you get a fundamental domain from $D_p$?
 :::
 
 ::: exercise exr:fuch-finite-index {level=3}

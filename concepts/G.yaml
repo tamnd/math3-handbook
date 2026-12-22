@@ -6791,3 +6791,113 @@
   home: G6/09-uniformization/07-unfm-metrics
   prerequisites: [conformal-map]
   mathlib: none
+- id: fuchsian-group
+  term:
+    en: Fuchsian group
+    vi: nhóm Fuchs
+  forms:
+    en: [Fuchsian groups]
+    vi: [các nhóm Fuchs]
+  home: G6/10-fuchsian-groups/02-fuch-groups
+  prerequisites: [discrete-isometry-group, mobius-transformation, hyperbolic-riemann-surface]
+  mathlib: none
+- id: elliptic-point-fuchsian
+  term:
+    en: elliptic point of the Fuchsian group
+    vi: điểm elliptic của nhóm Fuchs
+  forms:
+    en: [elliptic points of Fuchsian groups, elliptic point of a Fuchsian group]
+    vi: [các điểm elliptic của nhóm Fuchs]
+  home: G6/10-fuchsian-groups/02-fuch-groups
+  prerequisites: [fuchsian-group, stabilizer]
+  mathlib: none
+- id: dirichlet-domain
+  term:
+    en: Dirichlet domain
+    vi: miền Dirichlet
+  forms:
+    en: [Dirichlet domains]
+    vi: [các miền Dirichlet]
+  home: G6/10-fuchsian-groups/03-fuch-dirichlet
+  prerequisites: [fuchsian-group, fundamental-domain]
+  mathlib: none
+- id: side-pairing
+  term:
+    en: side pairing
+    vi: phép ghép cạnh
+  forms:
+    en: [side pairings]
+    vi: [các phép ghép cạnh]
+  home: G6/10-fuchsian-groups/03-fuch-dirichlet
+  prerequisites: [dirichlet-domain]
+  mathlib: none
+- id: poincare-polygon-theorem
+  term:
+    en: Poincaré's polygon theorem
+    vi: định lý đa giác Poincaré
+  forms:
+    en: [polygon theorem of Poincaré]
+    vi: [định lý Poincaré về đa giác]
+  home: G6/10-fuchsian-groups/04-fuch-polygon
+  prerequisites: [side-pairing, group-presentation, covering-space]
+  mathlib: none
+- id: triangle-group
+  term:
+    en: triangle group
+    vi: nhóm tam giác
+  forms:
+    en: [triangle groups]
+    vi: [các nhóm tam giác]
+  home: G6/10-fuchsian-groups/04-fuch-polygon
+  prerequisites: [poincare-polygon-theorem]
+  mathlib: none
+- id: cusp-fuchsian-group
+  term:
+    en: cusp of a Fuchsian group
+    vi: điểm nhọn của nhóm Fuchs
+  forms:
+    en: [cusps of Fuchsian groups]
+    vi: [các điểm nhọn của nhóm Fuchs]
+  home: G6/10-fuchsian-groups/05-fuch-area
+  prerequisites: [fuchsian-group]
+  mathlib: none
+- id: signature-fuchsian-group
+  term:
+    en: signature of the Fuchsian group
+    vi: ký hiệu của nhóm Fuchs
+  forms:
+    en: [signature of a Fuchsian group, signatures of Fuchsian groups]
+    vi: [các ký hiệu của nhóm Fuchs]
+  home: G6/10-fuchsian-groups/05-fuch-area
+  prerequisites: [cusp-fuchsian-group, elliptic-point-fuchsian]
+  mathlib: none
+- id: modular-curve
+  term:
+    en: modular curve
+    vi: đường cong modular
+  forms:
+    en: [modular curves]
+    vi: [các đường cong modular]
+  home: G6/10-fuchsian-groups/06-fuch-quotients
+  prerequisites: [fuchsian-group, cusp-fuchsian-group, modular-group]
+  mathlib: none
+- id: moduli-space-surfaces
+  term:
+    en: moduli space of Riemann surfaces
+    vi: không gian moduli các mặt Riemann
+  forms:
+    en: [moduli spaces of Riemann surfaces]
+    vi: [các không gian moduli của mặt Riemann]
+  home: G6/10-fuchsian-groups/07-fuch-moduli
+  prerequisites: [riemann-surface]
+  mathlib: none
+- id: teichmuller-space
+  term:
+    en: Teichmüller space
+    vi: không gian Teichmüller
+  forms:
+    en: [Teichmüller spaces]
+    vi: [các không gian Teichmüller]
+  home: G6/10-fuchsian-groups/07-fuch-moduli
+  prerequisites: [moduli-space-surfaces, homotopy]
+  mathlib: none

@@ -2,7 +2,7 @@
 title: Dirichlet domains
 ---
 
-A tile of a Fuchsian group can be built from distances alone. Take a point $p$ and all its images, and give to each image the points of $H$ that are nearest to it.
+A tile of a Fuchsian group can be built from distances only. Take a point $p$ and all its images, and give to each image the points of $H$ that are nearest to it.
 
 ## The domain of a point
 
@@ -36,11 +36,11 @@ Let $\Gamma$ be a Fuchsian group and $D = D_p$ a Dirichlet domain.
 3. $D$ is mapped onto $H/\Gamma$, so one direction is clear. If $H/\Gamma$ is compact, it is covered by the images of finitely many of the open discs $\{ d(z, p) < n \}$, so by one of them with radius $R$. For $z \in D$ there is then a $g$ with $d(z, gp) < R$, so $d(z, p) < R$. So $D$ is closed and bounded.
 :::
 
+@fig:fuch-dirichlet shows that the shape depends on $p$. Section 10.5 proves that the area does not.
+
 ::: figure fig:fuch-dirichlet {fig=g6-fuch-dirichlet width=0.95}
 Dirichlet domains in the disc for the octagon group of Section 10.1. The points are images of the centre $p$, and the thin curves are bisectors of $p$ and its nearest images. (a) $p = 0$ gives the regular octagon. (b) Another centre $p$ gives a polygon with more sides and the same area.
 :::
-
-@fig:fuch-dirichlet shows that the shape depends on $p$. Section 10.5 proves that the area does not.
 
 ## Sides and pairings
 
@@ -82,11 +82,11 @@ and this is at least $1$ if $(c, d) \neq (0, 0)$, since $c^2 - |cd| + d^2$ is th
 Let $M \neq 1$ fix $z \in F$. Then $c \neq 0$ and $|cz + d| = 1$, so there is equality in @eq:fuch-modular-estimate and $c^2 - |cd| + d^2 = 1$. So $|z| = 1$, and $(c, d) = \pm (1, 0)$, or $\pm (1, \pm 1)$ and then $|\operatorname{Re} z| = \frac{1}{2}$. In the first case $Mz = a - 1/z = a - \bar{z}$, so $a = 2 \operatorname{Re} z$ and $z$ is $i$, $\rho$ or $\rho + 1$. At $i$ only $\pm (c, d) = (1, 0), (0, 1)$ satisfy $|ci + d| = 1$, and at $\rho$ only $(1, 0), (0, 1), (1, 1)$. Each pair belongs to at most one element of the stabilizer. So the orders are at most $2$ and $3$. The elements $S$ and $ST$ fix $i$ and $\rho$ and have these orders, and $T \rho = \rho + 1$.
 :::
 
+@fig:fuch-modular shows some of the images. The point $i$ is the midpoint of the arc of $F$, where $S$ pairs the arc with itself.
+
 ::: figure fig:fuch-modular {fig=g6-fuch-modular width=0.95}
 The modular domain $F$ (shaded) and its images under short words in $S$ and $T$. The thick curves bound $F$. The point $2i$ is the centre, $i$ has order $2$, and $\rho$ and $\rho + 1$ have order $3$.
 :::
-
-@fig:fuch-modular shows some of the images. The point $i$ is the midpoint of the arc of $F$, where $S$ pairs the arc with itself.
 
 ::: algorithm alg:fuch-reduce (Reduction to the modular domain)
 Input: a point $z \in H$.

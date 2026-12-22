@@ -19,6 +19,6 @@ title: Summary
 | $D_p$ | the Dirichlet domain with centre $p$ | @sec:fuch-dirichlet |
 | $S$, $T$ | the maps $-1/z$ and $z + 1$ | @sec:fuch-dirichlet |
 | $\Delta(p, q, r)$ | the triangle group with the angles $\frac{\pi}{p}$, $\frac{\pi}{q}$, $\frac{\pi}{r}$ | @sec:fuch-polygon |
-| $X(\Gamma)$, $X_0(N)$, $X(N)$ | the modular curves | @sec:fuch-quotients |
+| $X(\Gamma)$, $X_0(N)$, $X(N)$ | the modular curves of the groups $\Gamma$, $\Gamma_0(N)$, $\Gamma(N)$ | @sec:fuch-quotients |
 | $\mathcal{M}_g$ | the moduli space of compact Riemann surfaces of genus $g$ | @sec:fuch-moduli |
 | $\mathcal{T}_g$ | the Teichmüller space of genus $g$ | @sec:fuch-moduli |
