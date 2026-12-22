@@ -56,7 +56,7 @@ So Huygens' principle holds in $\mathbb{R}^3$ and fails in $\mathbb{R}^2$.
 ::: example ex:pwv-flat-sound (The same sound in the plane)
 Let $g = 0$, and let $h = 1$ on the unit disc and $h = 0$ elsewhere. As in @ex:pwv-sound, @eq:pwv-poisson is the limit of solutions for smooth $h_k$. At the distance $5$ nothing is heard up to the time $4$. Then
 $$ u(x, t) = \frac{1}{2\pi} \int_{B(0, 1) \cap B(x, t)} \frac{dy}{\sqrt{t^2 - |y - x|^2}} , \qquad |x| = 5 . $$
-Numerical integration gives $u = 0.1736$ at $t = 5$, $0.1828$ at $t = 6$, $0.0580$ at $t = 10$ and $0.0258$ at $t = 20$. The integral $I$ is $\pi$, so for large $t$ the value is about $\frac{1}{2t}$. It never becomes $0$ again.
+Numerical integration gives $u = 0.1736$ at $t = 5$, $0.1828$ at $t = 6$, $0.0580$ at $t = 10$ and $0.0258$ at $t = 20$. The integral $I$ is $\pi$, so for large $t$ the value is about $\frac{1}{2t}$. It never becomes $0$ again. @fig:pwv-sound compares the two sounds.
 :::
 
 ::: figure fig:pwv-sound {fig=n9-pwv-sound width=0.85}

@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- On a line each solution of class $C^2$ is a sum $F(x + ct) + G(x - ct)$. d'Alembert's formula gives it from the data, it is the only solution, and it depends on the data in a stable way on $[0, T]$ (@thm:pwv-dalembert). For continuous data the formula is a limit of solutions (@prop:pwv-generalized).
+- On a line each solution of class $C^2$ is a sum $F(x + ct) + G(x - ct)$. d'Alembert's formula gives the only solution for the data, and on $[0, T]$ it depends on them in a stable way (@thm:pwv-dalembert). For continuous data the formula is a limit of solutions (@prop:pwv-generalized).
 - The value at $(x, t)$ uses the data in $[x - ct, x + ct]$ only (@def:pwv-domains). The parallelogram rule is the equation without derivatives (@prop:pwv-parallelogram).
 - A fixed end needs $g = h = g'' = 0$ there. The solution comes from the odd extension, and on $[0, L]$ it has the period $\frac{2L}{c}$ (@prop:pwv-reflection).
 - Spherical means turn the wave equation into an equation in $r$ and $t$ that is right down to $r = 0$ (@prop:pwv-epd). For $n = 3$ the function $rM_u$ moves like a string (@cor:pwv-string).

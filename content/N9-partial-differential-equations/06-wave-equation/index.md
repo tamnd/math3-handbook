@@ -10,7 +10,7 @@ A string on $[0, 1]$ with fixed ends and the wave speed $c = 1$. At $t = 0$ it i
 
 This chapter solves the [[wave-equation|wave equation]] $u_{tt} = c^2 \Delta u$ with formulas. On a line the solution is the sum of two waves that run to the left and to the right. In $\mathbb{R}^3$ the means of $u$ over spheres obey the equation of a string, and this gives the value of $u$ at each point. The formula for $\mathbb{R}^2$ comes from the one for $\mathbb{R}^3$.
 
-Two facts have no analogue for heat. Signals have a finite speed: the value at $(x, t)$ depends only on the data at distance at most $ct$ from $x$. And waves in three dimensions pass and leave silence behind. Clap your hands, and a person far away hears one short sound. In a world with two dimensions the sound would never quite end.
+Two facts have no analogue for heat. Signals have a finite speed: the value at $(x, t)$ depends only on the data at distance at most $ct$ from $x$. And waves in three dimensions pass and leave silence behind. Clap your hands, and a person far away hears one short sound. In a world with two dimensions the sound would have no end.
 
 ## Goals
 
