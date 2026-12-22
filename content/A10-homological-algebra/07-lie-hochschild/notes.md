@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-J. H. C. Whitehead studied equations in semisimple Lie algebras in 1936 and 1937 [@whitehead1937]. The two lemmas of @sec:lieh-whitehead have his name. Chevalley and Eilenberg defined the cohomology of a Lie algebra by @eq:lieh-ce in 1948, in a paper that starts from Lie groups [@chevalleyeilenberg1948]. The splitting of the radical is older: Levi's paper is from 1906 [@levi1906], and Wedderburn's paper on algebras is from 1908 [@wedderburn1908].
+J. H. C. Whitehead studied equations in semisimple Lie algebras in 1936 [@whitehead1936] and in 1937 [@whitehead1937]. The two lemmas of @sec:lieh-whitehead have his name. Chevalley and Eilenberg defined the cohomology of a Lie algebra by @eq:lieh-ce in 1948, in a paper that starts from Lie groups [@chevalleyeilenberg1948]. The splitting of the radical is older: Levi's paper is from 1906 [@levi1906], and Wedderburn's paper on algebras is from 1908 [@wedderburn1908].
 
 Hochschild introduced his groups in 1945 [@hochschild1945]. Gerstenhaber connected them with the deformations of rings in 1964 [@gerstenhaber1964]. The theorem on differential forms is from 1962 [@hochschildkostantrosenberg1962]. See also [@weibel1999].
 

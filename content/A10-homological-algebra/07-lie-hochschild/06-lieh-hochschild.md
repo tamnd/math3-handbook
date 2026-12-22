@@ -6,7 +6,7 @@ title: Hochschild cohomology
 
 Let $A$ be an algebra over $k$. An *$A$-bimodule* is a vector space $M$ with a left and a right action of $A$, such that $(am)b = a(mb)$. Both actions of $k$ agree. For example $A$ is a bimodule, and so is $\operatorname{Hom}_k(M, N)$ for left modules $M$ and $N$, with $(afb)(m) = a f(bm)$. Put
 $$ A^e = A \otimes_k A^{\mathrm{op}} , $$ {#eq:lieh-enveloping-algebra}
-the *enveloping algebra* of the associative algebra $A$. A bimodule is the same as a left $A^e$-module, with $(a \otimes b)m = amb$.
+the **enveloping algebra** of the associative algebra $A$. A bimodule is the same as a left $A^e$-module, with $(a \otimes b)m = amb$.
 
 For the bimodule $M$ let $C^n(A, M) = \operatorname{Hom}_k(A^{\otimes n}, M)$ be the space of $n$-linear maps, and put
 $$ \begin{aligned} (bf)(a_1, \dots, a_{n+1}) = {} & a_1 f(a_2, \dots, a_{n+1}) + \sum_{i=1}^{n} (-1)^i f(\dots, a_ia_{i+1}, \dots) \\ & + (-1)^{n+1} f(a_1, \dots, a_n)\,a_{n+1} . \end{aligned} $$ {#eq:lieh-b}
