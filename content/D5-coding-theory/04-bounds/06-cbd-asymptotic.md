@@ -35,7 +35,7 @@ So by @thm:cbd-hamming
 $$ \frac{1}{n} \log_q A_q(n, d) \le 1 - h_q\Bigl( \frac{\delta}{2} - \frac{1}{n} \Bigr) + \frac{\log_q (n + 1)}{n} . $$ {#eq:cbd-hamming-rate}
 As $n \to \infty$ the last term tends to 0, and $h_q$ is continuous, so the right side tends to $1 - h_q(\delta/2)$.
 
-*Plotkin.* We have $(d - 1)/\theta < \delta n/\theta < n$, so @prop:cbd-plotkin-asymptotic applies. Its proof uses only $d \ge \delta n$ and $d \le n$ for the rate, so $\frac{1}{n} \log_q A_q(n, d) \le 1 - \delta/\theta + (\log_q n + 3)/n$, and the last term tends to 0.
+*Plotkin.* We have $(d - 1)/\theta < \delta n/\theta < n$, so @eq:cbd-plotkin-short holds with $m > (d - 1)/\theta - 1 \ge \delta n/\theta - 3$, because $d \ge \delta n$ and $1/\theta \le 2$. So $\frac{1}{n} \log_q A_q(n, d) \le 1 - \delta/\theta + (\log_q n + 3)/n$, and the last term tends to 0.
 :::
 
 The lower bound is true for every length, with no error term. The upper bounds have error terms, because the rate of a short code can lie above the limit curve. The $[7, 4, 3]$ code has $\delta = 3/7$ and $R = 4/7 \approx 0.571$, while $1 - 2\delta = 1/7$.

@@ -85,5 +85,5 @@ For $q = p$ this covers all $k$ with $2 \le k \le q$, so the conjecture holds ov
 ::: check chk:cbd-singleton
 1. What is the largest $k$ that the Singleton bound allows for $n = 10$ and $d = 4$? Does a binary linear code reach it?
 2. Find an MDS code with the parameters $[4, 2, 3]$ over $\mathbb{F}_5$, by its generator matrix.
-3. Why does a binary $[n, k]$ code with $2 \le k \le n - 2$ never have an information set in every set of $k$ positions?
+3. Let $C$ be a binary $[n, k]$ code with $2 \le k \le n - 2$. Why is some set of $k$ positions not an information set?
 :::

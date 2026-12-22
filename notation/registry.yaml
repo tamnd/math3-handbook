@@ -4233,6 +4233,8 @@ symbols:
         meaning: the exponent theta in [1/2, 1) of the Lojasiewicz inequality
       - scope: C4/09-interior-point
         meaning: the width of the neighbourhood N_2(theta) of the central path
+      - scope: D5/04-bounds
+        meaning: the number 1 - 1/q for an alphabet of q letters
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -8270,4 +8272,13 @@ symbols:
   - latex: '[n, k, d]_q'
     meaning: a linear code of length n, dimension k and minimum distance d over the field with q elements
     concept: linear-code
+    volume: D5
+  # D5 Coding Theory, Chapter 4
+  - latex: 'A_q(., .)'
+    meaning: the largest number of words in a code of length n over q letters with all distances at least d, as A_q(n, d)
+    concept: block-code
+    volume: D5
+  - latex: '\alpha_q(.)'
+    meaning: the best rate of arbitrarily long codes over q letters with relative distance at least delta
+    concept: asymptotically-good-codes
     volume: D5

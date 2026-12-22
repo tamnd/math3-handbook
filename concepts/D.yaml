@@ -4928,3 +4928,58 @@
     vi: [các bảng chuẩn]
   home: D5/02-linear-codes/05-lcod-syndrome
   prerequisites: [coset-leader]
+# D5 Coding Theory, Chapter 4
+- id: singleton-bound
+  term:
+    en: Singleton bound
+    vi: chặn Singleton
+  forms:
+    en: [Singleton bounds]
+    vi: [các chặn Singleton]
+  home: D5/04-bounds/02-cbd-singleton
+  prerequisites: [minimum-distance]
+- id: mds-code
+  term:
+    en: MDS code
+    vi: mã MDS
+  forms:
+    en: [MDS codes, maximum distance separable code]
+    vi: [các mã MDS, mã tách được khoảng cách cực đại]
+  home: D5/04-bounds/02-cbd-singleton
+  prerequisites: [singleton-bound]
+- id: hamming-bound
+  term:
+    en: Hamming bound
+    vi: chặn Hamming
+  forms:
+    en: [sphere packing bound]
+    vi: [chặn xếp cầu]
+  home: D5/04-bounds/03-cbd-hamming
+  prerequisites: [minimum-distance]
+- id: plotkin-bound
+  term:
+    en: Plotkin bound
+    vi: chặn Plotkin
+  forms:
+    en: [Plotkin bounds]
+    vi: [các chặn Plotkin]
+  home: D5/04-bounds/04-cbd-plotkin
+  prerequisites: [minimum-distance, double-counting]
+- id: gilbert-varshamov-bound
+  term:
+    en: Gilbert-Varshamov bound
+    vi: chặn Gilbert-Varshamov
+  forms:
+    en: [GV bound, Varshamov bound]
+    vi: [chặn GV, chặn Varshamov]
+  home: D5/04-bounds/05-cbd-gv
+  prerequisites: [minimum-distance, linear-code]
+- id: asymptotically-good-codes
+  term:
+    en: asymptotically good family of codes
+    vi: họ mã tốt tiệm cận
+  forms:
+    en: [asymptotically good codes]
+    vi: [các mã tốt tiệm cận]
+  home: D5/04-bounds/06-cbd-asymptotic
+  prerequisites: [gilbert-varshamov-bound]

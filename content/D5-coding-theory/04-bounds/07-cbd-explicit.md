@@ -42,7 +42,7 @@ The table of $A_2(n, d)$ has better upper bounds than ours. The best ones for sm
 
 ## Codes by deletion {#sec:cbd-link-d4 link=D4}
 
-D4 proves a bound of the same kind for binary codes by the method of alterations (@thm:altr-codes). It takes random words, and deletes one word from each pair that is too close. The result is $2^{n-1}/V_2(n, d - 1)$, half of the greedy bound. The random linear codes of @prop:cbd-random-linear keep the promise of that chapter for linear codes, and here nothing has to be deleted.
+D4 proves a bound of the same kind for binary codes by the method of alterations (@thm:altr-codes). It takes random words, and deletes one word from each pair that is too close. The result is $2^{n-1}/V_2(n, d - 1)$, half of the greedy bound. For linear codes one cannot delete single words. There @prop:cbd-random-linear counts the short words that a random code contains, and a code without any of them needs no repair.
 
 ::: check chk:cbd-explicit
 1. A family of binary codes has $d = 101$ for every length. Can it be asymptotically good?
