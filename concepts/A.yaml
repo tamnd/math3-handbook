@@ -8034,3 +8034,121 @@
     vi: dãy Mayer-Vietoris cho bó
   home: A10/04-derived-functors/07-drvf-flasque
   prerequisites: [flasque-sheaf, long-exact-cohomology-sequence]
+- id: invariants-coinvariants
+  term:
+    en: invariants and coinvariants
+    vi: nhóm bất biến và nhóm đối bất biến
+  forms:
+    en: [coinvariants]
+    vi: [nhóm đối bất biến]
+  home: A10/06-group-cohomology/02-grco-definition
+  prerequisites: [group-action, quotient-module]
+- id: group-cohomology
+  term:
+    en: group cohomology
+    vi: đối đồng điều của nhóm
+  forms:
+    en: [cohomology of a group, group homology, homology of a group]
+    vi: [đối đồng điều nhóm, đồng điều của nhóm, đồng điều nhóm]
+  home: A10/06-group-cohomology/02-grco-definition
+  prerequisites: [derived-functor, invariants-coinvariants]
+  mathlib: groupCohomology
+- id: bar-resolution
+  term:
+    en: bar resolution
+    vi: giải thức bar
+  forms:
+    en: [bar resolutions]
+  home: A10/06-group-cohomology/02-grco-definition
+  prerequisites: [group-cohomology, projective-resolution]
+  mathlib: Rep.barComplex
+- id: crossed-homomorphism
+  term:
+    en: crossed homomorphism
+    vi: đồng cấu chéo
+  forms:
+    en: [crossed homomorphisms, principal crossed homomorphism]
+    vi: [đồng cấu chéo chính]
+  home: A10/06-group-cohomology/02-grco-definition
+  prerequisites: [group-cohomology]
+- id: group-extension-abelian-kernel
+  term:
+    en: extension with abelian kernel
+    vi: mở rộng với hạt nhân abel
+  forms:
+    en: [extensions with abelian kernel]
+    vi: [các mở rộng với hạt nhân abel]
+  home: A10/06-group-cohomology/05-grco-h2
+  prerequisites: [group-extension, group-cohomology]
+- id: factor-set
+  term:
+    en: factor set
+    vi: hệ nhân tử
+  forms:
+    en: [factor sets]
+    vi: [các hệ nhân tử]
+  home: A10/06-group-cohomology/05-grco-h2
+  prerequisites: [group-extension-abelian-kernel]
+- id: restriction-group-cohomology
+  term:
+    en: restriction in group cohomology
+    vi: ánh xạ hạn chế trong đối đồng điều của nhóm
+  forms:
+    en: [restriction]
+    vi: [ánh xạ hạn chế, hạn chế]
+  home: A10/06-group-cohomology/06-grco-subgroups
+  prerequisites: [group-cohomology]
+- id: coinduced-module
+  term:
+    en: coinduced module
+    vi: môđun đối cảm sinh
+  forms:
+    en: [coinduced modules]
+    vi: [các môđun đối cảm sinh]
+  home: A10/06-group-cohomology/06-grco-subgroups
+  prerequisites: [group-cohomology]
+- id: shapiro-lemma
+  term:
+    en: Shapiro's lemma
+    vi: bổ đề Shapiro
+  home: A10/06-group-cohomology/06-grco-subgroups
+  prerequisites: [coinduced-module, restriction-group-cohomology]
+  mathlib: groupCohomology.coindIso
+- id: corestriction
+  term:
+    en: corestriction
+    vi: ánh xạ đối hạn chế
+  forms:
+    vi: [đối hạn chế]
+  home: A10/06-group-cohomology/06-grco-subgroups
+  prerequisites: [restriction-group-cohomology]
+- id: cup-product-group-cohomology
+  term:
+    en: cup product in group cohomology
+    vi: tích cup trong đối đồng điều của nhóm
+  home: A10/06-group-cohomology/07-grco-cup
+  prerequisites: [group-cohomology, bar-resolution]
+- id: discrete-module
+  term:
+    en: discrete module over a profinite group
+    vi: môđun rời rạc trên một nhóm profinite
+  forms:
+    en: [discrete $G$-module, discrete module, discrete modules]
+    vi: [$G$-môđun rời rạc, môđun rời rạc]
+  home: A10/06-group-cohomology/07-grco-cup
+  prerequisites: [group-cohomology]
+- id: galois-cohomology
+  term:
+    en: Galois cohomology
+    vi: đối đồng điều Galois
+  home: A10/06-group-cohomology/08-grco-galois
+  prerequisites: [discrete-module]
+- id: crossed-product-algebra
+  term:
+    en: crossed product algebra
+    vi: đại số tích chéo
+  forms:
+    en: [crossed product algebras, crossed product, crossed products]
+    vi: [các đại số tích chéo, tích chéo]
+  home: A10/06-group-cohomology/09-grco-brauer
+  prerequisites: [factor-set, central-simple-algebra]
