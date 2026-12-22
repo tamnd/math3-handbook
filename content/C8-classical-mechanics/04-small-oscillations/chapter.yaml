@@ -1,0 +1,5 @@
+title: Small oscillations
+budget: 28
+concepts: [lagrange-dirichlet-theorem, normal-mode, normal-frequency, zero-mode, coupled-oscillators, beats, parametric-resonance, kapitza-pendulum]
+figures: [c8-sosc-opening, c8-sosc-well, c8-sosc-ellipses, c8-sosc-beats, c8-sosc-chain, c8-sosc-co2, c8-sosc-interlace, c8-sosc-resonance, c8-sosc-mathieu, c8-sosc-kapitza]
+sources: [lagrange1788, rayleigh1877, hill1886, kapitza1951, arnold1989, josesaletan1998, landau1976, goldsteinpoolesafko2002]
