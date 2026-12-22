@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.55pt" height="147.67pt" viewBox="0 0 362.55 147.67">
 <!-- figure c8-sosc-interlace from figs/C8/c8-sosc-interlace.py, function interlace; fig:sosc-interlace -->
-<metadata id="m3-figure">{"name": "c8-sosc-interlace", "source": "figs/C8/c8-sosc-interlace.py", "function": "interlace", "labels": ["fig:sosc-interlace"], "sha256": "ea6819c2d0b571b4e0ea3780ea59ade63580a3739e813f0edb0530129815f1f8", "alt": "Three rows of dots over a frequency axis from 0.4 to 2. The middle row has five dots, with dashed lines up and down. The upper row has four dots, one between each two neighboring lines. The lower row has two double dots, on the second and on the fourth line."}</metadata>
+<metadata id="m3-figure">{"name": "c8-sosc-interlace", "source": "figs/C8/c8-sosc-interlace.py", "function": "interlace", "labels": ["fig:sosc-interlace"], "sha256": "d4b42c4c6414cda0e5ae59140c5a7c3466dbe20fcbd9bddc83ee63820bc8365e", "alt": "Three rows of dots over a frequency axis from 0.4 to 2. The middle row has five dots, with dashed lines up and down. The upper row has four dots, one between each two neighboring lines. The lower row has two double dots, on the second and on the fourth line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -89,10 +89,10 @@
 <path fill="#1f2328" d="M 248.5 61.8 C 248.5 60.16 247.17 58.82 245.52 58.82 C 243.87 58.82 242.54 60.16 242.54 61.8 C 242.54 63.45 243.87 64.79 245.52 64.79 C 247.17 64.79 248.5 63.45 248.5 61.8 Z M 248.5 61.8 "/>
 <path fill="#1f2328" d="M 298.82 61.8 C 298.82 60.16 297.48 58.82 295.84 58.82 C 294.19 58.82 292.86 60.16 292.86 61.8 C 292.86 63.45 294.19 64.79 295.84 64.79 C 297.48 64.79 298.82 63.45 298.82 61.8 Z M 298.82 61.8 "/>
 <path fill="#1f2328" d="M 330.44 61.8 C 330.44 60.16 329.11 58.82 327.46 58.82 C 325.81 58.82 324.48 60.16 324.48 61.8 C 324.48 63.45 325.81 64.79 327.46 64.79 C 329.11 64.79 330.44 63.45 330.44 61.8 Z M 330.44 61.8 "/>
-<path fill="#422c96" d="M 182.97 99.73 C 182.97 98.09 181.63 96.75 179.99 96.75 C 178.34 96.75 177 98.09 177 99.73 C 177 101.38 178.34 102.71 179.99 102.71 C 181.63 102.71 182.97 101.38 182.97 99.73 Z M 182.97 99.73 "/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#422c96" stroke-miterlimit="10" d="M 187.14 -97.4 C 187.14 -94.54 184.82 -92.22 181.96 -92.22 C 179.1 -92.22 176.78 -94.54 176.78 -97.4 C 176.78 -100.26 179.1 -102.58 181.96 -102.58 C 184.82 -102.58 187.14 -100.26 187.14 -97.4 Z M 187.14 -97.4 " transform="matrix(0.998, 0, 0, -0.998, -1.566, 2.55)"/>
-<path fill="#422c96" d="M 298.82 99.73 C 298.82 98.09 297.48 96.75 295.84 96.75 C 294.19 96.75 292.86 98.09 292.86 99.73 C 292.86 101.38 294.19 102.71 295.84 102.71 C 297.48 102.71 298.82 101.38 298.82 99.73 Z M 298.82 99.73 "/>
+<path fill="#422c96" d="M 182.97 99.73 C 182.97 98.09 181.63 96.75 179.99 96.75 C 178.34 96.75 177 98.09 177 99.73 C 177 101.38 178.34 102.71 179.99 102.71 C 181.63 102.71 182.97 101.38 182.97 99.73 Z M 182.97 99.73 "/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#422c96" stroke-miterlimit="10" d="M 303.25 -97.4 C 303.25 -94.54 300.93 -92.22 298.07 -92.22 C 295.2 -92.22 292.89 -94.54 292.89 -97.4 C 292.89 -100.26 295.2 -102.58 298.07 -102.58 C 300.93 -102.58 303.25 -100.26 303.25 -97.4 Z M 303.25 -97.4 " transform="matrix(0.998, 0, 0, -0.998, -1.566, 2.55)"/>
+<path fill="#422c96" d="M 298.82 99.73 C 298.82 98.09 297.48 96.75 295.84 96.75 C 294.19 96.75 292.86 98.09 292.86 99.73 C 292.86 101.38 294.19 102.71 295.84 102.71 C 297.48 102.71 298.82 101.38 298.82 99.73 Z M 298.82 99.73 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="354.574" y="123.011"/>
 </g>

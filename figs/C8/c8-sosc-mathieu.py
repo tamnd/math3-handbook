@@ -1,8 +1,8 @@
 """C8, Chapter 4, fig:sosc-mathieu. The stability chart of x'' + (a + b cos t) x = 0.
 
-The trace of the monodromy matrix on a grid of 401 x 101 points of [-0.5, 2.7] x [0, 1], by the Runge-Kutta method with
-400 steps. In each row the ends of the intervals with |tr| > 2 are found by linear interpolation, and the intervals of
-neighboring rows are joined into regions. The program asserts tr = 2 cos(2 pi sqrt a) for b = 0, the trace -2.02467 at
+The trace of the monodromy matrix on a grid of [-0.5, 2.7] x [0, 1] with 101 rows, by the Runge-Kutta method with 400 steps.
+The columns are 0.008 apart, and closer near the narrow tongues at a = 1 and a = 9/4. In each row the ends of the intervals
+with |tr| > 2 are found by linear interpolation, and the intervals of neighboring rows are joined into regions. The program asserts tr = 2 cos(2 pi sqrt a) for b = 0, the trace -2.02467 at
 (1/4, 0.05) and 1.901 for the inverted pendulum with the rate 20 at (-1/400, 0.1), and that the regions start at a = 0,
 1/4, 1 and 9/4.
 """
@@ -14,8 +14,9 @@ from sosckit import trace
 
 from mhb.figlib import figure, style
 
-NA, NB = 401, 101
-AS = np.linspace(-0.5, 2.7, NA)
+NB = 101
+AS = np.unique(np.concatenate([np.linspace(-0.5, 2.7, 401), np.linspace(0.9, 1.2, 601), np.linspace(2.24, 2.36, 601)]))
+NA = len(AS)
 BS = np.linspace(0, 1.0, NB)
 
 
