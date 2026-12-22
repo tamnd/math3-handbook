@@ -350,7 +350,7 @@ entries:
     group: filler
     reason: A word that adds no meaning.
     use: delete, or say what is left out
-    allow: [essentially undecidable]
+    allow: [essentially undecidable, essentially surjective]
   - phrase: actually
     group: filler
     reason: A word that adds no meaning.
