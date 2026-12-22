@@ -53,7 +53,7 @@ Cho $F$ và $G$ là các đường bậc ba gặp nhau tại đúng chín điể
 Các đường bậc ba có thể kỳ dị hoặc khả quy, và đặc số là bất kỳ. Hai đường bậc ba có một thành phần chung thì có vô hạn điểm chung, vậy $F$ và $G$ không có thành phần chung nào.
 
 ::: proof
-Theo @thm:bzt-bezout chín số $i_{p_i}(F, G)$ có tổng bằng $9$, vậy mỗi số là $1$. Khi đó $\mathcal{O}_{p_i}/(F, G)_{p_i}$ có số chiều $1$, và $(F, G)_{p_i}$ là iđêan cực đại của $\mathcal{O}_{p_i}$. Vậy một dạng thỏa mãn điều kiện 2 của @thm:bzt-noether ngay khi nó triệt tiêu tại cả chín điểm.
+Theo @thm:bzt-bezout chín số $i_{p_i}(F, G)$ có tổng bằng $9$, vậy mỗi số là $1$. Khi đó $\mathcal{O}_{p_i}/(F, G)_{p_i}$ có số chiều $1$, và $(F, G)_{p_i}$ là iđêan tối đại của $\mathcal{O}_{p_i}$. Vậy một dạng thỏa mãn điều kiện 2 của @thm:bzt-noether ngay khi nó triệt tiêu tại cả chín điểm.
 
 Cho $\ell_1 = 0$ và $\ell_2 = 0$ là hai đường thẳng khác nhau đi qua $p_9$. Các đường bậc bốn $\ell_1H$ và $\ell_2H$ triệt tiêu tại cả chín điểm. Theo @thm:bzt-noether
 $$ \ell_1H = A_1F + B_1G , \qquad \ell_2H = A_2F + B_2G , $$

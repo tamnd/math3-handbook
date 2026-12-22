@@ -18,7 +18,7 @@ Let $s$ be a uniformizer at $q$ and $\omega = f \, ds$. Let $t$ be a uniformizer
 :::
 
 ::: theorem thm:cdiv-hurwitz (Hurwitz formula)
-Let $\operatorname{char} k = 0$, and let $\varphi : C \to C'$ be a nonconstant morphism of smooth projective curves of degree $n$. Then $\varphi$ is ramified at only finitely many points, and
+Let $\operatorname{char} k = 0$, and let $\varphi : C \to C'$ be a nonconstant morphism of degree $n$ of smooth projective curves. Then $\varphi$ is ramified at only finitely many points, and
 $$ 2g(C) - 2 = n \, (2g(C') - 2) + \sum_{p \in C}(e_p - 1) . $$ {#eq:cdiv-hurwitz}
 :::
 

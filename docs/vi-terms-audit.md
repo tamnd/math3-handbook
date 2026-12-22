@@ -3481,7 +3481,7 @@ G7 Chapters 1 to 7 chose these words. The volume writes afin, as P3 Chapter 8 do
 | cubic hypersurface; smooth | siêu mặt bậc ba; trơn |
 | proper (morphism); spectrum (of a ring) | riêng; phổ |
 | dimension of a variety; pure dimension; codimension | số chiều của đa tạp; số chiều thuần; đối chiều |
-| chain; maximal chain | xích; xích cực đại |
+| chain; maximal chain; maximal ideal | xích; xích tối đại; iđêan tối đại |
 | finite morphism; with finite fibres | cấu xạ hữu hạn; "có các thớ hữu hạn" |
 | projection from a point | phép chiếu từ một điểm |
 | fibre; theorem on the dimension of fibres; general fibre | thớ; định lý về số chiều của thớ; thớ tổng quát |
@@ -3513,6 +3513,26 @@ G7 Chapters 1 to 7 chose these words. The volume writes afin, as P3 Chapter 8 do
 | general linear section; general plane | thiết diện tuyến tính tổng quát; mặt phẳng tổng quát |
 | Veronese surface; Segre variety; dual curve | mặt Veronese; đa tạp Segre; đường cong đối ngẫu |
 | Pascal's theorem; Cayley-Bacharach theorem | định lý Pascal; định lý Cayley-Bacharach |
+
+G7 Chapter 8 added these words.
+
+| English | Vietnamese |
+|---|---|
+| divisor; effective; principal; canonical divisor | ước; ước hữu hiệu; ước chính; ước chính tắc |
+| linear equivalence; divisor class group | tương đương tuyến tính; nhóm lớp ước |
+| zero; simple, double zero; pole; order at a point | không điểm; không điểm đơn, kép; cực điểm; cấp tại một điểm |
+| genus; Riemann-Roch space; complete linear system | giống; không gian Riemann-Roch; hệ tuyến tính đầy đủ |
+| line section | thiết diện đường thẳng |
+| polar part; partial fraction decomposition | phần chính, as in G6; phép phân tích thành phân thức đơn giản |
+| repartition; entry of a repartition; adele | phân bố (trên đường cong); thành phần; adele |
+| index of speciality; special divisor; defect; obstruction | chỉ số đặc biệt; ước đặc biệt; độ hụt; vật cản |
+| residue; residue pairing; holomorphic differential | thặng dư; phép ghép cặp thặng dư; vi phân chỉnh hình |
+| ramification index; ramification point; branch point | chỉ số phân nhánh; điểm phân nhánh; điểm rẽ nhánh |
+| double covering; Hurwitz formula; handle | phủ hai lá; công thức Hurwitz; quai |
+| smooth projective model; canonical curve | mô hình xạ ảnh trơn; đường cong chính tắc |
+| to separate points, directions | tách các điểm, tách các phương |
+| gap; Clifford's bound | khoảng trống; cận Clifford |
+| stable subspace; finite rank; commutator (Tate's proof) | không gian con ổn định; hạng hữu hạn; giao hoán tử |
 
 ### 5.19 Algebraic number theory (T2)
 
