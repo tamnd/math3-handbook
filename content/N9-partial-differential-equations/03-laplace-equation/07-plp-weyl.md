@@ -32,7 +32,7 @@ The right side does not depend on $x$, and it tends to $0$ as $\varepsilon, \eta
 *Step 4.* Let $V_j = \{ x \in U : |x| < j, \ \operatorname{dist}(x, \mathbb{R}^n \setminus U) > \frac1j \}$, without the second condition if $U = \mathbb{R}^n$. These sets are open and increase to $U$, and their closures are compact subsets of $U$. Let $v_j$ be the harmonic function of step 3 for $V_j$. On $V_j$ both $v_j$ and $v_{j+1}$ are equal to $u$ almost everywhere. They are continuous, and two continuous functions that differ at one point differ on a ball, which has positive measure. So $v_{j+1} = v_j$ on $V_j$. Then $v(x) = v_j(x)$ for $x \in V_j$ defines a harmonic function $v$ on $U$, and $u = v$ almost everywhere, since countably many null sets form a null set. The same argument about continuous functions shows that $v$ is unique.
 :::
 
-This is **Weyl's lemma for the Laplacian**. Weyl used it to solve boundary problems by orthogonal projection [@weyl1940]. There one first finds a function in a space of integrable functions and then proves that it is smooth. Chapter 8 follows this path.
+This is **Weyl's lemma for the Laplacian**. Weyl used it to solve boundary problems by orthogonal projection [@weyl1940]. There one first finds a function in a space of integrable functions and then proves that it is smooth. Chapter 7 follows this path for the eigenfunctions of the Laplacian.
 
 The heart of the proof is @eq:plp-l1-to-sup: for harmonic functions, convergence of integrals implies uniform convergence. The mollifier need not be radial here. With a radial one, @eq:plp-mollified says more. A harmonic function does not change at all when it is mollified, as @fig:plp-mollify shows.
 
