@@ -1771,6 +1771,8 @@ symbols:
     local:
       - scope: A8
         meaning: the character of a representation V, as \chi_V; also a numbered character, as \chi_1
+      - scope: A7/09-hilbert-samuel
+        meaning: the Hilbert-Samuel polynomial of M for the ideal of definition q
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -2161,6 +2163,8 @@ symbols:
         meaning: the descent map from E(Q) to pairs of classes of rationals modulo squares, for a curve with three rational points of order 2
       - scope: A8/10-frobenius-schur
         meaning: the determinant form delta(u, v) = u_1 v_2 - u_2 v_1 on C^2, an alternating form kept by SL_2
+      - scope: A7/09-hilbert-samuel
+        meaning: the least number of generators of an ideal of definition of a local ring A
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -2566,6 +2570,8 @@ symbols:
     concept: euclidean-distance
     volume: N2
     local:
+      - scope: A7/09-hilbert-samuel
+        meaning: the degree of the Hilbert-Samuel polynomial of a module M
       - scope: P4/04-mixing-first-look
         meaning: 'the largest total variation distance d(t) of the law of X_t to the stationary law; \bar d(t) is that between two starts'
       - meaning: the distance between two vertices of a graph, the length of a shortest path
@@ -2703,6 +2709,8 @@ symbols:
         meaning: the length of a module M, the length of a composition series
       - scope: D4/12-thresholds
         meaning: the largest size of a minimal element of an up-set F, as ell(F)
+      - scope: A7/09-hilbert-samuel
+        meaning: the length of a module M, the length of a composition series
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -2767,6 +2775,8 @@ symbols:
         meaning: the Hilbert class polynomial of D
       - scope: N8
         meaning: the heat kernel on the circle H_t(theta), the sum over n of e^{-n^2 t} e^{in theta}
+      - scope: A7/09-hilbert-samuel
+        meaning: the Hilbert function of a graded module M, the length of the piece of degree n
   - latex: '\partial^{.}'
     meaning: the partial derivative of the multi-index alpha
     concept: multi-index
@@ -4024,6 +4034,8 @@ symbols:
     local:
       - meaning: the chosen leader of the coset with the syndrome s, as e(s)
         scope: D5/02-linear-codes
+      - scope: A7/09-hilbert-samuel
+        meaning: the multiplicity of a local ring A
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -7448,6 +7460,9 @@ symbols:
     meaning: the orthogonal projection of a Hilbert space on a closed subspace M
     concept: orthogonal-projection
     volume: N7
+    local:
+      - scope: A7/09-hilbert-samuel
+        meaning: the Hilbert polynomial of a graded module M
   - latex: '\psi_{j,k}'
     meaning: the Haar function 2^{j/2} psi(2^j x - k) on [0, 1], with psi = 1 on [0, 1/2) and -1 on [1/2, 1)
     concept: complete-orthonormal-system
@@ -9023,3 +9038,16 @@ symbols:
     meaning: the best rate of arbitrarily long codes over q letters with relative distance at least delta
     concept: asymptotically-good-codes
     volume: D5
+  # A7 Commutative Algebra, Chapter 9
+  - latex: '\operatorname{gr}_{.}(.)'
+    meaning: the associated graded ring of an ideal I of A, the sum of the layers I^n/I^{n+1}
+    concept: associated-graded-ring
+    volume: A7
+  - latex: '\operatorname{HS}_{.}(.)'
+    meaning: the Hilbert series of a graded module M, the sum of the H_M(n) t^n
+    concept: hilbert-series
+    volume: A7
+  - latex: 'e(., .)'
+    meaning: the multiplicity of M for the ideal of definition q
+    concept: local-multiplicity
+    volume: A7

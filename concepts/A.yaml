@@ -6216,6 +6216,112 @@
   home: A7/05-integral-extensions/04-intx-going-up
   prerequisites: [lying-over]
 
+- id: graded-ring
+  term:
+    en: graded ring
+    vi: vành phân bậc
+  forms:
+    en: [graded rings]
+  home: A7/09-hilbert-samuel/02-hsam-graded
+  prerequisites: [polynomial-ring]
+  mathlib: GradedRing
+- id: graded-module
+  term:
+    en: graded module
+    vi: môđun phân bậc
+  forms:
+    en: [graded modules]
+  home: A7/09-hilbert-samuel/02-hsam-graded
+  prerequisites: [graded-ring]
+- id: homogeneous-ideal
+  term:
+    en: homogeneous ideal
+    vi: iđêan thuần nhất
+  forms:
+    en: [homogeneous ideals]
+  home: A7/09-hilbert-samuel/02-hsam-graded
+  prerequisites: [graded-ring]
+  mathlib: Ideal.IsHomogeneous
+- id: associated-graded-ring
+  term:
+    en: associated graded ring
+    vi: vành phân bậc liên kết
+  forms:
+    en: [associated graded rings]
+  home: A7/09-hilbert-samuel/02-hsam-graded
+  prerequisites: [graded-ring]
+- id: hilbert-function
+  term:
+    en: Hilbert function
+    vi: hàm Hilbert
+  forms:
+    en: [Hilbert functions]
+  home: A7/09-hilbert-samuel/03-hsam-hilbert
+  prerequisites: [graded-module, module-length]
+- id: hilbert-series
+  term:
+    en: Hilbert series
+    vi: chuỗi Hilbert
+  forms:
+    en: [Hilbert-Poincaré series]
+  home: A7/09-hilbert-samuel/03-hsam-hilbert
+  prerequisites: [hilbert-function]
+- id: hilbert-polynomial
+  term:
+    en: Hilbert polynomial
+    vi: đa thức Hilbert
+  forms:
+    en: [Hilbert polynomials]
+  home: A7/09-hilbert-samuel/03-hsam-hilbert
+  prerequisites: [hilbert-function]
+  mathlib: Polynomial.hilbertPoly
+- id: ideal-of-definition
+  term:
+    en: ideal of definition
+    vi: iđêan định nghĩa
+  forms:
+    en: [ideals of definition]
+  home: A7/09-hilbert-samuel/04-hsam-samuel
+  prerequisites: [local-ring]
+- id: hilbert-samuel-function
+  term:
+    en: Hilbert-Samuel function
+    vi: hàm Hilbert-Samuel
+  forms:
+    en: [Hilbert-Samuel functions]
+  home: A7/09-hilbert-samuel/04-hsam-samuel
+  prerequisites: [ideal-of-definition, associated-graded-ring]
+- id: hilbert-samuel-polynomial
+  term:
+    en: Hilbert-Samuel polynomial
+    vi: đa thức Hilbert-Samuel
+  forms:
+    en: [Hilbert-Samuel polynomials]
+  home: A7/09-hilbert-samuel/04-hsam-samuel
+  prerequisites: [hilbert-samuel-function]
+- id: dimension-theorem-local
+  term:
+    en: dimension theorem for local rings
+    vi: định lý chiều cho vành địa phương
+  home: A7/09-hilbert-samuel/06-hsam-dimension
+  prerequisites: [hilbert-samuel-polynomial, krull-dimension]
+- id: system-of-parameters
+  term:
+    en: system of parameters
+    vi: hệ tham số
+  forms:
+    en: [systems of parameters]
+  home: A7/09-hilbert-samuel/07-hsam-parameters
+  prerequisites: [ideal-of-definition, dimension-theorem-local]
+- id: local-multiplicity
+  term:
+    en: multiplicity of a local ring
+    vi: bội của vành địa phương
+  forms:
+    en: [Hilbert-Samuel multiplicity]
+  home: A7/09-hilbert-samuel/08-hsam-multiplicity
+  prerequisites: [hilbert-samuel-polynomial, dimension-theorem-local]
+
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field
   term:
