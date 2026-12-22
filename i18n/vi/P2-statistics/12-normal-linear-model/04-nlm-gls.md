@@ -1,7 +1,7 @@
 ---
 title: "Bình phương tối thiểu tổng quát"
 source: content/P2-statistics/12-normal-linear-model/04-nlm-gls.md
-source_hash: "e060d42d"
+source_hash: "dfab77aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ chứ không phải $\sigma^2(X^{\mathsf T}X)^{-1}$, và các sai số chuẩn c
 Trong mô hình với $\operatorname{Cov}\boldsymbol{\varepsilon} = \sigma^2 V$, ước lượng **bình phương tối thiểu tổng quát** là vectơ $\hat{\boldsymbol{\beta}}_{\mathrm{GLS}}$ cực tiểu hóa $(\mathbf{y} - X\mathbf{b})^{\mathsf T}V^{-1}(\mathbf{y} - X\mathbf{b})$, cụ thể là
 $$ \hat{\boldsymbol{\beta}}_{\mathrm{GLS}} = (X^{\mathsf T}V^{-1}X)^{-1}X^{\mathsf T}V^{-1}\mathbf{Y} . $$ {#eq:nlm-gls}
 Khi $V = \operatorname{diag}(v_1, \dots, v_n)$, nó cực tiểu hóa $\sum_i w_i(y_i - \mathbf{x}_i^{\mathsf T}\mathbf{b})^2$ với các trọng số $w_i = \frac{1}{v_i}$, và được gọi là **bình phương tối thiểu có trọng số**.
+:::
+
+::: lean def:nlm-gls
 :::
 
 Các trọng số của bình phương tối thiểu có trọng số là nghịch đảo của các phương sai. Một số đo có phương sai gấp đôi được tính bằng một nửa. Công thức @eq:nlm-gls suy ra từ định lý tiếp theo, định lý này đưa bài toán về một bài toán thông thường.

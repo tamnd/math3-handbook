@@ -22,6 +22,9 @@ Since $a_{n+1} - a_n \in \mathfrak{m}^{2^n}$ and $A$ is complete, there is a $b 
 For uniqueness let $f(b) = f(b') = 0$ with $b \equiv b' \equiv a \pmod{\mathfrak{m}}$, and put $h = b' - b \in \mathfrak{m}$. By @eq:acmp-taylor, $0 = h(f'(b) + gh)$. The second factor is not in $\mathfrak{m}$, so it is a unit, and $h = 0$.
 :::
 
+::: lean prop:acmp-hensel
+:::
+
 Here $a$ modulo $\mathfrak{m}$ is a simple root of $f$ over the residue field. Many books state the lemma for monic $f$, but the proof does not use this. For $\mathbb{Z}_p$ it is the classical lemma of Hensel. The condition $f'(a) \notin \mathfrak{m}$ matters: $x^2 - 5$ has the root $0$ modulo $5$, and no root in $\mathbb{Z}_5$. The lemma also shows a difference between a ring and its completion. In $\mathbb{Z}_{(5)}$ the polynomial $x^2 + 1$ has the simple root $2$ modulo $5$ and no root.
 
 ::: algorithm alg:acmp-newton (Newton's method modulo $p^n$)

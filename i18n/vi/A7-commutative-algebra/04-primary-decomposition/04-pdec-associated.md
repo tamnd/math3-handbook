@@ -1,7 +1,7 @@
 ---
 title: "Iđêan nguyên tố liên kết"
 source: content/A7-commutative-algebra/04-primary-decomposition/04-pdec-associated.md
-source_hash: "f2653ee2"
+source_hash: "84c12818"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Với một phần tử $x$ của một $A$-môđun $M$, linh hóa tử $\operat
 
 ::: definition def:pdec-associated-prime (Iđêan nguyên tố liên kết)
 Cho $M$ là một $A$-môđun. Một iđêan nguyên tố $\mathfrak{p}$ của $A$ là một **iđêan nguyên tố liên kết** của $M$ nếu $\mathfrak{p} = \operatorname{Ann}(x)$ với một $x \in M$ nào đó. Tập các iđêan nguyên tố liên kết được ký hiệu là $\operatorname{Ass} M$, hoặc $\operatorname{Ass}_A M$ khi cần gọi tên vành.
+:::
+
+::: lean def:pdec-associated-prime
 :::
 
 Vậy $\mathfrak{p} \in \operatorname{Ass} M$ đúng khi $M$ có một môđun con đẳng cấu với $A/\mathfrak{p}$. Với $M = A/I$ và $x \in A$, linh hóa tử của lớp $\bar x$ là $(I : x)$. Vậy các iđêan nguyên tố liên kết của $A/I$ là các iđêan nguyên tố trong số các iđêan $(I : x)$. Một số tác giả gọi chúng là các iđêan nguyên tố liên kết của $I$.
@@ -36,6 +39,9 @@ Cho $A$ là Noether và $M$ là một $A$-môđun. Mọi phần tử tối đạ
 Cho $\operatorname{Ann}(x)$ là tối đại trong tập đó. Nó khác $A$, vì $x \neq 0$. Cho $ab \in \operatorname{Ann}(x)$ với $b \notin \operatorname{Ann}(x)$. Khi đó $bx \neq 0$, và $\operatorname{Ann}(bx)$ chứa $\operatorname{Ann}(x)$ và $a$. Do tính tối đại, $\operatorname{Ann}(bx) = \operatorname{Ann}(x)$, nên $a \in \operatorname{Ann}(x)$. Với phần còn lại, tập đó khác rỗng khi $M \neq 0$. Vì $A$ là Noether, mọi phần tử của tập nằm trong một phần tử tối đại.
 :::
 
+::: lean prop:pdec-ass-nonempty
+:::
+
 Một phần tử $a \in A$ là một ước của không trên $M$ nếu $ax = 0$ với một $x \neq 0$ nào đó trong $M$. Khi $M = A \neq 0$, đó là $0$ và các ước của không của A4, @def:rng-zero-divisor.
 
 ::: theorem thm:pdec-zero-divisors (Ước của không và iđêan nguyên tố liên kết)
@@ -44,6 +50,9 @@ Cho $A$ là Noether và $M$ là một $A$-môđun. Tập các ước của khôn
 
 ::: proof
 Mỗi phần tử của $\mathfrak{p} = \operatorname{Ann}(x) \in \operatorname{Ass} M$ triệt tiêu $x \neq 0$, nên nó là một ước của không. Ngược lại, nếu $ax = 0$ với $x \neq 0$ thì $a \in \operatorname{Ann}(x)$, và iđêan này nằm trong một iđêan nguyên tố liên kết theo @prop:pdec-ass-nonempty.
+:::
+
+::: lean thm:pdec-zero-divisors
 :::
 
 @exr:pdec-zero-divisors cho một ví dụ trong đó điều kiện dây chuyền không thỏa. Với $\mathbb{Z}/12$, các ước của không là các lớp trong $(2) \cup (3)$ (@fig:pdec-zero-divisors). Cùng với @prop:pdec-ass-decomposition dưới đây, $a$ là một ước của không modulo $I$ đúng khi $a$ nằm trong hợp của các căn của một phân tích tối tiểu.
@@ -70,12 +79,18 @@ Với phần 1, xem $M'$ là một môđun con của $M$. Một phần tử củ
 Với phần 3, cho $\mathfrak{p} = \operatorname{Ann}(x)$ với $\mathfrak{p} \cap S = \emptyset$. Nếu $(a/s)(x/1) = 0$ thì $tax = 0$ với một $t \in S$ nào đó, nên $ta \in \mathfrak{p}$ và $a \in \mathfrak{p}$. Vậy $\operatorname{Ann}(x/1) = S^{-1}\mathfrak{p}$, một iđêan nguyên tố theo @thm:lclz-prime-correspondence. Ngược lại, cho $\operatorname{Ann}(x/s)$ là một iđêan nguyên tố của $S^{-1}A$. Theo cùng định lý đó, nó bằng $S^{-1}\mathfrak{p}$ với một iđêan nguyên tố $\mathfrak{p}$ không giao với $S$, cụ thể là phép co của nó. Vì $A$ là Noether nên $\mathfrak{p} = (a_1, \dots, a_n)$. Từ $(a_i/1)(x/s) = 0$ ta có $t_i \in S$ với $t_i a_i x = 0$. Đặt $t = t_1 \cdots t_n$. Khi đó $\mathfrak{p} \subseteq \operatorname{Ann}(tx)$. Nếu $b tx = 0$ thì $(b/1)(x/s) = 0$, nên $b \in \mathfrak{p}$. Do đó $\operatorname{Ann}(tx) = \mathfrak{p}$, và $\mathfrak{p} \in \operatorname{Ass} M$.
 :::
 
+::: lean prop:pdec-ass-exact
+:::
+
 ::: proposition prop:pdec-ass-finite (Hữu hạn iđêan nguyên tố liên kết)
 Cho $A$ là Noether và $M$ là một $A$-môđun hữu hạn sinh. Khi đó $M$ có một xích môđun con $0 = M_0 \subsetneq M_1 \subsetneq \dots \subsetneq M_n = M$ với $M_i / M_{i - 1} \cong A/\mathfrak{p}_i$ cho các iđêan nguyên tố $\mathfrak{p}_i$. Với mọi xích như vậy, $\operatorname{Ass} M \subseteq \{\mathfrak{p}_1, \dots, \mathfrak{p}_n\}$. Nói riêng, $\operatorname{Ass} M$ hữu hạn.
 :::
 
 ::: proof
 Môđun $M$ là Noether theo A4, @prop:noeth-fg-module. Nếu $M \neq 0$, @prop:pdec-ass-nonempty cho một $x_1$ với $\operatorname{Ann}(x_1) = \mathfrak{p}_1$ nguyên tố, và ta đặt $M_1 = A x_1 \cong A/\mathfrak{p}_1$. Nếu $M_1 \neq M$, cùng bước đó trong $M/M_1$ cho $M_2 \supsetneq M_1$ với $M_2/M_1 \cong A/\mathfrak{p}_2$, và cứ thế. Xích tăng thực sự, nên nó đạt tới $M$. Với bao hàm, phần 1 của @prop:pdec-ass-exact áp dụng cho $0 \to M_{i - 1} \to M_i \to A/\mathfrak{p}_i \to 0$ cho $\operatorname{Ass} M_i \subseteq \operatorname{Ass} M_{i - 1} \cup \{\mathfrak{p}_i\}$, theo phần 2. Quy nạp theo $i$ hoàn tất chứng minh.
+:::
+
+::: lean prop:pdec-ass-finite
 :::
 
 Bao hàm có thể là thực sự. Với $M = \mathbb{Z}$, xích $0 \subsetneq 2\mathbb{Z} \subsetneq \mathbb{Z}$ có các nhân tử $\mathbb{Z}$ và $\mathbb{Z}/2$, do đó cho các iđêan nguyên tố $(0)$ và $(2)$. Nhưng $\operatorname{Ass} \mathbb{Z} = \{(0)\}$, vì mọi số nguyên khác không đều có linh hóa tử $(0)$.
@@ -94,6 +109,9 @@ Cho $\mathfrak{p}$ là một phần tử tối tiểu của $\operatorname{Supp}
 Theo @thm:lclz-support, $\operatorname{Supp} M = V(\operatorname{Ann}(M))$, nên các phần tử tối tiểu của nó là các iđêan nguyên tố tối tiểu trên $\operatorname{Ann}(M)$. Theo @prop:prsp-minimal-exist, mọi phần tử của $\operatorname{Supp} M$ chứa một trong số chúng. Cho $\mathfrak{p}$ là tối tiểu trong $\operatorname{Ass} M$. Nó chứa một phần tử tối tiểu $\mathfrak{p}_0$ của $\operatorname{Supp} M$, và phần tử này nằm trong $\operatorname{Ass} M$. Vậy $\mathfrak{p} = \mathfrak{p}_0$.
 :::
 
+::: lean thm:pdec-ass-supp
+:::
+
 Với $M = A/I$, định lý nói rằng các iđêan nguyên tố tối tiểu của $I$ là các iđêan nguyên tố liên kết của $A/I$. Ngoài ra, mọi iđêan nguyên tố liên kết đều chứa một trong số chúng. Theo @eq:lclz-supp-cyclic, $\operatorname{Supp}(A/I) = V(I)$. @fig:pdec-ass-supp vẽ cả hai tập với $I = (x^2, xy)$.
 
 ::: figure fig:pdec-ass-supp {fig=a7-pdec-ass-supp width=0.85}
@@ -108,6 +126,9 @@ Cho $A$ là Noether và $I = \mathfrak{q}_1 \cap \dots \cap \mathfrak{q}_r$ là 
 
 ::: proof
 Nếu $(I : x)$ là nguyên tố thì nó bằng căn của nó, nên nó là một $\mathfrak{p}_i$ nào đó theo @thm:pdec-first-uniqueness. Ngược lại, cố định $i$ và chọn $x_i \in \bigcap_{j \neq i} \mathfrak{q}_j$ với $x_i \notin \mathfrak{q}_i$. Khi đó $(I : x_i) = (\mathfrak{q}_i : x_i)$ là $\mathfrak{p}_i$-nguyên sơ theo @lem:pdec-colon-primary. Theo @prop:nart-radical-power, nó chứa $\mathfrak{p}_i^n$ với một $n \ge 1$ nào đó, nên $\mathfrak{p}_i^n x_i \subseteq I$. Lấy $n$ nhỏ nhất như vậy, và lấy $y \in \mathfrak{p}_i^{n - 1} x_i$ với $y \notin I$, trong đó $\mathfrak{p}_i^0 = A$. Khi đó $\mathfrak{p}_i y \subseteq I$, và $y \notin \mathfrak{q}_i$, vì $y$ nằm trong mọi $\mathfrak{q}_j$ khác. Vậy $(I : y) = (\mathfrak{q}_i : y)$ là $\mathfrak{p}_i$-nguyên sơ và chứa $\mathfrak{p}_i$. Do đó $(I : y) = \mathfrak{p}_i$.
+:::
+
+::: lean prop:pdec-ass-decomposition
 :::
 
 Vậy với $I = (x^2, xy)$, ta có $\operatorname{Ass}(A/I) = \{(x), (x, y)\}$, đúng như @ex:pdec-ass-xy đã dự đoán. Trong $\mathbb{Z}/12$, mệnh đề cho lại @ex:pdec-ass-z12.

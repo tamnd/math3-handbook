@@ -1,7 +1,7 @@
 ---
 title: Kiểm định dấu
 source: content/P2-statistics/08-rank-permutation-tests/02-perm-sign.md
-source_hash: "3d46b646"
+source_hash: "e672f3f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Dưới $H_0$, mỗi $X_i$ lớn hơn $m_0$ với xác suất $\frac12$, một c
 **Kiểm định dấu** của $H_0 : m = m_0$ bác bỏ khi giá trị của $S$ ở xa $\frac n2$. Với một số đếm quan sát được $s$, và $K \sim \operatorname{Bin}(n, \frac12)$, [[p-value|giá trị p]] hai phía của nó là
 $$ p = \min\bigl(1, \, 2 \min\{P(K \le s), P(K \ge s)\}\bigr) . $$
 Các giá trị bằng $m_0$ bị loại bỏ, và $n$ là số giá trị còn lại.
+:::
+
+::: lean def:perm-sign-test
 :::
 
 Một phân phối liên tục cho các giá trị bằng $m_0$ với xác suất 0, nhưng dữ liệu đã làm tròn thì có, và loại bỏ chúng là quy ước thông thường.

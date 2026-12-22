@@ -1,7 +1,7 @@
 ---
 title: "Định lý duy nhất thứ nhất"
 source: content/A7-commutative-algebra/04-primary-decomposition/03-pdec-first-uniqueness.md
-source_hash: "48c7e209"
+source_hash: "fc78355e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,10 +17,16 @@ Cho $I$ là một iđêan của một vành $A$. Một phân tích nguyên sơ c
 2. không $\mathfrak{q}_i$ nào chứa giao $\bigcap_{j \neq i} \mathfrak{q}_j$ của các iđêan còn lại, giao này bằng $A$ khi $r = 1$.
 :::
 
+::: lean def:pdec-minimal-decomposition
+:::
+
 Mọi phân tích nguyên sơ đều có thể làm cho tối tiểu. Theo @lem:pdec-intersection, các mảnh có cùng một căn giao nhau thành một iđêan nguyên sơ có cùng căn đó, nên ta thay chúng bằng giao của chúng. Sau đó, chừng nào còn một mảnh chứa giao của các mảnh khác, ta bỏ mảnh đó đi. Ở mỗi bước giao vẫn là $I$, và các căn vẫn đôi một khác nhau. Cùng với A4, @thm:noeth-lasker-noether, điều này cho ta:
 
 ::: proposition prop:pdec-minimal-exists (Phân tích tối tiểu tồn tại)
 Trong một vành Noether, mọi iđêan $I \neq A$ đều có một phân tích nguyên sơ tối tiểu.
+:::
+
+::: lean prop:pdec-minimal-exists
 :::
 
 Vậy $(x^2, xy) = (x) \cap (x^2, y)$ là tối tiểu: các căn $(x)$ và $(x, y)$ khác nhau, $x \notin (x^2, y)$, và $y \notin (x)$. Trong $\mathbb{Z}$, phân tích $(360) = (8) \cap (9) \cap (5)$ của A4, @sec:noeth-primary là tối tiểu. Tổng quát hơn, theo A4, @prop:noeth-primary-z, các iđêan nguyên sơ khác không của $\mathbb{Z}$ là các $(p^e)$ với $p$ nguyên tố và $e \ge 1$. Một giao hữu hạn của các iđêan như vậy với các $p$ khác nhau được sinh bởi tích của các $p^e$. Vậy phân tích tối tiểu của $(n)$ với $n \ge 2$ chính là sự phân tích thành thừa số $n = p_1^{e_1} \cdots p_r^{e_r}$ dưới một dạng khác. @exr:pdec-integers làm trường hợp $n = 12$.
@@ -41,6 +47,9 @@ $$ \operatorname{rad}(I : x) = \bigcap_{i \,:\, x \notin \mathfrak{q}_i} \mathfr
 Giả sử $\operatorname{rad}(I : x) = \mathfrak{p}$ là nguyên tố. Khi đó $\mathfrak{p} \neq A$, nên giao trong @eq:pdec-radical-colon lấy trên một tập $T \neq \emptyset$. Nếu $\mathfrak{p}$ không chứa $\mathfrak{p}_i$ nào với $i \in T$, ta có thể chọn $a_i \in \mathfrak{p}_i \setminus \mathfrak{p}$ với mỗi $i \in T$. Tích của chúng nằm trong mọi $\mathfrak{p}_i$ với $i \in T$, do đó nằm trong $\mathfrak{p}$, và điều này mâu thuẫn với tính nguyên tố của $\mathfrak{p}$. Vậy $\mathfrak{p} \supseteq \mathfrak{p}_i$ với một $i \in T$ nào đó. Ngoài ra $\mathfrak{p} \subseteq \mathfrak{p}_i$, nên $\mathfrak{p} = \mathfrak{p}_i$.
 
 Ngược lại, cố định $i$. Theo phần 2 của @def:pdec-minimal-decomposition, có một $x_i \in \bigcap_{j \neq i} \mathfrak{q}_j$ với $x_i \notin \mathfrak{q}_i$. Trong @eq:pdec-radical-colon chỉ còn lại chỉ số $i$, nên $\operatorname{rad}(I : x_i) = \mathfrak{p}_i$.
+:::
+
+::: lean thm:pdec-first-uniqueness
 :::
 
 @exr:pdec-first-uniqueness viết ra các bước. Chứng minh không dùng điều kiện dây chuyền nào. Tính tối tiểu là cần thiết: trong phân tích thừa ở trên, căn $(x, y)$ xuất hiện hai lần.

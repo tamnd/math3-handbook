@@ -65,6 +65,6 @@ For the derivative, let $\sigma \le 2$ and $r = \frac{1}{4 \log|t|} \le 0.37$. A
 
 ::: check chk:anzf-growth
 1. What does @thm:anzf-convexity give for $\zeta(\frac34 + it)$?
-2. A function is holomorphic and at most $e^{|t|}$ in the strip $0 \le \sigma \le 1$, and at most $5$ on both edges. How large can it be inside?
+2. A function is holomorphic and in absolute value at most $e^{|t|}$ in the strip $0 \le \sigma \le 1$, and in absolute value at most $5$ on both edges. How large can it be inside?
 3. Why can we not use @thm:anzf-phragmen-lindelof for $\zeta$ itself in the strip $-1 \le \sigma \le 2$?
 :::

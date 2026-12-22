@@ -12,12 +12,18 @@ In this section and the next one, only the first two conditions of @def:nlm-norm
 An estimator of $\theta = \mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ is linear if it has the form $\mathbf{c}^{\mathsf T}\mathbf{Y}$ for a fixed vector $\mathbf{c} \in \mathbb{R}^n$. It is a **linear unbiased estimator** if in addition $E\,\mathbf{c}^{\mathsf T}\mathbf{Y} = \mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ for every $\boldsymbol{\beta} \in \mathbb{R}^p$.
 :::
 
+::: lean def:nlm-linear-unbiased
+:::
+
 The mean is $E\,\mathbf{c}^{\mathsf T}\mathbf{Y} = \mathbf{c}^{\mathsf T}X\boldsymbol{\beta}$. It equals $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ for every $\boldsymbol{\beta}$ exactly when the two linear functions agree, that is,
 $$ X^{\mathsf T}\mathbf{c} = \mathbf{a} . $$ {#eq:nlm-unbiased}
 The variance is $\operatorname{Var}\mathbf{c}^{\mathsf T}\mathbf{Y} = \mathbf{c}^{\mathsf T}(\sigma^2 I_n)\mathbf{c} = \sigma^2\lVert \mathbf{c} \rVert^2$. So the comparison of linear unbiased estimators is a problem of geometry: among the vectors $\mathbf{c}$ that satisfy @eq:nlm-unbiased, find the shortest one.
 
 ::: definition def:nlm-blue (Best linear unbiased estimator)
 A linear unbiased estimator $\mathbf{c}_*^{\mathsf T}\mathbf{Y}$ of $\theta$ is the **best linear unbiased estimator** if $\operatorname{Var}\mathbf{c}_*^{\mathsf T}\mathbf{Y} \le \operatorname{Var}\mathbf{c}^{\mathsf T}\mathbf{Y}$ for every linear unbiased estimator $\mathbf{c}^{\mathsf T}\mathbf{Y}$ of $\theta$ and every value of $\boldsymbol{\beta}$ and $\sigma^2$.
+:::
+
+::: lean def:nlm-blue
 :::
 
 The short name is BLUE. Since all the estimators in the class are unbiased, the smallest variance is also the smallest [[mean-squared-error|mean squared error]] in the class.
@@ -42,6 +48,9 @@ When $X$ has rank $p$, every linear function $\mathbf{a}^{\mathsf T}\boldsymbol{
 A linear function $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ is an **estimable function** if it has at least one linear unbiased estimator.
 :::
 
+::: lean def:nlm-estimable
+:::
+
 ::: proposition prop:nlm-estimable (Which functions are estimable)
 Let $X$ be an $n \times p$ matrix of any rank.
 
@@ -52,6 +61,9 @@ Let $X$ be an $n \times p$ matrix of any rank.
 ::: proof
 1. By @eq:nlm-unbiased, an unbiased $\mathbf{c}$ exists if and only if $\mathbf{a} = X^{\mathsf T}\mathbf{c}$ for some $\mathbf{c}$, that is, if $\mathbf{a}$ is a combination of the rows of $X$.
 2. Write $\mathbf{a} = X^{\mathsf T}\mathbf{c}$. Then $\mathbf{a}^{\mathsf T}\mathbf{b} = \mathbf{c}^{\mathsf T}X\mathbf{b}$. Every solution $\mathbf{b}$ of the normal equations gives the same vector $X\mathbf{b}$, the orthogonal projection of $\mathbf{y}$ onto the column space (@prop:lsq-projection). So $\mathbf{a}^{\mathsf T}\mathbf{b}$ does not depend on the choice of $\mathbf{b}$.
+:::
+
+::: lean prop:nlm-estimable
 :::
 
 ::: example ex:nlm-two-groups (Two groups with too many coefficients)

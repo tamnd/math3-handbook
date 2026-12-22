@@ -1,7 +1,7 @@
 ---
 title: Dàn sai khác phép co giãn và nhóm modula
 source: content/N5-complex-analysis/13-elliptic/07-ell-modular.md
-source_hash: "d2810b4b"
+source_hash: "ebb61faf"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Cho $F = \{ \tau \in \mathbb{H} : |\operatorname{Re} \tau| \le \frac12, \ |\tau|
 Ta chứng minh khẳng định thứ nhất, với $g$ trong nhóm con $G$ sinh bởi $S$ và $T$. Cố định $\tau$. Với mỗi $y > 0$ chỉ có hữu hạn cặp số nguyên $(c, d)$ thỏa $|c\tau + d| \le y$, vì $\Lambda_\tau$ có hữu hạn điểm trong mỗi đĩa. Theo @eq:ell-modular-action, các giá trị $\operatorname{Im}(g\tau) \ge \operatorname{Im}\tau$ với $g \in G$ đến từ hữu hạn cặp $(c, d)$, nên chúng tạo thành một tập hữu hạn. Vậy có $g \in G$ mà $\operatorname{Im}(g\tau)$ lớn nhất. Một lũy thừa của $T$ không làm thay đổi phần ảo, nên có thể lấy $\tau' = g\tau$ với $|\operatorname{Re}\tau'| \le \frac12$. Nếu $|\tau'| < 1$, thì $\operatorname{Im}(S\tau') = \operatorname{Im}\tau' / |\tau'|^2 > \operatorname{Im}\tau'$, mâu thuẫn với cách chọn $g$. Vậy $\tau' \in F$.
 
 Chứng minh của khẳng định thứ hai so sánh $\operatorname{Im}(g\tau)$ và $\operatorname{Im}\tau$ với $\tau$ và $g\tau$ trong $F$, và xét lần lượt vài giá trị có thể của $c$ [@serre1973, Chapter VII].
+:::
+
+::: lean prop:ell-fundamental-domain
 :::
 
 @fig:ell-fundamental-domain cho thấy $F$ và ba ảnh của nó. Các ảnh của $F$ dưới toàn bộ nhóm phủ $\mathbb{H}$ mà không chồng lên nhau, trừ các biên. Một hệ quả của chứng minh khẳng định thứ hai là $S$ và $T$ sinh ra $\mathrm{SL}_2(\mathbb{Z})$ sai khác dấu $\pm I$.

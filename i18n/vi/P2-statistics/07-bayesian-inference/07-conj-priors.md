@@ -1,7 +1,7 @@
 ---
 title: "Chọn tiên nghiệm"
 source: content/P2-statistics/07-bayesian-inference/07-conj-priors.md
-source_hash: "b66cbf90"
+source_hash: "5ecdd674"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Khi biết ít, một tiên nghiệm phẳng có vẻ tự nhiên. Với $p \in 
 
 ::: definition def:conj-improper (Tiên nghiệm phi chính quy)
 Một **tiên nghiệm phi chính quy** là một hàm $\pi(\theta) \ge 0$ với $\int_\Theta \pi(\theta) \, d\theta = \infty$. Nếu $\int_\Theta \pi(\theta) f(x \mid \theta) \, d\theta < \infty$, thì hậu nghiệm $\pi(\theta \mid x) \propto \pi(\theta) f(x \mid \theta)$ là một phân phối chính quy, và ta dùng nó như trong @def:conj-posterior.
+:::
+
+::: lean def:conj-improper
 :::
 
 ::: example ex:conj-flat-normal (Một tiên nghiệm phẳng cho kỳ vọng của phân phối chuẩn)
@@ -34,6 +37,9 @@ Một tiên nghiệm phẳng theo $p$ không phẳng theo lôgarit tỉ số odd
 
 ::: definition def:conj-jeffreys (Tiên nghiệm Jeffreys)
 Với một mô hình có một tham số thực và thông tin Fisher $I(\theta)$ của @def:mle-fisher-information, **tiên nghiệm Jeffreys** là $\pi_J(\theta) \propto \sqrt{I(\theta)}$.
+:::
+
+::: lean def:conj-jeffreys
 :::
 
 ::: proposition prop:conj-jeffreys-invariant (Tính bất biến của tiên nghiệm Jeffreys)

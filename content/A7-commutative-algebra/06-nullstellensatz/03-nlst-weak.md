@@ -22,6 +22,9 @@ Let $k$ be an algebraically closed field and $P = k[x_1, \dots, x_n]$.
 3. A certificate excludes common zeros, as @sec:nlst-opening showed. If there is no common zero, the ideal $J = (f_1, \dots, f_m)$ has $V(J) = \emptyset$. By part 2 it is not proper, so $1 \in J$.
 :::
 
+::: lean thm:nlst-weak
+:::
+
 @fig:nlst-maximal shows the bijection for the plane.
 
 ::: figure fig:nlst-maximal {fig=a7-nlst-maximal width=0.85}
@@ -46,6 +49,9 @@ Let $k$ be any field, $\overline{k}$ an algebraic closure of $k$, and $P = k[x_1
 1. Let $\mathfrak{m}$ be maximal. By @prop:nlst-residue-fields, $P/\mathfrak{m}$ is a finite extension of $k$. By A5, @thm:aclo-uniqueness, there is a homomorphism $\tau : P/\mathfrak{m} \to \overline{k}$ over $k$. Let $a_i$ be the image under $\tau$ of the class of $x_i$. Then $f(a_1, \dots, a_n)$ is the image of the class of $f$. As $\tau$ is injective, it is $0$ exactly when $f \in \mathfrak{m}$. Conversely, the evaluation $f \mapsto f(a)$ has the image $k[a_1, \dots, a_n]$. This is a domain that is integral over $k$, so it is a field by @prop:intx-field, and the kernel is maximal.
 2. A proper ideal lies in a maximal ideal, so part 1 gives a zero.
 3. By part 2 the ideal $(f_1, \dots, f_m)$ of $P$ is not proper.
+:::
+
+::: lean cor:nlst-any-field
 :::
 
 If rational polynomials have no common complex zero, part 3 gives a certificate with rational coefficients.

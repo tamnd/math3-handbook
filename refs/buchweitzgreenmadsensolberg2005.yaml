@@ -1,0 +1,12 @@
+key: buchweitzgreenmadsensolberg2005
+type: article
+authors: [Ragnar-Olaf Buchweitz, Edward L. Green, Dag Madsen, Øyvind Solberg]
+title: Finite Hochschild cohomology without finite global dimension
+journal: Mathematical Research Letters
+volume: 12
+number: 6
+year: 2005
+pages: 805-816
+doi: 10.4310/MRL.2005.v12.n6.a2
+open: false
+note: Gives algebras of infinite global dimension whose Hochschild cohomology is not 0 in only finitely many degrees.

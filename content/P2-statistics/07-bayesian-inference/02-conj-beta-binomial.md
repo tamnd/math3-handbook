@@ -29,6 +29,9 @@ $$ E(p \mid k) = \frac{a + k}{a + b + n} = w_n \frac{k}{n} + (1 - w_n) \frac{a}{
 Write $a + k = n \cdot \frac{k}{n} + (a + b) \cdot \frac{a}{a+b}$ and divide by $a + b + n$.
 :::
 
+::: lean prop:conj-posterior-mean-weights
+:::
+
 The posterior mean lies between the maximum likelihood estimate $\frac kn$ and the prior mean, and the data get the weight $w_n$. In @ex:conj-seeds, $w_{20} = \frac{20}{24}$ and $0.667 = \frac{5}{6} \cdot 0.7 + \frac16 \cdot 0.5$. As $n$ grows, $w_n \to 1$, and the prior matters less and less (@fig:conj-weights). The posterior variance is at most $\frac{1}{4(a + b + n + 1)}$, so it tends to 0. @sec:conj-large-samples turns these two facts into a proof that the posterior concentrates at the true $p$.
 
 ::: figure fig:conj-weights {fig=p2-conj-weights width=0.8}
@@ -47,6 +50,9 @@ So the posterior after $y$, with the prior $\pi(\cdot \mid x)$, is the posterior
 
 ::: proof
 By independence $f(x, y \mid \theta) = f(x \mid \theta) f(y \mid \theta)$. So $\pi(\theta \mid x, y) \propto \pi(\theta) f(x \mid \theta) f(y \mid \theta) \propto \pi(\theta \mid x) f(y \mid \theta)$, since $\pi(\theta \mid x)$ is $\pi(\theta) f(x \mid \theta)$ divided by a constant.
+:::
+
+::: lean prop:conj-sequential
 :::
 
 For the beta prior, each success adds 1 to $a$, and each failure adds 1 to $b$. After all the trials, the order does not matter. Yesterday's posterior is today's prior, and a learner who updates every day reaches the same belief as one who waits for all the data. @fig:conj-sequential shows the posterior after 0, 1, 5, 20 and 100 tosses.

@@ -12,6 +12,9 @@ $$ \operatorname{disc}(\mathcal{S}) = \min_{\chi} \operatorname{disc}(\mathcal{S
 the minimum over all $2^{\lvert X \rvert}$ colorings.
 :::
 
+::: lean def:dsc-discrepancy
+:::
+
 The sum $\chi(S)$ is the number of points of $S$ with color $+1$ less the number with color $-1$. So $\chi(S) \equiv \lvert S \rvert \pmod 2$, and a set of odd size has $\lvert \chi(S) \rvert \ge 1$ for every coloring. In D1 the symbol $\chi(G)$ is the chromatic number of a graph. In this chapter $\chi$ is always a coloring by signs, and $\chi(S)$ is the sum @eq:dsc-set-sum.
 
 ::: example ex:dsc-intervals (Intervals)

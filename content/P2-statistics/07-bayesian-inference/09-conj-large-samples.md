@@ -37,6 +37,9 @@ To compare two models $M_0$ and $M_1$ for the same data, each with its own prior
 Let $m_0(x)$ and $m_1(x)$ be the marginal densities of the data under the models $M_0$ and $M_1$. The **Bayes factor** of $M_0$ against $M_1$ is $B_{01}(x) = \frac{m_0(x)}{m_1(x)}$.
 :::
 
+::: lean def:conj-bayes-factor
+:::
+
 If the models have the prior probabilities $P(M_0)$ and $P(M_1)$, Bayes's rule gives
 $$ \frac{P(M_0 \mid x)}{P(M_1 \mid x)} = B_{01}(x) \cdot \frac{P(M_0)}{P(M_1)} : $$
 the posterior odds are the prior odds times the Bayes factor. So $B_{01}$ measures how much the data shift the odds, whatever the prior odds were. A point hypothesis $\theta = \theta_0$ is the model $M_0$ with all the prior mass at $\theta_0$, so $m_0(x) = f(x \mid \theta_0)$. In the language of @sec:hyt-logic, $M_0$ is a [[null-hypothesis|null hypothesis]], and $B_{01}$ measures the evidence for it, where a test measures only the evidence against it.

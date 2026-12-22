@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề tô màu một phần"
 source: content/D4-probabilistic-method/10-discrepancy/03-dsc-partial.md
-source_hash: "7cceb562"
+source_hash: "0a8efebb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một phép tô màu ngẫu nhiên có vài tổng lớn vì nó cho mọi đi�
 
 ::: definition def:dsc-partial-coloring (Tô màu một phần)
 Ta gọi **tô màu một phần** của một tập hữu hạn $X$ là một ánh xạ $y \colon X \to \{-1, 0, 1\}$. Các điểm $j$ với $y(j) \ne 0$ được tô màu, còn các điểm với $y(j) = 0$ thì không. Với $S \subseteq X$, đặt $y(S) = \sum_{j \in S} y(j)$.
+:::
+
+::: lean def:dsc-partial-coloring
 :::
 
 Một phép tô màu là một phép tô màu một phần không có số không nào. Hai phép tô màu $\chi_1$ và $\chi_2$ cho phép tô màu một phần
@@ -63,6 +66,9 @@ $$ \sum_{0 \le i \le \alpha n} \binom{n}{i} \le 2^{h(\alpha) n} . $$
 Đặt $x = \alpha/(1 - \alpha)$. Khi đó $0 < x \le 1$, nên $x^{i - \alpha n} \ge 1$ với mỗi $i \le \alpha n$. Do đó
 $$ \sum_{0 \le i \le \alpha n} \binom{n}{i} \le \sum_{i=0}^{n} \binom{n}{i} x^{i - \alpha n} = x^{-\alpha n} (1 + x)^n . $$
 Ở đây $1 + x = 1/(1 - \alpha)$ và $x^{-\alpha n} = \alpha^{-\alpha n} (1 - \alpha)^{\alpha n}$. Vậy vế phải là $\alpha^{-\alpha n} (1 - \alpha)^{-(1 - \alpha) n} = 2^{h(\alpha) n}$.
+:::
+
+::: lean prop:dsc-binomial-sum
 :::
 
 Số $\sum_{i \le \alpha n} \binom{n}{i}$ đếm các điểm của khối lập phương Hamming $\{-1, 1\}^n$ có khoảng cách không quá $\alpha n$ đến một điểm cho trước. Với $\alpha = 1/10$ ta được $h(0.1) = 0.469$, chính xác đến ba chữ số. Vậy có ít hơn $2^{0.469 n}$ phép tô màu nằm trong khoảng cách $n/10$ quanh một phép tô màu cho trước. @fig:dsc-binomial so sánh $h$ với các tổng chính xác.

@@ -14,6 +14,9 @@ $$ E_\alpha = \big\{\mathbf{b} \in \mathbb{R}^p : (\hat{\boldsymbol{\beta}} - \m
 For $q$ independent combinations $C\boldsymbol{\beta}$, the ellipsoid is $\{\mathbf{d} \in \mathbb{R}^q : (C\hat{\boldsymbol{\beta}} - \mathbf{d})^{\mathsf T}M^{-1}(C\hat{\boldsymbol{\beta}} - \mathbf{d}) \le q\,s^2F_{q, n-p, \alpha}\}$, with $M = CGC^{\mathsf T}$.
 :::
 
+::: lean def:nlm-confidence-ellipsoid
+:::
+
 ::: proposition prop:nlm-ellipsoid (The ellipsoid has the right coverage)
 In the normal linear model, $\mathbb{P}(\boldsymbol{\beta} \in E_\alpha) = 1 - \alpha$ for every $\boldsymbol{\beta}$ and $\sigma^2$. The same holds for the ellipsoid of $C\boldsymbol{\beta}$.
 :::
