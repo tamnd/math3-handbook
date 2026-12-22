@@ -31,5 +31,5 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 ## Giải tích Fourier
 
 13. Dùng biến đổi $\hat{f}(\xi) = \int f(x)\,e^{-2\pi i x\xi}\,dx$. Với $f$ trong không gian Schwartz của $\mathbb{R}$, chứng minh rằng $-f''$ có biến đổi $4\pi^2\xi^2\hat{f}$ và $\lVert f' \rVert_2^2 = \langle f, -f'' \rangle$. Với những $f \in L^2(\mathbb{R})$ nào thì $\xi^2\hat{f}$ thuộc $L^2(\mathbb{R})$?
-14. Cho $u$ là nghiệm của $iu_t + u_{xx} = 0$ trên $\mathbb{R}$ với $u(\cdot, 0) = f$ trong không gian Schwartz. Viết $\hat{u}(\xi, t)$ theo $\hat{f}$, và chứng minh rằng $\lVert u(\cdot, t) \rVert_2 = \lVert f \rVert_2$ với mọi $t$. N8 cho chặn nào cho $|u(x, t)|$ theo $\lVert f \rVert_1$?
+14. Cho $u$ là nghiệm của $iu_t + u_{xx} = 0$ trên $\mathbb{R}$ với $u(\cdot, 0) = f$ trong không gian Schwartz. Viết $\hat{u}(\xi, t)$ theo $\hat{f}$, và chứng minh rằng $\lVert u(\cdot, t) \rVert_2 = \lVert f \rVert_2$ với mọi $t$. N8 cho cận nào cho $|u(x, t)|$ theo $\lVert f \rVert_1$?
 15. Cho $h_0(x) = e^{-\pi x^2}$. Chứng minh rằng $h_0$ là biến đổi của chính nó, và $-h_0'' + 4\pi^2x^2h_0 = 2\pi h_0$.

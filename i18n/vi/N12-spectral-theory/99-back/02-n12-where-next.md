@@ -26,7 +26,7 @@ Luật Weyl của Chương 11 đếm các trị riêng của toán tử Laplace 
 
 ## N11 Phương trình eliptic và N13 Giải tích điều hòa
 
-Chương 6 đã dựng toán tử Laplace Dirichlet của một tập mở bất kỳ từ một dạng, và nói rất ít về độ trơn của các hàm riêng của nó. N11 chứng minh các ước lượng trả lời câu hỏi này cho các toán tử có hệ số biến thiên. N13 chứng minh các chặn cho các tích phân kỳ dị và các ước lượng phân tán đi xa hơn Chương 5.
+Chương 6 đã dựng toán tử Laplace Dirichlet của một tập mở bất kỳ từ một dạng, và nói rất ít về độ trơn của các hàm riêng của nó. N11 chứng minh các ước lượng trả lời câu hỏi này cho các toán tử có hệ số biến thiên. N13 chứng minh các cận cho các tích phân kỳ dị và các ước lượng phân tán đi xa hơn Chương 5.
 
 ## N9 Phương trình đạo hàm riêng và N4 Phương trình vi phân thường
 
@@ -34,7 +34,7 @@ Các mục Liên kết của các Chương 2, 10 và 11 đã gặp các bài to�
 
 ## C10 Phương trình đạo hàm riêng số và N32 Tính chính quy của phương trình eliptic và parabolic phi tuyến
 
-Các phần tử hữu hạn của Mục 6.8 đã cho các cận trên của các trị riêng nhờ nguyên lý min-max của Chương 9. C10 chứng minh tốc độ hội tụ của các phương pháp như vậy, và cột mốc của nó là chặn cho sai số của phương pháp Galerkin dưới điều kiện inf-sup. N32 dùng các dạng của Chương 6 cho toán tử Laplace phân thứ và cho các toán tử không địa phương khác.
+Các phần tử hữu hạn của Mục 6.8 đã cho các cận trên của các trị riêng nhờ nguyên lý min-max của Chương 9. C10 chứng minh tốc độ hội tụ của các phương pháp như vậy, và cột mốc của nó là cận cho sai số của phương pháp Galerkin dưới điều kiện inf-sup. N32 dùng các dạng của Chương 6 cho toán tử Laplace phân thứ và cho các toán tử không địa phương khác.
 
 ## Các cuốn sách khác
 

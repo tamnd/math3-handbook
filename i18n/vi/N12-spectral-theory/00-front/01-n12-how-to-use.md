@@ -45,7 +45,7 @@ Sách dành cho sinh viên năm thứ nhất của một chương trình sau đ�
 
 Bạn không cần vật lý. Mỗi từ của vật lý được giải thích khi nó xuất hiện lần đầu, và vật lý chỉ tạo động cơ cho các câu hỏi. Bạn cần các phần sau đây của các cuốn sách trước.
 
-- Từ N8: định lý Plancherel và các hàm Hermite của Chương 6, các không gian Sobolev $H^s(\mathbb{R}^n)$ của Mục 8.7, dao động tử của Mục 11.3. Cũng cần các nhân tử, các phương trình nhiệt và Schrödinger và chặn phân tán của Chương 12. Lộ trình của N8 tới N12 chứa tất cả.
+- Từ N8: định lý Plancherel và các hàm Hermite của Chương 6, các không gian Sobolev $H^s(\mathbb{R}^n)$ của Mục 8.7, dao động tử của Mục 11.3. Cũng cần các nhân tử, các phương trình nhiệt và Schrödinger và cận phân tán của Chương 12. Lộ trình của N8 tới N12 chứa tất cả.
 - Từ N7: các không gian Hilbert và định lý Lax-Milgram (Chương 2), các toán tử đóng và định lý đồ thị đóng (Chương 5), và phổ của một toán tử bị chặn (Chương 8). Sau đó là các toán tử Fredholm (Chương 9), các toán tử compact tự liên hợp, các toán tử Hilbert-Schmidt và lớp vết (Chương 10), và phép tính hàm liên tục (Chương 11).
 - Từ N6: tích phân, các định lý hội tụ, định lý Fubini, các không gian $L^p$ cùng các tập compact trong chúng, định lý Radon-Nikodym và định lý biểu diễn Riesz cho các độ đo.
 - Từ N5: công thức tích phân Cauchy và định lý thặng dư. Từ N3: các định lý của Weierstrass và của Stone và Weierstrass, và định lý của Picard và Lindelöf.
@@ -107,7 +107,7 @@ Phần II, các Chương 3 đến 5, chứng minh cột mốc. Chương 3 chứn
 
 Phần III, các Chương 6 và 7, dựng các toán tử và gây nhiễu loạn cho chúng. Chương 6 dựng các toán tử tự liên hợp từ các dạng toàn phương, với mở rộng Friedrichs và toán tử Laplace Dirichlet của một tập mở bất kỳ. Chương 7 chứng minh định lý của Kato và Rellich và định lý Kato cho nguyên tử hiđrô, và theo dõi các trị riêng qua các nhiễu loạn giải tích.
 
-Phần IV, các Chương 8 và 9, định vị phổ. Chương 8 tách phổ rời rạc khỏi phổ cốt yếu, chứng minh định lý Weyl rằng các nhiễu loạn compact không thay đổi phổ cốt yếu, và tìm các dải của các toán tử tuần hoàn. Chương 9 chứng minh nguyên lý min-max và dùng nó cho các chặn từ trên và từ dưới.
+Phần IV, các Chương 8 và 9, định vị phổ. Chương 8 tách phổ rời rạc khỏi phổ cốt yếu, chứng minh định lý Weyl rằng các nhiễu loạn compact không thay đổi phổ cốt yếu, và tìm các dải của các toán tử tuần hoàn. Chương 9 chứng minh nguyên lý min-max và dùng nó cho các cận từ trên và từ dưới.
 
 Phần V, các Chương 10 đến 12, áp dụng lý thuyết. Chương 10 giải dao động tử điều hòa và nguyên tử hiđrô. Chương 11 phát triển các lớp Schatten và chứng minh luật Weyl cho các trị riêng của toán tử Laplace Dirichlet từ vết nhiệt. Chương 12 định nghĩa các toán tử sóng, chứng minh rằng chúng tồn tại với các thế tầm ngắn, và tính sự tán xạ trên đường thẳng.
 
