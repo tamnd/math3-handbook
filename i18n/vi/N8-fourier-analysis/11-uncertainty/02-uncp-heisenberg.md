@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Heisenberg"
 source: content/N8-fourier-analysis/11-uncertainty/02-uncp-heisenberg.md
-source_hash: "a09900e2"
+source_hash: "feb8778b"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $f \in \mathcal{S}(\mathbb{R})$. Đạo hàm của $|f|^2 = \overline f f$ l
 $$ \lVert f \rVert^2 = \int_{\mathbb{R}} |f(x)|^2 \, dx = -2 \operatorname{Re} \int_{\mathbb{R}} x \, \overline{f(x)} \, f'(x) \, dx \le 2 \, \lVert xf \rVert \, \lVert f' \rVert . $$ {#eq:uncp-parts}
 Biến đổi của $f'$ là $2\pi i \xi \hat f$ (@prop:ftr-derivative), nên $\lVert f' \rVert = 2\pi \lVert \xi \hat f \rVert$ theo định lý Plancherel. Vậy $\lVert f \rVert^2 \le 4\pi \lVert xf \rVert \lVert \xi \hat f \rVert$. Để mở rộng điều này ra $L^2(\mathbb{R})$, ta cần một đạo hàm của $f$ dưới giả thiết duy nhất $\xi \hat f \in L^2(\mathbb{R})$.
 
-::: lemma lem:uncp-derivative (Đạo hàm trong L²)
+::: lemma lem:uncp-derivative (Đạo hàm trong L²) {lean="none: Mathlib has no weak derivative in L2 by the transform"}
 Cho $f \in L^2(\mathbb{R})$ với $\xi \hat f \in L^2(\mathbb{R})$. Cho $g \in L^2(\mathbb{R})$ là hàm có $\hat g = 2\pi i \xi \hat f$. Sau khi thay đổi trên một tập có độ đo không, $f$ liên tục, và $f(b) - f(a) = \int_a^b g(x) \, dx$ với mọi $a < b$.
 :::
 
@@ -34,7 +34,7 @@ theo phần 1 của @thm:plch-plancherel.
 
 Vậy trên mỗi khoảng bị chặn $f$ là tích phân của $g$, và các phần thực và phần ảo của nó liên tục tuyệt đối (@thm:ldiff-ftc).
 
-::: theorem thm:uncp-heisenberg (Bất đẳng thức Heisenberg)
+::: theorem thm:uncp-heisenberg (Bất đẳng thức Heisenberg) {lean="none: Mathlib has no Heisenberg uncertainty inequality"}
 Cho $f \in L^2(\mathbb{R})$ với $f \ne 0$. Khi đó
 $$ \lVert f \rVert^2 \le 4\pi \, \lVert xf \rVert \, \lVert \xi \hat f \rVert , $$ {#eq:uncp-heisenberg}
 trong đó một thừa số ở vế phải là $\infty$ nếu hàm của nó không nằm trong $L^2(\mathbb{R})$. Hơn nữa
@@ -54,7 +54,7 @@ Với dạng thứ hai ta có thể giả sử cả hai độ phân tán hữu h
 
 Bất đẳng thức @eq:uncp-heisenberg-spread là **nguyên lý bất định Heisenberg**. Trong cơ học lượng tử $|f|^2$ là mật độ của vị trí của một hạt, và $|\hat f|^2$ cho mật độ của động lượng $p = h\xi$ của nó, trong đó $h$ là hằng số Planck. Ở đó nó nói rằng tích của các độ lệch chuẩn của vị trí và động lượng ít nhất là $\frac{h}{4\pi}$.
 
-::: proposition prop:uncp-equality (Trường hợp dấu bằng)
+::: proposition prop:uncp-equality (Trường hợp dấu bằng) {lean="none: Mathlib has no Heisenberg inequality and no case of equality"}
 Cho $f \in L^2(\mathbb{R})$ với $f \ne 0$.
 
 1. Trong @eq:uncp-heisenberg có dấu bằng khi và chỉ khi $f(x) = c \, e^{-\pi a x^2}$ hầu khắp nơi, với $a > 0$ và $c \ne 0$.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/10-de-rham/exercises.md
-source_hash: "1d2d04b2"
+source_hash: "3f024774"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Cho $\Sigma_2$ là mặt giống $2$, hợp của hai tập mở $U$ và $V$, m�
 
 1. Hãy chứng minh rằng mặt xuyến bỏ đi một điểm có các số Betti $1, 2, 0$. Hãy dùng Mayer-Vietoris cho mặt xuyến, xem như hợp của mặt xuyến bỏ đi một điểm và một đĩa nhỏ.
 2. Hãy chứng minh rằng mặt xuyến bỏ đi một đĩa đóng có cùng các nhóm với mặt xuyến bỏ đi một điểm.
-3. Hãy dùng Mayer-Vietoris cho $\Sigma_2 = U \cup V$ để chứng minh $b_1(\Sigma_2) = 4$ và $b_2(\Sigma_2) = 1$. Bạn có thể dùng $H^2(\Sigma_2) \ne 0$ (phần 2 của @thm:drc-top-cohomology).
+3. Hãy dùng Mayer-Vietoris cho $\Sigma_2 = U \cup V$ để chứng minh $b_1(\Sigma_2) = 4$ và $b_2(\Sigma_2) = 1$. Bạn có thể dùng $H^2(\Sigma_2) \ne 0$ (phần 1 của @thm:drc-top-cohomology, vì $\Sigma_2$ định hướng được).
 :::
 
 ::: exercise exr:drc-fixed-points {level=3}

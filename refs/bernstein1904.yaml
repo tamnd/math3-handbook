@@ -1,0 +1,11 @@
+key: bernstein1904
+type: article
+authors: [Sergei Bernstein]
+title: Sur la nature analytique des solutions des équations aux dérivées partielles du second ordre
+journal: Mathematische Annalen
+volume: 59
+year: 1904
+pages: 20-76
+doi: 10.1007/BF01444746
+open: false
+note: Proves that a solution of class C^3 of an analytic elliptic equation in the plane is analytic, which answers Hilbert's nineteenth problem in two variables.

@@ -12,12 +12,18 @@ $$ P_\theta\bigl(\theta \in C(X)\bigr) \ge 1 - \alpha \quad \text{for every } \t
 When $C(X) = [L(X), U(X)]$, it is a [[confidence-interval|confidence interval]]. The level is exact when equality holds for every $\theta$.
 :::
 
+::: lean def:cint-confidence-set
+:::
+
 The condition must hold for every $\theta$, because we do not know which $\theta$ produced the data. A set that covers the true value often for some $\theta$ and rarely for others has the level of its worst case.
 
 ::: definition def:cint-coverage (Coverage probability)
 The **coverage probability** of a confidence set $C$ is the function
 $$ \gamma(\theta) = P_\theta\bigl(\theta \in C(X)\bigr), \quad \theta \in \Theta . $$
 Its infimum over $\Theta$ is the confidence coefficient of $C$. A set has the level $1 - \alpha$ exactly when its confidence coefficient is at least $1 - \alpha$.
+:::
+
+::: lean def:cint-coverage
 :::
 
 In $\gamma(\theta)$ the same $\theta$ appears twice: it gives the law of the data, and it is the point that the set must cover. For continuous data, we can often make $\gamma$ equal to $1 - \alpha$ for every $\theta$. For discrete data, $\gamma$ jumps as $\theta$ moves, and @sec:cint-proportion shows how far it can fall.

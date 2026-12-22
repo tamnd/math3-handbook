@@ -1,7 +1,7 @@
 ---
 title: "Định lý độ cao"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/04-kpit-height.md
-source_hash: "7250ab83"
+source_hash: "df093d96"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ x_i^r = y_i + a_i x_n , \qquad y_i \in \mathfrak{q} , \ a_i \in A . $$ {#eq:k
 *Quy nạp.* Vì thế trong $A/J$, iđêan nguyên tố $\mathfrak{p}/J$ là tối tiểu trên iđêan chính sinh bởi lớp của $x_n$. Theo @thm:kpit-principal nó có độ cao không quá $1$. Nó chứa ngặt $\mathfrak{q}/J$, nên $\mathfrak{q}/J$ có độ cao $0$, nghĩa là $\mathfrak{q}$ là tối tiểu trên $J$. Vì $J$ có $n - 1$ phần tử sinh, giả thiết quy nạp cho $\operatorname{ht}(\mathfrak{q}) \le n - 1$.
 :::
 
+::: lean thm:kpit-height
+:::
+
 Mẹo của @eq:kpit-change đổi $x_1, \dots, x_{n - 1}$ lấy các phần tử $y_i$ của $\mathfrak{q}$, trong khi $\mathfrak{p}$ vẫn là iđêan nguyên tố duy nhất chứa $(y_1, \dots, y_{n - 1}, x_n)$. Chẳng hạn, cho $A = k[x, y]_{(x, y)}$, $\mathfrak{p} = (x, y)$ và $\mathfrak{q} = (y^2 - x^3)$, một iđêan nguyên tố ngay dưới $\mathfrak{p}$, với các phần tử sinh $x_1 = y$ và $x_2 = x$. Khi đó $x \notin \mathfrak{q}$, và $y^2 = (y^2 - x^3) + x^2 \cdot x$ chính là @eq:kpit-change với $r = 2$. Vậy $y_1 = y^2 - x^3$, và $\mathfrak{q}$ là tối tiểu trên phần tử duy nhất này. Do đó $\operatorname{ht}(\mathfrak{q}) \le 1$ và $\operatorname{ht}(\mathfrak{p}) \le 2$.
 
 @fig:kpit-cutting minh họa ý nghĩa hình học. Trên một trường đóng đại số, mỗi phương trình hạ chiều của một thành phần xuống nhiều nhất là một.
@@ -40,6 +43,9 @@ Cho $(A, \mathfrak{m}, k)$ là một vành địa phương Noether. Mọi xích 
 1. Một vành địa phương Noether $(A, \mathfrak{m}, k)$ thỏa mãn
 $$ \dim A \le \dim_k \mathfrak{m}/\mathfrak{m}^2 < \infty . $$ {#eq:kpit-embedding-bound}
 2. Mọi iđêan nguyên tố $\mathfrak{p}$ của một vành Noether có độ cao hữu hạn, không quá số phần tử sinh của $\mathfrak{p}$.
+:::
+
+::: lean cor:kpit-local-finite
 :::
 
 Chứng minh là @exr:kpit-local-finite. Điều này thực hiện một lời hứa của Chương 1. Bản thân chiều của một vành Noether vẫn có thể vô hạn, như ví dụ của Nagata trong @sec:kpit-examples cho thấy. Với $k[x, y]$ địa phương hóa tại $(x, y)$, cả hai vế của @eq:kpit-embedding-bound đều bằng $2$. Với điểm lùi $A = k[x, y]_{(x, y)}/(y^2 - x^3)$, vế trái bằng $1$ còn vế phải bằng $2$, vì $y^2 - x^3 \in \mathfrak{m}^2$. Chương 11 nghiên cứu các vành địa phương có đẳng thức, tức các vành địa phương chính quy.

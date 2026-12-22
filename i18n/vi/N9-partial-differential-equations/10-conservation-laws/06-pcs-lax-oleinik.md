@@ -1,7 +1,7 @@
 ---
 title: "Công thức Lax-Oleinik"
 source: content/N9-partial-differential-equations/10-conservation-laws/06-pcs-lax-oleinik.md
-source_hash: "1e3e77ce"
+source_hash: "fe95aaf5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $g$ đo được với $|g| \le B$. Tích phân của nó $G(x) = \int_0^x g
 $$ U(x, t) = \min_{y \in \mathbb{R}} A(y; x, t) , \qquad A(y; x, t) = tL\Big( \frac{x - y}{t} \Big) + G(y) , $$ {#eq:pcs-action}
 là nghiệm Hopf-Lax của $U_t + f(U_x) = 0$ với dữ kiện $G$ (@thm:phj-hopf-lax).
 
-::: theorem thm:pcs-lax-oleinik (Công thức Lax-Oleinik)
+::: theorem thm:pcs-lax-oleinik (Công thức Lax-Oleinik) {lean="none: needs the Hopf-Lax formula and the Legendre transform, which Mathlib does not have"}
 Cho $f \in C^2(\mathbb{R})$ với $f'' \ge \theta > 0$, và cho $g$ bị chặn và đo được.
 
 1. Với mỗi $t > 0$, có một tập đếm được $N_t \subset \mathbb{R}$ sao cho với mỗi $x \notin N_t$, hàm $A(\cdot; x, t)$ có đúng một điểm cực tiểu $y(x, t)$. Hàm $y(\cdot, t)$ không giảm bên ngoài $N_t$.

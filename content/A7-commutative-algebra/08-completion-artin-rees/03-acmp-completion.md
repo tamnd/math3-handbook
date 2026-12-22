@@ -10,6 +10,9 @@ $$ \hat{M} = \varprojlim M/I^nM = \Big\{ (x_n)_{n \ge 1} : x_n \in M/I^nM , \; x
 For $M = A$ it is a ring $\hat{A}$, with the operations in each entry, and $\hat{M}$ is an $\hat{A}$-module by $(a_n)(x_n) = (a_nx_n)$.
 :::
 
+::: lean def:acmp-completion
+:::
+
 ::: figure fig:acmp-inverse-limit {fig=a7-acmp-inverse-limit width=0.7}
 The tower of the rings $A/I^n$ with the natural surjections between them, and the completion $\hat{A}$ on top. An element of $\hat{A}$ maps to one element on each floor, and these elements are compatible.
 :::
@@ -28,6 +31,9 @@ Let $(M_n)$ be a filtration of $M$ for which there is a $c \ge 0$ with $I^nM \su
 The inclusions $I^nM \subseteq M_n$ give the map $(x_n) \mapsto (x_n \bmod M_n)$. In the other direction, $M_{n+c} \subseteq I^nM$ gives maps $M/M_{n+c} \to M/I^nM$. They send $(y_n)$ to the sequence with the entry $y_{n+c} \bmod I^nM$. Both composites send a sequence to itself, since its entries are compatible.
 :::
 
+::: lean lem:acmp-compare
+:::
+
 By the proof of @prop:acmp-same-topology, every stable $I$-filtration satisfies the condition.
 
 ## Power series and $p$-adic integers
@@ -38,6 +44,9 @@ For every ring $A$, the completion of $A[x_1, \dots, x_n]$ at $(x_1, \dots, x_n)
 
 ::: proof
 Let $\mathfrak{a} = (x_1, \dots, x_n)$. The ideal $\mathfrak{a}^m$ consists of the polynomials whose terms all have degree at least $m$. So each class modulo $\mathfrak{a}^m$ has one representative of degree less than $m$. A compatible sequence is a sequence of polynomials $s_m$ of degree less than $m$, where $s_m$ is $s_{m+1}$ without its terms of degree $m$. This is the same as one formal sum of terms, a power series $f$ with the truncations $s_m$ (@fig:acmp-power-series). The terms of degree less than $m$ of a sum or a product depend only on such terms of the factors, so the operations agree.
+:::
+
+::: lean prop:acmp-power-series
 :::
 
 ::: figure fig:acmp-power-series {fig=a7-acmp-power-series width=0.75}
@@ -81,6 +90,9 @@ The step is correct, since $a/b = c + p\,a'/b$ with $a' = (a - bc)/p$. For $1/3$
 An $A$-module $M$ is $I$-adically complete when $M \to \hat{M}$ is an isomorphism. A **complete local ring** is a local ring $A$ with maximal ideal $\mathfrak{m}$ that is $\mathfrak{m}$-adically complete.
 :::
 
+::: lean def:acmp-complete-local
+:::
+
 So a complete module is Hausdorff, and every sum $\sum y_n$ with $y_n \in I^nM$ has one value in $M$. Is $\hat{M}$ itself complete? Its topology is given by the submodules $I^n\hat{M}$. We must compare them with the kernels of the maps $\hat{M} \to M/I^nM$, and here the ideal has to be finitely generated.
 
 ::: proposition prop:acmp-complete (The completion is complete)
@@ -97,6 +109,9 @@ The sum $\eta_i = \sum_{j \ge n} y_{ij}$ defines an element of $\hat{M}$. Then $
 By @eq:acmp-same-quotients the towers of $M$ and $\hat{M}$ are the same, and $\hat{M}$ maps isomorphically to the limit of its own tower. For $\hat{A}$ note that $I^n\hat{A} = (I\hat{A})^n$.
 :::
 
+::: lean prop:acmp-complete
+:::
+
 In a Noetherian ring every ideal is finitely generated, so there the proposition always applies. For an ideal that is not finitely generated, $\hat{M}$ can fail to be complete. We do not prove this here.
 
 ::: proposition prop:acmp-local (Completion at a maximal ideal)
@@ -108,6 +123,9 @@ Let $\mathfrak{m}$ be a maximal ideal of a ring $A$, and $\hat{A}$ the $\mathfra
 
 ::: proof
 Let $\mathfrak{n}$ be the kernel of the surjection $\hat{A} \to A/\mathfrak{m}$. It is a proper ideal, and $\hat{A}/\mathfrak{n} \cong A/\mathfrak{m}$. Let $a = (a_n)$ be an element outside $\mathfrak{n}$. The only prime ideal of $A/\mathfrak{m}^n$ is $\mathfrak{m}/\mathfrak{m}^n$, and $a_n$ is not in it. So $a_n$ is a unit, with an inverse $b_n$. Inverses are unique, so the $b_n$ are compatible, and $(b_n)$ is the inverse of $a$. Thus every element outside $\mathfrak{n}$ is a unit, and $\hat{A}$ is local with the maximal ideal $\mathfrak{n}$ (A6, @prop:flen-local-ideal). Part 2 is @prop:acmp-complete, with $n = 1$ for the ideal $\mathfrak{n} = \mathfrak{m}\hat{A}$.
+:::
+
+::: lean prop:acmp-local
 :::
 
 So $\mathbb{Z}_p$ is a complete local ring with maximal ideal $(p)$ and residue field $\mathbb{F}_p$, and $k[[x_1, \dots, x_n]]$ is one with residue field $k$. For any maximal ideal $\mathfrak{m}$, the localization $A \to A_{\mathfrak{m}}$ gives isomorphisms $A/\mathfrak{m}^n \cong A_{\mathfrak{m}}/\mathfrak{m}^nA_{\mathfrak{m}}$, because $A/\mathfrak{m}^n$ is local already. So $A$ and $A_{\mathfrak{m}}$ have the same completion.

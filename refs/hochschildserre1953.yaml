@@ -1,0 +1,12 @@
+key: hochschildserre1953
+type: article
+authors: [G. Hochschild, J.-P. Serre]
+title: Cohomology of group extensions
+journal: Transactions of the American Mathematical Society
+volume: 74
+number: 1
+year: 1953
+pages: 110-134
+doi: 10.1090/S0002-9947-1953-0052438-8
+open: true
+note: Constructs the spectral sequence for the cohomology of a group with a normal subgroup, and applies it.

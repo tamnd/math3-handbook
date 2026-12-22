@@ -43,7 +43,7 @@ This gives the orthonormal system $e_n$ on $\mathbb{T}$ and the orthogonality re
 
 ## Products
 
-::: proposition prop:pont-dual-product (The dual of a product)
+::: proposition prop:pont-dual-product (The dual of a product) {lean="none: Mathlib has no dual of a product of locally compact abelian groups"}
 Let $G$ and $H$ be LCA groups. For $\chi \in \hat G$ and $\psi \in \hat H$ let $(\chi \otimes \psi)(x, y) = \chi(x) \psi(y)$. Then $(\chi, \psi) \mapsto \chi \otimes \psi$ is an isomorphism of topological groups $\hat G \times \hat H \cong \widehat{G \times H}$.
 :::
 

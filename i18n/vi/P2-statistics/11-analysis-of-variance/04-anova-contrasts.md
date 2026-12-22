@@ -1,7 +1,7 @@
 ---
 title: "Tương phản và so sánh bội"
 source: content/P2-statistics/11-analysis-of-variance/04-anova-contrasts.md
-source_hash: "78c6a24e"
+source_hash: "a53d0c77"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kiểm định $F$ nói rằng các loại phân bón khác nhau, nhưng không 
 
 ::: definition def:anova-contrast (Tương phản)
 Một **tương phản** của các trung bình nhóm là $\psi = \sum_i c_i\mu_i$ với $\sum_i c_i = 0$. Ước lượng của nó là $\hat\psi = \sum_i c_i\overline{Y}_{i\cdot}$.
+:::
+
+::: lean def:anova-contrast
 :::
 
 Vì $\sum_i c_i = 0$, một tương phản không phụ thuộc vào $\mu$: $\psi = \sum_i c_i\alpha_i$. Hiệu $\mu_2 - \mu_1$ là một tương phản với $c = (-1, 1, 0, 0)$, và hiệu ứng của nitơ, $\frac12(\mu_B + \mu_D) - \frac12(\mu_A + \mu_C)$, cũng vậy. Các trung bình nhóm độc lập với các phương sai $\frac{\sigma^2}{n_i}$, nên $\hat\psi$ không chệch với phương sai $\sigma^2\sum_i \frac{c_i^2}{n_i}$.

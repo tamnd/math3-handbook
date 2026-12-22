@@ -44,7 +44,7 @@ Let $R$ be a domain, and let $ac = bc$ with $c \neq 0$. Then $(a - b)c = 0$, so 
 In other words, $R$ is a domain exactly when the map $x \mapsto cx$ from $R$ to $R$ is one to one for each $c \neq 0$. @fig:idom-cancellation shows this map for $c = 3$ in $\mathbb{Z}/6$ and in $\mathbb{Z}/7$.
 
 ::: figure fig:idom-cancellation {fig=a4-idom-cancellation width=0.85}
-The map $x \mapsto 3x$, from the upper row to the lower row. Left: in $\mathbb{Z}/6$ the map is two to one. The arrows from $1$, $3$ and $5$ all end at $3$, so the factor $3$ cannot be cancelled, and four elements below get no arrow. Right: in $\mathbb{Z}/7$ the map is a permutation.
+The map $x \mapsto 3x$, from the upper row to the lower row. Left: in $\mathbb{Z}/6$ the map is three to one. The arrows from $1$, $3$ and $5$ all end at $3$, so the factor $3$ cannot be cancelled, and four elements below get no arrow. Right: in $\mathbb{Z}/7$ the map is a permutation.
 :::
 
 ::: proposition prop:idom-zn-domain (When Z/n is a domain)

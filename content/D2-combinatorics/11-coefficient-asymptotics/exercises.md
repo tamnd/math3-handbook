@@ -39,7 +39,7 @@ Find the dominant singularities of each function and the asymptotic form of its 
 
 ::: exercise exr:acf-no-short-cycles {level=2}
 1. Show that the permutations of $[n]$ with no cycle of length 1 or 2 have the exponential generating function $e^{-z - z^2/2}/(1 - z)$.
-2. Show that their number is the nearest integer to $n! \, e^{-3/2}$ for large $n$, and find the error term of @thm:acf-meromorphic.
+2. Let $a_n$ be their number. Show that $a_n / n! = e^{-3/2} + O(r^{-n})$ for every $r > 1$, so that $a_n \sim n! \, e^{-3/2}$. Is $a_n$ the nearest integer to $n! \, e^{-3/2}$, as for the derangements of @prop:acf-derangements? Try $n = 5$ and $n = 10$.
 3. Generalize to the permutations with no cycle of length at most $m$.
 :::
 

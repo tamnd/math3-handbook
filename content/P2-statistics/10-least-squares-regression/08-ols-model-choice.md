@@ -29,6 +29,9 @@ Let $\hat y_{(i)} = \mathbf{x}_i^{\mathsf T}\hat{\boldsymbol{\beta}}_{(i)}$ be t
 $$ \operatorname{CV} = \frac1n\sum_{i=1}^n \big(Y_i - \hat y_{(i)}\big)^2 . $$
 :::
 
+::: lean def:ols-loocv
+:::
+
 Each prediction error is honest: the point $i$ took no part in its own prediction. Mervyn Stone studied cross-validation in 1974, both to choose a predictor and to assess it [@stone1974]. The definition asks for $n$ fits, but for least squares one fit is enough.
 
 ::: theorem thm:ols-loocv-shortcut (The shortcut for leave-one-out cross-validation)

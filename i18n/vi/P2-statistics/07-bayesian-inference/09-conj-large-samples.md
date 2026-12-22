@@ -1,7 +1,7 @@
 ---
 title: "Mẫu lớn và hệ số Bayes"
 source: content/P2-statistics/07-bayesian-inference/09-conj-large-samples.md
-source_hash: "9a6dd17e"
+source_hash: "d944dfdd"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Hậu nghiệm của $p$ từ tiên nghiệm đều (nét liền) và phân ph�
 
 ::: definition def:conj-bayes-factor (Hệ số Bayes)
 Cho $m_0(x)$ và $m_1(x)$ là các mật độ biên của dữ liệu dưới các mô hình $M_0$ và $M_1$. **Hệ số Bayes** của $M_0$ so với $M_1$ là $B_{01}(x) = \frac{m_0(x)}{m_1(x)}$.
+:::
+
+::: lean def:conj-bayes-factor
 :::
 
 Nếu các mô hình có các xác suất tiên nghiệm $P(M_0)$ và $P(M_1)$, công thức Bayes cho

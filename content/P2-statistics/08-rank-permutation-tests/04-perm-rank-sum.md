@@ -12,6 +12,9 @@ $$ U = \#\{(i, j) : X_i < Y_j\} . $$
 The **rank-sum test**, or Wilcoxon-Mann-Whitney test, rejects $H_0$ when $W$ is far from its mean $\frac{n(N+1)}{2}$.
 :::
 
+::: lean def:perm-rank-sum
+:::
+
 @fig:perm-rank-sum shows the ranks of two samples on one line, and @fig:perm-u-grid shows the pairs that $U$ counts.
 
 ::: proposition prop:perm-u-pairs (Rank sum and pairs)
@@ -20,6 +23,9 @@ With no ties, $W = U + \frac{n(n+1)}{2}$.
 
 ::: proof
 Let $Y_{(j)}$ be the $j$-th smallest of the $Y$ values. Below it in the pooled sample lie $j - 1$ values of $Y$ and the $X_i$ with $X_i < Y_{(j)}$, so its rank is $j + \#\{i : X_i < Y_{(j)}\}$. Summing over $j$ gives $W = \frac{n(n+1)}{2} + U$.
+:::
+
+::: lean prop:perm-u-pairs
 :::
 
 The two forms answer different needs. The rank sum is quick to compute by hand. The count $U$ has a meaning: $\frac{U}{mn}$ is the share of pairs with $X < Y$, and since $E \, 1\{X_i < Y_j\} = P(X < Y)$, it is an [[unbiased-estimator|unbiased estimator]] of $P(X < Y)$. Under $H_0$ this probability is $\frac12$.

@@ -8250,6 +8250,373 @@
   home: G8/02-levi-civita-connection/08-lcc-frames
   prerequisites: [levi-civita-connection, hessian-matrix]
   mathlib: none
+# G8 Riemannian Geometry, Chapter 3: Geodesics and the exponential map.
+- id: riemannian-geodesic
+  term:
+    en: Riemannian geodesic
+    vi: đường trắc địa Riemann
+  forms:
+    en: [Riemannian geodesics]
+    vi: [các đường trắc địa Riemann]
+  home: G8/03-geodesics-exponential-map/02-rgeo-geodesics
+  prerequisites: [levi-civita-connection, surface-geodesic]
+  mathlib: none
+- id: geodesic-flow
+  term:
+    en: geodesic flow
+    vi: dòng trắc địa
+  forms:
+    en: [geodesic flows]
+    vi: [các dòng trắc địa]
+  home: G8/03-geodesics-exponential-map/02-rgeo-geodesics
+  prerequisites: [riemannian-geodesic, flow-of-vector-field, tangent-bundle]
+  mathlib: none
+- id: riemannian-exponential-map
+  term:
+    en: Riemannian exponential map
+    vi: ánh xạ mũ Riemann
+  forms:
+    en: [Riemannian exponential maps]
+    vi: [các ánh xạ mũ Riemann]
+  home: G8/03-geodesics-exponential-map/03-rgeo-exp
+  prerequisites: [geodesic-flow, exponential-map]
+  mathlib: none
+- id: normal-coordinates
+  term:
+    en: normal coordinates
+    vi: tọa độ chuẩn tắc
+  forms:
+    en: []
+    vi: []
+  home: G8/03-geodesics-exponential-map/03-rgeo-exp
+  prerequisites: [riemannian-exponential-map]
+  mathlib: none
+- id: totally-geodesic-submanifold
+  term:
+    en: totally geodesic submanifold
+    vi: đa tạp con hoàn toàn trắc địa
+  forms:
+    en: [totally geodesic submanifolds]
+    vi: [các đa tạp con hoàn toàn trắc địa]
+  home: G8/03-geodesics-exponential-map/03-rgeo-exp
+  prerequisites: [riemannian-geodesic]
+  mathlib: none
+- id: injectivity-radius
+  term:
+    en: injectivity radius
+    vi: bán kính đơn ánh
+  forms:
+    en: [injectivity radii]
+    vi: [các bán kính đơn ánh]
+  home: G8/03-geodesics-exponential-map/04-rgeo-gauss
+  prerequisites: [riemannian-exponential-map]
+  mathlib: none
+- id: first-variation-energy
+  term:
+    en: first variation of energy
+    vi: biến phân bậc nhất của năng lượng
+  forms:
+    en: []
+    vi: []
+  home: G8/03-geodesics-exponential-map/05-rgeo-first-variation
+  prerequisites: [riemannian-geodesic, first-variation]
+  mathlib: none
+- id: strongly-convex-set
+  term:
+    en: strongly convex set
+    vi: tập lồi mạnh
+  forms:
+    en: [strongly convex sets]
+    vi: [các tập lồi mạnh]
+  home: G8/03-geodesics-exponential-map/06-rgeo-convex
+  prerequisites: [riemannian-geodesic, normal-coordinates, riemannian-distance]
+  mathlib: none
+
+# G8 Riemannian Geometry, Chapter 4: Curvature.
+- id: riemann-curvature-tensor
+  term:
+    en: Riemann curvature tensor
+    vi: tensor độ cong Riemann
+  forms:
+    en: [Riemann curvature tensors]
+    vi: [tensor độ cong Riemann của một đa tạp]
+  home: G8/04-curvature/02-rcur-tensor
+  prerequisites: [levi-civita-connection, curvature-of-connection]
+  mathlib: none
+- id: bianchi-identities
+  term:
+    en: Bianchi identities
+    vi: các đồng nhất thức Bianchi
+  forms:
+    en: [Bianchi identity, first Bianchi identity, second Bianchi identity]
+    vi: [đồng nhất thức Bianchi, đồng nhất thức Bianchi thứ nhất, đồng nhất thức Bianchi thứ hai]
+  home: G8/04-curvature/02-rcur-tensor
+  prerequisites: [riemann-curvature-tensor]
+  mathlib: none
+- id: sectional-curvature
+  term:
+    en: sectional curvature
+    vi: độ cong thiết diện
+  forms:
+    en: [sectional curvatures]
+    vi: [các độ cong thiết diện]
+  home: G8/04-curvature/03-rcur-sectional
+  prerequisites: [riemann-curvature-tensor]
+  mathlib: none
+- id: ricci-curvature
+  term:
+    en: Ricci curvature
+    vi: độ cong Ricci
+  forms:
+    en: [Ricci curvatures]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [riemann-curvature-tensor]
+  mathlib: none
+- id: scalar-curvature
+  term:
+    en: scalar curvature
+    vi: độ cong vô hướng
+  forms:
+    en: [scalar curvatures]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [ricci-curvature]
+  mathlib: none
+- id: einstein-metric
+  term:
+    en: Einstein metric
+    vi: mêtric Einstein
+  forms:
+    en: [Einstein metrics]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [ricci-curvature]
+  mathlib: none
+- id: schur-curvature-theorem
+  term:
+    en: Schur's theorem on curvature
+    vi: định lý Schur về độ cong
+  forms:
+    en: []
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [bianchi-identities, sectional-curvature]
+  mathlib: none
+- id: curvature-operator
+  term:
+    en: curvature operator
+    vi: toán tử độ cong
+  forms:
+    en: [curvature operators]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [riemann-curvature-tensor]
+  mathlib: none
+- id: weyl-curvature-tensor
+  term:
+    en: Weyl curvature tensor
+    vi: tensor độ cong Weyl
+  forms:
+    en: [Weyl curvature tensors]
+    vi: []
+  home: G8/04-curvature/04-rcur-ricci
+  prerequisites: [ricci-curvature, scalar-curvature]
+  mathlib: none
+- id: second-fundamental-form-submanifold
+  term:
+    en: second fundamental form of a submanifold
+    vi: dạng cơ bản thứ hai của một đa tạp con
+  forms:
+    en: [second fundamental forms of submanifolds]
+    vi: [dạng cơ bản thứ hai của đa tạp con]
+  home: G8/04-curvature/06-rcur-submanifolds
+  prerequisites: [levi-civita-connection, second-fundamental-form]
+  mathlib: none
+- id: mean-curvature-vector
+  term:
+    en: mean curvature vector
+    vi: vectơ độ cong trung bình
+  forms:
+    en: [mean curvature vectors]
+    vi: []
+  home: G8/04-curvature/06-rcur-submanifolds
+  prerequisites: [second-fundamental-form-submanifold]
+  mathlib: none
+- id: oneill-formula
+  term:
+    en: O'Neill's formula
+    vi: công thức O'Neill
+  forms:
+    en: []
+    vi: []
+  home: G8/04-curvature/08-rcur-groups
+  prerequisites: [riemannian-submersion, sectional-curvature]
+  mathlib: none
+
+# G8 Riemannian Geometry, Chapter 5: Jacobi fields and conjugate points.
+- id: jacobi-field
+  term:
+    en: Jacobi field
+    vi: trường Jacobi
+  forms:
+    en: [Jacobi fields]
+    vi: [các trường Jacobi]
+  home: G8/05-jacobi-fields/02-jac-equation
+  prerequisites: [riemann-curvature-tensor, riemannian-geodesic]
+  mathlib: none
+- id: riemannian-jacobi-equation
+  term:
+    en: Jacobi equation along a Riemannian geodesic
+    vi: phương trình Jacobi dọc theo một đường trắc địa Riemann
+  forms:
+    en: [Jacobi equations along Riemannian geodesics]
+    vi: [phương trình Jacobi dọc theo các đường trắc địa Riemann]
+  home: G8/05-jacobi-fields/02-jac-equation
+  prerequisites: [jacobi-field, jacobi-equation]
+  mathlib: none
+- id: conjugate-point-geodesic
+  term:
+    en: conjugate point along a geodesic
+    vi: điểm liên hợp dọc theo một đường trắc địa
+  forms:
+    en: [conjugate points along a geodesic]
+    vi: [các điểm liên hợp dọc theo một đường trắc địa]
+  home: G8/05-jacobi-fields/04-jac-conjugate
+  prerequisites: [jacobi-field, riemannian-exponential-map]
+  mathlib: none
+- id: conjugate-locus
+  term:
+    en: conjugate locus
+    vi: quỹ tích liên hợp
+  forms:
+    en: [conjugate loci]
+    vi: [các quỹ tích liên hợp]
+  home: G8/05-jacobi-fields/04-jac-conjugate
+  prerequisites: [conjugate-point-geodesic]
+  mathlib: none
+- id: radial-curvature-equation
+  term:
+    en: radial curvature equation
+    vi: phương trình độ cong xuyên tâm
+  forms:
+    en: [radial curvature equations]
+    vi: [các phương trình độ cong xuyên tâm]
+  home: G8/05-jacobi-fields/06-jac-volume
+  prerequisites: [jacobi-field]
+  mathlib: none
+- id: riemannian-volume-density-polar
+  term:
+    en: volume density in geodesic polar coordinates
+    vi: mật độ thể tích trong tọa độ cực trắc địa
+  forms:
+    en: [volume densities in geodesic polar coordinates]
+    vi: [các mật độ thể tích trong tọa độ cực trắc địa]
+  home: G8/05-jacobi-fields/06-jac-volume
+  prerequisites: [jacobi-field, riemannian-exponential-map]
+  mathlib: none
+- id: cartan-local-isometry-theorem
+  term:
+    en: Cartan's theorem on local isometries
+    vi: định lý Cartan về các phép đẳng cự địa phương
+  forms:
+    en: [theorem of Cartan on local isometries]
+    vi: [định lý của Cartan về các phép đẳng cự địa phương]
+  home: G8/05-jacobi-fields/07-jac-cartan
+  prerequisites: [jacobi-field, parallel-transport]
+  mathlib: none
+- id: focal-point
+  term:
+    en: focal point of a submanifold
+    vi: tiêu điểm của một đa tạp con
+  forms:
+    en: [focal points of a submanifold]
+    vi: [các tiêu điểm của một đa tạp con]
+  home: G8/05-jacobi-fields/08-jac-killing
+  prerequisites: [conjugate-point-geodesic, second-fundamental-form-submanifold]
+  mathlib: none
+
+# G8 Riemannian Geometry, Chapter 6: The Hopf-Rinow theorem.
+- id: geodesically-complete-manifold
+  term:
+    en: geodesically complete manifold
+    vi: đa tạp đầy đủ trắc địa
+  forms:
+    en: [geodesically complete manifolds]
+    vi: [các đa tạp đầy đủ trắc địa]
+  home: G8/06-hopf-rinow-theorem/02-hori-complete
+  prerequisites: [riemannian-geodesic, riemannian-exponential-map]
+  mathlib: none
+- id: hopf-rinow-theorem
+  term:
+    en: Hopf-Rinow theorem
+    vi: định lý Hopf-Rinow
+  forms:
+    en: [theorem of Hopf and Rinow]
+    vi: [định lý của Hopf và Rinow]
+  home: G8/06-hopf-rinow-theorem/03-hori-theorem
+  prerequisites: [geodesically-complete-manifold, riemannian-distance]
+  mathlib: none
+- id: length-space
+  term:
+    en: length space
+    vi: không gian độ dài
+  forms:
+    en: [length spaces]
+    vi: [các không gian độ dài]
+  home: G8/06-hopf-rinow-theorem/05-hori-length-spaces
+  prerequisites: [metric-space]
+  mathlib: none
+- id: geodesic-ray
+  term:
+    en: geodesic ray
+    vi: tia trắc địa
+  forms:
+    en: [geodesic rays]
+    vi: [các tia trắc địa]
+  home: G8/06-hopf-rinow-theorem/07-hori-closed
+  prerequisites: [riemannian-geodesic, riemannian-distance]
+  mathlib: none
+- id: geodesic-line
+  term:
+    en: geodesic line
+    vi: đường thẳng trắc địa
+  forms:
+    en: [geodesic lines]
+    vi: [các đường thẳng trắc địa]
+  home: G8/06-hopf-rinow-theorem/07-hori-closed
+  prerequisites: [geodesic-ray]
+  mathlib: none
+- id: closed-geodesic
+  term:
+    en: closed geodesic
+    vi: đường trắc địa đóng
+  forms:
+    en: [closed geodesics]
+    vi: [các đường trắc địa đóng]
+  home: G8/06-hopf-rinow-theorem/07-hori-closed
+  prerequisites: [riemannian-geodesic]
+  mathlib: none
+- id: myers-steenrod-theorem
+  term:
+    en: Myers-Steenrod theorem
+    vi: định lý Myers-Steenrod
+  forms:
+    en: [theorem of Myers and Steenrod]
+    vi: [định lý của Myers và Steenrod]
+  home: G8/06-hopf-rinow-theorem/08-hori-myers-steenrod
+  prerequisites: [riemannian-distance, riemannian-exponential-map]
+  mathlib: none
+- id: isometry-group-riemannian
+  term:
+    en: isometry group of a Riemannian manifold
+    vi: nhóm đẳng cự của một đa tạp Riemann
+  forms:
+    en: [isometry groups of Riemannian manifolds]
+    vi: [các nhóm đẳng cự của các đa tạp Riemann]
+  home: G8/06-hopf-rinow-theorem/08-hori-myers-steenrod
+  prerequisites: [myers-steenrod-theorem]
+  mathlib: none
 - id: sheaf-on-basis
   term:
     en: sheaf on a basis
@@ -8376,4 +8743,445 @@
     vi: [các phép làm dày vô cùng bé]
   home: G13/02-spectrum-of-a-ring/05-aff-nilpotents
   prerequisites: [affine-scheme, nilradical]
+  mathlib: none
+- id: scheme
+  term:
+    en: scheme
+    vi: lược đồ
+  forms:
+    en: [schemes]
+    vi: [các lược đồ]
+  home: G13/03-schemes-and-gluing/02-schm-schemes
+  prerequisites: [locally-ringed-space, affine-scheme]
+  mathlib: AlgebraicGeometry.Scheme
+- id: open-subscheme
+  term:
+    en: open subscheme
+    vi: lược đồ con mở
+  forms:
+    en: [open subschemes]
+    vi: [các lược đồ con mở]
+  home: G13/03-schemes-and-gluing/02-schm-schemes
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.Scheme.Opens
+- id: ring-valued-point
+  term:
+    en: A-valued point
+    vi: điểm với giá trị trong A
+  forms:
+    en: [A-valued points]
+    vi: [các điểm với giá trị trong A]
+  home: G13/03-schemes-and-gluing/03-schm-points
+  prerequisites: [scheme]
+  mathlib: none
+- id: gluing-of-schemes
+  term:
+    en: gluing of schemes
+    vi: phép dán các lược đồ
+  forms:
+    en: [gluing data for schemes]
+    vi: [dữ liệu dán các lược đồ]
+  home: G13/03-schemes-and-gluing/04-schm-gluing
+  prerequisites: [scheme, gluing-varieties]
+  mathlib: AlgebraicGeometry.Scheme.GlueData
+- id: projective-space-over-ring
+  term:
+    en: projective n-space over a ring
+    vi: không gian xạ ảnh n chiều trên một vành
+  forms:
+    en: [projective n-spaces over rings]
+    vi: [các không gian xạ ảnh n chiều trên các vành]
+  home: G13/03-schemes-and-gluing/04-schm-gluing
+  prerequisites: [gluing-of-schemes, projective-space-over-field, standard-affine-piece]
+- id: affine-communication-lemma
+  term:
+    en: affine communication lemma
+    vi: bổ đề liên lạc afin
+  forms:
+    en: []
+    vi: []
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [scheme, ring-localization]
+  mathlib: none
+- id: reduced-scheme
+  term:
+    en: reduced scheme
+    vi: lược đồ rút gọn
+  forms:
+    en: [reduced schemes]
+    vi: [các lược đồ rút gọn]
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [scheme, reduced-ring]
+  mathlib: AlgebraicGeometry.IsReduced
+- id: noetherian-scheme
+  term:
+    en: Noetherian scheme
+    vi: lược đồ Noether
+  forms:
+    en: [Noetherian schemes]
+    vi: [các lược đồ Noether]
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [scheme, noetherian-ring, noetherian-space]
+  mathlib: AlgebraicGeometry.IsNoetherian
+- id: integral-scheme
+  term:
+    en: integral scheme
+    vi: lược đồ nguyên
+  forms:
+    en: [integral schemes]
+    vi: [các lược đồ nguyên]
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [reduced-scheme, integral-domain, irreducible-space]
+  mathlib: AlgebraicGeometry.IsIntegral
+- id: function-field-of-scheme
+  term:
+    en: function field of an integral scheme
+    vi: trường hàm của một lược đồ nguyên
+  forms:
+    en: [function fields of integral schemes]
+    vi: [các trường hàm của các lược đồ nguyên]
+  home: G13/03-schemes-and-gluing/06-schm-local-properties
+  prerequisites: [integral-scheme, generic-point, function-field-variety]
+  mathlib: AlgebraicGeometry.Scheme.functionField
+- id: quasi-separated-scheme
+  term:
+    en: quasi-separated scheme
+    vi: lược đồ tựa tách
+  forms:
+    en: [quasi-separated schemes]
+    vi: [các lược đồ tựa tách]
+  home: G13/03-schemes-and-gluing/07-schm-qcqs
+  prerequisites: [scheme]
+  mathlib: QuasiSeparatedSpace
+- id: scheme-over-base
+  term:
+    en: S-scheme
+    vi: S-lược đồ
+  forms:
+    en: [S-schemes]
+    vi: [các S-lược đồ]
+  home: G13/04-fibre-products/02-fpr-base
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.Scheme.Over
+- id: fibre-product-of-schemes
+  term:
+    en: fibre product of schemes
+    vi: tích thớ của các lược đồ
+  forms:
+    en: [fibre products of schemes]
+    vi: [các tích thớ của các lược đồ]
+  home: G13/04-fibre-products/02-fpr-base
+  prerequisites: [scheme-over-base, pullback-square]
+  mathlib: CategoryTheory.Limits.pullback
+- id: fibre-of-morphism
+  term:
+    en: fibre of a morphism
+    vi: thớ của một cấu xạ
+  forms:
+    en: [fibres of a morphism, fibres of morphisms]
+    vi: [các thớ của một cấu xạ]
+  home: G13/04-fibre-products/04-fpr-points
+  prerequisites: [fibre-product-of-schemes, residue-field-of-point]
+  mathlib: AlgebraicGeometry.Scheme.Hom.fiber
+- id: base-change-of-scheme
+  term:
+    en: base change of a scheme
+    vi: phép đổi cơ sở của một lược đồ
+  forms:
+    en: [base changes of schemes]
+    vi: [các phép đổi cơ sở của các lược đồ]
+  home: G13/04-fibre-products/05-fpr-base-change
+  prerequisites: [fibre-product-of-schemes]
+  mathlib: CategoryTheory.Limits.pullback
+- id: open-immersion-schemes
+  term:
+    en: open immersion of schemes
+    vi: phép nhúng mở các lược đồ
+  forms:
+    en: [open immersions of schemes]
+    vi: [các phép nhúng mở các lược đồ]
+  home: G13/04-fibre-products/06-fpr-immersions
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.IsOpenImmersion
+- id: closed-immersion-schemes
+  term:
+    en: closed immersion of schemes
+    vi: phép nhúng đóng các lược đồ
+  forms:
+    en: [closed immersions of schemes]
+    vi: [các phép nhúng đóng các lược đồ]
+  home: G13/04-fibre-products/06-fpr-immersions
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.IsClosedImmersion
+- id: immersion-of-schemes
+  term:
+    en: immersion of schemes
+    vi: phép nhúng các lược đồ
+  forms:
+    en: [immersions of schemes]
+    vi: [các phép nhúng các lược đồ]
+  home: G13/04-fibre-products/06-fpr-immersions
+  prerequisites: [open-immersion-schemes, closed-immersion-schemes]
+  mathlib: AlgebraicGeometry.IsImmersion
+- id: closed-subscheme
+  term:
+    en: closed subscheme
+    vi: lược đồ con đóng
+  forms:
+    en: [closed subschemes]
+    vi: [các lược đồ con đóng]
+  home: G13/04-fibre-products/06-fpr-immersions
+  prerequisites: [closed-immersion-schemes]
+  mathlib: AlgebraicGeometry.IsClosedImmersion
+- id: scheme-theoretic-intersection
+  term:
+    en: scheme-theoretic intersection
+    vi: giao theo nghĩa lược đồ
+  forms:
+    en: [scheme-theoretic intersections]
+    vi: [các giao theo nghĩa lược đồ]
+  home: G13/04-fibre-products/06-fpr-immersions
+  prerequisites: [closed-subscheme, fibre-product-of-schemes]
+  mathlib: none
+- id: reduced-induced-structure
+  term:
+    en: reduced induced structure
+    vi: cấu trúc rút gọn cảm sinh
+  forms:
+    en: [reduced induced structures]
+    vi: [các cấu trúc rút gọn cảm sinh]
+  home: G13/04-fibre-products/07-fpr-reduced
+  prerequisites: [closed-subscheme, reduced-scheme]
+  mathlib: AlgebraicGeometry.Scheme.IdealSheafData.vanishingIdeal
+- id: scheme-theoretic-image
+  term:
+    en: scheme-theoretic image
+    vi: ảnh theo nghĩa lược đồ
+  forms:
+    en: [scheme-theoretic images]
+    vi: [các ảnh theo nghĩa lược đồ]
+  home: G13/04-fibre-products/07-fpr-reduced
+  prerequisites: [closed-subscheme]
+  mathlib: AlgebraicGeometry.Scheme.Hom.image
+- id: geometric-point
+  term:
+    en: geometric point
+    vi: điểm hình học
+  forms:
+    en: [geometric points]
+    vi: [các điểm hình học]
+  home: G13/04-fibre-products/08-fpr-geometric
+  prerequisites: [scheme, algebraically-closed-field]
+  mathlib: none
+- id: geometrically-irreducible
+  term:
+    en: geometrically irreducible scheme
+    vi: lược đồ bất khả quy hình học
+  forms:
+    en: [geometrically irreducible schemes]
+    vi: [các lược đồ bất khả quy hình học]
+  home: G13/04-fibre-products/08-fpr-geometric
+  prerequisites: [base-change-of-scheme, irreducible-space]
+  mathlib: AlgebraicGeometry.GeometricallyIrreducible
+- id: quasi-compact-morphism
+  term:
+    en: quasi-compact morphism
+    vi: cấu xạ tựa compact
+  forms:
+    en: [quasi-compact morphisms]
+    vi: [các cấu xạ tựa compact]
+  home: G13/05-properties-of-morphisms/02-mph-permanence
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.QuasiCompact
+- id: affine-morphism
+  term:
+    en: affine morphism
+    vi: cấu xạ afin
+  forms:
+    en: [affine morphisms]
+    vi: [các cấu xạ afin]
+  home: G13/05-properties-of-morphisms/02-mph-permanence
+  prerequisites: [scheme]
+  mathlib: AlgebraicGeometry.IsAffineHom
+- id: finite-type-morphism
+  term:
+    en: morphism of finite type
+    vi: cấu xạ kiểu hữu hạn
+  forms:
+    en: [morphisms of finite type]
+    vi: [các cấu xạ kiểu hữu hạn]
+  home: G13/05-properties-of-morphisms/03-mph-finite-type
+  prerequisites: [quasi-compact-morphism, affine-algebra]
+  mathlib: AlgebraicGeometry.LocallyOfFiniteType
+- id: finite-presentation-morphism
+  term:
+    en: morphism of finite presentation
+    vi: cấu xạ trình bày hữu hạn
+  forms:
+    en: [morphisms of finite presentation]
+    vi: [các cấu xạ trình bày hữu hạn]
+  home: G13/05-properties-of-morphisms/03-mph-finite-type
+  prerequisites: [finite-type-morphism, quasi-separated-scheme]
+  mathlib: AlgebraicGeometry.LocallyOfFinitePresentation
+- id: chevalley-theorem-images
+  term:
+    en: "Chevalley's theorem on images"
+    vi: định lý Chevalley về ảnh
+  home: G13/05-properties-of-morphisms/03-mph-finite-type
+  prerequisites: [finite-type-morphism, constructible-set, noetherian-induction]
+  mathlib: AlgebraicGeometry.Scheme.Hom.isConstructible_image
+- id: finite-morphism-schemes
+  term:
+    en: finite morphism of schemes
+    vi: cấu xạ hữu hạn các lược đồ
+  forms:
+    en: [finite morphisms of schemes]
+    vi: [các cấu xạ hữu hạn các lược đồ]
+  home: G13/05-properties-of-morphisms/04-mph-finite
+  prerequisites: [affine-morphism, finite-algebra]
+  mathlib: AlgebraicGeometry.IsFinite
+- id: integral-morphism
+  term:
+    en: integral morphism
+    vi: cấu xạ nguyên
+  forms:
+    en: [integral morphisms]
+    vi: [các cấu xạ nguyên]
+  home: G13/05-properties-of-morphisms/04-mph-finite
+  prerequisites: [affine-morphism, integral-extension]
+  mathlib: AlgebraicGeometry.IsIntegralHom
+- id: quasi-finite-morphism
+  term:
+    en: quasi-finite morphism
+    vi: cấu xạ tựa hữu hạn
+  forms:
+    en: [quasi-finite morphisms]
+    vi: [các cấu xạ tựa hữu hạn]
+  home: G13/05-properties-of-morphisms/04-mph-finite
+  prerequisites: [finite-type-morphism, fibre-of-morphism]
+  mathlib: AlgebraicGeometry.LocallyQuasiFinite
+- id: dimension-of-scheme
+  term:
+    en: dimension of a scheme
+    vi: số chiều của một lược đồ
+  forms:
+    en: [dimensions of schemes]
+    vi: [các số chiều của lược đồ]
+  home: G13/05-properties-of-morphisms/06-mph-dimension
+  prerequisites: [scheme, krull-dimension]
+  mathlib: topologicalKrullDim
+- id: codimension-in-scheme
+  term:
+    en: codimension of a closed subset
+    vi: đối chiều của một tập con đóng
+  forms:
+    en: [codimensions of closed subsets]
+    vi: [các đối chiều của tập con đóng]
+  home: G13/05-properties-of-morphisms/06-mph-dimension
+  prerequisites: [dimension-of-scheme]
+  mathlib: none
+- id: spreading-out
+  term:
+    en: spreading out
+    vi: phép trải rộng
+  home: G13/05-properties-of-morphisms/07-mph-spreading
+  prerequisites: [finite-type-morphism, generic-point]
+  mathlib: none
+- id: normal-scheme
+  term:
+    en: normal scheme
+    vi: lược đồ chuẩn tắc
+  forms:
+    en: [normal schemes]
+    vi: [các lược đồ chuẩn tắc]
+  home: G13/05-properties-of-morphisms/08-mph-normal
+  prerequisites: [scheme, integrally-closed-domain]
+  mathlib: none
+- id: normalization-of-scheme
+  term:
+    en: normalization of an integral scheme
+    vi: phép chuẩn hóa của một lược đồ nguyên
+  forms:
+    en: [normalizations of integral schemes]
+    vi: [các phép chuẩn hóa của lược đồ nguyên]
+  home: G13/05-properties-of-morphisms/08-mph-normal
+  prerequisites: [normal-scheme, integral-closure, integral-morphism]
+  mathlib: AlgebraicGeometry.Scheme.Hom.normalization
+- id: zariski-main-theorem
+  term:
+    en: "Zariski's main theorem"
+    vi: định lý chính Zariski
+  home: G13/05-properties-of-morphisms/09-mph-computing
+  prerequisites: [quasi-finite-morphism, finite-morphism-schemes, open-immersion-schemes]
+  mathlib: AlgebraicGeometry.Scheme.Hom.exists_isIso_morphismRestrict_toNormalization
+- id: diagonal-morphism
+  term:
+    en: diagonal morphism
+    vi: cấu xạ đường chéo
+  forms:
+    en: [diagonal morphisms]
+    vi: [các cấu xạ đường chéo]
+  home: G13/06-separated-and-proper/02-vlc-separated
+  prerequisites: [fibre-product-of-schemes, immersion-of-schemes]
+  mathlib: CategoryTheory.Limits.pullback.diagonal
+- id: separated-morphism
+  term:
+    en: separated morphism
+    vi: cấu xạ tách
+  forms:
+    en: [separated morphisms]
+    vi: [các cấu xạ tách]
+  home: G13/06-separated-and-proper/02-vlc-separated
+  prerequisites: [diagonal-morphism, closed-immersion-schemes]
+  mathlib: AlgebraicGeometry.IsSeparated
+- id: specialization-of-points
+  term:
+    en: specialization of points
+    vi: phép đặc biệt hóa các điểm
+  forms:
+    en: [specialization, specializations]
+    vi: [phép đặc biệt hóa, điểm đặc biệt hóa]
+  home: G13/06-separated-and-proper/04-vlc-specialization
+  prerequisites: [generic-point, scheme]
+  mathlib: Specializes
+- id: valuative-criterion-separated
+  term:
+    en: valuative criterion of separatedness
+    vi: tiêu chuẩn định giá của tính tách
+  home: G13/06-separated-and-proper/05-vlc-valuative-separated
+  prerequisites: [separated-morphism, valuation-ring, quasi-separated-scheme]
+  mathlib: AlgebraicGeometry.IsSeparated.eq_valuativeCriterion
+- id: universally-closed-morphism
+  term:
+    en: universally closed morphism
+    vi: cấu xạ đóng phổ dụng
+  forms:
+    en: [universally closed morphisms, universally closed]
+    vi: [các cấu xạ đóng phổ dụng, đóng phổ dụng]
+  home: G13/06-separated-and-proper/06-vlc-proper
+  prerequisites: [base-change-of-scheme]
+  mathlib: AlgebraicGeometry.UniversallyClosed
+- id: proper-morphism
+  term:
+    en: proper morphism of schemes
+    vi: cấu xạ riêng các lược đồ
+  forms:
+    en: [proper morphism, proper morphisms]
+    vi: [cấu xạ riêng, các cấu xạ riêng]
+  home: G13/06-separated-and-proper/06-vlc-proper
+  prerequisites: [separated-morphism, finite-type-morphism, universally-closed-morphism]
+  mathlib: AlgebraicGeometry.IsProper
+- id: valuative-criterion-proper
+  term:
+    en: valuative criterion of properness
+    vi: tiêu chuẩn định giá của tính riêng
+  home: G13/06-separated-and-proper/07-vlc-valuative-proper
+  prerequisites: [proper-morphism, valuative-criterion-separated]
+  mathlib: AlgebraicGeometry.IsProper.eq_valuativeCriterion
+- id: nagata-compactification
+  term:
+    en: "Nagata's compactification theorem"
+    vi: định lý compact hóa Nagata
+  home: G13/06-separated-and-proper/08-vlc-curves
+  prerequisites: [proper-morphism, open-immersion-schemes]
   mathlib: none

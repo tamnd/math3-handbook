@@ -1,7 +1,7 @@
 ---
 title: Khoảng hợp lý
 source: content/P2-statistics/05-interval-estimation/06-cint-likelihood.md
-source_hash: "064114c6"
+source_hash: "0c78e05b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Khoảng Wald thay [[log-likelihood|hàm log hợp lý]] bằng một parabol t�
 Cho $\hat\theta_n$ làm cực đại hàm log hợp lý $\ell_n$. **Khoảng hợp lý** với mức $1 - \alpha$ là tập
 $$ \bigl\{ \theta \in \Theta : 2\bigl(\ell_n(\hat\theta_n) - \ell_n(\theta)\bigr) \le \chi^2_{1, \alpha} \bigr\} . $$
 Với $\alpha = 0.05$, $\chi^2_{1, 0.05} = 3.841 = 1.96^2$, nên tập này giữ các $\theta$ với $\ell_n(\theta) \ge \ell_n(\hat\theta_n) - 1.92$.
+:::
+
+::: lean def:cint-likelihood-interval
 :::
 
 Nếu $\ell_n$ lõm, như trong một họ mũ (Chương 3), thì tập này là một khoảng. Tổng quát, nó có thể là một hợp của nhiều khoảng, và cái tên chỉ là thói quen.

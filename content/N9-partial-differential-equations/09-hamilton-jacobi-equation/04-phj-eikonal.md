@@ -10,7 +10,7 @@ The slope on the curve is normal to the curve by @eq:phj-admissible, and it has 
 $$ X(y, s) = \gamma(y) + s\nu(y) , \qquad Z = s , \qquad P = \nu(y) . $$ {#eq:phj-normals}
 So the characteristics are the straight normals of the curve, and the value $s$ is the length along the normal.
 
-::: proposition prop:phj-eikonal (Distance to a curve and the first focal point)
+::: proposition prop:phj-eikonal (Distance to a curve and the first focal point) {lean="none: Mathlib has no distance to a curve with the first focal point and no smoothness of the distance function"}
 Let $\gamma$, $\nu$ and $\kappa$ be as above.
 
 1. Each $y_0 \in I$ has an interval $V_0 \ni y_0$ and an open set $N \supseteq \gamma(V_0)$ with exactly one $C^2$ solution $u$ of $|\nabla u| = 1$ on $N$ with $u = 0$ on $\gamma(V_0)$ and $\nabla u(\gamma(y_0)) = \nu(y_0)$. It is given by $u(\gamma(y) + s\nu(y)) = s$.

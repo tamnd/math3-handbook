@@ -1,7 +1,7 @@
 ---
 title: "Tổn thất và ước lượng Bayes"
 source: content/P2-statistics/07-bayesian-inference/05-conj-decision.md
-source_hash: "e70f7592"
+source_hash: "ceaf212f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ Con số duy nhất nào nên tóm tắt một hậu nghiệm? Câu trả lời 
 Một **hàm tổn thất** là một hàm $L(\theta, a) \ge 0$ cho cái giá của giá trị ước lượng $a$ khi tham số là $\theta$. Tổn thất bình phương là $(\theta - a)^2$, và tổn thất tuyệt đối là $|\theta - a|$. Với một ước lượng $\delta$, rủi ro là $R(\theta, \delta) = E_\theta L(\theta, \delta(X))$. Khi biết dữ liệu, tổn thất kỳ vọng hậu nghiệm của $a$ là $\rho(a \mid x) = E(L(\theta, a) \mid x)$.
 :::
 
+::: lean def:conj-loss
+:::
+
 Với tổn thất bình phương, rủi ro là sai số bình phương trung bình của @def:pest-mse. Rủi ro là một hàm của $\theta$, và rủi ro của hai ước lượng thường cắt nhau. Một tiên nghiệm biến rủi ro thành một con số.
 
 ::: definition def:conj-bayes-estimator (Rủi ro Bayes và ước lượng Bayes)
 **Rủi ro Bayes** của một ước lượng $\delta$ dưới tiên nghiệm $\pi$ là
 $$ r(\pi, \delta) = \int_\Theta R(\theta, \delta) \, \pi(\theta) \, d\theta = E\, L(\theta, \delta(X)) , $$
 trong đó kỳ vọng thứ hai lấy theo phân phối đồng thời của $(\theta, X)$. Một ước lượng làm cực tiểu $r(\pi, \delta)$ trên mọi ước lượng là một **ước lượng Bayes** ứng với $\pi$ và $L$.
+:::
+
+::: lean def:conj-bayes-estimator
 :::
 
 ::: theorem thm:conj-posterior-mean-optimal (Kỳ vọng hậu nghiệm là ước lượng Bayes cho tổn thất bình phương)
@@ -33,6 +39,9 @@ $$ E((\theta - a)^2 \mid x) = \operatorname{Var}(\theta \mid x) + (m - a)^2 . $$
 Vế phải nhỏ nhất tại $a = m$.
 
 2. Theo quy tắc tháp (@thm:tower-rule), $r(\pi, \delta) = E\big(E((\theta - \delta(X))^2 \mid X)\big) = E \rho(\delta(X) \mid X)$. Theo phần 1, $\rho(\delta(x) \mid x) \ge \rho(\delta^*(x) \mid x)$ với mọi $x$. Lấy kỳ vọng theo $X$.
+:::
+
+::: lean thm:conj-posterior-mean-optimal
 :::
 
 Chứng minh cho một cách làm chung. Để cực tiểu hóa rủi ro Bayes, hãy cực tiểu hóa tổn thất kỳ vọng hậu nghiệm riêng cho từng $x$. Cùng cách làm đó cho các ước lượng khác ứng với các hàm tổn thất khác.

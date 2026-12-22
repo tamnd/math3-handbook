@@ -10,6 +10,9 @@ Two increasing events are at least as likely together as apart. Ask instead that
 Let $n \ge 0$, and let $\mathcal{A}, \mathcal{B}$ be families of subsets of $[n]$. A set $S \subseteq [n]$ lies in $\mathcal{A} \square \mathcal{B}$ when there are disjoint sets $K, L \subseteq [n]$ such that every $T$ with $T \cap K = S \cap K$ lies in $\mathcal{A}$, and every $T$ with $T \cap L = S \cap L$ lies in $\mathcal{B}$. The family $\mathcal{A} \square \mathcal{B}$ is the *disjoint occurrence* of $\mathcal{A}$ and $\mathcal{B}$.
 :::
 
+::: lean def:corr-disjoint-occurrence
+:::
+
 The points of $K$ certify that $S$ lies in $\mathcal{A}$, whatever the other points do, and the points of $L$ certify $\mathcal{B}$. Always $\mathcal{A} \square \mathcal{B} \subseteq \mathcal{A} \cap \mathcal{B}$; take $T = S$. If $\mathcal{A} = \mathcal{P}([n])$, then $K = \emptyset$ works, and $\mathcal{A} \square \mathcal{B} = \mathcal{B}$.
 
 For up-sets, $S \in \mathcal{A} \square \mathcal{B}$ exactly when $S$ holds disjoint sets $K \in \mathcal{A}$ and $L \in \mathcal{B}$. Indeed, if $K$ certifies $\mathcal{A}$, then $T = S \cap K$ shows $S \cap K \in \mathcal{A}$. Conversely, if $K \subseteq S$ lies in $\mathcal{A}$, then each $T$ with $T \cap K = K$ holds $K$ and lies in $\mathcal{A}$. The package uses this form, and tests each split of $S$ into $K$ and $S \setminus K$.

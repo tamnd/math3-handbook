@@ -14,6 +14,9 @@ is exact.
 We may take $P_n \subseteq Q_n$. The kernel of $\varprojlim Q_n \to \varprojlim R_n$ consists of the sequences $(q_n)$ with $q_n \in P_n$ for all $n$, so it is $\varprojlim P_n$. For the surjectivity, let $(r_n) \in \varprojlim R_n$. We build $q_n \in Q_n$ over $r_n$ step by step. Take any $q_0$ over $r_0$. Given $q_n$, choose any $q' \in Q_{n+1}$ over $r_{n+1}$. Its image in $Q_n$ lies over $r_n$, so it differs from $q_n$ by an element $p \in P_n$. Lift $p$ to $p' \in P_{n+1}$ and correct $q'$ by $p'$. The new element $q_{n+1}$ lies over $r_{n+1}$ and maps to $q_n$.
 :::
 
+::: lean lem:acmp-limit
+:::
+
 ::: theorem thm:acmp-exact (Completion is exact)
 Let $I$ be an ideal of a ring $A$ and $0 \to N \to M \to L \to 0$ an exact sequence of $A$-modules.
 
@@ -27,6 +30,9 @@ $$ 0 \to N/(N \cap I^nM) \to M/I^nM \to L/I^nL \to 0 $$ {#eq:acmp-level-n}
 is exact. The maps $N/(N \cap I^{n+1}M) \to N/(N \cap I^nM)$ are surjective, so @lem:acmp-limit applies. Its last map is $\hat{M} \to \hat{L}$, which proves part 1. The kernel of this map is $\varprojlim N/(N \cap I^nM)$.
 
 For part 2, the filtration $(N \cap I^nM)$ of $N$ is stable by @thm:acmp-artin-rees. By @prop:acmp-same-topology it differs from $(I^nN)$ by a bounded shift, so by @lem:acmp-compare the natural map $\hat{N} \to \varprojlim N/(N \cap I^nM)$ is an isomorphism.
+:::
+
+::: lean thm:acmp-exact
 :::
 
 An exact sequence $N \to M \to L$ of finitely generated modules over a Noetherian ring stays exact too. Cut it into short exact sequences at the image of $N$ in $M$ and the image of $M$ in $L$.
@@ -48,6 +54,9 @@ $$ \begin{array}{ccccccc} \hat{A} \otimes K & \to & \hat{A} \otimes F & \to & \h
 whose vertical maps are $\alpha_K$, $\alpha_F$ and $\alpha_M$. It commutes, since $\alpha$ is natural. The map $\hat{F} \to \hat{M}$ is onto by part 1 of @thm:acmp-exact, and $\alpha_F$ is onto. So $\alpha_M$ is onto.
 
 Let $A$ be Noetherian. Then $K$ is finitely generated, so $\alpha_K$ is onto by the first part. The upper row is exact by A6, @thm:tnsm-right-exact, and the lower row by @thm:acmp-exact. Let $z \in \hat{A} \otimes M$ with $\alpha_M(z) = 0$, and lift $z$ to $w \in \hat{A} \otimes F$. Then $\alpha_F(w)$ maps to $0$ in $\hat{M}$, so it is the image of an element of $\hat{K}$. This element is $\alpha_K(u)$ for some $u \in \hat{A} \otimes K$. The image $w'$ of $u$ in $\hat{A} \otimes F$ has $\alpha_F(w') = \alpha_F(w)$, so $w' = w$. Then $z$ is the image of $u$ under two maps of an exact sequence, and $z = 0$.
+:::
+
+::: lean prop:acmp-tensor
 :::
 
 ::: example ex:acmp-quotient (Completing a quotient ring)

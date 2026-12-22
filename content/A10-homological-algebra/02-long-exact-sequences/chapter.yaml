@@ -1,0 +1,5 @@
+title: Long exact sequences
+budget: 27
+concepts: [long-exact-cohomology-sequence, bockstein-homomorphism, cone-of-morphism, degreewise-split-sequence, cylinder-of-morphism]
+figures: [a10-lexh-opening, a10-lexh-zigzag, a10-lexh-ladder, a10-lexh-bockstein, a10-lexh-cone, a10-lexh-cylinder, a10-lexh-rotation, a10-lexh-braid, a10-lexh-square]
+sources: [weibel1994, kashiwaraschapira2006, kelley1947, eilenbergsteenrod1952, bockstein1942, puppe1958, weibel1999, mathlib2026]

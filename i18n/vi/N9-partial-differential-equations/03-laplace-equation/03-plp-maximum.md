@@ -1,14 +1,14 @@
 ---
 title: "Nguyên lý cực đại mạnh"
 source: content/N9-partial-differential-equations/03-laplace-equation/03-plp-maximum.md
-source_hash: "090234cf"
+source_hash: "06a789dd"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Tập liên thông
 
-::: theorem thm:plp-strong-maximum (Nguyên lý cực đại mạnh cho hàm điều hòa)
+::: theorem thm:plp-strong-maximum (Nguyên lý cực đại mạnh cho hàm điều hòa) {lean="none: Mathlib has the maximum principle only for complex differentiable functions, not for harmonic functions on R^n"}
 Cho $U$ là một tập mở và cho $u$ điều hòa trên $U$.
 
 1. Cho $U$ liên thông. Nếu có một điểm $x_0 \in U$ với $u(x_0) \ge u(x)$ với mọi $x \in U$ thì $u$ là hằng trên $U$.
@@ -49,7 +49,7 @@ Trên nửa không gian $x_n > 0$, hàm $u = x_n$ điều hòa và bằng $0$ tr
 Cho $U$ bị chặn. [[dirichlet-problem|Bài toán Dirichlet]] có nguồn là bài toán tìm $u$ lớp $C^2$ trên $U$ và liên tục trên $\bar U$ với
 $$ -\Delta u = f \ \text{ trên } U , \qquad u = g \ \text{ trên } \partial U . $$ {#eq:plp-dirichlet}
 
-::: corollary cor:plp-uniqueness (Tính duy nhất và sự phụ thuộc vào dữ kiện)
+::: corollary cor:plp-uniqueness (Tính duy nhất và sự phụ thuộc vào dữ kiện) {lean="none: needs the maximum principle for harmonic functions on R^n, which Mathlib does not have"}
 Cho $U$ bị chặn, mở và khác rỗng. Cho $u_1$ và $u_2$ lớp $C^2$ trên $U$ và liên tục trên $\bar U$. Giả sử chúng là nghiệm của @eq:plp-dirichlet với cùng một hàm $f$ trên $U$ và với các giá trị biên $g_1$ và $g_2$. Khi đó
 $$ \max_{\bar U} |u_1 - u_2| = \max_{\partial U} |g_1 - g_2| . $$ {#eq:plp-dependence}
 Đặc biệt, @eq:plp-dirichlet có nhiều nhất một nghiệm.
@@ -75,7 +75,7 @@ Nếu $w - \varepsilon q$ có một giá trị dương trên $Q$ thì nó sẽ c
 
 Khi $\Delta w \ge 0$, cực đại cũng nằm trên biên. Ta chứng minh điều này trực tiếp, vì các mục sau cần đến nó.
 
-::: lemma lem:plp-weak-maximum (Nguyên lý cực đại yếu)
+::: lemma lem:plp-weak-maximum (Nguyên lý cực đại yếu) {lean="none: Mathlib has no weak maximum principle for functions with a nonnegative Laplacian on R^n"}
 Cho $U$ bị chặn, mở và khác rỗng. Cho $w$ lớp $C^2$ trên $U$ và liên tục trên $\bar U$, với $\Delta w \ge 0$ trên $U$. Khi đó $\max_{\bar U} w = \max_{\partial U} w$.
 :::
 
@@ -85,7 +85,7 @@ $$ w(x) \le w_\varepsilon(x) \le \max_{\partial U} w_\varepsilon \le \max_{\part
 Cho $\varepsilon \to 0$.
 :::
 
-::: proposition prop:plp-bound (So sánh, và một chặn bằng hàm bậc hai)
+::: proposition prop:plp-bound (So sánh, và một chặn bằng hàm bậc hai) {lean="none: needs the weak maximum principle for the Laplacian on R^n, which Mathlib does not have"}
 Cho $U$ bị chặn, mở và khác rỗng. Cho $u$ và $v$ lớp $C^2$ trên $U$ và liên tục trên $\bar U$.
 
 1. Nếu $-\Delta u \le -\Delta v$ trên $U$ và $u \le v$ trên $\partial U$ thì $u \le v$ trên $U$.

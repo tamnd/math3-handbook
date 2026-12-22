@@ -2336,3 +2336,299 @@
   home: T2/10-dedekind-zeta/08-dzet-density
   prerequisites: [dirichlet-series, prime-number]
   mathlib: NumberField.Set.HasDirichletDensity
+# T3 Analytic Number Theory, Chapter 1
+- id: partial-summation
+  term:
+    en: partial summation
+    vi: phép lấy tổng từng phần
+  forms:
+    en: [summation by parts]
+    vi: [lấy tổng từng phần]
+  home: T3/01-dirichlet-series/02-ands-partial-summation
+  prerequisites: [series, riemann-integral]
+  mathlib: sum_mul_eq_sub_integral_mul
+- id: abscissa-of-convergence
+  term:
+    en: abscissa of convergence
+    vi: hoành độ hội tụ
+  forms:
+    en: [abscissas of convergence]
+    vi: [các hoành độ hội tụ]
+  home: T3/01-dirichlet-series/03-ands-convergence
+  prerequisites: [arithmetic-function, series]
+- id: abscissa-of-absolute-convergence
+  term:
+    en: abscissa of absolute convergence
+    vi: hoành độ hội tụ tuyệt đối
+  forms:
+    en: [abscissas of absolute convergence]
+    vi: [các hoành độ hội tụ tuyệt đối]
+  home: T3/01-dirichlet-series/03-ands-convergence
+  prerequisites: [abscissa-of-convergence, absolute-convergence]
+  mathlib: LSeries.abscissaOfAbsConv
+- id: landau-lemma-dirichlet
+  term:
+    en: Landau's lemma
+    vi: bổ đề Landau
+  forms:
+    en: [lemma of Landau]
+    vi: [bổ đề Landau về chuỗi Dirichlet]
+  home: T3/01-dirichlet-series/06-ands-landau
+  prerequisites: [abscissa-of-convergence, analytic-continuation]
+  mathlib: LSeries.positive_of_differentiable_of_eqOn
+- id: mean-value-arithmetic-function
+  term:
+    en: mean value of an arithmetic function
+    vi: giá trị trung bình của hàm số học
+  forms:
+    en: [mean values of arithmetic functions]
+    vi: [các giá trị trung bình của hàm số học]
+  home: T3/01-dirichlet-series/07-ands-mean-values
+  prerequisites: [arithmetic-function]
+- id: dirichlet-divisor-problem
+  term:
+    en: Dirichlet divisor problem
+    vi: bài toán ước số Dirichlet
+  forms:
+    en: [divisor problem of Dirichlet]
+    vi: [bài toán ước số của Dirichlet]
+  home: T3/01-dirichlet-series/07-ands-mean-values
+  prerequisites: [mean-value-arithmetic-function, partial-summation]
+- id: gauss-circle-problem
+  term:
+    en: Gauss circle problem
+    vi: bài toán đường tròn Gauss
+  forms:
+    en: [circle problem of Gauss]
+    vi: [bài toán đường tròn của Gauss]
+  home: T3/01-dirichlet-series/07-ands-mean-values
+  prerequisites: [mean-value-arithmetic-function, sum-of-two-squares]
+- id: mertens-theorems
+  term:
+    en: Mertens' theorems
+    vi: các định lý Mertens
+  forms:
+    en: [theorem of Mertens, theorems of Mertens]
+    vi: [định lý Mertens, các định lý của Mertens]
+  home: T3/01-dirichlet-series/08-ands-mertens
+  prerequisites: [partial-summation, prime-number, euler-constant, chebyshev-function]
+# T3 Analytic Number Theory, Chapter 2
+- id: critical-strip
+  term:
+    en: critical strip
+    vi: dải tới hạn
+  forms:
+    en: [critical strips]
+    vi: [các dải tới hạn]
+  home: T3/02-zeta-critical-strip/01-anzf-opening
+  prerequisites: [riemann-zeta-function, analytic-continuation]
+- id: critical-line-zeta
+  term:
+    en: critical line
+    vi: đường tới hạn
+  forms:
+    en: [critical line of the zeta function]
+    vi: [đường tới hạn của hàm zeta]
+  home: T3/02-zeta-critical-strip/01-anzf-opening
+  prerequisites: [critical-strip]
+- id: trivial-zero
+  term:
+    en: trivial zero
+    vi: không điểm tầm thường
+  forms:
+    en: [trivial zeros]
+    vi: [các không điểm tầm thường]
+  home: T3/02-zeta-critical-strip/01-anzf-opening
+  prerequisites: [riemann-zeta-function]
+  mathlib: riemannZeta_neg_two_mul_nat_add_one
+- id: nontrivial-zero
+  term:
+    en: nontrivial zero
+    vi: không điểm không tầm thường
+  forms:
+    en: [nontrivial zeros]
+    vi: [các không điểm không tầm thường]
+  home: T3/02-zeta-critical-strip/01-anzf-opening
+  prerequisites: [critical-strip]
+- id: periodic-bernoulli-function
+  term:
+    en: periodic Bernoulli function
+    vi: hàm Bernoulli tuần hoàn
+  forms:
+    en: [periodic Bernoulli functions]
+    vi: [các hàm Bernoulli tuần hoàn]
+  home: T3/02-zeta-critical-strip/03-anzf-euler-maclaurin
+  prerequisites: []
+  mathlib: periodizedBernoulli
+- id: complex-stirling-formula
+  term:
+    en: Stirling's formula in the plane
+    vi: công thức Stirling trong mặt phẳng phức
+  forms:
+    en: [complex Stirling formula]
+    vi: [công thức Stirling phức]
+  home: T3/02-zeta-critical-strip/04-anzf-stirling
+  prerequisites: [gamma-function, periodic-bernoulli-function]
+- id: phragmen-lindelof-strip
+  term:
+    en: Phragmén-Lindelöf theorem for a strip
+    vi: định lý Phragmén-Lindelöf cho một dải
+  forms:
+    en: [Phragmén-Lindelöf theorem]
+    vi: [định lý Phragmén-Lindelöf]
+  home: T3/02-zeta-critical-strip/05-anzf-growth
+  prerequisites: [maximum-modulus-principle]
+  mathlib: PhragmenLindelof.vertical_strip
+- id: convexity-bound
+  term:
+    en: convexity bound
+    vi: cận theo tính lồi
+  forms:
+    en: [convexity bounds]
+    vi: [các cận theo tính lồi]
+  home: T3/02-zeta-critical-strip/05-anzf-growth
+  prerequisites: [phragmen-lindelof-strip, riemann-zeta-function]
+- id: riemann-xi-function
+  term:
+    en: Riemann's xi function
+    vi: hàm xi Riemann
+  forms:
+    en: [xi function]
+    vi: [hàm xi]
+  home: T3/02-zeta-critical-strip/06-anzf-product
+  prerequisites: [riemann-zeta-function, entire-function]
+# T3 Analytic Number Theory, Chapter 3
+- id: logarithmic-integral
+  term:
+    en: logarithmic integral
+    vi: tích phân lôgarit
+  forms:
+    en: [logarithmic integrals]
+    vi: [hàm tích phân lôgarit]
+  home: T3/03-prime-number-theorem/01-anpt-opening
+  prerequisites: [riemann-integral, prime-number-theorem]
+- id: newman-tauberian-theorem
+  term:
+    en: Newman's Tauberian theorem
+    vi: định lý Tauber của Newman
+  forms:
+    en: [Newman's analytic theorem, theorem of Newman]
+    vi: [định lý giải tích của Newman]
+  home: T3/03-prime-number-theorem/04-anpt-tauberian
+  prerequisites: [residue-theorem, holomorphic-function, improper-integral]
+- id: wiener-ikehara-theorem
+  term:
+    en: Wiener-Ikehara theorem
+    vi: định lý Wiener-Ikehara
+  forms:
+    en: [theorem of Wiener and Ikehara]
+    vi: [định lý của Wiener và Ikehara]
+  home: T3/03-prime-number-theorem/05-anpt-wiener-ikehara
+  prerequisites: [dirichlet-series, partial-summation]
+  mathlib: WienerIkehara.tendsto_sum_div
+- id: mertens-function
+  term:
+    en: Mertens function
+    vi: hàm Mertens
+  forms:
+    en: [Mertens functions, function of Mertens]
+    vi: [hàm số Mertens]
+  home: T3/03-prime-number-theorem/06-anpt-mobius
+  prerequisites: [mobius-function]
+- id: selberg-symmetry-formula
+  term:
+    en: Selberg's symmetry formula
+    vi: công thức đối xứng Selberg
+  forms:
+    en: [symmetry formula of Selberg, Selberg's formula]
+    vi: [công thức đối xứng của Selberg]
+  home: T3/03-prime-number-theorem/07-anpt-selberg
+  prerequisites: [von-mangoldt-function, chebyshev-function, partial-summation]
+# T3 Analytic Number Theory, Chapter 4
+- id: principal-character
+  term:
+    en: principal character
+    vi: đặc trưng chính
+  forms:
+    en: [principal characters]
+    vi: [các đặc trưng chính]
+  home: T3/04-characters-l-functions/02-anch-characters
+  prerequisites: [dirichlet-character]
+- id: induced-dirichlet-character
+  term:
+    en: induced character modulo q
+    vi: đặc trưng cảm sinh modulo q
+  forms:
+    en: [induced characters modulo q]
+    vi: [các đặc trưng cảm sinh modulo q]
+  home: T3/04-characters-l-functions/03-anch-primitive-characters
+  prerequisites: [dirichlet-character]
+  mathlib: DirichletCharacter.FactorsThrough
+- id: primitive-dirichlet-character
+  term:
+    en: primitive character
+    vi: đặc trưng nguyên thủy
+  forms:
+    en: [primitive characters]
+    vi: [các đặc trưng nguyên thủy]
+  home: T3/04-characters-l-functions/03-anch-primitive-characters
+  prerequisites: [induced-dirichlet-character]
+  mathlib: DirichletCharacter.IsPrimitive
+- id: conductor-dirichlet-character
+  term:
+    en: conductor of a character
+    vi: dẫn tử của đặc trưng
+  forms:
+    en: [conductors of characters]
+    vi: [các dẫn tử của đặc trưng]
+  home: T3/04-characters-l-functions/03-anch-primitive-characters
+  prerequisites: [primitive-dirichlet-character]
+  mathlib: DirichletCharacter.conductor
+- id: real-dirichlet-character
+  term:
+    en: real character
+    vi: đặc trưng thực
+  forms:
+    en: [real characters]
+    vi: [các đặc trưng thực]
+  home: T3/04-characters-l-functions/04-anch-real
+  prerequisites: [dirichlet-character]
+- id: gauss-sum-character
+  term:
+    en: Gauss sum of a character
+    vi: tổng Gauss của đặc trưng
+  forms:
+    en: [Gauss sums of characters]
+    vi: [các tổng Gauss của đặc trưng]
+  home: T3/04-characters-l-functions/05-anch-gauss-sums
+  prerequisites: [dirichlet-character, gauss-sum]
+  mathlib: gaussSum
+- id: polya-vinogradov-inequality
+  term:
+    en: Pólya-Vinogradov inequality
+    vi: bất đẳng thức Pólya-Vinogradov
+  forms:
+    en: [inequality of Pólya and Vinogradov]
+    vi: [bất đẳng thức của Pólya và Vinogradov]
+  home: T3/04-characters-l-functions/05-anch-gauss-sums
+  prerequisites: [primitive-dirichlet-character, gauss-sum-character]
+- id: hurwitz-zeta-function
+  term:
+    en: Hurwitz zeta function
+    vi: hàm zeta Hurwitz
+  forms:
+    en: [Hurwitz zeta functions]
+    vi: [các hàm zeta Hurwitz]
+  home: T3/04-characters-l-functions/06-anch-l-functions
+  prerequisites: [riemann-zeta-function]
+  mathlib: HurwitzZeta.hurwitzZeta
+- id: root-number-character
+  term:
+    en: root number of a character
+    vi: số gốc của đặc trưng
+  forms:
+    en: [root numbers of characters]
+    vi: [các số gốc của đặc trưng]
+  home: T3/04-characters-l-functions/07-anch-functional
+  prerequisites: [gauss-sum-character, primitive-dirichlet-character]
+  mathlib: DirichletCharacter.rootNumber

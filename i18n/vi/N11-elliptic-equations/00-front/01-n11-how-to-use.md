@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N11-elliptic-equations/00-front/01-n11-how-to-use.md
-source_hash: "aafdd297"
+source_hash: "4527bdfa"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,6 +116,6 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Cột mốc: Mục 1.1 đến 1.6, 2.1 đến 2.6, 3.1, 3.2 và 4.3, rồi Mục 9.1 đến 9.3.
 - Lộ trình tới N17 Phép tính biến phân: Chương 1 đến 6, Mục 7.1 đến 7.3, 7.7 và 7.8, và Chương 9, 11 và 12.
 - Lộ trình tới N22 Phương trình tiến hóa: Chương 1 đến 5, và Mục 6.1 đến 6.7, 7.1 đến 7.6 và 8.1 đến 8.4.
-- Lộ trình tới C10 Phương trình đạo hàm riêng số: Chương 1 đến 4, và Mục 5.1, 5.2, 5.5, 5.8 và 5.9.
+- Lộ trình tới C10 Phương trình đạo hàm riêng số: Chương 1 đến 4, và Mục 5.1 đến 5.5, 5.8 và 5.9.
 - Lộ trình tới C18 Cơ học môi trường liên tục và trường và tới G15 Hình học phức: Chương 1 đến 6, và Mục 7.1 đến 7.3, 7.7, 8.1 đến 8.6 và 9.1 đến 9.6. Sau đó đọc Chương 11 và Mục 12.1 đến 12.3.
 - Một khóa học một học kỳ: Chương 1 đến 3, và Mục 4.1 đến 4.6, 5.1 đến 5.5, 6.1 đến 6.7 và 9.1 đến 9.3. Phần còn lại của Chương 9 có thể dùng làm một đề tài.
