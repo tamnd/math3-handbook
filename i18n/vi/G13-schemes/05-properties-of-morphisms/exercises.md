@@ -59,7 +59,7 @@ Cho $k$ là một trường. Tìm ảnh của $\mathbb{A}^3_k \to \mathbb{A}^3_k
 Cho $k$ là một trường với $2 \ne 0$, cho $g \in k[x]$ là một đa thức không phải là bình phương trong $k[x]$, và $A = k[x, y]/(y^2 - g)$.
 
 1. Chứng tỏ rằng $A$ là một miền nguyên, và trường các thương của nó có cơ sở $1, y$ trên $k(x)$.
-2. Chứng tỏ rằng $A$ là đóng nguyên khi và chỉ khi $g$ không chia hết cho bình phương $q^2$ của đa thức khác hằng $q$ nào.
+2. Chứng tỏ rằng $A$ là đóng nguyên khi và chỉ khi $g$ không chia hết cho bình phương $q^2$ của bất kỳ đa thức khác hằng $q$ nào.
 3. Suy ra rằng đường cong có điểm lùi $y^2 = x^3$ không chuẩn tắc, và vành của nó không có tính phân tích duy nhất. Đường tròn $x^2 + y^2 = 1$ có chuẩn tắc không?
 :::
 

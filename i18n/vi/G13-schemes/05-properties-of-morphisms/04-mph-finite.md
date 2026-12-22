@@ -86,7 +86,7 @@ Số chiều $2$ luôn có mặt, dưới dạng số điểm, hoặc trong mộ
 
 ## Một bản đồ của các tính chất
 
-Các tính chất của ba mục vừa rồi kéo theo nhau như trong @fig:mph-table. Một phép nhúng đóng là hữu hạn (@exr:mph-closed-immersion-finite). Hữu hạn là nguyên cùng với kiểu hữu hạn, và một cấu xạ nguyên là afin theo định nghĩa. Một cấu xạ afin là tựa compact. Không mũi tên nào đảo ngược được.
+Các tính chất của ba mục vừa rồi kéo theo nhau như trong @fig:mph-table. Một phép nhúng đóng là hữu hạn (@exr:mph-closed-immersion-finite). Tính hữu hạn là tính nguyên cùng với kiểu hữu hạn, và một cấu xạ nguyên là afin theo định nghĩa. Một cấu xạ afin là tựa compact. Không mũi tên nào đảo ngược được.
 
 ::: figure fig:mph-table {fig=g13-mph-table width=0.95}
 Các tính chất của cấu xạ. Một mũi tên có nghĩa là tính chất thứ nhất kéo theo tính chất thứ hai. Chữ trên một mũi tên là một cấu xạ có tính chất thứ hai nhưng không có tính chất thứ nhất. Ở đây $D(t)$ là đường thẳng bỏ đi gốc tọa độ, $\mathbb{A}^2 \setminus 0$ là mặt phẳng bỏ đi gốc tọa độ, $\overline{\mathbb{Q}}$ là trường các số đại số, và “pt” là $\operatorname{Spec} k$.

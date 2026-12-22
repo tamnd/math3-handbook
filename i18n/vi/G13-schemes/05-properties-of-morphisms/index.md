@@ -30,4 +30,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần các Chương 3 và 4 của cuốn sách này. Từ đó ta dùng sự liên lạc afin (@lem:schm-communication), tiêu chuẩn cho các lược đồ afin (@thm:schm-affine-criterion), các thớ, phép đổi cơ sở và các lược đồ con đóng. Từ A7 bạn cần các mở rộng nguyên (Chương 5), chuẩn hóa Noether và chiều của các miền afin (Chương 6) và công thức số chiều cho các thớ (Chương 7). Mục cuối dùng các cơ sở Gröbner của Chương 13 trong cuốn ấy. Từ G7, ta nhắc lại các [[constructible-set|tập xây dựng được]] của Chương 4.
+Bạn cần các Chương 3 và 4 của cuốn sách này. Từ đó ta dùng sự liên lạc afin (@lem:schm-communication), tiêu chuẩn cho các lược đồ afin (@thm:schm-affine-criterion), các thớ, phép đổi cơ sở và các lược đồ con đóng. Từ A7 bạn cần các mở rộng nguyên (Chương 5), chuẩn hóa Noether và số chiều của các miền afin (Chương 6) và công thức số chiều cho các thớ (Chương 7). Mục cuối dùng các cơ sở Gröbner của Chương 13 trong cuốn ấy. Từ G7, ta nhắc lại các [[constructible-set|tập xây dựng được]] của Chương 4.

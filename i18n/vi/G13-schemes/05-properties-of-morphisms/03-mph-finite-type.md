@@ -72,7 +72,7 @@ Vậy một cấu xạ $\operatorname{Spec} B \to \operatorname{Spec} A$ có ki�
 4. Một đại số hữu hạn sinh trên một vành Noether là Noether và có trình bày hữu hạn. Nếu $Y$ là Noether thì nó là một hợp hữu hạn của các tập mở afin $V_i$, và $f^{-1}(V_i)$ là tựa compact. Vậy $X$ là một hợp hữu hạn của các phổ của các vành Noether.
 :::
 
-Theo phần 3 và phần 4, mỗi $S$-cấu xạ giữa các lược đồ kiểu hữu hạn trên một lược đồ Noether $S$ có kiểu hữu hạn.
+Theo phần 3 và phần 4, mỗi $S$-cấu xạ giữa các lược đồ kiểu hữu hạn trên một lược đồ Noether $S$ đều có kiểu hữu hạn.
 
 ::: example ex:mph-finite-type (Có kiểu hữu hạn và không)
 1. Các cấu xạ $\mathbb{A}^n_S \to S$ và $\mathbb{P}^n_S \to S$ có kiểu hữu hạn. Vậy $Z \to S$ có kiểu hữu hạn với mỗi lược đồ con đóng $Z$ của $\mathbb{P}^n_S$.
@@ -84,7 +84,7 @@ Theo phần 3 và phần 4, mỗi $S$-cấu xạ giữa các lược đồ kiể
 
 Ta trở lại với các ảnh. Trong một không gian Noether $X$, một [[constructible-set|tập xây dựng được]] là một hợp hữu hạn của các tập đóng địa phương $U \cap Z$. Đây là @def:vdim-constructible, mà G7 phát biểu cho không gian của một đa tạp. Các hợp hữu hạn, các giao hữu hạn và các phần bù của những tập như vậy là xây dựng được: phần bù của $U \cap Z$ là $(X \setminus U) \cup (X \setminus Z)$.
 
-Các cấu xạ kiểu hữu hạn giữa các lược đồ Noether gửi các tập xây dựng được đến các tập xây dựng được. Đây là **định lý Chevalley về ảnh**. Công cụ chính là một bổ đề về các đại số. Trên một tập mở nhỏ của cơ sở, một đại số kiểu hữu hạn là một mở rộng hữu hạn của một vành đa thức.
+Các cấu xạ kiểu hữu hạn giữa các lược đồ Noether biến các tập xây dựng được thành các tập xây dựng được. Đây là **định lý Chevalley về ảnh**. Công cụ chính là một bổ đề về các đại số. Trên một tập mở nhỏ của cơ sở, một đại số kiểu hữu hạn là một mở rộng hữu hạn của một vành đa thức.
 
 ::: lemma lem:mph-generic-structure (Cấu trúc trên một tập mở nhỏ)
 Cho $A$ là một miền nguyên với trường các thương $K$, và cho $B$ là một $A$-đại số kiểu hữu hạn.
@@ -136,13 +136,13 @@ Cho $Y$ là một lược đồ Noether bất khả quy với điểm tổng qu�
 Cho $C$ là một tập xây dựng được của $Y$ chứa $\eta$. Khi đó $\eta \in U \cap Z \subseteq C$ với một tập mở $U$ và một tập đóng $Z$. Vậy $Z = Y$, và $C$ chứa tập mở khác rỗng $U$. Với phần 1 lấy $C = f(X)$, và với phần 2 lấy phần bù của $f(X)$.
 :::
 
-Thớ tổng quát là một lược đồ trên một trường, nhưng nó quyết định điều xảy ra trên một tập mở. Với $Y = \operatorname{Spec}\mathbb{Z}$, điều này nói về một hệ phương trình đa thức với hệ số nguyên. Nếu hệ có một nghiệm trong một trường nào đó có đặc số $0$ thì nó có nghiệm trong các trường có đặc số $p$ với hầu hết mọi $p$. Nếu nó không có nghiệm nào trong đặc số $0$ thì nó có nghiệm chỉ với hữu hạn $p$.
+Thớ tổng quát là một lược đồ trên một trường, nhưng nó quyết định điều xảy ra trên một tập mở. Với $Y = \operatorname{Spec}\mathbb{Z}$, điều này nói về một hệ phương trình đa thức với hệ số nguyên. Nếu hệ có một nghiệm trong một trường nào đó có đặc số $0$ thì nó có nghiệm trong các trường có đặc số $p$ với hầu hết mọi $p$. Nếu nó không có nghiệm nào trong đặc số $0$ thì nó chỉ có nghiệm với hữu hạn $p$.
 
 ::: pitfall pit:mph-not-finite-type (Cần kiểu hữu hạn)
 Với $\operatorname{Spec}\mathbb{Q} \to \operatorname{Spec}\mathbb{Z}$, thớ tổng quát không rỗng, nhưng ảnh không chứa tập mở khác rỗng nào. Mọi điều kiện khác của @cor:mph-generic-image đều đúng. Bước nào của chứng minh không còn đúng? Trong @lem:mph-generic-structure, một phần tử $a$ phải khử mẫu số của mọi phần tử sinh, và ở đây có vô hạn phần tử sinh.
 :::
 
-Định lý này có một dạng không cần đến từ Noether. Ảnh của một tập xây dựng được qua một cấu xạ trình bày hữu hạn là xây dựng được, với một định nghĩa thích hợp của các tập xây dựng được [@grothendieck1964, Theorem 1.8.4].
+Định lý này có một dạng không dùng đến từ “Noether”. Ảnh của một tập xây dựng được qua một cấu xạ trình bày hữu hạn là xây dựng được, với một định nghĩa thích hợp của các tập xây dựng được [@grothendieck1964, Theorem 1.8.4].
 
 ::: check chk:mph-finite-type
 1. Những $\mathbb{Z}$-đại số nào sau đây có kiểu hữu hạn: $\mathbb{Z}[1/10]$, $\mathbb{Z}_{(5)}$, $\mathbb{Z}[\sqrt{2}]$, $\mathbb{F}_2(t)$?

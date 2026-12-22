@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:mph-opening
-1. Trong trường hợp thứ nhất, thớ trên $(a, b)$ là một điểm với $a \ne 0$, là rỗng với $a = 0$ và $b \ne 0$, và là một đường thẳng trên gốc tọa độ. Vậy ảnh lại là $D(u) \cup V(u, v)$. Trong trường hợp thứ hai cho $xy = a$ và $xy^2 = b$, nên $b = ay$. Với $a \ne 0$ ta được $y = b/a$, và $xy = a$ cần $y \ne 0$, nên $b \ne 0$. Với $a = 0$ ta được $b = 0$. Ảnh là $D(uv) \cup V(u, v)$.
+1. Trong trường hợp thứ nhất, thớ trên $(a, b)$ là một điểm với $a \ne 0$, là rỗng với $a = 0$ và $b \ne 0$, và là một đường thẳng trên gốc tọa độ. Vậy ảnh lại là $D(u) \cup V(u, v)$. Trong trường hợp thứ hai, cho $xy = a$ và $xy^2 = b$, nên $b = ay$. Với $a \ne 0$ ta được $y = b/a$, và $xy = a$ cần $y \ne 0$, nên $b \ne 0$. Với $a = 0$ ta được $b = 0$. Ảnh là $D(uv) \cup V(u, v)$.
 2. Có $p$ giá trị cho $x$ và $(p + 1)/2$ bình phương, nên có $p(p + 1)/2$ cặp. Cấu xạ giữa các lược đồ là toàn ánh: trên mỗi điểm $P$, thớ là $\operatorname{Spec}\kappa(P)[y]/(y^2 - b)$, và vành này khác $0$.
 3. Ta có $6x^2 - 2x = 2x(3x - 1)$. Thớ luôn chứa điểm $x = 0$. Vậy cấu xạ là toàn ánh. Trên $2$ thớ là cả một đường thẳng, trên $3$ nó là một điểm, và trên mọi điểm khác nó là hai điểm.
 4. Không. Ảnh là $\{(0), (2)\}$. Như trong phần chính, một tập đóng địa phương chứa $(0)$ là vô hạn.
@@ -193,7 +193,7 @@ Với phần 2, cho $u + vx$ là nguyên trên $k[y]$ với $u, v \in k(y)$. Hã
 :::
 
 ::: solution exr:mph-dimension-closed-point
-1. Theo @thm:kpit-polynomial, $\dim\mathbb{Z}_{(p)}[x] = \dim\mathbb{Z}_{(p)} + 1 = 2$. Vành thương theo $(px - 1)$ là $\mathbb{Z}_{(p)}[1/p] = \mathbb{Q}$, một trường. Vậy $x_0$ là đóng. Theo @prop:kpit-principal-prime, iđêan nguyên tố $(px - 1)$ có độ cao $1$, và đây là chiều của vành địa phương.
+1. Theo @thm:kpit-polynomial, $\dim\mathbb{Z}_{(p)}[x] = \dim\mathbb{Z}_{(p)} + 1 = 2$. Vành thương theo $(px - 1)$ là $\mathbb{Z}_{(p)}[1/p] = \mathbb{Q}$, một trường. Vậy $x_0$ là đóng. Theo @prop:kpit-principal-prime, iđêan nguyên tố $(px - 1)$ có độ cao $1$, và đây là số chiều của vành địa phương.
 2. Lấy $x_1 = (p, x)$, với vành thương $\mathbb{F}_p$. Xích $(0) \subset (p) \subset (p, x)$ có hai bước.
 3. Ta có $\dim Z = 0$ trong cả hai trường hợp, và $\operatorname{codim}(Z, X)$ là $1$ và $2$ theo @prop:mph-dimension-local. Lược đồ $X$ là bất khả quy, nhưng nó không có kiểu hữu hạn trên một trường.
 :::

@@ -79,7 +79,7 @@ Phép nổ mặt phẳng tại gốc tọa độ. Trái: mặt $X$ với đườ
 ::: theorem thm:mph-fibre-dimension (Số chiều của các thớ)
 Cho $X$ và $Y$ là các lược đồ kiểu hữu hạn trên một trường $k$ và $f : X \to Y$ là một $k$-cấu xạ. Với $x \in X$, gọi $X_{f(x)}$ là thớ đi qua $x$, một lược đồ kiểu hữu hạn trên $\kappa(f(x))$.
 
-1. Cho $X$ và $Y$ là nguyên, cho $f(X)$ trù mật trong $Y$, và cho $e = \dim X - \dim Y$. Khi đó $\dim_x X_{f(x)} \ge e$ với mọi $x \in X$. Có một tập mở khác rỗng $V \subseteq Y$ với $\dim_x X_{f(x)} = e$ với mọi $x \in f^{-1}(V)$.
+1. Cho $X$ và $Y$ là nguyên, cho $f(X)$ trù mật trong $Y$, và cho $e = \dim X - \dim Y$. Khi đó $\dim_x X_{f(x)} \ge e$ với mọi $x \in X$. Có một tập mở khác rỗng $V \subseteq Y$ sao cho $\dim_x X_{f(x)} = e$ với mọi $x \in f^{-1}(V)$.
 2. Với mọi $X$, $Y$ và $n$, tập $\{ x \in X : \dim_x X_{f(x)} \ge n \}$ là đóng trong $X$.
 :::
 
@@ -88,7 +88,7 @@ Cho $X$ và $Y$ là các lược đồ kiểu hữu hạn trên một trường 
 $$ \dim\mathcal{O}_{X_y,x} \ge \dim\mathcal{O}_{X,x} - \dim\mathcal{O}_{Y,y} . $$ {#eq:mph-fibre-bound}
 Theo @eq:mph-dimension, vế phải là $\dim X - \operatorname{trdeg}_k\kappa(x) - \dim Y + \operatorname{trdeg}_k\kappa(y)$. Các bậc siêu việt cộng lại với nhau trong tháp $k \subseteq \kappa(y) \subseteq \kappa(x)$. Vậy vế phải là $e - \operatorname{trdeg}_{\kappa(y)}\kappa(x)$. Bây giờ @eq:mph-dimension-at-point cho lược đồ $X_y$ trên $\kappa(y)$ cho $\dim_x X_y \ge e$.
 
-   *Cận trên trên một tập mở.* Ta có thể thay $Y$ bằng một tập mở afin khác rỗng $\operatorname{Spec} A$. Phủ $X$ bằng hữu hạn tập mở afin khác rỗng $U_i = \operatorname{Spec} B_i$. Vì $f(U_i)$ trù mật nên $A \to B_i$ là đơn ánh. Theo @lem:mph-generic-structure có một phần tử khác không $a_i \in A$ và các phần tử độc lập đại số sao cho $(B_i)_{a_i}$ hữu hạn trên $A_{a_i}[t_1, \dots, t_{e_i}]$. Trường các thương của $B_i$ là $K(X)$. Vậy $e_i$ là bậc siêu việt của $K(X)$ trên $K(Y)$, và đây là $\dim X - \dim Y = e$. Cho $a$ là tích của các $a_i$ và cho $y \in V = D(a)$. Vành của thớ $(U_i)_y$ hữu hạn trên một thương của $\kappa(y)[t_1, \dots, t_e]$, nên chiều của nó nhiều nhất là $e$ theo @cor:intx-dimension. Các tập $(U_i)_y$ là một phủ mở của $X_y$. Vậy $\dim_x X_y \le \dim X_y \le e$ với mọi $x$ trên $y$.
+   *Cận trên đối với một tập mở.* Ta có thể thay $Y$ bằng một tập mở afin khác rỗng $\operatorname{Spec} A$. Phủ $X$ bằng hữu hạn tập mở afin khác rỗng $U_i = \operatorname{Spec} B_i$. Vì $f(U_i)$ trù mật nên $A \to B_i$ là đơn ánh. Theo @lem:mph-generic-structure có một phần tử khác không $a_i \in A$ và các phần tử độc lập đại số sao cho $(B_i)_{a_i}$ hữu hạn trên $A_{a_i}[t_1, \dots, t_{e_i}]$. Trường các thương của $B_i$ là $K(X)$. Vậy $e_i$ là bậc siêu việt của $K(X)$ trên $K(Y)$, và đây là $\dim X - \dim Y = e$. Cho $a$ là tích của các $a_i$ và cho $y \in V = D(a)$. Vành của thớ $(U_i)_y$ hữu hạn trên một thương của $\kappa(y)[t_1, \dots, t_e]$, nên số chiều của nó nhiều nhất là $e$ theo @cor:intx-dimension. Các tập $(U_i)_y$ là một phủ mở của $X_y$. Vậy $\dim_x X_y \le \dim X_y \le e$ với mọi $x$ trên $y$.
 
 2. Gọi $F_n(X/Y)$ là tập trong định lý. Ta dùng quy nạp theo $\dim Y$, cho mọi $X$ và $n$. Với $Y = \varnothing$ thì không có gì phải chứng minh. Số $\dim_x X_{f(x)}$ chỉ phụ thuộc vào các không gian, nên ta có thể lấy các cấu trúc rút gọn.
 
