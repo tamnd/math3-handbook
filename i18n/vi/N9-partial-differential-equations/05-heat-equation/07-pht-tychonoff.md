@@ -1,7 +1,7 @@
 ---
 title: "Ví dụ của Tychonoff"
 source: content/N9-partial-differential-equations/05-heat-equation/07-pht-tychonoff.md
-source_hash: "41d2bff7"
+source_hash: "ee6bd818"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Ta cần một hàm $\varphi$ bằng $0$ khi $t \le 0$ và khác $0$ về sau. H
 $$ \varphi(t) = e^{-1/t^2} \ \text{ với } t > 0 , \qquad \varphi(t) = 0 \ \text{ với } t \le 0 $$ {#eq:pht-flat}
 đáp ứng điều đó. Mọi đạo hàm của nó tại $0$ đều bằng $0$ (@ex:tay-flat). Các đạo hàm của nó khi $t > 0$ lớn, và câu hỏi là chuỗi có hội tụ hay không.
 
-::: lemma lem:pht-flat-derivatives (Các đạo hàm của hàm phẳng)
+::: lemma lem:pht-flat-derivatives (Các đạo hàm của hàm phẳng) {lean="none: Mathlib has no Cauchy estimates for the derivatives of exp(-1/t^2) of all orders in this form"}
 Với mọi $k \ge 0$ và $t > 0$,
 $$ |\varphi^{(k)}(t)| \le k! \Big( \frac8t \Big)^k e^{-1/(2t^2)} \le k! \, 8^k \Big( \frac ke \Big)^{k/2} , $$ {#eq:pht-flat-bound}
 trong đó thừa số cuối bằng $1$ khi $k = 0$.
@@ -30,7 +30,7 @@ Vậy phần thực của $\frac{1}{(1+w)^2}$ ít nhất bằng $\frac12$, và p
 Với bất đẳng thức thứ hai, đặt $s = \frac1t$. Hàm $s^k e^{-s^2/2}$ trên $s > 0$ đạt cực đại tại nơi $ks^{k-1} = s^{k+1}$, tức là tại $s = \sqrt k$. Giá trị tại đó bằng $k^{k/2} e^{-k/2}$.
 :::
 
-::: theorem thm:pht-tychonoff (Ví dụ của Tychonoff)
+::: theorem thm:pht-tychonoff (Ví dụ của Tychonoff) {lean="none: needs the bounds for the derivatives of the flat function and a series of them, which Mathlib does not have"}
 Cho $\varphi$ là hàm @eq:pht-flat. Chuỗi @eq:pht-tychonoff hội tụ với mọi $(x, t) \in \mathbb{R}^2$, và tổng $u$ của nó có các tính chất sau.
 
 1. Hàm $u$ có các đạo hàm riêng liên tục mọi cấp trên $\mathbb{R}^2$, và $u_t = u_{xx}$.
