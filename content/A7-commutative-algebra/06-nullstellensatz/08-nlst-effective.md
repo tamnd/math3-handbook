@@ -8,13 +8,13 @@ The Nullstellensatz says that a system without solutions has a certificate $1 = 
 
 Fix $N$, and look for $g_i$ of total degree at most $N$. The number of monomials of degree at most $N$ in $n$ variables is $\binom{n + N}{n}$. So there are $m\binom{n + N}{n}$ unknown coefficients, and @eq:nlst-certificate is one linear equation for each monomial. This is what @alg:nlst-certificate solves.
 
-The linear equations have their coefficients in the field $k$ of the $f_i$. A linear system over $k$ that has a solution in a larger field also has one in $k$, since Gaussian elimination gives the same answer over both fields. So the least $N$ does not change when $k$ is replaced by $\bar{k}$. This gives a second proof of part 3 of @cor:nlst-any-field, from the theorem over $\bar{k}$.
+The linear equations have their coefficients in the field $k$ of the $f_i$. A linear system over $k$ that has a solution in a larger field also has one in $k$, since Gaussian elimination gives the same answer over both fields. So the least $N$ does not change when $k$ is replaced by $\overline{k}$. This gives a second proof of part 3 of @cor:nlst-any-field, from the theorem over $\overline{k}$.
 
-If a bound $N$ is known in advance from the number of variables and the degrees of the $f_i$, the search becomes a decision procedure. Solve one linear system. If it has no solution, the polynomials have a common zero over $\bar{k}$.
+If a bound $N$ is known in advance from the number of variables and the degrees of the $f_i$, the search becomes a decision procedure. Solve one linear system. If it has no solution, the polynomials have a common zero over $\overline{k}$.
 
 ## Two bounds
 
-Let $f_1, \dots, f_m \in k[x_1, \dots, x_n]$ have total degrees at most $d$ and no common zero in $\bar{k}^n$. In 1926 Hermann proved that there is a certificate with
+Let $f_1, \dots, f_m \in k[x_1, \dots, x_n]$ have total degrees at most $d$ and no common zero in $\overline{k}^n$. In 1926 Hermann proved that there is a certificate with
 $$ \deg(g_i f_i) \leq 2 (2d)^{2^{n-1}} \quad \text{for all } i $$ {#eq:nlst-hermann}
 [@hermann1926]. The bound is doubly exponential in $n$. Kollár proved in 1988 that there is always a certificate with
 $$ \deg(g_i f_i) \leq \max(3, d)^n $$ {#eq:nlst-kollar}

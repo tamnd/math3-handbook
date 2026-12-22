@@ -30,23 +30,23 @@ Points and maximal ideals of $k[x, y]$ for an algebraically closed field $k$. Ea
 
 ## Other fields
 
-For a field $k$ that is not algebraically closed, zeros appear in the algebraic closure $\bar{k}$ (A5, @thm:aclo-existence).
+For a field $k$ that is not algebraically closed, zeros appear in the algebraic closure $\overline{k}$ (A5, @thm:aclo-existence).
 
 ::: corollary cor:nlst-any-field (Zeros over the algebraic closure)
-Let $k$ be any field, $\bar{k}$ an algebraic closure of $k$, and $P = k[x_1, \dots, x_n]$.
+Let $k$ be any field, $\overline{k}$ an algebraic closure of $k$, and $P = k[x_1, \dots, x_n]$.
 
-1. Every maximal ideal of $P$ is the set of all $f \in P$ with $f(a) = 0$, for some point $a \in \bar{k}^n$.
-2. Every proper ideal of $P$ has a zero in $\bar{k}^n$.
-3. If $f_1, \dots, f_m \in P$ have no common zero in $\bar{k}^n$, then $1 = g_1 f_1 + \dots + g_m f_m$ with $g_i \in P$.
+1. Every maximal ideal of $P$ is the set of all $f \in P$ with $f(a) = 0$, for some point $a \in \overline{k}^n$.
+2. Every proper ideal of $P$ has a zero in $\overline{k}^n$.
+3. If $f_1, \dots, f_m \in P$ have no common zero in $\overline{k}^n$, then $1 = g_1 f_1 + \dots + g_m f_m$ with $g_i \in P$.
 :::
 
 ::: proof
-1. Let $\mathfrak{m}$ be maximal. By @prop:nlst-residue-fields, $P/\mathfrak{m}$ is a finite extension of $k$. By A5, @thm:aclo-uniqueness, there is a homomorphism $\tau : P/\mathfrak{m} \to \bar{k}$ over $k$. Let $a_i$ be the image under $\tau$ of the class of $x_i$. Then $f(a_1, \dots, a_n)$ is the image of the class of $f$. As $\tau$ is injective, it is $0$ exactly when $f \in \mathfrak{m}$.
+1. Let $\mathfrak{m}$ be maximal. By @prop:nlst-residue-fields, $P/\mathfrak{m}$ is a finite extension of $k$. By A5, @thm:aclo-uniqueness, there is a homomorphism $\tau : P/\mathfrak{m} \to \overline{k}$ over $k$. Let $a_i$ be the image under $\tau$ of the class of $x_i$. Then $f(a_1, \dots, a_n)$ is the image of the class of $f$. As $\tau$ is injective, it is $0$ exactly when $f \in \mathfrak{m}$.
 2. A proper ideal lies in a maximal ideal, so part 1 gives a zero.
 3. By part 2 the ideal $(f_1, \dots, f_m)$ of $P$ is not proper.
 :::
 
-Part 3 has its coefficients in $k$, although the zeros are looked for in $\bar{k}$. If rational polynomials have no common complex zero, they have a certificate with rational coefficients.
+Part 3 has its coefficients in $k$, although the zeros are looked for in $\overline{k}$. If rational polynomials have no common complex zero, they have a certificate with rational coefficients.
 
 ::: example ex:nlst-real-plane (The maximal ideals of $\mathbb{R}[x, y]$)
 By the corollary, a maximal ideal $\mathfrak{m}$ of $\mathbb{R}[x, y]$ is the set of the real polynomials that vanish at a point $a \in \mathbb{C}^2$. A real polynomial that vanishes at $a$ also vanishes at the conjugate point $\bar{a}$. So $a$ and $\bar{a}$ give the same ideal.
@@ -84,7 +84,7 @@ return a, b, true
 ```
 :::
 
-The tests in `examples/A7/nullstellensatz` find $a = -1$ and $b = y$ for $xy - 1$ and $x$ with $N = 1$, which is @eq:nlst-first-certificate, and nothing with $N = 0$. By part 3 of the corollary the search ends for every pair without a common zero in $\bar{\mathbb{Q}}^n$. For a pair with a common zero it would run forever, unless a bound for $N$ is known. @sec:nlst-effective returns to this.
+The tests in `examples/A7/nullstellensatz` find $a = -1$ and $b = y$ for $xy - 1$ and $x$ with $N = 1$, which is @eq:nlst-first-certificate, and nothing with $N = 0$. By part 3 of the corollary the search ends for every pair without a common zero in $\overline{\mathbb{Q}}^n$. For a pair with a common zero it would run forever, unless a bound for $N$ is known. @sec:nlst-effective returns to this.
 
 ::: check chk:nlst-weak
 1. Which point of $\mathbb{C}^2$ belongs to the maximal ideal $(x + y - 3, x - y - 1)$ of $\mathbb{C}[x, y]$?

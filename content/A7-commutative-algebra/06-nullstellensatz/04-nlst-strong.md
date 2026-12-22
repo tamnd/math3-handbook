@@ -46,7 +46,7 @@ In other words, if $f$ vanishes at every common zero of $J$, then $f^N \in J$ fo
 One inclusion is @eq:nlst-easy-inclusion. Let $f \in I(V(J))$. Suppose that $(a, c) \in k^n \times k$ is a zero of the ideal $(J, 1 - tf)$ of $P[t]$. Then $a \in V(J)$, so $f(a) = 0$, and $1 - c f(a) = 1 \neq 0$, a contradiction. So this ideal has no zero in $k^{n+1}$. By part 2 of @thm:nlst-weak it contains $1$. By @lem:nlst-rabinowitsch, $f \in \operatorname{rad}(J)$.
 :::
 
-The theorem fails over $\mathbb{R}$. For $J = (x^2 + y^2 + 1)$ we have $V(J) = \emptyset$ and $I(V(J)) = \mathbb{R}[x, y]$, while $J$ is proper, and so is its radical. For any field $k$ the theorem holds in a changed form. If $f \in P$ vanishes at every zero of $J$ in $\bar{k}^n$, then $f \in \operatorname{rad}(J)$. The proof is the same, with part 2 of @cor:nlst-any-field in place of @thm:nlst-weak.
+The theorem fails over $\mathbb{R}$. For $J = (x^2 + y^2 + 1)$ we have $V(J) = \emptyset$ and $I(V(J)) = \mathbb{R}[x, y]$, while $J$ is proper, and so is its radical. For any field $k$ the theorem holds in a changed form. If $f \in P$ vanishes at every zero of $J$ in $\overline{k}^n$, then $f \in \operatorname{rad}(J)$. The proof is the same, with part 2 of @cor:nlst-any-field in place of @thm:nlst-weak.
 
 Compare this with @cor:prsp-radical-primes, which says that $\operatorname{rad}(J)$ is the intersection of all primes that contain $J$. The Nullstellensatz says that for an ideal of $P$ the maximal ideals $\mathfrak{m}_a$ with $a \in V(J)$ are enough.
 

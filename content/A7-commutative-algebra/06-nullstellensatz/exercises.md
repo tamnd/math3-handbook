@@ -99,7 +99,7 @@ Let $d \geq 2$, and let $f_1 = x^d$, $f_2 = x z^{d-1} - y^d$, $f_3 = 1 - y z^{d-
 Hilbert proved his theorem by eliminating one variable after another, with resultants. This exercise proves part 2 of @thm:nlst-weak in that way. It uses neither Zariski's lemma nor integral extensions. Let $k$ be algebraically closed, $P = k[x_1, \dots, x_n]$ and $P' = k[x_1, \dots, x_{n-1}]$. Let $J \neq (0)$ be a proper ideal of $P$, and assume the statement for $P'$.
 
 1. Show that we may assume that $J$ contains a polynomial $g$ that is monic in $x_n$, of degree $e \geq 1$ in $x_n$. Show that $J' = J \cap P'$ has a zero $a' \in k^{n-1}$.
-2. Let $f \in J$, written as $f = f_0 + f_1 x_n + \dots + f_s x_n^s$ with $f_i \in P'$ and $s \geq 1$. Let $R \in P'$ be the determinant of the Sylvester matrix of $f$ and $g$ as polynomials in $x_n$ (A5, @def:splf-resultant). Show that $R \in J'$, by adding multiples of the other columns to the last one.
+2. Let $f \in J$, written as $f = f_0 + f_1 x_n + \dots + f_s x_n^s$ with $f_i \in P'$ and $s \geq 1$, where $f_s = 0$ is allowed. Let $R \in P'$ be the determinant of the Sylvester matrix of $f$ and $g$ as polynomials in $x_n$ of degrees $s$ and $e$ (A5, @sec:splf-symmetric). Show that $R \in J'$, by adding multiples of the other columns to the last one.
 3. Suppose that $f(a', x_n) = 1$ as a polynomial in $x_n$. Show that $R(a') = \pm 1$, a contradiction.
 4. Deduce that the polynomials $f(a', x_n)$ with $f \in J$ form a proper ideal of $k[x_n]$, and that $J$ has a zero.
 :::

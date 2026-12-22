@@ -45,8 +45,8 @@ Input: a nonzero $f \in \mathbb{Q}[x_1, \dots, x_n]$ of total degree $e$. Output
 e := f.Degree()
 c := make([]int64, n-1)
 for {
-	g := f.Substitute(c)      // x_i -> x_i + c_i x_n for i < n
-	if g.Lead(e).Sign() != 0 { // the coefficient of x_n^e, equal to f_e(c, 1)
+	g := f.Substitute(c)          // x_i -> x_i + c_i x_n for i < n
+	if g.Lead(n, e).Sign() != 0 { // the coefficient of x_n^e, equal to f_e(c, 1)
 		return c, g
 	}
 	next(c, int64(e)) // the next vector with entries 0, 1, ..., e
