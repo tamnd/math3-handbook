@@ -45,7 +45,13 @@ func TestDescentTimes(t *testing.T) {
 	near(t, "line", lineTime(math.Pi, 2, 2000), 1.18904, 5e-6)
 	near(t, "line formula", math.Sqrt((math.Pi*math.Pi+4)/g), 1.18904, 5e-6)
 	near(t, "cycloid formula", math.Pi/math.Sqrt(g), 1.00303, 5e-6)
-	near(t, "cycloid", cycloidTime(1, 1e-9, math.Pi, 2000), 1.00303, 5e-6)
+	// The cycloid with the parameter th = pi sqrt(s), so y'(0) = pi^2/2 > 0.
+	near(t, "cycloid", DescentTime(
+		func(s float64) float64 {
+			return (1 - math.Cos(math.Pi*math.Sqrt(s))) * math.Pi / (2 * math.Sqrt(s))
+		},
+		func(s float64) float64 { return math.Sin(math.Pi*math.Sqrt(s)) * math.Pi / (2 * math.Sqrt(s)) },
+		func(s float64) float64 { return 1 - math.Cos(math.Pi*math.Sqrt(s)) }, g, 2000), 1.00303, 5e-6)
 	near(t, "ratio", 1.18904/1.00303, 1.185, 5e-4)
 	// Circular arc with a vertical tangent at the start, center (R, 0).
 	R := (math.Pi*math.Pi + 4) / (2 * math.Pi)
@@ -259,4 +265,42 @@ func TestJacobiKepler(t *testing.T) {
 func TestIsoperimetric(t *testing.T) {
 	near(t, "half disk", math.Pi/2, 1.570796, 5e-7)
 	near(t, "rectangle", math.Pi*math.Pi/8, 1.233701, 5e-7)
+}
+
+func TestNotStationary(t *testing.T) {
+	// S(t + s t(1-t)) = 1/3 - s/12 + 3 s^2/20 for the oscillator on [0, 1].
+	act := func(s float64) float64 {
+		return integral(func(x float64) float64 {
+			d, q := 1+s*(1-2*x), x+s*x*(1-x)
+			return (d*d - q*q) / 2
+		}, 0, 1)
+	}
+	for _, s := range []float64{-1, 0, 5.0 / 18, 1} {
+		near(t, "S(s)", act(s), 1.0/3-s/12+3*s*s/20, 1e-8)
+	}
+	near(t, "least", act(5.0/18), 0.321759, 5e-7)
+	near(t, "least formula", 1.0/3-5.0/432, 0.321759, 5e-7)
+}
+
+func TestChecks(t *testing.T) {
+	th, r := CycloidArc(math.Pi/2-1, 1)
+	near(t, "quarter th", th, math.Pi/2, 1e-9)
+	near(t, "quarter time", th*math.Sqrt(r/g), 0.501517, 5e-7)
+	h := func(x float64) float64 {
+		s, c := math.Sincos(math.Pi * x / 2)
+		return math.Pi*math.Pi/4*c*c - s*s
+	}
+	near(t, "I, k=2", integral(h, 0, 4), 2.934802, 5e-7)
+	near(t, "action, k=2", integral(h, 0, 4)/2, 1.467401, 5e-7)
+	near(t, "action, k=1", secondVariation(4)/2, -0.383150, 5e-7)
+	near(t, "critical angle", math.Asin(0.75)*180/math.Pi, 48.590, 5e-4)
+	near(t, "constraint", integral(func(x float64) float64 { return 6 * x * (1 - x) }, 0, 1), 1, 1e-8)
+}
+
+func TestErrorOrder(t *testing.T) {
+	for _, T := range []float64{1, 4} {
+		a, _, _, _ := oscillatorError(T, 10)
+		b, _, _, _ := oscillatorError(T, 200)
+		near(t, "ratio over 400", a/b/400, 1, 0.02)
+	}
 }

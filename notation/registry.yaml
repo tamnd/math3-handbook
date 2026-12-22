@@ -704,6 +704,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: C8/03-variational-principles
+        meaning: the functional of a Lagrangian, or the action, as in S(q)
       - scope: C3/13-preconditioning
         meaning: 'the Schur complement $B A^{-1} B^{\mathsf T}$'
       - scope: C3/03-lu-cholesky
@@ -2005,6 +2007,8 @@ symbols:
     concept: hypercube-graph
     volume: D1
     local:
+      - scope: C8/03-variational-principles
+        meaning: the part Q_E of the configuration space where U < E
       - meaning: the quadratic residue tournament on the residues modulo a prime p
         scope: D4/01-first-moment
   - latex: 'V(.)'
@@ -2480,6 +2484,8 @@ symbols:
     concept: euler-method
     volume: N1
     local:
+      - scope: C8/03-variational-principles
+        meaning: the variation field of a family of curves, or the step of a method
       - scope: C1/08-iterative-methods
         meaning: the mesh width 1/(m + 1) of the model problem on the unit square
       - scope: C1/10-one-step-methods
@@ -4283,6 +4289,8 @@ symbols:
     concept: bunch-kaufman-pivoting
     volume: C3
     local:
+      - scope: C8/03-variational-principles
+        meaning: the multiplier of an integral constraint
       - scope: A8/08-symmetric-group
         meaning: a partition of n, as lambda = (lambda_1, lambda_2, ...)
       - scope: C3/05-singular-value-decomposition
@@ -4439,6 +4447,8 @@ symbols:
     concept: fisher-information
     volume: P2
     local:
+      - scope: C8/03-variational-principles
+        meaning: the second variation of the action of the oscillator, as in I(h)
       - scope: A4/11-noetherian-rings
         meaning: the ideal of the polynomials that vanish at every point of a set X, as I(X)
       - meaning: the rate function of Cramér's theorem, the Legendre transform of \Lambda
@@ -6865,6 +6875,8 @@ symbols:
     concept: soft-thresholding
     volume: C4
     local:
+      - scope: C8/03-variational-principles
+        meaning: the discrete action S_h with the step h, or the reduced action S_0 of a curve
       - scope: A8/08-symmetric-group
         meaning: the Young subgroup S_lambda of the permutations that keep each block of the partition lambda
       - scope: N8
@@ -7474,6 +7486,8 @@ symbols:
     meaning: the probability 1 - p of a failure
     volume: P3
     local:
+      - scope: C8/03-variational-principles
+        meaning: a curve with values in R^n, or a chart of the configuration space
       - meaning: the variance of the state noise
         scope: P3/09-conditional-expectations
       - scope: T4/10-complex-multiplication
@@ -8181,6 +8195,9 @@ symbols:
     meaning: the mean anomaly n(t - t_0) of an elliptic orbit
     concept: kepler-equation
     volume: C8
+    local:
+      - scope: C8/03-variational-principles
+        meaning: the length of a closed curve or a rope, or half the distance of two rings
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
@@ -8330,3 +8347,12 @@ symbols:
     meaning: a linear code of length n, dimension k and minimum distance d over the field with q elements
     concept: linear-code
     volume: D5
+  # C8 Classical Mechanics, Chapter 3
+  - latex: '\delta S(.)[.]'
+    meaning: the first variation of a functional S at a curve q in the direction h, as delta S(q)[h]
+    concept: variation-fixed-ends
+    volume: C8
+  - latex: 'g_E'
+    meaning: the Jacobi metric 2(E - U) g of the energy E
+    concept: jacobi-metric
+    volume: C8

@@ -4243,3 +4243,75 @@
     vi: phương trình Kepler
   home: C8/01-newton-two-body/08-nwtn-kepler-equation
   prerequisites: [kepler-problem, newton-method]
+- id: brachistochrone
+  term:
+    en: brachistochrone
+    vi: đường đoản thời
+  forms:
+    en: [brachistochrones, brachistochrone problem, curve of fastest descent]
+    vi: [bài toán đường đoản thời, brachistochrone]
+  home: C8/03-variational-principles/01-varp-opening
+  prerequisites: [cycloid]
+- id: variation-fixed-ends
+  term:
+    en: variation with fixed ends
+    vi: biến phân với hai đầu cố định
+  forms:
+    en: [variations with fixed ends]
+    vi: [các biến phân với hai đầu cố định]
+  home: C8/03-variational-principles/02-varp-first-variation
+  prerequisites: [partial-derivative]
+- id: stationary-curve
+  term:
+    en: stationary curve
+    vi: đường cong dừng
+  forms:
+    en: [stationary curves, extremal, extremals]
+    vi: [các đường cong dừng]
+  home: C8/03-variational-principles/02-varp-first-variation
+  prerequisites: [variation-fixed-ends, critical-point]
+- id: euler-lagrange-equation
+  term:
+    en: Euler-Lagrange equation
+    vi: phương trình Euler-Lagrange
+  forms:
+    en: [Euler-Lagrange equations]
+    vi: [các phương trình Euler-Lagrange]
+  home: C8/03-variational-principles/03-varp-euler-lagrange
+  prerequisites: [stationary-curve]
+- id: action-functional
+  term:
+    en: action functional
+    vi: phiếm hàm tác dụng
+  forms:
+    en: [action integral]
+    vi: [tích phân tác dụng]
+  home: C8/03-variational-principles/04-varp-hamilton
+  prerequisites: [stationary-curve]
+- id: hamiltons-principle
+  term:
+    en: Hamilton's principle
+    vi: nguyên lý Hamilton
+  forms:
+    en: [principle of stationary action]
+    vi: [nguyên lý tác dụng dừng]
+  home: C8/03-variational-principles/04-varp-hamilton
+  prerequisites: [action-functional, euler-lagrange-equation]
+- id: jacobi-metric
+  term:
+    en: Jacobi metric
+    vi: mêtric Jacobi
+  forms:
+    en: [Jacobi metrics]
+    vi: [các mêtric Jacobi]
+  home: C8/03-variational-principles/06-varp-geodesics
+  prerequisites: [riemannian-metric, hamiltons-principle]
+- id: maupertuis-principle
+  term:
+    en: Maupertuis's principle
+    vi: nguyên lý Maupertuis
+  forms:
+    en: [principle of Maupertuis]
+    vi: [nguyên lý của Maupertuis]
+  home: C8/03-variational-principles/07-varp-maupertuis
+  prerequisites: [hamiltons-principle, first-integral]

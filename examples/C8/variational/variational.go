@@ -135,8 +135,8 @@ func DiscreteAction(U func(float64) float64, q []float64, h float64) float64 {
 	return s
 }
 
-// Shoot returns q(T) for q” = -U'(q), q(0) = qa, q'(0) = v, by n steps of the
-// classical Runge-Kutta method.
+// Shoot returns q(T) for the motion with the acceleration -dU(q), q(0) = qa and
+// the velocity v at 0, by n steps of the classical Runge-Kutta method.
 func Shoot(dU func(float64) float64, qa, v, T float64, n int) float64 {
 	h, q := T/float64(n), qa
 	for i := 0; i < n; i++ {

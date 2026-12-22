@@ -9,7 +9,7 @@ A function on $\mathbb{R}^n$ has derivatives in directions. A functional has a c
 ::: definition def:varp-functional (Functional of a Lagrangian)
 Let $W \subseteq \mathbb{R}^n \times \mathbb{R}^n \times \mathbb{R}$ be open. Let $L(q, v, t)$ be a continuous function on $W$ with continuous partial derivatives $L_{q^i}$ and $L_{v^i}$. For a $C^1$ curve $q \colon [a, b] \to \mathbb{R}^n$ with $(q(t), q'(t), t) \in W$ for all $t$, let
 $$ S(q) = \int_a^b L(q(t), q'(t), t) \, dt . $$ {#eq:varp-functional}
-We call $S$ the **functional** of the Lagrangian $L$, and we call these curves admissible.
+We call $S$ the [functional]{.idx} of the Lagrangian $L$, and we call these curves admissible.
 :::
 
 We write $L_q = (L_{q^1}, \dots, L_{q^n})$ and $L_v = (L_{v^1}, \dots, L_{v^n})$, and $L_q \cdot h = \sum_i L_{q^i} h^i$. As in Chapter 2, $q$ and $v$ are independent variables of $L$. We take the partial derivatives first and put $v = q'(t)$ after that.
