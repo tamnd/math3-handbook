@@ -10082,71 +10082,6 @@
   home: N9/10-conservation-laws/09-pcs-godunov
   prerequisites: [riemann-problem, upwind-scheme]
   mathlib: none
-# N11 Elliptic Equations, Chapter 2
-- id: sobolev-exponent
-  term:
-    en: Sobolev exponent
-    vi: số mũ Sobolev
-  forms:
-    en: [Sobolev exponents]
-    vi: [các số mũ Sobolev]
-  home: N11/02-sobolev-embeddings/01-esm-opening
-  prerequisites: [lp-space]
-  mathlib: none
-- id: loomis-whitney-inequality
-  term:
-    en: Loomis-Whitney inequality
-    vi: bất đẳng thức Loomis-Whitney
-  home: N11/02-sobolev-embeddings/02-esm-sobolev
-  prerequisites: [lp-space]
-  mathlib: MeasureTheory.lintegral_mul_prod_lintegral_pow_le
-- id: gagliardo-nirenberg-sobolev-inequality
-  term:
-    en: Gagliardo-Nirenberg-Sobolev inequality
-    vi: bất đẳng thức Gagliardo-Nirenberg-Sobolev
-  forms:
-    en: ["Sobolev's inequality"]
-    vi: [bất đẳng thức Sobolev]
-  home: N11/02-sobolev-embeddings/02-esm-sobolev
-  prerequisites: [sobolev-exponent, loomis-whitney-inequality]
-  mathlib: MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq
-- id: riesz-potential
-  term:
-    en: Riesz potential
-    vi: thế vị Riesz
-  forms:
-    en: [Riesz potentials]
-    vi: [các thế vị Riesz]
-  home: N11/02-sobolev-embeddings/03-esm-morrey
-  prerequisites: [lp-space]
-  mathlib: none
-- id: morrey-inequality
-  term:
-    en: Morrey's inequality
-    vi: bất đẳng thức Morrey
-  home: N11/02-sobolev-embeddings/03-esm-morrey
-  prerequisites: [riesz-potential, holder-continuous]
-  mathlib: none
-- id: rellich-kondrachov-theorem
-  term:
-    en: Rellich-Kondrachov theorem
-    vi: định lý Rellich-Kondrachov
-  home: N11/02-sobolev-embeddings/05-esm-compactness
-  prerequisites: [gagliardo-nirenberg-sobolev-inequality, morrey-inequality, compact-operator]
-  mathlib: none
-- id: poincare-wirtinger-inequality
-  term:
-    en: Poincaré-Wirtinger inequality
-    vi: bất đẳng thức Poincaré-Wirtinger
-  home: N11/02-sobolev-embeddings/06-esm-poincare
-  prerequisites: [rellich-kondrachov-theorem]
-  mathlib: none
-- id: trudinger-inequality
-  term:
-    en: Trudinger's inequality
-    vi: bất đẳng thức Trudinger
-  home: N11/02-sobolev-embeddings/07-esm-limit
-  prerequisites: [riesz-potential]
 - id: weak-derivative
   term:
     en: weak derivative
@@ -10233,4 +10168,70 @@
     vi: [các vết trên biên]
   home: N11/01-sobolev-spaces/07-esb-traces
   prerequisites: [trace-operator]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 2
+- id: sobolev-exponent
+  term:
+    en: Sobolev exponent
+    vi: số mũ Sobolev
+  forms:
+    en: [Sobolev exponents]
+    vi: [các số mũ Sobolev]
+  home: N11/02-sobolev-embeddings/01-esm-opening
+  prerequisites: [lp-space]
+  mathlib: none
+- id: loomis-whitney-inequality
+  term:
+    en: Loomis-Whitney inequality
+    vi: bất đẳng thức Loomis-Whitney
+  home: N11/02-sobolev-embeddings/02-esm-sobolev
+  prerequisites: [lp-space]
+  mathlib: MeasureTheory.lintegral_mul_prod_lintegral_pow_le
+- id: gagliardo-nirenberg-sobolev-inequality
+  term:
+    en: Gagliardo-Nirenberg-Sobolev inequality
+    vi: bất đẳng thức Gagliardo-Nirenberg-Sobolev
+  forms:
+    en: ["Sobolev's inequality"]
+    vi: [bất đẳng thức Sobolev]
+  home: N11/02-sobolev-embeddings/02-esm-sobolev
+  prerequisites: [sobolev-exponent, loomis-whitney-inequality]
+  mathlib: MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq
+- id: riesz-potential
+  term:
+    en: Riesz potential
+    vi: thế vị Riesz
+  forms:
+    en: [Riesz potentials]
+    vi: [các thế vị Riesz]
+  home: N11/02-sobolev-embeddings/03-esm-morrey
+  prerequisites: [lp-space]
+  mathlib: none
+- id: morrey-inequality
+  term:
+    en: Morrey's inequality
+    vi: bất đẳng thức Morrey
+  home: N11/02-sobolev-embeddings/03-esm-morrey
+  prerequisites: [riesz-potential, holder-continuous]
+  mathlib: none
+- id: rellich-kondrachov-theorem
+  term:
+    en: Rellich-Kondrachov theorem
+    vi: định lý Rellich-Kondrachov
+  home: N11/02-sobolev-embeddings/05-esm-compactness
+  prerequisites: [gagliardo-nirenberg-sobolev-inequality, morrey-inequality, compact-operator]
+  mathlib: none
+- id: poincare-wirtinger-inequality
+  term:
+    en: Poincaré-Wirtinger inequality
+    vi: bất đẳng thức Poincaré-Wirtinger
+  home: N11/02-sobolev-embeddings/06-esm-poincare
+  prerequisites: [rellich-kondrachov-theorem]
+  mathlib: none
+- id: trudinger-inequality
+  term:
+    en: Trudinger's inequality
+    vi: bất đẳng thức Trudinger
+  home: N11/02-sobolev-embeddings/07-esm-limit
+  prerequisites: [riesz-potential]
   mathlib: none

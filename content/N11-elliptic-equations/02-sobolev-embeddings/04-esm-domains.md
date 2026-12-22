@@ -46,6 +46,8 @@ with a bound for the norm. After $l$ steps the exponent is $q_l$ with $\frac{1}{
 | $kp = n$ | $L^q$ for all $q < \infty$ | $W^{1,3} \subset L^q$, $W^{3,1} \subset L^q$ | no, see @sec:esm-limit |
 | $kp > n$ | $C^{0, 1 - n/p}$ | $H^2 \subset C^{0,1/2}$, $H^3 \subset C^{1,1/2}$ | yes, by @ex:esm-morrey-sharp |
 
+In the middle row the case $p = 1$, $k = n$ is special. A test function $u$ on $\mathbb{R}^n$ is at $x$ the integral of $\partial_1 \cdots \partial_n u$ over the points $y$ with $y_i < x_i$ for all $i$. So the functions in $W^{n,1}(\mathbb{R}^n)$ are bounded.
+
 One picture holds the whole theorem. Each space $W^{k,p}$ is a point with the coordinates $\frac1p$ and $k$, as in @fig:esm-map. A step @eq:esm-step moves the point down by $1$ and to the left by $\frac1n$, parallel to the line $k = \frac np$. The number $k - \frac np$ stays the same. It is the exponent of $r$ in the norm of the derivatives of order $k$ of $u(rx)$.
 
 ::: figure fig:esm-map {fig=n11-esm-map width=0.75}

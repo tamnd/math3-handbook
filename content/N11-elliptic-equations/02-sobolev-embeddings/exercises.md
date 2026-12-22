@@ -15,7 +15,7 @@ Find all $q \ge 1$ with $H^1(\mathbb{R}^3) \subset L^q(\mathbb{R}^3)$. For each 
 :::
 
 ::: exercise exr:esm-interval {level=1}
-Find the best constant $C$ in $\lVert u - u_U \rVert_{L^2(U)} \le C \lVert u' \rVert_{L^2(U)}$ for $U = (0, L)$, and all functions with equality among the multiples of one function.
+Find the best constant $C$ in $\lVert u - u_U \rVert_{L^2(U)} \le C \lVert u' \rVert_{L^2(U)}$ for $U = (0, L)$, and a function that is not constant and gives equality.
 :::
 
 ::: exercise exr:esm-box {level=2}

@@ -11,7 +11,7 @@ The right side does not depend on $x_i$. So $|u|$ has $n$ bounds, and each of th
 For $x \in \mathbb{R}^n$ let $\hat x_i \in \mathbb{R}^{n-1}$ be the point $x$ without its coordinate $x_i$.
 
 ::: lemma lem:esm-loomis-whitney (Loomis-Whitney inequality)
-Let $n \ge 2$, and let $f_1, \dots, f_n \colon \mathbb{R}^{n-1} \to [0, \infty]$ be measurable. Then
+Let $n \ge 2$, and let $f_1, \dots, f_n \colon \mathbb{R}^{n-1} \to [0, \infty]$ be measurable. With the rule $0 \cdot \infty = 0$
 $$ \int_{\mathbb{R}^n} \prod_{i=1}^n f_i(\hat x_i) \, dx \le \prod_{i=1}^n \Big( \int_{\mathbb{R}^{n-1}} f_i^{\,n-1} \, dy \Big)^{1/(n-1)} . $$ {#eq:esm-loomis-whitney}
 This is the **Loomis-Whitney inequality**.
 :::

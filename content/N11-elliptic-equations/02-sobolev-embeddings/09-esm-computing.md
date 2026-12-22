@@ -43,7 +43,7 @@ The quotient is not sensitive: four of the seven other functions come within $10
 
 ## The constant of a domain with a corridor
 
-For $p = 2$ the best constant in @thm:esm-poincare-wirtinger is $\lambda^{-1/2}$, where $\lambda$ is the least value of $\int |\nabla u|^2 / \int u^2$ over functions with mean $0$. We replace $U$ by a set of square cells of side $h$, and $u$ by one value for each cell. The energy is the sum of the squares $(u_a - u_b)^2$ over all pairs of cells with a common side. So the boundary has no influence, and no condition is imposed there.
+For $p = 2$ the best constant in @thm:esm-poincare-wirtinger is $\lambda^{-1/2}$, where $\lambda$ is the least value of $\int |\nabla u|^2 / \int u^2$ over functions with mean $0$. We replace $U$ by a set of square cells of side $h$, and $u$ by one value for each cell. The energy is the sum of the squares $(u_a - u_b)^2$ over all pairs of cells with a common side. No pair crosses the boundary, so no condition is imposed there.
 
 ::: algorithm alg:esm-dumbbell (The constant of a domain made of cells)
 Input: the cells, with the list of the neighbors of each cell. Output: the least eigenvalue $\lambda > 0$ of $(Lv)_a = h^{-2} \sum_{b \sim a} (v_a - v_b)$, where $b$ runs through the neighbors of $a$, and an eigenvector. Start with the coordinate $x_1$ of the cells. Repeat: subtract the mean, divide by the norm, and solve $Lw = v$ with the mean of $w$ equal to $0$ by conjugate gradients.

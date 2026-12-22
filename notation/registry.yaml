@@ -2454,6 +2454,9 @@ symbols:
     meaning: the complete bipartite graph with sides of p and q vertices, as K_{p,q}
     concept: complete-bipartite-graph
     volume: D1
+    local:
+      - scope: N11/02-sobolev-embeddings
+        meaning: the constant in the Sobolev inequality of this chapter, as K_{n,p}
   - latex: 'K_{.}'
     meaning: the complete graph on n vertices, as K_n
     concept: complete-graph
@@ -8245,6 +8248,8 @@ symbols:
         meaning: the Poisson modification of a subharmonic function u in a closed coordinate disc B, as u_B
       - scope: P4/13-donsker
         meaning: 'the probability that the simple walk is at 0 at the time 2k, as u_{2k}'
+      - scope: N11
+        meaning: the mean of u over the set E, as u_E
   # C4 Optimization, Chapter 11
   - latex: '\sigma^2(.)'
     meaning: the variance sigma^2(x) of the stochastic gradient at x

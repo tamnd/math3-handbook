@@ -29,7 +29,7 @@ $C = \frac L\pi$, from @eq:esm-wirtinger by the substitution $x \to \frac{\pi x}
 :::
 
 ::: answer chk:esm-limit
-The power $\frac32$. For $n \to \infty$ the power $\frac{n}{n-1}$ tends to $1$, so not much more than the integrability of $e^{c|u|}$ is left.
+The power $\frac32$. For $n \to \infty$ the power $\frac{n}{n-1}$ tends to $1$.
 :::
 
 ::: answer chk:esm-best-constant
@@ -55,7 +55,7 @@ For $2 \le q \le 6$, by @thm:esm-sobolev and @eq:esm-between.
 
 *$q < 2$.* Let $u = (1 + |x|^2)^{-a}$ with $\frac34 < a \le \frac{3}{2q}$. Then $u^2 \le |x|^{-4a}$ with $4a > 3$, so $u \in L^2$, and the gradient decays even faster. But $u^q$ has the size $|x|^{-2aq}$ for large $|x|$ with $2aq \le 3$, so $u \notin L^q$.
 
-*$q > 6$.* Let $u = \chi(x) |x|^{-a}$ with a cutoff function $\chi$ that is $1$ near $0$ and $\frac3q \le a < \frac12$. By @prop:esb-powers and @lem:esb-leibniz $u \in H^1(\mathbb{R}^3)$, and $aq \ge 3$ gives $u \notin L^q$.
+*$q > 6$.* Let $u = \chi(x) |x|^{-a}$ with a cutoff function $\chi$ that is $1$ near $0$ and $\frac3q \le a < \frac12$ and $a > 0$. By @prop:esb-powers and @lem:esb-leibniz $u \in H^1(\mathbb{R}^3)$, and $aq \ge 3$ gives $u \notin L^q$.
 :::
 
 ::: solution exr:esm-interval

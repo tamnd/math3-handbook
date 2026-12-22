@@ -6,7 +6,7 @@ title: The best constant
 
 The constant $K_{n,p}$ of @thm:esm-sobolev came from the proof. The best constant does not depend on a proof. For $n \ge 3$ and $p = 2$ it is
 $$ S_n = \sup_{u} \frac{\lVert u \rVert_{L^{2^*}(\mathbb{R}^n)}}{\lVert \nabla u \rVert_{L^2(\mathbb{R}^n)}} = \frac{1}{\sqrt{\pi n (n - 2)}} \Big( \frac{\Gamma(n)}{\Gamma(n/2)} \Big)^{1/n} , $$ {#eq:esm-best-constant}
-where $u$ runs through all test functions that are not $0$. The value was found by Aubin and by Talenti [@aubin1976; @talenti1976]. We state it without a proof. The supremum is attained, though not by a test function, but by the functions
+where $u$ runs through all test functions that are not $0$. The value was found by Aubin and by Talenti [@aubin1976; @talenti1976]. We state it without a proof. No test function attains it. The inequality with $S_n$ holds for all $u \in L^{2^*}(\mathbb{R}^n)$ with $\nabla u \in L^2(\mathbb{R}^n)$. Among these, apart from $u = 0$, equality holds exactly for the functions
 $$ u(x) = a \, \big( 1 + b^2 |x - x_0|^2 \big)^{-(n-2)/2} , \qquad a \ne 0 , \ b > 0 , \ x_0 \in \mathbb{R}^n . $$ {#eq:esm-extremals}
 These are the *extremal functions*. Up to constant factors they are the translates and the scaled copies of one bubble. The quotient does not change under scaling. So one extremal function gives a whole family that concentrates at a point, and we see again why the embedding into $L^{2^*}$ is not compact.
 
@@ -26,7 +26,7 @@ The function $u$ is not in $L^2(\mathbb{R}^3)$, so it is not in $H^1(\mathbb{R}^
 (a) The functions $u_a(x) = (1 + |x|^2)^{-a}$ in $\mathbb{R}^3$ as functions of $r = |x|$, for $a = 0.3$, $0.5$ and $1.5$. (b) The quotient $\lVert u_a \rVert_{L^6} / \lVert \nabla u_a \rVert_{L^2}$ as a function of $a$. For $a \le \frac14$ both norms are infinite. The maximum $0.42726$ is at $a = \frac12$, and the dashed line marks the best constant.
 :::
 
-The extremal functions are never $0$. So on a bounded $U$ the inequality $\lVert u \rVert_{L^{2^*}} \le S_n \lVert \nabla u \rVert_{L^2}$ in $H_0^1(U)$ has the same best constant, since we can scale a test function until it fits into $U$. But no function in $H_0^1(U)$ gives equality.
+The extremal functions are never $0$. So on a bounded $U$ the inequality $\lVert u \rVert_{L^{2^*}} \le S_n \lVert \nabla u \rVert_{L^2}$ in $H_0^1(U)$ has the same best constant, since we can scale a test function until it fits into $U$. But no function $u \ne 0$ in $H_0^1(U)$ gives equality: extended by $0$ it would be one of the functions @eq:esm-extremals, and these are never $0$.
 
 ## The case of one: volume and surface
 

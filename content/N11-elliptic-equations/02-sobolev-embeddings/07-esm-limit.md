@@ -63,5 +63,5 @@ The part of the unit disc where $u > t$, on a logarithmic scale, for functions w
 The functions $w_k$ of the figure show two limits. A larger power of $|u|$ than $\frac{n}{n-1}$ is not possible (@exr:esm-trudinger-sharp). And in the plane the constant $c$ cannot be larger than $4\pi$. Moser proved that $c = 4\pi$ is allowed, and he found the best constant for every $n$ [@moser1971].
 
 ::: check chk:esm-limit
-Which power of $|u|$ stands in the exponent for $n = 3$? What does the theorem become for $n \to \infty$?
+Which power of $|u|$ stands in the exponent for $n = 3$? What happens to this power for $n \to \infty$?
 :::

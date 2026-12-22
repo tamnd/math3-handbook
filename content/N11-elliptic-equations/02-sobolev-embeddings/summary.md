@@ -21,5 +21,5 @@ title: Summary
 | $I_1 f$ | the Riesz potential of order 1 of f | @sec:esm-morrey |
 | $[u]_\gamma$ | the Hölder seminorm of u with the exponent gamma | @sec:esm-morrey |
 | $C^{m,\gamma}(\bar U)$ | the functions with m derivatives, those of order m Hölder continuous | @sec:esm-morrey |
-| $u_E$ | the mean of u over the set E | @sec:esm-poincare |
+| $u_E$ | the mean of u over the set E | @sec:esm-morrey |
 | $S_n$ | the best constant in the Sobolev inequality for p = 2 | @sec:esm-best-constant |

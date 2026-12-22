@@ -43,7 +43,7 @@ $$ C^2 \ge \frac{2 + w/3}{4 w} > \frac{1}{2w} . $$ {#eq:esm-dumbbell}
 The constant tends to $\infty$ for $w \to 0$, although the diameter and the area of $U_w$ stay bounded. Heat needs a long time to pass from one room to the other.
 :::
 
-So a constant that depends only on the diameter is not possible for all domains. On convex sets it is: @exr:esm-convex finds $C = 2^{n/p} d$, and the best constant for $p = 2$ is $\frac d\pi$ [@payneweinberger1960]. On balls we know how $C$ depends on the radius, and we can even raise the exponent on the left side.
+So a constant that depends only on the diameter is not possible for all domains. On convex sets it is: @exr:esm-convex finds $C = 2^{n/p} d$. For $p = 2$ the best constant that depends only on $d$ is $\frac d\pi$ [@payneweinberger1960; @bebendorf2003]. On balls we know how $C$ depends on the radius, and we can even raise the exponent on the left side.
 
 ::: corollary cor:esm-sobolev-poincare (Sobolev-Poincaré inequality on balls)
 Let $1 \le p < n$. There is a constant $C$ that depends only on $n$ and $p$, such that for each ball $B = B_r(x_0)$ and all $u \in W^{1,p}(B)$

@@ -4,13 +4,13 @@ title: Notes
 
 ## History
 
-Inequalities between a function with mean $0$ and its gradient go back to Poincaré's work on eigenvalues in the 1890s. The inequality for periodic functions carries the name of Wirtinger.
+Inequalities between a function with mean $0$ and its gradient go back to Poincaré's work on eigenvalues in the 1890s. The inequality for periodic functions carries the name of Wirtinger. Payne and Weinberger found the constant $\frac d\pi$ for convex sets [@payneweinberger1960]. Their proof has a gap for $n \ge 3$, which Bebendorf closed in 2003 [@bebendorf2003].
 
-Rellich proved in 1930 that a bounded sequence in $H^1$ has a subsequence that converges in $L^2$ [@rellich1930]. Sobolev found the exponent $p^*$ in 1938 [@sobolev1938]. He wrote $u$ as a potential of its gradient, and this method works for $p > 1$. Kondrachov extended the compactness to all exponents below $p^*$ in 1945 [@kondrachov1945]. In 1938 Morrey showed that solutions of nonlinear elliptic equations in the plane are Hölder continuous [@morrey1938].
+Rellich proved in 1930 that on a bounded domain with a good boundary a bounded sequence in $H^1$ has a subsequence that converges in $L^2$ [@rellich1930]. Sobolev found the exponent $p^*$ in 1938 [@sobolev1938]. He wrote $u$ as a potential of its gradient, and this method works for $p > 1$. Kondrachov extended the compactness to all exponents below $p^*$ in 1945 [@kondrachov1945]. In 1938 Morrey showed that solutions of nonlinear elliptic equations in the plane are Hölder continuous [@morrey1938].
 
 The proof by integration along lines came twenty years later. Gagliardo and Nirenberg found it independently, and it includes $p = 1$ [@gagliardo1958; @nirenberg1959]. The geometric lemma behind it is from a paper of two pages by Loomis and Whitney [@loomiswhitney1949].
 
-Trudinger proved the inequality for $p = n$ in 1967 with the series of the exponential function [@trudinger1967], and Moser found the best constant in the exponent [@moser1971]. The best constants for $1 < p < n$ are due to Aubin and Talenti [@aubin1976; @talenti1976].
+Trudinger proved the inequality for $p = n$ in 1967 with the series of the exponential function [@trudinger1967]. Yudovich had published an inequality of this type in 1961 [@yudovich1961]. Moser found the best constant in the exponent [@moser1971]. The best constants for $1 < p < n$ are due to Aubin and Talenti [@aubin1976; @talenti1976].
 
 ## Where it goes
 

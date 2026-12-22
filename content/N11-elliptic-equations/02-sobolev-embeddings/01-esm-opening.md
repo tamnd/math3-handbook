@@ -24,7 +24,7 @@ Let $1 \le p < n$. The **Sobolev exponent** of $p$ in the dimension $n$ is
 $$ p^* = \frac{np}{n - p} , \qquad\text{so that}\qquad \frac{1}{p^*} = \frac1p - \frac1n . $$ {#eq:esm-pstar}
 :::
 
-One derivative in $L^p$ is worth $\frac1n$ in the scale of the numbers $\frac1q$. The gain $p^* - p = \frac{p^2}{n - p}$ is large for $p$ near $n$ and small in high dimensions. @fig:esm-exponents shows $p^*$ in three dimensions.
+One derivative in $L^p$ is worth $\frac1n$ in the scale of the numbers $\frac1q$. The gain $p^* - p = \frac{p^2}{n - p}$ is large for $p$ near $n$ and small in high dimensions. @fig:esm-exponents shows $p^*$ for $n = 2$, $3$ and $4$.
 
 ::: figure fig:esm-exponents {fig=n11-esm-exponents width=0.8}
 The exponent $p^* = \frac{np}{n-p}$ as a function of $p$ for $n = 2, 3, 4$. Each curve starts at $(1, \frac{n}{n-1})$ and tends to $\infty$ at $p = n$. The marked points belong to $p = 2$: $2^* = 6$ for $n = 3$, and $2^* = 4$ for $n = 4$. For $n = 2$ and $p = 2$ there is no $p^*$. The dashed line is $q = p$.
