@@ -69,7 +69,7 @@ Loại thứ hai: $\sigma(j) \ne n$. Lấy $n$ ra khỏi chu trình của nó: �
 
 Chẳng hạn, $D_2 = 1 \cdot (0 + 1) = 1$, $D_3 = 2 \cdot (1 + 0) = 2$ và $D_4 = 3 \cdot (2 + 1) = 9$. Hệ thức truy hồi của D1 suy ra từ hệ thức này. Trừ $n D_{n-1}$ khỏi cả hai vế:
 $$ D_n - n D_{n-1} = -\bigl( D_{n-1} - (n - 1) D_{n-2} \bigr) . $$
-Vậy hiệu $D_n - n D_{n-1}$ đổi dấu ở mỗi bước và giữ nguyên độ lớn. Nó bắt đầu tại $D_1 - D_0 = -1$, nên $D_n = n D_{n-1} + (-1)^n$, chính là @prop:ie-derangement-step. Song ánh này cũng theo dõi được dấu của một hoán vị, và @exr:bij-even-derangements dùng nó để so sánh các hoán vị không điểm bất động chẵn và lẻ.
+Vậy hiệu $D_n - n D_{n-1}$ đổi dấu ở mỗi bước và giữ nguyên độ lớn. Nó bắt đầu tại $D_1 - D_0 = -1$, nên $D_n = n D_{n-1} + (-1)^n$, chính là @prop:ie-derangement-step. Song ánh này cũng theo dõi được dấu của một hoán vị, và @exr:bij-even-derangements dùng nó để so sánh số hoán vị chẵn và số hoán vị lẻ không có điểm bất động.
 
 ::: check chk:bij-involutions
 1. Kiểm tra đẳng thức của @ex:bij-partial-alternating với $n = 5$ và $m = 2$, và chỉ ra các tập không có bạn ghép.
