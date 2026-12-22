@@ -4,7 +4,7 @@ title: De Giorgi's counterexample
 
 ## An unbounded solution
 
-In Chapter 9 the coefficients were only bounded and measurable, and the solutions were continuous. De Giorgi's own proof is from 1957. Eleven years later he showed that nothing of this is true for systems.
+In Chapter 9 the coefficients were only bounded and measurable, and the solutions were continuous. De Giorgi's own proof is from 1957. Eleven years later he showed that this is false for systems in dimension $n \ge 3$.
 
 The idea is to couple the components as strongly as possible. For a field $u \colon B_1 \to \mathbb{R}^n$ we add to the energy $|\nabla u|^2$ the square of *one* number, a sum of the entries of $\nabla u$ with weights that depend on the direction of $x$.
 
@@ -35,7 +35,7 @@ $$ c^2 - \gamma (n - \gamma) = (n - 1)^2 (n - 2\gamma)^2 - \gamma (n - \gamma) .
 $$ \gamma (n - \gamma) \, \big( (2n - 2)^2 + 1 \big) = n^2 (n - 1)^2 . $$ {#eq:esy-dg-identity}
 The smaller root of this equation is the number in @eq:esy-dg-exponent. It is below $\frac n2$. It is above $1$ if $s$ is larger than $1 \cdot (n - 1)$, because $\gamma \mapsto \gamma (n - \gamma)$ increases on $[0, \frac n2]$. This means $n^2 (n - 1) > (2n - 2)^2 + 1$, or $(n - 1)(n - 2)^2 > 1$, and it is true for $n \ge 3$.
 
-*The point $0$.* By @eq:esy-dg-gradient $|\nabla u|^2 = r^{-2\gamma} \big( n - 1 + (1 - \gamma)^2 \big)$, and $2\gamma < n$. So $\nabla u$ is square integrable, and $u \in H^1(B_1; \mathbb{R}^n)$ by @prop:esb-powers for the components and their derivatives outside of $0$. If $\varphi \in C_c^\infty(B_1; \mathbb{R}^n)$ is $0$ near the point $0$, we integrate by parts and get $\int A \nabla u : \nabla \varphi \, dx = 0$. These $\varphi$ are dense in $H_0^1(B_1; \mathbb{R}^n)$ (@exr:esb-point-capacity), and the integral is continuous in $\varphi$.
+*The point $0$.* By @eq:esy-dg-gradient $|\nabla u|^2 = r^{-2\gamma} \big( n - 1 + (1 - \gamma)^2 \big)$, and $2\gamma < n$. So $\nabla u$ is square integrable, and $u \in H^1(B_1; \mathbb{R}^n)$ as in the proof of @prop:esb-powers: the integral over $\partial B_\varepsilon$ is at most $C \varepsilon^{n - \gamma}$. If $\varphi \in C_c^\infty(B_1; \mathbb{R}^n)$ is $0$ near the point $0$, we integrate by parts and get $\int A \nabla u : \nabla \varphi \, dx = 0$. These $\varphi$ are dense in $H_0^1(B_1; \mathbb{R}^n)$ (@exr:esb-point-capacity), and the integral is continuous in $\varphi$.
 
 Finally $|u(x)| = |x|^{1 - \gamma} \to \infty$ as $x \to 0$.
 :::
@@ -57,7 +57,7 @@ De Giorgi's solution $u = x \, |x|^{-\gamma}$ for $n = 3$. (a) The field on a pl
 :::
 
 ::: figure fig:esy-exponent {fig=n11-esy-exponent width=0.75}
-The exponent $\gamma$ of @eq:esy-dg-exponent for $n = 2, \dots, 8$. The upper line is $\frac n2$, the limit for finite energy. The lower line is $1$, the limit for bounded solutions. For $n = 2$ the point is below $1$.
+The exponent $\gamma$ of @eq:esy-dg-exponent for $n = 2, \dots, 8$. The upper line is $\frac n2$, the limit for finite energy. The lower line is $1$, the limit for bounded solutions.
 :::
 
 ## What the example says
@@ -73,10 +73,10 @@ The first sum is what we had for one equation. The second one contains the gradi
 :::
 
 ::: remark rem:esy-close (Coefficients close to a constant)
-Weak coupling does no harm. Let $a > 0$, $0 < \gamma < 1$, and let $|A(x) \xi - a \xi| \le \varepsilon a |\xi|$ for all $\xi$ and almost all $x$. If $\varepsilon$ is small, depending only on $n$, $N$ and $\gamma$, then every weak solution of $\operatorname{div}(A \nabla u) = 0$ is Hölder continuous with the exponent $\gamma$ on compact sets. For the proof compare $u$ with solutions for $a \nabla$, as in Step 1 of the proof of @thm:esy-linear, with $\varepsilon^2$ in place of $R_0^{2\gamma}$ and $b = n - 2 + 2\gamma$. Then use Poincaré's inequality and @thm:esc-campanato. So in every example like De Giorgi's the ratio $\frac{a_1}{a_0}$ is away from $1$.
+Weak coupling does no harm. Let $a > 0$, $0 < \gamma_0 < 1$, and let $|A(x) \xi - a \xi| \le \varepsilon a |\xi|$ for all $\xi$ and almost all $x$. If $\varepsilon$ is small, depending only on $n$, $N$ and $\gamma_0$, then every weak solution of $\operatorname{div}(A \nabla u) = 0$ is Hölder continuous with the exponent $\gamma_0$ on compact sets. For the proof compare $u$ with solutions for $a \nabla$, as in Step 1 of the proof of @thm:esy-linear, with $\varepsilon^2$ in place of $R_0^{2\gamma}$ and $b = n - 2 + 2\gamma_0$. Then use Poincaré's inequality and @thm:esc-campanato. So in every example like De Giorgi's the ratio $\frac{a_1}{a_0}$ is away from $1$.
 :::
 
-For $n = 2$ the formula gives $\gamma = 0.5528 < 1$. Then $|u| = |x|^{0.4472}$ is Hölder continuous. This is no accident, as we will see in @sec:esy-plane.
+For $n = 2$ the formula gives $\gamma < 1$, and the solution is Hölder continuous. This is no accident, as we will see in @sec:esy-plane.
 
 ::: check chk:esy-counterexample
 1. Verify @eq:esy-dg-identity for $n = 3$ and $\gamma = 1.1362$.

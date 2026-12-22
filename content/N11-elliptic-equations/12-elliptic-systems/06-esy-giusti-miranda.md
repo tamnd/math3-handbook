@@ -26,7 +26,7 @@ The field $u = \frac{x}{|x|}$. (a) On a plane through $0$: all arrows have the l
 ::: example ex:esy-hedgehog-energy (The energy of the hedgehog)
 Let $n = 3$. By @eq:esy-dg-gradient with $\gamma = 1$ we have $\nabla u = \frac1r (I - \omega \otimes \omega)$ and $|\nabla u|^2 = \frac{2}{r^2}$. So
 $$ \int_{B_r} |\nabla u|^2 \, dx = \int_0^r \frac{2}{s^2} \, 4\pi s^2 \, ds = 8\pi r . $$ {#eq:esy-hedgehog-energy}
-The energy in the ball $B_r$ goes to $0$, but only as fast as $r$. For a function with a bounded gradient it is at most $C r^3$. The quotient $\frac1r \int_{B_r} |\nabla u|^2 \, dx$ is $8\pi$ for all $r$.
+The energy in the ball $B_r$ goes to $0$, but only as fast as $r$. For a function with a bounded gradient it is at most $C r^3$.
 :::
 
 ## A singular point, not a singular theory

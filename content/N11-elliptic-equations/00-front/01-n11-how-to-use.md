@@ -13,7 +13,7 @@ The third plate is made of a million small pieces of different metals, in an ord
 The answer is the theorem of De Giorgi, Nash and Moser, the milestone of this book. The temperature is always continuous inside the plate. Away from the edge, its change over a short distance $d$ is at most a constant times $d^{\gamma}$. The exponent $\gamma > 0$ depends only on the dimension and on the numbers 1 and 4. The second plate shows that $\gamma$ can be no larger than $1/2$ here. @fig:n11-chapter-graph shows the twelve chapters of the book in five parts and how they depend on each other.
 
 ::: figure fig:n11-chapter-graph {fig=n11-front-chapter-graph width=0.95}
-The twelve chapters of this book, with short titles, in frames for the five parts. The shaded Chapters 1, 2, 3, 4 and 9 hold the proof of the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses chapters from which a path of arrows reaches it, and Chapter 8 uses all of Chapters 1 to 7. A chapter often uses only a few sections of a chapter that it uses, and the reading paths below take this into account. Only the arrows that no other path of arrows gives are drawn.
+The twelve chapters of this book, with short titles, in frames for the five parts. The shaded Chapters 1, 2, 3, 4 and 9 hold the proof of the milestone, except for one lemma of Chapter 5. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses chapters from which a path of arrows reaches it, and Chapter 8 uses all of Chapters 1 to 7. A chapter often uses only a few sections of a chapter that it uses, and the reading paths below take this into account. Only the arrows that no other path of arrows gives are drawn.
 :::
 
 ## Why read it
@@ -107,9 +107,9 @@ Part IV, Chapters 9 and 10, takes away every condition on the coefficients but t
 
 ## Reading paths
 
-You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:n11-chapter-graph checks this section by section.
+You can read the book in order. The paths below are shorter. Each path holds every section that its proofs use, and the program of @fig:n11-chapter-graph checks this section by section.
 
-- The milestone: Sections 1.1 to 1.6, 2.1 to 2.6, 3.1, 3.2 and 4.3, and then Sections 9.1 to 9.3.
+- The milestone: Sections 1.1 to 1.6, 2.1 to 2.6, 3.1, 3.2 and 4.3. Take two statements with their proofs from later sections: @prop:ewk-dual in Section 3.3 and @lem:emx-volume in Section 5.4. Then read Sections 9.1 to 9.3.
 - The path to N17 Calculus of Variations: Chapters 1 to 6, Sections 7.1 to 7.3, 7.7 and 7.8, and Chapters 9, 11 and 12.
 - The path to N22 Evolution Equations: Chapters 1 to 5, and Sections 6.1 to 6.7, 7.1 to 7.6 and 8.1 to 8.4.
 - The path to C10 Numerical PDE: Chapters 1 to 4, and Sections 5.1 to 5.5, 5.8 and 5.9.

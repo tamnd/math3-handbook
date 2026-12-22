@@ -75,10 +75,12 @@ With $h = 10^{-3} |x|$ and random points in $\frac14 \le |x| \le 1$ the program 
 | $4$ | $1.3091$ | $0.5014$ | below $10^{-6}$ | $0.4718$ | $1.1241$ |
 | $5$ | $2.1781$ | $0.8322$ | below $10^{-6}$ | $0.7802$ | $1.8531$ |
 
-The residual is $0$ at one exponent only, and it grows linearly on both sides. The same program confirms @prop:esy-giusti-miranda for $n = 3, \dots, 6$, with a residual below $10^{-6}$.
+For $p \le \frac n2$ the residual is $0$ only at $p = \gamma$, and near $\gamma$ it grows almost linearly on both sides. The same program confirms @prop:esy-giusti-miranda for $n = 3, \dots, 6$, with a residual below $10^{-6}$.
 :::
 
-A zero residual at the points $x \ne 0$ is not yet a weak solution. The point $0$ needs the argument with the finite energy, and no program sees it.
+::: pitfall pit:esy-zero-residual (A zero residual is not yet a weak solution)
+The program sees only points $x \ne 0$. The field $x \, |x|^{-(n - \gamma)}$ has the residual $0$ there too, since $n - \gamma$ is the other root of @eq:esy-dg-identity. But its energy is infinite, and it is not a weak solution in $B_1$.
+:::
 
 ## The energy in small balls
 

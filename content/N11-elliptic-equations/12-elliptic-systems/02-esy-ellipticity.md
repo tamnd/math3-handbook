@@ -73,7 +73,7 @@ $$ \int A \nabla u : \nabla u \, dx = \sum_k \int A (G_k - Q_k) : (G_k - Q_k) \,
 By Step 2 for $v = \zeta_k u$, and since $2 a_1 |G_k| |Q_k| \le \frac{a_0}{4} |G_k|^2 + \frac{4 a_1^2}{a_0} |Q_k|^2$, the right side is at least $\frac{a_0}{2} \sum_k \int |G_k|^2 \, dx - C \sum_k \int |Q_k|^2 \, dx$. By @eq:esy-partition and $\sum_k |Q_k|^2 \le C |u|^2$ this is at least the right side of @eq:esy-garding.
 :::
 
-The last term cannot be omitted for variable coefficients. In the plane take $A_{t(x)}$ from @prop:esy-separate with $t(x) = k \, \tau(x)$. If $\tau$ is not constant, then $\int \tau \det \nabla u \, dx \ne 0$ for some $u \in C_c^\infty(U; \mathbb{R}^2)$, and with $k$ of the right sign and large the energy of this $u$ is negative. The condition @eq:esy-hadamard is also necessary: @exr:esy-plancherel derives it from @eq:esy-garding-constant.
+The last term cannot be omitted for variable coefficients. In the plane take $A_{t(x)}$ from @prop:esy-separate with $t(x) = k \, \tau(x)$. If $\tau$ is continuous and not constant on some ball in $U$, then $\int \tau \det \nabla u \, dx \ne 0$ for some $u \in C_c^\infty(U; \mathbb{R}^2)$, and with $k$ of the right sign and large the energy of this $u$ is negative. The condition @eq:esy-hadamard is also necessary: @exr:esy-plancherel derives it from @eq:esy-garding-constant.
 
 ::: corollary cor:esy-existence (Existence for zero boundary values)
 Let $U$ be bounded with the diameter $d$, let $f \in L^2(U; \mathbb{R}^N)$ and $F \in L^2(U; \mathbb{R}^{N \times n})$. Let $A$ satisfy the Legendre condition, or be constant and satisfy the Legendre-Hadamard condition, with $a_0$. Then $-\operatorname{div}(A \nabla u) = f - \operatorname{div} F$ has exactly one weak solution $u \in H_0^1(U; \mathbb{R}^N)$, and

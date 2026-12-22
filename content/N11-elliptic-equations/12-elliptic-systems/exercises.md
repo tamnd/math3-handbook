@@ -140,4 +140,4 @@ Prove in Lean that the number $\gamma = \frac n2 \big( 1 - \frac1s \big)$ with $
 2. A theorem says that a solution is smooth outside a set of measure zero. Is this enough for an engineer who computes the stress in a machine part? What else would you want to know about the set?
 3. De Giorgi first proved a theorem and then found the example that shows its limit. Which theorem would you test in this way next?
 
-Project: use the program for the elastic plate with one free side. Leave the nodes of the right side free, put a constant force on them, and draw the deformed plate as in @fig:esy-opening. Compare the thickness in the middle with Poisson's ratio of the plane problem.
+Project: use the program for the elastic plate with one free side. Leave the nodes of the right side free, pull them to the right with a constant force, and draw the deformed plate as in @fig:esy-opening. Compare the thickness in the middle with Poisson's ratio of the plane problem.

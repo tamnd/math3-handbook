@@ -140,7 +140,7 @@ By @eq:esy-dg-divergence with $\gamma = 1$ the divergence is $r^{-2} \big( -a + 
 $$ -a + (n - 2) b = (n - 1) \big( (n - 2) pq - p^2 - 1 \big) . $$
 It is $0$ if and only if @eq:esy-gm-condition holds.
 
-*Part 2.* The entries of $\frac{z \otimes z}{1 + |z|^2}$ are smooth and at most $1$ in absolute value, so the coefficients are smooth and bounded. The form is $|\xi|^2 + (B(z) : \xi)^2 \ge |\xi|^2$. At $z = u(x)$ we have $p = 1$ and $q = \frac{2}{n-2}$, and part 1 gives $\operatorname{div}(A(u) \nabla u) = 0$ for $x \ne 0$. By @exr:esy-hedgehog-power and @prop:esb-powers $u$ is in $H^1(B_1; \mathbb{R}^n)$. The point $0$ is treated as in the proof of @thm:esy-de-giorgi: test functions that are $0$ near $0$ are dense in $H_0^1(B_1; \mathbb{R}^n)$.
+*Part 2.* The entries of $\frac{z \otimes z}{1 + |z|^2}$ are smooth and at most $1$ in absolute value, so the coefficients are smooth and bounded. The form is $|\xi|^2 + (B(z) : \xi)^2 \ge |\xi|^2$. At $z = u(x)$ we have $p = 1$ and $q = \frac{2}{n-2}$, and part 1 gives $\operatorname{div}(A(u) \nabla u) = 0$ for $x \ne 0$. By @exr:esy-hedgehog-power, and as in the proof of @prop:esb-powers, $u$ is in $H^1(B_1; \mathbb{R}^n)$. The point $0$ is treated as in the proof of @thm:esy-de-giorgi: test functions that are $0$ near $0$ are dense in $H_0^1(B_1; \mathbb{R}^n)$.
 :::
 
 ::: solution exr:esy-plancherel
@@ -223,7 +223,7 @@ The last step is @eq:esy-decay, with $\int_{B_1} |\nabla v|^2 \, dy \le 1$. The 
 | --- | --- | --- | --- |
 | $\frac12 B$ | $0.8292$ | $1.3675$ | $1.8937$ |
 | $B$ | $1.1362$ | $1.6712$ | $2.1899$ |
-| $2B$ | $1.3140$ | $1.8339$ | $2.3441$ |
+| $2B$ | $1.3139$ | $1.8339$ | $2.3441$ |
 
 All solutions are unbounded except the one for $n = 3$ and $\frac12 B$. There $|u| = |x|^{0.1708}$, and the solution is Hölder continuous.
 :::
