@@ -6,7 +6,7 @@ Four equations stand at the center of this volume. Each comes from a balance law
 
 ## The balance law
 
-A quantity is spread through an open set $U \subseteq \mathbb{R}^3$ with the density $u(x, t)$, an amount per unit volume. The flux $\mathbf{F}(x, t)$ is a vector field: per unit of time, the amount $\mathbf{F} \cdot \nu$ goes through a unit of area with the unit normal $\nu$. A source makes the amount $f(x, t)$ per unit of volume and time. The balance law says that in each closed box $Q \subseteq U$ the amount changes only by the flow through $\partial Q$ and by the source:
+A quantity is spread through an open set $U \subseteq \mathbb{R}^3$ with the density $u(x, t)$, an amount per unit volume. The flux $\mathbf{F}(x, t)$ is a vector field: per unit of time, the amount $\mathbf{F} \cdot \nu$ goes through a unit of area with the unit normal $\nu$. A source makes the amount $f(x, t)$ per unit of volume and time. The balance law holds for each closed box $Q \subseteq U$. The amount in $Q$ changes only by the flow through $\partial Q$ and by the source:
 $$ \frac{d}{dt} \int_Q u \, dx = - \int_{\partial Q} \mathbf{F} \cdot \nu \, dS + \int_Q f \, dx . $$ {#eq:pcl-balance}
 Here $\nu$ is the outward normal, so $\mathbf{F} \cdot \nu > 0$ means a loss (@fig:pcl-balance).
 

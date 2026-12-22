@@ -46,7 +46,7 @@ $$ u_n(x, y) = \frac{e^{-\sqrt n}}{n} \sin nx \, \sinh ny . $$
 2. For each $k \ge 0$, $\sup_x |g_n^{(k)}(x)| \to 0$ as $n \to \infty$.
 3. For each $y \ne 0$, $\sup_x |u_n(x, y)| \to \infty$ as $n \to \infty$.
 
-So the Cauchy problem @eq:pcl-hadamard-problem on a strip $|y| < \delta$ is not well posed, if the distance on $X$ uses the sup norms of $g$ and of finitely many derivatives, and convergence in $Y$ implies uniform convergence on one line $y = y_0$ with $0 < |y_0| < \delta$.
+Let the distance on $X$ use the sup norms of $g$ and of finitely many derivatives. Let convergence in $Y$ imply uniform convergence on one line $y = y_0$ with $0 < |y_0| < \delta$. Then the Cauchy problem @eq:pcl-hadamard-problem on the strip $|y| < \delta$ is not well posed.
 :::
 
 ::: proof
