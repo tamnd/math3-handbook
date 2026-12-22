@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P4-stochastic-processes/05-poisson-processes/solutions.md
-source_hash: "d15980d1"
+source_hash: "910df358"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:ppp-nonhomogeneous
 1. Ta có $m(t) = 3t^2$, nên $m(\frac12) = \frac34$ và xác suất là $e^{-3/4} = 0.472$. Khi biết có một khách hàng, thời điểm đến có mật độ $\lambda(t)/m(1) = 2t$ trên $[0, 1]$.
 2. Gọi $Y_1 < Y_2 < \cdots$ là các tổng của các khoảng cách $\operatorname{Exp}(1)$ độc lập. Lấy $T_i = \sqrt{Y_i / 3}$, nghiệm của $m(T_i) = Y_i$, chừng nào $T_i \le 1$.
-3. Với $c$ trước thảm họa đầu tiên $x_1$, ta có $n_1 = 0$, và số hạng đầu của @eq:ppp-profile bằng $0$. Để thảm họa đầu tiên được tính trước thời điểm thay đổi, $c$ phải ít nhất bằng $x_1$, mà $x_1 - a = 0.20$ năm không nhỏ.
+3. Với $c$ trước thảm họa đầu tiên $x_1$, ta có $n_1 = 0$, và số hạng đầu của @eq:ppp-profile bằng $0$. Để thảm họa đầu tiên được tính trước thời điểm thay đổi, $c$ phải ít nhất bằng $x_1$, mà $x_1 - a = 0.20$ năm không nhỏ, vì thảm họa đầu tiên xảy ra vào giữa tháng Ba năm $1851$.
 :::
 
 ::: answer chk:ppp-levy

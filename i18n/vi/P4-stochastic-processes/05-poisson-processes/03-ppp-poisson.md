@@ -1,7 +1,7 @@
 ---
 title: Quá trình điểm Poisson
 source: content/P4-stochastic-processes/05-poisson-processes/03-ppp-poisson.md
-source_hash: "51e4a51e"
+source_hash: "0544badd"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Theo @lem:ppp-poisson-sum, $N(A) = \sum_j N_{B_j}(A)$ có phân phối $\operato
 
 *Bước 3: tính duy nhất.* Định nghĩa cho phân phối đồng thời của các số đếm trên các tập rời nhau. Vậy phần 2 suy ra từ @prop:ppp-law.
 
-*Bước 4: các điểm phân biệt.* Cho $\Lambda(C) < \infty$ và $\varepsilon > 0$. Với mỗi $x$, các hình cầu $D(x, r)$ thỏa mãn $\Lambda(C \cap D(x, r)) \to \Lambda(C \cap \{x\}) = 0$ khi $r \to 0$. Vậy mỗi $x$ có một hình cầu mà phần nằm trong $C$ có khối lượng nhỏ hơn $\varepsilon$. Không gian khả li, nên đếm được các hình cầu như vậy phủ $S$. Ta cắt chúng thành các tập Borel rời nhau $D_1, D_2, \ldots$, và đặt $m_j = \Lambda(C \cap D_j) < \varepsilon$. Nếu hai điểm của $N$ trong $C$ trùng nhau thì có một tập $C \cap D_j$ chứa ít nhất hai điểm. Với $Z \sim \operatorname{Poisson}(m)$, $\mathbb{P}(Z \ge 2) = 1 - e^{-m}(1 + m) \le 1 - (1 - m)(1 + m) = m^2$. Do đó xác suất có một sự trùng nhau trong $C$ không vượt quá $\sum_j m_j^2 \le \varepsilon \sum_j m_j = \varepsilon \, \Lambda(C)$. Cho $\varepsilon \to 0$, rồi cho $C$ chạy qua $B_1 \cup \cdots \cup B_n$ với $n = 1, 2, \ldots$.
+*Bước 4: các điểm phân biệt.* Cho $\Lambda(C) < \infty$ và $\varepsilon > 0$. Với mỗi $x$, các hình cầu $D(x, r)$ thỏa mãn $\Lambda(C \cap D(x, r)) \to \Lambda(C \cap \{x\}) = 0$ khi $r \to 0$. Vậy mỗi $x$ là tâm của một hình cầu $D$ với $\Lambda(C \cap D) < \varepsilon$. Không gian khả li, nên đếm được các hình cầu như vậy phủ $S$. Ta cắt chúng thành các tập Borel rời nhau $D_1, D_2, \ldots$, và đặt $m_j = \Lambda(C \cap D_j) < \varepsilon$. Nếu hai điểm của $N$ trong $C$ trùng nhau thì có một tập $C \cap D_j$ chứa ít nhất hai điểm. Với $Z \sim \operatorname{Poisson}(m)$, $\mathbb{P}(Z \ge 2) = 1 - e^{-m}(1 + m) \le 1 - (1 - m)(1 + m) = m^2$. Do đó xác suất có một sự trùng nhau trong $C$ không vượt quá $\sum_j m_j^2 \le \varepsilon \sum_j m_j = \varepsilon \, \Lambda(C)$. Cho $\varepsilon \to 0$, rồi cho $C$ chạy qua $B_1 \cup \cdots \cup B_n$ với $n = 1, 2, \ldots$.
 :::
 
 Bước 1 cũng là một thuật toán. Hàm `PoissonNumber` rút từ phân phối Poisson bằng phương pháp nghịch đảo.
