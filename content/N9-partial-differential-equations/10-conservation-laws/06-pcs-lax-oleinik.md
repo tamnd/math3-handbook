@@ -23,7 +23,7 @@ $$ u(x + z, t) - u(x, t) \le \frac{z}{\theta t} . $$ {#eq:pcs-one-sided}
 4. The function $u$ is the entropy solution of @eq:pcs-law with the data $g$.
 :::
 
-The equation @eq:pcs-lax-oleinik is the **Lax-Oleinik formula**. It says that the value at $(x, t)$ has come along a straight line from the point $y(x, t)$ of the data, and that this point is found by a minimum. At a shock there are two minimum points, and all data between them have disappeared in the shock. @fig:pcs-lax-oleinik shows this for the data $1$ on $[0, 1]$.
+The equation @eq:pcs-lax-oleinik is the **Lax-Oleinik formula**. It says that the value at $(x, t)$ has come along a straight line from the point $y(x, t)$ of the data, and that this point is found by a minimum. At a shock there are at least two minimum points, and all data between the first and the last one have disappeared in the shock. @fig:pcs-lax-oleinik shows this for the data $1$ on $[0, 1]$.
 
 ::: figure fig:pcs-lax-oleinik {fig=n9-pcs-lax-oleinik width=0.95}
 The function $A(y; x, t) = \frac{(x - y)^2}{2t} + G(y)$ for $f(u) = \frac12 u^2$, with $g = 1$ on $[0, 1]$ and $g = 0$ elsewhere, at the time $t = 4$. From left to right $x = 2.4$, $x = 2\sqrt2$ and $x = 3.2$. The minimum jumps from $y = 0$ to $y = x$, and $u = \frac{x - y}{t}$ jumps from $\frac{x}{4}$ to $0$.

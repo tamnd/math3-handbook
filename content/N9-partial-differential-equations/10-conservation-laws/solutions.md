@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:pcs-entropy
 1. $Q(u, 0) = \operatorname{sgn}(u) \cdot \frac12 u^2 = \frac12 u|u|$.
-2. All of them, if they take the data as in @eq:pcs-data. By @prop:pfo-integrated they are $u = g(x - bt)$ almost everywhere. Then $|u - k|$ is the solution with the data $|g - k|$, and $Q(u, k) = b|u - k|$. So @eq:pcs-entropy holds with equality.
+2. All of them. By @prop:pfo-integrated they are $u = g(x - bt)$ almost everywhere. They take the data as in @eq:pcs-data by @prop:lsp-translation, applied to $g$ on a bounded interval. Then $|u - k|$ is the solution with the data $|g - k|$, and $Q(u, k) = b|u - k|$. So @eq:pcs-entropy holds with equality.
 3. The chord from $(0, 0)$ to $(1, 0)$ is the axis, and $k(1 - k) \ge 0$. The speed is $0$. It is the front of a queue at a red light.
 :::
 
@@ -86,8 +86,8 @@ This is $0$ for all $\psi$ if and only if $f(u_-) = f(u_+)$.
 
 ::: solution exr:pcs-other-law
 The conserved quantity is $\frac12 u^2$ and its flux is $\frac13 u^3$. The balance across the jump is $s[\frac12 u^2] = [\frac13 u^3]$, so
-$$ s = \frac23 \cdot \frac{u_+^3 - u_-^3}{u_+^2 - u_-^2} = \frac23 \cdot \frac{u_-^2 + u_-u_+ + u_+^2}{u_- + u_+} . $$
-From $1$ to $0$ this is $\frac23$, and for Burgers' equation it is $\frac12$.
+$$ s = \frac23 \cdot \frac{u_+^3 - u_-^3}{u_+^2 - u_-^2} = \frac23 \cdot \frac{u_-^2 + u_-u_+ + u_+^2}{u_- + u_+} \qquad (u_+ \ne -u_-) . $$
+For $u_+ = -u_- \ne 0$ no speed is possible. From $1$ to $0$ this is $\frac23$, and for Burgers' equation it is $\frac12$.
 :::
 
 ::: solution exr:pcs-green-light
@@ -183,7 +183,7 @@ The program `examples/N9/conservation/conservation.go` contains the scheme and t
 | $1/160$ | $0.01130$ | $0.82$ | $0.01175$ | $0.83$ |
 | $1/320$ | $0.00631$ | $0.84$ | $0.00655$ | $0.84$ |
 
-The order is the logarithm to the base $2$ of the quotient of two errors. It is less than $1$ and grows slowly. At $t = 1$ the quotient of the error and $h\log\frac1h$ falls from $0.40$ to $0.35$. So the error behaves nearly like $h\log\frac1h$. A solution with a shock and no fan would give an error proportional to $h$, since the scheme keeps it within a few cells. The logarithm comes from the corners at the edges of the fan.
+The order is the logarithm to the base $2$ of the quotient of two errors. It is less than $1$ and grows slowly. At $t = 1$ the quotient of the error and $h\log\frac1h$ falls from $0.40$ to $0.35$. So the error behaves nearly like $h\log\frac1h$. A solution with a shock and no fan would give an error proportional to $h$, since the scheme keeps it within a few cells. The logarithm comes from the start of the fan at the jump of the data, where its slope $\frac1t$ is large. Continuous data that rise from $0$ to $1$ on an interval give an error proportional to $h$, although the solution has the same two corners.
 :::
 
 ::: solution exr:pcs-lean

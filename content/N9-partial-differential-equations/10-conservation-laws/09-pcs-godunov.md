@@ -10,7 +10,7 @@ This gives the right speed of shocks. Suppose that $U_j^k = u_-$ for all $j$ far
 
 A scheme that starts from the form $u_t + uu_x = 0$ fails. For $u \ge 0$ the upwind idea of @sec:pfo-upwind suggests
 $$ U_j^{k+1} = U_j^k - \frac\tau h U_j^k \big( U_j^k - U_{j-1}^k \big) . $$ {#eq:pcs-wrong-scheme}
-Take the data $1$ for $x < 0$ and $0$ for $x > 0$. Where $U_j^k = 0$, the new value is $0$, and where all values are $1$ nothing changes. So the jump never moves, for every $h$ and $\tau$. For the data $1.2$ and $0.4$ the front moves, but with the speed $0.692$ and not $0.8$, and smaller cells do not help. @fig:pcs-godunov shows this.
+Take the data $1$ for $x < 0$ and $0$ for $x > 0$. Where $U_j^k = 0$, the new value is $0$, and where all values are $1$ nothing changes. So the jump never moves, for every $h$ and $\tau$. For the data $1.2$ and $0.4$ the front moves, but for $\tau = \frac h2$ it has the speed $0.692$ and not $0.8$, and smaller cells do not help. @fig:pcs-godunov shows this.
 
 ::: figure fig:pcs-godunov {fig=n9-pcs-godunov width=0.95}
 Two schemes for Burgers' equation at the time $t = 2$ with $h = \frac{1}{20}$ and $\tau = \frac h2$. The line is the exact shock, the full dots are computed by Godunov's scheme and the open dots by @eq:pcs-wrong-scheme. (a) The data $1$ for $x < 0$ and $0$ for $x > 0$. (b) The data $1.2$ and $0.4$.

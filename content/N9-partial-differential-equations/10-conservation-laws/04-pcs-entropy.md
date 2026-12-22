@@ -41,7 +41,7 @@ Let $f \in C^1(\mathbb{R})$, and let $u$ have a jump along the curve $x = \sigma
 $$ f(k) \le f(u_-) + \sigma'(k - u_-) \ \text{ if } u_- > u_+ , \qquad f(k) \ge f(u_-) + \sigma'(k - u_-) \ \text{ if } u_- < u_+ . $$ {#eq:pcs-chord}
 :::
 
-In words: for a jump down the graph of $f$ lies below the chord between the two values, and for a jump up it lies above the chord.
+In words: for a jump down the graph of $f$ lies below the chord between the two values, and for a jump up it lies above the chord. For a general flux $f$ this is the entropy condition, and a jump that satisfies it is a shock.
 
 ::: proof
 In $D_-$ and $D_+$ the function $u$ is a $C^1$ solution, so $\eta_\delta(u)_t + q_\delta(u)_x = 0$ there. The proof of @thm:pcs-rankine-hugoniot used only that $u$ and $f(u)$ are of class $C^1$ off the curve with $u_t + f(u)_x = 0$. It works for $\eta_\delta(u)$ and $q_\delta(u)$ in their place. Then $\delta \to 0$ gives, by dominated convergence,
