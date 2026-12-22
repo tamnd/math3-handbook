@@ -10,7 +10,7 @@ The orders of $\frac{t^2 - 1}{t^3}$ at the points of the line, with the point at
 
 The number $\frac23$ has such a list too. It is divisible by $2$ once, and by $3$ minus once. Here the balance is about sizes: $\lvert \frac23 \rvert_2 = \frac12$, $\lvert \frac23 \rvert_3 = 3$, the usual size is $\frac23$, and the product of the three is $1$.
 
-The entries of such a list belong to places. T2 defined the places of $\mathbb{Q}$ and of a number field. This chapter defines them for every field, finds all of them for the field of rational functions, and shows that finitely many places never influence each other. At the end it shows that among the complete fields only $\mathbb{R}$ and $\mathbb{C}$ have an archimedean absolute value. All other complete fields in this book obey the strong triangle inequality.
+The entries of such a list belong to places. T2 defined the places of $\mathbb{Q}$ and of a number field. This chapter defines them for every field, finds all of them for the field of rational functions, and shows that finitely many places are independent. At the end it shows that only $\mathbb{R}$ and $\mathbb{C}$ are complete with an archimedean absolute value. All other complete fields in this book obey the strong triangle inequality.
 
 ## Goals
 

@@ -26,7 +26,7 @@ Sums of many terms follow the same rule. If one term of $x_1 + \dots + x_n$ is l
 
 For $a \in K$ and a real number $r > 0$ we write
 $$ D(a, r) = \{x \in K : \lvert x - a \rvert \leq r\} , \qquad D^{-}(a, r) = \{x \in K : \lvert x - a \rvert < r\} . $$ {#eq:labs-discs}
-The first is the *closed disc* and the second the *open disc* with the radius $r$. 
+The first is the *closed disc* and the second the *open disc* with the radius $r$.
 
 ::: proposition prop:labs-discs (Discs in a nonarchimedean field)
 Let $K$ be a nonarchimedean valued field.
@@ -47,7 +47,7 @@ Let $K$ be a nonarchimedean valued field.
 4. Let $a, a' \in A$ and $b \in B$, and let $r$ be the radius of $A$. Since $a$ is a center of $A$ and $b \notin A$, we have $\lvert a - a' \rvert < \lvert a - b \rvert$ in both cases, for a closed and for an open disc. So $\lvert a' - b \rvert = \lvert (a' - a) + (a - b) \rvert = \lvert a - b \rvert$. In the same way we can move $b$ in $B$.
 :::
 
-The words "open" and "closed" in the names say which inequality we take. In the topology both kinds are open and closed, so a disc has no boundary. In @fig:labs-discs the gaps between the discs are real: by part 4 the distance between two disjoint discs has one fixed value.
+The words "open" and "closed" in the names say which inequality we take. In the topology both kinds are open and closed, so a disc has no boundary. The gaps in @fig:labs-discs are real, by part 4.
 
 ::: figure fig:labs-discs {fig=t5-labs-discs width=0.8}
 The discs in $\mathbb{Z}_3$ of radius $1$, $\frac13$, $\frac19$ and $\frac{1}{27}$. Each disc contains three discs of the next radius. The $27$ smallest ones are drawn as dots, and the numbers name the classes modulo $9$. Two discs are nested or disjoint.
@@ -82,7 +82,7 @@ We need the classes of $x = \frac14$ modulo $3$, $9$ and $27$. From $4 \cdot 1 \
 $$ \tfrac14 = 1 + 3 \cdot \frac{2}{1 - 9} = 1 + 2 \cdot 3 + 2 \cdot 3^3 + 2 \cdot 3^5 + \cdots . $$
 :::
 
-The tree shows distances. Let $x \neq y$ be in $\mathbb{Z}_3$. The two paths have a last common node, and this is the smallest disc that contains both numbers. Its radius is $\lvert x - y \rvert$. The rule for triangles is a statement about three paths. Two of them stay together longest, and the third one leaves both at the same node.
+The tree shows distances. Let $x \neq y$ be in $\mathbb{Z}_3$. The two paths have a last common node, and this is the smallest disc that contains both numbers. Its radius is $\lvert x - y \rvert$. The rule for triangles is a statement about three paths.
 
 ::: example ex:labs-cluster (Four numbers in the tree)
 Take $1$, $4$, $10$ and $28$. The differences are $28 - 1 = 27$, then $10 - 1 = 9$ and $28 - 10 = 18$, and at last $4 - 1 = 3$, $10 - 4 = 6$ and $28 - 4 = 24$. The $3$-adic sizes are $\frac{1}{27}$, then twice $\frac19$, and then three times $\frac13$. So $1$ and $28$ are nearest to each other. The number $10$ joins them at radius $\frac19$, and $4$ joins the three at radius $\frac13$.

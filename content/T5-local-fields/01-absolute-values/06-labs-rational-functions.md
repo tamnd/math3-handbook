@@ -4,9 +4,9 @@ title: The places of k(t)
 
 ## Orders at a polynomial
 
-Let $k$ be a field and $K = k(t)$. Over $\mathbb{C}$ the factors $t - a$ gave the places. Over other fields there are irreducible polynomials of higher degree, and they take part too.
+Let $k$ be a field and $K = k(t)$. Over $\mathbb{C}$ the factors $t - a$ gave the places. Over other fields the irreducible polynomials of higher degree take part too.
 
-Let $P \in k[t]$ be monic and irreducible. For $f \in K^\times$ let $\operatorname{ord}_P(f)$ be the exponent of $P$ in the factorization of $f$ into irreducible polynomials, with negative exponents for the denominator. Let $f = \frac gh$ with $g, h \in k[t]$. We set $\operatorname{ord}_\infty(f) = \deg h - \deg g$. This does not depend on the choice of $g$ and $h$. We fix $c > 1$ and define, for $f \neq 0$,
+Let $P \in k[t]$ be monic and irreducible. For $f \in K^\times$ let $\operatorname{ord}_P(f)$ be the exponent of $P$ in the factorization of $f$ into irreducible polynomials, with negative exponents for the denominator. Let $f = \frac gh$ with $g, h \in k[t]$. We set $\operatorname{ord}_\infty(f) = \deg h - \deg g$. It depends only on $f$. We fix $c > 1$ and define, for $f \neq 0$,
 $$ \lvert f \rvert_P = c^{-\deg(P) \operatorname{ord}_P(f)} , \qquad \lvert f \rvert_\infty = c^{-\operatorname{ord}_\infty(f)} = c^{\deg g - \deg h} . $$ {#eq:labs-place-values}
 If $k$ is finite with $q$ elements, the usual choice is $c = q$. Then $\lvert P \rvert_P = \frac{1}{q^{\deg P}}$, and $q^{\deg P}$ is the number of elements of $k[t]/(P)$. So this is like $\lvert p \rvert_p = \frac1p$.
 
@@ -21,7 +21,7 @@ Let $k$ be a field, and let $\lvert f \rvert$ be a nontrivial absolute value on 
 The residue field is $k[t]/(P)$ in the first case and $k$ in the second.
 :::
 
-The plan is that of Ostrowski's theorem. We look at the elements of $k[t]$ that are small. If $t$ is not large, they form a prime ideal, and this ideal gives $P$. If $t$ is large, the term of highest degree decides, and we are at infinity.
+The plan is that of Ostrowski's theorem. If $t$ is not large, the small polynomials form a prime ideal, and it gives $P$. If $t$ is large, the term of highest degree decides, and we are at infinity.
 
 ::: proof
 The integers $n \cdot 1$ lie in $k$, so their sizes are at most $1$. By @prop:padl-nonarchimedean the absolute value is nonarchimedean.
@@ -73,7 +73,7 @@ By unique factorization $f = a\prod_P P^{n_P}$ with $a \in k^\times$ and $n_P = 
 Let $f = \frac{t^4 + t}{t^3 + t + 1}$ over $\mathbb{F}_2$. The numerator is $t(t^3 + 1) = t(t + 1)(t^2 + t + 1)$. The orders are $1$ at $t$, at $t + 1$ and at $t^2 + t + 1$, they are $-1$ at $t^3 + t + 1$, and $\operatorname{ord}_\infty(f) = 3 - 4 = -1$. The sum with the degrees as weights is $1 + 1 + 2 - 3 - 1 = 0$. Without the weights it is $1$. With $c = 2$ the sizes are $\frac12, \frac12, \frac14, 8, 2$, and their product is $1$.
 :::
 
-The product formula has a first use at once. A function that is small at one place must be large at another one. So a function with no pole at any place has no zero either, and it is a constant (@exr:labs-no-pole). For $\mathbb{Q}$ the same argument gives a short list too: a rational number with $\lvert x \rvert_v \leq 1$ at all places is $0$, $1$ or $-1$.
+The product formula has a first use at once. A function with no pole at any place has no zero either, and it is a constant (@exr:labs-no-pole). In the same way a rational number with $\lvert x \rvert_v \leq 1$ at all places is $0$, $1$ or $-1$.
 
 The completion of $k(t)$ at the place $t$ is $k((t))$, and at the place $\infty$ it is $k((\frac 1t))$. Chapter 2 describes the completion at every place.
 

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Dedekind and Weber treated algebraic functions like algebraic numbers in 1882 [@dedekindweber1882]. A point of the curve became a prime of the function field. Kürschák defined valued fields in general and constructed their completions [@kurschak1913]. Ostrowski answered questions from that paper [@ostrowski1913]. In 1916 he found all absolute values on $\mathbb{Q}$ and all complete fields with an archimedean one [@ostrowski1916]. So both theorems with his name are in one paper. Krull replaced the real numbers by any ordered group in 1932 [@krull1932]. Artin and Whaples took the product formula as an axiom. They showed that together with one condition on the places it holds only for number fields and for function fields of one variable [@artinwhaples1945].
+Dedekind and Weber treated algebraic functions like algebraic numbers in 1882 [@dedekindweber1882]. A point of the curve became a prime of the function field. Kürschák defined valued fields in general and constructed their completions [@kurschak1913]. Ostrowski answered questions from that paper [@ostrowski1913]. In 1916 he found all absolute values on $\mathbb{Q}$ and all complete fields with an archimedean one [@ostrowski1916]. Krull replaced the real numbers by any ordered group in 1932 [@krull1932]. Artin and Whaples took the product formula as an axiom. They showed that together with one condition on the places it holds only for number fields and for function fields of one variable [@artinwhaples1945].
 
 ## Where it goes
 

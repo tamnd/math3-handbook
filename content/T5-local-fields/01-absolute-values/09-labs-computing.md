@@ -59,14 +59,14 @@ The function `order` returns the exponent of a prime in an integer, `inverse` an
 For the conditions in @eq:labs-three-wishes we have $d = 1$, $M = 72$, $n = 65$ and $\varepsilon = \frac{1}{100}$. So $j = 50$ and $e = 1 + 50 \cdot 72 = 3601$. We need $l \equiv 65 \pmod{72}$ near $1800.5$, and $l = 65 + 24 \cdot 72 = 1793$. The answer is $\frac{1793}{3601} = 0.4979\dots$, and it is shorter than $\frac{2657}{5329}$.
 :::
 
-The denominator is about $\frac{M}{2\varepsilon}$. So each digit of accuracy costs one digit in the answer, at each place. T8 asks for the smallest possible solution.
+The denominator is about $\frac{M}{2\varepsilon}$. So each digit of accuracy costs one digit in the answer.
 
 ## The orders of a function
 
-For $\frac gh \in \mathbb{F}_p(t)$ we divide $g$ and $h$ by all monic polynomials of degree $1$, then of degree $2$, and so on, as often as possible. If a polynomial $q$ divides, it is irreducible, because all its factors of smaller degree have been taken out before. When $2d$ is larger than the degree of the rest, the rest is constant or irreducible.
+For $\frac gh \in \mathbb{F}_p(t)$ we divide $g$ and $h$ by all monic polynomials of degree $1$, then of degree $2$, and so on, as often as possible. A polynomial $q$ that divides the rest is irreducible, because all factors of smaller degree are gone. When $2d$ is larger than the degree of the rest, the rest is constant or irreducible.
 
 ::: algorithm alg:labs-orders (Orders of a rational function)
-Input: nonzero polynomials $g, h$ over $\mathbb{F}_p$. Output: the places where $\frac gh$ has an order different from $0$, with their degrees and the orders. The program below factors one polynomial. We use it for $g$ and for $h$. The order at $P$ is the exponent of $P$ in $g$ minus its exponent in $h$, and the order at $\infty$ is $\deg h - \deg g$.
+Input: nonzero polynomials $g, h$ over $\mathbb{F}_p$. Output: the places where $\frac gh$ has an order different from $0$, with their degrees and the orders. We factor $g$ and $h$ with the program below. The order at $P$ is the exponent in $g$ minus the exponent in $h$, and the order at $\infty$ is $\deg h - \deg g$.
 
 ```go file=examples/T5/places/places.go region=orders
 // Place is a place of F_p(t) with the order of a function there. The place at
@@ -103,7 +103,7 @@ func Factor(g Poly, p int) []Place {
 ```
 :::
 
-The function `monic` lists the monic polynomials of degree $d$, and `divmod` divides with remainder. The time grows like $p^{n/2}$ for degree $n$, so this is a method for small examples. The test takes $200$ random functions over $\mathbb{F}_2$, $\mathbb{F}_3$, $\mathbb{F}_5$ and $\mathbb{F}_7$ and checks that the orders, with the degrees as weights, add up to $0$.
+The function `monic` lists the monic polynomials of degree $d$, and `divmod` divides with remainder. The time grows like $p^{n/2}$ for degree $n$, so this is a method for small examples. The test checks the product formula for $200$ random functions over $\mathbb{F}_2$, $\mathbb{F}_3$, $\mathbb{F}_5$ and $\mathbb{F}_7$.
 
 ::: check chk:labs-computing
 1. Why does the third step fail if $e$ is only prime to $M$, and not $1$ modulo $M$?

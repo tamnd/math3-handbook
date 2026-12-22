@@ -8,7 +8,7 @@ Now let the field of constants have an absolute value of its own, like $\mathbb{
 
 Let $K$ be a nonarchimedean valued field and $r > 0$ a real number. For $g = a_0 + a_1x + \dots + a_nx^n \in K[x]$ we set
 $$ \lVert g \rVert_r = \max_{0 \leq i \leq n} \lvert a_i \rvert r^i . $$ {#eq:labs-gauss-norm}
-For $r = 1$ we write $\lVert g \rVert$. This is the largest size of a coefficient.
+For $r = 1$ we write $\lVert g \rVert$, the largest size of a coefficient.
 
 ::: example ex:labs-gauss-two (The norms of $2x^2 + x + 2$)
 Let $K = \mathbb{Q}_2$ and $g = 2x^2 + x + 2$. The three terms have the sizes $\frac12$, $r$ and $\frac{r^2}{2}$. So
@@ -32,7 +32,7 @@ Let $K$ be a nonarchimedean valued field and $r > 0$.
 3. For $r = 1$ the residue field of $K(x)$ is $k(\bar x)$, where $k$ is the residue field of $K$, and $\bar x$ is transcendental over $k$.
 :::
 
-This absolute value is the **Gauss norm** for the radius $r$. Only the product rule needs an idea. A coefficient of $gh$ is a sum of many products, and they could cancel. We look for a coefficient in which one product is larger than all others.
+This absolute value is the **Gauss norm** for the radius $r$. Only the product rule needs an idea. The products in a coefficient of $gh$ could cancel. So we look for a coefficient in which one product is larger than all others.
 
 ::: proof
 1. The rule for the sum follows from the strong triangle inequality for each coefficient. For $g = 0$ or $h = 0$ the product rule is true. Let $g = \sum a_ix^i$ and $h = \sum b_jx^j$ be nonzero. Each product satisfies $\lvert a_ib_j \rvert r^{i + j} \leq \lVert g \rVert_r \lVert h \rVert_r$, so $\lVert gh \rVert_r \leq \lVert g \rVert_r \lVert h \rVert_r$.
@@ -48,11 +48,11 @@ If $\frac gh = \frac{g_1}{h_1}$, then $gh_1 = g_1h$, and the product rule shows 
 3. Let $f \in K(x)$ with $\lVert f \rVert \leq 1$. We write $f = \frac gh$ and divide $g$ and $h$ by a largest coefficient of $h$. Then $\lVert h \rVert = 1$ and $\lVert g \rVert \leq 1$. So both have coefficients in $\mathcal{O}_K$, and we can reduce them to $\bar g, \bar h \in k[\bar x]$ with $\bar h \neq 0$. The quotient $\bar f = \frac{\bar g}{\bar h} \in k(\bar x)$ depends only on $f$, since $gh_1 = g_1h$ gives $\bar g\bar h_1 = \bar g_1\bar h$. The map $f \mapsto \bar f$ is a homomorphism of rings onto $k(\bar x)$. Its kernel is given by $\bar g = 0$, that is, by $\lVert f \rVert < 1$.
 :::
 
-The theorem allows the trivial absolute value on $K$. Then $\lVert g \rVert_r$ is the largest $r^i$ with $a_i \neq 0$. For $r < 1$ this is the place $x$ of $K(x)$, for $r > 1$ it is the place $\infty$, and for $r = 1$ it is trivial. For $K = \mathbb{Q}$ with $\lvert x \rvert_p$ we get one place of $\mathbb{Q}(x)$ for each radius $r > 0$. So even for one prime $p$ there are uncountably many places over it.
+The theorem allows the trivial absolute value on $K$. Then $\lVert g \rVert_r$ is the largest $r^i$ with $a_i \neq 0$. For $r < 1$ this is the place $x$ of $K(x)$, for $r > 1$ it is the place $\infty$, and for $r = 1$ it is trivial. For $K = \mathbb{Q}$ with $\lvert x \rvert_p$ we get one place of $\mathbb{Q}(x)$ for each radius $r > 0$. These are uncountably many places over one prime $p$.
 
 ## Gauss's lemma in one line
 
-Let $R$ be a unique factorization domain with the field of fractions $K$. For a prime element $\pi$ of $R$ let $\lVert g \rVert$ be the Gauss norm for the $\pi$-adic absolute value. For $g \in R[x]$ this norm is the $\pi$-adic size of the [[content]] of $g$ (@def:pring-content). So the product rule for all $\pi$ says that $\operatorname{cont}(gh)$ and $\operatorname{cont}(g)\operatorname{cont}(h)$ are associated (@prop:pring-content-product). In particular the product of two primitive polynomials is primitive, which is @thm:pring-gauss-lemma.
+Let $R$ be a unique factorization domain with the field of fractions $K$. For a prime element $\pi$ of $R$ let $\lVert g \rVert$ be the Gauss norm for the $\pi$-adic absolute value. For $g \in R[x]$ this norm is the $\pi$-adic size of the [[polynomial-content|content]] of $g$ (@def:pring-content). So the product rule for all $\pi$ says that $\operatorname{cont}(gh)$ and $\operatorname{cont}(g)\operatorname{cont}(h)$ are associated (@prop:pring-content-product). In particular the product of two primitive polynomials is primitive, which is @thm:pring-gauss-lemma.
 
 ::: corollary cor:labs-monic-factors (Monic factors are integral)
 Let $K$ be a nonarchimedean valued field, let $g \in \mathcal{O}_K[x]$ be monic, and let $g = g_1g_2$ with monic $g_1, g_2 \in K[x]$. Then $g_1$ and $g_2$ have coefficients in $\mathcal{O}_K$.

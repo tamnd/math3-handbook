@@ -9,20 +9,18 @@ $$ \lvert x - 1 \rvert_2 \leq \tfrac18 , \qquad \lvert x - 2 \rvert_3 \leq \tfra
 The first two are congruences: $x \equiv 1 \pmod 8$ and $x \equiv 2 \pmod 9$. The Chinese remainder theorem gives $x \equiv 65 \pmod{72}$. But no integer is near $\frac12$. A fraction is needed, and its denominator must not disturb the congruences.
 
 ::: example ex:labs-2657 (The number $\frac{2657}{5329}$)
-Since $73 \equiv 1 \pmod{72}$, also $73^2 = 5329 \equiv 1 \pmod{72}$. So if $m \equiv 65 \pmod{72}$, then $x = \frac{m}{5329}$ satisfies both congruences. These fractions have the distance $\frac{72}{5329} \approx 0.0135$ from one to the next. Hence one of them is within $0.0068$ of $\frac12$. We need $m \equiv 65 \pmod{72}$ near $\frac{5329}{2} = 2664.5$, and $m = 65 + 36 \cdot 72 = 2657$ is such a number. We check:
-$$ 2657 = 8 \cdot 332 + 1 = 9 \cdot 295 + 2 , \qquad 5329 = 8 \cdot 666 + 1 = 9 \cdot 592 + 1 , $$
-and $\frac{2657}{5329} = 0.49859\dots$ is less than $0.0015$ away from $\frac12$.
+Since $73 \equiv 1 \pmod{72}$, also $73^2 = 5329 \equiv 1 \pmod{72}$. So if $m \equiv 65 \pmod{72}$, then $x = \frac{m}{5329}$ satisfies both congruences. These fractions have the distance $\frac{72}{5329} \approx 0.0135$ from one to the next. So we take $m \equiv 65 \pmod{72}$ near $\frac{5329}{2} = 2664.5$, and $m = 65 + 36 \cdot 72 = 2657$ is such a number. We check: $2657 = 8 \cdot 332 + 1 = 9 \cdot 295 + 2$ and $5329 = 8 \cdot 666 + 1 = 9 \cdot 592 + 1$, and $\frac{2657}{5329} = 0.49859\dots$ is less than $0.0015$ away from $\frac12$.
 :::
 
 ::: figure fig:labs-approximation {fig=t5-labs-approximation width=0.95}
 The three conditions for $x = \frac{2657}{5329}$. Top: the classes modulo $8$, with the class of $1$ filled. Middle: the classes modulo $9$, with the class of $2$ filled. Bottom: the real interval from $0.49$ to $0.51$ with the fractions $\frac{m}{5329}$, $m \equiv 65 \pmod{72}$. The number $x$ is the filled point.
 :::
 
-@fig:labs-approximation shows the three conditions. We now show that such a number exists for every field, for each finite set of different places, and for every accuracy.
+@fig:labs-approximation shows the three conditions. The same is possible for every field, for each finite set of different places, and for every accuracy.
 
 ## An element that separates places
 
-We look first for an element that is large at one place and small at the others. For $\mathbb{Q}$ and the places $\infty, 2, 3$ the numbers $6$, $\frac{3}{10}$ and $\frac{4}{15}$ do this, in this order. For example, $\frac{3}{10}$ has the sizes $\lvert \frac{3}{10} \rvert_2 = 2$, $\lvert \frac{3}{10} \rvert_3 = \frac13$ and $\lvert \frac{3}{10} \rvert_\infty = 0.3$. The number $\frac32$ is not good enough, because it is large on the real line too. In general the following limit helps.
+We look first for an element that is large at one place and small at the others. For $\mathbb{Q}$ and the places $\infty, 2, 3$ the numbers $6$, $\frac{3}{10}$ and $\frac{4}{15}$ do this, in this order. For example, $\frac{3}{10}$ has the sizes $\lvert \frac{3}{10} \rvert_2 = 2$, $\lvert \frac{3}{10} \rvert_3 = \frac13$ and $\lvert \frac{3}{10} \rvert_\infty = 0.3$. In general the following limit helps.
 
 Let $x \in K$ with $\lvert x \rvert \neq 1$. Then $x^m \neq -1$ for all $m \geq 1$, and for $m \to \infty$
 $$ \frac{x^m}{1 + x^m} \to \begin{cases} 0 & \text{if } \lvert x \rvert < 1 , \\ 1 & \text{if } \lvert x \rvert > 1 . \end{cases} $$ {#eq:labs-switch}
@@ -71,7 +69,7 @@ Let $v_1, \dots, v_n$ be different places of $K$, with the completions $K_1, \do
 Let $(y_1, \dots, y_n)$ be in the product and $\varepsilon > 0$. Since $K$ is dense in $K_i$, there are $a_i \in K$ with $\lvert y_i - a_i \rvert_i < \frac{\varepsilon}{2}$. The theorem gives $x \in K$ with $\lvert x - a_i \rvert_i < \frac{\varepsilon}{2}$ for all $i$, and then $\lvert x - y_i \rvert_i < \varepsilon$.
 :::
 
-For $\mathbb{Q}$ this is @exr:padl-density, proved there with congruences. The corollary answers the second question of @sec:labs-opening. The sizes at finitely many places are independent, because $\lvert x \rvert_i$ can be brought near each given size. The product formula is no contradiction. It speaks about all places, and the places that we do not control pay the bill. In our example, $73$ is such a place: $\lvert \frac{2657}{5329} \rvert_{73} = 73^2$.
+For $\mathbb{Q}$ this is @exr:padl-density, proved there with congruences. The corollary answers the second question of @sec:labs-opening: finitely many places are independent. The product formula is no contradiction. It speaks about all places, and the places that we do not control pay the bill. In our example, $73$ is such a place: $\lvert \frac{2657}{5329} \rvert_{73} = 73^2$.
 
 ::: pitfall pit:labs-infinitely-many (Only finitely many places, and all different)
 For infinitely many places the theorem is false. No rational number $x$ has $\lvert x - \frac 1p \rvert_p < 1$ for all primes $p$, because $x$ has only finitely many primes in its denominator. It is also false for two equivalent absolute values: nothing is near $0$ for $\lvert x \rvert_5$ and near $1$ for $\lvert x \rvert_5^2$.
@@ -79,9 +77,9 @@ For infinitely many places the theorem is false. No rational number $x$ has $\lv
 
 ## Comparison with the Chinese remainder theorem
 
-Let $A$ be a Dedekind domain, for example $\mathbb{Z}$ or $k[t]$, with the field of fractions $K$. Each nonzero prime $\mathfrak{p}$ of $A$ gives a place of $K$, with the valuation $v_{\mathfrak{p}}$. For given $a_i \in A$, @prop:dede-crt finds $x \in A$ with $x \equiv a_i \pmod{\mathfrak{p}_i^{n_i}}$. Since $x$ lies in $A$, it is also integral at all primes that are not in the list. Weak approximation does not promise this, so for the primes of $A$ it says less. On the other hand it allows places that do not come from $A$, like the real place of $\mathbb{Q}$. There it says more.
+Let $A$ be a Dedekind domain, for example $\mathbb{Z}$ or $k[t]$, with the field of fractions $K$. Each nonzero prime $\mathfrak{p}$ of $A$ gives a place of $K$, with the valuation $v_{\mathfrak{p}}$. For given $a_i \in A$, @prop:dede-crt finds $x \in A$ with $x \equiv a_i \pmod{\mathfrak{p}_i^{n_i}}$. Since $x$ lies in $A$, it is also integral at all primes that are not in the list. Weak approximation does not promise this. On the other hand it allows places that do not come from $A$, like the real place of $\mathbb{Q}$.
 
-The word "weak" points to this gap. Strong approximation asks for a solution that is integral at all places outside of the list except one place that we may choose. For the numbers $\frac{2657}{73^2}$ the free place is $73$. T6 proves such a theorem for number fields.
+The word "weak" points to this difference. Strong approximation asks for a solution that is integral at all places outside of the list except one place that we may choose. For the numbers $\frac{2657}{73^2}$ the free place is $73$. T6 proves such a theorem for number fields.
 
 ::: check chk:labs-approximation
 1. Find $a \in \mathbb{Q}$ with $\lvert a \rvert_3 > 1$, $\lvert a \rvert_2 < 1$, $\lvert a \rvert_5 < 1$ and $\lvert a \rvert_\infty < 1$.
