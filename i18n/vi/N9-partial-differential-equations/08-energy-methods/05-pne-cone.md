@@ -1,7 +1,7 @@
 ---
 title: "Tốc độ hữu hạn"
 source: content/N9-partial-differential-equations/08-energy-methods/05-pne-cone.md
-source_hash: "c202875b"
+source_hash: "27e4a3b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Một ngọn đèn lóe sáng ở khoảng cách $300$ mét. Trong một micrô 
 Cho $x_0 \in \mathbb{R}^n$ và $t_0 > 0$. *Nón ngược thời gian* với đỉnh $(x_0, t_0)$ là tập mọi điểm $(x, t)$ với $0 \le t \le t_0$ và $|x - x_0| \le t_0 - t$. Ta viết $B_r$ cho hình cầu mở tâm $x_0$ bán kính $r$. Năng lượng của $u$ trên lát cắt tại thời điểm $t$ là
 $$ e(t) = \frac12 \int_{B_{t_0 - t}} \big( u_t^2 + |\nabla u|^2 \big) \, dx , \qquad 0 \le t \le t_0 . $$ {#eq:pne-cone-energy}
 
-::: theorem thm:pne-cone (Tốc độ hữu hạn qua năng lượng)
+::: theorem thm:pne-cone (Tốc độ hữu hạn qua năng lượng) {lean="none: needs the divergence theorem on a truncated cone for the energy identity, which Mathlib does not have"}
 Cho $n \ge 1$, cho $\Omega \subseteq \mathbb{R}^n$ mở với $\bar B_{t_0} \subset \Omega$, và cho $u$ thuộc lớp $C^2$ trên $\Omega \times [0, t_0]$. Giả sử $u_{tt} = \Delta u$ trong nón ngược thời gian.
 
 1. Hàm $e$ không tăng. Với $0 < t < t_0$
@@ -41,7 +41,7 @@ Vậy $e' \le 0$ trên $(0, t_0)$. Các đạo hàm của $u$ liên tục đến
 (a) Nón ngược thời gian với $n = 1$ và đỉnh $(0, 1)$. Các lát cắt co lại với tốc độ $1$, và năng lượng có thể rời đi qua mép nhưng không thể đi vào. (b) Năng lượng $e(t)$ trên các lát cắt với $u = \frac12 (g(x + t) + g(x - t))$ và $g(x) = e^{-10x^2}$, chia cho $e(0)$. Để so sánh, hình cũng vẽ năng lượng trên khoảng cố định $(-1, 1)$, theo cùng thang đo.
 :::
 
-::: definition def:pne-finite-speed (Tốc độ lan truyền hữu hạn)
+::: definition def:pne-finite-speed (Tốc độ lan truyền hữu hạn) {lean="none: an informal name for the property that waves move with at most a speed, not a definition to state"}
 Một phương trình tiến hóa có **tốc độ lan truyền hữu hạn** nếu có một số $c$ với tính chất sau. Với mọi $x_0$ và $t_0 > 0$, hai nghiệm có cùng dữ kiện trên hình cầu $|x - x_0| \le c \, t_0$ có cùng giá trị tại $(x_0, t_0)$.
 :::
 
@@ -51,7 +51,7 @@ Hiệu của hai nghiệm $C^2$ của $u_{tt} = \Delta u$ thỏa mãn phần 2 c
 Hai nghiệm của $u_{tt} = u_{xx}$ bắt đầu từ trạng thái nghỉ, tại các thời điểm $t = 0$, $0.4$ và $0.8$. Nghiệm thứ nhất bắt đầu với $g(x) = e^{-8x^2}$, nghiệm thứ hai với $g(x) + 0.7 \, \beta(x)$. Ở đây $\beta(x) = \big( 1 - 4 (x - \frac32)^2 \big)^3$ khi $1 < x < 2$ và $\beta = 0$ ở những nơi khác. Dữ kiện trùng nhau khi $|x| \le 1$, và các nghiệm trùng nhau khi $|x| \le 1 - t$, tức là trên phần được tô đậm.
 :::
 
-::: corollary cor:pne-support (Sóng có giá compact)
+::: corollary cor:pne-support (Sóng có giá compact) {lean="none: needs the energy inequality on cones for the wave equation, which Mathlib does not have"}
 Cho $u$ là một nghiệm $C^2$ của $u_{tt} = \Delta u$ trên $\mathbb{R}^n \times [0, T]$, và giả sử $u = u_t = 0$ khi $|x| > R$ tại $t = 0$. Khi đó $u(x, t) = 0$ khi $|x| > R + t$, và năng lượng $E(t)$ trên $\mathbb{R}^n$ hữu hạn và không đổi.
 :::
 
@@ -61,7 +61,7 @@ Nếu $|x| > R + t$ thì hình cầu đóng tâm $x$ bán kính $t$ không chứ
 
 ## Bài toán Cauchy trong không gian ba chiều
 
-::: corollary cor:pne-wave-r3 (Bài toán Cauchy cho phương trình sóng trong $\mathbb{R}^3$)
+::: corollary cor:pne-wave-r3 (Bài toán Cauchy cho phương trình sóng trong $\mathbb{R}^3$) {lean="none: needs Kirchhoff's formula and the energy inequality on cones, which Mathlib does not have"}
 Cho $T > 0$. Gọi $X$ là tập mọi cặp $(g, h)$ với $g \in C^3(\mathbb{R}^3)$, $h \in C^2(\mathbb{R}^3)$ và $g$, $\nabla g$, $h$ bị chặn, với khoảng cách
 $$ \sup |g - \tilde g| + \sup |\nabla g - \nabla\tilde g| + \sup |h - \tilde h| . $$ {#eq:pne-distance}
 Gọi $Y$ là tập các hàm bị chặn lớp $C^2$ trên $\mathbb{R}^3 \times [0, T]$, với khoảng cách $\sup |u - \tilde u|$. Khi đó bài toán $u_{tt} = \Delta u$, $u(\cdot, 0) = g$, $u_t(\cdot, 0) = h$ đặt chỉnh theo nghĩa của @def:pcl-well-posed. Nghiệm của nó được cho bởi công thức Kirchhoff, và khoảng cách giữa hai nghiệm trong $Y$ không vượt quá $\max(1, T)$ lần khoảng cách giữa các dữ kiện của chúng.

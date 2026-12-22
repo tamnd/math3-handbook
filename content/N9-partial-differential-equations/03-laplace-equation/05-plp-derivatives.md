@@ -6,7 +6,7 @@ title: Derivatives
 
 A harmonic function is a mean of its values. If we move the ball a little, the mean changes only a little. This bounds the derivatives by the size of the function.
 
-::: proposition prop:plp-gradient (Bounds for the derivatives)
+::: proposition prop:plp-gradient (Bounds for the derivatives) {lean="none: needs the mean value property for harmonic functions on balls of R^n, which Mathlib has only in the plane"}
 Let $u$ be harmonic on $U$ and let $\bar B(x, r) \subseteq U$.
 
 1. $\displaystyle |\nabla u(x)| \le \frac{2 \omega_{n-1}}{\omega_n r} \max_{\partial B(x, r)} |u| \le \frac{n}{r} \max_{\partial B(x, r)} |u|$.
@@ -70,7 +70,7 @@ The polynomial $x_1^2 - x_2^2$ shows that part 2 is sharp for $k = 2$. A bound o
 
 ## Limits
 
-::: proposition prop:plp-limits (Limits of harmonic functions)
+::: proposition prop:plp-limits (Limits of harmonic functions) {lean="none: Mathlib has no theorem that a locally uniform limit of harmonic functions on R^n is harmonic"}
 Let $u_1, u_2, \dots$ be harmonic on $U$, and let $u_k \to u$ uniformly on each compact subset of $U$. Then $u$ is harmonic on $U$, and $D^\alpha u_k \to D^\alpha u$ uniformly on each compact subset of $U$, for each $\alpha$.
 :::
 

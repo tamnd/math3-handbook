@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm suy rộng"
 source: content/N9-partial-differential-equations/02-transport-characteristics/07-pfo-generalized.md
-source_hash: "21b0fafb"
+source_hash: "2b1ba470"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một lối thoát là thử phương trình với các hàm thử thay vì lấ
 $$ \int_0^\infty \int_{\mathbb{R}^n} u \, (\psi_t + b \cdot \nabla \psi) \, dx \, dt + \int_{\mathbb{R}^n} g(x) \psi(x, 0) \, dx = 0 . $$ {#eq:pfo-integrated}
 Bây giờ mọi đạo hàm đều rơi vào $\psi$. Phương trình có nghĩa khi $u$ và $g$ là [[locally-integrable-function|khả tích địa phương]]. Ta nói $u$ là nghiệm của phương trình vận chuyển theo nghĩa tích phân, với giá trị ban đầu $g$, nếu @eq:pfo-integrated đúng với mọi hàm $\psi$ như vậy.
 
-::: proposition prop:pfo-integrated (Giá trị ban đầu thô)
+::: proposition prop:pfo-integrated (Giá trị ban đầu thô) {lean="none: Mathlib has no weak solutions of the transport equation tested against C1 functions with compact support"}
 Cho $b \in \mathbb{R}^n$, và cho $g$ khả tích địa phương trên $\mathbb{R}^n$. Khi đó $u(x, t) = g(x - bt)$ thỏa mãn @eq:pfo-integrated với mọi hàm $C^1$ $\psi$ trên $\mathbb{R}^n \times [0, \infty)$ có giá compact. Ngược lại, nếu $u$ khả tích địa phương trên $\mathbb{R}^n \times [0, \infty)$ và thỏa mãn @eq:pfo-integrated với mọi hàm $\psi$ đó, thì $u(x, t) = g(x - bt)$ với hầu khắp $(x, t)$.
 :::
 

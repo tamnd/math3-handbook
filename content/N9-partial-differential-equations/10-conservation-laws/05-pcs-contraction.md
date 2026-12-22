@@ -4,7 +4,7 @@ title: The contraction theorem
 
 Is there only one entropy solution, and does it depend continuously on the data? For smooth solutions one subtracts the two equations. Here the difference $u - v$ satisfies no useful equation. Kruzkov's idea is to use the freedom in $k$: in the inequality for $u$ take for $k$ a value of $v$, and in the inequality for $v$ a value of $u$ [@kruzkov1970].
 
-::: theorem thm:pcs-kruzkov (Kruzkov's contraction theorem)
+::: theorem thm:pcs-kruzkov (Kruzkov's contraction theorem) {lean="none: Mathlib has no Kruzkov doubling of variables and no L1 contraction for conservation laws"}
 Let $f \in C^1(\mathbb{R})$, and let $u$ and $v$ be entropy solutions of @eq:pcs-law with the data $g$ and $h$. Let $|u|, |v| \le B$ almost everywhere, and let $M$ be the number @eq:pcs-speed-bound. Then for almost every $t > 0$ and all $a < b$
 $$ \int_a^b |u(x, t) - v(x, t)| \, dx \le \int_{a - Mt}^{b + Mt} |g(x) - h(x)| \, dx . $$ {#eq:pcs-contraction}
 If $g - h$ is integrable on $\mathbb{R}$, then for almost every $t > 0$
@@ -44,7 +44,7 @@ $$ m(t_1) \le \int_{a - MT}^{b + MT} \big( |u(x, t_1) - g| + |g - h| + |h - v(x,
 we get $m(t) \le \int_{a - MT}^{b + MT} |g - h| \, dx$ for almost every $t < T$. The interval in $m(t)$ contains $[a, b]$. So for almost every $t$ the integral of $|u - v|$ over $[a, b]$ is at most this number, for all rational $T > t$ and all rational $a < b$. We let $T$ decrease to $t$ and approximate real $a, b$ by rational ones. The integrals depend continuously on their ends, and @eq:pcs-contraction follows. For @eq:pcs-l1 let $a \to -\infty$ and $b \to \infty$.
 :::
 
-::: corollary cor:pcs-unique (Uniqueness and comparison)
+::: corollary cor:pcs-unique (Uniqueness and comparison) {lean="none: needs Kruzkov's contraction theorem, which Mathlib does not have"}
 Let $f \in C^1(\mathbb{R})$.
 
 1. For each bounded measurable $g$, the problem @eq:pcs-law has at most one entropy solution, up to changes on a set of measure $0$.

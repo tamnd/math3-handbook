@@ -25,7 +25,7 @@ If $f$ is of class $C^2$, this means that all eigenvalues of $D^2f$ are at most 
 
 We need more from $H$. A function $H \in C^2(\mathbb{R}^n)$ is [uniformly convex]{.idx} with the constant $\theta > 0$ if $w \cdot D^2H(p)w \ge \theta|w|^2$ for all $p, w \in \mathbb{R}^n$. Then $H(p) \ge H(0) + DH(0) \cdot p + \frac\theta2 |p|^2$ by Taylor's formula, so $H$ is convex and superlinear.
 
-::: proposition prop:phj-semiconcave (The Hopf-Lax solution is semiconcave)
+::: proposition prop:phj-semiconcave (The Hopf-Lax solution is semiconcave) {lean="none: needs the Hopf-Lax formula with a uniformly convex Hamiltonian, which Mathlib does not have"}
 Let $H \in C^2(\mathbb{R}^n)$ be uniformly convex with the constant $\theta$, let $g$ be Lipschitz, and let $u$ be the function @eq:phj-hopf-lax. Then for $t > 0$ the function $u(\cdot, t)$ is semiconcave with the constant $\frac{1}{\theta t}$.
 :::
 
@@ -42,7 +42,7 @@ $$ u(x + z, t) - 2u(x, t) + u(x - z, t) \le t \big( L(q_1) - 2L(\bar q) + L(q_2)
 
 The constant is sharp: for $H = \frac12 p^2$ and $g = |x|$ we found $u = \frac{x^2}{2t}$ near $x = 0$, with $u_{xx} = \frac1t$. It does not depend on $g$.
 
-::: theorem thm:phj-unique (Uniqueness)
+::: theorem thm:phj-unique (Uniqueness) {lean="none: needs the Hopf-Lax formula and the semiconcavity estimate, which Mathlib does not have"}
 Let $H \in C^2(\mathbb{R}^n)$ be uniformly convex, and let $g \colon \mathbb{R}^n \to \mathbb{R}$ be Lipschitz. Then there is exactly one Lipschitz function $u$ on $\mathbb{R}^n \times [0, \infty)$ with these three properties:
 
 1. $u(x, 0) = g(x)$ for all $x$;

@@ -6,7 +6,7 @@ Riemann used the principle to prove that a harmonic function with given boundary
 
 ## Continuous data with infinite integrals
 
-::: proposition prop:pne-hadamard (Hadamard's example)
+::: proposition prop:pne-hadamard (Hadamard's example) {lean="none: needs a series of harmonic functions on the disc with a nonintegrable Dirichlet integral, a computation with Fourier series of the boundary not done here"}
 Let $B$ be the unit disc, and let $g(\theta) = \sum_{n=1}^\infty n^{-2} \sin(n! \, \theta)$ on its boundary.
 
 1. The function $g$ is continuous. The function $u(r, \theta) = \sum_{n=1}^\infty n^{-2} \, r^{n!} \sin(n! \, \theta)$ is continuous on $\bar B$, harmonic in $B$, and equal to $g$ on $\partial B$.
@@ -42,7 +42,7 @@ Weierstrass pointed at the second gap. Let $J(v) = \int_{-1}^1 x^2 v'(x)^2 \, dx
 
 Today one closes the gap with a complete space. Let $U$ be bounded, open and not empty, with any boundary. The energy space $V(U)$ of @def:psv-energy consists of limits of test functions, and with $D(u, v) = \int_U \nabla u \cdot \nabla v \, dx$ it is a Hilbert space, by Poincaré's inequality (@prop:psv-poincare). There $D(v) = D(v, v)$.
 
-::: theorem thm:pne-weak (The least energy)
+::: theorem thm:pne-weak (The least energy) {lean="none: Mathlib has no Sobolev space H^1_0 with the Riesz representation of the Dirichlet form"}
 Let $U$ be bounded, open and not empty, and let $f \in L^2(U)$. For $v \in V(U)$ let $J(v) = \frac12 D(v) - \int_U f v \, dx$.
 
 1. There is exactly one $u \in V(U)$ with $D(u, v) = \int_U f v \, dx$ for all $v \in V(U)$.
