@@ -2,7 +2,7 @@
 title: Analytic data
 ---
 
-For an ordinary equation with analytic coefficients the initial value gives the power series of the solution term by term. The Cauchy-Kovalevskaya theorem does the same for the Cauchy problem on a noncharacteristic surface. We prove it for linear systems.
+For an ordinary equation with analytic coefficients the initial value gives the power series of the solution. The Cauchy-Kovalevskaya theorem does the same for the Cauchy problem on a noncharacteristic surface. We prove it for linear systems.
 
 ## Functions of several complex variables
 
@@ -36,10 +36,10 @@ $$ u_t = Lu , \qquad u(0, x) = u_0(x) . $$ {#eq:pcl-system}
 2. Let $w$ be holomorphic for $|t| < T_1$, $x \in P_{r}$, with $r \le R - \delta$, and let $w$ satisfy @eq:pcl-system there. Then $w = u$ for $|t| < \min(T, T_1)$ and $x \in P_r$.
 :::
 
-The theorem is the **Cauchy-Kovalevskaya theorem** for linear systems. For a matrix $L$ the series is $e^{tL} u_0$, and it always converges. Here each use of $L$ contains a derivative, and @fig:pcl-radius shows how the proof pays for it.
+This is the **Cauchy-Kovalevskaya theorem** for linear systems. For a matrix $L$ the series is $e^{tL} u_0$, and it always converges. Here $L$ contains derivatives, and @fig:pcl-radius shows how the proof pays for them.
 
 ::: figure fig:pcl-radius {fig=n9-pcl-radius width=0.85}
-The loss of radius in the proof, for $k = 5$. Each use of $L$ goes from one polydisc to the next smaller one. The $k$ steps have the same length $\delta/k$ and lead from the radius $R$ to $R - \delta$.
+The loss of radius in the proof, for $k = 5$. Each use of $L$ goes to a smaller polydisc. The $k$ steps have the length $\delta/k$ and lead from the radius $R$ to $R - \delta$.
 :::
 
 ::: proof
@@ -57,15 +57,15 @@ Step 3. One term of the series $e^k = \sum_m k^m/m!$ is $k^k/k!$, so $k^k \le e^
 $$ \Big| \frac{t^k}{k!} (L^k u_0)_i(x) \Big| \le \frac{|t|^k}{k!} \cdot \frac{C^k e^k k!}{\delta^k} \lVert u_0 \rVert_R = \Big( \frac{|t|}{T} \Big)^k \lVert u_0 \rVert_R . $$ {#eq:pcl-term-bound}
 This is also true for $k = 0$. For $|t| \le T' < T$ the series has a convergent geometric majorant. So it converges uniformly, the sum is continuous, and it has the bound of part 1. By @cor:cif-series the sum is holomorphic in $t$ and in each $x_j$, and it can be differentiated term by term. The derivative in $t$ is
 $$ u_t = \sum_{k=1}^{\infty} \frac{t^{k-1}}{(k-1)!} L^k u_0 = \sum_{k=0}^{\infty} \frac{t^k}{k!} L (L^k u_0) = L u . $$
-In the last equality we took $L$ out of the sum. This is allowed, since $L$ contains only first derivatives in the $x_j$ and products with functions of $x$. At $t = 0$ only the term $u_0$ is left.
+In the last equality we took $L$ out of the sum. This is allowed, since $L$ contains only first derivatives in the $x_j$ and products with functions of $x$. At $t = 0$ the sum is $u_0$.
 
 Step 4. Let $w$ be as in part 2. By @lem:pcl-loss all derivatives of $w$ are holomorphic, so they are continuous and their order does not matter. The coefficients of $L$ do not contain $t$. So $\partial_t (Lw) = L(\partial_t w)$, and by induction $\partial_t^k w = L^k w$. At $t = 0$ this is $\partial_t^k w(0, x) = L^k u_0(x)$. So for fixed $x$ the functions $w$ and $u$ of $t$ have the same Taylor series at $0$, and they agree for $|t| < \min(T, T_1)$ by @thm:cif-analytic.
 :::
 
-The theorem holds near any point $x^0$ after a translation. If the coefficients and $u_0$ are real for real $x$, then all $L^k u_0$ are real there, and so is $u$ for real $t$. So real analytic data near a point of $\mathbb{R}^n$ give a real analytic solution near this point. The number $T$ does not depend on the size of $u_0$.
+A translation gives the theorem near any point $x^0$. If the coefficients and $u_0$ are real for real $x$, then so are all $L^k u_0$, and $u$ is real for real $t$. So real analytic data near a point of $\mathbb{R}^n$ give a real analytic solution near this point.
 
 ::: example ex:pcl-laplace-system (The Laplace equation as a system)
-Let $p = u_x$ and $q = u_y$ for a harmonic function $u(x, y)$, and let $y$ play the part of $t$. Then $p_y = q_x$ and $q_y = -p_x$. So $w = (p, q)$ satisfies $w_y = A w_x$ with $A = \begin{bmatrix} 0 & 1 \\ -1 & 0 \end{bmatrix}$. Here $\lVert A \rVert = 1$ and $B = 0$, so $C = 1$ for each $\delta$. If the data are holomorphic and bounded for $|x| < R$, the solution exists for $|x| < R - \delta$ and $|y| < \delta/e$. Hadamard's data $g_n$ are entire functions, and the solution $u_n$ exists on the whole plane. The theorem gives existence and uniqueness for these data. It does not say that the solution depends continuously on them in the sup norm over real $x$. On the disc $|x| < R$ in $\mathbb{C}$ the data are large: $|\sin nx|$ is close to $\frac12 e^{nR}$ near $x = iR$.
+Let $p = u_x$ and $q = u_y$ for a harmonic function $u(x, y)$, and let $y$ play the part of $t$. Then $p_y = q_x$ and $q_y = -p_x$. So $w = (p, q)$ satisfies $w_y = A w_x$ with $A = \begin{bmatrix} 0 & 1 \\ -1 & 0 \end{bmatrix}$. Here $\lVert A \rVert = 1$ and $B = 0$, so $C = 1$ for each $\delta$. If the data are holomorphic and bounded for $|x| < R$, the solution exists for $|x| < R - \delta$ and $|y| < \delta/e$. This does not contradict @prop:pcl-hadamard. The bound of the theorem uses the disc $|x| < R$ in $\mathbb{C}$, and there Hadamard's data are large: $|\sin nx|$ is close to $\frac12 e^{nR}$ near $x = iR$.
 :::
 
 ## More general equations

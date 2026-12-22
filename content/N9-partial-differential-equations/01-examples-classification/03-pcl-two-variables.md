@@ -4,7 +4,7 @@ title: Second-order equations in two variables
 
 This section studies the equation
 $$ a\, u_{xx} + 2b\, u_{xy} + c\, u_{yy} + H(x, y, u, u_x, u_y) = 0 $$ {#eq:pcl-second-order}
-on an open set $U \subseteq \mathbb{R}^2$. The coefficients $a$, $b$, $c$ are continuous real functions of $(x, y)$ with $(a, b, c) \ne (0, 0, 0)$ at each point. The solutions $u$ are of class $C^2$, so $u_{xy} = u_{yx}$ by @thm:schwarz. The factor $2$ makes the coefficients the entries of a symmetric matrix.
+on an open set $U \subseteq \mathbb{R}^2$. The coefficients $a$, $b$, $c$ are continuous real functions of $(x, y)$ with $(a, b, c) \ne (0, 0, 0)$ at each point. The solutions $u$ are of class $C^2$, so $u_{xy} = u_{yx}$ by @thm:schwarz.
 
 ::: definition def:pcl-types (The three types)
 At a point of $U$ the equation @eq:pcl-second-order is
@@ -13,12 +13,12 @@ At a point of $U$ the equation @eq:pcl-second-order is
 2. **parabolic** if $b^2 - ac = 0$;
 3. **elliptic** if $b^2 - ac < 0$.
 
-It has one of these types on $U$ if it has the type at each point of $U$.
+It has a type on $U$ if it has this type at each point of $U$.
 :::
 
-With $y = t$ the wave equation $c^2 u_{xx} - u_{tt} = 0$ has $b^2 - ac = c^2 > 0$, so it is hyperbolic. The heat equation $k u_{xx} - u_t = 0$ has $b = c = 0$, so it is parabolic. The Laplace equation has $b^2 - ac = -1$, so it is elliptic.
+With $y = t$ the wave equation $c^2 u_{xx} - u_{tt} = 0$ has $b^2 - ac = c^2 > 0$: it is hyperbolic. The heat equation $k u_{xx} - u_t = 0$ has $b = c = 0$: it is parabolic. The Laplace equation has $b^2 - ac = -1$: it is elliptic.
 
-The names come from conic sections. Replace $\partial_x$ by a number $p$ and $\partial_y$ by a number $q$. The terms of order $2$ give the [[quadratic-form]]
+The names come from conic sections. With numbers $p$ and $q$ in place of $\partial_x$ and $\partial_y$ the terms of order $2$ give the [[quadratic-form]]
 $$ Q(p, q) = a p^2 + 2b\, pq + c q^2 = \begin{bmatrix} p & q \end{bmatrix} \begin{bmatrix} a & b \\ b & c \end{bmatrix} \begin{bmatrix} p \\ q \end{bmatrix} . $$ {#eq:pcl-form}
 @fig:pcl-conics shows the curves $Q = 1$ for the three model equations. For the parabolic form a term of order $1$ gives the parabola $q = p^2$.
 
@@ -28,7 +28,7 @@ The level set $Q(p, q) = 1$. (a) $Q = p^2 + q^2$, elliptic: a closed curve. (b) 
 
 ## New coordinates
 
-A change of variables near a point is a pair $\xi = \xi(x, y)$, $\eta = \eta(x, y)$ of class $C^2$ whose [[jacobian-matrix]] $J = \begin{bmatrix} \xi_x & \xi_y \\ \eta_x & \eta_y \end{bmatrix}$ is invertible. By @thm:inverse-function it has an inverse of class $C^1$ near the point, and the formula for the derivative of the inverse shows that the inverse is of class $C^2$. Write $u(x, y) = v(\xi(x, y), \eta(x, y))$. The chain rule gives $u_x = v_\xi \xi_x + v_\eta \eta_x$, and then
+A change of variables near a point is a pair $\xi = \xi(x, y)$, $\eta = \eta(x, y)$ of class $C^2$ whose [[jacobian-matrix]] $J = \begin{bmatrix} \xi_x & \xi_y \\ \eta_x & \eta_y \end{bmatrix}$ is invertible. By @thm:inverse-function it has near the point an inverse of class $C^1$, and by the formula for its derivative the inverse is of class $C^2$. Write $u(x, y) = v(\xi(x, y), \eta(x, y))$. The chain rule gives $u_x = v_\xi \xi_x + v_\eta \eta_x$, and then
 $$ u_{xx} = v_{\xi\xi} \xi_x^2 + 2 v_{\xi\eta} \xi_x \eta_x + v_{\eta\eta} \eta_x^2 + v_\xi \xi_{xx} + v_\eta \eta_{xx} . $$ {#eq:pcl-uxx}
 The derivatives $u_{xy}$ and $u_{yy}$ have the same form. The last two terms have order $1$ in $v$. So the new equation is $A v_{\xi\xi} + 2B v_{\xi\eta} + C v_{\eta\eta} + \dots = 0$, where the dots contain only $\xi$, $\eta$, $v$, $v_\xi$ and $v_\eta$, and
 $$ \begin{aligned} A &= a \xi_x^2 + 2b\, \xi_x \xi_y + c \xi_y^2 , \\ B &= a \xi_x \eta_x + b (\xi_x \eta_y + \xi_y \eta_x) + c \xi_y \eta_y , \\ C &= a \eta_x^2 + 2b\, \eta_x \eta_y + c \eta_y^2 . \end{aligned} $$ {#eq:pcl-new-coefficients}
@@ -45,25 +45,25 @@ Let $M$ be the matrix of $Q$ in @eq:pcl-form. The rows of $J$ are $\nabla \xi$ a
 @exr:pcl-invariant asks for a second proof, without matrices.
 
 ::: example ex:pcl-wave-variables (The wave equation in the variables $x + ct$ and $x - ct$)
-Take $c^2 u_{xx} - u_{tt} = 0$ on the plane, with a constant $c > 0$, and let $\xi = x + ct$, $\eta = x - ct$. With $t$ in place of $y$ the coefficients of the equation are $c^2$, $0$ and $-1$, and $\xi_x = \eta_x = 1$, $\xi_t = c$, $\eta_t = -c$. So $A = c^2 - c^2 = 0$, $C = 0$ and $B = c^2 + c^2 = 2c^2$. The second derivatives of $\xi$ and $\eta$ are $0$, and the equation becomes $4c^2 v_{\xi\eta} = 0$.
+Take $c^2 u_{xx} - u_{tt} = 0$ on the plane, with $c > 0$, and let $\xi = x + ct$, $\eta = x - ct$. The coefficients are $c^2$, $0$ and $-1$, and $\xi_x = \eta_x = 1$, $\xi_t = c$, $\eta_t = -c$. So $A = c^2 - c^2 = 0$, $C = 0$ and $B = c^2 + c^2 = 2c^2$. The second derivatives of $\xi$ and $\eta$ are $0$, and the equation becomes $4c^2 v_{\xi\eta} = 0$.
 
 So $(v_\xi)_\eta = 0$, and $v_\xi = \varphi(\xi)$ for some continuous $\varphi$. Let $F$ be an antiderivative of $\varphi$. Then $(v - F(\xi))_\xi = 0$, so $v = F(\xi) + G(\eta)$ and
 $$ u(x, t) = F(x + ct) + G(x - ct) . $$ {#eq:pcl-two-waves}
-Each solution of class $C^2$ is a sum of a wave that moves to the left and a wave that moves to the right. Conversely, each pair of functions $F$, $G$ of class $C^2$ gives a solution. D'Alembert found this form in 1747 [@dalembert1747]. @fig:pcl-characteristics shows the two families of lines.
+Each solution of class $C^2$ is a sum of a wave that moves to the left and a wave that moves to the right. Conversely, all $F$ and $G$ of class $C^2$ give a solution. D'Alembert found this form in 1747 [@dalembert1747]. @fig:pcl-characteristics shows the two families of lines.
 :::
 
 ::: figure fig:pcl-characteristics {fig=n9-pcl-characteristics width=0.7}
-The lines $x + ct = \text{const}$ (dashed) and $x - ct = \text{const}$ (solid) for the wave equation with $c = 1$. In @eq:pcl-two-waves, $F$ is constant on each dashed line and $G$ on each solid line.
+The characteristics of the wave equation with $c = 1$. In @eq:pcl-two-waves, $F$ is constant on each dashed line and $G$ on each solid line.
 :::
 
 ## Curves on which $Q = 0$
 
-The wave equation became simple because $A = C = 0$: the new coordinates satisfy $Q(\nabla \xi) = Q(\nabla \eta) = 0$. We look for such functions in general. Suppose that $a \ne 0$, and let $\varphi$ satisfy $Q(\nabla \varphi) = 0$ and $\varphi_y \ne 0$. A curve $y = y(x)$ on which $\varphi$ is constant has $\varphi_x + \varphi_y y' = 0$. Put $\varphi_x = -y' \varphi_y$ in $Q(\nabla \varphi) = 0$ and divide by $\varphi_y^2$:
+The wave equation became simple because $Q(\nabla \xi) = Q(\nabla \eta) = 0$. We look for such functions in general. Let $a \ne 0$, and let $\varphi$ satisfy $Q(\nabla \varphi) = 0$ and $\varphi_y \ne 0$. A curve $y = y(x)$ on which $\varphi$ is constant has $\varphi_x + \varphi_y y' = 0$. Put $\varphi_x = -y' \varphi_y$ in $Q(\nabla \varphi) = 0$ and divide by $\varphi_y^2$:
 $$ a\, y'^2 - 2b\, y' + c = 0 , \qquad y' = \frac{b \pm \sqrt{b^2 - ac}}{a} . $$ {#eq:pcl-characteristic-ode}
-The solutions of this ordinary equation are called the characteristics of @eq:pcl-second-order. There are two families in the hyperbolic case, one in the parabolic case, and none in the elliptic case, where the roots are not real.
+The solutions of this ordinary equation are called the characteristics of @eq:pcl-second-order. There are two families in the hyperbolic case, one in the parabolic case, and none in the elliptic case.
 
 ::: pitfall pit:pcl-sign (The sign of the middle term)
-The equation for $y'$ has $-2b$, and the differential equation has $+2b$. For $u_{xx} + 2 u_{xy} - 3 u_{yy} = 0$ the slopes solve $y'^2 - 2y' - 3 = 0$, so they are $3$ and $-1$, not $-3$ and $1$. To check, $\varphi = y - 3x$ has $\nabla \varphi = (-3, 1)$ and $Q(-3, 1) = 9 - 6 - 3 = 0$.
+The equation for $y'$ has $-2b$. For $u_{xx} + 2 u_{xy} - 3 u_{yy} = 0$ the slopes solve $y'^2 - 2y' - 3 = 0$, so they are $3$ and $-1$, not $-3$ and $1$. To check, $\varphi = y - 3x$ has $\nabla \varphi = (-3, 1)$ and $Q(-3, 1) = 9 - 6 - 3 = 0$.
 :::
 
 ::: lemma lem:pcl-first-integral (A function that is constant on the solution curves)
@@ -87,9 +87,9 @@ Let $a$, $b$, $c$ be of class $C^\infty$ near a point $P$ with $(a, b, c) \ne (0
 :::
 
 ::: proof
-The plan has four steps: make $a \ne 0$, then choose $\xi$ and $\eta$ in each case. Let $d = b^2 - ac$ and $P = (x_0, y_0)$.
+The plan: Step 1 makes $a \ne 0$, and Steps 2 to 4 choose $\xi$ and $\eta$ in the three cases. Let $d = b^2 - ac$ and $P = (x_0, y_0)$.
 
-Step 1: we can take $a(P) \ne 0$. If $a(P) = 0$ and $c(P) \ne 0$, exchange $x$ and $y$. If $a(P) = c(P) = 0$, then $b(P) \ne 0$. In the variables $x' = x + y$, $y' = y$ the new first coefficient is $Q(1, 1) = 2b(P) \ne 0$. Both changes are linear, so the coefficients stay smooth, or constant, or real analytic. The type does not change, by @prop:pcl-invariant. We work near $P$, where $a \ne 0$.
+Step 1: we can take $a(P) \ne 0$. If $a(P) = 0$ and $c(P) \ne 0$, exchange $x$ and $y$. If $a(P) = c(P) = 0$, then $b(P) \ne 0$. In the variables $x' = x + y$, $y' = y$ the new first coefficient is $Q(1, 1) = 2b(P) \ne 0$. Both changes are linear, so the coefficients stay smooth, or constant, or real analytic, and the type does not change. We work near $P$, where $a \ne 0$.
 
 Step 2: the hyperbolic case. Here $d > 0$, so $\lambda_\pm = (b \pm \sqrt d)/a$ are of class $C^\infty$, with $\lambda_+ \ne \lambda_-$ and $a \lambda_\pm^2 - 2b \lambda_\pm + c = 0$. Let $\xi$ and $\eta$ be the functions of @lem:pcl-first-integral for $\lambda_+$ and $\lambda_-$. Then $\xi_x = -\lambda_+ \xi_y$, so
 $$ A = \xi_y^2 (a \lambda_+^2 - 2b \lambda_+ + c) = 0 , $$
@@ -111,7 +111,7 @@ For real $x$ consider the map $(x, s) \mapsto (x, Y(x; s))$ of $\mathbb{R} \time
 If $H$ is linear in $u$, $u_x$ and $u_y$, then the lower terms are linear too, by @eq:pcl-uxx. In the hyperbolic case the variables $\xi + \eta$ and $\xi - \eta$ give a second form, $v_{\xi\xi} - v_{\eta\eta} + \text{lower terms} = 0$.
 
 ::: remark rem:pcl-smooth-elliptic (Smooth coefficients in the elliptic case, stated)
-Part 3 is true for all coefficients of class $C^\infty$. The proof above does not give it, since a smooth $\lambda$ has no values at complex points. One must solve the system $A = C$, $B = 0$ in another way. Its solutions are called isothermal coordinates, and Chern gives a proof [@chern1955].
+Part 3 is true for all coefficients of class $C^\infty$. The proof above does not give this, since a smooth $\lambda$ has no values at complex points. The solutions of $A = C$, $B = 0$ are called isothermal coordinates, and Chern proves that they exist [@chern1955].
 :::
 
 ## An equation that changes its type
@@ -123,11 +123,11 @@ For $y < 0$ equation @eq:pcl-characteristic-ode is $y\, y'^2 + 1 = 0$, that is $
 $$ x \pm \tfrac23 (-y)^{3/2} = \text{const} . $$ {#eq:pcl-tricomi-curves}
 At a point $(x_0, 0)$ two of these curves meet with a common vertical tangent. For $\xi = x + \frac23 (-y)^{3/2}$, $\eta = x - \frac23 (-y)^{3/2}$ and $s = \sqrt{-y}$ we have $\xi_y = -s$, $\eta_y = s$, $\xi_{yy} = \frac{1}{2s}$ and $\eta_{yy} = -\frac{1}{2s}$. So $A = C = 0$ and $B = -2s^2$. The equation becomes $-4s^2 v_{\xi\eta} + \frac{1}{2s} (v_\xi - v_\eta) = 0$. Since $\xi - \eta = \frac43 s^3$, this is
 $$ v_{\xi\eta} = \frac{v_\xi - v_\eta}{6 (\xi - \eta)} . $$
-The coefficient has no limit on the line $y = 0$, where $\xi = \eta$. The theorem does not apply there, since the type is not constant near a point of that line.
+The coefficient has no limit on the line $y = 0$, where $\xi = \eta$. The theorem does not apply there, since the type changes.
 :::
 
 ::: figure fig:pcl-tricomi {fig=n9-pcl-tricomi width=0.85}
-The Tricomi equation. Above the line $y = 0$ it is elliptic and has no real characteristics. Below the line the two families @eq:pcl-tricomi-curves start vertically from the line.
+The Tricomi equation. Above the line $y = 0$ it has no real characteristics. Below it the two families @eq:pcl-tricomi-curves start vertically from the line.
 :::
 
 ::: check chk:pcl-two-variables

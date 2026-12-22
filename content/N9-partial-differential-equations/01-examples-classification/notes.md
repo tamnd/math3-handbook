@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-Partial differential equations entered mathematics with the vibrating string. D'Alembert found the wave equation and its solution as two traveling waves in a memoir of the Berlin Academy for 1747 [@dalembert1747]. Laplace studied the equation with his name in the 1780s, for the attraction of planets that are not balls. Fourier derived the heat equation from the balance of heat and his law for the flux, and solved it with trigonometric series, in his book of 1822 [@fourier1822].
+Partial differential equations entered mathematics with the vibrating string. D'Alembert found the wave equation and its solution as two traveling waves in a memoir of the Berlin Academy for 1747 [@dalembert1747]. Laplace studied the equation with his name in the 1780s, for the attraction of planets. Fourier derived the heat equation from the balance of heat and his law for the flux, and solved it with trigonometric series, in his book of 1822 [@fourier1822].
 
-Cauchy proved in 1842 that analytic problems have analytic solutions, for linear systems and with majorants. Kovalevskaya, a student of Weierstrass, found the general theorem independently, and published it in 1875 as part of her doctoral work [@kovalevskaya1875]. The paper contains the example with the heat equation of @prop:pcl-heat-diverges, which shows why the surface must not be characteristic. Cooke's book follows her papers in detail [@cooke1984].
+Cauchy proved in 1842 with majorants that some analytic problems have analytic solutions. Kovalevskaya, a student of Weierstrass, found the general theorem independently. She published it in 1875 as part of her doctoral work [@kovalevskaya1875]. The paper contains the example with the heat equation of @prop:pcl-heat-diverges, which shows why the surface must not be characteristic. Cooke's book follows her papers in detail [@cooke1984].
 
 Hadamard asked in 1902 which problems of physics have exactly one solution [@hadamard1902]. His lectures at Yale contain the example of @prop:pcl-hadamard and the theory of characteristics for equations of order $2$ [@hadamard1923]. Lewy's equation of 1957 surprised the experts, who had expected that smooth linear equations have local solutions [@lewy1957].
 

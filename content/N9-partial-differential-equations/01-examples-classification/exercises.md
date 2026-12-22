@@ -14,7 +14,7 @@ Find the order of each equation, and say if it is linear, semilinear, quasilinea
 :::
 
 ::: exercise exr:pcl-type-constant {level=1}
-Find the type and the characteristics of $u_{xx} + 4u_{xy} + u_{yy} = 0$. Then write all its solutions of class $C^2$ on the plane with two free functions.
+Find the type and the characteristics of $u_{xx} + 4u_{xy} + u_{yy} = 0$. Then write all its solutions of class $C^2$ on the plane.
 :::
 
 ::: exercise exr:pcl-mixed-derivative {level=1}
@@ -35,12 +35,12 @@ Find the characteristics and the canonical form of $u_{xx} - x^2 u_{yy} = 0$ for
 :::
 
 ::: exercise exr:pcl-invariant {level=2}
-1. Prove the formula $B^2 - AC = (\xi_x \eta_y - \xi_y \eta_x)^2 (b^2 - ac)$ of @prop:pcl-invariant without matrices: expand the left side with @eq:pcl-new-coefficients and collect the terms with $a^2$, $ab$, $ac$, $b^2$, $bc$ and $c^2$.
+1. Prove the formula $B^2 - AC = (\xi_x \eta_y - \xi_y \eta_x)^2 (b^2 - ac)$ of @prop:pcl-invariant without matrices: expand the left side and collect the terms with $a^2$, $ab$, $ac$, $b^2$, $bc$ and $c^2$.
 2. Show that @eq:pcl-second-order is elliptic at a point if and only if the only real solution of $Q(p, q) = 0$ is $(0, 0)$. Deduce again that a change of variables keeps an elliptic equation elliptic.
 :::
 
 ::: exercise exr:pcl-variable-conduction {level=2}
-In a rod the coefficient $\lambda$ of Fourier's law depends on the place: $\lambda = \lambda(x) > 0$ is of class $C^1$.
+In a rod the coefficient $\lambda$ of Fourier's law depends on the place: $\lambda = \lambda(x) > 0$ is of class $C^1$, and $\kappa > 0$ is constant.
 
 1. Derive the equation $\kappa u_t = (\lambda u_x)_x$ from the balance law. What is its type?
 2. Find the solution on $[0, 1]$ that does not depend on $t$ and has $u(0) = 0$, $u(1) = 1$. Compute it for $\lambda(x) = 1 + x$.
@@ -72,7 +72,7 @@ Consider the wave equation $u_{tt} = c^2 \Delta u$ in $\mathbb{R}^n \times \math
 Let $u_0$ be holomorphic and bounded for $|x| < R$ in $\mathbb{C}$, and consider $u_t = u_x$, $u(0, x) = u_0(x)$.
 
 1. Write the series @eq:pcl-exponential-series, and find its sum and the values of $t$ for which it must converge.
-2. For $u_0(x) = \frac{1}{1 - x}$ find all $t \in \mathbb{C}$ for which the series converges at $x$.
+2. For $u_0(x) = \frac{1}{1 - x}$ find all $t \in \mathbb{C}$ for which the series converges at $x$, where $|x| < 1$.
 3. Compare with the number $T$ of @thm:pcl-kovalevskaya. Which step of the proof loses the factor $e$, and how can one avoid the loss for this equation?
 :::
 
@@ -102,7 +102,7 @@ Kovalevskaya proved her theorem with majorant series. For power series write $\s
 :::
 
 ::: exercise exr:pcl-hadamard-lectures {level=4 source=hadamard1923}
-Hadamard explains in his lectures that the problem @eq:pcl-hadamard-problem has no solution for most data. Let $D^+ = \{ (x, y) : x^2 + y^2 < r^2, \ y > 0 \}$ and $I = (-r, r)$. Let $u$ be harmonic in $D^+$. Suppose that its derivatives of order at most $2$ extend continuously to $D^+ \cup I$, and that $u(x, 0) = 0$ and $u_y(x, 0) = g(x)$ on $I$.
+By Hadamard's lectures the problem @eq:pcl-hadamard-problem has no solution for most data. Let $D^+ = \{ (x, y) : x^2 + y^2 < r^2, \ y > 0 \}$ and $I = (-r, r)$. Let $u$ be harmonic in $D^+$. Suppose that its derivatives of order at most $2$ extend continuously to $D^+ \cup I$, and that $u(x, 0) = 0$ and $u_y(x, 0) = g(x)$ on $I$.
 
 1. Show that $h = u_y + i u_x$ is a holomorphic function of $z = x + iy$ in $D^+$.
 2. Use the reflection principle (@thm:harm-schwarz-reflection) to show that $g$ is real analytic on $I$.
@@ -114,12 +114,12 @@ A steady flow of a gas with the Mach number $M \ge 0$, disturbed a little, has a
 :::
 
 ::: exercise exr:pcl-lean-heat {level=2 lean=true}
-In Lean with Mathlib, prove that $u(x, t) = e^{-t} \sin x$ satisfies $u_t = u_{xx}$. State it with `HasDerivAt`: at each point, one number is the derivative of $u$ in $t$ and also the derivative in $x$ of $e^{-t} \cos x$, and $e^{-t} \cos x$ is the derivative of $u$ in $x$.
+In Lean with Mathlib, prove that $u(x, t) = e^{-t} \sin x$ satisfies $u_t = u_{xx}$. State $u_t$, $u_x$ and $(u_x)_x$ with `HasDerivAt`.
 :::
 
 ## Talk about it
 
-- The heat equation needs one function at $t = 0$, and the wave equation needs two. Discuss how the characteristic surfaces explain this. Which data would you ask for the equation $u_{ttt} = \Delta u$?
-- Hadamard thought that problems that are not well posed have no physical meaning. Find a problem from medicine, geology or the police that is not well posed and still must be solved. What extra information do people use?
+- The heat equation needs one function at $t = 0$, and the wave equation needs two. How do the characteristic surfaces explain this? Which data would you ask for the equation $u_{ttt} = \Delta u$?
+- Find a problem from medicine or geology that is not well posed and still must be solved. What extra information do people use?
 - Teach the three types to someone who knows only conic sections and the second derivative. Use @fig:pcl-conics and one example of each type.
-- Project: write a program that solves @eq:pcl-hadamard-problem by steps in $y$ on a grid, with the data $g = 0$ and a rounding error of $10^{-16}$ at one point. Plot the largest value of the solution at $y = 1$ against the step $h$, and compare with Section 1.8.
+- Project: solve @eq:pcl-hadamard-problem by steps in $y$ on a grid, with $g = 0$ and an error of $10^{-16}$ at one point. Plot the largest value at $y = 1$ against the step $h$, and compare with Section 1.8.

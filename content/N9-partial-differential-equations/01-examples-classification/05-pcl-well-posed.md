@@ -12,7 +12,7 @@ Cauchy data give $u$ and all normal derivatives of order less than $m$ on a surf
 Where the data are given for each type. (a) Laplace equation: one condition on the whole boundary. (b) Heat equation on an interval: $u$ at $t = 0$ and one condition at each end. (c) Wave equation on an interval: $u$ and $u_t$ at $t = 0$ and one condition at each end.
 :::
 
-@fig:pcl-data shows the data that fit each type, as Chapters 3 to 6 prove. Nothing is given at the final time.
+@fig:pcl-data shows the data that fit each type, as Chapters 3 to 6 prove.
 
 ::: definition def:pcl-well-posed (Well-posed problem)
 A problem consists of an equation, a set $X$ of data and a set $Y$ of functions in which a solution is sought. On $X$ and $Y$ a distance is given. The problem is a **well-posed problem** if:
@@ -22,7 +22,7 @@ A problem consists of an equation, a set $X$ of data and a set $Y$ of functions 
 3. the solution depends continuously on the data: if $g_n \to g$ in $X$, then the solutions satisfy $u_n \to u$ in $Y$.
 :::
 
-Hadamard asked for the first two properties in 1902 [@hadamard1902], and his lectures discuss the third [@hadamard1923]. The third property has a practical meaning. Data from a measurement have errors, and a program rounds numbers. Without the third property the computed solution can have nothing to do with the true one. The answer depends on $X$ and $Y$, so a claim that a problem is well posed must name them.
+Hadamard asked for the first two properties in 1902 [@hadamard1902], and his lectures discuss the third [@hadamard1923]. Measured data have errors, and a program rounds numbers. Without the third property the computed solution can have nothing to do with the true one. A claim that a problem is well posed must name $X$ and $Y$.
 
 ::: example ex:pcl-neumann (A problem without uniqueness)
 Consider $\Delta u = 0$ in $U$ with $\partial_\nu u = h$ on $\partial U$. If $u$ is a solution, then so is $u + C$ for each constant $C$, and the second property fails. The first one fails too. By the divergence theorem $\int_{\partial U} h \, dS = \int_U \Delta u \, dx = 0$ for a solution of class $C^2$ up to the boundary. So there is no such solution when $\int_{\partial U} h \, dS \ne 0$.
@@ -62,22 +62,22 @@ For the last claim, suppose that the problem is well posed. By uniqueness $u_n$ 
 :::
 
 ::: example ex:pcl-hadamard-numbers (Hadamard's data with $n = 100$)
-For $n = 100$ the data have the size $e^{-10} = 4.54 \cdot 10^{-5}$. The wave length is $2\pi/100 = 0.063$, so a graph of $g_{100}$ looks like a thick line. At $y = 1$ the solution has the size
+For $n = 100$ the data have the size $e^{-10} = 4.54 \cdot 10^{-5}$. At $y = 1$ the solution has the size
 $$ \frac{e^{-10}}{100} \sinh 100 = \frac{e^{90}}{200} \big( 1 - e^{-200} \big) = 6.10 \cdot 10^{36} . $$
-At $y = 0.1$, where $e^{-10} \sinh 10$ is close to $\frac12$, the size is still only $0.0050$. The growth comes from the factor $\sinh(ny)/n$.
+At $y = 0.1$, where $e^{-10} \sinh 10$ is close to $\frac12$, the size is still only $0.0050$.
 :::
 
 ::: figure fig:pcl-hadamard {fig=n9-pcl-hadamard width=0.75}
 The size $e^{-\sqrt n}$ of the data and the size @eq:pcl-hadamard-size of the solution at $y = 1$, on a logarithmic scale. At $n = 100$ they are $4.5 \cdot 10^{-5}$ and $6.1 \cdot 10^{36}$.
 :::
 
-Existence fails too. If $g$ is not real analytic, @eq:pcl-hadamard-problem has no solution of class $C^2$ on $y \ge 0$, however small the strip (@exr:pcl-hadamard-lectures). In contrast, one condition on the whole boundary of a disc gives a well-posed problem for the same equation.
+Existence fails too. If $g$ is not real analytic, @eq:pcl-hadamard-problem has no solution of class $C^2$ on a strip $0 \le y < \delta$ (@exr:pcl-hadamard-lectures). In contrast, one condition on the whole boundary of a disc gives a well-posed problem for the same equation.
 
 ## The heat equation backward in time
 
-Let the temperature of a rod be known at the time $T$. What was it at the time $0$? With $s = T - t$ the heat equation $u_t = u_{xx}$ becomes $u_s = -u_{xx}$. Its solution with the data $\sin nx$ at $s = 0$ is $e^{n^2 s} \sin nx$. An error of the size $\varepsilon$ and the frequency $n$ grows by the factor $e^{n^2 s}$, which is even larger than in Hadamard's example. @exr:pcl-backward-heat makes this precise. Forward in time the same modes decrease, and the problem is well posed.
+Let the temperature of a rod be known at the time $T$. What was it at the time $0$? With $s = T - t$ the heat equation $u_t = u_{xx}$ becomes $u_s = -u_{xx}$. Its solution with the data $\sin nx$ at $s = 0$ is $e^{n^2 s} \sin nx$. So an error of the frequency $n$ grows by the factor $e^{n^2 s}$, even more than in Hadamard's example. @exr:pcl-backward-heat makes this precise.
 
-Such problems occur in practice, for example in the search for the source of a pollution from later measurements. One then needs more information, such as a bound for the size of the solution [@isakov2017].
+Such problems occur in practice, for example in the search for the source of a pollution. One then needs more information, such as a bound for the solution [@isakov2017].
 
 ::: check chk:pcl-well-posed
 1. Which of the three properties fail for $u_x = 0$ on the plane with the data $u(x, 0) = g(x)$?
