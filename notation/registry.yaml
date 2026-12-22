@@ -364,6 +364,8 @@ symbols:
         meaning: the set of the checks that are joined to at least one position of S, as N(S)
       - scope: N9/07-separation-eigenfunctions
         meaning: the number of the Dirichlet eigenvalues that are at most lambda, as N(lambda)
+      - scope: P4/12-continuous-martingales
+        meaning: the normal law with a given mean and variance
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -453,6 +455,8 @@ symbols:
         meaning: the largest step of a path on the dyadic grid D_n, as M_n
       - scope: P4/11-brownian-paths
         meaning: 'the maximum of a path on the interval [a, b], as M_{a,b}'
+      - scope: P4/12-continuous-martingales
+        meaning: 'the value at the time t of a martingale, or the maximum of a Brownian motion on [0, t], as M_t'
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -539,6 +543,8 @@ symbols:
         scope: D11
       - scope: C5/05-classification
         meaning: the posterior probability of class k at x
+      - scope: P4/12-continuous-martingales
+        meaning: 'the density of the increment of a Brownian motion over the time t, as p_t(z)'
   - latex: '\operatorname{tr} .'
     meaning: the trace of a square matrix, the sum of its diagonal entries
     concept: trace
@@ -626,6 +632,8 @@ symbols:
         meaning: the weight lattice of a root system
       - scope: G6/07-abel-jacobi
         meaning: the lattice of the vectors \Pi(c) in \mathbb{C}^g
+      - scope: P4/12-continuous-martingales
+        meaning: a null event outside of which the limits of a path exist
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -1015,6 +1023,8 @@ symbols:
         meaning: the spectral measure of a stationary process
       - scope: C6/09-sparse-representations
         meaning: the mutual coherence of the dictionary A
+      - scope: P4/12-continuous-martingales
+        meaning: 'the drift of a Brownian motion, its mean per unit of time'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -2388,6 +2398,8 @@ symbols:
         meaning: the heat kernel on R^n, K_t(x) = (4 pi t)^(-n/2) e^(-|x|^2/(4t))
       - scope: P4/09-gaussian-processes
         meaning: the covariance function K_H of fractional Brownian motion with the Hurst index H
+      - scope: P4/12-continuous-martingales
+        meaning: 'the number of the round trips that are complete by the time t, as K_t'
       - scope: T2/11-p-adic-numbers
         meaning: the completion of a number field K at a prime p of K, a finite extension of Q_p
   - latex: 'Q_{.}'
@@ -2590,6 +2602,8 @@ symbols:
         meaning: the time 1/(4a) up to which data with the growth constant a have a solution, as T_a
       - scope: N8/12-applications-to-differential-equations
         meaning: the operator with the Fourier multiplier m, u -> F^{-1}(m hat u), as T_m
+      - scope: P4/12-continuous-martingales
+        meaning: 'the first time at which a path is at the level a or in the set A, as T_a and T_A'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -2611,6 +2625,8 @@ symbols:
         meaning: the Rayleigh quotient R_T(x) = <x, T x> / ||x||^2 of a self-adjoint operator T
       - scope: D5/06-cyclic-codes
         meaning: the ring F_q[x]/(x^n - 1), whose elements are the words of length n, as R_n
+      - scope: P4/12-continuous-martingales
+        meaning: 'the end of the round trip number n between two levels, as R_n'
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -2700,6 +2716,8 @@ symbols:
         meaning: the standard deviation of an Ornstein-Uhlenbeck process
       - scope: G7/03-morphisms-rational-maps
         meaning: the Segre embedding of a product of two projective spaces
+      - scope: P4/12-continuous-martingales
+        meaning: a stopping time
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -2986,6 +3004,8 @@ symbols:
         meaning: the step in space of a scheme on a grid
       - scope: C6/01-lti-systems
         meaning: 'the impulse response of a linear time-invariant system'
+      - scope: P4/12-continuous-martingales
+        meaning: 'the length of a time step, or a function of the distance to 0 whose Laplacian is 0 away from 0'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -3961,6 +3981,8 @@ symbols:
         meaning: the clique number of a graph G, the largest size of a clique, as omega(G)
       - scope: P4/11-brownian-paths
         meaning: the largest increment of a path over a time of at most h in [0, 1], as \omega(h)
+      - scope: P4/12-continuous-martingales
+        meaning: the probability that a planar Brownian motion leaves a region through a given part of its boundary
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -4623,6 +4645,8 @@ symbols:
         scope: D5/01-codes-channel
       - scope: T2/08-quadratic-fields
         meaning: the class number of the quadratic field with discriminant d
+      - scope: P4/12-continuous-martingales
+        meaning: 'the joint density of the maximum and the end value, or the radial function of the recurrence proof'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -4935,6 +4959,8 @@ symbols:
         meaning: the final size of an epidemic
       - scope: G6/10-fuchsian-groups
         meaning: the map z -> z + 1 of the upper half-plane
+      - scope: P4/12-continuous-martingales
+        meaning: 'the end of a time interval [0, T], or the first time at a level'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -4987,6 +5013,8 @@ symbols:
         meaning: the parameters of a covariance
       - scope: N9/09-hamilton-jacobi-equation
         meaning: the constant of uniform convexity of the Hamiltonian H
+      - scope: P4/12-continuous-martingales
+        meaning: the parameter of the exponential martingale
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -5016,6 +5044,8 @@ symbols:
         meaning: the Wronskian of a basis of the holomorphic differentials in a chart z, as W_z
       - scope: P4/08-branching-processes
         meaning: the ratio Z_n/m^n of the size of generation n to its mean, a martingale
+      - scope: P4/12-continuous-martingales
+        meaning: 'the motion after a stopping time at the time t, as W_t'
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -7096,6 +7126,8 @@ symbols:
         meaning: the space of the marks, and M_t a Poisson process of rate 1
       - scope: P4/08-branching-processes
         meaning: the mean matrix of a branching process with several types
+      - scope: P4/12-continuous-martingales
+        meaning: 'a martingale in continuous time, or the process of the maximum of a Brownian motion'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -7944,6 +7976,8 @@ symbols:
         meaning: 'a syndrome'
       - scope: N8/12-applications-to-differential-equations
         meaning: the function sin(2 pi t|xi|)/(2 pi|xi|) of xi, the factor of the velocity in the wave equation, as S_t
+      - scope: P4/12-continuous-martingales
+        meaning: 'the first time at the distance rho from 0, as S_rho'
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -8185,6 +8219,8 @@ symbols:
         meaning: the number of positive roots of a root system
       - scope: P4/08-branching-processes
         meaning: the total progeny of a branching process
+      - scope: P4/12-continuous-martingales
+        meaning: 'a constant bound of a stopping time, or the regular modification of a martingale'
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -8570,6 +8606,9 @@ symbols:
     meaning: the law of the canonical Markov chain that starts at x; \mathbb{E}_x is its expectation
     concept: canonical-markov-chain
     volume: P3
+    local:
+      - scope: P4/12-continuous-martingales
+        meaning: the probability for a Brownian motion with the start x
   - latex: 'N_t'
     meaning: the number of arrivals of a Poisson process by the time t
     concept: poisson-process
@@ -8581,6 +8620,8 @@ symbols:
         meaning: 'the Yule process'
       - scope: P4/07-renewal-theory
         meaning: the number of renewals up to t
+      - scope: P4/12-continuous-martingales
+        meaning: "the martingale of Dynkin's formula, or the count of a Poisson process"
   # P3 Probability Theory, Chapter 13
   - latex: '\mathbb{W}'
     meaning: the Wiener measure on the space of continuous paths
@@ -8682,6 +8723,8 @@ symbols:
         meaning: the limit of the ratios Z_n/m^n of a branching process
       - scope: C6/02-sampling
         meaning: the width of the band [-W/2, W/2] of a band-limited function
+      - scope: P4/12-continuous-martingales
+        meaning: 'the motion after a stopping time, with the start 0'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -8717,6 +8760,8 @@ symbols:
         meaning: the extinction probability of a branching process
       - scope: N9/06-wave-equation
         meaning: the growth rate of the leapfrog scheme, 1 for lambda at most 1 and (lambda + sqrt(lambda^2 - 1))^2 above 1
+      - scope: P4/12-continuous-martingales
+        meaning: the probability that the exit is at the upper end of the interval
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -8755,6 +8800,8 @@ symbols:
         meaning: the largest eigenvalue of the mean matrix
       - scope: P4/10-brownian-construction
         meaning: the metric of C[0, \infty)
+      - scope: P4/12-continuous-martingales
+        meaning: the distance from 0
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -8825,6 +8872,9 @@ symbols:
   - latex: '\mathbb{E}_x'
     meaning: the expectation under \mathbb{P}_x
     volume: P3
+    local:
+      - scope: P4/12-continuous-martingales
+        meaning: the mean for a Brownian motion with the start x
   - latex: 'G_n'
     meaning: the gaps of a Poisson process
     volume: P3
@@ -8905,6 +8955,9 @@ symbols:
     meaning: the canonical process, X_t(\omega) = \omega(t)
     concept: canonical-process
     volume: P4
+    local:
+      - scope: P4/12-continuous-martingales
+        meaning: 'the motion with drift, B_t + mu t, or another process in continuous time'
   - latex: '\mathcal{E}_X'
     meaning: the exchangeable σ-algebra of a sequence X
     volume: P4
@@ -9746,6 +9799,8 @@ symbols:
         meaning: the initial value of a transport equation
       - scope: T2/04-ramification
         meaning: the number of primes over a given prime
+      - scope: P4/12-continuous-martingales
+        meaning: the last zero of a Brownian motion before the time 1
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -10143,6 +10198,8 @@ symbols:
         meaning: the polynomial x^4y^4(x^4 - y^4)^4 of the theorem of Gleason
       - scope: P4/08-branching-processes
         meaning: the number of children of an individual in a branching process
+      - scope: P4/12-continuous-martingales
+        meaning: 'a random sign, or an exponential time'
   # C8 Classical Mechanics, Chapter 10
   - latex: 'g^\tau'
     meaning: the action of tau in R^n by the flows of n commuting fields, one after the other
