@@ -2544,3 +2544,51 @@
     vi: [công thức đối xứng của Selberg]
   home: T3/03-prime-number-theorem/07-anpt-selberg
   prerequisites: [von-mangoldt-function, chebyshev-function, partial-summation]
+# T5 Local Fields, Chapter 2
+- id: uniformizer-expansion
+  term:
+    en: expansion in a uniformizer
+    vi: khai triển theo phần tử đơn trị hóa
+  forms:
+    en: [expansions in a uniformizer, expansion in the uniformizer]
+    vi: [các khai triển theo phần tử đơn trị hóa]
+  home: T5/02-completions/04-lcmp-expansion
+  prerequisites: [uniformizer, completion, p-adic-expansion]
+- id: formal-laurent-series
+  term:
+    en: formal Laurent series
+    vi: chuỗi Laurent hình thức
+  forms:
+    en: [field of formal Laurent series]
+    vi: [trường các chuỗi Laurent hình thức]
+  home: T5/02-completions/05-lcmp-laurent
+  prerequisites: [formal-power-series, discrete-valuation]
+  mathlib: LaurentSeries
+- id: local-field
+  term:
+    en: local field
+    vi: trường địa phương
+  forms:
+    en: [local fields]
+    vi: [các trường địa phương]
+  home: T5/02-completions/06-lcmp-local-fields
+  prerequisites: [locally-compact, discrete-valuation, finite-field, completion]
+  mathlib: IsNonarchimedeanLocalField
+- id: normalized-absolute-value
+  term:
+    en: normalized absolute value
+    vi: giá trị tuyệt đối chuẩn hóa
+  forms:
+    en: [normalized absolute values]
+    vi: [các giá trị tuyệt đối chuẩn hóa]
+  home: T5/02-completions/06-lcmp-local-fields
+  prerequisites: [local-field, absolute-value-on-field]
+- id: global-field
+  term:
+    en: global field
+    vi: trường toàn cục
+  forms:
+    en: [global fields]
+    vi: [các trường toàn cục]
+  home: T5/02-completions/08-lcmp-global
+  prerequisites: [number-field, finite-field]
