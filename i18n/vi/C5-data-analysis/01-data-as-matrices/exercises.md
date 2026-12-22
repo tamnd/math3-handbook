@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C5-data-analysis/01-data-as-matrices/exercises.md
-source_hash: "a3a64af3"
+source_hash: "da91c52f"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Hãy dùng `examples/C5/describe` để tính tỷ phần phương sai của b�
 
 ::: exercise exr:dmx-lean {level=2 lean=true}
 Hãy chứng minh trong Lean, với Mathlib, rằng $X^{\mathsf T} X$ nửa xác định dương với mọi ma trận thực $X$. Hãy dùng `Matrix.posSemidef_conjTranspose_mul_self`.
+:::
+
+::: lean exr:dmx-lean
 :::
 
 ::: exercise exr:dmx-iris-correlation {level=1 compute=true}

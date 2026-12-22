@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C5-data-analysis/05-classification/exercises.md
-source_hash: "5457377a"
+source_hash: "d458d121"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ import Mathlib.Analysis.SpecialFunctions.Sigmoid
 theorem clf_sigmoid_neg (x : ℝ) : Real.sigmoid (-x) = 1 - Real.sigmoid x := by
   sorry
 ```
+:::
+
+::: lean exr:clf-lean-sigmoid
 :::
 
 ::: exercise exr:clf-tumour-four {level=2 compute=true}

@@ -18,6 +18,9 @@ In a bootstrap sample of size $n$, a given row appears with the probability $1 -
 Each of the $n$ draws misses the row $i$ with the probability $1 - 1/n$, independently of the others. So all draws miss it with the probability $(1 - 1/n)^n$. The number of distinct rows is the sum of the $n$ indicators of the events that row $i$ appears, and its mean is $n(1 - (1 - 1/n)^n)$. Finally $n \log(1 - 1/n) \to -1$, since $\log(1 - h)/h \to -1$ as $h \to 0$, so $(1 - 1/n)^n \to e^{-1}$.
 :::
 
+::: lean prop:msel-bootstrap-distinct
+:::
+
 The probability is 0.75 for $n = 2$, 0.651 for $n = 10$ and 0.632 for $n = 1000$ (@fig:msel-bootstrap). The test `TestBootstrap` draws 1000 samples of size 1000 with the seed 1 and finds the mean fraction of distinct rows within 0.01 of 0.632. So about 63 percent of the rows in the plain estimate are rows the fit has seen.
 
 ::: figure fig:msel-bootstrap {fig=c5-msel-bootstrap width=0.85}

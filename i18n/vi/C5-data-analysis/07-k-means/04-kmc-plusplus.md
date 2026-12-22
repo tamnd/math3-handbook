@@ -1,7 +1,7 @@
 ---
 title: "k-means++"
 source: content/C5-data-analysis/07-k-means/04-kmc-plusplus.md
-source_hash: "d204d451"
+source_hash: "e10d1785"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một khởi tạo đều đặt các tâm vào nơi các điểm dày đặc. M
 Cho $M$ là một tập tâm khác rỗng. Với một điểm $x$, đặt $D(x) = \min_{m \in M} \lVert x - m \rVert$. Phép khởi tạo **k-means++** chọn $k$ tâm từ các điểm. Tâm đầu tiên là một điểm được chọn đều. Khi số tâm đã chọn còn ít hơn $k$, tâm tiếp theo là $x_i$ với xác suất
 $$ \frac{D(x_i)^2}{\sum_{l=1}^{n} D(x_l)^2} , $$ {#eq:kmc-d2}
 trong đó $D$ tính theo các tâm đã chọn. Quy tắc này được gọi là lấy mẫu $D^2$.
+:::
+
+::: lean def:kmc-plusplus
 :::
 
 Một điểm đã là tâm có $D = 0$, nên nó không bao giờ được chọn hai lần. Nếu mọi $D(x_l)$ đều bằng 0, thì số điểm phân biệt ít hơn $k$, và chương trình dừng. Thuật toán Lloyd sau đó bắt đầu từ $k$ điểm khởi tạo.
@@ -71,6 +74,9 @@ Cho $A$ là một tập chỉ số khác rỗng, và cho $a$ được chọn đ�
 ::: proof
 Theo @eq:kmc-pairs,
 $$ E \, \varphi_A(\{x_a\}) = \frac{1}{|A|} \sum_{a \in A} \sum_{i \in A} \lVert x_i - x_a \rVert^2 = 2 W(A) . $$
+:::
+
+::: lean lem:kmc-first-centre
 :::
 
 Bổ đề thứ hai nói rằng một tâm chọn sau cũng tốt gần bằng như vậy, dù nó được rút theo @eq:kmc-d2 chứ không đều. Với điều kiện lấy mẫu $D^2$ chọn một điểm của $A$, điểm đó là $x_a$ với xác suất $D(x_a)^2 / \sum_{i \in A} D(x_i)^2$.
