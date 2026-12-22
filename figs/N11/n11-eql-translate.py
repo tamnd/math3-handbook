@@ -47,7 +47,7 @@ def draw(one, two):
     one.label((-1.32, -0.62), r"U - \tau", pos="below left", size="footnotesize", color="accent")
     two.axes(-1.2, 1.1, -0.1, 1.6, xlabel="z", ylabel="", xticks=(), yticks=(), origin=(-1.2, -0.1), zero="", over=0.08)
     two.path([(-1 + i / 50, u(-1 + i / 50)) for i in range(101)], color="ink", width=1.3)
-    two.path([(z - T, u(z)) for z in (-1 + i / 50 for i in range(101)) if z - T >= -1.05], color="accent", width=1.3)
+    two.path([(z - T, u(z)) for z in (-1 + i / 50 for i in range(101)) if z - T >= -1], color="accent", width=1.3)
     e = 1 - T
     for z in (-1, e):
         two.segment((z, -0.1), (z, u(z + T) if z == e else u(-1)), color="muted", width=0.5, dash="dotted")

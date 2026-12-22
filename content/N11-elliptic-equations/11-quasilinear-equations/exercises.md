@@ -72,7 +72,7 @@ with $f \in C^\infty(\mathbb{R}^n)$.
 :::
 
 ::: exercise exr:eql-one-plus {level=3}
-Let $U$ be smooth, and let $\lambda_1$ be the principal eigenvalue of $-\Delta$ in $U$ with boundary value $0$. Consider $-\Delta u = 1 + |\nabla u|^2$ in $U$ with $u = 0$ on $\partial U$.
+Let $U$ be smooth and connected, and let $\lambda_1$ be the principal eigenvalue of $-\Delta$ in $U$ with boundary value $0$. Consider $-\Delta u = 1 + |\nabla u|^2$ in $U$ with $u = 0$ on $\partial U$.
 
 1. Which linear problem does $w = e^u$ solve?
 2. Show that there is a solution $u \in C^2(\bar U)$ if and only if $\lambda_1 > 1$.

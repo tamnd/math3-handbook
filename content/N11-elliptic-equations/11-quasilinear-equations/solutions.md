@@ -28,7 +28,7 @@ title: Solutions
 ::: answer chk:eql-boundary-gradient
 1. $K = |\nabla g|$, with $l^+ = l^- = g$.
 2. No. At the midpoint of a straight side a ball that contains the set and has this point on its boundary would have to be tangent to the side. But then it does not contain the rest of the side. For the half-disc this happens at the diameter.
-3. The first part is the definition at any point $x_0$. A ball of radius $R' > R$ that is tangent to the ball of radius $R$ at $x_0$ from outside contains it.
+3. The first part is the definition at any point $x_0$. Let $\nu$ be the outer normal of the ball of radius $R$ at $x_0$. For $R' > R$ the ball with center $x_0 - R' \nu$ and radius $R'$ contains it and has $x_0$ on its boundary.
 4. No. At $x_0 = (0, 1)$ the function has a corner, and no affine function with the same value at $x_0$ lies above it on the circle (@exr:eql-slope-circle).
 :::
 
@@ -62,8 +62,8 @@ title: Solutions
 
 ::: answer chk:eql-computing
 1. The affine function is in $V_g$ and is discrete harmonic. So $u_0$ is the solution, the first change is $0$, and both algorithms stop.
-2. The factor is at most $\frac{100}{101}$, and $\big( \frac{100}{101} \big)^k = \frac1{10}$ for $k = 231$. So up to $232$ steps.
-3. By @eq:eql-area-falls it can never increase, on each mesh and for all boundary values. An error in the matrix or in the boundary values almost always violates this.
+2. The factor is at most $\frac{100}{101}$, and $\big( \frac{100}{101} \big)^k = \frac1{10}$ for $k = 231.4$. So up to $232$ steps.
+3. By @eq:eql-area-falls it can never increase, on each mesh and for all boundary values. An error in the matrix or in the right side usually violates this. Wrong boundary values do not, so they need another test.
 4. For $h \le \operatorname{arcosh} 2 = 1.317$. The film exists and is continuous on $\bar U$, also at the critical height.
 :::
 
@@ -83,7 +83,7 @@ The second matrix is $W \, D^2 G(\nabla u)$. The factor $W$ is different at diff
 
 ::: solution exr:eql-height
 1. $10 \operatorname{arcosh} 1.5 = 9.62$ cm.
-2. $\operatorname{arcosh} R \ge 2$ means $R \ge \cosh 2 = 3.762$. The ring needs a radius of at least $37.7$ cm.
+2. $\operatorname{arcosh} R \ge 2$ means $R \ge \cosh 2 = 3.762$. The ring needs a radius of at least $37.63$ cm.
 3. $h = \frac12 (\operatorname{arcosh} 4 - \operatorname{arcosh} 2) = 0.373$.
 :::
 
@@ -119,7 +119,7 @@ Here $u_{xy} = 0$, and the equation is $\frac{f''}{1 + (f')^2} = - \frac{g''}{1 
 $$ u(x, y) = \frac1a \log \frac{\cos(ay + b')}{\cos(ax + b)} + b'' . $$
 It exists on the open square of side $\frac{\pi}{|a|}$ where both cosines are positive.
 
-For the disc with center $0$ and radius $\varrho$ let $b = b' = b'' = 0$ and $a = \frac1\varrho \arctan s$. Then $a \varrho < \frac\pi2$, and the disc lies in the square. The function $k(\tau) = \tan^2 (a \sqrt\tau)$ is a power series in $\tau$ with coefficients $\ge 0$ and $k(0) = 0$. So it is convex, and $|\nabla u|^2 = k(x^2) + k(y^2) \le k(x^2 + y^2) \le k(\varrho^2) = s^2$. Equality holds at $(\varrho, 0)$.
+For the disc with center $0$ and radius $\varrho$ let $b = b' = b'' = 0$ and $a = \frac1\varrho \arctan s$. Then $a \varrho < \frac\pi2$, and the disc lies in the square. The function $k(\tau) = \tan^2 (a \sqrt\tau)$ is a power series in $\tau$ with coefficients $\ge 0$ and $k(0) = 0$. So it is convex, and $|\nabla u|^2 = k(x^2) + k(y^2) \le k(x^2 + y^2) \le k(\varrho^2) = s^2$. Equality holds at $(\varrho, 0)$. For another disc we shift the center to $0$ with the constants $b$ and $b'$.
 :::
 
 ::: solution exr:eql-first-variation
@@ -190,8 +190,8 @@ So $\varphi = 0$ and $u \le l^+$. In the same way $u \ge l^-$. This is the claim
 
 ::: solution exr:eql-leray-schauder
 1. Let $(t_j, x_j) \in \Sigma$. By @eq:eql-a-priori the $x_j$ are bounded, so a subsequence of $T(x_j)$ converges. We may assume $t_j \to t$. Then $x_j = t_j T(x_j)$ converges to some $x$, and $x = tT(x)$ since $T$ is continuous.
-2. In a compact metric space the component of a point is the intersection of all sets that contain the point and are both open and closed. Let $\Sigma^0 = \{ (0, 0) \}$, the only point with $t = 0$, and let $\Sigma^1$ be the set of the points with $t = 1$. The component of $(0, 0)$ does not meet $\Sigma^1$. By compactness there is one open and closed set $\Sigma_0$ that contains $(0, 0)$ and does not meet $\Sigma^1$. Let $\Sigma_1$ be its complement in $\Sigma$.
-3. If $\Sigma^1$ is empty, we have a contradiction to @thm:eql-leray-schauder. The map takes the closed, bounded and convex set $[0, 1] \times D$ to itself, where $D$ is the ball of radius $M + 1$. It is continuous, and its image is relatively compact. So it has a fixed point: $t = \chi(t, x)$ and $x = \rho(tT(x))$. If $\lVert tT(x) \rVert > M + 1$, then $x = s \, t \, T(x)$ with $s < 1$ and $\lVert x \rVert = M + 1$, which contradicts @eq:eql-a-priori. So $x = tT(x)$ and $(t, x) \in \Sigma$. If $(t, x) \in \Sigma_0$, then $t = \chi = 1$. But $\Sigma_0$ has no point with $t = 1$. If $(t, x) \in \Sigma_1$, then $t = \chi = 0$ and $x = 0$. But $(0, 0) \in \Sigma_0$.
+2. In a compact metric space the component of a point is the intersection of all sets that contain the point and are both open and closed. Let $S_0 = \{ (0, 0) \}$, the only point with $t = 0$, and let $S_1$ be the set of the points with $t = 1$. The component of $(0, 0)$ does not meet $S_1$. By compactness there is one open and closed set $\Sigma_0$ that contains $(0, 0)$ and does not meet $S_1$. Let $\Sigma_1$ be its complement in $\Sigma$.
+3. If $S_1$ is empty, we have a contradiction to @thm:eql-leray-schauder. The map takes the closed, bounded and convex set $[0, 1] \times D$ to itself, where $D$ is the ball of radius $M + 1$. It is continuous, and its image is relatively compact. So it has a fixed point: $t = \chi(t, x)$ and $x = \rho(tT(x))$. If $\lVert tT(x) \rVert > M + 1$, then $x = s \, t \, T(x)$ with $s < 1$ and $\lVert x \rVert = M + 1$, which contradicts @eq:eql-a-priori. So $x = tT(x)$ and $(t, x) \in \Sigma$. If $(t, x) \in \Sigma_0$, then $t = \chi = 1$. But $\Sigma_0$ has no point with $t = 1$. If $(t, x) \in \Sigma_1$, then $t = \chi = 0$ and $x = 0$. But $(0, 0) \in \Sigma_0$.
 4. *The set $\Sigma$ has a connected component that contains $(0, 0)$ and a point with $t = 1$.* In @fig:eql-homotopy (a) it is the curve through $(0, 0)$. The other solutions at $t = 1$, if there are any, can lie on other components. The paper proves more with the degree of a map: it counts solutions with signs, and the count does not change with $t$.
 :::
 

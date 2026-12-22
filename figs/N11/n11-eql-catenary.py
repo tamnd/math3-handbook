@@ -46,6 +46,6 @@ def draw(c):
         c.path([(1 + (i / 60) ** 2, high(k, 1 + (i / 60) ** 2)) for i in range(61)], color="accent", width=0.6)
         c.path([(1 + (i / 80) ** 2, low(k, 1 + (i / 80) ** 2)) for i in range(81)], color="accent", width=1.7)
         c.point((k, n), color="ink", r=1.3)
-        name, side = ("c = 1", "right") if k == 1 else (f"{k:g}", "below right")
-        c.label((k, n), name, pos=side, size="footnotesize", gap=3)
+        side, gap = {1: ("right", 3), 0.6: ("left", 3), 0.2: ("right", 7)}.get(k, ("below right", 3))
+        c.label((k, n), "c = 1" if k == 1 else f"{k:g}", pos=side, size="footnotesize", gap=gap)
     c.point((2, 0), color="ink", r=2)

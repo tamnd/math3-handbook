@@ -66,7 +66,7 @@ assert all(b < RATE * a for a, b in zip(TWO, TWO[1:])), TWO
 assert abs(math.log(TWO[24] / TWO[23]) - math.log(TWO[23] / TWO[22])) < 0.01
 
 ALT = ("The number of steps from 0 to 24 against the error on a logarithmic axis. The points of Newton's method fall "
-       "faster and faster, to the bottom after five steps. The points of the other method lie close to a falling "
+       "faster and faster, to the bottom after four steps. The points of the other method lie close to a falling "
        "straight line. A dashed line above them falls a little more slowly.")
 
 

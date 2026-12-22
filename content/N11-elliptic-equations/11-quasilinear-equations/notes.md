@@ -14,9 +14,9 @@ Jenkins and Serrin found the right condition on the domain for the minimal surfa
 
 ## Where it goes
 
-A solution of the minimal surface equation on the whole plane is affine. This is a theorem of Bernstein [@bernstein1915]. It holds for functions on $\mathbb{R}^n$ with $n \le 7$. For $n = 8$ Bombieri, De Giorgi and Giusti found a solution that is not affine [@bombieri1969].
+A solution of the minimal surface equation on the whole plane is affine. This is a theorem of Bernstein [@bernstein1915]. Fleming, De Giorgi, Almgren and Simons proved it for functions on $\mathbb{R}^n$ with $n \le 7$. For $n = 8$ Bombieri, De Giorgi and Giusti found a solution that is not affine [@bombieri1969].
 
-A film in space need not be a graph. Douglas solved Plateau's problem for all closed curves with maps from the disc [@douglas1931]. G3 studies the geometry of these surfaces, and N20 treats surfaces of least area in general. N17 looks for minimizers of integrals directly. There a minimizer exists for a large class of densities, and its smoothness is the question.
+A film in space need not be a graph. Douglas used maps from the disc to solve Plateau's problem for all closed curves without double points [@douglas1931]. G3 studies the geometry of these surfaces, and N20 treats surfaces of least area in general. N17 looks for minimizers of integrals directly. There a minimizer exists for a large class of densities, and its smoothness is the question.
 
 Chapter 12 turns to systems. There comparison fails, and with it every argument of @sec:eql-boundary-gradient and @sec:eql-interior-gradient.
 

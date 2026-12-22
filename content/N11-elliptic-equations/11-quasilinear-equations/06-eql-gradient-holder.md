@@ -19,7 +19,7 @@ Then $\lVert u \rVert_{C^{1,\gamma}(\bar U)} \le C$.
 Inside $U$ this is the theorem of De Giorgi, Nash and Moser for @eq:eql-derivative. At the boundary we make $\partial U$ flat. Then the derivatives along the boundary have known boundary values, and an odd reflection takes us back to the interior. The derivative across the boundary has no known boundary values. For it we use the equation, and we compare energies instead of values.
 
 ::: proof
-In the proof $C$ is a number that depends only on $U$, $G$, $K$ and $L$, and it may change from line to line. The number $\gamma$ also changes, but finitely many times.
+For $n = 1$ the solution is affine on each interval, so let $n \ge 2$. In the proof $C$ is a number that depends only on $U$, $G$, $K$ and $L$, and it may change from line to line. The number $\gamma$ also changes, but finitely many times.
 
 *Inside.* Let $B_R(x_0) \subset U$ and $v = \partial_k u \in C^1(U)$. For $\varphi \in C_c^\infty(U)$ we test the equation with $\partial_k \varphi$ and integrate by parts:
 $$ 0 = \int_U \nabla G(\nabla u) \cdot \nabla \partial_k \varphi \, dx = - \int_U D^2 G(\nabla u) \, \nabla v \cdot \nabla \varphi \, dx . $$

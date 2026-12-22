@@ -121,7 +121,7 @@ Newton's method doubles the number of correct digits in each step. The frozen it
 :::
 
 ::: figure fig:eql-iteration {fig=n11-eql-iteration width=0.9}
-The distance to the discrete film after $k$ steps, for Scherk's boundary values on a mesh of the disc with $12$ steps along the radius. Newton's method reaches the accuracy of the machine after five steps. The frozen iteration follows a straight line. The dashed line has the slope that @eq:eql-frozen-rate allows.
+The distance to the discrete film after $k$ steps, for Scherk's boundary values on a mesh of the disc with $12$ steps along the radius. Newton's method reaches the accuracy of the machine after four steps. The frozen iteration follows a straight line. The dashed line has the slope that @eq:eql-frozen-rate allows.
 :::
 
 ## A computer looks for a film that does not exist
@@ -138,7 +138,7 @@ Now $U$ is the ring $1 < |x| < 2$, with the height $h$ on the inner circle. We u
 | $1.4$ | $8$ | $0.233$ | $1.004$ | none |
 | $1.6$ | $9$ | $0.422$ | $1.006$ | none |
 
-The critical height is $1.317$. But the program does not fail above it. The minimum of the area over $V_g$ always exists, by @prop:eql-frozen. The numbers must be read. For $h = 1$ the slope in the innermost triangles is $2.41$, $2.68$ and $2.85$ for $16$, $32$ and $64$ steps along the radius, and it settles. For $h = 1.6$ it is $9.1$, $15.4$ and $27.0$. It grows nearly like the number of steps, so the drop does not become small. On finer meshes we expect that the drop comes near to $h - \operatorname{arcosh} 2 = 0.283$, slowly. Then the function looks like the critical film with a vertical piece of soap film at the inner ring. A vertical piece pulls with the force $1$, and the last column of numbers shows it: the pull stays at $1$, however large $h$ is.
+The critical height is $1.317$. But the program does not fail above it. The minimum of the area over $V_g$ always exists, by @prop:eql-frozen. The numbers must be read. For $h = 1$ the slope in the innermost triangles is $2.41$, $2.68$ and $2.85$ for $16$, $32$ and $64$ steps along the radius, and it settles. For $h = 1.6$ it is $9.1$, $15.4$ and $27.0$. It grows nearly like the number of steps, so the drop does not become small. On finer meshes we expect that the drop comes near to $h - \operatorname{arcosh} 2 = 0.283$, slowly. Then the function looks like the critical film with a vertical piece of soap film at the inner ring. A vertical piece pulls with the force $1$, and the column of the pull shows it: the pull stays near $1$, however large $h$ is.
 :::
 
 This is a general rule. A discrete problem in finitely many dimensions can have a solution although the equation has none. Only a sequence of meshes, or an a priori estimate, can tell. For the ring the estimate is @prop:eql-annulus. Over a uniformly convex domain @thm:eql-minimal-surface says that the slopes of the true film stay below $K$, and the numbers must settle.

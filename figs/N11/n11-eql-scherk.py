@@ -22,8 +22,8 @@ for X, Y in ((0.3, 0.2), (0.9, -0.4), (-0.5, 1.1)):
     XY = (u(X + D, Y + D) + u(X - D, Y - D) - u(X + D, Y - D) - u(X - D, Y + D)) / (4 * D * D)
     assert abs((1 + Q * Q) * XX - 2 * P * Q * XY + (1 + P * P) * YY) < 1e-4
 
-ALT = ("Two pictures. (a) A square with its two diagonals and a dashed circle. Curves run from corner to corner on "
-       "each of the four sides of the diagonals and come close to the sides of the square. (b) A wave with two "
+ALT = ("Two pictures. (a) A square with its two diagonals and a dashed circle. Curves run from corner to corner in "
+       "each of the four parts between the diagonals and come close to the sides of the square. (b) A wave with two "
        "maxima and two minima over the angle from 0 to two pi, and a dotted wave of the same shape that is a "
        "little lower.")
 
