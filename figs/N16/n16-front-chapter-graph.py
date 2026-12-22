@@ -128,7 +128,7 @@ for a in BOX:   # no two boxes overlap
             p, q = BOX[a], BOX[b]
             assert p[2] < q[0] or q[2] < p[0] or p[3] < q[1] or q[3] < p[1], (a, b)
 FRAME = {"I": (0.0, -0.65, 5.5, 6.7), "II": (6.15, -0.65, 11.65, 6.7), "III": (12.3, -0.65, 17.8, 6.7),
-         "IV": (18.45, 2.3, 23.95, 6.7), "V": (18.45, -0.65, 23.95, 2.05)}
+         "IV": (18.45, 2.38, 23.95, 6.7), "V": (18.45, -0.65, 23.95, 2.2)}
 for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
     f = FRAME[p]
     assert all(f[0] < BOX[n][0] and BOX[n][2] < f[2] and f[1] < BOX[n][1] and BOX[n][3] < f[3] for n in chs), p
