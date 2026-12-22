@@ -45,7 +45,7 @@ The octagon with the word $a_1 b_1 a_1^{-1} b_1^{-1} a_2 b_2 a_2^{-1} b_2^{-1}$,
 :::
 
 ::: figure fig:ajac-cycles {fig=g6-ajac-cycles width=0.85}
-Curves for a canonical basis on a surface of genus $2$ in space. The curve $a_i$ (solid) goes around the hole number $i$, and $b_i$ (dashed) goes through it. The curves $a_i$ and $b_i$ cross in one point, and curves of different handles do not meet.
+Curves for a canonical basis on a surface of genus $2$ in space. The curve $a_i$ (solid) goes around the hole number $i$ on the near side, and $b_i$ (dashed) goes through the hole. The dotted part of $b_i$ is on the far side, so $a_i$ and $b_i$ cross in one point, and curves of different handles do not meet.
 :::
 
 ## Crossings of curves

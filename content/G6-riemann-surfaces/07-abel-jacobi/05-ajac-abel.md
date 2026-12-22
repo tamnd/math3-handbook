@@ -9,7 +9,7 @@ This section proves that a divisor of degree $0$ is principal exactly when its i
 Let $f$ be a nonconstant meromorphic function on $X$ of degree $d$, that is, a holomorphic map $f \colon X \to \mathbb{P}^1$ of degree $d$ (@prop:rsurf-meromorphic-maps, @thm:brc-degree). For $t \in \mathbb{P}^1$ let $f^*[t]$ be the divisor of the points over $t$, each with its multiplicity. It is effective of degree $d$, and $\operatorname{div} f = f^*[0] - f^*[\infty]$. When $t$ runs over $\mathbb{P}^1$, the $d$ points move on $X$ and meet at ramification points, as in @fig:ajac-trace.
 
 ::: figure fig:ajac-trace {fig=g6-ajac-trace width=0.95}
-The divisors $f^*[t]$ for the function $f = \wp'$ of degree $3$ on a square torus. (a) The values $t$ run on a path in the plane, from the dot to the arrow. (b) The three points of $f^*[t]$ move on the torus, along one curve each. Their sum in the group of the torus is $0$ at each time.
+The divisors $f^*[t]$ for the function $f = \wp'$ of degree $3$ on a square torus. (a) The values $t$ run on a path in the plane, from the dot to the arrow. (b) The three points of $f^*[t]$ move on the torus, along one curve each. The dashed curve leaves the square on the right and comes back on the left. Their sum in the group of the torus is $0$ at each time.
 :::
 
 ::: proposition prop:ajac-trace (The sum over a fibre is constant)

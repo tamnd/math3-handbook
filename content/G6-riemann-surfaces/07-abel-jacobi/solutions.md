@@ -158,6 +158,8 @@ which suggests $\frac{1}{3} \left( \begin{smallmatrix} -1 + 2\sqrt{2} \, i & -1 
 :::
 
 ::: solution exr:ajac-lean
+The first lemma replaces the derivative of $\wp$ by the function that Mathlib calls `derivWeierstrassP`, and the second is the differential equation.
+
 ```lean
 import Mathlib.Analysis.SpecialFunctions.Elliptic.Weierstrass
 
