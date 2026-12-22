@@ -67,7 +67,7 @@ $42$ biệt thức của các trường bậc ba $x^3 + ax + b$ với $\lvert a\
 :::
 
 ::: pitfall pit:nrmd-converse (Điều ngược lại là sai)
-Không phải mọi số nguyên bằng $0$ hoặc $1$ modulo $4$ đều là biệt thức của một trường số. Số $1$ chỉ là biệt thức của $\mathbb{Q}$, như Chương 5 chứng minh. Số $4$ không phải là biệt thức của trường số nào. Ở bậc 2 trường hợp $d = 1$ của @eq:nrmd-quadratic không được phép, và ở bậc 3 trở lên chặn của Chương 5 cho $\lvert d_K\rvert > 12$. Số $-23$ là biệt thức của một trường bậc ba và cũng là biệt thức của $\mathbb{Q}(\sqrt{-23})$.
+Không phải mọi số nguyên bằng $0$ hoặc $1$ modulo $4$ đều là biệt thức của một trường số. Số $1$ chỉ là biệt thức của $\mathbb{Q}$, như Chương 5 chứng minh. Số $4$ không phải là biệt thức của trường số nào. Ở bậc 2 trường hợp $d = 1$ của @eq:nrmd-quadratic không được phép, và ở bậc 3 trở lên cận của Chương 5 cho $\lvert d_K\rvert > 12$. Số $-23$ là biệt thức của một trường bậc ba và cũng là biệt thức của $\mathbb{Q}(\sqrt{-23})$.
 :::
 
 ::: check chk:nrmd-stickelberger
