@@ -3735,6 +3735,8 @@ symbols:
         meaning: the number of arrivals in the step n of a queue
       - scope: A9
         meaning: the root system of rank n of sl(n + 1), the vectors e_i - e_j with i not equal to j
+      - scope: G7/06-plane-curves
+        meaning: the type of a double point of a plane curve that is formally equivalent to the origin on y^2 = x^(n+1)
   # A3 Groups, Chapter 7
   - latex: '. \rtimes .'
     meaning: the semidirect product of a normal factor N, on the left, and a group H acting on it, as N \rtimes_\varphi H
@@ -3920,6 +3922,9 @@ symbols:
     meaning: the order of a unit modulo n, the least k with a^k = 1
     concept: multiplicative-order
     volume: T1
+    local:
+      - scope: G7/06-plane-curves
+        meaning: the order of a function or a form G at a smooth point p of a curve, as ord_p(G)
   - latex: '\operatorname{ind}_{.}(.)'
     meaning: the index of a unit to the base of a primitive root, its discrete logarithm
     concept: discrete-logarithm
@@ -4523,6 +4528,8 @@ symbols:
         meaning: the number of crossings of Hill's drawings of K_n, (1/4) floor(n/2) floor((n-1)/2) floor((n-2)/2) floor((n-3)/2), as H(n)
       - scope: G5/10-cup-products
         meaning: the Hopf invariant of a map f from S^(2n-1) to S^n, as H(f)
+      - scope: G7/06-plane-curves
+        meaning: the matrix of the second derivatives of a form F, as H(F)
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -7982,6 +7989,8 @@ symbols:
         meaning: the function sin(2 pi t|xi|)/(2 pi|xi|) of xi, the factor of the velocity in the wave equation, as S_t
       - scope: P4/12-continuous-martingales
         meaning: 'the first time at the distance rho from 0, as S_rho'
+      - scope: G7/06-plane-curves
+        meaning: the space of the forms of degree d in x, y, z, with 0, as S_d
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -9359,6 +9368,8 @@ symbols:
         meaning: the Schur index of an irreducible character chi over a field F, as m_F(chi)
       - scope: A9
         meaning: the multiplicity of the weight mu in the irreducible module L(lambda), as m_lambda(mu)
+      - scope: G7/06-plane-curves
+        meaning: the multiplicity of the point p on the curve F, as m_p(F)
   - latex: '\hat{f}(.)'
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
     concept: group-fourier-transform
@@ -9627,6 +9638,8 @@ symbols:
         meaning: the Coxeter number of an irreducible root system, the order of the product of all simple reflections
       - scope: N8/12-applications-to-differential-equations
         meaning: the multiplier e^(-4 pi^2 i t|xi|^2) of the free Schrödinger equation, as h_t
+      - scope: G7/06-plane-curves
+        meaning: the determinant of the matrix of the second derivatives of a form F, as h_F
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality

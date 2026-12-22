@@ -1,0 +1,11 @@
+key: euler1750
+type: article
+authors: [Leonhard Euler]
+title: Sur une contradiction apparente dans la doctrine des lignes courbes
+journal: Mémoires de l'académie des sciences de Berlin
+volume: 4
+year: 1750
+pages: 219-233
+url: https://scholarlycommons.pacific.edu/euler-works/147/
+open: true
+note: In French. Number E147 of the list of Euler's works. Explains why the common points of two curves need not determine a curve of their degree, although a count says that they should.

@@ -7391,3 +7391,83 @@
   home: G7/05-tangent-spaces-of-varieties/07-tspc-dual
   prerequisites: [projective-tangent-space]
   mathlib: none
+- id: algebraic-plane-curve
+  term:
+    en: algebraic plane curve
+    vi: đường cong phẳng đại số
+  forms:
+    en: [algebraic plane curves]
+    vi: [các đường cong phẳng đại số]
+  home: G7/06-plane-curves/02-pcrv-curves
+  prerequisites: [projective-variety, homogenization]
+  mathlib: none
+- id: multiplicity-of-curve-point
+  term:
+    en: multiplicity of a point
+    vi: bội của một điểm trên đường cong
+  forms:
+    en: [multiplicity of a point on a curve, multiplicities of points]
+    vi: [bội của các điểm trên đường cong]
+  home: G7/06-plane-curves/03-pcrv-multiplicity
+  prerequisites: [algebraic-plane-curve, multivariate-polynomial-ring]
+  mathlib: none
+- id: tangent-lines-at-singular-point
+  term:
+    en: tangent line to a curve
+    vi: tiếp tuyến của đường cong tại một điểm
+  forms:
+    en: [tangent lines to a curve, tangent line to a curve at a point]
+    vi: [các tiếp tuyến của đường cong tại một điểm]
+  home: G7/06-plane-curves/03-pcrv-multiplicity
+  prerequisites: [multiplicity-of-curve-point]
+  mathlib: none
+- id: ordinary-multiple-point
+  term:
+    en: ordinary multiple point
+    vi: điểm bội thường
+  forms:
+    en: [ordinary multiple points]
+    vi: [các điểm bội thường]
+  home: G7/06-plane-curves/03-pcrv-multiplicity
+  prerequisites: [multiplicity-of-curve-point, tangent-lines-at-singular-point]
+  mathlib: none
+- id: analytic-equivalence-singularities
+  term:
+    en: formally equivalent singularities
+    vi: các kì dị tương đương hình thức
+  forms:
+    en: [formal equivalence of singularities]
+    vi: [tương đương hình thức của các kì dị]
+  home: G7/06-plane-curves/05-pcrv-double
+  prerequisites: [multiplicity-of-curve-point, formal-power-series]
+  mathlib: none
+- id: double-point-type
+  term:
+    en: double point of type $A_n$
+    vi: điểm kép kiểu $A_n$
+  forms:
+    en: [double points of type $A_n$]
+    vi: [các điểm kép kiểu $A_n$]
+  home: G7/06-plane-curves/05-pcrv-double
+  prerequisites: [analytic-equivalence-singularities]
+  mathlib: none
+- id: hessian-curve
+  term:
+    en: Hessian curve
+    vi: đường cong Hesse
+  forms:
+    en: [Hessian curves]
+    vi: [các đường cong Hesse]
+  home: G7/06-plane-curves/06-pcrv-hessian
+  prerequisites: [algebraic-plane-curve, determinant]
+  mathlib: none
+- id: linear-system-of-curves
+  term:
+    en: linear system of plane curves
+    vi: hệ tuyến tính các đường cong phẳng
+  forms:
+    en: [linear systems of plane curves]
+    vi: [các hệ tuyến tính đường cong phẳng]
+  home: G7/06-plane-curves/08-pcrv-systems
+  prerequisites: [algebraic-plane-curve, projective-space-over-field]
+  mathlib: none
