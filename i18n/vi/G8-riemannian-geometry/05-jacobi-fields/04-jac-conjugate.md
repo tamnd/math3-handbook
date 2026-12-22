@@ -45,7 +45,7 @@ và $\det A$ không có không điểm nào khác gần $t_0$. Gần $0$, ta có
 Chương 3 đã chứng tỏ rằng các đường trắc địa ngắn là đường ngắn nhất. Chương 7 sẽ chứng minh rằng một đường trắc địa không còn là đường ngắn nhất sau điểm liên hợp đầu tiên của nó. Nhưng một đường trắc địa cũng có thể thôi là đường ngắn nhất ở nơi không có điểm liên hợp nào.
 
 ::: example ex:jac-cylinder (Mặt trụ)
-Mặt trụ $S^1 \times \mathbb{R}$ là phẳng. Vậy trong một khung song song, các trường Jacobi của nó là hàm afin của tham số, và không có điểm liên hợp. Cho $\gamma$ đi quanh mặt trụ và tạo góc $\alpha$ với các đường tròn, trong đó $|\alpha| < \frac{\pi}{2}$. Sau nửa vòng, ở độ dài $\pi/\cos\alpha$, nó gặp đường trắc địa có góc $\alpha$ đi quanh theo chiều kia (@fig:jac-cylinder). Hai đường có cùng độ dài. Sau điểm này, $\gamma$ không còn là đường ngắn nhất: hãy đi theo đường trắc địa kia đến điểm gặp nhau rồi theo $\gamma$. Đường đi này có một góc, nên theo phần 2 của @cor:rgeo-shortest-is-geodesic có một đường ngắn hơn.
+Mặt trụ $S^1 \times \mathbb{R}$ là phẳng. Vậy trong một khung song song, các trường Jacobi của nó là hàm afin của tham số, và không có điểm liên hợp. Cho $\gamma$ đi quanh mặt trụ và tạo góc $\alpha$ với các đường tròn, trong đó $|\alpha| < \frac{\pi}{2}$. Sau nửa vòng, ở độ dài $\pi/\cos\alpha$, nó gặp đường trắc địa có góc $\alpha$ đi quanh theo chiều kia (@fig:jac-cylinder). Hai đường có cùng độ dài. Sau điểm này, $\gamma$ không còn là đường ngắn nhất: hãy đi theo đường trắc địa kia đến điểm gặp nhau rồi theo $\gamma$. Đường đi này có một chỗ gãy, nên theo phần 2 của @cor:rgeo-shortest-is-geodesic có một đường ngắn hơn.
 :::
 
 ::: figure fig:jac-cylinder {fig=g8-jac-cylinder width=0.8}
