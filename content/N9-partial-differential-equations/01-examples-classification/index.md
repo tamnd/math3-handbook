@@ -10,7 +10,7 @@ Three temperatures of a rod with its ends held at $0$. (a) At the time $t = 0$: 
 
 A partial differential equation is an equation between a function of several variables and its partial derivatives. For an ordinary equation of order $m$, the value and $m - 1$ derivatives at one point select one solution. For a partial equation the right data depend on the equation: they can be given on the whole boundary, or at one time, or on both. With the wrong data a small error can grow without bound.
 
-This chapter collects the equations that the volume studies, and sorts them by the algebra of their highest derivatives. For each type it asks if there is a solution, if there is only one, and if a small change of the data changes it little.
+This chapter sorts the equations of the volume by the algebra of their highest derivatives. For each type it asks which data give exactly one solution that changes little when the data change little.
 
 ## Goals
 

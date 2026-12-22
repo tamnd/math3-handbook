@@ -20,7 +20,7 @@ With $y = t$ the wave equation $c^2 u_{xx} - u_{tt} = 0$ has $b^2 - ac = c^2 > 0
 
 The names come from conic sections. With numbers $p$ and $q$ in place of $\partial_x$ and $\partial_y$ the terms of order $2$ give the [[quadratic-form]]
 $$ Q(p, q) = a p^2 + 2b\, pq + c q^2 = \begin{bmatrix} p & q \end{bmatrix} \begin{bmatrix} a & b \\ b & c \end{bmatrix} \begin{bmatrix} p \\ q \end{bmatrix} . $$ {#eq:pcl-form}
-@fig:pcl-conics shows the curves $Q = 1$ for the three model equations. For the parabolic form a term of order $1$ gives the parabola $q = p^2$.
+@fig:pcl-conics shows the curves $Q = 1$ for the three model equations.
 
 ::: figure fig:pcl-conics {fig=n9-pcl-conics width=0.95}
 The level set $Q(p, q) = 1$. (a) $Q = p^2 + q^2$, elliptic: a closed curve. (b) $Q = p^2$, parabolic: two parallel lines. (c) $Q = p^2 - q^2$, hyperbolic: two branches. On the dashed lines in (c) $Q = 0$.
@@ -123,7 +123,7 @@ For $y < 0$ equation @eq:pcl-characteristic-ode is $y\, y'^2 + 1 = 0$, that is $
 $$ x \pm \tfrac23 (-y)^{3/2} = \text{const} . $$ {#eq:pcl-tricomi-curves}
 At a point $(x_0, 0)$ two of these curves meet with a common vertical tangent. For $\xi = x + \frac23 (-y)^{3/2}$, $\eta = x - \frac23 (-y)^{3/2}$ and $s = \sqrt{-y}$ we have $\xi_y = -s$, $\eta_y = s$, $\xi_{yy} = \frac{1}{2s}$ and $\eta_{yy} = -\frac{1}{2s}$. So $A = C = 0$ and $B = -2s^2$. The equation becomes $-4s^2 v_{\xi\eta} + \frac{1}{2s} (v_\xi - v_\eta) = 0$. Since $\xi - \eta = \frac43 s^3$, this is
 $$ v_{\xi\eta} = \frac{v_\xi - v_\eta}{6 (\xi - \eta)} . $$
-The coefficient has no limit on the line $y = 0$, where $\xi = \eta$. The theorem does not apply there, since the type changes.
+The coefficient has no limit on the line $y = 0$, where $\xi = \eta$ and the type changes.
 :::
 
 ::: figure fig:pcl-tricomi {fig=n9-pcl-tricomi width=0.85}

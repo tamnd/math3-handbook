@@ -67,7 +67,7 @@ An error $\varepsilon \sin nx$ in the data $u_y(x, 0)$ gives the error $\varepsi
 A grid with the step $h$ in $x$ can carry sines up to the frequency $\pi/h$. For $h = 0.1$ the largest $n$ is $31$, with $G = 4.7 \cdot 10^{11}$ at $y = 1$. For $h = 0.01$ it is $314$, with $G = 3.7 \cdot 10^{133}$. Double precision has the relative error $10^{-16}$. So the finer grid gives a worse result.
 
 ::: pitfall pit:pcl-grid (A smooth picture proves nothing)
-On a coarse grid the computed solution of Hadamard's problem can look smooth and correct, since the grid does not carry the high frequencies. Before you trust a computation, find the type of the equation and check that the data fit it. Halve the step and compare.
+On a coarse grid the computed solution of Hadamard's problem can look smooth and correct, since the grid does not carry the high frequencies. Find the type of the equation first, and check that the data fit it. Halve the step and compare.
 :::
 
 ::: check chk:pcl-computing

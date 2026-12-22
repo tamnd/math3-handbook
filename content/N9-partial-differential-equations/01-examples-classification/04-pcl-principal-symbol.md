@@ -39,7 +39,7 @@ with $p = n_+$ and $q = n_-$.
 ::: proof
 Part 1. As in Section 1.3 the chain rule gives the new matrix $J M J^{\mathsf T}$, where $J = (\partial y_k / \partial x_i)$. This is the matrix of the same quadratic form in another basis. By Sylvester's law of inertia (@thm:form-sylvester) the numbers of positive, negative and zero squares do not depend on the basis. In an orthonormal basis of eigenvectors they are $n_+$, $n_-$ and $n_0$.
 
-Part 2. By @thm:spectral-real, $M = O \Lambda O^{\mathsf T}$ with an orthogonal matrix $O$ and $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$. Order the eigenvalues so that the positive ones come first and the zeros last. Let $s_k = |\lambda_k|^{-1/2}$ if $\lambda_k \ne 0$ and $s_k = 1$ if $\lambda_k = 0$. With $S = \operatorname{diag}(s_k)$ and $y = S O^{\mathsf T} x$ the new matrix is $S O^{\mathsf T} M O S = S \Lambda S$, which has the entries $1$, $-1$ and $0$ on the diagonal. The change is linear, so it makes no new terms from second derivatives of $y$.
+Part 2. By @thm:spectral-real, $M = O \Lambda O^{\mathsf T}$ with an orthogonal matrix $O$ and $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$. Order the eigenvalues so that the positive ones come first and the zeros last. Let $s_k = |\lambda_k|^{-1/2}$ if $\lambda_k \ne 0$ and $s_k = 1$ if $\lambda_k = 0$. With $S = \operatorname{diag}(s_k)$ and $y = S O^{\mathsf T} x$ the new matrix is $S O^{\mathsf T} M O S = S \Lambda S$, which has the entries $1$, $-1$ and $0$ on the diagonal. The second derivatives of $y$ are $0$.
 :::
 
 When the coefficients depend on $x$, part 2 works at one point only. For $n \ge 3$ there is in general no change of variables that gives the normal form near a point.

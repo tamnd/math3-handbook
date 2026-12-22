@@ -2,7 +2,7 @@
 title: What analytic data hide
 ---
 
-In the Cauchy-Kovalevskaya theorem the surface is not characteristic, and the data and the solutions are analytic. This section looks at each of these hypotheses.
+The Cauchy-Kovalevskaya theorem needs a surface that is not characteristic, and analytic data and solutions. This section looks at each of these.
 
 ## A characteristic surface
 

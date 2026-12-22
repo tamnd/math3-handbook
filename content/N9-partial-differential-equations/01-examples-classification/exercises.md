@@ -121,5 +121,5 @@ In Lean with Mathlib, prove that $u(x, t) = e^{-t} \sin x$ satisfies $u_t = u_{x
 
 - The heat equation needs one function at $t = 0$, and the wave equation needs two. How do the characteristic surfaces explain this? Which data would you ask for the equation $u_{ttt} = \Delta u$?
 - Find a problem from medicine or geology that is not well posed and still must be solved. What extra information do people use?
-- Teach the three types to someone who knows only conic sections and the second derivative. Use @fig:pcl-conics and one example of each type.
+- Teach the three types to someone who knows only conic sections and the second derivative. Use @fig:pcl-conics.
 - Project: solve @eq:pcl-hadamard-problem by steps in $y$ on a grid, with $g = 0$ and an error of $10^{-16}$ at one point. Plot the largest value at $y = 1$ against the step $h$, and compare with Section 1.8.

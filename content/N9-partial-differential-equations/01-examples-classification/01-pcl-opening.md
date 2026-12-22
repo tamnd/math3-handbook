@@ -10,7 +10,7 @@ with any function $g$. The solution of the ordinary equation $u' = 0$ has a free
 Let $u$ be of class $C^2$ on the plane with $u_{xx} = 0$. For fixed $y$ the function $x \mapsto u(x, y)$ is affine, so $u(x, y) = x g(y) + h(y)$. The values $h(y) = u(0, y)$ and $g(y) = u_x(0, y)$ on the $y$-axis fix $u$. As a rule of thumb, an equation of order $m$ in two variables has $m$ free functions of one variable in its solution.
 :::
 
-The rule is not a theorem, and it does not say that each choice of data is a good one. Section 1.5 shows that $u$ and $u_y$ on a line are bad data for the Laplace equation.
+The rule is not a theorem. Section 1.5 shows that $u$ and $u_y$ on a line are bad data for the Laplace equation.
 
 ## Order and linearity
 

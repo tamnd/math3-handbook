@@ -2,7 +2,7 @@
 title: Analytic data
 ---
 
-For an ordinary equation with analytic coefficients the initial value gives the power series of the solution. The Cauchy-Kovalevskaya theorem does the same for the Cauchy problem on a noncharacteristic surface. We prove it for linear systems.
+For an ordinary equation with analytic coefficients the initial value gives the power series of the solution. The Cauchy-Kovalevskaya theorem does the same on a noncharacteristic surface.
 
 ## Functions of several complex variables
 

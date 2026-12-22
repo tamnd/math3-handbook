@@ -71,13 +71,13 @@ At $y = 0.1$, where $e^{-10} \sinh 10$ is close to $\frac12$, the size is still 
 The size $e^{-\sqrt n}$ of the data and the size @eq:pcl-hadamard-size of the solution at $y = 1$, on a logarithmic scale. At $n = 100$ they are $4.5 \cdot 10^{-5}$ and $6.1 \cdot 10^{36}$.
 :::
 
-Existence fails too. If $g$ is not real analytic, @eq:pcl-hadamard-problem has no solution of class $C^2$ on a strip $0 \le y < \delta$ (@exr:pcl-hadamard-lectures). In contrast, one condition on the whole boundary of a disc gives a well-posed problem for the same equation.
+Existence fails too. If $g$ is not real analytic, @eq:pcl-hadamard-problem has no solution of class $C^2$ on a strip $0 \le y < \delta$ (@exr:pcl-hadamard-lectures).
 
 ## The heat equation backward in time
 
 Let the temperature of a rod be known at the time $T$. What was it at the time $0$? With $s = T - t$ the heat equation $u_t = u_{xx}$ becomes $u_s = -u_{xx}$. Its solution with the data $\sin nx$ at $s = 0$ is $e^{n^2 s} \sin nx$. So an error of the frequency $n$ grows by the factor $e^{n^2 s}$, even more than in Hadamard's example. @exr:pcl-backward-heat makes this precise.
 
-Such problems occur in practice, for example in the search for the source of a pollution. One then needs more information, such as a bound for the solution [@isakov2017].
+The search for the source of a pollution is such a problem. One then needs more information, such as a bound for the solution [@isakov2017].
 
 ::: check chk:pcl-well-posed
 1. Which of the three properties fail for $u_x = 0$ on the plane with the data $u(x, 0) = g(x)$?
