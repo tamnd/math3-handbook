@@ -1,7 +1,7 @@
 ---
 title: "Cơ sở nghiệm"
 source: content/A9-lie-algebras/07-root-systems/05-rsys-bases.md
-source_hash: "261e2f7a"
+source_hash: "cef6dee5"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Trong cả hai trường hợp $\alpha \neq -\beta$. Giả sử $(\alpha, \beta)
 
 Các vectơ nằm trong một nửa không gian mở và không tạo góc nhọn nào thì độc lập. Đây là một sự kiện của hình học euclid, và nó không cần tiên đề nào của hệ nghiệm.
 
-::: lemma lem:rsys-independent (Các vectơ tạo góc tù trong một nửa không gian)
+::: lemma lem:rsys-independent (Các vectơ tạo góc tù trong một nửa không gian) {lean="none: a lemma on obtuse vectors in a Euclidean space; Mathlib does not state it"}
 Cho $\gamma \in E$, và cho $S \subseteq E$ là một tập hữu hạn với $(\alpha, \gamma) > 0$ với mọi $\alpha \in S$ và $(\alpha, \beta) \leq 0$ với mọi $\alpha \neq \beta$ trong $S$. Khi đó $S$ độc lập tuyến tính.
 :::
 

@@ -79,7 +79,7 @@ By @prop:cvar-power-integrable $r^{-p}$ is integrable on $B_1$ exactly for $p < 
 :::
 
 ::: solution exr:esb-constant
-In the text we saw that $u$ is constant almost everywhere on each ball $B \Subset U$: $c_\varepsilon \to u$ in $L^1(B)$, so the numbers $c_\varepsilon$ converge. Call the constant $c(B)$. If two balls meet, their intersection has positive measure, so their constants agree. Fix a ball $B_0$. Let $V$ be the union of all balls $B \Subset U$ with $c(B) = c(B_0)$, and $W$ the union of the others. Both are open, they are disjoint, and their union is $U$. Since $U$ is connected and $V$ is not empty, $W$ is empty. Countably many of the balls cover $U$, so $u = c(B_0)$ almost everywhere.
+On each ball $B \Subset U$ the constants $u_\varepsilon$ converge in $L^1(B)$, so their limit $u$ is constant almost everywhere on $B$. Call this constant $c(B)$. If two balls meet, their intersection has positive measure, so their constants agree. Fix a ball $B_0$. Let $V$ be the union of all balls $B \Subset U$ with $c(B) = c(B_0)$, and $W$ the union of the others. Both are open, they are disjoint, and their union is $U$. Since $U$ is connected and $V$ is not empty, $W$ is empty. Countably many of the balls cover $U$, so $u = c(B_0)$ almost everywhere.
 :::
 
 ::: solution exr:esb-product
@@ -159,7 +159,7 @@ So $\sum_j u_j$ converges in $W^{1,1}(\mathbb{R}^2_+)$, and the trace of the sum
 ::: solution exr:esb-h-equals-w
 *Part 1.* The function $w_j - \zeta_j u$ is $0$ outside a compact subset of $U$, so it is in $W_0^{k,p}(U)$ by @prop:esb-local-approximation. The sum of the norms of these functions is at most $\delta$, so their series converges in $W^{k,p}(U)$. The sum is $v - u$, and $W_0^{k,p}(U)$ is closed.
 
-*Part 2.* If $u$ is continuous, $\zeta_j u$ is continuous with compact support. So $\varepsilon_j$ can be chosen such that also $|w_j - \zeta_j u| \le 2^{-j} \delta$ everywhere. Outside $\bar U_m$ all terms with $V_j \subseteq U_m$ are $0$, that is all terms with $j \le m - 1$. Hence $|v - u| \le \sum_{j \ge m} 2^{-j} \delta = 2^{1 - m} \delta$ outside $\bar U_m$. The points outside all $\bar U_m$ with large $m$ are those near $\partial U$ and those with large $|x|$.
+*Part 2.* If $u$ is continuous, $\zeta_j u$ is continuous with compact support. So $\varepsilon_j$ can be chosen such that also $|w_j - \zeta_j u| \le 2^{-j} \delta$ everywhere. Outside $\bar U_m$ all terms with $V_j \subseteq U_m$ are $0$, that is all terms with $j \le m - 1$. Hence $|v - u| \le \sum_{j \ge m} 2^{-j} \delta = 2^{1 - m} \delta$ outside $\bar U_m$. For each $m$ the points of $U$ that are close enough to $\partial U$, and those with large $|x|$, lie outside $\bar U_m$. So $|v - u| \to 0$ there.
 
 *Part 3.* Let $v$ be the function of part 2 with $k = 1$, and $v = u$ on $\partial U$. By part 2 $v - u$ is continuous on $\bar U$, so $v$ is.
 :::
@@ -182,7 +182,7 @@ On $(-1, 0)$ we have $|x| = -x$ and on $(0, 1)$ we have $|x| = x$. Integrate by 
 ```lean
 import Mathlib
 
-open MeasureTheory intervalIntegral
+open MeasureTheory
 
 theorem abs_weak_deriv {φ : ℝ → ℝ} (hd : Differentiable ℝ φ)
     (hc : Continuous (deriv φ)) (hl : φ (-1) = 0) (hr : φ 1 = 0) :
@@ -190,8 +190,8 @@ theorem abs_weak_deriv {φ : ℝ → ℝ} (hd : Differentiable ℝ φ)
       = -∫ x in (-1 : ℝ)..1, (SignType.sign x : ℝ) * φ x := by
   have parts : ∀ a b : ℝ, ∫ x in a..b, x * deriv φ x
       = b * φ b - a * φ a - ∫ x in a..b, φ x := fun a b => by
-    simpa using integral_mul_deriv_eq_deriv_mul (u := fun x => x)
-      (u' := fun _ => 1) (fun x _ => hasDerivAt_id' x)
+    simpa using intervalIntegral.integral_mul_deriv_eq_deriv_mul
+      (u := fun x => x) (u' := fun _ => 1) (fun x _ => hasDerivAt_id' x)
       (fun x _ => (hd x).hasDerivAt) (by simp) (hc.intervalIntegrable a b)
   have h0 : ∀ᵐ x : ℝ, x ≠ 0 := by simp [ae_iff]
   have hL : ∀ᵐ x : ℝ, x ∈ Set.uIoc (-1 : ℝ) 0 → x < 0 := by
@@ -202,12 +202,12 @@ theorem abs_weak_deriv {φ : ℝ → ℝ} (hd : Differentiable ℝ φ)
     rw [Set.uIoc_of_le (by norm_num)] at hm
     exact hm.1
   have a1 : ∫ x in (-1 : ℝ)..0, |x| * deriv φ x = ∫ x in (-1 : ℝ)..0, φ x := by
-    rw [integral_congr_ae (g := fun x => -(x * deriv φ x))
+    rw [intervalIntegral.integral_congr_ae (g := fun x => -(x * deriv φ x))
       (by filter_upwards [hL] with x hx hm; simp [abs_of_neg (hx hm)]),
       intervalIntegral.integral_neg, parts]
     simp [hl]
   have a2 : ∫ x in (0 : ℝ)..1, |x| * deriv φ x = -∫ x in (0 : ℝ)..1, φ x := by
-    rw [integral_congr_ae (g := fun x => x * deriv φ x)
+    rw [intervalIntegral.integral_congr_ae (g := fun x => x * deriv φ x)
       (.of_forall fun x hm => by simp [abs_of_pos (hR x hm)]), parts]
     simp [hr]
   have b1 : ∀ᵐ x : ℝ, x ∈ Set.uIoc (-1 : ℝ) 0 →
@@ -221,17 +221,20 @@ theorem abs_weak_deriv {φ : ℝ → ℝ} (hd : Differentiable ℝ φ)
     hd.continuous.intervalIntegrable
   have hs : ∀ a b : ℝ, IntervalIntegrable
       (fun x => (SignType.sign x : ℝ) * φ x) volume a b := fun a b => by
-    refine (hφ a b).mono ?_ (.of_forall fun x => ?_)
+    refine (hφ a b).mono_fun ?_ (.of_forall fun x => ?_)
     · exact ((measurable_from_top (f := fun s : SignType => (s : ℝ))).comp
         measurable_sign).aestronglyMeasurable.mul
         hd.continuous.aestronglyMeasurable
     · rcases lt_trichotomy x 0 with h | h | h <;> simp [h]
-  rw [← integral_add_adjacent_intervals
-      ((continuous_abs.mul hc).intervalIntegrable (-1) 0)
-      ((continuous_abs.mul hc).intervalIntegrable 0 1),
-    ← integral_add_adjacent_intervals (hs (-1) 0) (hs 0 1),
-    a1, a2, integral_congr_ae b1, integral_congr_ae b2,
-    intervalIntegral.integral_neg]
+  have ha : ∀ a b : ℝ, IntervalIntegrable
+      (fun x => |x| * deriv φ x) volume a b := fun a b =>
+    (continuous_abs.mul hc).intervalIntegrable a b
+  rw [← intervalIntegral.integral_add_adjacent_intervals
+      (ha (-1) 0) (ha 0 1),
+    ← intervalIntegral.integral_add_adjacent_intervals
+      (hs (-1) 0) (hs 0 1),
+    a1, a2, intervalIntegral.integral_congr_ae b1,
+    intervalIntegral.integral_congr_ae b2, intervalIntegral.integral_neg]
   ring
 ```
 :::

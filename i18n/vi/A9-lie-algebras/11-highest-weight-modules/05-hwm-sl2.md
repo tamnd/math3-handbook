@@ -1,7 +1,7 @@
 ---
 title: "Các môđun Verma của sl2"
 source: content/A9-lie-algebras/11-highest-weight-modules/05-hwm-sl2.md
-source_hash: "ea3a8666"
+source_hash: "586bba71"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Với $\mathfrak{g} = \mathfrak{sl}_2$ ta có $H = \mathbb{C}h$, và một trọ
 
 ## Mọi môđun con
 
-::: proposition prop:hwm-sl2-verma (Các môđun Verma của $\mathfrak{sl}_2$)
+::: proposition prop:hwm-sl2-verma (Các môđun Verma của $\mathfrak{sl}_2$) {lean="none: Mathlib has no Verma modules"}
 Cho $\lambda \in \mathbb{C}$. Đặt $v_i = f^iv_\lambda/i!$ với $i \geq 0$ và $v_{-1} = 0$.
 
 1. Các vectơ $v_0, v_1, v_2, \dots$ là một cơ sở của $M(\lambda)$, và
@@ -49,7 +49,7 @@ Toán tử $c = ef + fe + \tfrac12h^2$ giao hoán với tác động (@prop:sltw
 
 Bước từ $v_0$ đến $v_{m+1}$ cũng dùng được bên trong một môđun Verma của $\mathfrak{g}$.
 
-::: lemma lem:hwm-simple-step (Vectơ trọng cao nhất từ một nghiệm đơn)
+::: lemma lem:hwm-simple-step (Vectơ trọng cao nhất từ một nghiệm đơn) {lean="none: needs Verma modules and the triangular decomposition, which Mathlib does not have"}
 Cho $V$ là một $\mathfrak{g}$-môđun với một vectơ trọng cao nhất $v$ có trọng $\lambda$. Cho $\alpha$ là một nghiệm đơn với bộ ba $e_\alpha, h_\alpha, f_\alpha$ của @eq:rtsp-triple. Giả sử $m = \lambda(h_\alpha)$ là một số nguyên $\geq 0$. Khi đó $f_\alpha^{m+1}v$ bằng $0$ hoặc là một vectơ trọng cao nhất có trọng $\lambda - (m + 1)\alpha$. Trong $M(\lambda)$ vectơ $f_\alpha^{m+1}v_\lambda$ khác $0$.
 :::
 

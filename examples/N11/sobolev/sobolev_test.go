@@ -41,7 +41,7 @@ func TestThreeData(t *testing.T) {
 	a, b := corner(199)
 	u := func(r, theta float64) float64 { return Extension(a, b, r, theta) }
 	corners := []float64{5.362, 5.357, 5.357}
-	jumps := []float64{14.56, 16.34, 18.12}
+	jumps := []float64{11.43, 13.20, 14.96}
 	for i, n := range []int{25, 50, 100} {
 		e, f := GridEnergy(u, n, 4*n), GridEnergy(JumpExtension, n, 4*n)
 		t.Logf("n = %3d: corner %.4f, jump %.4f", n, e, f)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.92pt" height="155.15pt" viewBox="0 0 338.92 155.15">
 <!-- figure n11-esb-reflection from figs/N11/n11-esb-reflection.py, function draw; fig:esb-reflection -->
-<metadata id="m3-figure">{"name": "n11-esb-reflection", "source": "figs/N11/n11-esb-reflection.py", "function": "draw", "labels": ["fig:esb-reflection"], "sha256": "5f1a7d4c87c6a4a249332eefcb8ea46b06af89e6c6f665e7e129ada3dc46e27a", "alt": "Two panels. (a) A shaded region above a graph with one corner. On three vertical dashed lines a hollow point below the graph is joined by an arrow to a filled point above it, as far from the graph. (b) A curve over a horizontal axis for the height. It rises to the right of the mark psi, and to the left it is the mirror image, so that it has a sharp lowest point at psi."}</metadata>
+<metadata id="m3-figure">{"name": "n11-esb-reflection", "source": "figs/N11/n11-esb-reflection.py", "function": "draw", "labels": ["fig:esb-reflection"], "sha256": "55df5a9fa6126c99cd42490f0d64d0f2acdd3a83840935fedfb6a8fb5c02d6e0", "alt": "Two panels. (a) A shaded region above a graph with one corner. On three vertical dashed lines a hollow point below the graph is joined by an arrow to a filled point above it, as far from the graph. (b) A curve over a horizontal axis for the height. It rises to the right of the mark psi, and to the left it is the mirror image, so that it has a sharp lowest point at psi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

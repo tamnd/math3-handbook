@@ -63,7 +63,7 @@ Let $n \ge 2$ and $0 \in U$. Show that the test functions on $U$ that are $0$ ne
 ::: exercise exr:esb-half-cutoff {level=3}
 Let $\chi$ be a real function of class $C^1$ on $[0, \infty)$ with $\chi(0) = 1$, such that $A = \int_0^\infty \chi^2 \, ds$ and $B = \int_0^\infty \chi'^2 \, ds$ are finite. In part 2 of @prop:esb-half-trace take $\hat u(\xi, t) = \hat g(\xi) \, \chi(t \, m(\xi))$.
 
-1. Show that $\lVert u \rVert_{H^1(\mathbb{R}^n_+)}^2 \le (4\pi^2 A + B) \, \lVert g \rVert_{H^{1/2}(\mathbb{R}^{n-1})}^2$. Assume that $\hat g$ is bounded with compact support, and that $\chi$ has compact support.
+1. Show that $\lVert u \rVert_{H^1(\mathbb{R}^n_+)}^2 \le (4\pi^2 A + B) \, \lVert g \rVert_{H^{1/2}(\mathbb{R}^{n-1})}^2$. Assume that $\hat g$ is bounded with compact support.
 2. Show that $4\pi^2 A + B \ge 2\pi$ for each $\chi$, and find a $\chi$ with equality.
 :::
 
@@ -84,8 +84,6 @@ Let $u \in W^{k,p}(U)$, and let $v$ be the smooth function in the proof of @thm:
 1. Show that $v - u \in W_0^{k,p}(U)$.
 2. Let $u$ also be continuous in $U$. Show that $v$ can be chosen such that $|v(x) - u(x)| \to 0$ as $x \to \partial U$, and as $|x| \to \infty$ if $U$ is unbounded.
 3. Conclude for bounded $U$: if $u \in W^{1,p}(U)$ is continuous on $\bar U$, then there is a $v \in W^{1,p}(U)$ that is smooth in $U$, continuous on $\bar U$, and equal to $u$ on $\partial U$.
-
-The paper of Meyers and Serrin has two pages. Its title states the theorem, with $H$ for the limits of smooth functions and $W$ for the functions with weak derivatives.
 :::
 
 ::: exercise exr:esb-compute-powers {level=2 compute=true}

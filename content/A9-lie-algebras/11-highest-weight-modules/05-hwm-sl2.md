@@ -6,7 +6,7 @@ For $\mathfrak{g} = \mathfrak{sl}_2$ we have $H = \mathbb{C}h$, and a weight $\l
 
 ## All submodules
 
-::: proposition prop:hwm-sl2-verma (Verma modules of $\mathfrak{sl}_2$)
+::: proposition prop:hwm-sl2-verma (Verma modules of $\mathfrak{sl}_2$) {lean="none: Mathlib has no Verma modules"}
 Let $\lambda \in \mathbb{C}$. Put $v_i = f^iv_\lambda/i!$ for $i \geq 0$ and $v_{-1} = 0$.
 
 1. The vectors $v_0, v_1, v_2, \dots$ are a basis of $M(\lambda)$, and
@@ -45,7 +45,7 @@ The operator $c = ef + fe + \tfrac12h^2$ commutes with the action (@prop:sltw-c-
 
 The step from $v_0$ to $v_{m+1}$ also works inside a Verma module of $\mathfrak{g}$.
 
-::: lemma lem:hwm-simple-step (Highest weight vectors from a simple root)
+::: lemma lem:hwm-simple-step (Highest weight vectors from a simple root) {lean="none: needs Verma modules and the triangular decomposition, which Mathlib does not have"}
 Let $V$ be a $\mathfrak{g}$-module with a highest weight vector $v$ of weight $\lambda$. Let $\alpha$ be a simple root with the triple $e_\alpha, h_\alpha, f_\alpha$ of @eq:rtsp-triple. Suppose that $m = \lambda(h_\alpha)$ is an integer $\geq 0$. Then $f_\alpha^{m+1}v$ is $0$ or a highest weight vector of weight $\lambda - (m + 1)\alpha$. In $M(\lambda)$ the vector $f_\alpha^{m+1}v_\lambda$ is not $0$.
 :::
 

@@ -56,7 +56,7 @@ So $\mathcal{L}_4$ is spanned by $[x, [x, w]]$, $[y, [x, w]]$ and $[y, [y, w]]$:
 
 Let $X$ have $n$ elements, and let $\ell_m = \dim \mathcal{L}_m(X)$. Counting ordered monomials gives all $\ell_m$. The Möbius function $\mu(d)$ is $(-1)^s$ when $d$ is a product of $s$ different primes, so $\mu(1) = 1$, and $0$ when the square of a prime divides $d$.
 
-::: proposition prop:pbw-witt (Witt's formula)
+::: proposition prop:pbw-witt (Witt's formula) {lean="none: needs the PBW theorem for free Lie algebras and Möbius inversion; Mathlib does not state Witt's formula"}
 Let $X$ have $n \ge 1$ elements, over any field $k$. In the power series with integer coefficients
 $$ \prod_{d \ge 1} \frac{1}{(1 - t^d)^{\ell_d}} = \frac{1}{1 - nt} . $$ {#eq:pbw-witt-product}
 For each $m \ge 1$

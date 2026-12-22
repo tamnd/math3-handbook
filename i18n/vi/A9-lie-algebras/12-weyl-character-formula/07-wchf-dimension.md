@@ -1,14 +1,14 @@
 ---
 title: "Công thức số chiều Weyl"
 source: content/A9-lie-algebras/12-weyl-character-formula/07-wchf-dimension.md
-source_hash: "9385e273"
+source_hash: "82e1191a"
 translator: agent
 reviewed_by: ""
 ---
 
 Số chiều của $L(\lambda)$ là tổng các hệ số của đặc trưng của nó. Vậy ta muốn đặt $e^\mu = 1$ với mọi $\mu$ trong công thức đặc trưng. Nhưng khi đó cả hai tổng đan dấu trở thành $0$, vì $W$ có số phần tử mang dấu $+$ bằng số phần tử mang dấu $-$. Ta tiến đến điểm này dọc theo hướng của $\rho$.
 
-::: theorem thm:wchf-dimension (Công thức số chiều Weyl)
+::: theorem thm:wchf-dimension (Công thức số chiều Weyl) {lean="none: needs the Weyl character formula, which Mathlib does not have"}
 Cho $\lambda \in \Lambda^+$. Khi đó
 $$ \dim L(\lambda) = \prod_{\alpha \in \Phi^+} \frac{(\lambda + \rho, \alpha)}{(\rho, \alpha)} = \prod_{\alpha \in \Phi^+} \frac{\langle\lambda + \rho, \alpha\rangle}{\langle\rho, \alpha\rangle} . $$ {#eq:wchf-dimension}
 :::

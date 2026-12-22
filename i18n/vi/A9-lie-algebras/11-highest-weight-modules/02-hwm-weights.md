@@ -1,7 +1,7 @@
 ---
 title: "Dàn trọng"
 source: content/A9-lie-algebras/11-highest-weight-modules/02-hwm-weights.md
-source_hash: "64268a3e"
+source_hash: "e99e0e3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Các đối nghiệm $h_{\alpha_1}, \dots, h_{\alpha_\ell}$ của các nghiệm 
 Theo định nghĩa, các **trọng cơ bản** $\omega_1, \dots, \omega_\ell \in H^*$ là các phần tử thỏa mãn $\langle\omega_i, \alpha_j\rangle = \delta_{ij}$ với $1 \leq i, j \leq \ell$.
 :::
 
-::: proposition prop:hwm-lattice-basis (Một cơ sở của dàn trọng)
+::: proposition prop:hwm-lattice-basis (Một cơ sở của dàn trọng) {lean="none: needs the existence of the fundamental weights, which Mathlib does not give"}
 Một phần tử $\lambda \in H^*$ thuộc $\Lambda$ khi và chỉ khi $\langle\lambda, \alpha_i\rangle \in \mathbb{Z}$ với mọi $i$. Vậy $\Lambda$ là một nhóm abel tự do với cơ sở $\omega_1, \dots, \omega_\ell$. Nó nằm trong $E$, và $W$ ánh xạ nó lên chính nó.
 :::
 
@@ -36,7 +36,7 @@ Nếu $\lambda \in \Lambda'$, thì $s_i\lambda = \lambda - \langle\lambda, \alph
 
 Vậy một điểm của $\Lambda$ là một danh sách $\ell$ số nguyên $p_i = \langle\lambda, \alpha_i\rangle$. Ta thường viết $(p_1, \dots, p_\ell)$ thay cho $p_1\omega_1 + \dots + p_\ell\omega_\ell$. Trong $\mathfrak{sl}_n$ ta có $\langle\varepsilon_k, \alpha_i\rangle = \delta_{ki} - \delta_{k,i+1}$, nên $\omega_k = \varepsilon_1 + \dots + \varepsilon_k$ với $1 \leq k \leq n - 1$.
 
-::: proposition prop:hwm-index (Chỉ số của dàn nghiệm)
+::: proposition prop:hwm-index (Chỉ số của dàn nghiệm) {lean="none: the index of the root lattice in the weight lattice is a determinant; Mathlib does not state it"}
 Cho $A = (\langle\alpha_i, \alpha_j\rangle)$. Khi đó $\Lambda/Q$ là một nhóm hữu hạn cấp $\det A$.
 :::
 
@@ -62,7 +62,7 @@ Các nghiệm và các trọng cơ bản của $B_2$. Miền được tô màu l
 
 ## Trọng của các môđun hữu hạn chiều
 
-::: proposition prop:hwm-weights-integral (Các trọng của môđun hữu hạn chiều)
+::: proposition prop:hwm-weights-integral (Các trọng của môđun hữu hạn chiều) {lean="none: needs Weyl's theorem and the modules of sl2, which Mathlib does not have"}
 Cho $V$ là một $\mathfrak{g}$-môđun hữu hạn chiều, $\mu$ là một trọng của $V$ và $\alpha \in \Phi$.
 
 1. $\mu \in \Lambda$.

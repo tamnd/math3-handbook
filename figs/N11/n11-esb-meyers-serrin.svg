@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.97pt" height="164.11pt" viewBox="0 0 263.97 164.11">
 <!-- figure n11-esb-meyers-serrin from figs/N11/n11-esb-meyers-serrin.py, function draw; fig:esb-meyers-serrin -->
-<metadata id="m3-figure">{"name": "n11-esb-meyers-serrin", "source": "figs/N11/n11-esb-meyers-serrin.py", "function": "draw", "labels": ["fig:esb-meyers-serrin"], "sha256": "f1ec89de4fc05a873ab6799aa259505cafbd0064b85e219d75935c72e5a17548", "alt": "An oval region U with nested ovals U_1, U_2, U_3, U_4 inside it. They come closer to the boundary and to each other. The ring between U_1 and U_4 is shaded lightly, and the ring between U_2 and U_3 inside it darker. Four small circles lie in the rings, and they become smaller toward the boundary."}</metadata>
+<metadata id="m3-figure">{"name": "n11-esb-meyers-serrin", "source": "figs/N11/n11-esb-meyers-serrin.py", "function": "draw", "labels": ["fig:esb-meyers-serrin"], "sha256": "8d419d7c311bf68c36c665d2e61306c54e7118a2a67192604a72a07b271c32ca", "alt": "An oval region U with six nested ovals U_1 to U_6 inside it. They come closer to the boundary and to each other. The ring between U_1 and U_4 is shaded lightly, and the ring between U_2 and U_3 inside it darker. Four small circles lie in the rings, and they become smaller toward the boundary."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
