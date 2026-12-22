@@ -38,8 +38,14 @@ Solutions $x_0, \dots, x_{30}$ of three difference equations of order 2: (a) $x_
 A polynomial $\rho$ satisfies the **root condition** if all its roots lie in the closed unit disc $\lvert \zeta \rvert \le 1$, and the roots on the circle $\lvert \zeta \rvert = 1$ are simple.
 :::
 
+::: lean def:lmm-root-condition
+:::
+
 ::: definition def:lmm-zero-stable (Zero-stable method)
 A linear multistep method is **zero-stable** if its first characteristic polynomial satisfies the root condition.
+:::
+
+::: lean def:lmm-zero-stable
 :::
 
 By @thm:lmm-difference-equation, zero-stability means that all solutions of $\sum_j \alpha_j y_{n + j} = 0$ are bounded. The name refers to $h = 0$: as $h \to 0$ the right side of @eq:lmm-method vanishes, and the method tends to this recursion. The Adams methods are zero-stable, since the roots of $\zeta^{k - 1} (\zeta - 1)$ are 0 and 1. BDF2 has the roots 1 and $\frac{1}{3}$, and the Milne-Simpson method has the simple roots 1 and $-1$, so both are zero-stable. A consistent method always has the root 1, and zero-stability makes it simple, so $\rho'(1) \ne 0$. The program finds the roots numerically and tests the condition with a tolerance. For the methods in this chapter the roots are far enough from the circle, or exactly on it, for this to be safe.
@@ -70,6 +76,9 @@ $$ y_n = \frac{\varepsilon}{6} \big( 1 - (-5)^{n} \big) . $$
 
 ::: proof
 The order and the constant $C_4 = \frac{1}{6}$ were computed in @sec:lmm-general, and $\sigma(1) = 6$. The roots of $\rho(\zeta) = (\zeta - 1)(\zeta + 5)$ are 1 and $-5$. By @thm:lmm-difference-equation, $y_n = c_1 + c_2 (-5)^{n}$, and $c_1 + c_2 = 0$, $c_1 - 5 c_2 = \varepsilon$ give $c_2 = -\varepsilon/6$ and $c_1 = \varepsilon/6$.
+:::
+
+::: lean prop:lmm-unstable-example
 :::
 
 An error of $10^{-16}$ in $y_1$ grows by the factor $5^{40}/6 \approx 1.5 \cdot 10^{27}$ in 40 steps. On $y' = y$ the same happens: each local error of size $h^{4}$ starts a solution that grows by a factor close to 5 in each step. A smaller step means more steps to $t = 1$ and so more growth, which is @fig:lmm-opening. Order and accuracy of one step do not help when the recursion amplifies.

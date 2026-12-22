@@ -28,6 +28,9 @@ The function $f(x) = x \log_2 x$ is convex on $x > 0$, since $f''(x) = 1/(x \ln 
 For the second statement, delete from the decision tree each leaf that no input reaches, and then each inner node that has no leaf below it. The depths of the other leaves do not change. The new tree has exactly $N = n!$ leaves, one for each order of the keys. The mean number of comparisons is $D(T)/N \ge \log_2 N = \log_2 n!$.
 :::
 
+::: lean thm:srt-average-lower-bound
+:::
+
 @fig:srt-decision-average shows the tree of insertion sort on three keys. Its six leaves have the mean depth $16/6 \approx 2.67$, and $\log_2 6 \approx 2.58$. The bound $N \log_2 N$ is reached only when $N$ is a power of 2 and all leaves have the same depth.
 
 ::: figure fig:srt-decision-average {fig=d12-srt-decision-average width=0.85}

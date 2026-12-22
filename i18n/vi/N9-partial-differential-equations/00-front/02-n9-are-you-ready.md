@@ -12,9 +12,9 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 ## Nhiều biến
 
-1. Gọi $B$ là quả cầu đơn vị của $\mathbb{R}^3$, với pháp tuyến đơn vị hướng ra ngoài $\nu$ trên biên của nó, và đặt $F(x) = x$. Hãy tính $\int_B \operatorname{div} F \, dx$ và $\int_{\partial B} F \cdot \nu \, dS$. Định lý nào nói rằng chúng bằng nhau?
+1. Gọi $B$ là hình cầu đơn vị của $\mathbb{R}^3$, với pháp tuyến đơn vị hướng ra ngoài $\nu$ trên biên của nó, và đặt $F(x) = x$. Hãy tính $\int_B \operatorname{div} F \, dx$ và $\int_{\partial B} F \cdot \nu \, dS$. Định lý nào nói rằng chúng bằng nhau?
 2. Hãy áp dụng toán tử Laplace cho $x^2 + y^2 - 2z^2$ trên $\mathbb{R}^3$. Sau đó áp dụng nó cho $1/|x|$ tại một điểm $x \neq 0$ của $\mathbb{R}^3$. Hãy viết $r = |x|$ và dùng $\Delta w(r) = w''(r) + \frac{2}{r}w'(r)$.
-3. Hãy tính $\int_B |x|^2 \, dx$ trên quả cầu đơn vị $B$ của $\mathbb{R}^3$ trong tọa độ cầu. Trung bình của $|x|^2$ trên $B$ bằng bao nhiêu?
+3. Hãy tính $\int_B |x|^2 \, dx$ trên hình cầu đơn vị $B$ của $\mathbb{R}^3$ trong tọa độ cầu. Trung bình của $|x|^2$ trên $B$ bằng bao nhiêu?
 
 ## Phương trình vi phân thường
 

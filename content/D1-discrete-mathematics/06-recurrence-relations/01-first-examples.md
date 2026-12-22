@@ -41,6 +41,9 @@ For each $n \ge 1$, $L_n = L_{n-1} + n$. So $L_n = 1 + \frac{n(n+1)}{2}$ for eac
 Take $n$ lines in general position, and remove the last one. The other $n - 1$ lines are in general position and make $L_{n-1}$ regions. Now draw the last line again. It meets each of the other lines in one point, and these $n - 1$ points are distinct, since no three lines pass through one point. The points cut the last line into $n$ pieces: two half lines and $n - 2$ segments. Each piece runs through one region of the $n - 1$ lines and cuts it into two. So the last line adds exactly $n$ regions. The formula follows by induction, since $1 + \frac{(n-1)n}{2} + n = 1 + \frac{n(n+1)}{2}$.
 :::
 
+::: lean prop:lines-regions
+:::
+
 The count does not depend on the choice of the lines, as long as they are in general position. Two parallel lines, or three lines through one point, give fewer regions (@chk:rec-first-examples).
 
 ## Rabbits
@@ -65,6 +68,9 @@ For each $n \ge 0$, the strip of $1 \times n$ cells has $t_n = F_{n+1}$ tilings 
 
 ::: proof
 The empty strip has one tiling, with no piece, so $t_0 = 1 = F_1$, and $t_1 = 1 = F_2$. Let $n \ge 2$. The tilings of the strip fall into two classes by their first piece. If it is a square, the rest is a tiling of the strip of $n - 1$ cells, and each such tiling occurs once. If it is a domino, the rest is a tiling of $n - 2$ cells. By the [[sum-rule|sum rule]], $t_n = t_{n-1} + t_{n-2}$. The sequences $(t_n)$ and $(F_{n+1})$ obey the same rule and agree for $n = 0$ and $n = 1$, so they agree for all $n$ by strong induction.
+:::
+
+::: lean prop:rec-square-domino
 :::
 
 The proof has the pattern of this whole section. We split the objects of size $n$ by their first piece, or by their largest disc or their last line, and the rest is an object of a smaller size. @fig:rec-dominoes shows another problem with the same counts. @exr:rec-domino-strip asks for the proof, and @exr:rec-no-adjacent-ones gives a third one.

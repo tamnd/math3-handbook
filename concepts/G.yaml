@@ -7301,6 +7301,96 @@
   home: G7/04-dimension-of-varieties/08-vdim-computing
   prerequisites: [dimension-of-variety, homogeneous-ideal]
   mathlib: none
+- id: zariski-tangent-space
+  term:
+    en: Zariski tangent space
+    vi: không gian tiếp xúc Zariski
+  forms:
+    en: [Zariski tangent spaces]
+    vi: [các không gian tiếp xúc Zariski]
+  home: G7/05-tangent-spaces-of-varieties/02-tspc-tangent
+  prerequisites: [affine-variety, zariski-cotangent-space, formal-derivative]
+  mathlib: none
+- id: differential-of-morphism
+  term:
+    en: differential of a morphism
+    vi: vi phân của một cấu xạ
+  forms:
+    en: [differentials of morphisms]
+    vi: [vi phân của các cấu xạ]
+  home: G7/05-tangent-spaces-of-varieties/03-tspc-differential
+  prerequisites: [zariski-tangent-space, linear-map]
+  mathlib: none
+- id: smooth-point-variety
+  term:
+    en: smooth point of a variety
+    vi: điểm trơn của một đa tạp
+  forms:
+    en: [smooth points of a variety, smooth variety, smooth varieties]
+    vi: [các điểm trơn của một đa tạp, đa tạp đại số trơn, các đa tạp đại số trơn]
+  home: G7/05-tangent-spaces-of-varieties/04-tspc-smooth
+  prerequisites: [zariski-tangent-space, regular-local-ring, krull-dimension]
+  mathlib: none
+- id: singular-locus
+  term:
+    en: singular locus
+    vi: tập các điểm kỳ dị
+  forms:
+    en: [singular loci]
+    vi: [các tập điểm kỳ dị]
+  home: G7/05-tangent-spaces-of-varieties/04-tspc-smooth
+  prerequisites: [smooth-point-variety]
+  mathlib: none
+- id: local-parameters-variety
+  term:
+    en: local parameters at a point
+    vi: các tham số địa phương tại một điểm
+  forms:
+    en: [local parameter at a point]
+    vi: [tham số địa phương tại một điểm]
+  home: G7/05-tangent-spaces-of-varieties/05-tspc-parameters
+  prerequisites: [smooth-point-variety, regular-system-of-parameters]
+  mathlib: none
+- id: transversal-varieties
+  term:
+    en: transversal intersection of varieties
+    vi: giao hoành của các đa tạp
+  forms:
+    en: [transversal intersections of varieties]
+    vi: [các giao hoành của các đa tạp]
+  home: G7/05-tangent-spaces-of-varieties/05-tspc-parameters
+  prerequisites: [smooth-point-variety]
+  mathlib: none
+- id: projective-tangent-space
+  term:
+    en: projective tangent space
+    vi: không gian tiếp xúc xạ ảnh
+  forms:
+    en: [projective tangent spaces]
+    vi: [các không gian tiếp xúc xạ ảnh]
+  home: G7/05-tangent-spaces-of-varieties/06-tspc-bertini
+  prerequisites: [zariski-tangent-space, projective-variety]
+  mathlib: none
+- id: bertini-theorem
+  term:
+    en: Bertini's theorem
+    vi: định lý Bertini
+  forms:
+    en: [the theorem of Bertini]
+    vi: [định lý của Bertini]
+  home: G7/05-tangent-spaces-of-varieties/06-tspc-bertini
+  prerequisites: [smooth-point-variety, projective-tangent-space]
+  mathlib: none
+- id: dual-variety
+  term:
+    en: dual variety
+    vi: đa tạp đối ngẫu
+  forms:
+    en: [dual varieties, dual curve, dual curves]
+    vi: [các đa tạp đối ngẫu, đường cong đối ngẫu, các đường cong đối ngẫu]
+  home: G7/05-tangent-spaces-of-varieties/07-tspc-dual
+  prerequisites: [projective-tangent-space]
+
 - id: smooth-projective-curve
   term:
     en: smooth projective curve

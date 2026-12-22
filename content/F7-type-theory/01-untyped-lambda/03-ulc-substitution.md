@@ -101,6 +101,9 @@ $$ (\lambda z.P)[x := N][y := L] = \lambda z.P[x := N][y := L] = \lambda z.P[y :
 by the induction hypothesis for $P$ and clause 3 of @def:ulc-alpha, and the right side is $(\lambda z.P)[y := L][x := N[y := L]]$.
 :::
 
+::: lean thm:ulc-substitution-lemma
+:::
+
 The condition $x \notin \operatorname{FV}(L)$ cannot be dropped (@exr:ulc-substitution-lemma-fails). The test `TestSubstitutionLemma` of the package checks @eq:ulc-substitution-lemma on all terms $M$ up to size $5$ with free variables among $x$, $y$ and $z$, for three choices of $N$ and two of $L$.
 
 ::: check chk:ulc-substitution

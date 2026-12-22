@@ -9,6 +9,9 @@ A method is **A-stable** if its region of absolute stability contains the closed
 $$ \mathbb{C}^{-} = \{ z \in \mathbb{C} : \operatorname{Re} z \le 0 \} \subseteq \mathcal{S} . $$
 :::
 
+::: lean def:stf-a-stable
+:::
+
 By @prop:stf-linear-system, an A-stable Runge-Kutta method applied to $y' = J y$ with a diagonalizable $J$ whose eigenvalues have $\operatorname{Re} \lambda_i \le 0$ gives $\lVert y_n \rVert_2 \le \kappa(V) \lVert y_0 \rVert_2$ for every $h > 0$. No step size restriction comes from stability.
 
 ## Implicit Euler and the trapezoidal method
@@ -21,6 +24,9 @@ The implicit Euler method and the trapezoidal method are A-stable. The region of
 For implicit Euler, $\lvert R(z) \rvert = 1/\lvert 1 - z \rvert \le 1$ if and only if $\lvert z - 1 \rvert \ge 1$, and every $z$ with $\operatorname{Re} z \le 0$ has $\lvert z - 1 \rvert \ge 1$. For the trapezoidal method,
 $$ \lvert R(z) \rvert = \frac{\lvert 2 + z \rvert}{\lvert 2 - z \rvert} = \frac{\lvert z - (-2) \rvert}{\lvert z - 2 \rvert} , $$
 which is at most 1 exactly when $z$ is at least as close to $-2$ as to $2$, that is when $\operatorname{Re} z \le 0$.
+:::
+
+::: lean prop:stf-trapezoid-a-stable
 :::
 
 Explicit methods cannot do this. The reason is simple: their stability functions are polynomials, and a nonconstant polynomial is unbounded.
@@ -57,6 +63,9 @@ A-stability does not by itself make the fast components disappear. The trapezoid
 A Runge-Kutta method is **L-stable** if it is A-stable and $\lim_{z \to \infty} R(z) = 0$.
 :::
 
+::: lean def:stf-l-stable
+:::
+
 Implicit Euler is L-stable. The trapezoidal method and all Gauss methods are not. @fig:stf-l-stability compares $\lvert R(-x) \rvert$ with $e^{-x}$ for four methods. For $x \le 1$ all four agree with the exponential, and they differ for large $x$, where only the L-stable methods damp. The damping of an L-stable method can be weak at moderate $x$: Radau IIA of order 5 has $R(z) \approx -3/z$, larger than the value $1/(1 + x)$ of implicit Euler for $x > 15$, but it tends to 0.
 
 ::: figure fig:stf-l-stability {fig=c1-stf-l-stability width=0.8}
@@ -69,6 +78,9 @@ For the multistep methods the second barrier of @sec:stf-second-barrier rules ou
 
 ::: definition def:stf-a-alpha (A(α)-stable method)
 Let $0 < \alpha \le \pi/2$. A method is **A(α)-stable** if its region contains the sector $\{ z \ne 0 : \lvert \arg(-z) \rvert \le \alpha \}$.
+:::
+
+::: lean def:stf-a-alpha
 :::
 
 A-stability is A($\pi/2$)-stability. In @fig:stf-bdf-regions the dashed rays mark the largest such sector for BDF1 to BDF6. The angle is the smallest value of $\lvert \arg(-z) \rvert$ over the points $z$ of the boundary locus that lie in the left half plane. BDF1 and BDF2 are A-stable, and BDF3 to BDF6 have $\alpha = 86.03°$, $73.35°$, $51.84°$ and $17.84°$. A small $\alpha$ is a real limit: an eigenvalue with $\arg(-\lambda)$ near $90°$, as for a lightly damped oscillation, may be unstable with BDF6 for a moderate step.

@@ -1622,3 +1622,452 @@
   home: T2/01-number-fields/06-nfld-house
   prerequisites: [house-of-integer, root-of-unity]
   mathlib: NumberField.Embeddings.pow_eq_one_of_norm_le_one
+# T2 Algebraic Number Theory, Chapter 2
+- id: discriminant-of-basis
+  term:
+    en: discriminant of a basis
+    vi: biệt thức của một cơ sở
+  forms:
+    en: [discriminants of bases]
+    vi: [biệt thức của các cơ sở]
+  home: T2/02-norm-trace-discriminant/03-nrmd-basis
+  prerequisites: [number-field, field-trace, determinant]
+  mathlib: Algebra.discr
+- id: field-discriminant
+  term:
+    en: discriminant of a number field
+    vi: biệt thức của trường số
+  forms:
+    en: [discriminants of number fields, discriminant of the field]
+    vi: [biệt thức của các trường số]
+  home: T2/02-norm-trace-discriminant/03-nrmd-basis
+  prerequisites: [discriminant-of-basis, integral-basis]
+  mathlib: NumberField.discr
+- id: order-in-number-field
+  term:
+    en: order in a number field
+    vi: thứ tự trong trường số
+  forms:
+    en: [orders in number fields, maximal order, maximal orders]
+    vi: [các thứ tự trong trường số, thứ tự tối đại]
+  home: T2/02-norm-trace-discriminant/05-nrmd-index
+  prerequisites: [ring-of-integers, integral-basis]
+- id: index-of-algebraic-integer
+  term:
+    en: index of an integer of K
+    vi: chỉ số của một số nguyên của K
+  forms:
+    en: [index of an algebraic integer]
+    vi: [chỉ số của một số nguyên đại số]
+  home: T2/02-norm-trace-discriminant/05-nrmd-index
+  prerequisites: [order-in-number-field, field-discriminant]
+- id: pure-cubic-field
+  term:
+    en: pure cubic field
+    vi: trường bậc ba thuần túy
+  forms:
+    en: [pure cubic fields]
+    vi: [các trường bậc ba thuần túy]
+  home: T2/02-norm-trace-discriminant/06-nrmd-finding
+  prerequisites: [number-field, field-discriminant]
+- id: stickelberger-discriminant-theorem
+  term:
+    en: Stickelberger's discriminant theorem
+    vi: định lý Stickelberger về biệt thức
+  forms:
+    en: [Stickelberger's theorem on discriminants]
+    vi: [định lý biệt thức của Stickelberger]
+  home: T2/02-norm-trace-discriminant/07-nrmd-stickelberger
+  prerequisites: [field-discriminant, permutation-sign]
+- id: biquadratic-field
+  term:
+    en: biquadratic field
+    vi: trường song bậc hai
+  forms:
+    en: [biquadratic fields, biquadratic number field]
+    vi: [các trường song bậc hai]
+  home: T2/02-norm-trace-discriminant/08-nrmd-composite
+  prerequisites: [number-field, compositum]
+- id: prime-of-number-field
+  term:
+    en: prime of a number field
+    vi: nguyên tố của trường số
+  forms:
+    en: [primes of a number field, primes of number fields]
+    vi: [các nguyên tố của trường số]
+  home: T2/03-ideal-factorization/02-idfn-dedekind
+  prerequisites: [ring-of-integers, prime-ideal, dedekind-domain]
+- id: norm-of-ideal
+  term:
+    en: norm of an ideal
+    vi: chuẩn của iđêan
+  forms:
+    en: [norms of ideals, ideal norm]
+    vi: [chuẩn của các iđêan]
+  home: T2/03-ideal-factorization/03-idfn-norm
+  prerequisites: [ring-of-integers, quotient-ring, integral-basis]
+  mathlib: Ideal.absNorm
+- id: hermite-normal-form-ideal
+  term:
+    en: Hermite normal form of an ideal
+    vi: dạng chuẩn Hermite của iđêan
+  forms:
+    en: [Hermite normal forms of ideals]
+    vi: [dạng chuẩn Hermite của các iđêan]
+  home: T2/03-ideal-factorization/04-idfn-computing
+  prerequisites: [hermite-normal-form, integral-basis, norm-of-ideal]
+- id: half-factorial-domain
+  term:
+    en: half-factorial domain
+    vi: miền nửa giai thừa
+  forms:
+    en: [half-factorial domains, half-factorial]
+    vi: [các miền nửa giai thừa, nửa giai thừa]
+  home: T2/03-ideal-factorization/06-idfn-elements
+  prerequisites: [irreducible-element, unique-factorization-domain]
+- id: ideal-number
+  term:
+    en: ideal number
+    vi: số lý tưởng
+  forms:
+    en: [ideal numbers]
+    vi: [các số lý tưởng]
+  home: T2/03-ideal-factorization/07-idfn-ideal-numbers
+  prerequisites: [norm-of-ideal, ideal-class-group, extended-ideal]
+# T2 Algebraic Number Theory, Chapter 4
+- id: ramification-index-prime
+  term:
+    en: ramification index of a prime ideal
+    vi: chỉ số rẽ nhánh của một iđêan nguyên tố
+  forms:
+    en: [ramification index of a prime, ramification indices of primes]
+    vi: [chỉ số rẽ nhánh của iđêan nguyên tố]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [prime-of-number-field, dedekind-domain]
+- id: residue-degree
+  term:
+    en: residue degree
+    vi: bậc thặng dư
+  forms:
+    en: [residue degrees, residue class degree]
+    vi: [bậc của trường thặng dư]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [prime-of-number-field, norm-of-ideal]
+- id: split-prime
+  term:
+    en: prime that splits completely
+    vi: số nguyên tố phân rã hoàn toàn
+  forms:
+    en: [primes that split completely, splits completely]
+    vi: [các số nguyên tố phân rã hoàn toàn]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [ramification-index-prime, residue-degree]
+- id: inert-prime
+  term:
+    en: inert prime
+    vi: số nguyên tố quán tính
+  forms:
+    en: [inert primes]
+    vi: [các số nguyên tố quán tính]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [ramification-index-prime, residue-degree]
+- id: ramified-prime
+  term:
+    en: ramified prime
+    vi: số nguyên tố rẽ nhánh
+  forms:
+    en: [ramified primes, totally ramified prime]
+    vi: [các số nguyên tố rẽ nhánh]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [ramification-index-prime]
+- id: conductor-of-order
+  term:
+    en: conductor of an order
+    vi: dẫn tử của một thứ tự
+  forms:
+    en: [conductors of orders]
+    vi: [dẫn tử của thứ tự]
+  home: T2/04-ramification/03-ramk-kummer-dedekind
+  prerequisites: [order-in-number-field]
+- id: kummer-dedekind-theorem
+  term:
+    en: Kummer-Dedekind theorem
+    vi: định lý Kummer-Dedekind
+  forms:
+    en: [theorem of Kummer and Dedekind]
+    vi: [định lý của Kummer và Dedekind]
+  home: T2/04-ramification/03-ramk-kummer-dedekind
+  prerequisites: [ramification-index-prime, residue-degree, index-of-algebraic-integer]
+- id: dedekind-criterion
+  term:
+    en: Dedekind's criterion
+    vi: tiêu chuẩn Dedekind
+  forms:
+    en: [Dedekind criterion]
+    vi: [tiêu chuẩn của Dedekind]
+  home: T2/04-ramification/04-ramk-dedekind-criterion
+  prerequisites: [kummer-dedekind-theorem]
+- id: different-ideal
+  term:
+    en: different of a number field
+    vi: iđêan sai phân của một trường số
+  forms:
+    en: [differents of number fields, relative different]
+    vi: [iđêan sai phân tương đối]
+  home: T2/04-ramification/06-ramk-different
+  prerequisites: [fractional-ideal, field-trace, field-discriminant]
+- id: decomposition-group
+  term:
+    en: decomposition group
+    vi: nhóm phân rã
+  forms:
+    en: [decomposition groups, decomposition group of a prime]
+    vi: [các nhóm phân rã]
+  home: T2/04-ramification/07-ramk-galois
+  prerequisites: [galois-group, prime-of-number-field]
+- id: inertia-group-prime
+  term:
+    en: inertia group of a prime
+    vi: nhóm quán tính của một số nguyên tố
+  forms:
+    en: [inertia groups of primes]
+    vi: [nhóm quán tính của số nguyên tố]
+  home: T2/04-ramification/07-ramk-galois
+  prerequisites: [decomposition-group]
+- id: frobenius-element
+  term:
+    en: Frobenius element
+    vi: phần tử Frobenius
+  forms:
+    en: [Frobenius elements]
+    vi: [các phần tử Frobenius]
+  home: T2/04-ramification/08-ramk-frobenius
+  prerequisites: [decomposition-group, inertia-group-prime, frobenius-automorphism]
+- id: quadratic-field
+  term:
+    en: quadratic field
+    vi: trường bậc hai
+  forms:
+    en: [quadratic fields, real quadratic field, real quadratic fields, imaginary quadratic field, imaginary quadratic fields]
+    vi: [các trường bậc hai, trường bậc hai thực, trường bậc hai ảo]
+  home: T2/08-quadratic-fields/02-qfld-character
+  prerequisites: [number-field, ring-of-integers]
+- id: fundamental-discriminant
+  term:
+    en: fundamental discriminant
+    vi: biệt thức cơ bản
+  forms:
+    en: [fundamental discriminants]
+    vi: [các biệt thức cơ bản]
+  home: T2/08-quadratic-fields/02-qfld-character
+  prerequisites: [quadratic-field, field-discriminant]
+  mathlib: Int.IsFundamentalDiscr
+- id: quadratic-field-character
+  term:
+    en: character of a quadratic field
+    vi: đặc trưng của trường bậc hai
+  forms:
+    en: [characters of quadratic fields, Kronecker symbol, Kronecker symbols]
+    vi: [các đặc trưng của trường bậc hai, ký hiệu Kronecker]
+  home: T2/08-quadratic-fields/02-qfld-character
+  prerequisites: [fundamental-discriminant, jacobi-symbol, quadratic-reciprocity]
+- id: norm-euclidean-field
+  term:
+    en: norm-Euclidean field
+    vi: trường Euclid theo chuẩn
+  forms:
+    en: [norm-Euclidean fields, norm-Euclidean]
+    vi: [các trường Euclid theo chuẩn, Euclid theo chuẩn]
+  home: T2/08-quadratic-fields/03-qfld-norm-euclidean
+  prerequisites: [quadratic-field, field-norm, euclidean-domain]
+- id: narrow-class-group
+  term:
+    en: narrow class group
+    vi: nhóm lớp hẹp
+  forms:
+    en: [narrow class groups, narrow class, narrow classes]
+    vi: [các nhóm lớp hẹp, lớp hẹp]
+  home: T2/08-quadratic-fields/04-qfld-forms
+  prerequisites: [ideal-class-group, quadratic-field, field-norm]
+- id: composition-of-forms
+  term:
+    en: composition of forms
+    vi: phép hợp thành các dạng
+  forms:
+    en: [composition of binary quadratic forms]
+    vi: [phép hợp thành các dạng toàn phương hai biến]
+  home: T2/08-quadratic-fields/05-qfld-composition
+  prerequisites: [narrow-class-group, norm-of-ideal]
+- id: form-class-group
+  term:
+    en: form class group
+    vi: nhóm lớp các dạng
+  forms:
+    en: [form class groups]
+    vi: [các nhóm lớp các dạng]
+  home: T2/08-quadratic-fields/05-qfld-composition
+  prerequisites: [composition-of-forms, narrow-class-group]
+- id: cycle-of-reduced-forms
+  term:
+    en: cycle of reduced forms
+    vi: chu trình các dạng thu gọn
+  forms:
+    en: [cycles of reduced forms]
+    vi: [các chu trình dạng thu gọn]
+  home: T2/08-quadratic-fields/06-qfld-real
+  prerequisites: [narrow-class-group, quadratic-field]
+- id: genus-of-forms
+  term:
+    en: genus of a form
+    vi: giống của một dạng
+  forms:
+    en: [genera of forms]
+    vi: [các giống của dạng]
+  home: T2/08-quadratic-fields/07-qfld-genus
+  prerequisites: [quadratic-field-character, narrow-class-group]
+- id: principal-genus
+  term:
+    en: principal genus
+    vi: giống chính
+  home: T2/08-quadratic-fields/07-qfld-genus
+  prerequisites: [genus-of-forms]
+- id: ambiguous-class
+  term:
+    en: ambiguous class
+    vi: lớp lưỡng nghĩa
+  forms:
+    en: [ambiguous classes]
+    vi: [các lớp lưỡng nghĩa]
+  home: T2/08-quadratic-fields/07-qfld-genus
+  prerequisites: [narrow-class-group]
+# T2 Algebraic Number Theory, Chapter 9
+- id: cyclotomic-integer
+  term:
+    en: cyclotomic integer
+    vi: số nguyên chia đường tròn
+  forms:
+    en: [cyclotomic integers]
+    vi: [các số nguyên chia đường tròn]
+  home: T2/09-cyclotomic-fields/01-cyfd-opening
+  prerequisites: [cyclotomic-field, ring-of-integers]
+- id: cyclotomic-unit
+  term:
+    en: cyclotomic unit
+    vi: đơn vị chia đường tròn
+  forms:
+    en: [cyclotomic units]
+    vi: [các đơn vị chia đường tròn]
+  home: T2/09-cyclotomic-fields/04-cyfd-units
+  prerequisites: [cyclotomic-integer, cyclotomic-field]
+- id: kummer-unit-lemma
+  term:
+    en: Kummer's lemma on units
+    vi: bổ đề Kummer về đơn vị
+  home: T2/09-cyclotomic-fields/04-cyfd-units
+  prerequisites: [cyclotomic-integer, cyclotomic-field]
+- id: regular-prime
+  term:
+    en: regular prime
+    vi: số nguyên tố chính quy
+  forms:
+    en: [regular primes, irregular prime, irregular primes]
+    vi: [các số nguyên tố chính quy, số nguyên tố không chính quy]
+  home: T2/09-cyclotomic-fields/05-cyfd-regular
+  prerequisites: [ideal-class-group, cyclotomic-field]
+- id: first-case-flt
+  term:
+    en: first case of Fermat's last theorem
+    vi: trường hợp thứ nhất của định lý lớn Fermat
+  forms:
+    en: [second case of Fermat's last theorem]
+    vi: [trường hợp thứ hai của định lý lớn Fermat]
+  home: T2/09-cyclotomic-fields/06-cyfd-first-case
+  prerequisites: [fermat-last-theorem, regular-prime, kummer-unit-lemma]
+- id: kummer-criterion
+  term:
+    en: Kummer's criterion
+    vi: tiêu chuẩn Kummer
+  home: T2/09-cyclotomic-fields/08-cyfd-criterion
+  prerequisites: [regular-prime]
+- id: jacobi-sum
+  term:
+    en: Jacobi sum
+    vi: tổng Jacobi
+  forms:
+    en: [Jacobi sums]
+    vi: [các tổng Jacobi]
+  home: T2/09-cyclotomic-fields/09-cyfd-jacobi
+  prerequisites: [gauss-sum, cyclotomic-integer]
+- id: stickelberger-theorem
+  term:
+    en: Stickelberger's theorem
+    vi: định lý Stickelberger
+  home: T2/09-cyclotomic-fields/10-cyfd-after
+  prerequisites: [jacobi-sum, ideal-class-group]
+- id: absolute-value-on-field
+  term:
+    en: absolute value on a field
+    vi: giá trị tuyệt đối trên một trường
+  forms:
+    en: [absolute values on a field, nonarchimedean absolute value, nonarchimedean absolute values]
+    vi: [các giá trị tuyệt đối trên một trường, giá trị tuyệt đối phi Archimedes]
+  home: T2/11-p-adic-numbers/02-padl-absolute-values
+  prerequisites: [field, p-adic-absolute-value, ultrametric]
+- id: place-of-number-field
+  term:
+    en: place of a number field
+    vi: chỗ của một trường số
+  forms:
+    en: [places of a number field]
+    vi: [các chỗ của một trường số]
+  home: T2/11-p-adic-numbers/02-padl-absolute-values
+  prerequisites: [absolute-value-on-field, number-field]
+- id: ostrowski-theorem
+  term:
+    en: Ostrowski's theorem
+    vi: định lý Ostrowski
+  home: T2/11-p-adic-numbers/02-padl-absolute-values
+  prerequisites: [absolute-value-on-field, place-of-number-field]
+  mathlib: Rat.AbsoluteValue.equiv_real_or_padic
+- id: product-formula
+  term:
+    en: product formula
+    vi: công thức tích
+  home: T2/11-p-adic-numbers/02-padl-absolute-values
+  prerequisites: [place-of-number-field]
+  mathlib: NumberField.prod_abs_eq_one
+- id: p-adic-integers
+  term:
+    en: ring of p-adic integers
+    vi: vành các số nguyên p-adic
+  home: T2/11-p-adic-numbers/03-padl-field
+  prerequisites: [p-adic-number, discrete-valuation-ring]
+  mathlib: PadicInt
+- id: p-adic-expansion
+  term:
+    en: p-adic expansion
+    vi: khai triển p-adic
+  forms:
+    en: [p-adic expansions]
+    vi: [các khai triển p-adic]
+  home: T2/11-p-adic-numbers/03-padl-field
+  prerequisites: [p-adic-integers]
+- id: hensel-lemma-p-adic
+  term:
+    en: Hensel's lemma for p-adic integers
+    vi: bổ đề Hensel cho số nguyên p-adic
+  home: T2/11-p-adic-numbers/04-padl-hensel
+  prerequisites: [p-adic-integers, hensel-lifting]
+  mathlib: hensels_lemma
+- id: strassmann-theorem
+  term:
+    en: Strassmann's theorem
+    vi: định lý Strassmann
+  home: T2/11-p-adic-numbers/05-padl-series
+  prerequisites: [p-adic-integers, power-series]
+- id: hasse-minkowski-theorem
+  term:
+    en: Hasse-Minkowski theorem
+    vi: định lý Hasse-Minkowski
+  home: T2/11-p-adic-numbers/06-padl-local-global
+  prerequisites: [p-adic-number, quadratic-form]

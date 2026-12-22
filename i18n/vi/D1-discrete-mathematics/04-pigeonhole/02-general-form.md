@@ -1,7 +1,7 @@
 ---
 title: Dạng tổng quát
 source: content/D1-discrete-mathematics/04-pigeonhole/02-general-form.md
-source_hash: "5a0837e1"
+source_hash: "9d8e8b4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Nếu 13 vật được xếp vào 4 hộp, thì có một hộp nhận ít nh�
 
 ::: definition def:pig-ceiling (Phần nguyên trên)
 **Phần nguyên trên** $\lceil x \rceil$ của một số thực $x$ là số nguyên nhỏ nhất $c$ thỏa mãn $c \ge x$.
+:::
+
+::: lean def:pig-ceiling
 :::
 
 Như vậy $\lceil 13/4 \rceil = 4$, $\lceil 3 \rceil = 3$ và $\lceil -1.5 \rceil = -1$. Phần nguyên trên đi đôi với phần nguyên $\lfloor x \rfloor$, số nguyên lớn nhất không vượt quá $x$, mà F1 Chương 5 đã dùng. Từ định nghĩa suy ra ngay hai sự kiện: $\lceil x \rceil - 1 < x \le \lceil x \rceil$, và với số nguyên $c$, bất đẳng thức $c \ge x$ đúng khi và chỉ khi $c \ge \lceil x \rceil$.
@@ -35,6 +38,9 @@ Cho $x_1, \dots, x_n$ là các số thực có trung bình $\mu = (x_1 + \dots +
 
 ::: proof
 Nếu $x_i < \mu$ với mọi $i$, thì $x_1 + \dots + x_n < n\mu = x_1 + \dots + x_n$, vô lý. Khẳng định thứ hai được chứng minh tương tự.
+:::
+
+::: lean prop:pig-average
 :::
 
 Nguyên lý tổng quát chính là @prop:pig-average cho các số nguyên: có một thớ có ít nhất $m/n$ phần tử, và vì số phần tử của nó là số nguyên, nó có ít nhất $\lceil m/n \rceil$ phần tử.

@@ -1,7 +1,7 @@
 ---
 title: Tô màu cạnh
 source: content/D1-discrete-mathematics/13-colorings-planar/08-edge-colorings.md
-source_hash: "d6066842"
+source_hash: "fac9d0fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tám đội thi đấu một giải trong đó mỗi đội gặp mỗi đội k
 
 ::: definition def:edge-coloring (Tô màu cạnh)
 Cho $G$ là một đồ thị và $k \ge 1$. Một **cách tô màu cạnh** của $G$ bằng $k$ màu là một hàm từ tập cạnh của $G$ vào $\{1, \dots, k\}$ sao cho hai cạnh có chung một đầu mút có màu khác nhau. **Chỉ số sắc** $\chi'(G)$ là số $k$ nhỏ nhất sao cho $G$ có một cách tô màu cạnh bằng $k$ màu.
+:::
+
+::: lean def:edge-coloring
 :::
 
 Tại một đỉnh bậc $d$, $d$ cạnh cần $d$ màu khác nhau. Vậy
@@ -39,6 +42,9 @@ Cho $n$ chẵn và $m = n - 1$, là một số lẻ. Đặt tên các đỉnh l�
 Ta chứng minh rằng $M_r$ là một cặp ghép hoàn hảo. Vì $m$ lẻ, 2 có nghịch đảo modulo $m$. Lấy một đỉnh $i < m$. Bạn ghép của nó trong $M_r$ phải là số $j$ với $j \equiv 2r - i \pmod m$, và số $j$ này là duy nhất. Nó bằng $i$ khi và chỉ khi $2i \equiv 2r$, tức là khi $i = r$. Vậy mỗi $i \ne r$ có đúng một bạn ghép $j \ne i$ nhỏ hơn $m$, và $r$ không có bạn ghép nào ở đó; $r$ được ghép với $\infty$. Mỗi cạnh nằm trong đúng một $M_r$, vì $r$ được xác định bởi $2r \equiv i + j$, hoặc bởi $r = i$ với cạnh $\{i, \infty\}$. Vậy $m$ vòng cho một cách tô màu cạnh bằng $m = n - 1$ màu. Theo @eq:col-index-lower, $\chi'(K_n) \ge \Delta = n - 1$.
 
 Cho $n$ lẻ. Một cặp ghép trong $K_n$ có nhiều nhất $(n - 1)/2$ cạnh, nên $k$ cặp ghép chứa nhiều nhất $k(n - 1)/2$ cạnh. Cả $n(n - 1)/2$ cạnh đều phải được phủ, nên $k \ge n$. Với cận trên, thêm một đỉnh để được $K_{n+1}$, tô các cạnh của nó bằng $n$ màu, rồi lại bỏ đỉnh mới đi.
+:::
+
+::: lean prop:col-round-robin
 :::
 
 Hàm Go dưới đây dựng lịch thi đấu. Nó dùng sự kiện $(m + 1)/2$ là nghịch đảo của 2 modulo $m$, vì $2 \cdot (m + 1)/2 = m + 1 \equiv 1$.

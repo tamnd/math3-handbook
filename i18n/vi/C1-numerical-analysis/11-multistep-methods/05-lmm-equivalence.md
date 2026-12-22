@@ -1,7 +1,7 @@
 ---
 title: Định lý tương đương của Dahlquist
 source: content/C1-numerical-analysis/11-multistep-methods/05-lmm-equivalence.md
-source_hash: "9f262d2f"
+source_hash: "f709939b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một phương pháp đa bước cần các giá trị khởi đầu $y_0, \dots
 Phương pháp @eq:lmm-method là [[convergent-method|hội tụ]] nếu với mọi bài toán giá trị ban đầu @eq:osm-ivp trên $[t_0, T]$ mà $f$ liên tục và thỏa mãn một điều kiện Lipschitz theo $y$, và với mọi giá trị khởi đầu thỏa mãn
 $$ \max_{0 \le j < k} \lvert y(t_j) - y_j \rvert \to 0 \qquad (h \to 0) , $$
 các giá trị tính được thỏa mãn $\max_{t_n \le T} \lvert y(t_n) - y_n \rvert \to 0$ khi $h \to 0$.
+:::
+
+::: lean def:lmm-convergent
 :::
 
 Định lý tiếp theo là **định lý tương đương của Dahlquist** [@dahlquist1956]. @fig:lmm-equivalence cho thấy sơ đồ chứng minh của nó.

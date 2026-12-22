@@ -142,7 +142,7 @@ The element $h_1$ acts on $e_2$ by $\langle\alpha_2, \alpha_1\rangle = c_{21} = 
 ::: solution exr:dynk-diagrams
 1. By rule 3 there are no cycles. Suppose that there are two of the following places: multiple edges, or vertices with three neighbors. As in the solution of part 3 of @exr:dynk-rules, the chain between two nearest places has at least four edges to other vertices, against part 2 of that exercise. So there is at most one such place. No vertex has four neighbors, by rule 4. If there is a triple edge, no other edge meets it by rule 4, and the graph is a pair. If there is a double edge, the graph is a chain. If there is a vertex with three neighbors, the graph is $T_{p,q,r}$. If there is no such place, it is a chain of single edges.
 
-2. Let $x = \sum c_u u$ with single edges only. Then $2(x, u) = 2c_u - \sum c_{u'}$, where the sum is over the neighbors $u'$ of $u$. If all these numbers are $0$, then $(x, x) = \sum c_u(x, u) = 0$. So we need coefficients for which every vertex has half the sum of its neighbors. Let the arms start next to the center and go out to the end.
+2. Let $x = \sum c_u u$ with single edges only. Then $2(x, u) = 2c_u - \sum c_{u'}$, where the sum is over the neighbors $u'$ of $u$. If all these numbers are $0$, then $(x, x) = \sum c_u(x, u) = 0$. So we need coefficients for which the coefficient of every vertex is half the sum of those of its neighbors. Let the arms start next to the center and go out to the end.
 
 | Tree | Center | First arm | Second arm | Third arm |
 | --- | --- | --- | --- | --- |

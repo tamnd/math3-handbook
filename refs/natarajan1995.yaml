@@ -1,0 +1,12 @@
+key: natarajan1995
+type: article
+authors: [Balas K. Natarajan]
+title: Sparse approximate solutions to linear systems
+journal: SIAM Journal on Computing
+volume: 24
+number: 2
+year: 1995
+pages: 227-234
+doi: 10.1137/S0097539792240406
+open: false
+note: Proves that it is NP-hard to find the approximate solution of a linear system with the fewest nonzero entries, and studies a greedy method.

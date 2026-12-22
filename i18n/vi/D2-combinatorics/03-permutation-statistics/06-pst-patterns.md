@@ -1,7 +1,7 @@
 ---
 title: Mẫu
 source: content/D2-combinatorics/03-permutation-statistics/06-pst-patterns.md
-source_hash: "06211650"
+source_hash: "57c4d0b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ Một lượt qua ngăn xếp. Mỗi hình cho thấy đầu ra ở bên trái, 
 
 ::: definition def:pst-stack-sortable (Hoán vị sắp được bằng ngăn xếp)
 Một hoán vị $w$ là **sắp được bằng ngăn xếp** nếu @alg:pst-stack-sort cho ra $1 2 \cdots n$.
+:::
+
+::: lean def:pst-stack-sortable
 :::
 
 ::: theorem thm:pst-stack-sortable (Định lý Knuth về ngăn xếp) {lean="none: rests on the stack algorithm and on thm:pst-avoid-132"}

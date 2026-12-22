@@ -1,7 +1,7 @@
 ---
 title: "Các biểu thức cấp"
 source: content/F7-type-theory/10-universes/03-univ-levels.md
-source_hash: "1ea0ddeb"
+source_hash: "b21a8829"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,11 +16,17 @@ $$ l ::= 0 \mid u \mid l + 1 \mid \max\,l\,l \mid \mathrm{imax}\,l\,l, $$
 trong đó $u$ chạy trên các biến cấp. Một chữ số $n$ thay cho $0 + 1 + \cdots + 1$. Một phép gán $\rho$ gửi mỗi biến tới một số tự nhiên, và $[\![l]\!]_\rho$ là giá trị của $l$, trong đó $\max$ và $\mathrm{imax}$ được hiểu như trong @def:univ-imax. Ta viết $l \le m$ khi $[\![l]\!]_\rho \le [\![m]\!]_\rho$ với mọi phép gán $\rho$, và $l \equiv m$ khi $l \le m$ và $m \le l$.
 :::
 
+::: lean def:univ-level
+:::
+
 Lean viết vũ trụ cấp $l$ là `Sort l`, nên `Prop` là `Sort 0` và `Type u` là `Sort (u + 1)`. Trong lý thuyết kiểu của Lean, hai loại `Sort l` và `Sort m` bằng nhau theo định nghĩa đúng khi $l \equiv m$ [@carneiro2019], và nhân kiểm tra điều này, bằng một dạng chuẩn tắc của các cấp, mỗi khi nó so sánh hai kiểu. Phép toán mới là `imax`.
 
 ::: definition def:univ-imax (imax)
 Với các số tự nhiên $a$ và $b$, đặt $\mathrm{imax}\,a\,b = 0$ nếu $b = 0$, và $\mathrm{imax}\,a\,b = \max\,a\,b$ nếu $b \ge 1$. Lean định kiểu một kiểu Π bằng quy tắc
 $$ \dfrac{\Gamma \vdash A : \mathrm{Sort}\,u \qquad \Gamma, x : A \vdash B : \mathrm{Sort}\,v}{\Gamma \vdash \Pi x{:}A.\,B : \mathrm{Sort}\,(\mathrm{imax}\,u\,v)}. $$
+:::
+
+::: lean def:univ-imax
 :::
 
 Trên các cấp đóng, quy tắc này là một hệ kiểu thuần với các loại $\mathrm{Sort}\,n$, các tiên đề $\mathrm{Sort}\,n : \mathrm{Sort}\,(n + 1)$ và các quy tắc $(\mathrm{Sort}\,m, \mathrm{Sort}\,n, \mathrm{Sort}\,(\mathrm{imax}\,m\,n))$, theo nghĩa của @def:dept-pts. @fig:univ-imax cho bảng của phép toán này.
@@ -40,6 +46,9 @@ Vậy một kiểu Π là một mệnh đề đúng khi đối miền của nó 
 
 ::: proof
 Nếu $b = 0$ thì $\mathrm{imax}\,a\,b = 0 \le \max\,a\,b$. Nếu $b \ge 1$ thì $\mathrm{imax}\,a\,b = \max\,a\,b \ge b \ge 1$. Điều này cho cả hai phần. Với một kiểu Π có $A : \mathrm{Sort}\,u$ và $B : \mathrm{Sort}\,v$, phần 1 nói rằng $\mathrm{imax}\,u\,v = 0$ đúng khi $v = 0$, và phần 2 cho cấp $\max\,u\,v$ khi $v \ge 1$.
+:::
+
+::: lean prop:univ-imax-prop
 :::
 
 ## Quyết định các ràng buộc

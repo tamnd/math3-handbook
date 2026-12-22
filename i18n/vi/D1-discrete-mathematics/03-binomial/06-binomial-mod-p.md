@@ -1,7 +1,7 @@
 ---
 title: Hệ số nhị thức theo môđun một số nguyên tố
 source: content/D1-discrete-mathematics/03-binomial/06-binomial-mod-p.md
-source_hash: "bb5f3dd2"
+source_hash: "f33e279d"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ (1 + x^{2^j})(1 + x)^r = \sum_k \binom{r}{k} x^k + \sum_k \binom{r}{k} x^{k +
 Hệ số của $x^k$ ở vế phải là $\binom{r}{k} + \binom{r}{k - 2^j}$, còn ở vế trái là $\binom{2^j + r}{k}$.
 :::
 
+::: lean prop:pascal-mod-2
+:::
+
 Phần 3 chính là hình mẫu của @fig:sierpinski-pascal. Vì $r < 2^j$ nên số hạng $\binom{r}{k}$ bằng 0 khi $k > r$, và số hạng $\binom{r}{k - 2^j}$ bằng 0 khi $k < 2^j$. Vậy hàng $2^j + r$ gồm hàng $r$ ở đầu trái, một bản sao của hàng $r$ ở đầu phải, và các số chẵn ở giữa. Do đó các hàng $2^j$ đến $2^{j+1} - 1$ lặp lại $2^j$ hàng đầu tiên hai lần, cạnh nhau, quanh một tam giác gồm các số chẵn.
 
 ::: corollary cor:bin-odd-entries (Các số lẻ của một hàng)
@@ -62,6 +65,9 @@ Ký hiệu $s(n)$ là số chữ số 1 trong biểu diễn nhị phân của $n
 
 ::: proof
 Ta dùng quy nạp mạnh theo $n$. Hàng 0 có một số, là 1, và $s(0) = 0$. Với $n \ge 1$, cho $2^j$ là lũy thừa lớn nhất của 2 thỏa mãn $2^j \le n$, và viết $n = 2^j + r$ với $0 \le r < 2^j$. Biểu diễn nhị phân của $n$ là một chữ số 1 theo sau là biểu diễn nhị phân của $r$, nên $s(n) = s(r) + 1$. Theo phần 3 của @prop:pascal-mod-2 và nhận xét sau nó, các số lẻ của hàng $n$ là các số lẻ của hàng $r$ cùng với bản sao của chúng, dịch đi $2^j$ vị trí, và hai tập này không giao nhau. Vậy hàng $n$ có số số lẻ gấp đôi hàng $r$, tức là $2 \cdot 2^{s(r)} = 2^{s(n)}$.
+:::
+
+::: lean cor:bin-odd-entries
 :::
 
 Chẳng hạn, trong hệ nhị phân $10 = 1010$, nên hàng 10 có $2^2 = 4$ số lẻ: $\binom{10}{0} = 1$, $\binom{10}{2} = 45$, $\binom{10}{8} = 45$ và $\binom{10}{10} = 1$.
@@ -75,6 +81,9 @@ Cho $p$ là một số nguyên tố, và viết $n$ và $k$ trong cơ số $p$:
 $$ n = n_0 + n_1 p + \dots + n_r p^r , \qquad k = k_0 + k_1 p + \dots + k_r p^r , $$
 với mọi chữ số $n_i, k_i$ thuộc $\{0, 1, \dots, p - 1\}$. Khi đó
 $$ \binom{n}{k} \equiv \binom{n_0}{k_0} \binom{n_1}{k_1} \cdots \binom{n_r}{k_r} \pmod{p} . $$
+:::
+
+::: lean thm:lucas
 :::
 
 Ta chứng minh định lý trong @exr:bin-lucas, từ @prop:bin-prime-row, như cách ta đã chứng minh phần 3 của @prop:pascal-mod-2. Một thừa số $\binom{n_i}{k_i}$ bằng 0 khi $k_i > n_i$. Vậy $p$ chia hết $\binom{n}{k}$ khi và chỉ khi có một chữ số của $k$ lớn hơn chữ số của $n$ ở cùng vị trí. Với $p = 2$, các chữ số là 0 và 1, và mỗi thừa số bằng 1 trừ khi $k_i = 1$ và $n_i = 0$. Vậy $\binom{n}{k}$ lẻ khi và chỉ khi các chữ số 1 của $k$ nằm ở những vị trí mà $n$ có chữ số 1, và có $2^{s(n)}$ số $k$ như thế; đây lại chính là @cor:bin-odd-entries.

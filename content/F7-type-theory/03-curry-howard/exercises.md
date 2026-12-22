@@ -77,6 +77,9 @@ In Lean, prove these propositions with terms, not tactics. Use `fun`, the anonym
 Use `#print axioms` to check that no proof uses an axiom. Then prove `¬¬p → p` with `Classical.byContradiction`, and say what `#print axioms` prints for it and why.
 :::
 
+::: lean exr:cuho-lean-terms
+:::
+
 ::: exercise exr:cuho-negative-compute {level=2 compute=true}
 1. Compute $(p \wedge \neg q)^{\mathrm{N}}$, $(\neg\neg p \to p)^{\mathrm{N}}$ and $(p \vee \neg p)^{\mathrm{N}}$ by @def:cuho-negative, and check them with `Negative`.
 2. The term of $(\neg\neg p \to p)^{\mathrm{N}}$ in @sec:cuho-classical contains an $\operatorname{abort}$. Find a shorter closed term of the same type without $\operatorname{abort}$.

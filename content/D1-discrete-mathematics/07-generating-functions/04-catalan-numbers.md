@@ -8,6 +8,9 @@ We come back to the question of the opening. A binary tree is empty, or it is a 
 For $n \ge 0$, the **Catalan number** $C_n$ is the number of binary trees with $n$ nodes.
 :::
 
+::: lean def:catalan-number
+:::
+
 The empty tree gives $C_0 = 1$. A tree with $n + 1$ nodes is a root, a left subtree with some number $k$ of nodes, and a right subtree with $n - k$ nodes. By the sum rule over $k$ and the product rule,
 $$ C_{n+1} = \sum_{k=0}^{n} C_k C_{n-k} = C_0 C_n + C_1 C_{n-1} + \dots + C_n C_0 \qquad (n \ge 0) . $$ {#eq:gf-catalan-rule}
 From this rule, $C_1 = 1$, $C_2 = 2$, $C_3 = 5$, $C_4 = 14$, $C_5 = 42$ and $C_6 = 132$. The right side of @eq:gf-catalan-rule is a convolution of the sequence with itself, so @eq:gf-convolution turns the rule into an equation for the generating function.
@@ -47,6 +50,9 @@ $$ C_n = \frac{2(2n - 1)}{n + 1} \cdot \frac{(2n - 2)!}{(n - 1)! \, n!} = \frac{
 where we multiplied the numerator and the denominator by $n$.
 :::
 
+::: lean thm:catalan-formula
+:::
+
 The rule @eq:gf-catalan-ratio is a fast way to compute: $C_7 = \frac{26}{8} \cdot 132 = 429$ and $C_8 = \frac{30}{9} \cdot 429 = 1430$. It also shows the growth. The factor $\frac{4n - 2}{n + 1}$ is less than 4 and tends to 4, so $C_n$ grows by a factor of nearly 4 at each step, a little more slowly than $4^n$. A careful estimate gives $C_n \approx 4^n / (n^{3/2} \sqrt{\pi})$.
 
 ## Dyck paths
@@ -63,6 +69,9 @@ For each $n \ge 0$, the number of Dyck paths of length $2n$ is $C_n$.
 
 ::: proof
 Let $c_n$ be the number of Dyck paths of length $2n$; then $c_0 = 1$ for the empty path. A path $P$ of length $2n + 2$ starts with $U$. Let $(2k + 2, 0)$ be the first point after the start where $P$ returns to the axis. Then $P = U P_1 D P_2$, where $P_1$ is the part between the first step and this return, lifted by one unit, and $P_2$ is the rest. Here $P_1$ is a Dyck path of length $2k$, since it does not touch the axis before its end, and $P_2$ is a Dyck path of length $2(n - k)$. Conversely, each choice of $k$ and of $P_1$ and $P_2$ gives a path $U P_1 D P_2$ of length $2n + 2$ whose first return is at $(2k + 2, 0)$. So $c_{n+1} = \sum_{k=0}^{n} c_k c_{n-k}$. This is the rule @eq:gf-catalan-rule with the same start $c_0 = C_0$, so $c_n = C_n$ for each $n$ by strong induction.
+:::
+
+::: lean prop:gf-dyck-count
 :::
 
 Lattice paths give a second proof of the Catalan formula, with no generating functions at all.
@@ -89,6 +98,9 @@ For each $n \ge 1$, a convex polygon with $n + 2$ vertices can be cut into trian
 
 ::: proof
 Let $t_n$ be the number of such triangulations of a convex polygon with the vertices $0, 1, \dots, n + 1$ in order, and set $t_0 = 1$ for a polygon with two vertices, a segment. In a triangulation the side from $0$ to $n + 1$ lies in exactly one triangle. Its third vertex $k$ is one of $1, \dots, n$. The triangle cuts the polygon into the polygon with the vertices $0, \dots, k$ and the polygon with the vertices $k, \dots, n + 1$. These have $k + 1$ and $n - k + 2$ vertices, and the rest of the triangulation is one triangulation of each. So $t_n = \sum_{k=1}^{n} t_{k-1} t_{n-k}$, which is @eq:gf-catalan-rule with the index shifted by one. Since $t_0 = 1$, $t_n = C_n$ by strong induction. @fig:gf-triangulations shows the case $n = 4$.
+:::
+
+::: lean prop:gf-triangulations
 :::
 
 ::: figure fig:gf-triangulations {fig=d1-triangulations width=0.95}

@@ -11,11 +11,17 @@ Let $c(I)$ be the number of steps of an algorithm on the input $I$. Its **worst-
 $$ T(n) = \max \{\, c(I) : I \text{ an input of size } n \,\} . $$
 :::
 
+::: lean def:amz-worst-case
+:::
+
 This is the running time of D1. It is a guarantee: no input of size $n$ costs more than $T(n)$. When this book says "the cost" without a word more, it means the worst-case cost.
 
 ::: definition def:amz-average-case (Average-case cost)
 Fix for each $n$ a probability distribution on the inputs of size $n$, and let $I_n$ be a random input with that distribution. The **average-case cost** of the algorithm is the expectation
 $$ A(n) = \mathbb{E}[c(I_n)] = \sum_{I} \Pr[I_n = I] \, c(I) . $$
+:::
+
+::: lean def:amz-average-case
 :::
 
 The average-case cost is at most the worst-case cost, since a mean is at most the largest value. It depends on the distribution, and the distribution must fit the use of the algorithm.
@@ -42,6 +48,9 @@ If $f$ is nonincreasing on $[a, b]$, the two inequalities are reversed.
 For $k \le x \le k + 1$ we have $f(k) \le f(x) \le f(k+1)$. Integrate over $[k, k+1]$: $f(k) \le \int_k^{k+1} f(x)\,dx \le f(k+1)$. Add these inequalities for $k = a, \dots, b - 1$. For a nonincreasing $f$, all the inequalities turn around.
 :::
 
+::: lean prop:amz-sum-integral
+:::
+
 With $f(x) = 1/x$ on $[1, n+1]$ and on $[1, n]$ this gives $\ln(n+1) \le H_n \le 1 + \ln n$ for the harmonic number $H_n = 1 + 1/2 + \dots + 1/n$, as in @prop:harmonic-log. @fig:amz-sum-integral shows the case $f(x) = \log_2 x$. Since $\ln x$ has the antiderivative $x \ln x - x$, the function $\log_2 x$ has the antiderivative $x \log_2 x - x \log_2 e$.
 
 ::: figure fig:amz-sum-integral {fig=d12-amz-sum-integral width=0.8}
@@ -62,6 +71,9 @@ So $\log_2 n! = n \log_2 n - n \log_2 e + O(\log n)$.
 We have $\log_2 n! = \sum_{k=2}^{n} \log_2 k$, and $\log_2 x$ is increasing. @prop:amz-sum-integral on $[1, n]$ gives the lower bound
 $$ \log_2 n! \geq \int_1^n \log_2 x\,dx = n \log_2 n - n \log_2 e + \log_2 e . $$
 On $[1, n+1]$ it gives $\log_2 n! \le (n+1) \log_2 (n+1) - n \log_2 e$. Now $\log_2(n+1) = \log_2 n + \log_2(1 + 1/n) \le \log_2 n + (\log_2 e)/n$, since $\ln(1 + y) \le y$. So $(n+1) \log_2(n+1) \le n \log_2 n + \log_2 n + 2 \log_2 e$, where we used $(n+1)/n \le 2$. This gives the upper bound.
+:::
+
+::: lean prop:amz-log-factorial
 :::
 
 For $n = 8$ the bounds are $13.90 \le 15.30 \le 18.34$, and the integral on $[1, 9]$ by itself gives 16.99.

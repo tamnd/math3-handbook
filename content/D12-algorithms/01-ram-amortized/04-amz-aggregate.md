@@ -17,6 +17,9 @@ Give each operation $i$ a number $\hat{c}_i$, computed from the kind of the oper
 $$ \sum_{i=1}^{m} c_i \le \sum_{i=1}^{m} \hat{c}_i . $$
 :::
 
+::: lean def:amz-amortized-cost
+:::
+
 An amortized cost of 2 for the increment is a promise about every sequence: $m$ increments cost at most $2m$. A single increment may cost more than 2, and some earlier ones then cost less. Amortized costs are worst-case bounds for sequences. They do not use probability.
 
 The simplest way to find them is **aggregate analysis**: bound the total cost $T(m)$ of any sequence of $m$ operations, and give each operation the amortized cost $T(m)/m$. The next two sections give two more ways, which can give different kinds of operations different amortized costs.
@@ -41,6 +44,9 @@ Start a binary counter at 0. Then $n$ increments flip exactly $2n - s(n)$ bits, 
 The increment from $i - 1$ to $i$ flips the bits $0, 1, \dots, t$, where $t$ is the number of trailing ones of $i - 1$. These ones become zeros, and so $i$ ends with exactly $t$ zeros. So the increment flips the bit $j$ exactly when $2^j$ divides $i$. Among $1, \dots, n$ there are $\lfloor n/2^j \rfloor$ multiples of $2^j$, so the total is $\sum_{j \geq 0} \lfloor n/2^j \rfloor$.
 
 Write $n = \sum_t d_t 2^t$ with binary digits $d_t$. Then $\lfloor n/2^j \rfloor = \sum_{t \geq j} d_t 2^{t-j}$. In the sum over $j$, the digit $d_t$ has the factor $2^t + 2^{t-1} + \dots + 1 = 2^{t+1} - 1$. So the total is $\sum_t d_t (2^{t+1} - 1) = 2n - s(n)$. Since $s(n) \geq 1$ for $n \geq 1$, the total is less than $2n$.
+:::
+
+::: lean thm:amz-counter
 :::
 
 The Go method `Increment` follows @alg:amz-counter. It keeps the bits in a slice, lowest bit first:
@@ -102,6 +108,9 @@ Start with an empty dynamic array. Then $n$ appends cost fewer than $3n$ steps.
 While only appends happen, the capacity after $i$ appends is the least power of 2 that is at least $i$. So the $i$-th append finds the block full exactly when $i - 1$ is 0 or a power of 2, and then it copies $i - 1$ items. The copies of $n$ appends cost
 $$ \sum_{0 \le j \le \log_2 (n-1)} 2^j = 2^{\lfloor \log_2 (n - 1) \rfloor + 1} - 1 < 2(n - 1) $$
 steps for $n \geq 2$, and 0 steps for $n = 1$. The writes cost $n$ steps. The total is less than $3n$.
+:::
+
+::: lean thm:amz-dynamic-array
 :::
 
 @fig:amz-opening showed the 64 appends: the total is 127 steps, and the mean of the first $i$ costs is at most $32/11 \approx 2.91$, at $i = 33$. The bound 3 does not need the doubling factor 2. A factor $g > 1$ gives a bound $(2g - 1)/(g - 1)$, as @exr:amz-growth-three-halves and @exr:amz-growth-compute show. The deletes need more care, and @sec:amz-potential treats them.

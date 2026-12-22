@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Runge-Kutta
 source: content/C1-numerical-analysis/10-one-step-methods/04-osm-runge-kutta.md
-source_hash: "dbd8be02"
+source_hash: "cf356cc1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Phương pháp Heun đạt bậc 2 với hai giá trị của $f$ mỗi bước 
 Cho $s \ge 1$, cho $A = (a_{ij})$ là một ma trận cỡ $s \times s$ và $b, c \in \mathbb{R}^{s}$. **Phương pháp Runge-Kutta** với $s$ nấc và các hệ số này thực hiện bước
 $$ k_i = f\Big( t_n + c_i h, \; y_n + h \sum_{j = 1}^{s} a_{ij} k_j \Big) \quad (i = 1, \dots, s) , \qquad y_{n + 1} = y_n + h \sum_{i = 1}^{s} b_i k_i . $$ {#eq:osm-runge-kutta}
 Phương pháp là [hiện]{.idx} nếu $a_{ij} = 0$ khi $j \ge i$, và là [ẩn]{.idx} trong trường hợp ngược lại. Điểm $Y_i = y_n + h \sum_j a_{ij} k_j$ là [giá trị nấc]{.idx} thứ $i$, và $k_i$ là hệ số góc tại điểm đó.
+:::
+
+::: lean def:osm-runge-kutta
 :::
 
 Trong một phương pháp hiện, $k_1 = f(t_n, y_n)$, và mỗi $k_i$ chỉ dùng $k_1, \dots, k_{i - 1}$, nên các hệ số góc được tính lần lượt từng cái một. Một phương pháp ẩn cần giải một hệ để tìm $k_1, \dots, k_s$; @sec:osm-implicit xét các trường hợp đơn giản nhất. Ta luôn giả sử $c_i = \sum_j a_{ij}$: thời điểm $t_n + c_i h$ của một nấc khớp với bước đi từ $y_n$ đến $Y_i$.

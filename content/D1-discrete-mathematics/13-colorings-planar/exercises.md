@@ -65,12 +65,18 @@ In Lean with Mathlib, `SimpleGraph.cycleGraph n` is the cycle on `Fin n`, and `G
 3. Explain how part 2 matches the remark after @ex:col-wheel.
 :::
 
+::: lean exr:col-lean-cycle
+:::
+
 ::: exercise exr:col-lean-bipartite {level=3 lean=true}
 The theorem `SimpleGraph.Walk.three_le_chromaticNumber_of_odd_loop` says that a graph with a closed walk of odd length has chromatic number at least 3.
 
 1. Find this theorem and the definition of `SimpleGraph.Walk` in Mathlib, and write in words what a closed walk of odd length is.
 2. Prove in Lean that the complete graph on `Fin 3` has chromatic number at least 3, with a closed walk of length 3.
 3. A closed walk of odd length need not be a cycle. Prove on paper that every closed walk of odd length contains a cycle of odd length, so that the theorem agrees with @cor:col-three-odd-cycle.
+:::
+
+::: lean exr:col-lean-bipartite
 :::
 
 ::: exercise exr:col-degeneracy {level=3}
