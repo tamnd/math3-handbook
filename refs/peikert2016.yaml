@@ -1,0 +1,13 @@
+key: peikert2016
+type: article
+authors: [Chris Peikert]
+title: A decade of lattice cryptography
+venue: Foundations and Trends in Theoretical Computer Science
+volume: 10
+number: 4
+pages: 283-424
+year: 2016
+doi: 10.1561/0400000074
+url: https://eprint.iacr.org/2015/939
+open: true
+note: A survey of short integer solutions, learning with errors and its ring form, worst-case hardness, encryption, trapdoors and further constructions from lattices.
