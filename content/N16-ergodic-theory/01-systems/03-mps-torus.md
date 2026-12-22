@@ -24,28 +24,28 @@ The finite linear combinations of waves form an algebra of continuous functions 
 The waves are orthonormal, since $e_k \overline{e_l} = e_{k - l}$. The continuous functions are dense in $L^2$ (@thm:rmk-cc-dense), and a limit in the maximum norm is a limit in $L^2$. So the combinations of waves are dense in $L^2$.
 :::
 
-Let $A$ be a $d \times d$ matrix of integers. If $x$ changes by an integer vector, then $Ax$ changes by an integer vector. So
-$$ T_A \colon \mathbb{T}^d \to \mathbb{T}^d , \qquad T_A x = Ax \bmod 1 $$ {#eq:mps-toral}
-is well defined and continuous. It is a **toral endomorphism**. For $d = 1$ and $A = (2)$ it is the doubling map.
+Let $A$ be a $d \times d$ matrix of integers. If $x \in \mathbb{R}^d$ changes by an integer vector, then $Ax$ changes by an integer vector. So
+$$ T \colon \mathbb{T}^d \to \mathbb{T}^d , \qquad T x = Ax \bmod 1 $$ {#eq:mps-toral}
+is well defined and continuous. It is the **toral endomorphism** of $A$. For $d = 1$ and $A = (2)$ it is the doubling map.
 
 ::: theorem thm:mps-toral (Toral maps)
-Let $A$ be a $d \times d$ matrix of integers.
+Let $T$ be the toral endomorphism of a $d \times d$ matrix $A$ of integers.
 
-1. $T_A$ keeps $m$ exactly if $\det A \ne 0$.
-2. If $\det A \ne 0$, the system $(\mathbb{T}^d, m, T_A)$ is invertible exactly if $\lvert \det A \rvert = 1$.
+1. $T$ keeps $m$ exactly if $\det A \ne 0$.
+2. If $\det A \ne 0$, the system $(\mathbb{T}^d, m, T)$ is invertible exactly if $\lvert \det A \rvert = 1$.
 :::
 
 ::: proof
 1. From $k \cdot Ax = A^{\mathsf T} k \cdot x$ we get
-$$ e_k \circ T_A = e_{A^{\mathsf T} k} . $$ {#eq:mps-wave-toral}
-Let $\det A \ne 0$ and $k \ne 0$. Then $A^{\mathsf T} k \ne 0$, so $\int e_k \, d(T_A)_* m = \int e_{A^{\mathsf T} k} \, dm = 0$. By @lem:mps-fourier the image measure is $m$. If $\det A = 0$, the system $A^{\mathsf T} k = 0$ has a rational solution $k \ne 0$, and a multiple of it is an integer vector. For this $k$ we have $e_k \circ T_A = 1$. So $\int e_k \circ T_A \, dm = 1$, but $\int e_k \, dm = 0$, and $T_A$ does not keep $m$.
-2. If $\lvert \det A \rvert = 1$, the inverse matrix has integer entries by the formula with cofactors. So $T_{A^{-1}}$ is a continuous inverse of $T_A$. Let $\lvert \det A \rvert \ge 2$. The matrix $A^{-1}$ has the determinant $1 / \det A$, which is not an integer. So a column $h$ of $A^{-1}$ is not an integer vector, but $Ah$ is a column of the unit matrix. This gives $h \ne 0$ in $\mathbb{T}^d$ and $T_A(x + h) = T_A x$ for each $x$. If $X'$ has the measure $1$, then so has $X' \cap (X' - h)$. For a point $x$ of this set, $x$ and $x + h$ are two points of $X'$ with the same image. So $T_A$ is not one-to-one on $X'$.
+$$ e_k \circ T = e_{A^{\mathsf T} k} . $$ {#eq:mps-wave-toral}
+Let $\det A \ne 0$ and $k \ne 0$. Then $A^{\mathsf T} k \ne 0$, so $\int e_k \, d(T_*m) = \int e_{A^{\mathsf T} k} \, dm = 0$. By @lem:mps-fourier the image measure is $m$. If $\det A = 0$, the system $A^{\mathsf T} k = 0$ has a rational solution $k \ne 0$, and a multiple of it is an integer vector. For this $k$ we have $e_k \circ T = 1$. So $\int e_k \circ T \, dm = 1$, but $\int e_k \, dm = 0$, and $T$ does not keep $m$.
+2. If $\lvert \det A \rvert = 1$, the inverse matrix has integer entries by the formula with cofactors. So $x \mapsto A^{-1} x \bmod 1$ is well defined, and it is a continuous inverse of $T$. Let $\lvert \det A \rvert \ge 2$. The matrix $A^{-1}$ has the determinant $1 / \det A$, which is not an integer. So a column $h$ of $A^{-1}$ is not an integer vector, but $Ah$ is a column of the unit matrix. This gives $h \ne 0$ in $\mathbb{T}^d$ and $T(x + h) = T x$ for each $x$. If $X'$ has the measure $1$, then so has $X' \cap (X' - h)$. For a point $x$ of this set, $x$ and $x + h$ are two points of $X'$ with the same image. So $T$ is not one-to-one on $X'$.
 :::
 
 ::: example ex:mps-toral (One preimage and six)
 The [[hyperbolic-toral-automorphism|cat map]] of @def:sst-cat-map has the matrix with the rows $(2, 1)$ and $(1, 1)$ and the determinant $1$. So it keeps $m$ and is invertible, and each point has one preimage. @fig:mps-cat shows how it works: the matrix shears the unit square into a long parallelogram of area $1$, and the pieces of it go back into the square and fill it without overlap.
 
-The matrix $\operatorname{diag}(2, 3)$ has the determinant $6$. Its map keeps $m$ and is not invertible. The preimages of $(u, v)$ are the points $\left( \frac{u + i}{2}, \frac{v + j}{3} \right)$ with $i \in \{0, 1\}$ and $j \in \{0, 1, 2\}$. These are $6$ points. @exr:mps-det-preimages shows that $T_A$ takes each value $\lvert \det A \rvert$ times.
+The matrix $\operatorname{diag}(2, 3)$ has the determinant $6$. Its map keeps $m$ and is not invertible. The preimages of $(u, v)$ are the points $\left( \frac{u + i}{2}, \frac{v + j}{3} \right)$ with $i \in \{0, 1\}$ and $j \in \{0, 1, 2\}$. These are $6$ points. @exr:mps-det-preimages shows that $T$ takes each value $\lvert \det A \rvert$ times.
 :::
 
 ::: figure fig:mps-cat {fig=n16-mps-cat width=0.95}
@@ -54,6 +54,6 @@ The cat map. Left: the image of the unit square under the matrix, cut by the lin
 
 ::: check chk:mps-torus
 1. Why does @thm:mps-toral need integer entries?
-2. Which matrices give $T_A = R_0$? For which $A$ is $T_A$ constant?
+2. For which matrices $A$ is the toral map the identity, and for which is it constant?
 3. Compute $\int \cos(2 \pi (3x + 5y)) \, d(T_*m)$ for the cat map $T$.
 :::

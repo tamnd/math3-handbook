@@ -8,12 +8,12 @@ $$ \mu(T^{-1}C) = \nu(C) \qquad \text{for each } C \in \mathcal{C} , $$ {#eq:mps
 that is, if $T_*\mu = \nu$. A **measure-preserving system**, for short a system, is $(X, \mathcal{B}, \mu, T)$ with $\mu(X) = 1$ and a measure-preserving map $T : X \to X$.
 :::
 
-We also say that $T$ *keeps* $\mu$ and that $\mu$ is *invariant* under $T$. The map need not be onto or one-to-one. By induction $T^n$ keeps $\mu$ for each $n \ge 0$, and $T^{-n}A$ is the set of the $x$ with $T^n x \in A$. Two sets are equal modulo null sets if their symmetric difference $A \mathbin{\triangle} B$ is a null set.
+We also say that $T$ *keeps* $\mu$ and that $\mu$ is *invariant* under $T$. We write $T$ for a map and $f, g$ for functions on $X$, where N10 writes $f$ and $\varphi$. The map need not be onto or one-to-one. By induction $T^n$ keeps $\mu$ for each $n \ge 0$, and $T^{-n}A$ is the set of the $x$ with $T^n x \in A$. Two sets are equal modulo null sets if their symmetric difference $A \mathbin{\triangle} B$ is a null set.
 
 Nobody can test @eq:mps-keep for all measurable sets. A [[pi-system|π-system]] is enough.
 
 ::: proposition prop:mps-pi-system (Testing a few sets)
-Let $\mu(X) = \nu(Y) < \infty$, and let $\mathcal{P}$ be a π-system on $Y$ with $\sigma(\mathcal{P}) = \mathcal{C}$. Let $T : X \to Y$ be a map with $T^{-1}C \in \mathcal{B}$ and $\mu(T^{-1}C) = \nu(C)$ for each $C \in \mathcal{P}$. Then $T$ is a measure-preserving map.
+Let $\mu(X) = \nu(Y) < \infty$, and let $\mathcal{P}$ be a π-system on $Y$ that generates $\mathcal{C}$. Let $T : X \to Y$ be a map with $T^{-1}C \in \mathcal{B}$ and $\mu(T^{-1}C) = \nu(C)$ for each $C \in \mathcal{P}$. Then $T$ is a measure-preserving map.
 :::
 
 ::: proof
