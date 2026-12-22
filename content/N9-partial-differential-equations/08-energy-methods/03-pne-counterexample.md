@@ -26,6 +26,8 @@ $$ D(v) \ge \pi \sum_{m=1}^{M} m \, b_m(1)^2 . $$ {#eq:pne-fourier-bound}
 For $M = N!$ the right side is $\pi \sum_{n \le N} n! \, n^{-4}$, which is not bounded.
 :::
 
+@fig:pne-hadamard shows the function $g$ and the growth of the integral.
+
 ::: figure fig:pne-hadamard {fig=n9-pne-hadamard width=0.95}
 (a) The partial sums of $g$ with $3$ and with $5$ terms for $0 \le \theta \le \pi$. The later terms change the sum by less than $\sum_{n > 5} n^{-2} < 0.182$. (b) The Dirichlet integral of the partial sum of $u$ with $N$ terms over the whole disc, divided by $\pi$, for $N = 1, \dots, 10$, on a logarithmic scale.
 :::
