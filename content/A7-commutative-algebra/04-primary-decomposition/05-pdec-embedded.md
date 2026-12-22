@@ -14,7 +14,7 @@ Let $I = \mathfrak{q}_1 \cap \dots \cap \mathfrak{q}_r$ be a minimal primary dec
 In the setting of @def:pdec-embedded-prime, the piece $\mathfrak{q}_i$ is an **isolated primary component** of $I$ when $\mathfrak{p}_i$ is isolated.
 :::
 
-By @thm:pdec-first-uniqueness both notions depend only on $I$. The isolated primes have a description that does not mention the decomposition at all.
+By @thm:pdec-first-uniqueness it depends only on $I$ which primes are isolated and which are embedded. @thm:pdec-second-uniqueness will show the same for the isolated components. The isolated primes have a description that does not mention the decomposition at all.
 
 ::: proposition prop:pdec-isolated-minimal (Isolated primes are minimal primes)
 If $I$ has a minimal primary decomposition, then its isolated primes are exactly the primes minimal over $I$. Then $\operatorname{rad}(I)$ is the intersection of the isolated primes, and the components of $V(I)$ are the sets $V(\mathfrak{p}_i)$ for the isolated $\mathfrak{p}_i$.
@@ -24,7 +24,7 @@ If $I$ has a minimal primary decomposition, then its isolated primes are exactly
 Each $\mathfrak{p}_i$ contains $I$. A prime $\mathfrak{p} \supseteq I$ contains the product $\mathfrak{q}_1 \cdots \mathfrak{q}_r \subseteq I$, so it contains some $\mathfrak{q}_i$ and hence $\mathfrak{p}_i = \operatorname{rad}(\mathfrak{q}_i)$. So every prime over $I$ contains some $\mathfrak{p}_i$. If $\mathfrak{p}$ is minimal over $I$, it equals that $\mathfrak{p}_i$, which is then isolated. If $\mathfrak{p}_i$ is isolated and $\mathfrak{p} \subseteq \mathfrak{p}_i$ is a prime over $I$, then $\mathfrak{p} \supseteq \mathfrak{p}_j$ for some $j$. So $\mathfrak{p}_j \subseteq \mathfrak{p}_i$, and $j = i$, so $\mathfrak{p} = \mathfrak{p}_i$. The rest follows from @cor:prsp-radical-primes and @cor:prsp-minimal-components.
 :::
 
-Over a Noetherian ring this is the case $M = A/I$ of @thm:pdec-ass-supp, since the isolated primes are the minimal elements of $\operatorname{Ass}(A/I)$. A radical ideal of a Noetherian ring has no embedded primes. By @eq:prsp-radical-minimal it is the intersection of its minimal primes, and that is a minimal primary decomposition, so its associated primes are the minimal primes.
+Over a Noetherian ring this is the case $M = A/I$ of @thm:pdec-ass-supp, since the isolated primes are the minimal elements of $\operatorname{Ass}(A/I)$. A radical ideal $I \neq A$ of a Noetherian ring has no embedded primes. By @eq:prsp-radical-minimal it is the intersection of its minimal primes, and that is a minimal primary decomposition, so its associated primes are the minimal primes.
 
 ## The second uniqueness theorem
 
@@ -42,9 +42,9 @@ $$ I A_{\mathfrak{p}_i} = S^{-1}\mathfrak{q}_1 \cap \dots \cap S^{-1}\mathfrak{q
 If $a/1 \in S^{-1}\mathfrak{q}_i$, then $ta \in \mathfrak{q}_i$ for some $t \in S$, as for @def:pdec-symbolic-power. No power of $t$ lies in $\mathfrak{q}_i$, so $a \in \mathfrak{q}_i$. Hence $\iota^{-1}(S^{-1}\mathfrak{q}_i) = \mathfrak{q}_i$. The same computation with $I$ in place of $\mathfrak{q}_i$ gives the second form of @eq:pdec-isolated.
 :::
 
-The proof uses no chain condition. @exr:pdec-second-uniqueness extends the theorem from one isolated prime to a set of primes closed under going down. For $I = (x^2, xy)$ and $\mathfrak{p} = (x)$, the element $s = y$ lies outside $(x)$, and $y \cdot x = xy \in I$. So $x \in \iota^{-1}(I A_{(x)})$, and @eq:pdec-isolated gives the component $(x)$ in every decomposition.
+The proof uses no chain condition. @exr:pdec-second-uniqueness extends the theorem from one isolated prime to a set of the radicals that contains, with each of them, the smaller ones. For $I = (x^2, xy)$ and $\mathfrak{p} = (x)$, the element $s = y$ lies outside $(x)$, and $y \cdot x = xy \in I$. So $x \in \iota^{-1}(I A_{(x)})$, and @eq:pdec-isolated gives the component $(x)$ in every decomposition.
 
-The ideal $\mathfrak{p}^n$ has the single minimal prime $\mathfrak{p}$, so its $\mathfrak{p}$-primary component is isolated and equals $\iota^{-1}(\mathfrak{p}^n A_{\mathfrak{p}}) = \mathfrak{p}^{(n)}$. On the cone of @prop:pdec-power-not-primary, $\mathfrak{p}^2 = \mathfrak{p}^{(2)} \cap \mathfrak{m}^2$ with $\mathfrak{p}^{(2)} = (x)$.
+In a Noetherian ring, the ideal $\mathfrak{p}^n$ has the single minimal prime $\mathfrak{p}$, so its $\mathfrak{p}$-primary component is isolated and equals $\iota^{-1}(\mathfrak{p}^n A_{\mathfrak{p}}) = \mathfrak{p}^{(n)}$. On the cone of @prop:pdec-power-not-primary, $\mathfrak{p}^2 = \mathfrak{p}^{(2)} \cap \mathfrak{m}^2$ with $\mathfrak{p}^{(2)} = (x)$.
 
 ## Embedded components move
 
@@ -57,7 +57,7 @@ The choices are not arbitrary. For any $\mathfrak{p}_i$, the argument of the pro
 Over a Noetherian ring, @prop:pdec-isolated-minimal turns a decomposition into a picture.
 
 1. The isolated primes are the generic points of the irreducible components of $V(I)$. Their components are fixed.
-2. An embedded prime is a closed irreducible set $V(\mathfrak{p}_i)$ that lies inside a component. It adds no points to $V(I)$. It records extra conditions that $I$ imposes along $V(\mathfrak{p}_i)$, such as a derivative at the origin.
+2. An embedded prime gives a closed irreducible set $V(\mathfrak{p}_i)$ that lies inside a component. It adds no points to $V(I)$. It records extra conditions that $I$ imposes along $V(\mathfrak{p}_i)$, such as a derivative at the origin.
 3. The radicals, isolated and embedded, are the associated primes of $A/I$, so they depend only on $I$. The embedded components are not fixed. They have a fixed radical, and they meet the other pieces in a fixed ideal.
 
 @fig:pdec-dictionary sums up the dictionary. In @sec:pdec-opening the line $x = 0$ is a component with the generic point $(x)$, and the origin is an embedded point. On the cone the doubled line is a component, and the vertex is an embedded point.

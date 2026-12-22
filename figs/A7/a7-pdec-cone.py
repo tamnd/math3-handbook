@@ -52,7 +52,8 @@ def cone(c):
         c.path(ln, color=tint("muted", 0.6), width=0.4)
     for off in (-0.045, 0.045):
         c.path([(0, -2 * H, off), (0, 2 * H, off)], color=COL, width=0.8)
-    c.label((0, 2 * H, 0), "x = z = 0", pos="right", size="footnotesize")
+    # the label sits above the line, between the vertex and the rim circle
+    c.label((0, 1.0 * H, 0), "x = z = 0", pos="above", size="footnotesize", gap=16)
     c.circle(c.P((0, 0, 0)), 0.12, color="ink", width=0.7)
     c.point((0, 0, 0), color="ink")
     c.label((0, 0, 0), "\\text{vertex}", pos="left", size="scriptsize", gap=8)

@@ -34,7 +34,7 @@ A4, @thm:noeth-lasker-noether proves that every proper ideal of a Noetherian rin
 2. the piece with the radical $(x)$ is $(x)$ itself;
 3. the piece with the radical $(x, y)$ changes from one decomposition to the next.
 
-This chapter proves the first two facts for every ideal of a Noetherian ring, and explains the third. @sec:pdec-first-uniqueness fixes the radicals, and @sec:pdec-associated finds them inside $A/I$. @sec:pdec-embedded shows that the components at the minimal primes are unique, and the others need not be.
+This chapter proves the general form of the first two facts, for the minimal decompositions of ideals of a Noetherian ring, and explains the third. @sec:pdec-first-uniqueness fixes the radicals, and @sec:pdec-associated finds them inside $A/I$. @sec:pdec-embedded shows that the components at the minimal primes are unique, and the others need not be.
 
 ::: check chk:pdec-opening
 1. Show that $x^2 y^5 \in (x) \cap (x^2, y)$ and write it in $(x^2, xy)$.

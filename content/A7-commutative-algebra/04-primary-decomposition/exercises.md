@@ -87,7 +87,7 @@ Let $I$ be a monomial ideal of $A = k[x_1, \dots, x_n]$ and $L$ the least common
 :::
 
 ::: exercise exr:pdec-lasker {level=4 source=lasker1905}
-Lasker proved that every ideal of a polynomial ring over a field, or over $\mathbb{Z}$, is a finite intersection of primary ideals.
+Lasker proved that every ideal of a polynomial ring with complex or integer coefficients is a finite intersection of primary ideals. The same holds over every field.
 
 1. Derive this from the Hilbert basis theorem of A4, Chapter 11, and A4, @thm:noeth-lasker-noether.
 2. An older definition calls an ideal $\mathfrak{q} \neq A$ primary if $JK \subseteq \mathfrak{q}$ and $J \not\subseteq \mathfrak{q}$ imply $K \subseteq \operatorname{rad}(\mathfrak{q})$, for all ideals $J$ and $K$. Show that it agrees with A4, @def:noeth-primary.

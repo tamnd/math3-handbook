@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.47pt" height="123.11pt" viewBox="0 0 179.47 123.11">
 <!-- figure a7-pdec-cone from figs/A7/a7-pdec-cone.py, function cone; fig:pdec-cone -->
-<metadata id="m3-figure">{"name": "a7-pdec-cone", "source": "figs/A7/a7-pdec-cone.py", "function": "cone", "labels": ["fig:pdec-cone"], "sha256": "16131d73e7bfa2aafd0cc1a1039a31950406790ecb1df4b070c5d475a426e254", "alt": "A double cone in space drawn by thin rulings and two rim circles, with the vertex at the origin. One ruling, the line x = z = 0, is drawn thick and doubled. A ring marks the vertex, the embedded point of p^2."}</metadata>
+<metadata id="m3-figure">{"name": "a7-pdec-cone", "source": "figs/A7/a7-pdec-cone.py", "function": "cone", "labels": ["fig:pdec-cone"], "sha256": "174f35fabcdcf05cb61faf5e7d39ddd5f3c9698033558aac392ac91210a232e9", "alt": "A double cone in space drawn by thin rulings and two rim circles, with the vertex at the origin. One ruling, the line x = z = 0, is drawn thick and doubled. A ring marks the vertex, the embedded point of p^2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -80,19 +80,19 @@
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 98.53 -59.33 C 98.53 -55.6 95.51 -52.58 91.79 -52.58 C 88.06 -52.58 85.04 -55.6 85.04 -59.33 C 85.04 -63.05 88.06 -66.08 91.79 -66.08 C 95.51 -66.08 98.53 -63.05 98.53 -59.33 Z M 98.53 -59.33 " transform="matrix(0.993, 0, 0, -0.993, -1.671, 2.223)"/>
 <path fill="#1f2328" d="M 91.14 61.12 C 91.14 60.2 90.39 59.45 89.46 59.45 C 88.53 59.45 87.78 60.2 87.78 61.12 C 87.78 62.05 88.53 62.81 89.46 62.81 C 90.39 62.81 91.14 62.05 91.14 61.12 Z M 91.14 61.12 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="143.485" y="33.773"/>
+<use xlink:href="#glyph-0-0" x="99.236" y="28.674"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="149.958" y="33.773"/>
+<use xlink:href="#glyph-0-1" x="105.709" y="28.674"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="157.286" y="33.773"/>
+<use xlink:href="#glyph-0-2" x="113.036" y="28.674"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="163.07" y="33.773"/>
+<use xlink:href="#glyph-0-1" x="118.82" y="28.674"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="170.397" y="33.773"/>
+<use xlink:href="#glyph-0-3" x="126.148" y="28.674"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="62.184" y="63.1"/>

@@ -17,6 +17,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $(I : x)$ | the ideal quotient, the a with ax in I | @sec:pdec-primary |
+| $(I : x)$ | the ideal quotient, the $a$ with $ax \in I$ | @sec:pdec-primary |
 | $\mathfrak{p}^{(n)}$ | the n-th symbolic power of a prime p | @sec:pdec-primary |
 | $\operatorname{Ass} M$ | the set of the associated primes of a module M | @sec:pdec-associated |

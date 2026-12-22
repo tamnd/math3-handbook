@@ -6109,7 +6109,6 @@
     vi: [thành phần cô lập, các thành phần nguyên sơ cô lập]
   home: A7/04-primary-decomposition/05-pdec-embedded
   prerequisites: [minimal-primary-decomposition, ring-localization]
-  mathlib: Submodule.IsMinimalPrimaryDecomposition.comap_localized₀_eq_iInf
 - id: symbolic-power
   term:
     en: symbolic power

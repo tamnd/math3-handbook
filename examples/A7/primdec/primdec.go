@@ -145,7 +145,7 @@ func Irreducible(I []Mono) [][]Mono {
 		todo = todo[:len(todo)-1]
 		k := slices.IndexFunc(J, func(g Mono) bool { return len(support([]Mono{g})) >= 2 })
 		if k < 0 {
-			pieces = append(pieces, J) // only powers of variables: J is irreducible
+			pieces = append(pieces, J) // only powers of variables: J is a leaf
 			continue
 		}
 		m := J[k]
@@ -185,8 +185,9 @@ type Component struct {
 	Gens  []Mono // the minimal generators of Q
 }
 
-// Decompose returns a minimal primary decomposition of a proper monomial ideal I. It intersects the irreducible
-// pieces of Irreducible that have the same radical. The components are sorted by the size of their radicals.
+// Decompose returns a minimal primary decomposition of a proper nonzero monomial ideal I, given with at least
+// one generator. It intersects the irreducible pieces of Irreducible that have the same radical. The components
+// are sorted by the size of their radicals.
 func Decompose(I []Mono) []Component {
 	var comps []Component
 	for _, P := range Irreducible(I) {
@@ -223,8 +224,9 @@ type Prime struct {
 	Embedded bool
 }
 
-// Associated returns the associated primes of A/I for a proper monomial ideal I, read off from the radicals of a
-// minimal primary decomposition. The isolated ones are the minimal primes of I.
+// Associated returns the associated primes of A/I for a proper nonzero monomial ideal I, given with at least one
+// generator, read off from the radicals of a minimal primary decomposition. The isolated ones are the minimal
+// primes of I.
 func Associated(I []Mono) []Prime {
 	// region associated
 	comps := Decompose(I)
