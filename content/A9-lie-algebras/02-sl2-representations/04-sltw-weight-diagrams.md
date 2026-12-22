@@ -6,7 +6,7 @@ title: Weight diagrams
 
 Let $V$ be a module of finite dimension over $\mathfrak{sl}_2$. For $\lambda \in \mathbb{C}$ let $n_\lambda$ be the multiplicity of $\lambda$ as a root of the characteristic polynomial of $h$ on $V$, with $n_\lambda = 0$ if $\lambda$ is not a root. When $h$ is [[diagonalizable|diagonalizable]] on $V$, $n_\lambda = \dim V_\lambda$. This is the case when $V$ is a direct sum of irreducible modules, by the bases of @thm:sltw-classification. Section 2.7 shows that every $V$ is such a sum, so in the end the two numbers always agree.
 
-::: proposition prop:sltw-symmetric (Weights are integers, symmetric and unimodal)
+::: proposition prop:sltw-symmetric (Weights are integers, symmetric and unimodal) {lean="none: needs the classification of the modules of sl2 of finite dimension, which Mathlib does not have"}
 Let $V$ be a module of finite dimension over $\mathfrak{sl}_2(\mathbb{C})$. Then $n_\lambda = 0$ unless $\lambda$ is an integer. For all integers $\lambda$, $n_{-\lambda} = n_\lambda$, and $n_\lambda \ge n_{\lambda + 2}$ if $\lambda \ge -1$.
 :::
 
@@ -34,7 +34,7 @@ In particular the numbers $a_m$ depend only on $V$, not on the way in which it w
 The weight diagram of a module of dimension $14$. The multiplicities for the weights from $-4$ to $4$ are $1, 0, 3, 1, 4, 1, 3, 0, 1$. The filled dots over $0$ and $1$ are the ones that @cor:sltw-count counts.
 :::
 
-::: corollary cor:sltw-count (The number of summands)
+::: corollary cor:sltw-count (The number of summands) {lean="none: needs the decomposition of a module of sl2 into irreducible parts, which Mathlib does not have"}
 Let the module $V$ of finite dimension over $\mathfrak{sl}_2(\mathbb{C})$ be a direct sum of irreducible modules. The number of summands is $\dim V_0 + \dim V_1$.
 :::
 

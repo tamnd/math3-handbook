@@ -1,7 +1,7 @@
 ---
 title: "Phần tử Casimir"
 source: content/A9-lie-algebras/05-semisimple-weyl/04-ssla-casimir.md
-source_hash: "d55c28a3"
+source_hash: "2543785a"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ return c
 
 ## Nó giao hoán với tác động
 
-::: proposition prop:ssla-casimir-commutes (Phần tử Casimir giao hoán với $L$)
+::: proposition prop:ssla-casimir-commutes (Phần tử Casimir giao hoán với $L$) {lean="none: Mathlib has no Casimir element of a module of a semisimple Lie algebra"}
 Cho $L$ và $\beta$ như trong @def:ssla-casimir, trên một trường $k$. Khi đó $x_Wc_\beta = c_\beta x_W$ khi $L$ tác động lên một môđun $W$ bất kỳ, với mọi $x \in L$.
 :::
 
@@ -54,7 +54,7 @@ Khi ta đổi tên $i$ và $j$ cho nhau trong tổng thứ hai, nó trở thành
 
 Vậy $c_\beta$ là một đồng cấu môđun trên $L$ từ $W$ đến $W$. Hạt nhân, ảnh và các không gian riêng của nó là các môđun con.
 
-::: proposition prop:ssla-casimir-scalar (Vô hướng của phần tử Casimir)
+::: proposition prop:ssla-casimir-scalar (Vô hướng của phần tử Casimir) {lean="none: Mathlib has no Casimir element of a module of a semisimple Lie algebra"}
 Cho $L$ là một đại số Lie nửa đơn trên $\mathbb{C}$, và cho $V$ là một môđun trung thành hữu hạn chiều trên $L$.
 
 1. Vết của $c_V$ trên $V$ là $\dim L$.

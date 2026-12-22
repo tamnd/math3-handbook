@@ -1,14 +1,14 @@
 ---
 title: "Các môđun bất khả quy"
 source: content/A9-lie-algebras/02-sl2-representations/03-sltw-irreducible.md
-source_hash: "f0e7674a"
+source_hash: "facf37a7"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Các môđun V(m)
 
-::: definition def:sltw-irreducible-module (Môđun $V(m)$)
+::: definition def:sltw-irreducible-module (Môđun $V(m)$) {lean="none: Mathlib has no explicit module V(m) of sl2 with its standard basis"}
 Với một số nguyên $m \ge 0$, $V(m)$ là môđun các đa thức thuần nhất bậc $m$ theo $x$ và $y$ trên $\mathbb{C}$, với các toán tử @eq:sltw-operators. Cơ sở chuẩn của nó là
 $$ v_i = \frac{1}{i!} f^i x^m = \binom{m}{i} x^{m-i} y^i, \qquad i = 0, 1, \dots, m . $$ {#eq:sltw-standard-basis}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Công thức đặc trưng Weyl"
 source: content/A9-lie-algebras/12-weyl-character-formula/06-wchf-character-formula.md
-source_hash: "b773b955"
+source_hash: "0f044995"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Tích được xác định, vì tổng bên trong là hữu hạn. Giả sử $
 
 Cho $V$ là một môđun trọng cao nhất có trọng cao nhất $\lambda \in H^*$. Các không gian trọng của nó có số chiều hữu hạn, và các trọng của nó đều $\leq \lambda$ (@thm:hwm-structure). Vậy $\operatorname{ch} V = \sum_\mu (\dim V_\mu)e^\mu$ thuộc $\mathcal{E}$, và ta định nghĩa $\operatorname{ch}$ theo cùng cách cho các môđun con và các thương của $V$. Quy tắc $\operatorname{ch} V = \operatorname{ch} U + \operatorname{ch}(V/U)$ với một môđun con $U$ vẫn đúng, với chứng minh của @prop:wchf-character-ring.
 
-::: lemma lem:wchf-verma-character (Đặc trưng của một môđun Verma)
+::: lemma lem:wchf-verma-character (Đặc trưng của một môđun Verma) {lean="none: Mathlib has no Verma modules and no formal characters of modules of infinite dimension"}
 Trong $\mathcal{E}$ mẫu thức Weyl khả nghịch, và với mọi $\lambda \in H^*$
 $$ \operatorname{ch} M(\lambda) = e^\lambda\prod_{\alpha \in \Phi^+} (1 - e^{-\alpha})^{-1}, \qquad D \cdot \operatorname{ch} M(\lambda) = e^{\lambda + \rho} . $$
 :::
@@ -36,7 +36,7 @@ Cho $\lambda \in \Lambda^+$. Các đặc trưng $\operatorname{ch} M(\mu)$ nào 
 $$ S = \{\mu \in H^* : \mu \leq \lambda \text{ và } \lvert\mu + \rho\rvert = \lvert\lambda + \rho\rvert\} . $$
 Các $\mu$ này thuộc $\lambda - Q^+ \subseteq \Lambda \subseteq E$, và $\mu + \rho$ nằm trên một mặt cầu của $E$. Một dàn có hữu hạn điểm trên một mặt cầu, nên $S$ hữu hạn. Theo @prop:wchf-casimir-value phần tử Casimir $c$ tác động lên một môđun trọng cao nhất như cùng một số mỗi khi trọng cao nhất thuộc $S$.
 
-::: lemma lem:wchf-verma-expansion (Khai triển theo các đặc trưng Verma)
+::: lemma lem:wchf-verma-expansion (Khai triển theo các đặc trưng Verma) {lean="none: needs Verma modules and composition series, which Mathlib does not have for Lie modules"}
 Cho $\lambda \in \Lambda^+$, với tập hữu hạn $S$ ở trên. Có các số nguyên $a_\mu$ cho các $\mu \in S$, trong đó $a_\lambda = 1$, sao cho
 $$ \operatorname{ch} L(\lambda) = \sum_{\mu \in S} a_\mu \operatorname{ch} M(\mu) . $$
 :::
@@ -55,7 +55,7 @@ với các số nguyên $b_{\mu\nu} \geq 0$. Đánh số các phần tử của 
 
 ## Công thức
 
-::: theorem thm:wchf-character-formula (Công thức đặc trưng Weyl)
+::: theorem thm:wchf-character-formula (Công thức đặc trưng Weyl) {lean="none: Mathlib has no Weyl character formula in v4.36.0"}
 Cho $\lambda \in \Lambda^+$. Khi đó
 $$ \operatorname{ch} L(\lambda) = \frac{\displaystyle\sum_{w \in W} \varepsilon(w)\, e^{w(\lambda + \rho)}}{\displaystyle\sum_{w \in W} \varepsilon(w)\, e^{w\rho}} . $$ {#eq:wchf-character-formula}
 :::

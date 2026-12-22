@@ -1,7 +1,7 @@
 ---
 title: "Các sơ đồ A, D và E ở những nơi khác"
 source: content/A9-lie-algebras/09-dynkin-classification/09-dynk-ade.md
-source_hash: "f8c2560e"
+source_hash: "09b1fb65"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Các sơ đồ chỉ có cạnh đơn là $A_n$, $D_n$, $E_6$, $E_7$ và $E_8$. 
 
 Một quiver là một đồ thị có hướng, và một biểu diễn của nó đặt một không gian vectơ tại mỗi đỉnh và một ánh xạ tuyến tính trên mỗi mũi tên (@def:lmod-quiver-representation). Các biểu diễn là các môđun trên đại số đường đi (@prop:lmod-quiver-modules). Vậy chúng có tổng trực tiếp, và một biểu diễn khác không là không phân tích được nếu nó không là tổng trực tiếp của hai biểu diễn khác không. Ta lấy các không gian hữu hạn chiều trên một trường đóng đại số $k$. Vectơ số chiều $d$ của một biểu diễn có số chiều của không gian tại đỉnh $i$ ở vị trí $i$.
 
-::: proposition prop:dynk-gabriel (Định lý Gabriel, không chứng minh)
+::: proposition prop:dynk-gabriel (Định lý Gabriel, không chứng minh) {lean="none: Mathlib has no quiver representations of finite type, and the book gives no proof"}
 Cho $\Omega$ là một quiver hữu hạn liên thông. Nó chỉ có hữu hạn biểu diễn không phân tích được, sai khác đẳng cấu, khi và chỉ khi đồ thị của nó, bỏ đi các hướng, là một trong $A_n$, $D_n$, $E_6$, $E_7$ và $E_8$. Trong trường hợp này, vectơ số chiều cho một song ánh từ các lớp đẳng cấu của các biểu diễn không phân tích được đến các nghiệm dương, viết thành các vectơ hệ số theo các nghiệm đơn.
 :::
 

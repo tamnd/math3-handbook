@@ -1,7 +1,7 @@
 ---
 title: "Định nghĩa"
 source: content/A9-lie-algebras/01-lie-algebras/02-lalg-definition.md
-source_hash: "d2de4f99"
+source_hash: "fd6a9f43"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Cho $x_1, \dots, x_n$ là một cơ sở của một đại số Lie $L$. Các *
 
 Do tính song tuyến tính các hằng số này quyết định móc. Quy tắc 1 cho $c_{ii}^{k} = 0$ và $c_{ji}^{k} = -c_{ij}^{k}$, và quy tắc 2 là một hệ phương trình bậc $2$ theo chúng. Tích có hướng có $c_{12}^{3} = c_{23}^{1} = c_{31}^{2} = 1$, các số đối cho các cặp đổi chỗ, và $0$ cho phần còn lại.
 
-::: proposition prop:lalg-jacobi-basis (Đồng nhất thức Jacobi trên một cơ sở)
+::: proposition prop:lalg-jacobi-basis (Đồng nhất thức Jacobi trên một cơ sở) {lean="none: a check on structure constants in a chosen basis; Mathlib has no structure constants for Lie algebras"}
 Cho $L$ là một không gian vectơ với cơ sở $x_1, \dots, x_n$, và với một ánh xạ song tuyến tính $[\,\cdot\,, \cdot\,]$ sao cho $[x, x] = 0$ với mọi $x \in L$. Nếu đồng nhất thức Jacobi đúng với $x_i$, $x_j$, $x_k$ mỗi khi $i < j < k$, thì nó đúng với mọi $x, y, z \in L$, và $L$ là một đại số Lie. Nói riêng, nếu $n \le 2$ thì $L$ là một đại số Lie.
 :::
 
@@ -110,7 +110,7 @@ Móc là song tuyến tính, và $[a, a] = 0$. Đồng nhất thức Jacobi là 
 
 ## Số chiều hai
 
-::: proposition prop:lalg-dim-two (Các đại số Lie có số chiều 2)
+::: proposition prop:lalg-dim-two (Các đại số Lie có số chiều 2) {lean="none: a classification up to isomorphism; Mathlib has no classification of Lie algebras of small dimension"}
 Cho $L$ là một đại số Lie có số chiều $2$ trên $k$. Hoặc $L$ là abel, hoặc $L$ có một cơ sở $x, y$ với $[x, y] = y$. Hai đại số Lie thuộc loại thứ hai thì [[lie-algebra-homomorphism>|đẳng cấu]], và không đại số nào trong chúng đẳng cấu với đại số abel.
 :::
 
