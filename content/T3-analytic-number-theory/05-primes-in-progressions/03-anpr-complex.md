@@ -52,5 +52,5 @@ In the case of @eq:anpr-ghost the character $\chi_1$ would imitate the Möbius f
 ::: check chk:anpr-complex
 1. Compute the limit of $(s - 1) P(s)$ for $s \to 1$ and $q = 5$ from $L(1, \chi) = 0.8648 + 0.2042 i$ and $L(1, \chi_5) = 0.4304$. Compare it with the last row of the table.
 2. Find three moduli $q > 2$ for which every character is real. What does @prop:anpr-complex still say for them?
-3. Show from @eq:anpr-product that infinitely many prime powers are $\equiv 1 \pmod q$. Why is this trivial?
+3. Suppose that $L(1, \chi) \ne 0$ for all $\chi \ne \chi_0$. Show from @eq:anpr-product that infinitely many prime powers are $\equiv 1 \pmod q$. Why is this trivial?
 :::
