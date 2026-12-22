@@ -16,9 +16,9 @@ Như ở Chương 11, gọi $\mathcal{P}_k^0$ là tập các đa thức thực $
 
 Viết $e_0 = \sum_i c_i u_i$ với các vectơ riêng trực chuẩn $u_i$ của $A$. Khi đó
 $$ \lVert p(A) e_0 \rVert_A^{2} = \sum_{i = 1}^{n} \lambda_i c_i^{2} \, p(\lambda_i)^{2} . $$ {#eq:cgm-weighted}
-Vậy CG giải một bài toán bình phương tối thiểu có trọng số cho các đa thức trên các trị riêng, với các trọng số $\lambda_i c_i^{2}$. Chặn @eq:itm-cg-minmax của C1 thay tổng có trọng số bằng $p(\lambda_i)^{2}$ lớn nhất:
+Vậy CG giải một bài toán bình phương tối thiểu có trọng số cho các đa thức trên các trị riêng, với các trọng số $\lambda_i c_i^{2}$. Cận @eq:itm-cg-minmax của C1 thay tổng có trọng số bằng $p(\lambda_i)^{2}$ lớn nhất:
 $$ \frac{\lVert e_k \rVert_A}{\lVert e_0 \rVert_A} \le \min_{p \in \mathcal{P}_k^0} \max_{i} \lvert p(\lambda_i) \rvert . $$ {#eq:cgm-minmax}
-Vế phải không phụ thuộc vào $b$. Với mỗi $k$ có một điểm xuất phát làm cho đẳng thức xảy ra, nên @eq:cgm-minmax là chặn tốt nhất chỉ dùng các trị riêng qua vị trí của chúng [@greenbaum1997].
+Vế phải không phụ thuộc vào $b$. Với mỗi $k$ có một điểm xuất phát làm cho đẳng thức xảy ra, nên @eq:cgm-minmax là cận tốt nhất chỉ dùng các trị riêng qua vị trí của chúng [@greenbaum1997].
 
 ## Các không điểm là các giá trị Ritz
 

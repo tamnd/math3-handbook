@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một người thách đấu phải gửi $q$ xâu ngẫu nhiên khác nhau, mỗi xâu $\lambda$ bit, nhưng anh ta lười và chọn chúng độc lập. Kẻ tấn công có nhận ra không? Chỉ khi một xâu xuất hiện hai lần. Cho đến lúc đó, hai người thách đấu làm như nhau. Bổ đề tiếp theo biến nhận xét này thành một chặn.
+Một người thách đấu phải gửi $q$ xâu ngẫu nhiên khác nhau, mỗi xâu $\lambda$ bit, nhưng anh ta lười và chọn chúng độc lập. Kẻ tấn công có nhận ra không? Chỉ khi một xâu xuất hiện hai lần. Cho đến lúc đó, hai người thách đấu làm như nhau. Bổ đề tiếp theo biến nhận xét này thành một cận.
 
 ::: lemma lem:secd-difference (Bổ đề về hiệu)
 Cho $A$, $B$ và $F$ là các biến cố trong cùng một không gian xác suất với $A \setminus F = B \setminus F$. Khi đó $\lvert \Pr[A] - \Pr[B] \rvert \le \Pr[F]$.
@@ -17,7 +17,7 @@ Chứng minh là @exr:secd-difference. Khi áp dụng, $A$ và $B$ là các bi�
 ::: example ex:secd-repeats (Các xâu khác nhau và các xâu độc lập)
 Trong trò chơi 0, người thách đấu chọn $q$ xâu $\lambda$ bit độc lập và phân phối đều. Trong trò chơi 1, anh ta làm như vậy, nhưng khi một xâu lặp lại một xâu trước đó, anh ta chọn lại cho đến khi được một xâu mới. Cho $F$ là biến cố có một xâu lặp lại trong các lần chọn đầu tiên. Ngoài $F$, cả hai trò chơi gửi cùng các xâu. Với một cặp lần chọn, xác suất lặp lại là $2^{-\lambda}$, và có $q(q - 1)/2$ cặp. Cận hợp và @lem:secd-difference cho, với mọi kẻ tấn công,
 $$ \lvert \Pr[A] - \Pr[B] \rvert \le \Pr[F] \le \frac{q(q - 1)}{2^{\lambda + 1}} . $$ {#eq:secd-repeats}
-Với $\lambda = 128$ và $q = 2^{32}$ xâu, chặn này khoảng $2^{-65}$.
+Với $\lambda = 128$ và $q = 2^{32}$ xâu, cận này khoảng $2^{-65}$.
 :::
 
 Một chứng minh bằng trò chơi là một dãy các trò chơi $\mathsf{G}_0, \ldots, \mathsf{G}_r$. Trò chơi đầu là trò chơi của định nghĩa, và ở trò chơi cuối ta đọc được ngay lợi thế, thường là 0. Mỗi bước thuộc một trong ba loại. Nó viết cùng một phân phối theo cách khác. Hoặc nó thay đổi điều gì đó ở ngoài một biến cố xấu, và tốn $\Pr[F]$. Hoặc nó thay một phân phối bằng một phân phối không phân biệt được, và tốn lợi thế của một bộ phân biệt. Bất đẳng thức tam giác cộng các chi phí lại.
@@ -35,7 +35,7 @@ Cho $Z_i = 1$ nếu lần chạy $i$ sai và $Z_i = 0$ nếu nó đúng. Các $Z
 :::
 
 ::: algorithm alg:secd-majority (Bỏ phiếu theo đa số)
-1. đầu vào: một thuật toán $\mathcal{D}$ trả về một bit, một đầu vào $x$, một số $\varepsilon > 0$, và một chặn $\delta$ cho xác suất sai
+1. đầu vào: một thuật toán $\mathcal{D}$ trả về một bit, một đầu vào $x$, một số $\varepsilon > 0$, và một cận $\delta$ cho xác suất sai
 2. $n := \lceil \log(1/\delta)/(2\varepsilon^2) \rceil$ và $s := 0$
 3. lặp $n$ lần:
 4. $\quad$ cộng $\mathcal{D}(x)$ vào $s$, với các lựa chọn ngẫu nhiên mới
@@ -64,11 +64,11 @@ func Runs(eps float64, bits int) int {
 ```
 
 ::: example ex:secd-majority (Bao nhiêu lần chạy)
-Cho $\varepsilon = 0.1$ và $\delta = 2^{-40}$. Khi đó $n \ge 40 \log 2 / 0.02 = 1386.3$, nên 1387 lần chạy là đủ. Chặn @eq:secd-amplify khi đó là $8.97 \cdot 10^{-13}$, và $2^{-40} = 9.09 \cdot 10^{-13}$. Xác suất sai chính xác với 1387 lần chạy là $2.6 \cdot 10^{-14}$, và 1217 là số lần chạy nhỏ nhất mà vẫn đủ. @fig:secd-majority so sánh xác suất sai chính xác với chặn. Chi phí tăng theo $1/\varepsilon^2$ và chỉ tăng theo lôgarit của $1/\delta$.
+Cho $\varepsilon = 0.1$ và $\delta = 2^{-40}$. Khi đó $n \ge 40 \log 2 / 0.02 = 1386.3$, nên 1387 lần chạy là đủ. Cận @eq:secd-amplify khi đó là $8.97 \cdot 10^{-13}$, và $2^{-40} = 9.09 \cdot 10^{-13}$. Xác suất sai chính xác với 1387 lần chạy là $2.6 \cdot 10^{-14}$, và 1217 là số lần chạy nhỏ nhất mà vẫn đủ. @fig:secd-majority so sánh xác suất sai chính xác với cận. Chi phí tăng theo $1/\varepsilon^2$ và chỉ tăng theo lôgarit của $1/\delta$.
 :::
 
 ::: figure fig:secd-majority {fig=c9-secd-majority width=0.86}
-Xác suất sai của phép bỏ phiếu theo đa số, theo số lẻ $n$ lần chạy, khi mỗi lần chạy đúng với xác suất $0.6$. Thang của xác suất sai là thang lôgarit. Đường thẳng là chặn từ bất đẳng thức Hoeffding, $e^{-n/50}$, chạm tới $2^{-40}$ ở $n = 1387$. Xác suất sai chính xác nằm dưới nó.
+Xác suất sai của phép bỏ phiếu theo đa số, theo số lẻ $n$ lần chạy, khi mỗi lần chạy đúng với xác suất $0.6$. Thang của xác suất sai là thang lôgarit. Đường thẳng là cận từ bất đẳng thức Hoeffding, $e^{-n/50}$, chạm tới $2^{-40}$ ở $n = 1387$. Xác suất sai chính xác nằm dưới nó.
 :::
 
 Nếu $\varepsilon \ge 1/p(\lambda)$ với một đa thức $p$, thì $\lambda\, p(\lambda)^2$ lần chạy đưa xác suất sai xuống dưới $e^{-2\lambda}$. Đây là thời gian đa thức, và đó là một lý do vì sao các định nghĩa đòi một lợi thế không đáng kể.
@@ -78,7 +78,7 @@ Nếu $\varepsilon \ge 1/p(\lambda)$ với một đa thức $p$, thì $\lambda\,
 :::
 
 ::: check chk:secd-game-hopping
-1. Trong @ex:secd-repeats, cho $\lambda = 64$ và $q = 2^{32}$. Chặn cho gì, và nó có ích không?
+1. Trong @ex:secd-repeats, cho $\lambda = 64$ và $q = 2^{32}$. Cận cho gì, và nó có ích không?
 2. Một chứng minh có năm trò chơi. Bốn bước tốn $2^{-80}$, $0$, $2^{-80}$ và $2^{-79}$. Hãy chặn hiệu giữa trò chơi đầu và trò chơi cuối.
 3. Số lần chạy trong @thm:secd-amplify thay đổi thế nào khi chia $\varepsilon$ cho 10, và thế nào khi bình phương $\delta$?
 :::

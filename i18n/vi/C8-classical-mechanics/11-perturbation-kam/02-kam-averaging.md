@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một biến chậm chỉ cảm nhận một dao động nhanh qua trung bình của nó. Mục này làm cho câu ấy chính xác, cho một chặn sai số, và dùng nó để giải thích vì sao một con lắc bị rung có thể đứng ngược.
+Một biến chậm chỉ cảm nhận một dao động nhanh qua trung bình của nó. Mục này làm cho câu ấy chính xác, cho một cận sai số, và dùng nó để giải thích vì sao một con lắc bị rung có thể đứng ngược.
 
 ## Định lý
 
@@ -27,7 +27,7 @@ Bạn chứng minh điều này trong @exr:kam-averaging. Ý chính thì ngắn.
 ::: example ex:kam-averaging (Một sự tắt dần có gợn sóng)
 Cho $x' = -\varepsilon x(1 + 2\cos t)$ và $x(0) = 1$. Phương trình lấy trung bình là $Y' = -Y$. Cả hai đều có công thức:
 $$ x(t) = e^{-\varepsilon(t + 2\sin t)} , \qquad Y(\varepsilon t) = e^{-\varepsilon t} . $$ {#eq:kam-ripples}
-Hiệu nhiều nhất là $e^{2\varepsilon} - 1$, và nó nhỏ hơn $3\varepsilon$ với $0 < \varepsilon \le 0.1$. Ở đây chặn đúng với mọi $t \ge 0$, nhưng đây là may mắn: cả hai nghiệm đều dần tới $0$. @fig:kam-averaging cho thấy hai đường cong và hiệu chia cho $\varepsilon$.
+Hiệu nhiều nhất là $e^{2\varepsilon} - 1$, và nó nhỏ hơn $3\varepsilon$ với $0 < \varepsilon \le 0.1$. Ở đây cận đúng với mọi $t \ge 0$, nhưng đây là may mắn: cả hai nghiệm đều dần tới $0$. @fig:kam-averaging cho thấy hai đường cong và hiệu chia cho $\varepsilon$.
 :::
 
 ::: figure fig:kam-averaging {fig=c8-kam-averaging width=0.95}
@@ -57,7 +57,7 @@ $$ J' = \varepsilon\,\bar g(J) , \qquad \bar g(J) = \frac1{(2\pi)^n}\int_{[0, 2\
 Cho $n = 2$, $\nu = (1, 1)$, và cho $I' = \varepsilon(1 + \cos(\varphi_1 - \varphi_2))$ với một biến chậm. Trung bình trên xuyến là $1$, nên nguyên lý cho $J' = \varepsilon$. Nhưng $\varphi_1 - \varphi_2$ không đổi. Nếu nó bằng $0$ thì $I' = 2\varepsilon$, và nếu nó bằng $\pi$ thì $I' = 0$. Tại thời điểm $1/\varepsilon$ sai số có cỡ $1$.
 :::
 
-Với một hệ Hamilton $g = -\partial H_1/\partial\varphi$. Trung bình của nó trên xuyến là $0$, vì $H_1$ tuần hoàn theo mỗi góc. Vậy nguyên lý nói rằng các tác dụng không thay đổi một lượng hữu hạn cho đến thời điểm $1/\varepsilon$. Khi đó chặn @eq:kam-trivial quá lớn. Các ngoại lệ là các cộng hưởng, và ta trở lại với chúng trong @sec:kam-resonances.
+Với một hệ Hamilton $g = -\partial H_1/\partial\varphi$. Trung bình của nó trên xuyến là $0$, vì $H_1$ tuần hoàn theo mỗi góc. Vậy nguyên lý nói rằng các tác dụng không thay đổi một lượng hữu hạn cho đến thời điểm $1/\varepsilon$. Khi đó cận @eq:kam-trivial quá lớn. Các ngoại lệ là các cộng hưởng, và ta trở lại với chúng trong @sec:kam-resonances.
 
 ## Con lắc bị rung
 

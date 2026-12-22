@@ -120,7 +120,7 @@ Tần số thật thỏa mãn
 $$ 1 + \tfrac38\delta - \tfrac{57}{256}\delta^2 \le \nu \le 1 + \tfrac38\delta . $$ {#eq:kam-duffing-bounds}
 :::
 
-Bạn chứng minh điều này trong @exr:kam-duffing. Các chặn là quan trọng: chúng biến một chuỗi hình thức thành một phát biểu về tần số thật. Gói kiểm tra chúng bằng tích phân chu kỳ của @prop:phpl-period.
+Bạn chứng minh điều này trong @exr:kam-duffing. Các cận là quan trọng: chúng biến một chuỗi hình thức thành một phát biểu về tần số thật. Gói kiểm tra chúng bằng tích phân chu kỳ của @prop:phpl-period.
 
 ```go file=examples/C8/kam/kam.go region=duffing
 force := func(x float64) float64 { return -x - eps*x*x*x }
@@ -154,7 +154,7 @@ return math.Pi / 2 / t
 Bậc nhất vẫn tốt cho tần số ngay cả ở nơi các đường cong đi xa khỏi chuyển động điều hòa, như @fig:kam-duffing cho thấy.
 
 ::: figure fig:kam-duffing {fig=c8-kam-duffing width=0.95}
-Dao động tử Duffing $x'' + x + \varepsilon x^3 = 0$. (a) Tần số theo $\varepsilon A^2$ (màu nhấn), bậc nhất $1 + \frac38\varepsilon A^2$ (nét đứt) và chặn dưới của @eq:kam-duffing-bounds (màu nhạt). (b) Với $\varepsilon = 0.1$ và $A = 3$, nghiệm (màu nhấn), đường cong $A\cos t$ với tần số sai $1$ (màu nhạt), và $A\cos(\nu_*t)$ với $\nu_* = 1 + \frac38\varepsilon A^2$ (nét đứt).
+Dao động tử Duffing $x'' + x + \varepsilon x^3 = 0$. (a) Tần số theo $\varepsilon A^2$ (màu nhấn), bậc nhất $1 + \frac38\varepsilon A^2$ (nét đứt) và cận dưới của @eq:kam-duffing-bounds (màu nhạt). (b) Với $\varepsilon = 0.1$ và $A = 3$, nghiệm (màu nhấn), đường cong $A\cos t$ với tần số sai $1$ (màu nhạt), và $A\cos(\nu_*t)$ với $\nu_* = 1 + \frac38\varepsilon A^2$ (nét đứt).
 :::
 
 Với hai tần số trở lên, chuỗi Lindstedt có các mẫu số của @prop:kam-homological ở mỗi bậc. Nếu các chuỗi hội tụ trên một tập mở các tác dụng, hệ sẽ có $n$ tích phân đầu. Theo một định lý của Poincaré điều này nói chung là sai [@poincare1892], và bạn chứng minh một trường hợp của nó trong @exr:kam-poincare. Vậy còn lại câu hỏi chúng có hội tụ với một vectơ tần số Diophantus cố định hay không.

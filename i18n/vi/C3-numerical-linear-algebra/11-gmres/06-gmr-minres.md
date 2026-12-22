@@ -48,13 +48,13 @@ $$ t_0 + \sqrt{t_0^2 - 1} = \frac{\kappa^2 + 1 + 2 \kappa}{\kappa^2 - 1} = \frac
 Bây giờ dùng @thm:gmr-diagonalizable với $\kappa(X) = 1$.
 :::
 
-Phép thế $x \mapsto x^2$ ánh xạ cả hai khoảng lên $[a^2, b^2]$, có số điều kiện là $\kappa^2$. Vậy hai bước trên hai khoảng được lợi bằng một bước trên một khoảng với số điều kiện $\kappa^2$. Với một ma trận xác định dương có trị riêng trong $[a, b]$, tốc độ mỗi bước là $(\sqrt{\kappa} - 1) / (\sqrt{\kappa} + 1)$; trên hai khoảng nó vào khoảng $((\kappa - 1) / (\kappa + 1))^{1/2}$, chậm hơn nhiều. Với hai khoảng có cùng độ dài, $[\alpha, \beta] \cup [\gamma, \delta]$ với $\alpha < \beta < 0 < \gamma < \delta$, cùng ý tưởng đó cho chặn [@greenbaum1997]
+Phép thế $x \mapsto x^2$ ánh xạ cả hai khoảng lên $[a^2, b^2]$, có số điều kiện là $\kappa^2$. Vậy hai bước trên hai khoảng được lợi bằng một bước trên một khoảng với số điều kiện $\kappa^2$. Với một ma trận xác định dương có trị riêng trong $[a, b]$, tốc độ mỗi bước là $(\sqrt{\kappa} - 1) / (\sqrt{\kappa} + 1)$; trên hai khoảng nó vào khoảng $((\kappa - 1) / (\kappa + 1))^{1/2}$, chậm hơn nhiều. Với hai khoảng có cùng độ dài, $[\alpha, \beta] \cup [\gamma, \delta]$ với $\alpha < \beta < 0 < \gamma < \delta$, cùng ý tưởng đó cho cận [@greenbaum1997]
 $$ 2 \Bigl( \frac{\sqrt{\lvert \alpha \delta \rvert} - \sqrt{\lvert \beta \gamma \rvert}}{\sqrt{\lvert \alpha \delta \rvert} + \sqrt{\lvert \beta \gamma \rvert}} \Bigr)^{\lfloor k / 2 \rfloor} . $$
 
-@fig:gmr-minres-intervals cho thấy trường hợp $a = 1$, $b = 2$, khi chặn là $2 (1/3)^{\lfloor k / 2 \rfloor}$. Phần dư bám sát chặn, và nó không đổi ở các bước lẻ. Phổ đối xứng qua 0 và $r_0$ có trọng số bằng nhau trên $\pm \lambda$, nên phần chẵn $(p(x) + p(-x))/2$ của một đa thức tốt ngang đa thức đó. MINRES cần 26 bước để giảm phần dư đi một thừa số $10^{-6}$. Trên $[1, 2]$ nó cần 8 bước.
+@fig:gmr-minres-intervals cho thấy trường hợp $a = 1$, $b = 2$, khi cận là $2 (1/3)^{\lfloor k / 2 \rfloor}$. Phần dư bám sát cận, và nó không đổi ở các bước lẻ. Phổ đối xứng qua 0 và $r_0$ có trọng số bằng nhau trên $\pm \lambda$, nên phần chẵn $(p(x) + p(-x))/2$ của một đa thức tốt ngang đa thức đó. MINRES cần 26 bước để giảm phần dư đi một thừa số $10^{-6}$. Trên $[1, 2]$ nó cần 8 bước.
 
 ::: figure fig:gmr-minres-intervals {fig=c3-gmr-minres-intervals width=0.9}
-MINRES trên một ma trận đường chéo có 100 trị riêng cách đều trong mỗi khoảng $[-2, -1]$ và $[1, 2]$. (a) Đa thức $q$ của chứng minh với $k = 6$. (b) Các phần dư, chặn $2 (1/3)^{\lfloor k / 2 \rfloor}$, và MINRES trên 200 trị riêng trong $[1, 2]$.
+MINRES trên một ma trận đường chéo có 100 trị riêng cách đều trong mỗi khoảng $[-2, -1]$ và $[1, 2]$. (a) Đa thức $q$ của chứng minh với $k = 6$. (b) Các phần dư, cận $2 (1/3)^{\lfloor k / 2 \rfloor}$, và MINRES trên 200 trị riêng trong $[1, 2]$.
 :::
 
 ::: check chk:gmr-minres

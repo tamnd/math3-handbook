@@ -37,9 +37,9 @@ Khi học xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho sinh viên năm thứ tư đại học đã học xong T4 Đường cong eliptic và P1 Xác suất. Bạn không cần đã học thuật toán hay độ phức tạp: Chương 1 định nghĩa thế nào là một kẻ tấn công hiệu quả. Nó cũng dành cho người lập trình và cho người lớn tự học. Bạn có thể học cùng bạn bè hay một lớp, tấn công các hệ mã đồ chơi của nhau và so sánh các con số.
 
-Từ T4 bạn cần các Chương 1 đến 4 và 6 đến 9, và Mục 10.3 về số lớp. Các chương này có luật nhóm, hạt nhân của phép rút gọn, chặn Hasse và cấu trúc của nhóm trên một trường hữu hạn. Chúng cũng có các đường cong siêu kỳ dị, lôgarit rời rạc trên một đường cong, ECDSA, các đẳng giống và cặp ghép Weil. Các Chương 7 và 8 dùng đến hầu hết những điều này. Các Chương 1 đến 6 không dùng đường cong, nhưng các Chương 4 và 6 dùng hai kết quả của T4, Mục 7.3, mà chứng minh của chúng đúng trong mọi nhóm cyclic hữu hạn.
+Từ T4 bạn cần các Chương 1 đến 4 và 6 đến 9, và Mục 10.3 về số lớp. Các chương này có luật nhóm, hạt nhân của phép rút gọn, cận Hasse và cấu trúc của nhóm trên một trường hữu hạn. Chúng cũng có các đường cong siêu kỳ dị, lôgarit rời rạc trên một đường cong, ECDSA, các đẳng giống và cặp ghép Weil. Các Chương 7 và 8 dùng đến hầu hết những điều này. Các Chương 1 đến 6 không dùng đường cong, nhưng các Chương 4 và 6 dùng hai kết quả của T4, Mục 7.3, mà chứng minh của chúng đúng trong mọi nhóm cyclic hữu hạn.
 
-Từ P1 bạn cần các Chương 1 đến 6, 10, 12 và 13. Các chương này có xác suất có điều kiện, tính độc lập, kỳ vọng, các phân phối thường gặp và các chặn đuôi dạng mũ. Chúng cũng có khoảng cách biến phân toàn phần và các phương pháp mô phỏng.
+Từ P1 bạn cần các Chương 1 đến 6, 10, 12 và 13. Các chương này có xác suất có điều kiện, tính độc lập, kỳ vọng, các phân phối thường gặp và các cận đuôi dạng mũ. Chúng cũng có khoảng cách biến phân toàn phần và các phương pháp mô phỏng.
 
 Từ T1 bạn cần các Chương 1 và 2, các Mục 3.1, 3.2, 3.4, 3.5, 4.6 và 7.4, và Chương 11. Các phần này có số học modulo $n$, cấp và căn nguyên thủy, và tiêu chuẩn Euler. Chúng cũng có căn bậc hai modulo một số nguyên tố và modulo $n$, ký hiệu Jacobi, tiêu chuẩn Legendre cho phân số hội tụ, và các phép thử và phương pháp cho số nguyên tố và thừa số.
 

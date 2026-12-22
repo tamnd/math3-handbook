@@ -18,7 +18,7 @@ reviewed_by: ""
 6. Tại $x = 0, 1, 6$ vế phải bằng $0$, và mỗi giá trị cho một điểm. Tại $x = 4$ và $x = 5$ nó bằng $4$ và $1$, là các số chính phương, và mỗi giá trị cho hai điểm. Tại $x = 2$ và $x = 3$ nó bằng $6$ và $3$, không phải là số chính phương modulo $7$. Cùng với $O$ có $3 + 4 + 1 = 8$ điểm. Số này là $p + 1$, đúng như phải có khi $p \equiv 3 \pmod 4$. (T4, Mục 6.5, @prop:ecff-x3-minus-x.)
 7. Số điểm chênh với $102$ không quá $2\sqrt{101} = 20.0998$. Vì vậy nó nằm giữa $82$ và $122$. (T4, Mục 6.3, @thm:ecff-hasse.)
 8. Bit $c$ bằng $1$ khi $m = 1$, $k = 0$ hoặc $m = 0$, $k = 1$. Hai biến cố này có các xác suất $0.3 \cdot 0.6 = 0.18$ và $0.7 \cdot 0.4 = 0.28$. Vì vậy đáp số là $0.18/0.46 = 0.391304$. Trước khi bạn thấy $c$, xác suất là $0.3$, nên dãy đệm này có để lộ thông tin. (P1, Mục 2.2, @thm:bayes.)
-9. $X$ có kỳ vọng $50$ và phương sai $100 \cdot \frac14 = 25$. Vì vậy chặn là $25/10^2 = \frac14$. (P1, Mục 4.6, @thm:chebyshev-inequality.)
+9. $X$ có kỳ vọng $50$ và phương sai $100 \cdot \frac14 = 25$. Vì vậy cận là $25/10^2 = \frac14$. (P1, Mục 4.6, @thm:chebyshev-inequality.)
 10. Nó bằng nửa tổng các hiệu, $\frac12 \left( \frac16 + \frac1{12} + \frac1{12} \right) = \frac16$. (P1, Mục 12.7, @prop:markov-tv-formula.)
 11. Số lần chạy có phân phối hình học với tham số $\frac14$, nên kỳ vọng của nó là $4$. Cả $8$ lần chạy đầu đều thất bại với xác suất $(3/4)^8 = 0.100113$. (P1, Mục 5.2, @prop:dl-geometric-mean-variance.)
 12. $\alpha(\alpha + 1) = \alpha^2 + \alpha = (\alpha + 1) + \alpha = 1$, vì $\alpha + \alpha = 0$. Ngoài ra $(\alpha + 1)^2 = \alpha^2 + 1 = \alpha$. (A5, Mục 5.1, @ex:ffld-f4.)

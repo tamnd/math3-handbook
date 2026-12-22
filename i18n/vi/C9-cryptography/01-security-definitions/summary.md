@@ -12,7 +12,7 @@ reviewed_by: ""
 - Một trò chơi an toàn ấn định kẻ tấn công được làm gì, thấy gì và khi nào nó thắng (@def:secd-game). Lợi thế của một phép đoán là nửa hiệu giữa hai thế giới (@prop:secd-two-forms).
 - Bộ phân biệt tốt nhất của hai phân phối có lợi thế bằng khoảng cách biến phân toàn phần (@prop:secd-tv-optimal), và không ánh xạ nào làm nó tăng (@prop:secd-tv-map).
 - Trong một lập luận lai có $k$ bước, một bước nào đó có ít nhất $1/k$ lợi thế, và một bước ngẫu nhiên có trung bình đúng bằng số này (@thm:secd-hybrid).
-- Hiệu quả nghĩa là có thời gian đa thức theo $\lambda$, và không đáng kể nghĩa là rốt cuộc nhỏ hơn mỗi $\lambda^{-c}$ (@def:secd-efficient, @def:secd-negligible). Các tổng cần một chặn chung (@prop:secd-negligible-rules).
+- Hiệu quả nghĩa là có thời gian đa thức theo $\lambda$, và không đáng kể nghĩa là rốt cuộc nhỏ hơn mỗi $\lambda^{-c}$ (@def:secd-efficient, @def:secd-negligible). Các tổng cần một cận chung (@prop:secd-negligible-rules).
 - Một phép quy dẫn biến một kẻ tấn công thành một thuật toán giải một bài toán khác, với một chi phí và một độ hao hụt (@def:secd-reduction). Sự an toàn cho một thông điệp cho độ an toàn ngữ nghĩa với độ hao hụt 2 (@thm:secd-semantic).
 - Hai trò chơi giống nhau ở ngoài $F$ khác nhau không quá $\Pr[F]$ (@lem:secd-difference).
 - Đa số của $\log(1/\delta)/(2\varepsilon^2)$ lần chạy làm cho một phép đoán đúng, chỉ trừ một xác suất không quá $\delta$ (@thm:secd-amplify).

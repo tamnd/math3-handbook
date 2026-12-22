@@ -20,7 +20,7 @@ Sau chương này bạn có thể:
 
 - chạy GMRES với các phép quay Givens và đọc phần dư từ các sin ở mỗi bước;
 - chặn phần dư GMRES bằng các trị riêng và $\kappa(X)$, bằng miền giá trị số, và bằng các giả phổ;
-- giải thích vì sao không có chặn nào chỉ dùng các trị riêng mà đúng với mọi ma trận;
+- giải thích vì sao không có cận nào chỉ dùng các trị riêng mà đúng với mọi ma trận;
 - chọn độ dài khởi động lại, và nêu khi nào tồn tại một phương pháp tối ưu có hệ thức truy hồi ngắn;
 - suy ra MINRES và chặn nó trên hai khoảng;
 - so sánh BiCG, QMR, BiCGSTAB và GMRES, và chọn giữa chúng.

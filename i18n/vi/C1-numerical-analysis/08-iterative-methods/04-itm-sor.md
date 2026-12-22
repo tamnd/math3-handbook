@@ -52,7 +52,7 @@ Phản ví dụ: SOR với $\omega = 2$ không phải là một phương pháp h
 
 ## Những tham số nào có thể dùng được
 
-::: proposition prop:itm-kahan-bound (Chặn của Kahan)
+::: proposition prop:itm-kahan-bound (Cận của Kahan)
 Với mọi $A$ có đường chéo khác không và mọi $\omega$, $\rho(G_\omega) \ge \lvert \omega - 1 \rvert$. Vậy SOR chỉ có thể hội tụ với mọi điểm xuất phát nếu $0 < \omega < 2$.
 :::
 

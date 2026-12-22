@@ -47,10 +47,10 @@ Theo định lý Weyl, khoảng cách $\delta$ ít nhất bằng khoảng cách 
 
 ## Các trị riêng gần nhau
 
-Trong hình (a) của @fig:ept-davis-kahan, sin đo được nằm giữa $0.13$ và $0.63$ lần chặn. Trong hình (b), vectơ riêng của trị riêng gần 1 có khoảng cách $0.001$. Sin của nó vượt quá $0.3$ với một số $\lVert E \rVert \le 10^{-2}$. Mặt phẳng của hai vectơ riêng gần 1 có khoảng cách $\delta \approx 2$, và sin của nó ở dưới $\lVert E \rVert / \delta$.
+Trong hình (a) của @fig:ept-davis-kahan, sin đo được nằm giữa $0.13$ và $0.63$ lần cận. Trong hình (b), vectơ riêng của trị riêng gần 1 có khoảng cách $0.001$. Sin của nó vượt quá $0.3$ với một số $\lVert E \rVert \le 10^{-2}$. Mặt phẳng của hai vectơ riêng gần 1 có khoảng cách $\delta \approx 2$, và sin của nó ở dưới $\lVert E \rVert / \delta$.
 
 ::: figure fig:ept-davis-kahan {fig=c3-ept-davis-kahan width=0.9}
-Sin của góc giữa các không gian con bất biến của $A$ và $A + E$ với $E$ đối xứng có chuẩn $\eta$. (a) $A = \operatorname{diag}(0, 1, 1.5, 2, 2.5, 3)$ và vectơ riêng của 0, so với chặn $\eta / \delta$ với 40 độ lớn $\eta$. Mọi điểm nằm dưới đường chéo nét đứt. (b) $A = \operatorname{diag}(1, 1.001, 3, 4, 5, 6)$. Vectơ riêng đơn lẻ của trị riêng gần 1 (màu nhấn) quay đi xa khi $\eta$ vượt quá $10^{-3}$. Mặt phẳng của hai vectơ riêng gần 1 (màu đen) tuân theo chặn với $\delta \approx 2$.
+Sin của góc giữa các không gian con bất biến của $A$ và $A + E$ với $E$ đối xứng có chuẩn $\eta$. (a) $A = \operatorname{diag}(0, 1, 1.5, 2, 2.5, 3)$ và vectơ riêng của 0, so với cận $\eta / \delta$ với 40 độ lớn $\eta$. Mọi điểm nằm dưới đường chéo nét đứt. (b) $A = \operatorname{diag}(1, 1.001, 3, 4, 5, 6)$. Vectơ riêng đơn lẻ của trị riêng gần 1 (màu nhấn) quay đi xa khi $\eta$ vượt quá $10^{-3}$. Mặt phẳng của hai vectơ riêng gần 1 (màu đen) tuân theo cận với $\delta \approx 2$.
 :::
 
 Vậy các vectơ riêng của một cụm có điều kiện xấu, trong khi không gian con bất biến của cụm có điều kiện tốt khi cụm nằm xa phần còn lại.

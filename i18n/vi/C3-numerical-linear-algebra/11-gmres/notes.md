@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Y. Saad và M. H. Schultz công bố GMRES năm 1986 [@saad1986], với cơ sở Arnoldi và các phép quay của @sec:gmr-algorithm. Các phương pháp phần dư cực tiểu trước đó cho ma trận không đối xứng, như những phương pháp mà H. C. Elman nghiên cứu trong luận án của ông [@elman1982], dùng các hệ thức truy hồi bị cắt cụt hoặc khởi động lại; chặn của @thm:gmr-elman đến từ công trình đó. Với các ma trận đối xứng không xác định, C. C. Paige và M. A. Saunders đã đưa ra MINRES năm 1975 [@paige1975].
+Y. Saad và M. H. Schultz công bố GMRES năm 1986 [@saad1986], với cơ sở Arnoldi và các phép quay của @sec:gmr-algorithm. Các phương pháp phần dư cực tiểu trước đó cho ma trận không đối xứng, như những phương pháp mà H. C. Elman nghiên cứu trong luận án của ông [@elman1982], dùng các hệ thức truy hồi bị cắt cụt hoặc khởi động lại; cận của @thm:gmr-elman đến từ công trình đó. Với các ma trận đối xứng không xác định, C. C. Paige và M. A. Saunders đã đưa ra MINRES năm 1975 [@paige1975].
 
 Các phương pháp hai phía cũ hơn. C. Lanczos mô tả phép song trực giao hóa năm 1950 [@lanczos1950], và R. Fletcher [@fletcher1976] viết nó thành BiCG năm 1976. P. Sonneveld [@sonneveld1989] đưa ra CGS năm 1989, H. A. van der Vorst [@vandervorst1992] đưa ra BiCGSTAB năm 1992, và R. W. Freund và N. M. Nachtigal [@freund1991] đưa ra QMR có nhìn trước năm 1991. V. Faber và T. Manteuffel [@faber1984] chỉ ra năm 1984 rằng không phương pháp nào có thể vừa có tính tối ưu của GMRES vừa có hệ thức truy hồi ngắn cho mọi ma trận.
 

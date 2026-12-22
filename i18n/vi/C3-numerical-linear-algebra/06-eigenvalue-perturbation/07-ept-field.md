@@ -75,7 +75,7 @@ Vì $\operatorname{Re} x^{*} A x = x^{*} H x$ với $H = (A + A^{*}) / 2$, phầ
 
 **Hoành độ số** $\omega(A) = \max \operatorname{Re} W(A) = \lambda_1(H)$ kiểm soát phần đầu của $e^{tA}$:
 $$ \lVert e^{tA} \rVert \le e^{t \omega(A)} \quad (t \ge 0) , \qquad \frac{d}{dt} \lVert e^{tA} \rVert \Big|_{t = 0^{+}} = \omega(A) . $$ {#eq:ept-omega}
-Với chặn, $x(t) = e^{tA} x_0$ có $\frac{d}{dt} \lVert x \rVert^{2} = 2 \operatorname{Re} x^{*} A x \le 2 \omega(A) \lVert x \rVert^{2}$. Với độ dốc, trị riêng lớn nhất của $(I + t A)^{*} (I + t A) = I + 2 t H + t^{2} A^{*} A$ là $1 + 2 t \omega(A) + O(t^{2})$.
+Với cận, $x(t) = e^{tA} x_0$ có $\frac{d}{dt} \lVert x \rVert^{2} = 2 \operatorname{Re} x^{*} A x \le 2 \omega(A) \lVert x \rVert^{2}$. Với độ dốc, trị riêng lớn nhất của $(I + t A)^{*} (I + t A) = I + 2 t H + t^{2} A^{*} A$ là $1 + 2 t \omega(A) + O(t^{2})$.
 
 Hoành độ phổ $\alpha(A) = \max \operatorname{Re} \lambda_i \le \omega(A)$ kiểm soát $e^{tA}$ khi $t \to \infty$. Nếu $\alpha(A) < 0 < \omega(A)$, chuẩn thoạt đầu tăng rồi sau đó giảm, hiện tượng này gọi là **tăng trưởng tạm thời**. Một ma trận chuẩn tắc không có hiện tượng này, vì $\lVert e^{tA} \rVert = e^{t \alpha(A)}$ và $\lVert A^k \rVert = \rho(A)^k$.
 
@@ -90,13 +90,13 @@ Với mọi ma trận $A$ cỡ $n \times n$,
 $$ K(A) \le \sup_{k \ge 0} \lVert A^k \rVert \le e \, n \, K(A) . $$
 :::
 
-Với chặn dưới, cho $M = \sup_k \lVert A^k \rVert < \infty$. Với $\lvert z \rvert > 1$, chuỗi Neumann $(z I - A)^{-1} = \sum_{k \ge 0} A^k / z^{k + 1}$ có chuẩn nhiều nhất $M / (\lvert z \rvert - 1)$. Chặn trên khó hơn (@exr:ept-kreiss).
+Với cận dưới, cho $M = \sup_k \lVert A^k \rVert < \infty$. Với $\lvert z \rvert > 1$, chuỗi Neumann $(z I - A)^{-1} = \sum_{k \ge 0} A^k / z^{k + 1}$ có chuẩn nhiều nhất $M / (\lvert z \rvert - 1)$. Cận trên khó hơn (@exr:ept-kreiss).
 
 ::: figure fig:ept-transient {fig=c3-ept-transient width=0.9}
 (a) $\lVert A^k \rVert$ với các hàng $(0.9, 5)$ và $(0, 0.8)$. Nó tăng tới $13.48$ tại $k = 6$, rồi giảm. Đường cong nét đứt là $0.9^{k}$, tốc độ của bán kính phổ. Đường thẳng nét đứt là $K(A) = 8.61$. (b) $\lVert e^{tB} \rVert$ với $B = A - I$, có hoành độ phổ $-0.1$. Nó bắt đầu với độ dốc $\omega(B) = 2.35$ (đoạn màu đen) và đạt đỉnh $12.5$ gần $t = 6.9$.
 :::
 
-Trong hình (a), các chặn của @thm:ept-kreiss đọc là $8.61 \le 13.48 \le 46.8$. Các trị riêng không hề gợi ý một sự tăng trưởng gấp 13 lần. Miền giá trị số dự đoán phần đầu của $\lVert e^{tB} \rVert$, và các giả phổ chặn độ lớn của nó.
+Trong hình (a), các cận của @thm:ept-kreiss đọc là $8.61 \le 13.48 \le 46.8$. Các trị riêng không hề gợi ý một sự tăng trưởng gấp 13 lần. Miền giá trị số dự đoán phần đầu của $\lVert e^{tB} \rVert$, và các giả phổ chặn độ lớn của nó.
 
 ::: check chk:ept-field
 1. Tìm $W(A)$ và $\omega(A)$ với $A = \operatorname{diag}(1, i)$.
