@@ -7,7 +7,7 @@ hold 2, 2, 1 and 1 eigenvalues, as the Gershgorin theorem says, and that every e
 
 import numpy as np
 
-from mhb.figlib import FULL, figure, style, tint
+from mhb.figlib import FILL, FULL, figure, style, tint
 
 A = np.array([
     [5.0, 0.6, 0.2, 0.0, 0.3, 0.0],
@@ -43,11 +43,12 @@ ALT = ("The complex plane with six shaded discs. Two overlapping discs sit on th
 @figure("a2-man-opening", size=(FULL, 2.7), alt=ALT)
 def opening(c):
     c.axes(-5, 6.6, -3.6, 4.4, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}",
-           xticks=[-4, -2, 2], yticks=[-2, 2, 4])  # no ticks at 4 and 6: the disc D_1 covers them
+           xticks=[-4, -2, 2], yticks=[-2, 2, 4], halo=True)  # no ticks at 4 and 6: the disc D_1 covers them
     shades = [0.78, 0.86, 0.9, 0.9]
     for g, k in zip(GROUPS, shades, strict=True):
         for i in g:
-            c.circle((C[i].real, C[i].imag), R[i], fill=tint("accent", k), color="accent", width=style.CONSTR)
+            c.circle((C[i].real, C[i].imag), R[i], fill=tint("accent", k), color=None, layer=FILL)
+            c.circle((C[i].real, C[i].imag), R[i], color="accent", width=style.CONSTR)
     for i in range(6):
         x, y = C[i].real, C[i].imag
         c.segment((x - 0.12, y - 0.12), (x + 0.12, y + 0.12), color="muted", width=style.CTRL)

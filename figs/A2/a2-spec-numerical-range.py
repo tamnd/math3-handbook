@@ -11,7 +11,7 @@ polygon, and that the support function of W(T_2) is at least as large and larger
 
 import numpy as np
 
-from mhb.figlib import FULL, figure, style, tint
+from mhb.figlib import FILL, FULL, figure, style, tint
 
 lam = np.array([1.5 + 1j, -1 + 0.8j, -1.2 - 0.9j, 0.8 - 1.2j])
 n = len(lam)
@@ -58,14 +58,14 @@ def plane(cv):
 @figure("a2-spec-numerical-range", size=(FULL, 2.6), panels=2, alt=ALT)
 def numerical_range(a, b):
     plane(a)
-    a.path([(z.real, z.imag) for z in hull], closed=True, color="accent", width=style.CURVE,
-           fill=tint("accent", 0.8))
+    a.path([(z.real, z.imag) for z in hull], closed=True, color=None, fill=tint("accent", 0.8), layer=FILL)
+    a.path([(z.real, z.imag) for z in hull], closed=True, color="accent", width=style.CURVE)
     for z in lam:
         a.point((z.real, z.imag), r=1.8)
     a.caption = r"$W(T_1)$, $T_1$ normal"
     plane(b)
-    b.path([(z.real, z.imag) for z in b2], closed=True, color="accent", width=style.CURVE,
-           fill=tint("accent", 0.8))
+    b.path([(z.real, z.imag) for z in b2], closed=True, color=None, fill=tint("accent", 0.8), layer=FILL)
+    b.path([(z.real, z.imag) for z in b2], closed=True, color="accent", width=style.CURVE)
     b.path([(z.real, z.imag) for z in hull], closed=True, color="ink", width=style.CTRL, dash="dashed")
     for z in lam:
         b.point((z.real, z.imag), r=1.8)
