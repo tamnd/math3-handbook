@@ -1,12 +1,12 @@
 ---
 title: "Điểm liên hợp và đường cong ngắn nhất"
-source: content/../../../../../private/tmp/m3w-g3a-e7f2/g8c5/i18n/vi/G8-riemannian-geometry/07-second-variation/03-svar-jacobi.md
-source_hash: "e3d5d419"
+source: content/G8-riemannian-geometry/07-second-variation/03-svar-jacobi.md
+source_hash: "8d6b1cab"
 translator: agent
 reviewed_by: ""
 ---
 
-Từ đây về sau, $\gamma \colon [0, b] \to M$ là một đường trắc địa có tốc độ đơn vị từ $p = \gamma(0)$. Chừng nào chưa có điểm liên hợp, các trường Jacobi là lời giải của một bài toán cực tiểu.
+Từ đây về sau, $\gamma \colon [0, b] \to M$ là một đường trắc địa có tốc độ đơn vị xuất phát từ $p = \gamma(0)$. Chừng nào chưa có điểm liên hợp, các trường Jacobi là lời giải của một bài toán cực tiểu.
 
 ## Bổ đề chỉ số
 
@@ -27,7 +27,7 @@ Ta có $v' = A'w + Aw'$. Theo @eq:jac-lagrange, $\langle Aw, A'w' \rangle = \lan
 $$ |v'|^2 - \langle rv, v \rangle = |Aw'|^2 + \langle Aw, A'w \rangle' . $$ {#eq:svar-square}
 Hàm $\langle Aw, A'w \rangle$ liên tục và bằng $0$ tại $t = 0$. Vậy
 $$ I(V, V) = \int_0^b |Aw'|^2 \, dt + \langle v(b), A'(b) w(b) \rangle . $$ {#eq:svar-index-square}
-Với trường $J$, vị trí của $w$ là hàm hằng $w(b)$, vì $Aw(b)$ cho một trường Jacobi có đúng các giá trị cần thiết tại $0$ và $b$. Vậy $I(V, V) - I(J, J) = \int_0^b |Aw'|^2 \, dt \ge 0$. Nếu hiệu này bằng $0$, thì $w' = 0$, nên $w = w(b)$ và $V = J$. Với $V(b) = 0$ ta có $J = 0$, và từ đó có khẳng định cuối cùng.
+Với trường $J$, hàm hằng $w(b)$ thay cho $w$, vì $Aw(b)$ cho một trường Jacobi có đúng các giá trị cần thiết tại $0$ và $b$. Vậy $I(V, V) - I(J, J) = \int_0^b |Aw'|^2 \, dt \ge 0$. Nếu hiệu này bằng $0$, thì $w' = 0$, nên $w = w(b)$ và $V = J$. Với $V(b) = 0$ ta có $J = 0$, và từ đó có khẳng định cuối cùng.
 
 *Trường hợp tổng quát.* Trường $W = V - J$ thuộc $\mathcal{V}$. Theo @eq:svar-parts, $I(J, W) = 0$, nên $I(V, V) = I(J, J) + I(W, W)$. Theo trường hợp thứ nhất, $I(W, W) \ge 0$, với đẳng thức chỉ khi $W = 0$.
 :::
@@ -37,13 +37,13 @@ Các số hạng hỗn hợp là một đạo hàm vì $A'^{\mathsf{T}} A$ đố
 ## Trước điểm liên hợp đầu tiên
 
 ::: proposition prop:svar-near (Ngắn nhất so với các đường cong ở gần)
-Giả sử không $\gamma(t)$ nào với $0 < t \le b$ liên hợp với $p$ dọc theo $\gamma$. Khi đó có một $\varepsilon > 0$ sao cho $L(c) \ge b$ với mỗi đường cong trơn từng khúc $c \colon [0, b] \to M$ từ $\gamma(0)$ đến $\gamma(b)$ thỏa mãn $d(c(t), \gamma(t)) < \varepsilon$ với mọi $t$.
+Giả sử không điểm $\gamma(t)$ nào với $0 < t \le b$ liên hợp với $p$ dọc theo $\gamma$. Khi đó có một $\varepsilon > 0$ sao cho $L(c) \ge b$ với mỗi đường cong trơn từng khúc $c \colon [0, b] \to M$ từ $\gamma(0)$ đến $\gamma(b)$ thỏa mãn $d(c(t), \gamma(t)) < \varepsilon$ với mọi $t$.
 :::
 
 ::: proof
 *Ý tưởng: nâng các đường cong ở gần lên không gian tiếp xúc, rồi dùng bổ đề Gauss ở đó.* Đặt $\xi = \gamma'(0)$, và đặt $\Phi(t, u) = (t, \exp_p u)$ với $u$ trong miền xác định của $\exp_p$. Theo @thm:jac-conjugate-critical, đạo hàm của $\exp_p$ khả nghịch tại mỗi $t\xi$ với $0 \le t \le b$. Vậy $\Phi$ là một vi phôi địa phương tại mỗi điểm của tập compact $C = \{(t, t\xi) : 0 \le t \le b\}$, và nó đơn ánh trên $C$.
 
-Khi đó $\Phi$ đơn ánh trên một tập mở chứa $C$. Nếu không, có các điểm $x_k \ne y_k$ với $\Phi(x_k) = \Phi(y_k)$ mà khoảng cách đến $C$ tiến đến $0$. Với một dãy con, $x_k \to x \in C$ và $y_k \to y \in C$. Vậy $\Phi(x) = \Phi(y)$ và $x = y$. Nhưng $\Phi$ đơn ánh gần $x$, mâu thuẫn. Vậy $\Phi$ biến một tập mở $U \supset C$ vi phôi lên một tập mở $W$. Tập $W$ chứa tập compact gồm các điểm $(t, \gamma(t))$. Vậy với một $\varepsilon > 0$ nào đó, nó chứa mọi $(t, q)$ với $0 \le t \le b$ và $d(q, \gamma(t)) < \varepsilon$.
+Khi đó $\Phi$ đơn ánh trên một tập mở chứa $C$. Nếu không, có các điểm $x_k \ne y_k$ với $\Phi(x_k) = \Phi(y_k)$ mà khoảng cách đến $C$ tiến đến $0$. Với một dãy con, $x_k \to x \in C$ và $y_k \to y \in C$. Vậy $\Phi(x) = \Phi(y)$ và $x = y$. Nhưng $\Phi$ đơn ánh gần $x$, mâu thuẫn. Vậy $\Phi$ là một vi phôi từ một tập mở $U \supset C$ lên một tập mở $W$. Tập $W$ chứa tập compact gồm các điểm $(t, \gamma(t))$. Vậy với một $\varepsilon > 0$ nào đó, nó chứa mọi $(t, q)$ với $0 \le t \le b$ và $d(q, \gamma(t)) < \varepsilon$.
 
 Với một đường cong $c$ như trong mệnh đề, đặt $(t, u(t)) = \Phi^{-1}(t, c(t))$. Khi đó $u$ là một đường cong trơn từng khúc trong $T_pM$ với $c = \exp_p \circ \, u$, $u(0) = 0$ và $u(b) = b\xi$. Ở nơi $u \ne 0$, bổ đề Gauss cho $|c'| \ge \big| |u|' \big|$, như trong chứng minh của @thm:rgeo-locally-shortest. Sau không điểm cuối cùng của $u$, hàm $|u|$ đi từ $0$ đến $b$, nên $L(c) \ge b$.
 :::
@@ -57,7 +57,7 @@ Cho $\gamma(t_0)$ liên hợp với $\gamma(0)$ dọc theo $\gamma$, với $0 < 
 :::
 
 ::: proof
-*Ý tưởng: một trường đi theo một trường Jacobi cho đến $t_0$ và sau đó bằng $0$ có $I = 0$ và có một chỗ gãy. Ta được lợi khi cắt bớt chỗ gãy.*
+*Ý tưởng: xét trường đi theo một trường Jacobi cho đến $t_0$ và bằng $0$ sau đó. Nó có $I = 0$ và có một chỗ gãy. Ta được lợi khi cắt bớt chỗ gãy.*
 
 Cho $J \ne 0$ là một trường Jacobi với $J(0) = 0$ và $J(t_0) = 0$. Nó vuông góc với $\gamma'$, và $J'(t_0) \ne 0$, vì $J \ne 0$. Đặt $V = J$ trên $[0, t_0]$ và $V = 0$ trên $[t_0, b]$. Khi đó $V \in \mathcal{V}$, và bước nhảy duy nhất của nó là $\Delta V'(t_0) = -J'(t_0)$. Theo @eq:svar-parts, $I(V, W) = \langle J'(t_0), W(t_0) \rangle$ với $W \in \mathcal{V}$, nên $I(V, V) = 0$. Chọn một $W \in \mathcal{V}$ với $W(t_0) = -J'(t_0)$. Khi đó $I(V + \eta W, V + \eta W) = -2\eta \, |J'(t_0)|^2 + \eta^2 I(W, W)$, và số này âm với $\eta > 0$ nhỏ. Theo @cor:svar-minimum, các đường cong $\exp(s(V + \eta W))$ ngắn hơn $\gamma$ với $s \ne 0$ nhỏ. Khi $s \to 0$, chúng tiến đến $\gamma$ đều theo $t$.
 :::

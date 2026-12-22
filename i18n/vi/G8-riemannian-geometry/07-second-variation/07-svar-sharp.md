@@ -1,7 +1,7 @@
 ---
 title: "Cận này có chặt không?"
-source: content/../../../../../private/tmp/m3w-g3a-e7f2/g8c5/i18n/vi/G8-riemannian-geometry/07-second-variation/07-svar-sharp.md
-source_hash: "883e42d9"
+source: content/G8-riemannian-geometry/07-second-variation/07-svar-sharp.md
+source_hash: "854aa8ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,11 +9,11 @@ reviewed_by: ""
 ## Độ cong dương mà không có cận
 
 ::: example ex:svar-paraboloid (Mặt paraboloid)
-Mặt paraboloid $z = \frac12 (x^2 + y^2)$ là một tập con đóng của $\mathbb{R}^3$, nên nó đầy đủ (@prop:hori-submanifold). Ở khoảng cách $r$ đến trục, độ cong của nó là $K = (1 + r^2)^{-2} > 0$ theo @prop:gcv-revolution, và nó không compact (@fig:svar-paraboloid). Vậy trong @thm:svar-bonnet-myers, ta không thể thay cận $k$ bằng $\operatorname{Ric} > 0$. Độ dài cung trên một kinh tuyến tính từ điểm thấp nhất là $s = \frac12 (r \sqrt{1 + r^2} + \operatorname{arsinh} r)$. Với $r$ lớn, nó gần với $\frac{r^2}{2}$, nên $s^2 K \to \frac14$. Nếu ở xa một điểm, tại khoảng cách $s$ đến điểm đó, ta có $\operatorname{Ric} \ge (n - 1) c/s^2$ với một $c > \frac14$ nào đó, và $n \ge 2$, thì $M$ compact (@exr:svar-ricci-decay).
+Mặt paraboloid $z = \frac12 (x^2 + y^2)$ là một tập con đóng của $\mathbb{R}^3$, nên nó đầy đủ (@prop:hori-submanifold). Ở khoảng cách $r$ đến trục, độ cong của nó là $K = (1 + r^2)^{-2} > 0$ theo @prop:gcv-revolution, và nó không compact (@fig:svar-paraboloid). Vậy trong @thm:svar-bonnet-myers, ta không thể thay cận $k$ bằng $\operatorname{Ric} > 0$. Độ dài cung trên một kinh tuyến tính từ điểm thấp nhất là $s = \frac12 (r \sqrt{1 + r^2} + \operatorname{arsinh} r)$. Với $r$ lớn, nó gần với $\frac{r^2}{2}$, nên $s^2 K \to \frac14$. Cho $n \ge 2$, và gọi $s$ là khoảng cách đến một điểm. Nếu ở xa điểm đó ta có $\operatorname{Ric} \ge (n - 1) c/s^2$ với một $c > \frac14$ nào đó, thì $M$ compact (@exr:svar-ricci-decay).
 :::
 
 ::: figure fig:svar-paraboloid {fig=g8-svar-paraboloid width=0.95}
-(a) Mặt paraboloid với một kinh tuyến. (b) Độ cong $K$ dọc theo kinh tuyến như một hàm của độ dài cung $s$ tính từ điểm thấp nhất, và đường cong $\frac{1}{4s^2}$, mà nó tiến gần đến từ phía trên.
+(a) Mặt paraboloid với một kinh tuyến. (b) Độ cong $K$ dọc theo kinh tuyến như một hàm của độ dài cung $s$ tính từ điểm thấp nhất, và đường cong $\frac{1}{4s^2}$. Độ cong tiến gần đến đường cong này từ phía trên.
 :::
 
 ## Cận và đường kính
@@ -43,7 +43,7 @@ Cho $G$ là một nhóm Lie compact và liên thông có tâm hữu hạn. Khi �
 ::: proof
 Nếu $\dim G = 0$, thì $G$ tầm thường. Với số chiều $1$, một nhóm liên thông là giao hoán và vô hạn, nên tâm của nó không hữu hạn. Cho $\dim G \ge 2$. Vì $G$ compact, nó có một mêtric song bất biến (@prop:rmet-biinvariant). Cho $X$ là một vectơ đơn vị trong đại số Lie $\mathfrak{g}$ của nó và $X = e_1, \dots, e_n$ là một cơ sở trực chuẩn. Theo @prop:rcur-biinvariant
 $$ \operatorname{Ric}(X, X) = \frac14 \sum_{i=2}^{n} |[X, e_i]|^2 . $$ {#eq:svar-group-ricci}
-Giả sử số này bằng $0$. Khi đó $[X, Y] = 0$ với mọi $Y \in \mathfrak{g}$. Vậy $\exp(sX)$ giao hoán với $\exp(Y)$ với mọi $s$ và $Y$. Các phần tử $\exp(Y)$ sinh ra nhóm liên thông $G$, nên mọi $\exp(sX)$ đều thuộc tâm. Với $|s|$ nhỏ, chúng khác nhau, nên tâm vô hạn, mâu thuẫn. Do đó $\operatorname{Ric}(X, X) > 0$ trên mặt cầu đơn vị của $\mathfrak{g}$. Các phép tịnh tiến trái là phép đẳng cự, nên $\operatorname{Ric} > 0$ trên $G$, và @cor:svar-betti áp dụng được.
+Giả sử tổng này bằng $0$. Khi đó $[X, Y] = 0$ với mọi $Y \in \mathfrak{g}$. Vậy $\exp(sX)$ giao hoán với $\exp(Y)$ với mọi $s$ và $Y$. Các phần tử $\exp(Y)$ sinh ra nhóm liên thông $G$, nên mọi $\exp(sX)$ đều thuộc tâm. Với $|s|$ nhỏ, chúng đôi một khác nhau, nên tâm vô hạn, mâu thuẫn. Do đó $\operatorname{Ric}(X, X) > 0$ trên mặt cầu đơn vị của $\mathfrak{g}$. Các phép tịnh tiến trái là phép đẳng cự, nên $\operatorname{Ric} > 0$ trên $G$, và @cor:svar-betti áp dụng được.
 :::
 
 Vì $\operatorname{ad} X$ phản đối xứng, vế phải của @eq:svar-group-ricci là $-\frac14 \operatorname{tr}(\operatorname{ad} X)^2$, và số này không phụ thuộc mêtric song bất biến. Các nhóm $SU(n)$ với $n \ge 2$ và $SO(n)$ với $n \ge 3$ có tâm hữu hạn, vì chỉ các bội của ma trận đơn vị giao hoán với cả nhóm. Tâm của nhóm unita $U(n)$ là một đường tròn. Nhóm cơ bản của nó vô hạn: định thức biến vòng kín $\operatorname{diag}(e^{2\pi i t}, 1, \dots, 1)$ thành một phần tử sinh của $\pi_1(S^1)$.

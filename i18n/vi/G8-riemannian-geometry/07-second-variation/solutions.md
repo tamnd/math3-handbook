@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
-source: content/../../../../../private/tmp/m3w-g3a-e7f2/g8c5/i18n/vi/G8-riemannian-geometry/07-second-variation/solutions.md
-source_hash: "1e9aa258"
+source: content/G8-riemannian-geometry/07-second-variation/solutions.md
+source_hash: "363a1194"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:svar-opening
 1. Với $L = 2$, hệ số là $\frac12 (\frac{\pi^2}{4} - 1) = 0.7337$, và với $L = 2\pi$, nó là $\frac{\pi}{2} (\frac14 - 1) = -1.1781$.
-2. Cùng phép tính đó cho $\frac{\varepsilon^2 L}{4} \big( \frac{4\pi^2}{L^2} - 1 \big)$. Phép đẩy làm ngắn cung với $L > 2\pi$.
+2. Cùng phép tính đó cho $\frac{\varepsilon^2 L}{4} \big( \frac{4\pi^2}{L^2} - 1 \big)$. Phép đẩy làm cung ngắn đi khi $L > 2\pi$.
 3. Độ dài là $\int_0^L \sqrt{1 + u'^2} \, dt = L + \frac{\varepsilon^2 \pi^2}{4L} + O(\varepsilon^4)$. Không có số hạng âm nào.
 :::
 
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:svar-cut
 1. Với mỗi $\xi$, $c(\xi) = \infty$, và $\operatorname{Cut}(p) = \emptyset$, vì mọi đường trắc địa đều ngắn nhất.
-2. Đó là các đoạn thẳng từ $0$ đến $(\frac12, 0)$ và đến $(-\frac12, 0)$. Cùng nhau chúng là đường tròn $x_2 = 0$, một đường trắc địa đóng có độ dài $1$.
+2. Đó là các đoạn thẳng từ $0$ đến $(\frac12, 0)$ và đến $(-\frac12, 0)$. Chúng hợp thành đường tròn $x_2 = 0$, một đường trắc địa đóng có độ dài $1$.
 3. Mỗi điểm cắt của $p$ liên hợp với $p$ dọc theo mỗi đường trắc địa ngắn nhất, nên giả thiết không thỏa mãn. Cũng có nhiều hơn hai đường trắc địa ngắn nhất.
 :::
 
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:svar-computing
-1. Trường tăng tuyến tính từ $0$ đến $1$ rồi giảm về $0$. Vậy $\int |V'|^2 \, dt = \frac{4}{L}$ và $\int |V|^2 \, dt = \frac{L}{3}$. Do đó $I(V, V) = \frac{4}{L} - \frac{L}{3} < 0$ với $L > 2\sqrt3 = 3.4641$. Giới hạn thật là $\pi$.
+1. Trường tăng tuyến tính từ $0$ đến $1$ rồi giảm về $0$. Vậy $\int |V'|^2 \, dt = \frac{4}{L}$ và $\int |V|^2 \, dt = \frac{L}{3}$. Do đó $I(V, V) = \frac{4}{L} - \frac{L}{3} < 0$ với $L > 2\sqrt3 = 3.4641$. Ngưỡng đúng là $\pi$.
 2. Mọi đường trắc địa từ $p$ gặp nhau tại $-p$ sau độ dài $\pi$. Vậy $F(\alpha, \pi) = F(\beta, \pi)$ với mọi $\beta$. Nghiệm không cô lập, và tại đó đạo hàm theo hướng $\beta$ bằng $0$. Các phương trình của phương pháp Newton không có nghiệm duy nhất.
 3. Điểm khởi đầu ở xa đường trắc địa ngắn hơn. Phương pháp Newton có thể thất bại, hoặc nó có thể tìm được một đường trắc địa khác không ngắn hơn. Khi đó chương trình không thấy đường trắc địa ngắn hơn nào, và $c$ tìm được quá lớn.
 :::
@@ -103,7 +103,7 @@ Trong cả hai trường hợp, phần 2 của định lý, áp dụng tại $q$
 :::
 
 ::: solution exr:svar-quotients
-Cho $M = S^n/\Gamma$ với mêtric làm cho $\pi \colon S^n \to M$ là một phép đẳng cự địa phương. Nó có $K = 1$, nên $\operatorname{diam} M \le \pi$. Vì $M$ compact, có $x, y \in S^n$ với $d(\pi(x), \pi(y)) = \operatorname{diam} M$. Hình chiếu của một đường cong ngắn nhất từ $x$ đến $\tau y$ có cùng độ dài, với mỗi $\tau \in \Gamma$. Vậy $d(x, \tau y) \ge \operatorname{diam} M$.
+Cho $M = S^n/\Gamma$ với mêtric làm cho $\pi \colon S^n \to M$ trở thành một phép đẳng cự địa phương. Nó có $K = 1$, nên $\operatorname{diam} M \le \pi$. Vì $M$ compact, có $x, y \in S^n$ với $d(\pi(x), \pi(y)) = \operatorname{diam} M$. Hình chiếu của một đường cong ngắn nhất từ $x$ đến $\tau y$ có cùng độ dài, với mỗi $\tau \in \Gamma$. Vậy $d(x, \tau y) \ge \operatorname{diam} M$.
 
 Giả sử $\operatorname{diam} M = \pi$. Khi đó $d(x, \tau y) = \pi$, nên $\tau y = -x$ với mỗi $\tau \in \Gamma$. Với $\tau = 1$, điều này cho $y = -x$. Vậy $\tau y = y$ với mọi $\tau$, và $\Gamma$ chỉ có một phần tử. Đây là một mâu thuẫn. Do đó $\operatorname{diam} M < \pi$.
 :::
@@ -131,9 +131,9 @@ Vế phải là $\sqrt{1 + r^2} \, (\sqrt{1 + r^2} - r) = \frac{\sqrt{1 + r^2}}{
 ::: solution exr:svar-weinstein
 Giả sử $\varphi$ không có điểm cố định. Hàm $x \mapsto d(x, \varphi(x))$ liên tục trên $M$ compact. Vậy nó có một giá trị nhỏ nhất $\ell > 0$, tại một điểm $p$. Cho $\gamma \colon [0, \ell] \to M$ là một đường trắc địa ngắn nhất có tốc độ đơn vị từ $p$ đến $\varphi(p)$.
 
-*Vận tốc.* Ta chứng minh rằng $d\varphi_p \gamma'(0) = \gamma'(\ell)$. Cho $x = \gamma(t)$ với $0 < t < \ell$. Đi dọc theo $\gamma$ từ $x$ đến $\varphi(p)$, rồi dọc theo $\varphi \circ \gamma$ đến $\varphi(x)$. Đường này có độ dài $(\ell - t) + t = \ell$. Vì $d(x, \varphi(x)) \ge \ell$, nó là một đường cong ngắn nhất. Vậy nó không có chỗ gãy tại $\varphi(p)$ (@cor:rgeo-shortest-is-geodesic). Đây là khẳng định.
+*Vận tốc.* Ta chứng minh rằng $d\varphi_p \gamma'(0) = \gamma'(\ell)$. Cho $x = \gamma(t)$ với $0 < t < \ell$. Đi dọc theo $\gamma$ từ $x$ đến $\varphi(p)$, rồi dọc theo $\varphi \circ \gamma$ đến $\varphi(x)$. Đường này có độ dài $(\ell - t) + t = \ell$. Vì $d(x, \varphi(x)) \ge \ell$, nó là một đường cong ngắn nhất. Vậy nó không có chỗ gãy tại $\varphi(p)$ (@cor:rgeo-shortest-is-geodesic). Đó là điều cần chứng minh.
 
-*Một trường song song.* Gọi $P \colon T_pM \to T_{\varphi(p)}M$ là phép vận chuyển song song dọc theo $\gamma$. Ánh xạ $A = P^{-1} \circ d\varphi_p$ là một ánh xạ trực giao của $T_pM$. Cả $P$ và $d\varphi_p$ đều bảo toàn định hướng, nên $\det A = 1$. Theo bước thứ nhất, $A\gamma'(0) = \gamma'(0)$. Vậy $A$ biến $\gamma'(0)^\perp$ thành chính nó với định thức $1$. Không gian này có số chiều lẻ $n - 1$. Nếu $1$ không phải là một giá trị riêng trên đó, thì định thức sẽ là $(-1)^{n-1} = -1$, như trong chứng minh của @thm:svar-synge. Vậy có một vectơ đơn vị $e \perp \gamma'(0)$ với $Ae = e$. Trường song song $E$ với $E(0) = e$ có $E(\ell) = Pe = d\varphi_p e$.
+*Một trường song song.* Gọi $P \colon T_pM \to T_{\varphi(p)}M$ là phép vận chuyển song song dọc theo $\gamma$. Ánh xạ $A = P^{-1} \circ d\varphi_p$ là một ánh xạ trực giao của $T_pM$. Cả $P$ và $d\varphi_p$ đều bảo toàn định hướng, nên $\det A = 1$. Theo bước thứ nhất, $A\gamma'(0) = \gamma'(0)$. Vậy $A$ biến $\gamma'(0)^\perp$ thành chính nó với định thức $1$. Không gian này có số chiều lẻ $n - 1$. Nếu $1$ không phải là một trị riêng trên đó, thì định thức sẽ là $(-1)^{n-1} = -1$, như trong chứng minh của @thm:svar-synge. Vậy có một vectơ đơn vị $e \perp \gamma'(0)$ với $Ae = e$. Trường song song $E$ với $E(0) = e$ có $E(\ell) = Pe = d\varphi_p e$.
 
 *Các đường cong ngắn hơn.* Đặt $c_s(t) = \exp(sE(t))$ và $x_s = \exp_p(se)$. Khi đó $c_s$ đi từ $x_s$ đến $\exp(s \, d\varphi_p e) = \varphi(x_s)$. Biến phân bậc nhất của độ dài bằng $0$, vì $E \perp \gamma'$, và $Z = 0$. Theo @eq:svar-length, biến phân bậc hai là $-\int_0^\ell K(E, \gamma') \, dt < 0$. Vậy $d(x_s, \varphi(x_s)) < \ell$ với $s \ne 0$ nhỏ. Đây là một mâu thuẫn.
 
@@ -153,7 +153,7 @@ Tổng của $\mathrm{II}_B(E_i, E_i)$ theo $i$ là vectơ độ cong trung bìn
 :::
 
 ::: solution exr:svar-cpn-index
-Theo @ex:jac-cpn, có một cơ sở của các trường Jacobi pháp tuyến với $J(0) = 0$ mà các giá trị trực giao tại mỗi thời điểm. Một trường có độ dài $\frac12 |\sin 2t|$ và hai trường có độ dài $|\sin t|$. Vậy một tổ hợp triệt tiêu tại một thời điểm $t > 0$ đúng khi mỗi trường trong đó triệt tiêu.
+Theo @ex:jac-cpn, có một cơ sở của các trường Jacobi pháp tuyến với $J(0) = 0$ mà các giá trị của chúng trực giao với nhau tại mỗi thời điểm. Một trường có độ dài $\frac12 |\sin 2t|$ và hai trường có độ dài $|\sin t|$. Vậy một tổ hợp triệt tiêu tại một thời điểm $t > 0$ đúng khi mỗi trường trong đó triệt tiêu.
 
 - Tại $t = \frac{\pi}{2}, \frac{3\pi}{2}, \frac{5\pi}{2}, \dots$, chỉ trường thứ nhất triệt tiêu. Bội là $1$.
 - Tại $t = \pi, 2\pi, \dots$, cả ba trường triệt tiêu. Bội là $3$.
@@ -169,7 +169,7 @@ Theo @thm:svar-cut-domain, $c$ hữu hạn, và theo @lem:svar-cut-continuous, n
 1. Ánh xạ $S_p \to M$, $\xi \mapsto \exp_p(c(\xi)\xi)$, liên tục, và ảnh của nó là $\operatorname{Cut}(p)$. Với $n \ge 2$, mặt cầu $S_p$ liên thông. Vậy $\operatorname{Cut}(p)$ liên thông.
 2. Với $x = \exp_p(t\xi) \ne p$ với $0 < t \le c(\xi)$ và $0 \le s \le 1$, đặt
 $$ H_s(x) = \exp_p\big( ((1 - s)t + s \, c(\xi)) \, \xi \big) . $$
-Điều này không phụ thuộc cách chọn $t\xi$: nếu $x \notin \operatorname{Cut}(p)$, chỉ có một $t\xi \in \bar\Omega_p$ có ảnh $x$. Nếu $x \in \operatorname{Cut}(p)$, thì $t = c(\xi)$ và $H_s(x) = x$. Ta có $H_0(x) = x$ và $H_1(x) \in \operatorname{Cut}(p)$. Ngoài ra $H_s(x) \ne p$, vì độ dài của vectơ nằm trong $(0, c(\xi)]$.
+Định nghĩa này không phụ thuộc cách chọn $t\xi$: nếu $x \notin \operatorname{Cut}(p)$, chỉ có một $t\xi \in \bar\Omega_p$ có ảnh $x$. Nếu $x \in \operatorname{Cut}(p)$, thì $t = c(\xi)$ và $H_s(x) = x$. Ta có $H_0(x) = x$ và $H_1(x) \in \operatorname{Cut}(p)$. Ngoài ra $H_s(x) \ne p$, vì độ dài của vectơ nằm trong $(0, c(\xi)]$.
 
     *Tính liên tục.* Ánh xạ $1 \times e \colon [0, 1] \times \bar\Omega_p \to [0, 1] \times M$ liên tục từ một không gian compact lên một không gian Hausdorff. Vậy nó đóng. Nghịch ảnh của $[0, 1] \times (M \setminus \{p\})$ là $[0, 1] \times (\bar\Omega_p \setminus \{0\})$, và thu hẹp lên đó cũng đóng. Vậy một ánh xạ từ $[0, 1] \times (M \setminus \{p\})$ liên tục nếu hợp thành của nó với $1 \times e$ liên tục. Với $H$, hợp thành này là $(s, t\xi) \mapsto \exp_p(((1 - s)t + s \, c(\xi))\xi)$, và nó liên tục.
 3. Theo @thm:svar-cut-domain, $\bar\Omega_p$ đồng phôi với hình cầu đóng, với $\{c(\xi)\xi\}$ là mặt cầu biên. Ánh xạ $e$ biến biên thành điểm duy nhất của $\operatorname{Cut}(p)$, và nó là một song ánh từ $\Omega_p$ đến phần còn lại. Vậy nó cho một song ánh liên tục lên $M$ từ hình cầu có biên được dán thành một điểm. Không gian thứ nhất compact và $M$ là Hausdorff, nên đây là một phép đồng phôi. Hình cầu có biên được dán thành một điểm đồng phôi với $S^n$.
@@ -178,9 +178,9 @@ $$ H_s(x) = \exp_p\big( ((1 - s)t + s \, c(\xi)) \, \xi \big) . $$
 ::: solution exr:svar-myers-ricci
 1. Cho $v$ là một vectơ đơn vị và $v = e_1, \dots, e_n$ là một cơ sở trực chuẩn. Khi đó $\operatorname{Ric}(v, v) = \sum_{i \ge 2} K(e_i, v) \ge (n - 1)k$. Điều ngược lại sai: $S^2 \times S^2$ có $\operatorname{Ric} = g$, nên @eq:svar-ric-bound đúng với $k = \frac13$. Nhưng $K = 0$ với một mặt phẳng có một vectơ từ mỗi nhân tử.
 2. Với $q \ne p$, có một đường trắc địa ngắn nhất $\gamma$ từ $p$ đến $q$. Chứng minh của @thm:svar-bonnet-myers chỉ dùng cận cho $\operatorname{Ric}$ dọc theo $\gamma$. Vậy $d(p, q) \le \frac{\pi}{\sqrt{k}}$. Theo bất đẳng thức tam giác, khoảng cách giữa hai điểm không quá $\frac{2\pi}{\sqrt{k}}$. Vậy $M$ bị chặn, và theo @thm:hori-hopf-rinow, nó compact.
-3. Giả sử $M$ không compact. Theo @prop:hori-ray, có một tia $\gamma$ từ $p$. Nó ngắn nhất giữa hai điểm bất kỳ của nó. Vậy theo @thm:svar-jacobi, không $\gamma(t)$ nào với $t > 0$ liên hợp với $p$. Do đó ma trận đối xứng $U$ của @prop:jac-radial tồn tại với mọi $t > 0$. Đặt $u = \operatorname{tr} U$. Vết của $R_\gamma$ là $\operatorname{Ric}(\gamma', \gamma')$, và $\operatorname{tr} U^2 \ge \frac{u^2}{n - 1}$ theo bất đẳng thức Cauchy-Schwarz cho các giá trị riêng. Vậy vết của @eq:jac-radial cho
+3. Giả sử $M$ không compact. Theo @prop:hori-ray, có một tia $\gamma$ từ $p$. Nó ngắn nhất giữa hai điểm bất kỳ của nó. Vậy theo @thm:svar-jacobi, không điểm $\gamma(t)$ nào với $t > 0$ liên hợp với $p$. Do đó ma trận đối xứng $U$ của @prop:jac-radial tồn tại với mọi $t > 0$. Đặt $u = \operatorname{tr} U$. Vết của $R_\gamma$ là $\operatorname{Ric}(\gamma', \gamma')$, và $\operatorname{tr} U^2 \ge \frac{u^2}{n - 1}$ theo bất đẳng thức Cauchy-Schwarz cho các trị riêng. Vậy vết của @eq:jac-radial cho
 $$ u' \le -\frac{u^2}{n - 1} - \operatorname{Ric}(\gamma', \gamma') . $$
-Theo giả thiết, có một $t_1 \ge 1$ với $\int_1^t \operatorname{Ric}(\gamma', \gamma') \, d\tau \ge 1 + u(1)$ với mọi $t \ge t_1$. Ta lấy tích phân từ $1$ đến $t$. Với $t \ge t_1$
+Theo giả thiết, có một $t_1 \ge 1$ sao cho $\int_1^t \operatorname{Ric}(\gamma', \gamma') \, d\tau \ge 1 + u(1)$ với mọi $t \ge t_1$. Ta lấy tích phân từ $1$ đến $t$. Với $t \ge t_1$
 $$ -u(t) \ge -u(1) + \int_1^t \operatorname{Ric}(\gamma', \gamma') \, d\tau + \frac{1}{n - 1} \int_1^t u^2 \, d\tau \ge G(t) , \qquad G(t) = 1 + \frac{1}{n - 1} \int_{t_1}^t u^2 \, d\tau . $$
 Vì $G \ge 1$, ta được $G' = \frac{u^2}{n - 1} \ge \frac{G^2}{n - 1}$. Vậy $\big( \frac{1}{G} \big)' \le -\frac{1}{n - 1}$ và $\frac{1}{G(t)} \le 1 - \frac{t - t_1}{n - 1}$. Với $t = t_1 + n - 1$, vế phải bằng $0$, nhưng $\frac{1}{G} > 0$. Đây là một mâu thuẫn.
 :::
@@ -188,23 +188,23 @@ Vì $G \ge 1$, ta được $G' = \frac{u^2}{n - 1} \ge \frac{G^2}{n - 1}$. Vậy
 ::: solution exr:svar-negative-closed
 1. *Sự tồn tại.* Theo @thm:hori-closed-geodesic, lớp này chứa một đường trắc địa đóng.
 
-    *Các nâng.* Cho $\gamma_0$ và $\gamma_1$ là hai đường trắc địa đóng trong lớp. Ta cho cả hai chu kỳ $1$, nên tốc độ của chúng là các hằng số $\ell_0, \ell_1 > 0$. Cho $\pi \colon \tilde{M} \to M$ là phủ phổ dụng, với mêtric làm cho $\pi$ là một phép đẳng cự địa phương. Ta nâng một phép đồng luân các vòng kín từ $\gamma_0$ đến $\gamma_1$ thành một ánh xạ $\tilde{H}(s, u)$ trên $[0, 1] \times \mathbb{R}$. Với mỗi $s$, có một phép biến đổi phủ $\tau_s$ với $\tilde{H}(s, u + 1) = \tau_s \tilde{H}(s, u)$. Nó phụ thuộc liên tục vào $s$, nên nó không đổi, $\tau_s = \tau$. Do đó các nâng $\tilde\gamma_i(u) = \tilde{H}(i, u)$ thỏa mãn $\tilde\gamma_i(u + 1) = \tau \tilde\gamma_i(u)$.
+    *Các nâng.* Cho $\gamma_0$ và $\gamma_1$ là hai đường trắc địa đóng trong lớp. Ta tham số hóa cả hai với chu kỳ $1$, nên tốc độ của chúng là các hằng số $\ell_0, \ell_1 > 0$. Cho $\pi \colon \tilde{M} \to M$ là phủ phổ dụng, với mêtric làm cho $\pi$ trở thành một phép đẳng cự địa phương. Ta nâng một phép đồng luân các vòng kín từ $\gamma_0$ đến $\gamma_1$ thành một ánh xạ $\tilde{H}(s, u)$ trên $[0, 1] \times \mathbb{R}$. Với mỗi $s$, có một phép biến đổi phủ $\tau_s$ với $\tilde{H}(s, u + 1) = \tau_s \tilde{H}(s, u)$. Nó phụ thuộc liên tục vào $s$, nên nó không đổi, $\tau_s = \tau$. Do đó các nâng $\tilde\gamma_i(u) = \tilde{H}(i, u)$ thỏa mãn $\tilde\gamma_i(u + 1) = \tau \tilde\gamma_i(u)$.
 
-    *Các đường trắc địa trong $\tilde{M}$.* Theo @cor:hori-covering-complete, $\tilde{M}$ đầy đủ. Cho $x \in \tilde{M}$. Theo @prop:jac-nonpositive và @thm:jac-conjugate-critical, $\exp_x$ là một vi phôi địa phương. Trang bị cho $T_x\tilde{M}$ mêtric làm cho $\exp_x$ là một phép đẳng cự địa phương. Các đường thẳng qua $0$ là đường trắc địa với mọi thời gian, nên theo @thm:hori-hopf-rinow, mêtric này đầy đủ. Theo @thm:hori-covering, $\exp_x$ là một ánh xạ phủ, và vì $\tilde{M}$ đơn liên, nó là một vi phôi. Vậy hai điểm $x, y$ được nối bởi đúng một đường trắc địa trên $[0, 1]$. Nó phụ thuộc trơn vào $x$ và $y$: ánh xạ $(x, v) \mapsto (x, \exp_x v)$ từ $T\tilde{M}$ đến $\tilde{M} \times \tilde{M}$ là song ánh, và đạo hàm của nó khả nghịch ở mọi nơi.
+    *Các đường trắc địa trong $\tilde{M}$.* Theo @cor:hori-covering-complete, $\tilde{M}$ đầy đủ. Cho $x \in \tilde{M}$. Theo @prop:jac-nonpositive và @thm:jac-conjugate-critical, $\exp_x$ là một vi phôi địa phương. Trang bị cho $T_x\tilde{M}$ mêtric làm cho $\exp_x$ trở thành một phép đẳng cự địa phương. Các đường thẳng qua $0$ là đường trắc địa với mọi thời gian, nên theo @thm:hori-hopf-rinow, mêtric này đầy đủ. Theo @thm:hori-covering, $\exp_x$ là một ánh xạ phủ, và vì $\tilde{M}$ đơn liên, nó là một vi phôi. Vậy hai điểm $x, y$ được nối bởi đúng một đường trắc địa trên $[0, 1]$. Nó phụ thuộc trơn vào $x$ và $y$: ánh xạ $(x, v) \mapsto (x, \exp_x v)$ từ $T\tilde{M}$ đến $\tilde{M} \times \tilde{M}$ là song ánh, và đạo hàm của nó khả nghịch ở mọi nơi.
 
     *Năng lượng.* Gọi $\sigma_u \colon [0, 1] \to \tilde{M}$ là đường trắc địa từ $\tilde\gamma_0(u)$ đến $\tilde\gamma_1(u)$, $V_u = \partial_u \sigma_u$ và $e(u) = E(\sigma_u)$. Phép đẳng cự $\tau$ biến $\sigma_u$ thành $\sigma_{u+1}$, nên $e(u + 1) = e(u)$. Ta dùng @eq:svar-energy tại mỗi $u$. (Chứng minh của nó không cần $\ell > 0$, nên $\sigma_u$ có thể là hằng.) Các đường cong $u \mapsto \tilde\gamma_i(u)$ là đường trắc địa, nên $Z = 0$ tại hai đầu mút. Do đó
 $$ e''(u) = I(V_u, V_u) = \int_0^1 \big( |V_u'|^2 - \langle R_{\sigma_u} V_u, V_u \rangle \big) dt \ge 0 . $$
     Một hàm lồi tuần hoàn là hằng. Vậy $e'' = 0$ và cả hai số hạng triệt tiêu: $V_u' = 0$, và $\langle R_{\sigma_u} V_u, V_u \rangle = 0$. Vì $K < 0$, điều thứ hai có nghĩa là $V_u$ và $\sigma_u'$ phụ thuộc tuyến tính tại mỗi $t$.
 
-    *Kết luận.* Nếu $e = 0$, thì $\tilde\gamma_0 = \tilde\gamma_1$. Cho $e > 0$ và lấy $u = 0$. Trường $V_0$ song song, và $V_0(0) = \tilde\gamma_0'(0) \ne 0$. Vậy $V_0 = \lambda \sigma_0'$ với một hằng số $\lambda \ne 0$. Khi đó $\sigma_0$ và $\tilde\gamma_0$ có cùng phương tại điểm chung của chúng. Vậy $\sigma_0(t) = \tilde\gamma_0(t/\lambda)$, và $\sigma_0(1) = \tilde\gamma_0(a)$ với $a = \frac{1}{\lambda}$. Ngoài ra $\tilde\gamma_1'(0) = V_0(1) = \lambda \sigma_0'(1) = \tilde\gamma_0'(a)$. Vậy $\tilde\gamma_1(0) = \tilde\gamma_0(a)$ và $\tilde\gamma_1'(0) = \tilde\gamma_0'(a)$. Hai đường trắc địa có chung một vận tốc thì bằng nhau. Vậy $\tilde\gamma_1(u) = \tilde\gamma_0(u + a)$ với mọi $u$, và $\gamma_1(u) = \gamma_0(u + a)$.
-2. Với một trường pháp tuyến $V$ với $V(L) = V(0)$, ta có $\langle R_\gamma V, V \rangle = K |\gamma'|^2 |V|^2 \le 0$. Vậy $I(V, V) \ge 0$, và chỉ số là $0$.
+    *Kết luận.* Nếu $e = 0$, thì $\tilde\gamma_0 = \tilde\gamma_1$. Cho $e > 0$ và lấy $u = 0$. Trường $V_0$ song song, và $V_0(0) = \tilde\gamma_0'(0) \ne 0$. Vậy $V_0 = \lambda \sigma_0'$ với một hằng số $\lambda \ne 0$. Khi đó $\sigma_0$ và $\tilde\gamma_0$ có cùng phương tại điểm chung của chúng. Vậy $\sigma_0(t) = \tilde\gamma_0(t/\lambda)$, và $\sigma_0(1) = \tilde\gamma_0(a)$ với $a = \frac{1}{\lambda}$. Ngoài ra $\tilde\gamma_1'(0) = V_0(1) = \lambda \sigma_0'(1) = \tilde\gamma_0'(a)$. Vậy $\tilde\gamma_1(0) = \tilde\gamma_0(a)$ và $\tilde\gamma_1'(0) = \tilde\gamma_0'(a)$. Hai đường trắc địa có chung một vận tốc thì trùng nhau. Vậy $\tilde\gamma_1(u) = \tilde\gamma_0(u + a)$ với mọi $u$, và $\gamma_1(u) = \gamma_0(u + a)$.
+2. Với một trường pháp tuyến $V$ thỏa mãn $V(L) = V(0)$, ta có $\langle R_\gamma V, V \rangle = K |\gamma'|^2 |V|^2 \le 0$. Vậy $I(V, V) \ge 0$, và chỉ số là $0$.
 3. Cho $\gamma$ có tốc độ đơn vị. Gọi $N$ là trường pháp tuyến đơn vị dọc theo $\gamma$ sao cho $\gamma', N$ là một cơ sở dương. Vì $\gamma'$ song song và phép vận chuyển bảo toàn độ dài, góc và định hướng, $N$ song song. Nó khép kín: $N(L) = N(0)$. Vậy $I(N, N) = -\int_0^L K \, dt < 0$, và chỉ số ít nhất là $1$.
 :::
 
 ::: solution exr:svar-ellipsoid-index
 Phép thử `TestIndexEllipsoid` trong `examples/G8/variation` làm điều này. Độ cong dọc theo đường trắc địa được tính với các bước có độ dài không quá $0.05$, và phép chia đôi dừng lại ở một khoảng có độ dài $10^{-6}$. Các độ dài được làm tròn.
 
-| Hướng | Điểm liên hợp đầu tiên | Giá trị riêng âm đầu tiên | Hiệu |
+| Hướng | Điểm liên hợp đầu tiên | Trị riêng âm đầu tiên | Hiệu |
 | --- | --- | --- | --- |
 | $0$ | $4.66492$ | $4.66497$ | $5.6 \cdot 10^{-5}$ |
 | $0.6283$ | $4.36958$ | $4.36965$ | $7.6 \cdot 10^{-5}$ |
@@ -217,7 +217,7 @@ Phép thử `TestIndexEllipsoid` trong `examples/G8/variation` làm điều này
 | $5.0265$ | $3.48184$ | $3.48187$ | $3.1 \cdot 10^{-5}$ |
 | $5.6549$ | $4.05263$ | $4.05268$ | $4.4 \cdot 10^{-5}$ |
 
-Theo mỗi hướng, giá trị riêng xuất hiện sau điểm liên hợp một chút. Điều này phải như vậy nếu các tích phân chính xác: trước điểm liên hợp, $I$ xác định dương trên $\mathcal{V}$, nên cũng xác định dương trên các trường tuyến tính từng khúc. Hiệu này do số đoạn là hữu hạn.
+Theo mỗi hướng, trị riêng xuất hiện sau điểm liên hợp một chút. Điều này phải như vậy nếu các tích phân chính xác: trước điểm liên hợp, $I$ xác định dương trên $\mathcal{V}$, nên cũng xác định dương trên các trường tuyến tính từng khúc. Hiệu này do số đoạn là hữu hạn.
 :::
 
 ::: solution exr:svar-lean

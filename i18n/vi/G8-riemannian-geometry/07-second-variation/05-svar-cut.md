@@ -1,7 +1,7 @@
 ---
 title: "Quỹ tích cắt"
-source: content/../../../../../private/tmp/m3w-g3a-e7f2/g8c5/i18n/vi/G8-riemannian-geometry/07-second-variation/05-svar-cut.md
-source_hash: "42e53e9f"
+source: content/G8-riemannian-geometry/07-second-variation/05-svar-cut.md
+source_hash: "b9170243"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,14 +23,14 @@ Theo tính liên tục, $d(p, \gamma_\xi(c(\xi))) = c(\xi)$. Vậy đường tr�
 ::: theorem thm:svar-cut-characterization (Điểm cắt)
 Cho $\xi \in S_p$, $\gamma = \gamma_\xi$ và $0 < t_0 < \infty$.
 
-1. Nếu $t_0 = c(\xi)$, thì $\gamma(t_0)$ liên hợp với $p$ dọc theo $\gamma$, hoặc có một đường trắc địa ngắn nhất khác $\gamma$ từ $p$ đến $\gamma(t_0)$. Cả hai có thể cùng đúng.
-2. Nếu $\gamma(t_0)$ liên hợp với $p$ dọc theo $\gamma$, hoặc nếu có một đường trắc địa khác $\gamma$ từ $p$ đến $\gamma(t_0)$ có độ dài $t_0$, thì $c(\xi) \le t_0$.
+1. Nếu $t_0 = c(\xi)$, thì $\gamma(t_0)$ liên hợp với $p$ dọc theo $\gamma$, hoặc ngoài $\gamma$ còn có một đường trắc địa ngắn nhất nữa từ $p$ đến $\gamma(t_0)$. Cả hai có thể cùng đúng.
+2. Nếu $\gamma(t_0)$ liên hợp với $p$ dọc theo $\gamma$, hoặc nếu có một đường trắc địa từ $p$ đến $\gamma(t_0)$ có độ dài $t_0$ và khác $\gamma$, thì $c(\xi) \le t_0$.
 :::
 
 ::: proof
 1. Cho $t_k \to t_0$ với $t_k > t_0$, và đặt $r_k = d(p, \gamma(t_k)) < t_k$. Theo @thm:hori-hopf-rinow, có $\xi_k \in S_p$ với $\exp_p(r_k \xi_k) = \gamma(t_k)$. Chuyển sang một dãy con với $\xi_k \to \zeta$. Vì $r_k \to d(p, \gamma(t_0)) = t_0$, ta được $\exp_p(t_0 \zeta) = \gamma(t_0)$. Nếu $\zeta \ne \xi$, thì $\gamma_\zeta$ là một đường trắc địa ngắn nhất khác. Nếu $\zeta = \xi$, thì $r_k \xi_k$ và $t_k \xi$ đều tiến đến $t_0 \xi$. Chúng có cùng ảnh qua $\exp_p$, và chúng khác nhau vì $r_k < t_k$. Vậy $\exp_p$ không đơn ánh gần $t_0 \xi$. Theo @thm:bder-inverse-function, đạo hàm của nó tại đó không khả nghịch, và $\gamma(t_0)$ liên hợp với $p$ theo @thm:jac-conjugate-critical.
 
-2. Nếu $\gamma(t_0)$ liên hợp, thì theo @thm:svar-jacobi, $\gamma$ không ngắn nhất đến bất kỳ $t > t_0$ nào. Bây giờ cho $\sigma \ne \gamma$ là một đường trắc địa có độ dài $t_0$ từ $p$ đến $\gamma(t_0)$. Với $t > t_0$, đi dọc theo $\sigma$ rồi dọc theo $\gamma$ đến $\gamma(t)$. Đường cong này có độ dài $t$ và có một chỗ gãy tại $\gamma(t_0)$, vì hai đường trắc địa có chung một vận tốc thì bằng nhau. Theo @cor:rgeo-shortest-is-geodesic, nó không ngắn nhất. Vậy $d(p, \gamma(t)) < t$.
+2. Nếu $\gamma(t_0)$ liên hợp, thì theo @thm:svar-jacobi, $\gamma$ không ngắn nhất đến bất kỳ thời điểm $t > t_0$ nào. Bây giờ cho $\sigma \ne \gamma$ là một đường trắc địa có độ dài $t_0$ từ $p$ đến $\gamma(t_0)$. Với $t > t_0$, đi dọc theo $\sigma$ rồi dọc theo $\gamma$ đến $\gamma(t)$. Đường cong này có độ dài $t$ và có một chỗ gãy tại $\gamma(t_0)$, vì hai đường trắc địa có chung một vận tốc thì trùng nhau. Theo @cor:rgeo-shortest-is-geodesic, nó không ngắn nhất. Vậy $d(p, \gamma(t)) < t$.
 :::
 
 Vậy $c(\xi)$ là thời điểm đầu tiên của một trong hai sự kiện. Nó không quá khoảng cách đến điểm liên hợp đầu tiên. Nếu $K \le 0$, chỉ sự kiện thứ hai có thể xảy ra (@prop:jac-nonpositive). Quan hệ này đối xứng: nếu $q$ là một điểm cắt của $p$, thì $p$ là một điểm cắt của $q$ (@exr:svar-cut-symmetric).
@@ -38,7 +38,7 @@ Vậy $c(\xi)$ là thời điểm đầu tiên của một trong hai sự kiện
 ::: example ex:svar-cut-examples (Bốn quỹ tích cắt)
 *Mặt cầu $S^n$.* Ở đây $c = \pi$ và $\operatorname{Cut}(p) = \{-p\}$. Cả hai sự kiện đều xảy ra tại đó.
 
-*Xuyến vuông $\mathbb{R}^2/\mathbb{Z}^2$.* Khoảng cách từ $0$ là $d(0, [x]) = \min_{m \in \mathbb{Z}^2} |x - m|$. Vậy $\gamma_\xi$ ngắn nhất chừng nào $t\xi$ không gần một điểm khác của dàn hơn, tức là $t \max(|\xi_1|, |\xi_2|) \le \frac12$. Quỹ tích cắt là ảnh của biên của hình vuông $[-\frac12, \frac12]^2$, gồm hai đường tròn có một điểm chung (@fig:svar-cut-torus). Điểm chung $(\frac12, \frac12)$ là điểm cuối của bốn đường trắc địa ngắn nhất, mỗi điểm khác là điểm cuối của hai đường. Không có điểm liên hợp nào.
+*Xuyến vuông $\mathbb{R}^2/\mathbb{Z}^2$.* Khoảng cách từ $0$ là $d(0, [x]) = \min_{m \in \mathbb{Z}^2} |x - m|$. Vậy $\gamma_\xi$ ngắn nhất chừng nào $t\xi$ không gần một điểm khác của dàn hơn so với gốc, tức là $t \max(|\xi_1|, |\xi_2|) \le \frac12$. Quỹ tích cắt là ảnh của biên của hình vuông $[-\frac12, \frac12]^2$, gồm hai đường tròn có một điểm chung (@fig:svar-cut-torus). Điểm chung $(\frac12, \frac12)$ là điểm cuối của bốn đường trắc địa ngắn nhất, mỗi điểm khác là điểm cuối của hai đường. Không có điểm liên hợp nào.
 
 *Không gian xạ ảnh phức.* Trong $\mathbb{C}P^n$, các đường trắc địa của @eq:rgeo-cpn có $d([z], \gamma(t)) = \arccos|\cos t|$, và nó bằng $t$ đúng khi $t \le \frac{\pi}{2}$ (@ex:rgeo-cpn). Vậy $c = \frac{\pi}{2}$ theo mọi hướng. Quỹ tích cắt là tập mọi $[w]$ với $\langle z, w \rangle_{\mathbb{C}} = 0$, và đó là một $\mathbb{C}P^{n-1}$. Một đường tròn gồm các đường trắc địa ngắn nhất, với các hướng $e^{is} w$, dẫn đến mỗi điểm $[w]$ của nó. Các điểm này cũng liên hợp (@ex:jac-cpn).
 
@@ -76,7 +76,7 @@ Cho $M$ đầy đủ và liên thông, $p \in M$, và $\Omega_p = \{t\xi : \xi \
 
 *Toàn ánh.* Cho $q \in M$ và $r = d(p, q)$. Theo @thm:hori-hopf-rinow, $q = \exp_p(r\xi)$ với một $\xi \in S_p$ nào đó, và $r \le c(\xi)$. Nếu $r < c(\xi)$, thì $q \in \exp_p(\Omega_p)$. Nếu $r = c(\xi)$, thì $q \in \operatorname{Cut}(p)$.
 
-*Đơn ánh, và rời với quỹ tích cắt.* Cho $t\xi \in \Omega_p$ và cho $\exp_p(t\xi) = \exp_p(s\zeta)$ với $s \le c(\zeta)$. Cả hai đường trắc địa đều ngắn nhất, nên $s = t$. Nếu $t > 0$ và $\zeta \ne \xi$, thì $c(\xi) \le t$ theo phần 2 của @thm:svar-cut-characterization, và điều này sai. Vậy $s\zeta = t\xi$. Nói riêng $s < c(\zeta)$, và điểm này không thuộc $\operatorname{Cut}(p)$.
+*Đơn ánh, và không gặp quỹ tích cắt.* Cho $t\xi \in \Omega_p$ và cho $\exp_p(t\xi) = \exp_p(s\zeta)$ với $s \le c(\zeta)$. Cả hai đường trắc địa đều ngắn nhất, nên $s = t$. Nếu $t > 0$ và $\zeta \ne \xi$, thì $c(\xi) \le t$ theo phần 2 của @thm:svar-cut-characterization, và điều này sai. Vậy $s\zeta = t\xi$. Nói riêng $s < c(\zeta)$, và điểm này không thuộc $\operatorname{Cut}(p)$.
 
 *Vi phôi địa phương.* Với $0 < t < c(\xi)$, điểm $\gamma_\xi(t)$ không liên hợp với $p$, theo cùng định lý đó. Vậy $d\exp_p$ khả nghịch trên $\Omega_p$. Khẳng định cuối cùng là @lem:rgeo-star-shaped.
 

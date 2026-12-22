@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
-source: content/../../../../../private/tmp/m3w-g3a-e7f2/g8c5/i18n/vi/G8-riemannian-geometry/07-second-variation/notes.md
-source_hash: "32c8ccd5"
+source: content/G8-riemannian-geometry/07-second-variation/notes.md
+source_hash: "aaa9a170"
 translator: agent
 reviewed_by: ""
 ---

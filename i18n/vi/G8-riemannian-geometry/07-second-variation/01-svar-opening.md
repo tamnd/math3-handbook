@@ -1,7 +1,7 @@
 ---
 title: "Những cung quá dài"
-source: content/../../../../../private/tmp/m3w-g3a-e7f2/g8c5/i18n/vi/G8-riemannian-geometry/07-second-variation/01-svar-opening.md
-source_hash: "5691c0ae"
+source: content/G8-riemannian-geometry/07-second-variation/01-svar-opening.md
+source_hash: "75851d8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Trên một đa tạp, ta đẩy dọc theo một trường $V(t) = \sin\frac{\p
 
 Vậy trong một đa tạp đầy đủ với $\operatorname{Ric} \ge (n-1)k > 0$, không đường trắc địa ngắn nhất nào dài hơn $\pi/\sqrt{k}$. Theo @thm:hori-hopf-rinow, giữa hai điểm bất kỳ luôn có một đường trắc địa ngắn nhất. Do đó đường kính không quá $\pi/\sqrt{k}$. Đây là định lý của @sec:svar-bonnet-myers. Công thức dùng cho nó nằm trong @sec:svar-second.
 
-Biến phân bậc hai cho biết nhiều hơn nữa. Sau điểm liên hợp đầu tiên của nó, một đường trắc địa không còn ngắn nhất so với các đường cong ở gần (@sec:svar-jacobi). Số cách độc lập để làm nó ngắn đi là số điểm liên hợp ở bên trong (@sec:svar-index). @sec:svar-cut hỏi từ đâu nó thôi ngắn nhất so với mọi đường cong. @sec:svar-synge dùng các đường trắc địa đóng thay cho các đường trắc địa dài.
+Biến phân bậc hai cho biết nhiều hơn nữa. Sau điểm liên hợp đầu tiên, một đường trắc địa không còn ngắn nhất so với các đường cong ở gần (@sec:svar-jacobi). Số cách độc lập để làm nó ngắn đi là số điểm liên hợp ở bên trong (@sec:svar-index). @sec:svar-cut hỏi từ đâu nó không còn ngắn nhất so với mọi đường cong. @sec:svar-synge dùng các đường trắc địa đóng thay cho các đường trắc địa dài.
 
 ::: check chk:svar-opening
 1. Tính hệ số của $\varepsilon^2$ trong @eq:svar-sphere-length với $L = 2$ và với $L = 2\pi$.

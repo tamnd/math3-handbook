@@ -1,14 +1,14 @@
 ---
 title: "Biến phân bậc hai"
-source: content/../../../../../private/tmp/m3w-g3a-e7f2/g8c5/i18n/vi/G8-riemannian-geometry/07-second-variation/02-svar-second.md
-source_hash: "0c1fbab8"
+source: content/G8-riemannian-geometry/07-second-variation/02-svar-second.md
+source_hash: "02db19fd"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Công thức
 
-Cho $\gamma \colon [a, b] \to M$ là một đường trắc địa có tốc độ $\ell > 0$, và cho $f$ là một biến phân của $\gamma$ như trong @thm:rgeo-first-variation: $f(0, t) = \gamma(t)$. Ở đây $f$ liên tục, và trơn trên các dải nằm giữa hữu hạn thời điểm. Ta viết $c_s = f(s, \cdot)$. Gọi $V(t) = \partial_s f(0, t)$ là trường biến phân, và gọi $Z(t) = D_s \partial_s f(0, t)$ là gia tốc của đường cong $s \mapsto f(s, t)$ tại $s = 0$. Cả hai đều liên tục, vì tại một thời điểm nằm giữa hai dải, đường cong này là chung cho cả hai dải. Dấu phẩy trên một trường dọc theo $\gamma$ chỉ $D_t$, và $R_\gamma X = R(X, \gamma')\gamma'$. Một *trường trơn từng khúc* dọc theo $\gamma$ là một trường liên tục, và trơn trên các phần của một phép chia $[a, b]$.
+Cho $\gamma \colon [a, b] \to M$ là một đường trắc địa có tốc độ $\ell > 0$, và cho $f$ là một biến phân của $\gamma$ như trong @thm:rgeo-first-variation: $f(0, t) = \gamma(t)$. Ở đây $f$ liên tục, và trơn trên các dải nằm giữa hữu hạn thời điểm. Ta viết $c_s = f(s, \cdot)$. Gọi $V(t) = \partial_s f(0, t)$ là trường biến phân, và gọi $Z(t) = D_s \partial_s f(0, t)$ là gia tốc của đường cong $s \mapsto f(s, t)$ tại $s = 0$. Cả hai đều liên tục, vì tại một thời điểm nằm giữa hai dải, đường cong này là chung cho cả hai dải. Dấu phẩy trên một trường dọc theo $\gamma$ chỉ $D_t$, và $R_\gamma X = R(X, \gamma')\gamma'$. Một *trường trơn từng khúc* dọc theo $\gamma$ là một trường liên tục, và trơn trên các phần của một phân hoạch của $[a, b]$.
 
 ::: definition def:svar-index-form (Dạng chỉ số)
 Với các trường trơn từng khúc $V, W$ dọc theo $\gamma$, đặt
@@ -51,7 +51,7 @@ Cho $V$ là một trường trơn từng khúc dọc theo đường trắc đị
 :::
 
 ::: proof
-Ánh xạ $f(s, t) = \exp(sV(t))$ là một biến phân của $\gamma$ có hai đầu mút cố định và có trường $V$, như trong chứng minh của @cor:rgeo-critical. Hàm $e(s) = E(c_s)$ có $e'(0) = 0$ vì $\gamma$ là một đường trắc địa, và $e''(0) = I(V, V) < 0$. Vậy $e(s) < e(0)$ với $s \ne 0$ nhỏ. Bất đẳng thức Cauchy-Schwarz cho $L(c_s)^2 \le 2(b - a) E(c_s) < 2(b - a) E(\gamma) = L(\gamma)^2$.
+Ánh xạ $f(s, t) = \exp(sV(t))$ là một biến phân của $\gamma$ có hai đầu mút cố định và có trường biến phân $V$, như trong chứng minh của @cor:rgeo-critical. Hàm $e(s) = E(c_s)$ có $e'(0) = 0$ vì $\gamma$ là một đường trắc địa, và $e''(0) = I(V, V) < 0$. Vậy $e(s) < e(0)$ với $s \ne 0$ nhỏ. Bất đẳng thức Cauchy-Schwarz cho $L(c_s)^2 \le 2(b - a) E(c_s) < 2(b - a) E(\gamma) = L(\gamma)^2$.
 :::
 
 ## Đầu mút trên các đa tạp con
@@ -60,7 +60,7 @@ Cho $A$ và $B$ là các đa tạp con nhúng với $\gamma(a) \in A$ và $\gamm
 $$ \langle Z, \gamma' \rangle \Big|_a^b = \langle \mathrm{II}_B(V, V), \gamma' \rangle(b) - \langle \mathrm{II}_A(V, V), \gamma' \rangle(a) . $$ {#eq:svar-ends}
 Nếu $A$ và $B$ hoàn toàn trắc địa, thì các số hạng này bằng $0$.
 
-Cho $V$ trơn trên các phần của phép chia $a = t_0 < t_1 < \dots < t_k = b$, và gọi $\Delta V'(t_i) = V'(t_i^+) - V'(t_i^-)$ là bước nhảy tại một thời điểm bên trong. Trên mỗi phần $\langle V', W' \rangle = \langle V', W \rangle' - \langle V'', W \rangle$, nên
+Cho $V$ trơn trên các phần của phân hoạch $a = t_0 < t_1 < \dots < t_k = b$, và gọi $\Delta V'(t_i) = V'(t_i^+) - V'(t_i^-)$ là bước nhảy tại một thời điểm bên trong. Trên mỗi phần, ta có $\langle V', W' \rangle = \langle V', W \rangle' - \langle V'', W \rangle$, nên
 $$ I(V, W) = \langle V', W \rangle \Big|_a^b - \sum_{i=1}^{k-1} \langle \Delta V'(t_i), W(t_i) \rangle - \int_a^b \langle V'' + R_\gamma V, W \rangle \, dt . $$ {#eq:svar-parts}
 Bây giờ chỉ lấy $A$ ở điểm đầu và cho $W(b) = 0$. Cho $V \perp \gamma'$ là một trường Jacobi với $V(a) \in T_{\gamma(a)}A$. Khi đó dạng song tuyến tính của @eq:svar-length, nhân với $\ell$ và kể cả số hạng ở đầu mút, là
 $$ I(V, W) - \langle \mathrm{II}_A(V, W), \gamma' \rangle(a) = -\langle V'(a) + S_{\gamma'} V(a), W(a) \rangle . $$ {#eq:svar-focal-term}
@@ -72,7 +72,7 @@ Trong $\mathbb{R}^2$, cho $A$ là một đường tròn bán kính $\rho$, và c
 
 ## Không gian null
 
-*Không gian null* của $I$ trên $\mathcal{V}$ là không gian mọi $V \in \mathcal{V}$ với $I(V, W) = 0$ với mọi $W \in \mathcal{V}$.
+*Không gian null* của $I$ trên $\mathcal{V}$ là không gian gồm mọi $V \in \mathcal{V}$ thỏa mãn $I(V, W) = 0$ với mọi $W \in \mathcal{V}$.
 
 ::: lemma lem:svar-null (Không gian null của dạng chỉ số)
 Không gian null của $I$ trên $\mathcal{V}$ gồm các trường Jacobi $J$ dọc theo $\gamma$ với $J(a) = 0$ và $J(b) = 0$. Số chiều của nó là bội của $\gamma(b)$ khi xem là một điểm liên hợp của $\gamma(a)$ dọc theo $\gamma$, hoặc là $0$ nếu điểm này không liên hợp.
@@ -81,7 +81,7 @@ Không gian null của $I$ trên $\mathcal{V}$ gồm các trường Jacobi $J$ d
 ::: proof
 Một trường Jacobi $J$ bằng $0$ tại cả hai đầu mút thì vuông góc với $\gamma'$ (@exr:jac-two-zeros). Vậy $J \in \mathcal{V}$, và @eq:svar-parts cho $I(J, W) = 0$ với $W \in \mathcal{V}$.
 
-Ngược lại, cho $V$ thuộc không gian null, trơn trên các phần của một phép chia. Cho $\chi \ge 0$ là một hàm trơn trên $[a, b]$ bằng $0$ đúng tại các thời điểm $t_0, \dots, t_k$. Trường $W = \chi (V'' + R_\gamma V)$ thuộc $\mathcal{V}$, và @eq:svar-parts cho $\int \chi |V'' + R_\gamma V|^2 \, dt = 0$. Vậy $V$ là một trường Jacobi trên mỗi phần. Bây giờ lấy $W \in \mathcal{V}$ với $W(t_i) = \Delta V'(t_i)$ với $0 < i < k$. Khi đó $\sum_i |\Delta V'(t_i)|^2 = 0$. Vậy $V'$ không có bước nhảy nào, và theo tính duy nhất nghiệm của phương trình tuyến tính, các phần thuộc về cùng một trường Jacobi. Khẳng định cuối cùng là @def:jac-conjugate.
+Ngược lại, cho $V$ thuộc không gian null, trơn trên các phần của một phân hoạch. Cho $\chi \ge 0$ là một hàm trơn trên $[a, b]$ bằng $0$ đúng tại các thời điểm $t_0, \dots, t_k$. Trường $W = \chi (V'' + R_\gamma V)$ thuộc $\mathcal{V}$, và @eq:svar-parts cho $\int \chi |V'' + R_\gamma V|^2 \, dt = 0$. Vậy $V$ là một trường Jacobi trên mỗi phần. Bây giờ lấy $W \in \mathcal{V}$ sao cho $W(t_i) = \Delta V'(t_i)$ khi $0 < i < k$. Khi đó $\sum_i |\Delta V'(t_i)|^2 = 0$. Vậy $V'$ không có bước nhảy nào, và theo tính duy nhất nghiệm của phương trình tuyến tính, các phần thuộc về cùng một trường Jacobi. Khẳng định cuối cùng là @def:jac-conjugate.
 :::
 
 ::: check chk:svar-second

@@ -1,12 +1,12 @@
 ---
 title: "Độ cong thiết diện dương"
-source: content/../../../../../private/tmp/m3w-g3a-e7f2/g8c5/i18n/vi/G8-riemannian-geometry/07-second-variation/08-svar-synge.md
-source_hash: "13ec1abf"
+source: content/G8-riemannian-geometry/07-second-variation/08-svar-synge.md
+source_hash: "5c94f6a1"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong @thm:svar-bonnet-myers, phép đẩy phải bằng $0$ tại hai đầu mút, và điều này có một cái giá. Trên một đường trắc địa đóng, một trường song song không tốn gì.
+Trong @thm:svar-bonnet-myers, phép đẩy phải bằng $0$ tại hai đầu mút, và ta phải trả giá cho điều này. Trên một đường trắc địa đóng, một trường song song không tốn gì.
 
 ## Định lý Synge
 
@@ -44,7 +44,7 @@ Cho $M$ là một đa tạp Riemann compact và liên thông có số chiều $n
 
 *Vectơ cố định.* Gọi $P$ là phép vận chuyển song song quanh $\gamma$. Nó cố định $\gamma'(0)$. Gọi $Q$ là thu hẹp của nó lên $\gamma'(0)^\perp$, không gian có số chiều $n - 1$. Trong trường hợp 1, $\det P = 1$, và trong trường hợp 2, $\det P = -1$. Vậy trong cả hai trường hợp
 $$ \det Q = \det P = (-1)^n . $$ {#eq:svar-parity}
-Giả sử $1$ không phải là một giá trị riêng của ánh xạ trực giao $Q$. Các giá trị riêng khác của nó là $-1$ và các cặp $e^{\pm i\theta}$ có tích $1$. Vậy số các giá trị riêng $-1$ có cùng tính chẵn lẻ với $n - 1$, và $\det Q = (-1)^{n-1}$, trái với @eq:svar-parity. Do đó có một vectơ đơn vị $e \perp \gamma'(0)$ với $Qe = e$. Trường song song $E$ với $E(0) = e$ khép kín. Theo @lem:svar-synge, có một vòng kín ngắn hơn trong $\mathcal{C}$. Đây là một mâu thuẫn.
+Giả sử $1$ không phải là một trị riêng của ánh xạ trực giao $Q$. Khi đó các trị riêng của nó là $-1$ và các cặp $e^{\pm i\theta}$ có tích $1$. Vậy số các trị riêng $-1$ có cùng tính chẵn lẻ với $n - 1$, và $\det Q = (-1)^{n-1}$, trái với @eq:svar-parity. Do đó có một vectơ đơn vị $e \perp \gamma'(0)$ với $Qe = e$. Trường song song $E$ với $E(0) = e$ khép kín. Theo @lem:svar-synge, có một vòng kín ngắn hơn trong $\mathcal{C}$. Đây là một mâu thuẫn.
 :::
 
 ::: corollary cor:svar-even (Số chiều chẵn)
@@ -84,7 +84,7 @@ Trong $\mathbb{C}P^n$, các không gian con $\mathbb{C}P^a$ và $\mathbb{C}P^b$ 
 :::
 
 ::: check chk:svar-synge
-1. Chứng minh của @lem:svar-synge không còn đúng ở đâu với một đường trắc địa đóng của một xuyến phẳng?
+1. Với một đường trắc địa đóng của một xuyến phẳng, chứng minh của @lem:svar-synge hỏng ở bước nào?
 2. Ánh xạ $Q$ là gì với một đường tròn lớn của $S^n$, và với đường trắc địa đóng ngắn nhất của $\mathbb{R}P^n$?
 3. Một $M$ compact có số chiều $4$ với $K > 0$ có thể chứa hai mặt hoàn toàn trắc địa rời nhau không?
 :::

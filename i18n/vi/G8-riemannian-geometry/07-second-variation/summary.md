@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
-source: content/../../../../../private/tmp/m3w-g3a-e7f2/g8c5/i18n/vi/G8-riemannian-geometry/07-second-variation/summary.md
-source_hash: "fcebc5ac"
+source: content/G8-riemannian-geometry/07-second-variation/summary.md
+source_hash: "b9b9153a"
 translator: agent
 reviewed_by: ""
 ---

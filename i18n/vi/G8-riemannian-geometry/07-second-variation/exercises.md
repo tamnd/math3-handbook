@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
-source: content/../../../../../private/tmp/m3w-g3a-e7f2/g8c5/i18n/vi/G8-riemannian-geometry/07-second-variation/exercises.md
-source_hash: "f0bef89d"
+source: content/G8-riemannian-geometry/07-second-variation/exercises.md
+source_hash: "9c41cb61"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Cho $M$ compact, liên thông và được định hướng, có số chiều ch
 :::
 
 ::: exercise exr:svar-minimal {level=3}
-Một siêu mặt là *cực tiểu* nếu vectơ độ cong trung bình của nó bằng $0$. Cho $M$ compact và liên thông với $\operatorname{Ric}(v, v) > 0$ với $v \ne 0$. Chứng minh rằng hai siêu mặt cực tiểu compact, khác rỗng của $M$ có một điểm chung.
+Một siêu mặt là *cực tiểu* nếu vectơ độ cong trung bình của nó bằng $0$. Cho $M$ compact và liên thông, thỏa mãn $\operatorname{Ric}(v, v) > 0$ với mọi $v \ne 0$. Chứng minh rằng hai siêu mặt cực tiểu compact, khác rỗng của $M$ có một điểm chung.
 :::
 
 ::: exercise exr:svar-cpn-index {level=3}
@@ -86,7 +86,7 @@ Với một đường trắc địa đóng có chu kỳ $L$, dùng $I$ trên cá
 :::
 
 ::: exercise exr:svar-ellipsoid-index {level=2 compute=true}
-Lấy ellipsoid và điểm của @sec:svar-computing và mười hướng $\frac{2\pi i}{10}$. Với mỗi hướng, dùng phép chia đôi để tìm độ dài mà tại đó ma trận của $I$ với $200$ đoạn có giá trị riêng âm đầu tiên. So sánh nó với khoảng cách đến điểm liên hợp đầu tiên.
+Lấy ellipsoid và điểm của @sec:svar-computing và mười hướng $\frac{2\pi i}{10}$. Với mỗi hướng, dùng phép chia đôi để tìm độ dài mà tại đó ma trận của $I$ với $200$ đoạn có trị riêng âm đầu tiên. So sánh nó với khoảng cách đến điểm liên hợp đầu tiên.
 :::
 
 ::: exercise exr:svar-lean {level=2 lean=true}
