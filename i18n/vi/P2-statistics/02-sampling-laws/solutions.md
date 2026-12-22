@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:sdist-mvn
 1. $X_1 + X_2 + X_3 \sim \mathcal{N}(0, 3)$. Cặp này là $B\mathbf{X}$ với các hàng $(1, 1, 0)$ và $(1, -1, 0)$ của $B$, và $BB^{\mathsf T} = 2I_2$, nên cặp này có phân phối $\mathcal{N}_2(\mathbf{0}, 2I_2)$. Các thành phần của nó là các phần không tương quan của một vectơ chuẩn, nên chúng độc lập (@thm:sdist-mvn-independence).
 2. Không. Với $\mathbf{a} = (1, -1)^{\mathsf T}$, $\mathbf{a}^{\mathsf T}\Sigma\mathbf{a} = 1 - 4 + 1 = -2 < 0$, mà một phương sai không thể âm.
-3. $\operatorname{Cov}(X_2 - bX_1, X_1) = 3 - 4b = 0$ khi $b = \frac34$. Cặp $(X_1, X_2 - \frac34 X_1)$ là một ảnh affine của $\mathbf{X}$, nên nó có phân phối chuẩn, và không tương quan nghĩa là độc lập.
+3. $\operatorname{Cov}(X_2 - bX_1, X_1) = 3 - 4b = 0$ khi $b = \frac34$. Cặp $(X_1, X_2 - \frac34 X_1)$ là một ảnh afin của $\mathbf{X}$, nên nó có phân phối chuẩn, và không tương quan nghĩa là độc lập.
 :::
 
 ::: answer chk:sdist-orthogonal

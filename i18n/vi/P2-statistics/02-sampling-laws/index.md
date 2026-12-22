@@ -21,7 +21,7 @@ Tính độc lập này là nền tảng của các phương pháp thống kê c
 Sau chương này, bạn có thể:
 
 - tính kỳ vọng và phương sai của $\overline{X}$ và $S^2$ với mọi phân phối, và phân biệt một thống kê với một tham số;
-- làm việc với phân phối chuẩn nhiều chiều: ảnh qua ánh xạ affine, mật độ, tính độc lập của các khối không tương quan, các phép quay;
+- làm việc với phân phối chuẩn nhiều chiều: ảnh qua ánh xạ afin, mật độ, tính độc lập của các khối không tương quan, các phép quay;
 - chứng minh rằng bình phương độ dài của hình chiếu một vectơ chuẩn tắc có phân phối khi bình phương, và rằng $\overline{X}$ và $S^2$ của một mẫu chuẩn là độc lập;
 - dẫn ra các phân phối $t$ và $F$ và tính các điểm của chúng bằng Go;
 - dùng định lý Slutsky và phương pháp delta cho các mẫu lớn.
