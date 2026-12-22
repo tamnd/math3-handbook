@@ -2,6 +2,6 @@
 'start': 'xuất phát'
 'end': 'kết thúc'
 '(a)~$n = 3$: 7 pivots, 8 vertices': '(a)~$n = 3$: 7 phép xoay, 8 đỉnh'
-'(b)~pivots, logarithmic scale': '(b)~số phép xoay, thang logarit'
+'(b)~pivots, logarithmic scale': '(b)~số phép xoay, thang lôgarit'
 'Bland': 'Bland'
 'Dantzig': 'Dantzig'

@@ -72,7 +72,7 @@ $$ 1 - x_{k+1} = (1 - x_k)^2 $$
 một cách chính xác. Từ $x_0 = 0.5$ các điểm lặp là $0.75$, $0.9375$, $0.99609375$, $0.9999847412109375$, và sai số $1 - x_k$ là $0.5^{2^k}$ (`TestXMinusLog`). @fig:qnwt-quadratic vẽ sai số này.
 
 ::: figure fig:qnwt-quadratic {fig=c4-qnwt-quadratic width=0.8}
-Sai số $1 - x_k$ trên thang logarit với $f(x) = x - \log x$ từ $x_0 = 0.5$. Với phương pháp Newton, $\log_{10} (1 - x_k)$ là $-0.6$, $-1.2$, $-2.4$, $-4.8$, $-9.6$ tại $k = 1, \dots, 5$. Phương pháp hạ gradient với bước $\frac14 = 1/L$, trong đó $L = 4$ chặn $f''$ trên $[0.5, \infty)$, nhân sai số với một hệ số gần $\frac34$ mỗi bước và vẫn ở mức $0.0076$ tại $k = 12$.
+Sai số $1 - x_k$ trên thang lôgarit với $f(x) = x - \log x$ từ $x_0 = 0.5$. Với phương pháp Newton, $\log_{10} (1 - x_k)$ là $-0.6$, $-1.2$, $-2.4$, $-4.8$, $-9.6$ tại $k = 1, \dots, 5$. Phương pháp hạ gradient với bước $\frac14 = 1/L$, trong đó $L = 4$ chặn $f''$ trên $[0.5, \infty)$, nhân sai số với một hệ số gần $\frac34$ mỗi bước và vẫn ở mức $0.0076$ tại $k = 12$.
 :::
 
 Định lý này thận trọng. Ở đây $\mu = f''(1) = 1$ và $L = \max \lvert f''' \rvert = 2/(1 - r)^3$ trên $[1 - r, 1 + r]$, nên $r = \mu/(2L)$ cho $r \approx 0.152$. Nhưng công thức chính xác cho thấy sự hội tụ từ mọi $x_0 \in (0, 2)$.

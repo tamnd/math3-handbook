@@ -66,7 +66,7 @@ $$ x_k - x^* = \sum_{i=1}^n (1 - t\lambda_i)^k c_i v_i . $$
 1. Đặt $t_0 = 2/(\mu + L)$. Với $0 < t \le t_0$ ta có $t \le 1/\mu$, và $1 - t\mu \ge 1 - tL$ và $1 - t\mu \ge tL - 1$. Vậy $q(t) = 1 - t\mu$, một hàm giảm. Với $t \ge t_0$, cùng các phép so sánh cho $q(t) = tL - 1$, một hàm tăng. Vậy $q$ nhỏ nhất tại $t_0$, với $q(t_0) = 1 - 2\mu/(\mu + L) = (L - \mu)/(L + \mu) = (\kappa - 1)/(\kappa + 1)$.
 2. Với các ký hiệu của @exr:gdes-quadratic-steps và $q = q(t_0)$, @prop:itm-quadratic cho
 $$ f(x_k) - f^* = \frac12 \sum_i \lambda_i c_i^2 (1 - t_0 \lambda_i)^{2k} \le q^{2k} \cdot \frac12 \sum_i \lambda_i c_i^2 = q^{2k} \bigl( f(x_0) - f^* \bigr) . $$
-3. Với dung sai $\varepsilon$, các số bước khoảng $\log(1/\varepsilon) / \bigl( -2 \log(1 - 1/\kappa) \bigr)$ và $\log(1/\varepsilon) / \bigl( 2 \log \frac{\kappa + 1}{\kappa - 1} \bigr)$. Khi $\kappa \to \infty$, $-\log(1 - 1/\kappa) \sim 1/\kappa$ và $\log \frac{\kappa + 1}{\kappa - 1} \sim 2/\kappa$, nên tỉ số tiến tới $2$. Với $\kappa = 10$, tỉ số của các logarit là $\log(11/9) / \log(10/9) \approx 1.90$, gần với $52/28 \approx 1.86$.
+3. Với dung sai $\varepsilon$, các số bước khoảng $\log(1/\varepsilon) / \bigl( -2 \log(1 - 1/\kappa) \bigr)$ và $\log(1/\varepsilon) / \bigl( 2 \log \frac{\kappa + 1}{\kappa - 1} \bigr)$. Khi $\kappa \to \infty$, $-\log(1 - 1/\kappa) \sim 1/\kappa$ và $\log \frac{\kappa + 1}{\kappa - 1} \sim 2/\kappa$, nên tỉ số tiến tới $2$. Với $\kappa = 10$, tỉ số của các lôgarit là $\log(11/9) / \log(10/9) \approx 1.90$, gần với $52/28 \approx 1.86$.
 :::
 
 ::: solution exr:gdes-exact-worst
@@ -144,7 +144,7 @@ Với $x > 0$, theo bất đẳng thức giữa các trung bình, $g(x) \ge 2\sq
 :::
 
 ::: solution exr:gdes-step-counts
-Từ $(1, 1)$, $f(x_0) - f^* = (1 + \kappa)/2$. Với cỡ bước $1/L$, bước đầu tiên xóa $y$, và $f(x_k) = \frac12 (1 - 1/\kappa)^{2k}$. Với cỡ bước $2/(\mu + L)$, cả hai tọa độ được nhân với $\pm q$ với $q = (\kappa - 1)/(\kappa + 1)$, và $f(x_k) = q^{2k} (1 + \kappa)/2$. Số bước để $f < 10^{-6}$, và cận $\kappa \log \bigl( (f(x_0) - f^*)/\varepsilon \bigr)$ với logarit tự nhiên:
+Từ $(1, 1)$, $f(x_0) - f^* = (1 + \kappa)/2$. Với cỡ bước $1/L$, bước đầu tiên xóa $y$, và $f(x_k) = \frac12 (1 - 1/\kappa)^{2k}$. Với cỡ bước $2/(\mu + L)$, cả hai tọa độ được nhân với $\pm q$ với $q = (\kappa - 1)/(\kappa + 1)$, và $f(x_k) = q^{2k} (1 + \kappa)/2$. Số bước để $f < 10^{-6}$, và cận $\kappa \log \bigl( (f(x_0) - f^*)/\varepsilon \bigr)$ với lôgarit tự nhiên:
 
 | $\kappa$ | cỡ bước $1/L$ | cỡ bước $2/(\mu + L)$ | cận |
 | --- | --- | --- | --- |

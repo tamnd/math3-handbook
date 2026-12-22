@@ -28,9 +28,9 @@ Một không gian có hạch tái sinh là một **không gian Hilbert hạch t�
 
 Với hạch tuyến tính $\langle x, y \rangle$ trên $\mathbb{R}^p$, không gian này là tập các hàm tuyến tính $f_w(x) = \langle w, x \rangle$ với $\langle f_w, f_v \rangle_{\mathcal{H}} = \langle w, v \rangle$. Nó đầy đủ vì $\mathbb{R}^p$ đầy đủ, nó chứa $k(\cdot, x) = f_x$, và $\langle f_w, f_x \rangle_{\mathcal{H}} = \langle w, x \rangle = f_w(x)$. Vậy chuẩn của một hàm tuyến tính là độ dài của vectơ trọng số của nó, chính là đại lượng mà máy vectơ hỗ trợ của C4 cực tiểu hóa.
 
-## Phép định giá là liên tục
+## Phép lấy giá trị là liên tục
 
-::: proposition prop:krn-evaluation (Phép định giá bị chặn bởi chuẩn)
+::: proposition prop:krn-evaluation (Phép lấy giá trị bị chặn bởi chuẩn)
 Cho $\mathcal{H}$ là một RKHS với hạch $k$. Với mọi $f \in \mathcal{H}$ và $x, y \in \mathcal{X}$,
 $$ |f(x)| \le \lVert f \rVert_{\mathcal{H}} \sqrt{k(x, x)} , \qquad |f(x) - f(y)| \le \lVert f \rVert_{\mathcal{H}} \sqrt{k(x, x) + k(y, y) - 2 k(x, y)} . $$
 Do đó nếu $\lVert f_m - f \rVert_{\mathcal{H}} \to 0$ thì $f_m(x) \to f(x)$ tại mỗi $x$, và hội tụ đều trên mỗi tập mà trên đó $k(x, x)$ bị chặn.
@@ -90,7 +90,7 @@ Mercer chứng minh định lý này năm 1909 [@mercer1909]. Nó cho ánh xạ 
 
 N6 gọi một không gian tích trong đầy đủ là một không gian Hilbert và chứng minh hai sự kiện về nó mà mục này đã dùng trong các trường hợp đặc biệt. Mỗi không gian con đóng có một phép chiếu trực giao, đó là lập luận bằng đẳng thức hình bình hành trong phần tính duy nhất ở trên. Và mỗi phiếm hàm tuyến tính liên tục $\ell$ có dạng $\ell(f) = \langle f, g \rangle$ với một $g$ duy nhất, theo định lý biểu diễn Riesz.
 
-Với các sự kiện này có một định nghĩa ngắn hơn. Một RKHS là một không gian Hilbert gồm các hàm trên $\mathcal{X}$ trong đó mỗi phép định giá $f \mapsto f(x)$ là liên tục. Khi đó định lý Riesz cho hàm $k(\cdot, x)$ biểu diễn phép định giá tại $x$, và tính chất tái sinh là phương trình định nghĩa của nó. @prop:krn-evaluation là chiều ngược lại.
+Với các sự kiện này có một định nghĩa ngắn hơn. Một RKHS là một không gian Hilbert gồm các hàm trên $\mathcal{X}$ trong đó mỗi phép lấy giá trị $f \mapsto f(x)$ là liên tục. Khi đó định lý Riesz cho hàm $k(\cdot, x)$ biểu diễn phép lấy giá trị tại $x$, và tính chất tái sinh là phương trình định nghĩa của nó. @prop:krn-evaluation là chiều ngược lại.
 
 ::: check chk:krn-rkhs
 1. Trong không gian các hàm tuyến tính của hạch tuyến tính, hãy tìm $\lVert f \rVert_{\mathcal{H}}$ với $f(x) = 3 x_1 - 4 x_2$ trên $\mathbb{R}^2$, và kiểm tra @prop:krn-evaluation tại $x = (1, 1)$.

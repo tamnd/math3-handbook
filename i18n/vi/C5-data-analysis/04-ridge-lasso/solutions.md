@@ -85,7 +85,7 @@ Cho $X^{\mathsf T} X = W M W^{\mathsf T}$ với $W$ trực giao và $M = \operat
 :::
 
 ::: solution exr:rgl-prior-lasso
-Logarit của mật độ hậu nghiệm, sai khác một hằng số, là
+Lôgarit của mật độ hậu nghiệm, sai khác một hằng số, là
 $$ -\frac{1}{2\sigma^2} \lVert y - Xb \rVert^2 - \frac{1}{\tau} \lVert b \rVert_1 = -\frac{n}{\sigma^2} \Big( \frac{1}{2n} \lVert y - Xb \rVert^2 + \frac{\sigma^2}{n\tau} \lVert b \rVert_1 \Big) . $$
 Mốt cực đại hóa biểu thức này, nên nó cực tiểu hóa @eq:rgl-lasso với $\lambda = \sigma^2/(n\tau)$. Trong mô hình có một hệ số, mốt là $S_\lambda(y)$ với $\lambda = \sigma^2/\tau$, và nó bằng 0 khi $\lvert y \rvert \le \sigma^2/\tau$. Mật độ hậu nghiệm $\pi(b)$ dương khắp nơi. Với $y > 0$ và $b > 0$, $\pi(b)/\pi(-b) = e^{2yb/\sigma^2} > 1$. Vậy khối lượng xác suất ở phía dương lấn át khối lượng ở phía âm, và trung bình là dương. Trường hợp $y < 0$ là ảnh đối xứng. Trung bình lấy trung bình trên toàn bộ phân phối hậu nghiệm và không có lý do gì để bằng đúng 0.
 :::

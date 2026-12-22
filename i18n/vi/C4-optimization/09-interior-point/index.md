@@ -14,7 +14,7 @@ Hai con đường tới đỉnh tối ưu $(1, 2)$ của bài toán khẩu phầ
 
 Ý tưởng là thay một ràng buộc cứng bằng một ràng buộc mềm. Một hàm phạt tính một cái giá cho mỗi lần vi phạm một ràng buộc, còn một hàm chắn tính một cái giá cho việc đến gần biên. Cả hai biến một bài toán có ràng buộc thành một họ các bài toán trơn không có ràng buộc, và phương pháp Newton của Chương 8 giải các bài toán này. Khi một tham số tăng, nghiệm của các bài toán trơn dịch chuyển về nghiệm của bài toán có ràng buộc, dọc theo một đường cong. Nghệ thuật là bám theo đường cong này với ít bước Newton.
 
-@sec:ipm-penalty cộng bình phương độ vi phạm các ràng buộc vào hàm mục tiêu. @sec:ipm-augmented thêm một số hạng nhân tử, nhờ đó không cần một tham số phạt lớn. @sec:ipm-barrier thay các bất đẳng thức bằng một hàm chắn logarit và định nghĩa đường trung tâm, mà mỗi điểm của nó mang theo một chứng chỉ cho khe của chính nó. @sec:ipm-self-concordance đưa ra lớp hàm mà với chúng phương pháp Newton trên một hàm chắn có một cận cho số bước không phụ thuộc vào hệ tọa độ. @sec:ipm-path-following bám theo đường trung tâm của một quy hoạch tuyến tính với số bước tăng như $\sqrt n$. @sec:ipm-primal-dual biến điều này thành phương pháp thực hành của Mehrotra. @sec:ipm-conic mở rộng các phương pháp cho nón bậc hai và cho quy hoạch nửa xác định. Mục Liên hệ ở cuối chương xét hệ tuyến tính của mỗi bước, mà C3 giải.
+@sec:ipm-penalty cộng bình phương độ vi phạm các ràng buộc vào hàm mục tiêu. @sec:ipm-augmented thêm một số hạng nhân tử, nhờ đó không cần một tham số phạt lớn. @sec:ipm-barrier thay các bất đẳng thức bằng một hàm chắn lôgarit và định nghĩa đường trung tâm, mà mỗi điểm của nó mang theo một chứng chỉ cho khe của chính nó. @sec:ipm-self-concordance đưa ra lớp hàm mà với chúng phương pháp Newton trên một hàm chắn có một cận cho số bước không phụ thuộc vào hệ tọa độ. @sec:ipm-path-following bám theo đường trung tâm của một quy hoạch tuyến tính với số bước tăng như $\sqrt n$. @sec:ipm-primal-dual biến điều này thành phương pháp thực hành của Mehrotra. @sec:ipm-conic mở rộng các phương pháp cho nón bậc hai và cho quy hoạch nửa xác định. Mục Liên hệ ở cuối chương xét hệ tuyến tính của mỗi bước, mà C3 giải.
 
 Các chương trình nằm trong `examples/C4/interior/` và dùng lại `examples/C4/newton/` từ Chương 8 và `examples/C4/simplex/` từ Chương 5. Mỗi hình được vẽ bởi một chương trình trong `figs/C4/`, chương trình này kiểm tra các con số của hình.
 
@@ -23,7 +23,7 @@ Các chương trình nằm trong `examples/C4/interior/` và dùng lại `exampl
 Sau chương này bạn có thể:
 
 - giải một bài toán có ràng buộc đẳng thức bằng phương pháp phạt bậc hai và bằng phương pháp nhân tử, và giải thích vì sao phương pháp thứ hai không cần tham số phạt lớn;
-- viết hàm chắn logarit của một tập bất đẳng thức, tính các điểm của đường trung tâm, và chặn khe của mỗi điểm bởi $m/t$;
+- viết hàm chắn lôgarit của một tập bất đẳng thức, tính các điểm của đường trung tâm, và chặn khe của mỗi điểm bởi $m/t$;
 - kiểm tra một hàm có tự tương hợp hay không, và dùng tính chất này để chặn số bước Newton của mỗi lần định tâm;
 - phát biểu và chứng minh cận $O(\sqrt n \log(\mu_0/\varepsilon))$ của phương pháp bước ngắn cho quy hoạch tuyến tính;
 - chạy phương pháp dự báo-hiệu chỉnh của Mehrotra, kể cả từ một điểm không chấp nhận được;

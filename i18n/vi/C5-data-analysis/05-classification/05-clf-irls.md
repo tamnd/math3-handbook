@@ -75,7 +75,7 @@ Trên 10 số đo trung bình của 400 khối u huấn luyện, IRLS bắt đ�
 Phương pháp tăng theo gradient không cần ma trận Hesse. Vì $X^T W X \preceq \frac14 X^T X$, bước $4 / \lambda_{\max}(X^T X)$ là an toàn. Sai số $\ell(\hat\beta) - \ell$ của nó vẫn là 23.0 sau 10 bước, 5.81 sau 100 bước và 0.090 sau 100000 bước. Bán kính, chu vi và diện tích gần như cộng tuyến làm ma trận Hesse có điều kiện xấu, và các bước gradient bò chậm chạp theo hướng phẳng của nó. @fig:clf-newton so sánh hai phương pháp.
 
 ::: figure fig:clf-newton {fig=c5-clf-newton width=0.95}
-Sai số $\ell(\hat\beta) - \ell$ sau $s$ bước theo $s + 1$, cả hai trên thang logarit, cho 10 số đo trung bình của các khối u huấn luyện. IRLS (các chấm đặc) giảm từ 223 xuống dưới $10^{-9}$ trong 8 bước. Phương pháp tăng theo gradient (đường liền) vẫn ở mức 0.090 sau 100000 bước.
+Sai số $\ell(\hat\beta) - \ell$ sau $s$ bước theo $s + 1$, cả hai trên thang lôgarit, cho 10 số đo trung bình của các khối u huấn luyện. IRLS (các chấm đặc) giảm từ 223 xuống dưới $10^{-9}$ trong 8 bước. Phương pháp tăng theo gradient (đường liền) vẫn ở mức 0.090 sau 100000 bước.
 :::
 
 ## Bước đầu tiên

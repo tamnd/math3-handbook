@@ -34,7 +34,7 @@ tham số tự do: $k - 1$ trọng số, $k$ trung bình và $k$ ma trận đố
 
 Cho một mẫu $x_1, \dots, x_n$, hàm log hợp lý là
 $$ \ell(\theta) = \sum_{i=1}^{n} \log \sum_{j=1}^{k} \pi_j \, f(x_i; \mu_j, \Sigma_j) . $$ {#eq:gmm-loglik}
-Logarit của một tổng không tách ra được, và các phương trình điểm tới hạn ràng buộc mọi tham số với nhau, không có nghiệm dạng đóng.
+Lôgarit của một tổng không tách ra được, và các phương trình điểm tới hạn ràng buộc mọi tham số với nhau, không có nghiệm dạng đóng.
 
 ## Hoán đổi nhãn
 
@@ -69,7 +69,7 @@ Với phần 1, cố định một $\mu_1$ bất kỳ và một $\Sigma_1$ xác 
 $$ f(x_1; \theta) \ge \tfrac12 \, (2\pi s^2)^{-p/2} . $$
 Vì vậy $\ell(\theta) \ge c - p \log s$, trong đó $c$ không phụ thuộc vào $s$. Khi $s \to 0$, vế phải tiến tới $+\infty$.
 
-Với phần 2, cho $\Sigma$ có mọi trị riêng đều ít nhất là $\varepsilon$. Khi đó $\det \Sigma \ge \varepsilon^p$, vì định thức là tích của các trị riêng, và số mũ trong @eq:gmm-density nhiều nhất là 0, vì $\Sigma^{-1}$ xác định dương. Vì vậy $f(x; \mu, \Sigma) \le (2\pi\varepsilon)^{-p/2}$. Mật độ hỗn hợp là một trung bình của các giá trị như vậy với các trọng số $\pi_j$, nên nó có cùng cận đó. Lấy logarit và cộng trên $n$ điểm.
+Với phần 2, cho $\Sigma$ có mọi trị riêng đều ít nhất là $\varepsilon$. Khi đó $\det \Sigma \ge \varepsilon^p$, vì định thức là tích của các trị riêng, và số mũ trong @eq:gmm-density nhiều nhất là 0, vì $\Sigma^{-1}$ xác định dương. Vì vậy $f(x; \mu, \Sigma) \le (2\pi\varepsilon)^{-p/2}$. Mật độ hỗn hợp là một trung bình của các giá trị như vậy với các trọng số $\pi_j$, nên nó có cùng cận đó. Lấy lôgarit và cộng trên $n$ điểm.
 :::
 
 ::: lean thm:gmm-unbounded
@@ -78,7 +78,7 @@ Với phần 2, cho $\Sigma$ có mọi trị riêng đều ít nhất là $\vare
 @fig:gmm-unbounded cho thấy phần 1 trên các thời gian chờ. Thời gian chờ đầu tiên là 80 phút, và 13 thời gian chờ đúng bằng 80, vì các thời gian chờ được ghi theo số phút nguyên. Mỗi điểm trong 13 điểm đó được thêm $-\log s$, nên đường cong tăng $13 \log 10 \approx 29.93$ cho mỗi lần $s$ giảm 10 lần.
 
 ::: figure fig:gmm-unbounded {fig=c5-gmm-unbounded width=0.85}
-Hàm log hợp lý của các thời gian chờ cho hỗn hợp $\frac12 \mathcal{N}(72.31, 13.87^2) + \frac12 \mathcal{N}(80, s^2)$ theo $s$ trên thang logarit. Nó nhỏ nhất, bằng $-1362.98$, gần $s = 0.26$, và sau đó tăng không bị chặn khi $s \to 0$. Đường nét đứt là log hợp lý $-1157.54$ của phép khớp ở @sec:gmm-opening, và đường cong vượt qua nó tại $s = 3.3 \cdot 10^{-8}$.
+Hàm log hợp lý của các thời gian chờ cho hỗn hợp $\frac12 \mathcal{N}(72.31, 13.87^2) + \frac12 \mathcal{N}(80, s^2)$ theo $s$ trên thang lôgarit. Nó nhỏ nhất, bằng $-1362.98$, gần $s = 0.26$, và sau đó tăng không bị chặn khi $s \to 0$. Đường nét đứt là log hợp lý $-1157.54$ của phép khớp ở @sec:gmm-opening, và đường cong vượt qua nó tại $s = 3.3 \cdot 10^{-8}$.
 :::
 
 Một gai nhọn trên một điểm là một mô hình tồi cho dữ liệu đã làm tròn đến số phút nguyên. Ta có thể chặn dưới các trị riêng, như trong phần 2, thêm một tiên nghiệm phạt các phương sai nhỏ, hoặc khởi động EM ở xa các gai nhọn. Chương này làm cách thứ nhất và cách thứ ba. Mọi phép khớp đều đặt một ngưỡng sàn $\varepsilon = 10^{-6}$ lên các trị riêng. Trong các phép khớp mà chương này giữ lại, ngưỡng này không có hiệu lực. @exr:gmm-waits-bic cho thấy một phép khớp mà ở đó ngưỡng có hiệu lực, và @sec:gmm-convergence loại bỏ các phép khớp như vậy.

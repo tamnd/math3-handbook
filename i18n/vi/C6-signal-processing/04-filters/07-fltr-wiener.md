@@ -103,7 +103,7 @@ $$ \hat h(\omega) = \frac{0.19}{2 - 1.8 \cos \omega} , \qquad h[k] = 0.217945 \c
 :::
 
 ::: figure fig:fltr-wiener {fig=c6-fltr-wiener width=1}
-(a) 150 mẫu của bản ghi có nhiễu và tín hiệu (đường mảnh sẫm màu). (b) Đầu ra của bộ lọc với 21 hệ số và tín hiệu. (c) Các mật độ của tín hiệu và của nhiễu, và đáp ứng của bộ lọc với mọi hệ số, trên thang logarit.
+(a) 150 mẫu của bản ghi có nhiễu và tín hiệu (đường mảnh sẫm màu). (b) Đầu ra của bộ lọc với 21 hệ số và tín hiệu. (c) Các mật độ của tín hiệu và của nhiễu, và đáp ứng của bộ lọc với mọi hệ số, trên thang lôgarit.
 :::
 
 Với một bộ lọc nhân quả dùng mọi mẫu trong quá khứ, các tần số không còn tách rời nhau. Wiener đã giải bài toán này bằng cách phân tích phổ thành thừa số. Chương 5 phân tích thành thừa số một phổ có hữu hạn hiệp phương sai.

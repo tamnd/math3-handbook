@@ -77,7 +77,7 @@ $$ O \Big( \frac{L \big( f(x_0) - f_{\inf} \big)}{\varepsilon^2} \log^4 \Big( \f
 bước.
 :::
 
-Sai khác một thừa số logarit, đây là số bước của @thm:ncvx-gd-stationary, vốn chỉ hứa hẹn một gradient nhỏ, và số chiều chỉ xuất hiện qua thừa số logarit.
+Sai khác một thừa số lôgarit, đây là số bước của @thm:ncvx-gd-stationary, vốn chỉ hứa hẹn một gradient nhỏ, và số chiều chỉ xuất hiện qua thừa số lôgarit.
 
 ## Phương pháp Newton đi đến điểm yên ngựa
 

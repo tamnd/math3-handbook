@@ -69,7 +69,7 @@ $$ (1 - \varepsilon) \lVert x_i - x_j \rVert^2 \le \lVert f(x_i) - f(x_j) \rVert
 Trong @fig:jll-opening, với $k = 10$, 2000 tỉ số trải từ 0.071 đến 3.201. @fig:jll-distortion dùng tất cả 1613706 cặp và bốn mươi giá trị của $k$.
 
 ::: figure fig:jll-distortion {fig=c5-jll-distortion width=1}
-Độ méo của các ảnh bitmap trên tất cả 1613706 cặp theo $k$, trên thang logarit. Các đường dùng $k$ hàng đầu tiên của một ma trận Gauss (nét liền, hạt giống 10) và của một ma trận dấu (nét gạch chấm, hạt giống 11). Đường cong nét đứt là $\varepsilon$ của @thm:jll-lemma cho $k$ hàng. Đường chấm đánh dấu độ méo 0.5, và đường thẳng đứng đánh dấu $k = 360$.
+Độ méo của các ảnh bitmap trên tất cả 1613706 cặp theo $k$, trên thang lôgarit. Các đường dùng $k$ hàng đầu tiên của một ma trận Gauss (nét liền, hạt giống 10) và của một ma trận dấu (nét gạch chấm, hạt giống 11). Đường cong nét đứt là $\varepsilon$ của @thm:jll-lemma cho $k$ hàng. Đường chấm đánh dấu độ méo 0.5, và đường thẳng đứng đánh dấu $k = 360$.
 :::
 
 Tại $k = 10$, độ méo Gauss là 2.729. Tại $k = 360$, mọi tỉ số nằm giữa 0.677 và 1.388, nên độ méo là 0.388, và ma trận dấu cho 0.360. @sec:jll-lemma cho thấy 360 hàng cho độ méo 0.5 với một xác suất dương. Cả hai lần rút đều nằm dưới đường cong nét đứt của bổ đề.

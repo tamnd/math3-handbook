@@ -41,7 +41,7 @@ Gộp lại, $\frac12 f'(x)^2 \ge x^2/8 \ge f(x)/32$.
 Hằng số $\frac{1}{32}$ an toàn nhưng nhỏ. @fig:ncvx-pl vẽ tỉ số $f'(x)^2/(2f(x))$, mà giá trị nhỏ nhất của nó là hằng số tốt nhất. Giá trị đó xấp xỉ $0.1755$, tại $x = \pm 2.2017$, chính là giá trị mà @exr:gdes-pl-nonconvex đã tìm bằng tính toán số.
 
 ::: figure fig:ncvx-pl {fig=c4-ncvx-pl width=1}
-Một hàm không lồi thỏa bất đẳng thức PL. (a) Đồ thị của $f(x) = x^2 + 3 \sin^2 x$ trên $[-4, 4]$. Hàm $f''(x) = 2 + 6 \cos 2x$ âm gần $\pm \pi/2$, nơi đồ thị cong xuống, nhưng $0$ là điểm tới hạn duy nhất. (b) Tỉ số $f'(x)^2/(2f(x))$ trên trục logarit. Nó dần tới $8$ tại $0$ và có giá trị nhỏ nhất $0.1755$ tại $x = \pm 2.2017$. Bất đẳng thức PL với hằng số $\mu$ đúng khi và chỉ khi tỉ số này luôn ở trên $\mu$. Đường nét đứt là hằng số $\frac{1}{32}$ của @prop:ncvx-pl-example.
+Một hàm không lồi thỏa bất đẳng thức PL. (a) Đồ thị của $f(x) = x^2 + 3 \sin^2 x$ trên $[-4, 4]$. Hàm $f''(x) = 2 + 6 \cos 2x$ âm gần $\pm \pi/2$, nơi đồ thị cong xuống, nhưng $0$ là điểm tới hạn duy nhất. (b) Tỉ số $f'(x)^2/(2f(x))$ trên trục lôgarit. Nó dần tới $8$ tại $0$ và có giá trị nhỏ nhất $0.1755$ tại $x = \pm 2.2017$. Bất đẳng thức PL với hằng số $\mu$ đúng khi và chỉ khi tỉ số này luôn ở trên $\mu$. Đường nét đứt là hằng số $\frac{1}{32}$ của @prop:ncvx-pl-example.
 :::
 
 ## Tốc độ tuyến tính

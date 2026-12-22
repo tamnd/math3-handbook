@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Một tập là lồi khi nó chứa đoạn thẳng nối hai điểm bất kỳ của nó, và khi đó nó chứa mọi tổ hợp lồi của các điểm của nó (@def:cvxs-convex-combination, @lem:cvxs-combinations). Giao, ảnh và tạo ảnh afin, tổng và tích giữ tính lồi (@prop:cvxs-operations).
+- Một tập là lồi khi nó chứa đoạn thẳng nối hai điểm bất kỳ của nó, và khi đó nó chứa mọi tổ hợp lồi của các điểm của nó (@def:cvxs-convex-combination, @lem:cvxs-combinations). Giao, ảnh và nghịch ảnh afin, tổng và tích giữ tính lồi (@prop:cvxs-operations).
 - Bao lồi là tập mọi tổ hợp lồi, và trong $\mathbb{R}^n$ các tổ hợp của $n + 1$ điểm là đủ (@def:cvxs-convex-hull, @prop:cvxs-hull-combinations, @thm:cvxs-caratheodory). Bao của một tập compact là compact (@prop:cvxs-hull-compact). Một tập lồi khác rỗng có phần trong tương đối khác rỗng trong bao afin của nó (@def:cvxs-affine-hull, @def:cvxs-relative-interior).
 - Một nón hữu hạn sinh là đóng, và các điểm của nó là tổ hợp của các phần tử sinh độc lập tuyến tính (@lem:cvxs-caratheodory-cone, @prop:cvxs-cone-closed). Nón đối ngẫu $K^*$ gom các vectơ có tích trong không âm với $K$; góc tọa độ không âm, nón bậc hai và nón nửa xác định dương là tự đối ngẫu (@def:cvxs-dual-cone, @prop:cvxs-self-dual).
 - Mỗi điểm có đúng một điểm gần nhất $P_C(y)$ trong một tập lồi đóng khác rỗng, được đặc trưng bởi góc tù $\langle y - P_C(y), z - P_C(y) \rangle \le 0$, và $P_C$ không giãn (@thm:cvxs-projection, @prop:cvxs-nonexpansive). Các phép chiếu lên một hộp, một quả cầu, một nửa không gian và một tập afin có công thức, và phép chiếu lên đơn hình là một ngưỡng tìm được bằng sắp xếp (@prop:cvxs-simplex-projection, @alg:cvxs-project-simplex).

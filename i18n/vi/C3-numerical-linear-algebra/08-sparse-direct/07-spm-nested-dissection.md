@@ -96,7 +96,7 @@ Vậy chia cắt lồng nhau cho $O(n \log n)$ phần tử khác không và $O(n
 Với $k = 255$, số đếm là $4.4 (k + 1)^{2} \log_2 (k + 1)$ và khối lượng công việc là $17.4 (k + 1)^{3}$. Thứ tự tự nhiên có số phần tử khác không gấp 7.2 lần và khối lượng công việc gấp hơn 14 lần. @fig:spm-fill-growth vẽ hai số đếm này.
 
 ::: figure fig:spm-fill-growth {fig=c3-spm-fill-growth width=0.85}
-Số phần tử khác không của $L$ cho lưới $k \times k$, $k = 3, 7, \dots, 255$, trên các thang logarit. Thứ tự tự nhiên cho đúng $k^{3} + k - 1$, một đường thẳng có hệ số góc 3. Chia cắt lồng nhau nằm dưới cận nét đứt $8 (k + 1)^{2} \log_2 (k + 1)$, với hệ số góc gần 2. Tỉ số của hai số đếm tăng từ 1.1 tại $k = 3$ tới 7.2 tại $k = 255$.
+Số phần tử khác không của $L$ cho lưới $k \times k$, $k = 3, 7, \dots, 255$, trên các thang lôgarit. Thứ tự tự nhiên cho đúng $k^{3} + k - 1$, một đường thẳng có hệ số góc 3. Chia cắt lồng nhau nằm dưới cận nét đứt $8 (k + 1)^{2} \log_2 (k + 1)$, với hệ số góc gần 2. Tỉ số của hai số đếm tăng từ 1.1 tại $k = 3$ tới 7.2 tại $k = 255$.
 :::
 
 Về khối lượng công việc, không thứ tự nào khác làm tốt hơn.

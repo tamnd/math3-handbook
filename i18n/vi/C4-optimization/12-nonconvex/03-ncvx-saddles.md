@@ -64,7 +64,7 @@ Phương pháp hạ gradient với bước $\frac18$ gần điểm yên ngựa c
 Một điểm xuất phát gần đa tạp ổn định vẫn thoát ra, nhưng muộn. Gần điểm yên ngựa, $y$ tăng khoảng $\frac98$ lần mỗi bước, nên từ $y_0 = \delta$ các điểm lặp cần khoảng $\log(1/(2\delta))/\log(9/8)$ bước để đạt $\lvert y \rvert = \frac12$. Từ $(1, \delta)$, số điểm lặp nằm trong khoảng cách $\frac12$ quanh điểm yên ngựa là $9, 29, 48, \dots, 224$ với $\delta = 10^{-1}, 10^{-2}, \dots, 10^{-12}$ (`TestSlowEscape`). Mỗi lần $\delta$ nhỏ đi $10$ lần tốn thêm khoảng $19.5$ bước, như @fig:ncvx-slow-escape cho thấy.
 
 ::: figure fig:ncvx-slow-escape {fig=c4-ncvx-slow-escape width=0.8}
-Số điểm lặp của phương pháp hạ gradient với bước $\frac18$ nằm trong khoảng cách $\frac12$ quanh điểm yên ngựa của @eq:ncvx-saddle, từ $(1, \delta)$, theo $\delta = 10^{-1}, \dots, 10^{-12}$ trên trục logarit. Các chấm là các số đếm $9, 29, 48, \dots, 224$. Đường thẳng là $\log(1/(2\delta))/\log(\frac98)$, với hệ số góc $19.55$ cho mỗi lần $\delta$ thay đổi $10$ lần. Thời gian ở gần một điểm yên ngựa tăng như $\log(1/\delta)$.
+Số điểm lặp của phương pháp hạ gradient với bước $\frac18$ nằm trong khoảng cách $\frac12$ quanh điểm yên ngựa của @eq:ncvx-saddle, từ $(1, \delta)$, theo $\delta = 10^{-1}, \dots, 10^{-12}$ trên trục lôgarit. Các chấm là các số đếm $9, 29, 48, \dots, 224$. Đường thẳng là $\log(1/(2\delta))/\log(\frac98)$, với hệ số góc $19.55$ cho mỗi lần $\delta$ thay đổi $10$ lần. Thời gian ở gần một điểm yên ngựa tăng như $\log(1/\delta)$.
 :::
 
 Hằng số là $1/\log(1 + t \lvert \lambda_{\min} \rvert)$, lớn khi độ cong âm yếu, và một đường đi có thể đi qua nhiều điểm yên ngựa liên tiếp.

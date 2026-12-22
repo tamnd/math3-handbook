@@ -28,7 +28,7 @@ Mỗi lần rút trong $n$ lần rút bỏ qua hàng $i$ với xác suất $1 - 
 Xác suất này bằng 0.75 với $n = 2$, 0.651 với $n = 10$ và 0.632 với $n = 1000$ (@fig:msel-bootstrap). Phép kiểm thử `TestBootstrap` rút 1000 mẫu cỡ 1000 với hạt giống 1 và thấy tỉ lệ trung bình của các hàng phân biệt nằm trong phạm vi 0.01 quanh 0.632. Vậy khoảng 63 phần trăm các hàng trong ước lượng đơn thuần là những hàng mà mô hình khớp đã thấy.
 
 ::: figure fig:msel-bootstrap {fig=c5-msel-bootstrap width=0.85}
-Xác suất $1 - (1 - 1/n)^n$ để một hàng cho trước xuất hiện trong một mẫu bootstrap cỡ $n$, theo $n$ từ 1 đến 1000 trên một thang logarit. Nó giảm từ 1 tại $n = 1$ về phía giới hạn chấm chấm $1 - 1/e = 0.632$.
+Xác suất $1 - (1 - 1/n)^n$ để một hàng cho trước xuất hiện trong một mẫu bootstrap cỡ $n$, theo $n$ từ 1 đến 1000 trên một thang lôgarit. Nó giảm từ 1 tại $n = 1$ về phía giới hạn chấm chấm $1 - 1/e = 0.632$.
 :::
 
 ## Bỏ ra các hàng đã thấy

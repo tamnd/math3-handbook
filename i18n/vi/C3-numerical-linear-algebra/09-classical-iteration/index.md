@@ -9,7 +9,7 @@ reviewed_by: ""
 Trên lưới $31 \times 31$, phép lặp Jacobi cần 2,825 bước để giảm phần dư của hệ 5 điểm đi $10^{6}$ lần. Gauss-Seidel cần 1,414 bước. SOR với tham số tốt nhất cần 94 bước, và tăng tốc Chebyshev cho Jacobi cần 147 bước. @fig:cit-opening cho thấy bốn lịch sử hội tụ đó.
 
 ::: figure fig:cit-opening {fig=c3-cit-opening width=0.85}
-Phần dư tương đối $\lVert b - A x_k \rVert / \lVert b \rVert$ của bốn phương pháp cho ma trận 5 điểm của lưới $31 \times 31$, $n = 961$, với $b$ là vectơ toàn số một và $x_0 = 0$, trên các thang logarit. Mỗi đường cong dừng tại $10^{-6}$: SOR với $\omega = 1.8215$ sau 94 bước, tăng tốc Chebyshev sau 147, Gauss-Seidel sau 1,414 và Jacobi sau 2,825.
+Phần dư tương đối $\lVert b - A x_k \rVert / \lVert b \rVert$ của bốn phương pháp cho ma trận 5 điểm của lưới $31 \times 31$, $n = 961$, với $b$ là vectơ toàn số một và $x_0 = 0$, trên các thang lôgarit. Mỗi đường cong dừng tại $10^{-6}$: SOR với $\omega = 1.8215$ sau 94 bước, tăng tốc Chebyshev sau 147, Gauss-Seidel sau 1,414 và Jacobi sau 2,825.
 :::
 
 C1 đã giới thiệu các phương pháp này và tìm tốc độ của chúng trên bài toán mẫu bằng một phép tính trực tiếp. Chương này cho lý thuyết tổng quát đằng sau các con số đó. Ma trận M và phép tách chính quy giải thích vì sao Jacobi và Gauss-Seidel hội tụ, và vì sao Gauss-Seidel nhanh hơn. Lý thuyết của Young tìm tham số SOR tốt nhất cho mọi ma trận sắp thứ tự nhất quán. Các đa thức Chebyshev tăng tốc mọi phép lặp có phổ thực. Các chương trình nằm trong `examples/C3/classical/`.
