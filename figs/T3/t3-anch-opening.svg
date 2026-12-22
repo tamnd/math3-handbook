@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.17pt" height="139.69pt" viewBox="0 0 375.17 139.69">
 <!-- figure t3-anch-opening from figs/T3/t3-anch-opening.py, function opening; fig:anch-opening -->
-<metadata id="m3-figure">{"name": "t3-anch-opening", "source": "figs/T3/t3-anch-opening.py", "function": "opening", "labels": ["fig:anch-opening"], "sha256": "b6e9b8987c66551adc8bbab9e25ccbbe08274578320ec9ec6b4af33ae7834362", "alt": "Two panels. Left: two staircases for x from 0 to 200. The dashed one, for the primes 4k + 3, is above the solid one, for the primes 4k + 1, almost everywhere. They end at 24 and 21. Right: the difference for x from 0 to 10000. It moves up and down between 0 and 19, and it ends at 10."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anch-opening", "source": "figs/T3/t3-anch-opening.py", "function": "opening", "labels": ["fig:anch-opening"], "sha256": "f0ecdbf202ffaba6c8b09d31d7ace841db4832c96e92c1aec15cbb5de35b677a", "alt": "Two panels. Left: two staircases for x from 0 to 200. The dashed one, for the primes 4k + 3, is above the solid one, for the primes 4k + 1, almost everywhere. They end at 24 and 21. Right: the difference for x from 0 to 10000. It moves up and down between 0 and 19, and it ends at 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -105,14 +105,14 @@
 <use xlink:href="#glyph-1-0" x="7.178" y="9.542"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-4" x="144.133" y="39.336"/>
-<use xlink:href="#glyph-1-5" x="147.831" y="39.336"/>
+<use xlink:href="#glyph-1-4" x="131.377" y="56.25"/>
+<use xlink:href="#glyph-1-5" x="135.075" y="56.25"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-6" x="153.445" y="39.336"/>
+<use xlink:href="#glyph-1-6" x="140.689" y="56.25"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-2" x="160.364" y="39.336"/>
+<use xlink:href="#glyph-1-2" x="147.608" y="56.25"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-4" x="110.333" y="20.47"/>

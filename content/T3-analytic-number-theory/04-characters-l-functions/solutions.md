@@ -194,8 +194,7 @@ import Mathlib
 theorem sum_character {q : ℕ} [NeZero q] (χ : DirichletCharacter ℂ q) (h : χ ≠ 1) :
     ∑ a : ZMod q, χ a = 0 := by
   obtain ⟨b, hb⟩ : ∃ b : (ZMod q)ˣ, χ b ≠ 1 := by
-    by_contra hall
-    push_neg at hall
+    by_contra! hall
     exact h (MulChar.ext fun b => by rw [hall b, MulChar.one_apply_coe])
   have key : χ b * ∑ a : ZMod q, χ a = ∑ a : ZMod q, χ a := by
     simp_rw [Finset.mul_sum, ← map_mul]

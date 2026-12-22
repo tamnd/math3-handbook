@@ -21,7 +21,7 @@ ALT = ("A plane with t from -30 to 30 to the right and sigma from -8 to 2 upward
 @figure("t3-anch-strip", size=(FULL, 2.0), aspect="auto", alt=ALT)
 def strip(c):
     c.polygon([(-30, 0), (30, 0), (30, 1), (-30, 1)], fill=tint("accent", 0.8), color=None, layer=BACK)
-    c.axes(-30, 30, -8, 2, xlabel="t", ylabel=r"\sigma", xticks=[-30, -20, -10, 10, 20, 30],
+    c.axes(-30, 32.5, -8, 2, xlabel="t", ylabel=r"\sigma", xticks=[-30, -20, -10, 10, 20, 30],
            yticks=[-7, -5, -3, -1, 1], over=0.6, zero="")
     c.segment((-30, 0.5), (30, 0.5), color="ink", width=0.6, dash="dashed")
     for g in G:
