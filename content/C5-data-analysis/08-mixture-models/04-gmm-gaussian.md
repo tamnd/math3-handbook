@@ -32,6 +32,9 @@ $$ g(\Sigma) - g(S) = \operatorname{tr} B - \log\det B - p = \sum_{l=1}^{p} (\la
 Equality needs $\lambda_l = 1$ for all $l$, that is $B = I$, that is $\Sigma = S$.
 :::
 
+::: lean thm:gmm-m-step
+:::
+
 When each $\gamma_{ij}$ is 0 or 1, the M step gives the sample mean and the [[sample-covariance|sample covariance]] of each cluster, with the divisor $N_j$.
 
 A component on fewer than $p + 1$ distinct points has a singular $\hat\Sigma_j$. The floor handles this: after the M step we write $\hat\Sigma_j = U \Lambda U^{\mathsf T}$ and raise each eigenvalue below $\varepsilon$ to $\varepsilon$. @exr:gmm-m-step-calculus also shows that this matrix maximizes $Q_j$ over the covariances with all eigenvalues at least $\varepsilon$, so @thm:gmm-em-ascent still holds.

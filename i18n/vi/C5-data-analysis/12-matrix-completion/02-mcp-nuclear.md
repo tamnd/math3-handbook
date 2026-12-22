@@ -1,7 +1,7 @@
 ---
 title: "Chuẩn hạt nhân"
 source: content/C5-data-analysis/12-matrix-completion/02-mcp-nuclear.md
-source_hash: "e664e5ea"
+source_hash: "6bc71309"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Viết $\langle A, B \rangle = \operatorname{tr}(A^{\mathsf T} B)$ cho tích tro
 ::: definition def:mcp-nuclear (Chuẩn hạt nhân)
 Cho $A \in \mathbb{R}^{m \times n}$ có các giá trị kỳ dị $\sigma_1 \ge \dots \ge \sigma_\nu \ge 0$. **Chuẩn hạt nhân** của $A$, còn gọi là **chuẩn vết**, là
 $$ \lVert A \rVert_* = \sum_{i=1}^\nu \sigma_i . $$
+:::
+
+::: lean def:mcp-nuclear
 :::
 
 Nó là chuẩn Schatten 1 của @def:cond-schatten, nên nó là một chuẩn bất biến unita, và @cor:eym-nuclear cho các xấp xỉ hạng thấp tốt nhất theo chuẩn này. Với $B$ thỏa $\lVert B \rVert_2 \le 1$, bất đẳng thức vết @eq:cond-trace-inequality cho $|\langle B, A \rangle| \le \sum_i \sigma_i(A) \sigma_i(B) \le \lVert A \rVert_*$. Nếu $A = U \Sigma V^{\mathsf T}$, ma trận $B = U V^{\mathsf T}$ đạt được cận này. Vậy, như trong phép đối ngẫu của C3,

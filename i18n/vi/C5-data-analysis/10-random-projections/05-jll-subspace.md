@@ -1,7 +1,7 @@
 ---
 title: "Phép nhúng không gian con"
 source: content/C5-data-analysis/10-random-projections/05-jll-subspace.md
-source_hash: "cca50f41"
+source_hash: "9c75e79a"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bổ đề giữ hữu hạn khoảng cách, nhưng các phần dư $Xb - y$ c�
 ::: definition def:jll-subspace-embedding (Phép nhúng không gian con)
 Cho $V$ là một không gian con của $\mathbb{R}^n$ và $0 < \varepsilon < 1$. Một ma trận $S$ cỡ $m \times n$ là một $\varepsilon$-**phép nhúng không gian con** cho $V$ khi
 $$ (1 - \varepsilon) \lVert v \rVert^2 \le \lVert S v \rVert^2 \le (1 + \varepsilon) \lVert v \rVert^2 \quad \text{for every } v \in V . $$ {#eq:jll-embedding}
+:::
+
+::: lean def:jll-subspace-embedding
 :::
 
 Cho các cột của một ma trận $U$ cỡ $n \times d$ là một cơ sở trực chuẩn của $V$. Mỗi $v \in V$ có dạng $Uc$ với $\lVert v \rVert = \lVert c \rVert$, nên @eq:jll-embedding chặn các thương Rayleigh của $U^{\mathsf T} S^{\mathsf T} S U$. Theo @thm:rayleigh, nó đúng khi và chỉ khi các giá trị kỳ dị của $SU$ nằm trong $[\sqrt{1 - \varepsilon}, \sqrt{1 + \varepsilon}]$, tức là khi

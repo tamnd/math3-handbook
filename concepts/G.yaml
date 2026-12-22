@@ -6511,6 +6511,176 @@
   home: G6/05-divisors-line-bundles/06-divl-linear-systems
   prerequisites: [linear-system-divisors]
   mathlib: none
+- id: riemann-inequality
+  term:
+    en: Riemann's inequality
+    vi: bất đẳng thức Riemann
+  forms:
+    en: [Riemann inequality]
+    vi: []
+  home: G6/06-riemann-roch/02-rroc-inequality
+  prerequisites: [riemann-roch-space, genus-riemann-surface, differential-second-kind]
+  mathlib: none
+- id: laurent-tail-divisor
+  term:
+    en: Laurent tail divisor
+    vi: ước đuôi Laurent
+  forms:
+    en: [Laurent tail divisors, Laurent tails]
+    vi: [các ước đuôi Laurent, các đuôi Laurent]
+  home: G6/06-riemann-roch/03-rroc-laurent-tails
+  prerequisites: [divisor-on-riemann-surface, laurent-series, quotient-space]
+  mathlib: none
+- id: first-cohomology-divisor
+  term:
+    en: first cohomology of a divisor
+    vi: đối đồng điều thứ nhất của ước
+  forms:
+    en: [first cohomology of the divisor]
+    vi: []
+  home: G6/06-riemann-roch/03-rroc-laurent-tails
+  prerequisites: [laurent-tail-divisor]
+  mathlib: none
+- id: serre-duality
+  term:
+    en: Serre duality
+    vi: đối ngẫu Serre
+  forms:
+    en: [Serre duality theorem]
+    vi: [định lý đối ngẫu Serre]
+  home: G6/06-riemann-roch/04-rroc-serre-duality
+  prerequisites: [first-cohomology-divisor, residue-theorem-surface, dual-space, canonical-divisor]
+  mathlib: none
+- id: riemann-roch-theorem
+  term:
+    en: Riemann-Roch theorem
+    vi: định lý Riemann-Roch
+  forms:
+    en: []
+    vi: []
+  home: G6/06-riemann-roch/04-rroc-serre-duality
+  prerequisites: [serre-duality, riemann-roch-space, canonical-divisor, genus-riemann-surface]
+  mathlib: none
+- id: clifford-theorem-divisors
+  term:
+    en: Clifford's theorem on special divisors
+    vi: định lý Clifford về các ước đặc biệt
+  forms:
+    en: [Clifford's bound for special divisors]
+    vi: []
+  home: G6/06-riemann-roch/05-rroc-consequences
+  prerequisites: [riemann-roch-theorem]
+  mathlib: none
+- id: weierstrass-gap
+  term:
+    en: Weierstrass gap
+    vi: khoảng trống Weierstrass
+  forms:
+    en: [Weierstrass gaps, gap sequence, gap sequences]
+    vi: [các khoảng trống Weierstrass, dãy khoảng trống]
+  home: G6/06-riemann-roch/06-rroc-weierstrass
+  prerequisites: [riemann-roch-space]
+  mathlib: none
+- id: weierstrass-point
+  term:
+    en: Weierstrass point
+    vi: điểm Weierstrass
+  forms:
+    en: [Weierstrass points]
+    vi: [các điểm Weierstrass]
+  home: G6/06-riemann-roch/06-rroc-weierstrass
+  prerequisites: [weierstrass-gap]
+  mathlib: none
+- id: canonical-homology-basis
+  term:
+    en: canonical homology basis
+    vi: cơ sở đồng điều chính tắc
+  forms:
+    en: [canonical homology bases]
+    vi: [các cơ sở đồng điều chính tắc]
+  home: G6/07-abel-jacobi/02-ajac-homology-basis
+  prerequisites: [intersection-form]
+  mathlib: none
+- id: riemann-bilinear-relations
+  term:
+    en: Riemann bilinear relations
+    vi: các hệ thức song tuyến Riemann
+  forms:
+    en: [Riemann's bilinear relations]
+    vi: []
+  home: G6/07-abel-jacobi/03-ajac-bilinear
+  prerequisites: [canonical-homology-basis]
+  mathlib: none
+- id: period-matrix
+  term:
+    en: period matrix
+    vi: ma trận chu kỳ
+  forms:
+    en: [period matrices]
+    vi: [các ma trận chu kỳ]
+  home: G6/07-abel-jacobi/03-ajac-bilinear
+  prerequisites: [riemann-bilinear-relations]
+  mathlib: none
+- id: jacobian-riemann-surface
+  term:
+    en: Jacobian of a compact Riemann surface
+    vi: Jacobi của một mặt Riemann compact
+  forms:
+    en: [Jacobian variety, Jacobians of compact Riemann surfaces]
+    vi: [đa tạp Jacobi]
+  home: G6/07-abel-jacobi/04-ajac-jacobian
+  prerequisites: [period-matrix]
+  mathlib: none
+- id: abel-jacobi-map-surface
+  term:
+    en: Abel-Jacobi map of a Riemann surface
+    vi: ánh xạ Abel-Jacobi của một mặt Riemann
+  forms:
+    en: [Abel-Jacobi maps of Riemann surfaces]
+    vi: []
+  home: G6/07-abel-jacobi/04-ajac-jacobian
+  prerequisites: [jacobian-riemann-surface]
+  mathlib: none
+- id: abel-theorem-surfaces
+  term:
+    en: Abel's theorem for compact Riemann surfaces
+    vi: định lý Abel cho mặt Riemann compact
+  forms:
+    en: []
+    vi: []
+  home: G6/07-abel-jacobi/05-ajac-abel
+  prerequisites: [abel-jacobi-map-surface]
+  mathlib: none
+- id: symmetric-power-surface
+  term:
+    en: symmetric power of a surface
+    vi: lũy thừa đối xứng của một mặt
+  forms:
+    en: [symmetric powers of a surface]
+    vi: []
+  home: G6/07-abel-jacobi/06-ajac-inversion
+  prerequisites: [riemann-surface]
+  mathlib: none
+- id: jacobi-inversion-theorem
+  term:
+    en: Jacobi inversion theorem
+    vi: định lý nghịch đảo Jacobi
+  forms:
+    en: []
+    vi: []
+  home: G6/07-abel-jacobi/06-ajac-inversion
+  prerequisites: [symmetric-power-surface, abel-theorem-surfaces]
+  mathlib: none
+- id: riemann-theta-function
+  term:
+    en: Riemann theta function
+    vi: hàm theta Riemann
+  forms:
+    en: [Riemann theta functions]
+    vi: [các hàm theta Riemann]
+  home: G6/07-abel-jacobi/07-ajac-theta
+  prerequisites: [period-matrix]
+  mathlib: none
 - id: function-field-surface
   term:
     en: function field of a Riemann surface

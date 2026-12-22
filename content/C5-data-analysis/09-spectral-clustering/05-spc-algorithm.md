@@ -10,6 +10,9 @@ title: The algorithm
 Let $W$ be a similarity graph with all degrees positive, and let $\lambda_k < \lambda_{k + 1}$ for $L_{\mathrm{sym}}$. Let $U$ be an $n \times k$ matrix with orthonormal columns that are eigenvectors of $L_{\mathrm{sym}}$ for $\lambda_1, \dots, \lambda_k$, and let $u_i^{\mathsf T}$ be row $i$ of $U$. The **spectral embedding** maps vertex $i$ to $t_i = u_i / \lVert u_i \rVert$, or to $t_i = 0$ when $u_i = 0$.
 :::
 
+::: lean def:spc-embedding
+:::
+
 The matrix $U$ is not unique. Its columns span the sum of the eigenspaces for $\lambda_1, \dots, \lambda_k$, which is unique because $\lambda_k < \lambda_{k + 1}$. Each other choice is $U Q$ with $Q$ orthogonal, and it maps vertex $i$ to $Q^{\mathsf T} t_i$. An orthogonal map keeps all distances, so k-means gives the same clusters for both. The method does not depend on the eigenvectors that a solver happens to return.
 
 **Spectral clustering** clusters the vertices of a similarity graph by k-means on a spectral embedding. @alg:spc-njw states it in the form of Ng, Jordan and Weiss.
@@ -50,6 +53,9 @@ By @thm:spc-laplacians, part 4, the null space of $L_{\mathrm{sym}}$ has dimensi
 Row $i$ of $Z$ has the single nonzero entry $\sqrt{d_i / \operatorname{vol} A_j}$, in column $j$, for $i \in A_j$. So row $i$ of $U = Z Q$ is this number times row $j$ of $Q$. The rows of an orthogonal matrix are orthonormal, so $\lVert u_i \rVert = \sqrt{d_i / \operatorname{vol} A_j} > 0$ and $t_i = q_j$. This proves part 2.
 
 For part 3, the embedded data hold $k$ distinct points $q_1, \dots, q_k$, at distance $\sqrt 2$ from each other. k-means++ picks its first centre among the data. Each later centre is picked with probability proportional to the squared distance to the nearest centre so far (@alg:kmc-plusplus). A point equal to a centre has probability 0, so each pick is a new $q_j$, and the $k$ centres are $q_1, \dots, q_k$. The first assignment step puts each $t_i = q_j$ with the centre at distance 0, so the clusters are the components. The means are the same centres, and the next step changes no label. The objective is 0, its least value, so the best of several runs is again the components.
+:::
+
+::: lean thm:spc-ideal
 :::
 
 The scaling to length 1 matters. Without it the rows of a component lie on the ray through $q_j$, at the distances $\sqrt{d_i / \operatorname{vol} A_j}$ from the origin. A vertex of small degree then sits near the origin, near the rays of all the components. When a few edges join the components, such a vertex is easy to misplace.
