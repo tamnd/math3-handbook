@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:rmet-opening
 1. The speed is $1$, so the length is $2\pi$.
-2. It is flat: in the coordinates $(\theta, z)$ its metric is $d\theta^2 + dz^2$. It is not compact, so it has no point farthest from the origin.
+2. It is flat: in the coordinates $(\theta, z)$ its metric is $d\theta^2 + dz^2$. It is not bounded, so it has no point farthest from the origin.
 :::
 
 ::: answer chk:rmet-frames
@@ -54,7 +54,7 @@ title: Solutions
 2. A path in the graph is a polygon, a piecewise smooth curve from $p$ to $q$, and the distance is the infimum of the lengths of all such curves.
 :::
 
-## Solutions
+## Exercises
 
 ::: solution exr:rmet-sphere-matrix
 The derivatives of the parametrization in $\theta$ and $\varphi$ are orthogonal, with the lengths $1$ and $\sin\theta$. So $(g_{ij}) = \begin{pmatrix} 1 & 0 \\ 0 & \sin^2\theta \end{pmatrix}$.
