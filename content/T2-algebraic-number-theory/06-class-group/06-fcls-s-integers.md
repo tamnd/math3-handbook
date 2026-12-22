@@ -60,6 +60,6 @@ The two fields differ in an important point. No prime of $K$ is ramified in $K(i
 
 ::: check chk:fcls-s-integers
 1. For $K = \mathbb{Q}$ and $S = \{(2), (3)\}$, describe $\mathcal{O}_{K,S}$ and its units.
-2. Find a set $S$ with one element for which $\mathcal{O}_{K,S}$ is a principal ideal domain, for $K = \mathbb{Q}(\sqrt{-14})$. Can $S$ consist of $\mathfrak{p}_2$ alone?
+2. Find a set $S$ with one element for which $\mathcal{O}_{K,S}$ is a principal ideal domain, for $K = \mathbb{Q}(\sqrt{-14})$. Does $S = \{\mathfrak{p}_2\}$ work too?
 3. In $\mathbb{Z}[\sqrt{-5}, \frac13]$, is every ideal principal?
 :::

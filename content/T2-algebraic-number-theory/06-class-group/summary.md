@@ -19,7 +19,6 @@ title: Summary
 | --- | --- | --- |
 | $M_K$ | the Minkowski bound of $K$ (Chapter 5) | @sec:fcls-finite |
 | $h_K$ | the class number of $K$, the order of $\operatorname{Cl}(K)$ | @sec:fcls-finite |
-| $\mathfrak{p}_p$, $\mathfrak{p}_p'$ | the primes over the prime number $p$ in a computation | @sec:fcls-by-hand |
 | $\Lambda$ | the group of all relations among the chosen generators | @sec:fcls-machine |
 | $S$ | a finite set of nonzero primes of $K$ | @sec:fcls-s-integers |
 | $\mathcal{O}_{K,S}$ | the ring of S-integers of $K$ | @sec:fcls-s-integers |

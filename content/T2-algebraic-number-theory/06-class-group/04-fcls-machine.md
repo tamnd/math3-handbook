@@ -95,7 +95,7 @@ For the $243$ quadratic fields with $\lvert d \rvert \leq 200$ the size $2$ is e
 
 ## Larger discriminants
 
-@fig:fcls-growth shows the class numbers for the $305$ imaginary quadratic fields with $-1000 < d_K < 0$. The largest value is $h_K = 36$ at $d_K = -959$. The next ones are $33$ at $-839$, $32$ at $-791$ and $31$ at $-719$. But $d_K = -163$ has $h_K = 1$.
+@fig:fcls-growth shows the class numbers for the $305$ imaginary quadratic fields with $-1000 < d_K < 0$. The largest value is $h_K = 36$ at $d_K = -959$. The next ones are $33$ at $-839$, $32$ at $-791$ and $31$ at $-719$ and $-911$. But $d_K = -163$ has $h_K = 1$.
 
 ::: figure fig:fcls-growth {fig=t2-fcls-growth width=0.9}
 The class numbers of the imaginary quadratic fields with $-1000 < d_K < 0$ against $\sqrt{\lvert d_K \rvert}$. The dark dots are the $84$ fields with $3 \mid h_K$. The line is $h = \sqrt{\lvert d_K\rvert}$.

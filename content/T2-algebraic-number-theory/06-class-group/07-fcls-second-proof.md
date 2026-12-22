@@ -19,7 +19,7 @@ where $\sigma$ runs through the embeddings of $K$ in $\mathbb{C}$.
 
 For an imaginary quadratic field the lemma has a picture. Divide by $b$ and put $z = a/b$. The norm is the square of the absolute value, so the lemma asks for $\lvert tz - w \rvert < 1$, that is,
 $$ \Bigl\lvert z - \frac wt \Bigr\rvert < \frac1t . $$
-So the open discs of radius $1/t$ around the points $w/t$ with $w \in \mathcal{O}_K$ and $t \leq T$ must cover the plane.
+So the open discs of radius $1/t$ around the points $w/t$ with $w \in \mathcal{O}_K$ and $t \leq T$ must cover the plane. @fig:fcls-hurwitz shows this for $\mathbb{Q}(\sqrt{-5})$.
 
 ::: figure fig:fcls-hurwitz {fig=t2-fcls-hurwitz width=0.85}
 The integers of $\mathbb{Q}(\sqrt{-5})$ in the complex plane. On the left, the discs of radius $1$ around the integers leave gaps, so there is no division with remainder. On the right, the discs of radius $\frac12$ around the halves of integers fill the gaps, so $T = 2$ is enough.

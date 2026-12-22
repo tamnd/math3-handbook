@@ -24,7 +24,7 @@ So a class group is computed in two halves.
 - **Upper half.** Factor $p\mathcal{O}_K$ for the prime numbers $p \leq M_K$ with @thm:ramk-kummer-dedekind, and list the primes of norm at most $M_K$. Then look for elements whose norm has only small prime factors. Each of them gives a relation. The relations bound the group from above.
 - **Lower half.** Show that certain products of the primes are not principal. If $\mathfrak{a} = (\alpha)$, then $\operatorname{N}(\alpha) = \pm\operatorname{N}\mathfrak{a}$ (@prop:idfn-norm-principal). So $\mathfrak{a}$ is not principal when this norm equation has no solution in $\mathcal{O}_K$.
 
-Both halves are needed. The first one alone never shows that a group is not trivial.
+Both halves are needed. The first one by itself never shows that a group is not trivial.
 
 ## Imaginary quadratic fields
 
@@ -39,13 +39,13 @@ $$ \mathfrak{p}_2 = (2, \omega), \quad \mathfrak{p}_2' = (2, 1 - \omega), \quad 
 *The order is not smaller.* If $\mathfrak{p}_2 = (x + y\omega)$, then $x^2 + xy + 6y^2 = 2$. Four times this is $(2x + y)^2 + 23y^2 = 8$, so $y = 0$ and $4x^2 = 8$, which is impossible. So $c \neq 1$, and $\operatorname{Cl}(K)$ is cyclic of order $3$.
 :::
 
-The equation $x^2 + xy + 6y^2 = 2$ covers all integers of the field, also those with half integers as coordinates. The equation $a^2 + 23b^2 = 2$ covers only $\mathbb{Z}[\sqrt{-23}]$, and it proves nothing about $\mathcal{O}_K$.
+The equation $x^2 + xy + 6y^2 = 2$ covers all integers of the field, also those with half integers as coordinates. The equation $a^2 + 23b^2 = 2$ covers only $\mathbb{Z}[\sqrt{-23}]$, and it proves nothing about $\mathcal{O}_K$. The three classes also have a geometric meaning, which @fig:fcls-minus-23 shows.
 
 ::: figure fig:fcls-minus-23 {fig=t2-fcls-minus-23 width=0.9}
 The three classes of $\mathbb{Q}(\sqrt{-23})$ as shapes of lattices: the ideals $\mathcal{O}_K$, $\mathfrak{p}_2$ and $\mathfrak{p}_2'$ in the complex plane, drawn with cells of the same area. Two ideals of one class have the same shape up to a turn and a change of scale. The shapes of $\mathfrak{p}_2$ and $\mathfrak{p}_2'$ are mirror images.
 :::
 
-Multiplication by a number $\lambda$ turns and stretches the plane. So the ideals of one class are the lattices of one shape, and @fig:fcls-minus-23 shows the three shapes.
+Multiplication by a number $\lambda$ turns and stretches the plane. So the ideals of one class are the lattices of one shape, and there are three shapes.
 
 ::: example ex:fcls-minus-14 (The field $\mathbb{Q}(\sqrt{-14})$ has a cyclic class group of order $4$)
 Here $\mathcal{O}_K = \mathbb{Z}[\sqrt{-14}]$, $d_K = -56$ and $M_K = 4.764\ldots$. The prime $2$ is ramified, $(2) = \mathfrak{p}_2^2$ with $\mathfrak{p}_2 = (2, \sqrt{-14})$. The prime $3$ splits, since $-14 \equiv 1 \pmod 3$, into $\mathfrak{p}_3 = (3, 1 + \sqrt{-14})$ and $\mathfrak{p}_3' = (3, 1 - \sqrt{-14})$. There are no other primes of norm at most $4$.
