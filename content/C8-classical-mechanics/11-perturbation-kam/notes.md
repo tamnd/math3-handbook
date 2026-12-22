@@ -8,11 +8,11 @@ Astronomers used averages in the eighteenth century to find the slow changes of 
 
 Kolmogorov stated his theorem in 1954 in a note of four pages, with the idea of the fast iteration [@kolmogorov1954]. Arnold published a complete proof in 1963 [@arnold1963] and treated the planets, where $H_0$ is degenerate, in a second paper [@arnold1963b]. Moser proved the theorem on maps of an annulus with finitely many derivatives [@moser1962].
 
-Kapitza explained the pendulum with a vibrating pivot in 1951 by a mean potential energy [@kapitza1951]. Chirikov studied the kicked rotor and the overlap of resonances for the motion of particles in magnetic fields [@chirikov1979].
+Kapitza explained the pendulum with a vibrating pivot in 1951 by a mean potential energy [@kapitza1951]. Chirikov studied the kicked rotor and the overlap of resonances [@chirikov1979].
 
 ## Where it goes
 
-The tools came from many places: Gronwall's inequality and first return maps from N4, Fourier series and uniform convergence from N1, sets of measure zero from N2, and the calculus of forms from G4. The tori, the frequency map and the dense orbits are those of Chapter 10. The generating function in @eq:kam-first-order is that of Chapter 9, and @prop:kam-kapitza completes the section on the vibrating pivot in Chapter 4. N10 treats maps that preserve area in more depth: periodic orbits, the breaking of circles, and recurrence. With this chapter the volume ends where many questions of present research begin.
+The tools came from many places: Gronwall's inequality and first return maps from N4, uniform convergence and the approximation by trigonometric sums from N3, sets of measure zero from N2, and the calculus of forms from G4. The tori, the frequency map and the dense orbits are those of Chapter 10. The generating function in @eq:kam-first-order is that of Chapter 9, and @prop:kam-kapitza completes the section on the vibrating pivot in Chapter 4. N10 treats maps that preserve area in more depth: periodic orbits, the breaking of circles, and recurrence. With this chapter the volume ends where many questions of present research begin.
 
 ## Other books
 

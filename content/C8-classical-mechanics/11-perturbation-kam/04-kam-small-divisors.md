@@ -24,7 +24,7 @@ $$ S(\varphi) = -\sum_{z \ne 0,\, h_z \ne 0}\frac{h_z}{i\langle z, \nu\rangle}e^
 ::: proof
 *Claim 1.* Let $S$ be a $C^1$ solution. Partial integration gives the coefficient $iz_jS_z$ for $\partial S/\partial\varphi_j$. So $i\langle z, \nu\rangle S_z = -h_z$ for $z \ne 0$, and $h_z \ne 0$ forces $\langle z, \nu\rangle \ne 0$. If the condition holds, then @eq:kam-homological-series is a finite sum, and one differentiates it term by term.
 
-*Claim 2.* Here $\lvert z\rvert$ is the greatest of the numbers $\lvert z_j\rvert$. The terms of the series, and of its first derivatives, are at most $\lvert z\rvert\cdot\lvert h_z\rvert\cdot\lvert z\rvert^\tau/\gamma \le (M/\gamma)\lvert z\rvert^{\tau + 1 - r}$. At most $2n\,3^{n - 1}m^{n - 1}$ vectors $z$ have $\lvert z\rvert = m$. So the sum over all $z$ is at most a constant times $\sum_mm^{\tau + n - r}$, and this converges because $\tau + n - r < -1$. By @prop:nsp-m-test the series and the series of the derivatives converge uniformly, so $S$ is of class $C^1$ and has the derivatives we expect. The function $h$ has an absolutely convergent Fourier series, so it is the sum of this series, and $S$ solves the equation.
+*Claim 2.* Here $\lvert z\rvert$ is the greatest of the numbers $\lvert z_j\rvert$. The terms of the series, and of its first derivatives, are at most $\lvert z\rvert\cdot\lvert h_z\rvert\cdot\lvert z\rvert^\tau/\gamma \le (M/\gamma)\lvert z\rvert^{\tau + 1 - r}$. At most $2n\,3^{n - 1}m^{n - 1}$ vectors $z$ have $\lvert z\rvert = m$. So the sum over all $z$ is at most a constant times $\sum_mm^{\tau + n - r}$, and this converges because $\tau + n - r < -1$. By @prop:nsp-m-test the series and the series of the derivatives converge uniformly, so $S$ is of class $C^1$ and has the derivatives we expect. The function $h$ has an absolutely convergent Fourier series, so it is the sum of this series. Indeed the difference is continuous and has all Fourier coefficients $0$, so it is $0$ by @thm:sw-complex. Hence $S$ solves the equation.
 
 The difference $u$ of two solutions satisfies $\langle\nu, \partial u/\partial\varphi\rangle = 0$. So $u$ is constant on each orbit $\varphi + t\nu$. Since $\nu$ is nonresonant, each orbit is dense by @prop:larn-weyl, and $u$ is constant.
 :::
@@ -50,6 +50,8 @@ A vector $\nu \in \mathbb{R}^n$ satisfies the **Diophantine condition** with the
 $$ \lvert\langle z, \nu\rangle\rvert \ge \frac\gamma{\lvert z\rvert^\tau} \qquad \text{for all } z \in \mathbb{Z}^n , \; z \ne 0 , $$ {#eq:kam-diophantine}
 where $\lvert z\rvert = \max_j\lvert z_j\rvert$. We also say that $\nu$ is Diophantine.
 :::
+
+From here on $\tau$ is this exponent. It is not the slow time of @sec:kam-averaging.
 
 ::: proposition prop:kam-dirichlet (Dirichlet: small divisors always exist)
 Let $n \ge 2$, $\nu \in \mathbb{R}^n$ and $\lvert\nu\rvert_1 = \lvert\nu_1\rvert + \cdots + \lvert\nu_n\rvert$. For each integer $N \ge 1$ there is a $z \in \mathbb{Z}^n$ with $0 < \lvert z\rvert \le N$ and
@@ -114,7 +116,7 @@ The true frequency satisfies
 $$ 1 + \tfrac38\delta - \tfrac{57}{256}\delta^2 \le \nu \le 1 + \tfrac38\delta . $$ {#eq:kam-duffing-bounds}
 :::
 
-You prove this in @exr:kam-duffing. The bounds matter: they turn a formal series into a statement about the true solution. The package checks them with the period integral of @prop:phpl-period.
+You prove this in @exr:kam-duffing. The bounds matter: they turn a formal series into a statement about the true frequency. The package checks them with the period integral of @prop:phpl-period.
 
 ```go file=examples/C8/kam/kam.go region=duffing
 force := func(x float64) float64 { return -x - eps*x*x*x }

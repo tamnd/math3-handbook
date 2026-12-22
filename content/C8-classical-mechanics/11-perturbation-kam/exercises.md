@@ -61,7 +61,7 @@ Prove @prop:kam-resonance-pendulum.
 ::: exercise exr:kam-kolmogorov {level=4 source=kolmogorov1954}
 This is one step of Kolmogorov's iteration. Let $\nu$ satisfy @eq:kam-diophantine, and let
 $$ H = \langle\nu, I\rangle + \tfrac12\langle Q(\varphi)I, I\rangle + \varepsilon\bigl( A(\varphi) + \langle B(\varphi), I\rangle \bigr) , $$ {#eq:kam-exr-kolmogorov}
-where the symmetric matrix $Q$, the function $A$ and the vector $B$ are smooth on $T^n$. Let the mean $\bar Q$ of $Q$ be invertible. Look for a generating function $\langle\varphi, I'\rangle + \varepsilon(X(\varphi) + \langle\xi, \varphi\rangle + \langle Y(\varphi), I'\rangle)$ with $\xi \in \mathbb{R}^n$. Show that $X$, $\xi$ and $Y$ can be chosen so that in the new variables
+where the symmetric matrix $Q$, the function $A$ and the vector $B$ are smooth on $T^n$. For simplicity $H$ has no terms of the third or a higher order in $I$. Let the mean $\bar Q$ of $Q$ be invertible. Look for a generating function $\langle\varphi, I'\rangle + \varepsilon(X(\varphi) + \langle\xi, \varphi\rangle + \langle Y(\varphi), I'\rangle)$ with $\xi \in \mathbb{R}^n$. Show that $X$, $\xi$ and $Y$ can be chosen so that in the new variables
 $$ H = E' + \langle\nu, I'\rangle + \tfrac12\langle Q'(\varphi')I', I'\rangle + O(\varepsilon^2) $$ {#eq:kam-exr-step}
 with a constant $E'$ and $Q' = Q + O(\varepsilon)$, for bounded $I'$. Where do you use that $\bar Q$ is invertible?
 :::

@@ -16,15 +16,15 @@ $$ \det\frac{\partial^2H_0}{\partial I^2}(I) \ne 0 \qquad \text{for all } I \in 
 The matrix is the derivative of the frequency map $\nu = \partial H_0/\partial I$. So by @thm:inverse-function the map is a local diffeomorphism, and near each frequency vector there are Diophantine ones that belong to some torus.
 
 ::: theorem thm:kam-kam (KAM theorem)
-Let $D \subseteq \mathbb{R}^n$ be open, let $H_0$ be real analytic on $D$ and $H_1$ real analytic on $T^n \times D$, and let $H_0$ satisfy the condition @eq:kam-nondegenerate. Let $K \subset D$ be compact, $\tau > n - 1$ and $\gamma > 0$. Then there is an $\varepsilon_0 > 0$ such that for $0 < \varepsilon < \varepsilon_0$ the following holds for $H = H_0 + \varepsilon H_1$.
+Let $D \subseteq \mathbb{R}^n$ be open, let $H_0$ be real analytic on $D$ and $H_1$ real analytic on $T^n \times D$, and let $H_0$ satisfy the condition @eq:kam-nondegenerate. Let $D_0 \subset D$ be compact, $\tau > n - 1$ and $\gamma > 0$. Then there is an $\varepsilon_0 > 0$ such that for $0 < \varepsilon < \varepsilon_0$ the following holds for $H = H_0 + \varepsilon H_1$.
 
-1. Let $I_* \in K$ have a frequency vector $\nu_* = \nu(I_*)$ that satisfies @eq:kam-diophantine with $\gamma$ and $\tau$. Then $H$ has an invariant torus that is an analytic image of $T^n$. In suitable angles $\theta$ on it, the motion is $\theta' = \nu_*$. As $\varepsilon \to 0$ this torus tends to $T^n \times \{I_*\}$.
-2. The measure of the set of all points of $T^n \times K$ that lie on no invariant torus of this kind tends to $0$ as $\varepsilon \to 0$.
+1. Let $I_* \in D_0$ have a frequency vector $\nu_* = \nu(I_*)$ that satisfies @eq:kam-diophantine with $\gamma$ and $\tau$. Then $H$ has an invariant torus that is an analytic image of $T^n$. In suitable angles $\theta$ on it, the motion is $\theta' = \nu_*$. As $\varepsilon \to 0$ this torus tends to $T^n \times \{I_*\}$.
+2. Now allow every $\gamma > 0$ in claim 1. The measure of the set of all points of $T^n \times D_0$ that lie on none of these invariant tori tends to $0$ as $\varepsilon \to 0$.
 :::
 
-This is the **KAM theorem**, named after Kolmogorov, Arnold and Moser. We do not prove it here. Proofs are in [@arnold1963] and, for maps, in [@moser1973]. A survey with many extensions is in [@arnold1989, Appendix 8].
+This is the **KAM theorem**, named after Kolmogorov, Arnold and Moser. We do not prove it here. Proofs are in [@arnold1963] and, for maps of an annulus, in [@moser1962]. A survey with many extensions is in [@arnold1989, Appendix 8].
 
-Read the statement slowly. It speaks about all time, from $-\infty$ to $\infty$. On a surviving torus the actions stay near $I_*$ for ever, and the motion is quasi-periodic. For most initial points the answer to our second question is therefore that nothing dramatic happens. The theorem says nothing about the other points. They form a set of small measure, but this set is open and dense in general.
+Read the statement slowly. It speaks about all time, from $-\infty$ to $\infty$. On a surviving torus the actions stay near $I_*$ for ever, and the motion is quasi-periodic. For most initial points the answer to our second question is therefore that nothing dramatic happens. The theorem says nothing about the other points. They form a set of small measure. But for a fixed $\gamma$ the tori of claim 1 fill a closed set without interior points, so the rest is open and dense.
 
 @prop:kam-diophantine-measure explains why claim 2 follows from claim 1 in spirit. For small $\gamma$ most frequency vectors are Diophantine with $\gamma$ and $\tau$, and by the nondegeneracy condition so are the frequency vectors of most actions.
 
@@ -33,8 +33,8 @@ Read the statement slowly. It speaks about all time, from $-\infty$ to $\infty$.
 ::: example ex:kam-degenerate (Four integrable systems)
 - For free rotors, $H_0 = \frac12\sum I_j^2$, the matrix is the identity. The condition holds.
 - For harmonic oscillators, $H_0 = \sum\nu_jI_j$, the matrix is $0$. All tori have the same frequencies, and the theorem says nothing.
-- For the Kepler problem in space, $H_0$ depends on one action only, by @prop:larn-kepler-degenerate. The matrix has rank $1$. So the theorem does not apply to the planets directly. Arnold extended the theorem for this purpose [@arnold1963b].
-- For a periodic force, $\hat H_0 = H_0(I) + P$ in @eq:kam-extended, and the matrix has a zero row. Here a variant of the theorem needs only $\partial^2H_0/\partial I^2 \ne 0$, because the second frequency is $1$ and never changes. For $n = 1$ this is @thm:kam-twist.
+- For the Kepler problem in space, $H_0$ depends on one action only, by @prop:hjac-delaunay. The matrix has rank $1$. So the theorem does not apply to the planets directly. Arnold extended the theorem for this purpose [@arnold1963b].
+- For a periodic force, $\hat H_0 = H_0(I) + P$ in @eq:kam-extended, and the matrix has a zero row. Here a variant of the theorem needs only $\det(\partial^2H_0/\partial I^2) \ne 0$, because the second frequency is $1$ and never changes. For $n = 1$ this is @thm:kam-twist.
 :::
 
 ## Why the proof works

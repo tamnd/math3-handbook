@@ -68,7 +68,7 @@ The kicked rotor for $K = 0.5$, with $40$ starts. Around $(\pi, 0)$ lie closed c
 
 *Medium kicks,* $K = 0.97$. This is @fig:kam-opening. Chaotic bands have grown around the saddles, and a few circles still separate them.
 
-*Strong kicks,* $K = 2$. This is @fig:kam-rotor-large. No circle goes around the cylinder. The orbit from $(0.1, 0)$ climbs, and after $100\,000$ kicks its largest $\lvert p\rvert$ is more than $50$. The exact value has no meaning, because two orbits that start $10^{-9}$ apart are more than $1$ apart after $40$ kicks. For $K = 0.5$ the same two orbits stay within $10^{-6}$.
+*Strong kicks,* $K = 2$. This is @fig:kam-rotor-large. No circle goes around the cylinder. The orbit from $(0.1, 0)$ climbs, and after $100\,000$ kicks its largest $\lvert p\rvert$ is more than $50$ in our run. The exact value has no meaning, because two orbits that start $10^{-9}$ apart are more than $1$ apart after $40$ kicks. For $K = 0.5$ the same two orbits are still within $10^{-6}$ after $40$ kicks.
 :::
 
 ::: figure fig:kam-rotor-large {fig=c8-kam-rotor-large width=0.7}
@@ -82,7 +82,7 @@ One invariant circle that goes around the cylinder is a wall. Its copies under $
 ::: theorem thm:kam-twist (Twist theorem)
 Let $\alpha \colon [a, b] \to \mathbb{R}$ be smooth with $\alpha' \ne 0$, and let
 $$ f_\varepsilon(\theta, r) = \bigl( \theta + \alpha(r) + \varepsilon F(\theta, r) , \; r + \varepsilon G(\theta, r) \bigr) $$ {#eq:kam-twist}
-with $F$ and $G$ smooth and of period $2\pi$ in $\theta$. Suppose that each closed curve around the annulus that is close to a circle $r = \text{const}$ meets its image under $f_\varepsilon$. Let $\beta$ lie strictly between $\alpha(a)$ and $\alpha(b)$, and let $(\beta, 2\pi)$ be Diophantine. Then for small $\varepsilon > 0$ there is a closed invariant curve around the annulus, close to $\alpha(r) = \beta$, on which $f_\varepsilon$ is a rotation by $\beta$ in a suitable angle.
+with $F$ and $G$ smooth and of period $2\pi$ in $\theta$. They may also depend smoothly on $\varepsilon$. Suppose that each closed curve around the annulus that is close to a circle $r = \text{const}$ meets its image under $f_\varepsilon$. Let $\beta$ lie strictly between $\alpha(a)$ and $\alpha(b)$, and let $(\beta, 2\pi)$ be Diophantine. Then for small $\varepsilon > 0$ there is a closed invariant curve around the annulus, close to $\alpha(r) = \beta$, on which $f_\varepsilon$ is a rotation by $\beta$ in a suitable angle.
 :::
 
 Moser proved this in 1962 [@moser1962], and it is enough that $F$ and $G$ have sufficiently many derivatives. We do not prove it here. The condition on closed curves replaces the Hamiltonian structure. It holds for the kicked rotor. The mean of $K\sin q$ is $0$, so a curve around the cylinder and its image have the same area below them, and they must meet. With $\alpha(p) = p$ and $\varepsilon = K$ the theorem gives infinitely many invariant circles for small $K$.

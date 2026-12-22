@@ -202,7 +202,7 @@ Now $H = E' + \langle\nu, I'\rangle + \frac12\langle QI', I'\rangle + \varepsilo
 :::
 
 ::: solution exr:kam-compute-rotor
-The function `Rotor` in `examples/C8/kam` does the steps. The pictures are @fig:kam-rotor-small and @fig:kam-rotor-large. For $K = 0.5$ the largest $\lvert p\rvert$ is between $1.44$ and $1.47$. A change of the start by $10^{-9}$ changes the point after $40$ kicks by less than $10^{-6}$. For $K = 2$ the largest $\lvert p\rvert$ is more than $50$. After $40$ kicks the two orbits have nothing in common, and their distance is more than $1$. So your value will differ from ours: rounding errors act like a change of the start. What agrees is the picture as a whole, and the fact that $p$ becomes large.
+The function `Rotor` in `examples/C8/kam` does the steps. The pictures are @fig:kam-rotor-small and @fig:kam-rotor-large. For $K = 0.5$ the largest $\lvert p\rvert$ is between $1.44$ and $1.47$. A change of the start by $10^{-9}$ changes the point after $40$ kicks by less than $10^{-6}$. For $K = 2$ the largest $\lvert p\rvert$ is more than $50$ in our run. After $40$ kicks the two orbits have nothing in common, and their distance is more than $1$. So your value will differ from ours: rounding errors act like a change of the start. What agrees is the picture as a whole, and the fact that $p$ becomes large.
 :::
 
 ::: solution exr:kam-lean

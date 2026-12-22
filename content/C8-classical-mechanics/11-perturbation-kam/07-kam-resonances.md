@@ -45,7 +45,7 @@ The main island of the kicked rotor. (a) Orbits for $K = 0.3$ and the separatric
 
 ## Overlap
 
-Chirikov asked when the separate pendulums stop to be separate [@chirikov1979]. The resonances of the rotor have the distance $2\pi$. Their islands touch, in the pendulum picture, when
+Chirikov asked when the separate pendulums stop being separate [@chirikov1979]. The resonances of the rotor have the distance $2\pi$. Their islands touch, in the pendulum picture, when
 $$ 4\sqrt K = 2\pi , \qquad K = \frac{\pi^2}4 \approx 2.47 . $$ {#eq:kam-chirikov}
 Beyond this value an orbit can pass from one resonance to the next. This is a rule and not a theorem. The true value is near $0.97$, so the rule is too optimistic about order. It ignores the resonances between the main ones, such as the one at $p = \pi$, and it ignores the chaotic layers at the separatrices. Its strength is that it gives a quick estimate where nothing else does.
 
@@ -59,7 +59,7 @@ and looked for a second integral [@henon1964]. They drew the points where orbits
 
 An energy surface has the dimension $2n - 1$, and an invariant torus has the dimension $n$. For $n = 2$ these are $3$ and $2$. So a torus divides the energy surface, and an orbit between two tori can never leave. In this case the KAM theorem gives stability for all initial points, even for those in the gaps, if $H$ satisfies a nondegeneracy condition on each energy surface.
 
-For $n \ge 3$ the dimensions are $5$ and $3$, or worse. A torus of dimension $3$ does not divide a space of dimension $5$, as a curve does not divide $\mathbb{R}^3$. The gaps form a connected network. Arnold gave an example of a system in which an orbit moves through the network, so its action changes by a fixed amount for each small $\varepsilon > 0$ [@arnold1964]. This motion is called Arnold diffusion. In the example it is extremely slow. Whether it occurs in typical systems is a hard problem.
+For $n \ge 3$ the dimensions are $5$ and $3$, or worse. A torus of dimension $3$ does not divide a space of dimension $5$, as a curve does not divide $\mathbb{R}^3$. The gaps form a connected network. Arnold gave an example of a system in which an orbit moves through the network, so its action changes by a fixed amount, however small the perturbation is [@arnold1964]. This motion is called Arnold diffusion. Whether it occurs in typical systems is a hard problem.
 
 ::: check chk:kam-resonances
 1. Find $z$, $a$ and the width of the layer for $H_0 = \frac12(I_1^2 + I_2^2)$ and $\varepsilon H_1 = \varepsilon\cos(\varphi_1 - \varphi_2)$. In which direction do the actions move?
