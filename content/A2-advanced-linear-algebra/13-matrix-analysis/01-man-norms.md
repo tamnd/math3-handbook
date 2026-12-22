@@ -12,6 +12,9 @@ A norm on a vector space $V$ over $F$ is a function $x \mapsto \lVert x \rVert$ 
 3. $\lVert x + y \rVert \le \lVert x \rVert + \lVert y \rVert$.
 :::
 
+::: lean def:man-norm
+:::
+
 On $F^n$ we use three norms:
 $$ \lVert x \rVert_1 = \sum_{i=1}^n |x_i| , \qquad \lVert x \rVert_2 = \Big( \sum_{i=1}^n |x_i|^2 \Big)^{1/2} , \qquad \lVert x \rVert_\infty = \max_i |x_i| . $$ {#eq:man-p-norms}
 The 2-norm is the length of A1 and of Chapter 8. The rules hold at once for the 1-norm and the max norm, and for the 2-norm rule 3 is the triangle inequality of Chapter 8. @fig:man-unit-balls shows the unit balls in $\mathbb{R}^2$.
@@ -32,6 +35,9 @@ $$ \lVert A \rVert = \max_{x \ne 0} \frac{\lVert A x \rVert}{\lVert x \rVert} = 
 We write $\lVert A \rVert_1$, $\lVert A \rVert_2$ and $\lVert A \rVert_\infty$ for the operator norms of the three norms of @eq:man-p-norms.
 :::
 
+::: lean def:man-operator-norm
+:::
+
 The maximum exists because $x \mapsto \lVert Ax \rVert$ is continuous and the unit sphere is closed and bounded. The operator norm is the largest factor by which $A$ stretches a vector, and @fig:man-operator-norm shows it for the 2-norm and the max norm. For the 2-norm it is the spectral norm of A1.
 
 ::: figure fig:man-operator-norm {fig=a2-man-operator-norm width=0.95}
@@ -45,6 +51,9 @@ $$ \lVert A x \rVert \le \lVert A \rVert \, \lVert x \rVert , \qquad \lVert A B 
 
 ::: proof
 The three rules of a norm for $\lVert A \rVert$ follow from those for $\lVert A x \rVert$ by taking the maximum. The first inequality is the definition. For the second, $\lVert ABx \rVert \le \lVert A \rVert \, \lVert Bx \rVert \le \lVert A \rVert \, \lVert B \rVert \, \lVert x \rVert$. The last rule holds because $Ix = x$.
+:::
+
+::: lean prop:man-operator-norm-rules
 :::
 
 A norm on matrices with $\lVert AB \rVert \le \lVert A \rVert \, \lVert B \rVert$ is called submultiplicative. The Frobenius norm is one, but it is not an operator norm, since $\lVert I \rVert_F = \sqrt n$. The three operator norms of @eq:man-p-norms have formulas.

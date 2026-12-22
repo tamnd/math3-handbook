@@ -1,7 +1,7 @@
 ---
 title: Công thức theo điểm
 source: content/F6-category-theory/11-kan-extensions/03-kan-pointwise.md
-source_hash: "87afd18a"
+source_hash: "e19cd460"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \lambda_{(c, a)} = L(a) \circ \eta_c \colon F(c) \to L(d) , \qquad (c, a) \in
 tạo thành một đối nón trên $F \circ P_d$. Mở rộng đó là một **mở rộng Kan theo điểm** khi đối nón này là một đối giới hạn với mỗi $d$. Một cách đối ngẫu, một mở rộng Kan phải $(R, \varepsilon)$ là theo điểm khi các cấu xạ $\varepsilon_c \circ R(a) \colon R(d) \to F(c)$, với $(c, a)$ trong $(d \downarrow K)$, tạo thành một giới hạn với mỗi $d$.
 :::
 
+::: lean def:kan-pointwise
+:::
+
 Các cấu xạ này tạo thành một đối nón: với $h \colon (c, a) \to (c', a')$, tính tự nhiên của $\eta$ cho $L(a') \circ \eta_{c'} \circ F(h) = L(a') \circ L(K(h)) \circ \eta_c = L(a) \circ \eta_c$. Vậy một mở rộng Kan theo điểm thỏa mãn
 $$ (\operatorname{Lan}_K F)(d) = \operatorname{colim}_{(c, a) \in (K \downarrow d)} F(c) , \qquad (\operatorname{Ran}_K F)(d) = \lim_{(c, a) \in (d \downarrow K)} F(c) . $$ {#eq:kan-pointwise}
 
@@ -35,6 +38,9 @@ Với $g \colon d \to d'$, các cấu xạ $\lambda^{d'}_{(c, g \circ a)}$ tạo
 Cho $S \colon \mathcal{D} \to \mathcal{E}$ là một hàm tử, và cho $\alpha \colon F \Rightarrow S \circ K$. Với $h \colon (c, a) \to (c', a')$ ta có $S(a') \circ \alpha_{c'} \circ F(h) = S(a') \circ S(K(h)) \circ \alpha_c = S(a) \circ \alpha_c$. Vậy các cấu xạ $S(a) \circ \alpha_c$ tạo thành một đối nón trên $F \circ P_d$, và chúng phân tích thành $\beta_d \circ \lambda^d_{(c, a)}$ với đúng một $\beta_d \colon L(d) \to S(d)$. Với $g \colon d \to d'$, các cấu xạ $S(g) \circ \beta_d$ và $\beta_{d'} \circ L(g)$ trùng nhau trên mỗi $\lambda^d_{(c, a)}$, vì cả hai đều cho $S(g \circ a) \circ \alpha_c$. Vậy chúng bằng nhau, và $\beta$ là tự nhiên. Tại $(c, 1_{K(c)})$ ta được $\beta_{K(c)} \circ \eta_c = \alpha_c$, đó chính là @eq:kan-left.
 
 Cho $\beta'$ là một phép biến đổi khác với $\beta' K \circ \eta = \alpha$. Khi đó $\beta'_d \circ \lambda^d_{(c, a)} = \beta'_d \circ L(a) \circ \eta_c = S(a) \circ \beta'_{K(c)} \circ \eta_c = S(a) \circ \alpha_c$. Vậy $\beta' = \beta$ theo tính duy nhất của phân tích. Chứng minh cho các mở rộng Kan phải là chứng minh đối ngẫu.
+:::
+
+::: lean thm:kan-pointwise
 :::
 
 Các phạm trù $(K \downarrow d)$ là nhỏ, vì $\mathcal{C}$ nhỏ và $\mathcal{D}$ nhỏ địa phương. Vậy khi $\mathcal{E}$ đối đầy đủ (@def:lim-complete), mỗi hàm tử $F$ có một mở rộng Kan trái theo điểm dọc theo $K$. Hai mở rộng Kan trái của $F$ đẳng cấu với nhau qua một đẳng cấu tôn trọng các đơn vị, nên trong trường hợp này mọi mở rộng Kan trái của $F$ dọc theo $K$ đều là theo điểm. Trong $\mathsf{Set}$, @prop:lim-set tính đối giới hạn: $(\operatorname{Lan}_K F)(d)$ là tập các cặp $((c, a), x)$ với $x \in F(c)$, lấy thương theo quan hệ tương đương sinh bởi $((c, a), x) \sim ((c', a'), F(h)(x))$ với $h \colon (c, a) \to (c', a')$.

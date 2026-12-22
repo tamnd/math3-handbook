@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/10-monoidal-closed/exercises.md
-source_hash: "eec54007"
+source_hash: "21142aec"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ example {C : Type*} [Category C] [MonoidalCategory C] [MonoidalClosed C] (A X Y 
     (A ⊗ X ⟶ Y) ≃ (X ⟶ (ihom A).obj Y) := by
   sorry
 ```
+:::
+
+::: lean exr:mcc-lean
 :::
 
 ## Cùng trao đổi

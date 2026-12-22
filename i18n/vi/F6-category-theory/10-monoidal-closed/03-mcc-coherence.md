@@ -1,7 +1,7 @@
 ---
 title: Tính nhất quán và hàm tử monoidal
 source: content/F6-category-theory/10-monoidal-closed/03-mcc-coherence.md
-source_hash: "4ff68474"
+source_hash: "fe28db01"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bốn vật có năm cách đặt dấu ngoặc, là năm đỉnh của ngũ gi�
 
 ::: theorem thm:mcc-coherence (Định lý nhất quán)
 Cho $\mathcal{C}$ là một phạm trù monoidal. Với hai từ $W$ và $W'$ và mỗi cách chọn các vật của $\mathcal{C}$ cho các biến, hai cấu xạ hình thức bất kỳ từ $W$ tới $W'$ cho cùng một cấu xạ của $\mathcal{C}$. Hơn nữa, $\mathcal{C}$ tương đương với một phạm trù monoidal chặt qua một hàm tử monoidal mạnh (@def:mcc-monoidal-functor).
+:::
+
+::: lean thm:mcc-coherence
 :::
 
 Đây là **định lý nhất quán**. Mac Lane chứng minh nó năm 1963, cùng với một phiên bản cho phép đối xứng [@maclane1963natural], và về sau Kelly chỉ ra rằng một số tiên đề của ông suy ra từ các tiên đề còn lại. Ta trình bày ý tưởng cho các từ không chứa $I$. Ta gọi một từ là đặt ngoặc về bên phải khi nó có dạng $x_1 \otimes (x_2 \otimes (x_3 \otimes \cdots))$. Một bước áp dụng một phép kết hợp $\alpha$, không phải nghịch đảo của nó, dời các dấu ngoặc sang phải, và một số hữu hạn bước như vậy đưa mỗi từ về từ đặt ngoặc về bên phải. Hai bước đầu tiên khác nhau có thể tác động lên các phần tách rời của từ, và khi đó chúng giao hoán vì $\otimes$ là một hàm tử và $\alpha$ tự nhiên. Nếu không, chúng chồng lên nhau trên bốn nhân tử, và ngũ giác lấp chỗ hở. Bằng quy nạp theo độ dài của đường đi dài nhất, hai đường đi bất kỳ gồm các bước như vậy từ $W$ tới từ đặt ngoặc về bên phải đều bằng nhau. Khi đó một cấu xạ hình thức $W \to W'$ bằng đường đi từ $W$ tới từ đặt ngoặc về bên phải, tiếp theo là nghịch đảo của đường đi từ $W'$. Để xử lý vật đơn vị, ta cần tam giác và hai đẳng thức suy ra từ ngũ giác và tam giác, $\lambda_{A \otimes B} \circ \alpha_{I, A, B} = \lambda_A \otimes 1_B$ và $\lambda_I = \rho_I$. @exr:mcc-coherence yêu cầu bạn làm các chi tiết của phần thứ nhất.
@@ -63,6 +66,9 @@ $$ F(\lambda_A) \circ \varphi_{I, A} \circ (\varphi_0 \otimes 1_{F(A)}) = \lambd
 với mọi vật $A$, $B$ và $C$. Nó là một **hàm tử monoidal mạnh** khi $\varphi_0$ và mỗi $\varphi_{A, B}$ là đẳng cấu, và là chặt khi chúng là các cấu xạ đồng nhất. Mathlib và nhiều sách gọi một hàm tử monoidal mạnh là **hàm tử monoidal**, và ta theo cách gọi đó.
 :::
 
+::: lean def:mcc-monoidal-functor
+:::
+
 Sau đây là ba ví dụ.
 
 1. *Hàm tử quên.* Cho $U \colon \mathsf{Vect}_K \to \mathsf{Set}$ quên cấu trúc tuyến tính. Với $\varphi(v, w) = v \otimes w$ và $\varphi_0(\ast) = 1$, nó là monoidal lỏng từ $(\mathsf{Vect}_K, \otimes, K)$ tới $(\mathsf{Set}, \times, 1)$: cả hai vế của đẳng thức thứ nhất đều gửi $((u, v), w)$ tới $u \otimes (v \otimes w)$. Nó không mạnh: tensor $e_1 \otimes e_1 + e_2 \otimes e_2$ của $K^2 \otimes K^2$ không phải là một tensor thuần, nên nó không phải là một giá trị của $\varphi$.
@@ -79,6 +85,9 @@ làm cho $X \mapsto K^{(X)}$ thành một hàm tử monoidal mạnh từ $(\math
 Ánh xạ $(u, v) \mapsto \sum_{x, y} u_x v_y e_{(x, y)}$ song tuyến tính, nên theo @thm:tp-universal nó cho một ánh xạ tuyến tính $\varphi_{X, Y}$ với $\varphi(e_x \otimes e_y) = e_{(x, y)}$. Ánh xạ tuyến tính $\psi$ với $\psi(e_{(x, y)}) = e_x \otimes e_y$ được xác định trên một cơ sở. Khi đó $\varphi \psi$ cố định mỗi $e_{(x, y)}$, và $\psi \varphi$ cố định mỗi $e_x \otimes e_y$, và các tensor này sinh ra $K^{(X)} \otimes K^{(Y)}$, vì $u \otimes v = \sum_{x, y} u_x v_y \, e_x \otimes e_y$. Vậy $\varphi$ là một đẳng cấu, và $\varphi_0$ cũng vậy.
 
 Với các ánh xạ $f \colon X \to X'$ và $g \colon Y \to Y'$, cả $\varphi \circ (K^{(f)} \otimes K^{(g)})$ lẫn $K^{(f \times g)} \circ \varphi$ đều gửi $e_x \otimes e_y$ tới $e_{(f(x), g(y))}$, nên $\varphi$ tự nhiên. Trong đẳng thức thứ nhất của @def:mcc-monoidal-functor, cả hai vế đều gửi $(e_x \otimes e_y) \otimes e_z$ tới $e_{(x, (y, z))}$. Trong đẳng thức thứ hai, cả hai vế đều gửi $c \otimes e_x$ tới $c e_x$, và đẳng thức thứ ba cũng vậy. Các vectơ này sinh ra các miền nguồn, nên các đẳng thức đúng.
+:::
+
+::: lean prop:mcc-free-strong
 :::
 
 Với các tập hữu hạn, mệnh đề cho $|X \times Y| = |X| \cdot |Y|$ như một đẳng thức về số chiều.

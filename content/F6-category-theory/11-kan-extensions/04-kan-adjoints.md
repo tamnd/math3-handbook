@@ -41,6 +41,9 @@ $$ \mu S K \circ A B \beta K \circ A \nu L K \circ A \eta = \beta K \circ \mu A 
 by the naturality of $\mu$ and the triangle identity $\mu A \circ A \nu = 1$. So $\beta \mapsto \beta K \circ A \eta$ is a bijection, which is @eq:kan-left for $(A L, A \eta)$.
 :::
 
+::: lean prop:kan-preserve
+:::
+
 Three instances follow.
 
 1. *Colimits.* With @prop:kan-limits, the proposition says that a left adjoint preserves colimits, as in @thm:adj-preserves-limits.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/03-duality/exercises.md
-source_hash: "e96ff8e7"
+source_hash: "a5f87875"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,6 +71,9 @@ Trong Lean với Mathlib, `Module.Dual K V` là không gian đối ngẫu, và `
 1. Với một cơ sở `b` được đánh chỉ số bởi một kiểu hữu hạn, `b.dualBasis i (b j)` bằng `1` khi `j = i` và bằng `0` trong các trường hợp khác.
 2. `f.dualMap ψ v = ψ (f v)`.
 3. Nếu `V` hữu hạn chiều thì `finrank K U + finrank K U.dualAnnihilator = finrank K V`.
+:::
+
+::: lean exr:dual-lean
 :::
 
 ::: exercise exr:dual-annihilator-basis-proof {level=3}

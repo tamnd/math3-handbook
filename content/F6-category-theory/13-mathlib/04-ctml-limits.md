@@ -34,6 +34,9 @@ The existence of a limit is a proposition.
 For a functor `F : J ⥤ C`, the proposition `HasLimit F` says that there is a limit cone of `F`. Its field is `exists_limit : Nonempty (LimitCone F)`, where a `LimitCone F` is a cone with a term of `IsLimit`.
 :::
 
+::: lean def:ctml-has-limit
+:::
+
 A proof of a proposition carries no data, so a proof of `HasLimit F` does not tell which limit. Mathlib then picks one by the axiom of choice: `getLimitCone F` is `Classical.choice HasLimit.exists_limit`. The vertex of the chosen cone is `limit F`, and its legs are `limit.π F j`. The morphism to it from a cone `c` is `limit.lift F c : c.pt ⟶ limit F`. The lemma `limit.hom_ext` says that two morphisms `f f' : X ⟶ limit F` are equal when `f ≫ limit.π F j = f' ≫ limit.π F j` for each `j`. It is the uniqueness part of the universal property of @def:lim-limit, in the form that a proof uses. @fig:ctml-limits sets the two forms side by side.
 
 ::: figure fig:ctml-limits {fig=f6-ctml-limits width=0.95}
@@ -52,6 +55,9 @@ Let `J : Type v` be a category, and let `F : J ⥤ Type (max v u)` be a functor.
 
 ::: proof
 For a cone `s` and an element `v` of its vertex, the lift sends `v` to the family `j ↦ s.π.app j v`. The family is compatible by the naturality of `s.π`, and the lift commutes with the legs by its definition. A morphism `m` that commutes with the legs has `(m v) j = s.π.app j v` for each `j`, so `m` is the lift. This is the proof of @prop:lim-set, and the definition of `Types.limitConeIsLimit` follows it.
+:::
+
+::: lean prop:ctml-types-limits
 :::
 
 The universe `max v u` lets the shape `J` live in a lower universe than the types of the diagram. With an instance in the same file, the category `Type u` has all limits, and the line `example : HasLimits (Type u) := inferInstance` checks it. Here are three limits of types.

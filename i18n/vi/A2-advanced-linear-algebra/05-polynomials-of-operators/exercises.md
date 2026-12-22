@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/exercises.md
-source_hash: "bb410466"
+source_hash: "1d6e1120"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Cho $A = \begin{bmatrix} 1 & 1 & 0 & 0 \\ -1 & 3 & 0 & 0 \\ 0 & 0 & 2 & 0 \\ 1 &
 
 ::: exercise exr:minp-lean {level=2 lean=true}
 Trong Lean với Mathlib, định lý Cayley-Hamilton cho một ma trận vuông $M$ trên một vành giao hoán là `Matrix.aeval_self_charpoly M`, nói rằng `aeval M M.charpoly = 0`. Hãy dùng nó để chứng tỏ rằng mọi ma trận $A$ cỡ $2 \times 2$ trên $\mathbb{Q}$ thỏa $A^2 - (\operatorname{tr} A) A + (\det A) I = 0$. Bổ đề `Matrix.charpoly_fin_two` cho đa thức đặc trưng của một ma trận cỡ $2 \times 2$.
+:::
+
+::: lean exr:minp-lean
 :::
 
 ::: exercise exr:minp-derivative {level=2}

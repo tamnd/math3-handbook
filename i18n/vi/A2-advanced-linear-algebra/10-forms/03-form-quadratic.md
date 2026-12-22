@@ -1,7 +1,7 @@
 ---
 title: Dạng toàn phương trên một trường
 source: content/A2-advanced-linear-algebra/10-forms/03-form-quadratic.md
-source_hash: "528586ed"
+source_hash: "89672c3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ là các song ánh ngược nhau giữa các dạng song tuyến tính đối x�
 
 ::: proof
 Nếu $Q(v) = B(v, v)$ với $B$ đối xứng, thì $Q(u + v) - Q(u) - Q(v) = B(u, v) + B(v, u) = 2B(u, v)$, nên @eq:form-polarization trả lại $B$. Ngược lại, cho $Q$ là một dạng toàn phương và $B = \frac12B_Q$. Khi đó $B$ song tuyến tính và đối xứng, và $B(v, v) = \frac12(Q(2v) - 2Q(v)) = \frac12(4Q(v) - 2Q(v)) = Q(v)$.
+:::
+
+::: lean thm:form-polarization
 :::
 
 Viết bằng ma trận, đa thức $\sum_{i \le j} c_{ij}x_ix_j$ ứng với ma trận đối xứng có các phần tử đường chéo $c_{ii}$ và các phần tử $c_{ij}/2$ ngoài đường chéo. Vậy $x_1^2 + 6x_1x_2 + 5x_2^2$ có ma trận $\begin{pmatrix} 1 & 3 \\ 3 & 5 \end{pmatrix}$. Hai dạng toàn phương tương đương đúng khi các ma trận của chúng tương đẳng, và @thm:form-orthogonal-basis nói rằng mọi dạng toàn phương đều tương đương với một [dạng chéo]{.idx} $d_1x_1^2 + \dots + d_nx_n^2$. Trường hợp thực là phương pháp Lagrange: bổ sung thành bình phương, mỗi lần một biến.

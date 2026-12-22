@@ -14,6 +14,9 @@ $$ \mu \circ (\mu \otimes 1_M) = \mu \circ (1_M \otimes \mu) \circ \alpha_{M, M,
 A morphism of monoid objects $f \colon (M, \mu, \eta) \to (N, \mu', \eta')$ is a morphism $f \colon M \to N$ with $f \circ \mu = \mu' \circ (f \otimes f)$ and $f \circ \eta = \eta'$.
 :::
 
+::: lean def:mcc-monoid-object
+:::
+
 The first equation is the associative law, as @fig:mcc-monoid-object shows, and the other two are the unit laws. In a symmetric monoidal category, a monoid object is commutative when $\mu \circ \sigma_{M, M} = \mu$.
 
 ::: figure fig:mcc-monoid-object {fig=f6-mcc-monoid-object width=0.95}
@@ -34,6 +37,9 @@ In each case the morphisms of monoid objects are the homomorphisms, the continuo
 2. By the universal property of the tensor product of abelian groups, a homomorphism $\mu \colon M \otimes M \to M$ is a biadditive map $M \times M \to M$, that is, a multiplication that distributes over addition on both sides. A homomorphism $\eta \colon \mathbb{Z} \to M$ is given by the element $1_M = \eta(1)$. The associative law holds on the generators $(a \otimes b) \otimes c$ exactly when the multiplication is associative. The first unit law on $1 \otimes a$ reads $1_M a = a$, and it holds on all $n \otimes a$ by biadditivity. So the monoid objects are the rings with a unit, and the morphisms are the ring homomorphisms.
 3. The same argument with bilinear maps over $K$ gives an associative multiplication on $M$ that is bilinear, with a unit $1_M = \eta(1)$. This is an algebra over $K$.
 4. The argument of part 1 applies. A map from the point is continuous, so the only new condition is that $\mu$ is continuous.
+:::
+
+::: lean thm:mcc-monoid-objects
 :::
 
 Commutative monoid objects are commutative monoids, commutative rings and commutative algebras. Since $\mathbb{Z}/6 \otimes \mathbb{Z}/6$ is cyclic with the generator $1 \otimes 1$, a ring structure on the group $\mathbb{Z}/6$ is given by $k = \mu(1 \otimes 1)$, which must be a unit. @fig:mcc-monoid-object shows the case $k = 1$.
@@ -58,6 +64,9 @@ $$ (\mu \otimes 1_T)_X = T(1_{T(X)}) \circ \mu_{T(X)} = \mu_{T(X)} , \qquad (1_T
 In the same way $(\eta \otimes 1_T)_X = \eta_{T(X)}$ and $(1_T \otimes \eta)_X = T(\eta_X)$. At the object $X$ the three equations of @def:mcc-monoid-object become
 $$ \mu_X \circ \mu_{T(X)} = \mu_X \circ T(\mu_X) , \qquad \mu_X \circ \eta_{T(X)} = 1_{T(X)} , \qquad \mu_X \circ T(\eta_X) = 1_{T(X)} , $$
 and these are the laws of @def:mnd-monad. Two natural transformations are equal when their components are equal, so the two sets of conditions agree.
+:::
+
+::: lean thm:mcc-endofunctor-monads
 :::
 
 This is the meaning of the phrase "a monad is a monoid in the category of endofunctors". @fig:mcc-endofunctors traces the associative law for the monad $T = M \times -$ of a monoid $M$, which the third instance above gives. Its multiplication is $\mu_X(m, (n, x)) = (m n, x)$ and its unit is $\eta_X(x) = (e, x)$.
