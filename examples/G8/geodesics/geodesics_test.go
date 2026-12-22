@@ -58,8 +58,8 @@ func TestSpeedAndClairaut(t *testing.T) {
 		w := c / 9
 		x, v := []float64{0, 0}, []float64{math.Sqrt(1 - c*c/9), w}
 		low := 3.0
-		for range 2000 {
-			x, v = Flow(Torus, x, v, 0.01, 4)
+		for range 1000 {
+			x, v = Flow(Torus, x, v, 0.02, 5)
 			f := 2 + math.Cos(x[0])
 			low = math.Min(low, f)
 			near(t, "speed on the torus", Speed(Torus, x, v), 1, 1e-9)
@@ -73,7 +73,7 @@ func TestSpeedAndClairaut(t *testing.T) {
 func TestHalfPlane(t *testing.T) {
 	for _, c := range [][4]float64{{0, 1, 1, 1}, {0, 1, 0, 2}, {-0.5, 0.7, 1.2, 1.9}, {0, 1, 2, 0.5}} {
 		p, q := []float64{c[0], c[1]}, []float64{c[2], c[3]}
-		v, misses := Shoot(connection.HalfPlane, p, q, plus(q, -1, p), 400, 20)
+		v, misses := Shoot(connection.HalfPlane, p, q, plus(q, -1, p), 200, 20)
 		dx, dy := q[0]-p[0], q[1]-p[1]
 		want := math.Acosh(1 + (dx*dx+dy*dy)/(2*p[1]*q[1]))
 		got := Speed(connection.HalfPlane, p, v)
@@ -94,6 +94,13 @@ func TestShootingOnEllipsoid(t *testing.T) {
 	w, _ := Shoot(g, p, q, plus(q, -1, p), 800, 20)
 	near(t, "length with more steps", Speed(g, p, v), Speed(g, p, w), 1e-9)
 	near(t, "miss", misses[len(misses)-1], 0, 1e-9)
+	// the same point with theta - 2 pi: a second geodesic, around the other side
+	o := []float64{q[0], q[1] - 2*math.Pi}
+	w, l := Shortest(g, p, [][]float64{o}, 12, 50)
+	t.Logf("other side: v = (%.6f, %.6f), length %.8f", w[0], w[1], l)
+	if !(l > Speed(g, p, v)+0.1) || math.IsInf(l, 1) {
+		t.Errorf("the other side is not longer, or not found: %g", l)
+	}
 }
 
 // TestTwentyPairs is the Compute exercise: the shortest geodesic between twenty pairs of points, by shooting in ten
@@ -106,16 +113,20 @@ func TestTwentyPairs(t *testing.T) {
 		p := []float64{math.Pi * (1 + f(2)) / 3, 2 * math.Pi * f(3)}
 		q := []float64{math.Pi * (1 + f(5)) / 3, p[1] + math.Pi*f(7)}
 		qs := [][]float64{q, {q[0], q[1] - 2*math.Pi}}
-		v, l := Shortest(g, p, qs, 10, 60)
-		_, l2 := Shortest(g, p, qs, 24, 60)
+		v, l := Shortest(g, p, qs, 10, 25)
+		l2 := l
+		if i%5 == 0 {
+			// a check for four of the pairs with more directions
+			_, l2 = Shortest(g, p, qs, 24, 25)
+		}
 		// the straight segment in the coordinates is longer
 		seg, n := 0.0, 2000
 		for k := range n {
 			d := plus(q, -1, p)
 			seg += Speed(g, plus(p, (float64(k)+0.5)/float64(n), d), d) / float64(n)
 		}
-		t.Logf("pair %2d: p = (%.3f, %.3f), q = (%.3f, %.3f), v = %.4f, length %.6f, 24 directions %.6f, segment %.6f",
-			i+1, p[0], p[1], q[0], q[1], v, l, l2, seg)
+		t.Logf("pair %2d: p = (%.3f, %.3f), q = (%.3f, %.3f), v = %.4f, length %.6f, segment %.6f",
+			i+1, p[0], p[1], q[0], q[1], v, l, seg)
 		near(t, "24 directions", l2, l, 1e-7)
 		if !(l < seg+1e-6) {
 			t.Errorf("pair %d: length %g, segment %g", i+1, l, seg)

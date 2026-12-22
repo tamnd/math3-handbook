@@ -69,15 +69,15 @@ func Shoot(g Metric, p, q, v []float64, n, steps int) ([]float64, []float64) {
 	m := miss(v)
 	misses := []float64{norm(m)}
 	for len(misses) <= steps && norm(m) > 1e-11 {
-		w := solve(derivative(miss, v), m)
-		s := 1.0
-		for !(norm(miss(plus(v, s, w))) < norm(m)) {
-			if s /= 2; s < 1e-3 {
+		w, s := solve(derivative(miss, v), m), 1.0
+		next := miss(plus(v, s, w))
+		for !(norm(next) < norm(m)) {
+			if s /= 2; s < 0.05 {
 				return v, misses
 			}
+			next = miss(plus(v, s, w))
 		}
-		v = plus(v, s, w)
-		m = miss(v)
+		v, m = plus(v, s, w), next
 		misses = append(misses, norm(m))
 	}
 	return v, misses
@@ -146,19 +146,23 @@ func solve(D [][]float64, b []float64) []float64 {
 
 // Shortest shoots from p to the points of qs in m directions each, and returns the vector of the shortest geodesic
 // that it finds with its length. The points of qs are different coordinates of one point of a surface. The length is
-// +Inf if no start leads to a point of qs.
+// +Inf if no start leads to a point of qs. The search uses n steps for each geodesic, and the last run uses 8n.
 func Shortest(g Metric, p []float64, qs [][]float64, m, n int) ([]float64, float64) {
-	var best []float64
+	var best, end []float64
 	length := math.Inf(1)
 	for _, q := range qs {
 		r := norm(plus(q, -1, p))
 		for i := range m {
 			s, c := math.Sincos(2 * math.Pi * float64(i) / float64(m))
-			v, misses := Shoot(g, p, q, []float64{r * c, r * s}, n, 12)
+			v, misses := Shoot(g, p, q, []float64{r * c, r * s}, n, 8)
 			if misses[len(misses)-1] < 1e-9 && Speed(g, p, v) < length {
-				best, length = v, Speed(g, p, v)
+				best, end, length = v, q, Speed(g, p, v)
 			}
 		}
+	}
+	if best != nil {
+		best, _ = Shoot(g, p, end, best, 8*n, 12)
+		length = Speed(g, p, best)
 	}
 	return best, length
 }
