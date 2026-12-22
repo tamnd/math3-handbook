@@ -4,7 +4,7 @@ title: "Link: curves of genus one"
 
 This section is for readers of T4. The later chapters do not depend on it.
 
-## Nonsingular cubics are not rational {#sec:rroc-link-t4 link=T4}
+## Nonsingular cubics are not rational {#sec:rroc-link-t4-cubics link=T4}
 
 Let $\mathbb{K}$ be a subfield of $\mathbb{C}$. In T4 a curve of genus one over $\mathbb{K}$ is a nonsingular plane cubic $C$ defined over $\mathbb{K}$ (@def:ctor-genus-one). Its complex points form a smooth projective plane curve $C(\mathbb{C})$ of degree $3$. By @prop:rroc-cubic-genus this is a compact Riemann surface of genus $1$, so the name agrees with topology. In the other direction, @prop:rroc-genus-one-cubic shows that each compact Riemann surface of genus $1$ is such a curve over $\mathbb{C}$.
 

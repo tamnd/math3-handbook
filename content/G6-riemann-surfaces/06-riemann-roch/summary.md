@@ -19,7 +19,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $W(D)$, $r(D)$ | for $D \geq 0$, the differentials with zero residues and poles of order at most $D(p) + 1$ at the points of $D$, and the rank of their periods | @sec:rroc-inequality |
+| $W(D)$ | for $D \geq 0$, the differentials with zero residues and poles of order at most $D(p) + 1$ at the points of $D$ | @sec:rroc-inequality |
+| $r(D)$ | the rank of the periods of the differentials in $W(D)$ | @sec:rroc-inequality |
 | $\mathcal{M}(X)$ | the field of the meromorphic functions on $X$ | @sec:rroc-laurent-tails |
 | $\mathcal{R}$, $\mathcal{R}(D)$ | the families of germs of meromorphic functions, and those with $\operatorname{ord}_p r_p \geq -D(p)$ | @sec:rroc-laurent-tails |
 | $\mathcal{T}(D)$ | the space of the Laurent tail divisors for $D$ | @sec:rroc-laurent-tails |
