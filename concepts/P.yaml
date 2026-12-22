@@ -894,7 +894,7 @@
 - id: kernel-density-estimate
   term:
     en: kernel density estimate
-    vi: ước lượng mật độ hạt nhân
+    vi: ước lượng mật độ hạch
   forms:
     en: [kernel density estimates]
   home: P2/01-descriptive-statistics/06-desc-density
