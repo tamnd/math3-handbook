@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.08pt" height="133.53pt" viewBox="0 0 374.08 133.53">
 <!-- figure n12-spub-gaussian from figs/N12/n12-spub-gaussian.py, function gaussian; fig:spub-gaussian -->
-<metadata id="m3-figure">{"name": "n12-spub-gaussian", "source": "figs/N12/n12-spub-gaussian.py", "function": "gaussian", "labels": ["fig:spub-gaussian"], "sha256": "370d6bd41bf57f2d9d2f29bef61b0982fc7b93913808cde7a29e5ab333ce9c19", "alt": "Two panels. Left: a curve that falls steeply from a spike at 0 and then decays slowly towards 0 by 10, with a histogram of nine bars, the first wide and the others narrow, whose tops follow the curve closely. Right: an increasing curve that rises quickly from 0 and levels off at 1 over root 2, about 0.71, marked by a dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "n12-spub-gaussian", "source": "figs/N12/n12-spub-gaussian.py", "function": "gaussian", "labels": ["fig:spub-gaussian"], "sha256": "6724c2b6564327017f536837632fd08fc0eb70ef03c79b9242cab2318c32f9e5", "alt": "Two panels. Left: a curve that falls steeply from a spike at 0 and then decays slowly towards 0 by 10, with a histogram of nine bars, the first narrow and the others wider to the right, whose tops follow the curve closely. Right: an increasing curve that rises quickly from 0 and levels off at 1 over root 2, about 0.71, marked by a dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
