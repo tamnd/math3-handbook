@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G8-riemannian-geometry/02-levi-civita-connection/exercises.md
-source_hash: "e37a8a84"
+source_hash: "716b0852"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Cho $G$ là một nhóm Lie với một mêtric song bất biến. Với một h
 :::
 
 ::: exercise exr:lcc-ambrose-singer {level=4 source=kobayashinomizu1963}
-Định lý của Ambrose và Singer [@kobayashinomizu1963, Chapter II, Section 8]. Cho $M$ là đa tạp đơn liên, và gọi $\mathfrak{h}_p$ là không gian sinh bởi mọi ánh xạ $P_c^{-1} R(u, v) P_c$ với các đường cong $c$ xuất phát từ $p$. Với một đường cong đóng trơn $c$ tại $p$, bạn có thể dùng một ánh xạ trơn $F \colon [0, 1]^2 \to M$ bằng $c$ trên cạnh trên và bằng $p$ trên ba cạnh còn lại.
+Định lý của Ambrose và Singer [@kobayashinomizu1963, Chapter 2, Section 8]. Cho $M$ là đa tạp đơn liên, và gọi $\mathfrak{h}_p$ là không gian sinh bởi mọi ánh xạ $P_c^{-1} R(u, v) P_c$ với các đường cong $c$ xuất phát từ $p$. Với một đường cong đóng trơn $c$ tại $p$, bạn có thể dùng một ánh xạ trơn $F \colon [0, 1]^2 \to M$ bằng $c$ trên cạnh trên và bằng $p$ trên ba cạnh còn lại.
 
 1. Cho $E$ là một phân thớ đường phức. Chứng minh rằng $P_c$ hoặc nghịch đảo của nó là $\exp \int F^* \Omega$.
 2. Chứng minh rằng $P_c \mathfrak{h}_p P_c^{-1} = \mathfrak{h}_q$ với mỗi đường cong $c$ từ $p$ đến $q$, và rằng $\mathfrak{h}_p$ đóng đối với $[A, B] = AB - BA$.

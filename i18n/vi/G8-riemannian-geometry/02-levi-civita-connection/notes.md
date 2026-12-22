@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G8-riemannian-geometry/02-levi-civita-connection/notes.md
-source_hash: "5d02c232"
+source_hash: "d45f3923"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Liên thông mới từ liên thông cũ"
 source: content/G8-riemannian-geometry/02-levi-civita-connection/04-lcc-induced.md
-source_hash: "c116290d"
+source_hash: "ef00eb6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Cho $E$ và $F$ là các phân thớ trên $M$ có liên thông, đều viết l
 :::
 
 ::: proof
-Quy tắc 1 không cần chứng minh. Trong quy tắc 4, thay $s$ bằng $hs$ với một hàm $h$. Các số hạng $(Xh) Bs$ triệt tiêu nhau, nên vế phải tuyến tính trên các hàm theo $s$. Vậy nó xác định một lát cắt $\nabla_X B$ của $\operatorname{Hom}(E, F)$. Quy tắc tích cho $B$ suy ra từ quy tắc tích trên $F$. Quy tắc 2 là trường hợp $F = M \times \mathbb{R}$ với liên thông tầm thường.
+Quy tắc 1 không cần chứng minh. Trong quy tắc 4, thay $s$ bằng $hs$ với một hàm $h$. Các số hạng $(Xh) Bs$ triệt tiêu nhau, nên vế phải tuyến tính trên các hàm theo $s$. Vậy nó xác định một lát cắt $\nabla_X B$ của $\operatorname{Hom}(E, F)$. Quy tắc tích cho $B$ suy ra từ quy tắc tích trên $F$. Quy tắc 2 là trường hợp $F = M \times \mathbb{R}$, hoặc $M \times \mathbb{C}$ với một phân thớ phức, cùng với liên thông tầm thường.
 
 Với quy tắc 3, lấy các khung $(s_j)$ và $(u_b)$. Định nghĩa $\nabla_X$ trên $s_j \otimes u_b$ bằng quy tắc đó, và trên các tổ hợp bằng quy tắc tích. Khi đó quy tắc đúng với mọi tích $s \otimes u$, vì hai vế thay đổi như nhau khi nhân $s$ hay $u$ với một hàm. Vậy định nghĩa không phụ thuộc vào các khung.
 

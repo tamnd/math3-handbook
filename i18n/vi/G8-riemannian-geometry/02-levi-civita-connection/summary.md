@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G8-riemannian-geometry/02-levi-civita-connection/summary.md
-source_hash: "d0f65dcb"
+source_hash: "eb6305d5"
 translator: agent
 reviewed_by: ""
 ---

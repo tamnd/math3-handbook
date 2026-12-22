@@ -1,7 +1,7 @@
 ---
 title: "Dọc theo một đường cong"
 source: content/G8-riemannian-geometry/02-levi-civita-connection/03-lcc-curves.md
-source_hash: "bbb567b0"
+source_hash: "0146d461"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cho $c \colon I \to M$ là một đường cong trơn. Một lát cắt của $E
 ::: theorem thm:lcc-along-curve (Đạo hàm hiệp biến dọc theo một đường cong)
 Cho $\nabla$ là một liên thông trên $E \to M$, và cho $c \colon I \to M$ là một đường cong trơn. Có đúng một ánh xạ $D_t$ từ các lát cắt dọc theo $c$ vào các lát cắt dọc theo $c$ mà cộng tính và có các tính chất sau:
 
-1. $D_t(fs) = f' s + f D_t s$ với mỗi hàm trơn $f \colon I \to \mathbb{R}$;
+1. $D_t(fs) = f' s + f D_t s$ với mỗi hàm trơn $f$ trên $I$, nhận giá trị thực hoặc, với một phân thớ phức, nhận giá trị phức;
 2. nếu $s(t) = \tilde{s}(c(t))$ với một lát cắt $\tilde{s}$ của $E$ trên một tập mở của $M$, thì $D_t s = \nabla_{c'(t)} \tilde{s}$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Các mặt phẳng ngang và holonomy"
 source: content/G8-riemannian-geometry/02-levi-civita-connection/06-lcc-holonomy.md
-source_hash: "0825c4b7"
+source_hash: "5b87698a"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Một liên thông xem như một trường các mặt phẳng ngang, với phâ
 ::: proposition prop:lcc-horizontal (Các mặt phẳng ngang và độ cong)
 Cho $\nabla$ là một liên thông trên $\pi \colon E \to M$ với $n = \dim M$.
 
-1. Tập $H_e$ là một không gian vectơ có số chiều $n$, và $T_eE = V_e \oplus H_e$. Vậy mỗi trường vectơ $X$ trên $M$ có một nâng ngang $X^h$, tức là trường trên $E$ có giá trị trong $H$ và $d\pi(X^h) = X$.
+1. Tập $H_e$ là một không gian vectơ có số chiều $n$, và $T_eE = V_e \oplus H_e$. Vậy mỗi trường vectơ $X$ trên $M$ có đúng một nâng ngang $X^h$, tức là trường trên $E$ có giá trị trong $H$ và $d\pi(X^h) = X$.
 2. Một lát cắt dọc theo một đường cong là song song khi và chỉ khi vận tốc của nó nằm ngang tại mỗi điểm.
 3. Phần thẳng đứng của $[X^h, Y^h]$ tại $e$ là $-R(X, Y) e$. Vậy $H$ đối hợp khi và chỉ khi $\nabla$ phẳng.
 :::
@@ -59,7 +59,7 @@ Phép vận chuyển cần một đường cong trơn từng khúc. Mỗi đư�
 Cho $M$ là một đa tạp liên thông và $p \in M$.
 
 1. Thương $E_\rho$ là một phân thớ vectơ trên $M$, và liên thông tầm thường của $\tilde{M} \times \mathbb{R}^r$ cho một liên thông phẳng trên nó.
-2. Cho $\nabla$ là một liên thông phẳng trên $E$. Khi đó $\rho([c]) = P_c^{-1}$ xác định một đồng cấu $\pi_1(M, p) \to \mathrm{GL}(E_p)$, và có một đẳng cấu $E_\rho \to E$ biến liên thông của $E_\rho$ thành $\nabla$.
+2. Cho $\nabla$ là một liên thông phẳng trên $E$. Khi đó $\rho([c]) = P_c^{-1}$ xác định một đồng cấu $\pi_1(M, p) \to \mathrm{GL}(E_p)$. Một cơ sở của $E_p$ biến nó thành một đồng cấu đến $\mathrm{GL}(r)$, và có một đẳng cấu $E_\rho \to E$ biến liên thông của $E_\rho$ thành $\nabla$.
 3. Hai phân thớ $E_\rho$ và $E_\sigma$ đẳng cấu như các phân thớ có liên thông khi và chỉ khi $\sigma = h \rho h^{-1}$ với một $h \in \mathrm{GL}(r)$ nào đó.
 :::
 
@@ -99,7 +99,7 @@ Với phần 1, lấy $d$ của @eq:lcc-structure. Khi đó $d\Omega = d\omega \
 Với phần 2, $\operatorname{tr}(a^{-1} \Omega a) = \operatorname{tr} \Omega$. Một $2$-dạng giao hoán với một $1$-dạng, nên $\operatorname{tr}(\Omega \wedge \omega) = \Omega^i_j \wedge \omega^j_i = \omega^j_i \wedge \Omega^i_j = \operatorname{tr}(\omega \wedge \Omega)$, và $d \operatorname{tr} \Omega = 0$ theo phần 1. Với phần 3, hai $1$-dạng phản giao hoán, nên $\operatorname{tr}(\omega \wedge \omega) = -\operatorname{tr}(\omega \wedge \omega) = 0$. Vậy $\operatorname{tr} \Omega = d \operatorname{tr} \omega$ trong mỗi khung. Ma trận của $\nabla'$ là $\omega + A$. Dạng $\operatorname{tr} A$ được xác định trên toàn bộ $M$, vì $A$ có giá trị trong $\operatorname{End} E$.
 :::
 
-Theo phần 3, lớp của $\operatorname{tr} \Omega$ trong đối đồng điều de Rham là của phân thớ, không phải của liên thông. Với một phân thớ thực, lớp này bằng $0$: một liên thông mêtric có ma trận $\Omega$ phản đối xứng trong các khung trực chuẩn, nên $\operatorname{tr} \Omega = 0$. Với một phân thớ phức, lớp này không nhất thiết bằng $0$. Trên phân thớ tự nhiên, tích phân của $\Omega$ là $2\pi i$ với mỗi liên thông, theo @eq:lcc-tautological-integral và @thm:stk-stokes. Vậy phân thớ này không có liên thông phẳng nào.
+Theo phần 3, lớp của $\operatorname{tr} \Omega$ trong đối đồng điều de Rham là của phân thớ, không phải của liên thông. Với một phân thớ thực, lớp này bằng $0$: một liên thông mêtric có ma trận $\Omega$ phản đối xứng trong các khung trực chuẩn, nên $\operatorname{tr} \Omega = 0$. Với một phân thớ phức, lớp này không nhất thiết bằng $0$. Trên phân thớ tự nhiên, tích phân của $\Omega$ là $2\pi i$ với mỗi liên thông, theo @eq:lcc-tautological-integral, phần 3 và @thm:stk-stokes. Vậy phân thớ này không có liên thông phẳng nào.
 
 ::: check chk:lcc-holonomy
 1. Nhóm holonomy của liên thông tầm thường là gì? Với dải Möbius trong @fig:lcc-flat-bundle thì nhóm đó là gì?

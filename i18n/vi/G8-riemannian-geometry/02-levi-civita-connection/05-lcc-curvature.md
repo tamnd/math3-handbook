@@ -1,7 +1,7 @@
 ---
 title: "Độ cong của một liên thông"
 source: content/G8-riemannian-geometry/02-levi-civita-connection/05-lcc-curvature.md
-source_hash: "649fc401"
+source_hash: "6c001233"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $$ \Omega = d\omega = \frac{d\bar{z} \wedge dz}{(1 + |z|^2)^2} = \frac{2i \, dx 
 Tích phân này dùng định hướng $dx \wedge dy$ của $\mathbb{C}P^1$. Mục 2.6 cho thấy rằng mỗi liên thông trên phân thớ này đều cho cùng một số.
 :::
 
-Hình vẽ gợi ý rằng $R$ đo phép vận chuyển quanh các vòng nhỏ. Cho $X$ và $Y$ là các trường tọa độ. Phép vận chuyển quanh hình vuông với các cạnh $s$ và $t$, đi theo $X$ trước rồi theo $Y$, là $1 - st \, R(X, Y)$, sai khác các số hạng cấp ba theo $(s, t)$ (@exr:lcc-small-square). Với một phân thớ đường, có một khẳng định chính xác. Nếu đĩa $D$ nằm trong miền xác định của một khung, thì phép vận chuyển quanh biên của nó là phép nhân với $e^{-\int_{\partial D} \omega} = e^{-\int_D \Omega}$, theo @eq:lcc-parallel-equation và định lý Stokes.
+Hình vẽ gợi ý rằng $R$ đo phép vận chuyển quanh các vòng nhỏ. Cho $X$ và $Y$ là các trường tọa độ. Phép vận chuyển quanh hình vuông với các cạnh $s$ và $t$, đi theo $X$ trước rồi theo $Y$, là $1 - st \, R(X, Y)$, sai khác các số hạng cấp ba theo $(s, t)$ (@exr:lcc-small-square). Với một phân thớ đường, có một khẳng định chính xác. Nếu đĩa $D$ nằm trong miền xác định của một khung, thì phép vận chuyển một vòng quanh biên của nó, theo chiều dương, là phép nhân với $e^{-\int_{\partial D} \omega} = e^{-\int_D \Omega}$, theo @eq:lcc-parallel-equation và định lý Stokes.
 
 ## Khi nào có khung song song
 

@@ -1,7 +1,7 @@
 ---
 title: "Đạo hàm của một trường vectơ"
 source: content/G8-riemannian-geometry/02-levi-civita-connection/01-lcc-opening.md
-source_hash: "d2aff2f1"
+source_hash: "de4b37a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một trường vectơ trên $\mathbb{R}^n$ được lấy đạo hàm theo từ
 
 Gọi $c(t) = (\sin\varphi \cos t, \sin\varphi \sin t, \cos\varphi)$ là vĩ tuyến trên mặt cầu đơn vị ở góc $\varphi$ tính từ cực bắc. Trường đơn vị $X(t) = (-\sin t, \cos t, 0)$ hướng về phía đông dọc theo vĩ tuyến. Đạo hàm của nó trong $\mathbb{R}^3$ là $X'(t) = (-\cos t, -\sin t, 0)$, hướng thẳng vào trục. Một vectơ tiếp xúc tại $c(t)$ thì trực giao với $c(t)$, nhưng $\langle X', c \rangle = -\sin\varphi$. Phần của $X'$ dọc theo $c$ là $-\sin\varphi \, c$, nên phần tiếp xúc là
 $$ X' + \sin\varphi \, c = \cos\varphi \, (-\cos\varphi \cos t, \, -\cos\varphi \sin t, \, \sin\varphi) . $$ {#eq:lcc-opening}
-Vectơ trong ngoặc là vectơ đơn vị hướng về phía bắc. Vậy phần tiếp xúc có độ dài $\cos\varphi$. Tại $\varphi = 60^\circ$, độ dài này là $0.5$, như trong @fig:lcc-opening. Trên xích đạo nó bằng $0$. Với các mặt trong $\mathbb{R}^3$, G3 đã lấy phần tiếp xúc này làm đạo hàm (@def:geo-covariant-derivative).
+Vectơ trong ngoặc là vectơ đơn vị hướng về phía bắc. Vậy phần tiếp xúc có độ dài $|\cos\varphi|$. Tại $\varphi = 60^\circ$, độ dài này là $0.5$, như trong @fig:lcc-opening. Trên xích đạo nó bằng $0$. Với các mặt trong $\mathbb{R}^3$, G3 đã lấy phần tiếp xúc này làm đạo hàm (@def:geo-covariant-derivative).
 
 ## Đạo hàm của các thành phần không tạo thành một vectơ
 
