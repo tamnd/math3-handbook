@@ -13,9 +13,15 @@ The **Akaike information criterion** of the model is
 $$ \operatorname{AIC} = -2\ell(\hat\theta) + 2p . $$
 :::
 
+::: lean def:msel-aic
+:::
+
 ::: definition def:msel-bic (BIC)
 The **Bayesian information criterion** of the model is
 $$ \operatorname{BIC} = -2\ell(\hat\theta) + p \log n . $$
+:::
+
+::: lean def:msel-bic
 :::
 
 Among several models, each criterion chooses the model with the least value. For $n \ge 8$ we have $\log n > 2$, so BIC punishes each parameter harder than AIC and chooses smaller models.

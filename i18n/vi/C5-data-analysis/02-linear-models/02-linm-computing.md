@@ -1,7 +1,7 @@
 ---
 title: "Tính mô hình khớp"
 source: content/C5-data-analysis/02-linear-models/02-linm-computing.md
-source_hash: "59a34912"
+source_hash: "7e7cde9f"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ $$ \Bigl( \kappa + \frac1\kappa \Bigr)^2 = \frac{\lambda_1}{\lambda_2} + 2 + \fr
 Cả hai vế của @eq:linm-centring đều dương, nên @eq:linm-centring được suy ra.
 
 Phép dịch $x - c\mathbf{1}$ giữ nguyên $v$ và đổi $m$ thành $m - c$, nên vế phải nhỏ nhất khi $c = m$. Vì $t \mapsto t + 1/t$ tăng trên $[1, \infty)$ và $\kappa \ge 1$, $\kappa$ cũng nhỏ nhất tại đó. Với $m = 0$, phương trình $\kappa + 1/\kappa = \sqrt{v} + 1/\sqrt{v}$ cho $\kappa = \max(\sqrt{v}, 1/\sqrt{v})$.
+:::
+
+::: lean thm:linm-centring
 :::
 
 Với khối lượng tính bằng pound, $m = 2977.6$ và $\sqrt{v} = 848.3$, và @eq:linm-centring cho $\kappa_2([\mathbf{1} \ x]) = 11299.6$. Sau khi quy tâm, $\kappa_2 = 848.3$: đơn vị đo vẫn có ảnh hưởng. Theo đơn vị 1000 pound, $\kappa_2 = 12.40$, và sau khi quy tâm $\kappa_2 = 1/0.8483 = 1.179$. @exr:linm-centring đưa ra một chứng minh thứ hai.

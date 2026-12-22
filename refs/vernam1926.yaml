@@ -1,0 +1,11 @@
+key: vernam1926
+type: article
+authors: [G. S. Vernam]
+title: Cipher printing telegraph systems for secret wire and radio telegraphic communications
+journal: Transactions of the American Institute of Electrical Engineers
+volume: 45
+year: 1926
+pages: 295-301
+doi: 10.1109/T-AIEE.1926.5061224
+open: false
+note: Describes a telegraph machine that adds a tape of key letters to the message, and the use of a random key that is used one time.

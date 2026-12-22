@@ -11,6 +11,9 @@ A **similarity graph** on the vertices $V = \{1, \dots, n\}$ is a symmetric matr
 $$ w(A, B) = \sum_{i \in A} \sum_{j \in B} w_{ij}, \qquad \operatorname{vol} A = \sum_{i \in A} d_i = w(A, V) . $$
 :::
 
+::: lean def:spc-similarity-graph
+:::
+
 A graph without weights is the case $w_{ij} \in \{0, 1\}$, and then $W$ is the adjacency matrix and $d_i$ the number of neighbours. The volume measures the size of a set by its edges, not by its vertices. $\operatorname{vol} V = \sum_i d_i$ is twice the total weight of the edges, and $w(A, A)$ counts each edge inside $A$ twice. For the complement $\bar A = V \setminus A$ we have $\operatorname{vol} A = w(A, A) + w(A, \bar A)$. The weight $w(A, \bar A)$ is the cut between $A$ and $\bar A$. We assume $d_i > 0$ for each $i$, since a vertex without edges has no place in any group.
 
 The chapter uses three ways to turn distances into weights. Each needs a scale, and no rule fixes the scale.
