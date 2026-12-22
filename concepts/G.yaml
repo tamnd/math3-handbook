@@ -6791,3 +6791,83 @@
   home: G6/09-uniformization/07-unfm-metrics
   prerequisites: [conformal-map]
   mathlib: none
+- id: affine-space-over-field
+  term:
+    en: affine n-space
+    vi: không gian afin n chiều
+  forms:
+    en: [affine $n$-space, affine n-spaces]
+    vi: [các không gian afin n chiều]
+  home: G7/01-affine-varieties/02-avar-topology
+  prerequisites: [multivariate-polynomial-ring, field]
+  mathlib: none
+- id: zariski-topology-variety
+  term:
+    en: Zariski topology of a variety
+    vi: tôpô Zariski của đa tạp
+  forms:
+    en: [Zariski topologies of varieties]
+    vi: [các tôpô Zariski của đa tạp]
+  home: G7/01-affine-varieties/02-avar-topology
+  prerequisites: [affine-variety, topological-space]
+  mathlib: none
+- id: irreducible-variety
+  term:
+    en: irreducible variety
+    vi: đa tạp bất khả quy
+  forms:
+    en: [irreducible varieties]
+    vi: [các đa tạp bất khả quy]
+  home: G7/01-affine-varieties/02-avar-topology
+  prerequisites: [zariski-topology-variety, irreducible-space]
+  mathlib: none
+- id: affine-hypersurface
+  term:
+    en: affine hypersurface
+    vi: siêu mặt afin
+  forms:
+    en: [affine hypersurfaces]
+    vi: [các siêu mặt afin]
+  home: G7/01-affine-varieties/04-avar-components
+  prerequisites: [affine-variety, unique-factorization-domain]
+  mathlib: none
+- id: polynomial-map-varieties
+  term:
+    en: polynomial map of varieties
+    vi: ánh xạ đa thức giữa các đa tạp
+  forms:
+    en: [polynomial maps of varieties, polynomial map, polynomial maps]
+    vi: [các ánh xạ đa thức giữa các đa tạp, ánh xạ đa thức]
+  home: G7/01-affine-varieties/05-avar-maps
+  prerequisites: [affine-variety]
+  mathlib: none
+- id: pullback-of-functions
+  term:
+    en: pullback of functions
+    vi: kéo lùi của hàm
+  forms:
+    en: [pullbacks of functions]
+    vi: [các kéo lùi của hàm]
+  home: G7/01-affine-varieties/05-avar-maps
+  prerequisites: [polynomial-map-varieties, coordinate-ring]
+  mathlib: none
+- id: product-of-varieties
+  term:
+    en: product of varieties
+    vi: tích của các đa tạp
+  forms:
+    en: [products of varieties]
+    vi: [các tích của các đa tạp]
+  home: G7/01-affine-varieties/06-avar-products
+  prerequisites: [affine-variety, tensor-product-algebras]
+  mathlib: none
+- id: principal-open-set
+  term:
+    en: principal open set
+    vi: tập mở chính
+  forms:
+    en: [principal open sets]
+    vi: [các tập mở chính]
+  home: G7/01-affine-varieties/07-avar-principal
+  prerequisites: [zariski-topology-variety, ring-of-fractions]
+  mathlib: none

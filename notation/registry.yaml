@@ -2324,6 +2324,8 @@ symbols:
         meaning: the set of the common zeros in k^n of the polynomials in an ideal J, an affine variety, as V(J)
       - scope: P4/07-renewal-theory
         meaning: the drift function V(j) = j; in exercises the mean number of renewals of the stationary renewal process
+      - scope: G7
+        meaning: the set of the common zeros of an ideal J of polynomials or of polynomial functions on a variety, as V(J)
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -5030,6 +5032,8 @@ symbols:
         meaning: the current of shot noise at the time t
       - scope: A7/06-nullstellensatz
         meaning: the ideal of the polynomials that vanish at every point of a set X in k^n, as I(X)
+      - scope: G7
+        meaning: the ideal of the polynomials that vanish at every point of a set X in affine n-space, as I(X)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -5053,6 +5057,8 @@ symbols:
         meaning: the set of the prime ideals of a ring that do not contain an element f, a basic open set, as D(f)
       - scope: N7/10-compact-spectral-theorem
         meaning: the energy form D(y, z) of a Sturm-Liouville problem
+      - scope: G7
+        meaning: the principal open set of a function f on an affine variety, the points where f is not 0, as D(f)
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -10237,3 +10243,22 @@ symbols:
     meaning: the map of a simply connected surface into the disc with f_p(p) = 0, or into the sphere with a simple pole at p
     concept: uniformization-theorem
     volume: G6
+  # G7 Algebraic Varieties, Chapter 1
+  - latex: '\mathbb{A}^n'
+    meaning: affine n-space over the field k, the set k^n with the polynomials as its functions
+    concept: affine-space-over-field
+    volume: G7
+  - latex: '\mathfrak{m}_p'
+    meaning: the maximal ideal of the functions on an affine variety that vanish at the point p
+    volume: G7
+  - latex: 'X_f'
+    meaning: the affine variety in one more variable s with s f(p) = 1, a closed set that stands for D(f)
+    concept: principal-open-set
+    volume: G7
+  - latex: 'X(\mathbb{F}_q)'
+    meaning: the set of the points of a variety X with coordinates in the finite field F_q
+    volume: G7
+  - latex: '\varphi^*'
+    meaning: the pullback of functions along a polynomial map \varphi of varieties, g to g after \varphi
+    concept: pullback-of-functions
+    volume: G7
