@@ -18,7 +18,7 @@ Một cơ sở Gröbner của $I$ là một tập hữu hạn các phần tử s
 
 Sau chương này, bạn có thể:
 
-- so sánh các đơn thức theo thứ tự từ điển, thứ tự từ điển phân bậc và thứ tự từ điển ngược phân bậc, và tìm các hạng tử dẫn đầu;
+- so sánh các đơn thức theo thứ tự từ điển, thứ tự từ điển phân bậc và thứ tự từ điển ngược phân bậc, và tìm các hạng tử cao nhất;
 - chia một đa thức cho một danh sách đa thức nhiều biến;
 - chứng minh rằng mọi iđêan có một cơ sở Gröbner, và dùng nó để quyết định tính thuộc iđêan;
 - phát biểu và chứng minh tiêu chuẩn Buchberger, và chạy thuật toán của ông bằng tay và bằng một chương trình;

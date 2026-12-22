@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Làm thế nào ta có thể kiểm tra một cơ sở Gröbner, khi $\operatorname{in}(I)$ liên quan đến vô hạn phần tử của $I$? Một tổ hợp của các phần tử sinh chỉ có đơn thức dẫn đầu bất ngờ khi các hạng tử dẫn đầu triệt tiêu nhau. Buchberger đã chứng minh rằng chỉ cần kiểm tra một sự triệt tiêu cho mỗi cặp phần tử sinh.
+Làm thế nào ta có thể kiểm tra một cơ sở Gröbner, khi $\operatorname{in}(I)$ liên quan đến vô hạn phần tử của $I$? Một tổ hợp của các phần tử sinh chỉ có đơn thức cao nhất bất ngờ khi các hạng tử cao nhất triệt tiêu nhau. Buchberger đã chứng minh rằng chỉ cần kiểm tra một sự triệt tiêu cho mỗi cặp phần tử sinh.
 
 ## S-đa thức
 
@@ -15,18 +15,18 @@ Cố định một thứ tự đơn thức. Cho $f, g \in P$ khác không, và c
 $$ S(f, g) = \frac{L}{\mathrm{LT}(f)}\, f - \frac{L}{\mathrm{LT}(g)}\, g . $$ {#eq:grob-s-polynomial}
 :::
 
-Cả hai tích đều có hạng tử dẫn đầu $L$, với hệ số $1$. Vậy $S(f, g)$ bằng $0$, hoặc đơn thức dẫn đầu của nó nhỏ hơn $L$. Nó nằm trong $(f, g)$, và $S(g, f) = -S(f, g)$. Với $f = x^3 - y^2$ và $g = xy^2 - x$ theo grlex, ta có $L = x^3y^2$ và
+Cả hai tích đều có hạng tử cao nhất $L$, với hệ số $1$. Vậy $S(f, g)$ bằng $0$, hoặc đơn thức cao nhất của nó nhỏ hơn $L$. Nó nằm trong $(f, g)$, và $S(g, f) = -S(f, g)$. Với $f = x^3 - y^2$ và $g = xy^2 - x$ theo grlex, ta có $L = x^3y^2$ và
 $$ S(f, g) = y^2(x^3 - y^2) - x^2(xy^2 - x) = x^3 - y^4 , $$
 như trong @fig:grob-s-polynomial.
 
 ::: figure fig:grob-s-polynomial {fig=a7-grob-s-polynomial width=0.7}
-S-đa thức của $f = x^3 - y^2$ và $g = xy^2 - x$, với $x^ay^b$ tại $(a, b)$. Phép nhân với $y^2$ dời hai hạng tử của $f$ lên trên, và phép nhân với $x^2$ dời hai hạng tử của $g$ sang phải. Các hạng tử dẫn đầu gặp nhau tại $L = x^3y^2$ và triệt tiêu. Các điểm có vòng tròn, $y^4$ và $x^3$, còn lại. Điểm $x^3$ cũng là một hạng tử của $f$.
+S-đa thức của $f = x^3 - y^2$ và $g = xy^2 - x$, với $x^ay^b$ tại $(a, b)$. Phép nhân với $y^2$ dời hai hạng tử của $f$ lên trên, và phép nhân với $x^2$ dời hai hạng tử của $g$ sang phải. Các hạng tử cao nhất gặp nhau tại $L = x^3y^2$ và triệt tiêu. Các điểm có vòng tròn, $y^4$ và $x^3$, còn lại. Điểm $x^3$ cũng là một hạng tử của $f$.
 :::
 
 ::: lemma lem:grob-cancellation (Triệt tiêu)
 Cố định một thứ tự đơn thức, và cho $x^\delta$ là một đơn thức.
 
-1. Cho $p_1, \dots, p_e \in P$ khác không với $\mathrm{LM}(p_j) = x^\delta$ với mọi $j$, và cho $c_1, \dots, c_e \in k$. Giả sử $\sum_j c_j p_j$ bằng $0$ hoặc có đơn thức dẫn đầu nhỏ hơn $x^\delta$. Khi đó $\sum_j c_j p_j$ là một tổ hợp tuyến tính trên $k$ của $S(p_1, p_e), \dots, S(p_{e - 1}, p_e)$. Mỗi S-đa thức này bằng $0$ hoặc có đơn thức dẫn đầu nhỏ hơn $x^\delta$.
+1. Cho $p_1, \dots, p_e \in P$ khác không với $\mathrm{LM}(p_j) = x^\delta$ với mọi $j$, và cho $c_1, \dots, c_e \in k$. Giả sử $\sum_j c_j p_j$ bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn $x^\delta$. Khi đó $\sum_j c_j p_j$ là một tổ hợp tuyến tính trên $k$ của $S(p_1, p_e), \dots, S(p_{e - 1}, p_e)$. Mỗi S-đa thức này bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn $x^\delta$.
 2. Cho $f, g \in P$ khác không, và cho $u, v$ là các đơn thức với $u\,\mathrm{LM}(f) = v\,\mathrm{LM}(g) = x^\delta$. Khi đó bội chung nhỏ nhất $L$ của $\mathrm{LM}(f)$ và $\mathrm{LM}(g)$ chia hết $x^\delta$, và $S(uf, vg) = (x^\delta/L)\, S(f, g)$.
 :::
 
@@ -59,18 +59,18 @@ và cho $x^\delta$ là đơn thức lớn nhất trong các đơn thức $\mathr
 
 Giả sử $\mathrm{LM}(f) < x^\delta$. Ta tìm một phương trình có đơn thức lớn nhất nhỏ hơn, và đó là một mâu thuẫn. Cho $J$ là tập các $i$ với $\mathrm{LM}(h_i g_i) = x^\delta$. Với $i \in J$, viết $\mathrm{LT}(h_i) = c_i u_i$ với $c_i \in k$ và một đơn thức $u_i$, và đặt $p_i = u_i g_i$. Khi đó $\mathrm{LM}(p_i) = x^\delta$, và
 $$ f = \sum_{i \in J} c_i p_i + \sum_{i \in J} \bigl(h_i - \mathrm{LT}(h_i)\bigr) g_i + \sum_{i \notin J} h_i g_i . $$ {#eq:grob-split}
-Mọi tích trong hai tổng cuối bằng $0$ hoặc có đơn thức dẫn đầu nhỏ hơn $x^\delta$. Điều tương tự đúng với $f$, và do đó đúng với $\sum_{i \in J} c_i p_i$. Cho $e$ là chỉ số lớn nhất trong $J$. Theo phần 1 của @lem:grob-cancellation, có các $b_j \in k$ với
+Mọi tích trong hai tổng cuối bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn $x^\delta$. Điều tương tự đúng với $f$, và do đó đúng với $\sum_{i \in J} c_i p_i$. Cho $e$ là chỉ số lớn nhất trong $J$. Theo phần 1 của @lem:grob-cancellation, có các $b_j \in k$ với
 $$ \sum_{i \in J} c_i p_i = \sum_{j \in J,\ j \ne e} b_j\, S(p_j, p_e) . $$
 Theo phần 2, $S(p_j, p_e) = v_j\, S(g_j, g_e)$ với một đơn thức $v_j$. Theo (3), $S(g_j, g_e) = \sum_l a_{jl}\, g_l$ là một biểu diễn chuẩn. Vậy với $a_{jl} \ne 0$
 $$ \mathrm{LM}(v_j a_{jl} g_l) \le v_j\,\mathrm{LM}\bigl(S(g_j, g_e)\bigr) = \mathrm{LM}\bigl(S(p_j, p_e)\bigr) < x^\delta . $$
-Thay tổng thứ nhất trong @eq:grob-split bằng $\sum_j \sum_l b_j v_j a_{jl}\, g_l$, và gom các bội của mỗi $g_l$ lại. Kết quả là một phương trình có dạng @eq:grob-representation, trong đó mọi tích bằng $0$ hoặc có đơn thức dẫn đầu nhỏ hơn $x^\delta$. Điều này mâu thuẫn với cách chọn $x^\delta$.
+Thay tổng thứ nhất trong @eq:grob-split bằng $\sum_j \sum_l b_j v_j a_{jl}\, g_l$, và gom các bội của mỗi $g_l$ lại. Kết quả là một phương trình có dạng @eq:grob-representation, trong đó mọi tích bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn $x^\delta$. Điều này mâu thuẫn với cách chọn $x^\delta$.
 :::
 
 Ta gọi định lý này là **tiêu chuẩn Buchberger**. Nó biến một phép kiểm tra vô hạn thành một phép kiểm tra hữu hạn. Điều kiện 3 dễ dùng hơn trong các chứng minh, vì một biểu diễn chuẩn vẫn là biểu diễn chuẩn khi danh sách dài thêm.
 
 Trong ứng dụng đầu tiên, ta chứng minh khẳng định về cầu thang. Cho $g_1 = x^3 - y^2$, $g_2 = xy^2 - x$ và $g_3 = y^4 - y^2$, theo grlex. Khi đó
 $$ S(g_1, g_2) = x^3 - y^4 = g_1 - g_3 , \qquad S(g_1, g_3) = x^3y^2 - y^6 = y^2 g_1 - y^2 g_3 , \qquad S(g_2, g_3) = 0 . $$
-Trong hai phương trình đầu, không tích nào có đơn thức dẫn đầu lớn hơn đơn thức dẫn đầu của vế trái. Vậy chúng là các biểu diễn chuẩn, và $\{g_1, g_2, g_3\}$ là một cơ sở Gröbner.
+Trong hai phương trình đầu, không tích nào có đơn thức cao nhất lớn hơn đơn thức cao nhất của vế trái. Vậy chúng là các biểu diễn chuẩn, và $\{g_1, g_2, g_3\}$ là một cơ sở Gröbner.
 
 ## Thuật toán
 
@@ -107,15 +107,15 @@ Cố định một thứ tự đơn thức. Mọi iđêan $I$ của $P$ có đú
 ::: proof
 Cho $M$ là tập các đơn thức trong $\operatorname{in}(I)$ mà không đơn thức nào khác của $\operatorname{in}(I)$ chia hết. Mọi đơn thức của $\operatorname{in}(I)$ có một ước trong $M$, đó là một ước trong $\operatorname{in}(I)$ có bậc nhỏ nhất. Vậy $M$ sinh ra $\operatorname{in}(I)$. Đảo lại, một tập các đơn thức sinh ra $\operatorname{in}(I)$ thì chứa $M$, theo A4, @lem:noeth-monomial-membership. Vậy $M$ hữu hạn, theo bổ đề Dickson. Viết $M = \{m_1, \dots, m_s\}$.
 
-*Sự tồn tại.* Cho $r_i$ là phần dư của $m_i$ modulo $I$, và cho $g_i = m_i - r_i \in I$. Không hạng tử nào của $r_i$ nằm trong $\operatorname{in}(I)$, nhưng $m_i$ thì có. Vậy $m_i$ xuất hiện trong $g_i$ với hệ số $1$, và $g_i \ne 0$. Đơn thức dẫn đầu của $g_i$ nằm trong $\operatorname{in}(I)$, và $m_i$ là đơn thức duy nhất của $g_i$ nằm trong đó. Vậy $\mathrm{LT}(g_i) = m_i$, và $\{g_1, \dots, g_s\}$ là một cơ sở Gröbner. Nó rút gọn, vì không $m_j$ nào chia hết một hạng tử của $r_i$, và không $m_j$ nào với $j \ne i$ chia hết $m_i$.
+*Sự tồn tại.* Cho $r_i$ là phần dư của $m_i$ modulo $I$, và cho $g_i = m_i - r_i \in I$. Không hạng tử nào của $r_i$ nằm trong $\operatorname{in}(I)$, nhưng $m_i$ thì có. Vậy $m_i$ xuất hiện trong $g_i$ với hệ số $1$, và $g_i \ne 0$. Đơn thức cao nhất của $g_i$ nằm trong $\operatorname{in}(I)$, và $m_i$ là đơn thức duy nhất của $g_i$ nằm trong đó. Vậy $\mathrm{LT}(g_i) = m_i$, và $\{g_1, \dots, g_s\}$ là một cơ sở Gröbner. Nó rút gọn, vì không $m_j$ nào chia hết một hạng tử của $r_i$, và không $m_j$ nào với $j \ne i$ chia hết $m_i$.
 
-*Tính duy nhất.* Cho $G$ là một cơ sở Gröbner rút gọn của $I$. Các đơn thức dẫn đầu của nó sinh ra $\operatorname{in}(I)$, nên chúng bao gồm $m_1, \dots, m_s$. Mọi đơn thức dẫn đầu của $G$ là bội của một $m_i$ nào đó. Theo định nghĩa, không $\mathrm{LM}(g)$ nào chia hết cho $\mathrm{LM}(g')$ với một $g' \in G$ khác. Vậy $G$ có đúng $s$ phần tử, với các hạng tử dẫn đầu $m_1, \dots, m_s$. Cho $g \in G$ có hạng tử dẫn đầu $m_i$, và viết $g = m_i - r$. Các hạng tử của $r$ nhỏ hơn $m_i$, nên $m_i$ không chia hết hạng tử nào trong số đó. Các $m_j$ khác cũng không chia hết hạng tử nào trong số đó, vì $G$ rút gọn. Vậy không hạng tử nào của $r$ nằm trong $\operatorname{in}(I)$, và $m_i - r = g \in I$. Theo @prop:grob-unique-remainder, $r = r_i$ và $g = g_i$.
+*Tính duy nhất.* Cho $G$ là một cơ sở Gröbner rút gọn của $I$. Các đơn thức cao nhất của nó sinh ra $\operatorname{in}(I)$, nên chúng bao gồm $m_1, \dots, m_s$. Mọi đơn thức cao nhất của $G$ là bội của một $m_i$ nào đó. Theo định nghĩa, không $\mathrm{LM}(g)$ nào chia hết cho $\mathrm{LM}(g')$ với một $g' \in G$ khác. Vậy $G$ có đúng $s$ phần tử, với các hạng tử cao nhất $m_1, \dots, m_s$. Cho $g \in G$ có hạng tử cao nhất $m_i$, và viết $g = m_i - r$. Các hạng tử của $r$ nhỏ hơn $m_i$, nên $m_i$ không chia hết hạng tử nào trong số đó. Các $m_j$ khác cũng không chia hết hạng tử nào trong số đó, vì $G$ rút gọn. Vậy không hạng tử nào của $r$ nằm trong $\operatorname{in}(I)$, và $m_i - r = g \in I$. Theo @prop:grob-unique-remainder, $r = r_i$ và $g = g_i$.
 :::
 
 Vậy hai iđêan bằng nhau đúng khi các cơ sở Gröbner rút gọn của chúng theo cùng một thứ tự bằng nhau. Nói riêng, $I = P$ đúng khi cơ sở rút gọn là $\{1\}$.
 
 ::: algorithm alg:grob-buchberger (Cơ sở Gröbner rút gọn)
-Đầu vào: một danh sách `fs` các đa thức với hệ số hữu tỉ, các hạng tử của mỗi đa thức theo thứ tự bất kỳ. Đầu ra của `Buchberger`: cơ sở Gröbner của @thm:grob-algorithm. Đầu ra của `Reduced`: cơ sở rút gọn, theo chứng minh sự tồn tại của @thm:grob-reduced, với đơn thức dẫn đầu lớn nhất đứng trước. Hàm `minimal` kiểm tra xem $\mathrm{LM}(g_i)$ có phải là một trong các $m_j$ hay không, và chọn một phần tử cho mỗi $m_j$.
+Đầu vào: một danh sách `fs` các đa thức với hệ số hữu tỉ, các hạng tử của mỗi đa thức theo thứ tự bất kỳ. Đầu ra của `Buchberger`: cơ sở Gröbner của @thm:grob-algorithm. Đầu ra của `Reduced`: cơ sở rút gọn, theo chứng minh sự tồn tại của @thm:grob-reduced, với đơn thức cao nhất lớn nhất đứng trước. Hàm `minimal` kiểm tra xem $\mathrm{LM}(g_i)$ có phải là một trong các $m_j$ hay không, và chọn một phần tử cho mỗi $m_j$.
 
 ```go file=examples/A7/groebner/groebner.go region=buchberger
 // sorted returns a copy of f with its terms sorted by o.
@@ -164,15 +164,15 @@ func (o Order) Reduced(fs []Poly) []Poly {
 
 ## Một lần chạy bằng tay
 
-Cho $I = (y - x^2, z - x^3)$ trong $k[x, y, z]$ với lex, $x > y > z$. Ta viết các phần tử sinh với hệ số dẫn đầu $1$, thành $g_1 = x^2 - y$ và $g_2 = x^3 - z$. S-đa thức đầu tiên là
+Cho $I = (y - x^2, z - x^3)$ trong $k[x, y, z]$ với lex, $x > y > z$. Ta viết các phần tử sinh với hệ số cao nhất $1$, thành $g_1 = x^2 - y$ và $g_2 = x^3 - z$. S-đa thức đầu tiên là
 $$ S(g_1, g_2) = x(x^2 - y) - (x^3 - z) = -xy + z . $$
-Không đơn thức dẫn đầu nào chia hết $xy$ hay $z$, nên phần dư là mới, và sai khác dấu thì nó là $g_3 = xy - z$. Danh sách các cặp tăng từ một lên ba. @fig:grob-buchberger cho thấy toàn bộ lần chạy. Các phần tử mới là $g_4 = xz - y^2$ và $g_5 = y^3 - z^2$, và mọi cặp có $g_5$ đều cho phần dư $0$.
+Không đơn thức cao nhất nào chia hết $xy$ hay $z$, nên phần dư là mới, và sai khác dấu thì nó là $g_3 = xy - z$. Danh sách các cặp tăng từ một lên ba. @fig:grob-buchberger cho thấy toàn bộ lần chạy. Các phần tử mới là $g_4 = xz - y^2$ và $g_5 = y^3 - z^2$, và mọi cặp có $g_5$ đều cho phần dư $0$.
 
 ::: figure fig:grob-buchberger {fig=a7-grob-buchberger width=0.9}
-Thuật toán Buchberger cho $g_1 = x^2 - y$ và $g_2 = x^3 - z$ theo lex. Mười cặp, cùng với các S-đa thức và các phần dư. Các hàng có màu nhấn thêm một phần tử, đó là phần dư với dấu được chọn sao cho hệ số dẫn đầu là $1$.
+Thuật toán Buchberger cho $g_1 = x^2 - y$ và $g_2 = x^3 - z$ theo lex. Mười cặp, cùng với các S-đa thức và các phần dư. Các hàng có màu nhấn thêm một phần tử, đó là phần dư với dấu được chọn sao cho hệ số cao nhất là $1$.
 :::
 
-Các đơn thức dẫn đầu là $x^2, x^3, xy, xz, y^3$. Vì $x^2$ chia hết $x^3$, ta bỏ $g_2$. Các phần tử khác thỏa mãn @def:grob-reduced, nên cơ sở Gröbner rút gọn là
+Các đơn thức cao nhất là $x^2, x^3, xy, xz, y^3$. Vì $x^2$ chia hết $x^3$, ta bỏ $g_2$. Các phần tử khác thỏa mãn @def:grob-reduced, nên cơ sở Gröbner rút gọn là
 $$ x^2 - y, \qquad xy - z, \qquad xz - y^2, \qquad y^3 - z^2 . $$ {#eq:grob-cubic-lex}
 
 ::: check chk:grob-buchberger

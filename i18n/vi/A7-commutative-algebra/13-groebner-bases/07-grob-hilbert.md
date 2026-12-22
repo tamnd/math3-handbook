@@ -29,7 +29,7 @@ Cố định một thứ tự đơn thức bất kỳ, và cho $I$ là một iđ
 *Phần 2.* Cho $f$ thuần nhất bậc $d$ với phần dư $r$, và cho $r_d$ là phần bậc $d$ của $r$. Phần bậc $d$ của $f - r \in I$ là $f - r_d$, và nó nằm trong $I$ vì $I$ thuần nhất. Các hạng tử của $r_d$ là các hạng tử của $r$. Theo @prop:grob-unique-remainder, $r = r_d$. Vậy các đơn thức chuẩn bậc $d$ sinh ra phần bậc $d$ của $P/I$, và theo phần 1 chúng độc lập. Số các đơn thức này là $H_{P/I}(d)$. Các đơn thức nằm ngoài iđêan đơn thức $\operatorname{in}(I)$ cho một cơ sở của $P/\operatorname{in}(I)$ (A4, @prop:noeth-standard-basis). Vậy số các đơn thức ấy ở bậc $d$ cũng là $H_{P/\operatorname{in}(I)}(d)$.
 :::
 
-Thứ tự không cần phải phân bậc: lex được phép dùng trong phần 2. Với cầu thang của @fig:grob-staircase, phần 1 cho $\dim_k P/I = 8$. Trong Chương 9, một phép so sánh các hạng tử ở cùng một bậc đã cho phần 2 (@sec:hsam-hilbert). Ở đó ta phải biết mọi đơn thức dẫn đầu trong $I$. Bây giờ một cơ sở Gröbner tìm ra chúng.
+Thứ tự không cần phải phân bậc: lex được phép dùng trong phần 2. Với cầu thang của @fig:grob-staircase, phần 1 cho $\dim_k P/I = 8$. Trong Chương 9, một phép so sánh các hạng tử ở cùng một bậc đã cho phần 2 (@sec:hsam-hilbert). Ở đó ta phải biết mọi đơn thức cao nhất trong $I$. Bây giờ một cơ sở Gröbner tìm ra chúng.
 
 Nếu $I$ không thuần nhất nhưng thứ tự là phân bậc, thì có một phát biểu yếu hơn. Các đơn thức chuẩn có bậc không quá $d$ cho một cơ sở của ảnh trong $P/I$ của các đa thức có bậc không quá $d$. Thật vậy, khi đó phần dư của $f$ có bậc không quá $\deg f$. Theo lex, điều này có thể sai. Với $I = (x - y^2)$ trong $k[x, y]$, các đơn thức chuẩn có bậc không quá $1$ là $1, y$, nhưng các lớp của $1, x, y$ độc lập.
 
@@ -50,7 +50,7 @@ và @fig:grob-twisted-cubic cho thấy phép đếm này.
 Bên trái, các lũy thừa của $y$ và $z$. Miền tô đậm thuộc về $(y^2, yz, z^2)$, và chỉ có $1$, $y$ và $z$ nằm ngoài. Bên phải, các đơn thức chuẩn bậc $3$. Mỗi hàng chứa một trong $1, y, z$ nhân với các đơn thức theo $x$ và $w$, nên có $4 + 3 + 3 = 10$ đơn thức.
 :::
 
-Theo lex, cùng các phần tử sinh ấy có các đơn thức dẫn đầu $xz$, $xw$, $yw$, và chúng lại tạo thành một cơ sở Gröbner. Thật vậy, $S(f_2, f_3) = xz^2 - y^2z = -z f_1$ và $S(f_1, f_3) = xz^3 - y^3w = -z^2 f_1 + y^2 f_3$ là các biểu diễn chuẩn, và @chk:grob-hilbert xử lý cặp $f_1, f_2$. Bây giờ một đơn thức chuẩn chỉ chứa $x, y$, hoặc chỉ chứa $y, z$, hoặc chỉ chứa $z, w$. Với $d \ge 1$, mỗi cặp biến cho $d + 1$ đơn thức, và $y^d$ cùng $z^d$ được đếm hai lần. Vậy số đơn thức lại là $3(d + 1) - 2 = 3d + 1$. Iđêan khởi đầu phụ thuộc vào thứ tự, nhưng hàm Hilbert của nó thì không.
+Theo lex, cùng các phần tử sinh ấy có các đơn thức cao nhất $xz$, $xw$, $yw$, và chúng lại tạo thành một cơ sở Gröbner. Thật vậy, $S(f_2, f_3) = xz^2 - y^2z = -z f_1$ và $S(f_1, f_3) = xz^3 - y^3w = -z^2 f_1 + y^2 f_3$ là các biểu diễn chuẩn, và @chk:grob-hilbert xử lý cặp $f_1, f_2$. Bây giờ một đơn thức chuẩn chỉ chứa $x, y$, hoặc chỉ chứa $y, z$, hoặc chỉ chứa $z, w$. Với $d \ge 1$, mỗi cặp biến cho $d + 1$ đơn thức, và $y^d$ cùng $z^d$ được đếm hai lần. Vậy số đơn thức lại là $3(d + 1) - 2 = 3d + 1$. Iđêan khởi đầu phụ thuộc vào thứ tự, nhưng hàm Hilbert của nó thì không.
 
 ::: algorithm alg:grob-hilbert (Hàm Hilbert bằng một cơ sở Gröbner)
 Đầu vào: số biến $n \ge 1$, các đa thức thuần nhất `fs` với hệ số hữu tỉ sinh ra $I$, có các hạng tử theo thứ tự bất kỳ, và một bậc $d \ge 0$. Đầu ra: $H_{P/I}(d)$, theo phần 2 của @prop:grob-macaulay và phép đếm của @alg:hsam-monomial.

@@ -17,7 +17,7 @@ Làm việc với grlex. Hãy viết ra mọi bước của phép chia $x^2y + x
 :::
 
 ::: exercise exr:grob-leading {level=1}
-Cho $I = (y - x^2, z - x^3)$. Tìm các hạng tử dẫn đầu của hai phần tử sinh theo lex và theo grlex với $x > y > z$, và theo lex với $z > y > x$. Trong những trường hợp nào chúng sinh ra $\operatorname{in}(I)$?
+Cho $I = (y - x^2, z - x^3)$. Tìm các hạng tử cao nhất của hai phần tử sinh theo lex và theo grlex với $x > y > z$, và theo lex với $z > y > x$. Trong những trường hợp nào chúng sinh ra $\operatorname{in}(I)$?
 :::
 
 ::: exercise exr:grob-well-ordered {level=2}
@@ -76,13 +76,13 @@ Cho $0 < l < n$. Một thứ tự đơn thức trên $P$ có *tính chất khử
 ::: exercise exr:grob-finite {level=3}
 Cho $G$ là một cơ sở Gröbner của một iđêan $I \ne P$.
 
-1. Chứng minh rằng $P/I$ có số chiều hữu hạn trên $k$ đúng khi với mỗi $i$, có một lũy thừa của $x_i$ là đơn thức dẫn đầu của một phần tử của $G$.
+1. Chứng minh rằng $P/I$ có số chiều hữu hạn trên $k$ đúng khi với mỗi $i$, có một lũy thừa của $x_i$ là đơn thức cao nhất của một phần tử của $G$.
 2. Trong trường hợp này, chứng minh rằng $I$ có không quá $\dim_k P/I$ không điểm trong $\overline{k}^n$. Với $m$ điểm khác nhau, hãy tìm các đa thức trên $\overline{k}$ bằng $1$ tại một điểm trong số đó và bằng $0$ tại các điểm còn lại.
 3. Tìm các không điểm của $(x^3 - y^2, xy^2 - x)$ trong $\overline{k}^2$, và so sánh số không điểm với số chiều $8$ từ @fig:grob-staircase. Giả sử $6 \ne 0$ trong $k$.
 :::
 
 ::: exercise exr:grob-buchberger-thesis {level=4 source=buchberger1965}
-Hãy đọc xem Mục 5 và 6 của luận án Buchberger đi từ mọi tích của các đơn thức đến các cặp phần tử sinh như thế nào, và những cặp nào có thể bỏ qua.
+Hãy đọc Mục 5 và 6 của luận án Buchberger. Các mục này đi từ mọi tích của các đơn thức đến các cặp phần tử sinh như thế nào, và những cặp nào có thể bỏ qua?
 
 1. Chứng minh quy tắc của ông: nếu $\mathrm{LM}(f)$ và $\mathrm{LM}(g)$ không có biến chung, thì $S(f, g)$ có một biểu diễn chuẩn theo $f$ và $g$.
 2. Ví dụ đầu tiên của luận án là iđêan $(x^2 - 2y + x,\ xz - z,\ z^2 - 2z + y)$, của $\mathbb{Q}[x, y, z]$, với tên khác cho các biến. Hãy chạy thuật toán theo grlex, và liệt kê các cặp mà quy tắc bỏ qua. Tìm cơ sở Gröbner rút gọn và một cơ sở của $\mathbb{Q}[x, y, z]/I$.

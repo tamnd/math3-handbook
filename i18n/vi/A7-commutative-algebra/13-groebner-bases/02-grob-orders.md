@@ -39,23 +39,23 @@ Cho $M$ là một tập khác rỗng các đơn thức. Theo bổ đề Dickson 
 
 Theo lex trên $k[x, y]$, có vô hạn đơn thức nhỏ hơn $x$, đó là mọi lũy thừa của $y$. Mệnh đề vẫn nói rằng mọi dãy giảm đều dừng, nhưng nó không cho chặn nào cho số bước. Tính chất 2 là cần thiết: nếu $1 > x$, thì $1 > x > x^2 > \cdots$ không bao giờ kết thúc.
 
-## Hạng tử dẫn đầu
+## Hạng tử cao nhất
 
-::: definition def:grob-leading-term (Hạng tử dẫn đầu)
-Cố định một thứ tự đơn thức, và cho $f \in P$ khác không. **Hạng tử dẫn đầu của đa thức** $f$ là hạng tử của nó có đơn thức lớn nhất. Ta viết nó là $\mathrm{LT}(f) = \mathrm{LC}(f)\,\mathrm{LM}(f)$, trong đó *đơn thức dẫn đầu* $\mathrm{LM}(f)$ có hệ số $1$ và *hệ số dẫn đầu* $\mathrm{LC}(f) \in k$ khác không.
+::: definition def:grob-leading-term (Hạng tử cao nhất)
+Cố định một thứ tự đơn thức, và cho $f \in P$ khác không. **Hạng tử cao nhất của đa thức** $f$ là hạng tử của nó có đơn thức lớn nhất. Ta viết nó là $\mathrm{LT}(f) = \mathrm{LC}(f)\,\mathrm{LM}(f)$, trong đó *đơn thức cao nhất* $\mathrm{LM}(f)$ có hệ số $1$ và *hệ số cao nhất* $\mathrm{LC}(f) \in k$ khác không.
 :::
 
-Vậy $\mathrm{LT}(f)$ bao gồm cả hệ số. Đa thức không thì không có hạng tử dẫn đầu. Với $f = 2xz - 3y^2$, hạng tử dẫn đầu là $2xz$ theo lex và grlex, và là $-3y^2$ theo grevlex.
+Vậy $\mathrm{LT}(f)$ bao gồm cả hệ số. Đa thức không thì không có hạng tử cao nhất. Với $f = 2xz - 3y^2$, hạng tử cao nhất là $2xz$ theo lex và grlex, và là $-3y^2$ theo grevlex.
 
-Với $f, g$ khác không, tính chất 1 cho $\mathrm{LT}(fg) = \mathrm{LT}(f)\,\mathrm{LT}(g)$: tích của hai đơn thức lớn nhất lớn hơn mọi tích khác. Nếu $f + g \ne 0$, thì $\mathrm{LM}(f + g)$ không vượt quá đơn thức lớn hơn trong $\mathrm{LM}(f)$ và $\mathrm{LM}(g)$. Nó nhỏ hơn thực sự đúng khi các hạng tử dẫn đầu triệt tiêu nhau.
+Với $f, g$ khác không, tính chất 1 cho $\mathrm{LT}(fg) = \mathrm{LT}(f)\,\mathrm{LT}(g)$: tích của hai đơn thức lớn nhất lớn hơn mọi tích khác. Nếu $f + g \ne 0$, thì $\mathrm{LM}(f + g)$ không vượt quá đơn thức lớn hơn trong $\mathrm{LM}(f)$ và $\mathrm{LM}(g)$. Nó nhỏ hơn thực sự đúng khi các hạng tử cao nhất triệt tiêu nhau.
 
 ::: definition def:grob-initial-ideal (Iđêan khởi đầu)
 Cố định một thứ tự đơn thức, và cho $I$ là một iđêan của $P$. **Iđêan khởi đầu** $\operatorname{in}(I)$ là iđêan đơn thức sinh bởi các đơn thức $\mathrm{LM}(f)$ với $f \in I$ khác không.
 :::
 
-A4 viết $\mathrm{LM}(I)$ cho iđêan khởi đầu theo lex. Iđêan khởi đầu phụ thuộc vào thứ tự. Ta có $\operatorname{in}((0)) = (0)$, và $\operatorname{in}(I) = P$ đúng khi $I = P$. Mọi đơn thức $m \in \operatorname{in}(I)$ là đơn thức dẫn đầu của một phần tử của $I$. Thật vậy, có một $\mathrm{LM}(f)$ chia hết $m$, và $m = \mathrm{LM}((m/\mathrm{LM}(f))\, f)$.
+A4 viết $\mathrm{LM}(I)$ cho iđêan khởi đầu theo lex. Iđêan khởi đầu phụ thuộc vào thứ tự. Ta có $\operatorname{in}((0)) = (0)$, và $\operatorname{in}(I) = P$ đúng khi $I = P$. Mọi đơn thức $m \in \operatorname{in}(I)$ là đơn thức cao nhất của một phần tử của $I$. Thật vậy, có một $\mathrm{LM}(f)$ chia hết $m$, và $m = \mathrm{LM}((m/\mathrm{LM}(f))\, f)$.
 
-Các đơn thức dẫn đầu của các phần tử sinh không nhất thiết sinh ra $\operatorname{in}(I)$. Với $I = (xy - 1, y^2 - 1)$, đơn thức $x$ nằm trong $\operatorname{in}(I)$ theo @eq:grob-hidden, nhưng không nằm trong $(xy, y^2)$.
+Các đơn thức cao nhất của các phần tử sinh không nhất thiết sinh ra $\operatorname{in}(I)$. Với $I = (xy - 1, y^2 - 1)$, đơn thức $x$ nằm trong $\operatorname{in}(I)$ theo @eq:grob-hidden, nhưng không nằm trong $(xy, y^2)$.
 
 ::: check chk:grob-orders
 1. Viết $x^3$, $xyz$, $y^4$, $xz^2$, $y^2z$ từ lớn nhất đến nhỏ nhất theo lex, grlex và grevlex.

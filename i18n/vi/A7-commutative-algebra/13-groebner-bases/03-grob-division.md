@@ -25,7 +25,7 @@ Lúc đầu $p = f$ và các đa thức khác bằng $0$. Chừng nào $p \ne 0$
 - Nếu có một $\mathrm{LM}(f_i)$ chia hết $\mathrm{LM}(p)$, lấy $i$ đầu tiên như vậy và đặt $t = \mathrm{LT}(p)/\mathrm{LT}(f_i)$. Thay $p$ bằng $p - t f_i$ và $q_i$ bằng $q_i + t$.
 - Nếu không, thay $p$ bằng $p - \mathrm{LT}(p)$ và $r$ bằng $r + \mathrm{LT}(p)$.
 
-Cả hai loại bước đều bảo toàn @eq:grob-invariant. Trong loại thứ nhất, $\mathrm{LT}(t f_i) = \mathrm{LT}(p)$, nên các hạng tử dẫn đầu triệt tiêu nhau. Vậy trong cả hai trường hợp, $p$ mới bằng $0$ hoặc có đơn thức dẫn đầu nhỏ hơn. Theo @prop:grob-well-ordered, dãy giảm này dừng, và nó chỉ dừng khi $p = 0$. Điều này cho @eq:grob-division.
+Cả hai loại bước đều bảo toàn @eq:grob-invariant. Trong loại thứ nhất, $\mathrm{LT}(t f_i) = \mathrm{LT}(p)$, nên các hạng tử cao nhất triệt tiêu nhau. Vậy trong cả hai trường hợp, $p$ mới bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn. Theo @prop:grob-well-ordered, dãy giảm này dừng, và nó chỉ dừng khi $p = 0$. Điều này cho @eq:grob-division.
 
 Tính chất 1 đúng vì mọi hạng tử được đưa vào $r$ đã qua phép kiểm tra. Với tính chất 2, ta luôn có $\mathrm{LM}(p) \le \mathrm{LM}(f)$. Vậy mọi hạng tử của $r$ có đơn thức không vượt quá $\mathrm{LM}(f)$. Ngoài ra, $q_i f_i$ là một tổng các đa thức $t f_i$ với $\mathrm{LM}(t f_i) = \mathrm{LM}(p) \le \mathrm{LM}(f)$, trong đó $p$ là đa thức ở bước ấy.
 :::
@@ -36,7 +36,7 @@ Thủ tục trong chứng minh là **thuật toán chia nhiều biến**. Ta g�
 $$ x^3 + 2xy + y = x(x^2 - y) + 3(xy - 1) + (y + 3) . $$ {#eq:grob-division-run}
 
 ::: figure fig:grob-division {fig=a7-grob-division width=0.9}
-Phép chia $x^3 + 2xy + y$ cho $x^2 - y$ và $xy - 1$ theo lex. Mỗi hàng cho thấy phần còn lại, và mũi tên cho thấy hạng tử dẫn đầu của nó đi đâu: vào thương thứ nhất, vào thương thứ hai, hay vào phần dư.
+Phép chia $x^3 + 2xy + y$ cho $x^2 - y$ và $xy - 1$ theo lex. Mỗi hàng cho thấy phần còn lại, và mũi tên cho thấy hạng tử cao nhất của nó đi đâu: vào thương thứ nhất, vào thương thứ hai, hay vào phần dư.
 :::
 
 ::: algorithm alg:grob-divide (Phép chia nhiều biến)
@@ -67,7 +67,7 @@ func (o Order) Divide(f Poly, fs []Poly) (q []Poly, r Poly) {
 
 Phần dư phụ thuộc vào thứ tự của các đa thức chia, như @eq:grob-first và @eq:grob-second cho thấy. Nó cũng không phải là một phép kiểm tra tính thuộc iđêan: $x - y$ nằm trong $(xy - 1, y^2 - 1)$ và là phần dư của chính nó. Chỉ một chiều là đúng. Nếu phần dư bằng $0$, thì @eq:grob-division đặt $f$ vào $(f_1, \dots, f_s)$. Nó thậm chí còn cho nhiều hơn, đó là một chặn cho các tích.
 
-Một *biểu diễn chuẩn* của $f \ne 0$ theo các $g_1, \dots, g_s$ khác không là một phương trình $f = h_1 g_1 + \dots + h_s g_s$ với $\mathrm{LM}(h_i g_i) \le \mathrm{LM}(f)$ mỗi khi $h_i \ne 0$. Với $f = 0$, ta lấy mọi $h_i = 0$. Vậy phần dư $0$ cho một biểu diễn chuẩn. Trong @eq:grob-hidden, các tích có đơn thức dẫn đầu $xy^2 > x$, nên phương trình đó không phải là một biểu diễn chuẩn của $x - y$.
+Một *biểu diễn chuẩn* của $f \ne 0$ theo các $g_1, \dots, g_s$ khác không là một phương trình $f = h_1 g_1 + \dots + h_s g_s$ với $\mathrm{LM}(h_i g_i) \le \mathrm{LM}(f)$ mỗi khi $h_i \ne 0$. Với $f = 0$, ta lấy mọi $h_i = 0$. Vậy phần dư $0$ cho một biểu diễn chuẩn. Trong @eq:grob-hidden, các tích có đơn thức cao nhất $xy^2 > x$, nên phương trình đó không phải là một biểu diễn chuẩn của $x - y$.
 
 ::: check chk:grob-division
 1. Chia $x^3 + 2xy + y$ cho $xy - 1$ và $x^2 - y$, theo thứ tự này, với lex.
