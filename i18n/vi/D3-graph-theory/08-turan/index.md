@@ -20,7 +20,7 @@ Học xong chương này, bạn có thể:
 
 - chứng minh định lý Mantel theo ba cách, kèm trường hợp đẳng thức, và đếm số tam giác khi vượt quá cận;
 - tính đồ thị Turán $T_r(n)$ và số cạnh $t_r(n)$ của nó, và chứng minh định lý Turán bằng quy nạp và bằng phép đối xứng hóa Zykov;
-- chứng minh chặn Caro-Wei bằng một thứ tự ngẫu nhiên, và suy ra định lý Turán từ nó và từ định lý Motzkin-Straus;
+- chứng minh cận Caro-Wei bằng một thứ tự ngẫu nhiên, và suy ra định lý Turán từ nó và từ định lý Motzkin-Straus;
 - chứng minh rằng một đồ thị không có tam giác và có bậc nhỏ nhất lớn hơn $2n/5$ là đồ thị hai phía;
 - chặn $\operatorname{ex}(n, K_{s,t})$ bằng cách đếm hai cách, và dựng các đồ thị không có chu trình 4 đỉnh từ một mặt phẳng xạ ảnh;
 - phát biểu định lý Erdős-Stone và dùng nó để tìm $\operatorname{ex}(n, H)$ với sai số $o(n^2)$.

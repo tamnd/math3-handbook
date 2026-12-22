@@ -35,7 +35,7 @@ Left: the comb of the lattice $2\mathbb{Z}$, with a unit mass at each even integ
 
 N7 stated the series @eq:tdis-comb-series without proof, for the period $2\pi$. The substitution $x \mapsto \frac{x}{2\pi}$, part 4 of @prop:tdis-operations, turns $\delta_k$ into $2\pi \delta_{2\pi k}$. So @eq:tdis-comb-series becomes
 $$ \frac{1}{2\pi} \sum_{k \in \mathbb{Z}} e^{ikx} = \sum_{k \in \mathbb{Z}} \delta_{2\pi k} , $$ {#eq:tdis-comb-angle}
-which is that statement, with convergence even in $\mathcal{S}'(\mathbb{R})$. The series converges at no point $x$, since its terms have absolute value $1$. @fig:tdis-delta shows two partial sums.
+which is that statement (@eq:lcvx-comb), with convergence even in $\mathcal{S}'(\mathbb{R})$. The series converges at no point $x$, since its terms have absolute value $1$. @fig:tdis-delta shows two partial sums.
 
 ::: figure fig:tdis-delta {fig=n8-tdis-delta width=0.95}
 The partial sums $\sum_{|k| \le N} e^{2\pi i k x}$ of the comb for $N = 2$ (dashed) and $N = 8$ (solid) on $[-1.5, 1.5]$. The peaks at the integers have the heights $2N + 1 = 5$ and $17$. Between them the sums oscillate and do not tend to $0$, but their integrals against a test function do.

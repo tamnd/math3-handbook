@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán soft-impute"
 source: content/C5-data-analysis/12-matrix-completion/05-mcp-soft-impute.md
-source_hash: "0466b1db"
+source_hash: "1904acfd"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Hàm này lồi, và nó có một điểm cực tiểu vì $f(Z) \ge \lambda \l
 ::: definition def:mcp-soft-impute (Thuật toán soft-impute)
 Cho $Y \in \mathbb{R}^{m \times n}$, $\Omega$ là một tập các vị trí và $\lambda > 0$. **Thuật toán soft-impute** bắt đầu từ một ma trận $Z_0$ và lặp lại
 $$ Z_{k+1} = \mathcal{D}_\lambda \big( P_\Omega(Y) + P_{\Omega^\perp}(Z_k) \big) . $$
+:::
+
+::: lean def:mcp-soft-impute
 :::
 
 Mỗi bước điền vào các phần tử bị ẩn bằng dự đoán hiện tại và ngưỡng hóa các giá trị kỳ dị của ma trận đầy đủ. Tại $Z = 0$ bước đầu tiên là $\mathcal{D}_\lambda(P_\Omega(Y))$, bằng $0$ khi $\lambda \ge \lambda_{\max} = \lVert P_\Omega(Y) \rVert_2$. Vậy $0$ là một điểm bất động, và là điểm cực tiểu, với mọi tham số phạt lớn hơn.
@@ -38,6 +41,9 @@ $$ f(Z_k) = Q_k(Z_k) \ge Q_k(Z_{k+1}) + \tfrac12 \lVert Z_k - Z_{k+1} \rVert_F^2
 *Phần 2.* Cộng phần 1 theo $k = 0, \dots, K - 1$ và dùng $f(Z_K) \ge f^*$.
 
 *Phần 3.* $Z$ là một điểm bất động khi $Z = \mathcal{D}_\lambda(P_\Omega(Y) + P_{\Omega^\perp}(Z))$. Theo @thm:mcp-svt và @prop:prox-characterization, điều này đúng khi và chỉ khi $P_\Omega(Y - Z) \in \lambda \partial \lVert Z \rVert_*$. Gradient của số hạng thứ nhất của $f$ là $-P_\Omega(Y - Z)$, nên điều này nói rằng $0 \in \partial f(Z)$ theo @prop:cvxf-subdifferential-rules, và $Z$ cực tiểu hóa $f$ theo @prop:cvxf-optimality-subgradient. Theo phần 1, $\lambda \lVert Z_k \rVert_* \le f(Z_0)$, nên các điểm lặp bị chặn và có điểm giới hạn. Cho $Z_{k_j} \to \bar Z$. Bước lặp $T$ liên tục, vì $\mathcal{D}_\lambda$ không giãn chặt theo @thm:prox-firmly-nonexpansive. Theo phần 2, $Z_{k_j + 1} - Z_{k_j} \to 0$, nên $T(\bar Z) = \lim T(Z_{k_j}) = \lim Z_{k_j + 1} = \bar Z$, một điểm bất động.
+:::
+
+::: lean thm:mcp-soft-impute
 :::
 
 ## Đường đi theo tham số phạt

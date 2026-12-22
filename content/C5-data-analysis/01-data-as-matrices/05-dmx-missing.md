@@ -37,6 +37,9 @@ $$ s_n^2 = \frac{m - 1}{n - 1} \, s_m^2 < s_m^2 . $$
 The filled column has $m$ values with sum $m \bar{x}_m$ and $n - m$ values equal to $\bar{x}_m$, so its sum is $n \bar{x}_m$ and its mean is $\bar{x}_m$. The filled entries have deviation 0 from this mean, so the sum of squared deviations is $\sum_{i \le m} (x_i - \bar{x}_m)^2 = (m - 1) s_m^2$. Dividing by $n - 1$ gives the formula, and $m - 1 < n - 1$ gives the inequality when $s_m^2 > 0$.
 :::
 
+::: lean prop:dmx-mean-imputation
+:::
+
 For the horsepower of Auto MPG, $m = 392$ and $n = 398$. The observed variance is 1481.57, and after the six holes are filled with the mean 104.47 it is $1481.57 \cdot 391/397 = 1459.18$. @fig:dmx-missing shows where the filled cars land.
 
 ::: figure fig:dmx-missing {fig=c5-dmx-missing width=0.85}

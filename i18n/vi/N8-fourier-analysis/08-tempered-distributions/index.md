@@ -1,7 +1,7 @@
 ---
 title: "Phân bố ôn hòa và biến đổi Fourier của chúng"
 source: content/N8-fourier-analysis/08-tempered-distributions/index.md
-source_hash: "ac804ad7"
+source_hash: "58c7ed0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,8 +27,8 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 5 bạn cần không gian Schwartz (@def:ftr-schwartz) cùng các nửa chuẩn của nó, định lý bất biến (@thm:ftr-schwartz-invariant), công thức nhân (@thm:ftr-multiplication) và phép nghịch đảo (@thm:ftr-inversion). Từ Chương 6 bạn cần định lý Plancherel (@thm:plch-plancherel) và biến đổi Hilbert (@def:plch-hilbert). Mục 8.6 dùng công thức tổng Poisson (@thm:psum-poisson, @thm:psum-lattice), và Mục 8.7 so sánh với các không gian Sobolev trên đường tròn (@def:ltwo-sobolev). Từ N6 bạn cần định lý hội tụ bị trội (@thm:mct-dominated), định lý Fubini (@thm:fub-fubini), bất đẳng thức Hölder (@thm:lsp-holder), phép làm trơn (@prop:lsp-mollify) và tọa độ cực (@thm:cvar-polar). Từ N7 bạn cần tôpô yếu-sao (@def:wtop-weak-star).
+Từ Chương 5 bạn cần không gian Schwartz (@def:ftr-schwartz) cùng các nửa chuẩn của nó, định lý bất biến (@thm:ftr-schwartz-invariant), công thức nhân (@thm:ftr-multiplication) và phép nghịch đảo (@thm:ftr-inversion). Từ Chương 6 bạn cần định lý Plancherel (@thm:plch-plancherel) và biến đổi Hilbert (@def:plch-hilbert). Mục 8.6 dùng công thức tổng Poisson (@thm:psum-poisson, @thm:psum-lattice), và Mục 8.7 so sánh với các không gian Sobolev trên đường tròn (@def:ltwo-sobolev). Từ N6 bạn cần định lý hội tụ bị trội (@thm:mct-dominated), định lý Fubini (@thm:fub-fubini), bất đẳng thức Hölder (@thm:lsp-holder), phép làm trơn (@prop:lsp-mollify) và tọa độ cực (@thm:cvar-polar). Từ N7 bạn cần tôpô yếu-sao (@def:wtop-weak-star) và phân bố (@def:lcvx-distribution).
 
 Một số bài tập còn dùng các định lý Riesz-Fréchet (@thm:hilb-riesz-frechet) và Hahn-Banach (@thm:hahn-complex), đối ngẫu của $L^1$ (@thm:refl-l1-dual), định lý đồng nhất (@thm:cif-identity) và tích phân Dirichlet (@prop:res-dirichlet-integral).
 
-Chương 12 của N7 định nghĩa các phân bố trên một tập mở. Ta nhắc lại từ đó những gì cần dùng, với ký hiệu $\delta_a$ của chương ấy cho delta tại $a$ và $\operatorname{pv} \frac1x$ cho giá trị chính. Ta viết $T(\varphi)$ cho phép ghép cặp mà N7 viết là $\langle T, \varphi \rangle$, vì $\langle \cdot , \cdot \rangle$ là tích trong ở tập này. Như trước, $\hat \varphi(\xi) = \int \varphi(x) e^{-2\pi i x \cdot \xi} \, dx$ và $\check \varphi(x) = \hat \varphi(-x)$.
+Chương 12 của N7 định nghĩa các phân bố trên một tập mở. Ta nhắc lại từ đó những gì cần dùng, với ký hiệu $\delta_a$ của chương ấy cho delta tại $a$ và $\operatorname{pv} \frac1x$ cho giá trị chính (@prop:lcvx-principal-value). Ta viết $T(\varphi)$ cho phép ghép cặp mà N7 viết là $\langle T, \varphi \rangle$, vì $\langle \cdot , \cdot \rangle$ là tích trong ở tập này. Như trước, $\hat \varphi(\xi) = \int \varphi(x) e^{-2\pi i x \cdot \xi} \, dx$ và $\check \varphi(x) = \hat \varphi(-x)$.
