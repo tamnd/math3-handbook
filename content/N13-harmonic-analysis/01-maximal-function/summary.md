@@ -17,17 +17,14 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $Mf$ | the centred maximal function on balls | @sec:hmx-opening |
-| $\widetilde{M}f$ | the uncentred maximal function on balls | @sec:hmx-opening |
-| $\mathcal{D}$, $\mathcal{D}_k$ | the dyadic cubes, and those of side 2^(-k) | @sec:hmx-dyadic |
+| $Mf$ | the Hardy-Littlewood maximal function of f | @sec:hmx-opening |
+| $\widetilde{M}f$ | the uncentred maximal function of f | @sec:hmx-opening |
+| $\mathcal{D}$ | the set of all dyadic cubes | @sec:hmx-dyadic |
 | $M_d f$, $M_d^\mu f$ | the dyadic maximal function, for Lebesgue measure and for a measure mu | @sec:hmx-dyadic |
 | $d_f$ | the distribution function of f | @sec:hmx-weak-spaces |
-| $L^{p,\infty}$ | weak L^p, with the number in the norm signs with index p, infinity | @sec:hmx-weak-spaces |
+| $L^{p,\infty}$ | the weak L^p space | @sec:hmx-weak-spaces |
 | $M_c f$ | the maximal function on centred cubes | @sec:hmx-comparison |
-| $\mathcal{D}^\tau$, $M^\tau f$ | a shifted dyadic grid and its maximal function | @sec:hmx-comparison |
 | $M_+ f$, $M_- f$ | the one-sided maximal functions on the line | @sec:hmx-comparison |
 | $M_\mu f$ | the centred maximal function for a measure mu | @sec:hmx-besicovitch |
-| $w(E)$ | the integral of the weight w over E | @sec:hmx-endpoint |
 | $M_s f$ | the strong maximal function | @sec:hmx-strong |
 | $P_t$ | the Poisson kernel of the half-space | @sec:hmx-kernels |
-| $u(x, t)$ | the Poisson extension of f | @sec:hmx-kernels |

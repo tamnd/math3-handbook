@@ -25,11 +25,11 @@ because $2^k \le 2\ell$. Hence $M_c f(x) \le 4^n \alpha$. This is the first clai
 
 A ball $B_r(x)$ lies in the cube with center $x$ and side $2r$, and this cube lies in the closed ball of radius $r \sqrt n$. So for all $x$
 $$ Mf(x) \le \frac{2^n}{\omega_n} M_c f(x) , \qquad M_c f(x) \le \frac{\omega_n n^{n/2}}{2^n} Mf(x) . $$ {#eq:hmx-balls-cubes}
-With @thm:hmx-dyadic we get a new proof of the weak bound, $|\{Mf > \alpha\}| \le \frac{16^n}{\omega_n \alpha} \lVert f \rVert_1$, and of the $L^p$ bounds. For $n = 1$ the constant is $8$ and not $3$. The gain is that every step was about disjoint cubes. The inclusion in @eq:hmx-compare names the cubes that do the work, and Section 1.6 uses this for weights.
+With @thm:hmx-dyadic this proves the weak bound for $Mf$ again, with the constant $16^n / \omega_n$, and also the $L^p$ bounds. The constant is larger than $3^n$. The gain is that @eq:hmx-compare names the cubes that do the work, and Section 1.6 uses this for weights.
 
 ## Shifted grids
 
-The cubes $2Q_j$ were necessary because a small cube can lie across a face that belongs to dyadic cubes of all sizes. The interval $(-\varepsilon, \varepsilon)$ is in no dyadic interval at all. A second grid whose end points are far from those of the first repairs this. Shifting all of $\mathcal{D}$ by one number does not help for all scales at once, so the shift changes its sign from one generation to the next.
+A small cube can lie across a face that belongs to dyadic cubes of all sizes. The interval $(-\varepsilon, \varepsilon)$ is in no dyadic interval at all. A second grid whose end points are far from those of the first repairs this. The same shift for all generations would not do, so the shift changes its sign from one generation to the next. @fig:hmx-shifted shows both grids.
 
 For $\tau \in \{0, \frac13\}^n$ let $\mathcal{D}^\tau_k$ be the set of the cubes $2^{-k} \big( j + (-1)^k \tau + [0, 1)^n \big)$ with $j \in \mathbb{Z}^n$, and let $\mathcal{D}^\tau$ be the union over all $k \in \mathbb{Z}$. Then $\mathcal{D}^0 = \mathcal{D}$.
 
@@ -39,9 +39,7 @@ For $\tau \in \{0, \frac13\}^n$ let $\mathcal{D}^\tau_k$ be the set of the cubes
 :::
 
 ::: proof
-*Part 1.* It is enough to look at one coordinate and $\tau = \frac13$. The end points of generation $k$ are the numbers $2^{-k}\big( j + \frac{(-1)^k}{3} \big)$. An end point of generation $k - 1$ is
-$$ 2^{-k+1} \Big( j - \frac{(-1)^k}{3} \Big) = 2^{-k} \Big( 2j - (-1)^k + \frac{(-1)^k}{3} \Big) , $$
-because $-\frac23 = -1 + \frac13$. So it is an end point of generation $k$ too. Hence each interval of generation $k - 1$ is the union of two intervals of generation $k$, and the other properties follow from this as before.
+*Part 1.* It is enough to look at one coordinate and $\tau = \frac13$. Put $\sigma = (-1)^k$. The end points of generation $k$ are the numbers $2^{-k}( j + \frac\sigma3 )$. An end point of generation $k - 1$ is $2^{-k+1} ( j - \frac\sigma3 ) = 2^{-k} ( 2j - \sigma + \frac\sigma3 )$, because $-\frac23 = -1 + \frac13$. So it is an end point of generation $k$ too. Hence each interval of generation $k - 1$ is the union of two intervals of generation $k$, and the other properties follow from this as before.
 
 *Part 2.* Let $\ell = \ell(Q)$, and choose $k$ with $3\ell < 2^{-k} \le 6\ell$. The end points of generation $k$ in one coordinate are $2^{-k}\mathbb{Z}$ for the shift $0$ and $2^{-k}(\mathbb{Z} \pm \frac13)$ for the shift $\frac13$. A point of the first set and a point of the second have at least the distance $\frac13 2^{-k} > \ell$. So for each $i$ the $i$-th side of $Q$, an interval of length $\ell$, cannot hold end points of both kinds. Let $\tau_i$ be a shift of which it holds no end point. Then this side lies in one interval of generation $k$ with the shift $\tau_i$. The product of these intervals is a cube $Q' \in \mathcal{D}^\tau$ of side $2^{-k}$.
 :::
@@ -50,15 +48,15 @@ because $-\frac23 = -1 + \frac13$. So it is an end point of generation $k$ too. 
 The end points of the grids with the shifts $0$ (top) and $\frac13$ (bottom), for four generations. The interval $I = [-0.1, 0.1]$ holds the point $0$, which is an end point of each generation of the first grid. In the second grid $I$ lies in $[-\frac16, \frac13)$, and the length $\frac12$ of this interval is less than $6 \cdot 0.2$.
 :::
 
-In @fig:hmx-shifted the interval around $0$ fits in no interval of the first grid, and it fits in a short one of the second. By part 1, @thm:hmx-dyadic holds for each grid $\mathcal{D}^\tau$, with its maximal function $M^\tau$ and the same proof. By part 2, a mean over a cube $Q$ that holds $x$ is at most $6^n$ times the mean over a cube $Q' \ni x$ of one of the grids. So
+By part 1, @thm:hmx-dyadic holds for each grid $\mathcal{D}^\tau$, with its maximal function $M^\tau$ and the same proof. By part 2, a mean over a cube $Q$ that holds $x$ is at most $6^n$ times the mean over a cube $Q' \ni x$ of one of the grids. So
 $$ \sup_{Q \ni x} \frac{1}{|Q|} \int_Q |f| \, dy \le 6^n \max_\tau M^\tau f(x) . $$ {#eq:hmx-grids-pointwise}
-This is a comparison at each point, and $2^n$ dyadic maximal functions control all cubes. @exr:hmx-two-shifts shows that one grid is not enough.
+So $2^n$ dyadic maximal functions control all cubes at each point. @exr:hmx-two-shifts shows that one grid is not enough.
 
 ## One side of a point
 
 On the line we can also look only to the right. Let
 $$ M_+ f(x) = \sup_{h > 0} \frac1h \int_x^{x+h} |f(y)| \, dy , $$ {#eq:hmx-one-sided}
-and let $M_- f$ be the same with the intervals $(x - h, x)$. F. Riesz found that the weak bound for $M_+$ is an equality. Consider the function $F(x) = \int_0^x |f| \, dy - \alpha x$. The mean over $(x, x + h)$ is above $\alpha$ exactly if $F(x + h) > F(x)$. Think of the graph of $F$ as a mountain range, with the sun on the horizon at the far right. A point $x$ is in the shadow if a later point is higher. So $\{M_+ f > \alpha\}$ is the set in the shadow.
+and let $M_- f$ be the same with the intervals $(x - h, x)$. F. Riesz found that the weak bound for $M_+$ is an equality. Let $F(x) = \int_0^x |f| \, dy - \alpha x$. The mean over $(x, x + h)$ is above $\alpha$ exactly if $F(x + h) > F(x)$. Think of the graph of $F$ as a mountain range, with the sun at the far right. A point $x$ is in the shadow if a later point is higher. So $\{M_+ f > \alpha\}$ is the set in the shadow.
 
 ::: lemma lem:hmx-rising-sun (Rising sun lemma)
 Let $f \in L^1(\mathbb{R})$ and $\alpha > 0$. The set $E = \{M_+ f > \alpha\}$ is open, and it is a countable union of disjoint bounded open intervals $(a_j, b_j)$ with
@@ -67,7 +65,7 @@ In particular
 $$ \alpha \, |\{M_+ f > \alpha\}| = \int_{\{M_+ f > \alpha\}} |f| \, dy . $$ {#eq:hmx-rising-sun}
 :::
 
-This is the **rising sun lemma**, and its proof is @exr:hmx-rising-sun. The picture shows the reason. A valley in the shadow starts at a point $a_j$ from which the light passes over the valley and touches the next higher or equal ridge at $b_j$, so $F(a_j) = F(b_j)$. @fig:hmx-rising-sun shows this for a step function.
+This is the **rising sun lemma**, and its proof is @exr:hmx-rising-sun. The light that touches a ridge at $b_j$ passes over a valley and meets the graph again at $a_j$, at the same height. So $F(a_j) = F(b_j)$, as in @fig:hmx-rising-sun, and this is @eq:hmx-rising-interval.
 
 ::: figure fig:hmx-rising-sun {fig=n13-hmx-rising-sun width=0.95}
 The function $F(x) = \int_0^x f \, dy - 2x$ for the step function $f$ with the values $0, 0, 1, 4, 0, 0, 3, 0$ on $[0, 8)$. The light comes from the right. The shadows are over $(1.5, 4)$ and $(5.5, 7)$, of total length $4$, and the integral of $f$ over them is $8 = 2 \cdot 4$.

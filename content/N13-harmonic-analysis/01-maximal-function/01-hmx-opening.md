@@ -11,9 +11,7 @@ $$ Mf(x) \le \widetilde{M}f(x) \le 2^n Mf(x) . $$ {#eq:hmx-two-means}
 
 ## The block
 
-Let $n = 1$ and $f = 1_{[0, 1]}$. Let $x > 1$. The interval $(x - r, x + r)$ meets the block for $r > x - 1$. For $x - 1 < r \le x$ the mean is
-$$ \frac{1 - (x - r)}{2r} = \frac12 - \frac{x - 1}{2r} , $$
-and this grows with $r$. For $r \ge x$ the mean is $\frac{1}{2r}$, and this falls. So $r = x$ is the best radius, and $Mf(x) = \frac{1}{2x}$. For $0 < x < 1$ a short interval lies in the block, so $Mf(x) = 1$. By symmetry $Mf(x) = Mf(1 - x)$.
+Let $n = 1$ and $f = 1_{[0, 1]}$. Let $x > 1$. The interval $(x - r, x + r)$ meets the block for $r > x - 1$. For $x - 1 < r \le x$ the mean is $\frac12 - \frac{x - 1}{2r}$, and this grows with $r$. For $r \ge x$ it is $\frac{1}{2r}$, and this falls. So $r = x$ is the best radius, and $Mf(x) = \frac{1}{2x}$. For $0 < x < 1$ a short interval lies in the block, so $Mf(x) = 1$. By symmetry $Mf(x) = Mf(1 - x)$.
 
 Let $\alpha < \frac12$. For $x > 1$ we have $Mf(x) > \alpha$ exactly if $x < \frac{1}{2\alpha}$. With the symmetric part, the set $\{Mf > \alpha\}$ is the interval from $1 - \frac{1}{2\alpha}$ to $\frac{1}{2\alpha}$, and
 $$ |\{Mf > \alpha\}| = \frac1\alpha - 1 \qquad \Big( 0 < \alpha < \frac12 \Big) . $$ {#eq:hmx-block-centred}
@@ -30,13 +28,9 @@ The function $Mf$ of the block falls like $\frac{1}{2x}$, so its integral is inf
 
 Three questions lead through the chapter.
 
-1. *Which means?* Balls, cubes and dyadic cubes give comparable maximal functions (Sections 1.2 and 1.4). Rectangles of all shapes do not (Section 1.7), but averages with a decreasing kernel do (Section 1.8).
-2. *Which measure?* The proof of N6 uses that a ball of radius $3r$ has at most $3^n$ times the measure of the ball of radius $r$. A general measure does not have this property. Dyadic cubes do not need it (Section 1.2), and centred balls do not need it either (Section 1.5). For uncentred balls the bound fails.
-3. *What is left at $p = 1$?* The weak bound remains, and Section 1.3 gives it a space. Section 1.6 finds the functions whose maximal function is integrable on a ball.
-
-::: pitfall
-The two functions $Mf$ and $\widetilde{M}f$ are comparable by @eq:hmx-two-means only because Lebesgue measure gives the ball $B_{2r}$ the measure $2^n |B_r|$. For another measure the uncentred function can be much larger, and Section 1.5 has an example.
-:::
+1. *Which means?* Balls, cubes and dyadic cubes give comparable bounds (Sections 1.2 and 1.4), and so do averages with a decreasing kernel (Section 1.8). Rectangles of all shapes do not (Section 1.7).
+2. *Which measure?* The proof of N6 uses that $|B_{3r}| = 3^n |B_r|$, and @eq:hmx-two-means uses that $|B_{2r}| = 2^n |B_r|$. A general measure has no such property. Dyadic cubes do not need it (Section 1.2), and centred balls do not need it either (Section 1.5). For uncentred balls the weak bound fails.
+3. *What is left at $p = 1$?* The weak bound remains (Section 1.3). Section 1.6 finds the functions whose maximal function is integrable on a ball.
 
 ::: check chk:hmx-opening
 1. Find $Mf(x)$ and $\widetilde{M}f(x)$ at $x = 5$ for $f = 1_{[0, 1]}$.

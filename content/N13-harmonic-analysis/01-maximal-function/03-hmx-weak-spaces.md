@@ -2,7 +2,7 @@
 title: How large is a function?
 ---
 
-The weak bound does not speak about an integral of $Mf$. It speaks about the measure of the set where $Mf$ is above a height. We now treat this measure as a function of the height.
+The weak bound speaks about the measure of the set where $Mf$ is above a height. We now treat this measure as a function of the height.
 
 ::: definition def:hmx-distribution (Distribution function)
 Let $\mu$ be a measure on $X$, and let $f$ be a measurable function on $X$ with real, infinite or complex values. The **distribution function of a measurable function** $f$ is
@@ -14,12 +14,12 @@ $$ \int |f|^p \, d\mu = p \int_0^\infty \alpha^{p-1} d_f(\alpha) \, d\alpha \qqu
 So $d_f$ determines every norm $\lVert f \rVert_p$. For $p = 1$ it says that the area below the graph of $|f|$ is the area below the graph of $d_f$. @fig:hmx-distribution shows this for a step function. One area is cut into columns, the other into layers.
 
 ::: figure fig:hmx-distribution {fig=n13-hmx-distribution width=0.95}
-Left: a step function $f$ on the line with the values $1$, $3$, $2$ and the lengths $2$, $1$, $1.5$ of its steps. Right: its distribution function, with the values $4.5$, $2.5$ and $1$. Both shaded areas are $8$. The dark layer has the height from $1$ to $2$ in both pictures, and the area $2.5$.
+Left: a step function $f$ on the line with the values $1$, $3$, $2$ and the lengths $2$, $1$, $1.5$ of its steps. Right: its distribution function, with the values $4.5$, $2.5$ and $1$. Both areas are $8$. The dark part belongs to the heights from $1$ to $2$, and its area is $2.5$ in both pictures.
 :::
 
 If $|f| \le |g|$, then $d_f \le d_g$. For sums, $|f + g| > \alpha + \beta$ is possible only where $|f| > \alpha$ or $|g| > \beta$, so
 $$ d_{f + g}(\alpha + \beta) \le d_f(\alpha) + d_g(\beta) . $$ {#eq:hmx-distribution-sum}
-By [[markov-inequality-measure|Markov's inequality]], $d_f(\alpha) \le \alpha^{-p} \lVert f \rVert_p^p$. The functions that satisfy such an inequality, with any constant on the right, form a space of their own.
+By [[markov-inequality-measure|Markov's inequality]], $d_f(\alpha) \le \alpha^{-p} \lVert f \rVert_p^p$. The functions that satisfy such an inequality, with any constant on the right, form a space.
 
 ::: definition def:hmx-weak-lp (Weak $L^p$)
 Let $0 < p < \infty$. The **weak $L^p$ space** $L^{p,\infty}(\mu)$ is the set of the measurable functions $f$, up to equality almost everywhere, with
@@ -35,18 +35,18 @@ Let $f(x) = |x|^{-n}$ on $\mathbb{R}^n$. Then $|f| > \alpha$ exactly on the ball
 The number $\lVert f \rVert_{p,\infty}$ is not a norm, although we write it like one. On $(0, 1)$ let $f(x) = \frac1x$ and $g(x) = \frac{1}{1 - x}$. Both have the weak $L^1$ number $1$. But $f + g = \frac{1}{x(1 - x)} \ge 4$ on the whole interval, so $\lVert f + g \rVert_{1,\infty} \ge 4 > 1 + 1$.
 :::
 
-There is a triangle inequality with a constant. From @eq:hmx-distribution-sum with $\beta = \alpha$ we get $(2\alpha)^p d_{f+g}(2\alpha) \le 2^p \big( \lVert f \rVert_{p,\infty}^p + \lVert g \rVert_{p,\infty}^p \big)$. For $p \ge 1$ this gives $\lVert f + g \rVert_{p,\infty} \le 2 \big( \lVert f \rVert_{p,\infty} + \lVert g \rVert_{p,\infty} \big)$. For $p > 1$ one can do better, and replace $\lVert \cdot \rVert_{p,\infty}$ by a norm of comparable size. This is @exr:hmx-weak-complete, and its proof rests on the next proposition.
+For $p \ge 1$ there is a triangle inequality with the factor $2$, namely $\lVert f + g \rVert_{p,\infty} \le 2 \big( \lVert f \rVert_{p,\infty} + \lVert g \rVert_{p,\infty} \big)$. It follows from @eq:hmx-distribution-sum with $\beta = \alpha$. For $p > 1$ there is also a norm of comparable size, by @exr:hmx-weak-complete.
 
 ## A weak bound gives strong bounds below
 
-The function $|x|^{-n/p}$ fails to be in $L^p$ near $0$ only by a logarithm. So on a set of finite measure a function of weak $L^p$ is in $L^q$ for each $q < p$. The next inequality says how large its norm is there.
+On a set of finite measure a function of weak $L^p$ is in $L^q$ for each $q < p$. The next inequality says how large its norm is there.
 
 ::: proposition prop:hmx-kolmogorov (Kolmogorov's inequality)
 Let $0 < q < p < \infty$, let $f \in L^{p,\infty}(\mu)$, and let $E$ be a measurable set with $\mu(E) < \infty$. Then
 $$ \int_E |f|^q \, d\mu \le \frac{p}{p - q} \, \mu(E)^{1 - q/p} \, \lVert f \rVert_{p,\infty}^q . $$ {#eq:hmx-kolmogorov}
 :::
 
-The proof is @exr:hmx-kolmogorov. In @eq:hmx-power there are two bounds for the measure of $E \cap \{|f| > \alpha\}$, namely $\mu(E)$ and $\lVert f \rVert_{p,\infty}^p \alpha^{-p}$. The first is better for small $\alpha$ and the second for large $\alpha$, and one changes from one to the other where they are equal. The constant is best possible: for $f = |x|^{-n/p}$ and $E = B_1(0)$ both sides are $\frac{p}{p - q} \omega_n$.
+The proof is @exr:hmx-kolmogorov. It uses two bounds for the measure of $E \cap \{|f| > \alpha\}$ in @eq:hmx-power, namely $\mu(E)$ and $\lVert f \rVert_{p,\infty}^p \alpha^{-p}$, and changes from one to the other where they are equal. The constant is best possible: for $f = |x|^{-n/p}$ and $E = B_1(0)$ both sides are $\frac{p}{p - q} \omega_n$.
 
 For $f \in L^1(\mathbb{R}^n)$ and $0 < q < 1$ it follows that $\int_E (Mf)^q \, dx \le \frac{1}{1 - q} |E|^{1-q} (3^n \lVert f \rVert_1)^q$. So $Mf$ is not integrable in general, but each power $(Mf)^q$ with $q < 1$ is integrable over each bounded set. Chapter 9 makes weights from these powers.
 
@@ -56,7 +56,7 @@ Let $T$ be an operator that maps the functions of $L^p(\mu)$ to measurable funct
 $$ \lVert Tf \rVert_{L^q(\nu)} \le C \lVert f \rVert_{L^p(\mu)} \qquad \text{for all } f \in L^p(\mu) . $$ {#eq:hmx-strong-type}
 It has weak type $(p, q)$ if the same holds with $\lVert Tf \rVert_{q,\infty}$ on the left. Strong type $(p, q)$ implies weak type $(p, q)$ with the same constant. In these words, $M$ and each $M_d^\mu$ have strong type $(p, p)$ for $1 < p \le \infty$ and weak type $(1, 1)$, and $M$ does not have strong type $(1, 1)$.
 
-The proof of part 2 of @thm:hmx-dyadic turned a weak bound at $p = 1$ and a trivial bound at $p = \infty$ into strong bounds between them. Chapter 2 does this for any two exponents and for a large class of operators.
+The proof of part 2 of @thm:hmx-dyadic turned a weak bound at $p = 1$ and a trivial bound at $p = \infty$ into strong bounds between them. Chapter 2 does this for any two exponents.
 
 ::: check chk:hmx-weak-spaces
 1. Find $d_f$ for $f(x) = e^{-x}$ on $(0, \infty)$, and check @eq:hmx-power for $p = 1$.

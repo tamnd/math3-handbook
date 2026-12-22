@@ -10107,7 +10107,7 @@
     en: distribution function of a measurable function
     vi: hàm phân phối của một hàm đo được
   home: N13/01-maximal-function/03-hmx-weak-spaces
-  prerequisites: [measurable-function, markov-inequality-measure]
+  prerequisites: [measurable-map, markov-inequality-measure]
   mathlib: none
 - id: weak-lp-space
   term:

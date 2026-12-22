@@ -10,7 +10,7 @@ Jessen, Marcinkiewicz and Zygmund treated rectangles in 1935 and found the class
 
 ## Where it goes
 
-Chapter 2 turns the step from weak bounds to strong bounds into the theorem of Marcinkiewicz. Chapter 4 cuts a function along its stopping cubes and bounds singular integrals with the good and the bad part. Chapter 7 uses means over cubes for functions of bounded mean oscillation. Chapter 9 finds all weights $w$ for which $M$ is bounded on $L^p$ of the measure $w \, dx$, and it starts from @thm:hmx-weighted. Chapter 12 returns to rectangles in all directions and to Besicovitch's set. The maximal function on spheres, which @exr:hmx-dimension uses, is in Chapter 10.
+Chapter 2 turns the step from weak bounds to strong bounds into the theorem of Marcinkiewicz. Chapter 4 bounds singular integrals with the stopping cubes. Chapter 9 finds all weights $w$ for which $M$ is bounded on $L^p$ of the measure $w \, dx$. The maximal function on spheres, which @exr:hmx-dimension uses, is in Chapter 10. Chapter 12 returns to rectangles in all directions.
 
 ## Other books
 

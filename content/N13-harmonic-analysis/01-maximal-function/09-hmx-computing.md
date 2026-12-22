@@ -6,7 +6,7 @@ A table $a_0, \dots, a_{N-1}$ of numbers $a_j \ge 0$ stands for the step functio
 
 ## The dyadic maximal function
 
-Let $N = 2^m$. The dyadic intervals in $[0, N)$ of length at least $1$ form a binary tree with $2N - 1$ nodes: the root is $[0, N)$, and the leaves are the $N$ steps. The definition asks at each leaf for the maximum of the means over the $m + 1$ nodes above it. This takes $N(m + 1)$ steps if we do it for each leaf by itself. But two leaves share most of their nodes. So we go up the tree once for the means and down once for the maxima.
+Let $N = 2^m$. The dyadic intervals in $[0, N)$ of length at least $1$ form a binary tree with $2N - 1$ nodes: the root is $[0, N)$, and the leaves are the $N$ steps. The definition asks at each leaf for the maximum of the means over the $m + 1$ nodes above it. For each leaf by itself this takes $N(m + 1)$ steps in all. But two leaves share most of their nodes. So we go up the tree once for the means and down once for the maxima.
 
 ::: algorithm alg:hmx-dyadic (Dyadic maximal function of a table)
 1. input: numbers $a_0, \dots, a_{N-1} \ge 0$ with $N = 2^m$
@@ -31,7 +31,7 @@ for i := 2; i < 2*n; i++ {
 return t[n:]
 ```
 
-For the table $0, 0, 1, 4, 0, 0, 3, 0$ the means over pairs are $0, \frac52, 0, \frac32$, over the halves $\frac54$ and $\frac34$, and over the whole $1$. The result is $\frac54, \frac54, \frac52, 4, 1, 1, 3, \frac32$. At the height $2$ the set $\{M_d f > 2\}$ is $[2, 4) \cup [6, 7)$ of length $3$, and $\int f = 8$ over it. So the weak bound $2 \cdot 3 \le 8$ holds, with room to spare.
+For the table $0, 0, 1, 4, 0, 0, 3, 0$ the means over pairs are $0, \frac52, 0, \frac32$, over the halves $\frac54$ and $\frac34$, and over the whole $1$. The result is $\frac54, \frac54, \frac52, 4, 1, 1, 3, \frac32$. At the height $2$ the set $\{M_d f > 2\}$ is $[2, 4) \cup [6, 7)$ of length $3$, and $\int f = 8$ over it. So the weak bound says $2 \cdot 3 \le 8$.
 
 ## The set in the shadow
 
@@ -46,31 +46,7 @@ For $\{M_+ f > \alpha\}$ we use the function $F(x) = \int_0^x f \, dy - \alpha x
 
 In step 3 a slope $a_j - \alpha \le 0$ means that $F$ falls on the step, from $F_j$, and it is below $T$ after the length $\frac{F_j - T}{\alpha - a_j}$. For $F_j = T$ and $a_j = \alpha$ the quotient is read as $1$, since then $F$ is constant on the step. To the right of $N$ the function $F$ falls, so no point there is in the shadow. To the left of $0$ we have $F(x) = -\alpha x$, which is below $T$ for $x > -\frac{T}{\alpha}$.
 
-```go file=examples/N13/maximal/maximal.go region=risingsun
-F := make([]float64, len(a)+1)
-for j, v := range a {
-    F[j+1] = F[j] + v - alpha
-}
-top := F[len(a)]
-for j := len(a) - 1; j >= 0; j-- {
-    s := 0.0
-    if a[j] <= alpha && F[j] >= top {
-        s = 1
-        if d := (F[j] - top) / (alpha - a[j]); d < 1 {
-            s = d
-        }
-    }
-    if s < 1 {
-        add(float64(j)+s, float64(j+1), a[j])
-    }
-    top = math.Max(top, F[j])
-}
-if top > 0 {
-    add(-top/alpha, 0, 0)
-}
-```
-
-The call of `add` stores an interval and the integral of $f$ over it. For the same table and $\alpha = 2$ the result is the two shadows of @fig:hmx-rising-sun. The tests check the equality @eq:hmx-rising-sun for random tables of length $256$ to $12$ digits. The set for $M_-$ comes from the table in reverse order. By @eq:hmx-uncentred-line the union of both sets is $\{\widetilde{M}f > \alpha\}$, so the uncentred maximal function has exact level sets too.
+The function `RisingSun` of the package does this. For the same table and $\alpha = 2$ the result is the two shadows of @fig:hmx-rising-sun. The tests check the equality @eq:hmx-rising-sun for random tables of length $256$ to $12$ digits. The set for $M_-$ comes from the table in reverse order. By @eq:hmx-uncentred-line the union of both sets is $\{\widetilde{M}f > \alpha\}$, so the uncentred maximal function has exact level sets too.
 
 The centred function has no equality like @eq:hmx-rising-sun, and we compute its values point by point. At one point $x$ the mean over $(x - r, x + r)$ is monotone in $r$ between two radii at which $x - r$ or $x + r$ is an integer. So $Mf(x)$ is the largest of at most $N + 2$ means. The program does this on a fine grid of points, and @exr:hmx-compute uses it.
 

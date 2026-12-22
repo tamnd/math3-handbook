@@ -2,7 +2,7 @@
 title: Dyadic cubes
 ---
 
-Two balls can overlap in many ways, and this is what makes the covering lemma of Vitali necessary. We now choose a family of cubes that never overlap in part. Then the largest cubes on which a mean is high are disjoint by themselves, and no covering lemma is needed.
+Two balls can overlap in many ways, and so N6 needed the covering lemma of Vitali. We now choose a family of cubes that never overlap in part. Then the largest cubes on which a mean is high are disjoint by themselves.
 
 Let $k$ be an integer. The cubes of generation $k$ are
 $$ Q = 2^{-k}\big( j + [0, 1)^n \big) , \qquad j \in \mathbb{Z}^n . $$ {#eq:hmx-dyadic-cube}
@@ -34,14 +34,14 @@ where $Q$ runs through the dyadic cubes with $x \in Q$ and $\mu(Q) > 0$. For Leb
 For $f = 1_{[0, 1)}$ on the line, let $2^{k-1} \le x < 2^k$ with $k \ge 1$. The smallest dyadic interval that holds $x$ and meets the block is $[0, 2^k)$. So $M_d f(x) = 2^{-k}$ there, a number between $\frac{1}{2x}$ and $\frac1x$. For $x < 0$ no dyadic interval holds $x$ and meets the block, so $M_d f(x) = 0$, while $Mf(x) = \frac{1}{2(1 - x)}$.
 
 ::: pitfall
-There is no constant $C$ with $Mf \le C M_d f$ at each point, as the block shows at each $x < 0$. The two functions can be compared only by the sizes of the sets where they are large. Section 1.4 does this.
+There is no constant $C$ with $Mf \le C M_d f$ at each point, as the block shows at each $x < 0$. Section 1.4 compares the sizes of the sets where the two functions are large.
 :::
 
 ## The weak bound and the $L^p$ bound
 
-Fix a height $\alpha$, and look at the dyadic cubes on which the mean of $|f|$ is above $\alpha$. The largest of them are disjoint, and they fill the set where $M_d^\mu f > \alpha$. On each of them the measure is less than the integral divided by $\alpha$. So the sum over the cubes gives the bound, with no loss.
+Fix a height $\alpha$. The largest dyadic cubes on which the mean of $|f|$ is above $\alpha$ are disjoint, and they fill the set where $M_d^\mu f > \alpha$. So the sum over these cubes gives the weak bound, with no loss.
 
-To pass from the sets to the integral of a power we use the layer-cake formula. Let $\mu$ be σ-finite, $g \ge 0$ measurable and $0 < p < \infty$. In $\int g^p \, d\mu = \int_0^\infty \mu\{g^p > t\} \, dt$ (@prop:fub-layer-cake) put $t = \alpha^p$. This gives
+For the integral of a power we use the layer-cake formula. Let $\mu$ be σ-finite, $g \ge 0$ measurable and $0 < p < \infty$. In $\int g^p \, d\mu = \int_0^\infty \mu\{g^p > t\} \, dt$ (@prop:fub-layer-cake) put $t = \alpha^p$. This gives
 $$ \int g^p \, d\mu = p \int_0^\infty \alpha^{p-1} \mu\{g > \alpha\} \, d\alpha . $$ {#eq:hmx-layer-cake}
 
 ::: theorem thm:hmx-dyadic (Dyadic maximal theorem)
@@ -61,7 +61,7 @@ The sets $E_N$ grow with $N$, and their union is $\{M_d^\mu f > \alpha\}$. This 
 
 *Part 2.* For $p = \infty$ each mean of $|f|$ is at most $\lVert f \rVert_\infty$, and $p' = 1$. Let $1 < p < \infty$ and write $g = M_d^\mu f$. Suppose first that $f \in L^1(\mu) \cap L^p(\mu)$. For $A > 0$ let $g_A = \min(g, A)$. Then $\{g_A > \alpha\}$ is $\{g > \alpha\}$ for $\alpha < A$, and it is empty for $\alpha \ge A$. By @eq:hmx-layer-cake, part 1 and Tonelli's theorem,
 $$ \begin{aligned} \int g_A^p \, d\mu &= p \int_0^A \alpha^{p-1} \mu\{g > \alpha\} \, d\alpha \le p \int_0^A \alpha^{p-2} \int_{\{g > \alpha\}} |f| \, d\mu \, d\alpha \\ &= p \int |f| \int_0^{g_A} \alpha^{p-2} \, d\alpha \, d\mu = p' \int |f| \, g_A^{p-1} \, d\mu . \end{aligned} $$
-By Hölder's inequality the last integral is at most $\lVert f \rVert_p \lVert g_A \rVert_p^{p-1}$. We want to divide by $\lVert g_A \rVert_p^{p-1}$, and so we need that this number is finite. It is, because the weak bound gives $\int g_A^p \, d\mu \le p \int_0^A \alpha^{p-2} \lVert f \rVert_1 \, d\alpha < \infty$. Hence $\lVert g_A \rVert_p \le p' \lVert f \rVert_p$, and $A \to \infty$ gives the claim by monotone convergence.
+By Hölder's inequality the last integral is at most $\lVert f \rVert_p \lVert g_A \rVert_p^{p-1}$. The norm $\lVert g_A \rVert_p$ is finite, because the weak bound gives $\int g_A^p \, d\mu \le p \int_0^A \alpha^{p-2} \lVert f \rVert_1 \, d\alpha < \infty$. So we may divide by $\lVert g_A \rVert_p^{p-1}$. Hence $\lVert g_A \rVert_p \le p' \lVert f \rVert_p$, and $A \to \infty$ gives the claim by monotone convergence.
 
 For a general $f \in L^p(\mu)$ let $f_i = |f| \, 1_{B_i(0)}$. Since $\mu(B_i(0)) < \infty$, Hölder's inequality shows that $f_i \in L^1(\mu)$. The $f_i$ grow to $|f|$. So their means over each cube grow to the mean of $|f|$, and $M_d^\mu f_i$ grows to $M_d^\mu f$. Monotone convergence carries the bound over.
 :::
@@ -70,17 +70,17 @@ The constant $1$ in part 1 is best possible, since for $f = 1_{[0, 1)}$ and $\al
 
 ## The stopping cubes
 
-The maximal cubes of the proof have one more property for Lebesgue measure. Let $f \in L^1(\mathbb{R}^n)$. The mean of $|f|$ over a cube $Q$ is at most $\lVert f \rVert_1 / |Q|$, so the cubes with a mean above $\alpha$ have bounded sides, and the maximal ones exist without the bound $2^N$. We call them the stopping cubes of $f$ at the height $\alpha$: we go down from large cubes to their children, and stop when the mean gets above $\alpha$ for the first time. The parent $Q'$ of a stopping cube $Q$ has a mean of at most $\alpha$, and $|Q'| = 2^n |Q|$. So
+The maximal cubes of the proof have one more property for Lebesgue measure. Let $f \in L^1(\mathbb{R}^n)$. The mean of $|f|$ over a cube $Q$ is at most $\lVert f \rVert_1 / |Q|$, so the cubes with a mean above $\alpha$ have bounded sides, and the maximal ones exist without the bound $2^N$. We call them the stopping cubes of $f$ at the height $\alpha$: going down from large cubes to their children, we stop when the mean gets above $\alpha$ for the first time. The parent $Q'$ of a stopping cube $Q$ has a mean of at most $\alpha$, and $|Q'| = 2^n |Q|$. So
 $$ \alpha < \frac{1}{|Q|} \int_Q |f| \, dx \le 2^n \alpha . $$ {#eq:hmx-stopping}
 Outside the stopping cubes each dyadic cube has a mean of at most $\alpha$. The cubes that hold $x$ shrink nicely to $x$ (@prop:ldiff-nicely), so there
 $$ |f(x)| \le \alpha \qquad \text{for almost every } x \text{ outside the stopping cubes.} $$ {#eq:hmx-stopping-outside}
-@fig:hmx-dyadic shows the stopping cubes of one function at two heights. The cubes of the larger height lie in those of the smaller height.
+In @fig:hmx-dyadic the cubes of the larger height lie in those of the smaller height.
 
 ::: figure fig:hmx-dyadic {fig=n13-hmx-dyadic width=0.95}
-The stopping cubes of a function on $[0, 1)^2$ that is $CAPTION
+A function on $[0, 1)^2$ that is constant on $1024$ small squares and large near an arc (left), and its stopping cubes. There are $15$ at the height $1$ and $22$ at the height $2$. The mean over each is above $\alpha$ and at most $4\alpha$.
 :::
 
-Chapter 4 cuts a function along these cubes into a good part and a bad part, and proves with this cut the theorem of Calderón and Zygmund.
+Chapter 4 cuts a function along these cubes into a good part and a bad part.
 
 ::: check chk:hmx-dyadic
 1. Which dyadic intervals hold the point $\frac13$ and have a side of at least $\frac14$ and at most $2$?

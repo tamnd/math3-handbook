@@ -38,7 +38,7 @@ Let $f(x) = \log |x|$ on $\mathbb{R}$, and let $g = f \, 1_{[-1, 1]}$. Show that
 Let $n = 1$, and let $\mathcal{D}^{1/3}$ be the shifted grid of Section 1.4, with the maximal function $M^{1/3}$.
 
 1. Show that $\widetilde{M}f \le 6 \max(M_d f, M^{1/3} f)$ at each point, for $f \in L^1_{\mathrm{loc}}(\mathbb{R})$.
-2. Show that one grid is not enough: for $\mathcal{D}$, and also for $\mathcal{D}^{1/3}$, there is no constant $C$ such that each bounded interval $I$ lies in an interval of the grid of length at most $C|I|$.
+2. Show that one grid is not enough. For $\mathcal{D}$ there is no constant $C$ such that each bounded interval $I$ lies in an interval of the grid of length at most $C|I|$. The same is true for $\mathcal{D}^{1/3}$.
 :::
 
 ::: exercise exr:hmx-dyadic-constant {level=3}
@@ -47,10 +47,6 @@ Let $f = 1_{[0, 1)}$ on the line and $1 < p \le 2$. Compute $\lVert M_d f \rVert
 
 ::: exercise exr:hmx-rising-sun {level=3}
 Prove the rising sun lemma, @lem:hmx-rising-sun.
-:::
-
-::: hint exr:hmx-rising-sun
-Let $(a, b)$ be a component of $E$. Show first that $F(x) \le F(b)$ for $a < x < b$: look at the last point of $[x, b]$ at which $F$ is largest on $[x, b]$.
 :::
 
 ::: exercise exr:hmx-line-constant {level=3}
@@ -71,16 +67,8 @@ Find a finite measure $\mu$ on the plane for which the uncentred maximal functio
 Let $C$ be the best constant in $|\{Mf > \alpha\}| \le \frac{C}{\alpha} \lVert f \rVert_1$ for the centred maximal function on the line. Show that $\frac32 \le C \le 2$. Melas proved that $C = \frac{11 + \sqrt{61}}{12} = 1.5675$ to four decimals.
 :::
 
-::: hint exr:hmx-melas
-Put narrow blocks of equal mass at the integers $0, 1, \dots, N - 1$, and look at a height slightly below $\frac32$.
-:::
-
 ::: exercise exr:hmx-dimension {level=4 source=stein1982}
 Let $1 < p \le \infty$. Show that there is a constant $C$ that depends on $p$ and not on $n$, with $\lVert Mf \rVert_p \le C \lVert f \rVert_p$ for each $n$ and each $f \in L^p(\mathbb{R}^n)$. Use Stein's theorem on the spherical maximal function without proof: for $m \ge 3$ and $p > \frac{m}{m-1}$ the supremum over $s > 0$ of the means of $|f|$ over the spheres $\{y : |y - x| = s\}$ defines a bounded operator on $L^p(\mathbb{R}^m)$.
-:::
-
-::: hint exr:hmx-dimension
-Write the mean over a ball in $\mathbb{R}^n$ as a mean over all rotated copies of a subspace of dimension $m \le n$.
 :::
 
 ::: exercise exr:hmx-compute {level=2 compute=true}
