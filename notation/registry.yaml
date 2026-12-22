@@ -846,6 +846,9 @@ symbols:
     meaning: the z-score of a value
     concept: z-score
     volume: S22
+    local:
+      - scope: C8/04-small-oscillations
+        meaning: the height of the moving pivot of a pendulum
   - latex: 'z_p'
     meaning: the pth percentile of the standard normal curve
     concept: normal-percentile
@@ -1675,6 +1678,8 @@ symbols:
         meaning: the estimate of the 1-norm of B = A^(-1) in Hager's method
       - scope: C5/04-ridge-lasso
         meaning: the constant of the irrepresentable condition of the lasso
+      - scope: C8/04-small-oscillations
+        meaning: the friction coefficient of an oscillator
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -1872,6 +1877,8 @@ symbols:
         meaning: the set of observed positions of a matrix
       - scope: C8/02-lagrangian-mechanics
         meaning: the rate of a turning frame
+      - scope: C8/04-small-oscillations
+        meaning: the rate of a periodic force or of the moving pivot of a pendulum
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -4305,6 +4312,8 @@ symbols:
         meaning: the Casimir element of the form in use; for sl_2 with the form tr(xy) it is ef + h^2/2 + fe
       - scope: C8/02-lagrangian-mechanics
         meaning: the frequency eB/m of a charge in a constant magnetic field
+      - scope: C8/04-small-oscillations
+        meaning: the periodic coefficient of a linear equation, as c(t)
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -6209,6 +6218,8 @@ symbols:
     local:
       - scope: C8/01-newton-two-body
         meaning: the length of the angular momentum vector
+      - scope: C8/04-small-oscillations
+        meaning: the monodromy matrix of a periodic linear equation
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -8405,6 +8416,9 @@ symbols:
     meaning: the period of a chain
     concept: aperiodic-chain
     volume: P4
+    local:
+      - scope: C8/04-small-oscillations
+        meaning: the amplitude of the motion of a pivot
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -8470,6 +8484,9 @@ symbols:
     meaning: the element E_21 of sl_2, with [h, f] = -2f and [e, f] = h
     concept: special-linear-lie-algebra
     volume: A9
+    local:
+      - scope: C8/04-small-oscillations
+        meaning: the force on an oscillator, a function of the time
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -8536,6 +8553,9 @@ symbols:
     meaning: the matrix of the kinetic energy at an equilibrium, in the quadratic part T_2(v) = v . T_0 v / 2
     concept: normal-mode
     volume: C8
+    local:
+      - scope: P4/01-kolmogorov-extension
+        meaning: a countable set of coordinates on which an event depends
   - latex: 'U_0'
     meaning: the matrix of the second derivatives of the potential energy at an equilibrium, in the quadratic part U_2(q) = q . U_0 q / 2
     concept: normal-mode

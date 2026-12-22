@@ -20,5 +20,5 @@ title: Summary
 | $s_k$, $y_k$ | the shapes and the normal coordinates | @sec:sosc-normal-modes |
 | $R(x)$ | the quotient $U_2(x)/T_2(x)$ | @sec:sosc-rayleigh |
 | $\Omega$, $\gamma$, $f$ | the rate of a force or a pivot, the friction and the force | @sec:sosc-forced |
-| $c(t)$, $\tau$, $M$ | the periodic coefficient, its period and the monodromy matrix | @sec:sosc-parametric |
+| $c$, $\tau$, $M$ | the periodic coefficient, its period and the monodromy matrix | @sec:sosc-parametric |
 | $z$, $d$ | the height of the pivot and its amplitude | @sec:sosc-parametric |

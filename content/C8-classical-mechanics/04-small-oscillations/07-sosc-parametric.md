@@ -42,7 +42,7 @@ By part 3, a weak change of the coefficient can do this only if $\nu$ is close t
 
 ## The Mathieu chart
 
-For $z'' $ proportional to $\cos\Omega t$ we choose the unit of time with $\Omega = 1$ and get
+For $z''$ proportional to $\cos\Omega t$ we choose the unit of time with $\Omega = 1$ and get
 $$ x'' + (a + b\cos t)\,x = 0 , \qquad \tau = 2\pi . $$ {#eq:sosc-mathieu}
 This is the [[mathieu-equation|Mathieu equation]] of N4 with $t$ in place of $2t$: if $x$ solves @eq:sosc-mathieu, then $y(t) = x(2t)$ solves $y'' + (4a + 4b\cos 2t)y = 0$. For $b = 0$ the trace is $2\cos(2\pi\sqrt{a})$, which has the absolute value $2$ at $a = j^2/4$. There the unstable tongues of @fig:sosc-mathieu meet the axis.
 
