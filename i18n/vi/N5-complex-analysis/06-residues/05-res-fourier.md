@@ -1,7 +1,7 @@
 ---
 title: Tích phân Fourier
 source: content/N5-complex-analysis/06-residues/05-res-fourier.md
-source_hash: "bc4b5785"
+source_hash: "42df1900"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ \Big| \int_{S_R} f(z) e^{iaz} \, dz \Big| \le M(R) \, 2 \int_0^{\pi/2} e^{-aR
 Nhân tử cuối cùng nhỏ hơn $1$.
 :::
 
+::: lean thm:res-jordan-lemma
+:::
+
 Đây là **bổ đề Jordan**. Ước lượng theo độ dài cho cận $\pi R M(R)$, và bổ đề Jordan bỏ đi nhân tử $R$. Lý do là $e^{iaz}$ nhỏ trên phần lớn cung, và chỉ có môđun gần $1$ ở gần hai đầu của cung.
 
 ::: example ex:res-cauchy-fourier (Tích phân của $\cos ax/(1 + x^2)$)
@@ -56,6 +59,9 @@ Cho $f$ có một cực điểm đơn tại $c$ với thặng dư $b$, và đặ
 
 ::: proof
 Gần $c$, $f(z) = \frac{b}{z - c} + g(z)$ với $g$ chỉnh hình, nên $|g| \le K$ trên một đĩa nhỏ quanh $c$. Số hạng thứ nhất cho $\int_0^\pi \frac{b}{\varepsilon e^{it}} \, i \varepsilon e^{it} \, dt = \pi i b$. Số hạng thứ hai cho nhiều nhất là $\pi \varepsilon K$, theo ước lượng theo độ dài.
+:::
+
+::: lean lem:res-small-arc
 :::
 
 Một nửa đường tròn thu được một nửa thặng dư. @exr:res-small-arc xử lý các cung với các góc khác.

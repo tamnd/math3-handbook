@@ -57,6 +57,9 @@ One machine must run $n$ jobs, one at a time and without breaks. Job $j$ needs t
 The lateness of job $j$ in a schedule is $L_j = \max(0, C_j - d_j)$. The maximum lateness of the schedule is $L_{\max} = \max_j L_j$. A pair of jobs is an inversion if $i$ runs before $j$ but $d_i > d_j$.
 :::
 
+::: lean def:grd-lateness
+:::
+
 The rule earliest deadline first (EDF) runs the jobs in increasing order of deadline, and it ignores the times $p_j$. It takes $O(n \log n)$ steps for the sort.
 
 ::: algorithm alg:grd-edf (Earliest deadline first)

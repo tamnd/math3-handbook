@@ -1,0 +1,12 @@
+key: griffinlim1984
+type: article
+authors: [Daniel W. Griffin, Jae S. Lim]
+title: Signal estimation from modified short-time Fourier transform
+journal: IEEE Transactions on Acoustics, Speech, and Signal Processing
+volume: 32
+number: 2
+year: 1984
+pages: 236-243
+doi: 10.1109/TASSP.1984.1164317
+open: false
+note: Finds the signal whose short-time transform is nearest to a given table, and an iteration for given magnitudes.
