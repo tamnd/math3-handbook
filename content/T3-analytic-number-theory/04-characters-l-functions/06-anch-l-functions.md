@@ -82,6 +82,8 @@ Part 2 follows from @eq:anch-l-hurwitz. At $s = 1$ the residue of the right side
 For part 3 put $s = 0$, $K = 0$ and $N = 0$ in @eq:anch-hurwitz-em. Then $R = 0$, because $T_1(0, x) = 0$. So $\zeta(0, a) = -a + \frac12$. Insert this in @eq:anch-l-hurwitz and use $\sum_a \chi(a) = 0$.
 :::
 
+@fig:anch-hurwitz has the values on the real axis for four numbers $a$.
+
 ::: figure fig:anch-hurwitz {fig=t3-anch-hurwitz width=0.85}
 $\zeta(\sigma, a)$ for real $\sigma$ from $-3$ to $4$ and $a = 1$ (solid), $\frac34$ (dash-dotted), $\frac12$ (dashed) and $\frac14$ (dotted). All curves have the pole at $1$. On the right they grow like $a^{-\sigma}$, and at $\sigma = 0$ they pass through $\frac12 - a$ (dots).
 :::

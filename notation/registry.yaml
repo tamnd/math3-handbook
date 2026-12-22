@@ -1392,6 +1392,8 @@ symbols:
         meaning: 'the wanted amplitude of a filter'
       - scope: G7/08-divisors-riemann-roch
         meaning: a divisor on a smooth projective curve
+      - scope: T3/04-characters-l-functions
+        meaning: a fundamental discriminant, the modulus of chi_D with a sign
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1408,6 +1410,8 @@ symbols:
     volume: S18
     local:
       - scope: T3/02-zeta-critical-strip
+        meaning: the natural logarithm; for a complex z outside the negative axis its principal value
+      - scope: T3/04-characters-l-functions
         meaning: the natural logarithm; for a complex z outside the negative axis its principal value
   - latex: '\mathrm{dB}'
     meaning: decibel, the unit of a sound level, 10 log of a ratio of intensities
@@ -1979,6 +1983,8 @@ symbols:
         meaning: the Dirichlet L-function of a character chi, as L(s, \chi)
       - scope: G7/08-divisors-riemann-roch
         meaning: the Riemann-Roch space L(D) of a divisor D on a curve, the rational functions f with div f + D >= 0, and 0
+      - scope: T3/04-characters-l-functions
+        meaning: the L-function of a character chi modulo q, as L(s, \chi)
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -2116,6 +2122,8 @@ symbols:
         meaning: the character of the quadratic field with discriminant d, as \chi_d; it tells how the primes split
       - scope: T2/09-cyclotomic-fields
         meaning: the trivial character of the group of units of F_p, as \chi_0
+      - scope: T3/04-characters-l-functions
+        meaning: \chi_0 is the principal character modulo q, and \chi_D is the real primitive character of the fundamental discriminant D
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -2197,6 +2205,8 @@ symbols:
         meaning: the value of a character of a finite abelian group, or of a Dirichlet character
       - scope: N8/10-pontryagin-duality
         meaning: the value of a character of a locally compact abelian group at a point
+      - scope: T3/04-characters-l-functions
+        meaning: a character modulo q, as chi(n)
   - latex: "\\chi'(.)"
     meaning: the chromatic index of a graph G, the least k for which G has a proper edge coloring with k colors
     concept: chromatic-index
@@ -3178,6 +3188,8 @@ symbols:
         scope: T4/11-congruent-numbers
       - scope: C6/05-z-transform
         meaning: 'the numerator of the transfer function H, as B(z)'
+      - scope: T3/04-characters-l-functions
+        meaning: the constant in the product of \xi(s, \chi) over its zeros, as B(\chi)
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
@@ -4035,6 +4047,8 @@ symbols:
         meaning: the center of the enveloping algebra of g, as Z(g)
       - scope: T3/02-zeta-critical-strip
         meaning: the Hardy function, a real function of t with the absolute value of zeta(1/2 + it)
+      - scope: T3/04-characters-l-functions
+        meaning: the Hardy function of a character, a real function with the absolute value of L(1/2 + it, \chi), as Z(t, \chi)
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -4227,6 +4241,8 @@ symbols:
         meaning: the Gauss sum of a character chi of the group of units of F_p, as g(chi)
       - scope: P4/13-donsker
         meaning: 'the last zero of a path x on [0, 1], as g(x)'
+      - scope: T3/04-characters-l-functions
+        meaning: the Gauss sum of a character chi modulo q, the sum of chi(n) e(n/q), as g(\chi)
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -4276,6 +4292,8 @@ symbols:
         meaning: 'the phase of a filter, the angle of its frequency response at omega'
       - scope: T3/02-zeta-critical-strip
         meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
+      - scope: T3/04-characters-l-functions
+        meaning: the theta function of an even or an odd character, as \theta(t, \chi)
   - latex: '\psi(.)'
     meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
     concept: chebyshev-function
@@ -4534,6 +4552,8 @@ symbols:
     local:
       - scope: F5/04-partial-recursive
         meaning: the code of the integer n, 2n for n >= 0 and -2n - 1 for n < 0
+      - scope: T3/04-characters-l-functions
+        meaning: the Hurwitz zeta function, the sum of (n + a)^{-s} over n >= 0, as zeta(s, a)
   - latex: '\Pi_{.}'
     meaning: the lattice of the set partitions of [n], ordered by refinement, as Pi_n
     concept: partition-lattice
@@ -4593,6 +4613,8 @@ symbols:
         meaning: the Weyl group of the root system Phi, as W(Phi)
       - scope: C6/04-filters
         meaning: 'the weight of an error in the design of a filter, at a frequency omega or at a point x'
+      - scope: T3/04-characters-l-functions
+        meaning: the root number of a primitive character, g(\chi)/(i^a sqrt(q)), as W(\chi)
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -4765,6 +4787,8 @@ symbols:
       - scope: T2/04-ramification
         meaning: the ramification index of a prime P of L over the prime p = P \cap K of K, as e(P/p)
       - scope: T3/02-zeta-critical-strip
+        meaning: the exponential e^{2 pi i x}, as e(x)
+      - scope: T3/04-characters-l-functions
         meaning: the exponential e^{2 pi i x}, as e(x)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
@@ -6461,6 +6485,8 @@ symbols:
     local:
       - scope: G7/12-spaces-with-functions
         meaning: 'a line bundle on a variety'
+      - scope: T3/04-characters-l-functions
+        meaning: the logarithm of q(|t| + 2)
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -7857,6 +7883,8 @@ symbols:
     local:
       - scope: T3/02-zeta-critical-strip
         meaning: the correction term with index k in the Euler-Maclaurin formula for zeta(s) with the cut N, as T_k(s, N)
+      - scope: T3/04-characters-l-functions
+        meaning: the correction term with index k in the Euler-Maclaurin formula for the Hurwitz zeta function, as T_k(s, x)
   # F5 Computability, Chapter 5
   - latex: '. \to_\beta .'
     meaning: one step of β-reduction
@@ -9198,6 +9226,8 @@ symbols:
         meaning: 'the ratio of neighboring taps of the Wiener filter in the example, 0.626789'
       - scope: T3/02-zeta-critical-strip
         meaning: a nontrivial zero of the zeta function
+      - scope: T3/04-characters-l-functions
+        meaning: a zero of L(s, \chi) in the critical strip
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -10205,6 +10235,8 @@ symbols:
         meaning: 'the offered load \lambda/\mu'
       - scope: N9/02-transport-characteristics
         meaning: the coefficients of a quasilinear equation, or an age
+      - scope: T3/04-characters-l-functions
+        meaning: 0 for an even character and 1 for an odd one
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -12015,7 +12047,19 @@ symbols:
     meaning: Riemann's xi function, an entire function whose zeros are the nontrivial zeros of zeta
     concept: riemann-xi-function
     volume: T3
+    local:
+      - scope: T3/04-characters-l-functions
+        meaning: the completed L-function of a primitive character, as \xi(s, \chi)
   - latex: '\vartheta(.)'
     meaning: the angle of the Hardy function, the argument of pi^{-s/2} Gamma(s/2) at s = 1/2 + it
     concept: critical-line-zeta
+    volume: T3
+  # T3 Analytic Number Theory, Chapter 4
+  - latex: '\bar\chi'
+    meaning: the conjugate of a character chi, with the values \overline{\chi(n)}
+    concept: dirichlet-character
+    volume: T3
+  - latex: '\varphi^*(.)'
+    meaning: the number of the primitive characters modulo q
+    concept: primitive-dirichlet-character
     volume: T3

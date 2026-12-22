@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:anch-gauss-sums
 1. It is $\chi_{12}$, and $12 > 0$. So $g(\chi) = \sqrt{12} = 2 \sqrt3$.
 2. The terms for $a$ and $-a$ cancel, since $\chi(-a) = -\chi(a)$ and the cosine is even.
-3. If the interval has $N$ integers and only one of the values $1$ and $-1$ is taken, the sum has absolute value at least $N - 1$, because at most one of fewer than $1009$ integers in a row is divisible by $1009$. The bound is $219.7$. So $N \ge 221$ is enough.
+3. Let the interval have $N < 1009$ integers, and let only one of the values $1$ and $-1$ occur. At most one of the integers is divisible by $1009$. So the sum has absolute value at least $N - 1$. The bound is $219.7$. So $N \ge 221$ is enough.
 :::
 
 ::: answer chk:anch-l-functions

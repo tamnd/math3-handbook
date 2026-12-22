@@ -24,6 +24,8 @@ $$ -14.1155, \ -11.2829, \ -9.4429, \ -4.1329, \ 6.1836, \ 8.4572, \ 12.6749, \ 
 For $\bar\chi$ all signs change.
 :::
 
+For the real character $\chi_{-4}$ the zeros come in pairs $\frac12 \pm i\gamma$ (@fig:anch-strip).
+
 ::: figure fig:anch-strip {fig=t3-anch-strip width=0.95}
 The zeros of $L(s, \chi_{-4})$ with $\sigma > -8$ and $|t| \le 30$. The picture is turned: $t$ runs to the right, and $\sigma$ runs upward. The $20$ nontrivial zeros (dots) lie on the critical line (dashed). The trivial zeros (circles) are $-1, -3, -5, -7$. The strip is shaded.
 :::

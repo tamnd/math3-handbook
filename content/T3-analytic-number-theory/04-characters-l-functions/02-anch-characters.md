@@ -91,6 +91,8 @@ For @eq:anch-orthogonality-n, the character $\chi\bar\psi$ is principal exactly 
 For @eq:anch-orthogonality-chi, choose $a'$ with $aa' \equiv 1$ modulo $q$. Then $\overline{\chi(a)} \chi(n) = \chi(a'n)$, and $a'n \equiv 1$ exactly when $n \equiv a$. So let $a = 1$ and $S = \sum_\chi \chi(n)$. If $n \equiv 1$, all $\varphi(q)$ terms are $1$. If $\gcd(n, q) > 1$, all terms are $0$. In the other cases @thm:anch-count gives a character $\psi$ with $\psi(n) \neq 1$. As $\chi$ runs through all characters, so does $\psi\chi$. Hence $\psi(n) S = S$, and $S = 0$.
 :::
 
+For @eq:anch-orthogonality-n multiply two rows of a table of characters. @fig:anch-orthogonality shows this for $q = 7$.
+
 ::: figure fig:anch-orthogonality {fig=t3-anch-orthogonality width=0.9}
 Left: the table of the six characters modulo $7$ with $\chi_j(3^k) = e(\frac{jk}{6})$. The columns are the powers of $3$, and each cell shows the direction of the value. Right: the products $\chi_1(n) \overline{\chi_3(n)}$ of two rows. The six directions add to $0$.
 :::

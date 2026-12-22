@@ -29,11 +29,13 @@ $$ \sum_{m, n \bmod q} \chi(m) \overline{\chi(n)} \sum_{a \bmod q} e\Big( \frac{
 because the sum over $a$ is $q$ for $m = n$ and $0$ for $m \neq n$. So $|g(\chi)|^2 = q$. Finally the conjugate of $g(\chi)$ is $\sum_n \bar\chi(n) e(\frac{-n}{q}) = \chi(-1) g(\bar\chi)$. Multiply by $g(\chi)$ to get the last formula.
 :::
 
+For $q = 13$ the Gauss sum is a path with twelve steps of length $1$ (@fig:anch-gauss-sum). It could reach the distance $12$, but it ends at the distance $\sqrt{13} = 3.61$. This is the usual distance after thirteen random steps of length $1$.
+
 ::: figure fig:anch-gauss-sum {fig=t3-anch-gauss-sum width=0.6}
 The Gauss sum of the character modulo $13$ with $\chi(2) = e(\frac1{12})$. The twelve terms $\chi(n) e(\frac{n}{13})$ are placed end to end, for $n = 1, \dots, 12$. Each has the length $1$. The path ends on the circle with the radius $\sqrt{13}$ (dashed).
 :::
 
-Twelve steps of length $1$ could reach the distance $12$. The end is at the distance $\sqrt{13} = 3.61$ (@fig:anch-gauss-sum). This is the usual distance after thirteen random steps of length $1$. For a character that is not primitive, both parts of the theorem can fail. The character modulo $8$ that is induced from $\chi_{-4}$ has the Gauss sum $0$. @exr:anch-gauss-induced has the general value.
+For a character that is not primitive, both parts of the theorem can fail. The character modulo $8$ that is induced from $\chi_{-4}$ has the Gauss sum $0$. @exr:anch-gauss-induced has the general value.
 
 Use @eq:anch-gauss-shift for $\bar\chi$ and divide by $g(\bar\chi) \neq 0$. A primitive character is a sum of waves with equal sizes:
 $$ \chi(n) = \frac{1}{g(\bar\chi)} \sum_{a \bmod q} \bar\chi(a) \, e\Big( \frac{an}{q} \Big) \qquad (n \in \mathbb{Z}) . $$ {#eq:anch-chi-expansion}
@@ -122,6 +124,8 @@ Here $\frac2\pi \log \frac4\pi < 0.154$, and $(1 - \frac2\pi) \log q > 0.25$ for
 $$ \sum_{M < n \le M + N} \chi(n) = \sum_{e \mid r} \mu(e) \chi^*(e) \sum_{M/e < m \le (M + N)/e} \chi^*(m) . $$
 There are $2^{\omega(r)}$ divisors $e$, where $\omega(r)$ is the number of primes in $r$. Step 2 bounds each inner sum by $\sqrt f \log f$. Moreover $\frac{2^{\omega(r)}}{\sqrt r} = \prod_{p \mid r} \frac{2}{\sqrt p} \le \frac{2}{\sqrt2} \cdot \frac{2}{\sqrt3} < 2$, because the factors with $p \ge 5$ are less than $1$. So the sum is less than $2 \sqrt r \sqrt f \log f \le 2 \sqrt q \log q$, since $rf$ divides $q$.
 :::
+
+@fig:anch-polya-vinogradov shows the sums for the prime $1009$. They stay far below the bound.
 
 ::: figure fig:anch-polya-vinogradov {fig=t3-anch-polya-vinogradov width=0.95}
 The sums $\sum_{n \le x} \big( \frac{n}{1009} \big)$ for $0 \le x \le 1009$. The largest absolute value is $18$. The dashed lines are at $\pm\sqrt{1009} = \pm 31.8$. The bound $\sqrt q \log q = 219.7$ is far outside the picture.

@@ -4,7 +4,7 @@ title: Summary
 
 - There are $\varphi(q)$ characters modulo $q$, and they form a group (@thm:anch-count). The two orthogonality relations pick out one residue class from all $n$ prime to $q$ (@thm:anch-orthogonality).
 - Each character is induced by one [[primitive-dirichlet-character|primitive character]] $\chi^*$. Its modulus is the conductor (@thm:anch-primitive). An induced character has the L-function of $\chi^*$ without the Euler factors at $p \mid q$ (@eq:anch-l-induced).
-- The real primitive characters are the $\chi_D$, one for each [[fundamental-discriminant|fundamental discriminant]] $D$ (@thm:anch-real-characters).
+- The real primitive characters are the $\chi_D$, one for each fundamental discriminant $D$ (@thm:anch-real-characters).
 - For a primitive character $\sum_n \chi(n) e(\frac{an}{q}) = \bar\chi(a) g(\chi)$ for all $a$, and $|g(\chi)| = \sqrt q$ (@thm:anch-gauss-sum). For $\chi_D$ it is $\sqrt D$ or $i \sqrt{|D|}$ (@cor:anch-real-gauss).
 - A sum of $\chi(n)$ over any interval is less than $2 \sqrt q \log q$, for every $\chi \neq \chi_0$ (@thm:anch-polya-vinogradov).
 - $L(s, \chi)$ is entire for $\chi \neq \chi_0$, and it is a sum of $\varphi(q)$ Hurwitz zeta functions (@prop:anch-continuation). Near $\sigma = 1$, $L$ is $O(\mathcal{L})$ and $L'$ is $O(\mathcal{L}^2)$ (@prop:anch-near-one).
@@ -26,7 +26,7 @@ title: Summary
 | $L(s, \chi)$ | the L-function of $\chi$ | 4.6 |
 | $\zeta(s, a)$ | the Hurwitz zeta function | 4.6 |
 | $\mathcal{L}$ | $\log(q (\lvert t \rvert + 2))$ | 4.6 |
-| $a$ | $0$ if $\chi(-1) = 1$, and $1$ if $\chi(-1) = -1$ | 4.7 |
+| $a$ | $0$ for an even character and $1$ for an odd one | 4.7 |
 | $\theta(t, \chi)$ | the theta function of $\chi$ | 4.7 |
 | $W(\chi)$ | the root number of $\chi$ | 4.7 |
 | $\xi(s, \chi)$ | the completed L-function | 4.7 |

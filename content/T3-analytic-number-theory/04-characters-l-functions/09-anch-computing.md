@@ -110,7 +110,7 @@ return func(t float64) float64 {
 | $5$ | $0.430409$ | $0.231751$ | $6.648453$, $9.831444$ |
 | $-163$ | $0.246069$ | $0.068532$ | $0.202901$, $2.368534$, $4.055069$ |
 
-For $\zeta$ the first zero is at $14.13$. A larger modulus brings the zeros down, as the factor $q|t|$ in @eq:anch-factor-size suggests. For $D = -163$ the first zero is far below all others (@fig:anch-real-line). Here a careless search fails. With steps of length $\frac12$ that begin at $t = 1$, or at $-\frac14$, the program misses $0.202901$: in the second case the zeros $\pm 0.202901$ are in the same step, and $Z$ has the same sign at both ends. A search from $t = 0$ finds it. A real character has $Z(t, \chi) = Z(-t, \chi)$, so always begin at $0$, and compute $L(\frac12, \chi)$ first: a small value is a warning.
+For $\zeta$ the first zero is at $14.13$. A larger modulus brings the zeros down, as the factor $q|t|$ in @eq:anch-factor-size suggests. For $D = -163$ the first zero is far below all others (@fig:anch-real-line). Here a careless search fails. With steps of length $\frac12$ that begin at $t = 1$, or at $-\frac14$, the program misses $0.202901$. In the second case the zeros $\pm 0.202901$ are in the same step, and $Z$ has the same sign at both ends. A search from $t = 0$ finds it. A real character has $Z(t, \chi) = Z(-t, \chi)$, so always begin at $0$, and compute $L(\frac12, \chi)$ first: a small value is a warning.
 
 ::: figure fig:anch-real-line {fig=t3-anch-real-line width=0.85}
 $L(\sigma, \chi_D)$ for $0 \le \sigma \le 2$ and $D = -4$ (solid), $-3$ (dashed), $5$ (dotted) and $-163$ (dash-dotted). The dots are the values at $\sigma = 1$. No curve reaches $0$ for $\sigma > 0$. The last one stays below $0.25$ from $\frac12$ to $1$.

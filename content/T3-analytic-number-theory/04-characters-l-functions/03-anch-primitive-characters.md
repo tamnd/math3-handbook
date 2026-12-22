@@ -80,11 +80,13 @@ So $\varphi^*(p) = p - 2$ for a prime $p$, and $\varphi^*(q) = 0$ exactly when $
 Each character modulo $q$ is induced by exactly one primitive character, whose modulus divides $q$. Conversely each primitive character modulo a divisor $d$ of $q$ induces one character modulo $q$. This is the first formula. The second one follows by Möbius inversion (@exr:anch-primitive-count). A factor $1 - \frac2p$ is $0$ only for $p = 2$.
 :::
 
+For $q = 24$ the primitive characters behind the eight characters have the moduli $1, 3, 4, 8, 8, 12, 24, 24$ (@fig:anch-conductor).
+
 ::: figure fig:anch-conductor {fig=t3-anch-conductor width=0.75}
 The divisors of $24$, with a line between $d$ and $d'$ if $\frac{d'}{d}$ is prime. The number below each divisor $d$ counts the primitive characters modulo $d$. The sum of all these numbers is $\varphi(24) = 8$. For $2$ and $6$ the number is $0$.
 :::
 
-For $q = 24$ the primitive characters behind the eight characters have the moduli $1, 3, 4, 8, 8, 12, 24, 24$ (@fig:anch-conductor). There are $3044$ characters with modulus $q \le 100$, and $1816$ of them are primitive.
+There are $3044$ characters with modulus $q \le 100$, and $1816$ of them are primitive.
 
 ::: check chk:anch-primitive-characters
 1. A character modulo $15$ has $\chi(11) = 1$ and $\chi(7) = -1$. Can its conductor be $3$? Can it be $5$?

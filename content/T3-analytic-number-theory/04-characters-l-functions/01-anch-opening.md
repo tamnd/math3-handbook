@@ -40,7 +40,7 @@ Let $q = 5$. We look for functions $\chi$ with $\chi(mn) = \chi(m) \chi(n)$ and 
 Four classes and four functions. To pick out the class of $2$, take the mean of the four rows with the weights $1, -i, -1, i$, the conjugates of the numbers $z$. At $n = 2$ the result is $\frac14(1 + 1 + 1 + 1) = 1$. At $n = 1$ it is $\frac14(1 - i - 1 + i) = 0$, and it is $0$ at $3$, $4$ and $5$ too. So a class is a mean of multiplicative functions, and complex values are necessary for this. We ask four questions:
 
 1. How many such functions are there modulo $q$, and is each class a mean of them?
-2. The function modulo $4$ also has the period $8$. When does a function really belong to $q$?
+2. The function modulo $4$ also has the period $8$. When does a function belong to $q$ and not to a smaller modulus?
 3. How large are the sums of $\chi(n)$ over an interval?
 4. Does $\sum \chi(n) n^{-s}$ have a continuation and a functional equation, as $\zeta(s)$ does?
 
