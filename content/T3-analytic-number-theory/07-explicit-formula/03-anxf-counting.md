@@ -106,7 +106,7 @@ For a real character the zeros are symmetric, so there are $\frac12 N(T, \chi)$ 
 A larger modulus has more zeros at the same height.
 
 ::: check chk:anxf-counting
-1. The smooth part at $T = 30$ is $3.33$, and $N(30) = 3$. Find $S(30)$ from part 2 of the theorem, without the error term.
+1. The smooth part at $T = 30$ is $3.5647$, and $N(30) = 3$. Find $S(30)$ from part 2 of the theorem, without the error term.
 2. How does $S(T)$ change between two neighboring heights $\gamma_1 < \gamma_2$?
 3. About how many zeros has $L(s, \chi)$ with $|\gamma_\rho| \le 10$ for a primitive $\chi$ modulo $1009$?
 :::
