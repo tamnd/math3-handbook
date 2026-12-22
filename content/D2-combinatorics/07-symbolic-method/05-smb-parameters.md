@@ -26,6 +26,9 @@ The coefficient of $x^n u^k$ is $\binom{n-1}{k-1}$, the count of @prop:smb-compo
 For $n \ge 1$ and $1 \le k \le n$, the **Narayana number** $N(n, k)$ is the number of plane trees with $n$ edges and $k$ leaves. A leaf is a vertex with no child.
 :::
 
+::: lean def:smb-narayana
+:::
+
 In the contour map of @thm:invol-catalan-bijections, a leaf is a step down followed at once by the step back, a peak $UD$ of the Dyck path. So $N(n, k)$ also counts the Dyck paths of semilength $n$ with $k$ peaks, as in @exr:invol-narayana-count. @fig:smb-narayana sorts the 14 plane trees with 4 edges by their leaves.
 
 ::: figure fig:smb-narayana {fig=d2-smb-narayana width=1.0}
@@ -65,6 +68,9 @@ and $\operatorname{Var} \chi = \mathbb{E} \bigl( \chi(\chi - 1) \bigr) + \mathbb
 
 ::: proof
 The coefficient of $x^n$ in $A_u$ is $A_n'(u) = \sum_k k \, a_{n,k} u^{k-1}$, which is $\sum_k k \, a_{n,k}$ at $u = 1$. Each object with $\chi = k$ has the probability $1/a_n$, so this sum is $a_n \mathbb{E} \chi$. In the same way $A_n''(1) = \sum_k k(k - 1) a_{n,k}$. Finally $\operatorname{Var} \chi = \mathbb{E}(\chi^2) - (\mathbb{E} \chi)^2$ and $\chi^2 = \chi(\chi - 1) + \chi$.
+:::
+
+::: lean thm:smb-mean-variance
 :::
 
 For the number of parts of a composition, @eq:smb-composition-bgf gives

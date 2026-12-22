@@ -8,6 +8,9 @@ The top corner of the cube has all three forms of dependence. Coquand and Huet i
 The **calculus of constructions** $\lambda C$ is the pure type system with the sorts $*$ and $\square$, the axiom $* : \square$, and the four rules $(*, *)$, $(\square, *)$, $(*, \square)$ and $(\square, \square)$.
 :::
 
+::: lean def:dept-coc
+:::
+
 In $\lambda C$ the sort $*$ plays the part of `Prop`, and data types such as $\mathrm{Nat}$ live in $*$ too. The rule $(\square, *)$ makes $*$ impredicative (@sec:sysf-impredicative): $\Pi P{:}*.\,P \to P$ quantifies over all propositions, itself included, and is again a proposition. Lean's `Prop` is impredicative by the rule $(s, \mathrm{Prop}, \mathrm{Prop})$ of @fig:dept-pts, and its universes `Type u` are predicative. The sorts `LeanSorts` of `examples/F7/dept` show the difference:
 
 ```text

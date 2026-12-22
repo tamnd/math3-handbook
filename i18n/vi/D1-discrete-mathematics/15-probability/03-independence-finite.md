@@ -1,7 +1,7 @@
 ---
 title: Tính độc lập
 source: content/D1-discrete-mathematics/15-probability/03-independence-finite.md
-source_hash: "6d93077c"
+source_hash: "8c10eaae"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Nếu $\mathbb{P}(B) > 0$, điều kiện $\mathbb{P}(A \mid B) = \mathbb{P}(A)$
 Hai biến cố $A$ và $B$ là **độc lập** khi $\mathbb{P}(A \cap B) = \mathbb{P}(A) \, \mathbb{P}(B)$. Các biến cố $A_1, \dots, A_k$ là độc lập khi
 $$ \mathbb{P}(A_{i_1} \cap \dots \cap A_{i_m}) = \mathbb{P}(A_{i_1}) \cdots \mathbb{P}(A_{i_m}) $$
 với mọi cách chọn các chỉ số $i_1 < \dots < i_m$ với $m \ge 2$. Chúng là độc lập từng đôi khi điều này đúng với $m = 2$.
+:::
+
+::: lean def:independent-events
 :::
 
 Tính độc lập là một tính chất của các con số, và nó có thể đúng với các biến cố trông có vẻ liên quan với nhau. Với hai con xúc xắc, gọi $A$ là “xúc xắc đỏ ra 6” và $S$ là “tổng bằng 7”. Khi đó $A \cap S = \{(6, 1)\}$, nên $\mathbb{P}(A \cap S) = 1/36 = \frac{1}{6} \cdot \frac{1}{6}$, và $A$ và $S$ độc lập. Với tổng 12 thay cho 7 thì chúng không độc lập: $\mathbb{P}(A \cap \{\text{tổng bằng } 12\}) = 1/36$, nhưng tích là $\frac{1}{6} \cdot \frac{1}{36}$.
@@ -44,6 +47,9 @@ Cho $(\Omega_1, p_1), \dots, (\Omega_n, p_n)$ là các không gian xác suất h
 $$ p(\omega_1, \dots, \omega_n) = p_1(\omega_1) \, p_2(\omega_2) \cdots p_n(\omega_n) . $$
 :::
 
+::: lean def:dp-product-space
+:::
+
 Các trọng số của tích có tổng bằng 1, vì tổng của các tích bằng tích của các tổng $\sum_{\omega_i} p_i(\omega_i) = 1$. Tích của $n$ bản sao của không gian $\{0, 1\}$ với các trọng số $p(1) = q$ và $p(0) = 1 - q$ là mô hình của $n$ phép thử độc lập, mỗi phép thử có xác suất thành công $q$. Mục 6 đếm số lần thành công trong đó.
 
 ::: proposition prop:dp-product-independent (Các tọa độ khác nhau thì độc lập)
@@ -54,6 +60,9 @@ Trong không gian tích, gọi $A_i$ là một biến cố chỉ phụ thuộc v
 Lấy các chỉ số $i_1 < \dots < i_m$, và đặt $E_i = \Omega_i$ với mỗi chỉ số $i$ khác. Giao $A_{i_1} \cap \dots \cap A_{i_m}$ là hộp $E_1 \times \dots \times E_n$. Tổng các trọng số tích trên một hộp bằng tích của các tổng:
 $$ \sum_{\omega_1 \in E_1} \cdots \sum_{\omega_n \in E_n} p_1(\omega_1) \cdots p_n(\omega_n) = \prod_{i=1}^{n} \mathbb{P}_i(E_i) . $$
 Các thừa số có $E_i = \Omega_i$ bằng 1. Với $m = 1$, điều này cho $\mathbb{P}(A_i) = \mathbb{P}_i(E_i)$, và trong trường hợp tổng quát, nó cho công thức tích của @def:independent-events.
+:::
+
+::: lean prop:dp-product-independent
 :::
 
 Hai con xúc xắc của @fig:sample-space-dice là tích của hai không gian đều trên $\{1, \dots, 6\}$. Vậy mọi biến cố về xúc xắc đỏ đều độc lập với mọi biến cố về xúc xắc xanh.

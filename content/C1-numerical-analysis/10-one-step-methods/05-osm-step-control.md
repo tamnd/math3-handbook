@@ -23,6 +23,9 @@ $$ y_{n + 1} - \hat y_{n + 1} = \hat\tau_{n + 1} + O(h^{p + 1}) . $$
 The difference is $(y(t_{n + 1}) - \hat y_{n + 1}) - (y(t_{n + 1}) - y_{n + 1}) = \hat\tau_{n + 1} - \tau_{n + 1}$, and $\tau_{n + 1} = O(h^{p + 1})$ by the order of the first method.
 :::
 
+::: lean thm:osm-embedded-estimate
+:::
+
 So the difference estimates the error of the lower order result, which is of size $h^{q + 1}$. Programs nevertheless continue with the higher order result $y_{n + 1}$, whose error is smaller still. This is called [local extrapolation]{.idx}. The estimate is then pessimistic for small $h$, which is on the safe side.
 
 ## The Dormand-Prince pair

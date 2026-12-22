@@ -1,7 +1,7 @@
 ---
 title: Các số Bell
 source: content/D1-discrete-mathematics/08-partitions-stirling/02-bell-numbers.md
-source_hash: "d95b80f7"
+source_hash: "c34eb7cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bốn người bạn ở đầu chương có thể ngồi theo tổng cộng 15 
 ::: definition def:bell-number (Số Bell)
 Với một số nguyên $n \ge 0$, **số Bell** $B_n$ là số phân hoạch của $[n]$. Theo quy tắc cộng,
 $$ B_n = \sum_{k=0}^{n} S(n, k) . $$
+:::
+
+::: lean def:bell-number
 :::
 
 Tổng các hàng của @fig:ptn-stirling-triangle cho
@@ -64,6 +67,9 @@ Ta dùng quy nạp theo $n$. Với $n = 0$, cả hai vế bằng 1. Cho $n \ge 1
 Bây giờ cho $1 \le k \le n$, và giả sử công thức đúng với $A(n, k - 1)$. Theo quy tắc của tam giác và hai công thức,
 $$ A(n, k) = \sum_{j} \binom{k-1}{j} B_{n-k+1+j} + \sum_{j} \binom{k-1}{j} B_{n-k+j} = \sum_{j} \Bigl( \binom{k-1}{j-1} + \binom{k-1}{j} \Bigr) B_{n-k+j} , $$
 trong đó tổng thứ nhất được dời chỉ số từ $j$ sang $j - 1$. Quy tắc Pascal @eq:bin-pascal-rule biến biểu thức trong ngoặc thành $\binom{k}{j}$. Điều này chứng minh công thức với $k$. Với $k = n$, nó cho $A(n, n) = \sum_j \binom{n}{j} B_j = B_{n+1}$, lại theo @eq:ptn-bell-rule.
+:::
+
+::: lean prop:ptn-bell-triangle
 :::
 
 Tam giác cần khoảng $n^2/2$ phép cộng cho $B_0, \dots, B_n$ và mỗi lúc chỉ giữ một hàng. Các số Bell tăng nhanh: $B_{25}$ vẫn vừa trong 64 bit, nhưng $B_{26}$ thì không. Phiên bản Go trong `examples/D1/stirling` dùng các số nguyên lớn của `math/big`:

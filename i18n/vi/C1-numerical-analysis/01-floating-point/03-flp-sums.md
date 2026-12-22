@@ -1,7 +1,7 @@
 ---
 title: Tổng và tích
 source: content/C1-numerical-analysis/01-floating-point/03-flp-sums.md
-source_hash: "9d4dc29a"
+source_hash: "ac6990cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ \lvert \hat{s} - s \rvert \le \gamma_{n - 1} \sum_{i = 1}^{n} \lvert x_i \rve
 Khai triển @eq:flp-sum-step. Số hạng $x_1$ đi vào tại $\hat{s}_1$ và được nhân với $1 + \delta_k$ ở mỗi bước $k = 2, \dots, n$, tức là với $n - 1$ thừa số. Số hạng $x_i$ với $i \ge 2$ đi vào ở bước $i$ và được nhân với $1 + \delta_k$ với $k = i, \dots, n$, tức là với $n - i + 1$ thừa số. Vậy
 $$ \hat{s} = x_1 \prod_{k = 2}^{n} (1 + \delta_k) + \sum_{i = 2}^{n} x_i \prod_{k = i}^{n} (1 + \delta_k) . $$
 Theo @lem:nla-gamma, một tích của $m$ thừa số như vậy là $1 + \theta$ với $\lvert \theta \rvert \le \gamma_m$, và điều này cho @eq:flp-sum-backward. Khi đó $\hat{s} - s = \sum_i x_i \theta_i$, và mỗi $\lvert \theta_i \rvert \le \gamma_{n - 1}$ vì $\gamma_m$ tăng theo $m$. Bất đẳng thức tam giác cho @eq:flp-sum-forward.
+:::
+
+::: lean thm:flp-recursive-sum
 :::
 
 Vậy tổng tính được là tổng chính xác của các số hạng đã bị thay đổi một lượng tương đối không quá $\gamma_{n - 1} \approx (n - 1) u$, một sai số ngược nhỏ theo cách nói của @sec:flp-stability. Cận @eq:flp-sum-forward là tương đối so với $\sum \lvert x_i \rvert$, không phải so với $\lvert s \rvert$. Với các số hạng cùng dấu, hai đại lượng này bằng nhau; nếu các số hạng triệt tiêu nhau, sai số tương đối có thể lớn.

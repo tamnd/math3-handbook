@@ -413,6 +413,8 @@ symbols:
     local:
       - scope: A7/01-prime-spectrum
         meaning: the Krull dimension of a ring A, the supremum of the lengths of the chains of prime ideals
+      - scope: G7/04-dimension-of-varieties
+        meaning: the dimension of a variety X, the length of a longest chain of irreducible closed subsets, and -1 for the empty set
   - latex: '[.]_{\mathcal{.}\mathcal{.}}'
     meaning: the matrix of a linear map T in the basis B of its domain and the basis C of its target, as [T]_{\mathcal{C}\mathcal{B}}
     concept: matrix-of-map
@@ -585,6 +587,8 @@ symbols:
         meaning: 'the length of a register'
       - scope: N9/01-examples-classification
         meaning: a linear differential operator
+      - scope: N9/09-hamilton-jacobi-equation
+        meaning: the Lagrangian of a Hamiltonian H, its convex conjugate
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -781,6 +785,8 @@ symbols:
         meaning: the exponent of a bound on increments, such as the index of fractional Brownian motion
       - scope: P4/09-gaussian-processes
         meaning: the Hurst index of fractional Brownian motion
+      - scope: N9/09-hamilton-jacobi-equation
+        meaning: the Hamiltonian, a function of the slope p
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -802,6 +808,12 @@ symbols:
         meaning: the N-th Fejér mean of f, the mean of the partial sums S_0 f, ..., S_N f, as \sigma_N f
       - scope: G6/02-branched-coverings
         meaning: the local monodromy round the branch point b_i, as sigma_i
+      - scope: T2/01-number-fields
+        meaning: the i-th embedding of a number field into C, as sigma_i
+      - scope: T2/02-norm-trace-discriminant
+        meaning: the i-th embedding of a number field into C, as sigma_i
+      - scope: T2/04-ramification
+        meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -871,6 +883,8 @@ symbols:
         meaning: the solution of the homological equation
       - scope: G6/10-fuchsian-groups
         meaning: the map z -> -1/z of the upper half-plane
+      - scope: C6/01-lti-systems
+        meaning: 'the shift of a signal by one step to the right, (Sx)[n] = x[n-1]'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -993,6 +1007,8 @@ symbols:
         meaning: the death rate as a function of the age
       - scope: P4/09-gaussian-processes
         meaning: the spectral measure of a stationary process
+      - scope: C6/09-sparse-representations
+        meaning: the mutual coherence of the dictionary A
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1452,6 +1468,8 @@ symbols:
         meaning: a function f(T) of a compact self-adjoint operator T, which acts on the eigenvalues
       - meaning: the continuous functional calculus of a normal operator T applied to f
         scope: N7/11-banach-algebras
+      - scope: T2/04-ramification
+        meaning: the residue degree of a prime P of L over the prime p = P \cap K of K, as f(P/p)
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -1459,6 +1477,8 @@ symbols:
     local:
       - scope: N9/05-heat-equation
         meaning: the parabolic boundary of the cylinder U_T, as Gamma_T
+      - scope: G7/03-morphisms-rational-maps
+        meaning: the graph of a morphism of varieties
   - latex: '. \circ .'
     meaning: the composite of two functions, first the right one and then the left one
     concept: composition
@@ -1578,6 +1598,8 @@ symbols:
         meaning: the relations that are both Sigma_n and Pi_n
       - scope: C4/08-newton-quasi-newton
         meaning: the radius Delta_k of the trust region at step k
+      - scope: G7/03-morphisms-rational-maps
+        meaning: the diagonal of a quasi-projective variety Y in the product of Y with itself
   - latex: '. \sim .'
     meaning: two elements are equivalent under an equivalence relation
     concept: equivalence-relation
@@ -1970,6 +1992,8 @@ symbols:
         meaning: the infinitesimal character of a highest weight module of highest weight lambda, as chi_lambda
       - scope: A7/09-hilbert-samuel
         meaning: the Hilbert-Samuel polynomial of M for the ideal of definition q
+      - scope: T2/08-quadratic-fields
+        meaning: the character of the quadratic field with discriminant d, as \chi_d; it tells how the primes split
   - latex: '\deg(.)'
     meaning: the degree of a vertex, the number of edges that contain it
     volume: D1
@@ -2133,6 +2157,10 @@ symbols:
         meaning: a norm or seminorm of a function named by its subscript, the L^2 norm with 2, the Sobolev norm with H^s and the Schwartz seminorm with alpha, beta
       - scope: N8/11-uncertainty
         meaning: the L^p norm of a function on R^n named by its subscript, as \lVert f \rVert_1 and \lVert f \rVert_2
+      - scope: C6
+        meaning: the p-norm of a vector or a signal with p, the max norm with \infty, and the number of nonzero entries with 0
+      - scope: C6/01-lti-systems
+        meaning: 'the p-norm of a signal, named by its subscript, with the supremum for \infty'
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -2401,6 +2429,8 @@ symbols:
         meaning: the energy as a function of the actions, H = E(I)
       - scope: N8/12-applications-to-differential-equations
         meaning: the energy of a solution of the wave equation at the time t
+      - scope: N9/08-energy-methods
+        meaning: the energy of a wave at the time t, as E(t)
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -2654,6 +2684,8 @@ symbols:
         meaning: the rate of growth of a small error at the middle axis, for a unit angular velocity
       - scope: P4/09-gaussian-processes
         meaning: the standard deviation of an Ornstein-Uhlenbeck process
+      - scope: G7/03-morphisms-rational-maps
+        meaning: the Segre embedding of a product of two projective spaces
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -2771,6 +2803,8 @@ symbols:
         meaning: the convolution of two functions on a finite abelian group G, the mean of f(x - y) g(y) over y in G
       - scope: N8/10-pontryagin-duality
         meaning: the convolution of two functions on a locally compact abelian group G, the integral of f(x - y) g(y) dy over G for a Haar measure
+      - scope: C6/01-lti-systems
+        meaning: 'the convolution of two sequences, the sum of x[k] h[n-k] over k'
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -2936,6 +2970,8 @@ symbols:
         meaning: the check polynomial (x^n - 1)/g of a cyclic code
       - scope: N9/02-transport-characteristics
         meaning: the step in space of a scheme on a grid
+      - scope: C6/01-lti-systems
+        meaning: 'the impulse response of a linear time-invariant system'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -3039,6 +3075,8 @@ symbols:
         meaning: the type with type variables of a pure term M, from which its type equations start
       - scope: D4/05-local-lemma
         meaning: the witness tree of the step t of a run of the resampling algorithm, as tau(t)
+      - scope: C6/01-lti-systems
+        meaning: 'the group delay of a filter at the frequency omega, in samples'
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -3101,6 +3139,8 @@ symbols:
         meaning: the difference theta_1 - theta_2 of the angles of a double pendulum
       - scope: A9
         meaning: a base of a root system, the set of the simple roots
+      - scope: C6/02-sampling
+        meaning: the step of a uniform quantizer
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -3310,6 +3350,8 @@ symbols:
     local:
       - scope: A3
         meaning: the index of a subgroup H in G, the number of its left cosets
+      - scope: T2/02-norm-trace-discriminant
+        meaning: the degree of an extension of number fields, or the index of a subgroup of the ring of integers
   - latex: '.[x]'
     meaning: the polynomials in x with coefficients in a field
     concept: polynomial
@@ -3695,6 +3737,8 @@ symbols:
         meaning: the Jacobian matrix J(x) of the residual map r at x in a least squares problem
       - scope: A7/11-regular-local-rings
         meaning: the Jacobian matrix of the polynomials f_1, ..., f_m at a point a, as J(a)
+      - scope: N9/08-energy-methods
+        meaning: the energy of v with the source f, half of D(v) minus the integral of f v, as J(v)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -3772,6 +3816,8 @@ symbols:
     local:
       - scope: N8/03-l2-theory
         meaning: the complex two-sided sequences with the sum of |c_n|^p finite, used here for p = 2 as \ell^2(Z)
+      - scope: C6/01-lti-systems
+        meaning: 'the complex two-sided signals x[n] with the sum of |x[n]|^p finite, and the bounded signals for p = \infty'
   - latex: 'd_H(u, v)'
     meaning: the Hamming distance of two words of the same length, the number of places where they differ
     concept: hamming-distance
@@ -3859,6 +3905,9 @@ symbols:
     meaning: the sum of the k-th powers of the positive divisors of n
     concept: divisor-sum-function
     volume: T1
+    local:
+      - scope: C6/09-sparse-representations
+        meaning: the error of the best approximation of x by a vector with at most k nonzero entries
   - latex: '\mu(.)'
     meaning: the Möbius function, 0 when a square greater than 1 divides n and (-1)^k when n is a product of k distinct primes
     concept: mobius-function
@@ -3876,6 +3925,8 @@ symbols:
         meaning: the coherence of a subspace
       - scope: N8/11-uncertainty
         meaning: the mean of the density |f|^2/||f||^2 of a function f in L^2(R), as \mu(f)
+      - scope: C6
+        meaning: the mutual coherence of a dictionary, the largest size of an inner product of two different columns
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
@@ -3977,6 +4028,8 @@ symbols:
         meaning: an angle function of the unit tangent of a plane curve
       - scope: G6/07-abel-jacobi
         meaning: the Riemann theta function
+      - scope: C6/01-lti-systems
+        meaning: 'the phase of a filter, the angle of its frequency response at omega'
   - latex: '\psi(.)'
     meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
     concept: chebyshev-function
@@ -4377,6 +4430,8 @@ symbols:
         meaning: the permutation i -> ui of the positions of a cyclic code, for u prime to the length n
       - scope: A7/12-flatness
         meaning: the map I tensor M to M that sends a tensor m to am, for an ideal I of the ring
+      - scope: T2/01-number-fields
+        meaning: the group mu_K of the roots of unity in a number field K
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -4427,6 +4482,10 @@ symbols:
         meaning: the multiplicity of a module M for an ideal of definition q, as e(q, M), and of a local ring A, as e(A)
       - scope: D5/12-expander-codes
         meaning: the number of the pairs (s, t) with s in S and t in T that are joined by an edge, as e(S, T)
+      - scope: N9/08-energy-methods
+        meaning: the energy in the slice of a cone at the time t, as e(t)
+      - scope: T2/04-ramification
+        meaning: the ramification index of a prime P of L over the prime p = P \cap K of K, as e(P/p)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -4497,6 +4556,9 @@ symbols:
     meaning: the domain of a relation R, the set of the first coordinates of its pairs
     concept: domain
     volume: F3
+    local:
+      - scope: G7/03-morphisms-rational-maps
+        meaning: the domain of definition of a rational map, the largest open set on which it is a morphism
   - latex: '\operatorname{ran} .'
     meaning: the range of a relation R, the set of the second coordinates of its pairs
     concept: range
@@ -4531,6 +4593,8 @@ symbols:
         meaning: the binary entropy function h(alpha) = -alpha log_2 alpha - (1 - alpha) log_2 (1 - alpha)
       - meaning: 'the binary entropy function h(x) = -x log_2 x - (1 - x) log_2 (1 - x)'
         scope: D5/01-codes-channel
+      - scope: T2/08-quadratic-fields
+        meaning: the class number of the quadratic field with discriminant d
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -4893,6 +4957,8 @@ symbols:
         meaning: the highest root of an irreducible root system
       - scope: P4/09-gaussian-processes
         meaning: the parameters of a covariance
+      - scope: N9/09-hamilton-jacobi-equation
+        meaning: the constant of uniform convexity of the Hamiltonian H
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -4980,6 +5046,8 @@ symbols:
         meaning: the rate of an Ornstein-Uhlenbeck process
       - scope: N9/06-wave-equation
         meaning: the Courant number c tau / delta of the leapfrog scheme
+      - scope: C6/02-sampling
+        meaning: the factor of oversampling, the sampling rate divided by the Nyquist rate
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5053,6 +5121,8 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: C5/08-mixture-models
         meaning: the expected complete-data log-likelihood Q(theta | theta') of the E step of EM
+      - scope: C6/02-sampling
+        meaning: the uniform quantizer, the nearest multiple of the step Δ to x
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -5140,6 +5210,8 @@ symbols:
         meaning: the ideal of the polynomials that vanish at every point of a set X in k^n, as I(X)
       - scope: G7
         meaning: the ideal of the polynomials that vanish at every point of a set X in affine n-space, as I(X)
+      - scope: T2/04-ramification
+        meaning: the inertia group of a prime P in a Galois extension, as I(P)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -5167,6 +5239,10 @@ symbols:
         meaning: the principal open set of a function f on an affine variety, the points where f is not 0, as D(f)
       - scope: N9/07-separation-eigenfunctions
         meaning: the integral of the product of the gradients of u and v, as D(u, v)
+      - scope: N9/08-energy-methods
+        meaning: the Dirichlet integral of v, as D(v), and the integral of the product of the gradients of u and v, as D(u, v)
+      - scope: T2/04-ramification
+        meaning: the decomposition group of a prime P in a Galois extension, as D(P)
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -5414,6 +5490,9 @@ symbols:
     meaning: the point x with the coordinate 1 added, as (x_1, x_2, 1)
     concept: conic-matrix
     volume: G2
+    local:
+      - scope: C6/01-lti-systems
+        meaning: 'the transform of a signal, the sum of x[n] e^{-in omega} over n, as hat x(omega)'
   # P2 Statistics, Chapter 6
   - latex: 'H_1'
     meaning: the alternative hypothesis of a test, the statement that the parameter lies in the set Theta_1
@@ -5590,6 +5669,8 @@ symbols:
         meaning: the primal residual r_k = A x_k + B z_k - c of ADMM
       - scope: D5/12-expander-codes
         meaning: the rate of the inner code, as r_0
+      - scope: C6/01-lti-systems
+        meaning: 'the cross-correlation r_{xy} of two signals, and the autocorrelation r_x of a signal x'
   - latex: '\mathrm{O}^+(2,1)'
     meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
     concept: lorentz-group
@@ -5647,6 +5728,8 @@ symbols:
         meaning: the modulus of the complete elliptic integral of the first kind
       - scope: P4/05-poisson-processes
         meaning: the number of points of a point process
+      - scope: G7/03-morphisms-rational-maps
+        meaning: the quadratic Cremona transformation of the projective plane
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -5654,6 +5737,10 @@ symbols:
     local:
       - scope: T4/10-complex-multiplication
         meaning: the discriminant of an imaginary quadratic field K
+      - scope: T2/02-norm-trace-discriminant
+        meaning: the discriminant of a number field K, with its sign, the discriminant of an integral basis
+      - scope: N9/09-hamilton-jacobi-equation
+        meaning: the distance from a point to the closed set K
   # P2 Statistics, Chapter 8
   - latex: 'W^{+}'
     meaning: the signed-rank statistic, the sum of the ranks of the sizes |X_i| over the positive X_i
@@ -5916,6 +6003,10 @@ symbols:
         meaning: 'the designed distance of a BCH code'
       - scope: N9/06-wave-equation
         meaning: the step in space of a grid on the line
+      - scope: C6/01-lti-systems
+        meaning: 'the unit impulse, with delta[0] = 1 and delta[n] = 0 for the other n'
+      - scope: C6/02-sampling
+        meaning: the largest gap between two samples that follow each other
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -6696,6 +6787,8 @@ symbols:
         meaning: 'the angle of the elliptic coordinates'
       - scope: N9/06-wave-equation
         meaning: the initial speed of a radial wave as an even function of the distance from the origin
+      - scope: T2/08-quadratic-fields
+        meaning: the least unit greater than 1 with norm 1 of a real quadratic field
   - latex: '\varepsilon'
     meaning: the counit of an adjunction, a natural transformation from F G to the identity
     concept: adjunction-counit
@@ -6717,6 +6810,8 @@ symbols:
         meaning: the sign of an element w of the Weyl group, its determinant, as epsilon(w)
       - scope: C8/11-perturbation-kam
         meaning: the small parameter
+      - scope: T2/08-quadratic-fields
+        meaning: the fundamental unit of a real quadratic field, the least unit greater than 1
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -7699,6 +7794,9 @@ symbols:
     meaning: the atomic part of a measure on \mathbb{R}
     concept: lebesgue-decomposition
     volume: N6
+    local:
+      - scope: G7/03-morphisms-rational-maps
+        meaning: the Veronese embedding by all monomials of degree d
   # C4 Optimization, Chapter 3
   - latex: 'p^*'
     meaning: the optimal value of a problem, the infimum of the objective function over the feasible set
@@ -7852,6 +7950,8 @@ symbols:
         meaning: the distribution function of the gaps
       - scope: N9/02-transport-characteristics
         meaning: the speed a(g(x)) of the value that starts at x
+      - scope: C6/02-sampling
+        meaning: the sampling rate, the number of samples per unit of time
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -7930,6 +8030,9 @@ symbols:
     meaning: the division polynomial psi_n of y^2 = x^3 + ax + b, zero at the points of E[n] other than O
     concept: division-polynomial
     volume: T4
+    local:
+      - scope: T2/08-quadratic-fields
+        meaning: the i-th genus character of the narrow classes of a quadratic field, as \psi_i
   - latex: '\phi_{.}'
     meaning: the polynomial phi_n = x psi_n^2 - psi_{n+1} psi_{n-1}, the numerator of x(nP)
     concept: division-polynomial
@@ -8542,6 +8645,8 @@ symbols:
         meaning: the Weyl group of a root system
       - scope: P4/08-branching-processes
         meaning: the limit of the ratios Z_n/m^n of a branching process
+      - scope: C6/02-sampling
+        meaning: the width of the band [-W/2, W/2] of a band-limited function
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -9098,6 +9203,10 @@ symbols:
     local:
       - scope: A7/10-valuations-dedekind
         meaning: the ideal class group of a Dedekind domain A, the nonzero fractional ideals modulo the principal ones
+      - scope: T2/03-ideal-factorization
+        meaning: the ideal class group of a number field K, the nonzero fractional ideals of O_K modulo the principal ones
+      - scope: T2/08-quadratic-fields
+        meaning: the ideal class group of a number field K, the nonzero fractional ideals of O_K modulo the principal ones
   - latex: 'l(.)'
     meaning: the dimension l(D) of the Riemann-Roch space L(D)
     concept: riemann-roch-space
@@ -9263,6 +9372,8 @@ symbols:
         meaning: the residue field of a prime p, A_p/pA_p
       - scope: A7/12-flatness
         meaning: the residue field of a prime p, A_p/pA_p
+      - scope: G7
+        meaning: the function field of an irreducible variety X over k
   - latex: '\mathcal{H}_{.}'
     meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
     concept: reproducing-kernel-hilbert-space
@@ -9519,6 +9630,8 @@ symbols:
         scope: T4/10-complex-multiplication
       - meaning: the discriminant of a basis w_1, ..., w_n of a field extension, det(Tr(w_i w_j)), or of a ring with a Z-basis
         scope: A7/05-integral-extensions
+      - meaning: the discriminant of a basis w_1, ..., w_n of a number field, det(Tr(w_i w_j)), or of a polynomial
+        scope: T2/02-norm-trace-discriminant
   - latex: '\operatorname{herdisc}(.)'
     meaning: the hereditary discrepancy of a set system, the largest discrepancy of a restriction
     concept: hereditary-discrepancy
@@ -9587,6 +9700,8 @@ symbols:
         meaning: 'the generator polynomial'
       - scope: N9/02-transport-characteristics
         meaning: the initial value of a transport equation
+      - scope: T2/04-ramification
+        meaning: the number of primes over a given prime
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -9739,6 +9854,9 @@ symbols:
     meaning: the words (Tr(y_1), ..., Tr(y_n)) with y in the code D
     concept: field-trace
     volume: D5
+    local:
+      - scope: T2/02-norm-trace-discriminant
+        meaning: the trace of an element of a number field, from the field to Q
   # D5 Coding Theory, Chapter 9
   - latex: '\operatorname{RM}(r, m)'
     meaning: the Reed-Muller code of order r and length 2^m
@@ -9748,6 +9866,9 @@ symbols:
     meaning: the product of the variables x_i with i in the set S
     concept: reed-muller-code
     volume: D5
+    local:
+      - scope: C6/09-sparse-representations
+        meaning: the entries of the vector x with the indices in the set S
   - latex: 'Q_S(b)'
     meaning: the subcube of F_2^m through b in which the coordinates in S are free
     concept: majority-logic-decoding
@@ -10274,6 +10395,9 @@ symbols:
     meaning: a radius up to which v(x) is at most the mean of v
     concept: subharmonic-function
     volume: N9
+    local:
+      - scope: C6/01-lti-systems
+        meaning: 'the cross-correlation r_{xy} of two signals, and the autocorrelation r_x of a signal x'
   - latex: '\Delta_h'
     meaning: the five-point Laplacian on a grid with the step h
     volume: N9
@@ -10437,6 +10561,15 @@ symbols:
     meaning: the pullback of functions along a polynomial map \varphi of varieties, g to g after \varphi
     concept: pullback-of-functions
     volume: G7
+  # G7 Algebraic Varieties, Chapter 4
+  - latex: '\pi_p'
+    meaning: the projection of projective space from the point p to a projective space of one dimension less
+    concept: linear-projection-from-center
+    volume: G7
+  - latex: 'M_r'
+    meaning: the variety of the m x n matrices of rank at most r
+    concept: determinantal-variety
+    volume: G7
   # A7 Commutative Algebra, Chapter 8
   - latex: 'k[[x]]'
     meaning: the ring of power series in x over k, the completion of k[x] at (x)
@@ -10577,3 +10710,150 @@ symbols:
     meaning: the Teichmüller space of genus g
     concept: teichmuller-space
     volume: G6
+  # N9 Partial Differential Equations, Chapter 8
+  - latex: 'E^{k+1/2}'
+    meaning: the discrete energy of the rows k and k + 1 of the leapfrog scheme
+    concept: wave-energy
+    volume: N9
+  # G7 Algebraic Varieties, Chapter 3
+  - latex: '\mathcal{O}_X(U)'
+    meaning: the ring of the regular functions on an open set U of a variety X
+    concept: regular-function-variety
+    volume: G7
+  - latex: '\mathcal{O}_{X,p}'
+    meaning: the local ring of the functions that are regular near the point p of a variety X
+    concept: regular-function-variety
+    volume: G7
+  - latex: '\Sigma_{n, m}'
+    meaning: the image of the Segre embedding, a projective variety
+    concept: segre-embedding
+    volume: G7
+  - latex: 'X \dashrightarrow Y'
+    meaning: a rational map from an irreducible variety X to a variety Y
+    concept: rational-map
+    volume: G7
+  # T2 Algebraic Number Theory, Chapter 1
+  - latex: 'r_1'
+    meaning: the number of real embeddings of a number field
+    concept: signature-number-field
+    volume: T2
+  - latex: 'r_2'
+    meaning: the number of pairs of conjugate embeddings of a number field that are not real
+    concept: signature-number-field
+    volume: T2
+  - latex: '\operatorname{house}(.)'
+    meaning: the largest absolute value of a conjugate of an algebraic integer
+    concept: house-of-integer
+    volume: T2
+  - latex: 'w_K'
+    meaning: the number of roots of unity in a number field K
+    concept: number-field
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 2
+  - latex: '\operatorname{N}_{.}(.)'
+    meaning: the norm of an element from a field L to a subfield K, as N_(L/K)(a)
+    concept: field-norm
+    volume: T2
+  - latex: '\operatorname{N}(.)'
+    meaning: the norm of an element of a number field, from the field to Q
+    concept: field-norm
+    volume: T2
+  - latex: '\operatorname{disc} .'
+    meaning: the discriminant of a polynomial f, as disc f, or of the basis of powers 1, a, ..., a^(n-1), as disc Z[a]
+    concept: polynomial-discriminant
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 3
+  - latex: '\operatorname{N}\mathfrak{a}'
+    meaning: the norm of a nonzero ideal of the ring of integers of a number field, the number of its residue classes
+    concept: norm-of-ideal
+    volume: T2
+  - latex: '[\mathfrak{a}]'
+    meaning: the class of a fractional ideal in the ideal class group of a number field
+    concept: ideal-class-group
+    volume: T2
+  - latex: '\mathfrak{a}\mathcal{O}_L'
+    meaning: the ideal that an ideal of O_K generates in the ring of integers of an extension L of K
+    concept: extended-ideal
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 4
+  - latex: '\mathfrak{f}'
+    meaning: the conductor of an order R in a number field K, the x of K with x O_K contained in R
+    concept: conductor-of-order
+    volume: T2
+  - latex: '\mathcal{O}_L^{\vee}'
+    meaning: the dual of the ring O_L for the trace from L to K, the inverse of the different
+    concept: different-ideal
+    volume: T2
+  - latex: '\mathfrak{D}_{.}'
+    meaning: the different of an extension L of K, as D_(L/K), or of a number field K over Q, as D_K
+    concept: different-ideal
+    volume: T2
+  - latex: 'L^D'
+    meaning: the fixed field of the decomposition group of a prime of L
+    concept: decomposition-group
+    volume: T2
+  - latex: 'L^I'
+    meaning: the fixed field of the inertia group of a prime of L
+    concept: inertia-group-prime
+    volume: T2
+  - latex: '\operatorname{Frob}_{.}'
+    meaning: the Frobenius element of an unramified prime P of a Galois extension, as Frob_P
+    concept: frobenius-element
+    volume: T2
+  - latex: 'q^*'
+    meaning: 'the prime $q$ with the sign $(-1)^{(q-1)/2}$'
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 8
+  - latex: '\operatorname{Cl}^+(.)'
+    meaning: the narrow class group of a quadratic field K, the nonzero fractional ideals modulo the principal ideals with a generator of positive norm
+    concept: narrow-class-group
+    volume: T2
+  - latex: '[\mathfrak{a}]^+'
+    meaning: the narrow class of a fractional ideal of a quadratic field
+    concept: narrow-class-group
+    volume: T2
+  - latex: 'h^+(.)'
+    meaning: the order of the narrow class group of the quadratic field with discriminant d
+    concept: narrow-class-group
+    volume: T2
+  # C6 Signal Processing, Chapter 9
+  - latex: '\operatorname{spark}(.)'
+    meaning: the smallest number of linearly dependent columns of a matrix
+    concept: spark-of-matrix
+    volume: C6
+  - latex: 'A_S'
+    meaning: the matrix of the columns of A with the indices in the set S
+    volume: C6
+  - latex: '\operatorname{supp} x'
+    meaning: the set of the indices where a vector x is not 0
+    concept: sparse-vector
+    volume: C6
+  # C6 Signal Processing, Chapter 1
+  - latex: '\tilde s'
+    meaning: the reversed signal with conjugate values, tilde s[n] = conj(s[-n]), the impulse response of the matched filter for s
+    concept: matched-filter
+    volume: C6
+  # C6 Signal Processing, Chapter 2
+  - latex: '\mathcal{B}_F'
+    meaning: the space of the functions in L^2(R) that are band-limited to [-F/2, F/2]
+    concept: band-limited-function
+    volume: C6
+  - latex: 'P_F'
+    meaning: the ideal filter, which keeps the frequencies in [-F/2, F/2] and removes the others
+    concept: anti-aliasing-filter
+    volume: C6
+  - latex: 'Hx'
+    meaning: the zero-order hold of a signal x, which keeps each sample until the next one
+    concept: zero-order-hold
+    volume: C6
+  - latex: 'Lx'
+    meaning: the function that joins the samples of a signal x by lines
+    volume: C6
+  - latex: '\downarrow_M .'
+    meaning: downsampling, which keeps the values of a signal x at the multiples of M
+    concept: downsampling
+    volume: C6
+  - latex: '\uparrow_M .'
+    meaning: upsampling, which puts M - 1 zeros after each value of a signal x
+    concept: upsampling
+    volume: C6

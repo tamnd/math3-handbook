@@ -1,0 +1,5 @@
+title: Dimension
+budget: 31
+concepts: [dimension-of-variety, pure-dimension, finite-morphism, linear-projection-from-center, fibre-dimension-theorem, constructible-set, determinantal-variety, complete-intersection]
+figures: [g7-vdim-opening, g7-vdim-chain, g7-vdim-finite, g7-vdim-cut, g7-vdim-diagonal, g7-vdim-fibres, g7-vdim-ranks, g7-vdim-twisted, g7-vdim-count]
+sources: [krull1928b, kronecker1882, chevalley1955, langweil1954, eisenbudevans1973, hartshornepolini2021, shafarevich2013, harris1992, mumford1999, reid1988, mathlib2026]

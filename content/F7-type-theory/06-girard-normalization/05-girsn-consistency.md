@@ -14,12 +14,18 @@ Every closed pure term in normal form is an abstraction.
 A term in normal form that is not an abstraction is a variable or an application. So it has the form $y\,P_1 \cdots P_k$ with $k \ge 0$, since an application $(\lambda z.Q)\,P_1$ at the head would be a redex. The head variable $y$ is free, so the term is not closed.
 :::
 
+::: lean prop:girsn-no-closed-normal
+:::
+
 ::: theorem thm:girsn-consistency (Consistency)
 No closed term of System F, in the style of Church or of Curry, has the type $\forall X.X$. So second-order propositional logic does not derive $\bot$: it is consistent.
 :::
 
 ::: proof
 A closed term of the style of Church with the type $\forall X.X$ erases to a closed term of the style of Curry with the same type. So it is enough to treat the style of Curry. Let $\vdash M : \forall X.X$ with $M$ closed. @thm:girsn-adequacy with no variables gives $M \in [\![\forall X.X]\!]\rho$ for any valuation $\rho$, and this set is $\mathrm{N}_0$ (@sec:girsn-interpretation). So $M \in \mathrm{SN}$, and no reduction of $M$ ends in an abstraction. The normal form of $M$ is closed, since reduction adds no free variable, and it is not an abstraction. This contradicts @prop:girsn-no-closed-normal. A derivation of $\bot = \forall X.X$ in second-order propositional logic, from no assumption, would give a closed term of this type by @sec:sysf-logic.
+:::
+
+::: lean thm:girsn-consistency
 :::
 
 The proof uses adequacy for one valuation and the least candidate, and no reduction strategy. @sec:sysf-logic gave a second route, from normal forms: a closed normal term of the type $\forall X.X$ would be $\Lambda X.N$ with $N$ a closed normal term of the type $X$, which cannot exist. With @thm:girsn-girard that route is complete too.

@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch số nguyên theo số phần
 source: content/D1-discrete-mathematics/08-partitions-stirling/04-partitions-by-parts.md
-source_hash: "539eb65a"
+source_hash: "e60ebac6"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $$ \lambda'_j = \text{số các } i \text{ với } \lambda_i \ge j , \qquad j = 
 Biểu đồ Ferrers của nó là biểu đồ của $\lambda$ lấy đối xứng qua đường chéo xuất phát từ góc trên bên trái, sao cho các hàng trở thành các cột.
 :::
 
+::: lean def:conjugate-partition
+:::
+
 ::: figure fig:ptn-conjugate {fig=d1-conjugate-partition width=0.75}
 Phân hoạch $5 + 3 + 3 + 1$ và phân hoạch liên hợp $4 + 3 + 3 + 1 + 1$ của nó. Cột đầu tiên của biểu đồ bên trái, được tô bóng, có 4 ô và trở thành hàng đầu tiên của biểu đồ bên phải. Mỗi biểu đồ có 12 ô.
 :::
@@ -75,6 +78,9 @@ Cho $\lambda$ là một phân hoạch của $n$ có $\ell$ phần và phần l�
 2. Các phần được xếp theo thứ tự giảm dần, nên các $i$ với $\lambda_i \ge j$ chính là $1, \dots, \lambda'_j$. Do đó $\lambda_i \ge j$ khi và chỉ khi $\lambda'_j \ge i$. Ô $(i, j)$ nằm trong biểu đồ của $\lambda$ khi và chỉ khi ô $(j, i)$ nằm trong biểu đồ của $\lambda'$, và biểu đồ của $(\lambda')'$ là biểu đồ của $\lambda$. Một ánh xạ là nghịch đảo của chính nó thì là một song ánh.
 
 3. Theo phần 1 và phần 2, phép liên hợp là một song ánh từ tập các phân hoạch có $k$ phần lên tập các phân hoạch có phần lớn nhất bằng $k$. Cộng theo số phần từ 0 đến $k$ để được khẳng định thứ hai.
+:::
+
+::: lean thm:conjugate-partition
 :::
 
 Định lý cho các hàm sinh của các phân hoạch theo số phần của chúng. Theo Chương 7 (@eq:gf-partitions-at-most), các phân hoạch có các phần không vượt quá $k$ có chuỗi $\prod_{j=1}^{k} \frac{1}{1 - x^j}$, và theo phần 3, các phân hoạch thành nhiều nhất $k$ phần cũng vậy. Một phân hoạch có phần lớn nhất đúng bằng $k$ là một phần $k$ cùng với một phân hoạch của $n - k$ thành các phần không vượt quá $k$. Vậy

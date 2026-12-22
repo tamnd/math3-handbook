@@ -1,7 +1,7 @@
 ---
 title: "Phép nhân nhanh các số nguyên"
 source: content/D12-algorithms/03-divide-conquer/05-dac-karatsuba.md
-source_hash: "2ad19c6c"
+source_hash: "da824d7b"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Với $s = 1$, @alg:dac-karatsuba thực hiện đúng $3^k = n^{\log_2 3}$ tíc
 
 ::: proof
 Thuật toán đúng theo quy nạp mạnh theo $n$, nhờ đẳng thức cho số hạng giữa. Gọi $K(n)$ là số tích chữ số với $n = 2^k$. Khi đó $K(1) = 1$ và $K(2^k) = 3K(2^{k-1})$, nên $K(2^k) = 3^k$, và $3^k = 2^{k \log_2 3} = n^{\log_2 3}$. Với mọi $n$, số bước thỏa $T(n) = T(\lfloor n/2 \rfloor) + 2T(\lceil n/2 \rceil) + \Theta(n)$, vì các tổng, các hiệu và các phép dịch cần $\Theta(n)$ bước. Đây là một hệ thức truy hồi Akra-Bazzi có phần nguyên trên và $\sum_i a_i b_i^p = 3 \cdot 2^{-p}$. Vậy $p = \log_2 3$, và tích phân của @thm:dac-akra-bazzi bị chặn, như trong @ex:dac-master-case.
+:::
+
+::: lean thm:dac-karatsuba
 :::
 
 @fig:dac-karatsuba so sánh hai số đếm. Tại $n = 1024$, phương pháp ở trường thực hiện 1,048,576 tích chữ số và phương pháp Karatsuba thực hiện 59,049, ít hơn khoảng 18 lần. Mỗi lời gọi cũng thực hiện các phép cộng, và chúng làm cho chi phí thực lớn hơn số tích. Trong gói Go với $s = 32$, phương pháp này nhanh hơn phương pháp ở trường từ khoảng 256 chữ số trong cơ số $10^4$.

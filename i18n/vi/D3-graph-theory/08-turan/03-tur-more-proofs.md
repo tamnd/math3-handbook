@@ -1,7 +1,7 @@
 ---
 title: "Thêm hai cách chứng minh"
 source: content/D3-graph-theory/08-turan/03-tur-more-proofs.md
-source_hash: "da93b842"
+source_hash: "8c821a1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: theorem thm:tur-caro-wei (Cận Caro-Wei)
 Mọi đồ thị $G$ thỏa mãn
 $$ \alpha(G) \ge \sum_{v} \frac{1}{\deg v + 1} . $$
+:::
+
+::: lean thm:tur-caro-wei
 :::
 
 Tổng ở vế phải là **cận Caro-Wei** của $G$. Với $K_n$ nó bằng $n \cdot \frac{1}{n} = 1$, và với một đồ thị không có cạnh nó bằng $n$; cả hai đều chính xác.
@@ -66,6 +69,9 @@ Một đồ thị với $n$ đỉnh và bậc trung bình $d$ có $\alpha(G) \ge
 Theo Cauchy-Schwarz cho các vectơ có các thành phần $(\deg v + 1)^{-1/2}$ và $(\deg v + 1)^{1/2}$,
 $$ n^2 \le \sum_v \frac{1}{\deg v + 1} \cdot \sum_v (\deg v + 1) = \sum_v \frac{1}{\deg v + 1} \cdot n(d + 1) . $$
 Chia cho $n(d+1)$ và dùng @thm:tur-caro-wei.
+:::
+
+::: lean cor:tur-independence
 :::
 
 ## Định lý Turán từ cận Caro-Wei

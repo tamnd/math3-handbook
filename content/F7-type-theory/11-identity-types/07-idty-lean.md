@@ -12,6 +12,9 @@ The type `Bool ≃ Bool` has exactly two elements, `Equiv.refl Bool` and `notEqu
 Two equivalences are equal when their functions agree at each point, by `Equiv.ext`. An equivalence `e` is injective, so `e true` and `e false` differ, and the four cases of these two values leave two. If `e true = true` and `e false = false`, then `e` agrees with the identity at both points. If `e true = false` and `e false = true`, then `e` agrees with `not`. The two are different, since they differ at `true`. ∎
 :::
 
+::: lean prop:idty-bool-equivs
+:::
+
 Lean 4.36.0 with Mathlib checks this proof:
 
 ```lean
@@ -50,6 +53,9 @@ theorem not_univalence_bool (ua : (Bool ≃ Bool) → Bool = Bool)
 ```
 
 ∎
+:::
+
+::: lean thm:idty-not-lean
 :::
 
 The theorem needs only the half of univalence that makes $\mathrm{idtoeqv}$ onto at `Bool`. The command `#print axioms not_univalence_bool` lists `propext`, `Classical.choice` and `Quot.sound`, the three axioms of Lean that Chapter 12 studies. The argument of the proof uses none of them: the step that matters is proof irrelevance, a rule of the kernel. @fig:idty-lean shows where `Eq` sits.

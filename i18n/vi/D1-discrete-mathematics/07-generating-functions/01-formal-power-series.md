@@ -1,7 +1,7 @@
 ---
 title: Dãy như chuỗi lũy thừa
 source: content/D1-discrete-mathematics/07-generating-functions/01-formal-power-series.md
-source_hash: "8c791d15"
+source_hash: "918b44ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ A(x) = \sum_{n \ge 0} a_n x^n = a_0 + a_1 x + a_2 x^2 + \dots . $$
 Số $a_n$ là hệ số của $x^n$ trong $A(x)$, và ta viết nó là $[x^n] A(x)$. Hai chuỗi lũy thừa hình thức bằng nhau khi chúng có cùng hệ số của $x^n$ với mỗi $n \ge 0$.
 :::
 
+::: lean def:formal-power-series
+:::
+
 Chữ $x$ là một ký hiệu đánh dấu vị trí của các hệ số. Nó không phải là một số, và trong chương này ta không bao giờ thay một số vào nó, trừ trong phần Liên kết của Mục 7. Vậy câu hỏi về sự hội tụ không xuất hiện: $\sum_{n \ge 0} n! \, x^n$ là một chuỗi lũy thừa hình thức tốt như mọi chuỗi khác, dù nó không hội tụ tại bất kỳ $x \ne 0$ nào. Một đa thức là một chuỗi lũy thừa hình thức có hữu hạn hệ số khác 0. Các hệ số cũng có thể là số phức; mọi quy tắc dưới đây vẫn giữ nguyên. Ta nói “chuỗi” thay cho “chuỗi lũy thừa hình thức” khi không thể nhầm lẫn.
 
 ::: definition def:ordinary-generating-function (Hàm sinh thường)
 **Hàm sinh thường** của một dãy $(a_n)_{n \ge 0}$ là chuỗi lũy thừa hình thức $\sum_{n \ge 0} a_n x^n$.
+:::
+
+::: lean def:ordinary-generating-function
 :::
 
 Vậy một dãy và hàm sinh của nó là cùng một đối tượng được viết theo hai cách. Chữ “thường” phân biệt nó với các hàm sinh mũ của Mục 6, và ta bỏ chữ đó khi không thể nhầm lẫn. Vài ví dụ đầu tiên:
@@ -87,6 +93,9 @@ Một chuỗi có đạo hàm bằng 0 khi và chỉ khi nó là một hằng s�
 Hai quy tắc đầu đúng theo từng hệ số. Với tích, hệ số của $x^n$ trong $(AB)'$ bằng $(n + 1)$ nhân với hệ số của $x^{n+1}$ trong $AB$, tức là
 $$ (n + 1) \sum_{k=0}^{n+1} a_k b_{n+1-k} = \sum_{k=0}^{n+1} k \, a_k b_{n+1-k} + \sum_{k=0}^{n+1} (n + 1 - k) \, a_k b_{n+1-k} . $$
 Trong tổng thứ nhất, số hạng $k = 0$ bằng không, và số hạng với $k \ge 1$ là $(k a_k) b_{n-(k-1)}$; vậy tổng thứ nhất là hệ số của $x^n$ trong $A' B$. Tương tự, tổng thứ hai là hệ số của $x^n$ trong $A B'$. Cuối cùng, $A' = 0$ nghĩa là $(n + 1) a_{n+1} = 0$ với mỗi $n \ge 0$, tức là $a_m = 0$ với mỗi $m \ge 1$.
+:::
+
+::: lean prop:gf-derivative
 :::
 
 Bằng quy nạp, quy tắc tích cho $(A^k)' = k A^{k-1} A'$ với mỗi $k \ge 1$. Đạo hàm cho phép ta chuyển qua lại giữa các dãy như $a_n$ và $n a_n$, và Mục 4 dùng nó để tìm các số Catalan.

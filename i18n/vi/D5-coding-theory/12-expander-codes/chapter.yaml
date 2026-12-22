@@ -1,0 +1,9 @@
+title: "Mã giãn nở và giải mã trong thời gian tuyến tính"
+budget: 21
+concepts: [tanner-graph, low-density-parity-check-code, bipartite-expander, unique-neighbour, expander-code, bit-flipping-algorithm]
+figures: [d5-expc-opening, d5-expc-ldpc, d5-expc-expansion, d5-expc-random, d5-expc-flip, d5-expc-success, d5-expc-mixing, d5-expc-zemor]
+sources: [gallager1962, tanner1981, sipserspielman1996, spielman1996, zemor2001, capalbo2002, lubotzky1988, hoory2006, kudekar2013, barg2005, ren2023]
+source: content/D5-coding-theory/12-expander-codes/chapter.yaml
+source_hash: "74d76e60"
+translator: agent
+reviewed_by: ""

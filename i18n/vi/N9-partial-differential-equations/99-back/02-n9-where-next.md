@@ -22,7 +22,7 @@ Nguyên lý Dirichlet ở Mục 8.2 đã tìm một hàm điều hòa như cực
 
 ## N13 Giải tích điều hòa
 
-Mục 4.1 đã giải $-\Delta u = f$ bằng thế Newton. Nếu $f$ thuộc $L^p$, các đạo hàm cấp hai của $u$ có thuộc $L^p$ không? Với $1 < p < \infty$ câu trả lời là có, và cột mốc của N13, định lý Calderón-Zygmund, chứng minh điều đó. N13 chỉ cần N8, nên bạn có thể đọc nó ngay bây giờ.
+Mục 4.1 đã giải $-\Delta u = f$ bằng thế vị Newton. Nếu $f$ thuộc $L^p$, các đạo hàm cấp hai của $u$ có thuộc $L^p$ không? Với $1 < p < \infty$ câu trả lời là có, và cột mốc của N13, định lý Calderón-Zygmund, chứng minh điều đó. N13 chỉ cần N8, nên bạn có thể đọc nó ngay bây giờ.
 
 ## C15 Thuyết tương đối rộng
 

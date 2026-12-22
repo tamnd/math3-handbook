@@ -49,6 +49,9 @@ Induction on $m$. For $m = 1$, a polynomial of degree $d$ that is not zero has a
 $$ \Pr[p = 0] \le \Pr[A] + \Pr[p = 0 \text{ and not } A] \le \frac{d - t}{\lvert S \rvert} + \frac{t}{\lvert S \rvert} . $$
 :::
 
+::: lean thm:gmx-schwartz-zippel
+:::
+
 ::: corollary cor:gmx-random-matching-test (A random test for a perfect matching)
 Let $G$ have $n$ vertices and let $q$ be a prime. Give each variable of $T(G)$ a value from $\{0, 1, \dots, q - 1\}$, independently and uniformly, and compute the determinant modulo $q$. If $G$ has no perfect matching, the result is always 0. If $G$ has one, the result is 0 with probability at most $n/q$.
 :::

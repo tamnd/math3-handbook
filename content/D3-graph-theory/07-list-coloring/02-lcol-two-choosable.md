@@ -12,6 +12,9 @@ A vertex of degree 1 has one neighbour. Whatever color the neighbour gets, a lis
 Let $G$ be a connected graph. Remove a vertex of degree 1, and repeat as long as the graph has a vertex of degree 1 and more than one vertex. The graph that is left is the [core]{.idx} of $G$.
 :::
 
+::: lean def:lcol-core
+:::
+
 A tree shrinks to a single vertex, so the core of a tree is $K_1$. If $G$ has a cycle, the core is the largest subgraph of $G$ in which every vertex has degree at least 2. The union of all such subgraphs is one of them, and the removal of a vertex of degree 1 never touches a vertex of this union. So the core does not depend on the order of the removals.
 
 ::: lemma lem:lcol-core (The core decides)

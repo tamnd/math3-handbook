@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ minimax
 source: content/C1-numerical-analysis/04-best-approximation/04-bap-minimax.md
-source_hash: "0fb690c9"
+source_hash: "38669068"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:bap-minimax (Xấp xỉ minimax)
 Cho $f \in C[a, b]$ và $n \ge 0$. Một đa thức $p^* \in \mathcal{P}_n$ với $\lVert f - p^* \rVert_\infty = E_n(f)$ là một **xấp xỉ minimax** bậc $n$ cho $f$. Tên gọi đến từ $E_n(f) = \min_{p} \max_{x} \lvert f(x) - p(x) \rvert$.
+:::
+
+::: lean def:bap-minimax
 :::
 
 Theo @thm:bap-existence, xấp xỉ minimax tồn tại. Ta nói rằng $e = f - p$ dao động đều tại $m$ điểm nếu có các điểm $a \le x_1 < x_2 < \dots < x_m \le b$ và một dấu $\sigma = \pm 1$ với

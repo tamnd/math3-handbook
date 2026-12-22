@@ -1,0 +1,12 @@
+key: gebelpethozimmer1998
+type: article
+authors: [Josef Gebel, Attila Pethő, Horst G. Zimmer]
+title: On Mordell's equation
+journal: Compositio Mathematica
+volume: 110
+number: 3
+year: 1998
+pages: 335-367
+doi: 10.1023/A:1000281602647
+open: true
+note: Finds all integer solutions of y^2 = x^3 + k for every k with 0 < |k| <= 10000, with elliptic curves and linear forms in elliptic logarithms.

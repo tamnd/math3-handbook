@@ -18,6 +18,9 @@ Take a coloring of the edges of $K_{a + b}$ and a vertex $v$. Let $A$ be the set
 Suppose $|A| \ge a$. The edges inside $A$ contain a red $K_{s-1}$ or a blue $K_t$. A blue $K_t$ is what we want. A red $K_{s-1}$ inside $A$, together with $v$, is a red $K_s$, since every edge from $v$ to $A$ is red. The case $|B| \ge b$ is the same with the colors swapped: a blue $K_{t-1}$ inside $B$ and $v$ form a blue $K_t$.
 :::
 
+::: lean lem:ram-split
+:::
+
 @fig:ramsey-recursion shows the split. The proof of @thm:r33 is this lemma with $s = t = 3$ and $a = b = 3$: $K_3$ has the property $(2, 3)$, since a coloring of a triangle has a red edge or is a blue triangle.
 
 ::: figure fig:ramsey-recursion {fig=d1-ramsey-recursion width=0.85}
@@ -41,6 +44,9 @@ We use induction on $s + t$. If $s = 1$, then $n = 1$ works: one vertex is a red
 Let $s, t \ge 1$. The **Ramsey number** $R(s, t)$ is the least $n$ such that every coloring of the edges of $K_n$ in red and blue has a red $K_s$ or a blue $K_t$.
 :::
 
+::: lean def:ramsey-number
+:::
+
 By @thm:ramsey-finite such an $n$ exists, so the least one exists too. To prove $R(s, t) \le n$, you show that every coloring of $K_n$ has a red $K_s$ or a blue $K_t$. To prove $R(s, t) > n$, you give one coloring of $K_n$ with neither. By @thm:r33 and @ex:ram-k5, $R(3, 3) = 6$.
 
 In the language of graphs, $R(s, t)$ is the least $n$ such that every graph on $n$ vertices has a clique of size $s$ or an independent set of size $t$.
@@ -57,6 +63,9 @@ Let $s, t \ge 1$.
 2. A single vertex is a red $K_1$, so $R(1, t) = 1$. For $R(2, t)$, color the edges of $K_t$. If some edge is red, it is a red $K_2$. If no edge is red, all of $K_t$ is a blue $K_t$. So $R(2, t) \le t$. For $t \ge 2$, the coloring of $K_{t-1}$ with all edges blue has no red $K_2$ and no blue $K_t$, so $R(2, t) > t - 1$. For $t = 1$, $R(2, 1) = 1$ by part 1.
 :::
 
+::: lean prop:ram-small
+:::
+
 ## An upper bound
 
 ::: theorem thm:ramsey-upper-bound (Upper bounds for Ramsey numbers)
@@ -71,6 +80,9 @@ For @eq:ram-recursion, let $a = R(s - 1, t)$ and $b = R(s, t - 1)$. Then $K_a$ h
 
 For @eq:ram-binomial we use induction on $s + t$. If $s = 1$, the right side is $\binom{t - 1}{0} = 1 = R(1, t)$. If $t = 1$, it is $\binom{s - 1}{s - 1} = 1 = R(s, 1)$. For $s, t \ge 2$, @eq:ram-recursion, the induction hypothesis and Pascal's rule give
 $$ R(s, t) \le \binom{s + t - 3}{s - 2} + \binom{s + t - 3}{s - 1} = \binom{s + t - 2}{s - 1} . $$
+:::
+
+::: lean thm:ramsey-upper-bound
 :::
 
 The recursion gives $R(3, 4) \le R(2, 4) + R(3, 3) = 4 + 6 = 10$ and $R(4, 4) \le 10 + 10 = 20$. The true values are $R(3, 4) = 9$ and $R(4, 4) = 18$. A parity argument improves the recursion by one when both terms on the right are even (@exr:ram-r34).
@@ -95,6 +107,9 @@ Input: integers $n$, $s$ and $t$. Output: a coloring of the edges of $K_n$ with 
 2. Go through the list. Give the current edge the color red, and check the vertex sets that contain this edge and only edges already colored. If one of them is a red $K_s$, change the color to blue and check for a blue $K_t$.
 3. If both colors fail, go back to the previous edge. If it is red, change it to blue and check again. If it is blue, go back one more edge. If you go back past the first edge, report that there is no coloring.
 4. If all edges are colored, report the coloring.
+:::
+
+::: lean alg:ramsey-search
 :::
 
 The Go function `Search` in `examples/D1/ramsey` implements @alg:ramsey-search. When it colors the edge $\{i, j\}$, the colored edges at $j$ are those from the vertices $0, \dots, i - 1$. So a new clique of the color $c$ through $\{i, j\}$ consists of $i$, $j$ and a clique of the color $c$ among the common neighbours $w < i$ of $i$ and $j$ in that color:

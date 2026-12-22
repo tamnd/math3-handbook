@@ -12,12 +12,18 @@ Make a graph with a vertex for each exam and an edge for each conflict. A plan o
 Let $G$ be a graph with the vertex set $V$, and let $k \ge 1$ be an integer. A **coloring** of $G$ with $k$ colors, or a $k$-coloring, is a function $c \colon V \to \{1, \dots, k\}$ such that $c(u) \ne c(v)$ for each edge $uv$ of $G$. The graph $G$ is $k$-colorable if it has a $k$-coloring. For each color $i$, the set $c^{-1}(i)$ of the vertices of color $i$ is a color class.
 :::
 
+::: lean def:coloring
+:::
+
 Some books call our colorings proper colorings and allow any function $V \to \{1, \dots, k\}$ as a coloring. A $k$-coloring need not use all $k$ colors, so a $k$-colorable graph is also $(k+1)$-colorable.
 
 A graph with $n$ vertices is $n$-colorable, since we can give each vertex a color of its own. So the least $k$ in the next definition exists.
 
 ::: definition def:chromatic-number (Chromatic number)
 The **chromatic number** $\chi(G)$ of a graph $G$ with at least one vertex is the least $k$ such that $G$ is $k$-colorable.
+:::
+
+::: lean def:chromatic-number
 :::
 
 To prove that $\chi(G) = k$ you give a coloring with $k$ colors, which shows $\chi(G) \le k$, and you prove that no coloring with $k - 1$ colors exists, which shows $\chi(G) \ge k$.
@@ -37,6 +43,9 @@ Number the vertices of the cycle $C_4$ as $1, 2, 3, 4$ around it, and give them 
 
 ::: definition def:col-clique-independent (Cliques and independent sets)
 Let $G$ be a graph. A set $S$ of vertices is a **clique** if any two vertices of $S$ are joined by an edge. It is an **independent set** if no two vertices of $S$ are joined by an edge. The **clique number** $\omega(G)$ is the largest size of a clique, and the **independence number** $\alpha(G)$ is the largest size of an independent set.
+:::
+
+::: lean def:col-clique-independent
 :::
 
 Each color class of a coloring is an independent set, since an edge inside a class would have two ends of one color. So a coloring with $k$ colors is a partition of the vertices into $k$ independent sets, where we allow empty parts.

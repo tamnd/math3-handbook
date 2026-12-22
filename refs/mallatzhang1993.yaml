@@ -1,0 +1,12 @@
+key: mallatzhang1993
+type: article
+authors: [Stéphane G. Mallat, Zhifeng Zhang]
+title: Matching pursuits with time-frequency dictionaries
+journal: IEEE Transactions on Signal Processing
+volume: 41
+number: 12
+year: 1993
+pages: 3397-3415
+doi: 10.1109/78.258082
+open: false
+note: Introduces matching pursuit, the greedy decomposition of a signal in a redundant dictionary, with dictionaries of modulated windows.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/10-universes/exercises.md
-source_hash: "9c604ff5"
+source_hash: "b0eb4fcc"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,8 +59,14 @@ Hãy chạy `univ -hurkens 20000 -every 1000`. Hãy báo cáo kích thước c�
 Hãy kiểm tra `example : (∀ p : Prop, p → p) = (∀ p : Prop, p → p) := rfl` và `#check (∀ α : Type, α → α)` trong Lean. Hãy giải thích vì sao phát biểu thứ nhất là một phương trình giữa các hạng thức của `Prop`, và vì sao kiểu trong phát biểu thứ hai không nằm trong `Type`.
 :::
 
+::: lean exr:univ-lean-prop
+:::
+
 ::: exercise exr:univ-lean-lift {level=2 lean=true}
 Trong Lean, `example (α : Type) : Type 1 := α` thất bại. Hãy sửa nó bằng `ULift`, và chứng minh `∀ (p : Prop) (h₁ h₂ : p), h₁ = h₂` một lần bằng `proof_irrel` và một lần bằng `rfl`.
+:::
+
+::: lean exr:univ-lean-lift
 :::
 
 ::: exercise exr:univ-imax-prop-proof {level=3}

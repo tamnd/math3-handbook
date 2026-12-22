@@ -60,6 +60,9 @@ If $G$ is $k$-connected with $k \ge 1$ and $e$ is an edge, then $G - e$ is $(k -
 Suppose $S$ has at most $k - 2$ vertices and $G - e - S$ is disconnected. As $G - S$ is connected, $e = xy$ is a bridge of $G - S$, and $G - S - e$ has two components $X \ni x$ and $Y \ni y$. They have $n - \lvert S \rvert \ge 3$ vertices together, so one of them, say $X$, has a vertex other than $x$. Then $G - (S \cup \{x\})$ is disconnected, while $S \cup \{x\}$ has fewer than $k$ vertices. This is impossible.
 :::
 
+::: lean lem:kcon-delete-edge
+:::
+
 ::: theorem thm:kcon-whitney-k-connected (Whitney's theorem)
 Let $G$ have at least two vertices.
 
@@ -84,6 +87,9 @@ If $G$ is $k$-connected and $G'$ is $G$ with a new vertex $y$ adjacent to at lea
 
 ::: proof
 Let $S$ have fewer than $k$ vertices. If $y \in S$, then $G' - S = G - (S \setminus \{y\})$ is connected. If $y \notin S$, then $G - S$ is connected and $y$ has a neighbour outside $S$. Also $G'$ has more than $k + 1$ vertices.
+:::
+
+::: lean lem:kcon-expansion
 :::
 
 ::: lemma lem:kcon-fan (Fan lemma)

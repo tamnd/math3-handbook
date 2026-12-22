@@ -1,7 +1,7 @@
 ---
 title: Logic cổ điển và điều khiển
 source: content/F7-type-theory/03-curry-howard/07-cuho-classical.md
-source_hash: "80f8b12a"
+source_hash: "ea626f95"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Theo lối cổ điển $\neg\neg A$ và $A$ là tương đương, nhưng theo l
 **Phép dịch âm** $A^{\mathrm{N}}$ của một công thức $A$ được định nghĩa bằng quy nạp theo $A$:
 $$ p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedge B)^{\mathrm{N}} = A^{\mathrm{N}} \wedge B^{\mathrm{N}}, \qquad (A \to B)^{\mathrm{N}} = A^{\mathrm{N}} \to B^{\mathrm{N}}, \qquad (A \vee B)^{\mathrm{N}} = \neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}}). $$
 Với một tập $\Gamma$ các công thức, $\Gamma^{\mathrm{N}}$ là tập các bản dịch của các công thức của nó.
+:::
+
+::: lean def:cuho-negative
 :::
 
 Phép dịch giữ nguyên $\wedge$ và $\to$ và không có $\vee$ trong kết quả. Một phép tuyển trở thành phát biểu rằng hai vế không thể cùng bị bác bỏ, đó là nghĩa cổ điển của $\vee$ mà không khẳng định vế nào đúng. Vì $\neg A$ là $A \to \bot$, $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$. Gödel và Gentzen tìm ra phép dịch một cách độc lập năm 1933 [@sorensen2006]. Gói tính nó:
@@ -54,6 +57,9 @@ Bằng quy nạp theo $A$. Ta dùng ba sự kiện có hạng thức ngắn: $\v
 Với một biến, $p^{\mathrm{N}} = \neg\neg p$ là một phủ định, và mọi phủ định $\neg C$ đều ổn định theo sự kiện thứ nhất, với $\neg\neg\neg\neg p \to \neg\neg p$ là trường hợp $C = \neg p$. Bản dịch của một phép tuyển cũng là một phủ định, nên nó ổn định. Với $\bot$, hạng thức $\lambda k{:}\neg\neg\bot.k(\lambda x{:}\bot.x)$ có kiểu $\neg\neg\bot \to \bot$. Với $A \wedge B$, từ $\neg\neg(A^{\mathrm{N}} \wedge B^{\mathrm{N}})$ sự kiện thứ hai cho $\neg\neg A^{\mathrm{N}}$ và $\neg\neg B^{\mathrm{N}}$, và giả thiết quy nạp cho $A^{\mathrm{N}}$ và $B^{\mathrm{N}}$. Với $A \to B$, từ $\neg\neg(A^{\mathrm{N}} \to B^{\mathrm{N}})$ và $A^{\mathrm{N}}$ sự kiện thứ ba cho $\neg\neg B^{\mathrm{N}}$, và giả thiết quy nạp cho $B^{\mathrm{N}}$; sau đó ${\to}\mathrm{I}$ cho phép kéo theo.
 :::
 
+::: lean lem:cuho-stable
+:::
+
 ::: proposition prop:cuho-double-negation (Phép dịch phủ định kép)
 $\Gamma \vdash A$ trong logic cổ điển khi và chỉ khi $\Gamma^{\mathrm{N}} \vdash_{\mathrm{i}} A^{\mathrm{N}}$.
 :::
@@ -68,6 +74,9 @@ ${\vee}\mathrm{I}$: từ $A^{\mathrm{N}}$, hạng thức $\lambda k.\operatornam
 ${\vee}\mathrm{E}$: ta có $\neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}})$, và $C^{\mathrm{N}}$ từ $\Gamma^{\mathrm{N}}$ cùng với $A^{\mathrm{N}}$ và cùng với $B^{\mathrm{N}}$. Theo @lem:cuho-stable chỉ cần suy dẫn ra $\neg\neg C^{\mathrm{N}}$. Giả sử $\neg C^{\mathrm{N}}$. Khi đó có $\neg A^{\mathrm{N}}$, vì từ $A^{\mathrm{N}}$ ta được $C^{\mathrm{N}}$ và vì thế $\bot$; theo cùng cách có $\neg B^{\mathrm{N}}$; và cặp của hai cái này mâu thuẫn với tiền đề thứ nhất. Vậy ${\to}\mathrm{I}$ cho $\neg\neg C^{\mathrm{N}}$.
 
 RAA: ta có $\bot$ từ $\Gamma$ cùng với $\neg A$, nên theo giả thiết quy nạp có $\bot$ từ $\Gamma^{\mathrm{N}}$ cùng với $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$. Khi đó ${\to}\mathrm{I}$ cho $\neg\neg A^{\mathrm{N}}$, và @lem:cuho-stable cho $A^{\mathrm{N}}$.
+:::
+
+::: lean prop:cuho-double-negation
 :::
 
 Mệnh đề nhúng logic cổ điển vào logic trực giác: một định lý cổ điển $A$ trở thành định lý trực giác $A^{\mathrm{N}}$, và không mất gì cả. Một hệ quả: nếu logic cổ điển chứng minh được $\bot$, thì logic trực giác sẽ chứng minh được $\bot^{\mathrm{N}} = \bot$, điều mà @prop:cuho-consistency loại trừ. Vậy định lý chuẩn hóa cũng chứng minh logic cổ điển là phi mâu thuẫn.

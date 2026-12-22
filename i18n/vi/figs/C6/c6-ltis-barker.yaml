@@ -1,0 +1,6 @@
+# The labels of figs/C6/c6-ltis-barker.py in Vietnamese.
+# Alt: Bốn đồ thị. Mã gồm năm lần 1, hai lần -1, hai lần 1, rồi -1, 1, -1, 1. Tự tương quan của nó là một đỉnh nhọn duy nhất cao 13 với các giá trị 0 và 1 ở hai bên, nằm thấp hơn nhiều so với một tam giác vẽ bằng đường chấm. Bản ghi gồm 200 mẫu trông như nhiễu ở mọi chỗ. Tương quan của nó với mã có một đỉnh nhọn 16.2 tại thời điểm 90, cao hơn nhiều so với mọi giá trị khác.
+'(a)~the code $s[n]$': '(a)~mã $s[n]$'
+'(b)~autocorrelation $r_s[k]$': '(b)~tự tương quan $r_s[k]$'
+"(c)~the record": "(c)~bản ghi"
+"(d)~correlation with the code": "(d)~tương quan với mã"

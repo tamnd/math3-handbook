@@ -1,7 +1,7 @@
 ---
 title: Điều kiện của một trị riêng
 source: content/C1-numerical-analysis/09-eigenvalue-computation/01-evc-conditioning.md
-source_hash: "4255380f"
+source_hash: "e07f80f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một [vectơ riêng trái]{.idx} của $A$ ứng với trị riêng $\lambda$ l
 ::: definition def:evc-eigenvalue-condition (Số điều kiện của một trị riêng)
 Cho $\lambda$ là một trị riêng đơn của $A$, với một vectơ riêng phải $x$ và một vectơ riêng trái $y$. **Số điều kiện của trị riêng** $\lambda$ là
 $$ \kappa(\lambda) = \frac{\lVert y \rVert_2 \, \lVert x \rVert_2}{\lvert y^{*} x \rvert} . $$ {#eq:evc-condition}
+:::
+
+::: lean def:evc-eigenvalue-condition
 :::
 
 Số này không đổi khi $x$ hoặc $y$ được nhân với một hằng số, và $\kappa(\lambda) \ge 1$ theo bất đẳng thức Cauchy-Schwarz. Mẫu số khác không. Vì $\lambda$ đơn, $\mathbb{C}^{n}$ là tổng trực tiếp của đường thẳng của $x$ và ảnh của $A - \lambda I$. Hàng $y^{*}$ bằng không trên ảnh đó, vì $y^{*}(A - \lambda I) = 0$. Nếu thêm $y^{*} x = 0$, thì $y^{*}$ bằng không trên toàn bộ $\mathbb{C}^{n}$, và $y = 0$.

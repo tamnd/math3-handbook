@@ -1,7 +1,7 @@
 ---
 title: "Tính phi mâu thuẫn"
 source: content/F7-type-theory/06-girard-normalization/05-girsn-consistency.md
-source_hash: "e1eecdd8"
+source_hash: "982d52df"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ Mọi hạng thức thuần túy đóng ở dạng chuẩn tắc đều là mộ
 Một hạng thức ở dạng chuẩn tắc mà không là một phép trừu tượng hóa thì là một biến hoặc một phép áp dụng. Vậy nó có dạng $y\,P_1 \cdots P_k$ với $k \ge 0$, vì một phép áp dụng $(\lambda z.Q)\,P_1$ ở đầu sẽ là một β-redex. Biến đầu $y$ là tự do, nên hạng thức không đóng.
 :::
 
+::: lean prop:girsn-no-closed-normal
+:::
+
 ::: theorem thm:girsn-consistency (Tính phi mâu thuẫn)
 Không hạng thức đóng nào của Hệ F, theo phong cách Church hay Curry, có kiểu $\forall X.X$. Vậy logic mệnh đề bậc hai không suy ra được $\bot$: nó phi mâu thuẫn.
 :::
 
 ::: proof
 Một hạng thức đóng theo phong cách Church có kiểu $\forall X.X$ có bản xóa kiểu là một hạng thức đóng theo phong cách Curry có cùng kiểu. Vậy chỉ cần xét phong cách Curry. Cho $\vdash M : \forall X.X$ với $M$ đóng. @thm:girsn-adequacy không có biến nào cho $M \in [\![\forall X.X]\!]\rho$ với mọi phép gán $\rho$, và tập này là $\mathrm{N}_0$ (@sec:girsn-interpretation). Vậy $M \in \mathrm{SN}$, và không phép rút gọn nào của $M$ kết thúc ở một phép trừu tượng hóa. Dạng chuẩn tắc của $M$ là đóng, vì phép rút gọn không thêm biến tự do nào, và nó không là một phép trừu tượng hóa. Điều này mâu thuẫn với @prop:girsn-no-closed-normal. Một dẫn xuất của $\bot = \forall X.X$ trong logic mệnh đề bậc hai, không từ giả thiết nào, sẽ cho một hạng thức đóng có kiểu này theo @sec:sysf-logic.
+:::
+
+::: lean thm:girsn-consistency
 :::
 
 Chứng minh dùng tính thích đáng cho một phép gán và ứng viên nhỏ nhất, và không dùng chiến lược rút gọn nào. @sec:sysf-logic đã cho một con đường thứ hai, từ các dạng chuẩn tắc: một hạng thức chuẩn tắc đóng có kiểu $\forall X.X$ sẽ là $\Lambda X.N$ với $N$ là một hạng thức chuẩn tắc đóng có kiểu $X$, điều không thể tồn tại. Với @thm:girsn-girard, con đường đó cũng trọn vẹn.

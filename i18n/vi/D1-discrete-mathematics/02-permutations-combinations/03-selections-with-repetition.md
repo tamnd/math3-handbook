@@ -1,7 +1,7 @@
 ---
 title: Chọn có lặp
 source: content/D1-discrete-mathematics/02-permutations-combinations/03-selections-with-repetition.md
-source_hash: "12b5d591"
+source_hash: "190ac2a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một cửa hàng bán bánh donut thuộc 4 loại, loại nào cũng còn nhi�
 
 ::: definition def:multiset-selection (Tổ hợp lặp)
 Cho $A$ là một tập hữu hạn và $k \ge 0$. Một **đa tập** $k$ phần tử trên $A$, hay một tổ hợp lặp chập $k$ của $A$, là một hàm $m \colon A \to \{0, 1, 2, \dots\}$ với $\sum_{a \in A} m(a) = k$. Số $m(a)$ là số bội của $a$.
+:::
+
+::: lean def:multiset-selection
 :::
 
 Một hộp bánh là một đa tập 6 phần tử trên tập 4 loại bánh: $m(a)$ là số bánh thuộc loại $a$. Ta viết một đa tập bằng cách liệt kê các phần tử theo thứ tự tăng, có lặp lại, như $\{1, 1, 3, 4, 4, 4\}$, nghĩa là $m(1) = 2$, $m(2) = 0$, $m(3) = 1$ và $m(4) = 3$. Nếu $A = [n]$, các đa tập $k$ phần tử trên $A$ chính là các nghiệm của
@@ -56,6 +59,9 @@ Cho $1 \le n \le k$. Số nghiệm của @eq:sel-solutions trong các số nguy�
 
 ::: proof
 Đặt $y_i = x_i - 1$. Khi đó $x_i \ge 1$ khi và chỉ khi $y_i \ge 0$, và phương trình trở thành $y_1 + \cdots + y_n = k - n$. Ánh xạ $(x_i) \mapsto (y_i)$ là một song ánh giữa hai tập nghiệm, với ánh xạ ngược $y_i \mapsto y_i + 1$. Theo @thm:stars-and-bars, có $\binom{n + (k - n) - 1}{n - 1} = \binom{k - 1}{n - 1}$ nghiệm.
+:::
+
+::: lean cor:sel-positive
 :::
 
 Cùng một phép thế như vậy xử lý được mọi cận dưới. Hệ quả này còn có một chứng minh thứ hai: trong một hàng $k$ sao có $k - 1$ khe hở, và một nghiệm nguyên dương đặt $n - 1$ vạch vào các khe khác nhau. Cận trên thì khó hơn. @exr:sel-nonneg-solutions loại bỏ các nghiệm vi phạm một cận trên bằng phần bù, và Chương 5 xử lý nhiều cận trên cùng lúc.
