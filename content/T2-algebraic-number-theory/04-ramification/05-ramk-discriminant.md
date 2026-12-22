@@ -32,7 +32,7 @@ In a basis of $V$ that consists of bases of the factors, the matrix of the form 
 
 Often one does not know $d_K$ but only the polynomial $f(x)$ of a generator $a$. By @thm:nrmd-index, $\operatorname{disc} f = [\mathcal{O}_K : \mathbb{Z}[a]]^2\, d_K$. So a prime that does not divide $\operatorname{disc} f$ is unramified, and it does not divide the index either. A prime that divides $\operatorname{disc} f$ exactly once is ramified. Only the primes whose square divides $\operatorname{disc} f$ need more work.
 
-Is there a field other than $\mathbb{Q}$ in which no prime is ramified? By the theorem this asks for a field with $d_K = \pm 1$. Chapter 5 proves with the geometry of numbers that there is none. Over a larger base field such extensions exist: $\mathbb{Q}(\sqrt{-5}, i)$ is an extension of degree $2$ of $\mathbb{Q}(\sqrt{-5})$ in which every prime is unramified (@exr:ramk-unramified). The discriminant of an extension, in the next section, shows this at once.
+Is there a field other than $\mathbb{Q}$ in which no prime is ramified? By the theorem this asks for a field with $d_K = \pm 1$. Chapter 5 proves with the geometry of numbers that there is none. Over a larger base field such extensions exist: $\mathbb{Q}(\sqrt{-5}, i)$ is an extension of degree $2$ of $\mathbb{Q}(\sqrt{-5})$ in which every prime is unramified (@exr:ramk-unramified). The different of an extension, in the next section, shows this at once.
 
 ::: check chk:ramk-discriminant
 1. The field of a root of $x^3 - x - 1$ has the discriminant $-23$. Which primes are ramified? Factor the polynomial modulo $23$, and give $e$ and $f$ for each prime over $23$.
