@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ta thiết kế một bộ lọc thông thấp dốc đứng bậc 8, làm tròn các hệ số của nó đến bốn chữ số thập phân, rồi cho nó chạy. Đầu ra tăng không giới hạn. Đã sai ở đâu?
+Ta thiết kế một bộ lọc thông thấp dốc đứng bậc 8, làm tròn các hệ số của nó đến bốn chữ số thập phân, rồi cho nó chạy. Đầu ra tăng không giới hạn. Sai ở đâu?
 
 ## Một bộ lọc dốc đứng
 
@@ -67,7 +67,7 @@ $$ \Big|\, \tilde p - p + \frac{\sum_{k=1}^{N} e_k\, p^{N-k}}{\prod_{j=2}^{N} (p
 Vậy một sai số $e$ trong một hệ số $c_k$ làm nghiệm dịch đi khoảng $-e\, p^{N-k}$ chia cho tích các khoảng cách đến các nghiệm khác. Với bộ lọc đệ quy thì $c_k = -a_k$, và một sai số trong $a_k$ làm cực điểm dịch đi cùng số đó với dấu $+$. Đây là độ dịch nghiệm @eq:flp-root-shift kèm theo phần dư của nó. Chứng minh là @exr:ztrf-sensitivity.
 
 ::: example ex:ztrf-sensitivity (Hai dạng, hai tích)
-Với bộ lọc bậc 8, cực điểm $0.9656 + 0.0304i$ có bảy cực điểm lân cận ở những khoảng cách nhỏ, và $1/\prod_j |p - p_j| = 6.4 \cdot 10^6$. Bốn chữ số thập phân cho phép một sai số $5 \cdot 10^{-5}$ trong mỗi hệ số. Khi đó số hạng bậc nhất có thể lớn hơn $300$, nên ước lượng này không nói lên điều gì, và cực điểm có thể đi xa. Chương trình tìm được một dạng trực tiếp ổn định kể từ chín chữ số thập phân trở lên. Trong khâu của mình, cũng cực điểm ấy chỉ có một cực điểm lân cận, là liên hợp của nó, ở khoảng cách $2 \cdot 0.0304 = 0.0608$. Thừa số là $16.4$, và cực điểm dịch đi chưa đến $0.002$.
+Với bộ lọc bậc 8, cực điểm $0.9656 + 0.0304i$ có bảy cực điểm lân cận ở những khoảng cách nhỏ, và $1/\prod_j |p - p_j| = 6.4 \cdot 10^6$. Bốn chữ số thập phân cho phép một sai số $5 \cdot 10^{-5}$ trong mỗi hệ số. Khi đó số hạng bậc nhất có thể lớn hơn $300$, nên ước lượng này không nói lên điều gì, và cực điểm có thể đi xa. Chương trình tìm được một dạng trực tiếp ổn định kể từ chín chữ số thập phân trở lên. Trong khâu của nó, chính cực điểm ấy chỉ có một cực điểm lân cận, là liên hợp của nó, ở khoảng cách $2 \cdot 0.0304 = 0.0608$. Thừa số là $16.4$, và cực điểm dịch đi chưa đến $0.002$.
 :::
 
 Ánh xạ từ các hệ số đến các nghiệm có [[condition-number|số điều kiện]] lớn khi các nghiệm nằm sát nhau. Vì vậy hãy thiết kế bằng thừa số, lưu bằng thừa số và chạy bằng thừa số.

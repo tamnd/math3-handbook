@@ -15,12 +15,12 @@ Cho bộ lọc đệ quy @eq:ztrf-recursion với quá khứ bằng không có h
 :::
 
 ::: proof
-Cho mọi $|p_i| < 1$. Theo @thm:ztrf-rational[(a)], $h[n]$ là một tổng hữu hạn các số hạng $n^l p_i^n$, trừ hữu hạn mẫu. Mỗi tổng $\sum_n n^l |p_i|^n$ hữu hạn, nên $h \in \ell^1$, và hệ ổn định theo @thm:ltis-stability.
+Giả sử mọi $|p_i| < 1$. Theo @thm:ztrf-rational[(a)], $h[n]$ là một tổng hữu hạn các số hạng $n^l p_i^n$, trừ hữu hạn mẫu. Mỗi tổng $\sum_n n^l |p_i|^n$ hữu hạn, nên $h \in \ell^1$, và hệ ổn định theo @thm:ltis-stability.
 
-Bây giờ cho $h \in \ell^1$, và đặt $w = \frac1z$. Khi đó $\sum_{n \ge 0} h[n] w^n$ hội tụ tuyệt đối khi $|w| \le 1$, và ở đó môđun của nó không quá $\lVert h \rVert_1$. Với $|w| < 1$ và $A \ne 0$ nó bằng $B/A$. Nếu $p$ là một cực điểm với $|p| \ge 1$ thì tại $w_0 = \frac1p$ trong hình tròn đơn vị đóng ta có $A = 0$ và $B \ne 0$. Vậy $B/A$ không bị chặn khi $w \to w_0$ từ bên trong hình tròn, mâu thuẫn.
+Bây giờ giả sử $h \in \ell^1$, và đặt $w = \frac1z$. Khi đó $\sum_{n \ge 0} h[n] w^n$ hội tụ tuyệt đối khi $|w| \le 1$, và ở đó môđun của nó không quá $\lVert h \rVert_1$. Với $|w| < 1$ và $A \ne 0$ nó bằng $B/A$. Nếu $p$ là một cực điểm với $|p| \ge 1$ thì tại $w_0 = \frac1p$ trong hình tròn đơn vị đóng ta có $A = 0$ và $B \ne 0$. Vậy $B/A$ không bị chặn khi $w \to w_0$ từ bên trong hình tròn, mâu thuẫn.
 :::
 
-Quá khứ phải bằng không: công thức $\frac{1}{1 - 2/z}$ cũng thuộc về một tín hiệu ổn định, đó là $-2^n$ với $n < 0$, nhưng không bộ lọc đệ quy nào với quá khứ bằng không tính ra nó. Các cực điểm được đếm trong mặt phẳng của $z$, nên ổn định nghĩa là ở bên trong đường tròn. Một cực điểm tại $0$ không gây hại gì.
+Quá khứ phải bằng không: công thức $\frac{1}{1 - 2/z}$ cũng thuộc về một tín hiệu ổn định, đó là $-2^n$ với $n < 0$, nhưng không bộ lọc đệ quy nào với quá khứ bằng không tính ra nó. Các cực điểm được xét trong mặt phẳng của $z$, nên ổn định nghĩa là ở bên trong đường tròn. Một cực điểm tại $0$ không gây hại gì.
 
 ::: pitfall pit:ztrf-cancelled (Một cực điểm bị giản ước)
 Bộ lọc đệ quy $y[n] = 2y[n-1] + x[n] - 2x[n-1]$ có $H(z) = \frac{1 - 2/z}{1 - 2/z} = 1$. Xét như một hệ, nó trả lại đầu vào và ổn định. Nhưng giả sử phép làm tròn gây ra một sai số $10^{-10}$ trong $y[0]$. Sai số này tuân theo $e[n] = 2e[n-1]$, và sau 40 bước nó là $2^{40} \cdot 10^{-10} = 110$. Vậy hãy thử mẫu $A$ của chương trình đúng như nó đang được viết, trước khi giản ước.
@@ -49,11 +49,11 @@ là một đa thức monic bậc $N - 1$. Mọi nghiệm của $P$ nằm trong h
 
 (b) Hệ số của $z^N$ trong $P - \gamma P^*$ là $1 - \gamma \bar \gamma$, và hệ số tự do là $0$. Vậy $Q$ là đa thức monic bậc $N - 1$. Đặt $G = P - \gamma P^* = (1 - |\gamma|^2)\, z\, Q$.
 
-Cho mọi nghiệm của $P$ nằm trong hình tròn mở. Trên đường tròn đơn vị $P \ne 0$, và
+Giả sử mọi nghiệm của $P$ nằm trong hình tròn mở. Trên đường tròn đơn vị $P \ne 0$, và
 $$ |P(z) - G(z)| = |\gamma|\, |P^*(z)| = |\gamma|\, |P(z)| < |P(z)| . $$ {#eq:ztrf-rouche}
-Theo định lý Rouché (@thm:argp-rouche), trong hình tròn mở $G$ có số không điểm bằng số không điểm của $P$, tức là $N$. Một trong số đó là không điểm tại $0$ của thừa số $z$. $N - 1$ không điểm kia là toàn bộ các nghiệm của $Q$.
+Theo định lý Rouché (@thm:argp-rouche), trong hình tròn mở $G$ có số không điểm bằng số không điểm của $P$, tức là $N$. Một trong số đó là không điểm tại $0$ của thừa số $z$. Còn lại $N - 1$ không điểm, và đó là toàn bộ các nghiệm của $Q$.
 
-Bây giờ cho mọi nghiệm của $Q$ nằm trong hình tròn mở. Khi đó $G$ có $N$ không điểm ở đó và không có không điểm nào trên đường tròn. Nếu $P(z_0) = 0$ tại một điểm $z_0$ của đường tròn thì $|P^*(z_0)| = |P(z_0)| = 0$ và $G(z_0) = 0$, mâu thuẫn. Vậy $P \ne 0$ trên đường tròn, @eq:ztrf-rouche đúng ở đó, và $P$ có $N$ không điểm trong hình tròn mở theo cùng định lý ấy.
+Bây giờ giả sử mọi nghiệm của $Q$ nằm trong hình tròn mở. Khi đó $G$ có $N$ không điểm ở đó và không có không điểm nào trên đường tròn. Nếu $P(z_0) = 0$ tại một điểm của đường tròn thì $|P^*(z_0)| = |P(z_0)| = 0$ và $G(z_0) = 0$, mâu thuẫn. Vậy $P \ne 0$ trên đường tròn, @eq:ztrf-rouche đúng ở đó, và $P$ có $N$ không điểm trong hình tròn mở theo cùng định lý ấy.
 
 (c) Nếu quá trình đi tới $P_0 = 1$, đa thức không có nghiệm nào, thì theo (b) mọi nghiệm của $P_1, P_2, \dots, P_N$ nằm trong hình tròn mở. Nếu quá trình dừng tại $P_n$ với $|\gamma_n| \ge 1$ thì $P_n$ có một nghiệm ở ngoài hình tròn mở theo (a). Theo (b), $P_{n+1}, \dots, P_N$ cũng vậy.
 :::
@@ -101,5 +101,5 @@ Các bộ lọc đệ quy ổn định $y[n] = a_1 y[n-1] + a_2 y[n-2] + x[n]$ (
 ::: check chk:ztrf-stability
 1. Bộ lọc $y[n] = -0.5\, y[n-2] + x[n]$ có ổn định không? Tìm các cực điểm, rồi chạy phép thử.
 2. Chạy phép thử cho $P(z) = z^3 - 0.9 z^2 + 0.5 z + 0.2$.
-3. Mọi $a_j \ge 0$ và $\sum_j a_j \ge 1$. Chứng tỏ rằng chương trình không ổn định. Hãy xét $P(1)$.
+3. Giả sử mọi $a_j \ge 0$ và $\sum_j a_j \ge 1$. Chứng tỏ rằng chương trình không ổn định. Hãy xét $P(1)$.
 :::

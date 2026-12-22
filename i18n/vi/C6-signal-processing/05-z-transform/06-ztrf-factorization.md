@@ -38,7 +38,7 @@ và $H(z) = c \prod_i (1 - \zeta_i/z)$ là thừa số của (a) và (b).
 (c) Với các $r_k$ thực, tập các $\zeta_i$ cùng với cấp của chúng không thay đổi khi lấy liên hợp. Vậy tích có các hệ số thực.
 :::
 
-Từ mỗi cặp nằm ngoài đường tròn đơn vị, ta được lấy điểm nào cũng được. Nếu $2M$ không điểm khác nhau và không điểm nào nằm trên đường tròn thì có $2^M$ thừa số, sai khác các hằng số có môđun $1$ (@fig:ztrf-factor).
+Với mỗi cặp không nằm trên đường tròn đơn vị, ta lấy điểm nào cũng được. Nếu $2M$ không điểm khác nhau và không điểm nào nằm trên đường tròn thì có $2^M$ thừa số, sai khác các hằng số có môđun $1$ (@fig:ztrf-factor).
 
 ::: figure fig:ztrf-factor {fig=c6-ztrf-factor width=1}
 Thừa số của $R(\omega) = |H(e^{i\omega})|^2$ với $H(z) = (1 - 0.5/z)(1 - 0.8/z + 0.64/z^2)$. (a) Sáu không điểm của $G$. Các đoạn thẳng nối mỗi không điểm với ảnh đối xứng của nó, và thừa số lấy các không điểm ở bên trong (tô đặc). (b) $R(\omega)$. (c) Năng lượng trong những hệ số đầu tiên của bốn bộ lọc thực có độ lợi này. Nét liền: mọi không điểm ở bên trong. Ba đường còn lại nằm dưới nó cho đến hệ số cuối cùng.
@@ -75,7 +75,7 @@ với dấu bằng khi $n = M$. Nói riêng, $|g_0| \le |h_0|$.
 ::: proof
 Với $n = M$ cả hai vế đều là trung bình của bình phương độ lợi. Phần còn lại suy ra từ một bước, @exr:ztrf-energy: khi thay một không điểm $\zeta$ bên trong hình tròn bằng ảnh đối xứng của nó, tức là thay $H = (1 - \zeta/z) F$ bằng $\tilde H = (z^{-1} - \bar\zeta) F$, thì
 $$ \sum_{k=0}^{n} |h_k|^2 - \sum_{k=0}^{n} |\tilde h_k|^2 = (1 - |\zeta|^2)\, |f_n|^2 \ge 0 , $$ {#eq:ztrf-energy-step}
-trong đó $f_n$ là các hệ số của $F$. Các không điểm khác được nằm ở bất cứ đâu.
+trong đó $f_n$ là các hệ số của $F$. Các không điểm khác có thể nằm ở bất cứ đâu.
 
 Bây giờ cho $G$ là một bộ lọc có cùng độ lợi. Viết $G(z) = z^{-l} G_1(z)$, trong đó hệ số đầu tiên của $G_1$ khác $0$. Thừa số $z^{-l}$ chỉ làm giảm các tổng riêng, nên ta có thể lấy $G = G_1$. Theo phần về tính duy nhất của @thm:ztrf-fejer-riesz, các không điểm của $G$ là các không điểm của $H$, trong đó một số không điểm bên trong hình tròn được thay bằng ảnh đối xứng của chúng. Vậy hữu hạn bước @eq:ztrf-energy-step, là những bước giữ nguyên độ lợi, dẫn từ $H$ đến $G$, sai khác một hằng số có môđun $1$.
 :::
