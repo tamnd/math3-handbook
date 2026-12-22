@@ -1,7 +1,7 @@
 ---
 title: Sự xảy ra rời nhau
 source: content/D4-probabilistic-method/08-correlation-inequalities/06-corr-bk.md
-source_hash: "aa9efc20"
+source_hash: "907dd23f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hai biến cố tăng cùng xảy ra với khả năng ít nhất bằng tích c
 
 ::: definition def:corr-disjoint-occurrence (Sự xảy ra rời nhau)
 Cho $n \ge 0$, và cho $\mathcal{A}, \mathcal{B}$ là các họ tập con của $[n]$. Một tập $S \subseteq [n]$ thuộc $\mathcal{A} \square \mathcal{B}$ khi có các tập rời nhau $K, L \subseteq [n]$ sao cho mọi $T$ với $T \cap K = S \cap K$ đều thuộc $\mathcal{A}$, và mọi $T$ với $T \cap L = S \cap L$ đều thuộc $\mathcal{B}$. Họ $\mathcal{A} \square \mathcal{B}$ là *sự xảy ra rời nhau* của $\mathcal{A}$ và $\mathcal{B}$.
+:::
+
+::: lean def:corr-disjoint-occurrence
 :::
 
 Các điểm của $K$ chứng nhận rằng $S$ thuộc $\mathcal{A}$, bất kể các điểm khác ra sao, và các điểm của $L$ chứng nhận $\mathcal{B}$. Ta luôn có $\mathcal{A} \square \mathcal{B} \subseteq \mathcal{A} \cap \mathcal{B}$; chỉ cần lấy $T = S$. Nếu $\mathcal{A} = \mathcal{P}([n])$ thì $K = \emptyset$ thỏa mãn, và $\mathcal{A} \square \mathcal{B} = \mathcal{B}$.

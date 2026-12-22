@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề Artin-Rees"
 source: content/A7-commutative-algebra/08-completion-artin-rees/04-acmp-artin-rees.md
-source_hash: "e81ddd96"
+source_hash: "e172cc1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $N \subseteq M$. Tôpô mà $N$ thừa hưởng từ $M$ được cho bởi 
 **Đại số Rees** của iđêan $I$ là vành con
 $$ A[It] = \Big\{ \sum_{n} a_n t^n : a_n \in I^n \Big\} = A \oplus It \oplus I^2t^2 \oplus \cdots $$
 của vành đa thức $A[t]$.
+:::
+
+::: lean def:acmp-rees-algebra
 :::
 
 Nó đóng với phép nhân, vì $I^m I^n \subseteq I^{m+n}$. Biến $t$ ghi lại lũy thừa của $I$ (@fig:acmp-rees). Phần tử $6t$ của $\mathbb{Z}[(2)t]$ nằm ở bậc $1$, còn $6 = 6t^0$ là một phần tử khác, ở bậc $0$. Phần tử $t$ không thuộc $\mathbb{Z}[(2)t]$, vì $1 \notin (2)$.
@@ -30,6 +33,9 @@ Nếu $A$ là một vành Noether và $I$ là một iđêan của $A$, thì $A[I
 Đặt $I = (a_1, \dots, a_s)$. Mỗi phần tử của $I^n$ là một tổng các số hạng $a\, a_{i_1} \cdots a_{i_n}$ với $a \in A$. Vậy $A[It]$ được sinh như một $A$-đại số bởi $a_1t, \dots, a_st$, và ánh xạ $A[x_1, \dots, x_s] \to A[It]$ với $x_i \mapsto a_it$ là toàn ánh. Theo A4, @cor:noeth-polynomials, vành $A[x_1, \dots, x_s]$ và các vành thương của nó là Noether.
 :::
 
+::: lean prop:acmp-rees-noetherian
+:::
+
 Với một bộ lọc $(M_n)$ theo $I$ của $M$, cho $M^* = \bigoplus_{n \ge 0} M_nt^n$ là nhóm các tổng hữu hạn $\sum m_nt^n$ với $m_n \in M_n$. Nó là một môđun trên $A[It]$ qua $(at^i)(mt^n) = (am)\,t^{i+n}$, vì $I^iM_n \subseteq M_{i+n}$.
 
 ::: lemma lem:acmp-stable-finite (Ổn định nghĩa là hữu hạn sinh)
@@ -44,6 +50,9 @@ $$ M_{n+1} = \sum_{j=0}^{c} I^{n+1-j}M_j = I \sum_{j=0}^{c} I^{n-j}M_j \subseteq
 Vậy $M_{n+1} = IM_n$.
 :::
 
+::: lean lem:acmp-stable-finite
+:::
+
 ## Bổ đề
 
 ::: theorem thm:acmp-artin-rees (Bổ đề Artin-Rees)
@@ -55,6 +64,9 @@ $$ I^nN \subseteq N \cap I^nM \subseteq I^{n-c}N \qquad \text{với mọi } n \g
 
 ::: proof
 Bộ lọc $(I^nM)$ ổn định, nên $M^* = \bigoplus I^nM\,t^n$ là một $A[It]$-môđun hữu hạn sinh theo @lem:acmp-stable-finite. Đặt $N^* = \bigoplus (N \cap I^nM)\,t^n$. Nó đóng với tác động của $A[It]$, vì $I^i(N \cap I^nM) \subseteq N \cap I^{i+n}M$. Vậy nó là một môđun con của $M^*$. Theo @prop:acmp-rees-noetherian vành $A[It]$ là Noether, nên $N^*$ hữu hạn sinh (A4, @prop:noeth-fg-module). Theo @lem:acmp-stable-finite, lần này áp dụng cho môđun hữu hạn sinh $N$, bộ lọc $(N \cap I^nM)$ ổn định. Đây là @eq:acmp-artin-rees, và @eq:acmp-sandwich suy ra từ đó vì $N \cap I^cM \subseteq N$.
+:::
+
+::: lean thm:acmp-artin-rees
 :::
 
 Phát biểu này là **bổ đề Artin-Rees**. Theo @eq:acmp-sandwich, tôpô mà $N$ thừa hưởng từ $M$ là tôpô $I$-adic của $N$. Ta gọi số $c$ nhỏ nhất trong @eq:acmp-artin-rees là độ dịch.

@@ -1,13 +1,16 @@
 ---
 title: "Bổ đề Zariski"
 source: content/A7-commutative-algebra/06-nullstellensatz/02-nlst-zariski.md
-source_hash: "fa928269"
+source_hash: "b3f59e35"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: definition def:nlst-affine-algebra (Đại số afin)
 Cho $k$ là một trường. Một **đại số afin** trên $k$ là một $k$-đại số giao hoán $A$ được sinh như một vành bởi $k$ và hữu hạn phần tử $a_1, \dots, a_n$. Ta viết $A = k[a_1, \dots, a_n]$. Một miền afin là một đại số afin đồng thời là một miền nguyên.
+:::
+
+::: lean def:nlst-affine-algebra
 :::
 
 Một tên gọi khác là $k$-đại số hữu hạn sinh. Phép tính giá trị $x_i \mapsto a_i$ là một đồng cấu từ $k[x_1, \dots, x_n]$ lên $A$, nên
@@ -38,6 +41,9 @@ trong $P$. Vậy $g$ khả nghịch trong $P$, mâu thuẫn.
 Do đó $r = 0$, và mỗi $a_i$ là đại số trên $k$. Trên một trường, đại số nghĩa là nguyên. Vậy $K = k[a_1, \dots, a_n]$ là một đại số hữu hạn trên $k$, theo phần 2 của @prop:intx-tower.
 :::
 
+::: lean thm:nlst-zariski
+:::
+
 Chứng minh dựa trên một sự kiện duy nhất. Vành đa thức $P$ không trở thành một trường khi ta nghịch đảo một phần tử $f$, vì $1 + a_1 f$ không khả nghịch và không có nhân tử chung với $f$. @exr:nlst-zariski cho một chứng minh thứ hai.
 
 Vậy trong các trường mở rộng của $k$, các đại số afin chính là các mở rộng hữu hạn. Chẳng hạn, $k(x)$ không hữu hạn sinh như một $k$-đại số, dù như một trường nó được sinh bởi một phần tử.
@@ -56,6 +62,9 @@ Cho $B$ là một đại số afin trên một trường $k$.
 ::: proof
 1. Trường $B/\mathfrak{n}$ được sinh trên $k$ bởi ảnh của các phần tử sinh của $B$. Vậy nó là một mở rộng hữu hạn của $k$, theo @thm:nlst-zariski. Một trường đóng đại số không có mở rộng hữu hạn nào ngoài chính nó, theo A5, @thm:aclo-closed-equiv.
 2. Đặt $\mathfrak{p} = \varphi^{-1}(\mathfrak{n})$. Ánh xạ $\varphi$ cảm sinh các đơn ánh $k \to A/\mathfrak{p} \to B/\mathfrak{n}$. Theo phần 1, miền nguyên $A/\mathfrak{p}$ nằm trong một mở rộng hữu hạn của $k$, nên nó nguyên trên $k$. Theo @prop:intx-field, nó là một trường.
+:::
+
+::: lean prop:nlst-residue-fields
 :::
 
 Phần 2 sai với các vành nói chung. Phép nhúng $\mathbb{Z} \to \mathbb{Q}$ kéo lùi iđêan tối đại $(0)$ thành $(0)$, một iđêan không tối đại. Đó là lý do Chương 1 làm việc với mọi iđêan nguyên tố.

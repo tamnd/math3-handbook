@@ -25,6 +25,9 @@ $$ h_i \equiv \sum_{n < m + d_i} u_{i,n} \pmod{\mathfrak{a}^m} \qquad \text{for 
 For every $m$, modulo $\mathfrak{a}^m$ the element $f - \sum_i h_i f_i$ equals $g_n$ for all large $n$, so it lies in $\mathfrak{a}^m$. Thus $f - \sum_i h_i f_i \in \bigcap \mathfrak{a}^m = 0$.
 :::
 
+::: lean lem:acmp-graded
+:::
+
 ::: theorem thm:acmp-noetherian (Completions are Noetherian)
 Let $A$ be a Noetherian ring and $I$ an ideal of $A$. Then the $I$-adic completion $\hat{A}$ is a Noetherian ring.
 :::
@@ -33,12 +36,18 @@ Let $A$ be a Noetherian ring and $I$ an ideal of $A$. Then the $I$-adic completi
 Let $\mathfrak{a} = I\hat{A}$. By @prop:acmp-complete, $\hat{A}$ is $\mathfrak{a}$-adically complete, and $\hat{A}/\mathfrak{a}^n \cong A/I^n$ for all $n$. These isomorphisms are compatible, so $\mathfrak{a}^n/\mathfrak{a}^{n+1} \cong I^n/I^{n+1}$, and $\operatorname{gr}_{\mathfrak{a}}(\hat{A}) \cong \operatorname{gr}_I(A)$. Let $I = (a_1, \dots, a_s)$. The classes of the $a_i$ in $I/I^2$ generate $\operatorname{gr}_I(A)$ as an algebra over $A/I$. So $\operatorname{gr}_I(A)$ is a quotient of $(A/I)[x_1, \dots, x_s]$. This ring is Noetherian by Hilbert's basis theorem (A4, @thm:noeth-hilbert-basis, @cor:noeth-polynomials). Now @lem:acmp-graded applies to $R = \hat{A}$.
 :::
 
+::: lean thm:acmp-noetherian
+:::
+
 ::: corollary cor:acmp-power-series (Power series rings are Noetherian)
 If $A$ is a Noetherian ring, then $A[[x_1, \dots, x_n]]$ is Noetherian. In particular $k[[x_1, \dots, x_n]]$ is Noetherian for every field $k$, and the ring $\mathbb{Z}_p$ of $p$-adic integers is Noetherian.
 :::
 
 ::: proof
 By @prop:acmp-power-series the ring $A[[x_1, \dots, x_n]]$ is a completion of $A[x_1, \dots, x_n]$, which is Noetherian by A4, @cor:noeth-polynomials. The ring $\mathbb{Z}_p$ is the completion of $\mathbb{Z}$ at $(p)$.
+:::
+
+::: lean cor:acmp-power-series
 :::
 
 Every completion of a Noetherian ring is a quotient of a power series ring. Let $I = (a_1, \dots, a_s)$. The map $A[x_1, \dots, x_s] \to A$ with $x_i \mapsto a_i$ is onto. It makes $A$ a finitely generated module over $A[x_1, \dots, x_s]$, and $(x_1, \dots, x_s)^n A = I^n$. By part 1 of @thm:acmp-exact, the completion $A[[x_1, \dots, x_s]] \to \hat{A}$ is onto. So the elements of $\hat{A}$ are the power series in $a_1, \dots, a_s$ with coefficients in $A$. For $A = \mathbb{Z}$ and $I = (p)$ this gives $\mathbb{Z}_p \cong \mathbb{Z}[[x]]/(x - p)$ (@exr:acmp-zp-power-series).

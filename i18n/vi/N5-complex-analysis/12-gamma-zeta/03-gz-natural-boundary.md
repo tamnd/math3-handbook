@@ -1,7 +1,7 @@
 ---
 title: Biên tự nhiên
 source: content/N5-complex-analysis/12-gamma-zeta/03-gz-natural-boundary.md
-source_hash: "18a4c2fa"
+source_hash: "5171e9e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $f(z) = \sum a_n (z - c)^n$ có bán kính $R$ với $0 < R < \infty$, và �
 
 ::: definition def:gz-natural-boundary (Biên tự nhiên)
 Đường tròn $|z - c| = R$ là **biên tự nhiên** của chuỗi $f$ nếu mọi điểm của đường tròn đều là điểm kỳ dị của $f$. Tổng quát hơn, cho $f$ chỉnh hình trên một miền $U$. Biên của $U$ là biên tự nhiên của $f$ nếu không có điểm biên nào có một đĩa $E$ quanh nó và một hàm chỉnh hình $g$ trên $E$ trùng với $f$ trên một thành phần liên thông của $E \cap U$.
+:::
+
+::: lean def:gz-natural-boundary
 :::
 
 Nếu đường tròn là biên tự nhiên, không có thác triển nào của $(f, D)$ dọc một đường có thể ra khỏi đĩa đóng. Vậy chuỗi đã cho toàn bộ hàm.

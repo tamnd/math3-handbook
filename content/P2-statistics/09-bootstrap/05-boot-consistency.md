@@ -61,6 +61,9 @@ The resample misses the largest data value exactly when none of the $n$ independ
 For the true law, $n(\theta - X_{(n)}) > t$ exactly when all $X_i < \theta - \frac tn$. This has the probability $(1 - \frac{t}{n\theta})^n$, and @lem:clt-exp-limit with $c_n = -\frac t\theta$ gives the limit. At $t = 0$ the true distribution function is 0, while the bootstrap one is $P^*(X_{(n)}^* = X_{(n)}) \ge 1 - e^{-1}$.
 :::
 
+::: lean thm:boot-max-fails
+:::
+
 @fig:boot-max shows the jump at 0 for one sample.
 
 ::: figure fig:boot-max {fig=p2-boot-max width=0.68}

@@ -10,12 +10,21 @@ $$ b^n + a_1 b^{n-1} + \dots + a_{n-1} b + a_n = 0 $$ {#eq:intx-integral-equatio
 for some $n \ge 1$ and $a_1, \dots, a_n \in A$. We also say that $b$ is integral over $A$, and call @eq:intx-integral-equation an equation of integral dependence.
 :::
 
+::: lean def:intx-integral
+:::
+
 ::: definition def:intx-integral-extension (Integral extension)
 The ring $B$ is integral over $A$ when every element of $B$ is integral over $A$. Then $A \subseteq B$ is an **integral extension**. A ring map $\varphi : A \to B$ is integral when $B$ is integral over $\varphi(A)$.
 :::
 
+::: lean def:intx-integral-extension
+:::
+
 ::: definition def:intx-finite-algebra (Finite algebra)
 An $A$-algebra $B$ is a **finite algebra** over $A$ when $B$ is finitely generated as an $A$-module.
+:::
+
+::: lean def:intx-finite-algebra
 :::
 
 We also call a finitely generated $A$-module a finite $A$-module.
@@ -42,6 +51,9 @@ as a map $M \to M$.
 Since $\theta(m_i) \in IM$, and $IM$ is the set of the sums $\sum_j c_j m_j$ with $c_j \in I$, we can write $\theta(m_i) = \sum_j p_{ij} m_j$ with $p_{ij} \in I$. Let $x$ act on $M$ as $\theta$. Since $\theta$ is $A$-linear, this makes $M$ a module over the commutative ring $A[x]$. Let $P = (p_{ij})$ and $Q = x I_n - P$, an $n \times n$ matrix over $A[x]$. The relations say that $\sum_j Q_{ij} m_j = 0$ for each $i$. By A6, @prop:talg-adjugate, $\operatorname{adj}(Q) Q = \det(Q) I_n$, so for each $l$
 $$ \det(Q)\, m_l = \sum_i \operatorname{adj}(Q)_{li} \sum_j Q_{ij} m_j = 0 . $$
 So $\det(Q)$ acts as zero on $M$. Expanding the determinant gives $\det(Q) = x^n + a_1 x^{n-1} + \dots + a_n$, where $a_l$ is a sum of products of $l$ entries of $P$. Each such product lies in $I$. Replacing $x$ by $\theta$ gives @eq:intx-determinant-trick.
+:::
+
+::: lean lem:intx-determinant-trick
 :::
 
 The polynomial $\det(xI_n - P)$ is the characteristic polynomial of $P$. When $M = A^n$ is free with basis $m_1, \dots, m_n$, the lemma for $I = A$ is the Cayley-Hamilton theorem (A6, @thm:talg-cayley-hamilton) for the transpose of $P$, and the proof is the adjugate argument behind it. The point of the lemma is that $M$ need not be free (@fig:intx-determinant-trick).
@@ -75,6 +87,9 @@ Let $A \subseteq B$ and $b \in B$. The following are equivalent.
 (4) implies (1). Let $\theta : M \to M$ be multiplication by $b$, an $A$-linear map with $\theta(M) \subseteq M = AM$. @lem:intx-determinant-trick with $I = A$ gives $a_1, \dots, a_n \in A$ with $(b^n + a_1 b^{n-1} + \dots + a_n) M = 0$. Since $M$ is faithful, $b^n + a_1 b^{n-1} + \dots + a_n = 0$.
 :::
 
+::: lean thm:intx-integral-criteria
+:::
+
 Part 4 is the useful one: it gives integrality without an equation. The next proposition uses part 3 to show that sums and products of integral elements are integral. Finding their equations by hand takes work, as @exr:intx-sqrt2-sqrt3 shows.
 
 ::: proposition prop:intx-tower (Integral elements form a ring, and towers)
@@ -91,6 +106,9 @@ Let $A \subseteq B \subseteq C$ be rings.
 2. Put $A_l = A[b_1, \dots, b_l]$. The element $b_l$ is integral over $A$, so over $A_{l-1}$, and $A_l = A_{l-1}[b_l]$ is generated as an $A_{l-1}$-module by some $y_1, \dots, y_s$. If $x_1, \dots, x_r$ generate $A_{l-1}$ as an $A$-module, then the products $x_i y_j$ generate $A_l$ as an $A$-module. Induction on $l$ finishes the proof.
 3. Let $b, c \in B$ be integral. By part 2, $A[b, c]$ is a finite $A$-module, and it contains $b + c$, $b - c$ and $bc$. Part 3 of @thm:intx-integral-criteria shows that these are integral.
 4. Let $c \in C$, with $c^n + b_1 c^{n-1} + \dots + b_n = 0$ and $b_i \in B$. By part 2, $B' = A[b_1, \dots, b_n]$ is a finite $A$-module. The element $c$ is integral over $B'$, so $B'[c]$ is a finite $B'$-module and, as in part 2, a finite $A$-module. Part 3 of @thm:intx-integral-criteria shows that $c$ is integral over $A$.
+:::
+
+::: lean prop:intx-tower
 :::
 
 Parts 1 and 2 together say that an algebra of finite type is finite exactly when it is integral. For $A = \mathbb{Z}$ and $B = \mathbb{C}$, part 3 says that the complex numbers integral over $\mathbb{Z}$ form a ring. The last section of this chapter returns to this.
