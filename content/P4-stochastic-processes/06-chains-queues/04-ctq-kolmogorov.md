@@ -68,7 +68,7 @@ Let $Q$ be non-explosive. Then $(P_t)$ is the only solution of the backward equa
 Let $u$ be such a solution of one of the equations. Then $u_t(x, y) \ge P_t(x, y)$ for all $y$. By @eq:ctq-row-sum the row $x$ of $P_t$ has the sum $1$, and the row $x$ of $u_t$ has a sum of at most $1$. So equality holds for each $y$.
 :::
 
-For a finite set the backward equation is a linear system of ordinary differential equations with the only solution $e^{tQ}$. So @thm:ctq-backward contains $P_t = e^{tQ}$ (P3, @thm:mkv-matrix-exponential). With explosion the uniqueness fails for the backward equation. It then has other solutions, even with all row sums equal to $1$ (@exr:ctq-backward-many, @exr:ctq-feller). The forward equation can still have only one solution. For a pure birth chain it is solved one column after the other.
+For a finite set the backward equation is a linear system of ordinary differential equations with the only solution $e^{tQ}$. So @thm:ctq-backward contains $P_t = e^{tQ}$ (@thm:mkv-matrix-exponential). With explosion the uniqueness fails for the backward equation. It then has other solutions, even with all row sums equal to $1$ (@exr:ctq-backward-many, @exr:ctq-feller). The forward equation can still have only one solution. For a pure birth chain it is solved one column after the other.
 
 ## Uniformization {#sec:ctq-uniformization}
 

@@ -12,7 +12,7 @@ Oscar Zariski clarified in 1947 what a simple point of a variety over an arbitra
 
 ## Where it goes
 
-Chapter 6 studies smooth curves: at a smooth point one local parameter $t$ is enough, and the local ring is a discrete valuation ring. Chapter 7 counts the common points of two curves, and a transversal point counts once. Chapter 8 uses the differential to define differential forms on a curve, and Chapter 9 works with them. Chapter 11 needs smooth cubic surfaces.
+Chapter 6 studies plane curves. At a smooth point of a curve one local parameter $t$ is enough, and the local ring is a discrete valuation ring. Chapter 7 counts the common points of two curves, and a transversal point counts once. Chapter 8 uses the power series of @sec:tspc-parameters for the differentials on a curve, and Chapter 9 works with these differentials. Chapter 11 needs smooth cubic surfaces.
 
 For schemes the tangent space of a fibre is the full kernel of the differential. The set $\operatorname{Sing} X$ is the start of the resolution of singularities. Hironaka proved in 1964 that it is possible in characteristic $0$ [@hironaka1964].
 

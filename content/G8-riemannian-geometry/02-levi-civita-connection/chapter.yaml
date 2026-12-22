@@ -1,0 +1,5 @@
+title: Connections on vector bundles and the Levi-Civita connection
+budget: 32
+concepts: [connection-vector-bundle, connection-form, covariant-derivative-along-curve, parallel-section, metric-connection, curvature-of-connection, flat-connection, holonomy-group, torsion-of-connection, levi-civita-connection, koszul-formula, riemannian-hessian]
+figures: [g8-lcc-opening, g8-lcc-transport, g8-lcc-latitude, g8-lcc-cone, g8-lcc-loop, g8-lcc-horizontal, g8-lcc-flat-bundle, g8-lcc-hessian, g8-lcc-error]
+sources: [christoffel1869, riccilevicivita1900, levicivita1917, weyl1918, ambrosesinger1953, kobayashinomizu1963, docarmo1992, lee2013, lee2018, mathlib2026]

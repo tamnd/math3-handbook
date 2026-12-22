@@ -8006,6 +8006,128 @@
   home: G7/12-spaces-with-functions/08-vspc-line-bundles
   prerequisites: [algebraic-line-bundle]
   mathlib: none
+
+# G8 Riemannian Geometry, Chapter 2: Connections on vector bundles and the Levi-Civita connection.
+- id: connection-vector-bundle
+  term:
+    en: connection on a vector bundle
+    vi: liên thông trên phân thớ vectơ
+  forms:
+    en: [connections on vector bundles, connection on the vector bundle]
+    vi: [liên thông]
+  home: G8/02-levi-civita-connection/02-lcc-connections
+  prerequisites: [vector-bundle, covariant-derivative]
+  mathlib: CovariantDerivative
+- id: connection-form
+  term:
+    en: connection form
+    vi: dạng liên thông
+  forms:
+    en: [connection forms]
+    vi: [các dạng liên thông]
+  home: G8/02-levi-civita-connection/02-lcc-connections
+  prerequisites: [connection-vector-bundle, christoffel-symbols]
+  mathlib: none
+- id: covariant-derivative-along-curve
+  term:
+    en: covariant derivative along a curve
+    vi: đạo hàm hiệp biến dọc theo đường cong
+  forms:
+    en: [covariant derivatives along curves]
+    vi: [đạo hàm hiệp biến dọc theo một đường cong]
+  home: G8/02-levi-civita-connection/03-lcc-curves
+  prerequisites: [connection-vector-bundle]
+  mathlib: none
+- id: parallel-section
+  term:
+    en: parallel section
+    vi: lát cắt song song
+  forms:
+    en: [parallel sections]
+    vi: [các lát cắt song song]
+  home: G8/02-levi-civita-connection/03-lcc-curves
+  prerequisites: [covariant-derivative-along-curve, parallel-transport]
+  mathlib: none
+- id: metric-connection
+  term:
+    en: metric connection
+    vi: liên thông mêtric
+  forms:
+    en: [metric connections]
+    vi: [các liên thông mêtric]
+  home: G8/02-levi-civita-connection/04-lcc-induced
+  prerequisites: [connection-vector-bundle]
+  mathlib: CovariantDerivative.IsMetricCompatible
+- id: curvature-of-connection
+  term:
+    en: curvature of a connection
+    vi: độ cong của liên thông
+  forms:
+    en: [curvatures of connections, curvature of the connection]
+    vi: [độ cong của một liên thông]
+  home: G8/02-levi-civita-connection/05-lcc-curvature
+  prerequisites: [connection-vector-bundle, lie-bracket-vector-fields]
+  mathlib: none
+- id: flat-connection
+  term:
+    en: flat connection
+    vi: liên thông phẳng
+  forms:
+    en: [flat connections]
+    vi: [các liên thông phẳng]
+  home: G8/02-levi-civita-connection/05-lcc-curvature
+  prerequisites: [curvature-of-connection]
+  mathlib: none
+- id: holonomy-group
+  term:
+    en: holonomy group
+    vi: nhóm holonomy
+  forms:
+    en: [holonomy groups]
+    vi: [các nhóm holonomy]
+  home: G8/02-levi-civita-connection/06-lcc-holonomy
+  prerequisites: [parallel-section, holonomy-angle]
+  mathlib: none
+- id: torsion-of-connection
+  term:
+    en: torsion of a connection
+    vi: độ xoắn của liên thông
+  forms:
+    en: [torsion of the connection]
+    vi: [độ xoắn của một liên thông]
+  home: G8/02-levi-civita-connection/07-lcc-levi-civita
+  prerequisites: [connection-vector-bundle, lie-bracket-vector-fields]
+  mathlib: CovariantDerivative.torsion
+- id: levi-civita-connection
+  term:
+    en: Levi-Civita connection
+    vi: liên thông Levi-Civita
+  forms:
+    en: [Levi-Civita connections]
+    vi: []
+  home: G8/02-levi-civita-connection/07-lcc-levi-civita
+  prerequisites: [metric-connection, torsion-of-connection]
+  mathlib: CovariantDerivative.leviCivitaConnection
+- id: koszul-formula
+  term:
+    en: Koszul formula
+    vi: công thức Koszul
+  forms:
+    en: []
+    vi: []
+  home: G8/02-levi-civita-connection/07-lcc-levi-civita
+  prerequisites: [levi-civita-connection]
+  mathlib: none
+- id: riemannian-hessian
+  term:
+    en: Hessian on a Riemannian manifold
+    vi: dạng Hesse trên đa tạp Riemann
+  forms:
+    en: [Hessians on Riemannian manifolds]
+    vi: [dạng Hesse trên một đa tạp Riemann]
+  home: G8/02-levi-civita-connection/08-lcc-frames
+  prerequisites: [levi-civita-connection, hessian-matrix]
+  mathlib: none
 - id: sheaf-on-basis
   term:
     en: sheaf on a basis

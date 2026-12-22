@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P4-stochastic-processes/05-poisson-processes/exercises.md
-source_hash: "01f2e53d"
+source_hash: "31fbdd3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Hãy khớp một cường độ hai mức với dữ liệu mỏ than, có th�
 :::
 
 ::: exercise exr:ppp-existence {level=3}
-Hãy dựng mỗi quá trình điểm Poisson trên $\mathbb{R}$ từ quá trình thuần nhất trên $[0, \infty)$: tìm một hàm đo được $g \colon [0, \Lambda(\mathbb{R})) \to \mathbb{R}$ đưa độ đo Lebesgue thành độ đo σ-hữu hạn $\Lambda$. Dùng các hàm phân vị (P1, @thm:quantile-transform) trên các mảnh có khối lượng hữu hạn.
+Hãy dựng mỗi quá trình điểm Poisson trên $\mathbb{R}$ từ quá trình thuần nhất trên $[0, \infty)$: tìm một hàm đo được $g \colon [0, \Lambda(\mathbb{R})) \to \mathbb{R}$ đưa độ đo Lebesgue thành độ đo σ-hữu hạn $\Lambda$. Dùng các hàm phân vị (@thm:quantile-transform) trên các mảnh có khối lượng hữu hạn.
 :::
 
 ::: exercise exr:ppp-lines {level=3}

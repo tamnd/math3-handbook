@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/P4-stochastic-processes/12-continuous-martingales/solutions.md
-source_hash: "705ba76a"
+source_hash: "f34a7a4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -134,7 +134,7 @@ Cho $n \to \infty$, rồi cộng $\mathbb{E}[M_\infty ; A \cap \{\tau = \infty\}
 Với hạt giống $6$, các tỉ lệ trong mười lớp là
 
 | lớp | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | mô phỏng | 0.2061 | 0.0912 | 0.0738 | 0.0665 | 0.0635 | 0.0642 | 0.0666 | 0.0741 | 0.0914 | 0.2028 |
 | chính xác | 0.2048 | 0.0903 | 0.0738 | 0.0669 | 0.0641 | 0.0641 | 0.0669 | 0.0738 | 0.0903 | 0.2048 |
 
@@ -158,7 +158,7 @@ example (B : ℝ≥0 → Ω → ℝ) (hB : IsBrownianReal B P) :
 :::
 
 ::: solution exr:ctm-enlarge
-Cho $s < s_n < t$ với $s_n \downarrow s$, và cho $A \in \mathcal{F}_{s+}$. Khi đó $A \in \mathcal{F}_{s_n}$, nên $\mathbb{E}[M_t ; A] = \mathbb{E}[M_{s_n} ; A]$. Các biến $M_{s_n} = \mathbb{E}[M_t \mid \mathcal{F}_{s_n}]$ khả tích đều (P3, @prop:mconv-cexp-ui) và tiến tới $M_s$, nên chúng hội tụ trong $L^1$. Do đó $\mathbb{E}[M_t ; A] = \mathbb{E}[M_s ; A]$, và $M_s$ là $\mathcal{F}_{s+}$-đo được. Một tập của $\bar{\mathcal{F}}_s$ sai khác một $A$ như vậy một tập có độ đo không, và tập này không làm thay đổi trung bình nào trong hai trung bình đó.
+Cho $s < s_n < t$ với $s_n \downarrow s$, và cho $A \in \mathcal{F}_{s+}$. Khi đó $A \in \mathcal{F}_{s_n}$, nên $\mathbb{E}[M_t ; A] = \mathbb{E}[M_{s_n} ; A]$. Các biến $M_{s_n} = \mathbb{E}[M_t \mid \mathcal{F}_{s_n}]$ khả tích đều (@prop:mconv-cexp-ui) và tiến tới $M_s$, nên chúng hội tụ trong $L^1$. Do đó $\mathbb{E}[M_t ; A] = \mathbb{E}[M_s ; A]$, và $M_s$ là $\mathcal{F}_{s+}$-đo được. Một tập của $\bar{\mathcal{F}}_s$ sai khác một $A$ như vậy một tập có độ đo không, và tập này không làm thay đổi trung bình nào trong hai trung bình đó.
 :::
 
 ::: solution exr:ctm-second-moment

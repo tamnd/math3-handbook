@@ -1,7 +1,7 @@
 ---
 title: Chuyển động Brown từ định lý Kolmogorov
 source: content/P4-stochastic-processes/10-brownian-construction/04-bmc-existence.md
-source_hash: "05c7fca8"
+source_hash: "3f5f2e98"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Có một không gian xác suất với một chuyển động Brown $(B_t)_{t \
 :::
 
 ::: proof
-Hàm $\min(s, t)$ nửa xác định dương trên $[0, \infty)$ (P3, @eq:brown-min-psd). Vậy theo @cor:kext-existence có một quá trình Gauss $X$ với kỳ vọng $0$ và hiệp phương sai $\min(s, t)$. Các số gia của nó thỏa mãn $\operatorname{Var}(X_t - X_s) = t + s - 2 \min(s, t) = \lvert t - s \rvert$. Theo @eq:bmc-increment-moments với $m = 2$,
+Hàm $\min(s, t)$ nửa xác định dương trên $[0, \infty)$ (@eq:brown-min-psd). Vậy theo @cor:kext-existence có một quá trình Gauss $X$ với kỳ vọng $0$ và hiệp phương sai $\min(s, t)$. Các số gia của nó thỏa mãn $\operatorname{Var}(X_t - X_s) = t + s - 2 \min(s, t) = \lvert t - s \rvert$. Theo @eq:bmc-increment-moments với $m = 2$,
 $$ \mathbb{E} \lvert X_t - X_s \rvert^4 = 3 \lvert t - s \rvert^2 . $$ {#eq:bmc-fourth}
 Đây là @eq:bmc-moment với $\alpha = 4$, $\beta = 1$ và $C_T = 3$. Vậy @thm:bmc-kolmogorov-chentsov cho một bản sửa đổi $\tilde X$ có mọi quỹ đạo liên tục. Nó có cùng các phân phối hữu hạn chiều với $X$, nên nó là một chuyển động Brown. Đặc biệt $\tilde X_0 = 0$ hầu chắc chắn. Đặt $B_t = \tilde X_t - \tilde X_0$. Quá trình này không phân biệt được với $\tilde X$, nó bắt đầu tại $0$, và mọi quỹ đạo của nó đều liên tục.
 :::
@@ -67,7 +67,7 @@ func LevyPath(rng *rand.Rand, n int) []float64 {
 ```
 :::
 
-Cách dựng của mục này không cho một công thức như vậy. Bù lại, nó chỉ cần các phân phối và một cận mômen, nên nó dùng được cho mọi quá trình của Mục 10.8. Hai quá trình có cùng phân phối trên không gian các hàm liên tục, vì một phân phối ở đó được xác định bởi các phân phối hữu hạn chiều của nó. Phân phối này là độ đo Wiener (P3, @def:brown-wiener-measure).
+Cách dựng của mục này không cho một công thức như vậy. Bù lại, nó chỉ cần các phân phối và một cận mômen, nên nó dùng được cho mọi quá trình của Mục 10.8. Hai quá trình có cùng phân phối trên không gian các hàm liên tục, vì một phân phối ở đó được xác định bởi các phân phối hữu hạn chiều của nó. Phân phối này là độ đo Wiener (@def:brown-wiener-measure).
 
 ::: check chk:bmc-existence
 1. Hãy tìm $\mathbb{E} \lvert B_t - B_s \rvert^6$, và các bậc Hölder mà nó cho.

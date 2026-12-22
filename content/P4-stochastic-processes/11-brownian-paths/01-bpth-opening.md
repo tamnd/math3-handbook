@@ -2,7 +2,7 @@
 title: How rough is a path
 ---
 
-Let $B$ be a Brownian motion as in P3, @def:brown-brownian. For $0 < h \le 1$ look at the largest increment over a time $h$ in the unit interval,
+Let $B$ be a Brownian motion as in @def:brown-brownian. For $0 < h \le 1$ look at the largest increment over a time $h$ in the unit interval,
 $$ M(h) = \max_{0 \le t \le 1 - h} \lvert B_{t+h} - B_t \rvert . $$
 One fixed increment has the law $N(0, h)$, so its size is $\sqrt h$. The maximum runs over many increments and is larger. @alg:bpth-modulus finds it on the grid of a simulated path.
 

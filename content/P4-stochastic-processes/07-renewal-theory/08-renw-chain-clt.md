@@ -2,7 +2,7 @@
 title: The central limit theorem for chains
 ---
 
-A winter at Los Angeles has about 18 wet days of 90. For independent days the count would have a standard deviation of about $3.8$. But wet days come in spells, and this makes the count less stable. P1 stated a central limit theorem for finite chains without a proof (P1, @sec:markov-ergodic). Regeneration proves it, for countable chains too.
+A winter at Los Angeles has about 18 wet days of 90. For independent days the count would have a standard deviation of about $3.8$. But wet days come in spells, and this makes the count less stable. P1 stated a central limit theorem for finite chains without a proof (@sec:markov-ergodic). Regeneration proves it, for countable chains too.
 
 ## The theorem
 
@@ -25,11 +25,11 @@ where $A_n$ is the time since the last visit to $x$.
 $$ \mathbb{P}_x\big(|r_n| > \varepsilon \sqrt n\big) = \sum_{i=0}^{n} \mathbb{P}_x(X_{n-i} = x) \, \mathbb{P}_x\big(\tau_x^+ > i, \ |h_i| > \varepsilon \sqrt n\big) \le \sum_{i=0}^{\infty} \mathbb{P}_x\big(\tau_x^+ > i, \ |h_i| > \varepsilon \sqrt n\big) . $$
 For each $i$ the term tends to $0$ as $n \to \infty$, and it is at most $\mathbb{P}_x(\tau_x^+ > i)$. The sum of these bounds is $m < \infty$. By dominated convergence $r_n / \sqrt n \to 0$ in probability.
 
-*Step 2: the random count.* Let $\ell = \lfloor n / m \rfloor$ and $\Sigma_j = Y_1 + \cdots + Y_j$. We compare $\Sigma_{N_n}$ with $\Sigma_\ell$. Fix $\varepsilon, \delta > 0$. If $|N_n - \ell| \le \delta n$, then $|\Sigma_{N_n} - \Sigma_\ell|$ is at most the largest of $|\Sigma_j - \Sigma_\ell|$ for $|j - \ell| \le \delta n$. Kolmogorov's maximal inequality (P3, @thm:slaw-maximal) on each side of $\ell$ gives
+*Step 2: the random count.* Let $\ell = \lfloor n / m \rfloor$ and $\Sigma_j = Y_1 + \cdots + Y_j$. We compare $\Sigma_{N_n}$ with $\Sigma_\ell$. Fix $\varepsilon, \delta > 0$. If $|N_n - \ell| \le \delta n$, then $|\Sigma_{N_n} - \Sigma_\ell|$ is at most the largest of $|\Sigma_j - \Sigma_\ell|$ for $|j - \ell| \le \delta n$. Kolmogorov's maximal inequality (@thm:slaw-maximal) on each side of $\ell$ gives
 $$ \mathbb{P}_x\big( |\Sigma_{N_n} - \Sigma_\ell| > \varepsilon \sqrt n \big) \le \mathbb{P}_x\big( |N_n - \ell| > \delta n \big) + 2 \, \frac{\delta n s^2}{\varepsilon^2 n} . $$
 The first term tends to $0$, since $N_n / n \to 1/m$ almost surely by @eq:renw-rate. The second is $2 \delta s^2 / \varepsilon^2$, and $\delta$ is free. So $(\Sigma_{N_n} - \Sigma_\ell)/\sqrt n \to 0$ in probability.
 
-*Step 3: the limit.* For $s = 0$ all $Y_j$ are $0$ almost surely, so $\Sigma_\ell = 0$. For $s > 0$ the central limit theorem (P1, @thm:clt) gives $\Sigma_\ell / \sqrt \ell \to N(0, s^2)$ in law. Also $\ell / n \to 1/m$. So $\Sigma_\ell / \sqrt n \to N(0, s^2 / m)$. By Steps 1 and 2 and Slutsky's theorem (P3, @thm:wconv-slutsky), $T_n / \sqrt n$ has the same limit.
+*Step 3: the limit.* For $s = 0$ all $Y_j$ are $0$ almost surely, so $\Sigma_\ell = 0$. For $s > 0$ the central limit theorem (@thm:clt) gives $\Sigma_\ell / \sqrt \ell \to N(0, s^2)$ in law. Also $\ell / n \to 1/m$. So $\Sigma_\ell / \sqrt n \to N(0, s^2 / m)$. By Steps 1 and 2 and Slutsky's theorem (@thm:wconv-slutsky), $T_n / \sqrt n$ has the same limit.
 
 *Step 4: other starts.* Let the chain start from any initial law, and write $\mathbb{P}$ for its probability. The hitting time $\tau_x$ is finite almost surely (@prop:cmc-recurrent-closed). Given $\tau_x = i$, the path after $i$ is a chain from $x$, and $T_n$ for $n > i$ is the finite sum $h_i$ plus a copy of $T_{n-i}$ from $x$. So given $\tau_x = i$, $T_n / \sqrt n$ has the limit $N(0, \sigma^2)$ by Steps 1 to 3. The distribution functions converge at each point where that of the limit is continuous. Average over $i$ with the weights $\mathbb{P}(\tau_x = i)$, by dominated convergence.
 :::

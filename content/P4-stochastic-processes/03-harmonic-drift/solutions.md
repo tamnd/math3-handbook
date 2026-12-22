@@ -71,7 +71,7 @@ Hence $\sum_x x \pi(x) \le p/(1 - 2p)$. The exact mean is $r/(1 - r) = p/(1 - 2p
 :::
 
 ::: solution exr:drift-uniqueness
-Let $\mathbb{P}_x(\tau_A < \infty) = 1$ for all $x$. By P3, @prop:mkv-harmonic-hitting each solution is $f(x) = \mathbb{E}_x[\varphi(X_{\tau_A})]$, so there is at most one. This function is a solution. For $\varphi \ge 0$ this is @thm:drift-minimal-solution with $c = 0$, and in general we add a constant to $\varphi$.
+Let $\mathbb{P}_x(\tau_A < \infty) = 1$ for all $x$. By @prop:mkv-harmonic-hitting each solution is $f(x) = \mathbb{E}_x[\varphi(X_{\tau_A})]$, so there is at most one. This function is a solution. For $\varphi \ge 0$ this is @thm:drift-minimal-solution with $c = 0$, and in general we add a constant to $\varphi$.
 
 Conversely, take $\varphi = 1$. The functions $1$ and $h(x) = \mathbb{P}_x(\tau_A < \infty)$ are both bounded, harmonic off $A$ and equal to $1$ on $A$. If the solution is unique, then $h = 1$.
 :::
@@ -107,7 +107,7 @@ The function $\log |z|$ is harmonic, so its main term is $0$, and the sign of th
 :::
 
 ::: solution exr:drift-green
-1. By the strong Markov property at $\tau_y$, $G(x, y) = \mathbb{P}_x(\tau_y < \infty) \, G(y, y) \le G(y, y)$, which is finite since $y$ is transient (P1, @thm:recurrence-criterion). Also $\sum_z P(x, z) G(z, y) = \sum_{n \ge 0} P^{n+1}(x, y) = G(x, y) - \mathbf{1}_{\{x = y\}}$. So $G(\cdot, y)$ is harmonic off $y$, and at $y$ its drift is $-1$. A constant function has the drift $0$, so $G(\cdot, y)$ is not constant.
+1. By the strong Markov property at $\tau_y$, $G(x, y) = \mathbb{P}_x(\tau_y < \infty) \, G(y, y) \le G(y, y)$, which is finite since $y$ is transient (@thm:recurrence-criterion). Also $\sum_z P(x, z) G(z, y) = \sum_{n \ge 0} P^{n+1}(x, y) = G(x, y) - \mathbf{1}_{\{x = y\}}$. So $G(\cdot, y)$ is harmonic off $y$, and at $y$ its drift is $-1$. A constant function has the drift $0$, so $G(\cdot, y)$ is not constant.
 2. If $P$ is recurrent and $f$ is superharmonic with $|f| \le M$, then $f + M \ge 0$ is constant by @thm:drift-recurrence-superharmonic. If $P$ is transient, part 1 gives a bounded superharmonic function that is not constant. For harmonic functions the converse fails: the first walk of @ex:drift-outward is transient, and its bounded harmonic functions are constant.
 3. For $x \le 0$ the walk hits $0$ almost surely. For $x > 0$ it hits $0$ with the probability $(\frac23)^x$. From $0$ it returns with the probability $0.6 \cdot \frac23 + 0.4 = 0.8$, so $G(0, 0) = 1/0.2 = 5$. Hence $G(x, 0) = 5$ for $x \le 0$ and $G(x, 0) = 5 (\frac23)^x$ for $x > 0$. At $0$ the drift is $0.6 \cdot \frac{10}{3} + 0.4 \cdot 5 - 5 = -1$.
 :::
@@ -151,7 +151,7 @@ By @eq:drift-queue-empty, $\pi(0) = 1 - \rho$. At $s = 0$ the formula reads $\pi
 
 ::: solution exr:drift-compute
 1. The exact mean is $50/0.05 = 1000$. With $10^4$ runs and the seed $3$ of the test the mean is $1009.0$, with the standard error $6.4$.
-2. Let $M_n = \sum_{i \le n} (A_i - \rho)$, a martingale with $\mathbb{E}[M_{n \wedge \tau_0}^2] = \rho \, \mathbb{E}_x[n \wedge \tau_0] \le \rho \, \mathbb{E}_x[\tau_0] < \infty$. So $M_{n \wedge \tau_0}$ is bounded in $L^2$ and converges in $L^2$ to $M_{\tau_0}$ (P3, @exr:mconv-l2-cauchy), and $\mathbb{E}_x[M_{\tau_0}^2] = \rho x/(1 - \rho)$. Since $0 = x + \sum_{i \le \tau_0} (A_i - 1)$, we have $M_{\tau_0} = (1 - \rho) \tau_0 - x = (1 - \rho) (\tau_0 - \mathbb{E}_x[\tau_0])$. So $(1 - \rho)^2$ times the variance of $\tau_0$ is $\rho x/(1 - \rho)$. For $\rho = 0.95$ and $x = 50$ the variance is $380\,000$, and the standard deviation is about $616$. The standard error of the mean of $10^4$ runs is about $6.2$. The difference $9.0$ is about $1.5$ standard errors, which is typical.
+2. Let $M_n = \sum_{i \le n} (A_i - \rho)$, a martingale with $\mathbb{E}[M_{n \wedge \tau_0}^2] = \rho \, \mathbb{E}_x[n \wedge \tau_0] \le \rho \, \mathbb{E}_x[\tau_0] < \infty$. So $M_{n \wedge \tau_0}$ is bounded in $L^2$ and converges in $L^2$ to $M_{\tau_0}$ (@exr:mconv-l2-cauchy), and $\mathbb{E}_x[M_{\tau_0}^2] = \rho x/(1 - \rho)$. Since $0 = x + \sum_{i \le \tau_0} (A_i - 1)$, we have $M_{\tau_0} = (1 - \rho) \tau_0 - x = (1 - \rho) (\tau_0 - \mathbb{E}_x[\tau_0])$. So $(1 - \rho)^2$ times the variance of $\tau_0$ is $\rho x/(1 - \rho)$. For $\rho = 0.95$ and $x = 50$ the variance is $380\,000$, and the standard deviation is about $616$. The standard error of the mean of $10^4$ runs is about $6.2$. The difference $9.0$ is about $1.5$ standard errors, which is typical.
 3. We need $616^2 \approx 3.8 \cdot 10^5$ runs.
 :::
 

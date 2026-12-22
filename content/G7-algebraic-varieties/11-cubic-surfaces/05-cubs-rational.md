@@ -16,7 +16,7 @@ Let $H_1, \dots, H_5$ be the tritangent planes through $l$, with the lines $l_i,
 
 ## A map to a quadric
 
-Take a point $p$ of $S$ that is not on $l$ or $m$. Exactly one line through $p$ meets both $l$ and $m$. It meets $S$ in a point of $l$, in a point of $m$ and in $p$. So a point of $S$ gives a point of $l$ and a point of $m$. Conversely two points, one on $l$ and one on $m$, define a line, and the third point of this line on $S$ is $p$ (@fig:cubs-skew). A pair of points of two lines is a point of $\mathbb{P}^1 \times \mathbb{P}^1$. We now write this with equations.
+Take a point $p$ of $S$ that is not on $l$ or $m$. Exactly one line through $p$ meets both $l$ and $m$. If this line does not lie in $S$, it meets $S$ in a point of $l$, in a point of $m$ and in $p$. So a point of $S$ gives a point of $l$ and a point of $m$. Conversely two points, one on $l$ and one on $m$, define a line, and if this line does not lie in $S$, its third point on $S$ is $p$ (@fig:cubs-skew). A pair of points of two lines is a point of $\mathbb{P}^1 \times \mathbb{P}^1$. We now write this with equations.
 
 ::: figure fig:cubs-skew {fig=g7-cubs-skew width=0.78}
 Two skew lines $l$ and $m$ of a smooth cubic surface with their five transversals $n_1, \dots, n_5$ on the surface. The dashed line joins a point of $l$ to a point of $m$, and $p$ is its third point on the surface.
