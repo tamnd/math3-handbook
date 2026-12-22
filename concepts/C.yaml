@@ -5267,6 +5267,103 @@
   home: C6/02-sampling/09-smpl-rate
   prerequisites: [linear-map]
 
+# C6 Chapter 4 Filters
+- id: passband
+  term:
+    en: passband
+    vi: dải thông
+  forms:
+    en: [passbands, stopband, stopbands, transition band, transition bands]
+    vi: [các dải thông, dải chắn, dải chuyển tiếp]
+  home: C6/04-filters/01-fltr-opening
+  prerequisites: [frequency-response]
+- id: low-pass-filter
+  term:
+    en: low-pass filter
+    vi: bộ lọc thông thấp
+  forms:
+    en: [low-pass filters, high-pass filter, high-pass filters, band-pass filter, band-pass filters]
+    vi: [bộ lọc thông cao, bộ lọc thông dải]
+  home: C6/04-filters/01-fltr-opening
+  prerequisites: [passband, frequency-response]
+- id: ideal-low-pass-filter
+  term:
+    en: ideal low-pass filter
+    vi: bộ lọc thông thấp lý tưởng
+  forms:
+    en: [ideal low-pass filters]
+    vi: [các bộ lọc thông thấp lý tưởng]
+  home: C6/04-filters/02-fltr-ideal
+  prerequisites: [low-pass-filter, impulse-response]
+- id: linear-phase-filter
+  term:
+    en: linear-phase filter
+    vi: bộ lọc pha tuyến tính
+  forms:
+    en: [linear-phase filters, linear phase]
+    vi: [pha tuyến tính]
+  home: C6/04-filters/03-fltr-linear-phase
+  prerequisites: [finite-impulse-response, group-delay]
+- id: window-design-method
+  term:
+    en: window design method
+    vi: phương pháp thiết kế bằng cửa sổ
+  forms:
+    en: [design by a window]
+    vi: [thiết kế bằng cửa sổ]
+  home: C6/04-filters/04-fltr-window
+  prerequisites: [ideal-low-pass-filter, spectral-window]
+- id: alternation-theorem-compact
+  term:
+    en: alternation theorem on a compact set
+    vi: định lý luân phiên trên tập compact
+  home: C6/04-filters/06-fltr-equiripple
+  prerequisites: [equioscillation-theorem]
+- id: equiripple-filter
+  term:
+    en: equiripple filter
+    vi: bộ lọc gợn sóng đều
+  forms:
+    en: [equiripple filters]
+    vi: [các bộ lọc gợn sóng đều]
+  home: C6/04-filters/06-fltr-equiripple
+  prerequisites: [linear-phase-filter, alternation-theorem-compact, remez-algorithm]
+- id: wide-sense-stationary
+  term:
+    en: wide-sense stationary sequence
+    vi: dãy dừng theo nghĩa rộng
+  forms:
+    en: [wide-sense stationary sequences, wide-sense stationary]
+    vi: [dừng theo nghĩa rộng]
+  home: C6/04-filters/07-fltr-wiener
+  prerequisites: [covariance, white-noise]
+- id: power-spectral-density
+  term:
+    en: power spectral density
+    vi: mật độ phổ công suất
+  forms:
+    en: [power spectral densities]
+    vi: [các mật độ phổ công suất]
+  home: C6/04-filters/07-fltr-wiener
+  prerequisites: [wide-sense-stationary, frequency-response]
+- id: wiener-filter
+  term:
+    en: Wiener filter
+    vi: bộ lọc Wiener
+  forms:
+    en: [Wiener filters]
+    vi: [các bộ lọc Wiener]
+  home: C6/04-filters/07-fltr-wiener
+  prerequisites: [wide-sense-stationary, orthogonal-projection, normal-equations]
+- id: least-mean-squares-algorithm
+  term:
+    en: least mean squares algorithm
+    vi: thuật toán bình phương trung bình nhỏ nhất
+  forms:
+    en: [LMS algorithm]
+    vi: [thuật toán LMS]
+  home: C6/04-filters/08-fltr-lms
+  prerequisites: [wiener-filter, stochastic-gradient-descent]
 # C6 Signal Processing, Chapter 9: Sparse representations.
 - id: sparse-vector
   term:

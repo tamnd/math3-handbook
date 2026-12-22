@@ -32,6 +32,6 @@ def lengths(c):
         c.polyline([ax(*p) for p in pts], color=col, dash=dash, width=1.0)
         for p in pts:
             c.point(ax(*p), color=col, r=1.3)
-    c.label(ax(55, EQ[27]), r"\text{exchange}", pos="left", color="series1", size="scriptsize", gap=5)
-    c.label(ax(47, KA[23]), r"\text{window}", pos="right", color="series2", size="scriptsize", gap=8)
-    c.label(ax(71, LS[35]), r"\text{least squares}", pos="below", color="series3", size="scriptsize", gap=9)
+    c.label(ax(40, 47), r"\text{exchange}", pos="above", color="series1", size="scriptsize", gap=1)
+    c.label(ax(83, KA[41]), r"\text{window}", pos="right", color="series2", size="scriptsize", gap=5)
+    c.label(ax(68, 42), r"\text{least squares}", pos="below", color="series3", size="scriptsize", gap=9)

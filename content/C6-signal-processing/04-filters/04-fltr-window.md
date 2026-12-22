@@ -15,7 +15,7 @@ The new response is a circular mean of the old one, with the transform of the wi
 
 Let $h$ be the ideal filter with the cutoff $\omega_c$, and let $w$ be symmetric about $0$. Then $\hat w$ is real, and @eq:fltr-window is the integral of $\frac{1}{2\pi} \hat w$ over the interval from $\omega - \omega_c$ to $\omega + \omega_c$. When $\omega$ crosses the cutoff, one end of this interval moves over the main lobe of $\hat w$. So the transition band is about as wide as the main lobe. The side lobes make the ripples in both bands.
 
-The rectangular window has high side lobes, and we get the 21 dB of @ex:fltr-gibbs. A window with low side lobes gives small ripples and a wide transition band. More taps make the main lobe narrow. So we choose the shape of the window for the attenuation, and then the number of taps for the width.
+The rectangular window has high side lobes, and we get the 21 dB of @ex:fltr-gibbs. A window with low side lobes gives small ripples and a wide transition band. More taps make the main lobe narrow. So we choose the shape of the window for the attenuation, and then the number of taps for the width. This is the **window design method**.
 
 ## Kaiser's rule
 

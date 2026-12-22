@@ -5,7 +5,7 @@ title: Linear phase
 A filter has a gain and a delay. If the delay is not the same for all frequencies, the tones of a voice drift apart, and a sharp click becomes a small chirp. Symmetric taps avoid this.
 
 ::: definition def:fltr-linear-phase (Linear-phase filter)
-Let $h$ be a real signal with $h[n] = 0$ outside $0 \le n \le M$. The filter is **a linear-phase filter** if $h$ is symmetric, $h[M - n] = h[n]$ for all $n$, or antisymmetric, $h[M - n] = -h[n]$ for all $n$. It has $M + 1$ taps. We speak of [linear phase]{.idx}, and distinguish four types:
+Let $h$ be a real signal with $h[n] = 0$ outside $0 \le n \le M$. The filter is a **linear-phase filter** if $h$ is symmetric, $h[M - n] = h[n]$ for all $n$, or antisymmetric, $h[M - n] = -h[n]$ for all $n$. It has $M + 1$ taps. We speak of [linear phase]{.idx}, and distinguish four types:
 
 | | $M$ even | $M$ odd |
 | --- | --- | --- |

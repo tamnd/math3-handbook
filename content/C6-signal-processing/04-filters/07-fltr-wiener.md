@@ -7,7 +7,7 @@ A hum has a known frequency. The noise of a sensor fills all frequencies, and so
 ## Signals with a random law
 
 ::: definition def:fltr-wide-sense (Wide-sense stationary sequence)
-A family $(x[n])_{n \in \mathbb{Z}}$ of real or complex random variables with $\mathbb{E}\, \lvert x[n] \rvert^2 < \infty$ is **a wide-sense stationary sequence** if the mean $m = \mathbb{E}\, x[n]$ does not depend on $n$, and
+A family $(x[n])_{n \in \mathbb{Z}}$ of real or complex random variables with $\mathbb{E}\, \lvert x[n] \rvert^2 < \infty$ is a **wide-sense stationary sequence** if the mean $m = \mathbb{E}\, x[n]$ does not depend on $n$, and
 $$ c_x[k] = \mathbb{E}\big[ (x[n+k] - m)\, \overline{(x[n] - m)} \big] $$ {#eq:fltr-autocovariance}
 does not depend on $n$ for any $k \in \mathbb{Z}$. The signal $c_x$ is its [autocovariance]{.idx}.
 :::
@@ -23,7 +23,7 @@ Let $x$ be wide-sense stationary with $c_x \in \ell^1$. Its **power spectral den
 $$ S_x(\omega) = \hat c_x(\omega) = \sum_{k \in \mathbb{Z}} c_x[k]\, e^{-ik\omega} . $$ {#eq:fltr-density}
 :::
 
-The name fits, for three reasons. First, $S_x \ge 0$. For white noise and mean $0$ this is clear, and in general
+The name fits, for three reasons. First, $S_x \ge 0$. For the mean $0$ we have
 $$ \frac1N\, \mathbb{E}\, \Big\lvert \sum_{n=0}^{N-1} x[n]\, e^{-in\omega} \Big\rvert^2 = \sum_{\lvert k \rvert < N} \Big( 1 - \frac{\lvert k \rvert}{N} \Big)\, c_x[k]\, e^{-ik\omega} \;\longrightarrow\; S_x(\omega) \qquad (N \to \infty), $$ {#eq:fltr-mean-periodogram}
 because $c_x$ is summable. The left side is not negative. At the bins it is the mean of the periodogram (@def:fftp-periodogram), so a periodogram is an estimate of $S_x$.
 
@@ -44,7 +44,7 @@ $$ \sum_{j \in F} c_y[k - j]\, h[j] = g[k] \qquad \text{for all } k \in F . $$ {
 Such taps exist, and the smallest error is $P - \sum_{k \in F} h[k]\, \overline{g[k]}$. The taps are unique if the matrix $(c_y[k-j])_{k, j \in F}$ is positive definite.
 :::
 
-This best filter is **the Wiener filter** for the taps in $F$.
+This best filter is the **Wiener filter** for the taps in $F$.
 
 ::: proof
 Fix $n$. The random variables with finite mean square form a Hilbert space with the inner product $\langle u, v \rangle = \mathbb{E}\, [\overline{u}\, v]$. The combinations of the $y[n-k]$, $k \in F$, are a subspace of finite dimension. So there is exactly one closest point $\hat d$ to $d[n]$ in it, and $\hat d$ is the point for which $d[n] - \hat d$ is orthogonal to all $y[n-k]$:
@@ -95,7 +95,7 @@ The response is easy to read. Where the signal is much stronger than the noise, 
 ::: example ex:fltr-wiener-all (All taps for the noisy record)
 With @eq:fltr-signal-density and $S_w = 1$ we get
 $$ \hat h(\omega) = \frac{0.19}{2 - 1.8 \cos \omega} , \qquad h[k] = 0.217945 \cdot \rho^{\lvert k \rvert} , \quad \rho = \frac{2 - \sqrt{0.76}}{1.8} = 0.626789 . $$
-The gain falls from $0.95$ at $\omega = 0$ to $0.05$ at $\omega = \pi$. Because $S_w = 1$, the error is the mean of $\hat h$. This is $h[0] = \frac{0.19}{\sqrt{0.76}} = 0.217945$, as in @eq:fltr-error-tap. So 21 taps lose almost nothing, and no linear filter removes more than about four fifths of the noise. @fig:fltr-wiener shows the record, the output and the spectra.
+The gain falls from $0.95$ at $\omega = 0$ to $0.05$ at $\omega = \pi$. Because $S_w = 1$, the error is the mean of $\hat h$. This is $h[0] = \frac{0.19}{\sqrt{0.76}} = 0.217945$, as in @eq:fltr-error-tap. So 21 taps lose almost nothing, and no filter with taps in $\ell^1$ has a smaller error. @fig:fltr-wiener shows the record, the output and the spectra.
 :::
 
 ::: figure fig:fltr-wiener {fig=c6-fltr-wiener width=1}

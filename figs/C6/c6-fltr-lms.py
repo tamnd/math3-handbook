@@ -67,4 +67,4 @@ def lms(cs):
             c.label(ax(len(CLEAN[2]) - 5, 0.8), "0.4", pos="right", color="series2", size="scriptsize", gap=5)
         else:
             c.label(ax(900, -0.85), "0.1", pos="above", color="series3", size="scriptsize", gap=8)
-            c.label(ax(600, -1.68), "0.02", pos="below", color="series1", size="scriptsize", gap=8)
+            c.label(ax(520, -1.95), "0.02", pos="above", color="series1", size="scriptsize", gap=2)

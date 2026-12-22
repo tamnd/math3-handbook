@@ -103,7 +103,7 @@ This is a weighted mean of numbers that are at least $\lvert \delta \rvert$, and
 The set $X$ is a part of the bands. So $\lvert \delta \rvert$ is a lower bound for the smallest error on the whole bands, and the largest error of $p$ on the whole bands is an upper bound. With 40 grid points for each coefficient the two bounds differ very little.
 
 ::: example ex:fltr-equiripple (33 and 67 taps)
-For the bands of @ex:fltr-kaiser and 33 taps we have $K = 16$ and $r = 17$. After 6 steps the level is $0.02128$, which is $-33.44$ dB. The error has 18 alternating extrema (@fig:fltr-equiripple). Four of them are the ends of the bands.
+For the bands of @ex:fltr-kaiser and 33 taps we have $K = 16$ and $r = 17$. After a few steps the level is $0.02128$, which is $-33.44$ dB. The error has 18 alternating extrema (@fig:fltr-equiripple). Four of them are the ends of the bands.
 
 The bands lie symmetrically about $\frac{\pi}{2}$. So with $p(x)$ also $1 - p(-x)$ is a best polynomial, and uniqueness gives $p(x) + p(-x) = 1$. All even powers of $p$ except the constant $\frac12$ vanish, and so does the coefficient $a_{16}$. The two end taps are $0$, and 31 taps do the same.
 
