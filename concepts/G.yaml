@@ -8983,3 +8983,63 @@
   home: G13/04-fibre-products/08-fpr-geometric
   prerequisites: [base-change-of-scheme, irreducible-space]
   mathlib: AlgebraicGeometry.GeometricallyIrreducible
+- id: derivative-of-exp
+  term:
+    en: derivative of the exponential map
+    vi: đạo hàm của ánh xạ mũ
+  forms:
+    en: [derivatives of the exponential map, derivative of exp]
+    vi: [đạo hàm của exp]
+  home: G12/02-exponential-map/03-gexp-derivative
+  prerequisites: [lie-exponential-map, adjoint-representation]
+  mathlib: none
+- id: bch-formula
+  term:
+    en: Baker-Campbell-Hausdorff formula
+    vi: công thức Baker-Campbell-Hausdorff
+  forms:
+    en: [Campbell-Hausdorff formula, Baker-Campbell-Hausdorff series]
+    vi: [chuỗi Baker-Campbell-Hausdorff]
+  home: G12/02-exponential-map/04-gexp-bch
+  prerequisites: [derivative-of-exp, lie-algebra]
+  mathlib: none
+- id: locally-isomorphic-groups
+  term:
+    en: locally isomorphic groups
+    vi: các nhóm đẳng cấu địa phương
+  forms:
+    en: [locally isomorphic group, locally isomorphic Lie groups]
+    vi: [nhóm đẳng cấu địa phương]
+  home: G12/02-exponential-map/04-gexp-bch
+  prerequisites: [lie-group, lie-group-homomorphism]
+  mathlib: none
+- id: exponential-coordinates
+  term:
+    en: coordinates of the first kind
+    vi: tọa độ loại một
+  forms:
+    en: [exponential coordinates, canonical coordinates of the first kind]
+    vi: [tọa độ mũ]
+  home: G12/02-exponential-map/05-gexp-coordinates
+  prerequisites: [lie-exponential-map]
+  mathlib: none
+- id: coordinates-second-kind
+  term:
+    en: coordinates of the second kind
+    vi: tọa độ loại hai
+  forms:
+    en: [canonical coordinates of the second kind]
+    vi: [tọa độ chính tắc loại hai]
+  home: G12/02-exponential-map/05-gexp-coordinates
+  prerequisites: [lie-exponential-map, exponential-coordinates]
+  mathlib: none
+- id: no-small-subgroups
+  term:
+    en: group with no small subgroups
+    vi: nhóm không có nhóm con nhỏ
+  forms:
+    en: [groups with no small subgroups, no small subgroups]
+    vi: [các nhóm không có nhóm con nhỏ]
+  home: G12/02-exponential-map/07-gexp-small
+  prerequisites: [topological-group]
+  mathlib: none

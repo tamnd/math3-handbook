@@ -941,6 +941,8 @@ symbols:
         meaning: the fold of row i in k-fold cross-validation, as kappa(i)
       - scope: G13
         meaning: the residue field of the local ring at a point x
+      - scope: G12/02-exponential-map
+        meaning: 'the power series of (z/2) coth(z/2), also at a linear map'
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -1453,6 +1455,8 @@ symbols:
     local:
       - scope: T3/02-zeta-critical-strip
         meaning: the natural logarithm; for a complex z outside the negative axis its principal value
+      - scope: G12/02-exponential-map
+        meaning: 'the inverse of the exponential map near the identity element, and the matching power series'
   - latex: '\mathrm{dB}'
     meaning: decibel, the unit of a sound level, 10 log of a ratio of intensities
     concept: decibel
@@ -2240,6 +2244,8 @@ symbols:
         scope: P2/06-hypothesis-tests
       - scope: D4/04-random-graphs
         meaning: the fraction of the vertices in the giant component of G(n, c/n), the root in (0, 1) of 1 - beta = exp(-c beta), as beta(c)
+      - scope: G12/02-exponential-map
+        meaning: 'the power series of (1 - e^(-z))/z, also at a linear map'
   - latex: '\operatorname{odd}(.)'
     meaning: the number of components of H with an odd number of vertices
     concept: perfect-matching
@@ -2462,6 +2468,8 @@ symbols:
     local:
       - scope: G4/12-lie-groups
         meaning: the exponential map of a Lie group, from its Lie algebra to the group
+      - scope: G12/02-exponential-map
+        meaning: 'the exponential map of a Lie group, from its Lie algebra to the group; e^A is used for matrices and linear maps'
   - latex: '\ln .'
     meaning: the natural logarithm, the inverse of exp
     concept: natural-logarithm
@@ -3065,6 +3073,8 @@ symbols:
         meaning: the convolution of two functions on a locally compact abelian group G, the integral of f(x - y) g(y) dy over G for a Haar measure
       - scope: C6/01-lti-systems
         meaning: 'the convolution of two sequences, the sum of x[k] h[n-k] over k'
+      - scope: G12/02-exponential-map
+        meaning: 'the element X * Y of a Lie algebra with exp(X * Y) = exp X exp Y, given by the series of Baker, Campbell and Hausdorff'
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
     concept: covariance
@@ -3113,6 +3123,8 @@ symbols:
         scope: P3/11-martingale-convergence
       - scope: P4/08-branching-processes
         meaning: the size of generation n of a branching process
+      - scope: G12/02-exponential-map
+        meaning: 'the part of degree n of the series X * Y'
   # P1 Probability, Chapter 12
   - latex: 'P(.)'
     meaning: the transition probability P(i, j) of a Markov chain, the probability of a step from state i to state j
@@ -3326,6 +3338,8 @@ symbols:
         meaning: the length of an element w of the Weyl group, the smallest number of simple reflections with the product w
       - scope: A7/09-hilbert-samuel
         meaning: the length of a module M, the length of a composition series
+      - scope: G12/02-exponential-map
+        meaning: 'the power series of log w/(w - 1) in powers of w - 1, also at a linear map'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -12675,3 +12689,7 @@ symbols:
     meaning: the two affine functions that enclose the boundary values at a boundary point
     concept: bounded-slope-condition
     volume: N11
+  # G12 Lie Groups, Chapter 2
+  - latex: 'g^{-1} g'''
+    meaning: 'the left velocity of a smooth curve g(t) in a Lie group, the velocity moved to the identity by a left translation'
+    volume: G12
