@@ -35,7 +35,7 @@ Let $A$ be an integrally closed domain with field of fractions $K$, let $L$ be a
 :::
 
 ::: proof
-Let $f \in A[x]$ be monic with $f(b) = 0$. So $b$ is algebraic over $K$, and $m_b$ divides $f$ in $K[x]$ by @def:fext-minimal-polynomial. In a splitting field $M$ of $m_b$ over $L$, write $m_b = (x - b_1) \cdots (x - b_r)$. Each $b_j$ is a root of $f$, so it is integral over $A$. The coefficients of $m_b$ are, up to sign, the elementary symmetric polynomials in $b_1, \dots, b_r$. By part 3 of @prop:intx-tower they are integral over $A$. They lie in $K$, so they lie in $A$.
+Let $f \in A[x]$ be monic with $f(b) = 0$. So $b$ is algebraic over $K$, and $m_b$ divides $f$ in $K[x]$ by A5, @def:fext-minimal-polynomial. In a splitting field $M$ of $m_b$ over $L$, write $m_b = (x - b_1) \cdots (x - b_r)$. Each $b_j$ is a root of $f$, so it is integral over $A$. The coefficients of $m_b$ are, up to sign, the elementary symmetric polynomials in $b_1, \dots, b_r$. By part 3 of @prop:intx-tower they are integral over $A$. They lie in $K$, so they lie in $A$.
 :::
 
 ## Quadratic fields
@@ -69,7 +69,12 @@ The proof turns into a test: $x$ is integral exactly when its trace and its norm
 ::: algorithm alg:intx-quadratic (Is $(a + b\sqrt d)/c$ integral over $\mathbb{Z}$?)
 Input: integers $a, b, c, d$ with $c > 0$ and $d$ not a square. Output: the trace $t$ and the norm $n$ of $x = (a + b\sqrt d)/c$, and whether $x$ is integral over $\mathbb{Z}$.
 
-@@REGION:quadratic@@
+```go file=examples/A7/integral/integral.go region=quadratic
+t = Trace(x) // the sum of x and its conjugate
+n = Norm(x)  // the product of x and its conjugate
+// x is a root of the monic X^2 - tX + n, and x is integral exactly when t and n are integers
+return t, n, t.IsInt() && n.IsInt()
+```
 :::
 
 The tests in `examples/A7/integral` find $t = n = 1$ for $\omega$, the norm $\tfrac34$ for $\sqrt{-3}/2$, and the norm $\tfrac32$ for $(1 + \sqrt{-5})/2$. They also run the test on every $(a + b\sqrt d)/c$ with $c \le 6$ and $\lvert a \rvert, \lvert b \rvert \le 12$, for fifteen values of $d$, and compare the answer with @eq:intx-quadratic.

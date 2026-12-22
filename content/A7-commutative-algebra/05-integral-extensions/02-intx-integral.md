@@ -37,12 +37,12 @@ as a map $M \to M$.
 :::
 
 ::: proof
-Since $\varphi(m_i) \in IM$, we can write $\varphi(m_i) = \sum_j p_{ij} m_j$ with $p_{ij} \in I$. Let $x$ act on $M$ as $\varphi$. Since $\varphi$ is $A$-linear, this makes $M$ a module over the commutative ring $A[x]$. Let $P = (p_{ij})$ and $Q = x I_n - P$, an $n \times n$ matrix over $A[x]$. The relations say that $\sum_j Q_{ij} m_j = 0$ for each $i$. By @prop:talg-adjugate, $\operatorname{adj}(Q) Q = \det(Q) I_n$, so for each $k$
+Since $\varphi(m_i) \in IM$, we can write $\varphi(m_i) = \sum_j p_{ij} m_j$ with $p_{ij} \in I$. Let $x$ act on $M$ as $\varphi$. Since $\varphi$ is $A$-linear, this makes $M$ a module over the commutative ring $A[x]$. Let $P = (p_{ij})$ and $Q = x I_n - P$, an $n \times n$ matrix over $A[x]$. The relations say that $\sum_j Q_{ij} m_j = 0$ for each $i$. By A6, @prop:talg-adjugate, $\operatorname{adj}(Q) Q = \det(Q) I_n$, so for each $k$
 $$ \det(Q)\, m_k = \sum_i \operatorname{adj}(Q)_{ki} \sum_j Q_{ij} m_j = 0 . $$
 So $\det(Q)$ acts as zero on $M$. Expanding the determinant gives $\det(Q) = x^n + a_1 x^{n-1} + \dots + a_n$, where $a_k$ is a sum of products of $k$ entries of $P$. Each such product lies in $I$. Replacing $x$ by $\varphi$ gives @eq:intx-determinant-trick.
 :::
 
-The polynomial $\det(xI_n - P)$ is the characteristic polynomial of $P$. When $M = A^n$ is free with basis $m_1, \dots, m_n$, the lemma for $I = A$ is the Cayley-Hamilton theorem @thm:talg-cayley-hamilton for the transpose of $P$, and the proof is the adjugate argument behind it. The point of the lemma is that $M$ need not be free (@fig:intx-determinant-trick).
+The polynomial $\det(xI_n - P)$ is the characteristic polynomial of $P$. When $M = A^n$ is free with basis $m_1, \dots, m_n$, the lemma for $I = A$ is the Cayley-Hamilton theorem (A6, @thm:talg-cayley-hamilton) for the transpose of $P$, and the proof is the adjugate argument behind it. The point of the lemma is that $M$ need not be free (@fig:intx-determinant-trick).
 
 ::: figure fig:intx-determinant-trick {fig=a7-intx-determinant-trick width=0.9}
 The determinant trick. The generators $m_1, \dots, m_n$ of $M$ satisfy the matrix equation $(\varphi I_n - P)\,\mathbf{m} = 0$. The adjugate of $\varphi I_n - P$ multiplies it to $\det(\varphi I_n - P)\,\mathbf{m} = 0$, so the characteristic polynomial of $P$, evaluated at $\varphi$, kills $M$.
@@ -91,7 +91,7 @@ Let $A \subseteq B \subseteq C$ be rings.
 4. Let $c \in C$, with $c^n + b_1 c^{n-1} + \dots + b_n = 0$ and $b_i \in B$. By part 2, $B' = A[b_1, \dots, b_n]$ is a finite $A$-module. The element $c$ is integral over $B'$, so $B'[c]$ is a finite $B'$-module and, as in part 2, a finite $A$-module. Part 3 of @thm:intx-integral-criteria shows that $c$ is integral over $A$.
 :::
 
-Parts 1 and 2 together say that an algebra of finite type is finite exactly when it is integral. For $A = \mathbb{Z}$ and $B = \mathbb{C}$, part 3 says that the algebraic integers of A8 form a ring, and @sec:intx-link-a8 returns to this.
+Parts 1 and 2 together say that an algebra of finite type is finite exactly when it is integral. For $A = \mathbb{Z}$ and $B = \mathbb{C}$, part 3 says that the complex numbers integral over $\mathbb{Z}$ form a ring. The last section of this chapter returns to this.
 
 ::: check chk:intx-integral
 1. Run the determinant trick for multiplication by $i$ on $\mathbb{Z}[i]$, with the generators $1, i$.
