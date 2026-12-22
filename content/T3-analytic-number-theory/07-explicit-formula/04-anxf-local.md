@@ -43,9 +43,7 @@ $$ \frac{\zeta'}{\zeta}(s) = \log 2\pi + \frac\pi2 \cot \frac{\pi s}{2} - \frac{
 Here $\operatorname{Re}(1 - s) \ge 2$, so the last term is bounded, and the term with $\Gamma$ is $O(\log 2|s|)$. The cotangent is bounded, because $s$ has a distance of at least $\frac12$ from every even integer.
 :::
 
-The first part is a statement about a good choice of $T_1$, and it says nothing about a given $T$. If $T$ is very near to the height of a zero, then $\frac{\zeta'}{\zeta}$ is large on the segment. The next section shows that the step from $T_1$ back to $T$ costs little.
-
-The same results hold for characters, and the constants do not depend on $q$.
+The next section shows that the step from a good height $T_1$ back to $T$ costs little. For characters the same results hold with constants that do not depend on $q$.
 
 ::: remark rem:anxf-local-l (The same for characters)
 Let $\chi$ be a primitive character modulo $q > 1$ with the parity $a$, and let $\mathcal{L} = \log(q(|t| + 2))$ as in @eq:anch-script-l. For the nontrivial zeros of $L(s, \chi)$ and every real $t$

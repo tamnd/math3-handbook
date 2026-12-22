@@ -1,0 +1,12 @@
+key: lagariasodlyzko1987
+type: article
+authors: [Jeffrey C. Lagarias, Andrew M. Odlyzko]
+title: "Computing π(x): An analytic method"
+journal: Journal of Algorithms
+volume: 8
+number: 2
+year: 1987
+pages: 173-191
+doi: 10.1016/0196-6774(87)90037-X
+open: false
+note: Computes π(x) with integrals of the zeta function in a time of about the square root of x.

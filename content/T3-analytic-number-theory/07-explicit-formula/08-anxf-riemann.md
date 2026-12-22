@@ -2,7 +2,7 @@
 title: What the Riemann hypothesis gives
 ---
 
-If all zeros have $\beta_\rho = \frac12$, then every wave has the size $\frac{\sqrt x}{|\rho|}$. This is the smallest size that the symmetry $\rho \mapsto 1 - \rho$ allows. The [[riemann-hypothesis|Riemann hypothesis]] is not proved. But we can prove what it is worth: it is the same as a statement about primes.
+If all zeros have $\beta_\rho = \frac12$, then every wave has the size $\frac{\sqrt x}{|\rho|}$. The [[riemann-hypothesis|Riemann hypothesis]] is not proved. But we can prove what it is worth: it is the same as a statement about primes.
 
 ::: theorem thm:anxf-rh-error (The Riemann hypothesis and the error term)
 The following statements are equivalent.
@@ -22,7 +22,7 @@ $$ - \frac{\zeta'(s)}{s \, \zeta(s)} - \frac{1}{s - 1} = \int_1^\infty \big( \ps
 By 3 the integral converges absolutely and uniformly on $\sigma \ge \frac12 + 2\varepsilon$ for each $\varepsilon > 0$. So the right side is holomorphic for $\sigma > \frac12$ (@prop:cif-integral-holomorphic). By @thm:cif-identity the left side has no pole there. But it has a pole at every zero of $\zeta(s)$. So $\zeta(s)$ has no zero with $\sigma > \frac12$, and by symmetry none with $0 < \sigma < \frac12$.
 :::
 
-Under the hypothesis one can also give constants. Schoenfeld proved that it implies $|\psi(x) - x| < \frac{1}{8\pi} \sqrt x \log^2 x$ for $x \ge 73.2$ [@schoenfeld1976]. At $x = 10^6$ this bound is $7594$, and the true error is $413$.
+Under the hypothesis one can also give constants. Schoenfeld proved that it implies $|\psi(x) - x| \le \frac{1}{8\pi} \sqrt x \log^2 x$ for $x \ge 73.2$ [@schoenfeld1976]. At $x = 10^6$ this bound is $7594$, and the true error is $413$.
 
 ## The error is not smaller
 
@@ -56,7 +56,7 @@ For the number of primes there is a second effect. The sum $\psi(x)$ also counts
 
 ## Progressions
 
-Under the [[generalized-riemann-hypothesis|generalized Riemann hypothesis]] the primes are also well distributed in progressions, for all $q$ at once.
+Under the generalized Riemann hypothesis the primes are also well distributed in progressions, for all $q$ at once.
 
 ::: corollary cor:anxf-grh-progressions (Primes in progressions under the generalized hypothesis)
 Suppose that the generalized Riemann hypothesis holds (@def:anzr-grh). Then with an absolute constant, for $x \ge 2$, $1 \le q \le x$ and $\gcd(a, q) = 1$,

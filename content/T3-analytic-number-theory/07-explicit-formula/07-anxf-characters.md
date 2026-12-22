@@ -7,7 +7,7 @@ For the primes in a progression we need the sums $\psi(x, \chi) = \sum_{n \le x}
 - *The character is not primitive.* Then it is induced by a primitive character $\chi^*$, and $\psi(x, \chi)$ and $\psi(x, \chi^*)$ differ only in the powers of the primes $p$ that divide $q$. A prime $p$ has at most $\frac{\log x}{\log p}$ powers up to $x$, each with the weight $\log p$. There are $O(\log q)$ such primes, so
 $$ |\psi(x, \chi) - \psi(x, \chi^*)| \le \sum_{p \mid q} \log x = O(\log q \log x) . $$ {#eq:anxf-imprimitive}
 - *The point $0$.* An even primitive character has $L(0, \chi) = 0$. So the function $\frac{L'}{L}(s, \chi) \frac{x^s}{s}$ has a double pole at $0$.
-- *A zero near $0$.* If $\beta_1$ is an exceptional zero (@def:anzr-exceptional), then $1 - \beta_1$ is also a zero, very near to $0$. The term $\frac{x^\rho}{\rho}$ is then very large, and something must cancel it.
+- *A zero near $0$.* If $\beta_1$ is an exceptional zero (@def:anzr-exceptional), then $1 - \beta_1$ is also a zero, close to $0$. The term $\frac{x^\rho}{\rho}$ is then large, and something must cancel it.
 
 In this section the nontrivial zeros of $L(s, \chi)$ are those of the primitive character $\chi^*$. They have $0 < \beta_\rho < 1$.
 

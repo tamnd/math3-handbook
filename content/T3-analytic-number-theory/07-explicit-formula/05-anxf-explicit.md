@@ -60,7 +60,7 @@ The number $97$ is a prime, and there the formula gives the middle of the jump, 
 
 ## Near a jump
 
-Every partial sum is a continuous function of $x$, and the limit has jumps. So the convergence cannot be uniform near a prime power. In @fig:anxf-gibbs the partial sums overshoot near $x = 23$. The zone becomes narrower like $\frac xT$, but the overshoot does not disappear. The kernel in @fig:anxf-perron-kernel has the same behavior. On an interval $[x_1, x_2]$ with $x_1 \ge 2$ that contains no prime power, the convergence is uniform by @eq:anxf-truncated.
+Every partial sum is a continuous function of $x$, and the limit has jumps. So the convergence cannot be uniform near a prime power. In @fig:anxf-gibbs the partial sums overshoot near $x = 23$. The zone becomes narrower like $\frac xT$, but the overshoot does not disappear. On an interval $[x_1, x_2]$ with $x_1 \ge 2$ that contains no prime power, the convergence is uniform by @eq:anxf-truncated.
 
 ::: figure fig:anxf-gibbs {fig=t3-anxf-gibbs width=0.95}
 The right side of @eq:anxf-explicit near the prime $23$ with $30$ pairs (dotted), $100$ pairs (dashed) and $300$ pairs (solid). The thin black line is $\psi(x)$. All curves pass near the middle of the jump, marked by a dot.

@@ -51,7 +51,7 @@ where $M(x) = \sum_{n \le x} \mu(n)$. The constant $c$ and the constants in the 
 $$ \int_2^x \frac{E(t)}{t \log^2 t} \, dt \le \frac{\sqrt x \, e^{-c \sqrt{\log x}}}{\log^2 2} \int_2^x \frac{dt}{\sqrt t} = O\big( x e^{-c \sqrt{\log x}} \big) . $$
 The term $\frac{E(x) + \sqrt x}{\log x}$ is also $O(E(x))$.
 
-*The function $M$.* The Dirichlet series of $\mu(n)$ is $\frac{1}{\zeta(s)}$. Its poles are the zeros of $\zeta(s)$, but we do not know the residues, since $\zeta'(\rho)$ can be very small. So we do not cross the zeros. We use Perron's formula and move the integral only to the left edge of the zero-free region, where @prop:anzr-bounds bounds $\frac{1}{\zeta(s)}$. There is no pole at $s = 1$, so there is no main term. The details are @exr:anxf-mobius-error.
+*The function $M$.* The Dirichlet series of $\mu(n)$ is $\frac{1}{\zeta(s)}$. Its poles are the zeros of $\zeta(s)$, but we do not know the residues, since $\zeta'(\rho)$ can be small. So we do not cross the zeros. We use Perron's formula and move the integral only to the left edge of the zero-free region, where @prop:anzr-bounds bounds $\frac{1}{\zeta(s)}$. There is no pole at $s = 1$, so there is no main term. The details are @exr:anxf-mobius-error.
 :::
 
 With $c_0 = \frac{1}{4100}$ from Chapter 6 the constant $c$ is about $0.011$. For $x = 10^6$ the factor $e^{-c \sqrt{\log x}}$ is then $0.96$, which says nothing. The theorem is about the shape of the error for $x \to \infty$. In the end the error is smaller than $\frac{x}{\log^A x}$ for every $A$. The proof in Chapter 3 gives no error term at all.

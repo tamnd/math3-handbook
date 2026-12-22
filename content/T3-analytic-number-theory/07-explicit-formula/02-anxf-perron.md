@@ -14,7 +14,7 @@ The rows tend to $0, 0, \frac12, 1, 1$, and the convergence is slower near $y = 
 $$ \delta(y) = 0 \ \text{ for } 0 < y < 1 , \qquad \delta(1) = \tfrac12 , \qquad \delta(y) = 1 \ \text{ for } y > 1 . $$ {#eq:anxf-step}
 
 ::: figure fig:anxf-perron-kernel {fig=t3-anxf-perron-kernel width=0.95}
-The integral $I(y, T)$ of @eq:anxf-kernel with $b = 1$ against $\log y$ for $T = 5$ (dotted), $T = 20$ (dashed) and $T = 80$ (solid). The gray line is the step $\delta(y)$. The scale of the waves is about $\frac1T$, and their height near the jump does not go to $0$.
+The integral $I(y, T)$ of @eq:anxf-kernel with $b = 1$ against $\log y$ for $T = 5$ (dotted), $T = 20$ (dashed) and $T = 80$ (solid). The gray line is the step $\delta(y)$. The waves become shorter, but near the jump not lower.
 :::
 
 ::: lemma lem:anxf-perron-kernel (The kernel of Perron's formula)
@@ -36,7 +36,7 @@ The two sides together give the claim. For $0 < y < 1$ we take a rectangle to th
 :::
 
 ::: pitfall pit:anxf-principal-value (The integral over the whole line)
-The integral of $\frac{y^s}{s}$ over the line $\sigma = b$ does not converge absolutely, because $\int \frac{dt}{|b + it|}$ diverges. For $y = 1$ even the two halves of the line diverge: the imaginary part of $\frac{1}{b + it}$ is $\frac{-t}{b^2 + t^2}$. The integral has a value only as the limit over the symmetric segments from $b - iT$ to $b + iT$. In this chapter $\int_{b - i\infty}^{b + i\infty}$ means this limit.
+The integral of $\frac{y^s}{s}$ over the line $\sigma = b$ does not converge absolutely, because $\int \frac{dt}{|b + it|}$ diverges. The integral has a value only as the limit over the symmetric segments from $b - iT$ to $b + iT$. In this chapter $\int_{b - i\infty}^{b + i\infty}$ means this limit.
 :::
 
 ## The formula with an error
@@ -89,8 +89,6 @@ $$ \sum_{n = 1}^\infty a_n w(n) = \frac{1}{2\pi i} \int_{c - i\infty}^{c + i\inf
 :::
 
 ::: proof
-We use only the kernel $I(y, T)$, and no theorem on Fourier integrals.
-
 *Part 1.* The integral over $[A, B]$ of a function that is continuous in $(u, s)$ and entire in $s$ is entire (@prop:cif-integral-holomorphic). The function $w$ and its derivatives are $0$ at $A$ and $B$. Two integrations by parts give
 $$ s \, W(s) = - \int_A^B w'(u) \, u^s \, du , \qquad s (s + 1) \, W(s) = \int_A^B w''(u) \, u^{s + 1} \, du . $$ {#eq:anxf-mellin-parts}
 
@@ -103,7 +101,7 @@ Let $T \to \infty$. Outside a small interval $|v - u| < \varepsilon$ the kernel 
 *Part 3.* The sum on the left is finite. Put @eq:anxf-mellin-inversion with $u = n$ into it. On the line $\sigma = c$ the partial sums of $F(s)$ converge uniformly to $F(s)$, and $\int |W(c + it)| \, dt < \infty$. So the sum and the integral can be exchanged.
 :::
 
-The function $W(s)$ is the *Mellin transform* of $w$, and @eq:anxf-mellin-inversion is the formula of **Mellin inversion**. For the jump $w(u) = 1$ on $(0, x]$ the transform is $\frac{x^s}{s}$. It falls only like $\frac{1}{|s|}$, and for a weight of class $C^2$ we get $\frac{1}{|s|^2}$. This is the whole difference between a series that converges absolutely and one that does not.
+The function $W(s)$ is the *Mellin transform* of $w$, and @eq:anxf-mellin-inversion is the formula of **Mellin inversion**. For the jump $w(u) = 1$ on $(0, x]$ the transform is $\frac{x^s}{s}$. It falls only like $\frac{1}{|s|}$, and for a weight of class $C^2$ we get $\frac{1}{|s|^2}$.
 
 ::: check chk:anxf-perron
 1. Use @lem:anxf-perron-kernel to bound $|I(2, 80) - 1|$ for $b = 1$. Compare with the table.

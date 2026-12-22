@@ -74,7 +74,7 @@ $$ \sum_k \log \frac{R}{|z_k - 2|} \le \log (C T^C) - \log 0.35 . $$
 The zeros that we count lie in $[\frac12, 2]$, at a distance of at most $\frac32$ from $2$. Each of them gives at least $\log \frac{13}{12}$. So $m = O(\log T)$.
 :::
 
-Together with the theorem we get $N(T) = \frac{T}{2\pi} \log \frac{T}{2\pi e} + O(\log T)$ for $T \ge 2$. Near the height $T$ the zeros have the density $\frac{1}{2\pi} \log \frac{T}{2\pi}$ for each unit of length. At $T = 1000$ this is $0.81$.
+Together with the theorem we get $N(T) = \frac{T}{2\pi} \log \frac{T}{2\pi e} + O(\log T)$ for $T \ge 2$. Near the height $T$ the zeros have the density $\frac{1}{2\pi} \log \frac{T}{2\pi}$ for each unit of length.
 
 ## The zeros of an L-function
 
@@ -102,8 +102,6 @@ For a real character the zeros are symmetric, so there are $\frac12 N(T, \chi)$ 
 | $\chi_{-4}$ | $100$ | $100$ | $100.38$ |
 | $\chi_{-3}$ | $30$ | $16$ | $15.87$ |
 | $\chi_{-3}$ | $100$ | $92$ | $91.22$ |
-
-A larger modulus has more zeros at the same height.
 
 ::: check chk:anxf-counting
 1. The smooth part at $T = 30$ is $3.5647$, and $N(30) = 3$. Find $S(30)$ from part 2 of the theorem, without the error term.

@@ -42,11 +42,11 @@ The true value is $\psi(20.5) = \log 232\,792\,560 = 19.2657$. The first wave re
 
 ## The question
 
-The curves in @fig:anxf-opening are the function @eq:anxf-smooth-part minus the first 10 and 50 waves. They follow all jumps of $\psi(x)$, up to a certain sharpness. A sum of ten continuous functions cannot jump, but it becomes steep near the primes.
+The curves in @fig:anxf-opening are the function @eq:anxf-smooth-part minus the first 10 and 50 waves. They follow all jumps of $\psi(x)$, up to a certain sharpness.
 
 Where do the waves come from? Chapter 1 has the bridge: $\sum \Lambda(n) n^{-s} = -\frac{\zeta'}{\zeta}(s)$. A zero $\rho$ of $\zeta(s)$ is a pole of the right side. If we can write $\psi(x)$ as an integral of $-\frac{\zeta'}{\zeta}(s)$, then the residue theorem turns each pole into a term. The pole at $s = 1$ gives the main term $x$, and the zeros give the waves.
 
-This plan has three parts. Section 7.2 finds the integral. Sections 7.3 and 7.4 count the zeros and find paths that pass between them. Section 7.5 moves the integral. The rest of the chapter uses the result.
+Section 7.2 finds the integral, Sections 7.3 and 7.4 find paths between the zeros, and Section 7.5 moves the integral.
 
 ::: check chk:anxf-opening
 1. What are the period in $\log x$ and the amplitude of the wave of a zero with $\gamma_\rho = 100$?
