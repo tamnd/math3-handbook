@@ -40,7 +40,7 @@ This is **Synge's theorem**.
 
 *The fixed vector.* Let $P$ be the parallel transport around $\gamma$. It fixes $\gamma'(0)$. Let $Q$ be its restriction to $\gamma'(0)^\perp$, which has the dimension $n - 1$. In case 1 $\det P = 1$, and in case 2 $\det P = -1$. So in both cases
 $$ \det Q = \det P = (-1)^n . $$ {#eq:svar-parity}
-Suppose that $1$ is not an eigenvalue of the orthogonal map $Q$. Its other eigenvalues are $-1$ and pairs $e^{\pm i\theta}$ with the product $1$. So the number of eigenvalues $-1$ has the parity of $n - 1$, and $\det Q = (-1)^{n-1}$, against @eq:svar-parity. Hence there is a unit vector $e \perp \gamma'(0)$ with $Qe = e$. The parallel field $E$ with $E(0) = e$ closes. By @lem:svar-synge there is a shorter loop in $\mathcal{C}$. This is a contradiction.
+Suppose that $1$ is not an eigenvalue of the orthogonal map $Q$. Then its eigenvalues are $-1$ and pairs $e^{\pm i\theta}$ with the product $1$. So the number of eigenvalues $-1$ has the parity of $n - 1$, and $\det Q = (-1)^{n-1}$, against @eq:svar-parity. Hence there is a unit vector $e \perp \gamma'(0)$ with $Qe = e$. The parallel field $E$ with $E(0) = e$ closes. By @lem:svar-synge there is a shorter loop in $\mathcal{C}$. This is a contradiction.
 :::
 
 ::: corollary cor:svar-even (Even dimension)

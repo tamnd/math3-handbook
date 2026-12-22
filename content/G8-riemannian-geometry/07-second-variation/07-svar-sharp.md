@@ -28,7 +28,7 @@ For an Einstein metric with $\operatorname{Ric} = \lambda g$ the bound is $\pi \
 The bound $\pi/\sqrt{k}$ of @thm:svar-bonnet-myers (open circles) and the diameter (full circles) of five spaces.
 :::
 
-For $S^m \times S^m$ the ratio of diameter and bound is $\sqrt{\frac{2m - 2}{2m - 1}}$. It goes to $1$ for $m \to \infty$, but it is never $1$. Cheng proved that equality holds only for the sphere: if $M$ is complete and connected with $\operatorname{Ric} \ge (n-1)k > 0$ and $\operatorname{diam} M = \pi/\sqrt{k}$, then $M$ is isometric to the sphere of radius $1/\sqrt{k}$ [@cheng1975]. The planned volume G41 gives the proof. For quotients of the sphere see @exr:svar-quotients.
+For $S^m \times S^m$ with $m \ge 2$ the ratio of diameter and bound is $\sqrt{\frac{2m - 2}{2m - 1}}$. It goes to $1$ for $m \to \infty$, but it is never $1$. Cheng proved that equality holds only for the sphere: if $M$ is complete and connected with $\operatorname{Ric} \ge (n-1)k > 0$ and $\operatorname{diam} M = \pi/\sqrt{k}$, then $M$ is isometric to the sphere of radius $1/\sqrt{k}$ [@cheng1975]. The planned volume G41 gives the proof. For quotients of the sphere see @exr:svar-quotients.
 
 ## Compact Lie groups
 
