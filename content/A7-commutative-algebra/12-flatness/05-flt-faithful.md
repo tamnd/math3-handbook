@@ -12,7 +12,7 @@ The map $\operatorname{Spec}\mathbb{Q} \to \operatorname{Spec}\mathbb{Z}$. The o
 
 Let $\varphi : A \to B$ be a ring map, $X$ a $B$-module and $M$ an $A$-module. Then
 $$ X \otimes_B (B \otimes_A M) \cong X \otimes_A M, \qquad x \otimes (b \otimes m) \mapsto xb \otimes m , $$ {#eq:flt-cancel}
-with inverse $x \otimes m \mapsto x \otimes (1 \otimes m)$. In the same way $(N \otimes_A B) \otimes_B X \cong N \otimes_A X$ for an $A$-module $N$. Both isomorphisms are compatible with maps of $X$, $M$ and $N$.
+with inverse $x \otimes m \mapsto x \otimes (1 \otimes m)$. In the same way $(N \otimes_A B) \otimes_B X \cong N \otimes_A X$ for an $A$-module $N$. Both isomorphisms are compatible with maps of $X$, $M$ and $N$. A homomorphism $\varphi : A \to B$ of local rings is local when $\varphi(\mathfrak{m}_A) \subseteq \mathfrak{m}_B$, as in @sec:kpit-fibres.
 
 ::: proposition prop:flt-base-change (Flatness and change of rings)
 Let $\varphi : A \to B$ be a ring map.
@@ -76,7 +76,11 @@ Parts 1 and 2 are equivalent by @prop:flt-faithful-module.
 A flat local homomorphism $A \to B$ of local rings is faithfully flat, so $\operatorname{Spec} B \to \operatorname{Spec} A$ is surjective.
 :::
 
-The proof is @exr:flt-local-faithful. The corollary will give going down.
+::: proof
+Let $\mathfrak{m}$ and $\mathfrak{n}$ be the maximal ideals. Then $\mathfrak{m}B \subseteq \mathfrak{n} \neq B$, and $\mathfrak{m}$ is the only maximal ideal of $A$. So part 2 of @thm:flt-faithful holds.
+:::
+
+The corollary will give going down. Its converse is in @exr:flt-local-faithful.
 
 ::: example ex:flt-faithful (Maps from the integers)
 1. $\mathbb{Z} \to \mathbb{Q}$ is flat, and $p\mathbb{Q} = \mathbb{Q}$ for every prime $p$. So it is not faithfully flat, as @fig:flt-faithful shows.
@@ -87,7 +91,7 @@ The proof is @exr:flt-local-faithful. The corollary will give going down.
 
 A faithfully flat map loses nothing. If $\varphi : A \to B$ is faithfully flat and $N$ is an $A$-module, then $N \to N \otimes_A B$, $n \mapsto n \otimes 1$, is injective. By @prop:flt-faithful-module it is enough to see this after tensoring with $B$. The map $n \otimes b \mapsto n \otimes 1 \otimes b$ has the left inverse $n \otimes c \otimes b \mapsto n \otimes cb$, so it is injective. For $N = A/I$ this says
 $$ \varphi^{-1}(IB) = I \quad \text{for every ideal } I \text{ of } A . $$ {#eq:flt-contract}
-In particular $\varphi$ is injective, and a linear system over $A$ that has a solution in $B$ has one in $A$. For one equation $a_1 x_1 + \dots + a_n x_n = c$ this is @eq:flt-contract with $I = (a_1, \dots, a_n)$.
+In particular $\varphi$ is injective. Moreover, a linear system $Px = c$ over $A$ that has a solution in $B$ has one in $A$. For an $m \times n$ matrix $P$ take $N = A^m/PA^n$. The class of $c$ becomes $0$ in $N \otimes_A B = B^m/PB^n$, so it is $0$ in $N$.
 
 ::: check chk:flt-faithful
 1. Is $\mathbb{Z} \to \mathbb{Z}_{(2)}$ faithfully flat? Which primes does it miss?

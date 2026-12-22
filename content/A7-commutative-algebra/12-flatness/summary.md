@@ -21,3 +21,4 @@ title: Summary
 | $\operatorname{Fitt}_j(M)$ | the $j$-th Fitting ideal of $M$, with $\operatorname{Fitt}_{-1}(M) = 0$ | @sec:flt-local |
 | $k(\mathfrak{p})$ | the residue field at $\mathfrak{p}$ | @sec:flt-local |
 | $\hat{A}$ | the $I$-adic completion of a ring $A$ | @sec:flt-completion |
+| $P_{\mathfrak{p}}$ | the Hilbert polynomial of the fibre over a prime $\mathfrak{p}$ | @sec:flt-families |

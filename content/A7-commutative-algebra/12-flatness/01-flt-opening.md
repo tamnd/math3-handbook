@@ -12,7 +12,7 @@ Localizations $A \to S^{-1}A$ are flat (A6, @prop:injf-localization-exact). So i
 
 ## A family that is flat
 
-Let $A = k[t]$ and $B = k[x, y, t]/(xy - t)$. The fibre over the point $(t - c)$, with $c \in k$, is the ring $B \otimes_A A/(t - c) = k[x, y]/(xy - c)$ of the curve $xy = c$. In $B$ we can write $t$ as $xy$, so $B = k[x, y]$, and $k[t]$ maps into it by $t \mapsto xy$. Every monomial $x^a y^b$ is $t^b x^{a - b}$ or $t^a y^{b - a}$. So
+Let $A = k[t]$ and $B = k[x, y, t]/(xy - t)$. The fibre over the point $(t - c)$, with $c \in k$, is the ring $B \otimes_A A/(t - c) = k[x, y]/(xy - c)$ of the curve $xy = c$. In $B$ we can write $t$ as $xy$, so $B = k[x, y]$, and $k[t]$ maps into it by $t \mapsto xy$. Every monomial $x^a y^b$ is $t^b x^{a - b}$ or $t^a y^{b - a}$ in exactly one way, the first when $a \ge b$ and the second when $a < b$. So
 $$ B = \bigoplus_{i \ge 0} k[t]\, x^i \oplus \bigoplus_{j \ge 1} k[t]\, y^j , $$ {#eq:flt-xy-basis}
 a free $k[t]$-module. Hence $k[t] \to B$ is flat, for every field $k$ of any characteristic. The elements $x^i$ and $y^j$ give a basis of every fibre at the same time. For $c = 0$ this is the usual basis of $k[x, y]/(xy)$.
 

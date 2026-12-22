@@ -49,7 +49,8 @@ type Fibre struct {
 // region fibres
 
 // FibreOf returns the fibre over the point c of the map given by the monomials
-// with the exponents e[j] in m variables.
+// with the exponents e[j] in m variables. It panics when a relation between the
+// monomials needs a power c[j]^n with c[j] not 1 and |n| > 1000.
 func FibreOf(m int, e [][]int64, c []*big.Rat) Fibre {
 	f := Fibre{Equations: equations(e, c), Dim: -1}
 	for z := range 1 << m { // the variables in the set z are 0, the others not
@@ -78,7 +79,7 @@ func solvable(e [][]int64, c []*big.Rat) (int, bool) {
 	for _, relation := range s.P[s.Rank:] { // these rows of P kill the exponents
 		product := big.NewRat(1, 1)
 		for j, n := range relation {
-			product.Mul(product, power(values[j], n.Int64()))
+			product.Mul(product, power(values[j], n)) // panics if n is too large
 		}
 		if product.Cmp(big.NewRat(1, 1)) != 0 {
 			return s.Rank, false
@@ -104,13 +105,24 @@ func zerosFit(e [][]int64, c []*big.Rat, z int) bool {
 	return true
 }
 
-// power returns q^n for q not 0 and any integer n.
-func power(q *big.Rat, n int64) *big.Rat {
-	if n < 0 {
-		q, n = new(big.Rat).Inv(q), -n
-	}
+// maxPower bounds the exponents of power. The entries of the matrix P of the
+// Smith form can be much larger than the exponents of the monomials, even too
+// large for an int64, and power multiplies that many factors.
+const maxPower = 1000
+
+// power returns q^n for q not 0. It panics when q is not 1 and |n| > maxPower.
+func power(q *big.Rat, n *big.Int) *big.Rat {
 	r := big.NewRat(1, 1)
-	for range n {
+	if q.Cmp(r) == 0 {
+		return r
+	}
+	if n.CmpAbs(big.NewInt(maxPower)) > 0 {
+		panic(fmt.Sprintf("flatness: the power (%s)^%v is too large, the bound for the exponent is %d", q.RatString(), n, maxPower))
+	}
+	if n.Sign() < 0 {
+		q = new(big.Rat).Inv(q)
+	}
+	for range new(big.Int).Abs(n).Int64() {
 		r.Mul(r, q)
 	}
 	return r

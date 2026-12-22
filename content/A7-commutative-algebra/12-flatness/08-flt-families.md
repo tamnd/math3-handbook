@@ -25,7 +25,7 @@ Left: the module $k[t]/(t)$ as a single point over $t = 0$, with empty fibres el
 For a finitely generated module over $\mathbb{Z}$ or $\mathbb{Q}[t]$ the Smith normal form decides (A4, @thm:snf-smith). If $M$ has a presentation matrix with $l$ rows and Smith form $\operatorname{diag}(d_1, \dots, d_r)$, all $d_i \ne 0$, then $M \cong A/(d_1) \oplus \dots \oplus A/(d_r) \oplus A^{l - r}$. It is free exactly when all $d_i$ are units.
 
 ::: algorithm alg:flt-pid (Is a finitely presented module over $\mathbb{Z}$ or $\mathbb{Q}[t]$ flat?)
-Input: an $l \times m$ matrix over $A = \mathbb{Z}$ or $A = \mathbb{Q}[t]$, whose columns are the relations of $M$. Output: whether $M$ is flat, its free rank, and an invariant factor that is no unit when there is one.
+Input: an $l \times m$ matrix over $A = \mathbb{Z}$ or $A = \mathbb{Q}[t]$, whose columns are the relations of $M$. Output: whether $M$ is flat, its free rank, and an invariant factor that is neither $0$ nor a unit, when there is one.
 
 ```go file=examples/A7/flatness/flatness.go region=pid
 // Flat decides whether the module with the presentation matrix a is flat.
@@ -44,14 +44,14 @@ func Flat[T any](R smith.Domain[T], a [][]T) Verdict[T] {
 ```
 :::
 
-The tests in `examples/A7/flatness` run it on three modules. The matrix with rows $(2, 0)$ and $(0, 0)$ presents $\mathbb{Z}/2 \oplus \mathbb{Z}$, which is not flat. The column $(1, 2)$ presents a free module of rank $1$. The $1 \times 1$ matrix $(t)$ over $\mathbb{Q}[t]$ presents $\mathbb{Q}[t]/(t)$, which is not flat. On random matrices over $\mathbb{Z}$ the answer agrees with the Fitting ideals of @prop:flt-projective.
+The tests in `examples/A7/flatness` include three small modules. The matrix with rows $(2, 0)$ and $(0, 0)$ presents $\mathbb{Z}/2 \oplus \mathbb{Z}$, which is not flat. The column $(1, 2)$ presents a free module of rank $1$. The $1 \times 1$ matrix $(t)$ over $\mathbb{Q}[t]$ presents $\mathbb{Q}[t]/(t)$, which is not flat. On random matrices over $\mathbb{Z}$ the answer agrees with the Fitting ideals of @prop:flt-projective.
 
 ## Families of curves
 
 ::: example ex:flt-families (Four families over a line)
-1. Let $f \in k[x, y]$ be a nonconstant polynomial, and send $t$ to $f$. Then $k[t] \to k[x, y]$ is flat. Indeed $k[x, y]$ is a domain and $k[t] \to k[x, y]$ is injective, since $f$ is transcendental over $k$. So there is no torsion. The fibres are the curves $f = c$. For $f = xy$ this gives the family of @sec:flt-opening again.
+1. Let $f \in k[x, y]$ be a nonconstant polynomial, and send $t$ to $f$. Then $k[t] \to k[x, y]$ is flat. Indeed $k[x, y]$ is a domain and $k[t] \to k[x, y]$ is injective, since $f$ is transcendental over $k$. So there is no torsion. The fibres are the curves $f = c$. For $f = xy$ this is the family of @sec:flt-opening.
 2. The map $k[x] \to k[x, y]/(xy)$ is not flat, because $x \cdot y = 0$ and $y \neq 0$. The fibre over $x = a$ is $k[y]/(ay)$, one point for $a \neq 0$ and a line for $a = 0$. The two axes are a flat member of the family $xy = t$, but they are not a flat family over the $x$-axis.
-3. In the family $k[t] \to k[x, t]/(x^2 - t)$ the ring is free with basis $1, x$. The fibre over $t = c$ is $k[x]/(x^2 - c)$. In characteristic different from $2$ and with $k$ algebraically closed it consists of two points for $c \ne 0$. For $c = 0$ it is one point with fibre ring $k[x]/(x^2)$, still of dimension $2$ over $k$. A flat family keeps this count when points come together.
+3. In the family $k[t] \to k[x, t]/(x^2 - t)$ the ring is free with basis $1, x$. The fibre over $t = c$ is $k[x]/(x^2 - c)$. In characteristic different from $2$ and with $k$ algebraically closed it consists of two points for $c \ne 0$. For $c = 0$ it is one point with fibre ring $k[x]/(x^2)$, still of dimension $2$ over $k$. In characteristic $2$ every fibre is of this kind, since $x^2 - c = (x - \sqrt{c})^2$. A flat family keeps this count when points come together.
 4. The blow-up chart @eq:flt-blow-up has a base of dimension $2$. Here torsion is no test: $k[x, u]$ is a domain that contains $k[x, xu]$, so it is torsion-free over $k[x, y]$. It is still not flat, by the dimension formula (@ex:flt-dimension).
 :::
 
@@ -62,7 +62,8 @@ Input: monomials $x^{e_1}, \dots, x^{e_l}$ in $x_1, \dots, x_m$, the images of $
 
 ```go file=examples/A7/flatness/flatness.go region=fibres
 // FibreOf returns the fibre over the point c of the map given by the monomials
-// with the exponents e[j] in m variables.
+// with the exponents e[j] in m variables. It panics when a relation between the
+// monomials needs a power c[j]^n with c[j] not 1 and |n| > 1000.
 func FibreOf(m int, e [][]int64, c []*big.Rat) Fibre {
     f := Fibre{Equations: equations(e, c), Dim: -1}
     for z := range 1 << m { // the variables in the set z are 0, the others not
@@ -91,7 +92,7 @@ func solvable(e [][]int64, c []*big.Rat) (int, bool) {
     for _, relation := range s.P[s.Rank:] { // these rows of P kill the exponents
         product := big.NewRat(1, 1)
         for j, n := range relation {
-            product.Mul(product, power(values[j], n.Int64()))
+            product.Mul(product, power(values[j], n)) // panics if n is too large
         }
         if product.Cmp(big.NewRat(1, 1)) != 0 {
             return s.Rank, false
@@ -102,7 +103,13 @@ func solvable(e [][]int64, c []*big.Rat) (int, bool) {
 ```
 :::
 
-For each set of variables that vanish, the remaining equations are solved in nonzero values of the other variables. They have a solution exactly when every multiplicative relation among the monomials also holds among the $c_j$. Then the solution set has dimension equal to the number of nonzero variables minus the rank of the exponents. For $y_1 = x$, $y_2 = xu$ the program finds a line over $(0, 0)$, a point over $(1, 2)$ and an empty fibre over $(0, 1)$. The dimension of the source is $2$, so by @eq:flt-height a flat map would have no fibre of dimension $1$.
+For each set of variables that vanish, the remaining equations are solved in nonzero values of the other variables. They have a solution exactly when every multiplicative relation among the monomials also holds among the $c_j$. The dimension of the solution set is then the number of nonzero variables minus the rank of the exponents.
+
+To see this, let $E$ be the exponent matrix, with a row for each $c_j \neq 0$ and a column for each nonzero variable. Let $PEQ = D$ be its Smith form, of rank $r$. Since $Q$ is invertible over $\mathbb{Z}$, it gives new nonzero coordinates $z_i$. Since $P$ is invertible, its rows combine the equations into an equivalent system: $z_i^{d_i} = c'_i$ for $i \le r$ and $1 = c'_i$ for $i > r$, with $c'_i = \prod_j c_j^{P_{ij}}$. The program tests the equations $1 = c'_i$. The first $r$ equations have finitely many solutions and at least one, and the other $z_i$ can be any nonzero numbers.
+
+The $P_{ij}$ can be large even when the exponents are not. The program stops with a message when it needs a power $c_j^{P_{ij}}$ with $c_j \neq 1$ and $\lvert P_{ij} \rvert > 1000$.
+
+For $y_1 = x$, $y_2 = xu$ the program finds a line over $(0, 0)$, a point over $(1, 2)$ and an empty fibre over $(0, 1)$. Source and base both have dimension $2$, so by @eq:flt-height a flat map would have no fibre of dimension $1$.
 
 ## Hilbert polynomials
 
@@ -122,7 +129,7 @@ The degree $n$ part $S_n$ is a finitely generated $A$-module, spanned by the mon
 2. $S_n$ is a direct sum of a free module $A^r$ and finitely many modules $A/(d_i)$ with $d_i$ neither $0$ nor a unit. If there is a $d_1$, the fibre over a prime $\mathfrak{p}$ that contains $d_1$ has larger dimension than the fibre over $(0)$, which has dimension $r$. So there is none, and $S_n$ is free.
 :::
 
-The geometric statement asks less. The projective family $X$ of $S$ is flat over $A$ when, for each $i$, the elements of degree $0$ in the localization $S_{x_i}$ form a flat $A$-module. The following theorem is stated without proof, for use in G13. It needs cohomology, and the proof is [@hartshorne1977, Theorem III.9.9].
+The geometric statement asks less. The projective family $X$ of $S$ is flat over $A$ when, for each $i$, the elements of degree $0$ in the localization $S_{x_i}$ form a flat $A$-module. The following theorem is [@hartshorne1977, Theorem III.9.9]. We state it without proof, for use in G13.
 
 ::: theorem thm:flt-hilbert-polynomial (Hilbert polynomials in flat families)
 Let $A$ be a Noetherian domain and $S = A[x_0, \dots, x_m]/J$ with $J$ homogeneous. The projective family of $S$ is flat over $A$ if and only if the Hilbert polynomials $P_{\mathfrak{p}}$ of the fibres are the same for all primes $\mathfrak{p}$ of $A$.

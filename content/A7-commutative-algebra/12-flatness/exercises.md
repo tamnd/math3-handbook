@@ -46,7 +46,10 @@ Prove @prop:flt-local.
 :::
 
 ::: exercise exr:flt-local-faithful {level=2}
-Prove @cor:flt-local-faithful. Give a flat map between local rings that is not faithfully flat, and say which hypothesis fails.
+Let $\varphi : A \to B$ be a ring map between local rings.
+
+1. Show the converse of @cor:flt-local-faithful: if $\varphi$ is faithfully flat, then it is a local homomorphism. Give a flat map between local rings that is not faithfully flat.
+2. Let $\varphi$ be a flat local homomorphism. Show that $A$ is a domain if $B$ is, and that $A$ is Noetherian if $B$ is. Use @eq:flt-contract.
 :::
 
 ::: exercise exr:flt-not-projective {level=2}

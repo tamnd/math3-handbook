@@ -4,6 +4,7 @@ import (
 	"math/big"
 	"math/rand"
 	"slices"
+	"strings"
 	"testing"
 
 	"github.com/tamnd/math3-handbook/examples/A4/smith"
@@ -176,4 +177,39 @@ func TestFibresByCounting(t *testing.T) {
 			}
 		}
 	}
+}
+
+// The relation between x^n and x is (1, -n). It is tested up to n = 1000 and
+// refused above, unless the second value is 1. The three monomials of huge have
+// the relation (1, -2^40, 2^80 - 1), and 2^80 - 1 is too large for an int64.
+func TestLargePowers(t *testing.T) {
+	two := new(big.Rat).SetInt(new(big.Int).Lsh(big.NewInt(1), maxPower)) // 2^1000
+	ones := rats(1, 1, 1)
+	huge := [][]int64{{1 << 40, 1}, {1, 1 << 40}, {0, 1}}
+	for _, c := range []struct {
+		name string
+		m    int
+		e    [][]int64
+		c    []*big.Rat
+		dim  int
+	}{
+		{"at the bound", 1, [][]int64{{maxPower}, {1}}, []*big.Rat{two, big.NewRat(2, 1)}, 0},
+		{"at the bound", 1, [][]int64{{maxPower}, {1}}, rats(3, 2), -1},
+		{"above it, over 1", 1, [][]int64{{maxPower + 1}, {1}}, rats(1, 1), 0},
+		{"huge, over 1", 2, huge, ones, 0},
+	} {
+		if f := FibreOf(c.m, c.e, c.c); f.Dim != c.dim {
+			t.Errorf("%s: got dimension %d, want %d", c.name, f.Dim, c.dim)
+		}
+	}
+	refuses := func(name string, m int, e [][]int64, c []*big.Rat) {
+		defer func() {
+			if msg, ok := recover().(string); !ok || !strings.Contains(msg, "too large") {
+				t.Errorf("%s: want a panic with a clear message, got %q", name, msg)
+			}
+		}()
+		FibreOf(m, e, c)
+	}
+	refuses("above the bound", 1, [][]int64{{maxPower + 1}, {1}}, rats(1, 2))
+	refuses("beyond int64", 2, huge, rats(1, 1, 2))
 }

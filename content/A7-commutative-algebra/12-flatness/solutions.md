@@ -102,9 +102,10 @@ Part 3 is a special case of part 2 of the proposition, so all three parts are eq
 :::
 
 ::: solution exr:flt-local-faithful
-Let $\mathfrak{m}$ and $\mathfrak{n}$ be the maximal ideals. The homomorphism is local, so $\mathfrak{m}B \subseteq \mathfrak{n} \neq B$. Since $\mathfrak{m}$ is the only maximal ideal of $A$, part 2 of @thm:flt-faithful holds. So $A \to B$ is faithfully flat, and $\operatorname{Spec} B \to \operatorname{Spec} A$ is surjective.
+Let $\mathfrak{m}$ and $\mathfrak{n}$ be the maximal ideals of $A$ and $B$.
 
-The map $\mathbb{Z}_{(p)} \to \mathbb{Q}$ is a flat map between local rings, and $p\mathbb{Q} = \mathbb{Q}$, so it is not faithfully flat. It is not a local homomorphism: $p$ lies in the maximal ideal of $\mathbb{Z}_{(p)}$, and its image is a unit.
+1. If $\varphi$ is faithfully flat, then $\mathfrak{m}B \neq B$ by @thm:flt-faithful. A proper ideal of the local ring $B$ lies in $\mathfrak{n}$. So $\varphi(\mathfrak{m}) \subseteq \mathfrak{m}B \subseteq \mathfrak{n}$, and $\varphi$ is local. The map $\mathbb{Z}_{(p)} \to \mathbb{Q}$ is a flat map between local rings. It is not local, since $p$ lies in the maximal ideal of $\mathbb{Z}_{(p)}$ and its image is a unit. So it is not faithfully flat.
+2. By @cor:flt-local-faithful, $\varphi$ is faithfully flat, so @eq:flt-contract holds. With $I = 0$ it says that $\varphi$ is injective. So $A$ is isomorphic to a subring of $B$, and it is a domain if $B$ is one. Let $B$ be Noetherian and $I_1 \subseteq I_2 \subseteq \cdots$ a chain of ideals of $A$. The chain $I_1B \subseteq I_2B \subseteq \cdots$ becomes constant. Since $I_n = \varphi^{-1}(I_nB)$, the first chain does too.
 :::
 
 ::: solution exr:flt-not-projective

@@ -40,7 +40,7 @@ Over a Dedekind domain, a Noetherian integrally closed domain of dimension at mo
 Let $A$ be a Dedekind domain. An $A$-module $M$ is flat exactly when it has no torsion elements except $0$.
 :::
 
-The proof is @exr:flt-dedekind. The local rings $A_{\mathfrak{m}}$ are fields or discrete valuation rings (@prop:dede-local), so they are principal ideal domains. There torsion-free modules are flat, and injectivity of $\mu_I$ can be tested at the maximal ideals. In particular every ideal of $\mathbb{Z}[\sqrt{-5}]$ is flat, also the ideal $(2, 1 + \sqrt{-5})$, which is not free.
+The proof is @exr:flt-dedekind. The local rings $A_{\mathfrak{m}}$ are fields or discrete valuation rings (@prop:dede-local), so they are principal ideal domains. There torsion-free modules are flat, and flatness can be tested at the maximal ideals (@prop:flt-local, whose proof does not use this one). In particular every ideal of $\mathbb{Z}[\sqrt{-5}]$ is flat, also the ideal $(2, 1 + \sqrt{-5})$, which is not free.
 
 ::: check chk:flt-ideal-criterion
 1. Let $A = k[x]/(x^2)$ and $M = k = A/(x)$. Find $\mu_I$ for $I = (x)$. Is $M$ flat?

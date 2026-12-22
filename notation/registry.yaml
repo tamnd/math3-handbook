@@ -4314,7 +4314,7 @@ symbols:
       - meaning: the chosen leader of the coset with the syndrome s, as e(s)
         scope: D5/02-linear-codes
       - scope: A7/09-hilbert-samuel
-        meaning: the multiplicity of a local ring A
+        meaning: the multiplicity of a module M for an ideal of definition q, as e(q, M), and of a local ring A, as e(A)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -9784,7 +9784,6 @@ symbols:
     concept: symmetric-cipher
     volume: C9
   - latex: '. \leftarrow .'
-    macro: '\leftarrow'
     meaning: a random choice, uniform from a finite set S in x <- S, by the law D in x <- D
     concept: security-game
     volume: C9
@@ -9794,7 +9793,6 @@ symbols:
     concept: security-game
     volume: C9
   - latex: '\Pr[.]'
-    macro: '\Pr'
     meaning: the probability of an event in a security game
     concept: security-game
     volume: C9
@@ -10133,10 +10131,6 @@ symbols:
   - latex: '\operatorname{HS}_{.}(.)'
     meaning: the Hilbert series of a graded module M, the sum of the H_M(n) t^n
     concept: hilbert-series
-    volume: A7
-  - latex: 'e(., .)'
-    meaning: the multiplicity of M for the ideal of definition q
-    concept: local-multiplicity
     volume: A7
   - latex: 'S_+'
     meaning: the ideal of a graded ring S that the elements of positive degree generate, the sum of the S_n with n >= 1
