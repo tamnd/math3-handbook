@@ -45,7 +45,7 @@ Logarit của $\lVert u(\cdot, t) \rVert$ với ba nghiệm của phương trìn
 
 Tính lồi cũng đặt $L$ nằm dưới dây cung của nó từ $t = 0$ đến $t = T$, tức là
 $$ \lVert w(\cdot, t) \rVert \le \lVert w(\cdot, 0) \rVert^{1 - t/T} \, \lVert w(\cdot, T) \rVert^{t/T} . $$ {#eq:pne-interpolation}
-Giả sử ta biết một chặn $\lVert w(\cdot, 0) \rVert \le M$ và đo hiện tại với sai số $\lVert w(\cdot, T) \rVert \le \delta$. Khi đó quá khứ tại thời điểm $t > 0$ được biết với sai số không quá $M^{1 - t/T} \delta^{t/T}$. Đại lượng này dần tới $0$ cùng với $\delta$, nhưng chậm khi $t$ nhỏ, và tại $t = 0$ nó không cho gì cả. Vậy bài toán ngược thời gian trở nên ổn định, theo một nghĩa yếu, ngay khi ta biết vật có thể đã nóng đến mức nào. Điều này không mâu thuẫn với @ex:pht-backward: một sóng ngắn, bây giờ nhỏ nhưng trước đây rất lớn, phá vỡ chặn $M$.
+Giả sử ta biết một cận $\lVert w(\cdot, 0) \rVert \le M$ và đo hiện tại với sai số $\lVert w(\cdot, T) \rVert \le \delta$. Khi đó quá khứ tại thời điểm $t > 0$ được biết với sai số không quá $M^{1 - t/T} \delta^{t/T}$. Đại lượng này dần tới $0$ cùng với $\delta$, nhưng chậm khi $t$ nhỏ, và tại $t = 0$ nó không cho gì cả. Vậy bài toán ngược thời gian trở nên ổn định, theo một nghĩa yếu, ngay khi ta biết vật có thể đã nóng đến mức nào. Điều này không mâu thuẫn với @ex:pht-backward: một sóng ngắn, bây giờ nhỏ nhưng trước đây rất lớn, phá vỡ cận $M$.
 
 ::: check chk:pne-backward
 1. Cho $w = e^{-\pi^2 t} \sin \pi x$ trên $(0, 1)$. Hãy tính $y$, $y'$ và $y''$, và kiểm tra @eq:pne-log-convex.

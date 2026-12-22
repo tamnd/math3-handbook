@@ -25,12 +25,12 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 ## Giải tích phức
 
 7. Hàm $u(x, y) = e^x \cos y$ là phần thực của một hàm chỉnh hình. Đó là hàm nào? Hãy tìm trung bình của $u$ trên đường tròn bán kính 3 tâm 0.
-8. Cho $f$ chỉnh hình trong hình tròn $|z| < 2$ với $|f| \le 1$ ở đó. Hãy đưa ra một chặn trên cho $|f^{(k)}(0)|$ đúng với mọi $f$ như vậy.
+8. Cho $f$ chỉnh hình trong hình tròn $|z| < 2$ với $|f| \le 1$ ở đó. Hãy đưa ra một cận trên cho $|f^{(k)}(0)|$ đúng với mọi $f$ như vậy.
 
 ## Độ đo và không gian Hilbert
 
 9. Hãy tính $\int_{\mathbb{R}^n} e^{-|x|^2/(4t)} \, dx$ với $t > 0$.
-10. Cho $g$ bị chặn và đo được trên $\mathbb{R}$, và đặt $F(t) = \int_{\mathbb{R}} e^{-tx^2} g(x) \, dx$ với $t > 0$. Hãy chứng tỏ rằng $F'(t) = -\int_{\mathbb{R}} x^2 e^{-tx^2} g(x) \, dx$. Bạn cần chặn trên nào ở gần một $t_0 > 0$ cho trước?
+10. Cho $g$ bị chặn và đo được trên $\mathbb{R}$, và đặt $F(t) = \int_{\mathbb{R}} e^{-tx^2} g(x) \, dx$ với $t > 0$. Hãy chứng tỏ rằng $F'(t) = -\int_{\mathbb{R}} x^2 e^{-tx^2} g(x) \, dx$. Bạn cần cận trên nào ở gần một $t_0 > 0$ cho trước?
 11. Cho $\eta$ là một hàm trơn trên $\mathbb{R}$, không âm, triệt tiêu bên ngoài $(-1, 1)$ và có tích phân bằng 1. Đặt $\eta_\varepsilon(x) = \varepsilon^{-1}\eta(x/\varepsilon)$ với $0 < \varepsilon < 1$, và đặt $g = 1_{[-1, 1]}$. Hàm $\eta_\varepsilon * g$ bằng 1 ở đâu, và bằng 0 ở đâu?
 12. Đặt $\ell(f) = \int_0^1 x f(x) \, dx$ trên không gian Hilbert thực $L^2[0, 1]$. Hãy tìm hàm $w$ với $\ell(f) = \langle f, w \rangle$ với mọi $f$, và tìm $\|\ell\|$.
 13. Cho $e_1, e_2, \ldots$ là một hệ trực chuẩn đầy đủ của một không gian Hilbert, và đặt $T(\sum a_k e_k) = \sum k^{-2} a_k e_k$. Vì sao toán tử $T$ compact? Hãy tìm giá trị lớn nhất của $\langle Tv, v \rangle$ trên các vectơ đơn vị $v$ trực giao với $e_1$.

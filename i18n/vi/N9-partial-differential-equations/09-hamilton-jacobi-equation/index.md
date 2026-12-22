@@ -14,7 +14,7 @@ Các mặt sóng xuất phát từ elip $\frac{x^2}{4} + y^2 = 1$ và di chuyể
 
 Phương trình $|\nabla u| = 1$ có cấp một, nhưng nó không tuyến tính theo các đạo hàm. Chương 2 đã giải các phương trình tựa tuyến tính bằng những đường cong mang theo giá trị của $u$. Ở đây các đường cong còn phải mang theo cả độ dốc $\nabla u$, vì chính độ dốc chỉ cho chúng biết phải đi về đâu.
 
-Các điểm gãy như vậy cũng xuất hiện với phương trình $u_t + H(\nabla u) = 0$, phương trình mô tả các mặt sóng chuyển động, các tia sáng và chuyển động của các hệ cơ học. Nếu cho phép có điểm gãy, nhiều hàm thỏa mãn phương trình tại hầu hết mọi điểm, và chỉ một trong số đó là thời điểm lửa tới. Đó là hàm nào? Với $H$ lồi, một công thức dạng cực tiểu cho câu trả lời: lửa đi theo đường ngắn nhất. Các định lý trung tâm của chương chứng minh rằng công thức này giải phương trình tại hầu hết mọi điểm. Chúng cũng chứng minh rằng một chặn một phía cho các sai phân cấp hai của nó làm cho nó duy nhất.
+Các điểm gãy như vậy cũng xuất hiện với phương trình $u_t + H(\nabla u) = 0$, phương trình mô tả các mặt sóng chuyển động, các tia sáng và chuyển động của các hệ cơ học. Nếu cho phép có điểm gãy, nhiều hàm thỏa mãn phương trình tại hầu hết mọi điểm, và chỉ một trong số đó là thời điểm lửa tới. Đó là hàm nào? Với $H$ lồi, một công thức dạng cực tiểu cho câu trả lời: lửa đi theo đường ngắn nhất. Các định lý trung tâm của chương chứng minh rằng công thức này giải phương trình tại hầu hết mọi điểm. Chúng cũng chứng minh rằng một cận một phía cho các sai phân cấp hai của nó làm cho nó duy nhất.
 
 ## Mục tiêu
 

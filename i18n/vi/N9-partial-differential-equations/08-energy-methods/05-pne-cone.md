@@ -72,10 +72,10 @@ Gọi $Y$ là tập các hàm bị chặn lớp $C^2$ trên $\mathbb{R}^3 \times
 
 *Tính duy nhất.* Hiệu của hai nghiệm có dữ kiện $0$. Với $0 < t_0 \le T$, phần 2 của @thm:pne-cone cho thấy hiệu đó bằng $0$ tại $(x_0, t_0)$, với mỗi $x_0$.
 
-*Sự phụ thuộc vào dữ kiện.* Phương trình là tuyến tính. Vậy $u - \tilde u$ là nghiệm ứng với $(g - \tilde g, h - \tilde h)$, và chặn trên áp dụng được cho nó với $t \le T$.
+*Sự phụ thuộc vào dữ kiện.* Phương trình là tuyến tính. Vậy $u - \tilde u$ là nghiệm ứng với $(g - \tilde g, h - \tilde h)$, và cận trên áp dụng được cho nó với $t \le T$.
 :::
 
-Đây là phần thứ ba của cột mốc của cuốn sách này, sau hình cầu và bài toán Cauchy cho nhiệt. Tính duy nhất ở đây không cần chặn nào cho $u$ ở vô cùng. Với nhiệt, một chặn như vậy là cần thiết (@thm:pht-tychonoff). Nón tạo nên sự khác biệt: những gì xảy ra ở xa không có đủ thời gian để tới.
+Đây là phần thứ ba của cột mốc của cuốn sách này, sau hình cầu và bài toán Cauchy cho nhiệt. Tính duy nhất ở đây không cần cận nào cho $u$ ở vô cùng. Với nhiệt, một cận như vậy là cần thiết (@thm:pht-tychonoff). Nón tạo nên sự khác biệt: những gì xảy ra ở xa không có đủ thời gian để tới.
 
 ::: check chk:pne-cone
 1. Cho $u_{tt} = 4 \Delta u$ trong $\mathbb{R}^2$. Hai bộ dữ kiện phải trùng nhau trên tập nào để các nghiệm trùng nhau tại $((0, 0), 3)$?

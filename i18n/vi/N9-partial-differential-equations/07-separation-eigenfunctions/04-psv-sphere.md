@@ -54,9 +54,9 @@ Với $y$ cố định, hàm $r^l P_l(c)$ của $x$ là một đa thức trong $
 ::: proof
 Ta có $|x - y|^{-1} = \big( 1 - (2 x \cdot y - r^2) \big)^{-1/2}$. Khi $|x| < \sqrt2 - 1$, chuỗi nhị thức hội tụ tuyệt đối, kể cả sau khi khai triển hết mọi tích. Gom các số hạng cùng bậc theo $x$. Phần bậc $l$ là một đa thức $p_l(x) = r^l Q_l(c)$ với một đa thức $Q_l$, vì nó chỉ chứa các tích $(2x \cdot y)^i r^{2j}$ với $i + 2j = l$. Hàm $|x - y|^{-1}$ điều hòa khi $x \ne y$. Một chuỗi lũy thừa có thể lấy đạo hàm từng số hạng, và $\Delta p_l$ thuần nhất bậc $l - 2$. Vậy $\Delta p_l = 0$ với mỗi $l$. Theo @eq:psv-axial, với $y$ làm trục, $Q_l$ giải phương trình Legendre. Với $x = ry$, chuỗi bằng $\frac{1}{1 - r} = \sum r^l$, nên $Q_l(1) = 1$, và $Q_l = P_l$.
 
-Để có chặn, đặt $c = \cos\varphi$. Khi đó $|x - y|^2 = (1 - r e^{i\varphi})(1 - r e^{-i\varphi})$. Chuỗi $(1 - z)^{-1/2} = \sum \alpha_j z^j$ có các hệ số dương và hội tụ khi $|z| < 1$. Nhân hai chuỗi với nhau:
+Để có cận, đặt $c = \cos\varphi$. Khi đó $|x - y|^2 = (1 - r e^{i\varphi})(1 - r e^{-i\varphi})$. Chuỗi $(1 - z)^{-1/2} = \sum \alpha_j z^j$ có các hệ số dương và hội tụ khi $|z| < 1$. Nhân hai chuỗi với nhau:
 $$ \frac{1}{|x - y|} = \sum_{l=0}^\infty r^l \sum_{j + k = l} \alpha_j \alpha_k \cos (j - k)\varphi \qquad (r < 1) . $$
-Vậy tổng bên trong bằng $P_l(\cos\varphi)$. Giá trị tuyệt đối của nó lớn nhất khi $\varphi = 0$, và tại đó nó bằng $P_l(1) = 1$. Điều này chứng minh chặn, và chứng minh chuỗi thứ nhất với mọi $r < 1$. Với chuỗi thứ hai, áp dụng $1 + 2r \frac{\partial}{\partial r}$ cho cả hai vế. Với $w = 1 - 2rc + r^2$, vế trái trở thành $w^{-1/2} + 2r(c - r) w^{-3/2} = (1 - r^2) w^{-3/2}$.
+Vậy tổng bên trong bằng $P_l(\cos\varphi)$. Giá trị tuyệt đối của nó lớn nhất khi $\varphi = 0$, và tại đó nó bằng $P_l(1) = 1$. Điều này chứng minh cận, và chứng minh chuỗi thứ nhất với mọi $r < 1$. Với chuỗi thứ hai, áp dụng $1 + 2r \frac{\partial}{\partial r}$ cho cả hai vế. Với $w = 1 - 2rc + r^2$, vế trái trở thành $w^{-1/2} + 2r(c - r) w^{-3/2} = (1 - r^2) w^{-3/2}$.
 :::
 
 Toàn bộ $2l + 1$ hàm điều hòa là $r^{l-m} P_l^{(m)}(c)$ nhân với phần thực hoặc phần ảo của $(x_1 + i x_2)^m$, với $0 \le m \le l$. Để kiểm tra rằng chúng điều hòa, hãy lấy đạo hàm phương trình Legendre $m$ lần. @fig:psv-harmonics cho thấy các hàm này khi $l \le 3$.

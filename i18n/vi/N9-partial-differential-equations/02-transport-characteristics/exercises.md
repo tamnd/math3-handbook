@@ -93,7 +93,7 @@ $$ U_j^{k+1} = \alpha U_{j-1}^k + \beta U_j^k + \gamma U_{j+1}^k , \qquad U_j^0 
 trong đó $\alpha, \beta, \gamma$ chỉ phụ thuộc vào $\lambda = \frac{b\tau}{h}$, và $\lambda$ cố định trong khi $h \to 0$.
 
 1. Cho $\lambda > 1$. Với mỗi lược đồ như vậy và mỗi $t > 0$, tìm một $g \in C^\infty(\mathbb{R})$ có giá compact và một dãy $h_i \to 0$ sao cho các giá trị tính được tại $(0, t)$ không hội tụ về $u(0, t)$.
-2. Cho $0 < \lambda \le 1$. Chứng tỏ rằng lược đồ trung tâm không có chặn $\sup_j |U_j^k| \le C \sup_j |U_j^0|$ với một số $C$ không phụ thuộc vào $k$ và vào dữ kiện. Vậy điều kiện $\lambda \le 1$ không cho tính ổn định.
+2. Cho $0 < \lambda \le 1$. Chứng tỏ rằng lược đồ trung tâm không có cận $\sup_j |U_j^k| \le C \sup_j |U_j^0|$ với một số $C$ không phụ thuộc vào $k$ và vào dữ kiện. Vậy điều kiện $\lambda \le 1$ không cho tính ổn định.
 3. Cho $0 < \lambda \le 1$, và cho $g$ bị chặn và liên tục đều. Chứng tỏ rằng lược đồ ngược gió hội tụ đều: $\sup_j |U_j^k - u(jh, t_k)| \to 0$ khi $h \to 0$, đều theo $t_k \le t_{\max}$.
 :::
 

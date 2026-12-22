@@ -127,7 +127,7 @@ Phần 3. Đặt $\psi(r) = \int_0^A e^{-ra}\beta(a)S(a) \, da$. Vì $\int \beta
 
 Phần 4. Theo phần 2 và tính tuyến tính, $v = u - c_1 e^{r_0 t}w_0$ là một nghiệm $C^1$ của @eq:pfo-age và @eq:pfo-births, và $v(a, 0) = g - c_1 w_0 \ge 0$. Thay @eq:pfo-age-solution cho $v$ vào @eq:pfo-births. Phần tích phân trên $a \ge t$ chỉ chứa $v(a - t, 0) \ge 0$, nên
 $$ D(t) \ge \int_0^t \beta(a)S(a)D(t - a) \, da . $$
-Đặt $D^- = \max(-D, 0)$ và $K = \sup \beta$. Vì $D \ge -D^-$ và $S \le 1$, ta được $D(t) \ge -K\int_0^t D^-(s) \, ds$, và do đó $D^-(t) \le K\int_0^t D^-(s) \, ds$. Theo bất đẳng thức Grönwall (@thm:dep-gronwall), $D^- = 0$. Vậy $D \ge 0$, và @eq:pfo-age-solution cho $v \ge 0$. Chặn trên có được bằng cùng lập luận cho $c_2 e^{r_0 t}w_0 - u$.
+Đặt $D^- = \max(-D, 0)$ và $K = \sup \beta$. Vì $D \ge -D^-$ và $S \le 1$, ta được $D(t) \ge -K\int_0^t D^-(s) \, ds$, và do đó $D^-(t) \le K\int_0^t D^-(s) \, ds$. Theo bất đẳng thức Grönwall (@thm:dep-gronwall), $D^- = 0$. Vậy $D \ge 0$, và @eq:pfo-age-solution cho $v \ge 0$. Cận trên có được bằng cùng lập luận cho $c_2 e^{r_0 t}w_0 - u$.
 :::
 
 ::: solution exr:pfo-spread
@@ -136,7 +136,7 @@ $$ p(s) = 1 + \tfrac{q}{2}s^2 + \tfrac{q(1 - 2\lambda)}{6}s^3 + \tfrac{q(1 - 3q)
 vì $\lambda(1 - \lambda)^4 + (1 - \lambda)\lambda^4 = q(1 - 3q)$. Ở vế trái, hệ số của $\frac{s^2}{2}$ và $\frac{s^4}{24}$ là hai tổng cần tìm. Trong $p(s)^k$ chúng bằng $kq = \sigma^2$ và
 $$ kq(1 - 3q) + 24 \tbinom k2 \tfrac{q^2}{4} = 3k^2q^2 + kq(1 - 6q) \le 3\sigma^4 + \sigma^2 . $$
 2. Với $j > N$ hiệu bằng $\sum_{m \ge j} w_m$, và với $j \le N$ hiệu bằng $1 - \sum_{m \ge j} w_m = \sum_{m < j} w_m$. Trong tổng theo $j > N$ mỗi $w_m$ với $m > N$ xuất hiện $m - N$ lần. Trong tổng theo $j \le N$ mỗi $w_m$ với $m < N$ xuất hiện $N - m$ lần.
-3. Đặt $E_p = \sum_m |m - N|^p w_m$. Theo bất đẳng thức Cauchy-Schwarz với $\sum w_m = 1$ ta có $E_1 \le E_2^{1/2} = \sigma$. Sai số không vượt quá $h\sigma = \sqrt{h^2 k\lambda(1 - \lambda)} = \sqrt{(1 - \lambda)bt_k h}$, vì $k\lambda h = bt_k$. Với chặn dưới, bất đẳng thức Hölder với các số mũ $\frac32$ và $3$ cho
+3. Đặt $E_p = \sum_m |m - N|^p w_m$. Theo bất đẳng thức Cauchy-Schwarz với $\sum w_m = 1$ ta có $E_1 \le E_2^{1/2} = \sigma$. Sai số không vượt quá $h\sigma = \sqrt{h^2 k\lambda(1 - \lambda)} = \sqrt{(1 - \lambda)bt_k h}$, vì $k\lambda h = bt_k$. Với cận dưới, bất đẳng thức Hölder với các số mũ $\frac32$ và $3$ cho
 $$ E_2 = \sum_m |m - N|^{2/3} |m - N|^{4/3} w_m \le E_1^{2/3} E_4^{1/3} . $$
 Vậy $E_1 \ge E_2^{3/2} E_4^{-1/2} \ge \sigma^3 (3\sigma^4 + \sigma^2)^{-1/2} \ge \frac\sigma2$ khi $\sigma \ge 1$. Tại một thời điểm cố định, sai số có cấp đúng bằng $\sqrt h$.
 :::
@@ -170,7 +170,7 @@ Hàm `Errors` trong `examples/N9/transport` cho các giá trị sau. Hai cột �
 | $1/160$ | 0.00496 | 0.01227 | 0.0281 | 0.0446 |
 | $1/320$ | 0.00249 | 0.00619 | 0.0199 | 0.0315 |
 
-Với cái bướu, thừa số dần tới $2$, ứng với cấp $1$ của @thm:pfo-upwind. Với bậc thang, thừa số gần $\sqrt2 = 1.414$, ứng với cấp $\frac12$ của @exr:pfo-spread. Số Courant nhỏ hơn cho sai số lớn hơn, đúng như thừa số $1 - \lambda$ trong cả hai chặn dự báo.
+Với cái bướu, thừa số dần tới $2$, ứng với cấp $1$ của @thm:pfo-upwind. Với bậc thang, thừa số gần $\sqrt2 = 1.414$, ứng với cấp $\frac12$ của @exr:pfo-spread. Số Courant nhỏ hơn cho sai số lớn hơn, đúng như thừa số $1 - \lambda$ trong cả hai cận dự báo.
 :::
 
 ::: solution exr:pfo-lean

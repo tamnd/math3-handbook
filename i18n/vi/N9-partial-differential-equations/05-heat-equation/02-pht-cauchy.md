@@ -54,9 +54,9 @@ Theo phần 3 của @prop:pht-kernel, số hạng cuối dần tới $0$ khi $t 
 
 Cho $g$ liên tục khắp nơi, và cho $R > 0$. Khi đó $g$ liên tục đều trên hình cầu đóng bán kính $R + 1$. Vậy có một số $\delta \le 1$ chung sao cho $|g(x - z) - g(x)| \le \varepsilon$ với mọi $|x| \le R$ và $|z| \le \delta$. Như trên, $|u(x, t) - g(x)| \le \varepsilon + 2A \int_{|z| > \delta} K_t \, dz$ với mọi $|x| \le R$, nên giới hạn là đều trên tập đó. Tính liên tục của $u$ tại các điểm $(x_0, 0)$ suy ra từ phần 2 và tính liên tục của $g$, còn phần 1 cho tính liên tục khi $t > 0$.
 
-Bước 3. Cho $a > 0$. Chỉ có tích phân trên $|z| > \delta$ cần một chặn mới. Với $|x| \le R$, trong đó $R \ge |x_0| + \delta$, ta có $|x - z|^2 \le 2R^2 + 2|z|^2$. Vậy $|g(x - z) - g(x_0)| \le 2A e^{2aR^2 + 2a|z|^2}$, và cùng chặn đó đúng khi thay $g(x_0)$ bằng $g(x)$. Cho $t \le \frac{1}{16a}$. Khi đó $2a|z|^2 \le \frac{|z|^2}{8t}$, và $K_t(z) e^{2a|z|^2} \le (4\pi t)^{-n/2} e^{-|z|^2/(8t)} = 2^{n/2} K_{2t}(z)$. Tích phân trên $|z| > \delta$ không vượt quá $2A e^{2aR^2} \, 2^{n/2} \int_{|z| > \delta} K_{2t}(z) \, dz$, và số này dần tới $0$ khi $t \to 0$, đều theo $|x| \le R$. Phần còn lại như ở Bước 2.
+Bước 3. Cho $a > 0$. Chỉ có tích phân trên $|z| > \delta$ cần một cận mới. Với $|x| \le R$, trong đó $R \ge |x_0| + \delta$, ta có $|x - z|^2 \le 2R^2 + 2|z|^2$. Vậy $|g(x - z) - g(x_0)| \le 2A e^{2aR^2 + 2a|z|^2}$, và cùng cận đó đúng khi thay $g(x_0)$ bằng $g(x)$. Cho $t \le \frac{1}{16a}$. Khi đó $2a|z|^2 \le \frac{|z|^2}{8t}$, và $K_t(z) e^{2a|z|^2} \le (4\pi t)^{-n/2} e^{-|z|^2/(8t)} = 2^{n/2} K_{2t}(z)$. Tích phân trên $|z| > \delta$ không vượt quá $2A e^{2aR^2} \, 2^{n/2} \int_{|z| > \delta} K_{2t}(z) \, dz$, và số này dần tới $0$ khi $t \to 0$, đều theo $|x| \le R$. Phần còn lại như ở Bước 2.
 
-Bước 4. Nếu $m \le g \le M$ thì $u - m = K_t * (g - m) \ge 0$ và $M - u \ge 0$, vì nhân dương và có tích phân bằng $1$. Chặn @eq:pht-solution-growth chính là @lem:pht-gaussian-data với $c = a$.
+Bước 4. Nếu $m \le g \le M$ thì $u - m = K_t * (g - m) \ge 0$ và $M - u \ge 0$, vì nhân dương và có tích phân bằng $1$. Cận @eq:pht-solution-growth chính là @lem:pht-gaussian-data với $c = a$.
 :::
 
 Định lý không nói rằng $u$ là nghiệm duy nhất. Câu hỏi này phải chờ đến @sec:pht-growth.
@@ -74,7 +74,7 @@ Với $g(x) = x^2$ ta có $u(x, t) = \int K_t(z) (x - z)^2 \, dz = x^2 + 2t$, th
 :::
 
 ::: pitfall pit:pht-blow-up (Dữ kiện trơn, và một nghiệm chấm dứt)
-Với $g(x) = e^{ax^2}$ và $a > 0$, @lem:pht-gaussian-data cho $u(0, t) = (1 - 4at)^{-1/2}$. Số này dần tới $\infty$ khi $t \to T_a = \frac{1}{4a}$. Vậy chặn cho $t$ trong @thm:pht-cauchy là cần thiết.
+Với $g(x) = e^{ax^2}$ và $a > 0$, @lem:pht-gaussian-data cho $u(0, t) = (1 - 4at)^{-1/2}$. Số này dần tới $\infty$ khi $t \to T_a = \frac{1}{4a}$. Vậy cận cho $t$ trong @thm:pht-cauchy là cần thiết.
 :::
 
 Giá trị ban đầu tiếp theo không liên tục. Nghiệm ứng với nó dùng hàm sai số

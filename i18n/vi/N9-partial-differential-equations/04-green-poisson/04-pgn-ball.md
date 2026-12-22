@@ -58,7 +58,7 @@ Hàm $|z|^{2-n}$ điều hòa khi $z \ne 0$, và nó là hằng nếu $n = 2$. T
 
 *Bước 2: khối lượng bằng $1$.* Đặt $m(x) = \int_{\partial B(0, r)} K(x, y) \, dS(y)$. Với $|x| \le \rho < r$ và $|y| = r$ ta có $|x - y| \ge r - \rho$. Vậy ở đó $K$ và mọi đạo hàm của nó theo $x$ đều bị chặn, và độ đo $dS$ hữu hạn. Theo @thm:mct-parameter-derivative, ta có thể lấy đạo hàm hai lần dưới dấu tích phân, và các đạo hàm thu được liên tục. Theo bước 1, $m$ điều hòa. Nếu $R$ là một ma trận trực giao thì $K(Rx, Ry) = K(x, y)$, và $dS$ bất biến qua $R$ (@thm:cvar-polar). Vậy $m(Rx) = m(x)$, và $m$ là hằng trên mỗi mặt cầu tâm $0$. Theo tính chất giá trị trung bình, hằng số này bằng $m(0)$. Vì $K(0, y) = \frac{1}{n\omega_n r^{n-1}}$, ta có $m(0) = 1$.
 
-*Bước 3: $u$ điều hòa.* Đặt $M = \max |g|$. Các đạo hàm của $K(x, y) g(y)$ theo $x$ bị chặn bởi các chặn ở bước 2 nhân với $M$. Vậy ta lại có thể lấy đạo hàm dưới dấu tích phân, và $\Delta u(x) = \int \Delta_x K(x, y) g(y) \, dS(y) = 0$.
+*Bước 3: $u$ điều hòa.* Đặt $M = \max |g|$. Các đạo hàm của $K(x, y) g(y)$ theo $x$ bị chặn bởi các cận ở bước 2 nhân với $M$. Vậy ta lại có thể lấy đạo hàm dưới dấu tích phân, và $\Delta u(x) = \int \Delta_x K(x, y) g(y) \, dS(y) = 0$.
 
 *Bước 4: các giá trị biên.* Cho $|x_0| = r$ và $\varepsilon > 0$. Chọn $\delta > 0$ sao cho $|g(y) - g(x_0)| \le \varepsilon$ khi $|y| = r$, $|y - x_0| < \delta$. Cho $|x| < r$ và $|x - x_0| < \frac{\delta}{2}$. Theo bước 2,
 $$ |u(x) - g(x_0)| = \Big| \int K(x, y) \big( g(y) - g(x_0) \big) \, dS(y) \Big| \le \varepsilon + 2M \int_{|y - x_0| \ge \delta} K(x, y) \, dS(y) . $$ {#eq:pgn-near-boundary}

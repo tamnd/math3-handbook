@@ -12,7 +12,7 @@ reviewed_by: ""
 - Một nguồn $f$ thêm vào tích phân theo $s$ của các nghiệm xuất phát với $f(\cdot, s)$ tại thời điểm $s$. Đây là một nghiệm nếu $f$ và các đạo hàm cấp một của nó theo $x$ liên tục và bị chặn (@thm:pht-duhamel).
 - Trên nửa đường thẳng, ta dùng thác triển lẻ hoặc thác triển chẵn. Một bức tường ở nhiệt độ cố định cho $\operatorname{erf}\big( \frac{x}{\sqrt{4kt}} \big)$ (@prop:pht-half-line), và một nhiệt độ bề mặt tuần hoàn cho một sóng tắt dần đến muộn (@prop:pht-cellar).
 - Trên một tập bị chặn, giá trị lớn nhất của một nghiệm nằm trên biên parabolic (@thm:pht-maximum). Vậy các nghiệm là duy nhất và có thể so sánh với nhau (@cor:pht-uniqueness-bounded).
-- Trên $\mathbb{R}^n$, điều tương tự đúng cho các hàm với $u \le Ae^{a|x|^2}$ (@thm:pht-growth). Trong lớp các nghiệm có chặn như vậy cho $|u|$, bài toán Cauchy đặt chỉnh (@cor:pht-well-posed). Không có chặn thì bài toán có vô số nghiệm (@thm:pht-tychonoff).
+- Trên $\mathbb{R}^n$, điều tương tự đúng cho các hàm với $u \le Ae^{a|x|^2}$ (@thm:pht-growth). Trong lớp các nghiệm có cận như vậy cho $|u|$, bài toán Cauchy đặt chỉnh (@cor:pht-well-posed). Không có cận thì bài toán có vô số nghiệm (@thm:pht-tychonoff).
 - Mỗi nghiệm đều trơn theo $(x, t)$ và giải tích theo $x$ ở bên trong (@prop:pht-interior). Vậy với hầu hết dữ kiện, không có nghiệm ngược thời gian.
 - Lược đồ hiện ổn định khi $\tau \le \frac{h^2}{2}$ trong không gian một chiều (@prop:pht-explicit), còn lược đồ ẩn ổn định với mọi $\tau$ (@prop:pht-implicit). Với các nghiệm trơn, cả hai đều có sai số cấp $\tau + h^2$ trong chuẩn cực đại.
 
@@ -26,7 +26,7 @@ reviewed_by: ""
 | $U_T$ | hình trụ không-thời gian U × (0, T] | @sec:pht-maximum |
 | $\Gamma_T$ | biên parabolic của hình trụ | @sec:pht-maximum |
 | $\Phi_S$ | hàm so sánh trở thành vô hạn tại thời điểm S | @sec:pht-growth |
-| $\mathcal{E}_T$ | các nghiệm trên [0, T] có chặn dạng B exp(b\|x\|²) | @sec:pht-growth |
+| $\mathcal{E}_T$ | các nghiệm trên [0, T] có cận dạng B exp(b\|x\|²) | @sec:pht-growth |
 | $\varphi$ | hàm phẳng exp(-1/t²) khi t > 0, và 0 khi t ≤ 0 | @sec:pht-tychonoff |
 | $\lambda$ | tỉ số giữa bước thời gian và bình phương bước không gian | @sec:pht-schemes |
 | $U_j^k$ | giá trị tính được tại x = jh ở thời điểm bằng k lần bước thời gian | @sec:pht-schemes |

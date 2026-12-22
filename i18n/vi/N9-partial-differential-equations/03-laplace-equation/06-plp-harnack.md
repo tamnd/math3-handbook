@@ -45,21 +45,21 @@ Vậy nếu $u \ge 0$ bằng $0$ tại một điểm của một tập liên th�
 
 ## Độ lớn của hằng số
 
-::: example ex:plp-harnack-ball (Các chặn trong một hình cầu)
+::: example ex:plp-harnack-ball (Các cận trong một hình cầu)
 Cho $u \ge 0$ điều hòa trên $B(0, R)$, và cho $|x| = \rho < R$. Với mỗi $s < R - \rho$ ta có $B(x, s) \subseteq B(0, s + \rho)$. Như trong @lem:plp-harnack-step, điều này cho $u(x) \le \big( \frac{s + \rho}{s} \big)^n u(0)$. Cho $s \to R - \rho$:
 $$ u(x) \le \Big( \frac{R}{R - \rho} \Big)^n u(0) . $$ {#eq:plp-harnack-simple}
-Với $n = 3$ và $\rho = \frac{R}{2}$, thừa số bằng $8$. Thừa số tốt nhất là $6$, và chặn dưới tốt nhất là $\frac29 u(0)$.
+Với $n = 3$ và $\rho = \frac{R}{2}$, thừa số bằng $8$. Thừa số tốt nhất là $6$, và cận dưới tốt nhất là $\frac29 u(0)$.
 
-Chương 4 chứng minh các chặn tốt nhất bằng nhân Poisson của hình cầu. Với $n = 3$ chúng là
+Chương 4 chứng minh các cận tốt nhất bằng nhân Poisson của hình cầu. Với $n = 3$ chúng là
 $$ \frac{R(R - \rho)}{(R + \rho)^2} \, u(0) \le u(x) \le \frac{R(R + \rho)}{(R - \rho)^2} \, u(0) . $$ {#eq:plp-harnack-r3}
-Ở đây ta không dùng chúng. Chúng không thể cải thiện được: với $|e| = 1$, hàm $\frac{R(R^2 - |x|^2)}{|x - Re|^3}$ dương và điều hòa trên hình cầu, và bằng $1$ tại $0$. Hàm này đạt hai chặn tại $x = -\rho e$ và $x = \rho e$. @fig:plp-harnack so sánh các chặn.
+Ở đây ta không dùng chúng. Chúng không thể cải thiện được: với $|e| = 1$, hàm $\frac{R(R^2 - |x|^2)}{|x - Re|^3}$ dương và điều hòa trên hình cầu, và bằng $1$ tại $0$. Hàm này đạt hai cận tại $x = -\rho e$ và $x = \rho e$. @fig:plp-harnack so sánh các cận.
 :::
 
 ::: figure fig:plp-harnack {fig=n9-plp-harnack width=0.75}
-Các chặn tốt nhất @eq:plp-harnack-r3 cho một hàm điều hòa dương trên một hình cầu bán kính $R$ trong $\mathbb{R}^3$ với $u(0) = 1$, theo $\rho/R$. Tại $\rho = \frac{R}{2}$ chúng bằng $\frac29$ và $6$. Đường nét đứt là chặn đơn giản @eq:plp-harnack-simple. Các chặn trên dần tới $\infty$ tại biên, và chặn dưới dần tới $0$.
+Các cận tốt nhất @eq:plp-harnack-r3 cho một hàm điều hòa dương trên một hình cầu bán kính $R$ trong $\mathbb{R}^3$ với $u(0) = 1$, theo $\rho/R$. Tại $\rho = \frac{R}{2}$ chúng bằng $\frac29$ và $6$. Đường nét đứt là cận đơn giản @eq:plp-harnack-simple. Các cận trên dần tới $\infty$ tại biên, và cận dưới dần tới $0$.
 :::
 
-Trong mặt phẳng, các chặn là $\frac{R - \rho}{R + \rho}$ và $\frac{R + \rho}{R - \rho}$ (@thm:harm-harnack).
+Trong mặt phẳng, các cận là $\frac{R - \rho}{R + \rho}$ và $\frac{R + \rho}{R - \rho}$ (@thm:harm-harnack).
 
 ## Dãy đơn điệu
 

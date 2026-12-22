@@ -3417,7 +3417,7 @@ N9 Chapter 10 (conservation laws) chose these words. The registry gives luật b
 |---|---|
 | weak solution; jump; fan; breaking time | nghiệm yếu; bước nhảy; quạt; thời điểm vỡ |
 | strictly convex; uniformly convex; strictly concave | lồi ngặt; lồi đều; lõm ngặt |
-| contraction theorem; doubling variables; one-sided bound | định lý co; nhân đôi biến; chặn một phía |
+| contraction theorem; doubling variables; one-sided bound | định lý co; nhân đôi biến; cận một phía |
 | viscosity; vanishing viscosity; traveling wave; N-wave | độ nhớt; độ nhớt triệt tiêu; sóng chạy; sóng N |
 | conservative scheme; monotone scheme; cell; chord | lược đồ bảo toàn; lược đồ đơn điệu; ô; dây cung |
 | traffic flow; traffic light; queue; density | dòng giao thông; đèn giao thông; hàng xe; mật độ |

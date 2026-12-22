@@ -59,7 +59,7 @@ Bây giờ $r_\varepsilon \ge 0$ theo bất đẳng thức Jensen: ta có $f(w) 
 
 Cho $\eta \in C^2(\mathbb{R})$ lồi và $q' = \eta'f'$, và cho $\psi \ge 0$ là một hàm thử có giá nằm trong miền $t \ge 2t_0 > 0$. Với $\varepsilon < t_0$, ta nhân phương trình với $\eta'(u_\varepsilon)\psi$ và lấy tích phân từng phần:
 $$ \iint \big( \eta(u_\varepsilon)\psi_t + q(u_\varepsilon)\psi_x \big) = \iint (r_\varepsilon)_x \eta'(u_\varepsilon)\psi = -\iint r_\varepsilon \big( \eta''(u_\varepsilon)(u_\varepsilon)_x\psi + \eta'(u_\varepsilon)\psi_x \big) . $$ {#eq:pcs-error}
-Chặn @eq:pcs-one-sided cũng đúng cho các giá trị trung bình, với các thời điểm $t - s \ge t_0$. Vậy $(u_\varepsilon)_x \le \frac{1}{\theta t_0}$ trên giá của $\psi$. Vì $r_\varepsilon$, $\eta''$ và $\psi$ đều $\ge 0$, vế phải ít nhất bằng $-C\iint_K r_\varepsilon$, trong đó $K$ là giá của $\psi$ và $C$ không phụ thuộc vào $\varepsilon$.
+Cận @eq:pcs-one-sided cũng đúng cho các giá trị trung bình, với các thời điểm $t - s \ge t_0$. Vậy $(u_\varepsilon)_x \le \frac{1}{\theta t_0}$ trên giá của $\psi$. Vì $r_\varepsilon$, $\eta''$ và $\psi$ đều $\ge 0$, vế phải ít nhất bằng $-C\iint_K r_\varepsilon$, trong đó $K$ là giá của $\psi$ và $C$ không phụ thuộc vào $\varepsilon$.
 
 Trên $K$, ta có $u_\varepsilon \to u$ và $f(u)_\varepsilon \to f(u)$ trong $L^1$ (@prop:lsp-mollify, sau khi đặt $u = 0$ ở xa $K$), và $|f(u_\varepsilon) - f(u)| \le M|u_\varepsilon - u|$. Vậy $\iint_K r_\varepsilon \to 0$. Tương tự, $\eta(u_\varepsilon) \to \eta(u)$ và $q(u_\varepsilon) \to q(u)$ trong $L^1$ trên $K$. Do đó $\iint (\eta(u)\psi_t + q(u)\psi_x) \ge 0$. Ta dùng điều này cho $\eta_\delta$ và $q_\delta$ của @sec:pcs-entropy và cho $\delta \to 0$. Đây chính là @eq:pcs-entropy.
 
@@ -70,7 +70,7 @@ Vì $x$ là một điểm Lebesgue nên tích phân cuối là $o(t)$ khi $t \to
 Bây giờ cho $t_j \to 0$ là một dãy bất kỳ. Bên ngoài một tập có độ đo $0$, điểm $x$ là một điểm Lebesgue và không thuộc tập $N_{t_j}$ nào, nên $u(x, t_j) \to g(x)$. Theo định lý hội tụ bị trội, $\int_{-R}^R |u(x, t_j) - g(x)| \, dx \to 0$. Dãy được chọn tùy ý, nên giới hạn tồn tại khi $t \to 0$. Cùng với Bước 5, $u$ là một nghiệm entropy, và theo @cor:pcs-unique nó là nghiệm duy nhất.
 :::
 
-Chặn @eq:pcs-one-sided mạnh hơn điều kiện entropy. Nó nói rằng $u$ có thể giảm nhanh tùy ý, nhưng độ dốc đi lên của nó không vượt quá $\frac{1}{\theta t}$. Với quạt của phương trình Burgers, độ dốc đúng bằng $\frac1t$. Đây là tính nửa lõm của $U$ (@prop:phj-semiconcave). Chặn này không phụ thuộc vào dữ kiện, và @exr:pcs-oleinik1957 cho thấy nó có thể thay thế các bất đẳng thức @eq:pcs-entropy.
+Cận @eq:pcs-one-sided mạnh hơn điều kiện entropy. Nó nói rằng $u$ có thể giảm nhanh tùy ý, nhưng độ dốc đi lên của nó không vượt quá $\frac{1}{\theta t}$. Với quạt của phương trình Burgers, độ dốc đúng bằng $\frac1t$. Đây là tính nửa lõm của $U$ (@prop:phj-semiconcave). Cận này không phụ thuộc vào dữ kiện, và @exr:pcs-oleinik1957 cho thấy nó có thể thay thế các bất đẳng thức @eq:pcs-entropy.
 
 ## Công thức dưới dạng một chương trình
 

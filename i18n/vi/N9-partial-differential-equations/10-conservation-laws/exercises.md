@@ -54,7 +54,7 @@ Chứng minh @prop:pcs-decay.
 :::
 
 ::: exercise exr:pcs-cole-hopf-proof {level=3}
-Chứng minh @prop:pcs-cole-hopf. Đối với chặn và dữ kiện, trước hết hãy chứng minh rằng $u^\varepsilon(x, t)$ là một trung bình của các giá trị của $g$.
+Chứng minh @prop:pcs-cole-hopf. Đối với cận và dữ kiện, trước hết hãy chứng minh rằng $u^\varepsilon(x, t)$ là một trung bình của các giá trị của $g$.
 :::
 
 ::: exercise exr:pcs-cubic {level=3}
@@ -74,7 +74,7 @@ Lax đã tìm ra hình dạng của một nghiệm sau một thời gian dài. C
 :::
 
 ::: exercise exr:pcs-oleinik1957 {level=4 source=oleinik1957}
-Oleinik đã chứng minh tính duy nhất bằng một chặn một phía, trước định lý của Kruzkov. Cho $f \in C^2(\mathbb{R})$ với $f'' \ge \theta > 0$. Cho $u$ là một nghiệm tích phân nhận dữ kiện như trong @eq:pcs-data, và giả sử có một hằng số $E$ sao cho $u(x + z, t) - u(x, t) \le \frac{Ez}{t}$ với hầu hết $t$, mọi $z > 0$ và hầu hết $x$.
+Oleinik đã chứng minh tính duy nhất bằng một cận một phía, trước định lý của Kruzkov. Cho $f \in C^2(\mathbb{R})$ với $f'' \ge \theta > 0$. Cho $u$ là một nghiệm tích phân nhận dữ kiện như trong @eq:pcs-data, và giả sử có một hằng số $E$ sao cho $u(x + z, t) - u(x, t) \le \frac{Ez}{t}$ với hầu hết $t$, mọi $z > 0$ và hầu hết $x$.
 
 1. Chứng minh rằng $u$ là nghiệm entropy.
 2. Tìm hiểu xem Oleinik chứng minh như thế nào rằng có nhiều nhất một hàm $u$ như vậy. Bà giải phương trình tuyến tính nào?

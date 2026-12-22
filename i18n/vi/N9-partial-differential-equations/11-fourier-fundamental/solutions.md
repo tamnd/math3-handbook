@@ -133,7 +133,7 @@ chính là công thức Poisson @eq:pwv-poisson.
 
 ::: solution exr:pfs-liouville
 1. Ta có $P(2\pi i\xi)\hat u = 0$. Nếu $\chi \in C_c^\infty(\mathbb{R}^n \setminus \{ 0 \})$ thì $\chi/P(2\pi i\xi)$ cũng là một hàm thử, nên $\hat u(\chi) = 0$. Vậy giá của $\hat u$ là tập rỗng hoặc là $\{ 0 \}$, và $\hat u$ là một tổng hữu hạn các đạo hàm của $\delta$ (@prop:lcvx-point-support). Biến đổi ngược của một tổng như vậy là một đa thức.
-2. Hàm $u$ ôn hòa nhờ chặn của nó, và ký hiệu $-4\pi^2|\xi|^2$ chỉ triệt tiêu tại $0$. Vậy $u$ là một đa thức, $u = \sum_j u_j$ với $u_j$ thuần nhất bậc $j$. Với $x$ cố định, đa thức $u(rx) = \sum_j r^j u_j(x)$ theo $r$ không vượt quá $C(1 + r|x|)^N$. Vậy $u_j(x) = 0$ khi $j > N$.
+2. Hàm $u$ ôn hòa nhờ cận của nó, và ký hiệu $-4\pi^2|\xi|^2$ chỉ triệt tiêu tại $0$. Vậy $u$ là một đa thức, $u = \sum_j u_j$ với $u_j$ thuần nhất bậc $j$. Với $x$ cố định, đa thức $u(rx) = \sum_j r^j u_j(x)$ theo $r$ không vượt quá $C(1 + r|x|)^N$. Vậy $u_j(x) = 0$ khi $j > N$.
 
 Phần 1 cũng áp dụng cho toán tử nhiệt. Một nghiệm ôn hòa của $u_t = \Delta u$ trên toàn bộ $\mathbb{R}^n \times \mathbb{R}$ là một đa thức, chẳng hạn $|x|^2 + 2nt$.
 :::
