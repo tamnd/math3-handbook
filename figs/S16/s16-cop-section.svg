@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.3pt" height="132.83pt" viewBox="0 0 175.3 132.83">
 <!-- figure s16-cop-section from figs/S16/s16-cop-figs.py, function section; fig:cop-section -->
-<metadata id="m3-figure">{"name": "s16-cop-section", "source": "figs/S16/s16-cop-figs.py", "function": "section", "labels": ["fig:cop-section"], "sha256": "86c00f22f7946074826f19bccfe3165a7b8c90cba74b5708f58a1c98725ce0a5"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-section", "source": "figs/S16/s16-cop-figs.py", "function": "section", "labels": ["fig:cop-section"], "sha256": "47e9f2a9e43729e18e9b7ff5d0fb3a0607945c3365c477dff0dd52ab076b4038"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -62,9 +62,11 @@
 <path fill="#1f2328" d="M 29.5 98.87 C 29.5 97.94 28.75 97.18 27.81 97.18 C 26.88 97.18 26.12 97.94 26.12 98.87 C 26.12 99.8 26.88 100.56 27.81 100.56 C 28.75 100.56 29.5 99.8 29.5 98.87 Z M 29.5 98.87 "/>
 <path fill="#1f2328" d="M 147.49 39.89 C 147.49 38.96 146.73 38.2 145.8 38.2 C 144.87 38.2 144.12 38.96 144.12 39.89 C 144.12 40.82 144.87 41.58 145.8 41.58 C 146.73 41.58 147.49 40.82 147.49 39.89 Z M 147.49 39.89 "/>
 <path fill="#b45309" d="M 68.83 79.22 C 68.83 78.29 68.07 77.53 67.14 77.53 C 66.21 77.53 65.46 78.29 65.46 79.22 C 65.46 80.15 66.21 80.91 67.14 80.91 C 68.07 80.91 68.83 80.15 68.83 79.22 Z M 68.83 79.22 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 169.77 120.16 L 163.95 120.16 C 163.4 120.16 162.95 120.61 162.95 121.15 L 162.95 126.16 C 162.95 126.7 163.4 127.15 163.95 127.15 L 169.77 127.15 C 170.32 127.15 170.76 126.7 170.76 126.16 L 170.76 121.15 C 170.76 120.61 170.32 120.16 169.77 120.16 Z M 169.77 120.16 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="164.441" y="125.57"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 11.04 2.16 L 5.23 2.16 C 4.68 2.16 4.23 2.61 4.23 3.15 L 4.23 10.16 C 4.23 10.7 4.68 11.15 5.23 11.15 L 11.04 11.15 C 11.59 11.15 12.04 10.7 12.04 10.16 L 12.04 3.15 C 12.04 2.61 11.59 2.16 11.04 2.16 Z M 11.04 2.16 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="5.723" y="7.569"/>
 </g>

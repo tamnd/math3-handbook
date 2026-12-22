@@ -1,0 +1,13 @@
+key: spencer1994
+type: book
+authors: [Joel Spencer]
+title: Ten Lectures on the Probabilistic Method
+edition: 2
+publisher: Society for Industrial and Applied Mathematics
+series: CBMS-NSF Regional Conference Series in Applied Mathematics
+volume: 64
+year: 1994
+isbn: 978-0-89871-325-1
+doi: 10.1137/1.9781611970074
+open: false
+note: Short lectures on the probabilistic method, with a lecture on derandomization that names the method of conditional expectations and treats set balancing.

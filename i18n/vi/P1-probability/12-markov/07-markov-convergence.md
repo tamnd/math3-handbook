@@ -1,7 +1,7 @@
 ---
 title: Hội tụ về phân phối dừng
 source: content/P1-probability/12-markov/07-markov-convergence.md
-source_hash: "79237c8f"
+source_hash: "edca9e4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ $$ d_{TV}(\mu P^n, \pi) \le (1 - \varepsilon)^t \le \frac{1}{1 - \varepsilon} \b
 đây là khẳng định với $C = \frac{1}{1 - \varepsilon}$ và $\alpha = (1 - \varepsilon)^{1/m}$. Các hằng số $m$ và $\varepsilon$ của bổ đề đúng với mọi điểm xuất phát của xích cặp, nên $C$ và $\alpha$ không phụ thuộc vào $\mu$. Với $\mu$ là khối lượng điểm tại $i$, $|P^n(i, j) - \pi(j)| \le d_{TV}(\mu P^n, \pi) \to 0$.
 :::
 
-Chứng minh cho nhiều hơn sự hội tụ: $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ với hai điểm xuất phát bất kỳ. @exr:markov-coupling-glue xây dựng ghép cặp của bổ đề đứng sau bất đẳng thức này: một xích đi theo $Y$ cho đến thời điểm $T$ và theo $X$ sau đó lại là một xích từ $\nu$, và nó khác $X_n$ chỉ khi $T > n$.
+Chứng minh cho nhiều hơn sự hội tụ: $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ với hai điểm xuất phát bất kỳ. @exr:markov-coupling-glue xây dựng ghép cặp của bổ đề đứng sau bất đẳng thức này. Một xích đi theo $Y$ cho đến thời điểm $T$ và theo $X$ sau đó lại là một xích từ $\nu$, và nó khác $X_n$ chỉ khi $T > n$.
 
 Hàm `CouplingTime` của gói Go chạy hai bản sao cho đến khi chúng gặp nhau.
 

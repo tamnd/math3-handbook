@@ -1,0 +1,10 @@
+key: schwartz1950
+type: book
+authors: [Laurent Schwartz]
+title: Théorie des distributions
+series: Actualités Scientifiques et Industrielles 1091 and 1122
+publisher: Hermann
+address: Paris
+year: 1950
+open: false
+note: In French. Two volumes, Tome I (1950, 148 pages) and Tome II (1951, 169 pages), also numbered 9 and 10 of the Publications de l'Institut de Mathématique de l'Université de Strasbourg. Chapter VII of Tome II defines the space of rapidly decreasing functions, shows that the Fourier transform maps it onto itself, and defines the transform of a tempered distribution by duality.

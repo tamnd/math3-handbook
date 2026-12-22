@@ -1,14 +1,14 @@
 ---
 title: Dạng chuẩn Hermite
 source: content/A6-modules/04-pid-modules-at-work/03-pidm-hermite.md
-source_hash: "e493f15b"
+source_hash: "0a565028"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Chỉ dùng phép biến đổi hàng
 
-Dạng chuẩn Smith dùng các phép biến đổi trên hàng và trên cột. Các phép biến đổi hàng giữ nguyên nhóm con sinh bởi các hàng: nếu $H = UA$ với $U$ khả nghịch trên $\mathbb{Z}$, thì mỗi hàng của $H$ là một tổ hợp nguyên của các hàng của $A$, và mỗi hàng của $A = U^{-1}H$ là một tổ hợp nguyên của các hàng của $H$. Nói chung, chỉ với các phép biến đổi hàng thì ta không đạt tới được một ma trận đường chéo, nhưng ta đạt tới được một dạng bậc thang, và với thêm một quy tắc nữa thì dạng bậc thang đó là duy nhất.
+Dạng chuẩn Smith dùng các phép biến đổi trên hàng và trên cột. Các phép biến đổi hàng giữ nguyên nhóm con sinh bởi các hàng. Nếu $H = UA$ với $U$ khả nghịch trên $\mathbb{Z}$, thì mỗi hàng của $H$ là một tổ hợp nguyên của các hàng của $A$, và mỗi hàng của $A = U^{-1}H$ là một tổ hợp nguyên của các hàng của $H$. Nói chung, chỉ với các phép biến đổi hàng thì ta không đạt tới được một ma trận đường chéo, nhưng ta đạt tới được một dạng bậc thang, và với thêm một quy tắc nữa thì dạng bậc thang đó là duy nhất.
 
 ::: definition def:pidm-hermite-form (Dạng chuẩn Hermite)
 Một ma trận nguyên $H$ cỡ $m \times n$ có **dạng chuẩn Hermite** khi, với một $r \geq 0$ nào đó:
@@ -29,9 +29,9 @@ Cho $A$ là một ma trận nguyên cỡ $m \times n$.
 :::
 
 ::: proof
-1. Ta đi qua các cột từ trái sang phải và giữ một biến đếm $r$ cho số phần tử trụ đã tìm được, bắt đầu với $r = 0$. Ở cột $j$, xét các phần tử ở các hàng $r + 1, \dots, m$. Nếu chúng đều bằng $0$, chuyển sang cột tiếp theo. Nếu không, chạy thuật toán Euclid trên chúng bằng các phép biến đổi hàng: chuyển một hàng có $|h_{ij}|$ khác không nhỏ nhất lên hàng $r + 1$, và trừ khỏi mỗi hàng phía dưới bội của hàng $r + 1$ cho bởi phép chia có dư. Mỗi vòng hoặc kết thúc với các số không phía dưới hàng $r + 1$, hoặc làm giảm giá trị tuyệt đối khác không nhỏ nhất, nên quá trình dừng. Đổi dấu hàng $r + 1$ nếu phần tử của nó âm. Sau đó, với mỗi $k \leq r$, trừ $\lfloor h_{kj} / h_{r+1, j} \rfloor$ lần hàng $r + 1$ khỏi hàng $k$, việc này đưa $h_{kj}$ vào $[0, h_{r+1, j})$, rồi cộng $1$ vào $r$. Các phép biến đổi này chỉ thay đổi các hàng phía trên ở cột $j$ và các cột sau nó, nên phần việc đã làm cho các phần tử trụ trước đó được giữ nguyên. Mỗi phép biến đổi là phép nhân bên trái với một ma trận khả nghịch, và $U$ là tích của chúng.
+1. Ta đi qua các cột từ trái sang phải và giữ một biến đếm $r$ cho số phần tử trụ đã tìm được, bắt đầu với $r = 0$. Ở cột $j$, xét các phần tử ở các hàng $r + 1, \dots, m$. Nếu chúng đều bằng $0$, chuyển sang cột tiếp theo. Nếu không, chạy thuật toán Euclid trên chúng bằng các phép biến đổi hàng. Chuyển một hàng có $|h_{ij}|$ khác không nhỏ nhất lên hàng $r + 1$, và trừ khỏi mỗi hàng phía dưới bội của hàng $r + 1$ cho bởi phép chia có dư. Mỗi vòng hoặc kết thúc với các số không phía dưới hàng $r + 1$, hoặc làm giảm giá trị tuyệt đối khác không nhỏ nhất, nên quá trình dừng. Đổi dấu hàng $r + 1$ nếu phần tử của nó âm. Sau đó, với mỗi $k \leq r$, trừ $\lfloor h_{kj} / h_{r+1, j} \rfloor$ lần hàng $r + 1$ khỏi hàng $k$, việc này đưa $h_{kj}$ vào $[0, h_{r+1, j})$, rồi cộng $1$ vào $r$. Các phép biến đổi này chỉ thay đổi các hàng phía trên ở cột $j$ và các cột sau nó, nên phần việc đã làm cho các phần tử trụ trước đó được giữ nguyên. Mỗi phép biến đổi là phép nhân bên trái với một ma trận khả nghịch, và $U$ là tích của chúng.
 
-2. Cho $H$ có dạng chuẩn Hermite với các hàng $h_1, \dots, h_m$ và các phần tử trụ $p_i = h_{i j_i}$, và cho $\Lambda$ là nhóm con sinh bởi các hàng của nó, cũng là nhóm con sinh bởi các hàng của $A$. Mỗi $v \in \Lambda$ có dạng $v = \sum_{i \leq r} c_i h_i$ với các số nguyên $c_i$. Nếu $c_s$ là hệ số khác không đầu tiên, thì dạng bậc thang cho thấy phần tử khác không đầu tiên của $v$ là $c_s p_s$ ở cột $j_s$. Vậy các cột trụ $j_1, \dots, j_r$ là các cột mà tại đó một vectơ nào đó của $\Lambda$ có phần tử khác không đầu tiên, và $p_s$ là giá trị dương nhỏ nhất của phần tử đầu tiên của các vectơ của $\Lambda$ bắt đầu ở cột $j_s$. Cả hai chỉ phụ thuộc vào $\Lambda$.
+2. Cho $H$ có dạng chuẩn Hermite với các hàng $h_1, \dots, h_m$ và các phần tử trụ $p_i = h_{i j_i}$, và cho $\Lambda$ là nhóm con sinh bởi các hàng của nó, cũng là nhóm con sinh bởi các hàng của $A$. Mỗi $v \in \Lambda$ có dạng $v = \sum_{i \leq r} c_i h_i$ với các số nguyên $c_i$. Nếu $c_s$ là hệ số khác không đầu tiên, thì dạng bậc thang cho thấy phần tử khác không đầu tiên của $v$ là $c_s p_s$ ở cột $j_s$. Vậy các cột trụ $j_1, \dots, j_r$ là các cột mà tại đó một vectơ nào đó của $\Lambda$ có phần tử khác không đầu tiên. Phần tử trụ $p_s$ là giá trị dương nhỏ nhất của phần tử đầu tiên của các vectơ của $\Lambda$ bắt đầu ở cột $j_s$. Cả hai chỉ phụ thuộc vào $\Lambda$.
 
 Bây giờ cho $H'$ là một ma trận thứ hai có dạng chuẩn Hermite với các hàng $h'_i$ sinh ra $\Lambda$. Nó có cùng các cột trụ và cùng các phần tử trụ. Giả sử $h_i \neq h'_i$ với một $i \leq r$ nào đó. Hiệu $d = h_i - h'_i$ nằm trong $\Lambda$, và nó bằng $0$ ở các cột cho tới $j_i$, vì cả hai hàng đều bắt đầu bằng $p_i$ ở đó. Viết $d = \sum c_k h_k$. Theo đoạn trên, hệ số khác không đầu tiên là một $c_s$ nào đó với $s > i$, và phần tử của $d$ ở cột $j_s$ là $c_s p_s \neq 0$. Nhưng cả $h_{i j_s}$ lẫn $h'_{i j_s}$ đều nằm trong $[0, p_s)$ theo điều kiện 4, nên hiệu của chúng có giá trị tuyệt đối nhỏ hơn $p_s$. Đây là một mâu thuẫn, nên $H = H'$.
 

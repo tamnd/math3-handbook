@@ -10,7 +10,7 @@ A geodesic triangle on the unit sphere, cut out by three great circles. Its angl
 
 This chapter proves the local Gauss-Bonnet theorem: for a simple region $R$ of a surface, bounded by a curve with corners,
 $$ \oint \kappa_g\,ds + \iint_R K\,dA + \sum \theta_i = 2\pi , $$
-where the $\theta_i$ are the exterior angles at the corners. The proof takes a frame on a chart, measures the turning of the boundary against it, and uses Green's theorem to turn the twisting of the frame into the integral of $K$. The theorem then gives the angle sum of geodesic triangles, Girard's formula for the area of a spherical triangle, the turn of a vector carried around a loop, the slow turning of Foucault's pendulum, and limits on geodesics where $K \le 0$.
+where the $\theta_i$ are the exterior angles at the corners. The proof takes a frame on a chart, measures the turning of the boundary against it, and uses Green's theorem to turn the twisting of the frame into the integral of $K$. The theorem then gives the angle sum of geodesic triangles, Girard's formula for the area of a spherical triangle, and the turn of a vector carried around a loop. It also gives the slow turning of Foucault's pendulum, and limits on geodesics where $K \le 0$.
 
 ## Goals
 

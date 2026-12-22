@@ -1,7 +1,7 @@
 ---
 title: Khử cắt
 source: content/F7-type-theory/04-cut-elimination/04-cutel-hauptsatz.md
-source_hash: "343b97ee"
+source_hash: "b3d05099"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,11 +19,11 @@ Nếu $d_1$ suy dẫn $\Gamma \Rightarrow D$ và $d_2$ suy dẫn $\Gamma, D \Rig
 :::
 
 ::: proof
-Quy nạp theo cặp $(|D|, h(d_1) + h(d_2))$ với thứ tự từ điển: khẳng định có thể được dùng cho một công thức cắt có ít phép nối hơn với chiều cao bất kỳ, và cho cùng công thức cắt với tổng chiều cao nhỏ hơn. Có ba trường hợp.
+Quy nạp theo cặp $(|D|, h(d_1) + h(d_2))$ với thứ tự từ điển. Khẳng định có thể được dùng cho một công thức cắt có ít phép nối hơn với chiều cao bất kỳ, và cho cùng công thức cắt với tổng chiều cao nhỏ hơn. Có ba trường hợp.
 
 *Trường hợp 1: $d_1$ kết thúc bằng một tiên đề hoặc một quy tắc trái.* Khi đó $D$ không đóng vai trò gì trong quy tắc cuối của $d_1$, và phép cắt di chuyển lên trong $d_1$. Nếu $d_1$ là tiên đề $\Gamma', p \Rightarrow p$, thì $D = p$ nằm trong $\Gamma$, và phép co (@thm:cutel-admissible) biến $\Gamma, D \Rightarrow C$ thành $\Gamma \Rightarrow C$. Nếu $d_1$ là $\mathrm{L}{\bot}$, thì $\bot$ nằm trong $\Gamma$ và $\Gamma \Rightarrow C$ là một trường hợp của $\mathrm{L}{\bot}$. Nếu $d_1$ kết thúc bằng $\mathrm{L}{\wedge}$ trên $A \wedge B$, với $\Gamma = \Gamma', A \wedge B$, tiền đề của nó suy dẫn $\Gamma', A, B \Rightarrow D$, và phép nghịch đảo (@prop:cutel-inversion) biến $d_2$ thành một phép suy dẫn của $\Gamma', A, B, D \Rightarrow C$ không cao hơn. Giả thiết quy nạp, với tổng chiều cao nhỏ hơn, cho $\Gamma', A, B \Rightarrow C$, và $\mathrm{L}{\wedge}$ cho $\Gamma \Rightarrow C$. Các quy tắc $\mathrm{L}{\vee}$ và $\mathrm{L}{\to}$ đi theo cùng cách: cắt mỗi tiền đề có vế phải là $D$ với $d_2$ đã được nghịch đảo cho khớp, và giữ nguyên tiền đề trái của $\mathrm{L}{\to}$.
 
-*Trường hợp 2: $d_1$ kết thúc bằng một quy tắc phải, và $d_2$ không kết thúc bằng một quy tắc trái tác động lên $D$.* Lúc này $D$ là phức hợp, và phép cắt di chuyển lên trong $d_2$. Nếu $d_2$ là một tiên đề, nguyên tử $C$ của nó nằm trong $\Gamma, D$ và khác $D$, nên nó nằm trong $\Gamma$ và $\Gamma \Rightarrow C$ là một tiên đề; $\mathrm{L}{\bot}$ cũng vậy. Nếu $d_2$ kết thúc bằng một quy tắc phải, cắt $d_1$ với mỗi tiền đề, sau khi làm yếu $d_1$ bằng $A$ đối với tiền đề $\Gamma, D, A \Rightarrow B$ của $\mathrm{R}{\to}$, rồi áp dụng quy tắc. Nếu $d_2$ kết thúc bằng một quy tắc trái trên một công thức $E$ của $\Gamma$, mỗi tiền đề vẫn có $D$ ở bên trái; cắt nó với $d_1$ đã được nghịch đảo theo vế trái của tiền đề đó (hoặc với chính $d_1$, đối với tiền đề trái của $\mathrm{L}{\to}$), rồi áp dụng quy tắc. Trong mỗi phép cắt này, công thức cắt là $D$, phép suy dẫn lấy từ $d_1$ không cao hơn $d_1$, và tiền đề của $d_2$ thấp hơn $d_2$.
+*Trường hợp 2: $d_1$ kết thúc bằng một quy tắc phải, và $d_2$ không kết thúc bằng một quy tắc trái tác động lên $D$.* Lúc này $D$ là phức hợp, và phép cắt di chuyển lên trong $d_2$. Nếu $d_2$ là một tiên đề, nguyên tử $C$ của nó nằm trong $\Gamma, D$ và khác $D$, nên nó nằm trong $\Gamma$ và $\Gamma \Rightarrow C$ là một tiên đề; $\mathrm{L}{\bot}$ cũng vậy. Nếu $d_2$ kết thúc bằng một quy tắc phải, cắt $d_1$ với mỗi tiền đề, sau khi làm yếu $d_1$ bằng $A$ đối với tiền đề $\Gamma, D, A \Rightarrow B$ của $\mathrm{R}{\to}$, rồi áp dụng quy tắc. Nếu $d_2$ kết thúc bằng một quy tắc trái trên một công thức $E$ của $\Gamma$, mỗi tiền đề vẫn có $D$ ở bên trái. Cắt nó với $d_1$ đã được nghịch đảo theo vế trái của tiền đề đó (hoặc với chính $d_1$, đối với tiền đề trái của $\mathrm{L}{\to}$), rồi áp dụng quy tắc. Trong mỗi phép cắt này, công thức cắt là $D$, phép suy dẫn lấy từ $d_1$ không cao hơn $d_1$, và tiền đề của $d_2$ thấp hơn $d_2$.
 
 *Trường hợp 3: $d_1$ kết thúc bằng quy tắc phải cho $D$ và $d_2$ kết thúc bằng quy tắc trái cho $D$.* Phép cắt là *phép cắt chính*, và ta thay nó bằng các phép cắt trên các phần của $D$.
 
@@ -43,7 +43,7 @@ Phép cắt thứ hai và thứ ba có các tiền đề với chiều cao bất
 @fig:cutel-principal vẽ trường hợp của một phép kéo theo. Giống như các trường hợp 1 và 2, nó có thể làm phép suy dẫn lớn hơn: phép suy dẫn $d_1$ được dùng hai lần, một lần trong phép cắt mới thứ nhất và một lần, qua tiền đề của nó, trong phép cắt thứ hai.
 
 ::: figure fig:cutel-principal {fig=f7-cutel-principal width=1.0}
-Phép cắt chính trên $A \to B$. Phía trên, phép cắt: tiền đề trái $d_1$ của nó kết thúc bằng $\mathrm{R}{\to}$ từ một phép suy dẫn $f_1$ của $\Gamma, A \Rightarrow B$, và tiền đề phải $d_2$ của nó kết thúc bằng $\mathrm{L}{\to}$ từ các phép suy dẫn $e_1$ của $\Gamma, A \to B \Rightarrow A$ và $e_2$ của $\Gamma, B \Rightarrow C$. Phía dưới, ba phép cắt của chứng minh @lem:cutel-cut thay thế nó: lại là phép cắt trên $A \to B$, nhưng với tiền đề thấp hơn $e_1$; sau đó là một phép cắt trên $A$ với $f_1$; rồi một phép cắt trên $B$ với $e_2$. Mỗi phép cắt có công thức cắt của nó ghi bên cạnh tên.
+Phép cắt chính trên $A \to B$. Phía trên, phép cắt: tiền đề trái $d_1$ của nó kết thúc bằng $\mathrm{R}{\to}$ từ một phép suy dẫn $f_1$ của $\Gamma, A \Rightarrow B$, và tiền đề phải $d_2$ của nó kết thúc bằng $\mathrm{L}{\to}$ từ các phép suy dẫn $e_1$ của $\Gamma, A \to B \Rightarrow A$ và $e_2$ của $\Gamma, B \Rightarrow C$. Phía dưới, ba phép cắt của chứng minh @lem:cutel-cut thay thế nó. Đầu tiên lại là phép cắt trên $A \to B$, nhưng với tiền đề thấp hơn $e_1$; sau đó là một phép cắt trên $A$ với $f_1$; rồi một phép cắt trên $B$ với $e_2$. Mỗi phép cắt có công thức cắt của nó ghi bên cạnh tên.
 :::
 
 ::: proof (của @thm:cutel-hauptsatz)
@@ -127,7 +127,7 @@ func elim(d1, d2 *Deriv, steps *int) *Deriv {
 
 1. Thay phép suy dẫn của mỗi tiền đề của quy tắc cuối của $d$ bằng kết quả của nó qua thuật toán này, sao cho các tiền đề không có phép cắt nào.
 2. Nếu quy tắc cuối không phải là một phép cắt, trả về $d$ với các tiền đề mới.
-3. Nếu nó là một phép cắt, áp dụng thủ tục của @lem:cutel-cut (hàm `elim`) cho hai tiền đề, ghi lại công thức cắt, kích thước của các tiền đề, số bước và kích thước của kết quả, rồi trả về kết quả.
+3. Nếu nó là một phép cắt, áp dụng thủ tục của @lem:cutel-cut (hàm `elim`) cho hai tiền đề. Ghi lại công thức cắt, kích thước của các tiền đề, số bước và kích thước của kết quả, rồi trả về kết quả.
 :::
 
 ```go file=examples/F7/seq/cut.go region=cutel-eliminate
@@ -183,7 +183,7 @@ Phép suy dẫn $D_n$ có $n$ phép cắt và $12n + 1$ quy tắc. Phép suy d�
 ::: proof
 Mỗi bổ đề $L_i$ có $11$ quy tắc: $\mathrm{L}{\vee}$ và hai nhánh, mỗi nhánh $5$ quy tắc. Cùng với phép cắt của nó, mỗi tầng có $12$ quy tắc, và tiên đề ở đỉnh cho tổng $12n + 1$.
 
-Cho $r_i$ là kích thước của phép suy dẫn không có phép cắt mà thuật toán tạo ra từ phần của $D_n$ phía trên phép cắt trên $q_{i-1}$, tức là phần bắt đầu bằng phép cắt trên $q_i$; vậy $r_{n+1} = 1$, ứng với tiên đề ở đỉnh, và câu trả lời là $r_1$. Thuật toán khử các phép cắt phía trên trước, nên phép cắt trên $q_i$ được áp dụng cho $L_i$ và cho một phép suy dẫn không có phép cắt $R$ có kích thước $r_{i+1}$. Không quy tắc nào của $R$ tác động lên một công thức của tầng $i$ hay lên $q_i$, nên phép nghịch đảo trên các công thức này và phép co $q_i$ chỉ thay đổi các vế trái của $R$ chứ không thay đổi kích thước của nó. Bây giờ $L_i$ kết thúc bằng $\mathrm{L}{\vee}$, một quy tắc trái (trường hợp 1), nên phép cắt đi vào cả hai nhánh, với hai bản sao đã nghịch đảo của $R$. Trong mỗi nhánh, phép cắt đi qua $\mathrm{L}{\to}$ hai lần, mỗi lần giữ lại tiên đề của tiền đề trái, và gặp tiên đề $q_i \Rightarrow q_i$, trở thành một phép co của $R$. Mỗi nhánh cho $2 + 2 + r_{i+1}$ quy tắc, và cùng với $\mathrm{L}{\vee}$,
+Cho $r_i$ là kích thước của phép suy dẫn không có phép cắt mà thuật toán tạo ra từ phần của $D_n$ phía trên phép cắt trên $q_{i-1}$, tức là phần bắt đầu bằng phép cắt trên $q_i$. Vậy $r_{n+1} = 1$, ứng với tiên đề ở đỉnh, và câu trả lời là $r_1$. Thuật toán khử các phép cắt phía trên trước, nên phép cắt trên $q_i$ được áp dụng cho $L_i$ và cho một phép suy dẫn không có phép cắt $R$ có kích thước $r_{i+1}$. Không quy tắc nào của $R$ tác động lên một công thức của tầng $i$ hay lên $q_i$, nên phép nghịch đảo trên các công thức này và phép co $q_i$ chỉ thay đổi các vế trái của $R$ chứ không thay đổi kích thước của nó. Bây giờ $L_i$ kết thúc bằng $\mathrm{L}{\vee}$, một quy tắc trái (trường hợp 1), nên phép cắt đi vào cả hai nhánh, với hai bản sao đã nghịch đảo của $R$. Trong mỗi nhánh, phép cắt đi qua $\mathrm{L}{\to}$ hai lần, mỗi lần giữ lại tiên đề của tiền đề trái, và gặp tiên đề $q_i \Rightarrow q_i$, trở thành một phép co của $R$. Mỗi nhánh cho $2 + 2 + r_{i+1}$ quy tắc, và cùng với $\mathrm{L}{\vee}$,
 $$ r_i = 2 r_{i+1} + 9. $$
 Vậy $r_i + 9 = 2 (r_{i+1} + 9)$, và $r_1 + 9 = 2^n (r_{n+1} + 9) = 10 \cdot 2^n$.
 :::
@@ -208,7 +208,7 @@ n  cuts  rules  cut-free  G4ip
 @fig:cutel-growth vẽ ba cột này. Mệnh đề nói về đầu ra của một thuật toán. Nó không nói rằng mọi phép suy dẫn không có phép cắt của $\Gamma_n \Rightarrow q_n$ đều lớn, và ta không chứng minh điều đó ở đây. Từ $n = 3$ trở đi, các phép suy dẫn mà G4ip tìm được còn lớn hơn nữa, và tỉ số của chúng với cột không có phép cắt tăng theo $n$ (@exr:cutel-growth-g4ip), vì bộ chứng minh tách trường hợp trên các phép tuyển mà không dùng bổ đề. Mỗi phép cắt trong $D_n$ có công thức cắt là một nguyên tử, nên sự tăng trưởng đến từ việc sao chép chứ không phải từ trường hợp chính. Với các công thức cắt phức hợp, và trong logic vị từ, sự tăng trưởng có thể lớn hơn nhiều; [@troelstra2000] đưa ra các chặn.
 
 ::: figure fig:cutel-growth {fig=f7-cutel-growth width=0.8}
-Kích thước của ba phép suy dẫn của $\Gamma_n \Rightarrow q_n$, theo thang logarit, với $n = 0, \ldots, 10$: phép suy dẫn $D_n$ với $n$ phép cắt ($12n + 1$ quy tắc), phép suy dẫn không có phép cắt được tạo ra từ nó bởi @alg:cutel-eliminate ($10 \cdot 2^n - 9$ quy tắc), và phép suy dẫn mà bộ chứng minh G4ip tìm được. Các giá trị là những giá trị được in ra bởi `seq -growth 10`.
+Kích thước của ba phép suy dẫn của $\Gamma_n \Rightarrow q_n$, theo thang logarit, với $n = 0, \ldots, 10$. Đó là phép suy dẫn $D_n$ với $n$ phép cắt ($12n + 1$ quy tắc), phép suy dẫn không có phép cắt được tạo ra từ nó bởi @alg:cutel-eliminate ($10 \cdot 2^n - 9$ quy tắc), và phép suy dẫn mà bộ chứng minh G4ip tìm được. Các giá trị là những giá trị được in ra bởi `seq -growth 10`.
 :::
 
 ::: check chk:cutel-hauptsatz

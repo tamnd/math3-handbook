@@ -1,0 +1,12 @@
+key: ball2012
+type: article
+authors: [Simeon Ball]
+title: On sets of vectors of a finite vector space in which every subset of basis size is a basis
+journal: Journal of the European Mathematical Society
+volume: 14
+number: 3
+year: 2012
+pages: 733-748
+doi: 10.4171/jems/316
+open: false
+note: "Proves the MDS conjecture for codes over a prime field: a linear MDS code of dimension k over F_p with k at most p has length at most p + 1."

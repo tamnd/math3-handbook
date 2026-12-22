@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi và phương trình vi phân
 source: content/A6-modules/04-pid-modules-at-work/06-pidm-recurrences.md
-source_hash: "e93af820"
+source_hash: "9c0192de"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,10 +66,10 @@ Vậy với đa thức monic $f = \prod (x - \lambda_i)^{m_i}$ có các $\lambda
 :::
 
 ::: proof
-Viết $g = e^{\lambda t}h$. Khi đó $(D - \lambda)g = \lambda e^{\lambda t}h + e^{\lambda t}h' - \lambda e^{\lambda t}h = e^{\lambda t}h'$, và bằng quy nạp $(D - \lambda)^m g = e^{\lambda t}h^{(m)}$. Vậy $(D - \lambda)^m g = 0$ khi và chỉ khi $h^{(m)} = 0$, tức là khi $h$ là một đa thức bậc nhỏ hơn $m$: ta dùng sự kiện một hàm trên $\mathbb{R}$ có đạo hàm $0$ là hàm hằng, áp dụng cho phần thực và phần ảo, rồi lấy tích phân $m$ lần. Với khẳng định thứ hai, @lem:pidm-primary áp dụng cho môđun $\{g : f(D)g = 0\}$ cho thấy môđun này là tổng trực tiếp của các hạt nhân của các $(D - \lambda_i)^{m_i}$, và theo khẳng định thứ nhất, hạt nhân ứng với $\lambda_i$ là tập các $p(t)e^{\lambda_it}$ với $\deg p < m_i$. Trong hạt nhân này, các $t^je^{\lambda_it}$ với $j < m_i$ độc lập tuyến tính: nếu $p(t)e^{\lambda_it} = 0$ với mọi $t$, thì $p(t) = 0$ với mọi $t$ thực, vì $e^{\lambda_it} \neq 0$, nên $p = 0$. Gộp lại, các cơ sở của các hạng tử cho một cơ sở của tổng.
+Viết $g = e^{\lambda t}h$. Khi đó $(D - \lambda)g = \lambda e^{\lambda t}h + e^{\lambda t}h' - \lambda e^{\lambda t}h = e^{\lambda t}h'$, và bằng quy nạp $(D - \lambda)^m g = e^{\lambda t}h^{(m)}$. Vậy $(D - \lambda)^m g = 0$ khi và chỉ khi $h^{(m)} = 0$, tức là khi $h$ là một đa thức bậc nhỏ hơn $m$. Ở bước cuối, một hàm trên $\mathbb{R}$ có đạo hàm $0$ là hàm hằng. Ta áp dụng điều này cho phần thực và phần ảo, rồi lấy tích phân $m$ lần. Với khẳng định thứ hai, @lem:pidm-primary áp dụng cho môđun $\{g : f(D)g = 0\}$ cho thấy môđun này là tổng trực tiếp của các hạt nhân của các $(D - \lambda_i)^{m_i}$. Theo khẳng định thứ nhất, hạt nhân ứng với $\lambda_i$ là tập các $p(t)e^{\lambda_it}$ với $\deg p < m_i$. Trong hạt nhân này, các $t^je^{\lambda_it}$ với $j < m_i$ độc lập tuyến tính: nếu $p(t)e^{\lambda_it} = 0$ với mọi $t$, thì $p(t) = 0$ với mọi $t$ thực, vì $e^{\lambda_it} \neq 0$, nên $p = 0$. Gộp lại, các cơ sở của các hạng tử cho một cơ sở của tổng.
 :::
 
-Với một hệ $u' = Au$, trong đó $A$ là một ma trận phức cỡ $n \times n$, cách nhìn môđun cho biết dạng của các nghiệm trước khi tính bất cứ điều gì. Cho $u$ là một nghiệm. Khi đó $D^ju = A^ju$ với mọi $j$, nên $p(D)u = p(A)u$ với mọi đa thức $p$. Với $p = m_A$ là đa thức tối tiểu, ta có $m_A(D)u = 0$, nên mỗi tọa độ của $u$ bị triệt tiêu bởi $m_A(D)$. Nếu $m_A = \prod (x - \lambda_i)^{e_i}$, thì mỗi tọa độ của mỗi nghiệm là một tổ hợp của các $t^je^{\lambda_it}$ với $j < e_i$, theo @prop:pidm-exp-jordan. Số mũ $e_i$ là cỡ của khối Jordan lớn nhất ứng với $\lambda_i$, phù hợp với @thm:jor-exp-block, và @thm:linear-ode của A1, có chứng minh vẫn đúng theo cùng cách trên $\mathbb{C}$, cho nghiệm với giá trị ban đầu đã cho là $e^{tA}u(0)$.
+Với một hệ $u' = Au$, trong đó $A$ là một ma trận phức cỡ $n \times n$, cách nhìn môđun cho biết dạng của các nghiệm trước khi tính bất cứ điều gì. Cho $u$ là một nghiệm. Khi đó $D^ju = A^ju$ với mọi $j$, nên $p(D)u = p(A)u$ với mọi đa thức $p$. Với $p = m_A$ là đa thức tối tiểu, ta có $m_A(D)u = 0$, nên mỗi tọa độ của $u$ bị triệt tiêu bởi $m_A(D)$. Nếu $m_A = \prod (x - \lambda_i)^{e_i}$, thì mỗi tọa độ của mỗi nghiệm là một tổ hợp của các $t^je^{\lambda_it}$ với $j < e_i$, theo @prop:pidm-exp-jordan. Số mũ $e_i$ là cỡ của khối Jordan lớn nhất ứng với $\lambda_i$, phù hợp với @thm:jor-exp-block. Chứng minh của @thm:linear-ode của A1 vẫn đúng theo cùng cách trên $\mathbb{C}$, và định lý cho nghiệm với giá trị ban đầu đã cho là $e^{tA}u(0)$.
 
 ::: check chk:pidm-recurrences
 1. Giải $a_{n+2} = 6a_{n+1} - 9a_n$ với $a_0 = 1$ và $a_1 = 6$.

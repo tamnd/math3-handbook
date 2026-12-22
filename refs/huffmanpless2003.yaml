@@ -1,0 +1,9 @@
+key: huffmanpless2003
+type: book
+authors: [W. Cary Huffman, Vera Pless]
+title: Fundamentals of Error-Correcting Codes
+publisher: Cambridge University Press
+year: 2003
+doi: 10.1017/cbo9780511807077
+open: false
+note: "A textbook of coding theory from linear codes to self-dual codes, weight enumerators, designs and the bounds."

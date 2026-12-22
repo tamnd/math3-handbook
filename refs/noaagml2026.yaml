@@ -1,0 +1,10 @@
+key: noaagml2026
+type: web
+authors: [Xin Lan, Ralph Keeling]
+title: "Trends in atmospheric carbon dioxide: monthly mean CO2 at Mauna Loa"
+publisher: NOAA Global Monitoring Laboratory
+year: 2026
+url: https://gml.noaa.gov/ccgg/trends/data.html
+accessed: 2026-12-21
+open: true
+note: "The file co2_mm_mlo.txt, created 16 December 2026, with the monthly mean CO2 in ppm from March 1958. The months to April 1974 come from C. David Keeling of the Scripps Institution of Oceanography. The file states that the data are made freely available to the public and the scientific community. The page asks users to credit Xin Lan, NOAA/GML, and Ralph Keeling, Scripps Institution of Oceanography."

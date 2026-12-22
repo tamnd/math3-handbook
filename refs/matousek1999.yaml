@@ -1,0 +1,10 @@
+key: matousek1999
+type: book
+authors: [Jiří Matoušek]
+title: "Geometric Discrepancy: An Illustrated Guide"
+publisher: Springer
+series: Algorithms and Combinatorics 18
+year: 1999
+doi: 10.1007/978-3-642-03942-3
+open: false
+note: A textbook on discrepancy, from the discrepancy of points in the unit square to combinatorial discrepancy, the partial coloring method, the theorem of Spencer and the bounds for arithmetic progressions.

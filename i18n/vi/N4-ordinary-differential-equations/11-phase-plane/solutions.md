@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N4-ordinary-differential-equations/11-phase-plane/solutions.md
-source_hash: "d005d407"
+source_hash: "13ef0219"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Khi $a \to 0$ thì $e \to 0$ và $x(\varphi) \to 0$ đều, nên $T \to 2\pi / w
 ::: solution exr:phpl-index-higher
 1. Trên đường tròn đơn vị $\bar z^2 = e^{-2 i \varphi}$, có góc $-2\varphi$ thay đổi một lượng $-4\pi$. Chỉ số là $-2$.
 2. $z^n = e^{i n \varphi}$ có chỉ số $n$, và $\bar z^n$ có chỉ số $-n$. Vậy mọi số nguyên đều là chỉ số của một điểm cân bằng nào đó.
-3. $\mathbf{f}(\cos\varphi, \sin\varphi) = (\cos^2\varphi, -\sin\varphi)$ có thành phần thứ nhất $\ge 0$, và nó bằng $(0, \mp 1)$ chỉ tại $\varphi = \pm\frac{\pi}{2}$. Vậy góc của nó ở trong $[-\frac{\pi}{2}, \frac{\pi}{2}]$, và độ thay đổi của góc là $0$. Chỉ số là $0$. Gần $\mathbf{0}$, trường hướng sang phải ở mọi nơi ngoài trục $y$, và hướng về phía trục $x$: bên trái các quỹ đạo đi vào như tại một điểm nút, bên phải chúng rời đi như tại một điểm yên ngựa, một điểm yên-nút.
+3. $\mathbf{f}(\cos\varphi, \sin\varphi) = (\cos^2\varphi, -\sin\varphi)$ có thành phần thứ nhất $\ge 0$, và nó bằng $(0, \mp 1)$ chỉ tại $\varphi = \pm\frac{\pi}{2}$. Vậy góc của nó ở trong $[-\frac{\pi}{2}, \frac{\pi}{2}]$, và độ thay đổi của góc là $0$. Chỉ số là $0$. Gần $\mathbf{0}$, trường hướng sang phải ở mọi nơi ngoài trục $y$, và hướng về phía trục $x$. Bên trái các quỹ đạo đi vào như tại một điểm nút, và bên phải chúng rời đi như tại một điểm yên ngựa: điểm này là một điểm yên-nút.
 4. Với $n \ge 2$ và trong phần 3, $\det D\mathbf{f}(\mathbf{0}) = 0$, nên @prop:phpl-index-types không áp dụng được. Với $n = 1$ các định thức là $1$ và $-1$, và các chỉ số khớp với mệnh đề đó.
 :::
 
@@ -180,14 +180,14 @@ Dọc theo một quỹ đạo thì $dx = f \, dt$ và $dy = g \, dt$, nên $f \,
 :::
 
 ::: solution exr:phpl-volterra-paper
-1. Các phương trình của Volterra là $x' = x(a - b y)$ cho con mồi và $y' = y(-c + d x)$ cho vật săn mồi, với $a$ là tốc độ tăng trưởng của con mồi khi không có vật săn mồi, $c$ là tốc độ tử vong của vật săn mồi khi không có con mồi, và $b$, $d$ là các tốc độ gặp nhau.
+1. Các phương trình của Volterra là $x' = x(a - b y)$ cho con mồi và $y' = y(-c + d x)$ cho vật săn mồi. Ở đây $a$ là tốc độ tăng trưởng của con mồi khi không có vật săn mồi, $c$ là tốc độ tử vong của vật săn mồi khi không có con mồi, và $b$, $d$ là các tốc độ gặp nhau.
 2. Định luật chu trình tuần hoàn nói rằng các quần thể biến thiên tuần hoàn, với chu kỳ chỉ phụ thuộc vào các hằng số và các giá trị ban đầu. Định luật bảo toàn các giá trị trung bình nói rằng các giá trị trung bình trên một chu kỳ không phụ thuộc vào các giá trị ban đầu. Chúng là khẳng định thứ nhất của @thm:phpl-lotka-volterra và @eq:phpl-lv-averages.
 3. Hệ mới là $x' = x(a - \varepsilon - b y)$, $y' = y(-c - \varepsilon + d x)$, lại có dạng của @def:phpl-lotka-volterra, với $a - \varepsilon > 0$ và $c + \varepsilon$ thay cho $a$ và $c$. Theo @eq:phpl-lv-averages các giá trị trung bình là $(c + \varepsilon)/d$ và $(a - \varepsilon)/b$.
 4. Trong chiến tranh $\varepsilon$ nhỏ hơn. Theo phần 3, giá trị trung bình của vật săn mồi tăng lên và của con mồi giảm xuống, nên tỉ lệ vật săn mồi trong sản lượng đánh bắt tăng lên, như D'Ancona đã nhận thấy.
 :::
 
 ::: solution exr:phpl-lotka-paper
-1. Vật chủ của Lotka đóng vai con mồi $x$ và ký sinh trùng đóng vai vật săn mồi $y$. Hằng số $a$ là tốc độ tăng của vật chủ khi không có ký sinh trùng, $c$ là tốc độ giảm của ký sinh trùng khi không có vật chủ, $b$ là tốc độ ký sinh trùng tiêu diệt vật chủ, và $d$ là tốc độ vật chủ nuôi ký sinh trùng.
+1. Vật chủ của Lotka đóng vai con mồi $x$ và ký sinh trùng đóng vai vật săn mồi $y$. Hằng số $a$ là tốc độ tăng của vật chủ khi không có ký sinh trùng, $c$ là tốc độ giảm của ký sinh trùng khi không có vật chủ. Hằng số $b$ là tốc độ ký sinh trùng tiêu diệt vật chủ, và $d$ là tốc độ vật chủ nuôi ký sinh trùng.
 2. Tách biến cho $\frac{a - b y}{y} \, dy = \frac{-c + d x}{x} \, dx$. Lấy tích phân được $a \log y - b y = -c \log x + d x + \text{const}$, tức là $H(x, y) = \text{const}$.
 3. Với $x = c/d + u$ và $y = a/b + v$, các phương trình tuyến tính là $u' = -\frac{b c}{d} v$ và $v' = \frac{a d}{b} u$. Vậy $u'' = -a c \, u$, với chu kỳ $2\pi / \sqrt{a c}$.
 4. Với @ex:phpl-lv-numbers, $a c = 2$ và $2\pi/\sqrt2 = 4.4429$. Các chu kỳ từ $4.4455$ đến $5.3754$ tăng theo kích thước của chu trình, nên chu kỳ của các dao động nhỏ chỉ là giới hạn với các chu trình nhỏ.

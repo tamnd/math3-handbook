@@ -1,0 +1,12 @@
+key: luby1986
+type: article
+authors: [Michael Luby]
+title: A Simple Parallel Algorithm for the Maximal Independent Set Problem
+journal: SIAM Journal on Computing
+volume: 15
+number: 4
+year: 1986
+pages: 1036-1053
+doi: 10.1137/0215074
+open: false
+note: Gives a parallel algorithm for a maximal independent set that needs only pairwise independence, and removes its random bits by a search of a small sample space.

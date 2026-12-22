@@ -1,0 +1,5 @@
+title: "The Fourier transform on $\\mathbb{R}^n$"
+budget: 30
+concepts: [fourier-transform, schwartz-space, fourier-inversion-formula, multiplication-formula]
+figures: [n8-ftr-opening, n8-ftr-pairs, n8-ftr-dilation, n8-ftr-riemann-lebesgue, n8-ftr-smoothness, n8-ftr-gaussian, n8-ftr-schwartz, n8-ftr-inversion, n8-ftr-ball]
+sources: [fourier1822, poisson1823, annaratone1997, riemann1867, lebesgue1906, bochner1932, wiener1933, schwartz1948, schwartz1950, steinweiss1971, steinshakarchi2003a, katznelson2004, folland1999, watson1922, olver2026, mathlib2026]

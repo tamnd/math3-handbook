@@ -10,9 +10,9 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from s4kit_rnd4 import LIGHT, line_with_ticks, rect, rnd, tex  # noqa: E402
+from s4kit_rnd4 import LIGHT, line_with_ticks, rnd, tex  # noqa: E402
 
-from mhb.figlib import FULL, figure  # noqa: E402
+from mhb.figlib import FILL, FULL, figure  # noqa: E402
 from mhb.figlib.school import kid  # noqa: E402
 
 HIT = [n for n in range(4000, 5000) if rnd(n, 100) == 4400]
@@ -25,8 +25,9 @@ SC = 12.5 / 200
 def range_(c):
     kid(c)
     X = line_with_ticks(c, 4300, 4500, SC, 10, every=5, size="normalsize", arrows="")
-    rect(c, X(LO), -0.12, X(HI), 0.12, fill=LIGHT, color="accent", width=0.6)
-    c.segment((X(LO), 0), (X(HI), 0), color="accent", width=2.0)
+    band = [(X(LO), -0.12), (X(HI), -0.12), (X(HI), 0.12), (X(LO), 0.12)]
+    c.polygon(band, color=None, fill=LIGHT, layer=FILL)    # under the line, so the line shows through
+    c.polygon(band, color="accent", width=0.6)
     for v in (LO, HI):
         c.circle((X(v), 0), 0.1, color=None, fill="accent")
     c.label((X(HI), 0.2), tex(HI), pos="above", size="normalsize", color="accent", gap=1.0)

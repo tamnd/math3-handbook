@@ -1,0 +1,12 @@
+key: sugiyama1975
+type: article
+authors: [Yasuo Sugiyama, Masao Kasahara, Shigeichi Hirasawa, Toshihiko Namekawa]
+title: A method for solving key equation for decoding Goppa codes
+journal: Information and Control
+volume: 27
+number: 1
+year: 1975
+pages: 87-99
+doi: 10.1016/s0019-9958(75)90090-x
+open: false
+note: "Solves the key equation of Goppa and BCH decoding with Euclid's algorithm for polynomials."

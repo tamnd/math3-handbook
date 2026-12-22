@@ -1,7 +1,7 @@
 ---
 title: Các hệ quả đầu tiên
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/04-ggb-consequences.md
-source_hash: "ff833d0f"
+source_hash: "7dade63a"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cho $R$ là một miền chính quy của một mặt định hướng. Khi đó
 ::: proof
 Theo @thm:ggb-gauss-bonnet-region, $2\pi\chi(\mathcal{T})$ bằng vế trái của @eq:ggb-gauss-bonnet-region, vốn phụ thuộc vào $R$ và vào định hướng của $S$, nhưng không phụ thuộc vào $\mathcal{T}$. Vậy $\chi(\mathcal{T})$ như nhau với mọi $\mathcal{T}$.
 
-Với khẳng định thứ hai, cho $\mathcal{T}$ là một phép tam giác phân của $R$. Một tam giác $T$ của $\mathcal{T}$ là $\mathbf{x}(D)$ với một bản đồ dương $\mathbf{x}$ và một miền $D$ của mặt phẳng như trong @def:lgb-simple-region. Khi đó $\varphi \circ \mathbf{x}$ là một bản đồ của mặt ảnh, và nếu nó không dương, nó trở thành dương khi ta hoán đổi $u$ và $v$ và lấy đối xứng $D$ qua đường chéo. Ảnh của biên của $T$ là một đường cong đóng có các cạnh thuộc lớp $C^2$ với vận tốc khác không, vì $d\varphi$ là đơn ánh, nên sau khi đổi sang tham số độ dài cung nó là một đa giác cong. Nó không có điểm lùi, vì $d\varphi$ ánh xạ hai vectơ ngược hướng thành hai vectơ ngược hướng, và hai vectơ không ngược hướng thành hai vectơ không ngược hướng. Vậy $\varphi(T)$ là một tam giác. Ánh xạ $\varphi$ là đơn ánh, nên nó giữ các điều kiện của @def:ggb-triangulation, và $\varphi(\mathcal{T})$ là một phép tam giác phân của $\varphi(R)$ với cùng $V$, $E$ và $F$. Tương tự, $\varphi$ ánh xạ các đường cong biên của $R$ thành các đa giác cong, nên $\varphi(R)$ là một miền chính quy.
+Với khẳng định thứ hai, cho $\mathcal{T}$ là một phép tam giác phân của $R$. Một tam giác $T$ của $\mathcal{T}$ là $\mathbf{x}(D)$ với một bản đồ dương $\mathbf{x}$ và một miền $D$ của mặt phẳng như trong @def:lgb-simple-region. Khi đó $\varphi \circ \mathbf{x}$ là một bản đồ của mặt ảnh, và nếu nó không dương, nó trở thành dương khi ta hoán đổi $u$ và $v$ và lấy đối xứng $D$ qua đường chéo. Ảnh của biên của $T$ là một đường cong đóng có các cạnh thuộc lớp $C^2$ với vận tốc khác không, vì $d\varphi$ là đơn ánh. Vậy sau khi đổi sang tham số độ dài cung nó là một đa giác cong. Nó không có điểm lùi, vì $d\varphi$ ánh xạ hai vectơ ngược hướng thành hai vectơ ngược hướng, và hai vectơ không ngược hướng thành hai vectơ không ngược hướng. Vậy $\varphi(T)$ là một tam giác. Ánh xạ $\varphi$ là đơn ánh, nên nó giữ các điều kiện của @def:ggb-triangulation, và $\varphi(\mathcal{T})$ là một phép tam giác phân của $\varphi(R)$ với cùng $V$, $E$ và $F$. Tương tự, $\varphi$ ánh xạ các đường cong biên của $R$ thành các đa giác cong, nên $\varphi(R)$ là một miền chính quy.
 :::
 
 Vậy ta có thể viết $\chi(R)$, đặc trưng Euler của miền chính quy $R$, và $\chi(S)$ cho một mặt compact. Mọi mặt đều có một phép tam giác phân (@thm:ggb-triangulations-exist), nên $\chi(S)$ luôn được xác định. Định lý Gauss-Bonnet toàn cục giờ được viết là

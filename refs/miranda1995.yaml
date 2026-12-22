@@ -1,0 +1,12 @@
+key: miranda1995
+type: book
+authors: [Rick Miranda]
+title: Algebraic Curves and Riemann Surfaces
+publisher: American Mathematical Society
+address: Providence, RI
+series: Graduate Studies in Mathematics 5
+year: 1995
+isbn: 978-0-8218-0268-7
+doi: 10.1090/gsm/005
+open: false
+note: Starts from charts and plane curves, assumes from the start that a compact Riemann surface has many meromorphic functions, and computes divisors, linear systems and the Riemann-Roch theorem on many examples.

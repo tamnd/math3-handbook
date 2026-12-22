@@ -1,0 +1,9 @@
+title: "Chuỗi Fourier trong ứng dụng: bất đẳng thức đẳng chu, sự phân bố đều của Weyl và phương trình truyền nhiệt trên đường tròn"
+budget: 28
+concepts: [wirtinger-inequality, weyl-criterion, heat-kernel-circle, vallee-poussin-kernel]
+figures: [n8-fwrk-opening, n8-fwrk-wirtinger, n8-fwrk-curve, n8-fwrk-weyl, n8-fwrk-digits, n8-fwrk-heat, n8-fwrk-heat-kernel, n8-fwrk-weierstrass, n8-fwrk-vallee-poussin]
+sources: [fourier1822, hurwitz1902, blaschke1916, weyl1910, weyl1916, hardy1916, bohl1909, sierpinski1910, benford1938, newcomb1881, duboisreymond1875, kuipers1974, steinshakarchi2003a, korner1988, mathlib2026]
+source: content/N8-fourier-analysis/04-series-at-work/chapter.yaml
+source_hash: "aca796ae"
+translator: agent
+reviewed_by: ""

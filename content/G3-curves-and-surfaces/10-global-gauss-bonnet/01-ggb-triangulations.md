@@ -30,17 +30,17 @@ The vertices and the edges of the triangulation are those of its triangles. We w
 
 Condition 2 forbids a vertex of one triangle in the middle of an edge of another, and it forbids two triangles with two common edges.
 
-Two triangles with a common edge run through it in opposite directions, when each of them carries its positively oriented boundary. Each triangle lies on the left of its boundary, and the two triangles lie on the two sides of the edge, so seen from the side to which $\mathbf{N}$ points, one of them runs the edge one way and the other runs it back. @fig:ggb-proof in @sec:ggb-theorem shows it.
+Two triangles with a common edge run through it in opposite directions, when each of them carries its positively oriented boundary. Each triangle lies on the left of its boundary, and the two triangles lie on the two sides of the edge. So, seen from the side to which $\mathbf{N}$ points, one of them runs the edge one way and the other runs it back. @fig:ggb-proof in @sec:ggb-theorem shows it.
 
 Triangulations exist, and they can be made as fine as we like. The theorem was proved for topological surfaces by Radó in 1925 [@rado1925]. For a regular region of a smooth surface one can also ask that the edges be smooth curves, as we do. We state the theorem and do not prove it.
 
 ::: theorem thm:ggb-triangulations-exist (Triangulations exist)
-Let $R$ be a regular region of $S$, let $\{W_j\}$ be a family of open sets of $S$ that cover $R$, and let $P$ be a finite set of points of $R$ that are not on its boundary. Then $R$ has a triangulation in which each triangle lies in one of the sets $W_j$, each vertex of a boundary curve of $R$ is a vertex, and each point of $P$ lies inside a triangle, not on an edge.
+Let $R$ be a regular region of $S$, and let $\{W_j\}$ be a family of open sets of $S$ that cover $R$. Let $P$ be a finite set of points of $R$ that are not on its boundary. Then $R$ has a triangulation in which each triangle lies in one of the sets $W_j$ and each vertex of a boundary curve of $R$ is a vertex. In the same triangulation, each point of $P$ lies inside a triangle, not on an edge.
 :::
 
 ## Two examples
 
-The sphere. Let $\Delta$ be a regular tetrahedron with its centre at the origin, and project its surface from the origin onto the unit sphere $S^2$, by $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$. An edge of $\Delta$ lies in a plane through the origin, so it goes to an arc of a great circle. The four faces go to four triangles, each with the area $\pi$, a quarter of the sphere. Each of them lies in an open hemisphere, the one centred at the image of the centre of its face, and the projection from the origin to the tangent plane at that centre is a chart that contains it. Two triangles meet in one edge, so the four triangles form a triangulation of $S^2$ with
+The sphere. Let $\Delta$ be a regular tetrahedron with its centre at the origin, and project its surface from the origin onto the unit sphere $S^2$, by $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$. An edge of $\Delta$ lies in a plane through the origin, so it goes to an arc of a great circle. The four faces go to four triangles, each with the area $\pi$, a quarter of the sphere. Each of them lies in an open hemisphere, the one centred at the image of the centre of its face. The projection from the origin to the tangent plane at that centre is a chart that contains it. Two triangles meet in one edge, so the four triangles form a triangulation of $S^2$ with
 $$ V = 4 , \qquad E = 6 , \qquad F = 4 . $$
 The same projection works for each convex polyhedron with triangular faces, and for any convex polyhedron after its faces are cut into triangles. The octahedron gives a triangulation of $S^2$ with $6$, $12$ and $8$, and the icosahedron one with $12$, $30$ and $20$.
 

@@ -1,0 +1,12 @@
+key: lotka1931b
+type: article
+authors: [Alfred J. Lotka]
+title: The extinction of families, II
+journal: Journal of the Washington Academy of Sciences
+volume: 21
+number: 18
+pages: 453-459
+year: 1931
+url: https://archive.org/details/sim_washington-academy-of-sciences-journal_1931-11-04_21_18
+open: true
+note: Smooths the law of Part I. For n from 1 to 10 sons it fits 0.4099 times 0.5586 to the power n by least squares on the logarithms. It sets 0.4828 for no son, so that the eleven terms add up to 1. Lotka prints 0.8715 for the chance of extinction, against 0.8797 from the crude law. With the ten terms the root is 0.8704, and with the full geometric series it is 0.8726.

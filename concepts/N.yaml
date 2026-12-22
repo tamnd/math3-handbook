@@ -8689,6 +8689,46 @@
   home: N8/03-l2-theory/06-ltwo-measures
   prerequisites: [positive-definite-sequence, fourier-stieltjes-coefficient, positive-linear-functional, radon-measure, weak-star-topology, fejer-kernel]
   mathlib: none
+- id: fourier-transform
+  term:
+    en: Fourier transform
+    vi: biến đổi Fourier
+  forms:
+    en: [Fourier transforms, Fourier integral transform]
+    vi: [các biến đổi Fourier, phép biến đổi Fourier]
+  home: N8/05-fourier-transform/01-ftr-examples
+  prerequisites: [lebesgue-integral, lp-space, fourier-series]
+  mathlib: VectorFourier.fourierIntegral
+- id: schwartz-space
+  term:
+    en: Schwartz space
+    vi: không gian Schwartz
+  forms:
+    en: [rapidly decreasing function, rapidly decreasing functions, Schwartz function, Schwartz functions]
+    vi: [hàm giảm nhanh, các hàm giảm nhanh, hàm Schwartz]
+  home: N8/05-fourier-transform/05-ftr-schwartz
+  prerequisites: [smooth-function, fourier-transform]
+  mathlib: SchwartzMap
+- id: fourier-inversion-formula
+  term:
+    en: Fourier inversion formula
+    vi: công thức nghịch đảo Fourier
+  forms:
+    en: [Fourier inversion theorem, inverse Fourier transform]
+    vi: [định lý nghịch đảo Fourier, biến đổi Fourier ngược]
+  home: N8/05-fourier-transform/06-ftr-inversion
+  prerequisites: [fourier-transform, convolution-of-functions, schwartz-space]
+  mathlib: MeasureTheory.Integrable.fourierInv_fourier_eq
+- id: multiplication-formula
+  term:
+    en: multiplication formula
+    vi: công thức nhân
+  forms:
+    en: [multiplication formula for the Fourier transform]
+    vi: [công thức nhân của biến đổi Fourier]
+  home: N8/05-fourier-transform/06-ftr-inversion
+  prerequisites: [fourier-transform]
+  mathlib: SchwartzMap.integral_fourier_mul_eq
 - id: plancherel-theorem
   term:
     en: Plancherel's theorem

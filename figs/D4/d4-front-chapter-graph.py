@@ -69,7 +69,7 @@ assert all(reaches(ARROWS, a, b) for a, b in EDGES)   # every use is shown by a 
 # wide enough for its title.
 ROW = {1: 0, 2: 1, 3: 1, 5: 1, 6: 1, 10: 1, 4: 2, 11: 2, 7: 3, 8: 3, 9: 4, 12: 4}
 X = {2: 1.15, 3: 3.7, 5: 6.25, 6: 9.05, 10: 11.85, 1: 6.25, 4: 3.7, 11: 11.7, 7: 2.2, 8: 5.2, 9: 3.8, 12: 6.6}
-BW = {c: 2.3 for c in TITLES} | {6: 2.8, 11: 2.8}
+BW = {c: 2.3 for c in TITLES} | {4: 2.6, 6: 2.8, 11: 2.8}   # 4 is wider for its Vietnamese title
 BH, STEP = 0.85, 1.4
 Y = {c: -STEP * ROW[c] for c in TITLES}
 for r in range(5):

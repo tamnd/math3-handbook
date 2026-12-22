@@ -1,0 +1,12 @@
+key: golay1949
+type: article
+authors: [Marcel J. E. Golay]
+title: Notes on digital coding
+journal: Proceedings of the IRE
+volume: 37
+number: 6
+year: 1949
+pages: "657"
+doi: 10.1109/jrproc.1949.233620
+open: false
+note: A one-page note that gives the binary code of length 23 that corrects three errors and the ternary code of length 11 that corrects two.

@@ -1,7 +1,7 @@
 ---
 title: Các định đề của Euclid
 source: content/G2-classical-geometry/01-hilbert-axioms/01-hax-euclid.md
-source_hash: "82d47f53"
+source_hash: "b48dbaae"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,7 @@ Quyển I của [bộ Cơ sở của Euclid]{.idx} bắt đầu với 23 định
 2. kéo dài liên tục một đoạn thẳng hữu hạn thành một đường thẳng;
 3. vẽ một đường tròn với tâm và khoảng cách bất kỳ;
 4. mọi góc vuông đều bằng nhau;
+
 5. nếu một đường thẳng cắt hai đường thẳng và tạo thành các góc trong cùng phía có tổng nhỏ hơn hai góc vuông, thì hai đường thẳng đó, nếu được kéo dài vô hạn, sẽ gặp nhau ở phía có các góc nhỏ hơn hai góc vuông.
 
 Các khái niệm chung là các quy tắc tổng quát về các đại lượng. Khái niệm thứ nhất nói rằng những thứ cùng bằng một thứ thì bằng nhau. Khái niệm cuối nói rằng toàn thể lớn hơn bộ phận.
