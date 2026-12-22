@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A7-commutative-algebra/08-completion-artin-rees/exercises.md
-source_hash: "d902b415"
+source_hash: "f10a0b9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Rees đã chứng minh bổ đề và định lý giao thông qua một vành l�
 :::
 
 ::: exercise exr:acmp-compute {level=2 compute=true}
-Chạy @alg:acmp-newton với $f = x^2 + 1$, $p = 5$ và $a = 2$ cho $n = 2, \dots, 6$. Sau đó tính sáu chữ số đầu tiên của nghiệm bằng @alg:acmp-digits, và so sánh. Trường hợp $n = 1000$ cần bao nhiêu lần tính giá trị của $f$?
+Chạy @alg:acmp-newton với $f = x^2 + 1$, $p = 5$ và $a = 2$ cho $n = 2, \dots, 6$. Sau đó tính sáu chữ số đầu tiên của nghiệm bằng @alg:acmp-digits (với $b = 1$), và so sánh. Trường hợp $n = 1000$ cần bao nhiêu lần tính giá trị của $f$?
 :::
 
 ::: exercise exr:acmp-lean {level=2 lean=true}

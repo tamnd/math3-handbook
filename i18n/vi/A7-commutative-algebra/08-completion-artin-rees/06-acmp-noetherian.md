@@ -1,7 +1,7 @@
 ---
 title: "Đầy đủ hóa là Noether"
 source: content/A7-commutative-algebra/08-completion-artin-rees/06-acmp-noetherian.md
-source_hash: "a57bbee1"
+source_hash: "1406fba8"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,6 @@ Với $R = \mathbb{Z}_5$ và $\mathfrak{a} = (5)$, vành $\operatorname{gr}_{\ma
 
 ::: check chk:acmp-noetherian
 1. Tìm $\operatorname{in}(f)$ với $f = 50$ trong $\mathbb{Z}$ và $\mathfrak{a} = (5)$, và với $f = y^2 - x^2 - x^3$ trong $k[x, y]$ và $\mathfrak{a} = (x, y)$.
-2. Chứng minh rằng $\operatorname{in}(f)\operatorname{in}(g)$ có thể bằng $0$ với $f$ và $g$ khác không. Dùng $A = k[x]/(x^2)$.
+2. Chứng minh rằng $\operatorname{in}(f)\operatorname{in}(g)$ có thể bằng $0$ với $f$ và $g$ khác không. Dùng $A = k[x]/(x^2)$ và $\mathfrak{a} = (x)$.
 3. Đầy đủ hóa của $k[x, y]/(xy)$ theo $(x, y)$ có là Noether không? Nó có là miền nguyên không?
 :::
