@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:grsm-klein
 1. In both vectors each product in $Q$ has a factor $0$, so $Q = 0$ and both lines exist. All products in $B$ are $0$, too, so the lines meet. The first line goes through $[0 : 1 : 0 : 0]$ and $[-1 : 0 : 0 : 1]$, the second one through $[0 : 0 : 0 : 1]$ and $[1 : 1 : 0 : 0]$. The common point is $[1 : 1 : 0 : -1]$.
-2. Two of the lines meet in a point $a$ and span a plane $h$ (if two of the lines are equal, the claim is clear from the third). The third line meets both. If it does not contain $a$, it meets them in two different points of $h$, so it lies in $h$.
+2. Let the lines be different. Two of them meet in a point $a$ and span a plane $h$. The third line meets both. If it does not contain $a$, it meets them in two different points of $h$, so it lies in $h$. If two of the lines are equal, the claim holds, since two lines that meet lie in a plane.
 3. Infinitely many. The planes $\Pi_a$ contain the line $L$ for each point $a \in L$, and the planes $\Pi_h$ for each plane $h \supset L$. So the point $L$ of the quadric lies on two families of planes, one for the points on $L$ and one for the planes through $L$. Each family is parametrized by a $\mathbb{P}^1$.
 :::
 
