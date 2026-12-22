@@ -16,10 +16,16 @@ means the finite sum over the $i$ with $c_i \neq 0$, and it is a [linear combina
 A family $(v_i)_{i \in I}$ in $V$ is an **independent family** when the only family $(c_i)_{i \in I}$ of finite support with $\sum_{i \in I} c_i v_i = 0$ is the zero family, $c_i = 0$ for all $i$. Otherwise the family is dependent.
 :::
 
+::: lean def:fld-family-independent
+:::
+
 So a family is independent exactly when each of its finite parts is independent in the sense of @def:linearly-independent. A family with $v_1 = v_2$ is dependent, since $1 \cdot v_1 + (-1) v_2 = 0$, while the set $\{v_1, v_2\}$ has only one element. This is why we work with families: a list of vectors counts its vectors with their repeats, and so does a family. A set of vectors is independent when the family indexed by the set itself, $(v)_{v \in S}$, is independent.
 
 ::: definition def:fld-basis-family (Basis)
 A basis of $V$ is an independent family $(v_i)_{i \in I}$ whose span is $V$.
+:::
+
+::: lean def:fld-basis-family
 :::
 
 For a finite $I$ this is @def:basis of A1. As there, each vector $v$ is a combination of a basis in exactly one way: if $\sum c_i v_i = \sum d_i v_i$, then the finite combination $\sum (c_i - d_i) v_i$ is zero, so $c_i = d_i$ for all $i$. The family $(c_i)$ is the family of coordinates of $v$, and it has finite support.

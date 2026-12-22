@@ -1,7 +1,7 @@
 ---
 title: Ma trận tam giác khối
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/04-inv-block-triangular.md
-source_hash: "b2274840"
+source_hash: "9350c02b"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Khối $D$ cũng có một ý nghĩa: nó là ma trận của một toán tử t
 Cho $U$ bất biến dưới $T$. **Toán tử thương** $T/U \colon V/U \to V/U$ được cho bởi $(T/U)(v + U) = Tv + U$.
 :::
 
+::: lean def:inv-quotient-operator
+:::
+
 Công thức không phụ thuộc vào cách chọn $v$ trong lớp kề của nó. Nếu $v + U = v' + U$ thì $v - v'$ thuộc $U$, nên $Tv - Tv' = T(v - v')$ thuộc $U$, và $Tv + U = Tv' + U$. Ở đây ta dùng việc $U$ bất biến. Toán tử $T/U$ tuyến tính vì $T$ tuyến tính.
 
 ::: proposition prop:inv-quotient-block (Khối của toán tử thương)
@@ -69,6 +72,9 @@ Nếu $U$ bất biến dưới $T$, thì đa thức đặc trưng của $T$ là 
 
 ::: proof
 Với @eq:inv-block, $xI - [T]_{\mathcal{B}}$ là tam giác khối với các khối chéo $xI - A$ và $xI - D$. Áp dụng @lem:inv-block-det, và dùng @prop:inv-quotient-block cho $D$.
+:::
+
+::: lean cor:inv-charpoly-factors
 :::
 
 Vậy các trị riêng của $T$, tính cả bội đại số, là các trị riêng của $T|_U$ cùng với các trị riêng của $T/U$. Trong ví dụ mở đầu, mặt phẳng $U$ cho $x^2 - 2x + 2$, và toán tử thương là ma trận cỡ $1 \times 1$ là $[2]$.

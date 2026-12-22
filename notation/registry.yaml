@@ -839,6 +839,8 @@ symbols:
         meaning: 'a generating function S(q, P) of a canonical transformation, or a complete integral of the Hamilton-Jacobi equation'
       - scope: N9/02-transport-characteristics
         meaning: the part of the newborn that reaches a given age, a function S(a)
+      - scope: C8/11-perturbation-kam
+        meaning: the solution of the homological equation
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -1010,6 +1012,8 @@ symbols:
         scope: A4/07-chinese-remainder-rings
       - scope: P4/03-harmonic-drift
         meaning: the i-th unit vector of the lattice
+      - scope: D5/09-reed-muller
+        meaning: the point of F_2^m with a single 1 in place i
 
   # S22 Chapter 8
   - latex: '\hat{p}'
@@ -1039,6 +1043,8 @@ symbols:
     local:
       - meaning: the null hypothesis of a test, the statement that the parameter lies in the set Theta_0
         scope: P2/06-hypothesis-tests
+      - scope: C8/11-perturbation-kam
+        meaning: the integrable part of a Hamiltonian function
   - latex: 'H_a'
     meaning: the alternative hypothesis of a test
     concept: alternative-hypothesis-school
@@ -1158,6 +1164,8 @@ symbols:
         scope: C3
       - meaning: the total variation measure \nu^+ + \nu^- of a signed measure, as \lvert \nu \rvert
         scope: N6/09-radon-nikodym
+      - meaning: the greatest absolute value of an entry of an integer vector z, as |z|
+        scope: C8/11-perturbation-kam
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -1865,6 +1873,8 @@ symbols:
         meaning: the constant of the irrepresentable condition of the lasso
       - scope: C8/04-small-oscillations
         meaning: the friction coefficient of an oscillator
+      - scope: C8/11-perturbation-kam
+        meaning: a constant of the Diophantine condition
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -2371,6 +2381,8 @@ symbols:
         meaning: the Euler angle of the turn of the body about its own third axis
       - scope: P4/05-poisson-processes
         meaning: 'the exponent of a Lévy process, E[exp(iuX_t)] = exp(t psi(u))'
+      - scope: C8/11-perturbation-kam
+        meaning: the slow angle at a resonance
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -4651,6 +4663,8 @@ symbols:
         meaning: the rise of a screw map for each unit of the angle
       - scope: N9/02-transport-characteristics
         meaning: the birth rate as a function of the age
+      - scope: D5/10-macwilliams
+        meaning: the polynomial of a certificate for a linear programming bound
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -5230,6 +5244,9 @@ symbols:
     meaning: the alternative hypothesis of a test, the statement that the parameter lies in the set Theta_1
     concept: alternative-hypothesis
     volume: P2
+    local:
+      - scope: C8/11-perturbation-kam
+        meaning: the perturbation of an integrable Hamiltonian function
   - latex: '\Theta_0'
     meaning: the set of parameter values of a null hypothesis, a subset of the parameter space Theta
     concept: null-hypothesis
@@ -6483,6 +6500,8 @@ symbols:
         meaning: the least size of a negative drift
       - scope: A9/12-weyl-character-formula
         meaning: the sign of an element w of the Weyl group, its determinant, as epsilon(w)
+      - scope: C8/11-perturbation-kam
+        meaning: the small parameter
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -7214,6 +7233,8 @@ symbols:
         meaning: 'the matrix I + Q/\theta'
       - scope: G6/06-riemann-roch
         meaning: a canonical divisor, the divisor of a nonzero meromorphic differential
+      - scope: C8/11-perturbation-kam
+        meaning: the kick strength of the rotor
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -7709,6 +7730,8 @@ symbols:
         meaning: the angle variables (phi_1, ..., phi_n), modulo 2 pi
       - scope: G6/06-riemann-roch
         meaning: a linear functional on H^1(D); or the map of a surface of genus 1 to the projective plane
+      - scope: D5/10-macwilliams
+        meaning: the weight enumerator x^8 + 14x^4y^4 + y^8 of the extended Hamming code of length 8
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -7890,6 +7913,8 @@ symbols:
         meaning: the volume of a box that contains the region of the recurrence theorem
       - scope: N9/03-laplace-equation
         meaning: the harmonic lift of v on a ball
+      - scope: C8/11-perturbation-kam
+        meaning: the averaged potential of the shaken pendulum
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -7916,6 +7941,8 @@ symbols:
         meaning: 'the 2n by 2n matrix with the blocks 0, I, -I, 0, of the standard symplectic form'
       - scope: P4/07-renewal-theory
         meaning: the number of arrivals during one service
+      - scope: C8/11-perturbation-kam
+        meaning: the momentum of the slow angle at a resonance
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -8420,6 +8447,8 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: N9/02-transport-characteristics
         meaning: the step in time of a scheme on a grid
+      - scope: C8/11-perturbation-kam
+        meaning: the exponent of the Diophantine condition
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -9414,6 +9443,26 @@ symbols:
     meaning: the words (Tr(y_1), ..., Tr(y_n)) with y in the code D
     concept: field-trace
     volume: D5
+  # D5 Coding Theory, Chapter 9
+  - latex: '\operatorname{RM}(r, m)'
+    meaning: the Reed-Muller code of order r and length 2^m
+    concept: reed-muller-code
+    volume: D5
+  - latex: 'x_S'
+    meaning: the product of the variables x_i with i in the set S
+    concept: reed-muller-code
+    volume: D5
+  - latex: 'Q_S(b)'
+    meaning: the subcube of F_2^m through b in which the coordinates in S are free
+    concept: majority-logic-decoding
+    volume: D5
+  - latex: 'H_m'
+    meaning: the Sylvester matrix of order 2^m, with the entry (-1)^(a.x) in row a and column x
+    concept: hadamard-code
+    volume: D5
+  - latex: '\widehat{F}'
+    meaning: the Walsh-Hadamard transform of a function F on F_2^m
+    volume: D5
   # A9 Lie Algebras, Chapter 5
   - latex: 'x_s'
     meaning: the semisimple part of an element x of a semisimple Lie algebra
@@ -9628,6 +9677,9 @@ symbols:
     meaning: 'the elliptic coordinate xi > 0 of a point in the plane, with x = c cosh(xi) cos(eta)'
     concept: elliptic-coordinates
     volume: C8
+    local:
+      - scope: D5/10-macwilliams
+        meaning: the polynomial x^4y^4(x^4 - y^4)^4 of the theorem of Gleason
   # C8 Classical Mechanics, Chapter 10
   - latex: 'g^\tau'
     meaning: the action of tau in R^n by the flows of n commuting fields, one after the other
@@ -9749,6 +9801,9 @@ symbols:
   - latex: 'L_t'
     meaning: the length of the gap that covers t
     volume: P4
+    local:
+      - scope: D5/10-macwilliams
+        meaning: the sum K_0 + ... + K_t of Krawtchouk polynomials
   - latex: 'u_n'
     meaning: the probability that n is a renewal time
     volume: P4
@@ -9922,6 +9977,47 @@ symbols:
     meaning: the alternating sum of the terms epsilon(w) e^(w nu) over the elements w of the Weyl group
     concept: weyl-denominator
     volume: A9
+  # C8 Classical Mechanics, Chapter 11
+  - latex: '\bar f'
+    meaning: the mean of a function over the time
+    volume: C8
+  - latex: '\bar g'
+    meaning: the mean of a function over the torus
+    volume: C8
+  - latex: 'h_z'
+    meaning: the Fourier coefficient of h with the index z in Z^n
+    volume: C8
+  - latex: '\nu_*'
+    meaning: the frequency vector of a torus
+    volume: C8
+  - latex: 'I_*'
+    meaning: the action of a torus
+    volume: C8
+  # D5 Coding Theory, Chapter 10
+  - latex: 'A_i'
+    meaning: the number of codewords of weight i
+    concept: weight-distribution
+    volume: D5
+  - latex: 'A''_i'
+    meaning: the number of words of weight i in the dual code
+    concept: weight-distribution
+    volume: D5
+  - latex: 'W_C(., .)'
+    meaning: the weight enumerator of a code C in two variables
+    concept: weight-enumerator
+    volume: D5
+  - latex: 'P_{\mathrm{ud}}(., .)'
+    meaning: the probability of an undetected error, as P_ud(C, p) for a code and a crossover probability
+    concept: weight-distribution
+    volume: D5
+  - latex: '\chi_a'
+    meaning: the additive character of the field with q elements that sends x to omega^{Tr(ax)}
+    concept: additive-character
+    volume: D5
+  - latex: 'K_k(.)'
+    meaning: the Krawtchouk polynomial of degree k for a length n and an alphabet of q letters
+    concept: krawtchouk-polynomial
+    volume: D5
   # A7 Commutative Algebra, Chapter 10
   - latex: 'v_{\mathfrak{p}}(.)'
     meaning: the exponent of a nonzero prime p of a Dedekind domain in a nonzero element or fractional ideal, the discrete valuation with the ring A_p

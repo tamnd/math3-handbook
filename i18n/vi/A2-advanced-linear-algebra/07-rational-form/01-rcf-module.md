@@ -1,7 +1,7 @@
 ---
 title: Môđun của một toán tử
 source: content/A2-advanced-linear-algebra/07-rational-form/01-rcf-module.md
-source_hash: "cac68965"
+source_hash: "9cb8f4e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Cho $T$ tác động trên $V$ và $T'$ tác động trên $V'$, cả hai trên 
 3. Đây là phần 2 với một $S$ khả nghịch. Với ma trận, một $S: F^n \to F^n$ khả nghịch là một ma trận khả nghịch, và $B = SAS^{-1}$ là định nghĩa của sự đồng dạng.
 4. Đây là định nghĩa của $m_T$ (@thm:minp-minimal-polynomial).
 5. Mọi môđun con chứa $v$ đều chứa mọi $p(T)v$. Tập các vectơ này là một môđun con, vì $q \cdot p(T)v = (qp)(T)v$.
+:::
+
+::: lean prop:rcf-dictionary
 :::
 
 @fig:rcf-dictionary đặt hai ngôn ngữ cạnh nhau. Phần còn lại của chương làm việc trong cả hai. Các phát biểu nói về ma trận và sự đồng dạng. Các chứng minh thường dễ đọc hơn khi nói về môđun.

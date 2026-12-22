@@ -1,7 +1,7 @@
 ---
 title: Dạng thay phiên
 source: content/A2-advanced-linear-algebra/10-forms/06-form-alternating.md
-source_hash: "ca0392ce"
+source_hash: "f0629fb0"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Sau đây là ba ví dụ.
 
 ::: definition def:form-symplectic-basis (Cơ sở symplectic)
 Cho $B$ là một dạng thay phiên trên $V$. Một **cơ sở symplectic** cho $B$ là một cơ sở $e_1, \dots, e_m, f_1, \dots, f_m, z_1, \dots, z_r$ của $V$ với $B(e_k, f_k) = 1$ với mỗi $k$, và $B(x, y) = 0$ với mọi cặp vectơ cơ sở khác $x$ và $y$ mà $x$ được liệt kê trước $y$.
+:::
+
+::: lean def:form-symplectic-basis
 :::
 
 Vì $B$ phản đối xứng, $B(f_k, e_k) = -1$. Trong một cơ sở symplectic, ma trận của $B$ là $J_m$ được thêm $r$ hàng và cột bằng không, và các vectơ $z_j$ sinh ra căn.

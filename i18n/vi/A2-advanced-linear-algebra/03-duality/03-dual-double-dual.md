@@ -1,7 +1,7 @@
 ---
 title: Không gian song đối ngẫu
 source: content/A2-advanced-linear-algebra/03-duality/03-dual-double-dual.md
-source_hash: "23f4e523"
+source_hash: "901936aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ E \colon V \to V^{**}, \qquad E(v) = \operatorname{ev}_v $$
 là ánh xạ lấy giá trị của $V$.
 :::
 
+::: lean def:dual-evaluation-map
+:::
+
 Mỗi $\operatorname{ev}_v$ tuyến tính theo $\varphi$, vì các phép toán của $V^{*}$ được định nghĩa bởi $(\varphi + \psi)(v) = \varphi(v) + \psi(v)$ và $(c\varphi)(v) = c\,\varphi(v)$. Vậy $\operatorname{ev}_v$ nằm trong $V^{**}$. Ánh xạ $E$ tuyến tính theo $v$, vì mỗi $\varphi$ là tuyến tính: $\operatorname{ev}_{u + v}(\varphi) = \varphi(u) + \varphi(v)$, và tương tự với các bội.
 
 ::: proposition prop:dual-evaluation-injective (Ánh xạ lấy giá trị là đơn ánh)
@@ -26,6 +29,9 @@ Với mọi không gian vectơ $V$, với số chiều bất kỳ, ánh xạ l�
 
 ::: proof
 Hai mệnh đề nói cùng một điều, vì $E(v) = 0$ nghĩa là $\varphi(v) = 0$ với mọi $\varphi$. Cho $v \neq 0$. Tập $\{v\}$ độc lập, nên theo @thm:fld-basis-exists nó là một phần của một cơ sở của $V$. Theo @thm:fld-free-on-basis có một phiếm hàm nhận giá trị 1 tại $v$ và 0 tại các vectơ khác của cơ sở.
+:::
+
+::: lean prop:dual-evaluation-injective
 :::
 
 Trong trường hợp vô hạn chiều, chứng minh dùng bổ đề Zorn, thông qua sự tồn tại của cơ sở. Với $V = F[x]$ thì không cần chọn gì: một đa thức khác không có một hệ số khác không, và phiếm hàm đọc hệ số đó làm được việc.
@@ -67,6 +73,9 @@ Nếu $V$ vô hạn chiều, ánh xạ lấy giá trị $E \colon V \to V^{**}$ 
 Cho $(b_i)_{i \in I}$ là một cơ sở của $V$, với $I$ vô hạn, và cho $\varphi_i$ là các phiếm hàm tọa độ. Cho $\sigma$ là tổng của mọi tọa độ, $\sigma(v) = \sum_i \varphi_i(v)$. Mỗi $v$ chỉ có hữu hạn tọa độ khác không, nên tổng là hữu hạn, và $\sigma$ là một phiếm hàm. Nó không nằm trong bao tuyến tính $U$ của các $\varphi_i$. Một tổ hợp hữu hạn của các $\varphi_i$ bằng 0 tại mỗi $b_j$ với $j$ nằm ngoài một tập hữu hạn, trong khi $\sigma(b_j) = 1$.
 
 Vậy họ $(\varphi_i)_{i \in I}$ cùng với $\sigma$ là độc lập trong $V^{*}$. Mở rộng nó thành một cơ sở của $V^{*}$ (@thm:fld-basis-exists). Theo @thm:fld-free-on-basis có một $\theta$ trong $V^{**}$ với $\theta(\varphi_i) = 0$ với mọi $i$ và $\theta(\sigma) = 1$. Giả sử $\theta = \operatorname{ev}_v$. Khi đó $\varphi_i(v) = 0$ với mọi $i$, nên mọi tọa độ của $v$ bằng 0 và $v = 0$. Nhưng $\operatorname{ev}_0(\sigma) = 0 \neq 1$. Vậy $\theta$ không nằm trong ảnh của $E$.
+:::
+
+::: lean prop:dual-double-dual-infinite
 :::
 
 Với $V = F[x]$, phiếm hàm $\sigma$ là $\operatorname{ev}_1$ của @ex:dual-polys-not-basis. Phần tử $\theta$ của $V^{**}$ trong chứng minh không thể viết ra tường minh: nó đến từ bổ đề Zorn. Đây là điều điển hình cho đối ngẫu của các không gian vô hạn chiều trong đại số thuần túy. Giải tích dùng một đối ngẫu nhỏ hơn, gồm các phiếm hàm liên tục trên một không gian định chuẩn. Với nhiều không gian của giải tích, đối ngẫu đó có song đối ngẫu lại bằng chính không gian ban đầu, nhưng đó là một định lý khác, về một đối ngẫu khác.
