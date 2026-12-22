@@ -31,11 +31,13 @@ Each term is a resonance at $p = 2\pi m$ with $a = 1$ and $\varepsilon c = K$. T
 
 | $K$ | 0.1 | 0.3 | 0.5 | 0.7 |
 | --- | --- | --- | --- | --- |
-| width from orbits | 1.25 | 2.13 | 2.69 | 3.07 |
+| width from orbits | 1.25 | 2.13 | 2.69 | about 3 |
 | $4\sqrt K$ | 1.26 | 2.19 | 2.83 | 3.35 |
 
 The formula is good for small $K$. For larger $K$ a chaotic layer eats the edge of the island.
 :::
+
+@fig:kam-islands compares the orbits with the pendulum.
 
 ::: figure fig:kam-islands {fig=c8-kam-islands width=0.95}
 The main island of the kicked rotor. (a) Orbits for $K = 0.3$ and the separatrices of the pendulum (accent) at $p = 0$ and at $p = 2\pi$. (b) The width on the line $q = \pi$ from orbits (points) and the prediction $4\sqrt K$ (accent). The dashed line marks the distance $2\pi$ of neighboring resonances.
@@ -57,7 +59,7 @@ and looked for a second integral [@henon1964]. They drew the points where orbits
 
 An energy surface has the dimension $2n - 1$, and an invariant torus has the dimension $n$. For $n = 2$ these are $3$ and $2$. So a torus divides the energy surface, and an orbit between two tori can never leave. In this case the KAM theorem gives stability for all initial points, even for those in the gaps, if $H$ satisfies a nondegeneracy condition on each energy surface.
 
-For $n \ge 3$ the dimensions are $5$ and $3$, or worse. A torus of dimension $3$ does not divide a space of dimension $5$, just as a curve does not divide $\mathbb{R}^3$. The gaps form a connected network. Arnold gave an example of a system in which an orbit moves through the network, so its action changes by a fixed amount for each small $\varepsilon > 0$ [@arnold1964]. This motion is called Arnold diffusion. In the example it is extremely slow. Whether it occurs in typical systems is a hard problem.
+For $n \ge 3$ the dimensions are $5$ and $3$, or worse. A torus of dimension $3$ does not divide a space of dimension $5$, as a curve does not divide $\mathbb{R}^3$. The gaps form a connected network. Arnold gave an example of a system in which an orbit moves through the network, so its action changes by a fixed amount for each small $\varepsilon > 0$ [@arnold1964]. This motion is called Arnold diffusion. In the example it is extremely slow. Whether it occurs in typical systems is a hard problem.
 
 ::: check chk:kam-resonances
 1. Find $z$, $a$ and the width of the layer for $H_0 = \frac12(I_1^2 + I_2^2)$ and $\varepsilon H_1 = \varepsilon\cos(\varphi_1 - \varphi_2)$. In which direction do the actions move?

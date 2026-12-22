@@ -30,6 +30,14 @@ The difference is at most $e^{2\varepsilon} - 1$, and this is less than $3\varep
 The equation $x' = -\varepsilon x(1 + 2\cos t)$. (a) The solution (accent) and its average $e^{-\varepsilon t}$ (dashed) for $\varepsilon = 0.1$, up to the time $30$. (b) The difference divided by $\varepsilon$, against $\varepsilon t$, for $\varepsilon = 0.1$ and $\varepsilon = 0.02$ (light). Both curves stay between $-3$ and $3$. The program checks this.
 :::
 
+::: example ex:kam-van-der-pol (The limit cycle of van der Pol)
+Let $x'' + x = \varepsilon(1 - x^2)x'$. For $\varepsilon = 0$ the solutions are $x = r\cos(t + \theta)$, $x' = -r\sin(t + \theta)$ with constant $r$ and $\theta$. For $\varepsilon > 0$ we use the same formulas with variable $r$ and $\theta$. From $r^2 = x^2 + x'^2$ we get $rr' = \varepsilon(1 - x^2)x'^2$, so with $\beta = t + \theta$
+$$ r' = \varepsilon r\sin^2\beta\,(1 - r^2\cos^2\beta) , \qquad \theta' = \varepsilon\sin\beta\cos\beta\,(1 - r^2\cos^2\beta) . $$ {#eq:kam-van-der-pol}
+The means over $t$ are $\frac r2\bigl( 1 - \frac{r^2}4 \bigr)$ and $0$. The averaged radius solves $R' = \frac R2\bigl( 1 - \frac{R^2}4 \bigr)$, so
+$$ R(\tau)^2 = \frac4{1 + (4/R(0)^2 - 1)e^{-\tau}} . $$ {#eq:kam-van-der-pol-radius}
+Each solution with $R(0) > 0$ tends to $R = 2$. So up to the time $T/\varepsilon$ the oscillator stays within $C\varepsilon$ of a motion whose amplitude goes to $2$, whatever the start was. @thm:kam-averaging applies with a region $D$ where $r$ is bounded and bounded away from $0$.
+:::
+
 ## Several fast angles
 
 In @eq:kam-equations the fast variables are the angles, and there are $n$ of them. One replaces the mean over the time by the mean over the torus.
@@ -70,6 +78,8 @@ with $\psi(0) = \phi(0)$ and $\psi'(0) = \phi'(0)$.
 :::
 
 You prove this in @exr:kam-kapitza. The condition is the one of @prop:sosc-kapitza. The new term has a meaning. The fast part of $\phi'$ is $-\frac a\ell\sin\Omega t\sin\phi$, and the mean of half its square is $\frac{a^2}{4\ell^2}\sin^2\phi$. So the averaged potential is the potential energy plus the mean kinetic energy of the fast motion, both divided by $m\ell^2$. This energy is $0$ at $\phi = 0$ and large for a horizontal pendulum. It pushes the pendulum toward the vertical line.
+
+@fig:kam-kapitza shows the potential on both sides of the threshold $a^2 = 2g\ell$.
 
 ::: figure fig:kam-kapitza {fig=c8-kam-kapitza width=0.95}
 The averaged pendulum for $g/\ell = \ell = 1$. (a) The potential $V$. For $a = 1$ (light) the upright position $\psi = 0$ is a maximum, and for $a = 2$ it is a minimum between maxima at $\pm60^\circ$. (b) The angle $\phi$ for $a = 2$, $\Omega = 20$ and $\phi(0) = 0.5$ (accent), and its average $\psi$ (dashed).

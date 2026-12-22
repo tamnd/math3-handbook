@@ -5,7 +5,7 @@ title: Perturbation theory and KAM
 Kick a frictionless wheel once in each second, always in the same direction, with a force that depends on its angle. Will it spin faster and faster? The rule is one line of algebra, and @fig:kam-opening shows what it does.
 
 ::: figure fig:kam-opening {fig=c8-kam-opening width=0.75}
-The kicked rotor for $K = 0.97$: angle $q$ and momentum $p$ just before each kick, for many starts. Closed curves and wavy circles show order, and grey regions show chaos. The accent curve is the last circle that goes around the whole cylinder. No orbit can cross it.
+The kicked rotor for $K = 0.97$: angle $q$ and momentum $p$ before each kick, for many starts. Closed curves and wavy circles show order, and grey regions show chaos. The two accent curves are circles around the whole cylinder, with the golden frequency. No orbit can cross them.
 :::
 
 Without kicks the wheel is an integrable system, and Chapter 10 describes it completely. With small kicks it is only near an integrable system. For two hundred years astronomers met the same problem in the sky: the planets disturb each other a little, and nobody knew whether the small effects add up. This chapter has two answers. Averaging tells what happens for a long but limited time. The theorem of Kolmogorov, Arnold and Moser says that most of the invariant tori survive for ever.

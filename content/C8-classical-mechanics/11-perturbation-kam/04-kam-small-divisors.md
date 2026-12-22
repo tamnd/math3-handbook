@@ -29,7 +29,15 @@ $$ S(\varphi) = -\sum_{z \ne 0,\, h_z \ne 0}\frac{h_z}{i\langle z, \nu\rangle}e^
 The difference $u$ of two solutions satisfies $\langle\nu, \partial u/\partial\varphi\rangle = 0$. So $u$ is constant on each orbit $\varphi + t\nu$. Since $\nu$ is nonresonant, each orbit is dense by @prop:larn-weyl, and $u$ is constant.
 :::
 
+::: example ex:kam-pendulum-first (The fast pendulum to the second order)
+Let $n = 1$ and $H = \frac12I^2 + \varepsilon\cos\varphi$ with $I > 0$. This is a pendulum that turns over. Here $\nu(J) = J$, so $J\,\partial S/\partial\varphi = -\cos\varphi$ and $S = -\frac1J\sin\varphi$. We put $I = J - \frac\varepsilon J\cos\varphi$ into $H$:
+$$ H = \frac{J^2}2 - \varepsilon\cos\varphi + \frac{\varepsilon^2\cos^2\varphi}{2J^2} + \varepsilon\cos\varphi = \frac{J^2}2 + \frac{\varepsilon^2}{2J^2}\cos^2\varphi . $$ {#eq:kam-pendulum-first}
+The term of the first order is gone. The mean of the rest suggests $E = \frac12J^2 + \varepsilon^2/(4J^2)$ up to higher orders. The true action confirms this. It is the mean of $\sqrt{2(E - \varepsilon\cos\varphi)}$ over $\varphi$, and this is $\sqrt{2E}\,\bigl( 1 - \varepsilon^2/(16E^2) + \cdots \bigr)$. The divisor is $J$. The formulas are useless for small $J$, where the pendulum swings and does not turn over.
+:::
+
 The numbers $\langle z, \nu\rangle$ are the **small divisors** of the problem. They are never $0$ for a nonresonant $\nu$. But they come close to $0$, and the next proposition says how close they must come.
+
+@fig:kam-divisors compares a nonresonant vector with a resonant one.
 
 ::: figure fig:kam-divisors {fig=c8-kam-divisors width=0.95}
 The least value of $\lvert\langle z, \nu\rangle\rvert$ for $0 < \lvert z\rvert \le m$, on logarithmic scales, for $\nu = (1, \alpha)$. (a) For the golden number $\alpha = (\sqrt5 - 1)/2$ the least value stays above the line $0.38/m$. (b) For the rational number $\alpha = 3/5$ it is $0$ from $m = 5$ on, and the graph stops there.
@@ -62,7 +70,7 @@ Let $\tau > n - 1$. The set of all $\nu \in \mathbb{R}^n$ that satisfy @eq:kam-d
 You prove this in @exr:kam-diophantine-measure. For a fixed $z$ the bad vectors lie in the slab $\lvert\langle z, \nu\rangle\rvert < \gamma\lvert z\rvert^{-\tau}$ about a hyperplane. The slabs are infinitely many and dense, but their total volume in a ball is at most a constant times $\gamma$. @fig:kam-diophantine shows them for $n = 2$.
 
 ::: figure fig:kam-diophantine {fig=c8-kam-diophantine width=0.7}
-The unit square of vectors $\nu$ for $n = 2$. Each grey strip holds vectors with $\lvert\langle z, \nu\rangle\rvert < \gamma\lvert z\rvert^{-\tau}$ for one $z$, with $\gamma = 0.1$, $\tau = 1.5$ and $\lvert z\rvert \le 12$. The strips go through $0$ and become thin as $\lvert z\rvert$ grows. What remains is white. The accent line has the golden slope.
+The unit square of vectors $\nu$ for $n = 2$. Each grey strip holds vectors with $\lvert\langle z, \nu\rangle\rvert < \gamma\lvert z\rvert^{-\tau}$ for one $z$, with $\gamma = 0.1$, $\tau = 1.5$ and $\lvert z\rvert \le 12$. The strips go through $0$ and become thin as $\lvert z\rvert$ grows. What remains is white. The accent line has the golden slope, and away from $0$ it runs in the white part.
 :::
 
 The union of all strips is strange. It is open and dense, since it contains a dense set of resonant vectors, and it is still small in measure. Two meanings of the word "most" differ here.
@@ -109,6 +117,24 @@ $$ 1 + \tfrac38\delta - \tfrac{57}{256}\delta^2 \le \nu \le 1 + \tfrac38\delta .
 You prove this in @exr:kam-duffing. The bounds matter: they turn a formal series into a statement about the true solution. The package checks them with the period integral of @prop:phpl-period.
 
 ```go file=examples/C8/kam/kam.go region=duffing
+force := func(x float64) float64 { return -x - eps*x*x*x }
+step := func(x, v, h float64) (float64, float64) {
+    k1, l1 := v, force(x)
+    k2, l2 := v+h/2*l1, force(x+h/2*k1)
+    k3, l3 := v+h/2*l2, force(x+h/2*k2)
+    k4, l4 := v+h*l3, force(x+h*k3)
+    return x + h/6*(k1+2*k2+2*k3+k4), v + h/6*(l1+2*l2+2*l3+l4)
+}
+t, x, v := math.Pi/2/(1+3*eps*a*a/8), a, 0.0
+for i := 0; i < m; i++ {
+    x, v = step(x, v, t/float64(m))
+}
+for i := 0; i < 20 && math.Abs(x) > 1e-14*a; i++ {
+    s := -x / v
+    x, v = step(x, v, s)
+    t += s
+}
+return math.Pi / 2 / t
 ```
 
 | $\varepsilon$ | $A$ | $\nu$ | $1 + \frac38\varepsilon A^2$ | difference |
@@ -118,6 +144,8 @@ You prove this in @exr:kam-duffing. The bounds matter: they turn a formal series
 | 0.1 | 2 | 1.138908 | 1.150000 | 0.011092 |
 | 0.1 | 3 | 1.289811 | 1.337500 | 0.047689 |
 | 1 | 1 | 1.317776 | 1.375000 | 0.057224 |
+
+The first order is good for the frequency even where the curves move far from the harmonic motion, as @fig:kam-duffing shows.
 
 ::: figure fig:kam-duffing {fig=c8-kam-duffing width=0.95}
 The Duffing oscillator $x'' + x + \varepsilon x^3 = 0$. (a) The frequency against $\varepsilon A^2$ (accent), the first order $1 + \frac38\varepsilon A^2$ (dashed) and the lower bound of @eq:kam-duffing-bounds (light). (b) For $\varepsilon = 0.1$ and $A = 3$, the solution (accent), the curve $A\cos t$ with the wrong frequency $1$ (light), and $A\cos(\nu_*t)$ with $\nu_* = 1 + \frac38\varepsilon A^2$ (dashed).

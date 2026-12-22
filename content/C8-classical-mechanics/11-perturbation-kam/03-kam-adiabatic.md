@@ -40,8 +40,10 @@ For a large swing the action has no elementary formula, but @prop:larn-pendulum 
 
 For $\varepsilon = 0.01$ the energy above the lowest point falls from $0.4597$ to $0.3329$, and this is a loss of $28$ percent. The action changes by less than $1$ percent, and the change is proportional to $\varepsilon$.
 
+In @fig:kam-adiabatic the orbit changes its shape and keeps its area.
+
 ::: figure fig:kam-adiabatic {fig=c8-kam-adiabatic width=0.95}
-The pendulum with $\ell = 1 + \varepsilon t$ and $\varepsilon = 0.01$. (a) The orbit in the plane of $q$ and $p$ during the first and the last swing. The curve becomes narrow and high, and its area stays the same. (b) The energy above the lowest point (light) and the action (accent), each divided by its first value, against $\varepsilon t$.
+The pendulum with $\ell = 1 + \varepsilon t$ and $\varepsilon = 0.01$. (a) The orbit in the plane of $q$ and $p$ during the first swing (dashed) and the last one (accent). The curve becomes narrow and high, and its area stays the same. (b) The energy above the lowest point (light) and the action (accent), each divided by its first value, against $\varepsilon t$.
 :::
 
 Look at the two curves of @fig:kam-adiabatic(a) as a picture of the proof. A family of points on the first curve moves to a family near the last one. The flow preserves areas by @thm:hmec-liouville, and the slow change treats all points of the curve almost alike.

@@ -6,7 +6,7 @@ Kolmogorov announced in 1954 that most invariant tori survive a small perturbati
 
 ## The statement
 
-The theorem holds on to the frequencies, not to the actions. We fix a good frequency vector and look for the torus that has it. For this the frequency must really change with the action.
+The theorem holds on to the frequencies, not to the actions. We fix a good frequency vector and look for the torus that has it. For this the frequency must change with the action.
 
 ::: definition def:kam-nondegenerate (Kolmogorov nondegeneracy condition)
 The integrable Hamiltonian function $H_0(I)$ satisfies the **Kolmogorov nondegeneracy condition** on $D$ if
