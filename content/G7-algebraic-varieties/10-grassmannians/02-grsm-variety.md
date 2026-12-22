@@ -94,6 +94,20 @@ The proof of @prop:grsm-charts is also a method. From a point of $\mathbb{P}^N$ 
 The two rows have the unit matrix in the columns $a$ and $b$, up to the factor $p_{ab}$ and the order and sign of the rows. So this is the matrix of the chart $p_{ab} \ne 0$. For the numbers of @ex:grsm-line and $a = 0$, $b = 1$ we get $(0, 1, 4, 5)$ and $(-1, 0, -2, -3)$. These rows span the line of the example. The function `Line` in `examples/G7/grassmannian` does this over $\mathbb{F}_p$.
 
 ```go file=examples/G7/grassmannian/grassmannian.go region=line
+if Q(q, p) != 0 {
+    return u, v, false
+}
+for n, ab := range pairs {
+    if q[n] == 0 {
+        continue
+    }
+    for i := range 4 {
+        u[i] = mod(at(q, ab[0], i), p)
+        v[i] = mod(at(q, ab[1], i), p)
+    }
+    return u, v, true
+}
+return u, v, false // all six numbers are 0
 ```
 
 ::: check chk:grsm-variety
