@@ -25,7 +25,8 @@ When you finish the book, you can:
 - choose a safe elliptic curve, break an anomalous curve and a curve of small embedding degree, and build encryption with names as keys from a pairing;
 - define a digital signature, prove the security of Lamport's, full-domain hash and Schnorr signatures, and explain the exchange that starts a web connection;
 - write a zero-knowledge proof with its simulator, prove that 3-coloring has one, and turn a conversation into a signature or a short proof;
-- prove Minkowski's theorem, run the LLL algorithm, prove the security of Regev's scheme from learning with errors, and explain how its hardness follows from the worst case of lattice problems;
+- bound the shortest vector of a lattice by Minkowski's theorem, and run the LLL algorithm;
+- prove the security of Regev's scheme from learning with errors, and explain how its hardness follows from the worst case of lattice problems;
 - multiply with the number-theoretic transform, and describe the three post-quantum standards of 2024 with the proofs behind them.
 
 ## Who this book is for
@@ -54,7 +55,7 @@ Each chapter has the same parts.
 8. A summary.
 9. Eighteen exercises on a ladder of four steps, and twenty in Chapter 10. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from research papers. One exercise asks you to compute with the program of the chapter, and one asks you to write a proof in Lean. Every exercise has a solution or a hint.
 
-A few theorems are stated without proof, because their proofs need more than this book can hold. Coppersmith's theorem on small roots in Chapter 5 and the quantum step in Regev's theorem in Chapter 10 are among them. The text marks each of these theorems and says where to find its proof.
+A few theorems are stated without proof, because their proofs need more than this book can hold. Coppersmith's theorem on small roots in Chapter 5, and Minkowski's theorem and the quantum step in Regev's theorem in Chapter 10, are among them. The text marks each of these theorems and says where to find its proof.
 
 Lean is a computer program that checks every step of a proof, and F1, Chapter 12 teaches how to read it. The Lean library Mathlib has finite fields, the Legendre and Jacobi symbols, convergents, the group of an elliptic curve, lattices and Minkowski's theorem. It has no cipher, no security game, no signature and no learning with errors. So the Lean exercises of this book work with the algebra, the counting and the inequalities inside the proofs.
 
@@ -89,7 +90,7 @@ Part II, Chapters 5 to 7, is about public keys. Chapter 5 defines public-key enc
 
 Part III, Chapters 8 and 9, is about signatures and proofs. Chapter 8 builds signatures from one-way functions, from RSA and from discrete logarithms, and explains certificates. Chapter 9 defines zero-knowledge proofs by a simulator, proves that 3-coloring has one, and turns conversations into short proofs without a conversation.
 
-Part IV, Chapters 10 and 11, is about lattices. Chapter 10 proves Minkowski's theorem, reduces bases by the LLL algorithm, and reaches the milestone, Regev's scheme with its security. Chapter 11 adds the structure of a ring, and describes the standards ML-KEM, ML-DSA and SLH-DSA.
+Part IV, Chapters 10 and 11, is about lattices. Chapter 10 bounds the shortest vector of a lattice by Minkowski's theorem, reduces bases by the LLL algorithm, and reaches the milestone, Regev's scheme with its security. Chapter 11 adds the structure of a ring, and describes the standards ML-KEM, ML-DSA and SLH-DSA.
 
 ## Reading paths
 
