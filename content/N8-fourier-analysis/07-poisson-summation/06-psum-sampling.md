@@ -85,7 +85,7 @@ Let $f(x) = \frac12 \operatorname{sinc}(\frac x2)^2$. The triangle $\Lambda$ and
 @fig:psum-truncation shows that the error falls slowly when the samples do. If $W$ is larger than the Nyquist rate, the gap in the spectrum allows a kernel that decays faster than $\operatorname{sinc}$ (@exr:psum-oversampling).
 
 ::: figure fig:psum-truncation {fig=n8-psum-truncation width=0.85}
-The largest error $\sup_x |f(x) - f_N(x)|$ (dots) and the bound @eq:psum-truncation (lines) against $N$, on logarithmic scales, with $W = 1$. Upper pair: $f(x) = \operatorname{sinc}(x - \frac12)$, whose samples fall like $\frac1n$. Lower pair: $f(x) = \frac12 \operatorname{sinc}(\frac x2)^2$, whose samples fall like $\frac{1}{n^2}$. The bounds fall like $N^{-1/2}$ and $N^{-3/2}$.
+The largest error $|f(x) - f_N(x)|$ on a grid of step $0.05$ (dots) and the bound @eq:psum-truncation (lines) against $N$, on logarithmic scales, with $W = 1$. Upper pair: $f(x) = \operatorname{sinc}(x - \frac12)$, whose samples fall like $\frac1n$. Lower pair: $f(x) = \frac12 \operatorname{sinc}(\frac x2)^2$, whose samples fall like $\frac{1}{n^2}$. The bounds fall like $N^{-1/2}$ and $N^{-3/2}$.
 :::
 
 ## Sampling too slowly

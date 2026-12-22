@@ -8,7 +8,7 @@ Two results follow from the law of the theta function. One uses it on the positi
 
 N5 proved the functional equation $\Lambda(s) = \Lambda(1 - s)$ of the zeta function (@thm:gz-functional-equation), where $\Lambda(s) = \pi^{-s/2} \Gamma(\frac s2) \zeta(s)$. We do not repeat the proof, but look at the place where Poisson summation enters. For $\operatorname{Re} s > 1$, @eq:gz-riemann-integral reads $\Lambda(s) = \int_0^\infty \frac{\vartheta(t) - 1}{2} \, t^{s/2 - 1} \, dt$. At $t \to \infty$ the integrand decays exponentially for every $s$. At $t \to 0$ it is of the size $t^{-1/2 + \operatorname{Re} s/2 - 1}$, which is integrable only for $\operatorname{Re} s > 1$. The law $\vartheta(t) = t^{-1/2} \vartheta(\frac1t)$ moves the part over $(0, 1)$ to $(1, \infty)$. The result is @eq:gz-lambda, which is symmetric under $s \mapsto 1 - s$.
 
-The two poles of $\Lambda$ come from the terms with index $0$ in the Poisson formula. The term $n = 0$ is the $1$ that is subtracted from $\vartheta$, and it gives $-\frac1s$. The term $k = 0$ is $t^{-1/2} = \hat f(0)$, and it gives $\frac{1}{s - 1}$. So the pole of $\zeta$ at $1$ is the integral of the Gaussian. The Gaussian is a convenient choice, but not the only one: @exr:psum-zeta-general proves the functional equation from any even Schwartz function.
+The two poles of $\Lambda$ come from the terms with index $0$ in the Poisson formula. The term $n = 0$ is the $1$ that is subtracted from $\vartheta$, and it gives $-\frac1s$. The term $k = 0$ is $t^{-1/2} = \hat f(0)$, and it gives $\frac{1}{s - 1}$. So the pole of $\zeta$ at $1$ comes from the integral of the Gaussian. @exr:psum-zeta-general proves the functional equation from any even Schwartz function.
 
 ## A sum of Gauss
 

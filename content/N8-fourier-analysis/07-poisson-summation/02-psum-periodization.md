@@ -6,7 +6,7 @@ Wrap the line around the circle. Points that differ by a whole number of turns l
 
 This chapter uses the circle $\mathbb{R}/\mathbb{Z}$ of length $1$, with the variable $x$, since the integers are then the points that matter. Chapters 1 to 4 used the angle $\theta = 2\pi x$. A function $F$ of period $1$ is the function $\theta \mapsto F(\frac{\theta}{2\pi})$ of period $2\pi$, and $e^{in\theta}$ becomes $e^{2\pi i n x}$. By @def:fser-fourier-coefficient the $k$-th coefficient is
 $$ c_k(F) = \int_0^1 F(x) e^{-2\pi i k x} \, dx , $$ {#eq:psum-coefficient}
-and the mean over the circle is $\int_0^1 F$. With this change of variable, every theorem of Chapters 1 to 4 applies to functions of period $1$. The notation $\hat f$ is now only for the transform on the line.
+and the mean over the circle is $\int_0^1 F$. With this change of variable, every theorem of Chapters 1 to 4 applies to functions of period $1$. In Sections 7.2 to 7.6 the notation $\hat f$ is only for the transform on the line.
 
 ::: definition def:psum-periodization (Periodization)
 Let $f \in L^1(\mathbb{R})$. The **periodization** of $f$ is the function of period $1$
@@ -69,7 +69,7 @@ For large $t$ the Fourier series needs few terms, and for small $t$ the sum of G
 
 The same step applied to the Cauchy density gives the [[poisson-kernel|Poisson kernel]] of the disc. For $y > 0$ let $q_y(x) = \frac{y}{\pi(x^2 + y^2)}$, the Poisson kernel of the upper half-plane at height $y$. It is $\frac1y C(\frac xy)$ with the Cauchy density $C$, so $\hat q_y(\xi) = e^{-2\pi y|\xi|}$ by @ex:ftr-four and @prop:ftr-rules. With $r = e^{-2\pi y}$ the coefficients of the periodization are $r^{|k|}$, those of $P_r$ (@prop:fejr-poisson-good). So, at every $x$,
 $$ \sum_{n \in \mathbb{Z}} \frac{y}{\pi \big( (x + n)^2 + y^2 \big)} = \sum_{k \in \mathbb{Z}} r^{|k|} e^{2\pi i k x} = \frac{1 - r^2}{1 - 2r \cos 2\pi x + r^2} . $$ {#eq:psum-poisson-kernel}
-The map $z \mapsto e^{2\pi i z}$ wraps the half-plane around the disc without its center, takes the height $y$ to the radius $r$, and adds up the kernels of the points $x + n$ over one point of the circle.
+The map $z \mapsto e^{2\pi i z}$ wraps the half-plane around the disc, and takes the height $y$ to the radius $r$.
 
 ::: check chk:psum-periodization
 1. Let $f = \mathbf{1}_{[0, 5/2)}$. Find $f_{\mathrm{per}}$ on $[0, 1)$, and check $c_0(f_{\mathrm{per}}) = \hat f(0)$.

@@ -6,7 +6,7 @@ This section compares the chapter with the trigonometric interpolation of the vo
 
 ## The same formula on finite groups {#sec:psum-c1-link link=C1}
 
-Sampling a function of period $2\pi$ at $N$ equally spaced points gives $N$ numbers, and the discrete Fourier transform turns them into $N$ coefficients $\tilde c_k$. C1 builds from them the trigonometric interpolant $p$, a sum of waves with frequencies up to about $\frac N2$ (@def:tgi-interpolant). It passes through all the samples (@thm:tgi-interpolant). So $p$ is for a periodic function what the series $Sf$ of Section 7.6 is for a function on the line.
+Sampling a function of period $2\pi$ at $N$ equally spaced points gives $N$ numbers, and the discrete Fourier transform of A2 (@def:cip-dft), divided by $\sqrt N$, turns them into $N$ coefficients $\tilde c_k$. C1 builds from them the trigonometric interpolant $p$, a sum of waves with frequencies up to about $\frac N2$ (@def:tgi-interpolant). It passes through all the samples (@thm:tgi-interpolant). So $p$ is for a periodic function what the series $Sf$ of Section 7.6 is for a function on the line.
 
 If $f(x) = \sum_k c_k e^{ikx}$ with $\sum_k |c_k| < \infty$, then @thm:tgi-aliasing says
 $$ \tilde c_k = \sum_{m \in \mathbb{Z}} c_{k + mN}, \qquad \lVert f - p \rVert_\infty \le 2 \sum_{|k| \ge N/2} |c_k| . $$

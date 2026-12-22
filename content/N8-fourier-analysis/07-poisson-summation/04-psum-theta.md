@@ -4,6 +4,7 @@ title: The theta function
 
 N5 used the [[theta-function|theta function]] $\theta(t) = \sum_{n \in \mathbb{Z}} e^{-\pi n^2 t}$ (@def:gz-theta) to continue the zeta function, and took its transformation law @prop:gz-theta from an exercise. In this volume $\theta$ is an angle, so we write the same function with another form of the letter:
 $$ \vartheta(t) = \sum_{n \in \mathbb{Z}} e^{-\pi n^2 t} = 1 + 2 \sum_{n=1}^{\infty} e^{-\pi n^2 t} \qquad (t > 0) . $$ {#eq:psum-theta-def}
+
 ::: theorem thm:psum-theta (Transformation law of the theta function)
 For every $t > 0$,
 $$ \vartheta\Big( \frac1t \Big) = \sqrt t \; \vartheta(t) . $$ {#eq:psum-theta}

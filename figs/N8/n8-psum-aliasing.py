@@ -23,7 +23,7 @@ assert all(abs(low(n / 4) - high(n / 4)) < 1e-12 for n in range(-40, 41))
 assert abs(low(1 / 8) + high(1 / 8)) < 1e-12 and low(1 / 8) > 0.7
 
 ALT = ("Two waves over the interval from 0 to 2. The solid one makes two full waves, and the dashed one makes ten. "
-       "They meet at the nine marked sample points 0, 1/4, 1/2 and so on up to 2, where both have the values 0, 1, 0, "
+       "They agree at the nine marked sample points 0, 1/4, 1/2 and so on up to 2, where both have the values 0, 1, 0, "
        "-1 in turn.")
 
 

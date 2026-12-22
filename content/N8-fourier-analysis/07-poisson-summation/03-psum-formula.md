@@ -51,7 +51,7 @@ For $f(x) = e^{-|x|}$ the error is $\sum_{k \ne 0} \frac{2h^2}{h^2 + 4\pi^2 k^2}
 
 ## Lattices in $\mathbb{R}^n$
 
-N5 used lattices in the plane. For an invertible real $n \times n$ matrix $A$ the set $L = A\mathbb{Z}^n$ of the integer combinations of the columns of $A$ is a [[period-lattice|lattice]] in $\mathbb{R}^n$. Its cell $A[0, 1)^n$ has the volume $\operatorname{vol}(L) = |\det A|$. If $A\mathbb{Z}^n = B\mathbb{Z}^n$, then $A^{-1}B$ and its inverse $B^{-1}A$ have integer entries. Their determinants are integers with product $1$, so $|\det A| = |\det B|$, and $\operatorname{vol}(L)$ depends only on $L$.
+For an invertible real $n \times n$ matrix $A$ the set $L = A\mathbb{Z}^n$ of the integer combinations of the columns of $A$ is a [[period-lattice|lattice]] in $\mathbb{R}^n$. Its cell $A[0, 1)^n$ has the volume $\operatorname{vol}(L) = |\det A|$. If $A\mathbb{Z}^n = B\mathbb{Z}^n$, then $A^{-1}B$ and its inverse $B^{-1}A$ have integer entries. Their determinants are integers with product $1$, so $|\det A| = |\det B|$, and $\operatorname{vol}(L)$ depends only on $L$.
 
 ::: definition def:psum-lattice-dual (Dual lattice)
 Let $L$ be a lattice in $\mathbb{R}^n$. The **dual lattice** of $L$ is

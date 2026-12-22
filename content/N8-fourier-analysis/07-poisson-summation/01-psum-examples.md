@@ -20,7 +20,7 @@ The term $k = 0$ on the right is $\sqrt\pi = 1.7724539$. It is already right to 
 
 ## Why the two sums could agree
 
-The term $k = 0$ on the right is $\hat f(0) = \int_{-\infty}^{\infty} f(x) \, dx$. On the left, $\sum_n f(n)$ is the sum of the areas of rectangles of width $1$ and heights $f(n)$, a Riemann sum with step $1$ for the same integral. So the terms with $k \ne 0$ correct the error of the Riemann sum.
+The term $k = 0$ on the right is $\hat f(0) = \int_{-\infty}^{\infty} f(x) \, dx$. On the left, $\sum_n f(n)$ is the sum of the areas of rectangles of width $1$ and heights $f(n)$, a Riemann sum with step $1$ for the same integral. So the terms with $k \ne 0$ are the error of the Riemann sum.
 
 A term with $k \ne 0$ is $\hat f(k) = \int f(x) e^{-2\pi i k x} \, dx$, the part of $f$ that oscillates with a whole number of periods between two integers. The points $n \in \mathbb{Z}$ cannot see this oscillation, since $e^{-2\pi i k n} = 1$ for every $n$. To them the wave of frequency $k$ looks like the constant $1$.
 

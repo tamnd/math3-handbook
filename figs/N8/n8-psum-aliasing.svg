@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.95pt" height="135.54pt" viewBox="0 0 339.95 135.54">
 <!-- figure n8-psum-aliasing from figs/N8/n8-psum-aliasing.py, function aliasing; fig:psum-aliasing -->
-<metadata id="m3-figure">{"name": "n8-psum-aliasing", "source": "figs/N8/n8-psum-aliasing.py", "function": "aliasing", "labels": ["fig:psum-aliasing"], "sha256": "0a441782b2a919052e4b77409ac4931d3f3655764735bd92d83922f755a81622", "alt": "Two waves over the interval from 0 to 2. The solid one makes two full waves, and the dashed one makes ten. They meet at the nine marked sample points 0, 1/4, 1/2 and so on up to 2, where both have the values 0, 1, 0, -1 in turn."}</metadata>
+<metadata id="m3-figure">{"name": "n8-psum-aliasing", "source": "figs/N8/n8-psum-aliasing.py", "function": "aliasing", "labels": ["fig:psum-aliasing"], "sha256": "e052c025a1f932848d3ea9b71b46ae638311c683a5e9796f29ce9a007fb4a36b", "alt": "Two waves over the interval from 0 to 2. The solid one makes two full waves, and the dashed one makes ten. They agree at the nine marked sample points 0, 1/4, 1/2 and so on up to 2, where both have the values 0, 1, 0, -1 in turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
