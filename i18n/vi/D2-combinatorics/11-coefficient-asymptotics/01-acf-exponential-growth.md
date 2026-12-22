@@ -1,7 +1,7 @@
 ---
 title: Tốc độ tăng mũ
 source: content/D2-combinatorics/11-coefficient-asymptotics/01-acf-exponential-growth.md
-source_hash: "56ce6850"
+source_hash: "bf483ba8"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Cho $a_n > 0$, và giả sử $a_{n+1} / a_n \to K$. Khi đó $a_n^{1/n} \to K$.
 Cho $\varepsilon > 0$, và chọn $N$ với $K - \varepsilon \le a_{m+1}/a_m \le K + \varepsilon$ khi $m \ge N$. Nhân các chặn này với $m = N, \dots, n - 1$:
 $$ a_N (K - \varepsilon)^{n - N} \le a_n \le a_N (K + \varepsilon)^{n - N} . $$
 Lấy căn bậc $n$. Vì $c^{1/n} \to 1$ với mỗi hằng số $c > 0$, căn bậc $n$ của hai vế dần tới $K - \varepsilon$ và $K + \varepsilon$. Vậy $K - 2\varepsilon \le a_n^{1/n} \le K + 2\varepsilon$ với mọi $n$ đủ lớn.
+:::
+
+::: lean lem:acf-ratio
 :::
 
 Chiều ngược lại không đúng. Dãy với $a_n = 2^n$ khi $n$ chẵn và $a_n = 2^{n+1}$ khi $n$ lẻ có $a_n^{1/n} \to 2$, nhưng các tỉ số của nó lần lượt là 4 và 1. @fig:acf-ratio cho thấy các tỉ số của ba dãy trong cuốn sách này. Các tỉ số của các số Fibonacci đạt tới $\varphi$ nhanh. Các tỉ số của các số Catalan là $C_{n+1}/C_n = 2(2n + 1)/(n + 2) = 4 - 6/(n + 2)$, và chúng tiến tới 4 chỉ như $1/n$.

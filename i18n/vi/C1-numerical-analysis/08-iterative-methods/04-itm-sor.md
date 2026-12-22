@@ -1,7 +1,7 @@
 ---
 title: Phương pháp giảm dư liên tiếp
 source: content/C1-numerical-analysis/08-iterative-methods/04-itm-sor.md
-source_hash: "f547ae78"
+source_hash: "13207c0d"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Tại mỗi điểm, phép lặp Gauss-Seidel dời $x_i$ về phía giá trị 
 ::: definition def:itm-sor (Phương pháp giảm dư liên tiếp)
 Cho $A$ có đường chéo khác không và cho $\omega$ là một số thực. Phương pháp **giảm dư liên tiếp** (SOR) với [tham số giảm dư]{.idx} $\omega$ tính lần lượt, với $i = 1, \dots, n$,
 $$ (x_{k + 1})_i = (x_k)_i + \omega \bigl( \tilde{x}_i - (x_k)_i \bigr) , \qquad \tilde{x}_i = \frac{1}{a_{ii}} \Bigl( b_i - \sum_{j < i} a_{ij} (x_{k + 1})_j - \sum_{j > i} a_{ij} (x_k)_j \Bigr) . $$ {#eq:itm-sor}
+:::
+
+::: lean def:itm-sor
 :::
 
 Ở đây $\tilde{x}_i$ là giá trị Gauss-Seidel, và SOR đi một phần $\omega$ của quãng đường đến nó. Với $\omega = 1$, đó là phép lặp Gauss-Seidel, với $\omega > 1$ nó đi quá, và với $\omega < 1$ nó được gọi là giảm dư dưới. Nhân @eq:itm-sor với $a_{ii}$ và gom các giá trị mới sang vế trái:

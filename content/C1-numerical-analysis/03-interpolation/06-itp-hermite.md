@@ -11,6 +11,9 @@ Let $x_0, \dots, x_n$ be distinct and let $f_j$ and $f'_j$ be given numbers. **H
 $$ p(x_j) = f_j \quad \text{and} \quad p'(x_j) = f'_j , \qquad j = 0, \dots, n . $$ {#eq:itp-hermite}
 :::
 
+::: lean def:itp-hermite
+:::
+
 There are $2n + 2$ conditions and $\dim \mathcal{P}_{2n + 1} = 2n + 2$. The next theorem gives existence, uniqueness and the error together.
 
 ::: theorem thm:itp-hermite (Hermite interpolation)

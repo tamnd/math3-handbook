@@ -1,7 +1,7 @@
 ---
 title: Các công thức nội suy
 source: content/C1-numerical-analysis/06-quadrature/02-qdr-interpolatory.md
-source_hash: "6169e41b"
+source_hash: "5073933e"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ với các nút phân biệt $x_j \in [a, b]$ và các trọng số thực $w_j$
 Một công thức $Q_n$ chính xác với $f$ nếu $Q_n(f) = I(f)$. **Bậc chính xác** của $Q_n$ là số $d$ lớn nhất sao cho $Q_n$ chính xác với mọi đa thức bậc không quá $d$.
 :::
 
+::: lean def:qdr-degree-exactness
+:::
+
 Nhờ tính tuyến tính, bậc ít nhất là $d$ khi và chỉ khi $Q_n$ chính xác với $1, x, \dots, x^{d}$. Công thức hình thang $\frac{b - a}{2}(f(a) + f(b))$ chính xác với $1$ và $x$ nhưng không với $x^{2}$, nên bậc của nó là 1. Công thức Simpson có bậc 3, như N1 đã chỉ ra (@eq:num-simpson-panel). Một phản ví dụ: công thức $f(0) + f(1)$ trên $[0, 1]$ cho $2$ với $f = 1$, nên nó không có bậc chính xác.
 
 Khi đã cho các nút, các trọng số làm cho bậc lớn nhất có thể đến từ phép nội suy. Cho $\ell_j$ là các đa thức cơ sở Lagrange của các nút, với $\ell_j(x_i) = \delta_{ij}$, và cho $p = \sum_j f(x_j) \ell_j$ là đa thức nội suy bậc không quá $n - 1$. Khi đó
@@ -32,6 +35,9 @@ Một công thức với $n$ nút phân biệt có bậc chính xác ít nhất 
 Nếu bậc ít nhất là $n - 1$, áp dụng công thức cho $\ell_j$, đa thức này có bậc $n - 1$: $\int_a^b \ell_j = Q_n(\ell_j) = \sum_i w_i \ell_j(x_i) = w_j$. Ngược lại, cho $w_j = \int \ell_j$ và cho $q$ có bậc không quá $n - 1$. Khi đó $q = \sum_j q(x_j) \ell_j$, vì cả hai vế đều nội suy $q$ tại $n$ nút, nên $Q_n(q) = \sum_j q(x_j) \int \ell_j = \int q$.
 :::
 
+::: lean prop:qdr-interpolatory
+:::
+
 Sai số của một công thức nội suy suy ra từ sai số của phép nội suy, @thm:itp-error: nếu $f \in C^{n}[a, b]$ và $\lvert f^{(n)} \rvert \le M_n$ thì
 $$ \lvert E(f) \rvert = \Bigl\lvert \int_a^b (f - p) \Bigr\rvert \le \frac{M_n}{n!} \int_a^b \lvert \ell(x) \rvert \, dx , $$ {#eq:qdr-interpolatory-error}
 với đa thức nút $\ell(x) = \prod_j (x - x_j)$ của @def:itp-node-polynomial. @sec:qdr-peano cho các hằng số sắc hơn.
@@ -40,6 +46,9 @@ với đa thức nút $\ell(x) = \prod_j (x - x_j)$ của @def:itp-node-polynomi
 
 ::: definition def:qdr-newton-cotes (Các công thức Newton-Cotes)
 Cho $n \ge 1$ và $h = (b - a)/n$. **Công thức Newton-Cotes** đóng với $n + 1$ nút là công thức nội suy với các nút cách đều $a + jh$, $j = 0, \dots, n$. Công thức Newton-Cotes mở với $n - 1$ nút là công thức nội suy với các nút trong $a + jh$, $j = 1, \dots, n - 1$.
+:::
+
+::: lean def:qdr-newton-cotes
 :::
 
 Phép đổi biến $x = a + th$ cho thấy các trọng số đóng là $h \alpha_j$ với các số $\alpha_j$ chỉ phụ thuộc vào $n$. Chúng là nghiệm của các phương trình mômen $\sum_{j = 0}^{n} \alpha_j \, j^{k} = n^{k + 1}/(k + 1)$ với $k = 0, \dots, n$. Hàm Go lập các phương trình này trong số học hữu tỉ chính xác với `math/big` và giải chúng bằng phép khử, nên các trọng số ra dưới dạng phân số:

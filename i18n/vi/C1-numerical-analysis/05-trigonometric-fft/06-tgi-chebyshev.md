@@ -1,7 +1,7 @@
 ---
 title: Tính hệ số Chebyshev bằng FFT
 source: content/C1-numerical-analysis/05-trigonometric-fft/06-tgi-chebyshev.md
-source_hash: "bf611c69"
+source_hash: "a8669dc5"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Biến đổi của một dãy chẵn là một tổng các côsin.
 **Biến đổi côsin rời rạc** của các số thực $y_0, \dots, y_n$ là danh sách
 $$ Y_k = \sum_{j = 0}^{n}{}'' \, y_j \cos \frac{jk\pi}{n}, \qquad k = 0, \dots, n , $$
 trong đó dấu phẩy kép chia đôi các số hạng $j = 0$ và $j = n$.
+:::
+
+::: lean def:tgi-dct
 :::
 
 Các biến đổi côsin khác đặt các mẫu tại các trung điểm $(j + \frac{1}{2})\pi/n$; định dạng ảnh JPEG dùng một trong các biến đổi đó.

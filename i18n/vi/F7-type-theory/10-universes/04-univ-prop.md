@@ -1,7 +1,7 @@
 ---
 title: "Prop phi vị từ"
 source: content/F7-type-theory/10-universes/04-univ-prop.md
-source_hash: "53956c89"
+source_hash: "8146e3e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ cũng vậy, với `PAnd a b ↔ a ∧ b` cho mọi mệnh đề `a` và `b`.
 
 ::: proof
 Theo @def:univ-imax, kiểu Π nằm trong `Sort (imax u 0)`, và $\mathrm{imax}\,u\,0 = 0$, nên nó nằm trong `Prop`. Thân của `PAnd` là một kiểu Π trên `c : Prop` vào một mệnh đề, nên nó là một mệnh đề, dù `Prop : Type`. Về sự tương đương, một chứng minh `h` của `PAnd a b` cho `h (a ∧ b) And.intro : a ∧ b`. Ngược lại, từ `x : a` và `y : b`, hạng thức `fun c k => k x y` chứng minh `PAnd a b`.
+:::
+
+::: lean prop:univ-prop-impredicative
 :::
 
 @fig:univ-prop đặt hai kiểu lượng từ cạnh nhau.
@@ -48,6 +51,9 @@ Hãy thêm vào Lean một hàm đệ quy nguyên thủy cho `Or` với một đ
 
 ::: proof
 Gọi `f : True ∨ True → Bool` là hàm đệ quy nguyên thủy với động cơ `fun _ => Bool` và các trường hợp `fun _ => true` và `fun _ => false`. Theo các quy tắc ι, `f (Or.inl trivial) ≡ true` và `f (Or.inr trivial) ≡ false`. Hai chứng minh `Or.inl trivial` và `Or.inr trivial` có cùng một kiểu, là một mệnh đề, nên chúng bằng nhau theo định nghĩa nhờ tính không phân biệt chứng minh (@sec:univ-irrelevance). Vậy `true ≡ f (Or.inl trivial) ≡ f (Or.inr trivial) ≡ false`. Khi đó `rfl : true = false`, và hàm `Bool.rec False True : Bool → Prop`, với động cơ `fun _ => Prop`, gửi `true` tới `True` và `false` tới `False`, nên nó biến một chứng minh của `True` thành một chứng minh của `False`. Từ `False`, `False.rec` cho một hạng thức của mọi kiểu.
+:::
+
+::: lean thm:univ-no-large-or
 :::
 
 Chứng minh chỉ dùng tính không phân biệt chứng minh và hai chứng minh đóng phân biệt. Chỉ với tính không phân biệt chứng minh mệnh đề (@prop:typ-proof-irrelevance), nó cho `true = false` bằng `congrArg f`, và kết luận vẫn như vậy. Chương 8 đã gặp cùng lập luận này cho `Or` vào `Type` (@exr:indt-paulinmohring1993). Vậy Lean phải chọn: hoặc các chứng minh không phân biệt được, hoặc các mệnh đề có hai hàm tạo được khử vào `Type`. Nó giữ tính không phân biệt chứng minh.

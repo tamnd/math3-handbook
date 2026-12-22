@@ -1,7 +1,7 @@
 ---
 title: Một khai báo dùng những gì
 source: content/F7-type-theory/12-lean-kernel/06-lkern-print-axioms.md
-source_hash: "02becd1c"
+source_hash: "84f69f34"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Lệnh `#print axioms` là hàm `CollectAxioms.collect` của tệp `Lean/Util/C
 
 ::: definition def:lkern-axiom-dependency (Các tiên đề của một khai báo)
 Trong một môi trường, một khai báo $d$ *dùng* một hằng $c$ nếu $c$ xuất hiện trong kiểu của $d$. Nó cũng dùng $c$ nếu $d$ là một định nghĩa, một định lý hay một hằng mờ và $c$ xuất hiện trong giá trị của nó, hoặc nếu $d$ là một kiểu quy nạp và $c$ là một trong các hàm tạo của nó. Một hàm đệ quy nguyên thủy chỉ dùng các hằng trong kiểu của nó, và bốn hằng của kiểu thương không dùng gì cả. Ta gọi **các tiên đề của một khai báo** $d$, ký hiệu $D(d)$, là các tiên đề đạt tới được từ $d$ qua một chuỗi gồm không hoặc nhiều lần dùng.
+:::
+
+::: lean def:lkern-axiom-dependency
 :::
 
 ::: proposition prop:lkern-print-axioms (Những gì #print axioms in ra)
@@ -34,6 +37,9 @@ Cho $E$ là một môi trường mà nhân kiểm tra chấp nhận, và $d$ là
 Vì $D(d) \subseteq D(d)$, khai báo $d$ thuộc $E'$. Nếu $e$ dùng $c$ thì $D(c) \subseteq D(e)$, vì một chuỗi xuất phát từ $c$ là một chuỗi xuất phát từ $e$; vậy nếu $e$ thuộc $E'$ thì $c$ thuộc $E'$. Một hàm đệ quy nguyên thủy $R$ của một kiểu quy nạp $I$ thuộc $E'$ nếu $I$ cũng vậy. Kiểu của nó nêu tên $I$ và, trong các tiền đề phụ, nêu tên các hàm tạo của $I$ và các hằng trong kiểu của chúng, và tất cả các hằng này đều được $I$ hoặc các hàm tạo của nó dùng. Gọi $K$ là các hằng mà nhân kiểm tra đưa vào bằng mã của chính nó: `Nat`, `Nat.zero`, `Nat.succ`, `String`, `String.ofList`, `Char`, `Char.ofNat`, `List`, `List.nil`, `List.cons`, `Bool`, `Bool.true`, `Bool.false` và `Eq`. Trong Lean 4.36.0, `#print axioms` không cho tiên đề nào với mỗi hằng trong số đó, nên $D(k) = \emptyset$ và $K$ nằm trong $E'$. Các phép toán của @prop:lkern-nat-literals không thuộc $K$, vì nhân kiểm tra chỉ tính toán với một phép toán ở nơi hạng thức nêu tên nó: `Nat.land`, `Nat.lor` và `Nat.xor` phụ thuộc vào `propext`.
 
 Bây giờ kiểm tra $E'$ theo thứ tự, và gọi $e$ là khai báo tiếp theo của nó. Phép kiểm tra $e$ trong $E$ chỉ tham khảo các khai báo đứng trước $e$, và ta chứng minh rằng nó chỉ tham khảo các khai báo của $E'$. Phép kiểm tra suy ra kiểu, đưa các hạng thức về dạng chuẩn tắc đầu yếu và so sánh chúng (@def:lkern-defeq), bắt đầu từ kiểu và giá trị của $e$. Mỗi bước chỉ đưa vào các hằng thuộc ba loại. Loại thứ nhất là các hằng trong kiểu hoặc giá trị của một hằng đã có mặt (qua phép suy ra kiểu hoặc một bước δ). Loại thứ hai là các hằng trong quy tắc của một hàm đệ quy nguyên thủy đã có mặt và của hàm tạo mà nó gặp (qua một bước ι). Loại thứ ba là các hằng của $K$ (qua một literal, số học của @prop:lkern-nat-literals, bước 2 của @def:lkern-defeq, hoặc quy tắc của kiểu thương). Bằng quy nạp theo các bước, mỗi hằng đều thuộc $E'$. Một khai báo của $E'$ có cùng kiểu và giá trị như trong $E$, nên mỗi bước cho cùng một câu trả lời, và phép kiểm tra $e$ thành công trong $E'$ như nó đã thành công trong $E$.
+:::
+
+::: lean thm:lkern-axiom-closure
 :::
 
 Định lý này là lý do `#print axioms` có thể được tin cậy như một danh sách: một tiên đề nằm ngoài danh sách có thể bị xóa đi mà chứng minh vẫn được chấp nhận. Nó không nói rằng mỗi tiên đề trong danh sách là cần thiết: `Classical.em` liệt kê `Quot.sound` chỉ vì `funext` được chứng minh từ nó. @fig:lkern-axioms cho thấy bao đóng này với ba định lý của Mathlib.

@@ -51,6 +51,9 @@ $$ \lambda'_j = \text{the number of } i \text{ with } \lambda_i \ge j , \qquad j
 Its Ferrers diagram is the diagram of $\lambda$ reflected in the diagonal from the top left corner, so that rows become columns.
 :::
 
+::: lean def:conjugate-partition
+:::
+
 ::: figure fig:ptn-conjugate {fig=d1-conjugate-partition width=0.75}
 The partition $5 + 3 + 3 + 1$ and its conjugate $4 + 3 + 3 + 1 + 1$. The first column of the left diagram, shaded, has 4 cells and becomes the first row of the right diagram. Each diagram has 12 cells.
 :::
@@ -71,6 +74,9 @@ Let $\lambda$ be a partition of $n$ with $\ell$ parts and largest part $\lambda_
 2. The parts are in decreasing order, so the $i$ with $\lambda_i \ge j$ are exactly $1, \dots, \lambda'_j$. Hence $\lambda_i \ge j$ holds exactly when $\lambda'_j \ge i$. The cell $(i, j)$ lies in the diagram of $\lambda$ exactly when the cell $(j, i)$ lies in the diagram of $\lambda'$, and the diagram of $(\lambda')'$ is the diagram of $\lambda$. A map that is its own inverse is a bijection.
 
 3. By parts 1 and 2, conjugation is a bijection from the partitions with $k$ parts onto those with largest part $k$. Add over the numbers of parts from 0 to $k$ for the second claim.
+:::
+
+::: lean thm:conjugate-partition
 :::
 
 The theorem gives the generating functions for the partitions by their number of parts. By Chapter 7 (@eq:gf-partitions-at-most), the partitions with parts at most $k$ have the series $\prod_{j=1}^{k} \frac{1}{1 - x^j}$, and by part 3 so do the partitions into at most $k$ parts. A partition with largest part exactly $k$ is a part $k$ together with a partition of $n - k$ into parts at most $k$. So

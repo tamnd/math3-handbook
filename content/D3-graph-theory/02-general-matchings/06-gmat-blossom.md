@@ -12,6 +12,9 @@ The search grows trees from all free vertices at once. Each vertex of a tree is 
 Let $M$ be a matching of $G$. An **alternating forest** for $M$ is a forest $F$ in $G$ with these properties. Each tree of $F$ contains exactly one free vertex, its root. A vertex at even distance from its root is even, and one at odd distance is odd. Each odd vertex has exactly two neighbours in $F$: its parent, and its partner in $M$ as its only child. A tree of $F$ is an **alternating tree**.
 :::
 
+::: lean def:gmat-alternating-tree
+:::
+
 In an alternating tree the path from the root to any vertex is alternating. It starts with an edge outside $M$, and it reaches each even vertex other than the root by an edge of $M$. @fig:gmat-alternating-tree shows a forest with two trees.
 
 ::: figure fig:gmat-alternating-tree {fig=d3-gmat-alternating-tree width=0.55}

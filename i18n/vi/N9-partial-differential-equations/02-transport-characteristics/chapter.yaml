@@ -1,0 +1,9 @@
+title: "Phương trình vận chuyển và phương pháp đường đặc trưng"
+budget: 32
+concepts: [transport-equation, method-of-characteristics, characteristic-curve-pde, noncharacteristic-data, gradient-catastrophe, upwind-scheme, courant-number]
+figures: [n9-pfo-opening, n9-pfo-flow, n9-pfo-characteristics-3d, n9-pfo-noncharacteristic, n9-pfo-breaking, n9-pfo-steepening, n9-pfo-density, n9-pfo-ages, n9-pfo-upwind]
+sources: [euler1757, lagrange1779, sharpe1911, mckendrick1926, courant1928, demidov1982, evans2010, john1982, strauss2008, leveque2002, mathlib2026]
+source: content/N9-partial-differential-equations/02-transport-characteristics/chapter.yaml
+source_hash: "0cfb93ae"
+translator: agent
+reviewed_by: ""

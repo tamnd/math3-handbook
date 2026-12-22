@@ -1,7 +1,7 @@
 ---
 title: Hiện tượng Runge và các điểm Chebyshev
 source: content/C1-numerical-analysis/03-interpolation/05-itp-runge.md
-source_hash: "38077552"
+source_hash: "5a9fe2c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Trên các nút cách đều, sai số tăng không giới hạn, dù $f$ giải
 Cho $x_0, \dots, x_n$ là các điểm phân biệt của $[a, b]$ với cơ sở Lagrange $\ell_0, \dots, \ell_n$. **Hàm Lebesgue** của các điểm là $\lambda_n(x) = \sum_{j = 0}^{n} \lvert \ell_j(x) \rvert$, và **hằng số Lebesgue** là $\Lambda_n = \max_{x \in [a, b]} \lambda_n(x)$.
 :::
 
+::: lean def:itp-lebesgue-constant
+:::
+
 Cho $I_n f$ là đa thức nội suy của $f$ tại các điểm. Nếu mỗi giá trị $f_j$ thay đổi không quá $\varepsilon$, thì $I_n f$ thay đổi một lượng $\sum_j \delta_j \ell_j$, có độ lớn không quá $\Lambda_n \varepsilon$, và một cách chọn dấu nào đó đạt được giá trị này. Vậy $\Lambda_n$ là chuẩn của ánh xạ tuyến tính $I_n$ trên $C[a, b]$ với chuẩn đều: nó là số điều kiện của phép nội suy. Vì $\sum_j \ell_j = 1$, luôn có $\Lambda_n \ge 1$. Với hai điểm $a, b$, các hàm $\ell_0, \ell_1$ dương trên $[a, b]$, nên $\Lambda_1 = 1$.
 
 ::: theorem thm:itp-lebesgue (Bất đẳng thức Lebesgue)
@@ -31,6 +34,9 @@ $$ \lVert f - I_n f \rVert_\infty \le (1 + \Lambda_n) \, \lVert f - p^* \rVert_\
 
 ::: proof
 Ánh xạ $I_n$ giữ nguyên $\mathcal{P}_n$, nên $I_n p^* = p^*$. Khi đó $f - I_n f = (f - p^*) - I_n (f - p^*)$, và $\lVert I_n g \rVert_\infty \le \Lambda_n \lVert g \rVert_\infty$ với mọi $g$.
+:::
+
+::: lean thm:itp-lebesgue
 :::
 
 Theo định lý Weierstrass (@thm:weierstrass-approximation), $\lVert f - p^* \rVert_\infty \to 0$. Vậy phép nội suy gần tốt bằng xấp xỉ tốt nhất khi $\Lambda_n$ nhỏ. @fig:itp-lebesgue so sánh các hàm Lebesgue của hai tập 10 điểm.
@@ -53,6 +59,9 @@ Hằng số Lebesgue $\Lambda_n$ theo $n$, trên thang lũy thừa của mười
 
 ::: definition def:itp-chebyshev-points (Điểm Chebyshev)
 Các **điểm Chebyshev** bậc $n$ là $x_j = \cos(j \pi/n)$, $j = 0, \dots, n$, trên $[-1, 1]$. Trên $[a, b]$, chúng là $\frac{a + b}{2} + \frac{b - a}{2} \cos(j \pi/n)$.
+:::
+
+::: lean def:itp-chebyshev-points
 :::
 
 Chúng là hình chiếu xuống trục của $n + 1$ điểm cách đều trên nửa trên của đường tròn đơn vị, như @fig:itp-chebyshev-points cho thấy. Chúng cũng là các điểm tại đó đa thức Chebyshev $T_n(\cos \theta) = \cos n \theta$ đạt các giá trị cực trị $\pm 1$. Gần hai đầu, các khoảng cách vào cỡ $\pi^2/(2 n^2)$; ở giữa, chúng vào cỡ $\pi/n$.

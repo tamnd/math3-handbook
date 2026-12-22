@@ -11,6 +11,9 @@ Let $A$ have a nonzero diagonal and let $\omega$ be a real number. The method of
 $$ (x_{k + 1})_i = (x_k)_i + \omega \bigl( \tilde{x}_i - (x_k)_i \bigr) , \qquad \tilde{x}_i = \frac{1}{a_{ii}} \Bigl( b_i - \sum_{j < i} a_{ij} (x_{k + 1})_j - \sum_{j > i} a_{ij} (x_k)_j \Bigr) . $$ {#eq:itm-sor}
 :::
 
+::: lean def:itm-sor
+:::
+
 Here $\tilde{x}_i$ is the Gauss-Seidel value, and SOR moves the fraction $\omega$ of the way to it. For $\omega = 1$ it is Gauss-Seidel, for $\omega > 1$ it overshoots, and for $\omega < 1$ it is called under-relaxation. Multiply @eq:itm-sor by $a_{ii}$ and collect the new values on the left:
 $$ (D - \omega L) x_{k + 1} = \bigl( (1 - \omega) D + \omega U \bigr) x_k + \omega b . $$
 So SOR is the splitting with $M = \frac{1}{\omega} D - L$, and its iteration matrix is

@@ -25,6 +25,9 @@ Let $V$ be a normed space, let $W$ be a linear subspace of $V$ and let $f \in V$
 $$ E_n(f) = \min_{p \in \mathcal{P}_n} \lVert f - p \rVert_\infty . $$
 :::
 
+::: lean def:bap-best
+:::
+
 Since $\mathcal{P}_n \subseteq \mathcal{P}_{n + 1}$, the numbers $E_n(f)$ decrease as $n$ grows. By the Weierstrass approximation theorem (@thm:weierstrass-approximation) they tend to $0$ for each continuous $f$. The theorem says nothing about the rate; @sec:bap-series relates it to the smoothness of $f$. That the minimum in the definition of $E_n(f)$ is attained is the content of the next theorem.
 
 ::: theorem thm:bap-existence (Existence of a best approximation)
@@ -35,6 +38,9 @@ Let $W$ be a finite-dimensional subspace of a normed space $V$. Then each $f \in
 Let $\varphi_1, \dots, \varphi_m$ be a basis of $W$ and put $\nu(c) = \lVert c_1 \varphi_1 + \dots + c_m \varphi_m \rVert$ for $c \in \mathbb{R}^{m}$. Since the $\varphi_i$ are independent, $\nu$ is a norm on $\mathbb{R}^{m}$, so it is equivalent to the Euclidean norm (@thm:norms-equivalent). The function $g(c) = \lVert f - \sum c_i \varphi_i \rVert$ satisfies $\lvert g(c) - g(d) \rvert \le \nu(c - d)$, so it is continuous. The set $K = \{ c : \nu(c) \le 2 \lVert f \rVert \}$ is closed, and bounded by the equivalence of norms, so it is compact (@thm:heine-borel). Thus $g$ takes a least value on $K$ at some $c^*$. For $c \notin K$,
 $$ g(c) \ge \nu(c) - \lVert f \rVert > \lVert f \rVert = g(0) \ge g(c^*) , $$
 since $0 \in K$. So $c^*$ gives the least value on all of $\mathbb{R}^{m}$.
+:::
+
+::: lean thm:bap-existence
 :::
 
 The proof uses the finite dimension in one place: closed bounded sets are compact. Without it the theorem fails; there are closed infinite-dimensional subspaces with no nearest point to some $f$.
@@ -51,6 +57,9 @@ Let $V$ be an inner product space and $W$ a finite-dimensional subspace. Then ea
 Let $w_1$ and $w_2$ be best approximations, with $\lVert f - w_1 \rVert = \lVert f - w_2 \rVert = d$. The parallelogram law for $u = f - w_1$ and $v = f - w_2$ gives
 $$ \Bigl\lVert f - \frac{w_1 + w_2}{2} \Bigr\rVert^2 = \frac{2 \lVert u \rVert^2 + 2 \lVert v \rVert^2 - \lVert u - v \rVert^2}{4} = d^2 - \frac{\lVert w_1 - w_2 \rVert^2}{4} . $$
 Since $(w_1 + w_2)/2 \in W$, the left side is at least $d^2$, so $w_1 = w_2$. By Gram-Schmidt $W$ has an orthonormal basis, so the projection exists, and by @thm:best-approximation it is nearer to $f$ than every other point of $W$.
+:::
+
+::: lean prop:bap-unique-2-norm
 :::
 
 For the line of @fig:bap-norms, the conditions $\langle e^{x} - a - bx, 1 \rangle = 0$ and $\langle e^{x} - a - bx, x \rangle = 0$ on $[-1, 1]$ give $2a = e - e^{-1}$ and $\frac{2}{3} b = 2 e^{-1}$, so $a = \sinh 1 = 1.1752$ and $b = 3/e = 1.1036$.

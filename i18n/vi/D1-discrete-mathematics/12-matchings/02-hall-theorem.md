@@ -1,7 +1,7 @@
 ---
 title: Định lý Hall
 source: content/D1-discrete-mathematics/12-matchings/02-hall-theorem.md
-source_hash: "98891080"
+source_hash: "b9df5255"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Cho $k \ge 1$. Mỗi đồ thị hai phía $k$-chính quy có một cặp ghép 
 
 ::: proof
 Cho hai phía là $X$ và $Y$. Mỗi cạnh có một đầu mút trong $X$, nên đồ thị có $k \lvert X \rvert$ cạnh, và theo cùng cách đó có $k \lvert Y \rvert$ cạnh. Vậy $\lvert X \rvert = \lvert Y \rvert$. Cho $S \subseteq X$. $k \lvert S \rvert$ cạnh tại các đỉnh của $S$ đều kết thúc trong $N(S)$, và các đỉnh của $N(S)$ cộng lại chỉ có $k \lvert N(S) \rvert$ cạnh. Vậy $k \lvert S \rvert \le k \lvert N(S) \rvert$, và điều kiện Hall đúng. Cặp ghép phủ $X$ cũng phủ $Y$, vì $\lvert X \rvert = \lvert Y \rvert$.
+:::
+
+::: lean cor:match-regular
 :::
 
 Khi bỏ đi một cặp ghép hoàn hảo, ta còn lại một đồ thị hai phía $(k-1)$-chính quy. Vậy các cạnh của một đồ thị hai phía $k$-chính quy chia được thành $k$ cặp ghép hoàn hảo. Điều này được Kőnig chứng minh năm 1916.

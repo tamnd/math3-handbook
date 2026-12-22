@@ -1,7 +1,7 @@
 ---
 title: Hoán vị theo chu trình
 source: content/D1-discrete-mathematics/08-partitions-stirling/03-permutation-cycles.md
-source_hash: "b11a22e3"
+source_hash: "d4738e8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $\sigma$ là một hoán vị của một tập hữu hạn $A$, và viết 
 
 ::: definition def:cycle-decomposition (Chu trình và phân tích chu trình)
 Cho $\sigma$ là một hoán vị của một tập hữu hạn $A$, cho $a \in A$, và cho $\ell \ge 1$ là số nguyên nhỏ nhất với $\sigma^\ell(a) = a$. Chu trình của $\sigma$ qua $a$ là danh sách $(a \; \sigma(a) \; \cdots \; \sigma^{\ell-1}(a))$, và $\ell$ là độ dài của nó. Một chu trình độ dài 1 là một điểm cố định của $\sigma$. **Phân tích chu trình** của $\sigma$ là danh sách các chu trình khác nhau của nó, viết cạnh nhau.
+:::
+
+::: lean def:cycle-decomposition
 :::
 
 Phân tích chu trình của $\sigma$ trong @fig:ptn-cycles là $(1\,4\,3)(2\,7)(5\,8)(6)$. Chu trình qua 4 là $(4\,3\,1)$, cùng một vòng nhưng với điểm bắt đầu khác. Ta coi hai chu trình là như nhau khi chu trình này là một phép xoay vòng của chu trình kia. Để có một từ duy nhất cho mỗi $\sigma$, hãy bắt đầu mỗi chu trình bằng phần tử nhỏ nhất của nó và sắp các chu trình theo phần tử đầu tiên của chúng. Đây là dạng chuẩn, và ví dụ trên được viết theo dạng đó.
@@ -51,6 +54,9 @@ Một hoán vị được xác định bởi các chu trình của nó, nên ta 
 Cho $n, k \ge 0$ là các số nguyên. **Số Stirling loại một** $c(n, k)$ là số hoán vị của $[n]$ có đúng $k$ chu trình.
 :::
 
+::: lean def:stirling-first
+:::
+
 Hoán vị rỗng của $[0]$ không có chu trình nào, nên $c(0, 0) = 1$, và $c(n, 0) = 0$ với $n \ge 1$. Ánh xạ đồng nhất là hoán vị duy nhất có $n$ chu trình, nên $c(n, n) = 1$. Mỗi hoán vị có một số chu trình nào đó, nên quy tắc cộng và @thm:count-permutations cho
 $$ \sum_{k=0}^{n} c(n, k) = n! . $$
 Các sách khác gọi $c(n, k)$ là số Stirling loại một không dấu, và viết $(-1)^{n-k} c(n, k)$ cho số có dấu. Ta chỉ dùng các số không dấu.
@@ -66,6 +72,9 @@ Sắp xếp các hoán vị của $[n]$ có $k$ chu trình theo chu trình chứ
 Nếu $n$ là một điểm cố định, bỏ chu trình $(n)$ đi. Phần còn lại là một hoán vị của $[n - 1]$ có $k - 1$ chu trình, và mỗi hoán vị như vậy xuất hiện một lần. Điều này cho $c(n - 1, k - 1)$ hoán vị.
 
 Nếu $n$ nằm trên một chu trình độ dài ít nhất 2, bỏ $n$ khỏi chu trình của nó: phần tử đứng trước $n$ bây giờ đi tới phần tử đứng sau $n$. Kết quả $\tau$ là một hoán vị của $[n - 1]$ có $k$ chu trình. Ngược lại, từ một $\tau$ như vậy, ta được một hoán vị thuộc loại này bằng cách đặt $n$ vào một chu trình ngay sau một $i \in [n - 1]$ nào đó, tức là bằng cách đặt $\sigma(i) = n$ và $\sigma(n) = \tau(i)$. Có $n - 1$ cách chọn $i$, cho $n - 1$ hoán vị khác nhau. Mỗi $\sigma$ thuộc loại này xuất hiện đúng một lần, từ chính $\tau$ của nó với $i$ là phần tử đứng trước $n$. Điều này cho $(n - 1) \, c(n - 1, k)$ hoán vị, và quy tắc cộng cộng hai trường hợp lại.
+:::
+
+::: lean thm:stirling-first-recurrence
 :::
 
 Quy tắc này khác @eq:ptn-second-rule ở một chỗ: trọng số là chỉ số hàng $n - 1$, không phải chỉ số cột $k$. Các hàng $n \le 7$ là:
@@ -88,6 +97,9 @@ Cột đầu tiên là $(n - 1)!$, số hoán vị có một chu trình (@exr:pt
 Với một số $x$ và một số nguyên $n \ge 0$, **giai thừa tăng** là $x^{\overline{n}} = x (x + 1) \cdots (x + n - 1)$, tích của $n$ thừa số bắt đầu từ $x$ và mỗi lần tăng thêm 1, với $x^{\overline{0}} = 1$.
 :::
 
+::: lean def:rising-factorial
+:::
+
 ::: proposition prop:ptn-rising-expansion (Giai thừa tăng và các chu trình)
 Với mỗi số nguyên $n \ge 0$,
 $$ x^{\overline{n}} = \sum_{k=0}^{n} c(n, k) \, x^k . $$ {#eq:ptn-rising}
@@ -97,6 +109,9 @@ $$ x^{\overline{n}} = \sum_{k=0}^{n} c(n, k) \, x^k . $$ {#eq:ptn-rising}
 Dùng quy nạp theo $n$. Với $n = 0$, cả hai vế bằng 1. Cho $n \ge 1$ và giả sử công thức đúng với $n - 1$. Khi đó
 $$ x^{\overline{n}} = x^{\overline{n-1}} \, (x + n - 1) = \sum_{k} c(n - 1, k) \, x^{k+1} + (n - 1) \sum_{k} c(n - 1, k) \, x^k . $$
 Hệ số của $x^k$ ở vế phải là $c(n - 1, k - 1) + (n - 1) \, c(n - 1, k)$, bằng $c(n, k)$ theo @eq:ptn-first-rule với $k \ge 1$. Với $k = 0$, hệ số đó là $(n - 1) \, c(n - 1, 0) = 0 = c(n, 0)$.
+:::
+
+::: lean prop:ptn-rising-expansion
 :::
 
 Chẳng hạn, $x (x + 1) (x + 2) = x^3 + 3x^2 + 2x$ cho hàng 3 của bảng. Với $x = 1$, @eq:ptn-rising lại cho tổng $\sum_k c(n, k) = n!$.

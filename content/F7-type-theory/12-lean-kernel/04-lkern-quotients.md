@@ -20,6 +20,9 @@ $$ {#eq:lkern-quot-iota}
 The axiom `Quot.sound` has the type $r\,a\,b \to \mathrm{Quot.mk}\,r\,a = \mathrm{Quot.mk}\,r\,b$.
 :::
 
+::: lean def:lkern-quot
+:::
+
 Before it adds the four constants, the kernel checks that the environment has `Eq` with its one constructor `Eq.refl`, since the type of `Quot.lift` mentions `Eq`. The rule @eq:lkern-quot-iota is in `whnf_core` (@def:lkern-whnf, step 3, and @fig:lkern-quot). If the sixth argument of `Quot.lift`, or the fifth of `Quot.ind`, has the weak head normal form `Quot.mk r a`, the kernel applies the function to `a`.
 
 ::: figure fig:lkern-quot {fig=f7-lkern-quot width=1.0}
@@ -72,6 +75,9 @@ The kernel must show that this type is definitionally equal to $f = g$. The two 
 4. a β-step gives $f\,x$, which is the right side.
 
 The same four steps show $e\,(\mathrm{Quot.mk}\,E\,g) \equiv g$. The constants of the term are `Quot`, `Quot.mk`, `Quot.lift`, `Quot.liftOn`, `congrArg`, `Eq` and `Quot.sound`, and only the last is an axiom, so `#print axioms funext` gives `[Quot.sound]`.
+:::
+
+::: lean thm:lkern-funext
 :::
 
 The ι-step at step 3 does the work that F4 did with the rule of @thm:sfq-lift (@exr:lkern-funext-proof).

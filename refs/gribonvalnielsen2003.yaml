@@ -1,0 +1,12 @@
+key: gribonvalnielsen2003
+type: article
+authors: [Rémi Gribonval, Morten Nielsen]
+title: Sparse representations in unions of bases
+journal: IEEE Transactions on Information Theory
+volume: 49
+number: 12
+year: 2003
+pages: 3320-3325
+doi: 10.1109/TIT.2003.820031
+open: false
+note: Gives conditions for unique sparse representations in general dictionaries and in unions of orthonormal bases.

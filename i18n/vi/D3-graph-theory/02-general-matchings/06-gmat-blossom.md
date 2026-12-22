@@ -1,7 +1,7 @@
 ---
 title: Thuật toán bông hoa của Edmonds
 source: content/D3-graph-theory/02-general-matchings/06-gmat-blossom.md
-source_hash: "90c4e9b2"
+source_hash: "53ee7e6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Phép tìm kiếm phát triển các cây từ mọi đỉnh tự do cùng một
 
 ::: definition def:gmat-alternating-tree (Rừng xen kẽ)
 Cho $M$ là một cặp ghép của $G$. Một **rừng xen kẽ** đối với $M$ là một rừng $F$ trong $G$ có các tính chất sau. Mỗi cây của $F$ chứa đúng một đỉnh tự do, là gốc của nó. Một đỉnh ở khoảng cách chẵn tới gốc của nó là chẵn, và một đỉnh ở khoảng cách lẻ là lẻ. Mỗi đỉnh lẻ có đúng hai đỉnh kề trong $F$: đỉnh cha của nó, và bạn cặp của nó trong $M$ là con duy nhất của nó. Một cây của $F$ là một **cây xen kẽ**.
+:::
+
+::: lean def:gmat-alternating-tree
 :::
 
 Trong một cây xen kẽ, đường đi từ gốc tới một đỉnh bất kỳ là xen kẽ. Nó bắt đầu bằng một cạnh nằm ngoài $M$, và nó tới mỗi đỉnh chẵn khác gốc bằng một cạnh của $M$. @fig:gmat-alternating-tree cho thấy một rừng có hai cây.

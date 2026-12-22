@@ -10,6 +10,9 @@ Color the edges of a complete graph with three colors instead of two. Is there a
 Let $r \ge 1$ and $k_1, \dots, k_r \ge 1$. The Ramsey number $R(k_1, \dots, k_r)$ is the least $n$ such that every coloring of the edges of $K_n$ with the colors $1, \dots, r$ has, for some $i$, a $K_{k_i}$ in the color $i$. We write $R_r(3)$ for $R(3, \dots, 3)$ with $r$ entries.
 :::
 
+::: lean def:ram-multicolor
+:::
+
 For $r = 2$ this is @def:ramsey-number with red as color 1 and blue as color 2. For $r = 1$ there is one color, every edge has it, and $R(k_1) = k_1$.
 
 ::: theorem thm:ram-multicolor (Ramsey's theorem for $r$ colors)
@@ -36,6 +39,9 @@ $R(3, 3, 3) \le 17$.
 
 ::: proof
 Color the edges of $K_{17}$ with three colors, and fix a vertex $v$. It has 16 edges. By the general pigeonhole principle (@thm:pigeonhole-general), at least $\lceil 16/3 \rceil = 6$ of them have the same color, say color 1, to the vertices of a set $A$ with $|A| \ge 6$. If an edge inside $A$ has color 1, it forms a triangle of color 1 with $v$. Otherwise the edges inside $A$ have the colors 2 and 3 only. Since $|A| \ge 6 = R(3, 3)$, the set $A$ holds a triangle of color 2 or of color 3.
+:::
+
+::: lean prop:ram-r333
 :::
 
 The bound is exact: R. E. Greenwood and A. M. Gleason gave in 1955 a coloring of $K_{16}$ with three colors and no monochromatic triangle [@greenwood1955]. So $R(3, 3, 3) = 17$ (@exr:ram-r333). It is the only known exact value of a Ramsey number with more than two colors, apart from the trivial cases.

@@ -1,7 +1,7 @@
 ---
 title: Tháp Hà Nội, đường thẳng và thỏ
 source: content/D1-discrete-mathematics/06-recurrence-relations/01-first-examples.md
-source_hash: "e4570cbd"
+source_hash: "c2c5ccb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Với mỗi $n \ge 1$, $L_n = L_{n-1} + n$. Vậy $L_n = 1 + \frac{n(n+1)}{2}$ v
 Lấy $n$ đường thẳng ở vị trí tổng quát, và bỏ đi đường cuối cùng. $n - 1$ đường còn lại ở vị trí tổng quát và tạo ra $L_{n-1}$ miền. Bây giờ vẽ lại đường cuối cùng. Nó cắt mỗi đường còn lại tại một điểm, và $n - 1$ điểm này phân biệt, vì không có ba đường nào đi qua cùng một điểm. Các điểm đó cắt đường cuối cùng thành $n$ mảnh: hai nửa đường thẳng và $n - 2$ đoạn thẳng. Mỗi mảnh chạy qua một miền của $n - 1$ đường thẳng và cắt miền đó làm hai. Vậy đường cuối cùng thêm đúng $n$ miền. Công thức suy ra bằng quy nạp, vì $1 + \frac{(n-1)n}{2} + n = 1 + \frac{n(n+1)}{2}$.
 :::
 
+::: lean prop:lines-regions
+:::
+
 Số đếm không phụ thuộc vào cách chọn các đường thẳng, miễn là chúng ở vị trí tổng quát. Hai đường song song, hoặc ba đường đi qua cùng một điểm, cho ít miền hơn (@chk:rec-first-examples).
 
 ## Thỏ
@@ -69,6 +72,9 @@ Với mỗi $n \ge 0$, dải $1 \times n$ ô có $t_n = F_{n+1}$ cách lát bằ
 
 ::: proof
 Dải rỗng có một cách lát, không có mảnh nào, nên $t_0 = 1 = F_1$, và $t_1 = 1 = F_2$. Cho $n \ge 2$. Các cách lát dải chia thành hai lớp theo mảnh đầu tiên. Nếu mảnh đó là một ô vuông, phần còn lại là một cách lát dải $n - 1$ ô, và mỗi cách lát như vậy xuất hiện một lần. Nếu mảnh đó là một quân domino, phần còn lại là một cách lát $n - 2$ ô. Theo [[sum-rule|quy tắc cộng]], $t_n = t_{n-1} + t_{n-2}$. Các dãy $(t_n)$ và $(F_{n+1})$ tuân theo cùng một quy tắc và bằng nhau khi $n = 0$ và $n = 1$, nên chúng bằng nhau với mọi $n$ theo quy nạp mạnh.
+:::
+
+::: lean prop:rec-square-domino
 :::
 
 Chứng minh này có khuôn mẫu của cả mục. Ta chia các đối tượng cỡ $n$ theo mảnh đầu tiên của chúng, hoặc theo chiếc đĩa lớn nhất hay đường thẳng cuối cùng, và phần còn lại là một đối tượng cỡ nhỏ hơn. @fig:rec-dominoes vẽ một bài toán khác có cùng các số đếm. @exr:rec-domino-strip yêu cầu chứng minh điều đó, và @exr:rec-no-adjacent-ones cho một bài toán thứ ba.

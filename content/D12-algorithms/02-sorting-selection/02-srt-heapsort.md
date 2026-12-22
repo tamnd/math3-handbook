@@ -16,6 +16,9 @@ $$
 The [height of a node]{.idx} is the number of edges on the longest path from it down to a leaf, and the height of the heap is the height of its root.
 :::
 
+::: lean def:srt-heap
+:::
+
 This is a max-heap. A min-heap has the opposite order, and everything below holds for it with the order reversed. @fig:srt-heap shows a heap of ten keys as a tree and as an array. Along each path from the root down, the keys decrease or stay equal, so the root $a_0$ holds the largest key. Apart from this, the order is loose: 90 is in position 2 and 85 in position 6, while 80 is in position 1.
 
 ::: figure fig:srt-heap {fig=d12-srt-heap width=0.8}

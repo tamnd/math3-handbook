@@ -10,6 +10,9 @@ So a count is a bijection with an initial piece of the positive integers. This i
 For an integer $n \ge 0$, let $[n] = \{1, 2, \dots, n\}$, with $[0] = \varnothing$. A set $A$ is [finite]{.idx} with $n$ elements if there is a bijection $f \colon [n] \to A$. The number $n$ is the [size]{.idx} of $A$, written $\lvert A \rvert$.
 :::
 
+::: lean def:finite-count
+:::
+
 The bijection $f$ is a list of the elements of $A$ with no repeats and no gaps: $f(1)$ is the first element, $f(2)$ the second, and so on. Many lists of $A$ exist, one for each order. They all have the same length. F1 Chapter 10 proves this: there is no bijection from $[m]$ to $[n]$ when $m \ne n$. So $\lvert A \rvert$ does not depend on the order in which you count, which is what everyone expects from a count, and which this volume takes from F1.
 
 ::: example ex:cnt-range (The numbers from 15 to 40)
