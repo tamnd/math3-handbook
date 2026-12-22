@@ -1,7 +1,7 @@
 ---
 title: Tính hồi quy và các phân phối bất biến
 source: content/P4-stochastic-processes/06-chains-queues/05-ctq-invariant.md
-source_hash: "23db8f92"
+source_hash: "f6d5fc6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ và $x$ hồi quy khi và chỉ khi đại lượng này bằng vô cùng. Một
 :::
 
 ::: proof
-Cho $x$ hồi quy đối với xích nhảy. Theo @prop:ctq-nonexplosion, xích xuất phát từ $x$ không bùng nổ, nên $J_n \to \infty$. Xích nhảy ở tại $x$ với vô hạn giá trị $n$, nên $X$ ở tại $x$ tại những thời điểm lớn tùy ý. Cho $x$ tạm thời đối với xích nhảy. Khi đó $Y_n = x$ chỉ với hữu hạn giá trị $n$. Lần thăm cuối cùng kết thúc tại một thời điểm nhảy hữu hạn, nên tập các thời điểm bị chặn. Xích nhảy tối giản, nên mọi trạng thái của nó có cùng loại (P1, @prop:markov-recurrence-class). Vế trái của @eq:ctq-green là tổng thời gian trung bình ở tại $x$. Mỗi lần xích nhảy thăm $x$ thêm vào một thời gian lưu có trung bình $1/q(x)$, và điều này cho vế phải. Theo P1, @thm:recurrence-criterion, tổng bằng vô cùng khi và chỉ khi $x$ hồi quy. Cuối cùng, cho $x = y_0, y_1, \ldots, y_n = y$ là một đường đi với các tốc độ dương. Khi đó @eq:ctq-path-weight dương với mỗi $t > 0$, và $P_t(x, y)$ không nhỏ hơn số này.
+Cho $x$ hồi quy đối với xích nhảy. Theo @prop:ctq-nonexplosion, xích xuất phát từ $x$ không bùng nổ, nên $J_n \to \infty$. Xích nhảy ở tại $x$ với vô hạn giá trị $n$, nên $X$ ở tại $x$ tại những thời điểm lớn tùy ý. Cho $x$ tạm thời đối với xích nhảy. Khi đó $Y_n = x$ chỉ với hữu hạn giá trị $n$. Lần thăm cuối cùng kết thúc tại một thời điểm nhảy hữu hạn, nên tập các thời điểm bị chặn. Xích nhảy tối giản, nên mọi trạng thái của nó có cùng loại (@prop:markov-recurrence-class). Vế trái của @eq:ctq-green là tổng thời gian trung bình ở tại $x$. Mỗi lần xích nhảy thăm $x$ thêm vào một thời gian lưu có trung bình $1/q(x)$, và điều này cho vế phải. Theo @thm:recurrence-criterion, tổng bằng vô cùng khi và chỉ khi $x$ hồi quy. Cuối cùng, cho $x = y_0, y_1, \ldots, y_n = y$ là một đường đi với các tốc độ dương. Khi đó @eq:ctq-path-weight dương với mỗi $t > 0$, và $P_t(x, y)$ không nhỏ hơn số này.
 :::
 
 ## Thời gian quay lại trung bình {#sec:ctq-return}
@@ -62,7 +62,7 @@ Một phân phối $\pi$ với $\pi P_t = \pi$ với mọi $t$ là một [[stati
 Chứng minh chỉ dùng tính không bùng nổ cho bước từ 3 đến 2. Ở đó nó là cần thiết.
 
 ::: example ex:ctq-false-law (Một phân phối với πQ = 0 cho một xích bùng nổ)
-Cho $S = \{0, 1, 2, \ldots\}$ với các tốc độ sinh $\lambda_k = 2 \cdot 4^k$ với $k \ge 0$ và các tốc độ chết $\mu_k = 4^k$ với $k \ge 1$. Phân phối $\pi(k) = 2^{-(k+1)}$ thỏa mãn $\pi(k) \lambda_k = 2^k = \pi(k+1) \mu_{k+1}$. Vậy $\pi Q = 0$ (P3, @prop:mkv-birth-death-stationary). Nhưng từ mỗi $k \ge 1$, xích nhảy đi lên với xác suất $\frac23$. Nó nằm trên một bước ngẫu nhiên có bước trung bình $\frac13$, nên theo luật mạnh số lớn, $Y_n \ge n/4$ với mọi $n$ đủ lớn. Do đó nó tạm thời, và $R = \sum_n 1/q(Y_n) < \infty$ vì $q(k) \ge 4^k$. Xích bùng nổ hầu chắc chắn, và không có trạng thái nào hồi quy.
+Cho $S = \{0, 1, 2, \ldots\}$ với các tốc độ sinh $\lambda_k = 2 \cdot 4^k$ với $k \ge 0$ và các tốc độ chết $\mu_k = 4^k$ với $k \ge 1$. Phân phối $\pi(k) = 2^{-(k+1)}$ thỏa mãn $\pi(k) \lambda_k = 2^k = \pi(k+1) \mu_{k+1}$. Vậy $\pi Q = 0$ (@prop:mkv-birth-death-stationary). Nhưng từ mỗi $k \ge 1$, xích nhảy đi lên với xác suất $\frac23$. Nó nằm trên một bước ngẫu nhiên có bước trung bình $\frac13$, nên theo luật mạnh số lớn, $Y_n \ge n/4$ với mọi $n$ đủ lớn. Do đó nó tạm thời, và $R = \sum_n 1/q(Y_n) < \infty$ vì $q(k) \ge 4^k$. Xích bùng nổ hầu chắc chắn, và không có trạng thái nào hồi quy.
 
 Phân phối $\pi$ không phải là phân phối dừng. Tổng của $\pi P_t$ là $\mathbb{P}_\pi(\zeta > t)$, và nó tiến tới $0$ khi $t \to \infty$.
 :::

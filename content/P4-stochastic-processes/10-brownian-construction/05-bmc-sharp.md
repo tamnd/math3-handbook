@@ -11,7 +11,7 @@ Let $B$ be a Brownian motion. Almost surely there are no interval $[a, b]$ with 
 ::: proof
 Fix rational numbers $0 \le a < b$, and put
 $$ Q_n = \sum_{k=1}^{2^n} \big(B_{t_k} - B_{t_{k-1}}\big)^2 , \qquad t_k = a + k (b - a) 2^{-n} . $$
-The process $W_t = B_{a+t} - B_a$ is a Brownian motion (P3, @thm:brown-invariance). The $Q_n$ are its sums of squares on $[0, b - a]$ along partitions with the mesh $(b - a) 2^{-n}$, and these meshes have a finite sum. So $Q_n \to b - a$ almost surely (P3, @thm:brown-quadratic-variation). Let $\Omega_{a,b}$ be an event of probability $1$ on which this holds, and let $\Omega_0$ be the intersection of the $\Omega_{a,b}$ over all rational pairs. It has probability $1$, since the pairs are countable.
+The process $W_t = B_{a+t} - B_a$ is a Brownian motion (@thm:brown-invariance). The $Q_n$ are its sums of squares on $[0, b - a]$ along partitions with the mesh $(b - a) 2^{-n}$, and these meshes have a finite sum. So $Q_n \to b - a$ almost surely (@thm:brown-quadratic-variation). Let $\Omega_{a,b}$ be an event of probability $1$ on which this holds, and let $\Omega_0$ be the intersection of the $\Omega_{a,b}$ over all rational pairs. It has probability $1$, since the pairs are countable.
 
 Let $\omega \in \Omega_0$, and suppose that the path is Hölder continuous on some interval $[a', b']$ of the order $\gamma > \frac12$ with the constant $L$. Choose rational $a < b$ in $[a', b']$. Then
 $$ Q_n \le 2^n \, L^2 \big((b - a) 2^{-n}\big)^{2\gamma} = L^2 (b - a)^{2\gamma} \, 2^{-n (2\gamma - 1)} \to 0 . $$
@@ -37,7 +37,7 @@ Almost surely the path of $B$ is on no interval of positive length Hölder conti
 :::
 
 ::: proof
-As above, one interval $[a, b]$ with rational ends is enough, and by the shift and the scaling of P3, @thm:brown-invariance we take $[0, 1]$. Let $L > 0$. The variables $Z_{n,k} = 2^{n/2} (B_{(k+1) 2^{-n}} - B_{k 2^{-n}})$, $0 \le k < 2^n$, are independent with the law $N(0, 1)$. Put $q = \mathbb{P}(\lvert Z_{n,k} \rvert \le L) < 1$. If the path is Hölder continuous of order $\frac12$ with the constant $L$, then $\lvert Z_{n,k} \rvert \le L$ for all $n$ and $k$. For each $n$ this has a probability of at most $q^{2^n}$, which tends to $0$. So it has the probability $0$, and the union over $L = 1, 2, \ldots$ is a null set.
+As above, one interval $[a, b]$ with rational ends is enough, and by the shift and the scaling of @thm:brown-invariance we take $[0, 1]$. Let $L > 0$. The variables $Z_{n,k} = 2^{n/2} (B_{(k+1) 2^{-n}} - B_{k 2^{-n}})$, $0 \le k < 2^n$, are independent with the law $N(0, 1)$. Put $q = \mathbb{P}(\lvert Z_{n,k} \rvert \le L) < 1$. If the path is Hölder continuous of order $\frac12$ with the constant $L$, then $\lvert Z_{n,k} \rvert \le L$ for all $n$ and $k$. For each $n$ this has a probability of at most $q^{2^n}$, which tends to $0$. So it has the probability $0$, and the union over $L = 1, 2, \ldots$ is a null set.
 :::
 
 Both results are about whole intervals and say nothing about a single time. Chapter 11 finds the exact size of the largest step, and @exr:bmc-paley1933 shows that at no time at all is the path of an order above $\frac12$.

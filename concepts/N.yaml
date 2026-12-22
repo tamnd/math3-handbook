@@ -10082,6 +10082,159 @@
   home: N9/10-conservation-laws/09-pcs-godunov
   prerequisites: [riemann-problem, upwind-scheme]
   mathlib: none
+- id: weak-derivative
+  term:
+    en: weak derivative
+    vi: đạo hàm yếu
+  forms:
+    en: [weak derivatives]
+    vi: [các đạo hàm yếu]
+  home: N11/01-sobolev-spaces/02-esb-weak
+  prerequisites: [distributional-derivative]
+  mathlib: none
+- id: sobolev-space-domain
+  term:
+    en: Sobolev space on an open set
+    vi: không gian Sobolev trên tập mở
+  forms:
+    en: [Sobolev spaces on open sets, Sobolev spaces on an open set]
+    vi: [các không gian Sobolev trên tập mở]
+  home: N11/01-sobolev-spaces/03-esb-spaces
+  prerequisites: [weak-derivative, sobolev-space, lp-space]
+  mathlib: none
+- id: sobolev-space-zero-boundary
+  term:
+    en: Sobolev space with zero boundary values
+    vi: không gian Sobolev với giá trị biên bằng không
+  forms:
+    en: [Sobolev spaces with zero boundary values]
+    vi: [các không gian Sobolev với giá trị biên bằng không]
+  home: N11/01-sobolev-spaces/03-esb-spaces
+  prerequisites: [sobolev-space-domain]
+  mathlib: none
+- id: meyers-serrin-theorem
+  term:
+    en: Meyers-Serrin theorem
+    vi: định lý Meyers-Serrin
+  home: N11/01-sobolev-spaces/04-esb-density
+  prerequisites: [sobolev-space-domain, mollifier]
+  mathlib: none
+- id: bi-lipschitz-map
+  term:
+    en: bi-Lipschitz map
+    vi: ánh xạ song Lipschitz
+  forms:
+    en: [bi-Lipschitz maps, bi-Lipschitz]
+    vi: [các ánh xạ song Lipschitz, song Lipschitz]
+  home: N11/01-sobolev-spaces/05-esb-calculus
+  prerequisites: [lipschitz-map]
+  mathlib: none
+- id: lipschitz-domain
+  term:
+    en: Lipschitz domain
+    vi: miền Lipschitz
+  forms:
+    en: [Lipschitz domains]
+    vi: [các miền Lipschitz]
+  home: N11/01-sobolev-spaces/06-esb-domains
+  prerequisites: [lipschitz-map]
+  mathlib: none
+- id: sobolev-extension-operator
+  term:
+    en: extension operator
+    vi: toán tử thác triển
+  forms:
+    en: [extension operators]
+    vi: [các toán tử thác triển]
+  home: N11/01-sobolev-spaces/06-esb-domains
+  prerequisites: [sobolev-space-domain, lipschitz-domain, bi-lipschitz-map]
+  mathlib: none
+- id: trace-operator
+  term:
+    en: trace operator
+    vi: toán tử vết
+  forms:
+    en: [trace operators]
+    vi: [các toán tử vết]
+  home: N11/01-sobolev-spaces/07-esb-traces
+  prerequisites: [sobolev-space-domain, lipschitz-domain, divergence-theorem]
+  mathlib: none
+- id: boundary-trace
+  term:
+    en: boundary trace
+    vi: vết trên biên
+  forms:
+    en: [boundary traces]
+    vi: [các vết trên biên]
+  home: N11/01-sobolev-spaces/07-esb-traces
+  prerequisites: [trace-operator]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 2
+- id: sobolev-exponent
+  term:
+    en: Sobolev exponent
+    vi: số mũ Sobolev
+  forms:
+    en: [Sobolev exponents]
+    vi: [các số mũ Sobolev]
+  home: N11/02-sobolev-embeddings/01-esm-opening
+  prerequisites: [lp-space]
+  mathlib: none
+- id: loomis-whitney-inequality
+  term:
+    en: Loomis-Whitney inequality
+    vi: bất đẳng thức Loomis-Whitney
+  home: N11/02-sobolev-embeddings/02-esm-sobolev
+  prerequisites: [lp-space]
+  mathlib: MeasureTheory.lintegral_mul_prod_lintegral_pow_le
+- id: gagliardo-nirenberg-sobolev-inequality
+  term:
+    en: Gagliardo-Nirenberg-Sobolev inequality
+    vi: bất đẳng thức Gagliardo-Nirenberg-Sobolev
+  forms:
+    en: ["Sobolev's inequality"]
+    vi: [bất đẳng thức Sobolev]
+  home: N11/02-sobolev-embeddings/02-esm-sobolev
+  prerequisites: [sobolev-exponent, loomis-whitney-inequality]
+  mathlib: MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq
+- id: riesz-potential
+  term:
+    en: Riesz potential
+    vi: thế vị Riesz
+  forms:
+    en: [Riesz potentials]
+    vi: [các thế vị Riesz]
+  home: N11/02-sobolev-embeddings/03-esm-morrey
+  prerequisites: [lp-space]
+  mathlib: none
+- id: morrey-inequality
+  term:
+    en: Morrey's inequality
+    vi: bất đẳng thức Morrey
+  home: N11/02-sobolev-embeddings/03-esm-morrey
+  prerequisites: [riesz-potential, holder-continuous]
+  mathlib: none
+- id: rellich-kondrachov-theorem
+  term:
+    en: Rellich-Kondrachov theorem
+    vi: định lý Rellich-Kondrachov
+  home: N11/02-sobolev-embeddings/05-esm-compactness
+  prerequisites: [gagliardo-nirenberg-sobolev-inequality, morrey-inequality, compact-operator]
+  mathlib: none
+- id: poincare-wirtinger-inequality
+  term:
+    en: Poincaré-Wirtinger inequality
+    vi: bất đẳng thức Poincaré-Wirtinger
+  home: N11/02-sobolev-embeddings/06-esm-poincare
+  prerequisites: [rellich-kondrachov-theorem]
+  mathlib: none
+- id: trudinger-inequality
+  term:
+    en: Trudinger's inequality
+    vi: bất đẳng thức Trudinger
+  home: N11/02-sobolev-embeddings/07-esm-limit
+  prerequisites: [riesz-potential]
+  mathlib: none
 - id: dyadic-cube
   term:
     en: dyadic cube

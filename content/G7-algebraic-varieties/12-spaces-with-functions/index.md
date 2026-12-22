@@ -31,6 +31,6 @@ From this book you need Chapters 1 to 5 and the first half of Chapter 8.
 
 - Chapters 1 and 3: the dictionary of an affine variety, regular functions, morphisms, completeness, rational maps.
 - Chapters 4 and 5: dimension, finite morphisms, separating transcendence bases, smooth points.
-- Chapter 8: rational maps from smooth curves, the smooth projective model of a field, divisors and the class group.
+- Chapter 8: rational maps from smooth curves, the smooth projective model of a field, divisors and the class group, and for one answer that a curve without one point is affine (@cor:cdiv-affine).
 
-From A7 you need the [[integral-closure|integral closure]], [[noether-normalization|Noether normalization]] and [[discrete-valuation-ring|discrete valuation rings]]. From A3 you need [[group-action|group actions]] and [[orbit|orbits]], and from G1 the [[quotient-topology|quotient topology]].
+From A7 you need the [[integral-closure|integral closure]], [[noether-normalization|Noether normalization]] and [[discrete-valuation-ring|discrete valuation rings]]. From A3 you need [[group-action|group actions]] and [[orbit|orbits]], and from G1 the [[quotient-topology|quotient topology]]. From A4 you need the [[ring-chinese-remainder|Chinese remainder theorem]], from A5 the [[primitive-element-theorem|primitive element theorem]] and from A6 [[nakayama-lemma|Nakayama's lemma]].

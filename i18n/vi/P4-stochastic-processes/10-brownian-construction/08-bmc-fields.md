@@ -1,7 +1,7 @@
 ---
 title: Trường ngẫu nhiên và các quá trình khác
 source: content/P4-stochastic-processes/10-brownian-construction/08-bmc-fields.md
-source_hash: "7a0be69e"
+source_hash: "8de8fa6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Không gian tham số chỉ xuất hiện qua số $d$. Số $d$ lớn đòi h�
 $$ \mathbb{E} \lvert X_t - X_s \rvert^{2m} = (2m - 1)!! \, \big(\mathbb{E} (X_t - X_s)^2\big)^m \le (2m - 1)!! \, c^m \, \lvert t - s \rvert^{2mH} . $$ {#eq:bmc-gauss-moment}
 Với $2mH > d$, đây là @eq:bmc-field-moment với $\alpha = 2m$ và $\beta = 2mH - d$. Định lý cho các bậc nhỏ hơn $\beta/\alpha = H - \frac{d}{2m}$, và số này dần tới $H$ khi $m \to \infty$. Các bản sửa đổi với các $m$ khác nhau đều liên tục, nên chúng không phân biệt được. Ngoài một tập có độ đo không, tất cả chúng trùng nhau, và ở đó ta có mọi bậc nhỏ hơn $H$. Trên tập có độ đo không đó, đặt quỹ đạo bằng $0$.
 
-2. Cho $R_t = [0, t_1] \times \cdots \times [0, t_d]$, và cho $\lvert A \rvert$ là thể tích của $A$. Hiệp phương sai là $\lvert R_s \cap R_t \rvert = \int \mathbf{1}_{R_s} \mathbf{1}_{R_t}$, nên nó nửa xác định dương như trong P3, @eq:brown-min-psd, và quá trình tồn tại theo @cor:kext-existence. Các số gia của nó thỏa mãn
+2. Cho $R_t = [0, t_1] \times \cdots \times [0, t_d]$, và cho $\lvert A \rvert$ là thể tích của $A$. Hiệp phương sai là $\lvert R_s \cap R_t \rvert = \int \mathbf{1}_{R_s} \mathbf{1}_{R_t}$, nên nó nửa xác định dương như trong @eq:brown-min-psd, và quá trình tồn tại theo @cor:kext-existence. Các số gia của nó thỏa mãn
 $$ \mathbb{E} (X_t - X_s)^2 = \lvert R_t \rvert + \lvert R_s \rvert - 2 \lvert R_s \cap R_t \rvert = \lvert R_s \setminus R_t \rvert + \lvert R_t \setminus R_s \rvert \le \sum_{i=1}^d \lvert t_i - s_i \rvert \le \sqrt d \, \lvert t - s \rvert . $$ {#eq:bmc-sheet-increment}
 Thật vậy, một điểm $u$ nằm trong một trong hai hộp mà không nằm trong hộp kia có một tọa độ $u_i$ nào đó nằm giữa $s_i$ và $t_i$. Lớp các điểm như vậy trong $[0, 1]^d$ có thể tích $\lvert t_i - s_i \rvert$. Vậy phần 1 áp dụng được với $H = \frac12$.
 
