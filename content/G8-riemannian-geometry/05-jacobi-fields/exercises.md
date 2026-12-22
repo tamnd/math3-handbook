@@ -65,7 +65,7 @@ Let $G$ be a compact Lie group with a bi-invariant metric, and $\gamma(t) = \exp
 Let $S \subset \mathbb{R}^n$ be a hypersurface with the unit normal $\nu$ at $p$, and let $\kappa$ be the largest eigenvalue of $S_\nu$.
 
 1. Show that the first focal point on $p + t\nu$, $t > 0$, is at $t = \frac{1}{\kappa}$ if $\kappa > 0$, and that there is none if $\kappa \le 0$.
-2. Let $q = p + t\nu$. Show that $p$ is a strict local minimum of the distance from $q$ on $S$ for $t < \frac{1}{\kappa}$, and no local minimum for $t > \frac{1}{\kappa}$.
+2. Let $\kappa > 0$ and $q = p + t\nu$ with $t > 0$. Show that $p$ is a strict local minimum of the distance from $q$ on $S$ for $t < \frac{1}{\kappa}$, and no local minimum for $t > \frac{1}{\kappa}$.
 :::
 
 ::: exercise exr:jac-four-cusps {level=4 source=itohkiyohara2004}

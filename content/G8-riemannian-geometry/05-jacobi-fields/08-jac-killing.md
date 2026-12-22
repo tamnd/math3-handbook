@@ -53,7 +53,7 @@ The $S$-Jacobi fields along $\gamma$ are the fields $\partial_s f(0, t)$ of the 
 :::
 
 ::: proof
-Let $f$ be such a family. Then $J(0) = \sigma'(0) \in T_pS$ and $J'(0) = D_s \nu(0)$. For a tangent field $Y(s)$ of $S$ along $\sigma$ we have $\langle \nu, Y \rangle = 0$. So $\langle D_s \nu, Y \rangle = -\langle \nu, D_s Y \rangle = -\langle \nu, \mathrm{II}(\sigma', Y) \rangle = -\langle S_\nu \sigma', Y \rangle$ at $s = 0$. This is @eq:jac-focal.
+Let $f$ be such a family. As in the proof of @thm:jac-equation it exists on $[0, b]$ for small $|s|$, and $J = \partial_s f(0, t)$ is a Jacobi field. Then $J(0) = \sigma'(0) \in T_pS$ and $J'(0) = D_s \nu(0)$. For a tangent field $Y(s)$ of $S$ along $\sigma$ we have $\langle \nu, Y \rangle = 0$. So $\langle D_s \nu, Y \rangle = -\langle \nu, D_s Y \rangle = -\langle \nu, \mathrm{II}(\sigma', Y) \rangle = -\langle S_\nu \sigma', Y \rangle$ at $s = 0$. This is @eq:jac-focal.
 
 Conversely, let $J$ satisfy @eq:jac-focal. Take a curve $\sigma$ in $S$ with $\sigma'(0) = J(0)$. Let $W(s)$ be the parallel transport in $M$ of $\nu + sJ'(0)$ along $\sigma$, and let $\nu(s)$ be the part of $W(s)$ normal to $S$. For a normal field $\eta(s)$ along $\sigma$, $\langle W - \nu(s), \eta \rangle = 0$. The derivative at $s = 0$, where $W - \nu(s) = 0$, is $\langle J'(0) - D_s \nu(0), \eta \rangle = 0$. So $D_s \nu(0)$ and $J'(0)$ have the same normal part. By the first part of the proof and @eq:jac-focal they have the same tangential part $-S_\nu J(0)$. So the family of $\nu(s)$ has the field $J$.
 

@@ -92,10 +92,13 @@ func (e Ellipsoid) Lengths(x [3]float64, n int, h float64) []float64 {
 
 // Cusps counts the cusps of the conjugate locus: the changes of sign of the differences of the lengths.
 func Cusps(rho []float64) int {
-	n, count := len(rho), 0
-	for i := range rho {
-		if (rho[(i+1)%n]-rho[i])*(rho[(i+2)%n]-rho[(i+1)%n]) < 0 {
-			count++
+	n, last, count := len(rho), 0.0, 0
+	for i := range 2 * n { // the first round only finds the last difference that is not 0
+		if d := rho[(i+1)%n] - rho[i%n]; d != 0 {
+			if i >= n && d*last < 0 {
+				count++
+			}
+			last = d
 		}
 	}
 	return count

@@ -107,7 +107,7 @@ In constant curvature the matrix $A$ agrees with $\mathrm{sn}_k(t) \cdot 1$ up t
 
 The coordinates $\varphi, \theta$ fail at the poles. So for the ellipsoid $\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1$ the program follows the geodesic $\gamma = (x, y, z)$ in $\mathbb{R}^3$. The acceleration is the multiple of $m = (\frac{x}{a^2}, \frac{y}{b^2}, \frac{z}{c^2})$ that keeps the curve on the surface:
 $$ \gamma'' = -\frac{\frac{x'^2}{a^2} + \frac{y'^2}{b^2} + \frac{z'^2}{c^2}}{|m|^2} \, m , \qquad K = \frac{1}{a^2 b^2 c^2 |m|^4} , \qquad f'' + Kf = 0 . $$ {#eq:jac-ellipsoid}
-Since $K$ has a positive minimum, $f$ has a zero on each geodesic. The first zero $\rho(\alpha)$ in the direction $\alpha$ gives the point $c(\alpha)$ of the conjugate locus. By @eq:jac-envelope the cusps are the changes of sign of $\rho'$.
+The ellipsoid is compact, so each geodesic runs for all times (@thm:rgeo-geodesic-flow). Since $K$ has a positive minimum, $f$ has a zero on it (see @exr:jac-hundred). The first zero $\rho(\alpha)$ in the direction $\alpha$ gives the point $c(\alpha)$ of the conjugate locus. By @eq:jac-envelope the cusps are the changes of sign of $\rho'$.
 
 ```go file=examples/G8/jacobi/ellipsoid.go region=locus
 
@@ -123,17 +123,20 @@ func (e Ellipsoid) Lengths(x [3]float64, n int, h float64) []float64 {
 
 // Cusps counts the cusps of the conjugate locus: the changes of sign of the differences of the lengths.
 func Cusps(rho []float64) int {
-    n, count := len(rho), 0
-    for i := range rho {
-        if (rho[(i+1)%n]-rho[i])*(rho[(i+2)%n]-rho[(i+1)%n]) < 0 {
-            count++
+    n, last, count := len(rho), 0.0, 0
+    for i := range 2 * n { // the first round only finds the last difference that is not 0
+        if d := rho[(i+1)%n] - rho[i%n]; d != 0 {
+            if i >= n && d*last < 0 {
+                count++
+            }
+            last = d
         }
     }
     return count
 }
 ```
 
-For the half axes $1, 1.2, 1.5$ and the point $(0.7821, 0.5127, 0.6804)$ the lengths go from $2.92666$ to $4.69358$, and the program counts four cusps (@fig:jac-conjugate). It also finds four for the half axes $2, 1.5, 1$ and $1, 1.1, 3$ at points that are not umbilic. For the umbilic point $(0.59330, 0, 1.20748)$ all lengths agree with $3.96635990$ up to rounding, and all geodesics meet at the opposite point. There the conjugate locus is one point, as on a sphere.
+For the half axes $1, 1.2, 1.5$ and the point $(0.7821, 0.5127, 0.6804)$ the lengths go from $2.92683$ to $4.69344$, and the program counts four cusps (@fig:jac-conjugate). It also finds four for the half axes $2, 1.5, 1$ and $1, 1.1, 3$ at points that are not umbilic. For the umbilic point $(0.59330, 0, 1.20748)$ all lengths agree with $3.96635990$ up to rounding, and all computed geodesics meet at the opposite point, up to $10^{-9}$. There the conjugate locus is one point, as on a sphere.
 
 ::: check chk:jac-computing
 1. For which $n$ does @alg:jac-conjugate find the first conjugate point on $S^n$?

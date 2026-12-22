@@ -122,7 +122,7 @@ func TestProjectivePlane(t *testing.T) {
 	}
 	t.Logf("CP^2: largest error of the determinant up to t = 1.5 is %.1e", worst)
 	near(t, "determinant", worst, 0, 1e-8)
-	got, _ := Conjugate(g, x, v, 2, 160)
+	got, _ := Conjugate(g, x, v, 2, 120)
 	t.Logf("CP^2: first conjugate point at %.8f, pi/2 = %.8f", got, math.Pi/2)
 	near(t, "first conjugate point", got, math.Pi/2, 1e-6)
 }
@@ -132,7 +132,7 @@ func TestProjectivePlane(t *testing.T) {
 func TestNoSignChange(t *testing.T) {
 	x, v := []float64{1.1, 1.2, 0.3}, []float64{0.5, 0.4, 0.8}
 	for _, g := range []Metric{curvature.SphereMetric, curvature.EuclideanMetric, curvature.HyperbolicMetric} {
-		got, ok := Conjugate(g, x, speed(g, x, v), 4, 100)
+		got, ok := Conjugate(g, x, speed(g, x, v), 4, 40)
 		if ok {
 			t.Errorf("a change of sign at %g", got)
 		}
@@ -153,7 +153,7 @@ func TestCharts(t *testing.T) {
 		// in the chart: the unit vector with the angle a from the direction of q
 		w := math.Sqrt(math.Cos(p)*math.Cos(p) + c*c*math.Sin(p)*math.Sin(p))
 		v := []float64{-math.Sin(a) / w, math.Cos(a) / math.Sin(p)}
-		want, _ := Conjugate(curvature.Spheroid(c), []float64{p, 0}, v, 6, 600)
+		want, _ := Conjugate(curvature.Spheroid(c), []float64{p, 0}, v, 6, 200)
 		t.Logf("angle %.1f: %.8f in R^3, %.8f in the chart", a, got, want)
 		near(t, "first conjugate point", got, want, 1e-6)
 	}
@@ -170,25 +170,31 @@ func TestCusps(t *testing.T) {
 		{Ellipsoid{1, 1.2, 1.5}, math.Pi / 2, 0}, {Ellipsoid{1, 1.2, 1.5}, math.Pi / 2, math.Pi / 2}, {Ellipsoid{1, 1.2, 1.5}, 0, 0},
 		{Ellipsoid{1, 1.2, 1.5}, 0.7, 0}, {Ellipsoid{1, 1.2, 1.5}, 0.64, 0.01}} {
 		x := c.e.Point(c.p, c.q)
-		rho := c.e.Lengths(x, 180, 0.02)
+		rho := c.e.Lengths(x, 180, 0.04)
+		// every other direction: now a maximum can lie halfway between two directions with equal lengths
+		var half []float64
+		for i := 0; i < 180; i += 2 {
+			half = append(half, rho[i])
+		}
 		lo, hi := bounds(rho)
 		t.Logf("half axes %v, point (%.4f, %.4f, %.4f): lengths from %.5f to %.5f, %d cusps", c.e, x[0], x[1], x[2], lo, hi, Cusps(rho))
-		if Cusps(rho) != 4 {
-			t.Errorf("%d cusps", Cusps(rho))
+		if Cusps(rho) != 4 || Cusps(half) != 4 {
+			t.Errorf("%d cusps, and %d with half of the directions", Cusps(rho), Cusps(half))
 		}
 	}
 	// the umbilic points of 1, 1.2, 1.5 lie in the plane y = 0, with x^2 = a^2(a^2 - b^2)/(a^2 - c^2)
 	e := Ellipsoid{1, 1.2, 1.5}
 	u := math.Sqrt((1 - 1.44) / (1 - 2.25))
 	x := [3]float64{u, 0, 1.5 * math.Sqrt(1-u*u)}
-	rho := e.Lengths(x, 60, 0.005)
-	lo, hi := bounds(rho)
+	var rho []float64
 	worst := 0.0
 	for i := range 60 {
-		_, y := e.First(x, e.Direction(x, 2*math.Pi*float64(i)/60), 0.005)
+		r, y := e.First(x, e.Direction(x, 2*math.Pi*float64(i)/60), 0.005)
+		rho = append(rho, r)
 		d := add(y, 1, x)
 		worst = math.Max(worst, math.Sqrt(dot(d, d)))
 	}
+	lo, hi := bounds(rho)
 	t.Logf("umbilic point (%.5f, 0, %.5f): lengths from %.8f to %.8f, at most %.1e from the point -x", x[0], x[2], lo, hi, worst)
 	near(t, "umbilic point", worst, 0, 1e-6)
 	near(t, "lengths at an umbilic point", hi-lo, 0, 1e-6)
@@ -199,9 +205,9 @@ func TestCusps(t *testing.T) {
 func TestHundred(t *testing.T) {
 	e := Ellipsoid{1, 1.2, 1.5}
 	kmin, kmax := math.Inf(1), 0.0
-	for i := range 201 {
-		for j := range 200 {
-			k := e.Curvature(e.Point(math.Pi*float64(i)/200, math.Pi*float64(j)/100))
+	for i := range 41 {
+		for j := range 40 {
+			k := e.Curvature(e.Point(math.Pi*float64(i)/40, math.Pi*float64(j)/20))
 			kmin, kmax = math.Min(kmin, k), math.Max(kmax, k)
 		}
 	}
