@@ -41,7 +41,7 @@ Suppose that no $\gamma(t)$ with $0 < t \le b$ is conjugate to $p$ along $\gamma
 
 Then $\Phi$ is injective on an open set that contains $C$. If not, there are points $x_k \ne y_k$ with $\Phi(x_k) = \Phi(y_k)$ whose distances from $C$ go to $0$. For a subsequence $x_k \to x \in C$ and $y_k \to y \in C$. So $\Phi(x) = \Phi(y)$ and $x = y$. But $\Phi$ is injective near $x$, a contradiction. So $\Phi$ maps an open set $U \supset C$ diffeomorphically onto an open set $W$. The set $W$ contains the compact set of the points $(t, \gamma(t))$. So for some $\varepsilon > 0$ it contains all $(t, q)$ with $0 \le t \le b$ and $d(q, \gamma(t)) < \varepsilon$.
 
-For a curve $c$ as in the claim let $(t, u(t)) = \Phi^{-1}(t, c(t))$. Then $u$ is a piecewise smooth curve in $T_pM$ with $c = \exp_p \circ \, u$, $u(0) = 0$ and $u(b) = b\xi$. Where $u \ne 0$, the lemma of Gauss gives $|c'| \ge \big| |u|' \big|$, as in the proof of @thm:rgeo-locally-shortest. After the last zero of $u$ the function $|u|$ grows from $0$ to $b$, so $L(c) \ge b$.
+For a curve $c$ as in the claim let $(t, u(t)) = \Phi^{-1}(t, c(t))$. Then $u$ is a piecewise smooth curve in $T_pM$ with $c = \exp_p \circ \, u$, $u(0) = 0$ and $u(b) = b\xi$. Where $u \ne 0$, the lemma of Gauss gives $|c'| \ge \big| |u|' \big|$, as in the proof of @thm:rgeo-locally-shortest. After the last zero of $u$ the function $|u|$ goes from $0$ to $b$, so $L(c) \ge b$.
 :::
 
 "Near" is needed. On the cylinder $S^1 \times \mathbb{R}$ no geodesic has a conjugate point. But a circle that goes more than half around is longer than the way on the other side.

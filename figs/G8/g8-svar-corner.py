@@ -61,7 +61,7 @@ def picture(a, b):
     draw_curve(a, [ray(t) for t in np.linspace(0, L, 121)], eye, color="ink", width=1.5)
     draw_curve(a, [ray(t, TURN) for t in np.linspace(0, math.pi, 97)], eye, color="series1", width=1.2, dash="dashed")
     draw_curve(a, [chord(t) for t in np.linspace(0, CUT, 41)], eye, color="series2", width=1.5)
-    a.point(P, "p", pos="left", r=1.7)
+    a.point(P, "p", pos="above", r=1.7)
     a.point(-P, "-p", pos="below right", r=1.7)
     b.path([(2.0, 0), (L, 0)], color="ink", width=1.5)
     line = [flat(ray(t, TURN)) for t in np.linspace(2.0, math.pi, 60)]
