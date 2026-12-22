@@ -40,7 +40,7 @@ Conversely, a compact $T$ with $\sum_n s_n^2 < \infty$ is a Hilbert-Schmidt oper
 
 ## Integral operators with square integrable kernels
 
-::: theorem thm:cst-hilbert-schmidt-kernel (Hilbert-Schmidt operators and kernels)
+::: theorem thm:cst-hilbert-schmidt-kernel (Hilbert-Schmidt operators and kernels) {lean="none: Mathlib has no integral operators with a kernel in L2 and no complete system of products in L2 of the square"}
 1. Let $k \in L^2([0, 1]^2)$. Then the integral operator $T_k$ on $L^2[0, 1]$ is a Hilbert-Schmidt operator, and $\lVert T_k \rVert_{\mathrm{HS}} = \lVert k \rVert_{L^2}$.
 2. Each Hilbert-Schmidt operator $T$ on $L^2[0, 1]$ is $T_k$ for exactly one $k \in L^2([0, 1]^2)$.
 :::

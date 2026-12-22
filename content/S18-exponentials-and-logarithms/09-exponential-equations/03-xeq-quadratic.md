@@ -68,7 +68,7 @@ The two solutions are opposite numbers, because $\left(2 + \sqrt{3}\right)\left(
 The curve $y = e^x + e^{-x}$ is symmetric about the $y$-axis, with its lowest point at $(0, 2)$. The line $y = 4$ meets it at $x \approx -1.317$ and $x \approx 1.317$.
 :::
 
-The discriminant of the quadratic tells us more. For $e^x + e^{-x} = k$ we get $u^2 - ku + 1 = 0$, with the discriminant $k^2 - 4$. For $k < 2$ there is no real root $u$, so there is no solution. This proves that $e^x + e^{-x} \ge 2$ for every $x$, as @fig:xeq-symmetric shows.
+The discriminant of the quadratic tells us more. For $e^x + e^{-x} = k$ we get $u^2 - ku + 1 = 0$, with the discriminant $k^2 - 4$. For $-2 < k < 2$ it is negative, so there is no real root $u$. For $k \le -2$ there are real roots, but their product is $1$ and their sum is $k$, so both are negative, and $u = e^x$ is never negative. So there is no solution for $k < 2$. This proves that $e^x + e^{-x} \ge 2$ for every $x$, as @fig:xeq-symmetric shows.
 
 ::: check chk:xeq-quadratic
 1. Solve $4^x - 3 \cdot 2^x + 2 = 0$.
