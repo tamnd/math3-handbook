@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lyap-asymptotic
-1. $\dot V = -2 x_1^2 - 2 x_2^2 + 2 x_1 x_2^2$. Tại $(2, 3)$ nó bằng $-8 - 18 + 36 = 10 > 0$, nên $V$ không chặt trên $\mathbb{R}^2$. Với $x_1 = r\cos\theta$ và $x_2 = r\sin\theta$, $x_1 x_2^2 \le r^3 \cdot \frac{2}{3\sqrt3}$, giá trị lớn nhất của $\cos\theta \sin^2\theta$. Vậy $\dot V < 0$ khi $0 < r^2 < \frac{27}{4}$.
+1. $\dot V = -2 x_1^2 - 2 x_2^2 + 2 x_1 x_2^2$. Tại $(2, 3)$ nó bằng $-8 - 18 + 36 = 10 > 0$, nên $V$ không ngặt trên $\mathbb{R}^2$. Với $x_1 = r\cos\theta$ và $x_2 = r\sin\theta$, $x_1 x_2^2 \le r^3 \cdot \frac{2}{3\sqrt3}$, giá trị lớn nhất của $\cos\theta \sin^2\theta$. Vậy $\dot V < 0$ khi $0 < r^2 < \frac{27}{4}$.
 2. Các điểm cân bằng là $0$ và $\pm 1$. Theo đường pha, các nghiệm trong $(-1, 1)$ dần tới $0$, và các nghiệm với $|\xi| > 1$ đi xa khỏi $0$. Vậy miền hút là $(-1, 1)$.
 3. Nghiệm đi qua một điểm cân bằng thứ hai $\mathbf{q}$ là hằng, nên nó không dần tới $\mathbf{p}$.
 :::

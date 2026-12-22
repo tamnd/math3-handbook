@@ -10,7 +10,7 @@ Trong @ex:lyap-find-quadratic, $V(\mathbf{x}(t)) = V(\boldsymbol{\xi}) e^{-2t}$ 
 
 ## Hàm Lyapunov ngặt
 
-Một hàm Lyapunov $V \colon U \to \mathbb{R}$ tại $\mathbf{p}$ với $\dot V(\mathbf{x}) < 0$ với mọi $\mathbf{x} \in U$ mà $\mathbf{x} \ne \mathbf{p}$ được gọi là một **hàm Lyapunov ngặt**. Năng lượng của con lắc trong @ex:lyap-pendulum không chặt, dù có hay không có ma sát, vì $\dot E = 0$ ở mọi nơi có $x_2 = 0$.
+Một hàm Lyapunov $V \colon U \to \mathbb{R}$ tại $\mathbf{p}$ với $\dot V(\mathbf{x}) < 0$ với mọi $\mathbf{x} \in U$ mà $\mathbf{x} \ne \mathbf{p}$ được gọi là một **hàm Lyapunov ngặt**. Năng lượng của con lắc trong @ex:lyap-pendulum không ngặt, dù có hay không có ma sát, vì $\dot E = 0$ ở mọi nơi có $x_2 = 0$.
 
 ::: theorem thm:lyap-asymptotic (Định lý Lyapunov về ổn định tiệm cận)
 Cho $\mathbf{f}$ thuộc lớp $C^1$ trên tập mở $W \subseteq \mathbb{R}^n$, và cho $\mathbf{p} \in W$ là một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$. Nếu $\mathbf{f}$ có một hàm Lyapunov ngặt tại $\mathbf{p}$, thì $\mathbf{p}$ là một điểm cân bằng ổn định tiệm cận.
