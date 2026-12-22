@@ -41,7 +41,7 @@ for k in STEPS:
     PATH.append((x - 1, y) if k == 1 else (x, y - 1))
 assert set(PATH) == WEIGHTS and len(PATH) == 7 and PATH[-1] == (-2, -1)
 NAMES = {(2, 1): (r"\omega_1 = 2\alpha_1 + \alpha_2", "right"), (1, 1): (r"\alpha_1 + \alpha_2", "left"),
-         (1, 0): (r"\alpha_1", "right"), (0, 0): ("0", "above"), (-1, 0): (r"-\alpha_1", "left"),
+         (1, 0): (r"\alpha_1", "right"), (-1, 0): (r"-\alpha_1", "left"),
          (-1, -1): (r"-\alpha_1 - \alpha_2", "right"), (-2, -1): (r"-\omega_1", "left")}
 ALT = ("A regular hexagon whose corners are the six short roots of G_2, with 0 at the center. Each of the seven weights "
        "has multiplicity 1. Six thin arrows show the long roots, which end outside the hexagon. A path of six arrows leads "
@@ -49,7 +49,7 @@ ALT = ("A regular hexagon whose corners are the six short roots of G_2, with 0 a
        "The horizontal arrows are f_1 and the slanted ones are f_2.")
 
 
-@figure("a9-hwm-g2-seven", size=(FULL, 5.0), alt=ALT)
+@figure("a9-hwm-g2-seven", size=(FULL, 3.6), alt=ALT)
 def seven(c):
     ring = sorted(SHORT, key=lambda r: math.atan2(at(r)[1], at(r)[0]))
     c.polygon([at(r) for r in ring], fill=tint("accent", 0.9), color="muted", width=0.5)
@@ -65,14 +65,17 @@ def seven(c):
         color = "accent" if k == 1 else "ink"
         c.arrow((a[0] + u[0] * (r0 + 0.03), a[1] + u[1] * (r0 + 0.03)), (b[0] - u[0] * (r0 + 0.03), b[1] - u[1] * (r0 + 0.03)),
                 color=color, width=1.3)
-        m = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
+        t = 0.45 if k == 2 else 0.5 if a[1] == b[1] == 0 else 0.3
+        m = (a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1]))
         if k == 1:
             c.label(m, "f_1", pos="below" if m[1] < 0.5 else "above", size="footnotesize", gap=5, color=color)
         else:
-            t = 0.27
-            m = (a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1]))
-            c.label(m, "f_2", pos="right" if m[1] > 0 else "left", size="footnotesize", gap=6, color=color)
+            side = 0.17 if m[1] > 0 else -0.17
+            c.label((m[0] - side * u[1], m[1] + side * u[0]), "f_2", pos="center", size="footnotesize", color=color)
     for w, (name, pos) in NAMES.items():
         c.circle(at(w), r0, fill="white", color="ink", width=0.7)
         c.label(at(w), "1", pos="center", size="footnotesize")
         c.label(at(w), name, pos=pos, size="footnotesize", gap=13)
+    c.circle((0, 0), r0, fill="white", color="ink", width=0.7)
+    c.label((0, 0), "1", pos="center", size="footnotesize")
+    c.label((0.15, 0.27), "0", pos="center", size="footnotesize")

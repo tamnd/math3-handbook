@@ -41,7 +41,7 @@ ALT = ("The fundamental chamber of A_2, a wedge of 60 degrees with the edges alo
        "2 omega_1 + 2 omega_2 and 3 omega_2.")
 
 
-@figure("a9-hwm-dominant-region", size=(FULL, 3.9), alt=ALT)
+@figure("a9-hwm-dominant-region", size=(FULL, 3.6), alt=ALT)
 def region(c):
     c.polygon([at(0, 0), at(4.6, 0), at(0, 4.6)], fill=tint("accent", 0.92), color=tint("accent", 0.92), width=0.3)
     # lambda - mu has coefficients >= 0: the edges go from lambda in the directions -alpha_1 and -alpha_2.
@@ -51,6 +51,6 @@ def region(c):
     for a, b in SHOWN:
         low = (a, b) in LOW
         c.circle(at(a, b), 0.06, fill="ink" if low else "white", color="ink", width=0.8)
-        c.label(at(a, b), f"({a}, {b})", pos="left" if a == 0 else "right" if a > b else "below", size="footnotesize", gap=7)
+        c.label(at(a, b), f"({a}, {b})", pos="left" if a == 0 else "right" if a > b or (a, b) == TOP else "below", size="footnotesize", gap=7)
     c.label(at(4.6, 0), r"\omega_1", pos="right", size="small", gap=5, color="accent")
     c.label(at(0, 4.6), r"\omega_2", pos="right", size="small", gap=6, color="accent")

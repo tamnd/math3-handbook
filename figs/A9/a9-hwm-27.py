@@ -54,7 +54,7 @@ def hexagon(m):
     return sorted((p for p in pts if math.hypot(*p) > far - 1e-9), key=lambda p: math.atan2(p[1], p[0]))
 
 
-@figure("a9-hwm-27", size=(FULL, 4.4), alt=ALT)
+@figure("a9-hwm-27", size=(FULL, 3.6), alt=ALT)
 def module(c):
     assert len(hexagon(1)) == len(hexagon(2)) == 6
     c.polygon(hexagon(1), fill=tint("accent", 0.92), color="muted", width=0.5)
