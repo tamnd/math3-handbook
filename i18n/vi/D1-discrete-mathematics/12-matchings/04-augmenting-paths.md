@@ -1,7 +1,7 @@
 ---
 title: Đường tăng
 source: content/D1-discrete-mathematics/12-matchings/04-augmenting-paths.md
-source_hash: "f423ddb3"
+source_hash: "d6ed7d9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $M$ là một cặp ghép trong một đồ thị $G$. Một [đường đi 
 
 ::: definition def:augmenting-path (Đường tăng)
 Cho $M$ là một cặp ghép trong một đồ thị $G$. Một **đường tăng** đối với $M$ là một đường đi luân phiên có ít nhất một cạnh và có hai đầu mút đều tự do.
+:::
+
+::: lean def:augmenting-path
 :::
 
 Cạnh đầu tiên và cạnh cuối cùng của một đường tăng không nằm trong $M$, vì các đầu mút của chúng tự do. Vậy một đường tăng có $k$ cạnh của $M$ và $k + 1$ cạnh nằm ngoài $M$, với một $k \ge 0$ nào đó. Một cạnh đơn lẻ có cả hai đầu mút tự do là một đường tăng với $k = 0$.
@@ -32,6 +35,9 @@ Nếu $P$ là một đường tăng đối với một cặp ghép $M$ thì $M \
 
 ::: proof
 Phép đổi bỏ $k$ cạnh của $M$ trên $P$ và thêm $k + 1$ cạnh còn lại của $P$, nên cỡ tăng thêm một. Một đỉnh ở giữa của $P$ được phủ bởi một cạnh của $P$ trong $M$, và sau phép đổi nó được phủ bởi cạnh kia của $P$ tại nó. Hai đầu mút của $P$ đã tự do, và sau phép đổi mỗi đầu mút được phủ bởi một cạnh của $P$. Một đỉnh nằm ngoài $P$ giữ nguyên cạnh của $M$ của nó, nếu nó có, và cạnh đó không chạm tới $P$. Vậy không đỉnh nào là đầu mút của hai cạnh của tập mới.
+:::
+
+::: lean prop:match-switch
 :::
 
 ## Định lý Berge
@@ -65,6 +71,9 @@ Cho $G$ là đồ thị hai phía với hai phía $X$ và $Y$. Một đường �
 3. $\quad$ tìm kiếm từ $u$, từ $X$ sang $Y$ dọc theo các cạnh nằm ngoài $M$ và từ $Y$ sang $X$ dọc theo các cạnh của $M$, và thăm mỗi đỉnh của $Y$ nhiều nhất một lần
 4. $\quad$ nếu phép tìm kiếm tới được một đỉnh tự do của $Y$, đổi $M$ dọc theo đường đi từ $u$ tới đỉnh đó
 5. trả về $M$
+:::
+
+::: lean alg:bipartite-matching
 :::
 
 Hàm `Max` của `examples/D1/matching` thực hiện các bước này. Hàm `try` tìm kiếm từ một đỉnh $u$ của $X$. Một đỉnh kề $v$ kết thúc một đường tăng nếu nó tự do. Trong trường hợp ngược lại, phép tìm kiếm tiếp tục từ bạn ghép của $v$. Khi phép tìm kiếm thành công, phép đệ quy đổi các cạnh trên đường quay về:

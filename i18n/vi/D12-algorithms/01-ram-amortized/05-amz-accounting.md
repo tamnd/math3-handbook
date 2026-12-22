@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp kế toán"
 source: content/D12-algorithms/01-ram-amortized/05-amz-accounting.md
-source_hash: "4fab457f"
+source_hash: "ad7f753e"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,6 +65,9 @@ q.Steps++
 Tính đúng. Bất biến là: các phần tử của hàng đợi, từ cũ nhất đến mới nhất, là các phần tử của $\mathit{Out}$ từ đỉnh xuống, tiếp theo là các phần tử của $\mathit{In}$ từ đáy lên. Bất biến đúng với các ngăn xếp rỗng. Một phép enqueue đặt phần tử mới nhất lên đỉnh của $\mathit{In}$, ở cuối thứ tự. Phép chuyển ở dòng 3 chỉ xảy ra khi $\mathit{Out}$ rỗng, và nó đặt phần tử ở đáy của $\mathit{In}$ lên đỉnh của $\mathit{Out}$, nên nó giữ thứ tự. Rồi dòng 5 lấy ra phần tử cũ nhất.
 
 Chi phí. Tính 3 cho mỗi phép enqueue và 1 cho mỗi phép dequeue. Một phép enqueue trả 1 cho lần đẩy vào của nó và để lại 2 tín dụng trên phần tử mới. Một phần tử được chuyển tốn một lần lấy ra khỏi $\mathit{In}$ và một lần đẩy vào $\mathit{Out}$, được trả bằng 2 tín dụng của nó. Lần lấy ra ở dòng 5 được trả bằng mức tính của phép dequeue. Vậy bất biến “mỗi phần tử trên $\mathit{In}$ giữ 2 tín dụng” luôn đúng, và tín dụng không bao giờ âm.
+:::
+
+::: lean prop:amz-two-stack-queue
 :::
 
 Phép thử của gói chạy $10^5$ thao tác ngẫu nhiên trên hàng đợi Go và trên một slice Go dùng làm hàng đợi. Nó kiểm tra rằng cả hai cho cùng các phần tử, và rằng chi phí vẫn dưới $3m$.

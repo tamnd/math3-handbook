@@ -23,6 +23,9 @@ $$ a(r) = n , \qquad\text{where}\quad a(r) = \frac{r A'(r)}{A(r)} . $$ {#eq:acf-
 Let $a_n \ge 0$, and let $A$ have at least two nonzero coefficients. The [saddle point]{.idx} of $A(r)/r^n$ is the solution $r = r_n$ of @eq:acf-saddle-equation in $(0, R)$, when it exists. The bound $a_n \le A(r_n)/r_n^n$ is the **saddle point bound**.
 :::
 
+::: lean def:acf-saddle-point
+:::
+
 The name comes from the complex plane, where $r_n$ is a saddle point of $\lvert A(z) / z^n \rvert$: @sec:acf-saddle-point shows the surface. The solution is unique when it exists. Write $p_k = a_k r^k / A(r)$: these numbers are nonnegative with the sum 1, and $a(r) = \sum k \, p_k$ is the mean of $k$ for these weights. Its derivative satisfies
 $$ b(r) = r \, a'(r) = \sum_k k^2 p_k - \Bigl( \sum_k k \, p_k \Bigr)^2 , $$ {#eq:acf-saddle-variance}
 the variance of $k$, which is positive when two of the $a_k$ are nonzero. So $a(r)$ increases, and the equation $a(r) = n$ has at most one solution. The function $b(r)$ returns in @sec:acf-saddle-point.

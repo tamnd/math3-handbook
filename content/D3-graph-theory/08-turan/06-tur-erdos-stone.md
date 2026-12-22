@@ -12,6 +12,9 @@ Write $K_{r+1}(t)$ for the complete $(r+1)$-partite graph with all parts of size
 Let $r \ge 1$, $t \ge 1$ and $\varepsilon > 0$. There is an $n_0$ such that every graph on $n \ge n_0$ vertices with at least $\left(1 - \frac{1}{r} + \varepsilon\right) \frac{n^2}{2}$ edges contains $K_{r+1}(t)$.
 :::
 
+::: lean thm:tur-erdos-stone
+:::
+
 Turán's theorem says that $(1 - \frac{1}{r}) \frac{n^2}{2}$ edges are about enough for one $K_{r+1}$. The Erdős-Stone theorem says that $\varepsilon n^2$ more edges give a blown-up $K_{r+1}$ with parts as large as we like. We do not prove it here. The proof in D7 Extremal Combinatorics uses the regularity lemma, and an older proof counts complete subgraphs in the spirit of @thm:tur-kst.
 
 ::: theorem thm:tur-erdos-simonovits (Erdős and Simonovits)

@@ -26,7 +26,7 @@ Cuốn C13 Phương pháp Monte Carlo chạy phương pháp Monte Carlo xích Ma
 
 ## D15 và D18
 
-Cuốn D15 Thuật toán ngẫu nhiên dùng các xích để lấy mẫu và để đếm. Nó chặn thời gian chạy của một bộ lấy mẫu bằng phép ghép cặp và độ dẫn của Chương 4, và nó nghiên cứu các bước ngẫu nhiên trên đồ thị bằng các hàm điều hòa của Chương 3. Cuốn D18 Đồ thị ngẫu nhiên khám phá một đồ thị ngẫu nhiên từ một đỉnh, và quá trình khám phá đó là một quá trình phân nhánh. Nó tìm thành phần khổng lồ bằng tổng số hậu duệ của Chương 8.
+Cuốn D15 Thuật toán ngẫu nhiên dùng các xích để lấy mẫu và để đếm. Nó chặn thời gian chạy của một bộ lấy mẫu bằng phép ghép cặp và độ dẫn của Chương 4, và nó nghiên cứu các bước ngẫu nhiên trên đồ thị bằng các hàm điều hòa của Chương 3. Cuốn D18 Đồ thị ngẫu nhiên khám phá một đồ thị ngẫu nhiên từ một đỉnh, và quá trình khám phá đó là một quá trình phân nhánh. Nó tìm thành phần khổng lồ bằng tổng số con cháu của Chương 8.
 
 ## Sách
 

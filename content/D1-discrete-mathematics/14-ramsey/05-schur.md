@@ -10,6 +10,9 @@ Ramsey theory is not only about graphs. In 1916 I. Schur studied the equation $x
 A set $A$ of positive integers is **sum-free** if there are no $x, y \in A$ with $x + y \in A$. Here $x = y$ is allowed: a sum-free set never contains both $x$ and $2x$.
 :::
 
+::: lean def:sum-free
+:::
+
 The odd numbers form a sum-free set, since the sum of two odd numbers is even. The set $\{n + 1, \dots, 2n\}$ is sum-free, since the sum of two of its elements is at least $2n + 2$. The set $\{1, 2, 3\}$ is not sum-free, since $1 + 2 = 3$, and neither is $\{2, 4\}$, since $2 + 2 = 4$.
 
 Color the integers $1, \dots, N$ with $r$ colors. Then each color class is sum-free exactly when no $x$, $y$ and $x + y$ have the same color. Can you split $\{1, \dots, N\}$ into $r$ sum-free sets? For $r = 2$ the split $\{1, 4\}$ and $\{2, 3\}$ works for $N = 4$. For $N = 5$, no split into two sum-free sets exists (@chk:ram-schur). Schur's theorem says that for each $r$, the answer is no when $N$ is large enough.

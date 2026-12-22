@@ -1,7 +1,7 @@
 ---
 title: Xích không gian con và phép q-đếm
 source: content/D2-combinatorics/04-q-analogues/06-qan-chains.md
-source_hash: "85fc858b"
+source_hash: "bd5324a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Hệ số đa thức $\binom{n}{k_1, \dots, k_r}$ đếm các từ có $k_j$ ch�
 ::: definition def:qan-q-multinomial (Hệ số q-đa thức)
 Cho $k_1, \dots, k_r \ge 0$ có tổng $n$. **Hệ số q-đa thức** là
 $$ \binom{n}{k_1, \dots, k_r}_q = \frac{[n]_q!}{[k_1]_q! \, [k_2]_q! \cdots [k_r]_q!} . $$ {#eq:qan-q-multinomial}
+:::
+
+::: lean def:qan-q-multinomial
 :::
 
 Với $r = 2$ nó là hệ số nhị thức Gauss $\binom{n}{k_1}_q$. Giản ước các giai thừa trong tích các nhị thức Gauss:

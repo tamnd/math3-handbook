@@ -14,6 +14,9 @@ Let $(a_n)$ have the exponential growth rate $K$. Then the series $\sum a_n z^n$
 The proof of @thm:cauchy-hadamard works for complex $z$ without change. Let $\lvert z \rvert < 1/K$ and choose $q$ with $K \lvert z \rvert < q < 1$. Then $\varepsilon = q/\lvert z \rvert - K > 0$, and condition 1 of @def:acf-growth-rate gives $\lvert a_n z^n \rvert \le q^n$ for large $n$, so the series converges absolutely by comparison with $\sum q^n$. Let $\lvert z \rvert > 1/K$. Then condition 2 gives $\lvert a_n z^n \rvert \ge 1$ for infinitely many $n$, the terms do not tend to 0, and the series diverges.
 :::
 
+::: lean thm:acf-growth-radius
+:::
+
 So the growth rate and the radius are the same information: $K = 1/R$. A count with $R > 0$ grows at most exponentially, and its generating function is a function on the open disc $\lvert z \rvert < R$. Inside the disc the operations on formal series of D1 agree with the operations on functions. The sum, the product, the quotient by a series with $A(0) \ne 0$ and the composition $A(B(z))$ with $B(0) = 0$ are computed coefficient by coefficient on both sides, and the series converge absolutely where both factors do. For example, the formal series $1/(2 - e^x)$ of Chapter 8 is the function $1/(2 - e^z)$ near 0.
 
 ## The nearest singularity

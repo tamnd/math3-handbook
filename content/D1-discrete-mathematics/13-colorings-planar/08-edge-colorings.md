@@ -10,6 +10,9 @@ Eight teams play a tournament in which each team meets each other team once, and
 Let $G$ be a graph and $k \ge 1$. An **edge coloring** of $G$ with $k$ colors is a function from the edges of $G$ to $\{1, \dots, k\}$ such that two edges with a common end have different colors. The **chromatic index** $\chi'(G)$ is the least $k$ for which $G$ has an edge coloring with $k$ colors.
 :::
 
+::: lean def:edge-coloring
+:::
+
 At a vertex of degree $d$, the $d$ edges need $d$ different colors. So
 $$ \chi'(G) \ge \Delta(G) . $$ {#eq:col-index-lower}
 A greedy method colors each edge with the least color not used at its two ends. An edge shares an end with at most $2\Delta(G) - 2$ other edges, so this uses at most $2\Delta(G) - 1$ colors. The truth is much closer to the lower bound, as V. G. Vizing proved in 1964.
@@ -35,6 +38,9 @@ Let $n$ be even and $m = n - 1$, which is odd. Name the vertices $0, 1, \dots, m
 We show that $M_r$ is a perfect matching. Since $m$ is odd, 2 has an inverse modulo $m$. Take a vertex $i < m$. Its partner in $M_r$ must be the $j$ with $j \equiv 2r - i \pmod m$, and this $j$ is unique. It equals $i$ exactly when $2i \equiv 2r$, that is, when $i = r$. So each $i \ne r$ has exactly one partner $j \ne i$ below $m$, and $r$ has none there; $r$ is matched with $\infty$. Each edge lies in exactly one $M_r$, since $r$ is fixed by $2r \equiv i + j$, or by $r = i$ for the edge $\{i, \infty\}$. So the $m$ rounds give an edge coloring with $m = n - 1$ colors. By @eq:col-index-lower, $\chi'(K_n) \ge \Delta = n - 1$.
 
 Let $n$ be odd. A matching in $K_n$ has at most $(n - 1)/2$ edges, so $k$ matchings hold at most $k(n - 1)/2$ edges. All $n(n - 1)/2$ edges must be covered, so $k \ge n$. For the upper bound, add a vertex to get $K_{n+1}$, color its edges with $n$ colors, and remove the new vertex again.
+:::
+
+::: lean prop:col-round-robin
 :::
 
 The Go function below builds the schedule. It uses that $(m + 1)/2$ is the inverse of 2 modulo $m$, since $2 \cdot (m + 1)/2 = m + 1 \equiv 1$.

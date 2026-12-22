@@ -10,6 +10,9 @@ A committee of 3 chosen from 8 people has no gold or bronze: only the set of mem
 Let $A$ be a finite set and $k \ge 0$ an integer. A $k$-**combination** of $A$, also called a $k$-subset of $A$, is a subset of $A$ with exactly $k$ elements. We write $\binom{A}{k}$ for the set of all $k$-subsets of $A$.
 :::
 
+::: lean def:combination
+:::
+
 The 2-subsets of $[4]$ are $\{1,2\}$, $\{1,3\}$, $\{1,4\}$, $\{2,3\}$, $\{2,4\}$ and $\{3,4\}$, six in all. A 2-arrangement such as 31 gives the 2-subset $\{1, 3\}$, and so does 13. Each 2-subset comes from 2 arrangements, and there are $4^{\underline{2}} = 12$ arrangements, so $12 / 2 = 6$ subsets.
 
 ::: theorem thm:count-combinations (Counting combinations)
@@ -56,6 +59,9 @@ Let $m, n \ge 0$. The number of lattice paths from $(0, 0)$ to $(m, n)$ is $\bin
 
 ::: proof
 Record a path as the word of its steps, a word of length $m + n$ over $\{\mathrm{E}, \mathrm{N}\}$ with exactly $m$ letters E. The path and the word determine each other, so this is a bijection. Such a word in turn is determined by the set of places that hold E, a subset of $[m + n]$ with $m$ elements, and each $m$-subset gives one word. So the number of paths is the number of $m$-subsets of $[m + n]$, which is $\binom{m + n}{m}$ by @thm:count-combinations.
+:::
+
+::: lean prop:sel-lattice-paths
 :::
 
 @fig:lattice-paths (a) shows a path and its word.

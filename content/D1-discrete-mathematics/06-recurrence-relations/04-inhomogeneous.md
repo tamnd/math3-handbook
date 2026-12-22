@@ -35,6 +35,9 @@ $$ L_{p(x)(x - s)^{d+1}} \, a = \Delta_s \bigl( \Delta_s ( \cdots \Delta_s (L_p 
 so $a$ obeys $p(x)(x - s)^{d+1}$, in which $s$ is a root of multiplicity $m + d + 1$. By @thm:repeated-roots-solution, $a_n$ is the sum of $q^*(n) s^n$, with $\deg q^* < m + d + 1$, and of terms $q_j(n) r_j^n$ for the other roots $r_j$ of $p$, with $\deg q_j$ less than their multiplicity in $p$. These terms, and the terms $c_i n^i s^n$ of $q^*(n) s^n$ with $i < m$, solve the homogeneous part, by @thm:repeated-roots-solution again. Remove them from $a_n$. What is left is still a solution, by @thm:inhomogeneous-solution, and it has the form $\sum_{i=m}^{m+d} c_i n^i s^n = n^m q(n) s^n$.
 :::
 
+::: lean prop:rec-particular
+:::
+
 In practice we put $n^m q(n) s^n$ with unknown coefficients in the rule, and compare the two sides. The proposition promises that the equations have a solution.
 
 ## Examples

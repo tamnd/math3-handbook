@@ -1,7 +1,7 @@
 ---
 title: Dirac và Ore
 source: content/D3-graph-theory/04-hamiltonicity/01-ham-ore.md
-source_hash: "e013e1f8"
+source_hash: "432a13a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Một đồ thị $G$ có ít nhất hai đỉnh có đường đi Hamilton khi 
 
 ::: proof
 Cho $v_1, \dots, v_n$ là một đường đi Hamilton của $G$. Khi đó $y, v_1, \dots, v_n, y$ là một chu trình Hamilton của $G \vee K_1$. Ngược lại, bỏ $y$ khỏi một chu trình Hamilton của $G \vee K_1$. Phần còn lại là một đường đi qua mọi đỉnh của $G$.
+:::
+
+::: lean prop:ham-traceable
 :::
 
 ## Lập luận bắt chéo

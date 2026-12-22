@@ -1,7 +1,7 @@
 ---
 title: "Bài toán chọn"
 source: content/D12-algorithms/02-sorting-selection/06-srt-selection.md
-source_hash: "7c09f448"
+source_hash: "890a36c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:srt-order-statistic (Thống kê thứ tự)
 Cho $a_1, \dots, a_n$ là các khóa và cho $b_1 \le b_2 \le \dots \le b_n$ là cùng các khóa đó theo thứ tự đã sắp xếp. Với $1 \le k \le n$, khóa $b_k$ là **thống kê thứ tự** hạng $k$, hay khóa nhỏ thứ $k$. Giá trị nhỏ nhất có hạng 1, giá trị lớn nhất có hạng $n$, và trung vị dưới có hạng $\lceil n/2 \rceil$. Bài toán chọn yêu cầu tìm $b_k$, khi cho các khóa và $k$.
+:::
+
+::: lean def:srt-order-statistic
 :::
 
 ## Giá trị nhỏ nhất và giá trị lớn nhất

@@ -1,7 +1,7 @@
 ---
 title: Phương pháp xác suất
 source: content/D1-discrete-mathematics/15-probability/07-probabilistic-method.md
-source_hash: "220c07cb"
+source_hash: "08941700"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Phần 1 nói rằng một biến ngẫu nhiên không thể luôn nằm dưới
 Cho $G$ là một đồ thị với tập đỉnh $V$. Với một tập con $S \subseteq V$, **lát cắt** $(S, V \setminus S)$ là tập các cạnh có một đầu trong $S$ và một đầu trong $V \setminus S$. Kích thước của nó là số các cạnh này.
 :::
 
+::: lean def:dp-cut
+:::
+
 Một đồ thị phải có một lát cắt lớn đến đâu? Một đồ thị hai phía có một lát cắt chứa mọi cạnh của nó. Đồ thị đầy đủ $K_3$ không có lát cắt nào chứa nhiều hơn 2 trong 3 cạnh của nó. Một tập $S$ ngẫu nhiên cho một cận tổng quát.
 
 ::: proposition prop:large-cut (Mọi đồ thị đều có một lát cắt lớn)
@@ -40,6 +43,9 @@ Mọi đồ thị có $m$ cạnh đều có một lát cắt với ít nhất $m
 
 ::: proof
 Đặt mỗi đỉnh vào $S$ với xác suất $1/2$, một cách độc lập: không gian là không gian đều trên mọi tập con $S \subseteq V$. Gọi $X$ là kích thước của lát cắt $(S, V \setminus S)$. Với một cạnh $uv$, gọi $A_{uv}$ là biến cố $u$ và $v$ nằm ở hai phía khác nhau. Trong bốn cách chọn đồng khả năng các phía của $u$ và $v$, có hai cách tách chúng ra, nên $\mathbb{P}(A_{uv}) = 1/2$. Bây giờ $X$ đếm các biến cố $A_{uv}$ xảy ra, nên $\mathbb{E}[X] = m/2$ theo @eq:dp-count-mean. Theo phần 1 của @prop:dp-first-moment, có một tập $S$ với $X \ge m/2$.
+:::
+
+::: lean prop:large-cut
 :::
 
 @fig:large-cut cho thấy một lát cắt ngẫu nhiên của đồ thị Petersen. Chứng minh không cho quy tắc nào để tìm $S$, nhưng kỳ vọng cũng giúp được việc đó. Nếu bạn chạy `RandomCut` trong `examples/D1/simulate` vài lần, một nửa số cạnh là một kết quả điển hình, và vài lần thử sẽ tìm được một lát cắt ít nhất lớn như vậy. @exr:dp-cut-greedy đưa ra một phương pháp tìm được một lát cắt như vậy mà hoàn toàn không cần tính ngẫu nhiên.
@@ -62,6 +68,9 @@ Lấy các đỉnh $1, \dots, n$, và cho mỗi cặp trong $\binom{n}{2}$ cặp
 Gọi $X$ là số biến cố $A_K$ xảy ra. Theo @eq:dp-count-mean,
 $$ \mathbb{E}[X] = \binom{n}{k} 2^{1 - \binom{k}{2}} < \frac{n^k}{k!} \cdot 2^{1 - k(k-1)/2} \le \frac{2^{k^2/2}}{k!} \cdot 2^{1 - k^2/2 + k/2} = \frac{2^{1 + k/2}}{k!} . $$
 Ở đây ta đã dùng $\binom{n}{k} \le n^k / k!$ và $n^k \le 2^{k^2/2}$. Với $k \ge 3$, vế phải nhỏ hơn 1, vì $k! \ge 2^{1 + k/2}$ đúng với $k = 3$ và vế trái tăng nhanh hơn. Theo phần 2 của @prop:dp-first-moment, có một đồ thị với $X = 0$.
+:::
+
+::: lean prop:dp-random-graph
 :::
 
 Theo ngôn ngữ của Chương 14, điều này chứng minh $R(k, k) > 2^{k/2}$, chính là @thm:erdos-lower-bound. Với $k = 20$, nó cho một đồ thị trên 1024 đỉnh không có clique và không có tập độc lập kích thước 20. Chưa ai biết cách xây dựng một đồ thị như vậy với $k$ lớn: các cách xây dựng tường minh tốt nhất yếu hơn nhiều so với cách ngẫu nhiên.

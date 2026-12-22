@@ -1,7 +1,7 @@
 ---
 title: Xác suất có điều kiện và công thức Bayes
 source: content/D1-discrete-mathematics/15-probability/02-conditional-finite.md
-source_hash: "de426959"
+source_hash: "0660c951"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một mẩu thông tin làm thay đổi các xác suất. Nếu bạn biết r�
 ::: definition def:conditional-probability-finite (Xác suất có điều kiện)
 Cho $B$ là một biến cố với $\mathbb{P}(B) > 0$. **Xác suất có điều kiện** của một biến cố $A$ khi biết $B$ là
 $$ \mathbb{P}(A \mid B) = \frac{\mathbb{P}(A \cap B)}{\mathbb{P}(B)} . $$
+:::
+
+::: lean def:conditional-probability-finite
 :::
 
 Trong không gian đều, đây là một tỉ số các số đếm, $\mathbb{P}(A \mid B) = \lvert A \cap B \rvert / \lvert B \rvert$: các kết cục của $B$ tạo thành một không gian đều mới, và ta đếm các kết cục của $A$ trong đó. Với hai con xúc xắc, biến cố $B$ “tổng ít nhất là 10” có 6 kết cục $(4, 6), (5, 5), (6, 4), (5, 6), (6, 5), (6, 6)$. Ba trong số đó có xúc xắc đỏ ra 6, nên xác suất có điều kiện để xúc xắc đỏ ra 6 là $3/6 = 1/2$, so với $1/6$ khi không có thông tin.
@@ -54,6 +57,9 @@ $$ \mathbb{P}(B_j \mid A) = \frac{\mathbb{P}(A \mid B_j) \, \mathbb{P}(B_j)}{\su
 
 ::: proof
 Theo định nghĩa và quy tắc nhân, $\mathbb{P}(B_j \mid A) = \mathbb{P}(A \cap B_j) / \mathbb{P}(A) = \mathbb{P}(A \mid B_j) \, \mathbb{P}(B_j) / \mathbb{P}(A)$. Thay $\mathbb{P}(A)$ bằng tổng @eq:dp-total.
+:::
+
+::: lean thm:bayes-finite
 :::
 
 ::: example ex:dp-test (Một xét nghiệm y khoa)

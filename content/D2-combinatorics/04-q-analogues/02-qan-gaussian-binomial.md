@@ -44,6 +44,9 @@ $$ [n]_q! = \Bigl( \sum_{u \in W(n, k)} q^{\operatorname{inv}(u)} \Bigr) \, [k]_
 Divide by $[k]_q! \, [n - k]_q!$, which is not the zero polynomial.
 :::
 
+::: lean thm:qan-inversions-of-words
+:::
+
 The theorem answers the first part of @exr:pst-maj-q-binomial. The second part says that the major index has the same polynomial on $W(n, k)$, so the Gaussian binomial coefficients are Mahonian on words as well.
 
 ::: proposition prop:qan-polynomial (Gaussian binomials are polynomials)
@@ -52,6 +55,9 @@ For $0 \le k \le n$, $\binom{n}{k}_q$ is a polynomial in $q$ of degree $k (n - k
 
 ::: proof
 By @thm:qan-inversions-of-words the coefficient of $q^i$ counts the words with $i$ inversions. The only word with no inversion is $0^{n-k} 1^k$, and the only word with $k (n - k)$ inversions is $1^k 0^{n-k}$, the largest possible number.
+:::
+
+::: lean prop:qan-polynomial
 :::
 
 ::: corollary cor:qan-q-to-one (The value at q = 1)
@@ -117,6 +123,9 @@ $$ \binom{n}{k}_q = \binom{n}{n - k}_q \qquad \text{and} \qquad q^{k(n-k)} \bino
 
 ::: proof
 The first equation holds because the definition @eq:qan-gaussian is symmetric in $k$ and $n - k$. For the second, write $\binom{n}{k}_q = \sum_i a_i q^i$, where $a_i$ is the number of words in $W(n, k)$ with $i$ inversions. Reversal of the letters maps $W(n, k)$ to itself. A word has $k(n - k)$ pairs of a 1 and a 0. Such a pair is an inversion of the reversed word exactly when the matching pair is not an inversion of $u$, so $i$ inversions become $k(n - k) - i$. Hence $a_i = a_{k(n-k)-i}$, which is the second equation.
+:::
+
+::: lean prop:qan-symmetry
 :::
 
 The second equation says that the coefficients read the same forwards and backwards: the polynomial is palindromic. @fig:qan-coefficients shows the coefficients of $\binom{8}{4}_q$. They rise to the middle and then fall.

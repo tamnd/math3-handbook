@@ -28,6 +28,9 @@ Part 1 says that a random variable cannot always lie below its average. Part 2 s
 Let $G$ be a graph with the vertex set $V$. For a subset $S \subseteq V$, the **cut** $(S, V \setminus S)$ is the set of the edges with one end in $S$ and one end in $V \setminus S$. Its size is the number of these edges.
 :::
 
+::: lean def:dp-cut
+:::
+
 How large a cut must a graph have? A bipartite graph has a cut that contains all its edges. The complete graph $K_3$ has no cut with more than 2 of its 3 edges. A random set $S$ gives a general bound.
 
 ::: proposition prop:large-cut (Every graph has a large cut)
@@ -36,6 +39,9 @@ Every graph with $m$ edges has a cut with at least $m/2$ edges.
 
 ::: proof
 Put each vertex into $S$ with the probability $1/2$, independently: the space is the uniform space on all subsets $S \subseteq V$. Let $X$ be the size of the cut $(S, V \setminus S)$. For an edge $uv$, let $A_{uv}$ be the event that $u$ and $v$ lie on different sides. Of the four equally likely choices of the sides of $u$ and $v$, two separate them, so $\mathbb{P}(A_{uv}) = 1/2$. Now $X$ counts the events $A_{uv}$ that happen, so $\mathbb{E}[X] = m/2$ by @eq:dp-count-mean. By part 1 of @prop:dp-first-moment some set $S$ has $X \ge m/2$.
+:::
+
+::: lean prop:large-cut
 :::
 
 @fig:large-cut shows a random cut of the Petersen graph. The proof gives no rule for finding $S$, but the expectation helps with that too. If you run `RandomCut` in `examples/D1/simulate` a few times, half of the edges is a typical result, and a few tries find a cut at least that large. @exr:dp-cut-greedy gives a method that finds such a cut with no randomness at all.
@@ -58,6 +64,9 @@ Take the vertices $1, \dots, n$, and let each of the $\binom{n}{2}$ pairs be an 
 Let $X$ count the events $A_K$ that happen. By @eq:dp-count-mean,
 $$ \mathbb{E}[X] = \binom{n}{k} 2^{1 - \binom{k}{2}} < \frac{n^k}{k!} \cdot 2^{1 - k(k-1)/2} \le \frac{2^{k^2/2}}{k!} \cdot 2^{1 - k^2/2 + k/2} = \frac{2^{1 + k/2}}{k!} . $$
 Here we used $\binom{n}{k} \le n^k / k!$ and $n^k \le 2^{k^2/2}$. For $k \ge 3$ the right side is less than 1, since $k! \ge 2^{1 + k/2}$ holds for $k = 3$ and the left side grows faster. By part 2 of @prop:dp-first-moment some graph has $X = 0$.
+:::
+
+::: lean prop:dp-random-graph
 :::
 
 In the language of Chapter 14 this proves $R(k, k) > 2^{k/2}$, which is @thm:erdos-lower-bound. For $k = 20$ it gives a graph on 1024 vertices with no clique and no independent set of size 20. Nobody knows how to construct such a graph for large $k$: the best explicit constructions are far weaker than the random one.
