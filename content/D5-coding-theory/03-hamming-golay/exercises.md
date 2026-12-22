@@ -15,7 +15,7 @@ Find the weight distribution of the $[7, 3]$ simplex code. Then find the weight 
 :::
 
 ::: exercise exr:hgol-football {level=1}
-A football pool asks for the results of $n$ matches: a win, a draw or a loss each. A bet is a word in $\{0, 1, 2\}^n$. Show that 9 bets on 4 matches always contain one with at least 3 right results. How many bets do the perfect ternary codes give for 13 matches with at least 12 right, and for 11 matches with at least 9 right?
+A football pool asks for the results of $n$ matches: a win, a draw or a loss each. A bet is a word in $\{0, 1, 2\}^n$. Show how to choose 9 bets on 4 matches so that one of them always has at least 3 right results. How many bets do the perfect ternary codes give for 13 matches with at least 12 right, and for 11 matches with at least 9 right?
 :::
 
 ::: exercise exr:hgol-hamming-order {level=2}

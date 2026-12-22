@@ -63,7 +63,7 @@ Let $C$ be a binary $[n, k, d]$ code with $k \ge 1$. All weights of $\widehat{C}
 The letters of a word of $\widehat{C}$ add to 0 in $\mathbb{F}_2$, so the number of 1s is even. So $\widehat{d}$ is even. By @prop:hgol-modify it is $d$ or $d + 1$, and it is the even one of the two.
 :::
 
-A $[n, k, d]$ code and an $[n + 1, k, d + 1]$ code with $d$ odd correct the same number $(d - 1)/2$ of errors. The longer one also detects $(d + 1)/2$ errors in every case. In the extended Hamming code, one error makes the parity of the word odd, and two errors make it even with a nonzero syndrome. So a decoder can correct every single error and report every double error, which the perfect code cannot do (@pit:hgol-two-errors).
+An $[n, k, d]$ code and an $[n + 1, k, d + 1]$ code with $d$ odd correct the same number $(d - 1)/2$ of errors. The longer one also detects $(d + 1)/2$ errors in every case. In the extended Hamming code, one error makes the parity of the word odd, and two errors make it even with a nonzero syndrome. So a decoder can correct every single error and report every double error, which the perfect code cannot do (@pit:hgol-two-errors).
 
 ::: example ex:hgol-memory (A code for 64 data bits)
 The extended code of $\operatorname{Ham}(7, 2)$ is a $[128, 120, 4]$ code. Shorten it 56 times. Each step lowers $n$ and $k$ by 1 as long as some codeword is nonzero at the chosen position. A systematic generator matrix has such a position in each step. So we get a $[72, 64]$ code with $d \ge 4$. It protects a word of 64 bits with 8 check bits, corrects one error and detects two.
@@ -77,7 +77,7 @@ For $q \ge 3$ the sum of the letters says nothing about the weight, and $\wideha
 
 The weights $0, 4, 8$ of the $[8, 4, 4]$ code are divisible by 4. By @eq:lcod-weight-sum, $2 \operatorname{wt}(x \wedge y) = \operatorname{wt}(x) + \operatorname{wt}(y) - \operatorname{wt}(x + y)$ is divisible by 4 for all codewords $x$ and $y$. So $\operatorname{wt}(x \wedge y)$ is even, and $x \cdot y = 0$. The code is self-orthogonal, and $k = 4 = 8/2$, so it is self-dual. Up to the order of the positions it is the code of @ex:lcod-extended.
 
-The Golay code follows this pattern: a self-dual code of length 24 with weights divisible by 4 gives a perfect code when one position is deleted.
+The Golay code follows this pattern. It is a self-dual code of length 24 with weights divisible by 4. It has no word of weight 4, so it gives a perfect code when one position is deleted.
 
 ::: check chk:hgol-modify
 1. Give the parameters of the extended, punctured and shortened codes of the binary repetition code of length 5.
