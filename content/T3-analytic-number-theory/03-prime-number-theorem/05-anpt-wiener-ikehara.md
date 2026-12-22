@@ -4,7 +4,7 @@ title: Without the bound A(x) = O(x)
 
 For the primes, Chebyshev's bound gives $A(x) = O(x)$ before the proof starts. Here is a sequence for which such a bound is not at hand.
 
-Write $n$ as a product of factors $\ge 2$, where the order of the factors counts. For $n = 6$ there are three products: $6$, $2 \cdot 3$ and $3 \cdot 2$. Let $h(n)$ be this number, with $h(1) = 1$ for the product without factors. The products with $k$ factors have the Dirichlet series $(\zeta(s) - 1)^k$, so
+Write $n$ as a product of factors $\ge 2$, where the order of the factors counts. For $n = 6$ there are three products: $6$, $2 \cdot 3$ and $3 \cdot 2$. Let $h(n)$ be the number of these products, with $h(1) = 1$ for the product without factors. The products with $k$ factors have the Dirichlet series $(\zeta(s) - 1)^k$, so
 $$ \sum_{n = 1}^\infty \frac{h(n)}{n^s} = \sum_{k = 0}^\infty (\zeta(s) - 1)^k = \frac{1}{2 - \zeta(s)} , $$ {#eq:anpt-ordered-series}
 as long as $\lvert \zeta(s) - 1 \rvert < 1$. The first pole on the real axis from the right is at the point $\rho = 1.728647\ldots$ with $\zeta(\rho) = 2$. So we expect sums of the size $x^\rho$. But how do you see in advance that $\sum_{n \le x} h(n) = O(x^\rho)$?
 
@@ -63,7 +63,7 @@ For the ordered products, $\frac{1}{2 - \zeta(s)}$ has the residue $-\frac{1}{\z
 
 ## Where the sign enters
 
-Both Tauberian theorems need that $A$ does not decrease. Can one do without it?
+Part (b) of @thm:anpt-tauberian and @thm:anpt-wiener-ikehara need that $A$ does not decrease. Can one do without it?
 
 ::: example ex:anpt-signs (A series with signs)
 Let $a_n = (-1)^{n + 1} n$. The sums are $1, -1, 2, -2, 3, -3, \dots$. In general $A(N) = \frac{N + 1}{2}$ for odd $N$ and $A(N) = -\frac N2$ for even $N$. So $A(x) = O(x)$, but $\frac{A(x)}{x}$ comes back near $\frac12$ and near $-\frac12$ for ever.

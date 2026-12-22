@@ -62,7 +62,7 @@ For the primes themselves the formula takes the following form. By partial summa
 $$ \theta(x) \log x + \sum_{p \le x} \log p\; \theta\Big( \frac xp \Big) = 2x \log x + O(x) . $$ {#eq:anpt-selberg-theta}
 If $\theta(x)$ is too large, then the values $\theta(\frac xp)$ must be too small in the mean, and the other way round. This is the symmetry.
 
-Let $\alpha$ and $\beta$ be the lower and the upper limit of $\frac{\theta(x)}{x}$. Divide by $x \log x$ and use $\sum_{p \le x} \frac{\log p}{p} = \log x + O(1)$ (@thm:ands-mertens). A sequence with $\frac{\theta(x)}{x} \to \beta$ gives $\beta + \alpha \le 2$, and one with $\frac{\theta(x)}{x} \to \alpha$ gives $\alpha + \beta \ge 2$. So $\alpha + \beta = 2$.
+Let $\alpha$ and $\beta$ be the lower and the upper limit of $\frac{\theta(x)}{x}$. Divide by $x \log x$ and use $\sum_{p \le x} \frac{\log p}{p} = \log x + O(1)$ (@thm:ands-mertens). A sequence of $x \to \infty$ with $\frac{\theta(x)}{x} \to \beta$ gives $\beta + \alpha \le 2$, and one with $\frac{\theta(x)}{x} \to \alpha$ gives $\alpha + \beta \ge 2$. So $\alpha + \beta = 2$.
 
 If the limit exists, it is 1. To show $\alpha = \beta$ is the hard step, and it needs more than the symmetry. In the introduction of his paper Selberg tells how it was found. Erdős proved with the formula that for each $\delta > 0$ and large $x$ there are more than $K(\delta) \frac{x}{\log x}$ primes between $x$ and $x + \delta x$. With this result Selberg deduced $\alpha = \beta$. So the first proof used the work of both. The paper then gives a second way, which does not use the result of Erdős.
 

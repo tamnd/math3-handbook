@@ -70,7 +70,7 @@ since $cv > c\kappa = c'$ for $v > \kappa$. Again the bound does not depend on $
 :::
 
 ::: theorem thm:anpt-prime-number (Prime number theorem)
-For $x \to \infty$ we have $\psi(x) \sim x$, $\theta(x) \sim x$, $\pi(x) \sim \frac{x}{\log x}$ and $\pi(x) \sim \operatorname{li}(x)$. The $n$th prime is $p_n \sim n \log n$ for $n \to \infty$.
+For $x \to \infty$ we have $\psi(x) \sim x$, $\theta(x) \sim x$, $\pi(x) \sim \frac{x}{\log x}$ and $\pi(x) \sim \operatorname{li}(x)$. The $n$th prime satisfies $p_n \sim n \log n$ for $n \to \infty$.
 :::
 
 ::: proof

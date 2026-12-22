@@ -14,7 +14,7 @@ If $a = \pi(\sqrt x)$, then the numbers that remain up to $x$ are 1 and the prim
 Legendre's recursion for $\phi(100, 4)$. A solid branch keeps the number. A dashed branch divides it by the prime of the level, without the remainder, and changes the sign. The numbers at the bottom, with their signs, have the sum 22.
 :::
 
-The tree has up to $2^a$ leaves, and for $x = 10^6$ we have $a = 168$. But look at the numbers in it. Each one is $\big\lfloor \frac xk \big\rfloor$ for some $k$, since $\big\lfloor \frac{\lfloor x/k \rfloor}{p} \big\rfloor = \big\lfloor \frac{x}{kp} \big\rfloor$. There are at most $2 \sqrt x$ different numbers of this form: $\sqrt x$ of them have $k \le \sqrt x$, and the others are smaller than $\sqrt x$. So we go through the tree level by level and keep one table entry for each of these numbers.
+The tree has up to $2^a$ leaves, and for $x = 10^6$ we have $a = 168$. But look at the numbers in it. Each one is $\big\lfloor \frac xk \big\rfloor$ for some $k$, since $\big\lfloor \frac{\lfloor x/k \rfloor}{p} \big\rfloor = \big\lfloor \frac{x}{kp} \big\rfloor$. There are at most $2 \sqrt x$ different numbers of this form: at most $\sqrt x$ of them have $k \le \sqrt x$, and the others are smaller than $\sqrt x$. So we go through the tree level by level and keep one table entry for each of these numbers.
 
 Let $S(v)$ be the number of $n$ with $2 \le n \le v$ that are prime or that the primes used so far do not divide. At the start $S(v) = v - 1$. A prime $p$ removes the numbers $pm$ where $m \ge p$ has no smaller prime factor. There are $S(\lfloor \frac vp \rfloor) - S(p - 1)$ of them, and none if $v < p^2$.
 
