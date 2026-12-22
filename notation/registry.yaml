@@ -8729,9 +8729,11 @@ symbols:
     concept: torus
     volume: C8
   - latex: '\nu'
-    meaning: the frequency vector of a quasi-periodic motion
-    concept: quasi-periodic-motion
+    meaning: the angular frequency of an oscillator
     volume: C8
+    local:
+      - scope: C8/10-liouville-arnold
+        meaning: the frequency vector of a quasi-periodic motion
   - latex: 'T_r'
     meaning: the radial period of a bounded orbit in a central field
     volume: C8
