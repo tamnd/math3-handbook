@@ -79,7 +79,7 @@ Phép thử Go `TestOrder` của gói chạy ba phương pháp trên bài toán 
 Một chương trình cho một con số tại mỗi bước, kể cả ở nơi không có nghiệm nào tồn tại. Nghiệm của $y' = y^2$, $y(0) = 1$ là $1/(1 - t)$, dần tới vô cực tại $t = 1$. Phương pháp Runge-Kutta với $h = 0.1$ cho $y(1) \approx 82.0$, và với $h = 0.05$ nó cho $y(1) \approx 164.0$. Cả hai đều hữu hạn, và không giá trị nào gần với một giá trị của nghiệm. Dấu hiệu của vấn đề là kết quả thay đổi nhiều khi $h$ giảm một nửa. Không nên tin một giá trị tính được khi chưa so sánh nó với một lần chạy với bước bằng một nửa.
 :::
 
-Bảng cho thấy cấp, nhưng nó không chứng minh được gì cho các phương trình khác. Vì sao sai số của một phương pháp cấp $p$ không quá một hằng số nhân $h^p$ trên một khoảng bị chặn, và hằng số đó phụ thuộc vào gì? Làm thế nào một chương trình có thể chọn bước của nó từ một ước lượng sai số? Đây là những câu hỏi của Chương 4, chương chứng minh rằng nghiệm phụ thuộc trơn vào dữ liệu của nó. Lý thuyết đó là điều làm cho các chặn sai số trở nên khả thi.
+Bảng cho thấy cấp, nhưng nó không chứng minh được gì cho các phương trình khác. Vì sao sai số của một phương pháp cấp $p$ không quá một hằng số nhân $h^p$ trên một khoảng bị chặn, và hằng số đó phụ thuộc vào gì? Làm thế nào một chương trình có thể chọn bước của nó từ một ước lượng sai số? Đây là những câu hỏi của Chương 4, chương chứng minh rằng nghiệm phụ thuộc trơn vào dữ liệu của nó. Lý thuyết đó là điều làm cho các cận sai số trở nên khả thi.
 
 ::: check chk:foe-numerics
 1. Thực hiện một bước của phương pháp Runge-Kutta với $h = 1$ cho $y' = 2t$, $y(0) = 0$. Vì sao kết quả là chính xác?

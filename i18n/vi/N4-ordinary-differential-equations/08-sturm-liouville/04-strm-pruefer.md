@@ -55,7 +55,7 @@ $$ \lim_{\lambda \to -\infty} \theta(b, \lambda) = 0 , \qquad \lim_{\lambda \to 
 :::
 
 ::: proof
-Tính liên tục suy ra từ @prop:dep-parameters, vì $\lambda$ đi vào vế phải của @eq:strm-pruefer một cách liên tục. Với $\lambda_1 < \lambda_2$, các vế phải $f_1$ và $f_2$ của @eq:strm-pruefer chênh nhau $(\lambda_2 - \lambda_1) w \sin^2\theta \ge 0$, nên $\theta_1 \le \theta_2$ theo @lem:strm-angle-comparison, với $\theta_i = \theta(\cdot, \lambda_i)$. Để có tính tăng thực sự, đặt $d = \theta_2 - \theta_1 \ge 0$ và gọi $K$ là chặn của đạo hàm của $f_2$ theo $\theta$. Khi đó
+Tính liên tục suy ra từ @prop:dep-parameters, vì $\lambda$ đi vào vế phải của @eq:strm-pruefer một cách liên tục. Với $\lambda_1 < \lambda_2$, các vế phải $f_1$ và $f_2$ của @eq:strm-pruefer chênh nhau $(\lambda_2 - \lambda_1) w \sin^2\theta \ge 0$, nên $\theta_1 \le \theta_2$ theo @lem:strm-angle-comparison, với $\theta_i = \theta(\cdot, \lambda_i)$. Để có tính tăng thực sự, đặt $d = \theta_2 - \theta_1 \ge 0$ và gọi $K$ là cận của đạo hàm của $f_2$ theo $\theta$. Khi đó
 $$ d' = \big( f_2(t, \theta_2) - f_2(t, \theta_1) \big) + (\lambda_2 - \lambda_1) w \sin^2 \theta_1 \ge -K d + (\lambda_2 - \lambda_1) w \sin^2\theta_1 , $$
 nên $(e^{K t} d)' \ge (\lambda_2 - \lambda_1) e^{K t} w \sin^2\theta_1$. Vế phải liên tục, không âm, và chỉ bằng $0$ tại những nơi $\theta_1$ là một bội của $\pi$, điều mà theo sự kiện thứ hai ở trên chỉ xảy ra tại các điểm cô lập. Lấy tích phân từ $a$ ta được $e^{K b} d(b) > 0$.
 

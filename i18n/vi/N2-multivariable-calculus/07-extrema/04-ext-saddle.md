@@ -60,7 +60,7 @@ Vậy mỗi quả cầu quanh gốc tọa độ chứa những điểm có $f < 
 :::
 
 ::: pitfall pit:ext-lines-not-enough
-Cực tiểu ngặt trên mỗi đường thẳng qua $\mathbf{a}$ không cho một cực tiểu địa phương tại $\mathbf{a}$. Trong @ex:ext-peano, khoảng trên đường thẳng $y = mx$ nơi $f > 0$ có độ dài $|m|$, và độ dài này co về không khi đường thẳng quay về phía trục $x$. Không có một quả cầu nào dùng được cho mọi đường thẳng. Khi ma trận Hesse xác định dương, @lem:ext-definite-bound cho một chặn đều theo hướng, và đó là lý do @thm:second-derivative-test-rn đúng.
+Cực tiểu ngặt trên mỗi đường thẳng qua $\mathbf{a}$ không cho một cực tiểu địa phương tại $\mathbf{a}$. Trong @ex:ext-peano, khoảng trên đường thẳng $y = mx$ nơi $f > 0$ có độ dài $|m|$, và độ dài này co về không khi đường thẳng quay về phía trục $x$. Không có một quả cầu nào dùng được cho mọi đường thẳng. Khi ma trận Hesse xác định dương, @lem:ext-definite-bound cho một cận đều theo hướng, và đó là lý do @thm:second-derivative-test-rn đúng.
 :::
 
 Một cực tiểu địa phương vẫn buộc ma trận Hesse phải nửa xác định dương (@exr:ext-hessian-necessary). Nếu ma trận Hesse không xác định dấu, điểm đó là một điểm yên ngựa theo phần 3 của @thm:second-derivative-test-rn, kể cả khi nó suy biến. Vậy trường hợp khó là khi ma trận Hesse nửa xác định nhưng không xác định dương hay âm.

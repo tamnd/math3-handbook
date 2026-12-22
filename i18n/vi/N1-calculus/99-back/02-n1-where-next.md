@@ -30,4 +30,4 @@ A1 Đại số tuyến tính và D1 Toán rời rạc là các cuốn sách cùn
 
 ## Xa hơn nữa
 
-Một số cuốn sách bắt đầu từ N2, N3 và A2, và qua chúng bắt đầu từ cuốn sách này. N4 Phương trình vi phân thường tiếp tục Chương 17, với hệ phương trình, tính ổn định và các định lý tồn tại của N3. N5 Giải tích phức bàn về đạo hàm của một hàm biến phức, nơi các chuỗi lũy thừa của Chương 15 quay lại với số phức. C1 Giải tích số tiếp tục Chương 13. Sách bàn về giải phương trình, nội suy, cầu phương và giải số phương trình vi phân, và trích dẫn các chặn sai số của Mục 13.3 đến 13.5 và phương pháp Euler của Mục 17.7. Ba cuốn sách này đã được viết.
+Một số cuốn sách bắt đầu từ N2, N3 và A2, và qua chúng bắt đầu từ cuốn sách này. N4 Phương trình vi phân thường tiếp tục Chương 17, với hệ phương trình, tính ổn định và các định lý tồn tại của N3. N5 Giải tích phức bàn về đạo hàm của một hàm biến phức, nơi các chuỗi lũy thừa của Chương 15 quay lại với số phức. C1 Giải tích số tiếp tục Chương 13. Sách bàn về giải phương trình, nội suy, cầu phương và giải số phương trình vi phân, và trích dẫn các cận sai số của Mục 13.3 đến 13.5 và phương pháp Euler của Mục 17.7. Ba cuốn sách này đã được viết.

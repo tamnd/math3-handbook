@@ -62,7 +62,7 @@ $$ \operatorname{vol} \varphi_t(D) = \int_D \exp \Big( \int_0^t \operatorname{di
 :::
 
 ::: proof
-Ánh xạ thời gian $t$ là một vi phôi từ tập mở $W_t$ lên $W_{-t}$ (@sec:dep-differentiable). @thm:change-of-variables với hàm $1$ cho $\operatorname{vol} \varphi_t(D) = \int_D |\det D\varphi_t|$. Thay @eq:dep-liouville vào, biểu thức này dương. Ba trường hợp suy ra từ các chặn cho hàm dưới dấu tích phân.
+Ánh xạ thời gian $t$ là một vi phôi từ tập mở $W_t$ lên $W_{-t}$ (@sec:dep-differentiable). @thm:change-of-variables với hàm $1$ cho $\operatorname{vol} \varphi_t(D) = \int_D |\det D\varphi_t|$. Thay @eq:dep-liouville vào, biểu thức này dương. Ba trường hợp suy ra từ các cận cho hàm dưới dấu tích phân.
 :::
 
 Thể tích thay đổi với tốc độ $\frac{d}{dt} \operatorname{vol} \varphi_t(D) = \int_{\varphi_t(D)} \operatorname{div} \mathbf{f}$, tích phân của độ phân kỳ trên miền chuyển động. Đây là @exr:dep-volume-rate, và nó phù hợp với ý nghĩa của độ phân kỳ trong N2 như tốc độ mà một trường tạo ra diện tích trên một đơn vị diện tích.

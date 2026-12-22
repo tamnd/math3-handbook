@@ -43,7 +43,7 @@ Cho $a_{n, k}$ là các số với $a_{n, k} \to a_k$ khi $n \to \infty$ với m
 :::
 
 ::: exercise exr:mct-second-dream {level=2 compute=true}
-Chứng minh rằng $\int_0^1 x^x \, dx = \sum_{n=1}^{\infty} (-1)^{n + 1} n^{-n}$ bằng @cor:mct-series-signed. Sau đó tìm tổng tới tám chữ số bằng các tổng riêng và chặn sai số của một chuỗi đan dấu.
+Chứng minh rằng $\int_0^1 x^x \, dx = \sum_{n=1}^{\infty} (-1)^{n + 1} n^{-n}$ bằng @cor:mct-series-signed. Sau đó tìm tổng tới tám chữ số bằng các tổng riêng và cận sai số của một chuỗi đan dấu.
 :::
 
 ::: exercise exr:mct-lean {level=2 lean=true}

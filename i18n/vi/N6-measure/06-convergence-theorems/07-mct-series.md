@@ -48,10 +48,10 @@ $$ \sum_{n > N} \frac{1}{n^n} \le \sum_{n > N} \frac{1}{(N + 1)^n} = \frac{1}{N 
 1. cho số số hạng $N$ và số dải $M$
 2. đặt $S = \sum_{n=1}^{N} n^{-n}$ và $T = \frac{1}{N (N + 1)^N}$
 3. đặt $h = \frac1M$ và $Q = h \sum_{i=0}^{M - 1} x_i^{-x_i}$ với các trung điểm $x_i = (i + \frac12) h$
-4. trả về $S$, chặn $T$ của $\sum_n n^{-n} - S$, và tổng trung điểm $Q$
+4. trả về $S$, cận $T$ của $\sum_n n^{-n} - S$, và tổng trung điểm $Q$
 :::
 
-Các tổng riêng với $N = 1, \dots, 6$ là $1$, $1.25$, $1.287037$, $1.290943$, $1.291263$ và $1.291285$. Với $N = 12$ chặn $T$ nhỏ hơn $10^{-14}$. Các tổng trung điểm chậm hơn: sai số của chúng với $M = 10, 100, 1000$ xấp xỉ $2.0 \cdot 10^{-3}$, $2.9 \cdot 10^{-5}$ và $3.8 \cdot 10^{-7}$. Đạo hàm của $x^{-x}$ có một kỳ dị lôgarit tại $0$, nên sai số giảm khoảng $70$ lần với mỗi lần $M$ tăng $10$ lần, chứ không phải $100$ lần. Gói Go `limits` chạy các bước này, và các phép kiểm thử của nó kiểm tra cả hai vế với $1.2912859970626636$.
+Các tổng riêng với $N = 1, \dots, 6$ là $1$, $1.25$, $1.287037$, $1.290943$, $1.291263$ và $1.291285$. Với $N = 12$ cận $T$ nhỏ hơn $10^{-14}$. Các tổng trung điểm chậm hơn: sai số của chúng với $M = 10, 100, 1000$ xấp xỉ $2.0 \cdot 10^{-3}$, $2.9 \cdot 10^{-5}$ và $3.8 \cdot 10^{-7}$. Đạo hàm của $x^{-x}$ có một kỳ dị lôgarit tại $0$, nên sai số giảm khoảng $70$ lần với mỗi lần $M$ tăng $10$ lần, chứ không phải $100$ lần. Gói Go `limits` chạy các bước này, và các phép kiểm thử của nó kiểm tra cả hai vế với $1.2912859970626636$.
 
 ## Bổ đề thứ nhất của Borel và Cantelli
 
@@ -73,6 +73,6 @@ Số đếm $C_K(x) = \sum_{n \le K} \mathbf{1}_{A_n}(x)$ với $K = 5, 20, 60$,
 
 ::: check chk:mct-series
 1. Dùng @cor:mct-series-signed để viết $\int_0^1 \sum_{k \ge 1} \frac{(-1)^k x^k}{k^2} \, dx$ thành một chuỗi.
-2. Chặn @eq:mct-sophomore-tail cần bao nhiêu số hạng của $\sum n^{-n}$ để sai số nhỏ hơn $10^{-9}$?
+2. Cận @eq:mct-sophomore-tail cần bao nhiêu số hạng của $\sum n^{-n}$ để sai số nhỏ hơn $10^{-9}$?
 3. Cho $A_n = [0, \frac1n]$ trong $[0, 1]$. $\sum_n m(A_n)$ có hữu hạn không? Tìm $\limsup_n A_n$ và độ đo của nó.
 :::

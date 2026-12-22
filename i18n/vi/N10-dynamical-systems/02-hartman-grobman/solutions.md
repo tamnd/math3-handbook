@@ -113,7 +113,7 @@ Theo @thm:hgr-hartman-grobman, có một phép đồng phôi $h \colon U \to V$ 
 ::: solution exr:hgr-continuous-dependence
 Với $F = 0$, ánh xạ $f$ chính là $A$, và toán tử của @eq:hgr-operator là $T_G(u)_s = A u_s \circ A^{-1} + G(I + u)_s \circ A^{-1}$ và $T_G(u)_u = A^{-1}(u_u \circ A - G(I + u)_u)$. Nó là một ánh xạ co với hằng số $\kappa = \lambda + \delta$, vì $\lambda(1 + \delta) \le \lambda + \delta$. Với $u$ cố định, $\lVert T_G(u) - T_{G'}(u) \rVert_\infty \le \lVert G - G' \rVert_\infty$. Khi đó
 $$ \lVert u_G - u_{G'} \rVert_\infty = \lVert T_G(u_G) - T_{G'}(u_{G'}) \rVert_\infty \le \kappa \lVert u_G - u_{G'} \rVert_\infty + \lVert G - G' \rVert_\infty , $$
-điều này cho chặn với $C = 1/(1 - \lambda - \delta)$.
+điều này cho cận với $C = 1/(1 - \lambda - \delta)$.
 :::
 
 ::: solution exr:hgr-resonant-family

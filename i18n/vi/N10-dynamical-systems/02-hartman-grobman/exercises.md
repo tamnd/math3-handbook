@@ -88,7 +88,7 @@ Lấy điểm yên ngựa $f(x, y) = (x/2, 3y) + 0.2 \, \chi(\lVert z \rVert_2) 
 
 1. Tính $h(z)$ bằng @alg:hgr-conjugacy, với gói `linearize` hoặc chương trình của riêng bạn, trên lưới các điểm $(0.15 i, 0.15 j)$ với $-10 \le i, j \le 10$, và in ra sai số lớn nhất của $h(f(z)) = A h(z)$ với $n = 5$, $10$ và $15$ số hạng.
 2. Các tốc độ $|\lambda_u|^{-n} = 3^{-n}$ và $|\lambda_s|^n = 2^{-n}$ chặn phần đuôi của hai chuỗi. Vì sao sai số trên lưới này giảm nhanh hơn, và chạm mức sai số làm tròn tại một $n$ hữu hạn?
-3. Thay $0.2$ bằng $2$. Phương pháp có còn hoạt động không? Hãy ước lượng hằng số Lipschitz của $F$ trong cả hai trường hợp, và so sánh nó với chặn $1 - \lambda = \frac12$ mà chứng minh của @lem:hgr-unique cần.
+3. Thay $0.2$ bằng $2$. Phương pháp có còn hoạt động không? Hãy ước lượng hằng số Lipschitz của $F$ trong cả hai trường hợp, và so sánh nó với cận $1 - \lambda = \frac12$ mà chứng minh của @lem:hgr-unique cần.
 :::
 
 ::: exercise exr:hgr-lean {level=2 lean=true}

@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:fejr-abel
 1. $\cos 2\theta = \frac12 (e^{2i\theta} + e^{-2i\theta})$, nên $A_r f(\theta) = r^2 \cos 2\theta$. Với $z = re^{i\theta} = x + iy$, đây là $\operatorname{Re} z^2 = x^2 - y^2$, hàm điều hòa của N5.
-2. $P_{0.8}(\pi) = \frac{0.36}{1 + 1.6 + 0.64} = \frac{1}{9}$, tức $\frac{1 - r}{1 + r}$, giá trị nhỏ nhất của $P_r$. Chặn @eq:fejr-poisson-bound với $\delta = \pi$ là $\frac{0.36}{1.6 \cdot 2} = \frac{9}{80}$, lớn hơn $\frac19$.
+2. $P_{0.8}(\pi) = \frac{0.36}{1 + 1.6 + 0.64} = \frac{1}{9}$, tức $\frac{1 - r}{1 + r}$, giá trị nhỏ nhất của $P_r$. Cận @eq:fejr-poisson-bound với $\delta = \pi$ là $\frac{0.36}{1.6 \cdot 2} = \frac{9}{80}$, lớn hơn $\frac19$.
 3. Trung bình Abel là $\frac{1 - r^2}{1 - r^3} = \frac{1 + r}{1 + r + r^2}$, dần tới $\frac23$.
 :::
 

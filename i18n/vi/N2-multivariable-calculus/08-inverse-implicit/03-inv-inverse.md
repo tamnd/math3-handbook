@@ -38,7 +38,7 @@ nên $\lVert \mathbf{x} - \mathbf{a} \rVert \le 2 \lVert A^{-1}(\mathbf{y} - \ma
 
 Đặt $V = B(\mathbf{a}, r) \cap \mathbf{f}^{-1}(W)$, tập các điểm $\mathbf{x}$ của hình cầu mở mà $\mathbf{f}(\mathbf{x})$ thuộc $W$. Ánh xạ $\mathbf{f}$ liên tục, nên $V$ mở, và $\mathbf{a}$ thuộc $V$. Mỗi $\mathbf{y}$ thuộc $W$ là $\mathbf{f}(\mathbf{x})$ với một điểm $\mathbf{x}$ của $B(\mathbf{a}, r)$, và điểm này thuộc $V$. Vậy $\mathbf{f}$ biến $V$ lên $W$. Nếu $\mathbf{f}(\mathbf{x}) = \mathbf{f}(\mathbf{x}') = \mathbf{y}$ với $\mathbf{x}, \mathbf{x}'$ thuộc $V$, thì cả hai điểm đều là điểm bất động của $\boldsymbol{\varphi}_{\mathbf{y}}$ trong $\bar B$, nên $\mathbf{x} = \mathbf{x}'$. Điều này chứng minh phần 1. Gọi $\mathbf{g} \colon W \to V$ là ánh xạ ngược.
 
-*Bước 3: ánh xạ ngược là Lipschitz.* Với $\mathbf{x}, \mathbf{x}'$ thuộc $\bar B$, chặn co của $\boldsymbol{\varphi}_{\mathbf{y}}$ (trong đó $\mathbf{y}$ bị triệt tiêu) có dạng
+*Bước 3: ánh xạ ngược là Lipschitz.* Với $\mathbf{x}, \mathbf{x}'$ thuộc $\bar B$, cận co của $\boldsymbol{\varphi}_{\mathbf{y}}$ (trong đó $\mathbf{y}$ bị triệt tiêu) có dạng
 $$ \big\lVert \mathbf{x} - \mathbf{x}' - A^{-1}\big(\mathbf{f}(\mathbf{x}) - \mathbf{f}(\mathbf{x}')\big) \big\rVert \le \tfrac12 \lVert \mathbf{x} - \mathbf{x}' \rVert . $$
 Theo bất đẳng thức tam giác, $\lVert \mathbf{x} - \mathbf{x}' \rVert \le \tfrac12 \lVert \mathbf{x} - \mathbf{x}' \rVert + \lVert A^{-1} \rVert \, \lVert \mathbf{f}(\mathbf{x}) - \mathbf{f}(\mathbf{x}') \rVert$, nên
 $$ \lVert \mathbf{x} - \mathbf{x}' \rVert \le 2 \lVert A^{-1} \rVert \, \lVert \mathbf{f}(\mathbf{x}) - \mathbf{f}(\mathbf{x}') \rVert . $$ {#eq:inv-ift-lipschitz}

@@ -110,7 +110,7 @@ Cho $X$ là một không gian định chuẩn khả li, và cho $p$ là một ph
 :::
 
 ::: exercise exr:hahn-moments-1927 {level=4 source=hahn1927}
-Bài báo năm 1927 của Hahn đặt câu hỏi khi nào một hệ phương trình tuyến tính cho một phiếm hàm có nghiệm với một chặn cho trước trên chuẩn của nó [@hahn1927]. Cho $X$ là một không gian định chuẩn, cho $x_1, \dots, x_n \in X$, cho $c_1, \dots, c_n$ là các số thực, và cho $K \ge 0$.
+Bài báo năm 1927 của Hahn đặt câu hỏi khi nào một hệ phương trình tuyến tính cho một phiếm hàm có nghiệm với một cận cho trước trên chuẩn của nó [@hahn1927]. Cho $X$ là một không gian định chuẩn, cho $x_1, \dots, x_n \in X$, cho $c_1, \dots, c_n$ là các số thực, và cho $K \ge 0$.
 
 1. Giả sử có một $f \in X^*$ với $f(x_i) = c_i$ với mọi $i$ và $\lVert f \rVert \le K$. Chứng minh rằng $\big| \sum_i a_i c_i \big| \le K \big\lVert \sum_i a_i x_i \big\rVert$ với mọi số thực $a_1, \dots, a_n$.
 2. Chứng minh điều ngược lại.

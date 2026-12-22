@@ -21,7 +21,7 @@ $$ |f(x) - s_n(x)| \le \sum_{k=n+1}^\infty |c_k| r^k \qquad\text{với } |x| \le
 :::
 
 ::: proof
-Với phần 1, đặt $M_k = |c_k| r^k$. Với $|x| \le r$, ta có $|c_k x^k| \le M_k$. Chuỗi $\sum M_k$ hội tụ, vì $r < R$ và chuỗi hội tụ tuyệt đối tại $x = r$ theo @prop:ps-radius. Tiêu chuẩn M Weierstrass (@thm:weierstrass-m-test) cho hội tụ đều trên $[-r, r]$. Chặn @eq:ps-tail-bound suy ra từ $|f(x) - s_n(x)| = \bigl|\sum_{k > n} c_k x^k\bigr| \le \sum_{k > n} M_k$.
+Với phần 1, đặt $M_k = |c_k| r^k$. Với $|x| \le r$, ta có $|c_k x^k| \le M_k$. Chuỗi $\sum M_k$ hội tụ, vì $r < R$ và chuỗi hội tụ tuyệt đối tại $x = r$ theo @prop:ps-radius. Tiêu chuẩn M Weierstrass (@thm:weierstrass-m-test) cho hội tụ đều trên $[-r, r]$. Cận @eq:ps-tail-bound suy ra từ $|f(x) - s_n(x)| = \bigl|\sum_{k > n} c_k x^k\bigr| \le \sum_{k > n} M_k$.
 
 Với phần 2, cho $|x_0| < R$ và chọn $r$ với $|x_0| < r < R$. Mỗi $s_n$ là một đa thức, nên nó liên tục. Theo phần 1 và @thm:uniform-limit-continuous, $f$ liên tục trên $[-r, r]$. Vì $x_0$ nằm bên trong $(-r, r)$, hàm $f$ liên tục tại $x_0$ khi xem như một hàm trên $(-R, R)$.
 :::
@@ -36,14 +36,14 @@ Tính liên tục được xét tại từng điểm một, nên hội tụ đ�
 2. $\sum x^n$ có $R = 1$, và nó không hội tụ đều trên $(-1, 1)$: với mỗi $n$, sai số $x^{n+1}/(1 - x)$ lớn hơn 1 tại các điểm gần 1.
 :::
 
-Chặn @eq:ps-tail-bound là một quy tắc dừng: nếu phần đuôi của $\sum |c_k| r^k$ nhỏ hơn dung sai thì $s_n$ cách $f$ không quá dung sai trên toàn bộ $[-r, r]$.
+Cận @eq:ps-tail-bound là một quy tắc dừng: nếu phần đuôi của $\sum |c_k| r^k$ nhỏ hơn dung sai thì $s_n$ cách $f$ không quá dung sai trên toàn bộ $[-r, r]$.
 
 ::: example ex:ps-exp-terms (Cần bao nhiêu số hạng trên một khoảng)
 Cần bao nhiêu số hạng của $E(x) = \sum_{k=0}^\infty x^k/k!$ để sai số không quá $10^{-6}$ với mọi $x \in [-1, 1]$? Chương 16 chứng minh rằng $E(x) = e^x$.
 
 Lấy $r = 1$ trong @eq:ps-tail-bound. Với $k \ge n + 1$, ta có $k! \ge (n + 1)! \, (n + 2)^{k - n - 1}$, nên phần đuôi không vượt quá một chuỗi hình học:
 $$ \sum_{k=n+1}^\infty \frac{1}{k!} \le \frac{1}{(n + 1)!} \Bigl(1 + \frac{1}{n + 2} + \frac{1}{(n + 2)^2} + \cdots\Bigr) = \frac{1}{(n + 1)!} \cdot \frac{n + 2}{n + 1} . $$
-Với $n = 8$, chặn là $3.06 \times 10^{-6}$, quá lớn, và với $n = 9$ nó là $3.03 \times 10^{-7}$. Vậy $s_9$, một đa thức bậc 9, cách $E$ không quá $10^{-6}$ trên toàn bộ $[-1, 1]$. Chuỗi hình học cần $n = 20$ trên $[-\tfrac12, \tfrac12]$, nhưng cần $n = 152$ trên $[-0.9, 0.9]$.
+Với $n = 8$, cận là $3.06 \times 10^{-6}$, quá lớn, và với $n = 9$ nó là $3.03 \times 10^{-7}$. Vậy $s_9$, một đa thức bậc 9, cách $E$ không quá $10^{-6}$ trên toàn bộ $[-1, 1]$. Chuỗi hình học cần $n = 20$ trên $[-\tfrac12, \tfrac12]$, nhưng cần $n = 152$ trên $[-0.9, 0.9]$.
 :::
 
 ::: pitfall pit:ps-uniform-closed
@@ -51,7 +51,7 @@ Hội tụ đều trên $[-r, r]$ với mọi $r < R$ yếu hơn hội tụ đ�
 :::
 
 ::: check chk:ps-uniform
-1. Đưa ra một chặn của $\bigl|\frac{1}{1 - x} - (1 + x + x^2 + x^3)\bigr|$ trên $[-0.2, 0.2]$.
-2. $\sum x^n/n$ có hội tụ đều trên $[-\tfrac12, \tfrac12]$ không? Trên $[-1, 0]$ thì sao? Dùng tiêu chuẩn M cho câu thứ nhất; với câu thứ hai, dùng chặn @eq:ser-alternating-bound của tiêu chuẩn Leibniz.
+1. Đưa ra một cận của $\bigl|\frac{1}{1 - x} - (1 + x + x^2 + x^3)\bigr|$ trên $[-0.2, 0.2]$.
+2. $\sum x^n/n$ có hội tụ đều trên $[-\tfrac12, \tfrac12]$ không? Trên $[-1, 0]$ thì sao? Dùng tiêu chuẩn M cho câu thứ nhất; với câu thứ hai, dùng cận @eq:ser-alternating-bound của tiêu chuẩn Leibniz.
 3. Vì sao @thm:ps-uniform không chứng minh được rằng tổng của $\sum x^n/n$ liên tục tại $x = -1$?
 :::

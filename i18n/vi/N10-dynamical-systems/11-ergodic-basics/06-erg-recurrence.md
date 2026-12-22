@@ -27,7 +27,7 @@ Mọi tập con đóng bất biến khác rỗng $Y$ của $X$ chứa một tậ
 :::
 
 ::: proof
-Cho $\mathcal{F}$ là họ các tập con đóng bất biến khác rỗng của $Y$, sắp thứ tự theo quan hệ bao hàm ngược. Một xích $\mathcal{C}$ trong $\mathcal{F}$ có tính chất giao hữu hạn, vì hữu hạn tập bất kỳ của nó lồng nhau. Vì $X$ compact, giao của $\mathcal{C}$ khác rỗng. Giao này đóng và bất biến, nên nó là một chặn của $\mathcal{C}$ trong $\mathcal{F}$. Theo bổ đề Zorn (@thm:fld-zorn), $\mathcal{F}$ có một phần tử cực đại theo thứ tự này, và đó là một tập cực tiểu.
+Cho $\mathcal{F}$ là họ các tập con đóng bất biến khác rỗng của $Y$, sắp thứ tự theo quan hệ bao hàm ngược. Một xích $\mathcal{C}$ trong $\mathcal{F}$ có tính chất giao hữu hạn, vì hữu hạn tập bất kỳ của nó lồng nhau. Vì $X$ compact, giao của $\mathcal{C}$ khác rỗng. Giao này đóng và bất biến, nên nó là một cận của $\mathcal{C}$ trong $\mathcal{F}$. Theo bổ đề Zorn (@thm:fld-zorn), $\mathcal{F}$ có một phần tử cực đại theo thứ tự này, và đó là một tập cực tiểu.
 
 Cho $x \in M$. Quỹ đạo của $x$ nằm trong tập đóng $M$, nên $\omega(x) \subseteq M$. Theo nhận xét tại @eq:orb-omega-intersection, $\omega(x)$ khác rỗng, đóng và bất biến. Vậy $\omega(x) = M$.
 :::

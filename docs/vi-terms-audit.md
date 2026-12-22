@@ -1939,7 +1939,7 @@ N7 Chapter 1 (normed and Banach spaces) chose these words. The registry gives kh
 | gap (between two functions), largest gap, root mean square gap | độ chênh, độ chênh lớn nhất, độ chênh căn trung bình bình phương |
 | right shift, multiplication operator | phép dịch phải, toán tử nhân |
 | running operators (of the book) | các toán tử được dùng xuyên suốt |
-| metric completion, tail bound | bổ sung đầy đủ mêtric, chặn phần đuôi |
+| metric completion, tail bound | bổ sung đầy đủ mêtric, cận phần đuôi |
 | the choice in a class | cách chọn đại diện trong một lớp |
 | compact ball theorem | định lý hình cầu compact |
 | infimum, span | cận dưới đúng, bao tuyến tính |

@@ -55,7 +55,7 @@ Cho $f, g : [0, 1] \to [0, 1]$ liên tục, và cho $g$ là toàn ánh: mỗi $y
 Chạy phương pháp chia đôi cho $f(x) = x^3 - x - 1$ trên $[1, 2]$ với $\tau = 10^{-10}$, bằng hàm `FindRoot` của @sec:int-ivt hoặc bằng chương trình của riêng bạn.
 
 1. Dự đoán số bước bằng @eq:int-bisection-steps, và so sánh với kết quả của chương trình.
-2. Cho biết khoảng cuối cùng và trung điểm của nó, và phát biểu chặn đã được chứng minh cho sai số của trung điểm.
+2. Cho biết khoảng cuối cùng và trung điểm của nó, và phát biểu cận đã được chứng minh cho sai số của trung điểm.
 3. Chứng minh rằng $f(x) < 0$ với $x < 1$ và $f$ tăng ngặt trên $[1, \infty)$. Suy ra rằng chương trình đã tìm được nghiệm thực duy nhất.
 4. Giải thích vì sao chương trình không thể đạt $\tau = 10^{-17}$. Khoảng cách giữa các số `float64` nằm giữa 1 và 2 là $2^{-52} \approx 2.2 \times 10^{-16}$.
 :::

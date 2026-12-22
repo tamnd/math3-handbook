@@ -139,7 +139,7 @@ Bài tập này chứng minh @thm:leb-l1-complete từ các định lý hội t�
 
 1. Cho $(f_n)$ là một dãy Cauchy đối với $d_1$. Chọn $n_1 < n_2 < \dots$ với $d_1(f_{n_k}, f_{n_{k+1}}) < 2^{-k}$.
 2. Đặt $g_m = |f_{n_1}| + \sum_{k < m} |f_{n_{k+1}} - f_{n_k}|$. Dùng @thm:leb-monotone-convergence để chứng minh rằng $g_m \to g$ hầu khắp nơi, với một hàm khả tích Lebesgue $g$.
-3. Suy ra $f_{n_k}$ hội tụ hầu khắp nơi tới một hàm $f$ với $|f| \le g$. Dùng @thm:leb-dominated-convergence với chặn $|f_{n_k} - f| \le 2 g$ để chứng minh rằng $f$ khả tích và $d_1(f_{n_k}, f) \to 0$.
+3. Suy ra $f_{n_k}$ hội tụ hầu khắp nơi tới một hàm $f$ với $|f| \le g$. Dùng @thm:leb-dominated-convergence với cận $|f_{n_k} - f| \le 2 g$ để chứng minh rằng $f$ khả tích và $d_1(f_{n_k}, f) \to 0$.
 4. Chứng minh rằng $d_1(f_n, f) \to 0$ với toàn bộ dãy.
 5. Cho $u$ là một hàm trên với các hàm bậc thang $\varphi_n \uparrow u$. Chứng minh rằng $d_1(\varphi_n, u) \to 0$. Suy ra các hàm bậc thang trù mật trong $L^1[a, b]$.
 :::

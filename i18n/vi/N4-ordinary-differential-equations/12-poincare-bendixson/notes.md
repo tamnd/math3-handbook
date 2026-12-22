@@ -18,7 +18,7 @@ E. E. Sel'kov đề xuất mô hình đường phân của mình năm 1968 [@sel
 
 ## Đi tiếp từ đây
 
-Ánh xạ Poincaré là cây cầu nối từ dòng sang ánh xạ. N10 nghiên cứu nó trong số chiều bất kỳ, ở đó một quỹ đạo tuần hoàn là hyperbolic khi không có nhân tử Floquet nào khác $1$ nằm trên đường tròn đơn vị, và định lý đa tạp ổn định mô tả các nghiệm ở gần nó. Cùng tập đó bàn về tính ổn định cấu trúc của các dòng phẳng, các dòng trên mặt xuyến của @sec:pbt-next và rẽ nhánh Hopf. Trong rẽ nhánh đó, một chu trình giới hạn sinh ra từ một điểm tiêu khi vết của ma trận Jacobi đổi dấu. Bài toán thứ mười sáu của Hilbert hỏi một chặn cho số chu trình giới hạn của một hệ đa thức có bậc cho trước. Bài toán vẫn còn mở ngay cả với bậc $2$, và tính hữu hạn của số chu trình của một hệ đa thức đơn lẻ chỉ được chứng minh vào khoảng năm 1990. Việc tính quỹ đạo tuần hoàn bằng phương pháp bắn và bằng phương pháp collocation thuộc về C1.
+Ánh xạ Poincaré là cây cầu nối từ dòng sang ánh xạ. N10 nghiên cứu nó trong số chiều bất kỳ, ở đó một quỹ đạo tuần hoàn là hyperbolic khi không có nhân tử Floquet nào khác $1$ nằm trên đường tròn đơn vị, và định lý đa tạp ổn định mô tả các nghiệm ở gần nó. Cùng tập đó bàn về tính ổn định cấu trúc của các dòng phẳng, các dòng trên mặt xuyến của @sec:pbt-next và rẽ nhánh Hopf. Trong rẽ nhánh đó, một chu trình giới hạn sinh ra từ một điểm tiêu khi vết của ma trận Jacobi đổi dấu. Bài toán thứ mười sáu của Hilbert hỏi một cận cho số chu trình giới hạn của một hệ đa thức có bậc cho trước. Bài toán vẫn còn mở ngay cả với bậc $2$, và tính hữu hạn của số chu trình của một hệ đa thức đơn lẻ chỉ được chứng minh vào khoảng năm 1990. Việc tính quỹ đạo tuần hoàn bằng phương pháp bắn và bằng phương pháp collocation thuộc về C1.
 
 ## Sách khác
 

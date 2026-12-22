@@ -47,7 +47,7 @@ Với chuỗi $\sum_{n \ge 0} (-1)^n n$, chứng minh rằng $s_{2k} = k$ và $s
 Đặt $T_N = 2 F_{2N+1} - F_N$, nhân de la Vallée Poussin.
 
 1. Chứng minh rằng $\hat T_N(n) = 1$ với $|n| \le N + 1$, nên $T_N * P = P$ với mọi đa thức lượng giác $P$ bậc không quá $N + 1$.
-2. Chứng minh rằng $(T_N)$ là một dãy nhân tốt với chặn $A = 3$, mặc dù $T_N$ nhận giá trị âm.
+2. Chứng minh rằng $(T_N)$ là một dãy nhân tốt với cận $A = 3$, mặc dù $T_N$ nhận giá trị âm.
 3. Cho $f$ liên tục và $P$ bậc không quá $N$. Chứng minh rằng $\lVert T_N * f - f \rVert_\infty \le 4 \lVert f - P \rVert_\infty$.
 :::
 

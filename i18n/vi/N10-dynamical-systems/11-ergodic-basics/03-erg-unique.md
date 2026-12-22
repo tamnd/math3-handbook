@@ -40,7 +40,7 @@ $$ \Bigl| J(\varphi) - \int_0^1 \varphi \, dx \Bigr| \le \bigl| J(\varphi - P) \
 Vậy $J$ là tích phân. Phần còn lại là @thm:erg-unique-uniform.
 :::
 
-Với một đa thức lượng giác, sai số có chặn tường minh $\sum_{k \ne 0} |c_k| / (n |\sin \pi k \alpha|)$ từ @eq:erg-rotation-sum. Chặn này nhỏ khi $k\alpha$ ở xa các số nguyên với các $k$ có mặt. Với một $\varphi$ tổng quát, định lý không cho tốc độ nào.
+Với một đa thức lượng giác, sai số có cận tường minh $\sum_{k \ne 0} |c_k| / (n |\sin \pi k \alpha|)$ từ @eq:erg-rotation-sum. Cận này nhỏ khi $k\alpha$ ở xa các số nguyên với các $k$ có mặt. Với một $\varphi$ tổng quát, định lý không cho tốc độ nào.
 
 Khi $\alpha = p/q$, mọi điểm đều tuần hoàn với chu kỳ $q$, và mỗi quỹ đạo cho một tích phân bất biến riêng. Phép quay $R_{1/4}$ của @chk:erg-averages có giới hạn $0$ từ $x = 0$, nhưng $\varphi(x) = \cos 8\pi x$ có giới hạn $1$ tại đó và tích phân $0$.
 

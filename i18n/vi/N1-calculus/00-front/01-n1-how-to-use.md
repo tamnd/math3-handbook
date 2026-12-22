@@ -18,7 +18,7 @@ Mười bảy chương của cuốn sách này trong năm phần, với tên rú
 
 Cuốn sách này đưa ra mô tả đó và các chứng minh. Chương 1 phát biểu các tiên đề của một trường sắp thứ tự đầy đủ, và mọi định lý về sau đều suy ra từ chúng. Các chứng minh dùng ngôn ngữ của F1 Chứng minh: lượng từ, tập hợp, hàm số và quy nạp. Vì vậy cuốn sách cũng là nơi bạn học dùng ngôn ngữ đó cho các câu hỏi thật, với $\varepsilon$ và $\delta$. Cùng các lập luận đó quay lại trong mọi cuốn sách về sau về giải tích, về xác suất và về tính toán.
 
-Cuốn sách cũng tính toán. Phương pháp chia đôi, phương pháp Newton, công thức hình thang, công thức Simpson, phương pháp Euler và chuỗi của các hàm sơ cấp đều đi kèm một chặn sai số. Mỗi phương pháp cũng là một chương trình ngắn viết bằng Go, với các phép thử kiểm tra chặn đó. Khi cuốn sách nói rằng một chương trình cho $\ln 2 = 0.6931471805599453$, sách cũng chứng minh bao nhiêu chữ số trong đó là đúng.
+Cuốn sách cũng tính toán. Phương pháp chia đôi, phương pháp Newton, công thức hình thang, công thức Simpson, phương pháp Euler và chuỗi của các hàm sơ cấp đều đi kèm một cận sai số. Mỗi phương pháp cũng là một chương trình ngắn viết bằng Go, với các phép thử kiểm tra cận đó. Khi cuốn sách nói rằng một chương trình cho $\ln 2 = 0.6931471805599453$, sách cũng chứng minh bao nhiêu chữ số trong đó là đúng.
 
 Học xong cuốn sách, bạn có thể:
 
@@ -31,9 +31,9 @@ Học xong cuốn sách, bạn có thể:
 - chặn sai số của một đa thức Taylor, và quyết định bằng các đạo hàm cấp cao một điểm tới hạn là cực đại hay cực tiểu;
 - định nghĩa tích phân Riemann bằng tổng dưới và tổng trên, chứng minh rằng các hàm liên tục và các hàm đơn điệu đều khả tích, và chứng minh định lý cơ bản của giải tích;
 - tính tích phân từng phần, bằng phép đổi biến và bằng phân thức đơn giản, quyết định một tích phân suy rộng có hội tụ không, và chứng minh rằng $\int_{-\infty}^{\infty} e^{-x^2} \, dx = \sqrt{\pi}$ và công thức Stirling;
-- giải thích cách một máy tính lưu một số, và tìm nghiệm và tích phân bằng phương pháp chia đôi, phép lặp điểm bất động, phương pháp Newton, công thức hình thang, công thức Simpson và bảng Romberg, với một chặn sai số cho mỗi phương pháp;
+- giải thích cách một máy tính lưu một số, và tìm nghiệm và tích phân bằng phương pháp chia đôi, phép lặp điểm bất động, phương pháp Newton, công thức hình thang, công thức Simpson và bảng Romberg, với một cận sai số cho mỗi phương pháp;
 - quyết định một dãy hàm có hội tụ đều không, đổi chỗ một giới hạn với một tích phân hay một đạo hàm dưới các điều kiện của các định lý, và chứng minh định lý xấp xỉ Weierstrass;
-- tìm bán kính hội tụ của một chuỗi lũy thừa, lấy đạo hàm từng số hạng của nó, và tính $\pi$ tới nhiều chữ số với một chặn sai số đã được chứng minh;
+- tìm bán kính hội tụ của một chuỗi lũy thừa, lấy đạo hàm từng số hạng của nó, và tính $\pi$ tới nhiều chữ số với một cận sai số đã được chứng minh;
 - định nghĩa $\exp$, $\ln$, $a^x$, $\sin$, $\cos$ và $\pi$ từ chuỗi lũy thừa, chứng minh các đồng nhất thức chính của chúng, và chứng minh rằng $e$ và $\pi$ là số vô tỉ;
 - giải các phương trình vi phân cấp một tách biến và tuyến tính, chứng minh định lý Picard và Lindelöf, và chặn sai số của phương pháp Euler.
 
@@ -53,7 +53,7 @@ Mỗi chương có cùng các phần.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của F1 mà chương dùng đến.
 4. Các mục. Mỗi mục đưa ra định nghĩa, định lý với chứng minh đầy đủ, và ví dụ bằng số. Một chứng minh dài bắt đầu bằng kế hoạch của nó. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc, chẳng hạn giản ước một giới hạn không tồn tại hay đổi chỗ hai giới hạn mà không có định lý nào cho phép.
-5. Thuật toán. Mười sáu thuật toán được viết bằng mã giả và thành chương trình bằng ngôn ngữ Go. Các chương trình nằm trong thư mục `examples/N1` của mã nguồn cuốn sách, trong mô-đun `github.com/tamnd/math3-handbook/examples`. Có mười bốn gói, mỗi gói cho một chủ đề, từ `bisection` ở Chương 1 và 6 tới `euler` ở Chương 17. Mỗi gói có các phép thử kiểm tra các chương trình theo các chặn của các định lý. Các chương trình chỉ dùng thư viện chuẩn của Go, nên bạn không cần gì khác để chạy chúng.
+5. Thuật toán. Mười sáu thuật toán được viết bằng mã giả và thành chương trình bằng ngôn ngữ Go. Các chương trình nằm trong thư mục `examples/N1` của mã nguồn cuốn sách, trong mô-đun `github.com/tamnd/math3-handbook/examples`. Có mười bốn gói, mỗi gói cho một chủ đề, từ `bisection` ở Chương 1 và 6 tới `euler` ở Chương 17. Mỗi gói có các phép thử kiểm tra các chương trình theo các cận của các định lý. Các chương trình chỉ dùng thư viện chuẩn của Go, nên bạn không cần gì khác để chạy chúng.
 6. Các khung có tên “Trong Lean”. Phần lớn các định lý của cuốn sách cũng được chứng minh trong Lean, một chương trình máy tính kiểm tra từng bước của một chứng minh, và 111 trong 115 mục có một khung như vậy. Khung này cho biết tên của định lý trong Lean và phát biểu của nó theo cách Lean đọc. Bạn có thể bỏ qua các khung này. F1, Chương 12 dạy cách đọc chúng.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.

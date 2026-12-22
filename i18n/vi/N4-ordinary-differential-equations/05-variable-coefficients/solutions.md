@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:lvar-global
 1. Ở dạng $y'' + \frac1t y' + y = 0$, hệ số $\frac1t$ liên tục trên $(-\infty, 0)$ và trên $(0, \infty)$. Định lý áp dụng được trên mỗi khoảng này, và trên mọi khoảng nằm trong một trong hai khoảng đó.
-2. Hàm $x^2$ không có dạng $a(t) x + b(t)$. Chứng minh cần chặn $\lVert A(t)\mathbf{x} + \mathbf{b}(t) \rVert \le \lVert A(t) \rVert \lVert \mathbf{x} \rVert + \lVert \mathbf{b}(t) \rVert$, vốn tăng nhiều nhất là tuyến tính theo $\mathbf{x}$, còn $x^2$ tăng nhanh hơn. Thực vậy, $x = 1/(1 - t)$ bùng nổ tại $t = 1$.
+2. Hàm $x^2$ không có dạng $a(t) x + b(t)$. Chứng minh cần cận $\lVert A(t)\mathbf{x} + \mathbf{b}(t) \rVert \le \lVert A(t) \rVert \lVert \mathbf{x} \rVert + \lVert \mathbf{b}(t) \rVert$, vốn tăng nhiều nhất là tuyến tính theo $\mathbf{x}$, còn $x^2$ tăng nhanh hơn. Thực vậy, $x = 1/(1 - t)$ bùng nổ tại $t = 1$.
 3. Ở đây $\lVert A(t) \rVert = |\sin t| \le 1$ và $\mathbf{b} = 0$, nên $|x(t)| \le \exp \big| \int_0^t |\sin s| \, ds \big| \le e^{|t|}$. Nghiệm chính xác là $x = e^{1 - \cos t} \le e^2$, bị chặn.
 :::
 

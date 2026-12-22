@@ -69,7 +69,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:frob-radius
-1. Tại $0$: $\frac{t}{4 - t^2} = \frac{t}{4} \sum_m (t^2/4)^m$ có bán kính $2$. Tại $1$, với $s = t - 1$, $4 - t^2 = (1 - s)(3 + s)$, và bằng phân tích thành phân thức đơn giản, $\frac{1}{4 - t^2} = \frac14 \big( \frac{1}{1 - s} + \frac{1}{3 + s} \big)$. Chuỗi của hai số hạng có bán kính $1$ và $3$, nên chặn là $1$.
+1. Tại $0$: $\frac{t}{4 - t^2} = \frac{t}{4} \sum_m (t^2/4)^m$ có bán kính $2$. Tại $1$, với $s = t - 1$, $4 - t^2 = (1 - s)(3 + s)$, và bằng phân tích thành phân thức đơn giản, $\frac{1}{4 - t^2} = \frac14 \big( \frac{1}{1 - s} + \frac{1}{3 + s} \big)$. Chuỗi của hai số hạng có bán kính $1$ và $3$, nên cận là $1$.
 2. $\frac{1}{1 + t^3} = \sum_m (-1)^m t^{3m}$ có bán kính $1$.
 3. $e^{-t}$ có bán kính $\infty$, nên các chuỗi hội tụ với mọi $t$.
 :::
@@ -114,7 +114,7 @@ với chuỗi của @ex:frob-legendre-zero. Đây là $-Q_1$. Nó dần tới $-
 
 ::: solution exr:frob-analytic-direct
 1. Với $A$ hằng, $A_0 = A$ và $A_m = 0$ với $m \ge 1$, nên @eq:frob-system-recurrence là $(k + 1) \mathbf{x}_{k+1} = A \mathbf{x}_k$. Bằng quy nạp $\mathbf{x}_k = A^k \mathbf{x}_0 / k!$, và chuỗi là $e^{tA} \mathbf{x}_0$.
-2. Điều kiện $\lVert A_m \rVert \le M r^{-m}$ đúng với $M = \lVert A \rVert$ khi $m = 0$, và khi $m \ge 1$ vì $A_m = 0$, với mọi $r$. Chứng minh cho $\lVert e^{tA} \mathbf{x}_0 \rVert \le \lVert \mathbf{x}_0 \rVert (1 - |t|/r)^{-\lVert A \rVert r}$ khi $|t| < r$. Khi $r \to \infty$, $-r \ln(1 - |t|/r) \to |t|$, nên chặn dần tới $\lVert \mathbf{x}_0 \rVert e^{\lVert A \rVert |t|}$.
+2. Điều kiện $\lVert A_m \rVert \le M r^{-m}$ đúng với $M = \lVert A \rVert$ khi $m = 0$, và khi $m \ge 1$ vì $A_m = 0$, với mọi $r$. Chứng minh cho $\lVert e^{tA} \mathbf{x}_0 \rVert \le \lVert \mathbf{x}_0 \rVert (1 - |t|/r)^{-\lVert A \rVert r}$ khi $|t| < r$. Khi $r \to \infty$, $-r \ln(1 - |t|/r) \to |t|$, nên cận dần tới $\lVert \mathbf{x}_0 \rVert e^{\lVert A \rVert |t|}$.
 :::
 
 ::: solution exr:frob-j0-compute
@@ -160,7 +160,7 @@ Theo công thức Rodrigues $P_n = u^{(n)} / (2^n n!)$, nên $\int_{-1}^1 P_n^2 
 1. Đặt $G = \exp\big( \frac{x}{2} (z - \frac1z) \big)$. Khi đó $\partial G / \partial z = \frac{x}{2} (1 + z^{-2}) G$. Một chuỗi Laurent hội tụ với mọi $z \ne 0$ có thể được lấy đạo hàm từng số hạng, nên
 $$ \sum_n n J_n z^{n-1} = \frac{x}{2} \sum_n J_n (z^n + z^{n-2}) . $$
 Các hệ số của $z^{n-1}$ cho $n J_n = \frac{x}{2} (J_{n-1} + J_{n+1})$.
-2. Với $z = e^{i\theta}$, $z - 1/z = 2i \sin\theta$, nên $e^{ix \sin\theta} = \sum_n J_n(x) e^{in\theta}$. Mỗi số hạng của @eq:frob-bessel-series có giá trị tuyệt đối không quá $\frac{(x/2)^n}{n!} \frac{(x/2)^{2m}}{m!}$, điều này cho chặn. Vậy $\sum_n |J_n(x)|$ hội tụ, và chuỗi hội tụ đều theo $\theta$. Nhân với $e^{-in\theta}$ và lấy tích phân từng số hạng trên $[-\pi, \pi]$. Chỉ có số hạng thứ $n$ còn lại:
+2. Với $z = e^{i\theta}$, $z - 1/z = 2i \sin\theta$, nên $e^{ix \sin\theta} = \sum_n J_n(x) e^{in\theta}$. Mỗi số hạng của @eq:frob-bessel-series có giá trị tuyệt đối không quá $\frac{(x/2)^n}{n!} \frac{(x/2)^{2m}}{m!}$, điều này cho cận. Vậy $\sum_n |J_n(x)|$ hội tụ, và chuỗi hội tụ đều theo $\theta$. Nhân với $e^{-in\theta}$ và lấy tích phân từng số hạng trên $[-\pi, \pi]$. Chỉ có số hạng thứ $n$ còn lại:
 $$ J_n(x) = \frac{1}{2\pi} \int_{-\pi}^{\pi} e^{i(x \sin\theta - n\theta)} \, d\theta = \frac{1}{\pi} \int_0^{\pi} \cos(n\theta - x \sin\theta) \, d\theta , $$
 vì phần ảo là hàm lẻ theo $\theta$ và phần thực là hàm chẵn.
 3. Hàm dưới dấu tích phân có giá trị tuyệt đối không quá $1$, nên $|J_n(x)| \le 1$ với $n \ge 0$, và $J_{-n} = \pm J_n$ phủ các $n$ âm.

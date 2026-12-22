@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-N3 định nghĩa một ánh xạ tuyến tính bị chặn $T \colon X \to Y$ giữa các không gian định chuẩn bằng một chặn $\lVert T x \rVert \le C \lVert x \rVert$ (@def:nsp-bounded-operator). Ta cũng gọi nó là một toán tử bị chặn, và viết $B(X, Y)$ cho không gian các ánh xạ này và $B(X)$ cho $B(X, X)$. N3 gọi không gian này là $L(X, Y)$. Mục này định nghĩa bốn toán tử của cuốn sách, và tính chúng trên một vài hàm và dãy.
+N3 định nghĩa một ánh xạ tuyến tính bị chặn $T \colon X \to Y$ giữa các không gian định chuẩn bằng một cận $\lVert T x \rVert \le C \lVert x \rVert$ (@def:nsp-bounded-operator). Ta cũng gọi nó là một toán tử bị chặn, và viết $B(X, Y)$ cho không gian các ánh xạ này và $B(X)$ cho $B(X, X)$. N3 gọi không gian này là $L(X, Y)$. Mục này định nghĩa bốn toán tử của cuốn sách, và tính chúng trên một vài hàm và dãy.
 
 ## Toán tử tích phân
 

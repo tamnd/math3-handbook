@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:hahn-analytic
 1. $|x| + 2|y|$ là một chuẩn, nên nó dưới tuyến tính. $\max(x, 0)$ dưới tuyến tính, vì là cực đại của hai ánh xạ tuyến tính. $x^2 + y^2$ thì không, vì nhân đôi $(x, y)$ làm nó nhân lên $4$ lần. $|x - y| - x$ dưới tuyến tính, vì là tổng của một nửa chuẩn và một ánh xạ tuyến tính.
-2. $p(t, 0) = \max(t, 0)$. Chặn $\varphi t \le \max(t, 0)$ với $t > 0$ cho $\varphi \le 1$, và với $t < 0$ cho $\varphi \ge 0$. Vậy $0 \le \varphi \le 1$. Với $\varphi = \frac12$, $b = \inf_t (\max(t, 1) - \frac{t}{2}) = \frac12$, đạt tại $t = 1$, và $a = \sup_t (\frac{t}{2} - \max(t, -1)) = \frac12$, đạt tại $t = -1$. Vậy $c = \frac12$ là giá trị duy nhất, và $F(x, y) = \frac12 (x + y)$.
+2. $p(t, 0) = \max(t, 0)$. Cận $\varphi t \le \max(t, 0)$ với $t > 0$ cho $\varphi \le 1$, và với $t < 0$ cho $\varphi \ge 0$. Vậy $0 \le \varphi \le 1$. Với $\varphi = \frac12$, $b = \inf_t (\max(t, 1) - \frac{t}{2}) = \frac12$, đạt tại $t = 1$, và $a = \sup_t (\frac{t}{2} - \max(t, -1)) = \frac12$, đạt tại $t = -1$. Vậy $c = \frac12$ là giá trị duy nhất, và $F(x, y) = \frac12 (x + y)$.
 3. Để chứng tỏ hợp $N_1$ là một không gian con và $g_1$ xác định tốt. Hai cặp của một xích so sánh được với nhau, nên hai vectơ của $N_1$ nằm trong cùng một không gian con của xích, và hai cặp cho cùng một giá trị tại một điểm chung.
 :::
 

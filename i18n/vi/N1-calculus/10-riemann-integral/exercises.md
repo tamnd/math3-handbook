@@ -83,7 +83,7 @@ Viết mỗi giới hạn thành một tích phân nhờ @cor:ri-riemann-sequenc
 :::
 
 ::: exercise exr:ri-product {level=3}
-Cho $f$ và $g$ khả tích trên $[a, b]$. Chứng minh rằng tích $fg$ khả tích. Dùng @lem:ri-oscillation và một chặn $B$ với $|f|, |g| \le B$.
+Cho $f$ và $g$ khả tích trên $[a, b]$. Chứng minh rằng tích $fg$ khả tích. Dùng @lem:ri-oscillation và một cận $B$ với $|f|, |g| \le B$.
 :::
 
 ::: exercise exr:ri-thomae {level=3}

@@ -42,7 +42,7 @@ Cho $f$ bị chặn trên $[a, b]$, và cho $I$ là một số thực. Các đi�
 :::
 
 ::: proof
-Trước hết, 1 kéo theo 2. Cho $\varepsilon > 0$. Theo @thm:riemann-criterion, có một phân hoạch $P_0 = \{y_0, \dots, y_N\}$ với $U(f, P_0) - L(f, P_0) < \varepsilon/2$. Cho $B > 0$ là một chặn với $|f(x)| \le B$ trên $[a, b]$, và đặt
+Trước hết, 1 kéo theo 2. Cho $\varepsilon > 0$. Theo @thm:riemann-criterion, có một phân hoạch $P_0 = \{y_0, \dots, y_N\}$ với $U(f, P_0) - L(f, P_0) < \varepsilon/2$. Cho $B > 0$ là một cận với $|f(x)| \le B$ trên $[a, b]$, và đặt
 $$ \delta = \frac{\varepsilon}{8NB} . $$
 Cho $P$ là một phân hoạch với $\operatorname{mesh}(P) < \delta$, và đặt $P' = P \cup P_0$. Ta so sánh $U(f, P)$ với $U(f, P')$. Một đoạn con của $P$ không chứa điểm nào của $P_0$ ở bên trong, không kể hai đầu mút, cũng là một đoạn con của $P'$, và nó cho cùng một số hạng trong cả hai tổng. Một đoạn con của $P$ có chứa điểm của $P_0$ ở bên trong bị cắt thành những đoạn con nhỏ hơn trong $P'$. Số hạng $M_k \Delta x_k$ của nó trong $U(f, P)$ và tổng các số hạng của những đoạn con nhỏ hơn trong $U(f, P')$ đều nằm trong $[-B \Delta x_k, B \Delta x_k]$, nên chúng chênh nhau không quá $2B \Delta x_k < 2B\delta$. Chỉ $N - 1$ điểm trong $y_1, \dots, y_{N-1}$ của $P_0$ mới có thể nằm bên trong một đoạn con của $P$, và mỗi điểm nằm bên trong nhiều nhất một đoạn con, nên có nhiều nhất $N - 1$ đoạn con của $P$ bị cắt. Do đó
 $$ U(f, P) < U(f, P') + 2NB\delta \le U(f, P_0) + 2NB\delta , $$

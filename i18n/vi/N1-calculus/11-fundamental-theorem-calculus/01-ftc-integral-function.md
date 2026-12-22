@@ -21,7 +21,7 @@ Chữ $t$ trong @eq:ftc-integral-function là một biến câm, giống như ch
 2. Cho $f(t) = -1$ khi $t < 0$ và $f(t) = 1$ khi $t \ge 0$, trên $[-1, 1]$. Với $x \le 0$, $F(x) = \int_{-1}^x (-1) \, dt = -(x + 1)$. Với $x > 0$, tính cộng tính cho $F(x) = F(0) + \int_0^x 1 \, dt = -1 + x$. Vậy $F(x) = |x| - 1$. Hàm $f$ có bước nhảy tại 0, nhưng $F$ liên tục tại đó, với một điểm góc.
 :::
 
-Ví dụ thứ hai cho thấy một sự kiện tổng quát. Lấy tích phân làm cho hàm trơn hơn: một bước nhảy của $f$ trở thành một điểm góc của $F$. Mệnh đề tiếp theo nói rằng $F$ luôn liên tục, và cho một chặn cho độ thay đổi của $F$.
+Ví dụ thứ hai cho thấy một sự kiện tổng quát. Lấy tích phân làm cho hàm trơn hơn: một bước nhảy của $f$ trở thành một điểm góc của $F$. Mệnh đề tiếp theo nói rằng $F$ luôn liên tục, và cho một cận cho độ thay đổi của $F$.
 
 ::: proposition prop:integral-function-continuous (Hàm tích phân liên tục)
 Cho $f$ khả tích trên $[a, b]$, với $|f(t)| \le B$ với mọi $t \in [a, b]$, và cho $F$ là hàm tích phân của nó. Khi đó
@@ -38,7 +38,7 @@ $$ -B(y - x) \le \int_x^y f \le B(y - x) , $$
 ::: lean prop:integral-function-continuous
 :::
 
-Chặn @eq:ftc-lipschitz có một hình ảnh. Miền giữa $x$ và $y$ nằm trong một hình chữ nhật có bề rộng $|y - x|$ và chiều cao $B$ ở phía trên và phía dưới trục, nên diện tích có dấu của nó có giá trị tuyệt đối không vượt quá $B |y - x|$.
+Cận @eq:ftc-lipschitz có một hình ảnh. Miền giữa $x$ và $y$ nằm trong một hình chữ nhật có bề rộng $|y - x|$ và chiều cao $B$ ở phía trên và phía dưới trục, nên diện tích có dấu của nó có giá trị tuyệt đối không vượt quá $B |y - x|$.
 
 ::: pitfall pit:ftc-dummy-variable
 Đừng viết $\int_a^x f(x) \, dx$. Khi đó chữ $x$ vừa chỉ cận trên, một số cố định, vừa chỉ biến chạy từ $a$ đến $x$. Trong @eq:ftc-integral-function, hai vai trò này có hai chữ khác nhau. Quy tắc này cũng đúng cho tổng: $\sum_{k=1}^{k} a_k$ không có nghĩa.

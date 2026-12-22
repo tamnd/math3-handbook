@@ -15,13 +15,13 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bsp-complete
-1. $\lVert u_k \rVert_\infty = 1/k!$ và $\sum 1/k! = e$, nên chuỗi hội tụ tuyệt đối. Chặn phần đuôi của @thm:nsp-absolute-series cho $\lVert e^x - s_n \rVert_\infty \le \sum_{k > n} 1/k! \le 2/(n + 1)!$, vì mỗi số hạng không vượt quá một nửa số hạng đứng trước nó.
+1. $\lVert u_k \rVert_\infty = 1/k!$ và $\sum 1/k! = e$, nên chuỗi hội tụ tuyệt đối. Cận phần đuôi của @thm:nsp-absolute-series cho $\lVert e^x - s_n \rVert_\infty \le \sum_{k > n} 1/k! \le 2/(n + 1)!$, vì mỗi số hạng không vượt quá một nửa số hạng đứng trước nó.
 2. Không. Các dãy $(1, \frac12, \dots, \frac1N, 0, \ldots)$ tạo thành một dãy Cauchy theo $\lVert \cdot \rVert_2$, vì $\sum_{k > n} 1/k^2 < 1/n$. Giới hạn $(1/k)$ của chúng trong $\ell^2$ không thuộc $c_{00}$, và cũng không thuộc $\ell^1$. Bổ sung đầy đủ là $\ell^2$, vì $c_{00}$ trù mật trong không gian Banach $\ell^2$: với $x \in \ell^2$ các phần đuôi $\sum_{k > n} |x_k|^2$ dần tới $0$.
-3. Với $K$ cố định, tổng theo $k \le K$ là hữu hạn, nên ta qua giới hạn $L \to \infty$ được theo từng số hạng, với các giới hạn $y_k - s^N_k$. Khi đó chặn đúng với mỗi $K$, và $K \to \infty$ là một giới hạn tăng. Theo thứ tự ngược lại, ta sẽ cần sự hội tụ trong $\ell^p$, chính là điều ta muốn chứng minh.
+3. Với $K$ cố định, tổng theo $k \le K$ là hữu hạn, nên ta qua giới hạn $L \to \infty$ được theo từng số hạng, với các giới hạn $y_k - s^N_k$. Khi đó cận đúng với mỗi $K$, và $K \to \infty$ là một giới hạn tăng. Theo thứ tự ngược lại, ta sẽ cần sự hội tụ trong $\ell^p$, chính là điều ta muốn chứng minh.
 :::
 
 ::: answer chk:bsp-finite-dim
-1. $a = 1$ và $b = \sqrt n$. Chặn $\lVert x \rVert_2 \le \lVert x \rVert_1$ là đẳng thức với $x = e_1$. Bất đẳng thức Cauchy-Schwarz cho $\lVert x \rVert_1 \le \sqrt n \, \lVert x \rVert_2$, với đẳng thức khi $x = (1, \dots, 1)$.
+1. $a = 1$ và $b = \sqrt n$. Cận $\lVert x \rVert_2 \le \lVert x \rVert_1$ là đẳng thức với $x = e_1$. Bất đẳng thức Cauchy-Schwarz cho $\lVert x \rVert_1 \le \sqrt n \, \lVert x \rVert_2$, với đẳng thức khi $x = (1, \dots, 1)$.
 2. $\lVert (1, 1) - t (2, 1) \rVert_1 = |1 - 2t| + |1 - t|$. Hàm này tuyến tính giữa các điểm gãy $t = \frac12$ và $t = 1$, với các giá trị $\frac12$ và $1$. Vậy khoảng cách bằng $\frac12$, đạt tại điểm $(1, \frac12)$.
 3. Chứng minh viết $c_{00}$ thành hợp của các bao tuyến tính của $e_1, \dots, e_n$. Trong $\ell^2$ các bao tuyến tính này không phủ toàn bộ không gian: $(1/k)$ không nằm trong bao nào. Vậy các vectơ đơn vị không phải là một cơ sở Hamel của $\ell^2$, và định lý Baire không cho mâu thuẫn nào.
 :::
@@ -115,7 +115,7 @@ Vậy mỗi chuỗi hội tụ tuyệt đối trong $X/M$ đều hội tụ, và
 1. Gọi $t$ là trung điểm của $[l, r]$, với $t - l = r - t = 2^{-j-1}$. Khi đó $a_{j,k} = \frac12 (f(t) - f(l)) + \frac12 (f(t) - f(r))$, nên $|a_{j,k}| \le L 2^{-j-1}$. Trên một ô $[u, v]$ có độ rộng $w = 2^{-n}$,
 $$ L_n f(x) - f(x) = \frac{(v - x)(f(u) - f(x)) + (x - u)(f(v) - f(x))}{w} , $$
 nên $|L_n f(x) - f(x)| \le 2 L (x - u)(v - x)/w \le L w / 2 = L 2^{-n-1}$.
-2. Đặt $g = L_n f - f$ trên một ô $[u, v]$, và cố định $x \in (u, v)$. Hàm $\phi(t) = g(t) - c \, (t - u)(v - t)$ với $c = g(x)/((x - u)(v - x))$ triệt tiêu tại $u$, $x$ và $v$. Áp dụng định lý Rolle hai lần, $\phi''(\xi) = -f''(\xi) + 2c = 0$ với một $\xi$ nào đó. Vậy $g(x) = \frac12 f''(\xi)(x - u)(v - x)$, và $|g(x)| \le \lVert f'' \rVert_\infty w^2/8 = \lVert f'' \rVert_\infty 4^{-n}/8$. Với $f = x^2$, $f'' = 2$ và chặn bằng $4^{-n-1}$, chính là sai số của @ex:bsp-faber-square.
+2. Đặt $g = L_n f - f$ trên một ô $[u, v]$, và cố định $x \in (u, v)$. Hàm $\phi(t) = g(t) - c \, (t - u)(v - t)$ với $c = g(x)/((x - u)(v - x))$ triệt tiêu tại $u$, $x$ và $v$. Áp dụng định lý Rolle hai lần, $\phi''(\xi) = -f''(\xi) + 2c = 0$ với một $\xi$ nào đó. Vậy $g(x) = \frac12 f''(\xi)(x - u)(v - x)$, và $|g(x)| \le \lVert f'' \rVert_\infty w^2/8 = \lVert f'' \rVert_\infty 4^{-n}/8$. Với $f = x^2$, $f'' = 2$ và cận bằng $4^{-n-1}$, chính là sai số của @ex:bsp-faber-square.
 :::
 
 ::: solution exr:bsp-l1-nearest
@@ -149,7 +149,7 @@ Với $x^2$, `Faber` cho $a_0 = 0$, $a_1 = 1$ và $a_{j,k} = -4^{-j-1}$ ở mọ
 | 10 | $3.2389 \cdot 10^{-7}$ | $3.998$ | $2.3842 \cdot 10^{-7}$ |
 | 12 | $2.0250 \cdot 10^{-8}$ | $3.9995$ | $1.4901 \cdot 10^{-8}$ |
 
-Tỉ số là sai số ở mức $n - 1$ chia cho sai số ở mức $n$. Với $x^2$ nó đúng bằng $4$, với các sai số $4^{-n-1}$. Với $e^x$ nó tăng dần tới $4$. Phần 2 của @exr:bsp-faber-rates chặn sai số bởi $e \cdot 4^{-n}/8$, và tại $n = 12$ sai số bằng chặn này tới bốn chữ số. Độ chênh lớn nhất nằm ở ô cuối cùng, nơi $e^x$ lớn nhất.
+Tỉ số là sai số ở mức $n - 1$ chia cho sai số ở mức $n$. Với $x^2$ nó đúng bằng $4$, với các sai số $4^{-n-1}$. Với $e^x$ nó tăng dần tới $4$. Phần 2 của @exr:bsp-faber-rates chặn sai số bởi $e \cdot 4^{-n}/8$, và tại $n = 12$ sai số bằng cận này tới bốn chữ số. Độ chênh lớn nhất nằm ở ô cuối cùng, nơi $e^x$ lớn nhất.
 :::
 
 ::: solution exr:bsp-lean

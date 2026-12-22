@@ -53,7 +53,7 @@ Nếu $f'' \ge 0$ trên $[a, b]$ thì $T_n(f) \ge \int_a^b f$.
 Áp dụng @lem:num-trapezoid-panel cho mỗi đoạn con rồi cộng lại. Trên mỗi đoạn con, $w \le 0$, nên $\lvert \int w f'' \rvert \le M_2 \int \lvert w \rvert = M_2 h^3/12$ theo @thm:integral-properties. $n$ đoạn con cho $n M_2 h^3/12 = (b - a) h^2 M_2/12$. Nếu $f'' \ge 0$, mỗi $\int w f''$ không vượt quá 0, nên tích phân không vượt quá $T_n(f)$.
 :::
 
-Sai số có cấp $h^2$. Với $1/x$ trên $[1, 2]$, ta có $f''(x) = 2/x^3 \le 2$, nên chặn là $h^2/6$, và $n \ge 409$ đoạn con làm chặn này nhỏ hơn $10^{-6}$.
+Sai số có cấp $h^2$. Với $1/x$ trên $[1, 2]$, ta có $f''(x) = 2/x^3 \le 2$, nên cận là $h^2/6$, và $n \ge 409$ đoạn con làm cận này nhỏ hơn $10^{-6}$.
 
 ::: algorithm alg:trapezoid (Công thức hình thang)
 1. cho $f$, một khoảng $[a, b]$ và một số đoạn con $n \ge 1$
@@ -92,7 +92,7 @@ $$ G'''(t) = -\frac{t}{3} \bigl( f'''(c + t) - f'''(c - t) \bigr) . $$
 Theo @thm:mean-value, $\lvert f'''(c + t) - f'''(c - t) \rvert \le 2t M_4$, nên $\lvert G'''(t) \rvert \le \tfrac23 t^2 M_4$. Vì $f'''$ khả vi, $G'''$ liên tục, và @thm:ftc-second cho $G''(t) = \int_0^t G'''$, nên $\lvert G''(t) \rvert \le \tfrac29 t^3 M_4$. Lấy tích phân thêm hai lần, ta được $\lvert G'(t) \rvert \le \tfrac1{18} t^4 M_4$ và $\lvert G(t) \rvert \le \tfrac1{90} t^5 M_4$. $n/2$ đoạn con kép cho nhiều nhất $\tfrac{n}{2} \cdot \tfrac{h^5}{90} M_4 = \tfrac{(b - a) h^4}{180} M_4$.
 :::
 
-Với $1/x$ trên $[1, 2]$, $f^{(4)}(x) = 24/x^5 \le 24$, và chặn là $2h^4/15$. Chỉ cần $n = 20$ là chặn đã nhỏ hơn $10^{-6}$, so với 409 đoạn con của công thức hình thang. @exr:num-simpson-sharp chứng minh rằng không thể làm hằng số $\tfrac1{180}$ nhỏ hơn.
+Với $1/x$ trên $[1, 2]$, $f^{(4)}(x) = 24/x^5 \le 24$, và cận là $2h^4/15$. Chỉ cần $n = 20$ là cận đã nhỏ hơn $10^{-6}$, so với 409 đoạn con của công thức hình thang. @exr:num-simpson-sharp chứng minh rằng không thể làm hằng số $\tfrac1{180}$ nhỏ hơn.
 
 ::: algorithm alg:simpson (Công thức Simpson)
 1. cho $f$, một khoảng $[a, b]$ và một số chẵn $n \ge 2$ đoạn con
@@ -126,11 +126,11 @@ n=32  0.6932082083  6.1e-05  0.6931472103  3.0e-08
 Các sai số giảm theo các hệ số khoảng 4 và 16 ở mỗi dòng, như @fig:num-quadrature-errors cho thấy.
 
 ::: figure fig:num-quadrature-errors {fig=n1-quadrature-errors width=0.7}
-Sai số của $T_n$ và $S_n$ cho $\int_1^2 dx/x$, theo thang lôgarit, với $n$ từ 1 đến 128. Các đường nét đứt là các chặn $h^2/6$ của @thm:trapezoidal-error và $2h^4/15$ của @thm:simpson-error. Mỗi lần nhân đôi $n$ chia sai số của công thức hình thang cho khoảng 4 và sai số của công thức Simpson cho khoảng 16.
+Sai số của $T_n$ và $S_n$ cho $\int_1^2 dx/x$, theo thang lôgarit, với $n$ từ 1 đến 128. Các đường nét đứt là các cận $h^2/6$ của @thm:trapezoidal-error và $2h^4/15$ của @thm:simpson-error. Mỗi lần nhân đôi $n$ chia sai số của công thức hình thang cho khoảng 4 và sai số của công thức Simpson cho khoảng 16.
 :::
 
-::: pitfall pit:num-smoothness (Các chặn sai số cần đạo hàm)
-Các cấp $h^2$ và $h^4$ đến từ các chặn của $f''$ và $f^{(4)}$. Với $\int_0^1 \sqrt x\,dx = \tfrac23$, các đạo hàm không bị chặn gần 0. Sai số của $T_n$ với $n = 4, 16, 64$ là $-2.3 \cdot 10^{-2}$, $-3.1 \cdot 10^{-3}$, $-4.0 \cdot 10^{-4}$, và sai số của $S_n$ giảm theo cùng cách: cấp là $h^{1.5}$ cho cả hai công thức. Một phép đổi biến như $x = s^2$ thường loại bỏ được vấn đề này.
+::: pitfall pit:num-smoothness (Các cận sai số cần đạo hàm)
+Các cấp $h^2$ và $h^4$ đến từ các cận của $f''$ và $f^{(4)}$. Với $\int_0^1 \sqrt x\,dx = \tfrac23$, các đạo hàm không bị chặn gần 0. Sai số của $T_n$ với $n = 4, 16, 64$ là $-2.3 \cdot 10^{-2}$, $-3.1 \cdot 10^{-3}$, $-4.0 \cdot 10^{-4}$, và sai số của $S_n$ giảm theo cùng cách: cấp là $h^{1.5}$ cho cả hai công thức. Một phép đổi biến như $x = s^2$ thường loại bỏ được vấn đề này.
 :::
 
 ::: check chk:num-quadrature

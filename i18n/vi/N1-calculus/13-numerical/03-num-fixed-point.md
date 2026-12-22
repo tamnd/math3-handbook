@@ -41,8 +41,8 @@ Cho $I$ là một khoảng đóng và $g : I \to I$ là một ánh xạ co với
 
 1. $g$ có đúng một điểm bất động $p$ trong $I$;
 2. với mỗi $x_0 \in I$, dãy $x_{n+1} = g(x_n)$ hội tụ về $p$;
-3. chặn tiên nghiệm $\lvert x_n - p \rvert \le \dfrac{L^n}{1 - L} \lvert x_1 - x_0 \rvert$ đúng với mọi $n$;
-4. chặn hậu nghiệm $\lvert x_n - p \rvert \le \dfrac{L}{1 - L} \lvert x_n - x_{n-1} \rvert$ đúng với mọi $n \ge 1$.
+3. cận tiên nghiệm $\lvert x_n - p \rvert \le \dfrac{L^n}{1 - L} \lvert x_1 - x_0 \rvert$ đúng với mọi $n$;
+4. cận hậu nghiệm $\lvert x_n - p \rvert \le \dfrac{L}{1 - L} \lvert x_n - x_{n-1} \rvert$ đúng với mọi $n \ge 1$.
 :::
 
 ::: proof
@@ -56,11 +56,11 @@ Với phần 4, $\lvert x_n - p \rvert = \lvert g(x_{n-1}) - g(p) \rvert \le L \
 ::: lean thm:contraction-fixed-point
 :::
 
-Chặn tiên nghiệm cho ta biết trước khi tính cần bao nhiêu bước là đủ. Chặn hậu nghiệm dùng bước cuối, nên nó là một quy tắc dừng. Với $g(x) = 1/(1 + x^2)$ trên $[\tfrac12, 1]$ xuất phát từ $x_0 = \tfrac12$, ta có $\lvert x_1 - x_0 \rvert = 0.3$, và chặn tiên nghiệm với $L = 0.65$ nhỏ hơn $10^{-6}$ khi $n \ge 32$. Chặn hậu nghiệm xuống dưới $10^{-6}$ tại $n = 31$, và sai số thực nhỏ hơn $10^{-6}$ từ $n = 27$ trở đi.
+Cận tiên nghiệm cho ta biết trước khi tính cần bao nhiêu bước là đủ. Cận hậu nghiệm dùng bước cuối, nên nó là một quy tắc dừng. Với $g(x) = 1/(1 + x^2)$ trên $[\tfrac12, 1]$ xuất phát từ $x_0 = \tfrac12$, ta có $\lvert x_1 - x_0 \rvert = 0.3$, và cận tiên nghiệm với $L = 0.65$ nhỏ hơn $10^{-6}$ khi $n \ge 32$. Cận hậu nghiệm xuống dưới $10^{-6}$ tại $n = 31$, và sai số thực nhỏ hơn $10^{-6}$ từ $n = 27$ trở đi.
 
 Hằng số $L$ có thể lấy từ định lý giá trị trung bình.
 
-::: proposition prop:num-derivative-contraction (Một chặn của đạo hàm cho một ánh xạ co)
+::: proposition prop:num-derivative-contraction (Một cận của đạo hàm cho một ánh xạ co)
 Cho $g$ liên tục trên một khoảng $I$ và khả vi tại các điểm trong của $I$, với $\lvert g'(x) \rvert \le L$ tại đó. Khi đó $\lvert g(x) - g(y) \rvert \le L \lvert x - y \rvert$ với mọi $x, y \in I$. Nếu thêm vào đó $L < 1$ và $g(I) \subseteq I$, thì $g$ là một ánh xạ co trên $I$.
 :::
 
@@ -113,11 +113,11 @@ a priori steps: 33
 Sai số thực là $1.4 \cdot 10^{-7}$.
 
 ::: pitfall pit:num-fixed-point-form (Dạng của phương trình là quan trọng)
-Một phương trình có nhiều dạng điểm bất động: với $x^3 + x - 1 = 0$, dạng $x = 1/(1 + x^2)$ dùng được còn dạng $x = 1 - x^3$ thất bại. Trước khi lặp, hãy tìm một khoảng mà $g$ biến vào chính nó và chặn $\lvert g' \rvert$ trên khoảng đó. Khi $L$ gần 1, các bước nhỏ không có nghĩa là sai số nhỏ: thừa số $L/(1 - L)$ trong chặn hậu nghiệm lớn.
+Một phương trình có nhiều dạng điểm bất động: với $x^3 + x - 1 = 0$, dạng $x = 1/(1 + x^2)$ dùng được còn dạng $x = 1 - x^3$ thất bại. Trước khi lặp, hãy tìm một khoảng mà $g$ biến vào chính nó và chặn $\lvert g' \rvert$ trên khoảng đó. Khi $L$ gần 1, các bước nhỏ không có nghĩa là sai số nhỏ: thừa số $L/(1 - L)$ trong cận hậu nghiệm lớn.
 :::
 
 ::: check chk:num-fixed-point
 1. Chứng minh rằng $g(x) = \cos x$ biến $[0, 1]$ vào chính nó và là một ánh xạ co trên đó. Đưa ra một hằng số $L$.
-2. Với một ánh xạ co có $L = 0.9$ và $\lvert x_1 - x_0 \rvert = 1$, chặn tiên nghiệm đòi hỏi bao nhiêu bước để đạt $10^{-6}$?
+2. Với một ánh xạ co có $L = 0.9$ và $\lvert x_1 - x_0 \rvert = 1$, cận tiên nghiệm đòi hỏi bao nhiêu bước để đạt $10^{-6}$?
 3. Tìm các điểm bất động của $g(x) = x^2$. Điểm nào hút phép lặp, và điểm nào đẩy nó ra xa?
 :::

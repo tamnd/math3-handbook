@@ -87,7 +87,7 @@ Các hằng số Lebesgue $L_N$ với $N = 1, \dots, 100$ (các chấm) so với
 
 ## Vì sao nhân Dirichlet thất bại
 
-Mục 2.4 chỉ ra rằng ba tính chất buộc phải có hội tụ: trung bình bằng $1$, một chặn chung cho các trung bình của $|K_N|$, và khối lượng rời khỏi mỗi tập $\delta \le |t| \le \pi$. Nhân Dirichlet chỉ có tính chất thứ nhất.
+Mục 2.4 chỉ ra rằng ba tính chất buộc phải có hội tụ: trung bình bằng $1$, một cận chung cho các trung bình của $|K_N|$, và khối lượng rời khỏi mỗi tập $\delta \le |t| \le \pi$. Nhân Dirichlet chỉ có tính chất thứ nhất.
 
 ::: check chk:fejr-dirichlet
 1. Viết $D_1(t) = 1 + 2 \cos t$ và tìm các không điểm của nó trong $[-\pi, \pi]$. So chúng với các không điểm $\frac{2\pi j}{2N + 1}$ của dạng đóng.

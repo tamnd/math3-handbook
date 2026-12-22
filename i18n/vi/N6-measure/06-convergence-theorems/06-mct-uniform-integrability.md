@@ -32,7 +32,7 @@ Vậy $(u_n)$ khả tích đều còn các gai thì không. Ba sự kiện sau c
 - Nếu $\mu(X) < \infty$ và $\sup_f \int |f|^2 = C < \infty$, thì họ khả tích đều. Trên $\{|f| > M\}$ ta có $|f| \le \frac{|f|^2}{M}$, nên $\tau(M) \le \frac{C}{M}$.
 - Nếu $\mu(X) < \infty$, một họ khả tích đều thì bị chặn theo tích phân. Chọn $M$ với $\tau(M) \le 1$. Khi đó $\int |f| \le M \mu(X) + 1$ với mọi $f$ trong họ.
 
-Các gai cho thấy một chặn trên của $\int |f|$ không cho tính khả tích đều.
+Các gai cho thấy một cận trên của $\int |f|$ không cho tính khả tích đều.
 
 ## Định lý Vitali
 

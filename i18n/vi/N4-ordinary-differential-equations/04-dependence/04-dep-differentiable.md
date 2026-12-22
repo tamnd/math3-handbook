@@ -81,7 +81,7 @@ $$ z(t) = \frac{\partial x}{\partial \omega} = -t \sin \omega t . $$
 Ta cũng có thể tìm $z$ từ @eq:dep-parameter-variational mà không cần công thức cho $x$. Lấy đạo hàm $x'' = -\omega^2 x$ theo $\omega$: $z'' = -\omega^2 z - 2\omega x$, với $z(0) = z'(0) = 0$. Với $\omega = 1$ đây là $z'' + z = -2\cos t$, một dao động tử cưỡng bức ở trạng thái cộng hưởng, và nghiệm của nó tăng như $t$ (@prop:lsys-resonance). Biên độ của $z$ tăng không bị chặn, mặc dù mọi nghiệm $\cos \omega t$ đều bị chặn. Một sai số $\Delta\omega$ của tần số cho một sai số khoảng $t\, \Delta\omega$ của pha, và sau thời gian $\pi/\Delta\omega$ hai dao động có dấu ngược nhau.
 :::
 
-Các số hạng như $t \sin \omega t$, tăng theo thời gian mặc dù chuyển động bị chặn, được gọi là số hạng thế kỷ. Chúng cho thấy rằng thay đổi cấp một theo một tham số có thể tốt trong một thời gian dài nhưng vẫn không cho một chặn với mọi thời gian.
+Các số hạng như $t \sin \omega t$, tăng theo thời gian mặc dù chuyển động bị chặn, được gọi là số hạng thế kỷ. Chúng cho thấy rằng thay đổi cấp một theo một tham số có thể tốt trong một thời gian dài nhưng vẫn không cho một cận với mọi thời gian.
 
 Đạo hàm theo thời điểm ban đầu được suy ra theo cùng cách. Nếu $\mathbf{x}(t; t_0, \boldsymbol{\xi})$ là nghiệm với $\mathbf{x}(t_0) = \boldsymbol{\xi}$ thì
 $$ \frac{\partial \mathbf{x}}{\partial t_0}(t; t_0, \boldsymbol{\xi}) = -X(t) \, \mathbf{f}(t_0, \boldsymbol{\xi}) , $$

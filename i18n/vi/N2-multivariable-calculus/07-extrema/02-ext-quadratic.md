@@ -18,9 +18,9 @@ A1 cho một số tiêu chuẩn (@thm:positive-definite-tests). Một ma trận 
 $$ \mathbf{h}^{\mathsf T} A \mathbf{h} = \lambda_1 c_1^2 + \dots + \lambda_n c_n^2 . $$ {#eq:ext-form-eigen}
 Vậy dấu của các trị riêng cho biết loại của $A$. Ma trận là xác định dương khi mọi $\lambda_i > 0$, xác định âm khi mọi $\lambda_i < 0$, và không xác định dấu khi có một $\lambda_i > 0$ và một $\lambda_j < 0$. Ma trận là nửa xác định nhưng không xác định dương, cũng không xác định âm, khi các $\lambda_i$ cùng một dấu và có một $\lambda_i = 0$. Với một ma trận xác định âm, các định thức con chính góc đổi dấu luân phiên, bắt đầu với $\det A_1 < 0$ (@pit:sym-minors-negative).
 
-## Một chặn đều
+## Một cận đều
 
-Với một biến, $f''(a) > 0$ là một số dương. Trong $\mathbb{R}^n$, ta cần một chặn đúng cho mọi hướng cùng một lúc, và tính compact cho ta chặn đó.
+Với một biến, $f''(a) > 0$ là một số dương. Trong $\mathbb{R}^n$, ta cần một cận đúng cho mọi hướng cùng một lúc, và tính compact cho ta cận đó.
 
 ::: lemma lem:ext-definite-bound (Một dạng xác định dương bị chặn dưới)
 Cho $A$ là một ma trận đối xứng xác định dương cỡ $n \times n$. Khi đó có một $m > 0$ sao cho

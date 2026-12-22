@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Với một ma trận đối xứng, trị riêng nhỏ nhất là giá trị nhỏ nhất của thương Rayleigh, theo @thm:rayleigh. Rayleigh đã dùng cùng ý tưởng đó cho các sợi dây và các tấm trong cuốn sách về âm thanh của ông. Một phỏng đoán về hình dạng của mode thấp nhất cho một chặn trên của tần số của nó, và một phỏng đoán tốt cho một chặn tốt. Mục này chứng minh nguyên lý đó cho các bài toán Sturm-Liouville và dùng nó để so sánh các bài toán với các hệ số khác nhau.
+Với một ma trận đối xứng, trị riêng nhỏ nhất là giá trị nhỏ nhất của thương Rayleigh, theo @thm:rayleigh. Rayleigh đã dùng cùng ý tưởng đó cho các sợi dây và các tấm trong cuốn sách về âm thanh của ông. Một phỏng đoán về hình dạng của mode thấp nhất cho một cận trên của tần số của nó, và một phỏng đoán tốt cho một cận tốt. Mục này chứng minh nguyên lý đó cho các bài toán Sturm-Liouville và dùng nó để so sánh các bài toán với các hệ số khác nhau.
 
 ## Thương
 
@@ -39,9 +39,9 @@ Với các điều kiện khác điều kiện Dirichlet, số hạng biên củ
 $$ \int_a^b y \, L y \, dt = \int_a^b \big( p y'^2 + q y^2 \big) \, dt + \cot\alpha \, y(a)^2 - \cot\beta \, y(b)^2 , $$
 trong đó một số hạng được bỏ đi khi $\alpha = 0$ hoặc $\beta = \pi$. Các điều kiện Neumann hoàn toàn không cho số hạng biên nào. Phần 2 của định lý được phát biểu với vế trái này, nên với các điều kiện như vậy, tử số của thương chứa hai số hạng biên.
 
-## Chặn trên từ các hàm thử
+## Cận trên từ các hàm thử
 
-Phần 1 biến mỗi hàm chấp nhận được thành một chặn trên của $\lambda_1$. Với sợi dây của @ex:strm-euler, với $\lambda_1 = 20.7923$, hình dạng $\sin \pi t$ của sợi dây đồng chất cho $R[\sin \pi t] = 21.2242$, và parabol $t (1 - t)$ cho
+Phần 1 biến mỗi hàm chấp nhận được thành một cận trên của $\lambda_1$. Với sợi dây của @ex:strm-euler, với $\lambda_1 = 20.7923$, hình dạng $\sin \pi t$ của sợi dây đồng chất cho $R[\sin \pi t] = 21.2242$, và parabol $t (1 - t)$ cho
 $$ R[t (1 - t)] = \frac{\int_0^1 (1 - 2t)^2 \, dt}{\int_0^1 t^2 (1 - t)^2 (1 + t)^{-2} \, dt} = \frac{1/3}{0.015567} = 21.4126 . $$
 Mật độ lớn hơn ở đầu bên trái, nên mode thấp nhất đạt cực đại ở bên trái điểm giữa, tại $t = 0.45$. @fig:strm-rayleigh cho thấy thương của họ hàm $y_c = t (1 - t)(1 + c t)$, một họ có thể dịch chuyển điểm cực đại của nó. Giá trị nhỏ nhất của thương là $20.976$ tại $c = -0.35$, sai khác $\lambda_1$ không quá $0.9$ phần trăm. Sai số của trị riêng nhỏ hơn nhiều so với sai số của hình dạng. Gần $\varphi_1$, thương chỉ thay đổi theo bình phương của sự thay đổi của hàm, như với một ma trận đối xứng.
 
@@ -49,16 +49,16 @@ Mật độ lớn hơn ở đầu bên trái, nên mode thấp nhất đạt c�
 Thương Rayleigh $R[y_c]$ của $y_c = t(1 - t)(1 + ct)$ cho sợi dây $-y'' = \lambda y / (1 + t)^2$ với $y(0) = y(1) = 0$, với $-0.84 \le c \le 0.66$ (nét liền), và trị riêng thứ nhất $\lambda_1 = 20.792$ (nét đứt). Mọi giá trị đều nằm trên $\lambda_1$. Giá trị nhỏ nhất $20.976$ tại $c = -0.35$ cao hơn nó chưa tới $1$ phần trăm, và $R[y_0] = 21.413$.
 :::
 
-Một chặn dưới cần một lập luận khác. Ở đây $w \le 1$, nên $R[y] \ge \int y'^2 / \int y^2 \ge \pi^2$ với mọi $y$ chấp nhận được, theo phần 1 áp dụng cho sợi dây đồng chất $-y'' = \lambda y$ trên $[0, 1]$. Vậy $9.87 \le \lambda_1 \le 20.98$. Cũng vậy, $w \ge \frac14$ cho $\lambda_1 \le 4 \pi^2$.
+Một cận dưới cần một lập luận khác. Ở đây $w \le 1$, nên $R[y] \ge \int y'^2 / \int y^2 \ge \pi^2$ với mọi $y$ chấp nhận được, theo phần 1 áp dụng cho sợi dây đồng chất $-y'' = \lambda y$ trên $[0, 1]$. Vậy $9.87 \le \lambda_1 \le 20.98$. Cũng vậy, $w \ge \frac14$ cho $\lambda_1 \le 4 \pi^2$.
 
 ## So sánh các trị riêng
 
-Các chặn của đoạn vừa rồi là một trường hợp của một quy tắc tổng quát. Nếu các hệ số của hai bài toán với các điều kiện Dirichlet trên $[a, b]$ thỏa $p \le \tilde p$, $q \le \tilde q$ và $w \ge \tilde w$, thì $R[y] \le \tilde R[y]$ với mỗi $y$ chấp nhận được, và phần 1 cho $\lambda_1 \le \tilde\lambda_1$. Vậy một sợi dây cứng hơn, một lực hồi phục mạnh hơn hay một sợi dây nhẹ hơn có âm cơ bản cao hơn. Quy tắc đúng với mọi trị riêng, theo nguyên lý min-max của Courant [@courant1920]:
+Các cận của đoạn vừa rồi là một trường hợp của một quy tắc tổng quát. Nếu các hệ số của hai bài toán với các điều kiện Dirichlet trên $[a, b]$ thỏa $p \le \tilde p$, $q \le \tilde q$ và $w \ge \tilde w$, thì $R[y] \le \tilde R[y]$ với mỗi $y$ chấp nhận được, và phần 1 cho $\lambda_1 \le \tilde\lambda_1$. Vậy một sợi dây cứng hơn, một lực hồi phục mạnh hơn hay một sợi dây nhẹ hơn có âm cơ bản cao hơn. Quy tắc đúng với mọi trị riêng, theo nguyên lý min-max của Courant [@courant1920]:
 $$ \lambda_k = \min_{E} \ \max \big\{ R[y] : y \in E , \ y \ne 0 \big\} , $$ {#eq:strm-minmax}
-trong đó $E$ chạy trên các không gian con có số chiều $k$ của không gian các hàm liên tục, thuộc lớp $C^1$ từng khúc, triệt tiêu tại $a$ và $b$. Đây là dạng cho toán tử của @exr:sym-courant-fischer, và nó không cần biết gì về các hàm riêng. Với nó, $\lambda_k \le \tilde\lambda_k$ với mọi $k$, và các chặn $k^2 \pi^2 \le \lambda_k \le 4 k^2 \pi^2$ cho sợi dây của @ex:strm-euler suy ra từ $\frac14 \le w \le 1$. N7 chứng minh @eq:strm-minmax cho các toán tử tự liên hợp có nghịch đảo compact, và N9 dùng nó cho các trị riêng của toán tử Laplace.
+trong đó $E$ chạy trên các không gian con có số chiều $k$ của không gian các hàm liên tục, thuộc lớp $C^1$ từng khúc, triệt tiêu tại $a$ và $b$. Đây là dạng cho toán tử của @exr:sym-courant-fischer, và nó không cần biết gì về các hàm riêng. Với nó, $\lambda_k \le \tilde\lambda_k$ với mọi $k$, và các cận $k^2 \pi^2 \le \lambda_k \le 4 k^2 \pi^2$ cho sợi dây của @ex:strm-euler suy ra từ $\frac14 \le w \le 1$. N7 chứng minh @eq:strm-minmax cho các toán tử tự liên hợp có nghịch đảo compact, và N9 dùng nó cho các trị riêng của toán tử Laplace.
 
 ::: check chk:strm-rayleigh
 1. Tính $R[\sin \pi t]$ cho $-y'' = \lambda y$ trên $[0, 1]$ với các điều kiện Dirichlet.
 2. Tại sao hàm lều $\min(t, 1 - t)$ là chấp nhận được, và thương Rayleigh của nó cho $-y'' = \lambda y$ bằng bao nhiêu?
-3. Một sợi dây có mật độ $1 \le w \le 2$ trên $[0, 1]$. Hãy đưa ra các chặn cho $\lambda_1$.
+3. Một sợi dây có mật độ $1 \le w \le 2$ trên $[0, 1]$. Hãy đưa ra các cận cho $\lambda_1$.
 :::

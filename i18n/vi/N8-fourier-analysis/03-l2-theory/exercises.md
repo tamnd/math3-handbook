@@ -80,7 +80,7 @@ và dùng $q_r$ thay cho $p_N$ để đưa ra một chứng minh thứ hai của
 :::
 
 ::: exercise exr:ltwo-bernstein-modulus {level=4}
-Chứng minh của @thm:ltwo-bernstein vẫn đúng khi dùng môđun liên tục $\omega_f$ (@def:mcont-modulus) thay cho chặn Hölder. Chứng minh rằng $\sum_{j \ge 0} 2^{j/2} \omega_f(2^{-j}) < \infty$ kéo theo $\sum |\hat f(n)| < \infty$. Suy ra @thm:ltwo-bernstein, và chứng minh rằng điều kiện $\omega_f(\delta) \le \delta^{1/2} |\log \delta|^{-2}$ với $\delta$ nhỏ cũng đủ.
+Chứng minh của @thm:ltwo-bernstein vẫn đúng khi dùng môđun liên tục $\omega_f$ (@def:mcont-modulus) thay cho cận Hölder. Chứng minh rằng $\sum_{j \ge 0} 2^{j/2} \omega_f(2^{-j}) < \infty$ kéo theo $\sum |\hat f(n)| < \infty$. Suy ra @thm:ltwo-bernstein, và chứng minh rằng điều kiện $\omega_f(\delta) \le \delta^{1/2} |\log \delta|^{-2}$ với $\delta$ nhỏ cũng đủ.
 :::
 
 ::: exercise exr:ltwo-herglotz-harmonic {level=4 source=herglotz1911}

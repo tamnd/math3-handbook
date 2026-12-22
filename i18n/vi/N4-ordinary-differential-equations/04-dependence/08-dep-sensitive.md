@@ -53,7 +53,7 @@ Hình mở đầu dùng điểm xuất phát $\boldsymbol{\xi} \approx (13.79, 1
 Khoảng cách $d(t)$ trong $\mathbb{R}^3$ giữa hai nghiệm Lorenz của hình mở đầu, xuất phát ở khoảng cách $10^{-8}$, trên thang lôgarit. Đường nét đứt có hệ số góc $0.88$ được khớp với phần mà $d < 10^{-2}$. Sau thời điểm $18$ khoảng cách có cỡ bằng kích thước của tập hút và ngừng tăng.
 :::
 
-Theo @eq:dep-two-starts khoảng cách có thể tăng nhiều nhất như $e^{Lt}$, với một hằng số Lipschitz $L$ trên một miền chứa tập hút. Dọc theo nghiệm đã tính, chuẩn toán tử $\lVert D\mathbf{f} \rVert$ đạt khoảng $30$, nên chặn này cho phép tăng nhiều hơn hẳn mức tăng quan sát được. Tốc độ thật đến từ phương trình biến phân. Dọc theo nghiệm, trung bình $X(t)$ kéo dãn một hướng khoảng $e^{0.88t}$ lần, trong khi $\det X(t) = e^{-41t/3}$ theo công thức Liouville.
+Theo @eq:dep-two-starts khoảng cách có thể tăng nhiều nhất như $e^{Lt}$, với một hằng số Lipschitz $L$ trên một miền chứa tập hút. Dọc theo nghiệm đã tính, chuẩn toán tử $\lVert D\mathbf{f} \rVert$ đạt khoảng $30$, nên cận này cho phép tăng nhiều hơn hẳn mức tăng quan sát được. Tốc độ thật đến từ phương trình biến phân. Dọc theo nghiệm, trung bình $X(t)$ kéo dãn một hướng khoảng $e^{0.88t}$ lần, trong khi $\det X(t) = e^{-41t/3}$ theo công thức Liouville.
 
 Hành vi trong hình có một tên gọi.
 
