@@ -1672,6 +1672,8 @@ symbols:
         meaning: the Sylvester matrix of two polynomials f and g, as S(f, g)
       - meaning: the sine integral \int_0^T \frac{\sin x}{x} \, dx
         scope: P3/06-characteristic-functions
+      - scope: N9/02-transport-characteristics
+        meaning: the part of the newborn that reaches the age a, as S(a)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
