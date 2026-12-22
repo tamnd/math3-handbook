@@ -34,13 +34,13 @@ Các chứng minh của @prop:plf-consequence-unsat và @prop:plf-semantic-deduc
 
 Đây là một số tập tiên đề. Ta viết chúng với các biến tự do, được đọc như có lượng từ với mọi đứng trước.
 
-1. Các tiên đề của một thứ tự chặt, trong ngôn ngữ $\{<\}$: tính phi phản xạ $\neg (x < x)$ và tính bắc cầu $(x < y \wedge y < z) \to x < z$. Một *thứ tự toàn phần chặt* còn có tính tam phân, $(x < y \vee x = y) \vee y < x$, và một *thứ tự trù mật* còn có $x < y \to \exists z \, (x < z \wedge z < y)$.
+1. Các tiên đề của một thứ tự ngặt, trong ngôn ngữ $\{<\}$: tính phi phản xạ $\neg (x < x)$ và tính bắc cầu $(x < y \wedge y < z) \to x < z$. Một *thứ tự toàn phần ngặt* còn có tính tam phân, $(x < y \vee x = y) \vee y < x$, và một *thứ tự trù mật* còn có $x < y \to \exists z \, (x < z \wedge z < y)$.
 2. Các tiên đề của một quan hệ tương đương, trong ngôn ngữ $\{E\}$: $E(x, x)$, $E(x, y) \to E(y, x)$ và $(E(x, y) \wedge E(y, z)) \to E(x, z)$.
 3. Các tiên đề của một nhóm, trong ngôn ngữ $\{e, \cdot\}$: $(x \cdot y) \cdot z = x \cdot (y \cdot z)$, $x \cdot e = x \wedge e \cdot x = x$, và $\exists y \, (x \cdot y = e \wedge y \cdot x = e)$.
 
-Các mô hình của tập thứ nhất đúng là các thứ tự chặt. Các mô hình của tập thứ hai đúng là các tập có một quan hệ tương đương, theo nghĩa của @def:equivalence-relation. Các mô hình của tập thứ ba đúng là các nhóm. Một định lý về các thứ tự chặt chỉ dùng các tiên đề là một hệ quả của các tiên đề. Chẳng hạn, các tiên đề của một thứ tự chặt có hệ quả $x < y \to \neg (y < x)$: nếu $a < b$ và $b < a$ trong một mô hình, thì $a < a$ theo tính bắc cầu, điều mà tính phi phản xạ cấm.
+Các mô hình của tập thứ nhất đúng là các thứ tự ngặt. Các mô hình của tập thứ hai đúng là các tập có một quan hệ tương đương, theo nghĩa của @def:equivalence-relation. Các mô hình của tập thứ ba đúng là các nhóm. Một định lý về các thứ tự ngặt chỉ dùng các tiên đề là một hệ quả của các tiên đề. Chẳng hạn, các tiên đề của một thứ tự ngặt có hệ quả $x < y \to \neg (y < x)$: nếu $a < b$ và $b < a$ trong một mô hình, thì $a < a$ theo tính bắc cầu, điều mà tính phi phản xạ cấm.
 
-Các tiên đề của một thứ tự chặt không có tính tam phân làm hệ quả. Một phản mô hình là miền $\{0, 1\}$ với quan hệ rỗng: nó phi phản xạ và bắc cầu, và $0$ và $1$ không so sánh được. Đây là cách tổng quát để chỉ ra rằng một tiên đề không suy ra từ các tiên đề khác: cho một mô hình của các tiên đề khác mà trong đó nó sai.
+Các tiên đề của một thứ tự ngặt không có tính tam phân làm hệ quả. Một phản mô hình là miền $\{0, 1\}$ với quan hệ rỗng: nó phi phản xạ và bắc cầu, và $0$ và $1$ không so sánh được. Đây là cách tổng quát để chỉ ra rằng một tiên đề không suy ra từ các tiên đề khác: cho một mô hình của các tiên đề khác mà trong đó nó sai.
 
 ## Công thức hằng đúng logic
 
@@ -97,7 +97,7 @@ Theo mệnh đề 7 của @def:fol-satisfaction, áp dụng $n$ lần, $\mathfra
 
 Vậy “miền có đúng $n$ phần tử” và “miền là vô hạn” nói được trong logic bậc nhất, điều thứ nhất bằng một câu và điều thứ hai bằng một tập vô hạn các câu. Chương 8 chỉ ra rằng “miền là hữu hạn” không nói được bằng tập câu nào.
 
-Các câu có một ký hiệu quan hệ cắt ra các lớp mịn hơn. Trên miền $\{0, 1, \dots, n - 1\}$, các mô hình của các tiên đề của một thứ tự toàn phần chặt là $n!$ thứ tự toàn phần chặt, mỗi thứ tự ứng với một danh sách các phần tử từ nhỏ nhất tới lớn nhất. Hàm `CountModels` của examples/F2/fol chạy @alg:fol-eval trên mỗi quan hệ trên $n$ phần tử, và đếm được $1$, $2$, $6$, $24$ và $120$ mô hình với $n = 1, \dots, 5$. Với $n = 5$ nó bỏ qua các quan hệ có một cặp $(a, a)$, vì chúng vi phạm tính phi phản xạ. @exr:fol-count-models đếm các mô hình của các tiên đề khác theo cùng cách.
+Các câu có một ký hiệu quan hệ cắt ra các lớp mịn hơn. Trên miền $\{0, 1, \dots, n - 1\}$, các mô hình của các tiên đề của một thứ tự toàn phần ngặt là $n!$ thứ tự toàn phần ngặt, mỗi thứ tự ứng với một danh sách các phần tử từ nhỏ nhất tới lớn nhất. Hàm `CountModels` của examples/F2/fol chạy @alg:fol-eval trên mỗi quan hệ trên $n$ phần tử, và đếm được $1$, $2$, $6$, $24$ và $120$ mô hình với $n = 1, \dots, 5$. Với $n = 5$ nó bỏ qua các quan hệ có một cặp $(a, a)$, vì chúng vi phạm tính phi phản xạ. @exr:fol-count-models đếm các mô hình của các tiên đề khác theo cùng cách.
 
 ::: check chk:fol-models
 1. Hãy cho một phản mô hình cho $\forall x \, \exists y \, R(x, y) \to \exists y \, \forall x \, R(x, y)$.

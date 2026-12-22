@@ -84,7 +84,7 @@ Phép chia đặt tính so sánh và trừ $R_k$ đã dịch một lần cho m�
 :::
 
 ::: solution exr:pnp-two-way-tableau
-Ta dùng các ô $-T, \dots, T$, và quy tắc cục bộ không có trường hợp đặc biệt ở ô $0$. Trong @eq:pnp-tableau-count, ta thay $(T + 1)^2$ ô của (a) bằng $(T + 1)(2T + 1)$, $T + 1$ mệnh đề (b) bằng $2T + 1$, và $T - 1$ ô bên trong của (c) bằng $2T - 1$. Số mệnh đề vẫn là $O(T^2)$.
+Ta dùng các ô $-T, \dots, T$, và quy tắc cục bộ không có trường hợp đặc biệt ở ô $0$. Trong @eq:pnp-tableau-count, ta thay $(T + 1)^2$ ô của (a) bằng $(T + 1)(2T + 1)$, $T + 1$ mệnh đề tuyển (b) bằng $2T + 1$, và $T - 1$ ô bên trong của (c) bằng $2T - 1$. Số mệnh đề tuyển vẫn là $O(T^2)$.
 :::
 
 ::: solution exr:pnp-conp
@@ -105,7 +105,7 @@ Ta liệt kê các máy có lời sấm $M_1, M_2, \dots$ với đồng hồ $n^
 
 ::: solution exr:pnp-compute
 1. $8$, đó là các từ có số lẻ chữ số $1$.
-2. $8449$, $12\,147$, $16\,519$, $21\,565$, $27\,285$ và $33\,679$, đúng như @eq:pnp-tableau-count cho. Vì $337 (T + 1)^2 - N = 683 T + 268$, tỉ số tiến tới $337 = 67 + 270$, tức là số mệnh đề (a) của một ô và (c) của một ô bên trong.
+2. $8449$, $12\,147$, $16\,519$, $21\,565$, $27\,285$ và $33\,679$, đúng như @eq:pnp-tableau-count cho. Vì $337 (T + 1)^2 - N = 683 T + 268$, tỉ số tiến tới $337 = 67 + 270$, tức là số mệnh đề tuyển (a) của một ô và (c) của một ô bên trong.
 :::
 
 ::: solution exr:pnp-lean

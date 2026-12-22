@@ -53,7 +53,7 @@ example : Real.log 3 ≤ 2 := by
 ::: answer chk:srch-worked
 1. Phép hợp nhất không làm đại số. Trong `Real.log ?y < ?y - 1` vế trái cho `?y := 1 + x`, và khi đó vế phải là hạng thức `1 + x - 1`, không phải hạng thức `x`. Trong mục tiêu thứ hai vế phải là `1 + x - 1` đúng như được viết, nên hai hạng thức giống nhau.
 2. Nó dùng giả thiết `h3 : Real.log (1 + x) < 1 + x - 1`. Nó coi `Real.log (1 + x)` là một ẩn, và $1 + x - 1 = x$ là số học tuyến tính.
-3. Nó phát biểu $\ln(1 + x) \le x$, với `≤` chứ không phải `<`. Mục tiêu cần bất đẳng thức chặt. Hơn nữa, phiên bản cố định không có nó.
+3. Nó phát biểu $\ln(1 + x) \le x$, với `≤` chứ không phải `<`. Mục tiêu cần bất đẳng thức ngặt. Hơn nữa, phiên bản cố định không có nó.
 :::
 
 ## Bài tập
@@ -106,7 +106,7 @@ Real.exp_le_exp {x y : ℝ} : Real.exp x ≤ Real.exp y ↔ x ≤ y
 Real.exp_lt_exp {x y : ℝ} : Real.exp x < Real.exp y ↔ x < y
 ```
 
-Trong (a) dạng chặt thêm `lt` và giữ giả thiết ngoài tên. Trong (c) và (d) `↔` mang tên của vế trái của nó.
+Trong (a) dạng ngặt thêm `lt` và giữ giả thiết ngoài tên. Trong (c) và (d) `↔` mang tên của vế trái của nó.
 :::
 
 ::: solution exr:srch-rw-choose
@@ -271,7 +271,7 @@ Lần tìm kiếm thứ nhất dựng cây của bước 1 từ mọi khai báo 
 :::
 
 ::: solution exr:srch-generalize
-Việc tìm kiếm trên $\mathbb{R}$ in ra `two_mul_le_add_sq a b`. Chứng minh chỉ cần $(a - b)^2 \ge 0$ và các luật của vành, nên nó dùng được trong một vành giao hoán có thứ tự chặt.
+Việc tìm kiếm trên $\mathbb{R}$ in ra `two_mul_le_add_sq a b`. Chứng minh chỉ cần $(a - b)^2 \ge 0$ và các luật của vành, nên nó dùng được trong một vành giao hoán có thứ tự ngặt.
 
 ```lean
 theorem F4.two_mul_le_add_sq {α : Type*} [CommRing α] [LinearOrder α]

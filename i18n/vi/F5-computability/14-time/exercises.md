@@ -31,7 +31,7 @@ Hãy chứng minh rằng NP đóng với phép hợp và phép giao, và rằng 
 :::
 
 ::: exercise exr:pnp-two-step {level=2}
-Hãy đếm các mệnh đề của bảng của Parity với $u = 1$, $m = 0$ và $T = 2$ theo @eq:pnp-tableau-count. Công thức đó có thỏa được không?
+Hãy đếm các mệnh đề tuyển của bảng của Parity với $u = 1$, $m = 0$ và $T = 2$ theo @eq:pnp-tableau-count. Công thức đó có thỏa được không?
 :::
 
 ::: exercise exr:pnp-unit-add {level=2}
@@ -51,7 +51,7 @@ Hãy thêm lệnh $\mathrm{div}(i, j, k)$, lệnh này đặt $R_i = \lfloor R_j
 :::
 
 ::: exercise exr:pnp-two-way-tableau {level=3}
-Hãy viết trực tiếp bảng bị chặn cho một máy có băng hai chiều, với các ô $-T, \dots, T$. Bảng đó có bao nhiêu mệnh đề?
+Hãy viết trực tiếp bảng bị chặn cho một máy có băng hai chiều, với các ô $-T, \dots, T$. Bảng đó có bao nhiêu mệnh đề tuyển?
 :::
 
 ::: exercise exr:pnp-conp {level=3}
@@ -74,7 +74,7 @@ Hãy thực hiện chi tiết cách dựng $B$ trong @sec:pnp-relativize. Hãy n
 Hãy dùng gói Go `examples/F5/time`.
 
 1. Hãy dựng bảng của Parity cho mỗi từ có độ dài $4$ với $T = 5$, rồi giải nó. Có bao nhiêu bảng thỏa được?
-2. Hãy in số mệnh đề của Parity với $m = 4$ ô tự do cho $T = 5, \dots, 10$, và so sánh với @eq:pnp-tableau-count. Tỉ số $N / (T + 1)^2$ tiến tới đâu?
+2. Hãy in số mệnh đề tuyển của Parity với $m = 4$ ô tự do cho $T = 5, \dots, 10$, và so sánh với @eq:pnp-tableau-count. Tỉ số $N / (T + 1)^2$ tiến tới đâu?
 :::
 
 ::: exercise exr:pnp-lean {level=2 lean=true}

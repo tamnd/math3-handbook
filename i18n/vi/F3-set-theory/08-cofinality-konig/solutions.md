@@ -65,7 +65,7 @@ Chỉ có $\{\omega + n^2 : n < \omega\}$ và $(\omega + \omega) \setminus \omeg
 :::
 
 ::: solution exr:cof-cof-cof
-Đặt $\theta = \operatorname{cf} \alpha$ và $\eta = \operatorname{cf} \theta$, và cho $f : \theta \to \alpha$ và $g : \eta \to \theta$ là các ánh xạ tăng chặt và đồng cuối. Ánh xạ $f \circ g : \eta \to \alpha$ tăng chặt. Nó đồng cuối: với $\beta < \alpha$, có $\xi < \theta$ với $f(\xi) \ge \beta$, và có $\zeta < \eta$ với $g(\zeta) \ge \xi$, nên $f(g(\zeta)) \ge f(\xi) \ge \beta$. Vậy $\theta \le \eta$. Ngoài ra $\eta \le \theta$, vì $\operatorname{cf} \theta \le \theta$. Vậy $\eta = \theta$.
+Đặt $\theta = \operatorname{cf} \alpha$ và $\eta = \operatorname{cf} \theta$, và cho $f : \theta \to \alpha$ và $g : \eta \to \theta$ là các ánh xạ tăng ngặt và đồng cuối. Ánh xạ $f \circ g : \eta \to \alpha$ tăng ngặt. Nó đồng cuối: với $\beta < \alpha$, có $\xi < \theta$ với $f(\xi) \ge \beta$, và có $\zeta < \eta$ với $g(\zeta) \ge \xi$, nên $f(g(\zeta)) \ge f(\xi) \ge \beta$. Vậy $\theta \le \eta$. Ngoài ra $\eta \le \theta$, vì $\operatorname{cf} \theta \le \theta$. Vậy $\eta = \theta$.
 :::
 
 ::: solution exr:cof-aleph-indices

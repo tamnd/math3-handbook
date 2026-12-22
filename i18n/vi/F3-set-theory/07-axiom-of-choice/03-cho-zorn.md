@@ -28,9 +28,9 @@ Giả sử tiên đề chọn. Cho $(P, \le)$ là một tập sắp thứ tự b
 Ta gọi mệnh đề này là **bổ đề Zorn**. A2, Chương 1 đã dùng nó như một tiên đề. Xích rỗng cũng có một cận trên, nên giả thiết làm cho $P$ khác rỗng.
 
 ::: proof
-Giả sử $P$ không có phần tử tối đại. Cho $C$ là một xích, và cho $u$ là một cận trên của $C$. Vì $u$ không tối đại, có $v$ với $u < v$, và $v$ là một cận trên chặt của $C$: $c < v$ với mỗi $c \in C$. Vậy tập $U(C)$ các cận trên chặt của $C$ khác rỗng với mỗi xích $C$.
+Giả sử $P$ không có phần tử tối đại. Cho $C$ là một xích, và cho $u$ là một cận trên của $C$. Vì $u$ không tối đại, có $v$ với $u < v$, và $v$ là một cận trên ngặt của $C$: $c < v$ với mỗi $c \in C$. Vậy tập $U(C)$ các cận trên ngặt của $C$ khác rỗng với mỗi xích $C$.
 
-Cho $g$ là một hàm chọn cho các tập con khác rỗng của $P$. Bằng đệ quy siêu hạn, đặt $x_\alpha = g(U(\{x_\beta : \beta < \alpha\}))$, chừng nào $\{x_\beta : \beta < \alpha\}$ còn là một xích. Bằng quy nạp theo $\alpha$, nó luôn là một xích: mỗi $x_\alpha$ là một cận trên chặt của các phần tử đứng trước, nên $x_\beta < x_\gamma$ với $\beta < \gamma$. Vậy phép đệ quy không bao giờ dừng, và $\alpha \mapsto x_\alpha$ là đơn ánh. Thu hẹp của nó lên số Hartogs $h(P)$ là một đơn ánh từ $h(P)$ vào $P$, điều này mâu thuẫn với @thm:crd-hartogs.
+Cho $g$ là một hàm chọn cho các tập con khác rỗng của $P$. Bằng đệ quy siêu hạn, đặt $x_\alpha = g(U(\{x_\beta : \beta < \alpha\}))$, chừng nào $\{x_\beta : \beta < \alpha\}$ còn là một xích. Bằng quy nạp theo $\alpha$, nó luôn là một xích: mỗi $x_\alpha$ là một cận trên ngặt của các phần tử đứng trước, nên $x_\beta < x_\gamma$ với $\beta < \gamma$. Vậy phép đệ quy không bao giờ dừng, và $\alpha \mapsto x_\alpha$ là đơn ánh. Thu hẹp của nó lên số Hartogs $h(P)$ là một đơn ánh từ $h(P)$ vào $P$, điều này mâu thuẫn với @thm:crd-hartogs.
 :::
 
 ::: lean thm:cho-zorn
@@ -39,7 +39,7 @@ Cho $g$ là một hàm chọn cho các tập con khác rỗng của $P$. Bằng 
 @fig:cho-zorn-proof cho thấy quá trình leo lên của chứng minh. Đó là chứng minh của @thm:cho-well-ordering trong một bộ áo khác: một hàm chọn thực hiện mọi lần chọn, phép đệ quy đi theo chúng, và định lý Hartogs làm cho việc leo lên phải dừng.
 
 ::: figure fig:cho-zorn-proof {fig=f3-cho-zorn-proof width=0.75}
-Quá trình leo lên trong chứng minh của @thm:cho-zorn. Mỗi $x_\alpha$ là một cận trên chặt của các điểm đứng trước nó. Tại $\omega$, các điểm $x_n$ tạo thành một xích, và $x_\omega$ nằm trên tất cả chúng. Nếu $P$ không có phần tử tối đại, việc leo lên sẽ đi qua mọi số thứ tự nhỏ hơn $h(P)$.
+Quá trình leo lên trong chứng minh của @thm:cho-zorn. Mỗi $x_\alpha$ là một cận trên ngặt của các điểm đứng trước nó. Tại $\omega$, các điểm $x_n$ tạo thành một xích, và $x_\omega$ nằm trên tất cả chúng. Nếu $P$ không có phần tử tối đại, việc leo lên sẽ đi qua mọi số thứ tự nhỏ hơn $h(P)$.
 :::
 
 Để dùng bổ đề Zorn, bạn kiểm tra rằng mỗi xích có một cận trên. Với một họ tập được sắp theo quan hệ bao hàm, hợp của xích là ứng viên thường dùng. Sau đó bạn chỉ ra rằng một phần tử tối đại chính là đối tượng bạn muốn. Với một poset hữu hạn thì không cần tiên đề chọn: thuật toán tiếp theo đọc các điểm theo một thứ tự, và giữ lại mỗi điểm so sánh được với mọi điểm đã giữ.

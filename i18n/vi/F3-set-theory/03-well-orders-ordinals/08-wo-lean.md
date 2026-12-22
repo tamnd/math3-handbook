@@ -12,7 +12,7 @@ Mathlib làm việc với các kiểu ở chỗ chương này làm việc với 
 
 ## Thứ tự tốt
 
-Lớp `IsWellOrder α r` nói rằng `r` là một thứ tự tuyến tính chặt trên `α` và bị chặn dưới tốt. Một quan hệ là bị chặn dưới tốt khi mỗi tập khác rỗng có một phần tử mà không có gì nằm dưới nó. Với một thứ tự tuyến tính, đây là một phần tử nhỏ nhất, nên lớp này nói đúng điều mà @def:wo-well-order nói.
+Lớp `IsWellOrder α r` nói rằng `r` là một thứ tự tuyến tính ngặt trên `α` và bị chặn dưới tốt. Một quan hệ là bị chặn dưới tốt khi mỗi tập khác rỗng có một phần tử mà không có gì nằm dưới nó. Với một thứ tự tuyến tính, đây là một phần tử nhỏ nhất, nên lớp này nói đúng điều mà @def:wo-well-order nói.
 
 ```lean
 example : IsWellOrder ℕ (· < ·) := inferInstance

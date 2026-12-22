@@ -65,7 +65,7 @@ Hãy quyết định mỗi câu của ngôn ngữ $\{0, 1, +, \cdot\}$ trong $\m
 Hãy viết một câu cho mỗi tính chất.
 
 1. Trong ngôn ngữ rỗng: miền có đúng ba phần tử.
-2. Trong ngôn ngữ $\{<\}$: $<$ là một thứ tự toàn phần chặt có phần tử nhỏ nhất và không có phần tử lớn nhất.
+2. Trong ngôn ngữ $\{<\}$: $<$ là một thứ tự toàn phần ngặt có phần tử nhỏ nhất và không có phần tử lớn nhất.
 3. Trong ngôn ngữ $\{0, 1, +, \cdot\}$: mỗi phần tử có một căn bậc hai; và mỗi phần tử khác $0$ có đúng hai căn bậc hai.
 4. Trong ngôn ngữ $\{E\}$: có một đỉnh có đúng một cạnh đi ra.
 5. Trong ngôn ngữ $\{c, f, R\}$: $f$ là một song ánh.
@@ -152,7 +152,7 @@ Một câu *phổ dụng* là một câu $\forall x_1 \cdots \forall x_n \, \the
 
 1. Hãy chứng minh: nếu $\mathfrak{A} \subseteq \mathfrak{B}$ và một câu phổ dụng đúng trong $\mathfrak{B}$, thì nó đúng trong $\mathfrak{A}$.
 2. Hãy chứng minh: nếu $\mathfrak{A} \subseteq \mathfrak{B}$ và một câu tồn tại đúng trong $\mathfrak{A}$, thì nó đúng trong $\mathfrak{B}$.
-3. Hãy kết luận rằng mỗi tập con khác rỗng của một thứ tự toàn phần chặt, cùng với thứ tự được cắt xuống tập đó, là một thứ tự toàn phần chặt.
+3. Hãy kết luận rằng mỗi tập con khác rỗng của một thứ tự toàn phần ngặt, cùng với thứ tự được cắt xuống tập đó, là một thứ tự toàn phần ngặt.
 4. Hãy chỉ ra rằng câu trù mật $\delta$ không tương đương logic với bất kỳ câu phổ dụng nào.
 :::
 

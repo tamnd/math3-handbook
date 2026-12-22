@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:fol-structures
 1. $f^{\mathfrak{A}}(f^{\mathfrak{A}}(0)) = f^{\mathfrak{A}}(1) = 2$. Các cặp $(1, 2)$ và $(2, 2)$ thuộc $R^{\mathfrak{A}}$, nên $b = 1$ và $b = 2$.
-2. Một cấu trúc là một quan hệ trên $\{0, 1, 2\}$, nên có $2^9 = 512$ cấu trúc. Trong đó có $3! = 6$ thứ tự toàn phần chặt, mỗi thứ tự ứng với một cách sắp ba phần tử.
+2. Một cấu trúc là một quan hệ trên $\{0, 1, 2\}$, nên có $2^9 = 512$ cấu trúc. Trong đó có $3! = 6$ thứ tự toàn phần ngặt, mỗi thứ tự ứng với một cách sắp ba phần tử.
 3. Không: miền của một cấu trúc không rỗng, và $c$ cần một phần tử. Với một phần tử $0$, các lựa chọn là $c = 0$, $f(0) = 0$, và $R = \varnothing$ hoặc $R = \{(0, 0)\}$: hai cấu trúc.
 :::
 
@@ -168,7 +168,7 @@ Với $n = 4$ chương trình kiểm tra $2^{16} = 65\,536$ quan hệ, mỗi qua
 ::: solution exr:fol-universal-substructure
 1. Cho $\sigma = \forall x_1 \cdots \forall x_n \, \theta$ đúng trong $\mathfrak{B}$, và cho $s$ là một phép gán cho $\mathfrak{A}$. Khi đó $s$ là một phép gán cho $\mathfrak{B}$, nên $\mathfrak{B} \models \theta[s]$, và $\mathfrak{A} \models \theta[s]$ theo @prop:fol-substructure-qf. Vì $s$ tùy ý, $\mathfrak{A} \models \sigma$.
 2. Các nhân chứng $a_1, \dots, a_n \in A$ cho $\theta$ trong $\mathfrak{A}$ là các phần tử của $B$, và $\theta$ đúng với chúng trong $\mathfrak{B}$ theo @prop:fol-substructure-qf.
-3. Ba tiên đề của một thứ tự toàn phần chặt đều phổ dụng. Một tập con khác rỗng cùng với thứ tự được cắt xuống nó là một cấu trúc con, theo @def:fol-substructure, nên phần 1 áp dụng được.
+3. Ba tiên đề của một thứ tự toàn phần ngặt đều phổ dụng. Một tập con khác rỗng cùng với thứ tự được cắt xuống nó là một cấu trúc con, theo @def:fol-substructure, nên phần 1 áp dụng được.
 4. Giả sử $\delta$ tương đương với một câu phổ dụng $\sigma$. Khi đó $(\mathbb{Q}, <) \models \sigma$, nên $(\mathbb{Z}, <) \models \sigma$ theo phần 1, nên $(\mathbb{Z}, <) \models \delta$. Điều này sai.
 :::
 

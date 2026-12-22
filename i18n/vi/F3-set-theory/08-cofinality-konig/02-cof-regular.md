@@ -55,7 +55,7 @@ Với mỗi số thứ tự giới hạn $\alpha$, $\operatorname{cf} \aleph_\al
 :::
 
 ::: proof
-Với $\alpha$ giới hạn, số thứ tự đầu $\omega_\alpha$ là cận trên nhỏ nhất của các $\omega_\xi$ với $\xi < \alpha$. Cho $X$ là một tập con đồng cuối của $\alpha$ có kiểu $\operatorname{cf} \alpha$. Ánh xạ $\xi \mapsto \omega_\xi$ tăng chặt, nên $\{\omega_\xi : \xi \in X\}$ có cùng kiểu, và nó đồng cuối trong $\omega_\alpha$. Vậy $\operatorname{cf} \omega_\alpha \le \operatorname{cf} \alpha$.
+Với $\alpha$ giới hạn, số thứ tự đầu $\omega_\alpha$ là cận trên nhỏ nhất của các $\omega_\xi$ với $\xi < \alpha$. Cho $X$ là một tập con đồng cuối của $\alpha$ có kiểu $\operatorname{cf} \alpha$. Ánh xạ $\xi \mapsto \omega_\xi$ tăng ngặt, nên $\{\omega_\xi : \xi \in X\}$ có cùng kiểu, và nó đồng cuối trong $\omega_\alpha$. Vậy $\operatorname{cf} \omega_\alpha \le \operatorname{cf} \alpha$.
 
 Với chiều ngược lại, cho $Y$ là một tập con đồng cuối của $\omega_\alpha$ có kiểu $\operatorname{cf} \omega_\alpha$. Với $y \in Y$, gọi $h(y)$ là $\xi$ nhỏ nhất với $y < \omega_\xi$, số này nhỏ hơn $\alpha$. Cho $\xi < \alpha$. Có một $y \in Y$ với $y \ge \omega_\xi$, và khi đó $h(y) > \xi$. Vậy $h$ đồng cuối trong $\alpha$, và @lem:cof-any-map cho $\operatorname{cf} \alpha \le \operatorname{cf} \omega_\alpha$.
 :::

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ta xét trước khái niệm giống nhau theo nghĩa chặt. Đó là khái niệm đẳng cấu của Chương 1, áp dụng trong $\mathsf{Cat}$.
+Ta xét trước khái niệm giống nhau theo nghĩa ngặt. Đó là khái niệm đẳng cấu của Chương 1, áp dụng trong $\mathsf{Cat}$.
 
 ## Định nghĩa
 

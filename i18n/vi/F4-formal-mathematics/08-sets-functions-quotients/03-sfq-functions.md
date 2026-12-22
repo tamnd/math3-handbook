@@ -27,7 +27,7 @@ def Function.Bijective.{u₁, u₂} : {α : Sort u₁} → {β : Sort u₂} → 
 fun {α} {β} f => Function.Injective f ∧ Function.Surjective f
 ```
 
-Chúng là @def:injective, @def:surjective và @def:bijective của F1. Cặp ngoặc `⦃a₁ a₂⦄` biến hai đối số thành đối số ẩn chặt: Lean chỉ điền chúng khi chứng minh của phương trình `f a₁ = f a₂` theo sau. Vậy với `hf : Function.Injective f` và `h : f x = f y`, hạng thức `hf h` chứng minh `x = y`.
+Chúng là @def:injective, @def:surjective và @def:bijective của F1. Cặp ngoặc `⦃a₁ a₂⦄` biến hai đối số thành đối số ẩn ngặt: Lean chỉ điền chúng khi chứng minh của phương trình `f a₁ = f a₂` theo sau. Vậy với `hf : Function.Injective f` và `h : f x = f y`, hạng thức `hf h` chứng minh `x = y`.
 
 Đây là @prop:comp-injective của F1, rằng hợp của các đơn ánh là đơn ánh:
 

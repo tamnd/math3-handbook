@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:mlib-namespaces
 1. Nó có nghĩa là `F4.double`. Bên ngoài không gian tên bạn viết `F4.double`, hoặc `double` sau `open F4`.
 2. `Function.Injective.comp hf hg`, vì kiểu của `hf` có đầu là `Function.Injective`. Định lý nói rằng `f ∘ g` là đơn ánh khi `f` và `g` là đơn ánh.
-3. Kiểu của `h` là `LT.lt a b`, nên Lean tìm `LT.lt.trans`, một bí danh của `lt_trans`. Người viết chỉ cần biết rằng `h` là một bất đẳng thức chặt.
+3. Kiểu của `h` là `LT.lt a b`, nên Lean tìm `LT.lt.trans`, một bí danh của `lt_trans`. Người viết chỉ cần biết rằng `h` là một bất đẳng thức ngặt.
 :::
 
 ::: answer chk:mlib-naming

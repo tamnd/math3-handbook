@@ -77,7 +77,7 @@ Vì các phép kết hợp là ma trận đơn vị, hàm `Hexagons` kiểm tra 
 
 ## Bện
 
-Một phép bện không nhất thiết là một phép đối xứng. Trên $n$ sợi, nhóm bện $B_n$ có các phần tử sinh $s_1, \dots, s_{n - 1}$, trong đó $s_i$ cho sợi $i$ bắt chéo lên trên sợi $i + 1$, và các quan hệ $s_i s_{i + 1} s_i = s_{i + 1} s_i s_{i + 1}$ và $s_i s_j = s_j s_i$ với $|i - j| \ge 2$. Các bện tạo thành một phạm trù monoidal bện chặt với các số tự nhiên làm vật, nhóm $B_n$ làm các cấu xạ $n \to n$, và không có cấu xạ nào giữa các số khác nhau. Tích đặt hai bện cạnh nhau, và $\sigma_{1, 1} = s_1$. Ở đây $s_1 \circ s_1$ không phải là cấu xạ đồng nhất, vì $B_2$ là nhóm cyclic vô hạn. Trong một phạm trù monoidal bện bất kỳ, $B_n$ tác động lên $A \otimes \cdots \otimes A$ với $n$ nhân tử, và trong một phạm trù monoidal đối xứng, tác động này phân tích qua nhóm đối xứng $S_n$.
+Một phép bện không nhất thiết là một phép đối xứng. Trên $n$ sợi, nhóm bện $B_n$ có các phần tử sinh $s_1, \dots, s_{n - 1}$, trong đó $s_i$ cho sợi $i$ bắt chéo lên trên sợi $i + 1$, và các quan hệ $s_i s_{i + 1} s_i = s_{i + 1} s_i s_{i + 1}$ và $s_i s_j = s_j s_i$ với $|i - j| \ge 2$. Các bện tạo thành một phạm trù monoidal bện ngặt với các số tự nhiên làm vật, nhóm $B_n$ làm các cấu xạ $n \to n$, và không có cấu xạ nào giữa các số khác nhau. Tích đặt hai bện cạnh nhau, và $\sigma_{1, 1} = s_1$. Ở đây $s_1 \circ s_1$ không phải là cấu xạ đồng nhất, vì $B_2$ là nhóm cyclic vô hạn. Trong một phạm trù monoidal bện bất kỳ, $B_n$ tác động lên $A \otimes \cdots \otimes A$ với $n$ nhân tử, và trong một phạm trù monoidal đối xứng, tác động này phân tích qua nhóm đối xứng $S_n$.
 
 ::: check chk:mcc-braided
 1. Kiểm tra lục giác thứ nhất trong $(\mathsf{Set}, \times, 1)$ trên phần tử $((a, b), c)$.

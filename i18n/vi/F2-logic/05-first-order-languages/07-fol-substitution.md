@@ -25,7 +25,7 @@ Vậy $\varphi[t/x]$ thay đúng các xuất hiện tự do của $x$: mệnh đ
 Chẳng hạn, cho $\varphi$ là $\exists y \, (x < y)$, công thức nói trong một thứ tự rằng $x$ không phải là phần tử lớn nhất. Khi đó $\varphi[S(z)/x]$ là $\exists y \, (S(z) < y)$, và nó nói rằng $S(z)$ không phải là phần tử lớn nhất, như ta mong đợi. Nhưng $\varphi[y/x]$ là $\exists y \, (y < y)$, và nó nói một điều khác: rằng có một phần tử nằm dưới chính nó. Chữ $y$ mới đã bị lượng từ $\exists y$ *bắt*. @fig:fol-capture cho thấy hai trường hợp.
 
 ::: figure fig:fol-capture {fig=f2-fol-capture width=0.95}
-Sự bắt biến. Bên trái: trong $\exists y \, (x < y)$ chữ $x$ tự do được thay bởi hạng thức $y$, và chữ $y$ mới rơi vào dưới lượng từ $\exists y$, lượng từ ràng buộc nó; kết quả $\exists y \, (y < y)$ sai trong mỗi thứ tự chặt. Bên phải: trước hết đổi tên chữ $y$ ràng buộc thành một biến mới $z$, rồi mới thay; kết quả $\exists z \, (y < z)$ nói rằng $y$ không phải là phần tử lớn nhất, đúng như ý muốn.
+Sự bắt biến. Bên trái: trong $\exists y \, (x < y)$ chữ $x$ tự do được thay bởi hạng thức $y$, và chữ $y$ mới rơi vào dưới lượng từ $\exists y$, lượng từ ràng buộc nó; kết quả $\exists y \, (y < y)$ sai trong mỗi thứ tự ngặt. Bên phải: trước hết đổi tên chữ $y$ ràng buộc thành một biến mới $z$, rồi mới thay; kết quả $\exists z \, (y < z)$ nói rằng $y$ không phải là phần tử lớn nhất, đúng như ý muốn.
 :::
 
 ## Hạng thức thế được

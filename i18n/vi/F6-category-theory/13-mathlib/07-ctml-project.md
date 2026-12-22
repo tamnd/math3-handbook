@@ -70,7 +70,7 @@ Bổ đề `Fin.le_iff_val_le_val` biến `i ≤ j` trong `Fin n` thành cùng b
 Đơn vị của `adjDH` tại $i$ là cấu xạ $i \to \lfloor 2i/2 \rfloor = i$, và đối đơn vị tại $j$ là cấu xạ $2 \lfloor j/2 \rfloor \to j$. Đơn vị là một cấu xạ đồng nhất, và đối đơn vị là cấu xạ đồng nhất khi và chỉ khi $j$ chẵn. @fig:ctml-project vẽ hai hàm tử.
 
 ::: figure fig:ctml-project {fig=f6-ctml-project width=0.95}
-Dự án của mục này. Trái: các tập sắp thứ tự bộ phận `Fin 4` và `Fin 8` như hai xích, với `dbl` gửi $i$ tới $2i$ và `half` gửi $j$ tới $\lfloor j/2 \rfloor$. Phải: đối đơn vị $2 \lfloor j/2 \rfloor \le j$, là cấu xạ đồng nhất với $4$ giá trị chẵn của $j$ và là một bất đẳng thức chặt với $4$ giá trị lẻ của $j$. Chương trình kiểm tra rằng $2i \le j$ khi và chỉ khi $i \le \lfloor j/2 \rfloor$, với cả $32$ cặp.
+Dự án của mục này. Trái: các tập sắp thứ tự bộ phận `Fin 4` và `Fin 8` như hai xích, với `dbl` gửi $i$ tới $2i$ và `half` gửi $j$ tới $\lfloor j/2 \rfloor$. Phải: đối đơn vị $2 \lfloor j/2 \rfloor \le j$, là cấu xạ đồng nhất với $4$ giá trị chẵn của $j$ và là một bất đẳng thức ngặt với $4$ giá trị lẻ của $j$. Chương trình kiểm tra rằng $2i \le j$ khi và chỉ khi $i \le \lfloor j/2 \rfloor$, với cả $32$ cặp.
 :::
 
 Một đẳng thức tam giác là một đẳng thức giữa hai cấu xạ của một tiền thứ tự có cùng nguồn và đích, nên nó đúng theo @prop:ctml-preorder-thin. Trong Lean, `Subsingleton.elim` chứng minh nó.
