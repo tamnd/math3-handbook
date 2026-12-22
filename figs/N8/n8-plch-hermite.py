@@ -45,7 +45,8 @@ ALT = ("Two panels on the interval from -3 to 3. Left: the even Hermite function
 @figure("n8-plch-hermite", size=(FULL * 0.95, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def hermite(left, right):
     for c, ns in ((left, (0, 2, 4)), (right, (1, 3))):
-        c.axes(-3, 3, -1.3, 1.4, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[-1, 1], over=0.2)
+        c.axes(-3, 3, -1.3, 1.4, xlabel="x", ylabel="", xticks=[-2, -1, 0, 1, 2], yticks=[-1, 1], over=0.2,
+               origin=(-3, 0), bare=("x0", "x-1") if c is right else ())
         for i, n in enumerate(ns):
             col = f"series{n + 1}"
             c.function(lambda x, n=n: e(n, x), -3, 3, n=400, color=col, width=0.9,
@@ -56,6 +57,6 @@ def hermite(left, right):
     left.label((0.0, e(2, 0)), "e_2", pos="below right", size="scriptsize", color="series3", gap=3)
     left.label((-0.97, e(4, -0.97)), "e_4", pos="above left", size="scriptsize", color="series5", gap=3)
     right.label((0.45, e(1, 0.45)), "e_1", pos="above right", size="scriptsize", color="series2", gap=3)
-    right.label((1.15, e(3, 1.15)), "e_3", pos="right", size="scriptsize", color="series4", gap=3)
+    right.label((-0.85, e(3, -0.85)), "e_3", pos="below left", size="scriptsize", color="series4", gap=3)
     left.caption = r"even $n$"
     right.caption = r"odd $n$"

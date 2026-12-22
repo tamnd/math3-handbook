@@ -54,10 +54,10 @@ ALT = ("The transforms of the truncations of sin(pi x)/(pi x) to [-R, R], for R 
 
 @figure("n8-plch-truncation", size=(FULL * 0.95, 2.1), aspect="auto", alt=ALT)
 def truncation(c):
-    c.axes(-1.2, 1.2, -0.2, 1.3, xlabel=r"\xi", ylabel="", xticks=[-1, -0.5, 0.5, 1],
-           xticklabels=["-1", r"-\frac12", r"\frac12", "1"], yticks=[1], over=0.08)
+    c.axes(-1.2, 1.2, -0.2, 1.3, xlabel=r"\xi", ylabel="", xticks=[-1, -0.5, 0, 0.5, 1],
+           xticklabels=["-1", r"-\frac12", "0", r"\frac12", "1"], yticks=[1], over=0.08, origin=(-1.2, 0))
     c.path([(-1.2, 0), (-0.5, 0), (-0.5, 1), (0.5, 1), (0.5, 0), (1.2, 0)], color="muted", width=0.6, dash="dashed")
-    c.function(lambda x: sR(2, x), -1.2, 1.2, n=300, color="series1", width=0.9, dash="dashed")
+    c.function(lambda x: sR(2, x), -1.2, 1.2, n=300, color="series1", width=0.9, dash="dotted")
     c.function(lambda x: sR(8, x), -1.2, 1.2, n=600, color="series2", width=0.9)
     c.label((-0.3, sR(2, -0.3)), r"R = 2", pos="above", size="scriptsize", color="series1", gap=4)
     c.label((0.2, sR(8, 0.2)), r"R = 8", pos="below", size="scriptsize", color="series2", gap=6)

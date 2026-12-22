@@ -10,8 +10,8 @@ Let $a > 0$ and $f(x) = e^{-a|x|}$ on $\mathbb{R}$. Show that $\lVert f \rVert_2
 Let $a > 0$. Find the transform of $\mathbf{1}_{[-a, a]}$, and deduce that $\int_{-\infty}^{\infty} \big( \frac{\sin 2\pi a \xi}{\pi \xi} \big)^2 \, d\xi = 2a$.
 :::
 
-::: exercise exr:plch-h2 {level=1}
-Show that $h_2(x) = (8\pi x^2 - 2) e^{-\pi x^2}$, and use the derivative rules of Chapter 5 to check that $\mathcal{F} h_2 = -h_2$.
+::: exercise exr:plch-h3 {level=1}
+Show that $h_3(x) = 4\sqrt{2\pi} \, (4\pi x^3 - 3x) e^{-\pi x^2}$, and use the derivative rules of Chapter 5 to check that $\mathcal{F} h_3 = i h_3$.
 :::
 
 ::: exercise exr:plch-double {level=2}
@@ -19,7 +19,7 @@ Show that $\mathcal{F}(\mathcal{F} f)(x) = f(-x)$ for almost every $x$, for ever
 :::
 
 ::: exercise exr:plch-oscillator {level=2}
-Show that $-h_n'' + 4\pi^2 x^2 h_n = 2\pi (2n + 1) h_n$. Let $C$ be the operator of Section 6.4 and $D g = x g + \frac{1}{2\pi} g'$. Check that $D h_n = \frac{2n}{\sqrt{2\pi}} h_{n-1}$, and compute $C D + D C$ in two ways.
+Show that $-h_n'' + 4\pi^2 x^2 h_n = 2\pi (2n + 1) h_n$. Let $C$ be the operator of Section 6.4 and $D g = x g + \frac{1}{2\pi} g'$. Check that $D h_n = \frac{2n}{\sqrt{2\pi}} h_{n-1}$, where the right side is $0$ for $n = 0$, and compute $C D + D C$ in two ways.
 :::
 
 ::: exercise exr:plch-sinc-cube {level=2}
@@ -39,14 +39,14 @@ Prove @eq:plch-chirp, and find $c_p$. Show that $c_4 = 1.0676$, and that $\lVert
 :::
 
 ::: exercise exr:plch-schwartz-second {level=3}
-Give a second proof of @thm:plch-schwartz. For $f \in \mathcal{S}(\mathbb{R}^n)$, show that the autocorrelation $A_f$ of @eq:plch-autocorrelation lies in $\mathcal{S}(\mathbb{R}^n)$ and that $\hat A_f = |\hat f|^2$. Then evaluate the inversion formula for $A_f$ at $0$.
+Give a second proof of @thm:plch-schwartz. For $f \in \mathcal{S}(\mathbb{R}^n)$, show that the autocorrelation $A_f$ of @eq:plch-autocorrelation lies in $\mathcal{S}(\mathbb{R}^n)$ and that $\hat A_f = |\hat f|^2$, without @prop:plch-autocorrelation. Then evaluate the inversion formula for $A_f$ at $0$.
 :::
 
 ::: exercise exr:plch-gauss-proof {level=3}
-Prove part 2 of @thm:plch-plancherel without @thm:plch-schwartz. Let $f \in L^1(\mathbb{R}^n) \cap L^2(\mathbb{R}^n)$ and $g = A_f$.
+Let $f \in L^1(\mathbb{R}^n) \cap L^2(\mathbb{R}^n)$ and $g = A_f$. Prove that $\lVert \hat f \rVert_2 = \lVert f \rVert_2$ without @thm:plch-schwartz and @prop:plch-autocorrelation.
 
 1. Show that $g$ is continuous and integrable, and that $\hat g = |\hat f|^2$.
-2. With the Gaussian $G_\delta(\xi) = e^{-\pi \delta |\xi|^2}$, show that $\int |\hat f|^2 G_\delta = \int g(x) \, \delta^{-n/2} e^{-\pi |x|^2 / \delta} \, dx$.
+2. Let $G_\delta(x) = \delta^{-n/2} e^{-\pi |x|^2 / \delta}$ be the Gauss kernel of Chapter 5, with $\hat G_\delta(\xi) = e^{-\pi \delta |\xi|^2}$. Show that $\int |\hat f|^2 \hat G_\delta = \int g \, G_\delta$.
 3. Let $\delta \to 0$ and conclude that $\lVert \hat f \rVert_2 = \lVert f \rVert_2$.
 :::
 
@@ -62,8 +62,8 @@ For $f \in L^2(\mathbb{T})$, let $\tilde f \in L^2(\mathbb{T})$ have the coeffic
 3. Find $\tilde f$ for $f(\theta) = \frac{1 - r^2}{1 - 2r \cos \theta + r^2}$, $0 \le r < 1$.
 :::
 
-::: exercise exr:plch-uncertainty {level=3}
-Let $f \in \mathcal{S}(\mathbb{R})$. Prove that $\lVert f \rVert_2^2 \le 4\pi \lVert x f \rVert_2 \, \lVert \xi \hat f \rVert_2$. Show that the Gaussian $e^{-\pi x^2}$ gives equality.
+::: exercise exr:plch-projections {level=3}
+For $k = 0, 1, 2, 3$ let $P_k = \frac14 \sum_{j=0}^{3} i^{jk} \mathcal{F}^j$ on $L^2(\mathbb{R}^n)$. Use only that $\mathcal{F}$ is unitary with $\mathcal{F}^4 = I$. Show that the $P_k$ are orthogonal projections with $P_j P_k = 0$ for $j \ne k$ and $P_0 + P_1 + P_2 + P_3 = I$, and that $\mathcal{F} P_k = (-i)^k P_k$. Deduce that the range of $P_k$ is the eigenspace of $(-i)^k$.
 :::
 
 ::: exercise exr:plch-plancherel-1910 {level=4 source=plancherel1910}
@@ -76,7 +76,7 @@ Wiener built the transform on $L^2(\mathbb{R})$ from the Hermite functions. Let 
 
 1. Use @thm:plch-hermite-basis and @thm:hilb-parseval to show that $W$ is unitary and $W^4 = I$.
 2. Let $a$ be real and $g(x) = e^{-\pi (x - a)^2}$. Expand $g$ by the generating function of @exr:plch-generating, and show that $W g = \hat g$.
-3. Let $f \in L^1(\mathbb{R}) \cap L^2(\mathbb{R})$. Show that $f$ is a limit in $L^1$ and in $L^2$ of linear combinations of such Gaussians. Deduce that $W f = \hat f$, and hence part 2 of @thm:plch-plancherel for $n = 1$.
+3. Let $f \in L^1(\mathbb{R}) \cap L^2(\mathbb{R})$. Show that $\int \hat f \, h_n = \int (W f) \, h_n$ for every $n$. Deduce that $W f = \hat f$, and hence part 2 of @thm:plch-plancherel for $n = 1$.
 :::
 
 ::: exercise exr:plch-hermite-compute {level=2 compute=true}

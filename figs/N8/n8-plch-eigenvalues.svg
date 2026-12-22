@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196.57pt" height="183.34pt" viewBox="0 0 196.57 183.34">
 <!-- figure n8-plch-eigenvalues from figs/N8/n8-plch-eigenvalues.py, function eigen; fig:plch-eigenvalues -->
-<metadata id="m3-figure">{"name": "n8-plch-eigenvalues", "source": "figs/N8/n8-plch-eigenvalues.py", "function": "eigen", "labels": ["fig:plch-eigenvalues"], "sha256": "c930fb004a68d712b466dbac35a143daee3570ffaeb7cd3a588be71954ba9b8d", "alt": "The unit circle in the complex plane with four marked points: 1, labelled e_0, e_4; -i, labelled e_1, e_5; -1, labelled e_2, e_6; and i, labelled e_3, e_7. A clockwise arrow along the circle from 1 to -i shows that the transform turns each e_n by a quarter turn more than e_(n-1)."}</metadata>
+<metadata id="m3-figure">{"name": "n8-plch-eigenvalues", "source": "figs/N8/n8-plch-eigenvalues.py", "function": "eigen", "labels": ["fig:plch-eigenvalues"], "sha256": "02fead2faf5ed2e67a11bd98d653fb1577f138dceef1b8a45608523393985491", "alt": "The unit circle in the complex plane with four marked points: 1, labelled e_0, e_4; -i, labelled e_1, e_5; -1, labelled e_2, e_6; and i, labelled e_3, e_7. A clockwise arc inside the circle, from near 1 to near -i, shows that the transform turns each e_n by a quarter turn more than e_(n-1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

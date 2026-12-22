@@ -37,7 +37,7 @@ assert abs(2 * simpson(spec, 0, 2000, 400000) + 1 / (2 * PI * PI * 2000) - 0.5) 
 
 ALT = ("Three panels. Left: f, zero for negative x, jumping to 1 at 0 and decaying like e^-x. Middle: the "
        "autocorrelation, an even tent-shaped curve (1/2) e^-|x| with a corner at 0, where it equals 1/2. Right: "
-       "|f^(xi)|^2 = 1/(1 + 4 pi^2 xi^2), an even bell-shaped curve of height 1 and total area 1/2.")
+       "|f^(xi)|^2 = 1/(1 + 4 pi^2 xi^2), an even bell-shaped curve of height 1, whose integral over the whole line is 1/2.")
 
 
 @figure("n8-plch-autocorrelation", size=(FULL * 0.95, 1.7), panels=3, share=False, aspect="auto", alt=ALT)
@@ -52,8 +52,6 @@ def auto(a, b, c):
            yticklabels=[r"\frac12"], over=0.2)
     b.function(A, -3, 3, n=300, color="accent", width=1.0)
     b.label((1.0, A(1.0)), "A_f", pos="above right", size="scriptsize", gap=3)
-    c.axes(-1, 1, 0, 1.2, xlabel=r"\xi", ylabel="", xticks=[-0.5, 0.5], yticks=[1], over=0.08)
-    pts = [(-1 + 2 * i / 300, spec(-1 + 2 * i / 300)) for i in range(301)]
-    c.region([(-1, 0)] + pts + [(1, 0)], color="accent")
+    c.axes(-1, 1, 0, 1.2, xlabel=r"\xi", ylabel="", xticks=[-0.5, 0, 0.5], yticks=[1], over=0.08, origin=(-1, 0))
     c.function(spec, -1, 1, n=300, color="accent", width=1.0)
     c.label((0.25, spec(0.25)), r"|\hat f|^2", pos="above right", size="scriptsize", gap=3)

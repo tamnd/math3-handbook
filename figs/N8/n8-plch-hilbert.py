@@ -46,7 +46,7 @@ ALT = ("On the interval from -4 to 4, the box equal to 1 on [-1, 1] (dashed) and
 
 @figure("n8-plch-hilbert", size=(FULL * 0.85, 2.3), aspect="auto", alt=ALT)
 def hilbert(c):
-    c.axes(-4, 4, -1.5, 1.5, xlabel="x", ylabel="", xticks=[-3, -2, -1, 1, 2, 3], yticks=[-1, 1], over=0.25)
+    c.axes(-4, 4, -1.5, 1.5, xlabel="x", ylabel="", xticks=[-3, -2, -1, 1, 2, 3], yticks=[-1, 1], over=0.25, origin=(-4, 0))
     c.path([(-4, 0), (-1, 0), (-1, 1), (1, 1), (1, 0), (4, 0)], color="muted", width=0.7, dash="dashed")
     c.function(H, -4, 4, n=1601, ymax=1.5, color="accent", width=1.0)
     for x in (0.5, 2.0):

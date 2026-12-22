@@ -32,12 +32,13 @@ ALT = ("Two panels. Left: the square of the box, equal to 1 on the interval from
 
 @figure("n8-plch-opening", size=(FULL * 0.95, 1.9), panels=2, share=False, aspect="auto", alt=ALT)
 def opening(left, right):
-    left.axes(-1.2, 1.2, 0, 1.25, xlabel="x", ylabel="", xticks=[-0.5, 0.5],
-              xticklabels=[r"-\frac12", r"\frac12"], yticks=[1], over=0.15)
+    left.axes(-1.2, 1.2, 0, 1.25, xlabel="x", ylabel="", xticks=[-0.5, 0, 0.5],
+              xticklabels=[r"-\frac12", "0", r"\frac12"], yticks=[1], over=0.15, origin=(-1.2, 0))
     left.region([(-0.5, 0), (-0.5, 1), (0.5, 1), (0.5, 0)], color="accent")
     left.path([(-1.2, 0), (-0.5, 0), (-0.5, 1), (0.5, 1), (0.5, 0), (1.2, 0)], color="accent", width=1.0)
     left.label((0, 0.5), r"\chi^2", pos="center")
-    right.axes(-4.3, 4.3, 0, 1.25, xlabel=r"\xi", ylabel="", xticks=[-4, -2, 2, 4], yticks=[1], over=0.3)
+    right.axes(-4.3, 4.3, 0, 1.25, xlabel=r"\xi", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[1], over=0.3,
+               origin=(-4.3, 0))
     pts = [(-4 + 8 * i / 800, s2(-4 + 8 * i / 800)) for i in range(801)]
     right.region([(-4, 0)] + pts + [(4, 0)], color="accent")
     right.function(s2, -4, 4, n=800, color="accent", width=1.0)

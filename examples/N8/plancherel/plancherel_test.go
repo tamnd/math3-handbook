@@ -148,6 +148,24 @@ func TestHermite(t *testing.T) {
 	}
 }
 
+// exr:plch-h3: h_3(x) = 4 sqrt(2 pi) (4 pi x^3 - 3x) e^{-pi x^2} is
+// H_3(sqrt(2 pi) x) e^{-pi x^2}, and its transform is i h_3.
+func TestH3(t *testing.T) {
+	h3 := func(x float64) float64 {
+		return 4 * math.Sqrt(2*math.Pi) * (4*math.Pi*x*x*x - 3*x) * math.Exp(-math.Pi*x*x)
+	}
+	for _, x := range []float64{-1.3, -0.4, 0.25, 0.9, 1.7} {
+		y := math.Sqrt(2*math.Pi) * x
+		if d := h3(x) - (8*y*y*y-12*y)*math.Exp(-math.Pi*x*x); math.Abs(d) > 1e-12 {
+			t.Errorf("h_3(%v): difference %v", x, d)
+		}
+		g := Transform(h3, x, 8, 4000)
+		if d := cmplx.Abs(g - complex(0, h3(x))); d > 1e-12 {
+			t.Errorf("F h_3(%v) - i h_3(%v) = %v", x, x, d)
+		}
+	}
+}
+
 // exr:plch-hermite-compute: the matrix of inner products of e_0, ..., e_19 on
 // [-10, 10] with the step 0.001 is the identity within 1e-14, and the
 // transform of e_5 equals -i e_5 on [-3, 3] within 1e-14.

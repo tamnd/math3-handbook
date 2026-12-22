@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:plch-hilbert
 1. $H(H f) = -f$ and $\lVert H f \rVert_2 = \lVert f \rVert_2$, by @thm:plch-hilbert-unitary.
-2. Translation multiplies the transform by $e^{-2\pi i h \xi}$, which commutes with the multiplier. So $H \mathbf{1}_{[0, 2]}(x) = H \mathbf{1}_{[-1, 1]}(x - 1) = \frac{1}{\pi} \ln \big| \frac{x}{x - 2} \big|$.
+2. The reflection $g \mapsto g(-\cdot)$ commutes with $\mathcal{F}$ and $\mathcal{F}^{-1}$. So $\mathcal{F} f$ is even, and $m \, \mathcal{F} f$ is odd since $m$ is odd. Hence $H f$ is odd.
 3. The box is bounded, but its Hilbert transform is unbounded near $\pm 1$ by @eq:plch-hilbert-box.
 :::
 
@@ -56,8 +56,8 @@ $\lVert f \rVert_2^2 = 2 \int_0^\infty e^{-2ax} \, dx = \frac1a$. Next, $\hat f(
 $\int_{-a}^{a} e^{-2\pi i x \xi} \, dx = \frac{e^{2\pi i a \xi} - e^{-2\pi i a \xi}}{2\pi i \xi} = \frac{\sin 2\pi a \xi}{\pi \xi}$. The indicator lies in $L^1 \cap L^2$ with $\lVert \mathbf{1}_{[-a, a]} \rVert_2^2 = 2a$, and Plancherel's theorem gives the integral.
 :::
 
-::: solution exr:plch-h2
-With $y = \sqrt{2\pi} x$, $H_2(y) = 4y^2 - 2 = 8\pi x^2 - 2$. Let $g = e^{-\pi x^2}$, so $\hat g = g$. The transform of $x^2 g$ is $(\frac{i}{2\pi})^2 \hat g'' = -\frac{1}{4\pi^2} g''$. Since $g'' = (4\pi^2 \xi^2 - 2\pi) g$, it is $(\frac{1}{2\pi} - \xi^2) g$. Hence $\mathcal{F} h_2 = 8\pi (\frac{1}{2\pi} - \xi^2) g - 2g = (2 - 8\pi \xi^2) g = -h_2$.
+::: solution exr:plch-h3
+With $y = \sqrt{2\pi} x$, $H_3(y) = 8y^3 - 12y = 4\sqrt{2\pi} \, (4\pi x^3 - 3x)$. Let $g = e^{-\pi x^2}$, so $\hat g = g$. The transform of $x^k g$ is $(\frac{i}{2\pi})^k g^{(k)}$. Here $g' = -2\pi \xi g$ and $g''' = (12\pi^2 \xi - 8\pi^3 \xi^3) g$, so $x g$ and $x^3 g$ have the transforms $-i \xi g$ and $i (\xi^3 - \frac{3\xi}{2\pi}) g$. Hence $\mathcal{F} h_3 = 4\sqrt{2\pi} \, i \, (4\pi \xi^3 - 6\xi + 3\xi) g = i h_3$.
 :::
 
 ::: solution exr:plch-double
@@ -105,20 +105,20 @@ Taylor's formula for $t \mapsto e^{-(y - t)^2}$ at $t = 0$ and @eq:plch-rodrigue
 Use Parseval's identity of Chapter 3 (@thm:ltwo-parseval-fejer). The coefficients of $\tilde{\tilde f}$ are $(-i \operatorname{sgn} n)^2 \hat f(n)$. A real $f$ has $\hat f(-n) = \overline{\hat f(n)}$, and this property is kept. The function in part 3 has the coefficients $r^{|n|}$, and $\tilde f(\theta) = \frac{2r \sin \theta}{1 - 2r \cos \theta + r^2}$.
 :::
 
-::: hint exr:plch-uncertainty
-$\lVert f \rVert_2^2 = -\int x \, (|f|^2)' \, dx = -2 \operatorname{Re} \int x \overline{f} f' \, dx \le 2 \lVert x f \rVert_2 \lVert f' \rVert_2$, and $\lVert f' \rVert_2 = 2\pi \lVert \xi \hat f \rVert_2$. For the Gaussian, $f' = -2\pi x f$, so the Cauchy-Schwarz inequality is an equality.
+::: hint exr:plch-projections
+The sum $\sum_{k=0}^{3} i^{jk}$ is $4$ if $4$ divides $j$ and $0$ otherwise. This gives $\sum_k P_k = I$, and with $\mathcal{F}^a \mathcal{F}^b = \mathcal{F}^{a + b}$ and $\mathcal{F}^4 = I$ it gives $P_j P_k = 0$ for $j \ne k$ and $P_k^2 = P_k$. Since $(\mathcal{F}^j)^* = \mathcal{F}^{4 - j}$, $P_k^* = P_k$. If $\mathcal{F} f = (-i)^k f$, then $P_k f = f$.
 :::
 
 ::: hint exr:plch-plancherel-1910
-The kernel is $\int_0^\xi e^{-2\pi i x \eta} \, d\eta$, the transform of $\mathbf{1}_{[0, \xi]}$. For $u, v \in L^2$, Plancherel's theorem and @eq:plch-rules give $\int (\mathcal{F} u) v = \int u (\mathcal{F} v)$. So the integral equals $\int_0^\xi \mathcal{F} f(\eta) \, d\eta$, which has the derivative $\mathcal{F} f(\xi)$ almost everywhere by the Lebesgue differentiation theorem.
+The kernel is $\int_0^\xi e^{-2\pi i x \eta} \, d\eta$, the transform of $\mathbf{1}_{[0, \xi]}$ for $\xi > 0$ and of $-\mathbf{1}_{[\xi, 0]}$ for $\xi < 0$. For $u, v \in L^2$, Plancherel's theorem and @eq:plch-rules give $\int (\mathcal{F} u) v = \int u (\mathcal{F} v)$. So the integral equals $\int_0^\xi \mathcal{F} f(\eta) \, d\eta$, which has the derivative $\mathcal{F} f(\xi)$ almost everywhere by the Lebesgue differentiation theorem.
 :::
 
 ::: hint exr:plch-wiener
-For part 2, $g = e^{-\pi a^2 / 2} \sum_n h_n \frac{t^n}{n!}$ with $t = \sqrt{\pi/2} \, a$, a series that converges in $L^2$, and the hint of @exr:plch-generating gives $W g = \hat g$. For part 3, approximate $f$ by a continuous function $\varphi$ with compact support in both norms, then by $\varphi * G$ with a narrow Gaussian $G$, then by Riemann sums of this convolution. For such approximations $g_k$, $\hat g_k \to \hat f$ uniformly and $W g_k \to W f$ in $L^2$.
+For part 2, $g = e^{-\pi a^2 / 2} \sum_n h_n \frac{t^n}{n!}$ with $t = \sqrt{\pi/2} \, a$, a series that converges in $L^2$, and the hint of @exr:plch-generating gives $W g = \hat g$. For part 3, the multiplication formula of Chapter 5 and @prop:plch-hermite-transform give $\int \hat f \, h_n = \int f \, \hat h_n = (-i)^n \int f \, h_n$, and this is $\int (W f) \, h_n$. So $\hat f - W f$ is the sum of a bounded function and a function in $L^2$, and it integrates to $0$ against every $h_n$. The proof of @thm:plch-hermite-basis needs only $\int |u(x)| e^{-\pi x^2 + 2\pi |x \xi|} \, dx < \infty$, which holds for such $u$. So $\hat f = W f$ almost everywhere.
 :::
 
 ::: solution exr:plch-hermite-compute
-The test of the package finds that the matrix differs from the identity by less than $10^{-14}$ in each entry, and that $\mathcal{F} e_5$ differs from $-i e_5$ by less than $10^{-14}$ at each point. By the Euler-Maclaurin formula, the error of the trapezoid rule is a sum of terms with odd derivatives of the integrand at $\pm 10$. These are of the size $e^{-100\pi}$ for the Hermite functions, so the rule is exact up to rounding.
+The test of the package finds that the matrix differs from the identity by less than $10^{-14}$ in each entry, and that $\mathcal{F} e_5$ differs from $-i e_5$ by less than $10^{-14}$ at each point. By the Euler-Maclaurin formula, the error of the trapezoid rule is a sum of terms with odd derivatives of the integrand at $\pm 10$. For the Hermite functions they are far below rounding error, so the rule is exact up to rounding.
 :::
 
 ::: solution exr:plch-lean

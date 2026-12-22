@@ -81,7 +81,7 @@ By @exr:plch-oscillator the $h_n$ are also eigenfunctions of the harmonic oscill
 
 ## Computing Hermite functions
 
-For large $n$ the polynomial $H_n(y)$ is huge and $e^{-y^2/2}$ is tiny, and their product loses accuracy. Divide @eq:plch-hermite-recurrence by $(2^{n+1} (n+1)!)^{1/2}$ instead. With $u_n = H_n(y) e^{-y^2/2} / (2^n n!)^{1/2}$ it becomes
+For large $n$ and $|y|$ the polynomial $H_n(y)$ overflows in floating point and $e^{-y^2/2}$ underflows, so their product cannot be formed, even where $e_n$ has moderate size. Divide @eq:plch-hermite-recurrence by $(2^{n+1} (n+1)!)^{1/2}$ instead. With $u_n = H_n(y) e^{-y^2/2} / (2^n n!)^{1/2}$ it becomes
 $$ u_{n+1} = \sqrt{\tfrac{2}{n+1}} \, y \, u_n - \sqrt{\tfrac{n}{n+1}} \, u_{n-1} , \qquad e_n(x) = 2^{1/4} \, u_n(\sqrt{2\pi} \, x) , $$
 by @eq:plch-hermite-norm. The numbers $u_n$ stay of moderate size.
 

@@ -36,12 +36,12 @@ If moreover $A_f \in L^1(\mathbb{R}^n)$, then $\hat A_f = |\mathcal{F} f|^2$ alm
 The first claim is part 1 of @thm:plch-plancherel. By @eq:plch-rules with $h = -x$, the transform of $f(\cdot + x)$ is $e^{2\pi i x \cdot \xi} \mathcal{F} f$. So Plancherel's theorem gives $A_f(x) = \langle \mathcal{F} f, e^{2\pi i x \cdot \xi} \mathcal{F} f \rangle$, which is @eq:plch-autocorrelation-transform. Let $\Phi = |\mathcal{F} f|^2$. Then @eq:plch-autocorrelation-transform says $\hat \Phi(x) = A_f(-x)$. If $A_f$ is integrable, Fourier inversion for integrable functions of Chapter 5 gives $\Phi(\xi) = \int A_f(-x) e^{2\pi i x \cdot \xi} \, dx = \hat A_f(\xi)$ almost everywhere.
 :::
 
-At $x = 0$, @eq:plch-autocorrelation-transform is again $\lVert f \rVert_2^2 = \lVert \mathcal{F} f \rVert_2^2$. The quantity $|\mathcal{F} f(\xi)|^2$ is the energy of $f$ at the frequency $\xi$. The proposition says that the energy spectrum is the transform of the autocorrelation.
+At $x = 0$, @eq:plch-autocorrelation-transform is again $\lVert f \rVert_2^2 = \lVert \mathcal{F} f \rVert_2^2$. The quantity $|\mathcal{F} f(\xi)|^2$ is the energy of $f$ at the frequency $\xi$. The proposition says that the autocorrelation is the inverse transform of the energy spectrum.
 
-Let $f(x) = e^{-x}$ for $x > 0$ and $f(x) = 0$ for $x \le 0$. Then $\hat f(\xi) = \frac{1}{1 + 2\pi i \xi}$, so $|\hat f(\xi)|^2 = \frac{1}{1 + 4\pi^2 \xi^2}$. For $x \ge 0$, $A_f(x) = \int_0^\infty e^{-y} e^{-y - x} \, dy = \frac12 e^{-x}$, and $A_f$ is even since $f$ is real. So $A_f(x) = \frac12 e^{-|x|}$ (@fig:plch-autocorrelation), whose transform is indeed $\frac{1}{1 + 4\pi^2 \xi^2}$ by Section 6.1.
+Let $f(x) = e^{-x}$ for $x \ge 0$ and $f(x) = 0$ for $x < 0$. Then $\hat f(\xi) = \frac{1}{1 + 2\pi i \xi}$, so $|\hat f(\xi)|^2 = \frac{1}{1 + 4\pi^2 \xi^2}$. For $x \ge 0$, $A_f(x) = \int_0^\infty e^{-y} e^{-y - x} \, dy = \frac12 e^{-x}$, and $A_f$ is even since $f$ is real. So $A_f(x) = \frac12 e^{-|x|}$ (@fig:plch-autocorrelation), whose transform is indeed $\frac{1}{1 + 4\pi^2 \xi^2}$ by Section 6.1.
 
 ::: figure fig:plch-autocorrelation {fig=n8-plch-autocorrelation width=0.95}
-Left: $f(x) = e^{-x}$ for $x > 0$. Middle: its autocorrelation $A_f(x) = \frac12 e^{-|x|}$, with $A_f(0) = \lVert f \rVert_2^2 = \frac12$. Right: $|\hat f(\xi)|^2 = \frac{1}{1 + 4\pi^2 \xi^2}$, with total area $\frac12$.
+Left: $f(x) = e^{-x}$ for $x \ge 0$. Middle: its autocorrelation $A_f(x) = \frac12 e^{-|x|}$, with $A_f(0) = \lVert f \rVert_2^2 = \frac12$. Right: $|\hat f(\xi)|^2 = \frac{1}{1 + 4\pi^2 \xi^2}$, with total area $\frac12$.
 :::
 
 ## The integral of $(\sin x / x)^4$

@@ -16,13 +16,13 @@ $$ \hat \psi(x) = \int \overline{\hat f(\xi)} \, e^{-2\pi i x \cdot \xi} \, d\xi
 by Fourier inversion on $\mathcal{S}(\mathbb{R}^n)$. Both $g$ and $\psi$ are integrable, so the multiplication formula gives $\int \hat g \, \psi = \int g \, \hat \psi$. This is @eq:plch-schwartz. For $g = f$ it reads $\lVert \hat f \rVert_2^2 = \lVert f \rVert_2^2$.
 :::
 
-The inverse transform keeps norms too, since $\check g(x) = \hat g(-x)$ and the reflection $x \mapsto -x$ keeps integrals. The proof used inversion, and the inversion theorem of Chapter 5 rests on the Gaussian. So Plancherel's theorem is, in the end, a property of $e^{-\pi |x|^2}$.
+The inverse transform keeps norms too, since $\check g(x) = \hat g(-x)$ and the reflection $x \mapsto -x$ keeps integrals. The proof used inversion, and the inversion theorem of Chapter 5 rests on the Gaussian.
 
 ## Two examples
 
 Let $a > 0$ and $f(x) = e^{-\pi a |x|^2}$ on $\mathbb{R}^n$. By Chapter 5, $\hat f(\xi) = a^{-n/2} e^{-\pi |\xi|^2 / a}$. With $\int_{\mathbb{R}^n} e^{-\pi b |x|^2} \, dx = b^{-n/2}$ for $b > 0$,
 $$ \lVert f \rVert_2^2 = (2a)^{-n/2} , \qquad \lVert \hat f \rVert_2^2 = a^{-n} \Big( \frac{2}{a} \Big)^{-n/2} = (2a)^{-n/2} . $$
-A large $a$ makes $f$ narrow and $\hat f$ wide and low, and the two effects balance. In general $f(\delta x)$ has the transform $\delta^{-n} \hat f(\xi / \delta)$, and the dilation $f \mapsto \delta^{n/2} f(\delta x)$ keeps the norm of $f$ and the norm of $\hat f$.
+A large $a$ makes $f$ narrow and $\hat f$ wide and low, and the two effects balance. In general, for $\delta > 0$, $f(\delta x)$ has the transform $\delta^{-n} \hat f(\xi / \delta)$, and the dilation $f \mapsto \delta^{n/2} f(\delta x)$ keeps the norm of $f$ and the norm of $\hat f$.
 
 On the line, let $f(x) = x e^{-\pi x^2}$. By the rule for moments in Chapter 5, $\hat f$ is $\frac{i}{2\pi}$ times the derivative of $e^{-\pi \xi^2}$, so $\hat f(\xi) = -i \xi e^{-\pi \xi^2} = -i f(\xi)$. The two norms agree, as they must, and $f$ is an eigenvector of the transform with eigenvalue $-i$. Section 6.4 finds all such eigenvectors.
 

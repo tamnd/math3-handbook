@@ -24,8 +24,9 @@ ALT = ("The unit square with the axes 1/p and 1/q. The diagonal from (0, 1) to (
 
 @figure("n8-plch-lp", size=(2.9, 2.6), aspect="equal", alt=ALT)
 def lp(c):
-    c.axes(0, 1, 0, 1, xlabel=r"\frac1p", ylabel=r"\frac1q", xticks=[0.5, 1], xticklabels=[r"\frac12", "1"],
+    c.axes(0, 1, 0, 1, xlabel="", ylabel=r"\frac1q", xticks=[0.5, 1], xticklabels=[r"\frac12", "1"],
            yticks=[0.5, 1], yticklabels=[r"\frac12", "1"], over=0.15)
+    c.label((1.15, 0), r"\frac1p", pos="below right", gap=2)
     c.path([(0, 1), (1, 1), (1, 0)], color="light", width=0.6)
     c.segment((0.5, 0.5), (1, 0), color="accent", width=1.4)
     c.segment((0, 1), (0.5, 0.5), color="muted", width=1.0, dash="dashed")

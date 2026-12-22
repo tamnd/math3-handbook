@@ -18,7 +18,7 @@ LABELS = {k: ", ".join(f"e_{n}" for n in range(8) if n % 4 == k) + r", \dots" fo
 assert LABELS[1] == r"e_1, e_5, \dots"
 
 ALT = ("The unit circle in the complex plane with four marked points: 1, labelled e_0, e_4; -i, labelled e_1, e_5; "
-       "-1, labelled e_2, e_6; and i, labelled e_3, e_7. A clockwise arrow along the circle from 1 to -i shows "
+       "-1, labelled e_2, e_6; and i, labelled e_3, e_7. A clockwise arc inside the circle, from near 1 to near -i, shows "
        "that the transform turns each e_n by a quarter turn more than e_(n-1).")
 
 

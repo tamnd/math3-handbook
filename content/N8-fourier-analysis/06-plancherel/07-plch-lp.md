@@ -1,5 +1,5 @@
 ---
-title: The transform on Lp
+title: The transform on $L^p$
 ---
 
 We now have two bounds for the transform. For $f \in L^1(\mathbb{R}^n)$, $\lVert \hat f \rVert_\infty \le \lVert f \rVert_1$, since $|e^{-2\pi i x \cdot \xi}| = 1$. For $f \in L^2(\mathbb{R}^n)$, $\lVert \mathcal{F} f \rVert_2 = \lVert f \rVert_2$. The exponents between $1$ and $2$ are joined by the conjugate exponent $p' = \frac{p}{p - 1}$, with $\frac1p + \frac{1}{p'} = 1$.

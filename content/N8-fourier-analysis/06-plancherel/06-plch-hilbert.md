@@ -2,7 +2,7 @@
 title: The Hilbert transform
 ---
 
-On the circle, the conjugate of $\cos n\theta$ is $\sin n\theta$, and the conjugate function multiplies the coefficient $\hat f(n)$ by $-i \operatorname{sgn}(n)$. Then $f + i \tilde f$ has no negative frequencies, which makes it the boundary value of a function holomorphic in the disc. Plancherel's theorem gives the same operation on the line.
+On the circle, the conjugate function of $f$ multiplies the coefficient $\hat f(n)$ by $-i \operatorname{sgn}(n)$, so the conjugate of $\cos n\theta$ is $\sin n\theta$. Plancherel's theorem gives the same operation on the line.
 
 ::: definition def:plch-hilbert (Hilbert transform)
 For $f \in L^2(\mathbb{R})$, the **Hilbert transform** of $f$ is
@@ -50,7 +50,7 @@ $$ H \mathbf{1}_{[-1, 1]}(x) = \frac{1}{\pi} \ln \Big| \frac{x + 1}{x - 1} \Big|
 By the first part of @prop:plch-principal-value this holds almost everywhere. @fig:plch-hilbert shows the logarithmic peaks at the jumps.
 
 ::: figure fig:plch-hilbert {fig=n8-plch-hilbert width=0.85}
-The box $\mathbf{1}_{[-1, 1]}$ (dashed) and its Hilbert transform $\frac{1}{\pi} \ln \big| \frac{x + 1}{x - 1} \big|$. It is odd, with logarithmic peaks at $\pm 1$. It takes the value $\frac{\ln 3}{\pi} = 0.3497$ at $2$ and at $\frac12$, and it decays like $\frac{2}{\pi x}$. Its integral of the square is $2$, as for the box.
+The box $\mathbf{1}_{[-1, 1]}$ (dashed) and its Hilbert transform $\frac{1}{\pi} \ln \big| \frac{x + 1}{x - 1} \big|$. The transform is odd, with logarithmic peaks at $\pm 1$. It takes the value $\frac{\ln 3}{\pi} = 0.3497$ at $2$ and at $\frac12$, and it decays like $\frac{2}{\pi x}$. Its integral of the square is $2$, as for the box.
 :::
 
 The example shows what fails outside $L^2$. The box is bounded and integrable, but its Hilbert transform is unbounded near $\pm 1$, and it is not integrable, since it behaves like $\frac{2}{\pi |x|}$ at infinity. For $1 < p < \infty$ there is no such failure. M. Riesz proved in 1928 that there is a constant $C_p$ with $\lVert H f \rVert_p \le C_p \lVert f \rVert_p$ for $f \in L^2 \cap L^p$, so $H$ extends to a bounded operator of $L^p$. The same holds for the conjugate function on the circle [@riesz1928]. We state this without proof.
@@ -87,6 +87,6 @@ For a test take $f = \big( \frac{x}{1 + x^2} \big)' = \frac{1 - x^2}{(1 + x^2)^2
 
 ::: check chk:plch-hilbert
 1. What is $H$ applied to $H f$, and what is $\lVert H f \rVert_2$?
-2. Use @eq:plch-hilbert-box and the translation rule to find $H \mathbf{1}_{[0, 2]}$.
+2. Let $f \in L^2(\mathbb{R})$ be even. Why is $H f$ odd?
 3. Why does the box show that $H$ does not map $L^\infty(\mathbb{R})$ into itself?
 :::
