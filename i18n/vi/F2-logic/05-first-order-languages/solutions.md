@@ -22,14 +22,14 @@ reviewed_by: ""
 
 ::: answer chk:fol-structures
 1. $f^{\mathfrak{A}}(f^{\mathfrak{A}}(0)) = f^{\mathfrak{A}}(1) = 2$. Các cặp $(1, 2)$ và $(2, 2)$ thuộc $R^{\mathfrak{A}}$, nên $b = 1$ và $b = 2$.
-2. Một cấu trúc là một quan hệ trên $\{0, 1, 2\}$, nên có $2^9 = 512$ cấu trúc. Trong đó có $3! = 6$ thứ tự toàn phần chặt, mỗi thứ tự ứng với một cách sắp ba phần tử.
+2. Một cấu trúc là một quan hệ trên $\{0, 1, 2\}$, nên có $2^9 = 512$ cấu trúc. Trong đó có $3! = 6$ thứ tự toàn phần ngặt, mỗi thứ tự ứng với một cách sắp ba phần tử.
 3. Không: miền của một cấu trúc không rỗng, và $c$ cần một phần tử. Với một phần tử $0$, các lựa chọn là $c = 0$, $f(0) = 0$, và $R = \varnothing$ hoặc $R = \{(0, 0)\}$: hai cấu trúc.
 :::
 
 ::: answer chk:fol-satisfaction
 1. $\exists x \, R(x, x)$ đúng, với $x = 2$. Câu thứ hai đúng: $1$ có mũi tên từ $0$, $2$ từ $1$, và $3$ từ $0$.
 2. Cả hai đều đúng. Không có hai đỉnh nào có cạnh theo cả hai chiều, và $d$ không có cạnh đi vào.
-3. $\exists y \, (x < y)[s]$ đúng, với $y = 2$; mệnh đề 7 thay $s(y)$, nên giá trị $0$ không bao giờ được dùng. $(x < y)[s]$ nói $1 < 0$, điều này sai; ở đây $s(y)$ được dùng.
+3. $\exists y \, (x < y)[s]$ đúng, với $y = 2$; mục 7 thay $s(y)$, nên giá trị $0$ không bao giờ được dùng. $(x < y)[s]$ nói $1 < 0$, điều này sai; ở đây $s(y)$ được dùng.
 :::
 
 ::: answer chk:fol-models
@@ -105,7 +105,7 @@ Công thức của phần 2 là một ví dụ: $x$ tự do trong $R(x, c)$ và 
 :::
 
 ::: solution exr:fol-coincidence-terms
-1. Nếu $t$ là một biến $x$, thì $x \in \operatorname{var}(t)$, nên $s_1(x) = s_2(x)$. Nếu $t$ là một ký hiệu hằng, cả hai giá trị đều là $c^{\mathfrak{A}}$. Nếu $t = f(t_1, \dots, t_n)$, thì $s_1$ và $s_2$ trùng nhau trên mỗi $\operatorname{var}(t_i) \subseteq \operatorname{var}(t)$, nên giá trị của các $t_i$ trùng nhau theo giả thiết quy nạp, và giá trị của $t$ cũng vậy, theo mệnh đề 3 của @prop:fol-term-value.
+1. Nếu $t$ là một biến $x$, thì $x \in \operatorname{var}(t)$, nên $s_1(x) = s_2(x)$. Nếu $t$ là một ký hiệu hằng, cả hai giá trị đều là $c^{\mathfrak{A}}$. Nếu $t = f(t_1, \dots, t_n)$, thì $s_1$ và $s_2$ trùng nhau trên mỗi $\operatorname{var}(t_i) \subseteq \operatorname{var}(t)$, nên giá trị của các $t_i$ trùng nhau theo giả thiết quy nạp, và giá trị của $t$ cũng vậy, theo mục 3 của @prop:fol-term-value.
 2. Trong $(\mathbb{N}, <)$ lấy $\varphi = x < y$, với $s_1(y) = s_2(y) = 3$, $s_1(x) = 0$ và $s_2(x) = 5$, và hai phép gán bằng nhau ở các chỗ khác.
 3. Định nghĩa nói rằng $\sigma$ đúng khi mỗi phép gán thỏa mãn nó. Theo @thm:fol-coincidence, hoặc mọi phép gán thỏa mãn $\sigma$ hoặc không phép gán nào thỏa mãn, nên “sai” có nghĩa là “không phép gán nào thỏa mãn $\sigma$”, và $\mathfrak{A} \models \neg \sigma$ đúng chính xác khi $\sigma$ không đúng.
 :::
@@ -147,7 +147,7 @@ Với $n = 4$ chương trình kiểm tra $2^{16} = 65\,536$ quan hệ, mỗi qua
 :::
 
 ::: solution exr:fol-homomorphism-positive
-1. Trước hết, $h(t^{\mathfrak{A}}[s]) = t^{\mathfrak{B}}[h \circ s]$ như trong chứng minh của @thm:fol-isomorphism-invariance. Với $R(t_1, \dots, t_n)$ dùng một chiều của mệnh đề 3. Với $t_1 = t_2$: nếu các giá trị trong $\mathfrak{A}$ bằng nhau, thì ảnh của chúng qua $h$ cũng bằng nhau. Với $\wedge$ và $\vee$ dùng giả thiết quy nạp. Với $\exists x \, \psi$: một nhân chứng $a$ trong $\mathfrak{A}$ cho nhân chứng $h(a)$ trong $\mathfrak{B}$, vì $h \circ (s(x \mid a)) = (h \circ s)(x \mid h(a))$. Với $\forall x \, \psi$: mỗi $b \in B$ là $h(a)$ với một $a$ nào đó, và $\psi$ đúng trong $\mathfrak{A}$ dưới $s(x \mid a)$, nên đúng trong $\mathfrak{B}$ dưới $(h \circ s)(x \mid b)$.
+1. Trước hết, $h(t^{\mathfrak{A}}[s]) = t^{\mathfrak{B}}[h \circ s]$ như trong chứng minh của @thm:fol-isomorphism-invariance. Với $R(t_1, \dots, t_n)$ dùng một chiều của mục 3. Với $t_1 = t_2$: nếu các giá trị trong $\mathfrak{A}$ bằng nhau, thì ảnh của chúng qua $h$ cũng bằng nhau. Với $\wedge$ và $\vee$ dùng giả thiết quy nạp. Với $\exists x \, \psi$: một nhân chứng $a$ trong $\mathfrak{A}$ cho nhân chứng $h(a)$ trong $\mathfrak{B}$, vì $h \circ (s(x \mid a)) = (h \circ s)(x \mid h(a))$. Với $\forall x \, \psi$: mỗi $b \in B$ là $h(a)$ với một $a$ nào đó, và $\psi$ đúng trong $\mathfrak{A}$ dưới $s(x \mid a)$, nên đúng trong $\mathfrak{B}$ dưới $(h \circ s)(x \mid b)$.
 2. Cho $A = B = \{0, 1\}$, $R^{\mathfrak{A}} = \varnothing$, $R^{\mathfrak{B}} = \{(0, 0)\}$, và $h$ là ánh xạ đồng nhất. Khi đó $\forall x \, \neg R(x, x)$ đúng trong $\mathfrak{A}$ và sai trong $\mathfrak{B}$.
 3. Tính toàn ánh chỉ được dùng trong trường hợp $\forall$. Tính đơn ánh không được dùng: trường hợp $=$ chỉ cần các phần tử bằng nhau có ảnh bằng nhau.
 :::
@@ -168,15 +168,15 @@ Với $n = 4$ chương trình kiểm tra $2^{16} = 65\,536$ quan hệ, mỗi qua
 ::: solution exr:fol-universal-substructure
 1. Cho $\sigma = \forall x_1 \cdots \forall x_n \, \theta$ đúng trong $\mathfrak{B}$, và cho $s$ là một phép gán cho $\mathfrak{A}$. Khi đó $s$ là một phép gán cho $\mathfrak{B}$, nên $\mathfrak{B} \models \theta[s]$, và $\mathfrak{A} \models \theta[s]$ theo @prop:fol-substructure-qf. Vì $s$ tùy ý, $\mathfrak{A} \models \sigma$.
 2. Các nhân chứng $a_1, \dots, a_n \in A$ cho $\theta$ trong $\mathfrak{A}$ là các phần tử của $B$, và $\theta$ đúng với chúng trong $\mathfrak{B}$ theo @prop:fol-substructure-qf.
-3. Ba tiên đề của một thứ tự toàn phần chặt đều phổ dụng. Một tập con khác rỗng cùng với thứ tự được cắt xuống nó là một cấu trúc con, theo @def:fol-substructure, nên phần 1 áp dụng được.
+3. Ba tiên đề của một thứ tự toàn phần ngặt đều phổ dụng. Một tập con khác rỗng cùng với thứ tự được cắt xuống nó là một cấu trúc con, theo @def:fol-substructure, nên phần 1 áp dụng được.
 4. Giả sử $\delta$ tương đương với một câu phổ dụng $\sigma$. Khi đó $(\mathbb{Q}, <) \models \sigma$, nên $(\mathbb{Z}, <) \models \sigma$ theo phần 1, nên $(\mathbb{Z}, <) \models \delta$. Điều này sai.
 :::
 
 ::: solution exr:fol-tarski-sequences
 1. Ánh xạ ngược gửi một dãy $(a_0, a_1, \dots)$ tới phép gán $v_i \mapsto a_i$.
-2. Một dãy $\bar a$ thỏa mãn $\forall v_i \, \varphi$ khi mỗi dãy $\bar b$ với $b_j = a_j$ cho mọi $j \neq i$ đều thỏa mãn $\varphi$; và nó thỏa mãn $\exists v_i \, \varphi$ khi có một $\bar b$ như vậy thỏa mãn. Qua song ánh của phần 1, các $\bar b$ này là các phép gán $s(v_i \mid b)$, nên các mệnh đề chính là các mệnh đề 6 và 7.
+2. Một dãy $\bar a$ thỏa mãn $\forall v_i \, \varphi$ khi mỗi dãy $\bar b$ với $b_j = a_j$ cho mọi $j \neq i$ đều thỏa mãn $\varphi$; và nó thỏa mãn $\exists v_i \, \varphi$ khi có một $\bar b$ như vậy thỏa mãn. Qua song ánh của phần 1, các $\bar b$ này là các phép gán $s(v_i \mid b)$, nên các mục chính là các mục 6 và 7.
 3. Đây là @thm:fol-coincidence, được chuyển qua song ánh của phần 1.
-4. Mệnh đề cho $\forall x \, \varphi$ cần biết, với mỗi phần tử $a$, liệu $\varphi$ có đúng khi $x$ mang nghĩa $a$ hay không. Nếu $\varphi$ có $x$ tự do, nó không phải là câu và không có giá trị chân lý riêng. Vậy một phép đệ quy phải định nghĩa một thứ gì đó cho mọi công thức, và sự thỏa mãn chính là thứ đó; chân lý khi đó là trường hợp riêng cho các câu.
+4. Mục cho $\forall x \, \varphi$ cần biết, với mỗi phần tử $a$, liệu $\varphi$ có đúng khi $x$ mang nghĩa $a$ hay không. Nếu $\varphi$ có $x$ tự do, nó không phải là câu và không có giá trị chân lý riêng. Vậy một phép đệ quy phải định nghĩa một thứ gì đó cho mọi công thức, và sự thỏa mãn chính là thứ đó; chân lý khi đó là trường hợp riêng cho các câu.
 :::
 
 ::: solution exr:fol-many-sorted

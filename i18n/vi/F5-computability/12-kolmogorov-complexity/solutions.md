@@ -66,11 +66,11 @@ import (
 func main() { fmt.Print(strings.Repeat("01", 4096)) }
 ```
 
-Tệp này có $98$ byte, tức $784$ bit, so với $C_D = 28$ và $8 \cdot 14 = 112$ bit từ `compress/flate`. Bộ công cụ Go, $D$ và bộ giải nén đều là các máy, nên @thm:kolm-invariance biến mỗi độ dài thành một chặn của $C$, với hằng số riêng của nó.
+Tệp này có $98$ byte, tức $784$ bit, so với $C_D = 28$ và $8 \cdot 14 = 112$ bit từ `compress/flate`. Bộ công cụ Go, $D$ và bộ giải nén đều là các máy, nên @thm:kolm-invariance biến mỗi độ dài thành một cận của $C$, với hằng số riêng của nó.
 :::
 
 ::: solution exr:kolm-reverse
-Hãy áp dụng ý 2 của @prop:kolm-upper cho $f(x) = x^R$. Vì $(x^R)^R = x$, cùng chặn đó đúng theo chiều ngược lại.
+Hãy áp dụng ý 2 của @prop:kolm-upper cho $f(x) = x^R$. Vì $(x^R)^R = x$, cùng cận đó đúng theo chiều ngược lại.
 :::
 
 ::: solution exr:kolm-double
@@ -123,7 +123,7 @@ Chaitin đo một hệ hình thức bằng kích thước của một chương t
 
 ::: solution exr:kolm-compute
 1. Các cặp $(C_D, 8 \cdot \text{flate})$ cho mẫu lặp, $\pi$ và các lần tung đồng xu là $(14, 72)$, $(65, 120)$, $(65, 112)$ với $n = 64$, và $(28, 112)$, $(8193, 8272)$, $(8193, 8272)$ với $n = 8192$. $D$ thắng mọi lần: chương trình in nguyên văn của nó chỉ tốn thêm một bit, còn `compress/flate` thêm các phần đầu.
-2. Mọi số đếm đều nằm dưới chặn của nó. `Count(n, 0)` bằng không với $n \le 9$, theo @chk:kolm-incompressible.
+2. Mọi số đếm đều nằm dưới cận của nó. `Count(n, 0)` bằng không với $n \le 9$, theo @chk:kolm-incompressible.
 3. $\Omega_{H, s}$ lần đầu đạt $3/4$ tại $s = 3$ và $7/8$ tại $s = 7$.
 :::
 

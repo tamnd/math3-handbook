@@ -304,7 +304,7 @@ Initial goal:
   ⊢ F4.Od 5
 ```
 
-Với mệnh đề đó, nó chứng minh được mục tiêu, và `aesop?` in ra các bước:
+Với mục đó, nó chứng minh được mục tiêu, và `aesop?` in ra các bước:
 
 ```lean
 inductive F4.Od : ℕ → Prop

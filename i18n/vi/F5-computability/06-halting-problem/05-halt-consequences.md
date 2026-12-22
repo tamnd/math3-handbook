@@ -49,7 +49,7 @@ Nếu $\Sigma$ tính được thì định lý với $f = \Sigma$ sẽ cho $\Sig
 @fig:halt-busy-beaver so sánh các giá trị đã biết với hai hàm tăng nhanh. Cho tới $n = 4$ các giá trị còn nhỏ: $\Sigma(4) = 13$ nhỏ hơn $2^4 = 16$. Tại $n = 5$, $\Sigma(5) = 4098$ lớn hơn $34$ lần $5! = 120$, và $S(5)$ gấp khoảng $393\,000$ lần số đó.
 
 ::: figure fig:halt-busy-beaver {fig=f5-halt-busy-beaver width=0.85}
-Các hàm hải ly bận rộn $\Sigma(n)$ và $S(n)$ với $n \le 5$, bên cạnh $2^n$ và $n!$, trên thang logarit. Các giá trị của $\Sigma$ và $S$ là các giá trị trong bảng ở Chương 2.
+Các hàm hải ly bận rộn $\Sigma(n)$ và $S(n)$ với $n \le 5$, bên cạnh $2^n$ và $n!$, trên thang lôgarit. Các giá trị của $\Sigma$ và $S$ là các giá trị trong bảng ở Chương 2.
 :::
 
 ## Các hàm không có mở rộng toàn phần

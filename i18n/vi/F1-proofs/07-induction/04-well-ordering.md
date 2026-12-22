@@ -83,7 +83,7 @@ Ta chứng minh rằng mỗi $n \geq 2$ đều có một ước nguyên tố. Gi
 :::
 
 ::: pitfall pit:ind-not-well-ordered
-Nguyên lý sắp thứ tự tốt là một sự kiện về $\mathbb{N}$, và về các tập số nguyên bị chặn dưới, chẳng hạn $\{n \in \mathbb{Z} : n \geq -5\}$. Nó sai với $\mathbb{Z}$, và với các số hữu tỉ dương hay các số thực dương. Một lập luận phản ví dụ nhỏ nhất trên các tập này không chứng minh được gì, vì phản ví dụ nhỏ nhất có thể không tồn tại. Trước khi viết “gọi $n$ là phản ví dụ nhỏ nhất”, hãy kiểm tra rằng các phản ví dụ tạo thành một tập số tự nhiên khác rỗng, hoặc một tập số nguyên lớn hơn một chặn cố định.
+Nguyên lý sắp thứ tự tốt là một sự kiện về $\mathbb{N}$, và về các tập số nguyên bị chặn dưới, chẳng hạn $\{n \in \mathbb{Z} : n \geq -5\}$. Nó sai với $\mathbb{Z}$, và với các số hữu tỉ dương hay các số thực dương. Một lập luận phản ví dụ nhỏ nhất trên các tập này không chứng minh được gì, vì phản ví dụ nhỏ nhất có thể không tồn tại. Trước khi viết “gọi $n$ là phản ví dụ nhỏ nhất”, hãy kiểm tra rằng các phản ví dụ tạo thành một tập số tự nhiên khác rỗng, hoặc một tập số nguyên lớn hơn một cận cố định.
 :::
 
 ::: check chk:ind-well-ordering

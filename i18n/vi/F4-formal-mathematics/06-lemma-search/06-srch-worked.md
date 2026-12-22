@@ -40,7 +40,7 @@ error: `exact?` could not close the goal. Try `apply?` to see partial suggestion
 
 ## Bước 3: một mẫu
 
-Truy vấn Loogle `⊢ Real.log (1 + _) < _` không tìm ra khai báo nào trong 27 khai báo dùng các hằng của nó. Truy vấn lỏng hơn `Real.log (1 + _)` tìm ra 15 bổ đề. Một trong số đó là `Real.log_one_add_le_self`, phát biểu $\ln(1 + x) \le x$ với $x > -1$. Nhưng đây là bất đẳng thức không chặt, và ở phiên bản cố định `#check` báo `Unknown constant`: bổ đề mới hơn phiên bản cố định, như Mục 6.3 đã cảnh báo. Vậy không lần nào trong ba lần tìm kiếm tìm ra một bổ đề cho mục tiêu như nó được phát biểu.
+Truy vấn Loogle `⊢ Real.log (1 + _) < _` không tìm ra khai báo nào trong 27 khai báo dùng các hằng của nó. Truy vấn lỏng hơn `Real.log (1 + _)` tìm ra 15 bổ đề. Một trong số đó là `Real.log_one_add_le_self`, phát biểu $\ln(1 + x) \le x$ với $x > -1$. Nhưng đây là bất đẳng thức không ngặt, và ở phiên bản cố định `#check` báo `Unknown constant`: bổ đề mới hơn phiên bản cố định, như Mục 6.3 đã cảnh báo. Vậy không lần nào trong ba lần tìm kiếm tìm ra một bổ đề cho mục tiêu như nó được phát biểu.
 
 ## Bước 4: đổi mục tiêu
 

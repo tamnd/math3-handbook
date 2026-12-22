@@ -132,18 +132,18 @@ check (zero, nil) ⇐ Σ(n : Nat). Vec (succ n)
 dept: Vec zero and Vec (succ zero) are not convertible
 ```
 
-## Chuẩn hóa bằng định giá
+## Chuẩn hóa bằng tính giá trị
 
-**Chuẩn hóa bằng định giá** gán cho một hạng thức một nghĩa trong ngôn ngữ chủ rồi đọc ngược nó thành một hạng thức chuẩn tắc. Một λ trở thành một bao đóng Go, nên ngôn ngữ chủ thực hiện mỗi bước β. Một giá trị là một bao đóng, một cặp, một loại, một kiểu Π hoặc kiểu Σ, hoặc một giá trị trung tính có một biến ở đầu.
+**Chuẩn hóa bằng tính giá trị** gán cho một hạng thức một nghĩa trong ngôn ngữ chủ rồi đọc ngược nó thành một hạng thức chuẩn tắc. Một λ trở thành một bao đóng Go, nên ngôn ngữ chủ thực hiện mỗi bước β. Một giá trị là một bao đóng, một cặp, một loại, một kiểu Π hoặc kiểu Σ, hoặc một giá trị trung tính có một biến ở đầu.
 
-::: algorithm alg:dept-nbe (Chuẩn hóa bằng định giá)
+::: algorithm alg:dept-nbe (Chuẩn hóa bằng tính giá trị)
 Đầu vào: một hạng thức $t$ và một giá trị cho mỗi biến tự do. Đầu ra: dạng chuẩn tắc của $t$.
 
-1. Định giá. Một biến nhận giá trị của nó, và một hằng được định nghĩa nhận giá trị của định nghĩa của nó. Một λ trở thành một bao đóng định giá thân với đối số của nó được thêm vào. Với $f\,a$, gọi bao đóng của $f$ trên giá trị của $a$, hoặc dựng một phép áp dụng trung tính nếu $f$ không cho bao đóng. Các phép chiếu tương tự, và một chú thích kiểu $(c : A)$ được định giá như $c$.
+1. Tính giá trị. Một biến nhận giá trị của nó, và một hằng được định nghĩa nhận giá trị của định nghĩa của nó. Một λ trở thành một bao đóng tính giá trị của thân với đối số của nó được thêm vào. Với $f\,a$, gọi bao đóng của $f$ trên giá trị của $a$, hoặc dựng một phép áp dụng trung tính nếu $f$ không cho bao đóng. Các phép chiếu tương tự, và một chú thích kiểu $(c : A)$ có giá trị như $c$.
 2. Đọc ngược. Với một bao đóng, gọi nó trên một biến trung tính mới $y$, đọc ngược kết quả $N$, và trả về $\lambda y.\,N$; các kiểu Π và kiểu Σ tương tự. Các giá trị khác được đọc ngược từng phần.
 :::
 
-Các trường hợp chính của phép định giá là
+Các trường hợp chính của phép tính giá trị là
 
 ```go file=examples/F7/dept/nbe.go region=dept-eval
 case *Lam:
@@ -177,7 +177,7 @@ case *NApp:
     return &App{Quote(used, v.F), Quote(used, v.Arg)}
 ```
 
-và `Normalize` định giá rồi đọc ngược. @fig:dept-nbe theo dõi hạng thức đầu tiên trong bốn hạng thức sau; hạng thức thứ ba cho thấy một phép đổi tên tránh bắt biến:
+và `Normalize` tính giá trị rồi đọc ngược. @fig:dept-nbe theo dõi hạng thức đầu tiên trong bốn hạng thức sau; hạng thức thứ ba cho thấy một phép đổi tên tránh bắt biến:
 
 ```text
 (λf x. f (f x)) (λy. succ y)  ⇝  λx. succ (succ x)
@@ -187,18 +187,18 @@ fst ((λz. z), w) a  ⇝  a
 ```
 
 ::: figure fig:dept-nbe {fig=f7-dept-nbe width=1.0}
-Chuẩn hóa bằng định giá của $(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$. Phép định giá cho một bao đóng. Phép đọc ngược gọi nó trên một biến mới $x$, được giá trị trung tính $\mathrm{succ}\,(\mathrm{succ}\,x)$, và đọc ngược giá trị đó dưới $\lambda x$.
+Chuẩn hóa bằng tính giá trị của $(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$. Phép tính giá trị cho một bao đóng. Phép đọc ngược gọi nó trên một biến mới $x$, được giá trị trung tính $\mathrm{succ}\,(\mathrm{succ}\,x)$, và đọc ngược giá trị đó dưới $\lambda x$.
 :::
 
-::: proposition prop:dept-nbe (Chuẩn hóa bằng định giá là đúng)
+::: proposition prop:dept-nbe (Chuẩn hóa bằng tính giá trị là đúng)
 Cho $t$ là một hạng thức chuẩn hóa mạnh. Khi đó @alg:dept-nbe trên $t$, với mỗi biến tự do được gửi tới chính nó như một giá trị trung tính, dừng và trả về dạng chuẩn tắc của $t$ sai khác tên các biến bị buộc.
 :::
 
 ::: proof
-Đọc mỗi giá trị $v$ như một hạng thức $\lceil v \rceil$. Một bao đóng định giá $b$ trong $\rho$ mở rộng thêm $x$ là $(\lambda x.\,b)[\rho]$, trong đó $[\rho]$ đặt hạng thức của $\rho(y)$ vào mỗi $y$ tự do, còn các giá trị khác được đọc từng phần. Thứ nhất, nếu phép định giá $u$ trong $\rho$ cho $v$, thì $u[\rho] \twoheadrightarrow \lceil v \rceil$. Chứng minh bằng quy nạp theo phép định giá, và trường hợp chính là $u = f\,a$ trong đó $f$ cho một bao đóng của $\lambda x.\,b$ trong $\sigma$, $a$ cho $w$, và lời gọi cho $v$. Khi đó $u[\rho] \twoheadrightarrow ((\lambda x.\,b)[\sigma])\,\lceil w \rceil$, một bước β cho $b[\sigma, x := \lceil w \rceil]$, và giả thiết quy nạp cho $\twoheadrightarrow \lceil v \rceil$. Với $u = (c : A)$, một bước xóa cho $c[\rho]$. Thứ hai, kết quả đọc ngược $N$ của $v$ thỏa $\lceil v \rceil \twoheadrightarrow N$: với một bao đóng, đây là khẳng định thứ nhất dưới $\lambda y$, vì $(\lambda x.\,b)[\rho] = \lambda y.\,b[\rho, x := y]$ sai khác tên biến bị buộc. Và $N$ chuẩn tắc, vì một giá trị trung tính có một biến ở đầu. Vậy $t \twoheadrightarrow N$ với $N$ chuẩn tắc, và $N$ là dạng chuẩn tắc của $t$ nhờ tính hợp lưu. Về tính dừng, các lời gọi bao đóng, các phép chiếu của cặp, các chú thích kiểu bị xóa và các hằng được mở ra trong một lần chạy tạo thành một dãy rút gọn xuất phát từ $t$, và dãy này hữu hạn. Giữa hai bước như vậy, lần chạy chỉ làm một số bị chặn các bước khác.
+Đọc mỗi giá trị $v$ như một hạng thức $\lceil v \rceil$. Một bao đóng tính giá trị của $b$ trong $\rho$ mở rộng thêm $x$ là $(\lambda x.\,b)[\rho]$, trong đó $[\rho]$ đặt hạng thức của $\rho(y)$ vào mỗi $y$ tự do, còn các giá trị khác được đọc từng phần. Thứ nhất, nếu phép tính giá trị của $u$ trong $\rho$ cho $v$, thì $u[\rho] \twoheadrightarrow \lceil v \rceil$. Chứng minh bằng quy nạp theo phép tính giá trị, và trường hợp chính là $u = f\,a$ trong đó $f$ cho một bao đóng của $\lambda x.\,b$ trong $\sigma$, $a$ cho $w$, và lời gọi cho $v$. Khi đó $u[\rho] \twoheadrightarrow ((\lambda x.\,b)[\sigma])\,\lceil w \rceil$, một bước β cho $b[\sigma, x := \lceil w \rceil]$, và giả thiết quy nạp cho $\twoheadrightarrow \lceil v \rceil$. Với $u = (c : A)$, một bước xóa cho $c[\rho]$. Thứ hai, kết quả đọc ngược $N$ của $v$ thỏa $\lceil v \rceil \twoheadrightarrow N$: với một bao đóng, đây là khẳng định thứ nhất dưới $\lambda y$, vì $(\lambda x.\,b)[\rho] = \lambda y.\,b[\rho, x := y]$ sai khác tên biến bị buộc. Và $N$ chuẩn tắc, vì một giá trị trung tính có một biến ở đầu. Vậy $t \twoheadrightarrow N$ với $N$ chuẩn tắc, và $N$ là dạng chuẩn tắc của $t$ nhờ tính hợp lưu. Về tính dừng, các lời gọi bao đóng, các phép chiếu của cặp, các chú thích kiểu bị xóa và các hằng được mở ra trong một lần chạy tạo thành một dãy rút gọn xuất phát từ $t$, và dãy này hữu hạn. Giữa hai bước như vậy, lần chạy chỉ làm một số bị chặn các bước khác.
 :::
 
-Tính chuẩn hóa mạnh là cần thiết: phép định giá tính mỗi đối số trước, nên trên $(\lambda x.\,y)\,\Omega$ nó không dừng (@prop:ulc-omega). Bộ kiểm tra chỉ chuẩn hóa các hạng thức có kiểu, và chúng chuẩn hóa mạnh theo @rem:dept-sn-hypothesis, nên `conv` quyết định phép chuyển đổi theo phần 2 của @thm:dept-decidable.
+Tính chuẩn hóa mạnh là cần thiết: phép tính giá trị tính mỗi đối số trước, nên trên $(\lambda x.\,y)\,\Omega$ nó không dừng (@prop:ulc-omega). Bộ kiểm tra chỉ chuẩn hóa các hạng thức có kiểu, và chúng chuẩn hóa mạnh theo @rem:dept-sn-hypothesis, nên `conv` quyết định phép chuyển đổi theo phần 2 của @thm:dept-decidable.
 
 ::: check chk:dept-checking
 1. Vì sao quy tắc chuyển đổi không theo cú pháp?

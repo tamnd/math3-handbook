@@ -24,7 +24,7 @@ Vậy $X$ đồng cuối trong $\alpha$ khi không phần tử nào của $\alph
 ::: lean def:cof-cofinality
 :::
 
-Số thứ tự $\alpha$ là một tập con đồng cuối của chính nó, nên $\operatorname{cf} \alpha \le \alpha$. Nếu $X$ là một tập con đồng cuối có kiểu $\operatorname{cf} \alpha$, phép liệt kê $X$ theo thứ tự tăng là một ánh xạ đồng cuối tăng chặt từ $\operatorname{cf} \alpha$ vào $\alpha$.
+Số thứ tự $\alpha$ là một tập con đồng cuối của chính nó, nên $\operatorname{cf} \alpha \le \alpha$. Nếu $X$ là một tập con đồng cuối có kiểu $\operatorname{cf} \alpha$, phép liệt kê $X$ theo thứ tự tăng là một ánh xạ đồng cuối tăng ngặt từ $\operatorname{cf} \alpha$ vào $\alpha$.
 
 ::: example ex:cof-small (Các độ đồng cuối nhỏ)
 1. $\operatorname{cf} 0 = 0$, vì $\emptyset$ đồng cuối trong $0$.
@@ -47,7 +47,7 @@ Cho $\beta$ và $\alpha$ là các số thứ tự. Nếu một hàm $h : \beta \
 :::
 
 ::: proof
-Gọi $\xi < \beta$ là một kỷ lục nếu $h(\eta) < h(\xi)$ với mỗi $\eta < \xi$, và cho $R$ là tập các kỷ lục. Ánh xạ $h$ tăng chặt trên $R$. Vậy $h[R]$ có kiểu thứ tự của $R$, kiểu này nhiều nhất là $\beta$, vì $R \subseteq \beta$.
+Gọi $\xi < \beta$ là một kỷ lục nếu $h(\eta) < h(\xi)$ với mỗi $\eta < \xi$, và cho $R$ là tập các kỷ lục. Ánh xạ $h$ tăng ngặt trên $R$. Vậy $h[R]$ có kiểu thứ tự của $R$, kiểu này nhiều nhất là $\beta$, vì $R \subseteq \beta$.
 
 Ta chỉ ra rằng $h[R]$ đồng cuối trong $\alpha$. Cho $\gamma < \alpha$. Có một $\xi$ với $h(\xi) \ge \gamma$, vì $h$ đồng cuối. Lấy $\xi$ nhỏ nhất như thế. Với mỗi $\eta < \xi$, ta có $h(\eta) < \gamma \le h(\xi)$, nên $\xi$ là một kỷ lục, và $h(\xi) \in h[R]$ nằm tại hoặc trên $\gamma$. Vậy $\operatorname{cf} \alpha$ nhiều nhất là kiểu của $h[R]$, và kiểu này nhiều nhất là $\beta$.
 :::
@@ -64,7 +64,7 @@ Cho $\alpha$ là một số thứ tự.
 :::
 
 ::: proof
-1. Đặt $\theta = \operatorname{cf} \alpha$, và cho $f : \theta \to \alpha$ tăng chặt và đồng cuối. Cho $g : |\theta| \to \theta$ là một song ánh. Ánh xạ $f \circ g$ có cùng tập giá trị với $f$, nên nó đồng cuối trong $\alpha$, và @lem:cof-any-map cho $\theta \le |\theta|$. Vậy $\theta = |\theta|$, và $\theta$ là một bản số.
+1. Đặt $\theta = \operatorname{cf} \alpha$, và cho $f : \theta \to \alpha$ tăng ngặt và đồng cuối. Cho $g : |\theta| \to \theta$ là một song ánh. Ánh xạ $f \circ g$ có cùng tập giá trị với $f$, nên nó đồng cuối trong $\alpha$, và @lem:cof-any-map cho $\theta \le |\theta|$. Vậy $\theta = |\theta|$, và $\theta$ là một bản số.
 2. Đây là @exr:cof-cof-cof.
 3. Một tập con hữu hạn khác rỗng của một số thứ tự giới hạn $\alpha$ có một phần tử lớn nhất $\gamma$, và $\gamma + 1 < \alpha$ nằm trên nó. Vậy một tập con đồng cuối của $\alpha$ là vô hạn.
 :::

@@ -23,7 +23,7 @@ Sau chương này bạn có thể:
 - chứng minh rằng $C$ không tính được nhưng tính được từ trên;
 - chứng minh định lý bất toàn của Chaitin;
 - định nghĩa $K(x)$ và $\Omega$, và quyết định bài toán dừng từ các bit của $\Omega$;
-- chứng minh các chặn dưới bằng các xâu không nén được.
+- chứng minh các cận dưới bằng các xâu không nén được.
 
 ## Kiến thức cần có
 

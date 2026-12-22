@@ -13,7 +13,7 @@ Trong $\mathsf{Set}$, một ánh xạ $X \times A \to B$ cũng chính là một 
 ::: definition def:mcc-closed (Phạm trù monoidal đóng)
 Một phạm trù monoidal $\mathcal{C}$ là một **phạm trù monoidal đóng** khi với mỗi vật $A$, hàm tử $- \otimes A \colon \mathcal{C} \to \mathcal{C}$ có một liên hợp phải $[A, -]$. Như vậy có các song ánh
 $$ \mathcal{C}(X \otimes A, Y) \cong \mathcal{C}(X, [A, Y]) , $$ {#eq:mcc-closed}
-tự nhiên theo $X$ và $Y$. Vật $[A, Y]$ là **hom trong** của $A$ và $Y$. Đối đơn vị của phép liên hợp là phép thế giá trị $\operatorname{ev} \colon [A, Y] \otimes A \to Y$.
+tự nhiên theo $X$ và $Y$. Vật $[A, Y]$ là **hom trong** của $A$ và $Y$. Đối đơn vị của phép liên hợp là phép lấy giá trị $\operatorname{ev} \colon [A, Y] \otimes A \to Y$.
 :::
 
 ::: lean def:mcc-closed
@@ -34,10 +34,10 @@ Với các ánh xạ tuyến tính $a \colon U' \to U$ và $k \colon W \to W'$, 
 ::: lean thm:mcc-vect-closed
 :::
 
-Cùng chứng minh đó áp dụng được cho các nhóm abel với $\operatorname{Hom}(A, B)$ và cho các môđun trên một vành giao hoán. @fig:mcc-evaluation biểu diễn phép thế giá trị cho $\mathbb{Q}^2$ dưới dạng một ma trận.
+Cùng chứng minh đó áp dụng được cho các nhóm abel với $\operatorname{Hom}(A, B)$ và cho các môđun trên một vành giao hoán. @fig:mcc-evaluation biểu diễn phép lấy giá trị cho $\mathbb{Q}^2$ dưới dạng một ma trận.
 
 ::: figure fig:mcc-evaluation {fig=f6-mcc-evaluation width=0.95}
-Cấu xạ thế giá trị của một vật lũy thừa trong $\mathsf{Set}$ và của hom trong trong $\mathsf{Vect}_{\mathbb{Q}}$. (a) Ánh xạ $\operatorname{ev} \colon Z^Y \times Y \to Z$ với $Y = \{0, 1\}$ và $Z = \{0, 1\}$. Mỗi hàng là một ánh xạ $g \colon Y \to Z$, viết thành cặp $(g(0), g(1))$, và phần tử ở cột $y$ là $\operatorname{ev}(g, y) = g(y)$. (b) Ánh xạ tuyến tính $\operatorname{ev} \colon \operatorname{Hom}(\mathbb{Q}^2, \mathbb{Q}^2) \otimes \mathbb{Q}^2 \to \mathbb{Q}^2$ dưới dạng một ma trận $2 \times 8$. Vectơ cơ sở $E_{ij} \otimes e_k$ đi đến $e_i$ khi $j = k$ và đến $0$ trong trường hợp còn lại, trong đó $E_{ij}$ là ma trận đơn vị cơ sở. Chương trình kiểm tra rằng $\operatorname{ev}(A \otimes v) = A v$ với mọi ma trận nguyên $A$ và mọi vectơ $v$ có các phần tử từ $-2$ đến $2$. Nó kiểm tra trong $\mathsf{Set}$ rằng $f = \operatorname{ev} \circ (\hat{f} \times 1_Y)$ với mọi $16$ ánh xạ $f \colon Y \times Y \to Z$.
+Cấu xạ lấy giá trị của một vật lũy thừa trong $\mathsf{Set}$ và của hom trong trong $\mathsf{Vect}_{\mathbb{Q}}$. (a) Ánh xạ $\operatorname{ev} \colon Z^Y \times Y \to Z$ với $Y = \{0, 1\}$ và $Z = \{0, 1\}$. Mỗi hàng là một ánh xạ $g \colon Y \to Z$, viết thành cặp $(g(0), g(1))$, và phần tử ở cột $y$ là $\operatorname{ev}(g, y) = g(y)$. (b) Ánh xạ tuyến tính $\operatorname{ev} \colon \operatorname{Hom}(\mathbb{Q}^2, \mathbb{Q}^2) \otimes \mathbb{Q}^2 \to \mathbb{Q}^2$ dưới dạng một ma trận $2 \times 8$. Vectơ cơ sở $E_{ij} \otimes e_k$ đi đến $e_i$ khi $j = k$ và đến $0$ trong trường hợp còn lại, trong đó $E_{ij}$ là ma trận đơn vị cơ sở. Chương trình kiểm tra rằng $\operatorname{ev}(A \otimes v) = A v$ với mọi ma trận nguyên $A$ và mọi vectơ $v$ có các phần tử từ $-2$ đến $2$. Nó kiểm tra trong $\mathsf{Set}$ rằng $f = \operatorname{ev} \circ (\hat{f} \times 1_Y)$ với mọi $16$ ánh xạ $f \colon Y \times Y \to Z$.
 :::
 
 Không phải phạm trù monoidal nào cũng đóng. Trong $(\mathsf{Set}, +, \varnothing)$, hàm tử $- + A$ sẽ là một liên hợp trái, và một liên hợp trái bảo toàn đối giới hạn (@thm:adj-preserves-limits), chẳng hạn vật đầu. Nhưng $\varnothing + A \cong A$ không phải vật đầu khi $A$ khác rỗng.
@@ -131,13 +131,13 @@ Khi đó $x \in q^{-1}(V)$ và $|y| < \delta$, nên $(q(x), y)$ thuộc ảnh. N
 @fig:mcc-not-ccc vẽ $U$ gần bốn số nguyên.
 
 ::: figure fig:mcc-not-ccc {fig=f6-mcc-not-ccc width=0.95}
-Tích của một ánh xạ thương với $\mathbb{Q}$ không nhất thiết là một ánh xạ thương, vẽ phác. (a) Ánh xạ thương $q \colon \mathbb{R} \to \mathbb{R}/\mathbb{Z}$ co các số nguyên lại thành một điểm $\ast$. Không gian $\mathbb{R}/\mathbb{Z}$ là một bó hoa các đường tròn, mỗi đường tròn ứng với một đoạn $[n, n + 1]$. (b) Một tập mở $U$ của $\mathbb{R} \times \mathbb{Q}$ chứa $\mathbb{Z} \times \mathbb{Q}$, vẽ với $n = 1, 2, 3, 4$. Gần $\{n\} \times \mathbb{Q}$, tập $U$ là miền $|x - n| < |y - c_n|$ với $c_n = \sqrt{2}/(2n)$, bị thắt lại tại độ cao vô tỷ $c_n$. Tập $U$ là một hợp của các thớ của $q \times 1$, nhưng ảnh của nó không mở gần $(\ast, 0)$: mỗi dải $|y| < \delta$ chứa các điểm $(x, y)$ với $|y - c_n| \le |x - n| < 1/4$, và các điểm này nằm ngoài $U$. Chương trình kiểm tra bằng số học hữu tỷ chính xác rằng $U$ chứa $\{n\} \times \mathbb{Q}$ tại các độ cao mẫu, và tìm được các điểm như vậy nằm ngoài $U$ với $\delta = 1/2^k$, $k$ lên đến $6$.
+Tích của một ánh xạ thương với $\mathbb{Q}$ không nhất thiết là một ánh xạ thương, vẽ phác. (a) Ánh xạ thương $q \colon \mathbb{R} \to \mathbb{R}/\mathbb{Z}$ co các số nguyên lại thành một điểm $\ast$. Không gian $\mathbb{R}/\mathbb{Z}$ là một bó đường tròn, mỗi đường tròn ứng với một đoạn $[n, n + 1]$. (b) Một tập mở $U$ của $\mathbb{R} \times \mathbb{Q}$ chứa $\mathbb{Z} \times \mathbb{Q}$, vẽ với $n = 1, 2, 3, 4$. Gần $\{n\} \times \mathbb{Q}$, tập $U$ là miền $|x - n| < |y - c_n|$ với $c_n = \sqrt{2}/(2n)$, bị thắt lại tại độ cao vô tỷ $c_n$. Tập $U$ là một hợp của các thớ của $q \times 1$, nhưng ảnh của nó không mở gần $(\ast, 0)$: mỗi dải $|y| < \delta$ chứa các điểm $(x, y)$ với $|y - c_n| \le |x - n| < 1/4$, và các điểm này nằm ngoài $U$. Chương trình kiểm tra bằng số học hữu tỷ chính xác rằng $U$ chứa $\{n\} \times \mathbb{Q}$ tại các độ cao mẫu, và tìm được các điểm như vậy nằm ngoài $U$ với $\delta = 1/2^k$, $k$ lên đến $6$.
 :::
 
 Một số không gian vẫn có lũy thừa, nhờ luật mũ của G1.
 
 ::: proposition prop:mcc-exponential-law (Không gian compact địa phương có lũy thừa)
-Cho $A$ là một không gian Hausdorff compact địa phương. Khi đó $- \times A \colon \mathsf{Top} \to \mathsf{Top}$ có liên hợp phải $C(A, -)$, với tôpô compact-mở, và đối đơn vị của nó là ánh xạ thế giá trị.
+Cho $A$ là một không gian Hausdorff compact địa phương. Khi đó $- \times A \colon \mathsf{Top} \to \mathsf{Top}$ có liên hợp phải $C(A, -)$, với tôpô compact-mở, và đối đơn vị của nó là ánh xạ lấy giá trị.
 :::
 
 ::: proof

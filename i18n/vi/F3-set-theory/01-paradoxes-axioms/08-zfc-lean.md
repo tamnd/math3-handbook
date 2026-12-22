@@ -20,7 +20,7 @@ example (x : ZFSet) : x ∉ (∅ : ZFSet) :=
   ZFSet.notMem_empty x
 ```
 
-Đoạn mã đầu là tiên đề mở rộng: từ giả thiết `h`, nói rằng `x` và `y` có cùng các phần tử, định lý `ZFSet.ext` cho `x = y`. Đoạn thứ hai nói rằng tập rỗng `∅` của `ZFSet` không có phần tử nào. Từ `example` phát biểu một sự kiện và chứng minh nó mà không đặt tên, và hạng thức sau `:=` là chứng minh.
+Đoạn mã đầu là tiên đề ngoại diên: từ giả thiết `h`, nói rằng `x` và `y` có cùng các phần tử, định lý `ZFSet.ext` cho `x = y`. Đoạn thứ hai nói rằng tập rỗng `∅` của `ZFSet` không có phần tử nào. Từ `example` phát biểu một sự kiện và chứng minh nó mà không đặt tên, và hạng thức sau `:=` là chứng minh.
 
 ## Các tiên đề tạo ra tập
 

@@ -89,7 +89,7 @@ for _, y := range Members(x) {
 return r
 ```
 
-Mỗi phần tử của $x$ có mã nhỏ hơn $x$, nên phép đệ quy dừng. Một phần tử $y$ của $x$ có mã nhỏ hơn độ dài bit của $x$, và bằng quy nạp $\operatorname{rank}(x)$ không vượt quá độ dài bit của $x$. Các phép kiểm thử kiểm tra chặn này với mọi mã nhỏ hơn $65536$. Chúng cũng kiểm tra @prop:cum-rank-properties, phần 1: mã $x$ là một tập con của $V_{\operatorname{rank}(x)}$ và không phải của tầng nào nhỏ hơn. Bao đóng bắc cầu của một tập được mã hóa đến từ một phép tìm kiếm gom các phần tử của các phần tử.
+Mỗi phần tử của $x$ có mã nhỏ hơn $x$, nên phép đệ quy dừng. Một phần tử $y$ của $x$ có mã nhỏ hơn độ dài bit của $x$, và bằng quy nạp $\operatorname{rank}(x)$ không vượt quá độ dài bit của $x$. Các phép kiểm thử kiểm tra cận này với mọi mã nhỏ hơn $65536$. Chúng cũng kiểm tra @prop:cum-rank-properties, phần 1: mã $x$ là một tập con của $V_{\operatorname{rank}(x)}$ và không phải của tầng nào nhỏ hơn. Bao đóng bắc cầu của một tập được mã hóa đến từ một phép tìm kiếm gom các phần tử của các phần tử.
 
 ::: algorithm alg:cum-transitive-closure (Bao đóng bắc cầu của một tập được mã hóa)
 1. đầu vào: mã $x$ của một tập hữu hạn di truyền

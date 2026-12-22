@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:pnp-feasible
 1. Một bộ đếm nhị phân đếm các chữ số $1$. Theo chiều ngược lại, máy ghi $t \ge 2^{k - 1}$ ký hiệu cho một biểu diễn có độ dài $k$.
 2. Để tìm một mã $u$ của $N$ với $p(|u|) < 2^{|u|}$.
-3. Không phải như đã viết, vì nó dùng chặn thời gian của $D$. Khi bỏ các đồng hồ, nó trở thành chứng minh của @thm:halt-halting.
+3. Không phải như đã viết, vì nó dùng cận thời gian của $D$. Khi bỏ các đồng hồ, nó trở thành chứng minh của @thm:halt-halting.
 :::
 
 ::: answer chk:pnp-cook-levin
@@ -56,7 +56,7 @@ Một hàng $p, (a, b) \mapsto (a', b'), D_1 D_2, p'$ tác động lên cả hai
 :::
 
 ::: solution exr:pnp-simulation
-$197 \cdot (128 + 392 + 4 + 5) + 131 = 104\,344$, khoảng bốn lần $26\,467$. Chặn này cho phép các dấu đánh dấu đi ra xa ở mọi vòng, điều mà thực tế chúng không làm.
+$197 \cdot (128 + 392 + 4 + 5) + 131 = 104\,344$, khoảng bốn lần $26\,467$. Cận này cho phép các dấu đánh dấu đi ra xa ở mọi vòng, điều mà thực tế chúng không làm.
 :::
 
 ::: solution exr:pnp-np-sigma
@@ -76,15 +76,15 @@ Với một bộ đếm nhị phân, $t < 2^m$ bước được mô phỏng, m�
 :::
 
 ::: solution exr:pnp-multitape-general
-Với $n \le t$ và $t + 1 \le 2t$, ta có $(t + 1)(4t + 2k + 5) \le 8t^2 + (4k + 10)t \le (4k + 18) t^2$ và $2t + 3 \le 5t^2$. Nếu $t < n$, chặn không vượt quá $(t + 1)(4n + 2k + 5) + 2n + 3 = O(n (t + 1))$, nên thời gian là $O((n + t)^2)$ trong mọi trường hợp.
+Với $n \le t$ và $t + 1 \le 2t$, ta có $(t + 1)(4t + 2k + 5) \le 8t^2 + (4k + 10)t \le (4k + 18) t^2$ và $2t + 3 \le 5t^2$. Nếu $t < n$, cận không vượt quá $(t + 1)(4n + 2k + 5) + 2n + 3 = O(n (t + 1))$, nên thời gian là $O((n + t)^2)$ trong mọi trường hợp.
 :::
 
 ::: solution exr:pnp-register-div
-Phép chia đặt tính so sánh và trừ $R_k$ đã dịch một lần cho mỗi chữ số trong $b$ chữ số của $R_j$, mỗi lần $O(\lambda)$ bước. Vậy nó tốn $O(\lambda^2)$, như $\mathrm{mul}$, và chặn $c(n + C)^2$ vẫn giữ nguyên.
+Phép chia đặt tính so sánh và trừ $R_k$ đã dịch một lần cho mỗi chữ số trong $b$ chữ số của $R_j$, mỗi lần $O(\lambda)$ bước. Vậy nó tốn $O(\lambda^2)$, như $\mathrm{mul}$, và cận $c(n + C)^2$ vẫn giữ nguyên.
 :::
 
 ::: solution exr:pnp-two-way-tableau
-Ta dùng các ô $-T, \dots, T$, và quy tắc cục bộ không có trường hợp đặc biệt ở ô $0$. Trong @eq:pnp-tableau-count, ta thay $(T + 1)^2$ ô của (a) bằng $(T + 1)(2T + 1)$, $T + 1$ mệnh đề (b) bằng $2T + 1$, và $T - 1$ ô bên trong của (c) bằng $2T - 1$. Số mệnh đề vẫn là $O(T^2)$.
+Ta dùng các ô $-T, \dots, T$, và quy tắc cục bộ không có trường hợp đặc biệt ở ô $0$. Trong @eq:pnp-tableau-count, ta thay $(T + 1)^2$ ô của (a) bằng $(T + 1)(2T + 1)$, $T + 1$ mệnh đề tuyển (b) bằng $2T + 1$, và $T - 1$ ô bên trong của (c) bằng $2T - 1$. Số mệnh đề tuyển vẫn là $O(T^2)$.
 :::
 
 ::: solution exr:pnp-conp
@@ -105,7 +105,7 @@ Ta liệt kê các máy có lời sấm $M_1, M_2, \dots$ với đồng hồ $n^
 
 ::: solution exr:pnp-compute
 1. $8$, đó là các từ có số lẻ chữ số $1$.
-2. $8449$, $12\,147$, $16\,519$, $21\,565$, $27\,285$ và $33\,679$, đúng như @eq:pnp-tableau-count cho. Vì $337 (T + 1)^2 - N = 683 T + 268$, tỉ số tiến tới $337 = 67 + 270$, tức là số mệnh đề (a) của một ô và (c) của một ô bên trong.
+2. $8449$, $12\,147$, $16\,519$, $21\,565$, $27\,285$ và $33\,679$, đúng như @eq:pnp-tableau-count cho. Vì $337 (T + 1)^2 - N = 683 T + 268$, tỉ số tiến tới $337 = 67 + 270$, tức là số mệnh đề tuyển (a) của một ô và (c) của một ô bên trong.
 :::
 
 ::: solution exr:pnp-lean

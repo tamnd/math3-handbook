@@ -19,7 +19,7 @@ Với mỗi bản số vô hạn $\kappa$, $\kappa < \kappa^{\operatorname{cf} \
 ::: proof
 Đặt $\theta = \operatorname{cf} \kappa$, và cho $f : \theta \to \kappa$ đồng cuối. Số thứ tự $\kappa$ là một số thứ tự giới hạn, nên mỗi $\beta < \kappa$ nằm dưới một $f(\xi)$ nào đó, và $\kappa = \bigcup_{\xi < \theta} f(\xi)$. Gửi mỗi $\beta < \kappa$ tới cặp $(\xi, \beta)$, trong đó $\xi$ là chỉ số nhỏ nhất với $\beta < f(\xi)$. Đây là một đơn ánh từ $\kappa$ vào hợp rời của các tập $f(\xi)$. Vậy
 $$\kappa \le \sum_{\xi < \theta} |f(\xi)| < \prod_{\xi < \theta} \kappa = \kappa^\theta.$$
-Bất đẳng thức chặt là định lý König, vì $|f(\xi)| < \kappa$ với mỗi $\xi$.
+Bất đẳng thức ngặt là định lý König, vì $|f(\xi)| < \kappa$ với mỗi $\xi$.
 :::
 
 ::: lean thm:cof-power-cof

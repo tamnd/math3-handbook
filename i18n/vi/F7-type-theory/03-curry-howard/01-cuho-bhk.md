@@ -26,7 +26,7 @@ Một chứng minh của một công thức nguyên tử được để ngỏ; n
 ::: lean def:cuho-bhk
 :::
 
-Từ “phương pháp” trong mệnh đề 3 không được làm cho chính xác, nên định nghĩa là một chỉ dẫn chứ không phải một định nghĩa toán học thuộc loại mà F2 cho đối với chân lý. Phần còn lại của chương làm cho nó chính xác theo một cách. Một phương pháp là một hạng thức λ có kiểu, và một chứng minh của $A \wedge B$ là một cặp $\langle M, N \rangle$. Một chứng minh của $A \vee B$ là một hạng thức $\operatorname{inl}_B M$ hoặc $\operatorname{inr}_A N$ mang thông tin cho biết vế nào đúng. Các hạng thức này được định nghĩa trong @sec:cuho-correspondence.
+Từ “phương pháp” trong mục 3 không được làm cho chính xác, nên định nghĩa là một chỉ dẫn chứ không phải một định nghĩa toán học thuộc loại mà F2 cho đối với chân lý. Phần còn lại của chương làm cho nó chính xác theo một cách. Một phương pháp là một hạng thức λ có kiểu, và một chứng minh của $A \wedge B$ là một cặp $\langle M, N \rangle$. Một chứng minh của $A \vee B$ là một hạng thức $\operatorname{inl}_B M$ hoặc $\operatorname{inr}_A N$ mang thông tin cho biết vế nào đúng. Các hạng thức này được định nghĩa trong @sec:cuho-correspondence.
 
 ## Một vài công thức theo cách đọc này
 

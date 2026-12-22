@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:tfr-mostowski
 1. Có: các tập phần tử đứng trước $\emptyset$, $\{a\}$ và $\{a, b\}$ khác nhau. Phép co là $\pi(a) = 0$, $\pi(b) = 1$ và $\pi(c) = 2$.
 2. $\pi(a) = \emptyset$, $\pi(b) = \{\emptyset\}$, $\pi(c) = \{\{\emptyset\}\}$ và $\pi(d) = \{\emptyset\}$. Nó không đơn ánh, vì $b$ và $d$ có cùng tập phần tử đứng trước $\{a\}$.
-3. Một phần tử của $\pi(x)$ là $\pi(y)$ với một $y \mathrel{R} x$ nào đó, và $\pi(y)$ thuộc ảnh. Điều này không dùng tính mở rộng.
+3. Một phần tử của $\pi(x)$ là $\pi(y)$ với một $y \mathrel{R} x$ nào đó, và $\pi(y)$ thuộc ảnh. Điều này không dùng tính ngoại diên.
 :::
 
 ::: answer chk:tfr-lean
@@ -75,7 +75,7 @@ reviewed_by: ""
 ::: solution exr:tfr-which-extensional
 1. Có, vì đó là một thứ tự tốt (@ex:tfr-extensional-examples).
 2. Có. Các tập phần tử đứng trước là $\emptyset$, $\{\emptyset\}$ và $\{\{\emptyset\}\}$. Tập này bắc cầu, nên đây cũng là phần 1 của @ex:tfr-extensional-examples.
-3. Có. Tập phần tử đứng trước của $\{\emptyset\}$ là rỗng, vì $\emptyset$ không thuộc tập, và tập phần tử đứng trước của $\{\{\emptyset\}\}$ là $\{\{\emptyset\}\}$. Tập này không bắc cầu, nên các quan hệ mở rộng không nhất thiết sống trên các tập bắc cầu. Phép co của nó gửi $\{\emptyset\}$ tới $\emptyset$ và $\{\{\emptyset\}\}$ tới $\{\emptyset\}$.
+3. Có. Tập phần tử đứng trước của $\{\emptyset\}$ là rỗng, vì $\emptyset$ không thuộc tập, và tập phần tử đứng trước của $\{\{\emptyset\}\}$ là $\{\{\emptyset\}\}$. Tập này không bắc cầu, nên các quan hệ ngoại diên không nhất thiết sống trên các tập bắc cầu. Phép co của nó gửi $\{\emptyset\}$ tới $\emptyset$ và $\{\{\emptyset\}\}$ tới $\{\emptyset\}$.
 4. Không: $2$ và $3$ có cùng tập phần tử đứng trước $\{1\}$.
 5. Có: các tập phần tử đứng trước $\emptyset$, $\{1\}$, $\{1, 2\}$ và $\{1, 2, 4\}$ khác nhau.
 :::
@@ -128,7 +128,7 @@ Với khẳng định thứ hai, đặt $X = \{x \in A : F(x) = F'(x)\}$. Nếu 
 :::
 
 ::: solution exr:tfr-mostowski-proof
-1. Đặt $X$ là tập các $x \in A$ sao cho $\pi(x) = \pi(y)$ kéo theo $x = y$ với mỗi $y \in A$. Giả sử $\operatorname{pred}_R(x) \subseteq X$, và cho $\pi(x) = \pi(y)$. Nếu $z \mathrel{R} x$, thì $\pi(z) \in \pi(x) = \pi(y)$, nên $\pi(z) = \pi(w)$ với một $w \mathrel{R} y$ nào đó. Vì $z \in X$, $z = w$, nên $z \mathrel{R} y$. Theo chiều ngược lại, nếu $w \mathrel{R} y$, thì $\pi(w) \in \pi(x)$, nên $\pi(w) = \pi(z)$ với một $z \mathrel{R} x$ nào đó, và $z = w$ vì $z \in X$. Vậy $x$ và $y$ có cùng các phần tử đứng trước, và $x = y$ vì $R$ là mở rộng. Do đó $x \in X$, và $X = A$.
+1. Đặt $X$ là tập các $x \in A$ sao cho $\pi(x) = \pi(y)$ kéo theo $x = y$ với mỗi $y \in A$. Giả sử $\operatorname{pred}_R(x) \subseteq X$, và cho $\pi(x) = \pi(y)$. Nếu $z \mathrel{R} x$, thì $\pi(z) \in \pi(x) = \pi(y)$, nên $\pi(z) = \pi(w)$ với một $w \mathrel{R} y$ nào đó. Vì $z \in X$, $z = w$, nên $z \mathrel{R} y$. Theo chiều ngược lại, nếu $w \mathrel{R} y$, thì $\pi(w) \in \pi(x)$, nên $\pi(w) = \pi(z)$ với một $z \mathrel{R} x$ nào đó, và $z = w$ vì $z \in X$. Vậy $x$ và $y$ có cùng các phần tử đứng trước, và $x = y$ vì $R$ có tính ngoại diên. Do đó $x \in X$, và $X = A$.
 2. Nếu $\pi(y) \in \pi(x)$, thì $\pi(y) = \pi(z)$ với một $z \mathrel{R} x$ nào đó. Theo phần 1, $y = z$, nên $y \mathrel{R} x$.
 3. Cho $x \in A$. Mỗi phần tử của $\sigma(x)$ thuộc $T'$, vì $T'$ bắc cầu, nên nó là $\sigma(y)$ với một $y$ nào đó, và khi đó $y \mathrel{R} x$. Ngược lại, $y \mathrel{R} x$ cho $\sigma(y) \in \sigma(x)$. Vậy $\sigma(x) = \{\sigma(y) : y \mathrel{R} x\}$. Đây là phép đệ quy định nghĩa $\pi$, nên $\sigma = \pi$ theo tính duy nhất trong @thm:tfr-recursion-wf, và $T' = \sigma[A] = \pi[A] = T$.
 :::
@@ -156,7 +156,7 @@ Với khẳng định thứ hai, đặt $X = \{x \in A : F(x) = F'(x)\}$. Nếu 
 :::
 
 ::: solution exr:tfr-collapse-compute
-1. Các hạng là $a: 0$, $b: 1$, $c: 2$, $d: 2$, $e: 3$ và $f: 4$. Các tập phần tử đứng trước $\emptyset$, $\{a\}$, $\{b\}$, $\{a, b\}$, $\{a, c\}$ và $\{d, e\}$ khác nhau, nên $R$ là mở rộng.
+1. Các hạng là $a: 0$, $b: 1$, $c: 2$, $d: 2$, $e: 3$ và $f: 4$. Các tập phần tử đứng trước $\emptyset$, $\{a\}$, $\{b\}$, $\{a, b\}$, $\{a, c\}$ và $\{d, e\}$ khác nhau, nên $R$ có tính ngoại diên.
 2. $\pi(a) = \emptyset$ với mã $0$; $\pi(b) = \{\emptyset\}$ với mã $1$; $\pi(c) = \{\{\emptyset\}\}$ với mã $2$; $\pi(d) = \{\emptyset, \{\emptyset\}\}$ với mã $3$; $\pi(e) = \{\emptyset, \{\{\emptyset\}\}\}$ với mã $2^0 + 2^2 = 5$; $\pi(f) = \{\pi(d), \pi(e)\}$ với mã $2^3 + 2^5 = 40$.
 3. Không: $g$ có tập phần tử đứng trước $\{a\}$, giống như $b$. Điểm $g$ nhận mã $1$, mã của $b$, nên phép co không đơn ánh.
 :::

@@ -36,7 +36,7 @@ Vậy $\mathfrak{A} \models \varphi[u/x] [s]$.
 :::
 
 ::: figure fig:fnd-soundness-step {fig=f2-fnd-soundness-step width=0.9}
-Trường hợp ${\forall}\mathrm{I}$ trong chứng minh của @thm:fnd-soundness. Bên trái: bước từ $\varphi$ tới $\forall x \, \varphi$ với các giả thiết mở $\Gamma$, và điều kiện biến riêng ở bên dưới. Bên phải: phép gán $s$ thỏa $\Gamma$; vì $x$ không tự do trong $\Gamma$, $s(x \mid a)$ cũng vậy (tính trùng khớp). Giả thiết quy nạp cho $\varphi$ dưới $s(x \mid a)$ với mỗi $a$, và mệnh đề cho $\forall$ cho $\forall x \, \varphi$ dưới $s$.
+Trường hợp ${\forall}\mathrm{I}$ trong chứng minh của @thm:fnd-soundness. Bên trái: bước từ $\varphi$ tới $\forall x \, \varphi$ với các giả thiết mở $\Gamma$, và điều kiện biến riêng ở bên dưới. Bên phải: phép gán $s$ thỏa $\Gamma$; vì $x$ không tự do trong $\Gamma$, $s(x \mid a)$ cũng vậy (tính trùng khớp). Giả thiết quy nạp cho $\varphi$ dưới $s(x \mid a)$ với mỗi $a$, và mục cho $\forall$ cho $\forall x \, \varphi$ dưới $s$.
 :::
 
 Hai trường hợp có biến riêng sẽ hỏng khi không có điều kiện, và chúng phải hỏng, vì @fig:fnd-faulty-forall và @ex:fnd-exists-faulty cho các kết luận sai. Trong trường hợp ${\forall}\mathrm{I}$, một giả thiết mở $\gamma$ có $x$ tự do có thể đúng dưới $s$ và sai dưới $s(x \mid a)$, và khi đó giả thiết quy nạp không nói gì về $s(x \mid a)$. Trong trường hợp ${\exists}\mathrm{E}$, kết luận $\psi$ đúng dưới $s(x \mid a)$ với một nhân chứng $a$, và khi $x$ tự do trong $\psi$ điều này không nói gì về $s$.

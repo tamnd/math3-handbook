@@ -12,7 +12,7 @@ Kiểu phụ thuộc đi vào việc kiểm tra chứng minh cùng với Automat
 
 Coquand và Huet ghép các kiểu phụ thuộc của Automath với lượng từ phi vị từ của Hệ F trong phép tính các cấu trúc [@coquand1988]. Barendregt đặt tám hệ vào tám đỉnh của khối lập phương λ [@barendregt1991]. Berardi và Terlouw đưa ra dạng tổng quát với các loại, tiên đề và quy tắc, như Barendregt thuật lại trong bài tổng quan của ông, bài này cũng chứng minh các tính chất của @lem:dept-pts-basic cho mọi hệ kiểu thuần [@barendregt1992].
 
-Chuẩn hóa bằng định giá bắt đầu với Berger và Schwichtenberg, những người chuẩn hóa các hạng thức có kiểu đơn giản bằng một phép ngược của phép định giá [@berger1991]. Coquand dùng các giá trị có bao đóng và bước đọc ngược để kiểm tra phép chuyển đổi trong một lý thuyết kiểu phụ thuộc [@coquand1996], cũng là cách làm của bộ kiểm tra trong chương này. Hai chế độ của kiểm tra kiểu hai chiều trở nên phổ biến nhờ phép suy luận kiểu cục bộ của Pierce và Turner [@pierce2000]. Dunfield và Krishnaswami tổng quan phương pháp này, cùng tính đúng đắn và tính đầy đủ của nó [@dunfield2021].
+Chuẩn hóa bằng tính giá trị bắt đầu với Berger và Schwichtenberg, những người chuẩn hóa các hạng thức có kiểu đơn giản bằng một phép ngược của phép tính giá trị [@berger1991]. Coquand dùng các giá trị có bao đóng và bước đọc ngược để kiểm tra phép chuyển đổi trong một lý thuyết kiểu phụ thuộc [@coquand1996], cũng là cách làm của bộ kiểm tra trong chương này. Hai chế độ của kiểm tra kiểu hai chiều trở nên phổ biến nhờ phép suy luận kiểu cục bộ của Pierce và Turner [@pierce2000]. Dunfield và Krishnaswami tổng quan phương pháp này, cùng tính đúng đắn và tính đầy đủ của nó [@dunfield2021].
 
 ## Đi tiếp từ đây
 

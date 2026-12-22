@@ -65,7 +65,7 @@ Hãy quyết định mỗi câu của ngôn ngữ $\{0, 1, +, \cdot\}$ trong $\m
 Hãy viết một câu cho mỗi tính chất.
 
 1. Trong ngôn ngữ rỗng: miền có đúng ba phần tử.
-2. Trong ngôn ngữ $\{<\}$: $<$ là một thứ tự toàn phần chặt có phần tử nhỏ nhất và không có phần tử lớn nhất.
+2. Trong ngôn ngữ $\{<\}$: $<$ là một thứ tự toàn phần ngặt có phần tử nhỏ nhất và không có phần tử lớn nhất.
 3. Trong ngôn ngữ $\{0, 1, +, \cdot\}$: mỗi phần tử có một căn bậc hai; và mỗi phần tử khác $0$ có đúng hai căn bậc hai.
 4. Trong ngôn ngữ $\{E\}$: có một đỉnh có đúng một cạnh đi ra.
 5. Trong ngôn ngữ $\{c, f, R\}$: $f$ là một song ánh.
@@ -125,7 +125,7 @@ Hãy giải thích các số đếm cho các quan hệ tương đương bằng F
 :::
 
 ::: exercise exr:fol-homomorphism-positive {level=3}
-Cho $h \colon A \to B$ là một hàm song ánh thỏa mãn các mệnh đề 1 và 2 của @def:fol-isomorphism, và chỉ một chiều của mệnh đề 3: nếu $(a_1, \dots, a_n) \in R^{\mathfrak{A}}$, thì $(h(a_1), \dots, h(a_n)) \in R^{\mathfrak{B}}$.
+Cho $h \colon A \to B$ là một hàm song ánh thỏa mãn các mục 1 và 2 của @def:fol-isomorphism, và chỉ một chiều của mục 3: nếu $(a_1, \dots, a_n) \in R^{\mathfrak{A}}$, thì $(h(a_1), \dots, h(a_n)) \in R^{\mathfrak{B}}$.
 
 1. Cho $\varphi$ được dựng từ các công thức nguyên tử khác $\bot$ chỉ bằng $\wedge$, $\vee$, $\forall$ và $\exists$. Hãy chứng minh rằng $\mathfrak{A} \models \varphi[s]$ kéo theo $\mathfrak{B} \models \varphi[h \circ s]$.
 2. Hãy cho một ví dụ về một $h$ như vậy và một công thức có $\neg$ đúng trong $\mathfrak{A}$ và sai trong $\mathfrak{B}$.
@@ -152,7 +152,7 @@ Một câu *phổ dụng* là một câu $\forall x_1 \cdots \forall x_n \, \the
 
 1. Hãy chứng minh: nếu $\mathfrak{A} \subseteq \mathfrak{B}$ và một câu phổ dụng đúng trong $\mathfrak{B}$, thì nó đúng trong $\mathfrak{A}$.
 2. Hãy chứng minh: nếu $\mathfrak{A} \subseteq \mathfrak{B}$ và một câu tồn tại đúng trong $\mathfrak{A}$, thì nó đúng trong $\mathfrak{B}$.
-3. Hãy kết luận rằng mỗi tập con khác rỗng của một thứ tự toàn phần chặt, cùng với thứ tự được cắt xuống tập đó, là một thứ tự toàn phần chặt.
+3. Hãy kết luận rằng mỗi tập con khác rỗng của một thứ tự toàn phần ngặt, cùng với thứ tự được cắt xuống tập đó, là một thứ tự toàn phần ngặt.
 4. Hãy chỉ ra rằng câu trù mật $\delta$ không tương đương logic với bất kỳ câu phổ dụng nào.
 :::
 
@@ -160,9 +160,9 @@ Một câu *phổ dụng* là một câu $\forall x_1 \cdots \forall x_n \, \the
 Bài tập này viết định nghĩa của sự thỏa mãn bằng dãy thay cho phép gán. Hãy đọc định nghĩa sự thỏa mãn trong bài báo nguồn, và so sánh nó với @def:fol-satisfaction. Cho $\mathfrak{A}$ là một cấu trúc, và cho một *dãy* là một hàm $\mathbb{N} \to A$, sao cho dãy $(a_0, a_1, a_2, \dots)$ gán $a_i$ cho biến $v_i$.
 
 1. Hãy chỉ ra rằng $s \mapsto (s(v_0), s(v_1), \dots)$ là một song ánh từ các phép gán lên các dãy.
-2. Hãy viết các mệnh đề 6 và 7 của @def:fol-satisfaction cho dãy: một dãy thỏa mãn $\forall v_i \, \varphi$ khi mỗi dãy khác nó nhiều nhất tại vị trí $i$ đều thỏa mãn $\varphi$.
+2. Hãy viết các mục 6 và 7 của @def:fol-satisfaction cho dãy: một dãy thỏa mãn $\forall v_i \, \varphi$ khi mỗi dãy khác nó nhiều nhất tại vị trí $i$ đều thỏa mãn $\varphi$.
 3. Hãy chỉ ra rằng một câu được thỏa mãn bởi mọi dãy hoặc không bởi dãy nào.
-4. Hãy giải thích vì sao chân lý không thể định nghĩa bằng một phép đệ quy chỉ trên các câu: mệnh đề nào sẽ cần đến chân lý của một công thức không phải là câu?
+4. Hãy giải thích vì sao chân lý không thể định nghĩa bằng một phép đệ quy chỉ trên các câu: mục nào sẽ cần đến chân lý của một công thức không phải là câu?
 :::
 
 ::: exercise exr:fol-many-sorted {level=4 source=enderton2001}

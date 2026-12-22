@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Một thứ tự tốt là một thứ tự tuyến tính chặt trong đó mỗi tập con khác rỗng có một phần tử nhỏ nhất (@def:wo-well-order). Các thứ tự tuyến tính hữu hạn, $\mathbb{N}$, $\mathbb{N}$ với một điểm đặt sau nó, và các tích từ điển của các thứ tự tốt (@prop:wo-lex-product) là các thứ tự tốt. $\mathbb{Z}$ và các số hữu tỉ trong $[0, 1]$ thì không (@ex:wo-not-well). Một thứ tự tốt không có dãy giảm vô hạn nào (@prop:wo-basic-facts).
+- Một thứ tự tốt là một thứ tự tuyến tính ngặt trong đó mỗi tập con khác rỗng có một phần tử nhỏ nhất (@def:wo-well-order). Các thứ tự tuyến tính hữu hạn, $\mathbb{N}$, $\mathbb{N}$ với một điểm đặt sau nó, và các tích từ điển của các thứ tự tốt (@prop:wo-lex-product) là các thứ tự tốt. $\mathbb{Z}$ và các số hữu tỉ trong $[0, 1]$ thì không (@ex:wo-not-well). Một thứ tự tốt không có dãy giảm vô hạn nào (@prop:wo-basic-facts).
 - @alg:wo-check quyết định một quan hệ hữu hạn có phải là thứ tự tốt hay không bằng cách lấy các phần tử nhỏ nhất, mỗi vòng một lần.
 - Một đẳng cấu thứ tự là một song ánh tăng (@def:wo-isomorphism). Một đoạn đầu thực sự của một thứ tự tốt $W$ là một đoạn $W_a$ nằm dưới một điểm (@def:wo-initial-segment, @prop:wo-segments-are-wa).
 - Một ánh xạ tăng từ một thứ tự tốt vào chính nó có $f(x) \ge x$ (@lem:wo-increasing). Vì vậy không thứ tự tốt nào đẳng cấu với một tập con của một trong các đoạn của nó (@prop:wo-no-segment-iso), và một đẳng cấu giữa các thứ tự tốt là duy nhất (@prop:wo-iso-unique).

@@ -26,7 +26,7 @@ Hàm tử $V \mapsto V^{*}$, $T \mapsto T'$ là một tương đương đối ng
 :::
 
 ::: proof
-Cho $D \colon \mathsf{FinVect}_K^{\mathrm{op}} \to \mathsf{FinVect}_K$ là hàm tử không gian đối ngẫu, và lấy chính $D$, đọc như một hàm tử phản biến theo chiều ngược lại, làm ứng viên cho nghịch đảo. Cả hai hợp thành đều biến $V$ thành $V^{**}$ và $T$ thành $T''$. Các ánh xạ thế giá trị $E_V \colon V \to V^{**}$ là tự nhiên theo @thm:fnt-double-dual, và chúng là đẳng cấu khi số chiều hữu hạn (A2, @thm:dual-double-dual). Vậy $E$ là một đẳng cấu tự nhiên $1 \Rightarrow D \circ D^{\mathrm{op}}$ giữa các hàm tử trên $\mathsf{FinVect}_K$. Đọc trong phạm trù đối, các nghịch đảo $E_V^{-1}$ cho một đẳng cấu tự nhiên $1 \Rightarrow D^{\mathrm{op}} \circ D$ trên $\mathsf{FinVect}_K^{\mathrm{op}}$. @fig:eqv-dual-vect cho thấy hình vuông tự nhiên của $E$.
+Cho $D \colon \mathsf{FinVect}_K^{\mathrm{op}} \to \mathsf{FinVect}_K$ là hàm tử không gian đối ngẫu, và lấy chính $D$, đọc như một hàm tử phản biến theo chiều ngược lại, làm ứng viên cho nghịch đảo. Cả hai hợp thành đều biến $V$ thành $V^{**}$ và $T$ thành $T''$. Các ánh xạ lấy giá trị $E_V \colon V \to V^{**}$ là tự nhiên theo @thm:fnt-double-dual, và chúng là đẳng cấu khi số chiều hữu hạn (A2, @thm:dual-double-dual). Vậy $E$ là một đẳng cấu tự nhiên $1 \Rightarrow D \circ D^{\mathrm{op}}$ giữa các hàm tử trên $\mathsf{FinVect}_K$. Đọc trong phạm trù đối, các nghịch đảo $E_V^{-1}$ cho một đẳng cấu tự nhiên $1 \Rightarrow D^{\mathrm{op}} \circ D$ trên $\mathsf{FinVect}_K^{\mathrm{op}}$. @fig:eqv-dual-vect cho thấy hình vuông tự nhiên của $E$.
 :::
 
 ::: lean thm:eqv-dual-vect
@@ -35,7 +35,7 @@ Cho $D \colon \mathsf{FinVect}_K^{\mathrm{op}} \to \mathsf{FinVect}_K$ là hàm 
 Hai hướng của đại số tuyến tính gặp nhau ở đây. Chương 2 đã chỉ ra rằng trên $\mathbb{Q}$ không có họ đẳng cấu $V \to V^{*}$ nào là tự nhiên (@thm:fnt-no-natural-dual). Định lý này nói một điều khác: phạm trù tương đương với phạm trù đối của nó, và tương đương đó chính là phép lấy đối ngẫu. Một không gian con $U \subseteq V$ đi tới một thương $V^{*} \to U^{*}$, một ánh xạ đơn ánh đi tới một ánh xạ toàn ánh, và hạt nhân của $T$ ứng với đối hạt nhân của $T'$.
 
 ::: figure fig:eqv-dual-vect {fig=f6-eqv-dual-vect width=0.8}
-Không gian đối ngẫu đảo ngược chiều các mũi tên. Hàng trên: một ánh xạ tuyến tính $T \colon V \to W$. Hàng giữa: ánh xạ đối ngẫu $T' \colon W^{*} \to V^{*}$ của nó. Hàng dưới: $T'' \colon V^{**} \to W^{**}$, với các ánh xạ thế giá trị vẽ màu nhấn. Chương trình làm việc trên trường hai phần tử, với $V = K^2$ và $W = K^3$. Nó kiểm tra rằng $T \mapsto T'$ là một song ánh giữa $64$ ánh xạ tuyến tính $V \to W$ và $64$ ánh xạ tuyến tính $W^{*} \to V^{*}$, và rằng $T'' \circ E_V = E_W \circ T$ với mỗi ánh xạ đó.
+Không gian đối ngẫu đảo ngược chiều các mũi tên. Hàng trên: một ánh xạ tuyến tính $T \colon V \to W$. Hàng giữa: ánh xạ đối ngẫu $T' \colon W^{*} \to V^{*}$ của nó. Hàng dưới: $T'' \colon V^{**} \to W^{**}$, với các ánh xạ lấy giá trị vẽ màu nhấn. Chương trình làm việc trên trường hai phần tử, với $V = K^2$ và $W = K^3$. Nó kiểm tra rằng $T \mapsto T'$ là một song ánh giữa $64$ ánh xạ tuyến tính $V \to W$ và $64$ ánh xạ tuyến tính $W^{*} \to V^{*}$, và rằng $T'' \circ E_V = E_W \circ T$ với mỗi ánh xạ đó.
 :::
 
 ## Tập hữu hạn và đại số Boole

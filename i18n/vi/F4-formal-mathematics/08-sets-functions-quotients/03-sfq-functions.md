@@ -27,7 +27,7 @@ def Function.Bijective.{u₁, u₂} : {α : Sort u₁} → {β : Sort u₂} → 
 fun {α} {β} f => Function.Injective f ∧ Function.Surjective f
 ```
 
-Chúng là @def:injective, @def:surjective và @def:bijective của F1. Cặp ngoặc `⦃a₁ a₂⦄` biến hai đối số thành đối số ẩn chặt: Lean chỉ điền chúng khi chứng minh của phương trình `f a₁ = f a₂` theo sau. Vậy với `hf : Function.Injective f` và `h : f x = f y`, hạng thức `hf h` chứng minh `x = y`.
+Chúng là @def:injective, @def:surjective và @def:bijective của F1. Cặp ngoặc `⦃a₁ a₂⦄` biến hai đối số thành đối số ẩn ngặt: Lean chỉ điền chúng khi chứng minh của phương trình `f a₁ = f a₂` theo sau. Vậy với `hf : Function.Injective f` và `h : f x = f y`, hạng thức `hf h` chứng minh `x = y`.
 
 Đây là @prop:comp-injective của F1, rằng hợp của các đơn ánh là đơn ánh:
 
@@ -195,7 +195,7 @@ def F4.e : Fin 2 × Fin 3 ≃ Fin 6 where
 (1, 1)
 ```
 
-Mỗi `by omega` chứng minh một chặn, chẳng hạn `3 * a + b < 6` từ `a < 2` và `b < 3`. Mathlib có cùng tương đương đó cho mọi kích thước dưới tên `finProdFinEquiv`.
+Mỗi `by omega` chứng minh một cận, chẳng hạn `3 * a + b < 6` từ `a < 2` và `b < 3`. Mathlib có cùng tương đương đó cho mọi kích thước dưới tên `finProdFinEquiv`.
 
 ::: check chk:sfq-functions
 1. Với `hf : Function.Injective f` và `h : f 2 = f 5`, `hf h` chứng minh điều gì?

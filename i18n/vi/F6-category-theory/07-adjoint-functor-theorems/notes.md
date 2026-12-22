@@ -14,7 +14,7 @@ Cùng năm đó, Gaifman và Hales chứng minh độc lập với nhau rằng c
 
 ## Đi tiếp từ đây
 
-Chương 8 bắt đầu từ một phép liên hợp và dựng một đơn tử trên phạm trù đích của liên hợp phải. Với các định lý của chương này, mỗi hàm tử quên của đại số bảo toàn giới hạn và thỏa mãn một chặn về cỡ cho một đơn tử. Với nhóm tự do, các đại số của đơn tử này là các nhóm. Chương 12 dựng bó của một tiền bó như một phản xạ, một liên hợp trái khác của một phép bao hàm.
+Chương 8 bắt đầu từ một phép liên hợp và dựng một đơn tử trên phạm trù đích của liên hợp phải. Với các định lý của chương này, mỗi hàm tử quên của đại số bảo toàn giới hạn và thỏa mãn một cận về cỡ cho một đơn tử. Với nhóm tự do, các đại số của đơn tử này là các nhóm. Chương 12 dựng bó của một tiền bó như một phản xạ, một liên hợp trái khác của một phép bao hàm.
 
 Gói `aft` tính các liên hợp trái của các ánh xạ giữa các dàn hữu hạn bằng @alg:aft-poset, các vật đầu từ các tập đầu yếu bằng @alg:aft-initial, và các tập nghiệm của các ánh xạ vào các nhóm hữu hạn bằng @alg:aft-solution-set. Các phép thử của nó kiểm tra bao đóng của cả $29$ tôpô trên $3$ điểm, các ánh xạ đơn điệu ngẫu nhiên giữa các dàn nhỏ so với gói `galois`, và các nhóm con của $S_3$ và $S_4$ sinh bởi một hoặc hai phần tử.
 

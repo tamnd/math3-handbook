@@ -102,7 +102,7 @@ $(1 + x)^{k+1} \geq \left(1 + kx + \tfrac{k(k-1)}{2} x^2\right)(1 + x) \geq 1 + 
 :::
 
 ::: solution exr:ind-sqrt-three
-Giả sử $\sqrt{3}$ là số hữu tỉ, khi đó tập $D$ gồm các $b \geq 1$ với $b\sqrt{3} \in \mathbb{N}$ là khác rỗng. Gọi $b$ là phần tử nhỏ nhất của nó và $a = b\sqrt{3}$, nên $a^2 = 3b^2$. Vì $1 < \sqrt{3} < 2$, ta được $b < a < 2b$, nên $b' = a - b$ thỏa mãn $0 < b' < b$. Khi đó $b'\sqrt{3} = a\sqrt{3} - b\sqrt{3} = \frac{a^2}{b} - a = 3b - a$, đây là một số tự nhiên, và nó dương vì $a < 2b$. Vậy $b' \in D$ và $b' < b$, mâu thuẫn. Chặn $1 < \sqrt{3}$ cho $b' > 0$, và $\sqrt{3} < 2$ cho $b' < b$.
+Giả sử $\sqrt{3}$ là số hữu tỉ, khi đó tập $D$ gồm các $b \geq 1$ với $b\sqrt{3} \in \mathbb{N}$ là khác rỗng. Gọi $b$ là phần tử nhỏ nhất của nó và $a = b\sqrt{3}$, nên $a^2 = 3b^2$. Vì $1 < \sqrt{3} < 2$, ta được $b < a < 2b$, nên $b' = a - b$ thỏa mãn $0 < b' < b$. Khi đó $b'\sqrt{3} = a\sqrt{3} - b\sqrt{3} = \frac{a^2}{b} - a = 3b - a$, đây là một số tự nhiên, và nó dương vì $a < 2b$. Vậy $b' \in D$ và $b' < b$, mâu thuẫn. Cận $1 < \sqrt{3}$ cho $b' > 0$, và $\sqrt{3} < 2$ cho $b' < b$.
 :::
 
 ::: solution exr:ind-hockey-stick

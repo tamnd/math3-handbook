@@ -149,7 +149,7 @@ bước để đạt tới dạng chuẩn tắc. Hàm `Twos` của gói dựng $
 Bậc của $T_k$ là $k + 2$ với $k \ge 2$. Chiến lược của chứng minh mất $5$ và $24$ bước trên $T_2$ và $T_3$, và thứ tự chuẩn tắc mất $6$ và $42$. Hạng thức $T_4$ có dạng chuẩn tắc $\overline{65536}$, gồm $131075$ nút, mà chương trình không đạt tới trong giới hạn bộ nhớ của nó. Dạng chuẩn tắc của $T_5$ là số Church của $2^{65536}$, một số có $19729$ chữ số thập phân. @fig:stlc-tower vẽ sự tăng trưởng này.
 
 ::: figure fig:stlc-tower {fig=f7-stlc-tower width=0.9}
-Các hạng thức $T_k = 2\,2 \cdots 2$ với $k$ số, cho $k = 1, \dots, 5$. Các cột cho thấy số chữ số thập phân của $2 \uparrow\uparrow k$, số mà $T_k$ rút gọn về, trên một thang logarit: $1, 1, 2, 5, 19729$. Hạng thức tăng thêm $8$ nút từ một $k$ sang giá trị tiếp theo. Các nhãn cho số bước của chiến lược của chứng minh và của thứ tự chuẩn tắc ở những chỗ chương trình đã tính được chúng.
+Các hạng thức $T_k = 2\,2 \cdots 2$ với $k$ số, cho $k = 1, \dots, 5$. Các cột cho thấy số chữ số thập phân của $2 \uparrow\uparrow k$, số mà $T_k$ rút gọn về, trên một thang lôgarit: $1, 1, 2, 5, 19729$. Hạng thức tăng thêm $8$ nút từ một $k$ sang giá trị tiếp theo. Các nhãn cho số bước của chiến lược của chứng minh và của thứ tự chuẩn tắc ở những chỗ chương trình đã tính được chúng.
 :::
 
 Vậy tính chuẩn hóa đúng, và nó không chỉ dẫn gì về chi phí của một phép tính. Hạng thức $T_6$ có $47$ nút, và dạng chuẩn tắc của nó, số Church của $2 \uparrow\uparrow 6 = 2^{2^{65536}}$, có nhiều nút hơn số nguyên tử trong vũ trụ quan sát được, khoảng $10^{80}$. Cận của @eq:stlc-tower-lower chỉ dùng kích thước của dạng chuẩn tắc, nên nó đúng với mọi chiến lược, và với tính chuẩn hóa mạnh của @sec:stlc-tait cũng vậy.

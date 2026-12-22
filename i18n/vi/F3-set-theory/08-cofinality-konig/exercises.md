@@ -25,7 +25,7 @@ Tập con nào sau đây của $\omega + \omega$ là đồng cuối: $\{\omega\}
 :::
 
 ::: exercise exr:cof-cof-cof {level=2}
-Hãy chứng minh phần 2 của @prop:cof-cof-cof: $\operatorname{cf} \operatorname{cf} \alpha = \operatorname{cf} \alpha$. Hãy hợp thành một ánh xạ đồng cuối tăng chặt từ $\operatorname{cf} \alpha$ vào $\alpha$ với một ánh xạ như thế từ $\operatorname{cf} \operatorname{cf} \alpha$ vào $\operatorname{cf} \alpha$.
+Hãy chứng minh phần 2 của @prop:cof-cof-cof: $\operatorname{cf} \operatorname{cf} \alpha = \operatorname{cf} \alpha$. Hãy hợp thành một ánh xạ đồng cuối tăng ngặt từ $\operatorname{cf} \alpha$ vào $\alpha$ với một ánh xạ như thế từ $\operatorname{cf} \operatorname{cf} \alpha$ vào $\operatorname{cf} \alpha$.
 :::
 
 ::: exercise exr:cof-aleph-indices {level=2}

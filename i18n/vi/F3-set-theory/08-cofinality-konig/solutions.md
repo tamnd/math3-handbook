@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:cof-regular
 1. $\aleph_{17}$ và $\aleph_{\omega + 5}$ là các bản số kế tiếp, nên chúng chính quy. $\operatorname{cf} \aleph_{\omega^2} = \operatorname{cf} \omega^2 = \omega$, nên $\aleph_{\omega^2}$ kỳ dị.
 2. $\operatorname{cf} \aleph_{\omega_1 + \omega} = \operatorname{cf} (\omega_1 + \omega) = \omega$.
-3. Trong chặn của hợp, nơi ta chọn một đơn ánh từ mỗi $\gamma \in X$ vào $\kappa$.
+3. Trong cận của hợp, nơi ta chọn một đơn ánh từ mỗi $\gamma \in X$ vào $\kappa$.
 :::
 
 ::: answer chk:cof-konig
@@ -65,7 +65,7 @@ Chỉ có $\{\omega + n^2 : n < \omega\}$ và $(\omega + \omega) \setminus \omeg
 :::
 
 ::: solution exr:cof-cof-cof
-Đặt $\theta = \operatorname{cf} \alpha$ và $\eta = \operatorname{cf} \theta$, và cho $f : \theta \to \alpha$ và $g : \eta \to \theta$ là các ánh xạ tăng chặt và đồng cuối. Ánh xạ $f \circ g : \eta \to \alpha$ tăng chặt. Nó đồng cuối: với $\beta < \alpha$, có $\xi < \theta$ với $f(\xi) \ge \beta$, và có $\zeta < \eta$ với $g(\zeta) \ge \xi$, nên $f(g(\zeta)) \ge f(\xi) \ge \beta$. Vậy $\theta \le \eta$. Ngoài ra $\eta \le \theta$, vì $\operatorname{cf} \theta \le \theta$. Vậy $\eta = \theta$.
+Đặt $\theta = \operatorname{cf} \alpha$ và $\eta = \operatorname{cf} \theta$, và cho $f : \theta \to \alpha$ và $g : \eta \to \theta$ là các ánh xạ tăng ngặt và đồng cuối. Ánh xạ $f \circ g : \eta \to \alpha$ tăng ngặt. Nó đồng cuối: với $\beta < \alpha$, có $\xi < \theta$ với $f(\xi) \ge \beta$, và có $\zeta < \eta$ với $g(\zeta) \ge \xi$, nên $f(g(\zeta)) \ge f(\xi) \ge \beta$. Vậy $\theta \le \eta$. Ngoài ra $\eta \le \theta$, vì $\operatorname{cf} \theta \le \theta$. Vậy $\eta = \theta$.
 :::
 
 ::: solution exr:cof-aleph-indices

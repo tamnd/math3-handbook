@@ -74,7 +74,7 @@ Hãy chứng tỏ rằng trong mô hình trên một tập vô hạn $X$, các c
 :::
 
 ::: exercise exr:tstr-werner1997 {level=4 source=werner1997}
-Werner mã hóa một tập hợp thành một hạng thức của kiểu quy nạp `Set` với hàm tạo duy nhất `sup : Π(A : Type). (A → Set) → Set`. Hãy định nghĩa đẳng thức và quan hệ thuộc trên `Set` như trong @sec:tstr-weak, chứng minh rằng đẳng thức là một quan hệ tương đương, và chứng minh các tiên đề mở rộng, tập rỗng và cặp cho cách mã hóa này.
+Werner mã hóa một tập hợp thành một hạng thức của kiểu quy nạp `Set` với hàm tạo duy nhất `sup : Π(A : Type). (A → Set) → Set`. Hãy định nghĩa đẳng thức và quan hệ thuộc trên `Set` như trong @sec:tstr-weak, chứng minh rằng đẳng thức là một quan hệ tương đương, và chứng minh các tiên đề ngoại diên, tập rỗng và cặp cho cách mã hóa này.
 :::
 
 ::: exercise exr:tstr-aczel1978 {level=4 source=aczel1978}
