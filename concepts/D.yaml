@@ -5305,3 +5305,58 @@
     vi: [các mã xen kẽ, xen kẽ, độ sâu xen kẽ]
   home: D5/07-reed-solomon-bch/07-rsb-practice
   prerequisites: [linear-code, burst-error]
+# D5 Coding Theory, Chapter 8
+- id: bounded-distance-decoding
+  term:
+    en: bounded distance decoding
+    vi: giải mã khoảng cách giới hạn
+  forms:
+    en: [bounded distance decoder, unique decoding radius]
+    vi: [bán kính giải mã duy nhất]
+  home: D5/08-berlekamp-welch/01-bwd-opening
+  prerequisites: [minimum-distance]
+- id: berlekamp-welch-algorithm
+  term:
+    en: Berlekamp-Welch algorithm
+    vi: thuật toán Berlekamp-Welch
+  home: D5/08-berlekamp-welch/02-bwd-welch
+  prerequisites: [bounded-distance-decoding, reed-solomon-code]
+- id: error-locator-polynomial
+  term:
+    en: error locator polynomial
+    vi: đa thức định vị lỗi
+  forms:
+    en: [error locator polynomials, error locator]
+    vi: [các đa thức định vị lỗi]
+  home: D5/08-berlekamp-welch/03-bwd-syndromes
+  prerequisites: [syndrome, reed-solomon-code]
+- id: error-evaluator-polynomial
+  term:
+    en: error evaluator polynomial
+    vi: đa thức định giá lỗi
+  forms:
+    en: [error evaluator polynomials, error evaluator]
+    vi: [các đa thức định giá lỗi]
+  home: D5/08-berlekamp-welch/03-bwd-syndromes
+  prerequisites: [error-locator-polynomial]
+- id: key-equation
+  term:
+    en: key equation
+    vi: phương trình khóa
+  home: D5/08-berlekamp-welch/03-bwd-syndromes
+  prerequisites: [error-locator-polynomial, error-evaluator-polynomial]
+- id: linear-complexity
+  term:
+    en: linear complexity
+    vi: độ phức tạp tuyến tính
+  forms:
+    en: [linear complexity of a sequence]
+    vi: [độ phức tạp tuyến tính của một dãy]
+  home: D5/08-berlekamp-welch/06-bwd-massey
+  prerequisites: [linear-feedback-shift-register]
+- id: berlekamp-massey-algorithm
+  term:
+    en: Berlekamp-Massey algorithm
+    vi: thuật toán Berlekamp-Massey
+  home: D5/08-berlekamp-welch/06-bwd-massey
+  prerequisites: [linear-complexity, key-equation]

@@ -305,6 +305,8 @@ symbols:
         meaning: the fundamental chamber of a base Delta, the vectors with a positive inner product with each simple root
       - scope: P4/06-chains-queues
         meaning: 'Erlang''s probability of waiting, as C(c, a)'
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the connection polynomial of a register'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -549,6 +551,8 @@ symbols:
         meaning: a Lagrangian on TQ
       - scope: P4/07-renewal-theory
         meaning: the mean number in a system
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the length of a register'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -573,6 +577,8 @@ symbols:
         meaning: 'the Delaunay momentum sqrt(m k a) of a Kepler ellipse'
       - scope: P4/05-poisson-processes
         meaning: the intensity measure of a point process
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the error locator polynomial'
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -1793,6 +1799,8 @@ symbols:
         scope: P3/06-characteristic-functions
       - scope: G6/05-divisors-line-bundles
         meaning: the sum S(D) of the points of a divisor D on a torus C/Lambda, with their coefficients, an element of C/Lambda
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the polynomial of the syndromes'
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -1970,6 +1978,8 @@ symbols:
         meaning: the n-th Hermite polynomial of the physicists, (-1)^n e^{x^2} (d/dx)^n e^{-x^2}, as H_n
       - scope: C9/01-security-definitions
         meaning: the hybrids H_0, ..., H_k of a hybrid argument
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the Hankel matrix of the syndromes S_1, ..., S_{2 nu - 1}'
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -2043,6 +2053,8 @@ symbols:
         meaning: the rate of a turning field
       - scope: C8/07-hamiltonian-mechanics
         meaning: the form omega + dH wedge dt on the product of the time line and a phase space
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the error evaluator polynomial'
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -7151,6 +7163,8 @@ symbols:
         meaning: the energy function of a Lagrangian, or a value of the energy
       - scope: A9/07-root-systems
         meaning: the Euclidean space that a root system spans
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the unknown polynomials of the Berlekamp-Welch algorithm'
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -7449,6 +7463,8 @@ symbols:
         meaning: the discrete action S_h with the step h, or the reduced action S_0 of a curve
       - scope: C8/08-canonical-transformations
         meaning: 'one step of the Störmer-Verlet method with the step h, as S_h'
+      - scope: D5/08-berlekamp-welch
+        meaning: 'a syndrome'
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -7659,6 +7675,8 @@ symbols:
         meaning: a point process, a random counting measure; N(A) is its count in A
       - scope: D5/06-cyclic-codes
         meaning: the set of the non-squares modulo a prime p
+      - scope: D5/08-berlekamp-welch
+        meaning: 'the unknown polynomials of the Berlekamp-Welch algorithm'
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -9626,3 +9644,20 @@ symbols:
     meaning: the dimension h^1(D) of the first cohomology H^1(D) of a divisor D
     concept: first-cohomology-divisor
     volume: G6
+  # D5 Coding Theory, Chapter 8
+  - latex: 't'
+    meaning: the unique decoding radius
+    concept: bounded-distance-decoding
+    volume: D5
+  - latex: 'w'
+    meaning: the number of errors
+    concept: bounded-distance-decoding
+    volume: D5
+  - latex: 'X_l'
+    meaning: the location of an error
+    concept: error-locator-polynomial
+    volume: D5
+  - latex: 'Y_l'
+    meaning: the value of an error
+    concept: error-evaluator-polynomial
+    volume: D5
