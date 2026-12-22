@@ -38,8 +38,8 @@ for u in U:
         assert (max(map(abs, grad(x, y, z))) < 1e-12) == (abs(u) < 1e-12)
 assert all(x * x - y * y * z > 0 for x, y in ((0.1, 0), (0, 0.1), (0.3, -0.2)) for z in (-0.5, -0.1))
 
-ALT = ("A surface of two curved sheets that cross along the upper half of a thick red vertical line. The sheets get closer "
-       "to each other downwards and close up at the middle of the line. Below the sheets the red line stands free. A sheet "
+ALT = ("A surface of two curved sheets that cross along the upper half of a thick black vertical line. The sheets get closer "
+       "to each other downwards and close up at the middle of the line. Below the sheets the black line stands free. A sheet "
        "hides a short part of it, which is dotted.")
 
 
@@ -53,7 +53,7 @@ def singular_locus(c):
             quads.append((sum(a * b for a, b in zip(mid, direction)), 0.8 if (s0 + s1) > 0 else 0.62, q))
     for _, k, q in sorted(quads, key=lambda e: e[0]):
         c.polygon([project(p) for p in q], fill=tint("accent", k), color=tint("accent", 0.45), width=0.2)
-    c.segment(project((0, 0, -0.9)), project((0, 0, LOW)), color="red", width=1.5)
-    c.segment(project((0, 0, LOW)), project((0, 0, HIGH)), color=tint("red", 0.4), width=0.8, dash="dotted")
-    c.segment(project((0, 0, HIGH)), project((0, 0, S1 ** 2 + 0.25)), color="red", width=1.5)
-    c.label(project((0, 0, -0.9)), r"x = y = 0", pos="right", size="footnotesize", color="red", gap=5)
+    c.segment(project((0, 0, -0.9)), project((0, 0, LOW)), color="ink", width=1.5)
+    c.segment(project((0, 0, LOW)), project((0, 0, HIGH)), color=tint("ink", 0.4), width=0.8, dash="dotted")
+    c.segment(project((0, 0, HIGH)), project((0, 0, S1 ** 2 + 0.25)), color="ink", width=1.5)
+    c.label(project((0, 0, -0.9)), r"x = y = 0", pos="right", size="footnotesize", color="ink", gap=5)

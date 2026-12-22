@@ -18,14 +18,14 @@ assert abs(F(E, 0) - F(-E, 0)) / (2 * E) < 1e-6 and abs(F(0, E) - F(0, -E)) / (2
 assert abs((F(1 + E, 1) - F(1 - E, 1)) / (2 * E) + 3) < 1e-6 and abs((F(1, 1 + E) - F(1, 1 - E)) / (2 * E) - 2) < 1e-6
 
 ALT = ("A curve that comes from the upper right down to the origin, turns back there in a sharp corner, and goes to the "
-       "lower right. A red line touches the upper branch at the marked point (1, 1). The origin is marked too.")
+       "lower right. A thin straight line touches the upper branch at the marked point (1, 1). The origin is marked too.")
 
 
 @figure("a7-rlr-opening", size=(WIDE * 0.5, 2.5), alt=ALT)
 def opening(c):
     c.axes(-0.5, 2.0, -2.0, 2.3, xticks=(), yticks=())
     c.path(CUSP, color="accent", width=1.3)
-    c.segment((0.45, line(0.45)), (1.75, line(1.75)), color="red", width=0.9)
+    c.segment((0.45, line(0.45)), (1.75, line(1.75)), color="ink", width=0.9)
     c.point((1, 1), color="ink")
     c.label((1, 1), "(1, 1)", pos="right", size="footnotesize", gap=5)
     c.point((0, 0), color="ink")

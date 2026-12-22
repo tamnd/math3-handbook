@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="163.86pt" height="149.23pt" viewBox="0 0 163.86 149.23">
 <!-- figure a7-rlr-singular-locus from figs/A7/a7-rlr-singular-locus.py, function singular_locus; fig:rlr-singular-locus -->
-<metadata id="m3-figure">{"name": "a7-rlr-singular-locus", "source": "figs/A7/a7-rlr-singular-locus.py", "function": "singular_locus", "labels": ["fig:rlr-singular-locus"], "sha256": "1b04e4976f6e3d588e99e40ba92d20f860820f80721094ce3038f640139097b6", "alt": "A surface of two curved sheets that cross along the upper half of a thick red vertical line. The sheets get closer to each other downwards and close up at the middle of the line. Below the sheets the red line stands free. A sheet hides a short part of it, which is dotted."}</metadata>
+<metadata id="m3-figure">{"name": "a7-rlr-singular-locus", "source": "figs/A7/a7-rlr-singular-locus.py", "function": "singular_locus", "labels": ["fig:rlr-singular-locus"], "sha256": "9d1063950346ee009c5feae06195f26f3c675d545386a6c32b0ba96b4a989cac", "alt": "A surface of two curved sheets that cross along the upper half of a thick black vertical line. The sheets get closer to each other downwards and close up at the middle of the line. Below the sheets the black line stands free. A sheet hides a short part of it, which is dotted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -270,22 +270,22 @@
 <path fill="#ead5dd" stroke-width="0.199" stroke="#c58ba1" stroke-miterlimit="10" d="M 68.23 -63.41 L 64.23 -68.4 L 59.7 -57.06 L 64.57 -51.88 Z M 68.23 -63.41 " transform="matrix(0.995, 0, 0, -0.995, -1.854, 2.082)"/>
 <path fill="#ead5dd" stroke-width="0.199" stroke="#c58ba1" stroke-miterlimit="10" d="M 68.8 -78.47 L 65.71 -83.26 L 60.26 -73.39 L 64.23 -68.4 Z M 68.8 -78.47 " transform="matrix(0.995, 0, 0, -0.995, -1.854, 2.082)"/>
 <path fill="#ead5dd" stroke-width="0.199" stroke="#c58ba1" stroke-miterlimit="10" d="M 64.23 -68.4 L 60.26 -73.39 L 54.8 -62.22 L 59.7 -57.06 Z M 64.23 -68.4 " transform="matrix(0.995, 0, 0, -0.995, -1.854, 2.082)"/>
-<path fill="none" stroke-width="1.494" stroke="#ff0000" stroke-miterlimit="10" d="M 84.16 -140.29 L 84.16 -106.95 " transform="matrix(0.995, 0, 0, -0.995, -1.854, 2.082)"/>
-<path fill="none" stroke-width="0.797" stroke="#ff6666" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 84.16 -106.95 L 84.16 -82.18 " transform="matrix(0.995, 0, 0, -0.995, -1.854, 2.082)"/>
-<path fill="none" stroke-width="1.494" stroke="#ff0000" stroke-miterlimit="10" d="M 84.16 -82.18 L 84.16 -18.85 " transform="matrix(0.995, 0, 0, -0.995, -1.854, 2.082)"/>
-<g fill="#ff0000">
+<path fill="none" stroke-width="1.494" stroke="#1f2328" stroke-miterlimit="10" d="M 84.16 -140.29 L 84.16 -106.95 " transform="matrix(0.995, 0, 0, -0.995, -1.854, 2.082)"/>
+<path fill="none" stroke-width="0.797" stroke="#797b7e" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 84.16 -106.95 L 84.16 -82.18 " transform="matrix(0.995, 0, 0, -0.995, -1.854, 2.082)"/>
+<path fill="none" stroke-width="1.494" stroke="#1f2328" stroke-miterlimit="10" d="M 84.16 -82.18 L 84.16 -18.85 " transform="matrix(0.995, 0, 0, -0.995, -1.854, 2.082)"/>
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="88.496" y="143.141"/>
 </g>
-<g fill="#ff0000">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="94.982" y="143.141"/>
 </g>
-<g fill="#ff0000">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="102.324" y="143.141"/>
 </g>
-<g fill="#ff0000">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="108.81" y="143.141"/>
 </g>
-<g fill="#ff0000">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="116.153" y="143.141"/>
 </g>
 </svg>

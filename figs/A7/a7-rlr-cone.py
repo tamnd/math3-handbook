@@ -27,7 +27,7 @@ assert a * (e * i - f * h) - b * (d * i - f * g) + c0 * (d * h - e * g) != 0
 SCALE = [2, 2, 1]                                       # to reach the rims x + z = 2 and x + z = -2
 NAMES = [("(1, 0, 0)", "right"), ("(0, 0, 1)", "left"), ("(1, 1, 1)", "above")]
 
-ALT = ("A double cone with a vertical axis and light rulings. Three thick red lines on the cone cross at the vertex. Their "
+ALT = ("A double cone with a vertical axis and light rulings. Three thick dark lines on the cone cross at the vertex. Their "
        "upper ends on the rim are marked (1, 0, 0), (0, 0, 1) and (1, 1, 1).")
 
 
@@ -40,6 +40,6 @@ def cone(c):
             c.segment((0, 0), project(*p), color=tint("accent", 0.6), width=0.4)
     for v, s, (name, pos) in zip(D, SCALE, NAMES):
         ends = [project(*(q * t for t in v)) for q in (-s, s)]
-        c.segment(ends[0], ends[1], color="red", width=1.3)
+        c.segment(ends[0], ends[1], color="ink", width=1.3)
         c.label(ends[1], name, pos=pos, size="footnotesize", gap=5)
     c.point((0, 0), color="ink")

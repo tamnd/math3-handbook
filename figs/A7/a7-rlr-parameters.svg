@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.37pt" height="129.93pt" viewBox="0 0 179.37 129.93">
 <!-- figure a7-rlr-parameters from figs/A7/a7-rlr-parameters.py, function parameters; fig:rlr-parameters -->
-<metadata id="m3-figure">{"name": "a7-rlr-parameters", "source": "figs/A7/a7-rlr-parameters.py", "function": "parameters", "labels": ["fig:rlr-parameters"], "sha256": "5409f3af75b906e5400c844068cafab75880f3b663403f3a61d00b6cface66e6", "alt": "A curved patch of a surface with a light grid. A blue curve marked x_1 = 0 and a red curve marked x_2 = 0 lie on it and cross at a marked point in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "a7-rlr-parameters", "source": "figs/A7/a7-rlr-parameters.py", "function": "parameters", "labels": ["fig:rlr-parameters"], "sha256": "4019a40623f28179ea81401d841bb5560719a1163245138c5e65d7febcb9d6a0", "alt": "A curved patch of a surface with a light grid. A curve marked x_1 = 0 and a darker one marked x_2 = 0 lie on it and cross at a marked point in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -64,7 +64,7 @@
 <path fill="none" stroke-width="0.399" stroke="#bcc0c6" stroke-miterlimit="10" d="M 4.31 -74.07 L 6.89 -70.67 L 9.47 -67.35 L 12.05 -64.12 L 14.6 -60.97 L 17.18 -57.88 L 19.76 -54.88 L 22.34 -51.96 L 24.89 -49.12 L 27.47 -46.35 L 30.05 -43.68 L 32.63 -41.08 L 35.18 -38.55 L 37.76 -36.11 L 40.34 -33.73 L 42.92 -31.44 L 45.5 -29.25 L 48.05 -27.1 L 50.63 -25.06 L 53.21 -23.1 L 55.78 -21.21 L 58.34 -19.39 L 60.92 -17.66 L 63.5 -16.02 L 66.07 -14.43 L 68.63 -12.93 L 71.21 -11.51 L 73.79 -10.17 L 76.36 -8.93 L 78.92 -7.74 L 81.5 -6.66 L 84.08 -5.64 L 86.65 -4.68 L 89.21 -3.83 L 91.79 -3.03 L 94.37 -2.35 L 96.94 -1.73 L 99.5 -1.16 L 102.08 -0.71 L 104.66 -0.31 L 107.23 0 " transform="matrix(0.997, 0, 0, -0.997, -2.109, 2.377)"/>
 </g>
 <path fill="none" stroke-width="1.395" stroke="#962c54" stroke-miterlimit="10" d="M 127.81 -84.56 L 126.03 -81.92 L 124.22 -79.32 L 122.43 -76.79 L 120.62 -74.3 L 118.83 -71.89 L 117.01 -69.51 L 115.23 -67.18 L 113.42 -64.91 L 111.63 -62.7 L 109.81 -60.55 L 108 -58.45 L 106.22 -56.41 L 104.4 -54.43 L 102.62 -52.47 L 100.8 -50.6 L 99.01 -48.75 L 97.2 -47 L 95.42 -45.27 L 93.6 -43.6 L 91.79 -41.98 L 90 -40.42 L 88.19 -38.92 L 86.4 -37.47 L 84.58 -36.09 L 82.8 -34.75 L 80.99 -33.48 L 79.2 -32.23 L 77.39 -31.07 L 75.6 -29.94 L 73.79 -28.88 L 71.97 -27.87 L 70.19 -26.9 L 68.37 -26 L 66.59 -25.14 L 64.77 -24.35 L 62.99 -23.61 L 61.17 -22.93 L 59.39 -22.31 L 57.57 -21.71 L 55.78 -21.21 " transform="matrix(0.997, 0, 0, -0.997, -2.109, 2.377)"/>
-<path fill="none" stroke-width="1.395" stroke="#ff0000" stroke-miterlimit="10" d="M 40.34 -88.92 L 42.92 -85.83 L 45.5 -82.8 L 48.07 -79.85 L 50.63 -76.99 L 53.21 -74.21 L 55.78 -71.52 L 58.36 -68.88 L 60.92 -66.36 L 63.5 -63.89 L 66.07 -61.48 L 68.65 -59.19 L 71.21 -56.95 L 73.79 -54.82 L 76.36 -52.75 L 78.94 -50.74 L 81.5 -48.84 L 84.08 -47 L 86.65 -45.27 L 89.23 -43.6 L 91.79 -41.98 L 94.37 -40.48 L 96.94 -39.03 L 99.52 -37.67 L 102.11 -36.4 L 104.66 -35.21 L 107.23 -34.1 L 109.81 -33.05 L 112.39 -32.09 L 114.95 -31.21 L 117.52 -30.42 L 120.1 -29.68 L 122.68 -29.03 L 125.24 -28.46 L 127.81 -27.98 L 130.39 -27.58 L 132.97 -27.27 L 135.53 -27.01 L 138.1 -26.85 L 140.68 -26.76 L 143.26 -26.73 " transform="matrix(0.997, 0, 0, -0.997, -2.109, 2.377)"/>
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 40.34 -88.92 L 42.92 -85.83 L 45.5 -82.8 L 48.07 -79.85 L 50.63 -76.99 L 53.21 -74.21 L 55.78 -71.52 L 58.36 -68.88 L 60.92 -66.36 L 63.5 -63.89 L 66.07 -61.48 L 68.65 -59.19 L 71.21 -56.95 L 73.79 -54.82 L 76.36 -52.75 L 78.94 -50.74 L 81.5 -48.84 L 84.08 -47 L 86.65 -45.27 L 89.23 -43.6 L 91.79 -41.98 L 94.37 -40.48 L 96.94 -39.03 L 99.52 -37.67 L 102.11 -36.4 L 104.66 -35.21 L 107.23 -34.1 L 109.81 -33.05 L 112.39 -32.09 L 114.95 -31.21 L 117.52 -30.42 L 120.1 -29.68 L 122.68 -29.03 L 125.24 -28.46 L 127.81 -27.98 L 130.39 -27.58 L 132.97 -27.27 L 135.53 -27.01 L 138.1 -26.85 L 140.68 -26.76 L 143.26 -26.73 " transform="matrix(0.997, 0, 0, -0.997, -2.109, 2.377)"/>
 <path fill="#1f2328" d="M 91.04 44.21 C 91.04 43.28 90.29 42.52 89.36 42.52 C 88.43 42.52 87.67 43.28 87.67 44.21 C 87.67 45.14 88.43 45.9 89.36 45.9 C 90.29 45.9 91.04 45.14 91.04 44.21 Z M 91.04 44.21 "/>
 <g fill="#962c54">
 <use xlink:href="#glyph-0-0" x="43.396" y="17.963"/>
@@ -78,16 +78,16 @@
 <g fill="#962c54">
 <use xlink:href="#glyph-0-2" x="59.868" y="17.963"/>
 </g>
-<g fill="#ff0000">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="144.517" y="30.597"/>
 </g>
-<g fill="#ff0000">
+<g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="148.17" y="32.265"/>
 </g>
-<g fill="#ff0000">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="153.643" y="30.597"/>
 </g>
-<g fill="#ff0000">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="160.989" y="30.597"/>
 </g>
 </svg>

@@ -36,7 +36,7 @@ for t in (-1, 0, 1):
     assert r[1] * s[2] - r[2] * s[1] == 1       # the minor of the last two columns
 
 ALT = ("A space curve that rises from the lower left, is flat near the middle and then turns up steeply. At three marked "
-       "points, t = -1, 0 and 1, two arrows start, a red one and a grey one, in different directions across the curve.")
+       "points, t = -1, 0 and 1, two arrows start, a black one and a grey one, in different directions across the curve.")
 
 
 @figure("a7-rlr-jacobian", size=(WIDE * 0.62, 2.8), alt=ALT)
@@ -44,7 +44,7 @@ def jacobian(c):
     c.path([project(point(-1.22 + 2.44 * k / 120)) for k in range(121)], color="accent", width=1.4)
     for t, pos in ((-1, "below right"), (0, "below right"), (1, "right")):
         p = point(t)
-        for row, col in zip(rows(t), ("red", "muted")):
+        for row, col in zip(rows(t), ("ink", "muted")):
             n = math.sqrt(dot(row, row))
             c.arrow(project(p), project([a + LEN * b / n for a, b in zip(p, row)]), color=col, width=0.9)
         c.point(project(p), color="ink")

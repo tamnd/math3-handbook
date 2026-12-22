@@ -21,17 +21,17 @@ def name(i, j):
 
 
 ALT = ("A square grid of sixteen cells with the monomials from 1 at the lower left to x cubed y cubed at the upper right. "
-       "The cells of x and y are red and marked as m modulo m squared. The thirteen cells of degree at least 2 are "
-       "shaded and marked as m squared. The cell of 1 is white.")
+       "The cells of x and y are in the accent colour and marked as m modulo m squared. The thirteen cells of degree "
+       "at least 2 are grey and marked as m squared. The cell of 1 is white.")
 
 
 @figure("a7-rlr-cotangent", size=(WIDE * 0.62, 2.4), alt=ALT)
 def cotangent(c):
     for i, j in MON:
-        fill = None if i + j == 0 else tint("red", 0.75) if (i, j) in LAYER else tint("accent", 0.85)
+        fill = None if i + j == 0 else tint("accent", 0.55) if (i, j) in LAYER else tint("muted", 0.8)
         c.polygon([(i - 0.5, j - 0.5), (i + 0.5, j - 0.5), (i + 0.5, j + 0.5), (i - 0.5, j + 0.5)], fill=fill,
                   color="muted", width=0.4)
         c.label((i, j), name(i, j), pos="center", size="footnotesize")
-    c.label((N - 0.5, 2), r"\mathfrak{m}^2", pos="right", size="small", color="accent", gap=6)
-    c.label((-0.5, 1), r"\mathfrak{m}/\mathfrak{m}^2", pos="left", size="small", color="red", gap=6)
-    c.label((1, -0.5), r"\mathfrak{m}/\mathfrak{m}^2", pos="below", size="small", color="red", gap=4)
+    c.label((N - 0.5, 2), r"\mathfrak{m}^2", pos="right", size="small", color="ink", gap=6)
+    c.label((-0.5, 1), r"\mathfrak{m}/\mathfrak{m}^2", pos="left", size="small", color="accent", gap=6)
+    c.label((1, -0.5), r"\mathfrak{m}/\mathfrak{m}^2", pos="below", size="small", color="accent", gap=4)

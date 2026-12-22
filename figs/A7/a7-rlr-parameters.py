@@ -26,7 +26,7 @@ t2 = [(p - q) / (2 * E) for p, q in zip(at(E, 0), at(-E, 0))]      # along x_2 =
 cross = (t1[1] * t2[2] - t1[2] * t2[1], t1[2] * t2[0] - t1[0] * t2[2], t1[0] * t2[1] - t1[1] * t2[0])
 assert at(0, 0) == (0, 0, 0) and math.hypot(*cross) > 0.9
 
-ALT = ("A curved patch of a surface with a light grid. A dark curve marked x_1 = 0 and a red curve marked x_2 = 0 lie on it "
+ALT = ("A curved patch of a surface with a light grid. A curve marked x_1 = 0 and a darker one marked x_2 = 0 lie on it "
        "and cross at a marked point in the middle.")
 
 
@@ -39,7 +39,7 @@ def parameters(c):
         line([(r, s) for s in S], color=tint("muted", 0.55), width=0.4)
         line([(s, r) for s in S], color=tint("muted", 0.55), width=0.4)
     line([(0, s) for s in S], color="accent", width=1.4)
-    line([(s, 0) for s in S], color="red", width=1.4)
+    line([(s, 0) for s in S], color="ink", width=1.4)
     c.point((0, 0), color="ink")
     c.label(project(at(0, 1)), "x_1 = 0", pos="above", size="footnotesize", color="accent")
-    c.label(project(at(1, 0)), "x_2 = 0", pos="right", size="footnotesize", color="red")
+    c.label(project(at(1, 0)), "x_2 = 0", pos="right", size="footnotesize", color="ink")

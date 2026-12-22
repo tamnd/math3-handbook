@@ -39,7 +39,7 @@ def chapter_map(c):
     c.label((X[1], Y[1]), r"\dim A = \operatorname{edim} A", pos="center", size="footnotesize")
     for i, j, math, words, both, dashed in BOX:
         x, y = X[i], Y[j]
-        box(x, y, color="red" if dashed else tint("accent", 0.35), width=0.7, dash="dashed" if dashed else "solid")
+        box(x, y, color="muted" if dashed else tint("accent", 0.35), width=0.7, dash="dashed" if dashed else "solid")
         if dashed:
             c.label((x, y + 0.13), math or r"\text{unique factorization}", pos="center", size="footnotesize")
             c.text((x, y - 0.15), words, pos="center", size="scriptsize", color="muted")
