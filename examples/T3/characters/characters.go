@@ -427,4 +427,3 @@ func LegendreMax(p int) int {
 
 // PolyaVinogradov returns the bound of thm:anch-polya-vinogradov for a primitive character modulo q.
 func PolyaVinogradov(q int) float64 { return math.Sqrt(float64(q)) * math.Log(float64(q)) }
-

@@ -149,7 +149,7 @@ $$ |S| \le \frac{1}{2\sqrt q} \Big( \frac2\pi \Sigma + \frac{4q}{\pi} \Big) \le 
 ::: solution exr:anch-gauss-squares
 1. We have $g(\chi)^2 = \sum_{a, b} \chi(ab) \, e(\frac{a + b}{p})$. Add over $\chi$. By @eq:anch-orthogonality-chi only the pairs with $ab \equiv 1$ are left, each with the factor $p - 1$.
 2. The pairs are $(1, 1), (2, 4), (4, 2), (3, 5), (5, 3), (6, 6)$ with the sums $2, 6, 6, 1, 1, 5$ modulo $7$. So $K(1) = 2 \cos \frac{4\pi}{7} + 4 \cos \frac{2\pi}{7} = -0.4450 + 2.4940 = 2.0489$. The program finds $12.2935 = 6 \cdot 2.0489$ for the sum of the six squares $g(\chi)^2$.
-3. Sorting by $c = ab$ gives $g(\chi)^2 = \sum_c K(c) \chi(c)$. By @exr:anch-mean-square, $\sum_c |K(c)|^2 = \frac{1}{p - 1} \sum_\chi |g(\chi)|^4$. For $\chi \neq \chi_0$ we have $|g(\chi)|^4 = p^2$, and $g(\chi_0) = -1$. So the sum is $\frac{(p - 2)p^2 + 1}{p - 1} = p^2 - p - 1$. Hence $|K(c)|^2 < p^2$, and the mean of $|K(c)|^2$ over the $p - 1$ classes is less than $p$ plus $1$. For $p = 7$ the sum is $41$.
+3. Sorting by $c = ab$ gives $g(\chi)^2 = \sum_c K(c) \chi(c)$. By @exr:anch-mean-square, $\sum_c |K(c)|^2 = \frac{1}{p - 1} \sum_\chi |g(\chi)|^4$. For $\chi \neq \chi_0$ we have $|g(\chi)|^4 = p^2$, and $g(\chi_0) = -1$. So the sum is $\frac{(p - 2)p^2 + 1}{p - 1} = p^2 - p - 1$. Hence $|K(c)|^2 < p^2$, and the mean of $|K(c)|^2$ over the $p - 1$ classes is less than $p$. For $p = 7$ the sum is $41$.
 :::
 
 ::: solution exr:anch-hurwitz-functional

@@ -37,7 +37,11 @@ func fifth() *Character {
 func TestOpening(t *testing.T) {
 	want := map[int][2]int{100: {11, 13}, 1000: {80, 87}, 10000: {609, 619}, 100000: {4783, 4808}, 1000000: {39175, 39322}}
 	var c [4]int
+	least, most := 0, 0
 	for _, p := range arith.Primes(1000000) {
+		if p <= 10000 {
+			least, most = min(least, c[3]-c[1]), max(most, c[3]-c[1])
+		}
 		for x, w := range want {
 			if p > x && x > 0 {
 				if c[1] != w[0] || c[3] != w[1] {
@@ -50,6 +54,9 @@ func TestOpening(t *testing.T) {
 	}
 	if c[1] != 39175 || c[3] != 39322 {
 		t.Errorf("x = 10^6: %d and %d", c[1], c[3])
+	}
+	if least != 0 || most != 19 {
+		t.Errorf("differences up to 10^4 from %d to %d", least, most)
 	}
 }
 
@@ -294,7 +301,7 @@ func TestDistribution(t *testing.T) {
 func TestValues(t *testing.T) {
 	phi := (1 + math.Sqrt(5)) / 2
 	for _, r := range []struct {
-		D                 int
+		D               int
 		one, zero, half float64
 	}{{-4, math.Pi / 4, 0.5, 0.667691}, {-3, math.Pi / (3 * math.Sqrt(3)), 1.0 / 3, 0.480868},
 		{5, 2 * math.Log(phi) / math.Sqrt(5), 0, 0.231751}, {-163, math.Pi / math.Sqrt(163), 1, 0.068532}} {
@@ -379,7 +386,60 @@ func TestExercises(t *testing.T) {
 	for n := 0; n < 13; n++ {
 		j += c.At(n) * complex(float64(Jacobi(1-n, 13)), 0)
 	}
-	nearC(t, "Jacobi sum", j, -3+2i, 1e-10)
+	nearC(t, "Jacobi sum with the Legendre symbol", j, -3+2i, 1e-10)
+	j = 0
+	for n := 0; n < 13; n++ {
+		j += c.At(n) * c.At(14-n)
+	}
+	nearC(t, "Jacobi sum", j, 3-2i, 1e-10)
+	near(t, "L(1, χ_-7)", real(L(1, Quadratic(-7))), 1.187410, 5e-7)
+
+	total := 0
+	for q := 1; q <= 100; q++ {
+		total += Phi(q)
+	}
+	if total != 3044 {
+		t.Errorf("%d characters", total)
+	}
+	for _, p := range arith.Primes(43) {
+		want := -1
+		if p > 37 {
+			want = 1
+		}
+		if ChiD(-163, p) != want {
+			t.Errorf("χ_-163(%d)", p)
+		}
+	}
+	nearC(t, "ξ(0.7-2i, χ̄)", Xi(0.7-2i, fifth().Conj()), 1.05088-0.37031i, 1e-5)
+	nearC(t, "ξ(0.3+2i, χ)", Xi(0.3+2i, fifth()), 1.08861+0.23748i, 1e-5)
+	nearC(t, "ξ(0.3+2i, χ_5)", Xi(0.3+2i, Quadratic(5)), 0.68635-0.04483i, 1e-5)
+	nearC(t, "g(χ)", GaussSum(fifth(), 1), -1.1756+1.9021i, 1e-4)
+
+	// K(c) modulo 7: the sum of the squares is p² - p - 1.
+	squares := 0.0
+	for c := 1; c < 7; c++ {
+		var s complex128
+		for a := 1; a < 7; a++ {
+			s += E(a+c*PowMod(a, 5, 7), 7)
+		}
+		squares += real(s) * real(s)
+	}
+	near(t, "Σ|K(c)|²", squares, 41, 1e-9)
+
+	// exr:anch-pv-even: both bounds for the even primitive characters with q <= 60.
+	for q := 2; q <= 60; q++ {
+		for _, c := range All(q) {
+			if !c.Primitive() || c.Parity() == 1 {
+				continue
+			}
+			Q := float64(q)
+			_, m := MaxPartialSum(c)
+			if m > math.Sqrt(Q)*math.Log(4*Q/math.Pi)/math.Pi ||
+				m > math.Sqrt(Q)*(2/(math.Pi*math.Pi)*math.Log(4*Q/math.Pi)+2/math.Pi) {
+				t.Errorf("q = %d: even bound", q)
+			}
+		}
+	}
 
 	var sum, k complex128
 	for _, c := range All(7) {
@@ -404,7 +464,7 @@ func TestExercises(t *testing.T) {
 	d := (f(zero+h) - f(zero-h)) / (2 * h)
 	near(t, "|f(s_0)|", cmplx.Abs(f(zero)), 0, 1e-6)
 	near(t, "|f'(s_0)|", cmplx.Abs(d), 1.2558, 5e-4)
-	if _, b := LValue(zero, x, 60, 20); b > 1e-20 {
+	if _, b := LValue(zero, x, 60, 20); b > 1e-27 {
 		t.Errorf("bound %v", b)
 	}
 	turns, step := Winding(f, 0.7+85.5i, 0.9+85.9i, 40)

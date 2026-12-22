@@ -19,6 +19,33 @@ This section turns three proofs into programs: the list of characters, the value
 The program keeps the integers $h(n)$ and not the complex values. So products, conductors and the question whether $\chi$ is real need no rounding. In the listing `Axes(q)` returns one entry for each index, with the table `Ind` modulo the prime power `P`, where $-1$ marks the $n$ that are not prime to $P$.
 
 ```go file=examples/T3/characters/characters.go region=all
+axes := Axes(q)
+m := 1
+for _, a := range axes {
+    m = m / GCD(m, a.Order) * a.Order
+}
+roots := make([]complex128, m)
+for k := range roots {
+    roots[k] = E(k, m)
+}
+var list []*Character
+for i := 0; i < Phi(q); i++ {
+    c := &Character{Modulus: q, Exponent: m, Index: make([]int, len(axes)), phase: make([]int, q), roots: roots}
+    for r, rest := 0, i; r < len(axes); r++ {
+        c.Index[r], rest = rest%axes[r].Order, rest/axes[r].Order
+    }
+    for n := range c.phase {
+        for r, a := range axes {
+            if a.Ind[n%a.P] < 0 {
+                c.phase[n] = -1
+                break
+            }
+            c.phase[n] = (c.phase[n] + c.Index[r]*a.Ind[n%a.P]*(m/a.Order)) % m
+        }
+    }
+    list = append(list, c)
+}
+return list
 ```
 
 The conductor comes from @lem:anch-induced: test the divisors $d$ of $q$ in increasing order until $\chi(n) = 1$ for all units $n \equiv 1$ modulo $d$. For $q \le 100$ the program finds $1816$ primitive characters among $3044$, as @eq:anch-primitive-count says, and $|g(\chi)| = \sqrt q$ for each of them.
@@ -38,6 +65,16 @@ The conductor comes from @lem:anch-induced: test the divisors $d$ of $q$ in incr
 The change in step 1 subtracts $\frac{1}{s - 1}$ from every Hurwitz zeta function. This does not change the result, since $\sum_a \chi(a) = 0$. The new term has the limit $-\log x$ at $s = 1$, so the program works there too.
 
 ```go file=examples/T3/characters/lfunc.go region=lvalue
+q := c.Modulus
+for a := 1; a <= q; a++ {
+    if c.Phase(a) >= 0 {
+        v, b := Hurwitz(s, float64(a)/float64(q), N, K)
+        value += c.At(a) * v
+        bound += b
+    }
+}
+p := zeta.Power(float64(q), s)
+return p * value, cmplx.Abs(p) * bound
 ```
 
 The table has $L(1, \chi_{-4}) = \frac\pi4 = 0.785398163397\ldots$ from a few terms.
@@ -58,6 +95,12 @@ $$ Z(t, \chi) = \frac{w^{-1} \, \xi(\frac12 + it, \chi)}{\big| (\frac q\pi)^{(s 
 This is a real function, so each change of its sign is a zero of $L(s, \chi)$ on the critical line. In the program `logFactor` is the logarithm of the factor. The number $w$ is one of two roots, so $Z$ is defined up to a sign.
 
 ```go file=examples/T3/characters/lfunc.go region=hardy
+w := cmplx.Sqrt(RootNumber(c))
+return func(t float64) float64 {
+    s := complex(0.5, t)
+    f := cmplx.Exp(complex(0, imag(logFactor(s, c)))) // the factor of ξ(s, χ), without its absolute value
+    return real(f * L(s, c) / w)
+}
 ```
 
 | $D$ | $L(1, \chi_D)$ | $L(\frac12, \chi_D)$ | first zeros $\frac12 + i\gamma$ with $\gamma > 0$ |
