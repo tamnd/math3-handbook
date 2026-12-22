@@ -16,12 +16,12 @@ $$ \delta_k(x) = \log \pi_k - \tfrac12 \log \det \Sigma_k - \tfrac12 (x - \mu_k)
 ::: theorem thm:clf-lda-linear (Hiệp phương sai chung cho các biên tuyến tính)
 Giả sử mọi lớp có cùng hiệp phương sai $\Sigma$. Khi đó bộ phân loại Bayes chọn một lớp $k$ có giá trị lớn nhất của
 $$ \delta_k(x) = x^T \Sigma^{-1} \mu_k - \tfrac12 \mu_k^T \Sigma^{-1} \mu_k + \log \pi_k , $$
-một hàm affine của $x$. Nếu $\mu_k \ne \mu_l$, tập mà tại đó hai lớp $k$ và $l$ hòa nhau là một siêu phẳng. Với hai lớp, log tỉ số chênh là
+một hàm afin của $x$. Nếu $\mu_k \ne \mu_l$, tập mà tại đó hai lớp $k$ và $l$ hòa nhau là một siêu phẳng. Với hai lớp, log tỉ số chênh là
 $$ \log \frac{p_1(x)}{p_0(x)} = w^T x + c , \qquad w = \Sigma^{-1} (\mu_1 - \mu_0) , \quad c = \log \frac{\pi_1}{\pi_0} - \tfrac12 (\mu_1 + \mu_0)^T w . $$ {#eq:clf-lda-odds}
 :::
 
 ::: proof
-Trong @eq:clf-qda-score với $\Sigma_k = \Sigma$, số hạng $-\frac12 \log \det \Sigma$ và số hạng $-\frac12 x^T \Sigma^{-1} x$ của dạng toàn phương khai triển như nhau với mọi lớp. Bỏ chúng đi, ta còn $\delta_k$ như đã nêu. Hiệu $\delta_k - \delta_l$ là affine với gradient $\Sigma^{-1} (\mu_k - \mu_l)$, khác không khi $\mu_k \ne \mu_l$, nên tập không điểm của nó là một siêu phẳng. Với hai lớp, $\log (p_1 / p_0) = \log (\pi_1 f_1) - \log (\pi_0 f_0) = \delta_1 - \delta_0$, và khai triển ra ta được $w$ và $c$.
+Trong @eq:clf-qda-score với $\Sigma_k = \Sigma$, số hạng $-\frac12 \log \det \Sigma$ và số hạng $-\frac12 x^T \Sigma^{-1} x$ của dạng toàn phương khai triển như nhau với mọi lớp. Bỏ chúng đi, ta còn $\delta_k$ như đã nêu. Hiệu $\delta_k - \delta_l$ là afin với gradient $\Sigma^{-1} (\mu_k - \mu_l)$, khác không khi $\mu_k \ne \mu_l$, nên tập không điểm của nó là một siêu phẳng. Với hai lớp, $\log (p_1 / p_0) = \log (\pi_1 f_1) - \log (\pi_0 f_0) = \delta_1 - \delta_0$, và khai triển ra ta được $w$ và $c$.
 :::
 
 ::: lean thm:clf-lda-linear

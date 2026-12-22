@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một ánh xạ không tuyến tính kéo giãn các phần khác nhau của không gian theo những mức khác nhau. Nhưng gần một điểm $\mathbf{c}$, một ánh xạ $\boldsymbol{\Phi}$ thuộc lớp $C^1$ gần với xấp xỉ affine của nó $\mathbf{u} \mapsto \boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(\mathbf{u} - \mathbf{c})$, và theo @thm:linear-change-volume ánh xạ affine này nhân thể tích với $|\det J_{\boldsymbol{\Phi}}(\mathbf{c})|$. Vậy một hình lập phương nhỏ gần $\mathbf{c}$ biến thành một tập cong nhỏ có thể tích xấp xỉ $|\det J_{\boldsymbol{\Phi}}(\mathbf{c})|$ lần thể tích của hình lập phương. Cắt một miền thành các hình lập phương nhỏ, cộng lại, và thừa số $|\det J_{\boldsymbol{\Phi}}|$ đi vào tích phân. Mục này làm cho lập luận đó chính xác.
+Một ánh xạ không tuyến tính kéo giãn các phần khác nhau của không gian theo những mức khác nhau. Nhưng gần một điểm $\mathbf{c}$, một ánh xạ $\boldsymbol{\Phi}$ thuộc lớp $C^1$ gần với xấp xỉ afin của nó $\mathbf{u} \mapsto \boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(\mathbf{u} - \mathbf{c})$, và theo @thm:linear-change-volume ánh xạ afin này nhân thể tích với $|\det J_{\boldsymbol{\Phi}}(\mathbf{c})|$. Vậy một hình lập phương nhỏ gần $\mathbf{c}$ biến thành một tập cong nhỏ có thể tích xấp xỉ $|\det J_{\boldsymbol{\Phi}}(\mathbf{c})|$ lần thể tích của hình lập phương. Cắt một miền thành các hình lập phương nhỏ, cộng lại, và thừa số $|\det J_{\boldsymbol{\Phi}}|$ đi vào tích phân. Mục này làm cho lập luận đó chính xác.
 
 ## Vi phôi
 
@@ -45,7 +45,7 @@ Với $n = 1$ và một hàm $\varphi$ tăng trên $[a, b]$, @eq:cov-formula là
 Chứng minh dựa trên một ước lượng: một hình lập phương nhỏ biến thành một tập nằm trong một bản phóng to một chút của hình bình hành của đạo hàm. @fig:cov-small-box-image cho thấy một hình lập phương và ảnh của nó.
 
 ::: figure fig:cov-small-box-image {fig=n2-small-box-image width=0.9}
-Ánh xạ $\boldsymbol{\Phi}(u, v) = (u^2 - v^2, \, 2uv)$. (a) Hình vuông $C = [1, 1.4] \times [0.4, 0.8]$ với tâm $\mathbf{c} = (1.2, 0.6)$, được cắt thành 16 hình vuông nhỏ. (b) Ảnh $\boldsymbol{\Phi}(C)$ được giới hạn bởi bốn cung parabol, và các hình vuông nhỏ biến thành các tập cong nhỏ. Hình bình hành nét đứt là $\boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(C - \mathbf{c})$, ảnh qua xấp xỉ affine tại $\mathbf{c}$. Diện tích của nó là $\det J_{\boldsymbol{\Phi}}(\mathbf{c}) \cdot 0.16 = 7.2 \cdot 0.16 = 1.152$, và diện tích của $\boldsymbol{\Phi}(C)$ là $1.169$. Với các hình vuông nhỏ hơn, hai tập khớp nhau tốt hơn.
+Ánh xạ $\boldsymbol{\Phi}(u, v) = (u^2 - v^2, \, 2uv)$. (a) Hình vuông $C = [1, 1.4] \times [0.4, 0.8]$ với tâm $\mathbf{c} = (1.2, 0.6)$, được cắt thành 16 hình vuông nhỏ. (b) Ảnh $\boldsymbol{\Phi}(C)$ được giới hạn bởi bốn cung parabol, và các hình vuông nhỏ biến thành các tập cong nhỏ. Hình bình hành nét đứt là $\boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(C - \mathbf{c})$, ảnh qua xấp xỉ afin tại $\mathbf{c}$. Diện tích của nó là $\det J_{\boldsymbol{\Phi}}(\mathbf{c}) \cdot 0.16 = 7.2 \cdot 0.16 = 1.152$, và diện tích của $\boldsymbol{\Phi}(C)$ là $1.169$. Với các hình vuông nhỏ hơn, hai tập khớp nhau tốt hơn.
 :::
 
 ::: lemma lem:cov-near-parallelogram (Hình lập phương nhỏ biến thành gần hình bình hành)

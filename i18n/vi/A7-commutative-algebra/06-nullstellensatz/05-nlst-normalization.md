@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mục này chứng minh rằng mọi đại số affine khác không đều hữu hạn trên một vành đa thức.
+Mục này chứng minh rằng mọi đại số afin khác không đều hữu hạn trên một vành đa thức.
 
 ## Vì sao một số phép chiếu không thành công
 
@@ -65,7 +65,7 @@ Các giá trị $0, 1, \dots, e$ là đủ, vì $f_e(x_1, \dots, x_{n-1}, 1)$ c�
 Phép **chuẩn hóa Noether** lặp lại phép đổi biến này cho đến khi không còn quan hệ nào.
 
 ::: theorem thm:nlst-noether-normalization (Chuẩn hóa Noether)
-Cho $k$ là một trường vô hạn và $A = k[a_1, \dots, a_n]$ là một đại số affine với $A \neq 0$. Có các phần tử $y_1, \dots, y_d \in A$ với $0 \leq d \leq n$, độc lập đại số trên $k$, sao cho $A$ là một đại số hữu hạn trên vành đa thức $k[y_1, \dots, y_d]$. Có thể chọn các $y_j$ là các tổ hợp tuyến tính của $a_1, \dots, a_n$ với hệ số trong $k$.
+Cho $k$ là một trường vô hạn và $A = k[a_1, \dots, a_n]$ là một đại số afin với $A \neq 0$. Có các phần tử $y_1, \dots, y_d \in A$ với $0 \leq d \leq n$, độc lập đại số trên $k$, sao cho $A$ là một đại số hữu hạn trên vành đa thức $k[y_1, \dots, y_d]$. Có thể chọn các $y_j$ là các tổ hợp tuyến tính của $a_1, \dots, a_n$ với hệ số trong $k$.
 :::
 
 ::: proof
@@ -77,7 +77,7 @@ với hệ số trong $A'$. Chia cho $c$, ta thấy $a_n$ nguyên trên $A'$. V�
 :::
 
 ::: proposition prop:nlst-finite-field-normalization (Chuẩn hóa trên một trường bất kỳ)
-Cho $k$ là một trường bất kỳ và $A = k[a_1, \dots, a_n]$ là một đại số affine với $A \neq 0$. Có các phần tử $y_1, \dots, y_d \in A$ với $0 \leq d \leq n$, độc lập đại số trên $k$, sao cho $A$ là một đại số hữu hạn trên $k[y_1, \dots, y_d]$.
+Cho $k$ là một trường bất kỳ và $A = k[a_1, \dots, a_n]$ là một đại số afin với $A \neq 0$. Có các phần tử $y_1, \dots, y_d \in A$ với $0 \leq d \leq n$, độc lập đại số trên $k$, sao cho $A$ là một đại số hữu hạn trên $k[y_1, \dots, y_d]$.
 :::
 
 ::: proof
@@ -91,7 +91,7 @@ Cho $A = \mathbb{F}_2[x, y]/(xy(x + y))$, vành của ba đường thẳng qua g
 ## Ý nghĩa hình học
 
 ::: proposition prop:nlst-projection (Phép chiếu hữu hạn)
-Cho $k$ là một trường đóng đại số và $X \subseteq k^n$ là một đa tạp affine khác rỗng. Có các dạng tuyến tính $\ell_1, \dots, \ell_d$ theo $x_1, \dots, x_n$ sao cho ánh xạ
+Cho $k$ là một trường đóng đại số và $X \subseteq k^n$ là một đa tạp afin khác rỗng. Có các dạng tuyến tính $\ell_1, \dots, \ell_d$ theo $x_1, \dots, x_n$ sao cho ánh xạ
 $$ \pi : X \to k^d , \qquad \pi(a) = (\ell_1(a), \dots, \ell_d(a)) $$
 là toàn ánh, và mỗi điểm của $k^d$ chỉ có hữu hạn tạo ảnh.
 :::

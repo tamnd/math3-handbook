@@ -17,7 +17,7 @@ Các đỉnh của nó là các vectơ đơn vị $e_0, \ldots, e_n$. Với $0 \
 $$ \delta_i (t_0, \ldots, t_{n-1}) = (t_0, \ldots, t_{i-1}, 0, t_i, \ldots, t_{n-1}) . $$
 :::
 
-Như vậy $\Delta^0$ là một điểm, $\Delta^1$ là một đoạn thẳng, $\Delta^2$ là một tam giác và $\Delta^3$ là một tứ diện (@fig:shom-simplices). Đơn hình $\Delta^n$ lồi và compact. Ánh xạ mặt $\delta_i$ là ánh xạ affine gửi các đỉnh $e_0, \ldots, e_{n-1}$ của $\Delta^{n-1}$ tới các đỉnh của $\Delta^n$ khác $e_i$, giữ nguyên thứ tự của chúng. Ảnh của nó là mặt đối diện với $e_i$.
+Như vậy $\Delta^0$ là một điểm, $\Delta^1$ là một đoạn thẳng, $\Delta^2$ là một tam giác và $\Delta^3$ là một tứ diện (@fig:shom-simplices). Đơn hình $\Delta^n$ lồi và compact. Ánh xạ mặt $\delta_i$ là ánh xạ afin gửi các đỉnh $e_0, \ldots, e_{n-1}$ của $\Delta^{n-1}$ tới các đỉnh của $\Delta^n$ khác $e_i$, giữ nguyên thứ tự của chúng. Ảnh của nó là mặt đối diện với $e_i$.
 
 ::: figure fig:shom-simplices {fig=g5-shom-simplices width=0.95}
 Các đơn hình $\Delta^0$, $\Delta^1$, $\Delta^2$ và $\Delta^3$ với các đỉnh được sắp thứ tự. Mỗi cạnh có một mũi tên từ đỉnh thấp hơn tới đỉnh cao hơn. Mặt của $\Delta^3$ đối diện với $e_0$ được tô bóng.
@@ -26,7 +26,7 @@ Các đơn hình $\Delta^0$, $\Delta^1$, $\Delta^2$ và $\Delta^3$ với các đ
 Các ánh xạ mặt thỏa mãn một đồng nhất thức. Với $i < j$, hợp thành $\delta_j \circ \delta_i \colon \Delta^{n-2} \to \Delta^n$ đặt các số không vào các vị trí $i$ và $j$. Hợp thành $\delta_i \circ \delta_{j-1}$ trước hết đặt một số không vào vị trí $j - 1$, rồi đặt một số không vào vị trí $i \le j - 1$, việc này đẩy số không thứ nhất sang vị trí $j$. Vậy
 $$ \delta_j \circ \delta_i = \delta_i \circ \delta_{j-1} \qquad \text{for } i < j . $$ {#eq:shom-face-identity}
 
-Tổng quát hơn, cho $v_0, \ldots, v_n$ là các điểm của $\mathbb{R}^m$. Ta viết $[v_0, \ldots, v_n] \colon \Delta^n \to \mathbb{R}^m$ cho ánh xạ affine $(t_0, \ldots, t_n) \mapsto t_0 v_0 + \cdots + t_n v_n$. Khi đó $[v_0, \ldots, v_n] \circ \delta_i = [v_0, \ldots, \hat{v}_i, \ldots, v_n]$, trong đó dấu mũ có nghĩa là bỏ $v_i$ đi.
+Tổng quát hơn, cho $v_0, \ldots, v_n$ là các điểm của $\mathbb{R}^m$. Ta viết $[v_0, \ldots, v_n] \colon \Delta^n \to \mathbb{R}^m$ cho ánh xạ afin $(t_0, \ldots, t_n) \mapsto t_0 v_0 + \cdots + t_n v_n$. Khi đó $[v_0, \ldots, v_n] \circ \delta_i = [v_0, \ldots, \hat{v}_i, \ldots, v_n]$, trong đó dấu mũ có nghĩa là bỏ $v_i$ đi.
 
 ## Phức đơn hình
 
