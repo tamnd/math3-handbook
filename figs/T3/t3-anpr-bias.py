@@ -8,22 +8,25 @@ from math import log, log10, sqrt
 from _anpt import primes
 from mhb.figlib import FULL, figure
 
-N, M = 10 ** 6, 720
-GRID = [10 ** (1 + 5 * k / M) for k in range(M + 1)]
-diff, i, LINE = 0, 0, []
-for p in primes(N)[1:] + [N + 1]:
-    while i <= M and GRID[i] < p - 1e-6:
-        x = GRID[i]
-        LINE.append((log10(x), diff * log(x) / sqrt(x)))
-        i += 1
+N, M = 10 ** 6, 360
+diff, cells = 0, [[] for _ in range(M)]
+for p in primes(N)[1:]:
+    for x, d in ((p, diff), (p, diff + (1 if p % 4 == 3 else -1))):
+        u = log10(x)
+        if u >= 1 and x > 10:
+            cells[min(M - 1, int((u - 1) * M / 5))].append((u, d * log(x) / sqrt(x)))
     diff += 1 if p % 4 == 3 else -1
+LINE = []
+for cell in cells:
+    LINE += sorted({min(cell, key=lambda c: c[1]), max(cell, key=lambda c: c[1])}) if cell else []
 TAIL = [y for u, y in LINE if u >= 2]
 MEAN, SHARE = sum(TAIL) / len(TAIL), sum(y > 0 for y in TAIL) / len(TAIL)
 print(MEAN, SHARE, min(y for _, y in LINE), max(y for _, y in LINE), len(LINE))
-assert len(LINE) == M + 1 and 0.7 < MEAN < 1.3 and SHARE > 0.95
+LOW = min(TAIL)
+assert 0.7 < MEAN < 1.3 and SHARE > 0.95 and -0.3 < LOW < 0
 ALT = ("A ragged curve over a logarithmic axis for x from 10 to one million. It moves up and down around the dashed line at the height "
-       "1, between about 0 and %.1f, with no trend up or down, and it goes below the axis only for short moments."
-       % max(TAIL))
+       "1, between %.1f and %.1f for x above 100, with no trend up or down. It goes below the axis only for short moments."
+       % (LOW, max(TAIL)))
 
 
 @figure("t3-anpr-bias", size=(FULL * 0.95, 2.3), aspect="auto", alt=ALT)
