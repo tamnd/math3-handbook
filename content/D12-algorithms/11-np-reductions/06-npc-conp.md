@@ -10,6 +10,9 @@ A certificate proves a yes answer. For CLIQUE a no answer, "$G$ has no clique of
 The **class coNP** is the set of the decision problems $L$ such that $\overline L \in \mathrm{NP}$.
 :::
 
+::: lean def:npc-class-conp
+:::
+
 So $L \in \mathrm{coNP}$ when its no instances have certificates that a verifier checks in polynomial time. The graphs with no Hamiltonian cycle form a problem in coNP. So do the primes, since their complement, the composites and the strings that are not numbers in the right form, is in NP. A problem is coNP-complete if it is in coNP and every problem in coNP reduces to it. Since $x \in A \iff f(x) \in B$ is the same as $x \in \overline A \iff f(x) \in \overline B$, a reduction from $A$ to $B$ is also one from $\overline A$ to $\overline B$. So the complement of an NP-complete problem is coNP-complete. The graphs with no Hamiltonian cycle are an example, once Chapter 12 shows that HAM-CYCLE is NP-complete.
 
 P is closed under complements: a machine for $L$ with the answers exchanged decides $\overline L$. So $\mathrm{P} = \mathrm{coP} \subseteq \mathrm{coNP}$, and

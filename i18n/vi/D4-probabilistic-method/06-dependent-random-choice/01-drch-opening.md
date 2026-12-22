@@ -1,7 +1,7 @@
 ---
 title: Nhiều đỉnh kề chung
 source: content/D4-probabilistic-method/06-dependent-random-choice/01-drch-opening.md
-source_hash: "32628cf2"
+source_hash: "16eaea33"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cho $G$ là một đồ thị hai phía với hai phần $X$ và $Y$, mỗi ph�
 Cho $G$ là một đồ thị, và $S$ là một tập đỉnh của $G$. [Lân cận chung]{.idx} của $S$ là
 $$ N(S) = \{ v \in V(G) : v \text{ kề với mọi đỉnh của } S \} . $$
 Với một đỉnh, $N(\{v\}) = N(v)$ là [[neighbourhood|lân cận]] của $v$. Với tập rỗng, $N(\emptyset) = V(G)$, vì mỗi đỉnh đều kề với mọi đỉnh của $\emptyset$. Với một danh sách $T$ các đỉnh, có thể lặp lại, $N(T)$ là lân cận chung của tập các phần tử của nó.
+:::
+
+::: lean def:drch-common-neighborhood
 :::
 
 Một đồ thị không có khuyên, nên khi $S$ khác rỗng thì không đỉnh nào của $S$ nằm trong $N(S)$. Trong đồ thị hai phía $G$, lân cận chung của một tập khác rỗng trong $Y$ nằm trong $X$.

@@ -1,7 +1,7 @@
 ---
 title: "Dãy con và phép gióng hàng"
 source: content/D12-algorithms/08-dynamic-programming/03-dyp-sequences.md
-source_hash: "5bdba410"
+source_hash: "069e92b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Một dãy $z$ là một *dãy con* của $x$ nếu $z$ thu được từ $x$ b�
 Cho $x = x_1 \cdots x_m$ và $y = y_1 \cdots y_n$ là các từ trên một bảng chữ cái. Một **dãy con chung dài nhất** của $x$ và $y$ là một từ có độ dài lớn nhất là dãy con của cả $x$ và $y$. Viết $\operatorname{lcs}(x, y)$ cho độ dài của nó.
 :::
 
+::: lean def:dyp-lcs
+:::
+
 Các bài toán con là các cặp tiền tố. Cho $x_{\le i} = x_1 \cdots x_i$ và $c(i, j) = \operatorname{lcs}(x_{\le i}, y_{\le j})$.
 
 ::: theorem thm:dyp-lcs (Hệ thức truy hồi cho dãy con chung)
@@ -76,6 +79,9 @@ Một từ rỗng chỉ có dãy con rỗng, nên dòng thứ nhất đúng. Cho
 Cho $x_i = y_j$. Nếu $z_k \ne x_i$, hoặc $z$ rỗng, thì $z x_i$ là một dãy con chung dài hơn, điều này sai. Vậy $z_k = x_i = y_j$. Ta có thể lấy số hạng $z_k$ từ vị trí $i$ của $x$ và từ vị trí $j$ của $y$, vì cả hai đều là các chữ cái cuối. Khi đó $z_1 \cdots z_{k-1}$ là một dãy con chung của $x_{\le i-1}$ và $y_{\le j-1}$, nên $k - 1 \le c(i-1, j-1)$. Ngược lại, một dãy con chung của các tiền tố ngắn hơn, theo sau bởi $x_i$, là một dãy con chung của $x_{\le i}$ và $y_{\le j}$. Vậy $c(i, j) = c(i-1, j-1) + 1$.
 
 Cho $x_i \ne y_j$. Số hạng cuối của $z$ không thể dùng cả $x_i$ và $y_j$. Nếu nó không dùng $x_i$, thì $z$ là một dãy con chung của $x_{\le i-1}$ và $y_{\le j}$. Nếu nó không dùng $y_j$, thì $z$ là một dãy con chung của $x_{\le i}$ và $y_{\le j-1}$. Vậy $k$ nhiều nhất bằng giá trị lớn nhất, và giá trị lớn nhất nhiều nhất bằng $k$, vì một dãy con chung của các tiền tố ngắn hơn là một dãy con chung của $x_{\le i}$ và $y_{\le j}$.
+:::
+
+::: lean thm:dyp-lcs
 :::
 
 ::: algorithm alg:dyp-lcs (Dãy con chung dài nhất)

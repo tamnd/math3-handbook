@@ -1,7 +1,7 @@
 ---
 title: "Cận O(m α(n))"
 source: content/D12-algorithms/05-union-find/05-dsu-alpha.md
-source_hash: "0a0b21fd"
+source_hash: "d01d86a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Phép phân tích tách mỗi lần hợp thành hai lần tìm và một phép 
 Cho $x$ là một nút không phải gốc và có $\mathrm{rank}(x) \geq 1$. Mức và số lần lặp của nó là
 $$ \mathrm{level}(x) = \max \{ k : A_k(\mathrm{rank}(x)) \le \mathrm{rank}(p(x)) \} , $$
 $$ \mathrm{iter}(x) = \max \{ i : A_{\mathrm{level}(x)}^{(i)}(\mathrm{rank}(x)) \le \mathrm{rank}(p(x)) \} . $$
+:::
+
+::: lean def:dsu-level
 :::
 
 Mức là $k$ lớn nhất sao cho một bước của $A_k$ từ hạng của $x$ vẫn không vượt quá hạng của nút cha. Số lần lặp đếm có bao nhiêu bước của $A_k$ tại mức đó vẫn không vượt quá hạng của nút cha. @fig:dsu-level cho một ví dụ.

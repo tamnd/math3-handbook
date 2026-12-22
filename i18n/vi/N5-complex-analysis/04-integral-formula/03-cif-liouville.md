@@ -1,7 +1,7 @@
 ---
 title: Các ước lượng Cauchy và định lý Liouville
 source: content/N5-complex-analysis/04-integral-formula/03-cif-liouville.md
-source_hash: "b5df766c"
+source_hash: "c88a650c"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ Cho $f$ là hàm nguyên, và giả sử có các hằng số $A$, $B$ và một
 
 ::: proof
 Theo @thm:cif-analytic, $f(z) = \sum_n a_n z^n$ trên toàn $\mathbb{C}$. Với $n > N$, ước lượng trên $C(0, R)$ cho $|a_n| \le (A + B R^N)/R^n$, dần tới $0$ khi $R \to \infty$. Vậy $a_n = 0$ với $n > N$.
+:::
+
+::: lean prop:cif-polynomial-growth
 :::
 
 ## Định lý cơ bản của đại số

@@ -1,7 +1,7 @@
 ---
 title: "Thêm các phép quy về luồng"
 source: content/D12-algorithms/09-network-flows/07-flw-applications.md
-source_hash: "4ee42f5c"
+source_hash: "3b83dbaf"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Cho $G = (V, E)$ là một đồ thị có hướng với các khả năng thôn
 $$f(V, v) - f(v, V) = d(v) \quad \text{với mỗi } v \in V.$$
 :::
 
+::: lean def:flw-circulation
+:::
+
 Một đỉnh có $d(v) > 0$ tiêu thụ $d(v)$ đơn vị, và một đỉnh có $d(v) < 0$ cung cấp $-d(v)$ đơn vị. Cộng điều kiện trên mọi $v$ cho $0 = \sum_v d(v)$, như trong @sec:flw-networks. Vậy tổng lượng cung phải bằng tổng nhu cầu $D = \sum_{d(v) > 0} d(v)$, và từ đây ta giả thiết điều này. Ở đây đồ thị không có đỉnh phát hay đỉnh thu. Hãy thêm chúng vào.
 
 ::: proposition prop:flw-circulation (Lưu thông bằng một luồng)
@@ -49,6 +52,9 @@ Một lưu thông $f$ cho một luồng có giá trị $D$: đặt $-d(v)$ trên
 Lát cắt của mạng mới với $S = \{s^*\} \cup (V \setminus A)$ có khả năng thông qua
 $$\sum_{v \in A,\, d(v) < 0} \bigl( -d(v) \bigr) + \sum_{v \notin A,\, d(v) > 0} d(v) + c(V \setminus A, A).$$
 Nó ít nhất là $D$ khi và chỉ khi $c(V \setminus A, A) \ge \sum_{v \in A} d(v)$. Mỗi lát cắt của mạng mới có dạng này với một $A$ nào đó. Lát cắt với $T = \{t^*\}$ có khả năng thông qua $D$, nên luồng cực đại nhiều nhất là $D$. Theo @thm:flw-max-flow-min-cut, nó bằng $D$ khi và chỉ khi mọi lát cắt có khả năng thông qua ít nhất là $D$. Khẳng định cuối là @thm:flw-integrality.
+:::
+
+::: lean prop:flw-circulation
 :::
 
 Điều kiện nói rằng nhu cầu của mỗi tập $A$ nhiều nhất bằng lượng có thể chảy vào $A$. Với $A = V$ và $A = \emptyset$, nó cho $0 \le 0$. Các cận dưới trên luồng của các cung cũng quy về nhu cầu (@exr:flw-lower-bounds).

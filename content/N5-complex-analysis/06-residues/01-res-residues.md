@@ -38,6 +38,9 @@ Part 1. The series @eq:res-laurent is $f(z) = \frac{c_{-1}}{z - a} + \sum_{n \ge
 Part 2. The Taylor series of $h$ at $a$ starts with $h'(a)(z - a)$, so $h(z) = (z - a) h_1(z)$ with $h_1$ holomorphic near $a$ and $h_1(a) = h'(a) \ne 0$. Then $(z - a) \frac{g(z)}{h(z)} = \frac{g(z)}{h_1(z)} \to \frac{g(a)}{h'(a)}$. If $g(a) \ne 0$, the pole is simple and part 1 applies. If $g(a) = 0$, the singularity is removable, and both sides are $0$.
 :::
 
+::: lean prop:res-simple-pole
+:::
+
 ::: example ex:res-quartic (The poles of $1/(1 + z^4)$)
 The zeros of $1 + z^4$ are the four numbers $a_k = e^{i\pi(2k+1)/4}$, $k = 0, 1, 2, 3$. The derivative $4z^3$ is not $0$ there, and @eq:res-simple-pole gives
 $$ \operatorname{Res}\Big( \frac{1}{1 + z^4}, a_k \Big) = \frac{1}{4 a_k^3} = \frac{a_k}{4 a_k^4} = -\frac{a_k}{4} , $$

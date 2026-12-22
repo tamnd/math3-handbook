@@ -1,7 +1,7 @@
 ---
 title: "Tính thỏa được"
 source: content/D12-algorithms/12-cook-levin/01-ckl-sat.md
-source_hash: "6b48904e"
+source_hash: "0d1b74c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một biến Boole nhận giá trị đúng hoặc sai. Một literal là một 
 
 ::: definition def:ckl-cnf-sat (CNF-SAT)
 **Bài toán CNF-SAT** là bài toán quyết định: cho một công thức $\varphi$ ở dạng chuẩn hội, có một phép gán nào thỏa mãn $\varphi$ không? Một công thức có một phép gán như vậy là thỏa được.
+:::
+
+::: lean def:ckl-cnf-sat
 :::
 
 Kích thước của $\varphi$ là số literal của nó, đếm trong mọi mệnh đề tuyển. Nó sai khác số bit của mã không quá một thừa số $O(\log n)$, với $n$ là số biến. Mệnh đề tuyển rỗng không có literal nào để làm đúng, nên không phép gán nào thỏa mãn nó. Công thức rỗng không có mệnh đề tuyển nào, và mọi phép gán đều thỏa mãn nó.

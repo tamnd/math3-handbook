@@ -12,6 +12,9 @@ $$ F = \frac{U / m}{V / n} $$
 is the **F distribution** with $m$ and $n$ degrees of freedom. We write $F \sim F(m, n)$, and $F_{m,n,\alpha}$ for its upper point, with $\mathbb{P}(F > F_{m,n,\alpha}) = \alpha$.
 :::
 
+::: lean def:sdist-f
+:::
+
 The order of $m$ and $n$ matters: $m$ belongs to the numerator and $n$ to the denominator. Each of $\frac Um$ and $\frac Vn$ has the mean 1, so $F$ is near 1 when $m$ and $n$ are large.
 
 ::: proposition prop:sdist-f-density (The density of the $F$ law and its link with the beta law)
@@ -49,6 +52,9 @@ So $F_{1,k,\alpha} = t_{k,\alpha/2}^2$ and $F_{m,n,1-\alpha} = \frac{1}{F_{n,m,\
 For part 1, write $T = \frac{Z}{\sqrt{V/k}}$. Then $T^2 = \frac{Z^2/1}{V/k}$, where $Z^2 \sim \chi^2(1)$ (@prop:sdist-chi-squared-additive) is independent of $V \sim \chi^2(k)$. This is the definition of $F(1, k)$. For part 2, $\frac1F = \frac{V/n}{U/m}$ is a ratio of the same form with the roles of $U$ and $V$ exchanged.
 
 For the points: $\mathbb{P}(T^2 > t_{k,\alpha/2}^2) = \mathbb{P}(|T| > t_{k,\alpha/2}) = \alpha$, by the symmetry of $t(k)$. And $\mathbb{P}(F < \frac{1}{F_{n,m,\alpha}}) = \mathbb{P}(\frac1F > F_{n,m,\alpha}) = \alpha$, so $\frac{1}{F_{n,m,\alpha}}$ is the point with the probability $1 - \alpha$ above it.
+:::
+
+::: lean prop:sdist-t-squared-f
 :::
 
 For example $t_{10,0.025}^2 = 2.2281^2 = 4.965 = F_{1,10,0.05}$. Tables of $F$ give only upper points with small $\alpha$; part 2 gives the lower points.

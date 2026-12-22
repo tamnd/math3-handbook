@@ -12,6 +12,9 @@ By Chapter 11 (@exr:npc-one-tape), a verifier can be a one-tape Turing machine (
 Let $M$ be a one-tape Turing machine, $w$ an input and $T \ge |w|$ the number of steps. The **tableau** of $M$ on $w$ for $T$ steps is the table with rows $0, \dots, T$ and cells $0, \dots, T$ in each row. Row $i$ is the configuration of $M$ after $i$ steps, or the last configuration if $M$ halts after fewer than $i$ steps.
 :::
 
+::: lean def:ckl-tableau
+:::
+
 In $T$ steps the head moves at most $T$ cells from cell 0, so $T + 1$ cells hold the whole run. A halted machine repeats its last row, and so the tableau has exactly $T + 1$ rows. The run accepts within $T$ steps if and only if row $T$ holds the state $q_{\mathrm{acc}}$. @fig:ckl-tableau shows the tableau of a machine that accepts the strings with an odd number of ones, on the input 10.
 
 ::: figure fig:ckl-tableau {fig=d12-ckl-tableau width=0.8}
@@ -28,6 +31,9 @@ For a cell $j$ of row $i + 1$, the **window** is the cells $j - 1$, $j$, $j + 1$
 1. if $b = (r, s)$ with $r$ a halting state, then $\nu = b$;
 2. if $b = (r, s)$ and $\delta(r, s) = (r', s', D)$, then $\nu = (r', s')$ when the head cannot move, at cell 0 with $D = \mathrm{L}$; otherwise $\nu = s'$;
 3. if $b$ is a tape symbol, $\nu = (r', b)$ when the head moves into cell $j$, which means $a = (r, s)$ with $\delta(r, s)$ moving right, or $c = (r, s)$ with $\delta(r, s)$ moving left; otherwise $\nu = b$.
+:::
+
+::: lean def:ckl-window
 :::
 
 ::: lemma lem:ckl-windows (Windows fix the next row)

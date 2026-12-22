@@ -20,6 +20,9 @@ A random variable takes a value at least its mean with positive probability. So 
 Remove one vertex from each bad set inside $A$, and let $U$ be the set that remains. At most $Z$ vertices go, so $\lvert U \rvert \ge \lvert A \rvert - Z \ge a$. Each bad set inside $A$ has lost a vertex, so no $r$ vertices of $U$ form a bad set. So every $r$ vertices of $U$ have at least $m$ common neighbors.
 :::
 
+::: lean thm:drch-lemma
+:::
+
 The number $\lvert A \rvert - Z$ is an integer. So the proof gives a set $U$ whose size is at least the left side of @eq:drch-condition rounded up, and this can be $a + 1$.
 
 ::: pitfall pit:drch-small-u (A set with fewer than $r$ vertices)

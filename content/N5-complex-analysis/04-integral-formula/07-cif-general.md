@@ -34,6 +34,9 @@ $$ g(\zeta, z) = \frac{1}{\zeta - z} \int_{[z, \zeta]} f'(w) \, dw = \int_0^1 f'
 and the right side equals $f'(z)$ when $\zeta = z$ too. The function $f'$ is continuous by @cor:cif-smooth, and it is uniformly continuous on a smaller closed disc about $z_0$. So the integral tends to $f'(z_0)$ as $(\zeta, z) \to (z_0, z_0)$. For fixed $\zeta$, the function $z \mapsto g(\zeta, z)$ is holomorphic on $U \setminus \{\zeta\}$ and continuous at $\zeta$, so it is holomorphic on $U$ by Goursat's theorem with one exceptional point (@thm:cint-goursat) and @thm:cif-morera.
 :::
 
+::: lean lem:cif-difference-quotient
+:::
+
 ::: proof
 (Proof of @thm:cif-general-formula.) Define, for $z \in U$,
 $$ h(z) = \frac{1}{2\pi i} \oint_\Gamma g(\zeta, z) \, d\zeta . $$

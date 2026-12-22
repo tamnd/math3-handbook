@@ -1,7 +1,7 @@
 ---
 title: "Định lý luồng cực đại lát cắt cực tiểu"
 source: content/D12-algorithms/09-network-flows/04-flw-mfmc.md
-source_hash: "547365da"
+source_hash: "fc4c537e"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Cả hai số hạng trong tổng đều ít nhất là 0, nên cả hai bằng 
 3 kéo theo 1. Đây là @prop:flw-weak-duality.
 
 Với khẳng định cuối, lấy một luồng cực đại $f$. Theo 1 và 3, một lát cắt nào đó có khả năng thông qua $|f|$, và theo @prop:flw-weak-duality, không lát cắt nào có khả năng thông qua nhỏ hơn.
+:::
+
+::: lean thm:flw-max-flow-min-cut
 :::
 
 Chứng minh của “2 kéo theo 3” là một thuật toán. Khi một luồng không còn đường tăng nào, một phép tìm kiếm trong $N_f$ cho một lát cắt cực tiểu.

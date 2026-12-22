@@ -33,6 +33,9 @@ Any two points of a region $U$ are joined by a polygonal path in $U$. The segmen
 The first statement is @thm:mcon-open-path-connected for $\mathbb{R}^2$. Its proof shows that the set $W$ of points joined to a fixed $p \in U$ by a polygonal path in $U$ is open and closed in $U$. The reason is that each disc $D(q, r) \subseteq U$ lies in $W$ as soon as one of its points does. The same proof works with paths whose segments are parallel to the axes. Two points $z, z'$ of a disc are joined inside the disc by the segment from $z$ to $\operatorname{Re} z' + i \operatorname{Im} z$ and the segment from there to $z'$.
 :::
 
+::: lean prop:hol-region-polygonal
+:::
+
 ::: example ex:hol-not-region (Open sets that are not regions)
 The set $U = \{ z : \operatorname{Re} z \neq 0 \}$ is open, and the function $f = 1$ on the right half plane and $f = -1$ on the left half plane has derivative $0$ in every sense, but it is not constant. This is why the statements of @sec:hol-holomorphic on constant functions ask for a region.
 :::
