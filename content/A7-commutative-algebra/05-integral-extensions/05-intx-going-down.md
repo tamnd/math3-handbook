@@ -61,6 +61,12 @@ Going down fails for $A \subseteq k[x, y]$, where $A$ glues the line $x = 0$ to 
 
 The base ring $A$ is not integrally closed: $x = (x^3 - x^2)/(x^2 - x)$ lies in its field of fractions and is integral, but $x \notin A$.
 
+@fig:intx-map collects the results of this section and the three before it. Finite algebras are integral, and integral extensions have lying over, going up and incomparability. Going down needs more.
+
+::: figure fig:intx-map {fig=a7-intx-map width=0.9}
+The results of the chapter so far. A finite algebra is integral, and an integral algebra that is finitely generated is finite. Integral extensions have lying over, going up and incomparability, so they keep the dimension. Going down also needs an integrally closed base and a domain on top.
+:::
+
 ::: check chk:intx-going-down
 1. Find the primes of $\mathbb{Z}[i][x]$ over $(5)$ that lie inside $(x - 2, 2 - i)$.
 2. In the proof, why does $U$ not contain $0$?

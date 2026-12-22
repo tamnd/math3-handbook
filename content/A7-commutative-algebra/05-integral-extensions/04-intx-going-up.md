@@ -16,7 +16,7 @@ Let $A \subseteq B$. A prime $\mathfrak{q}$ of $B$ lies over a prime $\mathfrak{
 The primes over $\mathfrak{p}$ form the fibre of @def:lclz-fibre. Lying over says that every fibre is nonempty, and incomparability says that no fibre contains two primes one inside the other (@fig:intx-lying-over). The extension $k[x] \subseteq k[x, 1/x]$ has no prime over $(x)$, since $x$ is a unit above. So lying over fails, and this extension is not integral.
 
 ::: figure fig:intx-lying-over {fig=a7-intx-lying-over width=0.9}
-Lying over and incomparability. The spectrum of $B$ is drawn above that of $A$, and each column is the fibre over one prime. For an integral extension no column is empty, and no two points of a column lie one inside the other.
+Lying over and incomparability for $\mathbb{Z} \subseteq \mathbb{Z}[\sqrt{-5}]$. The spectrum of $\mathbb{Z}[\sqrt{-5}]$ is drawn above that of $\mathbb{Z}$, and each column is the fibre over one prime, read from $x^2 + 5$ modulo $p$. No column is empty, and no two points of a column lie one inside the other.
 :::
 
 ## Integral extensions of domains
