@@ -5,7 +5,7 @@ title: Root systems
 Take a finite set of vectors in the plane, and let each vector have a mirror: the line through $0$ orthogonal to it. Suppose that each mirror sends the set to itself, and that it moves every vector of the set by an integer multiple of the vector to which it belongs. Suppose also that the set is not contained in one line, and that a line through $0$ contains at most two of the vectors. How many such sets are there? There are four, up to linear maps that keep these integers (@fig:rsys-opening).
 
 ::: figure fig:rsys-opening {fig=a9-rsys-opening width=1}
-The four root systems of rank $2$: (a) $A_1 \times A_1$ with $4$ roots, (b) $A_2$ with $6$, (c) $B_2$ with $8$, (d) $G_2$ with $12$. Long roots are drawn in ink, and short roots in color.
+The four root systems of rank $2$: (a) $A_1 \times A_1$ with $4$ roots, (b) $A_2$ with $6$, (c) $B_2$ with $8$, (d) $G_2$ with $12$. In (c) and (d) the long roots are drawn in ink. All other roots are drawn in color.
 :::
 
 Chapter 6 found such sets inside semisimple Lie algebras. This chapter forgets the algebras and studies the sets of vectors by plane and Euclidean geometry. We allow any dimension. We find that a few of the vectors, the simple roots, determine all the others. At the end we return to the algebras: a semisimple algebra is simple exactly when its set of roots does not split into two orthogonal parts.

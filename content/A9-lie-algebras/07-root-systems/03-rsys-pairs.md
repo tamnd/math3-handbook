@@ -36,7 +36,7 @@ So $\langle\alpha, \beta\rangle$ is the factor of smaller absolute value. The pr
 @fig:rsys-angles draws the seven rows. For orthogonal roots each ratio of lengths needs its own look. In $A_1 \times A_1$ it can be any positive number. In $B_2$ two orthogonal roots have equal lengths. In $B_3$ the roots $\varepsilon_1$ and $\varepsilon_2 + \varepsilon_3$ are orthogonal with the ratio $\sqrt2$ of the lengths.
 
 ::: figure fig:rsys-angles {fig=a9-rsys-angles width=1}
-The seven positions of two roots, with $\alpha$ the shorter one. Under each pair stand the angle and the ratio of the length of $\beta$ to the length of $\alpha$. For the right angle the ratio is not determined.
+The seven positions of two roots, with $\alpha$ not longer than $\beta$. Under each pair stand the angle and the ratio of the length of $\beta$ to the length of $\alpha$. For the right angle the ratio is not determined.
 :::
 
 ## Sums and differences
