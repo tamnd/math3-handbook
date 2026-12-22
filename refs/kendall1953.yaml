@@ -1,0 +1,11 @@
+key: kendall1953
+type: article
+authors: [David G. Kendall]
+title: Stochastic processes occurring in the theory of queues and their analysis by the method of the imbedded Markov chain
+journal: The Annals of Mathematical Statistics
+volume: 24
+year: 1953
+pages: 338-354
+doi: 10.1214/aoms/1177728975
+open: true
+note: Studies queues through a Markov chain in discrete time that is embedded in the process.
