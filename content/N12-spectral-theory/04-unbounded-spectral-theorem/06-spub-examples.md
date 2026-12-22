@@ -28,15 +28,15 @@ The spectral measure of $u = e^{-\pi x^2}$ for $-\frac{d^2}{dx^2}$. (a) The dens
 
 ## The half-line
 
-On $L^2(0, \infty)$ the operator $-\frac{d^2}{dx^2}$ needs a boundary condition at $0$. The odd extension $(J u)(x) = 2^{-1/2} \operatorname{sgn}(x) \, u(|x|)$ is a unitary map of $L^2(0, \infty)$ onto the odd functions in $L^2(\mathbb{R})$. The multiplier $4\pi^2 \xi^2$ is even, so $-\frac{d^2}{dx^2}$ on $H^2(\mathbb{R})$ maps odd functions to odd functions, and its part in the odd functions is self-adjoint. Let $A_D = J^{-1} (-\frac{d^2}{dx^2}) J$ on $D(A_D) = J^{-1} (H^2(\mathbb{R}) \cap \{ \text{odd} \})$, the operator $-u''$ with the Dirichlet condition $u(0) = 0$, since an odd function in $H^2(\mathbb{R})$ is continuous and vanishes at $0$. For odd $v = J u$, $\hat v(\xi) = -2^{1/2} i \int_0^\infty u(x) \sin(2\pi x \xi) \, dx$, so with $k = 2\pi \xi$ the transform is the sine transform
+On $L^2(0, \infty)$ the operator $-\frac{d^2}{dx^2}$ needs a boundary condition at $0$. The odd extension $(J u)(x) = 2^{-1/2} \operatorname{sgn}(x) \, u(|x|)$ is a unitary map of $L^2(0, \infty)$ onto the odd functions in $L^2(\mathbb{R})$. The multiplier $4\pi^2 \xi^2$ is even, so $-\frac{d^2}{dx^2}$ on $H^2(\mathbb{R})$ maps odd functions to odd functions, and its part in the odd functions is self-adjoint. Let $A_D^{+} = J^{-1} (-\frac{d^2}{dx^2}) J$ on $D(A_D^{+}) = J^{-1} (H^2(\mathbb{R}) \cap \{ \text{odd} \})$, the operator $-u''$ with the Dirichlet condition $u(0) = 0$, since an odd function in $H^2(\mathbb{R})$ is continuous and vanishes at $0$. For odd $v = J u$, $\hat v(\xi) = -2^{1/2} i \int_0^\infty u(x) \sin(2\pi x \xi) \, dx$, so with $k = 2\pi \xi$ the transform is the sine transform
 $$ (S u)(k) = \sqrt{\frac{2}{\pi}} \int_0^\infty u(x) \sin(k x) \, dx , \qquad k > 0 . $$ {#eq:spub-sine-transform}
-Plancherel's theorem for $v$ makes $S$ unitary on $L^2(0, \infty)$, and @eq:spub-unitary-invariance gives $A_D = S^{-1} M_{k^2} S$ and $f(A_D) = S^{-1} M_{f(k^2)} S$. So $\sigma(A_D) = [0, \infty)$ is purely absolutely continuous, and the functions $\sin(k x)$ play the part of eigenfunctions (@fig:spub-halfline): they solve $-u'' = k^2 u$ with $u(0) = 0$ but are not in $L^2(0, \infty)$.
+Plancherel's theorem for $v$ makes $S$ unitary on $L^2(0, \infty)$, and @eq:spub-unitary-invariance gives $A_D^{+} = S^{-1} M_{k^2} S$ and $f(A_D^{+}) = S^{-1} M_{f(k^2)} S$. So $\sigma(A_D^{+}) = [0, \infty)$ is purely absolutely continuous, and the functions $\sin(k x)$ play the part of eigenfunctions (@fig:spub-halfline): they solve $-u'' = k^2 u$ with $u(0) = 0$ but are not in $L^2(0, \infty)$.
 
 ::: figure fig:spub-halfline {fig=n12-spub-halfline width=0.95}
 The half-line with the Dirichlet condition. (a) The functions $\sin(kx)$ for $k = \frac12, 1, 2$: each vanishes at $0$ and solves $-u'' = k^2 u$, but none is square integrable. (b) $u(x) = x e^{-x^2/2}$ and its sine transform $(S u)(k) = k e^{-k^2/2}$, the same function.
 :::
 
-Every $u \in L^2(0, \infty)$ is a superposition of these functions, $u(x) = \sqrt{2/\pi} \int_0^\infty (S u)(k) \sin(k x) \, dk$, and $e^{-tA_D} u$ is the same superposition with the factors $e^{-t k^2}$. For example $S u = u$ for $u(x) = x e^{-x^2/2}$: differentiate $\int_0^\infty e^{-x^2/2} \cos(k x) \, dx = \sqrt{\pi/2} \, e^{-k^2/2}$ in $k$. The Neumann condition $u'(0) = 0$ comes from even functions and the cosine transform (@exr:spub-neumann).
+Every $u \in L^2(0, \infty)$ is a superposition of these functions, $u(x) = \sqrt{2/\pi} \int_0^\infty (S u)(k) \sin(k x) \, dk$, and $e^{-tA_D^{+}} u$ is the same superposition with the factors $e^{-t k^2}$. For example $S u = u$ for $u(x) = x e^{-x^2/2}$: differentiate $\int_0^\infty e^{-x^2/2} \cos(k x) \, dx = \sqrt{\pi/2} \, e^{-k^2/2}$ in $k$. The Neumann condition $u'(0) = 0$ comes from even functions and the cosine transform (@exr:spub-neumann).
 
 ## The oscillator
 
@@ -56,6 +56,6 @@ The oscillator $-\frac{d^2}{dx^2} + 4\pi^2 x^2$. The potential $4\pi^2 x^2$, the
 :::
 
 ::: check chk:spub-examples
-1. Write $e^{-tA_D}$ for the Dirichlet operator on the half-line as an integral operator, using $\sin a \sin b = \frac12 (\cos(a - b) - \cos(a + b))$ and $\int_0^\infty e^{-tk^2} \cos(k y) \, dk = \frac12 \sqrt{\pi / t} \, e^{-y^2/4t}$.
+1. Write $e^{-tA_D^{+}}$ for the Dirichlet operator on the half-line as an integral operator, using $\sin a \sin b = \frac12 (\cos(a - b) - \cos(a + b))$ and $\int_0^\infty e^{-tk^2} \cos(k y) \, dk = \frac12 \sqrt{\pi / t} \, e^{-y^2/4t}$.
 2. Find $e^{-t \bar H} u$ and $\lVert e^{-t \bar H} \rVert$ for the oscillator, and the limit of $e^{2\pi t} e^{-t \bar H} u$ as $t \to \infty$.
 :::

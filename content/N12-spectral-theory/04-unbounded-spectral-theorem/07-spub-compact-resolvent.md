@@ -36,7 +36,7 @@ Let $A_D$ be the operator of @ex:sadj-dirichlet on $L^2(0, 1)$. The formula ther
 ::: example ex:spub-periodic (The periodic operator)
 Let $P_0 = -i \frac{d}{dx}$ with $u(1) = u(0)$, the operator $A_\theta$ of @ex:sadj-momentum-theta with $\theta = 0$. Solving $i u' + z u = f$ with $u(1) = u(0)$ by variation of constants gives, for $z \notin 2\pi \mathbb{Z}$,
 $$ R(z) f(x) = -i \int_0^1 e^{iz(x - t)} \Big( \frac{e^{iz}}{1 - e^{iz}} + \chi_{\{ t < x \}} \Big) f(t) \, dt , $$
-an integral operator with a bounded kernel, hence compact. The eigenvectors solve $-i u' = \lambda u$ with $u(1) = u(0)$, so they are $e^{2\pi i k x}$ with $\lambda = 2\pi k$, $k \in \mathbb{Z}$, and they form a complete orthonormal system. Then $A_{\mathrm{per}} = P_0^2 = \int \lambda^2 \, dE_{P_0}$ is the periodic operator $-u''$, with $u$ and $u'$ periodic. It has the eigenvalues $4\pi^2 k^2$, of multiplicity $2$ for $k \ge 1$ with eigenvectors $e^{\pm 2\pi i k x}$, and it has compact resolvent by the theorem.
+an integral operator with a bounded kernel, hence compact. The eigenvectors solve $-i u' = \lambda u$ with $u(1) = u(0)$, so they are $e^{2\pi i k x}$ with $\lambda = 2\pi k$, $k \in \mathbb{Z}$, and they form a complete orthonormal system. Then $-\Delta_{\mathrm{per}} = P_0^2 = \int \lambda^2 \, dE_{P_0}$ is the periodic operator $-u''$, with $u$ and $u'$ periodic, the negative of the periodic Laplacian $\Delta_{\mathrm{per}}$. It has the eigenvalues $4\pi^2 k^2$, of multiplicity $2$ for $k \ge 1$ with eigenvectors $e^{\pm 2\pi i k x}$, and it has compact resolvent by the theorem.
 :::
 
 The same argument applies to every regular Sturm-Liouville operator on a compact interval with separated or periodic boundary conditions: its resolvent is an integral operator with a continuous kernel, so it has an orthonormal basis of eigenfunctions. @sec:sadj-link-n4 describes the self-adjoint boundary conditions and the Green functions, from which N4 proves the expansion directly; here it follows from @thm:spub-compact-resolvent.
@@ -53,5 +53,5 @@ Discrete eigenvalues are not enough. The operator $A \oplus A \oplus \cdots$ on 
 
 ::: check chk:spub-compact-resolvent
 1. Show that a bounded self-adjoint operator on an infinite-dimensional space never has compact resolvent.
-2. For the periodic operator, find $e^{-t A_{\mathrm{per}}} u$ and its limit as $t \to \infty$.
+2. For the periodic operator, find $e^{t \Delta_{\mathrm{per}}} u$ and its limit as $t \to \infty$.
 :::

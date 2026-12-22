@@ -12848,11 +12848,11 @@ symbols:
   - latex: 'D_f'
     meaning: the domain of the integral of a Borel function f against a projection-valued measure
     volume: N12
-  - latex: 'A_D'
+  - latex: 'A_D^{+}'
     meaning: the Dirichlet operator -d^2/dx^2 on the half-line, with u(0) = 0
     volume: N12
-  - latex: 'A_{\mathrm{per}}'
-    meaning: the periodic operator -d^2/dx^2 on [0, 1]
+  - latex: '\Delta_{\mathrm{per}}'
+    meaning: the periodic Laplacian d^2/dx^2 on [0, 1]
     volume: N12
   - latex: 'A_L'
     meaning: the operator -d^2/dx^2 on a periodic box of length L

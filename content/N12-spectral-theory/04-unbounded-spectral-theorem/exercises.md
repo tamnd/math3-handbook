@@ -7,7 +7,7 @@ Let $P = \mathcal{F}^{-1} M_{2\pi\xi} \mathcal{F}$ be the momentum on $H^1(\math
 :::
 
 ::: exercise exr:spub-zero-projection {level=1}
-Let $f = \chi_{\{0\}}$. Show that $f(-\Delta) = 0$ for $-\Delta$ on $\mathbb{R}^n$. For the periodic operator $A_{\mathrm{per}}$ of @ex:spub-periodic, show that $f(A_{\mathrm{per}})$ is the projection onto the constants, $u \mapsto \int_0^1 u$. Explain the difference by @prop:spub-spectrum-support.
+Let $f = \chi_{\{0\}}$. Show that $f(-\Delta) = 0$ for $-\Delta$ on $\mathbb{R}^n$. For the periodic operator $-\Delta_{\mathrm{per}}$ of @ex:spub-periodic, show that $f(-\Delta_{\mathrm{per}})$ is the projection onto the constants, $u \mapsto \int_0^1 u$. Explain the difference by @prop:spub-spectrum-support.
 :::
 
 ::: exercise exr:spub-hermite-measure {level=1}

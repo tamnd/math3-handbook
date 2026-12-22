@@ -30,7 +30,7 @@ title: Solutions
 :::
 
 ::: answer chk:spub-examples
-1. For $u \in L^1 \cap L^2(0, \infty)$, Fubini gives $e^{-tA_D} u(x) = \int_0^\infty p_t(x, y) u(y) \, dy$ with
+1. For $u \in L^1 \cap L^2(0, \infty)$, Fubini gives $e^{-tA_D^{+}} u(x) = \int_0^\infty p_t(x, y) u(y) \, dy$ with
 $$ p_t(x, y) = \frac2\pi \int_0^\infty e^{-tk^2} \sin kx \sin ky \, dk = \frac{1}{\sqrt{4\pi t}} \Big( e^{-(x - y)^2/4t} - e^{-(x + y)^2/4t} \Big) , $$
 and the formula extends to all of $L^2(0, \infty)$ by continuity. It is the kernel of the line minus its mirror image, the method of images.
 2. $e^{-t\bar H} u = \sum_n e^{-2\pi(2n + 1)t} \langle e_n, u \rangle e_n$, with norm $e^{-2\pi t}$, attained at $u = e_0$. Then $e^{2\pi t} e^{-t\bar H} u = \langle e_0, u \rangle e_0 + \sum_{n \ge 1} e^{-4\pi n t} \langle e_n, u \rangle e_n$, which tends to $\langle e_0, u \rangle e_0$ in norm.
@@ -38,7 +38,7 @@ and the formula extends to all of $L^2(0, \infty)$ by continuity. It is the kern
 
 ::: answer chk:spub-compact-resolvent
 1. If $A$ is bounded and $R(z)$ is compact, then $I = (z - A) R(z)$ is compact. In an infinite-dimensional space the identity is not compact, since an orthonormal sequence has no convergent subsequence.
-2. With $e_k = e^{2\pi i k x}$, $e^{-tA_{\mathrm{per}}} u = \sum_{k \in \mathbb{Z}} e^{-4\pi^2 k^2 t} \langle e_k, u \rangle e_k$. As $t \to \infty$ it tends in norm to $\langle e_0, u \rangle e_0$, the constant function $\int_0^1 u$.
+2. With $e_k = e^{2\pi i k x}$, $e^{t\Delta_{\mathrm{per}}} u = \sum_{k \in \mathbb{Z}} e^{-4\pi^2 k^2 t} \langle e_k, u \rangle e_k$. As $t \to \infty$ it tends in norm to $\langle e_0, u \rangle e_0$, the constant function $\int_0^1 u$.
 :::
 
 ::: answer chk:spub-computing
@@ -53,7 +53,7 @@ $|P|$ is not local. Let $u \ne 0$ be smooth with support in $(0, 1)$, and suppos
 :::
 
 ::: solution exr:spub-zero-projection
-By @prop:spub-laplacian, $f(-\Delta) = \mathcal{F}^{-1} M_{\chi_{\{0\}}(4\pi^2|\xi|^2)} \mathcal{F}$, and $\chi_{\{0\}}(4\pi^2|\xi|^2)$ is the indicator of $\{ \xi = 0 \}$, a null set, so $f(-\Delta) = 0$. For $A_{\mathrm{per}}$, by @thm:spub-compact-resolvent, $f(A_{\mathrm{per}}) u = \sum_k \chi_{\{0\}}(4\pi^2 k^2) \langle e_k, u \rangle e_k = \langle e_0, u \rangle e_0 = \int_0^1 u$. By part 2 of @prop:spub-spectrum-support, $f(A) = E(\{0\})$ is the projection onto $\ker A$. The kernel of $-\Delta$ is $\{0\}$, since $-\Delta$ has no eigenvalues, and the kernel of $A_{\mathrm{per}}$ is the constants.
+By @prop:spub-laplacian, $f(-\Delta) = \mathcal{F}^{-1} M_{\chi_{\{0\}}(4\pi^2|\xi|^2)} \mathcal{F}$, and $\chi_{\{0\}}(4\pi^2|\xi|^2)$ is the indicator of $\{ \xi = 0 \}$, a null set, so $f(-\Delta) = 0$. For $-\Delta_{\mathrm{per}}$, by @thm:spub-compact-resolvent, $f(-\Delta_{\mathrm{per}}) u = \sum_k \chi_{\{0\}}(4\pi^2 k^2) \langle e_k, u \rangle e_k = \langle e_0, u \rangle e_0 = \int_0^1 u$. By part 2 of @prop:spub-spectrum-support, $f(A) = E(\{0\})$ is the projection onto $\ker A$. The kernel of $-\Delta$ is $\{0\}$, since $-\Delta$ has no eigenvalues, and the kernel of $\Delta_{\mathrm{per}}$ is the constants.
 :::
 
 ::: solution exr:spub-hermite-measure
@@ -109,7 +109,7 @@ $e^{-tA} = \int e^{-t\lambda} \, dE$, and $\lVert e^{-tA} x - E(\{0\}) x \rVert^
 :::
 
 ::: solution exr:spub-neumann
-$\lVert J_+ u \rVert^2 = 2 \cdot \frac12 \int_0^\infty |u|^2$, and every even function is $J_+$ of its restriction, so $J_+$ is unitary onto the even functions. The multiplier $4\pi^2 \xi^2$ is even, so $-\frac{d^2}{dx^2}$ maps even functions in $H^2(\mathbb{R})$ to even functions, and its part there is self-adjoint, as for $A_D$. For even $v \in H^2(\mathbb{R})$, $v'$ is continuous and odd, so $v'(0) = 0$. Conversely, the even extension of $u \in H^2(0, \infty)$ with $u'(0) = 0$ has a continuous derivative across $0$ and lies in $H^2(\mathbb{R})$. So $A_N$ is $-u''$ with $u'(0) = 0$.
+$\lVert J_+ u \rVert^2 = 2 \cdot \frac12 \int_0^\infty |u|^2$, and every even function is $J_+$ of its restriction, so $J_+$ is unitary onto the even functions. The multiplier $4\pi^2 \xi^2$ is even, so $-\frac{d^2}{dx^2}$ maps even functions in $H^2(\mathbb{R})$ to even functions, and its part there is self-adjoint, as for $A_D^{+}$. For even $v \in H^2(\mathbb{R})$, $v'$ is continuous and odd, so $v'(0) = 0$. Conversely, the even extension of $u \in H^2(0, \infty)$ with $u'(0) = 0$ has a continuous derivative across $0$ and lies in $H^2(\mathbb{R})$. So $A_N$ is $-u''$ with $u'(0) = 0$.
 
 For even $v = J_+ u$, $\hat v(\xi) = 2^{1/2} \int_0^\infty u(x) \cos(2\pi x \xi) \, dx$, and Plancherel's theorem gives $\lVert u \rVert^2 = \lVert \hat v \rVert^2 = 4 \int_0^\infty |\int_0^\infty u \cos(2\pi x \xi) \, dx|^2 \, d\xi = \lVert C u \rVert^2$ with $k = 2\pi\xi$. The transform of an even function is even, and every even function in $L^2$ is such a transform, so $C$ is onto. Then @eq:spub-unitary-invariance gives $A_N = C^{-1} M_{k^2} C$. The heat kernel is
 $$ \frac2\pi \int_0^\infty e^{-tk^2} \cos kx \cos ky \, dk = \frac{1}{\sqrt{4\pi t}} \Big( e^{-(x - y)^2/4t} + e^{-(x + y)^2/4t} \Big) , $$
@@ -140,7 +140,7 @@ Stone's formula follows from the same Poisson kernel. Since $(\lambda - i\vareps
 :::
 
 ::: solution exr:spub-compute-density
-The test `TestSpectralMeasureOfGaussian` in `examples/N12/functionalcalculus` does this computation. Since $\pm k$ give the same atom and $\lambda_{k + 1/2} - \lambda_{k - 1/2} = 8\pi^2 k/L^2$, the estimate is $2 w_k L^2 / (8\pi^2 k) = |\hat u_k|^2 L / (4\pi^2 k)$, and the formula at $\lambda_k$ is $e^{-2\pi \xi_k^2} / (2\pi \cdot 2\pi k/L)$, the same expression with $e^{-2\pi \xi_k^2}$ for $|\hat u_k|^2$. So the estimate is as good as $|\hat u_k|$: for $k \le 40$ the relative error is about $3 \times 10^{-15}$. For larger $k$ the weights are tiny, about $e^{-2\pi \xi_k^2}$ with $\xi_k = k/40$, and the rounding error of the transform, about $10^{-16}$ in absolute terms, makes the relative error grow, to about $3 \times 10^{-7}$ at $k = 100$. The distribution function at $\lambda_{K + 1/2}$ is the midpoint rule for $\int_{-r}^{r} e^{-2\pi \xi^2} \, d\xi$ with $r = (K + \frac12)/L$, and its error is of order $L^{-2}$, here about $10^{-4}$. Near $\lambda$ the atoms are $4\pi\sqrt\lambda / L$ apart, more than $0.1$ once $\lambda > 0.07$, so most bins of width $0.1$ hold no atom or one, and the histogram jumps between $0$ and several times the density.
+The test `TestSpectralMeasureOfGaussian` in `examples/N12/functionalcalculus` does this computation. Since $\pm k$ give the same atom and $\lambda_{k + 1/2} - \lambda_{k - 1/2} = 8\pi^2 k/L^2$, the estimate is $2 w_k L^2 / (8\pi^2 k) = |\hat u_k|^2 L / (4\pi^2 k)$, and the formula at $\lambda_k$ is $e^{-2\pi \xi_k^2} / (2\pi \cdot 2\pi k/L)$, the same expression with $e^{-2\pi \xi_k^2}$ for $|\hat u_k|^2$. So the estimate is as good as $|\hat u_k|$: for $k \le 40$ the relative error is about $3 \times 10^{-15}$. For larger $k$ the weights are tiny, about $e^{-2\pi \xi_k^2}$ with $\xi_k = k/40$, and the rounding error of the transform, about $10^{-16}$ in absolute terms, makes the relative error grow: the Go test logs $3.1 \times 10^{-7}$ at $k = 100$. The distribution function at $\lambda_{K + 1/2}$ is the midpoint rule for $\int_{-r}^{r} e^{-2\pi \xi^2} \, d\xi$ with $r = (K + \frac12)/L$, and its error is of order $L^{-2}$, here about $10^{-4}$. Near $\lambda$ the atoms are $4\pi\sqrt\lambda / L$ apart, more than $0.1$ once $\lambda > 1/\pi^2 \approx 0.1$, so most bins of width $0.1$ hold no atom or one, and the histogram jumps between $0$ and several times the density.
 :::
 
 ::: solution exr:spub-lean-cayley
