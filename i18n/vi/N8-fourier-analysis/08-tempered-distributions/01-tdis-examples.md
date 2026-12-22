@@ -1,7 +1,7 @@
 ---
 title: "Những biến đổi không phải là hàm"
 source: content/N8-fourier-analysis/08-tempered-distributions/01-tdis-examples.md
-source_hash: "cb66fa10"
+source_hash: "7a4fb8cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Các ví dụ gợi ý ba bước.
 2. Định nghĩa biến đổi của một phiếm hàm $T$ bởi $\hat T(\varphi) = T(\hat \varphi)$. Điều này có nghĩa vì $\hat \varphi$ lại nằm trong $\mathcal{S}(\mathbb{R}^n)$.
 3. Chuyển các định lý của các Chương 5 và 6 từ các hàm thử sang các phiếm hàm.
 
-Bước 2 là lý do phải có không gian Schwartz. Biến đổi của một hàm thử có giá compact không bao giờ có giá compact, trừ khi hàm đó là $0$. Vậy các phiếm hàm trên $C_c^\infty(\mathbb{R}^n)$, tức các phân bố của N7, là quá nhiều cho bước 2. Ta phải lấy những phiếm hàm mở rộng được lên $\mathcal{S}(\mathbb{R}^n)$.
+Bước 2 là lý do phải có không gian Schwartz. Biến đổi của một hàm thử có giá compact không bao giờ có giá compact, trừ khi hàm đó là $0$. Vậy các phiếm hàm trên $C_c^\infty(\mathbb{R}^n)$, tức các phân bố của N7 (@def:lcvx-distribution), là quá nhiều cho bước 2. Ta phải lấy những phiếm hàm mở rộng được lên $\mathcal{S}(\mathbb{R}^n)$.
 
 ::: check chk:tdis-examples
 1. Công thức $\int \hat f \, \varphi = \int f \, \hat \varphi$ gán số nào cho $f = 1$ và $\varphi(x) = e^{-\pi (x - 1)^2}$?

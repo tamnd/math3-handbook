@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N8-fourier-analysis/08-tempered-distributions/solutions.md
-source_hash: "b51682b6"
+source_hash: "cb6a16d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,7 +118,7 @@ Với phần 1, đặt $h = |x - y|$. Theo bất đẳng thức Cauchy-Schwarz, 
 :::
 
 ::: hint exr:tdis-liouville
-Phương trình nói rằng $|\xi|^2 \hat T = 0$. Vậy $\hat T(\varphi) = 0$ với mỗi $\varphi \in C_c^\infty(\mathbb{R}^n)$ có giá tránh $0$, vì $\varphi / |\xi|^2$ là một hàm thử. Chương 12 của N7 chứng tỏ rằng một phân bố có giá $\{0\}$ là một tổng hữu hạn $\sum_\alpha c_\alpha \partial^\alpha \delta$. Biến đổi ngược lại bằng @prop:tdis-delta-transform. Một hàm bị chặn là ôn hòa, và một đa thức bị chặn là hằng.
+Phương trình nói rằng $|\xi|^2 \hat T = 0$. Vậy $\hat T(\varphi) = 0$ với mỗi $\varphi \in C_c^\infty(\mathbb{R}^n)$ có giá tránh $0$, vì $\varphi / |\xi|^2$ là một hàm thử. Theo @prop:lcvx-point-support, một phân bố có giá $\{0\}$ là một tổng hữu hạn $\sum_\alpha c_\alpha \partial^\alpha \delta$. Biến đổi ngược lại bằng @prop:tdis-delta-transform. Một hàm bị chặn là ôn hòa, và một đa thức bị chặn là hằng.
 :::
 
 ::: hint exr:tdis-schwartz-structure

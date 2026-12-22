@@ -19,7 +19,7 @@ Cho $q$ là một lũy thừa của số nguyên tố, và cho $C$ là một mã
 Ở đây mã $C$ không nhất thiết tuyến tính. Ta không chứng minh định lý này. A. Tietäväinen đã hoàn tất chứng minh vào năm 1973 [@tietavainen1973]. Phần ghi chú ở cuối chương nêu tên những người khác đã góp phần vào chứng minh. @fig:hgol-perfect vẽ danh sách này.
 
 ::: figure fig:hgol-perfect {fig=d5-hgol-perfect width=1}
-Tham số của các mã hoàn hảo với $2 \le n \le 100$ và có ít nhất hai từ, trên các bảng chữ cái có $q = 2, 3, 4, 5, 7, 8, 9$ chữ cái, không kể các không gian toàn phần. Thang ngang là thang logarit. Các mã lặp tầm thường nằm trên đường cong $d = n$, và các mã Hamming nằm trên đường thẳng $d = 3$. Hai mã Golay là những điểm duy nhất còn lại.
+Tham số của các mã hoàn hảo với $2 \le n \le 100$ và có ít nhất hai từ, trên các bảng chữ cái có $q = 2, 3, 4, 5, 7, 8, 9$ chữ cái, không kể các không gian toàn phần. Thang ngang là thang lôgarit. Các mã lặp tầm thường nằm trên đường cong $d = n$, và các mã Hamming nằm trên đường thẳng $d = 3$. Hai mã Golay là những điểm duy nhất còn lại.
 :::
 
 ## Phép đếm còn để ngỏ điều gì

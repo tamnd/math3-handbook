@@ -95,7 +95,6 @@ Chứng tỏ rằng số dãy de Bruijn cấp $k$ bắt đầu bằng $k$ chữ 
 ::: exercise exr:cons-cape-town {level=4 source=imo2014}
 Đây là Bài 5 của kỳ thi Olympic tổ chức tại Cape Town [@imo2014]:
 
-<!-- mhb:allow W003 the problem statement is quoted from the IMO -->
 Với mỗi số nguyên dương $n$, Ngân hàng Cape Town phát hành các đồng xu mệnh giá $\frac{1}{n}$. Cho một tập hữu hạn các đồng xu như vậy (không nhất thiết có mệnh giá khác nhau) với tổng giá trị nhiều nhất là $99 + \frac{1}{2}$, chứng minh rằng có thể chia tập này thành 100 nhóm hoặc ít hơn, sao cho mỗi nhóm có tổng giá trị nhiều nhất là 1.
 :::
 
