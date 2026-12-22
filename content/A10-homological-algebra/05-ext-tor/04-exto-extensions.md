@@ -56,7 +56,7 @@ The three classes of extensions of $\mathbb{Z}/3$ by $\mathbb{Z}/3$. Each column
 
 ## Pushout and pullback
 
-A homomorphism $b\colon B \to B'$ turns $\xi$ into the *pushout* $b_\ast\xi$ with $E' = (B' \oplus E)/\{(bx, -ix) : x \in B\}$. A homomorphism $a\colon A' \to A$ turns it into the *pullback* $a^\ast\xi$ with $E' = \{(e, y) \in E \oplus A' : pe = ay\}$. Both are extensions, of $A$ by $B'$ and of $A'$ by $B$. They come with maps $\xi \to b_\ast\xi$ and $a^\ast\xi \to \xi$, as in @fig:exto-extension.
+A homomorphism $b\colon B \to B'$ turns $\xi$ into the *pushout* $b_\ast\xi$ with $E'' = (B' \oplus E)/\{(bx, -ix) : x \in B\}$. A homomorphism $a\colon A' \to A$ turns it into the *pullback* $a^\ast\xi$ with $E' = \{(e, y) \in E \oplus A' : pe = ay\}$. Both are extensions, of $A$ by $B'$ and of $A'$ by $B$. They come with maps $\xi \to b_\ast\xi$ and $a^\ast\xi \to \xi$, as in @fig:exto-extension.
 
 ::: figure fig:exto-extension {fig=a10-exto-extension width=0.95}
 Middle row: the extension $\xi$. Upper row: its pullback along $a$. Lower row: its pushout along $b$. The colored squares are the pullback square and the pushout square.
