@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.87pt" height="211.84pt" viewBox="0 0 218.87 211.84">
 <!-- figure t3-anzr-argument from figs/T3/t3-anzr-argument.py, function argument; fig:anzr-argument -->
-<metadata id="m3-figure">{"name": "t3-anzr-argument", "source": "figs/T3/t3-anzr-argument.py", "function": "argument", "labels": ["fig:anzr-argument"], "sha256": "b3fe7fe387b16a5fae0231132804972ec2876ffc0c7d9673004886b15a2967fb", "alt": "A closed curve in the plane that turns twice around the point 1. The solid part, the image of the left side of the rectangle, makes a smaller loop and a larger one, up to the real part 2.3. Between the two loops it passes almost through the point 0, which a cross marks. The dashed part, from the right side, makes two loops that stay between the real parts 0.3 and 1.9. Two short dotted arcs join the two parts."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anzr-argument", "source": "figs/T3/t3-anzr-argument.py", "function": "argument", "labels": ["fig:anzr-argument"], "sha256": "dc41c6edd26a5b37dd0de7c9f01c30af2f3389f18a5ac8622c0d173129197768", "alt": "A closed curve in the plane with loops around the point 1. The solid part, the image of the left side of the rectangle, makes a smaller loop and a larger one, up to the real part 2.3. Between the two loops it passes almost through the point 0, which a cross marks. The dashed part, from the right side, makes two loops that stay between the real parts 0.3 and 1.9. Two short dotted arcs join the two parts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
