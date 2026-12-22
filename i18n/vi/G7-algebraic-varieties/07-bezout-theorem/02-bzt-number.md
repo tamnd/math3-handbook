@@ -21,7 +21,7 @@ $$ i_p(F, G) = \dim_k \mathcal{O}_p/(F, G)_p , $$
 một số nguyên $\ge 0$ hoặc $\infty$. Với các đa thức khác không $f, g \in k[x, y]$ và $p \in \mathbb{A}^2$ ta đặt $i_p(f, g) = \dim_k \mathcal{O}_{\mathbb{A}^2, p}/(f, g)$.
 :::
 
-Hai cách định nghĩa khớp nhau. Nếu $p = [a : b : 1]$, lấy $L = z$. Khi đó $\mathcal{O}_p$ là địa phương hóa của $k[x, y]$ tại iđêan cực đại của $(a, b)$ (@prop:mrat-local-ring), và $F/z^d$ là khử thuần nhất hóa $f = F(x, y, 1)$. Vậy $i_p(F, G) = i_{(a, b)}(f, g)$, và điều tương tự đúng trong các phần afin khác. Một phép đổi tọa độ $T$ của $\mathbb{P}^2$ cho một đẳng cấu $\mathcal{O}_{T(p)} \to \mathcal{O}_p$, $u \mapsto u \circ T$. Nó đưa $(F, G)_{T(p)}$ đến $(F \circ T, G \circ T)_p$. Vậy số này không phụ thuộc vào tọa độ.
+Hai cách định nghĩa khớp nhau. Nếu $p = [a : b : 1]$, lấy $L = z$. Khi đó $\mathcal{O}_p$ là địa phương hóa của $k[x, y]$ tại iđêan tối đại của $(a, b)$ (@prop:mrat-local-ring), và $F/z^d$ là khử thuần nhất hóa $f = F(x, y, 1)$. Vậy $i_p(F, G) = i_{(a, b)}(f, g)$, và điều tương tự đúng trong các phần afin khác. Một phép đổi tọa độ $T$ của $\mathbb{P}^2$ cho một đẳng cấu $\mathcal{O}_{T(p)} \to \mathcal{O}_p$, $u \mapsto u \circ T$. Nó đưa $(F, G)_{T(p)}$ đến $(F \circ T, G \circ T)_p$. Vậy số này không phụ thuộc vào tọa độ.
 
 Với một đường thẳng ta đã biết số này. Cho $f = y$ và $p = (a, 0)$. Khi đó $\mathcal{O}_p/(y, g)$ là thương của $k[x]_{(x - a)}$ theo $g(x, 0)$, và do đó
 $$ i_{(a, 0)}(y, g) = \text{cấp của không điểm của } g(x, 0) \text{ tại } x = a , $$ {#eq:bzt-line}
@@ -35,7 +35,7 @@ Cho $F$ và $G$ là các dạng khác không trong $k[x, y, z]$ và $p \in \math
 :::
 
 ::: proof
-Cho $p$ là gốc tọa độ của một phần afin, với $f$ và $g$ là các khử thuần nhất hóa. Đặt $\mathcal{O} = k[x, y]_{(x, y)}$ với iđêan cực đại $\mathfrak{m} = (x, y)\mathcal{O}$. Một nhân tử bất khả quy của $F$ triệt tiêu tại $p$ trở thành một nhân tử bất khả quy của $f$ triệt tiêu tại gốc tọa độ, và ngược lại (@lem:pvar-homogenization).
+Cho $p$ là gốc tọa độ của một phần afin, với $f$ và $g$ là các khử thuần nhất hóa. Đặt $\mathcal{O} = k[x, y]_{(x, y)}$ với iđêan tối đại $\mathfrak{m} = (x, y)\mathcal{O}$. Một nhân tử bất khả quy của $F$ triệt tiêu tại $p$ trở thành một nhân tử bất khả quy của $f$ triệt tiêu tại gốc tọa độ, và ngược lại (@lem:pvar-homogenization).
 
 *Phần 1.* Vành thương bằng $0$ khi và chỉ khi $(f, g) = \mathcal{O}$. Trong một vành địa phương điều này nghĩa là $f$ hoặc $g$ khả nghịch, tức là khác $0$ tại gốc tọa độ.
 
