@@ -6071,6 +6071,73 @@
     vi: [các vành địa phương Artin]
   home: A7/03-noetherian-artinian/07-nart-local
   prerequisites: [artinian-ring, local-ring]
+- id: minimal-primary-decomposition
+  term:
+    en: minimal primary decomposition
+    vi: phân tích nguyên sơ tối tiểu
+  forms:
+    en: [irredundant primary decomposition, minimal primary decompositions]
+    vi: [phân tích nguyên sơ không thừa, các phân tích nguyên sơ tối tiểu]
+  home: A7/04-primary-decomposition/03-pdec-first-uniqueness
+  prerequisites: [primary-ideal, radical-ideal]
+  mathlib: Submodule.IsMinimalPrimaryDecomposition
+- id: associated-prime
+  term:
+    en: associated prime
+    vi: iđêan nguyên tố liên kết
+  forms:
+    en: [associated prime ideal, associated primes]
+    vi: [nguyên tố liên kết, các iđêan nguyên tố liên kết]
+  home: A7/04-primary-decomposition/04-pdec-associated
+  prerequisites: [prime-ideal, module-annihilator]
+  mathlib: IsAssociatedPrime
+- id: embedded-prime
+  term:
+    en: embedded prime
+    vi: iđêan nguyên tố nhúng
+  forms:
+    en: [embedded component, embedded primes]
+    vi: [thành phần nhúng, các iđêan nguyên tố nhúng]
+  home: A7/04-primary-decomposition/05-pdec-embedded
+  prerequisites: [minimal-primary-decomposition, minimal-prime-ideal]
+- id: isolated-component
+  term:
+    en: isolated primary component
+    vi: thành phần nguyên sơ cô lập
+  forms:
+    en: [isolated component, isolated primary components]
+    vi: [thành phần cô lập, các thành phần nguyên sơ cô lập]
+  home: A7/04-primary-decomposition/05-pdec-embedded
+  prerequisites: [minimal-primary-decomposition, ring-localization]
+- id: symbolic-power
+  term:
+    en: symbolic power
+    vi: lũy thừa ký hiệu
+  forms:
+    en: [symbolic powers]
+    vi: [các lũy thừa ký hiệu]
+  home: A7/04-primary-decomposition/02-pdec-primary
+  prerequisites: [primary-ideal, ring-localization]
+- id: primary-submodule
+  term:
+    en: primary submodule
+    vi: môđun con nguyên sơ
+  forms:
+    en: [primary submodules]
+    vi: [các môđun con nguyên sơ]
+  home: A7/04-primary-decomposition/06-pdec-modules
+  prerequisites: [primary-ideal, module-annihilator]
+  mathlib: Submodule.IsPrimary
+- id: irreducible-ideal
+  term:
+    en: irreducible ideal
+    vi: iđêan bất khả quy
+  forms:
+    en: [irreducible submodule, irreducible ideals, irreducible submodules]
+    vi: [môđun con bất khả quy, các iđêan bất khả quy, các môđun con bất khả quy]
+  home: A7/04-primary-decomposition/06-pdec-modules
+  prerequisites: [ideal, noetherian-module]
+  mathlib: InfIrred
 
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field
