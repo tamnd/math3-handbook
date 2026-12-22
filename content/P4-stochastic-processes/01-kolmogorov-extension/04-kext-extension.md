@@ -9,7 +9,7 @@ Let $S$ be a Polish space, $T$ a nonempty set, and $(\mu_J)$ a projective family
 $$ \mu \circ \pi_J^{-1} = \mu_J \qquad \text{for each finite nonempty } J \subseteq T . $$ {#eq:kext-extension}
 :::
 
-This is **Kolmogorov's extension theorem**. For $S = \mathbb{R}$ and $T = \mathbb{N}$ it is P3, @thm:indep-kolmogorov-extension, since a consistent sequence $\nu_n$ on $\mathbb{R}^n$ gives a projective family by @eq:kext-permute and @eq:kext-remove.
+This is **Kolmogorov's extension theorem**. For $S = \mathbb{R}$ and $T = \mathbb{N}$ it is @thm:indep-kolmogorov-extension, since a consistent sequence $\nu_n$ on $\mathbb{R}^n$ gives a projective family by @eq:kext-permute and @eq:kext-remove.
 
 The plan of the proof is the plan of N6 for the Lebesgue measure. The measurable cylinders form an algebra $\mathcal{A}$, by @prop:kext-cylinder-product. On $\mathcal{A}$ the formula
 $$ \mu_0\big(\pi_J^{-1}(B)\big) = \mu_J(B) $$ {#eq:kext-mu0}

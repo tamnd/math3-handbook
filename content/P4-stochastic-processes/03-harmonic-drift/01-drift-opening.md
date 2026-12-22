@@ -20,7 +20,7 @@ The chain is irreducible. With the probability $e^{-\rho} > 0$ nobody arrives, a
 
 One case follows from the strong law. While $X_n \ge 1$ the line changes by $A_{n+1} - 1$, and at $0$ it changes by $A_{n+1}$. So
 $$ X_n \ge X_0 + \sum_{i=1}^{n} (A_i - 1) , $$ {#eq:drift-queue-below}
-with equality as long as the line has not been empty before the time $n$. By P3, @prop:slaw-iid-truncation the sum divided by $n$ tends to $\rho - 1$. If $\rho > 1$, then $X_n \to \infty$ almost surely, and the chain is transient.
+with equality as long as the line has not been empty before the time $n$. By @prop:slaw-iid-truncation the sum divided by $n$ tends to $\rho - 1$. If $\rho > 1$, then $X_n \to \infty$ almost surely, and the chain is transient.
 
 For $\rho \le 1$ this argument says nothing. The method of Chapter 2 asks for an invariant measure $\lambda$, a solution of
 $$ \lambda(y) = \lambda(0) \, e^{-\rho} \frac{\rho^y}{y!} + \sum_{x=1}^{y+1} \lambda(x) \, e^{-\rho} \frac{\rho^{y - x + 1}}{(y - x + 1)!} , \qquad y \ge 0 , $$

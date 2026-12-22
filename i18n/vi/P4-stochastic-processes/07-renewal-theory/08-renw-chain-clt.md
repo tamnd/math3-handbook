@@ -1,12 +1,12 @@
 ---
 title: Định lý giới hạn trung tâm cho xích
 source: content/P4-stochastic-processes/07-renewal-theory/08-renw-chain-clt.md
-source_hash: "081c39ce"
+source_hash: "5370b237"
 translator: agent
 reviewed_by: ""
 ---
 
-Một mùa đông ở Los Angeles có khoảng 18 ngày mưa trong 90 ngày. Nếu các ngày độc lập thì số đếm này sẽ có độ lệch chuẩn khoảng $3.8$. Nhưng ngày mưa đến thành từng đợt, và điều này làm số đếm kém ổn định hơn. P1 đã phát biểu một định lý giới hạn trung tâm cho xích hữu hạn mà không chứng minh (P1, @sec:markov-ergodic). Sự tái sinh chứng minh được nó, cho cả xích đếm được.
+Một mùa đông ở Los Angeles có khoảng 18 ngày mưa trong 90 ngày. Nếu các ngày độc lập thì số đếm này sẽ có độ lệch chuẩn khoảng $3.8$. Nhưng ngày mưa đến thành từng đợt, và điều này làm số đếm kém ổn định hơn. P1 đã phát biểu một định lý giới hạn trung tâm cho xích hữu hạn mà không chứng minh (@sec:markov-ergodic). Sự tái sinh chứng minh được nó, cho cả xích đếm được.
 
 ## Định lý
 
@@ -29,11 +29,11 @@ trong đó $A_n$ là thời gian kể từ lần thăm $x$ gần nhất.
 $$ \mathbb{P}_x\big(|r_n| > \varepsilon \sqrt n\big) = \sum_{i=0}^{n} \mathbb{P}_x(X_{n-i} = x) \, \mathbb{P}_x\big(\tau_x^+ > i, \ |h_i| > \varepsilon \sqrt n\big) \le \sum_{i=0}^{\infty} \mathbb{P}_x\big(\tau_x^+ > i, \ |h_i| > \varepsilon \sqrt n\big) . $$
 Với mỗi $i$, số hạng tiến tới $0$ khi $n \to \infty$, và nó không vượt quá $\mathbb{P}_x(\tau_x^+ > i)$. Tổng các cận này là $m < \infty$. Theo định lý hội tụ bị trội, $r_n / \sqrt n \to 0$ theo xác suất.
 
-*Bước 2: số đếm ngẫu nhiên.* Đặt $\ell = \lfloor n / m \rfloor$ và $\Sigma_j = Y_1 + \cdots + Y_j$. Ta so sánh $\Sigma_{N_n}$ với $\Sigma_\ell$. Cố định $\varepsilon, \delta > 0$. Nếu $|N_n - \ell| \le \delta n$ thì $|\Sigma_{N_n} - \Sigma_\ell|$ không vượt quá giá trị lớn nhất của $|\Sigma_j - \Sigma_\ell|$ với $|j - \ell| \le \delta n$. Bất đẳng thức cực đại Kolmogorov (P3, @thm:slaw-maximal) áp dụng ở mỗi phía của $\ell$ cho
+*Bước 2: số đếm ngẫu nhiên.* Đặt $\ell = \lfloor n / m \rfloor$ và $\Sigma_j = Y_1 + \cdots + Y_j$. Ta so sánh $\Sigma_{N_n}$ với $\Sigma_\ell$. Cố định $\varepsilon, \delta > 0$. Nếu $|N_n - \ell| \le \delta n$ thì $|\Sigma_{N_n} - \Sigma_\ell|$ không vượt quá giá trị lớn nhất của $|\Sigma_j - \Sigma_\ell|$ với $|j - \ell| \le \delta n$. Bất đẳng thức cực đại Kolmogorov (@thm:slaw-maximal) áp dụng ở mỗi phía của $\ell$ cho
 $$ \mathbb{P}_x\big( |\Sigma_{N_n} - \Sigma_\ell| > \varepsilon \sqrt n \big) \le \mathbb{P}_x\big( |N_n - \ell| > \delta n \big) + 2 \, \frac{\delta n s^2}{\varepsilon^2 n} . $$
 Số hạng thứ nhất tiến tới $0$, vì $N_n / n \to 1/m$ hầu chắc chắn theo @eq:renw-rate. Số hạng thứ hai bằng $2 \delta s^2 / \varepsilon^2$, và $\delta$ là tùy ý. Vậy $(\Sigma_{N_n} - \Sigma_\ell)/\sqrt n \to 0$ theo xác suất.
 
-*Bước 3: giới hạn.* Khi $s = 0$, mọi $Y_j$ đều bằng $0$ hầu chắc chắn, nên $\Sigma_\ell = 0$. Khi $s > 0$, định lý giới hạn trung tâm (P1, @thm:clt) cho $\Sigma_\ell / \sqrt \ell \to N(0, s^2)$ theo phân phối. Ngoài ra $\ell / n \to 1/m$. Vậy $\Sigma_\ell / \sqrt n \to N(0, s^2 / m)$. Theo Bước 1, Bước 2 và định lý Slutsky (P3, @thm:wconv-slutsky), $T_n / \sqrt n$ có cùng giới hạn.
+*Bước 3: giới hạn.* Khi $s = 0$, mọi $Y_j$ đều bằng $0$ hầu chắc chắn, nên $\Sigma_\ell = 0$. Khi $s > 0$, định lý giới hạn trung tâm (@thm:clt) cho $\Sigma_\ell / \sqrt \ell \to N(0, s^2)$ theo phân phối. Ngoài ra $\ell / n \to 1/m$. Vậy $\Sigma_\ell / \sqrt n \to N(0, s^2 / m)$. Theo Bước 1, Bước 2 và định lý Slutsky (@thm:wconv-slutsky), $T_n / \sqrt n$ có cùng giới hạn.
 
 *Bước 4: các điểm xuất phát khác.* Cho xích xuất phát từ một phân phối ban đầu bất kỳ, và viết $\mathbb{P}$ cho xác suất tương ứng. Thời điểm chạm $\tau_x$ hữu hạn hầu chắc chắn (@prop:cmc-recurrent-closed). Với điều kiện $\tau_x = i$, quỹ đạo sau $i$ là một xích xuất phát từ $x$, và với $n > i$, $T_n$ là tổng hữu hạn $h_i$ cộng với một bản sao của $T_{n-i}$ xuất phát từ $x$. Vậy với điều kiện $\tau_x = i$, $T_n / \sqrt n$ có giới hạn $N(0, \sigma^2)$ theo Bước 1 đến Bước 3. Các hàm phân phối hội tụ tại mỗi điểm mà hàm phân phối của giới hạn liên tục. Lấy trung bình theo $i$ với các trọng số $\mathbb{P}(\tau_x = i)$, theo định lý hội tụ bị trội.
 :::

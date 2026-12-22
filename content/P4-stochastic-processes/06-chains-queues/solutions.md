@@ -77,7 +77,7 @@ Write $z = e^{-t}$ and $p_t(n) = z (1 - z)^{n-1}$, so $\frac{dz}{dt} = -z$ and $
 :::
 
 ::: solution exr:ctq-mmc-loss
-1. This is a birth and death chain on $\{0, \ldots, c\}$ with $\lambda_k = \lambda$ for $k < c$ and $\mu_k = k \mu$. On a finite set there is no explosion, and $\pi(k) = \frac{a^k / k!}{G_c}$ with $G_c = \sum_{j \le c} a^j / j!$ by P3, @prop:mkv-birth-death-stationary. There is no condition on $a$.
+1. This is a birth and death chain on $\{0, \ldots, c\}$ with $\lambda_k = \lambda$ for $k < c$ and $\mu_k = k \mu$. On a finite set there is no explosion, and $\pi(k) = \frac{a^k / k!}{G_c}$ with $G_c = \sum_{j \le c} a^j / j!$ by @prop:mkv-birth-death-stationary. There is no condition on $a$.
 2. All calls form a Poisson process, so they come at the long run rate $\lambda$. By @thm:ctq-ergodic the accepted ones come at the rate $\sum_{k < c} \pi(k) \lambda = (1 - \pi(c)) \lambda$. So the lost fraction tends to $\pi(c) = b_c = B_c$, by part 3 of the proof of @prop:ctq-erlang-c.
 3. $B_3 = \frac{4}{19} \approx 0.211$, against $C(3, 2) = \frac49$. Callers who go away do not form a line.
 :::
@@ -95,7 +95,7 @@ The processes are not independent. Each departure from station $1$ is an arrival
 
 ::: solution exr:ctq-explosion-drift
 1. If $q(x) > 0$, then @eq:ctq-drift-condition divided by $q(x)$ says $\sum_y \Pi(x, y) V(y) \le \big(1 + \frac{c}{q(x)}\big) V(x) = \frac{q(x) + c}{q(x)} V(x)$. So the conditional mean of $V(Y_{n+1}) \frac{q(Y_n)}{q(Y_n) + c}$ given the past is at most $V(Y_n)$. If $q(Y_n) = 0$, the factor is $0$ and so is $M_{n+1}$. Multiply by the product up to $n - 1$, which is known at the time $n$.
-2. By $1 + u \le e^u$, $\prod_k \big(1 + \frac{c}{q(Y_k)}\big)^{-1} \ge e^{-cR} > 0$. The supermartingale $M_n \ge 0$ converges almost surely to a finite limit (P3, @prop:mconv-supermartingale), so it is bounded along almost every path. So $V(Y_n) \le e^{cR} M_n$ is bounded as well.
+2. By $1 + u \le e^u$, $\prod_k \big(1 + \frac{c}{q(Y_k)}\big)^{-1} \ge e^{-cR} > 0$. The supermartingale $M_n \ge 0$ converges almost surely to a finite limit (@prop:mconv-supermartingale), so it is bounded along almost every path. So $V(Y_n) \le e^{cR} M_n$ is bounded as well.
 3. On $\{R < \infty\}$ almost every path of the jump chain stays in a set $\{V \le K\}$, which is finite. There $q$ is bounded, so $R = \infty$. This contradiction shows that $R = \infty$ almost surely. By @thm:ctq-explosion the chain does not explode.
 4. Take $V(k) = k + 1$. Then $\sum_y q(k, y) V(y) = \lambda_k - \mu_k \le c V(k)$, where $\mu_0 = 0$.
 :::
@@ -107,7 +107,7 @@ The processes are not independent. Each departure from station $1$ is an arrival
 
 ::: solution exr:ctq-yule-limit
 1. Let $n$ independent Yule processes run from $1$. When their total is $k$, the first of $k$ independent clocks with the law $\operatorname{Exp}(1)$ rings after a time with the law $\operatorname{Exp}(k)$, and then the total grows by $1$. So it is the pure birth chain from $n$. By @exr:ctq-yule-geometric its mean at the time $h$ is $n e^h$. With the Markov property, $\mathbb{E}[N_{(k+1)h} \mid \mathcal{F}_{kh}] = e^h N_{kh}$, so $(M_k)$ is a martingale.
-2. The martingale $M_k \ge 0$ converges almost surely (P3, @thm:mconv-doob). For $h = 1/m$ the times $kh$ contain the integers, so the limit is the limit $W$ along the integers. For $kh \le t \le (k + 1)h$ the monotone $N$ gives $e^{-h} M_k \le e^{-t} N_t \le e^h M_{k+1}$. So the limits inferior and superior of $e^{-t} N_t$ lie in $[e^{-h} W, e^h W]$. This holds for all $h = 1/m$, so $e^{-t} N_t \to W$.
+2. The martingale $M_k \ge 0$ converges almost surely (@thm:mconv-doob). For $h = 1/m$ the times $kh$ contain the integers, so the limit is the limit $W$ along the integers. For $kh \le t \le (k + 1)h$ the monotone $N$ gives $e^{-h} M_k \le e^{-t} N_t \le e^h M_{k+1}$. So the limits inferior and superior of $e^{-t} N_t$ lie in $[e^{-h} W, e^h W]$. This holds for all $h = 1/m$, so $e^{-t} N_t \to W$.
 3. For $w \ge 0$, $\mathbb{P}(N_t > w e^t) = (1 - e^{-t})^{n}$ with $n = \lfloor w e^t \rfloor$. This tends to $e^{-w}$. So $e^{-t} N_t$ converges in law to $\operatorname{Exp}(1)$, and $W$ has this law.
 :::
 
@@ -130,7 +130,7 @@ Let $\nu$ be invariant for the jump chain. By the theorem and its proof, a recur
 :::
 
 ::: solution exr:ctq-feller
-1. After $\zeta_1$ the gaps $\zeta_{k+1} - \zeta_k$ are i.i.d. with the law of the explosion time from $1$. Their mean is $\pi^2/6 > 0$, so $\zeta_k \to \infty$ by the strong law (P3, @prop:slaw-iid-truncation). So $\tilde X_t$ is a state for each $t$.
+1. After $\zeta_1$ the gaps $\zeta_{k+1} - \zeta_k$ are i.i.d. with the law of the explosion time from $1$. Their mean is $\pi^2/6 > 0$, so $\zeta_k \to \infty$ by the strong law (@prop:slaw-iid-truncation). So $\tilde X_t$ is a state for each $t$.
 2. The restart uses new clocks, and the clocks have no memory, so $\tilde X$ is a Markov process and $\tilde P_{s+t} = \tilde P_s \tilde P_t$. After its first jump $\tilde X$ starts again from the new state. So $\tilde P$ satisfies @eq:ctq-first-jump, and it is continuous in $t$ as in @eq:ctq-continuity. Step 2 of the proof of @thm:ctq-backward then gives the backward equation. The row sums of $\tilde P_t$ are $1$, and those of $P_t$ are $\mathbb{P}_x(\zeta > t) < 1$ for $t > 0$.
 3. No state has a positive rate into $1$. So the forward equation for the entry $(1, 1)$ would be $\frac{d}{dt} \tilde P_t(1, 1) = -\tilde P_t(1, 1)$, with the solution $e^{-t} = P_t(1, 1)$. But $\tilde P_t(1, 1)$ is larger, since the chain can explode before $t$ and be in $1$ again at $t$. The equation misses the flow that comes back from infinity.
 :::

@@ -158,7 +158,7 @@ The eigenvalues lie below the bound of @eq:esm-dumbbell, as they must. The quoti
 :::
 
 ::: solution exr:esm-lean-exponent
-Write the left side as one fraction. It is $0$ if its numerator $pq - nq + np$ is $0$, and this is the equation $q (n - p) = np$.
+Write the left side as one fraction. It is $0$ if and only if its numerator $pq - nq + np$ is $0$, and this is the equation $q (n - p) = np$.
 
 ```lean
 import Mathlib.Basic.Real.Basic

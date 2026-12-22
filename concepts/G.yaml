@@ -8006,3 +8006,314 @@
   home: G7/12-spaces-with-functions/08-vspc-line-bundles
   prerequisites: [algebraic-line-bundle]
   mathlib: none
+
+# G8 Riemannian Geometry, Chapter 1
+- id: orthonormal-frame-field
+  term:
+    en: orthonormal frame field
+    vi: trường khung trực chuẩn
+  forms:
+    en: [orthonormal frame fields]
+    vi: [các trường khung trực chuẩn]
+  home: G8/01-riemannian-metrics/02-rmet-frames
+  prerequisites: [riemannian-metric, local-frame]
+  mathlib: none
+- id: warped-product
+  term:
+    en: warped product
+    vi: tích cong
+  forms:
+    en: [warped products, warping function, warping functions]
+    vi: [các tích cong, hàm cong]
+  home: G8/01-riemannian-metrics/03-rmet-warped
+  prerequisites: [riemannian-metric]
+  mathlib: none
+- id: rotational-metric
+  term:
+    en: rotational metric
+    vi: mêtric tròn xoay
+  forms:
+    en: [rotational metrics]
+    vi: [các mêtric tròn xoay]
+  home: G8/01-riemannian-metrics/03-rmet-warped
+  prerequisites: [warped-product]
+  mathlib: none
+- id: riemannian-submersion
+  term:
+    en: Riemannian submersion
+    vi: phép ngập Riemann
+  forms:
+    en: [Riemannian submersions]
+    vi: [các phép ngập Riemann]
+  home: G8/01-riemannian-metrics/04-rmet-submersions
+  prerequisites: [submersion, riemannian-metric]
+  mathlib: none
+- id: horizontal-lift-vector
+  term:
+    en: horizontal lift of a vector
+    vi: nâng ngang của một vectơ
+  forms:
+    en: [horizontal lifts of vectors]
+    vi: [các nâng ngang của các vectơ]
+  home: G8/01-riemannian-metrics/04-rmet-submersions
+  prerequisites: [riemannian-submersion]
+  mathlib: none
+- id: fubini-study-metric
+  term:
+    en: Fubini-Study metric
+    vi: mêtric Fubini-Study
+  forms:
+    en: [Fubini-Study metrics]
+    vi: [các mêtric Fubini-Study]
+  home: G8/01-riemannian-metrics/04-rmet-submersions
+  prerequisites: [riemannian-submersion, complex-projective-space, hopf-map]
+  mathlib: none
+- id: flat-torus
+  term:
+    en: flat torus
+    vi: xuyến phẳng
+  forms:
+    en: [flat tori]
+    vi: [các xuyến phẳng]
+  home: G8/01-riemannian-metrics/05-rmet-quotients
+  prerequisites: [riemannian-metric, covering-space-action]
+  mathlib: none
+- id: hyperbolic-space
+  term:
+    en: hyperbolic space
+    vi: không gian hyperbolic
+  forms:
+    en: [hyperbolic spaces]
+    vi: [các không gian hyperbolic]
+  home: G8/01-riemannian-metrics/06-rmet-hyperbolic
+  prerequisites: [riemannian-metric, hyperbolic-plane]
+  mathlib: none
+- id: homogeneous-riemannian-manifold
+  term:
+    en: homogeneous Riemannian manifold
+    vi: đa tạp Riemann thuần nhất
+  forms:
+    en: [homogeneous Riemannian manifolds]
+    vi: [các đa tạp Riemann thuần nhất]
+  home: G8/01-riemannian-metrics/07-rmet-symmetry
+  prerequisites: [riemannian-manifold, riemannian-isometry]
+  mathlib: none
+- id: isotropic-riemannian-manifold
+  term:
+    en: isotropic Riemannian manifold
+    vi: đa tạp Riemann đẳng hướng
+  forms:
+    en: [isotropic Riemannian manifolds]
+    vi: [các đa tạp Riemann đẳng hướng]
+  home: G8/01-riemannian-metrics/07-rmet-symmetry
+  prerequisites: [riemannian-manifold, riemannian-isometry]
+  mathlib: none
+- id: bi-invariant-metric
+  term:
+    en: bi-invariant metric
+    vi: mêtric song bất biến
+  forms:
+    en: [bi-invariant metrics]
+    vi: [các mêtric song bất biến]
+  home: G8/01-riemannian-metrics/07-rmet-symmetry
+  prerequisites: [riemannian-metric, left-invariant-vector-field]
+  mathlib: none
+- id: riemannian-density
+  term:
+    en: Riemannian density
+    vi: mật độ Riemann
+  forms:
+    en: [Riemannian densities]
+    vi: [các mật độ Riemann]
+  home: G8/01-riemannian-metrics/08-rmet-volume
+  prerequisites: [riemannian-metric, riemannian-volume-form, partition-of-unity]
+  mathlib: none
+
+# G8 Riemannian Geometry, Chapter 2: Connections on vector bundles and the Levi-Civita connection.
+- id: connection-vector-bundle
+  term:
+    en: connection on a vector bundle
+    vi: liên thông trên phân thớ vectơ
+  forms:
+    en: [connections on vector bundles, connection on the vector bundle]
+    vi: [liên thông]
+  home: G8/02-levi-civita-connection/02-lcc-connections
+  prerequisites: [vector-bundle, covariant-derivative]
+  mathlib: CovariantDerivative
+- id: connection-form
+  term:
+    en: connection form
+    vi: dạng liên thông
+  forms:
+    en: [connection forms]
+    vi: [các dạng liên thông]
+  home: G8/02-levi-civita-connection/02-lcc-connections
+  prerequisites: [connection-vector-bundle, christoffel-symbols]
+  mathlib: none
+- id: covariant-derivative-along-curve
+  term:
+    en: covariant derivative along a curve
+    vi: đạo hàm hiệp biến dọc theo đường cong
+  forms:
+    en: [covariant derivatives along curves]
+    vi: [đạo hàm hiệp biến dọc theo một đường cong]
+  home: G8/02-levi-civita-connection/03-lcc-curves
+  prerequisites: [connection-vector-bundle]
+  mathlib: none
+- id: parallel-section
+  term:
+    en: parallel section
+    vi: lát cắt song song
+  forms:
+    en: [parallel sections]
+    vi: [các lát cắt song song]
+  home: G8/02-levi-civita-connection/03-lcc-curves
+  prerequisites: [covariant-derivative-along-curve, parallel-transport]
+  mathlib: none
+- id: metric-connection
+  term:
+    en: metric connection
+    vi: liên thông mêtric
+  forms:
+    en: [metric connections]
+    vi: [các liên thông mêtric]
+  home: G8/02-levi-civita-connection/04-lcc-induced
+  prerequisites: [connection-vector-bundle]
+  mathlib: CovariantDerivative.IsMetricCompatible
+- id: curvature-of-connection
+  term:
+    en: curvature of a connection
+    vi: độ cong của liên thông
+  forms:
+    en: [curvatures of connections, curvature of the connection]
+    vi: [độ cong của một liên thông]
+  home: G8/02-levi-civita-connection/05-lcc-curvature
+  prerequisites: [connection-vector-bundle, lie-bracket-vector-fields]
+  mathlib: none
+- id: flat-connection
+  term:
+    en: flat connection
+    vi: liên thông phẳng
+  forms:
+    en: [flat connections]
+    vi: [các liên thông phẳng]
+  home: G8/02-levi-civita-connection/05-lcc-curvature
+  prerequisites: [curvature-of-connection]
+  mathlib: none
+- id: holonomy-group
+  term:
+    en: holonomy group
+    vi: nhóm holonomy
+  forms:
+    en: [holonomy groups]
+    vi: [các nhóm holonomy]
+  home: G8/02-levi-civita-connection/06-lcc-holonomy
+  prerequisites: [parallel-section, holonomy-angle]
+  mathlib: none
+- id: torsion-of-connection
+  term:
+    en: torsion of a connection
+    vi: độ xoắn của liên thông
+  forms:
+    en: [torsion of the connection]
+    vi: [độ xoắn của một liên thông]
+  home: G8/02-levi-civita-connection/07-lcc-levi-civita
+  prerequisites: [connection-vector-bundle, lie-bracket-vector-fields]
+  mathlib: CovariantDerivative.torsion
+- id: levi-civita-connection
+  term:
+    en: Levi-Civita connection
+    vi: liên thông Levi-Civita
+  forms:
+    en: [Levi-Civita connections]
+    vi: []
+  home: G8/02-levi-civita-connection/07-lcc-levi-civita
+  prerequisites: [metric-connection, torsion-of-connection]
+  mathlib: CovariantDerivative.leviCivitaConnection
+- id: koszul-formula
+  term:
+    en: Koszul formula
+    vi: công thức Koszul
+  forms:
+    en: []
+    vi: []
+  home: G8/02-levi-civita-connection/07-lcc-levi-civita
+  prerequisites: [levi-civita-connection]
+  mathlib: none
+- id: riemannian-hessian
+  term:
+    en: Hessian on a Riemannian manifold
+    vi: dạng Hesse trên đa tạp Riemann
+  forms:
+    en: [Hessians on Riemannian manifolds]
+    vi: [dạng Hesse trên một đa tạp Riemann]
+  home: G8/02-levi-civita-connection/08-lcc-frames
+  prerequisites: [levi-civita-connection, hessian-matrix]
+  mathlib: none
+- id: sheaf-on-basis
+  term:
+    en: sheaf on a basis
+    vi: bó trên một cơ sở
+  forms:
+    en: [sheaves on a basis]
+    vi: [các bó trên một cơ sở]
+  home: G13/01-locally-ringed-spaces/02-lrs-basis
+  prerequisites: [sheaf, topological-space]
+  mathlib: none
+- id: gluing-data-sheaves
+  term:
+    en: gluing data for sheaves
+    vi: dữ liệu dán các bó
+  home: G13/01-locally-ringed-spaces/03-lrs-gluing
+  prerequisites: [sheaf]
+  mathlib: none
+- id: support-of-section
+  term:
+    en: support of a section
+    vi: giá của một lát cắt
+  forms:
+    en: [supports of sections]
+    vi: [giá của các lát cắt]
+  home: G13/01-locally-ringed-spaces/03-lrs-gluing
+  prerequisites: [sheaf, stalk, germ]
+  mathlib: none
+- id: ringed-space
+  term:
+    en: ringed space
+    vi: không gian vành
+  forms:
+    en: [ringed spaces]
+    vi: [các không gian vành]
+  home: G13/01-locally-ringed-spaces/05-lrs-ringed
+  prerequisites: [sheaf, direct-image-sheaf, space-with-functions]
+  mathlib: AlgebraicGeometry.RingedSpace
+- id: structure-sheaf
+  term:
+    en: structure sheaf
+    vi: bó cấu trúc
+  forms:
+    en: [structure sheaves]
+    vi: [các bó cấu trúc]
+  home: G13/01-locally-ringed-spaces/05-lrs-ringed
+  prerequisites: [sheaf]
+  mathlib: none
+- id: local-ring-homomorphism
+  term:
+    en: local homomorphism of local rings
+    vi: đồng cấu địa phương giữa các vành địa phương
+  forms:
+    en: [local homomorphisms of local rings]
+    vi: [các đồng cấu địa phương giữa các vành địa phương]
+  home: G13/01-locally-ringed-spaces/06-lrs-local
+  prerequisites: [local-ring, ring-homomorphism]
+  mathlib: IsLocalHom
+- id: locally-ringed-space
+  term:
+    en: locally ringed space
+    vi: không gian vành địa phương
+  forms:
+    en: [locally ringed spaces]
+    vi: [các không gian vành địa phương]
+  home: G13/01-locally-ringed-spaces/06-lrs-local
+  prerequisites: [ringed-space, stalk, local-ring-homomorphism]
+  mathlib: AlgebraicGeometry.LocallyRingedSpace
