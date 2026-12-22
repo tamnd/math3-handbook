@@ -7,7 +7,7 @@ title: Summary
 - Covariance continuous on the diagonal means continuity in mean square. It does not make the paths continuous (@lem:gpr-mean-square).
 - For Gaussian processes weak and strict stationarity agree. The continuous stationary covariances on $\mathbb{R}$ are the cosine transforms of finite symmetric measures (@prop:gpr-stationary, @thm:gpr-spectral).
 - A stationary Gaussian Markov process that is continuous in probability has the covariance $\sigma^2 e^{-\lambda |s - t|}$, and for $\sigma, \lambda > 0$ this is the Ornstein-Uhlenbeck process, a time change of Brownian motion (@prop:gpr-doob, @prop:gpr-ou-time-change).
-- The Brownian bridge $B_t - tB_1$ is independent of $B_1$, and its law is that of $B$ given $B_1 = 0$ (@prop:gpr-bridge). Fractional Brownian motion exists for $0 < H < 1$ (@prop:gpr-fbm).
+- The Brownian bridge $B_t - tB_1$ is independent of $B_1$, and its law is the limit of the laws of $B$ given $|B_1| \le \varepsilon$ as $\varepsilon \to 0$ (@prop:gpr-bridge). Fractional Brownian motion exists for $0 < H < 1$ (@prop:gpr-fbm).
 - A centered Gaussian process on $[0, 1]$ with continuous paths and a continuous covariance is a series of independent normal multiples of fixed functions, in mean square (@thm:gpr-karhunen-loeve).
 - Given noisy values with an invertible matrix $A$, a Gaussian process is again Gaussian, with an explicit mean and covariance (@thm:gpr-posterior). The band is only as good as the chosen covariance.
 

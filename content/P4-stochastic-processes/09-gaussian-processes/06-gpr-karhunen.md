@@ -37,12 +37,12 @@ The first equation gives independent standard normal $Z_k$ (@prop:lind-uncorrela
 2. Let $S_n(t)$ be the partial sum. For $m < n$ we have $\mathbb{E}[(S_n(t) - S_m(t))^2] = \sum_{m < k \le n} \lambda_k e_k(t)^2$, so the partial sums are a Cauchy sequence in mean square and have a limit $X_t$. Each combination $\sum_i a_i X_{t_i}$ is the limit in mean square of $\sum_i a_i S_n(t_i)$, so it is normal or constant. Finally $\mathbb{E}[X_s X_t] = \lim_n \sum_{k \le n} \lambda_k e_k(s) e_k(t) = K(s, t)$.
 :::
 
-The theorem does not claim that the series converges uniformly on almost every path. Chapter 10 proves this for Brownian motion.
+The theorem does not claim that the series converges uniformly on almost every path. Chapter 10 proves this for the series @eq:gpr-wiener-series, and so for the expansion of the bridge.
 
 ::: example ex:gpr-bridge-expansion (The bridge as a sine series)
 Let $K(s, t) = \min(s, t) - st$, let $f$ be continuous and $u(s) = \int_0^1 K(s, t) f(t) \, dt$. Then
 $$ u(s) = (1 - s) \int_0^s t f(t) \, dt + s \int_s^1 (1 - t) f(t) \, dt . $$
-So $u(0) = u(1) = 0$, and two derivatives give $u'' = -f$. If $u = \lambda f$ with $\lambda > 0$, then $\lambda f'' = -f$ and $f(0) = f(1) = 0$, so $f$ is a multiple of $\sin(k \pi t)$ with $k \ge 1$ and $\lambda = 1/(k^2 \pi^2)$. Conversely, for $f = \sin(k \pi t)$ the function $f/(k^2\pi^2)$ has the second derivative $-f$ and the value $0$ at both ends, as $u$ has, so the two are equal. Thus
+So $u(0) = u(1) = 0$, and two derivatives give $u'' = -f$. If $u = \lambda f$ with $\lambda > 0$, then $\lambda f'' = -f$ and $f(0) = f(1) = 0$, so $f$ is a multiple of $\sin(k \pi t)$ with $k \ge 1$ and $\lambda = 1/(k^2 \pi^2)$. Conversely, for $f = \sin(k \pi t)$ the function $f/(k^2\pi^2)$ has the second derivative $-f$ and the value $0$ at both ends, as $u$ has, so the two are equal. The list of @prop:gpr-mercer contains each of these. If $f$ were orthogonal to all $e_k$, then @eq:gpr-mercer would give $u = 0$. Thus
 $$ e_k(t) = \sqrt2 \sin(k \pi t) , \qquad \lambda_k = \frac{1}{k^2 \pi^2} , \qquad X_t = \sqrt2 \sum_{k \ge 1} Z_k \frac{\sin(k \pi t)}{k \pi} . $$ {#eq:gpr-bridge-series}
 Here @eq:gpr-trace reads $\frac16 = \sum_k 1/(k^2 \pi^2)$, which is Euler's $\sum 1/k^2 = \pi^2/6$.
 

@@ -62,7 +62,7 @@ which is positive for $H > \frac12$, zero for $H = \frac12$ and negative for $H 
 $$ \int_{\mathbb{R}} (1 - \cos(ux)) \, |x|^{-1-2H} \, dx = C_H |u|^{2H} , \qquad C_H = \int_{\mathbb{R}} (1 - \cos x) \, |x|^{-1-2H} \, dx . $$
 The constant $C_H$ is positive. It is finite because $1 - \cos x \le \min(x^2/2, 2)$, and $|x|^{1-2H}$ is integrable near $0$ for $H < 1$, and $|x|^{-1-2H}$ away from $0$ for $H > 0$. The real part of $(e^{isx} - 1)(e^{-itx} - 1)$ is
 $$ \cos((s - t)x) - \cos(sx) - \cos(tx) + 1 = (1 - \cos(sx)) + (1 - \cos(tx)) - (1 - \cos((s - t)x)) . $$
-Its integral against $|x|^{-1-2H}$ is $2 C_H K_H(s, t)$. The imaginary part is odd in $x$ and has the integral $0$. So for real $a_j$
+Its integral against $|x|^{-1-2H}$ is $2 C_H K_H(s, t)$. The product has at most the absolute value $\min(st \, x^2, 4)$, so it is integrable against $|x|^{-1-2H}$. Its imaginary part is odd in $x$ and has the integral $0$. So for real $a_j$
 $$ \sum_{j, k} a_j a_k K_H(t_j, t_k) = \frac{1}{2 C_H} \int_{\mathbb{R}} \Big| \sum_j a_j (e^{i t_j x} - 1) \Big|^2 |x|^{-1-2H} \, dx \ge 0 . $$
 Now use @thm:gpr-existence.
 

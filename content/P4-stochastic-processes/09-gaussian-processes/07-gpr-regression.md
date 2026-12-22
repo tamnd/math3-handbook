@@ -90,9 +90,9 @@ The log likelihood can have several local maxima, so the function searches from 
 
 We use the $694$ months to December 2015, with their mean $351.23$ ppm subtracted, and hold out the $120$ months from 2016 to 2025. The covariance is that of Carl Rasmussen and Christopher Williams [@rasmussenwilliams2006, Section 5.4.3]. For the difference $d$ of two times in years it is
 $$ \theta_1^2 e^{-\frac{d^2}{2 \theta_2^2}} + \theta_3^2 \exp\Big( -\frac{d^2}{2 \theta_4^2} - \frac{2 \sin^2(\pi d)}{\theta_5^2} \Big) + \theta_6^2 \Big( 1 + \frac{d^2}{2 \theta_8 \theta_7^2} \Big)^{-\theta_8} + \theta_9^2 e^{-\frac{d^2}{2 \theta_{10}^2}} , $$ {#eq:gpr-mauna-loa}
-with independent noise of the variance $\theta_{11}^2$. The terms stand for the slow trend, the season, irregularities over a few years, and errors that last some weeks. The first two and the last are covariance functions by @prop:gpr-closure and @ex:gpr-four-covariances. We fix $\theta_8 = 1$. Then the third is $\theta_6^2$ times the characteristic function of a Laplace law (@ex:chf-laplace-cauchy), so @thm:gpr-spectral applies. With $\theta_8$ free the likelihood rises slowly, by about $2$, while $\theta_8$ runs to $0$.
+with independent noise of the variance $\theta_{11}^2$. The terms stand for the slow trend, the season, irregularities over a few years, and errors that last some weeks. The first two and the last are covariance functions by @prop:gpr-closure and @ex:gpr-four-covariances. We fix $\theta_8 = 1$. Then the third is $\theta_6^2$ times the characteristic function of a Laplace law (@ex:chf-laplace-cauchy), so @thm:gpr-spectral applies. With $\theta_8$ free the log likelihood rises slowly, by about $2$, while $\theta_8$ runs to $0$.
 
-`Fit` with $30$ starts from seed $1$ ends at three different local maxima. The log likelihood is $-162.09$ at the best of them, reached from $6$ starts, $-162.27$ at the second, reached from $22$, and $-180.17$ at the third. The first two differ mainly in the trend.
+`Fit` with $30$ starts from seed $1$ ends at three different local maxima. The log likelihood is $-162.09$ at the best of them, reached from $5$ starts, $-162.27$ at the second, reached from $23$, and $-180.17$ at the third. The first two differ mainly in the trend.
 
 | | best maximum | second maximum |
 | --- | --- | --- |

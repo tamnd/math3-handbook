@@ -8,7 +8,7 @@ A formula can copy both. Take a parabola in time plus one constant for each of t
 
 Instead we take the values as one path of a process $(X_t)$ and describe how two of them are related. Values at times $s$ and $t$ close together are nearly equal. Values a whole number of years apart are at the same point of the season. Both statements are about $\operatorname{Cov}(X_s, X_t) = K(s, t)$, which should be large when $s - t$ is small, and larger at $s - t = 1$ year than at half a year.
 
-If the process is Gaussian, then its mean and the function $K$ fix all its finite-dimensional distributions. The law of a future value given the past values is again normal, and its mean and its variance are found by solving one linear system. The variance gives the band. An honest band of $95$ percent contains about $95$ of $100$ later values.
+If the process is Gaussian, then its mean and the function $K$ fix all its finite-dimensional distributions. The law of a future value given the past values is again normal, and its mean and its variance are found by solving one linear system. The variance gives the band. An honest band of $95$ percent contains each later value with the probability $0.95$.
 
 This plan needs answers to three questions (@fig:gpr-map).
 

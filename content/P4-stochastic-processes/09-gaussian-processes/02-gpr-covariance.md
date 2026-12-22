@@ -22,7 +22,7 @@ Let $T$ be a nonempty set.
 ::: proof
 1. The covariance is symmetric, and the double sum in @eq:gpr-psd is $\operatorname{Var}\big( \sum_i a_i X_{t_i} \big) \ge 0$.
 
-2. For a finite $J \subseteq T$ the matrix $K_J = (K(s, t))_{s, t \in J}$ is symmetric and positive semidefinite, so there is a Gaussian vector with the law $\mu_J = \mathcal{N}(m_J, K_J)$, where $m_J = (m(t))_{t \in J}$ (@prop:lind-gaussian-linear). To leave out some coordinates is a linear map. So for $I \subseteq J$ the image of $\mu_J$ on $\mathbb{R}^I$ is $\mathcal{N}(m_I, K_I) = \mu_I$, and the family $(\mu_J)$ is projective. By @cor:kext-existence there is a process with these finite-dimensional distributions. It is Gaussian, and it has the mean $m$ and the covariance $K$. A Gaussian vector is fixed by its mean and its covariance matrix (@def:lind-gaussian-vector), so there is no other choice for the $\mu_J$.
+2. This is part 2 of @cor:kext-existence, with its proof. For a finite $J \subseteq T$ the matrix $K_J = (K(s, t))_{s, t \in J}$ is symmetric and positive semidefinite, so there is a Gaussian vector with the law $\mu_J = \mathcal{N}(m_J, K_J)$, where $m_J = (m(t))_{t \in J}$ (@prop:lind-gaussian-linear). To leave out some coordinates is a linear map. So for $I \subseteq J$ the image of $\mu_J$ on $\mathbb{R}^I$ is $\mathcal{N}(m_I, K_I) = \mu_I$, and the family $(\mu_J)$ is projective. By @cor:kext-existence there is a process with these finite-dimensional distributions. It is Gaussian, and it has the mean $m$ and the covariance $K$. A Gaussian vector is fixed by its mean and its covariance matrix (@def:lind-gaussian-vector), so there is no other choice for the $\mu_J$.
 :::
 
 The matrices $K_J$ need not be invertible. For $n$ different times, $K_J$ is singular exactly when some combination $\sum a_i X_{t_i}$ with $a \ne 0$ is almost surely constant. Brownian motion has this at the time $0$, where $B_0 = 0$. A formula with $K_J^{-1}$ therefore needs a stronger hypothesis: @eq:gpr-psd with $> 0$ for different times and $a \ne 0$.
@@ -52,7 +52,7 @@ By @thm:gpr-existence there are centered Gaussian processes $X$ and $Y$ with the
 
 1. Brownian motion has $\min(s, t)$ on $[0, \infty)$.
 2. Let $\lambda > 0$. On $\mathbb{R}$ we have $e^{-\lambda |s - t|} = e^{-\lambda s} \min(e^{2 \lambda s}, e^{2 \lambda t}) \, e^{-\lambda t}$. This is part 4 with $g(t) = e^{2 \lambda t}$ and $f(t) = e^{-\lambda t}$.
-3. The function $st$ is the covariance of $tZ$ with $Z$ standard normal. By parts 1 to 3, $e^{st} = \sum_k (st)^k / k!$ is a covariance function on $\mathbb{R}$. Let $\ell > 0$. Then
+3. Let $Z$ be standard normal. The function $1$ is the covariance of the constant process $Z$, and $st$ is that of $tZ$. By parts 1 to 3, $e^{st} = \sum_k (st)^k / k!$ is a covariance function on $\mathbb{R}$. Let $\ell > 0$. Then
 $$ e^{-(s - t)^2 / (2 \ell^2)} = e^{-s^2/(2\ell^2)} \, e^{st / \ell^2} \, e^{-t^2/(2\ell^2)} $$
 is one too, by part 4. It is called the squared exponential covariance with the length $\ell$.
 4. The function $\cos(2\pi(s - t)) = \cos 2\pi s \cos 2\pi t + \sin 2\pi s \sin 2\pi t$ is a sum of two functions of the form $f(s) f(t)$. As in 3, $\exp(\cos(2\pi(s - t))/\ell^2)$ is a covariance function. Since $\cos 2x = 1 - 2 \sin^2 x$, so is
@@ -117,7 +117,7 @@ $$ |K(s, t) - K(s_0, t_0)| \le |\mathbb{E}[X_s (X_t - X_{t_0})]| + |\mathbb{E}[(
 because $\mathbb{E}[X_s^2]$ stays bounded near $s_0$.
 :::
 
-This is a statement about pairs of times, not about paths. By @prop:kext-continuous-not-measurable, there are two processes with the covariance $\min(s, t)$ on $[0, 1]$ such that all paths of the first are continuous and no path of the second is. So no condition on $K$ can force each process to have continuous paths. The right question is whether some process with this covariance has them. Chapter 10 gives a criterion, and in this chapter we take continuous paths from Brownian motion.
+This is a statement about pairs of times, not about paths. By @prop:kext-continuous-not-measurable, there are two processes with the covariance $\min(s, t)$ on $[0, 1]$ such that all paths of the first are continuous and no path of the second is. The same happens for each $K$. Let $U$ be uniform on $[0, 1]$ and independent of $X$. If $X_t$ is changed to $X_t + \mathbf{1}\{t = U\}$, then no value at a fixed time changes almost surely, but continuous paths become discontinuous. So no condition on $K$ can force each process to have continuous paths. The right question is whether some process with this covariance has them. Chapter 10 gives a criterion, and in this chapter we take continuous paths from Brownian motion.
 
 ::: check chk:gpr-covariance
 1. Is $K(s, t) = |s - t|$ a covariance function on $\mathbb{R}$?
