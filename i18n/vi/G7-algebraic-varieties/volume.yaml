@@ -11,7 +11,7 @@ chapters:
   - 02-projective-varieties
   - 03-morphisms-rational-maps
   - 04-dimension-of-varieties
-  - 05-tangent-spaces
+  - 05-tangent-spaces-of-varieties
   - 06-plane-curves
   - 07-bezout
   - 08-divisors-riemann-roch
@@ -20,6 +20,6 @@ chapters:
   - 11-cubic-surfaces
   - 12-spaces-with-functions
 source: content/G7-algebraic-varieties/volume.yaml
-source_hash: "f26a8508"
+source_hash: "dc608810"
 translator: agent
 reviewed_by: ""
