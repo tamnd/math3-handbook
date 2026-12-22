@@ -10,7 +10,7 @@ title: Summary
 - Morphisms $X \to \operatorname{Spec} A$ are ring homomorphisms $A \to \Gamma(X, \mathcal{O}_X)$ (@thm:aff-adjunction). So affine schemes are dual to rings (@cor:aff-duality).
 - A closed subscheme $\operatorname{Spec} A/I$ remembers the ideal and not only its zeros (@prop:aff-closed). The intersection has the ideal $I + J$, and it keeps the contact (@ex:aff-tangent-line).
 - The plane without the origin is not affine (@prop:aff-punctured).
-- The fibre over $y$ has the ring $B \otimes_A \kappa(y)$ (@prop:aff-fibre). If $B$ is free of rank $n$, its points count to $n$ (@prop:aff-fibre-degree).
+- The fibre over $y$ has the ring $B \otimes_A \kappa(y)$ (@prop:aff-fibre). If $B$ is free of rank $n$, the points of each fibre, counted with length and degree, give $n$ (@prop:aff-fibre-degree).
 
 ## Symbols
 

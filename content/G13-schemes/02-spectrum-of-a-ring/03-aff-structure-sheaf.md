@@ -76,11 +76,11 @@ $$ 1 = c_1 f_1^N + \dots + c_n f_n^N , \qquad c_i \in A . $$ {#eq:aff-relation}
 
 *The composite is zero.* The images of $m/1$ in $M_{f_i f_j}$ from $M_{f_i}$ and from $M_{f_j}$ are both $m/1$.
 
-*Gluing.* Let $(m_i)_i$ be in the kernel of $\beta$. We write $m_i = a_i/f_i^r$ with $a_i \in M$ and one exponent $r$ for all $i$. This is possible, since $a/f^s = f^{r - s}a/f^r$ for $r \ge s$. The equation $a_i/f_i^r = a_j/f_j^r$ in $M_{f_i f_j}$ says that a power of $f_i f_j$ kills $f_j^r a_i - f_i^r a_j$. There are finitely many pairs, so one exponent $N$ works for all of them:
+*Gluing.* Let $(m_i)_i$ be in the kernel of $\beta$. We write $m_i = a_i/f_i^r$ with $a_i \in M$ and one exponent $r \ge 1$ for all $i$. This is possible, since $a/f^s = f^{r - s}a/f^r$ for $r \ge s$. The equation $a_i/f_i^r = a_j/f_j^r$ in $M_{f_i f_j}$ says that a power of $f_i f_j$ kills $f_j^r a_i - f_i^r a_j$. There are finitely many pairs, so one exponent $N$ works for all of them:
 $$ (f_i f_j)^N (f_j^r a_i - f_i^r a_j) = 0 \quad \text{for all } i, j . $$ {#eq:aff-agree}
 Put $g_i = f_i^{N + r}$ and $b_i = f_i^N a_i$. Then $m_i = b_i/g_i$, and @eq:aff-agree says
 $$ g_j b_i = g_i b_j \quad \text{for all } i, j . $$
-The denominators can now be moved without an extra factor. Take a relation $1 = \sum_j c_j g_j$ from @eq:aff-relation, and put
+Take a relation $1 = \sum_j c_j g_j$ from @eq:aff-relation, and put
 $$ m = \sum_j c_j b_j . $$ {#eq:aff-glued}
 For each $i$ we get $g_i m = \sum_j c_j g_i b_j = \sum_j c_j g_j b_i = b_i$. So $m/1 = b_i/g_i = m_i$ in $M_{f_i}$, and $\alpha(m) = (m_i)_i$.
 :::
@@ -101,14 +101,14 @@ Let $A$ be a ring and $X = \operatorname{Spec} A$.
 
 *Reduction to finite covers.* Each $D(f)$ is quasi-compact. So each cover of a member of $\mathcal{B}$ by members of $\mathcal{B}$ has a finite subcover, and by @prop:lrs-finite-covers we may test finite covers only.
 
-*Finite covers.* Let $D(f) = D(f_1) \cup \dots \cup D(f_n)$. A prime that contains all $f_i$ contains $f$. So $f$ is in the radical of $(f_1, \dots, f_n)$ (@cor:prsp-radical-primes), and we have $f^r = \sum_i d_i f_i$ with $r \ge 1$ and $d_i \in A$. In $A_f$ this gives $1 = \sum_i (d_i/f^r) f_i$, so the images of the $f_i$ generate the unit ideal of $A_f$. We apply @thm:aff-exact to the ring $A_f$, its module $A_f$ and these images. The localization of $A_f$ at $f_i$ is $A_{f f_i}$, and this is $\mathcal{O}(D(f f_i)) = \mathcal{O}(D(f_i))$ since $D(f_i) \subseteq D(f)$. In the same way the localization at $f_i f_j$ is $\mathcal{O}(D(f_i) \cap D(f_j))$. So the exact sequence @eq:aff-exact says: a family of functions $s_i \in \mathcal{O}(D(f_i))$ with equal restrictions to the overlaps comes from exactly one function in $\mathcal{O}(D(f))$. This is the condition for a sheaf on $\mathcal{B}$. The case $n = 0$ is the empty cover of $D(f) = \varnothing$, where $f$ is nilpotent and $A_f = 0$ has one element.
+*Finite covers.* Let $D(f) = D(f_1) \cup \dots \cup D(f_n)$. A prime that contains all $f_i$ contains $f$. So $f$ is in the radical of $(f_1, \dots, f_n)$ (@cor:prsp-radical-primes), and we have $f^r = \sum_i d_i f_i$ with $r \ge 1$ and $d_i \in A$. In $A_f$ this gives $1 = \sum_i (d_i/f^r) f_i$, so the images of the $f_i$ generate the unit ideal of $A_f$. We apply @thm:aff-exact to the ring $A_f$, its module $A_f$ and these images. The localization of $A_f$ at $f_i$ is $A_{f f_i}$, and this is $\mathcal{O}(D(f f_i)) = \mathcal{O}(D(f_i))$ since $D(f_i) \subseteq D(f)$. In the same way the localization at $f_i f_j$ is $\mathcal{O}(D(f_i) \cap D(f_j))$. These identifications respect the homomorphisms from $A$, so the maps in the sequence come from the restriction maps. So the exact sequence @eq:aff-exact says: a family of functions $s_i \in \mathcal{O}(D(f_i))$ with equal restrictions to the overlaps comes from exactly one function in $\mathcal{O}(D(f))$. This is the condition for a sheaf on $\mathcal{B}$. The case $n = 0$ is the empty cover of $D(f) = \varnothing$, where $f$ is nilpotent and $A_f = 0$ has one element.
 
 2. By @thm:lrs-basis the stalk at $x$ is the colimit of the rings $A_f$ with $f \notin \mathfrak{p}$. Each such $f$ is a unit in $A_{\mathfrak{p}}$, so there are homomorphisms $A_f \to A_{\mathfrak{p}}$, compatible with restrictions, and they give a homomorphism $\mathcal{O}_{X,x} \to A_{\mathfrak{p}}$. It is onto, since $a/s$ with $s \notin \mathfrak{p}$ comes from $A_s$. It is injective: if $a/f^n$ goes to $0$, then $sa = 0$ for some $s \notin \mathfrak{p}$. So $a/f^n$ is $0$ in $A_{sf}$, and $D(sf)$ contains $x$. Thus the germ at $x$ is $0$.
 
 The ring $A_{\mathfrak{p}}$ is local with the maximal ideal $\mathfrak{p}A_{\mathfrak{p}}$ (@prop:lclz-local). Its residue field is $\kappa(x)$, and the class of the germ of $f \in A$ in it is $f(x)$.
 :::
 
-The same proof works for a module. With $M(U)$ in place of $\mathcal{O}(U)$ it gives a sheaf of abelian groups on $X$ with the values $M_f$ on the sets $D(f)$ and with the stalks $M_{\mathfrak{p}}$. Chapter 8 studies these sheaves. For the ring of an affine variety, the equation $\Gamma(X, \mathcal{O}_X) = A$ is @thm:mrat-affine-regular of G7: a function that is regular at every point is a polynomial.
+The same proof works for a module. With $M(U)$ in place of $\mathcal{O}(U)$ it gives a sheaf of abelian groups on $X$ with the values $M_f$ on the sets $D(f)$ and with the stalks $M_{\mathfrak{p}}$. For the ring of an affine variety, the equation $\Gamma(X, \mathcal{O}_X) = A$ is @thm:mrat-affine-regular of G7: a function that is regular at every point is a polynomial.
 
 ::: definition def:aff-affine-scheme (Structure sheaf and affine scheme)
 The sheaf $\mathcal{O}_X$ of @thm:aff-structure-sheaf is the **structure sheaf of a spectrum** $X = \operatorname{Spec} A$. From now on $\operatorname{Spec} A$ means the locally ringed space $(\operatorname{Spec} A, \mathcal{O}_{\operatorname{Spec} A})$. An **affine scheme** is a locally ringed space that is isomorphic to $\operatorname{Spec} A$ for some ring $A$. A *morphism of affine schemes* is a morphism of locally ringed spaces.

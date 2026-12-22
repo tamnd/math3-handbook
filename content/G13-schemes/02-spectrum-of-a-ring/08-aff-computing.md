@@ -14,7 +14,7 @@ Input: $A = R/(m)$ as above, and $a_i, f_i \in A$ for $i = 1, \dots, n$. Output:
 3. Return $b = \sum_i c_ia_if_i^N$.
 :::
 
-This is @eq:aff-glued with $r = 1$. In step 1 the search is finite. For $m = 0$ the ring is a domain, so $N \le 1$ is enough, and $N = 1$ is needed only if some $f_i$ is $0$. For $m \ne 0$ let $e$ be the largest exponent in the factorization of $m$. For each prime power $q^s$ in $m$, the element $f^e$ is $0$ modulo $q^s$ if $q$ divides $f$, and a unit if not. So if some power of $f$ kills an element of $A$, then $f^e$ kills it, and we stop at $N = e$. In the program $d$ is the greatest common divisor of $m$ and the powers $f_i^{N + 1}$.
+This is @eq:aff-glued with $r = 1$. In step 1 the search is finite. For $m = 0$ the ring is a domain, so $N \le 1$ is enough, and $N = 1$ is needed only if some $f_i$ is $0$. For $m \ne 0$ let $e$ be the largest exponent in the factorization of $m$. For each prime power $q^s$ in $m$, the element $f^e$ is $0$ modulo $q^s$ if $q$ divides $f$, and a unit if not. So if some power of $f$ kills an element of $A$, then $f^e$ kills it, and $N \le e$ is enough. The program does not factor $m$. It stops at a fixed bound `limit`, which is $1$ for $m = 0$ and $62$ for $m \ne 0$. We have $e \le 62$ for integers below $2^{63}$ and for polynomials of degree at most $62$. In the program $d$ is the greatest common divisor of $m$ and the powers $f_i^{N + 1}$.
 
 ```go file=examples/G13/spec/spec.go region=glue
 for N = 0; !A.agree(a, f, N); N++ { // (f_i f_j)^N (a_i f_j - a_j f_i) = 0 for all i, j
@@ -48,12 +48,12 @@ return b, N, nil
 ::: example ex:aff-glue-z12 (Gluing on two points)
 On $\operatorname{Spec}\mathbb{Z}/12$ take $1/2$ on $D(2)$ and $1/3$ on $D(3)$. The overlap is $D(6) = \varnothing$, so the fractions agree there. But $a_1f_2 - a_2f_1 = 3 - 2 = 1$ is not $0$ in $\mathbb{Z}/12$. It is killed by $6^2 = 0$ and not by $6$, so $N = 2$. A relation for the third powers is $2 \cdot 2^3 + 7 \cdot 3^3 = 205 = 1$. So
 $$ b = 2 \cdot 1 \cdot 2^2 + 7 \cdot 1 \cdot 3^2 = 71 = 11 . $$
-Check: $11 \cdot 2 = 22 = 1$ in $\mathbb{Z}/3 = A_2$, and $11 \cdot 3 = 33 = 1$ in $\mathbb{Z}/4 = A_3$. On a finite discrete spectrum gluing is the Chinese remainder theorem. The program also returns $11$.
+Check: $11 \cdot 2 = 22 = 1$ in $\mathbb{Z}/3 = A_2$, and $11 \cdot 3 = 33 = 1$ in $\mathbb{Z}/4 = A_3$. On a finite discrete spectrum gluing is the Chinese remainder theorem.
 :::
 
 ## The points of a curve in the fibres
 
-The second program finds the points of $V(I) \subseteq \operatorname{Spec}\mathbb{Z}[x]$ over a prime $p$. A7 did this for one polynomial, by trial division (@alg:prsp-fibre-zx). With several polynomials we can also intersect curves.
+The second program finds the points of $V(I) \subseteq \operatorname{Spec}\mathbb{Z}[x]$ over a prime $p$. A7 did this for one polynomial, by trial division (@alg:prsp-fibre-zx). With several polynomials we intersect curves.
 
 ::: algorithm alg:aff-arithmetic-plane (Points of a curve over $\mathbb{Z}$)
 Input: polynomials $F_1, \dots, F_n \in \mathbb{Z}[x]$ and a prime $p$. Output: the points $(p, g)$ of $V(F_1, \dots, F_n)$ over $p$, each with its degree $\deg g$ and its multiplicity, or the answer that the whole fibre is in this set.
@@ -84,7 +84,7 @@ For $x^2 + 1$ and the primes up to $29$ the output has three forms.
 | $5$, $13$, $17$, $29$ | two, for $p = 13$: $(13, x + 5)$ and $(13, x + 8)$ | $1$ | $1$ |
 | $3$, $7$, $11$, $19$, $23$ | one: $(p, x^2 + 1)$ | $2$ | $1$ |
 
-The program knows only division of polynomials. For all $p < 100$ the sum of degree times multiplicity is $2$, as @prop:aff-fibre-degree says, and the cases are those that the Gaussian primes give in @sec:aff-fibres.
+For all $p < 100$ the sum of degree times multiplicity is $2$, as @prop:aff-fibre-degree says, and the cases are those that the Gaussian primes give in @sec:aff-fibres.
 
 With $x^2 + 1$ and $2x - 1$ together, the program finds the point $(5, x - 3)$ and no point over another $p < 200$. This agrees with the ring $\mathbb{Z}/5$ in @sec:aff-nilpotents. For $x^2 + 1$ and $x - 7$ it finds points over $2$ and $5$, both with multiplicity $1$. Here the ring is $\mathbb{Z}[x]/(x^2 + 1, x - 7) = \mathbb{Z}/50$, since $7^2 + 1 = 50$. The stalk at the point over $5$ is $\mathbb{Z}/25$. So the curves touch there, and the program does not see it: the thickening goes in the direction of $\mathbb{Z}$ and not in the direction of the fibre.
 

@@ -33,7 +33,7 @@ Eight spectra. A filled dot is a closed point, and a hollow dot is a point that 
 
 ## An open set that is not affine
 
-Each basic open set $D(f)$ is an affine scheme. The union of two of them can be affine or not. On the line over $k$ every open set is some $D(f)$, since all ideals are principal. In the plane something new happens. Let $U$ be the plane without the origin. By @fig:aff-punctured it is the union of $D(x)$ and $D(y)$. A rational function has its poles along a whole curve, and a curve does not fit into the origin. So we expect that all functions on $U$ are polynomials.
+Each basic open set $D(f)$ is an affine scheme. On the line over $k$ every open set is some $D(f)$, since all ideals are principal. Now let $U$ be the plane without the origin. It is the union of $D(x)$ and $D(y)$, since only the origin contains both $x$ and $y$ (@fig:aff-punctured). A rational function has its poles along a whole curve, and a curve does not fit into the origin. So we expect that all functions on $U$ are polynomials.
 
 ::: figure fig:aff-punctured {fig=g13-aff-punctured width=0.95}
 The plane without the origin as the union of two basic open sets. On $D(x)$ the functions may have a power of $x$ as denominator, and on $D(y)$ a power of $y$. A function on the union is in both rings, and then it has no denominator.

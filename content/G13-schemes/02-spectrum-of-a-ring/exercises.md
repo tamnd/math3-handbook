@@ -97,7 +97,7 @@ By @thm:aff-adjunction the functor $\Gamma$ from locally ringed spaces to the op
 :::
 
 ::: exercise exr:aff-finite-space {level=4 source=hochster1969}
-Let $X$ be a finite $T_0$ space. Show that $X$ is homeomorphic to $\operatorname{Spec} A$ for some ring $A$. Hint: use induction on the number of points, with $\mathbb{Q}$-algebras. Take a point $w$ such that $\{ w \}$ is open, and a ring $C$ for $X \setminus \{ w \}$. Then join $C$ with a subring of a semilocal domain in which $w$ is the prime $(0)$.
+Let $X$ be a finite $T_0$ space. Show that $X$ is homeomorphic to $\operatorname{Spec} A$ for some ring $A$. Hint: use induction on the number of points, with $\mathbb{Q}$-algebras. Take a point $w$ such that $\{ w \}$ is open, and a ring $C$ for $X \setminus \{ w \}$. Then join $C$ with a subring of a domain with finitely many maximal ideals, in which $w$ is the prime $(0)$.
 :::
 
 ::: exercise exr:aff-five-fractions {level=2 compute=true}
@@ -126,4 +126,4 @@ example (R : Type*) [CommRing R] (f g : R) :
 - Explain to a friend how a number can be a function, and what the pole of $7/12$ at $3$ is.
 - Discuss with your group: what do you gain when you count $(0)$ as a point of $\operatorname{Spec}\mathbb{Z}$?
 - Teach the gluing of $42/6$, $70/10$ and $105/15$ to someone who knows partitions of unity from analysis. What takes the place of the bump functions?
-- Project: draw $\operatorname{Spec}\mathbb{Z}[x]$ over the primes up to $13$ with the curve $x^3 - x - 1 = 0$. Find its points by a program, and explain what you see over $23$.
+- Project: draw $\operatorname{Spec}\mathbb{Z}[x]$ over the primes up to $13$ with the curve $x^3 - x - 1 = 0$. Find its points by a program. Then find the fibre over $23$ too, and explain what you see.

@@ -6,7 +6,7 @@ title: Notes
 
 Dedekind and Weber treated an algebraic curve in 1882 by the ideals of a ring of functions, as in number theory [@dedekindweber1882]. A point is for them a rule that gives a value to each function of the field. Krull studied the chains of prime ideals in any commutative ring in 1928 [@krull1928b]. Zariski put a topology on the set of all valuations of a function field, and proved in 1944 that this space is quasi-compact [@zariski1944].
 
-Grothendieck took all prime ideals of any commutative ring as points, and added the structure sheaf [@grothendieck1960]. This is the first chapter of his *Éléments de géométrie algébrique*. Mumford's lecture notes contain the picture of $\operatorname{Spec}\mathbb{Z}[x]$ as a plane over the line $\operatorname{Spec}\mathbb{Z}$ [@mumford1999]. We draw it in @fig:aff-zx with computed points. Hochster found in 1969 which topological spaces are spectra of rings [@hochster1969]. The finite case is @exr:aff-finite-space.
+Grothendieck took all prime ideals of any commutative ring as points, and added the structure sheaf [@grothendieck1960]. Mumford's lecture notes contain the picture of $\operatorname{Spec}\mathbb{Z}[x]$ as a plane over the line $\operatorname{Spec}\mathbb{Z}$ [@mumford1999]. Hochster found in 1969 which topological spaces are spectra of rings [@hochster1969]. The finite case is @exr:aff-finite-space.
 
 ## Where it goes
 

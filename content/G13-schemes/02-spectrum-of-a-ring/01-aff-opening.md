@@ -10,17 +10,17 @@ Let $f \in \mathbb{C}[t]$ be a polynomial and $a \in \mathbb{C}$. Division by $t
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | value of $90$ in $\mathbb{F}_p$ | 0 | 0 | 0 | 6 | 2 | 12 | 5 |
 
-Sums and products of numbers give sums and products of values, because $\mathbb{Z} \to \mathbb{F}_p$ is a ring homomorphism. A number $n \ne 0$ has only finitely many zeros, its prime factors, as a polynomial has only finitely many roots. There is one new feature. The values at different points lie in different fields. So it makes no sense to ask whether $90$ has the same value at $7$ and at $11$. But it makes sense to ask at each point whether the value is $0$.
+Sums and products of numbers give sums and products of values, because $\mathbb{Z} \to \mathbb{F}_p$ is a ring homomorphism. A number $n \ne 0$ has only finitely many zeros, its prime factors, as a polynomial has only finitely many roots. The values at different points lie in different fields, so we cannot ask whether $90$ has the same value at $7$ and at $11$. But we can ask at each point whether the value is $0$.
 
 A polynomial $f$ has a zero of order $m$ at $a$ when $(t - a)^m$ divides $f$ and $(t - a)^{m + 1}$ does not. In the same way $90$ has a zero of order $2$ at the prime $3$. The value of $90$ at $3$ cannot show this. The class of $90$ in $\mathbb{Z}/9$ is also $0$, and its class in $\mathbb{Z}/27$ is $9 \ne 0$. So the finer rings $\mathbb{Z}/3^m$ hold what the value forgets, as the ring $k[x]/(x^2)$ did in @sec:lrs-opening.
 
 ## Poles
 
-A rational function such as $(t - 7)/(t - 2)^2(t - 3)$ is a function outside its poles $2$ and $3$. The rational number
+A rational function such as $\frac{t - 7}{(t - 2)^2(t - 3)}$ is a function outside its poles $2$ and $3$. The rational number
 $$ \frac{7}{12} = \frac{7}{2^2 \cdot 3} $$
 has a zero of order $1$ at $7$, a pole of order $2$ at $2$ and a pole of order $1$ at $3$. At each prime $p \ne 2, 3$ the number $12$ is a unit of $\mathbb{F}_p$, so $7/12$ has a value there. At $5$ we have $7 = 2$ and $12 = 2$, so the value is $1$. At $11$ the value is $7/1 = 7$.
 
-Which rational numbers have no pole outside $2$ and $3$? They are the numbers $a/(2^i 3^j)$ with $a \in \mathbb{Z}$, and we can write each of them with a power of $6$ as its denominator. They form the ring $\mathbb{Z}[1/6]$. This is the localization of $\mathbb{Z}$ at the powers of $6$, and also the localization at the powers of $12$, or of $18$. All three numbers have the same zeros, $2$ and $3$. So the ring of functions depends on the open set, and not on the number that we choose to describe it. We have to prove this for each ring.
+Which rational numbers have no pole outside $2$ and $3$? They are the numbers $a/(2^i 3^j)$ with $a \in \mathbb{Z}$, and we can write each of them with a power of $6$ as its denominator. They form the ring $\mathbb{Z}[1/6]$. This is the localization of $\mathbb{Z}$ at the powers of $6$, and also the localization at the powers of $12$, or of $18$. All three numbers have the same zeros, $2$ and $3$. So the ring of functions depends on the open set, and not on the number that we choose to describe it.
 
 ## What we have to build
 

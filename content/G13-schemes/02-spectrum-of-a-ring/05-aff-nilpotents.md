@@ -29,7 +29,7 @@ The ring of **dual numbers** over a ring $R$ is $R[\varepsilon] = R[x]/(x^2)$, w
 Let $I$ be a nilpotent ideal of a ring $A$, that is, $I^n = 0$ for some $n \ge 1$. Then $\operatorname{Spec} A$ is an **infinitesimal thickening** of its closed subscheme $\operatorname{Spec} A/I$. It is a thickening of *first order* if $I^2 = 0$.
 :::
 
-A nilpotent ideal lies in each prime ideal, so $V(I) = \operatorname{Spec} A$. A closed subscheme and its thickening have the same points and the same open sets, and they differ only in their functions. The scheme $\operatorname{Spec} k[\varepsilon]$ is a thickening of first order of $\operatorname{Spec} k$, with $I = (\varepsilon)$. The scheme $\operatorname{Spec}\mathbb{Z}/9$ is a thickening of first order of $\operatorname{Spec}\mathbb{F}_3$, with $I = (3)$. The ring $\mathbb{Z}/9$ is not of the form $k[\varepsilon]$, since $3 \cdot 1 \ne 0$ in it.
+A nilpotent ideal lies in each prime ideal, so $V(I) = \operatorname{Spec} A$. A closed subscheme and its thickening have the same points and the same open sets, and they differ only in their functions. The schemes $\operatorname{Spec} k[\varepsilon]$ and $\operatorname{Spec}\mathbb{Z}/9$ are thickenings of first order of $\operatorname{Spec} k$ and $\operatorname{Spec}\mathbb{F}_3$, with the ideals $(\varepsilon)$ and $(3)$. The ring $\mathbb{Z}/9$ is not of the form $k[\varepsilon]$. The field $k$ would be the residue field $\mathbb{F}_3$, and then $3 = 0$ in $k[\varepsilon]$. But $3 \ne 0$ in $\mathbb{Z}/9$.
 
 ::: example ex:aff-thickenings (Thickenings of a point)
 1. *On the line.* The closed subscheme $\operatorname{Spec} k[x]/(x^n)$ of the line has one point. The restriction of a polynomial $c_0 + c_1x + c_2x^2 + \dots$ to it is $c_0 + \dots + c_{n - 1}x^{n - 1}$. This is the Taylor polynomial of degree at most $n - 1$.
@@ -43,7 +43,7 @@ This thickening remembers the value at the origin and all derivatives of first o
 Left: the point $0$ on the line and two of its thickenings, with their rings. Right: a point in the plane, its thickening of first order, and three closed subschemes $\operatorname{Spec} k[\varepsilon]$ in it. All schemes on the left have the same space, so the size of a bar stands for the ring.
 :::
 
-So a morphism from $\operatorname{Spec} k[\varepsilon]$ to a scheme should be a point with a tangent vector. For plane curves @ex:lrs-tangent finds the equation of these vectors.
+So a morphism from $\operatorname{Spec} k[\varepsilon]$ to a scheme should be a point with a tangent vector. For the affine line over an algebraically closed field $k$, @ex:lrs-tangent shows this for the $k$-linear morphisms.
 
 ## A line with an embedded point
 

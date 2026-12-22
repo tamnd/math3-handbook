@@ -10,7 +10,7 @@ In G7 a morphism from a variety $X$ to $\mathbb{A}^n$ is the same as $n$ regular
 Let $\varphi : \mathbb{C}[t] \to \mathbb{C}[x]$ be the homomorphism of $\mathbb{C}$-algebras with $\varphi(t) = x^2$. A polynomial $g(t)$ goes to $g(x^2)$. The prime $(x - a)$ goes to $\{ g : g(a^2) = 0 \} = (t - a^2)$. So on closed points the map is $a \mapsto a^2$, and a function $g$ is carried back to $g(x^2)$, its composite with the squaring map. The generic point goes to the generic point, since $\varphi$ is injective.
 :::
 
-In the reversed direction every arrow of rings gives an arrow of spaces (@fig:aff-duality). The theorem says that this gives all morphisms, and that the source can be any locally ringed space.
+In the reversed direction every arrow of rings gives an arrow of spaces (@fig:aff-duality).
 
 ::: figure fig:aff-duality {fig=g13-aff-duality width=0.95}
 Left: a square of rings and homomorphisms. Right: the square of their spectra, with all arrows reversed. The class of $i$ in $\mathbb{F}_5 \times \mathbb{F}_5$ is $(2, 3)$. The two points of $\operatorname{Spec}(\mathbb{F}_5 \times \mathbb{F}_5)$ go to the two points of $\operatorname{Spec}\mathbb{Z}[i]$ over $(5)$.
