@@ -8,7 +8,7 @@ For a finite set P3 found $P_t = e^{tQ}$ from the equations $P_t' = Q P_t$ and $
 
 A family of nonnegative numbers $u_t(x, y)$ is a solution of the **Kolmogorov backward equation** if $u_0(x, y) = \mathbf{1}\{x = y\}$, each $t \mapsto u_t(x, y)$ is differentiable, and
 $$ \frac{d}{dt} u_t(x, y) = \sum_{z \in S} q(x, z) \, u_t(z, y) \quad (t \ge 0) , $$ {#eq:ctq-backward}
-where the sums converge. The equation looks at the start of the path. The column $y$ is fixed, and the rates out of $x$ are bounded by the constant $q(x)$.
+where the sums converge. The equation looks at the start of the path (@fig:ctq-backward), and the column $y$ is fixed.
 
 ::: theorem thm:ctq-backward (Backward equation)
 The transition matrices $P_t$ of the minimal chain solve the backward equation @eq:ctq-backward. They are its minimal nonnegative solution: each nonnegative solution $u$ has $u_t(x, y) \ge P_t(x, y)$ for all $t$, $x$ and $y$.
@@ -30,14 +30,14 @@ Step 4. Let $p^n_t(x, y) = \mathbb{P}_x(X_t = y, t < J_n)$ be the probability to
 :::
 
 ::: figure fig:ctq-backward {fig=p4-ctq-backward width=1.0}
-The backward equation as a decomposition by the first jump. In the short time from $0$ to $h$ the chain jumps from $x$ to $z$ with a probability near $q(x, z) h$. From $z$ it must reach $y$ in the time $t$ that is left. With the probability near $1 - q(x) h$ it is still in $x$.
+The backward equation as a decomposition by the first jump, with approximate probabilities. In a short time $h$ the chain jumps to a state $z$ or stays in $x$. From there it must reach $y$ in the remaining time $t$.
 :::
 
 ## The last jump {#sec:ctq-forward}
 
 The forward equation looks at the end of the path. A family of nonnegative numbers $u_t(x, y)$ solves the **Kolmogorov forward equation** if $u_0(x, y) = \mathbf{1}\{x = y\}$, each $t \mapsto u_t(x, y)$ is differentiable, and
 $$ \frac{d}{dt} u_t(x, y) = \sum_{z \in S} u_t(x, z) \, q(z, y) \quad (t \ge 0) $$ {#eq:ctq-forward}
-with convergent sums. The start $x$ is fixed, so this is an equation for the law of $X_t$. The rates $q(z, y)$ into $y$ need not be bounded in $z$, and so the proof for the backward equation does not carry over.
+with convergent sums. This is an equation for the law of $X_t$ from a fixed start $x$. The rates $q(z, y)$ need not be bounded in $z$, so the proof for the backward equation does not carry over.
 
 Let $y_0, y_1, \ldots, y_n$ be states with $y_{k-1} \ne y_k$. The probability that the chain from $y_0$ makes exactly $n$ jumps up to $t$, along these states, is
 $$ a_t(y_0, \ldots, y_n) = \prod_{k=1}^{n} q(y_{k-1}, y_k) \int \exp\Big( -\sum_{k=0}^{n} q(y_k) (t_{k+1} - t_k) \Big) \, dt_1 \cdots dt_n , $$ {#eq:ctq-path-weight}
@@ -53,14 +53,12 @@ $$ a_t(y_0, \ldots, y_n) = \int_0^t a_s(y_0, \ldots, y_{n-1}) \, q(y_{n-1}, y_n)
 The sum over all paths from $x$ to $y$, with all numbers of jumps, gives
 $$ P_t(x, y) = \mathbf{1}\{x = y\} e^{-q(y) t} + \int_0^t k(s) \, e^{-q(y)(t-s)} \, ds, \quad k(s) = \sum_{z \ne y} P_s(x, z) q(z, y) . $$ {#eq:ctq-last-jump}
 
-Step 2. By @thm:ctq-backward and Step 2 of its proof, $P_t(x, y)$ has a continuous derivative in $t$. So $D(t) = \frac{d}{dt} P_t(x, y) + q(y) P_t(x, y)$ is continuous. By @eq:ctq-last-jump, $e^{q(y) t} P_t(x, y)$ is an integral of $e^{q(y) s} k(s)$, so $k(s) = D(s)$ for almost every $s$. We must prove it for every $s$. By @eq:ctq-continuity, $P_{s+h}(x, z) \ge P_h(x, x) P_s(x, z) \ge e^{-q(x) h} P_s(x, z)$ for all $z$ at once, so
-$$ e^{-q(x) h} k(s) \le k(s + h) \quad (s, h \ge 0) . $$
-Let $h \to 0$ through values with $k(s + h) = D(s + h)$. This gives $k(s) \le D(s)$. For $s > 0$ use the inequality from $s - h$ to $s$ in the same way, which gives $D(s) \le k(s)$. For $s = 0$ both sides are $q(x, y)$ if $x \ne y$, and $0$ if $x = y$. So $k = D$, which is @eq:ctq-forward.
+Step 2. By @thm:ctq-backward and Step 2 of its proof, $P_t(x, y)$ has a continuous derivative in $t$. So $D(t) = \frac{d}{dt} P_t(x, y) + q(y) P_t(x, y)$ is continuous. By @eq:ctq-last-jump, $e^{q(y) t} P_t(x, y)$ is an integral of $e^{q(y) s} k(s)$, so $k(s) = D(s)$ for almost every $s$. We must prove it for every $s$. By @eq:ctq-continuity, $P_{s+h}(x, z) \ge P_h(x, x) P_s(x, z) \ge e^{-q(x) h} P_s(x, z)$ for all $z$. So $e^{-q(x) h} k(s) \le k(s + h)$ for all $s, h \ge 0$. Let $h \to 0$ through values with $k(s + h) = D(s + h)$. This gives $k(s) \le D(s)$. For $s > 0$ use the inequality from $s - h$ to $s$ in the same way, which gives $D(s) \le k(s)$. For $s = 0$ both sides are $q(x, y)$ if $x \ne y$, and $0$ if $x = y$. So $k = D$, which is @eq:ctq-forward.
 
 Step 3. Let $u$ be a nonnegative solution. As in the proof of @thm:ctq-backward, now with the factor $e^{q(y) t}$, $u$ satisfies @eq:ctq-last-jump with $\ge$ in place of $=$. The probabilities $p^n$ from that proof satisfy $p^0 = 0$ and, by Step 1, @eq:ctq-last-jump with $p^{n+1}$ on the left and $p^n$ in $k$. So $p^n \le u$ for all $n$ by induction, and $P_t \le u_t$.
 :::
 
-This is Theorem 2.8.6 of Norris [@norris1997, Theorem 2.8.6].
+See also [@norris1997, Theorem 2.8.6].
 
 ::: proposition prop:ctq-uniqueness (Uniqueness without explosion)
 Let $Q$ be non-explosive. Then $(P_t)$ is the only solution of the backward equation, and the only solution of the forward equation, among the families of nonnegative matrices with all row sums at most $1$.
@@ -87,7 +85,7 @@ $$ \frac{d}{dt} u_t = -\theta u_t + \theta \sum_{n=1}^{\infty} e^{-\theta t} \fr
 Bounded rates exclude explosion by @prop:ctq-nonexplosion. So $u_t = P_t$ by @prop:ctq-uniqueness.
 :::
 
-The chain in discrete time with the matrix $K$ is the **uniformized chain**. If $(Z_n)$ is such a chain and $N$ an independent Poisson process of rate $\theta$, then @eq:ctq-uniformization says that $Z_{N_t}$ has the law of $X_t$. The formula also computes. The terms are nonnegative, so nothing cancels. If we stop the sum after $n$ terms, the error in each row is at most the probability of $n$ or more rings.
+The chain in discrete time with the matrix $K$ is the **uniformized chain**. If $N$ is an independent Poisson process of rate $\theta$, then this chain after $N_t$ steps has the law of $X_t$. The formula is also good for computing: the terms are nonnegative, so nothing cancels. If we stop the sum after $n$ terms, the error in each row is at most the probability of $n$ or more rings.
 
 ::: example ex:ctq-transient (The first hour of the help desk)
 The help desk opens with no caller. In minutes the rates are $\lambda = \frac23$ and $\mu = \frac13$, and $\theta = \lambda + 3 \mu = \frac53$. With $300$ as the largest state, @eq:ctq-uniformization gives the probability that all three agents are busy after $t$ minutes:
@@ -102,5 +100,4 @@ After an hour the value is near a limit, which Section 6.7 finds to be $\frac49$
 ::: check chk:ctq-kolmogorov
 1. Write the backward and the forward equation for the Yule process, for the entry $(1, n)$.
 2. Sum the forward equation over $y$ and exchange the sums without a proof. What does this give for the row sums of $P_t$, and for which chains is it false?
-3. What does @eq:ctq-uniformization say if $q(x) = \theta$ for all $x$?
 :::

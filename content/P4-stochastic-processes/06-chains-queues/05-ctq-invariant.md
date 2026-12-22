@@ -2,7 +2,7 @@
 title: Recurrence and invariant laws
 ---
 
-The questions of Chapter 2 return: does the chain come back to a state, and does it have a stationary law? The jump chain answers the first question. The second one depends on the clocks as well. In this section $Q$ is irreducible, which means that $\Pi$ is irreducible. If $S$ has at least two states, then $q(x) > 0$ for all $x$. We assume this, since a chain on one state never moves.
+The jump chain decides whether the chain comes back to a state. A stationary law depends on the clocks as well. In this section $Q$ is irreducible, which means that $\Pi$ is irreducible. If $S$ has at least two states, then $q(x) > 0$ for all $x$. We assume this, since a chain on one state never moves.
 
 ## Recurrence {#sec:ctq-recurrence}
 
@@ -20,7 +20,7 @@ Let $x$ be recurrent for the jump chain. By @prop:ctq-nonexplosion the chain fro
 
 ## Mean return times {#sec:ctq-return}
 
-Let $H_x = \inf \{t \ge J_1 : X_t = x\}$ be the time of the first return to $x$, with $H_x = \infty$ if there is none, and let $m_x = \mathbb{E}_x[H_x]$. A recurrent state is positive recurrent if $m_x < \infty$, and null recurrent if $m_x = \infty$. This matches Chapter 2, but $m_x$ now contains the holding times.
+Let $H_x = \inf \{t \ge J_1 : X_t = x\}$ be the time of the first return to $x$, with $H_x = \infty$ if there is none, and let $m_x = \mathbb{E}_x[H_x]$. A recurrent state is positive recurrent if $m_x < \infty$, and null recurrent if $m_x = \infty$. Here $m_x$ contains the holding times.
 
 An equation $\pi Q = 0$ for a law $\pi$ means that for each $y$ the flow into $y$ equals the flow out:
 $$ \sum_{x \ne y} \pi(x) q(x, y) = \pi(y) q(y) . $$ {#eq:ctq-balance}
@@ -46,23 +46,19 @@ where $\lambda_x(y)$ is the mean time that the chain from $x$ spends in $y$ befo
 
 (3 implies 2, and uniqueness.) Let $\pi$ be a law with $\pi Q = 0$, and let $\nu(y) = \pi(y) q(y)$, so $\nu \Pi = \nu$. If $\nu(x) > 0$ and $\Pi(x, y) > 0$, then $\nu(y) > 0$. So $\nu > 0$ everywhere, since $\Pi$ is irreducible. Fix $x$, and let $\tau$ be the first return time of the jump chain to $x$. We claim that for each $n \ge 1$ and $y \ne x$,
 $$ \nu(y) \ge \nu(x) \sum_{k=1}^{n} \mathbb{P}_x(Y_k = y, k < \tau) . $$
-For $n = 1$ this is $\nu(y) \ge \nu(x) \Pi(x, y)$. If it holds for $n$, insert it in $\nu(y) = \nu(x) \Pi(x, y) + \sum_{z \ne x} \nu(z) \Pi(z, y)$, and the claim for $n + 1$ follows by the Markov property. So $\nu \ge \nu(x) \mu_x$, and
-$$ \mathbb{E}_x[\min(H_x, \zeta)] = \sum_y \frac{\mu_x(y)}{q(y)} \le \frac{1}{\nu(x)} \sum_y \pi(y) = \frac{1}{\pi(x) q(x)} < \infty . $$
-So $\min(H_x, \zeta) < \infty$ almost surely. Here we use that $Q$ is non-explosive: $\zeta = \infty$, so $H_x < \infty$ almost surely, and $m_x < \infty$. Hence $x$ is positive recurrent. The jump chain is recurrent, so $\nu = \nu(x) \mu_x$ by @thm:cmc-invariant-measure. Then $\pi$ is a multiple of $\lambda_x$, and as a law it is $\lambda_x / m_x$. This proves uniqueness and @eq:ctq-kac. It is clear that 2 implies 1.
+For $n = 1$ this is $\nu(y) \ge \nu(x) \Pi(x, y)$. If it holds for $n$, insert it in $\nu(y) = \nu(x) \Pi(x, y) + \sum_{z \ne x} \nu(z) \Pi(z, y)$, and the claim for $n + 1$ follows by the Markov property. So $\nu \ge \nu(x) \mu_x$. Divide by $q(y)$ and sum over $y$: $\mathbb{E}_x[\min(H_x, \zeta)] \le \frac{1}{\nu(x)} \sum_y \pi(y) = \frac{1}{\pi(x) q(x)} < \infty$. So $\min(H_x, \zeta) < \infty$ almost surely. Here we use that $Q$ is non-explosive: $\zeta = \infty$, so $H_x < \infty$ almost surely, and $m_x < \infty$. Hence $x$ is positive recurrent. The jump chain is recurrent, so $\nu = \nu(x) \mu_x$ by @thm:cmc-invariant-measure. Then $\pi$ is a multiple of $\lambda_x$, and as a law it is $\lambda_x / m_x$. This proves uniqueness and @eq:ctq-kac. It is clear that 2 implies 1.
 
 ($\pi P_t = \pi$.) Fix $x$ and write $H = H_x$. The event $\{s < H\}$ lies in $\mathcal{F}_s$, so by @lem:ctq-markov
 $$ (\lambda_x P_t)(y) = \int_0^\infty \mathbb{P}_x(s < H, X_{s+t} = y) \, ds = \mathbb{E}_x \int_t^{H + t} \mathbf{1}\{X_s = y\} \, ds . $$
 Compare this with the integral from $0$ to $H$, which has the mean $\lambda_x(y)$. We lose the part from $0$ to $t$ and gain the part from $H$ to $H + t$. After $H$ the chain starts again from $x$, so both parts have the same finite mean. So $\lambda_x P_t = \lambda_x$.
 :::
 
-A law $\pi$ with $\pi P_t = \pi$ for all $t$ is a [[stationary-distribution|stationary law]]: a chain with $X_0 \sim \pi$ has the law $\pi$ at each time. For the help desk with $\pi(0) = \frac19$, which Section 6.7 finds, @eq:ctq-kac gives $m_0 = 9 / \lambda = 13.5$ minutes. So the desk becomes empty every $13.5$ minutes on average, and it then stays empty for $1.5$ minutes.
+A law $\pi$ with $\pi P_t = \pi$ for all $t$ is a [[stationary-distribution|stationary law]]: a chain with $X_0 \sim \pi$ has the law $\pi$ at each time. For the help desk with $\pi(0) = \frac19$, which Section 6.7 finds, @eq:ctq-kac gives $m_0 = 9 / \lambda = 13.5$ minutes. So the desk becomes empty every $13.5$ minutes on average.
 
-The proof uses non-explosion in one place only, for the step from 3 to 2. It is needed there.
+The proof uses non-explosion only for the step from 3 to 2. There it is needed.
 
 ::: example ex:ctq-false-law (A law with πQ = 0 for a chain that explodes)
-Let $S = \{0, 1, 2, \ldots\}$ with the birth rates $\lambda_k = 2 \cdot 4^k$ for $k \ge 0$ and the death rates $\mu_k = 4^k$ for $k \ge 1$. The law $\pi(k) = 2^{-(k+1)}$ satisfies
-$$ \pi(k) \lambda_k = 2^{-(k+1)} \cdot 2 \cdot 4^k = 2^{k} = 2^{-(k+2)} \cdot 4^{k+1} = \pi(k+1) \mu_{k+1} . $$
-So $\pi Q = 0$ (P3, @prop:mkv-birth-death-stationary). But the jump chain goes up with the probability $\frac23$ from each $k \ge 1$. It lies above a random walk with the mean step $\frac13$, so by the strong law $Y_n \ge n/4$ for all large $n$. Hence it is transient, and $R \le \sum_n 1/q(Y_n) < \infty$ since $q(k) \ge 4^k$. The chain explodes almost surely, and no state is recurrent.
+Let $S = \{0, 1, 2, \ldots\}$ with the birth rates $\lambda_k = 2 \cdot 4^k$ for $k \ge 0$ and the death rates $\mu_k = 4^k$ for $k \ge 1$. The law $\pi(k) = 2^{-(k+1)}$ satisfies $\pi(k) \lambda_k = 2^k = \pi(k+1) \mu_{k+1}$. So $\pi Q = 0$ (P3, @prop:mkv-birth-death-stationary). But the jump chain goes up with the probability $\frac23$ from each $k \ge 1$. It lies above a random walk with the mean step $\frac13$, so by the strong law $Y_n \ge n/4$ for all large $n$. Hence it is transient, and $R \le \sum_n 1/q(Y_n) < \infty$ since $q(k) \ge 4^k$. The chain explodes almost surely, and no state is recurrent.
 
 The law $\pi$ is not stationary. The sum of $\pi P_t$ is $\mathbb{P}_\pi(\zeta > t)$, which tends to $0$ as $t \to \infty$.
 :::
@@ -73,6 +69,5 @@ A normalized solution of $\pi Q = 0$ proves nothing about the long run until exp
 
 ::: check chk:ctq-invariant
 1. A chain on two states has the rates $q(1, 2) = 1$ and $q(2, 1) = 3$. Find $\pi$, $m_1$ and the stationary law of the jump chain.
-2. All rates $q(x)$ are equal to $1$. Compare the laws $\pi$ of $X$ and of the jump chain.
-3. In @ex:ctq-false-law, where does the proof that 3 implies 2 fail?
+2. In @ex:ctq-false-law, where does the proof that 3 implies 2 fail?
 :::

@@ -2,7 +2,7 @@
 title: Explosion
 ---
 
-The mean of the holding time in $x$ is $1 / q(x)$. So the sum of these means along the jump chain is the natural guess for the size of $\zeta$. We set $1/0 = \infty$.
+The mean of the holding time in $x$ is $1 / q(x)$. We compare $\zeta$ with the sum of these means along the jump chain, and set $1/0 = \infty$.
 
 ::: theorem thm:ctq-explosion (Explosion and the jump chain)
 Let $R = \sum_{n=0}^{\infty} 1 / q(Y_n)$. For each initial law, the events $\{\zeta < \infty\}$ and $\{R < \infty\}$ differ by a null set. So the chain explodes with positive probability exactly when $R < \infty$ with positive probability.
@@ -32,20 +32,20 @@ In the first case each term of $R$ is at least $1 / \sup_y q(y) > 0$, so $R = \i
 The number of callers at the help desk has rates of at most $\lambda + 3 \mu$, so it cannot explode.
 
 ::: example ex:ctq-births (Births of rate n and of rate n squared)
-For the Yule process from $1$ we have $R = \sum_n 1/n = \infty$, so it does not explode. The rates grow without bound, and yet each path has finitely many births in each bounded time. For the birth rates $n^2$ we have $R = \sum_n 1/n^2 = \pi^2 / 6$. This chain explodes almost surely, and $\mathbb{E}_1[\zeta] = \pi^2/6 \approx 1.645$. In a run of $4000$ paths up to the state $1000$, from seed $1$, the mean of the last jump time was $1.623$, and the fraction $0.737$ of the paths ended before the time $2$. The exact probability $\mathbb{P}_1(\zeta \le 2)$ is $0.7300$ (@exr:ctq-explosion-law).
+For the Yule process from $1$ we have $R = \sum_n 1/n = \infty$, so it does not explode. For the birth rates $n^2$ we have $R = \sum_n 1/n^2 = \pi^2 / 6$. This chain explodes almost surely (@fig:ctq-explosion), and $\mathbb{E}_1[\zeta] = \pi^2/6 \approx 1.645$. In a run of $4000$ paths up to the state $1000$, from seed $1$, the mean of the last jump time was $1.623$, and the fraction $0.737$ of the paths ended before the time $2$.
 :::
 
 ::: figure fig:ctq-explosion {fig=p4-ctq-explosion width=1.0}
 Eight simulated paths of the pure birth chain with the rates $n^2$ from $1$, from numpy seed $5$, on a log scale. Each path goes to infinity at its own explosion time, marked by a dotted line. Six of the eight paths explode before the time $2$, which the grey line marks.
 :::
 
-The two chains differ in size at a fixed time as well. The number $N_t$ in the Yule process from $1$ has a geometric law with the mean $e^t$ (@exr:ctq-yule-geometric). Its paths grow like $e^t$ with a random factor.
+The number $N_t$ in the Yule process from $1$ has a geometric law with the mean $e^t$ (@exr:ctq-yule-geometric). Its paths grow like $e^t$ with a random factor.
 
 ::: proposition prop:ctq-yule (Growth of the Yule process)
 Let $N$ be the Yule process of rate $1$ from $1$. Then $e^{-t} N_t \to W$ almost surely as $t \to \infty$, where $W \sim \operatorname{Exp}(1)$.
 :::
 
-The proof is @exr:ctq-yule-limit. It uses that $e^{-t} N_t$ is a nonnegative martingale. The random factor $W$ is decided by the first few births. After that the many individuals average out the randomness, and @fig:ctq-yule shows curves that run in parallel.
+The proof is @exr:ctq-yule-limit. The first few births decide the random factor $W$. After that the many individuals average out the randomness (@fig:ctq-yule).
 
 ::: figure fig:ctq-yule {fig=p4-ctq-yule width=1.0 panels=2}
 Six simulated Yule paths from $1$, from numpy seed $2$. (a) The number $N_t$ on a log scale, with the mean $e^t$ dashed. (b) The ratio $e^{-t} N_t$ for the same paths, which settles at a random limit.
@@ -53,7 +53,7 @@ Six simulated Yule paths from $1$, from numpy seed $2$. (a) The number $N_t$ on 
 
 A test function decides non-explosion when the jump chain is hard to follow. Suppose that $V \ge 0$ takes values below each bound on finitely many states only, and that
 $$ \sum_{y} q(x, y) V(y) \le c \, V(x) \quad \text{for all } x \in S , $$ {#eq:ctq-drift-condition}
-with a constant $c > 0$. So $V(X_t)$ grows on average at most like $e^{ct}$. Then the chain does not explode (@exr:ctq-explosion-drift). This is the continuous version of the drift conditions of Chapter 3.
+with a constant $c > 0$. Then the chain does not explode (@exr:ctq-explosion-drift). This is the continuous version of the drift conditions of Chapter 3.
 
 ::: check chk:ctq-explosion
 1. Does the pure birth chain with $b_n = n^{3/2}$ explode? And with $b_n = 5n + 7$?

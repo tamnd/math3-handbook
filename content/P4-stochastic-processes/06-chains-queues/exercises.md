@@ -22,7 +22,7 @@ Let $N$ be the Yule process of rate $1$ from $1$. Show with the forward equation
 :::
 
 ::: exercise exr:ctq-nonexplosion {level=2}
-@prop:ctq-nonexplosion follows from @thm:ctq-explosion. This exercise gives a direct proof and some limits of the conditions.
+Prove @prop:ctq-nonexplosion directly, and test its limits.
 
 1. Let $q(y) \le M$ for all $y$. Show $\zeta = \infty$ almost surely with the strong law for the clocks $E_n = q(Y_{n-1}) S_n$ only.
 2. Let $x$ be recurrent for the jump chain. Show $\zeta = \infty$ in the same way.
@@ -34,11 +34,10 @@ Let $S = \{1, 2\}$ with $q(1, 2) = 2$ and $q(2, 1) = 1$.
 
 1. Compute $K = I + Q/3$ and its powers, and find $P_t$ from @eq:ctq-uniformization.
 2. Find $P_t$ from the backward equation, and compare.
-3. For a general $Q$ with rates at most $\theta$, show that the matrix with the first $n$ terms of @eq:ctq-uniformization is entrywise a lower bound of $P_t$, and that the row sums of the error are $\mathbb{P}(\operatorname{Poisson}(\theta t) \ge n)$.
 :::
 
 ::: exercise exr:ctq-mmc-loss {level=2}
-A desk with $c$ agents has no line: a caller who finds all agents busy goes away. Calls arrive at the rate $\lambda$, and each service has the rate $\mu$. Let $a = \lambda/\mu$.
+A desk with $c$ agents has no line: a caller who finds all agents busy goes away. Calls arrive as a Poisson process of rate $\lambda$, and each service has the rate $\mu$. Let $a = \lambda/\mu$.
 
 1. Find the stationary law of the number of busy agents, for each $a > 0$.
 2. Show that the fraction of callers who are lost tends to the number $B_c$ of @prop:ctq-erlang-c.
@@ -46,18 +45,18 @@ A desk with $c$ agents has no line: a caller who finds all agents busy goes away
 :::
 
 ::: exercise exr:ctq-erlang-c {level=2}
-Two agents each get their own calls at the rate $\lambda$ and serve at the rate $\mu$, with $\rho = \lambda/\mu < 1$. They think about a common line.
+Two agents each get their own calls at the rate $\lambda$ and serve at the rate $\mu$, with $\rho = \lambda/\mu < 1$. They consider a common line.
 
 1. Check that $C(1, \rho) = \rho$, and find $C(2, 2\rho)$.
 2. Show that with a common line a caller waits with a smaller probability, and that the mean wait is less than half of the mean wait with separate lines.
 :::
 
 ::: exercise exr:ctq-series {level=2}
-Customers arrive at the rate $\lambda$ at a station with $c_1$ servers of the rate $\mu_1$. After the service they go to a second station with $c_2$ servers of the rate $\mu_2$, and then they leave. Let $\lambda < c_i \mu_i$ for $i = 1, 2$. Let the first queue be stationary, and let the second start with its stationary law, independently of the first. Show with Burke's theorem, and without @prop:ctq-jackson, that the two numbers of customers at a fixed time $t$ are independent. Are the two processes independent?
+Customers arrive as a Poisson process of rate $\lambda$ at a station with $c_1$ servers of the rate $\mu_1$. Then they go to a second station with $c_2$ servers of the rate $\mu_2$. Let $\lambda < c_i \mu_i$ for $i = 1, 2$. Let the first queue be stationary, and let the second start with its stationary law, independently of the first. Show with Burke's theorem, and without @prop:ctq-jackson, that the two numbers of customers at a fixed time $t$ are independent. Are the two processes independent?
 :::
 
 ::: exercise exr:ctq-explosion-drift {level=3}
-Let $V \ge 0$ satisfy @eq:ctq-drift-condition with $c > 0$, and let $\{V \le M\}$ be finite for each $M$. We complete the proof of non-explosion.
+Let $V \ge 0$ satisfy @eq:ctq-drift-condition with $c > 0$, and let $\{V \le M\}$ be finite for each $M$.
 
 1. Show that $M_n = V(Y_n) \prod_{k=0}^{n-1} \frac{q(Y_k)}{q(Y_k) + c}$ is a nonnegative supermartingale for the jump chain from $x$.
 2. Let $R = \sum_k 1/q(Y_k) < \infty$. Show that the products in $M_n$ stay above a positive number, and that $V(Y_n)$ is bounded along almost every such path.
@@ -65,12 +64,11 @@ Let $V \ge 0$ satisfy @eq:ctq-drift-condition with $c > 0$, and let $\{V \le M\}
 4. Show that a birth and death chain with birth rates $\lambda_k \le c (k + 1)$ does not explode, whatever the death rates are.
 :::
 
-::: exercise exr:ctq-explosion-law {level=3}
-Let $\zeta = \sum_{n \ge 1} S_n$ with independent $S_n \sim \operatorname{Exp}(n^2)$. This is the explosion time of the pure birth chain with the rates $n^2$ from $1$.
+::: exercise exr:ctq-explosion-law {level=2}
+Let $\zeta$ be the explosion time of the pure birth chain with the rates $n^2$ from $1$.
 
-1. For distinct rates $q_1, \ldots, q_m$ show that $\mathbb{P}(S_1 + \cdots + S_m > t) = \sum_{k=1}^{m} e^{-q_k t} \prod_{j \ne k} \frac{q_j}{q_j - q_k}$.
-2. Show that for $q_k = k^2$ the product is $2 (-1)^{k-1} \frac{(m!)^2}{(m - k)! \, (m + k)!}$.
-3. Conclude that $\mathbb{P}(\zeta > t) = 2 \sum_{k=1}^{\infty} (-1)^{k-1} e^{-k^2 t}$ for $t > 0$, and compute $\mathbb{P}(\zeta \le 2)$.
+1. Find the mean and the variance of $\zeta$.
+2. Show that $\mathbb{E}[e^{-s \zeta}] = \prod_{n \ge 1} (1 + s/n^2)^{-1}$ for $s \ge 0$. Conclude that $\mathbb{P}(\zeta \le t)$ is smaller than each power of $t$ for small $t$.
 :::
 
 ::: exercise exr:ctq-yule-limit {level=3}
@@ -100,7 +98,6 @@ The clocks can change the type of recurrence. Use birth and death chains on $\{0
 ::: exercise exr:ctq-burke {level=3}
 1. An M/M/1 queue starts empty. Show that $\mathbb{P}(D_h \ge 1) \le \lambda \mu h^2$. Conclude that $D$ is not a Poisson process of rate $\lambda$. Which hypothesis of @thm:ctq-burke fails?
 2. In the stationary M/M/1 queue with $\rho < 1$, let $D'$ be the number of departures in $(t, t + h]$. Show that $\mathbb{P}(D' \ge 1 \mid X_t = 0) < \mathbb{P}(D' \ge 1)$ for small $h$.
-3. Customers arrive in a park as a Poisson process of rate $\lambda$, and each stays for an independent time with the law $\operatorname{Exp}(\mu)$. The park is in equilibrium. In the last hour $90$ people left. What does this say about the number of people in the park now?
 :::
 
 ::: exercise exr:ctq-feller {level=4 source=feller1940}
@@ -124,7 +121,6 @@ A help desk gets $100$ calls an hour, and the mean service time is $3$ minutes. 
 
 1. Compute the smallest number of agents with Erlang's formula.
 2. Simulate the desk with this number of agents, and with one agent fewer. Compare the fractions of callers who wait with the formula.
-3. The number of calls grows by the factor $4$. By which factor must the number of agents grow?
 :::
 
 ::: exercise exr:ctq-lean-semigroup {level=2 lean=true}

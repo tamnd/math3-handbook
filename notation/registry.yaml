@@ -290,6 +290,8 @@ symbols:
         meaning: the event resampled at the step t of a run of the resampling algorithm, as C(t)
       - meaning: the number of integer points of x^2 + 4y^2 + 8z^2 = m, Tunnell's first count for even n, as C(m)
         scope: T4/11-congruent-numbers
+      - scope: P4/06-chains-queues
+        meaning: 'Erlang''s probability of waiting, as C(c, a)'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -652,6 +654,8 @@ symbols:
         meaning: "Routh's function, the Lagrangian without the cyclic coordinate; also a rotation in SO(3)"
       - scope: C8/06-rigid-bodies
         meaning: the rotation that takes body components to space components, the position of a rigid body
+      - scope: P4/06-chains-queues
+        meaning: 'the sum of the mean holding times along the jump chain; in Section 6.8 the routing matrix'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -873,6 +877,8 @@ symbols:
         meaning: the share of the smaller body in the total mass; also an element of the dual of a Lie algebra
       - scope: C8/06-rigid-bodies
         meaning: the number mgl/I_3 of Kovalevskaya's top
+      - scope: P4/06-chains-queues
+        meaning: 'the service rate'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -3191,6 +3197,8 @@ symbols:
         scope: P3/04-strong-law
       - meaning: the holding times
         scope: P3/12-markov-processes
+      - scope: P4/06-chains-queues
+        meaning: 'the holding times'
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -4433,6 +4441,8 @@ symbols:
         meaning: the periodic coefficient of a linear equation, as c(t)
       - scope: C8/05-symmetry-noether
         meaning: the fixed value of the momentum of a cyclic coordinate; also the factor of a similarity
+      - scope: P4/06-chains-queues
+        meaning: 'the number of servers'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -4450,6 +4460,8 @@ symbols:
         meaning: the Euler angle between the third axis of the body and the vertical
       - scope: D5/04-bounds
         meaning: the number 1 - 1/q for an alphabet of q letters
+      - scope: P4/06-chains-queues
+        meaning: 'a bound on the rates'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -4459,6 +4471,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: C8/06-rigid-bodies
         meaning: the fixed plane on which the inertia ellipsoid rolls
+      - scope: P4/06-chains-queues
+        meaning: 'the jump matrix'
   # C3 Numerical Linear Algebra, Chapter 3
   - latex: 'W_{.}'
     meaning: Wilkinson's matrix of order n, with 1 on the diagonal and in the last column and -1 below the diagonal, as W_n
@@ -4507,6 +4521,8 @@ symbols:
         meaning: the multipliers lambda_1, ..., lambda_k of the constraint force
       - scope: C8/03-variational-principles
         meaning: the multiplier of an integral constraint
+      - scope: P4/06-chains-queues
+        meaning: 'the arrival rate'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5221,6 +5237,9 @@ symbols:
     meaning: the treatment effect of group i
     concept: treatment-effect
     volume: P2
+    local:
+      - scope: P4/06-chains-queues
+        meaning: 'the outside rate of a station in a network'
   - latex: '\operatorname{SST}'
     meaning: the total sum of squares about the grand mean
     concept: between-group-sum-of-squares
@@ -6846,6 +6865,8 @@ symbols:
         meaning: the vector mX - tP of a system of points, printed bold
       - scope: C8/06-rigid-bodies
         meaning: the complete elliptic integral of the first kind, as K(k)
+      - scope: P4/06-chains-queues
+        meaning: 'the matrix I + Q/\theta'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -7115,6 +7136,8 @@ symbols:
         scope: P3/12-markov-processes
       - scope: D4/12-thresholds
         meaning: the expectation threshold of an up-set F, the largest p at which F is p-small, as q(F)
+      - scope: P4/06-chains-queues
+        meaning: 'the rate of jumps from x to y, and the rate of leaving x, as q(x)'
   - latex: 'd^*'
     meaning: the optimal value of the dual problem, the supremum of q(lambda, nu) over lambda >= 0
     concept: lagrange-dual-problem
@@ -7714,6 +7737,8 @@ symbols:
     local:
       - meaning: the number of renewals by the time t
         scope: P3/04-strong-law
+      - scope: P4/06-chains-queues
+        meaning: 'the Yule process'
   # P3 Probability Theory, Chapter 13
   - latex: '\mathbb{W}'
     meaning: the Wiener measure on the space of continuous paths
@@ -7752,6 +7777,8 @@ symbols:
         scope: P3/04-strong-law
       - meaning: the jump chain
         scope: P3/12-markov-processes
+      - scope: P4/06-chains-queues
+        meaning: 'the jump chain'
   - latex: '\varepsilon_n'
     meaning: independent random signs, each 1 or -1 with the probability \frac12
     volume: P3
@@ -7852,6 +7879,8 @@ symbols:
         meaning: the load of a queue, the mean number of arrivals in one step
       - scope: G6/02-branched-coverings
         meaning: the monodromy representation of a branched covering, from pi_1 of the base minus the branch points to S_n
+      - scope: P4/06-chains-queues
+        meaning: 'the load a/c of a server'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -8724,6 +8753,9 @@ symbols:
   - latex: 'a'
     meaning: the probability of a step from dry to wet
     volume: P4
+    local:
+      - scope: P4/06-chains-queues
+        meaning: 'the offered load \lambda/\mu'
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -8748,6 +8780,15 @@ symbols:
     volume: P4
   - latex: 'g'
     meaning: the function whose stationary mean a drift condition bounds
+    volume: P4
+  # P4 Stochastic Processes, Chapter 6, symbol tables
+  - latex: '\zeta'
+    meaning: the explosion time
+    concept: explosion-time
+    volume: P4
+  - latex: '\partial'
+    meaning: the point outside S where the minimal chain is after \zeta
+    concept: minimal-chain
     volume: P4
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'

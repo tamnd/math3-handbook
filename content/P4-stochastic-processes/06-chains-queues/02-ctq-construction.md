@@ -4,11 +4,11 @@ title: Chains from jumps and clocks
 
 Let $S$ be a countable set and $Q$ a [[q-matrix|Q-matrix]] on $S$ (P3, @def:mkv-q-matrix). So $q(x, y) \ge 0$ is the rate of jumps from $x$ to $y \ne x$, and $q(x) = -q(x, x) = \sum_{y \ne x} q(x, y)$ is finite. We allow $\sup_x q(x) = \infty$. The jump chain $(Y_n)$ has the matrix $\Pi$, and given the jump chain the holding times $S_1, S_2, \ldots$ are independent with $S_n \sim \operatorname{Exp}(q(Y_{n-1}))$ (P3, @def:mkv-jump-chain). The jump times are $J_0 = 0$ and $J_n = S_1 + \cdots + S_n$.
 
-A state $x$ with $q(x) = 0$ is absorbing. There the holding time is $\infty$, so the chain stays for ever. The jump chain then repeats $x$, but these steps come after the time $\infty$ and are never seen.
+A state $x$ with $q(x) = 0$ is absorbing. There the holding time is $\infty$. The jump chain then repeats $x$, but these steps are never seen.
 
 ## The explosion time {#sec:ctq-explosion-time}
 
-On a finite set $J_n \to \infty$. On an infinite set the rates may grow so fast along the path that the holding times have a finite sum.
+On a finite set $J_n \to \infty$. On an infinite set the holding times can have a finite sum.
 
 ::: definition def:ctq-explosion-time (Explosion time)
 The **explosion time** of the chain is
@@ -16,7 +16,7 @@ $$ \zeta = \lim_{n \to \infty} J_n = \sum_{n=1}^{\infty} S_n \in (0, \infty] . $
 The path explodes if $\zeta < \infty$. The Q-matrix $Q$ is explosive if $\mathbb{P}_x(\zeta < \infty) > 0$ for some $x \in S$, and non-explosive otherwise.
 :::
 
-Before $\zeta$ the path is fixed by the jumps. At $\zeta$ infinitely many jumps have happened, and the rates do not say where the chain should go. We take the simplest choice and stop the chain.
+At $\zeta$ infinitely many jumps have happened, and the rates do not say where the chain should go. We stop it there (@fig:ctq-construction).
 
 ::: definition def:ctq-minimal-chain (Minimal chain)
 Let $\partial$ be a point outside $S$. The **minimal chain** with the Q-matrix $Q$ is the process
@@ -32,7 +32,7 @@ All row sums are $1$ for all $t$ exactly when $Q$ is non-explosive. The word "mi
 A path of the minimal chain. The jump chain $Y_0, Y_1, \ldots$ gives the heights of the steps, and the holding times $S_1, S_2, \ldots$ give their lengths. The filled dots belong to the path, since the path is continuous from the right.
 :::
 
-The definition is an algorithm. P3, @alg:mkv-gillespie runs a chain with a finite matrix. For a countable set we give the rates by a rule, a function that lists the jumps out of a state. The function `visit` can end the run, for example at a high level. This matters for explosive chains, for which the loop would never reach the horizon.
+The definition is an algorithm. P3, @alg:mkv-gillespie runs a chain with a finite matrix. For a countable set a function lists the jumps out of a state. The function `visit` can end the run, for example at a high level. An explosive chain needs this, since the loop would never reach the horizon.
 
 ::: algorithm alg:ctq-gillespie (Run a chain on a countable set)
 ```go file=examples/P4/queues/queues.go region=gillespie
@@ -86,7 +86,7 @@ The first term lies in $[-(1 - P_h(x, x)), 0]$ and the second in $[0, 1 - P_h(x,
 So for each pair $x, y$ the function $t \mapsto P_t(x, y)$ is continuous, and $P_t(x, x) > 0$ for all $t$. We also need a restart at random times. Let $H$ be a jump time $J_N$, where $N$ is a [[stopping-time|stopping time]] of the sequence of the pairs $(Y_n, S_n)$. These pairs form a Markov chain in discrete time. By the [[strong-markov-property|strong Markov property]] in discrete time (P3, @thm:mkv-strong-markov), on $\{H < \infty\}$ the process after $H$ is a minimal chain from $X_H$, independent of the past up to $H$.
 
 ::: example ex:ctq-first-rates (Two chains to keep in mind)
-A pure birth chain on $\{1, 2, 3, \ldots\}$ jumps only from $n$ to $n + 1$, with the rate $b_n > 0$. For $b_n = n$ it is the **Yule process** of rate $1$, written $(N_t)$: each of $n$ individuals splits in two at the rate $1$, independently of the others. For $b_n = n^2$, one can think of a population in which each pair of individuals, and each individual, adds to the rate. In both cases $Y_n = Y_0 + n$, and all the randomness is in the clocks.
+A pure birth chain on $\{1, 2, 3, \ldots\}$ jumps only from $n$ to $n + 1$, with the rate $b_n > 0$. For $b_n = n$ it is the **Yule process** of rate $1$, written $(N_t)$: each of $n$ individuals splits in two at the rate $1$, independently of the others. The second chain has $b_n = n^2$. In both cases $Y_n = Y_0 + n$, and all the randomness is in the clocks.
 :::
 
 ::: check chk:ctq-construction

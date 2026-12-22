@@ -4,7 +4,7 @@ title: Many servers
 
 Customers arrive as a Poisson process of rate $\lambda$, and $c$ servers work in parallel. The service times are independent with the law $\operatorname{Exp}(\mu)$. Customers wait in one line and are served in the order of arrival. The number $X_t$ of customers in the system is the **M/M/c queue**. As for one server in P3, the memoryless property makes it a [[birth-death-chain|birth and death chain]] on $\{0, 1, 2, \ldots\}$ with the rates
 $$ \lambda_k = \lambda \ (k \ge 0), \qquad \mu_k = \mu \min(k, c) \ (k \ge 1) . $$ {#eq:ctq-mmc-rates}
-If there are always enough servers, then $\mu_k = k \mu$ for all $k$, and we write $c = \infty$. The number $a = \lambda / \mu$ is the offered load, the mean number of customers who arrive during one service time. For $c < \infty$ the load of a server is $\rho = a / c$.
+With $c = \infty$ there is a server for each customer, and $\mu_k = k \mu$ for all $k$. The number $a = \lambda / \mu$ is the offered load, the mean number of customers who arrive during one service time. For $c < \infty$ the load of a server is $\rho = a / c$.
 
 ## Stationary laws {#sec:ctq-mmc-law}
 
@@ -23,7 +23,7 @@ After $n$ jumps the state is at most $Y_0 + n$, so $q(Y_n) \le \lambda + \mu (Y_
 For $k \le c$ the product is $a^k / k!$. For $c < \infty$ each further factor is $\lambda / (c \mu) = \rho$, so the sum from $k = c$ on is $\frac{a^c}{c!} \sum_{i \ge 0} \rho^i$. It is finite exactly when $\rho < 1$, and then it is $\frac{a^c}{c! (1 - \rho)}$. For $c = \infty$ the sum of all $a^k/k!$ is $e^a$, so $\pi(k) = e^{-a} a^k / k!$.
 :::
 
-For the help desk $a = 2$, $c = 3$ and $\rho = \frac23$. So $1/\pi(0) = 1 + 2 + 2 + \frac{8}{6} \cdot 3 = 9$, and $\pi = \frac19 (1, 2, 2, \frac43, \frac89, \ldots)$. For $c = 1$ the proposition gives the geometric law of P3, @thm:mkv-mm1.
+For the help desk $a = 2$, $c = 3$ and $\rho = \frac23$. So $1/\pi(0) = 1 + 2 + 2 + \frac{8}{6} \cdot 3 = 9$, and $\pi = \frac19 (1, 2, 2, \frac43, \frac89, \ldots)$ (@fig:ctq-mmc). For $c = 1$ the proposition gives the geometric law of P3, @thm:mkv-mm1.
 
 ::: figure fig:ctq-mmc {fig=p4-ctq-mmc width=1.0 panels=3}
 The stationary law of the M/M/3 queue for three loads: (a) $\rho = 0.5$, (b) $\rho = \frac23$, the help desk, (c) $\rho = 0.9$. The darker bars are the states in which all three servers are busy, with their total probability.
@@ -31,7 +31,7 @@ The stationary law of the M/M/3 queue for three loads: (a) $\rho = 0.5$, (b) $\r
 
 ## The probability of waiting {#sec:ctq-erlang}
 
-A customer waits if all $c$ servers are busy at the arrival.
+A customer waits if all $c$ servers are busy at the arrival (@fig:ctq-erlang).
 
 ::: proposition prop:ctq-erlang-c (Erlang's formula for waiting)
 Let $c < \infty$ and $\rho = a / c < 1$. Let
@@ -56,7 +56,7 @@ $$ \frac{1}{C(c, a)} = 1 + (1 - \rho) \frac{G_{c-1}}{a^c / c!} = 1 + (1 - \rho) 
 which is the claim.
 :::
 
-The recursion for $B_k$ uses only sums, products and quotients of positive numbers, and $B_k$ stays in $(0, 1]$. The powers $a^c$ and the factorials of @eq:ctq-erlang-c would overflow for a few hundred servers.
+In the recursion $B_k$ stays in $(0, 1]$. The powers and factorials of @eq:ctq-erlang-c would overflow for a few hundred servers.
 
 ::: algorithm alg:ctq-erlang (Erlang's formula and the number of agents)
 ```go file=examples/P4/queues/queues.go region=erlang
@@ -81,7 +81,7 @@ func Agents(a, p float64) int {
 ```
 :::
 
-For the help desk $B_1 = \frac23$, $B_2 = \frac25$ and $B_3 = \frac{4}{19}$, and so $C(3, 2) = \frac{4/19}{9/19} = \frac49$. This is the value near $0.444$ that the simulation of Section 6.1 found. The theory also gives the waiting times. The mean wait is $\frac49 / (1 - \frac23) = \frac43$ minutes, and the long simulation gave $1.330$. The probability to wait for more than $5$ minutes is $\frac49 e^{-5/3} \approx 0.0839$, and the simulation gave $0.0834$.
+For the help desk $B_1 = \frac23$, $B_2 = \frac25$ and $B_3 = \frac{4}{19}$, and so $C(3, 2) = \frac{4/19}{9/19} = \frac49$. The simulation of Section 6.1 gave $0.4441$. The mean wait is $\frac49 / (1 - \frac23) = \frac43$ minutes, and the long simulation gave $1.330$. The probability to wait for more than $5$ minutes is $\frac49 e^{-5/3} \approx 0.0839$, and the simulation gave $0.0834$.
 
 ::: figure fig:ctq-erlang {fig=p4-ctq-erlang width=1.0}
 The probability of waiting $C(c, a)$ against the number $c$ of agents, for the offered loads $a = 2$, $5$ and $10$. The formula needs $c > a$. The dots marked with rings are the smallest numbers of agents with a probability below $0.2$.
@@ -94,10 +94,9 @@ Large groups of agents are more efficient. The table shows the smallest number o
 | agents $c$ | $4$ | $8$ | $26$ | $111$ | $525$ |
 | load $\rho$ | $0.50$ | $0.63$ | $0.77$ | $0.90$ | $0.95$ |
 
-For $a = 500$ only $25$ agents more than the work requires are enough. The number of busy servers in the M/M/∞ queue has the standard deviation $\sqrt{a} \approx 22$, so this reserve is close to one standard deviation.
+For $a = 500$ a reserve of $25$ agents is enough. This is close to $\sqrt{a} \approx 22$, the standard deviation of the law $\operatorname{Poisson}(a)$.
 
 ::: check chk:ctq-mmc
 1. Compute $C(2, 1)$ from the sum and from the recursion.
 2. The help desk adds a fourth agent. What are the new load, the probability of waiting $C(4, 2)$ and the mean wait?
-3. Why is there no condition on $a$ for infinitely many servers?
 :::

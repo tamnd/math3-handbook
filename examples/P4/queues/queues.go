@@ -81,6 +81,17 @@ func Traffic(alpha []float64, r [][]float64) []float64 {
 	return l
 }
 
+// ProductForm is the stationary probability of the state x of the network with the rates l, mu and c servers.
+func ProductForm(l, mu []float64, c, x []int) float64 {
+	p := 1.0
+	for i := range x {
+		p *= MMC(c[i], l[i]/mu[i], x[i])
+	}
+	return p
+}
+
+// endregion
+
 // MMC is the stationary probability of k customers at a station with c servers and the offered load a < c.
 func MMC(c int, a float64, k int) float64 {
 	sum, term := 0.0, 1.0
@@ -94,17 +105,6 @@ func MMC(c int, a float64, k int) float64 {
 	}
 	return p
 }
-
-// ProductForm is the stationary probability of the state x of the network with the rates l, mu and c servers.
-func ProductForm(l, mu []float64, c, x []int) float64 {
-	p := 1.0
-	for i := range x {
-		p *= MMC(c[i], l[i]/mu[i], x[i])
-	}
-	return p
-}
-
-// endregion
 
 // QueueRates are the rates of the M/M/c queue.
 func QueueRates(lambda, mu float64, c int) Rates[int] {

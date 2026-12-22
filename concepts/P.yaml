@@ -3163,3 +3163,91 @@
     vi: [bất đẳng thức Cheeger đối với xích]
   home: P4/04-mixing-first-look/07-mixt-conductance
   prerequisites: [chain-conductance, spectral-gap-chain, rayleigh-quotient]
+# P4 Stochastic Processes, Chapter 6
+- id: explosion-time
+  term:
+    en: "explosion time"
+    vi: "thời điểm bùng nổ"
+  forms:
+    en: [explosion times]
+    vi: [các thời điểm bùng nổ]
+  home: P4/06-chains-queues/02-ctq-construction
+  prerequisites: [holding-time, jump-chain]
+- id: minimal-chain
+  term:
+    en: "minimal chain"
+    vi: "xích tối tiểu"
+  forms:
+    en: [minimal chains]
+    vi: [các xích tối tiểu]
+  home: P4/06-chains-queues/02-ctq-construction
+  prerequisites: [q-matrix, explosion-time]
+- id: yule-process
+  term:
+    en: "Yule process"
+    vi: "quá trình Yule"
+  forms:
+    en: [Yule processes]
+    vi: [các quá trình Yule]
+  home: P4/06-chains-queues/02-ctq-construction
+  prerequisites: [minimal-chain]
+- id: kolmogorov-backward-equation
+  term:
+    en: "Kolmogorov backward equation"
+    vi: "phương trình lùi Kolmogorov"
+  forms:
+    en: [backward equation, backward equations]
+    vi: [phương trình lùi]
+  home: P4/06-chains-queues/04-ctq-kolmogorov
+  prerequisites: [minimal-chain]
+- id: kolmogorov-forward-equation
+  term:
+    en: "Kolmogorov forward equation"
+    vi: "phương trình tiến Kolmogorov"
+  forms:
+    en: [forward equation, forward equations]
+    vi: [phương trình tiến]
+  home: P4/06-chains-queues/04-ctq-kolmogorov
+  prerequisites: [minimal-chain]
+- id: uniformized-chain
+  term:
+    en: "uniformized chain"
+    vi: "xích đều hóa"
+  forms:
+    en: [uniformized chains]
+    vi: [các xích đều hóa]
+  home: P4/06-chains-queues/04-ctq-kolmogorov
+  prerequisites: [minimal-chain, poisson-process]
+- id: mmc-queue
+  term:
+    en: "M/M/c queue"
+    vi: "hàng đợi M/M/c"
+  forms:
+    en: [M/M/c queues]
+    vi: [các hàng đợi M/M/c]
+  home: P4/06-chains-queues/07-ctq-mmc
+  prerequisites: [mm1-queue, birth-death-chain]
+- id: time-reversed-chain
+  term:
+    en: "time reversal of a chain"
+    vi: "đảo thời gian của xích"
+  forms:
+    en: [time reversal of the chain, time reversals of a chain, reversed chain]
+    vi: [xích đảo thời gian]
+  home: P4/06-chains-queues/08-ctq-networks
+  prerequisites: [minimal-chain, detailed-balance]
+- id: burke-theorem
+  term:
+    en: "Burke's theorem"
+    vi: "định lý Burke"
+  home: P4/06-chains-queues/08-ctq-networks
+  prerequisites: [mmc-queue, time-reversed-chain, poisson-process]
+- id: jackson-network
+  term:
+    en: "Jackson network"
+    vi: "mạng Jackson"
+  forms:
+    en: [Jackson networks]
+    vi: [các mạng Jackson]
+  home: P4/06-chains-queues/08-ctq-networks
+  prerequisites: [mmc-queue]
