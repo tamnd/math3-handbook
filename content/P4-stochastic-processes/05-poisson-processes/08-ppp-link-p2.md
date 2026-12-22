@@ -4,7 +4,7 @@ title: "Link: testing the Poisson law on data"
 
 This section uses the chi-squared test of P2 on the bombs and on the earthquakes. The later chapters do not depend on it.
 
-## Do the counts follow the Poisson law? {#sec:ppp-link-p2 link=P2}
+## Do the counts follow the Poisson law? {#sec:ppp-count-test link=P2}
 
 The [[goodness-of-fit-test|goodness-of-fit test]] of P2 compares observed counts $O_1, \ldots, O_k$ in $k$ cells with expected counts $E_1, \ldots, E_k$ by Pearson's statistic $X^2 = \sum_j (O_j - E_j)^2 / E_j$. When the cell probabilities are given, $X^2$ has approximately the law $\chi^2(k - 1)$ under the model (@prop:hyt-pearson-lr). Each parameter that is estimated from the counts by maximum likelihood takes away one more degree of freedom (@prop:hyt-pearson-df).
 

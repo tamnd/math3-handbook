@@ -319,6 +319,8 @@ symbols:
         scope: D4/06-dependent-random-choice
       - scope: N7/10-compact-spectral-theorem
         meaning: the number N(t) of eigenvalues lambda <= t of a string or a membrane
+      - scope: P4/05-poisson-processes
+        meaning: the count of a point process in A
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -3376,6 +3378,8 @@ symbols:
     local:
       - scope: C4/08-newton-quasi-newton
         meaning: the Newton decrement lambda(x) of f at x, the square root of \nabla f(x)^T \nabla^2 f(x)^{-1} \nabla f(x)
+      - scope: P4/05-poisson-processes
+        meaning: the rate function of a nonhomogeneous Poisson process
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -3461,6 +3465,8 @@ symbols:
         scope: P3/08-large-deviations
       - scope: A8
         meaning: a character of a group G, as \psi(g)
+      - scope: P4/05-poisson-processes
+        meaning: the exponent of a Lévy process
   - latex: 's_p(.)'
     meaning: the sum of the digits of n in base p
     concept: legendre-formula
@@ -4455,6 +4461,8 @@ symbols:
         meaning: the number of incidences between a set P of points and a set L of lines or curves in the plane, as I(P, L)
       - scope: A7/01-prime-spectrum
         meaning: the intersection of the prime ideals in a set Y of points of a spectrum, as I(Y)
+      - scope: P4/05-poisson-processes
+        meaning: the current of shot noise at the time t
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -4732,6 +4740,8 @@ symbols:
         scope: D4/01-first-moment
       - scope: D4/04-random-graphs
         meaning: the maximum density of a subgraph of a graph H, the largest e_K / v_K over its subgraphs K, as m(H)
+      - scope: P4/05-poisson-processes
+        meaning: the integral of a rate function from 0 to t, as m(t)
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -8360,17 +8370,6 @@ symbols:
   - latex: '\hat\Lambda'
     meaning: the intensity measure of a marked Poisson process
     concept: marking-theorem
-    volume: P4
-  - latex: 'I(t)'
-    meaning: the current of shot noise at the time t
-    volume: P4
-  - latex: '\lambda(t)'
-    meaning: the rate function of a nonhomogeneous Poisson process
-    concept: nonhomogeneous-poisson-process
-    volume: P4
-  - latex: 'm(t)'
-    meaning: the integral of a rate function from 0 to t
-    concept: nonhomogeneous-poisson-process
     volume: P4
   - latex: '\nu'
     meaning: the Lévy measure of a Lévy process, and a law of marks

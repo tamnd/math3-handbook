@@ -16,7 +16,7 @@ and it is a random variable with values in $[0, \infty]$. The sets $S_n$ allow i
 
 ## The counts fix the law
 
-In the language of Chapter 1, $N$ is a stochastic process. Its index set is not a set of times but the family $\mathcal{B}(S)$, and its state space is $E = \{0, 1, 2, \ldots\} \cup \{\infty\}$. So its law is a probability on $E^{\mathcal{B}(S)}$. The **Laplace functional** of $N$ is the map
+In the language of Chapter 1, $N$ is a stochastic process. Its index set is not a set of times but the family $\mathcal{B}(S)$, and its state space is $E = \{0, 1, 2, \ldots\} \cup \{\infty\}$. So its law is a probability on $E^{\mathcal{B}(S)}$. The Laplace functional of $N$ is the map
 $$ L_N(f) = \mathbb{E}\Big[\exp\Big(-\int f \, dN\Big)\Big] , \qquad f \colon S \to [0, \infty] \text{ measurable} , $$ {#eq:ppp-laplace-functional}
 with $e^{-\infty} = 0$.
 

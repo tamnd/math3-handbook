@@ -13,14 +13,14 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $N$, $N(A)$ | a point process, and its count in $A$ | @sec:ppp-point-processes |
-| $\kappa$, $X_i$ | the number of points, and the points | @sec:ppp-point-processes |
+| $N$, $N(A)$ | a point process, a random counting measure; the count of a point process in $A$ | @sec:ppp-point-processes |
+| $\kappa$ | the number of points of a point process | @sec:ppp-point-processes |
 | $\Lambda$ | the intensity measure | @sec:ppp-point-processes |
 | $L_N(f)$ | the Laplace functional | @sec:ppp-point-processes |
 | $K$, $M$ | the kernel and the space of the marks | @sec:ppp-campbell |
 | $\hat N$, $\hat\Lambda$ | the marked process and its intensity | @sec:ppp-campbell |
-| $h$, $I(t)$ | the pulse and the current of shot noise | @sec:ppp-campbell |
-| $\lambda(t)$, $m(t)$ | a rate function and its integral | @sec:ppp-nonhomogeneous |
+| $h$, $I(t)$ | the pulse of one electron; the current of shot noise at the time $t$ | @sec:ppp-campbell |
+| $\lambda(t)$, $m(t)$ | the rate function of a nonhomogeneous Poisson process; the integral of a rate function from $0$ to $t$ | @sec:ppp-nonhomogeneous |
 | $\rho$, $\nu$ | the jump law, and the Lévy measure | @sec:ppp-levy |
 | $\psi(u)$ | the exponent of a Lévy process | @sec:ppp-levy |
-| $U_t$, $R$ | the surplus, and the rate of the ruin bound | @sec:ppp-levy |
+| $U_t$, $R$ | the surplus of an insurer at the time $t$; the adjustment coefficient of the ruin probability | @sec:ppp-levy |
