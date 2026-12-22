@@ -3718,6 +3718,8 @@ symbols:
     concept: torsion-subgroup
     volume: A3
     local:
+      - scope: G7/05-tangent-spaces-of-varieties
+        meaning: the Taylor series of a function f in local parameters at a smooth point of a variety, as T(f)
       - scope: D11/08-colouring-tiling
         meaning: the number of domino tilings of the board of m rows and n columns
       - scope: D3/10-graphs-and-matrices
@@ -5396,6 +5398,8 @@ symbols:
     local:
       - meaning: the dual of a normed space X, the space of the bounded linear functionals on X with the operator norm
         scope: N7
+      - scope: G7
+        meaning: the dual variety of an irreducible projective variety X, the closure of the set of its tangent hyperplanes
   # P2 Statistics, Chapter 10
   - latex: 'S_{xx}'
     meaning: the sum of the squared deviations of the x values from their mean
@@ -10675,6 +10679,31 @@ symbols:
   - latex: 'f^{\mathrm{h}}'
     meaning: the homogenization of a polynomial f, a form with one more variable x_0
     concept: homogenization
+    volume: G7
+  # G7 Algebraic Varieties, Chapter 5
+  - latex: 'T_pX'
+    meaning: the Zariski tangent space of a variety X at a point p, the vectors killed by the linear parts of the equations of X
+    concept: zariski-tangent-space
+    volume: G7
+  - latex: 'd_p\varphi'
+    meaning: the differential of a morphism phi at a point p, a linear map of Zariski tangent spaces; for a polynomial f, d_p f is its linear part at p
+    concept: differential-of-morphism
+    volume: G7
+  - latex: '\dim_p X'
+    meaning: the dimension of a variety X at a point p, the largest dimension of a component through p
+    concept: smooth-point-variety
+    volume: G7
+  - latex: '\operatorname{Sing} X'
+    meaning: the singular locus of a variety X, the set of its singular points
+    concept: singular-locus
+    volume: G7
+  - latex: '\mathbb{T}_pX'
+    meaning: the projective tangent space of a projective variety X at p, a linear subspace of the ambient projective space
+    concept: projective-tangent-space
+    volume: G7
+  - latex: '\check{\mathbb{P}}^n'
+    meaning: the dual projective space, whose points are the hyperplanes of projective n-space
+    concept: dual-variety
     volume: G7
   # A7 Commutative Algebra, Chapter 11
   - latex: '\operatorname{edim} .'
