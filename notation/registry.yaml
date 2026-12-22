@@ -860,6 +860,8 @@ symbols:
         meaning: the hyperplane of the vectors whose coordinates have the sum 0
       - scope: N11/04-l2-regularity
         meaning: the sum of the curvatures of the boundary at one of its points
+      - scope: G8/08-cartan-hadamard-theorem
+        meaning: a Hadamard manifold
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -4762,6 +4764,8 @@ symbols:
     concept: heawood-number
     volume: D3
     local:
+      - scope: G8/08-cartan-hadamard-theorem
+        meaning: the sphere at infinity of H, the set of classes of asymptotic rays, as H(\infty)
       - scope: C4/04-lagrange-duality
         meaning: the entropy of a probability vector p, the sum of -p_k log p_k, as H(p)
       - scope: T4
@@ -12044,6 +12048,15 @@ symbols:
   - latex: '\operatorname{Iso}(M)'
     meaning: the isometry group of a Riemannian manifold M
     concept: isometry-group-riemannian
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 8
+  - latex: '\pi_C'
+    meaning: the map of a Hadamard manifold to the nearest point of a closed convex set C
+    concept: hadamard-manifold
+    volume: G8
+  - latex: '\delta_\varphi'
+    meaning: the displacement x -> d(x, phi(x)) of an isometry phi
+    concept: axial-isometry
     volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'

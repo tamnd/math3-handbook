@@ -17,7 +17,7 @@ For 1, $\exp_p$ is defined on $T_pM$, since $M$ is complete. By @eq:chad-expand 
 For 2, a covering of a simply connected space by a connected space is a homeomorphism (@cor:covr-simply-connected-lift). A bijective local diffeomorphism is a diffeomorphism. The point $p$ was arbitrary, so take $p = q$. The geodesics $c \colon [0, 1] \to M$ from $q$ to $r$ are the curves $c(t) = \exp_q(tv)$ with $\exp_q v = r$, and there is exactly one such $v$. By @thm:hori-hopf-rinow a shortest curve from $q$ to $r$ exists, and it is a geodesic. So it is $c$.
 :::
 
-Both hypotheses are needed. The plane without a point has $K = 0$, but $\exp_p$ is not defined everywhere, and the universal cover does not make the metric complete. A sphere is complete, but there $\exp_p$ maps the whole sphere $|v| = \pi$ to one point.
+Both hypotheses are needed. The plane without a point has $K = 0$, but $\exp_p$ is not defined on all of $T_pM$. A sphere is complete, but there $\exp_p$ maps the whole sphere $|v| = \pi$ to one point.
 
 ## Which manifolds have such a metric?
 
@@ -32,8 +32,9 @@ The metric lifts to the universal cover $\tilde{M}$, and the lift is complete (@
 ::: example ex:chad-no-metric (Manifolds without such a metric)
 A metric on a compact manifold is complete. So these manifolds have no metric with $K \le 0$ at all.
 
-- $S^n$ for $n \ge 2$ (@prop:fgrp-sphere) and $\mathbb{C}P^n$ for $n \ge 1$ (@ex:cw-presentations) are simply connected and compact. The group of $\mathbb{R}P^n$, $n \ge 2$, has two elements.
-- $S^1 \times S^2$ has the infinite group $\mathbb{Z}$, but its universal cover is $\mathbb{R} \times S^2$. This space has the homotopy type of $S^2$, so $H_2(\mathbb{R} \times S^2) \cong \mathbb{Z}$ (@thm:exc-spheres). But $H_2(\mathbb{R}^3) = 0$, so the cover is not homeomorphic to $\mathbb{R}^3$.
+$S^n$ for $n \ge 2$ (@prop:fgrp-sphere) and $\mathbb{C}P^n$ for $n \ge 1$ (@ex:cw-presentations) are simply connected and compact. The group of $\mathbb{R}P^n$, $n \ge 2$, has two elements.
+
+$S^1 \times S^2$ has the infinite group $\mathbb{Z}$, but its universal cover is $\mathbb{R} \times S^2$. This space has the homotopy type of $S^2$, so $H_2(\mathbb{R} \times S^2) \cong \mathbb{Z}$ (@thm:exc-spheres). But $H_2(\mathbb{R}^3) = 0$, so the cover is not homeomorphic to $\mathbb{R}^3$.
 :::
 
 ::: example ex:chad-flat-manifolds (Manifolds with such a metric)

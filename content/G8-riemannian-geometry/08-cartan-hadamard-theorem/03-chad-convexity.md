@@ -39,6 +39,8 @@ For 3 take $c_0 = p$ constant. If $d(p, c(0)) \le r$ and $d(p, c(1)) \le r$, the
 In $\mathbb{R}^n$ we have $\operatorname{Hess} f(w, w) = |w|^2$. In $\mathbb{H}^n$ let $\gamma$ be the unit speed geodesic from $p$ to a point at the distance $r$. For $w \perp \gamma'$ the Jacobi field has $|J|$ proportional to $\sinh(rt)$ on $[0, 1]$. So $\operatorname{Hess} f$ has the eigenvalue $1$ in the direction $\gamma'$, and $r \coth r \ge 1$ on its complement. On the unit sphere $\sin$ replaces $\sinh$, and the eigenvalue $r \cot r$ is less than $1$. For $r > \frac{\pi}{2}$ it is negative (@exr:chad-sphere-square).
 :::
 
+@fig:chad-convex shows statement 2 for two geodesics of $\mathbb{H}^2$.
+
 ::: figure fig:chad-convex {fig=g8-chad-convex width=1.0}
 (a) Two geodesics $c_0$ and $c_1$ of $\mathbb{H}^2$ with unit speed and the segments between $c_0(s)$ and $c_1(s)$ for $s = -2, \dots, 2$. They start at the distance $1$. (b) The distance $d(c_0(s), c_1(s))$, solid, and the distance for the same start in the plane, dashed. Both functions are convex. At $s = 2$ the values are $1.333$ and $0.248$.
 :::
