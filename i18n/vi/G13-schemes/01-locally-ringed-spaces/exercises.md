@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/01-locally-ringed-spaces/exercises.md
-source_hash: "3b96147b"
+source_hash: "8ba434e9"
 translator: agent
 reviewed_by: ""
 ---
