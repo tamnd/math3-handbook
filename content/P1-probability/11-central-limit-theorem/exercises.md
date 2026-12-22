@@ -84,6 +84,9 @@ example {Ω Ω' : Type*} [MeasurableSpace Ω] [MeasurableSpace Ω']
 Then explain why the statement divides by $\sqrt n$ and not by $\sigma\sqrt n$, and how @prop:clt-affine connects it with @thm:clt.
 :::
 
+::: lean exr:clt-lean
+:::
+
 ::: exercise exr:clt-berry-esseen-n {level=2}
 How large must $n$ be for the Berry-Esseen bound @eq:clt-berry-esseen to be below $0.01$, for a fair die and for a Bernoulli law with $p = 0.1$? For the fair coin, the true distance is about $\frac{0.399}{\sqrt n}$. How large must $n$ be for it to be below $0.01$?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Tích phân Monte Carlo
 source: content/P1-probability/10-laws-of-large-numbers/05-lln-monte-carlo.md
-source_hash: "7056c693"
+source_hash: "ddcc92f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ với xác suất ít nhất $1 - \delta$. Đây là phương pháp **tích phâ
 5. | đặt $\overline{y} = \overline{y} + (y - \overline{y}) / i$
 6. đặt $\varepsilon = (b - a)(M - m) \sqrt{\ln(2/\delta) / (2n)}$
 7. trả về ước lượng $\overline{y}$ và khoảng sai số $\varepsilon$
+:::
+
+::: lean alg:monte-carlo
 :::
 
 Bước 5 cập nhật trung bình của $i$ giá trị đầu tiên mà không cần một tổng lớn. Hàm Go `Mean` của `examples/P1/montecarlo` chạy vòng lặp này cho một biến ngẫu nhiên bị chặn bất kỳ, được cho dưới dạng một hàm `draw` trả về một mẫu. Nó cũng giữ tổng bình phương các độ lệch, để tính sai số chuẩn của Chương 11.

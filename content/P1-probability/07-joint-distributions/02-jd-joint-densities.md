@@ -11,6 +11,9 @@ A random vector $(X, Y)$ is discrete if it takes its values in a countable set $
 $$ p_{X,Y}(x, y) = \mathbb{P}(X = x, \ Y = y) , \qquad (x, y) \in \mathbb{R}^2 . $$
 :::
 
+::: lean def:jd-joint-pmf
+:::
+
 The pair is discrete exactly when $X$ and $Y$ are discrete: if $X$ takes the values in $S_1$ and $Y$ in $S_2$, then $(X, Y)$ takes its values in the countable set $S_1 \times S_2$. The joint pmf is at least 0, it is 0 outside $S$, and its values add up to 1 by countable additivity. For a set $B$ of the plane,
 $$ \mathbb{P}\big((X, Y) \in B\big) = \sum_{(x, y) \in B \cap S} p_{X,Y}(x, y) . $$
 
@@ -24,6 +27,9 @@ The joint pmf of $X$, the number of heads in the first two of three tosses, and 
 
 ::: definition def:marginal (Marginal distribution)
 Let $(X, Y)$ be a random vector. The distribution of $X$ and the distribution of $Y$ are the **marginal distributions** of $(X, Y)$, or the marginals. In the same way, the marginals of $(X_1, \ldots, X_n)$ are the distributions of the coordinates $X_i$.
+:::
+
+::: lean def:marginal
 :::
 
 ::: proposition prop:jd-marginal-pmf (Marginal pmfs)
@@ -52,6 +58,9 @@ $$ \mathbb{P}(a < X \le b, \ c < Y \le d) = \int_a^b \!\! \int_c^d f(x, y) \, dy
 for all $a < b$ and $c < d$. We write $f_{X,Y}$ for a joint density of $(X, Y)$. A joint density of $(X_1, \ldots, X_n)$ is defined in the same way with boxes in $\mathbb{R}^n$.
 :::
 
+::: lean def:joint-density
+:::
+
 From the rectangles we get the other regions. Let $B$ be a region bounded by finitely many lines and graphs. Then
 $$ \mathbb{P}\big((X, Y) \in B\big) = \iint_B f_{X,Y}(x, y) \, dx \, dy . $$
 Both sides are probabilities that agree on rectangles, and N6 proves that they agree on all Borel sets. In particular $F_{X,Y}(x, y) = \int_{-\infty}^x \int_{-\infty}^y f$, the total volume under $f$ is 1, and at a point where $f$ is continuous, $\partial^2 F_{X,Y} / \partial x \, \partial y = f$. @fig:jd-joint-density-surface shows a joint density as a surface.
@@ -70,6 +79,9 @@ are densities of $X$ and $Y$, at each point where the integrals are piecewise co
 The event $\{X \le x\}$ is $\{(X, Y) \in B\}$ for the half-plane $B = (-\infty, x] \times \mathbb{R}$. Compute the volume over $B$ as an iterated integral with the integral in $y$ inside:
 $$ F_X(x) = \iint_B f = \int_{-\infty}^{x} \Big( \int_{-\infty}^{\infty} f(u, y) \, dy \Big) du = \int_{-\infty}^{x} f_X(u) \, du . $$
 This is the definition of a density (@def:density). The proof for $Y$ is the same with the integral in $x$ inside.
+:::
+
+::: lean prop:jd-marginal-density
 :::
 
 ::: example ex:jd-x-plus-y (A density on the square)
@@ -105,6 +117,9 @@ $$ \mathbb{E}[g(X, Y)] = \iint_{\mathbb{R}^2} g(x, y) \, f(x, y) \, dx \, dy . $
 
 ::: proof
 Part 1 has the proof of part 1 of @thm:lotus, word for word: group the points $(x, y)$ of $S$ by the value of $g$. Part 2 is proved in N6. For a $g$ that takes finitely many values $v_k$ on regions $B_k$, it follows from $\mathbb{P}(g(X, Y) = v_k) = \iint_{B_k} f$.
+:::
+
+::: lean thm:jd-lotus
 :::
 
 For the density $x + y$ of @ex:jd-x-plus-y, for example, $\mathbb{E}[XY] = \int_0^1 \int_0^1 xy(x + y) \, dy \, dx = 2 \int_0^1 \int_0^1 x^2 y \, dy \, dx = \frac13$.

@@ -1,7 +1,7 @@
 ---
 title: Phân phối siêu bội
 source: content/P1-probability/05-discrete-distributions/03-dl-hypergeometric.md
-source_hash: "6dd874ff"
+source_hash: "92c6c20d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một cái bình chứa $N$ quả bóng, trong đó $K$ quả màu đỏ. Ta rú
 Cho $N \ge 1$, $0 \le K \le N$ và $1 \le n \le N$ là các số nguyên. Một biến ngẫu nhiên $X$ có **phân phối siêu bội** với các tham số $N$, $K$ và $n$ nếu
 $$ \mathbb{P}(X = k) = \frac{\binom{K}{k} \binom{N - K}{n - k}}{\binom{N}{n}} , \qquad k = 0, 1, \ldots, n , $$
 với quy ước $\binom{a}{b} = 0$ khi $b > a$. Ta viết $X \sim \operatorname{Hyp}(N, K, n)$.
+:::
+
+::: lean def:hypergeometric
 :::
 
 Quy ước này làm xác suất bằng 0 khi $k > K$ hoặc $n - k > N - K$, tức là khi bình có quá ít bóng của một màu. Tổng các xác suất bằng 1, vì các tập $n$ quả bóng được phân chia theo số quả đỏ của chúng. @fig:dl-hypergeometric-urn vẽ một cái bình và phân phối của số quả đỏ.
@@ -67,6 +70,9 @@ $$ \mathbb{P}(X_N = k) = \frac{(K_N)_k}{k!} \cdot \frac{(N - K_N)_{n-k}}{(n-k)!}
 Tách $(N)_n$ thành $k$ thừa số đầu và $n - k$ thừa số cuối. Khi đó phân số là tích của $n$ tỉ số:
 $$ \prod_{i=0}^{k-1} \frac{K_N - i}{N - i} \cdot \prod_{j=0}^{n-k-1} \frac{N - K_N - j}{N - k - j} . $$
 Với $i$ và $j$ cố định, chia tử số và mẫu số cho $N$: các tỉ số thứ nhất tiến tới $p$ và các tỉ số thứ hai tiến tới $1 - p$. Tích của hữu hạn thừa số hội tụ thì hội tụ tới tích các giới hạn, tức là $p^k (1-p)^{n-k}$.
+:::
+
+::: lean prop:hypergeometric-binomial-limit
 :::
 
 Hộp bóng đèn cho thấy độ lớn của sai số với một cái bình cỡ vừa: 0.584 so với 0.599. Một quy tắc dùng trong thực hành là xấp xỉ nhị thức tốt khi mẫu nhỏ hơn khoảng một phần mười của bình.

@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh mômen
 source: content/P1-probability/09-generating-functions-and-transforms/04-gf-mgf.md
-source_hash: "e2956351"
+source_hash: "42ee8a62"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Khai triển nó thành một chuỗi hình học: $\frac{\lambda}{\lambda - t} 
 Cho $X$ là một biến ngẫu nhiên. **Hàm sinh mômen** của $X$ là
 $$ M_X(t) = \mathbb{E}[e^{tX}] , $$
 với mọi số thực $t$ mà kỳ vọng này hữu hạn.
+:::
+
+::: lean def:mgf
 :::
 
 Trong tiếng Anh, hàm này thường được viết tắt là mgf. Biến $e^{tX}$ dương, nên kỳ vọng của nó luôn tồn tại trong $[0, \infty]$ (@def:expectation-general), và $M_X(0) = 1$. Hàm sinh mômen chỉ phụ thuộc vào phân phối của $X$. Theo @thm:lotus, $M_X(t) = \sum_x e^{tx} p_X(x)$ với $X$ rời rạc, và $M_X(t) = \int e^{tx} f_X(x) \, dx$ với $X$ có mật độ. Với một số đếm $X$, $M_X(t) = G_X(e^t)$.
@@ -65,6 +68,9 @@ Cho $Y_0, Y_1, Y_2, \ldots$ là các biến ngẫu nhiên với $Y_k \ge 0$, và
 Chứng minh tổng quát nằm trong N6. Sau đây là trường hợp mọi $Y_k$ là hàm của một biến rời rạc $X$, với $Y_k = g_k(X)$. Theo @thm:lotus, $\mathbb{E}[S] = \sum_x \sum_k g_k(x) p_X(x)$. Các số hạng không âm, nên thứ tự của hai tổng không thay đổi giá trị, và kết quả là $\sum_k \sum_x g_k(x) p_X(x) = \sum_k \mathbb{E}[Y_k]$.
 :::
 
+::: lean lem:gf-series-expectation
+:::
+
 ::: theorem thm:mgf-moments (Mômen từ hàm sinh mômen)
 Cho $h > 0$, và cho $M_X(t) < \infty$ với mọi $t$ trong $(-h, h)$. Khi đó mọi mômen của $X$ đều hữu hạn, và với $|t| < h$,
 $$ M_X(t) = \sum_{n \ge 0} \frac{\mathbb{E}[X^n]}{n!} \, t^n . $$
@@ -77,6 +83,9 @@ $$ \sum_{n \ge 0} \frac{u^n \, \mathbb{E}[|X|^n]}{n!} = \mathbb{E}[e^{u|X|}] < \
 Nói riêng, mỗi $\mathbb{E}[|X|^n]$ hữu hạn. Bây giờ tách mỗi số hạng của $e^{tX} = \sum_n (tX)^n / n!$ thành phần dương $P_n$ và phần âm $N_n$ của nó, để $(tX)^n / n! = P_n - N_n$ và $P_n + N_n = u^n |X|^n / n!$. Áp dụng @lem:gf-series-expectation cho $\sum P_n$ và cho $\sum N_n$. Cả hai kỳ vọng đều hữu hạn, nên tính tuyến tính (@thm:linearity-expectation) cho
 $$ M_X(t) = \mathbb{E}\Big[ \sum_n P_n \Big] - \mathbb{E}\Big[ \sum_n N_n \Big] = \sum_n \big( \mathbb{E}[P_n] - \mathbb{E}[N_n] \big) = \sum_n \frac{t^n \, \mathbb{E}[X^n]}{n!} . $$
 Vậy $M_X$ là một [[power-series|chuỗi lũy thừa]] với bán kính ít nhất bằng $h$. Theo @thm:power-series-differentiable nó có đạo hàm mọi cấp trên $(-h, h)$, và đạo hàm cấp $n$ tại 0 bằng $n!$ nhân với hệ số của $t^n$, tức là $\mathbb{E}[X^n]$.
+:::
+
+::: lean thm:mgf-moments
 :::
 
 Vậy $\mathbb{E}[X] = M_X'(0)$ và $\operatorname{Var}(X) = M_X''(0) - M_X'(0)^2$. @fig:gf-mgf-moments cho thấy hai số hạng đầu của chuỗi với phân phối mũ.
@@ -101,6 +110,9 @@ Cho $X$ và $Y$ là các biến ngẫu nhiên độc lập. Khi đó $M_{X+Y}(t)
 
 ::: proof
 Theo @prop:jd-functions-independent, $e^{tX}$ và $e^{tY}$ độc lập. Kỳ vọng của chúng hữu hạn, nên @thm:expectation-product-independent cho $\mathbb{E}[e^{tX} e^{tY}] = \mathbb{E}[e^{tX}] \, \mathbb{E}[e^{tY}]$, và $e^{tX} e^{tY} = e^{t(X+Y)}$. Với $n$ biến, tổng $X_1 + \cdots + X_{n-1}$ độc lập với $X_n$, nên quy nạp theo $n$ cho khẳng định thứ hai.
+:::
+
+::: lean thm:mgf-sum-independent
 :::
 
 Ví dụ, cho $X_1$ và $X_2$ độc lập với phân phối $\operatorname{Exp}(1)$. Hàm sinh mômen của $X_1 + X_2$ là $1/(1 - t)^2$ với $t < 1$, hàm sinh mômen của $\operatorname{Gamma}(2, 1)$ (@fig:gf-mgf-sum). Mục tiếp theo cho thấy sự kiện này xác định phân phối của tổng.

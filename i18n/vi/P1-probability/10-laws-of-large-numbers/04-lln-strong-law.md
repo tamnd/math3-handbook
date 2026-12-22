@@ -1,7 +1,7 @@
 ---
 title: Luật mạnh số lớn
 source: content/P1-probability/10-laws-of-large-numbers/04-lln-strong-law.md
-source_hash: "ba31a7e3"
+source_hash: "7acd565d"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ \mathbb{P}\big(|\overline{X}_n - \mu| > \varepsilon\big) = \mathbb{P}\big(T_n
 Chuỗi $\sum_n \frac{1}{n^2}$ hội tụ, nên $\sum_n \mathbb{P}(|\overline{X}_n - \mu| > \varepsilon) < \infty$ với mọi $\varepsilon > 0$. Theo @lem:lln-fast-convergence, $\overline{X}_n \to \mu$ hầu chắc chắn.
 :::
 
+::: lean thm:strong-law-fourth-moment
+:::
+
 Bất đẳng thức Chebyshev sẽ cho cận $\frac{\sigma^2}{n\varepsilon^2}$, và $\sum \frac1n$ phân kỳ. Mômen bậc bốn mua được thừa số $\frac1n$ làm cho chuỗi hội tụ. @fig:lln-borel-cantelli cho thấy cơ chế này trên một lượt: các thời điểm $n$ mà trung bình nằm ngoài dải $\mu \pm \varepsilon$ chỉ có hữu hạn.
 
 ::: figure fig:lln-borel-cantelli {fig=p1-borel-cantelli-strong width=1}
@@ -49,6 +52,9 @@ Cho $A_1, A_2, \ldots$ là các biến cố độc lập có cùng xác suất $
 
 ::: proof
 Áp dụng @thm:strong-law-fourth-moment cho các hàm chỉ thị $X_i = \mathbf{1}_{A_i}$, với $\mu = p$ và $K = 1$.
+:::
+
+::: lean cor:lln-frequency
 :::
 
 Trong Chương 1, ta lấy các tiên đề của xác suất làm quy tắc cho những con số hành xử như tần suất. Hệ quả này khép lại vòng tròn: trong mô hình dựng trên các tiên đề đó, tần suất hội tụ về xác suất. Nó không chứng minh rằng thế giới thực tuân theo mô hình. Nó cho thấy mô hình nhất quán với kinh nghiệm mà nó được dựng ra để mô tả.
