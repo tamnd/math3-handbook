@@ -958,6 +958,8 @@ symbols:
         meaning: 'the shift of a signal by one step to the right, (Sx)[n] = x[n-1]'
       - scope: T2/06-class-group
         meaning: a finite set of nonzero primes of $K$
+      - scope: N13/02-interpolation-of-operators
+        meaning: the closed strip where Re z is between 0 and 1
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -2004,6 +2006,8 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
+      - scope: G13/02-spectrum-of-a-ring
+        meaning: the set of the elements of a ring A that have no zero on a basic open set U of Spec A, as S(U)
       - scope: F5/02-turing-machines
         meaning: the most steps that a machine with n states takes before halting
       - scope: D1
@@ -7133,6 +7137,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: G13/02-spectrum-of-a-ring
+        meaning: the class of x in the ring R[x]/(x^2) of dual numbers
       - scope: A8/08-symmetric-group
         meaning: the sign character of S_n
       - scope: C4/12-nonconvex
@@ -7624,6 +7630,9 @@ symbols:
     meaning: a distribution on a manifold, with the plane \mathcal{D}_p at the point p
     concept: distribution-on-manifold
     volume: G4
+    local:
+      - scope: N13
+        meaning: the set of all dyadic cubes
   # G4 Manifolds, Chapter 12
   - latex: 'SU(.)'
     meaning: the special unitary group, the unitary n \times n matrices of determinant 1, as SU(2)
@@ -8128,6 +8137,8 @@ symbols:
     local:
       - scope: N8/10-pontryagin-duality
         meaning: the function x -> the conjugate of f(-x) on an abelian group
+      - scope: N13/02-interpolation-of-operators
+        meaning: the decreasing rearrangement of f
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
@@ -11931,6 +11942,30 @@ symbols:
     meaning: the Lorentz form of \mathbb{R}^{n+1}, the sum of the products of the first n coordinates minus the product of the last ones
     concept: hyperbolic-space
     volume: G8
+  # N13 Harmonic Analysis, Chapter 1
+  - latex: '\widetilde{M}f'
+    meaning: the uncentred maximal function of f
+    concept: hardy-littlewood-maximal-function
+    volume: N13
+  - latex: 'd_f'
+    meaning: the distribution function of f
+    concept: distribution-function-measurable
+    volume: N13
+  - latex: 'L^{p,\infty}'
+    meaning: the weak L^p space
+    concept: weak-lp-space
+    volume: N13
+
+  # G13 Schemes, Chapter 2
+  - latex: 'u_X'
+    meaning: 'the canonical morphism from a locally ringed space X to Spec \Gamma(X, \mathcal{O}_X)'
+    concept: affine-scheme
+    volume: G13
+  # N13 Harmonic Analysis, Chapter 2
+  - latex: 'L^{p,q}(\mu)'
+    meaning: the Lorentz space
+    concept: lorentz-space
+    volume: N13
   # N11 Elliptic Equations, Chapter 3
   - latex: 'H^{-1}(.)'
     meaning: the dual space of H_0^1(U), the bounded linear functionals on it

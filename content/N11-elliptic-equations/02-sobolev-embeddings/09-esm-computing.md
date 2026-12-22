@@ -71,5 +71,5 @@ func (c Cells) FirstNeumann(steps int) (lambda float64, v []float64) {
 For a corridor of width $1$ the domain is a rectangle with the sides $3$ and $1$. The exact value is $\lambda = \frac{\pi^2}{9} = 1.0966$, and with $h = \frac{1}{32}$ the program is off by less than $10^{-3}$. For the width $w = \frac12$ it gives $\lambda = 0.6501$, $0.6515$ and $0.6521$ for $h = \frac{1}{32}$, $\frac{1}{64}$ and $\frac{1}{128}$. So the constant is about $1.24$. The simple function of @ex:esm-dumbbell gives only the bound $\lambda \le \frac{4w}{2 + w/3} = 0.923$. @exr:esm-compute-dumbbell goes on with thinner corridors.
 
 ::: check chk:esm-computing
-Why does the sum in @alg:esm-radial-quotient not change when $u(r)$ is replaced by $u(e^{1/m} r)$, up to the ends?
+Why does the quotient in @alg:esm-radial-quotient not change when $u(r)$ is replaced by $u(e^{1/m} r)$, up to the ends?
 :::
