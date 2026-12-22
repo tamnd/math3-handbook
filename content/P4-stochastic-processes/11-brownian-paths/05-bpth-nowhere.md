@@ -42,7 +42,7 @@ The local maxima of a simulated path on two grids, from numpy seed $4$. A dot ma
 Fix a time $s > 0$. By @cor:bpth-local-lil the upper limit of $(B_{s+h} - B_s) / \sqrt{2 h \log \log(1/h)}$ is $1$ almost surely. So $s$ is almost surely no local maximum. But almost every path has local maxima, and at each of them the quotient is at most $0$ for small $h$. So there are random times at which the law fails, and they lie dense. The null event of the corollary depends on $s$, and the union of these null events over all $s > 0$ contains almost every path.
 :::
 
-This example shows what the rational times can do and what they cannot. A property of intervals passes from countably many intervals to all of them. A property of single times does not.
+This example shows what the rational times can do and what they cannot. A property of intervals passes from countably many intervals to all of them. A property that holds almost surely at each single time need not hold at all times.
 
 ::: check chk:bpth-nowhere
 1. Is the maximum of $B$ on $[0, 1]$ attained at one time only, almost surely?

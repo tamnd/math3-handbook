@@ -27,4 +27,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From P1 you need the two Borel-Cantelli lemmas (Chapter 2). From P3 you need independence of σ-algebras (Chapter 3), Lévy's inequality for sums (Chapter 4), and Brownian motion with its invariances and its quadratic variation (Chapter 13). From N6 you need Tonelli's theorem, and from N3 the Riemann-Stieltjes integral. Chapter 10 has the Hölder orders of the paths (@sec:bmc-chentsov).
+From P1 you need the two Borel-Cantelli lemmas (Chapter 2). From P3 you need independence of σ-algebras (Chapter 3), Lévy's inequality for sums (Chapter 4), and Brownian motion with its invariances and its quadratic variation (Chapter 13). From N6 you need Tonelli's theorem, and from N3 the Riemann-Stieltjes integral. Chapter 10 has the Hölder orders of the paths (@cor:bmc-holder). Some exercises also use conditional expectations (P3, Chapter 9), Lebesgue's theorem on monotone functions (N6) and the bounds of the central binomial coefficient (P1, Chapter 12).

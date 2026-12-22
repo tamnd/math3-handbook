@@ -43,7 +43,7 @@ The table shows one simulated path with $2^{20}$ steps, from the Go seed $1$. Th
 | $2^{-16}$ | $0.01945$ | $4.978$ | $4.710$ | $1.057$ |
 | $2^{-20}$ | $0.00480$ | $4.915$ | $5.266$ | $0.933$ |
 
-The third column does not settle: the largest increment is not of the size $\sqrt h$. The fourth column is a guess. There are $1/h$ disjoint increments, and the largest of $n$ independent $N(0, 1)$ variables is near $\sqrt{2 \log n}$. The last column stays near $1$. In the last row the maximum runs over the $2^{20}$ disjoint steps only, so it misses the increments that start between two grid times.
+The third column does not settle: the largest increment is not of the size $\sqrt h$. The fourth column is a guess. There are $1/h$ disjoint increments, and the largest of $n$ independent $N(0, 1)$ variables is near $\sqrt{2 \log n}$. From $h = 2^{-8}$ on, the last column stays near $1$. In the last row the maximum runs over the $2^{20}$ disjoint steps only, so it misses the increments that start between two grid times.
 
 The chapter asks three questions.
 

@@ -30,7 +30,7 @@ $$ \mathbb{E}\big[\mathbf{1}_A \, f(W_{t_1}, \ldots, W_{t_m})\big] = \mathbb{P}(
 Let $F \subseteq \mathbb{R}^m$ be closed and not empty, and let $f_k(x) = \max(0, 1 - k \operatorname{dist}(x, F))$. These functions are bounded and continuous, and they decrease to $\mathbf{1}_F$. So @eq:bpth-markov-test holds with $\mathbf{1}_F$ in the place of $f$, again by dominated convergence. The events $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$ with all finite families of times and all closed sets $F$ form a π-system, and they generate $\sigma(W_t : t \ge 0)$. By P3, @thm:indep-pi-system, $\mathcal{F}_{s+}$ and $\sigma(W_t : t \ge 0)$ are independent.
 :::
 
-The proof uses the right-continuity of the paths at one point: the increments after $s_n$ tend to the increments after $s$. At $s = 0$ the future is the whole path, and the past up to $0+$ is a part of it. So $\mathcal{F}_{0+}$ is independent of itself. This is **Blumenthal's 0-1 law** [@blumenthal1957], which P3 states without a proof (P3, @prop:brown-blumenthal).
+The proof uses the right-continuity of the paths in one step: the increments after $s_n$ tend to the increments after $s$. At $s = 0$ the future is the whole path, and the past up to $0+$ is a part of it. So $\mathcal{F}_{0+}$ is independent of itself. This is **Blumenthal's 0-1 law** [@blumenthal1957], which P3 states without a proof (P3, @prop:brown-blumenthal).
 
 ::: theorem thm:bpth-blumenthal (Blumenthal's 0-1 law)
 Let $B$ be a Brownian motion. Each event in $\mathcal{F}_{0+}$ has the probability $0$ or $1$. Each random variable with values in $[-\infty, \infty]$ that is measurable for $\mathcal{F}_{0+}$ is almost surely constant.

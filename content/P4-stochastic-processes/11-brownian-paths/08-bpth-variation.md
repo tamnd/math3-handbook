@@ -25,7 +25,7 @@ The standard deviation of $V_n(1)$ is $\sqrt{1 - 2/\pi} \approx 0.60$ for every 
 The sums of the absolute increments on $[0, 1]$ for five simulated paths with $2^{20}$ steps, from the numpy seeds $1$ to $5$. (a) $V_n(1)$ on a logarithmic scale against $n$, with the line $\sqrt{2/\pi} \, 2^{n/2}$ dashed. (b) The quotient $2^{-n/2} V_n(1)$. For $n \ge 14$ all values lie between $0.791$ and $0.805$, and the limit is $0.7979$.
 :::
 
-What does this mean for integrals? For $f$ continuous and $\alpha$ of bounded variation, the Riemann-Stieltjes integral $\int f \, d\alpha$ of N3 exists (N3, @def:bv-rs-integral). It is the limit of the sums $\sum_k f(x_k) (\alpha(t_k) - \alpha(t_{k-1}))$ for every choice of the points $x_k \in [t_{k-1}, t_k]$. The path of $B$ has infinite variation, and the simplest integral already fails.
+What does this mean for integrals? For $f$ continuous and $\alpha$ of bounded variation, the Riemann-Stieltjes integral $\int f \, d\alpha$ of N3 (@def:bv-rs-integral) exists (N3, @thm:bv-rs-exists). It is the limit of the sums $\sum_k f(x_k) (\alpha(t_k) - \alpha(t_{k-1}))$ for every choice of the points $x_k \in [t_{k-1}, t_k]$. The path of $B$ has infinite variation, and the simplest integral already fails.
 
 ::: example ex:bpth-stieltjes (The integral of B against B)
 Let $t > 0$ and $t_k = k t 2^{-n}$, $0 \le k \le 2^n$, and write $\Delta_k = B_{t_k} - B_{t_{k-1}}$. Compare the sums with the left and the right ends,

@@ -36,9 +36,10 @@ TOPS = [float(Q[(CLOCK >= j) & (CLOCK < j + 1)].max()) for j in range(3, 17)]
 assert [round(x, 2) for x in TOPS] == [1.17, 1.10, 0.53, 0.81, 0.94, 1.14, 1.06, 1.18, 0.99, 1.02, 0.87, 0.91, 0.96, 0.94]
 assert -1.4 < Q.min() and Q.max() < 1.2
 
-ALT = ("Two panels. In the first one a ragged path stays between two dashed curves that open to the right like a "
-       "parabola. In the second one the quotient moves between -1.4 and 1.2 on a logarithmic clock. It passes the "
-       "dashed levels 1 and -1 in some places, and to the right it fills a band between them.")
+ALT = ("Two panels. In the first one a ragged path lies between two dashed curves that open to the right like a "
+       "parabola, except near the left end. In the second one the quotient moves between -1.4 and 1.2 on a "
+       "logarithmic clock. It passes the dashed levels 1 and -1 in some places, and to the right it fills a band "
+       "between them.")
 
 
 @figure("p4-bpth-lil", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

@@ -23,7 +23,7 @@ assert Q[:, 0].max() - Q[:, 0].min() > 1 and np.ptp(Q[:, 18]) < 0.2
 COLORS = ("series1", "series2", "series3", "ink", "muted")
 
 ALT = ("Two panels of dots for five paths against j from 2 to 20. In the first one the dots lie near a dashed curve that "
-       "rises from about 1.7 to 5.3. In the second one the quotients are spread between 0.7 and 1.9 at j = 2, and "
+       "rises from 0 at j = 0 to 5.3 at j = 20. In the second one the quotients are spread between 0.7 and 1.9 at j = 2, and "
        "they come close to the level 1 as j grows, with a spread of about 0.2 at j = 20.")
 
 

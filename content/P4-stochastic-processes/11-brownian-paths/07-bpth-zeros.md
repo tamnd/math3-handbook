@@ -20,7 +20,7 @@ $$ \mathbb{E}[\lambda(\mathcal{Z})] = \int_0^\infty \mathbb{P}(B_t = 0) \, dt = 
 since $B_t \sim N(0, t)$ has no atoms for $t > 0$. A variable that is at least $0$ and has the mean $0$ is $0$ almost surely.
 :::
 
-So $\mathcal{Z}$ is large in one sense and small in another. It contains no interval, and each fixed time $t > 0$ is almost surely outside of it. Chapter 12 proves with the strong Markov property that almost surely no zero is isolated. This does not follow from @cor:bpth-zeros-near-zero, which is about the fixed time $0$, while the other zeros are random times.
+So $\mathcal{Z}$ is large in one sense and small in another. Almost surely it contains no interval of positive length, and each fixed time $t > 0$ is almost surely outside of it. Chapter 12 proves with the strong Markov property that almost surely no zero is isolated. This does not follow from @cor:bpth-zeros-near-zero, which is about the fixed time $0$, while the other zeros are random times.
 
 A program sees zeros only through sign changes between two grid times.
 
@@ -56,7 +56,7 @@ For $n = 2^{12}$ the sum is $40.06$, and $\frac2\pi \sqrt n = 40.74$. The Go tes
 The count grows like $\sqrt n$, while the lengths of the intervals are $\frac1n$. So on average the intervals with a sign change have a total length of about $\frac2\pi n^{-1/2}$, which tends to $0$. @fig:bpth-zeros shows them for one path. They come in groups with long gaps between them, since a zero has more zeros close to it.
 
 ::: figure fig:bpth-zeros {fig=p4-bpth-zeros width=1.0}
-A simulated path with $2^{20}$ steps on $[0, 1]$, from numpy seed $4$, and below it the intervals with a sign change on the grids of mesh $2^{-4}$, $2^{-8}$, $2^{-12}$ and $2^{-16}$. There are $4$, $18$, $84$ and $334$ of them. A finer grid shows more groups, and more detail in each of them.
+A simulated path with $2^{20}$ steps on $[0, 1]$, from numpy seed $4$, and below it the intervals with a sign change on the grids of mesh $2^{-4}$, $2^{-8}$, $2^{-12}$ and $2^{-16}$. There are $4$, $18$, $84$ and $334$ of them. In the two lowest rows the marks are wider than the intervals, and close marks are merged. A finer grid shows more groups, and more detail in each of them.
 :::
 
 ::: check chk:bpth-zeros
