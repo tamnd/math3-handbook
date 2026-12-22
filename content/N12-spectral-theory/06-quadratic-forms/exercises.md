@@ -91,5 +91,5 @@ Let `V` be a real Hilbert space and `B : V →L[ℝ] V →L[ℝ] ℝ` a bounded 
 
 - Explain to a classmate why a form needs fewer derivatives than its operator, and why this makes forms the natural way to set boundary conditions.
 - The Dirichlet condition is in the form domain, and the Neumann condition comes out of the operator. Discuss which boundary conditions can be put into a form domain, and which ones must be natural.
-- The L-shape has a domain that is not in $H^2$, and its finite element eigenvalue converges slowly. Discuss how one could see the corner from the numbers alone.
+- The L-shape has a domain that is not in $H^2$, and its finite element eigenvalue converges slowly. Discuss how one could see the corner from the numbers only, without the exact value.
 - Project: build a `Grid` for the square $(-1, 1)^2$ with a slit from the center to the middle of one side, compute its first eigenvalue with `FirstEigenvalue`, and measure the rate. Which exponent replaces $\frac23$?

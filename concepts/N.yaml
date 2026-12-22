@@ -12526,3 +12526,103 @@
   home: N12/05-stone-theorem/07-ston-trotter
   prerequisites: [stone-theorem, self-adjoint-operator]
   mathlib: none
+- id: sesquilinear-form
+  term:
+    en: sesquilinear form
+    vi: dạng nửa song tuyến
+  forms:
+    en: [sesquilinear forms]
+    vi: [các dạng nửa song tuyến]
+  home: N12/06-quadratic-forms/02-qfrm-forms
+  prerequisites: [hilbert-space]
+  mathlib: none
+- id: form-domain
+  term:
+    en: form domain
+    vi: miền xác định của dạng
+  forms:
+    en: [form domains]
+    vi: [các miền xác định của dạng]
+  home: N12/06-quadratic-forms/02-qfrm-forms
+  prerequisites: [sesquilinear-form]
+  mathlib: none
+- id: semibounded-operator
+  term:
+    en: semibounded operator
+    vi: toán tử bị chặn một phía
+  forms:
+    en: [semibounded operators, semibounded]
+    vi: [các toán tử bị chặn một phía, bị chặn một phía]
+  home: N12/06-quadratic-forms/02-qfrm-forms
+  prerequisites: [unbounded-operator, sesquilinear-form]
+  mathlib: none
+- id: closed-sesquilinear-form
+  term:
+    en: closed sesquilinear form
+    vi: dạng nửa song tuyến đóng
+  forms:
+    en: [closed sesquilinear forms]
+    vi: [các dạng nửa song tuyến đóng]
+  home: N12/06-quadratic-forms/02-qfrm-forms
+  prerequisites: [sesquilinear-form, form-domain, hilbert-space]
+  mathlib: none
+- id: form-core
+  term:
+    en: form core
+    vi: lõi của dạng
+  forms:
+    en: [form cores]
+    vi: [các lõi của dạng]
+  home: N12/06-quadratic-forms/02-qfrm-forms
+  prerequisites: [closed-sesquilinear-form, operator-core]
+  mathlib: none
+- id: kato-representation-theorem
+  term:
+    en: representation theorem for forms
+    vi: định lý biểu diễn cho dạng
+  forms:
+    en: []
+    vi: []
+  home: N12/06-quadratic-forms/03-qfrm-representation
+  prerequisites: [closed-sesquilinear-form, self-adjoint-operator, riesz-frechet-theorem]
+  mathlib: none
+- id: friedrichs-extension
+  term:
+    en: Friedrichs extension
+    vi: mở rộng Friedrichs
+  forms:
+    en: [Friedrichs extensions]
+    vi: [các mở rộng Friedrichs]
+  home: N12/06-quadratic-forms/04-qfrm-friedrichs
+  prerequisites: [semibounded-operator, kato-representation-theorem, closable-operator]
+  mathlib: none
+- id: dirichlet-laplacian
+  term:
+    en: Dirichlet Laplacian
+    vi: toán tử Laplace Dirichlet
+  forms:
+    en: [Dirichlet Laplacians]
+    vi: [các toán tử Laplace Dirichlet]
+  home: N12/06-quadratic-forms/05-qfrm-dirichlet
+  prerequisites: [friedrichs-extension, laplacian, compact-operator]
+  mathlib: none
+- id: beurling-deny-criterion
+  term:
+    en: Beurling-Deny criterion
+    vi: tiêu chuẩn Beurling-Deny
+  forms:
+    en: [criterion of Beurling and Deny]
+    vi: [tiêu chuẩn của Beurling và Deny]
+  home: N12/06-quadratic-forms/06-qfrm-positivity
+  prerequisites: [closed-sesquilinear-form, kato-representation-theorem, heat-equation]
+  mathlib: none
+- id: krein-extension
+  term:
+    en: Krein extension
+    vi: mở rộng Krein
+  forms:
+    en: [Krein extensions]
+    vi: [các mở rộng Krein]
+  home: N12/06-quadratic-forms/07-qfrm-extensions
+  prerequisites: [friedrichs-extension, semibounded-operator]
+  mathlib: none
