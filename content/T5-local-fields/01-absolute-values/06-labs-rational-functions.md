@@ -4,11 +4,11 @@ title: The places of k(t)
 
 ## Orders at a polynomial
 
-Let $k$ be a field and $K = k(t)$. Over $\mathbb{C}$ the points $a$ gave the places, by the factors $t - a$. Over a field like $\mathbb{F}_2$ there are irreducible polynomials of higher degree, and they take part too.
+Let $k$ be a field and $K = k(t)$. Over $\mathbb{C}$ the factors $t - a$ gave the places. Over other fields there are irreducible polynomials of higher degree, and they take part too.
 
 Let $P \in k[t]$ be monic and irreducible. For $f \in K^\times$ let $\operatorname{ord}_P(f)$ be the exponent of $P$ in the factorization of $f$ into irreducible polynomials, with negative exponents for the denominator. Let $f = \frac gh$ with $g, h \in k[t]$. We set $\operatorname{ord}_\infty(f) = \deg h - \deg g$. This does not depend on the choice of $g$ and $h$. We fix $c > 1$ and define, for $f \neq 0$,
 $$ \lvert f \rvert_P = c^{-\deg(P) \operatorname{ord}_P(f)} , \qquad \lvert f \rvert_\infty = c^{-\operatorname{ord}_\infty(f)} = c^{\deg g - \deg h} . $$ {#eq:labs-place-values}
-If $k$ is finite with $q$ elements, the usual choice is $c = q$. Then $\lvert P \rvert_P = \frac{1}{q^{\deg P}}$, and $q^{\deg P}$ is the number of elements of $k[t]/(P)$. This is the exact analogue of $\lvert p \rvert_p = \frac1p$.
+If $k$ is finite with $q$ elements, the usual choice is $c = q$. Then $\lvert P \rvert_P = \frac{1}{q^{\deg P}}$, and $q^{\deg P}$ is the number of elements of $k[t]/(P)$. So this is like $\lvert p \rvert_p = \frac1p$.
 
 These are nonarchimedean absolute values. For $P$ the reason is the same as for a prime number. Two functions $f_1, f_2$ with $\operatorname{ord}_P \geq n$ are $P^n$ times fractions whose denominators are not divisible by $P$, and so is the sum. For infinity we put $t = \frac1u$. A polynomial $a_nt^n + \dots + a_0$ with $a_n \neq 0$ becomes $u^{-n}(a_n + \dots + a_0u^n)$, and the bracket is not divisible by $u$. So $\operatorname{ord}_\infty$ on $k(t)$ is the order at the polynomial $u$ on $k(u)$.
 
@@ -48,7 +48,7 @@ The degree of a place is the degree of its residue field over $k$. For $P$ this 
 | $2$ | $t^2 + t + 1$ | $\mathbb{F}_4$ |
 | $3$ | $t^3 + t + 1$, $t^3 + t^2 + 1$ | $\mathbb{F}_8$ |
 
-@fig:labs-places shows the list. In each degree the number is finite. The same is true for $\mathbb{Q}$: only finitely many places have a residue field with at most $N$ elements.
+@fig:labs-places shows the list.
 :::
 
 ::: figure fig:labs-places {fig=t5-labs-places width=0.95}
@@ -75,7 +75,7 @@ Let $f = \frac{t^4 + t}{t^3 + t + 1}$ over $\mathbb{F}_2$. The numerator is $t(t
 
 The product formula has a first use at once. A function that is small at one place must be large at another one. So a function with no pole at any place has no zero either, and it is a constant (@exr:labs-no-pole). For $\mathbb{Q}$ the same argument gives a short list too: a rational number with $\lvert x \rvert_v \leq 1$ at all places is $0$, $1$ or $-1$.
 
-Which of the two fields is easier? In $k(t)$ all places are of one kind, there are no carries, and derivatives exist. In $\mathbb{Q}$ one place is archimedean. A result for $k(t)$ is often a first test of a conjecture for $\mathbb{Q}$. The completion of $k(t)$ at the place $t$ is $k((t))$, and at the place $\infty$ it is $k((\frac 1t))$. Chapter 2 describes the completion at every place.
+The completion of $k(t)$ at the place $t$ is $k((t))$, and at the place $\infty$ it is $k((\frac 1t))$. Chapter 2 describes the completion at every place.
 
 ::: check chk:labs-rational-functions
 1. Find all orders of $\frac{t^2 + 1}{t^3 + t^2 + 1}$ over $\mathbb{F}_2$, and check the product formula.

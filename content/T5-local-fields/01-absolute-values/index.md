@@ -8,9 +8,9 @@ Take the rational function $f = \frac{t^2 - 1}{t^3}$. It has a simple zero at $1
 The orders of $\frac{t^2 - 1}{t^3}$ at the points of the line, with the point at infinity on the right. Three zeros of order $1$ stand above the line, and the pole of order $3$ hangs below it. At every other point the order is $0$.
 :::
 
-Next take the number $\frac23$. It has a zero of order $1$ at the prime $2$ and a pole of order $1$ at the prime $3$. Here the orders add up to $0$, but for $\frac43$ they do not. For numbers the balance is about sizes: $\lvert \frac23 \rvert_2 = \frac12$, $\lvert \frac23 \rvert_3 = 3$, the usual size is $\frac23$, and the product of the three is $1$.
+The number $\frac23$ has such a list too. It is divisible by $2$ once, and by $3$ minus once. Here the balance is about sizes: $\lvert \frac23 \rvert_2 = \frac12$, $\lvert \frac23 \rvert_3 = 3$, the usual size is $\frac23$, and the product of the three is $1$.
 
-So numbers and functions have the same kind of list. The entries of the list belong to places. T2 defined the places of $\mathbb{Q}$ and of a number field. This chapter defines them for every field, finds all of them for the field of rational functions, and shows that finitely many places never influence each other. At the end it shows that among the complete fields only $\mathbb{R}$ and $\mathbb{C}$ have an archimedean absolute value. All other complete fields in this book obey the strong triangle inequality.
+The entries of such a list belong to places. T2 defined the places of $\mathbb{Q}$ and of a number field. This chapter defines them for every field, finds all of them for the field of rational functions, and shows that finitely many places never influence each other. At the end it shows that among the complete fields only $\mathbb{R}$ and $\mathbb{C}$ have an archimedean absolute value. All other complete fields in this book obey the strong triangle inequality.
 
 ## Goals
 

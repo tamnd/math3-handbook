@@ -10,7 +10,7 @@ The first two are congruences: $x \equiv 1 \pmod 8$ and $x \equiv 2 \pmod 9$. Th
 
 ::: example ex:labs-2657 (The number $\frac{2657}{5329}$)
 Since $73 \equiv 1 \pmod{72}$, also $73^2 = 5329 \equiv 1 \pmod{72}$. So if $m \equiv 65 \pmod{72}$, then $x = \frac{m}{5329}$ satisfies both congruences. These fractions have the distance $\frac{72}{5329} \approx 0.0135$ from one to the next. Hence one of them is within $0.0068$ of $\frac12$. We need $m \equiv 65 \pmod{72}$ near $\frac{5329}{2} = 2664.5$, and $m = 65 + 36 \cdot 72 = 2657$ is such a number. We check:
-$$ 2657 = 8 \cdot 332 + 1 , \quad 5329 = 8 \cdot 666 + 1 , \quad 2657 = 9 \cdot 295 + 2 , \quad 5329 = 9 \cdot 592 + 1 , $$
+$$ 2657 = 8 \cdot 332 + 1 = 9 \cdot 295 + 2 , \qquad 5329 = 8 \cdot 666 + 1 = 9 \cdot 592 + 1 , $$
 and $\frac{2657}{5329} = 0.49859\dots$ is less than $0.0015$ away from $\frac12$.
 :::
 
@@ -18,11 +18,11 @@ and $\frac{2657}{5329} = 0.49859\dots$ is less than $0.0015$ away from $\frac12$
 The three conditions for $x = \frac{2657}{5329}$. Top: the classes modulo $8$, with the class of $1$ filled. Middle: the classes modulo $9$, with the class of $2$ filled. Bottom: the real interval from $0.49$ to $0.51$ with the fractions $\frac{m}{5329}$, $m \equiv 65 \pmod{72}$. The number $x$ is the filled point.
 :::
 
-@fig:labs-approximation shows the three conditions in one picture. The number $\frac{2657}{5329}$ is near $1$, near $2$ and near $\frac12$, each time for another place. We now show that such a number exists for every field, for each finite set of different places, and for every accuracy.
+@fig:labs-approximation shows the three conditions. We now show that such a number exists for every field, for each finite set of different places, and for every accuracy.
 
 ## An element that separates places
 
-We look first for an element that is large at one place and small at the others. For $\mathbb{Q}$ and the places $\infty, 2, 3$ the numbers $6$, $\frac32$ and $\frac43$ do this. For example, $\frac32$ has the $2$-adic size $2$, but it is large on the real line too. So we take $\frac{3}{10}$, with the sizes $\lvert \frac{3}{10} \rvert_2 = 2$, $\lvert \frac{3}{10} \rvert_3 = \frac13$ and $\lvert \frac{3}{10} \rvert_\infty = 0.3$. In general the following limit helps.
+We look first for an element that is large at one place and small at the others. For $\mathbb{Q}$ and the places $\infty, 2, 3$ the numbers $6$, $\frac{3}{10}$ and $\frac{4}{15}$ do this, in this order. For example, $\frac{3}{10}$ has the sizes $\lvert \frac{3}{10} \rvert_2 = 2$, $\lvert \frac{3}{10} \rvert_3 = \frac13$ and $\lvert \frac{3}{10} \rvert_\infty = 0.3$. The number $\frac32$ is not good enough, because it is large on the real line too. In general the following limit helps.
 
 Let $x \in K$ with $\lvert x \rvert \neq 1$. Then $x^m \neq -1$ for all $m \geq 1$, and for $m \to \infty$
 $$ \frac{x^m}{1 + x^m} \to \begin{cases} 0 & \text{if } \lvert x \rvert < 1 , \\ 1 & \text{if } \lvert x \rvert > 1 . \end{cases} $$ {#eq:labs-switch}
@@ -53,7 +53,7 @@ Let $K$ be a field, let $\lvert x \rvert_1, \dots, \lvert x \rvert_n$ be nontriv
 $$ \lvert x - a_i \rvert_i < \varepsilon \quad \text{for } i = 1, \dots, n . $$ {#eq:labs-weak-approximation}
 :::
 
-This is the **weak approximation theorem**. The plan of the proof is that of the Chinese remainder theorem. We look for elements $u_i$ that are near $1$ at the place $i$ and near $0$ at all other places. Then $\sum_i a_iu_i$ is the answer.
+This is the **weak approximation theorem**. As in the Chinese remainder theorem, we look for elements $u_i$ that are near $1$ at the place $i$ and near $0$ at all other places. Then $\sum_i a_iu_i$ is the answer.
 
 ::: proof
 For each $i$ the lemma gives $b_i \in K$ with $\lvert b_i \rvert_i > 1$ and $\lvert b_i \rvert_j < 1$ for all $j \neq i$. For $m \geq 1$ let
@@ -62,8 +62,6 @@ The denominators are not $0$, since $\lvert b_i \rvert_i > 1$. By @eq:labs-switc
 $$ \lvert x_m - a_i \rvert_i \leq \lvert a_i \rvert_i \lvert u_{i, m} - 1 \rvert_i + \sum_{j \neq i} \lvert a_j \rvert_i \lvert u_{j, m} \rvert_i , $$
 and the right side converges to $0$ for $m \to \infty$. There are finitely many places, so one large $m$ gives @eq:labs-weak-approximation for all of them.
 :::
-
-The proof used no property of the places except that they are different. It treats a real place and a prime in the same way.
 
 ::: corollary cor:labs-dense (The field is dense in the product)
 Let $v_1, \dots, v_n$ be different places of $K$, with the completions $K_1, \dots, K_n$. Then the image of $K$ under $x \mapsto (x, \dots, x)$ is dense in $K_1 \times \dots \times K_n$.
@@ -81,14 +79,12 @@ For infinitely many places the theorem is false. No rational number $x$ has $\lv
 
 ## Comparison with the Chinese remainder theorem
 
-Let $A$ be a Dedekind domain, for example $\mathbb{Z}$ or $k[t]$, and let $K$ be its field of fractions. Each nonzero prime $\mathfrak{p}$ of $A$ gives a place of $K$, with the valuation $v_{\mathfrak{p}}$. For these places @prop:dede-crt solves the same problem: there is $x$ with $x \equiv a_i \pmod{\mathfrak{p}_i^{n_i}}$ for given $a_i \in A$.
-
-The two theorems are not the same. The solution of @prop:dede-crt lies in $A$, so it is also integral at all primes that are not in the list. Weak approximation does not promise this. For the primes of $A$ it says less. On the other hand it allows places that do not come from $A$, like the real place of $\mathbb{Q}$. There it says more. We cannot have both: an $x \in \mathbb{Z}$ with $\lvert x - \frac12 \rvert_\infty < \frac{1}{100}$ does not exist.
+Let $A$ be a Dedekind domain, for example $\mathbb{Z}$ or $k[t]$, with the field of fractions $K$. Each nonzero prime $\mathfrak{p}$ of $A$ gives a place of $K$, with the valuation $v_{\mathfrak{p}}$. For given $a_i \in A$, @prop:dede-crt finds $x \in A$ with $x \equiv a_i \pmod{\mathfrak{p}_i^{n_i}}$. Since $x$ lies in $A$, it is also integral at all primes that are not in the list. Weak approximation does not promise this, so for the primes of $A$ it says less. On the other hand it allows places that do not come from $A$, like the real place of $\mathbb{Q}$. There it says more.
 
 The word "weak" points to this gap. Strong approximation asks for a solution that is integral at all places outside of the list except one place that we may choose. For the numbers $\frac{2657}{73^2}$ the free place is $73$. T6 proves such a theorem for number fields.
 
 ::: check chk:labs-approximation
-1. Find $a \in \mathbb{Q}$ with $\lvert a \rvert_3 > 1$, $\lvert a \rvert_2 < 1$ and $\lvert a \rvert_\infty < 1$.
+1. Find $a \in \mathbb{Q}$ with $\lvert a \rvert_3 > 1$, $\lvert a \rvert_2 < 1$, $\lvert a \rvert_5 < 1$ and $\lvert a \rvert_\infty < 1$.
 2. Is there $x \in \mathbb{Q}$ with $\lvert x \rvert_2 = 8$, $\lvert x \rvert_3 = \frac19$ and $\lvert x - 100 \rvert_\infty < 10^{-6}$? Use the theorem, not a computation.
 3. Where does the proof of @lem:labs-separate use that the absolute values are nontrivial?
 :::

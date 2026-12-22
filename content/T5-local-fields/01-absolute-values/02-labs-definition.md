@@ -4,13 +4,13 @@ title: Absolute values on any field
 
 ## Valued fields
 
-We use the absolute values of @def:padl-absolute-value: $\lvert x \rvert \geq 0$ is $0$ only for $x = 0$, sizes multiply, and $\lvert x + y \rvert \leq \lvert x \rvert + \lvert y \rvert$. The absolute value is nonarchimedean if even $\lvert x + y \rvert \leq \max(\lvert x \rvert, \lvert y \rvert)$. The *trivial* absolute value has $\lvert x \rvert = 1$ for all $x \neq 0$. It is allowed, and many statements need a word about it.
+We use the absolute values of @def:padl-absolute-value: $\lvert x \rvert \geq 0$ is $0$ only for $x = 0$, sizes multiply, and $\lvert x + y \rvert \leq \lvert x \rvert + \lvert y \rvert$. The absolute value is nonarchimedean if even $\lvert x + y \rvert \leq \max(\lvert x \rvert, \lvert y \rvert)$. The *trivial* absolute value has $\lvert x \rvert = 1$ for all $x \neq 0$. It is allowed.
 
 ::: definition def:labs-valued-field (Valued field)
 A **valued field** is a field $K$ together with an absolute value $\lvert x \rvert$ on $K$. It is called nonarchimedean, archimedean, trivial or complete if its absolute value has this property. Here *complete* means that $K$ is complete for the distance $\lvert x - y \rvert$.
 :::
 
-A subfield of a valued field is a valued field with the same absolute value. Conversely, let $\sigma \colon F \to K$ be a homomorphism of fields. Then $\lvert \sigma(x) \rvert$ is an absolute value on $F$, because $\sigma$ is injective. This is the cheapest way to make new absolute values.
+A subfield of a valued field is a valued field with the same absolute value. Conversely, let $\sigma \colon F \to K$ be a homomorphism of fields. Then $\lvert \sigma(x) \rvert$ is an absolute value on $F$, because $\sigma$ is injective.
 
 ::: example ex:labs-first-list (Some valued fields)
 - $\mathbb{Q}$ with $\lvert x \rvert_\infty$ or with $\lvert x \rvert_p$ is not complete. The completions are $\mathbb{R}$ and $\mathbb{Q}_p$.
@@ -19,7 +19,7 @@ A subfield of a valued field is a valued field with the same absolute value. Con
 - Let $e = 2.718\dots$, which is transcendental. The map $\mathbb{Q}(t) \to \mathbb{R}$ with $t \mapsto e$ is an embedding, and $\lvert f(e) \rvert_\infty$ is an archimedean absolute value on $\mathbb{Q}(t)$. Each transcendental real number gives one.
 :::
 
-Two of these fields will come back in the whole book, $\mathbb{Q}_p$ and $\mathbb{F}_q((t))$. The first has the characteristic $0$, the second the characteristic $p$. The characteristic already decides something.
+The fields $\mathbb{Q}_p$ and $\mathbb{F}_q((t))$ will come back in the whole book. The characteristic already decides something about the absolute values.
 
 ::: proposition prop:labs-characteristic-p (Absolute values and the characteristic)
 1. Every absolute value on a field of characteristic $p > 0$ is nonarchimedean.
@@ -35,11 +35,9 @@ Two of these fields will come back in the whole book, $\mathbb{Q}_p$ and $\mathb
 3. By part 1 the characteristic is $0$, so $\mathbb{Q} \subseteq K$. The test on the integers sees only $\mathbb{Q}$, so the restriction to $\mathbb{Q}$ is archimedean too, and in particular not trivial. By @thm:padl-ostrowski it is $\lvert x \rvert_\infty^s$ with $0 < s \leq 1$. The number $s$ is determined by $\lvert 2 \rvert = 2^s$.
 :::
 
-So an archimedean absolute value can live only in characteristic $0$. The converse is false: $\mathbb{Q}_p$ has the characteristic $0$ and is nonarchimedean.
-
 ## Places
 
-Two absolute values on $K$ are equivalent if one is a power of the other, $\lvert x \rvert_1 = \lvert x \rvert_2^s$ with a number $s > 0$ (@def:padl-place). T2 used the classes for a number field. Nothing in the definition needs a number field.
+Two absolute values on $K$ are equivalent if one is a power of the other, $\lvert x \rvert_1 = \lvert x \rvert_2^s$ with a number $s > 0$ (@def:padl-place). Nothing in this definition needs a number field.
 
 ::: definition def:labs-place (Place)
 A **place of a field** $K$ is a class of equivalent nontrivial absolute values on $K$. For a place $v$ we write $\lvert x \rvert_v$ for an absolute value in the class. If one of the infinitely many choices matters, the text says which one it takes.
@@ -47,17 +45,7 @@ A **place of a field** $K$ is a class of equivalent nontrivial absolute values o
 
 For a number field these are the [[place-of-number-field|places of a number field]]. The class of the trivial absolute value has one member and is not a place. The test on the integers gives the same answer for $\lvert x \rvert$ and for $\lvert x \rvert^s$, so it makes sense to say that a place is nonarchimedean or archimedean.
 
-A place is the same thing as a way to say what "near" means. We make this precise.
-
-::: proposition prop:labs-topology (A place is a topology)
-Two absolute values on $K$ are equivalent exactly when their distances have the same open sets.
-:::
-
-::: proof
-Let $\lvert x \rvert_1 = \lvert x \rvert_2^s$. The open ball of radius $r$ for the second is the open ball of radius $r^s$ for the first. So the open sets are the same.
-
-Conversely let the open sets be the same. Then both distances have the same convergent sequences. If the first absolute value is trivial, then $\{0\}$ is an open set. For a nontrivial one there is $x \neq 0$ with $\lvert x \rvert < 1$, since we can take $x$ or $x^{-1}$. The sequence $x, x^2, x^3, \dots$ converges to $0$, and $\{0\}$ is not open. So either both are trivial, and equal, or both are nontrivial. In the second case part 2 of @prop:padl-equivalent holds, and it says that they are equivalent.
-:::
+A place is a way to say what "near" means. By @prop:padl-equivalent two nontrivial absolute values belong to the same place exactly when the same sequences converge to $0$. Then they also have the same open sets, because an open ball for one is an open ball for the other with another radius.
 
 ::: pitfall pit:labs-powers (Which powers are allowed)
 If $\lvert x \rvert$ is an absolute value, then $\lvert x \rvert^s$ is one for $0 < s \leq 1$. For $s > 1$ this is guaranteed only in the nonarchimedean case. So the class of a nonarchimedean place contains all powers. The class of an archimedean place has a largest exponent. For $\mathbb{Q}$ it is the usual absolute value itself.
