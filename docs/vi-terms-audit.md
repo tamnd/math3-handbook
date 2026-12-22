@@ -3639,6 +3639,7 @@ The coordinator chose one word for each of these concepts in #826, and the pages
 | ramified (prime, point), ramification index | phân nhánh, chỉ số phân nhánh; rẽ nhánh stays for a branch point, a branched covering and a bifurcation |
 | inert prime | trơ; nhóm quán tính stays for the inertia group |
 | presentation (of a group or a module) | trình bày; biểu diễn is a representation |
+| clause of a definition or of a recursion | mục (mục 3 của định nghĩa); a clause of a CNF is mệnh đề tuyển, and mệnh đề alone is a statement or a proposition |
 | lattice (a discrete subgroup) | dàn, the word for a lattice order too; lưới is a grid, a net, a lattice path or a plane lattice of G2 |
 | preimage | nghịch ảnh |
 | evaluation, evaluation map | phép lấy giá trị, ánh xạ lấy giá trị; định giá is a valuation |
