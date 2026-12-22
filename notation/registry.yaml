@@ -9605,6 +9605,6 @@ symbols:
     volume: A7
   # A7 Commutative Algebra, Chapter 12
   - latex: '\operatorname{Fitt}_{.}(.)'
-    meaning: the j-th Fitting ideal of a finitely presented module M, as Fitt_j(M)
+    meaning: the j-th Fitting ideal of a finitely generated module M, as Fitt_j(M)
     concept: fitting-ideal
     volume: A7

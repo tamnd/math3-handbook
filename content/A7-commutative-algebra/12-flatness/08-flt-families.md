@@ -106,7 +106,7 @@ For each set of variables that vanish, the remaining equations are solved in non
 
 ## Hilbert polynomials
 
-Projective families have finer invariants than the dimension. Let $A$ be a Noetherian domain and $S = A[x_0, \dots, x_m]/J$ with a homogeneous ideal $J$, every $x_i$ of degree $1$. For a prime $\mathfrak{p}$ of $A$ the ring $S(\mathfrak{p}) = S \otimes_A k(\mathfrak{p})$ is a graded algebra over the field $k(\mathfrak{p})$, the homogeneous coordinate ring of a fibre. By @thm:hsam-hilbert it has a Hilbert polynomial $P_{\mathfrak{p}}$.
+Projective families have finer invariants than the dimension. Let $A$ be a Noetherian domain and $S = A[x_0, \dots, x_m]/J$ with a homogeneous ideal $J$, every $x_i$ of degree $1$. For a prime $\mathfrak{p}$ of $A$ the ring $S(\mathfrak{p}) = S \otimes_A k(\mathfrak{p})$ is a graded algebra over the field $k(\mathfrak{p})$, which describes the fibre over $\mathfrak{p}$. By @thm:hsam-hilbert it has a Hilbert polynomial $P_{\mathfrak{p}}$.
 
 ::: proposition prop:flt-hilbert (Flat graded rings have constant Hilbert functions)
 Let $A$, $J$ and $S$ be as above.
