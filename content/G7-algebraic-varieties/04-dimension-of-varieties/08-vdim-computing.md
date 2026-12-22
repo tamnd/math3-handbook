@@ -19,7 +19,7 @@ The first property implies the second. A set-theoretic complete intersection has
 The quadric cone $xz = y^2$ and the cubic surface $xw^2 - 2yzw + z^3 = 0$ in the chart $x = 1$. The cubic surface touches the cone along the twisted cubic, and they have no other common point. Of each surface you see a strip along the curve.
 :::
 
-::: proposition prop:vdim-twisted-cubic (Two equations for the twisted cubic)
+::: proposition prop:vdim-twisted-cubic (Two equations for the twisted cubic) {lean="none: the zero set of the two equations is a computation with points of P^3, and that the twisted cubic is not a complete intersection needs the minimal number of generators of its ideal, which Mathlib does not give"}
 Let $C = \{ [s^3 : s^2t : st^2 : t^3] \} \subseteq \mathbb{P}^3$ be the twisted cubic, over a field $k$ of any characteristic.
 
 1. $C = V(xz - y^2, \ xw^2 - 2yzw + z^3)$. So $C$ is a set-theoretic complete intersection.

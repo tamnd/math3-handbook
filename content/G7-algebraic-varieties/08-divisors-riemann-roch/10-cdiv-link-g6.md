@@ -10,7 +10,7 @@ Let $k = \mathbb{C}$. G6 Riemann Surfaces has the same theorem with the same let
 
 Let $C \subseteq \mathbb{P}^n$ be a smooth projective curve over $\mathbb{C}$. Near each point a uniformizer is a complex coordinate, by the theorem on implicit functions. So $C$ is a compact Riemann surface, if it is connected. For the connectedness we use the field. By G6, @thm:acrv-equivalence there is a compact Riemann surface $X$ whose field $\mathcal{M}(X)$ is isomorphic to $\mathbb{C}(C)$ over $\mathbb{C}$. By G6, @thm:acrv-algebraic we may take $X$ to be a smooth algebraic curve in some $\mathbb{P}^m$. It is connected, and by G6, @cor:acrv-rational-functions its meromorphic functions are the rational ones. It is irreducible, since these functions form a field. So $X$ is a smooth projective curve in our sense with the function field of $C$, and $C \cong X$ by @cor:cdiv-fields. An isomorphism is a homeomorphism in the usual topology too. So $C$ is connected.
 
-::: proposition prop:cdiv-link (The same divisors and the same genus)
+::: proposition prop:cdiv-link (The same divisors and the same genus) {lean="none: Mathlib has no compact Riemann surface of a complex smooth projective curve and no comparison of the two theories"}
 Let $C$ be a smooth projective curve over $\mathbb{C}$, regarded as a compact Riemann surface. Its meromorphic functions are its rational functions. The orders, the divisors, the spaces $L(D)$ and the canonical class are the same in both theories, and the genus is the number of handles.
 :::
 

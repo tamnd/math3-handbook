@@ -1,7 +1,7 @@
 ---
 title: "Những hệ quả đầu tiên"
 source: content/G7-algebraic-varieties/07-bezout-theorem/05-bzt-consequences.md
-source_hash: "956a1460"
+source_hash: "b06f3040"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 
 Chương 6 chứng minh kết quả tiếp theo bằng số chiều (@exr:pcrv-product).
 
-::: corollary cor:bzt-smooth-irreducible (Các đường cong trơn là bất khả quy)
+::: corollary cor:bzt-smooth-irreducible (Các đường cong trơn là bất khả quy) {lean="none: Mathlib has no Bezout's theorem for plane curves, which shows that two components meet in a singular point"}
 Cho $F$ là một dạng bậc ít nhất $1$ với $m_p(F) = 1$ tại mọi điểm $p$ của $V(F)$. Khi đó dạng $F$ bất khả quy, và đa tạp $V(F)$ cũng vậy. Đặc số là bất kỳ.
 :::
 
@@ -25,7 +25,7 @@ Trong mặt phẳng afin điều này sai: đường cong $y(y - 1) = 0$ là tr�
 
 Một điểm $p$ có giá $\frac{1}{2}m_p(m_p - 1)$: số này là $1$ với một điểm kép và $3$ với một điểm bội ba.
 
-::: proposition prop:bzt-singular-bound (Cận cho các điểm kỳ dị)
+::: proposition prop:bzt-singular-bound (Cận cho các điểm kỳ dị) {lean="none: Mathlib has no Bezout's theorem and no count of the conditions of multiple points, which this bound needs"}
 Cho $F$ là một đường cong bất khả quy bậc $d$, trong đặc số bất kỳ, và viết $m_p = m_p(F)$. Khi đó
 $$ \sum_{p \in V(F)} \tfrac{1}{2}m_p(m_p - 1) \;\le\; \tfrac{1}{2}(d - 1)(d - 2) . $$
 :::
@@ -49,7 +49,7 @@ Chứng minh dùng hai lần việc $F$ bất khả quy: một đường cong c�
 
 Theo Chương 6 các điểm uốn là các điểm chung của một đường cong và Hesse của nó. Vậy ta có thể đếm chúng.
 
-::: corollary cor:bzt-flexes (Số điểm uốn)
+::: corollary cor:bzt-flexes (Số điểm uốn) {lean="none: Mathlib has no Bezout's theorem and no intersection numbers of a curve with its Hessian, so the count of flexes has no statement there"}
 Cho $\operatorname{char} k = 0$, và cho $F$ là một đường cong trơn bậc $d \ge 2$. Với $p \in V(F)$ cho $T_p$ là tiếp tuyến. Khi đó $i_p(F, h_F) = i_p(F, T_p) - 2$ với mỗi $p \in V(F)$, và
 $$ \sum_{p \in V(F)} \bigl(i_p(F, T_p) - 2\bigr) = 3d(d - 2) . $$
 Vậy $F$ có $3d(d - 2)$ điểm uốn, nếu một điểm uốn $p$ được đếm $i_p(F, T_p) - 2$ lần.

@@ -1,7 +1,7 @@
 ---
 title: "Các tham số địa phương và chuỗi lũy thừa"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/05-tspc-parameters.md
-source_hash: "24c48196"
+source_hash: "1f4307a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Trên đường tròn, cho $\operatorname{char} k \ne 2$. Tại $p = (0, 1)$ ti�
 
 Bây giờ cho $f \in \mathcal{O}_{X,p}$. Hiệu $f - f(p)$ nằm trong $\mathfrak{m}_p$, vậy nó là $\sum_i c_iu_i$ sai khác một phần tử của $\mathfrak{m}_p^2$, với $c_i \in k$. Phần tử đó là một dạng toàn phương theo các $u_i$ với hệ số hằng, sai khác một phần tử của $\mathfrak{m}_p^3$. Ta tiếp tục theo cách này.
 
-::: proposition prop:tspc-power-series (Chuỗi Taylor tại một điểm trơn)
+::: proposition prop:tspc-power-series (Chuỗi Taylor tại một điểm trơn) {lean="none: Mathlib has no local ring of a variety at a smooth point, so the Taylor series in local parameters has no statement there"}
 Cho $u_1, \dots, u_r$ là các tham số địa phương tại điểm trơn $p$ của $X$. Với mỗi $f \in \mathcal{O}_{X,p}$ có đúng một chuỗi lũy thừa hình thức $T(f) \in k[[U_1, \dots, U_r]]$ với
 $$ f - T_m(f)(u_1, \dots, u_r) \in \mathfrak{m}_p^{m + 1} \qquad \text{với mọi } m \ge 0 , $$ {#eq:tspc-taylor}
 trong đó $T_m(f)$ là tổng các số hạng của $T(f)$ có bậc nhiều nhất là $m$. Ánh xạ $f \mapsto T(f)$ là một đồng cấu đơn ánh của các $k$-đại số.
@@ -53,7 +53,7 @@ Theo A7, @exr:rlr-completion, vành $k[[U_1, \dots, U_r]]$ là bổ sung đầy 
 Cho $X$ và $Y$ là các tập con đóng của những tập con mở của $\mathbb{A}^n$ hoặc của $\mathbb{P}^n$, và $p \in X \cap Y$. Các đa tạp $X$ và $Y$ *cắt nhau hoành* tại $p$ nếu $p$ là một điểm trơn của $X$ và của $Y$, và $T_pX + T_pY$ là toàn bộ không gian tiếp xúc $T_p\mathbb{A}^n$ hoặc $T_p\mathbb{P}^n$. Ta gọi một giao là một **giao hoành của các đa tạp** nếu nó hoành tại mỗi điểm chung.
 :::
 
-::: proposition prop:tspc-transversal (Các giao hoành là trơn)
+::: proposition prop:tspc-transversal (Các giao hoành là trơn) {lean="none: Mathlib has no dimension of a variety at a point that would bound the tangent space of an intersection from below"}
 Cho $X$ và $Y$ cắt nhau hoành tại $p$, với $r = \dim_p X$ và $s = \dim_p Y$. Khi đó $p$ là một điểm trơn của $X \cap Y$, $\dim_p(X \cap Y) = r + s - n$, và $T_p(X \cap Y) = T_pX \cap T_pY$.
 :::
 

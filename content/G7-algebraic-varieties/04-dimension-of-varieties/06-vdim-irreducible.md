@@ -12,7 +12,7 @@ $$ I = \{ (x, a) \in \mathbb{P}^n \times \mathbb{P}^n : a_0x_0 + \dots + a_nx_n 
 The fibre of the second projection over $a$ is the hyperplane itself, a $\mathbb{P}^{n - 1}$. So we expect that $I$ is irreducible of dimension $n + (n - 1) = 2n - 1$. For $n = 1$ this is true: $I$ is the graph of $[a_0 : a_1] \mapsto [-a_1 : a_0]$, a curve isomorphic to $\mathbb{P}^1$.
 :::
 
-::: theorem thm:vdim-irreducible (Irreducible by its fibres)
+::: theorem thm:vdim-irreducible (Irreducible by its fibres) {lean="none: Mathlib has no theorem on the dimension of fibres of morphisms of varieties, so this criterion for irreducibility has no statement there"}
 Let $\varphi : X \to Y$ be a surjective morphism of quasi-projective varieties that maps closed sets to closed sets, for example with $X$ projective (@cor:mrat-image). Suppose that $Y$ is irreducible and that all fibres of $\varphi$ are irreducible and have the same dimension $e$. Then $X$ is irreducible, and $\dim X = \dim Y + e$.
 :::
 
@@ -44,7 +44,7 @@ How many parameters has a matrix of rank $1$ and size $2 \times 3$? It is a prod
 The $2 \times 3$ matrices by rank, as a sketch. The zero matrix is a point, the matrices of rank at most $1$ form a variety of dimension $4$, and all matrices form $\mathbb{A}^6$.
 :::
 
-::: proposition prop:vdim-determinantal (Dimension of determinantal varieties)
+::: proposition prop:vdim-determinantal (Dimension of determinantal varieties) {lean="none: Mathlib has the variety of matrices of rank at most r only as a set, without its irreducibility and the dimension r(m + n - r)"}
 Let $0 \le r \le \min(m, n)$. The variety $M_r \subseteq \mathbb{A}^{mn}$ is irreducible, and
 $$ \dim M_r = r(m + n - r) , \qquad mn - \dim M_r = (m - r)(n - r) . $$ {#eq:vdim-determinantal}
 :::

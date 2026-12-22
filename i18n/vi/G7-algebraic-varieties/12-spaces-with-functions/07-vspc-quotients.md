@@ -1,7 +1,7 @@
 ---
 title: "Thương theo các nhóm hữu hạn"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/07-vspc-quotients.md
-source_hash: "dd0d6b6e"
+source_hash: "6beb0063"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Không gian nào có các điểm là các cặp $\{ p, -p \}$ gồm các điể
 
 Cho $X$ là một đa tạp afin và $G$ là một nhóm hữu hạn tác động lên $X$ bằng các tự đẳng cấu của đa tạp. Khi đó $G$ tác động lên $A = k[X]$ bởi $(gf)(p) = f(g^{-1}p)$. Các *bất biến* là các phần tử của đại số con $A^G = \{ f \in A : gf = f \text{ với mọi } g \in G \}$, tức là các hàm là hằng trên mỗi quỹ đạo.
 
-::: theorem thm:vspc-quotient (Thương theo một nhóm hữu hạn)
+::: theorem thm:vspc-quotient (Thương theo một nhóm hữu hạn) {lean="none: Mathlib has invariant rings, but not their finite generation for a finite group acting on an affine algebra, nor the quotient variety"}
 Cho một nhóm hữu hạn $G$ tác động lên đa tạp afin $X$, và đặt $A = k[X]$.
 
 1. Vành $A^G$ là một đại số afin, và $A$ là một đại số hữu hạn trên nó.
@@ -46,7 +46,7 @@ Với $n = 2$ đây là mặt nón. Với $n = 3$, chứng minh rằng không c�
 
 Cho một nhóm abel hữu hạn tác động tuyến tính lên $\mathbb{A}^n$, và cho $\operatorname{char} k$ không chia hết cấp của nó. Trong các tọa độ thích hợp nó tác động bằng các ma trận chéo, và ta tìm các bất biến bằng cách đếm số mũ. Viết nhóm này là $\mathbb{Z}/n_1 \times \dots \times \mathbb{Z}/n_r$, và cho phần tử sinh của nhân tử thứ $i$ nhân $x_j$ với $\omega_i^{w_{ij}}$, trong đó $\omega_i$ là một căn nguyên thủy bậc $n_i$ của $1$. Đơn thức $x^a$ là bất biến khi $\sum_j w_{ij}a_j \equiv 0 \pmod{n_i}$ với mọi $i$.
 
-::: proposition prop:vspc-noether-bound (Bậc của các phần tử sinh)
+::: proposition prop:vspc-noether-bound (Bậc của các phần tử sinh) {lean="none: Mathlib has no bound by the group order on the degrees of generators of invariant rings, so Noether's bound has no statement there"}
 Với một tác động như thế của một nhóm cấp $N$, vành các bất biến được sinh bởi các đơn thức bất biến có bậc nhiều nhất là $N$.
 :::
 
