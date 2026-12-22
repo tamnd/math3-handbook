@@ -9,7 +9,7 @@ reviewed_by: ""
 Một độ đo Borel hữu hạn $\mu$ trên $\mathbb{R}$ tách thành ba phần. Theo @thm:radn-lebesgue-decomposition, $\mu = \mu_{ac} + \mu_s$ với $\mu_{ac}$ liên tục tuyệt đối và $\mu_s$ kỳ dị đối với độ đo Lebesgue. Tập $C$ các nguyên tử của $\mu$ là đếm được, vì nhiều nhất $n \mu(\mathbb{R})$ điểm có khối lượng lớn hơn $\frac1n$. Đặt $\mu_{pp}(\Omega) = \mu(\Omega \cap C)$ và $\mu_{sc} = \mu_s - \mu_{pp}$. Khi đó $\mu_{sc}$ kỳ dị và không có nguyên tử, và
 $$ \mu = \mu_{pp} + \mu_{ac} + \mu_{sc} . $$ {#eq:spbd-three-parts}
 Độ đo phổ của các vectơ của $\mathcal{H}$ tách $\mathcal{H}$ theo cùng cách. Cho $E$ là độ đo giá trị phép chiếu của một toán tử tự liên hợp $A \in B(\mathcal{H})$, sao cho $\mu_x(\Omega) = \lVert E(\Omega) x \rVert^2$, và cho
-$$ \begin{aligned} \mathcal{H}_{pp} &= \{ x : E(C) x = x \text{ với một tập đếm được } C \text{ nào đó} \} , \\ \mathcal{H}_{ac} &= \{ x : E(N) x = 0 \text{ với mọi tập } N \text{ có độ đo Lebesgue không} \} , \\ \mathcal{H}_{sc} &= \{ x : E(N) x = x \text{ với một tập } N \text{ có độ đo không, và } E(\{t\}) x = 0 \text{ với mọi } t \} . \end{aligned} $$
+$$ \begin{aligned} \mathcal{H}_{pp} &= \{ x : E(C) x = x \text{ với một tập đếm được nào đó } C \} , \\ \mathcal{H}_{ac} &= \{ x : E(N) x = 0 \text{ với mọi tập có độ đo Lebesgue không } N \} , \\ \mathcal{H}_{sc} &= \{ x : E(N) x = x \text{ với một tập có độ đo không nào đó } N, \text{ và } E(\{t\}) x = 0 \text{ với mọi } t \} . \end{aligned} $$
 Vậy $x \in \mathcal{H}_{pp}$ khi $\mu_x$ là một tổng các nguyên tử, $x \in \mathcal{H}_{ac}$ khi $\mu_x$ liên tục tuyệt đối, và $x \in \mathcal{H}_{sc}$ khi $\mu_x$ kỳ dị và không có nguyên tử.
 
 ::: theorem thm:spbd-spectral-subspaces (Các không gian con phổ)
