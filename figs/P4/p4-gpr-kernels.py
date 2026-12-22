@@ -42,7 +42,8 @@ ALT = ("Four panels with three paths each on [0, 3]. (a) Rough paths that start 
 @figure("p4-gpr-kernels", size=(FULL, 3.4), panels=4, cols=2, aspect="auto", alt=ALT)
 def kernels(*panels):
     for p, (name, _), paths in zip(panels, KERNELS, PATHS):
-        p.axes(0, 3.1, -EDGE, EDGE, xlabel="t", ylabel="X_t", xticks=[1, 2, 3], yticks=[-2, 2], over=0.1)
+        p.axes(0, 3.1, -EDGE, EDGE, xlabel="t", ylabel="X_t", xticks=[0, 1, 2, 3], yticks=[-2, 0, 2], over=0.1,
+               origin=(0, -EDGE), zero="")
         for i, x in enumerate(paths):
             p.curve(pts(T, x), color=f"series{i + 1}", width=0.8)
         p.caption = name

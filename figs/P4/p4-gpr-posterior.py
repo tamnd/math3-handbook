@@ -29,13 +29,13 @@ assert max(np.abs(p).max() for p in PATHS) < 3
 
 ALT = ("Five data points, a smooth curve near them and a shaded band around the curve. The band is thin between the first "
        "and the last point and opens to nearly -2 and 2 on both sides. Three thin smooth curves stay close "
-       "together at the points and part where there are none.")
+       "together between these points and part on both sides.")
 
 
 @figure("p4-gpr-posterior", size=(FULL, 2.4), aspect="auto", alt=ALT)
 def toy(c):
-    c.axes(-1, 7.15, -2.7, 2.7, xlabel="t", ylabel="", xticks=[1, 2, 3, 4, 5, 6, 7], yticks=[-2, -1, 1, 2],
-           over=0.1, origin=(-1, 0), zero="0")
+    c.axes(-1, 7.15, -2.7, 2.7, xlabel="t", ylabel="", xticks=[-1, 0, 1, 2, 3, 4, 5, 6, 7],
+           yticks=[-2, -1, 0, 1, 2], over=0.1, origin=(-1, -2.7), zero="")
     c.region(band(S, MEAN - 1.96 * SD, MEAN + 1.96 * SD), color="muted", k=0.8)
     for p in PATHS:
         c.curve(pts(S, p), color="muted", width=0.5)

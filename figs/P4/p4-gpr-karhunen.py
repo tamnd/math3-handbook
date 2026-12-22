@@ -29,7 +29,7 @@ if __name__ == "__main__":
     print("range", LOW, TOP, "end", FIFTY[-1])
 
 ALT = ("(a) Four sine curves that start at 0 and reach 1.41 or -1.41 at 1, with 1, 3, 5 and 7 quarters of a wave. "
-       "(b) A rough path and a smooth curve that follows its large shape.")
+       "(b) A path with many small waves and a smooth curve that follows its large shape.")
 
 
 @figure("p4-gpr-karhunen", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

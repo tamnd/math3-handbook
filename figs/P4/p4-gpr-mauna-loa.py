@@ -29,7 +29,7 @@ for p, want in ((LONG, ["2.30", "50", "3.98", "3.01"]), (SHORT, ["0.98", "117", 
 
 ALT = ("Two panels from 2016 to 2025, each with a wavy shaded band around a wavy curve that rises, and with dots for "
        "the measured months. (a) The band is narrow, and in the later years most dots lie above it. (b) The band gets "
-       "wide with the years. The dots lie in its upper half and nearly all are inside.")
+       "wide with the years. Most dots lie in its upper half and nearly all are inside.")
 
 
 @figure("p4-gpr-mauna-loa", size=(FULL, 2.5), panels=2, aspect="auto", alt=ALT)

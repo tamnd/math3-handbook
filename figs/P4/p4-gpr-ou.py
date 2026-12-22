@@ -26,13 +26,13 @@ TOP = max(abs(x) for p in PATHS for x in p)
 assert TOP < 4.6
 
 ALT = ("Three rough paths on [0, 6] that start at 4, 0 and -4. The outer two move toward 0 along two dashed curves. "
-       "After the time 3 all three move around 0, for the most part inside a shaded band from -1.96 to 1.96.")
+       "After the time 3 all three are for the most part inside a shaded band from -1.96 to 1.96.")
 
 
 @figure("p4-gpr-ou", size=(FULL, 2.4), aspect="auto", alt=ALT)
 def ou(c):
-    c.axes(0, 6.2, -4.8, 4.8, xlabel="t", ylabel="X_t", xticks=[1, 2, 3, 4, 5, 6], yticks=[-4, -2, 2, 4], over=0.12,
-           halo=True)
+    c.axes(0, 6.2, -4.8, 4.8, xlabel="t", ylabel="X_t", xticks=[0, 1, 2, 3, 4, 5, 6],
+           yticks=[-4, -2, 0, 2, 4], over=0.12, origin=(0, -4.8), zero="")
     c.region(band([0, 6], [-1.96, -1.96], [1.96, 1.96]), color="muted", k=0.85)
     for s in (4, -4):
         c.curve(pts(T, s * np.exp(-T)), color="ink", width=0.7, dash="dashed")

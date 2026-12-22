@@ -33,9 +33,9 @@ ALT = ("Three paths on [0, 1] that start at 0 and have the same large shape. (a)
 
 @figure("p4-gpr-fbm", size=(FULL, 2.0), panels=3, aspect="auto", alt=ALT)
 def fbm(*panels):
-    lo, hi = float(np.floor(LOW)), float(np.ceil(TOP))
+    lo, hi = float(LOW) - 0.15, float(TOP) + 0.1
     for i, (p, h, x) in enumerate(zip(panels, HS, PATHS)):
-        p.axes(0, 1.05, lo, hi, xlabel="t", ylabel="X_t", xticks=[0.5, 1],
-               yticks=[v for v in range(int(lo), int(hi) + 1) if v], over=0.06, halo=True)
+        p.axes(0, 1.05, lo, hi, xlabel="t", ylabel="X_t", xticks=[0, 0.5, 1], yticks=[0, 1], over=0.06,
+               origin=(0, lo), zero="")
         p.curve(pts(np.concatenate([[0.0], T]), x), color="accent", width=0.6)
         p.caption = f"$H = {h}$"

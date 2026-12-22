@@ -26,8 +26,10 @@ ALT = ("(a) Two even curves with the value 1 at 0. The curve of the exponential 
 @figure("p4-gpr-spectral", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def spectral(a, b):
     t = np.linspace(-4, 4, 321)
-    a.axes(-4.2, 4.2, 0, 1.08, xlabel="t", ylabel="r(t)", xticks=[-4, -2, 2, 4], yticks=[0.5, 1], over=0.06)
-    b.axes(-4.2, 4.2, 0, 0.45, xlabel="x", ylabel="", xticks=[-4, -2, 2, 4], yticks=[0.2, 0.4], over=0.025)
+    a.axes(-4.2, 4.2, 0, 1.08, xlabel="t", ylabel="r(t)", xticks=[-4, -2, 0, 2, 4], yticks=[0.5, 1], over=0.06,
+           origin=(-4.2, 0), zero="")
+    b.axes(-4.2, 4.2, 0, 0.45, xlabel="x", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[0.2, 0.4], over=0.025,
+           origin=(-4.2, 0), zero="")
     for i, dash in enumerate(("solid", "dashed")):
         a.curve(pts(t, R[i](t)), color=f"series{i + 1}", width=1.0, dash=dash)
         b.curve(pts(t, F[i](t)), color=f"series{i + 1}", width=1.0, dash=dash)

@@ -25,8 +25,8 @@ ALT = ("(a) Four rough paths that start at 0 and spread, with a band that opens 
 def bridge(a, b):
     u = np.sin(np.linspace(0, np.pi / 2, 60)) ** 2
     for p, paths, sd, name in ((a, B, np.sqrt(u), "Brownian motion"), (b, X, np.sqrt(u * (1 - u)), "bridges")):
-        p.axes(0, 1.04, -2.4, 2.4, xlabel="t", ylabel="B_t" if p is a else "X_t", xticks=[0.5, 1], yticks=[-2, -1, 1, 2],
-               over=0.05, halo=True)
+        p.axes(0, 1.04, -2.4, 2.4, xlabel="t", ylabel="B_t" if p is a else "X_t", xticks=[0, 0.5, 1],
+               yticks=[-2, -1, 0, 1, 2], over=0.05, origin=(0, -2.4), zero="")
         p.region(band(u, -1.96 * sd, 1.96 * sd), color="muted", k=0.85)
         for i, x in enumerate(paths):
             p.curve(pts(T, x), color=f"series{i + 1}", width=0.6)
