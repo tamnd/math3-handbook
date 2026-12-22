@@ -8950,3 +8950,74 @@
   home: G13/05-properties-of-morphisms/09-mph-computing
   prerequisites: [quasi-finite-morphism, finite-morphism-schemes, open-immersion-schemes]
   mathlib: AlgebraicGeometry.Scheme.Hom.exists_isIso_morphismRestrict_toNormalization
+- id: diagonal-morphism
+  term:
+    en: diagonal morphism
+    vi: cấu xạ đường chéo
+  forms:
+    en: [diagonal morphisms]
+    vi: [các cấu xạ đường chéo]
+  home: G13/06-separated-and-proper/02-vlc-separated
+  prerequisites: [fibre-product-of-schemes, immersion-of-schemes]
+  mathlib: CategoryTheory.Limits.pullback.diagonal
+- id: separated-morphism
+  term:
+    en: separated morphism
+    vi: cấu xạ tách
+  forms:
+    en: [separated morphisms]
+    vi: [các cấu xạ tách]
+  home: G13/06-separated-and-proper/02-vlc-separated
+  prerequisites: [diagonal-morphism, closed-immersion-schemes]
+  mathlib: AlgebraicGeometry.IsSeparated
+- id: specialization-of-points
+  term:
+    en: specialization of points
+    vi: phép đặc biệt hóa các điểm
+  forms:
+    en: [specialization, specializations]
+    vi: [phép đặc biệt hóa, điểm đặc biệt hóa]
+  home: G13/06-separated-and-proper/04-vlc-specialization
+  prerequisites: [generic-point, scheme]
+  mathlib: Specializes
+- id: valuative-criterion-separated
+  term:
+    en: valuative criterion of separatedness
+    vi: tiêu chuẩn định giá của tính tách
+  home: G13/06-separated-and-proper/05-vlc-valuative-separated
+  prerequisites: [separated-morphism, valuation-ring, quasi-separated-scheme]
+  mathlib: AlgebraicGeometry.IsSeparated.eq_valuativeCriterion
+- id: universally-closed-morphism
+  term:
+    en: universally closed morphism
+    vi: cấu xạ đóng phổ dụng
+  forms:
+    en: [universally closed morphisms, universally closed]
+    vi: [các cấu xạ đóng phổ dụng, đóng phổ dụng]
+  home: G13/06-separated-and-proper/06-vlc-proper
+  prerequisites: [base-change-of-scheme]
+  mathlib: AlgebraicGeometry.UniversallyClosed
+- id: proper-morphism
+  term:
+    en: proper morphism of schemes
+    vi: cấu xạ riêng các lược đồ
+  forms:
+    en: [proper morphism, proper morphisms]
+    vi: [cấu xạ riêng, các cấu xạ riêng]
+  home: G13/06-separated-and-proper/06-vlc-proper
+  prerequisites: [separated-morphism, finite-type-morphism, universally-closed-morphism]
+  mathlib: AlgebraicGeometry.IsProper
+- id: valuative-criterion-proper
+  term:
+    en: valuative criterion of properness
+    vi: tiêu chuẩn định giá của tính riêng
+  home: G13/06-separated-and-proper/07-vlc-valuative-proper
+  prerequisites: [proper-morphism, valuative-criterion-separated]
+  mathlib: AlgebraicGeometry.IsProper.eq_valuativeCriterion
+- id: nagata-compactification
+  term:
+    en: "Nagata's compactification theorem"
+    vi: định lý compact hóa Nagata
+  home: G13/06-separated-and-proper/08-vlc-curves
+  prerequisites: [proper-morphism, open-immersion-schemes]
+  mathlib: none
