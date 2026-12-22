@@ -67,6 +67,27 @@ Input: bounded complexes $X$, $Y$, $Z$ of vector spaces over $\mathbb{F}_p$, wit
 :::
 
 ```go file=examples/A10/tria/octahedron.go region=octahedron
+    o.F = func(i int) Matrix { // (x, y) -> (x, vy)
+        return blocks([]int{X(i + 1), Z(i)}, []int{X(i + 1), Y(i)},
+            one(X(i+1)), nil,
+            nil, v(i))
+    }
+    o.G = func(i int) Matrix { // (x, z) -> (ux, z)
+        return blocks([]int{Y(i + 1), Z(i)}, []int{X(i + 1), Z(i)},
+            u(i+1), nil,
+            nil, one(Z(i)))
+    }
+    o.H = func(i int) Matrix { // (y, z) -> (0, y)
+        return blocks([]int{X(i + 2), Y(i + 1)}, []int{Y(i + 1), Z(i)},
+            nil, nil,
+            one(Y(i+1)), nil)
+    }
+    o.C = lexh.Cone(o.P, o.R, o.F)
+    o.Psi = func(i int) Matrix { // (x', y', x, z) -> (y' + ux, z)
+        return blocks([]int{Y(i + 1), Z(i)}, []int{X(i + 2), Y(i + 1), X(i + 1), Z(i)},
+            nil, one(Y(i+1)), u(i+1), nil,
+            nil, nil, nil, one(Z(i)))
+    }
 ```
 
 The test takes $500$ random pairs $(u, v)$. It checks that all maps are morphisms of complexes, the equations @eq:tria-octahedron, and $1 - \sigma\psi = dH + Hd$.

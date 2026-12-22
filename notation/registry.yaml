@@ -5600,6 +5600,8 @@ symbols:
     concept: topology
     volume: G1
     local:
+      - scope: A10/11-triangulated-categories
+        meaning: a triangulated category
       - scope: G2/03-space-isometries
         meaning: the tetrahedral group, the rotation group of a regular tetrahedron with centre 0
       - meaning: the tail σ-algebra of a sequence
@@ -5853,6 +5855,9 @@ symbols:
     meaning: the Baire space of sequences, the product of countably many copies of the discrete space N
     concept: baire-sequence-space
     volume: G1
+    local:
+      - scope: A10/11-triangulated-categories
+        meaning: a triangulated subcategory of a triangulated category
   # G1 Topology, Chapter 12
   - latex: '\operatorname{ev}'
     meaning: the evaluation map, ev(f, x) = f(x)
@@ -11822,4 +11827,23 @@ symbols:
     volume: A10
   - latex: 'H_{II}^{p,q}(C)'
     meaning: 'the cohomology of the columns of a double complex C at the place (p, q)'
+    volume: A10
+  # A10 Homological Algebra, Chapter 11
+  - latex: 'K_0(\mathcal{T})'
+    meaning: 'the Grothendieck group of a triangulated category T'
+    volume: A10
+  - latex: '\mathcal{C}[S^{-1}]'
+    meaning: 'the localization of a category C at a class S of morphisms'
+    concept: localization-of-category
+    volume: A10
+  - latex: 'S_{\mathcal{N}}'
+    meaning: 'the morphisms of a triangulated category whose third object is in the subcategory N'
+    volume: A10
+  - latex: '\mathcal{T}/\mathcal{N}'
+    meaning: 'the Verdier quotient of a triangulated category T by a triangulated subcategory N'
+    concept: verdier-quotient
+    volume: A10
+  - latex: '\operatorname{hocolim} X_n'
+    meaning: 'the homotopy colimit of a sequence, the third object of the triangle of 1 - j'
+    concept: homotopy-colimit-sequence
     volume: A10

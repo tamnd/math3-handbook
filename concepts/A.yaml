@@ -7977,3 +7977,102 @@
     vi: [các dãy phổ Künneth]
   home: A10/09-double-filtered/06-dbcx-kunneth
   prerequisites: [spectral-sequence-double-complex, tor-functor, kunneth-complexes, flat-module]
+- id: triangulated-category
+  term:
+    en: triangulated category
+    vi: phạm trù tam giác
+  forms:
+    en: [triangulated categories]
+    vi: [các phạm trù tam giác]
+  home: A10/11-triangulated-categories/02-tria-axioms
+  prerequisites: [additive-category, shift-of-complex, homotopy-category-complexes]
+- id: distinguished-triangle
+  term:
+    en: distinguished triangle
+    vi: tam giác phân biệt
+  forms:
+    en: [distinguished triangles]
+    vi: [các tam giác phân biệt]
+  home: A10/11-triangulated-categories/02-tria-axioms
+  prerequisites: [triangulated-category, cone-of-morphism]
+- id: octahedral-axiom
+  term:
+    en: octahedral axiom
+    vi: tiên đề bát diện
+  forms:
+    en: [axiom of the octahedron]
+    vi: [tiên đề về bát diện]
+  home: A10/11-triangulated-categories/02-tria-axioms
+  prerequisites: [distinguished-triangle]
+- id: homological-functor
+  term:
+    en: homological functor
+    vi: hàm tử đồng điều
+  forms:
+    en: [homological functors]
+    vi: [các hàm tử đồng điều]
+  home: A10/11-triangulated-categories/04-tria-homological
+  prerequisites: [distinguished-triangle, abelian-category]
+- id: triangulated-functor
+  term:
+    en: triangulated functor
+    vi: hàm tử tam giác
+  forms:
+    en: [triangulated functors]
+    vi: [các hàm tử tam giác]
+  home: A10/11-triangulated-categories/04-tria-homological
+  prerequisites: [distinguished-triangle, additive-functor]
+- id: compact-object-triangulated
+  term:
+    en: compact object
+    vi: vật compact
+  forms:
+    en: [compact objects]
+    vi: [các vật compact]
+  home: A10/11-triangulated-categories/04-tria-homological
+  prerequisites: [triangulated-category, coproduct]
+- id: localization-of-category
+  term:
+    en: localization of a category
+    vi: địa phương hóa của một phạm trù
+  forms:
+    en: [localizations of categories]
+    vi: [địa phương hóa của các phạm trù]
+  home: A10/11-triangulated-categories/05-tria-fractions
+  prerequisites: [category, functor]
+- id: calculus-of-fractions
+  term:
+    en: calculus of fractions
+    vi: phép tính phân thức
+  forms:
+    en: [calculus of right fractions]
+    vi: [các phép tính phân thức]
+  home: A10/11-triangulated-categories/05-tria-fractions
+  prerequisites: [localization-of-category]
+- id: thick-subcategory
+  term:
+    en: thick subcategory
+    vi: phạm trù con dày
+  forms:
+    en: [thick subcategories]
+    vi: [các phạm trù con dày]
+  home: A10/11-triangulated-categories/06-tria-verdier
+  prerequisites: [triangulated-category, full-subcategory]
+- id: verdier-quotient
+  term:
+    en: Verdier quotient
+    vi: thương Verdier
+  forms:
+    en: [Verdier quotients, quotient of Verdier]
+    vi: [các thương Verdier]
+  home: A10/11-triangulated-categories/06-tria-verdier
+  prerequisites: [thick-subcategory, calculus-of-fractions]
+- id: homotopy-colimit-sequence
+  term:
+    en: homotopy colimit of a sequence
+    vi: đối giới hạn đồng luân của một dãy
+  forms:
+    en: [homotopy colimits of sequences, telescope of a sequence]
+    vi: [đối giới hạn đồng luân của các dãy]
+  home: A10/11-triangulated-categories/07-tria-limits
+  prerequisites: [distinguished-triangle, filtered-colimit]

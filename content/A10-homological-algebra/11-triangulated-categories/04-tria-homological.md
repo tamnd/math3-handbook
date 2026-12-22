@@ -39,7 +39,7 @@ $$ c\,F(v') = v\varepsilon_Y, \qquad wc = \varepsilon_X[1]\,\varphi_{GX}\,F(w') 
 We take transposes. The first equation becomes $c^\flat v' = Gv$. In the second one the left side becomes $G(w)c^\flat$ and the right side $\chi_X w'$. So $\psi_X G(w) c^\flat = w'$, and $(1, 1, c^\flat)$ is a morphism of triangles
 $$ (Gu, v', w') \longrightarrow (Gu,\ Gv,\ \psi_X G(w)) . $$
 
-We show that $c^\flat$ is an isomorphism. Apply $\operatorname{Hom}(S, -)$. The first triangle gives an exact sequence. The second one gives, up to the isomorphisms of the adjunction and $\psi$, the sequence of the groups $\operatorname{Hom}(FS, X)$, $\operatorname{Hom}(FS, Y)$, $\operatorname{Hom}(FS, Z)$, $\operatorname{Hom}(FS, X[1])$ and $\operatorname{Hom}(FS, Y[1])$, which is exact by @prop:tria-long-exact. By the five lemma $\operatorname{Hom}(S, c^\flat)$ is bijective for each $S$, so $c^\flat$ is an isomorphism. By TR1 the second triangle is distinguished.
+We show that $c^\flat$ is an isomorphism. Apply $\operatorname{Hom}(S, -)$. The first triangle gives an exact sequence. By the adjunction and $\psi$ the second one gives the sequence @eq:tria-hom-out for $W = FS$ and the triangle $(u, v, w)$. It is exact too. By the five lemma $\operatorname{Hom}(S, c^\flat)$ is bijective for each $S$, so $c^\flat$ is an isomorphism. By TR1 the second triangle is distinguished.
 
 The opposite category of a triangulated category is triangulated, with the inverse shift. So the statement for a left adjoint follows.
 :::

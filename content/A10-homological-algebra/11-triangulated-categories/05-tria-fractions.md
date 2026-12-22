@@ -7,7 +7,7 @@ title: Inverting morphisms
 A ring $R$ has fractions with denominators in a set $S$. A category has them too, with a class of morphisms as denominators.
 
 ::: definition def:tria-localization (Localization of a category)
-Let $S$ be a class of morphisms of a category $\mathcal{C}$. A **localization of a category** $\mathcal{C}$ at $S$ is a functor $Q\colon \mathcal{C} \to \mathcal{C}[S^{-1}]$ that sends each $s \in S$ to an isomorphism, such that every functor $F$ on $\mathcal{C}$ with this property is $\bar{F}Q$ for exactly one functor $\bar{F}$ on $\mathcal{C}[S^{-1}]$.
+Let $S$ be a class of morphisms of a category $\mathcal{C}$. A **localization of a category** $\mathcal{C}$ at $S$ is a functor $Q\colon \mathcal{C} \to \mathcal{C}[S^{-1}]$ that sends each $s \in S$ to an isomorphism, and that is universal: every functor $F$ on $\mathcal{C}$ with this property is $\bar{F}Q$ for exactly one functor $\bar{F}$.
 :::
 
 A morphism of $\mathcal{C}[S^{-1}]$ is a chain of morphisms and of inverses, such as $f_1 s_1^{-1} f_2 s_2^{-1}$. In general it is hard to see when two chains are equal. Two conditions make one denominator enough.

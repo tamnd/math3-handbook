@@ -5,7 +5,7 @@ title: The quotient of Verdier
 ## Subcategories
 
 ::: definition def:tria-thick (Triangulated and thick subcategories)
-A *triangulated subcategory* $\mathcal{N}$ of a triangulated category $\mathcal{T}$ is a full subcategory that contains $0$, is closed under isomorphisms and under the shifts $[1]$ and $[-1]$, and contains the third object of a distinguished triangle whenever it contains the first two. It is a **thick subcategory** if it also contains $X$ and $Y$ whenever it contains $X \oplus Y$.
+A *triangulated subcategory* $\mathcal{N}$ of a triangulated category $\mathcal{T}$ is a full subcategory that contains $0$ and is closed under isomorphisms and under the shifts $[1]$ and $[-1]$. If it contains the first two objects of a distinguished triangle, it also contains the third one. It is a **thick subcategory** if it also contains $X$ and $Y$ whenever it contains $X \oplus Y$.
 :::
 
 By TR2 it then contains all three objects of a distinguished triangle if it contains any two of them. For an abelian category $\mathcal{A}$ the acyclic complexes form a thick subcategory of $\mathsf{K}(\mathcal{A})$. More generally, @exr:tria-kernel does this for each homological functor.
