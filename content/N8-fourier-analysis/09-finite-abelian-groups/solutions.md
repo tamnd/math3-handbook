@@ -151,5 +151,7 @@ example (N : ℕ) [NeZero N] (Φ : ZMod N → ℂ) :
   ZMod.dft_dft Φ
 ```
 
+The code was checked with Lean 4.36.0 and Mathlib.
+
 The plain sum is $N$ times our transform on $\mathbb{Z}/N\mathbb{Z}$. Two transforms give the factor $N^2$, and $N^2 \cdot \frac1N = N$.
 :::
