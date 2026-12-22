@@ -1,6 +1,7 @@
 package classgroup
 
 import (
+	"fmt"
 	"math"
 	"slices"
 	"testing"
@@ -129,6 +130,7 @@ func TestCbrt7(t *testing.T) {
 // the same order.
 func TestTable(t *testing.T) {
 	count, sizes := map[int]int{}, map[int64]int{}
+	groups := map[string][]int64{} // the fields of each group that is not cyclic
 	for d := int64(-200); d <= 200; d++ {
 		if !squarefree(d) && d != -1 {
 			continue
@@ -139,8 +141,8 @@ func TestTable(t *testing.T) {
 		}
 		// Search larger elements until the relations give the order h.
 		size, free, prod := int64(2), 0, 0
+		var factors []int64
 		for ; size <= 32; size *= 2 {
-			var factors []int64
 			_, _, free, factors = Group(ideals.Quadratic(d), Bound(2, r2Of(d), discOf(d)), size)
 			prod = 1
 			for _, f := range factors {
@@ -154,11 +156,15 @@ func TestTable(t *testing.T) {
 			t.Errorf("d = %d: relation matrix gives free %d and order %d, want %d", d, free, prod, h)
 		}
 		sizes[size]++
+		if len(factors) > 1 {
+			groups[fmt.Sprint(factors)] = append(groups[fmt.Sprint(factors)], d)
+		}
 		if d < 0 {
 			count[h]++
 		}
 	}
 	t.Logf("fields by the size of the search: %v", sizes)
+	t.Logf("groups that are not cyclic: %v", groups)
 	want := map[int]int{1: 9, 2: 14, 3: 6, 4: 27, 5: 6, 6: 10, 7: 2, 8: 21, 9: 1, 10: 9, 11: 1, 12: 7, 13: 1, 14: 4, 16: 3, 20: 1}
 	for h, n := range want {
 		if count[h] != n {

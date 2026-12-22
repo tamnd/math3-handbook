@@ -2143,3 +2143,51 @@
     vi: [định lý hữu hạn của Hermite]
   home: T2/05-geometry-of-numbers/08-geon-hermite
   prerequisites: [minkowski-convex-body-theorem, canonical-embedding-number-field]
+
+# T2 Algebraic Number Theory, Chapter 6
+- id: class-number-field
+  term:
+    en: class number of a number field
+    vi: số lớp của một trường số
+  forms:
+    en: [class number, class numbers, class numbers of number fields]
+    vi: [số lớp, các số lớp của trường số]
+  home: T2/06-class-group/02-fcls-finite
+  prerequisites: [ideal-class-group, ring-of-integers]
+  mathlib: NumberField.classNumber
+- id: finiteness-of-class-group
+  term:
+    en: finiteness of the class group
+    vi: tính hữu hạn của nhóm lớp
+  forms:
+    en: [finiteness of class groups]
+    vi: [tính hữu hạn của các nhóm lớp]
+  home: T2/06-class-group/02-fcls-finite
+  prerequisites: [ideal-class-group, minkowski-bound, norm-of-ideal]
+- id: class-group-relation-matrix
+  term:
+    en: relation matrix of a class group
+    vi: ma trận quan hệ của nhóm lớp
+  forms:
+    en: [relation matrices of class groups]
+    vi: [các ma trận quan hệ của nhóm lớp]
+  home: T2/06-class-group/04-fcls-machine
+  prerequisites: [ideal-class-group, finiteness-of-class-group, integer-smith-form]
+- id: s-integers
+  term:
+    en: S-integer
+    vi: S-số nguyên
+  forms:
+    en: [S-integers, ring of S-integers]
+    vi: [các S-số nguyên, vành các S-số nguyên]
+  home: T2/06-class-group/06-fcls-s-integers
+  prerequisites: [ring-of-integers, dedekind-domain, ring-localization, prime-of-number-field]
+- id: hurwitz-division-lemma
+  term:
+    en: Hurwitz's division lemma
+    vi: bổ đề chia của Hurwitz
+  forms:
+    en: [Hurwitz's lemma]
+    vi: [bổ đề Hurwitz]
+  home: T2/06-class-group/07-fcls-second-proof
+  prerequisites: [number-field, integral-basis, ring-of-integers]

@@ -1,0 +1,11 @@
+key: hurwitz1919
+type: article
+authors: [Adolf Hurwitz]
+title: Der Euklidische Divisionssatz in einem endlichen algebraischen Zahlkörper
+journal: Mathematische Zeitschrift
+volume: 3
+year: 1919
+pages: 123-126
+doi: 10.1007/BF01292601
+open: false
+note: In German. A weak form of the division with remainder that holds in the integers of every number field. The finiteness of the class group follows from it.
