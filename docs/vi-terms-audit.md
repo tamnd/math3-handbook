@@ -1090,6 +1090,21 @@ P4 Chapter 5 (Poisson point processes) chose these words. The registry gives đ�
 | aftershocks; horse kicks; corps-year | dư chấn; bị ngựa đá; quân đoàn-năm |
 | monotone class argument | lập luận lớp đơn điệu |
 
+P4 Chapter 6 (continuous-time Markov chains and queues) chose these words. The registry gives thời điểm bùng nổ, xích tối tiểu, quá trình Yule, phương trình lùi Kolmogorov, phương trình tiến Kolmogorov, xích đều hóa, hàng đợi M/M/c, đảo thời gian của xích, định lý Burke and mạng Jackson. A server is người phục vụ, as in P3 and the P4 front matter. The jump rates $q(x, y)$ and the birth, death and service rates of a chain are tốc độ; a Poisson, arrival or outside rate stays cường độ, as for the rate of a Poisson process.
+
+| English | Vietnamese |
+|---|---|
+| offered load; load | tải đưa đến; cường độ tải |
+| agent; help desk; call centre; caller | nhân viên; tổng đài hỗ trợ; trung tâm cuộc gọi; người gọi |
+| station; open network; product form | trạm; mạng mở; dạng tích |
+| traffic equations; routing matrix | các phương trình lưu lượng; ma trận định tuyến |
+| total rate; outside rate | cường độ tổng; cường độ từ bên ngoài |
+| Erlang's formula; Kendall's notation | công thức Erlang; ký hiệu Kendall |
+| embedded Markov chain; pure birth chain; uniformization | xích Markov nhúng; xích sinh thuần túy; phép đều hóa |
+| reversed Q-matrix; equilibrium | ma trận Q đảo thời gian; trạng thái cân bằng |
+| arrival; departure; flow into, out of | lần đến; lần rời đi; dòng chảy vào, ra |
+| difference quotient; integral test | tỉ sai phân; tiêu chuẩn tích phân |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
