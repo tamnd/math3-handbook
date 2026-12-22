@@ -58,8 +58,6 @@ Let $x^\ast, y^\ast, z^\ast$ be the dual basis of the Heisenberg algebra $\mathf
 The cochains of the Heisenberg algebra with values in $k$. The one differential that is not $0$ takes $z^\ast$ to $-x^\ast y^\ast$. These two cochains drop out, and the colored ones are a basis of the cohomology.
 :::
 
-The class of $x^\ast z^\ast$ gives an extension of $\mathfrak{h}$ by $k$ of dimension $4$, with a new element $w$ and $[x, z] = w$.
-
 ::: check chk:lieh-low
 1. Find a derivation of $\mathfrak{h}$ into $\mathfrak{h}$ that is not inner.
 2. Is every extension of $\mathfrak{b}$ by the trivial module $k$ split?

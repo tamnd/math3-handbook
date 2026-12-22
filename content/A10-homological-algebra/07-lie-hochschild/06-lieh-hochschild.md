@@ -6,7 +6,7 @@ title: Hochschild cohomology
 
 Let $A$ be an algebra over $k$. An *$A$-bimodule* is a vector space $M$ with a left and a right action of $A$, such that $(am)b = a(mb)$. Both actions of $k$ agree. For example $A$ is a bimodule, and so is $\operatorname{Hom}_k(M, N)$ for left modules $M$ and $N$, with $(afb)(m) = a f(bm)$. Put
 $$ A^e = A \otimes_k A^{\mathrm{op}} , $$ {#eq:lieh-enveloping-algebra}
-the *enveloping algebra* of the associative algebra $A$. A bimodule is the same as a left $A^e$-module, with $(a \otimes b)m = amb$. So a bimodule is a module over a ring, and again we have $\operatorname{Ext}$.
+the *enveloping algebra* of the associative algebra $A$. A bimodule is the same as a left $A^e$-module, with $(a \otimes b)m = amb$.
 
 For the bimodule $M$ let $C^n(A, M) = \operatorname{Hom}_k(A^{\otimes n}, M)$ be the space of $n$-linear maps, and put
 $$ \begin{aligned} (bf)(a_1, \dots, a_{n+1}) = {} & a_1 f(a_2, \dots, a_{n+1}) + \sum_{i=1}^{n} (-1)^i f(\dots, a_ia_{i+1}, \dots) \\ & + (-1)^{n+1} f(a_1, \dots, a_n)\,a_{n+1} . \end{aligned} $$ {#eq:lieh-b}
@@ -55,11 +55,9 @@ The following conditions are equivalent.
 ::: proof
 Let $\mu\colon A \otimes_k A \to A$ be the product. It is a surjective homomorphism of bimodules, and $A \otimes_k A$ is free over $A^e$.
 
-*1 implies 3* and *3 implies 4* are clear from @thm:lieh-ext.
+*1 implies 3* and *3 implies 4* follow from @thm:lieh-ext.
 
-*4 implies 2.* Let $I = \ker \mu$, a bimodule. The map $D(a) = 1 \otimes a - a \otimes 1$ has values in $I$, and
-$$ aD(b) + D(a)b = a \otimes b - ab \otimes 1 + 1 \otimes ab - a \otimes b = D(ab) . $$
-So $D$ is a derivation into $I$. By 4 there is $q \in I$ with $D(a) = aq - qa$. Put $p = 1 \otimes 1 + q$. Then $\mu(p) = 1$ and $ap - pa = a \otimes 1 - 1 \otimes a + D(a) = 0$.
+*4 implies 2.* Let $I = \ker \mu$, a bimodule. The map $D(a) = 1 \otimes a - a \otimes 1$ is a derivation into $I$, since $aD(b) + D(a)b = a \otimes b - ab \otimes 1 + 1 \otimes ab - a \otimes b$. By 4 there is $q \in I$ with $D(a) = aq - qa$. Put $p = 1 \otimes 1 + q$. Then $\mu(p) = 1$ and $ap - pa = a \otimes 1 - 1 \otimes a + D(a) = 0$.
 
 *2 implies 1.* The map $s\colon A \to A \otimes_k A$ with $s(a) = ap$ is a homomorphism of bimodules, and $\mu s = 1$. So $A$ is a direct summand of a free $A^e$-module.
 :::

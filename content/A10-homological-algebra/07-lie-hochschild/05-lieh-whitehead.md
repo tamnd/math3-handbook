@@ -41,9 +41,7 @@ The scalar $\tfrac12m(m + 2)$ of the Casimir element on $V(m)$. It is $0$ only f
 :::
 
 ::: theorem thm:lieh-whitehead (Whitehead's lemmas for $\mathfrak{sl}_2$)
-Let $M$ be an $\mathfrak{sl}_2$-module of finite dimension over a field of characteristic $0$. Then
-$$ H^1(\mathfrak{sl}_2, M) = 0 \quad \text{and} \quad H^2(\mathfrak{sl}_2, M) = 0 . $$
-If $M$ is simple and not trivial, then $H^q(\mathfrak{sl}_2, M) = 0$ for all $q$.
+Let $M$ be an $\mathfrak{sl}_2$-module of finite dimension over a field of characteristic $0$. Then $H^1(\mathfrak{sl}_2, M) = 0$ and $H^2(\mathfrak{sl}_2, M) = 0$. If $M$ is simple and not trivial, then $H^q(\mathfrak{sl}_2, M) = 0$ for all $q$.
 :::
 
 ::: proof

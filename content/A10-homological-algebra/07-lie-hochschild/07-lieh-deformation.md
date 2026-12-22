@@ -45,7 +45,7 @@ For $A = k[x]/(x^2)$ let $\ast$ be the product with $x \ast x = t$. The opening 
 :::
 
 ::: figure fig:lieh-table {fig=a10-lieh-table width=0.95}
-The multiplication tables of $k[x]/(x^2)$, of its deformation with $x^2 = t$, and of $k \times k$ in the basis $1$ and $x = (1, -1)$. 
+The multiplication tables of $k[x]/(x^2)$, of its deformation with $x^2 = t$, and of $k \times k$ in the basis $1$ and $x = (1, -1)$.
 :::
 
 ## Obstructions

@@ -52,9 +52,7 @@ as graded rings.
 ::: example ex:lieh-casimir (An element that commutes)
 Let the characteristic of $k$ be different from $2$. In $U(\mathfrak{sl}_2)$ put
 $$ c = ef + fe + \tfrac12 h^2 = 2fe + h + \tfrac12 h^2 . $$ {#eq:lieh-casimir}
-This is the *Casimir element* of $\mathfrak{sl}_2$. The map $u \mapsto [e, u]$ is a derivation of $U(\mathfrak{sl}_2)$, so
-$$ [e, c] = eh + he + \tfrac12(-2eh - 2he) = 0 . $$
-In the same way $[f, c] = -hf - fh + \tfrac12(2fh + 2hf) = 0$. Also $[h, ef] = 2ef - 2ef = 0$ and $[h, fe] = 0$. So $c$ commutes with all of $U(\mathfrak{sl}_2)$.
+This is the *Casimir element* of $\mathfrak{sl}_2$. The map $u \mapsto [e, u]$ is a derivation of $U(\mathfrak{sl}_2)$, so $[e, c] = eh + he + \tfrac12(-2eh - 2he) = 0$. In the same way $[f, c] = -hf - fh + \tfrac12(2fh + 2hf) = 0$. Also $[h, ef] = 2ef - 2ef = 0$ and $[h, fe] = 0$. So $c$ commutes with all of $U(\mathfrak{sl}_2)$.
 :::
 
 ::: check chk:lieh-lie

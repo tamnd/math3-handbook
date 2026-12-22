@@ -9,8 +9,7 @@ $$ M^{\mathfrak{g}} = \{m \in M : xm = 0 \text{ for all } x \in \mathfrak{g}\} =
 The functor $M \mapsto M^{\mathfrak{g}}$ is left exact.
 
 ::: definition def:lieh-cohomology (Lie algebra cohomology)
-The **Lie algebra cohomology** of $\mathfrak{g}$ with values in $M$ is given by the right derived functors of the invariants:
-$$ H^q(\mathfrak{g}, M) = \operatorname{Ext}^q_{U(\mathfrak{g})}(k, M) \qquad (q \geq 0) . $$
+The **Lie algebra cohomology** of $\mathfrak{g}$ with values in $M$ is $H^q(\mathfrak{g}, M) = \operatorname{Ext}^q_{U(\mathfrak{g})}(k, M)$ for $q \geq 0$, the right derived functors of the invariants.
 :::
 
 To compute it we need a projective resolution of $k$ over $U = U(\mathfrak{g})$. If $\mathfrak{g}$ is abelian with the basis $x_1, \dots, x_n$, then $U = k[x_1, \dots, x_n]$, and the Koszul complex $U \otimes \Lambda^\bullet(\mathfrak{g})$ is a free resolution (@thm:exto-koszul-regular). For a general $\mathfrak{g}$ one correction is enough. Put $V_q = U \otimes_k \Lambda^q(\mathfrak{g})$ and
@@ -18,7 +17,7 @@ $$ \begin{aligned} d(u \otimes x_1 \wedge \dots \wedge x_q) = {} & \sum_{i} (-1)
 The hat means that the factor is left out. If two neighbours $x_i$ and $x_{i+1}$ are equal, then the terms on the right are $0$ or cancel in pairs, so $d$ is well defined on $\Lambda^q(\mathfrak{g})$. It is a homomorphism of left $U$-modules. @fig:lieh-complex shows the terms for $n = 3$.
 
 ::: figure fig:lieh-complex {fig=a10-lieh-complex width=0.95}
-The complex for a Lie algebra with the basis $x, y, z$. Each arrow takes one factor out of the exterior product and puts it into $U$. The dashed arrows are the correction by the bracket, for $[x, y] = z$ and the other brackets $0$.
+The complex for a Lie algebra with the basis $x, y, z$. Each arrow takes one factor out of the exterior product and puts it into $U$. The dashed arrow is the correction by the bracket $[x, y] = z$. The other brackets are $0$.
 :::
 
 ::: lemma lem:lieh-homotopy (Two operators)
@@ -60,9 +59,7 @@ $H^q(\mathfrak{g}, M) = 0$ for $q > \dim \mathfrak{g}$. If $\dim M$ is finite, t
 This is @thm:talg-exterior-basis.
 
 ::: example ex:lieh-affine (The algebra of dimension 2)
-Take $\mathfrak{b}$ with $[x, y] = y$, and let $k_\lambda$ be the module of dimension $1$ with $x$ acting as $\lambda \in k$ and $y$ as $0$. The complex is $k \to k^2 \to k$. For $m \in k_\lambda$ we have $(dm)(x) = \lambda m$ and $(dm)(y) = 0$. For $f \in C^1$
-$$ (df)(x, y) = \lambda f(y) - 0 - f(y) = (\lambda - 1)f(y) . $$
-So the dimensions of $H^0, H^1, H^2$ are $1, 1, 0$ for $\lambda = 0$, then $0, 1, 1$ for $\lambda = 1$, and $0, 0, 0$ for all other $\lambda$.
+Take $\mathfrak{b}$ with $[x, y] = y$, and let $k_\lambda$ be the module of dimension $1$ with $x$ acting as $\lambda \in k$ and $y$ as $0$. The complex is $k \to k^2 \to k$. For $m \in k_\lambda$ we have $(dm)(x) = \lambda m$ and $(dm)(y) = 0$. For $f \in C^1$ we have $(df)(x, y) = \lambda f(y) - f(y) = (\lambda - 1)f(y)$. So the dimensions of $H^0, H^1, H^2$ are $1, 1, 0$ for $\lambda = 0$, then $0, 1, 1$ for $\lambda = 1$, and $0, 0, 0$ for all other $\lambda$.
 :::
 
 ::: algorithm alg:lieh-ce (Cohomology of a Lie algebra)
