@@ -29,7 +29,7 @@ Không có một lý thuyết chung cho mọi phương trình đạo hàm riêng
 Khi học xong cuốn sách, bạn có thể:
 
 - phân loại một phương trình tuyến tính cấp hai là eliptic, parabolic hay hyperbolic, và tìm các đường cong đặc trưng của nó;
-- giải một phương trình cấp một bằng phương pháp đặc trưng, và tìm thời điểm nghiệm bị vỡ;
+- giải một phương trình cấp một bằng phương pháp đường đặc trưng, và tìm thời điểm nghiệm bị vỡ;
 - chứng minh tính chất giá trị trung bình và nguyên lý cực đại trong $\mathbb{R}^n$, và dùng chúng cho tính duy nhất và cho các đánh giá sai số;
 - viết các hàm Green của một nửa không gian và của một quả cầu, và giải bài toán Dirichlet trong một quả cầu;
 - giải bài toán Cauchy cho phương trình truyền nhiệt, và nói vì sao tính duy nhất cần một điều kiện về độ tăng của nghiệm;

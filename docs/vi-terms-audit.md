@@ -2866,7 +2866,7 @@ The N9 front matter chose these words. The registry has no N9 concepts yet; it g
 | partial differential equation; model equation | phương trình đạo hàm riêng; phương trình mẫu |
 | wave equation; Laplace equation | phương trình sóng; phương trình Laplace |
 | elliptic, parabolic, hyperbolic | eliptic, parabolic, hyperbolic |
-| characteristic curve; method of characteristics | đường cong đặc trưng (đường đặc trưng); phương pháp đặc trưng |
+| characteristic curve; method of characteristics | đường cong đặc trưng (đường đặc trưng); phương pháp đường đặc trưng |
 | maximum principle; energy method | nguyên lý cực đại; phương pháp năng lượng |
 | heat kernel; fundamental solution | nhân nhiệt; nghiệm cơ bản |
 | Poisson's formula; Kirchhoff's formula; Hopf-Lax formula | công thức Poisson; công thức Kirchhoff; công thức Hopf-Lax |

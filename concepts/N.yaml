@@ -8969,10 +8969,10 @@
 - id: transport-equation
   term:
     en: transport equation
-    vi: phương trình vận tải
+    vi: phương trình vận chuyển
   forms:
     en: [transport equations]
-    vi: [các phương trình vận tải]
+    vi: [các phương trình vận chuyển]
   home: N9/02-transport-characteristics/01-pfo-opening
   prerequisites: [directional-derivative, vector-field]
   mathlib: none
@@ -9026,10 +9026,10 @@
 - id: upwind-scheme
   term:
     en: upwind scheme
-    vi: sơ đồ ngược dòng
+    vi: lược đồ ngược gió
   forms:
     en: [upwind schemes]
-    vi: [các sơ đồ ngược dòng]
+    vi: [các lược đồ ngược gió]
   home: N9/02-transport-characteristics/08-pfo-upwind
   prerequisites: [transport-equation, courant-number]
   mathlib: none
@@ -9054,10 +9054,10 @@
 - id: elliptic-pde
   term:
     en: elliptic equation
-    vi: phương trình elliptic
+    vi: phương trình eliptic
   forms:
     en: [elliptic equations]
-    vi: [các phương trình elliptic]
+    vi: [các phương trình eliptic]
   home: N9/01-examples-classification/03-pcl-two-variables
   prerequisites: [order-of-pde, quadratic-form]
   mathlib: none
