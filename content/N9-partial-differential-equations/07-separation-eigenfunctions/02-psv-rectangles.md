@@ -32,11 +32,11 @@ The first two factors are positive inside. So the membrane rests where $\cos\alp
 The **nodal set** of a continuous function $u$ on an open set $U$ is the set of the points $x \in U$ with $u(x) = 0$.
 :::
 
+@fig:psv-square-modes shows four members of the family. All of them sound the same tone, so the tone does not determine the nodal set. Sand on a vibrating plate collects on such lines.
+
 ::: figure fig:psv-square-modes {fig=n9-psv-square-modes width=0.95}
 Nodal sets on the square $(0, \pi)^2$ for the eigenvalue $5$: the function @eq:psv-five with $\alpha = 0$, $\frac\pi8$, $\frac\pi4$ and $\frac{3\pi}{4}$. It is positive on the dark part and negative on the light part.
 :::
-
-@fig:psv-square-modes shows four members of the family. All of them sound the same tone, so the tone does not determine the nodal set. Sand on a vibrating plate collects on such lines.
 
 ## A plate with one warm side
 

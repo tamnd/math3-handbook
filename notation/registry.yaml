@@ -252,6 +252,8 @@ symbols:
         meaning: the polydisc of radius r about 0 in C^n, as P_r
       - scope: N8/12-applications-to-differential-equations
         meaning: the Poisson kernel for the half-plane, P_y(x) = y/(pi (x^2 + y^2))
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the Legendre polynomial of degree l, as P_l
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -350,6 +352,8 @@ symbols:
         meaning: the largest proper submodule of the Verma module M(lambda), as N(lambda)
       - scope: A7/10-valuations-dedekind
         meaning: the norm N(I) of a nonzero ideal I of a Dedekind domain A, the number of elements of A/I, and the norm a^2 - d b^2 of a + b sqrt(d)
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the number of the Dirichlet eigenvalues that are at most lambda, as N(lambda)
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -2322,6 +2326,8 @@ symbols:
         meaning: the set of the common zeros in k^n of the polynomials in an ideal J, an affine variety, as V(J)
       - scope: P4/07-renewal-theory
         meaning: the drift function V(j) = j; in exercises the mean number of renewals of the stationary renewal process
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the energy space of the open set U, as V(U)
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -2833,6 +2839,8 @@ symbols:
         meaning: the map to a projective space given by a basis of L(D), as \varphi_D
       - scope: G6/06-riemann-roch
         meaning: the functional r -> <r, omega> of a meromorphic differential omega, as \varphi_\omega
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the eigenfunction for the Dirichlet eigenvalue number k, with norm 1, as \varphi_k
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -3393,6 +3401,9 @@ symbols:
     meaning: the matrix of the standard alternating form on F^{2m}, with the blocks I_m and -I_m
     concept: symplectic-basis
     volume: A2
+    local:
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the Bessel function of the integer order m
   - latex: '\operatorname{Pf}(.)'
     meaning: the Pfaffian of an alternating matrix of even order, with \det A = \operatorname{Pf}(A)^2
     concept: alternating-form
@@ -4266,6 +4277,8 @@ symbols:
         meaning: 'the left unitor of a monoidal category, from $I \otimes A$ to $A$'
       - scope: C5/09-spectral-clustering
         meaning: the j-th smallest eigenvalue of a graph Laplacian, as lambda_j
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the Dirichlet eigenvalue number k, in increasing order with repetition, as \lambda_k
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -5043,6 +5056,8 @@ symbols:
         meaning: the set of the prime ideals of a ring that do not contain an element f, a basic open set, as D(f)
       - scope: N7/10-compact-spectral-theorem
         meaning: the energy form D(y, z) of a Sturm-Liouville problem
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the integral of the product of the gradients of u and v, as D(u, v)
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -9078,6 +9093,9 @@ symbols:
     meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
     concept: reproducing-kernel-hilbert-space
     volume: C5
+    local:
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the harmonic homogeneous polynomials of degree l on R^3, as \mathcal{H}_l
   - latex: 'z(.)'
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
@@ -9948,6 +9966,9 @@ symbols:
     meaning: the value of an error
     concept: error-evaluator-polynomial
     volume: D5
+    local:
+      - scope: N9/07-separation-eigenfunctions
+        meaning: the part of degree l of a function on the sphere
   # A9 Lie Algebras, Chapter 8
   - latex: '\operatorname{Inv}(.)'
     meaning: the set of the positive roots that an element w of the Weyl group sends to negative roots
@@ -10187,3 +10208,16 @@ symbols:
     meaning: the heat kernel on R^n at a complex time z with positive real part
     concept: heat-kernel
     volume: N8
+  # N9 Partial Differential Equations, Chapter 7
+  - latex: 'j_{.,.}'
+    meaning: the positive zero number k of the Bessel function J_m, as j_{m,k}
+    concept: bessel-function
+    volume: N9
+  - latex: 'e^{t\Delta}'
+    meaning: the map from the start to the solution of the heat equation at the time t
+    concept: heat-equation
+    volume: N9
+  - latex: '\lambda_1^h'
+    meaning: the smallest eigenvalue of the five-point matrix with the step h
+    concept: dirichlet-eigenvalue
+    volume: N9

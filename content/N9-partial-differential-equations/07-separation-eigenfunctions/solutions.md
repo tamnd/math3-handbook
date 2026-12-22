@@ -227,6 +227,7 @@ The quotient of $N$ and $\frac\lambda4$ goes from $0.84$ to $0.98$. With the sec
 The derivative of the wave in $x$ is found first as a function, and then once more at the point.
 
 ```lean
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
@@ -245,7 +246,7 @@ theorem rod_mode (n : ℕ) (x t : ℝ) :
   have h2 := ((hasDerivAt_id x).const_mul (n : ℝ)).cos.mul_const (n : ℝ)
   have h3 := h2.const_mul (exp (-(n : ℝ) ^ 2 * t))
   have h4 := ((hasDerivAt_id t).const_mul (-(n : ℝ) ^ 2)).exp.mul_const (sin (n * x))
-  refine ⟨?_, by simp, by rw [show sin ((n : ℝ) * π) = 0 from by simp, mul_zero]⟩
+  refine ⟨?_, by simp, by simp⟩
   rw [h1]
   have h3' := h3.deriv
   have h4' := h4.deriv

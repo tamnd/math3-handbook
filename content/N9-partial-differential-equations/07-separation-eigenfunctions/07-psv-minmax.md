@@ -31,11 +31,11 @@ Let $U$ and $U'$ be bounded, open and not empty.
 
 This is **domain monotonicity**. The reason is that a function in $V(U)$, extended by $0$, is a function in $V(U')$ with the same integrals. So a larger set has more trial spaces. @exr:psv-monotone asks for the details. It also shows that the statement is false for insulated boundaries.
 
+@fig:psv-monotone shows the order for a square between two discs. The first eigenvalues are $4 j_{0,1}^2 = 23.13$ for the small disc, $2\pi^2 = 19.74$ for the square, and $2 j_{0,1}^2 = 11.57$ for the large disc.
+
 ::: figure fig:psv-monotone {fig=n9-psv-monotone width=0.9}
 (a) The unit square between its inscribed disc of radius $\frac12$ and its circumscribed disc of radius $\frac{1}{\sqrt2}$. (b) The first four eigenvalues of the three sets, from top to bottom for the inscribed disc, the square and the circumscribed disc. In each place $k$ the largest set has the lowest value.
 :::
-
-@fig:psv-monotone shows the order for a square between two discs. The first eigenvalues are $4 j_{0,1}^2 = 23.13$ for the small disc, $2\pi^2 = 19.74$ for the square, and $2 j_{0,1}^2 = 11.57$ for the large disc.
 
 ## Upper bounds from trial functions
 
