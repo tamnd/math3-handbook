@@ -1,7 +1,7 @@
 ---
 title: Hạng tensor và phép nhân ma trận nhanh
 source: content/A2-advanced-linear-algebra/11-tensor-products/07-tp-rank.md
-source_hash: "bf386a74"
+source_hash: "b6b80a7b"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Thời gian của phép nhân phổ thông `Plain` và của `Strassen` với ng
 ## Số mũ của phép nhân ma trận
 
 ::: definition def:tp-omega (Số mũ của phép nhân ma trận)
-**Số mũ của phép nhân ma trận** trên một trường $F$ là số $\omega$, cận dưới đúng của mọi $\tau$ sao cho hai ma trận $n \times n$ trên $F$ có thể nhân với nhau bằng $O(n^{\tau})$ phép cộng, phép trừ và phép nhân trong $F$.
+**Số mũ của phép nhân ma trận** trên một trường $F$ là cận dưới đúng $\omega$ của mọi $\tau$ sao cho hai ma trận $n \times n$ trên $F$ có thể nhân với nhau bằng $O(n^{\tau})$ phép cộng, phép trừ và phép nhân trong $F$.
 :::
 
 Tích có $n^2$ phần tử và mỗi phần tử cần ít nhất một phép tính, nên $2 \le \omega \le 3$. Thuật toán Strassen cho $\omega \le \log_2 7$. Cùng chứng minh đó đúng cho mọi thuật toán song tuyến tính.

@@ -144,6 +144,8 @@ symbols:
         meaning: the spectral norm of a matrix, its largest singular value
       - scope: N2
         meaning: the Euclidean norm of a vector of R^n, and the operator norm of a linear map or a matrix
+      - scope: G6/04-hodge-decomposition
+        meaning: the norm of a square integrable 1-form
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -2074,6 +2076,8 @@ symbols:
         meaning: the Euclidean group of the plane, as E(2)
       - meaning: the group of the points of an elliptic curve E with coordinates in a field K, with the point O, as E(K)
         scope: T4
+      - scope: G6/04-hodge-decomposition
+        meaning: the Dirichlet energy of a function u, the integral of u_x^2 + u_y^2, as E(u)
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -6695,6 +6699,8 @@ symbols:
         meaning: the total energy T + U of a motion
       - scope: C8/02-lagrangian-mechanics
         meaning: the energy function of a Lagrangian, the sum of v^i dL/dv^i minus L
+      - scope: G6/04-hodge-decomposition
+        meaning: the closure of the forms df with f smooth of compact support
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -7581,6 +7587,9 @@ symbols:
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
     volume: P3
+    local:
+      - scope: G6/04-hodge-decomposition
+        meaning: the completion of the smooth 1-forms with compact support on a Riemann surface X, as L^2(X)
   - latex: '\mathbb{P}_Y'
     meaning: the law of Y
     volume: P3
@@ -8025,6 +8034,19 @@ symbols:
   - latex: '\operatorname{per}_{.}'
     meaning: the period map of a closed 1-form omega, from H_1(X, Z) to C, as per_omega
     concept: period-of-closed-form
+    volume: G6
+  # G6 Riemann Surfaces, Chapter 4
+  - latex: 'A^1_c(.)'
+    meaning: the smooth complex 1-forms with compact support on a Riemann surface X, as A^1_c(X)
+    concept: square-integrable-form
+    volume: G6
+  - latex: '\mathcal{H}(.)'
+    meaning: the space of the harmonic differentials of finite norm on a Riemann surface X, as \mathcal{H}(X)
+    concept: harmonic-differential
+    volume: G6
+  - latex: 'E^\star'
+    meaning: the closure of the forms star df with f of compact support, in the square integrable 1-forms; E is the closure of the forms df
+    concept: square-integrable-form
     volume: G6
   # C5 Data Analysis, Chapter 9
   - latex: '\operatorname{RatioCut}(.)'

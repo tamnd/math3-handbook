@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/11-tensor-products/exercises.md
-source_hash: "730c527d"
+source_hash: "fe538ff3"
 translator: agent
 reviewed_by: ""
 ---
@@ -141,7 +141,7 @@ Biến $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ thành một không gian vec
 :::
 
 ::: exercise exr:tp-winograd {level=4 source=winograd1971}
-Chứng minh rằng tensor $\langle 2, 2, 2 \rangle$ của @eq:tp-matmul-tensor có hạng đúng bằng 7: không có thuật toán song tuyến tính nào nhân hai ma trận cỡ $2 \times 2$ bằng sáu phép nhân. Hãy theo bài báo của Winograd. Một cách là bắt đầu từ một phân tích có sáu số hạng, chọn một phép nhân có dạng tuyến tính theo $A$ khác không, và thu hẹp $A$ vào hạt nhân của dạng đó, để còn lại một ánh xạ song tuyến tính với ít phép nhân hơn. Việc đếm các đầu ra mà ánh xạ này vẫn phải tạo ra sẽ dẫn tới mâu thuẫn.
+Chứng minh rằng tensor $\langle 2, 2, 2 \rangle$ của @eq:tp-matmul-tensor có hạng đúng bằng 7: không có thuật toán song tuyến tính nào nhân hai ma trận cỡ $2 \times 2$ bằng sáu phép nhân. Hãy theo bài báo của Winograd. Một cách là bắt đầu từ một phân tích có sáu số hạng và chọn một phép nhân có dạng tuyến tính theo $A$ khác không. Sau đó thu hẹp $A$ vào hạt nhân của dạng đó, để còn lại một ánh xạ song tuyến tính với ít phép nhân hơn. Việc đếm các đầu ra mà ánh xạ này vẫn phải tạo ra sẽ dẫn tới mâu thuẫn.
 :::
 
 ::: exercise exr:tp-alphatensor {level=4 source=fawzi2022 compute=true}

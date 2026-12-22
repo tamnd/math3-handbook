@@ -1,7 +1,7 @@
 ---
 title: Liên thông Galois
 source: content/F6-category-theory/06-adjunctions/06-adj-galois.md
-source_hash: "80ca9f5e"
+source_hash: "5114a6cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một liên thông Galois là một phép liên hợp $f \dashv g$ giữa các p
 2. *Ảnh.* Với một ánh xạ giữa các tập $f \colon X \to Y$, $f_\ast \dashv f^\ast \dashv \forall_f$, như trong @sec:adj-gallery.
 3. *Bao đóng.* Cho $X$ là một không gian tôpô, cho $\mathcal{F}$ là tập sắp thứ tự bộ phận các tập đóng của nó và cho $j \colon \mathcal{F} \to \mathcal{P}(X)$ là phép bao hàm. Với một tập con $A$ và một tập đóng $C$, $\overline{A} \subseteq C$ khi và chỉ khi $A \subseteq C$, vì $\overline{A}$ là tập đóng nhỏ nhất chứa $A$. Vậy bao đóng là liên hợp trái của $j$.
 
-Hai liên thông cổ điển đảo ngược thứ tự. Cho $k$ là một trường. Với một tập $S$ các đa thức trong $k[x_1, \dots, x_n]$, cho $V(S) \subseteq k^n$ là tập các không điểm chung của chúng, và với một tập $A \subseteq k^n$, cho $I(A)$ là tập các đa thức triệt tiêu trên $A$. Khi đó $A \subseteq V(S)$ khi và chỉ khi $S \subseteq I(A)$. Cả hai điều kiện đều nói rằng mỗi đa thức của $S$ triệt tiêu tại mỗi điểm của $A$. Tương tự, với một mở rộng trường $L/K$, một trường trung gian $E$ nằm trong trường cố định của một nhóm $H$ các tự đẳng cấu của $L$ trên $K$ khi và chỉ khi mỗi phần tử của $H$ cố định $E$. Đây là liên thông của lý thuyết Galois, mà A5 nghiên cứu, và nó đã đặt tên cho khái niệm này.
+Hai liên thông cổ điển đảo ngược thứ tự. Cho $k$ là một trường. Với một tập $S$ các đa thức trong $k[x_1, \dots, x_n]$, cho $V(S) \subseteq k^n$ là tập các không điểm chung của chúng, và với một tập $A \subseteq k^n$, cho $I(A)$ là tập các đa thức triệt tiêu trên $A$. Khi đó $A \subseteq V(S)$ khi và chỉ khi $S \subseteq I(A)$. Cả hai điều kiện đều nói rằng mỗi đa thức của $S$ triệt tiêu tại mỗi điểm của $A$. Tương tự, cho $L/K$ là một mở rộng trường, $E$ là một trường trung gian và $H$ là một nhóm các tự đẳng cấu của $L$ trên $K$. Khi đó $E$ nằm trong trường cố định của $H$ khi và chỉ khi mỗi phần tử của $H$ cố định $E$. Đây là liên thông của lý thuyết Galois, mà A5 nghiên cứu, và nó đã đặt tên cho khái niệm này.
 
 ## Các phần tử đóng
 

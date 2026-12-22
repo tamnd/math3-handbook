@@ -82,7 +82,7 @@ This holds where $t \neq 0$ and $G_s \neq 0$. Where $t \neq 0$ and $G_t \neq 0$,
 For the Klein quartic $f = x^3 y + y^3 + x$, $d = 4$ and $f_y = x^3 + 3 y^2$. The three differentials $dx/f_y$, $x \, dx/f_y$ and $y \, dx/f_y$ are holomorphic and linearly independent, and the genus is $3$. On the Fermat curve $x^d + y^d = 1$, $f_y = d \, y^{d - 1}$. So the forms $x^a y^b \, dx/y^{d - 1}$ with $a + b \leq d - 3$ are holomorphic. For $d = 3$ this is the one form $dx/y^2$.
 :::
 
-In both families the number found is the genus $g$. By @exr:sdf-upper-bound $\dim \Omega(X) \leq g$, so @eq:sdf-hyperelliptic-differentials is a basis of $\Omega(X)$, and the $\omega_P$ are all of $\Omega(C)$. Chapter 6 proves $\dim \Omega(X) = g$ for each compact surface $X$ of genus $g$.
+In both families the number found is the genus $g$. By @exr:sdf-upper-bound $\dim \Omega(X) \leq g$, so @eq:sdf-hyperelliptic-differentials is a basis of $\Omega(X)$, and the $\omega_P$ are all of $\Omega(C)$. Chapter 4 proves $\dim \Omega(X) = g$ for each compact surface $X$ of genus $g$.
 
 ::: check chk:sdf-holomorphic
 1. Find the orders of $z^2 \, dz/(z - 1)$ at each point of $\mathbb{P}^1$.

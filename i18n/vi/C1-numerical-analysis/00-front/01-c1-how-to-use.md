@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/C1-numerical-analysis/00-front/01-c1-how-to-use.md
-source_hash: "217529ea"
+source_hash: "0b832b4b"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Học xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho sinh viên năm thứ hai đại học đã học xong N2 Giải tích nhiều biến và A2 Đại số tuyến tính nâng cao, và do đó cả N1 Giải tích, A1 Đại số tuyến tính và F1 Chứng minh. Sách cũng dành cho kỹ sư, nhà khoa học và lập trình viên dùng phần mềm số và muốn biết vì sao nó hoạt động và khi nào nó thất bại. C3 Đại số tuyến tính số và C13 Phương pháp Monte Carlo bắt đầu từ nó, và qua C3 nó dẫn tới C10 Phương trình đạo hàm riêng số.
 
-Bạn cần N2 và A2, và qua chúng là N1, A1 và F1. Cuốn sách này dùng một số chương của chúng nhiều nhất. Từ N1, sách dùng Chương 8 về định lý giá trị trung bình, Chương 9 về định lý Taylor với phần dư và Chương 13 về các phương pháp số. Sách cũng dùng Chương 14 về hội tụ đều và định lý xấp xỉ Weierstrass, và Chương 17 về phương trình vi phân. Từ N2, sách dùng Chương 1 về chuẩn và Chương 4 và 5 về đạo hàm của một ánh xạ của $\mathbb{R}^n$. Từ A1, sách dùng Chương 2 và 3 về phép khử và phân tích LU, Chương 10 đến 13 về tính trực giao, bình phương tối thiểu, ma trận đối xứng và số điều kiện, và Mục 8.8 về phương pháp lũy thừa. Từ A2, sách dùng Chương 7 về ma trận đồng hành, Mục 8.7 về biến đổi Fourier rời rạc, Chương 13 về bán kính phổ và về các cận của trị riêng, và Chương 14 về những bước đầu của đại số tuyến tính số. Nhiều bạn đọc cũng đã đọc N3 Giải tích thực, D12 Thuật toán và P1 Xác suất. Cuốn sách này không cần chúng, nhưng nó chỉ ra nơi chúng gặp nhau. Hãy làm bài kiểm tra @sec:c1-are-you-ready trước. Bài này mất khoảng 45 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn cần N2 và A2, và qua chúng là N1, A1 và F1. Cuốn sách này dùng một số chương của chúng nhiều nhất. Từ N1, sách dùng Chương 8 về định lý giá trị trung bình, Chương 9 về định lý Taylor với phần dư và Chương 13 về các phương pháp số. Sách cũng dùng Chương 14 về hội tụ đều và định lý xấp xỉ Weierstrass, và Chương 17 về phương trình vi phân. Từ N2, sách dùng Chương 1 về chuẩn và Chương 4 và 5 về đạo hàm của một ánh xạ của $\mathbb{R}^n$. Từ A1, sách dùng Chương 2 và 3 về phép khử và phân tích LU, và Mục 8.8 về phương pháp lũy thừa. Sách cũng dùng Chương 10 đến 13 về tính trực giao, bình phương tối thiểu, ma trận đối xứng và số điều kiện. Từ A2, sách dùng Chương 7 về ma trận đồng hành và Mục 8.7 về biến đổi Fourier rời rạc. Sách cũng dùng Chương 13 về bán kính phổ và về các cận của trị riêng, và Chương 14 về những bước đầu của đại số tuyến tính số. Nhiều bạn đọc cũng đã đọc N3 Giải tích thực, D12 Thuật toán và P1 Xác suất. Cuốn sách này không cần chúng, nhưng nó chỉ ra nơi chúng gặp nhau. Hãy làm bài kiểm tra @sec:c1-are-you-ready trước. Bài này mất khoảng 45 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 
@@ -70,7 +70,7 @@ Phần I, Chương 1 và 2, đưa ra nền tảng. Phần này mô hình hóa sa
 
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và mỗi lộ trình dẫn tới một nhóm các cuốn sách sau.
 
-- Lộ trình cốt lõi, cho một học kỳ: Chương 1 và 2, Mục 3.1 đến 3.5, 4.3 đến 4.5, 5.1 đến 5.4, 6.1 đến 6.5, 7.1 đến 7.3, 8.1 đến 8.3 và 8.6, và Chương 10 và 11.
+- Lộ trình cốt lõi, cho một học kỳ: Chương 1 và 2 và các Mục 3.1 đến 3.5, 4.3 đến 4.5, 5.1 đến 5.4 và 6.1 đến 6.5. Sau đó là Mục 7.1 đến 7.3, 8.1 đến 8.3 và 8.6, và Chương 10 và 11.
 - Lộ trình đến cột mốc: Mục 1.1 đến 1.6, 2.3, 3.1, 3.4 và 6.1, và Chương 10 đến 12.
 - Lộ trình xấp xỉ, trước N3 Giải tích thực và các phương pháp phổ của C10: Chương 1 và Chương 3 đến 6.
 - Lộ trình đại số tuyến tính, trước C3 Đại số tuyến tính số: Chương 1 và Chương 7 đến 9.
