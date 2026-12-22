@@ -6,7 +6,11 @@ A telephone call is recorded beside a power cable. The voice lies between 300 an
 
 A better filter keeps every tone from 300 Hz up at its full strength and weakens every tone up to 100 Hz by a factor of 100. How many taps does it need? Can a filter remove the low tones completely?
 
-The answer to the second question is no, if the filter uses only the present and the past. So we must say which errors we accept. The chapter has three ways to find a short filter within them: a window, least squares, and the smallest largest error.
+The answer to the second question is no, if the filter uses only the present and the past. So we must say which errors we accept (@fig:fltr-specification). The chapter has three ways to find a short filter within them: a window, least squares, and the smallest largest error.
+
+::: figure fig:fltr-specification {fig=c6-fltr-specification width=1}
+(a) The gain of a low-pass filter with 11 taps. It stays in the two shaded regions: within $\delta_p$ of $1$ on the passband, and at most $\delta_s$ on the stopband. (b) The gain of another filter with 11 taps. In @exr:fltr-read you read its bands and errors.
+:::
 
 In the last two sections the signal and the noise are both random. We compute the filter that brings the record as close as possible to the signal. Then a filter finds these taps by itself, one sample at a time.
 

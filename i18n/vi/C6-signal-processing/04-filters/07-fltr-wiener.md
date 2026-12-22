@@ -1,7 +1,7 @@
 ---
 title: "Bộ lọc tốt nhất chống nhiễu"
 source: content/C6-signal-processing/04-filters/07-fltr-wiener.md
-source_hash: "00000000"
+source_hash: "b7d9bfb5"
 translator: agent
 reviewed_by: ""
 ---

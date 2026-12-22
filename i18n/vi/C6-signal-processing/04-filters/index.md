@@ -1,7 +1,7 @@
 ---
 title: "Bộ lọc"
 source: content/C6-signal-processing/04-filters/index.md
-source_hash: "05e964c3"
+source_hash: "ff21d76d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,11 @@ Một cuộc điện thoại được ghi bên cạnh một dây điện. Giọn
 
 Một bộ lọc tốt hơn giữ nguyên độ mạnh của mọi âm từ 300 Hz trở lên và làm mọi âm từ 100 Hz trở xuống yếu đi 100 lần. Nó cần bao nhiêu hệ số? Một bộ lọc có thể bỏ hẳn các âm thấp không?
 
-Câu trả lời cho câu hỏi thứ hai là không, nếu bộ lọc chỉ dùng hiện tại và quá khứ. Vậy ta phải nói rõ ta chấp nhận những sai số nào. Chương này có ba cách tìm một bộ lọc ngắn trong phạm vi các sai số đó: một cửa sổ, bình phương tối thiểu, và sai số lớn nhất nhỏ nhất có thể.
+Câu trả lời cho câu hỏi thứ hai là không, nếu bộ lọc chỉ dùng hiện tại và quá khứ. Vậy ta phải nói rõ ta chấp nhận những sai số nào (@fig:fltr-specification). Chương này có ba cách tìm một bộ lọc ngắn trong phạm vi các sai số đó: một cửa sổ, bình phương tối thiểu, và sai số lớn nhất nhỏ nhất có thể.
+
+::: figure fig:fltr-specification {fig=c6-fltr-specification width=1}
+(a) Độ lợi của một bộ lọc thông thấp với 11 hệ số. Nó nằm trong hai miền tô màu: cách $1$ không quá $\delta_p$ trên dải thông, và không quá $\delta_s$ trên dải chắn. (b) Độ lợi của một bộ lọc khác với 11 hệ số. Trong @exr:fltr-read, bạn đọc các dải và các sai số của nó.
+:::
 
 Trong hai mục cuối, tín hiệu và nhiễu đều ngẫu nhiên. Ta tính bộ lọc đưa bản ghi đến gần tín hiệu nhất có thể. Sau đó một bộ lọc tự tìm ra các hệ số này, mỗi lần một mẫu.
 

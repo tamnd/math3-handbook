@@ -1,7 +1,7 @@
 ---
 title: "Một bộ lọc phải làm gì"
 source: content/C6-signal-processing/04-filters/01-fltr-opening.md
-source_hash: "beec688e"
+source_hash: "65a58be9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,13 +18,9 @@ $$ \big\lvert \lvert \hat h(\omega) \rvert - 1 \big\rvert \le \delta_p \ \text{ 
 Khoảng $[0, \omega_p]$ là **dải thông**, $[\omega_s, \pi]$ là [dải chắn]{.idx}, và $(\omega_p, \omega_s)$ là [dải chuyển tiếp]{.idx}. Một bộ lọc cho các tần số thấp đi qua và chặn các tần số cao là một **bộ lọc thông thấp**.
 :::
 
-Với $h$ thực, độ lợi là hàm chẵn, nên khoảng $[0, \pi]$ nói lên tất cả. Trong dải chuyển tiếp ta không đòi hỏi gì.
+Với $h$ thực, độ lợi là hàm chẵn, nên khoảng $[0, \pi]$ nói lên tất cả. Trong dải chuyển tiếp ta không đòi hỏi gì (@fig:fltr-specification).
 
 Một [bộ lọc thông cao]{.idx} có dải thông ở đầu $\pi$ và dải chắn ở $0$. Một [bộ lọc thông dải]{.idx} có một dải thông nằm giữa hai dải chắn. Bộ lọc cho cuộc điện thoại là một bộ lọc thông cao với dải chắn $[0, 0.025\pi]$ và dải thông $[0.075\pi, \pi]$. Dải chuyển tiếp của nó rộng $0.05\pi$.
-
-::: figure fig:fltr-specification {fig=c6-fltr-specification width=1}
-(a) Độ lợi của một bộ lọc thông thấp với 11 hệ số. Nó nằm trong hai miền tô màu: cách $1$ không quá $\delta_p$ trên dải thông, và không quá $\delta_s$ trên dải chắn. (b) Độ lợi của một bộ lọc khác với 11 hệ số. Trong @exr:fltr-read, bạn đọc các dải và các sai số của nó.
-:::
 
 Sai số trong dải chắn thường được cho bằng đêxiben. [Độ suy giảm]{.idx} của một bộ lọc là $-20 \log_{10} \delta_s$ với $\delta_s$ nhỏ nhất có thể. Độ suy giảm 40 dB là một thừa số $100$.
 

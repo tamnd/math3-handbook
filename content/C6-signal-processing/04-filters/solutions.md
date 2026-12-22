@@ -141,7 +141,7 @@ For type II write $A(\omega) = \cos \frac\omega2 \cdot p(\cos \omega)$. The weig
 :::
 
 ::: solution exr:fltr-exchange-run
-The program is `examples/C6/filters/exchange.go`. The attenuations are $33.44$, $58.01$ and $60.99$ dB, with 18, 34 and 36 alternating extrema. This is one more than @thm:fltr-alternation asks for with 63 and 67 taps. The number of steps depends on the grid and on the first reference, and it is about ten or less. Except for the tap in the middle, every second tap counted from the middle is $0$ up to rounding. For 33 taps this makes the two end taps $0$. Example @ex:fltr-equiripple explains this by the symmetry of the bands.
+The program is `examples/C6/filters/exchange.go`. The attenuations are $33.44$, $58.01$ and $60.99$ dB, with 18, 34 and 36 alternating extrema. This is one more than @thm:fltr-alternation asks for with 63 and 67 taps. The number of steps depends on the grid and on the first reference, and it is about ten or less. Except for the middle tap, every second tap counted from the middle is $0$ up to rounding. For 33 taps this makes the two end taps $0$. @ex:fltr-equiripple explains this by the symmetry of the bands.
 :::
 
 ::: solution exr:fltr-lean

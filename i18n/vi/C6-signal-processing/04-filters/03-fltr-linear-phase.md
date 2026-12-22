@@ -1,7 +1,7 @@
 ---
 title: "Pha tuyến tính"
 source: content/C6-signal-processing/04-filters/03-fltr-linear-phase.md
-source_hash: "6870afa0"
+source_hash: "551e036c"
 translator: agent
 reviewed_by: ""
 ---

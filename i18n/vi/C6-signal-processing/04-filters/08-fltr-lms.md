@@ -1,7 +1,7 @@
 ---
 title: "Một bộ lọc biết học"
 source: content/C6-signal-processing/04-filters/08-fltr-lms.md
-source_hash: "00000000"
+source_hash: "b0cc5efe"
 translator: agent
 reviewed_by: ""
 ---

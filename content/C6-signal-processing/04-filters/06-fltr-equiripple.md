@@ -79,15 +79,15 @@ m := len(idx)
 mu, y := make([]float64, m), make([]float64, m)
 num, den, s := 0.0, 0.0, 1.0
 for i, a := range idx {
-	mu[i] = 1
-	for j, b := range idx {
-		if j != i {
-			mu[i] /= 2 * (x[a] - x[b])
-		}
-	}
-	num += mu[i] * f[a]
-	den += mu[i] * s / v[a]
-	s = -s
+    mu[i] = 1
+    for j, b := range idx {
+        if j != i {
+            mu[i] /= 2 * (x[a] - x[b])
+        }
+    }
+    num += mu[i] * f[a]
+    den += mu[i] * s / v[a]
+    s = -s
 }
 d = num / den
 ```

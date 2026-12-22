@@ -4162,6 +4162,8 @@ symbols:
     local:
       - scope: F5/03-primitive-recursion
         meaning: the Ackermann-Péter function, A(0, n) = n + 1, A(m + 1, 0) = A(m, 1), A(m + 1, n + 1) = A(m, A(m + 1, n))
+      - scope: C6/04-filters
+        meaning: the amplitude of a linear-phase filter, a real function whose size is the gain, as A(omega)
       - meaning: the number of integer points of x^2 + 2y^2 + 8z^2 = m, Tunnell's first count, as A(m)
         scope: T4/11-congruent-numbers
       - scope: G6/07-abel-jacobi

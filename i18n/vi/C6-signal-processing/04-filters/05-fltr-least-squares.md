@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế bằng bình phương tối thiểu"
 source: content/C6-signal-processing/04-filters/05-fltr-least-squares.md
-source_hash: "00000000"
+source_hash: "ada8c359"
 translator: agent
 reviewed_by: ""
 ---

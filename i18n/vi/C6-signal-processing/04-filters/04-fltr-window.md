@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế bằng cửa sổ"
 source: content/C6-signal-processing/04-filters/04-fltr-window.md
-source_hash: "08481fb1"
+source_hash: "33a8aaa5"
 translator: agent
 reviewed_by: ""
 ---

@@ -25,7 +25,7 @@ ALT = ("A plot of the attenuation in decibels from 0 to 80 against the number of
 def lengths(c):
     c.view(-0.45, 3.3, -0.35, 2.05)
     ax = Ax(c, (10, 88), (0, 80), 3.0, 1.85, xticks=[(k, str(k)) for k in (20, 40, 60, 80)], origin=(10, 0),
-            yticks=[(k, str(k)) for k in (20, 40, 60, 80)], xlabel="taps", ylabel="dB")
+            yticks=[(k, str(k)) for k in (20, 40, 60, 80)], xlabel=r"\text{taps}", ylabel=r"\mathrm{dB}")
     c.construction(ax(10, 60), ax(88, 60))
     for data, col, dash in ((EQ, "series1", "solid"), (KA, "series2", "dashed"), (LS, "series3", "dotted")):
         pts = [(2 * k + 1, data[k]) for k in KS]

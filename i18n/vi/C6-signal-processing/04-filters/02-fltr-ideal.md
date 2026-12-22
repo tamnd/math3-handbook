@@ -1,7 +1,7 @@
 ---
 title: "Bộ lọc thông thấp lý tưởng"
 source: content/C6-signal-processing/04-filters/02-fltr-ideal.md
-source_hash: "7cd909ac"
+source_hash: "2316d65b"
 translator: agent
 reviewed_by: ""
 ---
