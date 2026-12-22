@@ -1,0 +1,11 @@
+key: jessen1935
+type: article
+authors: [B. Jessen, J. Marcinkiewicz, A. Zygmund]
+title: Note on the differentiability of multiple integrals
+journal: Fundamenta Mathematicae
+volume: 25
+year: 1935
+pages: 217-234
+doi: 10.4064/fm-25-1-217-234
+open: false
+note: Treats means over rectangles with sides parallel to the axes, and proves that they converge almost everywhere if |f| times the power n - 1 of its positive logarithm is integrable.

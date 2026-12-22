@@ -5,7 +5,7 @@ title: How large is a function?
 The weak bound does not speak about an integral of $Mf$. It speaks about the measure of the set where $Mf$ is above a height. We now treat this measure as a function of the height.
 
 ::: definition def:hmx-distribution (Distribution function)
-Let $\mu$ be a measure on $X$, and let $f$ be a measurable function on $X$ with real, infinite or complex values. The **distribution function** of $f$ is
+Let $\mu$ be a measure on $X$, and let $f$ be a measurable function on $X$ with real, infinite or complex values. The **distribution function of a measurable function** $f$ is
 $$ d_f(\alpha) = \mu\{x \in X : |f(x)| > \alpha\} , \qquad \alpha > 0 . $$ {#eq:hmx-distribution}
 :::
 
