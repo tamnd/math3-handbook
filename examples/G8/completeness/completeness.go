@@ -44,27 +44,62 @@ func Scaling(s float64) Deck {
 	return Deck{by(s), by(1 / s)}
 }
 
-// between returns the vector v at p with exp_p(v) = q that shooting finds. The points must be so close that this
-// geodesic is the shortest one. The first vector is q - p with the correction of order 2 from the geodesic equation.
-// The flow has n steps, and tol is the error of the end point.
+// between returns the vector v at p with exp_p(v) = q. The points must be so close that this geodesic is the shortest
+// one. For a vector v at p let G(v) be the matrix with the entries G^k_ij(p) v^i. Up to terms of order 2 in v the
+// derivative of exp_p at v is 1 - G(v), with the inverse 1 + G(v). So the steps v -> v + (1 + G(v)) (q - exp_p(v))
+// converge fast for close points. If they do not converge, the Newton steps of geodesics.Shoot follow. The flow has n steps, and tol is the error of the end point.
 func between(g Metric, p, q []float64, n int, tol float64) []float64 {
-	d, v := make([]float64, len(p)), make([]float64, len(p))
-	for i := range d {
-		d[i] = q[i] - p[i]
+	G := connection.Christoffel(g, p)
+	d := minus(q, p)
+	v := step(G, d, d, 0.5) // exp_p(v) = q up to terms of order 3 in d
+	for i := range v {
+		v[i] -= d[i]
 	}
-	for k, G := range connection.Christoffel(g, p) {
-		v[k] = d[k]
-		for i := range d {
-			for j := range d {
-				v[k] += G[i][j] * d[i] * d[j] / 2
-			}
+	for range 15 {
+		y, _ := geodesics.Flow(g, p, v, 1, n)
+		m := minus(q, y)
+		if size(m) <= tol {
+			return v
 		}
+		v = step(G, v, m, 1)
 	}
-	v, misses := geodesics.Shoot(g, p, q, v, n, 12, tol)
-	if misses[len(misses)-1] > 100*tol {
+	v, misses := geodesics.Shoot(g, p, q, d, n, 20, tol) // slower, for points that are not so close
+	if misses[len(misses)-1] > tol {
 		panic("completeness: no geodesic found between two neighbours")
 	}
 	return v
+}
+
+// step returns v + m + s G(v) m.
+func step(G [][][]float64, v, m []float64, s float64) []float64 {
+	w := make([]float64, len(v))
+	for k := range w {
+		w[k] = v[k] + m[k]
+		for i := range v {
+			for j := range m {
+				w[k] += s * G[k][i][j] * v[i] * m[j]
+			}
+		}
+	}
+	return w
+}
+
+// minus returns q - p.
+func minus(q, p []float64) []float64 {
+	d := make([]float64, len(p))
+	for i := range d {
+		d[i] = q[i] - p[i]
+	}
+	return d
+}
+
+// size returns the sum of the absolute values of the entries of m.
+func size(m []float64) float64 {
+	s := 0.0
+	for _, c := range m {
+		s += math.Abs(c)
+	}
+	return s
 }
 
 // region shorten
@@ -148,7 +183,7 @@ func Shortest(g Metric, a, b float64, m, n int) ([][]float64, float64) {
 			best, length = loop, l
 		}
 	}
-	length, _ = Shorten(g, T, best, 8, 200, 1e-9)
+	length, _ = Shorten(g, T, best, 4, 100, 1e-8)
 	return best, length
 }
 

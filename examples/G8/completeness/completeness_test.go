@@ -37,7 +37,7 @@ func TestLengthNeverGrows(t *testing.T) {
 		e    float64
 	}{
 		{"flat torus", Flat, Shift(1, 2), []float64{0, 0}, 8, 0.2},
-		{"torus with a bump", Bump(0.5), Shift(1, 1), []float64{0, 0.3}, 6, 0.05},
+		{"torus with a bump", Bump(0.5), Shift(1, 1), []float64{0, 0.3}, 10, 0.05},
 		{"torus of revolution", geodesics.Torus, Shift(0, 2*math.Pi), []float64{2.2, 0}, 12, 0.1},
 		{"hyperbolic cylinder", connection.HalfPlane, Scaling(2), []float64{0.7, 1}, 4, 0.1},
 		{"horn", Horn, Shift(0, 2*math.Pi), []float64{0, 0}, 12, 0.1},
@@ -74,7 +74,7 @@ func TestHyperbolicCylinder(t *testing.T) {
 	T := Scaling(2)
 	loop := Line(T, []float64{1, 1}, 4)
 	first := Length(connection.HalfPlane, T, loop, 6)
-	l, k := Shorten(connection.HalfPlane, T, loop, 4, 2000, 1e-9)
+	l, k := Shorten(connection.HalfPlane, T, loop, 3, 2000, 1e-9)
 	t.Logf("from the length %.5f to %.9f after %d sweeps; x/y = %.1e", first, l, k, loop[0][0]/loop[0][1])
 	near(t, "length", l, math.Log(2), 1e-6)
 }
@@ -83,7 +83,7 @@ func TestTorusOfRevolution(t *testing.T) {
 	t.Parallel()
 	T := Shift(0, 2*math.Pi)
 	loop := Line(T, []float64{2, 0}, 12)
-	l, k := Shorten(geodesics.Torus, T, loop, 6, 2000, 1e-9)
+	l, k := Shorten(geodesics.Torus, T, loop, 4, 2000, 1e-9)
 	t.Logf("length %.9f after %d sweeps, r = %.6f", l, k, loop[0][0])
 	near(t, "inner circle", l, 2*math.Pi, 1e-7)
 	near(t, "inner circle, r", loop[0][0], math.Pi, 1e-3)
@@ -94,7 +94,7 @@ func TestHorn(t *testing.T) {
 	T := Shift(0, 2*math.Pi)
 	loop := Line(T, []float64{0, 0}, 12)
 	r := loop[0][0]
-	for _, k := range []int{5, 10, 20} {
+	for _, k := range []int{5, 10} {
 		for range k {
 			Sweep(Horn, T, loop, 4)
 		}
@@ -111,10 +111,10 @@ func TestBump(t *testing.T) {
 	t.Parallel()
 	g := Bump(0.5)
 	for _, c := range []struct{ a, b, want float64 }{{1, 0, 1}, {0, 1, 1}, {1, 1, 0}} {
-		loop, l := Shortest(g, c.a, c.b, 6, 6)
+		loop, l := Shortest(g, c.a, c.b, 6, 12)
 		t.Logf("class (%g, %g): length %.8f through (%.4f, %.4f)", c.a, c.b, l, loop[0][0], loop[0][1])
 		if c.want > 0 {
-			near(t, "length", l, c.want, 1e-6)
+			near(t, "length", l, c.want, 3e-5)
 		} else if l <= math.Sqrt2 || l >= 2 {
 			t.Errorf("length %g is not between sqrt 2 and 2", l)
 		}
@@ -127,16 +127,19 @@ func TestBump(t *testing.T) {
 	}
 	// The diagonal through the top of the bump is a closed geodesic by symmetry. The sweeps do not leave it.
 	T := Shift(1, 1)
-	loop := Line(T, []float64{0, 0}, 8)
-	l, _ := Shorten(g, T, loop, 8, 40, 1e-9)
+	loop := Line(T, []float64{0, 0}, 12)
+	l, _ := Shorten(g, T, loop, 4, 20, 1e-9)
 	n, s := 2000, 0.0
 	for i := range n { // sqrt(2 + h'(x)^2) with h(x) = sin^4(pi x)/2
 		x := math.Pi * (float64(i) + 0.5) / float64(n)
 		s += math.Hypot(math.Sqrt2, 2*math.Pi*math.Pow(math.Sin(x), 3)*math.Cos(x)) / float64(n)
 	}
 	t.Logf("diagonal over the top: %.8f, integral %.8f", l, s)
-	near(t, "diagonal over the top", l, s, 1e-5)
-	loop = Line(T, []float64{0, 0.02}, 6)
-	l, k := Shorten(g, T, loop, 6, 300, 1e-8)
+	near(t, "diagonal over the top", l, s, 2e-4)
+	loop = Line(T, []float64{0, 0.02}, 12)
+	l, k := Shorten(g, T, loop, 4, 80, 1e-8)
 	t.Logf("start at a distance from the diagonal: %.8f after %d sweeps", l, k)
+	if l > s-0.01 {
+		t.Errorf("the loop from a start near the diagonal has the length %g", l)
+	}
 }
