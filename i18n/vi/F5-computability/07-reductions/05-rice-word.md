@@ -16,7 +16,7 @@ Cho $\Sigma$ là một bảng chữ cái hữu hạn.
 3. **Bài toán từ cho nửa nhóm** hỏi, với một hệ Thue và hai từ $x$ và $y$, có $x \sim y$ hay không.
 :::
 
-Quan hệ $\sim$ là một quan hệ tương đương, và $x \sim y$ kéo theo $z x z' \sim z y z'$. Vậy các lớp của những từ khác rỗng lập thành một nửa nhóm với phép ghép nối, nửa nhóm có các phần tử sinh $\Sigma$ và các hệ thức $u = v$. Mọi nửa nhóm có biểu diễn hữu hạn đều xuất hiện theo cách này, và $x \sim y$ nói rằng $x$ và $y$ là cùng một phần tử.
+Quan hệ $\sim$ là một quan hệ tương đương, và $x \sim y$ kéo theo $z x z' \sim z y z'$. Vậy các lớp của những từ khác rỗng lập thành một nửa nhóm với phép ghép nối, nửa nhóm có các phần tử sinh $\Sigma$ và các hệ thức $u = v$. Mọi nửa nhóm có trình bày hữu hạn đều xuất hiện theo cách này, và $x \sim y$ nói rằng $x$ và $y$ là cùng một phần tử.
 
 ## Hệ của một máy
 
@@ -34,7 +34,7 @@ Phép suy dẫn $[H]$ từ $[A]$ trong hệ của hải ly bận rộn có hai t
 :::
 
 ::: theorem thm:rice-word-semigroups (Post, Markov)
-Có một hệ Thue $T$ sao cho $K \le_m \{ \pi(x, y) : x \sim y \text{ in } T \}$, với các từ được mã hóa bằng số. Vậy bài toán từ cho nửa nhóm là không quyết định được, ngay cả với một nửa nhóm cố định có biểu diễn hữu hạn.
+Có một hệ Thue $T$ sao cho $K \le_m \{ \pi(x, y) : x \sim y \text{ in } T \}$, với các từ được mã hóa bằng số. Vậy bài toán từ cho nửa nhóm là không quyết định được, ngay cả với một nửa nhóm cố định có trình bày hữu hạn.
 :::
 
 ::: proof

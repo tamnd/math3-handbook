@@ -171,7 +171,7 @@ example : ¬ ∃ α : Type, Nonempty (Ordinal.{0} ≃ α) := by
 :::
 
 ::: exercise exr:stl-pset-equal {level=3 lean=true compute=true}
-Tiền tập hợp `PSet.mk Bool (fun _ => ∅)` có hai con. Hãy chứng minh rằng nó cho `ZFSet` $\{\emptyset\}$, bằng tiên đề mở rộng.
+Tiền tập hợp `PSet.mk Bool (fun _ => ∅)` có hai con. Hãy chứng minh rằng nó cho `ZFSet` $\{\emptyset\}$, bằng tiên đề ngoại diên.
 
 ```lean
 example : ZFSet.mk (PSet.mk Bool (fun _ => ∅)) = {∅} := by

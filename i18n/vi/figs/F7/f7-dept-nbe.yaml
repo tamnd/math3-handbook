@@ -3,7 +3,7 @@
 '$\text{value}$': '$\text{giá trị}$'
 '$\text{neutral}$': '$\text{trung tính}$'
 '$\text{normal form}$': '$\text{dạng chuẩn tắc}$'
-'$\text{eval}$': '$\text{định giá}$'
+'$\text{eval}$': '$\text{tính giá trị}$'
 '$\text{apply to fresh } x$': '$\text{áp dụng cho } x \text{ mới}$'
 '$\text{quote}$': '$\text{đọc ngược}$'
 '$(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$': '$(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$'

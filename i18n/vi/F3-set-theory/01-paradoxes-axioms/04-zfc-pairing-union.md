@@ -18,7 +18,7 @@ $$ \forall a \, \forall b \, \exists c \, (a \in c \wedge b \in c) . $$
 ::: lean def:zfc-pairing
 :::
 
-Tiên đề cho một tập $c$ nào đó có $a$ và $b$ ở trong, có thể cùng với các phần tử khác. Sau đó tiên đề tách cắt ra $\{x \in c : x = a \vee x = b\}$, có đúng các phần tử $a$ và $b$. Theo tiên đề mở rộng nó là duy nhất, và ta viết nó là $\{a, b\}$, *cặp* của $a$ và $b$. Với $a = b$ ta được $\{a, a\} = \{a\}$, *tập đơn tử* của $a$.
+Tiên đề cho một tập $c$ nào đó có $a$ và $b$ ở trong, có thể cùng với các phần tử khác. Sau đó tiên đề tách cắt ra $\{x \in c : x = a \vee x = b\}$, có đúng các phần tử $a$ và $b$. Theo tiên đề ngoại diên nó là duy nhất, và ta viết nó là $\{a, b\}$, *cặp* của $a$ và $b$. Với $a = b$ ta được $\{a, a\} = \{a\}$, *tập đơn tử* của $a$.
 
 Nhiều sách phát biểu tiên đề với chữ “đúng”: có một tập mà các phần tử của nó đúng là $a$ và $b$. Dạng yếu của tiên đề dễ kiểm tra trong một mô hình hơn, và cùng với tiên đề tách nó cho dạng mạnh. Ta dùng cùng khuôn mẫu này cho hợp và tập lũy thừa.
 
