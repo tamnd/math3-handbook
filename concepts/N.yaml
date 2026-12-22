@@ -10082,6 +10082,247 @@
   home: N9/10-conservation-laws/09-pcs-godunov
   prerequisites: [riemann-problem, upwind-scheme]
   mathlib: none
+- id: weak-derivative
+  term:
+    en: weak derivative
+    vi: đạo hàm yếu
+  forms:
+    en: [weak derivatives]
+    vi: [các đạo hàm yếu]
+  home: N11/01-sobolev-spaces/02-esb-weak
+  prerequisites: [distributional-derivative]
+  mathlib: none
+- id: sobolev-space-domain
+  term:
+    en: Sobolev space on an open set
+    vi: không gian Sobolev trên tập mở
+  forms:
+    en: [Sobolev spaces on open sets, Sobolev spaces on an open set]
+    vi: [các không gian Sobolev trên tập mở]
+  home: N11/01-sobolev-spaces/03-esb-spaces
+  prerequisites: [weak-derivative, sobolev-space, lp-space]
+  mathlib: none
+- id: sobolev-space-zero-boundary
+  term:
+    en: Sobolev space with zero boundary values
+    vi: không gian Sobolev với giá trị biên bằng không
+  forms:
+    en: [Sobolev spaces with zero boundary values]
+    vi: [các không gian Sobolev với giá trị biên bằng không]
+  home: N11/01-sobolev-spaces/03-esb-spaces
+  prerequisites: [sobolev-space-domain]
+  mathlib: none
+- id: meyers-serrin-theorem
+  term:
+    en: Meyers-Serrin theorem
+    vi: định lý Meyers-Serrin
+  home: N11/01-sobolev-spaces/04-esb-density
+  prerequisites: [sobolev-space-domain, mollifier]
+  mathlib: none
+- id: bi-lipschitz-map
+  term:
+    en: bi-Lipschitz map
+    vi: ánh xạ song Lipschitz
+  forms:
+    en: [bi-Lipschitz maps, bi-Lipschitz]
+    vi: [các ánh xạ song Lipschitz, song Lipschitz]
+  home: N11/01-sobolev-spaces/05-esb-calculus
+  prerequisites: [lipschitz-map]
+  mathlib: none
+- id: lipschitz-domain
+  term:
+    en: Lipschitz domain
+    vi: miền Lipschitz
+  forms:
+    en: [Lipschitz domains]
+    vi: [các miền Lipschitz]
+  home: N11/01-sobolev-spaces/06-esb-domains
+  prerequisites: [lipschitz-map]
+  mathlib: none
+- id: sobolev-extension-operator
+  term:
+    en: extension operator
+    vi: toán tử thác triển
+  forms:
+    en: [extension operators]
+    vi: [các toán tử thác triển]
+  home: N11/01-sobolev-spaces/06-esb-domains
+  prerequisites: [sobolev-space-domain, lipschitz-domain, bi-lipschitz-map]
+  mathlib: none
+- id: trace-operator
+  term:
+    en: trace operator
+    vi: toán tử vết
+  forms:
+    en: [trace operators]
+    vi: [các toán tử vết]
+  home: N11/01-sobolev-spaces/07-esb-traces
+  prerequisites: [sobolev-space-domain, lipschitz-domain, divergence-theorem]
+  mathlib: none
+- id: boundary-trace
+  term:
+    en: boundary trace
+    vi: vết trên biên
+  forms:
+    en: [boundary traces]
+    vi: [các vết trên biên]
+  home: N11/01-sobolev-spaces/07-esb-traces
+  prerequisites: [trace-operator]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 2
+- id: sobolev-exponent
+  term:
+    en: Sobolev exponent
+    vi: số mũ Sobolev
+  forms:
+    en: [Sobolev exponents]
+    vi: [các số mũ Sobolev]
+  home: N11/02-sobolev-embeddings/01-esm-opening
+  prerequisites: [lp-space]
+  mathlib: none
+- id: loomis-whitney-inequality
+  term:
+    en: Loomis-Whitney inequality
+    vi: bất đẳng thức Loomis-Whitney
+  home: N11/02-sobolev-embeddings/02-esm-sobolev
+  prerequisites: [lp-space]
+  mathlib: MeasureTheory.lintegral_mul_prod_lintegral_pow_le
+- id: gagliardo-nirenberg-sobolev-inequality
+  term:
+    en: Gagliardo-Nirenberg-Sobolev inequality
+    vi: bất đẳng thức Gagliardo-Nirenberg-Sobolev
+  forms:
+    en: ["Sobolev's inequality"]
+    vi: [bất đẳng thức Sobolev]
+  home: N11/02-sobolev-embeddings/02-esm-sobolev
+  prerequisites: [sobolev-exponent, loomis-whitney-inequality]
+  mathlib: MeasureTheory.eLpNorm_le_eLpNorm_fderiv_of_eq
+- id: riesz-potential
+  term:
+    en: Riesz potential
+    vi: thế vị Riesz
+  forms:
+    en: [Riesz potentials]
+    vi: [các thế vị Riesz]
+  home: N11/02-sobolev-embeddings/03-esm-morrey
+  prerequisites: [lp-space]
+  mathlib: none
+- id: morrey-inequality
+  term:
+    en: Morrey's inequality
+    vi: bất đẳng thức Morrey
+  home: N11/02-sobolev-embeddings/03-esm-morrey
+  prerequisites: [riesz-potential, holder-continuous]
+  mathlib: none
+- id: rellich-kondrachov-theorem
+  term:
+    en: Rellich-Kondrachov theorem
+    vi: định lý Rellich-Kondrachov
+  home: N11/02-sobolev-embeddings/05-esm-compactness
+  prerequisites: [gagliardo-nirenberg-sobolev-inequality, morrey-inequality, compact-operator]
+  mathlib: none
+- id: poincare-wirtinger-inequality
+  term:
+    en: Poincaré-Wirtinger inequality
+    vi: bất đẳng thức Poincaré-Wirtinger
+  home: N11/02-sobolev-embeddings/06-esm-poincare
+  prerequisites: [rellich-kondrachov-theorem]
+  mathlib: none
+- id: trudinger-inequality
+  term:
+    en: Trudinger's inequality
+    vi: bất đẳng thức Trudinger
+  home: N11/02-sobolev-embeddings/07-esm-limit
+  prerequisites: [riesz-potential]
+  mathlib: none
+- id: dyadic-cube
+  term:
+    en: dyadic cube
+    vi: hình lập phương nhị phân
+  forms:
+    en: [dyadic cubes]
+    vi: [các hình lập phương nhị phân]
+  home: N13/01-maximal-function/02-hmx-dyadic
+  prerequisites: [lebesgue-measure]
+  mathlib: none
+- id: dyadic-maximal-function
+  term:
+    en: dyadic maximal function
+    vi: hàm cực đại nhị phân
+  forms:
+    en: [dyadic maximal functions]
+    vi: [các hàm cực đại nhị phân]
+  home: N13/01-maximal-function/02-hmx-dyadic
+  prerequisites: [dyadic-cube, radon-measure, hardy-littlewood-maximal-function]
+  mathlib: none
+- id: distribution-function-measurable
+  term:
+    en: distribution function of a measurable function
+    vi: hàm phân phối của một hàm đo được
+  home: N13/01-maximal-function/03-hmx-weak-spaces
+  prerequisites: [measurable-map, markov-inequality-measure]
+  mathlib: none
+- id: weak-lp-space
+  term:
+    en: weak $L^p$ space
+    vi: không gian $L^p$ yếu
+  forms:
+    en: [weak $L^p$ spaces, weak $L^p$, weak $L^1$]
+    vi: [các không gian $L^p$ yếu, $L^p$ yếu, $L^1$ yếu]
+  home: N13/01-maximal-function/03-hmx-weak-spaces
+  prerequisites: [distribution-function-measurable, weak-type-inequality]
+  mathlib: none
+- id: strong-type-operator
+  term:
+    en: strong type
+    vi: kiểu mạnh
+  home: N13/01-maximal-function/03-hmx-weak-spaces
+  prerequisites: [weak-lp-space, weak-type-inequality]
+  mathlib: none
+- id: rising-sun-lemma
+  term:
+    en: rising sun lemma
+    vi: bổ đề mặt trời mọc
+  home: N13/01-maximal-function/04-hmx-comparison
+  prerequisites: [weak-type-inequality]
+  mathlib: none
+- id: besicovitch-covering-theorem
+  term:
+    en: Besicovitch covering theorem
+    vi: định lý phủ Besicovitch
+  home: N13/01-maximal-function/05-hmx-besicovitch
+  prerequisites: [radon-measure]
+  mathlib: Besicovitch.exist_disjoint_covering_families
+- id: strong-maximal-function
+  term:
+    en: strong maximal function
+    vi: hàm cực đại mạnh
+  forms:
+    en: [strong maximal functions]
+    vi: [các hàm cực đại mạnh]
+  home: N13/01-maximal-function/07-hmx-strong
+  prerequisites: [hardy-littlewood-maximal-function]
+  mathlib: none
+- id: radial-majorant
+  term:
+    en: radial majorant
+    vi: hàm trội xuyên tâm
+  forms:
+    en: [radial majorants]
+    vi: [các hàm trội xuyên tâm]
+  home: N13/01-maximal-function/08-hmx-kernels
+  prerequisites: [hardy-littlewood-maximal-function]
+  mathlib: none
+- id: nontangential-limit
+  term:
+    en: nontangential limit
+    vi: giới hạn không tiếp tuyến
+  forms:
+    en: [nontangential limits]
+    vi: [các giới hạn không tiếp tuyến]
+  home: N13/01-maximal-function/08-hmx-kernels
+  prerequisites: [lebesgue-point, poisson-kernel-half-plane]
+  mathlib: none
 # N13 Harmonic Analysis, Chapter 2: Interpolation.
 - id: three-lines-theorem
   term:

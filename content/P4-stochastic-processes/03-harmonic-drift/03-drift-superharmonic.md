@@ -16,10 +16,10 @@ $$ \mathbb{E}_x\big[ V(X_{\tau_F}) \mathbf{1}_{\{\tau_F < \infty\}} \big] \le V(
 :::
 
 ::: proof
-Let $M_n = V(X_{n \wedge \tau_F})$. On $\{\tau_F \le n\}$ we have $M_{n+1} = M_n$. On $\{\tau_F > n\}$ the state $X_n$ is not in $F$, so the Markov property gives $\mathbb{E}_x[M_{n+1} \mid \mathcal{F}_n] = PV(X_n) \le V(X_n) = M_n$. So $\mathbb{E}_x[M_{n+1}] \le \mathbb{E}_x[M_n] \le V(x)$ by induction. Each $M_n$ is integrable, and $M$ is a supermartingale. By P3, @prop:mconv-supermartingale it converges almost surely to a limit with a mean at most $V(x)$, so the limit is finite. On $\{\tau_F < \infty\}$ the limit is $V(X_{\tau_F})$.
+Let $M_n = V(X_{n \wedge \tau_F})$. On $\{\tau_F \le n\}$ we have $M_{n+1} = M_n$. On $\{\tau_F > n\}$ the state $X_n$ is not in $F$, so the Markov property gives $\mathbb{E}_x[M_{n+1} \mid \mathcal{F}_n] = PV(X_n) \le V(X_n) = M_n$. So $\mathbb{E}_x[M_{n+1}] \le \mathbb{E}_x[M_n] \le V(x)$ by induction. Each $M_n$ is integrable, and $M$ is a supermartingale. By @prop:mconv-supermartingale it converges almost surely to a limit with a mean at most $V(x)$, so the limit is finite. On $\{\tau_F < \infty\}$ the limit is $V(X_{\tau_F})$.
 :::
 
-With $F = \emptyset$ the lemma says that $V(X_n)$ converges for each nonnegative superharmonic function $V$ of the chain. The proof in P3 rests on Doob's convergence theorem (P3, @thm:mconv-doob). A recurrent chain visits each state again and again, and this leaves $V$ no choice.
+With $F = \emptyset$ the lemma says that $V(X_n)$ converges for each nonnegative superharmonic function $V$ of the chain. The proof in P3 rests on Doob's convergence theorem (@thm:mconv-doob). A recurrent chain visits each state again and again, and this leaves $V$ no choice.
 
 ::: theorem thm:drift-recurrence-superharmonic (Recurrence and superharmonic functions)
 Let $P$ be irreducible. Then $P$ is recurrent if and only if every nonnegative superharmonic function of $P$ is constant.
@@ -28,7 +28,7 @@ Let $P$ be irreducible. Then $P$ is recurrent if and only if every nonnegative s
 ::: proof
 Let $P$ be recurrent, and let $f \ge 0$ be superharmonic. Fix $x$ and $y$. Under $\mathbb{P}_x$ the sequence $f(X_n)$ converges almost surely, by @lem:drift-supermartingale. The chain visits $x$ and $y$ infinitely often (@prop:cmc-recurrent-closed). So the limit is $f(x)$, and it is $f(y)$. Hence $f(x) = f(y)$.
 
-Conversely, let every nonnegative superharmonic function be constant. Fix a state $a$. The function $f(x) = \mathbb{P}_x(\tau_a < \infty)$ is superharmonic with $f(a) = 1$, so $f = 1$. Then $\mathbb{P}_a(\tau_a^+ < \infty) = Pf(a) = 1$. So $a$ is recurrent, and by P1, @prop:markov-recurrence-class each state is.
+Conversely, let every nonnegative superharmonic function be constant. Fix a state $a$. The function $f(x) = \mathbb{P}_x(\tau_a < \infty)$ is superharmonic with $f(a) = 1$, so $f = 1$. Then $\mathbb{P}_a(\tau_a^+ < \infty) = Pf(a) = 1$. So $a$ is recurrent, and by @prop:markov-recurrence-class each state is.
 :::
 
 For the simple random walk on $\mathbb{Z}$, which is recurrent, this says that a function with $f(x) \ge \frac12 (f(x + 1) + f(x - 1))$ for all $x$ is constant if it is nonnegative. Such a function is concave, and a concave function on $\mathbb{Z}$ that is not constant tends to $-\infty$ on one side.

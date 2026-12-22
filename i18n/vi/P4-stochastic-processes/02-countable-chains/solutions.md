@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P4-stochastic-processes/02-countable-chains/solutions.md
-source_hash: "30e9bb35"
+source_hash: "0584b115"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cmc-walk-transient
-Một đường đi từ $0$ đến $0$ trong $2n$ bước có $n$ bước lên và $n$ bước xuống, nên $P^{2n}(0, 0) = \binom{2n}{n} p^n q^n$, và $P^{2n+1}(0, 0) = 0$. Vì $\binom{2n}{n} \le \sum_k \binom{2n}{k} = 4^n$, đại lượng này không vượt quá $(4pq)^n$. Ngoài ra $4pq = 1 - (p - q)^2 < 1$, nên $\sum_n P^n(0, 0) \le \sum_n (4pq)^n < \infty$, và $0$ là tạm thời theo P1, @thm:recurrence-criterion. Xích tối giản, nên mỗi trạng thái đều tạm thời. Tổng chính xác là $\sum_n \binom{2n}{n} (pq)^n = (1 - 4pq)^{-1/2} = 1/\lvert p - q \rvert$, theo chuỗi trong chứng minh của @prop:cmc-srw-null. Với $p = 0.6$, bước ngẫu nhiên thăm $0$ trung bình $5$ lần, và nó quay lại với xác suất $1 - \frac15 = 0.8$.
+Một đường đi từ $0$ đến $0$ trong $2n$ bước có $n$ bước lên và $n$ bước xuống, nên $P^{2n}(0, 0) = \binom{2n}{n} p^n q^n$, và $P^{2n+1}(0, 0) = 0$. Vì $\binom{2n}{n} \le \sum_k \binom{2n}{k} = 4^n$, đại lượng này không vượt quá $(4pq)^n$. Ngoài ra $4pq = 1 - (p - q)^2 < 1$, nên $\sum_n P^n(0, 0) \le \sum_n (4pq)^n < \infty$, và $0$ là tạm thời theo @thm:recurrence-criterion. Xích tối giản, nên mỗi trạng thái đều tạm thời. Tổng chính xác là $\sum_n \binom{2n}{n} (pq)^n = (1 - 4pq)^{-1/2} = 1/\lvert p - q \rvert$, theo chuỗi trong chứng minh của @prop:cmc-srw-null. Với $p = 0.6$, bước ngẫu nhiên thăm $0$ trung bình $5$ lần, và nó quay lại với xác suất $1 - \frac15 = 0.8$.
 :::
 
 ::: solution exr:cmc-two-step
@@ -69,15 +69,15 @@ Từ $\pi P = \pi$ ta được $\pi P^2 = \pi P = \pi$. Xích $Y$ tối giản, 
 :::
 
 ::: solution exr:cmc-finite-recurrent
-1. Cho $X_0 = x$. Quỹ đạo đi vô hạn bước trên tập hữu hạn $S$, nên có một trạng thái $y$ với $\sum_n \mathbf{1}_{\{X_n = y\}} = \infty$ với xác suất dương. Nếu mọi trạng thái đều tạm thời, thì theo P1, @prop:markov-returns-geometric và tính Markov mạnh, mỗi trạng thái chỉ được thăm hữu hạn lần hầu chắc chắn. Vậy có một trạng thái hồi quy.
-2. Một lớp đóng $C$ là không gian trạng thái của xích thu hẹp trên $C$, và đây là một xích trên một tập hữu hạn. Theo phần 1, xích này có một trạng thái hồi quy, và theo P1, @prop:markov-recurrence-class, mỗi trạng thái của $C$ đều hồi quy.
-3. Theo P1, @thm:stationary-exists-unique, một xích tối giản trên $S$ có một phân phối dừng. Theo @thm:cmc-positive-recurrence, mỗi trạng thái là hồi quy dương.
+1. Cho $X_0 = x$. Quỹ đạo đi vô hạn bước trên tập hữu hạn $S$, nên có một trạng thái $y$ với $\sum_n \mathbf{1}_{\{X_n = y\}} = \infty$ với xác suất dương. Nếu mọi trạng thái đều tạm thời, thì theo @prop:markov-returns-geometric và tính Markov mạnh, mỗi trạng thái chỉ được thăm hữu hạn lần hầu chắc chắn. Vậy có một trạng thái hồi quy.
+2. Một lớp đóng $C$ là không gian trạng thái của xích thu hẹp trên $C$, và đây là một xích trên một tập hữu hạn. Theo phần 1, xích này có một trạng thái hồi quy, và theo @prop:markov-recurrence-class, mỗi trạng thái của $C$ đều hồi quy.
+3. Theo @thm:stationary-exists-unique, một xích tối giản trên $S$ có một phân phối dừng. Theo @thm:cmc-positive-recurrence, mỗi trạng thái là hồi quy dương.
 :::
 
 ::: solution exr:cmc-reflected-walk
 1. Cho $\xi_1, \xi_2, \ldots$ là các bước $\pm 1$, i.i.d. với $\mathbb{P}(\xi_k = 1) = p$. Đặt $S_n = \xi_1 + \cdots + \xi_n$ và $X_{n+1} = \max(X_n + \xi_{n+1}, 0)$ với $X_0 = 0$. Khi đó $X$ là bước ngẫu nhiên phản xạ. Bằng quy nạp, $X_n \ge S_n$: nếu $X_n \ge S_n$ thì $X_{n+1} \ge X_n + \xi_{n+1} \ge S_{n+1}$. Theo luật mạnh, $S_n / n \to p - q > 0$, nên $X_n \to \infty$ hầu chắc chắn và $0$ chỉ được thăm hữu hạn lần. Bước ngẫu nhiên là tạm thời.
 2. Cho $x \ge 1$. Khi đó $g(x \pm 1) = g(x) \pm 1$, và với $x \le -2$ thì $g(x \pm 1) = g(x) \mp 1$. Trong cả hai trường hợp, $g(S_{n+1}) = g(S_n) \pm 1$, mỗi khả năng với xác suất $\frac12$. Tại $x = 0$ và $x = -1$, ta có $g(x) = 0$, và giá trị tiếp theo của $g$ là $0$ hoặc $1$, mỗi giá trị với xác suất $\frac12$. Các xác suất này chỉ phụ thuộc vào $g(S_n)$, và chúng là các xác suất của @eq:cmc-reflected-walk với $p = \frac12$. Vậy $g(S_n)$ là bước ngẫu nhiên phản xạ.
-3. Bước ngẫu nhiên $S$ thăm $0$ vô hạn lần (P1, @thm:polya-recurrence), và khi đó $g(S_n) = 0$. Vậy bước ngẫu nhiên phản xạ là hồi quy. Độ đo đếm $\lambda = 1$ thỏa mãn @eq:cmc-invariant: tại $0$ nó có dạng $\frac12 + \frac12 = 1$, và tại $y \ge 1$ nó có dạng $\frac12 + \frac12 = 1$. Theo @thm:cmc-invariant-measure, $\mu_0 = \lambda$, nên $m_0 = \sum_y \mu_0(y) = \infty$, và bước ngẫu nhiên là hồi quy không.
+3. Bước ngẫu nhiên $S$ thăm $0$ vô hạn lần (@thm:polya-recurrence), và khi đó $g(S_n) = 0$. Vậy bước ngẫu nhiên phản xạ là hồi quy. Độ đo đếm $\lambda = 1$ thỏa mãn @eq:cmc-invariant: tại $0$ nó có dạng $\frac12 + \frac12 = 1$, và tại $y \ge 1$ nó có dạng $\frac12 + \frac12 = 1$. Theo @thm:cmc-invariant-measure, $\mu_0 = \lambda$, nên $m_0 = \sum_y \mu_0(y) = \infty$, và bước ngẫu nhiên là hồi quy không.
 :::
 
 ::: solution exr:cmc-ehrenfest
@@ -97,7 +97,7 @@ Phương trình @eq:cmc-invariant có dạng $\lambda(y) = p \lambda(y - 1) + q 
 :::
 
 ::: solution exr:cmc-lazy
-1. Chu kỳ của $x$ là ước của mọi $n$ với $P^n(x, x) > 0$, và $n = 1$ là một trong số đó. Theo P1, @prop:markov-period-class, mọi trạng thái đều có chu kỳ $1$.
+1. Chu kỳ của $x$ là ước của mọi $n$ với $P^n(x, x) > 0$, và $n = 1$ là một trong số đó. Theo @prop:markov-period-class, mọi trạng thái đều có chu kỳ $1$.
 2. Ta có $Q(x, y) \ge \frac12 P(x, y)$ với $x \ne y$, nên mỗi đường đi của $P$ là một đường đi của $Q$, và $Q$ tối giản. Vì $Q(x, x) \ge \frac12$, nên theo phần 1, $Q$ không tuần hoàn. Cuối cùng $\pi Q = \frac12 \pi + \frac12 \pi P$, và đại lượng này bằng $\pi$ khi và chỉ khi $\pi P = \pi$.
 3. Xích $Q$ tối giản và không tuần hoàn với phân phối dừng $\pi$, nên theo @thm:cmc-positive-recurrence nó hồi quy dương, và @thm:cmc-convergence cho $Q^n(x, y) \to \pi(y)$.
 :::
@@ -124,10 +124,10 @@ Phương trình @eq:cmc-invariant có dạng $\lambda(y) = p \lambda(y - 1) + q 
 
 ::: solution exr:cmc-product-walks
 1. Cặp đi từ $(x, y)$ đến $(x \pm 1, y \pm 1)$, và do tính độc lập, bốn cách chọn dấu đều có xác suất $\frac14$. Điều này chỉ phụ thuộc vào cặp hiện tại. Hai bước ngẫu nhiên ở tại $0$ tại thời điểm $2n$ một cách độc lập, nên xác suất là $u_n^2$.
-2. Theo @eq:cmc-srw-tail, $u_n^2 \ge \frac{1}{4n}$, và $\sum_n \frac{1}{4n} = \infty$. Theo P1, @thm:recurrence-criterion, trạng thái $(0, 0)$ là hồi quy.
+2. Theo @eq:cmc-srw-tail, $u_n^2 \ge \frac{1}{4n}$, và $\sum_n \frac{1}{4n} = \infty$. Theo @thm:recurrence-criterion, trạng thái $(0, 0)$ là hồi quy.
 3. Giờ xác suất quay lại tại thời điểm $2n$ là $u_n^3 \le (2n + 1)^{-3/2}$, và tổng hữu hạn. Vậy trạng thái $(0, 0, 0)$ là tạm thời, và lớp của nó cũng vậy.
 4. Mỗi bước thay đổi $x + y$ một lượng $-2$, $0$ hoặc $2$, nên $x + y$ luôn chẵn. Các bước $(1, 1)$ và $(1, -1)$ cùng các bước ngược dấu của chúng đến được mọi điểm có $x + y$ chẵn. Lớp của $(0, 0)$ là $\{(x, y) : x + y \text{ chẵn}\}$, và lớp của $(1, 0)$ là phần còn lại.
-5. Cho $C$ là lớp của $(0, 0)$. Xích cặp trên $C$ tối giản theo phần 4, và hồi quy theo phần 2, vì $\sum_n u_n^2 = \infty$. Mỗi điểm của $C$ có bốn điểm lân cận $(x \pm 1, y \pm 1)$ trong $C$, và mỗi điểm lân cận bước tới nó với xác suất $\frac14$. Vậy độ đo đếm trên $C$ là bất biến. Theo @thm:cmc-invariant-measure, mỗi độ đo bất biến là một bội của nó, nên không độ đo nào có khối lượng toàn phần $1$. Xích không có phân phối dừng, và theo @thm:cmc-positive-recurrence nó là hồi quy không. Hai bản sao độc lập của nó xuất phát từ $(0, 0)$ là bốn bước ngẫu nhiên đơn giản độc lập. Xích tích của chúng ở tại điểm xuất phát tại thời điểm $2n$ với xác suất $u_n^4 \le (2n + 1)^{-2}$, và $\sum_n (2n + 1)^{-2} < \infty$. Theo P1, @thm:recurrence-criterion, điểm xuất phát là tạm thời, và lớp của xích tích chứa nó cũng vậy.
+5. Cho $C$ là lớp của $(0, 0)$. Xích cặp trên $C$ tối giản theo phần 4, và hồi quy theo phần 2, vì $\sum_n u_n^2 = \infty$. Mỗi điểm của $C$ có bốn điểm lân cận $(x \pm 1, y \pm 1)$ trong $C$, và mỗi điểm lân cận bước tới nó với xác suất $\frac14$. Vậy độ đo đếm trên $C$ là bất biến. Theo @thm:cmc-invariant-measure, mỗi độ đo bất biến là một bội của nó, nên không độ đo nào có khối lượng toàn phần $1$. Xích không có phân phối dừng, và theo @thm:cmc-positive-recurrence nó là hồi quy không. Hai bản sao độc lập của nó xuất phát từ $(0, 0)$ là bốn bước ngẫu nhiên đơn giản độc lập. Xích tích của chúng ở tại điểm xuất phát tại thời điểm $2n$ với xác suất $u_n^4 \le (2n + 1)^{-2}$, và $\sum_n (2n + 1)^{-2} < \infty$. Theo @thm:recurrence-criterion, điểm xuất phát là tạm thời, và lớp của xích tích chứa nó cũng vậy.
 :::
 
 ::: solution exr:cmc-ratio-limit

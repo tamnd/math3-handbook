@@ -15,7 +15,7 @@ and $x$ is recurrent exactly when this is infinite. A recurrent chain does not e
 :::
 
 ::: proof
-Let $x$ be recurrent for the jump chain. By @prop:ctq-nonexplosion the chain from $x$ does not explode, so $J_n \to \infty$. The jump chain is in $x$ at infinitely many $n$, so $X$ is in $x$ at arbitrarily large times. Let $x$ be transient for the jump chain. Then $Y_n = x$ for finitely many $n$ only. The last visit ends at a finite jump time, so the set of times is bounded. The jump chain is irreducible, so all its states have the same type (P1, @prop:markov-recurrence-class). The left side of @eq:ctq-green is the mean total time in $x$. Each visit of the jump chain to $x$ adds a holding time with the mean $1/q(x)$, which gives the right side. By P1, @thm:recurrence-criterion the sum is infinite exactly for recurrent $x$. Finally, let $x = y_0, y_1, \ldots, y_n = y$ be a path with positive rates. Then @eq:ctq-path-weight is positive for each $t > 0$, and $P_t(x, y)$ is at least this number.
+Let $x$ be recurrent for the jump chain. By @prop:ctq-nonexplosion the chain from $x$ does not explode, so $J_n \to \infty$. The jump chain is in $x$ at infinitely many $n$, so $X$ is in $x$ at arbitrarily large times. Let $x$ be transient for the jump chain. Then $Y_n = x$ for finitely many $n$ only. The last visit ends at a finite jump time, so the set of times is bounded. The jump chain is irreducible, so all its states have the same type (@prop:markov-recurrence-class). The left side of @eq:ctq-green is the mean total time in $x$. Each visit of the jump chain to $x$ adds a holding time with the mean $1/q(x)$, which gives the right side. By @thm:recurrence-criterion the sum is infinite exactly for recurrent $x$. Finally, let $x = y_0, y_1, \ldots, y_n = y$ be a path with positive rates. Then @eq:ctq-path-weight is positive for each $t > 0$, and $P_t(x, y)$ is at least this number.
 :::
 
 ## Mean return times {#sec:ctq-return}
@@ -58,7 +58,7 @@ A law $\pi$ with $\pi P_t = \pi$ for all $t$ is a [[stationary-distribution|stat
 The proof uses non-explosion only for the step from 3 to 2. There it is needed.
 
 ::: example ex:ctq-false-law (A law with πQ = 0 for a chain that explodes)
-Let $S = \{0, 1, 2, \ldots\}$ with the birth rates $\lambda_k = 2 \cdot 4^k$ for $k \ge 0$ and the death rates $\mu_k = 4^k$ for $k \ge 1$. The law $\pi(k) = 2^{-(k+1)}$ satisfies $\pi(k) \lambda_k = 2^k = \pi(k+1) \mu_{k+1}$. So $\pi Q = 0$ (P3, @prop:mkv-birth-death-stationary). But the jump chain goes up with the probability $\frac23$ from each $k \ge 1$. It lies above a random walk with the mean step $\frac13$, so by the strong law $Y_n \ge n/4$ for all large $n$. Hence it is transient, and $R = \sum_n 1/q(Y_n) < \infty$ since $q(k) \ge 4^k$. The chain explodes almost surely, and no state is recurrent.
+Let $S = \{0, 1, 2, \ldots\}$ with the birth rates $\lambda_k = 2 \cdot 4^k$ for $k \ge 0$ and the death rates $\mu_k = 4^k$ for $k \ge 1$. The law $\pi(k) = 2^{-(k+1)}$ satisfies $\pi(k) \lambda_k = 2^k = \pi(k+1) \mu_{k+1}$. So $\pi Q = 0$ (@prop:mkv-birth-death-stationary). But the jump chain goes up with the probability $\frac23$ from each $k \ge 1$. It lies above a random walk with the mean step $\frac13$, so by the strong law $Y_n \ge n/4$ for all large $n$. Hence it is transient, and $R = \sum_n 1/q(Y_n) < \infty$ since $q(k) \ge 4^k$. The chain explodes almost surely, and no state is recurrent.
 
 The law $\pi$ is not stationary. The sum of $\pi P_t$ is $\mathbb{P}_\pi(\zeta > t)$, which tends to $0$ as $t \to \infty$.
 :::

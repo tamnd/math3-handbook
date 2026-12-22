@@ -16,7 +16,7 @@ For a Borel set $C \subseteq S \times M$ let $\hat\Lambda(C) = \int K(x, \{y : (
 Let $\hat N$ be the point process of the pairs, and put $e^{-F(x)} = \int e^{-g(x, y)} \, K(x, dy) \in [0, 1]$, with $F(x) = \infty$ when the integral is $0$. Given the points, the marks are independent, so
 $$ \mathbb{E}\Big[\exp\Big(-\int g \, d\hat N\Big) \Bigm| \kappa, X_1, X_2, \ldots\Big] = \prod_{i=1}^{\kappa} e^{-F(X_i)} = \exp\Big(-\int F \, dN\Big) . $$
 For $\kappa = \infty$ use the finite products and dominated convergence. By @eq:ppp-laplace,
-$$ L_{\hat N}(g) = \exp\Big(-\int (1 - e^{-F(x)}) \, \Lambda(dx)\Big) = \exp\Big(-\int \int (1 - e^{-g(x, y)}) \, K(x, dy) \, \Lambda(dx)\Big) = \exp\Big(-\int (1 - e^{-g}) \, d\hat\Lambda\Big) . $$
+$$ \begin{aligned} L_{\hat N}(g) &= \exp\Big(-\int (1 - e^{-F(x)}) \, \Lambda(dx)\Big) \\ &= \exp\Big(-\int \int (1 - e^{-g(x, y)}) \, K(x, dy) \, \Lambda(dx)\Big) \\ &= \exp\Big(-\int (1 - e^{-g}) \, d\hat\Lambda\Big) . \end{aligned} $$
 By @prop:ppp-laplace, $\hat N$ is a Poisson point process with the intensity $\hat\Lambda$.
 :::
 

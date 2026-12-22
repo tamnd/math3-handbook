@@ -17,7 +17,7 @@ Let $f$ be continuous on $[0, 1]$ with $f(0) = f(1) = 0$. If $\int_0^1 f(t) \sin
 :::
 
 ::: proof
-Extend $f$ to an odd function on $[-1, 1]$ and then to $\mathbb{R}$ with the period $2$. The result is continuous, since $f(0) = f(1) = 0$. It is orthogonal on $[-1, 1]$ to each $\sin(k \pi t)$ by assumption, and to the constant and each $\cos(k \pi t)$ since it is odd. So $\int_{-1}^1 f p \, dt = 0$ for each trigonometric polynomial $p$ of period $2$. By N3, @cor:sw-trigonometric with $\theta = \pi t$ there are such real $p_n$ with $p_n \to f$ uniformly. Hence $\int_{-1}^1 f^2 \, dt = \lim_n \int_{-1}^1 f p_n \, dt = 0$, and $f = 0$.
+Extend $f$ to an odd function on $[-1, 1]$ and then to $\mathbb{R}$ with the period $2$. The result is continuous, since $f(0) = f(1) = 0$. It is orthogonal on $[-1, 1]$ to each $\sin(k \pi t)$ by assumption, and to the constant and each $\cos(k \pi t)$ since it is odd. So $\int_{-1}^1 f p \, dt = 0$ for each trigonometric polynomial $p$ of period $2$. By @cor:sw-trigonometric with $\theta = \pi t$ there are such real $p_n$ with $p_n \to f$ uniformly. Hence $\int_{-1}^1 f^2 \, dt = \lim_n \int_{-1}^1 f p_n \, dt = 0$, and $f = 0$.
 :::
 
 ::: lemma lem:bmc-sine-covariance (The covariance as a sine series)
@@ -40,15 +40,15 @@ Then the partial sums form a uniform Cauchy sequence, and the limit is continuou
 
 *Step 2: a maximum over a grid.* Let $G_n = \{j 4^{-n} : 0 \le j \le 4^n\}$. The variable $P_{n,m}(t)$ is normal with the mean $0$ and the variance
 $$ 2 \sum_{k=2^n}^m \frac{\sin^2(k \pi t)}{k^2 \pi^2} \le 2 \cdot 2^n \cdot \frac{1}{4^n \pi^2} \le \frac{2^{-n}}{4} . $$
-So $P_{n,m}(t) = \sigma Z$ with a standard normal $Z$ and $\sigma \le 2^{-n/2}/2$. For $x \ge 1$ the Gaussian tail bound (P3, @prop:brown-gaussian-tail) gives $\mathbb{P}(\lvert Z \rvert \ge x) \le e^{-x^2/2}$. With the level $2^{-n/4}$ we have $x \ge 2 \cdot 2^{n/4}$, so $\mathbb{P}(\lvert P_{n,m}(t) \rvert \ge 2^{-n/4}) \le e^{-2 \cdot 2^{n/2}}$. There are $2^n$ values of $m$ and $4^n + 1$ grid points, so
+So $P_{n,m}(t) = \sigma Z$ with a standard normal $Z$ and $\sigma \le 2^{-n/2}/2$. For $x \ge 1$ the Gaussian tail bound (@prop:brown-gaussian-tail) gives $\mathbb{P}(\lvert Z \rvert \ge x) \le e^{-x^2/2}$. With the level $2^{-n/4}$ we have $x \ge 2 \cdot 2^{n/4}$, so $\mathbb{P}(\lvert P_{n,m}(t) \rvert \ge 2^{-n/4}) \le e^{-2 \cdot 2^{n/2}}$. There are $2^n$ values of $m$ and $4^n + 1$ grid points, so
 $$ \mathbb{P}\Big( \max_m \max_{t \in G_n} \lvert P_{n,m}(t) \rvert \ge 2^{-n/4} \Big) \le 2^n (4^n + 1) \, e^{-2 \cdot 2^{n/2}} . $$ {#eq:bmc-block-tail}
-These numbers have a finite sum. By the first Borel-Cantelli lemma (P1, @thm:borel-cantelli-first), almost surely the maximum in @eq:bmc-block-tail is below $2^{-n/4}$ for all large $n$.
+These numbers have a finite sum. By the first Borel-Cantelli lemma (@thm:borel-cantelli-first), almost surely the maximum in @eq:bmc-block-tail is below $2^{-n/4}$ for all large $n$.
 
 *Step 3: between the grid points.* The derivative of $P_{n,m}$ is $\sqrt2 \sum_k \xi_k \cos(k \pi t)$. So $\lvert P_{n,m}' \rvert \le R_n = \sqrt2 \sum_{k = 2^n}^{2^{n+1} - 1} \lvert \xi_k \rvert$ for all $m$ and $t$. Each $t$ has a grid point within $4^{-n}$, hence
 $$ \max_m \lVert P_{n,m} \rVert \le \max_m \max_{t \in G_n} \lvert P_{n,m}(t) \rvert + 4^{-n} R_n . $$
 Since $\mathbb{E} \lvert \xi_k \rvert \le 1$, $\mathbb{E}[4^{-n} R_n] \le \sqrt2 \cdot 2^{-n}$. So $\sum_n 4^{-n} R_n$ has a finite mean, and it is finite almost surely. With Step 2 this proves @eq:bmc-blocks.
 
-*Step 4: the law.* The set where the partial sums $S_n$ of the series converge uniformly is an event, since the supremum over $t$ of a continuous function is a supremum over the rational $t$. So $B_t$ is a random variable. Let $t_1, \ldots, t_l \in [0, 1]$ and $a_1, \ldots, a_l \in \mathbb{R}$. The variable $\sum_i a_i S_n(t_i)$ is normal or constant with the mean $0$, and its variance tends to $v = \sum_{i,j} a_i a_j \min(t_i, t_j)$ by @lem:bmc-sine-covariance. So its characteristic function at $u$ tends to $e^{-v u^2/2}$. The variable itself converges almost surely to $\sum_i a_i B_{t_i}$, which therefore has the law $N(0, v)$. By P3, @prop:lind-gaussian-linear the vector $(B_{t_1}, \ldots, B_{t_l})$ is Gaussian, and its covariance is $\min(t_i, t_j)$.
+*Step 4: the law.* The set where the partial sums $S_n$ of the series converge uniformly is an event, since the supremum over $t$ of a continuous function is a supremum over the rational $t$. So $B_t$ is a random variable. Let $t_1, \ldots, t_l \in [0, 1]$ and $a_1, \ldots, a_l \in \mathbb{R}$. The variable $\sum_i a_i S_n(t_i)$ is normal or constant with the mean $0$, and its variance tends to $v = \sum_{i,j} a_i a_j \min(t_i, t_j)$ by @lem:bmc-sine-covariance. So its characteristic function at $u$ tends to $e^{-v u^2/2}$. The variable itself converges almost surely to $\sum_i a_i B_{t_i}$, which therefore has the law $N(0, v)$. By @prop:lind-gaussian-linear the vector $(B_{t_1}, \ldots, B_{t_l})$ is Gaussian, and its covariance is $\min(t_i, t_j)$.
 :::
 
 The proof used no theorem on the existence of Brownian motion. So this is a third construction, on $[0, 1]$. Independent copies, set one after the other, give the motion on $[0, \infty)$, as in P3.

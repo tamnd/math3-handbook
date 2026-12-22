@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:dnsk-opening
 1. The slope is $\sqrt n \, \xi_k / \sigma$. A typical slope grows like $\sqrt n$.
-2. By P3, @thm:brown-walk-reflection it is $\mathbb{P}(S_4 \ge 2) + \mathbb{P}(S_4 > 2) = \frac{5}{16} + \frac{1}{16} = 0.375$. This is larger than the limit.
+2. By @thm:brown-walk-reflection it is $\mathbb{P}(S_4 \ge 2) + \mathbb{P}(S_4 > 2) = \frac{5}{16} + \frac{1}{16} = 0.375$. This is larger than the limit.
 3. By the strong law it tends to $+\infty$ for $m > 0$ and to $-\infty$ for $m < 0$, almost surely, like $m t \sqrt n$.
 :::
 
@@ -76,7 +76,7 @@ The right side tends to $0$ as $\delta \to 0$, since $X$ has continuous paths. U
 
 ::: solution exr:dnsk-etemadi
 1. Let $A_k$ be the event that $k$ is the first index with $\lvert S_k \rvert \ge 3 \lambda$. On $A_k \cap \{\lvert S_n \rvert < \lambda\}$ we have $\lvert S_n - S_k \rvert > 2 \lambda$, and this event is independent of $A_k$. So
-$$ \mathbb{P}\big(\max_{k \le n} \lvert S_k \rvert \ge 3 \lambda\big) \le \mathbb{P}(\lvert S_n \rvert \ge \lambda) + \sum_{k=1}^n \mathbb{P}(A_k) \, \mathbb{P}(\lvert S_n - S_k \rvert > 2 \lambda) \le \mathbb{P}(\lvert S_n \rvert \ge \lambda) + \max_{k \le n} \mathbb{P}(\lvert S_n - S_k \rvert > 2 \lambda) . $$
+$$ \begin{aligned} \mathbb{P}\big(\max_{k \le n} \lvert S_k \rvert \ge 3 \lambda\big) &\le \mathbb{P}(\lvert S_n \rvert \ge \lambda) + \sum_{k=1}^n \mathbb{P}(A_k) \, \mathbb{P}(\lvert S_n - S_k \rvert > 2 \lambda) \\ &\le \mathbb{P}(\lvert S_n \rvert \ge \lambda) + \max_{k \le n} \mathbb{P}(\lvert S_n - S_k \rvert > 2 \lambda) . \end{aligned} $$
 If $\lvert S_n - S_k \rvert > 2 \lambda$, then $\lvert S_n \rvert \ge \lambda$ or $\lvert S_k \rvert \ge \lambda$. So the last term is at most $2 \max_k \mathbb{P}(\lvert S_k \rvert \ge \lambda)$.
 2. Let $\lambda = \frac13 L \sqrt n$. By the central limit theorem there is a $k_0$, which depends on $L$, with $\mathbb{P}(\lvert S_k \rvert \ge \frac L3 \sqrt k) \le \mathbb{P}(\lvert Z \rvert \ge \frac L3) + L^{-3}$ for $k \ge k_0$. For $k_0 \le k \le n$ the same bound holds for $\mathbb{P}(\lvert S_k \rvert \ge \lambda)$. For $k < k_0$ Chebyshev's inequality gives $\frac{9 k_0}{L^2 n}$, which tends to $0$ as $n \to \infty$. So the upper limit of $\mathbb{P}(\max_k \lvert S_k \rvert \ge L \sqrt n)$ is at most $3 \, \mathbb{P}(\lvert Z \rvert \ge \frac L3) + 3 L^{-3}$. Multiply by $L^2$ and let $L \to \infty$.
 :::
@@ -104,7 +104,7 @@ So the laws have a uniformly small modulus, and @thm:dnsk-tightness applies.
 $$ 2 \, \mathbb{P}(\lvert S_{i+m} - S_i \rvert \ge \lambda) \le \frac{2 \cdot 256 \, (3 c^2 n \delta + 27 n^2 \delta^2)}{\varepsilon^4 n^2} $$
 for all $s$. Its upper limit in $n$ is a constant times $\delta^2 / \varepsilon^4$, which is small compared with $\delta$.
 
-   *Finitely many times.* In the proof of @lem:dnsk-fdd replace the central limit theorem by the theorem of Lindeberg and Feller (P3, @thm:lind-lindeberg-feller). Its condition holds, since the steps are bounded and the variance of a block tends to infinity. The largest step over $\sqrt n$ is at most $c / \sqrt n$. Now use @prop:dnsk-fdd-tight.
+   *Finitely many times.* In the proof of @lem:dnsk-fdd replace the central limit theorem by the theorem of Lindeberg and Feller (@thm:lind-lindeberg-feller). Its condition holds, since the steps are bounded and the variance of a block tends to infinity. The largest step over $\sqrt n$ is at most $c / \sqrt n$. Now use @prop:dnsk-fdd-tight.
 :::
 
 ::: solution exr:dnsk-exponential-ks
@@ -138,7 +138,7 @@ Let $n \to \infty$ and then $k_0 \to \infty$.
 :::
 
 ::: solution exr:dnsk-distance
-The Go test uses the exact law of the maximum (P3, @thm:brown-walk-reflection) for the steps $\pm 1$, and $20000$ runs with seed $4$ for the steps $E - 1$.
+The Go test uses the exact law of the maximum (@thm:brown-walk-reflection) for the steps $\pm 1$, and $20000$ runs with seed $4$ for the steps $E - 1$.
 
 | | $n = 10$ | $n = 100$ | $n = 1000$ |
 | --- | --- | --- | --- |

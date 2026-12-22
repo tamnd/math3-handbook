@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/P4-stochastic-processes/02-countable-chains/notes.md
-source_hash: "0e2752b1"
+source_hash: "b40767cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ James Norris (1997) chứng minh các kết quả của chương này bằng cù
 
 ## Lean
 
-Mathlib có các hạch Markov dưới tên `ProbabilityTheory.IsMarkovKernel`, và một xích trên một tập đếm được là một hạch trên một không gian rời rạc. Tính bất biến là `ProbabilityTheory.Kernel.Invariant`, và cân bằng chi tiết là `ProbabilityTheory.Kernel.IsReversible`, với `ProbabilityTheory.Kernel.IsReversible.invariant` cho P1, @prop:detailed-balance-stationary. @exr:cmc-lean-reversible dùng các định nghĩa này. Thời điểm đầu tiên tại hoặc sau $n$ mà một quá trình đi vào một tập là `MeasureTheory.hittingAfter`. Nó có giá trị $\top$ khi quá trình không bao giờ đi vào tập đó, như $\tau_A = \infty$ ở đây. Luật mạnh là `ProbabilityTheory.strong_law_ae_real`. Mathlib chưa có tính hồi quy, các chuyến đi, tính hồi quy dương hay định lý ergodic cho xích [@mathlib2026].
+Mathlib có các hạch Markov dưới tên `ProbabilityTheory.IsMarkovKernel`, và một xích trên một tập đếm được là một hạch trên một không gian rời rạc. Tính bất biến là `ProbabilityTheory.Kernel.Invariant`, và cân bằng chi tiết là `ProbabilityTheory.Kernel.IsReversible`, với `ProbabilityTheory.Kernel.IsReversible.invariant` cho @prop:detailed-balance-stationary. @exr:cmc-lean-reversible dùng các định nghĩa này. Thời điểm đầu tiên tại hoặc sau $n$ mà một quá trình đi vào một tập là `MeasureTheory.hittingAfter`. Nó có giá trị $\top$ khi quá trình không bao giờ đi vào tập đó, như $\tau_A = \infty$ ở đây. Luật mạnh là `ProbabilityTheory.strong_law_ae_real`. Mathlib chưa có tính hồi quy, các chuyến đi, tính hồi quy dương hay định lý ergodic cho xích [@mathlib2026].

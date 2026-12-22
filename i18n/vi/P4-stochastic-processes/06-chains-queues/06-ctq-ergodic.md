@@ -1,7 +1,7 @@
 ---
 title: Định lý ergodic trong thời gian liên tục
 source: content/P4-stochastic-processes/06-chains-queues/06-ctq-ergodic.md
-source_hash: "e930aa20"
+source_hash: "cc8787ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Cho $Q$ tối giản, và cho xích hồi quy dương với phân phối dừng 
 :::
 
 ::: proof
-Cố định một trạng thái $z$, và gọi $H^0 < H^1 < H^2 < \cdots$ là các thời điểm liên tiếp mà xích đi vào $z$, với $H^0 = 0$ nếu $X_0 = z$. Xích nhảy tối giản và hồi quy, nên nó đến được $z$ hầu chắc chắn (@prop:cmc-recurrent-closed), và xích không bùng nổ. Vậy mọi $H^k$ đều hữu hạn. Nhờ việc khởi động lại tại các thời điểm nhảy, các mảnh quỹ đạo giữa $H^{k-1}$ và $H^k$, với $k \ge 1$, là i.i.d. với phân phối của quỹ đạo xuất phát từ $z$ cho đến $H_z$. Mảnh đầu tiên cho đến $H^0$ hữu hạn, và nó không làm thay đổi giới hạn nào dưới đây. Luật mạnh số lớn cho các biến i.i.d. có trung bình hữu hạn (P3, @prop:slaw-iid-truncation) cho $H^k / k \to m_z$.
+Cố định một trạng thái $z$, và gọi $H^0 < H^1 < H^2 < \cdots$ là các thời điểm liên tiếp mà xích đi vào $z$, với $H^0 = 0$ nếu $X_0 = z$. Xích nhảy tối giản và hồi quy, nên nó đến được $z$ hầu chắc chắn (@prop:cmc-recurrent-closed), và xích không bùng nổ. Vậy mọi $H^k$ đều hữu hạn. Nhờ việc khởi động lại tại các thời điểm nhảy, các mảnh quỹ đạo giữa $H^{k-1}$ và $H^k$, với $k \ge 1$, là i.i.d. với phân phối của quỹ đạo xuất phát từ $z$ cho đến $H_z$. Mảnh đầu tiên cho đến $H^0$ hữu hạn, và nó không làm thay đổi giới hạn nào dưới đây. Luật mạnh số lớn cho các biến i.i.d. có trung bình hữu hạn (@prop:slaw-iid-truncation) cho $H^k / k \to m_z$.
 
 (1) Chỉ cần xét $f \ge 0$. Tích phân của $f(X_s)$ trên một mảnh có trung bình $\sum_x \lambda_z(x) f(x) = m_z \sum_x \pi(x) f(x)$, theo @eq:ctq-occupation và $\lambda_z = m_z \pi$. Theo luật mạnh số lớn, tích phân cho đến $H^k$ chia cho $k$ tiến tới trung bình này. Với $H^k \le T < H^{k+1}$, tích phân cho đến $T$ nằm giữa các tích phân cho đến $H^k$ và cho đến $H^{k+1}$, và $H^{k+1}/H^k \to 1$. Vậy giới hạn của tỉ số là $m_z \sum_x \pi(x) f(x) / m_z$.
 
