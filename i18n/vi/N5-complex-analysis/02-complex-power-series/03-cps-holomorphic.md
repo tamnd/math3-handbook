@@ -1,7 +1,7 @@
 ---
 title: Chuỗi lũy thừa là hàm chỉnh hình
 source: content/N5-complex-analysis/02-complex-power-series/03-cps-holomorphic.md
-source_hash: "b2304953"
+source_hash: "5de7593a"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $$ \left| \frac{f(z + h) - f(z)}{h} - g(z) \right| \le \frac{|h|}{2} \sum_{n=2}^
 Tổng ở vế phải hữu hạn, vì chuỗi đạo hàm cấp hai hội tụ tuyệt đối tại $r < R$ (@lem:cps-derived-radius). Vậy vế trái dần tới $0$ khi $h \to 0$, và $f'(z) = g(z)$.
 :::
 
+::: lean thm:cps-holomorphic
+:::
+
 Chuỗi đạo hàm lại là một chuỗi lũy thừa với bán kính $R$. Vì vậy ta có thể áp dụng định lý một lần nữa, bao nhiêu lần tùy ý.
 
 ::: corollary cor:cps-smooth (Mọi đạo hàm)
@@ -63,6 +66,9 @@ Cho $f(z) = \sum a_n (z - c)^n$ có bán kính $R > 0$.
 Với phần 2, đặt $d_n = a_n - b_n$, và giả sử có một $d_n$ khác $0$. Gọi $m$ là $n$ nhỏ nhất như vậy. Gần $c$,
 $$ f(z) - g(z) = (z - c)^m \, q(z) , \qquad q(z) = \sum_{n=m}^{\infty} d_n (z - c)^{n-m} . $$
 Chuỗi lũy thừa $q$ có bán kính dương, nên nó liên tục tại $c$, và $q(c) = d_m \ne 0$. Vậy $q(z) \ne 0$ với $z$ gần $c$. Với $z \ne c$ gần $c$ ta được $f(z) \ne g(z)$, mâu thuẫn với $f(z_k) = g(z_k)$ khi $k$ lớn.
+:::
+
+::: lean prop:cps-coefficients
 :::
 
 Phần 2 mạnh hơn định lý duy nhất của N1 (@cor:ps-uniqueness). Chương 4 mở rộng nó cho các miền, dưới dạng định lý đồng nhất.

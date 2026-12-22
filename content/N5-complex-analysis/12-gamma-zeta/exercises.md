@@ -82,6 +82,9 @@ Mathlib states the reflection formula as `Complex.Gamma_mul_Gamma_one_sub`: for 
 3. The lemma has no hypothesis $s \notin \mathbb{Z}$. Explain why it is still true in Mathlib, where $\Gamma(-n) = 0$ and $\frac{\pi}{0} = 0$.
 :::
 
+::: lean exr:gz-lean
+:::
+
 ::: exercise exr:gz-monodromy-proof {level=3}
 Complete the proof of part 1 of @thm:gz-monodromy.
 

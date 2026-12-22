@@ -1,7 +1,7 @@
 ---
 title: Lớp gán nhãn
 source: content/D2-combinatorics/08-labelled-structures/01-lbl-classes.md
-source_hash: "ae37726e"
+source_hash: "ad49b462"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Trong Chương 7, các nguyên tử của một đối tượng đều giống n
 ::: definition def:lbl-labelled-class (Lớp gán nhãn)
 Một đối tượng gán nhãn cỡ $n$ là một đối tượng dựng trên tập $[n] = \{1, \dots, n\}$, với mỗi nhãn được dùng một lần. Một **lớp gán nhãn** là một lớp tổ hợp có các đối tượng cỡ $n$ là các đối tượng gán nhãn cỡ $n$. Hàm sinh mũ của nó là
 $$ A(x) = \sum_{\alpha \in \mathcal{A}} \frac{x^{\lvert \alpha \rvert}}{\lvert \alpha \rvert !} = \sum_{n \ge 0} a_n \frac{x^n}{n!} . $$ {#eq:lbl-class-egf}
+:::
+
+::: lean def:lbl-labelled-class
 :::
 
 Ở đây “dựng trên $[n]$” có nghĩa như trong các ví dụ: một đồ thị với tập đỉnh $[n]$, một từ dùng mỗi số $1, \dots, n$ một lần, một phân hoạch của tập $[n]$. Trong chương này mỗi lớp đều gán nhãn và mỗi chuỗi đều là chuỗi mũ, nên ta viết $A(x)$ không có dấu mũ. [[exponential-generating-function|Hàm sinh mũ]] là hàm sinh mũ của D1, và chỉ có góc nhìn là mới. Như trong Chương 7, nó là một tổng trên các đối tượng, và mỗi đối tượng cỡ $n$ cho số hạng $x^n/n!$.

@@ -1,7 +1,7 @@
 ---
 title: Công thức Jensen
 source: content/N5-complex-analysis/11-entire/05-ent-jensen.md
-source_hash: "36c2dd49"
+source_hash: "9ba9ecfe"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ \log |f(0)| + \sum_{k=1}^{N} \log \frac{r}{|a_k|} = \frac{1}{2\pi} \int_0^{2\
 Cho $g = f / (\beta_{a_1} \cdots \beta_{a_N})$. Mỗi không điểm của $f$ trong đĩa bị triệt tiêu bởi một không điểm của một thừa số $\beta_{a_k}$, nên $g$ có các kỳ dị khử được ở đó (@prop:cif-factor). Các cực điểm của các $\beta_{a_k}$ cho các không điểm của $g$ nằm ngoài $\bar D(0, r)$. Đường tròn là compact, nên $g$ chỉnh hình và không có không điểm trên một đĩa $D(0, R)$ với $R > r$. Theo @cor:cint-log-simply-connected, $g = e^{h}$ ở đó, và $\log |g| = \operatorname{Re} h$ là hàm điều hòa. Theo định lý giá trị trung bình cho hàm điều hòa (@thm:harm-mean-value),
 $$ \log |g(0)| = \frac{1}{2\pi} \int_0^{2\pi} \log |g(re^{it})| \, dt = \frac{1}{2\pi} \int_0^{2\pi} \log |f(re^{it})| \, dt , $$
 vì $|\beta_{a_k}| = 1$ trên đường tròn. Tại tâm, $|\beta_{a_k}(0)| = |a_k|/r$, nên $\log |g(0)| = \log |f(0)| + \sum_k \log \frac{r}{|a_k|}$.
+:::
+
+::: lean thm:ent-jensen
 :::
 
 **Công thức Jensen** @eq:ent-jensen vẫn đúng khi $f$ có không điểm trên đường tròn, khi đó tích phân là suy rộng nhưng hội tụ (@exr:ent-jensen-proof). Với $f$ không có không điểm trong đĩa, nó là tính chất giá trị trung bình của hàm điều hòa $\log |f|$. Mỗi không điểm thêm số hạng dương $\log(r/|a_k|)$ vào vế trái.

@@ -10,6 +10,9 @@ Indeed, $e^w = z$ means $e^{\operatorname{Re} w} = |z|$, and $\operatorname{Im} 
 Let $U \subseteq \mathbb{C} \setminus \{0\}$ be open. A **branch of the logarithm** on $U$ is a continuous function $L \colon U \to \mathbb{C}$ with $e^{L(z)} = z$ for all $z \in U$.
 :::
 
+::: lean def:cps-branch-log
+:::
+
 ## Two facts about branches
 
 ::: theorem thm:cps-branches (Branches of the logarithm)
@@ -26,6 +29,9 @@ As $h \to 0$, $w_h \to w$ by the continuity of $L$. The quotient $(e^{w_h} - e^w
 2. The function $k(z) = (L_1(z) - L(z))/(2\pi i)$ is continuous on $U$. Its values are integers, since $e^{L_1(z)} = e^{L(z)}$ and @thm:cps-exp-periodic. A continuous function with integer values on a connected set is constant (@prop:mcon-constant).
 :::
 
+::: lean thm:cps-branches
+:::
+
 So a branch on a region is fixed by its value at one point.
 
 ## The principal logarithm
@@ -37,6 +43,9 @@ and jumps by $2\pi$ across the negative real axis (@def:hol-argument).
 ::: definition def:cps-principal-log (Principal logarithm)
 The **principal logarithm** is the function on $\mathbb{C} \setminus \{0\}$ with
 $$ \operatorname{Log} z = \ln |z| + i \operatorname{Arg} z . $$ {#eq:cps-principal-log}
+:::
+
+::: lean def:cps-principal-log
 :::
 
 By @eq:cps-all-logs, $e^{\operatorname{Log} z} = z$ for all $z \ne 0$. On the slit plane $\operatorname{Log}$ is continuous, since $\ln |z|$ and $\operatorname{Arg} z$ are. So it is a branch of the logarithm on $\mathbb{C}^-$, and by @thm:cps-branches it is holomorphic there, with derivative $1/z$. On the positive real axis it is the natural logarithm. It is the inverse of the exponential on the strip of @prop:cps-exp-strip: $\operatorname{Log}(e^w) = w$ exactly when $-\pi < \operatorname{Im} w \le \pi$.
@@ -80,6 +89,9 @@ $$ g'(z) = \sum_{n=1}^{\infty} (-1)^{n+1} z^{n-1} = \frac{1}{1 + z} . $$
 Let $h(z) = (1 + z) e^{-g(z)}$ on the disc. Then $h'(z) = e^{-g(z)} - (1 + z) g'(z) e^{-g(z)} = 0$. A function with derivative $0$ on a region is constant (@thm:hol-zero-derivative), so $h(z) = h(0) = 1$, and $e^{g(z)} = 1 + z$. Thus $g(z)$ is a branch of the logarithm of $1 + z$ on the disc.
 
 For $|z| < 1$ the point $1 + z$ lies in the slit plane, so $\operatorname{Log}(1 + z)$ is a second such branch. Both vanish at $z = 0$, so they agree by @thm:cps-branches.
+:::
+
+::: lean prop:cps-log-series
 :::
 
 With $-z$ in place of $z$ the proposition gives $-\operatorname{Log}(1 - z) = \sum_{n \ge 1} z^n/n$ for $|z| < 1$.

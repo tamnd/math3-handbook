@@ -18,6 +18,9 @@ Some counts are polynomials in $n$ that depend on the residue of $n$. The number
 A function $f$ from the integers $n \ge 0$ to the complex numbers is a **quasipolynomial** if there are an integer $N \ge 1$ and polynomials $f_0, \dots, f_{N-1}$ with $f(n) = f_i(n)$ whenever $n \equiv i \pmod N$. The number $N$ is a period of $f$, and the largest degree of the $f_i$ is the degree of $f$.
 :::
 
+::: lean def:tfm-quasipolynomial
+:::
+
 A periodic function, such as $(-1)^n$ or $\zeta^n$ for a root of unity $\zeta$, is a quasipolynomial of degree 0. So are its products with polynomials, as $n (-1)^n$, and the sums of such products. The next theorem says that these are all the examples that a rational function can give.
 
 ::: theorem thm:tfm-quasipolynomial (Quasipolynomials and roots of unity)

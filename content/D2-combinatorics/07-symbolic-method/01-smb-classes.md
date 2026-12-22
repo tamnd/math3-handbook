@@ -11,6 +11,9 @@ A **combinatorial class** is a set $\mathcal{A}$ with a size function $\alpha \m
 $$ A(x) = \sum_{\alpha \in \mathcal{A}} x^{\lvert \alpha \rvert} = \sum_{n \ge 0} a_n x^n . $$ {#eq:smb-class-gf}
 :::
 
+::: lean def:smb-class
+:::
+
 The two sums in @eq:smb-class-gf agree because the objects of size $n$ give $a_n$ terms $x^n$. The first sum is the point of view of this chapter: a generating function is a sum over objects, and an operation on objects becomes an operation on sums. Two classes are isomorphic, written $\mathcal{A} \cong \mathcal{B}$, if there is a bijection between them that keeps the size. Isomorphic classes have the same counting sequence, so for a count we may replace a class by an isomorphic one.
 
 Two small classes are the building blocks. The neutral class $\mathcal{E}$ has one object of size 0, so $E(x) = 1$. The atomic class $\mathcal{Z}$ has one object of size 1, an atom, so $Z(x) = x$. An atom may be a node of a tree, a letter of a word or a unit of an integer. We draw atoms as dots or boxes.
@@ -22,6 +25,9 @@ Let $\mathcal{A}$ and $\mathcal{B}$ be classes.
 
 1. The sum $\mathcal{A} + \mathcal{B}$ is the union of a copy of $\mathcal{A}$ and a copy of $\mathcal{B}$ that do not meet, each object with its old size. We can take the copies $\{1\} \times \mathcal{A}$ and $\{2\} \times \mathcal{B}$.
 2. The product $\mathcal{A} \times \mathcal{B}$ is the set of pairs $(\alpha, \beta)$ with $\alpha \in \mathcal{A}$ and $\beta \in \mathcal{B}$, with the size $\lvert (\alpha, \beta) \rvert = \lvert \alpha \rvert + \lvert \beta \rvert$.
+:::
+
+::: lean def:smb-sum-product
 :::
 
 The copies in the sum matter when the classes share objects. For example $\mathcal{Z} + \mathcal{Z}$ has two objects of size 1, and we can read it as the alphabet $\{0, 1\}$. @fig:smb-sum-product draws a product.
@@ -37,6 +43,9 @@ Let $\mathcal{A}$ and $\mathcal{B}$ be classes with the generating functions $A(
 ::: proof
 An object of size $n$ of the sum is an object of size $n$ of one of the two copies, so there are $a_n + b_n$ of them, a finite number. A pair of size $n$ is a pair of objects of the sizes $k$ and $n - k$ for some $0 \le k \le n$, so there are $\sum_{k=0}^{n} a_k b_{n-k}$ of them. This is the coefficient of $x^n$ in $A(x) B(x)$, by the product rule @eq:gf-convolution. In the language of @eq:smb-class-gf,
 $$ \sum_{(\alpha, \beta)} x^{\lvert \alpha \rvert + \lvert \beta \rvert} = \sum_{\alpha} x^{\lvert \alpha \rvert} \sum_{\beta} x^{\lvert \beta \rvert} = A(x) B(x) . $$
+:::
+
+::: lean thm:smb-sum-product
 :::
 
 In the grid of @fig:smb-sum-product, $A(x) = x + 2x^2$ and $B(x) = x + x^3$, so $A(x) B(x) = x^2 + 2x^3 + x^4 + 2x^5$, and the grid has exactly one pair of size 4.

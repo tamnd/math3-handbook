@@ -1,7 +1,7 @@
 ---
 title: Định lý phân tích Hadamard
 source: content/N5-complex-analysis/11-entire/07-ent-hadamard.md
-source_hash: "395fa8ec"
+source_hash: "c5d8bf97"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Thừa số $e^{g}$ trong định lý Weierstrass có thể là một hàm nguy�
 
 ::: definition def:ent-genus (Giống)
 Cho $a_1, a_2, \dots$ là các số phức khác không với $|a_n| \to \infty$ và số mũ hội tụ hữu hạn. [Giống]{.idx} của dãy là số nguyên nhỏ nhất $p \ge 0$ với $\sum_n |a_n|^{-(p + 1)} < \infty$. Tích $\prod_n E_p(z/a_n)$ với $p$ này là [tích chính tắc]{.idx} của dãy.
+:::
+
+::: lean def:ent-genus
 :::
 
 Theo @thm:ent-weierstrass với mọi $p_n = p$, tích chính tắc hội tụ và là hàm nguyên. Nếu $\lambda$ là số mũ hội tụ, thì $p \le \lambda \le p + 1$. Các không điểm khác $0$ của $\sin \pi z$ có giống $1$, và các không điểm của $\cos \sqrt{z}$ có giống $0$.

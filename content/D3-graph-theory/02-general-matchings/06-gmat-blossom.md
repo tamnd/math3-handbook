@@ -33,6 +33,9 @@ The last case is the one that the bipartite search never meets. In a bipartite g
 Let $M$ be a matching of $G$. A **blossom** for $M$ is an odd cycle $B$ of $G$ with $(\lvert B \rvert - 1)/2$ edges in $M$. Its base is the one vertex of $B$ that these edges miss. The graph $G/B$ comes from $G$ by the contraction of $B$ to one vertex $v_B$, with loops and parallel edges removed, and $M/B$ is $M$ without the edges of $B$.
 :::
 
+::: lean def:gmat-blossom
+:::
+
 In the last case above, the odd cycle is a blossom with the base $b$, and the tree path from the root to $b$ is its stem. In $G/B$ the vertex $v_B$ takes the place of $b$, so the forest stays an alternating forest, and $v_B$ is even. @fig:gmat-blossom shows a search that meets a blossom.
 
 ::: figure fig:gmat-blossom {fig=d3-gmat-blossom width=0.7}

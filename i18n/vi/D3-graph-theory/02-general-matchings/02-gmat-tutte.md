@@ -1,7 +1,7 @@
 ---
 title: Định lý Tutte
 source: content/D3-graph-theory/02-general-matchings/02-gmat-tutte.md
-source_hash: "3f258ac1"
+source_hash: "6421c7fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ D1 đã phát biểu định lý Tutte và chứng minh rằng điều kiện c�
 
 ::: theorem thm:gmat-tutte (Định lý Tutte)
 Một đồ thị $G$ có cặp ghép hoàn hảo khi và chỉ khi $\operatorname{odd}(G - S) \le \lvert S \rvert$ với mọi tập đỉnh $S$ của $G$.
+:::
+
+::: lean thm:gmat-tutte
 :::
 
 Chứng minh thêm cạnh vào $G$ chừng nào chưa có cặp ghép hoàn hảo nào xuất hiện. Thêm cạnh không giúp điều kiện bị vi phạm. Cho cạnh $e$ nối hai thành phần liên thông của $G - S$. Khi đó hai thành phần lẻ trở thành một thành phần chẵn, một thành phần lẻ và một thành phần chẵn trở thành một thành phần lẻ, hoặc hai thành phần chẵn trở thành một thành phần chẵn. Vậy $\operatorname{odd}(G + e - S) \le \operatorname{odd}(G - S)$ với mọi $S$.
@@ -62,6 +65,9 @@ Cho $G$ là đồ thị hai phía với hai phía $X$ và $Y$, và cho $\lvert N
 Tập $T = X$ cho $\lvert Y \rvert \ge \lvert X \rvert$. Thêm $\lvert Y \rvert - \lvert X \rvert$ đỉnh mới vào $X$, mỗi đỉnh kề với mọi đỉnh của $Y$. Điều kiện Hall vẫn đúng, vì một tập chứa một đỉnh mới có toàn bộ $Y$ là các đỉnh kề. Vậy ta có thể giả sử $\lvert X \rvert = \lvert Y \rvert$. Cho $H$ là $G$ được thêm mọi cạnh giữa các đỉnh của $Y$, và cho $S$ là một tập đỉnh của $H$.
 
 Trong $H - S$, các đỉnh của $Y - S$ nằm trong một thành phần liên thông. Mọi thành phần khác là một đỉnh đơn lẻ $x \in X - S$ với $N(x) \subseteq S$. Cho $T$ là tập các đỉnh này. Khi đó $N(T) \subseteq S \cap Y$, và điều kiện Hall cho $\lvert T \rvert \le \lvert S \rvert$. Vậy $\operatorname{odd}(H - S) \le \lvert S \rvert + 1$. Bây giờ $H$ có $2 \lvert X \rvert$ đỉnh, nên @prop:gmat-deficiency-parity cho $\operatorname{odd}(H - S) \le \lvert S \rvert$. Theo @thm:gmat-tutte, $H$ có một cặp ghép hoàn hảo. Không đỉnh nào của $X$ được ghép bên trong $X$, nên $\lvert X \rvert$ đỉnh của $X$ dùng hết $Y$. Vậy không cạnh nào bên trong $Y$ được dùng, và cặp ghép nằm trong $G$.
+:::
+
+::: lean prop:gmat-hall-from-tutte
 :::
 
 ::: check chk:gmat-tutte

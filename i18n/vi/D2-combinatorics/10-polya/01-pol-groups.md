@@ -1,7 +1,7 @@
 ---
 title: Nhóm hoán vị
 source: content/D2-combinatorics/10-polya/01-pol-groups.md
-source_hash: "d638a6dc"
+source_hash: "3184d60c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Như trong D1, một [[permutation|hoán vị]] của một tập hữu hạn $X
 
 ::: definition def:pol-permutation-group (Nhóm hoán vị)
 Một **nhóm hoán vị** trên một tập hữu hạn $X$ là một tập khác rỗng $G$ gồm các hoán vị của $X$ sao cho $g h \in G$ và $g^{-1} \in G$ với mọi $g, h \in G$.
+:::
+
+::: lean def:pol-permutation-group
 :::
 
 Nếu $g \in G$, thì $e = g g^{-1} \in G$. Vậy mỗi nhóm hoán vị đều chứa phép đồng nhất. Số phần tử $\lvert G \rvert$ của nó là cấp của nó. Bốn ví dụ xuyên suốt chương.
@@ -54,6 +57,9 @@ $$ \lvert G \cdot y \rvert \cdot \lvert G_y \rvert = \lvert G \rvert . $$
 Nếu $g \cdot y = y$ và $h \cdot y = y$, thì $(g h) \cdot y = g \cdot y = y$, và $g^{-1} \cdot y = g^{-1} \cdot (g \cdot y) = y$. Vậy $G_y$ đóng với phép nhân và phép lấy nghịch đảo, và nó chứa $e$.
 
 Phân loại các phần tử của $G$ theo điểm $g \cdot y$ của quỹ đạo. Cố định $z = g_0 \cdot y$ trong quỹ đạo. Nếu $g \cdot y = z$, thì $(g_0^{-1} g) \cdot y = g_0^{-1} \cdot z = y$, nên $g_0^{-1} g \in G_y$ và $g = g_0 h$ với $h \in G_y$. Ngược lại, $(g_0 h) \cdot y = g_0 \cdot y = z$ với mọi $h \in G_y$. Ánh xạ $h \mapsto g_0 h$ là đơn ánh, nên có đúng $\lvert G_y \rvert$ phần tử của $G$ đưa $y$ đến $z$. Mỗi điểm trong $\lvert G \cdot y \rvert$ điểm của quỹ đạo nhận đúng số phần tử này, và mọi phần tử của $G$ đưa $y$ đến một trong các điểm đó.
+:::
+
+::: lean thm:pol-orbit-stabilizer
 :::
 
 Định lý tìm ra cấp của nhóm các phép quay của một hình lập phương. Một phép quay có thể đưa mặt trên đến mỗi mặt trong 6 mặt, nên quỹ đạo của mặt trên có 6 phần tử. Một phép quay giữ mặt trên tại chỗ thì cũng giữ mặt dưới, nên nó quay hình lập phương quanh trục thẳng đứng một góc $0$, $90$, $180$ hoặc $270$ độ. Nhóm con ổn định của mặt trên có 4 phần tử, và nhóm có $6 \cdot 4 = 24$ phần tử.

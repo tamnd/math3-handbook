@@ -1,7 +1,7 @@
 ---
 title: Đồ thị tới hạn
 source: content/D3-graph-theory/05-vertex-coloring/05-vcol-critical.md
-source_hash: "379903bf"
+source_hash: "7afa368c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Hãy xóa các cạnh và các đỉnh khỏi một đồ thị với $\chi(G) =
 
 ::: definition def:vcol-critical (Đồ thị tới hạn)
 Cho $k \ge 1$. Một đồ thị $G$ là $k$-tới hạn, một **đồ thị tới hạn** với $k$ màu, nếu $\chi(G) = k$ và $\chi(H) < k$ với mọi đồ thị con thực sự $H$ của $G$.
+:::
+
+::: lean def:vcol-critical
 :::
 
 Đồ thị 1-tới hạn là $K_1$, và đồ thị 2-tới hạn là $K_2$. Một đồ thị 3-tới hạn chứa một chu trình lẻ theo @thm:col-two-colorable, nên nó là một chu trình lẻ. Với $k \ge 4$ chưa có danh sách nào như vậy. Đồ thị $K_k$ là $k$-tới hạn, và @fig:vcol-critical cho thấy ba đồ thị 4-tới hạn.

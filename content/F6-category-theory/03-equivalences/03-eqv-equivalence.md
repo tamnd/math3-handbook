@@ -12,6 +12,9 @@ $$ \eta \colon 1_{\mathcal{C}} \Rightarrow G \circ F , \qquad \varepsilon \colon
 Then $G$ is an inverse equivalence of $F$. When such data exist, $\mathcal{C}$ and $\mathcal{D}$ are **equivalent categories**, and we write $\mathcal{C} \simeq \mathcal{D}$.
 :::
 
+::: lean def:eqv-equivalence
+:::
+
 So for each object $X$ of $\mathcal{C}$ there is an isomorphism $\eta_X \colon X \to G(F(X))$, and for each morphism $f \colon X \to X'$ the square $G(F(f)) \circ \eta_X = \eta_{X'} \circ f$ commutes. In the same way $\varepsilon_Y \colon F(G(Y)) \to Y$ is an isomorphism for each $Y$ of $\mathcal{D}$, natural in $Y$. An isomorphism of categories is an equivalence with $\eta$ and $\varepsilon$ the identities.
 
 The groupoids give the first example. For $n \ge 0$, let $\mathcal{B}_n$ be the category whose objects are the sets with $n$ elements and whose morphisms are the bijections. It is a groupoid (@ex:cat-groupoids). Let $[n] = \{1, \dots, n\}$, and let $\mathsf{B}S_n$ be the category with one object $\ast$ of the symmetric group. @fig:eqv-equivalence shows the case $n = 2$.
@@ -42,6 +45,9 @@ Choose an ordered basis $b^V = (b_1, \dots, b_n)$ of each space $V$ of finite di
 The bases of the spaces $K^n$ are the standard ones, so $G(M(A)) = A$ and $G \circ M = 1$. Next, $M(G(V)) = K^n$ with $n = \dim V$. Let $\varepsilon_V \colon K^n \to V$ be the map $x \mapsto x_1 b^V_1 + \dots + x_n b^V_n$, an isomorphism. For $T \colon V \to W$ with matrix $A = G(T)$, both maps $\varepsilon_W \circ M(A)$ and $T \circ \varepsilon_V$ send the standard vector $e_j$ to $T(b^V_j) = \sum_i A_{ij} b^W_i$. So they are equal, $\varepsilon$ is natural, and it is a natural isomorphism $M \circ G \Rightarrow 1$.
 :::
 
+::: lean thm:eqv-mat-vect
+:::
+
 The proof chooses a basis of every space of finite dimension at once. These spaces form a proper class, so this is a choice over a class, which ZFC does not provide. As most books on categories do, this book allows it. One way is the axiom of global choice. Another is to work in a universe $U$ (@sec:cat-size), where the class becomes a set and the ordinary axiom of choice applies. In practice the choice is the familiar one: to compute with a linear map, pick bases and work with the matrix.
 
 ## Preorders and posets
@@ -66,6 +72,9 @@ If $(F, G, \eta, \varepsilon)$ is an equivalence from $\mathcal{C}$ to $\mathcal
 The inverse of a natural isomorphism is natural (@thm:fnt-componentwise-iso). So $\varepsilon^{-1} \colon 1_{\mathcal{D}} \Rightarrow F \circ G$ and $\eta^{-1} \colon G \circ F \Rightarrow 1_{\mathcal{C}}$ are natural isomorphisms, as the definition asks with the roles of $F$ and $G$ exchanged. For the identity functor take $G = 1$ and identities for $\eta$ and $\varepsilon$.
 :::
 
+::: lean prop:eqv-inverse
+:::
+
 ::: proposition prop:eqv-compose (Composites of equivalences)
 Let $(F, G, \eta, \varepsilon)$ be an equivalence from $\mathcal{C}$ to $\mathcal{D}$ and $(F', G', \eta', \varepsilon')$ an equivalence from $\mathcal{D}$ to $\mathcal{E}$. Then $F' \circ F$ is an equivalence from $\mathcal{C}$ to $\mathcal{E}$, with inverse equivalence $G \circ G'$.
 :::
@@ -74,6 +83,9 @@ Let $(F, G, \eta, \varepsilon)$ be an equivalence from $\mathcal{C}$ to $\mathca
 For $X$ in $\mathcal{C}$, let $\theta_X = G(\eta'_{F(X)}) \circ \eta_X \colon X \to G G' F' F (X)$. It is a composite of isomorphisms, since $G$ keeps isomorphisms (@prop:fnt-preserves-iso). For $f \colon X \to Y$, the naturality of $\eta'$ at $F(f)$ and of $\eta$ at $f$ give
 $$ G G' F' F(f) \circ G(\eta'_{F(X)}) \circ \eta_X = G(\eta'_{F(Y)}) \circ G F(f) \circ \eta_X = G(\eta'_{F(Y)}) \circ \eta_Y \circ f . $$
 So $\theta$ is a natural isomorphism $1_{\mathcal{C}} \Rightarrow (G \circ G') \circ (F' \circ F)$. In the same way $\varepsilon'_Z \circ F'(\varepsilon_{G'(Z)})$ is a natural isomorphism $(F' \circ F) \circ (G \circ G') \Rightarrow 1_{\mathcal{E}}$.
+:::
+
+::: lean prop:eqv-compose
 :::
 
 So $\simeq$ is reflexive, symmetric and transitive. The proposition also says that the equivalence $\mathrm{Mat}_K \simeq \mathsf{FinVect}_K$ and the equivalence of a preorder with its poset of classes can be combined with any other equivalence.

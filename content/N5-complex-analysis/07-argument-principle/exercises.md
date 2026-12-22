@@ -89,3 +89,6 @@ Let $f(z) = e^{z} - 5z^2$. Its zeros with modulus below $20$ are $-0.3714$, $0.6
 ::: exercise exr:argp-lean {level=2 lean=true}
 Prove in Lean with Mathlib that a nonconstant entire function $f \colon \mathbb{C} \to \mathbb{C}$ has an open range. Use `AnalyticOnNhd.is_constant_or_isOpen` on `Set.univ`.
 :::
+
+::: lean exr:argp-lean
+:::

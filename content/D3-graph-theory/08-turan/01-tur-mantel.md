@@ -10,12 +10,18 @@ A graph with no triangle can still have many edges: the complete bipartite graph
 Let $H$ be a graph. A graph $G$ is [$H$-free]{.idx} if no subgraph of $G$ is isomorphic to $H$. The **extremal number** $\operatorname{ex}(n, H)$ is the largest number of edges of an $H$-free graph on $n$ vertices. An $H$-free graph on $n$ vertices with $\operatorname{ex}(n, H)$ edges is an [extremal graph]{.idx} for $H$.
 :::
 
+::: lean def:tur-extremal-number
+:::
+
 Here "subgraph" does not mean induced subgraph. A graph contains $C_4$ if it has four vertices $a, b, c, d$ with the edges $ab$, $bc$, $cd$, $da$, whether or not $ac$ and $bd$ are edges too. Every graph on $n$ vertices has at most $\binom{n}{2}$ edges, so $\operatorname{ex}(n, H) \le \binom{n}{2}$, with equality when $H$ has more than $n$ vertices.
 
 ## Three proofs
 
 ::: theorem thm:tur-mantel (Mantel's theorem)
 A graph on $n$ vertices with no triangle has at most $\lfloor n^2/4 \rfloor$ edges. The only graph with no triangle and $\lfloor n^2/4 \rfloor$ edges is $K_{\lfloor n/2 \rfloor, \lceil n/2 \rceil}$. So $\operatorname{ex}(n, K_3) = \lfloor n^2/4 \rfloor$.
+:::
+
+::: lean thm:tur-mantel
 :::
 
 The first proof looks at the two ends of one edge. If $uv$ is an edge of a graph with no triangle, then no vertex is adjacent to both $u$ and $v$, as @fig:tur-mantel shows. So the neighbourhoods $N(u)$ and $N(v)$ are disjoint, and $\deg u + \deg v \le n$.

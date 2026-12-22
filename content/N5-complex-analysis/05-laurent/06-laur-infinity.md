@@ -14,6 +14,9 @@ Chapter 1 added the point $\infty$ to the plane and made the [[riemann-sphere]] 
 Let $f$ be holomorphic on $\{ |z| > R \}$ for some $R \ge 0$. Then $f$ has an isolated singularity at $\infty$. Put $g(w) = f(1/w)$ for $0 < |w| < 1/R$. The singularity of $f$ at $\infty$ is removable, a pole of order $m$ or essential when the singularity of $g$ at $0$ is.
 :::
 
+::: lean def:laur-infinity
+:::
+
 If $f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$ is the Laurent series on $|z| > R$, then $g(w) = \sum_n c_n w^{-n}$, and the principal part of $g$ at $0$ comes from the terms with $n \ge 1$. So the roles of the two parts change. The principal part of $f$ at $\infty$ is $\sum_{n \ge 1} c_n z^n$, the part with positive powers. The point $\infty$ is removable when $c_n = 0$ for all $n \ge 1$, which by @thm:laur-riemann-removable happens exactly when $f$ is bounded for large $|z|$. Then $f(z) \to c_0$ as $z \to \infty$, and we put $f(\infty) = c_0$.
 
 ::: example ex:laur-at-infinity (Three functions at $\infty$)

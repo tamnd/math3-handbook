@@ -14,6 +14,9 @@ Let $U$ be open and $f \colon U \to \mathbb{C}$ continuous. Suppose that $\oint_
 Holomorphy is a property at each point, so it is enough to prove it on each disc $D \subseteq U$. A disc is star-shaped about its centre, so by @cor:cint-primitive-star the function $f$ has a primitive $F$ on $D$, with $F' = f$. Then $F$ is holomorphic on $D$, and by @cor:cif-smooth its derivative $f$ is holomorphic as well.
 :::
 
+::: lean thm:cif-morera
+:::
+
 This is **Morera's theorem**. With Goursat's theorem it says that a continuous function is holomorphic exactly when its integrals over small triangles vanish. Unlike complex differentiability, this condition is about integrals, and integrals behave well under limits.
 
 ::: example ex:cif-morera-line (A line does not matter)
@@ -32,6 +35,9 @@ The error $x^n/(1 - x)$ of the partial sum $1 + x + \dots + x^{n-1}$ of the geom
 Let $U \subseteq \mathbb{C}$ be open, and let $f_n$ and $f$ be functions on $U$. The sequence $(f_n)$ has **locally uniform convergence** to $f$ on $U$ if it converges uniformly to $f$ on each compact set $K \subseteq U$ (@def:nsp-uniform-convergence). A series converges locally uniformly when its partial sums do.
 :::
 
+::: lean def:cif-locally-uniform
+:::
+
 It is enough to check uniform convergence on a closed disc about each point. A compact set $K \subseteq U$ is covered by the open discs about its points whose closures lie in $U$ and on which the sequence converges uniformly. Finitely many of them cover $K$, and uniform convergence on finitely many sets is uniform convergence on their union.
 
 ::: theorem thm:cif-weierstrass (Weierstrass's theorem on limits)
@@ -48,6 +54,9 @@ $$ |f_n'(z) - f'(z)| \le \frac{\varepsilon_n}{\rho} \to 0 . $$
 So $f_n' \to f'$ uniformly on $\bar D(a, \rho)$, and so locally uniformly on $U$. Apply this to $f_n'$ in place of $f_n$ and use induction on $k$.
 :::
 
+::: lean thm:cif-weierstrass
+:::
+
 The theorem has no analogue on the real line. By the theorem of Weierstrass in N3 (@thm:sw-weierstrass), the function $|x|$ on $[-1, 1]$ is a uniform limit of polynomials, and it has no derivative at $0$. Uniform limits of real differentiable functions can be nowhere differentiable. For holomorphic functions the limit keeps all the structure.
 
 ::: corollary cor:cif-series (Series of holomorphic functions)
@@ -56,6 +65,9 @@ Let $f_n$ be holomorphic on $U$, and suppose that each point of $U$ has a closed
 
 ::: proof
 By the M-test the series converges uniformly on each such disc, so locally uniformly. Apply @thm:cif-weierstrass to the partial sums.
+:::
+
+::: lean cor:cif-series
 :::
 
 ::: example ex:cif-zeta (The zeta function)

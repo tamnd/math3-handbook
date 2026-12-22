@@ -1,7 +1,7 @@
 ---
 title: "Định lý Turán"
 source: content/D3-graph-theory/08-turan/02-tur-turan.md
-source_hash: "25140718"
+source_hash: "3d0d17a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ reviewed_by: ""
 Một đồ thị là một **đồ thị đa phần đầy đủ** nếu tập đỉnh của nó có một phân hoạch thành các tập độc lập, gọi là các phần, sao cho hai đỉnh bất kỳ ở hai phần khác nhau đều kề nhau. Với $r$ phần, nó là một [đồ thị $r$-phần đầy đủ]{.idx}, và với các kích thước phần $n_1, \dots, n_r$ ta viết nó là $K_{n_1, \dots, n_r}$.
 :::
 
+::: lean def:tur-complete-multipartite
+:::
+
 ::: definition def:tur-turan-graph (Đồ thị Turán)
 Cho $n \ge 0$ và $r \ge 1$. **Đồ thị Turán** $T_r(n)$ là đồ thị $r$-phần đầy đủ trên $n$ đỉnh mà các kích thước phần chênh nhau nhiều nhất 1. Số cạnh của nó là $t_r(n)$.
+:::
+
+::: lean def:tur-turan-graph
 :::
 
 Viết $n = qr + s$ với $0 \le s < r$. Khi đó $T_r(n)$ có $s$ phần kích thước $q + 1$ và $r - s$ phần kích thước $q$. Nếu $n < r$, một số phần là rỗng và $T_r(n) = K_n$. @fig:tur-turan-graph cho ba đồ thị Turán trên mười đỉnh. Đồ thị $T_2(n)$ là đồ thị Mantel $K_{\lfloor n/2 \rfloor, \lceil n/2 \rceil}$.
@@ -38,10 +44,16 @@ Các đồ thị Turán trên mười đỉnh với hai, ba và bốn phần. Nh
 3. Cho hai phần có kích thước $a \ge b + 2$. Chuyển một đỉnh từ phần kích thước $a$ sang phần kích thước $b$. Đỉnh đó mất $b$ láng giềng và được thêm $a - 1$, nên số cạnh tăng thêm $a - 1 - b \ge 1$. Vậy một đồ thị $r$-phần đầy đủ có nhiều cạnh nhất có các kích thước phần chênh nhau nhiều nhất 1. Các kích thước này được xác định bởi $n$ và $r$, nên đồ thị đó là $T_r(n)$.
 :::
 
+::: lean prop:tur-edge-count
+:::
+
 ## Định lý Turán
 
 ::: theorem thm:tur-turan (Định lý Turán)
 Cho $r \ge 1$. Một đồ thị trên $n$ đỉnh không có $K_{r+1}$ có nhiều nhất $t_r(n)$ cạnh. Vậy $\operatorname{ex}(n, K_{r+1}) = t_r(n) \le \left(1 - \frac{1}{r}\right) \frac{n^2}{2}$.
+:::
+
+::: lean thm:tur-turan
 :::
 
 Với $r = 2$, đây là định lý Mantel, vì $t_2(n) = \lfloor n^2/4 \rfloor$.
@@ -62,6 +74,9 @@ Chứng minh cho thấy một đồ thị cực trị chứa một $K_r$ mà cá
 Cho $u$ và $v$ là hai đỉnh không kề nhau của một đồ thị $G$. **Phép đối xứng hóa Zykov** $u$ theo $v$ bỏ mọi cạnh tại $u$, và nối $u$ với mọi láng giềng của $v$. Khi đó $u$ và $v$ có cùng các láng giềng.
 :::
 
+::: lean def:tur-symmetrization
+:::
+
 @fig:tur-symmetrization cho một bước. Hai điều làm cho nó hữu ích. Thứ nhất, bước này thay đổi số cạnh một lượng $\deg v - \deg u$, vì $u$ không phải là láng giềng của $v$. Thứ hai, nó không tạo ra clique mới. Một clique của đồ thị mới chứa $u$ thì không chứa $v$, vì $u$ và $v$ không kề nhau. Đặt $v$ vào chỗ của $u$, ta được một clique của $G$ có cùng kích thước.
 
 ::: figure fig:tur-symmetrization {fig=d3-tur-symmetrization width=0.75}
@@ -80,6 +95,9 @@ $$ (\deg y - \deg x) + (\deg y - \deg z + 1) \ge 1 , $$
 lại là một mâu thuẫn.
 
 Vậy các lớp của quan hệ là các tập độc lập, và hai đỉnh bất kỳ ở hai lớp khác nhau đều kề nhau: $G$ là đồ thị đa phần đầy đủ. Nó không có $K_{r+1}$, nên nó có nhiều nhất $r$ phần. Theo @prop:tur-edge-count, nó là $T_r(n)$. Điều này chứng minh lại định lý Turán, và cho thấy mọi đồ thị không có $K_{r+1}$ và có $t_r(n)$ cạnh đều là $T_r(n)$.
+:::
+
+::: lean thm:tur-turan-unique
 :::
 
 Chứng minh này là một thuật toán, nếu ta chạy các bước trên một đồ thị bất kỳ không có $K_{r+1}$. Mỗi bước thêm ít nhất một cạnh, nên vòng lặp dừng sau nhiều nhất $\binom{n}{2}$ bước.

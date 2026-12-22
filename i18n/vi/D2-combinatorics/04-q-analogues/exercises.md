@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D2-combinatorics/04-q-analogues/exercises.md
-source_hash: "b51ba47a"
+source_hash: "2f4919dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ Chứng minh rằng $\binom{n}{k}_{-1} = 0$ khi $n$ chẵn và $k$ lẻ, và tro
 ::: exercise exr:qan-alternating-sum {level=3 lean=true}
 1. Chứng minh rằng $\sum_{k=0}^{n} (-1)^k q^{\binom{k}{2}} \binom{n}{k}_q = 0$ với $n \ge 1$.
 2. Chứng minh rằng $\sum_{k=0}^{n} (-1)^k \binom{n}{k}_q = 0$ với $n$ lẻ. Tính tổng này với $n = 2$ và $n = 4$.
+:::
+
+::: lean exr:qan-alternating-sum
 :::
 
 ::: exercise exr:qan-euler-products {level=3}

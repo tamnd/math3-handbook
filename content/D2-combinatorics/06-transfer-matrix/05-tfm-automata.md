@@ -12,10 +12,16 @@ Fix a finite alphabet $\Sigma$ of $q$ letters. A language is a set of words over
 A **finite automaton** over $\Sigma$ is a finite set $S$ of states, a start state $s_0 \in S$, a set $F \subseteq S$ of accepting states, and a function $\delta : S \times \Sigma \to S$, the transitions. The automaton reads a word $a_1 a_2 \cdots a_n$ from the state $s_0$ through the states $s_i = \delta(s_{i-1}, a_i)$, and it accepts the word when $s_n \in F$.
 :::
 
+::: lean def:tfm-automaton
+:::
+
 We draw an automaton as a directed graph with an edge $s \to \delta(s, a)$ labelled $a$ for each state $s$ and letter $a$. Each state has $q$ edges out of it, one for each letter, so a word is the same as a walk from $s_0$ of the same length. Such automata are called deterministic, and they are the only ones we use.
 
 ::: definition def:tfm-regular-language (Regular language)
 A language is a **regular language** when it is the set of words accepted by some finite automaton.
+:::
+
+::: lean def:tfm-regular-language
 :::
 
 The words with no two adjacent ones form a regular language. Its automaton has the states 0 and 1 of @fig:tfm-state-graph, the last letter, both accepting, and a third state that is not accepting and that the automaton enters at the first 11 and never leaves. The start state is 0, as if the word came after a 0.
@@ -83,6 +89,9 @@ The words that avoid $w$ are the walks from 0 that stay in the states $0, \dots,
 Let $w$ be a word of length $k$. The **correlation polynomial** of $w$ is
 $$ c_w(x) = \sum_{i=0}^{k-1} c_i x^i , $$
 where $c_i = 1$ when the last $k - i$ letters of $w$ are its first $k - i$ letters, and $c_i = 0$ otherwise.
+:::
+
+::: lean def:tfm-correlation-polynomial
 :::
 
 So $c_i = 1$ when $w$ agrees with its own copy moved $i$ places to the right, on the part where they overlap. Always $c_0 = 1$. For 0110 the copy moved 3 places overlaps in the letter 0, so $c_{0110}(x) = 1 + x^3$. For 0101 the copy moved 2 places overlaps in 01, so $c_{0101}(x) = 1 + x^2$. For 0000 every shift works and $c(x) = 1 + x + x^2 + x^3$.

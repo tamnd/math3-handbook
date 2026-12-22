@@ -1,7 +1,7 @@
 ---
 title: Bao đóng
 source: content/D3-graph-theory/04-hamiltonicity/02-ham-closure.md
-source_hash: "e9e15537"
+source_hash: "7e9ea0c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Vậy ta có thể thêm những cạnh như thế, rồi thêm nữa với các
 
 ::: definition def:ham-closure (Bao đóng)
 Cho $G$ có $n$ đỉnh. Thêm một cạnh $uv$ giữa hai đỉnh không kề nhau với $\deg(u) + \deg(v) \ge n$, với các bậc trong đồ thị hiện tại, chừng nào còn một cặp như thế. Kết quả là **bao đóng của đồ thị** $G$, ký hiệu $\operatorname{cl}(G)$.
+:::
+
+::: lean def:ham-closure
 :::
 
 Định nghĩa phụ thuộc vào một cách chọn thứ tự của các cạnh. Mệnh đề tiếp theo cho thấy kết quả thì không.

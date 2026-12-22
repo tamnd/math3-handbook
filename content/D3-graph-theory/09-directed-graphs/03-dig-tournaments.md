@@ -8,12 +8,18 @@ A round robin gives a directed graph with exactly one arc between any two vertic
 A **tournament** is an orientation of a complete graph $K_n$. The [score]{.idx} $s(v)$ of a vertex $v$ is its out-degree, the number of vertices that $v$ beats.
 :::
 
+::: lean def:dig-tournament
+:::
+
 A tournament on $n$ vertices has $\binom{n}{2}$ arcs, so the scores add up to $\binom{n}{2}$ by @prop:dig-degree-sum. On a fixed set of $n$ vertices there are $2^{\binom{n}{2}}$ tournaments, one for each choice of the winners.
 
 ## Transitive tournaments
 
 ::: definition def:dig-transitive-tournament (Transitive tournament)
 A **transitive tournament** is a tournament in which $u \to v$ and $v \to w$ imply $u \to w$, where $u \to v$ means that $uv$ is an arc.
+:::
+
+::: lean def:dig-transitive-tournament
 :::
 
 A linear order $v_1, \dots, v_n$ gives a transitive tournament: $v_i \to v_j$ when $i < j$. The next proposition says that every transitive tournament arises in this way.

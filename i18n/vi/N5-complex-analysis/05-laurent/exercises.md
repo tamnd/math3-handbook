@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N5-complex-analysis/05-laurent/exercises.md
-source_hash: "b1a31f1c"
+source_hash: "8cf01696"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,4 +111,7 @@ Cho $f$ chỉnh hình trên $A(a; r, R)$ với các hệ số Laurent $c_n$. Cho
 
 ::: exercise exr:laur-lean {level=2 lean=true}
 Trong Mathlib, `Complex.differentiableOn_update_limUnder_of_bddAbove` là định lý Riemann. Nếu $f$ khả vi phức trên $s \setminus \{c\}$, $s$ là một lân cận của $c$ và $\|f\|$ bị chặn ở đó, thì $f$, khi được gán giới hạn của nó làm giá trị tại $c$, khả vi phức trên $s$. Dùng nó, cùng với cận `Complex.sin_bound`, để chứng tỏ rằng $\sin z / z$ với giá trị này tại $0$ khả vi phức trên đĩa đơn vị.
+:::
+
+::: lean exr:laur-lean
 :::

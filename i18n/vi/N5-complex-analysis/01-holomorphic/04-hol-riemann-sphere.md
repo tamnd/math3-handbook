@@ -1,7 +1,7 @@
 ---
 title: Mặt cầu Riemann
 source: content/N5-complex-analysis/01-holomorphic/04-hol-riemann-sphere.md
-source_hash: "d21f861b"
+source_hash: "516bc50f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hàm $1/z$ không xác định tại $0$, và $|1/z|$ tăng không bị chặn k
 
 ::: definition def:hol-extended-plane (Mặt phẳng mở rộng)
 **Mặt phẳng phức mở rộng** là tập $\hat{\mathbb{C}} = \mathbb{C} \cup \{ \infty \}$, trong đó $\infty$ là một điểm mới.
+:::
+
+::: lean def:hol-extended-plane
 :::
 
 Ta dùng các quy tắc $z + \infty = \infty$ với $z \in \mathbb{C}$, $z \cdot \infty = \infty$ và $z / 0 = \infty$ với $z \neq 0$, và $z / \infty = 0$ với $z \in \mathbb{C}$. Các biểu thức $\infty + \infty$, $0 \cdot \infty$, $0/0$ và $\infty/\infty$ vẫn không xác định. Chỉ có một điểm $\infty$, không có một điểm $+\infty$ và một điểm $-\infty$: trong mặt phẳng, mọi hướng đều dẫn tới cùng một điểm ở vô cùng.
@@ -29,12 +32,18 @@ Một mặt cắt của mặt cầu qua $N$ và trục thực. Đường thẳng
 $$ P(z) = \frac{1}{|z|^2 + 1} \big( 2x, \; 2y, \; |z|^2 - 1 \big) \qquad \text{với } z = x + iy \in \mathbb{C} . $$ {#eq:hol-stereographic}
 :::
 
+::: lean def:hol-stereographic
+:::
+
 Công thức đến từ đường thẳng $N + t((x, y, 0) - N) = (tx, ty, 1 - t)$, đường thẳng này nằm trên $S$ khi $t^2|z|^2 + (1 - t)^2 = 1$, tức là khi $t = 0$ và khi $t = 2/(|z|^2 + 1)$. Ánh xạ $P$ là một song ánh từ $\hat{\mathbb{C}}$ lên $S$. Ánh xạ ngược của nó gửi $N$ tới $\infty$ và gửi một điểm $X \neq N$ của $S$ tới
 $$ P^{-1}(X) = \frac{X_1 + i X_2}{1 - X_3} . $$ {#eq:hol-stereographic-inverse}
 Đường tròn đơn vị đứng yên, đĩa $\mathbb{D}$ đi tới nửa dưới của $S$, và $0$ đi tới cực nam.
 
 ::: definition def:hol-riemann-sphere (Mặt cầu Riemann)
 **Mặt cầu Riemann** là mặt phẳng mở rộng $\hat{\mathbb{C}}$ với khoảng cách $\chi(z, w) = |P(z) - P(w)|$, khoảng cách Euclid giữa các ảnh trên $S$. Khoảng cách $\chi$ là **khoảng cách dây cung**.
+:::
+
+::: lean def:hol-riemann-sphere
 :::
 
 Khoảng cách dây cung là một mêtric, vì $P$ là đơn ánh và khoảng cách Euclid là một mêtric. Một phép tính với @eq:hol-stereographic cho
@@ -47,6 +56,9 @@ Không gian mêtric $(\hat{\mathbb{C}}, \chi)$ là compact.
 
 ::: proof
 Theo định nghĩa, $P$ là một [[isometry|phép đẳng cự]] từ $(\hat{\mathbb{C}}, \chi)$ lên $S$ với khoảng cách Euclid. Mặt cầu $S$ đóng và bị chặn trong $\mathbb{R}^3$, nên theo định lý Heine-Borel (@thm:cpt-heine-borel) nó compact. Tính compact được bảo toàn qua các phép đẳng cự.
+:::
+
+::: lean prop:hol-sphere-compact
 :::
 
 Vậy mỗi dãy số phức có một dãy con hội tụ trong $\hat{\mathbb{C}}$, tới một số phức hoặc tới $\infty$. Một giới hạn $f(z) \to L$ khi $z \to \infty$ nghĩa là $f(1/w) \to L$ khi $w \to 0$, và $f(z) \to \infty$ nghĩa là $|f(z)| \to \infty$.

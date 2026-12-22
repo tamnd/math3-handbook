@@ -12,6 +12,9 @@ We allow the edges to have a direction and a weight. A weighted directed graph h
 The **transfer matrix** of a weighted directed graph with the states $1, \dots, m$ is the $m \times m$ matrix $A$ whose entry $a_{ij}$ is the sum of the weights of the edges from $i$ to $j$.
 :::
 
+::: lean def:tfm-transfer-matrix
+:::
+
 When each weight is 1, $a_{ij}$ is the number of edges from $i$ to $j$. For a graph of A1 each edge is two directed edges, one each way, and the transfer matrix is the adjacency matrix.
 
 ::: theorem thm:tfm-transfer (The transfer matrix theorem)
@@ -22,6 +25,9 @@ and the sum of the weights of the closed walks of length $n \ge 1$ with a marked
 
 ::: proof
 The first claim is proved as @thm:walks, by induction on $n$. A walk of length $n + 1$ from $i$ to $j$ is a walk of length $n$ from $i$ to some $l$ and an edge from $l$ to $j$. Its weight is the product of their weights. For a fixed $l$ the sum of these weights is $W_{il}(n) \, a_{lj}$, by the distributive law, so $W_{ij}(n + 1) = \sum_l W_{il}(n) a_{lj}$, the entry $(i, j)$ of $A^n A$. The rest is @prop:tfm-cramer-entries and @thm:tfm-cycle-trace.
+:::
+
+::: lean thm:tfm-transfer
 :::
 
 The **transfer matrix method** counts a set of objects in three steps. First choose the states, so that each object of size $n$ is a walk of length $n$ in a graph of states, and each walk is one object. Then write the transfer matrix, with a weight that records any other parameter. Last, read the generating function from @thm:tfm-transfer. Often the objects are the walks that start in a set $S$ of states and end in a set $T$. Then the generating function is the sum of the entries $(i, j)$ of $(I - xA)^{-1}$ with $i \in S$ and $j \in T$. This is $\mathbf{u}^{\mathsf T} (I - xA)^{-1} \mathbf{v}$, where the vectors $\mathbf{u}$ and $\mathbf{v}$ of zeros and ones mark $S$ and $T$.

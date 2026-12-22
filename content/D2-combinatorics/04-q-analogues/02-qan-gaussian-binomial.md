@@ -12,6 +12,9 @@ $$ \binom{n}{k}_q = \frac{[n]_q!}{[k]_q! \, [n - k]_q!} . $$ {#eq:qan-gaussian}
 For $k < 0$ or $k > n$ we set $\binom{n}{k}_q = 0$.
 :::
 
+::: lean def:qan-gaussian-binomial
+:::
+
 The Gaussian binomial coefficients are also called $q$-binomial coefficients or Gaussian polynomials. By definition they are quotients of polynomials. For example,
 $$ \binom{4}{2}_q = \frac{[4]_q \, [3]_q}{[2]_q \, [1]_q} = \frac{(1 + q)(1 + q^2)(1 + q + q^2)}{1 + q} = 1 + q + 2q^2 + q^3 + q^4 , $$
 the polynomial of @fig:qan-opening. Here $1 + q$ divides $[4]_q = (1 + q)(1 + q^2)$, and the quotient is a polynomial. The first theorem of the section shows that this always happens. Two cases are immediate: $\binom{n}{0}_q = \binom{n}{n}_q = 1$, and $\binom{n}{1}_q = [n]_q!/[n - 1]_q! = [n]_q$.
@@ -59,6 +62,9 @@ At $q = 1$, $[n]_1 = n$, $[n]_1! = n!$ and $\binom{n}{k}_1 = \binom{n}{k}$.
 The first two hold term by term. For the third, the coefficients of $\binom{n}{k}_q$ add up to $|W(n, k)| = \binom{n}{k}$ by @prop:qan-polynomial.
 :::
 
+::: lean cor:qan-q-to-one
+:::
+
 ## The q-Pascal rules
 
 Pascal's rule $\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$ has two $q$-analogues. They differ in the power of $q$, and they agree at $q = 1$.
@@ -71,6 +77,9 @@ $$ \binom{n}{k}_q = q^{n-k} \binom{n-1}{k-1}_q + \binom{n-1}{k}_q . $$ {#eq:qan-
 
 ::: proof
 Sort the words $u \in W(n, k)$ by their last letter. If $u_n = 1$, the last letter is in no inversion, and $u_1 \cdots u_{n-1}$ is any word of $W(n - 1, k - 1)$ with the same number of inversions. If $u_n = 0$, the last letter forms an inversion with each of the $k$ ones, and $u_1 \cdots u_{n-1}$ is any word of $W(n - 1, k)$. Sum $q^{\operatorname{inv}(u)}$ over the two kinds and use @thm:qan-inversions-of-words: this gives @eq:qan-pascal-1. Sort by the first letter instead. A first letter 1 forms an inversion with each of the $n - k$ zeros, and a first letter 0 is in no inversion. This gives @eq:qan-pascal-2.
+:::
+
+::: lean thm:qan-pascal
 :::
 
 There is also a proof by algebra. Take out the common factor $[n - 1]_q! / ([k]_q! \, [n - k]_q!)$ from the right side of @eq:qan-pascal-1. What remains is $[k]_q + q^k [n - k]_q$, which is $[n]_q$ by @eq:qan-q-add. For @eq:qan-pascal-2 use $[n]_q = [n - k]_q + q^{n-k} [k]_q$. Either rule, with the boundary values $\binom{n}{0}_q = \binom{n}{n}_q = 1$, determines all the Gaussian binomial coefficients by induction on $n$.

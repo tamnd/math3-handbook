@@ -1,7 +1,7 @@
 ---
 title: "Nhân và định lý Galvin"
 source: content/D3-graph-theory/07-list-coloring/06-lcol-galvin.md
-source_hash: "3691b649"
+source_hash: "cc3eccdf"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,14 @@ Một **nhân** của một đồ thị có hướng $D$ là một tập $K$ cá
 - mọi đỉnh nằm ngoài $K$ là đuôi của một cung có đầu nằm trong $K$.
 :::
 
+::: lean def:lcol-kernel
+:::
+
 ::: definition def:lcol-kernel-perfect (Đồ thị có hướng hoàn hảo nhân)
 Một đồ thị có hướng $D$ là **hoàn hảo nhân** nếu với mọi tập $S$ các đỉnh, đồ thị con $D[S]$ cảm sinh bởi $S$ có một nhân.
+:::
+
+::: lean def:lcol-kernel-perfect
 :::
 
 Không phải đồ thị có hướng nào cũng có nhân. @fig:lcol-kernel cho thấy tam giác có hướng. Một nhân có thể chứa nhiều nhất một đỉnh của nó, vì hai đỉnh bất kỳ đều được nối bởi một cung. Nhưng một đỉnh không nhận cung nào từ đỉnh mà nó trỏ tới. Đồ thị thứ hai có hai nhân. Một đồ thị có hướng không có chu trình có hướng là hoàn hảo nhân (@exr:lcol-acyclic-kernel). Chương 9 nghiên cứu các giải đấu, trong đó hai đỉnh bất kỳ đều được nối bởi một cung. Ở đó một nhân là một đỉnh nhận một cung từ mọi đỉnh khác, nên phần lớn các giải đấu không có nhân.
@@ -64,6 +70,9 @@ Tập $K$ là một cặp ghép, nên không có hai cạnh nào của nó chung
 
 ::: definition def:lcol-list-chromatic-index (Chỉ số sắc số danh sách)
 **Chỉ số sắc số danh sách** $\operatorname{ch}'(G)$ của một đồ thị $G$ là số $k$ nhỏ nhất sao cho với mọi cách gán các danh sách kích thước $k$ cho các cạnh, các cạnh có một cách tô màu đúng từ danh sách của chúng. Như vậy $\operatorname{ch}'(G) = \operatorname{ch}(L(G))$.
+:::
+
+::: lean def:lcol-list-chromatic-index
 :::
 
 Các danh sách bằng nhau cho thấy $\operatorname{ch}'(G) \ge \chi'(G) \ge \Delta(G)$.

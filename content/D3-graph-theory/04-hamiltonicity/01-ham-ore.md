@@ -8,6 +8,9 @@ D1 defined a Hamiltonian cycle as a cycle through all vertices (@def:hamiltonian
 A **Hamiltonian path** of a graph $G$ is a path that contains every vertex of $G$. A **Hamiltonian graph** is a graph with a Hamiltonian cycle. A **traceable graph** is a graph with a Hamiltonian path.
 :::
 
+::: lean def:ham-hamiltonian-path
+:::
+
 A Hamiltonian graph is traceable: remove one edge of the cycle. The converse fails. The path $P_n$ is traceable, and for $n \ge 3$ it has no cycle at all. The two questions are close, and one trick turns the second into the first. The *join* $G \vee K_1$ is the graph $G$ with one new vertex $y$ that is adjacent to every vertex of $G$.
 
 ::: proposition prop:ham-traceable (Paths from cycles)

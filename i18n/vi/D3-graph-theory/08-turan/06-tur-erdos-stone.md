@@ -1,7 +1,7 @@
 ---
 title: "Định lý Erdős-Stone"
 source: content/D3-graph-theory/08-turan/06-tur-erdos-stone.md
-source_hash: "1a528cf5"
+source_hash: "08fff0d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Tỉ số $\operatorname{ex}(n, H) / \binom{n}{2}$ là mật độ cạnh lớn 
 ::: definition def:tur-turan-density (Mật độ Turán)
 **Mật độ Turán** của một đồ thị $H$ là
 $$ \pi(H) = \lim_{n \to \infty} \frac{\operatorname{ex}(n, H)}{\binom{n}{2}} . $$
+:::
+
+::: lean def:tur-turan-density
 :::
 
 Theo @thm:tur-erdos-simonovits, $\pi(H) = 1 - \frac{1}{\chi(H) - 1}$ với mọi $H$ có cạnh. Vậy $\pi(K_3) = \pi(C_5) = \pi(\text{đồ thị Petersen}) = \frac{1}{2}$, $\pi(K_4) = \frac{2}{3}$, và $\pi(H) = 0$ với $H$ hai phía. Các giá trị $1 - 1/r$ là những mật độ duy nhất có thể có. @fig:tur-erdos-stone cho các mật độ của ba đồ thị.

@@ -40,6 +40,9 @@ The **Joukowski map** $J(z) = z + \frac1z$ has the following properties.
 4. For $r < 1$ and $-\pi < t < 0$, both $r - \frac1r$ and $\sin t$ are negative, so $\operatorname{Im} J(z) > 0$. Each point of $\mathbb{H}$ has one preimage in $\mathbb{D}$ by part 2, and it lies in the lower half by this sign rule.
 :::
 
+::: lean prop:conf-joukowski
+:::
+
 @fig:conf-joukowski shows the circles and the rays. The rays $\arg z = t$ go to the arms of the hyperbolas $\frac{u^2}{4\cos^2 t} - \frac{v^2}{4\sin^2 t} = 1$, with the same foci. A circle through $-1$ that contains $1$ goes to a closed curve with a cusp at $-2$. These are the wing profiles of @fig:conf-opening.
 
 ::: figure fig:conf-joukowski {fig=n5-conf-joukowski width=0.66 panels=2}

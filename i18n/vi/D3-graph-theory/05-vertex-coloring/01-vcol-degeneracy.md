@@ -1,7 +1,7 @@
 ---
 title: Các cận và độ suy biến
 source: content/D3-graph-theory/05-vertex-coloring/01-vcol-degeneracy.md
-source_hash: "f3abd9f9"
+source_hash: "8656e740"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Thuật toán tham lam cho mỗi đỉnh màu nhỏ nhất mà các đỉnh kề
 
 ::: definition def:vcol-degenerate (Đồ thị suy biến và số tô màu)
 Cho $d \ge 0$. Một đồ thị $G$ là $d$-suy biến, một **đồ thị suy biến** với cận $d$, nếu mọi đồ thị con của $G$ có ít nhất một đỉnh đều có một đỉnh bậc nhiều nhất $d$. [Độ suy biến]{.idx} của $G$ là số $d$ nhỏ nhất sao cho $G$ là $d$-suy biến. **Số tô màu** $\operatorname{col}(G)$ là số $k$ nhỏ nhất sao cho các đỉnh của $G$ có một thứ tự trong đó mỗi đỉnh có ít hơn $k$ đỉnh kề đứng trước nó.
+:::
+
+::: lean def:vcol-degenerate
 :::
 
 Một rừng là 1-suy biến, vì mọi rừng có một cạnh đều có một lá. Một đồ thị $d$-chính quy không phải là $(d-1)$-suy biến, vì toàn bộ đồ thị có bậc nhỏ nhất $d$. Trong định nghĩa, chỉ cần kiểm tra các [[induced-subgraph|đồ thị con cảm sinh]]: một đồ thị con $H$ có các bậc bằng hoặc nhỏ hơn các bậc của $G[V(H)]$. Vậy độ suy biến là giá trị lớn nhất của $\delta(H)$ trên các đồ thị con cảm sinh $H$ của $G$.
@@ -91,6 +94,9 @@ Với một số đồ thị, một thứ tự tốt cho đúng sắc số. Ví 
 
 ::: definition def:vcol-interval (Đồ thị khoảng)
 Một **đồ thị khoảng** là một đồ thị có các đỉnh là các khoảng đóng $[a_v, b_v]$ của đường thẳng thực, hai đỉnh kề nhau khi hai khoảng giao nhau.
+:::
+
+::: lean def:vcol-interval
 :::
 
 Hai bài giảng trùng thời gian cần hai phòng khác nhau, nên số phòng ít nhất là sắc số của đồ thị khoảng.

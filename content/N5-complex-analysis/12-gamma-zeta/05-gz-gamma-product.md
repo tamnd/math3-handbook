@@ -24,12 +24,18 @@ $$ \frac{1}{G_n(z)} = z \, e^{z (H_n - \ln n)} \prod_{k = 1}^{n} \Big( 1 + \frac
 Fix $R > 0$. For $k \ge 2R$ and $|z| \le R$, the factor $(1 + \frac{z}{k}) e^{-z/k}$ is $e^{h_k(z)}$ with the principal logarithm $h_k(z) = \operatorname{Log}(1 + \frac zk) - \frac zk$, and $|h_k(z)| \le \frac{|z|^2}{k^2}$. By the M-test (@prop:nsp-m-test) the sum of the $h_k$ converges uniformly on $|z| \le R$, so the product of the factors with $k \ge 2R$ converges uniformly. The finitely many other factors are polynomials times exponentials. With $H_n - \ln n \to \gamma$ (@cor:euler-constant), $\frac{1}{G_n}$ converges locally uniformly on $\mathbb{C}$ to the right side $E(z)$ of @eq:gz-weierstrass. By @thm:cif-weierstrass, $E$ is entire. On $\operatorname{Re} z > 0$ we have $E \Gamma = 1$, so $E \Gamma = 1$ on the whole domain of $\Gamma$ by the identity theorem. This gives @eq:gz-weierstrass, and @eq:gz-gauss follows for all $z$.
 :::
 
+::: lean thm:gz-gamma-product
+:::
+
 ::: corollary cor:gz-gamma-no-zeros (The gamma function has no zeros)
 $\Gamma(z) \ne 0$ for every $z \in \mathbb{C} \setminus \{0, -1, -2, \dots\}$. So $\frac{1}{\Gamma}$ is an [[entire-function]] whose zeros are the simple zeros $0, -1, -2, \dots$.
 :::
 
 ::: proof
 $E \Gamma = 1$ on the domain of $\Gamma$, so $\Gamma$ has no zeros there. The zeros of $E$ are the zeros $-k$ of the factors, and each is simple.
+:::
+
+::: lean cor:gz-gamma-no-zeros
 :::
 
 ## The reflection formula
@@ -43,6 +49,9 @@ $$ \Gamma(z) \, \Gamma(1 - z) = \frac{\pi}{\sin \pi z} . $$ {#eq:gz-reflection}
 Both sides are holomorphic on the region $\mathbb{C} \setminus \mathbb{Z}$, so by the identity theorem it is enough to prove @eq:gz-reflection for $0 < z = a < 1$. By Fubini's theorem and the substitution $s = tx$ in the inner integral,
 $$ \Gamma(a) \Gamma(1 - a) = \int_0^\infty \int_0^\infty t^{-a} s^{a - 1} e^{-s - t} \, ds \, dt = \int_0^\infty x^{a - 1} \int_0^\infty e^{-t(1 + x)} \, dt \, dx = \int_0^\infty \frac{x^{a - 1}}{1 + x} \, dx . $$
 The last integral is $\frac{\pi}{\sin \pi a}$, by the keyhole contour of @prop:res-keyhole.
+:::
+
+::: lean thm:gz-reflection
 :::
 
 @fig:gz-reflection compares the two sides on the real line. For $z = \frac12$ the formula gives $\Gamma(\frac12)^2 = \pi$ again. With the reflection formula, $\Gamma$ on $\operatorname{Re} z < \frac12$ is known from its values on $\operatorname{Re} z > \frac12$. The program below uses this.
@@ -68,11 +77,17 @@ $$ \frac{\Gamma(z) \Gamma(z + \frac12)}{\Gamma(2z)} = \lim_{n \to \infty} \frac{
 where $C$ is the limit of the first fraction, which does not depend on $z$. At $z = \frac12$ the left side is $\Gamma(\frac12) = \sqrt\pi$, so $C = 2\sqrt\pi$.
 :::
 
+::: lean thm:gz-duplication
+:::
+
 ## The beta function
 
 ::: definition def:gz-beta (Beta function)
 For $\operatorname{Re} a > 0$ and $\operatorname{Re} b > 0$ the **beta function** is
 $$ B(a, b) = \int_0^1 t^{a - 1} (1 - t)^{b - 1} \, dt . $$
+:::
+
+::: lean def:gz-beta
 :::
 
 ::: proposition prop:gz-beta-gamma (Beta and gamma)
@@ -82,6 +97,9 @@ $$ B(a, b) = \frac{\Gamma(a) \, \Gamma(b)}{\Gamma(a + b)} . $$
 
 ::: proof
 Write $\Gamma(a) \Gamma(b)$ as a double integral over $(0, \infty)^2$ and substitute $s = uv$, $t = u(1 - v)$, with $u > 0$, $0 < v < 1$ and the Jacobian $u$. The integral splits into $\int_0^\infty u^{a + b - 1} e^{-u} \, du = \Gamma(a + b)$ times $B(a, b)$. @exr:gz-beta asks for the details.
+:::
+
+::: lean prop:gz-beta-gamma
 :::
 
 For $a = b = \frac12$ the proposition gives $\int_0^1 \frac{dt}{\sqrt{t(1 - t)}} = \Gamma(\frac12)^2 = \pi$.

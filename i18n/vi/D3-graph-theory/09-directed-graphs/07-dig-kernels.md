@@ -1,7 +1,7 @@
 ---
 title: "Nhân và nửa nhân"
 source: content/D3-graph-theory/09-directed-graphs/07-dig-kernels.md
-source_hash: "0ad4b2bd"
+source_hash: "697296c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Một nhân đòi mỗi đỉnh bên ngoài tới được $K$ sau một bước
 
 ::: definition def:dig-semi-kernel (Nửa nhân)
 Một **nửa nhân** của một đồ thị có hướng $D$ là một tập độc lập $S$ sao cho mọi đỉnh ngoài $S$ tới được $S$ theo một đường đi có hướng độ dài nhiều nhất 2.
+:::
+
+::: lean def:dig-semi-kernel
 :::
 
 Mọi nhân đều là một nửa nhân. Chvátal và Lovász dùng các cung theo chiều ngược lại, với các đường đi từ $S$ tới các đỉnh khác. Hai dạng là cùng một định lý, áp dụng cho $D$ và cho $D$ với mọi cung bị đảo chiều.

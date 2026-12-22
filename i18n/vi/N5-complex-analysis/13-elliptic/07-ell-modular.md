@@ -1,7 +1,7 @@
 ---
 title: Dàn sai khác phép co giãn và nhóm modula
 source: content/N5-complex-analysis/13-elliptic/07-ell-modular.md
-source_hash: "e4a8ea18"
+source_hash: "d2810b4b"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Các $\tau$ khác nhau có thể cho các dàn đồng dạng, vì một dàn c�
 ::: definition def:ell-modular-group (Nhóm modula)
 **Nhóm modula** $\mathrm{SL}_2(\mathbb{Z})$ là nhóm các ma trận $2 \times 2$ $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$ có các phần tử nguyên và $ad - bc = 1$. Nó tác động lên $\mathbb{H}$ bằng các ánh xạ Möbius (@def:conf-mobius)
 $$ g \tau = \frac{a \tau + b}{c \tau + d} , \qquad \operatorname{Im} (g\tau) = \frac{\operatorname{Im} \tau}{|c\tau + d|^2} . $$ {#eq:ell-modular-action}
+:::
+
+::: lean def:ell-modular-group
 :::
 
 Công thức cho phần ảo suy ra từ $\operatorname{Im} \frac{a\tau + b}{c\tau + d} = \frac{\operatorname{Im}((a\tau + b)(c\bar\tau + d))}{|c\tau + d|^2}$ và $ad - bc = 1$. Vậy $g$ ánh xạ $\mathbb{H}$ vào chính nó, và theo @thm:conf-mobius-group tác động này tôn trọng tích. Các ma trận $\pm I$ tác động như ánh xạ đồng nhất. Hai phần tử đóng vai trò đặc biệt:
@@ -62,6 +65,9 @@ Một hàm của các dàn không thay đổi dưới phép co giãn là một h
 **Bất biến j** của một dàn $\Lambda$ là
 $$ j(\Lambda) = 1728 \, \frac{g_2^3}{g_2^3 - 27 g_3^2} , $$ {#eq:ell-j}
 và ta viết $j(\tau) = j(\Lambda_\tau)$ với $\tau \in \mathbb{H}$.
+:::
+
+::: lean def:ell-j-invariant
 :::
 
 Mẫu số khác $0$ theo @prop:ell-distinct-roots. Vậy $j(c\Lambda) = j(\Lambda)$, và $j(g\tau) = j(\tau)$ với $g \in \mathrm{SL}_2(\mathbb{Z})$ theo @prop:ell-similar-lattices. Hàm $j$ chỉnh hình trên $\mathbb{H}$. Các chuỗi $G_k(\tau) = \sum (m + n\tau)^{-k}$ hội tụ đều trên mỗi tập compact trong $\mathbb{H}$, vì độ cao @eq:ell-height của $\Lambda_\tau$ có một cận dưới dương ở đó. Theo @thm:cif-weierstrass, các tổng chỉnh hình.

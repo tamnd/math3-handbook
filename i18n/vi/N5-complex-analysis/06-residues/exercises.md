@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N5-complex-analysis/06-residues/exercises.md
-source_hash: "c984d27f"
+source_hash: "150e4e83"
 translator: agent
 reviewed_by: ""
 ---
@@ -134,4 +134,7 @@ Mathlib phát biểu @prop:res-basel là `hasSum_zeta_two : HasSum (fun n : ℕ 
 1. Tại sao số hạng $n = 0$ không làm thay đổi tổng trong phát biểu này?
 2. Dùng bổ đề để chứng minh rằng `∑' n : ℕ, 1 / (n : ℝ) ^ 2 = π ^ 2 / 6`.
 3. Chứng minh dạng với $n + 1$ thay cho $n$, dạng này bắt đầu tổng từ $1$.
+:::
+
+::: lean exr:res-lean
 :::

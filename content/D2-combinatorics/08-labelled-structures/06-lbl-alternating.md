@@ -12,6 +12,9 @@ $$ w_1 < w_2 > w_3 < w_4 > \cdots , $$
 so that $w_i < w_{i+1}$ for odd $i$ and $w_i > w_{i+1}$ for even $i$. The **Euler zigzag number** $E_n$ is the number of alternating permutations of $[n]$, with $E_0 = E_1 = 1$.
 :::
 
+::: lean def:lbl-alternating
+:::
+
 A permutation is down-up if $w_1 > w_2 < w_3 > \cdots$. The map $w_i \mapsto n + 1 - w_i$ turns the up-down permutations into the down-up ones, so there are $E_n$ of each kind. For $n \ge 2$ no permutation is of both kinds. The first values are
 $$ E_0, \dots, E_{10} = 1, \ 1, \ 1, \ 2, \ 5, \ 16, \ 61, \ 272, \ 1385, \ 7936, \ 50521 . $$
 @fig:lbl-alternating draws the 16 alternating permutations of $[5]$.

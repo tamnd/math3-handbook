@@ -1,7 +1,7 @@
 ---
 title: Định lý f-nhân tử của Tutte
 source: content/D3-graph-theory/03-factors/05-fctr-f-factor.md
-source_hash: "90843267"
+source_hash: "ef728db4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một $k$-nhân tử đòi cùng một bậc tại mọi đỉnh. Thường thì
 
 ::: definition def:fctr-f-factor ($f$-nhân tử)
 Cho $G$ là một đồ thị và $f$ là một hàm từ $V(G)$ vào các số nguyên không âm. Một **f-nhân tử** của $G$ là một nhân tử $H$ của $G$ với $\deg_H(v) = f(v)$ với mọi đỉnh $v$.
+:::
+
+::: lean def:fctr-f-factor
 :::
 
 Một $k$-nhân tử là một $f$-nhân tử với $f(v) = k$ với mọi $v$. Nếu $f(v) > \deg_G(v)$ với một $v$ nào đó, thì không có $f$-nhân tử. Ngược lại, cấu kiện của Tutte biến $G$ thành một đồ thị $G_f$ như sau.

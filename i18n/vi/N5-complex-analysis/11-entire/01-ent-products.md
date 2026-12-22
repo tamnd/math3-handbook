@@ -1,7 +1,7 @@
 ---
 title: Tích vô hạn
 source: content/N5-complex-analysis/11-entire/01-ent-products.md
-source_hash: "a2c4dd6b"
+source_hash: "d3711e58"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một tích của vô hạn số là giới hạn của các tích hữu hạn, 
 Cho $p_1, p_2, \dots$ là các số phức. **Tích vô hạn** $\prod_{n=1}^{\infty} p_n$ *hội tụ* khi chỉ có hữu hạn $p_n$ bằng $0$, và khi với một $n_0$ nào đó sau thừa số bằng không cuối cùng, các tích riêng phần $\prod_{n = n_0}^{N} p_n$ có giới hạn $Q \ne 0$ khi $N \to \infty$. Khi đó giá trị của tích là
 $$ \prod_{n=1}^{\infty} p_n = \lim_{N \to \infty} P_N , \qquad P_N = \prod_{n=1}^{N} p_n , $$
 tức là $p_1 \cdots p_{n_0 - 1} Q$. Nếu không, tích phân kỳ.
+:::
+
+::: lean def:ent-infinite-product
 :::
 
 Giá trị của một tích hội tụ bằng $0$ đúng khi một trong các thừa số của nó bằng $0$. Định nghĩa không phụ thuộc vào cách chọn $n_0$. Nếu tích hội tụ, thì $p_n = P_n/P_{n-1} \to Q/Q = 1$ với $n$ lớn. Vì vậy ta viết các thừa số dưới dạng $p_n = 1 + a_n$ với $a_n \to 0$.

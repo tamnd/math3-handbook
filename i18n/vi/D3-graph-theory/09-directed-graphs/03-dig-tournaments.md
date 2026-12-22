@@ -1,7 +1,7 @@
 ---
 title: "Giải đấu và đường đi Hamilton"
 source: content/D3-graph-theory/09-directed-graphs/03-dig-tournaments.md
-source_hash: "d892e462"
+source_hash: "e1afc820"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ Một giải đấu vòng tròn cho một đồ thị có hướng có đúng m�
 Một **giải đấu** là một định hướng của một đồ thị đầy đủ $K_n$. [Điểm]{.idx} $s(v)$ của một đỉnh $v$ là bậc ra của nó, số đỉnh mà $v$ thắng.
 :::
 
+::: lean def:dig-tournament
+:::
+
 Một giải đấu trên $n$ đỉnh có $\binom{n}{2}$ cung, nên theo @prop:dig-degree-sum tổng các điểm bằng $\binom{n}{2}$. Trên một tập cố định gồm $n$ đỉnh có $2^{\binom{n}{2}}$ giải đấu, mỗi giải đấu ứng với một cách chọn các đội thắng.
 
 ## Giải đấu bắc cầu
 
 ::: definition def:dig-transitive-tournament (Giải đấu bắc cầu)
 Một **giải đấu bắc cầu** là một giải đấu trong đó $u \to v$ và $v \to w$ kéo theo $u \to w$, ở đây $u \to v$ nghĩa là $uv$ là một cung.
+:::
+
+::: lean def:dig-transitive-tournament
 :::
 
 Một thứ tự tuyến tính $v_1, \dots, v_n$ cho một giải đấu bắc cầu: $v_i \to v_j$ khi $i < j$. Mệnh đề tiếp theo nói rằng mọi giải đấu bắc cầu đều sinh ra theo cách này.

@@ -1,7 +1,7 @@
 ---
 title: Đĩa và nửa mặt phẳng
 source: content/N5-complex-analysis/09-conformal/04-conf-disc.md
-source_hash: "e14e1396"
+source_hash: "2ae2a63a"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,12 +15,18 @@ Cho $\mathbb{D} = \{ z : |z| < 1 \}$ là đĩa đơn vị và $\mathbb{H} = \{ z
 $$ C(z) = \frac{z - i}{z + i} , \qquad C^{-1}(w) = i \, \frac{1 + w}{1 - w} . $$ {#eq:conf-cayley}
 :::
 
+::: lean def:conf-cayley
+:::
+
 ::: proposition prop:conf-cayley (Nửa mặt phẳng lên đĩa)
 Phép biến đổi Cayley ánh xạ $\mathbb{H}$ lên $\mathbb{D}$ và $\mathbb{R} \cup \{\infty\}$ lên đường tròn đơn vị, với $C(i) = 0$, $C(0) = -1$, $C(1) = -i$ và $C(\infty) = 1$.
 :::
 
 ::: proof
 Số $|C(z)| = \frac{|z - i|}{|z + i|}$ nhỏ hơn $1$ đúng khi $z$ gần $i$ hơn gần $-i$, tức là khi $\operatorname{Im} z > 0$. Nó bằng $1$ đúng khi $z$ là số thực. Vì $C$ là một song ánh của $\hat{\mathbb{C}}$, và $C^{-1}$ ánh xạ $\mathbb{D}$ vào $\mathbb{H}$ theo cùng phép tính, $C$ ánh xạ $\mathbb{H}$ lên $\mathbb{D}$.
+:::
+
+::: lean prop:conf-cayley
 :::
 
 @fig:conf-cayley cho thấy ảnh của một lưới trong $\mathbb{H}$. Các đường nằm ngang $\operatorname{Im} z = t$ đi tới các đường tròn trong $\mathbb{D}$ tiếp xúc với đường tròn đơn vị tại $1 = C(\infty)$. Các đường thẳng đứng đi tới các cung cắt đường tròn đơn vị theo góc vuông, vì chúng là các phần của những đường thẳng cắt $\mathbb{R}$ theo góc vuông.
@@ -46,8 +52,14 @@ $$ \varphi_a'(0) = 1 - |a|^2 , \qquad \varphi_a'(a) = \frac{1}{1 - |a|^2} . $$ {
 Theo @eq:conf-phi-identity, $|\varphi_a(z)| < 1$ khi $|z| < 1$ và $|\varphi_a(z)| = 1$ khi $|z| = 1$. Một phép tính cho thấy $\varphi_{-a}(\varphi_a(z)) = z$, nên $\varphi_{-a}$ là ánh xạ ngược của $\varphi_a$, và nó ánh xạ $\mathbb{D}$ vào $\mathbb{D}$ vì cùng lý do. Vậy $\varphi_a$ là một song ánh của $\mathbb{D}$. Theo @eq:conf-mobius-derivative, $\varphi_a'(z) = \frac{1 - |a|^2}{(1 - \bar a z)^2}$, điều này cho @eq:conf-phi-derivative và không bao giờ bằng $0$.
 :::
 
+::: lean prop:conf-phi
+:::
+
 ::: definition def:conf-disc-automorphism (Tự đẳng cấu của đĩa)
 Một **tự đẳng cấu của đĩa** là một ánh xạ bảo giác từ $\mathbb{D}$ lên $\mathbb{D}$. Các phép quay $z \mapsto e^{i\theta} z$, các ánh xạ $\varphi_a$ và hợp của chúng là các tự đẳng cấu của đĩa.
+:::
+
+::: lean def:conf-disc-automorphism
 :::
 
 Mục tiếp theo chứng minh rằng mọi tự đẳng cấu của đĩa đều là $e^{i\theta} \varphi_a$ với $\theta$ và $a$ nào đó (@thm:conf-disc-automorphisms). Vậy các tự đẳng cấu di chuyển mọi điểm tới mọi điểm khác: $\varphi_{-b} \circ \varphi_a$ gửi $a$ tới $b$. @fig:conf-disc-automorphism cho thấy $\varphi_a$ di chuyển đĩa như thế nào. Các điểm gần $a$ di chuyển về $0$ và giãn ra, còn các điểm ở phía bên kia di chuyển tới gần đường tròn.

@@ -1,7 +1,7 @@
 ---
 title: Chỉ số chu trình
 source: content/D2-combinatorics/10-polya/03-pol-cycle-index.md
-source_hash: "ec7e18d7"
+source_hash: "1cd239bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $g$ là một hoán vị của một tập $X$ có $n$ phần tử. Theo D1,
 ::: definition def:pol-cycle-index (Chỉ số chu trình)
 Cho $G$ là một nhóm hoán vị trên một tập có $n$ phần tử, và cho $p_1, p_2, \dots, p_n$ là các biến. **Chỉ số chu trình** của $G$ là đa thức
 $$ Z(G) = \frac{1}{\lvert G \rvert} \sum_{g \in G} p_1^{m_1(g)} p_2^{m_2(g)} \cdots p_n^{m_n(g)} . $$
+:::
+
+::: lean def:pol-cycle-index
 :::
 
 Mỗi phần tử cho một đơn thức bậc $c(g)$, với trọng số $n$ khi $p_j$ được tính là $j$. Phép đồng nhất cho $p_1^n$. Các hệ số là các số hữu tỉ dương có tổng bằng 1. Với mọi $p_j = k$, mỗi đơn thức trở thành $k^{c(g)}$. Vậy @eq:pol-colour-count nói rằng số các cách tô màu $X$ bằng $k$ màu sai khác $G$ là giá trị của $Z(G)$ tại $p_1 = p_2 = \dots = k$.
@@ -57,6 +60,9 @@ trong đó tổng chạy trên các kiểu chu trình $m$ có $\sum_j j \, m_j =
 
 ::: proof
 Viết một mẫu gồm các cặp ngoặc rỗng: $m_1$ cặp ngoặc có một chỗ, rồi $m_2$ cặp ngoặc có hai chỗ, và cứ thế. Điền $n$ chỗ bằng các số $1, \dots, n$ theo một trong $n!$ thứ tự, và đọc mỗi cặp ngoặc như một chu trình. Mọi hoán vị có kiểu chu trình $m$ đều xuất hiện. Nó xuất hiện $z_m$ lần: mỗi chu trình độ dài $j$ có thể bắt đầu ở bất kỳ chỗ nào trong $j$ chỗ của nó, và $m_j$ chu trình độ dài $j$ có thể đến theo bất kỳ thứ tự nào trong $m_j!$ thứ tự.
+:::
+
+::: lean lem:pol-cycle-type-count
 :::
 
 Với $n = 3$, các kiểu chu trình là $(3, 0, 0)$, $(1, 1, 0)$ và $(0, 0, 1)$, với $z_m = 6$, $2$ và $3$. Vậy

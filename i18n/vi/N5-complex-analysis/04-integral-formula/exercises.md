@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N5-complex-analysis/04-integral-formula/exercises.md
-source_hash: "0fe56454"
+source_hash: "c1e95a74"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ Hàm $f(z) = 1/(1 - z - z^2)$ có các hệ số Taylor $a_n = F_{n + 1}$, các 
 
 ::: exercise exr:cif-lean {level=2 lean=true}
 Chứng minh định lý Liouville trong Lean với Mathlib: một hàm nguyên $f \colon \mathbb{C} \to \mathbb{C}$ với $\|f(z)\| \le M$ với mọi $z$ là hằng. Sau đó phát biểu định lý cơ bản của đại số cho một đa thức phức có bậc dương và chứng minh nó bằng bổ đề Mathlib `Complex.exists_root`.
+:::
+
+::: lean exr:cif-lean
 :::
 
 ::: exercise exr:cif-mean-square {level=3}

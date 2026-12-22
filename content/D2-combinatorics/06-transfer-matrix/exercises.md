@@ -39,6 +39,9 @@ Read a word in 0 and 1 as a number in base 2, with the first letter as the highe
 2. Show that the number of words of length $n$ that it accepts is $(2^n + 2)/3$ for even $n$ and $(2^n + 1)/3$ for odd $n$.
 :::
 
+::: lean exr:tfm-multiples-of-three
+:::
+
 ::: exercise exr:tfm-short-patterns {level=2}
 1. Find the correlation polynomials of 010 and 011.
 2. Find the generating functions of the binary words that avoid each, and their first eight coefficients.
