@@ -2,13 +2,11 @@
 title: The smallest largest error
 ---
 
-The amplitude of a type I filter is a polynomial in $x = \cos \omega$. So our question is a question about polynomials. How close can a polynomial of degree $K$ come to $1$ on one interval and to $0$ on another one?
-
-For $K = 1$ we can do it by hand. Take the bands $[0, \frac{\pi}{3}]$ and $[\frac{2\pi}{3}, \pi]$. In the variable $x$ they are $[\frac12, 1]$, where we want $1$, and $[-1, -\frac12]$, where we want $0$. By symmetry we try $p(x) = \frac12 + ax$. The errors at $x = 1$ and $x = \frac12$ are $\frac12 - a$ and $\frac12 - \frac a2$. A larger $a$ makes the second one smaller, and the first one becomes negative. The largest error is smallest when they have equal size and opposite signs: $a - \frac12 = \frac12 - \frac a2$, so $a = \frac23$, and the largest error is $\frac16$. In this section we prove that no polynomial of degree 1 does better, and we find the best one for every $K$.
+The amplitude of a type I filter is a polynomial in $x = \cos \omega$. How close can a polynomial of degree $K$ come to $1$ on one interval and to $0$ on another one?
 
 ## Alternation on a compact set
 
-C1 proved for one interval that the best polynomial has an error with alternating signs (@thm:bap-equioscillation). We have two intervals with a gap, and a weight. The theorem holds for every compact set.
+C1 proved for one interval that the best polynomial has an error with alternating signs (@thm:bap-equioscillation). This holds for every compact set and with a weight.
 
 Let $r \ge 1$, and let $X \subset \mathbb{R}$ be compact with at least $r + 1$ points. Let $f$ and $W$ be real continuous functions on $X$ with $W > 0$. For a polynomial $p$ of degree at most $r - 1$, which has $r$ coefficients, put
 $$ e(x) = W(x) \big( f(x) - p(x) \big), \qquad \lVert e \rVert = \max_{x \in X} \lvert e(x) \rvert , \qquad E = \min_p \lVert e \rVert . $$ {#eq:fltr-error}
@@ -18,13 +16,13 @@ The minimum exists by @thm:bap-existence, applied to the continuous functions on
 Let $p$ have degree at most $r - 1$, and let $e(x_0), \dots, e(x_r)$ be nonzero with alternating signs at points $x_0 < \dots < x_r$ of $X$. Then $\min_i \lvert e(x_i) \rvert \le E$.
 :::
 
-This extends @prop:bap-de-la-vallee-poussin, and you prove it in @exr:fltr-lower-bound. The points may lie in different intervals of $X$. A polynomial is defined in the gaps too, so between two of its values with opposite signs there is a zero.
+This extends @prop:bap-de-la-vallee-poussin, and you prove it in @exr:fltr-lower-bound. The points may lie in different intervals of $X$, because a polynomial is defined in the gaps too.
 
 ::: theorem thm:fltr-alternation (Alternation theorem on a compact set)
 Let $r$, $X$, $f$ and $W$ be as above. A polynomial $p$ of degree at most $r - 1$ has the smallest error $\lVert e \rVert = E$ if and only if $e$ alternates at $r + 1$ points of $X$. There is exactly one such polynomial.
 :::
 
-We call this the **alternation theorem on a compact set**.
+This is the **alternation theorem on a compact set**.
 
 ::: proof
 *Alternation is sufficient.* If $e = 0$, then $E = 0$ and $p$ is best. Otherwise @prop:fltr-lower-bound gives $\lVert e \rVert = \min_i \lvert e(x_i) \rvert \le E$, and $E \le \lVert e \rVert$ by definition.
@@ -43,7 +41,7 @@ Hence $\lvert e - \varepsilon Wq \rvert < E$ everywhere on the compact set $X$, 
 :::
 
 ::: example ex:fltr-two-intervals (The filter with three taps)
-We check $p(x) = \frac12 + \frac23 x$ on $X = [-1, -\frac12] \cup [\frac12, 1]$ with $W = 1$. The error $e = f - p$ is linear on each interval, so it is largest at the ends:
+Take the bands $[0, \frac{\pi}{3}]$ and $[\frac{2\pi}{3}, \pi]$ with $W = 1$. In the variable $x$ we have $X = [-1, -\frac12] \cup [\frac12, 1]$, with $f = 0$ on the left and $f = 1$ on the right. For $p(x) = \frac12 + ax$ the errors at $1$ and $\frac12$ are $\frac12 - a$ and $\frac12 - \frac a2$. They have equal size and opposite signs for $a = \frac23$. The error $e = f - p$ is linear on each interval, so it is largest at the ends:
 
 | $x$ | $-1$ | $-\frac12$ | $\frac12$ | $1$ |
 | --- | --- | --- | --- | --- |
@@ -58,7 +56,7 @@ For a low-pass filter $X = [-1, \cos \omega_s] \cup [\cos \omega_p, 1]$ and $r =
 
 ## The exchange method
 
-How do we find the best polynomial? The [[remez-algorithm]] of C1 looks for the alternation points. We run it on a finite set $X$ of many frequencies in the bands. Such a set is compact, so @thm:fltr-alternation applies to it.
+The [[remez-algorithm]] of C1 looks for the alternation points. We run it on a finite set $X$ of many frequencies in the bands. Such a set is compact, so @thm:fltr-alternation applies to it.
 
 ::: algorithm alg:fltr-exchange (Exchange method)
 **Input:** a finite set $X$ with the values $f(x)$ and $W(x)$, and the number $r$ of coefficients.
@@ -72,9 +70,9 @@ How do we find the best polynomial? The [[remez-algorithm]] of C1 looks for the 
 **Output:** $p$ and the level $\lvert \delta \rvert$ of the error.
 :::
 
-For step 2 we do not need to solve a large system. Put $\mu_i = \prod_{j \ne i} \frac{1}{x_i - x_j}$. Lagrange's formula for the interpolation at $x_0, \dots, x_r$ shows that $\sum_i \mu_i\, p(x_i)$ is the coefficient of $x^r$, so it is $0$ for a polynomial of degree at most $r - 1$. This removes $p$ from the equations:
+For step 2 put $\mu_i = \prod_{j \ne i} \frac{1}{x_i - x_j}$. Lagrange's formula for the interpolation at $x_0, \dots, x_r$ shows that $\sum_i \mu_i\, p(x_i)$ is the coefficient of $x^r$, so it is $0$ for a polynomial of degree at most $r - 1$. This removes $p$ from the equations:
 $$ \delta = \frac{\sum_i \mu_i\, f(x_i)}{\sum_i (-1)^i \mu_i / W(x_i)} . $$ {#eq:fltr-level}
-The signs of the $\mu_i$ alternate, so all terms of the denominator have the same sign and it is not $0$. When $\delta$ is known, $p$ follows by interpolation.
+The signs of the $\mu_i$ alternate, so all terms of the denominator have the same sign and it is not $0$. Then $p$ follows by interpolation.
 
 ```go file=examples/C6/filters/exchange.go region=level
 m := len(idx)
@@ -94,20 +92,20 @@ for i, a := range idx {
 d = num / den
 ```
 
-The factor $2$ in the loop multiplies all $\mu_i$ by the same number and keeps them in a good range. The slice `v` has the weights.
+The factor $2$ keeps the $\mu_i$ in a good range and cancels in $\delta$. The slice `v` has the weights.
 
 **Why the method stops.** Let $\delta \ne 0$, and suppose that step 3 does not stop. The old reference points have $\lvert e \rvert = \lvert \delta \rvert$ and alternating signs. So there are at least $r + 1$ runs, and step 5 ends with $r + 1$ points $x_i'$ with alternating signs. One of them has $\lvert e(x_i') \rvert = \lVert e \rVert > \lvert \delta \rvert$, because a largest value is never dropped while a smaller end is there. Let $\delta'$ be the next level and $\mu_i'$ the new products. In @eq:fltr-level we may replace $f$ by $f - p$, which does not change the sum in the numerator. So
 $$ \lvert \delta' \rvert = \frac{\sum_i \lvert \mu_i' \rvert\, \lvert e(x_i') \rvert / W(x_i')}{\sum_i \lvert \mu_i' \rvert / W(x_i')} . $$ {#eq:fltr-level-grows}
 This is a weighted mean of numbers that are at least $\lvert \delta \rvert$, and one of them is larger. The level grows in every step, so no reference comes back. A finite set has finitely many references, and the method stops. At the end $e$ alternates at the reference, and $p$ is the best polynomial on $X$ by @thm:fltr-alternation. If the first reference gives $\delta = 0$, choose another one.
 
-The set $X$ is a part of the bands. So $\lvert \delta \rvert$ is a lower bound for the smallest error on the whole bands, and the largest error of $p$ on the whole bands is an upper bound. With 40 grid points for each coefficient the two bounds differ very little.
+The set $X$ is a part of the bands. So $\lvert \delta \rvert$ is a lower bound for the smallest error on the whole bands, and the largest error of $p$ on the whole bands is an upper bound.
 
 ::: example ex:fltr-equiripple (33 and 67 taps)
 For the bands of @ex:fltr-kaiser and 33 taps we have $K = 16$ and $r = 17$. After a few steps the level is $0.02128$, which is $-33.44$ dB. The error has 18 alternating extrema (@fig:fltr-equiripple). Four of them are the ends of the bands.
 
 The bands lie symmetrically about $\frac{\pi}{2}$. So with $p(x)$ also $1 - p(-x)$ is a best polynomial, and uniqueness gives $p(x) + p(-x) = 1$. All even powers of $p$ except the constant $\frac12$ vanish, and so does the coefficient $a_{16}$. The two end taps are $0$, and 31 taps do the same.
 
-With 67 taps the level is $-60.99$ dB, enough for our specification. The next smaller odd numbers, 65 and 63, give $-58.01$ dB.
+With 67 taps the level is $-60.99$ dB, enough for our specification. The odd numbers 65 and 63 give $-58.01$ dB.
 :::
 
 ::: figure fig:fltr-equiripple {fig=c6-fltr-equiripple width=1}
@@ -115,16 +113,14 @@ The best filter with 33 taps for the bands up to $0.45\pi$ and from $0.55\pi$. (
 :::
 
 ::: example ex:fltr-three-methods (Three methods, one specification)
-How many taps does an attenuation of 60 dB need? We count odd numbers of taps only. The exchange method needs 67, the window 75 and least squares 83 (@fig:fltr-lengths). By @thm:fltr-alternation no type I filter with 65 taps can do it.
+We count odd numbers of taps only. For 60 dB the exchange method needs 67, the window 75 and least squares 83 (@fig:fltr-lengths). By @thm:fltr-alternation no type I filter with 65 taps can do it.
 
-For the telephone the difference is similar. The window needed 99 taps for 40 dB, and the exchange method needs 87. The shorter filter also has the shorter delay, $43$ samples or $5.4$ milliseconds.
+For the telephone the window needed 99 taps for 40 dB, and the exchange method needs 87. Its delay is $43$ samples or $5.4$ milliseconds.
 :::
 
 ::: figure fig:fltr-lengths {fig=c6-fltr-lengths width=0.72}
 The attenuation of the three designs for the bands up to $0.45\pi$ and from $0.55\pi$, against the number of taps. The shape of each window comes from Kaiser's rule for its length. The thin line is at 60 dB.
 :::
-
-The three rows of points are nearly straight lines with nearly the same slope. For every method each further decibel costs about the same number of taps. The window is popular because it needs only one formula, and here it loses 8 taps.
 
 ::: check chk:fltr-equiripple
 1. Find the best constant for $f(x) = x$ on $X = [0, 1] \cup [2, 3]$ with $W = 1$. Where does the error alternate?

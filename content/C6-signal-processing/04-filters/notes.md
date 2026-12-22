@@ -14,6 +14,6 @@ Chapter 5 studies filters with feedback. They reach the same attenuation with fa
 
 ## Other books
 
-[@oppenheimschafer2010, Chapter 7] has the design methods of this chapter with many worked examples, among them the rule of Kaiser and the method of Parks and McClellan. [@golubvanloan2013, Section 4.7] has the fast methods for Toeplitz systems.
+[@oppenheimschafer2010, Chapter 7] has the design methods of this chapter with many worked examples. [@golubvanloan2013, Section 4.7] has the fast methods for Toeplitz systems.
 
 Mathlib has the tools of our proofs, but not the filters. `Polynomial.card_roots'` bounds the number of zeros of a polynomial and gives the uniqueness in @thm:fltr-alternation. `IsCompact.exists_isMinOn` gives the existence of a best approximation, and `Matrix.PosDef` is the property of $Q$ in @prop:fltr-least-squares [@mathlib2026]. We found no alternation theorem, no statement like @thm:fltr-causal-gap and no Wiener filter in Mathlib. A Lean module for this chapter would be `Math3/C6/Ch04Filters.lean`.

@@ -2,8 +2,6 @@
 title: The ideal low-pass filter
 ---
 
-We draw the response that we want and compute its taps. Then we see what is wrong with them.
-
 ## The taps of a box
 
 ::: definition def:fltr-ideal (Ideal low-pass filter)
@@ -24,11 +22,11 @@ The multiplication by $m$ keeps exactly the signals of this set. For a general $
 The filter is not causal, since $h[-1] = \frac{\sin \omega_c}{\pi} > 0$. Suppose that it is stable. Then $h \in \ell^1$ by @thm:ltis-stability, and $\hat h$ is a uniform limit of continuous functions, so it is continuous. But $\hat h = m$ almost everywhere, and no continuous function agrees almost everywhere with $m$ near its jump.
 :::
 
-So the ideal filter gives the best approximation of $x$ by a slow signal, but it needs the whole record, also the future. A delay does not help, because the taps go on to $-\infty$.
+The ideal filter needs the whole record, also the future. A delay does not help, because the taps go on to $-\infty$.
 
 ## A causal filter cannot remove a band
 
-Perhaps another causal filter is exactly $0$ on a band, with some other response on the rest. At single frequencies this is easy: the average of three neighbors removes $\frac{2\pi}{3}$. On an interval it is impossible.
+Can another causal filter be exactly $0$ on a band? At single frequencies this is easy: the average of three neighbors removes $\frac{2\pi}{3}$. On an interval it is impossible.
 
 ::: theorem thm:fltr-causal-gap (No gap for a causal stable filter)
 Let $h \in \ell^1$ with $h[n] = 0$ for $n < 0$. If $\hat h(\omega) = 0$ for all $\omega$ in an interval of positive length, then $h = 0$.
@@ -47,10 +45,10 @@ Now each $z \in \mathbb{D}$ is a zero of one of the $m$ factors. The disc is unc
 :::
 
 ::: figure fig:fltr-rotations {fig=c6-fltr-rotations width=0.8}
-The proof of @thm:fltr-causal-gap. (a) An arc of the unit circle on which $F$ vanishes. (b) Four turned copies cover the circle, so the product of four turned copies of $F$ vanishes at every point of it.
+The proof of @thm:fltr-causal-gap. (a) An arc of the unit circle on which $F$ vanishes. (b) Four turned copies cover the circle.
 :::
 
-The theorem ends the search for a perfect causal filter. The stopband error $\delta_s$ in @def:fltr-specification must be positive.
+So the stopband error $\delta_s$ in @def:fltr-specification must be positive.
 
 ## Cutting the taps
 
@@ -62,14 +60,14 @@ a partial Fourier sum of the box $m$. A partial sum near a jump shows the [[gibb
 Let $\omega_c = \frac{\pi}{2}$. The box is $m(\omega) = \frac12 + \frac12 w\big(\omega + \frac{\pi}{2}\big)$, where $w$ is the square wave with the value $1$ on $(0, \pi)$ and $-1$ on $(-\pi, 0)$. So @thm:fejr-gibbs gives the largest value of $A_K$ exactly. For even $K$ it is taken at $\omega = \frac{\pi}{2} - \frac{\pi}{K}$. The peaks are $1.0912$, $1.0896$ and $1.0895$ for 21, 101 and 401 taps (@fig:fltr-gibbs). Their limit is
 $$ \frac12 + \frac1\pi \int_0^\pi \frac{\sin t}{t}\, dt = 1.08949 . $$
 
-More taps move the overshoot closer to the jump and do not make it smaller. By symmetry the largest error in the stopband also tends to $0.08949$. So the attenuation near the cutoff stays at 21 dB for every number of taps.
+More taps move the overshoot closer to the jump and do not make it smaller. By symmetry the same holds in the stopband. So the attenuation near the cutoff stays at 21 dB for every number of taps.
 :::
 
 ::: figure fig:fltr-gibbs {fig=c6-fltr-gibbs width=1}
 The response $A_K$ of the ideal low-pass filter with the cutoff $\frac{\pi}{2}$, cut to (a) 21, (b) 101 and (c) 401 taps. The dot marks the largest value.
 :::
 
-Other cutoffs give the same limit, because only the jump matters. We have to give up the sharp edge, and then the errors become small. Sections 4.4 to 4.6 do this in three ways. All three produce symmetric taps, so we look at the symmetry first.
+Other cutoffs give the same limit. Sections 4.4 to 4.6 give up the sharp edge in three ways, all with symmetric taps, so we look at the symmetry first.
 
 ::: check chk:fltr-ideal
 1. Compute the taps $h[0], h[1], h[2], h[3]$ of the ideal low-pass filter with the cutoff $\frac{\pi}{3}$.

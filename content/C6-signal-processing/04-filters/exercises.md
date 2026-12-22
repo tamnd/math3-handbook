@@ -50,7 +50,7 @@ Let $x$ and $y$ be as in @exr:fltr-two-taps.
 :::
 
 ::: exercise exr:fltr-two-intervals {level=2}
-Find the best filter with three taps for the bands $[0, \frac\pi4]$ and $[\frac{3\pi}{4}, \pi]$ with $W = 1$. Give its error, and prove with @thm:fltr-alternation that it is the best one. Compare the error with the one of the cut ideal filter.
+Find the best filter with three taps for the bands $[0, \frac\pi4]$ and $[\frac{3\pi}{4}, \pi]$ with $W = 1$. Give its error, and prove with @thm:fltr-alternation that it is the best one. Compare it with the cut ideal filter.
 :::
 
 ::: exercise exr:fltr-least-squares {level=3}
@@ -82,7 +82,7 @@ A learning filter with two taps has an input with the covariance $0.9^{\lvert k 
 :::
 
 ::: exercise exr:fltr-parks-mcclellan {level=4 source=parksmcclellan1972}
-Write a report on the method of Parks and McClellan. Explain how the source turns the design of a filter into a problem of approximation, and how it finds the next reference. Compare this with steps 4 and 5 of @alg:fltr-exchange. Then write a program for filters of type II: divide the wanted response by $\cos \frac\omega2$, change the weight, and use the same exchange. Test it with 74 taps and the bands of @ex:fltr-kaiser.
+Write a report on the method of Parks and McClellan. Explain how the source turns the design of a filter into a problem of approximation, and how it finds the next reference. Compare this with steps 4 and 5 of @alg:fltr-exchange. Then write a program for filters of type II: divide the wanted response by $\cos \frac\omega2$ and change the weight. Test it with 74 taps and the bands of @ex:fltr-kaiser.
 :::
 
 ::: exercise exr:fltr-lms-square {level=4 source=widrowhoff1960}
@@ -105,5 +105,5 @@ The filter $y[n] = x[n] + a\, y[n-1]$ has the taps $a^n$ for $n \ge 0$. Its resp
 ## Talk about it
 
 - Explain to a friend why no filter removes all tones below 100 Hz and keeps all tones above it. What does a filter with an attenuation of 40 dB do in place of this?
-- You teach the alternation theorem to a class that knows straight lines but no polynomials of higher degree. Show with the best constant and the best line on two intervals why an error with too few alternations can be made smaller.
-- Project: record your voice next to a fan or a power cable. Look at the spectrum, write a specification, and design the shortest filter that you can. Listen to the result, and say which error you hear first when you use fewer taps.
+- You teach the alternation theorem to a class that knows only straight lines. Show with the best constant and the best line on two intervals why an error with too few alternations can be made smaller.
+- Project: record your voice next to a fan or a power cable. Look at the spectrum, write a specification, and design the shortest filter that you can. Listen to the result.

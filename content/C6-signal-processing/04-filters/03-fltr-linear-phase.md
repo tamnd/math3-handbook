@@ -18,7 +18,7 @@ $$ \hat h(\omega) = e^{-i\omega M/2} A(\omega), \quad A(\omega) = \sum_{n=0}^{M}
 $$ \hat h(\omega) = i\, e^{-i\omega M/2} A(\omega), \quad A(\omega) = \sum_{n=0}^{M} h[n] \sin \big( (\tfrac M2 - n)\, \omega \big) \qquad \text{(antisymmetric)}. $$ {#eq:fltr-antisymmetric}
 The real function $A$ is the [amplitude]{.idx} of the filter. Its size is the gain, and it can be negative. Where $A(\omega) \ne 0$ we have $\frac{\hat h'}{\hat h} = -\frac{iM}{2} + \frac{A'}{A}$. So by @def:ltis-group-delay the group delay is $\frac M2$ at every such frequency.
 
-This gives a precise form of "keep the voice as it is". Let $M$ be even, let $\hat x = 0$ outside the passband, and let $\lvert A - 1 \rvert \le \delta_p$ there. The transforms of $h * x$ and of the delayed signal $S^{M/2} x$ differ by the factor $A - 1$. So Parseval's identity gives
+Let $M$ be even, let $\hat x = 0$ outside the passband, and let $\lvert A - 1 \rvert \le \delta_p$ there. The transforms of $h * x$ and of the delayed signal $S^{M/2} x$ differ by the factor $A - 1$. So Parseval's identity gives
 $$ \lVert h * x - S^{M/2} x \rVert_2 \le \delta_p\, \lVert x \rVert_2 . $$ {#eq:fltr-delay-error}
 The output is the input, $\frac M2$ steps later, with a relative error of at most $\delta_p$.
 
@@ -60,14 +60,14 @@ The zeros do not depend on the values of the taps. A low-pass filter must have $
 | III | $\frac12 (1, 0, -1)$ | $\sin \omega$ | $0$ and $\pi$ |
 | IV | $\frac18 (-1, 3, -3, 1)$ | $\sin^3 \frac{\omega}{2}$ | $0$ |
 
-For type II the sum @eq:fltr-symmetric is $\frac14 \cos \frac{3\omega}{2} + \frac34 \cos \frac{\omega}{2}$, and $\cos 3t = 4 \cos^3 t - 3 \cos t$ gives the third column. Type III computes half the difference between the next sample and the one before, one step late. For a slow signal this is close to the derivative.
+For type II the sum @eq:fltr-symmetric is $\frac14 \cos \frac{3\omega}{2} + \frac34 \cos \frac{\omega}{2}$, and $\cos 3t = 4 \cos^3 t - 3 \cos t$ gives the third column.
 :::
 
 ::: figure fig:fltr-types {fig=c6-fltr-types width=1}
 The taps (a) to (d) of the four filters in @ex:fltr-types and their amplitudes (e) to (h). The large dots mark the zeros that the type forces.
 :::
 
-A low-pass filter $h$ of type I has a partner. The filter $S^{M/2} \delta - h$ has the amplitude $1 - A$, so it is a high-pass filter with the two errors exchanged. We use this for the telephone in the next section.
+A low-pass filter $h$ of type I has a partner. The filter $S^{M/2} \delta - h$ has the amplitude $1 - A$, so it is a high-pass filter with the two errors exchanged.
 
 ::: check chk:fltr-linear-phase
 1. Which type is the filter $(1, -1)$? Which zero is forced?
