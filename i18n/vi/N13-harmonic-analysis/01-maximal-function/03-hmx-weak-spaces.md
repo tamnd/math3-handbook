@@ -41,22 +41,22 @@ Số $\lVert f \rVert_{p,\infty}$ không phải là một chuẩn, dù ta viết
 
 Với $p \ge 1$ có một bất đẳng thức tam giác với thừa số $2$, theo @eq:hmx-distribution-sum với $\beta = \alpha$. Với $p > 1$ còn có một chuẩn có độ lớn tương đương, theo @exr:hmx-weak-complete.
 
-## Một chặn yếu cho các chặn mạnh ở dưới
+## Một cận yếu cho các cận mạnh ở dưới
 
 ::: proposition prop:hmx-kolmogorov (Bất đẳng thức Kolmogorov)
 Cho $0 < q < p < \infty$, cho $f \in L^{p,\infty}(\mu)$, và cho $E$ là một tập đo được với $\mu(E) < \infty$. Khi đó
 $$ \int_E |f|^q \, d\mu \le \frac{p}{p - q} \, \mu(E)^{1 - q/p} \, \lVert f \rVert_{p,\infty}^q . $$ {#eq:hmx-kolmogorov}
 :::
 
-Chứng minh là @exr:hmx-kolmogorov. Nó dùng trong @eq:hmx-power hai chặn cho độ đo của $E \cap \{|f| > \alpha\}$, là $\mu(E)$ và $\lVert f \rVert_{p,\infty}^p \alpha^{-p}$, và đổi từ chặn này sang chặn kia ở chỗ chúng bằng nhau. Hằng số là tốt nhất có thể: với $f = |x|^{-n/p}$ và $E = B_1(0)$ cả hai vế là $\frac{p}{p - q} \omega_n$.
+Chứng minh là @exr:hmx-kolmogorov. Trong @eq:hmx-power, chứng minh này dùng hai cận cho độ đo của $E \cap \{|f| > \alpha\}$, là $\mu(E)$ và $\lVert f \rVert_{p,\infty}^p \alpha^{-p}$, và đổi từ cận này sang cận kia ở chỗ chúng bằng nhau. Hằng số là tốt nhất có thể: với $f = |x|^{-n/p}$ và $E = B_1(0)$ cả hai vế là $\frac{p}{p - q} \omega_n$.
 
-Với $f \in L^1(\mathbb{R}^n)$ và $0 < q < 1$, suy ra $\int_E (Mf)^q \, dx \le \frac{1}{1 - q} |E|^{1-q} (3^n \lVert f \rVert_1)^q$. Vậy nói chung $Mf$ không khả tích, nhưng theo chặn này mỗi lũy thừa $(Mf)^q$ với $q < 1$ khả tích trên mỗi tập bị chặn. Chương 9 tạo ra các hàm trọng từ những lũy thừa này.
+Với $f \in L^1(\mathbb{R}^n)$ và $0 < q < 1$, suy ra $\int_E (Mf)^q \, dx \le \frac{1}{1 - q} |E|^{1-q} (3^n \lVert f \rVert_1)^q$. Vậy nói chung $Mf$ không khả tích, nhưng theo cận này mỗi lũy thừa $(Mf)^q$ với $q < 1$ khả tích trên mỗi tập bị chặn. Chương 9 tạo ra các hàm trọng từ những lũy thừa này.
 
 ## Các toán tử
 
-Cho $T$ là một toán tử đưa các hàm của $L^p(\mu)$ vào các hàm đo được trên một không gian độ đo với độ đo $\nu$. Nó có **kiểu mạnh** $(p, q)$ nếu có một hằng số $C$ với $\lVert Tf \rVert_{L^q(\nu)} \le C \lVert f \rVert_{L^p(\mu)}$ với mọi $f \in L^p(\mu)$, và kiểu yếu $(p, q)$ nếu điều này đúng với $\lVert Tf \rVert_{q,\infty}$ ở vế trái. Kiểu mạnh $(p, q)$ kéo theo kiểu yếu $(p, q)$ với cùng hằng số. Nói theo các từ này, $M$ và mỗi $M_d^\mu$ có kiểu mạnh $(p, p)$ với $1 < p \le \infty$ và kiểu yếu $(1, 1)$, còn $M$ không có kiểu mạnh $(1, 1)$.
+Cho $T$ là một toán tử đưa các hàm của $L^p(\mu)$ vào các hàm đo được trên một không gian độ đo với độ đo $\nu$. Nó có **kiểu mạnh** $(p, q)$ nếu có một hằng số $C$ sao cho $\lVert Tf \rVert_{L^q(\nu)} \le C \lVert f \rVert_{L^p(\mu)}$ với mọi $f \in L^p(\mu)$, và kiểu yếu $(p, q)$ nếu điều này đúng với $\lVert Tf \rVert_{q,\infty}$ ở vế trái. Kiểu mạnh $(p, q)$ kéo theo kiểu yếu $(p, q)$ với cùng hằng số. Theo cách nói này, $M$ và mỗi $M_d^\mu$ có kiểu mạnh $(p, p)$ với $1 < p \le \infty$ và kiểu yếu $(1, 1)$, còn $M$ không có kiểu mạnh $(1, 1)$.
 
-Phần 2 của @thm:hmx-dyadic đến từ dạng chính xác của chặn yếu, với tích phân trên $\{M_d^\mu f > \alpha\}$. N6 chỉ dùng chặn yếu tại $p = 1$ và chặn tầm thường tại $p = \infty$, và cắt $f$ ở một độ cao. Chương 2 làm điều này với hai số mũ bất kỳ.
+Phần 2 của @thm:hmx-dyadic đến từ dạng chặt của cận yếu, với tích phân trên $\{M_d^\mu f > \alpha\}$. N6 chỉ dùng cận yếu tại $p = 1$ và cận tầm thường tại $p = \infty$, và cắt $f$ ở một độ cao. Chương 2 làm điều này với hai số mũ bất kỳ.
 
 ::: check chk:hmx-weak-spaces
 1. Tìm $d_f$ với $f(x) = e^{-x}$ trên $(0, \infty)$, và kiểm tra @eq:hmx-power với $p = 1$.

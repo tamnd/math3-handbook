@@ -10,11 +10,11 @@ reviewed_by: ""
 
 Hardy và Littlewood đưa ra hàm cực đại trên đường thẳng năm 1930, với các trung bình trên những khoảng kết thúc tại một điểm. Họ chặn nó bằng cách sắp xếp lại hàm theo thứ tự giảm, và áp dụng nó cho các giá trị biên của các hàm giải tích [@hardylittlewood1930]. Năm 1932 F. Riesz tìm ra một chứng minh ngắn với bổ đề mà ngày nay được gọi là bổ đề mặt trời mọc [@rieszf1932]. Wiener chuyển sang các hình cầu trong $\mathbb{R}^n$ với một bổ đề phủ năm 1939, trong một bài báo về định lý ergodic [@wiener1939].
 
-Jessen, Marcinkiewicz và Zygmund xét các hình chữ nhật năm 1935 và tìm ra lớp hàm với $n - 1$ lôgarit [@jessen1935]. Besicovitch chứng minh định lý phủ của ông năm 1945 và dùng nó để lấy đạo hàm của một độ đo theo một độ đo khác [@besicovitch1945]. Chiều đảo của @thm:hmx-llogl là một bài ghi chú của Stein năm 1969 [@stein1969]. Chặn với một hàm trọng nằm trong bài báo của Fefferman và Stein năm 1971, ở đó nó là một bước đi tới một chặn cho các dãy hàm [@feffermanstein1971]. Năm 2003 Melas tìm ra hằng số tốt nhất trong chặn yếu cho hàm cực đại có tâm trên đường thẳng [@melas2003].
+Jessen, Marcinkiewicz và Zygmund xét các hình chữ nhật năm 1935 và tìm ra lớp hàm với $n - 1$ lôgarit [@jessen1935]. Besicovitch chứng minh định lý phủ của ông năm 1945 và dùng nó để lấy đạo hàm của một độ đo theo một độ đo khác [@besicovitch1945]. Chiều đảo của @thm:hmx-llogl là một bài ghi chú của Stein năm 1969 [@stein1969]. Cận với một hàm trọng nằm trong bài báo của Fefferman và Stein năm 1971, ở đó nó là một bước đi tới một cận cho các dãy hàm [@feffermanstein1971]. Năm 2003 Melas tìm ra hằng số tốt nhất trong cận yếu cho hàm cực đại có tâm trên đường thẳng [@melas2003].
 
 ## Đi tiếp từ đây
 
-Chương 2 biến các chặn yếu thành các chặn mạnh, và Chương 4 chặn các tích phân kỳ dị bằng các hình lập phương dừng. Chương 7 lặp lại việc dừng bên trong mỗi hình lập phương để chứng minh bất đẳng thức của John và Nirenberg. Chương 9 xét các hàm trọng, Chương 10 xét các trung bình trên các mặt cầu, và Chương 12 xét các hình chữ nhật theo mọi hướng.
+Chương 2 biến các cận yếu thành các cận mạnh, và Chương 4 chặn các tích phân kỳ dị bằng các hình lập phương dừng. Chương 7 lặp lại việc dừng bên trong mỗi hình lập phương để chứng minh bất đẳng thức của John và Nirenberg. Chương 9 xét các hàm trọng, Chương 10 xét các trung bình trên các mặt cầu, và Chương 12 xét các hình chữ nhật theo mọi hướng.
 
 ## Sách khác
 

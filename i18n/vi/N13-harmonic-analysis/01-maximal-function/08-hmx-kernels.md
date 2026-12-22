@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một trung bình của $f$ trên hình cầu là một tích chập với $\frac{1}{\omega_n r^n} 1_{B_r(0)}$. Ta chứng minh rằng $Mf$ cũng kiểm soát các tích chập với những nhân khác ở mọi tỉ lệ $t$, nếu nhân nằm dưới một hàm giảm của $|x|$.
 
-Với một hàm $k$ trên $\mathbb{R}^n$ và $t > 0$ cho $k_t(x) = t^{-n} k(x/t)$. Điều này giữ nguyên tích phân. Một hàm $\psi$ là một **hàm trội xuyên tâm** của $k$ nếu $|k(x)| \le \psi(x)$ và $\psi(x) = \psi_0(|x|)$ với mọi $x \ne 0$, với một hàm giảm $\psi_0 : (0, \infty) \to [0, \infty)$.
+Với một hàm $k$ trên $\mathbb{R}^n$ và $t > 0$ cho $k_t(x) = t^{-n} k(x/t)$. Phép này không làm đổi tích phân. Một hàm $\psi$ là một **hàm trội xuyên tâm** của $k$ nếu $|k(x)| \le \psi(x)$ và $\psi(x) = \psi_0(|x|)$ với mọi $x \ne 0$, với một hàm giảm $\psi_0 : (0, \infty) \to [0, \infty)$.
 
 ::: theorem thm:hmx-majorant (Tích chập và hàm cực đại)
 Cho $k$ là một hàm đo được trên $\mathbb{R}^n$ với một hàm trội xuyên tâm $\psi \in L^1(\mathbb{R}^n)$. Với mỗi $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ và mỗi $x$
@@ -40,7 +40,7 @@ Với $1 \le p \le \infty$ và $f \in L^p(\mathbb{R}^n)$, mở rộng Poisson c�
 :::
 
 ::: proposition prop:hmx-poisson (Các tính chất của nhân Poisson)
-1. $P_t > 0$, $\int P_t \, dx = 1$, và $\hat{P_t}(\xi) = e^{-2\pi t |\xi|}$.
+1. Ta có $P_t > 0$, $\int P_t \, dx = 1$, và $\hat{P_t}(\xi) = e^{-2\pi t |\xi|}$.
 2. Với $f \in L^p(\mathbb{R}^n)$, $1 \le p \le \infty$, hàm $u$ điều hòa trong $\mathbb{R}^{n+1}_+$.
 3. Với $f \in L^p(\mathbb{R}^n)$, $\sup_{t > 0} |u(x, t)| \le Mf(x)$ với mỗi $x$.
 :::
@@ -50,7 +50,7 @@ Với $1 \le p \le \infty$ và $f \in L^p(\mathbb{R}^n)$, mở rộng Poisson c�
 
 *Phần 2.* Cho $X = (x, t)$ và $N = n + 1$. Với $X \ne 0$ ta có $\Delta |X|^{-N} = 2N |X|^{-N-2}$ và $\partial_t |X|^{-N} = -N t |X|^{-N-2}$. Vậy $\Delta ( t |X|^{-N} ) = t \, \Delta |X|^{-N} + 2 \, \partial_t |X|^{-N} = 0$, và $P_t(x)$ điều hòa theo $(x, t)$. Với $(x, t)$ trong một hình cầu nhỏ trong nửa không gian, $P_t(x - y)$ và các đạo hàm của nó tới cấp $2$ không quá $C (1 + |y|)^{-n-1}$. Hàm này thuộc $L^{p'}$ với mỗi $p'$, nên ta có thể lấy đạo hàm dưới dấu tích phân (@thm:mct-parameter-derivative), và $\Delta u = 0$.
 
-*Phần 3.* $P_t = (P_1)_t$, và $P_1$ là hàm trội xuyên tâm của chính nó với tích phân $1$. Dùng @thm:hmx-majorant.
+*Phần 3.* Ta có $P_t = (P_1)_t$, và $P_1$ là hàm trội xuyên tâm của chính nó với tích phân $1$. Dùng @thm:hmx-majorant.
 :::
 
 ## Các giới hạn không tiếp tuyến
@@ -71,7 +71,7 @@ $$ P_t(y - z) \le C_\beta \, P_t(x - z) \qquad (|y - x| < \beta t) . $$ {#eq:hmx
 
 *Phần 1.* Theo @eq:hmx-kernel-shift, $|u(y, t)| \le C_\beta \int P_t(x - z) |f(z)| \, dz$, và theo @thm:hmx-majorant số này không quá $C_\beta Mf(x)$.
 
-*Phần 2.* Cho $x$ là một điểm Lebesgue của $f$, và đặt $h(z) = |f(z) - f(x)|$. Vì $\int P_t = 1$, @eq:hmx-kernel-shift cho với $|y - x| < \beta t$
+*Phần 2.* Cho $x$ là một điểm Lebesgue của $f$, và đặt $h(z) = |f(z) - f(x)|$. Vì $\int P_t = 1$, với $|y - x| < \beta t$ thì @eq:hmx-kernel-shift cho
 $$ |u(y, t) - f(x)| \le \int P_t(y - z) \, h(z) \, dz \le C_\beta \int P_t(x - z) \, h(z) \, dz . $$
 Cho $\varepsilon > 0$. Có $\delta > 0$ sao cho trung bình của $h$ trên $B_r(x)$ không quá $\varepsilon$ với mỗi $r \le \delta$. Tách tích phân cuối tại $|x - z| = \delta$.
 
@@ -81,7 +81,7 @@ Cho $\varepsilon > 0$. Có $\delta > 0$ sao cho trung bình của $h$ trên $B_r
 $$ \int_{|x - z| \ge \delta} P_t(x - z) \, h(z) \, dz \le \lVert P_t^\delta \rVert_{p'} \lVert f \rVert_p + |f(x)| \, \lVert P_t^\delta \rVert_1 . $$
 Ta có $\lVert P_t^\delta \rVert_\infty \le c_n t \delta^{-n-1} \to 0$ khi $t \to 0$, và $\lVert P_t^\delta \rVert_1 = \int_{|y| \ge \delta/t} P_1 \, dy \to 0$. Với $1 < p' < \infty$ ta dùng $\lVert P_t^\delta \rVert_{p'}^{p'} \le \lVert P_t^\delta \rVert_\infty^{p'-1} \lVert P_t^\delta \rVert_1$. Vậy phần ở xa tiến tới $0$ với mỗi $p$.
 
-Do đó giới hạn trên của $|u(y, t) - f(x)|$ trong hình nón không quá $C_\beta \varepsilon$ với mỗi $\varepsilon$, nên nó là $0$. Hầu khắp điểm là điểm Lebesgue theo @thm:ldiff-lebesgue-differentiation.
+Do đó giới hạn trên của $|u(y, t) - f(x)|$ trong hình nón không quá $C_\beta \varepsilon$ với mỗi $\varepsilon$, nên nó là $0$. Hầu hết mọi điểm đều là điểm Lebesgue theo @thm:ldiff-lebesgue-differentiation.
 :::
 
 Phần 2 không cần một lớp trù mật nào, và vì thế nó cũng đúng với $p = \infty$. Với khối $f = 1_{[0, 1]}$ trên đường thẳng, $u(x, t) = \frac1\pi \big( \arctan \frac{x}{t} + \arctan \frac{1 - x}{t} \big)$. Số này là $\frac1\pi$ nhân với góc mà từ điểm $(x, t)$ ta nhìn thấy khoảng đó. @fig:hmx-cone cho thấy các cung mà trên đó góc này không đổi. Tại điểm biên $x = \frac12$, mọi đường đi trong hình nón dẫn tới giá trị $1$. Tại đầu mút $x = 0$ các cung chụm lại với nhau, và giới hạn dọc theo một đường đi phụ thuộc vào hướng của nó.
@@ -92,6 +92,6 @@ Trái: nửa mặt phẳng, với một hình nón $|y - \frac12| < t$ trên đi
 
 ::: check chk:hmx-kernels
 1. Tìm $c_2$, và viết $P_t(x)$ với $n = 2$.
-2. Cho $k(x) = \frac{1}{1 + x^2}$ trên đường thẳng. Chặn $\sup_t |f * k_t|$ bằng $Mf$.
+2. Cho $k(x) = \frac{1}{1 + x^2}$ trên đường thẳng. Chặn $\sup_t |f * k_t|$ bởi $Mf$.
 3. Cho $f = 1_{(0, \infty)}$ trên đường thẳng. Tìm giới hạn của $u(st, t)$ khi $t \to 0$ với $s \in \mathbb{R}$ cố định. Điều này nói gì về @thm:hmx-fatou?
 :::

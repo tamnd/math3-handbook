@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một bảng $a_0, \dots, a_{N-1}$ các số $a_j \ge 0$ biểu diễn hàm bậc thang $f$ có giá trị $a_j$ trên $[j, j + 1)$ và $0$ ngoài $[0, N)$. Ta tính $M_d f$ và tập $\{M_+ f > \alpha\}$ từ các công thức chính xác, trong một thời gian tỉ lệ với $N$.
+Một bảng $a_0, \dots, a_{N-1}$ các số $a_j \ge 0$ biểu diễn hàm bậc thang $f$ có giá trị $a_j$ trên $[j, j + 1)$ và $0$ ngoài $[0, N)$. Ta tính $M_d f$ và tập $\{M_+ f > \alpha\}$ từ các công thức chính xác, trong thời gian tỉ lệ với $N$.
 
 ## Hàm cực đại nhị phân
 
@@ -20,7 +20,7 @@ Cho $N = 2^m$. Các khoảng nhị phân trong $[0, N)$ có độ dài ít nhấ
 5. trả về $t_N, \dots, t_{2N-1}$, các giá trị của $M_d f$ trên các bậc
 :::
 
-Nút $i$ có các con $2i$ và $2i + 1$ và cha $\lfloor i/2 \rfloor$. Sau bước 3, $t_i$ là trung bình trên nút $i$. Sau bước 4 nó là trung bình lớn nhất trên nút này và mọi nút phía trên nó, vì cha đến trước các con. Các khoảng lớn hơn $[0, N)$ không có trung bình lớn hơn, và các khoảng ngắn hơn $1$ có trung bình bằng trung bình của bậc chứa chúng, nên chúng không làm thay đổi gì.
+Nút $i$ có các con $2i$ và $2i + 1$ và cha $\lfloor i/2 \rfloor$. Sau bước 3, $t_i$ là trung bình trên nút $i$. Sau bước 4 nó là trung bình lớn nhất trên nút này và mọi nút phía trên nó, vì cha được xét trước các con. Các khoảng lớn hơn $[0, N)$ không có trung bình lớn hơn, và các khoảng ngắn hơn $1$ có trung bình bằng trung bình của bậc chứa chúng, nên chúng không làm thay đổi gì.
 
 ```go file=examples/N13/maximal/maximal.go region=dyadic
 n := len(a)
@@ -35,11 +35,11 @@ for i := 2; i < 2*n; i++ {
 return t[n:]
 ```
 
-Với bảng $0, 0, 1, 4, 0, 0, 3, 0$ các trung bình trên các cặp là $0, \frac52, 0, \frac32$, trên các nửa là $\frac54$ và $\frac34$, và trên toàn bộ là $1$. Kết quả là $\frac54, \frac54, \frac52, 4, 1, 1, 3, \frac32$. Ở độ cao $2$ tập $\{M_d f > 2\}$ là $[2, 4) \cup [6, 7)$ có độ dài $3$, và $\int f = 8$ trên nó. Chặn yếu nói rằng $2 \cdot 3 \le 8$.
+Với bảng $0, 0, 1, 4, 0, 0, 3, 0$ các trung bình trên các cặp là $0, \frac52, 0, \frac32$, trên các nửa là $\frac54$ và $\frac34$, và trên toàn bộ là $1$. Kết quả là $\frac54, \frac54, \frac52, 4, 1, 1, 3, \frac32$. Ở độ cao $2$ tập $\{M_d f > 2\}$ là $[2, 4) \cup [6, 7)$ có độ dài $3$, và $\int f = 8$ trên nó. Cận yếu nói rằng $2 \cdot 3 \le 8$.
 
 ## Tập nằm trong bóng
 
-Với $\{M_+ f > \alpha\}$ ta dùng hàm $F(x) = \int_0^x f \, dy - \alpha x$ của @lem:hmx-rising-sun. Nó tuyến tính trên mỗi bậc với độ dốc $a_j - \alpha$. Ta đi từ phải sang trái và giữ giá trị lớn nhất $T$ của $F$ trên phần đã đi qua. Một điểm của $[j, j + 1)$ nằm trong bóng nếu một điểm phía sau của bậc này cao hơn, hoặc nếu $F(x) < T$.
+Với $\{M_+ f > \alpha\}$ ta dùng hàm $F(x) = \int_0^x f \, dy - \alpha x$ của @lem:hmx-rising-sun. Nó tuyến tính trên mỗi bậc với độ dốc $a_j - \alpha$. Ta đi từ phải sang trái và giữ giá trị lớn nhất $T$ của $F$ trên phần đã đi qua. Một điểm của $[j, j + 1)$ nằm trong bóng nếu có một điểm ở bên phải nó trong bậc này cao hơn, hoặc nếu $F(x) < T$.
 
 ::: algorithm alg:hmx-rising-sun (Tập $\{M_+ f > \alpha\}$ của một bảng)
 1. đầu vào: các số $a_0, \dots, a_{N-1} \ge 0$ và $\alpha > 0$

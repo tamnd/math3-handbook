@@ -15,7 +15,7 @@ Cho $f(x) = |x|^{-1/2}$ trên $\mathbb{R}$. Tìm $d_f$ và $\lVert f \rVert_{2,\
 :::
 
 ::: exercise exr:hmx-dyadic-block {level=1}
-Cho $f = 1_{[0, 1/8)}$ trên đường thẳng. Tìm $M_d f$, tập $\{M_d f > \frac14\}$ và các hình lập phương dừng ở độ cao $\frac14$. So sánh độ dài của tập này với chặn yếu.
+Cho $f = 1_{[0, 1/8)}$ trên đường thẳng. Tìm $M_d f$, tập $\{M_d f > \frac14\}$ và các hình lập phương dừng ở độ cao $\frac14$. So sánh độ dài của tập này với cận yếu.
 :::
 
 ::: exercise exr:hmx-half-line {level=1}
@@ -23,7 +23,7 @@ Cho $f \in L^1(\mathbb{R})$ bằng $0$ trên $(-\infty, 0)$. Chứng minh rằng
 :::
 
 ::: exercise exr:hmx-holder {level=2}
-Cho $0 < \gamma \le 1$, và cho $f$ là một hàm bị chặn trên $\mathbb{R}^n$ với $|f(x) - f(y)| \le L |x - y|^\gamma$ với mọi $x, y$. Chứng minh rằng $Mf$ thỏa mãn cùng bất đẳng thức với cùng $L$.
+Cho $0 < \gamma \le 1$, và cho $f$ là một hàm bị chặn trên $\mathbb{R}^n$ sao cho $|f(x) - f(y)| \le L |x - y|^\gamma$ với mọi $x, y$. Chứng minh rằng $Mf$ thỏa mãn cùng bất đẳng thức với cùng $L$.
 :::
 
 ::: exercise exr:hmx-kolmogorov {level=2}
@@ -54,12 +54,12 @@ Chứng minh bổ đề mặt trời mọc, @lem:hmx-rising-sun.
 :::
 
 ::: exercise exr:hmx-line-constant {level=3}
-1. Cho $I_1, \dots, I_m$ là các khoảng mở bị chặn. Chứng minh rằng một số trong chúng có cùng hợp, và không điểm nào nằm trong ba khoảng của số này.
-2. Suy ra rằng $\mu\{\widetilde{M}_\mu f > \alpha\} \le \frac2\alpha \lVert f \rVert_{L^1(\mu)}$ với mỗi độ đo Radon $\mu$ trên đường thẳng, ở đó $\widetilde{M}_\mu f(x)$ là cận trên đúng của các trung bình của $|f|$ đối với $\mu$ trên các khoảng mở bị chặn $I \ni x$ với $\mu(I) > 0$.
+1. Cho $I_1, \dots, I_m$ là các khoảng mở bị chặn. Chứng minh rằng một số trong chúng có cùng hợp, và không điểm nào nằm trong ba khoảng trong số đó.
+2. Suy ra rằng $\mu\{\widetilde{M}_\mu f > \alpha\} \le \frac2\alpha \lVert f \rVert_{L^1(\mu)}$ với mỗi độ đo Radon $\mu$ trên đường thẳng. Ở đây $\widetilde{M}_\mu f(x)$ là cận trên đúng của các trung bình của $|f|$ đối với $\mu$ trên các khoảng mở bị chặn $I \ni x$ với $\mu(I) > 0$.
 :::
 
 ::: exercise exr:hmx-plane-measure {level=3}
-Tìm một độ đo hữu hạn $\mu$ trên mặt phẳng mà với nó hàm cực đại không tâm trên các hình tròn không có chặn yếu: không có hằng số $C$ nào với $\mu\{\widetilde{M}_\mu f > \alpha\} \le \frac{C}{\alpha} \lVert f \rVert_{L^1(\mu)}$ với mọi $f$ và $\alpha$. Sau đó tìm một hàm $f \in L^1(\mu)$ với $\sup_\alpha \alpha \, \mu\{\widetilde{M}_\mu f > \alpha\} = \infty$.
+Tìm một độ đo hữu hạn $\mu$ trên mặt phẳng mà với nó hàm cực đại không tâm trên các hình tròn không có cận yếu. Nói cách khác, không có hằng số $C$ nào sao cho $\mu\{\widetilde{M}_\mu f > \alpha\} \le \frac{C}{\alpha} \lVert f \rVert_{L^1(\mu)}$ với mọi $f$ và $\alpha$. Sau đó tìm một hàm $f \in L^1(\mu)$ với $\sup_\alpha \alpha \, \mu\{\widetilde{M}_\mu f > \alpha\} = \infty$.
 :::
 
 ::: exercise exr:hmx-llogl-converse {level=3}
@@ -72,11 +72,11 @@ Cho $C$ là hằng số tốt nhất trong $|\{Mf > \alpha\}| \le \frac{C}{\alph
 :::
 
 ::: exercise exr:hmx-dimension {level=4 source=stein1982}
-Cho $1 < p \le \infty$. Chứng minh rằng có một hằng số $C$ phụ thuộc vào $p$ mà không phụ thuộc vào $n$, với $\lVert Mf \rVert_p \le C \lVert f \rVert_p$ với mỗi $n$ và mỗi $f \in L^p(\mathbb{R}^n)$. Dùng định lý của Stein về hàm cực đại cầu mà không chứng minh: với $m \ge 3$ và $p > \frac{m}{m-1}$, cận trên đúng theo $s > 0$ của các trung bình của $|f|$ trên các mặt cầu $\{y : |y - x| = s\}$ xác định một toán tử bị chặn trên $L^p(\mathbb{R}^m)$.
+Cho $1 < p \le \infty$. Chứng minh rằng có một hằng số $C$ phụ thuộc vào $p$ mà không phụ thuộc vào $n$, sao cho $\lVert Mf \rVert_p \le C \lVert f \rVert_p$ với mỗi $n$ và mỗi $f \in L^p(\mathbb{R}^n)$. Dùng định lý của Stein về hàm cực đại cầu mà không chứng minh. Định lý này nói rằng, với $m \ge 3$ và $p > \frac{m}{m-1}$, cận trên đúng theo $s > 0$ của các trung bình của $|f|$ trên các mặt cầu $\{y : |y - x| = s\}$ xác định một toán tử bị chặn trên $L^p(\mathbb{R}^m)$.
 :::
 
 ::: exercise exr:hmx-compute {level=2 compute=true}
-Với một hàm bậc thang $f$ trên đường thẳng cho $c(f) = \sup_\alpha \alpha \, |\{Mf > \alpha\}| / \lVert f \rVert_1$, và cho $\tilde{c}(f)$ là số tương tự với $\widetilde{M}f$. Chứng minh rằng $c(f) \ge 1$ và $\tilde{c}(f) = 2$ với mỗi $f \ne 0$ có giá bị chặn. Tính $c(f)$ cho các bảng ngẫu nhiên, và cho các bảng có giá trị $1$ trong $m$ ô cách nhau một khoảng cách $100$, $m = 2, 5, 10, 20, 40$. Bạn đến gần hằng số của @exr:hmx-melas tới mức nào?
+Với một hàm bậc thang $f$ trên đường thẳng cho $c(f) = \sup_\alpha \alpha \, |\{Mf > \alpha\}| / \lVert f \rVert_1$, và cho $\tilde{c}(f)$ là số tương tự với $\widetilde{M}f$. Chứng minh rằng $c(f) \ge 1$ và $\tilde{c}(f) = 2$ với mỗi $f \ne 0$ có giá bị chặn. Tính $c(f)$ cho các bảng ngẫu nhiên, và cho các bảng có giá trị $1$ trong $m$ ô cách nhau $100$, $m = 2, 5, 10, 20, 40$. Bạn đến gần hằng số của @exr:hmx-melas tới mức nào?
 :::
 
 ::: exercise exr:hmx-lean {level=2 lean=true}
@@ -86,6 +86,6 @@ Phát biểu và chứng minh trong Lean rằng hai khoảng nhị phân $[k 2^{
 ## Cùng trao đổi
 
 - Giải thích cho một người bạn vì sao trung bình lớn nhất của một khối chỉ giảm như $\frac1x$, và vì sao điều này làm cho tích phân của $Mf$ vô hạn.
-- Thảo luận trong nhóm: những chứng minh nào của chương này dùng việc một hình lập phương có $2^n$ con có độ đo bằng nhau, và những chứng minh nào dùng được cho mọi độ đo?
+- Thảo luận trong nhóm: những chứng minh nào của chương này dùng việc một hình lập phương có $2^n$ con với độ đo bằng nhau? Những chứng minh nào dùng được cho mọi độ đo?
 - Dạy bổ đề mặt trời mọc bằng một hình vẽ. Để những người khác tìm các bóng, rồi đo chúng.
 - Dự án: viết một chương trình tính hàm cực đại mạnh của một bảng có $64$ nhân $64$ ô, theo @eq:hmx-iterate và theo định nghĩa. Thương của hai kết quả lớn đến đâu?

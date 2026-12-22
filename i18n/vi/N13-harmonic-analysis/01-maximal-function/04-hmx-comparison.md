@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ta đã có chặn yếu tốt nhất cho $M_d$. Để chuyển nó sang các trung bình có tâm $x$, ta so sánh các tập, vì ta không so sánh được các hàm tại từng điểm. Với một hình lập phương $Q$, cho $2Q$ là hình lập phương có cùng tâm và cạnh gấp đôi. Cho $M_c f(x)$ là cận trên đúng của các trung bình của $|f|$ trên các hình lập phương có tâm $x$ và các cạnh song song với các trục. Tập $\{M_c f > \alpha\}$ là mở, như với các hình cầu.
+Ta đã có cận yếu tốt nhất cho $M_d$. Để chuyển nó sang các trung bình có tâm, ta so sánh các tập, vì ta không so sánh được các hàm tại từng điểm. Với một hình lập phương $Q$, cho $2Q$ là hình lập phương có cùng tâm và cạnh gấp đôi. Cho $M_c f(x)$ là cận trên đúng của các trung bình của $|f|$ trên các hình lập phương có tâm $x$ và các cạnh song song với các trục. Tập $\{M_c f > \alpha\}$ là mở, như với các hình cầu.
 
 ::: proposition prop:hmx-compare (Các hình lập phương có tâm và các hình lập phương nhị phân)
-Cho $1 \le p < \infty$, $f \in L^p(\mathbb{R}^n)$ và $\alpha > 0$. Cho $Q_1, Q_2, \dots$ là các hình lập phương nhị phân cực đại mà trên đó trung bình của $|f|$ lớn hơn $\alpha$. Khi đó
+Cho $1 \le p < \infty$, $f \in L^p(\mathbb{R}^n)$ và $\alpha > 0$. Cho $Q_1, Q_2, \dots$ là các hình lập phương nhị phân tối đại mà trên đó trung bình của $|f|$ lớn hơn $\alpha$. Khi đó
 $$ \{M_c f > 4^n \alpha\} \subseteq \bigcup_j 2Q_j , \qquad |\{M_c f > 4^n \alpha\}| \le 2^n |\{M_d f > \alpha\}| . $$ {#eq:hmx-compare}
 :::
 
@@ -18,16 +18,16 @@ Theo bất đẳng thức Hölder, trung bình của $|f|$ trên một hình l�
 
 Cho $x \notin \bigcup_j 2Q_j$, và cho $Q$ là một hình lập phương có tâm $x$ và cạnh $\ell$. Chọn số nguyên $k$ với $2^{k-1} \le \ell < 2^k$. Theo mỗi tọa độ $Q$ có độ dài nhỏ hơn $2^k$, nên nó gặp nhiều nhất hai khoảng nhị phân độ dài $2^k$. Do đó $Q$ gặp nhiều nhất $2^n$ hình lập phương nhị phân $R$ có cạnh $2^k$.
 
-Không hình nào trong các $R$ này nằm trong một hình lập phương $Q_j$. Giả sử $R \subseteq Q_j$. Khi đó cạnh của $Q_j$ ít nhất là $2^k > \ell$. Hình lập phương $Q$ gặp $Q_j$, nên mỗi tọa độ của $x$ cách hình chiếu của $Q_j$ lên trục đó một khoảng cách không quá $\frac{\ell}{2}$. Vì $\frac\ell2 < \frac12 \ell(Q_j)$, điểm $x$ nằm trong $2Q_j$, trái với cách chọn $x$.
+Không hình nào trong các $R$ này nằm trong một hình lập phương $Q_j$. Giả sử $R \subseteq Q_j$. Khi đó cạnh của $Q_j$ ít nhất là $2^k > \ell$. Hình lập phương $Q$ gặp $Q_j$, nên mỗi tọa độ của $x$ cách hình chiếu của $Q_j$ lên trục đó không quá $\frac{\ell}{2}$. Vì $\frac\ell2 < \frac12 \ell(Q_j)$, điểm $x$ nằm trong $2Q_j$, trái với cách chọn $x$.
 
-Vậy không $R$ nào có trung bình lớn hơn $\alpha$, vì nếu có thì $R$ nằm trong một hình lập phương cực đại. Ta kết luận
+Vậy không $R$ nào có trung bình lớn hơn $\alpha$, vì nếu có thì $R$ nằm trong một hình lập phương tối đại. Ta kết luận
 $$ \frac{1}{|Q|} \int_Q |f| \, dy \le \frac{1}{\ell^n} \sum_R \int_R |f| \, dy \le \frac{2^n \cdot 2^{kn} \alpha}{\ell^n} \le 4^n \alpha , $$
 vì $2^k \le 2\ell$. Do đó $M_c f(x) \le 4^n \alpha$. Đây là khẳng định thứ nhất của @eq:hmx-compare. Khẳng định thứ hai suy ra từ đó, vì độ đo của hợp không quá $\sum_j 2^n |Q_j| = 2^n |\{M_d f > \alpha\}|$.
 :::
 
 Một hình cầu $B_r(x)$ nằm trong hình lập phương có tâm $x$ và cạnh $2r$, và hình lập phương này nằm trong hình cầu đóng bán kính $r \sqrt n$. Vậy với mọi $x$
 $$ Mf(x) \le \frac{2^n}{\omega_n} M_c f(x) , \qquad M_c f(x) \le \frac{\omega_n n^{n/2}}{2^n} Mf(x) . $$ {#eq:hmx-balls-cubes}
-Cùng với @thm:hmx-dyadic, điều này chứng minh lại các chặn cho $Mf$. Các hằng số lớn hơn trong N6, nhưng @eq:hmx-compare chỉ ra những hình lập phương làm công việc này, và Mục 1.6 dùng điều đó cho các hàm trọng.
+Cùng với @thm:hmx-dyadic, điều này chứng minh lại các cận cho $Mf$. Các hằng số lớn hơn trong N6, nhưng @eq:hmx-compare chỉ ra những hình lập phương làm công việc này, và Mục 1.6 dùng điều đó cho các hàm trọng.
 
 ## Các lưới dịch chuyển
 
@@ -50,11 +50,11 @@ Với $\tau \in \{0, \frac13\}^n$, cho $\mathcal{D}^\tau_k$ là tập các hình
 Các đầu mút của các lưới với phép dịch $0$ (trên) và $\frac13$ (dưới), cho bốn thế hệ. Khoảng $I = [-0.1, 0.1]$ chứa điểm $0$, là một đầu mút của mỗi thế hệ của lưới thứ nhất. Trong lưới thứ hai $I$ nằm trong $[-\frac16, \frac13)$, và độ dài $\frac12$ của khoảng này nhỏ hơn $6 \cdot 0.2$.
 :::
 
-Theo phần 1, @thm:hmx-dyadic đúng với mỗi lưới $\mathcal{D}^\tau$, với hàm cực đại $M^\tau$ của nó và cùng chứng minh. Theo phần 2, một trung bình trên một hình lập phương $Q$ chứa $x$ không quá $6^n$ lần trung bình trên một hình lập phương $Q' \ni x$ của một trong các lưới. Vậy $6^n \max_\tau M^\tau f(x)$ là một chặn cho các trung bình của $|f|$ trên mọi hình lập phương chứa $x$, và $2^n$ hàm cực đại nhị phân kiểm soát mọi hình lập phương tại mỗi điểm. @exr:hmx-two-shifts cho thấy một lưới là không đủ.
+Theo phần 1, @thm:hmx-dyadic đúng với mỗi lưới $\mathcal{D}^\tau$, với hàm cực đại $M^\tau$ của nó và cùng chứng minh. Theo phần 2, một trung bình trên một hình lập phương $Q$ chứa $x$ không quá $6^n$ lần trung bình trên một hình lập phương $Q' \ni x$ của một trong các lưới. Vậy $6^n \max_\tau M^\tau f(x)$ là một cận cho các trung bình của $|f|$ trên mọi hình lập phương chứa $x$, và $2^n$ hàm cực đại nhị phân kiểm soát mọi hình lập phương tại mỗi điểm. @exr:hmx-two-shifts cho thấy một lưới là không đủ.
 
 ## Một phía của một điểm
 
-Trên đường thẳng ta cũng có thể chỉ nhìn sang phải. Cho $M_+ f(x)$ là cận trên đúng của các trung bình của $|f|$ trên các khoảng $(x, x + h)$ với $h > 0$, và cho $M_- f$ được định nghĩa tương tự với các khoảng $(x - h, x)$. F. Riesz phát hiện rằng chặn yếu cho $M_+$ là một đẳng thức. Cho $F(x) = \int_0^x |f| \, dy - \alpha x$. Trung bình trên $(x, x + h)$ lớn hơn $\alpha$ đúng khi $F(x + h) > F(x)$. Hãy hình dung đồ thị của $F$ như một dãy núi, với mặt trời ở tận bên phải. Một điểm $x$ nằm trong bóng nếu một điểm phía sau cao hơn. Vậy $\{M_+ f > \alpha\}$ là tập nằm trong bóng.
+Trên đường thẳng ta cũng có thể chỉ nhìn sang phải. Cho $M_+ f(x)$ là cận trên đúng của các trung bình của $|f|$ trên các khoảng $(x, x + h)$ với $h > 0$, và cho $M_- f$ được định nghĩa tương tự với các khoảng $(x - h, x)$. F. Riesz phát hiện rằng cận yếu cho $M_+$ là một đẳng thức. Cho $F(x) = \int_0^x |f| \, dy - \alpha x$. Trung bình trên $(x, x + h)$ lớn hơn $\alpha$ khi và chỉ khi $F(x + h) > F(x)$. Hãy hình dung đồ thị của $F$ như một dãy núi, với mặt trời ở tận bên phải. Một điểm $x$ nằm trong bóng nếu có một điểm ở bên phải nó cao hơn. Vậy $\{M_+ f > \alpha\}$ là tập nằm trong bóng.
 
 ::: lemma lem:hmx-rising-sun (Bổ đề mặt trời mọc)
 Cho $f \in L^1(\mathbb{R})$ và $\alpha > 0$. Tập $E = \{M_+ f > \alpha\}$ là mở, và nó là một hợp đếm được các khoảng mở bị chặn rời nhau $(a_j, b_j)$ với

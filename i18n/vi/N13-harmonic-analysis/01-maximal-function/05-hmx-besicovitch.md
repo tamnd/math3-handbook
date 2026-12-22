@@ -14,9 +14,9 @@ $$ M_\mu f(x) = \sup_{r} \frac{1}{\mu(B_r(x))} \int_{B_r(x)} |f| \, d\mu , $$ {#
 
 Điều kiện về các tâm là cần thiết. Cho $\mu$ là độ đo trên mặt phẳng với khối lượng $1$ tại $0$ và tại mỗi điểm trong $N$ điểm cách đều $x_1, \dots, x_N$ của đường tròn đơn vị. Cho $f = 1_{\{0\}}$, nên $\lVert f \rVert_{L^1(\mu)} = 1$.
 
-*Các hình tròn không tâm.* Hình tròn đóng có đường kính nối $0$ với $x_j$ không chứa khối lượng nào khác. Một hình tròn mở lớn hơn một chút với cùng tâm chứa $0$ và $x_j$ và vẫn không chứa khối lượng nào khác. Trung bình của $f$ trên nó là $\frac12$. Vậy hàm cực đại không tâm ít nhất là $\frac12$ tại cả $N + 1$ điểm, và một chặn yếu với hằng số $C$ cho $N + 1 \le \frac{C}{\alpha}$ với mỗi $\alpha < \frac12$. Do đó $C \ge \frac{N + 1}{2}$, và không hằng số nào dùng được cho mọi $N$.
+*Các hình tròn không tâm.* Hình tròn đóng có đường kính nối $0$ với $x_j$ không chứa khối lượng nào khác. Một hình tròn mở lớn hơn một chút với cùng tâm chứa $0$ và $x_j$ và vẫn không chứa khối lượng nào khác. Trung bình của $f$ trên nó là $\frac12$. Vậy hàm cực đại không tâm ít nhất là $\frac12$ tại cả $N + 1$ điểm, và một cận yếu với hằng số $C$ cho $N + 1 \le \frac{C}{\alpha}$ với mỗi $\alpha < \frac12$. Do đó $C \ge \frac{N + 1}{2}$, và không hằng số nào dùng được cho mọi $N$.
 
-*Các hình tròn có tâm.* Một hình tròn có tâm $x_j$ và chứa $0$ có bán kính lớn hơn $1$. Vậy nó chứa mỗi $x_i$ lệch khỏi $x_j$ một góc không quá $60°$, và đó là $1 + 2q$ điểm với $q = \lfloor N/6 \rfloor$. Cùng với khối lượng tại $0$ ta được $M_\mu f(x_j) = \frac{1}{2 + 2q}$. Vì $N + 1 \le 6q + 6$, ta có $\alpha \, \mu\{M_\mu f > \alpha\} \le \frac{N + 1}{2 + 2q} \le 3$ với $\alpha < M_\mu f(x_j)$. Với $\alpha$ lớn hơn, nhiều nhất chỉ có điểm $0$ thuộc tập này, và tích nhỏ hơn $1$. Chặn này không phụ thuộc vào $N$.
+*Các hình tròn có tâm.* Một hình tròn có tâm $x_j$ và chứa $0$ có bán kính lớn hơn $1$. Vậy nó chứa mỗi $x_i$ lệch khỏi $x_j$ một góc không quá $60°$, và đó là $1 + 2q$ điểm với $q = \lfloor N/6 \rfloor$. Cùng với khối lượng tại $0$ ta được $M_\mu f(x_j) = \frac{1}{2 + 2q}$. Vì $N + 1 \le 6q + 6$, ta có $\alpha \, \mu\{M_\mu f > \alpha\} \le \frac{N + 1}{2 + 2q} \le 3$ với $\alpha < M_\mu f(x_j)$. Với $\alpha$ lớn hơn, nhiều nhất chỉ có điểm $0$ thuộc tập này, và tích nhỏ hơn $1$. Cận này không phụ thuộc vào $N$.
 
 ## Định lý phủ
 
@@ -47,15 +47,15 @@ $$ \cos\theta = \frac{a^2 + b^2 - |x_i - x_j|^2}{2ab} < \frac{a^2 + b^2 - (a - 1
 Số $50^n$ còn xa số tốt nhất, nhưng nó chỉ phụ thuộc vào $n$. Với các hình tròn đóng mà không hình nào chứa tâm của hình khác, một điểm $p$ nằm trong nhiều nhất năm hình. Thật vậy, khoảng cách giữa hai tâm lớn hơn cả hai bán kính, và vì thế lớn hơn các khoảng cách từ hai tâm đến $p$. Do đó góc tại $p$ giữa hai tâm là góc lớn nhất trong tam giác của nó, và nó lớn hơn $60°$. @fig:hmx-besicovitch cho thấy năm hình.
 
 ::: figure fig:hmx-besicovitch {fig=n13-hmx-besicovitch width=0.95}
-Trái: năm hình tròn có bán kính từ $1$ đến $1.3$ quanh một điểm chung $p$. Không hình nào chứa tâm của hình khác, và góc nhỏ nhất tại $p$ giữa hai tâm là $70°$. Phải: các hình tròn cho một tập $40$ điểm, được chọn như trong chứng minh. $13$ hình tròn này phủ tập đó, không điểm nào của mặt phẳng nằm trong hơn $3$ hình, và $3$ màu là đủ.
+Trái: năm hình tròn có bán kính từ $1$ đến $1.3$ quanh một điểm chung $p$. Không hình nào chứa tâm của hình khác, và góc nhỏ nhất tại $p$ giữa hai tâm là $70°$. Phải: các hình tròn cho một tập $40$ điểm, được chọn như trong chứng minh. Cả $13$ hình tròn này phủ tập đó, không điểm nào của mặt phẳng nằm trong hơn $3$ hình, và $3$ màu là đủ.
 :::
 
-## Chặn yếu
+## Cận yếu
 
 ::: theorem thm:hmx-radon (Định lý cực đại cho một độ đo Radon)
 Cho $\mu$ là một độ đo Radon trên $\mathbb{R}^n$, và cho $N_n$ là số trong @thm:hmx-besicovitch.
 
-1. $M_\mu f$ là một hàm Borel với mỗi $f \in L^1_{\mathrm{loc}}(\mu)$.
+1. Hàm $M_\mu f$ là một hàm Borel với mỗi $f \in L^1_{\mathrm{loc}}(\mu)$.
 2. Với $f \in L^1(\mu)$ và $\alpha > 0$, $\mu\{M_\mu f > \alpha\} \le \frac{N_n}{\alpha} \lVert f \rVert_{L^1(\mu)}$.
 3. Với $1 < p < \infty$ và $f \in L^p(\mu)$, $\lVert M_\mu f \rVert_{L^p(\mu)} \le 2 (N_n p')^{1/p} \lVert f \rVert_{L^p(\mu)}$, và $M_\mu f \le \lVert f \rVert_{L^\infty(\mu)}$ với $p = \infty$.
 :::
@@ -71,9 +71,9 @@ Bây giờ cho $\rho \to \infty$.
 
 *Phần 3.* Trường hợp $p = \infty$ là rõ, nên cho $p < \infty$. Như trong N6, ta cắt $f$ ở độ cao $\frac\alpha2$. Cho $f_1 = f$ ở chỗ $|f| > \frac\alpha2$, và $f_1 = 0$ ở chỗ khác. Khi đó $f_1 \in L^1(\mu)$, vì $|f_1| \le (\frac2\alpha)^{p-1} |f|^p$. Mỗi trung bình của $|f|$ không quá $\frac\alpha2$ cộng với trung bình của $|f_1|$, nên
 $$ \mu\{M_\mu f > \alpha\} \le \mu\Big\{ M_\mu f_1 > \frac\alpha2 \Big\} \le \frac{2N_n}{\alpha} \int_{\{|f| > \alpha/2\}} |f| \, d\mu . $$ {#eq:hmx-cut-bound}
-Đặt điều này vào @eq:hmx-layer-cake và dùng định lý Tonelli:
+Thay điều này vào @eq:hmx-layer-cake và dùng định lý Tonelli:
 $$ \int (M_\mu f)^p \, d\mu \le 2N_n p \int |f| \int_0^{2|f|} \alpha^{p-2} \, d\alpha \, d\mu = 2^p N_n p' \int |f|^p \, d\mu . $$
-Căn bậc $p$ là khẳng định.
+Lấy căn bậc $p$, ta được khẳng định.
 :::
 
 ## Đạo hàm của các độ đo
@@ -88,13 +88,13 @@ $$ \lim_{r \to 0} \frac{\nu(B_r(x))}{\mu(B_r(x))} = f(x) . $$ {#eq:hmx-measure-d
 :::
 
 ::: proof
-Các điểm $x$ với $\mu(B_r(x)) = 0$ với một $r > 0$ nào đó nằm trong một hình cầu có tâm hữu tỉ, bán kính hữu tỉ và độ đo $0$. Có đếm được các hình cầu như vậy. Vậy với hầu khắp $x$ mọi thương đều được định nghĩa.
+Các điểm $x$ mà $\mu(B_r(x)) = 0$ với một $r > 0$ nào đó nằm trong một hình cầu có tâm hữu tỉ, bán kính hữu tỉ và độ đo $0$. Có đếm được các hình cầu như vậy. Vậy với hầu khắp $x$ mọi thương đều được định nghĩa.
 
 *Phần 1.* Khẳng định với $x \in B_\rho(0)$ chỉ phụ thuộc vào $f$ trong $B_{\rho+1}(0)$, nên ta có thể giả sử $f \in L^1(\mu)$. Cho $\Lambda f(x)$ là giới hạn trên của các trung bình trong @eq:hmx-measure-lebesgue khi $r \to 0$. Với $g \in C_c(\mathbb{R}^n)$ ta có $\Lambda g = 0$ theo tính liên tục. Do đó $\Lambda f \le \Lambda(f - g) \le M_\mu(f - g) + |f - g|$. Tập $\{\Lambda f > 2\alpha\}$ nằm trong hợp của các tập $\{M_\mu(f - g) > \alpha\}$ và $\{|f - g| > \alpha\}$. Theo @thm:hmx-radon và bất đẳng thức Markov, hợp này có độ đo không quá $\frac{N_n + 1}{\alpha} \lVert f - g \rVert_1$. Các $g$ như vậy trù mật trong $L^1(\mu)$ (@thm:rmk-cc-dense), nên $\{\Lambda f > 2\alpha\}$ nằm trong một tập có độ đo $0$ với mỗi $\alpha$. Lấy $\alpha = 1, \frac12, \frac13, \dots$.
 
 *Phần 2.* Hàm $f$ thuộc $L^1_{\mathrm{loc}}(\mu)$, vì $\nu$ hữu hạn trên các tập bị chặn. Theo phần 1, chỉ cần chứng minh $\nu_s(B_r(x)) / \mu(B_r(x)) \to 0$ với $\mu$-hầu khắp $x$. Cho $Z$ là một tập Borel với $\mu(Z) = 0$ và $\nu_s(\mathbb{R}^n \setminus Z) = 0$. Cố định $\alpha, \rho > 0$, và cho $D$ là tập các $x \in B_\rho(0) \setminus Z$ mà mọi hình cầu quanh $x$ có độ đo dương và giới hạn trên của thương lớn hơn $\alpha$.
 
-Cho $\varepsilon > 0$. Độ đo $\nu_s$ hữu hạn trên các tập compact, nên nó là một độ đo Radon (@thm:rmk-regular). Vì $\nu_s(B_\rho(0) \setminus Z) = 0$, có một tập mở $U \supseteq B_\rho(0) \setminus Z$ với $\nu_s(U) < \varepsilon$. Với mỗi $x \in D$ có một hình cầu $B_r(x) \subseteq U$ với $\nu_s(B_r(x)) > \alpha \, \mu(B_r(x))$. Như trong chứng minh của @thm:hmx-radon, khi đó có một hình cầu đóng trong $U$ có tâm $x$ và cùng tính chất. @thm:hmx-besicovitch phủ $D$ bằng $N_n$ họ hình cầu rời nhau loại này. Vậy $D$ nằm trong một tập Borel có $\mu$-độ đo không quá $\frac{N_n}{\alpha} \nu_s(U) < \frac{N_n \varepsilon}{\alpha}$. Điều này đúng với mỗi $\varepsilon$, nên $D$ là một tập con của một tập có độ đo $0$. Cuối cùng lấy đếm được các $\alpha \to 0$ và $\rho \to \infty$.
+Cho $\varepsilon > 0$. Độ đo $\nu_s$ hữu hạn trên các tập compact, nên nó là một độ đo Radon (@thm:rmk-regular). Vì $\nu_s(B_\rho(0) \setminus Z) = 0$, có một tập mở $U \supseteq B_\rho(0) \setminus Z$ với $\nu_s(U) < \varepsilon$. Với mỗi $x \in D$ có một hình cầu $B_r(x) \subseteq U$ với $\nu_s(B_r(x)) > \alpha \, \mu(B_r(x))$. Như trong chứng minh của @thm:hmx-radon, khi đó có một hình cầu đóng trong $U$ có tâm $x$ và cùng tính chất. @thm:hmx-besicovitch phủ $D$ bằng $N_n$ họ hình cầu rời nhau loại này. Vậy $D$ nằm trong một tập Borel có $\mu$-độ đo không quá $\frac{N_n}{\alpha} \nu_s(U) < \frac{N_n \varepsilon}{\alpha}$. Điều này đúng với mỗi $\varepsilon$, nên $D$ là một tập con của một tập có độ đo không. Cuối cùng lấy đếm được các $\alpha \to 0$ và $\rho \to \infty$.
 :::
 
 ::: check chk:hmx-besicovitch
