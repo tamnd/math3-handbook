@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/P4-stochastic-processes/00-front/01-p4-how-to-use.md
-source_hash: "04ea6bed"
+source_hash: "6ea6becb"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Từ P3, bạn cần các phần mà lộ trình đọc hướng tới P4 của 
 
 Từ P1 Xác suất, bạn cần Chương 12 về xích Markov với một tập trạng thái hữu hạn hoặc đếm được: tính hồi quy, phân phối dừng, biến phân toàn phần và phép ghép cặp. Bạn cũng cần các quá trình phân nhánh và xác suất tuyệt chủng của chúng trong P1, Chương 9, và xích Metropolis trong P1, Chương 13. Từ N6 Độ đo, bạn cần định lý mở rộng Carathéodory, và từ N3 Giải tích thực, bạn cần định lý Arzelà-Ascoli. Từ G1 Tôpô, bạn cần các không gian Ba Lan, và từ A1 Đại số tuyến tính, bạn cần định lý phổ cho ma trận đối xứng. Từ D1 Toán rời rạc, bạn cần nguyên lý phản xạ cho đường đi trên lưới, nguyên lý bao hàm và loại trừ, và đồ thị siêu lập phương. Từ N2 Giải tích nhiều biến, bạn cần các hàm điều hòa.
 
-Bao đóng các kiến thức cần có của cuốn sách này gồm A1, D1, F1, F3, G1, N1, N2, N3, N6, P1, P3 và các cuốn sách phổ thông trừ S22. Các cuốn P2 Thống kê, D2 Tổ hợp, C5 Phân tích dữ liệu, N4 Phương trình vi phân thường, N5 Giải tích phức và N10 Hệ động lực không nằm trong bao đóng. Nhiều bạn đọc đã gặp chúng, và tám mục là các liên kết đến chúng. Mục 2.8 liên kết đến N10, Mục 3.8 đến N4, Mục 4.8 đến C5 và Mục 5.8 đến P2. Mục 8.8 liên kết đến D2, Mục 9.8 đến C5, Mục 12.8 đến N5 và Mục 13.8 đến P2. Bạn có thể bỏ qua các mục liên kết này, và không mục nào về sau cần đến chúng. Hãy làm bài kiểm tra @sec:p4-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án ghi tên mục của P3 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bao đóng các kiến thức cần có của cuốn sách này gồm A1, D1, F1, F3, G1, N1, N2, N3, N6, P1, P3 và các cuốn sách phổ thông trừ S22. Các cuốn P2 Thống kê, D2 Tổ hợp, C5 Phân tích dữ liệu, N4 Phương trình vi phân thường, N5 Giải tích phức và N10 Hệ động lực không nằm trong bao đóng. Nhiều bạn đọc đã gặp chúng, và tám mục là các liên kết đến chúng. Mục 2.8 liên kết đến N10, Mục 3.8 đến N4, Mục 4.8 đến C5 và Mục 5.8 đến P2. Mục 8.8 liên kết đến D2 và N4, Mục 9.8 đến C5, Mục 12.8 đến N5 và Mục 13.8 đến P2. Bạn có thể bỏ qua các mục liên kết này, và không mục nào về sau cần đến chúng. Hãy làm bài kiểm tra @sec:p4-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án ghi tên mục của P3 dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 
@@ -58,7 +58,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Mười tám bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo kinh điển. Một bài tập có tên “Tính toán” yêu cầu bạn đổi một tham số của chương trình và dự đoán kết quả trước khi chạy. Một bài tập khác có tên “Lean” yêu cầu một chứng minh trong Lean. Mỗi bài tập có lời giải hoặc gợi ý.
 
-Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý de Finetti trong Chương 1 và định lý của Bayer và Diaconis về phép xáo bài kiểu riffle trong Chương 4 nằm trong số đó. Công thức Lévy-Khintchine trong Chương 5, định lý Blackwell cho các phân phối không có dạng lưới trong Chương 7 và định lý Yaglom trong Chương 8 cũng vậy. Văn bản đánh dấu từng định lý đó, nói nơi tìm chứng minh của nó, và kiểm tra nó trên một ví dụ hoặc một mô phỏng.
+Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý de Finetti trong Chương 1 và định lý của Bayer và Diaconis về phép xáo bài kiểu riffle trong Chương 4 nằm trong số đó. Công thức Lévy-Khintchine trong Chương 5, định lý Blackwell cho các phân phối không có dạng lưới trong Chương 7 và giới hạn của quy mô một đợt bùng phát lớn trong Chương 8 cũng vậy. Văn bản đánh dấu từng định lý đó, nói nơi tìm chứng minh của nó, và kiểm tra nó trên một ví dụ hoặc một mô phỏng.
 
 Thư viện Mathlib của Lean có định lý mở rộng Kolmogorov, định lý Ionescu-Tulcea, và các hạch bất biến, khả nghịch và tối giản. Nó có bộ lọc, thời điểm dừng và martingale trong thời gian rời rạc, biến phân toàn phần, định lý Prokhorov theo cả hai chiều, và các quá trình Gauss. Nó cũng có chuyển động Brown như một tính chất của một quá trình. Nó không có định lý ergodic cho xích, không có thời gian trộn, không có quá trình điểm, không có lý thuyết đổi mới và không có quá trình phân nhánh. Nó cũng không có định lý tồn tại cho chuyển động Brown và không có định lý Donsker, nên các kết quả này chưa có chứng minh trong Lean.
 

@@ -388,6 +388,8 @@ symbols:
         scope: S10
       - meaning: a probability with a density Z with respect to \mathbb{P}
         scope: P3/02-expectation-integral
+      - scope: P4/08-branching-processes
+        meaning: the law of the branching tree with a spine
   - latex: '\dim .'
     meaning: the dimension of a vector space, the number of vectors in a basis
     concept: dimension
@@ -2726,6 +2728,8 @@ symbols:
     local:
       - meaning: the size of a branching process
         scope: P3/11-martingale-convergence
+      - scope: P4/08-branching-processes
+        meaning: the size of generation n of a branching process
   # P1 Probability, Chapter 12
   - latex: 'P(.)'
     meaning: the transition probability P(i, j) of a Markov chain, the probability of a step from state i to state j
@@ -3427,6 +3431,8 @@ symbols:
         meaning: 'the holding times'
       - scope: P4/07-renewal-theory
         meaning: the renewal times
+      - scope: P4/08-branching-processes
+        meaning: the number of children of the first n individuals, a sum of i.i.d. variables
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -4121,6 +4127,8 @@ symbols:
         meaning: the power sum x_1^k + ... + x_n^k
       - scope: N7/04-hahn-banach
         meaning: the Minkowski functional of a set C, p_C(x) = inf of the t > 0 with x in tC
+      - scope: P4/08-branching-processes
+        meaning: the probability that an individual has k children
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -4606,6 +4614,8 @@ symbols:
         meaning: the eccentric anomaly of an elliptic orbit; in Binet's equation, 1/r as a function of the angle
       - scope: N9/02-transport-characteristics
         meaning: the unknown function of a partial differential equation
+      - scope: P4/08-branching-processes
+        meaning: an eigenvector of the mean matrix, the values of one individual of each type
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -4692,6 +4702,8 @@ symbols:
         meaning: the defining set of a cyclic code
       - scope: N9/02-transport-characteristics
         meaning: the breaking time of a C^1 solution of u_t + a(u) u_x = 0
+      - scope: P4/08-branching-processes
+        meaning: the final size of an epidemic
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -4765,6 +4777,8 @@ symbols:
         meaning: the Walsh-Hadamard matrix of order 2^n with the entries (-1)^{a.x}, as W_n
       - scope: G6/06-riemann-roch
         meaning: the Wronskian of a basis of the holomorphic differentials in a chart z, as W_z
+      - scope: P4/08-branching-processes
+        meaning: the ratio Z_n/m^n of the size of generation n to its mean, a martingale
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -5389,6 +5403,8 @@ symbols:
         meaning: the weight space of alpha in the adjoint module, the root space when alpha is a root
       - scope: C8/08-canonical-transformations
         meaning: 'the drift of a splitting method, the flow of the kinetic energy, as L_a'
+      - scope: P4/08-branching-processes
+        meaning: the number of open individuals on the list after j steps
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -6750,6 +6766,8 @@ symbols:
         meaning: a constant value of the angular momentum p_theta
       - scope: P4/05-poisson-processes
         meaning: the space of the marks, and M_t a Poisson process of rate 1
+      - scope: P4/08-branching-processes
+        meaning: the mean matrix of a branching process with several types
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -7798,6 +7816,8 @@ symbols:
         meaning: the number of positive roots of a root system
       - scope: A9/09-dynkin-classification
         meaning: the number of positive roots of a root system
+      - scope: P4/08-branching-processes
+        meaning: the total progeny of a branching process
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -8284,6 +8304,8 @@ symbols:
         meaning: the mean time in a system
       - scope: A9/08-weyl-group
         meaning: the Weyl group of a root system
+      - scope: P4/08-branching-processes
+        meaning: the limit of the ratios Z_n/m^n of a branching process
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -8315,6 +8337,8 @@ symbols:
         meaning: a point of the configuration space in coordinates, q = (q^i)
       - scope: C8/07-hamiltonian-mechanics
         meaning: a point of the configuration space, or its coordinates
+      - scope: P4/08-branching-processes
+        meaning: the extinction probability of a branching process
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -8349,6 +8373,8 @@ symbols:
         meaning: the density of a substance that moves with a velocity field
       - scope: A9/12-weyl-character-formula
         meaning: the Weyl vector, half the sum of the positive roots
+      - scope: P4/08-branching-processes
+        meaning: the largest eigenvalue of the mean matrix
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -8390,6 +8416,8 @@ symbols:
         meaning: the mass of a point
       - scope: N9/02-transport-characteristics
         meaning: the infimum of the derivative of the speed F
+      - scope: P4/08-branching-processes
+        meaning: the mean number of children
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -9363,6 +9391,8 @@ symbols:
         meaning: a convex function of the velocity
       - scope: C8/10-liouville-arnold
         meaning: a value of the map F = (F_1, ..., F_n) of the integrals
+      - scope: P4/08-branching-processes
+        meaning: the generating function of the number of children
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -9680,6 +9710,8 @@ symbols:
     local:
       - scope: D5/10-macwilliams
         meaning: the polynomial x^4y^4(x^4 - y^4)^4 of the theorem of Gleason
+      - scope: P4/08-branching-processes
+        meaning: the number of children of an individual in a branching process
   # C8 Classical Mechanics, Chapter 10
   - latex: 'g^\tau'
     meaning: the action of tau in R^n by the flows of n commuting fields, one after the other
@@ -9952,6 +9984,9 @@ symbols:
   - latex: 'R_0'
     meaning: the mean number of births to one newborn over its life
     volume: N9
+    local:
+      - scope: P4/08-branching-processes
+        meaning: the basic reproduction number of an epidemic
   # N9 Partial Differential Equations, Chapter 3
   - latex: 'M_u(x, r)'
     meaning: the mean of u over the sphere of radius r with center x
@@ -10018,6 +10053,15 @@ symbols:
     meaning: the Krawtchouk polynomial of degree k for a length n and an alphabet of q letters
     concept: krawtchouk-polynomial
     volume: D5
+  # P4 Stochastic Processes, Chapter 8
+  - latex: 'f_n'
+    meaning: the n-th iterate of the generating function f of the offspring distribution
+    concept: offspring-distribution
+    volume: P4
+  - latex: '\hat p_k'
+    meaning: the size-biased law k p_k / m of the offspring distribution
+    concept: size-biased-law
+    volume: P4
   # A7 Commutative Algebra, Chapter 10
   - latex: 'v_{\mathfrak{p}}(.)'
     meaning: the exponent of a nonzero prime p of a Dedekind domain in a nonzero element or fractional ideal, the discrete valuation with the ring A_p
