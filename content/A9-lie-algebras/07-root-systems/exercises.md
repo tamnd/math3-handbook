@@ -84,7 +84,7 @@ This is a second proof of @thm:rsys-rank-two. Let $\Phi$ have rank $2$ and the b
 :::
 
 ::: exercise exr:rsys-base-exists {level=3}
-This is a second proof that bases exist. Fix a basis of $E$. Call $v \in E$ positive, and write $v > 0$, if $v \neq 0$ and its first nonzero coordinate is a positive number. Write $v > w$ if $v - w > 0$. Let $\Phi^+$ be the set of the positive elements of $\Phi$ in this sense, and let $\Delta$ be the set of the elements of $\Phi^+$ that are not a sum of two elements of $\Phi^+$.
+This is a second proof that bases exist. Fix a basis of $E$. Call $v \in E$ positive, and write $v > 0$, if $v \neq 0$ and its first nonzero coordinate is a positive number. Write $v > w$ if $v - w > 0$. Let $\Phi^+$ be the set of the positive elements of $\Phi$ in this sense. Let $\Delta$ be the set of the elements of $\Phi^+$ that are not a sum of two elements of $\Phi^+$.
 
 1. Show that a sum of positive vectors and a positive multiple of a positive vector are positive, and that for $v \neq w$ exactly one of $v > w$ and $w > v$ holds.
 2. Show that $\Delta$ is a base of $\Phi$ with the positive roots $\Phi^+$. Do not use a regular vector.

@@ -235,6 +235,8 @@ symbols:
         meaning: the sampling operator P_Omega, which keeps the entries in Omega and sets the others to zero
       - meaning: the Poisson kernel P_r of the circle, the sum of r^{abs(n)} e^{i n theta}, which is (1 - r^2)/(1 - 2 r cos theta + r^2) for 0 <= r < 1
         scope: N8
+      - scope: A9
+        meaning: the hyperplane P_alpha orthogonal to a root alpha
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -290,6 +292,8 @@ symbols:
         meaning: the event resampled at the step t of a run of the resampling algorithm, as C(t)
       - meaning: the number of integer points of x^2 + 4y^2 + 8z^2 = m, Tunnell's first count for even n, as C(m)
         scope: T4/11-congruent-numbers
+      - scope: A9
+        meaning: the fundamental chamber of a base Delta, the vectors with a positive inner product with each simple root
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -596,6 +600,8 @@ symbols:
         meaning: the inner product of two smooth 1-forms with compact support, the integral of omega wedge star of the conjugate of eta, linear in the first slot
       - scope: A9
         meaning: the integer beta(h_alpha) = 2(beta, alpha)/(alpha, alpha) for two roots
+      - scope: A9/07-root-systems
+        meaning: the number 2(v, alpha)/(alpha, alpha) for a vector v and a root alpha, linear in v
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -629,6 +635,8 @@ symbols:
         meaning: the configuration space of a mechanical system
       - scope: C8/05-symmetry-noether
         meaning: the configuration space of a mechanical system
+      - scope: A9
+        meaning: the root lattice of a root system, the integral combinations of the roots
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -2081,6 +2089,8 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: N8
         meaning: the Dirichlet kernel of order n, the sum of e^{ikt} over |k| <= n
+      - scope: A9
+        meaning: the root system of rank n of so(2n)
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
@@ -2219,6 +2229,8 @@ symbols:
         scope: P3/11-martingale-convergence
       - scope: G5/04-covering-spaces
         meaning: the braid group on n strands, the fundamental group of the space of n points in the plane
+      - scope: A9
+        meaning: the root system of rank n of so(2n + 1)
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -2784,6 +2796,8 @@ symbols:
         meaning: the sum of P(A_i and A_j) over the ordered pairs (i, j) of Janson's setting with i \sim j
       - scope: C8/02-lagrangian-mechanics
         meaning: the difference theta_1 - theta_2 of the angles of a double pendulum
+      - scope: A9
+        meaning: a base of a root system, the set of the simple roots
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -3302,6 +3316,8 @@ symbols:
         scope: P3/10-martingales
       - scope: P4/03-harmonic-drift
         meaning: the number of arrivals in the step n of a queue
+      - scope: A9
+        meaning: the root system of rank n of sl(n + 1), the vectors e_i - e_j with i not equal to j
   # A3 Groups, Chapter 7
   - latex: '. \rtimes .'
     meaning: the semidirect product of a normal factor N, on the left, and a group H acting on it, as N \rtimes_\varphi H
@@ -6346,6 +6362,8 @@ symbols:
         meaning: the dual residual s_k = rho A^T B (z_k - z_{k-1}) of ADMM
       - scope: N7/10-compact-spectral-theorem
         meaning: the singular values s_n(T) of a compact operator, the square roots of the eigenvalues of T* T
+      - scope: A9
+        meaning: the reflection s_alpha of a Euclidean space in the hyperplane orthogonal to a root alpha
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
@@ -6862,6 +6880,8 @@ symbols:
         meaning: the energy function of a Lagrangian; also the energy of a motion
       - scope: C8/06-rigid-bodies
         meaning: the energy of a rigid body
+      - scope: A9/07-root-systems
+        meaning: the Euclidean space that a root system spans
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -7619,6 +7639,8 @@ symbols:
         meaning: the potential of a position of a Maker-Breaker game, the sum of 2^{-f(A)} over the alive winning sets
       - scope: A9
         meaning: the set of the roots of a semisimple Lie algebra with respect to H
+      - scope: A9/07-root-systems
+        meaning: a root system in a Euclidean space E
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -8473,6 +8495,8 @@ symbols:
     local:
       - scope: A7/01-prime-spectrum
         meaning: the height of a prime ideal p of a commutative ring, the supremum of the lengths of the chains of primes that end at p
+      - scope: A9
+        meaning: the height of a root beta, the sum of its coefficients in the simple roots
   # C5 Data Analysis, Chapter 12
   - latex: '\mathcal{D}_{.}(.)'
     meaning: the singular value thresholding of a matrix A at lambda, which soft thresholds its singular values
@@ -8852,6 +8876,31 @@ symbols:
   - latex: '\varepsilon_i'
     meaning: the function that gives the i-th entry of a diagonal matrix, a weight of the diagonal matrices
     concept: weight-of-module
+    volume: A9
+  # A9 Lie Algebras, Chapter 7
+  - latex: '\alpha^\vee'
+    meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space
+    concept: dual-root-system
+    volume: A9
+  - latex: '\Phi^\vee'
+    meaning: the dual root system, the set of the coroots of the roots of Phi
+    concept: dual-root-system
+    volume: A9
+  - latex: '\Phi^+'
+    meaning: the set of the positive roots of a root system Phi for a base
+    concept: positive-root
+    volume: A9
+  - latex: '\Phi^-'
+    meaning: the set of the negative roots of a root system Phi for a base
+    concept: positive-root
+    volume: A9
+  - latex: 'G_2'
+    meaning: the root system of rank 2 with twelve roots
+    concept: root-system
+    volume: A9
+  - latex: 'C_n'
+    meaning: the root system of rank n of sp(2n)
+    concept: root-system
     volume: A9
   # C8 Classical Mechanics, Chapter 2
   - latex: '\boldsymbol{\Omega}'

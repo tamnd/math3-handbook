@@ -15,7 +15,7 @@ In an orthonormal basis of $E$ its matrix is the Householder reflection with the
 ::: definition def:rsys-root-system (Root system)
 A **root system** in a Euclidean space $E$ is a subset $\Phi$ of $E$ with the following properties. Its elements are called roots.
 
-- (R1) $\Phi$ is finite, spans $E$, and does not contain $0$.
+- (R1) $\Phi$ is finite and not empty, it spans $E$, and it does not contain $0$.
 - (R2) If $\alpha \in \Phi$ and $c\alpha \in \Phi$ with $c \in \mathbb{R}$, then $c = \pm1$.
 - (R3) If $\alpha \in \Phi$, then $s_\alpha(\Phi) = \Phi$.
 - (R4) If $\alpha, \beta \in \Phi$, then $\langle\beta, \alpha\rangle \in \mathbb{Z}$.
@@ -66,7 +66,7 @@ Let $L$ be a semisimple Lie algebra over $\mathbb{C}$ with a maximal toral subal
 :::
 
 ::: proof
-The set $\Phi$ is finite, since $L$ has finite dimension. It does not contain $0$ by the definition of a root (@def:rtsp-root), and it spans $E$ by the definition of $E$. This is (R1). For (R2), @thm:rtsp-dim-one says that $c\alpha \in \Phi$ with $c \in \mathbb{C}$ is possible only for $c = \pm1$. Part 3 of @thm:rtsp-euclidean says that $\langle\beta, \alpha\rangle \in \mathbb{Z}$ and $s_\alpha(\beta) \in \Phi$ for all $\alpha, \beta \in \Phi$. This is (R4) and (R3). By part 1 of the same theorem, $\dim_{\mathbb{R}} E = \dim_{\mathbb{C}} H$.
+The set $\Phi$ is finite, since $L$ has finite dimension. It is not empty, since otherwise $L = H$ would be abelian, and a semisimple algebra is not abelian. It does not contain $0$ by the definition of a root (@def:rtsp-root), and it spans $E$ by the definition of $E$. This is (R1). For (R2), @thm:rtsp-dim-one says that $c\alpha \in \Phi$ with $c \in \mathbb{C}$ is possible only for $c = \pm1$. Part 3 of @thm:rtsp-euclidean says that $\langle\beta, \alpha\rangle \in \mathbb{Z}$ and $s_\alpha(\beta) \in \Phi$ for all $\alpha, \beta \in \Phi$. This is (R4) and (R3). By part 1 of the same theorem, $\dim_{\mathbb{R}} E = \dim_{\mathbb{C}} H$.
 :::
 
 By @eq:rtsp-cartan-integer the integer $\langle\beta, \alpha\rangle$ is $\beta(h_\alpha)$. The subalgebra $H$ is not unique. By @thm:rtsp-conjugacy, which we stated without proof, an automorphism of $L$ carries one choice of $H$ to any other. An automorphism keeps the Killing form, so the root systems of two choices are isomorphic. We do not use this fact.

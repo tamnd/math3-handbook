@@ -6,7 +6,7 @@ title: Notes
 
 Killing classified the simple Lie algebras in a series of papers that began in 1888 [@killing1888]. The integers that we write $\langle\beta, \alpha\rangle$ are in the second paper [@killing1888b], and so is the algebra $G_2$, the first one outside the classical series. @exr:rsys-killing-g2 treats rank $2$ with these integers. Hawkins tells the history in [@hawkins2000].
 
-The reflections became a subject of their own later. Coxeter studied the discrete groups that reflections generate in all dimensions [@coxeter1934], and @exr:rsys-coxeter is the case of the plane. The axioms of a root system in the form of @def:rsys-root-system are those of Bourbaki [@bourbaki1968], who does not assume (R2) at the start and calls the root systems with (R2) reduced. The names of the types and the numbering of the simple roots, with $\alpha_1$ short in $G_2$, are also from this book.
+The reflections became a subject of their own later. Coxeter studied the discrete groups that reflections generate in all dimensions [@coxeter1934], and @exr:rsys-coxeter is the case of the plane. The axioms of a root system in the form of @def:rsys-root-system are those of Bourbaki [@bourbaki1968]. Bourbaki does not assume (R2) at the start, and calls the root systems with (R2) reduced. The names of the types and the numbering of the simple roots, with $\alpha_1$ short in $G_2$, are also from this book.
 
 ## Where it goes
 
