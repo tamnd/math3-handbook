@@ -2413,6 +2413,20 @@ A9 Chapter 5 (semisimple algebras and Weyl's theorem) chose these words. The reg
 | unitary trick; simply connected | thủ thuật unita; đơn liên |
 | hermitian inner product; skew-hermitian | tích trong Hermite; phản Hermite |
 
+A9 Chapter 6 (Cartan subalgebras and the root space decomposition) chose these words. The registry gives đại số con xuyến, trọng của môđun, không gian trọng, đại số con Cartan, nghiệm của đại số Lie, không gian nghiệm, phân tích không gian nghiệm, đối nghiệm and dây nghiệm. "Nghiệm" is a root of a Lie algebra, as in "hệ nghiệm"; it is also the root of an equation, which is where the name comes from.
+
+| English | Vietnamese |
+|---|---|
+| maximal toral subalgebra | đại số con xuyến tối đại |
+| centralizer; normalizer | tâm hóa tử; chuẩn hóa tử |
+| root vector; string through a root | vectơ nghiệm; dây qua một nghiệm |
+| multiplicity; parity | bội; tính chẵn lẻ |
+| matrix unit; common eigenvector | đơn vị ma trận; vectơ riêng chung |
+| rank of a semisimple Lie algebra | hạng của đại số Lie nửa đơn |
+| conjugacy theorem | định lý liên hợp |
+| reflection; hyperplane | phép phản xạ; siêu phẳng |
+| real span; euclidean space | không gian sinh thực; không gian euclid |
+
 A9 Chapter 10 (the universal enveloping algebra and the PBW theorem) chose these words. The registry gives đại số bao phổ dụng, đại số lọc, đại số phân bậc liên kết, định lý Poincaré-Birkhoff-Witt, cơ sở PBW and đại số Lie tự do.
 
 | English | Vietnamese |
