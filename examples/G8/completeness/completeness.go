@@ -47,7 +47,8 @@ func Scaling(s float64) Deck {
 // between returns the vector v at p with exp_p(v) = q. The points must be so close that this geodesic is the shortest
 // one. For a vector v at p let G(v) be the matrix with the entries G^k_ij(p) v^i. Up to terms of order 2 in v the
 // derivative of exp_p at v is 1 - G(v), with the inverse 1 + G(v). So the steps v -> v + (1 + G(v)) (q - exp_p(v))
-// converge fast for close points. If they do not converge, the Newton steps of geodesics.Shoot follow. The flow has n steps, and tol is the error of the end point.
+// converge fast for close points. If they do not converge, the Newton steps of geodesics.Shoot follow. The flow has
+// n steps, and tol is the error of the end point.
 func between(g Metric, p, q []float64, n int, tol float64) []float64 {
 	G := connection.Christoffel(g, p)
 	d := minus(q, p)
@@ -177,7 +178,7 @@ func Shortest(g Metric, a, b float64, m, n int) ([][]float64, float64) {
 	var best [][]float64
 	length := math.Inf(1)
 	for i := range m {
-		s := (float64(i) + 0.25) / float64(m) / (a*a + b*b)
+		s := float64(i) / float64(m) / (a*a + b*b)
 		loop := Line(T, []float64{-b * s, a * s}, n)
 		if l, _ := Shorten(g, T, loop, 3, 10, 1e-4); l < length {
 			best, length = loop, l

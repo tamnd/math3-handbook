@@ -67,7 +67,7 @@ For $r > 0$ the open ball is $B_r(p) = \{x : d(p, x) < r\}$, and the closed ball
 Condition (b) holds exactly if all closed balls are compact. In a manifold that is not complete, small closed balls are still compact, but large ones can fail to be. @fig:hori-balls shows this.
 
 ::: figure fig:hori-balls {fig=g8-hori-balls width=1.0}
-Closed balls around $p$ of the radii $0.5$, $1$ and $1.5$. (a) In the plane each closed ball is compact. (b) In the plane without a point $o$ at the distance $1$ from $p$, the ball of radius $0.5$ is compact. The two larger ones are not: a sequence that converges to $o$ in the plane has no limit in them. The shaded points lie behind $o$. No shortest curve from $p$ reaches them.
+Closed balls around $p$ of the radii $0.5$, $1$ and $1.5$. (a) In the plane each closed ball is compact. (b) In the plane without a point $o$ at the distance $1$ from $p$, the ball of radius $0.5$ is compact. The two larger ones are not: a sequence that converges to $o$ in the plane has no limit in them. The points on the dashed line lie behind $o$, and no shortest curve from $p$ reaches them.
 :::
 
 ::: pitfall pit:hori-converse (What the theorem does not say)

@@ -114,7 +114,7 @@ func TestBump(t *testing.T) {
 		loop, l := Shortest(g, c.a, c.b, 6, 12)
 		t.Logf("class (%g, %g): length %.8f through (%.4f, %.4f)", c.a, c.b, l, loop[0][0], loop[0][1])
 		if c.want > 0 {
-			near(t, "length", l, c.want, 3e-5)
+			near(t, "length", l, c.want, 1e-9)
 		} else if l <= math.Sqrt2 || l >= 2 {
 			t.Errorf("length %g is not between sqrt 2 and 2", l)
 		}
@@ -137,7 +137,7 @@ func TestBump(t *testing.T) {
 	t.Logf("diagonal over the top: %.8f, integral %.8f", l, s)
 	near(t, "diagonal over the top", l, s, 2e-4)
 	loop = Line(T, []float64{0, 0.02}, 12)
-	l, k := Shorten(g, T, loop, 4, 80, 1e-8)
+	l, k := Shorten(g, T, loop, 4, 40, 1e-8)
 	t.Logf("start at a distance from the diagonal: %.8f after %d sweeps", l, k)
 	if l > s-0.01 {
 		t.Errorf("the loop from a start near the diagonal has the length %g", l)

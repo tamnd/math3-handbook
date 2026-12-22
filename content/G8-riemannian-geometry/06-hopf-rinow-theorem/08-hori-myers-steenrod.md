@@ -65,6 +65,6 @@ For example, $\operatorname{Iso}(S^n) = O(n + 1)$ is compact. The group of $\mat
 
 ::: check chk:hori-myers-steenrod
 1. Let $\varphi \colon \mathbb{R}^n \to \mathbb{R}^n$ keep the Euclidean distances and be onto. What does the theorem say, and which formula for $\varphi$ follows?
-2. Where does the proof use that $\varphi$ is continuous?
+2. Let $M$ be compact, and let $\varphi \colon M \to M$ keep distances. Show that $\varphi$ is onto.
 3. Which step of the proof of compactness fails for $M = \mathbb{R}^n$?
 :::

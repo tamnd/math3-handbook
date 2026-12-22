@@ -74,7 +74,7 @@ A shortest loop of six classes $(a, b)$ on the square torus, drawn in the unit s
 ::: example ex:hori-cylinder-geodesic (The hyperbolic cylinder)
 A loop once around the cylinder $C_\lambda$ of @ex:hori-hyperbolic-cylinder lifts to a curve from $(s, \varphi)$ to $(s + \log\lambda, \varphi)$. By @eq:hori-cylinder its length is at least $\int |ds|/\sin\varphi \ge \log\lambda$. Equality holds only for $\varphi = \frac{\pi}{2}$. So this class has the shortest length $\log\lambda$, and the shortest loop is the image of the half-line $x = 0$.
 
-There is no other closed geodesic, up to the parameter. A lift of a closed geodesic to $\mathbb{H}^2$ is a geodesic that is invariant under $z \mapsto \lambda^k z$ for some $k \ne 0$. It cannot be closed in $\mathbb{H}^2$. A half-circle or a half-line $x = x_0 \ne 0$ is moved by this map. So the lift is the half-line $x = 0$.
+There is no other closed geodesic, up to the parameter. Let $\tilde{\gamma}$ be a lift of a closed geodesic to $\mathbb{H}^2$. Then $\tilde{\gamma}(t + T) = \lambda^k \tilde{\gamma}(t)$ for some $k$, and $k \ne 0$, since $\mathbb{H}^2$ has no closed geodesic. So the image of $\tilde{\gamma}$ is invariant under $z \mapsto \lambda^k z$. A half-circle and a half-line $x = x_0 \ne 0$ are not, so it is the half-line $x = 0$.
 :::
 
 The surface $C_\lambda$ is not compact, and the shortest loop exists. In general it does not.
