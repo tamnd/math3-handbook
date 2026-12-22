@@ -33,7 +33,7 @@ Part 4 is @exr:spub-integral-rules.
 The inclusions of part 4 can be strict. If $f(\lambda) = \lambda$ and $g(\lambda) = -\lambda$, then $f + g = 0$ and $I(f + g) = 0$ is defined everywhere, while $I(f) + I(g)$ is defined only on $D_f$. Whether $x$ lies in $D_f$ depends only on the tail of $\mu_x$. Two unit vectors may lie on different sides of it (@fig:spub-domain).
 
 ::: figure fig:spub-domain {fig=n12-spub-domain width=0.95}
-Two unit vectors $x$ and $y$ for the operator $A = \int \lambda \, dE$ of @sec:spub-opening. (a) The densities of $\mu_x$, proportional to $e^{-\lambda/2\pi} \lambda^{-1/2}$, and of $\mu_y$, proportional to $(1 + \lambda)^{-5/2}$. (b) The partial integrals $\int_0^\Lambda \lambda^2 \, d\mu$. For $x$ they converge, so $x \in D(A)$. For $y$ they grow like $\Lambda^{1/2}$, so $y \notin D(A)$.
+Two unit vectors $x$ and $y$ for the operator $A = \int \lambda \, dE$ of @sec:spub-opening. (a) The densities of $\mu_x$, proportional to $e^{-\lambda/2\pi} \lambda^{-1/2}$, and of $\mu_y$, proportional to $(1 + \lambda)^{-5/2}$, on a logarithmic scale. The tail of $\mu_y$ is the heavier one. (b) The partial integrals $\int_0^\Lambda \lambda^2 \, d\mu$. For $x$ they converge, so $x \in D(A)$. For $y$ they grow like $\Lambda^{1/2}$, so $y \notin D(A)$.
 :::
 
 ::: pitfall

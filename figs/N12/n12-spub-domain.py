@@ -3,7 +3,8 @@
 For A = -d^2/dx^2 on the line, unit vectors x and y with spectral densities
 mu_x: exp(-lambda/(2 pi)) / (pi sqrt(2 lambda)), the normalized measure of the Gaussian exp(-pi x^2), and
 mu_y: (3/2) (1 + lambda)^{-5/2}.
-(a) The two densities on [0, 40]. (b) The partial integrals of lambda^2 against them on [0, 400]. For x the integral
+(a) The two densities on [0, 40], on a log10 scale: the density of y decays like a power and overtakes the
+density of x near lambda = 32. (b) The partial integrals of lambda^2 against them on [0, 400]. For x the integral
 converges to 3 pi^2, so x is in D(A); for y it is 3 sqrt(1 + L) + 6/sqrt(1 + L) - (1 + L)^{-3/2} - 8, which grows like
 3 sqrt(L), so y is not in D(A). The program checks the masses, the limit 3 pi^2 and the closed form for y.
 """
@@ -46,20 +47,34 @@ PX = np.interp(GRID, FINE, cum_x)
 PY = np.array([partial_y(c) for c in GRID])
 YMAX = 60.0
 assert PX.max() < YMAX and PY.max() < YMAX
+assert dens_x(31.0) > dens_y(31.0) and dens_x(33.0) < dens_y(33.0)   # the tails cross near lambda = 32
+LOGMIN, LOGMAX = -4.6, 0.6
+assert LOGMIN < math.log10(dens_x(40.0)) and math.log10(dens_x(0.02)) < LOGMAX
 
-ALT = ("Two panels. Left: two decreasing densities on [0, 40]; the density of x has a spike at 0 and decays "
-       "exponentially, the density of y starts at 1.5 and decays like a power. Right: the partial integrals of "
+
+def log_x(lam):
+    return np.log10(dens_x(lam))
+
+
+def log_y(lam):
+    return np.log10(dens_y(lam))
+
+
+ALT = ("Two panels. Left: two decreasing densities on [0, 40] on a logarithmic scale; the density of x has a "
+       "spike at 0 and falls along a nearly straight line, the density of y starts at 1.5 and bends, falling like "
+       "a power, and lies above the other beyond lambda = 32. Right: the partial integrals of "
        "lambda squared up to 400. The curve for x levels off at 3 pi^2, about 29.6, marked by a dashed line; the "
        "curve for y keeps rising like a square root.")
 
 
 @figure("n12-spub-domain", size=(FULL, 1.9), panels=2, aspect="auto", share=False, alt=ALT)
 def domain(a, b):
-    a.axes(0, 40, 0, 1.6, xlabel=r"\lambda", ylabel="", xticks=[10, 20, 30, 40], yticks=[0.5, 1, 1.5])
-    a.function(dens_x, 0.03, 40, n=400, ymax=1.6, color="accent")
-    a.function(dens_y, 0, 40, n=300, ymax=1.6, color="ink", width=0.8)
-    a.label((2.0, float(dens_x(2.0))), "x", pos="above right", size="footnotesize", color="accent")
-    a.label((0.5, float(dens_y(0.5))), "y", pos="right", size="footnotesize")
+    a.axes(0, 40, LOGMIN, LOGMAX, xlabel=r"\lambda", ylabel="", xticks=[10, 20, 30, 40], yticks=[-4, -2, 0],
+           yticklabels=["10^{-4}", "10^{-2}", "1"], origin=(0, LOGMIN), zero="")
+    a.function(log_x, 0.02, 40, n=400, color="accent")
+    a.function(log_y, 0, 40, n=300, color="ink", width=0.8)
+    a.label((12.0, float(log_x(12.0))), "x", pos="above right", size="footnotesize", color="accent")
+    a.label((12.0, float(log_y(12.0))), "y", pos="below left", size="footnotesize")
     b.axes(0, 400, 0, YMAX, xlabel=r"\Lambda", ylabel="", xticks=[100, 200, 300, 400], yticks=[20, 40])
     b.path([(0, 3 * math.pi ** 2), (400, 3 * math.pi ** 2)], color="muted", width=0.5, dash="dashed")
     b.curve(list(zip(GRID, PX)), color="accent")
