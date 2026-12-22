@@ -1,0 +1,11 @@
+key: reid1988
+type: book
+authors: [Miles Reid]
+title: Undergraduate Algebraic Geometry
+publisher: Cambridge University Press
+series: London Mathematical Society Student Texts 12
+year: 1988
+doi: 10.1017/CBO9781139163699
+isbn: '9780521356626'
+open: false
+note: Chapter II treats affine varieties, the Nullstellensatz and functions on varieties. Section 7 treats the 27 lines on a cubic surface.
