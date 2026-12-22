@@ -103,7 +103,7 @@ For continuous $f$ let $u(s) = \int_0^1 \min(s, t) f(t) \, dt = \int_0^s t f(t) 
 ::: solution exr:gpr-herglotz
 If $r$ has the integral form, then $\sum a_j a_k r(j - k) = \int |\sum a_j e^{ijx}|^2 \mu_s(dx) \ge 0$, where $\mu_s(A) = \frac12(\mu(A) + \mu(-A))$ is the symmetric form of $\mu$, with the same integrals of cosines. As $r$ is even, @thm:gpr-existence gives the process.
 
-Conversely let $r$ be such a covariance, with $r(0) > 0$. If $r(0) = 0$, then $r = 0$. As in the proof of @thm:gpr-spectral, $\sum r(j - k) z_j \overline{z_k} \ge 0$ for complex $z_j$, and $z_j = e^{-ijx}$ gives $f_N \ge 0$. Among the pairs $(j, k)$ there are $N - |n|$ with $j - k = n$, so
+Conversely let $r$ be such a covariance. If $r(0) = 0$, then $r = 0$, and $\mu = 0$ has the integral form. Now let $r(0) > 0$. As in the proof of @thm:gpr-spectral, $\sum r(j - k) z_j \overline{z_k} \ge 0$ for complex $z_j$, and $z_j = e^{-ijx}$ gives $f_N \ge 0$. Among the pairs $(j, k)$ there are $N - |n|$ with $j - k = n$, so
 $$ \int_{-\pi}^{\pi} e^{inx} f_N(x) \, dx = \Big( 1 - \frac{|n|}{N} \Big) r(n) \qquad (|n| < N) . $$
 For $n = 0$ the integral is $r(0)$. So $f_N(x) \, dx / r(0)$ are laws on the compact set $[-\pi, \pi]$, and they are tight. By @thm:wconv-prokhorov a subsequence converges weakly to a law $\nu$. The function $e^{inx}$ is bounded and continuous, so $\int e^{inx} \nu(dx) = r(n)/r(0)$. The real part with $\mu = r(0) \nu$ is the claim.
 :::
