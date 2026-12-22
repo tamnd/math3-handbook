@@ -212,7 +212,7 @@ Three planes meet in one point: the system has one solution.
 
 - `@thm:rank-nullity` prints "Theorem 4.2". `@thm:rank-nullity[(b)]` prints "Theorem 4.2(b)".
 - `@eq:system` prints "(4.1)". `@fig:planes-meet` prints "Figure 4.1". `@sec:row-reduction` prints "Section 2.3".
-- A reference to another volume prints its code: "A1, Theorem 4.2". The label space is global, so the writer writes the same form.
+- A reference to another volume prints its code: "A1, Theorem 4.2". The label space is global, so the writer writes the same form: only the reference, `@thm:x`. When the text right before it names the volume already, as `A1, @thm:x`, the code prints once.
 - Section labels come from the file name: the file `02-systems/03-row-reduction.md` has the label `sec:row-reduction`; a subsection gets `sec:` plus a slug in braces after its heading: `## Pivots {#sec:pivots}`.
 
 - A Link section has the attribute `{link=A1}` after its heading: `## The adjacency matrix {#sec:adjacency-matrix link=A1}`. It may refer to the concepts of the named volume although that volume is not a prerequisite. The check fails when a section without the attribute uses such a concept, when a later section refers to a Link section, or when a ★ exercise belongs to one ([plan/roadmap/graph.md](plan/roadmap/graph.md), rule 5).
@@ -220,6 +220,7 @@ Three planes meet in one point: the system has one solution.
 ## 8. Citations
 
 - `[@axler2024]` prints "[Axler 2024]". `[@axler2024, Chapter 3]` adds the location. `[@axler2024; @strang2023]` cites two works.
+- In a translated page the kind words of a location, as `Theorems` in `[@norris1997, Theorems 1.8.5 and 1.8.7]`, print in the language of the page, from `kind.*` of `strings.yaml`. Other words, such as `pp.`, stay as written.
 - Each key must exist in `refs/`. Each work in `refs/` must be cited at least once, or the check warns.
 
 ## 9. Code

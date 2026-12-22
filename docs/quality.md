@@ -84,6 +84,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | F005 | Text in a figure uses only symbols of the notation registry | planned |
 | F006 | Each SVG picture of a figure, in English or in a language, is at most 300 KB | warning |
 | F007 | A figure program takes its colours from the palette (no hex colour, no colour of xcolor), and a figure uses the accent or the series colours, not both | warning |
+| F008 | The record of each picture of a figure with a decorator, in English or in a language, has an alt text for readers who cannot see it | warning |
 
 ### Style (W)
 
@@ -97,6 +98,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | W006 | No word that the banned list bans in one sense only, used in that sense | warning |
 | W007 | Spelling against a word list of US English plus the words of the registries | planned |
 | W008 | No subscript such as `S_4` in a box title outside `$...$` and backticks, because the PDF prints the underscore | warning |
+| W009 | No `--` or `---`, which pandoc prints as a dash, in the prose of a page outside code and math, or in a text field of `volume.yaml`, `chapter.yaml`, `refs/` or `concepts/`; no em or en dash in `refs/` or `concepts/` | fault |
 
 ### Budgets (B)
 
