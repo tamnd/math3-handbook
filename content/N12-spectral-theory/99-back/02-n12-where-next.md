@@ -18,7 +18,7 @@ Section 8.8 found bands of spectrum for a periodic potential. A random or a quas
 
 ## T11 Automorphic Forms
 
-Weyl's law of Chapter 11 counts the eigenvalues of the Laplacian of a domain. On a quotient of the hyperbolic plane by an arithmetic group, the same count leads to the Selberg trace formula, and the spectrum of the Laplacian has a discrete part and a continuous part, given by Eisenstein series. T11 builds this theory on the adeles. Its milestone is the correspondence of Jacquet and Langlands.
+Weyl's law of Chapter 11 counts the eigenvalues of the Laplacian of a domain. On a quotient of the hyperbolic plane by an arithmetic group, the same count leads to the Selberg trace formula. There the spectrum of the Laplacian has a discrete part and a continuous part, given by Eisenstein series. T11 builds this theory on the adeles. Its milestone is the correspondence of Jacquet and Langlands.
 
 ## N11 Elliptic Equations and N13 Harmonic Analysis
 

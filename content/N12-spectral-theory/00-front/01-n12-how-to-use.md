@@ -24,7 +24,7 @@ This book gives the theory that does apply. It shows how to decide whether an op
 
 When you finish the book, you can:
 
-- decide whether an operator given by a formula and a domain is closed, symmetric, self-adjoint or essentially self-adjoint, and find its self-adjoint extensions;
+- decide whether an operator given by a formula and a domain is closed, symmetric or self-adjoint, whether its closure is self-adjoint, and find its self-adjoint extensions;
 - state and use the spectral theorem for bounded and for unbounded self-adjoint operators, both with a projection-valued measure and with a multiplication operator;
 - compute $f(A)$ for a Borel function $f$, and the spectral measure of a vector, for the standard examples;
 - pass between strongly continuous unitary groups and their generators with Stone's theorem;
@@ -41,8 +41,8 @@ The book is for students in the first year of a graduate program who have finish
 
 You do not need physics. Every physical word is explained when it first appears, and the physics only motivates the questions. You need these parts of earlier books.
 
-- From N8: Plancherel's theorem and the Hermite functions of Chapter 6, the Sobolev spaces $H^s(\mathbb{R}^n)$ of Section 8.7, the oscillator of Section 11.3, and the multipliers, the heat and Schrödinger equations and the dispersive bound of Chapter 12. N8's path to N12 holds them all.
-- From N7: Hilbert spaces and the theorem of Lax and Milgram (Chapter 2), closed operators and the closed graph theorem (Chapter 5), the spectrum of a bounded operator (Chapter 8), Fredholm operators (Chapter 9), compact self-adjoint operators, Hilbert-Schmidt operators and the trace class (Chapter 10), and the continuous functional calculus (Chapter 11).
+- From N8: Plancherel's theorem and the Hermite functions of Chapter 6, the Sobolev spaces $H^s(\mathbb{R}^n)$ of Section 8.7, the oscillator of Section 11.3. Also the multipliers, the heat and Schrödinger equations and the dispersive bound of Chapter 12. N8's path to N12 holds them all.
+- From N7: Hilbert spaces and the theorem of Lax and Milgram (Chapter 2), closed operators and the closed graph theorem (Chapter 5), and the spectrum of a bounded operator (Chapter 8). Then Fredholm operators (Chapter 9), compact self-adjoint operators, Hilbert-Schmidt operators and the trace class (Chapter 10), and the continuous functional calculus (Chapter 11).
 - From N6: the integral, the convergence theorems, Fubini's theorem, the spaces $L^p$ with the compact sets in them, the Radon-Nikodym theorem and the Riesz representation theorem for measures.
 - From N5: Cauchy's integral formula and the residue theorem. From N3: the theorems of Weierstrass and of Stone and Weierstrass, and the theorem of Picard and Lindelöf.
 - From A2: the spectral theorem for normal matrices and the theorem of Courant and Fischer.
@@ -112,9 +112,9 @@ Part V, Chapters 10 to 12, applies the theory. Chapter 10 solves the harmonic os
 You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:n12-chapter-graph checks this section by section.
 
 - The milestone: Chapter 1, Sections 2.1 to 2.5, 3.1 to 3.5 and 3.7, Chapter 4, and Sections 5.1 to 5.4.
-- The path to C14 Quantum Mechanics: Chapters 1 to 5, Sections 6.1 to 6.4, 7.1 to 7.4, 8.1 to 8.5, 9.1 and 9.2, and Chapters 10 and 12.
+- The path to C14 Quantum Mechanics: Chapters 1 to 5, 10 and 12. Within the other chapters, Sections 6.1 to 6.4, 7.1 to 7.4, 8.1 to 8.5, 9.1 and 9.2.
 - The path to N14 Operator Algebras: Chapters 1 to 3, and Sections 4.1 to 4.5 and 5.1 to 5.3.
-- The path to N47 Random and Quasi-Periodic Schrödinger Operators: Chapters 1 to 5, Sections 6.1 to 6.5, 7.1 to 7.4 and 7.8, Chapter 8, and Sections 9.1 to 9.3 and 11.1 to 11.5.
-- The path to T11 Automorphic Forms: Chapters 1 to 4, and Sections 5.1, 5.2, 6.1 to 6.7, 8.1 to 8.4, 9.1 to 9.4, 11.6 and 11.7.
-- The path to C10 Numerical PDE and N32 Nonlinear Elliptic and Parabolic Regularity: Chapter 1, Sections 2.1 to 2.5, 3.1 to 3.5, 3.7, 4.1 to 4.4, 4.7, 5.1 and 5.2, Chapter 6, and Sections 8.2, 9.1 to 9.5 and 9.7.
+- The path to N47 Random and Quasi-Periodic Schrödinger Operators: Chapters 1 to 5 and 8. Within the other chapters, Sections 6.1 to 6.5, 7.1 to 7.4, 7.8, 9.1 to 9.3 and 11.1 to 11.5.
+- The path to T11 Automorphic Forms: Chapters 1 to 4. Within the other chapters, Sections 5.1, 5.2, 6.1 to 6.7, 8.1 to 8.4, 9.1 to 9.4, 11.6 and 11.7.
+- The path to C10 Numerical PDE and N32 Nonlinear Elliptic and Parabolic Regularity: Chapters 1 and 6. Within the other chapters, Sections 2.1 to 2.5, 3.1 to 3.5, 3.7, 4.1 to 4.4, 4.7, 5.1 and 5.2. Then Sections 8.2, 9.1 to 9.5 and 9.7.
 - A course of one semester: Chapters 1 to 6, and Sections 8.1 to 8.4 and 9.1 to 9.4.
