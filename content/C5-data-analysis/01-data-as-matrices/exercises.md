@@ -62,6 +62,9 @@ Use `examples/C5/describe` to compute the shares of variance of the four penguin
 Prove in Lean, with Mathlib, that $X^{\mathsf T} X$ is positive semidefinite for every real matrix $X$. Use `Matrix.posSemidef_conjTranspose_mul_self`.
 :::
 
+::: lean exr:dmx-lean
+:::
+
 ::: exercise exr:dmx-iris-correlation {level=1 compute=true}
 Compute the sample correlation matrix of the four iris measurements. Which pair has the largest correlation? Compute it again within each species and compare.
 :::

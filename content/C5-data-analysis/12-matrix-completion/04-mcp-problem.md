@@ -10,6 +10,9 @@ This section states the problem, shows that low rank is not enough, and states w
 Let $\Omega \subseteq \{1, \dots, m\} \times \{1, \dots, n\}$ be a set of positions. The **sampling operator** $P_\Omega$ keeps the entries in $\Omega$ and sets the others to zero: $P_\Omega(A)_{ij} = A_{ij}$ for $(i, j) \in \Omega$ and $0$ otherwise. Its complement is $P_{\Omega^\perp} = I - P_\Omega$. In the Bernoulli model each position is in $\Omega$ independently with probability $q$.
 :::
 
+::: lean def:mcp-sampling
+:::
+
 $P_\Omega$ is the orthogonal projection of $\mathbb{R}^{m \times n}$ onto the matrices that vanish off $\Omega$: $P_\Omega^2 = P_\Omega$ and $\langle P_\Omega(A), B \rangle = \langle A, P_\Omega(B) \rangle$. The masks of @sec:mcp-opening follow the Bernoulli model with $q = f$.
 
 Given $P_\Omega(M)$ for an unknown $M$ of low rank, the natural problem asks for the matrix of least rank that agrees with the samples. The rank is not convex, and this problem is hard in general. Its convex relaxation is
@@ -22,6 +25,9 @@ Let $\Omega$ follow the Bernoulli model with $q < 1$ in $\mathbb{R}^{m \times n}
 
 1. For $M = e_1 e_1^{\mathsf T}$, with probability $1 - q$ we have $P_\Omega(M) = P_\Omega(0)$. On this event no rule that maps the samples to a matrix returns both $M$ for $M$ and $0$ for $0$.
 2. If $\Omega$ has no position in row $i$ and row $i$ of $M$ is not zero, the matrix $M'$ that doubles row $i$ of $M$ has $M' \ne M$, $\operatorname{rank} M' = \operatorname{rank} M$ and $P_\Omega(M') = P_\Omega(M)$. Row $i$ is empty with probability $(1 - q)^n$.
+:::
+
+::: lean prop:mcp-unrecoverable
 :::
 
 The proof is @exr:mcp-unrecoverable. Part 1 says that a matrix whose mass sits in a few entries needs almost all entries. Part 2 says that each row and each column must hold a sample. By the union bound, all $m$ rows hold one with probability at least $1 - m (1 - q)^n \ge 1 - m e^{-q n}$, and this asks for $q n$ of the order $\log m$. So about $n \log n$ samples are needed even for rank one, as in the collection of coupons.
@@ -40,6 +46,9 @@ The difference between the two matrices is how far their row and column spaces a
 Let $\mathcal{U}$ be a subspace of $\mathbb{R}^n$ of dimension $r \ge 1$, with the orthogonal projection $P_{\mathcal U}$. Its coherence is
 $$ \mu(\mathcal{U}) = \frac{n}{r} \max_{1 \le i \le n} \lVert P_{\mathcal U} e_i \rVert^2 . $$
 It satisfies $1 \le \mu(\mathcal{U}) \le n / r$. A subspace with small coherence is **incoherent**, and a small coherence of the row and column spaces of a matrix is called **incoherence**.
+:::
+
+::: lean def:mcp-incoherence
 :::
 
 The bounds hold because $\sum_i \lVert P_{\mathcal U} e_i \rVert^2 = \operatorname{tr} P_{\mathcal U} = r$, so the largest term is at least $r / n$, and $\lVert P_{\mathcal U} e_i \rVert \le 1$. The span of $e_1$ has the largest coherence $n$. The span of $(1, \dots, 1)$, which holds the columns of $x y^{\mathsf T}$, has the smallest coherence 1.
