@@ -1,7 +1,7 @@
 ---
 title: Khoảng chứa nghiệm
 source: content/C1-numerical-analysis/02-nonlinear-equations/01-nle-brackets.md
-source_hash: "954f753d"
+source_hash: "93f647d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Phương pháp chia đôi chia đôi khoảng chứa nghiệm ở mỗi bước,
 Cho $f$ liên tục trên $[a, b]$ với $f(a) f(b) < 0$. **Phương pháp dây cung** lấy không điểm của dây cung đi qua $(a, f(a))$ và $(b, f(b))$,
 $$ x = b - f(b) \frac{b - a}{f(b) - f(a)} = \frac{a f(b) - b f(a)}{f(b) - f(a)} , $$ {#eq:nle-chord}
 và thay bằng $x$ đầu mút mà tại đó $f$ có cùng dấu với $f(x)$. Phương pháp dừng khi $f(x) = 0$ hoặc khi một phép thử như dưới đây được thỏa mãn.
+:::
+
+::: lean def:nle-regula-falsi
 :::
 
 Điểm mới nằm trong $(a, b)$, nên khoảng chứa nghiệm vẫn là một khoảng chứa nghiệm. Trong Go:

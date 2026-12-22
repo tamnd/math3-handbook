@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch số nguyên
 source: content/D1-discrete-mathematics/07-generating-functions/05-integer-partitions.md
-source_hash: "d6ac0d92"
+source_hash: "1d0463bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Có bao nhiêu cách viết 5 thành tổng các số nguyên dương, khi thứ
 
 ::: definition def:integer-partition (Phân hoạch số nguyên)
 Cho $n \ge 0$ là một số nguyên. Một **phân hoạch số nguyên** của $n$ là một danh sách hữu hạn $\lambda = (\lambda_1, \lambda_2, \dots, \lambda_\ell)$ các số nguyên dương với $\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_\ell$ và $\lambda_1 + \dots + \lambda_\ell = n$. Các $\lambda_i$ là các phần của nó. Ta viết $p(n)$ cho số các phân hoạch số nguyên của $n$.
+:::
+
+::: lean def:integer-partition
 :::
 
 Các phần được liệt kê từ lớn nhất tới nhỏ nhất, nên mỗi cách viết $n$ thành tổng, không kể thứ tự, cho đúng một danh sách. Ta cũng viết một phân hoạch dưới dạng tổng, như $3 + 1 + 1$. Số 0 có một phân hoạch, là danh sách rỗng, nên $p(0) = 1$. Các giá trị đầu tiên là
@@ -58,6 +61,9 @@ $$ \prod_{k=1}^{K} (1 + x^k) = \prod_{\substack{j \le K \\ j \text{ lẻ}}} \fra
 Tích cuối bằng 1 cộng các số hạng bậc lớn hơn $K$. So sánh các hệ số của $x^n$ ở hai vế với $n \le K$. Số các phân hoạch của $n$ thành các phần phân biệt không quá $K$ bằng số các phân hoạch của $n$ thành các phần lẻ không quá $K$. Vì $n \le K$, cận $K$ trên các phần không phải là điều kiện gì, và định lý được chứng minh.
 :::
 
+::: lean thm:odd-equals-distinct
+:::
+
 Chứng minh là một phép tính với chuỗi, và nó không gợi ý cách biến một phân hoạch loại này thành một phân hoạch loại kia. J. W. L. Glaisher tìm ra một song ánh như vậy năm 1883 [@glaisher1883]. Nó dùng hai sự kiện. Mỗi số nguyên dương viết được theo đúng một cách dưới dạng $m \cdot 2^j$ với $m$ lẻ và $j \ge 0$, và theo đúng một cách dưới dạng tổng các lũy thừa phân biệt của 2, tức dạng nhị phân của nó.
 
 ::: proof (Chứng minh của Glaisher)
@@ -81,6 +87,9 @@ Tích Euler cũng cho một thuật toán. Bắt đầu với chuỗi 1 và nhâ
 4. | với $m$ từ $k$ tới $n$
 5. | | đặt $r_m = r_m + r_{m-k}$
 6. trả về $r_0, \dots, r_n$, chính là $p(0), \dots, p(n)$
+:::
+
+::: lean alg:partition-numbers
 :::
 
 Sau lượt với $k$, số $r_m$ là $p_{\le k}(m)$, số các phân hoạch của $m$ có các phần không quá $k$, theo @eq:gf-partitions-at-most. Thuật toán thực hiện khoảng $n^2/2$ phép cộng. Các số tăng nhanh, nên phiên bản Go trong `examples/D1/partitions` dùng các số nguyên lớn của gói `math/big`:

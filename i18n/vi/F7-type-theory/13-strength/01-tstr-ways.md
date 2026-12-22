@@ -1,7 +1,7 @@
 ---
 title: Hai cách chứng minh tính phi mâu thuẫn
 source: content/F7-type-theory/13-strength/01-tstr-ways.md
-source_hash: "2f81ac2a"
+source_hash: "d78a856c"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Khi đó không hạng thức đóng nào có kiểu $\bot$.
 
 ::: proof
 Cho $t$ là một hạng thức đóng có kiểu $\bot$. Theo điều kiện 1, $t$ rút gọn về một dạng chuẩn tắc $t'$, và $t'$ đóng, vì phép rút gọn không thêm biến tự do nào. Theo điều kiện 2, $t'$ có kiểu $\bot$. Theo điều kiện 3, đầu của $t'$ là một hàm tạo của $\bot$. Không có hàm tạo nào như vậy, nên không có $t$ nào như vậy.
+:::
+
+::: lean thm:tstr-normalization-consistency
 :::
 
 Phương pháp thứ hai dùng một mô hình. Nó diễn giải mỗi kiểu là một tập hợp và mỗi hạng thức đóng là một phần tử của tập của kiểu của nó, sao cho các quy tắc được thỏa mãn. Nó diễn giải $\bot$ là tập rỗng. Khi đó một hạng thức đóng có kiểu $\bot$ sẽ là một phần tử của $\emptyset$. @sec:tstr-set-model dựng các mô hình như vậy.

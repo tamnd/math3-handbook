@@ -78,6 +78,9 @@ The test for an edge that is already there takes up to $\deg u$ steps, which is 
 6. $\quad$ add $v$ to the list of $u$ and $u$ to the list of $v$
 :::
 
+::: lean alg:graph-type
+:::
+
 The function `Read` follows these steps. The package also builds the graphs of @sec:special-graphs, the complement, induced subgraphs and the adjacency table, and `String` writes a graph in the text format.
 
 ::: pitfall pit:graph-zero-based (Vertex numbers start at 0)

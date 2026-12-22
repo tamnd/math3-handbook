@@ -10,6 +10,9 @@ A tree with many vertices has vertices at its ends, where nothing goes on. These
 A **leaf** of a graph is a vertex of degree 1. A vertex of a tree that is not a leaf is an [internal vertex]{.idx}.
 :::
 
+::: lean def:leaf
+:::
+
 ::: proposition prop:tree-two-leaves (Two leaves)
 Every tree with $n \ge 2$ vertices has at least two leaves.
 :::
@@ -39,6 +42,9 @@ Let $T$ be a tree with $n \ge 2$ vertices and let $v$ be a leaf. Then $T - v$ is
 
 ::: proof
 $T - v$ has no cycle, since $T$ has none. Let $x$, $y$ be vertices of $T - v$. The path from $x$ to $y$ in $T$ does not pass $v$, since an inner vertex of a path has two neighbours on it and $v$ has only one. So the path lies in $T - v$, and $T - v$ is connected. For the converse, the new graph is connected, and it has $n' + 1$ vertices and $n'$ edges when $T'$ has $n'$ vertices, so it is a tree by @thm:tree-characterizations.
+:::
+
+::: lean prop:tree-remove-leaf
 :::
 
 So every tree is built from one vertex by adding leaves one at a time, and a statement about all trees can be proved by induction on $n$. The step takes a tree $T$ with $n + 1$ vertices, removes a leaf $v$, applies the induction hypothesis to the tree $T - v$, and puts $v$ back.

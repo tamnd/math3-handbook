@@ -120,6 +120,9 @@ For $\mathcal{B} = \mathcal{I}$ this is the series $\prod_n (1 + x^n)$ of the pa
 Let $\mathcal{B}$ be a class with $b_0 = 0$. A cycle of $\mathcal{B}$ is a sequence $(\beta_1, \dots, \beta_k)$ with $k \ge 1$ up to rotation: the sequences $(\beta_1, \dots, \beta_k)$ and $(\beta_{j+1}, \dots, \beta_k, \beta_1, \dots, \beta_j)$ give the same cycle. The **cycle construction** $\operatorname{CYC}(\mathcal{B})$ is the class of these cycles, with the size of the sequence.
 :::
 
+::: lean def:smb-cycle
+:::
+
 ::: theorem thm:smb-cycle (The cycle construction) {lean="none: needs `log` of power series and the Möbius computation"}
 Let $\mathcal{B}$ be a class with $b_0 = 0$, and let $\varphi$ be Euler's function. Then
 $$ \operatorname{CYC}(\mathcal{B})(x) = \sum_{k \ge 1} \frac{\varphi(k)}{k} \log \frac{1}{1 - B(x^k)} . $$ {#eq:smb-cycle}

@@ -12,6 +12,9 @@ $$ D_h f(x) = \frac{1}{h^{k}} \sum_{i = 0}^{r} c_i \, f(x + j_i h) . $$
 It has the order $p$ if $D_h f(x) - f^{(k)}(x) = O(h^{p})$ as $h \to 0$ for every $f$ with enough continuous derivatives.
 :::
 
+::: lean def:qdr-finite-difference
+:::
+
 The three basic examples, for the first and second derivative, are
 $$ \frac{f(x + h) - f(x)}{h} , \qquad \frac{f(x + h) - f(x - h)}{2h} , \qquad \frac{f(x + h) - 2 f(x) + f(x - h)}{h^{2}} , $$ {#eq:qdr-basic-differences}
 the forward, the central and the second central difference. The coefficients of any formula come from Taylor's theorem. Expand $f(x + jh) = \sum_{m} f^{(m)}(x) (jh)^{m}/m!$ and ask that the combination $\sum_i c_i f(x + j_i h)$ has the coefficient $h^{k}$ in front of $f^{(k)}(x)$ and 0 in front of the other low derivatives:
@@ -30,6 +33,9 @@ Let $f$ be real on an interval that holds $[x - h, x + h]$.
 1. By @thm:taylor-lagrange, $f(x + h) = f(x) + h f'(x) + \frac{h^{2}}{2} f''(\xi)$. Subtract $f(x)$ and divide by $h$.
 2. By @thm:taylor-lagrange, $f(x \pm h) = f(x) \pm h f'(x) + \frac{h^{2}}{2} f''(x) \pm \frac{h^{3}}{6} f'''(\xi_\pm)$ with $\xi_+ \in (x, x + h)$ and $\xi_- \in (x - h, x)$. The difference of the two lines, divided by $2h$, is $f'(x) + \frac{h^{2}}{6} \cdot \frac{1}{2} (f'''(\xi_+) + f'''(\xi_-))$. The mean of two values of the continuous $f'''$ is a value $f'''(\xi)$ between them, by the intermediate value theorem.
 3. The same argument with one more term: the sum of the two expansions to the order 4 cancels the odd terms and leaves $2 f(x) + h^{2} f''(x) + \frac{h^{4}}{24} (f^{(4)}(\xi_+) + f^{(4)}(\xi_-))$.
+:::
+
+::: lean prop:qdr-central-error
 :::
 
 So the forward difference has the order 1 and the two central differences have the order 2. The central difference costs the same two values of $f$ as the forward difference, and gains one order by symmetry.
@@ -61,6 +67,9 @@ The bound is smallest for $h_* = (3 \varepsilon M_0/M_3)^{1/3}$, where it equals
 $\hat{D} - D_h = (f(x + h) \delta_+ - f(x - h) \delta_-)/(2h)$, whose size is at most $2 \varepsilon M_0/(2h)$. Add the truncation error of @prop:qdr-central-error. The derivative of $g(h) = M_3 h^{2}/6 + \varepsilon M_0/h$ is $M_3 h/3 - \varepsilon M_0/h^{2}$, which vanishes at $h_*$. There $M_3 h_*^{2}/6 = \frac{1}{2} \varepsilon M_0/h_*$, so $g(h_*) = \frac{3}{2} \varepsilon M_0/h_*$.
 :::
 
+::: lean prop:qdr-best-step
+:::
+
 For $e^{x}$ at $1$ with $\varepsilon = u = 1.1 \cdot 10^{-16}$ and $M_0 = M_3 = e$, the best step is $h_* = (3u)^{1/3} = 6.9 \cdot 10^{-6}$ and the bound is $6.6 \cdot 10^{-11}$. The measured errors at $h = 10^{-5}$ and $10^{-6}$ are $5.9 \cdot 10^{-11}$ and $1.6 \cdot 10^{-10}$. The same argument for the forward difference gives the bound $M_2 h/2 + 2\varepsilon M_0/h$, with the best step $2 (\varepsilon M_0/M_2)^{1/2}$ and an error of the order $\sqrt{\varepsilon}$. In double precision the rules are: about 8 digits with the forward difference and $h \approx \sqrt{u}$, and about 10 digits with the central difference and $h \approx u^{1/3}$. A formula of order $p$ gives about $u^{p/(p + 1)}$ with $h \approx u^{1/(p + 1)}$, so higher order helps, but full accuracy is out of reach.
 
 A non-example: when $f$ is measured data with relative noise $\varepsilon = 10^{-3}$, the best step for the central difference gives only about $\varepsilon^{2/3} = 10^{-2}$, two digits. Differentiation amplifies noise, and no choice of formula cures this.
@@ -72,6 +81,9 @@ If the routine for $f$ also accepts complex arguments, the subtraction can be av
 ::: definition def:qdr-complex-step (Complex step derivative)
 Let $f$ be analytic in a disc around the real point $x$ and real on the real axis. For a real $h > 0$, the **complex step derivative** is
 $$ D^{\mathrm{cs}}_h f(x) = \frac{\operatorname{Im} f(x + ih)}{h} . $$
+:::
+
+::: lean def:qdr-complex-step
 :::
 
 The Taylor series at $x$ has real coefficients, so

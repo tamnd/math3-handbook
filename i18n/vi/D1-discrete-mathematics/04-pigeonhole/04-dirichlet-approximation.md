@@ -1,7 +1,7 @@
 ---
 title: Định lý xấp xỉ Dirichlet
 source: content/D1-discrete-mathematics/04-pigeonhole/04-dirichlet-approximation.md
-source_hash: "ac93cac0"
+source_hash: "a1afbe44"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ $$ \Bigl\lvert \alpha - \frac{p}{q} \Bigr\rvert < \frac{1}{q^2} . $$
 
 ::: proof
 Giả sử chỉ có hữu hạn số hữu tỉ $r_1, \dots, r_s$ có tính chất này. Vì $\alpha$ là số vô tỉ, $\alpha \ne r_i$ với mọi $i$, nên khoảng cách nhỏ nhất $\delta = \min_i \lvert \alpha - r_i \rvert$ là số dương. (Nếu không có $r_i$ nào, đặt $\delta = 1$.) Chọn $n$ sao cho $1/(n + 1) < \delta$. Theo @thm:dirichlet-approximation, có $p$ và $1 \le q \le n$ với $\lvert \alpha - p/q \rvert \le 1/(q(n+1)) < 1/q^2$, nên $p/q$ có tính chất này. Nhưng $\lvert \alpha - p/q \rvert \le 1/(n + 1) < \delta$, nên $p/q$ không trùng với $r_i$ nào. Đó là một mâu thuẫn.
+:::
+
+::: lean cor:pig-dirichlet-infinite
 :::
 
 Với một số hữu tỉ $\alpha = a/b$, hệ quả không còn đúng: chỉ có hữu hạn phân số thỏa mãn bất đẳng thức, như @exr:pig-rational-dirichlet chỉ ra. Vậy hệ quả cho một phép thử tính vô tỉ, và lý thuyết số dùng nó theo cách này. Mathlib phát biểu @thm:dirichlet-approximation là `Real.exists_int_int_abs_mul_sub_le`.

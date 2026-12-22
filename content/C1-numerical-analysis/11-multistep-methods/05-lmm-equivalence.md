@@ -14,6 +14,9 @@ $$ \max_{0 \le j < k} \lvert y(t_j) - y_j \rvert \to 0 \qquad (h \to 0) , $$
 the computed values satisfy $\max_{t_n \le T} \lvert y(t_n) - y_n \rvert \to 0$ as $h \to 0$.
 :::
 
+::: lean def:lmm-convergent
+:::
+
 The next theorem is **Dahlquist's equivalence theorem** [@dahlquist1956]. @fig:lmm-equivalence shows the plan of its proof.
 
 ::: theorem thm:lmm-equivalence (Dahlquist's equivalence theorem)

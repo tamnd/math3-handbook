@@ -16,10 +16,16 @@ $$ \sum_{\omega \in \Omega} p(\omega) = 1 . $$
 The elements of $\Omega$ are the outcomes, $\Omega$ is the sample space, and $p(\omega)$ is the weight of the outcome $\omega$.
 :::
 
+::: lean def:finite-probability-space
+:::
+
 ::: definition def:event (Event)
 An **event** is a subset $A \subseteq \Omega$. Its probability is the sum of the weights of its outcomes:
 
 $$ \mathbb{P}(A) = \sum_{\omega \in A} p(\omega) . $$
+:::
+
+::: lean def:event
 :::
 
 The event $A$ happens when the outcome of the experiment lies in $A$. In @fig:sample-space-dice the event "the sum is 7" is the set $\{(1, 6), (2, 5), \dots, (6, 1)\}$ of six outcomes, so its probability is $6/36 = 1/6$. A single outcome $\omega$ gives the event $\{\omega\}$ with $\mathbb{P}(\{\omega\}) = p(\omega)$.

@@ -34,6 +34,9 @@ $$ b_n = -\frac{1}{a_0} \sum_{k=1}^{n} a_k b_{n-k} . $$ {#eq:gf-inverse}
 The constant term of $A(x) B(x)$ is $a_0 b_0$, so an inverse needs $a_0 b_0 = 1$, and $a_0 \ne 0$. Let $a_0 \ne 0$. The equation $A(x) B(x) = 1$ says $a_0 b_0 = 1$ and $\sum_{k=0}^{n} a_k b_{n-k} = 0$ for $n \ge 1$. The second equation is $a_0 b_n = -\sum_{k=1}^n a_k b_{n-k}$. So the equations fix $b_0, b_1, b_2, \dots$ one after the other, as in @eq:gf-inverse, and the series made from these numbers is an inverse. If $B$ and $B^*$ are two inverses, then $B = B (A B^*) = (B A) B^* = B^*$ by @prop:convolution-product.
 :::
 
+::: lean prop:gf-inverse
+:::
+
 We write the inverse as $\frac{1}{A(x)}$, and $\frac{B(x)}{A(x)}$ for $B(x) \cdot \frac{1}{A(x)}$. With this notation the fractions of formal power series follow the rules of fractions of numbers, as long as each denominator has a nonzero constant term. For example $\frac{1}{A(x) B(x)} = \frac{1}{A(x)} \cdot \frac{1}{B(x)}$, because the product of the right side with $A(x) B(x)$ is 1. The geometric series now reads
 $$ \frac{1}{1 - cx} = \sum_{n \ge 0} c^n x^n . $$ {#eq:gf-geometric}
 
@@ -57,6 +60,9 @@ $$ \frac{1}{(1 - cx)^k} = \sum_{n \ge 0} \binom{n + k - 1}{k - 1} c^n x^n . $$ {
 
 ::: proof
 Take $c = 1$ first. By @prop:convolution-product, the coefficient of $x^n$ in the product of $k$ copies of $\sum_{e \ge 0} x^e$ is the number of tuples $(e_1, \dots, e_k)$ of integers $e_i \ge 0$ with $e_1 + \dots + e_k = n$. By stars and bars (@thm:stars-and-bars) this number is $\binom{n + k - 1}{k - 1}$. For a general $c$, substitute $cx$ for $x$.
+:::
+
+::: lean prop:gf-negative-powers
 :::
 
 For $k = 2$ the formula reads $\frac{1}{(1 - x)^2} = \sum (n + 1) x^n$. The derivative gives the same result: by @prop:gf-derivative the derivative of $(1 - x) \cdot \frac{1}{1 - x} = 1$ is $-\frac{1}{1 - x} + (1 - x) \bigl( \frac{1}{1 - x} \bigr)' = 0$, so $\bigl( \frac{1}{1 - x} \bigr)' = \frac{1}{(1 - x)^2}$, and the derivative of $\sum x^n$ is $\sum (n + 1) x^n$.

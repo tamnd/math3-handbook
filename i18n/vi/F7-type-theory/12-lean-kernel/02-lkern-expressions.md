@@ -1,7 +1,7 @@
 ---
 title: Biểu thức và môi trường
 source: content/F7-type-theory/12-lean-kernel/02-lkern-expressions.md
-source_hash: "ccd9a0f0"
+source_hash: "8ea15c11"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Một **biểu thức của nhân kiểm tra** của Lean 4 là một giá trị
 12. `proj S i e`, trường số $i$, đếm từ 0, của $e$, một hạng thức của cấu trúc $S$.
 
 Một cấp là `zero`, `succ u`, `max u v`, `imax u v`, một tham số `param p`, hoặc một biến meta cấp.
+:::
+
+::: lean def:lkern-expression
 :::
 
 Thông tin ràng buộc của `lam` và `forallE`, cho biết đối số là tường minh, ngầm định hay là một thể hiện, là dành cho bộ tinh chế. Nhân kiểm tra bỏ qua nó, cũng như bỏ qua cờ `nd` của `letE` và siêu dữ liệu của `mdata`.
@@ -56,6 +59,9 @@ Bộ tinh chế viết tường minh ký pháp, các lớp kiểu và các cấp
 8. một hàm đệ quy nguyên thủy, cùng các quy tắc tính toán của nó.
 
 Một khai báo chỉ được dùng các hằng đã có trong môi trường, trừ các kiểu và các hàm tạo của cùng một khối quy nạp tương hỗ, và mỗi tên chỉ được khai báo một lần.
+:::
+
+::: lean def:lkern-environment
 :::
 
 Đây là môi trường toàn cục của @def:cic-environment, với nhiều loại hơn. Nhân kiểm tra xét rằng kiểu của một định lý là một mệnh đề, và nó xử lý một định lý như thể có gợi ý `opaque`, nên phép kiểm tra của @sec:lkern-checking mở nó ra sau cùng. Một hằng mờ được kiểm tra như một định nghĩa, nhưng nó đi vào môi trường như một tiên đề có một nhân chứng đã biết, nên giá trị của nó không bao giờ được mở ra.

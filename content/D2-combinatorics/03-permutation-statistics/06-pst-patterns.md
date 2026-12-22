@@ -73,6 +73,9 @@ One pass through a stack. Each picture shows the output on the left, the stack, 
 A permutation $w$ is **stack-sortable** if @alg:pst-stack-sort outputs $1 2 \cdots n$.
 :::
 
+::: lean def:pst-stack-sortable
+:::
+
 ::: theorem thm:pst-stack-sortable (Knuth's theorem on stacks) {lean="none: rests on the stack algorithm and on thm:pst-avoid-132"}
 A permutation is stack-sortable if and only if it avoids $231$. So $C_n$ permutations of $[n]$ are stack-sortable.
 :::

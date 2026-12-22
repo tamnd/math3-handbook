@@ -1,7 +1,7 @@
 ---
 title: Thuật toán QR
 source: content/C1-numerical-analysis/09-eigenvalue-computation/04-evc-qr.md
-source_hash: "05fa80a6"
+source_hash: "5592b750"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các phương pháp cho đến giờ tìm từng trị riêng một. Để tìm 
 Cho $A$ là ma trận $n \times n$ và cho $\hat Q_0$ là ma trận $n \times p$ có các cột trực chuẩn. **Phép lặp đồng thời** tính, với $k = 1, 2, \dots$,
 $$ Z_k = A \hat Q_{k - 1} , \qquad Z_k = \hat Q_k \hat R_k , $$
 trong đó $\hat Q_k \hat R_k$ là phân tích QR của $Z_k$ với đường chéo dương trong $\hat R_k$.
+:::
+
+::: lean def:evc-simultaneous
 :::
 
 Cột đầu tiên của $\hat Q_k$ chạy phương pháp lũy thừa. Bao tuyến tính của $i$ cột đầu tiên là ảnh qua $A^k$ của bao tuyến tính của $i$ cột đầu tiên của $\hat Q_0$, và phân tích QR chỉ chọn một cơ sở trực chuẩn của nó. Khi $\lvert \lambda_i \rvert > \lvert \lambda_{i + 1} \rvert$, bao tuyến tính này tiến đến không gian con bất biến của $v_1, \dots, v_i$, với tốc độ $\lvert \lambda_{i + 1} / \lambda_i \rvert$ [@golubvanloan2013, Section 7.3]. Vậy cột $i$ của $\hat Q_k$, vốn trực giao với $i - 1$ cột đầu tiên, tiến đến hướng trong không gian con đó trực giao với $v_1, \dots, v_{i - 1}$.
@@ -44,6 +47,9 @@ $$ A^{k} = A \bar Q_{k - 1} \bar R_{k - 1} = \bar Q_{k - 1} A_{k - 1} \bar R_{k 
 trong đó bước thứ hai dùng $A \bar Q_{k - 1} = \bar Q_{k - 1} A_{k - 1}$. Với khẳng định cuối, giả sử $\hat Q_{k - 1} = \bar Q_{k - 1}$. Khi đó $Z_k = A \bar Q_{k - 1} = \bar Q_{k - 1} A_{k - 1} = \bar Q_k R_k$, một phân tích QR với đường chéo dương. Vì $Z_k$ khả nghịch, phân tích này duy nhất, nên $\hat Q_k = \bar Q_k$.
 :::
 
+::: lean thm:evc-qr-simultaneous
+:::
+
 Vậy phần tử $(i, j)$ của $A_k$ là $q_i^{\mathsf T} A q_j$ với các cột $q_i$ của $\bar Q_k$. Với một $A$ đối xứng có $\lvert \lambda_1 \rvert > \dots > \lvert \lambda_n \rvert$, các phần tử ngoài đường chéo tiến đến 0 và phần tử dưới đường chéo $(j + 1, j)$ giảm theo hệ số khoảng $\lvert \lambda_{j + 1} / \lambda_j \rvert$ mỗi bước [@trefethenbau1997, Lecture 28]. Thuật toán QR làm việc này mà không tính tường minh $A^k$, và các nhân tử trực giao giữ cho nó ổn định ngược. A2 đưa $A$ về dạng Hessenberg trước (@thm:nla-hessenberg), vì một bước QR giữ nguyên dạng đó và khi đó tốn $O(n^{2})$ flop (@thm:nla-qr-step); một ma trận đối xứng trở thành ba đường chéo, và một bước tốn $O(n)$.
 
 @fig:evc-qr (a) chạy 40 bước không dịch trên ma trận ba đường chéo $B$ của @fig:evc-rqi. Bốn phần tử dưới đường chéo giảm theo các tỉ số $0.73$, $0.71$, $0.60$ và $0.14$. Chỉ phần tử cuối cùng hội tụ trong một thời gian có ích.
@@ -62,6 +68,9 @@ Lấy $A = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$, với các trị riên
 Cho khối $2 \times 2$ cuối của $H$ là $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$. **Phép dịch Wilkinson** là trị riêng của khối này gần $d$ hơn. Với một khối đối xứng ($c = b$), nó là
 $$ s = d - \frac{\operatorname{sign}(\delta) \, b^{2}}{\lvert \delta \rvert + \sqrt{\delta^{2} + b^{2}}} , \qquad \delta = \frac{a - d}{2} , $$ {#eq:evc-wilkinson-shift}
 với $\operatorname{sign}(0) = 1$.
+:::
+
+::: lean def:evc-wilkinson-shift
 :::
 
 Trong @ex:evc-qr-stall, khối là toàn bộ ma trận, và phép dịch Wilkinson là một trị riêng chính xác, nên một bước là hạ bậc được. Nói chung, phép dịch này tốt như phép dịch Rayleigh khi gần hội tụ, vì khi đó $b$ nhỏ và $s - d = O(b^{2})$. Khi xa hội tụ, nó dùng nhiều thông tin của ma trận hơn. Wilkinson chứng minh rằng với một ma trận ba đường chéo đối xứng, thuật toán QR với phép dịch này luôn hội tụ [@wilkinson1968], và trong thực hành nó cần hai hoặc ba bước cho mỗi trị riêng. Vòng lặp có dịch của `Eig`, cùng với phép kiểm tra hạ bậc, là:

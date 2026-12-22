@@ -1,0 +1,11 @@
+key: engan1999
+type: inproceedings
+authors: [Kjersti Engan, Sven Ole Aase, John Håkon Husøy]
+title: Method of optimal directions for frame design
+venue: Proceedings of the 1999 IEEE International Conference on Acoustics, Speech, and Signal Processing, volume 5
+publisher: IEEE
+year: 1999
+pages: 2443-2446
+doi: 10.1109/ICASSP.1999.760624
+open: false
+note: Learns a dictionary from data by alternating sparse coding and a least squares update of all columns.

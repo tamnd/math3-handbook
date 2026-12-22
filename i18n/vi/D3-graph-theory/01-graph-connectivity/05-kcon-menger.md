@@ -1,7 +1,7 @@
 ---
 title: Định lý Menger
 source: content/D3-graph-theory/01-graph-connectivity/05-kcon-menger.md
-source_hash: "38127911"
+source_hash: "981da8c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Nếu $G$ là $k$-liên thông với $k \ge 1$ và $e$ là một cạnh, thì $G
 Giả sử $S$ có nhiều nhất $k - 2$ đỉnh và $G - e - S$ không liên thông. Vì $G - S$ liên thông, $e = xy$ là một cầu của $G - S$, và $G - S - e$ có hai thành phần liên thông $X \ni x$ và $Y \ni y$. Chúng có tổng cộng $n - \lvert S \rvert \ge 3$ đỉnh, nên một trong hai, chẳng hạn $X$, có một đỉnh khác $x$. Khi đó $G - (S \cup \{x\})$ không liên thông, trong khi $S \cup \{x\}$ có ít hơn $k$ đỉnh. Điều này không thể xảy ra.
 :::
 
+::: lean lem:kcon-delete-edge
+:::
+
 ::: theorem thm:kcon-whitney-k-connected (Định lý Whitney)
 Cho $G$ có ít nhất hai đỉnh.
 
@@ -88,6 +91,9 @@ Nếu $G$ là $k$-liên thông và $G'$ là $G$ thêm một đỉnh mới $y$ k�
 
 ::: proof
 Cho $S$ có ít hơn $k$ đỉnh. Nếu $y \in S$, thì $G' - S = G - (S \setminus \{y\})$ liên thông. Nếu $y \notin S$, thì $G - S$ liên thông và $y$ có một láng giềng nằm ngoài $S$. Hơn nữa $G'$ có nhiều hơn $k + 1$ đỉnh.
+:::
+
+::: lean lem:kcon-expansion
 :::
 
 ::: lemma lem:kcon-fan (Bổ đề quạt)

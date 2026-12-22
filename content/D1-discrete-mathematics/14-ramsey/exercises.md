@@ -75,6 +75,9 @@ Finite colorings can be checked by a computer, and Lean's `decide` does this ins
 3. Why can the same method not prove $R(4, 5) \le 25$ in practice?
 :::
 
+::: lean exr:ram-lean
+:::
+
 ::: exercise exr:ram-infinite-monotone {level=2}
 1. Deduce @prop:pig-infinite-monotone from @prop:ramsey-infinite-pairs.
 2. Use the infinite Ramsey theorem with three colors to show: every sequence of real numbers has an infinite subsequence that is strictly increasing, strictly decreasing or constant.

@@ -1,7 +1,7 @@
 ---
 title: Phép dựng gán nhãn
 source: content/D2-combinatorics/08-labelled-structures/02-lbl-constructions.md
-source_hash: "35138e03"
+source_hash: "246d2074"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ Cho $\mathcal{A}$ là một lớp gán nhãn với $a_0 = 0$, và cho $k \ge 0$.
 
 1. Lớp $\operatorname{SET}_k(\mathcal{A})$ có các tập $\{\gamma_1, \dots, \gamma_k\}$ gồm các phần của các đối tượng này. **Phép dựng tập hợp** $\operatorname{SET}(\mathcal{A})$ là tổng của các lớp này trên $k \ge 0$.
 2. Với $k \ge 1$, lớp $\operatorname{CYC}_k(\mathcal{A})$ có các đối tượng của $\operatorname{SEQ}_k(\mathcal{A})$ sai khác phép quay, sao cho $(\gamma_1, \dots, \gamma_k)$ và $(\gamma_{j+1}, \dots, \gamma_k, \gamma_1, \dots, \gamma_j)$ cho cùng một chu trình. **Phép dựng chu trình gán nhãn** $\operatorname{CYC}(\mathcal{A})$ là tổng của các lớp này trên $k \ge 1$.
+:::
+
+::: lean def:lbl-set-construction
 :::
 
 Các phần của một đối tượng gán nhãn có các tập nhãn không giao nhau, và mỗi phần khác rỗng vì $a_0 = 0$. Vậy các phần là $k$ đối tượng khác nhau. Đây là điều đứng sau định lý tiếp theo, và nó không đúng với các đối tượng không gán nhãn, nơi hai phần có thể bằng nhau.
