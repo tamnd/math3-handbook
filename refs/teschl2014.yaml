@@ -1,0 +1,12 @@
+key: teschl2014
+type: book
+authors: [Gerald Teschl]
+title: "Mathematical Methods in Quantum Mechanics: With Applications to Schrödinger Operators"
+publisher: American Mathematical Society
+series: Graduate Studies in Mathematics 157
+edition: 2
+year: 2014
+doi: 10.1090/gsm/157
+url: https://www.mat.univie.ac.at/~gerald/ftp/book-schroe/
+open: true
+note: A graduate text. Chapter 2 treats self-adjoint operators, closed operators and the spectrum; later chapters treat the spectral theorem and Schrödinger operators. The author gives a free version on his web page.

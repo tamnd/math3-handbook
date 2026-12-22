@@ -1,7 +1,7 @@
 ---
 title: "Các hệ quả"
 source: content/D4-probabilistic-method/12-thresholds/05-kkc-consequences.md
-source_hash: "7880cd75"
+source_hash: "ceb86e98"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Với các số nguyên $0 \le s \le m$ có $m \ge 1$, ta có $m^{\underline{s}}
 Hàm lôgarit $\ln x$ tăng, nên $\ln j \ge \int_{j-1}^{j} \ln x \, dx$ với mỗi $j \ge 1$. Lấy tổng theo $j = m - s + 1, \dots, m$,
 $$ \ln m^{\underline{s}} \ge \int_{m-s}^{m} \ln x \, dx = m \ln m - (m - s) \ln (m - s) - s , $$
 với $0 \ln 0 = 0$. Vì $\ln (m - s) \le \ln m$, vế phải ít nhất là $m \ln m - (m - s) \ln m - s = s \ln m - s$.
+:::
+
+::: lean lem:kkc-falling
 :::
 
 ## Chu trình Hamilton

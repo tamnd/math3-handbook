@@ -7676,3 +7676,1025 @@
   home: A10/01-chain-complexes/08-chcx-double
   prerequisites: [double-complex-commuting]
   mathlib: HomologicalComplex₂.total
+- id: long-exact-cohomology-sequence
+  term:
+    en: long exact cohomology sequence
+    vi: dãy khớp dài đối đồng điều
+  forms:
+    en: [long exact cohomology sequences]
+    vi: [các dãy khớp dài đối đồng điều]
+  home: A10/02-long-exact-sequences/02-lexh-sequence
+  prerequisites: [cochain-complex, snake-lemma, exact-sequence]
+  mathlib: CategoryTheory.ShortComplex.ShortExact.δ
+- id: bockstein-homomorphism
+  term:
+    en: Bockstein homomorphism
+    vi: đồng cấu Bockstein
+  forms:
+    en: [Bockstein homomorphisms]
+    vi: [các đồng cấu Bockstein]
+  home: A10/02-long-exact-sequences/03-lexh-bockstein
+  prerequisites: [long-exact-cohomology-sequence]
+- id: cone-of-morphism
+  term:
+    en: cone of a morphism of complexes
+    vi: nón của một cấu xạ phức
+  forms:
+    en: [cone of a morphism, cones of morphisms of complexes]
+    vi: [nón của một cấu xạ]
+  home: A10/02-long-exact-sequences/04-lexh-cone
+  prerequisites: [morphism-of-complexes, shift-of-complex]
+  mathlib: CochainComplex.mappingCone
+- id: degreewise-split-sequence
+  term:
+    en: degreewise split sequence
+    vi: dãy chẻ ra theo từng bậc
+  forms:
+    en: [degreewise split sequences]
+    vi: [các dãy chẻ ra theo từng bậc]
+  home: A10/02-long-exact-sequences/05-lexh-ses-cone
+  prerequisites: [morphism-of-complexes, cone-of-morphism]
+- id: cylinder-of-morphism
+  term:
+    en: cylinder of a morphism of complexes
+    vi: trụ của một cấu xạ phức
+  forms:
+    en: [cylinder of a morphism, cylinders of morphisms of complexes]
+    vi: [trụ của một cấu xạ]
+  home: A10/02-long-exact-sequences/05-lexh-ses-cone
+  prerequisites: [cone-of-morphism, homotopy-of-complexes]
+- id: projective-object
+  term:
+    en: projective object
+    vi: vật xạ ảnh
+  forms:
+    en: [projective objects]
+    vi: [các vật xạ ảnh]
+  home: A10/03-resolutions/02-resl-objects
+  prerequisites: [abelian-category, projective-module]
+  mathlib: CategoryTheory.Projective
+- id: injective-object
+  term:
+    en: injective object
+    vi: vật nội xạ
+  forms:
+    en: [injective objects]
+    vi: [các vật nội xạ]
+  home: A10/03-resolutions/02-resl-objects
+  prerequisites: [abelian-category, injective-module]
+  mathlib: CategoryTheory.Injective
+- id: enough-injectives
+  term:
+    en: enough injectives
+    vi: đủ vật nội xạ
+  forms:
+    en: [enough projectives, enough injective objects]
+    vi: [đủ vật xạ ảnh]
+  home: A10/03-resolutions/02-resl-objects
+  prerequisites: [injective-object, projective-object]
+  mathlib: CategoryTheory.EnoughInjectives
+- id: injective-resolution
+  term:
+    en: injective resolution
+    vi: giải thức nội xạ
+  forms:
+    en: [injective resolutions]
+    vi: [các giải thức nội xạ]
+  home: A10/03-resolutions/02-resl-objects
+  prerequisites: [injective-object, quasi-isomorphism]
+  mathlib: CategoryTheory.InjectiveResolution
+- id: comparison-theorem-resolutions
+  term:
+    en: comparison theorem for resolutions
+    vi: định lý so sánh các giải thức
+  forms:
+    en: [comparison theorem]
+  home: A10/03-resolutions/03-resl-comparison
+  prerequisites: [injective-resolution, projective-resolution, homotopy-of-complexes]
+- id: horseshoe-lemma
+  term:
+    en: horseshoe lemma
+    vi: bổ đề móng ngựa
+  home: A10/03-resolutions/04-resl-horseshoe
+  prerequisites: [projective-resolution, injective-resolution]
+- id: grothendieck-category
+  term:
+    en: Grothendieck category
+    vi: phạm trù Grothendieck
+  forms:
+    en: [Grothendieck categories]
+    vi: [các phạm trù Grothendieck]
+  home: A10/03-resolutions/05-resl-enough-injectives
+  prerequisites: [abelian-category, enough-injectives]
+  mathlib: CategoryTheory.IsGrothendieckAbelian
+- id: schanuel-lemma
+  term:
+    en: "Schanuel's lemma"
+    vi: bổ đề Schanuel
+  home: A10/03-resolutions/07-resl-length
+  prerequisites: [projective-object]
+- id: syzygy-module
+  term:
+    en: syzygy module
+    vi: môđun syzygy
+  forms:
+    en: [syzygy modules, syzygy, syzygies]
+  home: A10/03-resolutions/07-resl-length
+  prerequisites: [projective-resolution]
+- id: projective-dimension
+  term:
+    en: projective dimension
+    vi: chiều xạ ảnh
+  forms:
+    en: [projective dimensions]
+  home: A10/03-resolutions/07-resl-length
+  prerequisites: [projective-object, projective-resolution]
+  mathlib: CategoryTheory.projectiveDimension
+- id: injective-dimension
+  term:
+    en: injective dimension
+    vi: chiều nội xạ
+  forms:
+    en: [injective dimensions]
+  home: A10/03-resolutions/07-resl-length
+  prerequisites: [injective-resolution]
+  mathlib: CategoryTheory.injectiveDimension
+- id: essential-extension
+  term:
+    en: essential extension
+    vi: mở rộng cốt yếu
+  forms:
+    en: [essential extensions]
+    vi: [các mở rộng cốt yếu]
+  home: A10/03-resolutions/08-resl-hulls
+  prerequisites: [submodule]
+- id: injective-hull
+  term:
+    en: injective hull
+    vi: bao nội xạ
+  forms:
+    en: [injective hulls]
+    vi: [các bao nội xạ]
+  home: A10/03-resolutions/08-resl-hulls
+  prerequisites: [essential-extension, injective-module]
+- id: tor-functor
+  term:
+    en: Tor functor
+    vi: hàm tử Tor
+  forms:
+    en: [Tor functors]
+    vi: [các hàm tử Tor]
+  home: A10/05-ext-tor/02-exto-tor
+  prerequisites: [derived-functor, tensor-product-modules, projective-resolution]
+  mathlib: CategoryTheory.Tor
+- id: balanced-functor
+  term:
+    en: balanced bifunctor
+    vi: song hàm tử cân bằng
+  forms:
+    en: [balanced bifunctors]
+    vi: [các song hàm tử cân bằng]
+  home: A10/05-ext-tor/02-exto-tor
+  prerequisites: [derived-functor, double-complex-commuting]
+- id: ext-functor
+  term:
+    en: Ext functor
+    vi: hàm tử Ext
+  forms:
+    en: [Ext functors]
+    vi: [các hàm tử Ext]
+  home: A10/05-ext-tor/03-exto-ext
+  prerequisites: [derived-functor, injective-resolution, hom-complex]
+  mathlib: CategoryTheory.Abelian.Ext
+- id: equivalence-of-extensions
+  term:
+    en: equivalence of module extensions
+    vi: tương đương của các mở rộng môđun
+  forms:
+    en: [equivalences of module extensions]
+    vi: [tương đương giữa các mở rộng môđun]
+  home: A10/05-ext-tor/04-exto-extensions
+  prerequisites: [module-extension]
+- id: baer-sum
+  term:
+    en: Baer sum
+    vi: tổng Baer
+  forms:
+    en: [Baer sums]
+    vi: [các tổng Baer]
+  home: A10/05-ext-tor/04-exto-extensions
+  prerequisites: [equivalence-of-extensions, ext-functor]
+- id: yoneda-extension
+  term:
+    en: Yoneda extension
+    vi: mở rộng Yoneda
+  forms:
+    en: [Yoneda extensions]
+    vi: [các mở rộng Yoneda]
+  home: A10/05-ext-tor/05-exto-yoneda
+  prerequisites: [equivalence-of-extensions, ext-functor]
+- id: yoneda-product
+  term:
+    en: Yoneda product
+    vi: tích Yoneda
+  forms:
+    en: [Yoneda products]
+    vi: [các tích Yoneda]
+  home: A10/05-ext-tor/05-exto-yoneda
+  prerequisites: [yoneda-extension, comparison-theorem-resolutions]
+- id: global-dimension
+  term:
+    en: global dimension
+    vi: chiều toàn cục
+  forms:
+    en: [global dimensions]
+    vi: [các chiều toàn cục]
+  home: A10/05-ext-tor/07-exto-global
+  prerequisites: [projective-dimension, injective-dimension, ext-functor]
+- id: graded-free-resolution
+  term:
+    en: graded free resolution
+    vi: giải thức tự do phân bậc
+  forms:
+    en: [graded free resolutions]
+    vi: [các giải thức tự do phân bậc]
+  home: A10/05-ext-tor/08-exto-hilbert
+  prerequisites: [projective-resolution, polynomial-ring]
+- id: hilbert-syzygy-theorem
+  term:
+    en: Hilbert's syzygy theorem
+    vi: định lý syzygy của Hilbert
+  forms:
+    en: [Hilbert's theorem on syzygies]
+    vi: [định lý syzygy Hilbert]
+  home: A10/05-ext-tor/08-exto-hilbert
+  prerequisites: [graded-free-resolution, tor-functor, koszul-complex]
+- id: kunneth-complexes
+  term:
+    en: Künneth theorem for complexes
+    vi: định lý Künneth cho phức
+  forms:
+    en: [Künneth theorems for complexes]
+    vi: [các định lý Künneth cho phức]
+  home: A10/05-ext-tor/09-exto-kunneth
+  prerequisites: [tor-functor, tensor-product-of-complexes, principal-ideal-domain]
+- id: universal-coefficients-complexes
+  term:
+    en: universal coefficient theorem for complexes
+    vi: định lý hệ số phổ dụng cho phức
+  forms:
+    en: [universal coefficient theorems for complexes]
+    vi: [các định lý hệ số phổ dụng cho phức]
+  home: A10/05-ext-tor/09-exto-kunneth
+  prerequisites: [kunneth-complexes, ext-functor]
+- id: derived-functor
+  term:
+    en: derived functor
+    vi: hàm tử dẫn xuất
+  forms:
+    en: [derived functors, right derived functor, right derived functors, left derived functor, left derived functors]
+    vi: [hàm tử dẫn xuất phải, hàm tử dẫn xuất trái]
+  home: A10/04-derived-functors/02-drvf-derived
+  prerequisites: [injective-resolution, projective-resolution, homotopy-of-complexes]
+  mathlib: CategoryTheory.Functor.rightDerived
+- id: delta-functor
+  term:
+    en: delta functor
+    vi: $\delta$-hàm tử
+  forms:
+    en: [delta functors, universal delta functor, universal delta functors]
+  home: A10/04-derived-functors/03-drvf-universal
+  prerequisites: [long-exact-cohomology-sequence, exact-sequence]
+- id: effaceable-functor
+  term:
+    en: effaceable functor
+    vi: hàm tử xóa được
+  forms:
+    en: [effaceable functors, effaceable]
+    vi: [các hàm tử xóa được]
+  home: A10/04-derived-functors/03-drvf-universal
+  prerequisites: [delta-functor]
+- id: acyclic-object
+  term:
+    en: acyclic object for a functor
+    vi: vật acyclic đối với một hàm tử
+  forms:
+    en: [acyclic objects for a functor]
+  home: A10/04-derived-functors/04-drvf-acyclic
+  prerequisites: [derived-functor]
+- id: dimension-shifting
+  term:
+    en: dimension shifting
+    vi: dịch chuyển số chiều
+  home: A10/04-derived-functors/04-drvf-acyclic
+  prerequisites: [acyclic-object]
+- id: derived-limit
+  term:
+    en: first derived functor of the limit
+    vi: hàm tử dẫn xuất thứ nhất của giới hạn
+  forms:
+    en: [derived limit]
+    vi: [giới hạn dẫn xuất]
+  home: A10/04-derived-functors/05-drvf-lim
+  prerequisites: [derived-functor, delta-functor]
+- id: mittag-leffler-condition
+  term:
+    en: Mittag-Leffler condition
+    vi: điều kiện Mittag-Leffler
+  home: A10/04-derived-functors/05-drvf-lim
+  prerequisites: [derived-limit]
+- id: milnor-exact-sequence
+  term:
+    en: Milnor exact sequence
+    vi: dãy khớp Milnor
+  home: A10/04-derived-functors/05-drvf-lim
+  prerequisites: [derived-limit, long-exact-cohomology-sequence]
+- id: sheaf-cohomology
+  term:
+    en: sheaf cohomology
+    vi: đối đồng điều của bó
+  forms:
+    vi: [đối đồng điều bó]
+  home: A10/04-derived-functors/06-drvf-sheaf
+  prerequisites: [derived-functor, sheaf]
+  mathlib: CategoryTheory.Sheaf.H
+- id: flasque-sheaf
+  term:
+    en: flasque sheaf
+    vi: bó nhão
+  forms:
+    en: [flasque sheaves, flasque]
+    vi: [các bó nhão, nhão]
+  home: A10/04-derived-functors/07-drvf-flasque
+  prerequisites: [sheaf-cohomology, acyclic-object]
+  mathlib: TopCat.Sheaf.IsFlasque
+- id: mayer-vietoris-sheaves
+  term:
+    en: Mayer-Vietoris sequence for sheaves
+    vi: dãy Mayer-Vietoris cho bó
+  home: A10/04-derived-functors/07-drvf-flasque
+  prerequisites: [flasque-sheaf, long-exact-cohomology-sequence]
+- id: invariants-coinvariants
+  term:
+    en: invariants and coinvariants
+    vi: nhóm bất biến và nhóm đối bất biến
+  forms:
+    en: [coinvariants]
+    vi: [nhóm đối bất biến]
+  home: A10/06-group-cohomology/02-grco-definition
+  prerequisites: [group-action, quotient-module]
+- id: group-cohomology
+  term:
+    en: group cohomology
+    vi: đối đồng điều của nhóm
+  forms:
+    en: [cohomology of a group, group homology, homology of a group]
+    vi: [đối đồng điều nhóm, đồng điều của nhóm, đồng điều nhóm]
+  home: A10/06-group-cohomology/02-grco-definition
+  prerequisites: [derived-functor, invariants-coinvariants]
+  mathlib: groupCohomology
+- id: bar-resolution
+  term:
+    en: bar resolution
+    vi: giải thức bar
+  forms:
+    en: [bar resolutions]
+  home: A10/06-group-cohomology/02-grco-definition
+  prerequisites: [group-cohomology, projective-resolution]
+  mathlib: Rep.barComplex
+- id: crossed-homomorphism
+  term:
+    en: crossed homomorphism
+    vi: đồng cấu chéo
+  forms:
+    en: [crossed homomorphisms, principal crossed homomorphism]
+    vi: [đồng cấu chéo chính]
+  home: A10/06-group-cohomology/02-grco-definition
+  prerequisites: [group-cohomology]
+- id: group-extension-abelian-kernel
+  term:
+    en: extension with abelian kernel
+    vi: mở rộng với hạt nhân abel
+  forms:
+    en: [extensions with abelian kernel]
+    vi: [các mở rộng với hạt nhân abel]
+  home: A10/06-group-cohomology/05-grco-h2
+  prerequisites: [group-extension, group-cohomology]
+- id: factor-set
+  term:
+    en: factor set
+    vi: hệ nhân tử
+  forms:
+    en: [factor sets]
+    vi: [các hệ nhân tử]
+  home: A10/06-group-cohomology/05-grco-h2
+  prerequisites: [group-extension-abelian-kernel]
+- id: restriction-group-cohomology
+  term:
+    en: restriction in group cohomology
+    vi: ánh xạ hạn chế trong đối đồng điều của nhóm
+  forms:
+    en: [restriction]
+    vi: [ánh xạ hạn chế, hạn chế]
+  home: A10/06-group-cohomology/06-grco-subgroups
+  prerequisites: [group-cohomology]
+- id: coinduced-module
+  term:
+    en: coinduced module
+    vi: môđun đối cảm sinh
+  forms:
+    en: [coinduced modules]
+    vi: [các môđun đối cảm sinh]
+  home: A10/06-group-cohomology/06-grco-subgroups
+  prerequisites: [group-cohomology]
+- id: shapiro-lemma
+  term:
+    en: Shapiro's lemma
+    vi: bổ đề Shapiro
+  home: A10/06-group-cohomology/06-grco-subgroups
+  prerequisites: [coinduced-module, restriction-group-cohomology]
+  mathlib: groupCohomology.coindIso
+- id: corestriction
+  term:
+    en: corestriction
+    vi: ánh xạ đối hạn chế
+  forms:
+    vi: [đối hạn chế]
+  home: A10/06-group-cohomology/06-grco-subgroups
+  prerequisites: [restriction-group-cohomology]
+- id: cup-product-group-cohomology
+  term:
+    en: cup product in group cohomology
+    vi: tích cup trong đối đồng điều của nhóm
+  home: A10/06-group-cohomology/07-grco-cup
+  prerequisites: [group-cohomology, bar-resolution]
+- id: discrete-module
+  term:
+    en: discrete module over a profinite group
+    vi: môđun rời rạc trên một nhóm profinite
+  forms:
+    en: [discrete $G$-module, discrete module, discrete modules]
+    vi: [$G$-môđun rời rạc, môđun rời rạc]
+  home: A10/06-group-cohomology/07-grco-cup
+  prerequisites: [group-cohomology]
+- id: galois-cohomology
+  term:
+    en: Galois cohomology
+    vi: đối đồng điều Galois
+  home: A10/06-group-cohomology/08-grco-galois
+  prerequisites: [discrete-module]
+- id: crossed-product-algebra
+  term:
+    en: crossed product algebra
+    vi: đại số tích chéo
+  forms:
+    en: [crossed product algebras, crossed product, crossed products]
+    vi: [các đại số tích chéo, tích chéo]
+  home: A10/06-group-cohomology/09-grco-brauer
+  prerequisites: [factor-set, central-simple-algebra]
+- id: lie-algebra-cohomology
+  term:
+    en: Lie algebra cohomology
+    vi: đối đồng điều của đại số Lie
+  forms:
+    en: [cohomology of a Lie algebra, cohomology of Lie algebras]
+    vi: [đối đồng điều đại số Lie]
+  home: A10/07-lie-hochschild/03-lieh-complex
+  prerequisites: [ext-functor, exterior-power]
+- id: chevalley-eilenberg-complex
+  term:
+    en: Chevalley-Eilenberg complex
+    vi: phức Chevalley-Eilenberg
+  forms:
+    en: [Chevalley-Eilenberg complexes]
+    vi: [các phức Chevalley-Eilenberg]
+  home: A10/07-lie-hochschild/03-lieh-complex
+  prerequisites: [lie-algebra-cohomology, exterior-power, koszul-complex]
+- id: whitehead-lemmas
+  term:
+    en: "Whitehead's lemmas"
+    vi: các bổ đề Whitehead
+  forms:
+    en: [lemmas of Whitehead]
+    vi: [các bổ đề của Whitehead]
+  home: A10/07-lie-hochschild/05-lieh-whitehead
+  prerequisites: [lie-algebra-cohomology]
+- id: enveloping-algebra-associative
+  term:
+    en: enveloping algebra of an associative algebra
+    vi: đại số bao của một đại số kết hợp
+  forms:
+    en: [enveloping algebras of associative algebras]
+    vi: [đại số bao của đại số kết hợp]
+  home: A10/07-lie-hochschild/06-lieh-hochschild
+  prerequisites: [bimodule]
+- id: hochschild-cohomology
+  term:
+    en: Hochschild cohomology
+    vi: đối đồng điều Hochschild
+  forms:
+    en: [Hochschild complex]
+    vi: [phức Hochschild]
+  home: A10/07-lie-hochschild/06-lieh-hochschild
+  prerequisites: [enveloping-algebra-associative, ext-functor]
+- id: derivation-into-module
+  term:
+    en: derivation into a bimodule
+    vi: phép suy dẫn vào một song môđun
+  forms:
+    en: [derivations into a bimodule]
+    vi: [các phép suy dẫn vào một song môđun]
+  home: A10/07-lie-hochschild/06-lieh-hochschild
+  prerequisites: [bimodule, hochschild-cohomology]
+- id: separable-algebra
+  term:
+    en: separable algebra
+    vi: đại số tách được
+  forms:
+    en: [separable algebras]
+    vi: [các đại số tách được]
+  home: A10/07-lie-hochschild/06-lieh-hochschild
+  prerequisites: [enveloping-algebra-associative, hochschild-cohomology, semisimple-ring]
+- id: square-zero-extension
+  term:
+    en: square zero extension
+    vi: "mở rộng có bình phương bằng $0$"
+  forms:
+    en: [square zero extensions]
+    vi: ["các mở rộng có bình phương bằng $0$"]
+  home: A10/07-lie-hochschild/07-lieh-deformation
+  prerequisites: [hochschild-cohomology]
+- id: first-order-deformation
+  term:
+    en: first order deformation
+    vi: biến dạng cấp một
+  forms:
+    en: [first order deformations]
+    vi: [các biến dạng cấp một]
+  home: A10/07-lie-hochschild/07-lieh-deformation
+  prerequisites: [hochschild-cohomology]
+- id: obstruction-class
+  term:
+    en: obstruction class
+    vi: lớp cản trở
+  forms:
+    en: [obstruction classes]
+    vi: [các lớp cản trở]
+  home: A10/07-lie-hochschild/07-lieh-deformation
+  prerequisites: [first-order-deformation]
+- id: hochschild-homology
+  term:
+    en: Hochschild homology
+    vi: đồng điều Hochschild
+  forms:
+    en: [Hochschild homology groups]
+    vi: [các nhóm đồng điều Hochschild]
+  home: A10/07-lie-hochschild/08-lieh-forms
+  prerequisites: [tor-functor, enveloping-algebra-associative]
+- id: spectral-sequence
+  term:
+    en: spectral sequence
+    vi: dãy phổ
+  forms:
+    en: [spectral sequences]
+    vi: [các dãy phổ]
+  home: A10/08-spectral-sequences/02-spsq-pages
+  prerequisites: [cochain-complex, abelian-category]
+  mathlib: CategoryTheory.SpectralSequence
+- id: page-spectral-sequence
+  term:
+    en: page of a spectral sequence
+    vi: trang của một dãy phổ
+  forms:
+    en: [page, pages]
+    vi: [trang, các trang]
+  home: A10/08-spectral-sequences/02-spsq-pages
+  prerequisites: [spectral-sequence]
+- id: exact-couple
+  term:
+    en: exact couple
+    vi: cặp khớp
+  forms:
+    en: [exact couples]
+    vi: [các cặp khớp]
+  home: A10/08-spectral-sequences/03-spsq-couples
+  prerequisites: [spectral-sequence, exact-sequence]
+- id: convergence-spectral-sequence
+  term:
+    en: convergence of a spectral sequence
+    vi: sự hội tụ của một dãy phổ
+  forms:
+    en: [converges, convergence]
+    vi: [hội tụ, sự hội tụ]
+  home: A10/08-spectral-sequences/04-spsq-convergence
+  prerequisites: [page-spectral-sequence]
+- id: edge-morphism
+  term:
+    en: edge morphism
+    vi: cấu xạ cạnh
+  forms:
+    en: [edge morphisms]
+    vi: [các cấu xạ cạnh]
+  home: A10/08-spectral-sequences/04-spsq-convergence
+  prerequisites: [convergence-spectral-sequence]
+- id: five-term-exact-sequence
+  term:
+    en: five-term exact sequence
+    vi: dãy khớp năm số hạng
+  forms:
+    en: [five-term sequence]
+    vi: [dãy năm số hạng]
+  home: A10/08-spectral-sequences/05-spsq-five-term
+  prerequisites: [edge-morphism]
+- id: extension-problem
+  term:
+    en: extension problem
+    vi: bài toán mở rộng
+  home: A10/08-spectral-sequences/06-spsq-extension
+  prerequisites: [convergence-spectral-sequence, short-exact-sequence]
+- id: multiplicative-spectral-sequence
+  term:
+    en: multiplicative spectral sequence
+    vi: dãy phổ nhân tính
+  forms:
+    en: [multiplicative spectral sequences]
+    vi: [các dãy phổ nhân tính]
+  home: A10/08-spectral-sequences/06-spsq-extension
+  prerequisites: [spectral-sequence, graded-ring]
+- id: cartan-eilenberg-resolution
+  term:
+    en: Cartan-Eilenberg resolution
+    vi: giải thức Cartan-Eilenberg
+  forms:
+    en: [Cartan-Eilenberg resolutions]
+    vi: [các giải thức Cartan-Eilenberg]
+  home: A10/10-grothendieck-spectral-sequence/02-grss-cartan-eilenberg
+  prerequisites: [cochain-complex, injective-object]
+- id: hyperderived-functor
+  term:
+    en: hyperderived functor
+    vi: hàm tử siêu dẫn xuất
+  forms:
+    en: [hyperderived functors]
+    vi: [các hàm tử siêu dẫn xuất]
+  home: A10/10-grothendieck-spectral-sequence/02-grss-cartan-eilenberg
+  prerequisites: [derived-functor, quasi-isomorphism]
+- id: grothendieck-spectral-sequence
+  term:
+    en: Grothendieck spectral sequence
+    vi: dãy phổ Grothendieck
+  forms:
+    en: [Grothendieck spectral sequences]
+    vi: [các dãy phổ Grothendieck]
+  home: A10/10-grothendieck-spectral-sequence/03-grss-theorem
+  prerequisites: [hyperderived-functor, cartan-eilenberg-resolution, convergence-spectral-sequence]
+- id: lyndon-hochschild-serre-sequence
+  term:
+    en: Lyndon-Hochschild-Serre spectral sequence
+    vi: dãy phổ Lyndon-Hochschild-Serre
+  forms:
+    en: [Hochschild-Serre spectral sequence]
+    vi: [dãy phổ Hochschild-Serre]
+  home: A10/10-grothendieck-spectral-sequence/04-grss-normal-subgroup
+  prerequisites: [grothendieck-spectral-sequence, group-cohomology, normal-subgroup]
+- id: inflation-restriction-sequence
+  term:
+    en: inflation-restriction sequence
+    vi: dãy nâng và hạn chế
+  forms:
+    en: [inflation-restriction sequences]
+    vi: [các dãy nâng và hạn chế]
+  home: A10/10-grothendieck-spectral-sequence/04-grss-normal-subgroup
+  prerequisites: [lyndon-hochschild-serre-sequence, five-term-exact-sequence]
+  mathlib: groupCohomology.H1InfRes
+- id: transgression-map
+  term:
+    en: transgression
+    vi: ánh xạ vượt
+  forms:
+    en: [transgressions]
+    vi: [các ánh xạ vượt]
+  home: A10/10-grothendieck-spectral-sequence/04-grss-normal-subgroup
+  prerequisites: [page-spectral-sequence, edge-morphism]
+- id: hopf-formula
+  term:
+    en: "Hopf's formula"
+    vi: công thức Hopf
+  forms:
+    en: [Hopf formula]
+    vi: [công thức của Hopf]
+  home: A10/10-grothendieck-spectral-sequence/06-grss-hopf
+  prerequisites: [lyndon-hochschild-serre-sequence]
+- id: leray-spectral-sequence
+  term:
+    en: Leray spectral sequence
+    vi: dãy phổ Leray
+  forms:
+    en: [Leray spectral sequences]
+    vi: [các dãy phổ Leray]
+  home: A10/10-grothendieck-spectral-sequence/07-grss-leray
+  prerequisites: [grothendieck-spectral-sequence, sheaf-cohomology, direct-image-sheaf]
+- id: cech-complex-cover
+  term:
+    en: Čech complex of an open cover
+    vi: phức Čech của một phủ mở
+  forms:
+    en: [Čech complex, Čech complexes]
+    vi: [phức Čech, các phức Čech]
+  home: A10/10-grothendieck-spectral-sequence/07-grss-leray
+  prerequisites: [cochain-complex, open-cover, sheaf]
+  mathlib: CategoryTheory.cechComplexFunctor
+- id: cech-to-derived-spectral-sequence
+  term:
+    en: Čech-to-derived spectral sequence
+    vi: dãy phổ từ Čech đến hàm tử dẫn xuất
+  home: A10/10-grothendieck-spectral-sequence/07-grss-leray
+  prerequisites: [cech-complex-cover, sheaf-cohomology]
+- id: filtered-complex
+  term:
+    en: filtered complex
+    vi: phức có lọc
+  forms:
+    en: [filtered complexes]
+    vi: [các phức có lọc]
+  home: A10/09-double-filtered/02-dbcx-filtered
+  prerequisites: [spectral-sequence, exact-couple]
+- id: bounded-filtration
+  term:
+    en: bounded filtration
+    vi: bộ lọc bị chặn
+  forms:
+    en: [bounded filtrations]
+    vi: [các bộ lọc bị chặn]
+  home: A10/09-double-filtered/02-dbcx-filtered
+  prerequisites: [filtered-complex, convergence-spectral-sequence]
+- id: spectral-sequence-double-complex
+  term:
+    en: spectral sequences of a double complex
+    vi: các dãy phổ của một phức kép
+  forms:
+    en: [spectral sequence of a double complex]
+    vi: [dãy phổ của một phức kép]
+  home: A10/09-double-filtered/03-dbcx-double
+  prerequisites: [filtered-complex, double-complex-commuting, total-complex]
+- id: change-of-rings-spectral-sequence
+  term:
+    en: change of rings spectral sequence
+    vi: dãy phổ đổi vành
+  forms:
+    en: [change of rings spectral sequences]
+    vi: [các dãy phổ đổi vành]
+  home: A10/09-double-filtered/05-dbcx-change-rings
+  prerequisites: [spectral-sequence-double-complex, tor-functor, ext-functor]
+- id: kunneth-spectral-sequence
+  term:
+    en: Künneth spectral sequence
+    vi: dãy phổ Künneth
+  forms:
+    en: [spectral sequence of Künneth]
+    vi: [các dãy phổ Künneth]
+  home: A10/09-double-filtered/06-dbcx-kunneth
+  prerequisites: [spectral-sequence-double-complex, tor-functor, kunneth-complexes, flat-module]
+- id: derived-category
+  term:
+    en: derived category
+    vi: phạm trù dẫn xuất
+  forms:
+    en: [derived categories]
+    vi: [các phạm trù dẫn xuất]
+  home: A10/12-derived-categories/02-dcat-definition
+  prerequisites: [verdier-quotient, homotopy-category-complexes, quasi-isomorphism]
+  mathlib: DerivedCategory
+- id: roof-morphism
+  term:
+    en: roof
+    vi: mái
+  forms:
+    en: [roofs]
+    vi: [các mái]
+  home: A10/12-derived-categories/02-dcat-definition
+  prerequisites: [derived-category]
+- id: k-injective-complex
+  term:
+    en: K-injective complex
+    vi: phức K-nội xạ
+  forms:
+    en: [K-injective complexes, K-injective, K-projective complex, K-projective complexes, K-projective]
+    vi: [các phức K-nội xạ, phức K-xạ ảnh, các phức K-xạ ảnh]
+  home: A10/12-derived-categories/05-dcat-unbounded
+  prerequisites: [acyclic-complex, hom-complex]
+  mathlib: CochainComplex.IsKInjective
+- id: hereditary-ring
+  term:
+    en: hereditary ring
+    vi: vành di truyền
+  forms:
+    en: [hereditary rings, hereditary]
+    vi: [các vành di truyền]
+  home: A10/12-derived-categories/06-dcat-hereditary
+  prerequisites: [projective-module]
+- id: t-structure
+  term:
+    en: t-structure
+    vi: t-cấu trúc
+  forms:
+    en: [t-structures]
+    vi: [các t-cấu trúc]
+  home: A10/12-derived-categories/07-dcat-t-structures
+  prerequisites: [triangulated-category, truncation-of-complex]
+  mathlib: CategoryTheory.Triangulated.TStructure
+- id: heart-of-t-structure
+  term:
+    en: heart of a t-structure
+    vi: tim của t-cấu trúc
+  forms:
+    en: [hearts of t-structures]
+    vi: [tim của các t-cấu trúc]
+  home: A10/12-derived-categories/07-dcat-t-structures
+  prerequisites: [t-structure]
+- id: perfect-complex
+  term:
+    en: perfect complex
+    vi: phức hoàn hảo
+  forms:
+    en: [perfect complexes]
+    vi: [các phức hoàn hảo]
+  home: A10/12-derived-categories/08-dcat-perfect
+  prerequisites: [derived-category, projective-module, compact-object-triangulated]
+- id: triangulated-category
+  term:
+    en: triangulated category
+    vi: phạm trù tam giác
+  forms:
+    en: [triangulated categories]
+    vi: [các phạm trù tam giác]
+  home: A10/11-triangulated-categories/02-tria-axioms
+  prerequisites: [additive-category, shift-of-complex, homotopy-category-complexes]
+- id: distinguished-triangle
+  term:
+    en: distinguished triangle
+    vi: tam giác phân biệt
+  forms:
+    en: [distinguished triangles]
+    vi: [các tam giác phân biệt]
+  home: A10/11-triangulated-categories/02-tria-axioms
+  prerequisites: [triangulated-category, cone-of-morphism]
+- id: octahedral-axiom
+  term:
+    en: octahedral axiom
+    vi: tiên đề bát diện
+  forms:
+    en: [axiom of the octahedron]
+    vi: [tiên đề về bát diện]
+  home: A10/11-triangulated-categories/02-tria-axioms
+  prerequisites: [distinguished-triangle]
+- id: homological-functor
+  term:
+    en: homological functor
+    vi: hàm tử đồng điều
+  forms:
+    en: [homological functors]
+    vi: [các hàm tử đồng điều]
+  home: A10/11-triangulated-categories/04-tria-homological
+  prerequisites: [distinguished-triangle, abelian-category]
+- id: triangulated-functor
+  term:
+    en: triangulated functor
+    vi: hàm tử tam giác
+  forms:
+    en: [triangulated functors]
+    vi: [các hàm tử tam giác]
+  home: A10/11-triangulated-categories/04-tria-homological
+  prerequisites: [distinguished-triangle, additive-functor]
+- id: compact-object-triangulated
+  term:
+    en: compact object
+    vi: vật compact
+  forms:
+    en: [compact objects]
+    vi: [các vật compact]
+  home: A10/11-triangulated-categories/04-tria-homological
+  prerequisites: [triangulated-category, coproduct]
+- id: localization-of-category
+  term:
+    en: localization of a category
+    vi: địa phương hóa của một phạm trù
+  forms:
+    en: [localizations of categories]
+    vi: [địa phương hóa của các phạm trù]
+  home: A10/11-triangulated-categories/05-tria-fractions
+  prerequisites: [category, functor]
+- id: calculus-of-fractions
+  term:
+    en: calculus of fractions
+    vi: phép tính phân thức
+  forms:
+    en: [calculus of right fractions]
+    vi: [các phép tính phân thức]
+  home: A10/11-triangulated-categories/05-tria-fractions
+  prerequisites: [localization-of-category]
+- id: thick-subcategory
+  term:
+    en: thick subcategory
+    vi: phạm trù con dày
+  forms:
+    en: [thick subcategories]
+    vi: [các phạm trù con dày]
+  home: A10/11-triangulated-categories/06-tria-verdier
+  prerequisites: [triangulated-category, full-subcategory]
+- id: verdier-quotient
+  term:
+    en: Verdier quotient
+    vi: thương Verdier
+  forms:
+    en: [Verdier quotients, quotient of Verdier]
+    vi: [các thương Verdier]
+  home: A10/11-triangulated-categories/06-tria-verdier
+  prerequisites: [thick-subcategory, calculus-of-fractions]
+- id: homotopy-colimit-sequence
+  term:
+    en: homotopy colimit of a sequence
+    vi: đối giới hạn đồng luân của một dãy
+  forms:
+    en: [homotopy colimits of sequences, telescope of a sequence]
+    vi: [đối giới hạn đồng luân của các dãy]
+  home: A10/11-triangulated-categories/07-tria-limits
+  prerequisites: [distinguished-triangle, filtered-colimit]
+- id: total-derived-functor
+  term:
+    en: total derived functor
+    vi: hàm tử dẫn xuất toàn phần
+  forms:
+    en: [total derived functors]
+    vi: [các hàm tử dẫn xuất toàn phần]
+  home: A10/13-total-derived-functors/02-tdrf-universal
+  prerequisites: [derived-category, derived-functor, triangulated-functor, left-kan-extension]
+- id: adapted-class
+  term:
+    en: adapted class for a functor
+    vi: lớp tương thích với một hàm tử
+  forms:
+    en: [adapted class, adapted classes]
+    vi: [lớp tương thích, các lớp tương thích]
+  home: A10/13-total-derived-functors/02-tdrf-universal
+  prerequisites: [total-derived-functor, quasi-isomorphism]
+- id: derived-hom
+  term:
+    en: derived Hom
+    vi: Hom dẫn xuất
+  forms:
+    en: [derived Hom complex]
+    vi: [phức Hom dẫn xuất]
+  home: A10/13-total-derived-functors/04-tdrf-hom-tensor
+  prerequisites: [total-derived-functor, hom-complex, k-injective-complex]
+- id: derived-tensor-product
+  term:
+    en: derived tensor product
+    vi: tích tensor dẫn xuất
+  forms:
+    en: [derived tensor products]
+    vi: [các tích tensor dẫn xuất]
+  home: A10/13-total-derived-functors/04-tdrf-hom-tensor
+  prerequisites: [total-derived-functor, tensor-product-of-complexes]
+- id: projection-formula-derived
+  term:
+    en: projection formula in the derived category
+    vi: công thức chiếu trong phạm trù dẫn xuất
+  home: A10/13-total-derived-functors/05-tdrf-duality
+  prerequisites: [derived-tensor-product]
+- id: tilting-module
+  term:
+    en: tilting module
+    vi: môđun nghiêng
+  forms:
+    en: [tilting modules]
+    vi: [các môđun nghiêng]
+  home: A10/13-total-derived-functors/07-tdrf-tilting
+  prerequisites: [derived-hom, derived-tensor-product, endomorphism-ring]
+- id: derived-equivalence
+  term:
+    en: derived equivalence
+    vi: tương đương dẫn xuất
+  forms:
+    en: [derived equivalences, derived equivalent]
+    vi: [các tương đương dẫn xuất]
+  home: A10/13-total-derived-functors/07-tdrf-tilting
+  prerequisites: [derived-category, triangulated-functor, morita-equivalence]
+- id: tilting-complex
+  term:
+    en: tilting complex
+    vi: phức nghiêng
+  forms:
+    en: [tilting complexes]
+    vi: [các phức nghiêng]
+  home: A10/13-total-derived-functors/07-tdrf-tilting
+  prerequisites: [tilting-module, perfect-complex]
+- id: dg-enhancement
+  term:
+    en: dg enhancement
+    vi: nâng cấp dg
+  forms:
+    en: [dg enhancements]
+    vi: [các nâng cấp dg]
+  home: A10/13-total-derived-functors/08-tdrf-beyond
+  prerequisites: [triangulated-category, hom-complex]

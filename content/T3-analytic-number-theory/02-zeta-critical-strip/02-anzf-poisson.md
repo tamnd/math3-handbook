@@ -6,10 +6,10 @@ The sum $\theta(t) = \sum_{n \in \mathbb{Z}} e^{-\pi n^2 t}$ is easy for large $
 
 ## A sum of shifts
 
-Let $f$ be a function on $\mathbb{R}$ that is small far from $0$. Add all its shifts by integers: $F(x) = \sum_{n \in \mathbb{Z}} f(n + x)$. This sum has the period $1$, so we can try to write it with the waves $e(nx)$. Which numbers stand before the waves? @fig:anzf-poisson shows an example with $f(x) = e^{-4\pi x^2}$. Three terms already give the sum to within $0.001$.
+Let $f$ be a function on $\mathbb{R}$ that is small far from $0$. Add all its shifts by integers: $F(x) = \sum_{n \in \mathbb{Z}} f(n + x)$. This sum has the period $1$, so we can try to write it with the waves $e(nx)$. Which numbers stand before the waves? @fig:anzf-poisson shows an example with $f(x) = e^{-4\pi x^2}$. The constant term and the waves with $n = \pm 1$ and $n = \pm 2$ already give the sum to within $0.001$.
 
 ::: figure fig:anzf-poisson {fig=t3-anzf-poisson width=0.95}
-Left: the shifts $f(n + x)$ of $f(x) = e^{-4\pi x^2}$ (thin) and their sum $F(x)$ (thick). Right: $F(x)$ (thick) with the Fourier sum of $1$ term (dotted), $2$ terms (dashed) and $3$ terms (thin). The largest gaps are $0.5000$, $0.0441$ and $0.0009$.
+Left: the shifts $f(n + x)$ of $f(x) = e^{-4\pi x^2}$ (thin) and their sum $F(x)$ (thick). Right: $F(x)$ (thick) with the Fourier sum of $1$ term (dotted), $2$ terms (dashed) and $3$ terms (thin). Here the waves $n$ and $-n$ count as one term. The largest gaps are $0.5000$, $0.0441$ and $0.0009$.
 :::
 
 For an integrable function $f$ write $\hat f(\xi) = \int_{-\infty}^{\infty} f(x) \, e(-\xi x) \, dx$. For a continuous function $G$ of period $1$ the numbers $c_k = \int_0^1 G(x) \, e(-kx) \, dx$ are its Fourier coefficients. If they are small, they determine $G$.

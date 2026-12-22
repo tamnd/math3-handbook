@@ -1,7 +1,7 @@
 ---
 title: "Các ước lượng tuyến tính không chệch"
 source: content/P2-statistics/12-normal-linear-model/02-nlm-linear-unbiased.md
-source_hash: "70907fcb"
+source_hash: "0c88339c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Trong mục này và mục sau, chỉ hai điều kiện đầu của @def:nlm-n
 Một ước lượng của $\theta = \mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ là tuyến tính nếu nó có dạng $\mathbf{c}^{\mathsf T}\mathbf{Y}$ với một vectơ cố định $\mathbf{c} \in \mathbb{R}^n$. Nó là một **ước lượng tuyến tính không chệch** nếu thêm vào đó $E\,\mathbf{c}^{\mathsf T}\mathbf{Y} = \mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ với mọi $\boldsymbol{\beta} \in \mathbb{R}^p$.
 :::
 
+::: lean def:nlm-linear-unbiased
+:::
+
 Kỳ vọng là $E\,\mathbf{c}^{\mathsf T}\mathbf{Y} = \mathbf{c}^{\mathsf T}X\boldsymbol{\beta}$. Nó bằng $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ với mọi $\boldsymbol{\beta}$ khi và chỉ khi hai hàm tuyến tính trùng nhau, tức là
 $$ X^{\mathsf T}\mathbf{c} = \mathbf{a} . $$ {#eq:nlm-unbiased}
 Phương sai là $\operatorname{Var}\mathbf{c}^{\mathsf T}\mathbf{Y} = \mathbf{c}^{\mathsf T}(\sigma^2 I_n)\mathbf{c} = \sigma^2\lVert \mathbf{c} \rVert^2$. Vậy việc so sánh các ước lượng tuyến tính không chệch là một bài toán hình học: trong các vectơ $\mathbf{c}$ thỏa @eq:nlm-unbiased, hãy tìm vectơ ngắn nhất.
 
 ::: definition def:nlm-blue (Ước lượng tuyến tính không chệch tốt nhất)
 Một ước lượng tuyến tính không chệch $\mathbf{c}_*^{\mathsf T}\mathbf{Y}$ của $\theta$ là **ước lượng tuyến tính không chệch tốt nhất** nếu $\operatorname{Var}\mathbf{c}_*^{\mathsf T}\mathbf{Y} \le \operatorname{Var}\mathbf{c}^{\mathsf T}\mathbf{Y}$ với mọi ước lượng tuyến tính không chệch $\mathbf{c}^{\mathsf T}\mathbf{Y}$ của $\theta$ và mọi giá trị của $\boldsymbol{\beta}$ và $\sigma^2$.
+:::
+
+::: lean def:nlm-blue
 :::
 
 Tên viết tắt là BLUE. Vì mọi ước lượng trong lớp đều không chệch, phương sai nhỏ nhất cũng là [[mean-squared-error|sai số bình phương trung bình]] nhỏ nhất trong lớp.
@@ -46,6 +52,9 @@ Khi $X$ có hạng $p$, mọi hàm tuyến tính $\mathbf{a}^{\mathsf T}\boldsym
 Một hàm tuyến tính $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ là một **hàm ước lượng được** nếu nó có ít nhất một ước lượng tuyến tính không chệch.
 :::
 
+::: lean def:nlm-estimable
+:::
+
 ::: proposition prop:nlm-estimable (Những hàm nào ước lượng được)
 Cho $X$ là một ma trận $n \times p$ có hạng bất kỳ.
 
@@ -56,6 +65,9 @@ Cho $X$ là một ma trận $n \times p$ có hạng bất kỳ.
 ::: proof
 1. Theo @eq:nlm-unbiased, một $\mathbf{c}$ không chệch tồn tại khi và chỉ khi $\mathbf{a} = X^{\mathsf T}\mathbf{c}$ với một $\mathbf{c}$ nào đó, tức là khi $\mathbf{a}$ là một tổ hợp của các hàng của $X$.
 2. Viết $\mathbf{a} = X^{\mathsf T}\mathbf{c}$. Khi đó $\mathbf{a}^{\mathsf T}\mathbf{b} = \mathbf{c}^{\mathsf T}X\mathbf{b}$. Mọi nghiệm $\mathbf{b}$ của hệ phương trình chuẩn cho cùng một vectơ $X\mathbf{b}$, là hình chiếu trực giao của $\mathbf{y}$ lên không gian cột (@prop:lsq-projection). Vậy $\mathbf{a}^{\mathsf T}\mathbf{b}$ không phụ thuộc vào việc chọn $\mathbf{b}$.
+:::
+
+::: lean prop:nlm-estimable
 :::
 
 ::: example ex:nlm-two-groups (Hai nhóm với quá nhiều hệ số)

@@ -12,6 +12,9 @@ $$ p(t) = \sup_{\theta \in \Theta_0} P_\theta(T \ge t) . $$
 For a simple null $\Theta_0 = \{\theta_0\}$, it is the chance under $H_0$ of a value of $T$ at least as extreme as the one observed.
 :::
 
+::: lean def:hyt-p-value
+:::
+
 S22 met the p-value as the chance of a result as extreme as the observed one, if the null is true. The definition here adds the supremum, which handles a composite null.
 
 The p-value is the smallest level at which the data reject. The test with the region $R_c$ has the size $\alpha(c) = \sup_{\Theta_0} P_\theta(T \ge c)$, a nonincreasing function of $c$. The data reject at the level $\alpha$ when $t \ge c$ for some $c$ with $\alpha(c) \le \alpha$. The choice $c = t$ is the largest one that still rejects, and its size is $\alpha(t) = p(t)$. So the data reject at the level $\alpha$ exactly when $p(t) \le \alpha$.

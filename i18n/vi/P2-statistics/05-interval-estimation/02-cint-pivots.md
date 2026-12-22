@@ -1,7 +1,7 @@
 ---
 title: Đại lượng trục
 source: content/P2-statistics/05-interval-estimation/02-cint-pivots.md
-source_hash: "d8f9e072"
+source_hash: "1405cde4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Khoảng của @ex:cint-uniform-max đến từ một đại lượng, $\frac{M}
 
 ::: definition def:cint-pivot (Đại lượng trục)
 Một **đại lượng trục** là một hàm $Q(X, \theta)$ của dữ liệu và tham số sao cho phân phối của nó dưới $P_\theta$ là như nhau với mọi $\theta \in \Theta$, và đã biết.
+:::
+
+::: lean def:cint-pivot
 :::
 
 Một đại lượng trục không phải là một thống kê, vì nó chứa $\theta$. Với một mẫu chuẩn có $\sigma$ đã biết, $\frac{\sqrt n(\bar X_n - \mu)}{\sigma}$ là một đại lượng trục có phân phối $\mathcal N(0, 1)$. Khi $\sigma$ chưa biết, ta thay nó bằng $S_n$: theo @cor:sdist-t-normal-sample, $\frac{\sqrt n(\bar X_n - \mu)}{S_n}$ có phân phối $t(n - 1)$ với mọi $\mu$ và $\sigma$.
@@ -24,6 +27,9 @@ là một tập tin cậy có mức chính xác $1 - \alpha$. Nếu $\theta \map
 Với mọi $\theta$, các biến cố $\{\theta \in C(X)\}$ và $\{a \le Q(X, \theta) \le b\}$ là một. Dưới $P_\theta$, biến $Q(X, \theta)$ có hàm phân phối $G$, và hàm này liên tục, nên $P(Q = a) = 0$ và
 $$ P_\theta(\theta \in C(X)) = G(b) - G(a) = 1 - \alpha_2 - \alpha_1 = 1 - \alpha . $$
 Nếu $Q(x, \cdot)$ liên tục và tăng ngặt, thì tập các $\theta$ với $a \le Q(x, \theta) \le b$ là khoảng nằm giữa các nghiệm của $Q(x, \theta) = a$ và $Q(x, \theta) = b$, cắt theo $\Theta$. Một $Q$ giảm cũng vậy, với hai đầu mút đổi chỗ cho nhau.
+:::
+
+::: lean thm:cint-pivot-interval
 :::
 
 Lựa chọn thường dùng là $\alpha_1 = \alpha_2 = \frac\alpha2$, hai đuôi bằng nhau. @fig:cint-pivot cho thấy bước đi từ phân phối của đại lượng trục đến khoảng, với đại lượng trục $t$.

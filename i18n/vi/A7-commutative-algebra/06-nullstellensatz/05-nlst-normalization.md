@@ -1,7 +1,7 @@
 ---
 title: "Chuẩn hóa Noether"
 source: content/A7-commutative-algebra/06-nullstellensatz/05-nlst-normalization.md
-source_hash: "389513cc"
+source_hash: "c2d7c70c"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$ \alpha_n + \alpha_1 r + \alpha_2 r^2 + \dots + \alpha_{n-1} r^{n-1} . $$
 Vì $0 \leq \alpha_i < r$, các số mũ $\alpha_n, \alpha_1, \dots, \alpha_{n-1}$ là các chữ số của số này trong cơ số $r$. Vậy các đơn thức khác nhau của $f$ cho các bậc khác nhau. Bậc lớn nhất $s$ chỉ xuất hiện ở một đơn thức, và hệ số của đơn thức đó trong $f$ là hằng số $c$.
 :::
 
+::: lean lem:nlst-monic
+:::
+
 ::: algorithm alg:nlst-normalize (Một phép đổi biến tuyến tính làm cho $f$ monic theo $x_n$)
 Đầu vào: một đa thức khác không $f \in \mathbb{Q}[x_1, \dots, x_n]$ có bậc toàn phần $e$, với $n \leq 4$. Đầu ra: các số nguyên $c_1, \dots, c_{n-1}$ và đa thức $g$ mà phép thế $x_i \mapsto x_i + c_i x_n$ tạo ra từ $f$, với hệ số hằng tại $x_n^e$.
 
@@ -76,12 +79,18 @@ $$ 0 = f(b_1 + c_1 a_n, \dots, b_{n-1} + c_{n-1} a_n, a_n) = c\,a_n^e + (\text{c
 với hệ số trong $A'$. Chia cho $c$, ta thấy $a_n$ nguyên trên $A'$. Vậy $A = A'[a_n]$ là một đại số hữu hạn trên $A'$. Theo giả thiết quy nạp, $A'$ hữu hạn trên một vành đa thức $k[y_1, \dots, y_d]$ với $d \leq n - 1$, trong đó các $y_j$ là tổ hợp tuyến tính của các $b_i$, do đó của các $a_i$. Một đại số hữu hạn trên một đại số hữu hạn là hữu hạn, nên $A$ hữu hạn trên $k[y_1, \dots, y_d]$.
 :::
 
+::: lean thm:nlst-noether-normalization
+:::
+
 ::: proposition prop:nlst-finite-field-normalization (Chuẩn hóa trên một trường bất kỳ)
 Cho $k$ là một trường bất kỳ và $A = k[a_1, \dots, a_n]$ là một đại số afin với $A \neq 0$. Có các phần tử $y_1, \dots, y_d \in A$ với $0 \leq d \leq n$, độc lập đại số trên $k$, sao cho $A$ là một đại số hữu hạn trên $k[y_1, \dots, y_d]$.
 :::
 
 ::: proof
 Lặp lại chứng minh của định lý với phần 2 của @lem:nlst-monic. Trong bước quy nạp, đặt $b_i = a_i - a_n^{r^i}$ với $i < n$. Quan hệ $f(a_1, \dots, a_n) = 0$ trở thành một phương trình cho $a_n$ với hệ số trong $A' = k[b_1, \dots, b_{n-1}]$ và hệ số cao nhất là một hằng số khác không $c$. Bậc $s$ của nó theo $a_n$ là dương, vì $c \neq 0$ trong $A$. Phần còn lại không đổi, chỉ khác là các $y_j$ là các đa thức theo các $a_i$ và không nhất thiết tuyến tính.
+:::
+
+::: lean prop:nlst-finite-field-normalization
 :::
 
 ::: example ex:nlst-f2 (Không có phép chuẩn hóa tuyến tính trên $\mathbb{F}_2$)
@@ -98,6 +107,9 @@ là toàn ánh, và mỗi điểm của $k^d$ chỉ có hữu hạn tạo ảnh.
 
 ::: proof
 Trường $k$ là vô hạn (nếu nó hữu hạn thì $1 + \prod_{c \in k}(x - c)$ không có nghiệm trong $k$, trái với A5, @def:aclo-closed). Theo @thm:nlst-noether-normalization, $A = k[X]$ hữu hạn trên một vành đa thức $P' = k[y_1, \dots, y_d]$, trong đó $y_j$ là lớp của một dạng tuyến tính $\ell_j$. Cho $b \in k^d$, và cho $\mathfrak{n}_b \subseteq P'$ là iđêan tối đại của nó. Các điểm $a \in X$ là các iđêan tối đại của $A$, và giao của iđêan tối đại của $a$ với $P'$ gồm các đa thức triệt tiêu tại $\pi(a)$. Vậy các điểm nằm trên $b$ là các iđêan tối đại của $A$ nằm trên $\mathfrak{n}_b$. Theo @thm:intx-lying-over có một iđêan nguyên tố của $A$ nằm trên $\mathfrak{n}_b$, và nó là tối đại theo @prop:intx-field. Vậy $\pi$ là toàn ánh. Các iđêan tối đại nằm trên $\mathfrak{n}_b$ là các iđêan tối đại của $A/\mathfrak{n}_b A$. Đây là một đại số hữu hạn trên $P'/\mathfrak{n}_b = k$, nên nó có hữu hạn iđêan tối đại, theo @prop:nart-finite-algebra.
+:::
+
+::: lean prop:nlst-projection
 :::
 
 ::: check chk:nlst-normalization

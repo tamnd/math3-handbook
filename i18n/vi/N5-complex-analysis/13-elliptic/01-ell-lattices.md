@@ -1,7 +1,7 @@
 ---
 title: Dàn và chu kỳ
 source: content/N5-complex-analysis/13-elliptic/01-ell-lattices.md
-source_hash: "c5f85623"
+source_hash: "66ff90d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Nói riêng, một tập bị chặn chỉ chứa hữu hạn điểm của $\La
 
 ::: proof
 Khoảng cách từ $m \omega_1 + n \omega_2$ tới đường thẳng $\mathbb{R} \omega_1$ là chiều cao của một hình bình hành có đáy $|\omega_1|$ và diện tích $|n| A$, nên nó bằng $|n| A / |\omega_1|$. Tương tự, khoảng cách tới đường thẳng $\mathbb{R} \omega_2$ là $|m| A / |\omega_2|$. Môđun của một điểm ít nhất bằng khoảng cách từ nó tới bất kỳ đường thẳng nào qua $0$, nên $|m \omega_1 + n \omega_2| \ge \max(|n| A / |\omega_1|, |m| A / |\omega_2|) \ge h \max(|m|, |n|)$. Một đĩa bán kính $R$ chỉ có thể chứa $m \omega_1 + n \omega_2$ nếu $\max(|m|, |n|) \le R / h$, và điều này chỉ cho phép hữu hạn cặp.
+:::
+
+::: lean lem:ell-lattice-bound
 :::
 
 Các cơ sở khác nhau có thể sinh ra cùng một dàn. Cặp $(\omega_1 + \omega_2, \omega_2)$ sinh ra cùng dàn với $(\omega_1, \omega_2)$, nhưng $(2\omega_1, \omega_2)$ sinh ra một dàn nhỏ hơn. @sec:ell-modular mô tả mọi cơ sở của một dàn.

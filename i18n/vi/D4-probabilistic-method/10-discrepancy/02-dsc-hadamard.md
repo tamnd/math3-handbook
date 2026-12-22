@@ -1,7 +1,7 @@
 ---
 title: "Các cận dưới"
 source: content/D4-probabilistic-method/10-discrepancy/02-dsc-hadamard.md
-source_hash: "416d9c89"
+source_hash: "ef15afee"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:dsc-hadamard (Ma trận Hadamard)
 Cho $n \ge 1$. Ta gọi **ma trận Hadamard** cấp $n$ là một ma trận cỡ $n \times n$, ký hiệu là $H$, có các phần tử thuộc $\{-1, 1\}$ sao cho $H^{\mathsf T} H = n I$.
+:::
+
+::: lean def:dsc-hadamard
 :::
 
 Điều kiện này nói rằng hai cột khác nhau của $H$ trùng nhau ở đúng một nửa số phần tử. Ma trận $Q = H/\sqrt{n}$ có $Q^{\mathsf T} Q = I$, nên nó là một [[orthogonal-matrix|ma trận trực giao]] (@def:orthogonal-matrix). Theo @prop:orthogonal-matrix, ta cũng có $H H^{\mathsf T} = n I$, và

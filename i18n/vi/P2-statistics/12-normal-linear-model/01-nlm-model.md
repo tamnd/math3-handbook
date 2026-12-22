@@ -1,7 +1,7 @@
 ---
 title: "Mô hình tuyến tính chuẩn"
 source: content/P2-statistics/12-normal-linear-model/01-nlm-model.md
-source_hash: "a85337f4"
+source_hash: "023599d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Chương 10 chỉ dùng sai số có phân phối chuẩn ở cuối, để tìm
 Cho $X$ là một ma trận $n \times p$ đã biết có hạng $p$, với $p < n$. **Mô hình tuyến tính chuẩn** nói rằng
 $$ \mathbf{Y} = X\boldsymbol{\beta} + \boldsymbol{\varepsilon} , \qquad \boldsymbol{\varepsilon} \sim \mathcal{N}_n(\mathbf{0}, \sigma^2 I_n) , $$
 với các tham số chưa biết $\boldsymbol{\beta} \in \mathbb{R}^p$ và $\sigma^2 > 0$. Một cách tương đương, $\mathbf{Y} \sim \mathcal{N}_n(X\boldsymbol{\beta}, \sigma^2 I_n)$.
+:::
+
+::: lean def:nlm-normal-linear-model
 :::
 
 Đây là [[linear-regression-model|mô hình hồi quy tuyến tính]] của @def:ols-linear-model với sai số có phân phối chuẩn. [[design-matrix|Ma trận thiết kế]] $X$ cố định. Khi các biến hồi quy ngẫu nhiên, như trong một cuộc điều tra, ta làm việc có điều kiện theo các giá trị quan sát được của chúng, và mọi phát biểu của chương đều đúng khi đã biết $X$.

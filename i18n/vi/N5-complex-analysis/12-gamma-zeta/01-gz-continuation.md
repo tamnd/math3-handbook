@@ -1,7 +1,7 @@
 ---
 title: Thác triển giải tích
 source: content/N5-complex-analysis/12-gamma-zeta/01-gz-continuation.md
-source_hash: "eccb4c71"
+source_hash: "70419fb4"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Cho $\gamma \colon [0, 1] \to \mathbb{C}$ là một [[path|đường đi]]. Mộ
 2. $(f_{j+1}, D_{j+1})$ là một thác triển trực tiếp của $(f_j, D_j)$ với $j < n$.
 
 Ta nói rằng $(f_n, D_n)$ nhận được từ $(f_0, D_0)$ bằng thác triển dọc $\gamma$.
+:::
+
+::: lean def:gz-continuation-path
 :::
 
 Điểm $\gamma(s_{j+1})$ nằm trong $D_j$ và trong $D_{j+1}$, nên hai đĩa giao nhau. @fig:gz-chain cho thấy một dãy như vậy. Ở đây mỗi phần tử là một chuỗi lũy thừa, và mỗi đĩa nằm trong đĩa hội tụ của chuỗi tại tâm của nó.

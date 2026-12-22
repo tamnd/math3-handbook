@@ -12,6 +12,9 @@ $$ \hat b_J = (n - 1)\big( \hat\theta_{(\cdot)} - \hat\theta \big) , \qquad v_J 
 The bias-corrected estimate is $\hat\theta_J = \hat\theta - \hat b_J = n\hat\theta - (n - 1)\hat\theta_{(\cdot)}$, and $\sqrt{v_J}$ is the jackknife standard error.
 :::
 
+::: lean def:boot-jackknife
+:::
+
 The factors $n - 1$ look strange. The leave-one-out estimates are much closer to each other than independent copies of $\hat\theta$ would be, because any two of them share $n - 2$ values. The factors make up for that, as the next two results show.
 
 ::: algorithm alg:boot-jackknife (Jackknife)
@@ -53,6 +56,9 @@ Each $\hat\theta_{(i)}$ is the statistic of $n - 1$ i.i.d. values, so $E\, \hat\
 $$ E\, \hat\theta_J = n\theta + a + \frac bn - (n - 1)\theta - a - \frac{b}{n-1} = \theta + b\Big( \frac1n - \frac{1}{n-1} \Big) = \theta - \frac{b}{n(n-1)} . $$
 :::
 
+::: lean thm:boot-jackknife-bias
+:::
+
 The plug-in variance has $E\, \hat\sigma_n^2 = \sigma^2 - \frac{\sigma^2}{n}$ by @prop:boot-plug-in-variance, so $a = -\sigma^2$ and $b = 0$, and its jackknife correction is unbiased. @exr:boot-jackknife-variance shows that it is exactly $S_n^2$.
 
 ## The variance
@@ -66,6 +72,9 @@ For $\hat\theta = \bar x$, the jackknife bias estimate is 0 and $v_J = \frac{s^2
 ::: proof
 Without $x_i$ the mean is $\hat\theta_{(i)} = \frac{n\bar x - x_i}{n - 1}$. The mean of these values is $\frac{n\bar x - \bar x}{n-1} = \bar x$, so $\hat b_J = 0$. Also $\hat\theta_{(i)} - \bar x = \frac{\bar x - x_i}{n - 1}$, so
 $$ v_J = \frac{n-1}{n} \sum_{i=1}^n \frac{(x_i - \bar x)^2}{(n-1)^2} = \frac1n \cdot \frac{1}{n-1} \sum_{i=1}^n (x_i - \bar x)^2 = \frac{s^2}{n} . $$
+:::
+
+::: lean prop:boot-jackknife-mean
 :::
 
 For the sleep data, the leave-one-out means are $\frac{15.8 - x_i}{9}$, from 1.24 to 1.76, and the jackknife standard error is $\frac{s}{\sqrt{10}} = 0.389$. For smooth statistics, such as a ratio of means or a correlation, the jackknife and the bootstrap standard errors are close. Efron described the jackknife as a linear approximation to the bootstrap [@efron1979, p. 1]. @fig:boot-jackknife shows the leave-one-out means of the sleep data, and also the medians.

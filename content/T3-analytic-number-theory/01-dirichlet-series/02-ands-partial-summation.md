@@ -28,7 +28,7 @@ Let $g(x) > 0$. We write $f(x) = O(g(x))$ for $x \ge x_0$ if there is a constant
 Three rules are used again and again. Each one follows from the definition.
 
 - If $f(t) = O(g(t))$ for $t \ge x_0$, then $\int_{x_0}^x f(t)\, dt = O\big( \int_{x_0}^x g(t)\, dt \big)$. The same holds for a sum.
-- If $\int_{x_0}^\infty g(t)\, dt$ converges, then $\int_{x_0}^x f(t)\, dt = c + O\big( \int_x^\infty g(t)\, dt \big)$ with the constant $c = \int_{x_0}^\infty f(t)\, dt$. This is how a constant such as $\gamma$ appears.
+- If $f(t) = O(g(t))$ for $t \ge x_0$ and $\int_{x_0}^\infty g(t)\, dt$ converges, then $\int_{x_0}^x f(t)\, dt = c + O\big( \int_x^\infty g(t)\, dt \big)$ with the constant $c = \int_{x_0}^\infty f(t)\, dt$. This is how a constant such as $\gamma$ appears.
 - If $f(x) = O(g(x))$ and $g$ is bounded, then $e^{f(x)} = 1 + O(g(x))$.
 
 ::: pitfall pit:ands-exponential

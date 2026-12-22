@@ -1,7 +1,7 @@
 ---
 title: "Các ellipsoid tin cậy"
 source: content/P2-statistics/12-normal-linear-model/08-nlm-ellipsoids.md
-source_hash: "1870c168"
+source_hash: "45f06034"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Viết $G = (X^{\mathsf T}X)^{-1}$, như trong @sec:nlm-f-test.
 Trong mô hình tuyến tính chuẩn, **ellipsoid tin cậy** cho $\boldsymbol{\beta}$ ở mức $1 - \alpha$ là tập
 $$ E_\alpha = \big\{\mathbf{b} \in \mathbb{R}^p : (\hat{\boldsymbol{\beta}} - \mathbf{b})^{\mathsf T}X^{\mathsf T}X(\hat{\boldsymbol{\beta}} - \mathbf{b}) \le p\,s^2F_{p, n-p, \alpha}\big\} . $$ {#eq:nlm-ellipsoid}
 Với $q$ tổ hợp độc lập $C\boldsymbol{\beta}$, ellipsoid là $\{\mathbf{d} \in \mathbb{R}^q : (C\hat{\boldsymbol{\beta}} - \mathbf{d})^{\mathsf T}M^{-1}(C\hat{\boldsymbol{\beta}} - \mathbf{d}) \le q\,s^2F_{q, n-p, \alpha}\}$, với $M = CGC^{\mathsf T}$.
+:::
+
+::: lean def:nlm-confidence-ellipsoid
 :::
 
 ::: proposition prop:nlm-ellipsoid (Ellipsoid có độ phủ đúng)
