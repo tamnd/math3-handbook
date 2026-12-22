@@ -42,7 +42,7 @@ def hidden_edges(u, v, w, view):
 
 
 def box(c, u, v, w, view, skip_origin: bool = True, width: float = 0.4):
-    """The twelve edges of the parallelepiped on u, v, w: the hidden ones dashed in grey, the others in ink. With
+    """The twelve edges of the parallelepiped on u, v, w: the hidden ones dotted in grey, the others in ink. With
     skip_origin the three edges at the origin are left out, for arrows drawn on top."""
     cs = corners(u, v, w)
     hid = hidden_edges(u, v, w, view)

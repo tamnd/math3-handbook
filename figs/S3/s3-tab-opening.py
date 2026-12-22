@@ -1,6 +1,6 @@
 """S3, Chapter 3, fig:tab-opening. The opening story: 6 pairs of shoes by the classroom door.
 
-Method: a shoe is seen from above: a rounded sole (a polygon from an oval and a narrower heel) with a lace line; a left shoe is the mirror of a right shoe, and the two shoes of a pair stand close together. The code counts the shoes it draws and checks 12.
+Method: a shoe is seen from above: a rounded sole (a polygon from an oval and a narrower heel) with two lace lines; a left shoe is the mirror of a right shoe, and the two shoes of a pair stand close together. The code counts the shoes it draws and checks 12.
 """
 import numpy as np
 

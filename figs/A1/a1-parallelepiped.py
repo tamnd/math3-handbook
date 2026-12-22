@@ -2,7 +2,7 @@
 
 The method: the program computes v x w = (3, -1.5, -0.5) and u . (v x w) = 6, the base area |u x v| = 4 and the
 height of w over the base, 1.5, and checks 4 * 1.5 = 6. With the camera of the figure it finds the edges whose two
-faces turn away from the eye and draws them dashed.
+faces turn away from the eye and draws them dotted, in grey.
 """
 
 import numpy as np

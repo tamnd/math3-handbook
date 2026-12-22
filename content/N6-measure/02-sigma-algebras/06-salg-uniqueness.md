@@ -32,10 +32,10 @@ $$ \mu(E) = \lim_n \mu(E \cap X_n) = \lim_n \nu(E \cap X_n) = \nu(E) . $$
 
 ## Measures on the line
 
-@fig:salg-uniqueness shows the case that matters most. For a finite measure $\mu$ on $\mathcal{B}(\mathbb{R})$ let $F(x) = \mu((-\infty, x])$. The right panel shows such an $F$: it increases, and a point mass makes it jump. The measure of $(a, b]$ is the rise $F(b) - F(a)$ of the graph.
+@fig:salg-uniqueness shows the case that matters most. For a finite measure $\mu$ on $\mathcal{B}(\mathbb{R})$ let $F(x) = \mu((-\infty, x])$. Panel (b) shows such an $F$: it increases, and a point mass makes it jump. The measure of $(a, b]$ is the rise $F(b) - F(a)$ of the graph.
 
 ::: figure fig:salg-uniqueness {fig=n6-salg-uniqueness width=0.95}
-Left: three half-lines $(-\infty, x_1]$, $(-\infty, x_2]$, $(-\infty, x_3]$. They form a π-system that generates the Borel sets. Right: the function $F(x) = \mu((-\infty, x])$ of a measure with a smooth part and a point mass, where $F$ jumps. The measure of $(a, b]$ is the rise $F(b) - F(a)$.
+(a) Three half-lines $(-\infty, x_1]$, $(-\infty, x_2]$, $(-\infty, x_3]$. They form a π-system that generates the Borel sets. (b) The function $F(x) = \mu((-\infty, x])$ of a measure with a smooth part and a point mass, where $F$ jumps. The measure of $(a, b]$ is the rise $F(b) - F(a)$.
 :::
 
 ::: corollary cor:salg-line (Measures on the line)

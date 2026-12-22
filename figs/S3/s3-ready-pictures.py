@@ -1,6 +1,6 @@
 """S3, front matter (Are you ready?), fig:s3-ready. Three pictures for the test: (a) base ten blocks for 346, (b) a clock at 4:35, (c) the coins 10, 10, 5, 2 and 1, worth 28, in two rows.
 
-Method: (a) blocks() of the kit with 3 flats, 4 rods and 6 cubes; (b) clock() at 4:35, so the minute hand points to the 7; (c) one coin() for each value in a row. The code checks the sums of the answers.
+Method: (a) blocks() of the kit with 3 flats, 4 rods and 6 cubes; (b) clock() at 4:35, so the minute hand points to the 7; (c) one coin() for each value, 10, 10 and 5 in the top row and 2 and 1 in the bottom row. The code checks the sums of the answers.
 """
 from mhb.figlib import FULL, figure
 from mhb.figlib.school import kid

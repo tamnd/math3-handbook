@@ -1,4 +1,4 @@
-"""S3, Chapter 5, fig:mt-nines. (a) 4 rods of ten with the top square of each rod white, so each rod shows 9: 4 x 9 = 40 - 4 = 36. (b) The table of 9, from 1 x 9 = 9 to 10 x 9 = 90, in one column.
+"""S3, Chapter 5, fig:mt-nines. (a) 4 rods of ten with the top square of each rod white, so each rod shows 9, and 40 - 4 = 36 under the rods (this is 4 x 9). (b) The table of 9, from 1 x 9 = 9 to 10 x 9 = 90, in one column.
 
 Method: rod() of the kit, then a white square drawn over the top square of each rod. The table is ten labels, one under the other. The code checks that the full squares are 36 and that the digits of each product up to 9 x 9 add up to 9.
 """
