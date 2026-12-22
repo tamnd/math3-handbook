@@ -2,7 +2,7 @@
 title: Computing norms
 ---
 
-How large is the norm of a given matrix $A$ from $\ell^p$ to $\ell^q$? Three cases have formulas. From $\ell^1$ to $\ell^q$ it is the largest $\ell^q$ norm of a column, from $\ell^p$ to $\ell^\infty$ it is the largest $\ell^{p'}$ norm of a row, and from $\ell^2$ to $\ell^2$ it is the largest singular value. In general $\lVert Ax \rVert_q$ can have many local maxima on the unit sphere of $\ell^p$. The method below goes up from a start.
+How large is the norm of a given matrix $A$ from $\ell^p$ to $\ell^q$? Three cases have formulas. From $\ell^1$ to $\ell^q$ it is the largest $\ell^q$ norm of a column. From $\ell^p$ to $\ell^\infty$ it is the largest $\ell^{p'}$ norm of a row. From $\ell^2$ to $\ell^2$ it is the largest singular value. In general $\lVert Ax \rVert_q$ can have many local maxima on the unit sphere of $\ell^p$.
 
 For a vector $y \ne 0$ and $1 < q < \infty$ let $D_q(y)$ be the vector with the entries $\operatorname{sgn}(y_i) |y_i|^{q-1}$, divided by its norm in $\ell^{q'}$. This is the case of equality in Hölder's inequality: $D_q(y)$ is the only vector $u$ with $\lVert u \rVert_{q'} = 1$ and $\sum_i y_i \overline{u_i} = \lVert y \rVert_q$.
 
@@ -37,13 +37,13 @@ $$ \lVert Ax \rVert_q = \sum_i y_i \overline{u_i} = \sum_j x_j \overline{z_j} \l
 
 2. Let $f$ be a vector. Since $|Af| \le A|f|$, we may take $f_j \ge 0$. Let $y = Ax$. The function $t \mapsto t^q$ is convex, and $\sum_j a_{ij} x_j = y_i$. So Jensen's inequality gives
 $$ (Af)_i^q = \Big( \sum_j a_{ij} x_j \, \frac{f_j}{x_j} \Big)^q \le y_i^{q-1} \sum_j a_{ij} x_j \Big( \frac{f_j}{x_j} \Big)^q . $$
-We add these inequalities over $i$ and use the equation for $x$. The result is $\lVert Af \rVert_q^q \le \lambda^q \sum_j x_j^p (f_j / x_j)^q$. The numbers $x_j^p$ have the sum $1$, and $q \le p$, so the sum is at most $\big( \sum_j x_j^p (f_j / x_j)^p \big)^{q/p} = \lVert f \rVert_p^q$. For $f = x$ all steps are equalities.
+The sum over $i$ and the equation for $x$ give $\lVert Af \rVert_q^q \le \lambda^q \sum_j x_j^p (f_j / x_j)^q$. Since $\sum_j x_j^p = 1$ and $q \le p$, this sum is at most $\big( \sum_j x_j^p (f_j / x_j)^p \big)^{q/p} = \lVert f \rVert_p^q$. For $f = x$ all steps are equalities.
 
 3. This is the first part of @exr:hip-hilbert-compute.
 :::
 
 ::: example ex:hip-power (Three runs)
-Let $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$, $p = 3$ and $q = 2$, with the start $(1, 0)$. The values are $3.162278$, $6.089615$, $6.089672$, and later ones agree to six decimals. The limit is $6.089671801$, at $x = (0.719185, 0.856362)$. By part 3 it is the norm. @thm:hip-riesz-thorin with the end points $\ell^2 \to \ell^2$ and $\ell^\infty \to \ell^2$ gives the bound $5.4650^{2/3} \cdot 7.6158^{1/3} = 6.1044$.
+Let $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$, $p = 3$ and $q = 2$, with the start $(1, 0)$. The values are $3.162278$, $6.089615$, $6.089672$, and later ones agree to six decimals. The limit is $6.089671801$, at $x = (0.719185, 0.856362)$. By part 3 it is the norm. @thm:hip-riesz-thorin with the end points $\ell^2 \to \ell^2$ and $\ell^\infty \to \ell^2$ gives the bound $5.4650^{2/3} \cdot 7.6158^{1/3} = 6.1042$.
 
 For the matrix of @ex:hip-real-complex, $p = 4$ and $q = \frac43$, the best of 20 real starts gives $1.732051$, and the best of 20 complex starts gives $2$. The matrix has a negative entry, so a run gives only a lower bound.
 

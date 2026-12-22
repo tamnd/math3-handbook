@@ -82,5 +82,5 @@ State and prove in Lean that $a^{1-\theta} b^\theta \le (1 - \theta) a + \theta 
 ## Talk about it
 
 - Teach a classmate why the type diagram has the coordinates $\frac1p$ and $\frac1q$.
-- Discuss: which of the two theorems would you use for a linear operator with strong bounds, and which one for a supremum?
-- Project: compute the norms of some matrices of size $3$ from $\ell^p$ to $\ell^{p'}$ on a grid of $p$, and look for lines and bends in the plot.
+- Discuss: which of the two theorems do you use for a linear operator, and which one for a supremum?
+- Project: compute the norms of some matrices of size $3$ from $\ell^p$ to $\ell^{p'}$ on a grid of $p$. Look for bends in the plot.

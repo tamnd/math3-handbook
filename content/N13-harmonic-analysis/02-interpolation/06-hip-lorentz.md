@@ -88,7 +88,7 @@ So $T$ has exactly one extension to a bounded operator from $L^p(\mu)$ to $L^q(\
 The proof cuts $f$ and a test function into pieces that are close to multiples of indicator functions. For each pair of pieces we use the better of two bounds. The Schur test sums them.
 
 ::: proof
-Since $p_0 \ne p_1$ and $q_0 \ne q_1$, we have $1 < p < \infty$ and $1 < q < \infty$.
+Since $p_0 \ne p_1$ and $q_0 \ne q_1$, we have $1 < p < \infty$ and $1 < q < \infty$. We may assume $M_0, M_1 > 0$.
 
 *Step 1: two indicator functions.* Let $E$ and $F$ have finite measure. By parts 4 and 2 of @prop:hip-rearrangement, with $1_F^* = 1_{(0, \nu(F))}$,
 $$ \int_F |T 1_E| \, d\nu \le \int_0^{\nu(F)} (T 1_E)^*(t) \, dt \le M_j \mu(E)^{1/p_j} \int_0^{\nu(F)} t^{-1/q_j} \, dt = K_j \, \mu(E)^{1/p_j} \nu(F)^{1/q_j'} , $$

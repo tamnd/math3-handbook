@@ -15,9 +15,9 @@ Let $D$ be a linear space of measurable functions on $X$, let $T$ map $D$ to the
 Markov's inequality gives $\alpha \, \nu\{ |g| > \alpha \}^{1/q} \le \lVert g \rVert_q$, so an operator of type $(p, q)$ is of weak type $(p, q)$ with the same constant. A bound of weak type is a [[weak-type-inequality|weak type inequality]]. For $0 < \theta < 1$ the segment from $(\frac{1}{p_0}, \frac{1}{q_0})$ to $(\frac{1}{p_1}, \frac{1}{q_1})$ contains the point $(\frac{1}{p}, \frac{1}{q})$ with
 $$ \frac1p = \frac{1 - \theta}{p_0} + \frac{\theta}{p_1} , \qquad \frac1q = \frac{1 - \theta}{q_0} + \frac{\theta}{q_1} . $$ {#eq:hip-theta}
 
-The norms of one function already behave well on such a segment. If $f$ lies in $L^{p_0}(\mu)$ and in $L^{p_1}(\mu)$, then with $p$ as in @eq:hip-theta
+If $f$ lies in $L^{p_0}(\mu)$ and in $L^{p_1}(\mu)$, then with $p$ as in @eq:hip-theta
 $$ \lVert f \rVert_p \le \lVert f \rVert_{p_0}^{1 - \theta} \lVert f \rVert_{p_1}^{\theta} , $$ {#eq:hip-log-convex}
-so $\log \lVert f \rVert_p$ is a convex function of $\frac1p$. This follows from Hölder's inequality, and @exr:hip-log-convex asks for two proofs.
+so $\log \lVert f \rVert_p$ is a convex function of $\frac1p$. @exr:hip-log-convex asks for two proofs.
 
 ## Two examples
 

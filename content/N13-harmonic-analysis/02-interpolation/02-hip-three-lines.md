@@ -33,7 +33,7 @@ The supremum $M_x$ of $|e^{3z^2 - 2z}|$ on the line $\operatorname{Re} z = x$, o
 
 ## How much growth is allowed
 
-A bounded function is more than the proof needs, but some condition is necessary. Take $F(z) = e^{-i e^{\pi i z}}$. For $z = x + iy$ we have $-i e^{\pi i z} = e^{-\pi y} (\sin \pi x - i \cos \pi x)$, so
+The theorem fails without a condition on the growth of $F$. Take $F(z) = e^{-i e^{\pi i z}}$. For $z = x + iy$ we have $-i e^{\pi i z} = e^{-\pi y} (\sin \pi x - i \cos \pi x)$, so
 $$ |F(x + iy)| = \exp\big( e^{-\pi y} \sin \pi x \big) . $$ {#eq:hip-bad-growth}
 On the two sides of the strip $|F| = 1$. On the line $x = \frac12$ its size is $\exp(e^{\pi |y|})$ for $y < 0$.
 

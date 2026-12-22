@@ -230,6 +230,10 @@ func TestPowerExample(t *testing.T) {
 	want(t, "x_2", real(x[1]), 0.856362, 5e-7)
 	n, _ := Power(a, []complex128{1, 1}, 2, 2, 50)
 	want(t, "l^2", n, math.Sqrt(15+math.Sqrt(221)), 1e-12)
+	// The bound of the theorem of Riesz and Thorin between (2, 2) and (inf, 2).
+	m, _ := Power(a, []complex128{1, 1}, inf, 2, 5)
+	want(t, "l^inf to l^2", m, math.Sqrt(58), 1e-12)
+	want(t, "bound", math.Pow(n, 2.0/3)*math.Pow(m, 1.0/3), 6.1042, 5e-5)
 }
 
 func TestConstants(t *testing.T) {
