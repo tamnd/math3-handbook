@@ -1,7 +1,7 @@
 ---
 title: Nhân Peano
 source: content/C1-numerical-analysis/06-quadrature/03-qdr-peano.md
-source_hash: "a0f14a4c"
+source_hash: "a8e2d635"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $E(f) = I(f) - Q_n(f)$ là sai số của một công thức trên $[a, b]$ 
 Cho $E$ là sai số của một công thức có bậc chính xác ít nhất $m$. **Nhân Peano** cấp $m$ của $E$ là
 $$ K(t) = \frac{1}{m!} \, E\bigl( x \mapsto (x - t)_+^{m} \bigr) , \qquad a \le t \le b , $$
 trong đó $E$ tác động lên $(x - t)_+^{m}$ như một hàm của $x$.
+:::
+
+::: lean def:qdr-peano-kernel
 :::
 
 ::: theorem thm:qdr-peano (Định lý nhân Peano)

@@ -43,6 +43,9 @@ The theorem is stated without proof, and it is part 1 of @thm:lkern-carneiro. A 
 Lean proves the consistency of ZFC. More exactly, Lean with $n + 2$ universes proves $\mathrm{Con}_{\mathsf{ZFC}_n}$.
 :::
 
+::: lean prop:tstr-lean-zfc
+:::
+
 The proposition is stated without proof. Carneiro claims it because Werner's encoding of set theory has been replicated in Lean with minor changes [@carneiro2019]. With @thm:tstr-carneiro, it places Lean on the ladder of @fig:tstr-opening.
 
 ## Mathlib

@@ -1,7 +1,7 @@
 ---
 title: Hệ phương trình
 source: content/C1-numerical-analysis/02-nonlinear-equations/07-nle-systems.md
-source_hash: "d846e73f"
+source_hash: "c30ee4cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $\lVert \cdot \rVert$ là một chuẩn trên $\mathbb{R}^n$, cho $D \subset
 Theo quy nạp, $\lVert \mathbf{x}_{k + 1} - \mathbf{x}_k \rVert \le L^k \lVert \mathbf{x}_1 - \mathbf{x}_0 \rVert$. Lấy tổng chuỗi hình học cho $\lVert \mathbf{x}_m - \mathbf{x}_n \rVert \le L^n \lVert \mathbf{x}_1 - \mathbf{x}_0 \rVert / (1 - L)$ với $m > n$. Vậy dãy là dãy Cauchy, và nó có một giới hạn $\mathbf{p}$, nằm trong $D$ vì $D$ đóng. Vì $\mathbf{g}$ liên tục nên $\mathbf{p} = \mathbf{g}(\mathbf{p})$. Cho $m \to \infty$ để được cận. Hai điểm bất động sẽ thỏa mãn $\lVert \mathbf{p} - \mathbf{q} \rVert \le L \lVert \mathbf{p} - \mathbf{q} \rVert$, nên chúng bằng nhau.
 :::
 
+::: lean prop:nle-contraction-rn
+:::
+
 Đây là @thm:cmap-banach cho $\mathbb{R}^n$, và việc chọn chuẩn là quan trọng. Ánh xạ $\mathbf{g}(\mathbf{x}) = A \mathbf{x}$ với các hàng $(0.5, 1)$ và $(0, 0.5)$ có $\lVert A \rVert_\infty = 1.5$. Theo chuẩn $\max(\lvert x_1 \rvert, 4 \lvert x_2 \rvert)$, nó là một ánh xạ co với $L = 0.75$, vì $\lvert 0.5 x_1 + x_2 \rvert \le 0.5 \lVert \mathbf{x} \rVert + \lVert \mathbf{x} \rVert/4$.
 
 ## Phương pháp Newton cho hệ
@@ -30,6 +33,9 @@ Gần $\mathbf{x}_n$ ta có $\mathbf{f}(\mathbf{x}_n + \mathbf{s}) \approx \math
 Cho $\mathbf{f} : D \to \mathbb{R}^n$ khả vi trên một tập mở $D \subseteq \mathbb{R}^n$. **Phương pháp Newton cho hệ** giải hệ tuyến tính
 $$ J_{\mathbf{f}}(\mathbf{x}_n) \, \mathbf{s}_n = -\mathbf{f}(\mathbf{x}_n) $$ {#eq:nle-newton-system}
 và lấy $\mathbf{x}_{n + 1} = \mathbf{x}_n + \mathbf{s}_n$, miễn là $J_{\mathbf{f}}(\mathbf{x}_n)$ khả nghịch.
+:::
+
+::: lean def:nle-newton-system
 :::
 
 Một bước tốn một giá trị của $\mathbf{f}$, một ma trận Jacobi với $n^2$ phần tử, và việc giải một hệ tuyến tính bằng phép khử Gauss, khoảng $\tfrac23 n^3$ phép toán (Chương 7). Trong Go, với chuẩn max của bước làm phép thử:

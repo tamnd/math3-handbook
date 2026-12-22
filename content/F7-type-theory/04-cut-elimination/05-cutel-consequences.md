@@ -14,6 +14,9 @@ Every formula in a derivation in LJ is a subformula of a formula of its end sequ
 For each rule of LJ, every formula of a premise is a subformula of a formula of the conclusion. The right rules and the left rules for $\wedge$ and $\vee$ replace a formula by its parts. The premises of $\mathrm{L}{\to}$ have $A$ on the right and $B$ on the left, both parts of $A \to B$. Induction on the height gives the claim for the whole derivation.
 :::
 
+::: lean prop:cutel-subformula
+:::
+
 With @thm:cutel-hauptsatz, a sequent derivable in LJ + Cut has a derivation in which every formula is a subformula of the end sequent.
 
 ## Consistency and the disjunction property
@@ -26,6 +29,9 @@ If $\Rightarrow A \vee B$ is derivable in LJ + Cut, then $\Rightarrow A$ or $\Ri
 
 ::: proof
 Take a derivation in LJ, by @thm:cutel-hauptsatz. The left side of its end sequent is empty, so its last rule is not an axiom, $\mathrm{L}{\bot}$ or a left rule. It is a right rule for $\vee$, and its premise is $\Rightarrow A$ or $\Rightarrow B$.
+:::
+
+::: lean prop:cutel-disjunction
 :::
 
 The proof looks at the last rule only. Compare @prop:cuho-disjunction, which needed the shape of all normal terms.

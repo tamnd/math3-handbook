@@ -10,6 +10,9 @@ The natural cubic spline of Chapter 3 with 1,000 knots needs the solution of the
 An $n \times n$ matrix $A$ is a **band matrix** with lower bandwidth $p$ and upper bandwidth $q$ if $a_{ij} = 0$ whenever $i > j + p$ or $j > i + q$. A band matrix with $p = q = 1$ is a **tridiagonal matrix**.
 :::
 
+::: lean def:dls-band
+:::
+
 Example: the matrix of @eq:itp-spline-system is tridiagonal. The matrix of the second difference $-u_{i - 1} + 2u_i - u_{i + 1}$ on a line is tridiagonal; on a square grid of $m \times m$ points, numbered row by row, it is a band matrix with $p = q = m$.
 
 Non-example: a matrix with a full last row and last column and a diagonal elsewhere (an arrow pointing down and right) has bandwidth $n - 1$, although it has only $3n - 2$ nonzero entries. Bandwidth depends on the order of the unknowns.
@@ -76,6 +79,9 @@ The bound has no growth factor, so Cholesky is backward stable for every positiv
 A square matrix $A$ is **strictly diagonally dominant** by rows if $\lvert a_{ii} \rvert > \sum_{j \ne i} \lvert a_{ij} \rvert$ for every $i$, and by columns if $A^{\mathsf T}$ is strictly diagonally dominant by rows.
 :::
 
+::: lean def:dls-diagonally-dominant
+:::
+
 Example: the spline matrix has the diagonal entry $2(h_{i - 1} + h_i)$ and the off-diagonal sum $h_{i - 1} + h_i$, so it is strictly diagonally dominant by rows. The matrix of the second difference, with rows $(-1, 2, -1)$, is not: equality holds in the inner rows. It is positive definite instead.
 
 ::: theorem thm:dls-diagonal-dominance (Elimination on diagonally dominant matrices)
@@ -88,6 +94,9 @@ $$ \sum_{j \ge 2, \, j \ne i} \lvert a'_{ij} \rvert \le \sum_{j \ge 2, \, j \ne 
 Subtract: $\lvert a'_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a'_{ij} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a_{ij} \rvert - \frac{\lvert a_{i1} \rvert}{\lvert a_{11} \rvert} \sum_{j \ge 2} \lvert a_{1j} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ne i} \lvert a_{ij} \rvert > 0$, where we used $\sum_{j \ge 2} \lvert a_{1j} \rvert \le \lvert a_{11} \rvert$. So the remaining block is strictly diagonally dominant by rows, and by induction every pivot is nonzero.
 
 For the growth, the same estimate without the term $j = i$ removed gives $\sum_{j \ge 2} \lvert a'_{ij} \rvert \le \sum_{j \ge 2} \lvert a_{ij} \rvert + \lvert a_{i1} \rvert = \sum_{j} \lvert a_{ij} \rvert$. So the sum of the absolute values in a row never increases during the elimination, and every entry of every intermediate matrix in row $i$ is at most $\sum_j \lvert a_{ij} \rvert < 2 \lvert a_{ii} \rvert \le 2 \max \lvert a_{ij} \rvert$. Hence $\rho_n \le 2$.
+:::
+
+::: lean thm:dls-diagonal-dominance
 :::
 
 By @thm:dls-wilkinson and @cor:dls-normwise, elimination without pivoting is then backward stable. For a matrix that is strictly diagonally dominant by columns, partial pivoting makes no exchanges at all (@exr:dls-dominance-columns), and again $\rho_n \le 2$.

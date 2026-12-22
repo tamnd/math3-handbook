@@ -1,7 +1,7 @@
 ---
 title: Bài toán cư trú
 source: content/F7-type-theory/03-curry-howard/05-cuho-inhabitation.md
-source_hash: "8ec19a5d"
+source_hash: "4c136439"
 translator: agent
 reviewed_by: ""
 ---
@@ -177,6 +177,9 @@ Kiểu $((p \to q) \to p) \to p$ không có hạng thức đóng nào. Vậy $\n
 
 ::: proof
 Giả sử nó có một hạng thức đóng. Theo @thm:cuho-normalization nó có một hạng thức chuẩn tắc đóng $N$, và theo @lem:cuho-normal-shape $N$ là một phép đưa vào, vì một hạng thức đóng không phải là một xương sống, một abort hay một case. Vậy $N = \lambda x{:}(p \to q) \to p.N_1$ với $x : (p \to q) \to p \vdash N_1 : p$. Hạng thức $N_1$ không phải là một phép đưa vào, vì $p$ là một biến, và nó không phải là một case, vì không có $\vee$. Một xương sống trong ngữ cảnh này có đầu $x$, và kiểu của nó là $(p \to q) \to p$ hoặc $p$; không kiểu nào kết thúc tại $\bot$, nên $N_1$ không phải là một abort, và $N_1 = x\,M$ với $x : (p \to q) \to p \vdash M : p \to q$. Một xương sống trong ngữ cảnh này không có kiểu $p \to q$, và $M$ không phải là một abort, vì không kiểu xương sống nào kết thúc tại $\bot$, cũng không phải là một case, vì không có $\vee$. Vậy $M$ là một phép đưa vào, $M = \lambda y{:}p.M_1$ với $x : (p \to q) \to p, y : p \vdash M_1 : q$. Bây giờ $M_1$ không phải là một phép đưa vào, vì $q$ là một biến. Nó cũng không phải là một xương sống hay một abort của một xương sống. Các kiểu của các xương sống có đầu $x$ và $y$ là $(p \to q) \to p$, $p$ và $p$, và không kiểu nào là $q$ hay $\bot$. Đây là một mâu thuẫn.
+:::
+
+::: lean prop:cuho-peirce
 :::
 
 ## Tính quyết định được

@@ -42,6 +42,9 @@ Then no closed term has the type $\bot$.
 Let $t$ be a closed term of type $\bot$. By condition 1, $t$ reduces to a normal form $t'$, and $t'$ is closed, since reduction adds no free variable. By condition 2, $t'$ has the type $\bot$. By condition 3, the head of $t'$ is a constructor of $\bot$. There is no such constructor, so there is no such $t$.
 :::
 
+::: lean thm:tstr-normalization-consistency
+:::
+
 The second method uses a model. It interprets each type as a set and each closed term as a member of the set of its type, so that the rules hold. It interprets $\bot$ as the empty set. Then a closed term of the type $\bot$ would be a member of $\emptyset$. @sec:tstr-set-model builds such models.
 
 ## What each method costs

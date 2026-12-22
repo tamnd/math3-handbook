@@ -26,6 +26,9 @@ The characteristic polynomial of $C$ is $p$. For each root $r$ of $p$, the row v
 The first claim is @thm:rcf-cyclic-companion. For the second, column $j < n$ of $C$ is $e_{j + 1}$, so entry $j$ of $w_r C$ is $r^{j} = r \cdot r^{j - 1}$. Column $n$ is $(-c_0, \dots, -c_{n - 1})^{\mathsf T}$, so entry $n$ of $w_r C$ is $-(c_0 + c_1 r + \dots + c_{n - 1} r^{n - 1}) = r^{n} - p(r) = r \cdot r^{n - 1}$.
 :::
 
+::: lean prop:evc-companion
+:::
+
 So `Roots` calls `Eig` on $C$. The method needs no starting values and finds the complex roots, at the cost of $O(n^{3})$ flops and $O(n^{2})$ storage for a problem with $n$ numbers. Balancing first (a diagonal similarity that makes the row and column norms close) improves the accuracy when the coefficients vary widely in size.
 
 The QR algorithm is backward stable for $C$: the computed roots are the exact eigenvalues of $C + E$ with $\lVert E \rVert$ of order $u \lVert C \rVert$. A general $E$ destroys the companion form, so this is not yet a statement about $p$. Edelman and Murakami showed that, to first order, the computed roots are the exact roots of a nearby polynomial [@edelmanmurakami1995]. Its coefficients have errors of order $u$ times the size of the coefficients, when $C$ has been balanced. So the method is as accurate as the conditioning of the roots allows. For Wilkinson's polynomial @eq:flp-wilkinson this is poor, as in Chapter 1 (@exr:evc-roots-compute).

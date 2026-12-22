@@ -24,6 +24,9 @@ $$ Y_k = \sum_{j = 0}^{n}{}'' \, y_j \cos \frac{jk\pi}{n}, \qquad k = 0, \dots, 
 where the double prime halves the terms $j = 0$ and $j = n$.
 :::
 
+::: lean def:tgi-dct
+:::
+
 Other cosine transforms place the samples at the mid points $(j + \frac{1}{2})\pi/n$; the JPEG format for pictures uses one of those.
 
 ::: proposition prop:tgi-chebyshev-dct (Chebyshev coefficients by one FFT)
