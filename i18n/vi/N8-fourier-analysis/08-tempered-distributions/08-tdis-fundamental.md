@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm cơ bản"
 source: content/N8-fourier-analysis/08-tempered-distributions/08-tdis-fundamental.md
-source_hash: "09171bad"
+source_hash: "2a533186"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Vậy ta phải chia cho một đa thức. Nếu $1/P$ khả tích địa phươ
 
 Với $L = 1 - \Delta$ ta có $P(\xi) = 1 + 4\pi^2 |\xi|^2 \ge 1$, nên phép chia an toàn. Chương 5 đã giải $u - u'' = f$ trên đường thẳng với nhân $\frac12 e^{-|x|}$ và báo trước nhân cho $\mathbb{R}^3$.
 
-::: proposition prop:tdis-helmholtz (Nhân của $1 - \Delta$ trong không gian)
+::: proposition prop:tdis-helmholtz (Nhân của $1 - \Delta$ trong không gian) {lean="none: Mathlib has no kernel of the operator 1 minus the Laplacian"}
 1. Cho $a > 0$. Hàm $E_a(x) = \frac{e^{-a|x|}}{4\pi |x|}$ trên $\mathbb{R}^3$ khả tích, với $\hat E_a(\xi) = \frac{1}{a^2 + 4\pi^2 |\xi|^2}$. Nó là $E \in \mathcal{S}'(\mathbb{R}^3)$ duy nhất với $a^2 E - \Delta E = \delta$.
 2. Cho $f \in \mathcal{S}(\mathbb{R}^3)$. Phân bố $u \in \mathcal{S}'(\mathbb{R}^3)$ duy nhất với $u - \Delta u = f$ là hàm
 $$ u(x) = \int_{\mathbb{R}^3} \frac{e^{-|x - y|}}{4\pi |x - y|} \, f(y) \, dy , $$ {#eq:tdis-helmholtz}
@@ -47,7 +47,7 @@ Phương pháp này có hai giới hạn. Trên $\mathbb{R}^2$ và trên $\mathb
 
 Mọi ví dụ của ta đến từ các hàm bằng phép lấy đạo hàm. Delta trên $\mathbb{R}$ là đạo hàm cấp hai của $\max(x, 0)$, và $\operatorname{pv} \frac1x$ là đạo hàm cấp hai của hàm liên tục $x \log|x| - x$. Đây là trường hợp tổng quát.
 
-::: theorem thm:tdis-structure (Cấu trúc của phân bố ôn hòa)
+::: theorem thm:tdis-structure (Cấu trúc của phân bố ôn hòa) {lean="none: Mathlib has no structure theorem for tempered distributions"}
 Một phân bố $T$ trên $\mathbb{R}^n$ là ôn hòa khi và chỉ khi $T = \partial^\alpha g$ với một đa chỉ số $\alpha$ nào đó và một hàm liên tục $g$ nào đó trên $\mathbb{R}^n$ có $|g(x)| \le C(1 + |x|^2)^m$ với $C$ và $m$ nào đó.
 :::
 

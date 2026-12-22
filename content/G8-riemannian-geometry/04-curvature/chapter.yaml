@@ -1,0 +1,5 @@
+title: Curvature
+budget: 34
+concepts: [riemann-curvature-tensor, sectional-curvature, ricci-curvature, scalar-curvature, einstein-metric, bianchi-identities, schur-curvature-theorem, curvature-operator, weyl-curvature-tensor, second-fundamental-form-submanifold, mean-curvature-vector, oneill-formula]
+figures: [g8-rcur-count, g8-rcur-loop, g8-rcur-planes, g8-rcur-small-balls, g8-rcur-second-form, g8-rcur-exp-surface, g8-rcur-warped, g8-rcur-berger, g8-rcur-gauss-bonnet]
+sources: [riemann1868, christoffel1869, schur1886, riccilevicivita1900, weyl1918, chern1944, oneill1966, gray1973, milnor1976, oneill1983, docarmo1992, petersen2016, lee2018, mathlib2026]

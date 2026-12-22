@@ -12,7 +12,7 @@ Since $(xf)' = f + x f'$,
 $$ C D f = x^2 f - \frac{1}{4\pi^2} f'' - \frac{1}{2\pi} f , \qquad D C f = x^2 f - \frac{1}{4\pi^2} f'' + \frac{1}{2\pi} f . $$ {#eq:uncp-commutator}
 So $DC - CD = \frac1\pi I$ and $A = 4\pi^2 CD + 2\pi I = 4\pi^2 DC - 2\pi I$.
 
-::: proposition prop:uncp-oscillator (The oscillator)
+::: proposition prop:uncp-oscillator (The oscillator) {lean="none: Mathlib has no harmonic oscillator and no Hermite functions"}
 Let $A$ be the operator @eq:uncp-oscillator on $\mathcal{S}(\mathbb{R})$.
 
 1. $A h_n = 2\pi (2n + 1) h_n$ for $n \ge 0$. If $A f = \lambda f$ with $f \in \mathcal{S}(\mathbb{R})$ and $f \ne 0$, then $\lambda = 2\pi(2n + 1)$ for some $n$, and $f$ is a multiple of $h_n$.

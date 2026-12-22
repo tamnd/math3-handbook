@@ -1,7 +1,7 @@
 ---
 title: "Phép biến đổi Fourier"
 source: content/N8-fourier-analysis/08-tempered-distributions/04-tdis-fourier.md
-source_hash: "c76d9594"
+source_hash: "098783ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ Cho $T = 1 + 2 \cos 2\pi x = 1 + e^{2\pi i x} + e^{-2\pi i x}$. Theo phần 2, $
 
 ## Hàm dấu và giá trị chính
 
-::: proposition prop:tdis-principal-value (Hàm dấu và giá trị chính)
+::: proposition prop:tdis-principal-value (Hàm dấu và giá trị chính) {lean="none: Mathlib has no principal value distribution"}
 Trên $\mathbb{R}$,
 $$ \widehat{\operatorname{sgn}} = \frac{1}{\pi i} \operatorname{pv} \frac{1}{\xi} , \qquad \widehat{\operatorname{pv} \tfrac1x} = -\pi i \operatorname{sgn}(\xi) . $$ {#eq:tdis-sign}
 :::
