@@ -1,7 +1,7 @@
 ---
 title: "Thương theo các tác động phủ"
 source: content/G8-riemannian-geometry/01-riemannian-metrics/05-rmet-quotients.md
-source_hash: "9ddccf00"
+source_hash: "e70a1656"
 translator: agent
 reviewed_by: ""
 ---

@@ -3672,6 +3672,144 @@ C6 Chapters 1 to 5 chose these words.
 | transfer function; region of convergence; minimum phase | hàm truyền; miền hội tụ; pha tối thiểu |
 | resonator; notch filter; all-pass filter | bộ cộng hưởng; bộ lọc chặn dải hẹp; bộ lọc toàn thông |
 
+### 5.24 Homological algebra (A10)
+
+A10 fixed these words from its plan, before its chapters. The words of A6, F6, G5, A9 and G13 stay: phức xích, đối đồng điều, bổ đề con rắn, dãy khớp ngắn, giải thức xạ ảnh, săn biểu đồ, bó tựa mạch lạc, lược đồ afin, tích tensor. Section 5.21 rules: trình bày of a group, phần tử bất động, kéo lùi. When a chapter makes a word a registry concept, the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| object; morphism; connecting morphism | vật; cấu xạ; cấu xạ nối (đồng cấu nối for modules, as in A6) |
+| acyclic complex; acyclic object for a functor; acyclic resolution | phức acyclic; vật acyclic đối với một hàm tử; giải thức acyclic; the first use explains it: khớp ở mọi bậc, tức mọi nhóm đồng điều (hay đối đồng điều) đều bằng không |
+| shift of a complex; shifted by $n$; dimension shifting | phép dịch chuyển phức; dịch chuyển $n$ bước; dịch chuyển số chiều |
+| tensor product of complexes; Hom complex; total complex | tích tensor của các phức; phức Hom; phức toàn phần |
+| sign rule; Koszul sign | quy tắc dấu; dấu Koszul |
+| null-homotopic | đồng luân với $0$ |
+| long exact cohomology sequence; Bockstein homomorphism | dãy khớp dài đối đồng điều; đồng cấu Bockstein |
+| cone, cylinder of a morphism of complexes; degreewise split sequence | nón, trụ của một cấu xạ phức; dãy chẻ ra theo từng bậc |
+| projective object; injective object; enough injectives | vật xạ ảnh; vật nội xạ; đủ vật nội xạ |
+| comparison theorem for resolutions; horseshoe lemma; Schanuel's lemma | định lý so sánh các giải thức; bổ đề móng ngựa; bổ đề Schanuel |
+| Grothendieck category; syzygy module; Hilbert's syzygy theorem | phạm trù Grothendieck; môđun syzygy; định lý syzygy của Hilbert |
+| projective dimension; injective dimension; global dimension | chiều xạ ảnh; chiều nội xạ; chiều toàn cục |
+| essential extension; injective hull | mở rộng cốt yếu; bao nội xạ, as in A6 |
+| derived functor; left, right derived functor; derived limit | hàm tử dẫn xuất; hàm tử dẫn xuất trái, phải; giới hạn dẫn xuất |
+| delta functor; effaceable functor; balanced bifunctor | $\delta$-hàm tử; hàm tử xóa được; song hàm tử cân bằng |
+| Mittag-Leffler condition; Milnor exact sequence | điều kiện Mittag-Leffler; dãy khớp Milnor |
+| sheaf cohomology; flasque sheaf; Mayer-Vietoris sequence for sheaves | đối đồng điều của bó; bó nhão; dãy Mayer-Vietoris cho bó |
+| equivalence of module extensions; Baer sum | tương đương của các mở rộng môđun; tổng Baer |
+| Yoneda extension; Yoneda product | mở rộng Yoneda; tích Yoneda |
+| graded free resolution; universal coefficient theorem; Künneth theorem | giải thức tự do phân bậc; định lý hệ số phổ dụng; định lý Künneth |
+| group cohomology; group homology; invariants; coinvariants | đối đồng điều của nhóm; đồng điều của nhóm; nhóm bất biến; nhóm đối bất biến |
+| bar resolution; cocycle; coboundary | giải thức bar; đối chu trình; đối bờ |
+| crossed homomorphism; factor set; crossed product algebra | đồng cấu chéo; hệ nhân tử; đại số tích chéo |
+| extension with abelian kernel; coinduced module; Shapiro's lemma | mở rộng với hạt nhân abel; môđun đối cảm sinh; bổ đề Shapiro |
+| restriction; corestriction; inflation | ánh xạ hạn chế; ánh xạ đối hạn chế; ánh xạ nâng từ nhóm thương, with (inflation) at the first use |
+| inflation-restriction sequence; transgression | dãy nâng và hạn chế; ánh xạ vượt (transgression) |
+| discrete module; Galois cohomology | môđun rời rạc; đối đồng điều Galois |
+| Lie algebra cohomology; Whitehead's lemmas | đối đồng điều của đại số Lie; các bổ đề Whitehead |
+| Hochschild cohomology; derivation into a bimodule; separable algebra | đối đồng điều Hochschild; phép suy dẫn vào một song môđun; đại số tách được |
+| square zero extension; first order deformation; obstruction class | mở rộng có bình phương bằng $0$; biến dạng cấp một; lớp cản trở |
+| spectral sequence; page; exact couple; convergence | dãy phổ; trang; cặp khớp; sự hội tụ |
+| edge morphism; five-term exact sequence; extension problem | cấu xạ cạnh; dãy khớp năm số hạng; bài toán mở rộng |
+| filtration; filtered complex; bounded filtration | bộ lọc; phức có lọc; bộ lọc bị chặn |
+| change of rings spectral sequence; hyperderived functor | dãy phổ đổi vành; hàm tử siêu dẫn xuất |
+| X spectral sequence; Hopf's formula; Čech complex | dãy phổ X; công thức Hopf; phức Čech |
+| triangulated category; distinguished triangle; octahedral axiom | phạm trù tam giác; tam giác phân biệt; tiên đề bát diện |
+| homological functor; triangulated functor; compact object | hàm tử đồng điều; hàm tử tam giác; vật compact |
+| localization of a category; calculus of fractions; roof | địa phương hóa của một phạm trù; phép tính phân thức; mái |
+| thick subcategory; Verdier quotient; homotopy colimit | phạm trù con dày; thương Verdier; đối giới hạn đồng luân |
+| derived category; K-injective complex; hereditary ring | phạm trù dẫn xuất; phức K-nội xạ; vành di truyền |
+| t-structure; heart; perfect complex | t-cấu trúc; tim của t-cấu trúc; phức hoàn hảo |
+| total derived functor; adapted class; derived Hom | hàm tử dẫn xuất toàn phần; lớp thích hợp với một hàm tử; Hom dẫn xuất |
+| derived tensor product; projection formula | tích tensor dẫn xuất; công thức chiếu |
+| tilting module, complex; derived equivalence; dg enhancement | môđun, phức tilting; tương đương dẫn xuất; bản nâng dg |
+
+### 5.25 Harmonic analysis (N13)
+
+N13 fixed these words from its plan, before its chapters. The words of N3, N5, N6 and N8 stay: hàm cực đại Hardy-Littlewood, bất đẳng thức kiểu yếu, biến đổi Hilbert, nhân tử Fourier, tích phân kỳ dị, tổng mũ, dải tần, đơn vị xấp xỉ. When a chapter makes a word a registry concept, the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| dyadic cube; dyadic maximal function; stopping cubes | hình lập phương nhị phân; hàm cực đại nhị phân; các hình lập phương dừng |
+| distribution function of a measurable function | hàm phân phối của một hàm đo được |
+| weak Lᵖ space; weak type; strong type; restricted weak type | không gian Lᵖ yếu; kiểu yếu; kiểu mạnh; kiểu yếu hạn chế |
+| rising sun lemma; Besicovitch covering theorem | bổ đề mặt trời mọc; định lý phủ Besicovitch |
+| strong maximal function; radial majorant; nontangential limit | hàm cực đại mạnh; hàm trội xuyên tâm; giới hạn không tiếp tuyến |
+| three lines theorem; Schur test | định lý ba đường thẳng; tiêu chuẩn Schur |
+| Riesz-Thorin, Marcinkiewicz, Stein interpolation theorem | định lý nội suy Riesz-Thorin, Marcinkiewicz, Stein |
+| sublinear operator; analytic family of operators | toán tử dưới tuyến tính; họ giải tích các toán tử |
+| decreasing rearrangement; Lorentz space | bản sắp xếp lại giảm; không gian Lorentz |
+| truncated singular integral; maximal Hilbert transform | tích phân kỳ dị cắt cụt; biến đổi Hilbert cực đại |
+| periodic conjugate function; discrete Hilbert transform | hàm liên hợp tuần hoàn; biến đổi Hilbert rời rạc |
+| Carleson operator; X theorem, X inequality | toán tử Carleson; định lý X, bất đẳng thức X |
+| Calderón-Zygmund decomposition, kernel, operator | phân tích, nhân, toán tử Calderón-Zygmund; an integral kernel is nhân, as in N8 and N9 |
+| Hörmander's condition; cancellation condition; size condition | điều kiện Hörmander; điều kiện triệt tiêu; điều kiện về độ lớn |
+| method of rotations; Riesz transform; T1 theorem | phương pháp quay; biến đổi Riesz; định lý T1 |
+| Rademacher functions; Littlewood-Paley decomposition | các hàm Rademacher; phân tích Littlewood-Paley |
+| square function | hàm bình phương; the school function $x^2$ stays hàm số bậc hai |
+| vector-valued maximal inequality; band-limited function | bất đẳng thức cực đại cho hàm giá trị vectơ; hàm có băng tần giới hạn |
+| lacunary sequence, series; gap | dãy, chuỗi có khoảng hở (lacunary); khoảng hở |
+| sparse family; sparse sequence | họ thưa; dãy thưa, as in N6 and P4 |
+| Lᵖ multiplier; ball multiplier; transference of multipliers | nhân tử Lᵖ; nhân tử hình cầu; phép chuyển các nhân tử |
+| Bessel potential space; Riesz potential | không gian thế vị Bessel; thế vị Riesz |
+| oscillation; bounded mean oscillation; vanishing mean oscillation | dao độ; dao độ trung bình bị chặn (BMO); dao độ trung bình tiêu biến (VMO) |
+| sharp maximal function; good lambda inequality | hàm cực đại sharp (dấu $\sharp$); bất đẳng thức lambda tốt |
+| Carleson measure; paraproduct | độ đo Carleson; paraproduct (explained at the first use as một phần của tích $fg$) |
+| commutator with a function | giao hoán tử với một hàm; hoán tử stays for groups |
+| H¹ atom; atomic decomposition; real Hardy space | nguyên tử H¹; phân tích nguyên tử; không gian Hardy thực |
+| grand maximal function; duality of H¹ and BMO; div-curl theorem | hàm cực đại lớn; đối ngẫu giữa H¹ và BMO; định lý div-curl |
+| weight function; weighted inequality; Muckenhoupt weight; A_p weight | hàm trọng; bất đẳng thức có trọng; trọng Muckenhoupt; trọng A_p |
+| reverse Hölder property; doubling measure | tính chất Hölder ngược; độ đo nhân đôi |
+| Jones factorization; Rubio de Francia algorithm; extrapolation | phân tích Jones; thuật toán Rubio de Francia; ngoại suy |
+| oscillatory integral; phase; amplitude | tích phân dao động; pha; biên độ |
+| nonstationary phase; stationary phase | pha không dừng; pha dừng |
+| spherical maximal function; Gauss circle problem | hàm cực đại mặt cầu; bài toán đường tròn Gauss |
+| restriction problem; extension operator of a surface; TT* method | bài toán hạn chế; toán tử thác triển của một mặt; phương pháp TT* |
+| Knapp example; Bochner-Riesz mean | ví dụ Knapp; trung bình Bochner-Riesz |
+| Kakeya needle problem; Besicovitch set; Perron tree; Kakeya set conjecture | bài toán cái kim Kakeya; tập Besicovitch; cây Perron; giả thuyết tập Kakeya |
+
+### 5.26 Unbounded operators and spectral theory (N12)
+
+N12 fixed these words from its plan, before its chapters. The words of N7, A2, C8 and A9 stay: toán tử đóng, có miền xác định trù mật, tự liên hợp, phổ điểm, phổ liên tục, phổ dư, giải thức của toán tử, phép tính hàm, nửa song tuyến, dao động tử điều hòa, trạng thái liên kết. When a chapter makes a word a registry concept, the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| unbounded operator; densely defined operator; domain | toán tử không bị chặn; toán tử có miền xác định trù mật; miền xác định |
+| graph norm; closable operator; closure of an operator; core | chuẩn đồ thị; toán tử đóng hóa được; bao đóng của toán tử; lõi của toán tử |
+| resolvent set; resolvent; essential range | tập giải; giải thức của toán tử; miền giá trị cốt yếu |
+| symmetric operator; essentially self-adjoint operator | toán tử đối xứng; toán tử tự liên hợp cốt yếu |
+| deficiency indices; deficiency subspace | chỉ số khuyết; không gian con khuyết |
+| self-adjoint extension; von Neumann's extension theorem | mở rộng tự liên hợp; định lý mở rộng von Neumann |
+| Friedrichs extension; Krein extension | mở rộng Friedrichs; mở rộng Krein |
+| Cayley transform; limit point case; limit circle case | phép biến đổi Cayley; trường hợp điểm giới hạn; trường hợp đường tròn giới hạn |
+| spectral measure; projection-valued measure; resolution of the identity | độ đo phổ; độ đo giá trị phép chiếu; phân tích đơn vị |
+| Borel functional calculus; spectral theorem | phép tính hàm Borel; định lý phổ |
+| cyclic vector; pure point spectrum | vectơ cyclic; phổ điểm thuần túy |
+| absolutely continuous spectrum; singular continuous spectrum | phổ liên tục tuyệt đối; phổ kỳ dị liên tục |
+| strongly commuting operators; joint spectral measure; compact resolvent | các toán tử giao hoán mạnh; độ đo phổ đồng thời; giải thức compact |
+| strongly continuous unitary group; one-parameter unitary group | nhóm unita liên tục mạnh; nhóm unita một tham số |
+| generator of a unitary group, of a semigroup | toán tử sinh |
+| creation operator; annihilation operator; ladder operator | toán tử sinh hạt; toán tử hủy hạt; toán tử bậc thang, because toán tử sinh is the generator |
+| Trotter product formula | công thức tích Trotter |
+| semibounded operator; sesquilinear form; closed form | toán tử bị chặn một phía; dạng nửa song tuyến; dạng đóng |
+| form domain; form core; representation theorem for forms | miền xác định của dạng; lõi của dạng; định lý biểu diễn cho dạng |
+| Dirichlet Laplacian; Neumann Laplacian | toán tử Laplace Dirichlet; toán tử Laplace Neumann |
+| relatively bounded; relative bound; relatively compact perturbation | bị chặn tương đối; cận tương đối; nhiễu loạn compact tương đối |
+| Riesz projection; analytic family of type (A) | phép chiếu Riesz; họ giải tích kiểu (A) |
+| norm resolvent convergence; strong resolvent convergence | hội tụ theo chuẩn của giải thức; hội tụ mạnh của giải thức |
+| point interaction; delta potential; potential | tương tác điểm; thế delta; thế |
+| discrete spectrum; essential spectrum; Weyl sequence | phổ rời rạc; phổ cốt yếu; dãy Weyl |
+| spectral band; spectral gap; Floquet-Bloch decomposition | dải phổ; khe phổ; phân tích Floquet-Bloch |
+| min-max principle; eigenvalue counting function | nguyên lý min-max; hàm đếm trị riêng |
+| Dirichlet-Neumann bracketing | phép kẹp Dirichlet-Neumann |
+| Schrödinger operator; quantum harmonic oscillator | toán tử Schrödinger; dao động tử điều hòa lượng tử |
+| canonical commutation relations; hydrogen atom | các hệ thức giao hoán chính tắc; nguyên tử hiđrô |
+| quantum virial theorem; ground state; bound state | định lý virial lượng tử; trạng thái cơ bản; trạng thái liên kết |
+| Schatten class; trace ideal; heat trace | lớp Schatten; iđêan vết; vết nhiệt |
+| Birman-Schwinger principle; Karamata's Tauberian theorem | nguyên lý Birman-Schwinger; định lý Tauber của Karamata |
+| wave operator; asymptotic completeness; Cook's method | toán tử sóng; tính đầy đủ tiệm cận; phương pháp Cook |
+| scattering operator; scattering matrix; scattering resonance | toán tử tán xạ; ma trận tán xạ; cộng hưởng tán xạ |
+| Jost solution; transmission coefficient; reflection coefficient | nghiệm Jost; hệ số truyền qua; hệ số phản xạ |
+
 ### 5.27 Schemes (G13)
 
 These words were decided before Chapter 1. They hold for the whole volume.

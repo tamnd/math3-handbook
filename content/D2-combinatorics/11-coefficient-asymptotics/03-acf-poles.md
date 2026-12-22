@@ -75,7 +75,7 @@ The numbers $D_n$ of [[derangement|derangements]] of $[n]$ satisfy $D_n / n! = e
 :::
 
 ::: proof
-By @cor:lbl-derangements-egf, $\sum D_n z^n/n! = e^{-z}/(1 - z)$. This function is analytic except at $z = 1$, where $(1 - z) A(z) \to e^{-1}$. @thm:acf-meromorphic applies with each $R' > 1$. For the second claim, $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$, so $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert \le n!/(n + 1)! = 1/(n + 1)$, which is less than $\tfrac12$ for $n \ge 1$.
+By @cor:lbl-derangements-egf, $\sum D_n z^n/n! = e^{-z}/(1 - z)$. This function is analytic except at $z = 1$, where $(1 - z) A(z) \to e^{-1}$. @thm:acf-meromorphic applies with each $R' > 1$. For the second claim, $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$, so $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert < n!/(n + 1)! = 1/(n + 1)$, since the signs alternate and the terms decrease. For $n \ge 1$ this is at most $\tfrac12$.
 :::
 
 ::: lean prop:acf-derangements

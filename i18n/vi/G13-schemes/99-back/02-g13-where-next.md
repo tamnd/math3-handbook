@@ -10,7 +10,7 @@ Giờ bạn có thể xem một vành như một không gian và một phương 
 
 ## G14 Đối đồng điều của lược đồ
 
-Cuốn sách này đã nhiều lần dừng lại ở cùng một câu hỏi. Một lát cắt của một bó thương không nhất thiết đến từ một lát cắt của chính bó ban đầu. Mục 8.9 cho thấy một bó nhất quán trên không gian xạ ảnh có đủ lát cắt sau một phép xoắn với $n$ lớn. G14 chứng minh rằng một phép xoắn như vậy cũng làm mất trở ngại này. Nó đo trở ngại đó bằng các nhóm $H^i(X, \mathcal{F})$, và tính chúng cho không gian xạ ảnh. Các nhóm này giải thích các hạng tử của định lý Riemann-Roch trong G7. Cột mốc của nó là đối ngẫu Serre trên một lược đồ xạ ảnh Cohen-Macaulay, cùng với định lý Riemann-Roch cho các đường cong và cho các mặt. G14 cũng cần A10 Đại số đồng điều.
+Cuốn sách này đã nhiều lần dừng lại ở cùng một câu hỏi. Một lát cắt của một bó thương không nhất thiết đến từ một lát cắt của chính bó ban đầu. Mục 8.9 cho thấy một bó mạch lạc trên không gian xạ ảnh có đủ lát cắt sau một phép xoắn với $n$ lớn. G14 chứng minh rằng một phép xoắn như vậy cũng làm mất trở ngại này. Nó đo trở ngại đó bằng các nhóm $H^i(X, \mathcal{F})$, và tính chúng cho không gian xạ ảnh. Các nhóm này giải thích các hạng tử của định lý Riemann-Roch trong G7. Cột mốc của nó là đối ngẫu Serre trên một lược đồ xạ ảnh Cohen-Macaulay, cùng với định lý Riemann-Roch cho các đường cong và cho các mặt. G14 cũng cần A10 Đại số đồng điều.
 
 ## A11 Nhóm đại số
 

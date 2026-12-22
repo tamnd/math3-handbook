@@ -1,14 +1,14 @@
 ---
 title: "Nguyên lý bất định Hardy"
 source: content/N8-fourier-analysis/11-uncertainty/04-uncp-hardy.md
-source_hash: "1e5c2538"
+source_hash: "5bf1d66d"
 translator: agent
 reviewed_by: ""
 ---
 
 Một hàm Gauss $e^{-\pi a x^2}$ có một biến đổi với sự giảm $e^{-\pi \xi^2 / a}$. Một hàm và biến đổi của nó không thể cùng giảm nhanh hơn cặp này, và chỉ các hàm Gauss nằm ở giới hạn.
 
-::: theorem thm:uncp-hardy (Định lý Hardy)
+::: theorem thm:uncp-hardy (Định lý Hardy) {lean="none: Mathlib has no Hardy uncertainty theorem"}
 Cho $a, b, K > 0$, và cho $f : \mathbb{R} \to \mathbb{C}$ là một hàm đo được với
 $$ |f(x)| \le K e^{-\pi a x^2} \ \text{ với hầu hết mọi } x , \qquad |\hat f(\xi)| \le K e^{-\pi b \xi^2} \ \text{ với mọi } \xi . $$ {#eq:uncp-hardy-bounds}
 
@@ -27,7 +27,7 @@ Cận $e^{-\pi x^2}$ cho $f$ (nét liền) và hàm Gauss $e^{-\pi x^2 / b}$, c�
 
 Chứng minh mở rộng $\hat f$ ra mặt phẳng phức và dùng các cận trên các trục. Nguyên lý môđun cực đại cần một miền bị chặn. Trên một hình quạt không bị chặn nó có thể sai: $e^{-iz^2}$ có môđun $1$ trên cả hai cạnh của góc phần tư thứ nhất, và có môđun $e^{r^2}$ tại $z = r e^{i\pi/4}$. Kết quả sau nói rằng nguyên lý đúng với các hàm tăng chậm hơn.
 
-::: proposition prop:uncp-phragmen-lindelof (Nguyên lý Phragmén-Lindelöf cho một hình quạt)
+::: proposition prop:uncp-phragmen-lindelof (Nguyên lý Phragmén-Lindelöf cho một hình quạt) {lean="none: Mathlib has the Phragmén-Lindelöf principle for strips and quadrants but not for a sector of any angle"}
 Cho $0 < \theta \le \pi$ và $S = \{ r e^{i\varphi} : r > 0, \ 0 < \varphi < \theta \}$. Cho $G$ liên tục trên $\overline S$ và chỉnh hình trên $S$, với $|G| \le M$ trên hai tia biên. Giả sử
 $$ |G(z)| \le K e^{B |z|^\rho} \qquad (z \in S) $$ {#eq:uncp-sector-growth}
 với các hằng số $K, B \ge 0$ và $0 \le \rho < \frac{\pi}{\theta}$. Khi đó $|G| \le M$ trên $\overline S$.
