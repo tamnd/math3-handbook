@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.82pt" height="160.94pt" viewBox="0 0 269.82 160.94">
-<!-- figure d5-cbd-greedy from figs/D5/d5-cbd-greedy.py, function greedy; no label -->
-<metadata id="m3-figure">{"name": "d5-cbd-greedy", "source": "figs/D5/d5-cbd-greedy.py", "function": "greedy", "labels": [], "sha256": "15750ef97d34793384c964c95f3d6a4c235d252b31651eebc8ae2ac55b3baf4b", "alt": "A grey rectangle for all words. Five tinted discs of equal radius d minus 1 have the centers c1 to c5, in the order of the choice. The discs overlap, but no center lies in the disc of another one. A hollow point x lies outside all five discs and is marked as the next choice."}</metadata>
+<!-- figure d5-cbd-greedy from figs/D5/d5-cbd-greedy.py, function greedy; fig:cbd-greedy -->
+<metadata id="m3-figure">{"name": "d5-cbd-greedy", "source": "figs/D5/d5-cbd-greedy.py", "function": "greedy", "labels": ["fig:cbd-greedy"], "sha256": "af06bedbcbbf38d928811c7f7caac9cdb86468d17a3f103d15218db9e8051d9f", "alt": "A grey rectangle for all words. Five tinted discs of equal radius d minus 1 have the centers c1 to c5, in the order of the choice. The discs overlap, but no center lies in the disc of another one. A hollow point x lies outside all five discs and is marked as the next choice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -105,7 +105,7 @@
 <path fill="#1f2328" d="M 102.35 101.96 C 102.35 101.02 101.59 100.27 100.66 100.27 C 99.72 100.27 98.96 101.02 98.96 101.96 C 98.96 102.89 99.72 103.65 100.66 103.65 C 101.59 103.65 102.35 102.89 102.35 101.96 Z M 102.35 101.96 "/>
 <path fill="#1f2328" d="M 158.02 89.29 C 158.02 88.36 157.26 87.6 156.32 87.6 C 155.39 87.6 154.63 88.36 154.63 89.29 C 154.63 90.23 155.39 90.99 156.32 90.99 C 157.26 90.99 158.02 90.23 158.02 89.29 Z M 158.02 89.29 "/>
 <path fill="#1f2328" d="M 51.76 112.07 C 51.76 111.14 51 110.38 50.06 110.38 C 49.13 110.38 48.37 111.14 48.37 112.07 C 48.37 113 49.13 113.76 50.06 113.76 C 51 113.76 51.76 113 51.76 112.07 Z M 51.76 112.07 "/>
-<path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 263.39 -56.95 C 263.39 -56.01 262.63 -55.26 261.7 -55.26 C 260.76 -55.26 260 -56.01 260 -56.95 C 260 -57.88 260.76 -58.64 261.7 -58.64 C 262.63 -58.64 263.39 -57.88 263.39 -56.95 Z M 263.39 -56.95 " transform="matrix(0.999, 0, 0, -0.999, -55.854, 2.015)"/>
+<path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 284.91 -35.43 C 284.91 -34.5 284.15 -33.74 283.21 -33.74 C 282.28 -33.74 281.52 -34.5 281.52 -35.43 C 281.52 -36.37 282.28 -37.13 283.21 -37.13 C 284.15 -37.13 284.91 -36.37 284.91 -35.43 Z M 284.91 -35.43 " transform="matrix(0.999, 0, 0, -0.999, -55.854, 2.015)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="62.312" y="53.538"/>
 </g>
@@ -146,39 +146,39 @@
 <use xlink:href="#glyph-0-3" x="172.924" y="112.26"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="203.515" y="53.868"/>
+<use xlink:href="#glyph-0-4" x="225.016" y="32.367"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="172.245" y="72.184"/>
+<use xlink:href="#glyph-2-0" x="193.745" y="50.655"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="177.876" y="72.184"/>
+<use xlink:href="#glyph-2-1" x="199.377" y="50.655"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="182.065" y="72.184"/>
-<use xlink:href="#glyph-2-3" x="186.079" y="72.184"/>
-<use xlink:href="#glyph-2-3" x="189.186" y="72.184"/>
-<use xlink:href="#glyph-2-4" x="192.292" y="72.184"/>
-<use xlink:href="#glyph-2-5" x="194.45" y="72.184"/>
-<use xlink:href="#glyph-2-6" x="198.377" y="72.184"/>
-<use xlink:href="#glyph-2-7" x="200.48" y="72.184"/>
+<use xlink:href="#glyph-2-2" x="203.566" y="50.655"/>
+<use xlink:href="#glyph-2-3" x="207.58" y="50.655"/>
+<use xlink:href="#glyph-2-3" x="210.687" y="50.655"/>
+<use xlink:href="#glyph-2-4" x="213.793" y="50.655"/>
+<use xlink:href="#glyph-2-5" x="215.951" y="50.655"/>
+<use xlink:href="#glyph-2-6" x="219.878" y="50.655"/>
+<use xlink:href="#glyph-2-7" x="221.981" y="50.655"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="206.031" y="72.184"/>
-<use xlink:href="#glyph-2-7" x="210.348" y="72.184"/>
+<use xlink:href="#glyph-2-8" x="227.532" y="50.655"/>
+<use xlink:href="#glyph-2-7" x="231.849" y="50.655"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="213.861" y="72.184"/>
-<use xlink:href="#glyph-2-10" x="217.763" y="72.184"/>
+<use xlink:href="#glyph-2-9" x="235.362" y="50.655"/>
+<use xlink:href="#glyph-2-10" x="239.264" y="50.655"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-11" x="222.263" y="72.184"/>
+<use xlink:href="#glyph-2-11" x="243.764" y="50.655"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="228.157" y="72.184"/>
-<use xlink:href="#glyph-2-12" x="232.172" y="72.184"/>
+<use xlink:href="#glyph-2-2" x="249.658" y="50.655"/>
+<use xlink:href="#glyph-2-12" x="253.673" y="50.655"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-13" x="235.071" y="72.184"/>
+<use xlink:href="#glyph-2-13" x="256.572" y="50.655"/>
 </g>
 </svg>

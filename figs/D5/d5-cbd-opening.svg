@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.52pt" height="104.44pt" viewBox="0 0 378.52 104.44">
-<!-- figure d5-cbd-opening from figs/D5/d5-cbd-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "d5-cbd-opening", "source": "figs/D5/d5-cbd-opening.py", "function": "opening", "labels": [], "sha256": "7e5302a310c5bf60db093770652d7ad9c0081dfdb8cf7c2876d984d26def224a", "alt": "A table of cells with columns for the length n from 3 to 9 and rows for d = 3, 4 and 5. Larger numbers have a darker tint. Row d = 3 reads 2, 2, 4, 8, 16, 20, 40. Row d = 4 starts at n = 4 and reads 2, 2, 4, 8, 16, 20. Row d = 5 starts at n = 5 and reads 2, 2, 2, 4, 6. The cells with 20 and 40 are framed."}</metadata>
+<!-- figure d5-cbd-opening from figs/D5/d5-cbd-opening.py, function opening; fig:cbd-opening -->
+<metadata id="m3-figure">{"name": "d5-cbd-opening", "source": "figs/D5/d5-cbd-opening.py", "function": "opening", "labels": ["fig:cbd-opening"], "sha256": "178397faa69d6f66b37a4804be79f5de2334d27819f11db440b90ae12ab75000", "alt": "A table of cells with columns for the length n from 3 to 9 and rows for d = 3, 4 and 5. Larger numbers have a darker tint. Row d = 3 reads 2, 2, 4, 8, 16, 20, 40. Row d = 4 starts at n = 4 and reads 2, 2, 4, 8, 16, 20. Row d = 5 starts at n = 5 and reads 2, 2, 2, 4, 6. The cells with 20 and 40 are framed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
