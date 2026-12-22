@@ -123,7 +123,7 @@ Nhóm $\Gamma_p$ được sinh bởi một phép quay góc $\frac{2 \pi}{m}$. Ch
 ::: solution exr:fuch-finite-index
 1. Thương $H/\Gamma'$ compact, vì nó được phủ bởi ảnh của hữu hạn tập $h_i D$, trong đó $D$ là một miền cơ bản compact của $\Gamma$. Ký hiệu của nó là $(g')$. Theo @thm:fuch-area,
 $$ 2g' - 2 = n \Big( 2h - 2 + \sum_{i=1}^r \Big( 1 - \frac{1}{m_i} \Big) \Big) . $$
-2. Theo phần 1 của @thm:fuch-quotient, ánh xạ $H \to H/\Gamma$ có chỉ số phân nhánh $m_i$ tại một điểm eliptic cấp $m_i$, còn $H \to H/\Gamma'$ có chỉ số $1$ ở mọi nơi. Vậy $\pi \colon H/\Gamma' \to H/\Gamma$ có chỉ số $m_i$ tại mỗi điểm nằm trên điểm eliptic thứ $i$. Bậc của nó là $n$, như trong chứng minh của @thm:fuch-genus-formula. Vậy $m_i$ chia hết $n$, và có $\frac{n}{m_i}$ điểm như vậy. Định lý @thm:brc-riemann-hurwitz cho
+2. Theo phần 1 của @thm:fuch-quotient, ánh xạ $H \to H/\Gamma$ có chỉ số phân nhánh $m_i$ tại một điểm eliptic cấp $m_i$, còn $H \to H/\Gamma'$ có chỉ số $1$ ở mọi nơi. Vậy $\pi \colon H/\Gamma' \to H/\Gamma$ có chỉ số $m_i$ tại mỗi điểm nằm trên điểm eliptic thứ $i$. Bậc của nó là $n$, như trong chứng minh của @thm:fuch-genus-formula. Vậy $m_i$ chia hết $n$, và có $\frac{n}{m_i}$ điểm như vậy. @thm:brc-riemann-hurwitz cho
 $$ 2g' - 2 = n (2h - 2) + \sum_{i=1}^r \frac{n}{m_i} (m_i - 1) , $$
 cùng một số. Nếu $\Gamma'$ chuẩn tắc thì nhóm $\Gamma/\Gamma'$ cấp $n$ tác động trên $H/\Gamma'$, và đây là @eq:brc-quotient-rh.
 :::
