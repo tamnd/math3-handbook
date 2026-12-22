@@ -7842,6 +7842,8 @@ symbols:
     meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
+      - scope: A9/11-highest-weight-modules
+        meaning: half the sum of the positive roots
       - scope: C4/12-nonconvex
         meaning: the Lipschitz constant rho of the Hessian matrix of f
       - meaning: the ratio q/p in the gambler's ruin
@@ -9057,3 +9059,36 @@ symbols:
     meaning: the energy of a Lagrange top without the constant part M_3^2/(2 I_3)
     concept: heavy-top
     volume: C8
+  # A9 Lie Algebras, Chapter 11
+  - latex: 'M(\lambda)'
+    meaning: the Verma module of highest weight lambda
+    concept: verma-module
+    volume: A9
+  - latex: 'L(\lambda)'
+    meaning: the irreducible highest weight module of highest weight lambda
+    concept: highest-weight-module
+    volume: A9
+  - latex: 'p(\gamma)'
+    meaning: the number of ways to write gamma as a sum of positive roots with multiplicities (Kostant partition function)
+    concept: kostant-partition-function
+    volume: A9
+  - latex: '\mathfrak{n}^+'
+    meaning: the sum of the root spaces of the positive roots
+    concept: root-space
+    volume: A9
+  - latex: '\mathfrak{n}^-'
+    meaning: the sum of the root spaces of the negative roots
+    concept: root-space
+    volume: A9
+  - latex: 'v_\lambda'
+    meaning: the vector 1 \otimes 1 that generates the Verma module M(\lambda)
+    concept: verma-module
+    volume: A9
+  - latex: 'Q^+'
+    meaning: the set of the sums of simple roots with integer coefficients that are not negative
+    concept: lie-algebra-root
+    volume: A9
+  - latex: '\mu \preceq \lambda'
+    meaning: a chain of reflections, shifted by rho, leads from lambda down to mu
+    concept: verma-module
+    volume: A9
