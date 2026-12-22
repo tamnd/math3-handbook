@@ -1669,6 +1669,8 @@ symbols:
     concept: euler-constant
     volume: N1
     local:
+      - scope: P4/04-mixing-first-look
+        meaning: 'the spectral gap of a reversible chain; \gamma_* is the absolute spectral gap'
       - scope: C3/12-conjugate-gradients
         meaning: 'the point $(b + a)/(b - a)$ outside the interval'
       - scope: C3/03-lu-cholesky
@@ -2339,6 +2341,8 @@ symbols:
     concept: standard-normal-distribution
     volume: P1
     local:
+      - scope: P4/04-mixing-first-look
+        meaning: 'the conductance of a set A of states, the probability to leave A in one step from a stationary start in A; \Phi_* is the conductance of the chain'
       - scope: S22
         meaning: the area under the standard normal curve to the left of z
       - scope: D12
@@ -2476,6 +2480,8 @@ symbols:
     concept: euclidean-distance
     volume: N2
     local:
+      - scope: P4/04-mixing-first-look
+        meaning: 'the largest total variation distance d(t) of the law of X_t to the stationary law; \bar d(t) is that between two starts'
       - meaning: the distance between two vertices of a graph, the length of a shortest path
         scope: D1
       - meaning: the diagonal function d(e) = f_e(e) + 1 of the unary primitive recursive terms
@@ -3239,6 +3245,8 @@ symbols:
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
     volume: D11
     local:
+      - scope: P4/04-mixing-first-look
+        meaning: 'the separation distance of a chain at the time t'
       - scope: C5/07-k-means
         meaning: the silhouette of the point x_i in a partition
       - meaning: the syndrome of a word, as s(y) = H y^T
@@ -4434,6 +4442,8 @@ symbols:
     meaning: the regularized upper incomplete gamma function Q(a, x) = 1 - P(a, x)
     volume: P2
     local:
+      - scope: P4/04-mixing-first-look
+        meaning: 'the flow Q(A, B) of a stationary chain from the set A to the set B in one step'
       - meaning: the quasi-component of a point x of a topological space
         scope: G1/04-connected-spaces
       - meaning: the closed cube Q(x, s) with the centre x and the side s

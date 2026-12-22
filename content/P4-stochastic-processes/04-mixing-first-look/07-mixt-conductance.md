@@ -42,6 +42,30 @@ Two complete graphs with 8 vertices, joined by one edge. The shaded set $A$ carr
 The function tries all sets of states, each given by the bits of a number. The work doubles with each further state, so this serves for about 20 states.
 
 ```go file=examples/P4/mixing/mixing.go region=conductance
+// Conductance returns the smallest Q(A, not A) / pi(A) over the sets A with 0 < pi(A) <= 1/2, and a set where it is
+// attained. Bit x of the set says whether x is in A. The work grows like 2^n, so n should be at most about 20.
+func Conductance(P Matrix, pi []float64) (phi float64, set uint) {
+    n := len(P)
+    phi = math.Inf(1)
+    for A := uint(1); A < 1<<n; A++ {
+        mass, flow := 0.0, 0.0
+        for x := range n {
+            if A>>x&1 == 0 {
+                continue
+            }
+            mass += pi[x]
+            for y := range n {
+                if A>>y&1 == 0 {
+                    flow += pi[x] * P[x][y]
+                }
+            }
+        }
+        if mass <= 0.5+1e-12 && flow/mass < phi {
+            phi, set = flow/mass, A
+        }
+    }
+    return phi, set
+}
 ```
 :::
 
@@ -49,7 +73,7 @@ For larger chains a search is hopeless, and one relies on the next theorem or on
 
 ## Cheeger's inequality
 
-A small gap and a bottleneck are two signs of a slow chain. For reversible chains they always come together. The link is a formula for the gap as a minimum. For $f : S \to \mathbb{R}$ let
+A small gap and a bottleneck are two signs of a slow chain. For reversible chains they always come together. This is the **Cheeger inequality for chains**. The link is a formula for the gap as a minimum. For $f : S \to \mathbb{R}$ let
 $$ \mathcal{E}(f) = \langle (I - P) f, f \rangle_\pi = \frac12 \sum_{x, y} \pi(x) P(x, y) (f(x) - f(y))^2 . $$ {#eq:mixt-dirichlet}
 To see the second form, expand the square. The terms with $f(x)^2$ and with $f(y)^2$ add up to $\langle f, f \rangle_\pi$ each, the latter by stationarity. In the basis of @eq:mixt-eigenbasis we have $\mathcal{E}(f) = \sum_j (1 - \lambda_j) \langle f, f_j \rangle_\pi^2$. So
 $$ \mathcal{E}(f) \ge \gamma \, \langle f, f \rangle_\pi \quad \text{if } \pi(f) = 0 , \qquad \text{with equality for } f = f_2 . $$ {#eq:mixt-gap-minimum}
@@ -92,7 +116,7 @@ The Metropolis algorithm of P1 (@alg:metropolis, @thm:metropolis-stationary) giv
 ::: example ex:mixt-two-modes (A target with two modes)
 Let $S = \{0, \ldots, 30\}$ and
 $$ \pi(x) \propto \exp\Big( - 6 \Big( \frac{(x - 15)^2 - 64}{64} \Big)^2 \Big) . $$
-This law has two equal modes at $7$ and $23$, and $\pi(15) = e^{-6} \pi(7)$. The proposal steps up or down with probability $\frac12$ each. To get from one mode to the other the chain must pass the states near $15$. For $A = \{0, \ldots, 14\}$ we have $\pi(A) \approx 0.4998$ and only one way out, so
+This law has two equal modes at $7$ and $23$, and $\pi(15) = e^{-6} \pi(7)$. The proposal steps up or down with probability $\frac12$ each (@fig:mixt-metropolis). To get from one mode to the other the chain must pass the states near $15$. For $A = \{0, \ldots, 14\}$ we have $\pi(A) \approx 0.4998$ and only one way out, so
 $$ \Phi(A) = \frac{\pi(14) P(14, 15)}{\pi(A)} \approx 4.115 \cdot 10^{-4} , \qquad t_{\mathrm{mix}}(\tfrac14) \ge \frac{1}{4 \Phi(A)} \approx 607.5 . $$
 The program finds $\gamma \approx 1.574 \cdot 10^{-4}$. The smallest eigenvalue is about $-0.697$, so $\gamma_* = \gamma$ and $t_{\mathrm{rel}} \approx 6352$. By @thm:mixt-spectral-bounds the mixing time is at least 4403. The powers of the $31 \times 31$ matrix give $t_{\mathrm{mix}}(\frac14) = 4432$.
 :::

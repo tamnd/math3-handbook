@@ -57,6 +57,53 @@ The lazy walk on the cycle of 20 states. In (a) the law of $X_t$ spreads from a 
 The function multiplies $P^t$ by $P$ in each step and takes the row that is farthest from $\pi$. For a chain with $N$ states one step costs $N^3$ multiplications, so it serves for some hundred states.
 
 ```go file=examples/P4/mixing/mixing.go region=tv
+// Mul returns the matrix product PQ.
+func Mul(P, Q Matrix) Matrix {
+    R := zero(len(P))
+    for x := range P {
+        for z, p := range P[x] {
+            for y, q := range Q[z] {
+                R[x][y] += p * q
+            }
+        }
+    }
+    return R
+}
+
+// TV returns the total variation distance of two laws on the same finite set.
+func TV(mu, nu []float64) float64 {
+    s := 0.0
+    for i := range mu {
+        s += math.Abs(mu[i] - nu[i])
+    }
+    return s / 2
+}
+
+// Distance returns d(0), ..., d(T): d(t) is the largest total variation distance between a row of P^t and the
+// stationary law pi.
+func Distance(P Matrix, pi []float64, T int) []float64 {
+    d, Pt := make([]float64, T+1), zero(len(P))
+    for x := range Pt {
+        Pt[x][x] = 1
+    }
+    for t := range d {
+        for x := range Pt {
+            d[t] = max(d[t], TV(Pt[x], pi))
+        }
+        Pt = Mul(Pt, P)
+    }
+    return d
+}
+
+// MixingTime returns the first t with d[t] <= eps, or -1 if there is none.
+func MixingTime(d []float64, eps float64) int {
+    for t, v := range d {
+        if v <= eps {
+            return t
+        }
+    }
+    return -1
+}
 ```
 :::
 

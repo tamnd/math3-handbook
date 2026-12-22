@@ -2,7 +2,7 @@
 title: Coupling two copies
 ---
 
-A [[coupling]] of two laws puts them on one probability space (@def:coupling). Here we couple whole paths. A coupling of the chain from $x$ and $y$ is a pair of processes $(X_t, Y_t)$ on one probability space such that $(X_t)$ is a chain with the matrix $P$ from $x$, and $(Y_t)$ is a chain with the matrix $P$ from $y$. The two may depend on each other in any way. Let
+A [[coupling]] of two laws puts them on one probability space (@def:coupling). Here we couple whole paths. A coupling of the chain from $x$ and $y$ is a pair of processes $(X_t, Y_t)$ on one probability space. Both are chains with the matrix $P$, $(X_t)$ from $x$ and $(Y_t)$ from $y$. The two may depend on each other in any way. Let
 $$ T_{x, y} = \min \{ t \ge 0 : X_s = Y_s \text{ for all } s \ge t \} $$
 be the time from which on they agree, with $T_{x, y} = \infty$ if there is none.
 
@@ -24,7 +24,7 @@ Let $n \ge 3$. The lazy walk on $\mathbb{Z}_n$ has $d(t) \le \frac{n^2}{4t}$ for
 :::
 
 ::: proof
-Plan: in the coupling exactly one walk moves in each step, so their difference is a simple random walk. For the lower bound we show that the walk cannot have gone far.
+Plan: in the coupling exactly one walk moves in each step (@fig:mixt-cycle-coupling), so their difference is a simple random walk. For the lower bound we show that the walk cannot have gone far.
 
 *Upper bound.* Let the walks be at different states. A fair coin chooses the walk that moves, and a second fair coin its direction. The other walk stays. Each walk moves with probability $\frac12$ and then in each direction with probability $\frac12$, so each is a lazy walk. After the first meeting they move together.
 

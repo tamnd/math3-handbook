@@ -67,6 +67,8 @@ The two bounds differ by the factor $\log(1/\pi_{\min})$, up to constants. For a
 
 ## Two chains with known eigenvalues
 
+The two walks of Section 4.3 have eigenvalues in closed form (@fig:mixt-spectrum).
+
 ::: proposition prop:mixt-eigenvalues (Eigenvalues of the cycle and the hypercube)
 
 1. The lazy walk on $\mathbb{Z}_n$, $n \ge 3$, has the eigenvalues $\frac12 (1 + \cos \frac{2 \pi k}{n})$ for $k = 0, \ldots, n - 1$. So $\gamma = \gamma_* = \frac12 (1 - \cos \frac{2 \pi}{n})$, and
@@ -103,6 +105,39 @@ For the cycle the lower bound is close to the truth, because few eigenvalues are
 The function applies the matrix $\frac12 (I + A)$ again and again to a random vector, with $A$ of @eq:mixt-symmetrized, and removes the part along the eigenvector $\sqrt \pi$ of the eigenvalue 1. The eigenvalues of $\frac12 (I + A)$ are not negative, so the vector turns to the eigenvector of $\lambda_2$ and not to that of $\lambda_N$. The estimate of $\lambda_2$ is a [[rayleigh-quotient|Rayleigh quotient]] of $A$ on the complement of $\sqrt \pi$, so it is never above $\lambda_2$.
 
 ```go file=examples/P4/mixing/mixing.go region=gap
+// Gap estimates the spectral gap 1 - lambda_2 of an irreducible reversible chain P with the stationary law pi. It
+// runs the power method on (I + A)/2, where A(x, y) = sqrt(pi(x)/pi(y)) P(x, y) is symmetric, and keeps the vector
+// orthogonal to the eigenvector sqrt(pi) of the eigenvalue 1. The estimate is never below the gap, up to rounding.
+func Gap(P Matrix, pi []float64, steps int, rng *rand.Rand) float64 {
+    n := len(P)
+    v, w := make([]float64, n), make([]float64, n)
+    for x := range v {
+        v[x] = rng.NormFloat64()
+    }
+    lambda := 0.0
+    for range steps {
+        dot, norm := 0.0, 0.0
+        for x := range v {
+            dot += v[x] * math.Sqrt(pi[x])
+        }
+        for x := range v {
+            v[x] -= dot * math.Sqrt(pi[x])
+            norm += v[x] * v[x]
+        }
+        lambda = 0
+        for x := range v {
+            w[x] = 0
+            for y := range v {
+                w[x] += math.Sqrt(pi[x]/pi[y]) * P[x][y] * v[y]
+            }
+            lambda += v[x] * w[x] / norm
+        }
+        for x := range v {
+            v[x] = (v[x] + w[x]) / 2 / math.Sqrt(norm)
+        }
+    }
+    return 1 - lambda
+}
 ```
 :::
 

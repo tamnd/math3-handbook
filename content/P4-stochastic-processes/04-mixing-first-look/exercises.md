@@ -85,7 +85,7 @@ Let $P$ be irreducible and reversible.
 ::: exercise exr:mixt-bayer-diaconis {level=4 source=bayerdiaconis1992}
 Prove the formula of @prop:mixt-bayer-diaconis for the probability of an order. Let $a = 2^k$.
 
-1. Show that $k$ inverse riffle shuffles have the same law as this one step: give each card a uniform number in $\{0, \ldots, a - 1\}$, independently, and sort the cards by their numbers, where cards with equal numbers keep their order.
+1. Show that $k$ inverse riffle shuffles have the same law as this one step: give each card a uniform number in $\{0, \ldots, a - 1\}$, independently, and sort the cards by their numbers. Cards with equal numbers keep their order.
 2. Let $\sigma$ be an order with $e$ places $i < n$ where the card at the place $i$ is larger than the card at $i + 1$. Count the lists of numbers that give $\sigma$.
 3. How does $e$ show in the number of rising sequences of the inverse permutation? Finish the proof.
 :::

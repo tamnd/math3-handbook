@@ -4,7 +4,7 @@ title: "Link: spectral clustering in C5"
 
 This section compares the conductance of a chain with the conductance of vertex sets in C5. Nothing later depends on it.
 
-## Cutting a graph in two {#sec:mixt-link-c5 link=C5}
+## Cutting a graph in two {#sec:mixt-clustering-link link=C5}
 
 C5 Chapter 9 looks for groups in data. It joins similar points by edges with weights $w_{ij} \ge 0$ and cuts the graph where few edges cross. For a set $S$ of vertices it defines the [[conductance]] (@def:spc-conductance)
 $$ \varphi(S) = \frac{w(S, \bar S)}{\min(\operatorname{vol} S, \operatorname{vol} \bar S)} , \qquad \varphi(G) = \min_S \varphi(S) , $$

@@ -47,7 +47,7 @@ Plan: the inverse shuffles sort the cards by their strings, and strings at rando
 
 For $n = 52$ there are $1326$ pairs. The bound $1326 \cdot 2^{-t}$ is $0.324$ for $t = 12$ and $0.162$ for $t = 13$. So 13 shuffles bring the distance below $\frac14$. The exact product gives $0.278$ and $0.150$ and does not change this answer. In general the bound is at most $\varepsilon$ for $t \ge 2 \log_2 n + \log_2 \frac{1}{2 \varepsilon}$.
 
-By the proposition, 13 is also the first $t$ with $s(t) \le \frac14$. So in separation the deck really needs 13 shuffles: after 10 of them the reversed deck still has only $0.27$ times its fair chance. In total variation the table of Section 4.1 says 8. The rare orders that are far too unlikely after 8 shuffles have little weight together.
+By the proposition, 13 is also the first $t$ with $s(t) \le \frac14$. So in separation the deck needs all 13 shuffles: after 10 of them the reversed deck still has only $0.27$ times its fair chance. In total variation the table of Section 4.1 says 8. The rare orders that are far too unlikely after 8 shuffles have little weight together.
 
 ## Counting rising sequences
 
@@ -64,13 +64,50 @@ $$ d(k) = \frac12 \sum_{r = 1}^{n} a(n, r) \, \Big| \frac{1}{2^{nk}} \binom{2^k 
 
 We state this result without proof. It is the main theorem of the paper of Bayer and Diaconis [@bayerdiaconis1992]. The book of Levin, Peres and Wilmer has it as Exercise 8.10 and Remark 8.14 [@levin2017]. @exr:mixt-bayer-diaconis leads through a short proof with the inverse shuffle. For $n = 3$ and one shuffle the formula gives $\frac{4}{8}$ for the first order and $\frac18$ for each of the four orders with two rising sequences. The reversed order has probability $0$. These add up to 1, and $d(1) = \frac12 (\frac13 + 4 \cdot \frac1{24} + \frac16) = \frac13$.
 
-The numbers $a(n, r)$ obey a short recursion. Take a deck of $n - 1$ cards and put a new card at the bottom, with any number $c$ from 1 to $n$, where the old cards with a number at least $c$ go up by one. For some values of $c$ this gives one more rising sequence, and for the others the number stays. The count in @exr:mixt-eulerian gives
+The numbers $a(n, r)$ obey a short recursion. Take a deck of $n - 1$ cards and put a new card at the bottom, with any number $c$ from 1 to $n$. The old cards with a number at least $c$ go up by one. For some values of $c$ this gives one more rising sequence, and for the others the number stays. The count in @exr:mixt-eulerian gives
 $$ a(n, r) = r \, a(n - 1, r) + (n - r + 1) \, a(n - 1, r - 1) . $$ {#eq:mixt-eulerian}
 
 ::: algorithm alg:mixt-riffle (The exact distance after $k$ riffle shuffles)
 The sum @eq:mixt-bd-distance has only $n$ terms. Its terms are products of huge and tiny numbers, so the program uses exact fractions, and it rounds only the final result.
 
 ```go file=examples/P4/mixing/mixing.go region=riffle
+// Eulerian returns a[r], the number of orders of n cards with exactly r rising sequences, for r = 1, ..., n.
+func Eulerian(n int) []*big.Int {
+    a := []*big.Int{big.NewInt(0), big.NewInt(1)}
+    for m := 2; m <= n; m++ {
+        b := make([]*big.Int, m+1)
+        b[0] = big.NewInt(0)
+        for r := 1; r <= m; r++ {
+            b[r] = new(big.Int).Mul(big.NewInt(int64(m-r+1)), a[r-1])
+            if r < m {
+                b[r].Add(b[r], new(big.Int).Mul(big.NewInt(int64(r)), a[r]))
+            }
+        }
+        a = b
+    }
+    return a
+}
+
+// RiffleTV returns the exact total variation distance between n cards after k riffle shuffles and the uniform law.
+// Each order with r rising sequences has the probability C(2^k + n - r, n) / 2^(nk).
+func RiffleTV(n, k int) *big.Rat {
+    uniform := new(big.Rat).SetFrac(big.NewInt(1), new(big.Int).MulRange(1, int64(n)))
+    all := new(big.Int).Lsh(big.NewInt(1), uint(n*k))
+    sum := new(big.Rat)
+    for r, count := range Eulerian(n) {
+        if r == 0 {
+            continue
+        }
+        ways := new(big.Int)
+        if top := int64(1)<<k + int64(n-r); top >= int64(n) {
+            ways.Binomial(top, int64(n))
+        }
+        q := new(big.Rat).SetFrac(ways, all)
+        q.Sub(q, uniform).Abs(q)
+        sum.Add(sum, q.Mul(q, new(big.Rat).SetInt(count)))
+    }
+    return sum.Mul(sum, big.NewRat(1, 2))
+}
 ```
 :::
 

@@ -4,7 +4,7 @@ title: Seven shuffles
 
 How many times must you shuffle a deck of 52 cards? To answer, we need a model of the shuffle and a measure of the distance between a law on the $52!$ orders and the uniform law.
 
-The model is the riffle shuffle that Section 4.5 defines. Cut the deck near the middle and let the two packets fall into each other. The measure is the [[total-variation-distance|total variation distance]] of P1 (@def:total-variation). It is the largest difference between the probabilities that the two laws give to one event. After $k$ shuffles of a deck in a known order the distance to the uniform law is:
+The model is the riffle shuffle that Section 4.5 defines. Cut the deck near the middle and let the two packets fall into each other. The measure is the [[total-variation-distance|total variation distance]] of P1 (@def:total-variation). It is the largest difference between the probabilities that the two laws give to one event. After $k$ shuffles of a deck in a known order the distance to the uniform law is given in this table and in @fig:mixt-opening:
 
 | $k$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ The state space has $52! \approx 8 \cdot 10^{67}$ elements, so no program can ho
 The table as a graph. The dashed line at $\frac14$ is the level that the chapter uses to say that a chain is mixed.
 :::
 
-@fig:mixt-opening shows the plan of the chapter in one curve. For four shuffles nothing seems to happen. The drop comes between 5 and 8 shuffles. After it the distance halves with each further shuffle. "Seven shuffles are enough" is a statement about this drop, and it depends on the level that we accept. With the level $\frac12$ the answer is 7, with $\frac14$ it is 8, and with $0.05$ it is 10.
+The curve shows the plan of the chapter. For four shuffles nothing seems to happen. The drop comes between 5 and 8 shuffles. After it the distance halves with each further shuffle. "Seven shuffles are enough" is a statement about this drop, and it depends on the level that we accept. With the level $\frac12$ the answer is 7, with $\frac14$ it is 8, and with $0.05$ it is 10.
 
 What does the distance $0.334$ after 7 shuffles mean for a player? For each event $B$, such as "the first card is an ace", the probabilities of $B$ under the two laws differ by at most $0.334$, and some event reaches this difference. The distance is a strict judge, since it looks at the worst event.
 
