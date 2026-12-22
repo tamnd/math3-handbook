@@ -76,7 +76,7 @@ Let $c_s(t) = \exp(sE(t))$. Since $A$ and $B$ are totally geodesic, $c_s(0) \in 
 :::
 
 ::: example ex:svar-frankel (Projective subspaces)
-In $\mathbb{C}P^n$ the subspaces $\mathbb{C}P^a$ and $\mathbb{C}P^b$ are sets of fixed points of isometries, so they are totally geodesic (@prop:rgeo-fixed-set). They meet if $a + b \ge n$, as linear algebra also shows. In $S^2 \times S^2$ with the product metric $S^2 \times \{x\}$ and $S^2 \times \{y\}$ are disjoint for $x \ne y$, and the dimensions add up to $4$. There $K$ has zeros. So in a metric with $K > 0$ on $S^2 \times S^2$ these two spheres cannot both be totally geodesic.
+In $\mathbb{C}P^n$ the subspaces $\mathbb{C}P^a$ and $\mathbb{C}P^b$ are connected components of sets of fixed points of isometries, so they are totally geodesic (@prop:rgeo-fixed-set). They meet if $a + b \ge n$, as linear algebra also shows. In $S^2 \times S^2$ with the product metric $S^2 \times \{x\}$ and $S^2 \times \{y\}$ are disjoint for $x \ne y$, and the dimensions add up to $4$. There $K$ has zeros. So in a metric with $K > 0$ on $S^2 \times S^2$ these two spheres cannot both be totally geodesic.
 :::
 
 ::: check chk:svar-synge

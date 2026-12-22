@@ -32,7 +32,7 @@ Let $\xi \in S_p$, $\gamma = \gamma_\xi$ and $0 < t_0 < \infty$.
 So $c(\xi)$ is the first time of one of the two events. It is at most the distance to the first conjugate point. If $K \le 0$, only the second event can happen (@prop:jac-nonpositive). The relation is symmetric: if $q$ is a cut point of $p$, then $p$ is one of $q$ (@exr:svar-cut-symmetric).
 
 ::: example ex:svar-cut-examples (Four cut loci)
-*The sphere $S^n$.* Here $c = \pi$ and $\operatorname{Cut}(p) = \{-p\}$. Both events happen there.
+*The sphere $S^n$, $n \ge 2$.* Here $c = \pi$ and $\operatorname{Cut}(p) = \{-p\}$. Both events happen there.
 
 *The square torus $\mathbb{R}^2/\mathbb{Z}^2$.* The distance from $0$ is $d(0, [x]) = \min_{m \in \mathbb{Z}^2} |x - m|$. So $\gamma_\xi$ is shortest as long as $t\xi$ is not nearer to another lattice point, which means $t \max(|\xi_1|, |\xi_2|) \le \frac12$. The cut locus is the image of the boundary of the square $[-\frac12, \frac12]^2$, which consists of two circles with one common point (@fig:svar-cut-torus). The common point $(\frac12, \frac12)$ is the end of four shortest geodesics, each other point the end of two. There are no conjugate points.
 
