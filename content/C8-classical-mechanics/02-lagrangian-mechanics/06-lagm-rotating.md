@@ -47,7 +47,7 @@ You prove this in @exr:lagm-hoop. So the lowest point loses its stability when t
 :::
 
 ::: example ex:lagm-hoop-numbers (A hoop of 25 centimeters)
-For $R = 0.25$ m and $g = 9.81$ m/s$^2$ the critical rate is $\sqrt{g/R} = 6.264$ per second, that is $59.8$ turns a minute. Below it the bead rests at the bottom. At $\Omega^2 = 2g/R$, or $84.6$ turns a minute, $\cos q_* = \frac12$ and the bead rests at $60$ degrees. At every speed $q_* < 90$ degrees: the bead never reaches the height of the center.
+For $R = 0.25$ m and $g = 9.81$ m/s$^2$ the critical rate is $\sqrt{g/R} = 6.264$ per second, that is $59.8$ turns a minute. Below it the bead rests at the bottom. At $\Omega^2 = 2g/R$, or $84.6$ turns a minute, $\cos q_* = \frac12$ and the bead rests at $60$ degrees. At every speed $q_* < 90$ degrees: the bead never rests at the height of the center.
 :::
 
 ## Foucault's pendulum

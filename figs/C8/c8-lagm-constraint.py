@@ -29,7 +29,7 @@ SCALE = 0.27
 
 ALT = ("The lower half of a sphere, drawn with its rim and thin circles. A curve swings through the bowl from side to "
        "side. At five points of the curve an arrow points along a thin line towards the center of the sphere. The "
-       "arrows at the low points are about three times as long as those near the rim.")
+       "arrows at the low points are two to four times as long as those near the rim.")
 
 
 @figure("c8-lagm-constraint", size=(4.2, 2.6), view=(-65, 24), alt=ALT)

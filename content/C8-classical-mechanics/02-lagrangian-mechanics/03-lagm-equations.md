@@ -6,9 +6,9 @@ D'Alembert's principle gives $n$ equations for $n$ coordinates. In this form eac
 
 ## From the principle to the equations
 
-Let the known forces have a potential, $\mathbf{F} = -\nabla U(\mathbf{x})$. Let $\mathbf{x} = \mathbf{X}(q, t)$, where for each fixed $t$ the map $\mathbf{X}(\cdot, t)$ is the inverse of a chart of $Q_t$. For a constraint that does not move, $\mathbf{X}$ does not depend on $t$. The velocity of a motion $q(t)$ is $\mathbf{x}' = \mathbf{V}(q, q', t)$ with
+Let the known forces have a potential, $\mathbf{F} = -\nabla U(\mathbf{x}, t)$, with the gradient in $\mathbf{x}$. Let $\mathbf{x} = \mathbf{X}(q, t)$, where for each fixed $t$ the map $\mathbf{X}(\cdot, t)$ is the inverse of a chart of $Q_t$. For a constraint that does not move, $\mathbf{X}$ does not depend on $t$. The velocity of a motion $q(t)$ is $\mathbf{x}' = \mathbf{V}(q, q', t)$ with
 $$ \mathbf{V}(q, v, t) = \sum_{i=1}^n v^i \frac{\partial\mathbf{X}}{\partial q^i}(q, t) + \frac{\partial\mathbf{X}}{\partial t}(q, t) . $$ {#eq:lagm-velocity}
-So the kinetic energy becomes a function $T(q, v, t) = \frac12\mathbf{V} \cdot m\mathbf{V}$, and the potential energy a function $U(q, t) = U(\mathbf{X}(q, t))$. Here $q$ and $v$ are $2n$ independent variables.
+So the kinetic energy becomes a function $T(q, v, t) = \frac12\mathbf{V} \cdot m\mathbf{V}$, and the potential energy a function $U(q, t) = U(\mathbf{X}(q, t), t)$. Here $q$ and $v$ are $2n$ independent variables.
 
 ::: proposition prop:lagm-lagrange-equations (Lagrange's equations)
 Let $L(q, v, t) = T(q, v, t) - U(q, t)$. For each smooth curve $q(t)$ and $\mathbf{x}(t) = \mathbf{X}(q(t), t)$,

@@ -32,7 +32,7 @@ func TestSeparation(t *testing.T) {
 		t.Log("separation time", h, s)
 		near(t, "separation time", s, 20.545, 0.01)
 	}
-	near(t, "small motions stay near", SeparationTime(State{1, 1}, State{1 + 1e-8, 1}, 1e-2, 0.01, 30), -1, 0)
+	near(t, "small motions stay near", SeparationTime(State{1, 1}, State{1 + 1e-8, 1}, 1e-2, 0.01, 40), -1, 0)
 }
 
 func TestNormalModes(t *testing.T) {

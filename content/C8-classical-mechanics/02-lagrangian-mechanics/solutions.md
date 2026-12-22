@@ -165,9 +165,9 @@ At each point $X_1 = \partial/\partial\varphi$ and $X_2 + X_4 = \partial/\partia
 $$ 2\Omega\sin\beta\,y_2' - 2\Omega\cos\beta\,y_3' , \qquad -2\Omega\sin\beta\,y_1' . $$
 The bob is on a sphere, so its height over the lowest point is about $(y_1^2 + y_2^2)/(2\ell)$. So $y_3'$ is of second order in the small quantities $y_1, y_2, y_1', y_2'$, and we drop it. The tension is $mg$ plus terms of first order. Its horizontal part is $-mg\,y_i/\ell$ plus terms of second order. This gives @eq:lagm-foucault.
 
-*The solution.* Let $\omega = \Omega\sin\beta$ and $z = y_1 + iy_2$. The two equations are $z'' + 2i\omega z' + \nu^2z = 0$. Put $z = e^{-i\omega t}w$. Then $z' = e^{-i\omega t}(w' - i\omega w)$ and $z'' = e^{-i\omega t}(w'' - 2i\omega w' - \omega^2w)$. The terms with $w'$ cancel, and
-$$ w'' + \mu^2w = 0 , \qquad \mu = \sqrt{\nu^2 + \omega^2} , \qquad z = e^{-i\omega t}\bigl( c_1e^{i\mu t} + c_2e^{-i\mu t} \bigr) . $$
-The factor $e^{-i\omega t}$ turns the plane at the rate $-\omega = -\Omega\sin\beta$. In the plane that turns with it, the bob makes the motion $w$, an ellipse about the origin with the frequency $\mu$. When $w'(0)$ is a real multiple of $w(0)$, the ellipse is a segment, and the bob swings in a plane that turns at the rate $-\Omega\sin\beta$. For a start at rest $w'(0) = i\omega w(0)$, and the ellipse has the half axes $\lvert w(0)\rvert$ and $\lvert w(0)\rvert\,\omega/\mu$. For the Earth $\omega/\mu$ is so small that the ellipse looks like a segment.
+*The solution.* Let $\rho = \Omega\sin\beta$ and $z = y_1 + iy_2$. The two equations are $z'' + 2i\rho z' + \nu^2z = 0$. Put $z = e^{-i\rho t}w$. Then $z' = e^{-i\rho t}(w' - i\rho w)$ and $z'' = e^{-i\rho t}(w'' - 2i\rho w' - \rho^2w)$. The terms with $w'$ cancel, and
+$$ w'' + \mu^2w = 0 , \qquad \mu = \sqrt{\nu^2 + \rho^2} , \qquad z = e^{-i\rho t}\bigl( c_1e^{i\mu t} + c_2e^{-i\mu t} \bigr) . $$
+The factor $e^{-i\rho t}$ turns the plane at the rate $-\rho = -\Omega\sin\beta$. In the plane that turns with it, the bob makes the motion $w$, an ellipse about the origin with the frequency $\mu$. When $w'(0)$ is a real multiple of $w(0)$, the ellipse is a segment, and the bob swings in a plane that turns at the rate $-\Omega\sin\beta$. For a start at rest $w'(0) = i\rho w(0)$, and the ellipse has the half axes $\lvert w(0)\rvert$ and $\lvert w(0)\rvert\,\rho/\mu$. For the Earth $\rho/\mu$ is so small that the ellipse looks like a segment.
 :::
 
 ::: solution exr:lagm-time-energy

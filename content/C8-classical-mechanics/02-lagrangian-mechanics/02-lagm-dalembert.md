@@ -20,7 +20,7 @@ $$ \mathbf{R}(t) = m\mathbf{x}''(t) - \mathbf{F}(\mathbf{x}(t), \mathbf{x}'(t), 
 The constraint is an ideal constraint along the curve when $\mathbf{R}(t)$ does no work on virtual displacements: $\mathbf{R}(t) \cdot \mathbf{w} = 0$ for all $t$ and all $\mathbf{w} \in T_{\mathbf{x}(t)}Q$. Then the curve is a motion of the system with the ideal constraint.
 :::
 
-The force $\mathbf{R}$ is what must be added to $\mathbf{F}$ so that Newton's equations $m\mathbf{x}'' = \mathbf{F} + \mathbf{R}$ hold. A rod with free joints and a smooth rail are ideal. A rail with friction is not, since friction points against the velocity, which is tangent to $Q$. A constraint can also be made by strong springs that hold the system near $Q$. In the limit of infinitely strong springs the motion obeys an ideal constraint [@arnold1989, §17].
+The force $\mathbf{R}$ is what must be added to $\mathbf{F}$ so that Newton's equations $m\mathbf{x}'' = \mathbf{F} + \mathbf{R}$ hold. A rod with free joints and a smooth rail are ideal. A rail with friction is not, since friction points against the velocity, which is tangent to $Q$. A constraint can also be made by strong springs that hold the system near $Q$. In the limit of infinitely strong springs, a motion that starts on $Q$ with a velocity tangent to $Q$ obeys an ideal constraint [@arnold1989, §17].
 
 ## The principle
 
@@ -76,7 +76,7 @@ The constraint force $\mathbf{R}$ at five points of a motion of the spherical pe
 :::
 
 ::: pitfall pit:lagm-moving-constraint (A moving constraint can do work)
-Let the constraint change with the time, as for a bead on a hoop that a motor turns. At each time $t$ the positions form a manifold $Q_t$, and virtual displacements are the tangent vectors of $Q_t$ at that fixed time. The velocity of the bead also has a part along the motion of the hoop. So the velocity is not a virtual displacement, and the constraint force does work on the bead.
+Let the constraint change with the time, as for a bead on a hoop that a motor turns. At each time $t$ the positions form a manifold $Q_t$, and virtual displacements are the tangent vectors of $Q_t$ at that fixed time. The velocity of the bead also has a part along the motion of the hoop. So the velocity need not be a virtual displacement, and the constraint force can do work on the bead.
 :::
 
 ::: check chk:lagm-dalembert

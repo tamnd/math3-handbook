@@ -40,7 +40,7 @@ def opening(c):
     s = Scene(c)
     s.surface(grid(torus, 0, 2 * math.pi, 0, 2 * math.pi, 72, 36), color="ink", edge="muted", width=0.08, k=(0.8, 0.98))
     s.draw()
-    pts = [torus(q[0], q[1], A, B) for q in RUN[::8]]
+    pts = [torus(q[0], q[1], A, B) for q in RUN[::2]]
     seen = [visible(p, c.camera.eye) for p in pts]
     i = 0
     while i < len(pts) - 1:

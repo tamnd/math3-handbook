@@ -26,7 +26,7 @@ $$ L(p, v) = T - U = \tfrac12 \langle v, v \rangle_g - U(p) , \qquad L(q, v) = \
 is a **natural mechanical system** with the kinetic energy $T = \frac12\lvert v\rvert_g^2$ and the potential energy $U$.
 :::
 
-A system of points with a holonomic constraint that does not move is of this kind. For $\mathbf{v}, \mathbf{w} \in T_{\mathbf{x}}Q$ take $\langle\mathbf{v}, \mathbf{w}\rangle_g = \mathbf{v} \cdot m\mathbf{w}$. This is positive definite since all masses are positive, and $g_{ij} = \partial\mathbf{X}/\partial q^i \cdot m \, \partial\mathbf{X}/\partial q^j$. So the kinetic energy is a metric on the configuration space, and the masses are part of the geometry. For the spherical pendulum, @eq:lagm-spherical-l gives $m\ell^2$ times the metric of the unit sphere. Lagrange's equations of a natural system are
+A system of points with a holonomic constraint that does not move, and forces with a potential $U(\mathbf{x})$, is of this kind. For $\mathbf{v}, \mathbf{w} \in T_{\mathbf{x}}Q$ take $\langle\mathbf{v}, \mathbf{w}\rangle_g = \mathbf{v} \cdot m\mathbf{w}$. This is positive definite since all masses are positive, and $g_{ij} = \partial\mathbf{X}/\partial q^i \cdot m \, \partial\mathbf{X}/\partial q^j$. So the kinetic energy is a metric on the configuration space, and the masses are part of the geometry. For the spherical pendulum, @eq:lagm-spherical-l gives $m\ell^2$ times the metric of the unit sphere. Lagrange's equations of a natural system are
 $$ \sum_j g_{ij}\,(q^j)'' + \sum_{j,k}\Bigl( \frac{\partial g_{ij}}{\partial q^k} - \frac12\frac{\partial g_{jk}}{\partial q^i} \Bigr)(q^j)'(q^k)' = -\frac{\partial U}{\partial q^i} . $$ {#eq:lagm-natural-equations}
 
 ## The chart does not matter
@@ -41,7 +41,7 @@ $$ \mathcal{E}_i = \sum_{j=1}^n \frac{\partial\tilde{q}^j}{\partial q^i} \, \til
 So the curve satisfies Lagrange's equations in one chart exactly when it satisfies them in the other.
 :::
 
-By the chain rule (@thm:tgt-chain-rule), $L(q, v, t) = \tilde{L}(\tau(q), D\tau(q)v, t)$. The proof differentiates this formula, and you do it in @exr:lagm-coordinate-free. The last sentence follows from @eq:lagm-covector, since the matrix $D\tau$ is invertible. The rule @eq:lagm-covector is the rule @eq:tgt-covector-change of a covector. So along each curve the numbers $\mathcal{E}_i$ are the components of a covector on $Q$, the sum of all forces with the force of inertia.
+By the chain rule (@thm:tgt-chain-rule), $L(q, v, t) = \tilde{L}(\tau(q), D\tau(q)v, t)$. The proof differentiates this formula, and you do it in @exr:lagm-coordinate-free. The last sentence follows from @eq:lagm-covector, since the matrix $D\tau$ is invertible. The rule @eq:lagm-covector is the rule @eq:tgt-covector-change of a covector. So along each curve the numbers $\mathcal{E}_i$ are the components of a covector on $Q$, minus the sum of the known forces and the force of inertia.
 
 Newton's equations do not have this property. In polar coordinates $r'' = 0$ is not the equation of a free point. The free Lagrangian $\frac12 m(r'^2 + r^2\theta'^2)$ gives $r'' = r\theta'^2$, with the right extra term.
 
