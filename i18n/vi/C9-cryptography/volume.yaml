@@ -12,7 +12,7 @@ chapters:
   - 03-symmetric-encryption
   - 04-hash-functions
   - 05-rsa
-  - 06-discrete-lôgarithms
+  - 06-discrete-logarithms
   - 07-elliptic-curves
   - 08-digital-signatures
   - 09-zero-knowledge
