@@ -1,7 +1,7 @@
 ---
 title: Phân phối chuẩn nhiều chiều
 source: content/P2-statistics/02-sampling-laws/02-sdist-mvn.md
-source_hash: 14f3c9b8
+source_hash: "f85f3c37"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Một vectơ chuẩn tắc trong $\mathbb{R}^k$ là một vectơ $\mathbf{Z} = (
 Một vectơ ngẫu nhiên $\mathbf{X}$ trong $\mathbb{R}^p$ có **phân phối chuẩn nhiều chiều** nếu $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ với một vectơ $\boldsymbol{\mu}$ trong $\mathbb{R}^p$, một ma trận $A$ cỡ $p \times k$ và một vectơ chuẩn tắc $\mathbf{Z}$ trong $\mathbb{R}^k$. Với $\Sigma = AA^{\mathsf T}$, ta viết $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$.
 :::
 
+::: lean def:sdist-mvn
+:::
+
 Theo @eq:sdist-cov-rule, $\boldsymbol{\mu}$ là kỳ vọng của $\mathbf{X}$ và $\Sigma = A I_k A^{\mathsf T}$ là ma trận hiệp phương sai của nó. Nhiều ma trận $A$ cho cùng một $\Sigma$; hàm sinh mômen cho thấy phân phối chỉ phụ thuộc vào $\boldsymbol{\mu}$ và $\Sigma$. Với một vectơ ngẫu nhiên, hàm này là $M_{\mathbf{X}}(\mathbf{t}) = \mathbb{E}[e^{\mathbf{t}^{\mathsf T}\mathbf{X}}]$ với $\mathbf{t}$ trong $\mathbb{R}^p$. Đặt $\mathbf{s} = A^{\mathsf T}\mathbf{t}$, để $\mathbf{t}^{\mathsf T} A \mathbf{Z} = \mathbf{s}^{\mathsf T}\mathbf{Z} = \sum_j s_j Z_j$. Các $Z_j$ độc lập, và $\mathbb{E}[e^{sZ_j}] = e^{s^2/2}$ (@prop:mgf-normal), nên
 $$ M_{\mathbf{X}}(\mathbf{t}) = e^{\mathbf{t}^{\mathsf T}\boldsymbol{\mu}} \prod_{j=1}^k e^{s_j^2 / 2} = \exp\Big(\mathbf{t}^{\mathsf T}\boldsymbol{\mu} + \frac12 \mathbf{t}^{\mathsf T}\Sigma\mathbf{t}\Big) , $$ {#eq:sdist-mvn-mgf}
 vì $\sum_j s_j^2 = \mathbf{s}^{\mathsf T}\mathbf{s} = \mathbf{t}^{\mathsf T}AA^{\mathsf T}\mathbf{t}$. Hàm sinh mômen chỉ phụ thuộc vào $\boldsymbol{\mu}$ và $\Sigma$. Định lý duy nhất (@thm:mgf-uniqueness) đúng cho các vectơ ngẫu nhiên: hai vectơ có hàm sinh mômen hữu hạn và bằng nhau gần $\mathbf{0}$ thì có cùng phân phối. Ta dùng định lý này mà không chứng minh; chứng minh đi qua các hàm đặc trưng trong $\mathbb{R}^p$ [@billingsley1995]. Vậy phân phối $\mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ được định nghĩa tốt.
@@ -42,6 +45,9 @@ Nói riêng, mỗi thành phần $X_i$ có phân phối $\mathcal{N}(\mu_i, \Sig
 
 ::: proof
 Viết $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ với $AA^{\mathsf T} = \Sigma$. Khi đó $B\mathbf{X} + \mathbf{c} = (B\boldsymbol{\mu} + \mathbf{c}) + (BA)\mathbf{Z}$, có dạng của @def:sdist-mvn với ma trận $BA$. Ma trận hiệp phương sai của nó là $BA(BA)^{\mathsf T} = BAA^{\mathsf T}B^{\mathsf T} = B\Sigma B^{\mathsf T}$. Với các trường hợp riêng, lấy $B$ là hàng $\mathbf{e}_i^{\mathsf T}$ hoặc hàng $\mathbf{a}^{\mathsf T}$, với $\mathbf{c} = \mathbf{0}$.
+:::
+
+::: lean thm:sdist-mvn-affine
 :::
 
 Định lý nói rằng họ phân phối này đóng với các ánh xạ afin, và các tham số biến đổi theo các quy tắc của @eq:sdist-cov-rule. Với $p = 1$, đó là quy tắc nói rằng $a X + b$ có phân phối chuẩn (@thm:normal-affine).

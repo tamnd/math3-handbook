@@ -1,7 +1,7 @@
 ---
 title: "Nhiễu và tính thưa gần đúng"
 source: content/C6-signal-processing/10-compressed-sensing/05-cpsr-stable.md
-source_hash: "ec9c3e1f"
+source_hash: "d36c13f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Các hằng số $C_0$ (nét liền) và $C_1$ (nét đứt) của @thm:cpsr-sta
 Số hạng đầu có ý nghĩa gì? Cho độ lớn các thành phần của $x$, theo thứ tự giảm dần, là $1, \frac14, \frac19, \dots$. Khi đó $\sigma_k(x)_1 \le \sum_{j > k} \frac{1}{j^2} \le \frac1k$, và định lý chặn sai số với $\varepsilon = 0$ bởi $C_0 k^{-3/2}$. Xấp xỉ tốt nhất với $k$ số hạng, mà muốn có nó ta phải biết $x$, cũng có sai số cỡ $k^{-3/2}$. Vậy theo đuổi cơ sở làm tốt gần bằng một người nhìn thấy tín hiệu.
 
 ::: example ex:cpsr-noise (Vectơ xuyên suốt khi có nhiễu)
-Ta lấy vectơ xuyên suốt $x$ và ma trận của @ex:cpsr-vector, rồi cộng vào mỗi số trong $64$ số liệu một sai số có phân phối chuẩn với độ lệch chuẩn $0.05$. Vectơ sai số có chuẩn $\varepsilon = 0.368$. Nghiệm $z$ của @eq:cpsr-noisy có $33$ thành phần khác không và sai số $\lVert z - x \rVert = 0.771$, tức là $2.1 \, \varepsilon$. Một phép tìm ngẫu nhiên như trong Mục 10.3 cho $\delta_{16} \ge \delta_8 \ge 1.1$ với ma trận này. Vậy giả thiết của định lý không đúng, và ở đây định lý không cho con số nào.
+Ta lấy vectơ xuyên suốt $x$ và ma trận của @ex:cpsr-vector, rồi cộng vào mỗi số trong $64$ số liệu một sai số có phân phối chuẩn với độ lệch chuẩn $0.05$. Vectơ sai số có chuẩn $\varepsilon = 0.368$. Nghiệm $z$ của @eq:cpsr-noisy có $33$ thành phần khác không và sai số $\lVert z - x \rVert = 0.771$, tức là $2.1 \, \varepsilon$. Một phép tìm ngẫu nhiên như trong @sec:cpsr-isometry cho $\delta_{16} \ge \delta_8 \ge 1.1$ với ma trận này. Vậy giả thiết của định lý không đúng, và ở đây định lý không cho con số nào.
 
 Các thành phần của $z$ tại $8$ vị trí đúng có độ lớn ít nhất $1.00$, còn thành phần lớn nhất tại một vị trí sai có độ lớn $0.12$. Vậy đồ thị của $z$ cho thấy giá. Nếu bây giờ ta giải một bài toán bình phương tối thiểu chỉ với $8$ cột này, sai số giảm xuống $0.171$. Nghiệm thứ nhất quá nhỏ ở các thành phần lớn, vì chuẩn 1 phạt các thành phần này. Bước thứ hai sửa điều này.
 :::

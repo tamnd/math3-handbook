@@ -36,7 +36,7 @@ Let the curve be $\gamma(a) = (a, a^2)$ with the normal $\nu = \frac{(-2a, 1)}{\
 $$ \gamma + \frac1\kappa \nu = (a, a^2) + \frac{1 + 4a^2}{2} (-2a, 1) = \big( {-4a^3} , \; 3a^2 + \tfrac12 \big) . $$
 The focal curve is $16(x_2 - \frac12)^3 = 27x_1^2$, with a cusp at $(0, \frac12)$. The shortest focal distance is $\frac12$, at the vertex, where the curvature $2$ is largest.
 
-The distance from the point $(0, h)$ on the axis is the minimum of $a^2 + (a^2 - h)^2$ over $a$, a quadratic function of $a^2 \ge 0$. For $h > 0$ it gives
+The square of the distance from the point $(0, h)$ on the axis is the minimum of $a^2 + (a^2 - h)^2$ over $a$, a quadratic function of $a^2 \ge 0$. For $h > 0$ it gives
 $$ d(0, h) = \begin{cases} h , & 0 < h \le \frac12 , \\ \sqrt{h - \frac14} , & h \ge \frac12 . \end{cases} $$
 For $h > \frac12$ there are two nearest points, with $a = \pm\sqrt{h - 1/2}$. So the smooth solution ends at the cusp, and a line of corners starts from it (@prop:phj-distance), as in @fig:phj-parabola.
 :::

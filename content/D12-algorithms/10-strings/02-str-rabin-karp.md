@@ -11,6 +11,9 @@ Let $q$ be a prime larger than every letter, and let $b \in \{0, \dots, q - 1\}$
 $$ h_b(x) = \Bigl(\sum_{j=0}^{m-1} x_j \, b^{m-1-j}\Bigr) \bmod q . $$
 :::
 
+::: lean def:str-fingerprint
+:::
+
 Equal words have equal fingerprints. Different words can share a fingerprint, and then we speak of a false match. Horner's rule computes $h_b(x)$ with $m$ multiplications and additions modulo $q$, by $h \leftarrow (hb + x_j) \bmod q$ for $j = 0, \dots, m - 1$. On the word RAM with $q < 2^{31}$ each step is $O(1)$, since a product of two residues fits in 64 bits.
 
 The windows $t[s:s+m]$ of the text overlap, and the fingerprint of one window gives the next one at once. Moving from $s$ to $s + 1$ drops the letter $t_s$, of weight $b^{m-1}$, shifts the rest by one place and adds $t_{s+m}$:
@@ -77,6 +80,9 @@ Let $q$ be a prime larger than every letter, and let $b$ be uniform on $\{0, \do
 Part 1. Let $D(z) = \sum_{j=0}^{m-1} (x_j - y_j) z^{m-1-j}$, a polynomial with coefficients modulo $q$. Then $h_b(x) - h_b(y) \equiv D(b) \pmod q$. The words differ at some $j$, and $0 < |x_j - y_j| < q$ because the letters are smaller than $q$. So $D$ is not the zero polynomial modulo $q$, and its degree is at most $m - 1$. Over the field of residues modulo $q$, a nonzero polynomial of degree $d$ has at most $d$ roots: each root $r$ splits off a factor $z - r$, and the degree drops by one. So at most $m - 1$ of the $q$ bases give $h_b(x) = h_b(y)$.
 
 Part 2. For each shift $s$ with $t[s:s+m] \ne p$, let $X_s$ be 1 if the fingerprints agree and 0 otherwise. By part 1, $E[X_s] \le (m - 1)/q$. The number of false matches is $\sum_s X_s$, and linearity of expectation (@thm:linearity-expectation) gives the first bound. Each occurrence and each false match costs at most $m$ comparisons, and the other shifts cost none.
+:::
+
+::: lean thm:str-rabin-karp
 :::
 
 Take $q = 2^{31} - 1$, a prime, as in Go. For a text of $10^6$ letters and a pattern of 100 letters the expected number of false matches is below $10^6 \cdot 100 / 2^{31} < 0.05$. So the expected time is $O(n + m)$ plus $m$ for each occurrence. The worst case is still $O(nm)$. A false match costs $m$ comparisons, and the bound holds only on average over the base, for any fixed text and pattern.

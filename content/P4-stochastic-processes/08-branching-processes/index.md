@@ -10,8 +10,6 @@ One number decides most of it, the mean number $m$ of children. For $m < 1$ a li
 The chapter in one diagram. The top row has the three cases of the mean $m$, each with a formula for the survival or for the size. The bottom row has the three parts of the chapter that treat all cases together.
 :::
 
-The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy.
-
 ## Goals
 
 After this chapter you can:

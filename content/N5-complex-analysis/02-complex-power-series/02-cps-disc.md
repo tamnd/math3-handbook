@@ -26,6 +26,9 @@ and $\sum (r/s)^n$ is a convergent geometric series. The M-test (@prop:cps-m-tes
 Let $|z| > R$. Then $1/|z| < \rho$, so $|a_n|^{1/n} > 1/|z|$ for infinitely many $n$. For these $n$ we have $|a_n z^n| > 1$. So the terms do not tend to $0$, and the series diverges.
 :::
 
+::: lean thm:cps-cauchy-hadamard
+:::
+
 ::: definition def:cps-disc-of-convergence (Disc of convergence)
 The number $R \in [0, \infty]$ of @thm:cps-cauchy-hadamard is the [[radius-of-convergence]] of the power series @eq:cps-power-series. The open disc $D(c, R) = \{ z : |z - c| < R \}$ is its **disc of convergence**. It is the whole plane if $R = \infty$, and it is empty if $R = 0$. The circle $|z - c| = R$ is the circle of convergence.
 :::

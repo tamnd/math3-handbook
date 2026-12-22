@@ -80,7 +80,7 @@ and no pixel is wrong by more than $1$.
 From left to right: a picture of $96 \times 96$ pixels, and the same picture after @alg:imgp-jpeg with the scales $0.4$, $2$ and $8$.
 :::
 
-Of the $9216$ coefficients $1370$, $745$ and $336$ are not $0$. The root of the mean square error is $3.05$, $7.05$ and $13.04$ gray values. At the scale $8$ ripples fill each block with an edge. The wavelets of Section 7.9 avoid the blocks.
+Of the $9216$ coefficients $1370$, $745$ and $336$ are not $0$. The root of the mean square error is $3.05$, $7.05$ and $13.04$ gray values. At the scale $8$ ripples fill each block with an edge. The wavelets of @sec:wvlt-image avoid the blocks.
 
 ::: check chk:imgp-jpeg
 1. All pixels of a block have the value $140$. What is $Y$, and what does the file hold for the scale $1$?

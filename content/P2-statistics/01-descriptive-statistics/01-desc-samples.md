@@ -12,6 +12,9 @@ We take each number $x_i$ to be the value of a random variable $X_i$. The variab
 Let $F$ be a distribution function and $n \ge 1$. An **i.i.d. sample** of size $n$ from $F$ is a list $X_1, \ldots, X_n$ of independent random variables on one probability space, each with the distribution function $F$. The letters stand for "independent and identically distributed". The data $x_1, \ldots, x_n$ are the values $X_1(\omega), \ldots, X_n(\omega)$ for one outcome $\omega$.
 :::
 
+::: lean def:desc-iid-sample
+:::
+
 The book keeps a rule for the letters. Capital letters, as $X_i$ and $\overline{X}_n$, are random variables. Lower case letters, as $x_i$ and $\bar{x}$, are numbers: the data, or a summary computed from the data. A statistic is a function of the sample, as $T = t(X_1, \ldots, X_n)$, and its value on the data is the number $t(x_1, \ldots, x_n)$. The mean
 $$ \overline{X}_n = \frac1n (X_1 + \cdots + X_n) $$
 is the [[sample-mean|sample mean]] of P1, and $\bar{x}$ is its value on the data.

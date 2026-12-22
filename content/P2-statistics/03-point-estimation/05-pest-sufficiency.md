@@ -18,6 +18,9 @@ $$ P_\theta(X = x \mid T = s) \quad \text{does not depend on } \theta , $$
 for all $x$ and all $s$ with $P_\theta(T = s) > 0$. In general it means that for each event $B$ there is one function $q_B$ with $P_\theta(X \in B \mid T) = q_B(T)$ for every $\theta$ (@def:conditional-expectation).
 :::
 
+::: lean def:pest-sufficient
+:::
+
 Here is one way to see what the definition gives. Suppose Minh keeps only the value $T = s$ and throws the data away. Because the conditional law of $X$ given $T = s$ does not depend on $\theta$, he can draw a new data set $X'$ from it with a computer, without knowing $\theta$. Then $X'$ has the same joint law as $X$, for every $\theta$:
 $$ P_\theta(X' = x) = \sum_s P_\theta(T = s) \, P(X = x \mid T = s) = P_\theta(X = x) . $$
 Any estimator computed from $X$ has the same law when it is computed from $X'$. So nothing of value for inference about $\theta$ was lost. @sec:pest-rao-blackwell turns this into a method to improve estimators.
@@ -48,6 +51,9 @@ which does not depend on $\theta$. So $T$ is sufficient.
 Conversely, suppose that $T$ is sufficient, and let $q(x) = P_\theta(X = x \mid T = t(x))$, the same for all $\theta$ for which $P_\theta(T = t(x)) > 0$. Put $g(s; \theta) = P_\theta(T = s)$ and $h(x) = q(x)$, with $h(x) = 0$ when $P_\theta(T = t(x)) = 0$ for all $\theta$. If $P_\theta(T = t(x)) > 0$, then
 $$ f(x; \theta) = P_\theta(X = x, \ T = t(x)) = P_\theta(T = t(x)) \, q(x) = g(t(x); \theta) \, h(x) . $$
 If $P_\theta(T = t(x)) = 0$, then $f(x; \theta) = 0$ and $g(t(x); \theta) = 0$, so both sides are 0.
+:::
+
+::: lean thm:pest-factorization
 :::
 
 For densities the proof needs conditional laws given events of probability 0, and we do not give it. The factorization lets us read sufficient statistics from the formula for the joint density.

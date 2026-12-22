@@ -1,7 +1,7 @@
 ---
 title: Vượt qua các ngưỡng đầu tiên
 source: content/D4-probabilistic-method/04-random-graphs/07-gnp-beyond.md
-source_hash: "36b6a8af"
+source_hash: "c6c2ba2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $0 < p < 1$. Liệt kê các cặp của $\mathbb{N} = \{0, 1, 2, \dots\}$ t
 
 ::: definition def:gnp-rado (Tính chất mở rộng và đồ thị Rado)
 Một đồ thị đếm được $R$ có *tính chất mở rộng* khi điều sau đúng. Với mọi hai tập đỉnh hữu hạn rời nhau $U$ và $W$, tồn tại một đỉnh $z \notin U \cup W$ kề với mọi đỉnh của $U$ và không kề với đỉnh nào của $W$. Một **đồ thị Rado** là một đồ thị đếm được có tính chất mở rộng.
+:::
+
+::: lean def:gnp-rado
 :::
 
 Định nghĩa này không rỗng: @ex:gnp-bit cho một đồ thị Rado, và @prop:gnp-rado chỉ ra rằng một đồ thị ngẫu nhiên đếm được là đồ thị Rado với xác suất 1.

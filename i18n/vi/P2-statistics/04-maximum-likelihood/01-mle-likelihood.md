@@ -1,7 +1,7 @@
 ---
 title: Hàm hợp lý
 source: content/P2-statistics/04-maximum-likelihood/01-mle-likelihood.md
-source_hash: "a7316be4"
+source_hash: "e2718afa"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ L(\theta) = L(\theta; x) = f(x; \theta) , \qquad \theta \in \Theta . $$
 Với một mẫu $x = (x_1, \dots, x_n)$ gồm các [[iid-sample|quan sát độc lập]] với hàm khối xác suất hoặc hàm mật độ chung $f(\cdot\,; \theta)$, hàm hợp lý là tích
 $$ L_n(\theta) = \prod_{i=1}^n f(x_i; \theta) . $$
 Tại những nơi $L_n(\theta) > 0$, **hàm log hợp lý** là $\ell_n(\theta) = \ln L_n(\theta) = \sum_{i=1}^n \ln f(x_i; \theta)$, và ta đặt $\ell_n(\theta) = -\infty$ tại những nơi $L_n(\theta) = 0$.
+:::
+
+::: lean def:mle-likelihood
 :::
 
 Tích đến từ tính độc lập: hàm khối xác suất hay hàm mật độ đồng thời của một mẫu i.i.d. là tích của các hàm biên (@def:desc-iid-sample). Lôgarit biến tích thành tổng, dễ lấy đạo hàm hơn và dễ nghiên cứu bằng các luật số lớn hơn. Lôgarit là hàm tăng, nên $L_n$ và $\ell_n$ đạt cực đại tại cùng những điểm.

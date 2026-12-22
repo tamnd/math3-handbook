@@ -49,6 +49,9 @@ $$ f(z) = \frac{1}{2\pi} \int_0^{2\pi} \frac{e^{it} + z}{e^{it} - z} \, u(e^{it}
 Both sides are holomorphic on $\mathbb{D}$. By @thm:harm-poisson-formula and @eq:harm-herglotz they have the same real part $u$. Their difference has real part $0$, so it is an imaginary constant by @prop:hol-modulus-constant. At $z = 0$ the integral is the mean of $u$, which is $\operatorname{Re} f(0)$. So the difference is $0$ at $z = 0$.
 :::
 
+::: lean prop:harm-schwarz-formula
+:::
+
 For example, let $u(e^{it}) = \cos t$. Expand $\frac{e^{it} + z}{e^{it} - z} = 1 + 2 \sum_{n \ge 1} z^n e^{-int}$ and integrate term by term against $\cos t$. Only the term with $n = 1$ remains, and the integral is $z$. So the holomorphic functions with real part $\cos t$ on the circle are $z + ic$ with $c$ real.
 
 ## Computing the Poisson integral
