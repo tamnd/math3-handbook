@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G8-riemannian-geometry/03-geodesics-exponential-map/solutions.md
-source_hash: "1d570a73"
+source_hash: "3fd479e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -146,7 +146,7 @@ $$ 2 \langle \nabla_X X, Y \rangle = \langle [X, X], Y \rangle - \langle [X, Y],
 2. Ta có $D_t \gamma' = \sum_i \omega_i' E_i + \sum_{i,j} \omega_i \omega_j \nabla_{E_i} E_j$. Tại một thời điểm cố định, tổng thứ hai là $\nabla_X X$ với trường bất biến trái $X = \sum \omega_i E_i$ có các hệ số này. Ta có $[E_1, X] = \omega_2 E_3 - \omega_3 E_2$. Vậy tích của $D_t \gamma'$ với $E_1$ là
 $$ I_1 \omega_1' + \langle [E_1, X], X \rangle = I_1 \omega_1' + (I_3 - I_2) \, \omega_2 \omega_3 . $$
 Biểu thức này bằng $0$ khi và chỉ khi phương trình thứ nhất đúng. Hai phương trình còn lại cũng như vậy, với các chỉ số được hoán vị vòng quanh.
-3. Ta có $\sum I_i \omega_i \omega_i' = \omega_1 \omega_2 \omega_3 \big( (I_2 - I_3) + (I_3 - I_1) + (I_1 - I_2) \big) = 0$. Đây chính là việc tốc độ không đổi. Ta cũng có $\sum I_i^2 \omega_i \omega_i' = \omega_1 \omega_2 \omega_3 \big( I_1 (I_2 - I_3) + I_2 (I_3 - I_1) + I_3 (I_1 - I_2) \big) = 0$. Đường cong $\exp(tX)$ có các $\omega_i$ không đổi. Nó là một đường trắc địa khi và chỉ khi $\omega_2 \omega_3 = \omega_3 \omega_1 = \omega_1 \omega_2 = 0$, tức là khi $X$ là một bội của một trong các $E_i$. Khi các $I_i$ bằng nhau, mêtric là song bất biến, và mọi $\exp(tX)$ là đường trắc địa, như trong @prop:rgeo-lie-group.
+3. Ta có $\sum I_i \omega_i \omega_i' = \omega_1 \omega_2 \omega_3 \big( (I_2 - I_3) + (I_3 - I_1) + (I_1 - I_2) \big) = 0$. Vậy tốc độ không đổi. Ta cũng có $\sum I_i^2 \omega_i \omega_i' = \omega_1 \omega_2 \omega_3 \big( I_1 (I_2 - I_3) + I_2 (I_3 - I_1) + I_3 (I_1 - I_2) \big) = 0$. Đường cong $\exp(tX)$ có các $\omega_i$ không đổi. Nó là một đường trắc địa khi và chỉ khi $\omega_2 \omega_3 = \omega_3 \omega_1 = \omega_1 \omega_2 = 0$, tức là khi $X$ là một bội của một trong các $E_i$. Khi các $I_i$ bằng nhau, mêtric là song bất biến, và mọi $\exp(tX)$ là đường trắc địa, như trong @prop:rgeo-lie-group.
 :::
 
 ::: solution exr:rgeo-distance
