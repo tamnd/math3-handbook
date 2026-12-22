@@ -1,7 +1,7 @@
 ---
 title: "Phân tích thời gian-tần số và nguyên lý bất định"
 source: content/C6-signal-processing/06-time-frequency/index.md
-source_hash: "30310d10"
+source_hash: "4eb470e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,6 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ N8 bạn cần biến đổi Fourier thời gian ngắn (@def:uncp-stft), các độ phân tán $\Delta(f)$ và $\Delta(\hat f)$ (@def:uncp-spread), và bất đẳng thức Heisenberg (@thm:uncp-heisenberg). Bạn cũng cần định lý Plancherel (@thm:plch-plancherel) và biến đổi Hilbert (@def:plch-hilbert). Từ N7 bạn cần các hệ trực chuẩn đầy đủ (@thm:hilb-parseval), định lý Riesz-Fréchet (@thm:hilb-riesz-frechet) và toán tử liên hợp (@def:sptr-hilbert-adjoint). Từ N6 bạn cần định lý Fubini (@thm:fub-fubini). Tín hiệu và bản ghi được hiểu như trong Chương 1 (@def:ltis-signal). Chương 3 cho biến đổi rời rạc, cách tính nhanh biến đổi này và cửa sổ Hann.
+Từ N8 bạn cần biến đổi Fourier thời gian ngắn (@def:uncp-stft), các độ phân tán $\Delta(f)$ và $\Delta(\hat f)$ (@def:uncp-spread), và bất đẳng thức Heisenberg (@thm:uncp-heisenberg). Bạn cũng cần định lý Plancherel (@thm:plch-plancherel) và biến đổi Hilbert (@def:plch-hilbert). Từ N7 bạn cần các hệ trực chuẩn đầy đủ (@thm:hilb-parseval), định lý Riesz-Fréchet (@thm:hilb-riesz-frechet) và toán tử liên hợp (@def:sptr-hilbert-adjoint). Từ N6 bạn cần định lý Fubini (@thm:fub-fubini). Tín hiệu và bản ghi được hiểu như trong Chương 1 (@def:ltis-signal). Chương 3 cho biến đổi rời rạc, cách tính nhanh biến đổi này và cửa sổ Hann (@def:fftp-window).
 
 Như trong N8, $\hat f(\xi) = \int f(t) e^{-2\pi i t \xi} \, dt$, $\langle f, g \rangle = \int \overline{f} g$, và $\lVert \cdot \rVert$ là chuẩn của $L^2$ hoặc $\ell^2$. Với $f \in L^2(\mathbb{R})$, $\hat f$ là biến đổi Fourier-Plancherel của nó. Biến $t$ là một thời điểm tính bằng giây và $\xi$ là một tần số tính bằng héc.

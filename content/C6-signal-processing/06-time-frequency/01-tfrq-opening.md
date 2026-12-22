@@ -11,7 +11,7 @@ For a record $x[0], \dots, x[N-1]$ of real numbers the same holds. The reversed 
 The transform loses nothing: it has an inverse. But it stores the times of the notes in the phases of all its values together, where we cannot read them. To see the times we cut.
 
 ::: example ex:tfrq-pieces (Cutting the whistle)
-Sample the rising whistle $\cos\big(2\pi (500 t + 500 t^2)\big)$ of @fig:tfrq-whistles $8000$ times a second. Take pieces of $256$ samples, or $32$ ms. The transform of a piece has a value for each multiple of $\frac{8000}{256} = 31.25$ Hz. With the Hann window of Chapter 3 on each piece, the largest modulus is at these frequencies:
+Sample the rising whistle $\cos\big(2\pi (500 t + 500 t^2)\big)$ of @fig:tfrq-whistles $8000$ times a second. Take pieces of $256$ samples, or $32$ ms. The transform of a piece has a value for each multiple of $\frac{8000}{256} = 31.25$ Hz. With the Hann window (@def:fftp-window) on each piece, the largest modulus is at these frequencies:
 
 | Middle of the piece | Rising whistle | Falling whistle |
 | --- | --- | --- |

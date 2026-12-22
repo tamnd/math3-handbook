@@ -1,7 +1,7 @@
 ---
 title: "Hai tiếng huýt sáo"
 source: content/C6-signal-processing/06-time-frequency/01-tfrq-opening.md
-source_hash: "6f5081bb"
+source_hash: "93fd55b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ trong đó bước cuối đúng vì $f$ là thực. Vậy $|\hat r| = |\hat f|$
 Biến đổi không làm mất gì: nó có nghịch đảo. Nhưng nó cất thời điểm của các nốt trong pha của tất cả các giá trị gộp lại, và ta không đọc được chúng ở đó. Để thấy các thời điểm, ta cắt.
 
 ::: example ex:tfrq-pieces (Cắt tiếng huýt sáo)
-Lấy mẫu tiếng huýt sáo đi lên $\cos\big(2\pi (500 t + 500 t^2)\big)$ của @fig:tfrq-whistles $8000$ lần mỗi giây. Lấy các đoạn gồm $256$ mẫu, tức $32$ ms. Biến đổi của một đoạn có một giá trị cho mỗi bội của $\frac{8000}{256} = 31.25$ Hz. Khi nhân mỗi đoạn với cửa sổ Hann của Chương 3, môđun lớn nhất nằm ở các tần số sau:
+Lấy mẫu tiếng huýt sáo đi lên $\cos\big(2\pi (500 t + 500 t^2)\big)$ của @fig:tfrq-whistles $8000$ lần mỗi giây. Lấy các đoạn gồm $256$ mẫu, tức $32$ ms. Biến đổi của một đoạn có một giá trị cho mỗi bội của $\frac{8000}{256} = 31.25$ Hz. Khi nhân mỗi đoạn với cửa sổ Hann (@def:fftp-window), môđun lớn nhất nằm ở các tần số sau:
 
 | Điểm giữa của đoạn | Tiếng huýt sáo đi lên | Tiếng huýt sáo đi xuống |
 | --- | --- | --- |
