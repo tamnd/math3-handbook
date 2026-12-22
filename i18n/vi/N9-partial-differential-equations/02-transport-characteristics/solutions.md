@@ -108,7 +108,7 @@ Cho $e \ne 0$ là một vectơ vuông góc với $a$, và viết các điểm d�
 :::
 
 ::: solution exr:pfo-cube-root
-1. $\Phi_T' = 1 + Tg'$ bằng $0$ tại $\xi_0$. Vì $g'$ đạt cực tiểu tại đó, $g''(\xi_0) = 0$ và do đó $\Phi_T''(\xi_0) = 0$. Đạo hàm cấp ba là $Tg'''(\xi_0)$. Với $\xi \ne \xi_0$ ta có $\Phi_T' > 0$, nên $\Phi_T$ tăng ngặt. Vì $g$ bị chặn, $\Phi_T$ không bị chặn theo cả hai chiều, và nó là một song ánh.
+1. Đạo hàm $\Phi_T' = 1 + Tg'$ bằng $0$ tại $\xi_0$. Vì $g'$ đạt cực tiểu tại đó, $g''(\xi_0) = 0$ và do đó $\Phi_T''(\xi_0) = 0$. Đạo hàm cấp ba là $Tg'''(\xi_0)$. Với $\xi \ne \xi_0$ ta có $\Phi_T' > 0$, nên $\Phi_T$ tăng ngặt. Vì $g$ bị chặn, $\Phi_T$ không bị chặn theo cả hai chiều, và nó là một song ánh.
 2. Đặt $x = \Phi_T(\xi)$ và $\eta = \xi - \xi_0$. Khi đó $\Phi_T(\xi_0) = x^*$, và công thức Taylor cho $x - x^* = \frac16 Tg'''(\xi_0) \eta^3 (1 + o(1))$. Ánh xạ ngược của $\Phi_T$ liên tục, nên $\eta \to 0$ khi $x \to x^*$, và $\eta = \big( \frac{6(x - x^*)}{Tg'''(\xi_0)} \big)^{1/3}(1 + o(1))$. Bây giờ $u - g(\xi_0) = g(\xi) - g(\xi_0) = -\frac1T \eta (1 + o(1))$.
 3. Với cái bướu, $\xi_0 = \frac{1}{\sqrt3}$, $x^* = \sqrt3$ và $g'' = (6\xi^2 - 2)(1 + \xi^2)^{-3}$. Tại $\xi_0$ thừa số thứ nhất bằng $0$, nên $g'''(\xi_0) = 12\xi_0 (1 + \xi_0^2)^{-3} = \frac{12}{\sqrt3} \cdot \frac{27}{64} = \frac{81}{16\sqrt3}$. Khi đó $Tg'''(\xi_0) = \frac{8}{3\sqrt3} \cdot \frac{81}{16\sqrt3} = \frac92$, và
 $$ u(x, T) - \tfrac34 \approx -\tfrac{3\sqrt3}{8} \big( \tfrac43 (x - \sqrt3) \big)^{1/3} . $$
