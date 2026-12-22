@@ -55,7 +55,7 @@ The last two columns give rank $2 = n - d$ at every point, so $X$ is regular eve
 :::
 
 ::: figure fig:rlr-jacobian {fig=a7-rlr-jacobian width=0.62}
-The twisted cubic at $t = -1$, $0$ and $1$. At each point the two arrows are the rows of the Jacobian matrix, the gradients of $y - x^2$ and $z - x^3$, drawn at one length. They are linearly independent, and the curve runs in the one direction perpendicular to both.
+The twisted cubic at $t = -1$, $0$ and $1$. At each point the two arrows are the rows of the Jacobian matrix, the gradients of $y - x^2$ and $z - x^3$, scaled to one length in space. They are linearly independent, and the curve runs in the one direction perpendicular to both.
 :::
 
 ::: algorithm alg:rlr-jacobian (Rank of the Jacobian matrix)
@@ -90,7 +90,7 @@ The surface $x^2 = y^2z$ has an irreducible equation, and $J = (2x, -2yz, -y^2)$
 :::
 
 ::: figure fig:rlr-singular-locus {fig=a7-rlr-singular-locus width=0.55}
-The real surface $x^2 = y^2z$. For $z > 0$ two sheets $x = \pm y\sqrt z$ cross along the $z$-axis, and for $z < 0$ only the axis is left. All points of the axis are singular.
+The real surface $x^2 = y^2z$. For $z > 0$ two sheets $x = \pm y\sqrt z$ cross along the $z$-axis, and for $z < 0$ only the axis is left. All points of the axis are singular. The dotted part of the axis is behind a sheet.
 :::
 
 Over a field that is not algebraically closed, @lem:rlr-rank still works at the points with coordinates in $k$. At the other maximal ideals rank $n - d$ is sufficient, but it can fail to be necessary when the residue field is inseparable over $k$. @exr:rlr-zariski gives a regular local ring where all derivatives vanish.

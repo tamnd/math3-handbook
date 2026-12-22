@@ -43,7 +43,7 @@ In dimension $1$ the second theorem says that a DVR is a unique factorization do
 @fig:rlr-map collects the results of the chapter.
 
 ::: figure fig:rlr-map {fig=a7-rlr-map width=0.95}
-The results of the chapter. A regular local ring is one with $\dim A = \operatorname{edim} A$. The arrows lead to its properties, and to the test by the Jacobian matrix. The two theorems in dashed boxes are stated without proof.
+The results of the chapter. A regular local ring is one with $\dim A = \operatorname{edim} A$. An arrow both ways leads to an equivalent condition, and an arrow one way leads to a consequence. The rank condition is for a point of a variety as in @thm:rlr-jacobian. The two theorems in dashed boxes are stated without proof.
 :::
 
 ::: check chk:rlr-regular-rings

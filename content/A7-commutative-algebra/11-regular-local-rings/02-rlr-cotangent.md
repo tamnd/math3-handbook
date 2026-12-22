@@ -14,7 +14,7 @@ The **Zariski cotangent space** of a local ring $(A, \mathfrak{m}, k)$ is the $k
 An element $f \in \mathfrak{m}$ is a function that vanishes at the point. Its class $\bar f \in \mathfrak{m}/\mathfrak{m}^2$ is its linear term, as @fig:rlr-cotangent shows for the plane. If $g \in A$ has the value $c \in k$ at the point, then $\overline{gf} = c\bar f$. The dual space is the tangent space, which G7 studies.
 
 ::: figure fig:rlr-cotangent {fig=a7-rlr-cotangent width=0.62}
-The monomials of $k[x, y]$ by exponent. The shaded region holds the monomials of $\mathfrak{m}^2$, and $1$ is not in $\mathfrak{m}$. Between them lie $x$ and $y$, whose classes form a basis of the layer $\mathfrak{m}/\mathfrak{m}^2$.
+The monomials of $k[x, y]$ by exponent. The region marked $\mathfrak{m}^2$ holds the monomials of $\mathfrak{m}^2$, and $1$ is not in $\mathfrak{m}$. Between them lie $x$ and $y$, whose classes form a basis of the layer $\mathfrak{m}/\mathfrak{m}^2$.
 :::
 
 ::: definition def:rlr-edim (Embedding dimension)

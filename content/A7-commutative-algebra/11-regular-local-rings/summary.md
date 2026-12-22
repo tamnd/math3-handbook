@@ -16,6 +16,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathfrak{m}/\mathfrak{m}^2$ | the cotangent space of a local ring $(A, \mathfrak{m}, k)$ | @sec:rlr-cotangent |
-| $\operatorname{edim} A$ | the embedding dimension, $\dim_k \mathfrak{m}/\mathfrak{m}^2$ | @sec:rlr-cotangent |
+| $\operatorname{edim} A$ | the embedding dimension $\dim_k \mathfrak{m}/\mathfrak{m}^2$ of a Noetherian local ring $A$ | @sec:rlr-cotangent |
 | $J(a)$ | the Jacobian matrix of $f_1, \dots, f_m$ at the point $a$ | @sec:rlr-jacobian |
