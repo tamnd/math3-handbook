@@ -5,7 +5,7 @@ title: Curvature
 In this chapter $R(X, Y)Z = \nabla_X \nabla_Y Z - \nabla_Y \nabla_X Z - \nabla_{[X, Y]} Z$ for the Levi-Civita connection $\nabla$, and with this sign the unit sphere has curvature $+1$. The question is how much of a metric is left when you may choose the coordinates. At one point you can give the matrix $(g_{ij})$ the form of the unit matrix, and you can make its first derivatives zero. The second derivatives are too many. @fig:rcur-count counts them.
 
 ::: figure fig:rcur-count {fig=g8-rcur-count width=1.0}
-The numbers that describe a metric at one point, for $n = 2$ to $6$. (a) The values $g_{ij}$, their first derivatives and their second derivatives (bars), and the part of each that a change of coordinates can remove (grey). (b) What remains after the best change: nothing in the first two groups, and $\frac{1}{12} n^2(n^2 - 1)$ numbers in the third.
+The numbers that describe a metric at one point. (a) For $n = 2, 3, 4$: the values $g_{ij}$, their first derivatives and their second derivatives (bars), and the part of each that a change of coordinates can remove (grey). (b) What remains after the best change, for $n = 2$ to $6$: nothing in the first two groups, and $\frac{1}{12} n^2(n^2 - 1)$ numbers in the third.
 :::
 
 For $n = 2$ one number remains, and it is the Gauss curvature. For $n = 3$ there are $6$ numbers, and for $n = 4$ there are $20$. They are the components of a tensor.
