@@ -56,7 +56,7 @@ The slope tends to $\pi = 2\pi M$. The function $\frac{\sin 2\pi x}{2\pi x}$ has
 Left: $\frac{\sin \pi x}{\pi x}$ and $\frac{\sin 2\pi x}{2\pi x}$ (dashed), with the highest frequencies $M = \frac12$ and $M = 1$. Right: $\ln F(iy)$ for both, with dotted lines of the slopes $2\pi M$ through $0$. At $y = 2$ the values are $3.752$ and $9.342$, below $2\pi$ and $4\pi$.
 :::
 
-There is a version for distributions, due to Schwartz. Let $R \ge 0$. A tempered distribution $T$ on $\mathbb{R}$ has its support in $[-R, R]$ if and only if $\hat T$ extends to an entire function $F$ with $|F(z)| \le K (1 + |z|)^N e^{2\pi R |\operatorname{Im} z|}$ for some $K$ and $N$. We do not prove it; see [@hormander1983, Theorem 7.3.1].
+There is a version for distributions, due to Schwartz. Let $R \ge 0$. A tempered distribution $T$ on $\mathbb{R}$ has its support (@sec:lcvx-distributions) in $[-R, R]$ if and only if $\hat T$ extends to an entire function $F$ with $|F(z)| \le K (1 + |z|)^N e^{2\pi R |\operatorname{Im} z|}$ for some $K$ and $N$. We do not prove it; see [@hormander1983, Theorem 7.3.1].
 
 ::: check chk:uncp-paley-wiener
 1. Find the smallest type of $\cos^2 \pi z$.
