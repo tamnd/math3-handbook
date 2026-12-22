@@ -2,7 +2,6 @@
 title: Ricci curvature and the decomposition
 ---
 
-The tensor $R$ has $20$ free components for $n = 4$. Averages of sectional curvatures are easier to use, and they govern volumes.
 
 ::: definition def:rcur-ricci (Ricci and scalar curvature)
 The **Ricci curvature** is the bilinear form $\operatorname{Ric}(Y, Z) = \operatorname{tr} \big( X \mapsto R(X, Y) Z \big)$, and the **scalar curvature** is its trace. In an orthonormal basis of $T_pM$
@@ -20,9 +19,7 @@ In $S^2 \times S^2$ take an orthonormal basis $e_1, e_2, f_1, f_2$ from the two 
 
 ## The second Bianchi identity
 
-The derivative $\nabla R$ is defined by the product rule of @prop:lcc-induced:
-$$ (\nabla_X R)(Y, Z)W = \nabla_X \big( R(Y, Z) W \big) - R(\nabla_X Y, Z) W - R(Y, \nabla_X Z) W - R(Y, Z) \nabla_X W . $$
-For $\operatorname{Ric}$ the rule is the same. Its divergence is the $1$-form $(\operatorname{div} \operatorname{Ric})(Z) = \sum_i (\nabla_{e_i} \operatorname{Ric})(e_i, Z)$.
+The derivatives $\nabla R$ and $\nabla \operatorname{Ric}$ are defined by the product rule of @prop:lcc-induced. So $(\nabla_X R)(Y, Z)W$ is $\nabla_X (R(Y, Z) W)$ minus the three terms with $\nabla_X$ on $Y$, on $Z$ and on $W$. The divergence of $\operatorname{Ric}$ is the $1$-form $(\operatorname{div} \operatorname{Ric})(Z) = \sum_i (\nabla_{e_i} \operatorname{Ric})(e_i, Z)$.
 
 ::: theorem thm:rcur-bianchi (Second Bianchi identity)
 For all vectors $X, Y, Z, W$ at a point
@@ -31,16 +28,14 @@ Consequently $\operatorname{div} \operatorname{Ric} = \frac{1}{2} \, d \operator
 :::
 
 ::: proof
-Take normal coordinates at $p$ (Section 3.3). There $g_{ij} = \delta_{ij}$ and $\nabla_i \partial_j = 0$ at $p$. By linearity let $X, Y, Z, W$ be $\partial_i, \partial_j, \partial_k, \partial_l$. At $p$ the last three terms in the definition of $\nabla R$ vanish, so
+Take normal coordinates at $p$ (Section 3.3). There $g_{ij} = \delta_{ij}$ and $\nabla_i \partial_j = 0$ at $p$. By linearity let $X, Y, Z, W$ be $\partial_i, \partial_j, \partial_k, \partial_l$. At $p$ the three extra terms in $\nabla R$ vanish, so
 $$ (\nabla_i R)(\partial_j, \partial_k) \partial_l = \nabla_i \nabla_j \nabla_k \partial_l - \nabla_i \nabla_k \nabla_j \partial_l \quad \text{at } p . $$
 Add the two cyclic terms, and collect the six products by their last index. The two that end with $\nabla_k$ are $\nabla_i \nabla_j \nabla_k \partial_l - \nabla_j \nabla_i \nabla_k \partial_l = R(\partial_i, \partial_j)(\nabla_k \partial_l)$. This is $0$ at $p$, because $R$ is a tensor and $\nabla_k \partial_l = 0$ at $p$. The other two pairs vanish for the same reason.
 
-For the second claim write $R_{ijkl;m}$ for the components of $\nabla_{\partial_m} R$ at $p$. By @eq:rcur-ricci, $\operatorname{Ric}_{jk} = \sum_i R_{ijki}$. In $R_{jkli;i} + R_{kili;j} + R_{ijli;k} = 0$ put $l = k$, and sum over $i$ and $k$. The covariant derivative commutes with traces, because $\nabla g = 0$. By the symmetries $\sum_k R_{jkki} = \operatorname{Ric}_{ji}$, $\sum_{i,k} R_{kiki} = -\operatorname{scal}$ and $\sum_i R_{ijki} = \operatorname{Ric}_{jk}$. So
-$$ \sum_i \operatorname{Ric}_{ij;i} - \partial_j \operatorname{scal} + \sum_k \operatorname{Ric}_{jk;k} = 0 . $$
-The two sums are equal, and each is the $j$-th component of $\operatorname{div} \operatorname{Ric}$.
+For the second claim write $R_{ijkl;m}$ for the components of $\nabla_{\partial_m} R$ at $p$. By @eq:rcur-ricci, $\operatorname{Ric}_{jk} = \sum_i R_{ijki}$. In $R_{jkli;i} + R_{kili;j} + R_{ijli;k} = 0$ put $l = k$, and sum over $i$ and $k$. The covariant derivative commutes with traces, because $\nabla g = 0$. By the symmetries $\sum_k R_{jkki} = \operatorname{Ric}_{ji}$, $\sum_{i,k} R_{kiki} = -\operatorname{scal}$ and $\sum_i R_{ijki} = \operatorname{Ric}_{jk}$. So $\sum_i \operatorname{Ric}_{ij;i} - \partial_j \operatorname{scal} + \sum_k \operatorname{Ric}_{jk;k} = 0$. The two sums are equal, and each is the $j$-th component of $\operatorname{div} \operatorname{Ric}$.
 :::
 
-A function $\lambda$ in place of the constant changes nothing for $n \ge 3$. This is **Schur's theorem on curvature**.
+For $n \ge 3$ the factor $\lambda$ is constant even if you only ask for a function. This is **Schur's theorem on curvature**.
 
 ::: theorem thm:rcur-schur (Schur's theorem)
 Let $M$ be connected with $n \ge 3$.
@@ -55,7 +50,7 @@ For 1, take traces: $\operatorname{scal} = n\lambda$. Since $\nabla g = 0$, we h
 For 2, @cor:rcur-constant gives $\operatorname{Ric} = (n-1) k \, g$. By 1 the function $(n-1)k$ is constant.
 :::
 
-Both conditions are needed. For $n = 2$ the hypothesis of 2 is empty, and $K$ can be any function. On two disjoint spheres of different radii $k$ is not constant.
+Both conditions are needed. For $n = 2$ the hypothesis of 2 is empty. On two disjoint spheres of different radii $k$ is not constant.
 
 ## The curvature operator
 
@@ -67,7 +62,7 @@ This is the **curvature operator**. It is symmetric, so it has an orthonormal ba
 
 How much of $R$ does $\operatorname{Ric}$ know? For symmetric bilinear forms $h, k$ on $V$ let
 $$ (h \odot k)(x, y, z, w) = h(x, w) k(y, z) + h(y, z) k(x, w) - h(x, z) k(y, w) - h(y, w) k(x, z) . $$ {#eq:rcur-odot}
-You can check that $h \odot k \in \mathcal{R}(V)$. Constant curvature $k$ means $R = \frac{k}{2} \, g \odot g$.
+This form is in $\mathcal{R}(V)$. Constant curvature $k$ means $R = \frac{k}{2} \, g \odot g$.
 
 ::: proposition prop:rcur-decomposition (Scalar part, Ricci part and Weyl part)
 Let $n \ge 3$. There is exactly one symmetric form $P$ and one $W \in \mathcal{R}(T_pM)$ whose Ricci form is $0$, with
@@ -80,13 +75,12 @@ Let $\operatorname{Ric}(T)$ be the Ricci form of $T \in \mathcal{R}(T_pM)$. For 
 $$ \operatorname{Ric}(h \odot g) = (\operatorname{tr} h) \, g + n h - h - h = (\operatorname{tr} h) \, g + (n-2) h . $$ {#eq:rcur-ricci-odot}
 If this is $0$, then its trace $(2n - 2) \operatorname{tr} h$ is $0$, so $\operatorname{tr} h = 0$ and $h = 0$ for $n \ge 3$. Hence $h \mapsto \operatorname{Ric}(h \odot g)$ is an injective linear map from the symmetric forms to themselves, and it is bijective. So exactly one $P$ has $\operatorname{Ric}(P \odot g) = \operatorname{Ric}$, and then $W = R - P \odot g$. The given $P$ has $\operatorname{tr} P = \frac{\operatorname{scal}}{2(n-1)}$, and @eq:rcur-ricci-odot confirms it.
 
-The map $\operatorname{Ric}$ from $\mathcal{R}(T_pM)$ to the symmetric forms is therefore onto, and its kernel has the dimension
-$$ \frac{n^2(n^2 - 1)}{12} - \frac{n(n+1)}{2} = \frac{n(n+1)}{12} (n^2 - n - 6) = \frac{n(n+1)(n+2)(n-3)}{12} . $$
+The map $\operatorname{Ric}$ from $\mathcal{R}(T_pM)$ to the symmetric forms is therefore onto. Its kernel has the dimension $\frac{1}{12} n^2(n^2 - 1) - \frac{1}{2} n(n+1) = \frac{1}{12} n(n+1)(n^2 - n - 6)$, and $n^2 - n - 6 = (n+2)(n-3)$.
 :::
 
 The part $W$ is the **Weyl curvature tensor**. We can split $P$ once more, into a multiple of $g$ and a form of trace $0$. With $\operatorname{Ric}_0 = \operatorname{Ric} - \frac{\operatorname{scal}}{n} \, g$
 $$ R = \frac{\operatorname{scal}}{2n(n-1)} \, g \odot g + \frac{1}{n-2} \operatorname{Ric}_0 \odot \, g + W . $$ {#eq:rcur-three-parts}
-The first part is constant curvature, and a metric is Einstein exactly if the second part is $0$ and $\operatorname{scal}$ is constant. For $n = 3$ we have $W = 0$, so $\operatorname{Ric}$ determines $R$. For $n \ge 4$ it does not: $S^2 \times S^2$ and a sphere of the right radius both have $\operatorname{Ric} = g$. For $n = 2$ all of $R$ is in the first part. Section 4.7 shows that $W$ is not changed by $g \mapsto e^{2u} g$, up to the same factor.
+A metric is Einstein exactly if the second part is $0$ and $\operatorname{scal}$ is constant. For $n = 3$ we have $W = 0$, so $\operatorname{Ric}$ determines $R$. For $n \ge 4$ it does not: $S^2 \times S^2$ and a sphere of the right radius both have $\operatorname{Ric} = g$. Section 4.7 shows that the change $g \mapsto e^{2u} g$ only multiplies $W$ by $e^{2u}$.
 
 ::: check chk:rcur-ricci
 1. Compute $\operatorname{Ric}$ and $\operatorname{scal}$ of $S^2 \times \mathbb{R}$. Is it Einstein?

@@ -123,6 +123,8 @@ func Riemann(g Metric, x []float64) (h, inv [][]float64, R [][][][]float64) {
 	return h, inv, R
 }
 
+// endregion
+
 // Ricci returns the matrix of the Ricci curvature and the scalar curvature at the point x.
 func Ricci(g Metric, x []float64) (ric [][]float64, scal float64) {
 	n := len(x)
@@ -136,8 +138,6 @@ func Ricci(g Metric, x []float64) (ric [][]float64, scal float64) {
 	}
 	return ric, scal
 }
-
-// endregion
 
 // Sectional returns the sectional curvature of the plane of u and v at the point x.
 func Sectional(g Metric, x, u, v []float64) float64 {
@@ -168,6 +168,8 @@ func Total(g Metric, a, b float64, n int) float64 {
 	return sum * a * b / float64(n*n)
 }
 
+// endregion
+
 // TotalDisc returns the integral of K dA over the unit disc of a chart, in polar coordinates: the midpoint rule
 // with 4n points in the angle and the rule of Gauss with n points in the radius.
 func TotalDisc(g Metric, n int) float64 {
@@ -187,8 +189,6 @@ func density(g Metric, x []float64) float64 {
 	h, _, R := Riemann(g, x)
 	return R[0][1][1][0] / math.Sqrt(h[0][0]*h[1][1]-h[0][1]*h[1][0])
 }
-
-// endregion
 
 // gauss returns the n points and weights of the rule of Gauss on [0, 1]. The points are the zeros of the Legendre
 // polynomial of degree n, moved from [-1, 1] and found by the method of Newton.

@@ -2,7 +2,6 @@
 title: Small balls and circles
 ---
 
-A small ball in a curved space does not have the volume of a ball in $\mathbb{R}^n$. The first correction is the scalar curvature.
 
 ## The metric in normal coordinates
 
@@ -16,9 +15,7 @@ $$ g_{ij}(x) = \delta_{ij} - \tfrac{1}{3} R_{iklj} \, x^k x^l + O(|x|^3) , \qqua
 ::: proof
 *A first identity.* The line $t \mapsto tx$ is a geodesic, so $\Gamma^k_{ij}(tx) \, x^i x^j = 0$. With the index lowered this is
 $$ \big( \partial_j g_{ik} - \tfrac{1}{2} \, \partial_i g_{jk} \big)(tx) \, x^j x^k = 0 . $$ {#eq:rcur-line}
-Its product with $x^i$ is $\frac{1}{2} \frac{d}{dt} \big( g_{jk}(tx) x^j x^k \big) = 0$. So $g_{jk}(y) y^j y^k = |y|^2$ for all $y$. Differentiate this by $y^i$ and put $y = tx$:
-$$ t^2 \, \partial_i g_{jk}(tx) \, x^j x^k = 2t \, \big( x^i - g_{ik}(tx) x^k \big) . $$
-Let $h_i(t) = g_{ik}(tx) x^k - x^i$. By @eq:rcur-line the derivative $h_i'(t) = \partial_j g_{ik}(tx) \, x^j x^k$ is half of $\partial_i g_{jk}(tx) x^j x^k$. So $t h_i' = -h_i$, and $t h_i(t)$ is constant. It is $0$ at $t = 0$. Hence $h_i = 0$, and
+Its product with $x^i$ is $\frac{1}{2} \frac{d}{dt} \big( g_{jk}(tx) x^j x^k \big) = 0$. So $g_{jk}(y) y^j y^k = |y|^2$ for all $y$. Differentiate this by $y^i$ and put $y = tx$: then $t \, \partial_i g_{jk}(tx) \, x^j x^k = 2 \big( x^i - g_{ik}(tx) x^k \big)$. Let $h_i(t) = g_{ik}(tx) x^k - x^i$. By @eq:rcur-line the derivative $h_i'(t) = \partial_j g_{ik}(tx) \, x^j x^k$ is half of $\partial_i g_{jk}(tx) x^j x^k$. So $t h_i' = -h_i$, and $t h_i(t)$ is constant. It is $0$ at $t = 0$. Hence $h_i = 0$, and
 $$ g_{ik}(x) \, x^k = x^i \qquad \text{for all small } x . $$ {#eq:rcur-radial}
 
 *Taylor coefficients.* Write $g_{ij,k}$ and $g_{ij,kl}$ for the first and second derivatives at $0$. The part of order $2$ of @eq:rcur-radial is $g_{ik,l} \, x^k x^l = 0$ for all $x$. So $g_{ik,l}$ is skew in $k, l$, and it is symmetric in $i, k$. Then it is $0$: three exchanges of each kind return to the start with the sign $-1$. The part of order $3$ is $g_{ij,kl} \, x^j x^k x^l = 0$ for all $x$. The sum over the permutations of $j, k, l$ is $0$, so
@@ -31,7 +28,7 @@ So the quadratic part of $g_{ij}$ is $\frac{1}{2} a = -\frac{1}{3} R_{iklj} x^k 
 *The determinant.* For a small matrix $A$, $\sqrt{\det(1 + A)} = 1 + \frac{1}{2} \operatorname{tr} A + O(|A|^2)$. Here $\operatorname{tr} A = -\frac{1}{3} \sum_i R_{ikli} x^k x^l + O(|x|^3)$, and $\sum_i R_{ikli} = \operatorname{Ric}_{kl}$.
 :::
 
-So the curvature tensor at $p$ gives all second derivatives of the metric in normal coordinates. This is the answer to the question of Section 4.1. The Ricci curvature has a meaning now: in the direction of a unit vector $v$ the volume density at the distance $t$ is $1 - \frac{1}{6} \operatorname{Ric}(v, v) t^2 + O(t^3)$.
+So $R$ at $p$ gives all second derivatives of the metric in normal coordinates, as Section 4.1 promised. In the direction of a unit vector $v$ the volume density at the distance $t$ is $1 - \frac{1}{6} \operatorname{Ric}(v, v) t^2 + O(t^3)$.
 
 ## Volume and length
 
@@ -58,7 +55,7 @@ In $S^3$ the ball of radius $r$ has the volume $4\pi \int_0^r \sin^2 s \, ds = 2
 (a) The ratio of the volume of a ball of radius $r$ to the volume in $\mathbb{R}^3$, for $\mathbb{H}^3$, $\mathbb{R}^3$ and $S^3$. The dashed parabolas are $1 + \frac{r^2}{5}$ and $1 - \frac{r^2}{5}$. (b) The difference between ratio and parabola, divided by $r^4$. It has the limit $\frac{2}{105}$ in both spaces, so the error is of order $4$.
 :::
 
-Conversely, volumes of small balls measure $\operatorname{scal}$, and lengths of small circles measure the sectional curvature. Someone who can only measure lengths inside $M$ can therefore find the whole tensor $R$, by @prop:rcur-sectional-determines.
+Conversely, lengths of small circles give all sectional curvatures, and by @prop:rcur-sectional-determines the whole tensor $R$.
 
 ::: check chk:rcur-small
 1. A small disc on a surface with $K = -1$ has the radius $0.1$. Is its boundary longer or shorter than $0.2\pi$, and by how much, approximately?
