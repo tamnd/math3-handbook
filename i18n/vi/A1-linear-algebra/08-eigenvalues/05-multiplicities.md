@@ -57,7 +57,7 @@ $$ \det(tI - M) = (t - \lambda)^g \det(tI - Y) . $$
 
 ## Trở lại với phép chéo hóa
 
-Khi $p_A$ là tích của các nhân tử bậc nhất thực, tổng các bội đại số bằng bậc $n$. Khi đó, chặn trên vừa chứng minh cho một tiêu chuẩn chéo hóa, xét từng trị riêng một.
+Khi $p_A$ là tích của các nhân tử bậc nhất thực, tổng các bội đại số bằng bậc $n$. Khi đó, cận trên vừa chứng minh cho một tiêu chuẩn chéo hóa, xét từng trị riêng một.
 
 ::: corollary cor:eig-diagonalizable-multiplicities (Chéo hóa được nghĩa là không thiếu hụt)
 Cho $A$ là ma trận cỡ $n \times n$ có đa thức đặc trưng là tích của các nhân tử bậc nhất thực, $p_A(t) = (t - \lambda_1)^{m_1} \cdots (t - \lambda_k)^{m_k}$ với các $\lambda_i$ phân biệt. Khi đó $A$ chéo hóa được khi và chỉ khi $\dim E_{\lambda_i} = m_i$ với mọi $i$.

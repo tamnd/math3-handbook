@@ -60,7 +60,7 @@ reviewed_by: ""
 
 ::: solution exr:csa-square-minus-one
 1. Viết $x = x_0 + v$ với $v$ thuần ảo. Khi đó $x^2 = x_0^2 - N(v) + 2x_0v$. Vậy $x^2 = -1$ buộc $x_0v = 0$ và $x_0^2 - N(v) = -1$. Nếu $v = 0$ thì $x_0^2 = -1$, điều không thể. Vậy $x_0 = 0$ và $N(v) = 1$: các nghiệm là các quaternion thuần ảo có độ dài $1$, cả một mặt cầu.
-2. Chặn trên số nghiệm dùng $t^2 + 1 = (t - x)(t + x)$, điều này cần $x$ giao hoán với $t$. Trong $\mathbb{H}$, giá trị của tích hai đa thức không bằng tích các giá trị.
+2. Cận cho số nghiệm dùng $t^2 + 1 = (t - x)(t + x)$, điều này cần $x$ giao hoán với $t$. Trong $\mathbb{H}$, giá trị của tích hai đa thức không bằng tích các giá trị.
 :::
 
 ::: solution exr:csa-which-division

@@ -1,7 +1,7 @@
 # The labels of figs/A2/a2-tp-omega-bounds.py in Vietnamese.
 '$\text{year}$': '$\text{năm}$'
-'bound on the exponent': 'chặn của số mũ'
+'bound on the exponent': 'cận của số mũ'
 'school method, $n^3$': 'cách nhân phổ thông, $n^3$'
-'lower bound $\omega \geq 2$': 'chặn dưới $\omega \geq 2$'
+'lower bound $\omega \geq 2$': 'cận dưới $\omega \geq 2$'
 'Strassen, 2.8074': 'Strassen, 2.8074'
 'Coppersmith, Winograd, 2.3755': 'Coppersmith, Winograd, 2.3755'

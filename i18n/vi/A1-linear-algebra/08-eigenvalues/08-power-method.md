@@ -77,7 +77,7 @@ trong đó $K = \sum_{i \ge 2} |c_i/c_1|\,\|\mathbf{v}_i\|$ không phụ thuộc
 $$ A^k\mathbf{x}_0 = c_1\lambda_1^k\mathbf{v}_1 + \sum_{i \ge 2} c_i\lambda_i^k\mathbf{v}_i = c_1\lambda_1^k\Big(\mathbf{v}_1 + \sum_{i \ge 2} \frac{c_i}{c_1}\Big(\frac{\lambda_i}{\lambda_1}\Big)^k\mathbf{v}_i\Big) . $$
 Đây là @eq:eig-power-error với $\mathbf{e}_k$ bằng tổng cuối cùng. Theo bất đẳng thức tam giác và $|\lambda_i| \le |\lambda_2|$ với $i \ge 2$,
 $$ \|\mathbf{e}_k\| \le \sum_{i \ge 2} \Big|\frac{c_i}{c_1}\Big|\,\Big|\frac{\lambda_i}{\lambda_1}\Big|^k\|\mathbf{v}_i\| \le K\Big|\frac{\lambda_2}{\lambda_1}\Big|^k . $$
-Vì $|\lambda_2/\lambda_1| < 1$, chặn trên này dần tới 0, nên $\mathbf{e}_k \to \mathbf{0}$.
+Vì $|\lambda_2/\lambda_1| < 1$, cận trên này dần tới 0, nên $\mathbf{e}_k \to \mathbf{0}$.
 
 Với thương, $R$ không thay đổi khi đối số của nó được nhân với một số khác không, nên $R(A^k\mathbf{x}_0) = R(\mathbf{v}_1 + \mathbf{e}_k)$. Tử số và mẫu số của $R(\mathbf{v}_1 + \mathbf{e}_k)$ là tổng của các tích các thành phần của $\mathbf{v}_1 + \mathbf{e}_k$, nên chúng tiến tới $\mathbf{v}_1 \cdot A\mathbf{v}_1$ và $\mathbf{v}_1 \cdot \mathbf{v}_1 \neq 0$. Thương của chúng tiến tới $R(\mathbf{v}_1) = \lambda_1$.
 :::

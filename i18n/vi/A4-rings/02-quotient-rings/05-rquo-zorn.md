@@ -23,7 +23,7 @@ Cho $R$ là một vành giao hoán và $I \neq R$ là một iđêan. Khi đó $I
 :::
 
 ::: proof
-Cho $\mathcal{S}$ là tập các iđêan $J$ của $R$ với $I \subseteq J$ và $J \neq R$, sắp thứ tự theo quan hệ bao hàm. Tập này khác rỗng, vì $I \in \mathcal{S}$. Ta kiểm tra rằng mỗi [[chain-in-order|xích]] trong $\mathcal{S}$ có một chặn trên trong $\mathcal{S}$ (@def:fld-chain). Iđêan $I$ là một chặn trên của xích rỗng.
+Cho $\mathcal{S}$ là tập các iđêan $J$ của $R$ với $I \subseteq J$ và $J \neq R$, sắp thứ tự theo quan hệ bao hàm. Tập này khác rỗng, vì $I \in \mathcal{S}$. Ta kiểm tra rằng mỗi [[chain-in-order|xích]] trong $\mathcal{S}$ có một cận trên trong $\mathcal{S}$ (@def:fld-chain). Iđêan $I$ là một cận trên của xích rỗng.
 
 Cho $\mathcal{C}$ là một xích khác rỗng trong $\mathcal{S}$, và cho $U$ là hợp của các iđêan trong $\mathcal{C}$. Khi đó $U$ là một iđêan:
 

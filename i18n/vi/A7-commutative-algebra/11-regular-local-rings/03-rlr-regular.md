@@ -13,7 +13,7 @@ reviewed_by: ""
 Một vành địa phương Noether $(A, \mathfrak{m}, k)$ là một **vành địa phương chính quy** nếu $\operatorname{edim} A = \dim A$.
 :::
 
-Theo @prop:rlr-dim-edim, điều này nói rằng $\mathfrak{m}$ có một tập gồm $\dim A$ phần tử sinh. Chặn $\dim A \le \operatorname{edim} A$ cho một phép thử tiện lợi: nếu $\mathfrak{m}$ có $r$ phần tử sinh và $\dim A \ge r$, thì $A$ chính quy với chiều $r$. Trong chiều $0$, định nghĩa đòi hỏi $\mathfrak{m} = 0$. Vậy các vành địa phương chính quy có chiều $0$ là các trường, và $k[x]/(x^2)$ không chính quy.
+Theo @prop:rlr-dim-edim, điều này nói rằng $\mathfrak{m}$ có một tập gồm $\dim A$ phần tử sinh. Cận $\dim A \le \operatorname{edim} A$ cho một phép thử tiện lợi: nếu $\mathfrak{m}$ có $r$ phần tử sinh và $\dim A \ge r$, thì $A$ chính quy với chiều $r$. Trong chiều $0$, định nghĩa đòi hỏi $\mathfrak{m} = 0$. Vậy các vành địa phương chính quy có chiều $0$ là các trường, và $k[x]/(x^2)$ không chính quy.
 
 ::: example ex:rlr-first (Các vành địa phương chính quy)
 - Vành $\mathbb{Z}_{(p)}$ có iđêan tối đại $(p)$ và có chiều $1$.

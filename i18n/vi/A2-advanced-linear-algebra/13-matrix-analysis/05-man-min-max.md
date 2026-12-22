@@ -31,7 +31,7 @@ Vậy $|\lambda_k(A + E) - \lambda_k(A)| \le \lVert E \rVert_2$.
 :::
 
 ::: proof
-Với mọi $x \ne 0$, $R_{A + E}(x) = R_A(x) + R_E(x)$ và $\lambda_n(E) \le R_E(x) \le \lambda_1(E)$. Đưa các chặn này vào dạng thứ nhất của @eq:man-courant-fischer. Với khẳng định cuối, $\lVert E \rVert_2$ là số lớn nhất trong các $|\lambda_i(E)|$, vì $E$ chuẩn tắc.
+Với mọi $x \ne 0$, $R_{A + E}(x) = R_A(x) + R_E(x)$ và $\lambda_n(E) \le R_E(x) \le \lambda_1(E)$. Đưa các cận này vào dạng thứ nhất của @eq:man-courant-fischer. Với khẳng định cuối, $\lVert E \rVert_2$ là số lớn nhất trong các $|\lambda_i(E)|$, vì $E$ chuẩn tắc.
 :::
 
 Vậy các trị riêng của một ma trận Hermite di chuyển không quá cỡ của thay đổi, và trị riêng thứ $k$ di chuyển tới trị riêng thứ $k$. Đây là dạng Hermite của Bauer và Fike, kèm một phép ghép cặp các trị riêng. A1 đã chứng minh một bất đẳng thức tương tự cho giá trị kỳ dị trong @lem:weyl-singular, và @exr:man-weyl-general cho dạng tổng quát với trị riêng.

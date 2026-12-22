@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:nla-floating
 1. $\varepsilon_{\mathrm{mach}} = 2^{-23} \approx 1.2 \cdot 10^{-7}$ và $u = 2^{-24} \approx 6.0 \cdot 10^{-8}$.
 2. $\gamma_3 = 3u / (1 - 3u) \approx 3.3 \cdot 10^{-16}$.
-3. Ở đây $s = 2^{-52}$ và $\sum \lvert x_i y_i \rvert \approx 2$, nên chặn là $\lvert \hat{s} - s \rvert \le 2 \gamma_2 \approx 2^{-51} = 2s$. Nó cho phép một sai số tương đối bằng 2, nên nó không bảo đảm chữ số đúng nào. Trong trường hợp này tổng tính được thực ra là chính xác, nhưng nói chung sự triệt tiêu phá hủy độ chính xác tương đối.
+3. Ở đây $s = 2^{-52}$ và $\sum \lvert x_i y_i \rvert \approx 2$, nên cận là $\lvert \hat{s} - s \rvert \le 2 \gamma_2 \approx 2^{-51} = 2s$. Nó cho phép một sai số tương đối bằng 2, nên nó không bảo đảm chữ số đúng nào. Trong trường hợp này tổng tính được thực ra là chính xác, nhưng nói chung sự triệt tiêu phá hủy độ chính xác tương đối.
 :::
 
 ::: answer chk:nla-stability

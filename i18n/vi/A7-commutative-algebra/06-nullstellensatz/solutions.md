@@ -143,7 +143,7 @@ Vậy $A \cong \mathbb{Q}[u, v][z]/(z^3 + (u + v)z^2 + uvz - 1)$. Đa thức nà
 2. Đặt $z = 1/t$. Từ $f_3 = 0$ ta được $y = t^{d-1}$. Từ $f_2 = 0$ ta được $x = y^d t^{d-1} = t^{d(d-1) + (d-1)} = t^{d^2-1}$. Vậy $a = d^2 - 1$ và $b = d - 1$.
 3. Phép thế biến chứng chỉ thành
 $$ 1 = g_1(t^{d^2-1}, t^{d-1}, 1/t) \cdot t^{d(d^2-1)} . $$
-Vậy $t^{-(d^3-d)}$ xuất hiện trong nhân tử thứ nhất. Một đơn thức $x^\alpha y^\beta z^\gamma$ trở thành $t^{(d^2-1)\alpha + (d-1)\beta - \gamma}$. Do đó có một đơn thức của $g_1$ với $\gamma \geq d^3 - d$, và $\deg g_1 \geq d^3 - d$. Vậy $\deg(g_1f_1) \geq d^3$. Với $d \geq 3$, đây là chặn $\max(3, d)^3$ của @eq:nlst-kollar, nên không thể cải thiện chặn đó khi $n = 3$. Với $d = 2$, ví dụ này cần bậc $8$, còn chặn là $27$.
+Vậy $t^{-(d^3-d)}$ xuất hiện trong nhân tử thứ nhất. Một đơn thức $x^\alpha y^\beta z^\gamma$ trở thành $t^{(d^2-1)\alpha + (d-1)\beta - \gamma}$. Do đó có một đơn thức của $g_1$ với $\gamma \geq d^3 - d$, và $\deg g_1 \geq d^3 - d$. Vậy $\deg(g_1f_1) \geq d^3$. Với $d \geq 3$, đây là cận $\max(3, d)^3$ của @eq:nlst-kollar, nên không thể cải thiện cận đó khi $n = 3$. Với $d = 2$, ví dụ này cần bậc $8$, còn cận là $27$.
 :::
 
 ::: solution exr:nlst-hilbert

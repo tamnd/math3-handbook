@@ -22,7 +22,7 @@ Viết $A + E = A (I + A^{-1} E)$. Vì $\lVert -A^{-1} E \rVert \le \lVert A^{-1
 ::: lean lem:man-near-invertible
 :::
 
-Vậy mọi ma trận $A + E$ với $\lVert E \rVert / \lVert A \rVert < 1 / \kappa(A)$ đều khả nghịch: $1 / \kappa(A)$ là một chặn dưới cho khoảng cách tương đối từ $A$ tới các ma trận suy biến. Với chuẩn 2, nó chính là khoảng cách đó, như A1 đã tìm ra bằng định lý Eckart và Young.
+Vậy mọi ma trận $A + E$ với $\lVert E \rVert / \lVert A \rVert < 1 / \kappa(A)$ đều khả nghịch: $1 / \kappa(A)$ là một cận dưới cho khoảng cách tương đối từ $A$ tới các ma trận suy biến. Với chuẩn 2, nó chính là khoảng cách đó, như A1 đã tìm ra bằng định lý Eckart và Young.
 
 ::: theorem thm:man-perturbation (Nhiễu của một hệ tuyến tính)
 Cho $A$ khả nghịch, $Ax = b$ với $b \ne 0$, và $(A + E) y = b + e$, theo một chuẩn toán tử với $\kappa(A) \lVert E \rVert / \lVert A \rVert < 1$. Khi đó
@@ -35,7 +35,7 @@ $$ \lVert y - x \rVert \le \frac{\lVert A^{-1} \rVert}{1 - \lVert A^{-1} \rVert 
 Chia cho $\lVert x \rVert$, và dùng $\lVert b \rVert \le \lVert A \rVert \, \lVert x \rVert$ dưới dạng $\lVert e \rVert / \lVert x \rVert \le \lVert A \rVert \, \lVert e \rVert / \lVert b \rVert$. Sau đó viết $\lVert A^{-1} \rVert = \kappa(A) / \lVert A \rVert$.
 :::
 
-Khi các thay đổi tương đối của dữ liệu nhỏ, hệ số đứng trước gần với $\kappa(A)$. Vậy sai số tương đối của nghiệm không quá khoảng $\kappa(A)$ lần sai số tương đối của dữ liệu. @fig:man-perturbed-solutions cho thấy chặn này hoạt động. Hướng mà các nghiệm tản ra là hướng mà $A$ co lại nhiều nhất.
+Khi các thay đổi tương đối của dữ liệu nhỏ, hệ số đứng trước gần với $\kappa(A)$. Vậy sai số tương đối của nghiệm không quá khoảng $\kappa(A)$ lần sai số tương đối của dữ liệu. @fig:man-perturbed-solutions cho thấy cận này hoạt động. Hướng mà các nghiệm tản ra là hướng mà $A$ co lại nhiều nhất.
 
 ::: figure fig:man-perturbed-solutions {fig=a2-man-perturbed-solutions width=0.95}
 Các nghiệm $y$ của $(A + E) y = b$ với 400 ma trận ngẫu nhiên $E$ có $\lVert E \rVert_2 = 0.01$, với $b = A(1, 1)$, sao cho $x = (1, 1)$. (a) $A = \begin{bmatrix} 1 & 0.2 \\ 0.2 & 1 \end{bmatrix}$ với $\kappa_2 = 1.5$: một đám mây tròn nhỏ. (b) $A = \begin{bmatrix} 1 & 0.9 \\ 0.9 & 1 \end{bmatrix}$ với $\kappa_2 = 19$: một đám mây mảnh dọc theo $(1, -1)$, dài hơn khoảng tám lần. Mọi $y$ đều thỏa @eq:man-perturbation.
@@ -63,7 +63,7 @@ Phép khử Gauss với chọn trụ một phần trong `float64` trên 41 ma tr
 
 ## Ước lượng số điều kiện
 
-Các chặn cần $\kappa(A)$, và $\lVert A^{-1} \rVert$ dường như cần $A^{-1}$, thứ tốn kém hơn cả chính nghiệm. W. Hager đã tìm ra một cách vượt qua điều này với chuẩn 1 [@hager1984]. Hàm $x \mapsto \lVert A^{-1} x \rVert_1$ là lồi, và giá trị lớn nhất của nó trên quả cầu $\lVert x \rVert_1 \le 1$ là $\lVert A^{-1} \rVert_1$, đạt tại một đỉnh $e_j$ theo @eq:man-norm-formulas. Phương pháp của Hager leo từ đỉnh này sang đỉnh khác bằng các phép giải với $A$ và $A^{\mathsf T}$. Khi đã biết các nhân tử LU của A1, mỗi bước tốn khoảng $n^2$ phép tính, và vài bước là đủ. Hàm `Cond1Estimate` của `examples/A2/cond` làm điều này. Trên các ma trận Hilbert $H_2, \dots, H_{10}$ của A1, nó tìm ra đúng $\kappa_1$, từ 27 tới $3.5 \times 10^{13}$. Trên 200 ma trận ngẫu nhiên, nó cho giá trị đúng 177 lần và không bao giờ dưới 0.58 lần giá trị thật. Như vậy là đủ để đếm số chữ số bị mất.
+Các cận cần $\kappa(A)$, và $\lVert A^{-1} \rVert$ dường như cần $A^{-1}$, thứ tốn kém hơn cả chính nghiệm. W. Hager đã tìm ra một cách vượt qua điều này với chuẩn 1 [@hager1984]. Hàm $x \mapsto \lVert A^{-1} x \rVert_1$ là lồi, và giá trị lớn nhất của nó trên quả cầu $\lVert x \rVert_1 \le 1$ là $\lVert A^{-1} \rVert_1$, đạt tại một đỉnh $e_j$ theo @eq:man-norm-formulas. Phương pháp của Hager leo từ đỉnh này sang đỉnh khác bằng các phép giải với $A$ và $A^{\mathsf T}$. Khi đã biết các nhân tử LU của A1, mỗi bước tốn khoảng $n^2$ phép tính, và vài bước là đủ. Hàm `Cond1Estimate` của `examples/A2/cond` làm điều này. Trên các ma trận Hilbert $H_2, \dots, H_{10}$ của A1, nó tìm ra đúng $\kappa_1$, từ 27 tới $3.5 \times 10^{13}$. Trên 200 ma trận ngẫu nhiên, nó cho giá trị đúng 177 lần và không bao giờ dưới 0.58 lần giá trị thật. Như vậy là đủ để đếm số chữ số bị mất.
 
 ::: check chk:man-perturbation
 1. Tìm $\kappa_\infty(A)$ với $A = \begin{bmatrix} 1 & 1 \\ 1 & 1.01 \end{bmatrix}$.

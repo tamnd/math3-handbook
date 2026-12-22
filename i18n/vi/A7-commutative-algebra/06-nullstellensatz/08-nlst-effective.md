@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Để tính một chứng chỉ $1 = g_1 f_1 + \dots + g_m f_m$, ta cần một chặn cho bậc của các $g_i$.
+Để tính một chứng chỉ $1 = g_1 f_1 + \dots + g_m f_m$, ta cần một cận cho bậc của các $g_i$.
 
 ## Đại số tuyến tính với bậc bị chặn
 
@@ -14,21 +14,21 @@ Cố định $N$, và tìm các $g_i$ có bậc toàn phần không quá $N$. S�
 
 Phép khử Gauss cho cùng một câu trả lời trên $k$ và trên $\overline{k}$. Vậy giá trị nhỏ nhất của $N$ không đổi khi thay $k$ bởi $\overline{k}$. Ta vừa chứng minh lại phần 3 của @cor:nlst-any-field bằng con đường này.
 
-Nếu biết trước một chặn $N$ thì một hệ tuyến tính duy nhất quyết định được các đa thức có không điểm chung trên $\overline{k}$ hay không.
+Nếu biết trước một cận $N$ thì một hệ tuyến tính duy nhất quyết định được các đa thức có không điểm chung trên $\overline{k}$ hay không.
 
-## Hai chặn
+## Hai cận
 
 Cho $f_1, \dots, f_m \in k[x_1, \dots, x_n]$ có bậc toàn phần không quá $d$ và không có không điểm chung trong $\overline{k}^n$. Năm 1926 Hermann chứng minh rằng có một chứng chỉ với
 $$ \deg(g_i f_i) \leq 2 (2d)^{2^{n-1}} \quad \text{với mọi } i $$ {#eq:nlst-hermann}
-[@hermann1926]. Chặn này là hàm mũ kép theo $n$. Năm 1988 Kollár chứng minh rằng với $n \geq 2$ luôn có một chứng chỉ với
+[@hermann1926]. Cận này là hàm mũ kép theo $n$. Năm 1988 Kollár chứng minh rằng với $n \geq 2$ luôn có một chứng chỉ với
 $$ \deg(g_i f_i) \leq \max(3, d)^n $$ {#eq:nlst-kollar}
-[@kollar1988]. Ta phát biểu cả hai chặn theo cách phần mở đầu của [@krickpardosombra2001] thuật lại, và ta không chứng minh chúng. Với $n = 3$ và $d = 3$, chặn thứ nhất là $2 \cdot 6^4 = 2592$, còn chặn thứ hai là $27$.
+[@kollar1988]. Ta phát biểu cả hai cận theo cách phần mở đầu của [@krickpardosombra2001] thuật lại, và ta không chứng minh chúng. Với $n = 3$ và $d = 3$, cận thứ nhất là $2 \cdot 6^4 = 2592$, còn cận thứ hai là $27$.
 
-Chặn của Kollár cần $n \geq 2$. Trên $\mathbb{Q}$, mọi chứng chỉ $1 = g_1 x^4 + g_2 (x - 1)^4$ đều có $\deg(g_1 x^4) \geq 7$. Thật vậy, đạo hàm cho thấy $(x - 1)^3$ chia hết $4g_1 + x g_1'$, mà đa thức này khác không, nên $\deg g_1 \geq 3$.
+Cận của Kollár cần $n \geq 2$. Trên $\mathbb{Q}$, mọi chứng chỉ $1 = g_1 x^4 + g_2 (x - 1)^4$ đều có $\deg(g_1 x^4) \geq 7$. Thật vậy, đạo hàm cho thấy $(x - 1)^3$ chia hết $4g_1 + x g_1'$, mà đa thức này khác không, nên $\deg g_1 \geq 3$.
 
 ## Một hệ cần bậc lớn
 
-Không có chặn nào có thể nhỏ hơn nhiều so với chặn của Kollár. Với hai biến, ta có thể chứng minh điều này bằng tay.
+Không có cận nào có thể nhỏ hơn nhiều so với cận của Kollár. Với hai biến, ta có thể chứng minh điều này bằng tay.
 
 ::: example ex:nlst-degree (Một chứng chỉ có bậc $d^2$)
 Cho $d \geq 2$, và cho
@@ -39,7 +39,7 @@ $$ 1 = y^{d(d-1)} \cdot f_1 + (1 + u + \dots + u^{d-1}) \cdot f_2 . $$
 
 Không có chứng chỉ nào mà $g_1$ có bậc nhỏ hơn. Cho $1 = g_1 f_1 + g_2 f_2$, và thế $x = t^{d-1}$ và $y = 1/t$ với một biến $t$. Khi đó $x y^{d-1} = 1$, nên $f_2$ trở thành $0$, và
 $$ g_1(t^{d-1}, 1/t) \cdot t^{d(d-1)} = 1 . $$
-Vậy hạng tử $t^{-d(d-1)}$ xuất hiện trong $g_1(t^{d-1}, 1/t)$. Một đơn thức $x^i y^j$ trở thành $t^{(d-1)i - j}$. Vậy có một đơn thức của $g_1$ với $(d - 1)i - j = -d(d-1)$, do đó $j \geq d(d-1)$. Điều này chứng minh $\deg g_1 \geq d^2 - d$ và $\deg(g_1 f_1) \geq d^2$. Với $d \geq 3$, đây đúng bằng chặn của Kollár.
+Vậy hạng tử $t^{-d(d-1)}$ xuất hiện trong $g_1(t^{d-1}, 1/t)$. Một đơn thức $x^i y^j$ trở thành $t^{(d-1)i - j}$. Vậy có một đơn thức của $g_1$ với $(d - 1)i - j = -d(d-1)$, do đó $j \geq d(d-1)$. Điều này chứng minh $\deg g_1 \geq d^2 - d$ và $\deg(g_1 f_1) \geq d^2$. Với $d \geq 3$, đây đúng bằng cận của Kollár.
 :::
 
 Các điểm $(t^{d-1}, 1/t)$ chạy dọc theo đường cong $f_2 = 0$, và trên đó $f_1 = t^{d(d-1)}$ dần tới $0$ khi $t$ dần tới $0$. Vậy hai đường cong chỉ gặp nhau ở vô cực, và $g_1$ phải tăng đủ nhanh để bù cho giá trị nhỏ của $f_1$. Với $n$ biến, cùng ý tưởng này cho các hệ bậc $d$ cần $\deg(g_1 f_1) \geq d^n$, như trong @exr:nlst-degree-three với $n = 3$. Các ví dụ loại này là của Masser và Philippon, như [@krickpardosombra2001] thuật lại.

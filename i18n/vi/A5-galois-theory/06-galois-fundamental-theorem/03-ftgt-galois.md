@@ -38,7 +38,7 @@ Mỗi $\sigma \in G$ hoán vị các $\alpha_i$, nên nó hoán vị các nhân 
 :::
 
 ::: figure fig:ftgt-galois-diamond {fig=a5-ftgt-galois-diamond width=0.95}
-Bốn điều kiện của @thm:ftgt-galois-equiv và chu trình các phép kéo theo trong chứng minh của nó. Mỗi mũi tên dùng một kết quả trước đó. Chặn trên của số tự đẳng cấu cho (a) ⇒ (c), và định lý Artin cho (c) ⇒ (d). Một tích trên một quỹ đạo cho (d) ⇒ (b), và tích các đa thức tối tiểu cho (b) ⇒ (a).
+Bốn điều kiện của @thm:ftgt-galois-equiv và chu trình các phép kéo theo trong chứng minh của nó. Mỗi mũi tên dùng một kết quả trước đó. Cận trên của số tự đẳng cấu cho (a) ⇒ (c), và định lý Artin cho (c) ⇒ (d). Một tích trên một quỹ đạo cho (d) ⇒ (b), và tích các đa thức tối tiểu cho (b) ⇒ (a).
 :::
 
 Mỗi điều kiện có ích lợi riêng. Điều kiện (a) là cách các mở rộng Galois được dựng: lấy một đa thức có các nghiệm phân biệt và ghép chúng vào. Điều kiện (c) là một phép đếm, và dễ kiểm tra nhất trong các ví dụ. Điều kiện (d) nói rằng một phần tử được mọi tự đẳng cấu giữ cố định thì nằm trong $K$, đây là cách người ta chứng minh một số là hữu tỉ. Trong đặc số 0, mọi mở rộng đều tách được, nên ở đó “Galois” có nghĩa là “chuẩn tắc”.

@@ -21,12 +21,12 @@ Học xong chương này, bạn có thể:
 - phát biểu mô hình của số học dấu phẩy động, và chặn sai số làm tròn của một tích vô hướng;
 - phân biệt sai số tiến với sai số ngược, và đánh giá một thuật toán qua sai số ngược của nó và số điều kiện;
 - đưa một ma trận về dạng Hessenberg và chạy thuật toán QR có dịch;
-- dựng một không gian con Krylov bằng phương pháp Arnoldi và phương pháp Lanczos, và giải một hệ xác định dương bằng phương pháp gradient liên hợp với một chặn cho sai số;
+- dựng một không gian con Krylov bằng phương pháp Arnoldi và phương pháp Lanczos, và giải một hệ xác định dương bằng phương pháp gradient liên hợp với một cận cho sai số;
 - tìm một phân tích giá trị kỳ dị xấp xỉ của một ma trận lớn bằng cách lấy mẫu ngẫu nhiên;
 - chọn tập sách tiếp theo để đọc sau A2.
 
 ## Kiến thức cần có
 
-Từ N1 bạn cần số dấu phẩy động và chặn làm tròn $\operatorname{fl}(x) = x(1 + \delta)$, $\lvert \delta \rvert \le u$ (@def:num-float, @prop:num-rounding, @rem:num-ieee). Từ A1 bạn cần [[round-off-error|sai số làm tròn]] và [[partial-pivoting|chọn trụ một phần]], phân tích LU và phân tích QR (@alg:lu, @thm:qr), phép phản xạ Householder (@def:householder-reflection, @alg:householder-qr), và phương pháp lũy thừa (@alg:power-method, @prop:power-method). Bạn cũng cần các ma trận [[positive-definite|xác định dương]] (@def:positive-definite) và phân tích giá trị kỳ dị cùng định lý Eckart và Young (@thm:svd, @thm:eckart-young).
+Từ N1 bạn cần số dấu phẩy động và cận làm tròn $\operatorname{fl}(x) = x(1 + \delta)$, $\lvert \delta \rvert \le u$ (@def:num-float, @prop:num-rounding, @rem:num-ieee). Từ A1 bạn cần [[round-off-error|sai số làm tròn]] và [[partial-pivoting|chọn trụ một phần]], phân tích LU và phân tích QR (@alg:lu, @thm:qr), phép phản xạ Householder (@def:householder-reflection, @alg:householder-qr), và phương pháp lũy thừa (@alg:power-method, @prop:power-method). Bạn cũng cần các ma trận [[positive-definite|xác định dương]] (@def:positive-definite) và phân tích giá trị kỳ dị cùng định lý Eckart và Young (@thm:svd, @thm:eckart-young).
 
 Từ Chương 13 bạn cần các chuẩn toán tử, số điều kiện của một hệ tuyến tính và sai số ngược của một nghiệm (@thm:man-perturbation, @prop:man-backward-error), và tính xen kẽ của các trị riêng (@cor:man-interlacing).

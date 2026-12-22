@@ -162,7 +162,7 @@ Phần 2 cho $\det(sS_1 + uS_2) = -s^2 - u^2$, khác không với $(s, u) \ne (0
 :::
 
 ::: hint exr:tp-winograd
-Nguồn: S. Winograd, On multiplication of 2 × 2 matrices [@winograd1971]. J. Landsberg trình bày một cách hiện đại về kết quả này và về các chặn dưới cho các ma trận lớn hơn [@landsberg2012, Chapter 11].
+Nguồn: S. Winograd, On multiplication of 2 × 2 matrices [@winograd1971]. J. Landsberg trình bày một cách hiện đại về kết quả này và về các cận dưới cho các ma trận lớn hơn [@landsberg2012, Chapter 11].
 :::
 
 ::: hint exr:tp-alphatensor

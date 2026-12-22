@@ -18,7 +18,7 @@ gồm các tự đẳng cấu trường của $L$ giữ cố định mọi phầ
 
 Cái tên chủ yếu được dùng khi $L/K$ là một mở rộng Galois, định nghĩa ở @sec:ftgt-galois, và một số sách chỉ dùng nó cho trường hợp đó. Với các mở rộng khác, nhóm quá nhỏ để nói được nhiều. Với $L = \mathbb{Q}(\sqrt[3]{2})$, nhóm là tầm thường (@ex:splf-cbrt2-trivial), dù $[L : \mathbb{Q}] = 3$. Theo @prop:sepn-aut-equality, luôn có $\lvert\operatorname{Gal}(L/K)\rvert \le [L : K]$, với dấu bằng đúng khi $L/K$ chuẩn tắc và tách được.
 
-Một phần tử của $\operatorname{Gal}(L/K)$ là một ánh xạ tuyến tính của $L$ xem như một không gian vectơ trên $K$, vì nó giữ cố định các vô hướng. Nó cũng bảo toàn tích. Vậy nó vừa là một tự đẳng cấu vành vừa là một ánh xạ $K$-tuyến tính, và cả hai cách nhìn đều hữu ích. Cách nhìn tuyến tính cho chặn $\lvert\operatorname{Gal}(L/K)\rvert \le [L : K]$ một chứng minh thứ hai, bằng định lý Dedekind về tính độc lập (@exr:ftgt-dedekind-embeddings).
+Một phần tử của $\operatorname{Gal}(L/K)$ là một ánh xạ tuyến tính của $L$ xem như một không gian vectơ trên $K$, vì nó giữ cố định các vô hướng. Nó cũng bảo toàn tích. Vậy nó vừa là một tự đẳng cấu vành vừa là một ánh xạ $K$-tuyến tính, và cả hai cách nhìn đều hữu ích. Cách nhìn tuyến tính cho cận $\lvert\operatorname{Gal}(L/K)\rvert \le [L : K]$ một chứng minh thứ hai, bằng định lý Dedekind về tính độc lập (@exr:ftgt-dedekind-embeddings).
 
 ## Nhóm của một đa thức
 

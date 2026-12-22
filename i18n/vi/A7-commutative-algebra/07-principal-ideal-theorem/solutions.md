@@ -120,8 +120,8 @@ Theo A4, @prop:ufd-prime-criterion, $A$ là một miền phân tích duy nhất.
 
 ::: solution exr:kpit-polynomial-bound
 1. Theo @thm:lclz-fibre, các iđêan nguyên tố của $A[x]$ nằm trên một iđêan nguyên tố $\mathfrak{p}$ của $A$ tương ứng, kể cả quan hệ bao hàm, với các iđêan nguyên tố của $A[x] \otimes_A k(\mathfrak{p}) \cong k(\mathfrak{p})[x]$. Đây là một miền iđêan chính, và các xích của nó có nhiều nhất hai iđêan nguyên tố.
-2. Chặn dưới trong chứng minh của @thm:kpit-polynomial đúng với mọi vành. Giả sử $\dim A = r$ hữu hạn. Một xích gồm $m + 1$ iđêan nguyên tố của $A[x]$ co về nhiều nhất $r + 1$ iđêan nguyên tố phân biệt của $A$, vì các co này lập thành một xích. Theo phần 1, mỗi iđêan đó là co của nhiều nhất hai iđêan nguyên tố của xích. Vậy $m + 1 \le 2(r + 1)$, và $m \le 2r + 1$. Nếu $\dim A = \infty$ thì không có gì phải chứng minh.
-3. Chỉ có chặn trên dùng đến giả thiết đó. Nó cần @cor:kpit-local-finite cho độ cao hữu hạn $d$ và @thm:kpit-converse trong vành địa phương Noether $A_{\mathfrak{p}}$. Nó cũng cần @thm:kpit-height trong $A_{\mathfrak{p}}[x]$, vành này là Noether theo A4, @thm:noeth-hilbert-basis.
+2. Cận dưới trong chứng minh của @thm:kpit-polynomial đúng với mọi vành. Giả sử $\dim A = r$ hữu hạn. Một xích gồm $m + 1$ iđêan nguyên tố của $A[x]$ co về nhiều nhất $r + 1$ iđêan nguyên tố phân biệt của $A$, vì các co này lập thành một xích. Theo phần 1, mỗi iđêan đó là co của nhiều nhất hai iđêan nguyên tố của xích. Vậy $m + 1 \le 2(r + 1)$, và $m \le 2r + 1$. Nếu $\dim A = \infty$ thì không có gì phải chứng minh.
+3. Chỉ có cận trên dùng đến giả thiết đó. Nó cần @cor:kpit-local-finite cho độ cao hữu hạn $d$ và @thm:kpit-converse trong vành địa phương Noether $A_{\mathfrak{p}}$. Nó cũng cần @thm:kpit-height trong $A_{\mathfrak{p}}[x]$, vành này là Noether theo A4, @thm:noeth-hilbert-basis.
 :::
 
 ::: solution exr:kpit-nagata

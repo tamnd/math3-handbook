@@ -32,7 +32,7 @@ Cho $d \mid n$ với $d < n$. Các nhân tử $\Phi_e$ của $t^d - 1$ có $e \m
 $$ \frac{t^n - 1}{t^d - 1} = \Phi_n(t) \cdot \prod_{e \mid n,\ e \nmid d,\ e < n} \Phi_e(t) , $$
 và $\Phi_n(q)$ chia hết số nguyên $(q^n - 1)/(q^d - 1)$. Nó cũng chia hết $q^n - 1$. Theo @eq:csa-class-equation, số nguyên $\Phi_n(q)$ chia hết $q - 1$.
 
-**Bước 4: chặn.** Cho $n \geq 2$, và cho $\zeta \neq 1$ có $|\zeta| = 1$. Khi đó $\operatorname{Re} \zeta < 1$, và $|q - \zeta|^2 = q^2 - 2q \operatorname{Re}\zeta + 1 > (q - 1)^2$. Vậy $|\Phi_n(q)|$ là một tích các nhân tử lớn hơn $q - 1 \geq 1$, và $|\Phi_n(q)| > q - 1$. Điều này mâu thuẫn với Bước 3. Vậy $n = 1$ và $D = Z$.
+**Bước 4: cận.** Cho $n \geq 2$, và cho $\zeta \neq 1$ có $|\zeta| = 1$. Khi đó $\operatorname{Re} \zeta < 1$, và $|q - \zeta|^2 = q^2 - 2q \operatorname{Re}\zeta + 1 > (q - 1)^2$. Vậy $|\Phi_n(q)|$ là một tích các nhân tử lớn hơn $q - 1 \geq 1$, và $|\Phi_n(q)| > q - 1$. Điều này mâu thuẫn với Bước 3. Vậy $n = 1$ và $D = Z$.
 
 ::: example ex:csa-class-equation (Một phương trình lớp không thể đúng)
 Giả sử có một vành chia có tâm $\mathbb{F}_2$ và có $2^6 = 64$ phần tử. Các giá trị có thể của $d_i$ là $2$ và $3$, nên @eq:csa-class-equation sẽ có dạng $63 = 1 + 21a + 9b$ với các số nguyên $a, b \geq 0$. Ở đây $\Phi_6(t) = t^2 - t + 1$ và $\Phi_6(2) = 3$. Số $3$ chia hết $63$, $21$ và $9$, nên nó sẽ chia hết $1$. Không có vành nào như vậy.

@@ -18,7 +18,7 @@ reviewed_by: ""
 - Phép co $\alpha \otimes v \mapsto \alpha(v)$ cho vết mà không cần cơ sở (@def:tp-contraction, @prop:tp-trace-contraction), và phép hợp thành các ánh xạ cũng là một phép co.
 - Phức hóa $V_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{R}} V$ là một không gian phức có cùng số chiều với $V$, và $T_{\mathbb{C}} = \mathrm{id} \otimes T$ có cùng ma trận với $T$ (@def:tp-complexification, @prop:tp-complex-basis). Một vectơ riêng $x + iy$ ứng với một trị riêng không thực $a + ib$ cho một mặt phẳng thực mà trên đó $T$ tác động bởi $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ (@prop:tp-real-plane).
 - Một ánh xạ song tuyến tính là một tensor trong $U^{*} \otimes V^{*} \otimes W$, và hạng của nó là số nhỏ nhất các tích mà một thuật toán song tuyến tính cần (@eq:tp-bilinear-algorithm). Bảy tích của Strassen cho thấy tensor $\langle 2, 2, 2 \rangle$ của phép nhân ma trận $2 \times 2$ có hạng không quá 7 (@prop:tp-strassen); Winograd đã chứng minh nó đúng bằng 7.
-- Áp dụng cho các khối, đẳng thức Strassen nhân các ma trận $n \times n$ bằng $O(n^{\log_2 7})$ phép tính (@alg:tp-strassen). Mọi chặn cho hạng của $\langle m, m, m \rangle$ đều chặn số mũ $\omega$ (@def:tp-omega, @thm:tp-rank-omega). Các chặn tốt nhất được biết hiện nay là $2 \le \omega < 2.3716$.
+- Áp dụng cho các khối, đẳng thức Strassen nhân các ma trận $n \times n$ bằng $O(n^{\log_2 7})$ phép tính (@alg:tp-strassen). Mọi cận cho hạng của $\langle m, m, m \rangle$ đều chặn số mũ $\omega$ (@def:tp-omega, @thm:tp-rank-omega). Các cận tốt nhất được biết hiện nay là $2 \le \omega < 2.3716$.
 
 ## Ký hiệu
 

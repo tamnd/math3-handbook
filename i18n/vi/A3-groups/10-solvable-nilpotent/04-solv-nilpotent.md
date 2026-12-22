@@ -120,7 +120,7 @@ Mọi $p$-nhóm hữu hạn đều lũy linh.
 Cho $G$ là một nhóm cấp $p^n$. Giả sử $Z_i \neq G$. Khi đó $G/Z_i$ là một $p$-nhóm có nhiều hơn một phần tử, nên tâm $Z_{i+1}/Z_i$ của nó không tầm thường (@prop:act-p-group-center), và $Z_{i+1} \supsetneq Z_i$. Dãy tâm trên tăng ngặt cho đến khi nó đạt tới $G$, và $G$ hữu hạn, nên $Z_c = G$ với một $c$ nào đó.
 :::
 
-Chứng minh cũng cho một chặn của lớp. Cho $|G| = p^n$ với $n \geq 2$, và cho $G$ có lớp $c \geq 2$. Nhóm thương $G/Z_{c-1}$ là nhóm thương của $G/Z_{c-2}$ theo tâm của nó. Nếu nó cyclic, thì $G/Z_{c-2}$ sẽ là abel (@exr:hom-center-cyclic-quotient), và $Z_{c-1}$ sẽ là toàn bộ $G$. Vậy $G/Z_{c-1}$ có cấp ít nhất $p^2$, và mỗi bước trong $c - 1$ bước bên dưới nó có chỉ số ít nhất $p$. Do đó $c \leq n - 1$.
+Chứng minh cũng cho một cận của lớp. Cho $|G| = p^n$ với $n \geq 2$, và cho $G$ có lớp $c \geq 2$. Nhóm thương $G/Z_{c-1}$ là nhóm thương của $G/Z_{c-2}$ theo tâm của nó. Nếu nó cyclic, thì $G/Z_{c-2}$ sẽ là abel (@exr:hom-center-cyclic-quotient), và $Z_{c-1}$ sẽ là toàn bộ $G$. Vậy $G/Z_{c-1}$ có cấp ít nhất $p^2$, và mỗi bước trong $c - 1$ bước bên dưới nó có chỉ số ít nhất $p$. Do đó $c \leq n - 1$.
 
 ::: check chk:solv-nilpotent
 1. Hãy tìm dãy tâm dưới và dãy tâm trên của $D_4$.
