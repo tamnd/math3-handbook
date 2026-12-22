@@ -82,7 +82,7 @@ Remak chứng minh rằng $\lvert d_K\rvert$ bị chặn bởi một hàm của 
 :::
 
 ::: exercise exr:unth-pure-table {level=2 compute=true}
-Tính phần tử khả nghịch cơ bản và số điều chỉnh của $\mathbb{Q}(\sqrt[3]m)$ với mọi $m$ không có nhân tử lập phương với $2 \leq m \leq 30$. $m$ nào có số điều chỉnh nhỏ nhất, và số nào có số điều chỉnh lớn nhất? Với những $m$ nào thì cận $\varepsilon \leq A_K^2$ chứng minh ngay rằng phần tử khả nghịch là cơ bản? Phép tìm kiếm của @alg:unth-cubic quá chậm với $m = 29$. Ở đó, hãy rút gọn một cơ sở của dàn $j_K(\mathcal{O}_K)$ sau khi co giãn tọa độ thực với hệ số $e^{-s}$ và tọa độ phức với hệ số $e^{s/2}$, với $s$ tăng dần.
+Tính phần tử khả nghịch cơ bản và số điều chỉnh của $\mathbb{Q}(\sqrt[3]m)$ với mọi $m$ không có ước lập phương với $2 \leq m \leq 30$. $m$ nào có số điều chỉnh nhỏ nhất, và số nào có số điều chỉnh lớn nhất? Với những $m$ nào thì cận $\varepsilon \leq A_K^2$ chứng minh ngay rằng phần tử khả nghịch là cơ bản? Phép tìm kiếm của @alg:unth-cubic quá chậm với $m = 29$. Ở đó, hãy rút gọn một cơ sở của dàn $j_K(\mathcal{O}_K)$ sau khi co giãn tọa độ thực với hệ số $e^{-s}$ và tọa độ phức với hệ số $e^{s/2}$, với $s$ tăng dần.
 :::
 
 ::: exercise exr:unth-lean {level=2 lean=true}
