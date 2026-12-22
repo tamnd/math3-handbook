@@ -62,8 +62,8 @@ Các nón biến một câu hỏi về $\mathbb{P}^n$ thành một câu hỏi v�
 :::
 
 ::: proof
-1. Một hằng số khác không trong $J$ cho $J = S$. Vậy mọi phần tử của $J$ có số hạng hằng $0$, vì $J$ là thuần nhất, và $0 \in V_{\mathrm{aff}}(J)$. Với $a \ne 0$, mọi phần tử của $J$ triệt tiêu tại $a$ khi và chỉ khi mọi dạng trong $J$ triệt tiêu tại đó, nghĩa là $[a] \in V(J)$.
-2. Cho $J$ là iđêan của một tập các dạng xác định $X$. Vì $X \ne \emptyset$, $J \ne S$, và theo phần 1 $C(X)$ là một đa tạp afin. Các đa thức trong $I(X)$ là các đa thức triệt tiêu trên $C(X)$ bỏ đi $0$. Ta phải thấy rằng chúng cũng triệt tiêu tại $0$. Cho $f \in I(X)$. Vì $I(X)$ là thuần nhất, nó chứa số hạng hằng của $f$. Một hằng số triệt tiêu tại một điểm của $X$ thì bằng $0$, và $X$ có một điểm. Vậy $f(0) = 0$.
+1. Một hằng số khác không trong $J$ cho $J = S$. Vậy mọi phần tử của $J$ có hạng tử tự do $0$, vì $J$ là thuần nhất, và $0 \in V_{\mathrm{aff}}(J)$. Với $a \ne 0$, mọi phần tử của $J$ triệt tiêu tại $a$ khi và chỉ khi mọi dạng trong $J$ triệt tiêu tại đó, nghĩa là $[a] \in V(J)$.
+2. Cho $J$ là iđêan của một tập các dạng xác định $X$. Vì $X \ne \emptyset$, $J \ne S$, và theo phần 1 $C(X)$ là một đa tạp afin. Các đa thức trong $I(X)$ là các đa thức triệt tiêu trên $C(X)$ bỏ đi $0$. Ta phải thấy rằng chúng cũng triệt tiêu tại $0$. Cho $f \in I(X)$. Vì $I(X)$ là thuần nhất, nó chứa hạng tử tự do của $f$. Một hằng số triệt tiêu tại một điểm của $X$ thì bằng $0$, và $X$ có một điểm. Vậy $f(0) = 0$.
 :::
 
 ## Tôpô

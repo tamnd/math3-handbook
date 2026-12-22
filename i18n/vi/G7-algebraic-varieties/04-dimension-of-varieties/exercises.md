@@ -55,7 +55,7 @@ Chứng minh @cor:vdim-semicontinuous. *Gợi ý:* với phần 1 hãy đưa v�
 :::
 
 ::: exercise exr:vdim-nilpotent {level=3}
-Cho $N \subseteq \mathbb{A}^{n^2}$ là tập các ma trận lũy linh $n \times n$. Chứng minh rằng $N$ là một đa tạp bất khả quy có số chiều $n^2 - n$. *Gợi ý:* tìm $n$ phương trình cho $N$. Sau đó dùng việc mỗi ma trận lũy linh có dạng $gug^{-1}$ với $g$ khả nghịch và $u$ là tam giác trên chặt.
+Cho $N \subseteq \mathbb{A}^{n^2}$ là tập các ma trận lũy linh $n \times n$. Chứng minh rằng $N$ là một đa tạp bất khả quy có số chiều $n^2 - n$. *Gợi ý:* tìm $n$ phương trình cho $N$. Sau đó dùng việc mỗi ma trận lũy linh có dạng $gug^{-1}$ với $g$ khả nghịch và $u$ là tam giác trên ngặt.
 :::
 
 ::: exercise exr:vdim-linear-subspace {level=3}

@@ -1,12 +1,12 @@
 ---
-title: "Những gì G7 nhắc lại từ A7 và các tập trước"
+title: "Những gì G7 nhắc lại từ A7 và các cuốn sách trước"
 source: content/G7-algebraic-varieties/00-front/03-g7-recall.md
 source_hash: "cc23c2c8"
 translator: agent
 reviewed_by: ""
 ---
 
-Cuốn sách này không chứng minh lại những gì A7, G1 và phần còn lại của bao đóng của nó đã chứng minh. Trang này liệt kê những gì nó nhắc lại, mỗi nhóm ý tưởng một đoạn ngắn, theo thứ tự các chương dùng chúng lần đầu. Mỗi đoạn nêu các nhãn của những tập trước, nên bạn có thể mở chính định nghĩa hay định lý đó. Các đa tạp trở lại trong nhiều chương nằm ở @sec:g7-how-to-use.
+Cuốn sách này không chứng minh lại những gì đã được chứng minh trong A7, G1 và các cuốn sách khác mà nó dựa vào, trực tiếp hay gián tiếp. Trang này liệt kê những gì nó nhắc lại, mỗi nhóm ý tưởng một đoạn ngắn, theo thứ tự các chương dùng chúng lần đầu. Mỗi đoạn nêu các nhãn của những cuốn sách trước, nên bạn có thể mở chính định nghĩa hay định lý đó. Các đa tạp trở lại trong nhiều chương nằm ở @sec:g7-how-to-use.
 
 ## Dùng từ Chương 1 trở đi
 
@@ -18,7 +18,7 @@ Cuốn sách này không chứng minh lại những gì A7, G1 và phần còn l
 
 **Phân tích duy nhất và iđêan.** Vành đa thức trên một trường với số biến bất kỳ là một miền phân tích duy nhất (@cor:pring-z-ufd), và bổ đề Gauss liên hệ các nhân tử trên một vành với các nhân tử trên trường các thương của nó (@thm:pring-gauss-lemma, @lem:pring-divides-primitive). Với các iđêan đôi một nguyên tố cùng nhau, định lý phần dư Trung Hoa viết một vành thương thành một tích (@thm:rcrt-crt). Các Chương 1 và 7 dùng các nhân tử cho đường cong phẳng, và các Chương 8 và 12 dùng tích các vành.
 
-**Địa phương hóa.** Vành $A_f$ chứa các phân thức $a/f^n$ (@def:lclz-away), và $A_{\mathfrak{p}}$ chứa các phân thức $a/s$ với $s \notin \mathfrak{p}$ (@def:lclz-at-prime). Một ánh xạ từ $A$ biến các mẫu số thành các phần tử khả nghịch thì mở rộng được theo đúng một cách lên các phân thức (@thm:lclz-universal). Chương 1 đọc $A_f$ như các hàm trên tập mở nơi $f \neq 0$, và Chương 3 đọc $A_{\mathfrak{p}}$ như các hàm ở gần một điểm. Để kiểm tra một môđun bằng $0$ hay một dãy là khớp, chỉ cần xét các iđêan tối đại (@prop:lclz-exact-local).
+**Địa phương hóa.** Vành $A_f$ chứa các phân thức $a/f^n$ (@def:lclz-away), và $A_{\mathfrak{p}}$ chứa các phân thức $a/s$ với $s \notin \mathfrak{p}$ (@def:lclz-at-prime). Một ánh xạ từ $A$ biến các mẫu số thành các phần tử khả nghịch thì mở rộng được theo đúng một cách lên các phân thức (@thm:lclz-universal). Chương 1 đọc $A_f$ như các hàm trên tập mở nơi $f \neq 0$, và Chương 3 đọc $A_{\mathfrak{p}}$ như các hàm gần một điểm. Để kiểm tra một môđun bằng $0$ hay một dãy là khớp, chỉ cần xét các iđêan tối đại (@prop:lclz-exact-local).
 
 **Tích tensor của các đại số.** Các tensor $e_i \otimes f_j$ của hai cơ sở tạo thành một cơ sở của tích tensor (@thm:tnsm-free), và tích tensor của hai đại số là một đại số (@thm:tnsm-algebra). Chương 1 dùng vành này cho tích của hai đa tạp.
 
@@ -66,4 +66,4 @@ Cuốn sách này không chứng minh lại những gì A7, G1 và phần còn l
 
 ## Dùng từ Chương 10 trở đi
 
-**Lũy thừa ngoài và tọa độ Plücker.** Một không gian con có số chiều $r$ cho một $r$-vectơ khả phân, sai khác một thừa số khác không (@prop:wedge-subspace). Các tọa độ của nó là các tọa độ Plücker (@def:wedge-decomposable), và với $r = 2$ các hệ thức Plücker quyết định 2-vectơ nào là khả phân (@thm:wedge-decomposable). Chương 10 dựng đa tạp Grassmann từ chúng và dùng nó để tìm các đường thẳng trên các mặt, và Chương 11 bắt đầu từ những đường thẳng này.
+**Lũy thừa ngoài và tọa độ Plücker.** Một không gian con có số chiều $r$ cho một $r$-vectơ khả phân, sai khác một thừa số khác không (@prop:wedge-subspace). Các tọa độ của nó là các tọa độ Plücker (@def:wedge-decomposable), và với $r = 2$ các hệ thức Plücker xác định những 2-vectơ nào khả phân (@thm:wedge-decomposable). Chương 10 dựng đa tạp Grassmann từ chúng và dùng nó để tìm các đường thẳng trên các mặt, và Chương 11 bắt đầu từ những đường thẳng này.

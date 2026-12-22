@@ -81,7 +81,7 @@ Dạng này là $y^2z^3 - x^5$. Với $z = 0$ ta được $x = 0$, vậy $[0 : 1
 1. Chọn tọa độ afin sao cho $p$ là gốc và $L$ là $y = 0$. Khi đó $f = cy^2 + (\text{các số hạng bậc ít nhất } 3)$ với $c \ne 0$. Cho $a$ và $g$ như trong @lem:pcrv-square. Viết $f(x, y) = f(x, 0) + yb(x) + y^2(\cdots)$. Mọi số hạng của $yb(x)$ có bậc ít nhất $3$, vậy $b \in (x^2)$. Ta có $f_y(x, 0) = b(x)$ và $f_y(x, y) = b(x) + y\,(2c + \cdots)$, vậy $a \in (x^2)$ nữa. Do đó
 $$ g = f(x, a) = f(x, 0) + a\,b + a^2(\cdots) \in f(x, 0) + (x^4) . $$
 Cả $g$ và $f(x, 0)$ đều nằm trong $(x^3)$. Vậy $g$ có cấp $3$ khi và chỉ khi $f(x, 0)$ có cấp $3$. Điều kiện thứ nhất nghĩa là kiểu $A_2$ theo chứng minh của @thm:pcrv-double-points: với $g = 0$ điểm này không phải là một điểm lùi, và nếu không thì kiểu của nó là $A_n$ với $n + 1 = \operatorname{ord}(g)$. Điều kiện thứ hai là điều kiện cho $F|_L$.
-2. Lấy $F = y^2z(z - y) - x^4$. Xem như một đa thức theo $x$ trên $k[y, z]$ nó là $-(x^4 - y^2z(z - y))$. Phần tử nguyên tố $z$ chia hết số hạng hằng còn $z^2$ thì không. Vậy $F$ bất khả quy theo tiêu chuẩn Eisenstein. Trong phần $z = 1$ phương trình là $y^2 - y^3 - x^4 = 0$. Gốc tọa độ là một điểm kép với tiếp tuyến duy nhất $y = 0$, và $f(x, 0) = -x^4$ có cấp $4$. Vậy nó không phải là một điểm lùi.
+2. Lấy $F = y^2z(z - y) - x^4$. Xem như một đa thức theo $x$ trên $k[y, z]$ nó là $-(x^4 - y^2z(z - y))$. Phần tử nguyên tố $z$ chia hết hạng tử tự do còn $z^2$ thì không. Vậy $F$ bất khả quy theo tiêu chuẩn Eisenstein. Trong phần $z = 1$ phương trình là $y^2 - y^3 - x^4 = 0$. Gốc tọa độ là một điểm kép với tiếp tuyến duy nhất $y = 0$, và $f(x, 0) = -x^4$ có cấp $4$. Vậy nó không phải là một điểm lùi.
 :::
 
 ::: solution exr:pcrv-product
@@ -123,7 +123,7 @@ Ta dùng quy nạp theo $r$. Với $r = 1$ khẳng định là phần thứ hai 
 
 Chọn một phần afin với $p_1$ là gốc, và đặt $M = (x, y) \subset k[x, y]$. Khi đó $W$ là hạt nhân của ánh xạ tuyến tính
 $$ \rho : W' \to k[x, y]/M^{m_1} , \qquad F \mapsto F(x, y, 1) \bmod M^{m_1} . $$
-Không gian đích có số chiều $\frac{1}{2}m_1(m_1 + 1)$. Vậy chỉ cần $\rho$ là toàn ánh. Với $j \ge 2$ cho $L_j$ là một đường thẳng đi qua $p_j$ không chứa $p_1$. Đặt $G = \prod_{j \ge 2} L_j^{m_j}$, một dạng bậc $s = m_2 + \cdots + m_r$ với $G(p_1) \ne 0$. Với mỗi dạng $H$ bậc $d - s$ tích $GH$ nằm trong $W'$. Theo giả thiết $d - s \ge m_1 - 1$. Vậy các đa thức $H(x, y, 1)$ là mọi đa thức bậc nhiều nhất $d - s$, và chúng cho mọi lớp modulo $M^{m_1}$. Lớp của $G(x, y, 1)$ là một phần tử khả nghịch trong $k[x, y]/M^{m_1}$, vì số hạng hằng của nó khác $0$. Vậy các lớp của các tích $GH$ cũng là mọi lớp, và $\rho$ là toàn ánh.
+Không gian đích có số chiều $\frac{1}{2}m_1(m_1 + 1)$. Vậy chỉ cần $\rho$ là toàn ánh. Với $j \ge 2$ cho $L_j$ là một đường thẳng đi qua $p_j$ không chứa $p_1$. Đặt $G = \prod_{j \ge 2} L_j^{m_j}$, một dạng bậc $s = m_2 + \cdots + m_r$ với $G(p_1) \ne 0$. Với mỗi dạng $H$ bậc $d - s$ tích $GH$ nằm trong $W'$. Theo giả thiết $d - s \ge m_1 - 1$. Vậy các đa thức $H(x, y, 1)$ là mọi đa thức bậc nhiều nhất $d - s$, và chúng cho mọi lớp modulo $M^{m_1}$. Lớp của $G(x, y, 1)$ là một phần tử khả nghịch trong $k[x, y]/M^{m_1}$, vì hạng tử tự do của nó khác $0$. Vậy các lớp của các tích $GH$ cũng là mọi lớp, và $\rho$ là toàn ánh.
 
 Với cận này lấy hai điểm với $m_1 = m_2 = 2$. Cận là $d \ge 3$, và với $d = 2$ đối chiều là $5$ chứ không phải $6$ theo @pit:pcrv-dependent.
 :::
@@ -204,7 +204,7 @@ Một điểm kỳ dị của $y^2 = f(x)$ là một điểm $(r, 0)$ với mộ
 | --- | --- | --- | --- | --- | --- |
 | Số cặp | $14406$ | $2058$ | $294$ | $42$ | $7$ |
 
-Để có công thức viết $f = (x - r)^mh$ với một $h$ monic bậc $6 - m$ và $h(r) \ne 0$. Có $7$ cách chọn $r$. Với $m < 6$ các giá trị $h(r)$ của $7^{6 - m}$ đa thức monic $h$ được phân bố đều, vì số hạng hằng là tự do. Vậy $6 \cdot 7^{5 - m}$ trong số đó có $h(r) \ne 0$. Điều này cho $7 \cdot 6 \cdot 7^{5 - m} = 6 \cdot 7^{6 - m}$ cặp cho kiểu $A_{m - 1}$. Với $m = 6$ ta có $h = 1$ và $7$ cặp.
+Để có công thức viết $f = (x - r)^mh$ với một $h$ monic bậc $6 - m$ và $h(r) \ne 0$. Có $7$ cách chọn $r$. Với $m < 6$ các giá trị $h(r)$ của $7^{6 - m}$ đa thức monic $h$ được phân bố đều, vì hạng tử tự do có thể chọn tùy ý. Vậy $6 \cdot 7^{5 - m}$ trong số đó có $h(r) \ne 0$. Điều này cho $7 \cdot 6 \cdot 7^{5 - m} = 6 \cdot 7^{6 - m}$ cặp cho kiểu $A_{m - 1}$. Với $m = 6$ ta có $h = 1$ và $7$ cặp.
 :::
 
 ::: solution exr:pcrv-lean
