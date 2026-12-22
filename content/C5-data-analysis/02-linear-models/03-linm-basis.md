@@ -8,6 +8,9 @@ The fuel economy falls fast with the horsepower for small engines and slowly for
 Let $h_1, \ldots, h_M$ be fixed functions of the predictors. A **basis expansion** models the response as $f(x) = \sum_{j=1}^{M} \beta_j h_j(x)$. Its design matrix has the entry $h_j(x_i)$ in row $i$ and column $j$, and the model is a linear regression model in $\beta$.
 :::
 
+::: lean def:linm-basis-expansion
+:::
+
 ## Polynomials
 
 The simplest basis is $1, x, x^2, \ldots, x^d$. Its design is the [[vandermonde-matrix|Vandermonde matrix]] of C1 (@def:itp-vandermonde), with $n$ rows and $d + 1$ columns. @fig:linm-polynomial fits the fuel economy against the horsepower by polynomials of degree 1, 2, 5 and 10.
@@ -61,6 +64,9 @@ A better basis is local. A piecewise linear fit with a bend at each knot $\xi_j$
 
 ::: definition def:linm-regression-spline (Regression spline)
 Let $a < \xi_1 < \cdots < \xi_K < b$ be knots, put $\xi_0 = a$ and $\xi_{K+1} = b$, and let $k \ge 1$. A spline of degree $k$ with these knots is a function on $[a, b]$ that is a polynomial of degree at most $k$ on each interval $[\xi_j, \xi_{j+1}]$ and has $k - 1$ continuous derivatives at each knot. A **regression spline** is a spline fitted to data by least squares, with the knots fixed in advance.
+:::
+
+::: lean def:linm-regression-spline
 :::
 
 For $k = 3$ these are the [[cubic-spline|cubic splines]] of C1 (@def:itp-spline), which put a knot at each data point. A regression spline has few knots.

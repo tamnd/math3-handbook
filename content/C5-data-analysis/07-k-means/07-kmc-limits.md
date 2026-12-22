@@ -16,6 +16,9 @@ Let $S$ be a set of $n \ge 2$ points. A distance function on $S$ gives each pair
 For $n \ge 2$, no clustering function on a set of $n$ points is scale invariant, rich and consistent.
 :::
 
+::: lean thm:kmc-kleinberg
+:::
+
 We state the theorem without proof, and @exr:kmc-kleinberg follows the proof. Kleinberg shows with single linkage and three rules for when to stop merging that each two of the properties can hold together. Stopping at $k$ clusters gives scale invariance and consistency, but not richness, since the number of clusters is fixed. Merging only pairs closer than a fixed $r$ gives richness and consistency, but not scale invariance. Merging only pairs closer than $\alpha$ times the largest distance gives scale invariance and richness, but not consistency.
 
 So each method gives up one property. k-means with a fixed $k$ is not rich, and Kleinberg also shows that it is not consistent in general: moving the clusters apart can change the best partition.

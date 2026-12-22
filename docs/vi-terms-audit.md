@@ -1038,6 +1038,31 @@ P4 Chapter 1 (the Kolmogorov extension theorem) chose these words. Separable sta
 | red ball, black ball; draw; run (of a simulation) | bi đỏ, bi đen; lần rút; lần chạy |
 | Go test | phép thử Go |
 
+P4 Chapter 2 (Markov chains on a countable set) chose these words. The registry gives thời điểm chạm, thời điểm quay lại đầu tiên, chuyến đi của xích, độ đo bất biến của xích, trạng thái hồi quy không, công thức Kac and định lý ergodic cho xích Markov. Aperiodic is không tuần hoàn, and a class of a periodic chain is a lớp tuần hoàn.
+
+| English | Vietnamese |
+| --- | --- |
+| irreducible, transient, recurrent | tối giản, tạm thời, hồi quy |
+| positive recurrent, null recurrent | hồi quy dương, hồi quy không |
+| aperiodic, period, cyclic class | không tuần hoàn, chu kỳ, lớp tuần hoàn |
+| closed class, communicating class | lớp đóng, lớp liên thông |
+| reflected walk, birth-death chain, Ehrenfest chain | bước ngẫu nhiên phản xạ, xích sinh tử, xích Ehrenfest |
+| coupling, total variation distance, detailed balance | ghép cặp, khoảng cách biến phân toàn phần, cân bằng chi tiết |
+| strong Markov property, Birkhoff average | tính Markov mạnh, trung bình Birkhoff |
+| wet day, dry day, weather station | ngày mưa, ngày khô, trạm |
+
+P4 Chapter 3 (harmonic functions, martingales and Foster-Lyapunov criteria) chose these words. The registry gives hàm điều hòa của xích, nghiệm không âm nhỏ nhất, hàm siêu điều hòa của xích, tính chất Liouville của xích, độ trôi của hàm and tiêu chuẩn Foster-Lyapunov. The queue words follow the P3 table: hàng chờ, cường độ tải. A hitting time stays thời điểm chạm, but a mean hitting time is thời gian chạm trung bình, since a mean is a length of time.
+
+| English | Vietnamese |
+| --- | --- |
+| hitting probability, mean hitting time | xác suất chạm, thời gian chạm trung bình |
+| drift condition, geometric drift, geometric rate | điều kiện độ trôi, độ trôi hình học, tốc độ hình học |
+| Foster's criterion, comparison theorem, stationary mean | tiêu chuẩn Foster, định lý so sánh, trung bình dừng |
+| exponential tail, harmonic power, critical value | đuôi mũ, lũy thừa điều hòa, giá trị tới hạn |
+| Doob's convergence theorem, deterministic chain | định lý hội tụ Doob, xích tất định |
+| homogeneous of degree, unit sphere, concave | thuần nhất bậc, mặt cầu đơn vị, lõm |
+| test function, Lyapunov function | hàm thử, hàm Lyapunov |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.
