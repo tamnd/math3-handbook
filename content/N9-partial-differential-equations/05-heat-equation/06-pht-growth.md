@@ -47,30 +47,34 @@ Let $u$ solve the heat equation on $\mathbb{R} \times [0, T]$ with $u(x, 0) = 0$
 
 Now we can answer the question of Chapter 1 for the heat equation: is the Cauchy problem well posed? One must say for which data and in which class of solutions. Here is a statement with both. Let $0 < T < T_a = \frac{1}{4a}$, with $T_a = \infty$ for $a = 0$.
 
-*Data.* $g$ is continuous on $\mathbb{R}^n$ with $|g(x)| \le A e^{a|x|^2}$ for some $A$, and $f$ is as in @thm:pht-duhamel.
+*Data.* $g$ is continuous on $\mathbb{R}^n$ with $|g(x)| \le A e^{a|x|^2}$ for some $A$.
 
 *Solutions.* Let $\mathcal{E}_T$ be the set of all functions $u$ that are continuous on $\mathbb{R}^n \times [0, T]$, have continuous derivatives $u_t$, $u_{x_i}$, $u_{x_i x_j}$ on $\mathbb{R}^n \times (0, T]$, and satisfy a bound $|u(x, t)| \le B e^{b|x|^2}$ on $\mathbb{R}^n \times [0, T]$. The constants $B$ and $b$ may depend on $u$.
 
 ::: corollary cor:pht-well-posed (The Cauchy problem for the heat equation)
-For $g$, $f$ and $T$ as above, the problem
-$$ u_t = \Delta u + f \ \text{ on } \mathbb{R}^n \times (0, T] , \qquad u(x, 0) = g(x) $$
-has exactly one solution in the class $\mathcal{E}_T$, and @eq:pht-full-solution gives it. The solution depends continuously on the data: let $u_1, u_2$ be the solutions for $(g_1, f_1)$ and $(g_2, f_2)$.
+For $g$ and $T$ as above, the problem
+$$ u_t = \Delta u \ \text{ on } \mathbb{R}^n \times (0, T] , \qquad u(x, 0) = g(x) $$
+has exactly one solution in the class $\mathcal{E}_T$, and @eq:pht-solution gives it for $t > 0$. The solution depends continuously on the data: let $u_1, u_2$ be the solutions for $g_1$ and $g_2$.
 
 1. If $\sup |g_1 - g_2|$ is finite, then on $\mathbb{R}^n \times [0, T]$
-$$ |u_1 - u_2| \le \sup |g_1 - g_2| + T \sup |f_1 - f_2| . $$ {#eq:pht-stability}
-2. If $f_1 = f_2$ and $|g_1(x) - g_2(x)| \le \delta e^{a|x|^2}$ for all $x$, then
+$$ |u_1 - u_2| \le \sup |g_1 - g_2| . $$ {#eq:pht-stability}
+2. If $|g_1(x) - g_2(x)| \le \delta e^{a|x|^2}$ for all $x$, then
 $$ |u_1(x, t) - u_2(x, t)| \le \delta \, (1 - 4at)^{-n/2} \exp\Big( \frac{a|x|^2}{1 - 4at} \Big) , \qquad 0 \le t \le T . $$ {#eq:pht-stability-weight}
 :::
 
 ::: proof
-Existence. Let $u$ be given by @eq:pht-full-solution. The first term is continuous on $\mathbb{R}^n \times [0, T]$, smooth for $t > 0$, solves the equation without a source, and is $g$ at $t = 0$, by @thm:pht-cauchy. By @eq:pht-solution-growth it is at most $B e^{b|x|^2}$, with $b = \frac{a}{1 - 4aT}$ and $B = A(1 - 4aT)^{-n/2}$. The second term is a solution with the source $f$ and the start $0$, and it is at most $T \sup |f|$, by @thm:pht-duhamel. So $u \in \mathcal{E}_T$.
+Existence. Let $u$ be given by @eq:pht-solution for $t > 0$, and let $u(x, 0) = g(x)$. By @thm:pht-cauchy it is continuous on $\mathbb{R}^n \times [0, T]$, smooth for $t > 0$, and solves the equation. By @eq:pht-solution-growth $|u|$ is at most $B e^{b|x|^2}$, with $b = \frac{a}{1 - 4aT}$ and $B = A(1 - 4aT)^{-n/2}$. So $u \in \mathcal{E}_T$.
 
 Uniqueness. Let $u$ and $\tilde u$ be two solutions in $\mathcal{E}_T$, and let $w = u - \tilde u$. Then $w_t = \Delta w$ and $w(\cdot, 0) = 0$. If $|u| \le B e^{b|x|^2}$ and $|\tilde u| \le \tilde B e^{\tilde b|x|^2}$, then $|w| \le (B + \tilde B) e^{c|x|^2}$ with $c = \max(b, \tilde b, 1)$. So @thm:pht-growth applies to $w$ and to $-w$, and gives $w \le 0$ and $-w \le 0$.
 
-Dependence. By uniqueness $u_1 - u_2$ is given by @eq:pht-full-solution with the data $g_1 - g_2$ and $f_1 - f_2$. The two terms are bounded by part 4 of @thm:pht-cauchy and part 1 of @thm:pht-duhamel. This is @eq:pht-stability, and part 2 is @eq:pht-solution-growth for the data $g_1 - g_2$.
+Dependence. By uniqueness $u_1 - u_2$ is given by @eq:pht-solution with the data $g_1 - g_2$. Part 4 of @thm:pht-cauchy gives @eq:pht-stability, and part 2 is @eq:pht-solution-growth for the data $g_1 - g_2$.
 :::
 
-Take bounded continuous data with the distance $\sup |g_1 - g_2|$, and $f = 0$. Then the Cauchy problem is well posed in the sense of @def:pcl-well-posed for every $T$, and the constant in the estimate is $1$. Data that grow like $e^{a|x|^2}$ have a solution for a finite time only, and @pit:pht-blow-up shows that no better result holds.
+::: remark rem:pht-well-posed-source (With a source)
+With a source $f$ as in @thm:pht-duhamel the result is the same, and @eq:pht-full-solution gives the solution. That theorem bounds the second term by $T \sup |f|$, so $u \in \mathcal{E}_T$. Two solutions with the same source have a difference that solves the equation without a source, so the proof of uniqueness does not change. In @eq:pht-stability the term $T \sup |f_1 - f_2|$ is added on the right side.
+:::
+
+Take bounded continuous data with the distance $\sup |g_1 - g_2|$. Then the Cauchy problem is well posed in the sense of @def:pcl-well-posed for every $T$, and the constant in the estimate is $1$. Data that grow like $e^{a|x|^2}$ have a solution for a finite time only, and @pit:pht-blow-up shows that no better result holds.
 
 The class $\mathcal{E}_T$ belongs to the answer. "Bounded" is a smaller class, and also gives uniqueness. Without any bound on the growth, uniqueness is false.
 
