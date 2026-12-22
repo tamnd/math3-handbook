@@ -117,13 +117,13 @@ The chain goes from $0$ to each state in one step and comes back down to $0$, so
 1. $V(t) = \sum_{n \ge 0} \mathbb{P}(S'_0 + S_n \le t)$. The term $n = 0$ is $G(t)$. In the term $n \ge 1$ condition on $X_1 = x$. It is the term $n - 1$ at $t - x$, so the sum over $n \ge 1$ is $\mathbb{E}[V(t - X) \mathbf{1}_{\{X \le t\}}]$. Also $V(t) \le 1 + U(t)$, so $V$ is locally bounded.
 2. By @prop:renw-equation it is enough that $t / \mu$ is a solution. We have $G(t) = \frac1\mu \int_0^t \mathbb{P}(X > s) \, ds$ and $\mathbb{E}[(t - X)^+] = \int_0^t \mathbb{P}(X \le s) \, ds$. So $G(t) + \frac1\mu \mathbb{E}[(t - X)^+] = \frac1\mu \int_0^t 1 \, ds = \frac t\mu$.
 3. Split by the last $S'_n \le t$. By part 2 the mean number of the $S'_n$ in a Borel set of times is its length over $\mu$. So
-$$ \mathbb{P}(R'_t > r) = \mathbb{P}(S'_0 > t + r) + \frac1\mu \int_0^t \mathbb{P}(X > t + r - s) \, ds = \frac1\mu \int_{t + r}^\infty \mathbb{P}(X > v) \, dv + \frac1\mu \int_r^{t + r} \mathbb{P}(X > v) \, dv . $$
+$$ \begin{aligned} \mathbb{P}(R'_t > r) &= \mathbb{P}(S'_0 > t + r) + \frac1\mu \int_0^t \mathbb{P}(X > t + r - s) \, ds \\ &= \frac1\mu \int_{t + r}^\infty \mathbb{P}(X > v) \, dv + \frac1\mu \int_r^{t + r} \mathbb{P}(X > v) \, dv . \end{aligned} $$
 The sum is $\frac1\mu \int_r^\infty \mathbb{P}(X > v) \, dv = \mathbb{P}(S'_0 > r)$.
 :::
 
 ::: solution exr:renw-blackwell-infinite
 1. Let $p_k > 0$, and suppose that $\liminf_i u_{n_i - k} < \alpha$. Pass to a subsequence with $u_{n_i - k} \to \beta < \alpha$. For each $\varepsilon > 0$ all $u_m$ with $m$ large are at most $\alpha + \varepsilon$, and the terms $p_j u_{n - j}$ with $j$ large have a sum of at most $\varepsilon$. So $\alpha = \lim u_{n_i} \le p_k \beta + (1 - p_k)(\alpha + \varepsilon) + \varepsilon$. For small $\varepsilon$ this is less than $\alpha$, a contradiction. Since $\limsup u_{n_i - k} \le \alpha$, the limit is $\alpha$.
-2. The shifted sequence $n_i - k$ has the same property, so part 1 can be repeated. So $u_{n_i - j} \to \alpha$ for each $j$ that is a sum of numbers $k$ with $p_k > 0$. These $k$ have the greatest common divisor $1$, since the span is $1$. So all large $j$ are such sums (P1, @lem:markov-aperiodic-power).
+2. The shifted sequence $n_i - k$ has the same property, so part 1 can be repeated. So $u_{n_i - j} \to \alpha$ for each $j$ that is a sum of numbers $k$ with $p_k > 0$. These $k$ have the greatest common divisor $1$, since the span is $1$. So all large $j$ are such sums (@lem:markov-aperiodic-power).
 3. The events that $n - j$ is the last renewal time up to $n$, for $j = 0, \ldots, n$, form a partition, and they have the probabilities $u_{n-j} \, \mathbb{P}(X > j)$. Apply this at $n = n_i - j_0$. For each $M$ the terms with $j \le M$ give $\sum_{j \le M} \mathbb{P}(X > j) \, u_{n_i - j_0 - j} \le 1$, and as $i \to \infty$, $\alpha \sum_{j \le M} \mathbb{P}(X > j) \le 1$. The sum tends to $\mu = \infty$ as $M \to \infty$, so $\alpha = 0$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Cường độ thay đổi theo thời gian
 source: content/P4-stochastic-processes/05-poisson-processes/06-ppp-nonhomogeneous.md
-source_hash: "2267959d"
+source_hash: "b6f7c5e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cho $\lambda \colon [0, \infty) \to [0, \infty)$ là đo được, với $m(t) =
 :::
 
 ::: proof
-@exr:ppp-time-change chứng minh phần 1. Với phần 2, lưu ý rằng $m$ liên tục và tăng, với $m(0) = 0$. Với $0 \le y < m(\infty)$, gọi $t$ là số lớn nhất có $m(t) = y$. Khi đó $\{s : m(s) \le y\} = [0, t]$, và khối lượng của nó là $m(t) = y$. Các tập $[0, y]$ tạo thành một π-hệ, nên ảnh của $\lambda(s) \, ds$ qua $m$ là độ đo Lebesgue trên $[0, m(\infty))$, theo N6, @prop:salg-sigma-finite-uniqueness. Nếu $m(\infty) < \infty$ thì tập trên đó $m(s) = m(\infty)$ có khối lượng $0$, nên hầu chắc chắn nó không chứa điểm nào, và ta bỏ nó đi. Bây giờ @thm:ppp-mapping cho khẳng định cần chứng minh. Hàm $m$ bảo toàn thứ tự của các điểm, và các ảnh phân biệt hầu chắc chắn.
+@exr:ppp-time-change chứng minh phần 1. Với phần 2, lưu ý rằng $m$ liên tục và tăng, với $m(0) = 0$. Với $0 \le y < m(\infty)$, gọi $t$ là số lớn nhất có $m(t) = y$. Khi đó $\{s : m(s) \le y\} = [0, t]$, và khối lượng của nó là $m(t) = y$. Các tập $[0, y]$ tạo thành một π-hệ, nên ảnh của $\lambda(s) \, ds$ qua $m$ là độ đo Lebesgue trên $[0, m(\infty))$, theo @prop:salg-sigma-finite-uniqueness. Nếu $m(\infty) < \infty$ thì tập trên đó $m(s) = m(\infty)$ có khối lượng $0$, nên hầu chắc chắn nó không chứa điểm nào, và ta bỏ nó đi. Bây giờ @thm:ppp-mapping cho khẳng định cần chứng minh. Hàm $m$ bảo toàn thứ tự của các điểm, và các ảnh phân biệt hầu chắc chắn.
 :::
 
 Phần 1 cho một cách lấy mẫu thứ hai, bên cạnh @alg:ppp-thin. Phần 2 cho một cách kiểm tra một mô hình: với $m$ đúng, các khoảng cách giữa các giá trị $m(T_i)$ độc lập với phân phối $\operatorname{Exp}(1)$ khi $m(\infty) = \infty$.

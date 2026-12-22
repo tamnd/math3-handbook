@@ -1,7 +1,7 @@
 ---
 title: Tổng số con cháu
 source: content/P4-stochastic-processes/08-branching-processes/05-brp-progeny.md
-source_hash: "81dc6e8d"
+source_hash: "e73ef966"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,10 +63,10 @@ Tổng của các số này là $q$, bằng 1 với $m \le 1$. Với $m < 1$, tr
 :::
 
 ::: proof
-Biến $S_n$ có phân phối Poisson với trung bình $mn$ (P1, @thm:jd-poisson-sum), nên $\frac1n \mathbb{P}(S_n = n - 1) = \frac1n e^{-mn} \frac{(mn)^{n-1}}{(n-1)!}$. Các khẳng định còn lại đúng với tổng số con cháu nói chung.
+Biến $S_n$ có phân phối Poisson với trung bình $mn$ (@thm:jd-poisson-sum), nên $\frac1n \mathbb{P}(S_n = n - 1) = \frac1n e^{-mn} \frac{(mn)^{n-1}}{(n-1)!}$. Các khẳng định còn lại đúng với tổng số con cháu nói chung.
 :::
 
-@fig:brp-borel so sánh phân phối này với các gia đình mô phỏng. Tại $m = 1$ đuôi là đuôi nặng. Công thức Stirling (N1, @thm:stirling) cho $\mathbb{P}(N = n) \approx \frac{1}{\sqrt{2\pi}} n^{-3/2}$ với $n$ lớn. Vậy $N$ hữu hạn hầu chắc chắn, nhưng trung bình của nó vô hạn, và $\mathbb{P}(N > 1000) = 0.0252$.
+@fig:brp-borel so sánh phân phối này với các gia đình mô phỏng. Tại $m = 1$ đuôi là đuôi nặng. Công thức Stirling (@thm:stirling) cho $\mathbb{P}(N = n) \approx \frac{1}{\sqrt{2\pi}} n^{-3/2}$ với $n$ lớn. Vậy $N$ hữu hạn hầu chắc chắn, nhưng trung bình của nó vô hạn, và $\mathbb{P}(N > 1000) = 0.0252$.
 
 ::: figure fig:brp-borel {fig=p4-brp-borel width=1.0 panels=2}
 Phân phối Borel. (a) Với $m = 0.5$: các xác suất của $N = 1, \ldots, 8$ (các thanh) và các tỉ lệ trong 10 000 gia đình mô phỏng (các chấm). (b) Các đuôi $\mathbb{P}(N > n)$ trên các thang lôgarit. Với $m = 0.5$ và $0.9$, các đường cong uốn xuống. Với $m = 1$, đường cong gần như là một đường thẳng có hệ số góc $-\frac12$. Với $m = 1.2$, nó nằm ngang tại $1 - q = 0.314$.

@@ -11,7 +11,7 @@ In the rain chain @eq:cmc-rain-chain, a wet spell is a maximal run of wet days.
 :::
 
 ::: exercise exr:cmc-walk-transient {level=1}
-Let $0 < p < 1$ with $p \ne \frac12$, and let $q = 1 - p$. For the walk on $\mathbb{Z}$ with $P(x, x + 1) = p$ and $P(x, x - 1) = q$, show that $P^{2n}(0, 0) = \binom{2n}{n} (pq)^n \le (4pq)^n$. Deduce with P1, @thm:recurrence-criterion that the walk is transient, without the strong law.
+Let $0 < p < 1$ with $p \ne \frac12$, and let $q = 1 - p$. For the walk on $\mathbb{Z}$ with $P(x, x + 1) = p$ and $P(x, x - 1) = q$, show that $P^{2n}(0, 0) = \binom{2n}{n} (pq)^n \le (4pq)^n$. Deduce with @thm:recurrence-criterion that the walk is transient, without the strong law.
 :::
 
 ::: exercise exr:cmc-two-step {level=1}
@@ -23,7 +23,7 @@ Let $P$ be a chain on a finite set $S$.
 
 1. Show that some state is recurrent.
 2. Show that each closed class is recurrent.
-3. Deduce with @thm:cmc-positive-recurrence and P1, @thm:stationary-exists-unique that an irreducible chain on $S$ is positive recurrent.
+3. Deduce with @thm:cmc-positive-recurrence and @thm:stationary-exists-unique that an irreducible chain on $S$ is positive recurrent.
 :::
 
 ::: exercise exr:cmc-reflected-walk {level=2}
@@ -35,7 +35,7 @@ Let $P$ be the reflected walk @eq:cmc-reflected-walk.
 :::
 
 ::: exercise exr:cmc-ehrenfest {level=3 source=ehrenfest1907}
-In the Ehrenfest chain with $N$ balls, the state is the number of balls in the first urn. At each step one of the $N$ balls is chosen uniformly and moved to the other urn. Its stationary law is $\pi(k) = \binom{N}{k} 2^{-N}$ (P1, @ex:markov-ehrenfest-stationary).
+In the Ehrenfest chain with $N$ balls, the state is the number of balls in the first urn. At each step one of the $N$ balls is chosen uniformly and moved to the other urn. Its stationary law is $\pi(k) = \binom{N}{k} 2^{-N}$ (@ex:markov-ehrenfest-stationary).
 
 1. Find the mean return time to $N$ and to $N/2$, for $N$ even.
 2. For $N = 10$, compare them with the simulated means $1023.0$ over $3000$ returns to $10$ and $4.06$ over $10^5$ returns to $5$.
@@ -66,7 +66,7 @@ Let $P$ be irreducible on $S$.
 Let $P$ be the reflected walk @eq:cmc-reflected-walk with $p < \frac12$, and let $k \ge 1$.
 
 1. Show that before $\tau_0$ the walk from $k$ moves as the walk on $\mathbb{Z}$ with the same steps.
-2. Use Wald's identity (P3, @thm:mart-wald) to show that $\mathbb{E}_k[\tau_0] = k / (1 - 2p)$.
+2. Use Wald's identity (@thm:mart-wald) to show that $\mathbb{E}_k[\tau_0] = k / (1 - 2p)$.
 3. Check that this agrees with @eq:cmc-reflected-m0, and with the $200$ steps of @pit:cmc-slow-start.
 :::
 
@@ -103,7 +103,7 @@ Let $P$ be irreducible and recurrent, positive or null, and fix $x$. Let $V_y(n)
 
 1. Show that $V_y(n) / V_x(n) \to \mu_x(y)$ $\mathbb{P}_x$-almost surely, with the excursion measure @eq:cmc-excursion-measure.
 2. For the simple random walk on $\mathbb{Z}$, deduce that $V_y(n) / V_0(n) \to 1$ for each $y$, although $V_y(n) / n \to 0$.
-3. Let $P$ be null recurrent. Deduce from part 1 that $V_x(n)/n \to 0$ $\mathbb{P}_x$-almost surely, without P3, @prop:slaw-infinite-mean.
+3. Let $P$ be null recurrent. Deduce from part 1 that $V_x(n)/n \to 0$ $\mathbb{P}_x$-almost surely, without @prop:slaw-infinite-mean.
 :::
 
 ::: exercise exr:cmc-doeblin1938 {level=4 source=doeblin1938}
@@ -127,7 +127,7 @@ Use `SimulateWinters`, `Spells` and `Mean` of `examples/P4/chains` with $a = 269
 :::
 
 ::: exercise exr:cmc-lean-reversible {level=2 lean=true}
-Mathlib defines a reversible kernel as `ProbabilityTheory.Kernel.IsReversible`, and proves with `Kernel.IsReversible.invariant` that a reversible measure is invariant. This is P1, @prop:detailed-balance-stationary for kernels. Prove that a reversible measure is invariant for the two-step kernel, and write the invariance as an integral.
+Mathlib defines a reversible kernel as `ProbabilityTheory.Kernel.IsReversible`, and proves with `Kernel.IsReversible.invariant` that a reversible measure is invariant. This is @prop:detailed-balance-stationary for kernels. Prove that a reversible measure is invariant for the two-step kernel, and write the invariance as an integral.
 
 ```lean
 import Mathlib.Probability.Kernel.Invariance

@@ -93,5 +93,5 @@ A plane section of $S$ belongs to a cubic curve through the six points. For a tr
 ::: check chk:cubs-six-points
 1. Six points lie on a conic, no three on a line. Which curve does the map given by the cubics through them send to one point?
 2. Let $u$ be a point outside the six points. Which condition on $u$ says that its image on $S$ lies on none of the $27$ lines?
-3. Which cubic curves through the six points belong to the three lines $a_1$, $b_2$ and $c_{12}$ in one plane?
+3. Which cubic curve through the six points belongs to the three lines $a_1$, $b_2$ and $c_{12}$ in one plane?
 :::

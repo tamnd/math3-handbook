@@ -1,12 +1,12 @@
 ---
 title: Hội tụ về trạng thái cân bằng
 source: content/P4-stochastic-processes/02-countable-chains/07-cmc-convergence.md
-source_hash: "1b75eb70"
+source_hash: "a9dd59d2"
 translator: agent
 reviewed_by: ""
 ---
 
-Định lý ergodic nói về các trung bình dọc theo một quỹ đạo. Định lý hội tụ nói về phân phối của $X_n$ tại một thời điểm lớn. P1 đã chứng minh định lý này cho các xích hữu hạn bằng ghép cặp (P1, @thm:markov-convergence). Cùng phép ghép cặp đó dùng được trên một tập đếm được. Điểm mới là cặp được ghép phải gặp nhau, và trên một tập vô hạn điều này cần tính hồi quy dương.
+Định lý ergodic nói về các trung bình dọc theo một quỹ đạo. Định lý hội tụ nói về phân phối của $X_n$ tại một thời điểm lớn. P1 đã chứng minh định lý này cho các xích hữu hạn bằng ghép cặp (@thm:markov-convergence). Cùng phép ghép cặp đó dùng được trên một tập đếm được. Điểm mới là cặp được ghép phải gặp nhau, và trên một tập vô hạn điều này cần tính hồi quy dương.
 
 ## Xích tích
 
@@ -17,7 +17,7 @@ trên $S \times S$. Khi đó $\tilde P$ tối giản và không tuần hoàn. N�
 :::
 
 ::: proof
-Cố định $x$, $x'$, $y$ và $y'$. Tập $\{n \ge 1 : P^n(x', x') > 0\}$ đóng đối với phép cộng, và ước chung lớn nhất của nó là $1$. Theo P1, @lem:markov-aperiodic-power, tập này chứa mọi $n \ge n_0$, với một $n_0$ nào đó. Chọn $r$ với $P^r(x, x') > 0$. Khi đó $P^{r+n}(x, x') \ge P^r(x, x') P^n(x', x') > 0$ với $n \ge n_0$. Vậy $P^m(x, x') > 0$ với mọi $m$ đủ lớn, và tương tự $P^m(y, y') > 0$ với mọi $m$ đủ lớn. Vì $\tilde P^m((x, y), (x', y')) = P^m(x, x') P^m(y, y')$, đại lượng này dương với mọi $m$ đủ lớn. Vậy $\tilde P$ tối giản, và các thời điểm quay lại một trạng thái của nó bao gồm mọi $m$ đủ lớn, nên nó không tuần hoàn. Cuối cùng
+Cố định $x$, $x'$, $y$ và $y'$. Tập $\{n \ge 1 : P^n(x', x') > 0\}$ đóng đối với phép cộng, và ước chung lớn nhất của nó là $1$. Theo @lem:markov-aperiodic-power, tập này chứa mọi $n \ge n_0$, với một $n_0$ nào đó. Chọn $r$ với $P^r(x, x') > 0$. Khi đó $P^{r+n}(x, x') \ge P^r(x, x') P^n(x', x') > 0$ với $n \ge n_0$. Vậy $P^m(x, x') > 0$ với mọi $m$ đủ lớn, và tương tự $P^m(y, y') > 0$ với mọi $m$ đủ lớn. Vì $\tilde P^m((x, y), (x', y')) = P^m(x, x') P^m(y, y')$, đại lượng này dương với mọi $m$ đủ lớn. Vậy $\tilde P$ tối giản, và các thời điểm quay lại một trạng thái của nó bao gồm mọi $m$ đủ lớn, nên nó không tuần hoàn. Cuối cùng
 $$ \sum_{x, y} \pi(x) \pi(y) P(x, x') P(y, y') = \pi(x') \pi(y') . $$
 :::
 
@@ -34,7 +34,7 @@ Nói riêng, $P^n(x, y) \to \pi(y)$ với mọi $x, y \in S$.
 ::: proof
 Cho $(X_n, Y_n)$ là xích với ma trận $\tilde P$ của @lem:cmc-product-chain và phân phối ban đầu $\mu \otimes \pi$. Khi đó $X$ là một xích với ma trận $P$ xuất phát từ $\mu$. Tương tự, $Y$ là một xích với ma trận $P$ xuất phát từ $\pi$, nên $Y_n$ có phân phối $\pi$ với mỗi $n$. Theo bổ đề, $\tilde P$ tối giản và có một phân phối dừng, nên nó hồi quy dương theo @thm:cmc-positive-recurrence. Cho $T$ là thời điểm $n$ đầu tiên với $X_n = Y_n$. Thời điểm này không vượt quá thời điểm chạm trạng thái $(b, b)$ với một $b$ cố định, và thời điểm chạm đó hữu hạn hầu chắc chắn theo @prop:cmc-recurrent-closed. Vậy $T < \infty$ hầu chắc chắn.
 
-Đặt $Z_n = X_n$ với $n < T$ và $Z_n = Y_n$ với $n \ge T$. Theo tính Markov mạnh của cặp tại $T$ (P3, @thm:mkv-strong-markov), khi biết $\mathcal{F}_T$, các quá trình $(X_{T+k})_{k \ge 0}$ và $(Y_{T+k})_{k \ge 0}$ là các xích với ma trận $P$ xuất phát từ cùng một trạng thái $X_T = Y_T$. Vậy việc chuyển từ $X$ sang $Y$ tại thời điểm $T$ không làm thay đổi phân phối, và $Z$ là một xích với ma trận $P$ xuất phát từ $\mu$. Nói riêng, $Z_n$ có phân phối $\mu P^n$. Vì $Z_n = Y_n$ trên $\{T \le n\}$, bất đẳng thức ghép cặp (P1, @lem:coupling-inequality) cho
+Đặt $Z_n = X_n$ với $n < T$ và $Z_n = Y_n$ với $n \ge T$. Theo tính Markov mạnh của cặp tại $T$ (@thm:mkv-strong-markov), khi biết $\mathcal{F}_T$, các quá trình $(X_{T+k})_{k \ge 0}$ và $(Y_{T+k})_{k \ge 0}$ là các xích với ma trận $P$ xuất phát từ cùng một trạng thái $X_T = Y_T$. Vậy việc chuyển từ $X$ sang $Y$ tại thời điểm $T$ không làm thay đổi phân phối, và $Z$ là một xích với ma trận $P$ xuất phát từ $\mu$. Nói riêng, $Z_n$ có phân phối $\mu P^n$. Vì $Z_n = Y_n$ trên $\{T \le n\}$, bất đẳng thức ghép cặp (@lem:coupling-inequality) cho
 $$ d_{TV}(\mu P^n, \pi) \le \mathbb{P}(Z_n \ne Y_n) \le \mathbb{P}(T > n) \to 0 . $$
 Với $\mu = \delta_x$, ta có $|P^n(x, y) - \pi(y)| \le d_{TV}(\delta_x P^n, \pi)$.
 :::
@@ -55,7 +55,7 @@ Vậy xác suất mưa ba ngày sau một ngày mưa là $P^3(1, 1) \approx 0.24
 
 ## Các xích tuần hoàn
 
-Một xích tuần hoàn không hội tụ, nhưng nó hội tụ dọc theo các bội của chu kỳ của nó. P1 đã chứng tỏ rằng mọi trạng thái của một xích tối giản đều có cùng chu kỳ (P1, @prop:markov-period-class).
+Một xích tuần hoàn không hội tụ, nhưng nó hội tụ dọc theo các bội của chu kỳ của nó. P1 đã chứng tỏ rằng mọi trạng thái của một xích tối giản đều có cùng chu kỳ (@prop:markov-period-class).
 
 ::: proposition prop:cmc-cyclic (Các lớp tuần hoàn)
 Cho $P$ tối giản với chu kỳ $d$. Khi đó $S$ là hợp rời của các tập $C_0, \ldots, C_{d-1}$ sao cho $P(y, z) > 0$ chỉ khi $y \in C_r$ và $z \in C_{r+1}$ với một $r$ nào đó, với quy ước $C_d = C_0$. Nếu $P$ hồi quy dương với phân phối dừng $\pi$ thì $\pi(C_r) = 1/d$ với mỗi $r$, và với $y \in C_r$ và $z \in C_s$,

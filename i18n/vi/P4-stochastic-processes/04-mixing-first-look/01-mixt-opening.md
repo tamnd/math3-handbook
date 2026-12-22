@@ -1,7 +1,7 @@
 ---
 title: Bảy lần xáo
 source: content/P4-stochastic-processes/04-mixing-first-look/01-mixt-opening.md
-source_hash: "654b4bc8"
+source_hash: "6240a808"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Bạn phải xáo một bộ bài 52 lá bao nhiêu lần? Để trả lời, ta
 Mô hình là phép xáo bài kiểu riffle mà Mục 4.5 định nghĩa. Cắt bộ bài ở gần giữa rồi để hai xấp bài đan vào nhau. Thước đo là [[total-variation-distance|khoảng cách biến phân toàn phần]] của P1 (@def:total-variation). Nó là hiệu lớn nhất giữa các xác suất mà hai phân phối gán cho cùng một biến cố. Sau $k$ lần xáo một bộ bài có thứ tự đã biết, khoảng cách đến phân phối đều được cho trong bảng sau và trong @fig:mixt-opening:
 
 | $k$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ----- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | khoảng cách | 1.000 | 1.000 | 1.000 | 1.000 | 0.924 | 0.614 | 0.334 | 0.167 | 0.085 | 0.043 |
 
 Không gian trạng thái có $52! \approx 8 \cdot 10^{67}$ phần tử, nên không chương trình nào chứa nổi phân phối này. Một công thức của Bayer và Diaconis ở Mục 4.5 đưa tổng trên mọi thứ tự về một tổng gồm 52 số hạng, và một chương trình tính nó bằng phân số chính xác.

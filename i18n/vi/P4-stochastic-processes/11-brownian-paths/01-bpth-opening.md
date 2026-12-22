@@ -1,12 +1,12 @@
 ---
 title: Quỹ đạo gồ ghề đến mức nào
 source: content/P4-stochastic-processes/11-brownian-paths/01-bpth-opening.md
-source_hash: "4ba0beee"
+source_hash: "07a74645"
 translator: agent
 reviewed_by: ""
 ---
 
-Cho $B$ là một chuyển động Brown như trong P3, @def:brown-brownian. Với $0 < h \le 1$, ta xét số gia lớn nhất trên một khoảng thời gian $h$ trong khoảng đơn vị,
+Cho $B$ là một chuyển động Brown như trong @def:brown-brownian. Với $0 < h \le 1$, ta xét số gia lớn nhất trên một khoảng thời gian $h$ trong khoảng đơn vị,
 $$ M(h) = \max_{0 \le t \le 1 - h} \lvert B_{t+h} - B_t \rvert . $$
 Một số gia cố định có phân phối $N(0, h)$, nên cỡ của nó là $\sqrt h$. Cực đại được lấy trên nhiều số gia nên lớn hơn. @alg:bpth-modulus tìm nó trên lưới của một quỹ đạo mô phỏng.
 

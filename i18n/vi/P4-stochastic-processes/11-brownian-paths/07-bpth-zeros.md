@@ -1,7 +1,7 @@
 ---
 title: Tập không điểm
 source: content/P4-stochastic-processes/11-brownian-paths/07-bpth-zeros.md
-source_hash: "ca49587f"
+source_hash: "728ead16"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Hầu chắc chắn $\mathcal{Z}$ là tập đóng và không bị chặn, và �
 ::: proof
 Quỹ đạo liên tục, nên $\mathcal{Z}$ đóng. Theo @thm:bpth-lil, hầu chắc chắn $B$ nhận cả giá trị dương lẫn giá trị âm tại những thời điểm lớn tùy ý. Giữa hai thời điểm như vậy có một không điểm, nên $\mathcal{Z}$ không bị chặn.
 
-Về độ đo, đặt $B^n_t = B_{\lfloor nt \rfloor / n}$. Ánh xạ $(t, \omega) \mapsto B^n_t(\omega)$ là hằng theo $t$ trên mỗi khoảng $[\frac kn, \frac{k+1}{n})$, nên nó đo được trên $[0, \infty) \times \Omega$. Mỗi quỹ đạo đều liên tục, nên $B^n_t(\omega) \to B_t(\omega)$ với mọi $t$ và $\omega$, và do đó $(t, \omega) \mapsto B_t(\omega)$ đo được. Vậy tập $\{(t, \omega) : B_t(\omega) = 0\}$ đo được. Theo định lý Tonelli (N6, @thm:fub-tonelli), độ đo Lebesgue $\lambda(\mathcal{Z})$ là một biến ngẫu nhiên, và
+Về độ đo, đặt $B^n_t = B_{\lfloor nt \rfloor / n}$. Ánh xạ $(t, \omega) \mapsto B^n_t(\omega)$ là hằng theo $t$ trên mỗi khoảng $[\frac kn, \frac{k+1}{n})$, nên nó đo được trên $[0, \infty) \times \Omega$. Mỗi quỹ đạo đều liên tục, nên $B^n_t(\omega) \to B_t(\omega)$ với mọi $t$ và $\omega$, và do đó $(t, \omega) \mapsto B_t(\omega)$ đo được. Vậy tập $\{(t, \omega) : B_t(\omega) = 0\}$ đo được. Theo định lý Tonelli (@thm:fub-tonelli), độ đo Lebesgue $\lambda(\mathcal{Z})$ là một biến ngẫu nhiên, và
 $$ \mathbb{E}[\lambda(\mathcal{Z})] = \int_0^\infty \mathbb{P}(B_t = 0) \, dt = 0 , $$
 vì $B_t \sim N(0, t)$ không có nguyên tử khi $t > 0$. Một biến không nhỏ hơn $0$ và có trung bình $0$ thì bằng $0$ hầu chắc chắn.
 :::

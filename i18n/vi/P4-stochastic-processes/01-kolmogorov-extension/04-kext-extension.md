@@ -1,7 +1,7 @@
 ---
 title: Định lý mở rộng
 source: content/P4-stochastic-processes/01-kolmogorov-extension/04-kext-extension.md
-source_hash: "86d0a826"
+source_hash: "0d08bc64"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Cho $S$ là một không gian Ba Lan, $T$ là một tập khác rỗng, và $(\m
 $$ \mu \circ \pi_J^{-1} = \mu_J \qquad \text{với mỗi tập hữu hạn khác rỗng } J \subseteq T . $$ {#eq:kext-extension}
 :::
 
-Đây là **định lý mở rộng Kolmogorov**. Với $S = \mathbb{R}$ và $T = \mathbb{N}$, nó là P3, @thm:indep-kolmogorov-extension, vì một dãy tương thích $\nu_n$ trên $\mathbb{R}^n$ cho một họ xạ ảnh theo @eq:kext-permute và @eq:kext-remove.
+Đây là **định lý mở rộng Kolmogorov**. Với $S = \mathbb{R}$ và $T = \mathbb{N}$, nó là @thm:indep-kolmogorov-extension, vì một dãy tương thích $\nu_n$ trên $\mathbb{R}^n$ cho một họ xạ ảnh theo @eq:kext-permute và @eq:kext-remove.
 
 Kế hoạch chứng minh là kế hoạch của N6 cho độ đo Lebesgue. Các trụ đo được tạo thành một đại số $\mathcal{A}$, theo @prop:kext-cylinder-product. Trên $\mathcal{A}$, công thức
 $$ \mu_0\big(\pi_J^{-1}(B)\big) = \mu_J(B) $$ {#eq:kext-mu0}
