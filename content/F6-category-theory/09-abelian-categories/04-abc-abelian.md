@@ -16,6 +16,9 @@ An **abelian category** is an additive category $\mathcal{A}$ such that
 3. each epimorphism of $\mathcal{A}$ is a cokernel of its kernel.
 :::
 
+::: lean def:abc-abelian
+:::
+
 If a monomorphism $m$ is a kernel of some morphism $g$, then it is a kernel of its cokernel $c$. Indeed $g m = 0$, so $g = v c$, and each $h$ with $c h = 0$ satisfies $g h = v c h = 0$, so $h$ factors through $m$. So condition 2 says that each monomorphism is a kernel of some morphism. Conditions 2 and 3 are dual to each other, and the opposite of an abelian category is abelian (@def:cat-opposite).
 
 In an abelian category a morphism that is both mono and epi is an isomorphism. Let $f \colon X \to Y$ be mono and epi. Its cokernel $c \colon Y \to C$ satisfies $c f = 0 = 0 f$, so $c = 0$. A cokernel is epi, and $1_C c = 0 = 0 c$, so $1_C = 0$ and $C$ is a zero object, and $c$ is the morphism $Y \to 0$. By condition 2, $f$ is a kernel of $Y \to 0$. The identity $1_Y$ is another kernel of $Y \to 0$, so $f = 1_Y u$ for an isomorphism $u$, and $f$ is an isomorphism. In $\mathsf{Ring}$ the inclusion $\mathbb{Z} \to \mathbb{Q}$ is mono and epi and not an isomorphism, but $\mathsf{Ring}$ is not additive.
@@ -40,6 +43,9 @@ Let $\mathcal{A}$ be abelian, and use the notation above. First we show that $f'
 The dual argument shows that $\bar f q$ is epi. Since $i \bar f$ is mono, $\bar f$ is mono, and since $\bar f q$ is epi, $\bar f$ is epi. By the remark after @def:abc-abelian, $\bar f$ is an isomorphism.
 
 Conversely, suppose that each $\bar f$ is an isomorphism, and let $m \colon X \to Y$ be mono. By @prop:abc-mono-kernel its kernel is $0 \to X$. The identity $1_X$ is a cokernel of $0 \to X$, so we may take $q = 1_X$. Then $m = i \bar m$ with $\bar m$ an isomorphism. Since $i$ is a kernel of the cokernel $c$ of $m$, so is $m = i \bar m$. So condition 2 holds, and condition 3 is the dual.
+:::
+
+::: lean thm:abc-coimage-image
 :::
 
 Three instances follow.
@@ -79,6 +85,9 @@ Let $\mathcal{C}$ be a small category and $\mathcal{A}$ an abelian category. The
 
 ::: proof
 For natural transformations $\alpha, \beta \colon F \Rightarrow G$, the family $(\alpha_X + \beta_X)_X$ is natural, since $G(g) \circ (\alpha_X + \beta_X) = (\alpha_{X'} + \beta_{X'}) \circ F(g)$ by bilinearity. So $[\mathcal{C}, \mathcal{A}]$ is preadditive. Biproducts, kernels and cokernels are finite limits and colimits, and by @thm:lim-pointwise and its dual they exist in $[\mathcal{C}, \mathcal{A}]$ and are computed at each $X$. The constant functor $0$ is a zero object. A transformation $\alpha$ is mono exactly when its kernel is $0$ (@prop:abc-mono-kernel), that is when each $\ker \alpha_X$ is $0$, that is when each $\alpha_X$ is mono. If $\alpha$ is mono, then each $\alpha_X$ is a kernel of its cokernel, so $\alpha$ is a kernel of its cokernel, as both are computed at each $X$. Dually for epimorphisms. A transformation with each $\alpha_X$ an isomorphism is an isomorphism, with the inverse $(\alpha_X^{-1})_X$.
+:::
+
+::: lean prop:abc-functor-category
 :::
 
 Three instances follow.

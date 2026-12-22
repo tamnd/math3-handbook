@@ -9,4 +9,4 @@ year: 1905
 pages: 20-116
 doi: 10.1007/BF01447495
 open: false
-note: In German. Proves that every ideal of a polynomial ring over a field, and of a polynomial ring over the integers, is an intersection of finitely many primary ideals.
+note: In German. Proves that every ideal of a polynomial ring with complex or integer coefficients is an intersection of finitely many primary ideals.

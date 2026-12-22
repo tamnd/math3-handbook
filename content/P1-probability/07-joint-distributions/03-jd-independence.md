@@ -12,6 +12,9 @@ $$ \mathbb{P}(X_1 \in B_1, \ldots, X_n \in B_n) = \mathbb{P}(X_1 \in B_1) \cdots
 for all Borel sets $B_1, \ldots, B_n \subseteq \mathbb{R}$. An infinite family of random variables is independent if each finite subfamily is independent.
 :::
 
+::: lean def:independent-random-variables
+:::
+
 Take $B_i = \mathbb{R}$ for the indices outside a set $I$: the product formula then holds for the variables with indices in $I$. So the events $\{X_1 \in B_1\}, \ldots, \{X_n \in B_n\}$ are mutually independent in the sense of @def:mutually-independent, for each choice of the Borel sets.
 
 Chapter 3 used a weaker looking condition, with the half-lines $B_i = (-\infty, x_i]$ only. The next theorem shows that it is equivalent.
@@ -50,6 +53,9 @@ $$ F_{X,Y}(x, y) = \int_{-\infty}^x g \cdot \int_{-\infty}^y h = \int_{-\infty}^
 and @thm:jd-independence-criterion gives independence.
 :::
 
+::: lean thm:independence-product-density
+:::
+
 ::: example ex:jd-independence-tests (Three densities)
 1. $f(x, y) = 4xy$ on $[0, 1]^2$: this is $(2x)(2y)$, so $X$ and $Y$ are independent, each with the density $2t$ on $[0, 1]$.
 2. $f(x, y) = x + y$ on $[0, 1]^2$ (@ex:jd-x-plus-y): the product of the marginals is $(x + \frac12)(y + \frac12)$, which differs from $x + y$ at $(0, 0)$ and in a neighbourhood of it. So $X$ and $Y$ are dependent.
@@ -70,6 +76,9 @@ Let $X_1, \ldots, X_n$ be independent, and let $g_1, \ldots, g_n : \mathbb{R} \t
 
 ::: proof
 For Borel sets $B_i$, $\{g_i(X_i) \in B_i\} = \{X_i \in g_i^{-1}(B_i)\}$, and the sets $g_i^{-1}(B_i)$ are Borel. So the product formula for the $g_i(X_i)$ is the product formula for the $X_i$ with other sets. For the second claim let $V = (X_1, \ldots, X_k)$ and $W = (X_{k+1}, \ldots, X_n)$. The product formula with one-point sets gives $\mathbb{P}(V = v, W = w) = \mathbb{P}(V = v) \, \mathbb{P}(W = w)$ for all values $v$ and $w$. So $V$ and $W$ are independent discrete random vectors. The proof of part 1 of @thm:independence-product-density, with the points $v$ and $w$ in place of $x$ and $y$, then gives $\mathbb{P}(G(V) \in B, H(W) \in C) = \mathbb{P}(G(V) \in B) \, \mathbb{P}(H(W) \in C)$ for any functions $G$ and $H$.
+:::
+
+::: lean prop:jd-functions-independent
 :::
 
 The grouping claim holds without the word "discrete" too, by the uniqueness theorem of N6. We use it only for discrete variables and for variables with a joint density, where it follows from the factored density.

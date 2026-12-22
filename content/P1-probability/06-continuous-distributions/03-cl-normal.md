@@ -13,6 +13,9 @@ We write $X \sim \mathcal{N}(\mu, \sigma^2)$. The law $\mathcal{N}(0, 1)$ is the
 $$ \varphi(x) = \frac{1}{\sqrt{2\pi}} e^{-x^2/2} . $$
 :::
 
+::: lean def:normal-law
+:::
+
 The normal law is also called the Gaussian distribution. The letter $Z$ often stands for a standard normal variable. The calculus course met $\varphi$ as an example of an improper integral (@ex:tech-normal-density).
 
 ::: theorem thm:normal-density-integrates (The normal density integrates to 1)
@@ -57,6 +60,9 @@ $$ \int_{-b}^{b} z^2 \varphi(z) \, dz = \big[ -z \varphi(z) \big]_{-b}^{b} + \in
 As $b \to \infty$, $b \varphi(b) \to 0$, since $b e^{-b^2/2} \le b e^{-b} \to 0$ for $b \ge 2$ (@prop:exp-dominates-polynomials). The last integral tends to 1 by @thm:normal-density-integrates. So $\mathbb{E}[Z^2] = 1$ by @thm:lotus, and $\operatorname{Var}(Z) = 1 - 0^2 = 1$.
 :::
 
+::: lean prop:cl-standard-normal-moments
+:::
+
 Every normal law is a standard normal law, moved and stretched.
 
 ::: theorem thm:normal-affine (Affine maps of normal variables)
@@ -71,6 +77,9 @@ $$ f_Y(y) = \frac{1}{\lvert a \rvert \sigma \sqrt{2\pi}} \exp\Big( -\frac{\big( 
 since $\big( (y - b)/a - \mu \big)^2 = (y - b - a\mu)^2 / a^2$. This is @eq:cl-normal-density with the mean $a\mu + b$ and the standard deviation $\lvert a \rvert \sigma$. The two special cases are $a = 1/\sigma$, $b = -\mu/\sigma$ and $a = \sigma$, $b = \mu$.
 :::
 
+::: lean thm:normal-affine
+:::
+
 With $X = \mu + \sigma Z$, linearity and @prop:variance-formula give $\mathbb{E}[X] = \mu$ and $\operatorname{Var}(X) = \sigma^2$. So the parameters of $\mathcal{N}(\mu, \sigma^2)$ are its mean and its variance, and $\sigma$ is its standard deviation.
 
 ## The distribution function
@@ -78,6 +87,9 @@ With $X = \mu + \sigma Z$, linearity and @prop:variance-formula give $\mathbb{E}
 ::: definition def:standard-normal-cdf (The standard normal distribution function)
 The distribution function of $\mathcal{N}(0, 1)$ is
 $$ \Phi(x) = \int_{-\infty}^{x} \varphi(t) \, dt = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{x} e^{-t^2/2} \, dt , \qquad x \in \mathbb{R} . $$
+:::
+
+::: lean def:standard-normal-cdf
 :::
 
 By the symmetry of $\varphi$, $\Phi(0) = \frac12$ and $\Phi(-x) = 1 - \Phi(x)$. By @thm:normal-affine, every normal probability is a value of $\Phi$: if $X \sim \mathcal{N}(\mu, \sigma^2)$, then

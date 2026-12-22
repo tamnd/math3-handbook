@@ -1,7 +1,7 @@
 ---
 title: Các biến ngẫu nhiên độc lập
 source: content/P1-probability/07-joint-distributions/03-jd-independence.md
-source_hash: "2956749d"
+source_hash: "f0591ac5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Gieo một con xúc xắc đỏ và một con xúc xắc xanh. Số trên con x�
 Các biến ngẫu nhiên $X_1, \ldots, X_n$ trên cùng một không gian xác suất là **các biến ngẫu nhiên độc lập** nếu
 $$ \mathbb{P}(X_1 \in B_1, \ldots, X_n \in B_n) = \mathbb{P}(X_1 \in B_1) \cdots \mathbb{P}(X_n \in B_n) $$
 với mọi tập Borel $B_1, \ldots, B_n \subseteq \mathbb{R}$. Một họ vô hạn các biến ngẫu nhiên là độc lập nếu mỗi họ con hữu hạn của nó là độc lập.
+:::
+
+::: lean def:independent-random-variables
 :::
 
 Lấy $B_i = \mathbb{R}$ với các chỉ số nằm ngoài một tập $I$: khi đó công thức tích đúng cho các biến có chỉ số trong $I$. Vậy các biến cố $\{X_1 \in B_1\}, \ldots, \{X_n \in B_n\}$ độc lập toàn phần theo nghĩa của @def:mutually-independent, với mỗi cách chọn các tập Borel.
@@ -54,6 +57,9 @@ $$ F_{X,Y}(x, y) = \int_{-\infty}^x g \cdot \int_{-\infty}^y h = \int_{-\infty}^
 và @thm:jd-independence-criterion cho tính độc lập.
 :::
 
+::: lean thm:independence-product-density
+:::
+
 ::: example ex:jd-independence-tests (Ba mật độ)
 1. $f(x, y) = 4xy$ trên $[0, 1]^2$: đây là $(2x)(2y)$, nên $X$ và $Y$ độc lập, mỗi biến có mật độ $2t$ trên $[0, 1]$.
 2. $f(x, y) = x + y$ trên $[0, 1]^2$ (@ex:jd-x-plus-y): tích của các phân phối biên là $(x + \frac12)(y + \frac12)$, khác $x + y$ tại $(0, 0)$ và trong một lân cận của điểm này. Vậy $X$ và $Y$ phụ thuộc.
@@ -74,6 +80,9 @@ Cho $X_1, \ldots, X_n$ độc lập, và cho $g_1, \ldots, g_n : \mathbb{R} \to 
 
 ::: proof
 Với các tập Borel $B_i$, $\{g_i(X_i) \in B_i\} = \{X_i \in g_i^{-1}(B_i)\}$, và các tập $g_i^{-1}(B_i)$ là tập Borel. Vậy công thức tích cho các $g_i(X_i)$ chính là công thức tích cho các $X_i$ với những tập khác. Với khẳng định thứ hai, đặt $V = (X_1, \ldots, X_k)$ và $W = (X_{k+1}, \ldots, X_n)$. Công thức tích với các tập một điểm cho $\mathbb{P}(V = v, W = w) = \mathbb{P}(V = v) \, \mathbb{P}(W = w)$ với mọi giá trị $v$ và $w$. Vậy $V$ và $W$ là các vectơ ngẫu nhiên rời rạc độc lập. Chứng minh của phần 1 của @thm:independence-product-density, với các điểm $v$ và $w$ thay cho $x$ và $y$, khi đó cho $\mathbb{P}(G(V) \in B, H(W) \in C) = \mathbb{P}(G(V) \in B) \, \mathbb{P}(H(W) \in C)$ với mọi hàm $G$ và $H$.
+:::
+
+::: lean prop:jd-functions-independent
 :::
 
 Khẳng định về việc gộp nhóm cũng đúng khi bỏ chữ “rời rạc”, theo định lý duy nhất của N6. Ta chỉ dùng nó cho các biến rời rạc và cho các biến có mật độ đồng thời, khi đó nó suy ra từ việc mật độ phân tích được thành tích.

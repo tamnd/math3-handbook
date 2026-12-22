@@ -1,0 +1,9 @@
+key: goldreich2001
+type: book
+authors: [Oded Goldreich]
+title: "Foundations of Cryptography: Basic Tools"
+publisher: Cambridge University Press
+year: 2001
+doi: 10.1017/CBO9780511546891
+open: false
+note: The first of two volumes. One-way functions, hard-core predicates, pseudorandom generators and functions, and zero-knowledge proofs, with detailed proofs.

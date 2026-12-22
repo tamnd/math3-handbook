@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/04-expectation/exercises.md
-source_hash: "dc5de433"
+source_hash: "4f2b0f7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ example {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure
     P {ω | t ≤ |X ω - P[X]|} ≤ ENNReal.ofReal (variance X P / t ^ 2) := by
   sorry
 ```
+:::
+
+::: lean exr:exp-lean-chebyshev
 :::
 
 ::: exercise exr:exp-jensen-cases {level=3}

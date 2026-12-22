@@ -14,6 +14,9 @@ $$ \mathbb{P}(|X_n - X| > \varepsilon) \to 0 \quad \text{as } n \to \infty . $$
 We write $X_n \xrightarrow{\mathbb{P}} X$.
 :::
 
+::: lean def:convergence-in-probability
+:::
+
 Let $X_n$ be uniform on $[0, \frac1n]$. Then $\mathbb{P}(|X_n - 0| > \varepsilon) = 0$ as soon as $\frac1n \le \varepsilon$, so $X_n \xrightarrow{\mathbb{P}} 0$. Let $X_n$ be $n$ with the probability $\frac1n$ and 0 otherwise. Then $\mathbb{P}(|X_n| > \varepsilon) \le \frac1n$, so again $X_n \xrightarrow{\mathbb{P}} 0$, although $\mathbb{E}[X_n] = 1$ for each $n$. Convergence in probability says nothing about the means: a large value with a small probability does not disturb it.
 
 ## Almost sure convergence
@@ -24,6 +27,9 @@ The second kind looks at the whole sequence $X_1(\omega), X_2(\omega), \ldots$ f
 Let $X, X_1, X_2, \ldots$ be random variables on one probability space. The sequence **converges almost surely** to $X$ when
 $$ \mathbb{P}\big(\{\omega : X_n(\omega) \to X(\omega)\}\big) = 1 . $$
 We write $X_n \to X$ a.s., or $X_n \xrightarrow{\text{a.s.}} X$.
+:::
+
+::: lean def:almost-sure-convergence
 :::
 
 The set in the definition is an event. By the definition of a limit, $X_n(\omega) \to X(\omega)$ when for each $k \ge 1$ there is an $N$ such that $|X_n(\omega) - X(\omega)| \le \frac1k$ for all $n \ge N$. So
@@ -40,6 +46,9 @@ The third kind compares only the distributions. It does not need the variables o
 Let $X, X_1, X_2, \ldots$ be random variables with the distribution functions $F, F_1, F_2, \ldots$. The sequence **converges in distribution** to $X$ when
 $$ F_n(x) \to F(x) \quad \text{for each } x \text{ at which } F \text{ is continuous.} $$
 We write $X_n \xrightarrow{d} X$.
+:::
+
+::: lean def:convergence-in-distribution
 :::
 
 Why only at the points of continuity? Let $X_n = \frac1n$ and $X = 0$, as constants. Each sensible notion of convergence should give $X_n \to X$. But $F_n(0) = \mathbb{P}(\frac1n \le 0) = 0$ for each $n$, while $F(0) = 1$. The point 0 is a jump of $F$, and the definition ignores it. At each $x \ne 0$ we have $F_n(x) \to F(x)$. Chapter 11 studies convergence in distribution in depth, because the central limit theorem is a statement of this kind.
@@ -67,6 +76,9 @@ $$ F_n(x) \le F(x + \varepsilon) + \mathbb{P}(|X_n - X| > \varepsilon) . $$
 In the same way, if $X \le x - \varepsilon$, then $X_n \le x$ or $|X_n - X| > \varepsilon$, so $F(x - \varepsilon) \le F_n(x) + \mathbb{P}(|X_n - X| > \varepsilon)$. Let $n \to \infty$. The probabilities of a large error tend to 0, and
 $$ F(x - \varepsilon) \le \liminf_n F_n(x) \le \limsup_n F_n(x) \le F(x + \varepsilon) . $$
 Now let $\varepsilon \to 0$. Since $F$ is continuous at $x$, both ends tend to $F(x)$, and so $F_n(x) \to F(x)$.
+:::
+
+::: lean prop:lln-probability-implies-distribution
 :::
 
 The converses are false. @fig:lln-modes shows the implications and the examples that block the way back.
@@ -97,6 +109,9 @@ Let $X, X_1, X_2, \ldots$ be random variables on one probability space. If $\sum
 
 ::: proof
 Fix $k \ge 1$, and let $B_k$ be the event that $|X_n - X| > \frac1k$ for infinitely many $n$. By the first lemma of Borel and Cantelli (@thm:borel-cantelli-first), $\mathbb{P}(B_k) = 0$. Let $B = \bigcup_k B_k$. By the union bound (@thm:union-bound), $\mathbb{P}(B) \le \sum_k \mathbb{P}(B_k) = 0$. If $\omega \notin B$, then for each $k$ only finitely many $n$ have $|X_n(\omega) - X(\omega)| > \frac1k$. So $X_n(\omega) \to X(\omega)$, and this holds outside an event with the probability 0.
+:::
+
+::: lean lem:lln-fast-convergence
 :::
 
 ::: pitfall pit:lln-same-space (Two variables on one space)

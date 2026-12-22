@@ -266,7 +266,7 @@ year: 4
 prereqs: [N4, N8]
 pages: 450
 msc: [35A, 35J, 35K, 35L, 35F]
-status: planned
+status: writing
 ```
 
 **Why read it.** Heat, waves, electrostatics and traffic all obey partial differential equations, and each of the three model equations behaves in its own way: Laplace's equation smooths, the heat equation forgets, the wave equation carries signals at finite speed. This volume teaches the classical methods that solve them and the estimates that prove the solutions are unique.

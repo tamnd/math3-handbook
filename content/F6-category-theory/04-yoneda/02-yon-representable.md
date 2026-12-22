@@ -10,6 +10,9 @@ The functor $\operatorname{Hom}(-, X)$ is one functor $\mathcal{C}^{\mathrm{op}}
 Let $\mathcal{C}$ be a category. A **presheaf** on $\mathcal{C}$ is a functor $F \colon \mathcal{C}^{\mathrm{op}} \to \mathsf{Set}$. A morphism of presheaves is a natural transformation. For a small category $\mathcal{C}$, the presheaves on $\mathcal{C}$ form the functor category $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ (@def:fnt-functor-category).
 :::
 
+::: lean def:yon-presheaf
+:::
+
 So a presheaf gives a set $F(X)$ for each object $X$, and for each $f \colon Y \to X$ a map $F(f) \colon F(X) \to F(Y)$ in the reversed direction, with $F(1_X) = 1_{F(X)}$ and $F(g \circ f) = F(f) \circ F(g)$. An element of $F(X)$ is an element of $F$ at $X$. A natural transformation $\alpha \colon F \Rightarrow G$ has a map $\alpha_X \colon F(X) \to G(X)$ for each $X$, and its square for $f \colon Y \to X$ reads $\alpha_Y \circ F(f) = G(f) \circ \alpha_X$. We write $\operatorname{Nat}(F, G)$ for the class of the natural transformations from $F$ to $G$. It is a set when $\mathcal{C}$ is small.
 
 ::: example ex:yon-presheaves (Presheaves)
@@ -26,6 +29,9 @@ So a presheaf gives a set $F(X)$ for each object $X$, and for each $f \colon Y \
 Let $\mathcal{C}$ be a locally small category. A presheaf $F$ on $\mathcal{C}$ is **representable** when there are an object $A$ and a natural isomorphism $\alpha \colon \operatorname{Hom}(-, A) \Rightarrow F$. The pair $(A, \alpha)$ is a representation of $F$, and $A$ represents $F$. In the same way, a functor $G \colon \mathcal{C} \to \mathsf{Set}$ is representable when it is naturally isomorphic to $\operatorname{Hom}(A, -)$ for some object $A$.
 :::
 
+::: lean def:yon-representable
+:::
+
 The hom-functors are representable, with $\alpha$ the identity. The first interesting example is the power set.
 
 ::: proposition prop:yon-power-set (The power set is representable)
@@ -36,6 +42,9 @@ The contravariant power set functor $\mathcal{P} \colon \mathsf{Set}^{\mathrm{op
 Each $\alpha_X$ is a bijection. Its inverse sends a subset $S$ to its indicator function, which is $1$ on $S$ and $0$ off $S$. For naturality, let $f \colon Y \to X$ and $\chi \colon X \to \{0, 1\}$. Then
 $$ \alpha_Y(\chi \circ f) = (\chi \circ f)^{-1}(1) = f^{-1}(\chi^{-1}(1)) = \mathcal{P}(f)(\alpha_X(\chi)) . $$
 So the square of $f$ commutes, and $\alpha$ is a natural isomorphism (@def:fnt-natural-iso).
+:::
+
+::: lean prop:yon-power-set
 :::
 
 @fig:yon-representable draws the bijection for a set with three elements. The same proof works for spaces, with one change: the two-point set needs a topology for which $\chi$ is continuous exactly when $\chi^{-1}(1)$ is open. The Sierpiński space $S = \{0, 1\}$, with the open sets $\varnothing$, $\{1\}$ and $S$ (G1, @ex:tsp-five), is this space.
@@ -50,6 +59,9 @@ The presheaf $\mathcal{T}$ of open sets on $\mathsf{Top}$ is represented by the 
 
 ::: proof
 Let $\chi \colon X \to S$ be any map. The inverse images of the open sets $\varnothing$ and $S$ are $\varnothing$ and $X$, which are open. So $\chi$ is continuous exactly when $\chi^{-1}(1)$ is open. Hence $\chi \mapsto \chi^{-1}(1)$ is a bijection from the continuous maps $X \to S$ to the open sets of $X$, with the indicator function of $U$ as the inverse. The naturality is the computation in the proof of @prop:yon-power-set.
+:::
+
+::: lean prop:yon-sierpinski
 :::
 
 @fig:yon-sierpinski shows a space with three points and one of its open sets as a map to $S$.
@@ -75,6 +87,9 @@ The functor $\mathsf{CRing} \to \mathsf{Set}$ that sends a ring $R$ to its set $
 
 ::: proof
 A homomorphism keeps $1$, so it maps a unit $a$ with inverse $b$ to a unit $\varphi(a)$ with inverse $\varphi(b)$. So the functor is well defined. By A4, @prop:rquo-universal, a homomorphism $\mathbb{Z}[x, y]/(xy - 1) \to R$ is the same as a homomorphism $\Phi \colon \mathbb{Z}[x, y] \to R$ whose kernel contains $xy - 1$. By A4, @prop:pring-universal, applied to $\mathbb{Z}[x]$ and then to $\mathbb{Z}[x][y]$, such a $\Phi$ is the same as a pair $(a, b) = (\Phi(x), \Phi(y))$ in $R$ with $ab = 1$. A unit has exactly one inverse, so these pairs match the units $a$ of $R$. The bijection is natural, since a homomorphism $R \to R'$ acts on $a$ in the same way on both sides.
+:::
+
+::: lean prop:yon-ring-units
 :::
 
 In each example the representation is determined by one element. For $\mathcal{P}$ it is the subset $\{1\}$ of $\{0, 1\}$, the image of the identity map. For $U$ on groups it is $1 \in \mathbb{Z}$, and for the units it is $x$. The Yoneda lemma of the next section shows that this always happens.

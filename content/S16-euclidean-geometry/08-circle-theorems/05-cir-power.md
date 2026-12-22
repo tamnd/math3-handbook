@@ -30,7 +30,7 @@ A stone arch over a road is part of a circle. The arch is 24 m wide at the groun
 The same product appears when the point is outside the circle.
 
 ::: proposition prop:cir-secants (Two secants from a point)
-Let $P$ be a point outside a circle. Let a line through $P$ meet the circle at $A$ and $B$, with $A$ between $P$ and $B$, and let a second line through $P$ meet the circle at $C$ and $D$, with $C$ between $P$ and $D$. Then
+Let $P$ be a point outside a circle. Let a line through $P$ meet the circle at $A$ and $B$, with $A$ between $P$ and $B$. Let a second line through $P$ meet the circle at $C$ and $D$, with $C$ between $P$ and $D$. Then
 $$PA \cdot PB = PC \cdot PD.$$
 :::
 
@@ -41,7 +41,7 @@ The triangles $PAD$ and $PCB$ have the common angle at $P$. The point $B$ is on 
 If the second line turns until it touches the circle, $C$ and $D$ come together at the point of contact $T$, and the product $PC \cdot PD$ becomes $PT^2$. The theorem of the tangent and the chord proves this limit case.
 
 ::: proposition prop:cir-tangent-secant (A tangent and a secant)
-Let $P$ be a point outside a circle, let the tangent from $P$ touch the circle at $T$, and let a line through $P$ meet the circle at $A$ and $B$, with $A$ between $P$ and $B$. Then
+Let $P$ be a point outside a circle, and let the tangent from $P$ touch the circle at $T$. Let a line through $P$ meet the circle at $A$ and $B$, with $A$ between $P$ and $B$. Then
 $$PT^2 = PA \cdot PB.$$
 :::
 

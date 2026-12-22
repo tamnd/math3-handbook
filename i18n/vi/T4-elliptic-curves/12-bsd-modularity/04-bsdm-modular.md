@@ -1,7 +1,7 @@
 ---
 title: "Các dạng modula"
 source: content/T4-elliptic-curves/12-bsd-modularity/04-bsdm-modular.md
-source_hash: "9d397ca1"
+source_hash: "a2e9ad2f"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Các hệ số $b_p$ của dạng cusp có mức 11 (các cột) và các số $
 
 ## Từ dạng tới đường cong và ngược lại
 
-Các hệ số của $f_{11}$ có tính nhân tính. Hecke định nghĩa các toán tử $T_n$ trên $S_2(\Gamma_0(N))$, và một vectơ riêng chung với $b_1 = 1$ có các hệ số nhân tính với hệ thức truy hồi của @prop:bsdm-local-factor. Một *dạng mới* là một dạng riêng như vậy không đến từ một mức thấp hơn. Eichler và Shimura chứng minh rằng một dạng mới $f \in S_2(\Gamma_0(N))$ với các hệ số nguyên cho một đường cong eliptic $E_f$ trên $\mathbb{Q}$ với $a_p(E_f) = b_p$ với mọi số nguyên tố $p \nmid N$; việc độ dẫn của nó là $N$, và $a_p(E_f) = b_p$ với mọi $p$, là nhờ Igusa và Carayol [@diamond2005, Chapter 8]. Đường cong này là một thương của mặt Riemann của $\Gamma_0(N)$.
+Các hệ số của $f_{11}$ có tính nhân tính. Hecke định nghĩa các toán tử $T_n$ trên $S_2(\Gamma_0(N))$, và một vectơ riêng chung với $b_1 = 1$ có các hệ số nhân tính với hệ thức truy hồi của @prop:bsdm-local-factor. Một *dạng mới* là một dạng riêng như vậy không đến từ một mức thấp hơn. Eichler và Shimura chứng minh rằng một dạng mới $f \in S_2(\Gamma_0(N))$ với các hệ số nguyên cho một đường cong eliptic $E_f$ trên $\mathbb{Q}$ với $a_p(E_f) = b_p$ với mọi số nguyên tố $p \nmid N$. Việc độ dẫn của nó là $N$, và $a_p(E_f) = b_p$ với mọi $p$, là nhờ Igusa và Carayol [@diamond2005, Chapter 8]. Đường cong này là một thương của mặt Riemann của $\Gamma_0(N)$.
 
 Vậy các dạng cho các đường cong, và Mục 12.5 đi theo chiều ngược lại. Một đường cong $E$ là *modula* nếu có một dạng mới $f$ có mức $N$ với $a_n = b_n$ với mọi $n$, trong đó $N$ là độ dẫn của $E$.
 

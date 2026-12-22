@@ -1,7 +1,7 @@
 ---
 title: Hàm phân phối
 source: content/P1-probability/03-random-variables/03-rv-distribution-functions.md
-source_hash: "7cf14f52"
+source_hash: "8791e870"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một phân phối là một hàm trên mọi tập Borel, và phần lớn các
 **Hàm phân phối** của một biến ngẫu nhiên $X$ là hàm $F_X : \mathbb{R} \to [0, 1]$ cho bởi
 $$ F_X(x) = \mathbb{P}(X \le x) = \mu_X\big((-\infty, x]\big) . $$
 Nhiều sách gọi nó là hàm phân phối tích lũy, viết tắt là cdf. Ta viết $F$ thay cho $F_X$ khi chỉ có một biến ngẫu nhiên đang được xét.
+:::
+
+::: lean def:distribution-function
 :::
 
 Cho $X$ là số lần ra mặt ngửa trong ba lần tung một đồng xu cân đối. Với $x < 0$, biến cố $\{X \le x\}$ là rỗng, nên $F(x) = 0$. Với $0 \le x < 1$, nó là $\{X = 0\}$, nên $F(x) = \frac18$. Với $1 \le x < 2$, nó là $\{X \le 1\}$, có xác suất $\frac18 + \frac38 = \frac48$. Tiếp theo $F(x) = \frac78$ trên $[2, 3)$, và $F(x) = 1$ với $x \ge 3$. @fig:rv-cdf-discrete vẽ đồ thị: một bậc thang nhảy lên tại các giá trị của $X$. Độ lớn của mỗi bước nhảy là xác suất của giá trị đó.
@@ -88,6 +91,9 @@ Hàm $F_X$ cho xác suất của mọi khoảng. Nó có cho $\mu_X(B)$ với m�
 Cho $\mu$ và $\nu$ là các độ đo xác suất trên $(\mathbb{R}, \mathcal{B}(\mathbb{R}))$ với $\mu((-\infty, x]) = \nu((-\infty, x])$ với mọi $x \in \mathbb{R}$. Khi đó $\mu(B) = \nu(B)$ với mọi tập Borel $B$.
 :::
 
+::: lean thm:rv-uniqueness
+:::
+
 Ta không chứng minh định lý này ở đây. Nó suy ra từ một kết quả tổng quát về tính duy nhất của độ đo, vì các nửa đường thẳng đóng với phép giao và sinh ra $\mathcal{B}(\mathbb{R})$, và N6 chứng minh đầy đủ kết quả đó. Đây là một sự kiện cùng loại với phần “duy nhất” của @thm:uniform-interval-exists. Billingsley (1995) trình bày chứng minh trong khung cảnh xác suất [@billingsley1995].
 
 ::: theorem thm:cdf-determines-distribution (Hàm phân phối xác định phân phối)
@@ -96,6 +102,9 @@ Cho $X$ và $Y$ là các biến ngẫu nhiên, có thể trên các không gian 
 
 ::: proof
 Theo @prop:rv-distribution-is-probability, các phân phối $\mu_X$ và $\mu_Y$ là các độ đo xác suất trên $(\mathbb{R}, \mathcal{B}(\mathbb{R}))$, và $\mu_X((-\infty, x]) = F_X(x) = F_Y(x) = \mu_Y((-\infty, x])$ với mọi $x$. Theo @thm:rv-uniqueness, $\mu_X = \mu_Y$.
+:::
+
+::: lean thm:cdf-determines-distribution
 :::
 
 Không cần định lý duy nhất, ta vẫn đi được khá xa: các công thức cho khoảng ở trên chứng tỏ bằng tính toán trực tiếp rằng $\mu_X$ và $\mu_Y$ trùng nhau trên mọi khoảng và trên mọi hợp hữu hạn các khoảng rời nhau. @exr:rv-cdf-determines yêu cầu bạn làm điều này. Định lý bổ sung tất cả các tập Borel còn lại.

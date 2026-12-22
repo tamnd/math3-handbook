@@ -1,0 +1,11 @@
+key: hamilton1835
+type: article
+authors: [William Rowan Hamilton]
+title: Second essay on a general method in dynamics
+journal: Philosophical Transactions of the Royal Society of London
+volume: 125
+year: 1835
+pages: 95-144
+doi: 10.1098/rstl.1835.0009
+open: true
+note: The second essay. The variation of the integral of the Lagrange function vanishes, for fixed ends and fixed time, exactly for the equations of motion. The essay also gives the canonical equations.

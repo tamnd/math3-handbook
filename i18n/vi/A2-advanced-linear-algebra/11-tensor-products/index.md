@@ -1,7 +1,7 @@
 ---
 title: Tích tensor
 source: content/A2-advanced-linear-algebra/11-tensor-products/index.md
-source_hash: "4828c683"
+source_hash: "f998dcf4"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,6 @@ Học xong chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 1 bạn cần [[vector-space|không gian vectơ]] trên một [[field|trường]], [[basis|cơ sở]] và [[dimension|số chiều]], không gian $\operatorname{Hom}(V, W)$ các [[linear-map|ánh xạ tuyến tính]] cùng số chiều của nó (@prop:fld-dim-hom), và sự kiện một ánh xạ tuyến tính có thể nhận giá trị bất kỳ trên một cơ sở (@thm:fld-free-on-basis). @sec:tp-construction dựng tích tensor như một không gian thương, với tính chất phổ dụng của thương từ Chương 2 (@def:quo-quotient-space, @thm:quo-universal). @sec:tp-bases và @sec:tp-hom dùng không gian đối ngẫu và cơ sở đối ngẫu của Chương 3 (@def:dual-space, @thm:dual-basis). Từ Chương 4 bạn cần dạng tam giác của một ma trận phức (@thm:inv-triangularization) và các mặt phẳng bất biến của một toán tử thực (@prop:inv-real-invariant).
+Từ Chương 1 bạn cần [[vector-space|không gian vectơ]] trên một [[field|trường]], [[basis|cơ sở]] và [[dimension|số chiều]]. Bạn cũng cần không gian $\operatorname{Hom}(V, W)$ các [[linear-map|ánh xạ tuyến tính]] cùng số chiều của nó (@prop:fld-dim-hom), và sự kiện một ánh xạ tuyến tính có thể nhận giá trị bất kỳ trên một cơ sở (@thm:fld-free-on-basis). @sec:tp-construction dựng tích tensor như một không gian thương, với tính chất phổ dụng của thương từ Chương 2 (@def:quo-quotient-space, @thm:quo-universal). @sec:tp-bases và @sec:tp-hom dùng không gian đối ngẫu và cơ sở đối ngẫu của Chương 3 (@def:dual-space, @thm:dual-basis). Từ Chương 4 bạn cần dạng tam giác của một ma trận phức (@thm:inv-triangularization) và các mặt phẳng bất biến của một toán tử thực (@prop:inv-real-invariant).
 
 Từ A1 bạn cần [[matrix-product|tích các ma trận]] và phép nhân theo khối (@prop:block-product), [[rank-of-matrix|hạng]] của một ma trận, [[determinant|định thức]] với quy tắc tích (@thm:det-product), [[trace|vết]], [[permutation-matrix|ma trận hoán vị]], và các trị riêng phức của một ma trận thực (@prop:eig-conjugate). @sec:tp-rank đếm số phép tính bằng ký hiệu O lớn của D1 và giải một hệ thức truy hồi thuộc loại mà phương pháp chia để trị sinh ra.

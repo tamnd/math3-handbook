@@ -8,6 +8,9 @@ A universal element of $F$ is an element with exactly one morphism from each ele
 Let $F$ be a presheaf on $\mathcal{C}$. The **category of elements** $\operatorname{el}(F)$ has as objects the pairs $(X, x)$ with $X$ an object of $\mathcal{C}$ and $x \in F(X)$. A morphism $(Y, y) \to (X, x)$ is a morphism $f \colon Y \to X$ of $\mathcal{C}$ with $F(f)(x) = y$. Composites and identities are those of $\mathcal{C}$. For a functor $G \colon \mathcal{C} \to \mathsf{Set}$, the category $\operatorname{el}(G)$ has the same objects, and a morphism $(X, x) \to (Y, y)$ is an $f \colon X \to Y$ with $G(f)(x) = y$.
 :::
 
+::: lean def:yon-elements
+:::
+
 The composite is a morphism of $\operatorname{el}(F)$. If $F(f)(x) = y$ and $F(g)(y) = z$ for $g \colon Z \to Y$, then $F(f \circ g)(x) = F(g)(F(f)(x)) = z$. The identity $1_X$ is a morphism $(X, x) \to (X, x)$ since $F(1_X) = 1_{F(X)}$. The laws hold because they hold in $\mathcal{C}$. The map $(X, x) \mapsto X$, $f \mapsto f$ is a functor $\operatorname{el}(F) \to \mathcal{C}$.
 
 Recall from @sec:eqv-invariance that an object is *terminal* when each object has exactly one morphism to it, and *initial* when it has exactly one morphism to each object.
@@ -18,6 +21,9 @@ Let $F$ be a presheaf on a locally small category $\mathcal{C}$. The terminal ob
 
 ::: proof
 The morphisms $(Y, y) \to (A, a)$ of $\operatorname{el}(F)$ are the morphisms $f \colon Y \to A$ with $F(f)(a) = y$. So $(A, a)$ is terminal exactly when, for each $(Y, y)$, there is exactly one such $f$. This is @def:yon-universal-element. By @prop:yon-universal, $F$ is representable exactly when it has a universal element. The covariant case is the same with the arrows of $\operatorname{el}(G)$ turned round.
+:::
+
+::: lean thm:yon-elements
 :::
 
 With @thm:yon-elements, @thm:yon-unique is a case of a simple fact: two terminal objects of a category are isomorphic by exactly one isomorphism. Each of them has exactly one morphism to the other and exactly one to itself, the identity.

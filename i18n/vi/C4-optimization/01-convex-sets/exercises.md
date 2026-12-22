@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C4-optimization/01-convex-sets/exercises.md
-source_hash: "ff460527"
+source_hash: "98e1aad4"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Cho $P$ là hình lập phương $[0, 1]^3$ bị cắt bởi bất đẳng thứ
 
 1. Dùng `Vertices` của gói `examples/C4/convex` để liệt kê các đỉnh của $P$, và in các ràng buộc tích cực tại mỗi đỉnh.
 2. Đếm các bộ ba hàng cho một đỉnh: các hàng độc lập tuyến tính và nghiệm khả thi. Vì sao số này lớn hơn số đỉnh?
-3. Kiểm tra danh sách với bao: với mỗi bất đẳng thức trong 7 bất đẳng thức, đếm các đỉnh mà tại đó nó tích cực, và kiểm tra rằng mỗi bất đẳng thức cho một mặt, với ít nhất 3 đỉnh không thẳng hàng. Tính số cạnh $E$ từ các số đếm này, và kiểm tra công thức Euler $V - E + F = 2$.
+3. Kiểm tra danh sách với bao. Với mỗi bất đẳng thức trong 7 bất đẳng thức, đếm các đỉnh mà tại đó nó tích cực, và kiểm tra rằng mỗi bất đẳng thức cho một mặt, với ít nhất 3 đỉnh không thẳng hàng. Tính số cạnh $E$ từ các số đếm này, và kiểm tra công thức Euler $V - E + F = 2$.
 :::
 
 ::: exercise exr:cvxs-farkas-compute {level=2 compute=true}
