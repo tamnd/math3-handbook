@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N12-spectral-theory/04-unbounded-spectral-theorem/solutions.md
-source_hash: "6f920278"
+source_hash: "bdbc22e9"
 translator: agent
 reviewed_by: ""
 ---
