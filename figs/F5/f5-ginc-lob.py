@@ -39,4 +39,4 @@ def lob(c):
             c.label((x0 - GAP / 2, y + 0.05), why, pos="above", size="tiny", color="muted")
         elif why:
             c.arrow((2 * (W + GAP) + W / 2, -0.32), (W / 2, y + 0.32), width=0.5)
-            c.label((W / 2 + 0.1, y + 0.5), why, pos="right", size="tiny", color="muted")
+            c.label((W / 2 + 0.1, y + 0.5), why, pos="right", size="tiny", color="muted", halo=True)

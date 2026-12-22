@@ -64,7 +64,7 @@ year: 2
 prereqs: [N2, A2]
 pages: 400
 msc: [65D, 65F, 65G, 65H, 65L, 65T]
-status: planned
+status: released
 ```
 
 **Why read it.** Most equations of science have no formula for their solution, so we compute an approximation and must know how good it is. This volume teaches the classical methods for equations, interpolation, integrals, linear systems and ODEs, and for each one it proves how fast the error goes to zero and when the method fails.
@@ -88,7 +88,7 @@ year: 3
 prereqs: [C1]
 pages: 400
 msc: [65F, 15A]
-status: planned
+status: released
 ```
 
 **Why read it.** Almost every large computation ends in a linear system, a least squares problem or an eigenvalue problem. This volume teaches the factorizations and the iterative methods that solve them, and the theory of conditioning and backward stability that tells us which answers to trust.
@@ -112,7 +112,7 @@ year: 3
 prereqs: [N2, N3, A2]
 pages: 450
 msc: [90C, 49K, 65K]
-status: planned
+status: released
 ```
 
 **Why read it.** To fit a model, plan a schedule or train a network, we minimize a function under constraints. This volume teaches convex sets and functions, the conditions that an optimum must satisfy, duality, and the main algorithms with their rates of convergence.
@@ -136,7 +136,7 @@ year: 3
 prereqs: [P2, C3, C4, D3]
 pages: 400
 msc: [62H, 62J, 68T]
-status: planned
+status: released
 ```
 
 **Why read it.** A table of data is a matrix, and most methods of data analysis are linear algebra, optimization and probability applied to that matrix. This volume teaches regression, dimension reduction, clustering and kernel methods, and proves why each one works.
@@ -184,7 +184,7 @@ year: 4
 prereqs: [N4, G4]
 pages: 400
 msc: [70H, 70E, 70F, 37J]
-status: planned
+status: writing
 ```
 
 **Why read it.** Classical mechanics is the source of the calculus of variations, symplectic geometry and much of dynamical systems. This volume states Newton's laws, rewrites them in the forms of Lagrange and Hamilton on manifolds, and uses the geometry to solve the integrable systems.

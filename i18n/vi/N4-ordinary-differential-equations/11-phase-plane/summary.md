@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N4-ordinary-differential-equations/11-phase-plane/summary.md
-source_hash: "3cddcb1d"
+source_hash: "7b2c987a"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,4 +13,4 @@ reviewed_by: ""
 - Chỉ số của một đường cong đóng là số vòng quay của trường dọc theo đường cong (@def:phpl-index-curve), cho bởi tích phân @eq:phpl-index-integral và được tính bằng cách cộng các góc quay (@alg:phpl-index). Nó không thay đổi khi biến dạng đường cong hoặc trường mà tránh các không điểm (@thm:phpl-index-homotopy), nên một đường tròn có chỉ số khác không thì bao quanh một điểm cân bằng (@cor:phpl-index-disc).
 - Chỉ số của một điểm cân bằng cô lập là chỉ số của một đường tròn nhỏ quanh nó (@def:phpl-index-equilibrium). Nó bằng $\operatorname{sign} \det D\mathbf{f}(\mathbf{p})$ khi định thức này khác $0$, nên bằng $-1$ với một điểm yên ngựa và $+1$ với một điểm nút, một điểm tiêu hoặc một tâm (@prop:phpl-index-types). Chỉ số của một đường cong là tổng các chỉ số của các điểm cân bằng bên trong nó (@thm:phpl-index-sum).
 - Một quỹ đạo đóng có chỉ số $1$, nên nó bao quanh các điểm cân bằng có tổng chỉ số bằng $1$ (@thm:phpl-orbit-encloses). Chứng minh dùng định lý quay tiếp tuyến (@lem:phpl-hopf). Vậy một quỹ đạo đóng không thể chỉ bao quanh các điểm yên ngựa, và các loài cạnh tranh không dao động (@ex:phpl-competition-no-cycle).
-- Một hệ gradient không có quỹ đạo đóng nào (@prop:phpl-gradient-no-cycle). Nếu $\operatorname{div}(B \mathbf{f})$ giữ một dấu trên một miền không có lỗ, thì không có quỹ đạo đóng nào nằm trong miền đó (@def:phpl-dulac, @thm:phpl-dulac). Ma sát loại trừ các chu trình của dao động tử Duffing, hàm $1/(xy)$ loại trừ chúng với con mồi có số hạng logistic, và trong một hình vành khăn tiêu chuẩn này vẫn chừa chỗ cho một quỹ đạo đóng quanh lỗ (@pit:phpl-dulac-holes).
+- Một hệ gradient không có quỹ đạo đóng nào (@prop:phpl-gradient-no-cycle). Nếu $\operatorname{div}(B \mathbf{f})$ giữ một dấu trên một miền không có lỗ, thì không có quỹ đạo đóng nào nằm trong miền đó (@def:phpl-dulac, @thm:phpl-dulac). Ma sát loại trừ các chu trình của dao động tử Duffing, và hàm $1/(xy)$ loại trừ chúng với con mồi có số hạng logistic. Trong một hình vành khăn tiêu chuẩn này vẫn chừa chỗ cho một quỹ đạo đóng quanh lỗ (@pit:phpl-dulac-holes).

@@ -55,7 +55,7 @@ year: 1
 prereqs: [S24]
 pages: 500
 msc: [15A]
-status: planned
+status: released
 ```
 
 **Why read it.** Linear algebra is the language of every later shelf: of differential equations, statistics, machine learning, quantum mechanics and geometry. After this volume you solve any system of linear equations, compute eigenvalues, fit data by least squares, and compress an image or a data set with the singular value decomposition.
@@ -79,7 +79,7 @@ year: 1
 prereqs: [A1, N1]
 pages: 450
 msc: [15A]
-status: planned
+status: released
 ```
 
 **Why read it.** A1 works with matrices of real numbers. This volume works with any vector space over any field and asks what form a linear map takes in a good basis. You learn the canonical forms, the forms that measure length and angle, and the inequalities that control eigenvalues in numerical work.
@@ -103,7 +103,7 @@ year: 2
 prereqs: [F1, A1]
 pages: 400
 msc: [20A, 20D, 20E, 20F, 20K]
-status: planned
+status: released
 ```
 
 **Why read it.** A group measures symmetry: of a square, of a crystal, of an equation, of a puzzle. This volume teaches you to take a finite group apart into pieces you can name, and to decide which groups of a given order exist. Every later algebra volume starts here.
@@ -127,7 +127,7 @@ year: 2
 prereqs: [A2, A3]
 pages: 400
 msc: [13A, 13C, 13F]
-status: planned
+status: released
 ```
 
 **Why read it.** The integers and the polynomials share one theory: ideals, factorization and quotients. This volume makes it precise and shows where it breaks, as in $\mathbb{Z}[\sqrt{-5}]$, where $6 = 2 \cdot 3 = (1+\sqrt{-5})(1-\sqrt{-5})$. Its last result, the structure theorem over a principal ideal domain, explains at once finite abelian groups and the canonical forms of A2.
@@ -151,7 +151,7 @@ year: 3
 prereqs: [A4]
 pages: 400
 msc: [12F, 12E]
-status: planned
+status: released
 ```
 
 **Why read it.** Why is there a formula for the roots of a quartic but none for the quintic? Why can no ruler and compass trisect an angle? Galois theory answers both by turning a question about a field into a question about a finite group. It is the door to algebraic number theory and to the Galois representations of shelf T.
@@ -175,7 +175,7 @@ year: 3
 prereqs: [A2, A4]
 pages: 400
 msc: [16D, 16K, 16N, 15A]
-status: planned
+status: released
 ```
 
 **Why read it.** A module is a vector space over a ring. This volume gives you the constructions that all of later algebra uses: tensor products, Hom, exact sequences, projective and flat modules. It ends with the classification of semisimple rings, which is the algebra behind the representations of finite groups.
@@ -199,7 +199,7 @@ year: 4
 prereqs: [A5, A6]
 pages: 450
 msc: [13A, 13B, 13C, 13E, 13H, 13P]
-status: planned
+status: writing
 ```
 
 **Why read it.** Commutative algebra is the algebra of algebraic geometry and of algebraic number theory. Here you learn what the dimension of a ring is, why a system of polynomial equations without common zero generates the unit ideal, and how to compute with ideals by Gröbner bases.
@@ -223,7 +223,7 @@ year: 3
 prereqs: [A6]
 pages: 350
 msc: [20C]
-status: planned
+status: released
 ```
 
 **Why read it.** A finite group is hard to see. Its linear representations, and their characters, turn it into a table of numbers that you can compute with. With them you prove facts about groups that no direct argument is known to reach, and you meet the combinatorics of Young tableaux.
@@ -247,7 +247,7 @@ year: 4
 prereqs: [A6]
 pages: 450
 msc: [17B]
-status: planned
+status: writing
 ```
 
 **Why read it.** Lie algebras are the linear shadows of continuous symmetry groups. The simple ones over the complex numbers fall into four infinite families and five exceptions, read off from small diagrams. This classification, and the highest weight theory that comes with it, is used in physics, geometry and number theory.

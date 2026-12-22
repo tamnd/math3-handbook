@@ -8,6 +8,7 @@ Book I of [Euclid's Elements]{.idx} starts with 23 definitions, 5 postulates and
 2. to produce a finite straight line continuously in a straight line;
 3. to describe a circle with any centre and distance;
 4. that all right angles are equal to one another;
+<!-- mhb:allow W003 the fifth postulate is quoted from Heath's translation -->
 5. that, if a straight line falling on two straight lines makes the interior angles on the same side less than two right angles, the two straight lines, if produced indefinitely, meet on that side on which are the angles less than the two right angles.
 
 The common notions are general rules about magnitudes. The first says that things which are equal to the same thing are also equal to one another. The last says that the whole is greater than the part.

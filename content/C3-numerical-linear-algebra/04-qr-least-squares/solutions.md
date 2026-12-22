@@ -96,7 +96,7 @@ Let $K_\alpha (y, z) = 0$, that is, $\alpha y + A z = 0$ and $A^{\mathsf T} y = 
 :::
 
 ::: solution exr:qrl-lean-rotation
-After `Matrix.mem_orthogonalGroup_iff` the goal is $A \cdot \operatorname{star} A = 1$. The tactics `ext` and `fin_cases` split it into the four entries, and `simp` with `Matrix.mul_apply` and `Fin.sum_univ_two` writes each entry as a sum of two products; over $\mathbb{R}$ the star of a number is the number. The entries are $c^{2} + s^{2} = 1$, $c s - s c = 0$, $s c - c s = 0$ and $s^{2} + c^{2} = 1$. The diagonal ones follow from the hypothesis by `linear_combination h`, and the off-diagonal ones by `ring`.
+After `Matrix.mem_orthogonalGroup_iff` the goal is $A \cdot \operatorname{star} A = 1$. The tactics `ext` and `fin_cases` split it into the four entries, and `simp` with `Matrix.mul_apply` and `Fin.sum_univ_two` writes each entry as a sum of two products. Over $\mathbb{R}$ the star of a number is the number. The entries are $c^{2} + s^{2} = 1$, $c s - s c = 0$, $s c - c s = 0$ and $s^{2} + c^{2} = 1$. The diagonal ones follow from the hypothesis by `linear_combination h`, and the off-diagonal ones by `ring`.
 
 ```lean
 import Mathlib

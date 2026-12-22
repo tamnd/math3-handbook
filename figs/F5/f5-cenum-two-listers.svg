@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="68.19pt" viewBox="0 0 378.1 68.19">
 <!-- figure f5-cenum-two-listers from figs/F5/f5-cenum-two-listers.py, function listers; fig:cenum-two-listers -->
-<metadata id="m3-figure">{"name": "f5-cenum-two-listers", "source": "figs/F5/f5-cenum-two-listers.py", "function": "listers", "labels": ["fig:cenum-two-listers"], "sha256": "e7e26b0b747cfeeddcb8518dc41024ee6e4ffe9c6a392b2f51a267c6563ec4b3", "alt": "Two horizontal time lines with the stages 0 to 20. On the top line, the lister of HaltsIfEven marks 0, 2, 4 and 6 at the stages 1, 6, 11 and 16. On the bottom line, the lister of HaltsIfOdd marks 1, 3, 5 and 7 at the stages 3, 8, 13 and 18. A box on the right, the decider asked about 7, waits on both lines; a dashed line at the stage 18 meets the mark 7 on the bottom line, and the decider answers odd."}</metadata>
+<metadata id="m3-figure">{"name": "f5-cenum-two-listers", "source": "figs/F5/f5-cenum-two-listers.py", "function": "listers", "labels": ["fig:cenum-two-listers"], "sha256": "0439aeec0cbb944dbe610c6a31438b798c87d4f76c21453671baef5c3297525b", "alt": "Two horizontal time lines with the stages 0 to 20. On the top line, the lister of HaltsIfEven marks 0, 2, 4 and 6 at the stages 1, 6, 11 and 16. On the bottom line, the lister of HaltsIfOdd marks 1, 3, 5 and 7 at the stages 3, 8, 13 and 18. A box on the right, the decider asked about 7, waits on both lines; a dashed line at the stage 18 meets the mark 7 on the bottom line, and the decider answers odd."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -165,15 +165,19 @@
 <use xlink:href="#glyph-0-9" x="55.995" y="25.204"/>
 <use xlink:href="#glyph-0-10" x="59.075" y="25.204"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 82.29 13.26 L 78.1 13.26 C 77.55 13.26 77.11 13.7 77.11 14.24 L 77.11 19.5 C 77.11 20.05 77.55 20.48 78.1 20.48 L 82.29 20.48 C 82.83 20.48 83.27 20.05 83.27 19.5 L 83.27 14.24 C 83.27 13.7 82.83 13.26 82.29 13.26 Z M 82.29 13.26 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="78.591" y="18.94"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 136.5 13.31 L 132.3 13.31 C 131.76 13.31 131.32 13.75 131.32 14.3 L 131.32 19.5 C 131.32 20.05 131.76 20.48 132.3 20.48 L 136.5 20.48 C 137.04 20.48 137.48 20.05 137.48 19.5 L 137.48 14.3 C 137.48 13.75 137.04 13.31 136.5 13.31 Z M 136.5 13.31 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="132.799" y="18.995"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 190.7 13.31 L 186.52 13.31 C 185.97 13.31 185.53 13.75 185.53 14.3 L 185.53 19.5 C 185.53 20.05 185.97 20.48 186.52 20.48 L 190.7 20.48 C 191.25 20.48 191.69 20.05 191.69 19.5 L 191.69 14.3 C 191.69 13.75 191.25 13.31 190.7 13.31 Z M 190.7 13.31 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="187.006" y="18.995"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 244.91 13.25 L 240.72 13.25 C 240.18 13.25 239.73 13.69 239.73 14.23 L 239.73 19.5 C 239.73 20.05 240.18 20.48 240.72 20.48 L 244.91 20.48 C 245.45 20.48 245.89 20.05 245.89 19.5 L 245.89 14.23 C 245.89 13.69 245.45 13.25 244.91 13.25 Z M 244.91 13.25 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="241.213" y="18.933"/>
 </g>
@@ -191,15 +195,19 @@
 <use xlink:href="#glyph-0-12" x="55.829" y="52.318"/>
 <use xlink:href="#glyph-0-12" x="59.317" y="52.318"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 103.97 40.45 L 99.78 40.45 C 99.24 40.45 98.8 40.89 98.8 41.43 L 98.8 46.62 C 98.8 47.16 99.24 47.6 99.78 47.6 L 103.97 47.6 C 104.52 47.6 104.96 47.16 104.96 46.62 L 104.96 41.43 C 104.96 40.89 104.52 40.45 103.97 40.45 Z M 103.97 40.45 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="100.274" y="46.113"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 158.18 40.38 L 153.99 40.38 C 153.45 40.38 153 40.82 153 41.36 L 153 46.62 C 153 47.16 153.45 47.6 153.99 47.6 L 158.18 47.6 C 158.72 47.6 159.16 47.16 159.16 46.62 L 159.16 41.36 C 159.16 40.82 158.72 40.38 158.18 40.38 Z M 158.18 40.38 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="154.482" y="46.058"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 212.39 40.36 L 208.2 40.36 C 207.65 40.36 207.21 40.8 207.21 41.35 L 207.21 46.62 C 207.21 47.16 207.65 47.6 208.2 47.6 L 212.39 47.6 C 212.93 47.6 213.37 47.16 213.37 46.62 L 213.37 41.35 C 213.37 40.8 212.93 40.36 212.39 40.36 Z M 212.39 40.36 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="208.689" y="46.051"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 266.59 40.33 L 262.4 40.33 C 261.86 40.33 261.42 40.77 261.42 41.31 L 261.42 46.62 C 261.42 47.16 261.86 47.6 262.4 47.6 L 266.59 47.6 C 267.14 47.6 267.58 47.16 267.58 46.62 L 267.58 41.31 C 267.58 40.77 267.14 40.33 266.59 40.33 Z M 266.59 40.33 "/>
 <g fill="#962c8d">
 <use xlink:href="#glyph-1-7" x="262.896" y="46.037"/>
 </g>

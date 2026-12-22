@@ -71,7 +71,7 @@ The gambler's ruin with the target $N = 10$, for the win probabilities $p = \fra
 
 The test `TestRuin` of the Go package plays the game $10^5$ times from $i = 5$ with $N = 10$. For $p = \frac12$ the fraction of ruins is $0.4991$ and the mean length is $24.88$. For $p = 0.45$ the fraction is $0.7310$, against the exact $0.7317$, and the mean length is $23.16$, against $23.17$.
 
-Now let the casino be infinitely rich: let $N \to \infty$ with $i$ fixed. The walk on $\{0, 1, 2, \dots\}$ that stops at 0 reaches 0 before $N$ on events that increase with $N$, and their union is the event that it reaches 0 at all, because the walk needs at least $N - i$ steps to reach $N$. By the continuity of probability, the probability of ruin is the limit of $r_i$:
+Now let the casino be infinitely rich: let $N \to \infty$ with $i$ fixed. The walk on $\{0, 1, 2, \dots\}$ that stops at 0 reaches 0 before $N$ on events that increase with $N$. Their union is the event that it reaches 0 at all, because the walk needs at least $N - i$ steps to reach $N$. By the continuity of probability, the probability of ruin is the limit of $r_i$:
 $$ \lim_{N \to \infty} r_i = \begin{cases} 1 , & p \le \frac12 , \\ \rho^i = \left(\frac{q}{p}\right)^i , & p > \frac12 . \end{cases} $$
 For $p < \frac12$, $\rho > 1$, and $\frac{\rho^i - \rho^N}{1 - \rho^N} \to 1$. A gambler in a fair game against an infinitely rich opponent is ruined with probability 1, although the game is fair at each step. With $p = 0.6$ and $i = 5$ she survives for ever with probability $1 - (2/3)^5 \approx 0.868$.
 

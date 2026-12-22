@@ -1,7 +1,7 @@
 ---
 title: Phương trình bậc năm và định lý Abel-Ruffini
 source: content/A5-galois-theory/09-quintic/index.md
-source_hash: "65ac2289"
+source_hash: "73c413fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,4 +32,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 8, bạn cần [[solvable-by-radicals|tính giải được bằng căn thức]] (@def:kumm-solvable-radicals), [[galois-criterion|tiêu chuẩn Galois]] (@thm:kumm-criterion) và nhóm $F_{20}$ của $x^5 - 2$ (@prop:kumm-x5-minus-2). Từ Chương 6, bạn cần [[galois-group-of-polynomial|nhóm Galois của một đa thức]], định lý Artin (@thm:ftgt-artin), định lý cơ bản (@thm:ftgt-fundamental) và sự kiện một đa thức bất khả quy có nhóm bắc cầu (@prop:ftgt-transitive). Từ Chương 2, bạn cần [[elementary-symmetric-polynomial|các đa thức đối xứng sơ cấp]] và định lý cơ bản về [[symmetric-polynomial|các đa thức đối xứng]] (@thm:splf-symmetric-fundamental). Từ A3, bạn cần [[transitive-action|các tác động bắc cầu]] (@def:act-fixed-points), [[transposition|các chuyển vị]] và sự kiện chúng sinh ra $S_n$ (@prop:alt-transpositions-generate), định lý Cauchy (@thm:act-cauchy), định lý quỹ đạo-nhóm con ổn định (@thm:act-orbit-stabilizer), chuẩn hóa tử của các nhóm con, các định lý Sylow (@thm:syl-second, @thm:syl-third), [[simple-group|tính đơn]] của $A_5$ (@thm:alt-a5-simple) và các nhóm đối xứng giải được (@thm:solv-sn). Từ A4, bạn cần [[eisenstein-criterion|tiêu chuẩn Eisenstein]] (@thm:irrt-eisenstein). Từ N1, bạn cần định lý giá trị trung gian (@thm:intermediate-value) và định lý Rolle (@thm:rolle).
+Từ Chương 8, bạn cần [[solvable-by-radicals|tính giải được bằng căn thức]] (@def:kumm-solvable-radicals), [[galois-criterion|tiêu chuẩn Galois]] (@thm:kumm-criterion) và nhóm $F_{20}$ của $x^5 - 2$ (@prop:kumm-x5-minus-2). Từ Chương 6, bạn cần [[galois-group-of-polynomial|nhóm Galois của một đa thức]], định lý Artin (@thm:ftgt-artin), định lý cơ bản (@thm:ftgt-fundamental) và sự kiện một đa thức bất khả quy có nhóm bắc cầu (@prop:ftgt-transitive). Từ Chương 2, bạn cần [[elementary-symmetric-polynomial|các đa thức đối xứng sơ cấp]] và định lý cơ bản về [[symmetric-polynomial|các đa thức đối xứng]] (@thm:splf-symmetric-fundamental). Từ A3, bạn cần [[transitive-action|các tác động bắc cầu]] (@def:act-fixed-points), [[transposition|các chuyển vị]] và sự kiện chúng sinh ra $S_n$ (@prop:alt-transpositions-generate), định lý Cauchy (@thm:act-cauchy), định lý quỹ đạo-nhóm con ổn định (@thm:act-orbit-stabilizer) và chuẩn hóa tử của các nhóm con. Từ A3, bạn cũng cần các định lý Sylow (@thm:syl-second, @thm:syl-third), [[simple-group|tính đơn]] của $A_5$ (@thm:alt-a5-simple) và các nhóm đối xứng giải được (@thm:solv-sn). Từ A4, bạn cần [[eisenstein-criterion|tiêu chuẩn Eisenstein]] (@thm:irrt-eisenstein). Từ N1, bạn cần định lý giá trị trung gian (@thm:intermediate-value) và định lý Rolle (@thm:rolle).

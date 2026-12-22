@@ -58,7 +58,7 @@ For a proof see [@diestel2017, Section 4.4]. The Petersen graph is not planar, s
 
 ## The Platonic solids
 
-A convex solid gives a plane graph: look into it from just above its top face, and its corners and edges appear as a drawing with the top face as the outer face. @fig:platonic-graphs shows the five Platonic solids drawn this way.
+A convex solid gives a plane graph: look into it from a point close above its top face, and its corners and edges appear as a drawing with the top face as the outer face. @fig:platonic-graphs shows the five Platonic solids drawn this way.
 
 ::: figure fig:platonic-graphs {fig=d1-platonic-graphs width=1.0}
 The five Platonic solids as plane graphs. Each face of the solid is a face of the drawing, and the outer face is the face nearest to the eye. Below each drawing is Euler's formula $v - e + f = 2$ for it.

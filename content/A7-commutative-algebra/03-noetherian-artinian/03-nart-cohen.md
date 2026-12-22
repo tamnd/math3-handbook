@@ -13,7 +13,7 @@ One direction holds by the definition. For the other, suppose that $A$ is not No
 
 First, $\Sigma$ has a maximal element. Let $(I_j)$ be a chain in $\Sigma$ and $I = \bigcup_j I_j$. If $I$ had generators $c_1, \dots, c_m$, all of them would lie in one $I_j$, and then $I_j = I$ would be finitely generated. So $I \in \Sigma$, and Zorn's lemma gives a maximal element $P$ of $\Sigma$.
 
-Second, $P$ is prime. It is proper, since $A = (1)$. Suppose $a, b \notin P$ and $ab \in P$. The ideal $P + (a)$ is larger than $P$, so it has finitely many generators, say $p_1, \dots, p_n \in P$ and $a$. The ideal $(P : a) = \{ x \in A : xa \in P \}$ contains $P$ and $b$, so it has finitely many generators too. Then
+Second, $P$ is prime. It is proper, since $A = (1)$ is finitely generated and so does not lie in $\Sigma$. Suppose $a, b \notin P$ and $ab \in P$. The ideal $P + (a)$ is larger than $P$, so it has finitely many generators, say $p_1, \dots, p_n \in P$ and $a$. The ideal $(P : a) = \{ x \in A : xa \in P \}$ contains $P$ and $b$, so it has finitely many generators too. Then
 $$ P = (p_1, \dots, p_n) + a \, (P : a) , $$ {#eq:nart-cohen}
 and the right side has finitely many generators, a contradiction.
 :::

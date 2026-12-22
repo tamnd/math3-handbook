@@ -1,7 +1,7 @@
 ---
 title: Định lý đổi biến
 source: content/N2-multivariable-calculus/11-change-of-variables/02-cov-theorem.md
-source_hash: "552d7275"
+source_hash: "aa1d306a"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Chứng minh trên là đầy đủ, trừ một điểm mà ta chỉ phác họ
 
 ## Những cạnh không quan trọng
 
-Tọa độ cực biến hình chữ nhật $[0, R] \times [0, 2\pi]$ lên hình tròn bán kính $R$, nhưng ánh xạ này không phải là vi phôi: toàn bộ cạnh $r = 0$ biến thành gốc tọa độ, và các cạnh $\theta = 0$ và $\theta = 2\pi$ biến thành cùng một đoạn thẳng. Những điểm xấu này nằm trên cạnh của hình chữ nhật, một tập có thể tích không, và chúng không gây hại.
+Tọa độ cực biến hình chữ nhật $[0, R] \times [0, 2\pi]$ lên hình tròn bán kính $R$, nhưng ánh xạ này không phải là vi phôi. Toàn bộ cạnh $r = 0$ biến thành gốc tọa độ, và các cạnh $\theta = 0$ và $\theta = 2\pi$ biến thành cùng một đoạn thẳng. Những điểm xấu này nằm trên cạnh của hình chữ nhật, một tập có thể tích không, và chúng không gây hại.
 
 ::: corollary cor:cov-boundary (Đổi biến với một cạnh xấu)
 Cho $U \subseteq \mathbb{R}^n$ mở, cho $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$ thuộc lớp $C^1$, và cho $D \subseteq U$ compact và đo được Jordan. Giả sử $\boldsymbol{\Phi}$ là đơn ánh trên phần trong của $D$ và $\det J_{\boldsymbol{\Phi}} \ne 0$ ở đó. Khi đó $\boldsymbol{\Phi}(D)$ đo được Jordan, và @eq:cov-formula đúng với mỗi $f$ liên tục trên $\boldsymbol{\Phi}(D)$.

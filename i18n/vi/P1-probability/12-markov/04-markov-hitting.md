@@ -1,7 +1,7 @@
 ---
 title: Xác suất chạm và phân tích bước đầu
 source: content/P1-probability/12-markov/04-markov-hitting.md
-source_hash: "ecbf9cc3"
+source_hash: "2faafcbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Bài toán phá sản của con bạc với mục tiêu $N = 10$, với các xá
 
 Phép kiểm thử `TestRuin` của gói Go chơi trò chơi $10^5$ lần từ $i = 5$ với $N = 10$. Với $p = \frac12$, tỉ lệ phá sản là $0.4991$ và độ dài trung bình là $24.88$. Với $p = 0.45$, tỉ lệ là $0.7310$, so với giá trị đúng $0.7317$, và độ dài trung bình là $23.16$, so với $23.17$.
 
-Bây giờ cho sòng bạc giàu vô hạn: cho $N \to \infty$ với $i$ cố định. Bước ngẫu nhiên trên $\{0, 1, 2, \dots\}$ dừng tại 0 đạt đến 0 trước $N$ trên các biến cố tăng theo $N$, và hợp của chúng là biến cố nó đạt đến 0, vì bước ngẫu nhiên cần ít nhất $N - i$ bước để đạt đến $N$. Theo tính liên tục của xác suất, xác suất phá sản là giới hạn của $r_i$:
+Bây giờ cho sòng bạc giàu vô hạn: cho $N \to \infty$ với $i$ cố định. Bước ngẫu nhiên trên $\{0, 1, 2, \dots\}$ dừng tại 0 đạt đến 0 trước $N$ trên các biến cố tăng theo $N$. Hợp của chúng là biến cố nó đạt đến 0, vì bước ngẫu nhiên cần ít nhất $N - i$ bước để đạt đến $N$. Theo tính liên tục của xác suất, xác suất phá sản là giới hạn của $r_i$:
 $$ \lim_{N \to \infty} r_i = \begin{cases} 1 , & p \le \frac12 , \\ \rho^i = \left(\frac{q}{p}\right)^i , & p > \frac12 . \end{cases} $$
 Với $p < \frac12$, $\rho > 1$, và $\frac{\rho^i - \rho^N}{1 - \rho^N} \to 1$. Một con bạc trong một cuộc chơi công bằng với một đối thủ giàu vô hạn phá sản với xác suất 1, mặc dù cuộc chơi công bằng ở mỗi bước. Với $p = 0.6$ và $i = 5$, cô ấy sống sót mãi mãi với xác suất $1 - (2/3)^5 \approx 0.868$.
 

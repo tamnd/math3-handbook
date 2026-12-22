@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/notes.md
-source_hash: "c97296fa"
+source_hash: "850e5b32"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Niels Henrik Abel tìm ra công thức @eq:lvar-abel-two năm 1827 trong một b
 
 Émile Mathieu gặp phương trình @eq:lvar-mathieu năm 1868, khi ông nghiên cứu dao động của một màng có biên elip [@mathieu1868]. Trong tọa độ elip, phương trình sóng tách biến được, và thừa số góc $P$ thỏa mãn $P'' + (R - 2h^2 \cos 2\alpha) P = 0$, chính là @eq:lvar-mathieu với các tên khác cho các hằng số.
 
-George William Hill nghiên cứu chuyển động của cận điểm của mặt trăng, điểm trên quỹ đạo của nó gần trái đất nhất. Công trình của ông được in riêng năm 1877 và in lại trên Acta Mathematica năm 1886 [@hill1886]. Ông đưa bài toán về một phương trình tuyến tính cấp hai có hệ số là một chuỗi côsin theo thời gian. Ông viết nghiệm dưới dạng một chuỗi các hàm mũ, như trong @exr:lvar-hill-paper, và thu được vô hạn phương trình tuyến tính cho các hệ số. Định thức của chúng có cấp vô hạn, và Hill chứng minh rằng điều kiện cho số mũ $c$ có dạng $\sin^2 \frac{\pi c}{2} = \nabla(0) \sin^2 \frac{\pi \sqrt{\theta_0}}{2}$, trong đó $\nabla(0)$ là giá trị của định thức này tại $c = 0$ và $\theta_0$ là số hạng hằng của hệ số. Ông phát biểu tiêu chuẩn để $c$ là số thực, điều quyết định nghiệm có bị chặn hay không, chính là nội dung của @thm:lvar-hill.
+George William Hill nghiên cứu chuyển động của cận điểm của mặt trăng, điểm trên quỹ đạo của nó gần trái đất nhất. Công trình của ông được in riêng năm 1877 và in lại trên Acta Mathematica năm 1886 [@hill1886]. Ông đưa bài toán về một phương trình tuyến tính cấp hai có hệ số là một chuỗi côsin theo thời gian. Ông viết nghiệm dưới dạng một chuỗi các hàm mũ, như trong @exr:lvar-hill-paper, và thu được vô hạn phương trình tuyến tính cho các hệ số. Định thức của chúng có cấp vô hạn. Hill chứng minh rằng điều kiện cho số mũ $c$ có dạng $\sin^2 \frac{\pi c}{2} = \nabla(0) \sin^2 \frac{\pi \sqrt{\theta_0}}{2}$, trong đó $\nabla(0)$ là giá trị của định thức này tại $c = 0$ và $\theta_0$ là số hạng hằng của hệ số. Ông phát biểu tiêu chuẩn để $c$ là số thực, điều quyết định nghiệm có bị chặn hay không, chính là nội dung của @thm:lvar-hill.
 
 Gaston Floquet xét năm 1883 một phương trình tuyến tính cấp bất kỳ có các hệ số cùng một chu kỳ [@floquet1883]. Ông lập phương trình bậc $n$ cho các nhân tử của phép thế mà một chu kỳ tác động lên một hệ nghiệm cơ bản, và chứng minh rằng với mỗi nghiệm $s$ có một nghiệm với $f(t + T) = s f(t)$. Với các nghiệm bội, các đa thức theo $t$ xuất hiện, như trong @exr:lvar-floquet-paper. Phương pháp của ông tiếp nối công trình của Fuchs về phương trình tuyến tính.
 

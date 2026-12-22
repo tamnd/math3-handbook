@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N5-complex-analysis/07-argument-principle/solutions.md
-source_hash: "f6dcbf65"
+source_hash: "5f8a7556"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:argp-stability
 1. Đa thức thứ nhất là $(z + 1)^3$, với mọi không điểm tại $-1$, nên nó ổn định. Với đa thức thứ hai, $a b = 2 < 3 = c$, nên nó không ổn định. Các không điểm của nó ở gần $-1.28$ và $0.14 \pm 1.53 i$.
-2. Nếu $c = 0$, thì $0$ là một không điểm. Nếu $b = 0$ và $c > 0$, các không điểm $\pm i \sqrt c$ nằm trên trục. Ngoài ra $p(iy) = (c - y^2) + i b y$ không có không điểm. Với $b > 0$ và $c > 0$ đường cong đến từ hướng $-1$ trong nửa mặt phẳng dưới, cắt trục ảo âm, điểm $c > 0$ và trục ảo dương, và trở về hướng $-1$ trong nửa mặt phẳng trên. Acgumen tăng thêm $2\pi$, nên $L - R = 2$ và $L = 2$. Với $b < 0$ đường cong chạy theo chiều ngược lại, độ biến thiên là $-2\pi$ và $R = 2$. Với $c < 0$ đường cong nằm trong nửa mặt phẳng trái, độ biến thiên là $0$ và $L = R = 1$.
+2. Nếu $c = 0$, thì $0$ là một không điểm. Nếu $b = 0$ và $c > 0$, các không điểm $\pm i \sqrt c$ nằm trên trục. Ngoài ra $p(iy) = (c - y^2) + i b y$ không có không điểm. Với $b > 0$ và $c > 0$ đường cong đến từ hướng $-1$ trong nửa mặt phẳng dưới và cắt trục ảo âm, điểm $c > 0$ và trục ảo dương. Rồi nó trở về hướng $-1$ trong nửa mặt phẳng trên. Acgumen tăng thêm $2\pi$, nên $L - R = 2$ và $L = 2$. Với $b < 0$ đường cong chạy theo chiều ngược lại, độ biến thiên là $-2\pi$ và $R = 2$. Với $c < 0$ đường cong nằm trong nửa mặt phẳng trái, độ biến thiên là $0$ và $L = R = 1$.
 3. Theo quy tắc cho đa thức bậc ba, nó ổn định đúng khi $k > 0$ và $2 \cdot 3 > k$, tức là $0 < k < 6$.
 :::
 

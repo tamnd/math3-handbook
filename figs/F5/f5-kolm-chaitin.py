@@ -35,6 +35,6 @@ def chaitin(c):
     c.region([(0, 0), (NMAX, 0), (NMAX, LT), (0, LT)], color="muted", k=0.85)
     c.segment((0, LT), (NMAX, LT), color="accent", width=0.9)
     c.label((NMAX, LT), "L_T", pos="right", size="scriptsize", color="accent")
-    c.label((9.6, LT / 2), r"T \text{ proves } C(x) > L \text{ only here}", pos="center", size="scriptsize")
+    c.label((9.6, LT / 2), r"T \text{ proves } C(x) > L \text{ only here}", pos="center", size="scriptsize", halo=True)
     c.arrow((NMAX + 1.2, LT + 2.2), (9.0, 9.4), color="muted", width=0.5)
     c.label((NMAX + 1.2, LT + 2.2), r"\text{true, unprovable in } T", pos="right", size="scriptsize", color="muted")
