@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/06-jordan-form/exercises.md
-source_hash: "e40a3491"
+source_hash: "0bcaef29"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ A = \begin{bmatrix} 0 & 1 & 4 & 2 & -1 & 3 \\ 11 & -4 & 6 & 0 & -4 & 4 \\ 13 
 
 ::: exercise exr:jor-lean {level=2 lean=true}
 Trong Lean với Mathlib, cho `N3 : Matrix (Fin 3) (Fin 3) ℚ` là khối lũy linh $J_3(0)$, viết là `!![0, 1, 0; 0, 0, 1; 0, 0, 0]`. Chứng minh rằng `N3 ^ 3 = 0 ∧ N3 ^ 2 ≠ 0`. Điều này nói rằng chỉ số lũy linh của $J_3(0)$ là $3$.
+:::
+
+::: lean exr:jor-lean
 :::
 
 ::: exercise exr:jor-resonance {level=2}

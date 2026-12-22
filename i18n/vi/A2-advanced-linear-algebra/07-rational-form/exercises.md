@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/07-rational-form/exercises.md
-source_hash: "21ef1b48"
+source_hash: "080570b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ $$ A = \begin{bmatrix} 0 & -1 & 1 & 1 \\ 0 & 1 & 0 & 0 \\ 0 & -1 & 1 & -1 \\ 1 &
 
 ::: exercise exr:rcf-lean {level=2 lean=true}
 Trong Lean với Mathlib, chứng minh rằng ma trận đồng hành của $x^2 + a_1 x + a_0$ có đa thức đặc trưng này: với `a₀ a₁ : ℚ`, ma trận `!![0, -a₀; 1, -a₁]` có `charpoly = X ^ 2 + C a₁ * X + C a₀`. Dùng công thức cho đa thức đặc trưng của một ma trận cỡ $2 \times 2$.
+:::
+
+::: lean exr:rcf-lean
 :::
 
 ::: exercise exr:rcf-transpose {level=3}

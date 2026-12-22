@@ -1,7 +1,7 @@
 ---
 title: Không gian étalé
 source: content/F6-category-theory/12-sheaves/05-shv-etale.md
-source_hash: "de5372ce"
+source_hash: "3e4d21a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục này dán các thớ của một tiền bó thành một không gian trên
 
 ::: definition def:shv-etale (Không gian étalé)
 Cho $F$ là một tiền bó trên $X$. **Không gian étalé** $\operatorname{Et}(F)$ của nó là hợp rời của các thớ $F_x$ với $x \in X$, cùng với ánh xạ $\pi \colon \operatorname{Et}(F) \to X$ gửi $F_x$ tới $x$. Tôpô của nó có cơ sở gồm các tập $\{ [s]_x : x \in U \}$ với các tập mở $U$ và các lát cắt $s \in F(U)$.
+:::
+
+::: lean def:shv-etale
 :::
 
 Các tập này tạo thành một cơ sở. Nếu một mầm $g$ nằm trong tập của $s \in F(U)$ và tập của $t \in F(V)$, thì $g = [s]_x = [t]_x$, nên $s$ và $t$ trùng nhau trên một tập mở $W$ quanh $x$. Tập của $s|_W$ chứa $g$ và nằm trong cả hai tập. Mỗi lát cắt $s \in F(U)$ cho ánh xạ $\hat{s} \colon U \to \operatorname{Et}(F)$, $x \mapsto [s]_x$, với $\pi \circ \hat{s} = 1_U$. Ánh xạ này liên tục, vì nghịch ảnh của tập của $t \in F(V)$ là tập các điểm tại đó $s$ và $t$ có cùng mầm, và tập này mở theo @eq:shv-germ.

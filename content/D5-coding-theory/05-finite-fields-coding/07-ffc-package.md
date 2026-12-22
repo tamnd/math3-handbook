@@ -6,7 +6,7 @@ The programs of Chapters 6 to 13 use the Go package `gf` in `examples/D5/gf`. It
 
 ## Elements and polynomials
 
-An element of $\mathbb{F}_{p^m}$ is an integer from $0$ to $q - 1$. Its digits in base $p$ are the coefficients of a polynomial of degree less than $m$, with the constant term as the last digit.
+An element of $\mathbb{F}_{p^m}$ is an integer from $0$ to $p^m - 1$. Its digits in base $p$ are the coefficients of a polynomial of degree less than $m$, with the constant term as the last digit.
 
 - `New(p, mod)` makes the field of an irreducible polynomial over $\mathbb{F}_p$, and `Of(q)` chooses a primitive polynomial.
 - `Add`, `Sub`, `Mul`, `Inv`, `Div`, `Pow`, `Trace`, `Exp`, `Log` and `Zech` compute with elements, and `Root(n)` has order $n$.

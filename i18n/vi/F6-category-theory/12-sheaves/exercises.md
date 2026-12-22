@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/12-sheaves/exercises.md
-source_hash: "fa4142f6"
+source_hash: "1c7c2b87"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ example {X : TopCat.{0}} (F : TopCat.Sheaf (Type 0) X) {ι : Type} (U : ι → O
     s = t := by
   sorry
 ```
+:::
+
+::: lean exr:shv-lean
 :::
 
 ## Cùng trao đổi

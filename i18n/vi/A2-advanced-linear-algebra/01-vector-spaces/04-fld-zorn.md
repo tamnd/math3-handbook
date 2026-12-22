@@ -1,7 +1,7 @@
 ---
 title: Mọi không gian đều có cơ sở
 source: content/A2-advanced-linear-algebra/01-vector-spaces/04-fld-zorn.md
-source_hash: "f86f35c2"
+source_hash: "3f906c04"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Nhắc lại từ F1, Chương 6 khái niệm [[partial-order>|thứ tự bộ p
 
 ::: definition def:fld-chain (Xích)
 Một **xích** trong một tập sắp thứ tự bộ phận $P$ là một tập con $C$ của $P$ trong đó hai phần tử bất kỳ đều so sánh được: với $x$, $y$ thuộc $C$, $x \le y$ hoặc $y \le x$.
+:::
+
+::: lean def:fld-chain
 :::
 
 Với các tập sắp thứ tự theo quan hệ bao hàm, một xích là một họ các tập mà hai tập bất kỳ lồng nhau, tập này nằm trong tập kia. Các tập $S_n = \{1, x, \dots, x^{n - 1}\}$ của $F[x]$ lập thành một xích, được vẽ ở @fig:fld-zorn-chain. Hợp của một xích các tập là một cận trên của xích, vì nó chứa mọi phần tử của xích.
@@ -47,6 +50,9 @@ Cho $V$ là một không gian vectơ.
 Với phần 1, gọi $P$ là tập các tập con độc lập tuyến tính của $V$ chứa $S$, sắp thứ tự theo quan hệ bao hàm. Nó khác rỗng, vì nó chứa $S$. Cho $C$ là một xích trong $P$, và gọi $U$ là hợp các phần tử của nó (nếu $C$ rỗng, lấy $U = S$). Ta chứng minh $U$ độc lập tuyến tính. Lấy một tập hữu hạn $u_1, \dots, u_k$ các vectơ phân biệt của $U$ và một tổ hợp $\sum c_j u_j = 0$. Mỗi $u_j$ nằm trong một phần tử $A_j$ nào đó của $C$. Hữu hạn tập $A_1, \dots, A_k$ này lồng nhau, nên tập lớn nhất trong số chúng chứa mọi $u_j$. Tập đó độc lập tuyến tính, nên mọi $c_j$ bằng không. Vậy $U$ thuộc $P$ và là một cận trên của $C$. Theo bổ đề Zorn, $P$ có một phần tử tối đại $B$. Nếu $B$ không sinh ra $V$ thì một vectơ $v$ nằm ngoài bao tuyến tính của nó sẽ cho tập độc lập tuyến tính lớn hơn $B \cup \{v\}$ trong $P$. Vậy $B$ sinh ra $V$, và nó là một cơ sở chứa $S$.
 
 Với phần 2, ta chạy lại cùng chứng minh đó với $S$ rỗng và với $P$ là tập các tập con độc lập tuyến tính của $T$. Một phần tử tối đại $B$ trong $P$ này có mọi $t$ của $T$ nằm trong bao tuyến tính của nó, vì nếu không thì $B \cup \{t\}$ sẽ lớn hơn. Khi đó bao tuyến tính của $B$ chứa $T$ và do đó bằng $V$. Phần 3 là phần 1 với $S = \emptyset$.
+:::
+
+::: lean thm:fld-basis-exists
 :::
 
 ::: example ex:fld-basis-r-over-q (Một cơ sở của các số thực trên các số hữu tỉ)
