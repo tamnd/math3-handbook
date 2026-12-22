@@ -61,7 +61,7 @@ Ví dụ cho thấy điều gì hỏng bên ngoài $L^2$. Hàm hộp bị chặn
 
 ## Tính biến đổi Hilbert
 
-Trên $N$ mẫu của một chu kỳ, biến đổi Fourier rời rạc đóng vai trò của $\mathcal{F}$, và hàm nhân trở thành $-i \operatorname{sgn}(k)$ cho các tần số $|k| < \frac{N}{2}$.
+Trên $N$ mẫu của một chu kỳ, biến đổi Fourier rời rạc đóng vai trò của $\mathcal{F}$, và nhân tử trở thành $-i \operatorname{sgn}(k)$ cho các tần số $|k| < \frac{N}{2}$.
 
 ::: algorithm alg:plch-hilbert (Biến đổi Hilbert bằng biến đổi rời rạc)
 1. đầu vào: các mẫu $f_j = f(x_j)$ tại $x_j = -\frac{L}{2} + \frac{jL}{N}$, $j = 0, \dots, N - 1$, với $N$ là một lũy thừa của $2$
@@ -87,7 +87,7 @@ for j := range out {
 }
 ```
 
-Để thử, lấy $f = \big( \frac{x}{1 + x^2} \big)' = \frac{1 - x^2}{(1 + x^2)^2}$. Toán tử $H$ giao hoán với $\frac{d}{dx}$, vì cả hai tác động bằng các hàm nhân, và $H \frac{x}{1 + x^2} = \pi H^2 P = -\pi P$. Vậy $H f = \big( \frac{-1}{1 + x^2} \big)' = \frac{2x}{(1 + x^2)^2}$. Với $L = 400$ và $N = 16384$ thuật toán trả về $H f$ với sai số lớn nhất $6.5 \cdot 10^{-6}$. Trên các mẫu của $\cos 3\theta$ trên một chu kỳ nó trả về $\sin 3\theta$ với sai số không quá $5 \cdot 10^{-15}$.
+Để thử, lấy $f = \big( \frac{x}{1 + x^2} \big)' = \frac{1 - x^2}{(1 + x^2)^2}$. Toán tử $H$ giao hoán với $\frac{d}{dx}$, vì cả hai tác động bằng các nhân tử, và $H \frac{x}{1 + x^2} = \pi H^2 P = -\pi P$. Vậy $H f = \big( \frac{-1}{1 + x^2} \big)' = \frac{2x}{(1 + x^2)^2}$. Với $L = 400$ và $N = 16384$ thuật toán trả về $H f$ với sai số lớn nhất $6.5 \cdot 10^{-6}$. Trên các mẫu của $\cos 3\theta$ trên một chu kỳ nó trả về $\sin 3\theta$ với sai số không quá $5 \cdot 10^{-15}$.
 
 ::: check chk:plch-hilbert
 1. $H$ áp dụng cho $H f$ cho gì, và $\lVert H f \rVert_2$ bằng gì?

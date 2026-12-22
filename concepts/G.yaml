@@ -6981,3 +6981,103 @@
   home: G7/01-affine-varieties/07-avar-principal
   prerequisites: [zariski-topology-variety, ring-of-fractions]
   mathlib: none
+- id: projective-space-over-field
+  term:
+    en: projective n-space
+    vi: không gian xạ ảnh n chiều
+  forms:
+    en: [projective $n$-space, projective n-spaces]
+    vi: [các không gian xạ ảnh n chiều]
+  home: G7/02-projective-varieties/02-pvar-space
+  prerequisites: [subspace, dimension, equivalence-class]
+  mathlib: Projectivization
+- id: standard-affine-piece
+  term:
+    en: standard affine piece
+    vi: mảnh afin chuẩn
+  forms:
+    en: [standard affine pieces]
+    vi: [các mảnh afin chuẩn]
+  home: G7/02-projective-varieties/02-pvar-space
+  prerequisites: [projective-space-over-field]
+  mathlib: none
+- id: projective-variety
+  term:
+    en: projective variety
+    vi: đa tạp xạ ảnh
+  forms:
+    en: [projective varieties]
+    vi: [các đa tạp xạ ảnh]
+  home: G7/02-projective-varieties/03-pvar-varieties
+  prerequisites: [projective-space-over-field, affine-variety, multivariate-polynomial-ring]
+  mathlib: none
+- id: projective-hypersurface
+  term:
+    en: projective hypersurface
+    vi: siêu mặt xạ ảnh
+  forms:
+    en: [projective hypersurfaces]
+    vi: [các siêu mặt xạ ảnh]
+  home: G7/02-projective-varieties/03-pvar-varieties
+  prerequisites: [projective-variety]
+  mathlib: none
+- id: affine-cone
+  term:
+    en: affine cone over a projective variety
+    vi: nón afin trên một đa tạp xạ ảnh
+  forms:
+    en: [affine cones over projective varieties, affine cone, affine cones]
+    vi: [các nón afin trên đa tạp xạ ảnh, nón afin]
+  home: G7/02-projective-varieties/03-pvar-varieties
+  prerequisites: [projective-variety]
+  mathlib: none
+- id: projective-nullstellensatz
+  term:
+    en: projective Nullstellensatz
+    vi: định lý không điểm xạ ảnh
+  forms:
+    en: []
+    vi: []
+  home: G7/02-projective-varieties/04-pvar-nullstellensatz
+  prerequisites: [projective-variety, hilbert-nullstellensatz, radical-of-ideal]
+  mathlib: none
+- id: homogenization
+  term:
+    en: homogenization
+    vi: thuần nhất hóa
+  forms:
+    en: [homogenizations, dehomogenization, dehomogenizations]
+    vi: [các thuần nhất hóa, khử thuần nhất hóa]
+  home: G7/02-projective-varieties/05-pvar-closure
+  prerequisites: [multivariate-polynomial-ring]
+  mathlib: none
+- id: projective-closure
+  term:
+    en: projective closure
+    vi: bao đóng xạ ảnh
+  forms:
+    en: [projective closures]
+    vi: [các bao đóng xạ ảnh]
+  home: G7/02-projective-varieties/05-pvar-closure
+  prerequisites: [homogenization, projective-variety, standard-affine-piece]
+  mathlib: none
+- id: twisted-cubic
+  term:
+    en: twisted cubic
+    vi: đường bậc ba xoắn
+  forms:
+    en: [twisted cubics]
+    vi: [các đường bậc ba xoắn]
+  home: G7/02-projective-varieties/07-pvar-twisted-cubic
+  prerequisites: [projective-variety, projective-closure]
+  mathlib: none
+- id: points-general-position-projective
+  term:
+    en: points in general linear position
+    vi: các điểm ở vị trí tổng quát tuyến tính
+  forms:
+    en: [general linear position]
+    vi: [vị trí tổng quát tuyến tính]
+  home: G7/02-projective-varieties/07-pvar-twisted-cubic
+  prerequisites: [projective-space-over-field, basis]
+  mathlib: none

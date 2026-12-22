@@ -1698,7 +1698,7 @@ volumes:
     budget: 450
     prerequisites: [T1, A7, N5]
     msc: ["11R"]
-    status: planned
+    status: writing
   - code: T3
     title: Analytic Number Theory
     slug: analytic-number-theory

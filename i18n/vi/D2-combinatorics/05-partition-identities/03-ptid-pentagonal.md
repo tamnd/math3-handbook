@@ -1,7 +1,7 @@
 ---
 title: Định lý số ngũ giác
 source: content/D2-combinatorics/05-partition-identities/03-ptid-pentagonal.md
-source_hash: "7a365a4d"
+source_hash: "c060e340"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Hai ngoại lệ được vẽ trong @fig:ptid-franklin-exceptions. Trong ngoạ
 Hai phân hoạch có ba phần mà cả hai bước đều thất bại: $5 + 4 + 3$ của 12 và $6 + 5 + 4$ của 15. Đường dốc chạy qua mọi hàng và gặp đáy, được tô màu, tại ô cuối cùng của nó. Trong phân hoạch thứ nhất $s = t = r$, và trong phân hoạch thứ hai $s = t + 1$ và $t = r$.
 :::
 
-::: proposition prop:ptid-franklin-involution (Phép đối hợp Franklin)
+::: proposition prop:ptid-franklin-involution (Phép đối hợp Franklin) {lean="none: a long case analysis on `Nat.Partition`"}
 Với mỗi $n \ge 0$, ánh xạ $\varphi$ là một phép đối hợp đổi dấu trên $D_n$. Điểm bất động duy nhất của nó là $(2k - 1) + \dots + k$ khi $n = k(3k - 1)/2$ với $k \ge 1$, là phân hoạch $2k + \dots + (k + 1)$ khi $n = k(3k + 1)/2$ với $k \ge 1$, và là $\varnothing$ khi $n = 0$. Với các $n$ khác nó không có điểm bất động.
 :::
 
