@@ -10575,6 +10575,8 @@ symbols:
     local:
       - scope: G6/10-fuchsian-groups
         meaning: the modular curves X(Gamma) of groups Gamma of finite index in the modular group, the quotients of the upper half-plane with the cusps added
+      - scope: C6
+        meaning: 'the z-transform of the signal x, as X(z)'
   - latex: '\varphi^*'
     meaning: the pullback of functions along a polynomial map \varphi of varieties, g to g after \varphi
     concept: pullback-of-functions
@@ -10874,9 +10876,4 @@ symbols:
   - latex: '\uparrow_M .'
     meaning: upsampling, which puts M - 1 zeros after each value of a signal x
     concept: upsampling
-    volume: C6
-  # C6 Signal Processing, Chapter 5
-  - latex: 'X(.)'
-    meaning: the z-transform of the signal x, as X(z)
-    concept: z-transform
     volume: C6
