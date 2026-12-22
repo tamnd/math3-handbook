@@ -23,9 +23,9 @@ D = np.array([math.cos(TILT), 0.0, math.sin(TILT)])
 E = np.cross(P, D)
 
 
-def point(r, t, s=1.0):
-    """The point at the distance r from P in the direction that makes the angle t with D, on the sphere of radius s."""
-    return s * (math.cos(r) * P + math.sin(r) * (math.cos(t) * D + math.sin(t) * E))
+def point(r, t):
+    """The point at the distance r from P in the direction that makes the angle t with D."""
+    return math.cos(r) * P + math.sin(r) * (math.cos(t) * D + math.sin(t) * E)
 
 
 for r in (0.3, 1.0, 2.0, 3.0):
@@ -46,13 +46,14 @@ def picture(a, b):
     s = Scene(a)
     ball = np.array([[point(r, t) for t in np.linspace(0, 2 * math.pi, 37)] for r in np.linspace(0, math.pi, 19)])
     s.surface(ball, color="light", width=0.05, k=(0.35, 0.95))
-    wedge = np.array([[point(r, t, 1.004) for t in np.linspace(-EPS / 2, EPS / 2, 5)] for r in np.linspace(0, math.pi, 49)])
-    s.surface(wedge, color="accent", edge=None, width=0.0, k=(0.5, 0.85))
-    for t in (-EPS / 2, EPS / 2):
-        s.curve([point(r, t, 1.006) for r in np.linspace(0, math.pi, 61)], color="accent", width=1.3, bias=0.2)
-    for k in range(1, 12):
-        s.curve([point(math.pi * k / 12, t, 1.006) for t in np.linspace(-EPS / 2, EPS / 2, 7)], color="ink", width=0.5, bias=0.2)
     s.draw()
+    rs = np.linspace(0, math.pi, 61)
+    up, down = ([point(r, t) for r in rs] for t in (EPS / 2, -EPS / 2))
+    a.path(up + down[::-1], color=None, closed=True, fill=tint("accent", 0.7))
+    for k in range(1, 12):
+        a.path([point(math.pi * k / 12, t) for t in np.linspace(-EPS / 2, EPS / 2, 7)], color="ink", width=0.5)
+    a.path(up, color="accent", width=1.3)
+    a.path(down, color="accent", width=1.3)
     a.point(P, "p", pos="left", r=1.7)
     a.point(-P, "-p", pos="right", r=1.7)
     for y, f, R, name in ((2.05, math.sin, math.pi, "S^2"), (1.05, lambda r: r, 2.1, r"\mathbb{R}^2"), (-0.65, math.sinh, 1.9, r"\mathbb{H}^2")):

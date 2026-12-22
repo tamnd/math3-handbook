@@ -43,7 +43,7 @@ def picture(a, b):
     p.f(lambda r: abs(math.sin(2 * r)) / 2, math.pi / 2, math.pi, color="accent", width=1.4)
     p.label((2.2, math.sin(2.2)), r"u", pos="above right")
     p.label((math.pi / 4, 0.5), r"iw", pos="below", gap=4)
-    for k, (x, y) in zip((1, 2, 3, 4), ((-1.1, 0.65), (0.85, 0.65), (-1.1, -0.85), (0.85, -0.85))):
+    for k, (x, y) in zip((1, 2, 3, 4), ((-1.15, 0.65), (1.05, 0.65), (-1.15, -0.85), (1.05, -0.85))):
         r = k * math.pi / 8
         ts = np.linspace(0, 2 * math.pi, 73)[:-1]
         pts = [(x + math.sin(r) * math.cos(t), y + math.sin(2 * r) / 2 * math.sin(t)) for t in ts]

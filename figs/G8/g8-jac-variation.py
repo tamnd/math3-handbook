@@ -2,11 +2,11 @@
 
 The surface z = (x^2 - y^2)/4 for |x| <= 1.7, |y| <= 1.3. The curve sigma is the geodesic from A = (-1.45, -0.15) with a velocity of
 length 1 that is orthogonal to gamma. The family is f(s, t) = the geodesic from sigma(s) with the velocity W(s), the transport of
-gamma'(0) + s J'(0) along sigma, for s = -0.6, -0.4, ..., 0.6 and 0 <= t <= 2.9, with |gamma'| = 1 and J'(0) = -0.45 J(0). The
+gamma'(0) + s J'(0) along sigma, for s = -0.6, -0.4, ..., 0.6 and 0 <= t <= 2.9, with |gamma'| = 1 and J'(0) = -0.3 J(0). The
 arrows are J(t) = d/ds f(0, t), times 0.4, at t = 0, 0.29 k.
 
 The program computes J by differences in s. It checks that J is orthogonal to gamma', and that |J| solves f'' + Kf = 0 with
-f(0) = 1, f'(0) = -0.45 and the curvature K = -(1/4)/(1 + (x^2 + y^2)/4)^2 of the surface.
+f(0) = 1, f'(0) = -0.3 and the curvature K = -(1/4)/(1 + (x^2 + y^2)/4)^2 of the surface.
 """
 
 import math
@@ -18,7 +18,7 @@ from g8rgeokit import Graph, frame, geodesic
 from mhb.figlib import FULL, figure
 
 S = Graph(lambda x, y: (x / 2, -y / 2), lambda x, y: (0.5, 0.0, -0.5))
-T, N, B = 2.9, 400, -0.45
+T, N, B = 2.9, 400, -0.3
 
 
 def lift(x, y):
@@ -76,7 +76,7 @@ ALT = ("A saddle surface with seven curves that run from left to right. They sta
        "Arrows along the middle curve point to the next curves. They are shortest in the middle of the surface.")
 
 
-@figure("g8-jac-variation", size=(FULL, 2.6), view=(-68, 38), alt=ALT)
+@figure("g8-jac-variation", size=(FULL, 2.6), view=(-76, 42), alt=ALT)
 def picture(ax):
     s = Scene(ax)
     P = np.array([[lift(x, y) for y in np.linspace(-1.3, 1.3, 27)] for x in np.linspace(-1.7, 1.7, 35)])

@@ -5,7 +5,7 @@ For 720 directions alpha the program solves c'' = -(Hess F(c', c')/|grad F|^2) g
 rho(alpha) of f. The angle alpha is 0 for the tangent part of the z axis. (a) 48 of these geodesics up to c(alpha) = c(rho(alpha)), and the closed curve of the points c(alpha), seen from the
 direction of -p. (b) rho(alpha).
 
-The program checks with parabolas through the extreme values that rho goes from 2.92674 to 4.69352, as in the Go package, that rho' changes its
+The program checks with parabolas through the extreme values that rho goes from 2.92666 to 4.69358, as in the Go package, that rho' changes its
 sign 4 times, and that c' = rho' gamma' as in @eq:jac-envelope.
 """
 
@@ -69,7 +69,7 @@ def top(i):
 
 VALUES = sorted(top(i) for i in TURN)
 print("extreme values of rho:", VALUES, "at", [round(float(ALPHA[i]), 3) for i in TURN])
-assert abs(VALUES[0] - 2.92674) < 2e-4 and abs(VALUES[-1] - 4.69352) < 2e-4
+assert abs(VALUES[0] - 2.92666) < 1e-5 and abs(VALUES[-1] - 4.69358) < 1e-5
 STEP = 2 * math.pi / M
 DC, DR = (np.roll(END, -1, axis=0) - np.roll(END, 1, axis=0)) / (2 * STEP), (np.roll(RHO, -1) - np.roll(RHO, 1)) / (2 * STEP)
 assert np.max(np.linalg.norm(DC - DR[:, None] * VEL, axis=1)) < 2e-3

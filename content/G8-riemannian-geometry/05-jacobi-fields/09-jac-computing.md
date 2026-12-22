@@ -133,7 +133,7 @@ func Cusps(rho []float64) int {
 }
 ```
 
-For the half axes $1, 1.2, 1.5$ and the point $(0.7821, 0.5127, 0.6804)$ the lengths go from $2.92674$ to $4.69352$, and the program counts four cusps (@fig:jac-conjugate). It also finds four for the half axes $2, 1.5, 1$ and $1, 1.1, 3$ at points that are not umbilic. For the umbilic point $(0.59330, 0, 1.20748)$ all lengths agree with $3.96635990$ up to rounding, and all geodesics meet at the opposite point. There the conjugate locus is one point, as on a sphere.
+For the half axes $1, 1.2, 1.5$ and the point $(0.7821, 0.5127, 0.6804)$ the lengths go from $2.92666$ to $4.69358$, and the program counts four cusps (@fig:jac-conjugate). It also finds four for the half axes $2, 1.5, 1$ and $1, 1.1, 3$ at points that are not umbilic. For the umbilic point $(0.59330, 0, 1.20748)$ all lengths agree with $3.96635990$ up to rounding, and all geodesics meet at the opposite point. There the conjugate locus is one point, as on a sphere.
 
 ::: check chk:jac-computing
 1. For which $n$ does @alg:jac-conjugate find the first conjugate point on $S^n$?
