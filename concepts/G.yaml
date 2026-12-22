@@ -8698,6 +8698,87 @@
   home: G8/07-second-variation/08-svar-synge
   prerequisites: [second-variation-energy, totally-geodesic-submanifold]
   mathlib: none
+# G8 Riemannian Geometry, Chapter 8: The Cartan-Hadamard theorem.
+- id: cartan-hadamard-theorem
+  term:
+    en: Cartan-Hadamard theorem
+    vi: định lý Cartan-Hadamard
+  forms:
+    en: [theorem of Cartan and Hadamard]
+    vi: [định lý của Cartan và Hadamard]
+  home: G8/08-cartan-hadamard-theorem/02-chad-theorem
+  prerequisites: [hopf-rinow-theorem, sectional-curvature]
+  mathlib: none
+- id: hadamard-manifold
+  term:
+    en: Hadamard manifold
+    vi: đa tạp Hadamard
+  forms:
+    en: [Hadamard manifolds]
+    vi: [các đa tạp Hadamard]
+  home: G8/08-cartan-hadamard-theorem/03-chad-convexity
+  prerequisites: [cartan-hadamard-theorem]
+  mathlib: none
+- id: geodesically-convex-function
+  term:
+    en: geodesically convex function
+    vi: hàm lồi trắc địa
+  forms:
+    en: [geodesically convex functions, geodesically convex]
+    vi: [các hàm lồi trắc địa]
+  home: G8/08-cartan-hadamard-theorem/03-chad-convexity
+  prerequisites: [hadamard-manifold]
+  mathlib: none
+- id: cartan-fixed-point-theorem
+  term:
+    en: Cartan's fixed point theorem
+    vi: định lý điểm bất động Cartan
+  forms:
+    en: [fixed point theorem of Cartan]
+    vi: [định lý điểm bất động của Cartan]
+  home: G8/08-cartan-hadamard-theorem/05-chad-fixed
+  prerequisites: [hadamard-manifold]
+  mathlib: none
+- id: axial-isometry
+  term:
+    en: axial isometry
+    vi: phép đẳng cự có trục
+  forms:
+    en: [axial isometries]
+    vi: [các phép đẳng cự có trục]
+  home: G8/08-cartan-hadamard-theorem/06-chad-axes
+  prerequisites: [hadamard-manifold]
+  mathlib: none
+- id: flat-strip-lemma
+  term:
+    en: flat strip lemma
+    vi: bổ đề dải phẳng
+  forms:
+    en: [flat strip]
+    vi: [dải phẳng]
+  home: G8/08-cartan-hadamard-theorem/06-chad-axes
+  prerequisites: [axial-isometry]
+  mathlib: none
+- id: preissmann-theorem
+  term:
+    en: Preissmann's theorem
+    vi: định lý Preissmann
+  forms:
+    en: [theorem of Preissmann]
+    vi: [định lý của Preissmann]
+  home: G8/08-cartan-hadamard-theorem/07-chad-preissmann
+  prerequisites: [axial-isometry, flat-strip-lemma]
+  mathlib: none
+- id: sphere-at-infinity
+  term:
+    en: sphere at infinity
+    vi: mặt cầu ở vô cực
+  forms:
+    en: [spheres at infinity]
+    vi: [các mặt cầu ở vô cực]
+  home: G8/08-cartan-hadamard-theorem/08-chad-infinity
+  prerequisites: [hadamard-manifold, geodesic-ray]
+  mathlib: none
 - id: sheaf-on-basis
   term:
     en: sheaf on a basis
