@@ -63,7 +63,7 @@ $$ I = \int \eta^2 \varphi^2 |\nabla \sigma|^2 \, dx = -2 \int \eta \, \varphi^2
 By @eq:eei-growth the last factor is at most $2 \sqrt C$. The other factor is at most $I^{1/2}$, so $I \le 16 C$ for all $R$. Hence $\int_{\mathbb{R}^n} \varphi^2 |\nabla \sigma|^2 \, dx$ is finite. Then its part over $B_{2R} \setminus B_R$ goes to $0$ for $R \to \infty$, and the inequality gives $I \to 0$. So $\nabla \sigma = 0$.
 :::
 
-In the plane this decides the whole question. All solutions that increase in one direction have the profile of @fig:eei-profile.
+In the plane this decides the whole question. All bounded solutions that increase in one direction have the profile of @fig:eei-profile.
 
 ::: theorem thm:eei-de-giorgi-plane (De Giorgi's conjecture in the plane)
 Let $u$ be a bounded solution of $-\Delta u = u - u^3$ in $\mathbb{R}^2$ of class $C^2$ with $\partial_y u > 0$. Then there are a unit vector $e$ with $e_2 > 0$ and a number $s_0$ with
