@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C9-cryptography/00-front/01-c9-how-to-use.md
-source_hash: "68a00d20"
+source_hash: "286a3ded"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,8 @@ Khi học xong cuốn sách, bạn có thể:
 - chọn một đường cong eliptic an toàn, phá một đường cong dị thường và một đường cong có bậc nhúng nhỏ, và dựng từ một cặp ghép một phép mã hóa dùng tên làm khóa;
 - định nghĩa chữ ký số, chứng minh sự an toàn của chữ ký Lamport, chữ ký băm toàn miền và chữ ký Schnorr, và giải thích cuộc trao đổi mở đầu một kết nối web;
 - viết một chứng minh không tiết lộ tri thức cùng với bộ mô phỏng của nó, chứng minh rằng bài toán tô 3 màu có một chứng minh như vậy, và biến một cuộc đối thoại thành một chữ ký hoặc một chứng minh ngắn;
-- chặn độ dài vectơ ngắn nhất của một dàn bằng định lý Minkowski, chạy thuật toán LLL, chứng minh sự an toàn của sơ đồ Regev từ bài toán học với lỗi, và giải thích vì sao độ khó của bài toán này suy ra từ trường hợp xấu nhất của các bài toán về dàn;
+- chặn độ dài vectơ ngắn nhất của một dàn bằng định lý Minkowski, và chạy thuật toán LLL;
+- chứng minh sự an toàn của sơ đồ Regev từ bài toán học với lỗi, và giải thích vì sao độ khó của bài toán này suy ra từ trường hợp xấu nhất của các bài toán về dàn;
 - nhân bằng phép biến đổi lý thuyết số, và mô tả ba tiêu chuẩn hậu lượng tử của năm 2024 cùng các chứng minh đằng sau chúng.
 
 ## Cuốn sách này dành cho ai

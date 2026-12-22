@@ -25,7 +25,8 @@ When you finish the book, you can:
 - choose a safe elliptic curve, break an anomalous curve and a curve of small embedding degree, and build encryption with names as keys from a pairing;
 - define a digital signature, prove the security of Lamport's, full-domain hash and Schnorr signatures, and explain the exchange that starts a web connection;
 - write a zero-knowledge proof with its simulator, prove that 3-coloring has one, and turn a conversation into a signature or a short proof;
-- bound the shortest vector of a lattice by Minkowski's theorem, run the LLL algorithm, prove the security of Regev's scheme from learning with errors, and explain how its hardness follows from the worst case of lattice problems;
+- bound the shortest vector of a lattice by Minkowski's theorem, and run the LLL algorithm;
+- prove the security of Regev's scheme from learning with errors, and explain how its hardness follows from the worst case of lattice problems;
 - multiply with the number-theoretic transform, and describe the three post-quantum standards of 2024 with the proofs behind them.
 
 ## Who this book is for
