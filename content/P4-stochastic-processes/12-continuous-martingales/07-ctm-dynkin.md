@@ -43,11 +43,11 @@ Let $S_\rho = \inf\{t \ge 0 : \lvert B_t \rvert = \rho\}$, and let $0 < r < \lve
 4. In part 1 let $R \to \infty$: $\mathbb{P}_x(S_r < \infty) = (r/\lvert x \rvert)^{d-2}$ for $\lvert x \rvert > r$. For $R > \max(r, \lvert x \rvert)$ the time $S_R$ is finite, and by the strong Markov property the path after $S_R$ visits $\{\lvert y \rvert \le r\}$ with the probability $(r/R)^{d-2}$. So the probability that $B$ is in this ball at arbitrarily large times is at most $(r/R)^{d-2}$ for all these $R$, hence it is $0$. Take $r = 1, 2, \ldots$.
 :::
 
+In the plane the return takes long (@fig:ctm-annulus). From the distance $1$, a path reaches the distance $\frac{1}{100}$ before the distance $100$ with the probability $\frac12$, and before the distance $10^6$ with the probability $\frac{6}{8} = \frac34$. In dimension $3$ the first probability is $\frac{0.99}{99.99} = 0.0099$. P1 has the same change between the dimensions $2$ and $3$ for the simple random walk (@thm:polya-recurrence). The walk returns to its starting point in the plane, but Brownian motion returns only to each neighbourhood of it.
+
 ::: figure fig:ctm-annulus {fig=p4-ctm-annulus width=1.0 panels=2}
 (a) Three simulated planar paths from a point at the distance $1$ from $0$, up to the exit from the annulus $\frac12 < \lvert y \rvert < 2$, from numpy seed $12$. The inner circle is reached first with the probability $\frac12$. (b) The probability to reach the distance $\frac12$ before the distance $R$, from the distance $1$. For $d = 1$ and $2$ it tends to $1$, for $d = 2$ slowly. For $d = 3$ it tends to $\frac12$.
 :::
-
-In the plane the return takes long (@fig:ctm-annulus). From the distance $1$, a path reaches the distance $\frac{1}{100}$ before the distance $100$ with the probability $\frac12$, and before the distance $10^6$ with the probability $\frac{6}{8} = \frac34$. In dimension $3$ the first probability is $\frac{0.99}{99.99} = 0.0099$. P1 has the same change between the dimensions $2$ and $3$ for the simple random walk (@thm:polya-recurrence). The walk returns to its starting point in the plane, but Brownian motion returns only to each neighbourhood of it.
 
 ::: example ex:ctm-ball (The mean exit time from a ball)
 Let $\lvert x \rvert < R$. Take $f(y) = \lvert y \rvert^2$ for $\lvert y \rvert \le R$, cut off outside. There $\frac12 \Delta f = d$. So $R^2 = \lvert x \rvert^2 + d \, \mathbb{E}_x[S_R]$, and $\mathbb{E}_x[S_R] = \frac{R^2 - \lvert x \rvert^2}{d}$. For $d = 1$ and $a = b = R$ this is $ab$ again if the start is $0$.
