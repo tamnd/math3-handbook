@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/notes.md
-source_hash: "fd175d6f"
+source_hash: "e1433d9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ Chương này dùng phân thớ đối tiếp xúc và dạng chính tắc của
 
 ## Sách khác
 
-[@arnold1989, §§14-16] trình bày biến đổi Legendre, các phương trình Hamilton, định lý Liouville và hồi quy, còn §§37 và 38 trình bày dạng symplectic. [@marsdenratiu1999, Chapters 2, 5, 6 and 7] phát triển cùng chủ đề này trên các đa tạp và trong số chiều vô hạn. [@josesaletan1998, Chapter 5] có nhiều hệ được giải chi tiết. [@landau1976, §§40 and 46] suy ra các phương trình Hamilton và định lý Liouville trong vài trang.
+[@arnold1989, §§14-16] trình bày biến đổi Legendre, các phương trình Hamilton, định lý Liouville và hồi quy, còn §§37 và 38 trình bày dạng symplectic. [@marsdenratiu1999, Chapters 2, 5, 6 and 7] phát triển cùng chủ đề này trên các đa tạp và trong số chiều vô hạn. [@josesaletan1998, Chapter 5] có nhiều hệ được giải chi tiết. [@landau1976, Chapter VII] suy ra các phương trình Hamilton và định lý Liouville trong vài trang.

@@ -5360,3 +5360,111 @@
     vi: thuật toán Berlekamp-Massey
   home: D5/08-berlekamp-welch/06-bwd-massey
   prerequisites: [linear-complexity, key-equation]
+# D5 Coding Theory, Chapter 9
+- id: reed-muller-code
+  term:
+    en: Reed-Muller code
+    vi: mã Reed-Muller
+  forms:
+    en: [Reed-Muller codes, RM code, RM codes]
+    vi: [các mã Reed-Muller, mã RM]
+  home: D5/09-reed-muller/02-rmc-definition
+  prerequisites: [linear-code, multivariate-polynomial-ring]
+- id: u-u-plus-v-construction
+  term:
+    en: "(u | u + v) construction"
+    vi: "phép dựng (u | u + v)"
+  forms:
+    en: [Plotkin construction]
+    vi: [phép dựng Plotkin]
+  home: D5/09-reed-muller/03-rmc-plotkin
+  prerequisites: [linear-code, minimum-distance]
+- id: majority-logic-decoding
+  term:
+    en: majority logic decoding
+    vi: giải mã theo đa số
+  forms:
+    en: ["Reed's algorithm", majority vote decoding]
+    vi: [thuật toán Reed]
+  home: D5/09-reed-muller/05-rmc-majority
+  prerequisites: [reed-muller-code]
+- id: hadamard-code
+  term:
+    en: Hadamard code
+    vi: mã Hadamard
+  forms:
+    en: [Hadamard codes]
+    vi: [các mã Hadamard]
+  home: D5/09-reed-muller/06-rmc-hadamard
+  prerequisites: [linear-code]
+# D5 Coding Theory, Chapter 10
+- id: weight-distribution
+  term:
+    en: weight distribution
+    vi: phân bố trọng số
+  forms:
+    en: [weight distributions, weight distribution of a code]
+    vi: [các phân bố trọng số, phân bố trọng số của một mã]
+  home: D5/10-macwilliams/01-macw-opening
+  prerequisites: [linear-code, hamming-weight]
+- id: weight-enumerator
+  term:
+    en: weight enumerator
+    vi: đa thức trọng số
+  forms:
+    en: [weight enumerators, weight enumerator of a code]
+    vi: [các đa thức trọng số, đa thức trọng số của một mã]
+  home: D5/10-macwilliams/01-macw-opening
+  prerequisites: [weight-distribution]
+- id: additive-character
+  term:
+    en: additive character of a finite field
+    vi: đặc trưng cộng tính của trường hữu hạn
+  forms:
+    en: [additive characters of a finite field]
+    vi: [các đặc trưng cộng tính của trường hữu hạn]
+  home: D5/10-macwilliams/02-macw-characters
+  prerequisites: [field-trace]
+  mathlib: AddChar
+- id: macwilliams-identity
+  term:
+    en: MacWilliams identity
+    vi: đồng nhất thức MacWilliams
+  forms:
+    en: [MacWilliams identities]
+    vi: [các đồng nhất thức MacWilliams]
+  home: D5/10-macwilliams/03-macw-identity
+  prerequisites: [weight-enumerator, dual-code, additive-character]
+- id: krawtchouk-polynomial
+  term:
+    en: Krawtchouk polynomial
+    vi: đa thức Krawtchouk
+  forms:
+    en: [Krawtchouk polynomials]
+    vi: [các đa thức Krawtchouk]
+  home: D5/10-macwilliams/04-macw-krawtchouk
+  prerequisites: [macwilliams-identity]
+- id: pless-power-moments
+  term:
+    en: Pless power moments
+    vi: các mômen lũy thừa Pless
+  forms:
+    en: [Pless power moment]
+    vi: [mômen lũy thừa Pless]
+  home: D5/10-macwilliams/04-macw-krawtchouk
+  prerequisites: [macwilliams-identity, stirling-second-kind]
+- id: gleason-weight-enumerator-theorem
+  term:
+    en: Gleason's theorem on weight enumerators
+    vi: định lý Gleason về đa thức trọng số
+  home: D5/10-macwilliams/05-macw-gleason
+  prerequisites: [macwilliams-identity, self-dual-code]
+- id: linear-programming-bound
+  term:
+    en: linear programming bound
+    vi: cận quy hoạch tuyến tính
+  forms:
+    en: [Delsarte's linear programming bound, linear programming bounds]
+    vi: [cận quy hoạch tuyến tính của Delsarte, các cận quy hoạch tuyến tính]
+  home: D5/10-macwilliams/06-macw-lp
+  prerequisites: [krawtchouk-polynomial]

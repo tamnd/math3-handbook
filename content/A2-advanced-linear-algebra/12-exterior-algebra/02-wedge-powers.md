@@ -14,6 +14,9 @@ $$ L(v_1 \wedge \dots \wedge v_k) = f(v_1, \dots, v_k) \quad \text{for all } v_1
 We set $\Lambda^0 V = F$ and $\Lambda^1 V = V$. The elements of $\Lambda^k V$ are called $k$-vectors, and the elements $v_1 \wedge \dots \wedge v_k$ are the wedges of $k$ vectors.
 :::
 
+::: lean def:wedge-exterior-power
+:::
+
 As in @thm:tp-universal, two exterior powers are isomorphic by exactly one isomorphism that maps wedges to wedges, so we may speak of the exterior power.
 
 ::: proposition prop:wedge-construction (Construction of $\Lambda^k V$)

@@ -1,7 +1,7 @@
 ---
 title: Cơ sở đối ngẫu
 source: content/A2-advanced-linear-algebra/03-duality/02-dual-basis.md
-source_hash: "651a058f"
+source_hash: "4df25ce8"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $b_1, \dots, b_n$ là một cơ sở của $V$. Mỗi $v$ trong $V$ viết �
 ::: definition def:dual-basis (Cơ sở đối ngẫu)
 Cho $b_1, \dots, b_n$ là một cơ sở của $V$. **Cơ sở đối ngẫu** là danh sách các phiếm hàm $\varphi_1, \dots, \varphi_n$ với
 $$ \varphi_i(b_j) = \delta_{ij} = \begin{cases} 1 & \text{nếu } i = j , \\ 0 & \text{nếu } i \neq j . \end{cases} $$ {#eq:dual-delta}
+:::
+
+::: lean def:dual-basis
 :::
 
 Theo @thm:fld-free-on-basis, có đúng một ánh xạ tuyến tính $\varphi_i \colon V \to F$ nhận các giá trị này trên cơ sở, nên định nghĩa có nghĩa. Phiếm hàm $\varphi_i$ là tọa độ thứ $i$: $\varphi_i(v) = c_i$. Ký hiệu $\delta_{ij}$ là ký hiệu delta Kronecker.

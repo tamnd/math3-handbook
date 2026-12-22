@@ -12,6 +12,9 @@ Recall from F1, Chapter 6 a [[partial-order>|partial order]] $\le$ on a set $P$ 
 A **chain** in a partially ordered set $P$ is a subset $C$ of $P$ in which any two elements are comparable: for $x$, $y$ in $C$, $x \le y$ or $y \le x$.
 :::
 
+::: lean def:fld-chain
+:::
+
 For sets ordered by inclusion, a chain is a family of sets of which any two are nested, one inside the other. The sets $S_n = \{1, x, \dots, x^{n - 1}\}$ of $F[x]$ form a chain, drawn in @fig:fld-zorn-chain. The union of a chain of sets is an upper bound of the chain, since it contains each member.
 
 ::: figure fig:fld-zorn-chain {fig=a2-fld-zorn-chain width=0.95}
@@ -43,6 +46,9 @@ Let $V$ be a vector space.
 For part 1, let $P$ be the set of independent subsets of $V$ that contain $S$, ordered by inclusion. It is not empty, since $S$ is in it. Let $C$ be a chain in $P$, and let $U$ be the union of its members (if $C$ is empty, take $U = S$). We show that $U$ is independent. Take a finite set $u_1, \dots, u_k$ of distinct vectors of $U$ and a combination $\sum c_j u_j = 0$. Each $u_j$ lies in some member $A_j$ of $C$. The finitely many sets $A_1, \dots, A_k$ are nested, so the largest of them contains all the $u_j$. That set is independent, so all $c_j$ are zero. So $U$ is in $P$ and is an upper bound of $C$. By Zorn's lemma, $P$ has a maximal element $B$. If $B$ did not span $V$, a vector $v$ outside its span would give the larger independent set $B \cup \{v\}$ in $P$. So $B$ spans $V$, and it is a basis that contains $S$.
 
 For part 2, run the same proof with $S$ empty and with $P$ the independent subsets of $T$. A maximal $B$ in this $P$ has each $t$ of $T$ in its span, since otherwise $B \cup \{t\}$ would be larger. The span of $B$ then contains $T$ and so equals $V$. Part 3 is part 1 with $S = \emptyset$.
+:::
+
+::: lean thm:fld-basis-exists
 :::
 
 ::: example ex:fld-basis-r-over-q (A basis of the real numbers over the rationals)
