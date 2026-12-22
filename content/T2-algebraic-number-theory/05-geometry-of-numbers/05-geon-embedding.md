@@ -34,7 +34,7 @@ So the square root of the discriminant, which Chapter 2 defined with traces, is 
 ::: example ex:geon-covolumes (Three rings of integers)
 1. For $K = \mathbb{Q}(\sqrt2)$ the vectors $j_K(1) = (1, 1)$ and $j_K(\sqrt2) = (\sqrt2, -\sqrt2)$ are a basis of $j_K(\mathcal{O}_K)$. The determinant is $-2\sqrt2$, and the covolume is $\sqrt8 = \sqrt{d_K}$. This is the lower part of @fig:nfld-real-dense.
 2. For $K = \mathbb{Q}(\sqrt{-5})$ the basis is $(1, 0)$, $(0, \sqrt5)$. The covolume $\sqrt5$ is $\frac12\sqrt{20}$, as the theorem says with $r_2 = 1$.
-3. For $K = \mathbb{Q}(\theta)$ with $\theta = \sqrt[3]2$ we have $\mathcal{O}_K = \mathbb{Z}[\theta]$ and $d_K = -108$ (@sec:nrmd-basis). The lattice lies in $\mathbb{R} \times \mathbb{C} = \mathbb{R}^3$, and its covolume is $\frac12\sqrt{108} = 3\sqrt3 = 5.19\ldots$.
+3. For $K = \mathbb{Q}(\theta)$ with $\theta = \sqrt[3]2$ we have $\mathcal{O}_K = \mathbb{Z}[\theta]$ and $d_K = -108$ (@sec:nrmd-finding). The lattice lies in $\mathbb{R} \times \mathbb{C} = \mathbb{R}^3$, and its covolume is $\frac12\sqrt{108} = 3\sqrt3 = 5.19\ldots$.
 :::
 
 ::: pitfall pit:geon-normalization (The factor $2^{-r_2}$)
