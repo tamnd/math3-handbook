@@ -2209,6 +2209,22 @@ D4 Chapter 11 (derandomization) chose these words. The registry gives phương p
 | maximal independent set | tập độc lập tối đại |
 | biased game; k in a row | trò chơi lệch; trò chơi k ô liên tiếp |
 
+D4 Chapter 12 (thresholds and the Kahn-Kalai conjecture) chose these words. The registry gives xác suất tới hạn, ngưỡng kỳ vọng, ngưỡng kỳ vọng phân số, độ đo trải, định lý Park-Pham and hoa hướng dương. An up-set is họ tăng here, glossed once as tập trên to tie it to Chapter 8. Logarithm is lôgarit, as in the rest of D4 vi. A preprint is bản tiền ấn phẩm, and refereed is bình duyệt.
+
+| English | Vietnamese |
+|---|---|
+| cover; cost; weak cover | phủ; chi phí; phủ yếu |
+| nontrivial up-set; ground set; transversal | họ tăng không tầm thường; tập nền; tập ngang |
+| minimal fragment; counting lemma; halving | mảnh tối tiểu; bổ đề đếm; phép chia đôi |
+| linear forest; unit (contracted path); cyclic order | rừng tuyến tính; khối; thứ tự vòng |
+| copy; star; spanning path | bản sao; hình sao; đường đi khung |
+| sunflower conjecture; spread lemma; well spread | giả thuyết hoa hướng dương; bổ đề trải; trải tốt |
+| linear programming duality; feasible | đối ngẫu quy hoạch tuyến tính; chấp nhận được |
+| infimum; supremum | cận dưới đúng; cận trên đúng |
+| weight function; local property; influence | hàm trọng số; tính chất địa phương; độ ảnh hưởng |
+| phase transition; forbidden pattern; falling factorial | chuyển pha; mẫu bị cấm; lũy thừa giảm |
+| Shamir's problem; lower set; stated (block title) | bài toán Shamir; tập dưới; phát biểu không chứng minh |
+
 ### 5.11 Type theory (F7)
 
 F7 Chapter 11 (identity types) chose these words. The registry gives kiểu đồng nhất, quy nạp đường, tiên đề K, mô hình grupoit, kiểu co rút được, tiên đề đơn trị, lý thuyết kiểu đồng luân, hàm khử and dạng chuẩn tắc. The kernel is nhân kiểm tra (registry proof-kernel); Chapters 1 to 10 still say hạt nhân in places, and the univalence axiom is tiên đề đơn trị.
