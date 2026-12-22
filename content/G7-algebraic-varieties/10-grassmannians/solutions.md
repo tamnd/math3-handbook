@@ -43,19 +43,20 @@ The pivots are in the columns $1$ and $2$, so the line is in $C_{12}$.
 :::
 
 ::: answer chk:grsm-four-lines
-1. The lines $u = \lambda v$ of the quadric form the family of $L_1$, together with $v = 0$. So $A = \lambda$ is a scalar matrix. All transversals of the first three lines meet $L_4$, and there are infinitely many.
-2. Now $b_{12} = b_{13} = 0$, so $x = y = 0$ and $\Delta = z^2 = (b_{14}b_{23})^2$. If $L_1$ and $L_4$ are skew and $L_2$ and $L_3$ are skew, then exactly two lines meet all four. In the other cases part 1 of the theorem says nothing.
+1. The lines $u = \lambda v$ of the quadric form the family of $L_1$, together with $v = 0$. So for $L_4 \ne L_2$ the matrix $A = \lambda$ is a scalar matrix. All transversals of the first three lines meet $L_4$, and there are infinitely many.
+2. Now $b_{12} = b_{13} = 0$, so $x = y = 0$ and $\Delta = z^2 = (b_{14}b_{23})^2$. If $L_1$ and $L_4$ are skew and $L_2$ and $L_3$ are skew, then exactly two lines meet all four. In the other cases $\Delta = 0$, and part 1 of the theorem does not apply.
 3. $\sigma_1^3 = \sigma_1\sigma_2 + \sigma_1\sigma_{11} = 2\sigma_{21}$. The transversals of three general lines form a curve in the Klein quadric that counts like two pencils: two of its lines meet a general fourth line. By @ex:grsm-four-equations this curve is a conic.
 :::
 
 ## Exercises
 
 ::: solution exr:grsm-two-lines
-The first line goes through $[0 : 0 : 1 : 0]$ and $[0 : 0 : 0 : 1]$. Its only coordinate that is not $0$ is $p_{23} = 1$.
+The first line goes through $[1 : 0 : 1 : 0]$ and $[0 : 1 : 0 : -1]$. So $p_{02} = p_{13} = 0$ and
+$$ p_{01} = 1 , \qquad p_{03} = 1 \cdot (-1) - 0 = -1 , \qquad p_{12} = 0 - 1 \cdot 1 = -1 , \qquad p_{23} = 1 \cdot (-1) - 0 = -1 . $$
 
-The second line goes through $[0 : 1 : -1 : 0]$ and $[0 : 1 : 0 : -1]$. So $p_{01} = p_{02} = p_{03} = 0$ and
-$$ p_{12} = 1 \cdot 0 - (-1) \cdot 1 = 1 , \qquad p_{13} = 1 \cdot (-1) - 0 \cdot 1 = -1 , \qquad p_{23} = (-1)(-1) - 0 = 1 . $$
-Only the product $p_{23}p'_{01}$ in $B$ could be different from $0$, and $p'_{01} = 0$. So $B(p, p') = 0$, and the lines meet. The common point is $[0 : 0 : 1 : -1]$.
+The second line goes through $[0 : 1 : -1 : 0]$ and $[0 : 1 : 0 : -1]$. So $p'_{01} = p'_{02} = p'_{03} = 0$ and
+$$ p'_{12} = 1 \cdot 0 - (-1) \cdot 1 = 1 , \qquad p'_{13} = 1 \cdot (-1) - 0 \cdot 1 = -1 , \qquad p'_{23} = (-1)(-1) - 0 = 1 . $$
+In $B(p, p')$ only the terms with $p'_{12}$, $p'_{13}$ and $p'_{23}$ are left, so $B(p, p') = p_{01}p'_{23} - p_{02}p'_{13} + p_{03}p'_{12} = 1 - 0 - 1 = 0$, and the lines meet. The common point is $[0 : 1 : 0 : -1]$.
 :::
 
 ::: solution exr:grsm-dimension
@@ -72,10 +73,10 @@ and $p_{01}, p_{02}, p_{03}$ are coordinates on it. These three equations are in
 A line through $a$ and $[x]$ lies in the plane $x_1 = 0$ if and only if $x_1 = 0$, that is, $p_{01} = 0$. So these lines form the line $p_{01} = 0$ in $\Pi_a$, a pencil.
 :::
 
-::: solution exr:grsm-f5
-The cells have $5^4, 5^3, 5^2, 5^2, 5, 1$ points. The sum is $625 + 125 + 25 + 25 + 5 + 1 = 806$.
+::: solution exr:grsm-f7
+The cells have $7^4, 7^3, 7^2, 7^2, 7, 1$ points. The sum is $2401 + 343 + 49 + 49 + 7 + 1 = 2850$.
 
-For the second count, $\mathbb{P}^3$ has $1 + 5 + 25 + 125 = 156$ points over $\mathbb{F}_5$. The lines through a point correspond to the points of a $\mathbb{P}^2$, so there are $31$ of them. Each line has $6$ points. So the number of the lines is $156 \cdot 31/6 = 26 \cdot 31 = 806$.
+For the second count, $\mathbb{P}^3$ has $1 + 7 + 49 + 343 = 400$ points over $\mathbb{F}_7$. The lines through a point correspond to the points of a $\mathbb{P}^2$, so there are $57$ of them. Each line has $8$ points. So the number of the lines is $400 \cdot 57/8 = 50 \cdot 57 = 2850$.
 :::
 
 ::: solution exr:grsm-dual
@@ -167,7 +168,7 @@ Write $\bar R = R/(Q)$. By @exr:grsm-ideal this is an integral domain, and its f
 
    *Simple zeros.* A pencil is a line in $\mathbb{P}^5$, so the restriction of $G$ to it is a form of degree $e$ in two variables. Let $\mathcal{W}$ be the set of the triples $(L, a, h)$ with $a \in L \subset h$ and $L \in Z$. The fibre of $\mathcal{W} \to Z$ over $L$ is the product of $L$ with the $\mathbb{P}^1$ of the planes through $L$. So $\mathcal{W}$ is irreducible of dimension $3 + 2 = 5$ (@thm:vdim-irreducible). Let $\mathcal{D} \subset \mathcal{W}$ be the set of the triples for which $G$ has at least a double zero at $L$ on the pencil $(a, h)$, or is $0$ on the whole pencil. With $a = [w]$, $L = [w \wedge x]$ and $h = \mathbb{P}(\langle w, x, y \rangle)$, this says that the coefficient of $t$ in $G(w \wedge (x + ty))$ is $0$. Locally on $\mathcal{W}$ we can choose $w, x, y$ as regular functions, so $\mathcal{D}$ is closed.
 
-   We show $\mathcal{D} \ne \mathcal{W}$. By @thm:tspc-smooth-dense the hypersurface $Z' = V(g) \subset \mathbb{A}^4$ has a smooth point $L$. There the differential $dg$ is not $0$, since $I(Z') = (g)$. We change the coordinates of $k^4$ such that $L$ is the origin of the chart $G_{01}$, that is, $L = [e_0 \wedge e_1]$. The points of the chart are the $2 \times 2$ matrices $N$, and $N$ belongs to the line through $e_0 + N_1$ and $e_1 + N_2$. Here $N_1$ and $N_2$ are the rows of $N$, as vectors in $\langle e_2, e_3 \rangle$. Let $N$ have rank $1$, with the rows $N_1 = \lambda_0 y$ and $N_2 = \lambda_1 y$. The lines for the matrices $tN$ contain the point $a = [\lambda_1e_0 - \lambda_0e_1]$ and lie in the plane $h = \mathbb{P}(\langle e_0, e_1, y \rangle)$. So they are the lines of the pencil $(a, h)$ except one. The coefficient of $t$ in $g(tN)$ is $dg(N)$. The matrices of rank $1$ span the space of all $2 \times 2$ matrices, and $dg \ne 0$. So $dg(N) \ne 0$ for some $N$ of rank $1$. Then $G$ has a simple zero at $L$ on this pencil, and $(L, a, h) \notin \mathcal{D}$.
+   We show $\mathcal{D} \ne \mathcal{W}$. By @thm:tspc-smooth-dense the hypersurface $Z' = V(g) \subset \mathbb{A}^4$ has a smooth point $L$. There the differential $dg$ is not $0$, since $I(Z') = (g)$. We change the coordinates of $k^4$ such that $L$ is the origin of the chart $G_{01}$, that is, $L = [e_0 \wedge e_1]$. If $L$ goes through $e_0 + c$ and $e_1 + c'$ with $c, c' \in \langle e_2, e_3 \rangle$, the map with $e_0 \mapsto e_0 - c$ and $e_1 \mapsto e_1 - c'$ that fixes $e_2$ and $e_3$ does this. It keeps the chart and is a translation of $\mathbb{A}^4$, so $dg$ at $L$ is still not $0$. The points of the chart are the $2 \times 2$ matrices $N$, and $N$ belongs to the line through $e_0 + N_1$ and $e_1 + N_2$. Here $N_1$ and $N_2$ are the rows of $N$, as vectors in $\langle e_2, e_3 \rangle$. Let $N$ have rank $1$, with the rows $N_1 = \lambda_0 y$ and $N_2 = \lambda_1 y$. The lines for the matrices $tN$ contain the point $a = [\lambda_1e_0 - \lambda_0e_1]$ and lie in the plane $h = \mathbb{P}(\langle e_0, e_1, y \rangle)$. So they are the lines of the pencil $(a, h)$ except one. The coefficient of $t$ in $g(tN)$ is $dg(N)$. The matrices of rank $1$ span the space of all $2 \times 2$ matrices, and $dg \ne 0$. So $dg(N) \ne 0$ for some $N$ of rank $1$. Then $G$ has a simple zero at $L$ on this pencil, and $(L, a, h) \notin \mathcal{D}$.
 
    So $\dim \mathcal{D} \le 4$, and the image of $\mathcal{D}$ in $\mathcal{F}$ is a closed set of dimension at most $4$. If $(a, h)$ is not in this image, then $G$ is not $0$ on the whole pencil: otherwise every line $L$ of the pencil would lie in $Z$, and $(L, a, h) \in \mathcal{D}$. So $G$ has only simple zeros on the pencil, and there are exactly $e$ of them (@prop:pvar-line-hypersurface).
 
@@ -184,7 +185,7 @@ $$ F = N + w(x^2 + y^2 + z^2 + xy + yz + zx) + w^3 . $$
 
 *Where $N$ comes from.* Let $\theta$ be a zero of $x^3 + x^2 + 1$. This polynomial has no zero in $\mathbb{F}_2$, so it is irreducible, and $\theta \in \mathbb{F}_8$. Its zeros are $\theta, \theta^2, \theta^4$. So their sum is $1$, the sum of the products of two of them is $0$, and their product is $1$. Put
 $$ a = \theta x + \theta^2 y + \theta^4 z , \qquad b = \theta^2 x + \theta^4 y + \theta z , \qquad c = \theta^4 x + \theta y + \theta^2 z . $$
-Then $a + b + c = x + y + z$. In $ab + bc + ca$ the coefficient of $x^2$ is $0$, and so are those of $y^2$ and $z^2$. The coefficient of $xy$ is the sum of all products of two different or equal zeros that occur, namely
+Then $a + b + c = x + y + z$. In $ab + bc + ca$ the coefficient of $x^2$ is $0$, and so are those of $y^2$ and $z^2$. The coefficient of $xy$ is the sum of six products, namely
 $$ (\theta \cdot \theta^4 + \theta^2 \cdot \theta^2) + (\theta^2 \cdot \theta + \theta^4 \cdot \theta^4) + (\theta^4 \cdot \theta^2 + \theta \cdot \theta) = 0 + (\theta + \theta^2 + \theta^4)^2 = 1 , $$
 and in the same way for $yz$ and $zx$. So $ab + bc + ca = xy + yz + zx$.
 

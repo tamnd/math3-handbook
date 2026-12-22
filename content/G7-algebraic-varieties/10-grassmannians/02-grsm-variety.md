@@ -11,7 +11,7 @@ We describe a subspace $W$ by an $r \times n$ matrix $M$ whose rows are a basis 
 ::: example ex:grsm-line (Coordinates of a line)
 Let $L$ be the line in $\mathbb{P}^3$ through $[1 : 0 : 2 : 3]$ and $[0 : 1 : 4 : 5]$. The matrix is
 $$ M = \begin{pmatrix} 1 & 0 & 2 & 3 \\ 0 & 1 & 4 & 5 \end{pmatrix} , \qquad (p_{01}, p_{02}, p_{03}, p_{12}, p_{13}, p_{23}) = (1, 4, 5, -2, -3, -2) . $$
-The six numbers are not independent: $p_{01}p_{23} - p_{02}p_{13} + p_{03}p_{12} = -2 + 12 - 10 = 0$. The other two points $[1 : 1 : 6 : 8]$ and $[1 : -1 : -2 : -2]$ of $L$ give $-2$ times these numbers, because the change of basis has the determinant $-2$.
+The six numbers are not independent: $p_{01}p_{23} - p_{02}p_{13} + p_{03}p_{12} = -2 + 12 - 10 = 0$. Two other points $[1 : 1 : 6 : 8]$ and $[1 : -1 : -2 : -2]$ of $L$ give $-2$ times these numbers, because the change of basis has the determinant $-2$.
 :::
 
 What do we know from A2? By @prop:wedge-subspace the point $[p_I(W)]$ determines $W$, for every $r$. For $r = 2$, @thm:wedge-decomposable describes the points that arise by quadratic equations. Both hold over every field. Now we want a closed set for every $r$. The next proof finds equations of a higher degree, and it needs no computation with minors.
@@ -70,7 +70,7 @@ Let $0 < r < n$. For a set $I \subset \{ 0, \dots, n - 1 \}$ with $r$ elements l
 
    *Irreducible.* Let $O$ and $O'$ be nonempty open subsets of $\mathrm{Gr}(r, n)$. Then $O$ meets some $G_I$, and $O'$ meets some $G_J$. The set $G_I \cap G_J$ is open and not empty. The chart $G_I$ is irreducible, so $O$ meets $G_I \cap G_J$. In the same way $O'$ meets $G_I \cap G_J$. This set is open in $G_I$, so it is irreducible, and its two nonempty open subsets meet. Hence $O \cap O' \ne \emptyset$.
 
-   *The rest.* A nonempty open subset of an irreducible variety has the same dimension (@thm:vdim-trdeg), so the dimension is $r(n - r)$. Each point has a neighbourhood that is isomorphic to an affine space, so it is a smooth point (@def:tspc-smooth). The chart $G_I$ is also an open subset of $\mathbb{P}^{r(n - r)}$. So $\mathrm{Gr}(r, n)$ is birational to this projective space.
+   *The rest.* A nonempty open subset of an irreducible variety has the same dimension (@thm:vdim-trdeg), so the dimension is $r(n - r)$. Each point has a neighbourhood that is isomorphic to an affine space, so it is a smooth point (@def:tspc-smooth). The chart $G_I$ is also isomorphic to an open subset of $\mathbb{P}^{r(n - r)}$. So $\mathrm{Gr}(r, n)$ is birational to this projective space.
 :::
 
 For $r = 1$ the charts are the standard affine pieces of $\mathbb{P}^{n - 1}$. The lines of $\mathbb{P}^3$ have dimension $2 \cdot 2 = 4$, as we guessed in @sec:grsm-opening. The codimension of $\mathrm{Gr}(r, n)$ in $\mathbb{P}^N$ is large in general. For example, $\mathrm{Gr}(2, 5)$ has dimension $6$ in $\mathbb{P}^9$. It is the zero set of five quadratic equations, and its codimension is three.

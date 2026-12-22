@@ -48,11 +48,11 @@ Let $I_X$ be the set of the pairs $(x, L)$ with $x \in X \cap L$. By part 1 of @
 The set in question is the image $Z$ of $I_X$ in $\mathrm{Gr}(2, n)$. So it is closed (@cor:mrat-image) and irreducible. For its dimension choose a point $q \notin X$, a point $x \in X$ and the line $L$ through $q$ and $x$. The set $X \cap L$ is a closed subset of $L$. It is not $L$ and not empty, so it is finite. Hence the fibre of $I_X \to Z$ over $L$ has dimension $0$. By part 1 of @thm:vdim-fibres, $0 \ge \dim I_X - \dim Z$. Since $\dim Z \le \dim I_X$, the two dimensions are equal.
 :::
 
-For a point in $\mathbb{P}^3$ we get the plane $\Pi_x$, of dimension $2$. For a line in $\mathbb{P}^3$ we get dimension $3$, in agreement with the hyperplane section of @sec:grsm-klein. For a curve the dimension is $3$ too, so it was right to expect one condition. @exr:grsm-chow shows that there is one equation, and that its degree is the degree of the curve. All lines meet a surface in $\mathbb{P}^3$: the dimension is $2 + 2 = 4$.
+For a point in $\mathbb{P}^3$ we get the plane $\Pi_x$, of dimension $2$. For a line in $\mathbb{P}^3$ we get dimension $3$, in agreement with the hyperplane section of @sec:grsm-klein. For a curve the dimension is $3$ too, so it was right to expect one condition. @exr:grsm-chow shows that there is one equation, and its degree is the number of points in which a general plane meets the curve. All lines meet a surface in $\mathbb{P}^3$: the dimension is $2 + 2 = 4$.
 
 ## Flags
 
-A point on a line in a plane is a *flag* in $\mathbb{P}^3$. In general a flag is a chain of subspaces of given dimensions.
+A point on a line in a plane is a *flag* in $\mathbb{P}^3$. In A2 a flag has a subspace of every dimension, and we call this a *full flag*. Here a flag is a chain of subspaces of any given dimensions.
 
 ::: definition def:grsm-flag (Flag variety)
 Let $0 < r_1 < r_2 < \dots < r_m < n$. The **flag variety** $\mathrm{Fl}(r_1, \dots, r_m; n)$ is the set of the chains

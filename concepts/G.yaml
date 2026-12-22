@@ -7390,7 +7390,7 @@
     vi: [các đa tạp đối ngẫu, đường cong đối ngẫu, các đường cong đối ngẫu]
   home: G7/05-tangent-spaces-of-varieties/07-tspc-dual
   prerequisites: [projective-tangent-space]
-
+  mathlib: none
 - id: grassmannian-variety
   term:
     en: Grassmannian variety

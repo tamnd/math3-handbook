@@ -14,7 +14,7 @@ If we multiply one of the vectors $p_i$ by $c \in k^*$, then $x$, $y$ and $z$ ar
 Let $k$ be an algebraically closed field of any characteristic.
 
 1. If $\Delta \ne 0$, then exactly two lines in $\mathbb{P}^3$ meet all four lines $L_1, \dots, L_4$. The condition $\Delta \ne 0$ holds on a nonempty open subset of the irreducible variety $\mathrm{Gr}(2, 4)^4$.
-2. Let $L_1, L_2, L_3$ be pairwise skew, and let $L_4$ be skew to $L_2$. Then there are coordinates $(u, v)$ in which the lines are $u = 0$, $v = 0$, $u = v$ and $u = Av$ with a $2 \times 2$ matrix $A$. The common transversals correspond to the eigenlines of $A$. There are two if $A$ has two different eigenvalues, and one if $A$ has only one eigenvalue and is not a scalar matrix. If $A$ is a scalar matrix, there are infinitely many. In these coordinates $\Delta = (\operatorname{tr} A)^2 - 4 \det A$.
+2. Let $L_1, L_2, L_3$ be pairwise skew, and let $L_4$ be skew to $L_2$. Then there are coordinates $(u, v)$ in which the lines are $u = 0$, $v = 0$, $u = v$ and $u = Av$ with a $2 \times 2$ matrix $A$. The common transversals correspond to the eigenlines of $A$. There are two if $A$ has two different eigenvalues, and one if $A$ has only one eigenvalue and is not a scalar matrix. If $A$ is a scalar matrix, there are infinitely many. With the Plücker coordinates of @ex:grsm-four-equations, $\Delta = (\operatorname{tr} A)^2 - 4 \det A$.
 :::
 
 ::: proof
@@ -82,10 +82,10 @@ This way to compute with conditions is the **Schubert calculus**. The result say
 ::: example ex:grsm-special (What the calculation shows)
 Let $L_1$ and $L_2$ meet in the point $P$ and span the plane $H$. Let $L_3$ and $L_4$ meet in $P'$ and span $H'$, with $P \notin H'$ and $P' \notin H$. By rule 1 a common transversal contains $P$ or lies in $H$, and it contains $P'$ or lies in $H'$. By rule 4 there are exactly two such lines: the line $PP'$ and the line $H \cap H'$. They are different, since $P \notin H'$.
 
-So @eq:grsm-sigma-four is a true statement about four lines in this special position. Does it say anything about other positions? Not without a proof that the number stays the same. For our problem we have a proof. Here $b_{12} = b_{34} = 0$, so $x = 0$ and $\Delta = (y - z)^2$. The number two of @thm:grsm-four-lines holds for all lines with $\Delta \ne 0$, the special ones and the general ones.
+So @eq:grsm-sigma-four is a true statement about four lines in this special position. Does it say anything about other positions? Not without a proof that the number stays the same. For our problem we have a proof. Here $b_{12} = b_{34} = 0$, so $x = 0$ and $\Delta = (y - z)^2$. This is not $0$. Suppose that $\Delta = 0$. If the four points $p_i$ are linearly dependent, then infinitely many lines meet all four. If they are independent, then $B$ is degenerate on their span, so it is degenerate on the orthogonal space too. Then the form @eq:grsm-pencil-form has the discriminant $0$, and it does not have exactly two zeros. But here there are exactly two transversals. The number two of @thm:grsm-four-lines holds for all lines with $\Delta \ne 0$, the special ones and the general ones.
 :::
 
-For other problems this step is harder. In Schubert's time the number was assumed to stay the same, as long as it remains finite. The fifteenth problem of Hilbert asks for a proof. The theorem below is one form of the answer. We state it without proof. A *full flag* $E$ in $k^n$ is a chain of subspaces as in @eq:grsm-flag, and $X_I(E)$ is the Schubert variety for the flag $E$ in place of the standard one. Its codimension in $\mathrm{Gr}(r, n)$ is $r(n - r) - d(I)$.
+For other problems this step is harder. In Schubert's time the number was assumed to stay the same, as long as it remains finite. The fifteenth problem of Hilbert asks for a proof [@hilbert1902b]. The theorem below is one form of the answer. We state it without proof. A *full flag* $E$ in $k^n$ is a chain of subspaces as in @eq:grsm-flag, and $X_I(E)$ is the Schubert variety for the flag $E$ in place of the standard one. Its codimension in $\mathrm{Gr}(r, n)$ is $r(n - r) - d(I)$.
 
 ::: theorem thm:grsm-schubert (Schubert calculus, stated)
 Let $k$ be algebraically closed of characteristic $0$, and let $0 < r < n$.

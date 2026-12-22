@@ -47,7 +47,7 @@ We translate @ex:grsm-golden. The coordinates of $\mathbb{P}^3$ are $x_0 = u_0$,
 $$ L_1 : (0, 0, 0, 0, 0, 1) , \quad L_2 : (1, 0, 0, 0, 0, 0) , \quad L_3 : (1, 0, 1, -1, 0, 1) , \quad L_4 : (ad - bc, -b, a, -d, c, 1) . $$
 By @prop:grsm-klein a line $p$ meets $L_1$ if and only if $p_{01} = 0$, it meets $L_2$ if and only if $p_{23} = 0$, and then it meets $L_3$ if and only if $p_{03} = p_{12}$. So the transversals of the first three lines are the points of the conic
 $$ p_{01} = p_{23} = 0 , \qquad p_{03} = p_{12} , \qquad p_{02}p_{13} = p_{03}^2 . $$
-The line $T_a$ of @eq:grsm-transversal with $a = (s, t)$ is the point $p_{02} = s^2$, $p_{03} = p_{12} = st$, $p_{13} = t^2$ of this conic. The condition for $L_4$ becomes
+The line $T_{(s, t)}$ of @eq:grsm-transversal is the point $p_{02} = s^2$, $p_{03} = p_{12} = st$, $p_{13} = t^2$ of this conic. The condition for $L_4$ becomes
 $$ -c\,s^2 + (a - d)\,st + b\,t^2 = 0 . $$
 This is a form of degree $2$ in $s$ and $t$. For the golden ratio matrix it is $-s^2 + st + t^2$, with the zeros $s/t = \varphi$ and $s/t = 1 - \varphi$ again.
 :::

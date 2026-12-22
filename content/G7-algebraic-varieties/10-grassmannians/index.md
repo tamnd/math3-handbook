@@ -2,7 +2,7 @@
 title: Grassmannians
 ---
 
-Take four lines in space, in no special position. How many straight lines meet all four of them? The answer is two (@fig:grsm-opening). The problem becomes a short calculation in another space, where each point stands for a line.
+Take four lines in space, in no special position. How many straight lines meet all four of them? Over the complex numbers the answer is two (@fig:grsm-opening). The problem becomes a short calculation in another space, where each point stands for a line.
 
 ::: figure fig:grsm-opening {fig=g7-grsm-opening width=0.72}
 Four lines in space, drawn thin, and the two lines that meet all of them, drawn thick. The eight dots are the common points. These are the lines of @ex:grsm-golden after a projective map that moves all points of the picture to a finite place.

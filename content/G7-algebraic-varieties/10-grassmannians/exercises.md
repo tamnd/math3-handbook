@@ -5,7 +5,7 @@ title: Exercises
 As always in this book, $k$ is an algebraically closed field of any characteristic, unless the exercise says otherwise.
 
 ::: exercise exr:grsm-two-lines {level=1}
-Find the Plücker coordinates of the line $x_0 = x_1 = 0$ and of the line $x_0 = 0$, $x_1 + x_2 + x_3 = 0$ in $\mathbb{P}^3$. Decide with the form $B$ whether the two lines meet.
+Find the Plücker coordinates of the line $x_0 = x_2$, $x_1 + x_3 = 0$ and of the line $x_0 = 0$, $x_1 + x_2 + x_3 = 0$ in $\mathbb{P}^3$. Decide with the form $B$ whether the two lines meet.
 :::
 
 ::: exercise exr:grsm-dimension {level=1}
@@ -16,8 +16,8 @@ What are the dimension of $\mathrm{Gr}(3, 7)$ and the number of its Plücker coo
 Let $a = [1 : 0 : 2 : 0]$. Find three linear equations in the $p_{ij}$ for the plane $\Pi_a$ in $\mathbb{P}^5$, and check that $Q$ is $0$ on it. Which subset of $\Pi_a$ belongs to the lines through $a$ in the plane $x_1 = 0$?
 :::
 
-::: exercise exr:grsm-f5 {level=1}
-Compute the number of the lines of $\mathbb{P}^3$ over $\mathbb{F}_5$ with the Schubert cells. Compute it again by a count of the pairs of a point and a line through it.
+::: exercise exr:grsm-f7 {level=1}
+Compute the number of the lines of $\mathbb{P}^3$ over $\mathbb{F}_7$ with the Schubert cells. Compute it again by a count of the pairs of a point and a line through it.
 :::
 
 ::: exercise exr:grsm-dual {level=2}
