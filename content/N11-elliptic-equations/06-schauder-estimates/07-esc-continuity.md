@@ -58,7 +58,7 @@ The proof is @exr:esc-fredholm. It adds a constant to $c$ and uses that the inve
 
 ::: check chk:esc-continuity
 1. Where does the proof of @thm:esc-continuity use that $X$ is complete?
-2. Must $Y$ be complete? Show that it follows from the hypotheses.
+2. Must we assume that $Y$ is complete? Show that it follows from the hypotheses.
 3. In @ex:esc-walk-stops choose another family from $L_0$ to $L_1$, for example through complex numbers. Can the walk succeed?
 4. The condition $c \ge 0$ holds for $L$. Why does it hold for every $L_t$?
 :::

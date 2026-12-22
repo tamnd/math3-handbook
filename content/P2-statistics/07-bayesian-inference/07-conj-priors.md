@@ -14,6 +14,9 @@ When little is known, a flat prior seems natural. For $p \in [0, 1]$ this is $\o
 An **improper prior** is a function $\pi(\theta) \ge 0$ with $\int_\Theta \pi(\theta) \, d\theta = \infty$. If $\int_\Theta \pi(\theta) f(x \mid \theta) \, d\theta < \infty$, the posterior $\pi(\theta \mid x) \propto \pi(\theta) f(x \mid \theta)$ is a proper law, and we use it as in @def:conj-posterior.
 :::
 
+::: lean def:conj-improper
+:::
+
 ::: example ex:conj-flat-normal (A flat prior on a normal mean)
 In @thm:conj-normal-normal, let $\pi(\mu) = 1$ on $\mathbb{R}$. The posterior is proportional to $\exp\big(-\frac{n(\mu - \bar x)^2}{2\sigma^2}\big)$, so $\mu \mid x \sim \operatorname{N}(\bar x, \frac{\sigma^2}{n})$. This is the limit of the theorem as $\tau_0 \to \infty$. The 95% credible interval $\bar x \pm 1.96 \frac{\sigma}{\sqrt n}$ is the confidence interval for a normal mean with a known $\sigma$.
 :::
@@ -30,6 +33,9 @@ A flat prior on $p$ is not flat on the log odds $\eta = \ln\frac{p}{1-p}$. If $p
 
 ::: definition def:conj-jeffreys (Jeffreys prior)
 For a model with one real parameter and the Fisher information $I(\theta)$ of @def:mle-fisher-information, the **Jeffreys prior** is $\pi_J(\theta) \propto \sqrt{I(\theta)}$.
+:::
+
+::: lean def:conj-jeffreys
 :::
 
 ::: proposition prop:conj-jeffreys-invariant (Invariance of the Jeffreys prior)

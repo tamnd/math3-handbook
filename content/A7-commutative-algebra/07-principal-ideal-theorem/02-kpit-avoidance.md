@@ -14,6 +14,9 @@ $$ a = a_1 + a_2 a_3 \cdots a_n \in I . $$
 The product $a_2 \cdots a_n$ lies outside the prime $\mathfrak{p}_1$, since no factor lies in it, while $a_1 \in \mathfrak{p}_1$. So $a \notin \mathfrak{p}_1$. For $j \ge 2$ the product lies in $\mathfrak{p}_j$ and $a_1$ does not, so $a \notin \mathfrak{p}_j$.
 :::
 
+::: lean prop:kpit-avoidance
+:::
+
 The proof uses that the $\mathfrak{p}_i$ are prime. For ideals that are not prime the statement fails (@exr:kpit-avoidance-fails). @fig:kpit-avoidance shows the two cases.
 
 ::: figure fig:kpit-avoidance {fig=a7-kpit-avoidance width=0.75}
@@ -32,6 +35,9 @@ The height of a prime $\mathfrak{p}$. A chain $\mathfrak{p}_0 \subsetneq \mathfr
 Let $I$ be an ideal of a ring $A$. The **height of an ideal** $I$ is
 $$ \operatorname{ht}(I) = \inf \{ \operatorname{ht}(\mathfrak{p}) : \mathfrak{p} \text{ prime}, \ I \subseteq \mathfrak{p} \} , $$
 a number $0, 1, 2, \dots$ or $\infty$. For $I = A$ the set is empty, and $\operatorname{ht}(A) = \infty$.
+:::
+
+::: lean def:kpit-ideal-height
 :::
 
 If $\mathfrak{p} \subseteq \mathfrak{q}$ are primes, a chain that ends at $\mathfrak{p}$ extends by $\mathfrak{q}$ when $\mathfrak{p} \neq \mathfrak{q}$, so $\operatorname{ht}(\mathfrak{p}) \le \operatorname{ht}(\mathfrak{q})$. Hence for a prime $I$ the definition gives the height of @def:prsp-height. Every prime that contains $I$ contains a prime minimal over $I$, by @prop:prsp-minimal-exist. So the infimum may be taken over the minimal primes of $I$. For a proper ideal the infimum is a minimum, as a nonempty set of values $0, 1, \dots, \infty$ has a least element. In a Noetherian ring there are finitely many minimal primes over $I$ (@thm:prsp-components and the remarks after it).
@@ -100,6 +106,9 @@ $$ \operatorname{ht}(I) + \dim A/I \le \dim A . $$ {#eq:kpit-height-dim}
 
 ::: proof
 A chain $\mathfrak{q}_0 \subsetneq \dots \subsetneq \mathfrak{q}_s$ of primes of $A/I$ comes from a chain $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_s$ of primes of $A$ that contain $I$. Then $\dim A/\mathfrak{p}_0 \ge s$ and $\operatorname{ht}(I) \le \operatorname{ht}(\mathfrak{p}_0)$. By @prop:prsp-height-dim, $\operatorname{ht}(I) + s \le \operatorname{ht}(\mathfrak{p}_0) + \dim A/\mathfrak{p}_0 \le \dim A$. Take the supremum over all chains.
+:::
+
+::: lean prop:kpit-height-dim
 :::
 
 In an affine domain $A$ over a field equality holds. Indeed, @eq:nlst-height-dim gives $\operatorname{ht}(\mathfrak{p}) = \dim A - \dim A/\mathfrak{p}$ for every prime. Every chain of primes of $A/I$ starts at a prime that contains a minimal prime $\mathfrak{p}$ of $I$. So $\dim A/I$ is the largest $\dim A/\mathfrak{p}$, and $\operatorname{ht}(I)$ is the smallest $\operatorname{ht}(\mathfrak{p})$, over these $\mathfrak{p}$. In other rings the inequality can be strict. In $A = k[x, y, z]/(xy, xz)$ the maximal ideal $\mathfrak{m} = (x - 1, y, z)$ lies on the line of @ex:kpit-two-components and not on the plane. So $\operatorname{ht}(\mathfrak{m}) = 1$ and $\dim A/\mathfrak{m} = 0$, while $\dim A = 2$.

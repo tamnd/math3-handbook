@@ -1,7 +1,7 @@
 ---
 title: "Vành Jacobson"
 source: content/A7-commutative-algebra/06-nullstellensatz/07-nlst-jacobson.md
-source_hash: "fa5397a2"
+source_hash: "c9f90b0c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:nlst-jacobson (Vành Jacobson)
 Một **vành Jacobson** là một vành mà trong đó mọi iđêan nguyên tố đều là một giao của các iđêan tối đại.
+:::
+
+::: lean def:nlst-jacobson
 :::
 
 Một tên gọi khác là vành Hilbert. Theo @cor:prsp-radical-primes, mọi iđêan căn đều là một giao của các iđêan nguyên tố. Vậy $A$ là một vành Jacobson đúng khi
@@ -38,6 +41,9 @@ Cho $\mathfrak{p}$ là một iđêan nguyên tố khác không của $A$. Nếu 
 Vậy $A$ là một trường, $A = F$, và $L$ hữu hạn trên $A$. Miền nguyên $B$ nằm giữa $A$ và $L$. Do đó nó nguyên trên $A$, và nó là một trường theo @prop:intx-field. Bậc của nó trên $A$ là hữu hạn.
 :::
 
+::: lean lem:nlst-jacobson
+:::
+
 ::: proposition prop:nlst-jacobson (Đại số hữu hạn sinh trên vành Jacobson)
 Cho $A$ là một vành Jacobson, và cho $B$ là một $A$-đại số được sinh bởi hữu hạn phần tử, với ánh xạ cấu trúc $\varphi : A \to B$.
 
@@ -53,6 +59,9 @@ Ta chứng minh phần 2 trước. Miền nguyên $A/\mathfrak{m}$ là một và
 Với phần 1, cho $\mathfrak{q}$ là một iđêan nguyên tố của $B$ và $b \in B$ với $b \notin \mathfrak{q}$. Ta cần một iđêan tối đại của $B$ chứa $\mathfrak{q}$ nhưng không chứa $b$. Chuyển sang miền nguyên $B' = B/\mathfrak{q}$, trong đó lớp của $b$ là một phần tử khác không $b'$. Vành $B'[1/b']$ khác không, nên nó có một iđêan tối đại. Cho $\mathfrak{n}'$ là tạo ảnh của iđêan này trong $B'$. Nó là một iđêan nguyên tố không chứa $b'$. Miền nguyên $B'/\mathfrak{n}'$ trở thành một trường khi lớp của $b'$ được nghịch đảo. Nó được sinh bởi hữu hạn phần tử trên ảnh của $A$, mà ảnh này là một miền nguyên và là một vành thương của $A$, do đó là một vành Jacobson. Theo @lem:nlst-jacobson, $B'/\mathfrak{n}'$ là một trường. Vậy $\mathfrak{n}'$ tối đại trong $B'$, và tạo ảnh của nó trong $B$ là iđêan tối đại ta cần.
 :::
 
+::: lean prop:nlst-jacobson
+:::
+
 Mệnh đề này cho một chứng minh thứ hai của định lý không điểm mạnh. Vì $P = k[x_1, \dots, x_n]$ là một vành Jacobson, $\operatorname{rad}(J)$ là giao của các iđêan tối đại chứa $J$. Khi $k$ đóng đại số, đó là các $\mathfrak{m}_a$ với $a \in V(J)$, và giao của chúng là $I(V(J))$.
 
 ## Trường thặng dư của các vành đa thức hệ số nguyên
@@ -63,6 +72,9 @@ Cho $\mathfrak{n}$ là một iđêan tối đại của $\mathbb{Z}[x_1, \dots, 
 
 ::: proof
 Vành $\mathbb{Z}$ là một vành Jacobson, và các iđêan tối đại của nó là các $(p)$. Theo phần 2 của @prop:nlst-jacobson, $\mathfrak{n} \cap \mathbb{Z} = (p)$ và trường thặng dư là một mở rộng hữu hạn của $\mathbb{F}_p$, nên nó hữu hạn. Một trường hữu hạn sinh như một vành có dạng $\mathbb{Z}[x_1, \dots, x_n]/\mathfrak{n}$ với một $n$ và một iđêan tối đại $\mathfrak{n}$ nào đó.
+:::
+
+::: lean prop:nlst-z-residue
 :::
 
 Nếu $f_1, \dots, f_m \in \mathbb{Z}[x_1, \dots, x_n]$ không có không điểm chung trong bất kỳ trường hữu hạn nào thì $1 = \sum g_i f_i$ với các đa thức hệ số nguyên $g_i$. Nếu không, chúng sẽ nằm trong một iđêan tối đại $\mathfrak{n}$, và các lớp của các biến sẽ là một không điểm trong trường hữu hạn $\mathbb{Z}[x_1, \dots, x_n]/\mathfrak{n}$.

@@ -18,6 +18,9 @@ for some $n \ge 1$ and $a_1, \dots, a_n \in I$.
 Write $y = c_1 b_1 + \dots + c_m b_m$ with $c_l \in I$ and $b_l \in B$. By part 2 of @prop:intx-tower, $M = A[b_1, \dots, b_m]$ is a finite $A$-module, and $yM \subseteq IM$. @lem:intx-determinant-trick, for multiplication by $y$, gives $a_1, \dots, a_n \in I$ with $(y^n + a_1 y^{n-1} + \dots + a_n) M = 0$. Since $1 \in M$, this is @eq:intx-ideal-equation.
 :::
 
+::: lean lem:intx-ideal-integral
+:::
+
 ::: lemma lem:intx-minpoly-ideal (Minimal polynomials over a prime)
 Let $A$ be an integrally closed domain with field of fractions $K$, let $\mathfrak{p}$ be a prime of $A$, and let $L$ be a field that contains $K$. If $y \in L$ satisfies @eq:intx-ideal-equation with all $a_i \in \mathfrak{p}$, then its minimal polynomial over $K$ is
 $$ m_y = x^r + u_1 x^{r-1} + \dots + u_r \quad \text{with } u_1, \dots, u_r \in \mathfrak{p} . $$
@@ -25,6 +28,9 @@ $$ m_y = x^r + u_1 x^{r-1} + \dots + u_r \quad \text{with } u_1, \dots, u_r \in 
 
 ::: proof
 By @lem:intx-minpoly, $m_y$ lies in $A[x]$. Let $y_1, \dots, y_r$ be its roots in a splitting field over $L$, the conjugates of $y$ over $K$. Since $m_y$ divides the polynomial of @eq:intx-ideal-equation, each $y_j$ satisfies @eq:intx-ideal-equation. By part 2 of @prop:intx-tower, $C = A[y_1, \dots, y_r]$ is a finite $A$-module. Each $y_j^n = -(a_1 y_j^{n-1} + \dots + a_n)$ lies in $\mathfrak{p}C$, so $y_j$ lies in the radical of $\mathfrak{p}C$. Each $u_i$ is, up to sign, a polynomial in the $y_j$ with integer coefficients and no constant term. So $u_i$ lies in the radical too, and $c = u_i^t \in \mathfrak{p}C$ for some $t$. By @lem:intx-ideal-integral for $A \subseteq C$, $c^N = -(e_1 c^{N-1} + \dots + e_N)$ with $e_j \in \mathfrak{p}$. Since $c \in A$, the right side lies in $\mathfrak{p}$. So $c^N \in \mathfrak{p}$, and $u_i \in \mathfrak{p}$ since $\mathfrak{p}$ is prime.
+:::
+
+::: lean lem:intx-minpoly-ideal
 :::
 
 ## The theorem
@@ -43,6 +49,9 @@ $$ m_s(x) = a^{-r} m_y(ax) = x^r + v_1 x^{r-1} + \dots + v_r , \qquad v_i = u_i/
 This monic polynomial is irreducible over $K$, since $m_y$ is, so it is the minimal polynomial of $s$. The element $s \in B$ is integral over $A$, so $v_i \in A$ by @lem:intx-minpoly. Then $a^i v_i = u_i \in \mathfrak{p}'$ and $a \notin \mathfrak{p}'$ give $v_i \in \mathfrak{p}'$. So $s^r = -(v_1 s^{r-1} + \dots + v_r)$ lies in $\mathfrak{p}'B \subseteq \mathfrak{p}B \subseteq \mathfrak{q}$, and $s \in \mathfrak{q}$, a contradiction.
 
 So $U^{-1}(\mathfrak{p}'B)$ is a proper ideal of $U^{-1}B$, and it lies in a maximal ideal $\mathfrak{n}$. By @thm:lclz-prime-correspondence, the preimage $\mathfrak{q}'$ of $\mathfrak{n}$ in $B$ is a prime that contains $\mathfrak{p}'B$ and misses $U$. Since $\mathfrak{q}'$ misses $B \setminus \mathfrak{q}$, we get $\mathfrak{q}' \subseteq \mathfrak{q}$. Since it misses $A \setminus \mathfrak{p}'$, we get $\mathfrak{q}' \cap A \subseteq \mathfrak{p}'$. And $\mathfrak{p}' \subseteq \mathfrak{p}'B \cap A \subseteq \mathfrak{q}' \cap A$. So $\mathfrak{q}' \cap A = \mathfrak{p}'$.
+:::
+
+::: lean thm:intx-going-down
 :::
 
 As with going up, the theorem lifts a whole chain, now from the top down (@fig:intx-going-down). In $\mathbb{Z}[x] \subseteq \mathbb{Z}[i][x]$ the base $\mathbb{Z}[x]$ is a unique factorization domain, so it is integrally closed by @prop:intx-ufd-normal. Start from $(x, 2 + i)$ over $(x, 5)$, and go down along $(5) \subset (x, 5)$. Both $(2 + i)$ and $(2 - i)$ lie over $(5)$, since $\mathbb{Z}[i][x]/(2 \pm i) \cong \mathbb{F}_5[x]$. Only $(2 + i)$ lies inside $(x, 2 + i)$, since $2 - i$ is not a multiple of $2 + i$ in $\mathbb{Z}[i]$. So the theorem has to pick among the primes over $\mathfrak{p}'$, and the proof does so by the set $U$.

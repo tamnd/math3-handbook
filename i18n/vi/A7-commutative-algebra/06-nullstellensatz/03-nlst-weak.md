@@ -1,7 +1,7 @@
 ---
 title: "Định lý không điểm yếu"
 source: content/A7-commutative-algebra/06-nullstellensatz/03-nlst-weak.md
-source_hash: "99e953f2"
+source_hash: "bfc83d64"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Cho $k$ là một trường đóng đại số và $P = k[x_1, \dots, x_n]$.
 1. Cho $\mathfrak{m}$ là một iđêan tối đại của $P$. Theo phần 1 của @prop:nlst-residue-fields, ánh xạ $k \to P/\mathfrak{m}$ là một đẳng cấu. Vậy với mỗi $i$ có $a_i \in k$ với $x_i - a_i \in \mathfrak{m}$. Do đó $\mathfrak{m}_a \subseteq \mathfrak{m}$, và hai iđêan bằng nhau vì $\mathfrak{m}_a$ tối đại. Điểm $a$ là duy nhất, vì $V(\mathfrak{m}_a) = \{a\}$.
 2. Iđêan thực sự $J$ nằm trong một iđêan tối đại, và iđêan này là $\mathfrak{m}_a$ với một $a$ nào đó. Mọi $f \in J$ đều nằm trong $\mathfrak{m}_a$, nên $f(a) = 0$ và $a \in V(J)$.
 3. Một chứng chỉ loại trừ mọi không điểm chung, như @sec:nlst-opening đã chỉ ra. Nếu không có không điểm chung nào thì iđêan $J = (f_1, \dots, f_m)$ có $V(J) = \emptyset$. Theo phần 2, nó không phải là iđêan thực sự, nên $1 \in J$.
+:::
+
+::: lean thm:nlst-weak
 :::
 
 @fig:nlst-maximal minh họa song ánh này cho mặt phẳng.
@@ -50,6 +53,9 @@ Cho $k$ là một trường bất kỳ, $\overline{k}$ là một bao đóng đ�
 1. Cho $\mathfrak{m}$ là tối đại. Theo @prop:nlst-residue-fields, $P/\mathfrak{m}$ là một mở rộng hữu hạn của $k$. Theo A5, @thm:aclo-uniqueness, có một đồng cấu $\tau : P/\mathfrak{m} \to \overline{k}$ trên $k$. Cho $a_i$ là ảnh qua $\tau$ của lớp của $x_i$. Khi đó $f(a_1, \dots, a_n)$ là ảnh của lớp của $f$. Vì $\tau$ là đơn ánh nên giá trị này bằng $0$ đúng khi $f \in \mathfrak{m}$. Ngược lại, phép tính giá trị $f \mapsto f(a)$ có ảnh là $k[a_1, \dots, a_n]$. Đây là một miền nguyên nguyên trên $k$, nên nó là một trường theo @prop:intx-field, và hạt nhân là tối đại.
 2. Một iđêan thực sự nằm trong một iđêan tối đại, nên phần 1 cho một không điểm.
 3. Theo phần 2, iđêan $(f_1, \dots, f_m)$ của $P$ không phải là iđêan thực sự.
+:::
+
+::: lean cor:nlst-any-field
 :::
 
 Nếu các đa thức hệ số hữu tỉ không có không điểm phức chung thì phần 3 cho một chứng chỉ với hệ số hữu tỉ.

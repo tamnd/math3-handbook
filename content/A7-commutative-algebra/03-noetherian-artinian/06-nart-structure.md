@@ -10,6 +10,9 @@ $$ A \longrightarrow A_{\mathfrak{m}_1} \times A_{\mathfrak{m}_2} \times \dots \
 is an isomorphism, and each $A_{\mathfrak{m}_i}$ is an Artinian local ring. If $A \cong B_1 \times \dots \times B_s$ with Artinian local rings $B_j$, then $s = r$, and after a renumbering $B_i \cong A_{\mathfrak{m}_i}$.
 :::
 
+::: lean thm:nart-structure
+:::
+
 This is the **structure theorem for Artinian rings**. Here is the proof of the first part; the uniqueness is @exr:nart-structure-unique.
 
 ::: proof

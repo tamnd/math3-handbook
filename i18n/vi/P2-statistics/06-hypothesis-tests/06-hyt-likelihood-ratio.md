@@ -1,7 +1,7 @@
 ---
 title: Kiểm định tỉ số hợp lý
 source: content/P2-statistics/06-hypothesis-tests/06-hyt-likelihood-ratio.md
-source_hash: "ac922707"
+source_hash: "2bddb44e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bổ đề Neyman-Pearson bác bỏ khi tỉ số của hai hàm hợp lý lớn
 Cho $L_n$ là [[likelihood-function|hàm hợp lý]] của dữ liệu (@def:mle-likelihood). Thống kê tỉ số hợp lý cho $H_0 : \theta \in \Theta_0$ là
 $$ \Lambda_n = \frac{\sup_{\theta \in \Theta_0} L_n(\theta)}{\sup_{\theta \in \Theta} L_n(\theta)} . $$
 **Kiểm định tỉ số hợp lý** bác bỏ $H_0$ khi $\Lambda_n$ nhỏ, tức là khi $-2 \ln \Lambda_n$ lớn hơn một giá trị tới hạn.
+:::
+
+::: lean def:hyt-lrt
 :::
 
 Luôn có $0 \le \Lambda_n \le 1$, vì cận trên đúng trên tập lớn hơn ít nhất cũng lớn bằng. Nếu $\hat\theta_n$ cực đại hóa $L_n$ trên $\Theta$ và $\hat\theta_{0}$ cực đại hóa nó trên $\Theta_0$, thì

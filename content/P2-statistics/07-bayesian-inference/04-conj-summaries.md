@@ -14,6 +14,9 @@ For Minh's posterior $\operatorname{Beta}(16, 8)$, the mean is $0.667$, the medi
 Let $0 < \alpha < 1$. A set $C(x) \subseteq \Theta$ is a $1 - \alpha$ **credible interval** (or credible set) if $P(\theta \in C(x) \mid x) = \int_{C(x)} \pi(\theta \mid x) \, d\theta \ge 1 - \alpha$. For a real parameter with the posterior quantile function $Q(\cdot \mid x)$, the equal-tailed interval is $[Q(\frac\alpha2 \mid x), Q(1 - \frac\alpha2 \mid x)]$.
 :::
 
+::: lean def:conj-credible
+:::
+
 The equal-tailed interval puts the probability $\frac\alpha2$ in each tail. For the beta and gamma posteriors, the quantiles come from the incomplete beta and gamma functions, as in the package `dist` of Chapter 2.
 
 ::: example ex:conj-equal-tailed (Equal-tailed intervals)
@@ -24,6 +27,9 @@ The equal-tailed interval is not the shortest one when the posterior is skewed. 
 
 ::: definition def:conj-hpd (Highest posterior density set)
 A $1 - \alpha$ **highest posterior density interval** (HPD set) is a set $C = \{\theta : \pi(\theta \mid x) \ge c\}$, where $c$ is the largest number with $P(\theta \in C \mid x) \ge 1 - \alpha$.
+:::
+
+::: lean def:conj-hpd
 :::
 
 Every point inside an HPD set has a higher posterior density than every point outside it. For a continuous posterior, the HPD set has the smallest length among the sets with the probability $1 - \alpha$ (@exr:conj-compute-hpd). If the density has a single peak, the HPD set is an interval $[l, u]$ with $\pi(l \mid x) = \pi(u \mid x)$. To find it, search among the intervals with the probability $1 - \alpha$ for the shortest one.

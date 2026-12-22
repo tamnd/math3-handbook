@@ -1,7 +1,7 @@
 ---
 title: Các định lý Liouville
 source: content/N5-complex-analysis/13-elliptic/02-ell-liouville.md
-source_hash: "2d3f1250"
+source_hash: "c0c2675b"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Nếu hai hàm eliptic đối với $\Lambda$ có cùng các cực điểm với
 Hiệu của chúng là hàm eliptic, và tại mỗi cực điểm các phần chính triệt tiêu nhau, nên hiệu chỉ có các kỳ dị khử được (@thm:laur-riemann-removable). Theo @thm:ell-liouville-constant, nó là hằng.
 :::
 
+::: lean cor:ell-same-poles
+:::
+
 ## Tổng các thặng dư bằng không
 
 Cho $f$ là hàm eliptic. Các cực điểm của nó cô lập (@def:laur-meromorphic), nên hình bình hành đóng $\bar P_a$ chỉ chứa hữu hạn cực điểm. Ta có thể chọn $a$ sao cho không có cực điểm nào nằm trên biên của $P_a$. Thật vậy, các cực điểm trong $\bar P_0$ nằm trên hữu hạn đường thẳng song song với $\omega_1$ và hữu hạn đường thẳng song song với $\omega_2$, và một dịch chuyển nhỏ của $a$ đưa biên ra xa tất cả các đường thẳng đó. Khi đó $\partial P_a$ là đường gấp khúc đóng qua $a$, $a + \omega_1$, $a + \omega_1 + \omega_2$, $a + \omega_2$, đi ngược chiều kim đồng hồ khi $\operatorname{Im}(\omega_2 / \omega_1) > 0$. Từ giờ ta giả sử hướng này; nếu không thì đổi chỗ $\omega_1$ và $\omega_2$. @fig:ell-parallelogram-contour cho thấy chu tuyến.
@@ -43,6 +46,9 @@ Cho $g$ liên tục trên $\partial P_a$ và tuần hoàn đối với $\Lambda$
 
 ::: proof
 Như @fig:ell-parallelogram-contour cho thấy, cạnh dưới là $z = a + t \omega_1$, $0 \le t \le 1$, và cạnh trên là cùng đường đó dịch đi $\omega_2$ và đi theo chiều ngược lại. Vậy hai tích phân là $\int_0^1 g(a + t\omega_1) \omega_1 \, dt$ và $-\int_0^1 g(a + \omega_2 + t\omega_1) \omega_1 \, dt$. Chúng triệt tiêu nhau, vì $g(z + \omega_2) = g(z)$. Cạnh trái và cạnh phải triệt tiêu nhau theo cùng cách, với $\omega_1$ thay cho $\omega_2$.
+:::
+
+::: lean lem:ell-opposite-sides
 :::
 
 ::: theorem thm:ell-residue-sum (Định lý Liouville thứ hai)
@@ -67,6 +73,9 @@ Tổng trong @thm:ell-residue-sum không phụ thuộc vào $a$. Mỗi cực đi
 
 ::: definition def:ell-order (Cấp của hàm eliptic)
 **Cấp của hàm eliptic** $f$ là số cực điểm của nó trong một hình bình hành cơ bản $P_a$, mỗi cực điểm được đếm theo cấp của nó (@def:laur-order).
+:::
+
+::: lean def:ell-order
 :::
 
 Cấp không phụ thuộc vào $a$, theo cùng lập luận như với các thặng dư. Một hằng số có cấp $0$, và theo @thm:ell-liouville-constant đó là loại hàm eliptic duy nhất có cấp $0$. Theo @cor:ell-no-order-one, không có hàm eliptic nào cấp $1$. Vậy một hàm eliptic khác hằng có cấp ít nhất $2$.

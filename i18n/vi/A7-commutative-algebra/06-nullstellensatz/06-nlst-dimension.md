@@ -1,7 +1,7 @@
 ---
 title: "Số chiều của một đại số afin"
 source: content/A7-commutative-algebra/06-nullstellensatz/06-nlst-dimension.md
-source_hash: "22ef5fb2"
+source_hash: "e3ef43f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ c_0 + c_1 h + \dots + c_s h^s = 0 , \qquad c_i \in k[g_1, \dots, g_d] , $$
 với $c_s \neq 0$. Chọn một quan hệ như vậy với $s$ nhỏ nhất có thể. Khi đó $s \geq 1$. Ngoài ra $c_0 \neq 0$, vì nếu không ta có thể chia cho $h$ trong miền nguyên $A$. Modulo $\mathfrak{p}$, quan hệ này nói rằng lớp của $c_0$ bằng $0$. Nhưng $c_0$ là một đa thức khác không theo $g_1, \dots, g_d$, và các lớp của chúng độc lập đại số, mâu thuẫn. Vậy $e < d$.
 :::
 
+::: lean lem:nlst-dimension-drop
+:::
+
 ::: lemma lem:nlst-height-one (Iđêan nguyên tố có độ cao một)
 Cho $A$ là một miền afin trên $k$ mà trường các thương có bậc siêu việt $d$ trên $k$. Cho $\mathfrak{p}$ là một iđêan nguyên tố có độ cao $1$. Khi đó trường các thương của $A/\mathfrak{p}$ có bậc siêu việt $d - 1$ trên $k$.
 :::
@@ -32,6 +35,9 @@ Theo @prop:nlst-finite-field-normalization, $A$ hữu hạn trên một vành đ
 Trước hết ta chứng minh rằng $\mathfrak{q}$ có độ cao $1$. Nếu $\mathfrak{q} = (0)$ thì cả $(0)$ và $\mathfrak{p}$ đều nằm trên $(0)$, điều mà @prop:intx-incomparability không cho phép. Giả sử có một iđêan nguyên tố $\mathfrak{q}'$ của $P$ với $(0) \subsetneq \mathfrak{q}' \subsetneq \mathfrak{q}$. Vành $P$ là một miền phân tích duy nhất (A4, @cor:pring-z-ufd), nên nó đóng nguyên, theo @prop:intx-ufd-normal. Theo @thm:intx-going-down, có một iđêan nguyên tố $\mathfrak{p}' \subsetneq \mathfrak{p}$ của $A$ với $\mathfrak{p}' \cap P = \mathfrak{q}'$. Khi đó $\mathfrak{p}' \neq (0)$, mâu thuẫn với việc $\mathfrak{p}$ có độ cao $1$.
 
 Iđêan nguyên tố $\mathfrak{q}$ chứa một đa thức khác không, do đó chứa một nhân tử bất khả quy $f$ của đa thức đó. Iđêan $(f)$ là một iđêan nguyên tố khác không nằm trong $\mathfrak{q}$, nên $\mathfrak{q} = (f)$. Đa thức $f$ khác hằng. Giả sử $y_d$ xuất hiện trong nó. Một bội khác không của $f$ có bậc dương theo $y_d$, nên không có đa thức khác không nào theo $y_1, \dots, y_{d-1}$ nằm trong $(f)$. Do đó các lớp của $y_1, \dots, y_{d-1}$ trong $P/\mathfrak{q}$ độc lập đại số. Bậc siêu việt ứng với $P/\mathfrak{q}$ ít nhất là $d - 1$, và theo @lem:nlst-dimension-drop nó nhỏ hơn $d$. Cuối cùng, $A/\mathfrak{p}$ nguyên trên $P/\mathfrak{q}$, nên trường các thương của nó đại số trên trường các thương của $P/\mathfrak{q}$ và có cùng bậc siêu việt.
+:::
+
+::: lean lem:nlst-height-one
 :::
 
 ## Định lý
@@ -50,6 +56,9 @@ và mọi xích tối đại các iđêan nguyên tố của $A$ đều có đ�
 Giả sử xích là tối đại. Ta chứng minh $m = d$ bằng quy nạp theo $d$. Nếu $d = 0$ thì $A$ đại số, do đó nguyên, trên trường $k$. Vậy $A$ là một trường theo @prop:intx-field, và $m = 0$. Cho $d \geq 1$. Ta có $\mathfrak{p}_0 = (0)$. Nếu $m = 0$ thì $(0)$ là một iđêan tối đại và $A$ là một trường. Theo @thm:nlst-zariski, nó là một mở rộng hữu hạn của $k$, nên $d = 0$, mâu thuẫn. Vậy $m \geq 1$, và $\mathfrak{p}_1$ có độ cao $1$, vì không có iđêan nguyên tố nào nằm ngặt giữa $(0)$ và $\mathfrak{p}_1$. Theo @lem:nlst-height-one, miền afin $A/\mathfrak{p}_1$ có bậc siêu việt $d - 1$. Các iđêan nguyên tố $\mathfrak{p}_1/\mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_m/\mathfrak{p}_1$ tạo thành một xích tối đại trong miền này. Theo giả thiết quy nạp, $m - 1 = d - 1$.
 :::
 
+::: lean thm:nlst-dimension
+:::
+
 Với một đa tạp bất khả quy $X$ trên một trường đóng đại số, $\dim k[X]$ là số lớn nhất các hàm độc lập đại số trên $X$.
 
 ::: corollary cor:nlst-polynomial-dimension (Số chiều của một vành đa thức)
@@ -64,6 +73,9 @@ Cho $k$ là một trường và $P = k[x_1, \dots, x_n]$.
 1. Trường $k(x_1, \dots, x_n)$ có cơ sở siêu việt $x_1, \dots, x_n$. Một xích iđêan nguyên tố từ $(0)$ tới một iđêan tối đại $\mathfrak{m}$, có độ dài lớn nhất có thể, là một xích tối đại của $P$, nên độ dài của nó là $n$.
 2. Cho $\mathfrak{p}$ có độ cao $1$. Nó chứa một đa thức bất khả quy $f$, và $(0) \subsetneq (f) \subseteq \mathfrak{p}$ với $(f)$ nguyên tố. Vậy $\mathfrak{p} = (f)$. Ngược lại, cho $f$ bất khả quy, và cho $\mathfrak{q}$ là một iđêan nguyên tố với $(0) \neq \mathfrak{q} \subseteq (f)$. Khi đó $\mathfrak{q}$ chứa một đa thức bất khả quy $g$, và $f$ chia hết $g$. Vậy $(g) = (f)$ và $\mathfrak{q} = (f)$. Số chiều của $P/(f)$ suy ra từ @lem:nlst-height-one và định lý trên.
 3. Theo @cor:intx-dimension, $\dim A = \dim k[y_1, \dots, y_d]$, và số này bằng $d$ theo phần 1. Theo @prop:nlst-finite-field-normalization, có một số $d$ như vậy không vượt quá $n$.
+:::
+
+::: lean cor:nlst-polynomial-dimension
 :::
 
 @fig:nlst-chain vẽ xích của @eq:prsp-poly-chain với $n = 3$, với các biến theo thứ tự $z$, $y$, $x$.
@@ -90,6 +102,9 @@ $$ \operatorname{ht}\mathfrak{p} + \dim A/\mathfrak{p} = \dim A . $$ {#eq:nlst-h
 Ta chứng minh phần 2 trước. Cho $s$ là độ dài của một xích như vậy từ $\mathfrak{p}$ tới $\mathfrak{q}$. Nối dài nó bằng một xích từ $\mathfrak{q}$ tới một iđêan tối đại, cũng không còn chỗ cho một iđêan nguyên tố nào khác. Modulo $\mathfrak{q}$, phần được thêm vào là một xích tối đại của $A/\mathfrak{q}$, nên theo @thm:nlst-dimension độ dài của nó là $\dim A/\mathfrak{q}$. Modulo $\mathfrak{p}$, cả xích là một xích tối đại của $A/\mathfrak{p}$, có độ dài $\dim A/\mathfrak{p}$. Vậy $s = \dim A/\mathfrak{p} - \dim A/\mathfrak{q}$.
 
 Với phần 1, lấy một xích từ $(0)$ tới $\mathfrak{p}$ có độ dài $\operatorname{ht}\mathfrak{p}$. Không thể thêm một iđêan nguyên tố nào vào xích này, nên phần 2 cho $\operatorname{ht}\mathfrak{p} = \dim A - \dim A/\mathfrak{p}$.
+:::
+
+::: lean prop:nlst-catenary
 :::
 
 Một vành mà trong đó mọi xích như vậy giữa hai iđêan nguyên tố cho trước đều có cùng một độ dài hữu hạn được gọi là vành *catenary*. Mệnh đề trên biến bất đẳng thức @eq:prsp-height-dim thành một đẳng thức cho các miền afin.

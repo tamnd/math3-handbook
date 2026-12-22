@@ -1,7 +1,7 @@
 ---
 title: "Định lý không điểm mạnh"
 source: content/A7-commutative-algebra/06-nullstellensatz/04-nlst-strong.md
-source_hash: "e5d59d52"
+source_hash: "72a41f22"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ 1 = \sum_i g_i(x_1, \dots, x_n, 1/f)\, f_i . $$
 Cho $N$ không nhỏ hơn bậc theo $t$ của mọi $g_i$. Nhân với $f^N$ sẽ khử các mẫu số. Vậy $f^N = \sum_i G_i f_i$ với $G_i = f^N g_i(x_1, \dots, x_n, 1/f) \in P$, và $f^N \in J$.
 :::
 
+::: lean lem:nlst-rabinowitsch
+:::
+
 Về mặt đại số, mặt $tf = 1$ của @fig:nlst-rabinowitsch chính là đẳng cấu $P[t]/(1 - tf) \cong P[1/f]$ của @prop:lclz-away-quotient.
 
 ::: figure fig:nlst-rabinowitsch {fig=a7-nlst-rabinowitsch width=0.75}
@@ -48,6 +51,9 @@ Nói cách khác, nếu $f$ triệt tiêu tại mọi không điểm chung của
 
 ::: proof
 Một chiều bao hàm là @eq:nlst-easy-inclusion. Cho $f \in I(V(J))$. Giả sử $(a, c) \in k^n \times k$ là một không điểm của iđêan $(J, 1 - tf)$ của $P[t]$. Khi đó $a \in V(J)$, nên $f(a) = 0$, và $1 - c f(a) = 1 \neq 0$, mâu thuẫn. Vậy iđêan này không có không điểm nào trong $k^{n+1}$. Theo phần 2 của @thm:nlst-weak, nó chứa $1$. Theo @lem:nlst-rabinowitsch, $f \in \operatorname{rad}(J)$.
+:::
+
+::: lean thm:nlst-strong
 :::
 
 Định lý sai trên $\mathbb{R}$, chẳng hạn với $J = (x^2 + y^2 + 1)$, khi đó $V(J) = \emptyset$. Với mọi trường $k$, định lý đúng dưới một dạng đã thay đổi. Nếu $f \in P$ triệt tiêu tại mọi không điểm của $J$ trong $\overline{k}^n$ thì $f \in \operatorname{rad}(J)$. Chứng minh vẫn như trên, với phần 2 của @cor:nlst-any-field thay cho @thm:nlst-weak.
@@ -70,6 +76,9 @@ Cho $X = V(S)$. Khi đó $S \subseteq I(X)$, nên $V(I(X)) \subseteq V(S) = X$, 
 2. Đây là phần 1 của @thm:nlst-weak. Một iđêan tối đại là nguyên tố, nên nó là iđêan căn.
 :::
 
+::: lean prop:nlst-varieties
+:::
+
 Trên mọi trường, $X \mapsto I(X)$ là đơn ánh, và $X$ bất khả quy đúng khi $I(X)$ là nguyên tố, với cùng lập luận. @fig:nlst-dictionary cho thấy bốn cặp của bộ từ điển này.
 
 ::: figure fig:nlst-dictionary {fig=a7-nlst-dictionary width=0.85}
@@ -83,6 +92,9 @@ A4 đã viết mỗi đa tạp thành một hợp hữu hạn các đa tạp b�
 ::: definition def:nlst-coordinate-ring (Vành tọa độ)
 Cho $k$ là một trường và $X \subseteq k^n$ là một đa tạp afin. **Vành tọa độ** của $X$ là
 $$ k[X] = k[x_1, \dots, x_n]/I(X) . $$
+:::
+
+::: lean def:nlst-coordinate-ring
 :::
 
 Hai đa thức có cùng lớp trong $k[X]$ đúng khi chúng nhận cùng giá trị trên $X$. Vậy $k[X]$ là vành các hàm $X \to k$ cho bởi đa thức. Các lớp của $x_1, \dots, x_n$ là các hàm tọa độ, và chúng sinh ra vành này. Vành $k[X]$ là một đại số afin rút gọn, và nó là một miền nguyên đúng khi $X$ bất khả quy.

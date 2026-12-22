@@ -1,7 +1,7 @@
 ---
 title: Giá trị p
 source: content/P2-statistics/06-hypothesis-tests/02-hyt-p-values.md
-source_hash: "bd53fe3f"
+source_hash: "4ab4e004"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong suốt mục này, các giá trị lớn của thống kê kiểm định 
 Cho $t$ là giá trị quan sát được của $T$. **Giá trị p** của dữ liệu là
 $$ p(t) = \sup_{\theta \in \Theta_0} P_\theta(T \ge t) . $$
 Với một giả thuyết không đơn $\Theta_0 = \{\theta_0\}$, nó là xác suất dưới $H_0$ để $T$ có một giá trị ít nhất cũng cực đoan như giá trị quan sát được.
+:::
+
+::: lean def:hyt-p-value
 :::
 
 S22 đã gặp giá trị p như xác suất của một kết quả cực đoan như kết quả quan sát được, nếu giả thuyết không đúng. Định nghĩa ở đây thêm cận trên đúng, để xử lý một giả thuyết không hợp.

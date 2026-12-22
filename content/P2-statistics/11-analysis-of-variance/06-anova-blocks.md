@@ -12,6 +12,9 @@ $$ Y_{ij} = \mu + \tau_i + \beta_j + \varepsilon_{ij} , \qquad \textstyle\sum_i 
 with independent $\varepsilon_{ij} \sim \mathcal{N}(0, \sigma^2)$, for the treatment $i$ in the block $j$.
 :::
 
+::: lean def:anova-block-design
+:::
+
 This is the two-way model with $n = 1$ and no interaction. The sums of squares of treatments and blocks are $\operatorname{SS}_{\text{tr}} = b\sum_i (\overline{Y}_{i\cdot} - \overline{Y})^2$ and $\operatorname{SS}_{\text{bl}} = k\sum_j (\overline{Y}_{\cdot j} - \overline{Y})^2$. The error is the part that was the interaction:
 $$ \operatorname{SSE} = \sum_{i,j} (Y_{ij} - \overline{Y}_{i\cdot} - \overline{Y}_{\cdot j} + \overline{Y})^2 , $$
 with $(k - 1)(b - 1)$ degrees of freedom. The proof of @thm:anova-two-way-decomposition, with $n = 1$, gives $\operatorname{SST} = \operatorname{SS}_{\text{tr}} + \operatorname{SS}_{\text{bl}} + \operatorname{SSE}$. In this model the mean vector has no part in the interaction space, so $\frac{\operatorname{SSE}}{\sigma^2} \sim \chi^2((k - 1)(b - 1))$. If all $\tau_i = 0$, then $F = \frac{\operatorname{SS}_{\text{tr}}/(k - 1)}{\operatorname{SSE}/((k - 1)(b - 1))} \sim F(k - 1, (k - 1)(b - 1))$.

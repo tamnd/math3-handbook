@@ -8,6 +8,9 @@ The beta prior worked for binomial data because the likelihood $p^k(1-p)^{n-k}$ 
 Let $\mathcal{P}$ be a family of priors on $\Theta$ for the model $f(x \mid \theta)$. The family is conjugate for the model if, for every prior in $\mathcal{P}$ and all data $x$ with $m(x) > 0$, the posterior is again in $\mathcal{P}$. A member of such a family is a **conjugate prior**.
 :::
 
+::: lean def:conj-conjugate
+:::
+
 The family of all laws on $\Theta$ is conjugate for every model, so the definition is useful only for small families with few parameters. Then the update is a map from the old parameters and the data to the new parameters. @thm:conj-beta-binomial says that the beta laws are conjugate for binomial data, with the map $(a, b) \mapsto (a + k, b + n - k)$.
 
 ## Gamma priors for rates

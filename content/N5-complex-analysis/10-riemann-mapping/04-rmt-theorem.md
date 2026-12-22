@@ -26,6 +26,9 @@ $$ e^{i\theta} = T'(0) = \frac{f_2'(a)}{f_1'(a)} > 0 , $$
 so $e^{i\theta} = 1$ and $f_2 = T \circ f_1 = f_1$.
 :::
 
+::: lean thm:rmt-uniqueness
+:::
+
 ## Consequences
 
 The theorem sorts the simply connected regions. Conformal equivalence is an equivalence relation (@def:conf-equivalent, @prop:conf-inverse), and the theorem puts every simply connected region other than $\mathbb{C}$ into the class of $\mathbb{D}$.

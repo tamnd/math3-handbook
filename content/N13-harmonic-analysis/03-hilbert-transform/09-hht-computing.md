@@ -75,7 +75,7 @@ for j, p := range pts {
 }
 ```
 
-The outer bounds are correct: for $x \ge b_n + D$ each difference $x - b_i$ is at least $D$. By the inequality $1 + t \le e^t$ the product is at most $R(x) \le \exp \big( \sum \frac{b_i - a_i}{x - b_i} \big) \le \exp \big( \tanh \frac{\pi \alpha}{2} \big) \le e^{\pi \alpha / 2} < e^{\pi \alpha}$. On the left the mirror image gives the same.
+The outer bounds are correct: for $x \ge b_n + D$ each difference $x - b_i$ is at least $D$. By the inequality $1 + t \le e^t$ we have $R(x) \le \exp \big( \sum \frac{b_i - a_i}{x - b_i} \big) \le \exp \big( \tanh \frac{\pi \alpha}{2} \big) \le e^{\pi \alpha / 2} < e^{\pi \alpha}$. On the left the mirror image gives the same.
 
 ::: example ex:hht-level-set (Three intervals)
 For $E = [0, 0.25] \cup [0.5, 0.75] \cup [2, 2.5]$, of measure $1$, and $\alpha = \frac12$ the program finds the intervals

@@ -12,6 +12,9 @@ $$ \mathbf{Y} = X\boldsymbol{\beta} + \boldsymbol{\varepsilon} , \qquad \boldsym
 with the unknown parameters $\boldsymbol{\beta} \in \mathbb{R}^p$ and $\sigma^2 > 0$. Equivalently, $\mathbf{Y} \sim \mathcal{N}_n(X\boldsymbol{\beta}, \sigma^2 I_n)$.
 :::
 
+::: lean def:nlm-normal-linear-model
+:::
+
 This is the [[linear-regression-model|linear regression model]] of @def:ols-linear-model with normal errors. The [[design-matrix|design matrix]] $X$ is fixed. When the regressors are random, as in a survey, we work conditionally on their observed values, and all the statements of the chapter hold given $X$.
 
 The model says three things about the errors: they have mean $\mathbf{0}$, the covariance $\sigma^2 I_n$, and a normal law. Only the first two are needed for the theorem of Gauss and Markov in @sec:nlm-gauss-markov. The normal law is needed for the exact laws of @sec:nlm-cochran and @sec:nlm-f-test. @sec:nlm-robustness asks what is left when the third or the second condition fails.

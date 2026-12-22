@@ -14,6 +14,9 @@ Let $U$ be a simply connected region, and let $f$ be holomorphic on $U$ with no 
 The root $h$ exists by @cor:cint-log-simply-connected with $m = 2$. Let $f$ be injective. If $h(z_1) = h(z_2)$ or $h(z_1) = -h(z_2)$, then $f(z_1) = h(z_1)^2 = h(z_2)^2 = f(z_2)$, so $z_1 = z_2$. In the second case this gives $h(z_1) = -h(z_1)$, so $h(z_1) = 0$ and $f(z_1) = 0$, which is excluded. So $h$ is injective, and no value of $h$ is minus another value.
 :::
 
+::: lean prop:rmt-square-root
+:::
+
 The second statement is the useful one. The set $h(U)$ is open by the open mapping theorem (@thm:argp-open-mapping), so it contains a disc $D(h(a), \rho)$ for each $a \in U$. Then $-h(U)$ contains $D(-h(a), \rho)$, and $h(U)$ misses this disc. @fig:rmt-square-root shows the picture for a region shaped like the letter C.
 
 ::: figure fig:rmt-square-root {fig=n5-rmt-square-root width=1}
