@@ -4125,6 +4125,8 @@ symbols:
     concept: graph-spectrum
     volume: D3
     local:
+      - scope: A7/12-flatness
+        meaning: the map I tensor M to M that sends a tensor m to am, for an ideal I of the ring
       - scope: T4/09-isogenies
         meaning: the group mu_n of n-th roots of 1 in an algebraic closure
       - scope: D4/08-correlation-inequalities
@@ -6609,6 +6611,8 @@ symbols:
         meaning: the I-adic completion of a ring A
       - scope: A7/09-hilbert-samuel
         meaning: the m-adic completion of a local ring A with maximal ideal m
+      - scope: A7/12-flatness
+        meaning: the I-adic completion of a ring A
   - latex: 'Z_{.}'
     meaning: 'the preconditioned vectors $z_1, \dots, z_k$ of flexible GMRES'
     concept: flexible-gmres
@@ -8777,6 +8781,8 @@ symbols:
     local:
       - scope: A7/02-localization
         meaning: the residue field of a prime p, A_p/pA_p
+      - scope: A7/12-flatness
+        meaning: the residue field of a prime p, A_p/pA_p
   - latex: '\mathcal{H}_{.}'
     meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
     concept: reproducing-kernel-hilbert-space
@@ -9596,4 +9602,9 @@ symbols:
     volume: A7
   - latex: '\mathfrak{M}'
     meaning: the maximal ideal of the local ring of k[x_1, ..., x_r] at the origin
+    volume: A7
+  # A7 Commutative Algebra, Chapter 12
+  - latex: '\operatorname{Fitt}_{.}(.)'
+    meaning: the j-th Fitting ideal of a finitely presented module M, as Fitt_j(M)
+    concept: fitting-ideal
     volume: A7

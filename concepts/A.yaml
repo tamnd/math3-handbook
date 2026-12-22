@@ -6484,6 +6484,52 @@
   home: A7/09-hilbert-samuel/08-hsam-multiplicity
   prerequisites: [hilbert-samuel-polynomial, dimension-theorem-local]
 
+# A7 Commutative Algebra, Chapter 12: Flatness.
+- id: flat-ring-homomorphism
+  term:
+    en: flat ring homomorphism
+    vi: đồng cấu vành phẳng
+  forms:
+    en: [flat ring homomorphisms, flat algebra, flat ring map, flat ring maps]
+    vi: [đại số phẳng]
+  home: A7/12-flatness/01-flt-opening
+  prerequisites: [flat-module, ring-homomorphism]
+  mathlib: RingHom.Flat
+- id: trivial-relation
+  term:
+    en: trivial relation
+    vi: hệ thức tầm thường
+  forms:
+    en: [trivial relations]
+  home: A7/12-flatness/03-flt-equational
+  prerequisites: [module]
+- id: equational-criterion
+  term:
+    en: equational criterion for flatness
+    vi: tiêu chuẩn phương trình cho tính phẳng
+  home: A7/12-flatness/03-flt-equational
+  prerequisites: [flat-module, trivial-relation]
+  mathlib: Module.Flat.iff_forall_isTrivialRelation
+- id: locally-free-module
+  term:
+    en: locally free module
+    vi: môđun tự do địa phương
+  forms:
+    en: [locally free modules]
+    vi: [các môđun tự do địa phương]
+  home: A7/12-flatness/04-flt-local
+  prerequisites: [free-module, localized-module]
+- id: faithfully-flat-module
+  term:
+    en: faithfully flat module
+    vi: môđun phẳng trung thành
+  forms:
+    en: [faithfully flat, faithfully flat modules]
+    vi: [phẳng trung thành]
+  home: A7/12-flatness/05-flt-faithful
+  prerequisites: [flat-module, maximal-ideal]
+  mathlib: Module.FaithfullyFlat
+
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field
   term:
