@@ -2932,3 +2932,15 @@ N9 Chapter 4 chose these words. The registry gives thế vị Newton, phương t
 | Perron solution; Lebesgue's spine; Wiener's criterion | nghiệm Perron; gai Lebesgue; tiêu chuẩn Wiener |
 | capacity (of a set); exit point; generator (of a diffusion) | điện dung; điểm thoát; toán tử sinh |
 | method of fundamental solutions; alternating method | phương pháp nghiệm cơ bản; phương pháp luân phiên |
+
+N9 Chapter 5 (the heat equation) chose these words. The registry gives nghiệm tự đồng dạng, hình trụ không-thời gian, hiệu ứng làm trơn, tốc độ lan truyền vô hạn and ví dụ của Tychonoff. An implicit scheme is lược đồ ẩn, beside lược đồ hiện.
+
+| English | Vietnamese |
+|---|---|
+| diffusivity; insulated end; damping length; yearly wave | hệ số khuếch tán; đầu mút cách nhiệt; độ dài tắt dần; sóng theo năm |
+| equation of evolution; strong maximum principle; backward problem | phương trình tiến hóa; nguyên lý cực đại mạnh; bài toán ngược thời gian |
+| variation of constants; error function; comparison function | biến thiên hằng số; hàm sai số; hàm so sánh |
+| front (of the ink); hot layer; panels (of a quadrature) | mép trước; lớp nóng; đoạn con |
+| multi-index; locally uniformly; monotone convergence | đa chỉ số; đều địa phương; hội tụ đơn điệu |
+| Gaussian integral; ratio test; Weierstrass test; Cauchy's estimates | tích phân Gauss; tiêu chuẩn tỉ số; tiêu chuẩn Weierstrass; các ước lượng Cauchy |
+| independent increments | số gia độc lập |
