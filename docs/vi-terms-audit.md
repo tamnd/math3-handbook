@@ -2592,6 +2592,38 @@ A9 Chapter 7 (root systems) chose these words. The registry gives hệ nghiệm,
 | cuboctahedron | khối lập phương-bát diện |
 | dihedral group | nhóm nhị diện |
 
+A9 Chapter 8 (the Weyl group) chose these words. The registry gives nhóm Weyl, phép phản xạ đơn, độ dài trong nhóm Weyl, phần tử dài nhất của nhóm Weyl and số Coxeter của hệ nghiệm. "Từ" is a word in the simple reflections and "chữ cái" is a letter of it, as in Chapter 10. "Cấp" is the order of a group or of an element.
+
+| English | Vietnamese |
+|---|---|
+| inversion | nghịch thế |
+| deletion condition | điều kiện xóa |
+| to act freely / transitively | tác động tự do / bắc cầu |
+| orbit; stabilizer | quỹ đạo; nhóm con ổn định |
+| presentation of a group | phép trình bày của nhóm |
+| product of all simple reflections | tích của mọi phép phản xạ đơn |
+| exceptional types | các kiểu ngoại lệ |
+| closed chamber | buồng đóng |
+
+A9 Chapter 9 (Dynkin diagrams and the classification) chose these words. The registry gives ma trận Cartan, đồ thị Coxeter, sơ đồ Dynkin, tập chấp nhận được, nghiệm cao nhất, hệ thức Serre, định lý Serre về phần tử sinh và hệ thức, đại số Lie ngoại lệ and phân loại các đại số Lie đơn.
+
+| English | Vietnamese |
+|---|---|
+| vertex; neighbor (of a vertex) | đỉnh; đỉnh kề |
+| single / double / triple edge; multiple edge | cạnh đơn / kép / ba; cạnh bội |
+| stroke (of an edge); arrow | nét; mũi tên |
+| chain; branch; branch vertex | xích; nhánh; đỉnh rẽ nhánh |
+| center of a tree; to contract | tâm của cây; co lại |
+| renumbering | phép đánh số lại |
+| leading principal minor | định thức con chính dẫn đầu |
+| type; finite type | kiểu; kiểu hữu hạn |
+| half integer (of a coordinate) | nửa nguyên |
+| folding; to fold | phép gập; gập |
+| isomorphism theorem | định lý đẳng cấu |
+| exponents of a Weyl group | số mũ của nhóm Weyl |
+| path algebra; dimension vector | đại số đường đi; vectơ số chiều |
+| indecomposable representation | biểu diễn không phân tích được |
+
 A9 Chapter 10 (the universal enveloping algebra and the PBW theorem) chose these words. The registry gives đại số bao phổ dụng, đại số lọc, đại số phân bậc liên kết, định lý Poincaré-Birkhoff-Witt, cơ sở PBW and đại số Lie tự do.
 
 | English | Vietnamese |
