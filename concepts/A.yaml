@@ -8455,3 +8455,69 @@
     vi: [các dãy phổ Künneth]
   home: A10/09-double-filtered/06-dbcx-kunneth
   prerequisites: [spectral-sequence-double-complex, tor-functor, kunneth-complexes, flat-module]
+- id: derived-category
+  term:
+    en: derived category
+    vi: phạm trù dẫn xuất
+  forms:
+    en: [derived categories]
+    vi: [các phạm trù dẫn xuất]
+  home: A10/12-derived-categories/02-dcat-definition
+  prerequisites: [verdier-quotient, homotopy-category-complexes, quasi-isomorphism]
+  mathlib: DerivedCategory
+- id: roof-morphism
+  term:
+    en: roof
+    vi: mái
+  forms:
+    en: [roofs]
+    vi: [các mái]
+  home: A10/12-derived-categories/02-dcat-definition
+  prerequisites: [derived-category]
+- id: k-injective-complex
+  term:
+    en: K-injective complex
+    vi: phức K-nội xạ
+  forms:
+    en: [K-injective complexes, K-injective, K-projective complex, K-projective complexes, K-projective]
+    vi: [các phức K-nội xạ, phức K-xạ ảnh, các phức K-xạ ảnh]
+  home: A10/12-derived-categories/05-dcat-unbounded
+  prerequisites: [acyclic-complex, hom-complex]
+  mathlib: CochainComplex.IsKInjective
+- id: hereditary-ring
+  term:
+    en: hereditary ring
+    vi: vành di truyền
+  forms:
+    en: [hereditary rings, hereditary]
+    vi: [các vành di truyền]
+  home: A10/12-derived-categories/06-dcat-hereditary
+  prerequisites: [projective-module]
+- id: t-structure
+  term:
+    en: t-structure
+    vi: t-cấu trúc
+  forms:
+    en: [t-structures]
+    vi: [các t-cấu trúc]
+  home: A10/12-derived-categories/07-dcat-t-structures
+  prerequisites: [triangulated-category, truncation-of-complex]
+  mathlib: CategoryTheory.Triangulated.TStructure
+- id: heart-of-t-structure
+  term:
+    en: heart of a t-structure
+    vi: tim của t-cấu trúc
+  forms:
+    en: [hearts of t-structures]
+    vi: [tim của các t-cấu trúc]
+  home: A10/12-derived-categories/07-dcat-t-structures
+  prerequisites: [t-structure]
+- id: perfect-complex
+  term:
+    en: perfect complex
+    vi: phức hoàn hảo
+  forms:
+    en: [perfect complexes]
+    vi: [các phức hoàn hảo]
+  home: A10/12-derived-categories/08-dcat-perfect
+  prerequisites: [derived-category, projective-module, compact-object-triangulated]
