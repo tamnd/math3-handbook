@@ -182,10 +182,10 @@ The function `Corner` in the package `examples/N11/fem` makes the mesh of the L-
 | $m$ | square | L-shaped domain |
 | --- | --- | --- |
 | $4$ | $3.61$ | $3.39$ |
-| $8$ | $3.88$ | $3.35$ |
+| $8$ | $3.87$ | $3.35$ |
 | $16$ | $3.96$ | $3.21$ |
 
-We have $\lVert \nabla u \rVert^2 - E_m = \lVert \nabla (u - u_\mathcal{T}) \rVert^2$. If this is close to $\gamma h^2$, the quotient is close to $4$. In the square the quotient tends to $4$. In the L-shaped domain it falls. So the error is larger than of order $h$, and $u$ is not in $H^2$: near the inner corner $u$ behaves like $r^{2/3}$, as Chapter 4 shows. Such a part has an error with the square of order $h^{4/3}$, so in the end the quotient tends to $2^{4/3} = 2.52$. On these meshes the smooth part still dominates.
+We have $\lVert \nabla u \rVert^2 - E_m = \lVert \nabla (u - u_\mathcal{T}) \rVert^2$. If this is close to $\gamma h^2$, the quotient is close to $4$. In the square the quotient tends to $4$. In the L-shaped domain it falls. This suggests that the error is larger than of order $h$, and that $u$ is not in $H^2$: near the inner corner $u$ behaves like $r^{2/3}$, as Chapter 4 shows. Such a part has an error with the square of order $h^{4/3}$, so in the end the quotient tends to $2^{4/3} = 2.52$. On these meshes the smooth part still dominates.
 :::
 
 ::: solution exr:ewk-lean-energy

@@ -29,7 +29,7 @@ is in $H^{-1}(U)$, with $\lVert \ell \rVert_{H^{-1}(U)}^2 \le \lVert f_0 \rVert^
 *Part 3.* This is the same proof with another inner product. @exr:ewk-dual asks for it.
 :::
 
-The name $f_0 - \operatorname{div} F$ agrees with the rule for smooth $F$: then $\int_U F \cdot \nabla v \, dx = -\int_U (\operatorname{div} F) \, v \, dx$ for test functions $v$. The pair $(f_0, F)$ is not unique. For example $F$ can be changed by any constant vector.
+The name $f_0 - \operatorname{div} F$ agrees with the rule for smooth $F$: then $\int_U F \cdot \nabla v \, dx = -\int_U (\operatorname{div} F) \, v \, dx$ for test functions $v$. The pair $(f_0, F)$ is not unique. For example, if $U$ is bounded, $F$ can be changed by any constant vector.
 
 ::: example ex:ewk-surface-charge (A charge on a surface)
 Let $U_1$ be a Lipschitz domain with $U_1 \Subset U$, $\Gamma = \partial U_1$ and $\sigma \in L^2(\Gamma)$. The functional

@@ -4,12 +4,12 @@ title: Finite elements
 
 ## Functions on a mesh
 
-A weak solution is defined by infinitely many equations $a(u, v) = \ell(v)$. Galerkin's idea is to use finitely many. Let $V \subset H_0^1(U)$ have finite dimension, and find $u_V \in V$ with $a(u_V, v) = \ell(v)$ for all $v \in V$. By @prop:hilb-galerkin this has exactly one solution, and it is nearly as good as the best choice in $V$. It remains to choose $V$ so that the equations are easy to write and to solve.
+A weak solution is defined by infinitely many equations $a(u, v) = \ell(v)$. Galerkin's idea is to use finitely many. Let $V \subset H_0^1(U)$ have finite dimension, and find $u_V \in V$ with $a(u_V, v) = \ell(v)$ for all $v \in V$. If $a$ is coercive on $H_0^1(U)$, this has exactly one solution by @prop:hilb-galerkin, and it is nearly as good as the best choice in $V$. It remains to choose $V$ so that the equations are easy to write and to solve.
 
 Let $U \subset \mathbb{R}^2$ be a polygon that is a Lipschitz domain. A *triangulation* $\mathcal{T}$ of $U$ is a finite set of closed triangles whose union is $\bar U$. Two different triangles meet in nothing, in a common vertex or in a common side. Its *mesh size* $h$ is the longest side of all triangles. Let $V_\mathcal{T}$ be the set of the continuous functions on $\bar U$ that are linear on each triangle and $0$ on $\partial U$. Such functions are Lipschitz, so $V_\mathcal{T} \subset H_0^1(U)$ by @prop:esb-zero-boundary. A function in $V_\mathcal{T}$ is determined by its values at the vertices in $U$. The *basis function* $\varphi_i$ is $1$ at the vertex $p_i$ and $0$ at all other vertices.
 
-Galerkin's method with such spaces is the **finite element method**. With $u_\mathcal{T} = \sum_j U_j \varphi_j$ the equations are the linear system
-$$ \sum_j a(\varphi_j, \varphi_i) \, U_j = \ell(\varphi_i) , $$ {#eq:ewk-system}
+Galerkin's method with such spaces is the **finite element method**. With $u_\mathcal{T} = \sum_j z_j \varphi_j$ the equations are the linear system
+$$ \sum_j a(\varphi_j, \varphi_i) \, z_j = \ell(\varphi_i) , $$ {#eq:ewk-system}
 with one equation for each vertex $p_i$ in $U$. The number $a(\varphi_j, \varphi_i)$ is $0$ unless $p_i$ and $p_j$ belong to one triangle. So the matrix has only a few entries in each row (@fig:ewk-fem).
 
 ::: figure fig:ewk-fem {fig=n11-ewk-fem width=0.95}
@@ -51,7 +51,7 @@ Let $U \subset \mathbb{R}^2$ be a polygon that is a Lipschitz domain, and let $\
 *Part 3.* Let $\varepsilon > 0$, and let $\varphi \in C_c^\infty(U)$ with $\lVert \nabla (u - \varphi) \rVert \le \varepsilon$. For small $h$ also $\lVert \nabla (\varphi - I\varphi) \rVert \le C h \lVert D^2 \varphi \rVert \le \varepsilon$. By part 1 the error is at most $2\varepsilon \, \frac{a_1}{a_0}$.
 :::
 
-Part 2 needs $u \in H^2(U)$. Chapter 4 proves this for $-\Delta u = f \in L^2(U)$ in convex polygons, and shows that it is false at a corner with an angle larger than $\pi$. For discontinuous coefficients it is false too, unless the mesh follows the jumps.
+Part 2 needs $u \in H^2(U)$. Chapter 4 proves this for $-\Delta u = f \in L^2(U)$ in convex polygons, and shows that it is false at a corner with an angle larger than $\pi$. For discontinuous coefficients it is false too in general. If the mesh follows the jumps and $u$ is in $H^2$ on each part, the order $h$ remains, because the proof of part 2 works on each triangle.
 
 ## A program
 
@@ -131,7 +131,7 @@ For $-\Delta u = 1$ in the unit square with $u = 0$ on the boundary a double sin
 | $32$ | $0.07361$ | $0.0105$ | $1.99$ |
 | $64$ | $0.07366$ | $0.0053$ | $2.00$ |
 
-The error in the energy norm halves with $h$, as part 2 of @thm:ewk-fem says. The value at the center is better: its error falls by about $4$ in each step. Chapter 4 explains the second order in $L^2$.
+The error in the energy norm halves with $h$, in agreement with part 2 of @thm:ewk-fem. The value at the center is better: its error falls by about $4$ in each step. Chapter 4 explains the second order in $L^2$.
 :::
 
 ::: pitfall pit:ewk-thin-triangles (Thin triangles)

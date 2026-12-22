@@ -16,7 +16,7 @@ Then $J(v) = J(u) + \frac12 a(v - u, v - u)$. So $u$ is the only minimum of $J$.
 Let $w = v - u \in H_0^1(U)$. Since $a$ is symmetric, $\frac12 a(u + w, u + w) = \frac12 a(u, u) + a(u, w) + \frac12 a(w, w)$. Here $a(u, w) = \ell(w)$, and $\ell(v - g) = \ell(u - g) + \ell(w)$. Subtract. The last term is positive for $w \ne 0$ by @eq:ewk-poincare.
 :::
 
-If $A$ is not symmetric, or $b \ne 0$, there is no such energy: at a minimum of $\frac12 a(v, v) - \ell(v)$ only the symmetric part of $a$ appears. So Lax-Milgram gives more than the direct method. The direct method gives more in another direction: it works for energies that are not quadratic (@prop:wtop-direct-method and N17).
+If $A$ is not symmetric, or $b \ne 0$, there is in general no such energy: at a minimum of $\frac12 a(v, v) - \ell(v)$ only the symmetric part of $a$ appears. So Lax-Milgram gives more than the direct method. The direct method gives more in another direction: it works for energies that are not quadratic (@prop:wtop-direct-method and N17).
 
 ## When the coefficients converge
 
@@ -51,12 +51,12 @@ Let $g$ be the indicator function of an interval. An interval of the length $s$ 
 
 *The solution.* Let $F(x) = \int_0^x f \, dt$. Equation @eq:ewk-thin-layers says that $A(\frac x\varepsilon) \, u_\varepsilon' = c_\varepsilon - F$ with a constant $c_\varepsilon$. So
 $$ u_\varepsilon(x) = \int_0^x (c_\varepsilon - F(t)) \, B(\tfrac t\varepsilon) \, dt , $$
-and $u_\varepsilon(1) = 0$ gives $c_\varepsilon$. By @eq:ewk-average for $g = F$ and $g = 1$ we have $c_\varepsilon \to c = \int_0^1 F \, dt$, and $u_\varepsilon \to u$ uniformly with $u(x) = m \int_0^x (c - F) \, dt$. This $u$ satisfies $u(0) = u(1) = 0$ and $A_h u' = c - F$, so $-A_h u'' = f$.
+and $u_\varepsilon(1) = 0$ gives $c_\varepsilon$. By @eq:ewk-average for $g = F$ and $g = 1$ we have $c_\varepsilon \to c = \int_0^1 F \, dt$, and $u_\varepsilon \to u$ uniformly with $u(x) = m \int_0^x (c - F) \, dt$. This $u$ satisfies $u(0) = u(1) = 0$ and $A_h u' = c - F$, so $-A_h u'' = f$. The flux is $c_\varepsilon - F$, and it converges uniformly to $c - F = A_h u'$.
 
 *Weak convergence.* The derivatives $u_\varepsilon'$ are bounded in $L^2(0, 1)$, and $\int_0^1 u_\varepsilon' \varphi \, dx = -\int_0^1 u_\varepsilon \varphi' \, dx \to \int_0^1 u' \varphi \, dx$ for test functions $\varphi$. Test functions are dense in $L^2(0, 1)$, so $u_\varepsilon' \rightharpoonup u'$.
 :::
 
-The number $A_h$ is the harmonic mean of $A$. By @eq:ewk-average the coefficients $A(\frac x\varepsilon)$ converge weakly to the arithmetic mean, and the solutions do not see it.
+The number $A_h$ is the harmonic mean of $A$. The proof of @eq:ewk-average works for $A$ in place of $B$ too, so the coefficients $A(\frac x\varepsilon)$ converge weakly to the arithmetic mean, and the solutions do not see it.
 
 ::: example ex:ewk-means (Two means)
 Let $A = 1$ on one half of each period and $A = 4$ on the other. Then $\frac{1}{A_h} = \frac12 (1 + \frac14) = \frac58$, so $A_h = 1.6$. This is the flux in @ex:ewk-wall. The arithmetic mean is $2.5$. For $f = 1$ the limit is $u = \frac{x(1 - x)}{3.2}$ with the largest value $0.078$. The arithmetic mean would give $0.05$ (@fig:ewk-homogenization). A block of such layers conducts with $1.6$ across the layers. Along the layers the function $u = x_2$ solves the equation, and its flux has the mean $2.5$. So a fine mixture of two materials with $A = k_i I$ behaves like a material in which $A$ is not a multiple of $I$.

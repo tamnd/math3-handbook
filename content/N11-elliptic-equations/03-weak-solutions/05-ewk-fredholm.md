@@ -39,7 +39,7 @@ Conversely, if $u \in L^2(U)$ satisfies @eq:ewk-integral-equation, then $u \in H
 
 *The adjoint operator.* The adjoint form plus $\mu \int_U uv \, dx$ is bounded and coercive with the same constants, so it has a solution operator $G^*$. For $f, g \in L^2(U)$ let $u = Gf$ and $v = G^* g$. Then
 $$ \int_U (Gf) \, g \, dx = a(u, v) + \mu \int_U uv \, dx = \int_U f \, (G^* g) \, dx . $$
-So $K^* = \mu G^*$ is the adjoint of $K$ in $L^2(U)$, and $N^* = \ker(1 - K^*)$ as before. By part 2 of @thm:fred-alternative the two dimensions are finite and equal. This is claim 2.
+So $K^* = \mu G^*$ is the adjoint of $K$ in $L^2(U)$, and $N^* = \ker(1 - K^*)$ as before. For real scalars the Riesz-Fréchet theorem identifies the transpose $K'$ with $K^*$. By part 2 of @thm:fred-alternative the two dimensions are finite and equal. This is claim 2.
 
 *Solvability.* By @prop:fred-solvability equation @eq:ewk-integral-equation has a solution if and only if $\int_U (G \ell) \, v \, dx = 0$ for all $v \in N^*$. For such $v$ we have $v = \mu G^* v$. With $w = G\ell$
 $$ \int_U w v \, dx = a(w, G^* v) + \mu \int_U w \, G^* v \, dx = \ell(G^* v) = \frac1\mu \ell(v) . $$
