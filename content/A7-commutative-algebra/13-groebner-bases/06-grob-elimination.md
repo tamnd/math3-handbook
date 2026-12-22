@@ -64,7 +64,7 @@ The second element has no $x$, and it factors as $(y^2 - 1)(y^2 - 4)$. So $y \in
 
 Let $K$ be a field that contains $k$. If $(a_1, \dots, a_n) \in K^n$ is a common zero of $I$, then $(a_{l + 1}, \dots, a_n)$ is a common zero of $I_l$. So the projection of the zero set of $I$ lies in the zero set of $I_l$. They need not be equal. For $I = (xy - 1)$ in $k[x, y]$ the set $\{xy - 1\}$ is a Gröbner basis, so $I_1 = (0)$ by @thm:grob-elimination. But the zero $y = 0$ of $I_1$ does not come from a zero of $I$, since $x \cdot 0 = 1$ has no solution.
 
-Over $K = \overline{k}$ nothing smaller than the zero set of $I_l$ is given by equations. For let $F \in k[x_{l + 1}, \dots, x_n]$ vanish on the projection. Then $F$ vanishes on the zero set of $I$ in $\overline{k}^n$. By the strong Nullstellensatz in the form for any field (@sec:nlst-strong), $F^N \in I$ for some $N \ge 1$. So $F^N \in I_l$, and $F$ vanishes on the whole zero set of $I_l$.
+Over $K = \overline{k}$ nothing smaller than the zero set of $I_l$ is given by equations over $k$. For let $F \in k[x_{l + 1}, \dots, x_n]$ vanish on the projection. Then $F$ vanishes on the zero set of $I$ in $\overline{k}^n$. By the strong Nullstellensatz in the form for any field (@sec:nlst-strong), $F^N \in I$ for some $N \ge 1$. So $F^N \in I_l$, and $F$ vanishes on the whole zero set of $I_l$.
 
 ::: check chk:grob-elimination
 1. Compute $I_1$ for $I = (xy - 1, y^2 - 1)$ in $k[x, y]$, and find all zeros of $I$ from it.

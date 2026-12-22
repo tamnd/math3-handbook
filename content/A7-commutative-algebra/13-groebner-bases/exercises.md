@@ -94,7 +94,7 @@ Write a program for Buchberger's algorithm with rational coefficients. Compute t
 :::
 
 ::: exercise exr:grob-lean {level=2 lean=true}
-Prove the division theorem @thm:grob-division in Lean with Mathlib. There `m.degree f` is the exponent of $\mathrm{LM}(f)$ for the monomial order `m`, and it is $0$ for $f = 0$. The symbol `≼[m]` compares exponents in the order `m`, and `≤` on exponents means that one monomial divides the other.
+Prove @thm:grob-division in Lean with Mathlib. There `m.degree f` is the exponent of $\mathrm{LM}(f)$ for the monomial order `m`, and it is $0$ for $f = 0$. The symbol `≼[m]` compares exponents in the order `m`, and `≤` on exponents means that one monomial divides the other.
 
 ```lean
 import Mathlib

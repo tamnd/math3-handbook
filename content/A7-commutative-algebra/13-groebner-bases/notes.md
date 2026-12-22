@@ -16,4 +16,4 @@ In Mathlib [@mathlib2026] a monomial order is a term of `MonomialOrder`. It is g
 
 ## Other books
 
-[@coxlittleoshea2015] is the standard introduction, with Chapter 2 on Gröbner bases, Chapter 3 on elimination and Chapter 10 on faster algorithms. [@eisenbud1995, Chapter 15] treats Gröbner bases for modules, with uses in geometry. [@dummitfoote2004, Section 9.6] is a short account with many computed examples.
+[@coxlittleoshea2015] is the standard introduction, with Chapter 2 on Gröbner bases, Chapter 3 on elimination and Chapter 10 on faster algorithms. [@eisenbud1995, Chapter 15] is a chapter on Gröbner bases in a textbook written with a view toward geometry. [@dummitfoote2004, Section 9.6] is a short account with many computed examples.
