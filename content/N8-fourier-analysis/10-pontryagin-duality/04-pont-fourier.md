@@ -7,7 +7,7 @@ Let $G$ be an LCA group with the Haar measure $dx$, and let $f \in L^1(G)$. The 
 $$ \hat f(\chi) = \int_G f(x) \, \overline{\chi(x)} \, dx , \qquad \chi \in \hat G . $$ {#eq:pont-fourier}
 :::
 
-With the coordinates of @thm:pont-dual-examples this is the last column of the table in Section 10.1. We write $\hat f(\xi)$, $\hat f(n)$, $\hat f(\theta)$ and $\hat f(k)$ for the value at the character with that coordinate. By @prop:pont-gelfand, $\hat f(\chi) = \varphi_\chi(f)$. So $f \mapsto \hat f$ is the [[gelfand-transform|Gelfand transform]] of $L^1(G)$ (@def:gelf-transform), and its algebraic properties hold for every group:
+With the coordinates of @thm:pont-dual-examples this is the last column of the table in Section 10.1. We write $\hat f(\xi)$ or $\hat f(n)$ for the value at the character with that coordinate. By @prop:pont-gelfand, $\hat f(\chi) = \varphi_\chi(f)$. So $f \mapsto \hat f$ is the [[gelfand-transform|Gelfand transform]] of $L^1(G)$ (@def:gelf-transform), and its algebraic properties hold for every group:
 $$ \widehat{f * g} = \hat f \, \hat g , \qquad \widehat{\tau_h f}(\chi) = \overline{\chi(h)} \, \hat f(\chi) , \qquad \widehat{\psi f}(\chi) = \hat f(\chi \overline{\psi}) , \qquad \widehat{f^*} = \overline{\hat f} , $$ {#eq:pont-rules}
 where $\psi \in \hat G$ and $f^*(x) = \overline{f(-x)}$. The first is @eq:pont-multiplicative, and the others follow from the invariance of the measure.
 
@@ -39,7 +39,7 @@ Let $G$ be an LCA group.
 
 On a compact group the characters are orthogonal. Let the Haar measure have total mass $1$. If $\chi \ne 1$, choose $h$ with $\chi(h) \ne 1$. By invariance $\int \chi(x) \, dx = \chi(h) \int \chi(x) \, dx$, so
 $$ \int_G \chi(x) \, \overline{\psi(x)} \, dx = \begin{cases} 1 , & \chi = \psi , \\ 0 , & \chi \ne \psi . \end{cases} $$ {#eq:pont-orthogonal}
-This gives the orthonormal system $e_n$ on $\mathbb{T}$ and the orthogonality relations of Chapter 9 by one argument.
+This gives the orthonormal system $e_n$ on $\mathbb{T}$ and the orthogonality relations of Chapter 9.
 
 ## Products
 
@@ -51,13 +51,13 @@ Let $G$ and $H$ be LCA groups. For $\chi \in \hat G$ and $\psi \in \hat H$ let $
 The map is a homomorphism. A character $\omega$ of $G \times H$ satisfies $\omega(x, y) = \omega(x, 0) \, \omega(0, y)$, so it comes from $\chi = \omega(\cdot, 0)$ and $\psi = \omega(0, \cdot)$ and from no other pair. A compact subset of $G \times H$ lies in a product $K \times L$ of compact sets, its projections, and we may assume $0 \in K$ and $0 \in L$. If $|\chi - 1| < \frac{\varepsilon}{2}$ on $K$ and $|\psi - 1| < \frac{\varepsilon}{2}$ on $L$, then $|\chi \otimes \psi - 1| < \varepsilon$ on $K \times L$. Conversely, if $|\chi \otimes \psi - 1| < \varepsilon$ on $K \times L$, the points $(x, 0)$ and $(0, y)$ give $|\chi - 1| < \varepsilon$ on $K$ and $|\psi - 1| < \varepsilon$ on $L$.
 :::
 
-So the dual of $\mathbb{R}^n$ is $\mathbb{R}^n$ with the characters $e^{2\pi i x \cdot \xi}$. The dual of the torus $\mathbb{T}^m$ is $\mathbb{Z}^m$, with the characters $e^{i(n_1 \theta_1 + \dots + n_m \theta_m)}$. @fig:pont-torus shows the case $m = 2$. For functions of the form $f(x) g(y)$ the transform is $\hat f(\chi) \hat g(\psi)$.
+So the dual of $\mathbb{R}^n$ is $\mathbb{R}^n$ with the characters $e^{2\pi i x \cdot \xi}$. The dual of the torus $\mathbb{T}^m$ is $\mathbb{Z}^m$, with the characters $e^{i(n_1 \theta_1 + \dots + n_m \theta_m)}$. @fig:pont-torus shows the case $m = 2$.
 
 ::: figure fig:pont-torus {fig=n8-pont-torus width=0.95}
-Left: the torus $\mathbb{T}^2$, drawn as the square $[0, 2\pi)^2$ with opposite sides glued, and the lines on which the character $e^{i(2\theta_1 + \theta_2)}$ has the value $1$. Right: its dual $\mathbb{Z}^2$, with the point $(2, 1)$ of this character marked. The arrow has the direction $(2, 1)$, and it is perpendicular to the lines.
+Left: the torus $\mathbb{T}^2$, drawn as the square $[0, 2\pi)^2$ with opposite sides glued, and the lines on which the character $e^{i(2\theta_1 + \theta_2)}$ has the value $1$. Right: its dual $\mathbb{Z}^2$ with the point $(2, 1)$ of this character. The arrows have the direction $(2, 1)$, perpendicular to the lines.
 :::
 
-A finite abelian group is a product of cyclic groups. If $G = \mathbb{Z}/n_1\mathbb{Z} \times \dots \times \mathbb{Z}/n_r\mathbb{Z}$, then $\hat G$ is isomorphic to $G$, as in Chapter 9. The proposition also gives a program that lists the characters.
+A finite abelian group $G$ is a product of cyclic groups, so $\hat G$ is isomorphic to $G$, as in Chapter 9.
 
 ::: algorithm alg:pont-characters (The characters of a finite product of cyclic groups)
 1. input: the orders $n_1, \dots, n_r$ and an element $x = (x_1, \dots, x_r)$.

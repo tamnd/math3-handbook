@@ -93,6 +93,6 @@ State in Lean that the map $x \mapsto e_x$ from a finite abelian group into the 
 ## Talk about it
 
 - Explain to a friend why the coefficients of a function on the circle are indexed by integers, and not by real numbers.
-- Discuss with your group: a finite group is isomorphic to its dual, but one needs a choice of generators. Why does the map into the double dual need no choice?
+- Discuss with your group: a finite group is isomorphic to its dual by a choice of generators. Why does the map into the double dual need no choice?
 - Teach the main idea in your own words: how does the measure on a group fix the factor in the inversion formula?
-- Project: compute the matrix $(\varphi(x_j - x_k))$ and its least eigenvalue for the tent and the box at random points of the line. Compare with the signs of the transforms.
+- Project: compute the least eigenvalue of the matrix $(\varphi(x_j - x_k))$ for the tent and the box at random points of the line.

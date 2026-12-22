@@ -2,7 +2,7 @@
 title: Plancherel and inversion
 ---
 
-The inversion formula has an integral over $\hat G$, so it needs a Haar measure there. By @prop:pont-gelfand the group $\hat G$ is an LCA group and has one, up to a factor. The formula itself fixes the factor.
+By @prop:pont-gelfand the group $\hat G$ has a Haar measure, up to a factor. The inversion formula fixes the factor.
 
 ::: theorem thm:pont-inversion (Inversion on $G$)
 Let $G$ be an LCA group with the Haar measure $dx$. There is exactly one Haar measure $d\chi$ on $\hat G$ such that every $f \in L^1(G)$ with $\hat f \in L^1(\hat G)$ satisfies
@@ -21,7 +21,7 @@ The map $f \mapsto \hat f$ extends in exactly one way to a unitary operator from
 We prove both theorems for the four groups of Section 10.1. For general $G$ we only state them, with the source [@weil1940].
 
 ::: proof (The four groups)
-Existence and Plancherel's theorem, group by group:
+We show existence and Plancherel's theorem group by group.
 
 - $G = \mathbb{R}^n$ with $dx$. The dual measure is $d\xi$, by @thm:ftr-inversion and @thm:plch-plancherel.
 - $G = \mathbb{T}$ with $\frac{d\theta}{2\pi}$. The dual measure is counting measure on $\mathbb{Z}$. If $\sum |\hat f(n)| < \infty$, then $f(\theta) = \sum_n \hat f(n) e^{in\theta}$ by @thm:fser-absolute-convergence. Plancherel's theorem is Parseval's identity with the theorem of Riesz and Fischer (@thm:ltwo-riesz-fischer).
@@ -31,19 +31,19 @@ Existence and Plancherel's theorem, group by group:
 The dual measure is unique. Any other Haar measure on $\hat G$ is $c \, d\chi$, and @eq:pont-inversion for it and one $f \ne 0$ gives $c = 1$. The extension is unique since $L^1(G) \cap L^2(G)$ is dense in $L^2(G)$.
 :::
 
-In general one starts from Bochner's theorem on $G$. For $f \in C_c(G)$ the function $f * f^*$ is positive definite by @eq:pont-square, so it is given by a finite measure $\nu_f$ on $\hat G$. The transform of $f * f^*$ is $|\hat f|^2$. One shows that $d\nu_f = |\hat f|^2 \, d\chi$ with one Haar measure $d\chi$ for all $f$. Then @eq:pont-measure at $x = 0$ is @eq:pont-plancherel. The proof of @thm:pont-bochner used inversion only on $\mathbb{R}^n$, from Chapter 5, so there is no circle.
+In general one starts from Bochner's theorem on $G$. For $f \in C_c(G)$ it gives a finite measure $\nu_f$ on $\hat G$ for the positive definite function $f * f^*$, whose transform is $|\hat f|^2$. One shows that $d\nu_f = |\hat f|^2 \, d\chi$ with one Haar measure $d\chi$ for all $f$. Then @eq:pont-measure at $x = 0$ is @eq:pont-plancherel.
 
 ## The factors in the four cases
 
-The rule is now one sentence: a factor $c$ on the group is a factor $c^{-1}$ on the dual. @fig:pont-scalings shows the pairs of measures. For $\mathbb{R}$ with the characters written as $e^{ix\xi}$ the dual measure is $\frac{d\xi}{2\pi}$, since $\xi$ is then $2\pi$ times our coordinate. If $\mathbb{Z}/N\mathbb{Z}$ has total mass $1$, then $\hat f$ is the mean of Chapter 9, and the dual measure is counting measure. The inversion formula of Chapter 9 has no factor for that reason.
+@fig:pont-scalings shows the pairs of measures. For $\mathbb{R}$ with the characters written as $e^{ix\xi}$ the dual measure is $\frac{d\xi}{2\pi}$, since $\xi$ is then $2\pi$ times our coordinate. If $\mathbb{Z}/N\mathbb{Z}$ has total mass $1$, then $\hat f$ is the mean of Chapter 9, and the dual measure is counting measure. So the inversion formula of Chapter 9 has no factor.
 
 ::: figure fig:pont-scalings {fig=n8-pont-scalings width=0.95}
-Haar measures and their duals. Each bar gives the mass of a point of a discrete group, or the density with respect to $dx$, $d\theta$ or $d\xi$. Left: the measures of the groups $\mathbb{R}$, $\mathbb{T}$, $\mathbb{Z}$, $\mathbb{Z}/8\mathbb{Z}$, and $\mathbb{Z}/8\mathbb{Z}$ with total mass $1$. Right: the dual measures, on $\mathbb{R}$, $\mathbb{Z}$, $\mathbb{T}$ and twice on $\mathbb{Z}/8\mathbb{Z}$.
+Haar measures and their duals. Each bar gives the mass of a point of a discrete group, or the density with respect to $dx$, $d\theta$ or $d\xi$. Left: the measures of the groups, the last one with total mass $1$. Right: the dual measures in the same order.
 :::
 
-A finite group is compact and discrete, and the scaling can also be placed between the two. Let each point of $\mathbb{Z}/N\mathbb{Z}$ have the mass $h = N^{-1/2}$. The dual measure has the mass $\frac{1}{Nh} = h$, so both groups carry the same measure. With the point $j$ at $x_j = jh$ and the character $\chi_k$ at $\xi_k = kh$, where $-\frac N2 \le j, k < \frac N2$, we have $e^{2\pi i jk/N} = e^{2\pi i x_j \xi_k}$. So
+The scaling can also be placed between these two. Let each point of $\mathbb{Z}/N\mathbb{Z}$ have the mass $h = N^{-1/2}$. The dual measure has the mass $\frac{1}{Nh} = h$, so both groups carry the same measure. With the point $j$ at $x_j = jh$ and the character $\chi_k$ at $\xi_k = kh$, where $-\frac N2 \le j, k < \frac N2$, we have $e^{2\pi i jk/N} = e^{2\pi i x_j \xi_k}$. So
 $$ \hat f(k) = h \sum_j f(x_j) \, e^{-2\pi i x_j \xi_k} $$ {#eq:pont-scaled}
-is a Riemann sum with step $h$ for the transform on $\mathbb{R}$, over an interval of length $\sqrt N$. As $N$ grows, the step tends to $0$ and the interval to $\mathbb{R}$.
+is a Riemann sum with step $h$ for the transform on $\mathbb{R}$, over an interval of length $\sqrt N$.
 
 ::: algorithm alg:pont-scaling (The transform on $\mathbb{Z}/N\mathbb{Z}$ scaled to $\mathbb{R}$)
 1. input: a function $f$ on $\mathbb{R}$ and an even $N$. Let $h = N^{-1/2}$.
@@ -63,7 +63,7 @@ for k := -n / 2; k < n/2; k++ {
 }
 ```
 
-For the Gaussian $e^{-\pi x^2}$ and $N = 16$ the largest error at the points $\xi_k$ is $2.7 \cdot 10^{-6}$, and for $N = 64$ it is below $10^{-14}$. So the transform on $\mathbb{R}$ is a limit of transforms on finite groups, and the measures of both sides converge with it.
+For the Gaussian $e^{-\pi x^2}$ and $N = 16$ the largest error at the points $\xi_k$ is $2.7 \cdot 10^{-6}$, and for $N = 64$ it is below $10^{-14}$.
 
 ::: check chk:pont-plancherel
 1. The Haar measure of $\mathbb{T}$ is changed to $d\theta$, with total mass $2\pi$. What is the dual measure on $\mathbb{Z}$?

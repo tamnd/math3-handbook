@@ -47,11 +47,11 @@ def opening(a, b, c, d):
     a.axes(-2, 2, -1.1, 1.1, xlabel="", ylabel="", xticks=[-2, 2], yticks=[-1, 1], over=0.2)
     a.label((2.2, 0), "x", pos="right")
     a.function(lambda x: line(x).real, -2, 2, n=300)
-    b.axes(-PI, PI, -1.1, 1.1, xlabel="", ylabel="", xticks=[-PI, PI], xticklabels=[r"-\pi", r"\pi"],
-           yticks=[-1, 1], over=0.3)
+    b.axes(-3.7, PI, -1.1, 1.1, xlabel="", ylabel="", xticks=[-PI, 0, PI], xticklabels=[r"-\pi", "0", r"\pi"],
+           yticks=[-1, 1], over=0.3, origin=(-3.7, 0), zero="")
     b.label((PI + 0.3, 0), r"\theta", pos="right")
     b.function(lambda t: circle(t).real, -PI, PI, n=300)
-    c.axes(-11, 10, -1.1, 1.1, xlabel="", ylabel="", xticks=[-10, 0, 10], yticks=[-1, 1], over=1, origin=(-11, 0),
+    c.axes(-12.5, 10, -1.1, 1.1, xlabel="", ylabel="", xticks=[-10, 0, 10], yticks=[-1, 1], over=1, origin=(-12.5, 0),
            zero="")
     c.label((11, 0), "n", pos="right")
     for n in range(-10, 11):

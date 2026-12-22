@@ -8,7 +8,7 @@ title: The dual group
 A character of an LCA group $G$ is a continuous homomorphism $\chi \colon G \to \mathbb{T}$. As a function with complex values it is continuous and satisfies @eq:pont-wave.
 :::
 
-For a finite group with the discrete topology every homomorphism is continuous, and these are the [[character-of-group|characters]] of A5 and of Chapter 9. In general continuity matters. The group $\mathbb{R}$ has homomorphisms into $\mathbb{T}$ that are not continuous, but they are not measurable and play no part here.
+On a finite group every homomorphism is continuous, and these are the [[character-of-group|characters]] of A5 and of Chapter 9. The group $\mathbb{R}$ also has homomorphisms into $\mathbb{T}$ that are not continuous (@exr:pont-dual-examples).
 
 The product $(\chi \psi)(x) = \chi(x) \psi(x)$ of two characters is a character. The constant function $1$ is the neutral element, and the inverse of $\chi$ is $\overline{\chi}$. So the characters form an abelian group, and we give it a topology. For a compact set $K \subseteq G$ and $\varepsilon > 0$ let
 $$ W(K, \varepsilon) = \{ \chi : |\chi(x) - 1| < \varepsilon \text{ for all } x \in K \} . $$ {#eq:pont-neighbourhood}
@@ -19,7 +19,7 @@ The **Pontryagin dual** $\hat G$ of an LCA group $G$ is the group of its charact
 
 By @thm:fsp-compact-open-metric this is the topology of uniform convergence on compact sets. The sets $\chi \, W(K, \varepsilon)$ form a base of neighbourhoods of $\chi$, since $|\chi \psi - \chi| = |\psi - 1|$. The group operations are continuous, because $|\chi \psi - \chi' \psi'| \le |\chi - \chi'| + |\psi - \psi'|$ and $|\overline{\chi} - \overline{\chi'}| = |\chi - \chi'|$. So $\hat G$ is a topological group, and it is Hausdorff by @prop:fsp-hausdorff.
 
-@fig:pont-compact-open shows such a neighbourhood for $G = \mathbb{R}$. A character near $1$ may wind around the circle as often as it likes far away from $0$, but it must stay near $1$ on $K$.
+@fig:pont-compact-open shows such a neighbourhood for $G = \mathbb{R}$. A character in it must stay near $1$ on $K$, and it may wind around the circle outside $K$.
 
 ::: figure fig:pont-compact-open {fig=n8-pont-compact-open width=0.95}
 The neighbourhood $W(K, \varepsilon)$ of the trivial character of $\mathbb{R}$ for $K = [-1, 1]$ and $\varepsilon = \frac12$. The curves are the angles $2\pi x \xi$ of $e^{2\pi i x \xi}$, reduced to $(-\pi, \pi]$. The box is $K$ times the angles with $|e^{i\alpha} - 1| < \frac12$, that is $|\alpha| < 0.5054$. The character with $\xi = 0.06$ (solid) stays in the box over $K$, and the one with $\xi = 0.3$ (dashed) leaves it. The neighbourhood is the interval $|\xi| < 0.0804$.
@@ -44,15 +44,15 @@ For the topology, let $K = [-R, R]$. If $|\xi| < \frac{\varepsilon}{2\pi R}$, th
 4. Here $\chi(1)$ is an $N$-th root of unity $e^{2\pi i k/N}$, and it determines $\chi$. Both groups are finite and Hausdorff, so they are discrete.
 :::
 
-The duals come in pairs, as @fig:pont-dual-pairs shows. The dual of the circle is $\mathbb{Z}$, and the dual of $\mathbb{Z}$ is the circle. The isomorphisms are choices of coordinates. On $\mathbb{R}$ one could also write the characters as $e^{ix\xi}$, and Section 10.6 shows what changes.
+The duals come in pairs, as @fig:pont-dual-pairs shows. The isomorphisms are choices of coordinates. On $\mathbb{R}$ one could also write the characters as $e^{ix\xi}$ (Section 10.6).
 
 ::: figure fig:pont-dual-pairs {fig=n8-pont-dual-pairs width=0.8}
-The four groups and their duals. An arrow leads from a group to its dual. The line and the finite cyclic group are isomorphic to their duals, and $\mathbb{T}$ and $\mathbb{Z}$ are exchanged. Compact groups are in the accent colour, and discrete groups have a double frame. Compactness and discreteness are exchanged by the arrows.
+The four groups and their duals. An arrow leads from a group to its dual. Compact groups are in the accent colour, and discrete groups have a double frame. The arrows exchange the two properties.
 :::
 
 ## The characters of the algebra $L^1(G)$
 
-For $\ell^1(\mathbb{Z})$ N7 found that the characters of the Banach algebra are the points of the circle (@prop:gelf-l1-characters), and it announced a group behind this. The circle is there as the dual of $\mathbb{Z}$, and the same holds for each $G$. We call a linear functional $\varphi \ne 0$ on $L^1(G)$ with $\varphi(f * g) = \varphi(f) \varphi(g)$ a [[banach-algebra-character|character of the algebra]] $L^1(G)$. N7 assumes a unit in this definition. We have one only for discrete $G$, so we prove what we need directly.
+For $\ell^1(\mathbb{Z})$ N7 found that the characters of the Banach algebra are the points of the circle (@prop:gelf-l1-characters). The circle is there as the dual of $\mathbb{Z}$, and the same holds for each $G$. We call a linear functional $\varphi \ne 0$ on $L^1(G)$ with $\varphi(f * g) = \varphi(f) \varphi(g)$ a [[banach-algebra-character|character of the algebra]] $L^1(G)$. N7 assumes a unit here. We have one only for discrete $G$, so we prove what we need directly.
 
 ::: proposition prop:pont-gelfand (Characters of $G$ and of $L^1(G)$)
 1. For $\chi \in \hat G$ the map $\varphi_\chi(f) = \int_G f(x) \overline{\chi(x)} \, dx$ is a character of the algebra $L^1(G)$. Each character of $L^1(G)$ is $\varphi_\chi$ for exactly one $\chi \in \hat G$.
@@ -77,7 +77,7 @@ so $(\psi, y) \mapsto \varphi_\psi(\tau_y f)$ is continuous on $\hat G \times G$
 Part 3. Let $D$ be the set of all linear functionals $\varphi$ on $L^1(G)$ of norm at most $1$ with $\varphi(f * g) = \varphi(f) \varphi(g)$ for all $f, g$. By part 1 it consists of $0$ and the $\varphi_\chi$. The conditions are weak-star closed, so $D$ is a closed subset of the unit ball, which is compact by the Banach-Alaoglu theorem (@thm:wtop-alaoglu). By part 2, $\hat G$ is homeomorphic to the open subset $D \setminus \{0\}$ of a compact Hausdorff space, so it is locally compact. We saw above that it is a Hausdorff topological group.
 :::
 
-For $G = \mathbb{Z}$ the character $\varphi_w(x) = \sum_n x_n w^n$ of N7 belongs to the $\chi$ with $\chi(1) = \overline{w}$. This theorem in general is due to Gelfand and Raikov [@gelfandraikov1943]. They also show that there are always enough characters: for $x \ne 0$ in an LCA group some $\chi \in \hat G$ has $\chi(x) \ne 1$. We do not prove this. For the groups of @thm:pont-dual-examples it is visible from the list.
+For $G = \mathbb{Z}$ the character $\varphi_w(x) = \sum_n x_n w^n$ of N7 belongs to the $\chi$ with $\chi(1) = \overline{w}$. There are always enough characters: for $x \ne 0$ in an LCA group some $\chi \in \hat G$ has $\chi(x) \ne 1$. This follows from a theorem of Gelfand and Raikov on all locally compact groups [@gelfandraikov1943], which we do not prove. For the groups of @thm:pont-dual-examples it is visible from the list.
 
 ::: check chk:pont-dual
 1. For which $\xi$ is the character $\chi_\xi$ of $\mathbb{R}$ equal to $1$ on all of $\mathbb{Z}$?
