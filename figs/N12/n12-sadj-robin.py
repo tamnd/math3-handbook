@@ -78,6 +78,15 @@ for i, d in enumerate((PI2, 4 * PI2, 9 * PI2)):
     assert 0 < d - DATA[-1][i] < 0.2 * d
 
 Y0, Y1 = -25.0, 100.0
+
+
+def clip(pts):
+    """The part of a rising curve above Y0, starting at the point where it crosses Y0."""
+    k = next(j for j, (_, y) in enumerate(pts) if y >= Y0)
+    if k == 0:
+        return pts
+    (ta, ya), (tb, yb) = pts[k - 1], pts[k]
+    return [(ta + (Y0 - ya) * (tb - ta) / (yb - ya), Y0)] + pts[k:]
 X = math.pi / 2
 ALT = ("Three increasing curves, the first three Robin eigenvalues, against arctan h from -pi/2 to pi/2. At 0, which is "
        "h = 0, they pass through the Neumann values 0, pi^2 and 4 pi^2, marked by dots. On the right they rise towards "
@@ -87,15 +96,16 @@ ALT = ("Three increasing curves, the first three Robin eigenvalues, against arct
 
 @figure("n12-sadj-robin", size=(4.2, 2.8), aspect="auto", alt=ALT)
 def robin(c):
-    c.view(-X - 0.25, X + 0.35, Y0 - 6, Y1 + 9)
-    c.axes(-X - 0.12, X, Y0, Y1, xlabel=r"\arctan h", ylabel=r"\lambda", xticks=[-X, -X / 2, 0, X / 2, X],
+    c.view(-X - 0.25, X + 0.75, Y0 - 6, Y1 + 9)
+    c.axes(-X - 0.12, X, Y0, Y1, xlabel="", ylabel=r"\lambda", xticks=[-X, -X / 2, 0, X / 2, X],
            xticklabels=[r"-\tfrac{\pi}{2}", r"-\tfrac{\pi}{4}", "0", r"\tfrac{\pi}{4}", r"\tfrac{\pi}{2}"],
            yticks=[0, PI2, 4 * PI2, 9 * PI2], yticklabels=["0", r"\pi^2", r"4\pi^2", r"9\pi^2"], over=0.15,
            origin=(-X - 0.12, 0))
     for d in (PI2, 4 * PI2, 9 * PI2):
         c.helper((-X, d), (X, d))
     for i in range(3):
-        c.curve([(t, d[i]) for t, d in zip(TS, DATA)])
+        c.curve(clip([(t, d[i]) for t, d in zip(TS, DATA)]))
+    c.label((X + 0.15, 0), r"\arctan h", pos="right", gap=2)
     for v in (0.0, PI2, 4 * PI2):
         c.point((0, v), color="accent", r=1.6)
     for i, lab in enumerate((r"\lambda_1", r"\lambda_2", r"\lambda_3")):

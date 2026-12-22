@@ -35,10 +35,13 @@ ALT = ("Two branches of one curve against c from -1/4 to 3: the upper exponent a
 
 @figure("n12-sadj-inverse-square", size=(3.8, 2.5), aspect="auto", alt=ALT)
 def inverse_square(c):
+    c.view(C0 - 0.4, C1 + 0.3, A0 - 0.25, A1 + 0.25)
     c.region([(C0, -0.5), (C1, -0.5), (C1, A1), (C0, A1)])
-    c.axes(C0, C1, A0, A1, xlabel="c", ylabel="a", xticks=[0.75, 2, 3], xticklabels=[r"\tfrac{3}{4}", "2", "3"],
-           yticks=[-1, -0.5, 1, 2], yticklabels=["-1", r"-\tfrac{1}{2}", "1", "2"], over=0.15)
+    c.axes(C0, C1, A0, A1, xlabel="c", ylabel="a", xticks=[0.75, 2, 3], xticklabels=["", "2", "3"],
+           yticks=[-1, -0.5, 1, 2], yticklabels=["-1", "", "1", "2"], over=0.15)
     c.helper((C0, -0.5), (C1, -0.5))
+    c.label((C0, -0.5), r"-\tfrac{1}{2}", pos="left", gap=2)
+    c.label((0.75, 0), r"\tfrac{3}{4}", pos="above", gap=2)
     c.function(ap, C0, C1, n=400)
     c.function(am, C0, C1, n=400)
     for x in (0.0, 0.75, 2.0):
