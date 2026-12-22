@@ -23,4 +23,4 @@ title: Summary
 | $D$ | the matrix of partial derivatives of a map | @sec:cano-tests |
 | $\hat{h}$, $M_\xi$ | the cotangent lift, and a component of the momentum map | @sec:cano-tests |
 | $S_h$ | one step of Störmer-Verlet | @sec:cano-integrators |
-| $\tilde{H}$, $K_h$ | the modified Hamiltonian, and its first part | @sec:cano-link-c1 |
+| $\tilde{H}$, $\tilde{H}_h$ | the modified Hamiltonian, and its first part | @sec:cano-link-c1 |

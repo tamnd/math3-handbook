@@ -53,7 +53,7 @@ ELL = [(-x, y) for x, y in ELL]
 assert min(abs(math.hypot(x - 1, y)) for x, y in ELL) < 1e-12
 
 ALT = ("Left: three ellipses of the same shape with a common focus. The first agrees with a dashed ellipse, and the other "
-       "two are turned clockwise by about 44 and 89 degrees. Right: the largest energy error of each period over the "
+       "two are turned clockwise by about 44 and 88 degrees. Right: the largest energy error of each period over the "
        "number of the period, a level line a little above 4 times ten to the minus 4.")
 
 

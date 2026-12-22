@@ -74,7 +74,7 @@ Moser joins two forms by a path and moves along it.
 Let $S_h$ be the step of Störmer-Verlet for $T = \frac12p^2$ and a smooth $U(q)$ on $\mathbb{R}$. For functions $G$ let $\mathsf{A}G = \{G, T\}$ and $\mathsf{B}G = \{G, U\}$.
 
 1. Show that the Taylor series of $G \circ S_h$ in $h$ is the formal product $e^{\frac h2\mathsf{B}}e^{h\mathsf{A}}e^{\frac h2\mathsf{B}}G$.
-2. Find $H_2$ such that $K_h = H + h^2H_2$ satisfies $K_h \circ S_h - K_h = O(h^5)$ on compact sets. Check @eq:cano-modified-verlet.
+2. Find $H_2$ such that $\tilde{H}_h = H + h^2H_2$ satisfies $\tilde{H}_h \circ S_h - \tilde{H}_h = O(h^5)$ on compact sets. Check @eq:cano-modified-verlet.
 3. Suppose that the points $S_h^k(z_0)$ stay in a compact set for $kh \le t$. Show that $\lvert H(S_h^kz_0) - H(z_0) \rvert \le C(h^2 + th^4)$ with $C$ independent of $h \le 1$, $k$ and $t$.
 4. For the pendulum with the start $(1, 0)$, find the largest energy error to the order $h^2$. Compare it with @ex:cano-pendulum-energy.
 :::

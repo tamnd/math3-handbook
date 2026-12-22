@@ -83,7 +83,7 @@ For fixed $q$ the map $g \mapsto g \cdot q$ carries the right-invariant field of
 3. $H$ is constant along the flow of $X_{M_\xi}$. So $\{H, M_\xi\} = 0$, and @prop:cano-first-integral applies.
 :::
 
-The functions $M_\xi$ together are the momentum map of Chapter 5, now on $T^*Q$: there $p$ is $\partial L/\partial v$. Part 3 is Noether's theorem in the language of brackets. For $G = SO(3)$ on $\mathbb{R}^3$ and the vector $\mathbf{a}$ of a rotation, the generator is $\mathbf{a} \times \mathbf{q}$. So $M_{\mathbf{a}} = \mathbf{p} \cdot (\mathbf{a} \times \mathbf{q}) = \mathbf{a} \cdot \mathbf{M}$, and part 2 with @prop:lgp-so3-cross reads
+The functions $M_\xi$ together are the momentum map of @def:symn-momentum-map, now on $T^*Q$: there $p$ is $\partial L/\partial v$. Part 3 is @thm:symn-noether in the language of brackets. For $G = SO(3)$ on $\mathbb{R}^3$ and the vector $\mathbf{a}$ of a rotation, the generator is $\mathbf{a} \times \mathbf{q}$. So $M_{\mathbf{a}} = \mathbf{p} \cdot (\mathbf{a} \times \mathbf{q}) = \mathbf{a} \cdot \mathbf{M}$, and part 2 with @prop:lgp-so3-cross reads
 $$ \{\mathbf{a} \cdot \mathbf{M}, \mathbf{b} \cdot \mathbf{M}\} = (\mathbf{a} \times \mathbf{b}) \cdot \mathbf{M} . $$ {#eq:cano-rotation-brackets}
 This is @prop:cano-angular-brackets again.
 

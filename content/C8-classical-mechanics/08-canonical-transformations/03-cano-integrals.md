@@ -16,7 +16,7 @@ Here the bracket is taken at a fixed time. So $f$ is constant along all solution
 The chain rule gives $\partial f/\partial t + df(X_H)$, and $df(X_H) = \{f, H\}$ by @eq:cano-bracket-derivative. Through every $(t, z)$ there is a solution, defined at least for a short time. So the derivative is $0$ along all solutions exactly when the right side is $0$ at every point.
 :::
 
-The condition $\{f, H\} = 0$ is symmetric. If $f$ is an integral for $H$, then $H$ is an integral for $f$: the flow of $X_f$ keeps the energy. This is another form of the link between symmetries and integrals of Chapter 5.
+The condition $\{f, H\} = 0$ is symmetric. If $f$ is an integral for $H$, then $H$ is an integral for $f$: the flow of $X_f$ keeps the energy. This is another form of the link between symmetries and integrals of @thm:symn-noether.
 
 ::: theorem thm:cano-poisson-theorem (Poisson's theorem)
 Let $f$ and $g$ be constant along all solutions for $H$, where $f$, $g$ and $H$ may depend on $t$. Then $\{f, g\}$ is constant along all solutions.
@@ -71,7 +71,7 @@ $$ \{M_i, M_j\} = \sum_k \varepsilon_{ijk}M_k , \quad \{M_i, D_j\} = \sum_k \var
 Their span is a Lie algebra under the bracket, and it is isomorphic to the Lie algebra $\mathfrak{so}(4)$ of the skew $4 \times 4$ matrices, the Lie algebra of $SO(4)$.
 :::
 
-You prove this in @exr:cano-kepler-algebra. The rotations of space explain only $\mathbf{M}$. The other three integrals have no such simple source, and so one speaks of a hidden symmetry. The combinations $\mathbf{B}^\pm = \frac12(\mathbf{M} \pm \mathbf{D})$ separate the algebra: by @eq:cano-so4
+You prove this in @exr:cano-kepler-algebra. The rotations of space explain only $\mathbf{M}$. The other three integrals have no such simple source (@prop:symn-not-from-space), and so one speaks of a hidden symmetry. The combinations $\mathbf{B}^\pm = \frac12(\mathbf{M} \pm \mathbf{D})$ separate the algebra: by @eq:cano-so4
 $$ \{B^\pm_i, B^\pm_j\} = \sum_k \varepsilon_{ijk}B^\pm_k , \qquad \{B^+_i, B^-_j\} = 0 . $$
 These are two copies of the algebra of $\mathbf{M}$ that commute with each other. The statement is about brackets. It does not say that the group $SO(4)$ acts on all of $N_-$. The orbits with $\mathbf{M} = \mathbf{0}$ run into the center in a finite time, so the flow of $H$ is not complete there.
 

@@ -95,7 +95,7 @@ The pendulum with $h = 0.2$. The dashed curve is the separatrix. (a) Störmer-Ve
 ## A planet for a thousand periods
 
 ::: example ex:cano-kepler-verlet (The running Kepler orbit)
-We take the orbit of Chapter 1 with $m = k = 1$, $\mathbf{q}(0) = (1, 0)$ and $\mathbf{p}(0) = (0, 1.2)$. It has $E = -0.28$, the eccentricity $0.44$ and the period $14.9933$. We compute $1000$ periods by Störmer-Verlet.
+We take the orbit of @ex:nwtn-running-elements with $m = k = 1$, $\mathbf{q}(0) = (1, 0)$ and $\mathbf{p}(0) = (0, 1.2)$. It has $E = -0.28$, the eccentricity $0.44$ and the period $14.9933$. We compute $1000$ periods by Störmer-Verlet.
 
 | Steps in a period | largest energy error | turn of the axis | distance after $10$ periods | after $1000$ periods |
 | --- | --- | --- | --- | --- |

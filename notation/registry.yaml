@@ -2052,7 +2052,7 @@ symbols:
       - scope: A8/09-young-tableaux
         meaning: the Kostka number K_{lambda mu}, the number of semistandard tableaux of shape lambda and content mu
       - scope: C8/08-canonical-transformations
-        meaning: 'the kick of a splitting method, as K_a, and the modified Hamiltonian H + h^2 H_2, as K_h'
+        meaning: the kick of a splitting method, as K_a
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -8628,5 +8628,9 @@ symbols:
     volume: C8
   - latex: '\tilde{H}'
     meaning: 'the modified Hamiltonian of a symplectic integrator'
+    concept: symplectic-integrator
+    volume: C8
+  - latex: '\tilde{H}_h'
+    meaning: the first part H + h^2 H_2 of the modified Hamiltonian
     concept: symplectic-integrator
     volume: C8

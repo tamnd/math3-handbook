@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.38pt" height="183.15pt" viewBox="0 0 373.38 183.15">
 <!-- figure c8-cano-kepler-verlet from figs/C8/c8-cano-kepler-verlet.py, function kepler; fig:cano-kepler-verlet -->
-<metadata id="m3-figure">{"name": "c8-cano-kepler-verlet", "source": "figs/C8/c8-cano-kepler-verlet.py", "function": "kepler", "labels": ["fig:cano-kepler-verlet"], "sha256": "817cf5605e2d00e3d16e073a5b538b1e942bea2da7289daec9316ba4913429d9", "alt": "Left: three ellipses of the same shape with a common focus. The first agrees with a dashed ellipse, and the other two are turned clockwise by about 44 and 89 degrees. Right: the largest energy error of each period over the number of the period, a level line a little above 4 times ten to the minus 4."}</metadata>
+<metadata id="m3-figure">{"name": "c8-cano-kepler-verlet", "source": "figs/C8/c8-cano-kepler-verlet.py", "function": "kepler", "labels": ["fig:cano-kepler-verlet"], "sha256": "4b08cd50bd2c6d1c2dc5a2c0f42eee9599cdf5046706e447ca691213b615d5e3", "alt": "Left: three ellipses of the same shape with a common focus. The first agrees with a dashed ellipse, and the other two are turned clockwise by about 44 and 88 degrees. Right: the largest energy error of each period over the number of the period, a level line a little above 4 times ten to the minus 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

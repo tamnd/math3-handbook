@@ -186,17 +186,17 @@ We have $(\mathsf{A} + \mathsf{B})G = \{G, H\}$, so $E_1H = E_2H = 0$. Let $G = 
 $$ E_3H = \Bigl( \frac16 - \frac14 \Bigr)\mathsf{A}^2G + \Bigl( \frac18 - \frac16 \Bigr)\mathsf{B}^2G - \frac18\mathsf{A}\mathsf{B}G + \Bigl( \frac14 - \frac14 \Bigr)\mathsf{B}\mathsf{A}G . $$
 For $T = \frac12p^2$ the operators are $\mathsf{A} = p\,\partial_q$ and $\mathsf{B} = -U'\,\partial_p$. So $\mathsf{A}^2G = U'''p^3$, $\mathsf{B}G = -U'^2$, $\mathsf{B}^2G = 0$ and $\mathsf{A}\mathsf{B}G = -2U'U''p$. This gives
 $$ E_3H = -\frac1{12}U'''p^3 + \frac14U'U''p . $$
-The coefficient of $h^3$ in $E(h)K_h - K_h$ is $E_3H + (\mathsf{A} + \mathsf{B})H_2$. Take
+The coefficient of $h^3$ in $E(h)\tilde{H}_h - \tilde{H}_h$ is $E_3H + (\mathsf{A} + \mathsf{B})H_2$. Take
 $$ H_2 = \frac1{12}p^2U'' - \frac1{24}U'^2 . $$
 Then $\mathsf{A}H_2 = \frac1{12}p^3U''' - \frac1{12}pU'U''$ and $\mathsf{B}H_2 = -\frac16pU'U''$. The sum is $\frac1{12}U'''p^3 - \frac14U'U''p = -E_3H$. So the coefficient of $h^3$ is $0$. For $U = -\cos q$ this is @eq:cano-modified-verlet.
 
-Let $R(h) = E(h)K_h - K_h$ and let $ch^4$ be its term of degree $4$. The terms of lower degree are $0$. Since $E(-h)E(h) = 1$ and $K_{-h} = K_h$,
-$$ E(-h)R(h) = K_h - E(-h)K_h = -R(-h) . $$
-The terms of degree $4$ give $c = -c$, so $c = 0$. The function $(h, z) \mapsto K_h(S_h(z)) - K_h(z)$ is smooth, and its derivatives in $h$ up to the order $4$ are $0$ at $h = 0$. Taylor's formula gives the bound $Ch^5$ for $z$ in a compact set and $0 \le h \le 1$.
+Let $R(h) = E(h)\tilde{H}_h - \tilde{H}_h$ and let $ch^4$ be its term of degree $4$. The terms of lower degree are $0$. Since $E(-h)E(h) = 1$ and $\tilde{H}_{-h} = \tilde{H}_h$,
+$$ E(-h)R(h) = \tilde{H}_h - E(-h)\tilde{H}_h = -R(-h) . $$
+The terms of degree $4$ give $c = -c$, so $c = 0$. The function $(h, z) \mapsto \tilde{H}_h(S_h(z)) - \tilde{H}_h(z)$ is smooth, and its derivatives in $h$ up to the order $4$ are $0$ at $h = 0$. Taylor's formula gives the bound $Ch^5$ for $z$ in a compact set and $0 \le h \le 1$.
 
-3. Let $C_1h^5$ be the bound of part 2 on the compact set, and let $\lvert H_2 \rvert \le C_2$ there. After $k$ steps with $kh \le t$, $K_h$ has changed by at most $kC_1h^5 \le C_1th^4$. And $H = K_h - h^2H_2$, so $\lvert H(S_h^kz_0) - H(z_0) \rvert \le C_1th^4 + 2C_2h^2$.
+3. Let $C_1h^5$ be the bound of part 2 on the compact set, and let $\lvert H_2 \rvert \le C_2$ there. After $k$ steps with $kh \le t$, $\tilde{H}_h$ has changed by at most $kC_1h^5 \le C_1th^4$. And $H = \tilde{H}_h - h^2H_2$, so $\lvert H(S_h^kz_0) - H(z_0) \rvert \le C_1th^4 + 2C_2h^2$.
 
-So up to times of the size $h^{-2}$ the error is $O(h^2)$, with no growth to this order. A larger part of the series gives longer times, and @eq:cano-long-time is the best result of this kind.
+So up to times of the size $h^{-2}$ the error is $O(h^2)$, with no growth to this order. A larger part of the series gives longer times, and @eq:cano-long-time is a result of this kind for exponentially long times.
 
 4. To the order $h^2$ the energy error at a point $(q, p)$ is $-h^2\bigl( H_2(q, p) - H_2(1, 0) \bigr)$, and the points lie on $\frac12p^2 = \cos q - \cos 1$ up to $O(h^2)$. With $c = \cos q$ in $[\cos 1, 1]$,
 $$ H_2(q, p) - H_2(1, 0) = \frac{c(c - \cos 1)}{6} - \frac{1 - c^2}{24} + \frac{\sin^21}{24} . $$
