@@ -6,23 +6,23 @@ How does one compute a solution with shocks for a general convex flux? We divide
 $$ U_j^{k+1} = U_j^k - \frac\tau h \Big( F(U_j^k, U_{j+1}^k) - F(U_{j-1}^k, U_j^k) \Big) $$ {#eq:pcs-conservative}
 with a function $F(a, b)$, the flux through the point between two cells with the values $a$ and $b$, where $F(a, a) = f(a)$. Such a scheme is called [conservative]{.idx}. What leaves one cell enters the next one.
 
-This gives the right speed of shocks. Suppose that $U_j^k = u_-$ for all $j$ far to the left and $U_j^k = u_+$ far to the right. We add @eq:pcs-conservative over a long range of cells. All inner fluxes cancel, and the amount $h\sum_j U_j$ grows in one step by exactly $\tau(f(u_-) - f(u_+))$. A sharp front with the speed $s$ changes this amount by $\tau s(u_- - u_+)$. So in the mean the computed front moves exactly with the Rankine-Hugoniot speed @eq:pcs-speed, for every $h$.
+This gives the right speed of shocks. Suppose that $U_j^k = u_-$ for all $j$ far to the left and $U_j^k = u_+$ far to the right. We add @eq:pcs-conservative over a long range of cells. All inner fluxes cancel, and the amount $h\sum_j U_j$ grows in one step by exactly $\tau(f(u_-) - f(u_+))$. A sharp front with the speed $s$ changes this amount by $\tau s(u_- - u_+)$. So in the mean the computed front has the speed @eq:pcs-speed, for every $h$.
 
 A scheme that starts from the form $u_t + uu_x = 0$ fails. For $u \ge 0$ the upwind idea of @sec:pfo-upwind suggests
 $$ U_j^{k+1} = U_j^k - \frac\tau h U_j^k \big( U_j^k - U_{j-1}^k \big) . $$ {#eq:pcs-wrong-scheme}
 Take the data $1$ for $x < 0$ and $0$ for $x > 0$. Where $U_j^k = 0$, the new value is $0$, and where all values are $1$ nothing changes. So the jump never moves, for every $h$ and $\tau$. For the data $1.2$ and $0.4$ the front moves, but with the speed $0.692$ and not $0.8$, and smaller cells do not help. @fig:pcs-godunov shows this.
 
 ::: figure fig:pcs-godunov {fig=n9-pcs-godunov width=0.95}
-Two schemes for Burgers' equation at the time $t = 2$ with $h = \frac{1}{20}$ and $\tau = \frac h2$. The dots are the computed values, the line is the exact shock. (a) The data $1$ for $x < 0$ and $0$ for $x > 0$. (b) The data $1.2$ and $0.4$. Dots on the line at the shock: Godunov's scheme. Dots behind it (hollow): the scheme @eq:pcs-wrong-scheme.
+Two schemes for Burgers' equation at the time $t = 2$ with $h = \frac{1}{20}$ and $\tau = \frac h2$. The line is the exact shock, the full dots are computed by Godunov's scheme and the open dots by @eq:pcs-wrong-scheme. (a) The data $1$ for $x < 0$ and $0$ for $x > 0$. (b) The data $1.2$ and $0.4$.
 :::
 
 ## The flux from the Riemann problem
 
-Which $F$ should we take? Godunov's idea is to solve the equation exactly for a short time [@godunov1959]. At the time $k\tau$ the function that is $U_j^k$ on each cell has a Riemann problem at each point between two cells. Its solution depends on $\frac xt$ only, so the value at the point is constant in time, and so is the flux. The **Godunov scheme** is @eq:pcs-conservative with
+Which $F$ should we take? Godunov's idea is to solve the equation exactly for a short time [@godunov1959]. The function that is $U_j^k$ on each cell has a Riemann problem at each point between two cells. Its solution depends on $\frac xt$ only, so the value at the point is constant in time, and so is the flux. The **Godunov scheme** is @eq:pcs-conservative with
 $$ F(a, b) = f(w) , \qquad w = \text{the value at } x = 0 \text{ of the solution with } u_- = a , \; u_+ = b . $$ {#eq:pcs-godunov-flux}
-Let $f$ be strictly convex with $f'(u_*) = 0$. For $a > b$ the shock moves to the right if $f(a) > f(b)$ and to the left if $f(a) < f(b)$, so $f(w)$ is the larger one of $f(a)$ and $f(b)$. For $a < b$ the value $w$ is $a$, $u_*$ or $b$, if $u_* \le a$, $a \le u_* \le b$ or $b \le u_*$. In all cases
+Let $f$ be strictly convex with $f'(u_*) = 0$, so $u_*$ is the minimum point. For $a > b$ the shock moves to the right if $f(a) > f(b)$ and to the left if $f(a) < f(b)$, so $f(w)$ is the larger one of $f(a)$ and $f(b)$. For $a < b$ the value $w$ is $a$, $u_*$ or $b$, if $u_* \le a$, $a \le u_* \le b$ or $b \le u_*$. In all cases
 $$ F(a, b) = \max\Big( f(\max(a, u_*)) , \; f(\min(b, u_*)) \Big) . $$ {#eq:pcs-godunov-formula}
-If $f' > 0$ everywhere, then $F(a, b) = f(a)$, and if $f' < 0$ everywhere, then $F(a, b) = f(b)$.
+If $f' > 0$ everywhere, then $F(a, b) = f(a)$, and if $f' < 0$ everywhere, then $F(a, b) = f(b)$. These are the cases $u_* = -\infty$ and $u_* = \infty$, and the proof below contains them.
 
 ::: algorithm alg:pcs-godunov (One step of the Godunov scheme)
 1. input: the values $U_j$, the ratio $\frac\tau h$, and $f$ with its minimum point $u_*$
@@ -71,7 +71,7 @@ The condition $\frac\tau h M \le 1$ is the one of Chapter 2, with the largest sp
 
 The scheme also contracts the distance $h\sum_j |U_j - V_j|$, like the solutions in @thm:pcs-kruzkov (@exr:pcs-l1-scheme). For the data $1$ on $[0, 1]$ at the time $t = 4$ the program puts the shock within two cells of $2\sqrt2$. The error in the mean falls a little more slowly than $h$ (@exr:pcs-order). Convergence proofs for such schemes are in [@leveque2002].
 
-Systems of conservation laws describe gas dynamics, with the density, the momentum and the energy as unknowns. Each jump and each fan of this chapter has its counterpart there, but there is no comparison of solutions, and the theory is different. It is the subject of N22.
+Godunov made his scheme for the equations of a gas, a system of conservation laws for the density, the momentum and the energy. There shocks and fans exist too, but no comparison of solutions, and the theory is different. It is the subject of N22.
 
 ::: check chk:pcs-godunov
 1. Compute one step of the Godunov scheme for Burgers' equation with $\frac\tau h = \frac12$ and the values $\dots, 1, 1, 0, 0, \dots$

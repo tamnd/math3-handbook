@@ -168,7 +168,7 @@ The areas of the two triangles of $N$ are $P$ and $Q$. So for large $t$ only the
 :::
 
 ::: solution exr:pcs-oleinik1957
-1. In Step 5 of the proof of @thm:pcs-lax-oleinik only three facts about $u$ were used: $u$ is bounded, it satisfies the integral equation for test functions on $t > 0$, and it has the bound @eq:pcs-one-sided for almost all points. With $E$ in place of $\frac1\theta$ the mean values satisfy $(u_\varepsilon)_x \le \frac{E}{t_0}$ on the support of $\psi$, and the rest does not change. So $u$ satisfies @eq:pcs-entropy. It takes the data by assumption, so it is an entropy solution. By @cor:pcs-unique it is the only one, and it is given by @eq:pcs-lax-oleinik.
+1. In Step 5 of the proof of @thm:pcs-lax-oleinik only three facts about $u$ were used. It is bounded, it satisfies the integral equation for test functions on $t > 0$, and it has the bound @eq:pcs-one-sided for almost all points. With $E$ in place of $\frac1\theta$ the mean values satisfy $(u_\varepsilon)_x \le \frac{E}{t_0}$ on the support of $\psi$, and the rest does not change. So $u$ satisfies @eq:pcs-entropy. It takes the data by assumption, so it is an entropy solution. By @cor:pcs-unique it is the only one, and it is given by @eq:pcs-lax-oleinik.
 2. The idea to look for is a proof by duality. For two solutions $u$ and $v$ one writes $f(u) - f(v) = b(x, t)(u - v)$ with $b = \int_0^1 f'(v + s(u - v)) \, ds$. The integral equations give $\iint (u - v)(\psi_t + b\psi_x) = 0$ if the data are equal. If one can solve the linear transport equation $\psi_t + b\psi_x = \chi$ for each test function $\chi$, then $u = v$. The function $b$ is not continuous, so it is smoothed first. The one-sided bound says that $b_x$ is bounded above. This is what keeps the characteristics of $b$, followed backward in time, from moving apart too fast.
 :::
 
@@ -183,7 +183,7 @@ The program `examples/N9/conservation/conservation.go` contains the scheme and t
 | $1/160$ | $0.01130$ | $0.82$ | $0.01175$ | $0.83$ |
 | $1/320$ | $0.00631$ | $0.84$ | $0.00655$ | $0.84$ |
 
-The order is the logarithm to the base $2$ of the quotient of two errors. It is less than $1$ and grows slowly. At $t = 1$ the quotient of the error and $h\log\frac1h$ falls from $0.40$ to $0.35$. So the error behaves nearly like $h\log\frac1h$. A shock alone would give an error proportional to $h$, since the scheme keeps it within a few cells. The logarithm comes from the corners at the edges of the fan.
+The order is the logarithm to the base $2$ of the quotient of two errors. It is less than $1$ and grows slowly. At $t = 1$ the quotient of the error and $h\log\frac1h$ falls from $0.40$ to $0.35$. So the error behaves nearly like $h\log\frac1h$. A solution with a shock and no fan would give an error proportional to $h$, since the scheme keeps it within a few cells. The logarithm comes from the corners at the edges of the fan.
 :::
 
 ::: solution exr:pcs-lean

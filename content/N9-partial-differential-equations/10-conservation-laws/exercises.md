@@ -62,9 +62,7 @@ Let $f$ be strictly convex, and let $U_j^k$ and $V_j^k$ be computed by the Godun
 :::
 
 ::: exercise exr:pcs-lax1957 {level=4 source=lax1957}
-Lax found the shape of a solution after a long time. Let $u$ be the entropy solution of Burgers' equation for a bounded $g$ that is $0$ outside $[-R, R]$. Let
-$$ P = -\min_y \int_{-\infty}^y g \, dx , \qquad Q = \max_y \int_y^\infty g \, dx , $$
-and let $N(x, t) = \frac xt$ for $-\sqrt{2Pt} < x < \sqrt{2Qt}$ and $N = 0$ elsewhere.
+Lax found the shape of a solution after a long time. Let $u$ be the entropy solution of Burgers' equation for a bounded $g$ that is $0$ outside $[-R, R]$. Let $P = -\min_y \int_{-\infty}^y g \, dx$ and $Q = \max_y \int_y^\infty g \, dx$. Let $N(x, t) = \frac xt$ for $-\sqrt{2Pt} < x < \sqrt{2Qt}$ and $N = 0$ elsewhere.
 
 1. Show that $P$ and $Q$ do not change if $g$ is replaced by $u(\cdot, t)$.
 2. Show that $\int |u(x, t) - N(x, t)| \, dx \le \frac{C}{\sqrt t}$ for $t \ge 1$. How much of $g$ can one recover from $u(\cdot, t)$ for large $t$?
@@ -72,8 +70,7 @@ and let $N(x, t) = \frac xt$ for $-\sqrt{2Pt} < x < \sqrt{2Qt}$ and $N = 0$ else
 :::
 
 ::: exercise exr:pcs-oleinik1957 {level=4 source=oleinik1957}
-Oleinik proved uniqueness with a one-sided bound, before Kruzkov's theorem. Let $f \in C^2(\mathbb{R})$ with $f'' \ge \theta > 0$. Let $u$ be an integral solution that takes its data as in @eq:pcs-data, and let there be a constant $E$ such that for almost all $t$
-$$ u(x + z, t) - u(x, t) \le \frac{Ez}{t} \qquad \text{for all } z > 0 \text{ and almost all } x . $$
+Oleinik proved uniqueness with a one-sided bound, before Kruzkov's theorem. Let $f \in C^2(\mathbb{R})$ with $f'' \ge \theta > 0$. Let $u$ be an integral solution that takes its data as in @eq:pcs-data, and let there be a constant $E$ such that $u(x + z, t) - u(x, t) \le \frac{Ez}{t}$ for almost all $t$, all $z > 0$ and almost all $x$.
 
 1. Show that $u$ is the entropy solution.
 2. Find out how Oleinik proves that there is at most one such $u$. Which linear equation does she solve?

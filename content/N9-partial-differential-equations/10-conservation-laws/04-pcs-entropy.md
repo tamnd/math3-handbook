@@ -2,13 +2,13 @@
 title: Kruzkov's entropy solutions
 ---
 
-The condition @eq:pcs-down speaks of jumps along smooth curves. An integral solution is a bounded measurable function, and it may have no such curves. We need a condition that makes sense for every bounded measurable $u$. It comes from the small effect that the law leaves out.
+The condition @eq:pcs-down speaks of jumps along smooth curves. We need a condition that makes sense for every bounded measurable $u$. It comes from a small effect that the law leaves out.
 
 ## The source: a small viscosity
 
 Real fluids have friction, and drivers look ahead and react to the change of the density. The simplest term of this kind is $\varepsilon u_{xx}$ with a small $\varepsilon > 0$:
 $$ u_t + f(u)_x = \varepsilon u_{xx} . $$ {#eq:pcs-viscous-law}
-This is a heat equation with an extra term, and jumps are smoothed at once. Suppose that $u^\varepsilon$ is a solution of class $C^2$ for $t > 0$, that $|u^\varepsilon| \le B$ for all $\varepsilon$, and that $u^\varepsilon \to u$ almost everywhere as $\varepsilon \to 0$. What can we say about $u$?
+This is a heat equation with an extra term, and jumps are smoothed at once. Suppose that $u^\varepsilon$ is a solution of class $C^2$ for $t > 0$, that $|u^\varepsilon| \le B$ for all $\varepsilon$, and that $u^\varepsilon \to u$ almost everywhere as $\varepsilon \to 0$.
 
 Let $\eta \in C^2(\mathbb{R})$ be convex, and let $q$ be a function with $q' = \eta'f'$. We multiply @eq:pcs-viscous-law by $\eta'(u^\varepsilon)$. By the chain rule
 $$ \eta(u^\varepsilon)_t + q(u^\varepsilon)_x = \varepsilon \eta(u^\varepsilon)_{xx} - \varepsilon \eta''(u^\varepsilon) (u^\varepsilon_x)^2 \le \varepsilon \eta(u^\varepsilon)_{xx} . $$ {#eq:pcs-entropy-viscous}
@@ -37,7 +37,7 @@ In particular $Q$ is symmetric. If $|u|, |k| \le B$, then $|Q(u, k)| \le M|u - k
 ## Which jumps are entropy solutions
 
 ::: proposition prop:pcs-entropy-jump (Jumps in an entropy solution)
-Let $f \in C^1(\mathbb{R})$, and let $u$ have a jump along the curve $x = \sigma(t)$ in $D$. Then @eq:pcs-entropy holds for all $k$ and all test functions $\psi \ge 0$ on $D$ if and only if at each point of the curve in $D$ the Rankine-Hugoniot condition holds and, for every $k$ between $u_-$ and $u_+$,
+Let $f \in C^1(\mathbb{R})$, and let $u$ have a jump along the curve $x = \sigma(t)$ in $D$. Then @eq:pcs-entropy holds for all $k$ and all test functions $\psi \ge 0$ on $D$ if and only if two conditions hold at each point of the curve in $D$. The first one is the Rankine-Hugoniot condition. The second one is, for every $k$ between $u_-$ and $u_+$,
 $$ f(k) \le f(u_-) + \sigma'(k - u_-) \ \text{ if } u_- > u_+ , \qquad f(k) \ge f(u_-) + \sigma'(k - u_-) \ \text{ if } u_- < u_+ . $$ {#eq:pcs-chord}
 :::
 
@@ -49,17 +49,13 @@ $$ \iint \big( |u - k| \, \psi_t + Q(u, k) \, \psi_x \big) \, dx \, dt = \int_I 
 $$ E_k = Q(u_-, k) - Q(u_+, k) - \sigma' \big( |u_- - k| - |u_+ - k| \big) . $$
 Here $E_k$ is continuous in $t$. So the inequality holds for all $\psi \ge 0$ if and only if $E_k \ge 0$ at each point of the curve.
 
-Let $\ell(k) = f(k) - \sigma'k$. If $k$ is at least as large as $u_-$ and $u_+$, then $E_k = \ell(u_+) - \ell(u_-)$. If $k$ is at most as large as both, then $E_k = \ell(u_-) - \ell(u_+)$. So these $k$ together give $\ell(u_-) = \ell(u_+)$, which is the Rankine-Hugoniot condition. Suppose that it holds. For $u_+ < k < u_-$
-$$ E_k = \ell(u_-) + \ell(u_+) - 2\ell(k) = 2\big( \ell(u_-) - \ell(k) \big) , $$
-and $E_k \ge 0$ is the first part of @eq:pcs-chord. For $u_- < k < u_+$ all signs change, and we get the second part.
+Let $\ell(k) = f(k) - \sigma'k$. If $k$ is at least as large as $u_-$ and $u_+$, then $E_k = \ell(u_+) - \ell(u_-)$. If $k$ is at most as large as both, then $E_k = \ell(u_-) - \ell(u_+)$. So these $k$ together give $\ell(u_-) = \ell(u_+)$, which is the Rankine-Hugoniot condition. Suppose that it holds. For $u_+ < k < u_-$ we get $E_k = \ell(u_-) + \ell(u_+) - 2\ell(k) = 2(\ell(u_-) - \ell(k))$, and $E_k \ge 0$ is the first part of @eq:pcs-chord. For $u_- < k < u_+$ all signs change, and we get the second part.
 :::
 
 For strictly convex $f$ the graph lies below each chord. So a jump down is allowed, and a jump up is not. This is @eq:pcs-down. For strictly concave $f$ it is the other way round, as we expect for traffic. For $f(u) = u^3$ and jumps between $-1$ and $1$, neither is allowed, since the graph crosses the chord (@exr:pcs-cubic).
 
 ::: example ex:pcs-entropy-loss (What is lost at a shock)
-Let $u = 1$ for $x < \frac t2$ and $u = 0$ for $x > \frac t2$, with $f(u) = \frac12 u^2$. For $0 < k < 1$
-$$ E_k = \tfrac12 (1 - k^2) + \tfrac12 (0 - k^2) - \tfrac12 \big( (1 - k) - k \big) = k(1 - k) > 0 . $$
-The amount of $|u - k|$ in an interval around the shock grows more slowly than the flux through the ends predicts, by $k(1 - k)$ per time. For the jump up all signs change, and the law would have to create this amount.
+Let $u = 1$ for $x < \frac t2$ and $u = 0$ for $x > \frac t2$, with $f(u) = \frac12 u^2$. For $0 < k < 1$ we get $E_k = \frac12 (1 - k^2) - \frac12 k^2 - \frac12 (1 - 2k) = k(1 - k) > 0$. The amount of $|u - k|$ in an interval around the shock grows more slowly than the flux through the ends predicts, by $k(1 - k)$ per time. For the jump up all signs change, and the law would have to create this amount.
 :::
 
 ::: check chk:pcs-entropy

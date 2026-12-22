@@ -49,7 +49,7 @@ The solution is $\frac xt$ for $0 < x < \sqrt{2t}$ and $0$ elsewhere (@fig:pcs-b
 :::
 
 ::: figure fig:pcs-box {fig=n9-pcs-box width=0.75}
-The solution for the data $1$ on $[0, 1]$. The fan is shaded. The shock (thick) starts at $x = 1$ with the speed $\frac12$, meets the edge of the fan at $(2, 2)$, and follows $x = \sqrt{2t}$ after that. Where the thin characteristics end at the shock, the data are lost.
+The solution for the data $1$ on $[0, 1]$. The fan is shaded. The shock (thick) starts at $x = 1$ with the speed $\frac12$, meets the edge of the fan at $(2, 2)$, and follows $x = \sqrt{2t}$ after that.
 :::
 
 ::: example ex:pcs-sine-shock (The sine wave after it breaks)
@@ -57,12 +57,12 @@ Let $u_t + uu_x = 0$ with $g(x) = \sin x$. By @ex:pfo-breaking-sine the solution
 
 The characteristic from $\xi = \pi - z$ carries the value $\sin z$, and it arrives at $x = \pi$ at the time $t$ if
 $$ z = t \sin z . $$ {#eq:pcs-sine-shock}
-For $t > 1$ this has exactly one solution $z \in (0, \pi)$, because $\frac{z}{\sin z}$ increases from $1$ to $\infty$. The map $\xi \mapsto \xi + t\sin \xi$ is a bijection from $|\xi| \le \pi - z$ to $|x| \le \pi$: its derivative $1 + t\cos \xi$ is at least $1 - t\cos z = 1 - z\cot z > 0$. So $u$ is smooth between the shocks, and it is $2\pi$-periodic. The height of the shock is $2w = 2\sin z = \frac{2z}{t}$. For $t = \frac\pi2$ we get $z = \frac\pi2$ and the largest height $2$. For $t = 2$ we get $z = 1.8955$ and $w = 0.9477$. For large $t$, $z$ is close to $\pi$ and the height falls like $\frac{2\pi}{t}$.
+For $t > 1$ this has exactly one solution $z \in (0, \pi)$, because $\frac{z}{\sin z}$ increases from $1$ to $\infty$. The map $\xi \mapsto \xi + t\sin \xi$ is a bijection from $|\xi| \le \pi - z$ to $|x| \le \pi$: its derivative $1 + t\cos \xi$ is at least $1 - t\cos z = 1 - z\cot z > 0$. So $u$ is smooth between the shocks, and it is $2\pi$-periodic. The jump goes down, and its height is $2w = 2\sin z = \frac{2z}{t}$. For $t = \frac\pi2$ we get $z = \frac\pi2$ and the largest height $2$. For $t = 2$ we get $z = 1.8955$ and $w = 0.9477$. For large $t$, $z$ is close to $\pi$ and the height falls like $\frac{2\pi}{t}$.
 :::
 
 ## Long times
 
-In @ex:pcs-box the height falls like $\frac{1}{\sqrt t}$, although nothing in the equation is a friction. The shock removes the values. This is a general fact.
+In @ex:pcs-box the height falls like $\frac{1}{\sqrt t}$. This is a general fact.
 
 ::: proposition prop:pcs-decay (Decay)
 Let $f \in C^2(\mathbb{R})$ with $f'' \ge \theta > 0$, let $g$ be bounded and integrable, and let $u$ be the solution @eq:pcs-lax-oleinik. Then for all $t > 0$ and $x \notin N_t$
@@ -71,7 +71,7 @@ $$ |u(x, t)| \le \Big( \frac{2}{\theta t} \int_{-\infty}^\infty |g(y)| \, dy \Bi
 
 The idea of the proof: if $u(x, t) = w > 0$, then by @eq:pcs-one-sided $u$ cannot be small directly on the left of $x$. The values there form at least a triangle with the height $w$ and the base $\theta tw$. Its area $\frac12 \theta tw^2$ is at most $\int |u(y, t)| \, dy \le \int |g| \, dy$. @exr:pcs-decay-proof asks for the details. For the data $1$ on $[0, 1]$ the bound is $\sqrt{2/t}$, so the constant is sharp.
 
-The box also shows the typical shape. For data with compact support, a long time makes the solution of Burgers' equation nearly $\frac xt$ between two shocks, and $0$ outside. The graph looks like the letter N, and the function is called an [N-wave]{.idx}. @fig:pcs-n-wave shows an example, and in @exr:pcs-lax1957 you prove it. Only two numbers of the data survive.
+For data with compact support, the solution of Burgers' equation is after a long time nearly $\frac xt$ between two shocks, and $0$ outside. The graph looks like the letter N, and the function is called an [N-wave]{.idx}. @fig:pcs-n-wave shows an example, and in @exr:pcs-lax1957 you prove it. Only two numbers of the data survive.
 
 ::: figure fig:pcs-n-wave {fig=n9-pcs-n-wave width=0.9}
 The solution of $u_t + uu_x = 0$ with $g = -1$ on $(-1, 0)$, $g = 2$ on $(0, 1)$ and $g = 0$ elsewhere, at the times $t = 0$, $2$ and $8$. From $t = 2$ on, $u = \frac xt$ for $-\sqrt{2t} < x < 2\sqrt t$ and $u = 0$ outside. The areas of the two triangles stay $1$ and $2$.

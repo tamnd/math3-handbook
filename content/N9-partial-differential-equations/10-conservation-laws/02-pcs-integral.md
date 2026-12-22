@@ -36,7 +36,7 @@ Now let $u$ jump along a curve $x = \sigma(t)$, where $\sigma$ is of class $C^1$
 The jump may be $0$: we allow $u_- = u_+$. For a quantity $q$ we write $[q] = q_+ - q_-$ for the value on the right minus the value on the left. For example $[f(u)] = f(u_+) - f(u_-)$. @fig:pcs-jump shows the situation.
 
 ::: figure fig:pcs-jump {fig=n9-pcs-jump width=0.6}
-A curve $x = \sigma(t)$ in the $(x, t)$ plane, with the limits $u_-$ on the left and $u_+$ on the right. The vector $(1, -\sigma'(t))$ is normal to the curve. The balance across the curve is $[f(u)] \cdot 1 + [u] \cdot (-\sigma') = 0$. The disc is the support of a test function.
+A curve $x = \sigma(t)$ in the $(x, t)$ plane, with the limits $u_-$ on the left and $u_+$ on the right. The vector $(1, -\sigma'(t))$ is normal to the curve. The disc is the support of a test function.
 :::
 
 ::: theorem thm:pcs-rankine-hugoniot (The speed of a jump)
@@ -50,8 +50,8 @@ at each point of the curve in $D$.
 ::: proof
 We integrate over $x < \sigma(t) - \varepsilon$ first, then let $\varepsilon \to 0$, and do the same on the right.
 
-Let $\psi$ be a test function on $D$, and set $u\psi = 0$ outside $D$. On $D_-$ the equation gives
-$$ u\psi_t + f(u)\psi_x = (u\psi)_t + (f(u)\psi)_x . $$
+Let $\psi$ be a test function on $D$, and set $u\psi = 0$ outside $D$. On $D_-$ the equation gives $u\psi_t + f(u)\psi_x = (u\psi)_t + (f(u)\psi)_x$.
+
 For $\varepsilon > 0$ and $t \in I$ let $m(t) = \int_{-\infty}^{\sigma(t) - \varepsilon} u\psi \, dx$. The function $u\psi$ is of class $C^1$ on $x < \sigma(t)$ and $0$ for large $|x|$. So $m$ is differentiable, and it is $0$ near the ends of $I$. The derivative is
 $$ m'(t) = \int_{-\infty}^{\sigma(t) - \varepsilon} (u\psi)_t \, dx + \sigma'(t) \, (u\psi)(\sigma(t) - \varepsilon, t) . $$
 The integral of $(f(u)\psi)_x$ over the same half line is $(f(u)\psi)(\sigma(t) - \varepsilon, t)$. We add both terms and integrate over $t$. Since $\int_I m' \, dt = 0$,
@@ -75,7 +75,7 @@ If $[u] = 0$, the condition holds for every curve. So a continuous function that
 Later, several curves will meet at a point $p$. A single point does no harm. Let $u$ be bounded, and let the integral equation hold for all test functions whose support avoids $p$. Let $\omega_r$ be a $C^1$ function that is $0$ on the disc of radius $r$ around $p$ and $1$ outside the disc of radius $2r$, with $0 \le \omega_r \le 1$ and $|\nabla \omega_r| \le \frac2r$. We use $\psi\omega_r$. The terms with $\nabla \omega_r$ are at most a constant times $\frac1r$ on a set of area $4\pi r^2$, so they tend to $0$ with $r$. The integral equation for $\psi$ follows. The same argument works for the inequalities of @sec:pcs-entropy.
 
 ::: pitfall pit:pcs-multiply (The same smooth equation, another law)
-Multiply Burgers' equation by $u$. For smooth $u$ the result $(\frac12 u^2)_t + (\frac13 u^3)_x = 0$ is equivalent where $u \ne 0$. For jumps it is another law, with another speed (@exr:pcs-other-law). The law has to be chosen before the jumps are computed, and it is chosen by the quantity that is conserved: cars, mass, momentum.
+Multiply Burgers' equation by $u$. For smooth $u$ the result $(\frac12 u^2)_t + (\frac13 u^3)_x = 0$ is equivalent where $u \ne 0$. For jumps it is another law, with another speed (@exr:pcs-other-law). The quantity that is conserved decides which law is right.
 :::
 
 ::: check chk:pcs-integral

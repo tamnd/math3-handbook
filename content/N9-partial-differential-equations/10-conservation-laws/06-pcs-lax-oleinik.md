@@ -26,11 +26,11 @@ $$ u(x + z, t) - u(x, t) \le \frac{z}{\theta t} . $$ {#eq:pcs-one-sided}
 The equation @eq:pcs-lax-oleinik is the **Lax-Oleinik formula**. It says that the value at $(x, t)$ has come along a straight line from the point $y(x, t)$ of the data, and that this point is found by a minimum. At a shock there are two minimum points, and all data between them have disappeared in the shock. @fig:pcs-lax-oleinik shows this for the data $1$ on $[0, 1]$.
 
 ::: figure fig:pcs-lax-oleinik {fig=n9-pcs-lax-oleinik width=0.95}
-The function $A(y; x, t) = \frac{(x - y)^2}{2t} + G(y)$ for $f(u) = \frac12 u^2$, with $g = 1$ on $[0, 1]$ and $g = 0$ elsewhere, at the time $t = 4$. From left to right $x = 2.4$, $x = 2\sqrt2$ and $x = 3.2$. The minimum jumps from $y = 0$ to $y = x$, and $u = \frac{x - y}{t}$ jumps from $\frac{x}{4}$ to $0$. In the middle panel both points give the value $1$.
+The function $A(y; x, t) = \frac{(x - y)^2}{2t} + G(y)$ for $f(u) = \frac12 u^2$, with $g = 1$ on $[0, 1]$ and $g = 0$ elsewhere, at the time $t = 4$. From left to right $x = 2.4$, $x = 2\sqrt2$ and $x = 3.2$. The minimum jumps from $y = 0$ to $y = x$, and $u = \frac{x - y}{t}$ jumps from $\frac{x}{4}$ to $0$.
 :::
 
 ::: proof
-Parts 1 to 3 follow from the strict convexity of $L$. For part 4 we show first that $u$ is an integral solution (Step 4). Then we smooth $u$. The convexity of $f$ makes an error term nonnegative, and part 3 controls it (Step 5). At last we look at the data (Step 6).
+Steps 1 to 3 prove parts 1 to 3 from the strict convexity of $L$. Step 4 shows that $u$ is an integral solution. In Step 5 we smooth $u$, and part 3 controls the error. Step 6 treats the data.
 
 Step 1. Fix $t > 0$. Minimum points exist by @thm:phj-hopf-lax. Let $x < x'$, let $y$ be a minimum point for $x$ and $y'$ one for $x'$. We claim that $y \le y'$. Suppose that $y' < y$. The numbers $x - y'$ and $x' - y$ lie strictly between $x - y$ and $x' - y'$ and have the same sum. Since $L$ is strictly convex,
 $$ L\Big( \frac{x - y'}{t} \Big) + L\Big( \frac{x' - y}{t} \Big) < L\Big( \frac{x - y}{t} \Big) + L\Big( \frac{x' - y'}{t} \Big) . $$
@@ -47,8 +47,7 @@ The function $U(\cdot, t)$ has the Lipschitz constant $B$, so $|u| \le B$. For t
 Step 3. Let $x < x + z$ with the minimum points $y \le y'$. As $L'$ is increasing and has the Lipschitz constant $\frac1\theta$,
 $$ u(x + z, t) - u(x, t) = L'\Big( \frac{x + z - y'}{t} \Big) - L'\Big( \frac{x - y}{t} \Big) \le L'\Big( \frac{x + z - y}{t} \Big) - L'\Big( \frac{x - y}{t} \Big) \le \frac{z}{\theta t} . $$
 
-Step 4. The function $U$ is Lipschitz on $\mathbb{R} \times [0, \infty)$, and at almost every point it is differentiable with $U_t = -f(U_x) = -f(u)$ (@thm:phj-hopf-lax, @prop:phj-rademacher). Let $\psi \in C^2$ be a test function on $t > 0$. On each line the Lipschitz function $U$ is the integral of its derivative (@thm:ldiff-ftc), so we may integrate by parts:
-$$ \iint \big( u\psi_t + f(u)\psi_x \big) = \iint \big( U_x\psi_t - U_t\psi_x \big) = \iint U(-\psi_{tx} + \psi_{xt}) = 0 . $$
+Step 4. The function $U$ is Lipschitz on $\mathbb{R} \times [0, \infty)$, and at almost every point it is differentiable with $U_t = -f(U_x) = -f(u)$ (@thm:phj-hopf-lax, @prop:phj-rademacher). Let $\psi \in C^2$ be a test function on $t > 0$. On each line the Lipschitz function $U$ is the integral of its derivative (@thm:ldiff-ftc). So we may integrate $u\psi_t + f(u)\psi_x = U_x\psi_t - U_t\psi_x$ by parts as in the proof of @prop:pcs-fan, and the integral is $0$.
 
 Step 5. Let $\zeta_\varepsilon$ be a smooth mollifier on the plane, $0$ outside the disc of radius $\varepsilon$. For a function $w$ on $t > 0$ let $w_\varepsilon = w * \zeta_\varepsilon$, which is defined and smooth for $t > \varepsilon$. We use Step 4 with $\psi(y, s) = \zeta_\varepsilon(x - y, t - s)$. Its derivatives in $y$ and $s$ are minus those in $x$ and $t$, so $(u_\varepsilon)_t + (f(u)_\varepsilon)_x = 0$, that is
 $$ (u_\varepsilon)_t + f(u_\varepsilon)_x = -(r_\varepsilon)_x , \qquad r_\varepsilon = f(u)_\varepsilon - f(u_\varepsilon) . $$
@@ -71,7 +70,7 @@ The bound @eq:pcs-one-sided is stronger than the entropy condition. It says that
 
 ## The formula as a program
 
-For Burgers' equation we get $u(x, t) = \frac{x - y}{t}$, where $y$ minimizes $\frac{(x - y)^2}{2t} + G(y)$. We search for $y$ on a grid. Part 1 of the theorem saves work. If $y$ is known for the middle one of the points $x$, then the points on its left need only the grid points up to $y$, and those on its right only the ones from $y$ on.
+For Burgers' equation we get $u(x, t) = \frac{x - y}{t}$, where $y$ minimizes $\frac{(x - y)^2}{2t} + G(y)$. We search for $y$ on a grid. Part 1 of the theorem saves work. If $y$ is known for the middle one of the points $x$, the points on its left need only the grid up to $y$. Those on its right need only the rest.
 
 ::: algorithm alg:pcs-lax-oleinik (The solution by a minimum)
 1. input: the values $G_j$ of $G$ at the grid points $y_j$, the time $t$, and points $x_0 < x_1 < \dots$

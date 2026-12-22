@@ -10,10 +10,10 @@ Burgers studied the equation with viscosity as a model of turbulence [@burgers19
 
 ## Where it goes
 
-N22 treats systems of conservation laws, such as the equations of a gas. N17 has the theory of viscosity solutions, which plays the part of Kruzkov's theory for Hamilton-Jacobi equations. N11 defines weak solutions of elliptic equations, where the test functions are the same and no selection is needed. Chapter 11 returns to linear equations.
+N22 treats systems of conservation laws, such as the equations of a gas. N17 has the theory of viscosity solutions of Hamilton-Jacobi equations. N11 defines weak solutions of elliptic equations. Chapter 11 returns to linear equations.
 
 ## Other books
 
 [@evans2010, Sections 3.4 and 4.4] has the Lax-Oleinik formula, the Riemann problem, long times and the Cole-Hopf transformation. [@dafermos2016] is the large work on the theory, for one equation and for systems. [@leveque1992] is a short book on theory and numerical methods, and [@leveque2002] continues it.
 
-Mathlib has no theory of conservation laws [@mathlib2026]. The tools of our proofs are there, among them dominated convergence, Lebesgue points and Rademacher's theorem.
+Mathlib has no theory of conservation laws [@mathlib2026]. The tools of our proofs are there.

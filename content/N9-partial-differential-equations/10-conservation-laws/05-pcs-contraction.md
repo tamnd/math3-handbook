@@ -14,21 +14,15 @@ $$ \int_{-\infty}^\infty |u(x, t) - v(x, t)| \, dx \le \int_{-\infty}^\infty |g(
 So the solution on $[a, b]$ at the time $t$ depends only on the data in the base of a cone, whose sides have the speed $M$. In the mean, two solutions never move apart.
 
 ::: proof
-The plan has four steps.
-
-1. Doubling the variables: $|u - v|$ and $Q(u, v)$ satisfy the inequality
+Step 1 doubles the variables and proves
 $$ \iint \big( |u - v| \, \varphi_t + Q(u, v) \, \varphi_x \big) \, dx \, dt \ge 0 \qquad \text{for each test function } \varphi \ge 0 . $$ {#eq:pcs-doubled}
-2. A test function that is nearly the indicator of a cone shows that the integral of $|u - v|$ over the slices of the cone does not grow in the mean.
-3. This holds for almost all pairs of times.
-4. The earlier time tends to $0$, and the data come in.
+In Step 2 the test function is nearly the indicator of a cone. It shows that the integral of $|u - v|$ over the slices of the cone does not grow in the mean. Step 3 gets this for almost all pairs of times. In Step 4 the earlier time tends to $0$.
 
 Step 1. Write $v = v(y, s)$ in other variables. Let $\zeta_\delta \ge 0$ be a smooth even function on $\mathbb{R}$ with $\int \zeta_\delta = 1$ that is $0$ outside $[-\delta, \delta]$. We use
 $$ \Psi(x, t, y, s) = \varphi(x, t) \, \zeta_\delta(x - y) \, \zeta_\delta(t - s) , $$
 where $\delta$ is so small that the support of $\Psi$ lies in $t > 0$, $s > 0$. For fixed $(y, s)$ this is a test function of $(x, t)$, and we take $k = v(y, s)$ in the inequality for $u$. For fixed $(x, t)$ it is a test function of $(y, s)$, and we take $k = u(x, t)$ in the inequality for $v$. We integrate the first inequality over $(y, s)$ and the second one over $(x, t)$, and add. The integrands are bounded and measurable with compact support, so the order of the integrals does not matter (@thm:fub-fubini). Since $Q$ is symmetric,
 $$ \iiiint \Big( |u(x, t) - v(y, s)| \, (\Psi_t + \Psi_s) + Q\big( u(x, t), v(y, s) \big) (\Psi_x + \Psi_y) \Big) \, dx \, dt \, dy \, ds \ge 0 . $$
-The derivatives of $\zeta_\delta$ are large, but they cancel in the sums:
-$$ \Psi_t + \Psi_s = \varphi_t(x, t) \, \zeta_\delta(x - y) \, \zeta_\delta(t - s) , \qquad \Psi_x + \Psi_y = \varphi_x(x, t) \, \zeta_\delta(x - y) \, \zeta_\delta(t - s) . $$
-Put $y = x - z$ and $s = t - \tau$, and for small $z, \tau$ let
+The derivatives of $\zeta_\delta$ are large, but they cancel in the sums. In $\Psi_t + \Psi_s$ only $\varphi_t$ remains in place of $\varphi$, and in $\Psi_x + \Psi_y$ only $\varphi_x$. Put $y = x - z$ and $s = t - \tau$, and for small $z, \tau$ let
 $$ J(z, \tau) = \iint \Big( |u(x, t) - v(x - z, t - \tau)| \, \varphi_t + Q\big( u(x, t), v(x - z, t - \tau) \big) \, \varphi_x \Big) \, dx \, dt . $$
 The inequality says $\iint J(z, \tau)\zeta_\delta(z)\zeta_\delta(\tau) \, dz \, d\tau \ge 0$: a mean of $J$ over $|z|, |\tau| \le \delta$ is $\ge 0$. If $J$ is continuous at $(0, 0)$, then $\delta \to 0$ gives $J(0, 0) \ge 0$, which is @eq:pcs-doubled.
 
@@ -63,9 +57,7 @@ $$ \int_a^b (u - v)^+(x, t) \, dx \le \int_{a - Mt}^{b + Mt} (g - h)^+ \, dx = 0
 Constants are entropy solutions, and this gives the last claim.
 :::
 
-What does this say about a well-posed problem (@def:pcl-well-posed)? The data are the bounded integrable functions, with the distance $\int |g - h| \, dx$. The solutions are the entropy solutions, with the distance $\int |u - v| \, dx$ at almost every time. Then there is at most one solution, and it depends on the data with the constant $1$. It remains to show that a solution exists. For uniformly convex $f$ the next section gives it by a formula. For general $f \in C^1(\mathbb{R})$ existence is true too. It is proved with the limit $\varepsilon \to 0$ in @eq:pcs-viscous-law [@kruzkov1970; @dafermos2016, Chapter 6], and we do not use it.
-
-The maximum of $|u - v|$ is not contracted. For the shocks from the data $1$ and $1 + \delta$ on the left and $0$ on the right, the difference is as large as $1 + \delta$ on the strip between the two shocks, for every small $\delta$. The strip is narrow, and the mean does not see it.
+What does this say about a well-posed problem (@def:pcl-well-posed)? We measure data by $\int |g - h| \, dx$ and entropy solutions by $\int |u - v| \, dx$ at almost every time. Then there is at most one solution, and it depends continuously on the data. Existence remains. For uniformly convex $f$ the next section gives it by a formula. For general $f \in C^1(\mathbb{R})$ existence is true too. It is proved with the limit $\varepsilon \to 0$ in @eq:pcs-viscous-law [@kruzkov1970; @dafermos2016, Chapter 6], and we do not use it.
 
 ::: check chk:pcs-contraction
 1. Let $g = h$ on $[-1, 1]$ and $|u|, |v| \le 1$, with $f(u) = \frac12 u^2$. Where in the $(x, t)$ plane are $u$ and $v$ equal?

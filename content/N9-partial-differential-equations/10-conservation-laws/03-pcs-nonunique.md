@@ -24,7 +24,7 @@ $$ \iint \big( u\psi_t + f(u)\psi_x \big) = \iint \big( U_x\psi_t - U_t\psi_x \b
 A test function $\psi \in C^1$ is a limit of mollified functions $\psi * \zeta_\varepsilon$, whose derivatives converge uniformly, so the equation holds for it too. The data are taken as in @eq:pcs-data, because $u = g$ for $|x| \ge Ct$ with a constant $C$. So @lem:pcs-start applies.
 :::
 
-This function is called a **rarefaction wave**, or a fan. The name comes from gas dynamics, where the gas becomes thinner in such a wave. @fig:pcs-fan compares it with the jump.
+This function is called a **rarefaction wave**, or a fan. In such a wave a gas becomes thinner. @fig:pcs-fan compares it with the jump.
 
 ::: figure fig:pcs-fan {fig=n9-pcs-fan width=0.95}
 Two integral solutions of $u_t + uu_x = 0$ with the data $0$ for $x < 0$ and $1$ for $x > 0$, in the $(x, t)$ plane with thin characteristic lines. (a) The fan: $u = \frac xt$ in the shaded wedge $0 < x < t$. (b) The jump along $x = \frac t2$ (thick). The lines begin at the jump. Below each panel is the graph of $u$ at the time $t = 2$.
@@ -48,7 +48,7 @@ If $f$ is strictly concave, that is, if $-f$ is strictly convex, then the same a
 
 A jump that satisfies the Rankine-Hugoniot condition and the entropy condition is a **shock**.
 
-The name of the condition comes from gas dynamics too. A gas that passes through a shock gets a larger entropy, by the second law of thermodynamics, and the shocks that we exclude would make it smaller. The condition gives time a direction. If $u(x, t)$ solves Burgers' equation, so does $u(-x, T - t)$, but this reflection in $x$ and $t$ turns a jump down into a jump up. After a shock the past cannot be recovered. All data that lead to the same shock at the time $1$ have the same solution from then on, and @ex:pcs-merge shows two such cases.
+The name of the condition comes from gas dynamics. A gas that passes through a shock gets a larger entropy. The condition gives time a direction. If $u(x, t)$ solves Burgers' equation, so does $u(-x, T - t)$, but this reflection in $x$ and $t$ turns a jump down into a jump up. After a shock the past cannot be recovered: @ex:pcs-merge has two different data with the same solution from the time $1$ on.
 
 ::: check chk:pcs-nonunique
 1. Write down the fan for $f(u) = e^u$ with $u_- = 0$ and $u_+ = 1$.

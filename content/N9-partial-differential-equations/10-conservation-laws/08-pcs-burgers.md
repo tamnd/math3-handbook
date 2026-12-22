@@ -2,7 +2,7 @@
 title: Viscosity
 ---
 
-In @sec:pcs-entropy we took the entropy inequalities from the equation with a small viscosity, under the assumption that its solutions converge. For Burgers' equation we can prove the convergence, because
+In @sec:pcs-entropy we assumed that the solutions with a small viscosity converge. For Burgers' equation we can prove it, because
 $$ u_t + uu_x = \varepsilon u_{xx} \quad (t > 0) , \qquad u(x, 0) = g(x) $$ {#eq:pcs-viscous-burgers}
 has an explicit solution for each $\varepsilon > 0$.
 
@@ -18,11 +18,9 @@ The traveling wave @eq:pcs-traveling at the time $t = 0$ for $\varepsilon = 0.2$
 
 ## The Cole-Hopf transformation
 
-We integrate the equation as in the last sections. If $U_x = u$ and $U_t + \frac12 (U_x)^2 = \varepsilon U_{xx}$, then $u$ solves @eq:pcs-viscous-burgers. Now let $\phi = e^{-U/(2\varepsilon)}$. Then
-$$ \phi_t = -\frac{\phi}{2\varepsilon} U_t , \qquad \varepsilon\phi_{xx} = -\frac{\phi}{2\varepsilon} \big( \varepsilon U_{xx} - \tfrac12 (U_x)^2 \big) , $$
-so the equation for $U$ becomes $\phi_t = \varepsilon\phi_{xx}$, a heat equation. The nonlinear term has disappeared. In terms of $u$ the substitution is
+We integrate the equation as in the last sections. If $U_x = u$ and $U_t + \frac12 (U_x)^2 = \varepsilon U_{xx}$, then $u$ solves @eq:pcs-viscous-burgers. Now let $\phi = e^{-U/(2\varepsilon)}$. Then $\phi_t = -\frac{\phi}{2\varepsilon} U_t$ and $\varepsilon\phi_{xx} = -\frac{\phi}{2\varepsilon} (\varepsilon U_{xx} - \frac12 (U_x)^2)$, so the equation for $U$ becomes $\phi_t = \varepsilon\phi_{xx}$, a heat equation. In terms of $u$ the substitution is
 $$ u = -2\varepsilon \frac{\phi_x}{\phi} . $$ {#eq:pcs-cole-hopf}
-This is the **Cole-Hopf transformation**, found by Hopf [@hopf1950] and Cole [@cole1951]. The heat equation has a solution formula, and we go back.
+This is the **Cole-Hopf transformation**, found by Hopf [@hopf1950] and Cole [@cole1951].
 
 ::: proposition prop:pcs-cole-hopf (Burgers' equation with viscosity)
 Let $\varepsilon > 0$, let $g$ be measurable with $|g| \le B$, and let $G(x) = \int_0^x g(y) \, dy$. Let $A(y; x, t) = \frac{(x - y)^2}{2t} + G(y)$ and
@@ -43,7 +41,7 @@ at each point $(x, t)$ with $t > 0$ and $x \notin N_t$, that is, where $A(\cdot;
 :::
 
 ::: proof
-Fix $t > 0$ and $x \notin N_t$. Let $y_0 = y(x, t)$ be the minimum point and $A_0 = A(y_0; x, t)$. Let $r > 0$. The plan: we show that the part of the weight with $|y - y_0| \ge r$ becomes negligible as $\varepsilon \to 0$.
+Fix $t > 0$ and $x \notin N_t$. Let $y_0 = y(x, t)$ be the minimum point and $A_0 = A(y_0; x, t)$. Let $r > 0$. We show that the weight with $|y - y_0| \ge r$ becomes negligible.
 
 The quotient $\frac{A(y; x, t) - A_0}{(y - y_0)^2}$ is continuous and positive for $|y - y_0| \ge r$. It tends to $\frac{1}{2t}$ as $|y| \to \infty$, because $|G(y)| \le B|y|$. So it has a lower bound $\kappa > 0$, and
 $$ A(y; x, t) - A_0 \ge \kappa(y - y_0)^2 \qquad \text{for } |y - y_0| \ge r . $$ {#eq:pcs-laplace-lower}
@@ -56,9 +54,7 @@ By @eq:pcs-laplace-lower the last numerator is at most $2\int_r^\infty ze^{-\kap
 The set $N_t$ is countable by @thm:pcs-lax-oleinik. Since $|u^\varepsilon - u| \le 2B$, the last claim follows by dominated convergence.
 :::
 
-At a point of a shock there are two minimum points or more, and the limit is some mean value. For the traveling wave it is $\frac12$ at the center.
-
-So three ways lead to the same function: the inequalities of Kruzkov, the minimum of Lax and Oleinik, and the limit of small viscosity. The order matters. We first fix $\varepsilon > 0$, where @eq:pcs-viscous-burgers is a smooth problem, and let $\varepsilon \to 0$ at the end. The equation with $\varepsilon = 0$ does not know which of its integral solutions is meant.
+So the inequalities of Kruzkov, the minimum of Lax and Oleinik, and the limit of small viscosity give the same function. At a point of a shock there are at least two minimum points, and the theorem says nothing. For the data $1$ and $0$ of @ex:pcs-speeds we have $u^\varepsilon = \frac12$ on the shock, for every $\varepsilon$, by symmetry.
 
 ::: check chk:pcs-burgers
 1. Find the traveling wave from $u_- = 2$ to $u_+ = -2$. What is its speed?

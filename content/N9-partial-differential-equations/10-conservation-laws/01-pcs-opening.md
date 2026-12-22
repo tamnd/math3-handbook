@@ -30,14 +30,14 @@ Notice what we used: the balance @eq:pcs-balance, not the differential equation.
 
 ## Jumps cannot be avoided
 
-One may hope that a jump comes only from a sudden event such as a red light. This is not so. Let $f \in C^2(\mathbb{R})$ and $g \in C^1(\mathbb{R})$. We apply @thm:pfo-breaking with $a = f'$. The function $F = f' \circ g$ gives the speed of the value that starts at $x$, and if $m = \inf F'$ is negative and finite, then @eq:pcs-law has a $C^1$ solution up to the time $T = -\frac1m$ and none on a longer interval.
+Jumps also come without a sudden event such as a red light. Let $f \in C^2(\mathbb{R})$ and $g \in C^1(\mathbb{R})$. We apply @thm:pfo-breaking with $a = f'$. The function $F = f' \circ g$ gives the speed of the value that starts at $x$. If $m = \inf F'$ is negative and finite, then @eq:pcs-law has a $C^1$ solution up to the time $T = -\frac1m$ and none on a longer interval.
 
 ::: example ex:pcs-breaking (Smooth data that break)
 1. For Burgers' equation $F = g$. The solution ends if $g$ decreases somewhere. For $g(x) = \sin x$ it ends at $T = 1$ (@ex:pfo-breaking-sine).
 2. In the traffic model $F = 1 - 2g$ and $F' = -2g'$. The solution ends if $g$ increases somewhere, that is, if some cars drive toward denser traffic. The time is $T = \frac{1}{2 \sup g'}$. If the density rises from $0.2$ to $0.6$ with the largest slope $0.1$, then $T = 5$.
 :::
 
-At the time $T$ the values do not blow up. The slope does, and beyond $T$ the lines of Chapter 2 would give three values at one point (@pit:pfo-crossing). The cars solve this problem in their own way: the density jumps, and the number of cars stays correct. So we need a notion of solution that allows jumps, contains the balance, and can be used in proofs.
+At the time $T$ the values do not blow up. The slope does, and beyond $T$ the lines of Chapter 2 would give three values at one point (@pit:pfo-crossing). Real cars have one density at each point, and it jumps. So we need a notion of solution that allows jumps and keeps the balance.
 
 ::: check chk:pcs-opening
 1. Cars leave a full queue at a green light. How fast does the signal to start run backward through the queue?
