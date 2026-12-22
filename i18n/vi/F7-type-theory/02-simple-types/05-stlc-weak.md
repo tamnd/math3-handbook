@@ -1,7 +1,7 @@
 ---
 title: Chuẩn hóa yếu
 source: content/F7-type-theory/02-simple-types/05-stlc-weak.md
-source_hash: "1c976c83"
+source_hash: "22890ff3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các hạng thức trong mục này và mục sau là các hạng thức phong c
 
 ::: definition def:stlc-degree (Bậc)
 Bậc $\delta(A)$ của một kiểu $A$ là chiều cao của nó như một cây: $\delta(A) = 1$ với một nguyên tử, và $\delta(A \to B) = 1 + \max(\delta(A), \delta(B))$. Bậc của một redex $(\lambda x{:}A.P) Q$ là bậc $\delta(A \to B)$ của kiểu $A \to B$ của hàm $\lambda x{:}A.P$ của nó. Bậc của một hạng thức là bậc lớn nhất trong các bậc của các redex của nó, và là $0$ nếu nó không có redex nào.
+:::
+
+::: lean def:stlc-degree
 :::
 
 Vậy $\delta(o \to o) = 2$ và $\delta((o \to o) \to o \to o) = 3$, và mọi redex có bậc ít nhất $2$. Viết $N_A$ cho kiểu $(A \to A) \to A \to A$, $N$ cho $N_o$, và $2_A = \lambda f{:}A \to A.\lambda x{:}A.f(f x)$ cho số Church $2$ tại kiểu $A$, có kiểu $N_A$. Hạng thức $2_{o \to o}\,2_o$ áp dụng hàm “áp dụng hai lần” tại kiểu $N_{o \to o}$ cho cùng hàm đó tại $N$. Hàm của nó có kiểu $N_{o \to o} = ((o \to o) \to o \to o) \to (o \to o) \to o \to o$, bậc $4$, nên redex duy nhất của nó có bậc $4$.
@@ -46,6 +49,9 @@ Mọi hạng thức của phép tính λ có kiểu đơn giản đều có mộ
 Cho $M$ là một hạng thức có kiểu. Gán cho mỗi hạng thức cặp $(d, n)$, trong đó $d$ là bậc của nó và $n$ là số redex bậc $d$ của nó; một hạng thức chuẩn tắc có cặp $(0, 0)$. Cho $M$ có cặp $(d, n)$ với $d > 0$, và cho $R = (\lambda x{:}A.P) Q$ là redex bậc $d$ bắt đầu xa nhất về bên phải. Mọi redex bên trong $R$, trong $P$ hoặc trong $Q$, bắt đầu ở bên phải điểm bắt đầu của $R$, nên nó có bậc nhỏ hơn $d$. Hãy co $R$, và xem các redex bậc $d$ trong hạng thức mới $M'$. Theo @lem:stlc-created chúng là phần dư của các redex bậc $d$ trong $M$, khác $R$, redex đã mất. Không redex nào trong số này nằm trong $Q$, nên mỗi redex có đúng một phần dư. Vậy $M'$ có $n - 1$ redex bậc $d$, và không có redex nào có bậc lớn hơn. Cặp của nó là $(d, n - 1)$ nếu $n > 1$, và là một cặp $(d', n')$ với $d' < d$ nếu $n = 1$.
 
 Vậy cặp giảm theo thứ tự từ điển ở mỗi bước. Không có dãy giảm ngặt vô hạn các cặp số tự nhiên theo thứ tự này. Các thành phần thứ nhất chỉ có thể giảm hữu hạn lần, và giữa hai lần giảm của thành phần thứ nhất, thành phần thứ hai giảm ở mỗi bước. Vậy chiến lược dừng sau hữu hạn bước, tại một hạng thức có cặp $(0, 0)$, đó là một dạng chuẩn tắc của $M$.
+:::
+
+::: lean thm:stlc-weak-normalization
 :::
 
 Việc chọn redex là quan trọng. Một redex bậc $d$ bên trong $Q$ sẽ bị bước rút gọn sao chép, một lần cho mỗi lần xuất hiện của $x$ trong $P$, và số đếm $n$ có thể tăng lên. Chọn redex phải nhất có bậc lớn nhất tránh được điều này, và chứng minh chỉ ra rằng một bước của chiến lược này bỏ đi một redex có bậc lớn nhất và không tạo ra redex nào có bậc đó. Chứng minh cho một thuật toán.

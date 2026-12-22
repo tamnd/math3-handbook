@@ -18,6 +18,9 @@ Let $n$ be even. Give vertex $i$ the color 1 when $i$ is even and 2 when $i$ is 
 Let $n$ be odd, and suppose $c$ is a 2-coloring. The neighbours $i$ and $i + 1$ have different colors, so $c(i + 1) = 3 - c(i)$. By induction on $i$, $c(i) = c(0)$ for even $i$ and $c(i) = 3 - c(0)$ for odd $i$. Then $n - 1$ is even, so $c(n - 1) = c(0)$, but $n - 1$ and $0$ are neighbours. This contradiction shows $\chi(C_n) \ge 3$. Three colors suffice: color the path $0, 1, \dots, n - 2$ with 1 and 2 in turn, and give vertex $n - 1$ the color 3.
 :::
 
+::: lean prop:odd-cycle-chromatic
+:::
+
 @fig:odd-cycle-colors shows the two cases.
 
 ::: figure fig:odd-cycle-colors {fig=d1-odd-cycle-colors width=0.95}
@@ -55,6 +58,9 @@ The proof of @thm:bipartite-odd-cycle in Chapter 10 also gives an algorithm. In 
 
 ::: corollary cor:col-three-odd-cycle (Three colors and odd cycles)
 If $\chi(G) \ge 3$, then $G$ contains a cycle of odd length.
+:::
+
+::: lean cor:col-three-odd-cycle
 :::
 
 ::: pitfall pit:col-no-triangle (No triangle does not mean two colors)

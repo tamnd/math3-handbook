@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.91pt" height="133.23pt" viewBox="0 0 357.91 133.23">
-<!-- figure c6-smpl-kernels from figs/C6/c6-smpl-kernels.py, function kernels; no label -->
-<metadata id="m3-figure">{"name": "c6-smpl-kernels", "source": "figs/C6/c6-smpl-kernels.py", "function": "kernels", "labels": [], "sha256": "12ccf1c6dfa61e47e01995d0a7d79c94dabebdbb812c1d50a3dd7aa4982038ae", "alt": "Two panels. Left: the kernel sinc, whose waves are still visible at the ends of the interval from -7 to 7, and the fast kernel, which is almost flat there. Right: their transforms, a box that ends at -1/2 and 1/2, and a trapezoid that is 1 up to 1/4 and falls along a line to 0 at 3/4."}</metadata>
+<!-- figure c6-smpl-kernels from figs/C6/c6-smpl-kernels.py, function kernels; fig:smpl-kernels -->
+<metadata id="m3-figure">{"name": "c6-smpl-kernels", "source": "figs/C6/c6-smpl-kernels.py", "function": "kernels", "labels": ["fig:smpl-kernels"], "sha256": "12ccf1c6dfa61e47e01995d0a7d79c94dabebdbb812c1d50a3dd7aa4982038ae", "alt": "Two panels. Left: the kernel sinc, whose waves are still visible at the ends of the interval from -7 to 7, and the fast kernel, which is almost flat there. Right: their transforms, a box that ends at -1/2 and 1/2, and a trapezoid that is 1 up to 1/4 and falls along a line to 0 at 3/4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

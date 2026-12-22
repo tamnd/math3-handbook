@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.89pt" height="133.23pt" viewBox="0 0 356.89 133.23">
-<!-- figure c6-smpl-sigma-delta from figs/C6/c6-smpl-sigma-delta.py, function sigma_delta; no label -->
-<metadata id="m3-figure">{"name": "c6-smpl-sigma-delta", "source": "figs/C6/c6-smpl-sigma-delta.py", "function": "sigma_delta", "labels": [], "sha256": "c70bf5ed46eea96588d1a24902b68f0750e15ffda6614804bb2a13b2252a4c2b", "alt": "Two panels for times from -2 to 4. Left: a smooth curve with a hill at 0 and a valley at 2, and the bits as dots at the heights 1 and -1. Near the hill most dots are up, and near the valley most dots are down. Right: the same curve and the filtered bits, which follow it closely."}</metadata>
+<!-- figure c6-smpl-sigma-delta from figs/C6/c6-smpl-sigma-delta.py, function sigma_delta; fig:smpl-sigma-delta -->
+<metadata id="m3-figure">{"name": "c6-smpl-sigma-delta", "source": "figs/C6/c6-smpl-sigma-delta.py", "function": "sigma_delta", "labels": ["fig:smpl-sigma-delta"], "sha256": "c70bf5ed46eea96588d1a24902b68f0750e15ffda6614804bb2a13b2252a4c2b", "alt": "Two panels for times from -2 to 4. Left: a smooth curve with a hill at 0 and a valley at 2, and the bits as dots at the heights 1 and -1. Near the hill most dots are up, and near the valley most dots are down. Right: the same curve and the filtered bits, which follow it closely."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

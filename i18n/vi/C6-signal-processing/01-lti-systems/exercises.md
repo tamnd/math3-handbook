@@ -60,7 +60,7 @@ Một bộ làm trơn cần giữ nguyên các hằng số, nên $\sum_n h[n] = 
 :::
 
 ::: exercise exr:ltis-banach-limit {level=3}
-Chứng minh @prop:ltis-banach-limit. Để có chặn với các tín hiệu phức, chọn $\alpha$ sao cho $e^{i\alpha} L(x)$ là số thực không âm.
+Chứng minh @prop:ltis-banach-limit. Để có cận với các tín hiệu phức, chọn $\alpha$ sao cho $e^{i\alpha} L(x)$ là số thực không âm.
 :::
 
 ::: exercise exr:ltis-hilbert {level=3}

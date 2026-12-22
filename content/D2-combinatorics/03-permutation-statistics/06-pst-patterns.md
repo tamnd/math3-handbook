@@ -19,7 +19,7 @@ Three maps of $S_n$ act on patterns. The reverse $w_n \cdots w_1$, the complemen
 
 ## The patterns of length 3
 
-::: theorem thm:pst-avoid-132 (The avoiders of 132)
+::: theorem thm:pst-avoid-132 (The avoiders of 132) {lean="none: a Catalan decomposition of avoiders, long"}
 For each $n \ge 0$, $|\operatorname{Av}_n(132)| = C_n$, the Catalan number. The same holds for the patterns $231$, $213$ and $312$.
 :::
 
@@ -73,7 +73,10 @@ One pass through a stack. Each picture shows the output on the left, the stack, 
 A permutation $w$ is **stack-sortable** if @alg:pst-stack-sort outputs $1 2 \cdots n$.
 :::
 
-::: theorem thm:pst-stack-sortable (Knuth's theorem on stacks)
+::: lean def:pst-stack-sortable
+:::
+
+::: theorem thm:pst-stack-sortable (Knuth's theorem on stacks) {lean="none: rests on the stack algorithm and on thm:pst-avoid-132"}
 A permutation is stack-sortable if and only if it avoids $231$. So $C_n$ permutations of $[n]$ are stack-sortable.
 :::
 
@@ -91,7 +94,7 @@ Knuth asked this question for stacks and queues in 1968 [@knuth1968, Section 2.2
 
 For a pattern of length 3 the number of avoiders grows like $4^n$, since $C_n \le 4^n$. For longer patterns exact counts are rare. Bóna counted the avoiders of $1342$, which grow like $8^n$ [@bona1997], and the avoiders of $1234$ grow like $9^n$. For $1324$ no formula is known. Stanley and Wilf conjectured that every pattern has at most exponentially many avoiders, and Marcus and Tardos proved it in 2004.
 
-::: theorem thm:pst-marcus-tardos (The Marcus-Tardos theorem)
+::: theorem thm:pst-marcus-tardos (The Marcus-Tardos theorem) {lean="none: the Füredi-Hajnal argument, long"}
 For each pattern $p$ there is a constant $c_p$ such that $|\operatorname{Av}_n(p)| \le c_p^{\,n}$ for all $n$.
 :::
 

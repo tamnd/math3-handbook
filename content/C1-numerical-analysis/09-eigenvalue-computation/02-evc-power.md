@@ -52,6 +52,9 @@ $$ R(x) - \lambda_j = \sum_i c_i^{2} \lambda_i - \lambda_j \sum_i c_i^{2} = \sum
 and each $\lvert \lambda_i - \lambda_j \rvert \le \lambda_{\max} - \lambda_{\min}$. For the power method use $\sin \le \tan$ and @eq:evc-power-tan.
 :::
 
+::: lean thm:evc-rayleigh-symmetric
+:::
+
 @fig:evc-power runs the method on a symmetric $6 \times 6$ matrix with eigenvalues $10, 8, 5, 3, 2, 1$. The angle falls by $0.8$ per step and the quotient error by $0.64$, as the two theorems predict. Ten steps give one digit of the vector and two of the eigenvalue.
 
 ::: figure fig:evc-power {fig=c1-evc-power width=0.8}

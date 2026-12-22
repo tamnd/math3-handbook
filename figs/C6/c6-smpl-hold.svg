@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.34pt" height="133.5pt" viewBox="0 0 357.34 133.5">
-<!-- figure c6-smpl-hold from figs/C6/c6-smpl-hold.py, function hold; no label -->
-<metadata id="m3-figure">{"name": "c6-smpl-hold", "source": "figs/C6/c6-smpl-hold.py", "function": "hold", "labels": [], "sha256": "9ef0acecc3c24787d4c5c05f285c43cfb5db12408096a3e59dd0bbeea2eec4ce", "alt": "Two panels. Left: a smooth thin curve with eight marked samples, the stairs that keep each sample until the next one, and the dashed lines that join the samples. Right: two curves that start at 1 and fall to 0 at the rate F. The curve of the hold is above the curve of the lines, and its value 0.64 at F/2 is marked."}</metadata>
+<!-- figure c6-smpl-hold from figs/C6/c6-smpl-hold.py, function hold; fig:smpl-hold -->
+<metadata id="m3-figure">{"name": "c6-smpl-hold", "source": "figs/C6/c6-smpl-hold.py", "function": "hold", "labels": ["fig:smpl-hold"], "sha256": "9ef0acecc3c24787d4c5c05f285c43cfb5db12408096a3e59dd0bbeea2eec4ce", "alt": "Two panels. Left: a smooth thin curve with eight marked samples, the stairs that keep each sample until the next one, and the dashed lines that join the samples. Right: two curves that start at 1 and fall to 0 at the rate F. The curve of the hold is above the curve of the lines, and its value 0.64 at F/2 is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

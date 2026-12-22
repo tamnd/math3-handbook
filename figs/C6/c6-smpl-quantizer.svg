@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.85pt" height="140.47pt" viewBox="0 0 339.85 140.47">
-<!-- figure c6-smpl-quantizer from figs/C6/c6-smpl-quantizer.py, function quantizer; no label -->
-<metadata id="m3-figure">{"name": "c6-smpl-quantizer", "source": "figs/C6/c6-smpl-quantizer.py", "function": "quantizer", "labels": [], "sha256": "de3b047a6e62e43157522c0b5fd9e3fcb3174b88daa428440e966841de644afd", "alt": "Two panels over the interval from -2.5 to 2.5 steps. Left: stairs of height 1 around the thin line y = x. Right: the error, a saw whose teeth fall from 1/2 to -1/2, with the value 0 at each integer."}</metadata>
+<!-- figure c6-smpl-quantizer from figs/C6/c6-smpl-quantizer.py, function quantizer; fig:smpl-quantizer -->
+<metadata id="m3-figure">{"name": "c6-smpl-quantizer", "source": "figs/C6/c6-smpl-quantizer.py", "function": "quantizer", "labels": ["fig:smpl-quantizer"], "sha256": "de3b047a6e62e43157522c0b5fd9e3fcb3174b88daa428440e966841de644afd", "alt": "Two panels over the interval from -2.5 to 2.5 steps. Left: stairs of height 1 around the thin line y = x. Right: the error, a saw whose teeth fall from 1/2 to -1/2, with the value 0 at each integer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Ma trận Tutte
 source: content/D3-graph-theory/10-graphs-and-matrices/04-gmx-tutte-matrix.md
-source_hash: "7fdf420d"
+source_hash: "319fde29"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $$ \Pr\big[p(s_1, \dots, s_m) = 0\big] \le \frac{d}{\lvert S \rvert} . $$
 ::: proof
 Quy nạp theo $m$. Với $m = 1$, một đa thức bậc $d$ khác không có nhiều nhất $d$ nghiệm trong $F$. Với $m \ge 2$, viết $p = \sum_{i=0}^{t} x_1^i q_i(x_2, \dots, x_m)$ với $q_t \ne 0$. Khi đó $q_t$ có bậc toàn phần nhiều nhất $d - t$. Đặt $A$ là biến cố $q_t(s_2, \dots, s_m) = 0$. Theo giả thiết quy nạp, $\Pr[A] \le (d - t)/|S|$. Nếu $A$ không xảy ra, thì $p(x_1, s_2, \dots, s_m)$ là một đa thức theo $x_1$ bậc $t$, khác không, và $s_1$ là một nghiệm với xác suất nhiều nhất $t/|S|$. Vậy
 $$ \Pr[p = 0] \le \Pr[A] + \Pr[p = 0 \text{ và không } A] \le \frac{d - t}{\lvert S \rvert} + \frac{t}{\lvert S \rvert} . $$
+:::
+
+::: lean thm:gmx-schwartz-zippel
 :::
 
 ::: corollary cor:gmx-random-matching-test (Một phép thử ngẫu nhiên cho cặp ghép hoàn hảo)

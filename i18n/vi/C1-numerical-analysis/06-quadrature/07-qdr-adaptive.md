@@ -1,7 +1,7 @@
 ---
 title: Cầu phương thích nghi
 source: content/C1-numerical-analysis/06-quadrature/07-qdr-adaptive.md
-source_hash: "0c63c8e3"
+source_hash: "7484bd92"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Hiệu của hai số được tính ước lượng sai số của số tốt h
 
 ::: definition def:qdr-adaptive (Cầu phương thích nghi)
 **Cầu phương thích nghi** là một phương pháp tính $\int_a^b f$ đến một dung sai cho trước bằng cách áp dụng một công thức cơ sở và một ước lượng sai số trên các khoảng con, và chỉ chia các khoảng con có ước lượng quá lớn. Các khoảng con được chọn từ các giá trị của $f$ trong quá trình tính.
+:::
+
+::: lean def:qdr-adaptive
 :::
 
 Dạng đơn giản nhất chia bằng đệ quy. Mỗi nửa nhận một nửa dung sai.

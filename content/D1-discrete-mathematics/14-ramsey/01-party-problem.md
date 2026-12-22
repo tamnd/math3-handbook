@@ -10,6 +10,9 @@ Put the six people of the party on the vertices of the complete graph $K_6$. Dra
 Let $n \ge 1$ and $r \ge 1$. A coloring of the edges of $K_n$ with $r$ colors is a function $c$ from the set of edges of $K_n$ to $\{1, \dots, r\}$. A set $S$ of vertices is **monochromatic** in the color $i$ if each edge with both ends in $S$ has the color $i$. If $|S| = s$, we call $S$ a $K_s$ in the color $i$. A monochromatic triangle is a monochromatic set of 3 vertices.
 :::
 
+::: lean def:monochromatic
+:::
+
 With two colors we call them red and blue. A set of one vertex has no edges, so it is monochromatic in each color.
 
 ::: pitfall pit:ram-not-proper (Not a proper edge coloring)

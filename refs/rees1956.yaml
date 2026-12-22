@@ -1,0 +1,12 @@
+key: rees1956
+type: article
+authors: [David Rees]
+title: Two classical theorems of ideal theory
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 52
+number: 1
+year: 1956
+pages: 155-157
+doi: 10.1017/S0305004100031091
+open: false
+note: Short proofs of Krull's intersection theorem and principal ideal theorem. Its first lemma is the Artin-Rees lemma for ideals, proved through the extended Rees ring.

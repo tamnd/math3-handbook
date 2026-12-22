@@ -16,7 +16,7 @@ The subspaces of $\mathbb{F}_2^3$ ordered by inclusion. The second row holds the
 
 The subsets of $[n]$ have $n!$ maximal chains, one for each ordering. For subspaces the factorial becomes the $q$-factorial.
 
-::: theorem thm:qan-maximal-chains (Maximal chains of subspaces)
+::: theorem thm:qan-maximal-chains (Maximal chains of subspaces) {lean="none: rests on thm:qan-subspace-count"}
 The number of maximal chains of subspaces of $\mathbb{F}_p^n$ is $[n]_p!$.
 :::
 
@@ -37,11 +37,14 @@ Let $k_1, \dots, k_r \ge 0$ have the sum $n$. The **q-multinomial coefficient** 
 $$ \binom{n}{k_1, \dots, k_r}_q = \frac{[n]_q!}{[k_1]_q! \, [k_2]_q! \cdots [k_r]_q!} . $$ {#eq:qan-q-multinomial}
 :::
 
+::: lean def:qan-q-multinomial
+:::
+
 For $r = 2$ it is the Gaussian binomial coefficient $\binom{n}{k_1}_q$. Cancel the factorials in the product of Gaussian binomials:
 $$ \binom{n}{k_1, \dots, k_r}_q = \binom{k_1 + k_2}{k_2}_q \binom{k_1 + k_2 + k_3}{k_3}_q \cdots \binom{n}{k_r}_q . $$ {#eq:qan-multinomial-product}
 So the $q$-multinomial coefficient is a polynomial with nonnegative integer coefficients, and its value at $q = 1$ is the multinomial coefficient. The two meanings of the Gaussian binomial carry over.
 
-::: proposition prop:qan-multinomial-meaning (Two meanings of the q-multinomial)
+::: proposition prop:qan-multinomial-meaning (Two meanings of the q-multinomial) {lean="none: rests on the words and the subspace counts with flags"}
 Let $k_1, \dots, k_r \ge 0$ have the sum $n$.
 
 1. Over the words $u$ with $k_j$ letters $j$ for each $j$, $\sum_u q^{\operatorname{inv}(u)} = \binom{n}{k_1, \dots, k_r}_q$.

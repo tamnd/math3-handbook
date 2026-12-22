@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị trên các mặt"
 source: content/D3-graph-theory/12-kuratowski/07-kur-heawood.md
-source_hash: "78b36a98"
+source_hash: "3715b527"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,6 +71,9 @@ Nếu $d$ và $d'$ nằm trong hai đường đi mặt khác nhau, hai đường
 
 ::: definition def:kur-genus (Giống)
 **Giống** của một hệ quay của một đồ thị liên thông là $g = (2 - n + m - f)/2$. Giống $\gamma(G)$ của một đồ thị liên thông $G$ là giống nhỏ nhất của các hệ quay của nó.
+:::
+
+::: lean def:kur-genus
 :::
 
 Dán một đa giác vào mỗi đường đi mặt của một hệ quay có giống $g$. Kết quả là một mặt đóng, một mặt cầu với $g$ quai, và đồ thị nằm trên nó không có điểm cắt. Các hệ quay có giống 0 là các hình vẽ trong mặt phẳng, và một đồ thị liên thông là phẳng khi và chỉ khi $\gamma(G) = 0$. Ta không chứng minh các sự kiện này từ tôpô. Chứng minh hình thức của G. Gonthier cho định lý bốn màu lấy chính phương trình $n - m + f = 2$ làm định nghĩa của một bản đồ phẳng [@gonthier2008], và Mục 8 quay lại điều này.

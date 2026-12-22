@@ -10,6 +10,9 @@ Conjugate gradients need about $\sqrt{\kappa}$ steps, and the model problem has 
 Let $A$ be symmetric positive definite. A **preconditioner** for $A$ is a symmetric positive definite matrix $M$ such that systems $Mz = r$ are cheap to solve and the eigenvalues of $M^{-1} A$ are clustered, or have a small ratio $\kappa(M^{-1} A) = \lambda_{\max}(M^{-1} A) / \lambda_{\min}(M^{-1} A)$.
 :::
 
+::: lean def:itm-preconditioner
+:::
+
 Example: for a matrix whose diagonal entries range over several orders of magnitude, the diagonal $M = D$ is a good preconditioner. It is the [Jacobi preconditioner]{.idx}. Non-example: the lower triangle $M = D - L$ of Gauss-Seidel is cheap to invert and close to $A$, but it is not symmetric, so it is not a preconditioner in the sense of the definition. The symmetric version, a forward sweep followed by a backward sweep (SSOR), gives a symmetric positive definite $M$ for $0 < \omega < 2$.
 
 The matrix $M^{-1} A$ is not symmetric, so we cannot apply conjugate gradients to it directly. Factor $M = C C^{\mathsf T}$, for example by Cholesky, and use the symmetric matrix $\hat{A} = C^{-1} A C^{-\mathsf T}$ instead. It is similar to $M^{-1} A = C^{-\mathsf T} \bigl( C^{-1} A C^{-\mathsf T} \bigr) C^{\mathsf T}$, so it has the same eigenvalues. The system $\hat{A} y = C^{-1} b$ has the solution $y = C^{\mathsf T} x^{*}$. The useful fact is that $C$ is never needed.
@@ -82,6 +85,9 @@ Conjugate gradients need a symmetric positive definite matrix, and so does the p
 
 ::: definition def:itm-gmres (GMRES)
 Let $A$ be invertible. The generalized minimal residual method, **GMRES**, takes as $x_k$ the vector of the Krylov subspace $\mathcal{K}_k(A, b)$ with the smallest residual $\lVert b - A x_k \rVert_2$.
+:::
+
+::: lean def:itm-gmres
 :::
 
 GMRES builds an orthonormal basis of $\mathcal{K}_k(A, b)$ by the Arnoldi process of Volume A2 (@prop:nla-arnoldi), and then solves a small least squares problem [@saad1986]. Like conjugate gradients, it ends in at most $n$ steps in exact arithmetic, and its residual is $\min \lVert p(A) b \rVert_2$ over $p \in \mathcal{P}_k$. Unlike conjugate gradients, it has no short recurrence: step $k$ needs all $k$ basis vectors, so the work and storage grow with $k$. In practice one restarts it after a fixed number of steps, and the restarted method can stall.

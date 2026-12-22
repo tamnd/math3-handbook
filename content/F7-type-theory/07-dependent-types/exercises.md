@@ -91,3 +91,6 @@ After Barendregt. Define a map $|\cdot|$ from $\lambda P$ to $\lambda{\to}$ that
 ::: exercise exr:dept-lean-sigma {level=2 lean=true}
 Let `p : (n : Nat) × Fin (n + 1)` be `⟨3, 2⟩`. Prove in Lean by `rfl` that `p.fst = 3` and `p.snd = 2`. Why is the second statement well formed, and what type does the numeral `2` get?
 :::
+
+::: lean exr:dept-lean-sigma
+:::

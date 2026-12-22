@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="196.5pt" viewBox="0 0 378.1 196.5">
 <!-- figure c6-ltis-smoothers from figs/C6/c6-ltis-smoothers.py, function smoothers; fig:ltis-smoothers -->
-<metadata id="m3-figure">{"name": "c6-ltis-smoothers", "source": "figs/C6/c6-ltis-smoothers.py", "function": "smoothers", "labels": ["fig:ltis-smoothers"], "sha256": "76b98eb87bc1c9c4f475f0547b76924f331850f8299d3114104df587591bf572", "alt": "Four plots of 200 samples between -2 and 2, each with the same thin cosine of two periods. The record jumps around the cosine. The average of three neighbors and the average with the weights 1/4, 1/2, 1/4 follow the cosine with smaller jumps. The recursion gives an almost smooth curve that is lower than the cosine and moved to the right by about eight samples."}</metadata>
+<metadata id="m3-figure">{"name": "c6-ltis-smoothers", "source": "figs/C6/c6-ltis-smoothers.py", "function": "smoothers", "labels": ["fig:ltis-smoothers"], "sha256": "e55d9d8b5fdc34dae82f8e17fc2a054effc89e37a8c2c9922c015f6641d1458b", "alt": "Four plots of 200 samples between -2 and 2, each with the same thin cosine of two periods. The record jumps around the cosine. The average of three neighbors and the average with the weights 1/4, 1/2, 1/4 follow the cosine with smaller jumps. The recursion gives an almost smooth curve that is lower than the cosine and moved to the right by about eight samples."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

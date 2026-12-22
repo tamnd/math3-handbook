@@ -42,7 +42,7 @@ The minimum distance of a binary quadratic residue code is odd. So @thm:cycc-squ
 Let $w$ be the least weight of a nonzero word of $\widehat{C}$. It is even. The maps of @prop:cycc-gleason-prange can move each position to each other one. One of them moves a nonzero letter of such a word to the position $\infty$. Deleting this letter gives a codeword of $C$ of weight $w - 1$. No nonzero codeword of $C$ has a smaller weight, since extending adds at most 1. So the minimum distance is $w - 1$.
 :::
 
-For $p = 23$ the maps of the theorem form a group with $23 (23^2 - 1)/2 = 6072$ elements. The automorphism group of $\mathcal{G}_{24}$ is the Mathieu group $M_{24}$ with $244823040$ elements [@macwilliams1977].
+For $p = 23$ the maps of @prop:cycc-gleason-prange form a group with $23 (23^2 - 1)/2 = 6072$ elements. The automorphism group of $\mathcal{G}_{24}$ is the Mathieu group $M_{24}$ with $244823040$ elements [@macwilliams1977].
 
 ## What is open and what comes next
 

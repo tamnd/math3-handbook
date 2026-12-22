@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch tập hợp và số Stirling loại hai
 source: content/D1-discrete-mathematics/08-partitions-stirling/01-set-partitions.md
-source_hash: "41c3081d"
+source_hash: "5dcfaba3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Một phân hoạch của một tập $A$ là một tập gồm các khối khá
 Cho $n, k \ge 0$ là các số nguyên. Một phân hoạch của $[n]$ thành $k$ khối là một [[partition]] của $[n]$ có đúng $k$ khối. Ta viết nó thành một từ có các vạch ngăn: mỗi khối liệt kê các phần tử của nó theo thứ tự tăng dần, và các khối nối tiếp nhau theo thứ tự của phần tử nhỏ nhất của chúng.
 :::
 
+::: lean def:set-partition
+:::
+
 Vậy $13|24$ là phân hoạch $\{\{1, 3\}, \{2, 4\}\}$ của $[4]$ thành hai khối, và $1|2|34$ có ba khối. Với các quy tắc này, mỗi phân hoạch có đúng một từ. Với $n = 0$, tập rỗng có đúng một phân hoạch, là tập rỗng các khối, và phân hoạch đó có $k = 0$ khối.
 
 ::: definition def:stirling-second (Số Stirling loại hai)
 Cho $n, k \ge 0$ là các số nguyên. **Số Stirling loại hai** $S(n, k)$ là số phân hoạch của $[n]$ thành $k$ khối.
+:::
+
+::: lean def:stirling-second
 :::
 
 Một song ánh giữa hai tập chuyển các phân hoạch của tập này thành các phân hoạch của tập kia, từng khối một. Vậy mỗi tập có $n$ phần tử có $S(n, k)$ phân hoạch thành $k$ khối. Một số giá trị suy ra ngay từ định nghĩa:
@@ -75,6 +81,9 @@ $$ x^n = \sum_{k=0}^{n} S(n, k) \, x^{\underline{k}} . $$ {#eq:ptn-powers}
 Trước hết cho $x = m$ là một số nguyên dương, và đếm các hàm $f \colon [n] \to [m]$ theo hai cách. Theo @thm:count-functions, có $m^n$ hàm như vậy. Bây giờ sắp xếp chúng theo cỡ $k$ của ảnh. Một hàm $f$ như thế cho một phân hoạch của $[n]$ thành $k$ khối, là các tập khác rỗng $f^{-1}(y)$. Nó cũng cho một đơn ánh từ tập các khối vào $[m]$, gửi mỗi khối tới giá trị chung của $f$ trên khối đó. Ngược lại, một phân hoạch thành $k$ khối và một đơn ánh từ tập các khối của nó vào $[m]$ cho đúng một hàm có ảnh cỡ $k$. Theo quy tắc nhân và @thm:count-injections, có $S(n, k) \, m^{\underline{k}}$ hàm như vậy, và quy tắc cộng cho @eq:ptn-powers với $x = m$.
 
 Cả hai vế của @eq:ptn-powers là đa thức theo $x$. Hiệu của chúng là một đa thức có vô hạn nghiệm, là mọi số nguyên dương. Một đa thức khác không có số nghiệm không vượt quá bậc của nó, nên hiệu là đa thức không.
+:::
+
+::: lean prop:powers-by-falling-factorials
 :::
 
 Với $n = 3$, mệnh đề nói rằng $x^3 = x + 3 x (x - 1) + x (x - 1) (x - 2)$, điều mà bạn có thể kiểm tra bằng cách khai triển. Chứng minh của phần thứ hai có một tên gọi, lập luận đa thức: một đẳng thức giữa các đa thức đúng với mọi $x$ ngay khi nó đúng với vô hạn giá trị.

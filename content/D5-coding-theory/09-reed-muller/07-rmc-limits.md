@@ -16,9 +16,9 @@ Take the binary erasure channel of @def:chan-bsc, which erases each letter with 
 Let $0 \le p < 1$. For each $m \ge 1$ choose an order $r_m$ with $0 \le r_m \le m$, such that the rates of the codes $\operatorname{RM}(r_m, m)$ tend to a number $R < 1 - p$. Send a word of $\operatorname{RM}(r_m, m)$ through the binary erasure channel with erasure probability $p$. Then the probability that the letters that arrived do not determine the word tends to 0 for $m \to \infty$.
 :::
 
-S. Kudekar and six other authors proved this [@kudekar2017, Theorem 27]. So the codes achieve the capacity of the channel. We do not prove it. The proof uses that every invertible affine map $x \mapsto Mx + b$ of the points keeps the code, so that any two positions look like any other two (@exr:rmc-cyclic). With so much symmetry, the probability that a given letter is lost jumps from near 0 to near 1 in a short interval of $p$, and this interval lies at $1 - R$.
+S. Kudekar and five other authors proved this [@kudekar2017, Theorem 27]. So the codes achieve the capacity of the channel. We do not prove it. The proof uses that every invertible affine map $x \mapsto Mx + b$ of the points keeps the code, so that any two positions look like any other two (@exr:rmc-cyclic). With so much symmetry, the probability that a given letter is lost jumps from near 0 to near 1 in a short interval of $p$, and this interval lies at $1 - R$.
 
-Polar codes are also built from Hadamard matrices. They were the first codes that were proved to achieve capacity with fast algorithms [@kudekar2017]. They are not in this volume.
+The words of all $2^m$ monomials are the rows of a square matrix, and $\operatorname{RM}(r, m)$ uses the rows of degree at most $r$. The polar codes of E. Arıkan use other rows of the same matrix, chosen for the channel. They achieve the capacity of every binary symmetric channel, and encoding and decoding take $O(n \log n)$ steps for length $n$ [@arikan2009]. They are not in this volume.
 
 ## Beyond half the distance
 

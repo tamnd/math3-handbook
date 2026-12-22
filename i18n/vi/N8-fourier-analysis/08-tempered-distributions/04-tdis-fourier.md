@@ -116,7 +116,7 @@ Lấy $\varphi(x) = x e^{-\pi x^2}$ với $\hat \varphi(\xi) = -i \xi e^{-\pi \x
 Trái: hàm dấu (nét liền) và hàm tắt dần $e^{-|x|/2} \operatorname{sgn}(x)$ (nét đứt). Phải: các biến đổi chia cho $-i$. Đường nét liền là $\frac{1}{\pi \xi}$, và đường nét đứt là $\frac{4\pi \xi}{\varepsilon^2 + 4\pi^2 \xi^2}$ với $\varepsilon = \frac12$, một hàm lẻ và bị chặn gần $0$.
 :::
 
-Điều này giải thích hàm nhân của Chương 6. Với $\varphi \in \mathcal{S}(\mathbb{R})$, các hàm $H_\varepsilon \varphi$ của @prop:plch-principal-value dần tới $H \varphi$ trong $L^2$. Chúng dần tới $\frac1\pi \operatorname{pv} \frac1x * \varphi$ tại mọi điểm. Vậy $H \varphi$ là tích chập này hầu khắp nơi. Phần 3 của @prop:tdis-rules cho biến đổi của nó là $\frac1\pi (-\pi i) \operatorname{sgn}(\xi) \, \hat \varphi = -i \operatorname{sgn}(\xi) \, \hat \varphi$, như trong @def:plch-hilbert.
+Điều này giải thích nhân tử của Chương 6. Với $\varphi \in \mathcal{S}(\mathbb{R})$, các hàm $H_\varepsilon \varphi$ của @prop:plch-principal-value dần tới $H \varphi$ trong $L^2$. Chúng dần tới $\frac1\pi \operatorname{pv} \frac1x * \varphi$ tại mọi điểm. Vậy $H \varphi$ là tích chập này hầu khắp nơi. Phần 3 của @prop:tdis-rules cho biến đổi của nó là $\frac1\pi (-\pi i) \operatorname{sgn}(\xi) \, \hat \varphi = -i \operatorname{sgn}(\xi) \, \hat \varphi$, như trong @def:plch-hilbert.
 
 ::: check chk:tdis-fourier
 1. Tìm biến đổi của $\delta_1 - \delta_{-1}$ trên $\mathbb{R}$.

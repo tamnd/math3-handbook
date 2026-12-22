@@ -1,7 +1,7 @@
 ---
 title: Tốc độ tăng mũ
 source: content/D2-combinatorics/11-coefficient-asymptotics/01-acf-exponential-growth.md
-source_hash: "d90b6ad5"
+source_hash: "bf483ba8"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ a_N (K - \varepsilon)^{n - N} \le a_n \le a_N (K + \varepsilon)^{n - N} . $$
 Lấy căn bậc $n$. Vì $c^{1/n} \to 1$ với mỗi hằng số $c > 0$, căn bậc $n$ của hai vế dần tới $K - \varepsilon$ và $K + \varepsilon$. Vậy $K - 2\varepsilon \le a_n^{1/n} \le K + 2\varepsilon$ với mọi $n$ đủ lớn.
 :::
 
+::: lean lem:acf-ratio
+:::
+
 Chiều ngược lại không đúng. Dãy với $a_n = 2^n$ khi $n$ chẵn và $a_n = 2^{n+1}$ khi $n$ lẻ có $a_n^{1/n} \to 2$, nhưng các tỉ số của nó lần lượt là 4 và 1. @fig:acf-ratio cho thấy các tỉ số của ba dãy trong cuốn sách này. Các tỉ số của các số Fibonacci đạt tới $\varphi$ nhanh. Các tỉ số của các số Catalan là $C_{n+1}/C_n = 2(2n + 1)/(n + 2) = 4 - 6/(n + 2)$, và chúng tiến tới 4 chỉ như $1/n$.
 
 ::: figure fig:acf-ratio {fig=d2-acf-ratio width=0.9}
@@ -60,7 +63,7 @@ Với các số Catalan, $4 - 6/(n + 2) = 4 (1 - \frac{3}{2n} + \dots)$, nên c�
 
 Chương 6 tìm tốc độ tăng của một dãy có hàm sinh hữu tỉ từ nghiệm của mẫu số có giá trị tuyệt đối nhỏ nhất (@eq:tfm-dominant). Mệnh đề sau là dạng tổng quát của quy tắc này cho tốc độ tăng.
 
-::: proposition prop:acf-rational-growth (Tốc độ tăng của một hàm hữu tỉ)
+::: proposition prop:acf-rational-growth (Tốc độ tăng của một hàm hữu tỉ) {lean="none: needs partial fractions over `ℂ`"}
 Cho $A(x) = P(x)/Q(x)$, trong đó các đa thức $P$ và $Q$ không có nghiệm chung, $Q(0) \ne 0$, và $Q$ có nghiệm. Cho $\rho$ là giá trị tuyệt đối nhỏ nhất của một nghiệm phức của $Q$. Khi đó các hệ số $a_n$ của $A$ có tốc độ tăng mũ $1/\rho$.
 :::
 

@@ -8,6 +8,9 @@ To find the median of $n$ keys, we can sort them and take the middle one, in $O(
 Let $a_1, \dots, a_n$ be keys and let $b_1 \le b_2 \le \dots \le b_n$ be the same keys in sorted order. For $1 \le k \le n$, the key $b_k$ is the **order statistic** of rank $k$, or the $k$-th smallest key. The minimum has rank 1, the maximum has rank $n$, and the lower median has rank $\lceil n/2 \rceil$. The selection problem asks for $b_k$, given the keys and $k$.
 :::
 
+::: lean def:srt-order-statistic
+:::
+
 ## Minimum and maximum
 
 A scan that keeps the smallest key so far finds the minimum with $n - 1$ comparisons. No comparison method can do better. Each key except the minimum must lose a comparison, since otherwise the method cannot tell it from the minimum, and each comparison has only one loser. To find both the minimum and the maximum, two scans make $2n - 3$ comparisons. Taking the keys in pairs does better: compare the two keys of a pair, then the smaller one with the minimum so far and the larger one with the maximum so far.

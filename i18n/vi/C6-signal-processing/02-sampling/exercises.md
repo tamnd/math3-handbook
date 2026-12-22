@@ -42,7 +42,7 @@ Chứng minh @prop:smpl-hold.
 
 1. Tìm biến đổi của hàm bằng $1$ trên $[\frac nF, \frac{n+1}{F})$ và bằng $0$ ở những chỗ khác, rồi cộng lại.
 2. Chứng minh rằng $Lx(t) = \sum_n x[n]\, \Lambda(Ft - n)$ với hàm tam giác $\Lambda = \mathbf{1}_{[-1/2, 1/2]} * \mathbf{1}_{[-1/2, 1/2]}$, và tìm biến đổi của nó.
-3. Với một thời điểm $t$ nằm giữa hai điểm lấy mẫu $a = \frac nF$ và $b = \frac{n+1}{F}$, chọn $c$ sao cho $\varphi(s) = f(s) - Lx(s) - c(s - a)(s - b)$ bằng $0$ tại $s = t$. Dùng định lý Rolle hai lần, và suy ra chặn.
+3. Với một thời điểm $t$ nằm giữa hai điểm lấy mẫu $a = \frac nF$ và $b = \frac{n+1}{F}$, chọn $c$ sao cho $\varphi(s) = f(s) - Lx(s) - c(s - a)(s - b)$ bằng $0$ tại $s = t$. Dùng định lý Rolle hai lần, và suy ra cận.
 :::
 
 ::: exercise exr:smpl-lost-sample-three {level=2}

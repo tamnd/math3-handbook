@@ -16,6 +16,9 @@ Fix an infinite set of variables $x, y, z, x', y', \dots$. The **pure λ-terms**
 There are no other pure λ-terms. In this chapter "term" means pure λ-term.
 :::
 
+::: lean def:ulc-term
+:::
+
 Brackets are left out by three conventions. Outer brackets are dropped. Application groups to the left, so $M N P$ is $((M N) P)$. The body of a $\lambda$ goes as far to the right as it can, so $\lambda x.M N$ is $\lambda x.(M N)$ and not $(\lambda x.M) N$. We also write $\lambda x y.M$ for $\lambda x.\lambda y.M$. For example, $\lambda x.x(\lambda y.yx)z$ is $(\lambda x.((x (\lambda y.(y x))) z))$.
 
 A term is a tree. A variable is a leaf. An application is a node with two children, the function on the left and the argument on the right. An abstraction $\lambda x.M$ is a node with one child, the body $M$. @fig:ulc-tree draws the tree of $\lambda x.x(\lambda y.yx)z$. Since the terms are built by rules, we prove things about all terms by induction on these rules, and we define functions on terms by recursion on them ([[recursive-definition|recursive definitions]]). The size of a term is the number of nodes of its tree. A variable has size $1$, the term $M N$ has size $1$ plus the sizes of $M$ and $N$, and $\lambda x.M$ has size $1$ plus the size of $M$. The term of @fig:ulc-tree has size $9$.
@@ -34,6 +37,9 @@ $$ \operatorname{FV}(x) = \{ x \}, \qquad \operatorname{FV}(M N) = \operatorname
 A term $M$ is closed when $\operatorname{FV}(M) = \varnothing$.
 :::
 
+::: lean def:ulc-free-variables
+:::
+
 For the term of @fig:ulc-tree, $\operatorname{FV}(\lambda y.yx) = \{ x \}$ and $\operatorname{FV}(\lambda x.x(\lambda y.yx)z) = \{ z \}$. A variable can occur both free and bound in one term: in $x(\lambda x.x)$ the first $x$ is free and the second is bound.
 
 ## Renaming bound variables
@@ -48,6 +54,9 @@ The relation $M =_\alpha N$ is defined by recursion on the size of $M$:
 3. $\lambda x.M =_\alpha \lambda y.N$ when $M\{z/x\} =_\alpha N\{z/y\}$ for a variable $z$ that occurs in neither $M$ nor $N$.
 
 Two terms with $M =_\alpha N$ are α-equivalent.
+:::
+
+::: lean def:ulc-alpha
 :::
 
 Clause 3 compares the bodies after both bound variables are renamed to one new variable $z$; the renamed bodies are smaller than the abstractions, so the recursion ends. So $\lambda x.x =_\alpha \lambda y.y$, and $\lambda x.\lambda y.x y =_\alpha \lambda y.\lambda x.y x$: rename to $z$ and then to $w$, and both sides become $z w$. But $\lambda x.x y \neq_\alpha \lambda y.y y$, since the renamed bodies $z y$ and $z z$ differ. In clause 3 the choice of $z$ does not matter: if the bodies agree for one new variable, they agree for every variable that occurs in neither term, by induction on the size.

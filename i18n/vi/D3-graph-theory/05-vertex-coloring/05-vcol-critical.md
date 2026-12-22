@@ -1,7 +1,7 @@
 ---
 title: Đồ thị tới hạn
 source: content/D3-graph-theory/05-vertex-coloring/05-vcol-critical.md
-source_hash: "7afa368c"
+source_hash: "2196a42d"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Mọi đồ thị $k$-tới hạn $G$ đều có $\delta(G) \ge k - 1$.
 
 ::: proof
 Giả sử một đỉnh $v$ có bậc nhiều nhất $k - 2$. Đồ thị $G - v$ là một đồ thị con thực sự, nên nó có một cách tô màu đúng bằng $k - 1$ màu. Các đỉnh kề của $v$ dùng nhiều nhất $k - 2$ trong số các màu này, nên còn một màu trống cho $v$. Điều này tô $G$ bằng $k - 1$ màu, một điều không thể.
+:::
+
+::: lean thm:vcol-critical-degree
 :::
 
 Một tập đỉnh $S$ [tách]{.idx} một đồ thị liên thông $G$ nếu $G - S$ không liên thông. Một [clique tách]{.idx} là một tập tách đồng thời là một clique. Một đỉnh cắt là một clique tách cỡ 1.

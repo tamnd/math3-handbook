@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/06-recurrence-relations/exercises.md
-source_hash: "e8a8b41a"
+source_hash: "3e732e47"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ Trong Lean với Mathlib, `Real.goldenRatio` là $\phi$ và `Real.goldenConj` l�
 1. Phát biểu @thm:binet với $n = 10$ trong Lean, và chứng minh nó từ `Real.coe_fib_eq`.
 2. Chứng minh `φ ^ 3 = 2 * φ + 1` từ `Real.goldenRatio_sq` bằng `ring` hoặc `linear_combination`.
 3. Dùng `Nat.fib_add_two` để chứng minh `Nat.fib 12 = 144` từng bước một, và so sánh với `decide`.
+:::
+
+::: lean exr:rec-binet-lean
 :::
 
 ::: exercise exr:rec-repeated-root {level=3}
