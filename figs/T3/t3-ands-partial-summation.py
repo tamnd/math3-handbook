@@ -40,7 +40,7 @@ def partial(c, d):
     for n in range(1, N):
         d.polygon([(0, f(n + 1)), (A[n], f(n + 1)), (A[n], f(n)), (0, f(n))], fill=tint("accent", 0.7), color="ink",
                   width=0.6)
-        d.label((A[n], (f(n) + f(n + 1)) / 2), f"A({n})", pos="right", size="scriptsize", gap=2)
+        y = (f(n) + f(n + 1)) / 2 if n < 4 else f(n) - 0.01
+        d.label((A[n], y), f"A({n})", pos="right", size="scriptsize", gap=2)
     d.label((0, f(1)), "f(1)", pos="left", size="footnotesize")
     d.label((0, f(N)), "f(6)", pos="left", size="footnotesize")
-    c.caption, d.caption = "", ""

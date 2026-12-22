@@ -40,7 +40,8 @@ ALT = ("Four panels. (a) The complex plane: the half-plane to the right of 0 is 
 def half_planes(c, *ds):
     c.region([(0, -1), (2.4, -1), (2.4, 7), (0, 7)], k=0.85)
     c.region([(1, -1), (2.4, -1), (2.4, 7), (1, 7)], k=0.6)
-    c.axes(-1, 2.4, -1, 7, xlabel=r"\sigma", ylabel="t", xticks=[1], yticks=[5], over=0.25, zero="0")
+    c.axes(-1, 2.4, -1, 7, xlabel=r"\sigma", ylabel="t", xticks=[1], yticks=[5], over=0.25, zero="0", bare="y5")
+    c.label((0, T), "5", pos="below right", size="footnotesize", gap=2)
     for x, w in zip(SIGMA, "bcd", strict=True):
         c.point((x, T), color="ink", r=1.8)
         c.label((x, T), rf"\text{{{w}}}", pos="above", size="footnotesize", gap=3)
