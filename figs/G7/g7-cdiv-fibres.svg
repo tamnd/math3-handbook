@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.58pt" height="176.47pt" viewBox="0 0 256.58 176.47">
 <!-- figure g7-cdiv-fibres from figs/G7/g7-cdiv-fibres.py, function fibres; fig:cdiv-fibres -->
-<metadata id="m3-figure">{"name": "g7-cdiv-fibres", "source": "figs/G7/g7-cdiv-fibres.py", "function": "fibres", "labels": ["fig:cdiv-fibres"], "sha256": "6ffff3f921869697be78a6a8bc733ae26787d5f98a09d6aeba750000139aa965", "alt": "A curve in the shape of an S over a horizontal line. Over 0 it has three points with the index 1. Over -2 and over 2 there are two points, with the indices 1 and 2. Over infinity there is one point with the index 3."}</metadata>
+<metadata id="m3-figure">{"name": "g7-cdiv-fibres", "source": "figs/G7/g7-cdiv-fibres.py", "function": "fibres", "labels": ["fig:cdiv-fibres"], "sha256": "e66a661fbac0d1cf6c1de1fdbb40d44d76245f977a2f525fe1cae35d7d96a5fd", "alt": "A curve in the shape of an S over a horizontal line. Over 0 it has three points with the index 1. Over -2 and over 2 there are two points, with the indices 1 and 2. Over infinity there is one point with the index 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -83,7 +83,7 @@
 <use xlink:href="#glyph-1-2" x="59.124" y="48.924"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-1" x="68.315" y="60.662"/>
+<use xlink:href="#glyph-0-1" x="57.739" y="60.662"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="105.9" y="162.547"/>
@@ -121,8 +121,8 @@
 <use xlink:href="#glyph-0-1" x="148.745" y="162.547"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="141.625" y="96.376"/>
-<use xlink:href="#glyph-1-2" x="144.843" y="96.376"/>
+<use xlink:href="#glyph-1-0" x="154.034" y="96.376"/>
+<use xlink:href="#glyph-1-2" x="157.252" y="96.376"/>
 </g>
 <g fill="#6e962c">
 <use xlink:href="#glyph-0-1" x="154.034" y="108.114"/>

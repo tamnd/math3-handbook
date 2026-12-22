@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.47pt" height="176.47pt" viewBox="0 0 216.47 176.47">
 <!-- figure g7-cdiv-extend from figs/G7/g7-cdiv-extend.py, function extend; fig:cdiv-extend -->
-<metadata id="m3-figure">{"name": "g7-cdiv-extend", "source": "figs/G7/g7-cdiv-extend.py", "function": "extend", "labels": ["fig:cdiv-extend"], "sha256": "5a11d032d9a181eb842ea805b259801e7caceaaa88d3ea03d7708d2529f4aa6e", "alt": "The oval and the branch of a real cubic. Grey lines join the point p at the right end of the oval to points q on the oval. As q comes closer to p the lines become steeper. The vertical tangent line at p is heavier."}</metadata>
+<metadata id="m3-figure">{"name": "g7-cdiv-extend", "source": "figs/G7/g7-cdiv-extend.py", "function": "extend", "labels": ["fig:cdiv-extend"], "sha256": "94f20ad958c641e6a3af96ea246c8d7f40b49956e858e95fc2789fa5500d0df4", "alt": "The oval and the branch of a real cubic. Grey lines join the point p at the right end of the oval to points q on the oval. As q comes closer to p the lines become steeper. The vertical tangent line at p is heavier."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -70,12 +70,12 @@
 <use xlink:href="#glyph-0-1" x="107.937" y="88.961"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="107.937" y="167.241"/>
+<use xlink:href="#glyph-0-2" x="79.06" y="167.241"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="114.437" y="167.241"/>
+<use xlink:href="#glyph-0-3" x="85.56" y="167.241"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="121.795" y="167.241"/>
+<use xlink:href="#glyph-0-4" x="92.918" y="167.241"/>
 </g>
 </svg>

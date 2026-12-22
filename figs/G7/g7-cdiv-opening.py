@@ -27,13 +27,13 @@ ALT = ("On the left the graph of f touches the axis at 0, crosses it at 2 and ha
 @figure("g7-cdiv-opening", size=(WIDE * 0.95, 2.1), panels=2, ratios=(1.35, 1), alt=ALT, aspect="auto")
 def opening(a, b):
     a.view(-2.1, 3.6, -4.6, 6.6)
-    a.axes(-1.9, 3.4, -4.2, 6, xlabel="t", ylabel="f", xticks=[1, 2], yticks=[], over=0.15)
+    a.axes(-1.9, 3.4, -4.2, 6, xlabel="t", ylabel="f", xticks=[1, 2], yticks=[], over=0.15, halo=("x1",))
     a.segment((1, -4.2), (1, 6), color="muted", width=style.CONSTR, dash="dashed")
     a.function(lambda t: float(f(t)), -1.75, 0.9999, n=400, ymax=5.8)
     a.function(lambda t: float(f(t)), 1.0001, 3.05, n=400, ymax=5.8)
     a.point((0, 0), color="accent")
     a.point((2, 0), color="accent")
-    b.view(-1.75, 1.75, -1.6, 1.6)
+    b.view(-1.6, 1.6, -1.84, 1.84)
     b.circle((0, 0), 1, color="ink", width=style.VECTOR)
     for t, n in ORDERS.items():
         x, y = (0, 1) if t is None else (2 * t / (1 + t * t), (t * t - 1) / (1 + t * t))

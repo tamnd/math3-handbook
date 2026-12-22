@@ -37,7 +37,7 @@ def hurwitz(c):
         xs = [(u + v) / 2 + (v - u) / 2 * math.cos(math.pi * i / n) for i in range(n + 1)]
         ys = [math.sqrt(max(h(x), 0)) for x in xs]
         c.polygon(list(zip(xs, ys)) + [(x, -y) for x, y in zip(reversed(xs), reversed(ys))], color="ink", width=style.CURVE)
-    xs = [2 + 0.52 * (i / n)**2 for i in range(n + 1)]
+    xs = [2 + 0.38 * (i / n)**2 for i in range(n + 1)]
     ys = [math.sqrt(max(h(x), 0)) for x in xs]
     c.curve([(x, y) for x, y in zip(reversed(xs), reversed(ys))] + [(x, -y) for x, y in zip(xs, ys)], color="ink")
     for a in ROOTS + [INF]:

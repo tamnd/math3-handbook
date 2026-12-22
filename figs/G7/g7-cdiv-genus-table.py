@@ -21,7 +21,7 @@ def table(c):
     for d, dots in DOTS.items():
         x = d - 1 + 0.35
         for i, j in dots:
-            c.point((x + s * (i - (d - 3) / 2), 0.1 + s * 1.15 * j), color="accent", r=1.6)
+            c.point((x + s * (i - (d - 3) / 2), 0.0 + s * 1.15 * j), color="accent", r=1.6)
         c.label((x, 1.2), str(d), pos="center", size="footnotesize")
         c.label((x, -0.55), str(G[d - 1]), pos="center", size="footnotesize")
     c.label((-0.12, 1.2), "d", pos="center", size="footnotesize")

@@ -19,6 +19,7 @@ FIBRES = {-2: [-2, 1], 0: [-R3, 0, R3], 2: [-1, 2]}
 E = {q: [index(q, a) for a in f] for q, f in FIBRES.items()}
 assert E == {-2: [1, 2], 0: [1, 1, 1], 2: [2, 1]} and all(sum(e) == 3 for e in E.values())
 NAMES = {-2: "-2", 1: "1", -R3: r"-\sqrt{3}", 0: "0", R3: r"\sqrt{3}", -1: "-1", 2: "2"}
+PLACE = {-1: ("above right", "below right"), 1: ("above left", "below left")}   # the turning points
 INF = 5.6
 
 ALT = ("A curve in the shape of an S over a horizontal line. Over 0 it has three points with the index 1. Over -2 and over "
@@ -36,8 +37,9 @@ def fibres(c):
         c.label((q, -3.2), str(q), pos="below", size="footnotesize", gap=4)
         for a, e in zip(f, E[q]):
             c.point((q, a), color="accent")
-            c.label((q, a), NAMES[a], pos="above left", size="tiny", gap=2.5)
-            c.label((q, a), str(e), pos="below right", size="footnotesize", gap=2.5, color="accent")
+            u, v = PLACE.get(a, ("above left", "below right"))
+            c.label((q, a), NAMES[a], pos=u, size="tiny", gap=2.5)
+            c.label((q, a), str(e), pos=v, size="footnotesize", gap=2.5, color="accent")
     c.segment((INF, -3.2), (INF, 2.6), color="muted", width=style.CONSTR, dash="dashed")
     c.point((INF, -3.2), color="ink")
     c.label((INF, -3.2), r"\infty", pos="below", size="footnotesize", gap=4)

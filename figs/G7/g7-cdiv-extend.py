@@ -43,7 +43,7 @@ def extend(c):
     c.curve(pts, color="ink")
     for i, q in enumerate(Q):
         c.point(q, color="ink", r=1.5)
-    c.label(Q[0], "q", pos="above left", size="footnotesize", gap=3)
+    c.label(Q[0], "q", pos=105, size="footnotesize", gap=4)
     c.point((0, 0), color="accent")
-    c.label((0, 0), "p", pos="right", size="footnotesize", gap=4)
-    c.label((0, -1.35), "x = 0", pos="right", size="footnotesize", gap=4)
+    c.label((0, 0), "p", pos=35, size="footnotesize", gap=4)
+    c.label((0, -1.35), "x = 0", pos="left", size="footnotesize", gap=4)
