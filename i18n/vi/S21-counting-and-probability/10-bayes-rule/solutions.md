@@ -82,7 +82,7 @@ Gọi $B$ là “chiếc taxi màu xanh dương” và $S$ là “nhân chứng 
 :::
 
 ::: solution exr:bay-plus-minus
-Tỉ số cược trước là $\frac{1}{19}$. Các tỉ số khả năng là 8 cho một kết quả dương tính và $\frac{2}{9}$ cho một kết quả âm tính. Vậy tỉ số cược sau là $\frac{1}{19} \cdot 8 \cdot \frac{2}{9} = \frac{16}{171}$, và xác suất là $\frac{16}{187} \approx 0.086$.
+Tỉ số cược trước là $\frac{1}{19}$. Các tỉ số hợp lý là 8 cho một kết quả dương tính và $\frac{2}{9}$ cho một kết quả âm tính. Vậy tỉ số cược sau là $\frac{1}{19} \cdot 8 \cdot \frac{2}{9} = \frac{16}{171}$, và xác suất là $\frac{16}{187} \approx 0.086$.
 :::
 
 ::: solution exr:bay-four-doors
@@ -131,5 +131,5 @@ Mỗi kết quả dương tính nhân tỉ số cược với 18. Với (b), t�
 
 (b) Gọi $o > 0$ là tỉ số cược trước. Sau $n$ kết quả dương tính, tỉ số cược là $L^n o$, và xác suất là $p_n = \frac{L^n o}{1 + L^n o} = 1 - \frac{1}{1 + L^n o}$. Vì $L > 1$, $L^n$ tăng không giới hạn, nên $\frac{1}{1 + L^n o}$ dần tới 0 và $p_n$ dần tới 1.
 
-(c) Gọi $L_{+}$ và $L_{-}$ là các tỉ số khả năng của một kết quả dương tính và một kết quả âm tính, và $o$ là tỉ số cược trước. Theo @thm:bay-odds cho lần lượt từng kết quả, tỉ số cược sau là $o \cdot L_{+}^{k} \cdot L_{-}^{m}$. Thứ tự của các kết quả không quan trọng.
+(c) Gọi $L_{+}$ và $L_{-}$ là các tỉ số hợp lý của một kết quả dương tính và một kết quả âm tính, và $o$ là tỉ số cược trước. Theo @thm:bay-odds cho lần lượt từng kết quả, tỉ số cược sau là $o \cdot L_{+}^{k} \cdot L_{-}^{m}$. Thứ tự của các kết quả không quan trọng.
 :::
