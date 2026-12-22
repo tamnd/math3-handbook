@@ -9507,7 +9507,7 @@
   forms:
     en: [eikonal equations]
     vi: [các phương trình eikonal]
-  home: N9/09-hamilton-jacobi/01-phj-opening
+  home: N9/09-hamilton-jacobi-equation/01-phj-opening
   prerequisites: [gradient]
   mathlib: none
 - id: characteristic-strip
@@ -9517,7 +9517,7 @@
   forms:
     en: [characteristic strips]
     vi: [các dải đặc trưng]
-  home: N9/09-hamilton-jacobi/02-phj-characteristics
+  home: N9/09-hamilton-jacobi-equation/02-phj-characteristics
   prerequisites: [method-of-characteristics]
   mathlib: none
 - id: envelope-solution
@@ -9527,21 +9527,21 @@
   forms:
     en: [envelopes of solutions]
     vi: [các bao hình của nghiệm]
-  home: N9/09-hamilton-jacobi/03-phj-envelopes
+  home: N9/09-hamilton-jacobi-equation/03-phj-envelopes
   prerequisites: [method-of-characteristics]
   mathlib: none
 - id: cauchy-problem-hamilton-jacobi
   term:
     en: Cauchy problem for the Hamilton-Jacobi equation
     vi: bài toán Cauchy cho phương trình Hamilton-Jacobi
-  home: N9/09-hamilton-jacobi/05-phj-hamilton
+  home: N9/09-hamilton-jacobi-equation/05-phj-hamilton
   prerequisites: [cauchy-problem, characteristic-strip]
   mathlib: none
 - id: hopf-lax-formula
   term:
     en: Hopf-Lax formula
     vi: công thức Hopf-Lax
-  home: N9/09-hamilton-jacobi/07-phj-hopf-lax
+  home: N9/09-hamilton-jacobi-equation/07-phj-hopf-lax
   prerequisites: [cauchy-problem-hamilton-jacobi, convex-function-rn]
   mathlib: none
 - id: semiconcave-function
@@ -9551,7 +9551,7 @@
   forms:
     en: [semiconcave, semiconcave functions]
     vi: [nửa lõm, các hàm nửa lõm]
-  home: N9/09-hamilton-jacobi/08-phj-uniqueness
+  home: N9/09-hamilton-jacobi-equation/08-phj-uniqueness
   prerequisites: [convex-function-rn]
   mathlib: none
 # N9 Partial Differential Equations, Chapter 4
