@@ -1,0 +1,13 @@
+key: kudekar2013
+type: article
+authors: [Shrinivas Kudekar, Tom Richardson, Rüdiger L. Urbanke]
+title: Spatially coupled ensembles universally achieve capacity under belief propagation
+journal: IEEE Transactions on Information Theory
+volume: 59
+number: 12
+year: 2013
+pages: 7761-7813
+doi: 10.1109/tit.2013.2280915
+arxiv: "1201.2999"
+open: true
+note: Proves that spatially coupled low-density parity-check codes achieve the capacity of all binary memoryless symmetric channels under belief propagation, with one choice of the codes for all channels of the same capacity.
