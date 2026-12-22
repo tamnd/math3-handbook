@@ -4,9 +4,9 @@ title: Perron's method
 
 ## The largest subharmonic function
 
-For a region without symmetry there is no formula. We now show that a solution exists all the same. Let $U$ be a bounded open set, and let $g$ be continuous on $\partial U$. Let $m$ and $M$ be the minimum and the maximum of $g$. Consider the family
+Let $U$ be a bounded open set, and let $g$ be continuous on $\partial U$. Let $m$ and $M$ be the minimum and the maximum of $g$. Consider the family
 $$ S_g = \{ v \text{ continuous on } \bar U , \text{ subharmonic on } U , \ v \le g \text{ on } \partial U \} . $$ {#eq:pgn-family}
-It is not empty, since the constant $m$ belongs to it. If the Dirichlet problem with the data $g$ has a solution $h$, then $v \le h$ for each $v \in S_g$, by the comparison in @prop:plp-subharmonic-rules. Moreover $h$ belongs to $S_g$. So $h$ is the largest member of $S_g$. This tells us where to look for the solution.
+It is not empty, since the constant $m$ belongs to it. If the Dirichlet problem with the data $g$ has a solution $h$, then $v \le h$ for each $v \in S_g$, by the comparison in @prop:plp-subharmonic-rules. Moreover $h$ belongs to $S_g$. So $h$ is the largest member of $S_g$.
 
 ::: definition def:pgn-perron (Perron solution)
 The Perron solution for the data $g$ is the function
@@ -32,8 +32,6 @@ The last claim was shown above, since $h \in S_g$ and $v \le h$ for all $v \in S
 *Step 3.* At $x_0$ we have $u(x_0) = V(x_0) \le W(x_0) \le u(x_0)$. So the harmonic function $W - V \ge 0$ has the minimum $0$ at the point $x_0$ of $B$. A ball is connected, and by the strong maximum principle $W = V$ on $B$. But $W(x_1) \ge w(x_1) > V(x_1)$. This contradiction shows that $V = u$ on $B$.
 :::
 
-Step 1 gives a harmonic function that touches $u$ at one point only, and it depends on $x_0$. Steps 2 and 3 show that the choice of $x_0$ does not matter.
-
 ::: example ex:pgn-perron-disc (Functions that rise to the solution)
 Let $U$ be the unit disc and $g(y) = y_1^2$ on the circle. The solution is $u = \frac12 (1 + x_1^2 - x_2^2)$. The function $v = x_1^2$ belongs to $S_g$, with $v = g$ on the circle. Its lift on the disc of radius $\rho < 1$ around $0$ is $\frac12 (\rho^2 + x_1^2 - x_2^2)$ there. As $\rho \to 1$ the lifts rise to $u$ (@fig:pgn-perron). Smaller members of $S_g$ are the constant $0$ and $2|x_1| s - s^2$ for $0 < s < 1$, since $(|y_1| - s)^2 \ge 0$.
 :::
@@ -44,7 +42,7 @@ Members of $S_g$ for the unit disc and $g = y_1^2$, on the line $x_2 = 0$: the f
 
 ## Which boundary values are taken
 
-The theorem says nothing about the limits of $u_g$ at the boundary. They can fail, as the next section shows.
+The limits of $u_g$ at the boundary can be wrong, as the next section shows.
 
 ::: definition def:pgn-regular (Regular boundary point)
 Let $U$ be a bounded open set. A point $x_0 \in \partial U$ is a **regular boundary point** if $u_g(x) \to g(x_0)$ as $x \to x_0$, $x \in U$, for every continuous $g$ on $\partial U$.

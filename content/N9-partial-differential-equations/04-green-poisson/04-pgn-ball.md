@@ -4,7 +4,7 @@ title: The ball
 
 ## The image point
 
-Let $x$ be a point of the ball $B(0, r)$, $x \ne 0$. For a plane mirror the image had the same distance as $x$ from each point of the boundary. For a sphere no point outside has this property. But there is a point whose distances have a constant ratio to those of $x$, and this is enough. Let
+Let $x$ be a point of the ball $B(0, r)$, $x \ne 0$. No point outside has the same distances as $x$ to all points of the sphere. But there is a point whose distances have a constant ratio to those of $x$, and this is enough. Let
 $$ \tilde x = \frac{r^2}{|x|^2} \, x . $$ {#eq:pgn-image-point}
 This is the point on the ray from $0$ through $x$ with $|x| \, |\tilde x| = r^2$. For $|y| = r$ we compute
 $$ |x|^2 |y - \tilde x|^2 = |x|^2 r^2 - 2 r^2 \, x \cdot y + r^4 = r^2 \big( |x|^2 - 2 x \cdot y + r^2 \big) = r^2 |y - x|^2 . $$
@@ -48,8 +48,6 @@ Then $u$ is harmonic on $B(0, r)$ and continuous on $\bar B(0, r)$.
 :::
 
 ::: proof
-The plan has four steps. Show that $K$ is harmonic in $x$, and that its integral over the sphere is $1$. Then differentiate under the integral. Last, show that near the boundary point $x_0$ the kernel puts almost all of its mass near $x_0$.
-
 *Step 1: $K$ is harmonic in $x$.* Fix $y$ with $|y| = r$ and let $z = x - y$. From $x = y + z$ we get $r^2 - |x|^2 = -2 y \cdot z - |z|^2$, and
 $$ n \omega_n r \, K(x, y) = -2 \sum_{i=1}^n y_i \, \frac{z_i}{|z|^n} - |z|^{2 - n} . $$ {#eq:pgn-kernel-split}
 The function $|z|^{2-n}$ is harmonic for $z \ne 0$, and it is constant if $n = 2$. By @eq:pgn-gradient, $\frac{z_i}{|z|^n}$ is a constant times $\partial_i \Phi(z)$, and derivatives of harmonic functions are harmonic. So $K$ is harmonic in $x$ on $B(0, r)$. Moreover $K > 0$.
@@ -63,7 +61,7 @@ $$ |u(x) - g(x_0)| = \Big| \int K(x, y) \big( g(y) - g(x_0) \big) \, dS(y) \Big|
 In the last integral $|x - y| \ge \frac{\delta}{2}$. So it is at most $\frac{r^2 - |x|^2}{n\omega_n r} \big( \frac{2}{\delta} \big)^n \cdot n\omega_n r^{n-1}$. As $x \to x_0$, $|x| \to r$ and this tends to $0$. So $|u(x) - g(x_0)| \le 2\varepsilon$ for $x$ near $x_0$. Along the sphere $u = g$ is continuous. So $u$ is continuous on $\bar B(0, r)$.
 :::
 
-The proof uses the mean value property and the computation of the kernel. It uses no subharmonic function. This is important for the order of the arguments. The harmonic lift of @prop:plp-lift needs a solution of the Dirichlet problem in a ball. Now we have it, so the lift exists for each ball $\bar B \subset U$.
+The proof uses no subharmonic function. This matters, since the harmonic lift of @prop:plp-lift needs a solution of the Dirichlet problem in a ball. So the lift exists for each ball $\bar B \subset U$.
 
 ::: theorem thm:pgn-dirichlet-ball (The Dirichlet problem in a ball)
 Let $B = B(a, r)$ be a ball in $\mathbb{R}^n$, $n \ge 2$, and let $g$ be continuous on $\partial B$.
@@ -77,7 +75,7 @@ $$ u(x) = \frac{r^2 - |x - a|^2}{n\omega_n r} \int_{\partial B} \frac{g(y)}{|x -
 For $a = 0$ the function of @thm:pgn-poisson-ball is a solution. For general $a$, translate: $u(x + a)$ is harmonic on $B(0, r)$ if and only if $u$ is harmonic on $B$. There is at most one solution, and part 2 holds, by @cor:plp-uniqueness.
 :::
 
-This is the first part of the milestone of this volume. The Dirichlet problem in a ball is well-posed: a solution exists, it is unique, and it depends continuously on the data (@def:pcl-well-posed). The theorem has a second use. Each function that is continuous on $\bar B$ and harmonic on $B$ is the Poisson integral of its boundary values. So @eq:pgn-poisson-general gives all values inside from the values on the sphere, as Cauchy's formula does for holomorphic functions.
+This is the first part of the milestone of this volume. The Dirichlet problem in a ball is well-posed: a solution exists, it is unique, and it depends continuously on the data (@def:pcl-well-posed). Also, each function that is continuous on $\bar B$ and harmonic on $B$ is the Poisson integral of its boundary values. So @eq:pgn-poisson-general gives all values inside from the values on the sphere, as Cauchy's formula does for holomorphic functions.
 
 ::: remark rem:pgn-bounded-data (Data with jumps)
 Steps 1 to 3 need only that $g$ is bounded and measurable. Step 4 needs that $g$ is continuous at the one point $x_0$. So for a bounded Borel function $g$ the Poisson integral is harmonic, lies between $\inf g$ and $\sup g$, and has the limit $g(x_0)$ at each point where $g$ is continuous.
@@ -86,7 +84,7 @@ Steps 1 to 3 need only that $g$ is bounded and measurable. Step 4 needs that $g$
 ::: example ex:pgn-hemisphere (The ball with a hot upper half)
 Let $n = 3$, $r = 1$, and let $g = 1$ on the upper half of the sphere and $0$ on the lower half. At the point $x = (0, 0, h)$ with $0 < |h| < 1$ and for a point $y$ of the sphere at the height $t$ we have $|x - y|^2 = 1 + h^2 - 2ht$. The strip of the sphere between $t$ and $t + dt$ has the area $2\pi \, dt$. So
 $$ u(0, 0, h) = \frac{1 - h^2}{2} \int_0^1 \frac{dt}{(1 + h^2 - 2ht)^{3/2}} = \frac12 \Big( 1 + \frac1h \Big( 1 - \frac{1 - h^2}{\sqrt{1 + h^2}} \Big) \Big) . $$ {#eq:pgn-hemisphere}
-For $h = \frac12$ the value is $\frac12 \big( 1 + 2 \big( 1 - \frac{0.75}{1.118034} \big) \big) = 0.8291796$. This is the number of the opening. At $h = -\frac12$ the temperature is $1 - 0.8291796 = 0.1708204$. For small $h$ it is about $\frac12 + \frac34 h$. As $h \to 1$ it tends to $1$, as @rem:pgn-bounded-data says. On the equator $g$ jumps, and there $u$ has no limit.
+For $h = \frac12$ the value is $\frac12 \big( 1 + 2 \big( 1 - \frac{0.75}{1.118034} \big) \big) = 0.8291796$. At $h = -\frac12$ the temperature is $1 - 0.8291796 = 0.1708204$. For small $h$ it is about $\frac12 + \frac34 h$. As $h \to 1$ it tends to $1$, as @rem:pgn-bounded-data says. On the equator $g$ jumps, and there $u$ has no limit.
 :::
 
 ::: check chk:pgn-ball

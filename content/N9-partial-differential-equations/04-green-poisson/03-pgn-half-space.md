@@ -18,7 +18,7 @@ The half-space is not bounded, so @def:pgn-green does not cover it. But $G$ has 
 
 The outward normal is $-e_n$, so $-\partial_\nu G$ is the derivative of $G$ with respect to $y_n$. By @eq:pgn-gradient, for $y_n = 0$,
 $$ -\partial_\nu G(x, y) = \frac{x_n}{n\omega_n |x - y|^n} + \frac{x_n}{n\omega_n |x^* - y|^n} = \frac{2 x_n}{n \omega_n |x - y|^n} . $$ {#eq:pgn-half-space-kernel}
-We call this function $P(x, y)$, with $x \in \mathbb{R}^n_+$ and $y \in \mathbb{R}^{n-1}$ as a point of the plane. In the picture of electricity $-P(x, y)$ is the density of the charge that $x$ draws onto the plane.
+We call this function $P(x, y)$, with $x \in \mathbb{R}^n_+$ and $y \in \mathbb{R}^{n-1}$ as a point of the plane. Here $-P(x, y)$ is the density of the charge that $x$ draws onto the plane.
 
 ## Poisson's formula
 
@@ -46,7 +46,7 @@ Let the ray $y > 0$ of the boundary have the temperature $1$, and the ray $y < 0
 
 ## More than one mirror
 
-Two conductors at a right angle need three images, like a corner between two mirrors.
+Two conductors at a right angle need three images.
 
 ::: example ex:pgn-quarter-plane (The quarter-plane)
 Let $Q = \{ x_1 > 0, \ x_2 > 0 \}$ and $x = (a, b) \in Q$. Put the charge $-1$ at $(a, -b)$ to make the potential $0$ on the axis $x_2 = 0$. This spoils the other axis. Put $-1$ at $(-a, b)$ and $+1$ at $(-a, -b)$. The two axes are now symmetry lines on which the four potentials cancel in pairs. So
@@ -54,7 +54,7 @@ $$ G(x, y) = \frac{1}{2\pi} \log \frac{|y - (a, -b)| \, |y - (-a, b)|}{|y - (a, 
 For $x = (1, 1)$ and $y = (2, 1)$ this is $\frac{1}{2\pi} \log \frac{\sqrt5 \cdot 3}{1 \cdot \sqrt{13}} = 0.0988$. In the half-plane $x_2 > 0$ the value is $\frac{1}{2\pi} \log \sqrt5 = 0.1281$. The second cold wall lowers it.
 :::
 
-A corner of $60°$ needs five images, and an angle $\frac{\pi}{k}$ needs $2k - 1$. For most angles the images never close up, or one of them falls into the region itself. The method of images works only for special shapes. For a slab between two planes it gives an infinite series of images.
+A corner of $60°$ needs five images, and an angle $\frac{\pi}{k}$ needs $2k - 1$. For most angles the images never close up, or one of them falls into the region itself. For a slab between two planes there is an infinite series of images.
 
 ::: check chk:pgn-half-space
 1. A unit charge sits at the height $a$ above a conducting plane in $\mathbb{R}^3$. Where is the charge density on the plane largest, and what is it there?

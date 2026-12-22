@@ -4,7 +4,7 @@ title: When there is no solution
 
 ## A single point
 
-Some bounded open sets have boundary points that are not regular. The simplest example is a ball without its center.
+The simplest set with a boundary point that is not regular is a ball without its center.
 
 ::: example ex:pgn-punctured-ball (The punctured ball)
 Let $U = \{ x \in \mathbb{R}^3 : 0 < |x| < 1 \}$. Its boundary is the unit sphere together with the point $0$. Let $g = 0$ on the sphere and $g(0) = 1$. This $g$ is continuous on $\partial U$, since $0$ is an isolated point of $\partial U$. We compute the Perron solution. The constant $0$ belongs to $S_g$, so $u_g \ge 0$.
@@ -14,16 +14,16 @@ Let $v \in S_g$ and $\varepsilon > 0$. The function $q(x) = \varepsilon \big( \f
 So $u_g = 0$, and $u_g(x)$ does not tend to $g(0) = 1$. The point $0$ is not regular. By @thm:pgn-perron the Dirichlet problem for this $g$ has no solution.
 :::
 
-In physical terms one cannot hold a single point at the temperature $1$ and warm the ball with it. The heat that a tiny warm ball gives off tends to $0$ with its radius. The value at $0$ is not seen by the solution. The same proof works in each dimension $n \ge 2$ with $\Phi$ in place of $\frac{1}{|x|}$, and @exr:pgn-punctured-disc treats $n = 2$.
+In physical terms one cannot hold a single point at the temperature $1$ and warm the ball with it. The heat that a tiny warm ball gives off tends to $0$ with its radius. The same proof works in each dimension $n \ge 2$ with $\Phi$ in place of $\frac{1}{|x|}$, and @exr:pgn-punctured-disc treats $n = 2$.
 
 ## A thin spine
 
-One may think that the trouble comes from the isolated point. But a set can be irregular at the end of a thin needle that points into it. Lebesgue found such a region in space [@lebesgue1912].
+A set can also be irregular at the end of a thin needle that points into it. Lebesgue found such a region in space [@lebesgue1912].
 
 ::: example ex:pgn-spine (Lebesgue's spine)
 Put charges on the segment from $0$ to $e_1$ in $\mathbb{R}^3$, with a density that is $0$ at the point $0$:
 $$ w(x) = \int_0^1 \frac{t \, dt}{|x - t e_1|} . $$ {#eq:pgn-spine}
-This function is harmonic and positive outside the segment. At the points $t e_1$ with $0 < t < 1$ it tends to $\infty$, since the density is positive there. What happens near $0$? On the other side, at $x = -s e_1$ with $s > 0$, the value is $\int_0^1 \frac{t}{t + s} \, dt < 1$, and it tends to $1$ as $s \to 0$. The infinite values and the value $1$ meet at $0$, and all values between them occur near $0$.
+This function is harmonic and positive outside the segment. At the points $t e_1$ with $0 < t < 1$ it tends to $\infty$, since the density is positive there. On the other side, at $x = -s e_1$ with $s > 0$, the value is $\int_0^1 \frac{t}{t + s} \, dt < 1$, and it tends to $1$ as $s \to 0$. The infinite values and the value $1$ meet at $0$, and all values between them occur near $0$.
 
 Let $U$ be the set of the $x$ with $|x| < \frac12$ that are not on the segment and have $w(x) < 2$. We have removed from the ball a closed spine with its tip at $0$ (@fig:pgn-spine). At the height $x_1 > 0$ the radius of the spine is about $2\sqrt{x_1(1 - x_1)} \, e^{-(1 + 2x_1)/(2x_1)}$. For $x_1 = 0.3$ this is $0.064$, and for $x_1 = 0.1$ it is $0.0015$.
 

@@ -4,7 +4,7 @@ title: What the formula gives
 
 ## Harnack's inequality with the best constants
 
-@thm:plp-harnack compares the values of a positive harmonic function, with constants that are not the best. Poisson's formula gives the best ones for a ball.
+@thm:plp-harnack compares the values of a positive harmonic function. Poisson's formula gives the best constants for a ball.
 
 ::: proposition prop:pgn-harnack (Harnack's inequality in a ball)
 Let $u \ge 0$ be harmonic on $B(a, R)$ in $\mathbb{R}^n$, and let $|x - a| = \rho < R$. Then
@@ -20,7 +20,7 @@ Multiply by $u(y) \ge 0$ and integrate. The integral of $u$ over the sphere is $
 For equality take $u(x) = K(x, y)$ with a fixed $|y| = R$. By step 1 of the proof of @thm:pgn-poisson-ball it is harmonic and positive on $B(0, R)$. At $x = \frac{\rho}{R} y$ the distance is $|x - y| = R - \rho$, and the right side is attained. At $x = -\frac{\rho}{R} y$ the left side is attained.
 :::
 
-For $n = 2$ the constants are $\frac{R - \rho}{R + \rho}$ and $\frac{R + \rho}{R - \rho}$, as in N5 (@thm:harm-harnack). In $\mathbb{R}^3$ halfway to the boundary, $\rho = \frac{R}{2}$, they are $\frac29$ and $6$. In high dimensions a positive harmonic function can change much faster. For $n = 10$ and $\rho = \frac{R}{2}$ the upper constant is $\frac32 \cdot 2^9 = 768$.
+For $n = 2$ the constants are $\frac{R - \rho}{R + \rho}$ and $\frac{R + \rho}{R - \rho}$, as in N5 (@thm:harm-harnack). In $\mathbb{R}^3$ halfway to the boundary, $\rho = \frac{R}{2}$, they are $\frac29$ and $6$. In high dimensions the bounds are weaker. For $n = 10$ and $\rho = \frac{R}{2}$ the upper constant is $\frac32 \cdot 2^9 = 768$.
 
 ## Reflection
 
@@ -36,7 +36,7 @@ The function $V$ is continuous, since $v = 0$ on $I$. For $x_n < 0$ it is harmon
 So on the boundary of the upper half of the ball, $h$ and $V$ agree: on the round part by the choice of $h$, and on the flat part because both are $0$. Both are harmonic inside, and uniqueness on the half-ball gives $h = V$ there. The lower half is the same. So $V = h$ is harmonic near $a$.
 :::
 
-In particular $v$ is smooth up to the flat part $I$ of the boundary. We assumed only that it is continuous there.
+In particular $v$ is smooth up to the flat part $I$ of the boundary.
 
 ## The Kelvin transform
 

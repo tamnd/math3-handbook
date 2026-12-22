@@ -36,15 +36,15 @@ $$ \int_U v \Delta u \, dy = \int_{\partial U} (v \, \partial_\nu u - u \, \part
 which is the claim.
 :::
 
-If $u$ vanishes near $\partial U$, only the first integral remains, and the formula is @eq:pgn-delta again. If $u$ is harmonic, only the second one remains. Then $u$ is a sum of potentials of charges on the boundary and of their derivatives.
+If $u$ vanishes near $\partial U$, only the first integral remains, and the formula is @eq:pgn-delta again. If $u$ is harmonic, only the second one remains.
 
 ::: pitfall pit:pgn-too-many-data (The formula is not a solution)
-For harmonic $u$ the formula needs $u$ and $\partial_\nu u$ on the boundary. We are not free to choose both. By @cor:plp-uniqueness the values of $u$ already determine $u$, and so they determine $\partial_\nu u$. If we put two functions that do not fit together into the right side, the result is harmonic in $U$, but it does not have these boundary values.
+For harmonic $u$ the formula needs $u$ and $\partial_\nu u$ on the boundary. By @cor:plp-uniqueness the values of $u$ already determine $u$, and so they determine $\partial_\nu u$. If we put two functions that do not fit together into the right side, the result is harmonic in $U$, but it does not have these boundary values.
 :::
 
 ## The Green's function
 
-We want to remove $\partial_\nu u$, which we do not know. The idea is to replace $\Phi(y - x)$ by a function with the same singularity that is $0$ on the boundary.
+To remove the unknown $\partial_\nu u$, we replace $\Phi(y - x)$ by a function with the same singularity that is $0$ on the boundary.
 
 ::: definition def:pgn-green (Green's function of the Laplacian)
 Let $U$ be a bounded open set. Suppose that for each $x \in U$ there is a function $h_x$ that is continuous on $\bar U$, harmonic on $U$, and equal to $\Phi(y - x)$ for $y \in \partial U$. Then the **Green's function of the Laplacian** for $U$ is
@@ -76,7 +76,7 @@ Let $U$ be a bounded open set that has a Green's function $G$.
 
 @exr:pgn-symmetry asks for the proof. Part 1 follows from uniqueness for the Dirichlet problem, and part 2 from the maximum principle. Part 3 uses the second identity on $U$ without two small balls. If $U$ is not connected, a source in one component does not heat the others, and $G(x, y) = 0$ for $x$ and $y$ in different components.
 
-The symmetry has a surprising meaning. A source at $x$ makes the point $y$ as warm as the same source at $y$ would make $x$. This holds for each shape of $U$, even if $x$ lies in a narrow corner and $y$ in the middle.
+The symmetry has a surprising meaning. A source at $x$ makes the point $y$ as warm as the same source at $y$ would make $x$. This holds even if $x$ lies in a narrow corner and $y$ in the middle.
 
 For $n \ge 3$ the function $\Phi$ is positive on $\partial U$, so $h_x \ge 0$ and
 $$ 0 \le G(x, y) \le \Phi(y - x) . $$ {#eq:pgn-green-bound}

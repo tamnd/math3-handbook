@@ -4,7 +4,7 @@ title: Computing with kernels
 
 ## Poisson's integral on the sphere
 
-For the ball, the solution is an integral over the sphere, and we can compute it. In $\mathbb{R}^3$ we use the height $t$ and the angle $\phi$ around the axis, as for the means of Chapter 3. The heights are the nodes of a Gauss-Legendre rule, which is exact for polynomials of degree at most $2m - 1$. The angles are equally spaced. For data like those of the opening, which jump at the height $0$, we use one such rule on $[0, 1]$ and one on $[-1, 0]$.
+In $\mathbb{R}^3$ we use the height $t$ and the angle $\phi$ around the axis, as for the means of Chapter 3. The heights are the nodes of a Gauss-Legendre rule, which is exact for polynomials of degree at most $2m - 1$. The angles are equally spaced. For data like those of the opening, which jump at the height $0$, we use one such rule on $[0, 1]$ and one on $[-1, 0]$.
 
 ::: algorithm alg:pgn-poisson-sphere (Poisson's integral in the unit ball of $\mathbb{R}^3$)
 Input: a function $g$ on the unit sphere, a point $x$ with $|x| < 1$, and a number $m$. Output: an approximate value of the solution at $x$.
@@ -53,7 +53,7 @@ When $x$ is near the sphere, the kernel is a narrow peak of width about $1 - |x|
 
 ## Charges outside the region
 
-For other regions we have no kernel, but we can imitate the method of images. One image charge solved the problem for the ball. For a general region we place many charges outside and choose their sizes so that the potential fits the data on the boundary. This is the method of fundamental solutions [@fairweather1998].
+For other regions we have no kernel, but we can imitate the method of images. We place many charges outside and choose their sizes so that the potential fits the data on the boundary. This is the method of fundamental solutions [@fairweather1998].
 
 ::: algorithm alg:pgn-charges (Charges outside the region)
 Input: a bounded region $U \subset \mathbb{R}^3$, a function $g$ on $\partial U$, and numbers $k < p$. Output: a harmonic function on $U$ that is close to $g$ on $\partial U$.
@@ -119,7 +119,7 @@ Let $U$ be the ellipsoid with the center $0$ and the semi-axes $1$, $0.8$ and $0
 The two values come from two different systems of equations. They agree to more and more digits, as the symmetry of @prop:pgn-symmetry predicts. The potential without the boundary is $\Phi(b - a) = 0.1345$. The cold surface takes away $70$ percent of it. Inside, the error is much smaller than on the boundary, because the errors on the boundary have both signs and their means are small.
 :::
 
-Where should the charges lie? For the ball and one pole $a$ the answer is the image point, and one charge is enough. If the surface with the charges lies outside that image point, no charges can come close to the data $\Phi(y - a)$ with small numbers $q_j$. The potential of the charges is harmonic up to the surface, and $h_a$ is not. If the data extend to a harmonic function on the whole space, a larger surface is better. @exr:pgn-ellipsoid-square measures this.
+Where should the charges lie? For the ball and one pole $a$ the answer is the image point, and one charge is enough. If the surface with the charges lies outside that image point, no charges can come close to the data $\Phi(y - a)$ with small numbers $q_j$. The potential of the charges is harmonic up to the surface, and $h_a$ is not. If the data extend to a harmonic function on the whole space, a larger surface is better (@exr:pgn-ellipsoid-square).
 
 ::: check chk:pgn-computing
 1. The rule with $g = 1$ gives $0.23$ at some point $x$. What do you conclude?

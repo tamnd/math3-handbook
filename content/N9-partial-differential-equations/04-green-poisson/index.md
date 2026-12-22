@@ -8,9 +8,9 @@ A solid ball of radius $1$ has the upper half of its surface held at temperature
 A cut through the axis of the ball with the upper half of the surface at $1$ and the lower half at $0$. The curves join points of equal temperature. On the axis at height $\frac12$ the temperature is $0.8292$.
 :::
 
-Chapter 3 showed that the Dirichlet problem has at most one solution. It did not show that there is one. This chapter finds solutions. It starts from one function, the potential of a point charge. Sums of point charges solve $-\Delta u = f$ in the whole space. A second charge outside a region, placed with care, makes the potential vanish on the boundary. For the half-space and for the ball the place of the second charge is known exactly, and this gives an integral for the solution.
+Chapter 3 showed that the Dirichlet problem has at most one solution. It did not show that there is one. This chapter finds solutions. It starts from one function, the potential of a point charge. Sums of point charges solve $-\Delta u = f$ in the whole space. A second charge outside a region, placed with care, makes the potential vanish on the boundary. For the half-space and for the ball its place is known, and this gives an integral for the solution.
 
-For a general region there is no formula. Perron's method then builds the solution as the largest of all subharmonic functions below the data. It uses the formula for balls and nothing else about the region. The method always gives a harmonic function, but this function need not take the given boundary values. The last part of the chapter finds out when it does.
+For a general region there is no formula. Perron's method then builds the solution as the largest of all subharmonic functions below the data. The result is always harmonic, but it need not take the given boundary values. The last part of the chapter finds out when it does.
 
 ## Goals
 

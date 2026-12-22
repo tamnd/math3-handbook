@@ -27,7 +27,7 @@ $$ \int_{\partial B(0, r)} \partial_\nu \Phi \, dS = -1 \qquad \text{for each } 
 If $\Phi$ had an extension of class $C^2$ to the whole ball, the divergence theorem would give $0$ here. The whole flux comes from the point $0$.
 :::
 
-How large is $\Phi$ near $0$? By @prop:cvar-power-integrable, $|x|^{-a}$ is integrable near $0$ exactly for $a < n$. So $\Phi$ and $\nabla\Phi$ are [[locally-integrable-function|locally integrable]] on $\mathbb{R}^n$. The second derivatives have the size $|x|^{-n}$ and are not. This is the difficulty of the next theorem: we cannot put both derivatives of $\Delta$ on $\Phi$.
+By @prop:cvar-power-integrable, $|x|^{-a}$ is integrable near $0$ exactly for $a < n$. So $\Phi$ and $\nabla\Phi$ are [[locally-integrable-function|locally integrable]] on $\mathbb{R}^n$. The second derivatives have the size $|x|^{-n}$ and are not. So we cannot put both derivatives of $\Delta$ on $\Phi$.
 
 ## Poisson's equation
 
@@ -46,7 +46,7 @@ $$ \partial_i u(x) = \int \partial_i \Phi(z) \, f(x - z) \, dz , \qquad \partial
 :::
 
 ::: proof
-The plan has four steps. Put the first derivative on $f$. Move it to $\Phi$ by the divergence theorem outside a small ball. Put the second derivative on $f$. Then compute $\Delta u$, again outside a small ball. One derivative falls on $\Phi$ and one on $f$, so no second derivative of $\Phi$ is integrated near $0$.
+The plan: put the first derivative on $f$, and move it to $\Phi$ by the divergence theorem outside a small ball. Then put the second derivative on $f$. So no second derivative of $\Phi$ is integrated near $0$.
 
 *Step 1.* Fix $\rho > 0$ and let $|x| < \rho$. If $f(x - z) \ne 0$ or $\nabla f(x - z) \ne 0$, then $|x - z| \le R$, so $|z| < R' = R + \rho + 1$. Let $M$ be a bound for $|f|$ and $|\nabla f|$. As a function of $x_i$ the integrand $\Phi(z) f(x - z)$ has the derivative $\Phi(z) \, \partial_i f(x - z)$, and its absolute value is at most $M |\Phi(z)|$ for $|z| < R'$ and $0$ for other $z$. This bound is integrable and does not depend on $x$. By @thm:mct-parameter-derivative,
 $$ \partial_i u(x) = \int \Phi(z) \, \partial_i f(x - z) \, dz . $$ {#eq:pgn-first-derivative}
@@ -57,7 +57,7 @@ Apply the divergence theorem @eq:plp-divergence on $A_\varepsilon$ to the field 
 $$ \int_{A_\varepsilon} \Phi(z) \, \partial_i f(x - z) \, dz = \int_{A_\varepsilon} \partial_i \Phi(z) \, f(x - z) \, dz + \int_{|z| = \varepsilon} \Phi(z) f(x - z) \, \frac{z_i}{\varepsilon} \, dS(z) . $$
 The last integral is at most $M \cdot |\Phi(\varepsilon e_1)| \cdot n\omega_n \varepsilon^{n-1}$ in absolute value. This is $M \varepsilon |\log \varepsilon|$ for $n = 2$ and $\frac{M \varepsilon}{n - 2}$ for $n \ge 3$, and it tends to $0$ with $\varepsilon$. The other two integrals tend to the integrals over $\mathbb{R}^n$, by dominated convergence, since $\Phi$ and $\partial_i \Phi$ are integrable for $|z| < R'$. This is the first formula of @eq:pgn-derivatives.
 
-*Step 3.* In this formula $x$ appears only in $f$. As in step 1, the derivative of the integrand with respect to $x_j$ is at most $M |\nabla \Phi(z)|$ for $|z| < R'$ and $0$ for other $z$. This bound is integrable, and we get the second formula. The function $\partial_j f$ is continuous, and the same bound allows dominated convergence for $x_k \to x$. So the second derivatives of $u$ are continuous. The first derivatives and $u$ are continuous for the same reason.
+*Step 3.* In this formula $x$ appears only in $f$. As in step 1, the derivative of the integrand with respect to $x_j$ is at most $M |\nabla \Phi(z)|$ for $|z| < R'$ and $0$ for other $z$. This bound is integrable, and we get the second formula. The function $\partial_j f$ is continuous, and the same bound allows dominated convergence for $x_k \to x$. So the second derivatives of $u$ are continuous. So are the first derivatives and $u$.
 
 *Step 4.* Take $j = i$ in @eq:pgn-derivatives and add:
 $$ \Delta u(x) = \int \nabla\Phi(z) \cdot (\nabla f)(x - z) \, dz = \lim_{\varepsilon \to 0} \int_{A_\varepsilon} \nabla\Phi(z) \cdot (\nabla f)(x - z) \, dz . $$
@@ -66,15 +66,15 @@ $$ \int_{A_\varepsilon} \nabla\Phi(z) \cdot (\nabla f)(x - z) \, dz = -\frac{1}{
 Since $f$ is continuous, the mean $M_f(x, \varepsilon)$ tends to $f(x)$. So $\Delta u(x) = -f(x)$.
 :::
 
-The proof needs $f$ of class $C^1$ to put a derivative on it. For $f$ that is only continuous, $u$ is of class $C^1$, but second derivatives need not exist. [@gilbargtrudinger2001, Chapter 4] has an example, and it also shows that a Hölder condition on $f$ is enough.
+For $f$ that is only continuous, $u$ is of class $C^1$, but second derivatives need not exist. [@gilbargtrudinger2001, Chapter 4] has an example, and it also shows that a Hölder condition on $f$ is enough.
 
-Is $u$ the only solution? Two solutions differ by a harmonic function, so there are many. For $n \ge 3$ the potential satisfies $u(x) \to 0$ as $|x| \to \infty$, since $\Phi(x - y) \to 0$ uniformly for $|y| \le R$. A harmonic function on $\mathbb{R}^n$ that tends to $0$ at infinity is bounded, and @cor:plp-liouville shows that it is $0$. So for $n \ge 3$ the Newtonian potential is the only solution that tends to $0$. For $n = 2$ it behaves like $-\frac{1}{2\pi} \big( \int f \, dy \big) \log |x|$ for large $|x|$.
+Two solutions differ by a harmonic function, so there are many. For $n \ge 3$ the potential satisfies $u(x) \to 0$ as $|x| \to \infty$, since $\Phi(x - y) \to 0$ uniformly for $|y| \le R$. A harmonic function on $\mathbb{R}^n$ that tends to $0$ at infinity is bounded, and @cor:plp-liouville shows that it is $0$. So for $n \ge 3$ the Newtonian potential is the only solution that tends to $0$. For $n = 2$ it behaves like $-\frac{1}{2\pi} \big( \int f \, dy \big) \log |x|$ for large $|x|$.
 
 ## The meaning of $-\Delta \Phi = \delta$
 
 Let $\varphi \in C_c^\infty(\mathbb{R}^n)$, a smooth function that vanishes outside a ball. Put $f(z) = \varphi(-z)$. Both derivatives of $\Delta$ can go on $f$ in the way of step 1, so $\Delta u(0) = \int \Phi(z) \, \Delta\varphi(z) \, dz$. By @thm:pgn-newtonian this is $-f(0)$. Hence
 $$ \int_{\mathbb{R}^n} \Phi(z) \, \big( {-\Delta \varphi}(z) \big) \, dz = \varphi(0) \qquad \text{for all } \varphi \in C_c^\infty(\mathbb{R}^n) . $$ {#eq:pgn-delta}
-This is the exact meaning of the short formula $-\Delta \Phi = \delta$. Outside $0$ the function is harmonic, and all of its Laplacian sits at the point $0$ with the total mass $1$. N7 defines derivatives of distributions, and there $E = -\Phi$ is a [[pde-fundamental-solution]] of $\Delta$. We need only @eq:pgn-delta.
+This is the exact meaning of the short formula $-\Delta \Phi = \delta$. N7 defines derivatives of distributions, and there $E = -\Phi$ is a [[pde-fundamental-solution]] of $\Delta$.
 
 ## A uniform ball
 
