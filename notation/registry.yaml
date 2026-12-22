@@ -8531,3 +8531,16 @@ symbols:
     meaning: the constraint force m x'' - F along a motion
     concept: constraint-force
     volume: C8
+  # C8 Classical Mechanics, Chapter 4
+  - latex: 'T_0'
+    meaning: the matrix of the kinetic energy at an equilibrium, in the quadratic part T_2(v) = v . T_0 v / 2
+    concept: normal-mode
+    volume: C8
+  - latex: 'U_0'
+    meaning: the matrix of the second derivatives of the potential energy at an equilibrium, in the quadratic part U_2(q) = q . U_0 q / 2
+    concept: normal-mode
+    volume: C8
+  - latex: '\nu_k'
+    meaning: the normal frequency of the mode k, the square root of the positive root lambda_k of det(U_0 - lambda T_0) = 0
+    concept: normal-frequency
+    volume: C8

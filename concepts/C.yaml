@@ -4324,3 +4324,59 @@
     vi: lực Coriolis
   home: C8/02-lagrangian-mechanics/06-lagm-rotating
   prerequisites: [lagrange-equations, cross-product]
+- id: lagrange-dirichlet-theorem
+  term:
+    en: Lagrange-Dirichlet theorem
+    vi: định lý Lagrange-Dirichlet
+  home: C8/04-small-oscillations/01-sosc-opening
+  prerequisites: [natural-mechanical-system, lyapunov-function]
+- id: normal-mode
+  term:
+    en: normal mode
+    vi: dao động chuẩn
+  forms:
+    en: [normal modes]
+  home: C8/04-small-oscillations/03-sosc-normal-modes
+  prerequisites: [linearization, quadratic-form, positive-definite]
+- id: normal-frequency
+  term:
+    en: normal frequency
+    vi: tần số chuẩn
+  forms:
+    en: [normal frequencies, characteristic frequency, characteristic frequencies]
+  home: C8/04-small-oscillations/03-sosc-normal-modes
+  prerequisites: [normal-mode]
+- id: zero-mode
+  term:
+    en: zero mode
+    vi: dao động không
+  forms:
+    en: [zero modes]
+  home: C8/04-small-oscillations/03-sosc-normal-modes
+  prerequisites: [normal-mode]
+- id: coupled-oscillators
+  term:
+    en: coupled oscillators
+    vi: các dao động tử ghép
+  forms:
+    en: [coupled oscillator]
+  home: C8/04-small-oscillations/04-sosc-examples
+  prerequisites: [normal-mode]
+- id: beats
+  term:
+    en: beats
+    vi: hiện tượng phách
+  home: C8/04-small-oscillations/04-sosc-examples
+  prerequisites: [coupled-oscillators]
+- id: parametric-resonance
+  term:
+    en: parametric resonance
+    vi: cộng hưởng tham số
+  home: C8/04-small-oscillations/07-sosc-parametric
+  prerequisites: [resonance, hill-equation, monodromy-matrix]
+- id: kapitza-pendulum
+  term:
+    en: Kapitza pendulum
+    vi: con lắc Kapitza
+  home: C8/04-small-oscillations/07-sosc-parametric
+  prerequisites: [parametric-resonance, floquet-multiplier]
