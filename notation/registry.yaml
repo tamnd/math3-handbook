@@ -679,6 +679,8 @@ symbols:
         meaning: a lattice in \mathbb{R}^n, the integer combinations of a basis
       - scope: N11/06-schauder-estimates
         meaning: a bound for the norms of the coefficients of an operator in a Hölder space
+      - scope: N11/07-lp-estimates
+        meaning: a bound for the coefficients of lower order of an operator
   - latex: '\mathbf{x}^{\mathsf T}A\mathbf{x}'
     meaning: the quadratic form of a symmetric matrix A, its energy at x
     concept: quadratic-form
@@ -1364,6 +1366,8 @@ symbols:
         meaning: the factor of relaxation
       - scope: T2/09-cyclotomic-fields
         meaning: the root of unity e^{2 pi i/3}, zeta_3
+      - scope: N11/07-lp-estimates
+        meaning: the modulus of continuity of the leading coefficients
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -2639,6 +2643,8 @@ symbols:
         meaning: the energy of a curve c, half the integral of the square of its speed, as E(c)
       - scope: A10/03-resolutions
         meaning: 'the injective hull of a module M, as E(M)'
+      - scope: N11/08-eigenvalue-problems
+        meaning: the energy of the Allen-Cahn equation, as E(u)
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3179,6 +3185,8 @@ symbols:
         meaning: the eigenfunction for the Dirichlet eigenvalue number k, with norm 1, as \varphi_k
       - scope: G7/08-divisors-riemann-roch
         meaning: the map of a curve to a projective space given by a basis of L(D), as \varphi_D
+      - scope: N11/08-eigenvalue-problems
+        meaning: an eigenfunction for the eigenvalue number k, as \varphi_k
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -4023,6 +4031,8 @@ symbols:
         meaning: the energy of v, whose minimum is the weak solution, as J(v)
       - scope: N11/06-schauder-estimates
         meaning: the integral over E of the squared distance of g to its mean, as J(g, E)
+      - scope: N11/08-eigenvalue-problems
+        meaning: the energy whose critical points are the solutions of the equation with the power p - 1, as J(w)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -4758,6 +4768,8 @@ symbols:
         meaning: the k-th eigenvalue of a covariance function
       - scope: N9/07-separation-eigenfunctions
         meaning: the Dirichlet eigenvalue number k, in increasing order with repetition, as \lambda_k
+      - scope: N11/08-eigenvalue-problems
+        meaning: the eigenvalue number k of a symmetric elliptic operator, in increasing order with repetition, as \lambda_k
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -4777,6 +4789,8 @@ symbols:
         meaning: the group mu_K of the roots of unity in a number field K
       - scope: C6/04-filters
         meaning: 'the weights of Lagrange''s formula on the reference, one over the product of the differences'
+      - scope: N11/08-eigenvalue-problems
+        meaning: the Neumann eigenvalue number k, in increasing order with repetition, as \mu_k
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -5274,6 +5288,8 @@ symbols:
         meaning: the largest multiple that is needed in Hurwitz's division lemma
       - scope: N11/01-sobolev-spaces
         meaning: the trace operator, which gives the boundary values of a Sobolev function
+      - scope: N11/07-lp-estimates
+        meaning: the operator that takes f to a second derivative of the solution u of -Laplace u = f
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -7547,6 +7563,8 @@ symbols:
         meaning: 'a martingale in continuous time, or the process of the maximum of a Brownian motion'
       - scope: G7/08-divisors-riemann-roch
         meaning: a finitely generated field of transcendence degree 1 over k
+      - scope: N11/07-lp-estimates
+        meaning: a bound for a mean oscillation or the constant of a reverse Hölder inequality
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -8064,6 +8082,8 @@ symbols:
         meaning: the kick strength of the rotor
       - scope: G7/08-divisors-riemann-roch
         meaning: a canonical divisor of a curve
+      - scope: N11/07-lp-estimates
+        meaning: the kernel of T, a second derivative of the fundamental solution
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -8568,6 +8588,8 @@ symbols:
     local:
       - scope: T2/08-quadratic-fields
         meaning: the i-th genus character of the narrow classes of a quadratic field, as \psi_i
+      - scope: N11/08-eigenvalue-problems
+        meaning: an eigenfunction for the Neumann eigenvalue number k, as \psi_k
   - latex: '\phi_{.}'
     meaning: the polynomial phi_n = x psi_n^2 - psi_{n+1} psi_{n-1}, the numerator of x(nP)
     concept: division-polynomial
@@ -9315,6 +9337,8 @@ symbols:
         meaning: 'the ratio of neighboring taps of the Wiener filter in the example, 0.626789'
       - scope: T3/02-zeta-critical-strip
         meaning: a nontrivial zero of the zeta function
+      - scope: N11/08-eigenvalue-problems
+        meaning: the density of a membrane, a function between two positive bounds
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -9360,6 +9384,8 @@ symbols:
         meaning: the mean number of children
       - scope: N8/12-applications-to-differential-equations
         meaning: a Fourier multiplier, a function on R^n
+      - scope: N11/07-lp-estimates
+        meaning: the multiplier of T, a function of the direction of the frequency
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -10730,6 +10756,9 @@ symbols:
     meaning: the flow of a Hamiltonian field when H does not depend on t
     concept: phase-space
     volume: C8
+    local:
+      - scope: N11/08-eigenvalue-problems
+        meaning: the map that moves each point x to x + tV(x)
   - latex: '\operatorname{vol}'
     meaning: the Liouville volume of a region of a phase space
     concept: liouville-volume
@@ -10812,6 +10841,9 @@ symbols:
   - latex: 'U_t'
     meaning: the surplus of an insurer at the time t
     volume: P4
+    local:
+      - scope: N11/08-eigenvalue-problems
+        meaning: the image of the domain U under the map that moves each point x to x + tV(x)
   # C9 Cryptography, Chapter 1
   - latex: '(\mathrm{Gen}, \mathrm{Enc}, \mathrm{Dec})'
     macro: '(\mathrm{Gen}, \mathrm{Enc}, \mathrm{Dec})'
@@ -12486,6 +12518,25 @@ symbols:
     meaning: the area integral of f
     concept: square-function
     volume: N13
+  # N11 Elliptic Equations, Chapter 7
+  - latex: 'f_Q'
+    meaning: the mean of f over the cube Q
+    concept: stopping-cubes
+    volume: N11
+    local:
+      - scope: N13/07-bmo
+        meaning: the mean of f over the cube Q, as f_Q
+  # N11 Elliptic Equations, Chapter 8
+  - latex: '\langle ., . \rangle_\rho'
+    meaning: the integral of the product of two functions with the density rho
+    volume: N11
+  - latex: '\lambda_1(.)'
+    meaning: the principal eigenvalue of an elliptic operator L, as \lambda_1(L)
+    concept: principal-eigenvalue
+    volume: N11
+  - latex: '2^*'
+    meaning: the Sobolev exponent 2n/(n - 2) of the exponent 2, infinite for n at most 2
+    volume: N11
   # N13 Harmonic Analysis, Chapter 6
   - latex: '\mathcal{M}_p'
     meaning: the space of the multipliers on L^p, with their norm
