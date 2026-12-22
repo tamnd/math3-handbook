@@ -30,6 +30,20 @@ Input: $n \ge 1$ and $1 \le d \le n$. Output: a binary code of length $n$ with a
 :::
 
 ```go file=examples/D5/bounds/bounds.go region=lexicode
+var code []uint64
+for x := uint64(0); x < 1<<n; x++ {
+    keep := true
+    for _, c := range code {
+        if bits.OnesCount64(x^c) < d {
+            keep = false
+            break
+        }
+    }
+    if keep {
+        code = append(code, x)
+    }
+}
+return code
 ```
 
 The program compares each of the $2^n$ words with at most $|C|$ codewords. For $n = 7$ and $d = 3$ it returns 16 words. They form a linear code, and the code has the parameters of the Hamming code of A1. For $n = 8$ and $d = 4$ it also returns 16 words, the largest possible number. But a greedy code can be too small. For $n = 9$ and $d = 5$ the program finds 4 words, while $A_2(9, 5) = 6$.
@@ -51,7 +65,7 @@ then there is an $[n, k]_q$ code with minimum distance at least $d$.
 ::: proof
 Put $r = n - k$, so $1 \le r \le n - 1$. We choose columns $h_1, \dots, h_n$ in $\mathbb{F}_q^r$ so that no $h_i$ is a linear combination of $d - 2$ or fewer earlier columns.
 
-Take the $r$ unit vectors first. They are independent, so they satisfy the condition. Now let $r < i \le n$, and suppose that $h_1, \dots, h_{i-1}$ are chosen. A combination of at most $d - 2$ of them is given by its $i - 1$ coefficients, a word of length $i - 1$ and weight at most $d - 2$. There are $V_q(i - 1, d - 2) \le V_q(n - 1, d - 2) < q^r$ such words. So the combinations do not fill $\mathbb{F}_q^r$, and we can choose $h_i$ outside.
+Take the $r$ unit vectors first. They are independent, so they satisfy the condition. Now let $r < i \le n$, and suppose that $h_1, \dots, h_{i-1}$ are chosen. A combination of at most $d - 2$ of them is given by its $i - 1$ coefficients, a word of length $i - 1$ and weight at most $d - 2$. There are $V_q(i - 1, d - 2) \le V_q(n - 1, d - 2) < q^r$ such words. So the combinations do not fill $\mathbb{F}_q^r$, and we can choose $h_i$ outside (@fig:cbd-varshamov).
 
 Suppose that some $d - 1$ or fewer of the columns are dependent. Then in a relation between them the last column with a nonzero coefficient is a combination of at most $d - 2$ earlier ones, which is impossible. So every $d - 1$ columns are independent. The matrix $H$ with these columns has rank $r$, because of the unit vectors. So it is a check matrix of an $[n, k]_q$ code, and by @thm:lcod-columns its minimum distance is at least $d$.
 :::

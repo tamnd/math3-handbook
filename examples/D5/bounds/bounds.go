@@ -56,11 +56,10 @@ func GilbertVarshamov(q, n, d int) *big.Int {
 	return quo
 }
 
-// region lexicode
-
 // Lexicode goes through the binary words of length n in increasing order and
 // keeps each word at distance at least d from all words kept before.
 func Lexicode(n, d int) []uint64 {
+	// region lexicode
 	var code []uint64
 	for x := uint64(0); x < 1<<n; x++ {
 		keep := true
@@ -75,9 +74,8 @@ func Lexicode(n, d int) []uint64 {
 		}
 	}
 	return code
+	// endregion
 }
-
-// endregion
 
 // region varshamov
 
@@ -155,8 +153,6 @@ func Entropy(q int, x float64) float64 {
 	return sum / math.Log(float64(q))
 }
 
-// region curves
-
 // Curves holds the limits of the bounds at one relative distance.
 type Curves struct {
 	GV                                 float64 // lower bound
@@ -166,6 +162,7 @@ type Curves struct {
 
 // CurvesAt returns the curves for 0 < delta < 1 - 1/q.
 func CurvesAt(q int, delta float64) Curves {
+	// region curves
 	theta := 1 - 1/float64(q)
 	c := Curves{
 		GV:        1 - Entropy(q, delta),
@@ -179,9 +176,8 @@ func CurvesAt(q int, delta float64) Curves {
 		c.MRRW = Entropy(2, 0.5-math.Sqrt(delta*(1-delta)))
 	}
 	return c
+	// endregion
 }
-
-// endregion
 
 // LargestCode returns a largest set of binary words of length n with all
 // distances at least d, for n <= 9. We may shift a code, so it contains 0. The

@@ -8526,7 +8526,7 @@ symbols:
   # D5 Coding Theory, Chapter 4
   - latex: 'A_q(., .)'
     meaning: the largest number of words in a code of length n over q letters with all distances at least d, as A_q(n, d)
-    concept: block-code
+    concept: singleton-bound
     volume: D5
   - latex: '\alpha_q(.)'
     meaning: the best rate of arbitrarily long codes over q letters with relative distance at least delta

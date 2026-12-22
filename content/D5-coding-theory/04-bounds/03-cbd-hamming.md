@@ -11,7 +11,7 @@ This is the **Hamming bound**, or sphere packing bound.
 :::
 
 ::: proof
-Let $C$ be a code with $M = A_q(n, d)$ words and all distances at least $d$. Suppose that a word $y$ lies in the balls of radius $t$ around two different codewords $c$ and $c'$. Then $d(c, c') \le d(c, y) + d(y, c') \le 2t \le d - 1$ by the triangle inequality, which is impossible. So the $M$ balls are disjoint. Each has $V_q(n, t)$ words, and together they have at most $q^n$ words.
+Let $C$ be a code with $M = A_q(n, d)$ words and all distances at least $d$. Suppose that a word $y$ lies in the balls of radius $t$ around two different codewords $c$ and $c'$. Then $d(c, c') \le d(c, y) + d(y, c') \le 2t \le d - 1$ by the triangle inequality, which is impossible. So the $M$ balls are disjoint, as in @fig:cbd-hamming. Each has $V_q(n, t)$ words, and together they have at most $q^n$ words.
 :::
 
 ::: figure fig:cbd-hamming {fig=d5-cbd-hamming width=0.7}

@@ -38,13 +38,13 @@ As $n \to \infty$ the last term tends to 0, and $h_q$ is continuous, so the righ
 *Plotkin.* We have $(d - 1)/\theta < \delta n/\theta < n$, so @eq:cbd-plotkin-short holds with $m > (d - 1)/\theta - 1 \ge \delta n/\theta - 3$, because $d \ge \delta n$ and $1/\theta \le 2$. So $\frac{1}{n} \log_q A_q(n, d) \le 1 - \delta/\theta + (\log_q n + 3)/n$, and the last term tends to 0.
 :::
 
-The lower bound is true for every length, with no error term. The upper bounds have error terms, because the rate of a short code can lie above the limit curve. The $[7, 4, 3]$ code has $\delta = 3/7$ and $R = 4/7 \approx 0.571$, while $1 - 2\delta = 1/7$.
+@fig:cbd-asymptotic shows the bounds for $q = 2$. The lower bound is true for every length, with no error term. The upper bounds have error terms, because the rate of a short code can lie above the limit curve. The $[7, 4, 3]$ code has $\delta = 3/7$ and $R = 4/7 \approx 0.571$, while $1 - 2\delta = 1/7$.
 
 ::: figure fig:cbd-asymptotic {fig=d5-cbd-asymptotic width=1}
 The bounds for long binary codes. The curve of $\alpha_2$ lies between the thick curve and the lowest of the other curves. Codes exist in the shaded region. The dashed curve and the dash-dot curve are stated below without proof.
 :::
 
-For $q = 2$ the Hamming bound is better than the Plotkin bound for small $\delta$, and the two curves cross at $\delta \approx 0.313$ (@fig:cbd-asymptotic). The Singleton bound is above the Plotkin line for every $q$, since $\theta < 1$. For large $q$ the difference is small.
+For $q = 2$ the Hamming bound is better than the Plotkin bound for small $\delta$, and the two curves cross at $\delta \approx 0.313$. The Singleton bound is above the Plotkin line for every $q$, since $\theta < 1$. For large $q$ the difference is small.
 
 ## Better upper bounds
 
@@ -83,6 +83,19 @@ Input: $q \ge 2$ and $0 < \delta < \theta$. Output: the lower bound and the uppe
 :::
 
 ```go file=examples/D5/bounds/bounds.go region=curves
+theta := 1 - 1/float64(q)
+c := Curves{
+    GV:        1 - Entropy(q, delta),
+    Singleton: 1 - delta,
+    Hamming:   1 - Entropy(q, delta/2),
+    Plotkin:   1 - delta/theta,
+    Elias:     1 - Entropy(q, theta-math.Sqrt(theta*(theta-delta))),
+    MRRW:      math.NaN(),
+}
+if q == 2 {
+    c.MRRW = Entropy(2, 0.5-math.Sqrt(delta*(1-delta)))
+}
+return c
 ```
 
 ## Asymptotically good codes

@@ -26,7 +26,7 @@ The binary case of the first family is the family of A1, and the second family c
 
 ## Explicit good codes
 
-By @prop:cbd-random-good we could search for good codes, but the number of linear codes grows too fast for this. We want a rule that gives the code of length $n$ in a number of steps polynomial in $n$. In 1972 J. Justesen gave such a rule: from Reed-Solomon codes he built binary codes of every rate $R$ with $0 < R < 1$ whose relative distance stays away from 0 [@justesen1972]. Section 7.6 builds them and proves that they are good. In Part IV the expander codes give good codes with a decoder that runs in linear time.
+By @prop:cbd-random-good we could search for good codes, but the number of linear codes grows too fast for this. We want a rule that gives the code of length $n$ in a time polynomial in $n$. In 1972 J. Justesen gave such a rule: from Reed-Solomon codes he built binary codes of every rate $R$ with $0 < R < 1$ whose relative distance stays away from 0 [@justesen1972]. Section 7.6 builds them and proves that they are good. In Part IV the expander codes give good codes with a decoder that runs in linear time.
 
 ## Is the lower bound the truth?
 
