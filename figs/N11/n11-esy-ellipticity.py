@@ -38,8 +38,8 @@ def level(t, c, a0, a1, n=240):
     return out + ([run] if run else [])
 
 
-ALT = ("Two planes with thick horizontal and vertical axes, marked rank 1. (a) Ellipses around the origin, longer in the "
-       "direction from upper left to lower right. (b) Hyperbolas. Two shaded sectors, at the upper left and the lower "
+ALT = ("Two planes with thick horizontal and vertical axes, marked rank 1. (a) Ellipses around the origin, longer in "
+       "the direction from upper left to lower right. (b) Hyperbolas. Two shaded sectors, at the upper left and the lower "
        "right, are marked as negative. The axes do not meet the sectors except at the origin.")
 
 

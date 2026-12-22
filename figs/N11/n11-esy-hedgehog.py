@@ -12,12 +12,13 @@ for T in range(12):
     assert abs(X / math.hypot(X, Y) - (X / 1000) / math.hypot(X / 1000, Y / 1000)) < 1e-12
 RINGS = [(0.04, 8), (0.30, 12), (0.56, 20), (0.82, 28)]
 
-ALT = ("(a) Arrows in a disk. They all point away from the center and have the same length. (b) The cosine curve over one full "
-       "turn: it falls from 1 at 0 to -1 at the angle pi and rises to 1 again.")
+ALT = ("(a) Arrows in a disk. They all point away from the center and have the same length. (b) The cosine curve "
+       "over one full turn: it falls from 1 at 0 to -1 at the angle pi and rises to 1 again.")
 
 
-@figure("n11-esy-hedgehog", size=(FULL * 0.95, 2.5), panels=2, aspect=("equal", "auto"), alt=ALT)
+@figure("n11-esy-hedgehog", size=(FULL * 0.95, 2.5), panels=2, aspect="auto", alt=ALT)
 def draw(one, two):
+    one.aspect = "equal"
     one.view(-1.06, 1.06, -1.06, 1.06)
     for r, m in RINGS:
         for k in range(m):

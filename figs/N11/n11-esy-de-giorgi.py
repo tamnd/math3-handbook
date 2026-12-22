@@ -16,13 +16,14 @@ RINGS = [(0.03, 6), (0.29, 10), (0.55, 16), (0.81, 24)]
 LEN = [SCALE * r ** (1 - G) for r, _ in RINGS]
 assert all(a > b for a, b in zip(LEN, LEN[1:]))
 
-ALT = ("(a) Arrows in a disk. They all point away from the center, and they are a little longer near the center. (b) A curve "
-       "over the interval from 0 to 1. It is 1 at the right end and rises to infinity at 0. A dashed line goes from 0 "
+ALT = ("(a) Arrows in a disk. They all point away from the center, and they are a little longer near the center. "
+       "(b) A curve over the interval from 0 to 1. It is 1 at the right end and rises to infinity at 0. A dashed line goes from 0 "
        "to the same right end.")
 
 
-@figure("n11-esy-de-giorgi", size=(FULL * 0.95, 2.5), panels=2, aspect=("equal", "auto"), alt=ALT)
+@figure("n11-esy-de-giorgi", size=(FULL * 0.95, 2.5), panels=2, aspect="auto", alt=ALT)
 def draw(one, two):
+    one.aspect = "equal"
     one.view(-1.06, 1.06, -1.06, 1.06)
     one.circle((0, 0), 1, color="muted", width=0.7)
     for (r, m), d in zip(RINGS, LEN):

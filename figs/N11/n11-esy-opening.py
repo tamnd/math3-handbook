@@ -1,7 +1,7 @@
 """N11, Chapter 12, fig:esy-opening. A plate of 3 x 1, held at the left and pulled down at the right, before and after.
 
-Plane elasticity with linear elements on 48 x 16 squares, each cut into two triangles, for lambda = mu = 1 and a constant
-force on the right side. The displacement is enlarged so that the largest one is 0.9. The program checks the balance of
+Plane elasticity with linear elements on 48 x 16 squares, each cut into two triangles, for lambda = mu = 1 and a
+constant force on the right side. The displacement is enlarged so that the largest one is 0.9. The program checks the balance of
 the forces and that points move to the left, to the right and down.
 """
 

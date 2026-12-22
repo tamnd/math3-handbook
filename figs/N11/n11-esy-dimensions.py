@@ -1,4 +1,4 @@
-"""N11, Chapter 12, fig:esy-dimensions. The bounds n - 2 and n - 3 for the dimension of the singular set, n = 2, ..., 7."""
+"""N11, Chapter 12, fig:esy-dimensions. The bounds n - 2 and n - 3 for the dimension of the singular set."""
 
 from mhb.figlib import FULL, figure
 
@@ -7,8 +7,8 @@ UPPER = {n: n - 2 for n in NS}
 SPHERE = {n: n - 3 for n in NS if n >= 3}       # for n = 2 the set is empty
 assert UPPER[3] == 1 and SPHERE[3] == 0 and 2 not in SPHERE
 
-ALT = ("Points over n = 2 to 7. The hollow points lie on the line n - 2, from 0 to 5. The filled points lie on the line "
-       "n - 3, from 0 at n = 3 to 4 at n = 7.")
+ALT = ("Points over n = 2 to 7. The hollow points lie on the line n - 2, from 0 to 5. The filled points lie on the "
+       "line n - 3, from 0 at n = 3 to 4 at n = 7.")
 
 
 @figure("n11-esy-dimensions", size=(FULL * 0.8, 2.3), aspect="auto", alt=ALT)
