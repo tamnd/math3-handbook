@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="188.09pt" viewBox="0 0 359 188.09">
 <!-- figure n11-edg-opening from figs/N11/n11-edg-opening.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-edg-opening", "source": "figs/N11/n11-edg-opening.py", "function": "draw", "labels": [], "sha256": "8880e02b0baee19c6066fa19d82618ccf61d70e61ddcae0ec59fbe2f703ba6e3", "alt": "Two squares. (a) A random pattern of white and shaded small squares, 16 in a row. (b) The same pattern in pale with 19 lines that go from the lower side to the upper side. The lines have corners at the edges of the grains. They lie close together in white grains and far apart in shaded ones."}</metadata>
+<metadata id="m3-figure">{"name": "n11-edg-opening", "source": "figs/N11/n11-edg-opening.py", "function": "draw", "labels": [], "sha256": "7f1e41fa0d35eba31e34f0e4459e93316c3a23b0891825a6754cf351bd9ecd79", "alt": "Two squares. (a) A random pattern of white and shaded small squares, 16 in a row. (b) The same pattern in pale with 19 lines that go from the lower side to the upper side. The lines have corners at the edges of the grains. They lie close together in white grains and far apart in shaded ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

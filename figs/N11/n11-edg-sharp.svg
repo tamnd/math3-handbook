@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="178.53pt" viewBox="0 0 339.92 178.53">
 <!-- figure n11-edg-sharp from figs/N11/n11-edg-sharp.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-edg-sharp", "source": "figs/N11/n11-edg-sharp.py", "function": "draw", "labels": [], "sha256": "4af69defb157501cd0c37aeb92dc6f6bc8a78dfdcdcb07e8a1ae91abe85ed262", "alt": "Two discs. (a) Level lines of the solution: the vertical diameter, and on each side curves from the circle that bend toward the center and go back to the circle. Many of them come close to the center. (b) Long thin ellipses on three circles around the center. All point to the center."}</metadata>
+<metadata id="m3-figure">{"name": "n11-edg-sharp", "source": "figs/N11/n11-edg-sharp.py", "function": "draw", "labels": [], "sha256": "f116f8fb51bc1b1be2f6b2ff19e52f3c6d062de44807d99ed1d50563144c5a67", "alt": "Two discs. (a) Level lines of the solution: the vertical diameter, and on each side curves from the circle that bend toward the center and go back to the circle. Many of them come close to the center. (b) Long thin ellipses on three circles around the center. All point to the center."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

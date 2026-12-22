@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.95pt" height="118.89pt" viewBox="0 0 339.95 118.89">
 <!-- figure n11-edg-density from figs/N11/n11-edg-density.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-edg-density", "source": "figs/N11/n11-edg-density.py", "function": "draw", "labels": [], "sha256": "9bded54a1bc3ea31ae00fe0db551a128d1372b9fde00c55373b1098104d5bc87", "alt": "Three squares with a point x in the middle and two dashed circles around it. (a) The shaded domain is a wedge to the right of x. (b) The shaded domain is a thin spike to the right of x. (c) The domain is everything except a white thin spike to the right of x."}</metadata>
+<metadata id="m3-figure">{"name": "n11-edg-density", "source": "figs/N11/n11-edg-density.py", "function": "draw", "labels": [], "sha256": "f1007e778171101b3ad95bb5ad1646e0ba0f6cbca12772bbc15b0840d3adb971", "alt": "Three squares with a point x in the middle and two dashed circles around it. (a) The shaded domain is a wedge to the right of x. (b) The shaded domain is a thin spike to the right of x. (c) The domain is everything except a white thin spike to the right of x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

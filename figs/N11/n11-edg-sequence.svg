@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.38pt" height="162.72pt" viewBox="0 0 260.38 162.72">
 <!-- figure n11-edg-sequence from figs/N11/n11-edg-sequence.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-edg-sequence", "source": "figs/N11/n11-edg-sequence.py", "function": "draw", "labels": [], "sha256": "1b743ccf9944c68a6f2caba5e3de2b8fb7cffd119ac6aac4fc98c71685d047a3", "alt": "Three sequences that start together on a logarithmic axis. The middle one falls along a straight line. The lower one leaves the line after five steps and drops to 10^-8. The upper one falls at first, turns after five steps and goes up above 10."}</metadata>
+<metadata id="m3-figure">{"name": "n11-edg-sequence", "source": "figs/N11/n11-edg-sequence.py", "function": "draw", "labels": [], "sha256": "f993de030a9728e6ffd374c93e5c2f308ca5baf11a193989e658a3ae81dac065", "alt": "Three sequences that start together on a logarithmic axis. The middle one falls along a straight line. The lower one leaves the line after five steps and drops to 10^-8. The upper one falls at first, turns after five steps and goes up above 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

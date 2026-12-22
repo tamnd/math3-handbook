@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.84pt" height="162.35pt" viewBox="0 0 331.84 162.35">
 <!-- figure n11-edg-isoperimetric from figs/N11/n11-edg-isoperimetric.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-edg-isoperimetric", "source": "figs/N11/n11-edg-isoperimetric.py", "function": "draw", "labels": [], "sha256": "8b5a0d156dbcc63fb59ba45edad141692341e9c9a4a2ae48452f44a02e8aad61", "alt": "(a) A disc with a shaded wavy strip M from the lower side to the upper side. P is the part on the left and Q the part on the right. A dashed horizontal diameter. (b) The graph along the diameter: low on the left, a climb from k to l over the shaded strip M, high on the right."}</metadata>
+<metadata id="m3-figure">{"name": "n11-edg-isoperimetric", "source": "figs/N11/n11-edg-isoperimetric.py", "function": "draw", "labels": [], "sha256": "1760ff4e2b5783e6180766bd8df5e1bc67911e499c695e1cc6e6969f61ce9db7", "alt": "(a) A disc with a shaded wavy strip M from the lower side to the upper side. P is the part on the left and Q the part on the right. A dashed horizontal diameter. (b) The graph along the diameter: low on the left, a climb from k to l over the shaded strip M, high on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

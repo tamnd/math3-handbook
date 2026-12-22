@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.65pt" height="180.42pt" viewBox="0 0 319.65 180.42">
 <!-- figure n11-edg-powers from figs/N11/n11-edg-powers.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-edg-powers", "source": "figs/N11/n11-edg-powers.py", "function": "draw", "labels": [], "sha256": "51b5358fb5f021ee0d486065d20063d350312edd2b66e7d5f7480aa52331a478", "alt": "An increasing curve from 1 at p = minus infinity to 16 at p = infinity. The points at -p_0 and p_0 near the middle are marked. An arrow goes from -p_0 to the left end and one from p_0 to the right end. A short bridge joins the two points."}</metadata>
+<metadata id="m3-figure">{"name": "n11-edg-powers", "source": "figs/N11/n11-edg-powers.py", "function": "draw", "labels": [], "sha256": "a78fcb0b256d439e62077068ca674d1bc3f63e5e26a6f7239591830dd83ae277", "alt": "An increasing curve from 1 at p = minus infinity to 16 at p = infinity. The points at -p_0 and p_0 near the middle are marked. An arrow goes from -p_0 to the left end and one from p_0 to the right end. A short bridge joins the two points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
