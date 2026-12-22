@@ -1,7 +1,7 @@
 ---
 title: Độ đo
 source: content/N6-measure/02-sigma-algebras/03-salg-measures.md
-source_hash: "afc8def1"
+source_hash: "ad2b0caf"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Cho $(X, \mathcal{A}, \mu)$ là một không gian độ đo và $E, F, E_1, E_2,
 Giờ đến quy tắc mà các giới hạn cần, được vẽ trong @fig:salg-continuity. Giả sử độ dài là một độ đo trên một σ-đại số chứa các khoảng, như Chương 3 sẽ chứng minh. Các khoảng $A_n = [0, 1 - 2^{-n})$ tăng dần tới $[0, 1)$, và độ dài của chúng $\frac12, \frac34, \frac78, \dots$ tăng dần tới $1$, độ dài của hợp.
 
 ::: figure fig:salg-continuity {fig=n6-salg-continuity width=0.95}
-Trái: các khoảng tăng dần $A_n = [0, 1 - 2^{-n})$ với $n = 1, \dots, 5$, có độ dài tăng tới $1$, độ dài của hợp $[0, 1)$ của chúng. Phải: các tập giảm dần $A_n = \{n, n + 1, \dots\}$ của $\mathbb{N}$ với $n = 1, \dots, 4$. Mỗi tập có độ đo đếm bằng $\infty$, và giao của chúng là rỗng.
+(a) Các khoảng tăng dần $A_n = [0, 1 - 2^{-n})$ với $n = 1, \dots, 5$, có độ dài tăng tới $1$, độ dài của hợp $[0, 1)$ của chúng. (b) Các tập giảm dần $A_n = \{n, n + 1, \dots\}$ của $\mathbb{N}$ với $n = 1, \dots, 4$. Mỗi tập có độ đo đếm bằng $\infty$, và giao của chúng là rỗng.
 :::
 
 ::: theorem thm:salg-continuity (Tính liên tục của độ đo)
@@ -82,7 +82,7 @@ $$ \mu(A_1) - \mu\left(\bigcap_n A_n\right) = \lim_n \left(\mu(A_1) - \mu(A_n)\r
 Giản ước $\mu(A_1)$, vốn hữu hạn.
 :::
 
-Phần 2 cần một tập có độ đo hữu hạn. Cho $\mu$ là độ đo đếm trên $\mathbb{N}$ và $A_n = \{n, n + 1, \dots\}$, như ở hình bên phải của @fig:salg-continuity. Mỗi $A_n$ là vô hạn, nên $\mu(A_n) = \infty$ với mọi $n$. Không có số nào thuộc mọi $A_n$, nên $\bigcap_n A_n = \emptyset$ có độ đo $0$, và $0 \ne \lim \infty$. Chỉ cần có một $A_m$ có độ đo hữu hạn là đủ, vì ta có thể bắt đầu dãy từ $A_m$.
+Phần 2 cần một tập có độ đo hữu hạn. Cho $\mu$ là độ đo đếm trên $\mathbb{N}$ và $A_n = \{n, n + 1, \dots\}$, như ở @fig:salg-continuity (b). Mỗi $A_n$ là vô hạn, nên $\mu(A_n) = \infty$ với mọi $n$. Không có số nào thuộc mọi $A_n$, nên $\bigcap_n A_n = \emptyset$ có độ đo $0$, và $0 \ne \lim \infty$. Chỉ cần có một $A_m$ có độ đo hữu hạn là đủ, vì ta có thể bắt đầu dãy từ $A_m$.
 
 Định lý có một chiều đảo, hữu ích trong Chương 3: một $\mu$ cộng tính hữu hạn với $\mu(\emptyset) = 0$ và liên tục dọc theo các dãy tăng là một độ đo. Thật vậy, với các $E_n$ rời nhau, các hợp hữu hạn $A_N = E_1 \cup \dots \cup E_N$ tăng dần tới $\bigcup_n E_n$, và $\mu(A_N) = \sum_{n \le N} \mu(E_n)$.
 

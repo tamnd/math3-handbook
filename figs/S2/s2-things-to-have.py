@@ -1,6 +1,6 @@
 """S2, front matter (How to use this book), fig:things-to-have. Things to have at hand: base ten blocks, sticks in bundles of ten, a ruler, coins, a clock and squared paper.
 
-Method: the kit draws each thing at a computed place on two rows: blocks() with 1 flat, 3 rods and 4 ones, two bundle()s of exactly ten sticks and 3 loose stick()s, a ruler() of 10 cm, one coin() of each value 1, 2, 5 and 10, a clock() at 3:00, and a sheet of squares with a sum in columns(). The code checks the counts.
+Method: the kit draws each thing at a computed place on two rows: blocks() with 1 flat, 3 rods and 4 ones, two bundle()s of exactly ten sticks and 3 loose stick()s, a ruler() from 0 to 6 cm, one coin() of each value 1, 2, 5 and 10, a clock() at 3:00, and a sheet of squares with a sum in columns(). The code checks the counts.
 """
 from mhb.figlib import FULL, figure
 from mhb.figlib.school import kid

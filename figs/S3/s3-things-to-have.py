@@ -1,6 +1,6 @@
 """S3, front matter (How to use this book), fig:s3-things. Things to have at hand: counters on plates, squared paper with an array, a die, cards with numbers, coins and a ruler.
 
-Method: the kit draws each thing at a computed place on two rows: three group()s of 4 counters (12 in all), a sheet of squared paper with a block of squares() of 3 by 4 on it, a die() of the school kit, four cards, one coin() of each value 1, 2, 5 and 10, and a ruler() of 6 cm. The code checks the counts.
+Method: the kit draws each thing at a computed place on two rows: three group()s of 4 counters (12 in all), a sheet of squared paper with a block of squares() of 3 by 4 on it, a die() of the school kit showing 5, four cards 3, 7, 4 and 9, one coin() of each value 1, 2, 5 and 10, and a ruler() from 0 to 4 cm. The code checks the counts.
 """
 from mhb.figlib import FULL, figure
 from mhb.figlib.school import die, kid

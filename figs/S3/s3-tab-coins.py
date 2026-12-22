@@ -1,6 +1,6 @@
 """S3, Chapter 3, fig:tab-coins. Coins of one kind: (a) 7 coins of 2; (b) 5 coins of 5; (c) 4 coins of 10.
 
-Method: coin() of the kit in rows of at most 4, with the sizes of the kit so the three kinds differ in size; the panels are as wide as their rows. The code checks the values 14, 25 and 40.
+Method: coin() of the kit in rows of at most 4, with the sizes of the kit so the three kinds differ in size; the three panels have the same width. The code checks the values 14, 25 and 40.
 """
 from mhb.figlib import FULL, figure
 from mhb.figlib.school import kid

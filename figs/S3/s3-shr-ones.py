@@ -1,4 +1,4 @@
-"""S3, Chapter 6, fig:shr-ones. Dividing by 1 and by itself: (a) 5 apples on 1 plate, 5 / 1 = 5; (b) 5 apples on 5 plates, one on each, 5 / 5 = 1.
+"""S3, Chapter 6, fig:shr-ones. Dividing by 1 and by itself: (a) 5 apples on 1 plate, with the caption "1 plate", for 5 / 1 = 5; (b) 5 apples on 5 plates, one on each, with the caption "5 plates", for 5 / 5 = 1. The divisions are not in the picture.
 
 Method: plate() of the kit with apple() as the thing; the plate of (a) is bigger so the 5 apples fit. The code checks 5 apples in each panel.
 """
