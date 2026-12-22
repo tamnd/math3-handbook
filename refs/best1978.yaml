@@ -1,0 +1,12 @@
+key: best1978
+type: article
+authors: [M. R. Best, A. E. Brouwer, F. J. MacWilliams, A. M. Odlyzko, N. J. A. Sloane]
+title: Bounds for binary codes of length less than 25
+journal: IEEE Transactions on Information Theory
+volume: 24
+number: 1
+year: 1978
+pages: 81-93
+doi: 10.1109/TIT.1978.1055827
+open: false
+note: Tables of bounds for the largest binary codes of length at most 24 and of the largest constant weight codes. It proves that a binary code of length 9 and minimum distance 4 has at most 20 words.
