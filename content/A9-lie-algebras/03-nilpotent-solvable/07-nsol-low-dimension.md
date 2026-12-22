@@ -4,7 +4,7 @@ title: Lie algebras of dimension three
 
 Chapter 1 found the two Lie algebras of dimension $2$: the abelian one and the algebra with $[x, y] = y$. Both are solvable. In dimension $3$ over $\mathbb{C}$ the theorems of this chapter sort all Lie algebras by the dimension of $[L, L]$ (@fig:nsol-dim-three). In the list, brackets of basis vectors that are not given are $0$, apart from the rule $[u, v] = -[v, u]$.
 
-::: proposition prop:nsol-dim-three (The Lie algebras of dimension three)
+::: proposition prop:nsol-dim-three (The Lie algebras of dimension three) {lean="none: a classification up to isomorphism; Mathlib has no classification of Lie algebras of dimension three"}
 Let $L$ be a Lie algebra of dimension $3$ over $\mathbb{C}$. Then $L$ is isomorphic to exactly one of the following algebras, each with a basis $x, y, z$.
 
 1. $\dim [L, L] = 0$: the abelian algebra.

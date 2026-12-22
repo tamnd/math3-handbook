@@ -1,0 +1,10 @@
+key: weil1946
+type: book
+authors: [André Weil]
+title: Foundations of Algebraic Geometry
+publisher: American Mathematical Society
+series: Colloquium Publications 29
+year: 1946
+doi: 10.1090/coll/029
+open: false
+note: Founds intersection theory over any field, and defines abstract varieties that are put together from affine pieces.

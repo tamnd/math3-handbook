@@ -8,7 +8,7 @@ We now prove that the four pictures are all pictures of rank $2$. We start from 
 
 We write $A_1 \times A_1$, $A_2$, $B_2$ and $G_2$ for the root systems $R_2$, $R_3$, $R_4$ and $R_6$ of @ex:rsys-four, and for every root system isomorphic to them.
 
-::: theorem thm:rsys-rank-two (The root systems of rank 2)
+::: theorem thm:rsys-rank-two (The root systems of rank 2) {lean="none: a classification of the root systems of rank 2; Mathlib does not state it"}
 Every root system of rank $2$ is isomorphic to exactly one of $A_1 \times A_1$, $A_2$, $B_2$ and $G_2$. They have $4$, $6$, $8$ and $12$ roots.
 :::
 

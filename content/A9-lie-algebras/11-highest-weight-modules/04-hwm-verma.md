@@ -10,7 +10,7 @@ Let $\mathbb{C}_\lambda$ be the vector space $\mathbb{C}$ on which $h \in H$ act
 
 By @prop:pbw-modules, $\mathbb{C}_\lambda$ is a left module over $U(\mathfrak{b})$. By @cor:pbw-injective, $U(\mathfrak{b})$ is a subalgebra of $U(\mathfrak{g})$. So $U(\mathfrak{g})$ is a right module over $U(\mathfrak{b})$ by multiplication, and a left module over itself.
 
-::: definition def:hwm-verma (Verma module)
+::: definition def:hwm-verma (Verma module) {lean="none: Mathlib has no Verma modules"}
 Let $\lambda \in H^*$. The **Verma module** of highest weight $\lambda$ is the $\mathfrak{g}$-module
 $$ M(\lambda) = U(\mathfrak{g}) \otimes_{U(\mathfrak{b})} \mathbb{C}_\lambda, \qquad x(u \otimes z) = xu \otimes z \quad \text{for } x \in \mathfrak{g} . $$ {#eq:hwm-verma}
 We write $v_\lambda = 1 \otimes 1$.
@@ -23,7 +23,7 @@ $$ uw \otimes 1 = u \otimes w \cdot 1 . $$ {#eq:hwm-change-sides}
 
 A tensor product can be $0$ although both factors are not. The PBW theorem shows that this does not happen here.
 
-::: proposition prop:hwm-verma-free (A basis of the Verma module)
+::: proposition prop:hwm-verma-free (A basis of the Verma module) {lean="none: Mathlib has no Verma modules and no PBW theorem"}
 Let $\lambda \in H^*$, and let $y_1, \dots, y_N$ be the basis of $\mathfrak{n}^-$ from @sec:hwm-highest.
 
 1. $U(\mathfrak{g})$ is a free right $U(\mathfrak{b})$-module, with the ordered monomials $y^a = y_1^{a_1} \cdots y_N^{a_N}$ as a basis.
@@ -45,7 +45,7 @@ Part 2 says that $M(\lambda)$ has infinite dimension for every $\lambda$, also f
 
 ## The universal property
 
-::: proposition prop:hwm-verma-universal (Maps out of a Verma module)
+::: proposition prop:hwm-verma-universal (Maps out of a Verma module) {lean="none: Mathlib has no Verma modules"}
 Let $V$ be a $\mathfrak{g}$-module, and let $v \in V_\lambda$ with $\mathfrak{n}^+v = 0$. There is exactly one homomorphism $\varphi : M(\lambda) \to V$ with $\varphi(v_\lambda) = v$, and its image is $U(\mathfrak{g})v$. So every highest weight module of highest weight $\lambda$ is isomorphic to a quotient of $M(\lambda)$.
 :::
 
@@ -67,7 +67,7 @@ For $\gamma \in H^*$ let $p(\gamma)$ be the number of families $(a_\beta)_{\beta
 
 So $p(0) = 1$, by the family of zeros, and $p(\gamma) = 0$ if $\gamma \notin Q^+$.
 
-::: corollary cor:hwm-verma-dims (Dimensions of the weight spaces)
+::: corollary cor:hwm-verma-dims (Dimensions of the weight spaces) {lean="none: Mathlib has no Verma modules and no PBW theorem"}
 For all $\lambda \in H^*$ and $\gamma \in Q^+$, $\dim M(\lambda)_{\lambda - \gamma} = p(\gamma)$. In a highest weight module $V$ of highest weight $\lambda$, $\dim V_{\lambda - \gamma} \leq p(\gamma)$.
 :::
 
@@ -124,7 +124,7 @@ For $B_2$ let $\alpha_1$ be the long simple root and $\alpha_2$ the short one. T
 By @thm:hwm-structure, $M(\lambda)$ has one maximal submodule $N(\lambda)$. We write
 $$ L(\lambda) = M(\lambda)/N(\lambda) . $$ {#eq:hwm-irreducible}
 
-::: theorem thm:hwm-classification (Irreducible highest weight modules)
+::: theorem thm:hwm-classification (Irreducible highest weight modules) {lean="none: Mathlib has no Verma modules and no irreducible highest weight modules"}
 1. For every $\lambda \in H^*$, $L(\lambda)$ is an irreducible highest weight module of highest weight $\lambda$.
 2. Every irreducible highest weight module of highest weight $\lambda$ is isomorphic to $L(\lambda)$.
 3. If $L(\lambda) \cong L(\mu)$, then $\lambda = \mu$.

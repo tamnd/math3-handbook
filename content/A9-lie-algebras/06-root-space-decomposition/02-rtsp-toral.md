@@ -12,7 +12,7 @@ Let $L$ be a semisimple Lie algebra over $\mathbb{C}$. A **toral subalgebra** of
 
 So $\operatorname{ad} x : L \to L$ is diagonalizable for every $x \in T$. The name comes from groups of matrices, where the invertible diagonal matrices are called a torus.
 
-::: proposition prop:rtsp-toral-abelian (Toral subalgebras are abelian)
+::: proposition prop:rtsp-toral-abelian (Toral subalgebras are abelian) {lean="none: Mathlib has no toral subalgebras; it works with Cartan subalgebras instead"}
 Let $T$ be a toral subalgebra of a semisimple Lie algebra $L$ over $\mathbb{C}$. Then $[x, y] = 0$ for all $x, y \in T$.
 :::
 
@@ -34,7 +34,7 @@ The span of semisimple elements can contain elements that are not semisimple. In
 
 For the test on commuting elements we need the common eigenbasis for more than two operators. The case of two operators is @thm:inv-simultaneous-diagonal.
 
-::: lemma lem:rtsp-common-basis (Many commuting operators)
+::: lemma lem:rtsp-common-basis (Many commuting operators) {lean="none: simultaneous diagonalization of a family of commuting operators in the book form; Mathlib states it differently"}
 Let $S_1, \dots, S_r$ be diagonalizable operators on a finite-dimensional space $V$ over $\mathbb{C}$, with $S_iS_j = S_jS_i$ for all $i, j$. Then $V$ has a basis whose vectors are eigenvectors of every $S_i$.
 :::
 
@@ -42,7 +42,7 @@ Let $S_1, \dots, S_r$ be diagonalizable operators on a finite-dimensional space 
 We use induction on $r$. For $r = 1$ this is the definition of diagonalizable. For $r > 1$ let $V = E_1 \oplus \dots \oplus E_s$ be the splitting into the eigenspaces of $S_r$. Each $E_j$ is invariant under $S_1, \dots, S_{r-1}$ (@prop:inv-commuting-eigenspaces), and their restrictions to $E_j$ are diagonalizable (@lem:inv-restriction-diagonalizable). By induction each $E_j$ has a basis of common eigenvectors of $S_1, \dots, S_{r-1}$. They are also eigenvectors of $S_r$, since they lie in $E_j$. The bases of $E_1, \dots, E_s$ together form a basis of $V$.
 :::
 
-::: proposition prop:rtsp-commuting-toral (Commuting semisimple elements)
+::: proposition prop:rtsp-commuting-toral (Commuting semisimple elements) {lean="none: needs toral subalgebras, which Mathlib does not have"}
 Let $x_1, \dots, x_r$ be semisimple elements of $L$ that commute with each other. Then their span is a toral subalgebra. If $T$ is a toral subalgebra and $x \in L$ is semisimple with $[x, T] = 0$, then $T + \mathbb{C}x$ is a toral subalgebra.
 :::
 
@@ -54,7 +54,7 @@ The span is a subalgebra, since all brackets in it are $0$. The operators $\oper
 
 The subalgebra $0$ is toral, so toral subalgebras exist. We need more.
 
-::: lemma lem:rtsp-toral-exists (Existence)
+::: lemma lem:rtsp-toral-exists (Existence) {lean="none: needs toral subalgebras and the abstract Jordan decomposition; Mathlib has neither"}
 Every semisimple Lie algebra $L$ over $\mathbb{C}$ has a nonzero toral subalgebra. So its maximal toral subalgebras are not $0$.
 :::
 

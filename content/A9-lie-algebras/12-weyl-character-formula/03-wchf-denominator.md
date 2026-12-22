@@ -13,7 +13,7 @@ $$ \rho = \tfrac12\sum_{\alpha \in \Phi^+} \alpha . $$
 
 We met it in @eq:hwm-rho. A half of a sum of roots need not be a weight, so the next statement is not automatic.
 
-::: proposition prop:wchf-rho (The Weyl vector in the fundamental weights)
+::: proposition prop:wchf-rho (The Weyl vector in the fundamental weights) {lean="none: needs the existence of the fundamental weights, which Mathlib does not give"}
 $\rho = \omega_1 + \dots + \omega_\ell$. In particular, $\rho \in \Lambda$, and $\langle\rho, \alpha_i\rangle = 1$ for every $i$.
 :::
 
@@ -39,7 +39,7 @@ We call $f \in \mathbb{Z}[\Lambda]$ alternating if $w(f) = \varepsilon(w)f$ for 
 $$ A_\nu = \sum_{w \in W} \varepsilon(w)\, e^{w\nu} . $$ {#eq:wchf-alternating}
 This is alternating: $u(A_\nu) = \sum_w \varepsilon(w)e^{uw\nu} = \varepsilon(u)A_\nu$, when we replace $w$ by $u^{-1}w$.
 
-::: lemma lem:wchf-alternating (Alternating elements)
+::: lemma lem:wchf-alternating (Alternating elements) {lean="none: needs the action of the Weyl group on the group ring and the sign of its elements; Mathlib has neither"}
 Every alternating $f = \sum_\nu f_\nu e^\nu$ in $\mathbb{Z}[\Lambda]$ is
 $$ f = \sum_{\nu} f_\nu A_\nu , $$
 where the sum is over the strictly dominant $\nu \in \Lambda$.
@@ -62,7 +62,7 @@ We can write it in a more symmetric form. The vectors $\tfrac12\alpha$ need not 
 $$ D = \prod_{\alpha \in \Phi^+} (e^{\alpha/2} - e^{-\alpha/2}) , $$ {#eq:wchf-denominator-half}
 since $e^{\alpha/2}(1 - e^{-\alpha}) = e^{\alpha/2} - e^{-\alpha/2}$ and the product of the $e^{\alpha/2}$ is $e^\rho$. The single factors need the larger lattice. The product does not, because $\rho \in \Lambda$.
 
-::: proposition prop:wchf-denominator (Denominator identity)
+::: proposition prop:wchf-denominator (Denominator identity) {lean="none: needs alternating elements and the longest element, which Mathlib does not have"}
 $$ \prod_{\alpha \in \Phi^+} (e^{\alpha/2} - e^{-\alpha/2}) = \sum_{w \in W} \varepsilon(w)\, e^{w\rho} . $$ {#eq:wchf-identity}
 :::
 

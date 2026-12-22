@@ -18,7 +18,7 @@ If $\mu$ is a weight of $V$ with respect to $H$, then $V_\mu$ is the **weight sp
 
 So a weight records the eigenvalues of all $h \in H$ on one common eigenvector. For $L = \mathfrak{sl}_2$ and $H = \mathbb{C}h$, a function $\mu$ is known from the number $\mu(h)$, and $V_\mu$ is the eigenspace of $h$ for this number. This is the weight space of @def:sltw-weight.
 
-::: proposition prop:rtsp-weight-decomposition (Decomposition into weight spaces)
+::: proposition prop:rtsp-weight-decomposition (Decomposition into weight spaces) {lean="none: needs toral subalgebras, which Mathlib does not have"}
 Let $H$ be a toral subalgebra of $L$, and let $V$ be an $L$-module of finite dimension.
 
 1. $V$ has only finitely many weights, and $V$ is the direct sum of its weight spaces.

@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn Cartan cho tính giải được"
 source: content/A9-lie-algebras/04-killing-form/04-kill-solvability.md
-source_hash: "d75c920d"
+source_hash: "3a01276e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Từ đây trở đi $k$ là một trường con của $\mathbb{C}$. Ta hỏi kh
 
 ## Bổ đề vết
 
-::: lemma lem:kill-trace-lemma (Bổ đề vết)
+::: lemma lem:kill-trace-lemma (Bổ đề vết) {lean="none: Mathlib has only an auxiliary form of the trace lemma for Cartan's criterion"}
 Cho $V$ là một không gian vectơ hữu hạn chiều trên $\mathbb{C}$, và cho $A \subseteq B$ là các không gian con của $\mathfrak{gl}(V)$. Đặt
 $$ M = \{x \in \mathfrak{gl}(V) : [x, B] \subseteq A\} . $$
 Nếu $x \in M$ và $\operatorname{tr}(xy) = 0$ với mọi $y \in M$, thì $x$ lũy linh.
@@ -38,7 +38,7 @@ Cho $x = \operatorname{diag}(\sqrt2, 1, -1 - \sqrt2)$. Không gian $E$ có cơ s
 
 ## Tiêu chuẩn
 
-::: theorem thm:kill-cartan-solvable (Tiêu chuẩn Cartan cho tính giải được)
+::: theorem thm:kill-cartan-solvable (Tiêu chuẩn Cartan cho tính giải được) {lean="none: Mathlib has only an auxiliary form of Cartan's criterion, not the criterion for solvability"}
 Cho $V$ là một không gian vectơ hữu hạn chiều trên $k \subseteq \mathbb{C}$, và cho $L$ là một đại số Lie con của $\mathfrak{gl}(V)$. Nếu $\operatorname{tr}(xy) = 0$ với mọi $x \in [L, L]$ và $y \in L$, thì $L$ giải được.
 :::
 
@@ -68,7 +68,7 @@ Cho $L$ là một đại số Lie trên $k \subseteq \mathbb{C}$. Nếu $\kappa(
 
 Chiều ngược lại là chỗ định lý Lie được dùng. Nó đúng cho mọi môđun.
 
-::: proposition prop:kill-solvable-converse (Dạng vết của một đại số giải được)
+::: proposition prop:kill-solvable-converse (Dạng vết của một đại số giải được) {lean="none: needs Lie's theorem in flag form, which Mathlib does not state"}
 Cho $L$ là một đại số Lie giải được trên $k \subseteq \mathbb{C}$, và cho $V$ là một $L$-môđun. Khi đó $\beta_V(x, y) = 0$ với mọi $x \in [L, L]$ và $y \in L$. Nói riêng $L$ giải được khi và chỉ khi $\kappa([L, L], L) = 0$.
 :::
 
