@@ -91,6 +91,9 @@ example {C : Type*} [Category C] [Preadditive C] {X Y : C} (f : X ⟶ Y)
 ```
 :::
 
+::: lean exr:abc-lean
+:::
+
 ## Talk about it
 
 - In $\mathsf{Ab}$ the product and the coproduct of two groups agree, and in $\mathsf{Grp}$ they differ. Explain to a friend which part of the structure of $\mathsf{Ab}$ makes them agree.

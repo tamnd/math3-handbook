@@ -1,7 +1,7 @@
 ---
 title: Các bất đẳng thức Markov và Chebyshev
 source: content/P1-probability/04-expectation/06-exp-inequalities.md
-source_hash: "0b30db36"
+source_hash: "db721c0f"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Hai biến cố $\{|X - \mu| \ge t\}$ và $\{(X - \mu)^2 \ge t^2\}$ bằng nhau.
 $$ \mathbb{P}\big((X - \mu)^2 \ge t^2\big) \le \frac{\mathbb{E}[(X - \mu)^2]}{t^2} = \frac{\operatorname{Var}(X)}{t^2} . $$
 :::
 
+::: lean thm:chebyshev-inequality
+:::
+
 Vậy một biến nằm cách kỳ vọng của nó không quá 2 độ lệch chuẩn với xác suất ít nhất $\frac34$, và không quá 3 độ lệch chuẩn với xác suất ít nhất $\frac89$. Các cận này đúng với mọi phân phối có phương sai. Với một phân phối cụ thể, các xác suất thật thường lớn hơn nhiều, như @fig:exp-chebyshev-bound cho thấy.
 
 ::: figure fig:exp-chebyshev-bound {fig=p1-chebyshev-bound width=1}
@@ -69,6 +72,9 @@ Cho $\mathbb{E}[X^2] < \infty$. Khi đó $\operatorname{Var}(X) = 0$ khi và ch�
 
 ::: proof
 Nếu $\mathbb{P}(X = \mu) = 1$, thì $(X - \mu)^2$ bằng 0 với xác suất 1, và kỳ vọng của nó bằng 0. Ngược lại, giả sử $\operatorname{Var}(X) = 0$. Theo @thm:chebyshev-inequality, $\mathbb{P}(|X - \mu| \ge \frac1n) \le 0$ với mọi $n \ge 1$. Các biến cố $\{|X - \mu| \ge \frac1n\}$ tăng theo $n$, và hợp của chúng là $\{X \ne \mu\}$. Theo tính liên tục của xác suất (@thm:continuity-of-probability), $\mathbb{P}(X \ne \mu) = \lim_n 0 = 0$.
+:::
+
+::: lean prop:exp-variance-zero
 :::
 
 Ở Chương 10, bất đẳng thức Chebyshev áp dụng cho trung bình của $n$ phép thử độc lập sẽ chứng minh luật yếu số lớn. Trung bình của các phép thử gần với kỳ vọng với xác suất gần 1.

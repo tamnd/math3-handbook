@@ -1,7 +1,7 @@
 ---
 title: Phạm trù abel
 source: content/F6-category-theory/09-abelian-categories/04-abc-abelian.md
-source_hash: "165e506b"
+source_hash: "48e80455"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một **phạm trù abel** là một phạm trù cộng tính $\mathcal{A}$ sao 
 1. mỗi cấu xạ của $\mathcal{A}$ có một hạt nhân và một đối hạt nhân,
 2. mỗi đơn cấu của $\mathcal{A}$ là một hạt nhân của đối hạt nhân của nó, và
 3. mỗi toàn cấu của $\mathcal{A}$ là một đối hạt nhân của hạt nhân của nó.
+:::
+
+::: lean def:abc-abelian
 :::
 
 Nếu một đơn cấu $m$ là một hạt nhân của một cấu xạ $g$ nào đó, thì nó là một hạt nhân của đối hạt nhân $c$ của nó. Thật vậy $g m = 0$, nên $g = v c$, và mỗi $h$ thỏa $c h = 0$ cũng thỏa $g h = v c h = 0$, nên $h$ phân tích qua $m$. Vậy điều kiện 2 nói rằng mỗi đơn cấu là một hạt nhân của một cấu xạ nào đó. Các điều kiện 2 và 3 đối ngẫu với nhau, và phạm trù đối của một phạm trù abel là abel (@def:cat-opposite).
@@ -44,6 +47,9 @@ Cho $\mathcal{A}$ là abel, và dùng các ký hiệu ở trên. Trước hết 
 Lập luận đối ngẫu cho thấy $\bar f q$ là toàn cấu. Vì $i \bar f$ là đơn cấu, $\bar f$ là đơn cấu, và vì $\bar f q$ là toàn cấu, $\bar f$ là toàn cấu. Theo nhận xét sau @def:abc-abelian, $\bar f$ là một đẳng cấu.
 
 Ngược lại, giả sử mỗi $\bar f$ là một đẳng cấu, và cho $m \colon X \to Y$ là đơn cấu. Theo @prop:abc-mono-kernel, hạt nhân của nó là $0 \to X$. Cấu xạ đồng nhất $1_X$ là một đối hạt nhân của $0 \to X$, nên ta có thể lấy $q = 1_X$. Khi đó $m = i \bar m$ với $\bar m$ là một đẳng cấu. Vì $i$ là một hạt nhân của đối hạt nhân $c$ của $m$, nên $m = i \bar m$ cũng vậy. Vậy điều kiện 2 đúng, và điều kiện 3 là đối ngẫu.
+:::
+
+::: lean thm:abc-coimage-image
 :::
 
 Sau đây là ba ví dụ.
@@ -83,6 +89,9 @@ Cho $\mathcal{C}$ là một phạm trù nhỏ và $\mathcal{A}$ là một phạm
 
 ::: proof
 Với các phép biến đổi tự nhiên $\alpha, \beta \colon F \Rightarrow G$, họ $(\alpha_X + \beta_X)_X$ là tự nhiên, vì $G(g) \circ (\alpha_X + \beta_X) = (\alpha_{X'} + \beta_{X'}) \circ F(g)$ theo tính song tuyến tính. Vậy $[\mathcal{C}, \mathcal{A}]$ là tiền cộng tính. Song tích, hạt nhân và đối hạt nhân là các giới hạn và đối giới hạn hữu hạn, và theo @thm:lim-pointwise và đối ngẫu của nó, chúng tồn tại trong $[\mathcal{C}, \mathcal{A}]$ và được tính tại từng $X$. Hàm tử hằng $0$ là một vật không. Một phép biến đổi $\alpha$ là đơn cấu khi và chỉ khi hạt nhân của nó là $0$ (@prop:abc-mono-kernel), tức là khi mỗi $\ker \alpha_X$ là $0$, tức là khi mỗi $\alpha_X$ là đơn cấu. Nếu $\alpha$ là đơn cấu, thì mỗi $\alpha_X$ là một hạt nhân của đối hạt nhân của nó, nên $\alpha$ là một hạt nhân của đối hạt nhân của nó, vì cả hai đều được tính tại từng $X$. Với các toàn cấu, lập luận là đối ngẫu. Một phép biến đổi có mỗi $\alpha_X$ là đẳng cấu thì là một đẳng cấu, với nghịch đảo $(\alpha_X^{-1})_X$.
+:::
+
+::: lean prop:abc-functor-category
 :::
 
 Sau đây là ba ví dụ.

@@ -886,7 +886,7 @@ volumes:
     budget: 450
     prerequisites: [N4, N8]
     msc: ["35A", "35J", "35K", "35L", "35F"]
-    status: planned
+    status: writing
   - code: N10
     title: Dynamical Systems
     slug: dynamical-systems

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/06-continuous-distributions/exercises.md
-source_hash: "a49543bb"
+source_hash: "6a260837"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ example (μ : ℝ) (v : ℝ≥0) (hv : v ≠ 0) :
     ∫ x, gaussianPDFReal μ v x = 1 := by
   sorry
 ```
+:::
+
+::: lean exr:cl-lean-normal-integrates
 :::
 
 ::: exercise exr:cl-memoryless-characterization {level=3}

@@ -71,6 +71,9 @@ Let $\mathfrak{U}$ be an ultrafilter on $\beta X$, and let $y = a(\beta a(\mathf
 Let $f \colon X \to Y$ be continuous. If $\mathcal{U}$ converges to $x$, then $f(\mathcal{U})$ converges to $f(x)$ (@thm:fil-closure-filters). So $f(\lim \mathcal{U}) = \lim \beta f(\mathcal{U})$, which says that $f$ is a morphism of algebras.
 :::
 
+::: lean thm:mnd-manes
+:::
+
 Three instances follow.
 
 1. A finite discrete space is compact Hausdorff. Here $\beta X = X$ and the structure map is the inverse of $\eta_X$.

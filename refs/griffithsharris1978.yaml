@@ -1,0 +1,11 @@
+key: griffithsharris1978
+type: book
+authors: [Phillip Griffiths, Joseph Harris]
+title: Principles of Algebraic Geometry
+publisher: Wiley
+address: New York
+year: 1978
+isbn: 978-0-471-05059-9
+doi: 10.1002/9781118032527
+open: false
+note: The isbn and the doi are those of the Wiley Classics reprint of 1994. Chapter 2 treats Riemann surfaces and algebraic curves with divisors, line bundles and linear systems.

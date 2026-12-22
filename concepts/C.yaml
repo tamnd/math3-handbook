@@ -4324,6 +4324,276 @@
     vi: lực Coriolis
   home: C8/02-lagrangian-mechanics/06-lagm-rotating
   prerequisites: [lagrange-equations, cross-product]
+- id: brachistochrone
+  term:
+    en: brachistochrone
+    vi: đường đoản thời
+  forms:
+    en: [brachistochrones, brachistochrone problem, curve of fastest descent]
+    vi: [bài toán đường đoản thời, brachistochrone]
+  home: C8/03-variational-principles/01-varp-opening
+  prerequisites: [cycloid]
+- id: variation-fixed-ends
+  term:
+    en: variation with fixed ends
+    vi: biến phân với hai đầu cố định
+  forms:
+    en: [variations with fixed ends]
+    vi: [các biến phân với hai đầu cố định]
+  home: C8/03-variational-principles/02-varp-first-variation
+  prerequisites: [partial-derivative]
+- id: stationary-curve
+  term:
+    en: stationary curve
+    vi: đường cong dừng
+  forms:
+    en: [stationary curves, extremal, extremals]
+    vi: [các đường cong dừng]
+  home: C8/03-variational-principles/02-varp-first-variation
+  prerequisites: [variation-fixed-ends, critical-point]
+- id: euler-lagrange-equation
+  term:
+    en: Euler-Lagrange equation
+    vi: phương trình Euler-Lagrange
+  forms:
+    en: [Euler-Lagrange equations]
+    vi: [các phương trình Euler-Lagrange]
+  home: C8/03-variational-principles/03-varp-euler-lagrange
+  prerequisites: [stationary-curve]
+- id: action-functional
+  term:
+    en: action functional
+    vi: phiếm hàm tác dụng
+  forms:
+    en: [action integral]
+    vi: [tích phân tác dụng]
+  home: C8/03-variational-principles/04-varp-hamilton
+  prerequisites: [stationary-curve]
+- id: hamiltons-principle
+  term:
+    en: Hamilton's principle
+    vi: nguyên lý Hamilton
+  forms:
+    en: [principle of stationary action]
+    vi: [nguyên lý tác dụng dừng]
+  home: C8/03-variational-principles/04-varp-hamilton
+  prerequisites: [action-functional, euler-lagrange-equation]
+- id: jacobi-metric
+  term:
+    en: Jacobi metric
+    vi: mêtric Jacobi
+  forms:
+    en: [Jacobi metrics]
+    vi: [các mêtric Jacobi]
+  home: C8/03-variational-principles/06-varp-geodesics
+  prerequisites: [riemannian-metric, hamiltons-principle]
+- id: maupertuis-principle
+  term:
+    en: Maupertuis's principle
+    vi: nguyên lý Maupertuis
+  forms:
+    en: [principle of Maupertuis]
+    vi: [nguyên lý của Maupertuis]
+  home: C8/03-variational-principles/07-varp-maupertuis
+  prerequisites: [hamiltons-principle, first-integral]
+- id: lagrange-dirichlet-theorem
+  term:
+    en: Lagrange-Dirichlet theorem
+    vi: định lý Lagrange-Dirichlet
+  home: C8/04-small-oscillations/01-sosc-opening
+  prerequisites: [natural-mechanical-system, lyapunov-function]
+- id: normal-mode
+  term:
+    en: normal mode
+    vi: dao động chuẩn
+  forms:
+    en: [normal modes]
+  home: C8/04-small-oscillations/03-sosc-normal-modes
+  prerequisites: [linearization, quadratic-form, positive-definite]
+- id: normal-frequency
+  term:
+    en: normal frequency
+    vi: tần số chuẩn
+  forms:
+    en: [normal frequencies, characteristic frequency, characteristic frequencies]
+  home: C8/04-small-oscillations/03-sosc-normal-modes
+  prerequisites: [normal-mode]
+- id: zero-mode
+  term:
+    en: zero mode
+    vi: dao động không
+  forms:
+    en: [zero modes]
+  home: C8/04-small-oscillations/03-sosc-normal-modes
+  prerequisites: [normal-mode]
+- id: coupled-oscillators
+  term:
+    en: coupled oscillators
+    vi: các dao động tử ghép
+  forms:
+    en: [coupled oscillator]
+  home: C8/04-small-oscillations/04-sosc-examples
+  prerequisites: [normal-mode]
+- id: beats
+  term:
+    en: beats
+    vi: hiện tượng phách
+  home: C8/04-small-oscillations/04-sosc-examples
+  prerequisites: [coupled-oscillators]
+- id: parametric-resonance
+  term:
+    en: parametric resonance
+    vi: cộng hưởng tham số
+  home: C8/04-small-oscillations/07-sosc-parametric
+  prerequisites: [resonance, hill-equation, monodromy-matrix]
+- id: kapitza-pendulum
+  term:
+    en: Kapitza pendulum
+    vi: con lắc Kapitza
+  home: C8/04-small-oscillations/07-sosc-parametric
+  prerequisites: [parametric-resonance, floquet-multiplier]
+- id: cyclic-coordinate
+  term:
+    en: cyclic coordinate
+    vi: tọa độ cyclic
+  forms:
+    en: [cyclic coordinates, ignorable coordinate]
+  home: C8/05-symmetry-noether/01-symn-opening
+  prerequisites: [lagrangian-system, lagrange-equations]
+- id: tangent-lift
+  term:
+    en: tangent lift
+    vi: nâng tiếp xúc
+  forms:
+    en: [tangent lifts]
+  home: C8/05-symmetry-noether/02-symn-actions
+  prerequisites: [tangent-bundle, differential-of-manifold-map]
+- id: symmetry-lagrangian-system
+  term:
+    en: symmetry of a Lagrangian system
+    vi: đối xứng của hệ Lagrangian
+  forms:
+    en: [symmetries of a Lagrangian system]
+  home: C8/05-symmetry-noether/02-symn-actions
+  prerequisites: [tangent-lift, lagrangian-system, diffeomorphism]
+- id: noether-theorem
+  term:
+    en: Noether's theorem
+    vi: định lý Noether
+  home: C8/05-symmetry-noether/03-symn-noether
+  prerequisites: [symmetry-lagrangian-system, first-integral]
+- id: momentum-map
+  term:
+    en: momentum map
+    vi: ánh xạ động lượng
+  forms:
+    en: [momentum maps]
+  home: C8/05-symmetry-noether/04-symn-momentum-map
+  prerequisites: [noether-theorem, smooth-group-action, lie-algebra-of-group, dual-space]
+- id: routhian
+  term:
+    en: Routh's function
+    vi: hàm Routh
+  forms:
+    en: [Routhian]
+  home: C8/05-symmetry-noether/06-symn-routh
+  prerequisites: [cyclic-coordinate, implicit-function]
+- id: mechanical-similarity
+  term:
+    en: mechanical similarity
+    vi: đồng dạng cơ học
+  home: C8/05-symmetry-noether/07-symn-similarity
+  prerequisites: [conservative-field, lagrange-equations]
+- id: virial-theorem
+  term:
+    en: virial theorem
+    vi: định lý virial
+  home: C8/05-symmetry-noether/07-symn-similarity
+  prerequisites: [mechanical-similarity, angular-momentum]
+- id: rigid-body
+  term:
+    en: rigid body
+    vi: vật rắn
+  forms:
+    en: [rigid bodies]
+  home: C8/06-rigid-bodies/01-rigb-opening
+  prerequisites: [special-orthogonal-group, centre-of-mass]
+- id: body-frame
+  term:
+    en: body frame
+    vi: hệ quy chiếu gắn với vật
+  forms:
+    en: [body frames]
+  home: C8/06-rigid-bodies/01-rigb-opening
+  prerequisites: [rigid-body, orthonormal-basis]
+- id: space-frame
+  term:
+    en: space frame
+    vi: hệ quy chiếu không gian
+  forms:
+    en: [space frames]
+  home: C8/06-rigid-bodies/01-rigb-opening
+  prerequisites: [rigid-body, orthonormal-basis]
+- id: euler-angles
+  term:
+    en: Euler angles
+    vi: góc Euler
+  forms:
+    en: [Euler angle]
+  home: C8/06-rigid-bodies/01-rigb-opening
+  prerequisites: [special-orthogonal-group, body-frame, space-frame]
+- id: angular-velocity
+  term:
+    en: angular velocity
+    vi: vận tốc góc
+  forms:
+    en: [angular velocities]
+  home: C8/06-rigid-bodies/02-rigb-angular-velocity
+  prerequisites: [special-orthogonal-group, cross-product, body-frame, space-frame]
+- id: inertia-tensor
+  term:
+    en: inertia tensor
+    vi: tenxơ quán tính
+  forms:
+    en: [inertia tensors]
+  home: C8/06-rigid-bodies/03-rigb-inertia
+  prerequisites: [angular-velocity, moment-of-inertia]
+- id: principal-moments-of-inertia
+  term:
+    en: principal moment of inertia
+    vi: mômen quán tính chính
+  forms:
+    en: [principal moments of inertia, principal moments]
+  home: C8/06-rigid-bodies/03-rigb-inertia
+  prerequisites: [inertia-tensor, principal-axes]
+- id: euler-equations-rigid-body
+  term:
+    en: Euler's equations of a rigid body
+    vi: phương trình Euler của vật rắn
+  home: C8/06-rigid-bodies/04-rigb-euler
+  prerequisites: [inertia-tensor, angular-velocity, angular-momentum]
+- id: euler-poinsot-motion
+  term:
+    en: Euler-Poinsot motion
+    vi: chuyển động Euler-Poinsot
+  home: C8/06-rigid-bodies/05-rigb-euler-poinsot
+  prerequisites: [euler-equations-rigid-body]
+- id: polhode
+  term:
+    en: polhode
+    vi: đường polhode
+  forms:
+    en: [polhodes]
+  home: C8/06-rigid-bodies/05-rigb-euler-poinsot
+  prerequisites: [euler-equations-rigid-body]
+- id: heavy-top
+  term:
+    en: heavy top
+    vi: con quay nặng
+  forms:
+    en: [heavy tops, Lagrange top, Lagrange tops]
+  home: C8/06-rigid-bodies/07-rigb-top
+  prerequisites: [rigid-body, principal-moments-of-inertia]
 - id: phase-space
   term:
     en: phase space

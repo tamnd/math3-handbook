@@ -1,0 +1,9 @@
+title: "Công thức tổng Poisson và các hàm theta"
+budget: 27
+concepts: [poisson-summation-formula, periodization, dual-lattice, band-limited-function, shannon-sampling-theorem, nyquist-rate]
+figures: [n8-psum-opening, n8-psum-periodization, n8-psum-heat, n8-psum-lattice, n8-psum-theta, n8-psum-gauss-sum, n8-psum-sampling, n8-psum-aliasing, n8-psum-truncation]
+sources: [poisson1823, kosmann2022, jacobi1829, gauss1811, riemann1859, whittaker1915, kotelnikov1933, shannon1949b, edwards1974, steinshakarchi2003a, katznelson2004, olver2026, mathlib2026]
+source: content/N8-fourier-analysis/07-poisson-summation/chapter.yaml
+source_hash: "f45204c7"
+translator: agent
+reviewed_by: ""
