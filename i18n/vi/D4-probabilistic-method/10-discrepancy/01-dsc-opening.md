@@ -1,7 +1,7 @@
 ---
 title: "Cân bằng các tập"
 source: content/D4-probabilistic-method/10-discrepancy/01-dsc-opening.md
-source_hash: "42443347"
+source_hash: "f0ea2e25"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Nếu $\operatorname{disc}(\mathcal{S}) < \lvert S_i \rvert$ với mỗi $i$, th
 
 Chọn mỗi $\chi(j)$ bằng $+1$ hoặc $-1$ với xác suất $1/2$, một cách độc lập. Với một tập $S$, tổng $\chi(S)$ có trung bình 0 và phương sai $\lvert S \rvert$. Bất đẳng thức Hoeffding chặn xác suất của một tổng lớn, và cận hợp xử lý mọi tập cùng một lúc.
 
-::: theorem thm:dsc-random (Một phép tô màu ngẫu nhiên)
+::: theorem thm:dsc-random (Một phép tô màu ngẫu nhiên) {lean="none: Chernoff bounds for `±1` sums in counting form are not in Mathlib"}
 Cho $\mathcal{S} = (S_1, \dots, S_m)$ là một hệ tập trên $[n]$, với $n, m \ge 1$, và đặt
 $$ t = \sqrt{2 n \ln(2m)} . $$ {#eq:dsc-random-bound}
 Một phép tô màu ngẫu nhiên đều $\chi$ có $\lvert \chi(S_i) \rvert \le t$ với mọi $i$ với xác suất dương. Vậy $\operatorname{disc}(\mathcal{S}) \le \sqrt{2 n \ln(2m)}$. Nói riêng, $n$ tập trên $n$ điểm có độ lệch không quá $\sqrt{2 n \ln(2n)}$.

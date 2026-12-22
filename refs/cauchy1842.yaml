@@ -1,0 +1,11 @@
+key: cauchy1842
+type: article
+authors: [Augustin-Louis Cauchy]
+title: Mémoire sur l'emploi du calcul des limites dans l'intégration des équations aux dérivées partielles
+journal: Comptes rendus hebdomadaires des séances de l'Académie des sciences
+volume: 15
+year: 1842
+pages: 44-59
+url: https://archive.org/details/oeuvresdaugusti107caucrich
+open: true
+note: In French, read on 11 July 1842. Cauchy uses majorants, which he calls the calculus of limits, to prove that power series solutions of partial differential equations converge. The link is to the reprint in the Oeuvres, series 1, volume 7, pages 17-33.

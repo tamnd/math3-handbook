@@ -1,14 +1,14 @@
 ---
 title: Nhúng đồ thị hai phía
 source: content/D4-probabilistic-method/06-dependent-random-choice/05-drch-embedding.md
-source_hash: "7f456db8"
+source_hash: "0cbccaa4"
 translator: agent
 reviewed_by: ""
 ---
 
 Mục này tìm một bản sao của một đồ thị hai phía thưa nhờ tập $U$ của @thm:drch-lemma. Phép ánh xạ là tham lam: một phần của $H$ đi vào $U$ theo cách nào cũng được, và phần kia đi vào các lân cận chung, lần lượt từng đỉnh một.
 
-::: lemma lem:drch-embedding (Nhúng vào một tập giàu)
+::: lemma lem:drch-embedding (Nhúng vào một tập giàu) {lean="none: a greedy embedding of a bipartite graph; the proof is long"}
 Cho $H$ là một [[bipartite-graph|đồ thị hai phía]] với hai phần $A$ và $B$, trong đó $\lvert A \rvert = a$ và $\lvert B \rvert = b$, và cho $r \ge 1$. Giả sử mỗi đỉnh của $B$ có không quá $r$ đỉnh kề. Cho $G$ là một đồ thị có một tập đỉnh $U$ sao cho $\lvert U \rvert \ge \max(a, r)$ và mỗi $r$ đỉnh của $U$ có ít nhất $a + b$ đỉnh kề chung. Khi đó $G$ chứa $H$.
 :::
 

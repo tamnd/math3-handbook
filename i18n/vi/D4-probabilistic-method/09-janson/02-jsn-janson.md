@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Janson
 source: content/D4-probabilistic-method/09-janson/02-jsn-janson.md
-source_hash: "64037e1a"
+source_hash: "d9fdfebd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cận trên trả giá cho các cặp phụ thuộc bằng số hạng $\Delta/2
 
 Định lý sau đây là **bất đẳng thức Janson**. Chứng minh dưới đây là của R. Boppana và J. Spencer [@boppanaspencer1989]. Nó lấy điều kiện theo các biến cố đứng trước và dùng bất đẳng thức Harris lần lượt cho từng biến cố.
 
-::: theorem thm:jsn-janson (Bất đẳng thức Janson)
+::: theorem thm:jsn-janson (Bất đẳng thức Janson) {lean="none: Janson's inequality is not in Mathlib; the proof uses Harris and conditional probabilities"}
 Trong khung cảnh của @def:jsn-setting,
 $$ \mathbb{P}\Big( \bigcap_{i=1}^{m} A_i^c \Big) \le e^{-\mu + \Delta/2} . $$ {#eq:jsn-janson}
 :::
@@ -39,7 +39,7 @@ Cùng với @eq:jsn-harris, định lý cho ta hai phía. Nếu mọi $\mathbb{P
 $$ e^{-\mu / (1 - \varepsilon)} \le \mathbb{P}\Big( \bigcap_{i=1}^{m} A_i^c \Big) \le e^{-\mu + \Delta/2} . $$ {#eq:jsn-two-sides}
 Vậy với một dãy các họ biến cố có $\varepsilon \to 0$ và $\Delta = o(\mu)$, lôgarit của xác suất bằng $-(1 + o(1)) \mu$.
 
-::: proposition prop:jsn-triangle-free (Không có tam giác trong G(n, p))
+::: proposition prop:jsn-triangle-free (Không có tam giác trong G(n, p)) {lean="none: rests on thm:jsn-janson"}
 Cho $n \ge 3$, gọi $X$ là số tam giác của $G(n, p)$, và đặt $\mu = \binom{n}{3} p^3$, $\Delta = 3 (n - 3) p^2 \mu$.
 
 1. Nếu $0 \le p < 1$ thì $e^{-\mu / (1 - p^3)} \le \mathbb{P}(X = 0) \le e^{-\mu + \Delta/2}$. Vậy nếu $p > 0$ và $p \, n^{1/2} \to 0$ thì $\ln \mathbb{P}(X = 0) = -(1 + o(1)) \mu$.
@@ -89,7 +89,7 @@ Cận Harris (xám) và cận Janson (xanh lam) cho xác suất để $G(100, p)
 
 Khi $\Delta \ge \mu$, cận $e^{-\mu + \Delta/2}$ ít nhất bằng $e^{-\mu/2}$, và khi $\Delta \ge 2\mu$ nó ít nhất bằng $1$. Một họ biến cố nhỏ hơn có $\Delta$ nhỏ hơn, và một cách chọn họ con thích hợp cho một cận có ích.
 
-::: theorem thm:jsn-extended (Bất đẳng thức Janson mở rộng)
+::: theorem thm:jsn-extended (Bất đẳng thức Janson mở rộng) {lean="none: rests on thm:jsn-janson"}
 Trong khung cảnh của @def:jsn-setting, giả sử $\Delta \ge \mu > 0$. Khi đó
 $$ \mathbb{P}\Big( \bigcap_{i=1}^{m} A_i^c \Big) \le e^{-\mu^2 / (2 \Delta)} . $$ {#eq:jsn-extended}
 :::

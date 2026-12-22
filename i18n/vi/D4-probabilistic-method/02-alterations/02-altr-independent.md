@@ -1,14 +1,14 @@
 ---
 title: Tập độc lập
 source: content/D4-probabilistic-method/02-alterations/02-altr-independent.md
-source_hash: "876d23c2"
+source_hash: "6b6ae730"
 translator: agent
 reviewed_by: ""
 ---
 
 Một đồ thị có ít cạnh thì có một [[independent-set|tập độc lập]] lớn: một tập đỉnh ngẫu nhiên nhỏ chứa ít cạnh, và ta bỏ một đầu mút của mỗi cạnh đó.
 
-::: theorem thm:altr-independent (Tập độc lập bằng phép xóa)
+::: theorem thm:altr-independent (Tập độc lập bằng phép xóa) {lean="none: the deletion proof uses a random subset with a real probability; the proof is long"}
 Cho $G$ là một đồ thị có $n$ đỉnh và bậc trung bình $d \ge 1$. Khi đó
 $$ \alpha(G) \ge \frac{n}{2d} . $$
 :::

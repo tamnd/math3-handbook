@@ -13,7 +13,7 @@ and $n^2/8 \le N_3 \le n^2/4$ for $n \ge 4$. Let $R$ be the random subset of $[n
 Two progressions are dependent when they share one or two numbers, and then their union has $5$ or $4$ numbers. A number $x$ lies in at most $n - 1$ progressions: at most $(n - x)/2$ start at $x$, at most $(x - 1)/2$ end at $x$, and at most $\min(x - 1, n - x)$ have $x$ in the middle. So a progression $P$ meets at most $3(n - 2)$ others. Two numbers $x < y$ lie in at most three progressions, with the third number $2x - y$, $(x + y)/2$ or $2y - x$. So $P$ shares two numbers with at most $6$ others, and
 $$ \Delta \le N_3 \big( 3(n - 2) p^5 + 6 p^4 \big) = \mu \big( 3(n - 2) p^2 + 6p \big) . $$ {#eq:jsn-ap-delta}
 
-::: proposition prop:jsn-progressions (No progression in a random set)
+::: proposition prop:jsn-progressions (No progression in a random set) {lean="none: rests on thm:jsn-janson"}
 Let $X$ be the number of $3$-term progressions in $R$.
 
 1. If $n \ge 81$ and $0 \le p \le 1/(3 \sqrt{n})$, then $e^{-p^3 n^2 / 2} \le \mathbb{P}(X = 0) \le e^{-p^3 n^2 / 16}$.

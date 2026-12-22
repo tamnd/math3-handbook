@@ -1,7 +1,7 @@
 ---
 title: Bóng, hộp và hình lập phương
 source: content/D4-probabilistic-method/07-exposure-martingales/04-expo-applications.md
-source_hash: "f4bd10b3"
+source_hash: "3d511d96"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Ta ném $m$ quả bóng vào $n$ cái hộp, mỗi quả rơi đều và độc 
 
 Số độc lập $\alpha(G)$ là cỡ lớn nhất của một tập độc lập của $G$ (D1, @def:col-clique-independent).
 
-::: proposition prop:expo-independence (Số độc lập gần trung bình của nó)
+::: proposition prop:expo-independence (Số độc lập gần trung bình của nó) {lean="none: rests on cor:expo-graph-lipschitz"}
 Cho $G = G(n, p)$ với $n \ge 2$ và $0 \le p \le 1$. Với mỗi $\lambda > 0$,
 $$ \mathbb{P}\big( |\alpha(G) - \mathbb{E}\alpha(G)| \ge \lambda \sqrt{n - 1} \big) \le 2 e^{-2\lambda^2} . $$
 :::
@@ -35,7 +35,7 @@ Phân phối của số độc lập $\alpha$ của $G(100, 1/2)$ từ 400 mẫu
 
 Phương pháp này áp dụng được cho mọi tích hữu hạn của các không gian xác suất. Cho $\Omega = \Omega_1 \times \cdots \times \Omega_N$ với các tập hữu hạn $\Omega_k$, và cho $\xi = (\xi_1, \dots, \xi_N)$ có các tọa độ độc lập. Phân phối của nó là [[product-measure|độ đo tích]] của các phân phối của $\xi_k$ (N6, @def:fub-product-measure). Khoảng cách Hamming $d_H(x, y)$ là số tọa độ mà tại đó $x$ và $y$ khác nhau (N3, @def:ms-hamming-distance). Với một tập khác rỗng $A \subseteq \Omega$, đặt $d_H(x, A) = \min_{y \in A} d_H(x, y)$.
 
-::: theorem thm:expo-cube (Phần lớn các điểm ở gần một tập lớn)
+::: theorem thm:expo-cube (Phần lớn các điểm ở gần một tập lớn) {lean="none: rests on thm:expo-bounded-differences"}
 Cho $\Omega$ và $\xi$ như trên, cho $0 < \varepsilon < 1$, và cho $A \subseteq \Omega$ với $\mathbb{P}(\xi \in A) \ge \varepsilon$. Khi đó
 $$ \mathbb{P}\Big( d_H(\xi, A) \ge \sqrt{2 N \ln(1/\varepsilon)} \Big) \le \varepsilon . $$
 Đặc biệt, nếu $A \subseteq \{0, 1\}^n$ có ít nhất $\varepsilon 2^n$ điểm thì có ít nhất $(1 - \varepsilon) 2^n$ điểm $x$ của hình lập phương thỏa $d_H(x, A) < \sqrt{2 n \ln(1/\varepsilon)}$.

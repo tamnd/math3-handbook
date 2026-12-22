@@ -1,14 +1,14 @@
 ---
 title: "Định lý Park-Pham"
 source: content/D4-probabilistic-method/12-thresholds/04-kkc-park-pham.md
-source_hash: "832ffb6f"
+source_hash: "915b6b8c"
 translator: agent
 reviewed_by: ""
 ---
 
 Mục này chứng minh giả thuyết Kahn và Kalai, với các hằng số tường minh. Chứng minh đi theo Park và Pham [@parkpham2024], nhưng dùng các vòng độc lập và phép chia đôi thay cho các tập có kích thước cố định của họ. Nó dựng một tập ngẫu nhiên $W$ qua một vài vòng và chỉ ra rằng $W$ thuộc $\mathcal{F}$ với xác suất ít nhất $1/2$. Nếu không, chứng minh dựng từ $W$ một phủ của $\mathcal{F}$, và một bổ đề đếm cho thấy phủ này trung bình là rẻ. Vì $\mathcal{F}$ không có phủ rẻ nào ở trên $q(\mathcal{F})$, sự thất bại phải hiếm.
 
-::: theorem thm:kkc-park-pham (Định lý Park-Pham)
+::: theorem thm:kkc-park-pham (Định lý Park-Pham) {lean="none: the Park-Pham theorem is a long proof"}
 Cho $\mathcal{F}$ là một họ tăng không tầm thường gồm các tập con của một tập hữu hạn, với $q = q(\mathcal{F})$ và $\ell = \ell(\mathcal{F})$. Khi đó
 $$ p_c(\mathcal{F}) \le 16 \, q \, \big( \lfloor \log_2 \ell \rfloor + 1 \big) . $$ {#eq:kkc-park-pham}
 Nếu $\ell \ge 2$ thì $p_c(\mathcal{F}) \le 32 \, q \log_2 \ell < 46.2 \, q \ln \ell$.
@@ -34,7 +34,7 @@ Một mảnh tối tiểu. Họ có bốn phần tử. Trong số đó, $S$ và 
 
 Mảnh là phần của $S$ vẫn còn cần đến sau khi đã có $W$, theo cách rẻ nhất mà họ cho phép. Nếu $W$ là một tập ngẫu nhiên có nhiều điểm thì phần lớn các mảnh đều nhỏ. Bổ đề sau làm rõ điều này.
 
-::: lemma lem:kkc-fragment (Mảnh lớn thì hiếm)
+::: lemma lem:kkc-fragment (Mảnh lớn thì hiếm) {lean="none: rests on the fragment construction of the Park-Pham proof"}
 Cho $\mathcal{H}'$ là một họ các tập con của $X$, mỗi tập có nhiều nhất $m$ điểm. Cho $0 < \rho \le 1$, và đặt $W = X_\rho$. Với một số nguyên $t \ge 0$, gọi $M_t$ là số các tập $T(S, W)$ khác nhau có kích thước $t$, theo $S \in \mathcal{H}'$. Khi đó
 $$ \mathbb{E}[M_t] \le \binom{m}{t} \Big( \frac{1 - \rho}{\rho} \Big)^t . $$
 :::
@@ -93,7 +93,7 @@ Các vòng của chứng minh với $\ell = 8$, nên $r = 4$, trên một tập 
 
 Theo tính chất 3 và quy nạp theo $i$, mỗi phần tử của $\mathcal{H}_i$, cùng với $W_1 \cup \dots \cup W_i$, chứa một phần tử của $\mathcal{H}$. Với $i = 0$, điều này là rõ. Nếu $T = T_i(S) \in \mathcal{H}_i$ thì $T \cup W_i$ chứa một phần tử $S''$ của $\mathcal{H}_{i-1}$, và $S'' \cup W_1 \cup \dots \cup W_{i-1}$ chứa một phần tử của $\mathcal{H}$.
 
-::: lemma lem:kkc-cover (Các mảnh lớn tạo thành một phủ)
+::: lemma lem:kkc-cover (Các mảnh lớn tạo thành một phủ) {lean="none: rests on the fragment construction of the Park-Pham proof"}
 Nếu $W \notin \mathcal{F}$ thì $\mathcal{G} = \mathcal{G}_1 \cup \dots \cup \mathcal{G}_r$ là một phủ của $\mathcal{F}$.
 :::
 
@@ -129,7 +129,7 @@ Các phép kiểm thử tính $q$ và $p_c$, như trong @sec:kkc-expectation, ch
 
 Định lý của Frankston, Kahn, Narayanan và Park suy ra ngay.
 
-::: corollary cor:kkc-fknp (Ngưỡng kỳ vọng phân số)
+::: corollary cor:kkc-fknp (Ngưỡng kỳ vọng phân số) {lean="none: rests on thm:kkc-park-pham"}
 Với mỗi họ tăng không tầm thường $\mathcal{F}$, ta có $p_c(\mathcal{F}) \le 16 \, q_f(\mathcal{F}) \big( \lfloor \log_2 \ell \rfloor + 1 \big)$. Nếu các phần tử tối tiểu của $\mathcal{F}$ mang một độ đo $\tau$-trải thì $p_c(\mathcal{F}) \le 16 \, \tau \big( \lfloor \log_2 \ell \rfloor + 1 \big)$.
 :::
 
