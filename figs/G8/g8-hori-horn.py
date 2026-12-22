@@ -45,4 +45,5 @@ def picture(ax):
         s.curve([horn(r, t) for t in ts], bias=0.06, color="accent", width=1.3)
     s.draw()
     for r, name, _ in LOOPS:
-        ax.label(horn(r, -math.pi / 2), name if r else "r = 0", pos="below", size="footnotesize", gap=4)
+        ax.label(horn(r, -math.pi / 2), name if r else "r = 0",
+                 pos="below right" if r == 0.5 else "below", size="footnotesize", gap=6 if r == 0.5 else 4)
