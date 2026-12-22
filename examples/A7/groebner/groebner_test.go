@@ -89,7 +89,7 @@ func TestReduced(t *testing.T) {
 		{"lex", "t x", "x^2, 1 - t*x", "1"},
 		{"lex", "t x y", "x^2*y, 1 - t*x", "t*x - 1, y"},
 		// The staircase, the four points on a circle, and the exercises.
-		{"grlex", "x y", "x^3 - y^2, x*y^2 - x", "x^3 - y^2, y^4 - y^2, x*y^2 - x"},
+		{"grlex", "x y", "x^3 - y^2, x*y^2 - x", "y^4 - y^2, x^3 - y^2, x*y^2 - x"},
 		{"lex", "x y", "x^2 + y^2 - 5, x*y - 2", "x + 1/2*y^3 - 5/2*y, y^4 - 5*y^2 + 4"},
 		{"lex", "t x y", "x - t^2 + 1, y - t^3 + t", "t^2 - x - 1, t*x - y, t*y - x^2 - x, x^3 + x^2 - y^2"},
 		{"lex", "t x y", "t*x, x^2 - t*x^2, y - t*y", "t*x, t*y - y, x^2, x*y"},
@@ -122,7 +122,7 @@ func TestRemainders(t *testing.T) {
 		{"grlex", "x y", "x^2*y + x*y^2 + y^2", "x - y, y^2 - 1", "x*y + 2*y^2, 2*y + 1, 2*y + 1"},
 		{"grlex", "x y", "x^2*y^2", "x*y - 1, y^2 - 1", "x*y + 1, 0, 1"},
 		{"grlex", "x y", "x^2*y^2", "y^2 - 1, x*y - 1", "x^2, 0, x^2"},
-		{"grlex", "x y", "x^4 + y^5", "x^3 - y^2, x*y^2 - x, y^4 - y^2", "x, 1, y, x + y^3"},
+		{"grlex", "x y", "x^4 + y^5", "x^3 - y^2, x*y^2 - x, y^4 - y^2", "x, 1, y, y^3 + x"},
 		{"grlex", "x y", "x^3*y^2 - y^2", "x^3 - y^2, x*y^2 - x, y^4 - y^2", "y^2, 0, 1, 0"},
 	} {
 		o := orders[c.order]
@@ -131,8 +131,9 @@ func TestRemainders(t *testing.T) {
 	}
 }
 
-// TestPairs replays runs of the algorithm: it lists the pairs with a new
-// remainder and the pairs with coprime leading monomials.
+// TestPairs replays runs of the algorithm that skip the pairs with coprime
+// leading monomials. It lists the pairs with a new remainder and the skipped
+// pairs, and checks that the end is a Gröbner basis.
 func TestPairs(t *testing.T) {
 	for _, c := range []struct{ order, in, added, coprime string }{
 		{"lex", "x^2 - y, x^3 - z", "12 13 24", "15 25 45"},
@@ -144,11 +145,19 @@ func TestPairs(t *testing.T) {
 		for j := 1; j < len(g); j++ {
 			for i := 0; i < j; i++ {
 				pair := fmt.Sprint(i+1) + fmt.Sprint(j+1)
+				if e, f := g[i][0].E, g[j][0].E; e[0]*f[0]+e[1]*f[1]+e[2]*f[2] == 0 {
+					coprime = append(coprime, pair)
+					continue
+				}
 				if _, r := o.Divide(o.SPoly(g[i], g[j]), g); len(r) > 0 {
 					g, added = append(g, r), append(added, pair)
 				}
-				if e, f := g[i][0].E, g[j][0].E; e[0]*f[0]+e[1]*f[1]+e[2]*f[2] == 0 {
-					coprime = append(coprime, pair)
+			}
+		}
+		for i := range g {
+			for j := range i {
+				if _, r := o.Divide(o.SPoly(g[j], g[i]), g); len(r) > 0 {
+					t.Errorf("%s: pair %d %d has a remainder", c.in, j+1, i+1)
 				}
 			}
 		}
