@@ -19,7 +19,7 @@ reviewed_by: ""
 1. Ta có $S_{(x)} = k[y/x^2]$ và $S_{(y)} = k[x^2/y]$. Vành thứ hai không phải là $k[x/y]$, vì $x/y$ có bậc $-1$.
 2. Trong $S_x$ ta có $xy = 0$, nên $y = 0$. Do đó $S_{(x)} = \mathbb{Z}$, và tương tự $S_{(y)} = \mathbb{Z}$. Giao là $D_+(xy) = \emptyset$. Vậy lược đồ là hai bản sao rời nhau của $\operatorname{Spec}\mathbb{Z}$.
 3. Phân thức $a^d/f^n$ có bậc $0$ với mỗi $a \in S_n$. Với $d = 0$ nó là $1/f^n$ và không nói gì về $a$. Với $d \ge 1$ thì mỗi $\mathfrak{p} \in D_+(f)$ cũng là một điểm của $\operatorname{Proj}$, vì $f \in S_+$.
-4. Cả hai đều là $\operatorname{Spec} A$. Ta có $\operatorname{Proj} S_\bullet = D_+(x)$ với vành $S_{(x)} = A$. Một lũy thừa của mỗi phần tử bậc dương của $T_+$ nằm trong iđêan $(x^2, x^3)$ của $T_\bullet$, và $D_+(x^2) = D_+(x^3)$. Vậy $\operatorname{Proj} T_\bullet = D_+(x^2)$ với vành $A$. Phép bao hàm $T_\bullet \to S_\bullet$ cho đẳng cấu.
+4. Cả hai đều là $\operatorname{Spec} A$. Ta có $\operatorname{Proj} S_\bullet = D_+(x)$ với vành $S_{(x)} = A$. Iđêan $T_+$ của $T_\bullet$ là $(x^2, x^3)$, và $D_+(x^2) = D_+(x^3)$. Vậy $\operatorname{Proj} T_\bullet = D_+(x^2)$ với vành $A$. Phép bao hàm $T_\bullet \to S_\bullet$ cho đẳng cấu.
 :::
 
 ::: answer chk:prj-examples
@@ -37,8 +37,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:prj-proper
-1. Trên $\mathbb{Z}_{(2)}$, chia cho $6$, thành phần có giá trị nhỏ nhất là $1$: ta được $(2/3 : 1 : 5/3)$. Trên $\mathbb{Z}_{(3)}$, giá trị nhỏ nhất là $0$, và chính $(4 : 6 : 10)$ là một phép nâng. Vectơ $(2 : 3 : 5)$ là unimodular trên cả hai vành.
-2. Ma trận là ma trận đường chéo với các phần tử $t$ và $1$, nên $J_1 = (t)$. Ta có $x \cdot t$ và $y \cdot t$ nằm trong $I$, và $k[x, y]$ modulo $y$ cho thấy không có $c \in k[t]$ nào nằm ngoài $(t)$ mà $cx^m \in I$. Vậy giao là $(t)$, và ảnh là điểm $t = 0$.
+1. Trên $\mathbb{Z}_{(2)}$, chia cho $6$, thành phần có giá trị nhỏ nhất, bằng $1$: ta được $(2/3 : 1 : 5/3)$. Trên $\mathbb{Z}_{(3)}$, giá trị nhỏ nhất là $0$, và chính $(4 : 6 : 10)$ là một phép nâng. Vectơ $(2 : 3 : 5)$ là unimodular trên cả hai vành.
+2. Ma trận là ma trận đường chéo với các phần tử $t$ và $1$, nên $J_1 = (t)$. Ta có $x \cdot t$ và $y \cdot t$ nằm trong $I$. Modulo $y$, iđêan $I$ trở thành $(tx)$ trong $k[t][x]$, nên không có $c \in k[t]$ nào nằm ngoài $(t)$ mà $cx^m \in I$. Vậy giao là $(t)$, và ảnh là điểm $t = 0$.
 3. Nó là một thương của $S_m$, và $S_m$ được sinh bởi hữu hạn đơn thức.
 4. Với các điểm mà ở đó $b^2 - 4ac = 0$. Trong đặc số khác $2$, một không điểm chung là một không điểm kép của dạng, hoặc dạng là $0$. Trong đặc số $2$, hai dạng cuối là $by$ và $bx$. Nếu $b \ne 0$ thì chúng không có không điểm chung. Nếu $b = 0$ thì $ax^2 + cy^2$ có một không điểm trên một mở rộng trường, nên thớ khác rỗng. Ở đây $b^2 - 4ac = b^2$, nên câu trả lời vẫn như vậy.
 :::
@@ -90,7 +90,7 @@ Một iđêan nguyên tố thuần nhất chứa $x$ và $z$ thì chứa $y^2$, 
 ::: solution exr:prj-irrelevant
 Ở đây $S_+ = (x, y)$, và các điểm của $\operatorname{Proj}$ là các iđêan nguyên tố thuần nhất không chứa $S_+$. Một iđêan nguyên tố thuần nhất $\mathfrak{p}$ chứa $(x, y)$ thì bằng nó, vì $(x, y)$ là một iđêan tối đại. Iđêan này là thuần nhất và nguyên tố, vì thương là $k$.
 
-Với $A[x, y]$, một iđêan thuần nhất chứa $S_+$ là $\mathfrak{a} \oplus S_+$ với iđêan $\mathfrak{a} = \mathfrak{p} \cap A$. Thương là $A/\mathfrak{a}$. Vậy các iđêan bị bỏ đi là các $\mathfrak{a} \oplus S_+$ với một iđêan nguyên tố $\mathfrak{a}$ của $A$. Chúng tạo thành tập đóng $V(S_+) \cong \operatorname{Spec} A$ trong $\mathbb{A}^2_A$, tức là gốc tọa độ trên mỗi điểm của $\operatorname{Spec} A$.
+Với $A[x, y]$, một iđêan thuần nhất $\mathfrak{p}$ chứa $S_+$ có dạng $\mathfrak{a} \oplus S_+$ với iđêan $\mathfrak{a} = \mathfrak{p} \cap A$. Thương là $A/\mathfrak{a}$. Vậy các iđêan bị bỏ đi là các $\mathfrak{a} \oplus S_+$ với một iđêan nguyên tố $\mathfrak{a}$ của $A$. Chúng tạo thành tập đóng $V(S_+) \cong \operatorname{Spec} A$ trong $\mathbb{A}^2_A$, tức là gốc tọa độ trên mỗi điểm của $\operatorname{Spec} A$.
 :::
 
 ::: solution exr:prj-intersection
@@ -178,11 +178,11 @@ Gọi $g_i : P_i^\circ \to U_i \to X$ là phép chiếu, tiếp theo là phép b
 
 Vậy $q$ là một phép nhúng đóng vào tập mở $P_1^\circ \cup \dots \cup P_r^\circ$ của $P$, và nó là một phép nhúng. Với một phép nhúng đóng $P \to \mathbb{P}^N_S$, ta được một phép nhúng $X' \to \mathbb{P}^N_S$ trên $S$ (@prop:fpr-immersions, phần 3, cho phép nhúng mở và phép nhúng đóng $P \to \mathbb{P}^N_S$). Nó là tựa compact, vì $X'$ là Noether. Vậy $X'$ là tựa xạ ảnh trên $S$.
 
-*Trường hợp riêng.* Nếu $X$ là riêng trên $S$ thì $X'$ cũng vậy, vì $\pi$ là riêng. Theo @prop:prj-quasi-proper nó là xạ ảnh trên $S$.
+*Trường hợp lược đồ là riêng.* Nếu $X$ là riêng trên $S$ thì $X'$ cũng vậy, vì $\pi$ là riêng. Theo @prop:prj-quasi-proper nó là xạ ảnh trên $S$.
 :::
 
 ::: solution exr:prj-compute
-Gọi $\ell_0, \ell_1, \ell_2$ là ba dạng tuyến tính. Kéo lùi của một dạng $G$ bậc $d$ theo $y_0, y_1, y_2$ là $G(\ell_0, \ell_1, \ell_2)$ tại $(s^3 : s^2t : st^2 : t^3)$. Nó bằng $0$ như một đa thức theo $s$ và $t$ đúng khi $G(\ell_0, \ell_1, \ell_2) \in I$. Thật vậy, modulo $I$ mỗi đơn thức là một trong các $x_0^ax_3^b$, $x_0^ax_1x_3^b$ và $x_0^ax_2x_3^b$, và chúng có các ảnh $s^it^j$ khác nhau. Các dạng bậc $d$ trong $I$ tạo thành không gian sinh bởi các tích của ba phần tử sinh với các đơn thức bậc $d - 2$. Vậy các $G$ bậc $d$ là hạt nhân của một ánh xạ tuyến tính trên $\mathbb{F}_p$. Chương trình làm việc với một ma trận. Các hàng của nó là các tích, rồi đến các dạng $m(\ell)$ với các đơn thức $m$ bậc $d$ theo các $y_i$. Theo sau mỗi dạng này là một vectơ đơn vị ghi nhớ $m$. Trong dạng bậc thang, các hàng bằng $0$ ở phần thứ nhất cho hạt nhân.
+Gọi $\ell_0, \ell_1, \ell_2$ là ba dạng tuyến tính. Kéo lùi của một dạng $G$ bậc $d$ theo $y_0, y_1, y_2$ là $G(\ell_0, \ell_1, \ell_2)$ tại $(s^3 : s^2t : st^2 : t^3)$. Nó bằng $0$ như một đa thức theo $s$ và $t$ đúng khi $G(\ell_0, \ell_1, \ell_2) \in I$. Thật vậy, modulo $I$ mỗi đơn thức là một trong các $x_0^ax_3^b$, $x_0^ax_1x_3^b$ và $x_0^ax_2x_3^b$, và chúng có các ảnh $s^it^j$ khác nhau. Các dạng bậc $d$ trong $I$ tạo thành không gian sinh bởi các tích của ba phần tử sinh với các đơn thức bậc $d - 2$. Vậy các $G$ bậc $d$ là hạt nhân của một ánh xạ tuyến tính trên $\mathbb{F}_p$. Chương trình làm việc với một ma trận. Các hàng của nó là các tích, mỗi tích có các số $0$ theo sau, rồi đến các dạng $m(\ell)$ với các đơn thức $m$ bậc $d$ theo các $y_i$. Theo sau mỗi dạng này là một vectơ đơn vị ghi nhớ $m$. Trong dạng bậc thang, các hàng bằng $0$ ở phần thứ nhất cho hạt nhân.
 
 ```go file=examples/G13/proj/image.go region=image
 // Image returns a basis of the forms G of degree d over F_p such that G(ls[0], ..., ls[r]) is in the ideal of the forms

@@ -130,6 +130,6 @@ Các đa thức Hilbert bằng nhau không đủ để các lược đồ con b�
 ::: check chk:prj-computing
 1. Thực hiện @alg:prj-clear với $(0 : -6/5 : 4)$.
 2. Tính $(I : x^\infty)$ và $(I : y^\infty)$ với $I = (x^2, xy)$ trong $k[x, y]$, rồi tính phép bão hòa.
-3. Thuật toán @alg:prj-saturate cho gì với $(x^3, y^5)$ trong $k[x, y]$, và vì sao?
+3. @alg:prj-saturate cho gì với $(x^3, y^5)$ trong $k[x, y]$, và vì sao?
 4. Với những iđêan nào trong các iđêan $I = (x, y)$, $(x^2, y)$ và $(x)$ của $k[x, y, z]$ thì phép bão hòa thay đổi khi bạn thay $I$ bằng $S_+I$?
 :::
