@@ -13,11 +13,13 @@ $$ \sum_{n \le x} (f * g)(n) = \sum_{a \le y} f(a)\, G\Big( \frac xa \Big) + \su
 The left side is the sum of $f(a) g(b)$ over the pairs of positive integers with $ab \le x$. Such a pair has $a \le y$ or $b \le z$, since otherwise $ab > yz = x$. The pairs with $a \le y$ give the first sum, because $b$ runs up to $\frac xa$. The pairs with $b \le z$ give the second sum. A pair with both $a \le y$ and $b \le z$ has $ab \le x$, and it is counted twice. These pairs have the sum $F(y) G(z)$.
 :::
 
+@fig:ands-hyperbola shows the two strips for $x = 30$.
+
 ::: figure fig:ands-hyperbola {fig=t3-ands-hyperbola width=0.8}
 The lattice points with $ab \le 30$. The first sum of the lemma, here with $y = 5$, takes the points in the vertical strip $a \le 5$. The second takes the points in the horizontal strip $b \le 6$. The points in the rectangle (dark) are in both.
 :::
 
-@fig:ands-hyperbola shows the two strips for $x = 30$. A computer needs only the sums $F$ and $G$ at about $y + z$ points. With $y = z = 10^3$ it finds $D(10^6) = 13\,970\,034$ from 2000 terms. A free cut is useful when we know more about one of the sums, as in Chapters 3 and 9.
+A computer needs only the sums $F$ and $G$ at about $y + z$ points. With $y = z = 10^3$ it finds $D(10^6) = 13\,970\,034$ from 2000 terms. A free cut is useful when we know more about one of the sums, as in Chapters 3 and 9.
 
 ## The mean value of a function
 

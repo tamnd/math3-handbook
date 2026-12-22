@@ -8,7 +8,7 @@ The number 180 has 18 divisors, and its neighbor 181 has two. The number of divi
 The number of divisors $\tau(n)$ for $n \le 200$, as dots. The solid line at $n$ is the mean of the 41 values from $\tau(n - 20)$ to $\tau(n + 20)$. The dashed curve is $\log x + 2\gamma$, where $\gamma = 0.5772\ldots$ is Euler's constant.
 :::
 
-Where does the logarithm come from, and what is the difference $0.154$? For $\tau$ you can find the answer by counting points under a hyperbola. This chapter also has a method that works for many functions. We put the values of an arithmetic function into a series $\sum a_n n^{-s}$, a function of the variable $s$. A product of such functions is a sum over divisors, and a product over the primes says that every integer has one factorization. The place where the series stops to converge tells how fast the sums of its coefficients grow.
+Where does the logarithm come from, and what is the difference $0.154$? For $\tau$ you can find the answer by counting points under a hyperbola. This chapter also has a method that works for many functions. We put the values of an arithmetic function into a series $\sum a_n n^{-s}$, a function of the variable $s$. A product of such functions is a sum over divisors, and a product over the primes says that every integer has one factorization. The place where the series stops converging tells how fast the sums of its coefficients grow.
 
 The first half of the chapter builds this dictionary, and the second half finds averages with an error term for each. The last results are the theorems of Mertens on the primes up to $x$, the best that one can prove before the prime number theorem.
 
