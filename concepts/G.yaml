@@ -7221,3 +7221,83 @@
   home: G7/03-morphisms-rational-maps/08-mrat-rational-varieties
   prerequisites: [birational-equivalence]
   mathlib: none
+- id: dimension-of-variety
+  term:
+    en: dimension of a variety
+    vi: số chiều của đa tạp
+  forms:
+    en: [dimensions of varieties]
+    vi: [số chiều của một đa tạp]
+  home: G7/04-dimension-of-varieties/02-vdim-definition
+  prerequisites: [irreducible-variety, krull-dimension, transcendence-degree]
+  mathlib: none
+- id: pure-dimension
+  term:
+    en: pure dimension
+    vi: số chiều thuần
+  forms:
+    en: [pure dimensions]
+    vi: [các số chiều thuần]
+  home: G7/04-dimension-of-varieties/02-vdim-definition
+  prerequisites: [dimension-of-variety, irreducible-component]
+  mathlib: none
+- id: finite-morphism
+  term:
+    en: finite morphism
+    vi: cấu xạ hữu hạn
+  forms:
+    en: [finite morphisms]
+    vi: [các cấu xạ hữu hạn]
+  home: G7/04-dimension-of-varieties/03-vdim-finite
+  prerequisites: [finite-algebra, coordinate-ring, affine-variety]
+  mathlib: none
+- id: linear-projection-from-center
+  term:
+    en: projection from a point
+    vi: phép chiếu từ một điểm
+  forms:
+    en: [projections from a point]
+    vi: [các phép chiếu từ một điểm]
+  home: G7/04-dimension-of-varieties/03-vdim-finite
+  prerequisites: [finite-morphism]
+  mathlib: none
+- id: fibre-dimension-theorem
+  term:
+    en: theorem on the dimension of fibres
+    vi: định lý về số chiều của thớ
+  forms:
+    en: [theorems on the dimension of fibres]
+    vi: [các định lý về số chiều của thớ]
+  home: G7/04-dimension-of-varieties/05-vdim-fibres
+  prerequisites: [dimension-of-variety, finite-morphism, noether-normalization]
+  mathlib: none
+- id: constructible-set
+  term:
+    en: constructible set
+    vi: tập xây dựng được
+  forms:
+    en: [constructible sets]
+    vi: [các tập xây dựng được]
+  home: G7/04-dimension-of-varieties/05-vdim-fibres
+  prerequisites: [zariski-topology-variety]
+  mathlib: Topology.IsConstructible
+- id: determinantal-variety
+  term:
+    en: determinantal variety
+    vi: đa tạp định thức
+  forms:
+    en: [determinantal varieties]
+    vi: [các đa tạp định thức]
+  home: G7/04-dimension-of-varieties/06-vdim-irreducible
+  prerequisites: [dimension-of-variety, minor, rank-of-matrix]
+  mathlib: none
+- id: complete-intersection
+  term:
+    en: complete intersection
+    vi: giao đầy đủ
+  forms:
+    en: [complete intersections, set-theoretic complete intersection, set-theoretic complete intersections]
+    vi: [các giao đầy đủ]
+  home: G7/04-dimension-of-varieties/08-vdim-computing
+  prerequisites: [dimension-of-variety, homogeneous-ideal]
+  mathlib: none
