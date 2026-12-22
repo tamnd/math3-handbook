@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C9-cryptography/00-front/01-c9-how-to-use.md
-source_hash: "58ca85a9"
+source_hash: "f6df590a"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Khi học xong cuốn sách, bạn có thể:
 - chọn một đường cong eliptic an toàn, phá một đường cong dị thường và một đường cong có bậc nhúng nhỏ, và dựng từ một cặp ghép một phép mã hóa dùng tên làm khóa;
 - định nghĩa chữ ký số, chứng minh sự an toàn của chữ ký Lamport, chữ ký băm toàn miền và chữ ký Schnorr, và giải thích cuộc trao đổi mở đầu một kết nối web;
 - viết một chứng minh không tiết lộ tri thức cùng với bộ mô phỏng của nó, chứng minh rằng bài toán tô 3 màu có một chứng minh như vậy, và biến một cuộc đối thoại thành một chữ ký hoặc một chứng minh ngắn;
-- chứng minh định lý Minkowski, chạy thuật toán LLL, chứng minh sự an toàn của sơ đồ Regev từ bài toán học với lỗi, và giải thích vì sao độ khó của bài toán này suy ra từ trường hợp xấu nhất của các bài toán về dàn;
+- chặn độ dài vectơ ngắn nhất của một dàn bằng định lý Minkowski, chạy thuật toán LLL, chứng minh sự an toàn của sơ đồ Regev từ bài toán học với lỗi, và giải thích vì sao độ khó của bài toán này suy ra từ trường hợp xấu nhất của các bài toán về dàn;
 - nhân bằng phép biến đổi lý thuyết số, và mô tả ba tiêu chuẩn hậu lượng tử của năm 2024 cùng các chứng minh đằng sau chúng.
 
 ## Cuốn sách này dành cho ai
@@ -93,7 +93,7 @@ Phần II, các Chương 5 đến 7, nói về khóa công khai. Chương 5 đ�
 
 Phần III, các Chương 8 và 9, nói về chữ ký và chứng minh. Chương 8 dựng chữ ký từ hàm một chiều, từ RSA và từ lôgarit rời rạc, và giải thích các chứng chỉ. Chương 9 định nghĩa chứng minh không tiết lộ tri thức bằng một bộ mô phỏng, chứng minh rằng bài toán tô 3 màu có một chứng minh như vậy, và biến các cuộc đối thoại thành các chứng minh ngắn không cần đối thoại.
 
-Phần IV, các Chương 10 và 11, nói về các dàn. Chương 10 chứng minh định lý Minkowski, rút gọn các cơ sở bằng thuật toán LLL, và đi đến cột mốc, sơ đồ Regev cùng sự an toàn của nó. Chương 11 thêm cấu trúc của một vành, và mô tả các tiêu chuẩn ML-KEM, ML-DSA và SLH-DSA.
+Phần IV, các Chương 10 và 11, nói về các dàn. Chương 10 chặn độ dài vectơ ngắn nhất của một dàn bằng định lý Minkowski, rút gọn các cơ sở bằng thuật toán LLL, và đi đến cột mốc, sơ đồ Regev cùng sự an toàn của nó. Chương 11 thêm cấu trúc của một vành, và mô tả các tiêu chuẩn ML-KEM, ML-DSA và SLH-DSA.
 
 ## Các lộ trình đọc
 
