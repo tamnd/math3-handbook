@@ -2,11 +2,11 @@
 title: The classification of the diagrams
 ---
 
-The rules leave three shapes: a chain, a chain with one double edge, and a tree with three arms. We now find which of them are possible.
+The rules leave four shapes: a chain, a chain with one double edge, a triple edge with its two vertices, and a tree with three arms. We now find which of them are possible.
 
 ## Trees with three arms
 
-For integers $p, q, r \geq 1$ let $T_{p,q,r}$ be the tree with three arms of single edges that meet in one common vertex. The arms have $p$, $q$ and $r$ vertices, and we count the common vertex in each arm. So $T_{p,q,r}$ has $p + q + r - 2$ vertices. If $r = 1$, it is a chain. Otherwise the common vertex is a branch point. @fig:dynk-tpqr shows $T_{5,3,2}$ and the condition that we will find.
+For integers $p, q, r \geq 1$ let $T_{p,q,r}$ be the tree with three arms of single edges that meet in one common vertex. The arms have $p$, $q$ and $r$ vertices, and we count the common vertex in each arm. So $T_{p,q,r}$ has $p + q + r - 2$ vertices. If one of the three numbers is $1$, it is a chain. Otherwise the common vertex is a branch point. @fig:dynk-tpqr shows $T_{5,3,2}$ and the condition that we will find.
 
 ::: figure fig:dynk-tpqr {fig=a9-dynk-tpqr width=1}
 (a) The tree $T_{5,3,2}$, which is $E_8$, with its arms of $5$, $3$ and $2$ vertices. (b) The pairs $(p, q)$ with $p \geq q \geq 2$ for the trees $T_{p,q,2}$. The colored region is $1/p + 1/q + 1/2 > 1$, and the dots in it are the diagrams of type D and E. The circles on the curve are $(4, 4)$ and $(6, 3)$.
@@ -56,9 +56,11 @@ From $p \geq q \geq r$ we get $3/r > 1$, so $r = 2$. Then $1/p + 1/q > \tfrac12$
 *No repeats.* We have compared diagrams with the same graph in step 5. All other pairs have different graphs. They differ in the number of vertices, in the multiple edges, in the place of the double edge or in the lengths of the arms.
 :::
 
-The inequality @eq:dynk-pqr is not only necessary. From @eq:dynk-leaf one finds by induction
-$$ \det T_{p,q,r} = pqr\left(\frac1p + \frac1q + \frac1r - 1\right) , $$ {#eq:dynk-tpqr-det}
-where the matrix has $-1$ for each edge. For $(5, 3, 2)$ this is $6 + 10 + 15 - 30 = 1$, the determinant of $E_8$. The three triples with the sum equal to $1$ are $(3, 3, 3)$, $(4, 4, 2)$ and $(6, 3, 2)$, and their trees have the determinant $0$. The same triples describe the tilings of the plane by equal triangles with the angles $\pi/p$, $\pi/q$, $\pi/r$. The triples with a sum greater than $1$ belong in the same way to the sphere and to the regular solids.
+The inequality @eq:dynk-pqr is not only necessary. Give $T_{p,q,r}$ the matrix with $2$ on the diagonal and $-1$ for each edge, and let $x_p$ be its determinant for fixed $q$ and $r$. For $p = 1$ we have a chain with $q + r - 1$ vertices, so $x_1 = q + r$. Now remove the end of the first arm. By the expansion @eq:dynk-leaf, $x_p = 2x_{p-1} - x_{p-2}$ for $p \geq 3$. For $p = 2$ the common vertex is the neighbor of the end. Without both, two chains with $q - 1$ and $r - 1$ vertices remain, so $x_2 = 2(q + r) - qr$. So each step adds the same number $q + r - qr$, and $x_p = qr + p(q + r - qr)$. This is
+$$ \det T_{p,q,r} = pqr\left(\frac1p + \frac1q + \frac1r - 1\right) . $$ {#eq:dynk-tpqr-det}
+Suppose that the inequality holds. Build the tree from the chain of the second and the third arm, and then add the vertices of the first arm one by one. Every step gives a chain or a tree $T_{k,q,r}$ with $k \leq p$. All their determinants are positive, because $1/k \geq 1/p$. So the matrix is positive definite by the test of the leading minors (@thm:positive-definite-tests), and half of it contains the inner products of an admissible set.
+
+For $(5, 3, 2)$ this is $6 + 10 + 15 - 30 = 1$, the determinant of $E_8$. The three triples with the sum equal to $1$ are $(3, 3, 3)$, $(4, 4, 2)$ and $(6, 3, 2)$, and their trees have the determinant $0$. The same triples describe the tilings of the plane by equal triangles with the angles $\pi/p$, $\pi/q$, $\pi/r$. The triples with a sum greater than $1$ belong in the same way to the sphere and to the regular solids.
 
 ## A search by computer
 
@@ -103,9 +105,9 @@ The search finds the types of the theorem and nothing else. This is true in ever
 ::: example ex:dynk-finite-type (Every matrix of finite type is a Cartan matrix)
 Let $C$ have finite type. Let $S$ be the symmetric matrix with $2$ on the diagonal and $-\sqrt{c_{ij}c_{ji}}$ in the other places. Suppose first that the graph of $C$ has no cycle. In the expansion of a principal minor only products over pairs $c_{ij}c_{ji}$ remain, so $S$ and $C$ have the same principal minors. So $S$ is positive definite, and $\tfrac12S$ contains the inner products of an admissible set.
 
-Now suppose that there is a cycle, and take a shortest one. Its part of $C$ has two more terms in the determinant, $-P_1$ and $-P_2$, the products of the $|c_{ij}|$ in the two directions around the cycle. For $S$ both are replaced by $\sqrt{P_1P_2}$. Since $P_1 + P_2 \geq 2\sqrt{P_1P_2}$, the determinant of $S$ is at least that of $C$, so it is positive. The smaller minors agree as before. So this part of $S$ is positive definite and gives an admissible set with a cycle, against rule 3.
+Now suppose that there is a cycle, and take a shortest one. Its part of $C$ has two more terms in the determinant, $-P_1$ and $-P_2$, the products of the $|c_{ij}|$ in the two directions around the cycle. For $S$ both are replaced by $-\sqrt{P_1P_2}$. Since $P_1 + P_2 \geq 2\sqrt{P_1P_2}$, the determinant of $S$ is at least that of $C$, so it is positive. The smaller minors agree as before. So this part of $S$ is positive definite and gives an admissible set with a cycle, against rule 3.
 
-So the proof of @thm:dynk-diagrams applies to $C$. If the graph is connected, $C$ is a reordering of the matrix of one of the nine types.
+So the proof of @thm:dynk-diagrams applies to $C$. If the graph is connected, $C$ is a reordering of the matrix of one of the nine types. By Section 9.6 each of these is a Cartan matrix, and a matrix with several components is built from such blocks.
 :::
 
 ::: check chk:dynk-classification-diagrams

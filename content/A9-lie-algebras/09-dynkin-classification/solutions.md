@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:dynk-diagrams
 1. For $B_2$ there are two lines with the arrow from $1$ to $2$, since $\varepsilon_2$ is short. For $C_2$ the arrow goes from $2$ to $1$, since $2\varepsilon_2$ is long. The exchange of the two vertices is an isomorphism, so the diagrams are the same.
-2. The pairings of the dual roots are $\langle\alpha^\vee, \beta^\vee\rangle = \langle\beta, \alpha\rangle$. So the matrix is transposed, the edges stay, and every arrow is reversed.
+2. By @exr:rsys-dual the coroots $\alpha_i^\vee$ form a base of $\Phi^\vee$. The pairings of the dual roots are $\langle\alpha^\vee, \beta^\vee\rangle = \langle\beta, \alpha\rangle$. So the matrix is transposed, the edges stay, and every arrow is reversed.
 3. The diagram is connected by @prop:dynk-connected. Start with one vertex and add the others one by one, each joined to an earlier one. Each of the $n - 1$ steps gives at least one new pair of joined vertices.
 :::
 
@@ -71,7 +71,7 @@ For $n = 1$ the determinant is $2$, and for $n = 2$ it is $4 - 1 = 3$. For large
 :::
 
 ::: solution exr:dynk-rank-two-dim
-The root system of a simple algebra is irreducible. By @thm:rsys-rank-two the irreducible root systems of rank $2$ are $A_2$, $B_2$ and $G_2$ with $6$, $8$ and $12$ roots. The dimension is $2$ plus the number of roots, so it is $8$, $10$ or $14$. The algebra that is semisimple but not simple has the root system $A_1 \times A_1$ with $4$ roots. It is $\mathfrak{sl}_2 \oplus \mathfrak{sl}_2$ with the dimension $6$.
+The root system of a simple algebra is irreducible. By @thm:rsys-rank-two the irreducible root systems of rank $2$ are $A_2$, $B_2$ and $G_2$ with $6$, $8$ and $12$ roots. The dimension is $2$ plus the number of roots, so it is $8$, $10$ or $14$. All three occur, for $\mathfrak{sl}_3$, $\mathfrak{so}_5$ and $\mathfrak{g}_2$. The algebra that is semisimple but not simple has the root system $A_1 \times A_1$ with $4$ roots. It is $\mathfrak{sl}_2 \oplus \mathfrak{sl}_2$ with the dimension $6$.
 :::
 
 ::: solution exr:dynk-delete
@@ -271,5 +271,5 @@ example (ι R M N : Type*) [CommRing R] [CharZero R] [IsDomain R] [Finite ι]
   RootPairing.EmbeddedG2.card_index_eq_twelve P
 ```
 
-The roots are numbered by the finite type `ι`, so `Nat.card ι` is the number of roots. The statement says that in rank $2$ or more a pairing $-3$ occurs only in $G_2$. In our proof this is step 1 of @thm:dynk-diagrams: no other edge meets a triple edge.
+The roots are numbered by the finite type `ι`, so `Nat.card ι` is the number of roots. The statement says that an irreducible root system with a pairing $-3$ has $12$ roots. By the classification it is $G_2$. In our proof this is step 1 of @thm:dynk-diagrams: no other edge meets a triple edge.
 :::

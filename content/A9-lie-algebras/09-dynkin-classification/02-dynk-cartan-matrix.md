@@ -46,7 +46,7 @@ A program computes the matrix from the vectors with exact fractions.
 Input: a base $\alpha_1, \dots, \alpha_n$. Output: the matrix $C$ and the list of the edges of the diagram.
 
 1. For all $i$ and $j$ compute $c_{ij} = 2(\alpha_i, \alpha_j)/(\alpha_j, \alpha_j)$.
-2. For each pair $i \neq j$ with $c_{ij} \neq 0$ record $c_{ij}c_{ji}$ lines between $i$ and $j$. If $c_{ij} < -1$, record an arrow from $i$ to $j$.
+2. For each pair $i < j$ with $c_{ij} \neq 0$ record $c_{ij}c_{ji}$ lines between $i$ and $j$. If $c_{ij} < -1$, record an arrow from $i$ to $j$. If $c_{ji} < -1$, record one from $j$ to $i$.
 :::
 
 ```go file=examples/A9/dynkin/dynkin.go region=cartan
@@ -84,7 +84,7 @@ The proof is also a method: it finds all positive roots from the matrix, one hei
 
 ## The determinant
 
-Which matrices of integers are Cartan matrices? The next statement gives a condition that a computer can test. A principal minor of a matrix is the determinant that remains when we delete some rows and the columns with the same numbers.
+Which matrices of integers are Cartan matrices? The next statement gives a condition that a computer can test. A principal minor of a matrix is the determinant that remains when we delete some rows, or none, and the columns with the same numbers.
 
 ::: proposition prop:dynk-det (Determinants of Cartan matrices)
 1. All principal minors of a Cartan matrix are positive. In particular $\det C > 0$.

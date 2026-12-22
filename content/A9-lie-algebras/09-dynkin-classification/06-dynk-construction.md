@@ -143,7 +143,7 @@ The table gives the coefficients $k_1, \dots, k_n$ in the numbering of @fig:dynk
 | $F_4$ | $\varepsilon_1 + \varepsilon_2$ | $2, 3, 4, 2$ | $11$ |
 | $G_2$ | $-\varepsilon_1 - \varepsilon_2 + 2\varepsilon_3$ | $3, 2$ | $5$ |
 
-To check a row it is enough to see that the vector is the sum with these coefficients and that its products with all simple roots are $\geq 0$. In $E_8$ the highest root is $\delta$ itself. It is orthogonal to all simple roots except $\alpha_8$, and this explains why its orthogonal roots form $E_7$.
+To check a row it is enough to see three things. The vector is a root of the largest length, it is the sum with these coefficients, and its products with all simple roots are $\geq 0$. Then $\theta + \alpha_i$ is longer than $\theta$, so it is not a root, and @prop:dynk-highest applies. The length matters: in $B_n$ the short root $\varepsilon_1$ also has products $\geq 0$ with all simple roots. In $E_8$ the highest root is $\delta$ itself. It is orthogonal to all simple roots except $\alpha_8$, and this explains why its orthogonal roots form $E_7$.
 
 ::: figure fig:dynk-g2-in-a2 {fig=a9-dynk-g2-in-a2 width=0.58}
 $G_2$ as two hexagons. The long roots, in ink, form a root system $A_2$ with the simple roots $\alpha_2$ and $3\alpha_1 + \alpha_2$. The short roots, in color, are one third of the sums of two neighbors in the outer hexagon. So $2\alpha_1 + \alpha_2$ is the center of the colored triangle. The highest root is $3\alpha_1 + 2\alpha_2$.

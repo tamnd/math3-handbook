@@ -47,8 +47,8 @@ The same computation works when $\sigma$ has order $2$ and no edge joins two ver
 
 | Diagram | Orbits | Result |
 | --- | --- | --- |
-| $A_{2n-1}$ | $\{i, 2n - i\}$ for $i < n$, and $\{n\}$ | $C_n$ |
-| $D_{n+1}$ | $\{i\}$ for $i < n$, and $\{n, n + 1\}$ | $B_n$ |
+| $A_{2n-1}$, $n \geq 2$ | $\{i, 2n - i\}$ for $i < n$, and $\{n\}$ | $C_n$ |
+| $D_{n+1}$, $n \geq 3$ | $\{i\}$ for $i < n$, and $\{n, n + 1\}$ | $B_n$ |
 | $E_6$ | $\{2\}, \{4\}, \{3, 5\}, \{1, 6\}$ | $F_4$ |
 | $D_4$ | $\{2\}, \{1, 3, 4\}$ | $G_2$ |
 

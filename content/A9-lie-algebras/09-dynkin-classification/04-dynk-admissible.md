@@ -57,11 +57,11 @@ The graphs of @fig:dynk-forbidden fail for the following reasons.
 
 - A cycle contradicts rule 3.
 - A vertex with four single edges contradicts rule 4. So does a vertex with two double edges, or with a triple edge and one more edge.
-- A branch point is a vertex with three neighbors. If there are two of them, the chain between them has two more edges at each end. By rule 5 we shrink it to a vertex with four edges, against rule 4.
-- If there are two double edges, we shrink the chain between them. We get a vertex with two double edges, so again four edges.
+- A branch point is a vertex with three neighbors. If there are two of them with only single edges between them, take two that are nearest to each other. The chain between them has two more edges at each end. By rule 5 we shrink it to a vertex with four edges, against rule 4.
+- If there are two double edges, take two that are nearest to each other, and shrink the chain between them. We get a vertex with two double edges, so again four edges.
 :::
 
-We can also see the contradiction in one vector. Let $u$ have four neighbors $v_1, \dots, v_4$ with single edges. Then
+We can also see the contradiction in one vector. Let $u$ have four neighbors $v_1, \dots, v_4$ with single edges, no two of them joined. Then
 $$ (2u + v_1 + v_2 + v_3 + v_4, \ 2u + v_1 + v_2 + v_3 + v_4) = 4 + 4 + 2 \cdot 2 \cdot 4 \cdot (-\tfrac12) = 0 . $$
 But $2u + v_1 + v_2 + v_3 + v_4 \neq 0$ if the vectors are independent. @exr:dynk-rules finds such a vector for each forbidden graph, and this gives a second proof.
 

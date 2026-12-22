@@ -45,7 +45,7 @@ The same order appears in (S4). We have $[e_1, e_2] = E_{14} + E_{23}$ and $[e_1
 
 ## Serre's theorem
 
-The relations hold in $L$, so there is a surjective homomorphism $L(C) \to L$. Is it an isomorphism? The algebra $L(C)$ is a quotient of a free Lie algebra, and it could be larger than $L$. It could even have infinite dimension. The following theorem says that this does not happen, and it does not need the algebra $L$ at all. It is **Serre's theorem on generators and relations**, and we state it without proof.
+By @prop:pbw-free-universal there is a homomorphism from the free Lie algebra on $3n$ generators to $L$ that sends the generators to the elements $e_i, f_i, h_i$ of $L$. These satisfy the relations and generate $L$, so we get a surjective homomorphism $L(C) \to L$. Is it an isomorphism? The algebra $L(C)$ is a quotient of a free Lie algebra, and it could be larger than $L$. It could even have infinite dimension. The following theorem says that this does not happen, and it does not need the algebra $L$ at all. It is **Serre's theorem on generators and relations**, and we state it without proof.
 
 ::: theorem thm:dynk-serre (Serre's theorem, without proof)
 Let $\Phi$ be a root system with a base $\alpha_1, \dots, \alpha_n$ and the Cartan matrix $C$. Then $L(C)$ is a semisimple Lie algebra of finite dimension. The elements $h_1, \dots, h_n$ form a basis of a maximal toral subalgebra $H$ of $L(C)$. Let $\alpha'_j \in H^*$ be the linear function with $\alpha'_j(h_i) = c_{ji}$. Then $\alpha'_1, \dots, \alpha'_n$ is a base of the root system of $L(C)$ with respect to $H$, with the Cartan matrix $C$. So this root system is isomorphic to $\Phi$.
@@ -70,7 +70,7 @@ Let $\alpha_1, \dots, \alpha_n$ be a base of $\Phi$. Then $\varphi(\alpha_1), \d
 
 By the root space decomposition and @thm:rtsp-dim-one, a semisimple algebra has the dimension of a maximal toral subalgebra plus the number of its roots. For $L$ and $L'$ this is $n + |\Phi|$. By @thm:dynk-serre it is also $n + |\Phi|$ for $L(C)$. So $\pi$ and $\pi'$ are isomorphisms, and $g = \pi' \circ \pi^{-1}$ is an isomorphism from $L$ to $L'$.
 
-We have $g(h_i) = h'_i$, and these elements span $H$ and $H'$. So $g(H) = H'$. For $x \in L_\beta$ we have $[h_i, x] = \langle\beta, \alpha_i\rangle x$. So $[h'_i, g(x)] = \langle\beta, \alpha_i\rangle g(x) = \langle\varphi(\beta), \varphi(\alpha_i)\rangle g(x)$ for all $i$. So $g(x)$ is in the root space of $\varphi(\beta)$.
+We have $g(h_i) = h'_i$, and these elements span $H$ and $H'$. So $g(H) = H'$. For $x \in L_\beta$ we have $[h_i, x] = \langle\beta, \alpha_i\rangle x$. So $[h'_i, g(x)] = \langle\beta, \alpha_i\rangle g(x) = \langle\varphi(\beta), \varphi(\alpha_i)\rangle g(x)$ for all $i$. So $g(x)$ is in the root space of $\varphi(\beta)$. Both spaces have dimension $1$, so $g(L_\beta) = L'_{\varphi(\beta)}$.
 :::
 
 The proof uses only the dimension in Serre's theorem. Other proofs of the isomorphism theorem do not need the relations [@humphreys1972, Section 14]. There are also constructions of the algebra from the root system that avoid the free Lie algebra. Geck writes down matrices for $e_i$ and $f_i$ on a space with a basis of $n + |\Phi|$ elements, and all their entries are integers $\geq 0$ [@geck2017].
