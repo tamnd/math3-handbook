@@ -1775,6 +1775,8 @@ symbols:
         meaning: the Riemann-Roch space L(D) of a divisor D, the meromorphic functions f with div f + D >= 0, and 0
       - scope: A9
         meaning: the irreducible quotient L(lambda) of the Verma module of highest weight lambda
+      - scope: A9/09-dynkin-classification
+        meaning: the Lie algebra L(C) with the generators e_i, f_i, h_i and the Serre relations of a Cartan matrix C
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3861,6 +3863,8 @@ symbols:
         meaning: the Cartan matrix of k[G]
       - scope: A9/08-weyl-group
         meaning: the fundamental chamber of a base of a root system
+      - scope: A9/09-dynkin-classification
+        meaning: the Cartan matrix of a base of a root system, with the pairing of alpha_i and alpha_j in place (i, j)
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -4683,6 +4687,8 @@ symbols:
         meaning: the number 1 - 1/q for an alphabet of q letters
       - scope: P4/06-chains-queues
         meaning: 'a bound on the rates'
+      - scope: A9/09-dynkin-classification
+        meaning: the highest root of an irreducible root system
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -7449,6 +7455,8 @@ symbols:
         meaning: the expectation threshold of an up-set F, the largest p at which F is p-small, as q(F)
       - scope: P4/06-chains-queues
         meaning: 'the rate of jumps from x to y, and the rate of leaving x, as q(x)'
+      - scope: A9/09-dynkin-classification
+        meaning: the quadratic form q(d) of a quiver
   - latex: 'd^*'
     meaning: the optimal value of the dual problem, the supremum of q(lambda, nu) over lambda >= 0
     concept: lagrange-dual-problem
@@ -7716,6 +7724,8 @@ symbols:
       - scope: D5/08-berlekamp-welch
         meaning: 'the unknown polynomials of the Berlekamp-Welch algorithm'
       - scope: A9/08-weyl-group
+        meaning: the number of positive roots of a root system
+      - scope: A9/09-dynkin-classification
         meaning: the number of positive roots of a root system
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
@@ -9740,6 +9750,47 @@ symbols:
     volume: A9
   - latex: '\mu \leq \lambda'
     meaning: lambda - mu is a sum of simple roots, the order on the weights
+    volume: A9
+  # A9 Lie Algebras, Chapter 9
+  - latex: 'T_{p,q,r}'
+    meaning: the tree of three chains with p, q and r vertices that share one end vertex
+    concept: dynkin-diagram
+    volume: A9
+  - latex: 'E_6'
+    meaning: the root system of rank 6 with 72 roots, and its diagram
+    concept: dynkin-diagram
+    volume: A9
+  - latex: 'E_7'
+    meaning: the root system of rank 7 with 126 roots, and its diagram
+    concept: dynkin-diagram
+    volume: A9
+  - latex: 'E_8'
+    meaning: the root system of rank 8 with 240 roots, and its diagram
+    concept: dynkin-diagram
+    volume: A9
+  - latex: 'F_4'
+    meaning: the root system of rank 4 with 48 roots, and its diagram
+    concept: dynkin-diagram
+    volume: A9
+  - latex: '\mathfrak{e}_6'
+    meaning: the exceptional Lie algebra of type E_6, of dimension 78
+    concept: exceptional-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{e}_7'
+    meaning: the exceptional Lie algebra of type E_7, of dimension 133
+    concept: exceptional-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{e}_8'
+    meaning: the exceptional Lie algebra of type E_8, of dimension 248
+    concept: exceptional-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{f}_4'
+    meaning: the exceptional Lie algebra of type F_4, of dimension 52
+    concept: exceptional-lie-algebra
+    volume: A9
+  - latex: '\mathfrak{g}_2'
+    meaning: the exceptional Lie algebra of type G_2, of dimension 14
+    concept: exceptional-lie-algebra
     volume: A9
   # N9 Partial Differential Equations, Chapter 1
   - latex: 'D^{.} .'
