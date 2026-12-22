@@ -107,7 +107,7 @@ Suppose that test functions $\varphi_j$ on $U$ converge to $1$ in $W^{1,p}(U)$. 
 :::
 
 ::: solution exr:esb-lines
-*From lines to weak derivatives.* Let $\varphi$ be a test function. On almost every line parallel to $e_i$ the function $\tilde u \varphi$ is absolutely continuous on compact intervals in $U$, and $\varphi$ is $0$ near the ends of finitely many such intervals that cover its support on the line. So $\int \tilde u \, \partial_i \varphi \, dx_i = -\int \partial_i \tilde u \, \varphi \, dx_i$. Integrate over the lines with Fubini's theorem.
+*From lines to weak derivatives.* Let $\varphi$ be a test function. On almost every line parallel to $e_i$ the function $\tilde u \varphi$ is absolutely continuous on compact intervals in $U$. Finitely many such intervals cover the support of $\varphi$ on the line, and $\varphi$ is $0$ near their ends. So $\int \tilde u \, \partial_i \varphi \, dx_i = -\int \partial_i \tilde u \, \varphi \, dx_i$. Integrate over the lines with Fubini's theorem.
 
 *From weak derivatives to lines.* By @thm:esb-meyers-serrin there are smooth $u_j \to u$ in $W^{1,p}(U)$ with $\lVert u_{j+1} - u_j \rVert_{W^{1,p}(U)} \le 2^{-j}$. Let $v_j = u_{j+1} - u_j$, and let $Q$ be a closed box in $U$. By Hölder's inequality $\sum_j \int_Q (|v_j| + |\partial_i v_j|) \, dx < \infty$. So on almost every line $\ell$ parallel to $e_i$ we have $\sum_j \int_{\ell \cap Q} (|v_j| + |\partial_i v_j|) \, dx_i < \infty$. On an interval $I$ a function $v$ of class $C^1$ satisfies $\max |v| \le \frac{1}{|I|} \int_I |v| + \int_I |v'|$. Hence on such a line $u_j$ converges uniformly on $\ell \cap Q$, and $\partial_i u_j$ converges in $L^1(\ell \cap Q)$. The limit is absolutely continuous, and its derivative is the limit of $\partial_i u_j$.
 

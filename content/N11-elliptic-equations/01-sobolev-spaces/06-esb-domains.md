@@ -7,7 +7,7 @@ title: Lipschitz domains
 For everything that happens at the boundary we need a condition on $U$. A smooth boundary is more than we need: a cube and a cone should be allowed. The condition is that $U$ lies on one side of a graph, near each boundary point.
 
 ::: definition def:esb-lipschitz-domain (Lipschitz domain)
-A bounded open set $U \subset \mathbb{R}^n$, $n \ge 2$, is a **Lipschitz domain** if for each $x_0 \in \partial U$ there are a ball $B = B_r(x_0)$, a rotation of the axes, and a Lipschitz function $\psi \colon \mathbb{R}^{n-1} \to \mathbb{R}$, such that in the new coordinates $y = (y', y_n)$
+A bounded open set $U \subset \mathbb{R}^n$, $n \ge 2$, is a **Lipschitz domain** if each $x_0 \in \partial U$ has the following property. There are a ball $B = B_r(x_0)$, a rotation of the axes, and a Lipschitz function $\psi \colon \mathbb{R}^{n-1} \to \mathbb{R}$, such that in the new coordinates $y = (y', y_n)$
 $$ U \cap B = \{ y \in B : y_n > \psi(y') \} . $$ {#eq:esb-graph}
 We call $(B, \psi)$ a *chart*. For $n = 1$ a Lipschitz domain is a finite union of bounded open intervals at positive distances from each other.
 :::

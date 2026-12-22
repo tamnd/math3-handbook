@@ -30,7 +30,7 @@ In the language of N8 the condition says that $g \in H^{1/2}(\mathbb{T})$ (@def:
 3. *Hadamard's function.* For $g = \sum_n n^{-2} \sin(n! \, \theta)$ of @prop:pne-hadamard $E(g) = \pi \sum_n n! \, n^{-4} = \infty$, although $g$ is continuous.
 :::
 
-So a trace can be discontinuous only in a subtle way: a jump is too much, but $\log \log \frac{e}{|\theta|}$ is allowed near $\theta = 0$, as @ex:esb-loglog on a half-disc shows. @fig:esb-trace compares the first and the second function.
+So a trace can be discontinuous only in a subtle way. A jump is too much, but $\log \log \frac{e}{|\theta|}$ is allowed near $\theta = 0$, as @ex:esb-loglog on a half-disc shows. @fig:esb-trace compares the first and the second function.
 
 ::: figure fig:esb-trace {fig=n11-esb-trace width=0.95}
 Level lines of the harmonic extension in the disc for two boundary functions. (a) $g = |\theta|$. The energy is $5.357$. (b) The jump from $-1$ to $1$ at two points. All level lines run into these points. Near them $|\nabla u|$ grows like the inverse of the distance, and the energy is infinite.

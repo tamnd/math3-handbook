@@ -5121,6 +5121,8 @@ symbols:
         meaning: 'the end of a time interval [0, T], or the first time at a level'
       - scope: T2/06-class-group
         meaning: the largest multiple that is needed in Hurwitz's division lemma
+      - scope: N11/01-sobolev-spaces
+        meaning: the trace operator, which gives the boundary values of a Sobolev function
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -7520,6 +7522,8 @@ symbols:
         meaning: the Sobolev space H^s(R^n) of order s, the tempered distributions T with (1 + |xi|^2)^{s/2} \hat T in L^2
       - scope: G6/06-riemann-roch
         meaning: the first cohomology H^1(D) of a divisor D on a compact Riemann surface, the Laurent tail divisors for D modulo those of the meromorphic functions; for the pair H^1(X; C), the cohomology of X
+      - scope: N11
+        meaning: the Sobolev space W^{k,2}(U) of an open set U
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -11425,10 +11429,16 @@ symbols:
     meaning: the limit of u from the left at a jump
     concept: rankine-hugoniot-condition
     volume: N9
+    local:
+      - scope: N11
+        meaning: the negative part max(-u, 0) of a function u
   - latex: 'u_+'
     meaning: the limit of u from the right at a jump
     concept: rankine-hugoniot-condition
     volume: N9
+    local:
+      - scope: N11
+        meaning: the positive part max(u, 0) of a function u
   - latex: '[q]'
     meaning: the jump of q across a curve, the right limit minus the left limit
     concept: rankine-hugoniot-condition
@@ -11576,3 +11586,19 @@ symbols:
     meaning: the class of a curve on the plane blown up at r points
     concept: divisor-class-on-surface
     volume: G7
+  # N11 Elliptic Equations, Chapter 1
+  - latex: '. \Subset .'
+    meaning: the closure of V is compact and lies in U
+    volume: N11
+  - latex: 'W^{.}(.)'
+    meaning: the Sobolev space of the functions in L^p(U) with weak derivatives up to the order k in L^p(U)
+    concept: sobolev-space-domain
+    volume: N11
+  - latex: 'W_0^{.}(.)'
+    meaning: the closure of the test functions on U in the Sobolev space W^{k,p}(U)
+    concept: sobolev-space-zero-boundary
+    volume: N11
+  - latex: 'H_0^{.}(.)'
+    meaning: the closure of the test functions on U in the Sobolev space H^k(U)
+    concept: sobolev-space-zero-boundary
+    volume: N11
