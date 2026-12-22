@@ -4,13 +4,13 @@ title: "Tychonoff's example"
 
 ## A rod that warms up with no cause
 
-A rod has the temperature $0$ everywhere at the time $0$, and it has no source. We now write down a solution of the heat equation for this rod that is not $0$ at later times. Andrey Tychonoff found it in 1935, and it is known as **Tychonoff's example** [@tychonoff1935b]. It does not contradict @thm:pht-growth, since it grows too fast as $|x| \to \infty$.
+A rod has the temperature $0$ everywhere at the time $0$, and no source. We now write down a solution that is not $0$ at later times. Andrey Tychonoff found it in 1935, and it is known as **Tychonoff's example** [@tychonoff1935b]. It does not contradict @thm:pht-growth, since it grows too fast as $|x| \to \infty$.
 
 The idea is to exchange the roles of $x$ and $t$. Prescribe the temperature at the point $x = 0$ for all times, say $\varphi(t)$, with $u_x(0, t) = 0$. Look for a power series $u(x, t) = \sum_k c_k(t) x^k$. The equation $u_{xx} = u_t$ gives $(k + 2)(k + 1) c_{k+2} = c_k'$, and with $c_0 = \varphi$, $c_1 = 0$ we get
 $$ u(x, t) = \sum_{k=0}^\infty \frac{\varphi^{(k)}(t)}{(2k)!} \, x^{2k} . $$ {#eq:pht-tychonoff}
-We want a function $\varphi$ that is $0$ for $t \le 0$ and not $0$ later. No function with a convergent Taylor series at $0$ can do this. But the smooth function
+We want a function $\varphi$ that is $0$ for $t \le 0$ and not $0$ later. The smooth function
 $$ \varphi(t) = e^{-1/t^2} \ \text{ for } t > 0 , \qquad \varphi(t) = 0 \ \text{ for } t \le 0 $$ {#eq:pht-flat}
-does. All its derivatives at $0$ are $0$ (@ex:tay-flat). The question is whether the series converges, because the derivatives of this function are large. The derivative of the order $k$ is of the size $k!$ times a power of $\frac1t$, and the factor $(2k)!$ is just enough.
+does this. All its derivatives at $0$ are $0$ (@ex:tay-flat). Its derivatives for $t > 0$ are large, and the question is whether the series converges.
 
 ::: lemma lem:pht-flat-derivatives (The derivatives of the flat function)
 For all $k \ge 0$ and $t > 0$,
@@ -36,7 +36,7 @@ Let $\varphi$ be the function @eq:pht-flat. The series @eq:pht-tychonoff converg
 :::
 
 ::: proof
-The plan. Step 1 shows that the series, and each series that comes from it by differentiation, converges uniformly on every strip $|x| \le R$. This gives part 1, also at the points with $t = 0$. The other parts follow from the formula and the lemma.
+The plan. Step 1 shows that all the differentiated series converge uniformly on every strip $|x| \le R$. This gives part 1. The other parts follow from the formula and the lemma.
 
 Step 1. Let $m_k = k! \, 8^k (\frac ke)^{k/2}$ be the bound in @eq:pht-flat-bound. It holds for all real $t$, since $\varphi^{(k)}(t) = 0$ for $t \le 0$. Differentiate one term $i$ times in $t$ and $j$ times in $x$. The result is $0$ if $2k < j$, and otherwise, for $|x| \le R$,
 $$ \Big| \varphi^{(k+i)}(t) \, \frac{x^{2k - j}}{(2k - j)!} \Big| \le m_{k+i} \, \frac{R^{2k - j}}{(2k - j)!} . $$
@@ -44,7 +44,7 @@ The right side does not depend on $(x, t)$. We show with the ratio test that its
 $$ \frac{m_{l+1}}{m_l} = 8(l + 1) \, \sqrt{\frac{l + 1}{e}} \, \Big( 1 + \frac1l \Big)^{l/2} \le 8(l + 1)^{3/2} , $$
 since $(1 + \frac1l)^l \le e$. So the ratio of two neighboring bounds is at most
 $$ \frac{8(k + i + 1)^{3/2} R^2}{(2k - j + 1)(2k - j + 2)} , $$
-and this tends to $0$ as $k \to \infty$. The denominator has the order $k^2$ and wins against $k^{3/2}$.
+and this tends to $0$ as $k \to \infty$.
 
 By the test of Weierstrass (@thm:weierstrass-m-test) all these series converge uniformly on $[-R, R] \times \mathbb{R}$. Their terms are continuous. By @thm:uniform-limit-derivative, applied to the partial sums in one variable at a time, the sum $u$ has all partial derivatives, they are the sums of the differentiated series, and they are continuous. Since $R$ was arbitrary, this holds on $\mathbb{R}^2$. In particular
 $$ u_{xx} = \sum_{k=1}^\infty \varphi^{(k)}(t) \, \frac{x^{2k-2}}{(2k-2)!} = \sum_{k=0}^\infty \varphi^{(k+1)}(t) \, \frac{x^{2k}}{(2k)!} = u_t . $$
@@ -58,9 +58,9 @@ As a function of $s = \frac1t$ the exponent $8x^2 s - \frac{s^2}{2}$ has its max
 Part 4. If such constants existed, then @thm:pht-growth for $u$ and for $-u$ would give $u = 0$ on $\mathbb{R} \times [0, T]$, against part 2.
 :::
 
-So a Cauchy problem on $\mathbb{R}$ that has one solution has infinitely many: if $u_1$ is one, then $u_1 + bu$ is another for each number $b$. All of them are smooth. The bound on the growth in @cor:pht-well-posed is a real condition.
+So a Cauchy problem on $\mathbb{R}$ that has one solution has infinitely many: if $u_1$ is one, then $u_1 + bu$ is another for each number $b$.
 
-The exponent $4$ in part 3 is not the best one. For $e^{-1/t^p}$ with $p > 1$ in place of $e^{-1/t^2}$ the same proof gives a bound $\exp(C|x|^{q})$ with $q = \frac{2p}{p - 1}$. For large $p$ this is as near to $2$ as we like. So among the powers of $|x|$ the exponent $2$ is the border between uniqueness and its failure (@exr:pht-tychonoff-1935).
+The exponent $4$ in part 3 is not the best one. Among the powers of $|x|$ the exponent $2$ is the border between uniqueness and its failure (@exr:pht-tychonoff-1935).
 
 ## Numbers
 
@@ -75,18 +75,18 @@ Take $t = 0.3$. Then $u(0, t) = e^{-1/0.09} = 1.5 \cdot 10^{-5}$. The numbers of
 | $k = 40$ | $3.60$ | $-71.2$ | $-7.68 \cdot 10^9$ |
 | all | $3.60$ | $0.204$ | $0.729$ |
 
-The terms are large and have both signs, and they cancel nearly completely. At $x = 5$ the largest term is about $2.7 \cdot 10^{11}$, and the sum is $0.729$. So about $12$ digits are lost in the addition, even if every term is exact to the last digit. @fig:pht-tychonoff shows the partial sums.
+The terms have both signs and cancel nearly completely. At $x = 5$ the largest term is about $2.7 \cdot 10^{11}$, and the sum is $0.729$. So about $12$ digits are lost in the addition, even if every term is exact to the last digit. @fig:pht-tychonoff shows the partial sums.
 
-At the fixed time $0.3$ the sum itself stays small. Where is the growth, then? It is in short bursts at small times. The largest value of $u(x, t)$ over $0 < t \le 1$ is about $23$ for $x = 3$, at $t = 0.16$, and about $5 \cdot 10^3$ for $x = 4$, at $t = 0.084$. The farther out, the earlier and the higher is the burst. No bound $Ae^{a|x|^2}$ can hold for all times at once.
+At the time $0.3$ the sum itself stays small. The growth comes in short bursts at small times. The largest value of $u(x, t)$ over $0 < t \le 1$ is about $23$ for $x = 3$, at $t = 0.16$, and about $5 \cdot 10^3$ for $x = 4$, at $t = 0.084$.
 :::
 
 ::: figure fig:pht-tychonoff {fig=n9-pht-tychonoff width=0.85}
 Partial sums of @eq:pht-tychonoff at $t = 0.3$ against $x$, with the terms up to $k = 5$, $10$, $20$ and $40$ (thin), and the sum of the series (thick). The vertical scale is linear from $-1$ to $1$ and logarithmic beyond, in both directions. The bend of a thin curve away from the thick one moves to the right as terms are added.
 :::
 
-Where does the heat come from? Not from inside the rod: the rod has no source, and each piece of it obeys the equation. For small $t$ the solution oscillates wildly far out, with hot and cold places next to each other, and as $t \to 0$ they move to infinity. One may say that the heat comes in from infinity. A real rod is finite, so this solution has no meaning for it. Mathematics has to exclude it by a condition, and physics does it with the word "bounded".
+Where does the heat come from? For small $t$ the solution oscillates wildly far out, with hot and cold places next to each other, and as $t \to 0$ they move to infinity. One may say that the heat comes in from infinity. A real rod is finite, so this solution has no meaning for it.
 
-Another condition also works. A temperature above the absolute zero is positive, and David Widder proved in 1944 that a solution $u \ge 0$ is fixed by its start, with no bound on the growth [@widder1944]. @exr:pht-widder leads through the proof.
+Another condition also works. David Widder proved in 1944 that a solution $u \ge 0$ is fixed by its start, with no bound on the growth [@widder1944]. @exr:pht-widder leads through the proof.
 
 ::: check chk:pht-tychonoff
 1. Show that $u(x, t) = \sum_k \frac{\varphi^{(k)}(t)}{(2k)!} x^{2k}$ is a polynomial in $x$ and $t$ for $\varphi(t) = t^2$, and check the equation.

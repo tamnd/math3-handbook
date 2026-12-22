@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:pht-opening
-1. After $9$ hours. Three times the distance needs nine times the time.
+1. After $9$ hours. The time grows like the square of the distance.
 2. For $u = x$ both sides are $0$. For $u = x^2 + 2t$ both sides are $2$. We have $x = t^{1/2} \cdot \frac{x}{\sqrt t}$, so $\alpha = -\frac12$, and $x^2 + 2t = t \big( \frac{x^2}{t} + 2 \big)$, so $\alpha = -1$.
 3. $K_1(0) = (4\pi)^{-1/2} = 0.2821$. It falls by the factor $\sqrt{100} = 10$.
 :::
@@ -13,7 +13,7 @@ title: Solutions
 ::: answer chk:pht-cauchy
 1. $u(x, t) = 3 + e^{-4t} \cos 2x$, by linearity and @ex:pht-gaussian.
 2. Here $a = \frac18$, so for $0 < t < T_a = 2$.
-3. The bound in @eq:pht-envelope has the factor $(4\pi\tau_0)^{-n/2}$, and $p(z, \frac1t)$ is bounded only for $\frac1t \le \frac{1}{\tau_0}$. As $t \to 0$ the kernel and its derivatives are not bounded.
+3. The bound in @eq:pht-envelope has the factor $(4\pi\tau_0)^{-n/2}$, and $p(z, \frac1t)$ is bounded only for $\frac1t \le \frac{1}{\tau_0}$.
 4. $u(x, t) = \int_{-\infty}^x K_t(z) \, dz = \frac12 \big( 1 + \operatorname{erf}\big( \frac{x}{\sqrt{4t}} \big) \big)$. For fixed $x$ this tends to $\frac12$.
 :::
 
@@ -43,7 +43,7 @@ title: Solutions
 
 ::: answer chk:pht-tychonoff
 1. Here $\varphi' = 2t$, $\varphi'' = 2$ and the later derivatives are $0$. So $u = t^2 + tx^2 + \frac{x^4}{12}$, and $u_t = 2t + x^2 = u_{xx}$.
-2. For the uniform convergence in Step 1 near $t = 0$. The first bound with $\frac8t$ in it gives uniform convergence only for $t \ge \tau_0 > 0$, and then we would know nothing about the derivatives at $t = 0$.
+2. For the uniform convergence in Step 1 near $t = 0$. The first bound with $\frac8t$ in it gives uniform convergence only for $t \ge \tau_0 > 0$.
 3. All terms of $u_x$ have odd powers of $x$, so $v(0, t) = 0$. But $v$ is not $0$. Otherwise $u(x, t) = \varphi(t)$ for all $x$, and then $u_{xx} = 0$ is not $u_t = \varphi'(t)$.
 :::
 
@@ -55,7 +55,7 @@ title: Solutions
 
 ::: answer chk:pht-schemes
 1. For $\tau \le 5 \cdot 10^{-5}$. So it needs at least $20000$ steps.
-2. For $\lambda = \frac12$ the values are $0, \frac12, 0, \frac12, 0$. For $\lambda = 1$ they are $0, 1, -1, 1, 0$. The second result has a value below $0$.
+2. For $\lambda = \frac12$ the values are $0, \frac12, 0, \frac12, 0$. For $\lambda = 1$ they are $0, 1, -1, 1, 0$.
 3. If the largest $W_i$ is at an end, it is $0$, which gives the $0$ in the first bound of @eq:pht-implicit-maximum. For the error it is used that $E_0^k = E_N^k = 0$.
 :::
 
@@ -99,11 +99,11 @@ The right side does not depend on $x$. Its integrand is at most $|g|$ and tends 
 
 ::: solution exr:pht-reaction
 1. Let $v = e^{-ct} u$. Then $v_t = e^{-ct}(u_t - cu) = v_{xx}$ and $v(\cdot, 0) = g$. So $u = e^{ct} (K_t * g)$ is a solution, and it is the only one in $\mathcal{E}_T$, because $v$ is.
-2. The function solves the equation if $\mu = c - \frac{\pi^2}{L^2}$. It grows if and only if $L > \frac{\pi}{\sqrt c}$. In a shorter interval more bacteria leave through the ends than are born.
+2. The function solves the equation if $\mu = c - \frac{\pi^2}{L^2}$. It grows if and only if $L > \frac{\pi}{\sqrt c}$.
 :::
 
 ::: solution exr:pht-drift
-If $v_t = v_{xx}$ and $u(x, t) = v(x + bt, t)$, then $u_t = bv_x + v_t = bu_x + u_{xx}$. So $u(x, t) = (K_t * g)(x + bt)$. For $g = e^{-x^2}$ we get $u = (1 + 4t)^{-1/2} e^{-(x + bt)^2/(1 + 4t)}$, with the largest value at $x = -bt$. The bump is carried with the velocity $-b$ and spreads at the same time.
+If $v_t = v_{xx}$ and $u(x, t) = v(x + bt, t)$, then $u_t = bv_x + v_t = bu_x + u_{xx}$. So $u(x, t) = (K_t * g)(x + bt)$. For $g = e^{-x^2}$ we get $u = (1 + 4t)^{-1/2} e^{-(x + bt)^2/(1 + 4t)}$, with the largest value at $x = -bt$.
 :::
 
 ::: solution exr:pht-odd
@@ -158,7 +158,7 @@ The last integral is $\big( \frac2n \big)^{n/2+2} \Gamma\big( \frac n2 + 2 \big)
 2. Let $y \ne 0$, and let $p = \sqrt{\log(1 + ty^2)}$ and $q = \sqrt{\log(1 + t)}$. Then
 $$ p - q = \frac{1}{p + q} \log\frac{1 + ty^2}{1 + t} \to 0 \qquad (t \to \infty) , $$
 since the logarithm tends to $\log y^2$ and $p + q \to \infty$. So $g(\sqrt t \, y) - g(\sqrt t) \to 0$ for each $y \ne 0$. The integrand $K_1(y) \big( g(\sqrt t \, y) - g(\sqrt t) \big)$ is at most $2K_1(y)$, so @thm:mct-dominated gives $u(0, t) - g(\sqrt t) \to 0$. The number $q$ grows to $\infty$ continuously, so $g(\sqrt t) = \cos q$ takes the values $1$ and $-1$ at arbitrarily large times. Hence $u(0, t)$ comes near to $1$ and to $-1$ again and again.
-3. The data are neither integrable nor periodic. At the time $t$ the solution is a mean of $g$ over a distance of about $\sqrt t$, and these means have no limit.
+3. The data are neither integrable nor periodic.
 :::
 
 ::: solution exr:pht-widder
@@ -194,7 +194,7 @@ Since $(|x| + 1)^2 \le 2x^2 + 2$, this is a bound of the form @eq:pht-growth-sol
 
 The logarithms to the base $2$ of the quotients give the orders $2$, $4$, $2$ and, slowly, $1$.
 
-2. The coefficients are now $\frac{2}{m\pi} \big( \cos \frac{m\pi}{4} - \cos \frac{3m\pi}{4} \big)$. With the value $1$ at the jumps the error for $\lambda = 0.4$ is $2.33 \cdot 10^{-2}$ for $N = 16$ and $3.18 \cdot 10^{-3}$ for $N = 128$, and the order is only $1$. The start on the grid is a block that is too wide by about $h$. With the value $\frac12$ there the errors are $2.30 \cdot 10^{-3}$ and $3.59 \cdot 10^{-5}$, and the order is $2$ again. For $\lambda = \frac16$ the order is also $1$ or $2$, and no longer $4$. The program is right, but the data on the grid are not exact enough. The test `TestOrdersAtJump` of the package repeats part 2.
+2. The coefficients are now $\frac{2}{m\pi} \big( \cos \frac{m\pi}{4} - \cos \frac{3m\pi}{4} \big)$. With the value $1$ at the jumps the error for $\lambda = 0.4$ is $2.33 \cdot 10^{-2}$ for $N = 16$ and $3.18 \cdot 10^{-3}$ for $N = 128$, and the order is only $1$. The start on the grid is a block that is too wide by about $h$. With the value $\frac12$ there the errors are $2.30 \cdot 10^{-3}$ and $3.59 \cdot 10^{-5}$, and the order is $2$ again. For $\lambda = \frac16$ the order is also $1$ or $2$, and no longer $4$. The test `TestOrdersAtJump` of the package repeats part 2.
 :::
 
 ::: solution exr:pht-lean-mass
@@ -212,6 +212,4 @@ theorem heat_kernel_mass {t : ℝ} (ht : 0 < t) :
   rw [h]
   exact inv_mul_cancel₀ (by positivity)
 ```
-
-On paper this is the substitution $x = \sqrt{4t} \, z$ in part 2 of @prop:pht-kernel.
 :::

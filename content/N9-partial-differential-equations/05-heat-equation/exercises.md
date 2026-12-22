@@ -117,7 +117,7 @@ In Lean with Mathlib, prove that the heat kernel in one dimension has the integr
 
 ## Talk about it
 
-- Kelvin's arithmetic was right, and his answer was wrong by a factor of nearly $50$. Which of his assumptions could one have tested in 1862? Which number of the example would you measure again first?
-- Explain to a friend, with a pot on a stove, why twice the thickness of a wall needs four times the time. Then ask how long a large roast needs, if a small one with half the length in each direction needs an hour.
-- Tychonoff's rod warms up with no cause. Is this a fact about heat, or about the equation? Which condition would you accept in a definition of "solution"?
-- Project: measure the temperature in a pot with sand, at the surface and at two depths, while a lamp is on for ten minutes and off for ten minutes. Find the diffusivity of the sand from the damping, and again from the delay.
+- Kelvin's arithmetic was right, and his answer was wrong by a factor of nearly $50$. Which of his assumptions could one have tested in 1862?
+- Explain to a friend why twice the thickness of a wall needs four times the time. How long does a roast need, if one with half the length in each direction needs an hour?
+- Tychonoff's rod warms up with no cause. Is this a fact about heat, or about the equation?
+- Project: measure the temperature in a pot with sand, at the surface and at two depths, while a lamp goes on and off every ten minutes. Find the diffusivity of the sand from the damping, and again from the delay.

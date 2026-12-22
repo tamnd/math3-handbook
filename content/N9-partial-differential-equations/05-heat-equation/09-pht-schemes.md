@@ -10,7 +10,7 @@ Let $h = \frac1N$ with $N \ge 2$ be the step in space and $\tau > 0$ the step in
 $$ \frac{U_j^{k+1} - U_j^k}{\tau} = \frac{U_{j-1}^k - 2U_j^k + U_{j+1}^k}{h^2} . $$
 With the number $\lambda = \frac{\tau}{h^2}$ this is the *explicit scheme*
 $$ U_j^{k+1} = \lambda U_{j-1}^k + (1 - 2\lambda) U_j^k + \lambda U_{j+1}^k , \qquad 0 < j < N . $$ {#eq:pht-explicit}
-If $\lambda \le \frac12$, the new value is a weighted mean of three old values, with weights $\ge 0$ and the sum $1$. Then it lies between the smallest and the largest of them. This is a maximum principle for the scheme. If $\lambda > \frac12$, the weight $1 - 2\lambda$ is negative, and a hot point makes itself colder than its neighbors.
+If $\lambda \le \frac12$, the new value is a mean of three old values, with weights $\ge 0$ and the sum $1$. So it lies between the smallest and the largest of them. This is a maximum principle for the scheme. If $\lambda > \frac12$, the weight $1 - 2\lambda$ is negative.
 
 ::: proposition prop:pht-explicit (The explicit scheme)
 1. If $\lambda \le \frac12$, then all values satisfy $\min(0, \min_j U_j^0) \le U_j^k \le \max(0, \max_j U_j^0)$.
@@ -19,18 +19,18 @@ $$ \max_j \big| U_j^k - u(jh, t_k) \big| \le t_k M \Big( \frac\tau2 + \frac{h^2}
 3. On the whole line, with $j \in \mathbb{Z}$, the scheme with the data $U_j^0 = (-1)^j$ gives $U_j^k = (1 - 4\lambda)^k (-1)^j$. For $\lambda > \frac12$ these values are unbounded as $k \to \infty$.
 :::
 
-@exr:pht-explicit asks for the proof. It follows the plan of every proof of this kind: the exact solution satisfies the scheme up to a small error in each step, and the maximum principle says that errors do not grow. So they add up to at most the number of the steps times the error of one step.
+@exr:pht-explicit asks for the proof. The exact solution satisfies the scheme up to a small error in each step, and by the maximum principle these errors only add up.
 
-Since $u_{tt} = u_{xxxx}$, one bound $M$ serves for both. With $\tau = \lambda h^2$ the error is of the order $h^2$ in the maximum norm, for solutions that are smooth up to the start. Data with a jump need another estimate.
+Since $u_{tt} = u_{xxxx}$, one bound $M$ serves for both. With $\tau = \lambda h^2$ the error is of the order $h^2$, for solutions that are smooth up to the start.
 
 The condition
 $$ \tau \le \frac{h^2}{2} $$ {#eq:pht-parabolic-condition}
-belongs to one dimension of space. For the same scheme on a grid in $\mathbb{R}^n$ the weight of the middle point is $1 - 2n\lambda$, so the condition is $\tau \le \frac{h^2}{2n}$. It is much harder than the condition $b\tau \le h$ for the transport equation. If $h$ is divided by $10$, then $\tau$ must be divided by $100$. There is a reason. In one step the scheme carries information over one grid length. If $\tau$ were proportional to $h$, the scheme would have a finite speed for all $h$, but the equation has none. Courant, Friedrichs and Lewy treated the heat equation too in their paper of 1928 [@courant1928].
+belongs to one dimension of space. For the same scheme on a grid in $\mathbb{R}^n$ the weight of the middle point is $1 - 2n\lambda$, so the condition is $\tau \le \frac{h^2}{2n}$. If $h$ is divided by $10$, then $\tau$ must be divided by $100$. For the transport equation $b\tau \le h$ was enough. If $\tau$ were proportional to $h$, the scheme would have a finite speed for all $h$, but the equation has none.
 
 ::: example ex:pht-schemes (Nearly the same step)
 Take $N = 20$ and the start $1$ for $0.3 \le jh \le 0.7$ and $0$ elsewhere. After $20$ steps with $\lambda = 0.45$ the values lie between $0$ and $0.709$. With $\lambda = 0.55$ they lie between $-1.48$ and $2.73$, and after $40$ steps between $-68.8$ and $70.5$. @fig:pht-schemes shows both.
 
-The fastest growing pattern on this grid is $\sin \frac{(N-1)j\pi}{N}$, which changes its sign at each step in $j$. The scheme multiplies it by $1 - 4\lambda \cos^2 \frac{\pi}{2N} = -1.1865$ in each step, and $1.1865^{20} = 30.6$. So part 3 of the proposition explains the picture.
+The fastest growing pattern on this grid is $\sin \frac{(N-1)j\pi}{N}$, which changes its sign at each step in $j$. The scheme multiplies it by $1 - 4\lambda \cos^2 \frac{\pi}{2N} = -1.1865$ in each step, and $1.1865^{20} = 30.6$.
 :::
 
 ::: figure fig:pht-schemes {fig=n9-pht-schemes width=0.95}
@@ -41,7 +41,7 @@ The explicit scheme @eq:pht-explicit with $N = 20$ after $20$ steps, for the sta
 
 The step in time becomes free if the second difference is taken at the new time $t_{k+1}$:
 $$ -\lambda U_{j-1}^{k+1} + (1 + 2\lambda) U_j^{k+1} - \lambda U_{j+1}^{k+1} = U_j^k , \qquad 0 < j < N , $$ {#eq:pht-implicit}
-with $U_0^{k+1} = U_N^{k+1} = 0$. This is the *implicit scheme*. Each step now asks for the solution of $N - 1$ linear equations.
+with $U_0^{k+1} = U_N^{k+1} = 0$. This is the *implicit scheme*. Each step now solves $N - 1$ linear equations.
 
 ::: proposition prop:pht-implicit (The implicit scheme)
 For every $\lambda > 0$ the equations @eq:pht-implicit have exactly one solution, and parts 1 and 2 of @prop:pht-explicit hold for the implicit scheme, with the same bound @eq:pht-scheme-error.
@@ -61,7 +61,7 @@ $$ \max_j |E_j^{k+1}| \le \max_j |E_j^k| + \tau M \Big( \frac\tau2 + \frac{h^2}{
 Since $E^0 = 0$, induction gives $\max_j |E_j^k| \le k\tau M\big( \frac\tau2 + \frac{h^2}{12} \big)$, and $k\tau = t_k$.
 :::
 
-The system @eq:pht-implicit has only three unknowns in each equation, so it is cheap to solve. Go from the left to the right and use each equation to write $U_j^{k+1}$ as $d_j + c_j U_{j+1}^{k+1}$. Then go back from the right, where $U_N^{k+1} = 0$. The work of one step is proportional to $N$, as for the explicit scheme.
+Each equation has at most three unknowns. Go from the left to the right and write $U_j^{k+1}$ as $d_j + c_j U_{j+1}^{k+1}$. Then go back from the right, where $U_N^{k+1} = 0$. The work of one step is proportional to $N$, as for the explicit scheme.
 
 ::: algorithm alg:pht-schemes (Two schemes for the heat equation)
 Input: the values $U_0, \dots, U_N$ at the start, $\lambda = \frac{\tau}{h^2}$ and the count of the steps. Output: the values after these steps. The end values do not change. Do in each step one of these two.
@@ -118,10 +118,10 @@ Test both schemes with $g(x) = \sin \pi x$ and the solution $u = e^{-\pi^2 t} \s
 | $40$ | $1.97 \cdot 10^{-4}$ | $4.79 \cdot 10^{-4}$ | $3.25 \cdot 10^{-2}$ |
 | $80$ | $4.93 \cdot 10^{-5}$ | $1.20 \cdot 10^{-4}$ | $1.66 \cdot 10^{-2}$ |
 
-With $\tau = 0.4 h^2$ the errors fall by the factor $4$ when $h$ is halved: the order is $2$ in $h$. With $\tau = h$ the implicit scheme needs only $16$ steps for $N = 80$, in place of $3200$. It stays stable, but the error is of the order $\tau$, and it falls by a factor near $2$ only. For $N = 10$ and $\tau = 0.4h^2$ the bound @eq:pht-scheme-error is $5.5 \cdot 10^{-2}$, well above the true errors.
+With $\tau = 0.4 h^2$ the errors fall by the factor $4$ when $h$ is halved: the order is $2$ in $h$. With $\tau = h$ the implicit scheme needs only $16$ steps for $N = 80$, in place of $3200$. It stays stable, but the error is of the order $\tau$, and it falls by a factor near $2$ only.
 
 ::: example ex:pht-sixth (A lucky step)
-For the explicit scheme the two parts of the error have opposite signs. By Taylor's formula the error of one step, divided by $\tau$, is $\frac\tau2 u_{tt} - \frac{h^2}{12} u_{xxxx}$ plus smaller terms, and $u_{tt} = u_{xxxx}$. The two terms cancel if $\tau = \frac{h^2}{6}$. With $\lambda = \frac16$ the program finds the errors $4.99 \cdot 10^{-6}$, $3.10 \cdot 10^{-7}$, $1.93 \cdot 10^{-8}$ and $1.21 \cdot 10^{-9}$ for the same four $N$. The factor is now $16$, so the order is $4$ in $h$.
+For the explicit scheme the two parts of the error have opposite signs. By Taylor's formula the error of one step, divided by $\tau$, is $\frac\tau2 u_{tt} - \frac{h^2}{12} u_{xxxx}$ plus smaller terms, and $u_{tt} = u_{xxxx}$. The two terms cancel if $\tau = \frac{h^2}{6}$. With $\lambda = \frac16$ the program finds the error $4.99 \cdot 10^{-6}$ for $N = 10$ and $3.10 \cdot 10^{-7}$ for $N = 20$. The factor is now $16$, so the order is $4$ in $h$.
 :::
 
 ::: check chk:pht-schemes

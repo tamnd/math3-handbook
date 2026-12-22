@@ -4,7 +4,7 @@ title: Smoothing, and the direction of time
 
 ## Solutions are smooth
 
-By @thm:pht-cauchy the solution $K_t * g$ is smooth for $t > 0$, even when $g$ has jumps. This is not an accident of the formula. Every solution in a small piece of space and time is smooth, whatever happens outside.
+By @thm:pht-cauchy the solution $K_t * g$ is smooth for $t > 0$, even when $g$ has jumps. More is true: every solution in a small piece of space and time is smooth, whatever happens outside.
 
 ::: definition def:pht-smoothing (Smoothing effect)
 An equation of evolution has a **smoothing effect** if its solutions have derivatives of all orders at each time $t > 0$, also when their data at $t = 0$ are not smooth.
@@ -35,9 +35,7 @@ Step 2. Let $K(z, \tau) = K_\tau(z)$ for $\tau > 0$ and $K(z, \tau) = 0$ for $\t
 
 Now let $|x - x_0| < r$ and $\frac34 t_0 < t \le T$. If $F(y, s) \ne 0$, then $|y - x_0| \ge 2r$ or $s \le t_2$. So
 $$ |x - y| \ge r \qquad \text{or} \qquad t - s \ge \tfrac14 t_0 . $$ {#eq:pht-gap}
-The point $(x - y, t - s)$ stays in a compact set that does not contain the origin. There all the derivatives of $K$ are bounded. So we may differentiate
-$$ v(x, t) = \int_0^T \int_{\mathbb{R}^n} K(x - y, t - s) F(y, s) \, dy \, ds $$
-under the integral as often as we like, and the results are continuous. For these $(x, t)$ we have $v = u$. This proves part 1.
+The point $(x - y, t - s)$ stays in a compact set that does not contain the origin. There all the derivatives of $K$ are bounded. So we may differentiate $v(x, t) = \int_0^T \int_{\mathbb{R}^n} K(x - y, t - s) F(y, s) \, dy \, ds$ under the integral as often as we like, and the results are continuous. For these $(x, t)$ we have $v = u$. This proves part 1.
 
 Step 3. Let $t = t_0$, and replace $x$ by a point $z = x + ix' \in \mathbb{C}^n$ with $|x - x_0| < r$ and $|x'| < \frac r2$. In the kernel we replace $|x - y|^2$ by $\sum_j (z_j - y_j)^2$, whose real part is $|x - y|^2 - |x'|^2$. By @eq:pht-gap we have two cases. If $|x - y| \ge r$, the real part is at least $\frac34 r^2$, and with $\tau = t_0 - s$ the kernel is at most $(4\pi\tau)^{-n/2} e^{-3r^2/(16\tau)}$, which is bounded for $\tau > 0$. If $\tau \ge \frac14 t_0$, it is at most $(\pi t_0)^{-n/2} e^{r^2/(4t_0)}$. So the integral over $(y, s)$ converges for all these $z$. It is a bounded function $V(z)$, say $|V| \le C$, continuous in $z$ and holomorphic in each $z_j$ (@prop:cif-integral-holomorphic). For real $z$ it is $u(z, t_0)$.
 
@@ -46,33 +44,28 @@ $$ |D^\alpha u(x, t_0)| \le C \, \alpha! \, \rho^{-|\alpha|} $$ {#eq:pht-analyti
 for each multi-index $\alpha$. By Taylor's formula at $x_0$ (@thm:taylor-higher-order-rn), the remainder after the terms of the order less than $m$ at $x_0 + h$ is at most $C\rho^{-m} \sum_{|\alpha| = m} |h^\alpha| \le C\big( \frac{n|h|}{\rho} \big)^m$. For $|h| < \frac\rho n$ this tends to $0$ as $m \to \infty$. This is part 2.
 :::
 
-In $t$ the solution is smooth but not analytic in general. Tychonoff's example shows it: $u(0, t) = \varphi(t)$ has the Taylor series $0$ at $t = 0$, and it is not $0$ for $t > 0$. The kernel says the same in another way. For $x \ne 0$ the function $K_t(x)$, continued by $0$ for $t \le 0$, is smooth in $t$ and not analytic at $t = 0$.
+In $t$ the solution is smooth but not analytic in general. In Tychonoff's example $u(0, t) = \varphi(t)$ has the Taylor series $0$ at $t = 0$, and it is not $0$ for $t > 0$.
 
-For bounded data one also has bounds. The integral of $|\partial_{x_i} K_t|$ is $\frac{1}{\sqrt{\pi t}}$ (@eq:pht-kernel-gradient), so the solution of @thm:pht-cauchy satisfies
+For bounded data the integral of $|\partial_{x_i} K_t|$ is $\frac{1}{\sqrt{\pi t}}$ (@eq:pht-kernel-gradient), so the solution of @thm:pht-cauchy satisfies
 $$ |u_{x_i}(x, t)| \le \frac{\sup |g|}{\sqrt{\pi t}} . $$ {#eq:pht-gradient}
-The slope may be infinite at the start, but it is finite at once and gets smaller.
 
 ## Time does not run backward
 
-Suppose that we know the temperature $h$ at the time $T$ and ask for the past. We want a solution on $\mathbb{R}^n \times (0, T]$ with $u(\cdot, T) = h$. By part 2 of @prop:pht-interior, $h$ must be analytic. So if $h$ has a corner, or is $0$ on an open set but not everywhere, there is no past at all, on no time interval, however short.
+Suppose that we know the temperature $h$ at the time $T$ and ask for the past. We want a solution on $\mathbb{R}^n \times (0, T]$ with $u(\cdot, T) = h$. By part 2 of @prop:pht-interior, $h$ must be analytic. So if $h$ has a corner, or is $0$ on an open set but not everywhere, there is no past on any time interval, however short.
 
 If a past exists, a small error in $h$ can make a huge error in it.
 
 ::: example ex:pht-backward (An error backward in time)
-At the time $t = \frac12$ the true temperature is $e^{-1/2} \cos x$. A thermometer shows
-$$ e^{-1/2} \cos x + 0.001 \cos 4x . $$
-Both functions have a past, since $e^{-\omega^2 t} \cos \omega x$ is a solution. The first one comes from $\cos x$ at $t = 0$. The second one comes from
-$$ \cos x + 0.001 \, e^{8} \cos 4x = \cos x + 2.98 \cos 4x . $$
-In half a unit of time, backward, the error has grown by the factor $e^8 = 2981$. @fig:pht-backward shows both. With an error of the frequency $8$ in place of $4$ the factor would be $e^{32} = 7.9 \cdot 10^{13}$.
+At the time $t = \frac12$ the true temperature is $e^{-1/2} \cos x$. A thermometer shows $e^{-1/2} \cos x + 0.001 \cos 4x$. Both functions have a past, since $e^{-\omega^2 t} \cos \omega x$ is a solution. The first one comes from $\cos x$ at $t = 0$. The second one comes from $\cos x + 0.001 \, e^{8} \cos 4x = \cos x + 2.98 \cos 4x$. In half a unit of time, backward, the error has grown by the factor $e^8 = 2981$. @fig:pht-backward shows both.
 :::
 
 ::: figure fig:pht-backward {fig=n9-pht-backward width=0.95}
 (a) The two temperatures $e^{-1/2} \cos x$ and $e^{-1/2} \cos x + 0.001 \cos 4x$ at $t = \frac12$. The curves cannot be told apart. (b) The temperatures at $t = 0$ from which they come: $\cos x$ (thin) and $\cos x + 2.98 \cos 4x$ (thick).
 :::
 
-So the backward problem is not well posed in any norm that sees only a finite number of derivatives. Forward, the equation forgets the short waves, and nobody can get them back from inexact data. In Newton's law of motion with a force that depends on the position, $t \to -t$ gives an equation of the same form. Here it changes $u_t = \Delta u$ to $u_t = -\Delta u$, a different equation. The heat equation knows the direction of time.
+So the backward problem is not well posed in any norm that sees only a finite number of derivatives. Forward, the equation forgets the short waves, and nobody can get them back from inexact data. The change $t \to -t$ gives a different equation, $u_t = -\Delta u$. The heat equation knows the direction of time.
 
-On a bounded set with the values $0$ at the edge the past is at least unique when it exists. Chapter 8 proves this with an energy, as in [@evans2010, Section 2.3]. In practice, one who sharpens a blurred picture solves the heat equation backward. One must then add a condition that keeps the short waves small.
+On a bounded set with the values $0$ at the edge the past is at least unique when it exists. Chapter 8 proves this with an energy, as in [@evans2010, Section 2.3].
 
 ::: check chk:pht-smoothing
 1. Is there a solution of $u_t = u_{xx}$ on $\mathbb{R} \times (0, 1]$ with $u(x, 1) = |x|$? And with $u(x, 1) = x^2$?
