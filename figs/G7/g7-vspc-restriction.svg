@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.02pt" height="77.59pt" viewBox="0 0 301.02 77.59">
 <!-- figure g7-vspc-restriction from figs/G7/g7-vspc-restriction.py, function restriction; no label -->
-<metadata id="m3-figure">{"name": "g7-vspc-restriction", "source": "figs/G7/g7-vspc-restriction.py", "function": "restriction", "labels": [], "sha256": "7a3ab2fd9876f2196e82796f0cda7c3f9cb57594e9e1000f4035c692931690da", "alt": "Three graphs over a line. On the left the point a is missing on the line and on the graph of f_1, over the set U_1. In the middle the point b is missing, over the set U_2. On the right the graph of f over the union has no gap."}</metadata>
+<metadata id="m3-figure">{"name": "g7-vspc-restriction", "source": "figs/G7/g7-vspc-restriction.py", "function": "restriction", "labels": [], "sha256": "39a85586c3b9a80af3acd28b50e75c98f494a4a9231fc2e372c2e5e582375e6f", "alt": "Three graphs over a line. On the left the point a is missing on the line and on the graph of f_1, over the set U_1. In the middle the point b is missing, over the set U_2. On the right the graph of f over the union has no gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -56,10 +56,10 @@
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 32.81 -38.58 C 32.81 -37.48 31.91 -36.59 30.81 -36.59 C 29.71 -36.59 28.82 -37.48 28.82 -38.58 C 28.82 -39.68 29.71 -40.57 30.81 -40.57 C 31.91 -40.57 32.81 -39.68 32.81 -38.58 Z M 32.81 -38.58 " transform="matrix(0.995, 0, 0, -0.995, -2.205, 2.573)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#6e962c" stroke-miterlimit="10" d="M 32.81 -3.68 C 32.81 -2.59 31.91 -1.69 30.81 -1.69 C 29.71 -1.69 28.82 -2.59 28.82 -3.68 C 28.82 -4.78 29.71 -5.68 30.81 -5.68 C 31.91 -5.68 32.81 -4.78 32.81 -3.68 Z M 32.81 -3.68 " transform="matrix(0.995, 0, 0, -0.995, -2.205, 2.573)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="3.772" y="11.239"/>
+<use xlink:href="#glyph-0-0" x="3.772" y="26.4"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="7.11" y="12.904"/>
+<use xlink:href="#glyph-1-0" x="7.11" y="28.065"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="32.64" y="36.648"/>
@@ -83,10 +83,10 @@
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 175.42 -38.58 C 175.42 -37.48 174.53 -36.59 173.43 -36.59 C 172.33 -36.59 171.43 -37.48 171.43 -38.58 C 171.43 -39.68 172.33 -40.57 173.43 -40.57 C 174.53 -40.57 175.42 -39.68 175.42 -38.58 Z M 175.42 -38.58 " transform="matrix(0.995, 0, 0, -0.995, -2.205, 2.573)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#6e962c" stroke-miterlimit="10" d="M 175.42 -10.83 C 175.42 -9.73 174.53 -8.84 173.43 -8.84 C 172.33 -8.84 171.43 -9.73 171.43 -10.83 C 171.43 -11.93 172.33 -12.82 173.43 -12.82 C 174.53 -12.82 175.42 -11.93 175.42 -10.83 Z M 175.42 -10.83 " transform="matrix(0.995, 0, 0, -0.995, -2.205, 2.573)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="110.022" y="11.239"/>
+<use xlink:href="#glyph-0-0" x="110.022" y="26.4"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="113.36" y="12.904"/>
+<use xlink:href="#glyph-1-1" x="113.36" y="28.065"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="174.503" y="36.648"/>
@@ -109,7 +109,7 @@
 <path fill="none" stroke-width="1.196" stroke="#6e962c" stroke-miterlimit="10" d="M 222.21 -14.48 L 222.86 -13.75 L 223.51 -13.04 L 224.16 -12.36 L 224.82 -11.71 L 225.5 -11.11 L 226.15 -10.52 L 226.8 -9.95 L 227.46 -9.41 L 228.11 -8.9 L 228.76 -8.45 L 229.41 -7.99 L 230.09 -7.57 L 230.74 -7.14 L 231.39 -6.78 L 232.05 -6.43 L 232.7 -6.1 L 233.35 -5.81 L 234 -5.53 L 234.69 -5.27 L 235.34 -5.02 L 235.99 -4.82 L 236.64 -4.62 L 237.29 -4.42 L 237.94 -4.28 L 238.62 -4.14 L 239.93 -3.91 L 240.58 -3.85 L 241.23 -3.77 L 241.88 -3.71 L 242.53 -3.68 L 244.52 -3.68 L 245.17 -3.71 L 245.82 -3.74 L 246.48 -3.8 L 247.13 -3.85 L 247.81 -3.94 L 248.46 -4.03 L 249.11 -4.11 L 251.07 -4.45 L 251.75 -4.59 L 253.05 -4.87 L 253.7 -5.05 L 254.35 -5.22 L 255.01 -5.36 L 255.66 -5.56 L 256.34 -5.73 L 256.99 -5.9 L 257.65 -6.1 L 258.3 -6.26 L 258.95 -6.46 L 259.6 -6.66 L 260.25 -6.86 L 260.93 -7.06 L 261.58 -7.26 L 262.24 -7.45 L 262.89 -7.65 L 263.54 -7.85 L 264.19 -8.02 L 264.84 -8.22 L 265.52 -8.42 L 266.17 -8.59 L 266.83 -8.79 L 267.48 -8.96 L 268.79 -9.3 L 269.47 -9.47 L 272.72 -10.18 L 273.38 -10.29 L 274.06 -10.38 L 274.71 -10.49 L 275.36 -10.57 L 276.01 -10.63 L 276.66 -10.71 L 277.32 -10.75 L 277.97 -10.8 L 278.65 -10.83 L 279.95 -10.83 L 281.26 -10.77 L 281.91 -10.71 L 282.59 -10.66 L 283.24 -10.57 L 283.89 -10.49 L 284.54 -10.34 L 285.2 -10.23 L 285.85 -10.06 L 286.5 -9.89 L 287.18 -9.69 L 287.84 -9.47 L 288.49 -9.24 L 289.14 -8.99 L 289.79 -8.7 L 290.44 -8.39 L 291.09 -8.08 L 291.77 -7.71 L 292.43 -7.34 L 293.08 -6.94 L 293.73 -6.52 L 294.38 -6.06 L 295.03 -5.59 L 295.69 -5.07 L 296.36 -4.54 L 297.02 -3.99 L 297.67 -3.4 L 298.32 -2.78 L 298.97 -2.13 L 299.62 -1.45 L 300.31 -0.74 L 300.96 0 " transform="matrix(0.995, 0, 0, -0.995, -2.205, 2.573)"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="216.502" y="11.239"/>
+<use xlink:href="#glyph-0-0" x="216.502" y="26.4"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="246.825" y="52.699"/>

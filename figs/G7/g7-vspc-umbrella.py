@@ -30,11 +30,13 @@ def umbrella(a, b):
     a.point((0, -W), "(0, -v)", pos="right", color="ink", size="footnotesize")
     a.arrow((1.25, 0), (1.95, 0), color="ink", width=0.7)
     a.label((1.6, 0), r"\nu", pos="above", size="footnotesize")
-    for u0, u1 in zip(us, us[1:]):
-        for v0, v1 in zip(vs, vs[1:]):
-            b.polygon3([nu(u0, v0), nu(u1, v0), nu(u1, v1), nu(u0, v1)], k=0.8 if v0 < -1e-9 else 0.62, opacity=0.9,
-                       edge=tint("accent", 0.45), width=0.2)
-    b.segment3((0, 0, 0), (0, 0, V * V), color="accent", width=1.4)
+    # the sheets meet only along edges of the patches, so the order of the middles is the order of depth
+    quads = [([nu(u0, v0), nu(u1, v0), nu(u1, v1), nu(u0, v1)], v0 < -1e-9)
+             for u0, u1 in zip(us, us[1:]) for v0, v1 in zip(vs, vs[1:])]
+    quads.sort(key=lambda q: float(b.camera.depth([sum(p[i] for p in q[0]) / 4 for i in range(3)])))
+    for pts, back in quads:
+        b.path(pts, color=tint("accent", 0.45), width=0.2, closed=True, fill=tint("accent", 0.8 if back else 0.62), opacity=0.9)
+    b.segment((0, 0, 0), (0, 0, V * V), color="accent", width=1.4)
     b.segment((0, 0, 0), (0, 0, -0.75), color="accent", width=1.2, dash="dashed")
     b.point(nu(0, W), color="ink")
     b.label(nu(0, W), "(0, 0, v^2)", pos="right", gap=5, size="footnotesize", halo=True)
