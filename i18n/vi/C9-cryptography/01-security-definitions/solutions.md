@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C9-cryptography/01-security-definitions/solutions.md
-source_hash: "9129f14a"
+source_hash: "161842a9"
 translator: agent
 reviewed_by: ""
 ---

@@ -2,8 +2,6 @@
 title: Efficient adversaries
 ---
 
-## Efficient adversaries {#sec:secd-efficient}
-
 Shannon's theorem breaks every cipher with short keys, but the attack tries all keys. For keys of 128 bits, a machine that tests $10^{18}$ keys each second needs about $1.08 \cdot 10^{13}$ years. An adversary who can do this does not exist. So we bound the time of the adversary, and we ask how the time grows with the length of the key.
 
 From now on each algorithm of a scheme gets a security parameter $\lambda$, a positive integer such as 128. It gets it as the word $1^\lambda$ of $\lambda$ ones, so that its input has the length $\lambda$ at least. A cipher is then a family, with one key law $\mathrm{Gen}(1^\lambda)$ and one message set $\{0, 1\}^{\ell(\lambda)}$ for each $\lambda$. The length $\ell(\lambda)$ is at most a polynomial in $\lambda$. It can be computed in polynomial time, and the three algorithms run in polynomial time.
@@ -19,7 +17,7 @@ The definition measures growth. Take a cipher whose keys have $10 \log_2 \lambda
 An efficient adversary can still guess the key, and then it is right with probability $2^{-\lambda}$. So we cannot ask for the advantage 0. We ask for an advantage that no polynomial number of tries makes visible.
 
 ::: definition def:secd-negligible (Negligible function)
-A function $\nu$ from the positive integers to $[0, \infty)$ is **negligible** if for each positive integer $c$ there is a $\lambda_0$ with
+A function $\nu$ from the positive integers to $[0, \infty)$ is a **negligible function** if for each positive integer $c$ there is a $\lambda_0$ with
 $$ \nu(\lambda) \le \lambda^{-c} \quad \text{for all } \lambda \ge \lambda_0 . $$ {#eq:secd-negligible}
 :::
 

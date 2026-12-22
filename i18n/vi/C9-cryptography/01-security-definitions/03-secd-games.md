@@ -1,12 +1,10 @@
 ---
 title: "Trò chơi an toàn và lợi thế"
 source: content/C9-cryptography/01-security-definitions/03-secd-games.md
-source_hash: "9fd4ce77"
+source_hash: "b3f6e536"
 translator: agent
 reviewed_by: ""
 ---
-
-## Trò chơi an toàn và lợi thế {#sec:secd-games}
 
 Hãy để kẻ tấn công chọn hai thông điệp, ATTACKATDAWN và RETREATSOUTH. Ta mã hóa một trong hai, chọn bằng một đồng xu cân đối, với một hệ mã thay thế và một khóa phân phối đều. Kẻ tấn công thấy bản mã và nói đó là thông điệp nào. Thông điệp thứ nhất có chữ A bốn lần, còn trong thông điệp thứ hai không chữ cái nào xuất hiện quá ba lần. Phép thay thế giữ nguyên các con số này. Vậy kẻ tấn công tìm một chữ cái xuất hiện bốn lần, và lần nào nó cũng đúng. Đoán mò thì đúng một nửa số lần.
 

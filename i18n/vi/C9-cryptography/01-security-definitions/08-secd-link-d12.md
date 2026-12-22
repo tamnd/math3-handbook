@@ -1,12 +1,12 @@
 ---
 title: "Thời gian đa thức và các lớp P và NP"
 source: content/C9-cryptography/01-security-definitions/08-secd-link-d12.md
-source_hash: "4c948ab9"
+source_hash: "38c9400b"
 translator: agent
 reviewed_by: ""
 ---
 
-## Thời gian đa thức và các lớp P và NP {#sec:secd-link-d12 link=D12}
+## Các lớp của D12 {#sec:secd-link-classes link=D12}
 
 Mục này nối chương với các lớp P và NP của D12, và phần còn lại của cuốn sách không phụ thuộc vào nó. D12 gọi một bài toán quyết định là dễ khi có một thuật toán giải nó trong [[polynomial-time|thời gian đa thức]] (@def:npc-class-p). Lớp NP chứa các bài toán mà mỗi câu trả lời “có” đều kèm một chứng chỉ ngắn, kiểm tra được trong thời gian đa thức (@def:npc-class-np). Cả hai khái niệm đếm các bước trong một mô hình tính toán cố định. Các mô hình thông thường mô phỏng lẫn nhau với thời gian chỉ tăng theo một đa thức, nên @def:secd-efficient không phụ thuộc vào cách chọn mô hình.
 

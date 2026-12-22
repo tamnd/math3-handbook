@@ -2,8 +2,6 @@
 title: Telling two laws apart
 ---
 
-## Telling two laws apart {#sec:secd-distinguish}
-
 A machine should make pads of fair bits, but each of its bits is 1 with probability $0.6$. You get a tape of 100 bits, either from this machine or from a fair coin. You say "machine" when the tape has 56 ones or more. How often are you right, and can another rule do better?
 
 ::: definition def:secd-distinguisher (Distinguisher)

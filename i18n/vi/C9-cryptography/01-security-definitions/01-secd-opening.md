@@ -1,12 +1,10 @@
 ---
 title: "Những hệ mã đã thất bại"
 source: content/C9-cryptography/01-security-definitions/01-secd-opening.md
-source_hash: "96d6de17"
+source_hash: "6c668be8"
 translator: agent
 reviewed_by: ""
 ---
-
-## Những hệ mã đã thất bại {#sec:secd-opening}
 
 Một thông điệp viết TLLA TL HA AOL NHAL. Bạn biết rằng nó là tiếng Anh và mỗi chữ cái đã được đẩy tới trong bảng chữ cái cùng một số bước. Hãy thử bằng tay 26 cách đẩy có thể, và một cách cho MEET ME AT THE GATE. Đây là hệ mã dịch chuyển. Khóa của nó là số bước, ở đây là 7, và một kẻ tấn công thử mọi khóa sẽ thắng.
 

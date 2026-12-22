@@ -8744,6 +8744,11 @@ symbols:
     meaning: a random choice, uniform from a finite set S in x <- S, by the law D in x <- D
     concept: security-game
     volume: C9
+  - latex: '\mathsf{G}'
+    macro: '\mathsf{G}'
+    meaning: a security game
+    concept: security-game
+    volume: C9
   - latex: '\Pr[.]'
     macro: '\Pr'
     meaning: the probability of an event in a security game

@@ -2,7 +2,7 @@
 title: Polynomial time and the classes P and NP
 ---
 
-## Polynomial time and the classes P and NP {#sec:secd-link-d12 link=D12}
+## The classes of D12 {#sec:secd-link-classes link=D12}
 
 This section links the chapter to the classes P and NP of D12, and the rest of the book does not depend on it. D12 calls a decision problem easy when an algorithm solves it in [[polynomial-time|polynomial time]] (@def:npc-class-p). Its class NP holds the problems whose yes-answers have short certificates that can be checked in polynomial time (@def:npc-class-np). Both notions count steps in a fixed model of computation. The usual models simulate each other with a polynomial loss of time, so @def:secd-efficient does not depend on the choice.
 

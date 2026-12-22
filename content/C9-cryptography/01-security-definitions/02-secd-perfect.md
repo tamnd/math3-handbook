@@ -2,8 +2,6 @@
 title: Perfect secrecy
 ---
 
-## Perfect secrecy {#sec:secd-perfect}
-
 Encipher one of the words NO, OK and MM by a substitution cipher with a uniform key. A ciphertext with two equal letters shows that the message was MM. A ciphertext with two different letters excludes MM. The adversary has learned something, with no key and with no computing at all. What would it mean that a ciphertext teaches nothing?
 
 ::: definition def:secd-perfect-secrecy (Perfect secrecy)

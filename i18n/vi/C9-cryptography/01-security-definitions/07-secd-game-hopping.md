@@ -1,12 +1,10 @@
 ---
 title: "Đi từ trò chơi này sang trò chơi khác"
 source: content/C9-cryptography/01-security-definitions/07-secd-game-hopping.md
-source_hash: "78229124"
+source_hash: "2505f92e"
 translator: agent
 reviewed_by: ""
 ---
-
-## Đi từ trò chơi này sang trò chơi khác {#sec:secd-game-hopping}
 
 Một người thách đấu phải gửi $q$ xâu ngẫu nhiên khác nhau, mỗi xâu $\lambda$ bit, nhưng anh ta lười và chọn chúng độc lập. Kẻ tấn công có nhận ra không? Chỉ khi một xâu xuất hiện hai lần. Cho đến lúc đó, hai người thách đấu làm như nhau. Bổ đề tiếp theo biến nhận xét này thành một chặn.
 

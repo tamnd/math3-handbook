@@ -1,12 +1,10 @@
 ---
 title: "Chứng minh bằng quy dẫn"
 source: content/C9-cryptography/01-security-definitions/06-secd-reductions.md
-source_hash: "fff08bad"
+source_hash: "2e3b8b1c"
 translator: agent
 reviewed_by: ""
 ---
-
-## Chứng minh bằng quy dẫn {#sec:secd-reductions}
 
 Với một hệ mã có khóa ngắn, chưa ai biết một chứng minh an toàn mà không cần giả thiết nào. Một chứng minh như vậy sẽ cho thấy $\mathrm{P} \ne \mathrm{NP}$, như mục cuối của chương này giải thích. Điều ta chứng minh được là một câu có chữ nếu: nếu ai phá được sơ đồ thì người đó cũng giải được một bài toán khác. Chứng minh là một chương trình biến kẻ phá sơ đồ thành người giải bài toán kia.
 

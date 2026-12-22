@@ -2,8 +2,6 @@
 title: Proof by reduction
 ---
 
-## Proof by reduction {#sec:secd-reductions}
-
 For a cipher with short keys nobody knows a proof of security from nothing. Such a proof would show that $\mathrm{P} \ne \mathrm{NP}$, as the last section of this chapter explains. What we can prove is a sentence with an if: whoever breaks the scheme can also solve another problem. The proof is a program that turns the first solver into the second.
 
 ::: definition def:secd-reduction (Security reduction)

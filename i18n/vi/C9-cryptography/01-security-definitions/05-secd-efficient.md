@@ -1,12 +1,10 @@
 ---
 title: "Kẻ tấn công hiệu quả"
 source: content/C9-cryptography/01-security-definitions/05-secd-efficient.md
-source_hash: "23514e25"
+source_hash: "8681aa37"
 translator: agent
 reviewed_by: ""
 ---
-
-## Kẻ tấn công hiệu quả {#sec:secd-efficient}
 
 Định lý Shannon phá mọi hệ mã có khóa ngắn, nhưng cuộc tấn công đó thử mọi khóa. Với khóa 128 bit, một máy thử $10^{18}$ khóa mỗi giây cần khoảng $1.08 \cdot 10^{13}$ năm. Không có kẻ tấn công nào làm được việc này. Vậy ta giới hạn thời gian của kẻ tấn công, và hỏi thời gian tăng thế nào theo độ dài của khóa.
 

@@ -1,12 +1,10 @@
 ---
 title: "Phân biệt hai phân phối"
 source: content/C9-cryptography/01-security-definitions/04-secd-distinguish.md
-source_hash: "b11bff10"
+source_hash: "0050b162"
 translator: agent
 reviewed_by: ""
 ---
-
-## Phân biệt hai phân phối {#sec:secd-distinguish}
 
 Một cái máy phải làm ra các dãy đệm gồm các bit cân đối, nhưng mỗi bit của nó bằng 1 với xác suất $0.6$. Bạn nhận một băng gồm 100 bit, hoặc từ máy này hoặc từ một đồng xu cân đối. Bạn nói “máy” khi băng có từ 56 số 1 trở lên. Bạn đúng thường xuyên đến đâu, và có quy tắc nào tốt hơn không?
 

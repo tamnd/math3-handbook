@@ -1,12 +1,10 @@
 ---
 title: "Độ mật hoàn hảo"
 source: content/C9-cryptography/01-security-definitions/02-secd-perfect.md
-source_hash: "0cde24f0"
+source_hash: "23dc42d9"
 translator: agent
 reviewed_by: ""
 ---
-
-## Độ mật hoàn hảo {#sec:secd-perfect}
 
 Hãy mã hóa một trong các từ NO, OK và MM bằng một hệ mã thay thế với khóa phân phối đều. Một bản mã có hai chữ cái bằng nhau cho thấy thông điệp là MM. Một bản mã có hai chữ cái khác nhau loại trừ MM. Kẻ tấn công đã biết được điều gì đó mà không cần khóa và không cần tính toán gì. Vậy nói rằng một bản mã không tiết lộ gì nghĩa là sao?
 
