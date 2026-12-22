@@ -6,7 +6,7 @@ title: The half-line
 
 A long rod lies along $x > 0$ with the start $g$, and its end $x = 0$ is held at the temperature $0$. Extend $g$ to the whole line as an odd function, with $g(-y) = -g(y)$. Then for each hot drop at $y > 0$ there is a cold drop at $-y$, its reflection, and at $x = 0$ their effects cancel.
 
-::: proposition prop:pht-half-line (A wall at a fixed temperature)
+::: proposition prop:pht-half-line (A wall at a fixed temperature) {lean="none: needs the solution of the Cauchy problem for the heat equation with odd extension, which Mathlib does not have"}
 Let $g$ be bounded and measurable on $(0, \infty)$, and for $x \ge 0$ and $t > 0$ let
 $$ u(x, t) = \int_0^\infty \big( K_t(x - y) - K_t(x + y) \big) g(y) \, dy . $$ {#eq:pht-half-line}
 Then $u$ is continuous on $[0, \infty) \times (0, \infty)$ with $u(0, t) = 0$. It is smooth on $(0, \infty) \times (0, \infty)$ and solves $u_t = u_{xx}$ there. If $g$ is continuous at $x_0 > 0$, then $u(x, t) \to g(x_0)$ as $(x, t) \to (x_0, 0)$. For $g = 1$,

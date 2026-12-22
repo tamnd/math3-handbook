@@ -6,7 +6,7 @@ This section is for readers of N8 Fourier Analysis. No later chapter needs it.
 
 ## Characters of finite abelian groups {#sec:anch-n8-link link=N8}
 
-N8, Chapter 9 defines a character of a finite abelian group $G$ as a function $\chi \colon G \to \mathbb{C}$ with $|\chi| = 1$ that turns the operation of $G$ into a product (@def:fagr-character). For $G = (\mathbb{Z}/q\mathbb{Z})^\times$, extended by $0$, these are the functions of @def:anch-character (@def:fagr-dirichlet-character). The theorems of Section 4.2 are then special cases.
+N8, Chapter 9 defines a character of a finite abelian group $G$ as a function $\chi \colon G \to \mathbb{C}$ with $|\chi| = 1$ that turns the operation of $G$ into a product (@def:fagr-character). For $G = (\mathbb{Z}/q\mathbb{Z})^\times$, extended by $0$, these are the functions of @def:anch-character (@def:fagr-dirichlet-character).
 
 | Here | In N8 |
 |---|---|

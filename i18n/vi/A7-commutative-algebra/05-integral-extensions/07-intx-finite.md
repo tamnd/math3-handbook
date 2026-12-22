@@ -1,7 +1,7 @@
 ---
 title: "Tính hữu hạn của bao đóng nguyên"
 source: content/A7-commutative-algebra/05-integral-extensions/07-intx-finite.md
-source_hash: "0853d584"
+source_hash: "6ded7144"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ $$ (ay)^m + (ac_1)(ay)^{m-1} + (a^2 c_2)(ay)^{m-2} + \dots + a^m c_m = 0 , $$
 một phương trình monic trên $A$. Để có cơ sở, ta nhân mỗi vectơ của một $K$-cơ sở bất kỳ của $L$ với một $a$ như vậy.
 :::
 
+::: lean lem:intx-denominators
+:::
+
 ::: lemma lem:intx-trace-integral (Vết của các phần tử nguyên)
 Cho $A$ là một miền đóng nguyên với trường các thương $K$, và $L/K$ hữu hạn. Nếu $y \in L$ nguyên trên $A$, thì $\operatorname{Tr}(y) \in A$.
 :::
 
 ::: proof
 Cho $m_y$ là đa thức tối tiểu của $y$ trên $K$, có bậc $r$, và đặt $s = [L : K(y)]$. Chọn một $K(y)$-cơ sở $e_1, \dots, e_s$ của $L$. Khi đó $L$ là tổng trực tiếp của các không gian con $K(y)e_j$, và phép nhân với $y$ gửi mỗi không gian con vào chính nó. Trên mỗi không gian con, ma trận của nó trong cơ sở $e_j, ye_j, \dots, y^{r-1}e_j$ là ma trận đồng hành của $m_y$, theo A5, @prop:fext-operator-minpoly. Vậy đa thức đặc trưng của $\mu_y$ trên $L$ là $m_y^s$, và $\operatorname{Tr}(y) = -s u_1$, trong đó $u_1$ là hệ số của $x^{r-1}$ trong $m_y$. Theo @lem:intx-minpoly, $m_y \in A[x]$, nên $\operatorname{Tr}(y) \in A$.
+:::
+
+::: lean lem:intx-trace-integral
 :::
 
 Với $y = \omega$ trong $\mathbb{Q}(\sqrt{-3})$, đa thức $m_\omega = x^2 - x + 1$ cho $\operatorname{Tr}(\omega) = 1$. Với $y = 1/2$, phần tử không nguyên, ta cũng có $\operatorname{Tr}(1/2) = 1 \in \mathbb{Z}$, nên chiều ngược lại của bổ đề không đúng.
@@ -45,6 +51,9 @@ $$ \operatorname{Tr}(\alpha^h) = \alpha_1^h + \dots + \alpha_n^h . $$
 Cho $V$ là ma trận Vandermonde với các phần tử $V_{ij} = \alpha_i^{j}$ cho $1 \le i \le n$ và $0 \le j \le n - 1$. Khi đó $\operatorname{Tr}(\alpha^{j}\alpha^{l}) = \sum_i \alpha_i^{j}\alpha_i^{l}$ là phần tử $(j, l)$ của $V^{\mathsf T}V$. Vậy biệt thức là $\det(V)^2 = \prod_{i < j} (\alpha_j - \alpha_i)^2$, và nó khác không.
 :::
 
+::: lean lem:intx-trace-form
+:::
+
 Tính tách được là cần thiết ở đây. Với $K = \mathbb{F}_p(t)$ và $L = K(t^{1/p})$, mọi phần tử của $L$ đều có vết $0$. Mỗi lũy thừa của $\alpha = t^{1/p}$ hoặc nằm trong $K$, với vết $p\,\alpha^h = 0$, hoặc có đa thức tối tiểu $x^p - t^h$, với vết $0$.
 
 ## Định lý
@@ -59,6 +68,9 @@ Theo @lem:intx-denominators, $L$ có một $K$-cơ sở $w_1, \dots, w_n$ nằm 
 Cho $b \in B$, và viết $b = \sum_j c_j w_j^*$ với $c_j \in K$. Khi đó $\operatorname{Tr}(b w_i) = c_i$. Vì $b w_i \in B$ nguyên trên $A$, @lem:intx-trace-integral cho $c_i \in A$. Vậy
 $$ B \subseteq A w_1^* + \dots + A w_n^* , $$
 một $A$-môđun hữu hạn sinh. Vì $A$ là Noether, môđun con $B$ của nó hữu hạn sinh (A4, @prop:noeth-fg-module). Mọi iđêan của $B$ là một $A$-môđun con của $B$, nên nó cũng hữu hạn sinh, và $B$ là một vành Noether.
+:::
+
+::: lean thm:intx-finite-closure
 :::
 
 Với $A = \mathbb{Z}$ và $L$ là một trường số, $B$ là *vành các số nguyên* $\mathcal{O}_L$. Nó là một môđun con của một $\mathbb{Z}$-môđun tự do hạng $n$, và nó chứa cơ sở $w_i$, nên nó tự do hạng $n$ (A4, @thm:snf-submodule-free). Chương 10 chỉ ra rằng $\mathcal{O}_L$ là một miền Dedekind, và định lý này là bước cho nó một cơ sở hữu hạn.
@@ -79,6 +91,9 @@ Cho $d \ne 0, 1$ là một số nguyên không có nhân tử bình phương.
 1. Ta có $\operatorname{Tr}(1) = 2$, $\operatorname{Tr}(\sqrt d) = 0$ và $\operatorname{Tr}(d) = 2d$, nên ma trận là $\begin{pmatrix} 2 & 0 \\ 0 & 2d \end{pmatrix}$ với định thức $4d$.
 2. Với $\omega = (1 + \sqrt d)/2$, ta có $\operatorname{Tr}(\omega) = 1$, và $\omega^2 = (1 + d + 2\sqrt d)/4$ có vết $(1 + d)/2$. Định thức của $\begin{pmatrix} 2 & 1 \\ 1 & (1 + d)/2 \end{pmatrix}$ là $1 + d - 1 = d$.
 3. Một cơ sở của $R'$ bằng $P$ nhân với một cơ sở của $R$, với một ma trận nguyên $P$ có $|\det P| = m$. Để thấy điều này, ta đưa $P$ về dạng chuẩn Smith của nó (A4, @thm:snf-smith): chỉ số $m$ là tích các phần tử trên đường chéo. Áp dụng @eq:intx-disc-change.
+:::
+
+::: lean prop:intx-discriminant
 :::
 
 Vậy biệt thức của bao đóng nguyên của $\mathbb{Z}$ trong $\mathbb{Q}(\sqrt d)$ bằng $d$ khi $d \equiv 1 \pmod 4$, và bằng $4d$ trong các trường hợp còn lại. Vành $\mathbb{Z}[\sqrt{-3}]$ có $\operatorname{disc} = -12 = 2^2 \cdot (-3)$, và phần 3 xác nhận rằng nó có chỉ số 2 trong $\mathbb{Z}[\omega]$. Biệt thức cho ta một phép kiểm tra. Nếu $\operatorname{disc} R$ không có nhân tử bình phương, thì $R$ là toàn bộ vành các số nguyên, vì một vành lớn hơn có chỉ số $m > 1$ sẽ cho nhân tử $m^2$. Chiều ngược lại không đúng: $\mathbb{Z}[i]$ đóng nguyên, và $\operatorname{disc}\mathbb{Z}[i] = -4$.

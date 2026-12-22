@@ -4,7 +4,7 @@ title: Varieties are schemes
 
 ## Schemes over a field
 
-In this section $k$ is an algebraically closed field, as in G7. The structure of a $k$-scheme $Y \to \operatorname{Spec} k$ is the same as a homomorphism $k \to \Gamma(Y, \mathcal{O}_Y)$ (@thm:aff-adjunction). All rings $\mathcal{O}_Y(U)$ are then $k$-algebras. A morphism is a $k$-morphism exactly when the pullback of functions is $k$-linear. We say that $Y$ is *of finite type over* $k$ if it is a finite union of affine open sets whose rings are finitely generated $k$-algebras. Then every affine open set has such a ring, by @lem:schm-communication and part 3 of @lem:schm-examples. Chapter 4 treats bases other than $k$, and Chapter 6 treats finite type in general.
+In this section $k$ is an algebraically closed field, as in G7. The structure of a $k$-scheme $Y \to \operatorname{Spec} k$ is the same as a homomorphism $k \to \Gamma(Y, \mathcal{O}_Y)$ (@thm:aff-adjunction). All rings $\mathcal{O}_Y(U)$ are then $k$-algebras. A morphism is a $k$-morphism exactly when the pullback of functions is $k$-linear. We say that $Y$ is *of finite type over* $k$ if it is a finite union of affine open sets whose rings are finitely generated $k$-algebras. Then every affine open set has such a ring, by @lem:schm-communication and part 3 of @lem:schm-examples. Chapter 4 treats bases other than $k$, and Chapter 5 treats finite type in general.
 
 A prevariety of G7 is a space with functions that is a union of finitely many affine open subsets (@def:vspc-prevariety). It may be reducible, and it need not be separated: the line with two origins is one. An affine variety of G7 is its set of points in $k^n$, and it may be reducible too. Its scheme has one point for each irreducible closed subset (@fig:schm-variety).
 

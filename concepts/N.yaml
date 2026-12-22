@@ -10575,6 +10575,397 @@
   home: N11/06-schauder-estimates/08-esc-bootstrap
   prerequisites: [schauder-estimate]
   mathlib: none
+# N11 Elliptic Equations, Chapter 7
+- id: stopping-cubes
+  term:
+    en: stopping cubes
+    vi: các khối lập phương dừng
+  forms:
+    en: [stopping cube, stopping intervals]
+    vi: [khối lập phương dừng, các khoảng dừng]
+  home: N11/07-lp-estimates/02-ecz-cubes
+  prerequisites: [lebesgue-point]
+  mathlib: none
+- id: calderon-zygmund-inequality
+  term:
+    en: Calderón-Zygmund inequality
+    vi: bất đẳng thức Calderón-Zygmund
+  home: N11/07-lp-estimates/04-ecz-inequality
+  prerequisites: [stopping-cubes, weak-type-inequality, fourier-multiplier]
+  mathlib: none
+- id: strong-solution-elliptic
+  term:
+    en: strong solution
+    vi: nghiệm mạnh
+  forms:
+    en: [strong solutions]
+    vi: [các nghiệm mạnh]
+  home: N11/07-lp-estimates/05-ecz-variable
+  prerequisites: [sobolev-space-domain, calderon-zygmund-inequality]
+  mathlib: none
+- id: reverse-holder-inequality
+  term:
+    en: reverse Hölder inequality
+    vi: bất đẳng thức Hölder ngược
+  forms:
+    en: [reverse Hölder inequalities]
+    vi: [các bất đẳng thức Hölder ngược]
+  home: N11/07-lp-estimates/08-ecz-meyers
+  prerequisites: [holder-inequality]
+  mathlib: none
+- id: gehring-lemma
+  term:
+    en: Gehring's lemma
+    vi: bổ đề Gehring
+  home: N11/07-lp-estimates/08-ecz-meyers
+  prerequisites: [reverse-holder-inequality]
+  mathlib: none
+- id: meyers-theorem
+  term:
+    en: Meyers' theorem
+    vi: định lý Meyers
+  home: N11/07-lp-estimates/08-ecz-meyers
+  prerequisites: [gehring-lemma, caccioppoli-inequality]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 8
+- id: neumann-eigenvalue
+  term:
+    en: Neumann eigenvalue
+    vi: trị riêng Neumann
+  forms:
+    en: [Neumann eigenvalues]
+    vi: [các trị riêng Neumann]
+  home: N11/08-eigenvalue-problems/03-eei-neumann
+  prerequisites: [dirichlet-eigenvalue, natural-boundary-condition]
+  mathlib: none
+- id: principal-eigenvalue
+  term:
+    en: principal eigenvalue
+    vi: trị riêng chính
+  forms:
+    en: [principal eigenvalues]
+    vi: [các trị riêng chính]
+  home: N11/08-eigenvalue-problems/04-eei-principal
+  prerequisites: [nondivergence-form-operator, maximum-principle-elliptic, schauder-estimate]
+  mathlib: none
+- id: nodal-domain
+  term:
+    en: nodal domain
+    vi: miền nút
+  forms:
+    en: [nodal domains]
+    vi: [các miền nút]
+  home: N11/08-eigenvalue-problems/05-eei-nodal
+  prerequisites: [nodal-set]
+  mathlib: none
+- id: courant-nodal-theorem
+  term:
+    en: Courant's nodal domain theorem
+    vi: định lý miền nút Courant
+  home: N11/08-eigenvalue-problems/05-eei-nodal
+  prerequisites: [nodal-domain, dirichlet-eigenvalue]
+  mathlib: none
+- id: hadamard-variation-formula
+  term:
+    en: Hadamard's variation formula
+    vi: công thức biến phân Hadamard
+  home: N11/08-eigenvalue-problems/06-eei-shape
+  prerequisites: [dirichlet-eigenvalue]
+  mathlib: none
+- id: faber-krahn-inequality
+  term:
+    en: Faber-Krahn inequality
+    vi: bất đẳng thức Faber-Krahn
+  home: N11/08-eigenvalue-problems/06-eei-shape
+  prerequisites: [dirichlet-eigenvalue]
+  mathlib: none
+- id: ground-state-solution
+  term:
+    en: ground state solution
+    vi: nghiệm trạng thái cơ bản
+  forms:
+    en: [ground state solutions]
+    vi: [các nghiệm trạng thái cơ bản]
+  home: N11/08-eigenvalue-problems/07-eei-ground-state
+  prerequisites: [weak-solution-elliptic, sobolev-exponent, rellich-kondrachov-theorem]
+  mathlib: none
+- id: pohozaev-identity
+  term:
+    en: Pohozaev identity
+    vi: đồng nhất thức Pohozaev
+  home: N11/08-eigenvalue-problems/07-eei-ground-state
+  prerequisites: [sobolev-exponent, star-shaped]
+  mathlib: none
+- id: allen-cahn-equation
+  term:
+    en: Allen-Cahn equation
+    vi: phương trình Allen-Cahn
+  home: N11/08-eigenvalue-problems/08-eei-stable
+  prerequisites: []
+  mathlib: none
+- id: stable-solution
+  term:
+    en: stable solution
+    vi: nghiệm ổn định
+  forms:
+    en: [stable solutions]
+    vi: [các nghiệm ổn định]
+  home: N11/08-eigenvalue-problems/08-eei-stable
+  prerequisites: [allen-cahn-equation]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 9
+- id: de-giorgi-iteration
+  term:
+    en: De Giorgi iteration
+    vi: phép lặp De Giorgi
+  forms:
+    en: ["De Giorgi's iteration"]
+    vi: [phép lặp của De Giorgi]
+  home: N11/09-de-giorgi-nash-moser/02-edg-bounded
+  prerequisites: [caccioppoli-inequality, gagliardo-nirenberg-sobolev-inequality, elliptic-subsolution]
+  mathlib: none
+- id: de-giorgi-nash-moser-theorem
+  term:
+    en: De Giorgi-Nash-Moser theorem
+    vi: định lý De Giorgi-Nash-Moser
+  forms:
+    en: [theorem of De Giorgi, Nash and Moser]
+    vi: ["định lý De Giorgi, Nash và Moser"]
+  home: N11/09-de-giorgi-nash-moser/03-edg-oscillation
+  prerequisites: [de-giorgi-iteration, uniformly-elliptic-operator, holder-continuous]
+  mathlib: none
+- id: oscillation-decay
+  term:
+    en: decay of oscillation
+    vi: sự giảm dao động
+  forms:
+    en: [oscillation decay]
+    vi: [dao động giảm]
+  home: N11/09-de-giorgi-nash-moser/03-edg-oscillation
+  prerequisites: [de-giorgi-iteration]
+  mathlib: none
+- id: moser-iteration
+  term:
+    en: Moser iteration
+    vi: phép lặp Moser
+  forms:
+    en: ["Moser's iteration"]
+    vi: [phép lặp của Moser]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [caccioppoli-inequality, gagliardo-nirenberg-sobolev-inequality]
+  mathlib: none
+- id: weak-harnack-inequality
+  term:
+    en: weak Harnack inequality
+    vi: bất đẳng thức Harnack yếu
+  forms:
+    en: [weak Harnack inequalities]
+    vi: [các bất đẳng thức Harnack yếu]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [moser-iteration, elliptic-subsolution]
+  mathlib: none
+- id: harnack-inequality-weak
+  term:
+    en: "Harnack's inequality for weak solutions"
+    vi: bất đẳng thức Harnack cho nghiệm yếu
+  forms:
+    en: [Harnack inequality for weak solutions]
+    vi: [bất đẳng thức Harnack của nghiệm yếu]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [weak-harnack-inequality, harnack-inequality]
+  mathlib: none
+- id: periodic-homogenization
+  term:
+    en: periodic homogenization
+    vi: đồng nhất hóa tuần hoàn
+  forms:
+    en: [homogenization of periodic coefficients]
+    vi: [đồng nhất hóa hệ số tuần hoàn]
+  home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
+  prerequisites: [weak-solution-elliptic, weak-convergence-normed]
+  mathlib: none
+- id: homogenized-coefficient
+  term:
+    en: homogenized coefficient
+    vi: hệ số đồng nhất hóa
+  forms:
+    en: [homogenized coefficients, homogenized matrix]
+    vi: [các hệ số đồng nhất hóa, ma trận đồng nhất hóa]
+  home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
+  prerequisites: [periodic-homogenization]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 10
+- id: upper-contact-set
+  term:
+    en: upper contact set
+    vi: tập tiếp xúc trên
+  forms:
+    en: [upper contact sets]
+    vi: [các tập tiếp xúc trên]
+  home: N11/10-krylov-safonov/02-eks-abp
+  prerequisites: [concave-function]
+  mathlib: none
+- id: alexandrov-maximum-principle
+  term:
+    en: Alexandrov maximum principle
+    vi: nguyên lý cực đại Alexandrov
+  home: N11/10-krylov-safonov/02-eks-abp
+  prerequisites: [upper-contact-set, maximum-principle-elliptic, nondivergence-form-operator]
+  mathlib: none
+- id: measure-estimate-elliptic
+  term:
+    en: measure estimate
+    vi: ước lượng độ đo
+  forms:
+    en: [measure estimates]
+    vi: [các ước lượng độ đo]
+  home: N11/10-krylov-safonov/04-eks-measure
+  prerequisites: [alexandrov-maximum-principle, elliptic-supersolution]
+  mathlib: none
+- id: krylov-safonov-theorem
+  term:
+    en: Krylov-Safonov theorem
+    vi: định lý Krylov-Safonov
+  home: N11/10-krylov-safonov/06-eks-harnack
+  prerequisites: [measure-estimate-elliptic, stopping-cubes, strong-solution-elliptic, oscillation]
+  mathlib: none
+- id: fully-nonlinear-elliptic-equation
+  term:
+    en: fully nonlinear elliptic equation
+    vi: phương trình elliptic phi tuyến hoàn toàn
+  forms:
+    en: [fully nonlinear elliptic equations]
+    vi: [các phương trình elliptic phi tuyến hoàn toàn]
+  home: N11/10-krylov-safonov/07-eks-nonlinear
+  prerequisites: [nondivergence-form-operator, uniformly-elliptic-operator]
+  mathlib: none
+- id: monotone-difference-scheme
+  term:
+    en: monotone scheme
+    vi: lược đồ đơn điệu
+  forms:
+    en: [monotone schemes]
+    vi: [các lược đồ đơn điệu]
+  home: N11/10-krylov-safonov/08-eks-computing
+  prerequisites: [nondivergence-form-operator, maximum-principle-elliptic]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 11
+- id: quasilinear-elliptic-equation
+  term:
+    en: quasilinear elliptic equation
+    vi: phương trình eliptic tựa tuyến tính
+  forms:
+    en: [quasilinear elliptic equations]
+    vi: [các phương trình eliptic tựa tuyến tính]
+  home: N11/11-quasilinear-equations/02-eql-comparison
+  prerequisites: [quasilinear-pde, elliptic-pde]
+  mathlib: none
+- id: leray-schauder-theorem
+  term:
+    en: Leray-Schauder theorem
+    vi: định lý Leray-Schauder
+  forms:
+    en: ["theorem of Leray and Schauder"]
+    vi: [định lý của Leray và Schauder]
+  home: N11/11-quasilinear-equations/03-eql-leray-schauder
+  prerequisites: [schauder-fixed-point-theorem, a-priori-estimate]
+  mathlib: none
+- id: bounded-slope-condition
+  term:
+    en: bounded slope condition
+    vi: điều kiện độ dốc bị chặn
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [gradient]
+  mathlib: none
+- id: boundary-gradient-estimate
+  term:
+    en: boundary gradient estimate
+    vi: ước lượng gradient tại biên
+  forms:
+    en: [boundary gradient estimates]
+    vi: [các ước lượng gradient tại biên]
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [bounded-slope-condition, quasilinear-elliptic-equation]
+  mathlib: none
+- id: uniformly-convex-domain
+  term:
+    en: uniformly convex domain
+    vi: miền lồi đều
+  forms:
+    en: [uniformly convex domains]
+    vi: [các miền lồi đều]
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [convex-set]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 12
+- id: elliptic-system
+  term:
+    en: elliptic system
+    vi: hệ elliptic
+  forms:
+    en: [elliptic systems]
+    vi: [các hệ elliptic]
+  home: N11/12-elliptic-systems/01-esy-opening
+  prerequisites: [uniformly-elliptic-operator, weak-solution-elliptic]
+  mathlib: none
+- id: linear-elasticity-system
+  term:
+    en: linear elasticity
+    vi: đàn hồi tuyến tính
+  home: N11/12-elliptic-systems/01-esy-opening
+  prerequisites: [elliptic-system]
+  mathlib: none
+- id: legendre-condition
+  term:
+    en: Legendre condition
+    vi: điều kiện Legendre
+  forms:
+    en: [condition of Legendre]
+    vi: [các điều kiện Legendre]
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [elliptic-system]
+  mathlib: none
+- id: legendre-hadamard-condition
+  term:
+    en: Legendre-Hadamard condition
+    vi: điều kiện Legendre-Hadamard
+  forms:
+    en: [condition of Legendre and Hadamard]
+    vi: [các điều kiện Legendre-Hadamard]
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [legendre-condition]
+  mathlib: none
+- id: garding-inequality
+  term:
+    en: Gårding's inequality
+    vi: bất đẳng thức Gårding
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [legendre-hadamard-condition, coercive-bilinear-form]
+  mathlib: none
+- id: korn-inequality
+  term:
+    en: Korn's inequality
+    vi: bất đẳng thức Korn
+  home: N11/12-elliptic-systems/03-esy-elasticity
+  prerequisites: [linear-elasticity-system]
+  mathlib: none
+- id: partial-regularity
+  term:
+    en: partial regularity
+    vi: tính chính quy từng phần
+  home: N11/12-elliptic-systems/07-esy-partial
+  prerequisites: [elliptic-system, reverse-holder-inequality, hausdorff-measure]
+  mathlib: none
+- id: singular-set-elliptic
+  term:
+    en: singular set
+    vi: tập kỳ dị
+  forms:
+    en: [singular sets]
+    vi: [các tập kỳ dị]
+  home: N11/12-elliptic-systems/07-esy-partial
+  prerequisites: [partial-regularity]
+  mathlib: none
 - id: dyadic-cube
   term:
     en: dyadic cube
@@ -10930,4 +11321,84 @@
     vi: [định lý của David và Journé]
   home: N13/04-singular-integrals/08-hcz-vector
   prerequisites: [calderon-zygmund-operator]
+  mathlib: none
+- id: rademacher-functions
+  term:
+    en: Rademacher functions
+    vi: các hàm Rademacher
+  forms:
+    en: [Rademacher function]
+    vi: [hàm Rademacher]
+  home: N13/05-littlewood-paley/02-hlp-khinchin
+  prerequisites: [lebesgue-measure]
+  mathlib: none
+- id: khinchin-inequality
+  term:
+    en: "Khinchin's inequality"
+    vi: bất đẳng thức Khinchin
+  forms:
+    en: [inequality of Khinchin]
+    vi: [bất đẳng thức của Khinchin]
+  home: N13/05-littlewood-paley/02-hlp-khinchin
+  prerequisites: [rademacher-functions]
+  mathlib: none
+- id: littlewood-paley-decomposition
+  term:
+    en: Littlewood-Paley decomposition
+    vi: phân tích Littlewood-Paley
+  forms:
+    en: [Littlewood-Paley decompositions]
+    vi: [các phân tích Littlewood-Paley]
+  home: N13/05-littlewood-paley/03-hlp-decomposition
+  prerequisites: [schwartz-space, fourier-multiplier]
+  mathlib: none
+- id: square-function
+  term:
+    en: square function
+    vi: hàm bình phương
+  forms:
+    en: [square functions]
+    vi: [các hàm bình phương]
+  home: N13/05-littlewood-paley/03-hlp-decomposition
+  prerequisites: [littlewood-paley-decomposition]
+  mathlib: none
+- id: littlewood-paley-theorem
+  term:
+    en: Littlewood-Paley theorem
+    vi: định lý Littlewood-Paley
+  forms:
+    en: [theorem of Littlewood and Paley]
+    vi: [định lý của Littlewood và Paley]
+  home: N13/05-littlewood-paley/03-hlp-decomposition
+  prerequisites: [square-function]
+  mathlib: none
+- id: fefferman-stein-vector-inequality
+  term:
+    en: vector-valued maximal inequality
+    vi: bất đẳng thức cực đại giá trị vectơ
+  forms:
+    en: [vector-valued maximal inequalities]
+    vi: [các bất đẳng thức cực đại giá trị vectơ]
+  home: N13/05-littlewood-paley/05-hlp-vector-maximal
+  prerequisites: [hardy-littlewood-maximal-function]
+  mathlib: none
+- id: bernstein-inequality-band
+  term:
+    en: "Bernstein's inequality for band-limited functions"
+    vi: bất đẳng thức Bernstein cho hàm có băng tần giới hạn
+  forms:
+    en: []
+    vi: []
+  home: N13/05-littlewood-paley/07-hlp-norms
+  prerequisites: [fourier-transform]
+  mathlib: none
+- id: lacunary-sequence
+  term:
+    en: lacunary sequence
+    vi: dãy thưa
+  forms:
+    en: [lacunary sequences]
+    vi: [các dãy thưa]
+  home: N13/05-littlewood-paley/08-hlp-lacunary
+  prerequisites: [fourier-series]
   mathlib: none

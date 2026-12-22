@@ -1,7 +1,7 @@
 ---
 title: Kiểm định tổng hạng
 source: content/P2-statistics/08-rank-permutation-tests/04-perm-rank-sum.md
-source_hash: "03fc1153"
+source_hash: "bc6c15bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ U = \#\{(i, j) : X_i < Y_j\} . $$
 **Kiểm định tổng hạng**, hay kiểm định Wilcoxon-Mann-Whitney, bác bỏ $H_0$ khi $W$ ở xa trung bình $\frac{n(N+1)}{2}$ của nó.
 :::
 
+::: lean def:perm-rank-sum
+:::
+
 @fig:perm-rank-sum cho thấy các hạng của hai mẫu trên một đường thẳng, và @fig:perm-u-grid cho thấy các cặp mà $U$ đếm.
 
 ::: proposition prop:perm-u-pairs (Tổng hạng và các cặp)
@@ -24,6 +27,9 @@ Khi không có giá trị nào bằng nhau, $W = U + \frac{n(n+1)}{2}$.
 
 ::: proof
 Cho $Y_{(j)}$ là giá trị nhỏ thứ $j$ trong các giá trị $Y$. Bên dưới nó trong mẫu gộp có $j - 1$ giá trị của $Y$ và các $X_i$ với $X_i < Y_{(j)}$, nên hạng của nó là $j + \#\{i : X_i < Y_{(j)}\}$. Lấy tổng theo $j$ cho $W = \frac{n(n+1)}{2} + U$.
+:::
+
+::: lean prop:perm-u-pairs
 :::
 
 Hai dạng đáp ứng những nhu cầu khác nhau. Tổng hạng dễ tính bằng tay. Số đếm $U$ có một ý nghĩa: $\frac{U}{mn}$ là tỉ lệ các cặp có $X < Y$, và vì $E \, 1\{X_i < Y_j\} = P(X < Y)$, nó là một [[unbiased-estimator|ước lượng không chệch]] của $P(X < Y)$. Dưới $H_0$, xác suất này bằng $\frac12$.

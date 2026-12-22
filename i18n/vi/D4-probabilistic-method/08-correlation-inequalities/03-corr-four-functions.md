@@ -1,7 +1,7 @@
 ---
 title: Định lý bốn hàm
 source: content/D4-probabilistic-method/08-correlation-inequalities/03-corr-four-functions.md
-source_hash: "38cc2576"
+source_hash: "2c37be5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ \gamma_0 \delta_0 + \gamma_1 \delta_1 + \gamma_1 \delta_0 + \gamma_0 \delta_1
 Vì $c \le x$ và $d \le x$, ta có $x + cd/x - c - d = (x - c)(x - d)/x \ge 0$. Vậy vế phải ít nhất là $a + b + c + d$.
 :::
 
+::: lean lem:corr-four-one
+:::
+
 **Định lý bốn hàm** của Ahlswede và Daykin, còn gọi là bất đẳng thức Ahlswede-Daykin, biến một bất đẳng thức tại mỗi cặp tập hợp thành một bất đẳng thức cho mỗi cặp họ.
 
 ::: theorem thm:corr-four-functions (Định lý bốn hàm)
@@ -47,6 +50,9 @@ Vậy ta chứng minh $\alpha(\mathcal{P}([n])) \, \beta(\mathcal{P}([n])) \le \
 Cố định $S, T \subseteq [n - 1]$, và viết $S + n$ thay cho $S \cup \{n\}$. Áp dụng @lem:corr-four-one với $\alpha_0, \alpha_1$ là các giá trị của $\alpha$ tại $S$ và $S + n$, và với $\beta_0, \beta_1$ là các giá trị của $\beta$ tại $T$ và $T + n$. Lấy $\gamma_0, \gamma_1$ là các giá trị của $\gamma$ tại $S \cup T$ và $S \cup T + n$, và $\delta_0, \delta_1$ là các giá trị của $\delta$ tại $S \cap T$ và $S \cap T + n$. Bốn giả thiết của bổ đề chính là @eq:corr-four-hyp cho các cặp $(S, T)$, $(S, T + n)$, $(S + n, T)$ và $(S + n, T + n)$. Chẳng hạn $S \cup (T + n) = S \cup T + n$ và $S \cap (T + n) = S \cap T$, vì $n \notin S$. Bổ đề cho $\alpha^*(S) \, \beta^*(T) \le \gamma^*(S \cup T) \, \delta^*(S \cap T)$.
 :::
 
+::: lean thm:corr-four-functions
+:::
+
 @fig:corr-four-functions kiểm tra giả thiết bằng tay. Ở đây $\alpha(S) \beta(T) = f(S) g(T) \le f(S \cup T) \, g(S \cup T)$, vì $f$ và $g$ tăng. Chia cho $16$, kết luận trở thành $\mathbb{E}[f] \, \mathbb{E}[g] = 4 \le 4.5 = \mathbb{E}[fg]$ theo độ đo đều. @sec:corr-fkg biến ví dụ này thành một chứng minh.
 
 ::: figure fig:corr-four-functions {fig=d4-corr-four-functions width=1}
@@ -63,6 +69,9 @@ $$ \varphi(S) \, \varphi(T) \le \varphi(S \cup T) \, \varphi(S \cap T) \qquad \t
 Một độ đo trên $\mathcal{P}([n])$ là log-siêu môđula khi nó là một hàm log-siêu môđula.
 :::
 
+::: lean def:corr-log-supermodular
+:::
+
 Khi $\varphi > 0$, điều kiện này nói rằng $\log \varphi(S \cup T) + \log \varphi(S \cap T) \ge \log \varphi(S) + \log \varphi(T)$, tức là $\log \varphi$ *siêu môđula*. Nếu $S \subseteq T$ thì @eq:corr-lsm là một đẳng thức, nên điều kiện chỉ có nội dung với các tập không so sánh được.
 
 Mỗi độ đo tích đều log-siêu môđula, với dấu bằng trong @eq:corr-lsm. Với $\varphi = \mu_p$, một điểm $i$ đóng góp cùng một thừa số cho cả hai vế của @eq:corr-lsm. Thừa số đó là $p_i^2$ nếu $i \in S \cap T$, là $p_i (1 - p_i)$ nếu $i$ thuộc đúng một trong hai tập $S, T$, và là $(1 - p_i)^2$ nếu $i$ không thuộc tập nào. Với các độ đo dương, điều ngược lại cũng đúng (@exr:corr-product-lsm). Một hàm có $\varphi(\{1\}) \, \varphi(\{2\}) > \varphi([2]) \, \varphi(\emptyset)$ thì không log-siêu môđula, chẳng hạn hàm chỉ thị của họ các tập có kích thước $1$.
@@ -76,6 +85,9 @@ $$ |\mathcal{A}| \, |\mathcal{B}| \le |\mathcal{A} \vee \mathcal{B}| \, |\mathca
 
 ::: proof
 Hàm $\varphi = 1$ thỏa mãn @eq:corr-four-hyp với $\alpha = \beta = \gamma = \delta = \varphi$, và $\varphi(\mathcal{A}) = |\mathcal{A}|$. Áp dụng @thm:corr-four-functions.
+:::
+
+::: lean cor:corr-daykin
 :::
 
 @fig:corr-daykin cho một ví dụ. Với hai tập dưới, @cor:corr-daykin lại cho dạng Kleitman @eq:corr-kleitman, như @exr:corr-daykin-downsets chỉ ra.

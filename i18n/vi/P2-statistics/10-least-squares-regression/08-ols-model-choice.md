@@ -1,7 +1,7 @@
 ---
 title: Chọn một mô hình
 source: content/P2-statistics/10-least-squares-regression/08-ols-model-choice.md
-source_hash: "555eab7d"
+source_hash: "e8929512"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Một cách trực tiếp để thử một mô hình trên dữ liệu mới l�
 ::: definition def:ols-loocv (Kiểm định chéo bỏ một)
 Gọi $\hat y_{(i)} = \mathbf{x}_i^{\mathsf T}\hat{\boldsymbol{\beta}}_{(i)}$ là dự báo của $Y_i$ từ phép khớp không có quan sát $i$. Sai số **kiểm định chéo** bỏ một của mô hình là
 $$ \operatorname{CV} = \frac1n\sum_{i=1}^n \big(Y_i - \hat y_{(i)}\big)^2 . $$
+:::
+
+::: lean def:ols-loocv
 :::
 
 Mỗi sai số dự báo đều trung thực: điểm $i$ không tham gia vào việc dự báo chính nó. Mervyn Stone nghiên cứu kiểm định chéo năm 1974, vừa để chọn một bộ dự báo vừa để đánh giá nó [@stone1974]. Định nghĩa đòi hỏi $n$ lần khớp, nhưng với bình phương tối thiểu, một lần khớp là đủ.

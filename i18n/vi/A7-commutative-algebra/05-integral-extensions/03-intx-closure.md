@@ -1,7 +1,7 @@
 ---
 title: "Bao đóng nguyên"
 source: content/A7-commutative-algebra/05-integral-extensions/03-intx-closure.md
-source_hash: "ea606b3c"
+source_hash: "6efede4c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Theo @prop:intx-tower, các phần tử nguyên của $B$ tạo thành một và
 Cho $A \subseteq B$. **Bao đóng nguyên** của $A$ trong $B$ là vành con gồm các phần tử của $B$ nguyên trên $A$. Vành $A$ là đóng nguyên trong $B$ khi bao đóng nguyên của nó trong $B$ chính là $A$. Với một miền nguyên $A$ có trường các thương $K$, bao đóng nguyên của $A$ có nghĩa là bao đóng nguyên $\overline{A}$ của nó trong $K$.
 :::
 
+::: lean def:intx-closure
+:::
+
 ::: definition def:intx-normal (Miền đóng nguyên)
 Một miền nguyên $A$ là một **miền đóng nguyên** khi nó đóng nguyên trong trường các thương của nó, tức là khi $\overline{A} = A$. Một tên gọi khác là miền chuẩn tắc.
+:::
+
+::: lean def:intx-normal
 :::
 
 Bao đóng nguyên $C$ của $A$ trong $B$ là đóng nguyên trong $B$. Thật vậy, một phần tử của $B$ nguyên trên $C$ thì nguyên trên $A$ theo phần 4 của @prop:intx-tower, nên nó nằm trong $C$. Với một trường số $K$, bao đóng nguyên của $\mathbb{Z}$ trong $K$ là vành các số nguyên của $K$ mà Dedekind đã chọn (@sec:intx-opening), ký hiệu là $\mathcal{O}_K$.
@@ -30,6 +36,9 @@ $$ a^n = -b\,(a_1 a^{n-1} + a_2 a^{n-2} b + \dots + a_n b^{n-1}) . $$
 Nếu $b$ không khả nghịch, thì có một phần tử nguyên tố $p$ chia hết $b$, do đó chia hết $a^n$, do đó chia hết $a$. Điều này mâu thuẫn với cách chọn $a$ và $b$. Vậy $b$ khả nghịch và $x \in A$.
 :::
 
+::: lean prop:intx-ufd-normal
+:::
+
 Vậy $\mathbb{Z}$, $k[x_1, \dots, x_n]$ và $\mathbb{Z}[i]$ là đóng nguyên. Đặc biệt, một số hữu tỉ nguyên trên $\mathbb{Z}$ là một số nguyên, và $\tfrac12$ không nguyên. Vành $k[x^2, x^3]$ không đóng nguyên, vì $x = x^3/x^2$ nằm trong trường các thương của nó và là nghiệm của $T^2 - x^2$ (@exr:intx-cusp).
 
 Trên một miền đóng nguyên, đa thức tối tiểu của một phần tử nguyên có các hệ số nằm trong miền đó. Đây là công cụ cho mọi phép tính cụ thể.
@@ -40,6 +49,9 @@ Cho $A$ là một miền đóng nguyên có trường các thương $K$, cho $L$
 
 ::: proof
 Cho $f \in A[x]$ monic với $f(b) = 0$. Vậy $b$ đại số trên $K$, và $m_b$ chia hết $f$ trong $K[x]$ theo A5, @def:fext-minimal-polynomial. Trong một trường phân rã $M$ của $m_b$ trên $L$, viết $m_b = (x - b_1) \cdots (x - b_r)$. Mỗi $b_j$ là một nghiệm của $f$, nên nó nguyên trên $A$. Các hệ số của $m_b$, sai khác dấu, là các đa thức đối xứng sơ cấp của $b_1, \dots, b_r$. Theo phần 3 của @prop:intx-tower, chúng nguyên trên $A$. Chúng nằm trong $K$, nên chúng nằm trong $A$.
+:::
+
+::: lean lem:intx-minpoly
 :::
 
 ## Trường bậc hai
@@ -60,6 +72,9 @@ Ngược lại, cho $x = r + s\sqrt d$ nguyên trên $\mathbb{Z}$. Nếu $s = 0$
 $$ t^2 \equiv d w^2 \pmod 4 . $$
 Các số chính phương đồng dư với $0$ hoặc $1$ modulo $4$. Nếu $d \equiv 2, 3 \pmod 4$ và $w$ lẻ, thì $t^2 \equiv d$ là không thể. Vậy $w$ chẵn, kéo theo $t$ chẵn, và $x = t/2 + (w/2)\sqrt d \in \mathbb{Z}[\sqrt d]$. Nếu $d \equiv 1 \pmod 4$, thì $t^2 \equiv w^2$, nên $t \equiv w \pmod 2$, và
 $$ x = \frac{t + w\sqrt d}{2} = \frac{t - w}{2} + w \cdot \frac{1 + \sqrt d}{2} \in \mathbb{Z}\Bigl[\frac{1 + \sqrt d}{2}\Bigr] . $$
+:::
+
+::: lean prop:intx-quadratic
 :::
 
 Với $d = -1$ và $d = -5$, vành các số nguyên là $\mathbb{Z}[i]$ và $\mathbb{Z}[\sqrt{-5}]$. Với $d = -3$, nó là $\mathbb{Z}[\omega]$, như trong @sec:intx-opening, và với $d = 5$, nó là $\mathbb{Z}[(1 + \sqrt 5)/2]$, nên $\mathbb{Z}[\sqrt 5]$ không đóng nguyên (@fig:intx-quadratic).
@@ -95,6 +110,9 @@ Các bài kiểm thử trong `examples/A7/integral` tìm ra $t = n = 1$ cho $\om
 $$ \Bigl(\frac cs\Bigr)^n + \frac{a_1}{s}\Bigl(\frac cs\Bigr)^{n-1} + \dots + \frac{a_n}{s^n} = 0 , $$
 nên $c/s$ nguyên trên $S^{-1}A$. Ngược lại, cho $b/s \in S^{-1}B$ nguyên trên $S^{-1}A$, với một phương trình mà các hệ số có mẫu số $s_1, \dots, s_n$. Nhân phương trình với $(st)^n$, trong đó $t = s_1 \cdots s_n$. Ta được $(tb)^n + \alpha_1 (tb)^{n-1} + \dots + \alpha_n = 0$ trong $S^{-1}B$ với $\alpha_i \in A$. Vậy có $u \in S$ triệt tiêu vế trái trong $B$, theo @eq:lclz-equivalence. Nhân với $u^{n-1}$ cho thấy $utb$ là nghiệm của $X^n + u\alpha_1 X^{n-1} + \dots + u^n \alpha_n$. Vậy $utb \in C$, và $b/s = utb/(uts) \in S^{-1}C$.
 2. Cho $K$ là trường các thương của $A$ và $C$ là bao đóng nguyên của $A$ trong $K$. Với một iđêan nguyên tố $\mathfrak{p}$ và $S = A \setminus \mathfrak{p}$, ta có $S^{-1}K = K$, nên theo phần 1, bao đóng nguyên của $A_{\mathfrak{p}}$ là $C_{\mathfrak{p}}$. Nếu $C = A$, thì $C_{\mathfrak{p}} = A_{\mathfrak{p}}$ với mọi $\mathfrak{p}$. Điều kiện thứ hai kéo theo điều kiện thứ ba. Nếu $C_{\mathfrak{m}} = A_{\mathfrak{m}}$ với mọi $\mathfrak{m}$ tối đại, thì $A$-môđun $C/A$ có $(C/A)_{\mathfrak{m}} = C_{\mathfrak{m}}/A_{\mathfrak{m}} = 0$, nên $C/A = 0$ theo @prop:lclz-exact-local.
+:::
+
+::: lean prop:intx-normal-local
 :::
 
 Vậy trong lớp các miền nguyên, tính đóng nguyên là một tính chất địa phương (@def:lclz-local-property), như Chương 2 đã báo trước. Vành phải là miền nguyên ngay từ đầu: các vành địa phương của $k \times k$ là các trường, nhưng $k \times k$ không phải là miền nguyên. Chương 10 dùng điều này để đưa các câu hỏi về vành các số nguyên về các vành địa phương.

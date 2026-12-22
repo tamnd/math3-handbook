@@ -47,6 +47,9 @@ We prove the first claim, with $g$ in the subgroup $G$ that $S$ and $T$ generate
 The proof of the second claim compares $\operatorname{Im}(g\tau)$ and $\operatorname{Im}\tau$ for $\tau$ and $g\tau$ in $F$, and goes through the few possible values of $c$ [@serre1973, Chapter VII].
 :::
 
+::: lean prop:ell-fundamental-domain
+:::
+
 @fig:ell-fundamental-domain shows $F$ and three of its images. The images of $F$ under the whole group cover $\mathbb{H}$ without overlaps, apart from boundaries. A consequence of the proof of the second claim is that $S$ and $T$ generate $\mathrm{SL}_2(\mathbb{Z})$ up to the sign $\pm I$.
 
 ::: figure fig:ell-fundamental-domain {fig=n5-ell-fundamental-domain width=0.75}

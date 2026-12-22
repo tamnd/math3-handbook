@@ -97,9 +97,9 @@ Let $\chi$ be the character modulo $5$ with $\chi(2) = i$, and let $\kappa = \ta
 :::
 
 ::: exercise exr:anch-schur {level=4 source=schur1918}
-Read Schur's note on the inequality, or Chapter 23 of Davenport's book. Then prove the inequality for a primitive character in this short way, and compare it with our proof.
+Read Schur's note on the inequality, or Chapter 23 of Davenport's book. Then prove the inequality in this short way for a primitive $\chi$ modulo $q > 1$ and $S = \sum_{n \le N} \chi(n)$.
 
-1. Show that $|S| \le \frac{2}{\sqrt q} \sum_{1 \le a < q/2} \frac{1}{\sin(\pi a/q)}$ for a primitive character modulo $q > 1$.
+1. Show that $|S| \le \frac{2}{\sqrt q} \sum_{1 \le a < q/2} \frac{1}{\sin(\pi a/q)}$.
 2. Use $\sin \pi x \ge 2x$ for $0 \le x \le \frac12$ and $\frac1a < \log \frac{2a + 1}{2a - 1}$ to get $|S| < \sqrt q \log q$.
 :::
 
