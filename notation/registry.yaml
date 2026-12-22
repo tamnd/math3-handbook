@@ -1037,11 +1037,11 @@ symbols:
         meaning: the share of the 1-norm in the penalty of the elastic net
       - scope: P4/03-harmonic-drift
         meaning: the exponent of a test function
+      - scope: D5/07-reed-solomon-bch
+        meaning: 'an element of order n'
 
   # S22 Chapter 11
 
-      - scope: D5/07-reed-solomon-bch
-        meaning: 'an element of order n'
   # S23 Vectors and Complex Numbers
   - latex: '\overrightarrow{.}'
     meaning: the vector of the directed segment from one point to another, as \overrightarrow{AB}
