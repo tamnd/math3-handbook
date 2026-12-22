@@ -1,7 +1,7 @@
 ---
 title: Thay toán tử vào đa thức
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/02-minp-evaluation.md
-source_hash: "5ae123ad"
+source_hash: "db1a361f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Từ đây, $V$ là một không gian vectơ trên $F$ có số chiều hữu h�
 Cho $p(x) = a_0 + a_1 x + \dots + a_m x^m$ là một đa thức trên $F$. Toán tử
 $$ p(T) = a_0 I + a_1 T + a_2 T^2 + \dots + a_m T^m $$
 là **đa thức của toán tử** $T$ cho bởi $p$. Ở đây $T^k$ là $T$ hợp thành với chính nó $k$ lần, và $T^0 = I$. Với một ma trận $A$ cỡ $n \times n$, ma trận $p(A)$ được định nghĩa theo cùng cách.
+:::
+
+::: lean def:minp-evaluation
 :::
 
 Số hạng tự do trở thành $a_0 I$, chứ không phải $a_0$. Với $p(x) = x^2 - 5x - 2$ và ma trận $A$ của phần mở đầu, $p(A) = A^2 - 5A - 2I = 0$. Nếu $[T]$ là ma trận của $T$ trong một cơ sở thì $p(T)$ có ma trận $p([T])$, vì tổng, bội vô hướng và tích của các toán tử chuyển thành cùng các phép toán trên ma trận của chúng.
@@ -39,6 +42,9 @@ Với mỗi đa thức $p$, các không gian con $\ker p(T)$ và $\operatorname{
 Nếu $ST = TS$ thì $S$ giao hoán với mọi lũy thừa của $T$, nên với $p(T)$. Theo Chương 4 (@prop:inv-commuting-eigenspaces), một toán tử giữ hạt nhân và ảnh của mọi toán tử giao hoán với nó.
 :::
 
+::: lean cor:minp-kernel-invariant
+:::
+
 Không gian riêng $E_\lambda = \ker(T - \lambda I)$ là trường hợp $p = x - \lambda$. Phần lớn các không gian con bất biến trong phần này của sách là hạt nhân của các đa thức của $T$.
 
 ## Vectơ riêng và đa thức
@@ -51,6 +57,9 @@ Nếu $Tv = \lambda v$ thì $p(T)v = p(\lambda) v$ với mọi đa thức $p$.
 
 ::: proof
 Bằng quy nạp, $T^k v = \lambda^k v$: $T^{k+1} v = T(\lambda^k v) = \lambda^k Tv = \lambda^{k+1} v$. Khi đó $p(T)v = \sum a_k T^k v = \sum a_k \lambda^k v = p(\lambda) v$.
+:::
+
+::: lean prop:minp-eigen-poly
 :::
 
 Vậy nếu $T$ có một cơ sở gồm các vectơ riêng $v_1, \dots, v_n$ với các trị riêng $\lambda_1, \dots, \lambda_n$, thì $p(T)$ có cùng các vectơ riêng, với các trị riêng $p(\lambda_1), \dots, p(\lambda_n)$ (@fig:minp-functional-calculus). Dưới dạng ma trận, $A = SDS^{-1}$ với $D$ chéo cho

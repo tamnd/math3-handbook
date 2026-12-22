@@ -17,6 +17,9 @@ A presheaf $F$ on a space $X$ is a **sheaf** when for each open set $U$ and each
 The second condition is the **gluing axiom**. The sheaves on $X$ form the full subcategory $\mathsf{Sh}(X)$ of $\mathsf{PSh}(X)$. A sheaf of abelian groups is a presheaf of abelian groups that is a sheaf of sets.
 :::
 
+::: lean def:shv-sheaf
+:::
+
 Locality makes the section $s$ of the gluing axiom unique. The empty set has the empty cover, with $I = \varnothing$. It has exactly one family, the empty one, which is compatible. So locality says that $F(\varnothing)$ has at most one element, and gluing says that it has at least one. A sheaf has a one-point set $F(\varnothing)$.
 
 A cover that contains $U$ itself imposes no condition. If $U_k = U$, then $s|_{U_k} = s$, so locality holds. A compatible family glues to $s = s_k$, since $s_k|_{U_i} = s_k|_{U_k \cap U_i} = s_i|_{U_k \cap U_i} = s_i$.
@@ -32,6 +35,9 @@ A presheaf $F$ on $X$ is a sheaf exactly when, for each cover of each open set, 
 
 ::: proof
 By @eq:shv-restriction, $p(e(s))_{ij} = (s|_{U_i})|_{U_i \cap U_j} = s|_{U_i \cap U_j} = q(e(s))_{ij}$, so $p \circ e = q \circ e$. By @prop:lim-set, an equalizer of $p$ and $q$ in $\mathsf{Set}$ is the inclusion of the set of the families $t$ with $p(t) = q(t)$, the compatible families. So $e$ is an equalizer exactly when it is a bijection onto this set. It is injective exactly when locality holds for the cover, and its image is the set of the compatible families exactly when gluing holds.
+:::
+
+::: lean thm:shv-equalizer
 :::
 
 @fig:shv-equalizer draws the equalizer, and tests it for one cover on the span space.
@@ -50,6 +56,9 @@ Let $X$ and $Y$ be spaces. The presheaf $C(-, Y)$ of continuous maps on $X$ is a
 
 ::: proof
 Two maps on $U$ that agree on each $U_i$ agree at each point of $U$, so locality holds. For a compatible family of continuous maps $s_i \colon U_i \to Y$, let $s(x) = s_i(x)$ for any $i$ with $x \in U_i$. Compatibility makes this independent of $i$. For an open set $W \subseteq Y$, the preimage $s^{-1}(W)$ is the union of the open sets $s_i^{-1}(W)$, so $s$ is continuous (@def:mcont-continuous). If each $s_i$ is a section of $p$, then $p(s(x)) = p(s_i(x)) = x$, so $s$ is a section. If each $s_i$ is differentiable, then $s$ agrees with $s_i$ on the open set $U_i$ around $x$, so $s$ is differentiable at $x$ with $s'(x) = s_i'(x)$.
+:::
+
+::: lean prop:shv-continuous
 :::
 
 The presheaf $O$ of open subsets is isomorphic to $C(-, S)$, so it is a sheaf. The same proof works for each class of functions that is cut out by a local condition: smooth functions, holomorphic functions on open sets of $\mathbb{C}$, and solutions of a differential equation.

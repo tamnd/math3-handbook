@@ -18,6 +18,9 @@ $$ (1_A \otimes \lambda_B) \circ \alpha_{A, I, B} = \rho_A \otimes 1_B . $$ {#eq
 The functor $\otimes$ is the monoidal product, $I$ is the **unit object**, $\alpha$ is the associator, and $\lambda$ and $\rho$ are the left and the right unitor. The monoidal category is strict when $\alpha$, $\lambda$ and $\rho$ are identities.
 :::
 
+::: lean def:mcc-monoidal
+:::
+
 The associator is natural in its three variables at once, as in @sec:mcc-opening. The pentagon compares two ways to move the brackets of $((A \otimes B) \otimes C) \otimes D$ to the right, as in @fig:mcc-pentagon. The triangle connects the associator with the unitors.
 
 ::: figure fig:mcc-pentagon {fig=f6-mcc-pentagon width=0.95}

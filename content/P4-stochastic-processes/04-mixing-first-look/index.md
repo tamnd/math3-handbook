@@ -25,4 +25,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-From P1 you need the [[total-variation-distance|total variation distance]], [[coupling|couplings]] and the coupling inequality (Chapter 13), and [[reversible-chain|reversible chains]] and the convergence theorem for finite chains (Chapter 12). From P3 you need [[filtration|filtrations]] and [[stopping-time|stopping times]] (Chapter 10). From A1 you need the spectral theorem for symmetric matrices and the [[rayleigh-quotient|Rayleigh quotient]] (Chapter 12). From Chapter 2 of this volume you need the laws $\mathbb{P}_x$ and the hitting times.
+From P1 you need the [[total-variation-distance|total variation distance]], [[coupling|couplings]], the coupling inequality, [[reversible-chain|reversible chains]] and the convergence theorem for finite chains (Chapter 12). From P3 you need [[filtration|filtrations]] and [[stopping-time|stopping times]] (Chapter 10). From A1 you need the spectral theorem for symmetric matrices and the [[rayleigh-quotient|Rayleigh quotient]] (Chapter 12). From Chapter 2 of this volume you need the laws $\mathbb{P}_x$ and the hitting times.

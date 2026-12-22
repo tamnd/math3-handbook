@@ -1,7 +1,7 @@
 ---
 title: Ma trận không âm
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/06-man-perron-frobenius.md
-source_hash: "5def3d39"
+source_hash: "95f319c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Ta gọi một ma trận vuông $A \ge 0$ là một **ma trận bất khả quy*
 
 ::: definition def:man-primitive (Ma trận nguyên thủy)
 Ta gọi một ma trận vuông $A \ge 0$ là một **ma trận nguyên thủy** nếu $A^m > 0$ với một $m \ge 1$ nào đó.
+:::
+
+::: lean def:man-primitive
 :::
 
 Một ma trận nguyên thủy là bất khả quy, vì $A^m > 0$ cho một đường đi độ dài $m$ giữa hai đỉnh bất kỳ. Điều ngược lại không đúng. Phép dịch vòng $C = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ là bất khả quy, nhưng các lũy thừa của nó là $C$ và $I$, và chúng luôn có số không. Các trị riêng $1$ và $-1$ của nó có cùng độ lớn. Với một ma trận ngẫu nhiên, nguyên thủy có nghĩa là chính quy theo nghĩa của @def:regular-chain.
@@ -56,6 +59,9 @@ Cho $A \ge 0$ là một ma trận bất khả quy $n \times n$ và $r = \rho(A)$
 *Bước 5: trường hợp nguyên thủy.* Cho $A^m > 0$, $Aw = \lambda w$, $w \ne 0$ và $|\lambda| = r$. Bước 3 cho $A|w| \ge r|w|$, nên $A|w| = r|w|$ theo bước 2, và $|w| = c x > 0$. Khi đó $|A^m w| = r^m |w| = A^m |w|$. Ở hàng $i$, điều này nói rằng $|\sum_j (A^m)_{ij} w_j| = \sum_j (A^m)_{ij} |w_j|$, với mọi $(A^m)_{ij} > 0$. Đẳng thức trong bất đẳng thức tam giác buộc mọi $w_j$ có cùng argumen, nên $w = e^{i\theta} |w|$. Khi đó $\lambda w = e^{i\theta} A|w| = r w$, và $\lambda = r$.
 :::
 
+::: lean thm:man-perron-frobenius
+:::
+
 Ta gọi $r = \rho(A)$ là **nghiệm Perron** của $A$. Vectơ riêng dương $x$ có tổng các phần tử bằng $1$ là vectơ Perron. Bước 1 đã tìm ra $r$ như giá trị lớn nhất của $r(x)$, và vectơ trái $u$ của bước 4 cho một chặn trên tương ứng.
 
 ::: corollary cor:man-collatz-wielandt (Collatz và Wielandt)
@@ -66,6 +72,9 @@ Nói riêng, $r$ nằm giữa tổng hàng nhỏ nhất và tổng hàng lớn n
 
 ::: proof
 Cho $m$ và $M$ là hai chặn, nên $mx \le Ax \le Mx$. Nhân với $u^{\mathsf T}$ với $u > 0$ như trong bước 4: $m \, u^{\mathsf T} x \le r \, u^{\mathsf T} x \le M \, u^{\mathsf T} x$. Chia cho $u^{\mathsf T} x > 0$. Với các tổng hàng, lấy $x = (1, \dots, 1)$.
+:::
+
+::: lean cor:man-collatz-wielandt
 :::
 
 @fig:man-perron-cone cho thấy hình học của điều này. Một ma trận dương biến nón $Q$ gồm các vectơ $x \ge 0$ vào chính nó, và các lũy thừa của nó kéo nón lại sát vào đường thẳng của vectơ Perron. Trên đường đi, hai chặn của @cor:man-collatz-wielandt khép dần về $r$.

@@ -16,4 +16,4 @@ The chapter used the cotangent bundle and the canonical form of G4, Chapters 2 a
 
 ## Other books
 
-[@arnold1989, §§14-16] treats the Legendre transform, Hamilton's equations, Liouville's theorem and recurrence, and §§37 and 38 treat the symplectic form. [@marsdenratiu1999, Chapters 2, 5, 6 and 7] develops the same subject on manifolds and in infinite dimensions. [@josesaletan1998, Chapter 5] has many worked systems. [@landau1976, §§40 and 46] derives Hamilton's equations and Liouville's theorem in a few pages.
+[@arnold1989, §§14-16] treats the Legendre transform, Hamilton's equations, Liouville's theorem and recurrence, and §§37 and 38 treat the symplectic form. [@marsdenratiu1999, Chapters 2, 5, 6 and 7] develops the same subject on manifolds and in infinite dimensions. [@josesaletan1998, Chapter 5] has many worked systems. [@landau1976, Chapter VII] derives Hamilton's equations and Liouville's theorem in a few pages.

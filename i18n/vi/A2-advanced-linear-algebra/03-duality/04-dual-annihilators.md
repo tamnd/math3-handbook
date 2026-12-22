@@ -1,7 +1,7 @@
 ---
 title: Linh hóa tử
 source: content/A2-advanced-linear-algebra/03-duality/04-dual-annihilators.md
-source_hash: "83d44f76"
+source_hash: "98bcce0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một không gian con $W$ của $V$ có thể được mô tả từ bên trong,
 ::: definition def:dual-annihilator (Linh hóa tử)
 Cho $W$ là một không gian con của $V$. **Linh hóa tử** của $W$ là tập các phiếm hàm bằng không trên $W$:
 $$ W^0 = \{ \varphi \in V^{*} : \varphi(w) = 0 \text{ với mọi } w \in W \} . $$
+:::
+
+::: lean def:dual-annihilator
 :::
 
 $W^0$ là một không gian con của $V^{*}$: nếu $\varphi$ và $\psi$ bằng không trên $W$ thì $\varphi + \psi$ và $c\varphi$ cũng vậy. Có hai trường hợp hiển nhiên: $\{0\}^0 = V^{*}$, và $V^0 = \{0\}$. Không gian con càng lớn thì một phiếm hàm càng phải thỏa mãn nhiều điều kiện, nên linh hóa tử càng nhỏ: nếu $W_1 \subseteq W_2$ thì $W_2^0 \subseteq W_1^0$.
@@ -64,6 +67,9 @@ Trước hết, $Z(W^0) = W$. Mỗi vectơ của $W$ là một không điểm ch
 Tiếp theo, $Z(U)^0 = U$ với mỗi không gian con $U$ của $V^{*}$. Mỗi phiếm hàm của $U$ triệt tiêu trên $Z(U)$, nên $U \subseteq Z(U)^0$. Về số chiều, áp dụng @thm:dual-annihilator-dimension cho $U$ bên trong $V^{*}$: $\dim U^0 = n - \dim U$, trong đó $U^0$ nằm trong $V^{**}$. Ánh xạ lấy giá trị $E$ của @thm:dual-double-dual là một đẳng cấu, và $E(v)$ nằm trong $U^0$ đúng khi $v$ nằm trong $Z(U)$. Vậy $\dim Z(U) = n - \dim U$, và theo @eq:dual-annihilator-dimension, $\dim Z(U)^0 = \dim U$. Một không gian con của $Z(U)^0$ có cùng số chiều thì bằng toàn bộ nó.
 
 Vậy hai ánh xạ là nghịch đảo của nhau. Một phiếm hàm triệt tiêu trên $W_1 + W_2$ đúng khi nó triệt tiêu trên $W_1$ và trên $W_2$, điều này cho công thức thứ nhất. Công thức thứ hai là một bài tập mức 3.
+:::
+
+::: lean prop:dual-annihilator-match
 :::
 
 Mệnh đề này là một cuốn từ điển. Một không gian con có số chiều $k$ trong $V$ cũng chính là một không gian con có số chiều $n - k$ trong $V^{*}$: không gian các phương trình cắt ra nó. Các đường thẳng trong $\mathbb{R}^3$ ứng với các mặt phẳng phiếm hàm, và các mặt phẳng ứng với các đường thẳng phiếm hàm. Các không gian con lớn của $V$ cần ít phương trình.

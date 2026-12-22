@@ -2,7 +2,7 @@
 title: The action as a function of the end point
 ---
 
-The Hamilton-Jacobi equation has one solution with a direct meaning. It is the action of Chapter 3, computed along true motions and regarded as a function of the end [@landau1976, §43], [@arnold1989, §46].
+The Hamilton-Jacobi equation has one solution with a direct meaning. It is the action of Chapter 3, computed along true motions and regarded as a function of the end [@landau1976, Chapter VII], [@arnold1989, §46].
 
 ## Hamilton's principal function
 
