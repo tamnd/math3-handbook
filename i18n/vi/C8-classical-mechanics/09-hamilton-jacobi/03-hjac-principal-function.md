@@ -1,12 +1,12 @@
 ---
 title: "Tác dụng như một hàm của điểm cuối"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/03-hjac-principal-function.md
-source_hash: "010e6931"
+source_hash: "412689c4"
 translator: agent
 reviewed_by: ""
 ---
 
-Phương trình Hamilton-Jacobi có một nghiệm mang ý nghĩa trực tiếp. Đó là tác dụng của Chương 3, tính dọc theo các chuyển động thật và được xem như một hàm của điểm cuối [@landau1976, §43], [@arnold1989, §46].
+Phương trình Hamilton-Jacobi có một nghiệm mang ý nghĩa trực tiếp. Đó là tác dụng của Chương 3, tính dọc theo các chuyển động thật và được xem như một hàm của điểm cuối [@landau1976, Chapter VII], [@arnold1989, §46].
 
 ## Hàm chính Hamilton
 

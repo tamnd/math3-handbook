@@ -1,7 +1,7 @@
 ---
 title: Số chiều
 source: content/A2-advanced-linear-algebra/01-vector-spaces/05-fld-dimension.md
-source_hash: "dd3155f2"
+source_hash: "08ae7e6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Mọi cơ sở của $\mathbb{R}$ trên $\mathbb{Q}$ đều không đếm đư�
 
 ::: proof
 Giả sử $\mathbb{R}$ có một cơ sở hữu hạn hay đếm được trên $\mathbb{Q}$. Khi đó chứng minh của @prop:fld-sequences-no-countable-basis sẽ chỉ ra rằng $\mathbb{R}$ đếm được. Với mỗi $n$, các tổ hợp của $n$ vectơ đầu tiên lập thành một tập đếm được, và $\mathbb{R}$ sẽ là hợp đếm được của các tập này. Nhưng $\mathbb{R}$ không đếm được theo lập luận đường chéo của Cantor (@thm:cantor-diagonal).
+:::
+
+::: lean prop:fld-r-over-q
 :::
 
 Hữu hạn số thực chỉ sinh ra một phần nhỏ của $\mathbb{R}$, nhưng phần đó có thể trù mật. @fig:fld-q-span cho thấy điều này với bao tuyến tính của $1$ và $\sqrt{2}$.

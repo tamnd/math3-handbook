@@ -1,7 +1,7 @@
 ---
 title: Phép liên hợp, bổ đề Yoneda và định lý hàm tử liên hợp
 source: content/F6-category-theory/13-mathlib/05-ctml-adjunctions.md
-source_hash: "ec9222ac"
+source_hash: "cb4c7a4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Mathlib áp dụng `Adjunction.mkOfHomEquiv` cho một song ánh
 Song ánh này được dựng qua ba bước. Một cấu xạ của `GrpCat` trở thành một đồng cấu `FreeGroup α →* G` qua `ConcreteCategory.homEquiv`, một đồng cấu trở thành một hàm `α → G` qua `FreeGroup.lift.symm`, và một hàm trở thành một cấu xạ giữa các kiểu qua `TypeCat.homEquiv.symm`. Tính tự nhiên theo `α` đúng vì hai đồng cấu từ một nhóm tự do trùng nhau trên các phần tử sinh thì bằng nhau, đó là `FreeGroup.ext_hom`. Đây là chứng minh của @prop:adj-free-group.
 :::
 
+::: lean thm:ctml-free-group-adjunction
+:::
+
 Hai hàm tử tự do khác của Mathlib có cùng dạng. `AddCommGrpCat.adj` là phép liên hợp cho nhóm abel tự do, và `CommRingCat.adj` là phép liên hợp cho vành giao hoán `MvPolynomial α ℤ` các đa thức trên $\mathbb{Z}$ theo các biến `α`. Đây là các vật tự do của @ex:adj-free-three. Các đẳng thức tam giác của một phép liên hợp là các trường, nên chúng có sẵn cho từng phép liên hợp này.
 
 ```lean
@@ -64,6 +67,9 @@ gửi một phép biến đổi tự nhiên `η` tới `η.app (op X) (𝟙 X)`.
 
 ::: proof
 Đây là phần 1 của @thm:yon-lemma, với $\alpha \mapsto \alpha_X(1_X)$ và nghịch đảo của nó $\alpha^x_Y(f) = F(f)(x)$. Trong Mathlib, chứng minh rằng hai ánh xạ là nghịch đảo của nhau là `ext` rồi đến `simp`, với tính tự nhiên của `η` ở dạng `NatTrans.naturality_apply`.
+:::
+
+::: lean thm:ctml-yoneda
 :::
 
 $\operatorname{Hom}(-, X)$ của cuốn sách là `yoneda.obj X`, $F(X)$ của cuốn sách là `F.obj (op X)`, và cấu xạ $f \colon Y \to X$ của cuốn sách xuất hiện trong `Cᵒᵖ` dưới dạng `f.op`. Ba ví dụ của bổ đề: với `F = yoneda.obj X'`, nó cho song ánh giữa các phép biến đổi tự nhiên của các tiền bó biểu diễn được và các cấu xạ `X ⟶ X'`, tức phép nhúng Yoneda của @thm:yon-embedding. Với tiền bó của một tiền thứ tự, nó nói rằng `U ≤ V` khi và chỉ khi mọi `W ≤ U` đều thỏa `W ≤ V`. Với phạm trù một vật của một vị nhóm, nó nói rằng các ánh xạ giữa các $M$-tập phải từ $M$ tới một $M$-tập phải $S$ tương ứng với các phần tử của $S$.

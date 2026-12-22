@@ -23,6 +23,9 @@ $$ J = \begin{bmatrix} J_{k_1}(\lambda_1) & & \\ & \ddots & \\ & & J_{k_s}(\lamb
 in which the $\lambda_i$ need not be distinct. A **Jordan form** of an operator $T$ is a Jordan matrix that is the matrix of $T$ in some basis of $V$. Such a basis is a Jordan basis for $T$. A Jordan form of a square matrix $A$ is a Jordan matrix similar to $A$.
 :::
 
+::: lean def:jor-form
+:::
+
 @fig:jor-block-shape shows the pattern. The only entries off the diagonal are ones directly above it, and they stop at each border between two blocks.
 
 ::: figure fig:jor-block-shape {fig=a2-jor-block-shape width=0.65}

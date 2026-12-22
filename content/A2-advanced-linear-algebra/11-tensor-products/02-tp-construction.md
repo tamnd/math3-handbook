@@ -10,6 +10,9 @@ $$ \tilde\beta(v \otimes w) = \beta(v, w) \quad \text{for all } v \in V, \ w \in
 The elements of $V \otimes W$ are called tensors.
 :::
 
+::: lean def:tp-tensor-product
+:::
+
 This is a universal property, as for the quotient space in Chapter 2: the space is described by the maps out of it. The bilinear map $\otimes$ is the most general bilinear map on $V \times W$, in the sense that every other one factors through it.
 
 ::: theorem thm:tp-universal (The tensor product exists and is unique)
@@ -29,6 +32,9 @@ Put $T = E / R$ (@def:quo-quotient-space) and let $v \otimes w$ be the class of 
 Let $\beta : V \times W \to U$ be bilinear. By @thm:fld-free-on-basis there is exactly one linear map $L : E \to U$ with $L(\delta_{(v, w)}) = \beta(v, w)$. Since $\beta$ is bilinear, $L$ sends each of the four kinds of generators of $R$ to zero, so $L$ vanishes on $R$. By the universal property of the quotient (@thm:quo-universal) there is a linear map $\tilde\beta : T \to U$ with $\tilde\beta(v \otimes w) = L(\delta_{(v, w)}) = \beta(v, w)$. It is the only one: the vectors $\delta_{(v, w)}$ span $E$, so their classes $v \otimes w$ span $T$, and a linear map is fixed by its values on a spanning set.
 :::
 
+::: lean thm:tp-universal
+:::
+
 By the uniqueness part, we can speak of *the* tensor product, and we write $V \otimes W$ for any space with the property. The space $E$ of the proof is enormous: for $V = W = \mathbb{R}^2$ it has one basis vector for each pair of points of the plane. The construction is used once, to know that the space exists. From then on we use only the universal property and the basis of @thm:tp-basis.
 
 When the field matters we write $V \otimes_F W$. This happens in @sec:tp-extension, where $\mathbb{C}$ is a vector space over $\mathbb{R}$ and over $\mathbb{C}$, and the two tensor products differ.
@@ -37,6 +43,9 @@ When the field matters we write $V \otimes_F W$. This happens in @sec:tp-extensi
 
 ::: definition def:tp-pure-tensor (Pure tensor)
 A tensor of the form $v \otimes w$ with $v \in V$ and $w \in W$ is a **pure tensor**. Other books say simple or decomposable tensor.
+:::
+
+::: lean def:tp-pure-tensor
 :::
 
 Since $\otimes$ is bilinear, pure tensors obey the rules
@@ -49,6 +58,9 @@ Every element of $V \otimes W$ is a finite sum $v_1 \otimes w_1 + \dots + v_r \o
 
 ::: proof
 The pure tensors span $V \otimes W$, so every tensor is a combination $\sum_k c_k (v_k \otimes w_k)$, and $c_k(v_k \otimes w_k) = (c_k v_k) \otimes w_k$ is pure.
+:::
+
+::: lean prop:tp-sum-of-pure
 :::
 
 ::: pitfall pit:tp-not-pure (Not every tensor is pure)

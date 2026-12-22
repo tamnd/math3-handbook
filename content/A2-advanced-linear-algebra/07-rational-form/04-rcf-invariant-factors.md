@@ -8,6 +8,9 @@ Apply the Smith form to the characteristic matrix $xI - A$ of a square matrix $A
 Let $A$ be an $n \times n$ matrix over $F$, and let $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ be the Smith form of $xI - A$, with $\deg d_i \geq 1$. The polynomials $d_1 \mid d_2 \mid \dots \mid d_s$ are the **invariant factors** of $A$. The invariant factors of an operator $T$ are those of its matrix in any basis.
 :::
 
+::: lean def:rcf-invariant-factors
+:::
+
 The last sentence needs the next proposition: a change of basis does not change them. Since $\det P$ and $\det Q$ in $P(xI - A)Q$ are nonzero constants, and the $d_i$ are monic,
 $$ d_1 d_2 \cdots d_s = \det(xI - A) = \chi_A, \qquad \deg d_1 + \dots + \deg d_s = n . $$ {#eq:rcf-product}
 

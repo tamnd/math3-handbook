@@ -14,12 +14,18 @@ For linear maps $S' : V'' \to V$ and $T' : W'' \to W$ it satisfies $(S \otimes T
 The map $(v, w) \mapsto Sv \otimes Tw$ is bilinear, so the universal property gives exactly one such linear map. The two sides of the product rule are linear maps that send $v \otimes w$ to $SS'v \otimes TT'w$, and pure tensors span, so they are equal. The identity statement is proved in the same way, and the inverse follows from the product rule.
 :::
 
+::: lean prop:tp-map-product
+:::
+
 ## The Kronecker product
 
 ::: definition def:tp-kronecker (Kronecker product)
 The **Kronecker product** of an $m \times n$ matrix $A = [a_{ij}]$ and a $p \times q$ matrix $B$ is the $mp \times nq$ block matrix
 $$ A \otimes B = \begin{bmatrix} a_{11} B & a_{12} B & \cdots & a_{1n} B \\ \vdots & \vdots & & \vdots \\ a_{m1} B & a_{m2} B & \cdots & a_{mn} B \end{bmatrix}. $$ {#eq:tp-kronecker}
 Its entry in row $(i - 1)p + k$ and column $(j - 1)q + l$ is $a_{ij} b_{kl}$.
+:::
+
+::: lean def:tp-kronecker
 :::
 
 @fig:tp-kronecker-pattern shows the block pattern for two $2 \times 2$ matrices. The Kronecker product of two column vectors is a column vector: for $u \in F^m$ and $w \in F^p$, the vector $u \otimes w$ has the blocks $u_1 w, \dots, u_m w$. Under the isomorphism @eq:tp-matrices it is the matrix $u w^{\mathsf T}$ read row by row.
@@ -57,6 +63,9 @@ For matrices of sizes for which the products are defined,
 Rule 1 is the product rule of @prop:tp-map-product read through @thm:tp-kronecker-matrix, with $A$, $B$, $C$, $D$ the matrices of maps between spaces of columns. Rule 3 follows from rule 1. For rule 2, the entry of $(A \otimes B)^{\mathsf T}$ in row $(j - 1)q + l$ and column $(i - 1)p + k$ is $a_{ij} b_{kl}$, and this is the entry of $A^{\mathsf T} \otimes B^{\mathsf T}$ in that place. For rule 4, the diagonal blocks of $A \otimes B$ are $a_{11} B, \dots, a_{nn} B$, so the trace is $\sum_i a_{ii} \operatorname{tr} B$.
 :::
 
+::: lean prop:tp-kronecker-rules
+:::
+
 The Kronecker product is not commutative, but the isomorphism $V \otimes W \to W \otimes V$ of @thm:tp-isomorphisms permutes the basis vectors, so $B \otimes A = P (A \otimes B) Q$ for two permutation matrices $P$ and $Q$, and $P = Q^{-1}$ when $A$ and $B$ are square.
 
 The Go function `Kron` in `examples/A2/tensor/kron.go` fills in the entries $a_{ij} b_{kl}$ of @def:tp-kronecker with indices from 0. Its tests check the example of @fig:tp-kronecker-pattern and rule 1 of @prop:tp-kronecker-rules on random matrices.
@@ -82,6 +91,9 @@ $$ \det(A \otimes B) = (\det A)^m (\det B)^n. $$ {#eq:tp-kronecker-det}
 By rule 1 of @prop:tp-kronecker-rules, $A \otimes B = (A \otimes I_m)(I_n \otimes B)$. The second factor is block diagonal with $n$ blocks $B$. The first is $P^{-1}(I_m \otimes A)P$ for a permutation matrix $P$, by the remark after the rules. The product rule @thm:det-product gives $(\det A)^m (\det B)^n$.
 :::
 
+::: lean prop:tp-kronecker-det
+:::
+
 ## The vec identity
 
 Many matrix equations have the unknown in the middle of a product, such as $AXB = C$. The tensor product turns them into ordinary linear systems. Write $\operatorname{vec} X$ for the column of length $np$ obtained from an $n \times p$ matrix $X$ by stacking its columns, the first column on top, as in @fig:tp-vec-trick (a). Then $\operatorname{vec}$ is an isomorphism from $F^{n \times p}$ to $F^{np}$, and $\operatorname{vec}(u w^{\mathsf T}) = w \otimes u$ for columns $u \in F^n$ and $w \in F^p$, since column $j$ of $u w^{\mathsf T}$ is $w_j u$.
@@ -95,6 +107,9 @@ $$ \operatorname{vec}(AXB) = (B^{\mathsf T} \otimes A) \operatorname{vec} X. $$ 
 Both sides are linear in $X$, and the matrices $u w^{\mathsf T}$ span $F^{n \times p}$, so it is enough to take $X = u w^{\mathsf T}$. Then $AXB = (Au)(B^{\mathsf T} w)^{\mathsf T}$, and
 $$ \operatorname{vec}(AXB) = B^{\mathsf T} w \otimes Au = (B^{\mathsf T} \otimes A)(w \otimes u) = (B^{\mathsf T} \otimes A) \operatorname{vec} X, $$
 by rule 1 of @prop:tp-kronecker-rules for the column vectors $w$ and $u$.
+:::
+
+::: lean prop:tp-vec
 :::
 
 ::: figure fig:tp-vec-trick {fig=a2-tp-vec-trick width=1}
