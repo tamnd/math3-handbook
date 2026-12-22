@@ -144,7 +144,7 @@ Với $r \neq 0$, ta đặt $s = rt$, và tổng bên trong là $\chi(r)\psi(r)J
 :::
 
 ::: solution exr:cyfd-quadratic-subfield
-1. Nhóm Galois là cyclic có cấp chẵn $p - 1$. Vậy nó có đúng một nhóm con chỉ số $2$, và có đúng một trường con bậc hai $E = \mathbb{Q}(\sqrt d)$ với $d \neq 1$ không có nhân tử bình phương. Một số nguyên tố $\ell \neq p$ không phân nhánh trong $\mathbb{Q}(\zeta_p)$, nên nó không phân nhánh trong $E$. Theo @thm:ramk-discriminant, chỉ $p$ chia hết $d_E$. Vậy $d_E$ lẻ, và $d_E = d \equiv 1 \pmod 4$. Ước nguyên tố duy nhất của $d$ là $p$, nên $d = p$ hoặc $d = -p$. Đúng một trong hai số này bằng $1$ modulo $4$, và đó là $p^*$.
+1. Nhóm Galois là cyclic có cấp chẵn $p - 1$. Vậy nó có đúng một nhóm con chỉ số $2$, và có đúng một trường con bậc hai $E = \mathbb{Q}(\sqrt d)$ với $d \neq 1$ không có ước chính phương. Một số nguyên tố $\ell \neq p$ không phân nhánh trong $\mathbb{Q}(\zeta_p)$, nên nó không phân nhánh trong $E$. Theo @thm:ramk-discriminant, chỉ $p$ chia hết $d_E$. Vậy $d_E$ lẻ, và $d_E = d \equiv 1 \pmod 4$. Ước nguyên tố duy nhất của $d$ là $p$, nên $d = p$ hoặc $d = -p$. Đúng một trong hai số này bằng $1$ modulo $4$, và đó là $p^*$.
 2. Nhóm $(\mathbb{Z}/8\mathbb{Z})^\times$ là tích của hai nhóm cấp $2$, nên nó có ba nhóm con chỉ số $2$. Chỉ $2$ có thể phân nhánh trong các trường con. Vậy $d$ không có ước nguyên tố lẻ, và $d$ là $-1$, $2$ hoặc $-2$. Vì có ba trường con, cả ba số đều xuất hiện. Các trường con là $\mathbb{Q}(i)$, $\mathbb{Q}(\sqrt2)$ và $\mathbb{Q}(\sqrt{-2})$.
 :::
 

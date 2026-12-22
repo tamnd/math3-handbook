@@ -14,7 +14,7 @@ như hầu hết các sách. Vậy ở đây biến $y$ được nâng lên lũy
 ## Định lý
 
 ::: theorem thm:fcls-cubes (Phương trình $x^2 + d = y^3$)
-Cho $d > 1$ không có nhân tử bình phương với $d \not\equiv 3 \pmod 4$, và cho $3 \nmid h_K$ với $K = \mathbb{Q}(\sqrt{-d})$. Khi đó phương trình $x^2 + d = y^3$ có một nghiệm nguyên khi và chỉ khi $d = 3a^2 + 1$ hoặc $d = 3a^2 - 1$ với một số nguyên dương $a$. Trong trường hợp này có đúng hai nghiệm,
+Cho $d > 1$ không có ước chính phương với $d \not\equiv 3 \pmod 4$, và cho $3 \nmid h_K$ với $K = \mathbb{Q}(\sqrt{-d})$. Khi đó phương trình $x^2 + d = y^3$ có một nghiệm nguyên khi và chỉ khi $d = 3a^2 + 1$ hoặc $d = 3a^2 - 1$ với một số nguyên dương $a$. Trong trường hợp này có đúng hai nghiệm,
 $$ x = \pm a(a^2 - 3d), \qquad y = a^2 + d . $$ {#eq:fcls-cubes-solution}
 :::
 
@@ -23,7 +23,7 @@ Vì $-d \equiv 2$ hoặc $3 \pmod 4$, ta có $\mathcal{O}_K = \mathbb{Z}[\sqrt{-
 
 *Số $y$ là số lẻ.* Nếu $y$ chẵn, thì $x^2 \equiv -d \equiv 2$ hoặc $3 \pmod 4$, và đó không phải là các số chính phương modulo $4$.
 
-*Các iđêan $(\delta)$ và $(\delta')$ nguyên tố cùng nhau.* Giả sử một iđêan nguyên tố $\mathfrak{p}$ trên số nguyên tố $p$ chia hết cả hai. Khi đó $\mathfrak{p}$ chứa $y^3$ và $\delta - \delta' = 2\sqrt{-d}$, nên $p$ chia hết $y$ và $\operatorname{N}(2\sqrt{-d}) = 4d$. Vì $y$ lẻ, $p$ lẻ và chia hết $d$. Khi đó $p$ chia hết $x^2 = y^3 - d$, nên $p^2$ chia hết $x^2$ và $y^3$, và $p^2 \mid d$. Nhưng $d$ không có nhân tử bình phương.
+*Các iđêan $(\delta)$ và $(\delta')$ nguyên tố cùng nhau.* Giả sử một iđêan nguyên tố $\mathfrak{p}$ trên số nguyên tố $p$ chia hết cả hai. Khi đó $\mathfrak{p}$ chứa $y^3$ và $\delta - \delta' = 2\sqrt{-d}$, nên $p$ chia hết $y$ và $\operatorname{N}(2\sqrt{-d}) = 4d$. Vì $y$ lẻ, $p$ lẻ và chia hết $d$. Khi đó $p$ chia hết $x^2 = y^3 - d$, nên $p^2$ chia hết $x^2$ và $y^3$, và $p^2 \mid d$. Nhưng $d$ không có ước chính phương.
 
 *Một căn bậc ba.* Tích của các iđêan nguyên tố cùng nhau $(\delta)$ và $(\delta')$ là $(y)^3$. Vậy $(\delta) = \mathfrak{a}^3$ với một iđêan $\mathfrak{a}$ (@prop:idfn-product-power). Iđêan $\mathfrak{a}^3$ là iđêan chính và $3$ nguyên tố cùng nhau với $h_K$. Vậy $\mathfrak{a}$ là iđêan chính (@lem:idfn-power-principal). Đây là chỗ duy nhất mà chứng minh dùng số lớp. Cho $\mathfrak{a} = (\gamma)$. Khi đó $\delta$ là một phần tử khả nghịch nhân với $\gamma^3$. Vì $d > 1$, một phần tử khả nghịch $u + v\sqrt{-d}$ của $\mathbb{Z}[\sqrt{-d}]$ có $u^2 + dv^2 = 1$, nên $v = 0$. Các phần tử khả nghịch là $1$ và $-1$, và cả hai đều là lập phương. Vậy ta có thể chọn $\gamma = a + b\sqrt{-d}$ với $\delta = \gamma^3$.
 
@@ -54,7 +54,7 @@ Các đường cong $x^2 + 13 = y^3$ và $x^2 + 74 = y^3$ với trục $y$ vẽ 
 ## Chương trình
 
 ::: algorithm alg:fcls-cubes (Các nghiệm nguyên của $x^2 + d = y^3$)
-Đầu vào: một số nguyên $d > 1$ không có nhân tử bình phương. Đầu ra: các nghiệm của @eq:fcls-cubes-solution với $x \geq 0$, và @thm:fcls-cubes có chứng tỏ rằng không có nghiệm nào khác hay không.
+Đầu vào: một số nguyên $d > 1$ không có ước chính phương. Đầu ra: các nghiệm của @eq:fcls-cubes-solution với $x \geq 0$, và @thm:fcls-cubes có chứng tỏ rằng không có nghiệm nào khác hay không.
 
 ```go file=examples/T2/classgroup/classgroup.go region=cubes
 // Cubes returns the solutions x >= 0, y of x^2 + d = y^3 that come from
@@ -74,7 +74,7 @@ func Cubes(d int64) (sol [][2]int64, complete bool) {
 ```
 :::
 
-Có $79$ số $d$ không có nhân tử bình phương với $1 < d \leq 200$ và $d \not\equiv 3 \pmod 4$. Với $63$ số trong đó $3 \nmid h_K$, nên định lý giải được phương trình. Trong số này, chỉ $d = 2, 13, 74, 146, 193$ có nghiệm:
+Có $79$ số $d$ không có ước chính phương với $1 < d \leq 200$ và $d \not\equiv 3 \pmod 4$. Với $63$ số trong đó $3 \nmid h_K$, nên định lý giải được phương trình. Trong số này, chỉ $d = 2, 13, 74, 146, 193$ có nghiệm:
 
 | $d$ | $h_K$ | $a$ | $x$ | $y$ |
 | --- | --- | --- | --- | --- |
@@ -102,6 +102,6 @@ Nếu $d \equiv 7 \pmod 8$, thì $y$ có thể chẵn, và $(\delta)$ và $(\del
 
 ::: check chk:fcls-equations
 1. Những $d \leq 30$ nào thỏa mãn mọi giả thiết của @thm:fcls-cubes và có nghiệm? Bảng của @sec:fcls-opening cho các số lớp.
-2. Chứng minh dùng việc $d$ không có nhân tử bình phương ở đâu?
+2. Chứng minh dùng việc $d$ không có ước chính phương ở đâu?
 3. Với $d = 1$, tìm mọi nghiệm nguyên của $x^2 + 1 = y^3$. Những bước nào của chứng minh thay đổi?
 :::

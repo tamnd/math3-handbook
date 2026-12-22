@@ -27,7 +27,7 @@ Với $n = 2$, định nghĩa cho $\phi_2 = 4xy^2 - \psi_3 = 4xf - \psi_3 = x^4 
 ::: proposition prop:tors-division-recursion (Các tính chất của đa thức chia)
 Cho $n \geq 1$.
 
-1. Với $n$ lẻ, $\psi_n$ là một đa thức chỉ theo $x$, với số hạng cao nhất $n x^{(n^2 - 1)/2}$. Với $n$ chẵn, $\psi_n = y\,g_n(x)$, trong đó $g_n$ có số hạng cao nhất $n x^{(n^2 - 4)/2}$.
+1. Với $n$ lẻ, $\psi_n$ là một đa thức chỉ theo $x$, với hạng tử cao nhất $n x^{(n^2 - 1)/2}$. Với $n$ chẵn, $\psi_n = y\,g_n(x)$, trong đó $g_n$ có hạng tử cao nhất $n x^{(n^2 - 4)/2}$.
 2. Cho $K$ là một trường có đặc số 0, và cho $E : y^2 = x^3 + ax + b$ là một đường cong eliptic trên $K$. Với $n \geq 2$, một điểm $P \neq O$ của $E(\overline{K})$ nằm trong $E[n]$ khi và chỉ khi $\psi_n(P) = 0$.
 3. Với $K$ và $E$ như trong phần 2, cho $P \in E(K)$ với $P \neq O$ và $nP \neq O$. Khi đó $x(nP) = \phi_n(P)/\psi_n(P)^2$.
 :::

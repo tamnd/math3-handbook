@@ -11,7 +11,7 @@ Một lớp các dạng nhận nhiều giá trị, và một đồng dư không 
 ## Định lý Legendre
 
 ::: theorem thm:qfld-legendre (Các điều kiện của Legendre là đủ)
-Cho $a$, $b$, $c$ là các số nguyên khác không, không có nhân tử bình phương và đôi một nguyên tố cùng nhau, không cùng dấu cả ba. Giả sử $-bc$ là một bình phương modulo $\lvert a \rvert$, $-ca$ là một bình phương modulo $\lvert b \rvert$, và $-ab$ là một bình phương modulo $\lvert c \rvert$. Khi đó $ax^2 + by^2 + cz^2 = 0$ có một nghiệm nguyên không đồng thời bằng không.
+Cho $a$, $b$, $c$ là các số nguyên khác không, không có ước chính phương và đôi một nguyên tố cùng nhau, không cùng dấu cả ba. Giả sử $-bc$ là một bình phương modulo $\lvert a \rvert$, $-ca$ là một bình phương modulo $\lvert b \rvert$, và $-ab$ là một bình phương modulo $\lvert c \rvert$. Khi đó $ax^2 + by^2 + cz^2 = 0$ có một nghiệm nguyên không đồng thời bằng không.
 :::
 
 Tính cần thiết của các điều kiện là một phần của @thm:dio-legendre.
@@ -23,16 +23,16 @@ Các điều kiện không đổi nếu ta hoán vị các hệ số hoặc đ�
 
 *Các dạng tuyến tính.* Cho $p$ là một số nguyên tố chia hết $a$, và cho $k^2 \equiv -bc \pmod p$. Khi đó
 $$ bf \equiv (by)^2 + bcz^2 \equiv (by - kz)(by + kz) \pmod p , $$
-và $b$ khả nghịch modulo $p$. Vậy có một dạng tuyến tính $L_p(x, y, z)$ với hệ số nguyên sao cho $p \mid f(x, y, z)$ mỗi khi $p \mid L_p(x, y, z)$. Tương tự, ta tìm được $L_p$ cho các số nguyên tố chia hết $b$ hoặc $c$. Số $abc$ không có nhân tử bình phương. Vậy nếu $p \mid L_p(x, y, z)$ với mọi $p \mid abc$ thì $abc \mid f(x, y, z)$.
+và $b$ khả nghịch modulo $p$. Vậy có một dạng tuyến tính $L_p(x, y, z)$ với hệ số nguyên sao cho $p \mid f(x, y, z)$ mỗi khi $p \mid L_p(x, y, z)$. Tương tự, ta tìm được $L_p$ cho các số nguyên tố chia hết $b$ hoặc $c$. Số $abc$ không có ước chính phương. Vậy nếu $p \mid L_p(x, y, z)$ với mọi $p \mid abc$ thì $abc \mid f(x, y, z)$.
 
 *Hộp.* Xét các điểm nguyên với
 $$ 0 \leq x \leq \sqrt{bc}, \qquad 0 \leq y \leq \sqrt{\lvert ca \rvert}, \qquad 0 \leq z \leq \sqrt{\lvert ab \rvert} . $$
 Số các điểm này lớn hơn $\sqrt{bc}\sqrt{\lvert ca \rvert}\sqrt{\lvert ab \rvert} = abc$. Các thặng dư của các giá trị $L_p$ modulo $p$, với mọi $p \mid abc$, chỉ có $\prod p = abc$ khả năng. Vậy có hai điểm khác nhau có cùng các thặng dư. Hiệu $(x, y, z) \neq 0$ của chúng thỏa mãn $abc \mid f(x, y, z)$ và
 $$ x^2 \leq bc, \qquad y^2 \leq \lvert ca \rvert, \qquad z^2 \leq \lvert ab \rvert . $$
 
-*Độ lớn.* Số $bc > 1$ không có nhân tử bình phương, nên $x^2 < bc$ và $f \leq ax^2 < abc$. Ở phía kia, $f \geq by^2 + cz^2 \geq -2abc$. Đẳng thức đòi hỏi $y^2 = \lvert ca \rvert$ và $z^2 = \lvert ab \rvert$. Các số này không có nhân tử bình phương, nên $a = 1$ và $b = c = -1$, trường hợp ta đã loại. Vậy $f = 0$ hoặc $f = -abc$. Trong trường hợp thứ nhất ta xong. Trong trường hợp thứ hai ta dùng đẳng thức
+*Độ lớn.* Số $bc > 1$ không có ước chính phương, nên $x^2 < bc$ và $f \leq ax^2 < abc$. Ở phía kia, $f \geq by^2 + cz^2 \geq -2abc$. Đẳng thức đòi hỏi $y^2 = \lvert ca \rvert$ và $z^2 = \lvert ab \rvert$. Các số này không có ước chính phương, nên $a = 1$ và $b = c = -1$, trường hợp ta đã loại. Vậy $f = 0$ hoặc $f = -abc$. Trong trường hợp thứ nhất ta xong. Trong trường hợp thứ hai ta dùng đẳng thức
 $$ a(xz + by)^2 + b(yz - ax)^2 + c(z^2 + ab)^2 = (z^2 + ab)(f + abc) . $$ {#eq:qfld-legendre-identity}
-Vế phải bằng $0$. Nếu $z^2 + ab \neq 0$ thì đây là một nghiệm. Nếu $z^2 = -ab$ thì số không có nhân tử bình phương $-ab$ bằng $1$, nên $a = 1$ và $b = -1$, và $(1, 1, 0)$ là một nghiệm.
+Vế phải bằng $0$. Nếu $z^2 + ab \neq 0$ thì đây là một nghiệm. Nếu $z^2 = -ab$ thì số không có ước chính phương $-ab$ bằng $1$, nên $a = 1$ và $b = -1$, và $(1, 1, 0)$ là một nghiệm.
 :::
 
 ## Các đặc trưng của một lớp
@@ -66,9 +66,9 @@ Cho $d$ là một biệt thức cơ bản và cho $t$ là số các số nguyên
 :::
 
 ::: proof
-*Phần 1.* Một bình phương nằm trong hạt nhân của mỗi $\psi_i$. Ngược lại, cho $\psi_i(C) = 1$ với mọi $i$. Lấy một iđêan $\mathfrak{a}$ của $\mathcal{O}_K$ trong $C$ với $n = \operatorname{N}\mathfrak{a}$ nguyên tố cùng nhau với $d$, và viết $n = n_0s^2$ với $n_0$ không có nhân tử bình phương. Cho $K = \mathbb{Q}(\sqrt m)$ với $m$ không có nhân tử bình phương. Ta áp dụng @thm:qfld-legendre cho
+*Phần 1.* Một bình phương nằm trong hạt nhân của mỗi $\psi_i$. Ngược lại, cho $\psi_i(C) = 1$ với mọi $i$. Lấy một iđêan $\mathfrak{a}$ của $\mathcal{O}_K$ trong $C$ với $n = \operatorname{N}\mathfrak{a}$ nguyên tố cùng nhau với $d$, và viết $n = n_0s^2$ với $n_0$ không có ước chính phương. Cho $K = \mathbb{Q}(\sqrt m)$ với $m$ không có ước chính phương. Ta áp dụng @thm:qfld-legendre cho
 $$ X^2 - mY^2 - n_0Z^2 = 0 . $$
-Các hệ số không có nhân tử bình phương, đôi một nguyên tố cùng nhau, và không cùng dấu cả ba. Ta cần $n_0$ là một bình phương modulo $\lvert m \rvert$. Với một số nguyên tố lẻ $q \mid m$, đây là $\chi_{q^*}(n) = 1$, modulo $2$ mọi số đều là bình phương, và định lý phần dư Trung Hoa ghép các số nguyên tố lại. Ta cũng cần $m$ là một bình phương modulo $n_0$. Một số nguyên tố $p \mid n_0$ chia $\operatorname{N}\mathfrak{a}$ với một lũy thừa lẻ, nên nó không trơ. Nó không chia hết $d$, nên nó phân rã, và $m$ là một bình phương modulo $p$.
+Các hệ số không có ước chính phương, đôi một nguyên tố cùng nhau, và không cùng dấu cả ba. Ta cần $n_0$ là một bình phương modulo $\lvert m \rvert$. Với một số nguyên tố lẻ $q \mid m$, đây là $\chi_{q^*}(n) = 1$, modulo $2$ mọi số đều là bình phương, và định lý phần dư Trung Hoa ghép các số nguyên tố lại. Ta cũng cần $m$ là một bình phương modulo $n_0$. Một số nguyên tố $p \mid n_0$ chia $\operatorname{N}\mathfrak{a}$ với một lũy thừa lẻ, nên nó không trơ. Nó không chia hết $d$, nên nó phân rã, và $m$ là một bình phương modulo $p$.
 
 Vậy có một nghiệm. Trong nghiệm đó $Z \neq 0$, vì $m$ không phải một bình phương. Khi đó $\gamma = s(X + Y\sqrt m)/Z$ có chuẩn $n$, và $\mathfrak{b} = \gamma^{-1}\mathfrak{a}$ là một iđêan trong $C$ có chuẩn $1$. Trong phân tích của nó, các nguyên tố trơ và phân nhánh có số mũ $0$, và với mỗi số nguyên tố phân rã, các số mũ của $\mathfrak{p}$ và $\mathfrak{p}'$ có tổng $0$. Vậy $\mathfrak{b} = \mathfrak{c}/\mathfrak{c}'$ với một iđêan $\mathfrak{c}$. Lớp của $\mathfrak{c}'$ nghịch đảo với lớp của $\mathfrak{c}$. Do đó $C = ([\mathfrak{c}]^+)^2$.
 

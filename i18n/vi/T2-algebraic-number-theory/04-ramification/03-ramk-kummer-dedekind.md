@@ -68,7 +68,7 @@ Với các trường $K \subseteq L = K(a)$, cùng chứng minh đó vẫn đún
 ## Các trường bậc hai
 
 ::: proposition prop:ramk-quadratic (Các nguyên tố trong một trường bậc hai)
-Cho $d \neq 0, 1$ không có nhân tử bình phương, $K = \mathbb{Q}(\sqrt d)$ và $p$ là một số nguyên tố. Khi đó $p$ phân nhánh trong $K$ khi và chỉ khi $p$ chia hết $d_K$. Nếu $p$ không chia hết $d_K$ thì:
+Cho $d \neq 0, 1$ không có ước chính phương, $K = \mathbb{Q}(\sqrt d)$ và $p$ là một số nguyên tố. Khi đó $p$ phân nhánh trong $K$ khi và chỉ khi $p$ chia hết $d_K$. Nếu $p$ không chia hết $d_K$ thì:
 
 1. một $p$ lẻ phân rã hoàn toàn khi $d$ là một bình phương modulo $p$, và nó trơ khi $d$ không là một bình phương modulo $p$;
 2. $p = 2$ phân rã hoàn toàn khi $d \equiv 1 \pmod 8$, và nó trơ khi $d \equiv 5 \pmod 8$.

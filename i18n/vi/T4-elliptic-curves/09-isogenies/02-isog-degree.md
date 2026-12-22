@@ -18,7 +18,7 @@ Với các tự đồng cấu trên $\mathbb{F}_q$, đây chính là @def:ecff-d
 2. Đẳng giống bậc 2 của $y^2 = x^3 - x$ có $r = (x^2 - 1)/x$, có bậc 2, và $r' = 1 + 1/x^2 \neq 0$. Nó tách được.
 3. Với $[2]$ trên @eq:isog-curve, tiếp tuyến tại $P$ có hệ số góc $f'(x)/(2y)$, và tổng ba nghiệm của phương trình bậc ba mà nó cắt ra là $\lambda^2 - a_2$. Vậy
 $$ x(2P) = \frac{f'(x)^2 - 4(2x + a_2)f(x)}{4f(x)} . $$ {#eq:isog-duplication}
-Tử số có số hạng cao nhất $9x^4 - 8x^4 = x^4$, và tại một nghiệm $e$ của $f$ nó bằng $f'(e)^2 \neq 0$, nên tử số và mẫu số nguyên tố cùng nhau. Do đó $\deg[2] = 4$. Với dạng rút gọn, tử số là $x^4 - 2ax^2 - 8bx + a^2$, như trong Chương 6.
+Tử số có hạng tử cao nhất $9x^4 - 8x^4 = x^4$, và tại một nghiệm $e$ của $f$ nó bằng $f'(e)^2 \neq 0$, nên tử số và mẫu số nguyên tố cùng nhau. Do đó $\deg[2] = 4$. Với dạng rút gọn, tử số là $x^4 - 2ax^2 - 8bx + a^2$, như trong Chương 6.
 
 ## Bậc như một bậc mở rộng trường
 

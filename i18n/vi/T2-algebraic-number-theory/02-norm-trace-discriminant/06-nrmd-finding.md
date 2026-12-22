@@ -93,7 +93,7 @@ Không có số nguyên tố nào khác chia hết số này. Vậy chỉ số b
 
 ## Các trường bậc ba thuần túy
 
-Ta gọi một trường $\mathbb{Q}(\sqrt[3]{m})$ với một số nguyên $m$ không phải là lập phương là một **trường bậc ba thuần túy**. Các nhân tử lập phương của $m$ và dấu của nó không làm thay đổi trường, nên cho $m > 1$ không có nhân tử lập phương. Khi đó $m = hk^2$ với các số nguyên dương $h$ và $k$ nguyên tố cùng nhau và không có nhân tử bình phương: các số nguyên tố của $k$ là những số chia hết $m$ hai lần. Cho $\theta = \sqrt[3]{m}$ và $\theta' = \theta^2/k$. Khi đó $\theta'^3 = h^2k$, nên $\theta'$ cũng là một số nguyên của trường.
+Ta gọi một trường $\mathbb{Q}(\sqrt[3]{m})$ với một số nguyên $m$ không phải là lập phương là một **trường bậc ba thuần túy**. Các nhân tử lập phương của $m$ và dấu của nó không làm thay đổi trường, nên cho $m > 1$ không có nhân tử lập phương. Khi đó $m = hk^2$ với các số nguyên dương $h$ và $k$ nguyên tố cùng nhau và không có ước chính phương: các số nguyên tố của $k$ là những số chia hết $m$ hai lần. Cho $\theta = \sqrt[3]{m}$ và $\theta' = \theta^2/k$. Khi đó $\theta'^3 = h^2k$, nên $\theta'$ cũng là một số nguyên của trường.
 
 ::: proposition prop:nrmd-pure-cubic (Cơ sở nguyên của các trường bậc ba thuần túy)
 Cho $m = hk^2 > 1$ không có nhân tử lập phương như ở trên, và $K = \mathbb{Q}(\theta)$ với $\theta = \sqrt[3]{m}$.
@@ -104,7 +104,7 @@ Cho $m = hk^2 > 1$ không có nhân tử lập phương như ở trên, và $K =
 
 @exr:nrmd-pure-cubic yêu cầu chứng minh điều này. Các số nguyên tố chia hết $hk$ được quyết định bằng bổ đề, còn $3$ được quyết định bằng một phép tịnh tiến. Với $m = 10$ ta có $h = 10$, $k = 1$ và $\varepsilon = 1$, và điều này lại cho cơ sở $1, \theta, b$ và $d_K = -300$. Với $m = 28 = 7 \cdot 2^2$ chỉ số của $\theta$ là $6$: cơ sở là $1, \theta, (4 + 4\theta + \theta^2)/6$, và $d_K = -3 \cdot 14^2 = -588$.
 
-Trong @fig:nrmd-pure-cubic mỗi trường hợp có đường thẳng riêng. Các điểm với $m$ không có nhân tử bình phương nằm trên đường thẳng của trường hợp của chúng, và các điểm với $k > 1$ nằm bên dưới nó. Các trường với $m = hk^2$ và $m = h^2k$ là một, vì $\theta'$ sinh ra $K$. Chẳng hạn, $\mathbb{Q}(\sqrt[3]{12}) = \mathbb{Q}(\sqrt[3]{18})$.
+Trong @fig:nrmd-pure-cubic mỗi trường hợp có đường thẳng riêng. Các điểm với $m$ không có ước chính phương nằm trên đường thẳng của trường hợp của chúng, và các điểm với $k > 1$ nằm bên dưới nó. Các trường với $m = hk^2$ và $m = h^2k$ là một, vì $\theta'$ sinh ra $K$. Chẳng hạn, $\mathbb{Q}(\sqrt[3]{12}) = \mathbb{Q}(\sqrt[3]{18})$.
 
 ::: figure fig:nrmd-pure-cubic {fig=t2-nrmd-pure-cubic width=0.88}
 Biệt thức của $\mathbb{Q}(\sqrt[3]{m})$ với $m \le 50$ không có nhân tử lập phương. Chiều cao là $\sqrt{\lvert d_K\rvert/3}$, bằng $3hk$ trong trường hợp 1 và $hk$ trong trường hợp 2. Hai đường thẳng là $y = 3m$ và $y = m$.

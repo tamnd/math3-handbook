@@ -46,7 +46,7 @@ Các số hạng $x^{p-1}$ triệt tiêu nhau, nên $h$ có bậc nhiều nhất
 
 ## Định lý Wilson
 
-So sánh các số hạng tự do trong @prop:zn-fermat-factor: $-1 \equiv (-1)^{p-1} (p - 1)! \pmod p$. Với $p$ lẻ, $(-1)^{p-1} = 1$, và với $p = 2$ cả hai vế đều lẻ. Điều này cho **định lý Wilson**, cùng với chiều đảo của nó.
+So sánh các hạng tử tự do trong @prop:zn-fermat-factor: $-1 \equiv (-1)^{p-1} (p - 1)! \pmod p$. Với $p$ lẻ, $(-1)^{p-1} = 1$, và với $p = 2$ cả hai vế đều lẻ. Điều này cho **định lý Wilson**, cùng với chiều đảo của nó.
 
 ::: theorem thm:zn-wilson (Định lý Wilson)
 Một số nguyên $n \geq 2$ là số nguyên tố khi và chỉ khi $(n - 1)! \equiv -1 \pmod n$.

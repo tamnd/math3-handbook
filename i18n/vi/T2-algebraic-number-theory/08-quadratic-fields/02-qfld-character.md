@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ta gọi **trường bậc hai** là một trường số $K$ có bậc $2$. Nó là $\mathbb{Q}(\sqrt m)$ với đúng một số nguyên $m \neq 0, 1$ không có nhân tử bình phương. Nó là một **trường bậc hai thực** khi $m > 0$ và một **trường bậc hai ảo** khi $m < 0$. Trong mục này một số nguyên đặt tên cho trường, và một hàm của $p$ cho biết các số nguyên tố phân rã thế nào.
+Ta gọi **trường bậc hai** là một trường số $K$ có bậc $2$. Nó là $\mathbb{Q}(\sqrt m)$ với đúng một số nguyên $m \neq 0, 1$ không có ước chính phương. Nó là một **trường bậc hai thực** khi $m > 0$ và một **trường bậc hai ảo** khi $m < 0$. Trong mục này một số nguyên đặt tên cho trường, và một hàm của $p$ cho biết các số nguyên tố phân rã thế nào.
 
 ## Biệt thức đặt tên cho trường
 
@@ -14,7 +14,7 @@ Theo @ex:nfld-quadratic, các số nguyên của $\mathbb{Q}(\sqrt m)$ có cơ s
 $$ d = \begin{cases} 4m & \text{nếu } m \equiv 2, 3 \pmod 4, \\ m & \text{nếu } m \equiv 1 \pmod 4. \end{cases} $$ {#eq:qfld-disc}
 
 ::: definition def:qfld-fundamental (Biệt thức cơ bản)
-Ta gọi **biệt thức cơ bản** là biệt thức của một trường bậc hai. Vậy đó là một số nguyên $d \neq 1$ thuộc một trong hai loại: $d \equiv 1 \pmod 4$ không có nhân tử bình phương, hoặc $d = 4m$ với $m$ không có nhân tử bình phương và $m \equiv 2, 3 \pmod 4$.
+Ta gọi **biệt thức cơ bản** là biệt thức của một trường bậc hai. Vậy đó là một số nguyên $d \neq 1$ thuộc một trong hai loại: $d \equiv 1 \pmod 4$ không có ước chính phương, hoặc $d = 4m$ với $m$ không có ước chính phương và $m \equiv 2, 3 \pmod 4$.
 :::
 
 Trong cả hai trường hợp $K = \mathbb{Q}(\sqrt d)$, nên $d$ xác định $K$. Ta cũng có

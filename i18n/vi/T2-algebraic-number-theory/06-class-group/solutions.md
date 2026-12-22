@@ -34,8 +34,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fcls-equations
-1. Các số có dạng $3a^2 \pm 1$ đến $30$ là $2, 4, 11, 13, 26, 28$. Các số $4$ và $28$ có nhân tử bình phương, $11 \equiv 3 \pmod 4$, và $26$ có số lớp $6$. Vậy câu trả lời là $d = 2$ và $d = 13$.
-2. Nó được dùng hai lần. Vành các số nguyên là $\mathbb{Z}[\sqrt{-d}]$ chỉ khi $d$ không có nhân tử bình phương. Và một số nguyên tố lẻ chia hết cả hai thừa số sẽ có bình phương chia hết $d$.
+1. Các số có dạng $3a^2 \pm 1$ đến $30$ là $2, 4, 11, 13, 26, 28$. Các số $4$ và $28$ có ước chính phương lớn hơn 1, $11 \equiv 3 \pmod 4$, và $26$ có số lớp $6$. Vậy câu trả lời là $d = 2$ và $d = 13$.
+2. Nó được dùng hai lần. Vành các số nguyên là $\mathbb{Z}[\sqrt{-d}]$ chỉ khi $d$ không có ước chính phương. Và một số nguyên tố lẻ chia hết cả hai thừa số sẽ có bình phương chia hết $d$.
 3. Vành là $\mathbb{Z}[i]$ với $h_K = 1$. Như trước, $y$ lẻ và các thừa số nguyên tố cùng nhau. Các phần tử khả nghịch giờ là $\pm1$ và $\pm i$, và tất cả đều là lập phương, vì $i = (-i)^3$. Vậy lại có $b(3a^2 - b^2) = 1$. Với $b = 1$ ta được $3a^2 = 2$, điều không thể xảy ra. Với $b = -1$ ta được $3a^2 = 0$. Vậy $a = 0$, và nghiệm duy nhất là $(0, 1)$.
 :::
 
@@ -66,7 +66,7 @@ Ta có $\mathcal{O}_K = \mathbb{Z}[\sqrt{-6}]$, $d_K = -24$ và $M_K = \frac2\pi
 :::
 
 ::: solution exr:fcls-minus-two
-Số $2$ không có nhân tử bình phương và $2 \not\equiv 3 \pmod 4$. Số lớp của $\mathbb{Q}(\sqrt{-2})$ là $1$, vì $M_K < 2$. Và $2 = 3 \cdot 1^2 - 1$, nên $a = 1$. Khi đó $y = 1 + 2 = 3$ và $x = \pm1(1 - 6) = \mp5$. Không có nghiệm nào khác.
+Số $2$ không có ước chính phương và $2 \not\equiv 3 \pmod 4$. Số lớp của $\mathbb{Q}(\sqrt{-2})$ là $1$, vì $M_K < 2$. Và $2 = 3 \cdot 1^2 - 1$, nên $a = 1$. Khi đó $y = 1 + 2 = 3$ và $x = \pm1(1 - 6) = \mp5$. Không có nghiệm nào khác.
 
 Chứng minh trong T1 là cùng chứng minh đó với các số thay cho các iđêan. Vành $\mathbb{Z}[\sqrt{-2}]$ có tính phân tích duy nhất, nên các thừa số nguyên tố cùng nhau của một lập phương là các lập phương, sai khác các phần tử khả nghịch, và không cần bước với $\mathfrak{a}$. Phương trình $b(3a^2 - 2b^2) = 1$ thì giống hệt.
 :::
@@ -97,7 +97,7 @@ Ta có $\omega^2 - \omega + 12 = 0$, $\operatorname{N}(x + y\omega) = x^2 + xy +
 :::
 
 ::: solution exr:fcls-minus-146
-Số $146 = 2 \cdot 73$ không có nhân tử bình phương và $146 \equiv 2 \pmod 4$. Số lớp $16$ không chia hết cho $3$. Vậy @thm:fcls-cubes áp dụng được. Ta có $146 = 3 \cdot 49 - 1$, nên $a = 7$. Khi đó $y = 49 + 146 = 195$ và $x = \pm7(49 - 438) = \mp2723$. Vậy các nghiệm nguyên là $(\pm2723, 195)$. Kiểm tra: $2723^2 + 146 = 7414729 + 146 = 7414875 = 195^3$.
+Số $146 = 2 \cdot 73$ không có ước chính phương và $146 \equiv 2 \pmod 4$. Số lớp $16$ không chia hết cho $3$. Vậy @thm:fcls-cubes áp dụng được. Ta có $146 = 3 \cdot 49 - 1$, nên $a = 7$. Khi đó $y = 49 + 146 = 195$ và $x = \pm7(49 - 438) = \mp2723$. Vậy các nghiệm nguyên là $(\pm2723, 195)$. Kiểm tra: $2723^2 + 146 = 7414729 + 146 = 7414875 = 195^3$.
 :::
 
 ::: solution exr:fcls-cbrt-2

@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:padl-local-global
-1. Số nguyên tố $2$ chia hết $6$ và $10$. Khi thay $z$ bởi $2z$, ta được $3x^2 + 5y^2 - 30z^2 = 0$. Số nguyên tố $3$ chia hết $3$ và $30$, và với $3y$ thay cho $y$, ta được $x^2 + 15y^2 - 10z^2 = 0$. Số nguyên tố $5$ chia hết $15$ và $10$, và với $5x$ thay cho $x$, ta được $5x^2 + 3y^2 - 2z^2 = 0$. Các hệ số $5, 3, -2$ không có nhân tử bình phương và đôi một nguyên tố cùng nhau. Phương trình này có nghiệm $(1, 1, 2)$, nên phương trình đầu cũng có một nghiệm khác không.
+1. Số nguyên tố $2$ chia hết $6$ và $10$. Khi thay $z$ bởi $2z$, ta được $3x^2 + 5y^2 - 30z^2 = 0$. Số nguyên tố $3$ chia hết $3$ và $30$, và với $3y$ thay cho $y$, ta được $x^2 + 15y^2 - 10z^2 = 0$. Số nguyên tố $5$ chia hết $15$ và $10$, và với $5x$ thay cho $x$, ta được $5x^2 + 3y^2 - 2z^2 = 0$. Các hệ số $5, 3, -2$ không có ước chính phương và đôi một nguyên tố cùng nhau. Phương trình này có nghiệm $(1, 1, 2)$, nên phương trình đầu cũng có một nghiệm khác không.
 2. Tại $2$ và tại $3$. Với $p = 3$, số $-ab = -1$ không phải một bình phương modulo $3$. Với $p = 2$, cho $(x, y, z)$ là một nghiệm trong $\mathbb{Z}_2$ có một số khả nghịch. Nếu $z$ khả nghịch thì $3z^2 \equiv 3 \pmod 4$, nhưng một tổng của hai bình phương là $0$, $1$ hoặc $2$ modulo $4$. Nếu $z$ chẵn thì $x^2 + y^2 \equiv 0 \pmod 4$, nên $x$ và $y$ chẵn, một mâu thuẫn. Trong $\mathbb{R}$ và với mọi số nguyên tố khác, có các nghiệm khác không.
 :::
 
