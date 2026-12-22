@@ -13,7 +13,7 @@ is a Brownian motion. This is the **reflection principle for Brownian motion**.
 ::: proof
 First let $\tau < \infty$ almost surely. Let $Y_t = B_{\tau \wedge t}$ and $W_t = B_{\tau + t} - B_\tau$. Then
 $$ B_t = Y_t + W_{\max(t - \tau, 0)} , \qquad \widetilde{B}_t = Y_t - W_{\max(t - \tau, 0)} . $$
-The time $\tau$ and all $Y_t$ are $\mathcal{F}_{\tau+}$-measurable. By @thm:ctm-strong-markov, $W$ is a Brownian motion independent of $(\tau, Y)$, and so is $-W$ (P3, @thm:brown-invariance). Hence $(\tau, Y, W)$ and $(\tau, Y, -W)$ have the same law. The value $W_{\max(t - \tau, 0)}$ is the limit of $W_{\lceil n \max(t - \tau, 0) \rceil / n}$, so it is a measurable function of $\tau$ and countably many $W_r$. So $B$ and $\widetilde{B}$ are the images of these two triples under one measurable map, and they have the same finite-dimensional laws. The paths of $\widetilde{B}$ are continuous.
+The time $\tau$ and all $Y_t$ are $\mathcal{F}_{\tau+}$-measurable. By @thm:ctm-strong-markov, $W$ is a Brownian motion independent of $(\tau, Y)$, and so is $-W$ (@thm:brown-invariance). Hence $(\tau, Y, W)$ and $(\tau, Y, -W)$ have the same law. The value $W_{\max(t - \tau, 0)}$ is the limit of $W_{\lceil n \max(t - \tau, 0) \rceil / n}$, so it is a measurable function of $\tau$ and countably many $W_r$. So $B$ and $\widetilde{B}$ are the images of these two triples under one measurable map, and they have the same finite-dimensional laws. The paths of $\widetilde{B}$ are continuous.
 
 For a general $\tau$ let $T > 0$, and use this result for $\tau \wedge T$. The path reflected at $\tau \wedge T$ agrees with $\widetilde{B}$ on $[0, T]$. So $\widetilde{B}$ has the finite-dimensional laws of $B$ on each $[0, T]$.
 :::

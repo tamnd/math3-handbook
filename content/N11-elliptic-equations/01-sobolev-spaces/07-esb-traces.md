@@ -55,7 +55,7 @@ This keeps the promise in the name of $W_0^{1,p}(U)$. Between the two steps lies
 
 ## Which functions are traces
 
-The trace operator is not onto $L^p(\partial U)$. For $p = 2$ and the half-space $\mathbb{R}^n_+ = \{ x_n > 0 \}$, $n \ge 2$, the Fourier transform finds its image. The proof of @thm:esb-trace holds for $\mathbb{R}^n_+$ with $X = -e_n$, since the shift in the proof of @thm:esb-density-boundary needs one chart only and a cutoff function handles large $|x|$. We write $x = (x', t)$ with $t = x_n$.
+For $n \ge 2$ and $p > 1$ the trace operator is not onto $L^p(\partial U)$. For $p = 2$ and the half-space $\mathbb{R}^n_+ = \{ x_n > 0 \}$, $n \ge 2$, the Fourier transform finds its image. The proof of @thm:esb-trace holds for $\mathbb{R}^n_+$ with $X = -e_n$, since the shift in the proof of @thm:esb-density-boundary needs one chart only and a cutoff function handles large $|x|$. We write $x = (x', t)$ with $t = x_n$.
 
 ::: proposition prop:esb-half-trace (Traces on the half-space)
 Let $n \ge 2$, and let $H^{1/2}(\mathbb{R}^{n-1})$ be the space of @def:tdis-sobolev.

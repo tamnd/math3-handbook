@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/P4-stochastic-processes/13-donsker/solutions.md
-source_hash: "ae60a930"
+source_hash: "693dab94"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:dnsk-opening
 1. Độ dốc là $\sqrt n \, \xi_k / \sigma$. Một độ dốc điển hình tăng theo $\sqrt n$.
-2. Theo P3, @thm:brown-walk-reflection, nó bằng $\mathbb{P}(S_4 \ge 2) + \mathbb{P}(S_4 > 2) = \frac{5}{16} + \frac{1}{16} = 0.375$. Số này lớn hơn giới hạn.
+2. Theo @thm:brown-walk-reflection, nó bằng $\mathbb{P}(S_4 \ge 2) + \mathbb{P}(S_4 > 2) = \frac{5}{16} + \frac{1}{16} = 0.375$. Số này lớn hơn giới hạn.
 3. Theo luật mạnh, hầu chắc chắn nó tiến tới $+\infty$ khi $m > 0$ và tới $-\infty$ khi $m < 0$, giống như $m t \sqrt n$.
 :::
 
@@ -80,7 +80,7 @@ Vế phải tiến tới $0$ khi $\delta \to 0$, vì $X$ có các quỹ đạo l
 
 ::: solution exr:dnsk-etemadi
 1. Gọi $A_k$ là biến cố rằng $k$ là chỉ số đầu tiên với $\lvert S_k \rvert \ge 3 \lambda$. Trên $A_k \cap \{\lvert S_n \rvert < \lambda\}$ ta có $\lvert S_n - S_k \rvert > 2 \lambda$, và biến cố này độc lập với $A_k$. Vậy
-$$ \mathbb{P}\big(\max_{k \le n} \lvert S_k \rvert \ge 3 \lambda\big) \le \mathbb{P}(\lvert S_n \rvert \ge \lambda) + \sum_{k=1}^n \mathbb{P}(A_k) \, \mathbb{P}(\lvert S_n - S_k \rvert > 2 \lambda) \le \mathbb{P}(\lvert S_n \rvert \ge \lambda) + \max_{k \le n} \mathbb{P}(\lvert S_n - S_k \rvert > 2 \lambda) . $$
+$$ \begin{aligned} \mathbb{P}\big(\max_{k \le n} \lvert S_k \rvert \ge 3 \lambda\big) &\le \mathbb{P}(\lvert S_n \rvert \ge \lambda) + \sum_{k=1}^n \mathbb{P}(A_k) \, \mathbb{P}(\lvert S_n - S_k \rvert > 2 \lambda) \\ &\le \mathbb{P}(\lvert S_n \rvert \ge \lambda) + \max_{k \le n} \mathbb{P}(\lvert S_n - S_k \rvert > 2 \lambda) . \end{aligned} $$
 Nếu $\lvert S_n - S_k \rvert > 2 \lambda$, thì $\lvert S_n \rvert \ge \lambda$ hoặc $\lvert S_k \rvert \ge \lambda$. Vậy số hạng cuối không vượt quá $2 \max_k \mathbb{P}(\lvert S_k \rvert \ge \lambda)$.
 2. Đặt $\lambda = \frac13 L \sqrt n$. Theo định lý giới hạn trung tâm, có một $k_0$, phụ thuộc vào $L$, sao cho $\mathbb{P}(\lvert S_k \rvert \ge \frac L3 \sqrt k) \le \mathbb{P}(\lvert Z \rvert \ge \frac L3) + L^{-3}$ khi $k \ge k_0$. Với $k_0 \le k \le n$, cận này cũng đúng cho $\mathbb{P}(\lvert S_k \rvert \ge \lambda)$. Với $k < k_0$, bất đẳng thức Chebyshev cho $\frac{9 k_0}{L^2 n}$, và số này tiến tới $0$ khi $n \to \infty$. Vậy giới hạn trên của $\mathbb{P}(\max_k \lvert S_k \rvert \ge L \sqrt n)$ không vượt quá $3 \, \mathbb{P}(\lvert Z \rvert \ge \frac L3) + 3 L^{-3}$. Nhân với $L^2$ rồi cho $L \to \infty$.
 :::
@@ -108,7 +108,7 @@ Vậy các phân phối có môđun nhỏ đều, và @thm:dnsk-tightness áp d�
 $$ 2 \, \mathbb{P}(\lvert S_{i+m} - S_i \rvert \ge \lambda) \le \frac{2 \cdot 256 \, (3 c^2 n \delta + 27 n^2 \delta^2)}{\varepsilon^4 n^2} $$
 với mọi $s$. Giới hạn trên của nó theo $n$ là một hằng số nhân với $\delta^2 / \varepsilon^4$, và đại lượng này nhỏ so với $\delta$.
 
-   *Hữu hạn thời điểm.* Trong chứng minh của @lem:dnsk-fdd, thay định lý giới hạn trung tâm bằng định lý Lindeberg-Feller (P3, @thm:lind-lindeberg-feller). Điều kiện của định lý này đúng, vì các bước bị chặn và phương sai của một khối tiến tới vô cùng. Bước lớn nhất chia cho $\sqrt n$ không vượt quá $c / \sqrt n$. Bây giờ dùng @prop:dnsk-fdd-tight.
+   *Hữu hạn thời điểm.* Trong chứng minh của @lem:dnsk-fdd, thay định lý giới hạn trung tâm bằng định lý Lindeberg-Feller (@thm:lind-lindeberg-feller). Điều kiện của định lý này đúng, vì các bước bị chặn và phương sai của một khối tiến tới vô cùng. Bước lớn nhất chia cho $\sqrt n$ không vượt quá $c / \sqrt n$. Bây giờ dùng @prop:dnsk-fdd-tight.
 :::
 
 ::: solution exr:dnsk-exponential-ks
@@ -142,7 +142,7 @@ Cho $n \to \infty$ rồi cho $k_0 \to \infty$.
 :::
 
 ::: solution exr:dnsk-distance
-Phép thử Go dùng phân phối chính xác của cực đại (P3, @thm:brown-walk-reflection) cho các bước $\pm 1$, và dùng $20000$ lần chạy với hạt giống $4$ cho các bước $E - 1$.
+Phép thử Go dùng phân phối chính xác của cực đại (@thm:brown-walk-reflection) cho các bước $\pm 1$, và dùng $20000$ lần chạy với hạt giống $4$ cho các bước $E - 1$.
 
 | | $n = 10$ | $n = 100$ | $n = 1000$ |
 | --- | --- | --- | --- |

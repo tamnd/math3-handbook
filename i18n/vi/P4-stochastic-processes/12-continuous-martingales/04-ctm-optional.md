@@ -1,21 +1,21 @@
 ---
 title: "Dừng tùy chọn"
 source: content/P4-stochastic-processes/12-continuous-martingales/04-ctm-optional.md
-source_hash: "8d6be859"
+source_hash: "7965bdcf"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong thời gian rời rạc, một martingale xét tại hai thời điểm dừng bị chặn vẫn là một martingale (P3, @thm:mart-optional-stopping). Phép xấp xỉ của @lem:ctm-dyadic chuyển kết quả này sang thời gian liên tục.
+Trong thời gian rời rạc, một martingale xét tại hai thời điểm dừng bị chặn vẫn là một martingale (@thm:mart-optional-stopping). Phép xấp xỉ của @lem:ctm-dyadic chuyển kết quả này sang thời gian liên tục.
 
 ::: theorem thm:ctm-optional-stopping (Dừng tùy chọn)
 Cho $M$ là một martingale, cho mọi quỹ đạo của nó liên tục phải, và cho $\sigma \le \tau \le N$ là các thời điểm dừng đối với $(\mathcal{F}_{t+})$, với một hằng số $N$. Khi đó $M_\sigma$ và $M_\tau$ khả tích, và $\mathbb{E}[M_\tau \mid \mathcal{F}_{\sigma+}] = M_\sigma$ hầu chắc chắn. Nếu $\sigma$ là một thời điểm dừng đối với $(\mathcal{F}_t)$, thì ta còn có $\mathbb{E}[M_\tau \mid \mathcal{F}_\sigma] = M_\sigma$ hầu chắc chắn.
 :::
 
 ::: proof
-Ta có thể lấy $N$ là một số nguyên, và lấy $\sigma_n \le \tau_n \le N + 1$ từ @lem:ctm-dyadic. Chúng là các thời điểm dừng của martingale rời rạc $(M_{k 2^{-n}})_{k \ge 0}$, và không vượt quá $N + 1$. Theo P3, @thm:mart-optional-stopping, hầu chắc chắn
+Ta có thể lấy $N$ là một số nguyên, và lấy $\sigma_n \le \tau_n \le N + 1$ từ @lem:ctm-dyadic. Chúng là các thời điểm dừng của martingale rời rạc $(M_{k 2^{-n}})_{k \ge 0}$, và không vượt quá $N + 1$. Theo @thm:mart-optional-stopping, hầu chắc chắn
 $$ \mathbb{E}[M_{\tau_n} \mid \mathcal{F}_{\sigma_n}] = M_{\sigma_n} , \qquad M_{\tau_n} = \mathbb{E}[M_{N+1} \mid \mathcal{F}_{\tau_n}] , \qquad M_{\sigma_n} = \mathbb{E}[M_{N+1} \mid \mathcal{F}_{\sigma_n}] . $$ {#eq:ctm-dyadic-stopping}
-Vậy $(M_{\tau_n})$ và $(M_{\sigma_n})$ khả tích đều theo P3, @prop:mconv-cexp-ui. Chúng hội tụ tới $M_\tau$ và $M_\sigma$ do tính liên tục phải, và do đó cũng hội tụ trong $L^1$ theo N6, @thm:mct-vitali. Cho $A \in \mathcal{F}_{\sigma+}$. Khi đó $A \in \mathcal{F}_{\sigma_n}$ với mọi $n$, nên $\mathbb{E}[M_{\tau_n} ; A] = \mathbb{E}[M_{\sigma_n} ; A]$, và ở giới hạn $\mathbb{E}[M_\tau ; A] = \mathbb{E}[M_\sigma ; A]$. Vì $M_\sigma$ là $\mathcal{F}_{\sigma+}$-đo được, đây là khẳng định thứ nhất. Trong trường hợp thứ hai, $M_\sigma$ là $\mathcal{F}_\sigma$-đo được và $\mathcal{F}_\sigma \subseteq \mathcal{F}_{\sigma+}$, nên quy tắc tháp cho khẳng định.
+Vậy $(M_{\tau_n})$ và $(M_{\sigma_n})$ khả tích đều theo @prop:mconv-cexp-ui. Chúng hội tụ tới $M_\tau$ và $M_\sigma$ do tính liên tục phải, và do đó cũng hội tụ trong $L^1$ theo @thm:mct-vitali. Cho $A \in \mathcal{F}_{\sigma+}$. Khi đó $A \in \mathcal{F}_{\sigma_n}$ với mọi $n$, nên $\mathbb{E}[M_{\tau_n} ; A] = \mathbb{E}[M_{\sigma_n} ; A]$, và ở giới hạn $\mathbb{E}[M_\tau ; A] = \mathbb{E}[M_\sigma ; A]$. Vì $M_\sigma$ là $\mathcal{F}_{\sigma+}$-đo được, đây là khẳng định thứ nhất. Trong trường hợp thứ hai, $M_\sigma$ là $\mathcal{F}_\sigma$-đo được và $\mathcal{F}_\sigma \subseteq \mathcal{F}_{\sigma+}$, nên quy tắc tháp cho khẳng định.
 :::
 
 Không thể bỏ cận $N$. Với $\tau = \inf\{t : B_t = 1\}$ ta có $B_\tau = 1$, nhưng $\mathbb{E}[B_0] = 0$. Hệ quả tiếp theo là dạng mà ta dùng nhiều nhất.
@@ -25,12 +25,12 @@ Cho $M$ là một martingale, cho mọi quỹ đạo của nó liên tục phả
 :::
 
 ::: proof
-Dùng định lý cho $0 \le \tau \wedge t \le t$. Khi $t \to \infty$, hầu chắc chắn $M_{\tau \wedge t} \to M_\tau$, vì hai biến này bằng nhau với $t \ge \tau$. Theo N6, @thm:mct-vitali, các trung bình hội tụ.
+Dùng định lý cho $0 \le \tau \wedge t \le t$. Khi $t \to \infty$, hầu chắc chắn $M_{\tau \wedge t} \to M_\tau$, vì hai biến này bằng nhau với $t \ge \tau$. Theo @thm:mct-vitali, các trung bình hội tụ.
 :::
 
 ## Thoát khỏi khoảng khi có độ trôi
 
-Với $\mu = 0$, martingale $B_t$ cho xác suất thoát, và $B_t^2 - t$ cho thời gian trung bình (P3, @prop:brown-exit). Khi có độ trôi, martingale mũ đảm nhận việc thứ nhất, và $B_t$ đảm nhận việc thứ hai.
+Với $\mu = 0$, martingale $B_t$ cho xác suất thoát, và $B_t^2 - t$ cho thời gian trung bình (@prop:brown-exit). Khi có độ trôi, martingale mũ đảm nhận việc thứ nhất, và $B_t$ đảm nhận việc thứ hai.
 
 ::: proposition prop:ctm-wald (Chuyển động Brown có độ trôi thoát khỏi khoảng)
 Cho $a, b > 0$ và $\mu \ne 0$, và cho $X$ và $\tau$ như trong @eq:ctm-opening. Khi đó $\mathbb{E}[\tau] < \infty$, và

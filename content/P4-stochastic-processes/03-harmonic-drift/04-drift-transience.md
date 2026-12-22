@@ -21,7 +21,7 @@ $$ \mathbb{P}_x(\tau_F < \infty) \le \frac{f(x)}{\min_F f} . $$ {#eq:drift-escap
 
 ## The random walk in space
 
-P1 proved that the simple random walk on $\mathbb{Z}^3$ is transient, with bounds for the number of paths of each length (P1, @thm:polya-recurrence). In @fig:drift-zd the fraction of simulated walks that are back at $0$ levels off for $d = 3$. A test function proves this without counting, and in every dimension $d \ge 3$ at once.
+P1 proved that the simple random walk on $\mathbb{Z}^3$ is transient, with bounds for the number of paths of each length (@thm:polya-recurrence). In @fig:drift-zd the fraction of simulated walks that are back at $0$ levels off for $d = 3$. A test function proves this without counting, and in every dimension $d \ge 3$ at once.
 
 ::: figure fig:drift-zd {fig=p4-drift-zd width=1.0}
 The fraction of $20\,000$ simple random walks on $\mathbb{Z}^d$ from $0$ that are back at $0$ by the time $n$, for $d = 1$, $2$ and $3$, from numpy seed $11$. At $n = 10^4$ the fractions are $0.99$, $0.74$ and $0.34$. The dashed line is the return probability $0.3405$ in space (P1, Section 12.5).

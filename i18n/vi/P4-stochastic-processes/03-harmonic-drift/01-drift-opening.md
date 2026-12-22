@@ -1,7 +1,7 @@
 ---
 title: Một hàng đợi đi xa đến đâu
 source: content/P4-stochastic-processes/03-harmonic-drift/01-drift-opening.md
-source_hash: "8c48852a"
+source_hash: "53f179f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Xích này tối giản. Với xác suất $e^{-\rho} > 0$ không có ai đến,
 
 Một trường hợp suy ra được từ luật mạnh. Khi $X_n \ge 1$, hàng chờ thay đổi một lượng $A_{n+1} - 1$, còn tại $0$ nó thay đổi một lượng $A_{n+1}$. Vậy
 $$ X_n \ge X_0 + \sum_{i=1}^{n} (A_i - 1) , $$ {#eq:drift-queue-below}
-với dấu bằng chừng nào hàng chờ chưa trống trước thời điểm $n$. Theo P3, @prop:slaw-iid-truncation, tổng này chia cho $n$ tiến đến $\rho - 1$. Nếu $\rho > 1$ thì $X_n \to \infty$ hầu chắc chắn, và xích là tạm thời.
+với dấu bằng chừng nào hàng chờ chưa trống trước thời điểm $n$. Theo @prop:slaw-iid-truncation, tổng này chia cho $n$ tiến đến $\rho - 1$. Nếu $\rho > 1$ thì $X_n \to \infty$ hầu chắc chắn, và xích là tạm thời.
 
 Với $\rho \le 1$, lập luận này không cho biết gì. Phương pháp của Chương 2 đòi hỏi một độ đo bất biến $\lambda$, tức là một nghiệm của
 $$ \lambda(y) = \lambda(0) \, e^{-\rho} \frac{\rho^y}{y!} + \sum_{x=1}^{y+1} \lambda(x) \, e^{-\rho} \frac{\rho^{y - x + 1}}{(y - x + 1)!} , \qquad y \ge 0 , $$

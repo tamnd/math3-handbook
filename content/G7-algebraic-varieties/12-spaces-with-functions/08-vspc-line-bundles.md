@@ -59,7 +59,7 @@ Sections of $\mathcal{O}(1)$ and $\mathcal{O}(2)$ on $\mathbb{P}^1$, on both pag
 We can count the sections a second time, without the proposition. Let the page $U_0$ carry a polynomial $\sum p_et^e$ and the page $U_1$ a polynomial $\sum q_es^e$, both of degree at most $M$. The rule $s_0(t) = t^ds_1(1/t)$ is a system of linear equations for the coefficients: the power $t^e$ gives $p_e = q_{d - e}$, where a coefficient with an index outside $0, \dots, M$ is $0$.
 
 ::: algorithm alg:vspc-sections (Sections from the transition function)
-Input: $d$, a bound $M$ and a prime $p$. Write one equation over $\mathbb{F}_p$ for each power of $t$ that occurs. Return the dimension $2(M + 1) - r$ of the space of the solutions, where $r$ is the rank of the system.
+Input: $d$, a bound $M \ge d$ with $M \ge 0$, and a prime $p$. Write one equation over $\mathbb{F}_p$ for each power of $t$ that occurs. Return the dimension $2(M + 1) - r$ of the space of the solutions, where $r$ is the rank of the system.
 :::
 
 ```go file=examples/G7/gluing/gluing.go region=sections
@@ -81,7 +81,7 @@ With $M = 10$ and $p = 7$ the program returns $d + 1 = \dim S_d$ for $0 \le d \l
 
 ## Line bundles on a curve
 
-Let $C$ be a smooth projective curve and $D$ a divisor on $C$. Let $u$ be a uniformizer at $p \in C$. Then $D$ is the divisor of $u^{D(p)}$ near $p$: remove the finitely many other zeros and poles of $u$ and points of $D$. So there are a finite open cover $U_i$ and nonzero $f_i \in k(C)$ with $\operatorname{div} f_i = D$ on $U_i$. The $f_i$ are the *local equations* of $D$. The function $f_i/f_j$ has order $0$ at every point of $U_i \cap U_j$, so it is regular there without zeros. The line bundle $\mathcal{O}(D)$ has the transition functions
+Let $C$ be a smooth projective curve and $D$ a divisor on $C$. Let $u$ be a uniformizer at $p \in C$. Then $D$ is the divisor of $u^{n_p(D)}$ near $p$, where $n_p(D)$ is the coefficient of $p$ in $D$: remove the finitely many other zeros and poles of $u$ and points of $D$. So there are a finite open cover $U_i$ and nonzero $f_i \in k(C)$ with $\operatorname{div} f_i = D$ on $U_i$. The $f_i$ are the *local equations* of $D$. The function $f_i/f_j$ has order $0$ at every point of $U_i \cap U_j$, so it is regular there without zeros. The line bundle $\mathcal{O}(D)$ has the transition functions
 $$ g_{ij} = \frac{f_i}{f_j} . $$ {#eq:vspc-divisor-bundle}
 Its sections are the space $L(D)$ of Chapter 8. Indeed, $s_i = g_{ij}s_j$ means that $f = s_i/f_i$ is the same element of $k(C)$ for all $i$, and $s_i = ff_i$ is regular on $U_i$ exactly when $\operatorname{div} f + D \ge 0$ on $U_i$.
 

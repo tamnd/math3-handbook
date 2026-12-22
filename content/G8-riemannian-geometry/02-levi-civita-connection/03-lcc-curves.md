@@ -11,7 +11,7 @@ Let $c \colon I \to M$ be a smooth curve. A section of $E$ along $c$ is a smooth
 ::: theorem thm:lcc-along-curve (Covariant derivative along a curve)
 Let $\nabla$ be a connection on $E \to M$, and let $c \colon I \to M$ be a smooth curve. There is exactly one map $D_t$ from sections along $c$ to sections along $c$ that is additive and has these properties:
 
-1. $D_t(fs) = f' s + f D_t s$ for each smooth function $f \colon I \to \mathbb{R}$;
+1. $D_t(fs) = f' s + f D_t s$ for each smooth function $f$ on $I$, real or, for a complex bundle, complex;
 2. if $s(t) = \tilde{s}(c(t))$ for a section $\tilde{s}$ of $E$ on an open set of $M$, then $D_t s = \nabla_{c'(t)} \tilde{s}$.
 :::
 

@@ -15,7 +15,7 @@ Let $E$ and $F$ be bundles over $M$ with connections, all written $\nabla$. Ther
 :::
 
 ::: proof
-Rule 1 needs no proof. In rule 4 replace $s$ by $hs$ with a function $h$. The terms $(Xh) Bs$ cancel, so the right side is linear over functions in $s$. So it defines a section $\nabla_X B$ of $\operatorname{Hom}(E, F)$. The product rule for $B$ follows from the one on $F$. Rule 2 is the case $F = M \times \mathbb{R}$ with the trivial connection.
+Rule 1 needs no proof. In rule 4 replace $s$ by $hs$ with a function $h$. The terms $(Xh) Bs$ cancel, so the right side is linear over functions in $s$. So it defines a section $\nabla_X B$ of $\operatorname{Hom}(E, F)$. The product rule for $B$ follows from the one on $F$. Rule 2 is the case $F = M \times \mathbb{R}$, or $M \times \mathbb{C}$ for a complex bundle, with the trivial connection.
 
 For rule 3, take frames $(s_j)$ and $(u_b)$, and define $\nabla_X$ on $s_j \otimes u_b$ by the rule and on combinations by the product rule. Then the rule holds for all products $s \otimes u$, since both sides change in the same way when $s$ or $u$ is multiplied by a function. So the definition does not depend on the frames.
 

@@ -41,7 +41,7 @@ The book is for students in the first year of a graduate program who know manifo
 
 You do not need connections, functional analysis or partial differential equations. You need these parts of earlier books.
 
-- From G4 Manifolds: Chapters 1 to 10, Sections 11.1 to 11.4 and Chapter 12. This is more than the path toward G8 that G4 names. Tensor fields, the Lie derivative and Killing fields in Chapter 7 and Lie groups in Chapter 12 are used most.
+- From G4 Manifolds: Chapters 1 to 10, Sections 11.1 to 11.4 and Chapter 12. Tensor fields, the Lie derivative and Killing fields in Chapter 7 and Lie groups in Chapter 12 are used most.
 - From G3 Curves and Surfaces: its path toward this book, Chapters 3 to 10 and 12. G3 has geodesics, curvature and the theorem of Gauss and Bonnet for surfaces. This book starts each of these subjects with the case of surfaces, and it does not teach that case again.
 - From G5 Algebraic Topology: Chapters 1 to 5. They give the fundamental group, covering spaces, the universal cover and the list of the compact surfaces. Section 9.7 has one more fact, which describes the first cohomology group by homomorphisms.
 - From N3 Real Analysis: the theorems of Chapter 8 on differential equations, and the implicit function theorem in Chapter 11.

@@ -340,7 +340,7 @@ level: graduate
 prereqs: [N8]
 pages: 400
 msc: [47A, 47B, 81Q, 35P]
-status: planned
+status: writing
 ```
 
 **Why read it.** The operators of quantum mechanics and of PDE are unbounded, and the spectral theorem of N7 does not apply to them. This volume gives the spectral theorem for unbounded self-adjoint operators, the tests that show an operator is self-adjoint, and the methods that locate its spectrum.
