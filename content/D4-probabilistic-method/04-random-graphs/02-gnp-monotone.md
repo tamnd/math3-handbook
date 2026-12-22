@@ -25,7 +25,7 @@ One sample of uniform numbers nests the graphs for all $p$ at once, as in @fig:g
 The coupling for $n = 6$, $p = 0.3$ and $p' = 0.6$ (seed 17). (a) A uniform $U_e$ on each pair. (b) $G_p$ (solid) has the pairs with $U_e \le p$, and $G_{p'}$ adds the dashed pairs with $p < U_e \le p'$.
 :::
 
-::: proposition prop:gnp-monotone-coupling (The probability of an increasing property grows with p)
+::: proposition prop:gnp-monotone-coupling (The probability of an increasing property grows with p) {lean="none: a coupling with uniform variables, not in Mathlib's `binomialRandom` API"}
 Let $(U_e)$ be independent uniform random variables on $[0, 1]$, one for each pair $e$ of $[n]$, and for $0 \le p \le 1$ let $G_p$ be the graph with the edges $\{e : U_e \le p\}$.
 
 1. Each $G_p$ has the law of $G(n, p)$, and $G_p \subseteq G_q$ for $p \le q$.
@@ -65,7 +65,7 @@ $$ 1 - e^{-pN} \le \mathbb{P}_p(Q) \le pN . $$
 So $1/n^2$ is a threshold, since $pN \sim pn^2/2$. At $p = a / n^2$, the number of edges tends to the Poisson law with mean $a/2$ by @thm:poisson-limit, so $\mathbb{P}_{a / n^2}(Q) \to 1 - e^{-a/2}$. The probability changes over the whole range $p = \Theta(1/n^2)$.
 :::
 
-::: theorem thm:gnp-bollobas-thomason (Bollobás and Thomason)
+::: theorem thm:gnp-bollobas-thomason (Bollobás and Thomason) {lean="none: rests on the coupling of prop:gnp-monotone-coupling"}
 Let $Q$ be a nontrivial increasing property of graphs on $[n]$, and let $p^*$ be the value with $\mathbb{P}_{p^*}(Q) = 1/2$. Let $\omega \ge 1$ be real and $k = \lfloor \omega \rfloor$.
 
 1. If $p \le p^* / \omega$, then $\mathbb{P}_p(Q) \le (\ln 2) / k$.
@@ -76,7 +76,7 @@ So for a nontrivial increasing sequence $Q = (Q_n)$, the function $p^*(n)$ is a 
 
 The proof uses the union of $k$ independent copies of $G(n, p)$.
 
-::: lemma lem:gnp-union (The union of independent copies)
+::: lemma lem:gnp-union (The union of independent copies) {lean="none: rests on the coupling of prop:gnp-monotone-coupling"}
 Let $Q$ be increasing, let $k \ge 1$ be an integer, and let $0 \le p \le 1/k$. Then
 $$ 1 - \mathbb{P}_{kp}(Q) \le \big( 1 - \mathbb{P}_p(Q) \big)^k . $$ {#eq:gnp-union}
 :::

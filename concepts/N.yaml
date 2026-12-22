@@ -9882,10 +9882,10 @@
 - id: dirichlet-eigenvalue
   term:
     en: Dirichlet eigenvalue
-    vi: giá trị riêng Dirichlet
+    vi: trị riêng Dirichlet
   forms:
     en: [Dirichlet eigenvalues]
-    vi: [các giá trị riêng Dirichlet]
+    vi: [các trị riêng Dirichlet]
   home: N9/07-separation-eigenfunctions/05-psv-general
   prerequisites: [energy-space, poincare-inequality-zero, compact-operator, complete-orthonormal-system]
   mathlib: none

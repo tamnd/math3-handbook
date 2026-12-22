@@ -1,0 +1,8 @@
+# The labels of figs/T2/t2-cyfd-proof.py in Vietnamese.
+'$\text{signs, common factors, choice of } x \text{ and } y$': '$\text{dấu, nhân tử chung, cách chọn } x \text{ và } y$'
+'$\text{factorization in } \mathbb{Z}[\zeta]$': '$\text{phân tích trong } \mathbb{Z}[\zeta]$'
+'$\text{coprime factors, unique factorization of ideals}$': '$\text{nhân tử nguyên tố cùng nhau, phân tích duy nhất của iđêan}$'
+'$p \text{ is regular}$': '$p \text{ chính quy}$'
+'$\text{Kummer''s lemma on units}$': '$\text{bổ đề Kummer về đơn vị}$'
+'$p \mid x \text{ or } p \mid y \text{ or } x \equiv y$': '$p \mid x \text{ hoặc } p \mid y \text{ hoặc } x \equiv y$'
+'$\text{integral basis of } p - 1 \text{ powers of } \zeta$': '$\text{cơ sở nguyên gồm } p - 1 \text{ lũy thừa của } \zeta$'

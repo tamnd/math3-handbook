@@ -31,13 +31,13 @@ The degrees of these polynomials grow when $\varepsilon$ becomes small [@guruswa
 
 ## Reed-Solomon codes themselves
 
-Are Reed-Solomon codes better than $1 - \sqrt{R}$? It depends on the points $\alpha_i$. Take all $n = 2^m$ points of $\mathbb{F}_{2^m}$ and the dimension $k = n^{1 - \varepsilon}$, so that the rate $R$ tends to 0. Then, for infinitely many $n$ and some $y$, the list of codewords that agree with $y$ in at least $n R^{1/2 + \varepsilon}$ places is longer than every polynomial in $n$ [@kumarronzewi2026]. The Johnson radius corresponds to $n R^{1/2}$ places. For random points in a field whose size is linear in $n$, the code reaches the capacity with high probability [@alrabiah2025]. This result bounds the lists and gives no algorithm. A preprint of 2026 gives a polynomial-time algorithm that comes near the capacity over prime fields, for every constant rate and all choices of the points [@brakensiek2026].
+Are Reed-Solomon codes better than $1 - \sqrt{R}$? It depends on the points $\alpha_i$. Take all $n = 2^h$ points of $\mathbb{F}_{2^h}$ and the dimension $k = n^{1 - \varepsilon}$, so that the rate $R$ tends to 0. Then, for infinitely many $n$ and some $y$, the list of codewords that agree with $y$ in at least $n R^{1/2 + \varepsilon}$ places is longer than every polynomial in $n$ [@kumarronzewi2026]. The Johnson radius corresponds to $n R^{1/2}$ places. For random points in a field whose size is linear in $n$, the code reaches the capacity with high probability [@alrabiah2025]. This result bounds the lists and gives no algorithm. A preprint of 2026 gives a polynomial-time algorithm that comes near the capacity over prime fields, for every constant rate and all choices of the points [@brakensiek2026].
 
 ## Other uses of lists
 
 - *Soft information.* A receiver often knows how sure each letter is. Koetter and Vardy give several points $(\alpha_i, \beta)$ to one position, with multiplicities that grow with the probability of $\beta$ [@koettervardy2003]. The proof of @thm:ldec-multiplicity stays the same: the sum of the multiplicities on the curve $y = f(x)$ must exceed $D$.
 - *List recovery.* Let each position have a short list of possible letters, for example from an inner decoder (Section 7.6). With $N$ points $(\alpha_i, \beta)$ in total, replace $n$ by $N$ in the count of the equations. Then @alg:ldec-gs finds all $f$ that pass through $t > \sqrt{N(k - 1)}$ of the points, if $r$ is large enough. D16 (Pseudorandomness) uses this to build extractors.
-- *Hadamard codes.* The code $\mathrm{RM}(1, m)$ has relative distance $1/2$, and $J_2(1/2) = 1/2$. The algorithm of Goldreich and Levin lists all codewords within a fraction $1/2 - \varepsilon$ of errors (Section 9.7) [@goldreichlevin1989].
+- *Hadamard codes.* The code $\operatorname{RM}(1, m)$ has relative distance $1/2$, and $J_2(1/2) = 1/2$. The algorithm of Goldreich and Levin lists all codewords within a fraction $1/2 - \varepsilon$ of errors (Section 9.7) [@goldreichlevin1989].
 
 ## What we did not cover
 

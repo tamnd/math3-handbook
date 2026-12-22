@@ -8,7 +8,7 @@ The bound @eq:lll-product is often exponentially small in the number $n$ of even
 
 The algorithm works in the setting of @lem:lll-variables: the events depend on independent variables.
 
-::: definition def:lll-resampling (Setting of the resampling algorithm)
+::: definition def:lll-resampling (Setting of the resampling algorithm) {lean="none: the resampling algorithm is a random process, which is not modeled"}
 Let $X_1, \dots, X_m$ be independent random variables, each with finitely many values. For each $i \in [n]$ let $S_i \subseteq [m]$ be nonempty, and let $A_i$ be an event determined by the $X_v$ with $v \in S_i$. Let $\Gamma(i)$ be the set of the $j \ne i$ with $S_j \cap S_i \ne \emptyset$. The **Moser-Tardos algorithm**, or resampling algorithm, is @alg:lll-resample below. Each pass through its step 2 is a resampling of the chosen event.
 :::
 
@@ -55,7 +55,7 @@ The resampling algorithm (@alg:lll-ksat, seed 1) on the formula $C_1 = x_1 \lor 
 
 In @fig:lll-resampling all four clauses contain $x_3$, so $d = 3$ and $e \cdot 2^{-3} \cdot 4 \approx 1.36 > 1$. The theorem below does not apply, and the run still ends. The theorem bounds the mean length of every run in which the condition holds.
 
-::: theorem thm:lll-moser-tardos (Moser and Tardos)
+::: theorem thm:lll-moser-tardos (Moser and Tardos) {lean="none: rests on def:lll-resampling"}
 In the setting of @def:lll-resampling, let $x_1, \dots, x_n$ in $[0, 1)$ satisfy @eq:lll-general. Then for each $i$ the mean number of resamplings of $A_i$ is at most $x_i/(1 - x_i)$. So the mean number of all resamplings is at most
 $$ \sum_{i=1}^{n} \frac{x_i}{1 - x_i} , $$ {#eq:lll-moser-tardos}
 the algorithm stops with probability 1, and its output avoids all the events $A_i$.
@@ -67,7 +67,7 @@ In the symmetric case of @cor:lll-symmetric with $d \ge 1$ the weights $x_i = 1/
 
 Run the algorithm, and let $C(t)$ be the event resampled at step $t = 1, 2, \dots$. The sequence $C(1), C(2), \dots$ is the log of the run. Call $A_i$ and $A_j$ near when $j \in \Gamma(i) \cup \{i\}$.
 
-::: definition def:lll-witness-tree (Witness tree)
+::: definition def:lll-witness-tree (Witness tree) {lean="none: rests on runs of the resampling algorithm"}
 Let $t$ be a step of a run. The witness tree $\tau(t)$ is a [[rooted-tree|rooted tree]] whose vertices carry events as labels. It starts as one root with the label $C(t)$. Then take $s = t - 1, t - 2, \dots, 1$ in turn. If some vertex of the tree has a label near $C(s)$, add a child with the label $C(s)$ to such a vertex of the largest depth, the first one in a fixed order. Otherwise skip the step $s$.
 :::
 
@@ -86,7 +86,7 @@ Two facts follow from @def:lll-witness-tree.
 
 By fact 2 the children of a vertex have different labels, so a witness tree is determined by its labels, up to the order of children. Call a labeled rooted tree a *proper tree* when the children of each vertex have different labels, all near the label of the vertex. Every witness tree is a proper tree. We say that a proper tree $\tau$ occurs in the log when $\tau = \tau(t)$ for some $t$.
 
-::: lemma lem:lll-witness-tree (Probability of a witness tree)
+::: lemma lem:lll-witness-tree (Probability of a witness tree) {lean="none: rests on def:lll-witness-tree"}
 For every proper tree $\tau$,
 $$ \mathbb{P}(\tau \text{ occurs in the log}) \le \prod_{u \in \tau} \mathbb{P}(A_{[u]}) , $$
 where $A_{[u]}$ is the label of the vertex $u$.

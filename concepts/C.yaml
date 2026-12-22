@@ -5364,6 +5364,214 @@
     vi: phương pháp Welch
   home: C6/03-discrete-fourier-transform/08-fftp-periodogram
   prerequisites: [periodogram, spectral-window]
+
+# C6 Chapter 4 Filters
+- id: passband
+  term:
+    en: passband
+    vi: dải thông
+  forms:
+    en: [passbands, stopband, stopbands, transition band, transition bands]
+    vi: [các dải thông, dải chắn, dải chuyển tiếp]
+  home: C6/04-filters/01-fltr-opening
+  prerequisites: [frequency-response]
+- id: low-pass-filter
+  term:
+    en: low-pass filter
+    vi: bộ lọc thông thấp
+  forms:
+    en: [low-pass filters, high-pass filter, high-pass filters, band-pass filter, band-pass filters]
+    vi: [bộ lọc thông cao, bộ lọc thông dải]
+  home: C6/04-filters/01-fltr-opening
+  prerequisites: [passband, frequency-response]
+- id: ideal-low-pass-filter
+  term:
+    en: ideal low-pass filter
+    vi: bộ lọc thông thấp lý tưởng
+  forms:
+    en: [ideal low-pass filters]
+    vi: [các bộ lọc thông thấp lý tưởng]
+  home: C6/04-filters/02-fltr-ideal
+  prerequisites: [low-pass-filter, impulse-response]
+- id: linear-phase-filter
+  term:
+    en: linear-phase filter
+    vi: bộ lọc pha tuyến tính
+  forms:
+    en: [linear-phase filters, linear phase]
+    vi: [pha tuyến tính]
+  home: C6/04-filters/03-fltr-linear-phase
+  prerequisites: [finite-impulse-response, group-delay]
+- id: window-design-method
+  term:
+    en: window design method
+    vi: phương pháp thiết kế bằng cửa sổ
+  forms:
+    en: [design by a window]
+    vi: [thiết kế bằng cửa sổ]
+  home: C6/04-filters/04-fltr-window
+  prerequisites: [ideal-low-pass-filter, spectral-window]
+- id: alternation-theorem-compact
+  term:
+    en: alternation theorem on a compact set
+    vi: định lý luân phiên trên tập compact
+  home: C6/04-filters/06-fltr-equiripple
+  prerequisites: [equioscillation-theorem]
+- id: equiripple-filter
+  term:
+    en: equiripple filter
+    vi: bộ lọc gợn sóng đều
+  forms:
+    en: [equiripple filters]
+    vi: [các bộ lọc gợn sóng đều]
+  home: C6/04-filters/06-fltr-equiripple
+  prerequisites: [linear-phase-filter, alternation-theorem-compact, remez-algorithm]
+- id: wide-sense-stationary
+  term:
+    en: wide-sense stationary sequence
+    vi: dãy dừng theo nghĩa rộng
+  forms:
+    en: [wide-sense stationary sequences, wide-sense stationary]
+    vi: [dừng theo nghĩa rộng]
+  home: C6/04-filters/07-fltr-wiener
+  prerequisites: [covariance, white-noise]
+- id: power-spectral-density
+  term:
+    en: power spectral density
+    vi: mật độ phổ công suất
+  forms:
+    en: [power spectral densities]
+    vi: [các mật độ phổ công suất]
+  home: C6/04-filters/07-fltr-wiener
+  prerequisites: [wide-sense-stationary, frequency-response]
+- id: wiener-filter
+  term:
+    en: Wiener filter
+    vi: bộ lọc Wiener
+  forms:
+    en: [Wiener filters]
+    vi: [các bộ lọc Wiener]
+  home: C6/04-filters/07-fltr-wiener
+  prerequisites: [wide-sense-stationary, orthogonal-projection, normal-equations]
+- id: least-mean-squares-algorithm
+  term:
+    en: least mean squares algorithm
+    vi: thuật toán bình phương trung bình nhỏ nhất
+  forms:
+    en: [LMS algorithm]
+    vi: [thuật toán LMS]
+  home: C6/04-filters/08-fltr-lms
+  prerequisites: [wiener-filter, stochastic-gradient-descent]
+
+# C6 Chapter 5 The z-transform
+- id: z-transform
+  term:
+    en: z-transform
+    vi: biến đổi z
+  forms:
+    en: [z-transforms]
+    vi: [phép biến đổi z]
+  home: C6/05-z-transform/02-ztrf-transform
+  prerequisites: [laurent-series, frequency-response]
+- id: region-of-convergence
+  term:
+    en: region of convergence
+    vi: miền hội tụ
+  forms:
+    en: [regions of convergence]
+    vi: [miền hội tụ của biến đổi z]
+  home: C6/05-z-transform/02-ztrf-transform
+  prerequisites: [z-transform, annulus]
+- id: transfer-function
+  term:
+    en: transfer function
+    vi: hàm truyền
+  forms:
+    en: [transfer functions]
+    vi: [hàm truyền đạt]
+  home: C6/05-z-transform/03-ztrf-difference
+  prerequisites: [z-transform, impulse-response, linear-difference-equation]
+- id: schur-cohn-test
+  term:
+    en: Schur-Cohn test
+    vi: phép thử Schur-Cohn
+  forms:
+    en: [test of Schur and Cohn]
+    vi: [tiêu chuẩn Schur-Cohn]
+  home: C6/05-z-transform/04-ztrf-stability
+  prerequisites: [transfer-function, bibo-stability, rouche-theorem]
+- id: digital-resonator
+  term:
+    en: digital resonator
+    vi: bộ cộng hưởng số
+  forms:
+    en: [digital resonators]
+    vi: [mạch cộng hưởng số]
+  home: C6/05-z-transform/05-ztrf-geometry
+  prerequisites: [transfer-function, pole]
+- id: notch-filter
+  term:
+    en: notch filter
+    vi: bộ lọc chặn dải hẹp
+  forms:
+    en: [notch filters]
+    vi: [bộ lọc khía]
+  home: C6/05-z-transform/05-ztrf-geometry
+  prerequisites: [transfer-function, pole]
+- id: all-pass-filter
+  term:
+    en: all-pass filter
+    vi: bộ lọc toàn thông
+  forms:
+    en: [all-pass filters]
+    vi: [bộ lọc thông tất]
+  home: C6/05-z-transform/05-ztrf-geometry
+  prerequisites: [transfer-function, group-delay]
+- id: fejer-riesz-theorem
+  term:
+    en: Fejér-Riesz theorem
+    vi: định lý Fejér-Riesz
+  forms:
+    en: [theorem of Fejér and Riesz]
+    vi: [định lý của Fejér và Riesz]
+  home: C6/05-z-transform/06-ztrf-factorization
+  prerequisites: [trigonometric-polynomial, transfer-function]
+- id: minimum-phase
+  term:
+    en: minimum phase
+    vi: pha tối thiểu
+  forms:
+    en: [minimum-phase filter, minimum-phase filters]
+    vi: [bộ lọc pha tối thiểu]
+  home: C6/05-z-transform/06-ztrf-factorization
+  prerequisites: [fejer-riesz-theorem, all-pass-filter]
+- id: butterworth-filter
+  term:
+    en: Butterworth filter
+    vi: bộ lọc Butterworth
+  forms:
+    en: [Butterworth filters]
+    vi: [mạch lọc Butterworth]
+  home: C6/05-z-transform/07-ztrf-bilinear
+  prerequisites: [frequency-response, pole]
+- id: bilinear-transform
+  term:
+    en: bilinear transform
+    vi: biến đổi song tuyến tính
+  forms:
+    en: [bilinear transforms]
+    vi: [phép biến đổi song tuyến tính]
+  home: C6/05-z-transform/07-ztrf-bilinear
+  prerequisites: [mobius-transformation, transfer-function]
+- id: second-order-section
+  term:
+    en: second-order section
+    vi: khâu bậc hai
+  forms:
+    en: [second-order sections]
+    vi: [các khâu bậc hai]
+  home: C6/05-z-transform/08-ztrf-realization
+  prerequisites: [transfer-function, condition-number]
 # C6 Signal Processing, Chapter 8: Image processing.
 - id: digital-image
   term:

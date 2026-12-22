@@ -1,7 +1,7 @@
 ---
 title: Thuật toán của Moser và Tardos
 source: content/D4-probabilistic-method/05-local-lemma/06-lll-moser-tardos.md
-source_hash: "6d2acee3"
+source_hash: "a2814df9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cận @eq:lll-product thường nhỏ theo hàm mũ theo số $n$ các biến c�
 
 Thuật toán làm việc trong khung cảnh của @lem:lll-variables: các biến cố phụ thuộc vào các biến độc lập.
 
-::: definition def:lll-resampling (Khung cảnh của thuật toán lấy mẫu lại)
+::: definition def:lll-resampling (Khung cảnh của thuật toán lấy mẫu lại) {lean="none: the resampling algorithm is a random process, which is not modeled"}
 Cho $X_1, \dots, X_m$ là các biến ngẫu nhiên độc lập, mỗi biến có hữu hạn giá trị. Với mỗi $i \in [n]$, cho $S_i \subseteq [m]$ khác rỗng, và cho $A_i$ là một biến cố được xác định bởi các $X_v$ với $v \in S_i$. Cho $\Gamma(i)$ là tập các $j \ne i$ có $S_j \cap S_i \ne \emptyset$. **Thuật toán Moser-Tardos**, hay thuật toán lấy mẫu lại, là @alg:lll-resample dưới đây. Mỗi lần đi qua bước 2 của nó là một lần lấy mẫu lại biến cố được chọn.
 :::
 
@@ -59,7 +59,7 @@ Thuật toán lấy mẫu lại (@alg:lll-ksat, hạt giống 1) trên công th�
 
 Trong @fig:lll-resampling, cả bốn mệnh đề đều chứa $x_3$, nên $d = 3$ và $e \cdot 2^{-3} \cdot 4 \approx 1.36 > 1$. Định lý dưới đây không áp dụng được, vậy mà lần chạy vẫn kết thúc. Định lý chặn độ dài trung bình của mọi lần chạy mà điều kiện được thỏa mãn.
 
-::: theorem thm:lll-moser-tardos (Moser và Tardos)
+::: theorem thm:lll-moser-tardos (Moser và Tardos) {lean="none: rests on def:lll-resampling"}
 Trong khung cảnh của @def:lll-resampling, cho $x_1, \dots, x_n$ trong $[0, 1)$ thỏa mãn @eq:lll-general. Khi đó với mỗi $i$, số trung bình các lần lấy mẫu lại $A_i$ không vượt quá $x_i/(1 - x_i)$. Vậy số trung bình của tất cả các lần lấy mẫu lại không vượt quá
 $$ \sum_{i=1}^{n} \frac{x_i}{1 - x_i} , $$ {#eq:lll-moser-tardos}
 thuật toán dừng với xác suất 1, và kết quả của nó tránh được mọi biến cố $A_i$.
@@ -71,7 +71,7 @@ Trong trường hợp đối xứng của @cor:lll-symmetric với $d \ge 1$, c�
 
 Chạy thuật toán, và cho $C(t)$ là biến cố được lấy mẫu lại ở bước $t = 1, 2, \dots$. Dãy $C(1), C(2), \dots$ là nhật ký của lần chạy. Ta gọi $A_i$ và $A_j$ là gần nhau khi $j \in \Gamma(i) \cup \{i\}$.
 
-::: definition def:lll-witness-tree (Cây chứng kiến)
+::: definition def:lll-witness-tree (Cây chứng kiến) {lean="none: rests on runs of the resampling algorithm"}
 Cho $t$ là một bước của một lần chạy. Cây chứng kiến $\tau(t)$ là một [[rooted-tree|cây có gốc]] mà các đỉnh mang nhãn là các biến cố. Ban đầu nó chỉ có một gốc mang nhãn $C(t)$. Sau đó lần lượt xét $s = t - 1, t - 2, \dots, 1$. Nếu có một đỉnh của cây có nhãn gần $C(s)$ thì thêm một con mang nhãn $C(s)$ vào một đỉnh như vậy có độ sâu lớn nhất, đỉnh đầu tiên theo một thứ tự cố định. Nếu không thì bỏ qua bước $s$.
 :::
 
@@ -90,7 +90,7 @@ Hai sự kiện sau suy ra từ @def:lll-witness-tree.
 
 Theo sự kiện 2, các con của một đỉnh có nhãn khác nhau, nên một cây chứng kiến được xác định bởi các nhãn của nó, sai khác thứ tự các con. Ta gọi một cây có gốc được gán nhãn là một *cây hợp lệ* khi các con của mỗi đỉnh có nhãn khác nhau, và các nhãn này đều gần nhãn của đỉnh đó. Mọi cây chứng kiến đều là một cây hợp lệ. Ta nói một cây hợp lệ $\tau$ xuất hiện trong nhật ký khi $\tau = \tau(t)$ với một $t$ nào đó.
 
-::: lemma lem:lll-witness-tree (Xác suất của một cây chứng kiến)
+::: lemma lem:lll-witness-tree (Xác suất của một cây chứng kiến) {lean="none: rests on def:lll-witness-tree"}
 Với mọi cây hợp lệ $\tau$,
 $$ \mathbb{P}(\tau \text{ xuất hiện trong nhật ký}) \le \prod_{u \in \tau} \mathbb{P}(A_{[u]}) , $$
 trong đó $A_{[u]}$ là nhãn của đỉnh $u$.

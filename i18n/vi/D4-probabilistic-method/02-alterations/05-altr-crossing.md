@@ -1,7 +1,7 @@
 ---
 title: Bổ đề giao cắt
 source: content/D4-probabilistic-method/02-alterations/05-altr-crossing.md
-source_hash: "39ce247e"
+source_hash: "19435f70"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một đồ thị là [[planar-graph|đồ thị phẳng]] khi nó có một hì
 
 Một hình vẽ của đồ thị $G$ đặt mỗi đỉnh tại một điểm riêng của mặt phẳng, và mỗi cạnh trên một đường cong đơn nối hai đầu mút của nó và không đi qua đỉnh nào khác. Ta gọi một hình vẽ là tốt nếu nó có ba tính chất. Hai cạnh gặp nhau tại hữu hạn điểm. Hai cạnh có chung một đầu mút chỉ gặp nhau tại đầu mút đó. Hai cạnh không có đầu mút chung gặp nhau nhiều nhất một lần, và tại đó chúng cắt nhau. Một giao điểm là một cặp cạnh không có đầu mút chung mà gặp nhau. Các hình vẽ có cạnh thẳng trong đó không có ba đỉnh nào thẳng hàng đều là hình vẽ tốt. @fig:altr-crossing cho thấy hai hình vẽ như vậy của $K_6$.
 
-::: definition def:altr-crossing-number (Số giao cắt)
+::: definition def:altr-crossing-number (Số giao cắt) {lean="none: drawings of graphs in the plane are not in Mathlib"}
 **Số giao cắt** $\operatorname{cr}(G)$ của một đồ thị $G$ là số giao điểm nhỏ nhất trong một hình vẽ tốt của $G$.
 :::
 
@@ -22,7 +22,7 @@ Hai hình vẽ của $K_6$ với các cạnh thẳng. (a) Trên một lục giá
 
 ## Một cận từ công thức Euler
 
-::: proposition prop:altr-crossing-euler (Giao điểm từ công thức Euler)
+::: proposition prop:altr-crossing-euler (Giao điểm từ công thức Euler) {lean="none: needs drawings in the plane and Euler's formula, not in Mathlib"}
 Cho $G$ có $n \ge 3$ đỉnh và $m$ cạnh. Khi đó $\operatorname{cr}(G) \ge m - 3n + 6$. Do đó $\operatorname{cr}(G) \ge m - 3n$ với mọi đồ thị $G$.
 :::
 
@@ -38,7 +38,7 @@ Với $K_6$ cận là $15 - 18 + 6 = 3$, và hình vẽ trong @fig:altr-crossing
 
 ## Bổ đề giao cắt
 
-::: theorem thm:altr-crossing-lemma (Bổ đề giao cắt)
+::: theorem thm:altr-crossing-lemma (Bổ đề giao cắt) {lean="none: rests on the crossing number, which needs drawings in the plane"}
 Cho $G$ có $n$ đỉnh và $m \ge 4n$ cạnh. Khi đó
 $$ \operatorname{cr}(G) \ge \frac{m^3}{64 n^2} . $$
 :::
@@ -96,7 +96,7 @@ Các phép thử của chương trình đếm được 15 giao điểm cho $K_6$
 
 Cho $P$ là một tập hữu hạn các điểm và $L$ là một tập hữu hạn các đường thẳng trong mặt phẳng. Một liên thuộc là một cặp $(q, \ell)$ với $q \in P$, $\ell \in L$ và $q$ nằm trên $\ell$. Cho $I(P, L)$ là số liên thuộc. Hai điểm cùng nằm trên nhiều nhất một đường thẳng, nên một phép đếm ngắn cho $I(P, L) \le \lvert P \rvert \lvert L \rvert^{1/2} + \lvert L \rvert$, và E. Szemerédi và W. T. Trotter đã tìm ra bậc đúng [@szemereditrotter1983]. L. A. Székely nhận ra rằng bổ đề giao cắt cho một chứng minh ngắn [@szekely1997].
 
-::: theorem thm:altr-szemeredi-trotter (Szemerédi và Trotter)
+::: theorem thm:altr-szemeredi-trotter (Szemerédi và Trotter) {lean="none: rests on the crossing lemma"}
 Với một tập hữu hạn $P$ các điểm và một tập hữu hạn $L$ các đường thẳng trong mặt phẳng,
 $$ I(P, L) \le 4 \bigl( \lvert P \rvert \lvert L \rvert \bigr)^{2/3} + 4 \lvert P \rvert + \lvert L \rvert . $$
 :::
