@@ -100,7 +100,7 @@ The hot layer @eq:pht-layer at $t = 0.1$, $1$ and $10$, with the start (thin). T
 ## Infinite speed
 
 ::: definition def:pht-infinite-speed (Infinite speed of propagation)
-An equation of evolution has **infinite speed of propagation** if a start that is $0$ outside a bounded set can have a solution that is not $0$ at points as far away as we like, at each later time.
+An equation of evolution has **infinite speed of propagation** if some start that is $0$ outside a bounded set has a solution which, at each later time, is not $0$ at points as far away as we like.
 :::
 
 The heat equation has this property. Let $g \ge 0$ be bounded and measurable, with $\int g \, dx > 0$. Then $u(x, t) > 0$ for all $x$ and all $t > 0$, since the kernel is positive everywhere. A change of $g$ near $0$ changes $u$ at once in the whole space. For the transport equation this is impossible, and Chapter 6 proves a finite speed for the wave equation.

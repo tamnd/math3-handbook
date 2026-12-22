@@ -77,7 +77,7 @@ Take $t = 0.3$. Then $u(0, t) = e^{-1/0.09} = 1.5 \cdot 10^{-5}$. The numbers of
 
 The terms are large and have both signs, and they cancel nearly completely. With ordinary floating point numbers of $16$ digits the last column would be wrong. @fig:pht-tychonoff shows the partial sums.
 
-At the fixed time $0.3$ the sum itself stays small. Where is the growth, then? It is in short bursts at small times. The largest value of $u(x, t)$ over $0 < t \le 1$ is about $23$ for $x = 3$, at $t = 0.16$, and about $5 \cdot 10^3$ for $x = 4$, at $t = 0.085$. The farther out, the earlier and the higher is the burst. No bound $Ae^{a|x|^2}$ can hold for all times at once.
+At the fixed time $0.3$ the sum itself stays small. Where is the growth, then? It is in short bursts at small times. The largest value of $u(x, t)$ over $0 < t \le 1$ is about $23$ for $x = 3$, at $t = 0.16$, and about $5 \cdot 10^3$ for $x = 4$, at $t = 0.084$. The farther out, the earlier and the higher is the burst. No bound $Ae^{a|x|^2}$ can hold for all times at once.
 :::
 
 ::: figure fig:pht-tychonoff {fig=n9-pht-tychonoff width=0.85}
