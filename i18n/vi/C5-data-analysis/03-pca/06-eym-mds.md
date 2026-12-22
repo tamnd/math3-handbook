@@ -1,7 +1,7 @@
 ---
 title: "Phép co giãn đa chiều cổ điển"
 source: content/C5-data-analysis/03-pca/06-eym-mds.md
-source_hash: "934a9231"
+source_hash: "5adbe296"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $D$ là một ma trận đối xứng $n \times n$ có đường chéo bằn
 
 ::: definition def:eym-double-centring (Quy tâm kép)
 Phép **quy tâm kép** của một ma trận đối xứng $n \times n$ $D$ là ma trận $B = -\frac12 J D J$.
+:::
+
+::: lean def:eym-double-centring
 :::
 
 Cho $r_i = \frac1n \sum_l d_{il}$ là các trung bình hàng của $D$ và $m = \frac{1}{n^2} \sum_{i, l} d_{il}$ là trung bình của nó. Nhân khai triển $J D J$ cho
@@ -32,6 +35,9 @@ $$ \lVert y_i - y_j \rVert^2 = b_{ii} + b_{jj} - 2 b_{ij} = -\tfrac12 \bigl( (-2
 Vậy các hàng của $Y$ là các điểm trong $\mathbb{R}^r$ có bình phương khoảng cách là $D$.
 :::
 
+::: lean thm:eym-torgerson
+:::
+
 W. Torgerson đưa ra phương pháp này năm 1952 [@torgerson1952]. Tiêu chuẩn thì cũ hơn: I. Schoenberg chứng minh nó năm 1935 [@schoenberg1935], và G. Young cùng A. Householder phát biểu nó với $B$ năm 1938 [@younghouseholder1938]. Định lý cho một phép thử dễ chạy. Tính các trị riêng của $B$, và tìm xem có trị riêng âm nào không.
 
 ## Phép nhúng tốt nhất
@@ -41,6 +47,9 @@ Khi $D$ không phải Euclid, hoặc khi ta muốn ít chiều, ta giữ các tr
 ::: definition def:eym-classical-mds (Phép co giãn đa chiều cổ điển)
 Cho $D$ là một ma trận đối xứng $n \times n$ có đường chéo bằng không và $B = -\frac12 J D J = Q \Lambda Q^{\mathsf T}$, với $\lambda_1 \ge \dots \ge \lambda_n$ và $\lambda_k > 0$. **Phép co giãn đa chiều cổ điển** trong số chiều $k$ đặt đối tượng $i$ tại hàng $i$ của
 $$ Y_k = Q_k \Lambda_k^{1/2} \in \mathbb{R}^{n \times k} . $$ {#eq:eym-mds}
+:::
+
+::: lean def:eym-classical-mds
 :::
 
 Phương pháp này cũng được gọi là co giãn cổ điển hay MDS cổ điển. Tính tối ưu của nó là một trường hợp của @thm:eym-mirsky-approximation cho ma trận $B$.

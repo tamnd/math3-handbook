@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C5-data-analysis/03-pca/exercises.md
-source_hash: "327f6ad6"
+source_hash: "c3f23fec"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,6 +100,9 @@ theorem eym_trace_eq_sum_eigenvalues {n : Type*} [Fintype n] [DecidableEq n]
     S.trace = ∑ i, hS.eigenvalues i := by
   sorry
 ```
+:::
+
+::: lean exr:eym-lean-trace
 :::
 
 ## Cùng trao đổi

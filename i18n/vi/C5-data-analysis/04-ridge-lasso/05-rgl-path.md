@@ -1,7 +1,7 @@
 ---
 title: "Đường đi lasso"
 source: content/C5-data-analysis/04-ridge-lasso/05-rgl-path.md
-source_hash: "33bf7e95"
+source_hash: "a6f5d6dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Khi $\lambda$ giảm từ một giá trị lớn về 0, lasso đi từ $b = 0$ 
 
 ::: definition def:rgl-path (Đường chính quy hóa)
 Giả sử @eq:rgl-lasso có một điểm cực tiểu duy nhất $\hat\beta_\lambda$ với mọi $\lambda > 0$. **Đường chính quy hóa** của lasso, hay đường đi lasso, là ánh xạ $\lambda \mapsto \hat\beta_\lambda$ trên $(0, \infty)$.
+:::
+
+::: lean def:rgl-path
 :::
 
 ## Điểm xuất phát và mô hình khớp
@@ -21,6 +24,9 @@ $$ \lambda \ge \lambda_{\max} = \frac{1}{n} \lVert X^{\mathsf T} y \rVert_\infty
 
 ::: proof
 Tại $\hat b = 0$ phần dư là $y$, và mọi hệ số bằng 0. Vậy @eq:rgl-kkt đòi hỏi $\lvert x_j^{\mathsf T} y \rvert / n \le \lambda$ với mỗi $j$, tức là @eq:rgl-lambda-max. Đây là @prop:prox-lasso-zero sau phép co giãn của @eq:rgl-lasso.
+:::
+
+::: lean prop:rgl-lambda-max
 :::
 
 Với các cột chuẩn hóa, $x_j^{\mathsf T} y / n$ là hiệp phương sai của phép đo $j$ với chất lượng. Trên dữ liệu rượu vang $\lambda_{\max} = 0.394$, là hiệp phương sai của nồng độ cồn. Độ axit bay hơi theo sau với $-0.318$.
@@ -35,6 +41,9 @@ Cho $\lambda > 0$. Mọi điểm cực tiểu của @eq:rgl-lasso có cùng các
 Cho $\hat b$ và $\tilde b$ là các điểm cực tiểu với giá trị nhỏ nhất $m$, và giả sử $X\hat b \ne X\tilde b$. Hàm $u \mapsto \lVert y - u \rVert^2$ lồi chặt, và $\lVert \cdot \rVert_1$ lồi. Vậy tại trung điểm $c = (\hat b + \tilde b)/2$,
 $$ F(c) < \frac12 F(\hat b) + \frac12 F(\tilde b) = m , $$
 điều này không thể xảy ra. Vậy $X\hat b = X\tilde b$, hai phần bậc hai bằng nhau, và đẳng thức $F(\hat b) = F(\tilde b)$ cho $\lVert \hat b \rVert_1 = \lVert \tilde b \rVert_1$. Phần dư như nhau, nên các hiệp phương sai và $E$ cũng như nhau.
+:::
+
+::: lean prop:rgl-fit-unique
 :::
 
 Theo @eq:rgl-kkt, mọi hệ số khác không của mọi điểm cực tiểu đều có chỉ số nằm trong $E$. Bản thân các hệ số có thể khác nhau: với hai cột bằng nhau, mọi cách chia một hệ số giữa chúng với cùng dấu đều cho cùng một giá trị $F$. R. J. Tibshirani đã chỉ ra rằng điểm cực tiểu là duy nhất khi các cột ở vị trí tổng quát, điều này đúng với xác suất 1 khi các phần tử của $X$ có phân phối liên tục [@tibshirani2013]. Nếu $X$ có hạng $p$, như với dữ liệu rượu vang, tính duy nhất là hiển nhiên từ tính lồi chặt của $F$.
@@ -53,6 +62,9 @@ trên $A$. Vectơ này affine theo $\lambda$, và phần dư $r(\lambda) = y - X
 Mọi $\lambda > 0$ đều nằm trong một $\Lambda(A, s)$ nào đó. Lấy $A$ là giá của $\hat\beta_\lambda$ và $s$ là các dấu của nó. Giả sử $X_A c = 0$ với một $c \ne 0$ nào đó trên $A$. Với $\lvert t \rvert$ nhỏ, vectơ $\hat\beta_\lambda + tc$ có cùng mô hình khớp và cùng các dấu, và chuẩn 1 của nó là $\lVert \hat\beta_\lambda \rVert_1 + t s^{\mathsf T} c$. Tính cực tiểu buộc $s^{\mathsf T} c = 0$, và khi đó mọi vectơ này đều là điểm cực tiểu, trái với tính duy nhất. Vậy $X_A$ có các cột độc lập.
 
 Có nhiều nhất $3^p$ cặp $(A, s)$, và các khoảng của chúng phủ $(0, \infty)$. Lấy các điểm gãy là hữu hạn đầu mút của các khoảng này. Một khoảng giữa hai điểm gãy liên tiếp không chứa đầu mút nào bên trong, nên mọi $\Lambda(A, s)$ cắt nó đều chứa nó, và đường đi affine trên khoảng đó. Tại một điểm gãy $\kappa$, khoảng bên phải nó nằm trong một $\Lambda(A, s)$ đóng nào đó, và khoảng đóng này khi đó chứa $\kappa$, nên đường đi liên tục bên phải. Điều tương tự đúng ở bên trái. Khẳng định cuối cùng là @prop:rgl-lambda-max.
+:::
+
+::: lean thm:rgl-path-linear
 :::
 
 Trên một đoạn với tập hoạt động $A$ và các dấu $s$, @eq:rgl-piece cho thấy các hệ số di chuyển với độ dốc $-n (X_A^{\mathsf T} X_A)^{-1} s$ khi $\lambda$ tăng. Một điểm gãy xuất hiện khi một hệ số chạm 0 hoặc khi một hiệp phương sai ngoài $A$ chạm $\pm\lambda$.
