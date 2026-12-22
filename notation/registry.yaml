@@ -1648,6 +1648,8 @@ symbols:
         meaning: the radius Delta_k of the trust region at step k
       - scope: G7/03-morphisms-rational-maps
         meaning: the diagonal of a quasi-projective variety Y in the product of Y with itself
+      - scope: G7/12-spaces-with-functions
+        meaning: 'the diagonal of a prevariety X in the product of X with itself'
   - latex: '. \sim .'
     meaning: two elements are equivalent under an equivalence relation
     concept: equivalence-relation
@@ -5519,6 +5521,9 @@ symbols:
     meaning: the orbit space of a group G acting on X
     concept: orbit-space
     volume: G1
+    local:
+      - scope: G7/12-spaces-with-functions
+        meaning: 'the quotient of a variety X by a finite group G, the space of the orbits'
   - latex: '\mathbb{R}P^n'
     meaning: the real projective space of dimension n
     concept: orbit-space
@@ -6276,6 +6281,9 @@ symbols:
     meaning: the sigma-algebra of the Lebesgue measurable sets of the line
     concept: lebesgue-measurable-set
     volume: N6
+    local:
+      - scope: G7/12-spaces-with-functions
+        meaning: 'a line bundle on a variety'
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -11287,3 +11295,16 @@ symbols:
     meaning: the wave operator with speed 1, the second derivative in t minus the Laplacian in x
     concept: wave-equation
     volume: N9
+  # G7 Algebraic Varieties, Chapter 12
+  - latex: 'A^G'
+    meaning: the ring of the invariants of a group G in a ring A
+    concept: quotient-variety
+    volume: G7
+  - latex: '\mathcal{O}(.)'
+    meaning: the line bundle O(d) on projective space whose sections are the forms of degree d, and the line bundle O(D) of a divisor D on a curve
+    concept: algebraic-line-bundle
+    volume: G7
+  - latex: '\operatorname{Pic}(.)'
+    meaning: the Picard group of a variety, the classes of its line bundles
+    concept: picard-group-variety
+    volume: G7

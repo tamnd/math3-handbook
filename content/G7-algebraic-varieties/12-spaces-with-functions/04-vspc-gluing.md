@@ -72,7 +72,7 @@ The three pages of $\mathbb{P}^2$, drawn with real points. Each page misses one 
 A product of affine varieties is an affine variety, and its closed sets are more than the products of closed sets. For prevarieties we glue products of affine pieces. What we need is the following property.
 
 ::: proposition prop:vspc-products (Products of prevarieties)
-Let $X$ and $Y$ be prevarieties. There is exactly one structure of a prevariety on the set $X \times Y$ of pairs with this property: the projections to $X$ and $Y$ are morphisms, and for any space with functions $T$ and any morphisms $\alpha : T \to X$ and $\beta : T \to Y$ the map $(\alpha, \beta) : T \to X \times Y$ is a morphism. If $U \subseteq X$ and $V \subseteq Y$ are affine open sets, then $U \times V$ is an affine open subset with the ring $k[U] \otimes_k k[V]$. If $X$ and $Y$ are irreducible, then $X \times Y$ is irreducible.
+Let $X$ and $Y$ be prevarieties. There is exactly one structure of a prevariety on the set $X \times Y$ of pairs with the following property. The projections to $X$ and $Y$ are morphisms, and for any morphisms $\alpha : T \to X$ and $\beta : T \to Y$ of a space with functions $T$ the map $(\alpha, \beta) : T \to X \times Y$ is a morphism. If $U \subseteq X$ and $V \subseteq Y$ are affine open sets, then $U \times V$ is an affine open subset with the ring $k[U] \otimes_k k[V]$. If $X$ and $Y$ are irreducible, then $X \times Y$ is irreducible.
 :::
 
 ::: proof

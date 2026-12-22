@@ -44,10 +44,10 @@ Choose $P = k[y_1, \dots, y_d]$ as in @lem:vspc-separable. The ring $P$ is Noeth
 
 ## The normalization
 
-We call a morphism $\nu : X' \to X$ of varieties *finite* if each point of $X$ has an affine open neighbourhood $V$ for which $\nu^{-1}(V)$ is affine and $k[\nu^{-1}(V)]$ is a finite algebra over $k[V]$, as in Chapter 4. A morphism is *dominant* if its image is dense.
+A morphism $\nu : X' \to X$ of varieties is *finite* as in Chapter 4: each point of $X$ has an affine open neighbourhood $V$ for which $\nu^{-1}(V)$ is affine, with a ring that is a finite algebra over $k[V]$. A morphism is *dominant* if its image is dense.
 
 ::: theorem thm:vspc-normalization (Normalization)
-Let $X$ be an irreducible variety. There are a normal variety $\tilde{X}$ and a finite morphism $\nu : \tilde{X} \to X$, which is an isomorphism over a nonempty open subset of $X$, with this property: for each dominant morphism $\varphi : Z \to X$ from a normal variety $Z$ there is exactly one morphism $\psi : Z \to \tilde{X}$ with $\varphi = \nu \circ \psi$. The pair $(\tilde{X}, \nu)$ is unique up to exactly one isomorphism over $X$.
+Let $X$ be an irreducible variety. There are a normal variety $\tilde{X}$ and a finite morphism $\nu : \tilde{X} \to X$, an isomorphism over a nonempty open subset of $X$, with the following property. For each dominant morphism $\varphi : Z \to X$ from a normal variety $Z$ there is exactly one morphism $\psi : Z \to \tilde{X}$ with $\varphi = \nu \circ \psi$. The pair $(\tilde{X}, \nu)$ is unique up to exactly one isomorphism over $X$.
 :::
 
 The variety $\tilde{X}$ with the map $\nu$ is the **normalization of a variety** $X$.

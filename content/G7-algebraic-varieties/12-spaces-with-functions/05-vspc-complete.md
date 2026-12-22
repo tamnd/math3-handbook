@@ -26,9 +26,9 @@ Let $X$ be a complete variety.
 
 There are complete varieties that are not projective. Heisuke Hironaka found smooth ones of dimension $3$, and @exr:vspc-hironaka constructs one by gluing. But two theorems say that the difference is not large. We state them without proof.
 
-*Chow's lemma* [@chow1956]. Let $X$ be a complete irreducible variety. There are an irreducible projective variety $X'$ and a surjective morphism $X' \to X$ that is an isomorphism over a nonempty open subset of $X$.
+*Chow's lemma* [@hartshorne1977, Exercise II.4.10]. Let $X$ be a complete irreducible variety. There are an irreducible projective variety $X'$ and a surjective morphism $X' \to X$ that is an isomorphism over a nonempty open subset of $X$.
 
-*Nagata's theorem* [@nagata1962]. Every variety is isomorphic to an open subset of a complete variety.
+*Nagata's theorem* [@nagata1962b]. Every variety is isomorphic to an open subset of a complete variety.
 
 For smooth curves there is no difference at all.
 

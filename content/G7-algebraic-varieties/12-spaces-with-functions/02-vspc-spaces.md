@@ -16,13 +16,15 @@ A **space with functions** is a topological space $X$ together with a set $\math
 The elements of $\mathcal{O}_X(U)$ are the *regular functions* on $U$.
 :::
 
-A **morphism of spaces with functions** $\varphi : X \to Y$ is a continuous map with $f \circ \varphi \in \mathcal{O}_X(\varphi^{-1}(V))$ for all open $V \subseteq Y$ and all $f \in \mathcal{O}_Y(V)$. As before we write $\varphi^*f = f \circ \varphi$. Identity maps and composites of morphisms are morphisms. An isomorphism is a bijective morphism whose inverse is a morphism. By condition 2, a map is a morphism if its restrictions to the sets of an open cover of $X$ are morphisms.
+A *morphism of spaces with functions* $\varphi : X \to Y$ is a continuous map with $f \circ \varphi \in \mathcal{O}_X(\varphi^{-1}(V))$ for all open $V \subseteq Y$ and all $f \in \mathcal{O}_Y(V)$. As before we write $\varphi^*f = f \circ \varphi$. Identity maps and composites of morphisms are morphisms. An isomorphism is a bijective morphism whose inverse is a morphism. By condition 2, a map is a morphism if its restrictions to the sets of an open cover of $X$ are morphisms.
+
+@fig:vspc-restriction shows the first two conditions.
 
 ::: figure fig:vspc-restriction {fig=g7-vspc-restriction width=0.8}
 Regular functions on open sets of the line. Restriction goes from a large open set to a small one, and there are more functions on the small set. The functions $f_1$ on $U_1$ and $f_2$ on $U_2$ agree on $U_1 \cap U_2$, so they are the pieces of one function on $U_1 \cup U_2$.
 :::
 
-@fig:vspc-restriction shows the first two conditions. There are two kinds of examples that we need.
+There are two kinds of examples that we need.
 
 - *Quasi-projective varieties.* Let $X$ be quasi-projective with its regular functions (@def:mrat-regular). Conditions 1 and 2 hold since the definition speaks about neighbourhoods of points. If $f = G/H$ on an open set, then $1/f = H/G$ where $G \ne 0$, and with @lem:mrat-continuous this gives condition 3.
 - *Subsets.* Let $X$ be a space with functions and $Z \subseteq X$ any subset, with the subspace topology. Let $\mathcal{O}_Z(W)$ be the set of the functions on $W$ that are, near each point of $W$, restrictions of regular functions on open sets of $X$. Then $Z$ is a space with functions. A map $T \to Z$ is a morphism exactly when it is a morphism to $X$, since functions on $Z$ are locally restrictions. For open $Z$ we have $\mathcal{O}_Z(W) = \mathcal{O}_X(W)$. This is the structure that we use on every open and every closed subset.
@@ -32,7 +34,7 @@ Let $X$ and $Y$ be quasi-projective varieties and $\varphi : X \to Y$ a map. The
 
 1. $\varphi$ is a morphism of varieties in the sense of @def:mrat-morphism.
 2. $\varphi$ is a morphism of the spaces with functions $X$ and $Y$.
-3. For each $p \in X$ there are open neighbourhoods $U$ of $p$ and $V$ of $\varphi(p)$ with $\varphi(U) \subseteq V$, such that $V$ is isomorphic to a closed subset of some $\mathbb{A}^m$ and the $m$ coordinates of $\varphi : U \to V$ are regular functions on $U$.
+3. Each $p \in X$ has an open neighbourhood $U$ that $\varphi$ maps into an affine open subset $V \subseteq Y$, and the coordinates of $\varphi : U \to V \subseteq \mathbb{A}^m$ are regular functions on $U$.
 :::
 
 The proof is @exr:vspc-same-morphisms. In particular a quasi-projective variety is determined by its regular functions up to isomorphism, and the forms that defined them can be forgotten.

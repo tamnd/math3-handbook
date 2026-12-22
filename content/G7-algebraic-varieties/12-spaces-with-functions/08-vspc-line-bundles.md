@@ -69,7 +69,7 @@ With $M = 10$ and $p = 7$ the program returns $1, 2, 3, 4, 5, 6, 7$ for $d = 0, 
 
 ## Line bundles on a curve
 
-Let $C$ be a smooth projective curve and $D$ a divisor on $C$. Each point has an open neighbourhood $U$ on which $D$ is the divisor of a function: take a product of powers of a uniformizer and remove the other finitely many zeros, poles and points of $D$. So there are a finite open cover $U_i$ and nonzero $f_i \in k(C)$ with $\operatorname{div} f_i = D$ on $U_i$. The $f_i$ are the *local equations* of $D$. The function $f_i/f_j$ has order $0$ at every point of $U_i \cap U_j$, so it is regular there without zeros. The line bundle $\mathcal{O}(D)$ has the transition functions
+Let $C$ be a smooth projective curve and $D$ a divisor on $C$. Let $u$ be a uniformizer at $p \in C$. Then $D$ is the divisor of $u^{D(p)}$ near $p$: remove the finitely many other zeros and poles of $u$ and points of $D$. So there are a finite open cover $U_i$ and nonzero $f_i \in k(C)$ with $\operatorname{div} f_i = D$ on $U_i$. The $f_i$ are the *local equations* of $D$. The function $f_i/f_j$ has order $0$ at every point of $U_i \cap U_j$, so it is regular there without zeros. The line bundle $\mathcal{O}(D)$ has the transition functions
 $$ g_{ij} = \frac{f_i}{f_j} . $$ {#eq:vspc-divisor-bundle}
 Its sections are the space $L(D)$ of Chapter 8. Indeed, $s_i = g_{ij}s_j$ means that $f = s_i/f_i$ is the same element of $k(C)$ for all $i$, and $s_i = ff_i$ is regular on $U_i$ exactly when $\operatorname{div} f + D \ge 0$ on $U_i$.
 
@@ -90,7 +90,7 @@ The functions $f_i = g_{i1}$ in the last step are a section of $\mathcal{L}$ wit
 On $\mathbb{P}^1$ let $D = d \, q$ with $q = [0 : 1]$, the point $x_0 = 0$. Local equations are $f_0 = 1$ on $U_0$ and $f_1 = (x_0/x_1)^d$ on $U_1$. So $f_0/f_1 = (x_1/x_0)^d$, and $\mathcal{O}(D) = \mathcal{O}(d)$. By @prop:cdiv-line-classes every divisor on $\mathbb{P}^1$ is equivalent to such a $D$. So every line bundle on $\mathbb{P}^1$ is isomorphic to exactly one $\mathcal{O}(d)$, and $\operatorname{Pic}(\mathbb{P}^1) \cong \mathbb{Z}$. The same holds for $\mathbb{P}^n$ with $n \ge 1$ (@exr:vspc-picard-pn).
 
 ::: check chk:vspc-line-bundles
-1. Find the section of $\mathcal{O}(3)$ on $\mathbb{P}^1$ with $s_0 = t^2 - t$ on the second page. What are its zeros?
+1. A section of $\mathcal{O}(3)$ on $\mathbb{P}^1$ has $s_0 = t^2 - t$ on the first page. Find $s_1$. What are the zeros of the section?
 2. Show that $\mathcal{O}(d) \otimes \mathcal{O}(e) \cong \mathcal{O}(d + e)$.
 3. A line bundle has a section without zeros. Show that it is trivial.
 :::

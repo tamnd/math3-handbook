@@ -15,12 +15,12 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\varphi_{ij} : U_{ij} \to U_{ji}$ | the gluing isomorphism from page $i$ to page $j$ | @sec:vspc-gluing |
-| $\Delta_X$ | the diagonal of $X$ in $X \times X$ | @sec:vspc-gluing |
+| $\Delta_X$ | the diagonal of a prevariety $X$ in the product of $X$ with itself | @sec:vspc-gluing |
 | $\nu : \tilde{X} \to X$ | the normalization of $X$ | @sec:vspc-normal |
 | $\overline{A}$ | the integral closure of the domain $A$ in its field of fractions | @sec:vspc-normal |
-| $A^G$ | the ring of the invariants of the group $G$ in $A$ | @sec:vspc-quotients |
-| $X/G$ | the quotient of $X$ by the finite group $G$ | @sec:vspc-quotients |
-| $\mathcal{L}$, $g_{ij}$ | a line bundle and its transition functions | @sec:vspc-line-bundles |
+| $A^G$ | the ring of the invariants of a group $G$ in a ring $A$ | @sec:vspc-quotients |
+| $X/G$ | the quotient of a variety $X$ by a finite group $G$, the space of the orbits | @sec:vspc-quotients |
+| $\mathcal{L}$ | a line bundle on a variety | @sec:vspc-line-bundles |
 | $\mathcal{O}(d)$ | the line bundle on $\mathbb{P}^n$ whose sections are the forms of degree $d$ | @sec:vspc-line-bundles |
 | $\mathcal{O}(D)$ | the line bundle of the divisor $D$ on a curve | @sec:vspc-line-bundles |
 | $\operatorname{Pic}(X)$ | the Picard group of $X$ | @sec:vspc-line-bundles |
