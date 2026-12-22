@@ -1,6 +1,6 @@
 """N11, Chapter 1, fig:esb-reflection. The reflection in a graph, and the values along one vertical line.
 
-psi(x) = 0.35 |x - 0.3| - 0.1 + 0.15 sin 3x, sigma(x, y) = (x, 2 psi(x) - y). The program checks that sigma is its own
+psi(x) = 0.5 |x - 0.2| - 0.1 + 0.12 sin 3x, sigma(x, y) = (x, 2 psi(x) - y). The program checks that sigma is its own
 inverse and that the extended function is continuous with a corner.
 """
 

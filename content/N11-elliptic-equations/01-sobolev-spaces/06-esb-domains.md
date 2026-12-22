@@ -7,9 +7,9 @@ title: Lipschitz domains
 For everything that happens at the boundary we need a condition on $U$. A smooth boundary is more than we need: a cube and a cone should be allowed. The condition is that $U$ lies on one side of a graph, near each boundary point.
 
 ::: definition def:esb-lipschitz-domain (Lipschitz domain)
-A bounded open set $U \subset \mathbb{R}^n$, $n \ge 2$, is a **Lipschitz domain** if for each $x_0 \in \partial U$ there are a ball $B = B_r(x_0)$, a rotation of the axes, and a Lipschitz function $\psi \colon \mathbb{R}^{n-1} \to \mathbb{R}$, such that in the new coordinates $y = (y', y_n)$
+A bounded open set $U \subset \mathbb{R}^n$, $n \ge 2$, is a **Lipschitz domain** if each $x_0 \in \partial U$ has the following property. There are a ball $B = B_r(x_0)$, a rotation of the axes, and a Lipschitz function $\psi \colon \mathbb{R}^{n-1} \to \mathbb{R}$, such that in the new coordinates $y = (y', y_n)$
 $$ U \cap B = \{ y \in B : y_n > \psi(y') \} . $$ {#eq:esb-graph}
-We call $(B, \psi)$ a *chart*. For $n = 1$ a Lipschitz domain is a finite union of bounded open intervals at positive distances from each other.
+We call $(B, \psi)$ a *chart*. For $n = 1$ a Lipschitz domain is a finite union of bounded open intervals at positive distances from each other. Then a chart at an end point is a half-line $y > \psi$ with a constant $\psi$ and $y = \pm x$. The proofs below hold with a sum over the end points in place of the integral over $\mathbb{R}^{n-1}$.
 :::
 
 In a chart $\partial U \cap B$ is the part of the graph of $\psi$ in $B$. We do not ask that $U$ is connected. Since $\partial U$ is compact, finitely many charts cover it.
@@ -21,7 +21,7 @@ Three sets are not. The slit disc of @pit:esb-boundary-smooth lies on both sides
 :::
 
 ::: figure fig:esb-lipschitz {fig=n11-esb-lipschitz width=0.95}
-(a) A boundary with a corner as a graph over a turned axis, with one ball $B$. (b) A cusp, drawn as $0 < y < x^2$ to make it visible: near the tip each vertical and each turned line leaves the set at once. (c) A slit: the set lies on both sides of its boundary.
+(a) A boundary with a corner as a graph over a turned axis, with one ball $B$. (b) A cusp, drawn as $0 < y < x^2$ to make it visible: near the tip a line from the lower side in any direction with a positive slope leaves the set after a short way. (c) A slit: the set lies on both sides of its boundary.
 :::
 
 A localization reduces each statement to one chart. Let $B_1, \dots, B_N$ be balls of charts that cover $\partial U$. As in the proof of @thm:esb-meyers-serrin there are $\zeta_0 \in C_c^\infty(U)$ and $\zeta_i \in C_c^\infty(B_i)$ for $i \ge 1$ with values in $[0, 1]$ and

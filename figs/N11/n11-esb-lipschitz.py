@@ -41,7 +41,7 @@ def draw(one, two, three):
     one.arrow(turn(-0.85, 0), turn(0.85, 0), color="accent", width=0.9)
     one.label(turn(0, 1.35), "y_2", pos="above right", color="accent", size="footnotesize", gap=2)
     one.label(turn(0.85, 0), "y_1", pos="right", color="accent", size="footnotesize", gap=2)
-    one.label((-0.55, 0.42), "B", pos="above left", size="footnotesize", gap=1)
+    one.label((-0.44, -0.44), "B", pos="below left", size="footnotesize", gap=2)
     one.label((1.12, 0.3), "U", pos="center")
     two.view(-0.35, 1.65, -0.75, 1.25)
     top = [(1.1 * i / 60, (1.1 * i / 60) ** 2) for i in range(61)]

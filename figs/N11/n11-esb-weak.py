@@ -63,7 +63,8 @@ def draw(one, two, three):
     left = [(x, u(x) * dphi(x)) for x in grid(-1, C)]
     right = [(x, u(x) * dphi(x)) for x in grid(C, 1)]
     for c in (two, three):
-        c.axes(-1.4, 1.9, -1.15, 1.15, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[], over=0.1)
+        c.axes(-1.4, 1.9, -1.15, 1.15, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[], over=0.1, bare=("x1",))
+        c.label((1, 0), "1", pos="above", size="footnotesize", gap=4)
     two.polygon(left + [(C, 0), (-1, 0)], fill="accent!20", color="accent!20", width=0.2)
     two.polygon(right + [(1, 0), (C, 0)], fill="ink!15", color="ink!15", width=0.2)
     two.path(left + right[1:], color="ink", width=1.1)

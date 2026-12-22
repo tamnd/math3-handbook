@@ -1677,6 +1677,8 @@ symbols:
         meaning: the radius Delta_k of the trust region at step k
       - scope: G7/03-morphisms-rational-maps
         meaning: the diagonal of a quasi-projective variety Y in the product of Y with itself
+      - scope: G7/12-spaces-with-functions
+        meaning: 'the diagonal of a prevariety X in the product of X with itself'
   - latex: '. \sim .'
     meaning: two elements are equivalent under an equivalence relation
     concept: equivalence-relation
@@ -5128,6 +5130,8 @@ symbols:
         meaning: 'the end of a time interval [0, T], or the first time at a level'
       - scope: T2/06-class-group
         meaning: the largest multiple that is needed in Hurwitz's division lemma
+      - scope: N11/01-sobolev-spaces
+        meaning: the trace operator, which gives the boundary values of a Sobolev function
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -5608,6 +5612,9 @@ symbols:
     meaning: the orbit space of a group G acting on X
     concept: orbit-space
     volume: G1
+    local:
+      - scope: G7/12-spaces-with-functions
+        meaning: 'the quotient of a variety X by a finite group G, the space of the orbits'
   - latex: '\mathbb{R}P^n'
     meaning: the real projective space of dimension n
     concept: orbit-space
@@ -6369,6 +6376,9 @@ symbols:
     meaning: the sigma-algebra of the Lebesgue measurable sets of the line
     concept: lebesgue-measurable-set
     volume: N6
+    local:
+      - scope: G7/12-spaces-with-functions
+        meaning: 'a line bundle on a variety'
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -7527,6 +7537,8 @@ symbols:
         meaning: the Sobolev space H^s(R^n) of order s, the tempered distributions T with (1 + |xi|^2)^{s/2} \hat T in L^2
       - scope: G6/06-riemann-roch
         meaning: the first cohomology H^1(D) of a divisor D on a compact Riemann surface, the Laurent tail divisors for D modulo those of the meromorphic functions; for the pair H^1(X; C), the cohomology of X
+      - scope: N11
+        meaning: the Sobolev space W^{k,2}(U) of an open set U
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -11435,10 +11447,16 @@ symbols:
     meaning: the limit of u from the left at a jump
     concept: rankine-hugoniot-condition
     volume: N9
+    local:
+      - scope: N11
+        meaning: the negative part max(-u, 0) of a function u
   - latex: 'u_+'
     meaning: the limit of u from the right at a jump
     concept: rankine-hugoniot-condition
     volume: N9
+    local:
+      - scope: N11
+        meaning: the positive part max(u, 0) of a function u
   - latex: '[q]'
     meaning: the jump of q across a curve, the right limit minus the left limit
     concept: rankine-hugoniot-condition
@@ -11586,6 +11604,35 @@ symbols:
     meaning: the class of a curve on the plane blown up at r points
     concept: divisor-class-on-surface
     volume: G7
+  # G7 Algebraic Varieties, Chapter 12
+  - latex: 'A^G'
+    meaning: the ring of the invariants of a group G in a ring A
+    concept: quotient-variety
+    volume: G7
+  - latex: '\mathcal{O}(.)'
+    meaning: the line bundle O(d) on projective space whose sections are the forms of degree d, and the line bundle O(D) of a divisor D on a curve
+    concept: algebraic-line-bundle
+    volume: G7
+  - latex: '\operatorname{Pic}(.)'
+    meaning: the Picard group of a variety, the classes of its line bundles
+    concept: picard-group-variety
+    volume: G7
+  # N11 Elliptic Equations, Chapter 1
+  - latex: '. \Subset .'
+    meaning: the closure of V is compact and lies in U
+    volume: N11
+  - latex: 'W^{.}(.)'
+    meaning: the Sobolev space of the functions in L^p(U) with weak derivatives up to the order k in L^p(U)
+    concept: sobolev-space-domain
+    volume: N11
+  - latex: 'W_0^{.}(.)'
+    meaning: the closure of the test functions on U in the Sobolev space W^{k,p}(U)
+    concept: sobolev-space-zero-boundary
+    volume: N11
+  - latex: 'H_0^{.}(.)'
+    meaning: the closure of the test functions on U in the Sobolev space H^k(U)
+    concept: sobolev-space-zero-boundary
+    volume: N11
   # N11 Elliptic Equations, Chapter 2
   - latex: 'C^{.,.}(.)'
     meaning: the functions with m derivatives, those of order m Hölder continuous

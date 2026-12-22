@@ -1,6 +1,6 @@
 """N11, Chapter 1, fig:esb-meyers-serrin. The layers of an open set.
 
-U is an ellipse, and U_j has the distance about 1/j from the boundary, scaled to be visible: d_j = 0.62/(j + 0.4). The
+U is an ellipse, and U_j has the distance about 1/j from the boundary, scaled to be visible: the distances are in RAD. The
 layer V_3 = U_4 minus the closure of U_1 is shaded, K_3 = closure of U_3 minus U_2 darker. The program checks that the
 curves are nested and that each small disc of the radius eps_j around a point of K_j stays in V_j.
 """
@@ -11,10 +11,6 @@ from mhb.figlib import FULL, figure
 
 N = 360
 A, B = 2.2, 1.35
-
-
-def d(j):
-    return 0.0 if j is None else 1.0 / (j + 0.35)
 
 
 def curve(t):
@@ -50,7 +46,7 @@ for j, th in ((2, 0.9), (3, 0.6), (4, 0.3), (5, 0.05)):
     DISCS.append((p, eps))
 assert all(DISCS[i][1] > DISCS[i + 1][1] for i in range(3))
 
-ALT = ("An oval region U with nested ovals U_1, U_2, U_3, U_4 inside it. They come closer to the boundary and to each other. "
+ALT = ("An oval region U with six nested ovals U_1 to U_6 inside it. They come closer to the boundary and to each other. "
        "The ring between U_1 and U_4 is shaded lightly, and the ring between U_2 and U_3 inside it darker. Four small "
        "circles lie in the rings, and they become smaller toward the boundary.")
 

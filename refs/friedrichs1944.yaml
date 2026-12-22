@@ -1,0 +1,11 @@
+key: friedrichs1944
+type: article
+authors: [Kurt O. Friedrichs]
+title: The identity of weak and strong extensions of differential operators
+journal: Transactions of the American Mathematical Society
+volume: 55
+pages: 132-151
+year: 1944
+doi: 10.1090/S0002-9947-1944-0009701-0
+open: true
+note: Shows with averages over a small kernel that the weak and the strong extension of a differential operator agree.

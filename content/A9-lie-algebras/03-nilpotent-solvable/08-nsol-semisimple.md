@@ -18,7 +18,7 @@ A Lie algebra $L$ of finite dimension is a **semisimple Lie algebra** when $L \n
 The hypothesis on the characteristic in item 1 matters. If $k$ has characteristic $2$, then $[h, e] = 2e = 0$ and $[h, f] = -2f = 0$ in $\mathfrak{sl}_2$, and $[e, f] = h$. So $h$ is central, and $\mathfrak{sl}_2$ is the Heisenberg algebra. It is nilpotent, and $\operatorname{Rad} \mathfrak{sl}_2 = \mathfrak{sl}_2$.
 :::
 
-::: proposition prop:nsol-quotient-semisimple (The quotient by the radical)
+::: proposition prop:nsol-quotient-semisimple (The quotient by the radical) {lean="none: Mathlib has the radical but does not state that the quotient by it is semisimple"}
 Let $L$ be a Lie algebra of finite dimension that is not solvable. Then $L/\operatorname{Rad} L$ is semisimple.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Các phép phản xạ đơn"
 source: content/A9-lie-algebras/08-weyl-group/03-wgrp-simple.md
-source_hash: "ed268dfe"
+source_hash: "3c6ac25e"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Với các buồng điều này có nghĩa như sau. Cho $\gamma \in C$. Với m
 
 ## Các phép phản xạ đơn sinh ra $W$
 
-::: theorem thm:wgrp-generated (Sinh bởi các phép phản xạ đơn)
+::: theorem thm:wgrp-generated (Sinh bởi các phép phản xạ đơn) {lean="none: Mathlib does not prove that the simple reflections of a base generate the Weyl group"}
 Cho $\Delta$ là một cơ sở nghiệm của $\Phi$.
 
 1. Với mọi nghiệm $\beta$ có $\alpha_i \in \Delta$ và một tích $w$ của các phép phản xạ đơn với $\beta = w\alpha_i$.

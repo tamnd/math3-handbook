@@ -1,7 +1,7 @@
 ---
 title: "Cấp và số Coxeter"
 source: content/A9-lie-algebras/08-weyl-group/08-wgrp-orders.md
-source_hash: "37898dfd"
+source_hash: "37a798e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,13 +81,13 @@ $h_W$ có phụ thuộc vào các lựa chọn của ta không? Định nghĩa d
 - *Cơ sở nghiệm.* Theo @thm:wgrp-regular mọi cơ sở nghiệm khác là $u\Delta$ với $u \in W$. Các phép phản xạ của nó là $us_iu^{-1}$, và tích của chúng là $ucu^{-1}$ nếu ta đánh số cơ sở nghiệm đó theo cùng cách. Phần tử này có cùng cấp với $c$.
 - *Thứ tự các phép phản xạ đơn.* Chuyển thừa số đầu xuống cuối cho $s_2\cdots s_\ell s_1 = s_1cs_1$, một liên hợp của $c$. Thứ tự ngược lại cho $c^{-1}$. Vậy những thay đổi này không ảnh hưởng gì. Với mọi thứ tự khác ta dùng định lý tiếp theo.
 
-::: theorem thm:wgrp-coxeter-conjugate (Các tích của mọi phép phản xạ đơn, không chứng minh)
+::: theorem thm:wgrp-coxeter-conjugate (Các tích của mọi phép phản xạ đơn, không chứng minh) {lean="none: Mathlib has no Coxeter elements, and the book gives no proof"}
 Cho $\Delta$ là một cơ sở nghiệm của một hệ nghiệm $\Phi$. Hai tích bất kỳ của mọi phép phản xạ đơn của $\Delta$, mỗi phép dùng một lần và theo hai thứ tự bất kỳ, liên hợp với nhau trong $W$. Một chứng minh có trong [@humphreys1990, Proposition 3.16]; xem thêm [@armstrong2009, Lemma 2.6.2].
 :::
 
 Vậy $h_W$ chỉ phụ thuộc vào $\Phi$. Phép thử của chúng tôi tính cấp này cho hai mươi thứ tự ngẫu nhiên của các thừa số trong mỗi kiểu bất khả quy có hạng nhiều nhất $8$, và nó không tìm thấy giá trị nào khác.
 
-::: proposition prop:wgrp-coxeter-table (Các số Coxeter)
+::: proposition prop:wgrp-coxeter-table (Các số Coxeter) {lean="none: a computation of the Coxeter numbers of all types; Mathlib does not construct the root systems of each type"}
 Các hệ nghiệm bất khả quy thuộc các kiểu sau đây có các số Coxeter này.
 
 | Kiểu | $A_n$ | $B_n$, $C_n$ | $D_n$, $n \geq 3$ | $G_2$ | $F_4$ | $E_6$ | $E_7$ | $E_8$ |
@@ -113,7 +113,7 @@ Ta dùng các cơ sở nghiệm của @prop:rsys-classical.
 
 Chương 9 chứng minh rằng danh sách các kiểu này là đầy đủ. Vậy phương trình đúng cho mọi hệ nghiệm bất khả quy. Cũng có một chứng minh bằng các trị riêng của $c$, không cần danh sách.
 
-::: theorem thm:wgrp-coxeter-roots (Các nghiệm và số Coxeter, không chứng minh)
+::: theorem thm:wgrp-coxeter-roots (Các nghiệm và số Coxeter, không chứng minh) {lean="none: Mathlib has no Coxeter numbers, and the book gives no proof"}
 Cho $\Phi$ là một hệ nghiệm bất khả quy hạng $\ell$ với $N$ nghiệm dương. Khi đó $2N = \ell h_W$. Steinberg đã cho một chứng minh xử lý mọi kiểu cùng một lúc [@steinberg1959]. Một suy luận ngắn từ định lý của Coxeter về các trị riêng của $c$ có trong [@armstrong2009, Section 2.7], ở đó định lý của Coxeter được phát biểu không chứng minh.
 :::
 

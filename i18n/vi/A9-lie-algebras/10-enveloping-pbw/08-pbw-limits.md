@@ -1,7 +1,7 @@
 ---
 title: "Lý thuyết đi tiếp ở đâu"
 source: content/A9-lie-algebras/10-enveloping-pbw/08-pbw-limits.md
-source_hash: "73a1ed2e"
+source_hash: "25cf43e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $A$ là một đại số trên một trường có đặc số $p$, và cho
 Ánh xạ $\operatorname{ad} x$ là hiệu $\lambda - \rho$ của phép nhân trái $\lambda$ và phép nhân phải $\rho$ với $x$. Hai ánh xạ này giao hoán, nên định lý nhị thức áp dụng được. Với $0 < i < p$ hệ số $\binom pi$ chia hết cho $p$. Vậy $(\lambda - \rho)^p = \lambda^p + (-1)^p\rho^p = \lambda^p - \rho^p$. Với $p = 2$ bước cuối dùng $1 = -1$.
 :::
 
-::: proposition prop:pbw-char-p (Các phần tử mới trong tâm)
+::: proposition prop:pbw-char-p (Các phần tử mới trong tâm) {lean="none: needs the PBW theorem to show the elements are new, which Mathlib does not have"}
 Cho $k$ có đặc số $p$, trong đó cho phép $p = 2$.
 
 1. Các phần tử $e^p$, $f^p$ và $h^p - h$ nằm trong tâm của $U(\mathfrak{sl}_2)$.

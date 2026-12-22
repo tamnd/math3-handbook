@@ -30,7 +30,7 @@ In the language of N8 the condition says that $g \in H^{1/2}(\mathbb{T})$ (@def:
 3. *Hadamard's function.* For $g = \sum_n n^{-2} \sin(n! \, \theta)$ of @prop:pne-hadamard $E(g) = \pi \sum_n n! \, n^{-4} = \infty$, although $g$ is continuous.
 :::
 
-So a trace can be discontinuous only in a subtle way: a jump is too much, but $\log \log \frac{e}{|\theta|}$ is allowed near $\theta = 0$, as @ex:esb-loglog on a half-disc shows. @fig:esb-trace compares the first and the second function.
+So a trace can be discontinuous only in a subtle way. A jump is too much, but $\log \log \frac{e}{|\theta|}$ is allowed near $\theta = 0$, as @ex:esb-loglog on a half-disc shows. @fig:esb-trace compares the first and the second function.
 
 ::: figure fig:esb-trace {fig=n11-esb-trace width=0.95}
 Level lines of the harmonic extension in the disc for two boundary functions. (a) $g = |\theta|$. The energy is $5.357$. (b) The jump from $-1$ to $1$ at two points. All level lines run into these points. Near them $|\nabla u|$ grows like the inverse of the distance, and the energy is infinite.
@@ -83,19 +83,19 @@ func GridEnergy(u func(r, theta float64) float64, n, m int) float64 {
 }
 ```
 
-For ten random choices of $a_k, b_k$ with $k \le 6$ and $N = 400$, $M = 800$ the two energies agree to three digits. For the corner and the jump of @ex:esb-three-data the grid gives, with $M = 4N$:
+For ten random choices of $a_k, b_k$ with $k \le 6$ and $N = 400$, $M = 800$ the two energies agree to three digits. For the corner and the jump of @ex:esb-three-data the grid gives, with $M = 4N$ and the terms up to $k = 199$ for the corner:
 
 | $N$ | corner | jump |
 | --- | --- | --- |
-| $25$ | $5.362$ | $14.56$ |
-| $50$ | $5.357$ | $16.34$ |
-| $100$ | $5.357$ | $18.12$ |
+| $25$ | $5.362$ | $11.43$ |
+| $50$ | $5.357$ | $13.20$ |
+| $100$ | $5.357$ | $14.96$ |
 
-The first column is ready at once. The second grows by about $1.77$ in each row and never stops. Near a jump from $-1$ to $1$ the gradient has the length $\frac{2}{\pi\rho}$ at the distance $\rho$, so each halving of the smallest distance adds $\frac{4}{\pi^2} \cdot \pi \log 2$ for each of the two jumps, in total $\frac{8 \log 2}{\pi} = 1.765$.
+The energy of the corner is ready at once. The energy of the jump grows by about $1.77$ in each row and never stops. Near a jump from $-1$ to $1$ the gradient has the length $\frac{2}{\pi\rho}$ at the distance $\rho$, so each halving of the smallest distance adds $\frac{4}{\pi^2} \cdot \pi \log 2$ for each of the two jumps, in total $\frac{8 \log 2}{\pi} = 1.765$.
 
 ## Finite or infinite
 
-A program that adds up energies on a grid always returns a finite number, also for a function that is not in $H^1$. The number to look at is the change under refinement. For $u = |x|^{-a}$ in the unit ball of $\mathbb{R}^3$ let $E_\varepsilon$ be the energy outside $B_\varepsilon$. By the computation of @eq:esb-power-energy
+A program that adds up energies on a grid always returns a finite number, also for a function that is not in $H^1$. For $u = |x|^{-a}$ in the unit ball of $\mathbb{R}^3$ let $E_\varepsilon$ be the energy outside $B_\varepsilon$. By the computation of @eq:esb-power-energy
 $$ E_\varepsilon = 4\pi a^2 \int_\varepsilon^1 r^{-2a} \, dr , \qquad \frac{E_{\varepsilon/4} - E_{\varepsilon/2}}{E_{\varepsilon/2} - E_\varepsilon} = 2^{2a - 1} . $$ {#eq:esb-ratio}
 The energy is finite exactly if this ratio is less than $1$. Then the increments form a convergent geometric series, and its sum tells how much is still missing.
 
@@ -125,7 +125,7 @@ func PowerEnergy(a, eps float64, n int) float64 {
 With $\varepsilon = 10^{-3}$ the ratio @eq:esb-ratio is $0.871$ for $a = 0.4$, it is $1.000$ for $a = 0.5$, and it is $1.149$ for $a = 0.6$. @exr:esb-compute-powers asks for the energies.
 
 ::: pitfall pit:esb-grid-energy (A finite number is no proof)
-On one grid nothing separates $a = 0.45$ from $a = 0.55$. At $\varepsilon = 10^{-3}$ the energies are $12.69$ and $37.83$, both finite. In the first case half of the energy $25.45$ is still missing. Always compute the energy on three grids and look at the ratio @eq:esb-ratio.
+At $\varepsilon = 10^{-3}$ the energies for $a = 0.45$ and $a = 0.55$ are $12.69$ and $37.83$. In the first case half of the energy $25.45$ is still missing, in the second an infinite part. Compute the energy on three grids and look at the ratio @eq:esb-ratio.
 :::
 
 ::: check chk:esb-computing

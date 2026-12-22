@@ -8,7 +8,7 @@ The first question of Section 9.1 is answered. Now we show that each of the nine
 
 To find the simple roots among many vectors we use one linear function.
 
-::: lemma lem:dynk-base-test (A test for a base)
+::: lemma lem:dynk-base-test (A test for a base) {lean="none: needs Weyl chambers and the generation by simple reflections, which Mathlib does not have"}
 Let $\Phi$ be a root system of rank $n$ in $E$, and let $\gamma \in E$ be a vector such that $(\gamma, \beta)$ is an integer and not $0$ for every $\beta \in \Phi$. If $\alpha_1, \dots, \alpha_n$ are $n$ different roots with $(\gamma, \alpha_i) = 1$, then they form a base of $\Phi$. The height of a root $\beta$ for this base is $(\gamma, \beta)$.
 :::
 
@@ -18,7 +18,7 @@ The vector $\gamma$ is regular. A positive root $\beta \in \Phi^+(\gamma)$ has $
 
 ## $F_4$ and $E_8$
 
-::: proposition prop:dynk-exceptional-roots (The root systems $F_4$, $E_8$, $E_7$ and $E_6$)
+::: proposition prop:dynk-exceptional-roots (The root systems $F_4$, $E_8$, $E_7$ and $E_6$) {lean="none: Mathlib does not construct the root systems F4, E6, E7 and E8 from lattices"}
 All choices of signs occur in the following lists, except where a condition is given.
 
 1. The $24$ vectors $\pm\varepsilon_i \pm \varepsilon_j$ with $i < j$ and the $24$ vectors $\pm\varepsilon_i$ and $\tfrac12(\pm\varepsilon_1 \pm \varepsilon_2 \pm \varepsilon_3 \pm \varepsilon_4)$ form a root system in $\mathbb{R}^4$. It has the base
@@ -65,7 +65,7 @@ The number $30$ in @fig:dynk-e8-petrie is the order of a product of the eight si
 
 ## All nine types
 
-::: theorem thm:dynk-root-systems (Irreducible root systems and diagrams)
+::: theorem thm:dynk-root-systems (Irreducible root systems and diagrams) {lean="none: needs the classification of Dynkin diagrams, which Mathlib does not have"}
 1. For each of the nine types of @thm:dynk-diagrams there is an irreducible root system with a base that has this diagram.
 2. Root systems of different types are not isomorphic. All bases of an irreducible root system have the same Dynkin diagram.
 
@@ -92,7 +92,7 @@ In the Hasse diagram of $G_2$ in Chapter 7 there is one root at the top. This is
 Let $\Phi$ be irreducible with a base $\Delta$. The **highest root** of $\Phi$ for $\Delta$ is the positive root $\theta$ of the largest height.
 :::
 
-::: proposition prop:dynk-highest (The highest root is unique)
+::: proposition prop:dynk-highest (The highest root is unique) {lean="none: the uniqueness of the highest root needs a long argument on irreducible root systems; Mathlib does not have it"}
 Let $\Phi$ be irreducible with a base $\alpha_1, \dots, \alpha_n$. There is exactly one positive root $\theta$ such that no $\theta + \alpha_i$ is a root. All coefficients of $\theta$ are positive. For every root $\beta$ the difference $\theta - \beta$ is a combination of the simple roots with integer coefficients $\geq 0$.
 :::
 

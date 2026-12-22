@@ -79,7 +79,7 @@ By @prop:cvar-power-integrable $r^{-p}$ is integrable on $B_1$ exactly for $p < 
 :::
 
 ::: solution exr:esb-constant
-In the text we saw that $u$ is constant almost everywhere on each ball $B \Subset U$: $c_\varepsilon \to u$ in $L^1(B)$, so the numbers $c_\varepsilon$ converge. Call the constant $c(B)$. If two balls meet, their intersection has positive measure, so their constants agree. Fix a ball $B_0$. Let $V$ be the union of all balls $B \Subset U$ with $c(B) = c(B_0)$, and $W$ the union of the others. Both are open, they are disjoint, and their union is $U$. Since $U$ is connected and $V$ is not empty, $W$ is empty. Countably many of the balls cover $U$, so $u = c(B_0)$ almost everywhere.
+On each ball $B \Subset U$ the constants $u_\varepsilon$ converge in $L^1(B)$, so their limit $u$ is constant almost everywhere on $B$. Call this constant $c(B)$. If two balls meet, their intersection has positive measure, so their constants agree. Fix a ball $B_0$. Let $V$ be the union of all balls $B \Subset U$ with $c(B) = c(B_0)$, and $W$ the union of the others. Both are open, they are disjoint, and their union is $U$. Since $U$ is connected and $V$ is not empty, $W$ is empty. Countably many of the balls cover $U$, so $u = c(B_0)$ almost everywhere.
 :::
 
 ::: solution exr:esb-product
@@ -107,7 +107,7 @@ Suppose that test functions $\varphi_j$ on $U$ converge to $1$ in $W^{1,p}(U)$. 
 :::
 
 ::: solution exr:esb-lines
-*From lines to weak derivatives.* Let $\varphi$ be a test function. On almost every line parallel to $e_i$ the function $\tilde u \varphi$ is absolutely continuous on compact intervals in $U$, and $\varphi$ is $0$ near the ends of finitely many such intervals that cover its support on the line. So $\int \tilde u \, \partial_i \varphi \, dx_i = -\int \partial_i \tilde u \, \varphi \, dx_i$. Integrate over the lines with Fubini's theorem.
+*From lines to weak derivatives.* Let $\varphi$ be a test function. On almost every line parallel to $e_i$ the function $\tilde u \varphi$ is absolutely continuous on compact intervals in $U$. Finitely many such intervals cover the support of $\varphi$ on the line, and $\varphi$ is $0$ near their ends. So $\int \tilde u \, \partial_i \varphi \, dx_i = -\int \partial_i \tilde u \, \varphi \, dx_i$. Integrate over the lines with Fubini's theorem.
 
 *From weak derivatives to lines.* By @thm:esb-meyers-serrin there are smooth $u_j \to u$ in $W^{1,p}(U)$ with $\lVert u_{j+1} - u_j \rVert_{W^{1,p}(U)} \le 2^{-j}$. Let $v_j = u_{j+1} - u_j$, and let $Q$ be a closed box in $U$. By Hölder's inequality $\sum_j \int_Q (|v_j| + |\partial_i v_j|) \, dx < \infty$. So on almost every line $\ell$ parallel to $e_i$ we have $\sum_j \int_{\ell \cap Q} (|v_j| + |\partial_i v_j|) \, dx_i < \infty$. On an interval $I$ a function $v$ of class $C^1$ satisfies $\max |v| \le \frac{1}{|I|} \int_I |v| + \int_I |v'|$. Hence on such a line $u_j$ converges uniformly on $\ell \cap Q$, and $\partial_i u_j$ converges in $L^1(\ell \cap Q)$. The limit is absolutely continuous, and its derivative is the limit of $\partial_i u_j$.
 
@@ -159,7 +159,7 @@ So $\sum_j u_j$ converges in $W^{1,1}(\mathbb{R}^2_+)$, and the trace of the sum
 ::: solution exr:esb-h-equals-w
 *Part 1.* The function $w_j - \zeta_j u$ is $0$ outside a compact subset of $U$, so it is in $W_0^{k,p}(U)$ by @prop:esb-local-approximation. The sum of the norms of these functions is at most $\delta$, so their series converges in $W^{k,p}(U)$. The sum is $v - u$, and $W_0^{k,p}(U)$ is closed.
 
-*Part 2.* If $u$ is continuous, $\zeta_j u$ is continuous with compact support. So $\varepsilon_j$ can be chosen such that also $|w_j - \zeta_j u| \le 2^{-j} \delta$ everywhere. Outside $\bar U_m$ all terms with $V_j \subseteq U_m$ are $0$, that is all terms with $j \le m - 1$. Hence $|v - u| \le \sum_{j \ge m} 2^{-j} \delta = 2^{1 - m} \delta$ outside $\bar U_m$. The points outside all $\bar U_m$ with large $m$ are those near $\partial U$ and those with large $|x|$.
+*Part 2.* If $u$ is continuous, $\zeta_j u$ is continuous with compact support. So $\varepsilon_j$ can be chosen such that also $|w_j - \zeta_j u| \le 2^{-j} \delta$ everywhere. Outside $\bar U_m$ all terms with $V_j \subseteq U_m$ are $0$, that is all terms with $j \le m - 1$. Hence $|v - u| \le \sum_{j \ge m} 2^{-j} \delta = 2^{1 - m} \delta$ outside $\bar U_m$. For each $m$ the points of $U$ that are close enough to $\partial U$, and those with large $|x|$, lie outside $\bar U_m$. So $|v - u| \to 0$ there.
 
 *Part 3.* Let $v$ be the function of part 2 with $k = 1$, and $v = u$ on $\partial U$. By part 2 $v - u$ is continuous on $\bar U$, so $v$ is.
 :::
@@ -179,5 +179,62 @@ For $a = 0.4$ the energy tends to $\frac{4\pi a^2}{1 - 2a} = 10.05$. For $a = 0.
 ::: solution exr:esb-lean-abs
 On $(-1, 0)$ we have $|x| = -x$ and on $(0, 1)$ we have $|x| = x$. Integrate by parts on each half. The boundary terms are $0$.
 
-@LEAN@
+```lean
+import Mathlib
+
+open MeasureTheory
+
+theorem abs_weak_deriv {φ : ℝ → ℝ} (hd : Differentiable ℝ φ)
+    (hc : Continuous (deriv φ)) (hl : φ (-1) = 0) (hr : φ 1 = 0) :
+    ∫ x in (-1 : ℝ)..1, |x| * deriv φ x
+      = -∫ x in (-1 : ℝ)..1, (SignType.sign x : ℝ) * φ x := by
+  have parts : ∀ a b : ℝ, ∫ x in a..b, x * deriv φ x
+      = b * φ b - a * φ a - ∫ x in a..b, φ x := fun a b => by
+    simpa using intervalIntegral.integral_mul_deriv_eq_deriv_mul
+      (u := fun x => x) (u' := fun _ => 1) (fun x _ => hasDerivAt_id' x)
+      (fun x _ => (hd x).hasDerivAt) (by simp) (hc.intervalIntegrable a b)
+  have h0 : ∀ᵐ x : ℝ, x ≠ 0 := by simp [ae_iff]
+  have hL : ∀ᵐ x : ℝ, x ∈ Set.uIoc (-1 : ℝ) 0 → x < 0 := by
+    filter_upwards [h0] with x hx hm
+    rw [Set.uIoc_of_le (by norm_num)] at hm
+    exact lt_of_le_of_ne hm.2 hx
+  have hR : ∀ x : ℝ, x ∈ Set.uIoc (0 : ℝ) 1 → 0 < x := fun x hm => by
+    rw [Set.uIoc_of_le (by norm_num)] at hm
+    exact hm.1
+  have a1 : ∫ x in (-1 : ℝ)..0, |x| * deriv φ x = ∫ x in (-1 : ℝ)..0, φ x := by
+    rw [intervalIntegral.integral_congr_ae (g := fun x => -(x * deriv φ x))
+      (by filter_upwards [hL] with x hx hm; simp [abs_of_neg (hx hm)]),
+      intervalIntegral.integral_neg, parts]
+    simp [hl]
+  have a2 : ∫ x in (0 : ℝ)..1, |x| * deriv φ x = -∫ x in (0 : ℝ)..1, φ x := by
+    rw [intervalIntegral.integral_congr_ae (g := fun x => x * deriv φ x)
+      (.of_forall fun x hm => by simp [abs_of_pos (hR x hm)]), parts]
+    simp [hr]
+  have b1 : ∀ᵐ x : ℝ, x ∈ Set.uIoc (-1 : ℝ) 0 →
+      (SignType.sign x : ℝ) * φ x = -φ x := by
+    filter_upwards [hL] with x hx hm
+    simp [sign_neg (hx hm)]
+  have b2 : ∀ᵐ x : ℝ, x ∈ Set.uIoc (0 : ℝ) 1 →
+      (SignType.sign x : ℝ) * φ x = φ x :=
+    .of_forall fun x hm => by simp [sign_pos (hR x hm)]
+  have hφ : ∀ a b : ℝ, IntervalIntegrable φ volume a b :=
+    hd.continuous.intervalIntegrable
+  have hs : ∀ a b : ℝ, IntervalIntegrable
+      (fun x => (SignType.sign x : ℝ) * φ x) volume a b := fun a b => by
+    refine (hφ a b).mono_fun ?_ (.of_forall fun x => ?_)
+    · exact ((measurable_from_top (f := fun s : SignType => (s : ℝ))).comp
+        measurable_sign).aestronglyMeasurable.mul
+        hd.continuous.aestronglyMeasurable
+    · rcases lt_trichotomy x 0 with h | h | h <;> simp [h]
+  have ha : ∀ a b : ℝ, IntervalIntegrable
+      (fun x => |x| * deriv φ x) volume a b := fun a b =>
+    (continuous_abs.mul hc).intervalIntegrable a b
+  rw [← intervalIntegral.integral_add_adjacent_intervals
+      (ha (-1) 0) (ha 0 1),
+    ← intervalIntegral.integral_add_adjacent_intervals
+      (hs (-1) 0) (hs 0 1),
+    a1, a2, intervalIntegral.integral_congr_ae b1,
+    intervalIntegral.integral_congr_ae b2, intervalIntegral.integral_neg]
+  ring
+```
 :::

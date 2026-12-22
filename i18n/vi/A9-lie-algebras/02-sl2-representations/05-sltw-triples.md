@@ -1,7 +1,7 @@
 ---
 title: "Các bộ ba sl2"
 source: content/A9-lie-algebras/02-sl2-representations/05-sltw-triples.md
-source_hash: "d920cb37"
+source_hash: "9f1f73f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Thật vậy $[t', E_{12}] = (2 - 0)E_{12}$ và $[t', E_{23}] = (0 + 2)E_{23}$, 
 
 Hai bộ ba tác động lên môđun tự nhiên $\mathbb{C}^3$ theo hai cách khác nhau. Dưới @eq:sltw-root-triple, $t$ có các trị riêng $1, -1, 0$, và $\mathbb{C}^3 = V(1) \oplus V(0)$, với các hạng tử $\langle \mathbf{e}_1, \mathbf{e}_2 \rangle$ và $\langle \mathbf{e}_3 \rangle$. Dưới @eq:sltw-principal-triple, $t'$ có các trị riêng $2, 0, -2$. Vectơ $\mathbf{e}_1$ nguyên thủy có trọng $2$, nên nó sinh ra một bản sao của $V(2)$, và đó là toàn bộ $\mathbb{C}^3$.
 
-::: proposition prop:sltw-sl3-restrictions (Môđun phụ hợp của $\mathfrak{sl}_3$ dưới hai bộ ba)
+::: proposition prop:sltw-sl3-restrictions (Môđun phụ hợp của $\mathfrak{sl}_3$ dưới hai bộ ba) {lean="none: a computation with explicit matrices of sl3 and two triples; Mathlib has no such example"}
 Như một môđun trên $\mathfrak{sl}_2$, môđun phụ hợp của $\mathfrak{sl}_3(\mathbb{C})$ đẳng cấu với
 
 1. $V(2) \oplus V(1) \oplus V(1) \oplus V(0)$ dưới bộ ba @eq:sltw-root-triple;

@@ -50,7 +50,7 @@ As $\varepsilon \to 0$, $f_\varepsilon(u) \to u_+$ and the fraction tends to $1$
 @fig:esb-truncation shows the operations. By part 2 it does not matter in part 3 on which side we count the set $\{u = k\}$.
 
 ::: figure fig:esb-truncation {fig=n11-esb-truncation width=0.95}
-A function $u$ on an interval, its positive part $u_+$, and the two pieces $\min(u, k)$ and $(u - k)_+$ of a cut at the height $k$. The energy of $u$ is the sum of the energies of the two pieces.
+A function $u$ on an interval, its positive part $u_+$, and the two pieces $\min(u, k)$ and $(u - k)_+$ of a cut at the height $k$.
 :::
 
 ::: example ex:esb-split (Energy splits at a height)
@@ -82,7 +82,7 @@ Let $\Phi \colon V \to U$ be a bi-Lipschitz map with the constant $M$, let $1 \l
 :::
 
 ::: proof
-*Measure.* A cube of side $s$ in $U$ lies in a ball of radius $\sqrt n \, s$ with its center in the cube. So the image of the cube under $\Phi^{-1}$ lies in a ball of radius $\sqrt n M s$. Lipschitz maps keep null sets (@thm:cvar-lipschitz-null). By coverings with small cubes $|\Phi^{-1}(A)| \le C_1 |A|$ for each measurable $A \subseteq U$, with $C_1 = \omega_n n^{n/2} M^n$. It follows for step functions and then for all measurable $g \ge 0$ that $\int_V g \circ \Phi \, dx \le C_1 \int_U g \, dx$.
+*Measure.* A cube of side $s$ in $U$ lies in a ball of radius $\sqrt n \, s$ with its center in the cube. So the image of the cube under $\Phi^{-1}$ lies in a ball of radius $\sqrt n M s$. Lipschitz maps keep null sets (@thm:cvar-lipschitz-null). By coverings with small cubes $|\Phi^{-1}(A)| \le C_1 |A|$ for each measurable $A \subseteq U$, with $C_1 = \omega_n n^{n/2} M^n$. It follows for simple functions and then for all measurable $g \ge 0$ that $\int_V g \circ \Phi \, dx \le C_1 \int_U g \, dx$.
 
 *Smooth functions.* Let $u \in C^\infty(U) \cap W^{1,p}(U)$. Then $u \circ \Phi$ is Lipschitz on compact subsets of $V$. The components of $\Phi$ are Lipschitz, so $\Phi$ is differentiable almost everywhere. There the classical chain rule gives the formula, and by @prop:esb-lipschitz this is the weak gradient. The entries of $D\Phi$ are at most $M$, and the first step gives the estimate.
 

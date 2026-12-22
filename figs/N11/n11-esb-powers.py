@@ -24,7 +24,7 @@ for a, inside in ((0.4, True), (0.6, False)):
 AM, PM = 2.2, 3.4
 ALT = ("A quarter plane with a horizontal a axis from 0 to 2 and a vertical p axis from 1 to 3. A shaded region lies "
        "below a falling curve from the point (0, 3) to the point (2, 1). A dashed curve lies above it and comes down to "
-       "(2.2, 1.36). On the dashed horizontal line p = 2 a filled point at a = 0.4 is inside the region, and a hollow "
+       "(2.2, 1.36). On the dotted horizontal line p = 2 a filled point at a = 0.4 is inside the region, and a hollow "
        "point at a = 0.6 is outside.")
 
 

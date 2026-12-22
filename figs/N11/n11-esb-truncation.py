@@ -47,5 +47,5 @@ def draw(one, two, three):
     three.path([(x, min(u(x), K)) for x in PTS], color="ink", width=1.4)
     three.path([(x, max(u(x) - K, 0)) for x in PTS if x > 0], color="accent", width=1.4)
     three.label((-3.0, K), "k", pos="above", size="footnotesize", gap=2)
-    three.label((-1.4, u(-1.4)), r"\min(u, k)", pos="below right", size="scriptsize", gap=3)
-    three.label((1.3, 0), "(u - k)_+", pos="below right", color="accent", size="scriptsize", gap=3)
+    three.label((-1.9, u(-1.9)), r"\min(u, k)", pos="left", size="scriptsize", gap=3)
+    three.label((1.2, 0), "(u - k)_+", pos="below", color="accent", size="scriptsize", gap=3)
