@@ -1,7 +1,7 @@
 ---
 title: "Lasso"
 source: content/C5-data-analysis/04-ridge-lasso/03-rgl-lasso.md
-source_hash: "483617a4"
+source_hash: "b4154718"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \frac{1}{n} x_j^{\mathsf T} r = \lambda \operatorname{sign}(\hat b_j) \ \text
 Hàm $F$ lồi, nên theo @prop:cvxf-optimality-subgradient điểm $\hat b$ cực tiểu hóa nó khi và chỉ khi $0 \in \partial F(\hat b)$. Phần bậc hai khả vi với gradient $-X^{\mathsf T}(y - Xb)/n$, và dưới vi phân của nó chính là gradient này. Theo các quy tắc 1 và 2 của @prop:cvxf-subdifferential-rules,
 $$ \partial F(\hat b) = -\frac{1}{n} X^{\mathsf T} r + \lambda \, \partial \lVert \cdot \rVert_1 (\hat b) . $$
 Theo @eq:cvxf-l1-subdifferential, $\partial \lVert \cdot \rVert_1(\hat b)$ là tập các vectơ $g$ với $g_j = \operatorname{sign}(\hat b_j)$ khi $\hat b_j \ne 0$ và $g_j \in [-1, 1]$ khi $\hat b_j = 0$. Vậy $0 \in \partial F(\hat b)$ nghĩa là $X^{\mathsf T} r / n = \lambda g$ với một $g$ như vậy. Viết theo từng phần tử, đây là @eq:rgl-kkt.
+:::
+
+::: lean thm:rgl-lasso-kkt
 :::
 
 Số $x_j^{\mathsf T} r / n$ là hiệp phương sai của cột $j$ với phần dư. Tại một nghiệm, mọi cột trong mô hình có hiệp phương sai $\pm\lambda$ với phần dư, cùng dấu với hệ số của nó. Không cột nào ngoài mô hình có hiệp phương sai lớn hơn. Bình phương tối thiểu làm mọi hiệp phương sai này bằng 0. Lasso dừng mỗi hệ số tại điểm mà phần lợi về độ khớp không còn bù được cái giá $\lambda$ cho mỗi đơn vị chuẩn 1.
@@ -61,6 +64,9 @@ Hai số hạng cuối không phụ thuộc vào $b$. Vậy mỗi bài toán tro
 1. Lasso cực tiểu hóa $\frac12 (b_j - z_j)^2 + \lambda \lvert b_j \rvert$ với mỗi $j$. Điểm cực tiểu duy nhất của nó là $\operatorname{prox}_{\lambda \lvert \cdot \rvert}(z_j) = S_\lambda(z_j)$, theo @prop:prox-soft-thresholding.
 2. Nhân @eq:rgl-orthonormal với $2n$: hồi quy ridge cực tiểu hóa $n (b_j - z_j)^2 + \lambda b_j^2$ với mỗi $j$. Đạo hàm $2n(b_j - z_j) + 2\lambda b_j$ bằng không tại $b_j = n z_j / (n + \lambda)$.
 3. Với mỗi $j$, lựa chọn $b_j \ne 0$ tốn ít nhất $\frac{\lambda^2}{2}$, với chi phí nhỏ nhất tại $b_j = z_j$. Lựa chọn $b_j = 0$ tốn $\frac12 z_j^2$. Lựa chọn thứ nhất nhỏ hơn đúng khi $\lvert z_j \rvert > \lambda$.
+:::
+
+::: lean thm:rgl-orthonormal
 :::
 
 @fig:rgl-soft vẽ ba ánh xạ với $\lambda = 1$ cho lasso và ngưỡng cứng, và $\lambda = n$ cho hồi quy ridge. Ngưỡng mềm liên tục, nhưng nó dời mọi hệ số lớn về phía 0 một lượng $\lambda$, một độ chệch không mất đi. Ngưỡng cứng giữ nguyên các hệ số lớn, nhưng nó nhảy tại $\pm\lambda$, nên một thay đổi nhỏ trong dữ liệu có thể thêm hoặc bỏ một biến. Hồi quy ridge không bao giờ cho 0. Số hạng phạt của phần 3 đếm số biến, và với $X$ tổng quát điểm cực tiểu của nó là tập con tốt nhất có kích thước do trọng số chọn, một phép tìm kiếm trên $2^p$ tập con. Lasso là họ hàng lồi của nó.

@@ -11,6 +11,9 @@ Let $V$ be a subspace of $\mathbb{R}^n$ and $0 < \varepsilon < 1$. An $m \times 
 $$ (1 - \varepsilon) \lVert v \rVert^2 \le \lVert S v \rVert^2 \le (1 + \varepsilon) \lVert v \rVert^2 \quad \text{for every } v \in V . $$ {#eq:jll-embedding}
 :::
 
+::: lean def:jll-subspace-embedding
+:::
+
 Let the columns of an $n \times d$ matrix $U$ be an orthonormal basis of $V$. Each $v \in V$ is $Uc$ with $\lVert v \rVert = \lVert c \rVert$, so @eq:jll-embedding bounds the Rayleigh quotients of $U^{\mathsf T} S^{\mathsf T} S U$. By @thm:rayleigh, it holds exactly when the singular values of $SU$ lie in $[\sqrt{1 - \varepsilon}, \sqrt{1 + \varepsilon}]$, or when
 $$ \lVert U^{\mathsf T} S^{\mathsf T} S U - I \rVert \le \varepsilon . $$ {#eq:jll-embedding-norm}
 

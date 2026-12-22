@@ -1,7 +1,7 @@
 ---
 title: "Phác thảo rồi giải"
 source: content/C5-data-analysis/10-random-projections/06-jll-sketch.md
-source_hash: "63bdad84"
+source_hash: "f5a3aee0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \lVert S(Xb - y) \rVert = \lVert (SX) b - Sy \rVert , $$
 một bài toán bình phương tối thiểu có $m$ hàng. Ma trận $SX$ và vectơ $Sy$ là bản phác thảo của bài toán.
 :::
 
+::: lean def:jll-sketch
+:::
+
 ::: theorem thm:jll-sketch (Sarlós)
 Cho $S$ là một $\varepsilon$-phép nhúng không gian con cho không gian cột của $[X \ y]$. Khi đó $SX$ có hạng $p$, nên $\tilde b$ duy nhất, và
 $$ \lVert X \tilde b - y \rVert^2 \le \frac{1 + \varepsilon}{1 - \varepsilon} \, \lVert X \hat b - y \rVert^2 . $$ {#eq:jll-sketch}
@@ -25,6 +28,9 @@ $$ \lVert X \tilde b - y \rVert^2 \le \frac{1 + \varepsilon}{1 - \varepsilon} \,
 Cho $V$ là không gian cột của $[X \ y]$. Với mỗi $b$, phần dư $Xb - y = [X \ y] \begin{bmatrix} b \\ -1 \end{bmatrix}$ nằm trong $V$, và $Xc$ cũng vậy với mỗi $c$. Nếu $SXc = 0$, thì $(1 - \varepsilon) \lVert Xc \rVert^2 \le \lVert SXc \rVert^2 = 0$ theo @eq:jll-embedding, nên $Xc = 0$ và $c = 0$, vì $X$ có hạng $p$. Vậy $SX$ có hạng $p$. Bây giờ
 $$ (1 - \varepsilon) \lVert X \tilde b - y \rVert^2 \le \lVert S(X \tilde b - y) \rVert^2 \le \lVert S(X \hat b - y) \rVert^2 \le (1 + \varepsilon) \lVert X \hat b - y \rVert^2 . $$
 Bước đầu và bước cuối là @eq:jll-embedding, và bước giữa đúng vì $\tilde b$ cực tiểu hóa phần dư sau khi phác thảo.
+:::
+
+::: lean thm:jll-sketch
 :::
 
 T. Sarlós đã chứng minh các cận loại này [@sarlos2006]. Theo @thm:jll-subspace với $d = p + 1$, một bản phác thảo Gauss với
