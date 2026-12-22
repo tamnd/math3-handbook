@@ -43,7 +43,7 @@ với $x = \operatorname{N}(\gamma)/3 = 3s^2 + 2st + 9t^2$. Cặp $(s, t) = (1, 
 @eq:idfn-thue là một phương trình trong một trường bậc ba. Đa thức $x^3 - 9x - 2$ không có nghiệm nào trong các ước $\pm 1, \pm 2$ của hệ số tự do của nó, nên nó bất khả quy. Cho $\theta$ là một nghiệm, như trong @eq:idfn-theta. Tích của $s - t\sigma(\theta)$ trên ba phép nhúng $\sigma$ của $\mathbb{Q}(\theta)$ là $s^3 - 9st^2 - 2t^3$. Vậy @eq:idfn-thue hỏi về các phần tử khả nghịch có chuẩn $1$ dạng $s - t\theta$. Chương 7 mô tả mọi phần tử khả nghịch của một trường như vậy, nhưng có vô hạn phần tử, và để tìm những phần tử không có số hạng $\theta^2$ cần các phương pháp vượt ra ngoài cuốn sách này.
 
 ::: remark rem:idfn-all-solutions (Câu trả lời đầy đủ)
-Phương trình $y^2 + 26 = x^3$ không có nghiệm nguyên nào khác ngoài $(3, \pm 1)$ và $(35, \pm 207)$. Ta phát biểu điều này mà không chứng minh. Gebel, Pethő và Zimmer đã tìm mọi nghiệm nguyên của $y^2 = x^3 + k$ với mọi $k$ có $0 < \lvert k \rvert \leq 10000$, bằng lý thuyết các đường cong elliptic [@gebelpethozimmer1998].
+Phương trình $y^2 + 26 = x^3$ không có nghiệm nguyên nào khác ngoài $(3, \pm 1)$ và $(35, \pm 207)$. Ta phát biểu điều này mà không chứng minh. Gebel, Pethő và Zimmer đã tìm mọi nghiệm nguyên của $y^2 = x^3 + k$ với mọi $k$ có $0 < \lvert k \rvert \leq 10000$, bằng lý thuyết các đường cong eliptic [@gebelpethozimmer1998].
 :::
 
 Điều này khép lại câu hỏi của Chương 1. Chứng minh đầu tiên ở đó tìm ra các số chính phương mà iđêan của chúng có phần tử sinh, và nhóm lớp giải thích số còn lại. Trong @exr:idfn-minus-13 cùng chứng minh đó giải trọn vẹn $y^2 + 13 = x^3$, vì nhóm lớp có cấp $2$. Chương 6 xét mọi phương trình $y^2 + d = x^3$ thuộc loại này cùng một lúc.
