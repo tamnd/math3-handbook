@@ -34,7 +34,7 @@ Khi học xong cuốn sách, bạn có thể:
 - viết các hàm Green của một nửa không gian và của một quả cầu, và giải bài toán Dirichlet trong một quả cầu;
 - giải bài toán Cauchy cho phương trình truyền nhiệt, và nói vì sao tính duy nhất cần một điều kiện về độ tăng của nghiệm;
 - giải phương trình sóng trong số chiều 1, 2 và 3, và giải thích vì sao một âm thanh trong $\mathbb{R}^3$ kết thúc dứt khoát;
-- khai triển nghiệm theo các hàm riêng trên một hình chữ nhật, một hình tròn và một quả cầu, và chứng minh định luật Weyl cho các trị riêng của một tập mở bị chặn;
+- khai triển nghiệm theo các hàm riêng trên hình chữ nhật, hình tròn và quả cầu, rồi chứng minh định luật Weyl cho các trị riêng của một tập mở bị chặn;
 - chứng minh tính duy nhất và tốc độ lan truyền hữu hạn bằng năng lượng;
 - giải một phương trình Hamilton-Jacobi bằng công thức Hopf-Lax, và một luật bảo toàn vô hướng có sóng xung kích;
 - tìm nghiệm cơ bản bằng biến đổi Fourier.
