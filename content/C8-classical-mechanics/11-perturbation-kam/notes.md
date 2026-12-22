@@ -12,7 +12,7 @@ Kapitza explained the pendulum with a vibrating pivot in 1951 by a mean potentia
 
 ## Where it goes
 
-The tools came from many places: Gronwall's inequality and first return maps from N4, uniform convergence and the approximation by trigonometric sums from N3, sets of measure zero from N2, and the calculus of forms from G4. The tori, the frequency map and the dense orbits are those of Chapter 10. The generating function in @eq:kam-first-order is that of Chapter 9, and @prop:kam-kapitza completes the section on the vibrating pivot in Chapter 4. N10 treats maps that preserve area in more depth: periodic orbits, the breaking of circles, and recurrence. With this chapter the volume ends where many questions of present research begin.
+The tools came from many places: Gronwall's inequality and first return maps from N4, sets of measure zero from N2, and the calculus of forms from G4. N3 gave uniform convergence and the approximation by trigonometric sums. The tori, the frequency map and the dense orbits are those of Chapter 10. The generating function in @eq:kam-first-order is that of Chapter 9, and @prop:kam-kapitza completes the section on the vibrating pivot in Chapter 4. N10 treats maps that preserve area in more depth: periodic orbits, the breaking of circles, and recurrence. With this chapter the volume ends where many questions of present research begin.
 
 ## Other books
 
