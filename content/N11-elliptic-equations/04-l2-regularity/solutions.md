@@ -34,7 +34,7 @@ title: Solutions
 1. The shift moves the flat side. The shifted function is not $0$ there, and for one sign of $h$ it is not defined near the flat side.
 2. $D\Phi^{-1} = \begin{pmatrix} 1 & 0 \\ -y_1 & 1 \end{pmatrix}$, so $\tilde A = \begin{pmatrix} 1 & -y_1 \\ -y_1 & 1 + y_1^2 \end{pmatrix}$. At $y_1 = 0$ it is the unit matrix.
 3. $\tilde A$ must be Lipschitz, and the chain rule for $u = w \circ \Phi^{-1}$ needs bounded second derivatives of $\Phi^{-1}$. A Lipschitz gradient of $\psi$ is enough for both.
-4. For all $\alpha < 1$, because $H^2(U) \subset C^{0,\alpha}(\bar U)$ in the plane.
+4. For all $\gamma < 1$, because $H^2(U) \subset C^{0,\gamma}(\bar U)$ in the plane.
 :::
 
 ::: answer chk:edq-classical
@@ -45,7 +45,7 @@ title: Solutions
 
 ::: answer chk:edq-corners
 1. The domain has the angle $\frac{3\pi}{2}$ at the corners of the hole. So the smallest exponent is $\frac23$. At the corners of the hexagon it is $\frac32$.
-2. For $\alpha \ge 1$ the gradient is bounded, and all $p$ are allowed. For $\alpha < 1$ we need $p(1 - \alpha) < 2$. The second derivatives have the size $r^{\alpha - 2}$, for $\alpha \ne 1$. For $\alpha < 2$ we need $p < \frac{2}{2 - \alpha}$.
+2. For $\alpha \ge 1$ the gradient is bounded, and all $p$ are allowed. For $\alpha < 1$ we need $p(1 - \alpha) < 2$. The second derivatives have the size $r^{\alpha - 2}$, for $\alpha \ne 1$. For $\alpha < 2$ we need $p < \frac{2}{2 - \alpha}$. For $\alpha \ge 2$ all $p$ are allowed.
 3. $\Delta v = -2n$, $|D^2 v|^2 = 4n$, $\partial_\nu v = -2$ and $H = n - 1$. With $|\partial B_1| = n |B_1|$ both sides are $4n^2 |B_1|$.
 4. The function $s$ does not vanish near the boundary of $S_\omega$. If we multiply it by $\eta$, the Laplacian is not $0$ any more. Moreover $\eta s \notin H^2$, and the identity needs $H_0^2$.
 :::
@@ -106,7 +106,7 @@ The example completes @thm:edq-interior-smooth: for $u \in H^3$ a Lipschitz coef
 $$ \lVert \nabla w \rVert^2 + \lVert w \rVert^2 = -\int_U f \, D_l^{-h} w \, dx \le \lVert f \rVert \, \lVert \partial_l w \rVert \le \lVert f \rVert \, \lVert \nabla w \rVert , $$
 where we used @eq:edq-easy. So $\lVert D_l^h \nabla u \rVert \le \lVert f \rVert$ for all $h$. By @prop:edq-quotients $\partial_l \nabla u \in L^2(U)$. It is the weak limit of the quotients, so its norm is at most $\lVert f \rVert$.
 
-*Part 2.* For test functions the equation says $-\Delta u + u = f$ in the weak sense. So $\partial_{nn} u = u - f - \sum_{l < n} \partial_{ll} u \in L^2(U)$, and $u \in H^2(U)$. Now let $v$ be the restriction of a function in $C_c^\infty(\mathbb{R}^n)$. By @cor:esb-green, with $\nu = -e_n$,
+*Part 2.* For test functions the equation says $-\Delta u + u = f$ in the weak sense. So $\partial_{nn} u = u - f - \sum_{l < n} \partial_{ll} u \in L^2(U)$, and $u \in H^2(U)$. Now let $v$ be the restriction of a function in $C_c^\infty(\mathbb{R}^n)$. By @cor:esb-green in a half-ball that contains the support of $v$, with $\nu = -e_n$ on the flat side,
 $$ \int_U f v \, dx = \int_U (\nabla u \cdot \nabla v + u v) \, dx = \int_U (-\Delta u + u) v \, dx - \int_{\partial U} v \, \partial_n u \, dS . $$
 So $\int_{\partial U} v \, \partial_n u \, dS = 0$ for all these $v$, and $\partial_n u = 0$ on $\partial U$.
 :::

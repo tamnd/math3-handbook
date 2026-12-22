@@ -20,7 +20,7 @@ $$ \lVert e \rVert^2 = \int_U \nabla z \cdot \nabla e \, dx = \int_U \nabla (z -
 Here $z_\mathcal{T} \in V_\mathcal{T}$ is the approximation of $z$, and we may subtract it because $\nabla e$ is orthogonal to $\nabla v$ for all $v \in V_\mathcal{T}$. The first part, applied to $z$ with the right side $e$, bounds the first factor by $C h \lVert e \rVert$. The second factor is at most $C h \lVert f \rVert$. Divide by $\lVert e \rVert$.
 :::
 
-This trick is the **Aubin-Nitsche duality**: the error becomes the right side of a new problem, and the regularity of the new solution gives one more factor $h$. The program never computes $z$. It appears only in the proof.
+This trick is the **Aubin-Nitsche duality**: the error becomes the right side of a new problem, and the regularity of the new solution gives one more factor $h$.
 
 ## In a domain with a corner
 
@@ -30,11 +30,11 @@ Let $U$ be the L-shaped domain, the square $(-1, 1)^2$ without its lower right q
 
 *A bound from above.* On a triangle of the size $h$ at the distance $r \ge h$ from the corner the gradient of the interpolation error is at most $C h |D^2 s|$, that is, $C h r^{\alpha - 2}$. The sum of the squares is at most
 $$ C h^2 \int_h^2 r^{2\alpha - 4} \, r \, dr \le C h^2 \, h^{2\alpha - 2} = C h^{2\alpha} . $$ {#eq:edq-mesh-sum}
-The triangles at the corner contribute at most $C h^{2\alpha}$ too, by scaling. So the order in the energy norm is $h^{2/3}$. In @eq:edq-duality both factors have this order now, because $z$ has the same corner function in it. This explains the order $h^{4/3}$ in $L^2$, which the program shows.
+The triangles at the corner contribute at most $C h^{2\alpha}$ too, by scaling. So the order in the energy norm is $h^{2/3}$. In @eq:edq-duality both factors have this order now, because $z$ has the same corner function in it. The error $e$ is not exactly $0$ on the outer sides, but $s$ is smooth there, and this adds only a term of the order $h^2$. This explains the order $h^{4/3}$ in $L^2$, which the program shows.
 
 ## Smaller triangles at the corner
 
-The integral in @eq:edq-mesh-sum shows the cure: near the corner we need smaller triangles. Let the vertices of a uniform mesh move toward the corner. A vertex at the distance $d$ goes to the distance $d^g$ on the same ray, with a number $g > 1$. The size of the triangles at the distance $r = d^g$ is then about $g h d^{g-1} = g h r^{1 - 1/g}$. With this size in place of $h$ the sum of the squares is at most
+The integral in @eq:edq-mesh-sum shows the cure: near the corner we need smaller triangles. Let the vertices of a uniform mesh move toward the corner. A vertex at the distance $d$ in the maximum norm goes to the distance $d^g$ on the same ray, with a number $g > 1$. The size of the triangles at the distance $r = d^g$ is then about $g h d^{g-1} = g h r^{1 - 1/g}$. With this size in place of $h$ the sum of the squares is at most
 $$ C h^2 \int_0^2 r^{2 - 2/g} \, r^{2\alpha - 4} \, r \, dr , $$ {#eq:edq-graded}
 and this is finite exactly for $\alpha > \frac1g$. So $g > \frac32$ is enough for the L-shaped domain, and $g = 2$ is a good choice (@fig:edq-lshape). The number of triangles does not change, and for a fixed $g$ the angles stay away from $0$. In our meshes with $g = 2$ the smallest angle is about $15$ degrees.
 
@@ -63,7 +63,7 @@ func Graded(m fem.Mesh, g float64) fem.Mesh {
 ```
 
 ::: example ex:edq-rates (Four orders)
-The program computes the errors for meshes with $m$ intervals on a side of length $1$. The orders are the logarithms to the base $2$ of the quotients of two errors.
+The program computes the errors for meshes with $m$ intervals on a side of length $1$. The integrals come from a quadrature rule, so the last digit can be wrong by $1$ or $2$. The orders are the logarithms to the base $2$ of the quotients of two errors.
 
 | $m$ | uniform, $L^2$ | order | energy | order | graded, $L^2$ | order | energy | order |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -80,7 +80,7 @@ The errors against $h = \frac1m$ on logarithmic scales. (a) In $L^2$, (b) in the
 :::
 
 ::: pitfall pit:edq-smooth-data (Smooth data and a slow method)
-In the L-shaped domain the errors are large although $f = 0$ and the solution is smooth everywhere except at one point. A bad point reduces the order in the whole domain: the function $z$ in @eq:edq-duality carries the error of the corner everywhere. Higher polynomials on the triangles do not help. They have the order $h^{2/3}$ too, because a polynomial cannot follow $r^{2/3}$ either.
+Higher polynomials on the triangles do not help. On uniform meshes they have the order $h^{2/3}$ in the energy norm too, because a polynomial cannot follow $r^{2/3}$ either.
 :::
 
 ::: check chk:edq-fem

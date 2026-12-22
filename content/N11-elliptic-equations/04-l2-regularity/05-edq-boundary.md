@@ -4,7 +4,7 @@ title: At the boundary
 
 ## A flat boundary
 
-Near $\partial U$ we cannot cut off. But the function has the boundary value $0$, and this helps. If the boundary is the plane $\{ y_n = 0 \}$, a shift along the plane keeps the boundary value. So the difference quotients in the directions $1, \dots, n - 1$ are still allowed. One second derivative is missing then, and the equation itself gives it.
+If the boundary is the plane $\{ y_n = 0 \}$, a shift along the plane keeps the boundary value. So the difference quotients in the directions $1, \dots, n - 1$ are still allowed. One second derivative is missing then, and the equation itself gives it.
 
 For $R > 0$ let $B_R^+ = \{ y \in \mathbb{R}^n : |y| < R, \ y_n > 0 \}$. We say that $w \in H^1(B_R^+)$ is *zero on the flat side* if $\zeta w \in H_0^1(B_R^+)$ for all $\zeta \in C_c^\infty(B_R)$.
 
@@ -23,12 +23,12 @@ Ellipticity with $\xi = e_n$ gives $\tilde a_{nn} \ge a_0$. So $\partial_{nn} w 
 
 *Induction.* Let $k \ge 1$, and let the lemma be true for $k - 1$ and all radii. Let $r < s < R$. Then $w \in H^{k+1}(B_s^+)$. For $l < n$ the function $w_l = \partial_l w$ is zero on the flat side. Indeed, for $\zeta \in C_c^\infty(B_s)$ the functions $\zeta D_l^h w$ are in $H_0^1(B_s^+)$ and bounded there, and they converge to $\zeta w_l$ in $L^2$. A subsequence converges weakly in $H_0^1(B_s^+)$, and its limit is $\zeta w_l$. As in @eq:edq-differentiated, $w_l$ is a weak solution of $-\operatorname{div}(\tilde A \nabla w_l) = g_l$ with $g_l \in H^{k-1}(B_s^+)$. So $w_l \in H^{k+1}(B_r^+)$.
 
-Hence all derivatives of $w$ of order $k + 2$ are in $L^2(B_r^+)$ if at least one of the directions is not $n$. Apply $\partial_n^k$ to @eq:edq-last. The right side contains only such derivatives, and derivatives of order at most $k + 1$. So $\partial_n^{k+2} w \in L^2(B_r^+)$. All steps come with bounds.
+Hence all derivatives of $w$ of order $k + 2$ are in $L^2(B_r^+)$ if at least one of the directions is not $n$. Apply $\partial_n^k$ to @eq:edq-last. The right side contains only $\partial_n^k g$, such derivatives, and derivatives of order at most $k + 1$. So $\partial_n^{k+2} w \in L^2(B_r^+)$. All steps come with bounds.
 :::
 
 ## A curved boundary
 
-Let $n \ge 2$. We say that $\partial U$ is *of class $C^m$*, $m \ge 1$, if the functions $\psi$ in @def:esb-lipschitz-domain can be chosen of class $C^m$. For such a chart the map
+Let $n \ge 2$; for $n = 1$ the equation itself gives $u''$. We say that $\partial U$ is *of class $C^m$*, $m \ge 1$, if the functions $\psi$ in @def:esb-lipschitz-domain can be chosen of class $C^m$. For such a chart the map
 $$ \Phi(y) = \big( y', \, y_n + \psi(y') \big) , \qquad \Phi^{-1}(x) = \big( x', \, x_n - \psi(x') \big) $$ {#eq:edq-flatten}
 is of class $C^m$ with its inverse, and it takes the half-space $\{ y_n > 0 \}$ to the set above the graph (@fig:edq-flatten). We say that $\Phi$ *flattens the boundary*. The determinant of $D\Phi$ is $1$.
 
@@ -38,12 +38,12 @@ Flattening the boundary. (a) The domain lies above the graph of $\psi$. The curv
 
 What happens to the equation? Let $u$ be a weak solution of $-\operatorname{div}(A \nabla u) = g$ near the boundary point, and let $w = u \circ \Phi$. By @prop:esb-change $\nabla w = D\Phi^T (\nabla u \circ \Phi)$. The same holds for a test function $v$ and $\tilde v = v \circ \Phi$. So
 $$ \int A \nabla u \cdot \nabla v \, dx = \int \tilde A \nabla w \cdot \nabla \tilde v \, dy , \qquad \tilde A = D\Phi^{-1} \, (A \circ \Phi) \, D\Phi^{-T} . $$ {#eq:edq-transformed}
-Thus $w$ solves an equation of the same kind with the right side $g \circ \Phi$. The new matrix is elliptic: $\tilde A \xi \cdot \xi \ge a_0 |D\Phi^{-T} \xi|^2 \ge c |\xi|^2$ with $c > 0$, because $D\Phi$ is bounded. Even for the Laplace operator $\tilde A$ is not constant. This is one reason to work with variable coefficients from the start.
+Thus $w$ solves an equation of the same kind with the right side $g \circ \Phi$. The new matrix is elliptic: $\tilde A \xi \cdot \xi \ge a_0 |D\Phi^{-T} \xi|^2 \ge c |\xi|^2$ with $c > 0$, because $D\Phi$ is bounded. It is bounded, because $D\Phi^{-1}$ is bounded too. Even for the Laplace operator $\tilde A$ is not constant. This is one reason to work with variable coefficients from the start.
 
 ::: theorem thm:edq-boundary (Regularity up to the boundary)
 Let $U \subset \mathbb{R}^n$ be bounded with a boundary of class $C^2$. Let $L$ be uniformly elliptic with bounded coefficients, let $A$ be Lipschitz on $U$, and let $f \in L^2(U)$. If $u \in H_0^1(U)$ is a weak solution of $Lu = f$, then $u \in H^2(U)$ and
 $$ \lVert u \rVert_{H^2(U)} \le C \big( \lVert f \rVert + \lVert u \rVert \big) , $$ {#eq:edq-global}
-where $C$ depends only on $U$ and the coefficients of $L$. If $L$ has no weak solution of $Lu = 0$ in $H_0^1(U)$ except $0$, then $\lVert u \rVert_{H^2(U)} \le C \lVert f \rVert$.
+where $C$ depends only on $U$ and the coefficients of $L$. If $u = 0$ is the only weak solution of $Lu = 0$ in $H_0^1(U)$, then $\lVert u \rVert_{H^2(U)} \le C \lVert f \rVert$.
 :::
 
 ::: proof
@@ -61,12 +61,12 @@ Let $k \ge 0$. Let $\partial U$ be of class $C^{k+2}$, let $a_{ij}$, $b_i$, $c$ 
 :::
 
 ::: proof
-Induction on $k$. The case $k = 0$ is @thm:edq-boundary. Let $k \ge 1$, and let the statement be true for $k - 1$. Then $u \in H^{k+1}(U)$, so $g = f - b \cdot \nabla u - cu \in H^k(U)$. The map $\Phi$ is of class $C^{k+2}$, so $\tilde A$ is of class $C^{k+1}$, and $g \circ \Phi \in H^k$. Use @lem:edq-half-ball at the boundary and @thm:edq-interior-smooth inside. The last sentence follows from @thm:esm-embedding.
+Induction on $k$. The case $k = 0$ is @thm:edq-boundary. Let $k \ge 1$, and let the statement be true for $k - 1$. Then $u \in H^{k+1}(U)$, so $g = f - b \cdot \nabla u - cu \in H^k(U)$. The map $\Phi$ is of class $C^{k+2}$, so $\tilde A$ is of class $C^{k+1}$, and $g \circ \Phi \in H^k$. Use @lem:edq-half-ball at the boundary and @thm:edq-interior-smooth inside. The proof of that theorem uses @eq:edq-interior in each step, so it gives a bound too. The last sentence follows from @thm:esm-embedding.
 :::
 
 ::: check chk:edq-boundary
 1. Why can we not use the difference quotient in the direction $n$ in the half-ball?
 2. Compute $\tilde A$ for $A = I$ in the plane with $\psi(y_1) = \frac12 y_1^2$. Is it the unit matrix at $y = 0$?
 3. The theorem asks for $\partial U$ of class $C^2$. Where is this used, and would $\psi$ with a Lipschitz gradient be enough?
-4. Let $U$ be a disc and $f \in L^2(U)$. For which $\alpha$ is $u \in C^{0,\alpha}(\bar U)$ certain?
+4. Let $U$ be a disc and $f \in L^2(U)$. For which $\gamma$ is $u \in C^{0,\gamma}(\bar U)$ certain?
 :::

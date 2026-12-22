@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.02pt" height="131.38pt" viewBox="0 0 359.02 131.38">
 <!-- figure n11-edq-quotient from figs/N11/n11-edq-quotient.py, function draw; fig:edq-quotient -->
-<metadata id="m3-figure">{"name": "n11-edq-quotient", "source": "figs/N11/n11-edq-quotient.py", "function": "draw", "labels": ["fig:edq-quotient"], "sha256": "9f905bc3ba9ebca817e7c67a658171aa16f1b0f41b1a6ba46e1f75a6f67b6b15", "alt": "Two panels over x from -0.6 to 0.6. (a) Three curves are -1 on the left and 1 on the right, and rise along a straight segment that ends at x = 0 and starts at -0.4, -0.2 and -0.1. (b) Three rectangles end at x = 0. They have the widths 0.4, 0.2 and 0.1 and the heights 2.5, 5 and 10."}</metadata>
+<metadata id="m3-figure">{"name": "n11-edq-quotient", "source": "figs/N11/n11-edq-quotient.py", "function": "draw", "labels": ["fig:edq-quotient"], "sha256": "4da28c4863a0de1a54710cacc08a37cb7b9f135a8a13f2a00038623af5057fcb", "alt": "Two panels over x from -0.6 to 0.6. (a) Three curves are -1 on the left and 1 on the right, and rise along a straight segment that ends at x = 0 and starts at -0.4, -0.2 and -0.1. (b) Three rectangles end at x = 0. They have the widths 0.4, 0.2 and 0.1 and the heights 2.5, 5 and 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -115,17 +115,17 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="8.966" y="25.196"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 66.74 36.21 L 43.14 36.21 C 42.59 36.21 42.14 36.65 42.14 37.2 L 42.14 43.82 C 42.14 44.37 42.59 44.81 43.14 44.81 L 66.74 44.81 C 67.29 44.81 67.73 44.37 67.73 43.82 L 67.73 37.2 C 67.73 36.65 67.29 36.21 66.74 36.21 Z M 66.74 36.21 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 60.23 36.21 L 36.62 36.21 C 36.07 36.21 35.63 36.65 35.63 37.2 L 35.63 43.82 C 35.63 44.37 36.07 44.81 36.62 44.81 L 60.23 44.81 C 60.77 44.81 61.22 44.37 61.22 43.82 L 61.22 37.2 C 61.22 36.65 60.77 36.21 60.23 36.21 Z M 60.23 36.21 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="43.634" y="43.231"/>
+<use xlink:href="#glyph-2-5" x="37.116" y="43.231"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="49.774" y="43.231"/>
+<use xlink:href="#glyph-2-6" x="43.256" y="43.231"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="57.119" y="43.231"/>
-<use xlink:href="#glyph-2-2" x="60.808" y="43.231"/>
-<use xlink:href="#glyph-2-3" x="62.553" y="43.231"/>
+<use xlink:href="#glyph-2-1" x="50.602" y="43.231"/>
+<use xlink:href="#glyph-2-2" x="54.29" y="43.231"/>
+<use xlink:href="#glyph-2-3" x="56.036" y="43.231"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="80.794" y="123.656"/>

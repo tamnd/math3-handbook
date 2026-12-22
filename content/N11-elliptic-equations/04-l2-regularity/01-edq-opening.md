@@ -26,7 +26,7 @@ The temperature $u$ of @ex:ewk-wall solves $-(A u')' = 0$ on $(0, 1)$, with $A =
 In general $u' = \frac{q}{A}$ with a constant $q$. So $u' \in H^1(0, 1)$ if $A$ is Lipschitz, since then $\frac1A$ is Lipschitz too (@prop:esb-lipschitz). The derivative of $u$ is as smooth as $A$ and not smoother.
 :::
 
-So a condition on the coefficients is necessary. The theorem of @sec:edq-interior asks for Lipschitz coefficients. Chapters 6, 7 and 9 ask for less and get less: for Hölder continuous $A$ the gradient is Hölder continuous, and for measurable $A$ the function $u$ is Hölder continuous.
+So a condition on the coefficients is necessary. The theorem of @sec:edq-interior asks for Lipschitz coefficients.
 
 ## The plan of the proof
 

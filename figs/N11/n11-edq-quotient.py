@@ -35,7 +35,7 @@ def draw(one, two):
     for h, color, dash in HS:
         one.path([(-0.6, -1), (-h, -1), (0, 1), (0.6, 1)], color=color, width=1.2, dash=dash)
     one.segment((-0.6, 0), (0.6, 0), color="muted", width=0.5, dash="dotted")
-    one.label((-0.25, 0.45), "h = 0.4", pos="center", size="footnotesize", halo=True)
+    one.label((-0.31, 0.45), "h = 0.4", pos="center", size="footnotesize", halo=True)
     two.axes(-0.6, 0.6, 0, 10.5, xlabel="x", ylabel="D^h s", xticks=[-0.4, -0.2, 0, 0.4], yticks=[],
              origin=(-0.6, 0), over=0.4)
     for h, color, dash in HS:

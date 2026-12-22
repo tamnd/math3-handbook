@@ -32,7 +32,7 @@ so the third term has the same bound. Together $a_0 E \le C \sqrt F (\sqrt E + \
 *The equation.* The field $A \nabla u$ has weak derivatives in $L^2(V)$ by the product rule. (Approximate $\nabla u$ by smooth functions.) So for $\varphi \in C_c^\infty(V)$ the weak equation is $\int (-\operatorname{div}(A \nabla u) - g) \, \varphi \, dx = 0$, and this gives @eq:edq-pointwise.
 :::
 
-The step from $E \le C \sqrt F (\sqrt E + \sqrt F)$ to $E \le C F$ is worth a second look. The unknown second derivatives appear on both sides, but on the right only to the first power. This is where ellipticity enters. For the wave equation the quadratic form of $\nabla w$ has no sign, and the argument stops at once. It must stop, because solutions of the wave equation carry corners along forever.
+Ellipticity gave the bound $a_0 E$ on the left side. For the wave equation the quadratic form of $\nabla w$ has no sign, and the argument stops at once. It must stop, because solutions of the wave equation carry corners along forever.
 
 ## Repeat the step
 

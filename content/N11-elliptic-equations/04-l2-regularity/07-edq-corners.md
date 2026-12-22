@@ -36,7 +36,7 @@ The corner function. (a) Level lines of $s = r^{2/3} \sin \frac{2\theta}{3}$ at 
 :::
 
 ::: example ex:edq-l-shape (The L-shaped domain and the slit)
-At the inner corner of an L-shaped domain $\omega = \frac{3\pi}{2}$, so $\alpha = \frac23$ and $|\nabla s| = \frac23 r^{-1/3}$. In an elastic body such a gradient is a stress. It is infinite at the corner, and so an inner corner of a machine part is rounded.
+At the inner corner of an L-shaped domain $\omega = \frac{3\pi}{2}$, so $\alpha = \frac23$ and $|\nabla s| = \frac23 r^{-1/3}$. In an elastic body such a gradient is a stress, and so an inner corner of a machine part is rounded.
 
 The worst angle is $\omega = 2\pi$. Then $U$ is a disc without a radius, and $s = r^{1/2} \sin \frac\theta2$ has a gradient of the size $\frac12 r^{-1/2}$. This is the law for the stress at the tip of a crack. The slit disc is not a Lipschitz domain, but the weak solution exists there too, because @thm:ewk-existence asks only for a bounded open set.
 :::
@@ -83,13 +83,11 @@ For $\omega = \frac{3\pi}{2}$ the program gives:
 | energy in the ring | $0.9474$ | $0.3760$ | $0.1492$ | $0.0592$ | $0.397 = 2^{-4/3}$ |
 | $\int \lvert D^2 s \rvert^2 \, dx$ in the ring | $0.4101$ | $0.6509$ | $1.0333$ | $1.6402$ | $1.587 = 2^{2/3}$ |
 
-The energies are a convergent series with the sum $\frac\pi2$. The second derivatives are a divergent one.
-
-There is also a positive theorem. In a polygon the solution for $f \in L^2(U)$ is a function in $H^2(U)$ plus a combination $\sum_j c_j \eta_j s_j$ with one term for each corner with $\omega_j > \pi$. So the corner functions are the only thing that can go wrong. We do not prove this, and we do not use it. The proof is in [@grisvard1985, Chapter 4], and @exr:edq-polygon asks for its first step.
+There is also a positive theorem. In a polygon the solution for $f \in L^2(U)$ is a function in $H^2(U)$ plus a combination $\sum_j c_j \eta_j s_j$ with one term for each corner with $\omega_j > \pi$. The proof is in [@grisvard1985, Chapter 4], and @exr:edq-polygon asks for its first step.
 
 ## Convex domains
 
-In a convex polygon all angles are smaller than $\pi$, and all exponents $\alpha$ are larger than $1$ (@fig:edq-convex). The corners do no harm then. We prove much more: convexity is enough, for any shape and any dimension. The proof does not look at the corners. It uses an identity for smooth domains, where the shape of the boundary enters with a sign.
+In a convex polygon all exponents $\alpha$ are larger than $1$ (@fig:edq-convex). Convexity is enough, for any shape and any dimension.
 
 ::: figure fig:edq-convex {fig=n11-edq-convex width=0.62}
 The exponent $\alpha = \frac\pi\omega$ of the corner function against the angle $\omega$. Above the line $\alpha = 1$ the function is in $H^2$. This is so for the angles smaller than $\pi$, the angles of convex polygons. The points mark the square, the inner corner of the L-shaped domain and the slit.

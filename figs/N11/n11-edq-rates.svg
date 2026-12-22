@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.26pt" height="162.03pt" viewBox="0 0 357.26 162.03">
-<!-- figure n11-edq-rates from figs/N11/n11-edq-rates.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-edq-rates", "source": "figs/N11/n11-edq-rates.py", "function": "draw", "labels": [], "sha256": "684664969e16244f57ddb2ec414f66a4abe7ceb4c71d4d22b65553291cb2c7b1", "alt": "Two panels with logarithmic axes; h goes from 1/64 to 1/4. In each panel three rows of five marks lie close to dashed lines. (a) Errors in L^2 between 0.00005 and 0.1. The dots and the squares follow steep parallel lines, and the circles a less steep line that crosses above the squares. (b) Energy errors between 0.01 and 1 with the same order of the marks."}</metadata>
+<!-- figure n11-edq-rates from figs/N11/n11-edq-rates.py, function draw; fig:edq-rates -->
+<metadata id="m3-figure">{"name": "n11-edq-rates", "source": "figs/N11/n11-edq-rates.py", "function": "draw", "labels": ["fig:edq-rates"], "sha256": "1a8a23a2a21b94f8edf09f5531dd72fd21fbba9f30d9bfefcf9281f7bad39a77", "alt": "Two panels with logarithmic axes; h goes from 1/64 to 1/4. In each panel three rows of five marks lie close to dashed lines. (a) Errors in L^2 between 0.00005 and 0.1. The dots and the squares follow steep parallel lines, and the circles a less steep line. It lies above the squares and crosses the line of the dots near h = 1/40. (b) Energy errors between 0.01 and 1. The dots are highest, then the circles, then the squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

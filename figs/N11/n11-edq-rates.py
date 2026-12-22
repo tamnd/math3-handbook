@@ -22,8 +22,8 @@ for DATA, WANT in SLOPES:
 
 ALT = ("Two panels with logarithmic axes; h goes from 1/64 to 1/4. In each panel three rows of five marks lie close "
        "to dashed lines. (a) Errors in L^2 between 0.00005 and 0.1. The dots and the squares follow steep parallel "
-       "lines, and the circles a less steep line that crosses above the squares. (b) Energy errors between 0.01 and 1"
-       " with the same order of the marks.")
+       "lines, and the circles a less steep line. It lies above the squares and crosses the line of the dots near "
+       "h = 1/40. (b) Energy errors between 0.01 and 1. The dots are highest, then the circles, then the squares.")
 
 
 @figure("n11-edq-rates", size=(FULL * 0.95, 2.3), panels=2, share=False, aspect="auto", alt=ALT)

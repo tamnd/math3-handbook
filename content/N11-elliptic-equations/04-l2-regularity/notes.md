@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-In 1900 Hilbert asked, in Problem 19 of his famous list, whether the solutions of regular variational problems are always analytic. This made regularity a subject of its own. For the Laplace operator Weyl gave the first statement on weak solutions in 1940 [@weyl1940]. Friedrichs showed how to smooth a weak solution of an equation with variable coefficients by averages over a small kernel [@friedrichs1944].
+In 1900 Hilbert asked, in Problem 19 of his famous list [@hilbert1902b], whether the solutions of regular variational problems are always analytic. This made regularity a subject of its own. For the Laplace operator Weyl gave the first statement on weak solutions in 1940 [@weyl1940]. Friedrichs showed how to smooth a weak solution of an equation with variable coefficients by averages over a small kernel [@friedrichs1944].
 
 Difference quotients in place of averages made the proofs short. Nirenberg used them in 1955 for equations of any even order, inside and at the boundary [@nirenberg1955]. His proof is still the standard one, and this chapter follows it. The inequality of @prop:edq-caccioppoli is named after a paper of Caccioppoli from 1951 [@caccioppoli1951].
 

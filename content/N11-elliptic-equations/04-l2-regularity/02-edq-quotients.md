@@ -11,7 +11,7 @@ It is defined where both points are in the domain of $u$. The function $u$ needs
 ::: lemma lem:edq-rules (Rules for difference quotients)
 1. $D_k^h (uv) = u^h \, D_k^h v + v \, D_k^h u$.
 2. If $u$ has the weak derivative $\partial_i u$, then $\partial_i (D_k^h u) = D_k^h (\partial_i u)$ where the quotients are defined.
-3. Let $u \in L^p(U)$ and $v \in L^{p'}(U)$, let $v = 0$ outside a compact set $K \subset U$, and let $0 < |h| < \operatorname{dist}(K, \partial U)$. Extend $v$ by $0$. Then
+3. Let $1 \le p \le \infty$, $u \in L^p(U)$ and $v \in L^{p'}(U)$, let $v = 0$ outside a compact set $K \subset U$, and let $0 < |h| < \operatorname{dist}(K, \partial U)$. Extend $v$ by $0$. Then
 $$ \int_U u \, D_k^h v \, dx = -\int_U v \, D_k^{-h} u \, dx . $$ {#eq:edq-parts}
 :::
 
@@ -57,7 +57,7 @@ For $p > 1$ this is not bounded, and indeed $s \notin W^{1,p}$. For $p = 1$ it i
 Difference quotients with the steps $h = 0.4$, $0.2$ and $0.1$. (a) For $|x|$ they stay between $-1$ and $1$ and converge to the sign. (b) For a step they are rectangles of the height $\frac1h$ and the width $h$. The area is always $1$.
 :::
 
-For $p = \infty$ part 2 is true: a function whose difference quotients are bounded in all directions is Lipschitz on each ball in $U$, and @prop:esb-lipschitz applies.
+For $p = \infty$ part 2 is true: a function whose difference quotients are bounded in all directions is equal almost everywhere to a Lipschitz function on each ball in $U$, and @prop:esb-lipschitz applies.
 
 ::: pitfall pit:edq-one-sequence (A bound that depends on the set)
 In part 2 the constant $K$ must not depend on $V$. If the bound depends on $V$, we get $\partial_k u \in L^p(V)$ for each $V \Subset U$, and nothing about the behavior near $\partial U$. The function $\log x$ on $(0, 1)$ is an example with $p = 2$: its difference quotients are bounded on each interval $(\delta, 1 - \delta)$.
