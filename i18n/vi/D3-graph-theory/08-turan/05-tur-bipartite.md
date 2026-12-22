@@ -1,7 +1,7 @@
 ---
 title: "Các đồ thị hai phía bị cấm"
 source: content/D3-graph-theory/08-turan/05-tur-bipartite.md
-source_hash: "d551e8a7"
+source_hash: "56a0b87b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Mọi đồ thị hai phía $H$ là một đồ thị con của một $K_{s,t}$ 
 Phép đếm hai cách với $s = 2$ và $t = 3$. (a) Một đỉnh bậc 4 là tâm của $\binom{4}{2} = 6$ hình sao $K_{1,2}$. (b) Một tập $\{x, y\}$ là tập lá của một hình sao ứng với mỗi láng giềng chung của $x$ và $y$. Khi không có $K_{2,3}$, có nhiều nhất hai láng giềng chung như vậy.
 :::
 
-::: theorem thm:tur-kst (Chặn Kővári-Sós-Turán)
+::: theorem thm:tur-kst (Chặn Kővári-Sós-Turán) {lean="none: Mathlib defines the Zarankiewicz numbers but does not have the Kővári-Sós-Turán bound; the proof is long"}
 Cho $1 \le s \le t$. Khi đó
 $$ \operatorname{ex}(n, K_{s,t}) \le \frac{1}{2} (t - 1)^{1/s}\, n^{2 - 1/s} + \frac{(s - 1)\, n}{2} . $$
 :::
@@ -50,7 +50,7 @@ Một điểm $x$ với $x \cdot x = 0$ sẽ kề với chính nó, và ta bỏ 
 Đồ thị cực $\operatorname{ER}_3$, với mỗi điểm được đặt tên bằng tọa độ của nó. Nó có 13 đỉnh và 24 cạnh. Bốn đỉnh rỗng là các điểm tuyệt đối, có bậc 3; các đỉnh còn lại có bậc 4. Không có hai đỉnh nào có hai láng giềng chung.
 :::
 
-::: theorem thm:tur-polarity (Đồ thị cực)
+::: theorem thm:tur-polarity (Đồ thị cực) {lean="none: needs the projective plane over ZMod p and counts of its points; the proof is long"}
 Cho $p$ là một số nguyên tố.
 
 1. $\operatorname{ER}_p$ có $p + 1$ đỉnh bậc $p$ và $p^2$ đỉnh bậc $p + 1$, nên nó có $\frac{1}{2} p (p + 1)^2$ cạnh.
@@ -76,7 +76,7 @@ for i, x := range pts {
 
 Phép kiểm thử kiểm tra cả hai phần của @thm:tur-polarity với $p = 2, 3, 5, 7, 11, 13$, bằng cách đếm láng giềng chung trên mọi cặp đỉnh.
 
-::: theorem thm:tur-c4 (Bậc của $\operatorname{ex}(n, C_4)$)
+::: theorem thm:tur-c4 (Bậc của $\operatorname{ex}(n, C_4)$) {lean="none: an asymptotic result that needs the polarity graphs and primes in short intervals"}
 Khi $n \to \infty$, $\operatorname{ex}(n, C_4) = \left(\frac{1}{2} + o(1)\right) n^{3/2}$.
 :::
 

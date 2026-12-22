@@ -13,7 +13,7 @@ Let $G$ be a graph with no isolated vertices. An **edge cover** of $G$ is a set 
 
 A graph with an isolated vertex has no edge cover, so the definition excludes it. An edge covers two vertices, so $\beta'(G) \ge n/2$, with equality exactly when $G$ has a perfect matching. The four numbers $\alpha$, $\beta$, $\nu$ and $\beta'$ come in two pairs, one for vertices and one for edges.
 
-::: theorem thm:gmat-gallai-identities (Gallai's identities)
+::: theorem thm:gmat-gallai-identities (Gallai's identities) {lean="none: Mathlib has the first identity as `isIndepSet_compl_iff_isVertexCover`, but has no matching number or edge cover number for the second"}
 For every graph $G$ with $n$ vertices,
 $$ \alpha(G) + \beta(G) = n . $$
 If $G$ has no isolated vertices, then also
@@ -36,7 +36,7 @@ A maximum matching $\{05, 26, 34\}$ misses only the vertex 1. The added edge $12
 
 In a bipartite graph Kőnig's theorem joins the two pairs.
 
-::: proposition prop:gmat-konig-edge-cover (Kőnig's theorem for edge covers)
+::: proposition prop:gmat-konig-edge-cover (Kőnig's theorem for edge covers) {lean="none: rests on the Gallai identities and Kőnig's theorem for matchings"}
 If $G$ is bipartite and has no isolated vertices, then $\alpha(G) = \beta'(G)$.
 :::
 

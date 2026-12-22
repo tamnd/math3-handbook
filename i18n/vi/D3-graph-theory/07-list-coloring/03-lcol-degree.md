@@ -1,7 +1,7 @@
 ---
 title: "Danh sách dài bằng bậc"
 source: content/D3-graph-theory/07-list-coloring/03-lcol-degree.md
-source_hash: "3d77051f"
+source_hash: "405553c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Tô màu tham lam cần một danh sách kích thước $d(v) + 1$ tại mỗi �
 
 Một đồ thị $G$ là [chọn được theo bậc]{.idx} nếu $G$ là $L$-tô màu được với mọi phép gán danh sách $L$ có $|L(v)| \ge d(v)$ với mọi $v$. Kết quả đầu tiên nói rằng chỉ cần một đỉnh có danh sách dài hơn là đủ.
 
-::: lemma lem:lcol-slack (Một danh sách dài là đủ)
+::: lemma lem:lcol-slack (Một danh sách dài là đủ) {lean="none: Mathlib has no list coloring; the induction is long"}
 Cho $G$ là một đồ thị liên thông, và cho $L$ là một phép gán danh sách với $|L(v)| \ge d(v)$ với mọi $v$ và $|L(r)| > d(r)$ với một đỉnh $r$ nào đó. Khi đó $G$ là $L$-tô màu được.
 :::
 
@@ -27,7 +27,7 @@ Sắp xếp các đỉnh theo khoảng cách tới $r$ giảm dần, sao cho $r$
 
 Có hai loại đồ thị không chọn được theo bậc. Trong đồ thị đầy đủ $K_n$, các danh sách $\{1, \dots, n - 1\}$ có kích thước $d(v) = n - 1$, và $K_n$ không có cách tô màu nào bằng $n - 1$ màu. Trong một chu trình lẻ, các danh sách $\{1, 2\}$ có kích thước $d(v) = 2$, và một chu trình lẻ không 2-tô màu được. Nhắc lại từ Chương 5 rằng một cây Gallai là một đồ thị liên thông trong đó mọi khối là đồ thị đầy đủ hoặc một chu trình lẻ.
 
-::: theorem thm:lcol-degree-choosable (Các đồ thị chọn được theo bậc)
+::: theorem thm:lcol-degree-choosable (Các đồ thị chọn được theo bậc) {lean="none: needs Gallai trees and list coloring; the proof is long"}
 Một đồ thị liên thông là chọn được theo bậc khi và chỉ khi nó không phải là một cây Gallai. Đặc biệt, một đồ thị 2-liên thông không đầy đủ và không phải là chu trình lẻ thì chọn được theo bậc.
 :::
 
@@ -43,7 +43,7 @@ Tiếp theo giả sử $L(u) = L(v)$ với mọi cạnh $uv$. Vì $G$ liên thô
 
 Chứng minh tách theo các danh sách. Các danh sách khác nhau dọc theo một cạnh nào đó cho một đỉnh còn dư chỗ. Các danh sách trùng nhau ở mọi nơi là một bảng màu duy nhất, và định lý Brooks đảm nhận phần còn lại. Dạng danh sách của định lý Brooks suy ra từ định lý này.
 
-::: corollary cor:lcol-list-brooks (Định lý Brooks cho danh sách)
+::: corollary cor:lcol-list-brooks (Định lý Brooks cho danh sách) {lean="none: rests on thm:lcol-degree-choosable"}
 Cho $G$ là một đồ thị liên thông không đầy đủ và không phải là chu trình lẻ. Khi đó $\operatorname{ch}(G) \le \Delta(G)$.
 :::
 
