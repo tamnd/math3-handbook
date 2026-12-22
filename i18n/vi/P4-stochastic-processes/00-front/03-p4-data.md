@@ -1,7 +1,7 @@
 ---
 title: Dữ liệu của cuốn sách này
 source: content/P4-stochastic-processes/00-front/03-p4-data.md
-source_hash: "80cbf5b3"
+source_hash: "69a5dece"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,4 +74,4 @@ Giấy phép: tệp nói rằng dữ liệu được cung cấp tự do cho côn
 
 Đôi khi một định lý cần một sự thật đã biết: một hàng đợi với các cường độ đã biết, một xích với một phân phối dừng đã biết, hoặc một quỹ đạo Brown. Khi đó cuốn sách dùng dữ liệu mô phỏng. Chương 1 mô phỏng các lần tung đồng xu và một bước ngẫu nhiên Gauss. Các Chương 2 và 3 mô phỏng các bước ngẫu nhiên và các hàng đợi, Chương 4 xáo các bộ bài, và các Chương 5 đến 8 mô phỏng các quá trình điểm, các hàng đợi, các lần đổi mới và các quá trình phân nhánh. Các Chương 9 đến 13 mô phỏng các quá trình Gauss, các quỹ đạo Brown và các bước ngẫu nhiên dài.
 
-Văn bản, chú thích hình và chương trình đều gọi các dữ liệu này là dữ liệu mô phỏng, và mỗi lần chạy cố định hạt giống của nó, nên nó cho cùng các con số mỗi lần. Một chương trình Go nhận một hạt giống và dựng bộ sinh của nó bằng `rand.New(rand.NewPCG(seed, 2026))` từ gói `math/rand/v2`, như trong P3. Một chương trình vẽ hình vẽ bằng `numpy.random.default_rng(seed)`. Văn bản ghi hạt giống và số lần chạy, và các phép thử của mỗi gói kiểm tra các con số mà văn bản in ra.
+Văn bản, chú thích hình và chương trình đều gọi các dữ liệu này là dữ liệu mô phỏng, và mỗi lần chạy cố định hạt giống của nó, nên nó cho cùng các con số mỗi lần. Một chương trình Go nhận một hạt giống và dựng bộ sinh của nó bằng `rand.New(rand.NewPCG(seed, 2026))` từ gói `math/rand/v2`, như trong P3. Một chương trình vẽ hình vẽ bằng `numpy.random.default_rng(seed)`. Vì vậy các mẫu trong một hình khác với các mẫu của một ví dụ Go có cùng hạt giống. Văn bản ghi hạt giống và số lần chạy, và các phép thử của mỗi gói kiểm tra các con số mà văn bản in ra.

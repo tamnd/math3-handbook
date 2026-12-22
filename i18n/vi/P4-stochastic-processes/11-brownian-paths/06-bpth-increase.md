@@ -1,7 +1,7 @@
 ---
 title: Các điểm tăng
 source: content/P4-stochastic-processes/11-brownian-paths/06-bpth-increase.md
-source_hash: "a644d59b"
+source_hash: "0563b0e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Phép thử Go mô phỏng $10\,000$ bước ngẫu nhiên với các bước ch
 Cột thứ ba khớp với @lem:bpth-one-on-average. Cột cuối tăng theo $\log n$, như ý tưởng thứ hai nói, và tỉ lệ giảm. Tỉ lệ giảm chậm: $\log n$ tăng gấp ba từ hàng đầu đến hàng cuối, còn tỉ lệ chỉ giảm còn khoảng một nửa. Vậy một mô phỏng trên một lưới không thể cho thấy $B$ không có điểm tăng.
 :::
 
-@fig:bpth-increase cho thấy một điểm tăng trên một lưới thô bị mất đi trên một lưới mịn hơn. Theo bảng trong @ex:bpth-increase-count, khoảng một phần ba số bước ngẫu nhiên gồm $2^4$ bước có một điểm như vậy.
+@fig:bpth-increase cho thấy một điểm tăng trên một lưới thô bị mất đi trên một lưới mịn hơn.
 
 ::: figure fig:bpth-increase {fig=p4-bpth-increase width=1.0 panels=2}
 Một quỹ đạo mô phỏng từ hạt giống numpy $1617$ trên $[0, 1]$. (a) Trên lưới với bước lưới $2^{-5}$, thời điểm được đánh dấu $0.5625$ là một điểm tăng của $33$ giá trị. Không giá trị nào trước đó cao hơn, và không giá trị nào sau đó thấp hơn. (b) Trên lưới với bước lưới $2^{-12}$, nó không còn là điểm tăng. Ở các đoạn tô đậm, quỹ đạo nằm trên mức nét đứt trước thời điểm được đánh dấu và nằm dưới mức đó sau thời điểm này. Lưới mịn hơn này không có điểm tăng nào.

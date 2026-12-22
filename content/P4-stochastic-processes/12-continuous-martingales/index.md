@@ -10,8 +10,6 @@ Most of the theory passes from P3 to continuous time by a limit over dyadic grid
 The plan of the chapter. The upper row has the tools and the lower row the results on Brownian motion. An arrow means "is used for". The strong Markov property needs from the other tools only the stopping times of @sec:ctm-filtrations. The proof that Brownian motion tends to infinity for $d \ge 3$ in @sec:ctm-dynkin also uses the strong Markov property.
 :::
 
-The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy.
-
 ## Goals
 
 After this chapter you can:

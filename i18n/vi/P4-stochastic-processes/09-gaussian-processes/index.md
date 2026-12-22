@@ -1,7 +1,7 @@
 ---
 title: Quá trình Gauss
 source: content/P4-stochastic-processes/09-gaussian-processes/index.md
-source_hash: "dbb1759f"
+source_hash: "520ac527"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các trung bình tháng ở Mauna Loa, tính bằng phần triệu (ppm), từ t
 
 Một quá trình Gauss trả lời bằng một phân phối trên các đường cong. Kỳ vọng và hiệp phương sai của nó xác định nó, và phân phối khi biết một số giá trị được suy ra bằng đại số tuyến tính.
 
-Các ví dụ Go nêu một hạt giống $s$ cho bộ sinh `rand.New(rand.NewPCG(s, 2026))` của Go. Chuỗi số liệu ở Mauna Loa là dữ liệu đo thật. Mọi quỹ đạo trong các hình khác đều là mô phỏng.
+Chuỗi số liệu ở Mauna Loa là dữ liệu đo thật. Mọi quỹ đạo trong các hình khác đều là mô phỏng.
 
 ## Mục tiêu
 

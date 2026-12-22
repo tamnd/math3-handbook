@@ -1,7 +1,7 @@
 ---
 title: "Từ điển, spark và độ kết hợp"
 source: content/C6-signal-processing/09-sparse-representations/04-sprs-dictionary.md
-source_hash: "d79a5549"
+source_hash: "9ebda5b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \text{cực tiểu hóa } \lVert x \rVert_0 \quad \text{với ràng buộc} \
 
 Các cột của một từ điển còn được gọi là các *nguyên tử* của nó. Với $N > m$, không gian null của $A$ có số chiều $N - m > 0$, nên mỗi $y$ có vô số biểu diễn. Chẳng hạn, với các cột $(1, 0)$, $(0, 1)$ và $\frac{1}{\sqrt2}(1, 1)$, vectơ $(2, 2)$ có các biểu diễn $(2, 2, 0)$ và $(0, 0, 2\sqrt2)$, cùng nhiều biểu diễn khác. Biểu diễn thứ hai là thưa nhất.
 
-Theo ngôn ngữ của Mục 6.4, một từ điển là một khung. Khung đối ngẫu chính tắc của nó cho biểu diễn có chuẩn Euclid nhỏ nhất, và biểu diễn này hiếm khi thưa.
+Theo ngôn ngữ của @sec:tfrq-frames, một từ điển là một khung. Khung đối ngẫu chính tắc của nó cho biểu diễn có chuẩn Euclid nhỏ nhất, và biểu diễn này hiếm khi thưa.
 
 ## Khi nào một biểu diễn thưa là duy nhất?
 
@@ -81,7 +81,7 @@ Cận này có thể đạt được (@exr:sprs-three-vectors). Với $m = 64$ v
 ::: example ex:sprs-spikes-cosines (Xung và côsin)
 Cho các cột là các vectơ đơn vị $e_0, \dots, e_{m-1}$ của $\mathbb{R}^m$ và các vectơ
 $$ c_k(n) = \sqrt{\tfrac2m} \cos\!\Big( \frac{\pi k (n + \frac12)}{m} \Big) \quad (1 \le k < m) , \qquad c_0(n) = \tfrac{1}{\sqrt m} . $$ {#eq:sprs-cosines}
-Các vectơ $c_k$ lập thành một cơ sở trực chuẩn của $\mathbb{R}^m$, cơ sở côsin mà Mục 8.7 dùng cho các bức ảnh. Cho $m$ là một lũy thừa của $2$. Khi đó tích vô hướng lớn nhất là $\mu = \sqrt{\frac2m} \cos \frac{\pi}{2m}$, đạt tại $n = 0$ và $k = 1$ cùng một số chỗ khác. @fig:sprs-coherence cho thấy trường hợp $m = 16$, với $\mu = 0.35185$.
+Các vectơ $c_k$ lập thành một cơ sở trực chuẩn của $\mathbb{R}^m$, cơ sở côsin mà @sec:imgp-jpeg dùng cho các bức ảnh. Cho $m$ là một lũy thừa của $2$. Khi đó tích vô hướng lớn nhất là $\mu = \sqrt{\frac2m} \cos \frac{\pi}{2m}$, đạt tại $n = 0$ và $k = 1$ cùng một số chỗ khác. @fig:sprs-coherence cho thấy trường hợp $m = 16$, với $\mu = 0.35185$.
 
 Với $m = 64$, $\mu = 0.17672$ và $\frac12 (1 + \frac1\mu) = 3.33$. Vậy một biểu diễn có nhiều nhất $3$ thành phần khác không là biểu diễn thưa nhất duy nhất.
 :::
