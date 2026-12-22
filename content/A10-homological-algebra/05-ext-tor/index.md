@@ -2,9 +2,13 @@
 title: Ext, Tor and extensions
 ---
 
-Two functors appear in every part of algebra: the tensor product and $\operatorname{Hom}$. Each one loses something in a short exact sequence. This chapter names the losses, Tor and Ext, computes them, and explains what they count.
+Two functors appear in every part of algebra: the tensor product and $\operatorname{Hom}$. Each one loses something in a short exact sequence. @fig:exto-opening shows both losses for $0 \to \mathbb{Z} \xrightarrow{6} \mathbb{Z} \to \mathbb{Z}/6 \to 0$ and the group $\mathbb{Z}/4$. This chapter computes the losses, Tor and Ext, and explains what they count.
 
-Tor measures torsion and tests flatness. $\operatorname{Ext}^1$ is the group of all ways to build a module from two given ones, and $\operatorname{Ext}^n$ does the same for exact sequences with $n$ inner terms. Then the two functors go to work. They show that every module over a polynomial ring in $n$ variables has a free resolution of length at most $n$. They also show how the homology of a complex changes with new coefficients.
+::: figure fig:exto-opening {fig=a10-exto-opening width=0.95}
+The two losses. Left: multiplication by $6$ on $\mathbb{Z}/4$, with the colored kernel. Right: the homomorphism $g\colon \mathbb{Z}/4 \to \mathbb{Z}/6$ has no lift to $\mathbb{Z}$, since $4y = 0$ forces $y = 0$.
+:::
+
+Tor measures torsion and tests flatness. $\operatorname{Ext}^1$ is the group of all ways to build a module from two given ones, and $\operatorname{Ext}^n$ does the same for exact sequences with $n$ inner terms. With both we prove that every module over a polynomial ring in $n$ variables has a resolution of length at most $n$, and we find the homology of a complex with new coefficients.
 
 ## Goals
 

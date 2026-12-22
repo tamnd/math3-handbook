@@ -40,14 +40,14 @@ Input: a prime $p$, homogeneous generators of an ideal $I$ of $S = \mathbb{F}_p[
 // Betti returns the numbers beta(i, j) of the summands S(-j) in the terms
 // i = 0, ..., n of the minimal graded resolution of S/I.
 func (q Quotient) Betti(j int) []int {
-	beta := make([]int, q.n+1)
-	r := 0 // the rank of the map that starts at i
-	for i := 0; i <= min(q.n, j); i++ {
-		next := q.rank(i+1, j)
-		beta[i] = binomial(q.n, i)*len(q.basis[j-i]) - r - next
-		r = next
-	}
-	return beta
+    beta := make([]int, q.n+1)
+    r := 0 // the rank of the map that starts at i
+    for i := 0; i <= min(q.n, j); i++ {
+        next := q.rank(i+1, j)
+        beta[i] = binomial(q.n, i)*len(q.basis[j-i]) - r - next
+        r = next
+    }
+    return beta
 }
 ```
 
@@ -89,7 +89,7 @@ In @fig:exto-homogenize the resolution is $T(-2) \to T$ with the matrix $(x - t)
 The proof for $n = 1$ and $N = k[x]/((x - 1)(x - 2))$. The cone over the two points is the graded module $k[x, t]/((x - t)(x - 2t))$. The line $t = 1$ gives $N$, and the line $t = 0$ gives $k[x]/(x^2)$. The same resolution serves all three.
 :::
 
-By a deep theorem of Quillen and Suslin every finitely generated projective module over $S$ is free. We did not need it.
+By a theorem of Quillen and Suslin every finitely generated projective module over $S$ is free. We did not need it.
 
 ## Counting with a resolution
 

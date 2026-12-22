@@ -10,13 +10,9 @@ Apply two functors that belong to the group $\mathbb{Z}/4$.
 
 *The tensor product.* It is right exact, and the first map becomes multiplication by $6$ on $\mathbb{Z}/4$. This is multiplication by $2$, so its kernel is $\{0, 2\}$. An injection is lost, and the loss has two elements.
 
-*Homomorphisms out of $\mathbb{Z}/4$.* The functor $\operatorname{Hom}(\mathbb{Z}/4, -)$ is left exact. We have $\operatorname{Hom}(\mathbb{Z}/4, \mathbb{Z}) = 0$, and $\operatorname{Hom}(\mathbb{Z}/4, \mathbb{Z}/6)$ has the two elements $0$ and $g$ with $g(1) = 3$. So $g$ does not lift to $\mathbb{Z}$. A surjection is lost, and the cokernel has two elements.
+*Homomorphisms out of $\mathbb{Z}/4$.* The functor $\operatorname{Hom}(\mathbb{Z}/4, -)$ is left exact. Here $\operatorname{Hom}(\mathbb{Z}/4, \mathbb{Z}) = 0$, and $\operatorname{Hom}(\mathbb{Z}/4, \mathbb{Z}/6)$ has the two elements $0$ and $g$ with $g(1) = 3$. So $g$ does not lift to $\mathbb{Z}$. A surjection is lost, and the cokernel has two elements.
 
 @fig:exto-opening shows both. Are they the same two elements?
-
-::: figure fig:exto-opening {fig=a10-exto-opening width=0.95}
-The two losses. Left: multiplication by $6$ on $\mathbb{Z}/4$, with the colored kernel. Right: the homomorphism $g\colon \mathbb{Z}/4 \to \mathbb{Z}/6$ has no lift to $\mathbb{Z}$, since $4y = 0$ forces $y = 0$.
-:::
 
 ## What the lost homomorphism builds
 
