@@ -124,11 +124,11 @@ Cuốn sách này không định nghĩa lại những gì N8, C3, P1, C4 và ph�
 
 ## Dùng trong Chương 10
 
-**Các chặn dạng mũ.** Hàm sinh mômen của $X$ là $M(t) = \mathbb{E}[e^{tX}]$, với mỗi $t$ mà giá trị này hữu hạn (@def:mgf). Với các biến độc lập, hàm sinh mômen của tổng là tích các hàm sinh mômen (@thm:mgf-sum-independent), vì kỳ vọng của một tích các biến độc lập khả tích là tích các kỳ vọng (@thm:expectation-product-independent). Với phân phối chuẩn, nó bằng $e^{\mu t + \sigma^2t^2/2}$ (@prop:mgf-normal). Chặn Chernoff là $\mathbb{P}(X \ge a) \le e^{-ta}M(t)$ với mỗi $t \ge 0$ mà $M(t) < \infty$ (@thm:chernoff-bound). Với $a \le X \le b$ và trung bình $0$, ta có $M(t) \le e^{t^2(b - a)^2/8}$ (@lem:lln-hoeffding-lemma). Bất đẳng thức Hoeffding chặn các tổng của những biến độc lập bị chặn (@thm:hoeffding).
+**Các cận dạng mũ.** Hàm sinh mômen của $X$ là $M(t) = \mathbb{E}[e^{tX}]$, với mỗi $t$ mà giá trị này hữu hạn (@def:mgf). Với các biến độc lập, hàm sinh mômen của tổng là tích các hàm sinh mômen (@thm:mgf-sum-independent), vì kỳ vọng của một tích các biến độc lập khả tích là tích các kỳ vọng (@thm:expectation-product-independent). Với phân phối chuẩn, nó bằng $e^{\mu t + \sigma^2t^2/2}$ (@prop:mgf-normal). Chặn Chernoff là $\mathbb{P}(X \ge a) \le e^{-ta}M(t)$ với mỗi $t \ge 0$ mà $M(t) < \infty$ (@thm:chernoff-bound). Với $a \le X \le b$ và trung bình $0$, ta có $M(t) \le e^{t^2(b - a)^2/8}$ (@lem:lln-hoeffding-lemma). Bất đẳng thức Hoeffding chặn các tổng của những biến độc lập bị chặn (@thm:hoeffding).
 
-**Phân phối khi bình phương.** Đó là phân phối gamma với các tham số $\frac k2$ và $\frac12$ (@def:cl-chi-squared), và tổng bình phương của $k$ biến chuẩn tắc độc lập có phân phối này. Chương 10 cần một chặn cho các đuôi của nó.
+**Phân phối khi bình phương.** Đó là phân phối gamma với các tham số $\frac k2$ và $\frac12$ (@def:cl-chi-squared), và tổng bình phương của $k$ biến chuẩn tắc độc lập có phân phối này. Chương 10 cần một cận cho các đuôi của nó.
 
-**Lưới.** Một ε-lưới của một tập là một tập điểm sao cho mỗi điểm của tập ban đầu cách một trong các điểm đó một khoảng nhỏ hơn $\varepsilon$ (@def:cpt-epsilon-net). Chương 10 kiểm tra một ma trận ngẫu nhiên trên một lưới rồi chuyển chặn đó sang cả mặt cầu.
+**Lưới.** Một ε-lưới của một tập là một tập điểm sao cho mỗi điểm của tập ban đầu cách một trong các điểm đó một khoảng nhỏ hơn $\varepsilon$ (@def:cpt-epsilon-net). Chương 10 kiểm tra một ma trận ngẫu nhiên trên một lưới rồi chuyển cận đó sang cả mặt cầu.
 
 **Ma trận Vandermonde.** Ma trận với các phần tử $x_i^j$ khả nghịch đúng khi các nút của nó khác nhau từng đôi (@def:itp-vandermonde, @prop:itp-vandermonde-det). Phương pháp Prony ở Mục 10.7 dựa trên điều này.
 
