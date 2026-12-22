@@ -1,7 +1,7 @@
 ---
 title: "AIC và BIC"
 source: content/C5-data-analysis/06-model-selection/04-msel-criteria.md
-source_hash: "203713d3"
+source_hash: "23856416"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,9 +17,15 @@ Với mô hình đó, **tiêu chuẩn thông tin Akaike** là
 $$ \operatorname{AIC} = -2\ell(\hat\theta) + 2p . $$
 :::
 
+::: lean def:msel-aic
+:::
+
 ::: definition def:msel-bic (BIC)
 Với mô hình đó, **tiêu chuẩn thông tin Bayes** là
 $$ \operatorname{BIC} = -2\ell(\hat\theta) + p \log n . $$
+:::
+
+::: lean def:msel-bic
 :::
 
 Trong số nhiều mô hình, mỗi tiêu chuẩn chọn mô hình có giá trị nhỏ nhất. Với $n \ge 8$ ta có $\log n > 2$, nên BIC phạt mỗi tham số nặng hơn AIC và chọn các mô hình nhỏ hơn.

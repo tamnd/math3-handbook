@@ -1,7 +1,7 @@
 ---
 title: "Cụm mềm và cụm cứng"
 source: content/C5-data-analysis/08-mixture-models/05-gmm-hard.md
-source_hash: "6aa67693"
+source_hash: "04ef2e94"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \gamma_{ij} = \frac{\exp\big( -(d_{ij} - d_{ic}) / (2\sigma^2) \big)}{1 + \su
 Với $l \ne c$ hiệu $d_{il} - d_{ic}$ là dương, nên số hạng của nó dần về 0. Điều này cho phần 1.
 
 Với phần 2 ta chứng minh nhiều hơn một chút: nếu $M_\sigma \to M$ khi $\sigma \to 0$, và các điểm có tâm gần nhất duy nhất trong $M$ và không có cụm rỗng, thì $E_\sigma(M_\sigma) \to L(M)$. Gọi $\delta > 0$ là khoảng chênh nhỏ nhất $d_{il} - d_{ic}$ trên mọi $i$ và mọi $l \ne c$, tính cho $M$. Các khoảng chênh liên tục theo các tâm, nên với $\sigma$ nhỏ chúng ít nhất là $\delta / 2$ đối với $M_\sigma$, với cùng các tâm gần nhất. Khi đó mỗi số hạng với $l \ne c$ không vượt quá $\exp(-\delta / (4\sigma^2))$, nên các độ trách nhiệm đối với $M_\sigma$ dần về các hàm chỉ thị của các cụm $C_j$ của $M$. Vì vậy $N_j \to \lvert C_j \rvert > 0$, và $\sum_i \gamma_{ij} x_i \to \sum_{i \in C_j} x_i$. Thương dần về trung bình của $C_j$, chính là tâm thứ $j$ của $L(M)$. Phần 2 suy ra bằng quy nạp theo $t$.
+:::
+
+::: lean thm:gmm-hard-limit
 :::
 
 Các giả thiết là cần thiết. Khi có hòa và $M$ cố định, giới hạn của phần 1 chia điểm ấy cho các tâm gần nhất. Ở phần 2 một trường hợp hòa có thể làm giới hạn khác với thuật toán Lloyd cùng quy tắc phá hòa của nó. @fig:gmm-hard cho thấy giới hạn trên dữ liệu mô phỏng, từ cùng một điểm khởi đầu cho mọi $\sigma$.

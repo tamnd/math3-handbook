@@ -114,7 +114,7 @@ For part 1 let $h = |x - y|$. By the Cauchy-Schwarz inequality, $|f(x) - f(y)|^2
 :::
 
 ::: hint exr:tdis-liouville
-The equation says $|\xi|^2 \hat T = 0$. So $\hat T(\varphi) = 0$ for each $\varphi \in C_c^\infty(\mathbb{R}^n)$ with support off $0$, since $\varphi / |\xi|^2$ is a test function. Chapter 12 of N7 shows that a distribution with support $\{0\}$ is a finite sum $\sum_\alpha c_\alpha \partial^\alpha \delta$. Transform back with @prop:tdis-delta-transform. A bounded function is tempered, and a bounded polynomial is constant.
+The equation says $|\xi|^2 \hat T = 0$. So $\hat T(\varphi) = 0$ for each $\varphi \in C_c^\infty(\mathbb{R}^n)$ with support off $0$, since $\varphi / |\xi|^2$ is a test function. By @prop:lcvx-point-support a distribution with support $\{0\}$ is a finite sum $\sum_\alpha c_\alpha \partial^\alpha \delta$. Transform back with @prop:tdis-delta-transform. A bounded function is tempered, and a bounded polynomial is constant.
 :::
 
 ::: hint exr:tdis-schwartz-structure

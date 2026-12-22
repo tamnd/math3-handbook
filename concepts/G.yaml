@@ -4228,10 +4228,10 @@
 - id: tautological-bundle
   term:
     en: tautological bundle
-    vi: phân thớ chính tắc
+    vi: phân thớ tự nhiên
   forms:
     en: [tautological bundles, canonical line bundle]
-    vi: [các phân thớ chính tắc]
+    vi: [các phân thớ tự nhiên, phân thớ đường thẳng tự nhiên]
   home: G4/06-vector-bundles/06-vbd-tautological
   prerequisites: [real-projective-space, grassmannian, vector-bundle]
 - id: clutching-function

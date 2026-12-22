@@ -1,0 +1,10 @@
+key: kendall1951
+type: article
+authors: [David G. Kendall]
+title: Some Problems in the Theory of Queues
+journal: "Journal of the Royal Statistical Society, Series B"
+volume: 13
+pages: 151-173
+year: 1951
+doi: 10.1111/j.2517-6161.1951.tb00080.x
+note: "A queue with one server is studied at the times when a customer leaves, which gives a Markov chain."

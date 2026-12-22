@@ -1,0 +1,12 @@
+key: hilbert1893
+type: article
+authors: [David Hilbert]
+title: Ueber die vollen Invariantensysteme
+journal: Mathematische Annalen
+volume: 42
+number: 3
+year: 1893
+pages: 313-373
+doi: 10.1007/BF01444162
+open: false
+note: Proves the theorem of zeros for homogeneous polynomials, by elimination with resultants, as a tool to find generators of rings of invariants.
