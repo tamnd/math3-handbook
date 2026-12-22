@@ -6231,3 +6231,73 @@
   home: G6/02-branched-coverings/07-brc-quotients
   prerequisites: [riemann-hurwitz-formula, orbit-space, automorphism]
   mathlib: none
+- id: harmonic-differential
+  term:
+    en: harmonic differential
+    vi: vi phân điều hòa
+  forms:
+    en: [harmonic differentials]
+    vi: [các vi phân điều hòa]
+  home: G6/04-hodge-decomposition/02-hodg-harmonic
+  prerequisites: [riemann-surface, harmonic-function, hodge-star, closed-form]
+  mathlib: none
+- id: square-integrable-form
+  term:
+    en: square integrable 1-form
+    vi: 1-dạng bình phương khả tích
+  forms:
+    en: [square integrable 1-forms]
+    vi: [các 1-dạng bình phương khả tích]
+  home: G6/04-hodge-decomposition/03-hodg-l2
+  prerequisites: [riemann-surface, completion, inner-product-space, hodge-star]
+  mathlib: none
+- id: weyl-lemma
+  term:
+    en: Weyl's lemma
+    vi: bổ đề Weyl
+  forms:
+    en: []
+    vi: []
+  home: G6/04-hodge-decomposition/04-hodg-weyl
+  prerequisites: [harmonic-differential, square-integrable-form]
+  mathlib: none
+- id: hodge-decomposition-surface
+  term:
+    en: Hodge decomposition on a compact surface
+    vi: phân tích Hodge trên mặt compact
+  forms:
+    en: []
+    vi: []
+  home: G6/04-hodge-decomposition/05-hodg-decomposition
+  prerequisites: [harmonic-differential, square-integrable-form, weyl-lemma]
+  mathlib: none
+- id: differential-second-kind
+  term:
+    en: differential of the second kind
+    vi: vi phân loại hai
+  forms:
+    en: [differentials of the second kind]
+    vi: [các vi phân loại hai]
+  home: G6/04-hodge-decomposition/06-hodg-singularities
+  prerequisites: [riemann-surface, residue, pole]
+  mathlib: none
+- id: differential-third-kind
+  term:
+    en: differential of the third kind
+    vi: vi phân loại ba
+  forms:
+    en: [differentials of the third kind]
+    vi: [các vi phân loại ba]
+  home: G6/04-hodge-decomposition/06-hodg-singularities
+  prerequisites: [riemann-surface, residue, pole]
+  mathlib: none
+- id: dirichlet-principle
+  term:
+    en: Dirichlet principle
+    vi: nguyên lý Dirichlet
+  forms:
+    en: [Dirichlet's principle]
+    vi: []
+  home: G6/04-hodge-decomposition/07-hodg-functions
+  prerequisites: [harmonic-function, dirichlet-problem]
+  mathlib: none

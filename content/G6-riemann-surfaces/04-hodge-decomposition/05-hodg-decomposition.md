@@ -46,7 +46,7 @@ The forms $h$, $df$ and $\star dg$ are unique, and $\| \omega \|^2 = \| h \|^2 +
 3. If $\star dg = 0$, then $\omega = h + df$ is closed. If $\omega$ is closed, it is orthogonal to $E^\star$ by @eq:hodg-by-parts, so its part $\star dg$ is $0$. For the second statement apply this to $\star \omega = \star h - dg + \star df$.
 :::
 
-On a compact surface every smooth form has finite norm, and $C^\infty_c(X)$ is the space of all smooth functions. The splitting @eq:hodg-decomposition of all smooth $1$-forms is then the **Hodge decomposition on a compact Riemann surface**.
+On a compact surface every smooth form has finite norm, and $C^\infty_c(X)$ is the space of all smooth functions. The splitting @eq:hodg-decomposition of all smooth $1$-forms is then the **Hodge decomposition on a compact surface**.
 
 ::: proposition prop:hodg-closed-split (Closed forms)
 Let $X$ be a compact Riemann surface and $\omega$ a closed $1$-form on $X$. There is exactly one harmonic differential $h$ for which $\omega - h$ is exact. Among all forms $\omega + df$ with $f$ smooth, $h$ has the least norm.
