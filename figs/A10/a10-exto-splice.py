@@ -12,8 +12,8 @@ assert set(middle) == {e for e in range(4) if p(e) == 0}
 
 TOP = (("0", 0.0), ("C", 1.0), ("Y_0", 2.1), ("X_0", 4.1), ("A", 5.2), ("0", 6.2))
 ALT = ("The upper row is 0, C, Y0, X0, A, 0 with arrows to the right. The group B stands below between Y0 and X0. "
-       "Colored arrows go from Y0 to X0, from Y0 down to B and from B up to X0. Grey arrows go from a zero on the left to B "
-       "and from B to a zero on the right.")
+       "Colored arrows go from Y0 to X0, from Y0 down to B and from B up to X0. Grey arrows go from a zero on the "
+       "left to B and from B to a zero on the right.")
 B = (3.1, -0.95)
 
 

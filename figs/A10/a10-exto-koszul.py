@@ -29,9 +29,9 @@ for n in (2, 3):
 SQUARE = {(1, 2): (0, 0), (2,): (1.35, 0.8), (1,): (1.35, -0.8), (): (2.7, 0)}
 CUBE = {(1, 2, 3): (4.2, 0), (1, 2): (5.6, 1.1), (1, 3): (5.6, 0), (2, 3): (5.6, -1.1),
         (1,): (7.2, 1.1), (2,): (7.2, 0), (3,): (7.2, -1.1), (): (8.6, 0)}
-ALT = ("Left: a square with the vertices 12, 2, 1 and the empty set. The edges have the names x1, minus x2, x2 and x1, "
-       "and the edge from 12 to 1 is colored. Right: a cube with the vertices 123, then 12, 13, 23, then 1, 2, 3, "
-       "then the empty set. The colored edges go from 123 to 13, from 12 to 1, from 13 to 1 and from 23 to 2.")
+ALT = ("Left: a square with the vertices 12, 2, 1 and the empty set. The edges have the names x1, minus x2, x2 and "
+       "x1, and the edge from 12 to 1 is colored. Right: a cube with the vertices 123, then 12, 13, 23, then 1, 2, "
+       "3, then the empty set. The colored edges go from 123 to 13, from 12 to 1, from 13 to 1 and from 23 to 2.")
 assert {e for e, (_, s) in edges(3).items() if s < 0} == {((1, 2, 3), (1, 3)), ((1, 2), (1,)), ((1, 3), (1,)),
                                                           ((2, 3), (2,))}
 

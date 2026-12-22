@@ -16,9 +16,9 @@ assert at == (-1, 1) and len(steps) == 4
 WALK = set(steps)
 
 ALT = ("A grid of three rows and three columns with the groups P p tensor Q q. Arrows go to the right and down. A "
-       "fourth column on the right has the groups M tensor Q q, and a fourth row below has the groups P p tensor N. Four "
-       "colored arrows form a staircase from P1 tensor N through P1 tensor Q0, P0 tensor Q0 and P0 tensor Q1 to M "
-       "tensor Q1.")
+       "fourth column on the right has the groups M tensor Q q, and a fourth row below has the groups P p tensor N. "
+       "Four colored arrows form a staircase from P1 tensor N through P1 tensor Q0, P0 tensor Q0 and P0 tensor Q1 to"
+       " M tensor Q1.")
 DX, DY = 1.55, 0.8
 
 

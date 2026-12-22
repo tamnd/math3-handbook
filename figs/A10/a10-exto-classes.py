@@ -23,9 +23,9 @@ def order(k):
 
 assert [order(k) for k in range(P)] == [3, 9, 9]
 GROUP = {3: r"\mathbb{Z}/3 \oplus \mathbb{Z}/3", 9: r"\mathbb{Z}/9"}
-ALT = ("Three panels for k = 0, 1, 2. Each panel has three columns with three points. The left column has the elements "
-       "0, u, 2u. Colored arrows go from 0 to e, from e to 2e, and from 2e back to the left column. They end at 0 for "
-       "k = 0, at u for k = 1 and at 2u for k = 2. The groups are Z/3 plus Z/3, Z/9 and Z/9.")
+ALT = ("Three panels for k = 0, 1, 2. Each panel has three columns with three points. The left column has the "
+       "elements 0, u, 2u. Colored arrows go from 0 to e, from e to 2e, and from 2e back to the left column. They "
+       "end at 0 for k = 0, at u for k = 1 and at 2u for k = 2. The groups are Z/3 plus Z/3, Z/9 and Z/9.")
 DY, GAP = 0.8, 3.3
 
 

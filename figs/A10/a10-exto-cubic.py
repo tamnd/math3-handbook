@@ -23,9 +23,9 @@ for j in range(61):
     a = terms(j)
     assert a[0] - a[1] + a[2] == 3 * j + 1
 
-ALT = ("Five rows for the degrees 0 to 4. The left part has three columns with dots: one dot for S in degree 0, three "
-       "dots for S(-2) in degree 2, and two dots for S(-3) in degree 3. The right part has the dimensions: 1, 4, 10, "
-       "20, 35 for S, then 0, 0, 3, 12, 30, then 0, 0, 0, 2, 8, and in color the results 1, 4, 7, 10, 13.")
+ALT = ("Five rows for the degrees 0 to 4. The left part has three columns with dots: one dot for S in degree 0, "
+       "three dots for S(-2) in degree 2, and two dots for S(-3) in degree 3. The right part has the dimensions: 1, "
+       "4, 10, 20, 35 for S, then 0, 0, 3, 12, 30, then 0, 0, 0, 2, 8, and in color the results 1, 4, 7, 10, 13.")
 H, COL = 0.5, {2: 0.9, 1: 2.4, 0: 3.7}
 
 

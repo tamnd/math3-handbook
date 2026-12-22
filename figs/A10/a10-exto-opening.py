@@ -12,9 +12,9 @@ HOMS = [a for a in range(6) if 4 * a % 6 == 0]          # the images of 1
 assert HOMS == [0, 3] and len(HOMS) == len(KERNEL)
 assert [y for y in range(-50, 51) if 4 * y == 0] == [0]
 
-ALT = ("Two pictures. Left: two columns with the elements 0, 1, 2, 3 of Z/4. Colored arrows go from 0 and from 2 to 0. "
-       "Black arrows go from 1 and from 3 to 2. Right: a triangle. The map g goes from Z/4 to Z/6 and sends 1 to 3. "
-       "The projection goes from Z down to Z/6. A dashed colored arrow from Z/4 up to Z has a question mark.")
+ALT = ("Two pictures. Left: two columns with the elements 0, 1, 2, 3 of Z/4. Colored arrows go from 0 and from 2 to "
+       "0. Black arrows go from 1 and from 3 to 2. Right: a triangle. The map g goes from Z/4 to Z/6 and sends 1 to "
+       "3. The projection goes from Z down to Z/6. A dashed colored arrow from Z/4 up to Z has a question mark.")
 
 
 @figure("a10-exto-opening", size=(FULL, 2.2), alt=ALT)

@@ -29,9 +29,9 @@ for _ in range(P):
     walk.append(step(walk[-1]))
 assert walk[-1] == (0, 1, 1) and place(walk[-1])[:2] == (0, 2) == place((0, 2, 0))[:2]
 
-ALT = ("Three blocks for a = 0, 1, 2. Each block has nine points on three vertical colored lines. Black arrows go from "
-       "(0, 0) in the first block to (e, e') in the second and to (2e, 2e') in the third block, and then back to the "
-       "point (u, u) on the third line of the first block. The point (2u, 0) is on the same line.")
+ALT = ("Three blocks for a = 0, 1, 2. Each block has nine points on three vertical colored lines. Black arrows go "
+       "from (0, 0) in the first block to (e, e') in the second and to (2e, 2e') in the third block, and then back "
+       "to the point (u, u) on the third line of the first block. The point (2u, 0) is on the same line.")
 GAP, DX, DY = 4.1, 1.0, 0.8
 
 
