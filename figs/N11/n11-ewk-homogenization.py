@@ -48,6 +48,7 @@ def draw(one, two):
     for n, col, w in ((4, "ink", 0.9), (8, "ink", 0.6), (16, "ink", 0.4)):
         one.path([(x, u) for x, u, _ in SOL[n]], color=col, width=w)
     one.path([(x, x * (1 - x) / 5) for x in XS], color="muted", width=0.9, dash="dashed")
-    two.axes(0, 1, -0.6, 0.6, xlabel="x", ylabel="", xticks=[1], yticks=[-0.5, 0.5], over=0.07)
+    two.axes(0, 1, -0.6, 0.6, xlabel=None, ylabel="", xticks=[1], yticks=[-0.5, 0.5], over=0.07)
+    two.label((1.07, 0), "x", pos="right", gap=2)
     two.path([(x, d) for x, _, d in SOL[8]], color="ink", width=0.8)
     two.path([(0, 0.3125), (1, -0.3125)], color="accent", width=1.6)

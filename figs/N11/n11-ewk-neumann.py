@@ -36,7 +36,9 @@ def draw(one, two):
     one.path([(0, -0.5), (1, 0.5)], color="accent", width=1.4)
     one.label((0.15, -0.14), "-", pos="center", size="footnotesize")
     one.label((0.85, 0.14), "+", pos="center", size="footnotesize")
-    two.axes(0, 1, -0.11, 0.11, xlabel="x", ylabel="u", xticks=[1], yticks=[-0.1, 0.1], over=0.1 * 0.22)
+    two.axes(0, 1, -0.11, 0.11, xlabel="x", ylabel="u", xticks=[1], yticks=[-0.1, 0, 0.1], origin=(0, -0.11),
+             over=0.1 * 0.22)
+    two.segment((0, 0), (1, 0), color="muted", width=0.5, dash="dotted")
     for k in (-2, -1, 1, 2):
         two.path([(x, u(x) - 1 / 24 + 0.03 * k) for x in XS], color="muted", width=0.8)
     two.path([(x, u(x) - 1 / 24) for x in XS], color="accent", width=1.5)
