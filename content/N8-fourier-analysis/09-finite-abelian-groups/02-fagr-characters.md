@@ -39,7 +39,7 @@ The numbers $\operatorname{Re} \chi_k(j) = \cos \frac{2\pi jk}{16}$ for $j = 0, 
 
 ## Products of groups
 
-::: proposition prop:fagr-product (Characters of a product)
+::: proposition prop:fagr-product (Characters of a product) {lean="none: Mathlib has no description of the characters of a product of finite abelian groups"}
 Let $G$ and $H$ be finite abelian groups. If $\chi$ and $\psi$ are characters of $G$ and $H$, then
 $$ (\chi \otimes \psi)(x, y) = \chi(x) \psi(y) $$ {#eq:fagr-product}
 is a character of $G \times H$. Every character of $G \times H$ has this form for exactly one pair $(\chi, \psi)$.

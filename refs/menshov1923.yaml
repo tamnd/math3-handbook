@@ -1,0 +1,11 @@
+key: menshov1923
+type: article
+authors: [Dmitrii Menshov]
+title: "Sur les séries de fonctions orthogonales. I: La convergence"
+journal: Fundamenta Mathematicae
+volume: 4
+year: 1923
+pages: 82-105
+doi: 10.4064/fm-4-1-82-105
+open: true
+note: In French. Proves the convergence theorem for orthogonal series with the square of the logarithm, and shows that the logarithm cannot be replaced by a function that grows more slowly. zbMATH 49.0293.01.

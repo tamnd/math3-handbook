@@ -20,7 +20,7 @@ N5 Section 8.3 met such a family, the Poisson kernels $P_r$ (@prop:harm-kernel-p
 
 For a function $f$ on the circle and a real $t$, write $\tau_t f(\theta) = f(\theta - t)$, and $\lVert g \rVert_p = \big( \frac{1}{2\pi} \int_{-\pi}^{\pi} |g|^p \big)^{1/p}$.
 
-::: theorem thm:fejr-good-kernel (Convolution with good kernels)
+::: theorem thm:fejr-good-kernel (Convolution with good kernels) {lean="none: Mathlib has no good kernels on the circle and no convolution on the circle"}
 Let $(K_n)$ be good kernels, with the bound $A$ of property 2.
 
 1. If $f$ is bounded and integrable, and continuous at $\theta$, then $K_n * f(\theta) \to f(\theta)$.

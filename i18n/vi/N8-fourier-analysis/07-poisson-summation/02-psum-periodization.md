@@ -1,7 +1,7 @@
 ---
 title: "Tuần hoàn hóa"
 source: content/N8-fourier-analysis/07-poisson-summation/02-psum-periodization.md
-source_hash: "5d2197c8"
+source_hash: "9256ebef"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Hàm hộp $f = \mathbf{1}_{[0, 1)}$ có $f_{\mathrm{per}} = 1$ khắp nơi: m�
 Hàm Gauss $f(x) = \frac1\sigma e^{-\pi x^2/\sigma^2}$ (nét đứt) và tuần hoàn hóa của nó (nét liền). (a) $\sigma = 0.2$: các bản tịnh tiến hầu như không chồng lên nhau, và $f_{\mathrm{per}}$ là một dãy các bướu rời nhau có chiều cao $5$. (b) $\sigma = 1$: các bản chồng lên nhau, và $f_{\mathrm{per}}$ nằm giữa $0.9136$ và $1.0864$.
 :::
 
-::: proposition prop:psum-periodization-coefficients (Các hệ số của một tuần hoàn hóa)
+::: proposition prop:psum-periodization-coefficients (Các hệ số của một tuần hoàn hóa) {lean="none: Mathlib has Poisson summation for Schwartz functions but no periodization of an L1 function"}
 Cho $f \in L^1(\mathbb{R})$.
 
 1. Chuỗi @eq:psum-periodization hội tụ tuyệt đối với hầu hết mọi $x$, và $\int_0^1 |f_{\mathrm{per}}| \le \lVert f \rVert_1$.
@@ -51,7 +51,7 @@ Chứng minh của phần 2 cần $e^{-2\pi i k x}$ có cùng giá trị tại $
 
 Mục 4.6 định nghĩa [[heat-kernel-circle|nhân nhiệt trên đường tròn]] bằng chuỗi Fourier của nó, $H_t(\theta) = \sum_n e^{-n^2 t} e^{in\theta}$. Chuỗi không cho thấy $H_t > 0$, và chứng minh ở đó đi qua phương trình truyền nhiệt. Phép tuần hoàn hóa cho thấy điều này ngay lập tức.
 
-::: proposition prop:psum-heat-positive (Nhân nhiệt như một tổng các hàm Gauss)
+::: proposition prop:psum-heat-positive (Nhân nhiệt như một tổng các hàm Gauss) {lean="none: Mathlib has no heat kernel on the circle"}
 Với $t > 0$ và mọi $\theta$ thực,
 $$ H_t(\theta) = \sqrt{\frac{\pi}{t}} \, \sum_{k \in \mathbb{Z}} e^{-(\theta - 2\pi k)^2/(4t)} . $$ {#eq:psum-heat}
 Nói riêng $H_t(\theta) > 0$.

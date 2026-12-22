@@ -2497,6 +2497,53 @@
     vi: [hàm xi]
   home: T3/02-zeta-critical-strip/06-anzf-product
   prerequisites: [riemann-zeta-function, entire-function]
+# T3 Analytic Number Theory, Chapter 3
+- id: logarithmic-integral
+  term:
+    en: logarithmic integral
+    vi: tích phân lôgarit
+  forms:
+    en: [logarithmic integrals]
+    vi: [hàm tích phân lôgarit]
+  home: T3/03-prime-number-theorem/01-anpt-opening
+  prerequisites: [riemann-integral, prime-number-theorem]
+- id: newman-tauberian-theorem
+  term:
+    en: Newman's Tauberian theorem
+    vi: định lý Tauber của Newman
+  forms:
+    en: [Newman's analytic theorem, theorem of Newman]
+    vi: [định lý giải tích của Newman]
+  home: T3/03-prime-number-theorem/04-anpt-tauberian
+  prerequisites: [residue-theorem, holomorphic-function, improper-integral]
+- id: wiener-ikehara-theorem
+  term:
+    en: Wiener-Ikehara theorem
+    vi: định lý Wiener-Ikehara
+  forms:
+    en: [theorem of Wiener and Ikehara]
+    vi: [định lý của Wiener và Ikehara]
+  home: T3/03-prime-number-theorem/05-anpt-wiener-ikehara
+  prerequisites: [dirichlet-series, partial-summation]
+  mathlib: WienerIkehara.tendsto_sum_div
+- id: mertens-function
+  term:
+    en: Mertens function
+    vi: hàm Mertens
+  forms:
+    en: [Mertens functions, function of Mertens]
+    vi: [hàm số Mertens]
+  home: T3/03-prime-number-theorem/06-anpt-mobius
+  prerequisites: [mobius-function]
+- id: selberg-symmetry-formula
+  term:
+    en: Selberg's symmetry formula
+    vi: công thức đối xứng Selberg
+  forms:
+    en: [symmetry formula of Selberg, Selberg's formula]
+    vi: [công thức đối xứng của Selberg]
+  home: T3/03-prime-number-theorem/07-anpt-selberg
+  prerequisites: [von-mangoldt-function, chebyshev-function, partial-summation]
 # T3 Analytic Number Theory, Chapter 4
 - id: principal-character
   term:

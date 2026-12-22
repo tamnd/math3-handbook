@@ -1,0 +1,12 @@
+key: milnor1962
+type: article
+authors: [John Milnor]
+title: On axiomatic homology theory
+journal: Pacific Journal of Mathematics
+volume: 12
+number: 1
+year: 1962
+pages: 337-341
+doi: 10.2140/pjm.1962.12.337
+open: true
+note: Characterizes singular homology and cohomology on CW complexes of any size by one more axiom on disjoint unions. A lemma expresses the cohomology of an increasing union by the limit of the cohomology groups and its first derived functor, which Milnor defines as a cokernel after Steenrod.

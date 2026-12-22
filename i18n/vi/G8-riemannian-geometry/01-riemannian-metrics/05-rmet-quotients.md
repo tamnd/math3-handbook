@@ -1,7 +1,7 @@
 ---
 title: "Thương theo các tác động phủ"
 source: content/G8-riemannian-geometry/01-riemannian-metrics/05-rmet-quotients.md
-source_hash: "9ddccf00"
+source_hash: "e70a1656"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Nếu các thớ của một phép ngập rời rạc, thì $H_p = T_pM$, và m�
 ::: proof
 *Phần 1.* Hai điểm của $\tilde{M}$ có ảnh khác nhau có các lân cận rời nhau, là nghịch ảnh của các lân cận như vậy trong $M$. Hai điểm khác nhau có cùng ảnh thì nằm trong hai lá rời nhau. Vậy $\tilde{M}$ là Hausdorff.
 
-Phủ $M$ bằng một số đếm được các miền bản đồ liên thông, được phủ đều $U_1, U_2, \dots$. Tập mở $U_i \cap U_j$ có một số đếm được thành phần, và trên mỗi thành phần đó, mỗi lá trên $U_i$ chỉ gặp một lá trên $U_j$. Vậy từ một lá, ta chỉ đến được một số đếm được lá bằng các dãy lá trong đó hai lá liền nhau luôn gặp nhau. Hợp của các lá này mở, và hợp của tất cả các lá còn lại cũng mở. Vì $\tilde{M}$ liên thông nên đây là tất cả các lá, và $\tilde{M}$ đếm được thứ hai.
+Phủ $M$ bằng một số đếm được các miền bản đồ liên thông, được phủ đều $U_1, U_2, \dots$. Tập mở $U_i \cap U_j$ có một số đếm được thành phần, và trên mỗi thành phần đó, mỗi lá trên $U_i$ gặp đúng một lá trên $U_j$. Vậy từ một lá, ta chỉ đến được một số đếm được lá bằng các dãy lá trong đó hai lá liền nhau luôn gặp nhau. Hợp của các lá này mở, và hợp của tất cả các lá còn lại cũng mở. Vì $\tilde{M}$ liên thông nên đây là tất cả các lá, và $\tilde{M}$ đếm được thứ hai.
 
 Các bản đồ phải là $x \circ \pi|_V$ với các lá $V$ trên các miền $U$ của các bản đồ $x$. Các phép đổi bản đồ là các phép đổi bản đồ của $M$. Mêtric phải là $\pi^*g$. Một phép biến đổi phủ $\varphi$ ở địa phương là $(\pi|_{V'})^{-1} \circ \pi|_V$ với hai lá nào đó. Vậy nó trơn, và $\varphi^*\pi^*g = (\pi \circ \varphi)^*g = \pi^*g$.
 

@@ -1,7 +1,7 @@
 ---
 title: 'Liên kết: phép dịch trên không gian Hardy'
 source: content/N7-functional-analysis/08-spectrum/07-sptr-link-n5.md
-source_hash: "b879ea19"
+source_hash: "e2bc63e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Cùng vectơ đó cho các giá trị của hàm. Đặt $k_w = (1, \overline{w}
 
 Một không gian con đóng $E$ với $S(E) \subseteq E$ được gọi là bất biến đối với $S$. Beurling đã mô tả tất cả các không gian con đó [@beurling1949]. Ta phát biểu định lý của ông mà không chứng minh. Một hàm chỉnh hình bị chặn $u$ trên $\mathbb{D}$ được gọi là hàm trong nếu $|u| \le 1$ và các giới hạn theo bán kính của $u$ có môđun $1$ tại hầu hết mọi điểm của đường tròn.
 
-::: theorem thm:sptr-beurling (Định lý Beurling)
+::: theorem thm:sptr-beurling (Định lý Beurling) {lean="none: Mathlib has no Hardy space and no inner functions, and the book states the theorem without a proof"}
 Cho $E \ne \{0\}$ là một không gian con đóng của $H^2$ với $S(E) \subseteq E$. Khi đó $E = u H^2 = \{ u F : F \in H^2 \}$ với một hàm trong $u$, duy nhất sai khác một nhân tử có môđun $1$.
 :::
 
@@ -46,7 +46,7 @@ Với $E = E_w$, hàm $u$ là nhân tử $\frac{z - w}{1 - \overline{w} z}$ củ
 
 N5 đã chứng minh rằng các không điểm $a_n$ của một hàm chỉnh hình bị chặn $h$ trên $\mathbb{D}$ thỏa $\sum_n (1 - |a_n|) < \infty$, và rằng tích Blaschke với các không điểm này hội tụ (@thm:ent-blaschke-condition). Chia cho tích đó, $h$ vẫn bị chặn.
 
-::: proposition prop:sptr-blaschke-factorization (Phân tích Blaschke)
+::: proposition prop:sptr-blaschke-factorization (Phân tích Blaschke) {lean="none: Mathlib has no infinite Blaschke products and no Hardy space"}
 Cho $h$ chỉnh hình và bị chặn trên $\mathbb{D}$, không đồng nhất bằng $0$, và đặt $c = \sup_{\mathbb{D}} |h|$. Gọi $B$ là tích Blaschke @eq:ent-blaschke-infinite với các không điểm của $h$, mỗi không điểm được lặp lại theo cấp của nó. Khi đó $h = B u$, trong đó $u$ chỉnh hình trên $\mathbb{D}$, không có không điểm, và $\sup_{\mathbb{D}} |u| = c$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A10-homological-algebra/00-front/01-a10-how-to-use.md
-source_hash: "a406a2d7"
+source_hash: "144f06fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho nhóm có hai phần tử tác động lên các số nguyên bởi $x \maps
 
 $$0 \to \mathbb{Z} \xrightarrow{\;2\;} \mathbb{Z} \to \mathbb{Z}/2 \to 0.$$
 
-Tác động này đi sang từng số hạng. Bây giờ chỉ giữ lại các phần tử không di chuyển. Trong $\mathbb{Z}$ đó là phần tử 0, còn trong $\mathbb{Z}/2$ cả hai phần tử đều đứng yên. Vậy dãy các phần tử cố định là $0 \to 0 \to 0 \to \mathbb{Z}/2 \to 0$, và nó không khớp. Lớp của 1 được giữ cố định, và nó không đến từ một số nguyên cố định nào. Một phần tử bị mất.
+Tác động này đi sang từng số hạng. Bây giờ chỉ giữ lại các phần tử không di chuyển. Trong $\mathbb{Z}$ đó là phần tử 0, còn trong $\mathbb{Z}/2$ cả hai phần tử đều đứng yên. Vậy dãy các phần tử bất động là $0 \to 0 \to 0 \to \mathbb{Z}/2 \to 0$, và nó không khớp. Lớp của 1 là bất động, và nó không đến từ một số nguyên bất động nào. Một phần tử bị mất.
 
 Đại số đồng điều tìm ra nơi mà một phần tử như vậy đi đến. Trong ví dụ này, nơi đó là một nhóm $H^1$ có hai phần tử, được tạo từ $\mathbb{Z}$ với tác động này. Sau nó là các nhóm $H^2, H^3, H^4, \dots$, lần lượt là $0, \mathbb{Z}/2, 0, \dots$ với chu kỳ 2. Số hạng $\mathbb{Z}/2$ cũng có các nhóm như vậy. Cùng nhau, chúng sửa lại dãy: nó trở thành một dãy dài, khớp tại mọi số hạng.
 
@@ -28,7 +28,7 @@ Mười ba chương của cuốn sách này, với tên ngắn, trong các khung
 
 Trong A6, bạn đã thấy rằng tích tensor có thể làm mất một đơn ánh và Hom có thể làm mất một toàn ánh. Mỗi lần như vậy, một dãy khớp đi vào, và một dãy có chỗ hở đi ra. Cuốn sách này đo các chỗ hở đó. Ý tưởng luôn giống nhau. Hãy thay một vật bằng một giải thức, tức một phức gồm những vật tốt. Áp dụng hàm tử vào phức. Sau đó lấy đối đồng điều. Kết quả không phụ thuộc vào giải thức, và đây là định lý đầu tiên mà cuốn sách cần đến.
 
-Từ cùng mấy dòng đó có nhiều lý thuyết. Hàm tử $\operatorname{Hom}$ cho các nhóm $\operatorname{Ext}$, đếm các mở rộng của môđun. Tích tensor cho $\operatorname{Tor}$, đo xem một môđun còn cách tính phẳng bao xa. Các phần tử cố định của một nhóm cho đối đồng điều của nhóm, đếm các mở rộng của nhóm và mô tả các đại số chia trên một trường. Các lát cắt của một bó cho đối đồng điều của bó, đo xem các nghiệm địa phương còn cách một nghiệm toàn cục bao xa.
+Từ cùng mấy dòng đó có nhiều lý thuyết. Hàm tử $\operatorname{Hom}$ cho các nhóm $\operatorname{Ext}$, đếm các mở rộng của môđun. Tích tensor cho $\operatorname{Tor}$, đo xem một môđun còn cách tính phẳng bao xa. Các phần tử bất động của một nhóm cho đối đồng điều của nhóm, đếm các mở rộng của nhóm và mô tả các đại số chia trên một trường. Các lát cắt của một bó cho đối đồng điều của bó, đo xem các nghiệm địa phương còn cách một nghiệm toàn cục bao xa.
 
 Cột mốc của cuốn sách là dãy phổ Grothendieck. Nó tính các hàm tử dẫn xuất của một hợp thành $G \circ F$ từ các hàm tử dẫn xuất của $F$ và của $G$:
 
@@ -57,7 +57,7 @@ Bạn không cần tôpô đại số, lý thuyết Galois, hình học đại s
 
 - Từ A6: các Chương 1 đến 3 và 5 đến 8. Chúng cho môđun trên một vành bất kỳ, dãy khớp, bổ đề con rắn, môđun xạ ảnh, tích tensor, Hom, môđun nội xạ và môđun phẳng, và lũy thừa ngoài. Chương 13 cho các đại số đơn tâm, dùng cho mục cuối của Chương 6, và Chương 14 cho tương đương Morita.
 - Từ F6: các Chương 1 đến 6 cho phạm trù, giới hạn, đối giới hạn lọc và phép liên hợp, Chương 9 cho phạm trù abel, Chương 11 cho mở rộng Kan, và Chương 12 cho các bó nhóm abel trên một không gian.
-- Từ A3: tích nửa trực tiếp và mở rộng trong Chương 7, nhóm con Sylow trong Chương 5, và nhóm tự do với biểu diễn bằng phần tử sinh và quan hệ trong Chương 11, tất cả dùng cho các Chương 6 và 10.
+- Từ A3: tích nửa trực tiếp và mở rộng trong Chương 7, nhóm con Sylow trong Chương 5, và nhóm tự do với cách trình bày bằng phần tử sinh và quan hệ trong Chương 11, tất cả dùng cho các Chương 6 và 10.
 - Từ G1: không gian tôpô, tính compact và tôpô tích, dùng cho các bó trong Chương 4 và các nhóm profinite trong Chương 6.
 
 Bao đóng các kiến thức cần có của cuốn sách này, tức mọi cuốn sách mà nó cần trực tiếp hay qua những cuốn khác, còn gồm A1, A2, A4, F1, F3, N1 và N3, và các tập phổ thông trừ S22. Hãy làm bài kiểm tra @sec:a10-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
@@ -99,9 +99,9 @@ Nhiều nhóm trong cuốn sách này được tính hai lần, bằng tay trong
 
 $\mathcal{A}$ và $\mathcal{B}$ là các phạm trù abel. $A$, $B$, $C$, $M$ và $N$ là các vật của một phạm trù abel, các môđun, hay các phức gồm chúng, và mỗi lần văn bản đều nói rõ là loại nào. Mọi phức đều là phức đối xích: vi phân $d^i\colon C^i \to C^{i+1}$ tăng bậc lên 1. Một phức xích, có vi phân $d_i\colon C_i \to C_{i-1}$ giảm bậc, được đọc theo cách này bằng quy ước $C^i = C_{-i}$. A6 và G5 viết các phức xích. $H^i(C)$ là đối đồng điều của một phức và $H_i(C)$ là đồng điều của nó, nên $H_i(C) = H^{-i}(C)$.
 
-$C[n]$ là phức $C$ dời $n$ bước sang trái, nên $C[1]^i = C^{i+1}$, và vi phân của nó nhận dấu $(-1)^n$. $\operatorname{cone}(f)$ là nón của một cấu xạ giữa các phức, và $\operatorname{Tot}(C)$ là phức toàn phần của một phức kép. $\operatorname{Hom}^\bullet(A, B)$ là phức các đồng cấu mọi bậc. $\mathsf{Ch}(\mathcal{A})$, $\mathsf{K}(\mathcal{A})$ và $\mathsf{D}(\mathcal{A})$ là phạm trù các phức, phạm trù đồng luân và phạm trù dẫn xuất. Các dấu $+$, $-$ và $b$ ở phía trên chúng chỉ các phức bị chặn dưới, bị chặn trên, và bị chặn cả hai phía.
+$C[n]$ là phức $C$ dịch chuyển $n$ bước sang trái, nên $C[1]^i = C^{i+1}$, và vi phân của nó nhận dấu $(-1)^n$. $\operatorname{cone}(f)$ là nón của một cấu xạ giữa các phức, và $\operatorname{Tot}(C)$ là phức toàn phần của một phức kép. $\operatorname{Hom}^\bullet(A, B)$ là phức các đồng cấu mọi bậc. $\mathsf{Ch}(\mathcal{A})$, $\mathsf{K}(\mathcal{A})$ và $\mathsf{D}(\mathcal{A})$ là phạm trù các phức, phạm trù đồng luân và phạm trù dẫn xuất. Các dấu $+$, $-$ và $b$ ở phía trên chúng chỉ các phức bị chặn dưới, bị chặn trên, và bị chặn cả hai phía.
 
-$F$ và $G$ là các hàm tử cộng tính. $R^iF$ và $L_iF$ là các hàm tử dẫn xuất của $F$, còn $\mathbf{R}F$ và $\mathbf{L}F$ là các hàm tử giữa các phạm trù dẫn xuất. $\delta$ là một cấu xạ nối. $\operatorname{Ext}^i_R(M, N)$ và $\operatorname{Tor}_i^R(M, N)$ là các hàm tử dẫn xuất của Hom và của tích tensor trên vành $R$. Trong các Chương 6 và 10, $G$ cũng là một nhóm. Khi đó $A^G$ và $A_G$ là nhóm bất biến và nhóm đối bất biến của một $G$-môđun $A$, còn $H^n(G, A)$ và $H_n(G, A)$ là đối đồng điều và đồng điều của nhóm với hệ số trong $A$.
+$F$ và $G$ là các hàm tử cộng tính. $R^iF$ và $L_iF$ là các hàm tử dẫn xuất của $F$, còn $\mathbf{R}F$ và $\mathbf{L}F$ là các hàm tử giữa các phạm trù dẫn xuất. $\delta$ là một cấu xạ nối. $\operatorname{Ext}^i_R(M, N)$ và $\operatorname{Tor}_i^R(M, N)$ là các hàm tử dẫn xuất của Hom và của tích tensor trên vành $R$. Trong các Chương 6 và 10, $G$ cũng là một nhóm. Khi đó $A^G$ và $A_G$ là nhóm bất biến và nhóm đối bất biến của một $G$-môđun $A$, còn $H^n(G, A)$ và $H_n(G, A)$ là đối đồng điều và đồng điều của $G$ với hệ số trong $A$.
 
 $\mathcal{F}$ và $\mathcal{G}$ là các bó nhóm abel, mà F6 viết là $F$ và $G$. $H^i(X, \mathcal{F})$ là đối đồng điều của không gian $X$ với giá trị trong bó, viết với một dấu phẩy. Trong G5, đối đồng điều kỳ dị $H^n(X; G)$ có dấu chấm phẩy. $\mathfrak{g}$ là một đại số Lie và $U(\mathfrak{g})$ là đại số bao của nó. $HH^n(A, M)$ là đối đồng điều Hochschild. $E_r^{p,q}$ là một số hạng trên trang $r$ của một dãy phổ, với $p$ trên trục ngang và $q$ trên trục dọc, và $d_r$ là vi phân của nó. Một tham chiếu như “A6, Mục 5.3” chỉ đến một mục của A6.
 
@@ -119,8 +119,8 @@ Phần IV, các Chương 11 đến 13, là về các phạm trù dẫn xuất. C
 
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng. Chương trình của @fig:a10-chapter-graph kiểm tra điều này theo từng mục.
 
-- Cột mốc: các Chương 1 đến 4, các Mục 5.1 đến 5.4 và 6.1 đến 6.6, Chương 8, các Mục 9.1 đến 9.4, và các Mục 10.1 đến 10.6.
-- Lộ trình đến hình học đại số và G14: các Chương 1 đến 5, 8 và 9, các Mục 10.1 đến 10.3 và 10.7, và các Chương 11 đến 13.
+- Cột mốc: các Chương 1 đến 4, các Mục 5.1 đến 5.4 và 6.1 đến 6.7, Chương 8, các Mục 9.1 đến 9.4, và các Mục 10.1 đến 10.6.
+- Lộ trình đến hình học đại số và G14: các Chương 1 đến 5, 8 và 9, các Mục 10.2, 10.3 và 10.7, và các Chương 11 đến 13.
 - Lộ trình đến T6 Lý thuyết trường các lớp: các Chương 1 đến 6 và 8 đến 10.
 - Lộ trình đến A19 Biểu diễn quiver: các Chương 1 đến 5 và 11 đến 13, bỏ các Mục 13.3 và 13.6.
 - Lộ trình đến A16 Vành Cohen-Macaulay: các Chương 1 đến 5, 8 và 9.

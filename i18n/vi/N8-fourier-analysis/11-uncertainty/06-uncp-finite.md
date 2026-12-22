@@ -1,7 +1,7 @@
 ---
 title: "Tính bất định trên các nhóm hữu hạn"
 source: content/N8-fourier-analysis/11-uncertainty/06-uncp-finite.md
-source_hash: "dd0dd2de"
+source_hash: "a2fe1280"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trên một nhóm hữu hạn cỡ tự nhiên của một hàm là số các đ
 $$ \hat f(k) = \frac1N \sum_{j=0}^{N-1} f(j) \, e^{-2\pi i jk/N} , \qquad f(j) = \sum_{k=0}^{N-1} \hat f(k) \, e^{2\pi i jk/N} . $$ {#eq:uncp-dft}
 Một thừa số không đổi trước phép biến đổi không thay đổi giá của nó, nên các kết quả của mục này đúng với mỗi cách chuẩn hóa.
 
-::: theorem thm:uncp-donoho-stark (Bất đẳng thức Donoho-Stark)
+::: theorem thm:uncp-donoho-stark (Bất đẳng thức Donoho-Stark) {lean="none: Mathlib has no Donoho-Stark inequality"}
 Cho $f : \mathbb{Z}/N\mathbb{Z} \to \mathbb{C}$ với $f \ne 0$. Khi đó
 $$ |\operatorname{supp} f| \cdot |\operatorname{supp} \hat f| \ge N . $$ {#eq:uncp-donoho-stark}
 :::
@@ -21,7 +21,7 @@ $$ \max |f| \le |\operatorname{supp} \hat f| \, \max |\hat f| , \qquad \max |\ha
 Thay cận thứ hai vào cận thứ nhất và chia cho $\max |f| > 0$.
 :::
 
-::: proposition prop:uncp-subgroups (Các nhóm con cho dấu bằng)
+::: proposition prop:uncp-subgroups (Các nhóm con cho dấu bằng) {lean="none: a computation of supports on a cyclic group; Mathlib has no supports of transforms on finite groups"}
 Cho $d$ là một ước của $N$, cho $H = \{0, d, 2d, \dots, N - d\}$, và cho $a, m \in \mathbb{Z}/N\mathbb{Z}$. Hàm $f(j) = e^{2\pi i jm/N} \, \mathbf{1}_H(j - a)$ có $|\operatorname{supp} f| = \frac Nd$ và $|\operatorname{supp} \hat f| = d$.
 :::
 

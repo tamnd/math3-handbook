@@ -1,7 +1,7 @@
 ---
 title: "Công thức nghịch đảo"
 source: content/N8-fourier-analysis/05-fourier-transform/06-ftr-inversion.md
-source_hash: "0b10baa7"
+source_hash: "7f11a3da"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Bước 3. Ở phần 1, $f$ bị chặn và liên tục đều, nên $G_\delta 
 
 Phần 1 còn cho $\hat{\hat f}(x) = f(-x)$ trên $\mathcal{S}(\mathbb{R}^n)$, nên bốn lần biến đổi cho ánh xạ đồng nhất. Chương 6 tìm các trị riêng $1$, $-i$, $-1$ và $i$ mà điều này cho phép. Giả thiết $\hat f \in L^1$ của phần 2 không đúng với hàm chỉ thị của một khoảng. Mục 5.7 nghịch đảo biến đổi đó dưới dạng một tích phân suy rộng.
 
-::: corollary cor:ftr-injective (Tính duy nhất)
+::: corollary cor:ftr-injective (Tính duy nhất) {lean="none: Mathlib has Fourier inversion for continuous functions with integrable transform but no uniqueness for all of L1"}
 Cho $f, g \in L^1(\mathbb{R}^n)$ với $\hat f = \hat g$. Khi đó $f = g$ hầu khắp nơi.
 :::
 

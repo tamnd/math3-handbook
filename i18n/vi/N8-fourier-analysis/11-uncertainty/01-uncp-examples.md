@@ -1,7 +1,7 @@
 ---
 title: "Hẹp và rộng"
 source: content/N8-fourier-analysis/11-uncertainty/01-uncp-examples.md
-source_hash: "8cbf5597"
+source_hash: "3b21569e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Nếu $g(x) = f(\delta x)$ với $\delta > 0$, thì $\hat g(\xi) = \delta^{-1} \
 
 Độ rộng theo nghĩa chặt nhất là độ dài của một khoảng mà ở ngoài nó hàm bằng $0$. Với cách đo này không hàm nào hẹp ở cả hai bên, vì một lý do đến từ giải tích phức.
 
-::: proposition prop:uncp-compact-support (Biến đổi của các hàm có giá compact)
+::: proposition prop:uncp-compact-support (Biến đổi của các hàm có giá compact) {lean="none: Mathlib has no entire extension of the transform of a function with compact support"}
 Cho $f \in L^1(\mathbb{R})$ bằng $0$ hầu khắp nơi ngoài $[-R, R]$.
 
 1. Hàm

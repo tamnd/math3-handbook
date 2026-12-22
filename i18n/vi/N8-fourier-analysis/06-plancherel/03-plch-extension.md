@@ -1,7 +1,7 @@
 ---
 title: "Phép biến đổi trên $L^2$"
 source: content/N8-fourier-analysis/06-plancherel/03-plch-extension.md
-source_hash: "c26ff670"
+source_hash: "6d84475c"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Phần 2 không phải là hiển nhiên. Biến đổi $\mathcal{F} f$ là mộ
 
 Với $f \in L^2$ tích phân $\int f(x) e^{-2\pi i x \cdot \xi} \, dx$ có thể phân kỳ, nhưng các tích phân bị cắt của nó hội tụ trong $L^2$.
 
-::: proposition prop:plch-limit (Phép biến đổi như một giới hạn của các tích phân)
+::: proposition prop:plch-limit (Phép biến đổi như một giới hạn của các tích phân) {lean="none: Mathlib defines the transform on L2 by density from Schwartz functions and has no truncated integrals converging to it"}
 Cho $f \in L^2(\mathbb{R}^n)$, và với $R > 0$ đặt
 $$ F_R(\xi) = \int_{|x| \le R} f(x) \, e^{-2\pi i x \cdot \xi} \, dx . $$
 Khi đó $F_R(\xi)$ được xác định với mọi $\xi$, và $\lVert F_R - \mathcal{F} f \rVert_2 \to 0$ khi $R \to \infty$.

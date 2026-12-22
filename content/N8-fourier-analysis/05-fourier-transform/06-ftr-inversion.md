@@ -54,7 +54,7 @@ In part 2, $G_\delta * f \to f$ in $L^1$. By @thm:lsp-riesz-fischer a sequence $
 
 Part 1 also gives $\hat{\hat f}(x) = f(-x)$ on $\mathcal{S}(\mathbb{R}^n)$, so four transforms give the identity. Chapter 6 finds the eigenvalues $1$, $-i$, $-1$ and $i$ that this allows. The hypothesis $\hat f \in L^1$ of part 2 fails for the indicator of an interval. Section 5.7 inverts that transform as an improper integral.
 
-::: corollary cor:ftr-injective (Uniqueness)
+::: corollary cor:ftr-injective (Uniqueness) {lean="none: Mathlib has Fourier inversion for continuous functions with integrable transform but no uniqueness for all of L1"}
 Let $f, g \in L^1(\mathbb{R}^n)$ with $\hat f = \hat g$. Then $f = g$ almost everywhere.
 :::
 
