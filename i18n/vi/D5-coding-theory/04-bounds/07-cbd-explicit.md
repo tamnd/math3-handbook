@@ -21,7 +21,7 @@ Không họ nào trong hai họ này tốt tiệm cận, và cũng không có h�
 Có $q^r - 1$ vectơ khác không, và mỗi đường thẳng chứa $q - 1$ vectơ trong số đó, nên $n = (q^r - 1)/(q - 1)$. Các cột chứa một bội của mỗi vectơ đơn vị, nên $H_r$ có hạng $r$.
 
 1. Hai cột nằm trên hai đường thẳng khác nhau, nên chúng độc lập. Với hai cột $u$ và $v$, một bội của $u + v$ là một cột thứ ba, và ba cột này phụ thuộc. Theo @thm:lcod-columns, $d = 3$. Vậy $\delta = 3/n \to 0$, và $R = 1 - r/n \to 1$ vì $n \ge q^{r-1}$.
-2. Cho $m \in \mathbb{F}_q^r$ khác không. Tọa độ của từ mã $m H_r$ tại vị trí của cột $h$ là $m \cdot h$. Các vectơ $x$ với $m \cdot x = 0$ tạo thành một không gian con có $q^{r-1}$ phần tử. Vậy có $q^r - q^{r-1}$ vectơ với $m \cdot x \ne 0$, và chúng lấp đầy $(q^r - q^{r-1})/(q - 1) = q^{r-1}$ đường thẳng đã bỏ đi điểm 0. Vậy mọi từ mã khác không đều có trọng số $q^{r-1}$. Khi đó $\delta = q^{r-1}(q - 1)/(q^r - 1) > (q - 1)/q = \theta$, và $R = r/n \to 0$.
+2. Cho $m \in \mathbb{F}_q^r$ khác không. Từ mã $m H_r$ có chữ $m \cdot h$ tại vị trí của cột $h$ của $H_r$. Các vectơ $x$ với $m \cdot x = 0$ tạo thành một không gian con có $q^{r-1}$ phần tử. Vậy có $q^r - q^{r-1}$ vectơ với $m \cdot x \ne 0$, và chúng lấp đầy $(q^r - q^{r-1})/(q - 1) = q^{r-1}$ đường thẳng đã bỏ đi điểm 0. Vậy mọi từ mã khác không đều có trọng số $q^{r-1}$. Khi đó $\delta = q^{r-1}(q - 1)/(q^r - 1) > (q - 1)/q = \theta$, và $R = r/n \to 0$.
 
 Trong một họ con có độ dài dần tới vô cùng, các giới hạn đó vẫn đúng. Vậy không có $\delta_0 > 0$ nào dùng được cho họ thứ nhất và không có $R_0 > 0$ nào dùng được cho họ thứ hai.
 :::
@@ -46,7 +46,7 @@ Bảng các giá trị $A_2(n, d)$ có những cận trên tốt hơn các cận
 
 ## Mã bằng cách xóa {#sec:cbd-link-d4 link=D4}
 
-D4 chứng minh một cận cùng loại cho các mã nhị phân bằng phương pháp xóa (@thm:altr-codes). Nó lấy các từ ngẫu nhiên, và xóa một từ khỏi mỗi cặp quá gần nhau. Kết quả là $2^{n-1}/V_2(n, d - 1)$, bằng một nửa cận tham lam. Với các mã tuyến tính, ta không thể xóa từng từ riêng lẻ. Thay vào đó, @prop:cbd-random-linear đếm các từ có trọng số nhỏ mà một mã ngẫu nhiên chứa, và một mã không chứa từ nào như vậy thì không cần sửa chữa.
+D4 chứng minh một cận cùng loại cho các mã nhị phân bằng phương pháp xóa (@thm:altr-codes). Nó lấy các từ ngẫu nhiên, và xóa một từ khỏi mỗi cặp quá gần nhau. Kết quả là $2^{n-1}/V_2(n, d - 1)$, bằng một nửa cận tham lam. Với các mã tuyến tính, ta không thể xóa từng từ riêng lẻ. Thay vào đó, @prop:cbd-random-linear đếm các từ khác không có trọng số nhỏ mà một mã ngẫu nhiên chứa, và một mã không chứa từ nào như vậy thì không cần sửa chữa.
 
 ::: check chk:cbd-explicit
 1. Một họ mã nhị phân có $d = 101$ với mọi độ dài. Họ này có thể tốt tiệm cận không?
