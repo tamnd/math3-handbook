@@ -10495,6 +10495,144 @@
   home: N11/06-schauder-estimates/08-esc-bootstrap
   prerequisites: [schauder-estimate]
   mathlib: none
+# N11 Elliptic Equations, Chapter 7
+- id: stopping-cubes
+  term:
+    en: stopping cubes
+    vi: các khối lập phương dừng
+  forms:
+    en: [stopping cube, stopping intervals]
+    vi: [khối lập phương dừng, các khoảng dừng]
+  home: N11/07-lp-estimates/02-ecz-cubes
+  prerequisites: [lebesgue-point]
+  mathlib: none
+- id: calderon-zygmund-inequality
+  term:
+    en: Calderón-Zygmund inequality
+    vi: bất đẳng thức Calderón-Zygmund
+  home: N11/07-lp-estimates/04-ecz-inequality
+  prerequisites: [stopping-cubes, weak-type-inequality, fourier-multiplier]
+  mathlib: none
+- id: strong-solution-elliptic
+  term:
+    en: strong solution
+    vi: nghiệm mạnh
+  forms:
+    en: [strong solutions]
+    vi: [các nghiệm mạnh]
+  home: N11/07-lp-estimates/05-ecz-variable
+  prerequisites: [sobolev-space-domain, calderon-zygmund-inequality]
+  mathlib: none
+- id: reverse-holder-inequality
+  term:
+    en: reverse Hölder inequality
+    vi: bất đẳng thức Hölder ngược
+  forms:
+    en: [reverse Hölder inequalities]
+    vi: [các bất đẳng thức Hölder ngược]
+  home: N11/07-lp-estimates/08-ecz-meyers
+  prerequisites: [holder-inequality]
+  mathlib: none
+- id: gehring-lemma
+  term:
+    en: Gehring's lemma
+    vi: bổ đề Gehring
+  home: N11/07-lp-estimates/08-ecz-meyers
+  prerequisites: [reverse-holder-inequality]
+  mathlib: none
+- id: meyers-theorem
+  term:
+    en: Meyers' theorem
+    vi: định lý Meyers
+  home: N11/07-lp-estimates/08-ecz-meyers
+  prerequisites: [gehring-lemma, caccioppoli-inequality]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 8
+- id: neumann-eigenvalue
+  term:
+    en: Neumann eigenvalue
+    vi: trị riêng Neumann
+  forms:
+    en: [Neumann eigenvalues]
+    vi: [các trị riêng Neumann]
+  home: N11/08-eigenvalue-problems/03-eei-neumann
+  prerequisites: [dirichlet-eigenvalue, natural-boundary-condition]
+  mathlib: none
+- id: principal-eigenvalue
+  term:
+    en: principal eigenvalue
+    vi: trị riêng chính
+  forms:
+    en: [principal eigenvalues]
+    vi: [các trị riêng chính]
+  home: N11/08-eigenvalue-problems/04-eei-principal
+  prerequisites: [nondivergence-form-operator, maximum-principle-elliptic, schauder-estimate]
+  mathlib: none
+- id: nodal-domain
+  term:
+    en: nodal domain
+    vi: miền nút
+  forms:
+    en: [nodal domains]
+    vi: [các miền nút]
+  home: N11/08-eigenvalue-problems/05-eei-nodal
+  prerequisites: [nodal-set]
+  mathlib: none
+- id: courant-nodal-theorem
+  term:
+    en: Courant's nodal domain theorem
+    vi: định lý miền nút Courant
+  home: N11/08-eigenvalue-problems/05-eei-nodal
+  prerequisites: [nodal-domain, dirichlet-eigenvalue]
+  mathlib: none
+- id: hadamard-variation-formula
+  term:
+    en: Hadamard's variation formula
+    vi: công thức biến phân Hadamard
+  home: N11/08-eigenvalue-problems/06-eei-shape
+  prerequisites: [dirichlet-eigenvalue]
+  mathlib: none
+- id: faber-krahn-inequality
+  term:
+    en: Faber-Krahn inequality
+    vi: bất đẳng thức Faber-Krahn
+  home: N11/08-eigenvalue-problems/06-eei-shape
+  prerequisites: [dirichlet-eigenvalue]
+  mathlib: none
+- id: ground-state-solution
+  term:
+    en: ground state solution
+    vi: nghiệm trạng thái cơ bản
+  forms:
+    en: [ground state solutions]
+    vi: [các nghiệm trạng thái cơ bản]
+  home: N11/08-eigenvalue-problems/07-eei-ground-state
+  prerequisites: [weak-solution-elliptic, sobolev-exponent, rellich-kondrachov-theorem]
+  mathlib: none
+- id: pohozaev-identity
+  term:
+    en: Pohozaev identity
+    vi: đồng nhất thức Pohozaev
+  home: N11/08-eigenvalue-problems/07-eei-ground-state
+  prerequisites: [sobolev-exponent, star-shaped]
+  mathlib: none
+- id: allen-cahn-equation
+  term:
+    en: Allen-Cahn equation
+    vi: phương trình Allen-Cahn
+  home: N11/08-eigenvalue-problems/08-eei-stable
+  prerequisites: []
+  mathlib: none
+- id: stable-solution
+  term:
+    en: stable solution
+    vi: nghiệm ổn định
+  forms:
+    en: [stable solutions]
+    vi: [các nghiệm ổn định]
+  home: N11/08-eigenvalue-problems/08-eei-stable
+  prerequisites: [allen-cahn-equation]
+  mathlib: none
 - id: dyadic-cube
   term:
     en: dyadic cube
@@ -10690,4 +10828,164 @@
     vi: [định lý nội suy của Stein]
   home: N13/02-interpolation-of-operators/08-hip-stein
   prerequisites: [analytic-family-of-operators, riesz-thorin-theorem]
+  mathlib: none
+- id: m-riesz-theorem
+  term:
+    en: M. Riesz's theorem
+    vi: định lý M. Riesz
+  forms:
+    en: [theorem of M. Riesz]
+    vi: [định lý của M. Riesz]
+  home: N13/03-hilbert-transform/02-hht-riesz
+  prerequisites: [hilbert-transform, lp-norm]
+  mathlib: none
+- id: truncated-singular-integral
+  term:
+    en: truncated singular integral
+    vi: tích phân kỳ dị bị cắt
+  forms:
+    en: [truncated singular integrals]
+    vi: [các tích phân kỳ dị bị cắt]
+  home: N13/03-hilbert-transform/05-hht-truncations
+  prerequisites: [lp-space]
+  mathlib: none
+- id: maximal-hilbert-transform
+  term:
+    en: maximal Hilbert transform
+    vi: biến đổi Hilbert cực đại
+  forms:
+    en: [maximal Hilbert transforms]
+    vi: [các biến đổi Hilbert cực đại]
+  home: N13/03-hilbert-transform/05-hht-truncations
+  prerequisites: [hilbert-transform, truncated-singular-integral]
+  mathlib: none
+- id: periodic-conjugate-function
+  term:
+    en: periodic conjugate function
+    vi: hàm liên hợp tuần hoàn
+  forms:
+    en: [periodic conjugate functions]
+    vi: [các hàm liên hợp tuần hoàn]
+  home: N13/03-hilbert-transform/06-hht-fourier
+  prerequisites: [fourier-series, hilbert-transform]
+  mathlib: none
+- id: rademacher-menshov-theorem
+  term:
+    en: Rademacher-Menshov theorem
+    vi: định lý Rademacher-Menshov
+  forms:
+    en: [theorem of Rademacher and Menshov]
+    vi: [định lý của Rademacher và Menshov]
+  home: N13/03-hilbert-transform/06-hht-fourier
+  prerequisites: [orthonormal, almost-everywhere]
+  mathlib: none
+- id: carleson-operator
+  term:
+    en: Carleson operator
+    vi: toán tử Carleson
+  forms:
+    en: [Carleson operators]
+    vi: [các toán tử Carleson]
+  home: N13/03-hilbert-transform/06-hht-fourier
+  prerequisites: [partial-sum-fourier]
+  mathlib: none
+- id: carleson-theorem
+  term:
+    en: Carleson's theorem
+    vi: định lý Carleson
+  forms:
+    en: [theorem of Carleson]
+    vi: [định lý của Carleson]
+  home: N13/03-hilbert-transform/06-hht-fourier
+  prerequisites: [carleson-operator, almost-everywhere]
+  mathlib: none
+- id: discrete-hilbert-transform
+  term:
+    en: discrete Hilbert transform
+    vi: biến đổi Hilbert rời rạc
+  forms:
+    en: [discrete Hilbert transforms]
+    vi: [các biến đổi Hilbert rời rạc]
+  home: N13/03-hilbert-transform/08-hht-discrete
+  prerequisites: [hilbert-transform, sequence-space]
+  mathlib: none
+- id: calderon-zygmund-decomposition
+  term:
+    en: Calderón-Zygmund decomposition
+    vi: phân tích Calderón-Zygmund
+  forms:
+    en: [Calderón-Zygmund decompositions]
+    vi: [các phân tích Calderón-Zygmund]
+  home: N13/04-singular-integrals/02-hcz-decomposition
+  prerequisites: [lp-norm, lebesgue-integral]
+  mathlib: none
+- id: hormander-condition
+  term:
+    en: Hörmander's condition
+    vi: điều kiện Hörmander
+  forms:
+    en: [Hörmander condition]
+    vi: [điều kiện của Hörmander]
+  home: N13/04-singular-integrals/03-hcz-weak
+  prerequisites: [lebesgue-integral]
+  mathlib: none
+- id: calderon-zygmund-kernel
+  term:
+    en: Calderón-Zygmund kernel
+    vi: nhân Calderón-Zygmund
+  forms:
+    en: [Calderón-Zygmund kernels]
+    vi: [các nhân Calderón-Zygmund]
+  home: N13/04-singular-integrals/03-hcz-weak
+  prerequisites: [hormander-condition]
+  mathlib: none
+- id: calderon-zygmund-operator
+  term:
+    en: Calderón-Zygmund operator
+    vi: toán tử Calderón-Zygmund
+  forms:
+    en: [Calderón-Zygmund operators]
+    vi: [các toán tử Calderón-Zygmund]
+  home: N13/04-singular-integrals/03-hcz-weak
+  prerequisites: [calderon-zygmund-kernel, bounded-operator]
+  mathlib: none
+- id: calderon-zygmund-theorem
+  term:
+    en: Calderón-Zygmund theorem
+    vi: định lý Calderón-Zygmund
+  forms:
+    en: [theorem of Calderón and Zygmund]
+    vi: [định lý của Calderón và Zygmund]
+  home: N13/04-singular-integrals/04-hcz-main
+  prerequisites: [calderon-zygmund-decomposition, hormander-condition, weak-type-inequality]
+  mathlib: none
+- id: method-of-rotations
+  term:
+    en: method of rotations
+    vi: phương pháp quay
+  forms:
+    en: [Calderón-Zygmund method of rotations]
+    vi: [phương pháp các phép quay]
+  home: N13/04-singular-integrals/05-hcz-homogeneous
+  prerequisites: [hilbert-transform, polar-coordinates]
+  mathlib: none
+- id: riesz-transform
+  term:
+    en: Riesz transform
+    vi: phép biến đổi Riesz
+  forms:
+    en: [Riesz transforms]
+    vi: [các phép biến đổi Riesz]
+  home: N13/04-singular-integrals/06-hcz-riesz
+  prerequisites: [fourier-multiplier, calderon-zygmund-theorem]
+  mathlib: none
+- id: t1-theorem
+  term:
+    en: T1 theorem
+    vi: định lý T1
+  forms:
+    en: [theorem of David and Journé]
+    vi: [định lý của David và Journé]
+  home: N13/04-singular-integrals/08-hcz-vector
+  prerequisites: [calderon-zygmund-operator]
   mathlib: none
