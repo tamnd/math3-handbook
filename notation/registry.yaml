@@ -10008,5 +10008,5 @@ symbols:
     volume: N9
   - latex: '\mathcal{E}_T'
     meaning: the class of solutions on R^n x [0, T] with a bound |u(x, t)| <= B exp(b |x|^2)
-    concept: well-posed-problem
+    concept: heat-equation
     volume: N9
