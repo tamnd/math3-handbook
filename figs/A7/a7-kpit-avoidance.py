@@ -42,9 +42,9 @@ def primes(c):
 @figure("a7-kpit-avoidance", size=(WIDE * 0.75, 1.9), panels=2, alt=ALT)
 def avoidance(left, right):
     primes(left)
-    left.region(ellipse((0.0, 0.45), 0.55, 0.55, 0.0), color="accent", k=0.75, edge="accent")
-    left.label((0.0, 0.45), "I", pos="center", size="small", color="accent")
-    left.point((0.0, 0.88), "a", pos="above", color="ink")
+    left.region(ellipse((0.0, 0.62), 0.7, 0.7, 0.0), color="accent", k=0.75, edge="accent")
+    left.label((0.3, 0.98), "I", pos="center", size="small", color="accent")
+    left.point((-0.02, 0.98), "a", pos="left", color="ink")
     primes(right)
     right.region(ellipse((0.0, -0.35), 0.3, 0.22, 0.0), color="accent", k=0.75, edge="accent")
     right.label((0.0, -0.35), "I", pos="center", size="small", color="accent")

@@ -28,7 +28,7 @@ Equality holds in @eq:kpit-fibre when $\varphi$ has going down, for primes of $B
 @fig:kpit-map collects the results of the chapter.
 
 ::: figure fig:kpit-map {fig=a7-kpit-map width=0.95}
-The chapter in one picture. Prime avoidance feeds the converse. The principal ideal theorem gives the height theorem, which gives finite dimension for local rings. Together with the converse, these give the dimension of $A[x]$, the test for unique factorization and the bound for fibres.
+The chapter in one picture. The principal ideal theorem gives the test for unique factorization and the height theorem, which gives finite dimension for local rings. Prime avoidance and the height theorem give the converse. From the converse come the dimension of $A[x]$ and, with the local result, the bound for fibres.
 :::
 
 ::: check chk:kpit-fibres

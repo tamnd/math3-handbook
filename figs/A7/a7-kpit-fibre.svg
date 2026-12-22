@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.62pt" height="128.78pt" viewBox="0 0 225.62 128.78">
 <!-- figure a7-kpit-fibre from figs/A7/a7-kpit-fibre.py, function fibre; fig:kpit-fibre -->
-<metadata id="m3-figure">{"name": "a7-kpit-fibre", "source": "figs/A7/a7-kpit-fibre.py", "function": "fibre", "labels": ["fig:kpit-fibre"], "sha256": "e5b4d17730f9accb2a398a4b3be7d73e64109dcf8243409dbadbf4cdee4c3dfb", "alt": "Two panels. On the left, the (x, u)-plane with five horizontal lines and the vertical line x = 0 drawn thick. On the right, the (x, y)-plane with five lines through the origin and a dot at the origin."}</metadata>
+<metadata id="m3-figure">{"name": "a7-kpit-fibre", "source": "figs/A7/a7-kpit-fibre.py", "function": "fibre", "labels": ["fig:kpit-fibre"], "sha256": "b1e63c14cf78df9ce8603db84aed26c308e3ae855dfae3b6d7fa5404230f574f", "alt": "Two panels. On the left, the (x, u)-plane with five horizontal lines and the vertical line x = 0 drawn thick. On the right, the (x, y)-plane with five lines through the origin and a dot at the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
