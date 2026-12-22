@@ -33,7 +33,7 @@ A complex of projective modules over a hereditary ring. Left: each term is $Z^i 
 The isomorphism of part 1 depends on the choice of the $L^i$, so it is not natural. That is why a morphism has the second component in @eq:dcat-hereditary-hom, which cohomology does not see. For free groups of finite rank the proof is an algorithm.
 
 ::: algorithm alg:dcat-split (Splitting a complex of free groups)
-Input: a bounded complex $C$ of finitely generated free groups, by its matrices. Output: for each $i$ a basis of $C^i$ in two parts $L^i$ and $Z^i$, such that $d$ sends the $j$-th basis element of $L^{i-1}$ to a multiple $t_{ij}$ of the $j$-th basis element of $Z^i$. Then $H^i(C) \cong \bigoplus_j \mathbb{Z}/t_{ij}$, with $t_{ij} = 0$ for the elements of $Z^i$ that are left over.
+Input: a bounded complex $C$ of finitely generated free groups, by its matrices. Output: for each $i$ a basis of $C^i$ in two parts $L^i$ and $Z^i$. Here $d$ sends the $j$-th basis element of $L^{i-1}$ to a multiple $t_{ij}$ of the $j$-th basis element of $Z^i$. Then $H^i(C) \cong \bigoplus_j \mathbb{Z}/t_{ij}$, with $t_{ij} = 0$ for the elements of $Z^i$ that are left over.
 
 For $i$ from the lowest degree to the highest:
 
@@ -43,6 +43,15 @@ For $i$ from the lowest degree to the highest:
 :::
 
 ```go file=examples/A10/dcat/dcat.go region=split
+// The last n-r columns of q are a basis of the cocycles.
+_, q, r := normal(c.D(i), c.Dim(i+1), n)
+s.Rest[i], s.Cocycles[i] = columns(q, 0, r), columns(q, r, n)
+// m is the differential from Rest[i-1] to Cocycles[i].
+m := chcx.Mul(inverse(q, n), chcx.Mul(c.D(i-1), s.Rest[i-1], k), k)[r:]
+p, v, _ := normal(m, n-r, k)
+s.Cocycles[i] = chcx.Mul(s.Cocycles[i], inverse(p, n-r), n-r)
+s.Rest[i-1] = chcx.Mul(s.Rest[i-1], v, k)
+s.Order[i] = diagonal(chcx.Mul(p, chcx.Mul(m, v, k), k))
 ```
 
 Step 3 changes $L^{i-1}$, which is allowed: $d$ is $0$ on $Z^{i-1}$, and the coboundaries of $L^{i-1}$ are not used again.

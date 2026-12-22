@@ -17,11 +17,13 @@ Let $\mathcal{A}$ have enough injectives, and let $\mathsf{K}^+(\operatorname{In
 Part 1 is @prop:dcat-hom with @lem:resl-acyclic-maps. So the functor in part 2 is fully faithful. An object of $\mathsf{D}^+(\mathcal{A})$ is isomorphic to a complex $X$ that is bounded below, by @eq:dcat-truncation. By @thm:resl-complex-injective there is a quasi-isomorphism from $X$ to a complex of injective objects that is bounded below. So every object is isomorphic to one in the image. The cone of a morphism in $\mathsf{K}^+(\operatorname{Inj}\mathcal{A})$ has injective terms and is bounded below, so $\mathsf{K}^+(\operatorname{Inj}\mathcal{A})$ is a triangulated subcategory, and the functor is the restriction of $Q$.
 :::
 
+@fig:dcat-injectives shows the content of the theorem.
+
 ::: figure fig:dcat-injectives {fig=a10-dcat-injectives width=0.95}
 The homotopy category above the derived category. Each column is a class of complexes that are joined by quasi-isomorphisms, and $Q$ makes one object of it. The strip of the complexes of injective objects meets every column in one point, up to homotopy equivalence.
 :::
 
-@fig:dcat-injectives shows the content. In particular $\operatorname{Hom}_{\mathsf{D}(\mathcal{A})}(X, Y)$ is a set for every $Y$ in $\mathsf{D}^+(\mathcal{A})$. An inverse functor sends $X$ to an injective resolution $I_X$, and a morphism to its lift, which is unique up to homotopy. So the comparison theorem of Chapter 3 says that "take a resolution" is a functor. If we follow it by a left exact functor $F$ and take cohomology, we get the $R^iF$ of Chapter 4. Chapter 13 studies the complex $F(I_X)$ before cohomology is taken.
+In particular $\operatorname{Hom}_{\mathsf{D}(\mathcal{A})}(X, Y)$ is a set for every $Y$ in $\mathsf{D}^+(\mathcal{A})$. An inverse functor sends $X$ to an injective resolution $I_X$, and a morphism to its lift, which is unique up to homotopy. So the comparison theorem of Chapter 3 says that "take a resolution" is a functor. If we follow it by a left exact functor $F$ and take cohomology, we get the $R^iF$ of Chapter 4. Chapter 13 studies the complex $F(I_X)$ before cohomology is taken.
 
 ::: example ex:dcat-rationals (Morphisms from the rational numbers)
 Let $I$ be the injective resolution $\mathbb{Q} \to \mathbb{Q}/\mathbb{Z}$ of $\mathbb{Z}$, in the degrees $0$ and $1$. By the theorem, $\operatorname{Hom}_{\mathsf{D}(\mathsf{Ab})}(\mathbb{Q}, \mathbb{Z}[1])$ is the group of homotopy classes of morphisms $\mathbb{Q} \to I[1]$. These are all homomorphisms $\mathbb{Q} \to \mathbb{Q}/\mathbb{Z}$, modulo those that lift to $\mathbb{Q} \to \mathbb{Q}$. The group is not $0$ (@prop:exto-ext-q-z). Each nonzero element is a morphism of complexes into $I[1]$, but there is no nonzero morphism of complexes $\mathbb{Q} \to \mathbb{Z}[1]$.

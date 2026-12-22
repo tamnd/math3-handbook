@@ -4711,6 +4711,8 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
+      - scope: A10/12-derived-categories
+        meaning: 'the class of a complex X whose cohomology is in two degrees, as e(X)'
       - meaning: the chosen leader of the coset with the syndrome s, as e(s)
         scope: D5/02-linear-codes
       - scope: A7/09-hilbert-samuel
@@ -5601,6 +5603,8 @@ symbols:
     concept: topology
     volume: G1
     local:
+      - scope: A10/12-derived-categories
+        meaning: 'a triangulated category'
       - scope: G2/03-space-isometries
         meaning: the tetrahedral group, the rotation group of a regular tetrahedron with centre 0
       - meaning: the tail σ-algebra of a sequence
@@ -11825,4 +11829,20 @@ symbols:
   - latex: '\check{H}^{.}(., .)'
     meaning: 'the Čech cohomology of an open cover with values in a presheaf'
     concept: cech-complex-cover
+    volume: A10
+  # A10 Homological Algebra, Chapter 12
+  - latex: '\operatorname{Inj}.'
+    meaning: 'the full subcategory of the injective objects of an abelian category'
+    volume: A10
+  - latex: '\mathsf{mod}_{.}'
+    meaning: 'the category of the finitely generated left modules over a ring'
+    volume: A10
+  - latex: '\mathcal{T}^{\le 0}'
+    meaning: 'the left half of a t-structure on a triangulated category'
+    volume: A10
+  - latex: '\mathcal{T}^{\ge 1}'
+    meaning: 'the right half of a t-structure on a triangulated category'
+    volume: A10
+  - latex: 'tG'
+    meaning: 'the torsion subgroup of an abelian group G'
     volume: A10

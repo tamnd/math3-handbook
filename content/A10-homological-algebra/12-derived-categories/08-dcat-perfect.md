@@ -4,7 +4,7 @@ title: Perfect complexes
 
 ## Small objects in a large category
 
-The objects of $\mathsf{D}(R)$ can be very large. Which of them are finite? There are two answers, one with modules and one with morphisms only.
+The objects of $\mathsf{D}(R)$ can be large. Which of them are finite? There are two answers, one with modules and one with morphisms only.
 
 ::: definition def:dcat-perfect (Perfect complex)
 A **perfect complex** is an object of $\mathsf{D}(R)$ that is isomorphic to a bounded complex of finitely generated projective $R$-modules.
@@ -47,6 +47,8 @@ The composite $X \to F_n \to F_n/F_{n-1}$ goes into a direct sum of shifts of $R
 
 So the isomorphism $X \to P$ factors through a finite subcomplex $E$ of $P$, and $1_X$ factors as $X \to E \to X$. By @prop:tria-mono-splits and @exr:tria-split, $X$ is a direct summand of $E$, and by @lem:dcat-summand it is perfect.
 :::
+
+@fig:dcat-perfect shows the place of the perfect complexes among all complexes of abelian groups.
 
 ::: figure fig:dcat-perfect {fig=a10-dcat-perfect width=0.95}
 Three sizes of complexes of abelian groups, with examples. The perfect complexes are those with finitely many cohomology groups that are not $0$, all of them finitely generated. The next region allows large groups in finitely many degrees, and the last one all complexes.

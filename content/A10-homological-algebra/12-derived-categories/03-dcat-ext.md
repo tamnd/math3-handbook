@@ -37,7 +37,8 @@ The last isomorphism is the composite with $Q(\varepsilon)^{-1}$. With an inject
 
 *Part 2.* Let $P \to A$ and $P' \to B$ be projective resolutions. The product is defined with a morphism $\tilde{\alpha}\colon P \to P'[p]$ over $\alpha$ and $\beta\colon P' \to C[q]$, as the class of $\beta[p]\tilde{\alpha}$. In $\mathsf{D}(\mathcal{A})$ the resolutions are isomorphisms, and $\tilde{\alpha}$ becomes $\alpha$. With injective resolutions the argument is the same.
 
-*Part 3.* Let $\varepsilon\colon P \to A$ be a projective resolution, $i\colon B \to E$ the inclusion, and let $\lambda\colon P_0 \to E$ and $k\colon P_1 \to B$ be as in @lem:exto-class, so $ik = \lambda d_1$ and $c(\xi) = -[k]$. The pair $(k, \lambda)$ is a morphism $P \to \operatorname{cone}(i)$. Its composite with $\varphi\colon \operatorname{cone}(i) \to A$ is $\varepsilon$, and its composite with $\pi\colon \operatorname{cone}(i) \to B[1]$ is $k$. So $h = Q(\pi)Q(\varphi)^{-1} = Q(k)Q(\varepsilon)^{-1}$, which is $[k] = -c(\xi)$. 
+*Part 3.* Let $\varepsilon\colon P \to A$ be a projective resolution, $i\colon B \to E$ the inclusion, and let $\lambda\colon P_0 \to E$ and $k\colon P_1 \to B$ be as in @lem:exto-class, so $ik = \lambda d_1$ and $c(\xi) = -[k]$. The pair $(k, \lambda)$ is a morphism $P \to \operatorname{cone}(i)$. Its composite with $\varphi\colon \operatorname{cone}(i) \to A$ is $\varepsilon$, and its composite with $\pi\colon \operatorname{cone}(i) \to B[1]$ is $k$. So $h = Q(\pi)Q(\varphi)^{-1} = Q(k)Q(\varepsilon)^{-1}$, which is $[k] = -c(\xi)$.
+
 Now let $\mathcal{A}$ have only enough injectives. Let $\eta\colon B \to I$ and $\eta'\colon A \to K$ be injective resolutions, and let $p$ be the morphism $E \to A$. By @thm:resl-horseshoe, $E$ has a resolution with the terms $I^j \oplus K^j$, a differential $d(x, y) = (dx + \tau y, dy)$ and the first morphism $e \mapsto (\mu e, \eta'pe)$, where $\mu i = \eta$. Then $d\mu + \tau\eta'p = 0$. The lift $(0, \eta')$ of $1_A$ has the coboundary $\tau\eta'$, so $c(\xi) = \delta(1_A) = -[g]$, where $g\colon A \to I^1$ satisfies $gp = d\mu$. The maps $m(b, e) = \mu e$ on $\operatorname{cone}(i)$ satisfy $dm + md = \eta[1]\pi - g\varphi$, since $d$ has the sign $-1$ in $I[1]$. So $Q(\eta[1])h = Q(g)$, and $h$ is $[g] = -c(\xi)$.
 :::
 
@@ -71,6 +72,24 @@ Input: bounded complexes $A$ and $B$ of finitely generated free groups, by their
 :::
 
 ```go file=examples/A10/dcat/dcat.go region=hom
+// Morphisms returns the groups Hom(A, B[n]) of the derived category of
+// abelian groups, for the degrees n in which they can be nonzero.
+func Morphisms(a, b chcx.Complex) (map[int]chcx.Group, error) {
+    return chcx.Cohomology(chcx.Hom(a, b))
+}
+
+// Dimensions returns the dimensions of the same spaces for the complexes
+// modulo the prime p, in the derived category of the field with p elements.
+func Dimensions(a, b chcx.Complex, p int64) map[int]int {
+    h, dim := chcx.Hom(a, b), make(map[int]int)
+    rank := 0 // of the differential into degree n
+    for n := h.Low; n <= h.High(); n++ {
+        r := chcx.RankMod(h.D(n), p)
+        dim[n] = h.Dim(n) - r - rank
+        rank = r
+    }
+    return dim
+}
 ```
 
 For $A = B = P$ the program finds $\mathbb{Z}/2$ in the degrees $0$ and $1$. The test computes $\operatorname{Ext}^n(M, N)$ in this way for pairs of finitely generated groups, and compares it with the formulas of Chapter 5.
