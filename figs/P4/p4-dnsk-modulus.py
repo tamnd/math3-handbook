@@ -45,7 +45,7 @@ def draw(c):
         c.curve(q, color=col, width=0.9, dash=dash)
         for p in q:
             c.point(p, color=col, r=1.5)
-    c.label((lg(B[3][0]), lg(4 * B[3][1])), r"\text{1600 steps, divided by 10}", pos="above left", size="footnotesize",
+    c.label((lg(B[6][0]), lg(4 * B[6][1])), r"\text{1600 steps, divided by 10}", pos="above left", size="footnotesize",
             color="series3")
     c.label((lg(B[1][0]), lg(B[1][1])), "n = 1600", pos="below right", size="footnotesize", color="series2")
     c.label((lg(A[0][0]), lg(A[0][1])), "n = 100", pos="below right", size="footnotesize", color="series1")

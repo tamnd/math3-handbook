@@ -26,4 +26,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From P3 you need weak convergence with the mapping theorem, Slutsky's lemma and Prokhorov's theorem (Chapter 5), the central limit theorem (Chapter 6) and the strong law (Chapter 4). From N3 you need the theorem of Arzelà and Ascoli. From this volume you need the zeros of Brownian motion and its law of the iterated logarithm (Chapter 11), and the strong Markov property with the law of the maximum (Chapter 12).
+From P3 you need weak convergence with the mapping theorem, Slutsky's lemma and Prokhorov's theorem (Chapter 5), the central limit theorem and the theorem of Cramér and Wold (Chapter 6), Lindeberg's theorem (Chapter 7), the strong law with its maximal inequality (Chapter 4), Doob's inequality (Chapter 10) and [[brownian-motion|Brownian motion]] (Chapter 13). From this volume you need the space of continuous paths and the existence of Brownian motion (Chapter 10), the zeros and the law of the iterated logarithm (Chapter 11), and the strong Markov property with the law of the maximum (Chapter 12).
+
+From N3 you need the theorem of Arzelà and Ascoli (Chapter 10). The proofs also use Stirling's formula (N1, Chapter 12) and the first Borel-Cantelli lemma (P1, Chapter 2). Only the last section needs the Kolmogorov-Smirnov test (P2, Chapter 8), the Brownian bridge (Chapter 9) and the Poisson process (Chapter 5).

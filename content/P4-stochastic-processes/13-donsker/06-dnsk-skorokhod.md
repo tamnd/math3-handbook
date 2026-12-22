@@ -37,7 +37,7 @@ $$ \mathbb{P}(\text{pair } j \text{ is in } A_j \text{ for } j \le k) = \prod_{j
 So the pairs are i.i.d., each with the law of $(\tau, B_\tau)$ in part 1.
 :::
 
-The values $S_k = B_{\tau_k}$ form a walk whose steps have the law $\mu$ (@fig:dnsk-embedding). The time $\tau$ is not a function of the path $B$, since the levels are drawn in addition. There are other constructions that use only the path [@morters2010, Section 5.3].
+The values $S_k = B_{\tau_k}$ form a walk whose steps have the law $\mu$ (@fig:dnsk-embedding). The time $\tau$ is not a function of the path $B$, since the levels are drawn in addition. There are other constructions that use only the path [@morters2010].
 
 ::: example ex:dnsk-three-values (A law with three values)
 Let $\mu$ have the values $-1, 0, 2$ with the probabilities $0.4, 0.4, 0.2$. The mean is $0$ and the variance is $0.4 + 0.8 = 1.2$. Here $c = 0.4$. The pair is $(0, 0)$ with the probability $0.4$ and $(-1, 2)$ with the probability $\frac{3}{0.4} \cdot 0.4 \cdot 0.2 = 0.6$. The exit from $(-1, 2)$ is at $-1$ with the probability $\frac23$ and takes the mean time $2$. So $\mathbb{P}(B_\tau = -1) = 0.6 \cdot \frac23 = 0.4$ and $\mathbb{E}[\tau] = 0.6 \cdot 2 = 1.2$ (@fig:dnsk-skorokhod).

@@ -14,7 +14,7 @@ The function $F_n$ has jumps, so it is not in $C[0, 1]$. Let $U_{(1)} \le \cdots
 Let $X$ be a Brownian bridge. Then $\sqrt n (G_n(t) - t)_{0 \le t \le 1} \Rightarrow X$ on $C[0, 1]$. Hence for the Kolmogorov-Smirnov statistic $D_n = \sup_t \lvert F_n(t) - t \rvert$ we have $\sqrt n \, D_n \Rightarrow \max_t \lvert X_t \rvert$.
 :::
 
-We state the first part without proof [@billingsley1999, Section 14]. The proof there is for the space $D[0, 1]$ of the paths with jumps. The second part follows by the mapping theorem, since $\lvert \sqrt n D_n - \max_t \sqrt n \lvert G_n(t) - t \rvert \rvert \le \frac{1}{\sqrt n}$. It also has a proof from @thm:dnsk-donsker for exponential steps (@exr:dnsk-exponential-ks).
+We state the first part without proof [@billingsley1999]. The usual proof works in the space $D[0, 1]$ of the paths with jumps. The second part follows by the mapping theorem, since $\lvert \sqrt n D_n - \max_t \sqrt n \lvert G_n(t) - t \rvert \rvert \le \frac{1}{\sqrt n}$. It also has a proof from @thm:dnsk-donsker for exponential steps (@exr:dnsk-exponential-ks).
 
 P2 states that $\mathbb{P}(\sqrt n \, D_n \le a)$ tends to Kolmogorov's function $K(a)$ (@eq:perm-kolmogorov). So we can now say what $K$ is: the distribution function of the largest absolute value of a Brownian bridge,
 $$ \mathbb{P}\big(\max_{t \le 1} \lvert X_t \rvert \le a\big) = K(a) = 1 - 2 \sum_{k \ge 1} (-1)^{k-1} e^{-2 k^2 a^2} , \qquad a > 0 . $$ {#eq:dnsk-kolmogorov}

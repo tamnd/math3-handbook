@@ -14,7 +14,7 @@ P7 uses the convergence of the empirical process for tests and for confidence ba
 
 ## Further reading
 
-The book of Patrick Billingsley is the standard text on weak convergence in $C[0, 1]$ and in the space $D[0, 1]$ of paths with jumps [@billingsley1999]. The book of Peter Mörters and Yuval Peres has several proofs of the embedding theorem, and more laws of the arcsine kind [@morters2010].
+The book of Patrick Billingsley is the standard text on weak convergence in $C[0, 1]$ and in the space $D[0, 1]$ of paths with jumps [@billingsley1999]. The book of Peter Mörters and Yuval Peres treats Brownian motion at greater length [@morters2010].
 
 ## Lean
 
